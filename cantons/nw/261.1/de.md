@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "261.1"
 title: "Gesetz über die Gerichte und die Justizbehörden"
 lang: "de"
-version: "2025-12-02"
-source: "https://www.lexfind.ch/tolv/258172/de"
+version: "2026-02-01"
+source: "https://www.lexfind.ch/tolv/258787/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13058"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 Gesetz
 über die Gerichte und die Justizbehörden
 (Gerichtsgesetz, GerG)
-vom 9. Juni 2010 (Stand 2. Dezember 2025)
+vom 9. Juni 2010 (Stand 1. Februar 2026)
 
 Der Landrat von Nidwalden,
 gestützt auf Art. 41 Abs. 5, Art. 44 Abs. 2, Art. 60 und Art. 66–69a der
@@ -106,16 +106,15 @@ Die Richterinnen und Richter sind Ersatzrichterinnen und Ersatzrichter
 in den anderen Abteilungen des gleichen Gerichts.
 3
 
-Art. 5
+Art. 4a *
 
-Gerichtsschreiberinnen und Gerichtsschreiber
+Offenlegung von Interessenbindungen
 
-Die Gerichtsschreiberinnen und Gerichtsschreiber wirken auf Verlangen des Präsidiums beziehungsweise der Prozessleitung bei der Instruktion der Fälle und bei der Entscheidfindung mit. *
+Die Mitglieder des Kantons-, Ober- und Verwaltungsgerichts melden
+bei Amtsantritt dem Gericht, dem sie angehören, schriftlich:
+1.
+die berufliche Haupttätigkeit und beruflichen Nebenbeschäftigungen;
 1
-
-Sie erarbeiten unter der Verantwortung einer Richterin oder eines
-Richters Referate und redigieren die Entscheide der Gerichte.
-2
 
 SR 272
 SR 312.0
@@ -127,6 +126,43 @@ SR 312.1
 2
 
 261.1
+2.
+
+3.
+4.
+5.
+
+die Tätigkeit in Führungs- und Aufsichtsgremien kantonaler,
+schweizerischer und ausländischer Körperschaften, Anstalten
+und Stiftungen des privaten und öffentlichen Rechts, davon ausgenommen sind ehrenamtliche Tätigkeiten für Vereine;
+dauernde Leitungs- und Beratungsfunktionen für Interessengruppen;
+die Mitwirkung in Kommissionen und anderen Organen des Bundes, des Kantons und der Gemeinden;
+die Mitgliedschaft in einer politischen Partei.
+
+2
+
+Das Berufsgeheimnis bleibt vorbehalten.
+
+3
+
+Änderungen sind zu Beginn jedes Kalenderjahres anzugeben.
+
+Jedes Gericht erstellt und führt ein Register über die Angaben gemäss
+Abs. 1 und macht es in elektronischer Form öffentlich zugänglich. Es
+überwacht die Einhaltung der Offenlegungspflichten.
+4
+
+Art. 5
+
+Gerichtsschreiberinnen und Gerichtsschreiber
+
+Die Gerichtsschreiberinnen und Gerichtsschreiber wirken auf Verlangen des Präsidiums beziehungsweise der Prozessleitung bei der Instruktion der Fälle und bei der Entscheidfindung mit. *
+1
+
+Sie erarbeiten unter der Verantwortung einer Richterin oder eines
+Richters Referate und redigieren die Entscheide der Gerichte.
+2
+
 Sie können mit der Erledigung von Rechtshilfeersuchen sowie der
 Durchführung von Anhörungen, Einvernahmen und Vergleichsverhandlungen beauftragt werden, soweit die Gesetzgebung hierfür nicht das
 Gericht oder ein Gerichtsmitglied vorsieht.
@@ -146,6 +182,9 @@ Das Kantonsgericht ist das erstinstanzliche Gericht in Zivil- und
 Strafsachen.
 1
 
+3
+
+261.1
 Art. 7
 
 Zusammensetzung
@@ -182,9 +221,6 @@ vertritt das Kantonsgericht nach aussen;
 4. * …
 2
 
-3
-
-261.1
 Das Kantonsgericht kann im Reglement über Organisation und Verwaltung einzelne Aufgaben der allgemeinen Geschäftsleitung der Stellvertretung des geschäftsleitenden Präsidiums übertragen. Dies ist bei
 der Geschäftsverteilung zu berücksichtigen. *
 3
@@ -213,14 +249,19 @@ Das Gesamtgericht besteht aus den ordentlichen Mitgliedern des
 Kantonsgerichts. Es ist insbesondere zuständig für:
 1.
 die Bestellung der Abteilungen;
+1
+
+4
+
+261.1
 2.
+3.
+4.
+
 den Erlass von Reglementen über Organisation und Verwaltung
 des Kantonsgerichts, die Geschäftsverteilung und die Information;
-3.
 die Koordination der Rechtsprechung zwischen den Abteilungen;
-4.
 die Verabschiedung des Geschäftsberichts.
-1
 
 2.2.2 Zuständigkeit in Zivilsachen
 Art. 12
@@ -240,13 +281,6 @@ ff. ZPO);
 die Vollstreckung (Art. 335 ff. ZPO).
 1
 
-10)
-
-4
-
-SR 272
-
-261.1
 Das Kantonsgericht ist als Einzelgericht zuständig für die Durchführung des Schlichtungsversuchs gemäss Art. 197 ff. ZPO11) bei familienrechtlichen Streitigkeiten in Kinderbelangen. *
 2
 
@@ -267,6 +301,18 @@ Klagen von Organisationen gemäss Art. 7 des Bundesgesetzes
 Streitigkeiten nach dem Mitwirkungsgesetz13).
 2
 
+SR 272
+SR 272
+12)
+SR 151.1
+13)
+SR 822.14
+10)
+11)
+
+5
+
+261.1
 2.2.3 Zuständigkeit in Strafsachen
 Art. 14
 
@@ -291,26 +337,7 @@ Art. 15
 Das Kantonsgericht als Einzelgericht beurteilt erstinstanzlich:
 1.
 Übertretungen;
-1
-
-SR 272
-SR 151.1
-13)
-SR 822.14
-14)
-SR 312.0
-15)
-SR 312.1
-11)
-12)
-
-5
-
-261.1
 2.
-
-3.
-
 Verbrechen und Vergehen, ausser die Staatsanwaltschaft beantragt:
 a)
 eine Freiheitsstrafe von mehr als einem Jahr;
@@ -325,7 +352,9 @@ StGB;
 e)
 bei gleichzeitig zu widerrufenden bedingten Sanktionen
 einen Freiheitsentzug von mehr als einem Jahr;
+3.
 Einsprachen gegen Straf- und Einziehungsbefehle.
+1
 
 Vorbehalten bleibt Art. 17 Abs. 2 bei strafbaren Handlungen gegen die
 sexuelle Integrität.
@@ -340,6 +369,16 @@ Einsprachen gegen Strafbefehle, die Übertretungen von Jugendlichen
 zum Gegenstand haben.
 1
 
+SR 312.0
+SR 312.1
+16)
+SR 311.0
+14)
+15)
+
+6
+
+261.1
 Art. 17
 
 Kollegialgericht
@@ -369,15 +408,6 @@ Das Einzelgericht behandelt Rechtshilfebegehren in Zivilsachen.
 
 Die Rechtshilfe in Strafsachen richtet sich nach Art. 83.
 
-16)
-17)
-
-6
-
-SR 311.0
-SR 312.1
-
-261.1
 Art. 19
 
 Amtshilfe an Schiedsgerichte
@@ -402,6 +432,16 @@ Das Obergericht ist das Verfassungsgericht und das oberste kantonale
 Gericht in Zivil- und Strafsachen.
 1
 
+SR 312.1
+SR 291
+19)
+SR 272
+17)
+18)
+
+7
+
+261.1
 Art. 21 *
 
 Zusammensetzung
@@ -435,20 +475,9 @@ Die Präsidentin oder der Präsident:
 besorgt die allgemeine Geschäftsleitung;
 2.
 führt den Vorsitz im Gesamtgericht und in der Verwaltungskommission;
-1
-
-18)
-19)
-
-SR 291
-SR 272
-
-7
-
-261.1
 3.
-
 vertritt das Obergericht nach aussen.
+1
 
 Art. 24
 
@@ -474,6 +503,9 @@ Gestaltung der Verfahren und Urteile;
 Staatsanwaltschaft, die Schlichtungsbehörde und die Gerichtskasse.
 2
 
+8
+
+261.1
 Art. 25
 
 Gesamtgericht
@@ -491,9 +523,6 @@ die Koordination der Rechtsprechung zwischen den Abteilungen;
 die Verabschiedung des Geschäftsberichts.
 1
 
-8
-
-261.1
 2.3.2 Zuständigkeiten
 Art. 26
 
@@ -531,6 +560,20 @@ Das Obergericht ist Berufungsgericht und Beschwerdeinstanz in
 Strafsachen gemäss der StPO23) und der JStPO24).
 1
 
+SR 272
+SR 272
+22)
+SR 272
+23)
+SR 312.0
+24)
+SR 312.1
+20)
+21)
+
+9
+
+261.1
 Art. 30
 
 Verfassungsgericht
@@ -547,20 +590,6 @@ Stellung
 Das Verwaltungsgericht ist das Gericht für verwaltungs- und sozialversicherungsrechtliche Streitigkeiten.
 1
 
-SR 272
-SR 272
-22)
-SR 272
-23)
-SR 312.0
-24)
-SR 312.1
-20)
-21)
-
-9
-
-261.1
 Art. 32 *
 
 Zusammensetzung
@@ -588,6 +617,13 @@ Unterbringung (Art. 439 Abs. 1 ZGB25));
 3. * in Fünferbesetzung bei Streitigkeiten im Bereich des Verwaltungsrechts sowie des übrigen Kindes- und Erwachsenenschutzes.
 1
 
+25)
+
+SR 210
+
+10
+
+261.1
 Art. 34
 
 Präsidium
@@ -613,22 +649,13 @@ sowie einem weiteren Mitglied des Verwaltungsgerichts. *
 Sie ist zuständig für:
 1.
 die Verabschiedung des Budgets und der Rechnung des Verwaltungsgerichts an das Obergericht zuhanden des Landrates;
-2
-
-25)
-
-SR 210
-
-10
-
-261.1
 2.
-3.
-
 die Anstellung der Gerichtsschreiberinnen und Gerichtsschreiber
 sowie des weiteren juristischen und administrativen Personals;
+3.
 den Erlass von Weisungen sowie von einheitlichen Regeln für die
 Gestaltung der Verfahren und Urteile.
+2
 
 Art. 36
 
@@ -655,6 +682,9 @@ Einzelgericht
 Das Verwaltungsgericht entscheidet als Einzelgericht über Zwangsmassnahmen im Ausländerrecht.
 1
 
+11
+
+261.1
 Art. 38
 
 Kollegialgericht
@@ -676,13 +706,6 @@ Die Abteilung für Sozialversicherungsstreitigkeiten des Verwaltungsgerichts ist
 über den Allgemeinen Teil des Sozialversicherungsrechts (ATSG)26).
 1
 
-26)
-
-SR 830.1
-
-11
-
-261.1
 Sie entscheidet im Weiteren über:
 1.
 Streitigkeiten in sozialversicherungsrechtlichen Angelegenheiten
@@ -706,9 +729,40 @@ Der Regierungsrat wählt die Schlichtungsbehörde, welche sich zusammensetzt aus
 einer Präsidentin oder einem Präsidenten und zwei Vizepräsidentinnen oder Vizepräsidenten;
 2.
 je zwei Vertreterinnen oder Vertretern der Vermieter- und Mieterseite;
+2
+
+SR 830.1
+NG 742.1, Art. 30 Krankenversicherungsgesetz; NG 762.1, Art. 5 kFamZG
+28)
+SR 831.40, Art. 73 BVG; SR 210, Art. 89bis Abs. 4 und 5, Art. 142 ZGB; SR 831.42,
+Art. 25 und 25a FZG; NG 741.42, § 4 Berufliche Vorsorgeverordnung
+29)
+SR 832.10
+30)
+SR 272
+26)
+27)
+
+12
+
+261.1
 3.
+
 je einer Vertreterin und einem Vertreter der Arbeitgeber- und
 Arbeitnehmerseite. Davon müssen gleich viele Mitglieder dem privaten und öffentlichen Bereich angehören.
+
+Art. 40a *
+
+Offenlegung von Interessenbindungen
+
+Für die Offenlegung von Interessenbindungen der Präsidentin oder
+des Präsidenten der Schlichtungsbehörde, der Vizepräsidentin oder des
+Vizepräsidenten, der Vertreterinnen oder Vertreter der Vermieter- und
+Mieterseite sowie der Arbeitgeber- und Arbeitnehmerseite gilt Art. 4a
+sinngemäss.
+1
+
+Die Schlichtungsbehörde erstellt und führt ein Register über die Angaben gemäss Art. 4a Abs. 1 und macht es in elektronischer Form öffentlich zugänglich. Sie überwacht die Einhaltung der Offenlegungspflichten.
 2
 
 Art. 41
@@ -727,21 +781,6 @@ Sie ist Rechtsberatungsstelle gemäss Art. 201 Abs. 2 ZPO. Die Beratung ist unen
 Sie erfüllt die weiteren ihr durch die Gesetzgebung zugewiesenen Aufgaben.
 3
 
-NG 742.1, Art. 30 Krankenversicherungsgesetz; NG 762.1, Art. 5 kFamZG
-SR 831.40, Art. 73 BVG; SR 210, Art. 89bis Abs. 4 und 5, Art. 142 ZGB; SR 831.42,
-Art. 25 und 25a FZG; NG 741.42, § 4 Berufliche Vorsorgeverordnung
-29)
-SR 832.10
-30)
-SR 272
-31)
-SR 272
-27)
-28)
-
-12
-
-261.1
 Art. 42
 1
 
@@ -758,6 +797,15 @@ Frau und Mann (Gleichstellungsgesetz, GlG)32) wird sie ergänzt mit je einer Ver
 ist der rechtlichen Natur des Arbeitsverhältnisses Rechnung zu tragen.
 3
 
+31)
+32)
+
+SR 272
+SR 151.1
+
+13
+
+261.1
 4 Strafverfolgungsbehörden
 4.1 Allgemeine Bestimmung
 Art. 43
@@ -798,13 +846,6 @@ Die Oberstaatsanwältin oder der Oberstaatsanwalt bezeichnet für sich
 eine Stellvertretung. *
 3
 
-32)
-
-SR 151.1
-
-13
-
-261.1
 Die Staatsanwältinnen, Staatsanwälte, Jugendanwältinnen sowie Jugendanwälte vertreten sich gegenseitig. *
 4
 
@@ -822,6 +863,9 @@ oder Staatsanwälte sowie ausserordentliche Jugendanwältinnen oder
 Jugendanwälte ernennen.
 2
 
+14
+
+261.1
 Die Oberstaatsanwältin oder der Oberstaatsanwalt stellt die Assistentinnen und Assistenten der Staatsanwaltschaft sowie das administrative
 Personal an und bestimmt die Leiterinnen und Leiter der allfälligen Abteilungen.
 3
@@ -861,13 +905,6 @@ die Aufgaben, Kompetenzen und Verantwortlichkeiten der verschiedenen Personen un
 den Pikettdienst.
 3
 
-33)
-
-SR 312.1
-
-14
-
-261.1
 Art. 47
 
 Anstellung
@@ -877,6 +914,26 @@ Die Mitglieder der Staatsanwaltschaft unterstehen der kantonalen Personalgesetzg
 
 Den ordentlichen Mitgliedern der Staatsanwaltschaft gemäss Art. 44
 Abs. 2 ist die berufsmässige Vertretung von Parteien vor den kantonalen Strafverfolgungsbehörden und Gerichten für Strafsachen untersagt.
+2
+
+33)
+34)
+
+SR 312.1
+NG 165.1
+
+15
+
+261.1
+Art. 47a *
+
+Offenlegung von Interessenbindungen
+
+Für die Offenlegung von Interessenbindungen der Oberstaatsanwältin
+oder des Oberstaatsanwalts und der Staatsanwältinnen und Staatsanwälte sowie der Jugendanwältinnen und Jugendanwälte gilt Art. 4a sinngemäss.
+1
+
+Die Oberstaatsanwaltschaft erstellt und führt ein Register über die Angaben gemäss Art. 4a Abs. 1 und macht es in elektronischer Form öffentlich zugänglich. Sie überwacht die Einhaltung der Offenlegungspflichten.
 2
 
 4.3 Zuständigkeit
@@ -914,13 +971,11 @@ unter der Leitung oder im Auftrag der Staatsanwältinnen und Staatsanwälte bezi
 insbesondere Einvernahmen durchzuführen.
 1
 
-34)
 35)
 
-NG 165.1
 SR 312.1
 
-15
+16
 
 261.1
 Art. 51
@@ -978,15 +1033,16 @@ bei Beschwerden gegen andere Personen oder Behörden, die gemäss besonderer Ges
 zuständig sind: an deren vorgesetzte Stelle;
 1
 
-16
+17
 
 261.1
 3.
-4.
 
 bei Beschwerden gegen Mitglieder der Staatsanwaltschaft: an die
 Oberstaatsanwältin oder den Oberstaatsanwalt;
 bei Beschwerden gegen Zwangsmassnahmen- und erstinstanzliche Gerichte: an deren Verfahrensleitung.
+
+4.
 
 Die Kommandantin oder der Kommandant der Kantonspolizei sowie
 die Oberstaatsanwältin oder der Oberstaatsanwalt können selbst oder
@@ -1036,7 +1092,7 @@ andere wichtige Gründe vorliegen.
 
 SR 312.0
 
-17
+18
 
 261.1
 5.2 Aufsicht über die Gerichte und die Schlichtungsbehörde
@@ -1101,7 +1157,7 @@ Die Aufsichtsbehörde untersucht den Sachverhalt von Amtes wegen.
 Die Vorschriften der Zivilprozessordnung, insbesondere über das Beweisverfahren, sind sinngemäss anwendbar.
 3
 
-18
+19
 
 261.1
 Art. 61 *
@@ -1153,7 +1209,7 @@ Amtsführung der Staatsanwaltschaft. Das Verfahren richtet sich nach
 Art. 60.
 1
 
-19
+20
 
 261.1
 Art. 66
@@ -1202,7 +1258,7 @@ sind: Neujahr (1. Januar), Berchtoldstag (2. Januar), Josefstag
 SR 272
 SR 312.0
 
-20
+21
 
 261.1
 Art. 70
@@ -1261,7 +1317,7 @@ SR 935.61
 39)
 40)
 
-21
+22
 
 261.1
 Ist das Obergerichtspräsidium selber auch im Ausstand oder verhindert, ernennt das geschäftsleitende Kantonsgerichtspräsidium die ausserordentliche Stellvertretung.
@@ -1323,7 +1379,7 @@ SR 312.1
 42)
 43)
 
-22
+23
 
 261.1
 Art. 77
@@ -1390,7 +1446,7 @@ SR 272
 45)
 46)
 
-23
+24
 
 261.1
 Die Protokollführung kann von der Prozessleitung einer anderen Mitarbeiterin oder einem anderen Mitarbeiter des Gerichts übertragen werden.
@@ -1451,7 +1507,7 @@ in der Untersuchung gegen beschuldigte Jugendliche von der Jugendanwaltschaft;
 
 SR 272
 
-24
+25
 
 261.1
 3.
@@ -1520,7 +1576,7 @@ SR 312.0
 51)
 52)
 
-25
+26
 
 261.1
 3. *
@@ -1572,7 +1628,7 @@ Behörden und Amtsstellen, die in Wahrung der ihrem Schutz anvertrauten Interess
 
 NG 711.1, Art. 32 Gesundheitsgesetz; NG 761.1, Art. 71 Sozialhilfegesetz
 
-26
+27
 
 261.1
 Mit den gleichen Rechten wie die Privatklägerschaft können sich am
@@ -1626,7 +1682,7 @@ SR 831.20
 56)
 57)
 
-27
+28
 
 261.1
 Art. 91
@@ -1686,7 +1742,7 @@ Die Befugnis der Polizei, Zwangsmassnahmen anzuordnen und durchzuführen, steht 
 SR 312.0
 SR 312.0
 
-28
+29
 
 261.1
 Die Befugnis ist in folgenden Punkten den Polizeioffizierinnen und Polizeioffizieren vorbehalten:
@@ -1740,7 +1796,7 @@ den Straf- und Massnahmenvollzug (Strafvollzugsgesetz, StVG)63).
 SR 312.0
 NG 273.3
 
-29
+30
 
 261.1
 Art. 103
@@ -1809,14 +1865,10 @@ SR 311.0
 64)
 65)
 
-30
+31
 
 261.1
 4.
-5.
-6.
-
-7.
 
 die Verlängerung der ambulanten Massnahmen (Art. 63 Abs. 4
 StGB);
@@ -1826,6 +1878,11 @@ die Verlängerung der Probezeit, die Aufhebung oder Anordnung
 der Bewährungshilfe oder die Änderung, Aufhebung oder Erteilung von Weisungen bei bedingt aufgeschobenen Strafen (Art. 95
 Abs. 4 StGB);
 die Anordnung der Bussenvollstreckung (Art. 107 StGB).
+
+5.
+6.
+
+7.
 
 Das Kantonsgericht entscheidet als Einzelgericht über Anträge von
 Verwaltungsbehörden auf Anordnung von Ersatzfreiheitsstrafen für Bussen und Geldstrafen (Art. 36 Abs. 2 und Art. 106 Abs. 5 StGB).
@@ -1866,7 +1923,7 @@ erneut eine schwere Straftat begehen könnte.
 
 SR 311.0
 
-31
+32
 
 261.1
 Sie führt in sinngemässer Anwendung von Art. 224 StPO69) ein Haftverfahren durch und beantragt dem Zwangsmassnahmengericht die Anordnung der Sicherheitshaft. Das Verfahren richtet sich sinngemäss
@@ -1917,7 +1974,7 @@ SR 312.4
 69)
 70)
 
-32
+33
 
 261.1
 6.3.8 Begnadigung
@@ -1985,7 +2042,7 @@ NG 171.1
 72)
 73)
 
-33
+34
 
 261.1
 Art. 113
@@ -2055,7 +2112,7 @@ NG 273.4
 77)
 78)
 
-34
+35
 
 261.1
 Art. 120
@@ -2129,7 +2186,7 @@ NG 911.1
 84)
 85)
 
-35
+36
 
 261.1
 Art. 127
@@ -2202,7 +2259,7 @@ A 1970, 579
 91)
 92)
 
-36
+37
 
 261.1
 2.
@@ -2256,7 +2313,7 @@ A 1992 1584
 101)
 102)
 
-37
+38
 
 261.1
 Die für die Amtsdauer 2016–2020 gewählten Mitglieder des Ober- und
@@ -2287,7 +2344,7 @@ NG 132.2
 
 105)
 
-38
+39
 
 261.1
 
@@ -2652,7 +2709,7 @@ eingefügt
 
 A 2019, 1108, 1579
 
-39
+40
 
 261.1
 Beschluss
@@ -2885,7 +2942,37 @@ eingefügt
 
 2026-003
 
-40
+22.10.2025
+
+01.02.2026
+
+Art. 4a
+
+eingefügt
+
+2026-006
+
+22.10.2025
+
+01.02.2026
+
+Art. 40a
+
+eingefügt
+
+2026-006
+
+22.10.2025
+
+01.02.2026
+
+Art. 47a
+
+eingefügt
+
+2026-006
+
+41
 
 261.1
 
@@ -2909,6 +2996,16 @@ Erlass
 Erstfassung
 
 A 2010,1031, 1575
+
+Art. 4a
+
+22.10.2025
+
+01.02.2026
+
+eingefügt
+
+2026-006
 
 Art. 5 Abs. 1
 
@@ -3090,6 +3187,16 @@ aufgehoben
 
 A 2016, 1986; A 2017, 1000
 
+Art. 40a
+
+22.10.2025
+
+01.02.2026
+
+eingefügt
+
+2026-006
+
 Art. 41 Abs. 1
 
 26.08.2020
@@ -3119,6 +3226,16 @@ Art. 44 Abs. 4
 geändert
 
 A 2016, 1180, 1604
+
+Art. 47a
+
+22.10.2025
+
+01.02.2026
+
+eingefügt
+
+2026-006
 
 Art. 57 Abs. 2
 
@@ -3220,6 +3337,19 @@ eingefügt
 
 2023-025
 
+42
+
+261.1
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+Fundstelle
+
 Art. 71 Abs. 2
 
 29.06.2016
@@ -3249,19 +3379,6 @@ Art. 74 Abs. 2
 geändert
 
 A 2021, 1944, A 2022, 104
-
-41
-
-261.1
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-Fundstelle
 
 Art. 79
 
@@ -3483,4 +3600,4 @@ eingefügt
 
 A 2020, 1761, 2456
 
-42
+43
