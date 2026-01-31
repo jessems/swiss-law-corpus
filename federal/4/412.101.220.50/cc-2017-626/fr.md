@@ -4,16 +4,16 @@ sr: "412.101.220.50"
 eli: "https://fedlex.data.admin.ch/eli/cc/2017/626"
 title: "Ordonnance du SEFRI du 12 octobre 2017 sur la formation professionnelle initiale de mécanicienne en maintenance d'automobiles/mécanicien en maintenance d'automobiles avec certificat fédéral de capacité (CFC)"
 lang: "fr"
-version: "2024-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/626/20240401/fr/xml/fedlex-data-admin-ch-eli-cc-2017-626-20240401-fr-xml-7.xml"
+version: "2026-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/626/20260201/fr/xml/fedlex-data-admin-ch-eli-cc-2017-626-20260201-fr-xml-1.xml"
 format: "akn"
 ---
 
 412.101.220.50
 
-Ordonnance du SEFRI<br>sur la formation professionnelle initiale<br>de mécanicienne en maintenance d’automobiles/<br>mécanicien en maintenance d’automobiles <br>avec certificat fédéral de capacité (CFC)<sup>*</sup>
+Ordonnance du SEFRI<br>sur la formation professionnelle initiale<br>de mécanicienne en maintenance d’automobiles/<br>mécanicien en maintenance d’automobiles <br>avec certificat fédéral de capacité (CFC)[^1]*
 
-du 12 octobre 2017 (État le 1<sup>er</sup> avril 2024)
+du 12 octobre 2017 (État le 1<sup>er</sup> février 2026)
 
 | 46324 | Mécanicienne en maintenance d’automobiles CFC/<br>Mécanicien en maintenance d’automobiles CFC Automobil-Fachfrau EFZ/Automobil-Fachmann EFZ Meccanica/Meccanico di manutenzione per automobili AFC |
 |---|---|
@@ -22,7 +22,7 @@ du 12 octobre 2017 (État le 1<sup>er</sup> avril 2024)
 
 Le Secrétariat d’État à la formation, à la recherche et à l’innovation (SEFRI),
 
-vu l’art. 19 de la loi fédérale du 13 décembre 2002 sur la formation professionnelle[^1],<br>vu l’art. 12 de l’ordonnance du 19 novembre 2003 sur la formation professionnelle (OFPr)[^2],<br>vu l’art. 4*a*, al. 1[^3], de l’ordonnance du 28 septembre 2007 sur la protection des jeunes travailleurs (OLT 5)[^4],
+vu l’art. 19 de la loi fédérale du 13 décembre 2002 sur la formation professionnelle[^2],<br>vu l’art. 12 de l’ordonnance du 19 novembre 2003 sur la formation professionnelle (OFPr)[^3],<br>vu l’art. 4*a*, al. 1[^4], de l’ordonnance du 28 septembre 2007 sur la protection des jeunes travailleurs (OLT 5)[^5],
 
 arrête:
 
@@ -100,7 +100,9 @@ La formation comprend les compétences opérationnelles ci-après dans les domai
   - 4. réparer les installations d’éclairage et le réseau électrique,
   - 5. réparer les sous-systèmes du moteur,
   - 6. réparer les composants de la chaîne cinématique,
-  - 7. réparer les systèmes de confort et de sécurité.
+  - 7. réparer les systèmes de confort et de sécurité,
+  - 8.[^6] réparer les systèmes d’assistance à la conduite et d’infodivertissement,
+  - 9.[^7] réparer les motorisations électriques et hybrides.
 
 # Section 3 Sécurité au travail, protection de la santé et protection de l’environnement
 
@@ -112,11 +114,11 @@ La formation comprend les compétences opérationnelles ci-après dans les domai
 
 <sup>3</sup> Les personnes en formation acquièrent, sur tous les lieux de formation, des connaissances en matière de développement durable, notamment en ce qui concerne l’équilibre entre les intérêts sociétaux, écologiques et économiques.
 
-<sup>4</sup> En dérogation à l’art. 4, al. 1, OLT 5 et conformément aux prescriptions de l’art. 4*a*, al. 1[^5], OLT 5, il est permis d’occuper les personnes en formation, en fonction de leur niveau de connaissance, aux travaux mentionnés à l’annexe 2 du plan de formation.
+<sup>4</sup> En dérogation à l’art. 4, al. 1, OLT 5 et conformément aux prescriptions de l’art. 4*a*, al. 1[^8], OLT 5, il est permis d’occuper les personnes en formation, en fonction de leur niveau de connaissance, aux travaux mentionnés à l’annexe 2 du plan de formation.
 
 <sup>5</sup> La dérogation visée à l’al. 4 présuppose que les personnes en formation soient formées, encadrées et surveillées en fonction des risques accrus qu’elles courent; ces dispositions particulières sont définies à l’annexe 2 du plan de formation à titre de mesures d’accompagnement en matière de sécurité au travail et de protection de la santé.
 
-<sup>6</sup> Des mesures particulières doivent être prises pour l’utilisation de substances et de préparations conformément à l’ordonnance du 18 mai 2005 sur la réduction des risques liés aux produits chimiques[^6].
+<sup>6</sup> Des mesures particulières doivent être prises pour l’utilisation de substances et de préparations conformément à l’ordonnance du 18 mai 2005 sur la réduction des risques liés aux produits chimiques[^9].
 
 # Section 4 Étendue de la formation dans les différents lieux de formation et langue d’enseignement
 
@@ -142,7 +144,7 @@ La formation comprend les compétences opérationnelles ci-après dans les domai
 
 <sup>2</sup> De légers aménagements peuvent être apportés à la répartition du nombre de périodes d’enseignement entre les années d’apprentissage d’un même domaine de compétences opérationnelles, en accord avec les autorités cantonales et les organisations du monde du travail compétentes. L’atteinte des objectifs de formation prescrits doit être garantie dans tous les cas.
 
-<sup>3</sup> L’enseignement de la culture générale est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^7].
+<sup>3</sup> L’enseignement de la culture générale est régi par l’ordonnance du SEFRI du 9 avril 2025 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^10].[^11]
 
 <sup>4</sup> La langue d’enseignement est la langue nationale du lieu où se trouve l’école. Les cantons peuvent admettre des langues d’enseignement supplémentaires.
 
@@ -177,7 +179,7 @@ La formation comprend les compétences opérationnelles ci-après dans les domai
 
 ###### Art. 9
 
-<sup>1</sup> Un plan de formation[^8], édicté par l’organisation du monde du travail compétente et approuvé par le SEFRI, est disponible à l’entrée en vigueur de la présente ordonnance.
+<sup>1</sup> Un plan de formation[^12], édicté par l’organisation du monde du travail compétente et approuvé par le SEFRI, est disponible à l’entrée en vigueur de la présente ordonnance.
 
 <sup>2</sup>
 
@@ -190,34 +192,38 @@ Le plan de formation:
   - 3. le niveau d’exigences de la profession;
 - b. détaille les contenus de la formation initiale et les dispositions en matière de sécurité au travail, de protection de la santé et de protection de l’environnement;
 - c. définit quelles compétences opérationnelles sont transmises et acquises dans chaque lieu de formation;
-- d. détaille les aptitudes et les connaissances requises pour l’utilisation de substances et de préparations conformément à l’ordonnance du DETEC du 28 juin 2005 relative au permis pour l’utilisation de fluides frigorigènes[^9].
+- d. détaille les aptitudes et les connaissances requises pour l’utilisation de substances et de préparations conformément à l’ordonnance du DETEC du 28 juin 2005 relative au permis pour l’utilisation de fluides frigorigènes[^13].
 
 <sup>3</sup> Le plan de formation est assorti de la liste des instruments servant à garantir et à mettre en œuvre la formation professionnelle initiale et à en promouvoir la qualité avec indication des sources.
 
 # Section 6 Exigences posées aux formateurs et nombre maximal de personnes en formation dans l’entreprise
 
-###### Art. 10 Exigences posées aux formateurs
+###### Art. 10[^14] Exigences posées aux formateurs
+
+<sup>1</sup>
 
 Les personnes ci-après remplissent les exigences posées aux formateurs:
 
-- a. les mécaniciens en maintenance d’automobiles CFC justifiant d’au moins 3 ans d’expérience professionnelle dans le domaine de la formation qu’ils dispensent et ayant achevé avec succès le module didactique de l’Union professionnelle suisse de l’automobile (UPSA);
-- b. les mécatroniciens d’automobiles CFC justifiant d’au moins 3 ans d’expérience professionnelle dans le domaine de la formation qu’ils dispensent et ayant achevé avec succès le module didactique de l’UPSA;
-- c. les réparateurs d’automobiles qualifiés justifiant d’au moins 5 ans d’expérience professionnelle dans le domaine de la formation qu’ils dispensent et ayant achevé avec succès le module didactique de l’UPSA;
-- d. les mécaniciens d’automobiles qualifiés justifiant d’au moins 3 ans d’expérience professionnelle dans le domaine de la formation qu’ils dispensent et ayant achevé avec succès le module didactique de l’UPSA;
-- e. les électriciens-électroniciens en véhicules qualifiés justifiant d’au moins 3 ans d’expérience professionnelle dans le domaine de la formation qu’ils dispensent et ayant achevé avec succès le module didactique de l’UPSA;
-- f. les personnes titulaires d’un titre correspondant de la formation professionnelle supérieure.
+- a. les mécaniciens en maintenance d’automobiles CFC justifiant d’au moins 3 ans d’expérience professionnelle dans le domaine de la formation qu’ils dispensent;
+- b. les mécatroniciens d’automobiles CFC justifiant d’au moins 3 ans d’expérience professionnelle dans le domaine de la formation qu’ils dispensent;
+- c. les titulaires d’un certificat fédéral de capacité dans une profession apparentée justifiant des connaissances professionnelles requises propres aux mécaniciens en maintenance d’automobiles CFC ou aux mécatroniciens d’automobiles CFC et d’au moins 3 ans d’expérience professionnelle dans le domaine de la formation qu’ils dispensent;
+- d. les titulaires d’un titre correspondant de la formation professionnelle supérieure justifiant d’au moins 2 ans d’expérience professionnelle dans le domaine de la formation qu’ils dispensent.
+
+<sup>2</sup> En plus des qualifications visées à l’al. 1, les formateurs doivent être titulaires d’un certificat de module didactique de l’Union professionnelle suisse de l’automobile (UPSA).
 
 ###### Art. 11 Nombre maximal de personnes en formation
 
-<sup>1</sup> Les entreprises qui disposent d’un formateur occupé à 100 % ou de deux formateurs occupés chacun au moins à 60 % peuvent former une personne.
+<sup>1</sup> Les entreprises qui disposent d’un formateur occupé à 80 % ou de deux formateurs occupés chacun au moins à 50 % peuvent former une personne.[^15]
 
-<sup>2</sup> Une autre personne peut être formée pour chaque professionnel supplémentaire occupé à 100 % ou pour chaque groupe supplémentaire de deux professionnels occupés chacun au moins à 60 %.
+<sup>2</sup> Une autre personne peut être formée pour chaque professionnel supplémentaire occupé à 80 % ou pour chaque groupe supplémentaire de deux professionnels occupés chacun au moins à 50 %.[^16]
 
 <sup>3</sup> Sont réputés professionnels les titulaires d’un certificat fédéral de capacité, d’une attestation fédérale de formation professionnelle ou d’une qualification équivalente dans le domaine de la personne en formation.
 
 <sup>4</sup> Dans les entreprises qui ne sont autorisées à former qu’une seule personne, une seconde personne peut commencer sa formation si la première entame sa dernière année de formation professionnelle initiale.
 
 <sup>5</sup> Dans des cas particuliers, l’autorité cantonale peut autoriser une entreprise ayant formé depuis plusieurs années des personnes avec grand succès à dépasser le nombre maximal de personnes en formation.
+
+<sup>6</sup> Les entreprises organisent le temps de travail des formateurs ou des professionnels de telle manière que les personnes en formation puissent être encadrées par un formateur ou un professionnel à tout moment de leur formation en entreprise.[^17]
 
 # Section 7 Dossier de formation, rapport de formation et dossiers des prestations
 
@@ -299,7 +305,7 @@ La procédure de qualification avec examen final porte sur les compétences opé
 | 4 | Contrôle et réparation des systèmes | 60 min |  | 20 % |
 | 5 | Synthèse des domaines de compétences opérationnelles 1 à 4 (entretien professionnel) |  | 45 min | 20 % |
 
-- c. culture générale; ce domaine de qualification est régi par l’ordonnance du SEFRI du 27 avril 2006 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^10].
+- c.[^18] culture générale; ce domaine de qualification est régi par l’ordonnance du SEFRI du 9 avril 2025 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^19].
 
 <sup>2</sup> Dans chaque domaine de qualification, les prestations sont évaluées par au moins deux experts aux examens.
 
@@ -342,7 +348,7 @@ Pour le calcul de la note globale, les notes sont pondérées de la manière sui
 
 <sup>3</sup> Pour les personnes qui répètent l’examen final et qui ne suivent plus l’enseignement des connaissances professionnelles, l’ancienne note d’expérience est prise en compte. Pour les personnes qui suivent à nouveau l’enseignement des connaissances professionnelles pendant 2 semestres au minimum, seules les nouvelles notes sont prises en compte pour le calcul de la note d’expérience.
 
-<sup>4</sup> Pour les personnes qui répètent l’examen final et qui ne suivent plus les cours interentreprises, l’ancienne note est prise en compte. Pour les personnes qui suivent à nouveau les deux derniers cours interentreprises évalués, seules les nouvelles notes sont prises en compte pour le calcul de la note d’expérience.[^11]
+<sup>4</sup> Pour les personnes qui répètent l’examen final et qui ne suivent plus les cours interentreprises, l’ancienne note est prise en compte. Pour les personnes qui suivent à nouveau les deux derniers cours interentreprises évalués, seules les nouvelles notes sont prises en compte pour le calcul de la note d’expérience.[^20]
 
 ###### Art. 21 Qualifications acquises hors du cadre d’une filière de formation réglementée (cas particulier)
 
@@ -364,6 +370,8 @@ Pour le calcul de la note globale, les notes sont pondérées de la manière sui
 
 <sup>2</sup> Le CFC autorise ses titulaires à porter le titre légalement protégé de «mécanicienne en maintenance d’automobiles»/«mécanicien en maintenance d’automobiles».
 
+<sup>2bis</sup> Le CFC mentionne l’orientation.[^21]
+
 <sup>3</sup>
 
 Si le CFC a été obtenu par le biais de la procédure de qualification avec examen final, le bulletin de notes mentionne:
@@ -374,11 +382,11 @@ Si le CFC a été obtenu par le biais de la procédure de qualification avec exa
 
 # Section 10 Développement de la qualité et organisation
 
-###### Art. 23 Commission suisse pour le développement professionnel et la qualité de la formation dans les professions techniques de l’automobile
+###### Art. 23 Commission suisse pour le développement des professions et la qualité de la formation dans les professions techniques de l’automobile[^22]
 
 <sup>1</sup>
 
-La Commission suisse pour le développement professionnel et la qualité de la formation dans les professions techniques de l’automobile comprend:
+La Commission suisse pour le développement des professions et la qualité de la formation dans les professions techniques de l’automobile comprend:[^23]
 
 - a. 7 à 9 représentants de l’UPSA;
 - b. au moins 1 représentant du «Verband Schweizerischer Werkstattlehrer» (VSW);
@@ -422,31 +430,44 @@ Elle est notamment chargée des tâches suivantes:
 
 ###### Art. 25 Abrogation d’un autre acte
 
-L’ordonnance du 20 décembre 2006 sur la formation professionnelle initiale de mécanicien en maintenance d’automobiles avec certificat fédéral de capacité (CFC)[^12] est abrogée.
+L’ordonnance du 20 décembre 2006 sur la formation professionnelle initiale de mécanicien en maintenance d’automobiles avec certificat fédéral de capacité (CFC)[^24] est abrogée.
 
-###### Art. 26 Dispositions transitoires et première application de dispositions particulières
+###### Art. 26[^25] Dispositions transitoires de la modification du 7 novembre 2025 et première application de dispositions particulières
 
-<sup>1</sup> Les personnes qui ont commencé leur formation de mécanicien en maintenance d’automobiles avant le 1<sup>er</sup> janvier 2018 l’achèvent selon l’ancien droit, mais au plus tard le 31 décembre 2022.
+<sup>1</sup> Les compétences opérationnelles visées à l’art. 4, let. d, ch. 8 et 9, de la modification du 7 novembre 2025 sont évaluées lors de la procédure de qualification avec examen final de mécanicien en maintenance d’automobiles CFC à partir du 1<sup>er</sup> janvier 2029.
 
-<sup>2</sup> Les candidats qui répètent la procédure de qualification avec examen final de mécanicien en maintenance d’automobiles jusqu’au 31 décembre 2022 voient leurs prestations appréciées selon l’ancien droit. Sur demande écrite, ils sont examinés selon le nouveau droit.
+<sup>2</sup> Les personnes qui ont commencé leur formation de mécanicien en maintenance d’automobiles CFC avant l’entrée en vigueur de la modification du 7 novembre 2025 l’achèvent selon l’ancien droit, pour autant qu’elles l’achèvent avant le 31 décembre 2030.
 
-<sup>3</sup> Les dispositions relatives aux procédures de qualification, au certificat et au titre (art. 16 à 22) sont applicables pour la première fois au 1<sup>er</sup> janvier 2021.
+<sup>3</sup> Les personnes qui, après l’entrée en vigueur de la modification du 7 novembre 2025, commencent une formation raccourcie la suivent et l’achèvent selon l’ancien droit, pour autant qu’elles l’achèvent avant le 31 décembre 2030.
 
-<sup>4</sup> Les formateurs au sens de l’art. 10, let. a à e doivent avoir achevé avec succès le module didactique de l’UPSA au plus tard le 31 décembre 2020.
+<sup>4</sup> Les candidats qui se sont présentés à la procédure de qualification avec examen final de mécanicien en maintenance d’automobiles CFC selon l’ancien droit et qui la répètent jusqu’au 31 décembre 2030 voient leurs prestations appréciées selon l’ancien droit.
 
 ###### Art. 27 Entrée en vigueur
 
 La présente ordonnance entre en vigueur le 1<sup>er</sup> janvier 2018.
 
-[^1]: *Les termes désignant des personnes s’appliquent également aux femmes et aux hommes. RS 412.10
-[^2]: RS 412.101
-[^3]: Le renvoi a été adapté en application de l’art. 12, al. 2, de la L du 18 juin 2004 sur les publications officielles (RS 170.512), avec effet au 1er avr. 2024 (RO 2024 156).
-[^4]: RS 822.115
-[^5]: Le renvoi a été adapté en application de l’art. 12, al. 2, de la L du 18 juin 2004 sur les publications officielles (RS 170.512), avec effet au 1er avr. 2024 (RO 2024 156).
-[^6]: RS 814.81
-[^7]: RS 412.101.241
-[^8]: Plan de formation du 12 oct. 2017 relatif à l’O du SEFRI sur la formation professionnelle initiale de mécanicienne en maintenance d’automobiles/ mécanicien en maintenance d’automobiles avec certificat fédéral de capacité (CFC) disponible à l’adresse suivante: www.bvz.admin.ch > Professions A–Z.
-[^9]: RS 814.812.38
-[^10]: RS 412.101.241
-[^11]: Erratum du 19 oct. 2022 (RO 2022 593).
-[^12]: [RO 2007 723]
+[^1]: * Les termes désignant des personnes s’appliquent également aux femmes et aux hommes.
+[^2]: RS 412.10
+[^3]: RS 412.101
+[^4]: Le renvoi a été adapté en application de l’art. 12, al. 2, de la L du 18 juin 2004 sur les publications officielles (RS 170.512), avec effet au 1er avr. 2024 (RO 2024 156).
+[^5]: RS 822.115
+[^6]: Introduit par le ch. I de l’O du SEFRI du 7 nov. 2025, en vigueur depuis le 1er fév. 2026 (RO 2025 742).
+[^7]: Introduit par le ch. I de l’O du SEFRI du 7 nov. 2025, en vigueur depuis le 1er fév. 2026 (RO 2025 742).
+[^8]: Le renvoi a été adapté en application de l’art. 12, al. 2, de la L du 18 juin 2004 sur les publications officielles (RS 170.512), avec effet au 1er avr. 2024 (RO 2024 156).
+[^9]: RS 814.81
+[^10]: . RS 412.101.241
+[^11]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 7 nov. 2025, en vigueur depuis le 1er fév. 2026 (RO 2025 742).
+[^12]: Plan de formation du 12 oct. 2017 relatif à l’O du SEFRI sur la formation professionnelle initiale de mécanicienne en maintenance d’automobiles/ mécanicien en maintenance d’automobiles avec certificat fédéral de capacité (CFC) disponible à l’adresse suivante: www.bvz.admin.ch > Professions A–Z.
+[^13]: RS 814.812.38
+[^14]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 7 nov. 2025, en vigueur depuis le 1er fév. 2026 (RO 2025 742).
+[^15]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 7 nov. 2025, en vigueur depuis le 1er fév. 2026 (RO 2025 742).
+[^16]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 7 nov. 2025, en vigueur depuis le 1er fév. 2026 (RO 2025 742).
+[^17]: Introduit par le ch. I de l’O du SEFRI du 7 nov. 2025, en vigueur depuis le 1er fév. 2026 (RO 2025 742).
+[^18]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 7 nov. 2025, en vigueur depuis le 1er fév. 2026 (RO 2025 742).
+[^19]: RS 412.101.241
+[^20]: Erratum du 19 oct. 2022 (RO 2022 593).
+[^21]: Introduit par le ch. I de l’O du SEFRI du 7 nov. 2025, en vigueur depuis le 1er fév. 2026 (RO 2025 742).
+[^22]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 7 nov. 2025, en vigueur depuis le 1er fév. 2026 (RO 2025 742).
+[^23]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 7 nov. 2025, en vigueur depuis le 1er fév. 2026 (RO 2025 742).
+[^24]: [RO 2007 723]
+[^25]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 7 nov. 2025, en vigueur depuis le 1er fév. 2026 (RO 2025 742).
