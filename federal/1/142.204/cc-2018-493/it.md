@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2018/493"
 title: "Ordinanza del 15 agosto 2018 concernente l'entrata e il rilascio del visto (OEV)"
 short: "OEV"
 lang: "it"
-version: "2025-12-17"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/493/20251217/it/xml/fedlex-data-admin-ch-eli-cc-2018-493-20251217-it-xml-1.xml"
+version: "2026-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/493/20260201/it/xml/fedlex-data-admin-ch-eli-cc-2018-493-20260201-it-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>concernente l’entrata e il rilascio del visto
 
 (OEV)
 
-del 15 agosto 2018 (Stato 17 dicembre 2025)
+del 15 agosto 2018 (Stato 1° febbraio 2026)
 
 Il Consiglio federale svizzero,
 
@@ -344,7 +344,7 @@ Un visto per soggiorni di lunga durata è rilasciato nei casi seguenti:
 
 <sup>1</sup> Gli stranieri non sono in linea di principio tenuti a presentarsi di persona alla rappresentanza per presentare le proprie domande.
 
-<sup>2</sup> La SEM può esigere la comparizione personale dei richiedenti a scopo di identificazione o per altre verifiche.
+<sup>2</sup> L’autorità competente può esigere la comparizione personale dei richiedenti a scopo di identificazione o per altre verifiche.[^84]
 
 <sup>3</sup> Nei casi di cui all’articolo 4 capoverso 2, la comparizione personale è in linea di principio obbligatoria. In circostanze eccezionali la SEM può tuttavia derogare a tale obbligo.
 
@@ -354,7 +354,7 @@ La SEM definisce la lista dei documenti necessari per dimostrare che sono soddis
 
 ###### Art. 25 Emolumento di visto
 
-Per il trattamento di una domanda di visto per soggiorni di lunga durata è percepito un emolumento conformemente all’OEmol-LStrI[^84].
+Per il trattamento di una domanda di visto per soggiorni di lunga durata è percepito un emolumento conformemente all’OEmol-LStrI[^85].
 
 ###### Art. 26 Impronte digitali
 
@@ -368,45 +368,45 @@ Per il trattamento di una domanda di visto per soggiorni di lunga durata è perc
 
 <sup>1</sup> I visti per soggiorni di lunga durata hanno un periodo di validità massimo di 90 giorni.
 
-<sup>2</sup> In deroga al capoverso 1 e conformemente all’articolo 18 paragrafo 2 della Convenzione di applicazione dell’Accordo di Schengen[^85], un visto per soggiorni di lunga durata con un periodo di validità di 120 giorni può essere rilasciato agli stranieri che in un arco di tempo di 12 mesi esercitano un’attività lucrativa in Svizzera per complessivi quattro mesi (art. 19 cpv. 4 lett. a dell’ordinanza del 24 ottobre 2007[^86] sull’ammissione, il soggiorno e l’attività lucrativa).
+<sup>2</sup> In deroga al capoverso 1 e conformemente all’articolo 18 paragrafo 2 della Convenzione di applicazione dell’Accordo di Schengen[^86], un visto per soggiorni di lunga durata con un periodo di validità di 120 giorni può essere rilasciato agli stranieri che in un arco di tempo di 12 mesi esercitano un’attività lucrativa in Svizzera per complessivi quattro mesi (art. 19 cpv. 4 lett. a dell’ordinanza del 24 ottobre 2007[^87] sull’ammissione, il soggiorno e l’attività lucrativa).
 
 # Sezione 5: Procedura alla frontiera
 
 ###### Art. 28 Attraversamento della frontiera
 
-Le entrate e le partenze sono rette dal codice frontiere Schengen[^87]. Sono fatte salve le disposizioni della legge del 18 marzo 2005[^88] sulle dogane e le pertinenti disposizioni d’esecuzione.
+Le entrate e le partenze sono rette dal codice frontiere Schengen[^88]. Sono fatte salve le disposizioni della legge del 18 marzo 2005[^89] sulle dogane e le pertinenti disposizioni d’esecuzione.
 
 ###### Art. 29 Frontiere esterne Schengen
 
-<sup>1</sup> La SEM stabilisce le frontiere esterne Schengen della Svizzera d’intesa con l’Ufficio federale della dogana e della sicurezza dei confini (UDSC), le autorità federali e cantonali competenti per i controlli delle persone e l’Ufficio federale dell’aviazione civile.[^89]
+<sup>1</sup> La SEM stabilisce le frontiere esterne Schengen della Svizzera d’intesa con l’Ufficio federale della dogana e della sicurezza dei confini (UDSC), le autorità federali e cantonali competenti per i controlli delle persone e l’Ufficio federale dell’aviazione civile.[^90]
 
-<sup>2</sup> I controlli delle persone alle frontiere esterne Schengen al momento dell’entrata e della partenza per via terrestre e aerea sono rette dall’articolo 8 e dall’allegato VI numeri 1 e 2 del codice frontiere Schengen[^90].
+<sup>2</sup> I controlli delle persone alle frontiere esterne Schengen al momento dell’entrata e della partenza per via terrestre e aerea sono rette dall’articolo 8 e dall’allegato VI numeri 1 e 2 del codice frontiere Schengen[^91].
 
 <sup>3</sup> L’entrata attraverso aeroporti che non sono designati come frontiere esterne Schengen richiede la previa autorizzazione delle autorità competenti per i controlli delle persone nell’area d’atterraggio.
 
-###### Art. 29a[^91] Frontiere interne Schengen
+###### Art. 29a[^92] Frontiere interne Schengen
 
-<sup>1</sup> In caso di controlli alle frontiere interne Schengen della Svizzera, può essere verificato il rispetto delle prescrizioni della legge del 18 marzo 2005[^92] sulle dogane e delle pertinenti disposizioni d’esecuzione. Per il rimanente, i controlli sono autorizzati esclusivamente secondo l’articolo 23 del codice frontiere Schengen[^93].
+<sup>1</sup> In caso di controlli alle frontiere interne Schengen della Svizzera, può essere verificato il rispetto delle prescrizioni della legge del 18 marzo 2005[^93] sulle dogane e delle pertinenti disposizioni d’esecuzione. Per il rimanente, i controlli sono autorizzati esclusivamente secondo l’articolo 23 del codice frontiere Schengen[^94].
 
 <sup>2</sup> La SEM emana istruzioni per delimitare i controlli di cui al capoverso 1 dai controlli alle frontiere esterne Schengen.
 
 ###### Art. 30 Reintroduzione dei controlli alle frontiere interne
 
-<sup>1</sup> Se sono adempiute le condizioni previste all’articolo 25 paragrafo 1 del codice frontiere Schengen[^94], il Consiglio federale decide in merito alla reintroduzione dei controlli alle frontiere interne.
+<sup>1</sup> Se sono adempiute le condizioni previste all’articolo 25 paragrafo 1 del codice frontiere Schengen[^95], il Consiglio federale decide in merito alla reintroduzione dei controlli alle frontiere interne.
 
 <sup>2</sup> In casi urgenti il DFGP ordina le misure immediate necessarie per reintrodurre i controlli alle frontiere. Ne informa senza indugio il Consiglio federale.
 
-<sup>3</sup> I collaboratori dell’UDSC responsabili dei controlli alle frontiere procedono ai controlli alle frontiere interne d’intesa con i Cantoni di confine.[^95]
+<sup>3</sup> I collaboratori dell’UDSC responsabili dei controlli alle frontiere procedono ai controlli alle frontiere interne d’intesa con i Cantoni di confine.[^96]
 
 ###### Art. 31 Competenza per il controllo delle persone
 
 <sup>1</sup> Il DFGP disciplina l’esecuzione dei controlli delle persone alle frontiere interne ed esterne.
 
-<sup>2</sup> I collaboratori dei Cantoni e quelli dell’UDSC responsabili dei controlli alle frontiere svolgono il controllo delle persone alla frontiera. I collaboratori dell’UDSC esercitano tale attività nel quadro dei loro compiti sovrani e in virtù di un accordo tra il Dipartimento federale delle finanze e i Cantoni (art. 9 cpv. 2 LStrI e art. 97 della L del 18 marzo 2005[^96] sulle dogane).[^97]
+<sup>2</sup> I collaboratori dei Cantoni e quelli dell’UDSC responsabili dei controlli alle frontiere svolgono il controllo delle persone alla frontiera. I collaboratori dell’UDSC esercitano tale attività nel quadro dei loro compiti sovrani e in virtù di un accordo tra il Dipartimento federale delle finanze e i Cantoni (art. 9 cpv. 2 LStrI e art. 97 della L del 18 marzo 2005[^97] sulle dogane).[^98]
 
-<sup>3</sup> ...[^98]
+<sup>3</sup> ...[^99]
 
-<sup>4</sup> I Cantoni possono abilitare i collaboratori dell’UDSC responsabili dei controlli alle frontiere a emanare e notificare la decisione di allontanamento di cui all’articolo 64 capoverso 1 lettere a e b LStrI.[^99]
+<sup>4</sup> I Cantoni possono abilitare i collaboratori dell’UDSC responsabili dei controlli alle frontiere a emanare e notificare la decisione di allontanamento di cui all’articolo 64 capoverso 1 lettere a e b LStrI.[^100]
 
 # Sezione 6: Obbligo di diligenza e di assistenza delle imprese di trasporto aereo
 
@@ -426,7 +426,7 @@ I provvedimenti di cui al capoverso 1 mirano a garantire l’esecuzione delle op
 - a. controllare prima della partenza se i documenti di viaggio, i visti e i titoli di soggiorno necessari per l’entrata nello spazio Schengen o il transito aeroportuale sono validi e riconosciuti;
 - b. identificare i documenti di viaggio, i visti e i titoli di soggiorno la cui contraffazione o falsificazione può essere riconosciuta da una persona che ha ricevuto una formazione adeguata e dotata di una facoltà visiva media;
 - c. identificare un documento di viaggio, visto o titolo di soggiorno manifestamente non appartenente al passeggero;
-- d.[^100] verificare se sono stati raggiunti la durata massima del soggiorno e il numero di entrate autorizzate.
+- d.[^101] verificare se sono stati raggiunti la durata massima del soggiorno e il numero di entrate autorizzate.
 
 <sup>3</sup>
 
@@ -452,36 +452,36 @@ Le modalità di cooperazione ai sensi dell’articolo 94 capoverso 1 LStrI compr
 
 # Sezione 7: Autorità competenti
 
-###### Art. 34 Conclusione di trattati internazionali legati al sistema di ingressi/uscite e al Fondo per la sicurezza interna[^101]
+###### Art. 34 Conclusione di trattati internazionali legati al sistema di ingressi/uscite e al Fondo per la sicurezza interna[^102]
 
 <sup>1</sup>
 
-La SEM ha la competenza di concludere trattati internazionali in vista del recepimento di atti di esecuzione della Commissione europea relativi al regolamento (UE) 2017/2226[^102], sempreché questi trattati internazionali siano di portata limitata ai sensi dell’articolo 7*a* della legge del 21 marzo 1997[^103] sull’organizzazione del Governo e dell’Amministrazione (LOGA) e riguardino gli ambiti seguenti:
+La SEM ha la competenza di concludere trattati internazionali in vista del recepimento di atti di esecuzione della Commissione europea relativi al regolamento (UE) 2017/2226[^103], sempreché questi trattati internazionali siano di portata limitata ai sensi dell’articolo 7*a* della legge del 21 marzo 1997[^104] sull’organizzazione del Governo e dell’Amministrazione (LOGA) e riguardino gli ambiti seguenti:
 
 - a. le condizioni per il funzionamento del servizio web e la protezione dei dati e le norme di sicurezza applicabili al servizio web (art. 13 par. 7);
 - b. la procedura sostitutiva in caso di impossibilità tecnica per i vettori di accedere ai dati nonché il sostegno operativo che l’unità centrale ETIAS fornisce in questi casi e i mezzi per fornirlo (art. 13<sup>bis</sup> par. 3 e 4);
-- c.[^104] le prescrizioni riguardanti le informazioni sulla procedura sostitutiva trasmesse dalla Commissione europea qualora l’inserimento dei dati sia tecnicamente impossibile o in caso di guasto del sistema di ingresso e uscita (EES) (art. 21 par. 2);
-- d.[^105] lo sviluppo e l’assistenza tecnica dell’EES (art. 36);
+- c.[^105] le prescrizioni riguardanti le informazioni sulla procedura sostitutiva trasmesse dalla Commissione europea qualora l’inserimento dei dati sia tecnicamente impossibile o in caso di guasto del sistema di ingresso e uscita (EES) (art. 21 par. 2);
+- d.[^106] lo sviluppo e l’assistenza tecnica dell’EES (art. 36);
 - e. le informazioni da fornire ai cittadini di paesi terzi i cui dati sono registrati nell’EES (art. 50 par. 4);
 - f. le specifiche e le condizioni per il sito web che contiene informazioni sull’EES (art. 50 par. 5);
 - g. le specifiche della soluzione tecnica per la compilazione di statistiche (art. 72 par. 8);
-- h.[^106] norme dettagliate sulla gestione della funzionalità per la gestione centralizzata dell’elenco delle autorità con accesso all’EES (art. 9 par. 2 regolamento [UE] 2017/2226).[^107]
+- h.[^107] norme dettagliate sulla gestione della funzionalità per la gestione centralizzata dell’elenco delle autorità con accesso all’EES (art. 9 par. 2 regolamento [UE] 2017/2226).[^108]
 
-<sup>2</sup> Ha la competenza di concludere trattati internazionali in vista del recepimento di atti di esecuzione della Commissione europea riguardanti le procedure di rendicontazione in merito al sostegno operativo nell’ambito dei programmi nazionali degli Stati Schengen e erogati in virtù degli articoli 10 paragrafo 6 e 11 paragrafo 6 del regolamento (UE) n. 515/2014[^108], sempreché questi trattati internazionali siano di portata limitata ai sensi dell’articolo 7*a* LOGA.
+<sup>2</sup> Ha la competenza di concludere trattati internazionali in vista del recepimento di atti di esecuzione della Commissione europea riguardanti le procedure di rendicontazione in merito al sostegno operativo nell’ambito dei programmi nazionali degli Stati Schengen e erogati in virtù degli articoli 10 paragrafo 6 e 11 paragrafo 6 del regolamento (UE) n. 515/2014[^109], sempreché questi trattati internazionali siano di portata limitata ai sensi dell’articolo 7*a* LOGA.
 
-<sup>2bis</sup> Ha la competenza di concludere trattati internazionali in vista del recepimento di atti delegati della Commissione europea riguardanti la definizione di un programma per lo sviluppo di sistemi informatici a sostegno della gestione dei flussi migratori attraverso le frontiere esterne ed erogati in virtù degli articoli 5 paragrafo 5 lettera b, 15 e 17 del regolamento (UE) n. 515/2014, sempreché questi trattati siano di portata limitata ai sensi dell’articolo 7*a* LOGA.[^109]
+<sup>2bis</sup> Ha la competenza di concludere trattati internazionali in vista del recepimento di atti delegati della Commissione europea riguardanti la definizione di un programma per lo sviluppo di sistemi informatici a sostegno della gestione dei flussi migratori attraverso le frontiere esterne ed erogati in virtù degli articoli 5 paragrafo 5 lettera b, 15 e 17 del regolamento (UE) n. 515/2014, sempreché questi trattati siano di portata limitata ai sensi dell’articolo 7*a* LOGA.[^110]
 
 <sup>3</sup>
 
-Ha la competenza di concludere trattati internazionali in vista del recepimento di atti delegati e di esecuzione della Commissione europea relativi al regolamento (UE) n. 514/2014[^110], sempreché questi trattati siano di portata limitata ai sensi dell’articolo 7*a* LOGA, e riguardino:[^111]
+Ha la competenza di concludere trattati internazionali in vista del recepimento di atti delegati e di esecuzione della Commissione europea relativi al regolamento (UE) n. 514/2014[^111], sempreché questi trattati siano di portata limitata ai sensi dell’articolo 7*a* LOGA, e riguardino:[^112]
 
 - a. la comunicazione di irregolarità finanziarie e siano emanati in virtù dell’articolo 5 paragrafo 6 del regolamento (UE) n. 514/2014;
 - b. il programma di lavoro e l’assistenza emergenziale e siano emanati in virtù dell’articolo 6 paragrafo 2 del regolamento (UE) n. 514/2014;
 - c. il modello conformemente al quale sono redatti i programmi nazionali e siano emanati in virtù dell’articolo 14 paragrafo 4 del regolamento (UE) n. 514/2014;
 - d. le condizioni e le modalità del sistema di scambio elettronico dei dati e siano emanati i virtù dell’articolo 24 paragrafo 5 del regolamento (UE) n. 514/2014;
-- d<sup>bis</sup>.[^112] le condizioni minime per la designazione delle autorità responsabili con riguardo all’ambiente interno, alle attività di controllo, informazione e comunicazione, e al monitoraggio, oltre alle norme sulla procedura per procedere e porre fine alla designazione, e siano stati erogati in virtù dell’articolo 26 paragrafo 4 lettera a del regolamento (UE) n. 514/2014;
-- d<sup>ter</sup>.[^113] le norme relative alla vigilanza delle autorità responsabili e la procedura per il riesame della loro designazione e siano stati erogati in virtù dell’articolo 26 paragrafo 4 lettera b del regolamento (UE) n. 514/2014;
-- d<sup>quater</sup>.[^114] gli obblighi delle autorità responsabili in materia di intervento pubblico e di contenuto delle loro responsabilità di gestione e di controllo e siano stati erogati in virtù dell’articolo 26 paragrafo 4 lettera c del regolamento (UE) n. 514/2014;
+- d<sup>bis</sup>.[^113] le condizioni minime per la designazione delle autorità responsabili con riguardo all’ambiente interno, alle attività di controllo, informazione e comunicazione, e al monitoraggio, oltre alle norme sulla procedura per procedere e porre fine alla designazione, e siano stati erogati in virtù dell’articolo 26 paragrafo 4 lettera a del regolamento (UE) n. 514/2014;
+- d<sup>ter</sup>.[^114] le norme relative alla vigilanza delle autorità responsabili e la procedura per il riesame della loro designazione e siano stati erogati in virtù dell’articolo 26 paragrafo 4 lettera b del regolamento (UE) n. 514/2014;
+- d<sup>quater</sup>.[^115] gli obblighi delle autorità responsabili in materia di intervento pubblico e di contenuto delle loro responsabilità di gestione e di controllo e siano stati erogati in virtù dell’articolo 26 paragrafo 4 lettera c del regolamento (UE) n. 514/2014;
 - e. le procedure e le prescrizioni necessarie in vista di unificare i controlli svolti dalle autorità competenti e siano emanati in virtù dell’articolo 27 paragrafo 5 del regolamento (UE) n. 514/2014;
 - f. i modelli da utilizzare per presentare la richiesta di pagamento del saldo annuale e siano emanati in virtù dell’articolo 44 paragrafo 3 del regolamento (UE) n. 514/2014;
 - g. le modalità della procedura di liquidazione annuale dei conti e siano emanati in virtù dell’articolo 45 paragrafo 2 del regolamento (UE) n. 514/2014;
@@ -489,14 +489,14 @@ Ha la competenza di concludere trattati internazionali in vista del recepimento 
 - i. le caratteristiche tecniche delle misure di informazione e pubblicità e siano emanati in virtù dell’articolo 53 paragrafo 5 del regolamento (UE) n. 514/2014;
 - j. i modelli per le relazioni annuale e finale di esecuzione e siano emanati in virtù dell’articolo 54 paragrafo 8 del regolamento (UE) n. 514/2014.
 
-###### Art. 34a[^115] Conclusione di trattati internazionali legati al sistema europeo di informazione e autorizzazione ai viaggi
+###### Art. 34a[^116] Conclusione di trattati internazionali legati al sistema europeo di informazione e autorizzazione ai viaggi
 
 <sup>1</sup>
 
-La SEM ha la competenza di concludere trattati internazionali in vista del recepimento di atti di esecuzione della Commissione europea relativi al regolamento (UE) 2018/1240[^116], sempreché gli atti di esecuzione siano emanati sulla base degli articoli e paragrafi seguenti del regolamento (UE) 2018/1240, questi trattati internazionali siano di portata limitata ai sensi dell’articolo 7*a* LOGA[^117] e riguardino gli ambiti seguenti:
+La SEM ha la competenza di concludere trattati internazionali in vista del recepimento di atti di esecuzione della Commissione europea relativi al regolamento (UE) 2018/1240[^117], sempreché gli atti di esecuzione siano emanati sulla base degli articoli e paragrafi seguenti del regolamento (UE) 2018/1240, questi trattati internazionali siano di portata limitata ai sensi dell’articolo 7*a* LOGA[^118] e riguardino gli ambiti seguenti:
 
-- a.[^118] la definizione delle modalità tecniche per la conservazione dei dati (art. 11 par. 10);
-- a<sup>bis</sup>.[^119] un modulo che consenta la segnalazione di abusi commessi da un intermediario commerciale (art. 15 par. 5);
+- a.[^119] la definizione delle modalità tecniche per la conservazione dei dati (art. 11 par. 10);
+- a<sup>bis</sup>.[^120] un modulo che consenta la segnalazione di abusi commessi da un intermediario commerciale (art. 15 par. 5);
 - b. il funzionamento del sito web pubblico e dell’applicazione per dispositivi mobili, nonché norme dettagliate sulla protezione e la sicurezza dei dati (art. 16 par. 10);
 - c. i requisiti concernenti il formato dei dati personali da inserire nel modulo di domanda nonché i parametri e le verifiche da applicare per garantire la completezza della domanda e la coerenza di tali dati (art. 17 par. 9);
 - d. i requisiti dei mezzi di comunicazione audio e video nonché il loro funzionamento (art. 27 par. 5);
@@ -506,7 +506,7 @@ La SEM ha la competenza di concludere trattati internazionali in vista del recep
 - h. le condizioni per il funzionamento del portale per i vettori e le norme applicabili concernenti la protezione dei dati e la sicurezza (art. 45 par. 2);
 - i. il metodo di autenticazione, riservato esclusivamente ai vettori (art. 45 par. 3);
 - j. i dettagli delle procedure sostitutive (art. 46 par. 4);
-- j<sup>bis</sup>.[^120] il sostegno operativo che l’unità centrale ETIAS fornisce in questi casi ai vettori e i mezzi per fornirlo (art. 46 par. 5);
+- j<sup>bis</sup>.[^121] il sostegno operativo che l’unità centrale ETIAS fornisce in questi casi ai vettori e i mezzi per fornirlo (art. 46 par. 5);
 - k. i piani d’emergenza tipo in caso di impossibilità tecnica di accedere ai dati alle frontiere esterne dello spazio Schengen (art. 48 par. 4);
 - l. il piano di sicurezza tipo e un piano di continuità operativa e di ripristino in caso di disastro tipo (art. 59 par. 4);
 - m. le misure necessarie per lo sviluppo e la realizzazione tecnica del sistema centrale ETIAS, delle interfacce uniformi nazionali, dell’infrastruttura di comunicazione e del portale per i vettori (art. 73 par. 3 lett. b);
@@ -520,7 +520,7 @@ La SEM ha la competenza di concludere trattati internazionali in vista del recep
 La SEM ha la competenza di concludere trattati internazionali in vista del recepimento di atti delegati della Commissione europea relativi al regolamento (UE) 2018/1240, sempreché gli atti delegati siano emanati sulla base degli articoli e paragrafi seguenti del regolamento (UE) 2018/1240, questi trattati internazionali siano di portata limitata ai sensi dell’articolo 7*a* LOGA e riguardino gli ambiti seguenti:
 
 - a. i requisiti del servizio di account sicuro che consente ai richiedenti di fornire all’occorrenza i documenti o le informazioni supplementari richiesti (art. 6 par. 4);
-- a<sup>bis</sup>.[^121] la definizione delle condizioni per la corrispondenza tra i dati contenuti in una cartella, in una segnalazione o in un fascicolo degli altri sistemi di informazione dell’UE consultati (art. 11 par. 9);
+- a<sup>bis</sup>.[^122] la definizione delle condizioni per la corrispondenza tra i dati contenuti in una cartella, in una segnalazione o in un fascicolo degli altri sistemi di informazione dell’UE consultati (art. 11 par. 9);
 - b. l’elaborazione dell’elenco dei gruppi di posizioni lavorative (art. 17 par. 3 e 5);
 - c. il contenuto e il formato delle domande poste ai richiedenti (art. 17 par. 5);
 - d. il contenuto e il formato delle domande aggiuntive e l’elenco predefinito di risposte a tali domande (art. 17 par. 6);
@@ -535,38 +535,38 @@ La SEM ha la competenza di concludere trattati internazionali in vista del recep
 - m. la proroga del periodo di tolleranza (art. 83 par. 3);
 - n. la definizione ulteriore del sostegno finanziario destinato agli Stati Schengen per le spese sostenute ai fini dell’adattamento e dell’automatizzazione delle verifiche di frontiera per attuare l’ETIAS (art. 85 par. 3).
 
-###### Art. 34b[^122] Conclusione di trattati internazionali legati codice dei visti
+###### Art. 34b[^123] Conclusione di trattati internazionali legati codice dei visti
 
 <sup>1</sup>
 
-La SEM ha la competenza di concludere trattati internazionali in vista del recepimento di atti di esecuzione della Commissione europea relativi al codice dei visti[^123], sempreché questi trattati internazionali siano di portata limitata ai sensi dell’articolo 7*a* LOGA[^124] e gli atti di esecuzione siano emanati sulla base degli articoli e paragrafi seguenti del codice dei visti e riguardino gli ambiti seguenti:
+La SEM ha la competenza di concludere trattati internazionali in vista del recepimento di atti di esecuzione della Commissione europea relativi al codice dei visti[^124], sempreché questi trattati internazionali siano di portata limitata ai sensi dell’articolo 7*a* LOGA[^125] e gli atti di esecuzione siano emanati sulla base degli articoli e paragrafi seguenti del codice dei visti e riguardino gli ambiti seguenti:
 
 - a. l’adozione di un elenco armonizzato di documenti giustificativi da usare in ciascuna giurisdizione (art. 14 par. 5<sup>bis</sup>);
 - b. le condizioni per il rilascio dei visti per ingressi multipli da applicare in ciascuna giurisdizione (art. 24 par. 2<sup>quinquies</sup>);
-- c.[^125] la compilazione dei campi dati del visto in formato elettronico (art. 27 par. 1);
+- c.[^126] la compilazione dei campi dati del visto in formato elettronico (art. 27 par. 1);
 - d. l’apposizione del visto adesivo sul documento di viaggio (art. 29 par. 1<sup>bis</sup>);
 - e. le istruzioni operative per il rilascio di visti ai marittimi alla frontiera esterna Schengen (art. 36 par. 2<sup>bis</sup>);
 - f. le istruzioni operative relative all’applicazione pratica del codice dei visti (art. 51);
-- g.[^126] le norme minime da utilizzare per il controllo e la verifica dei documenti di viaggio che consentono di verificarne l’autenticità nonché la tecnologia, i metodi e le procedure da utilizzare per il trattamento dei dati sul chip (art. 12 par. 7).
+- g.[^127] le norme minime da utilizzare per il controllo e la verifica dei documenti di viaggio che consentono di verificarne l’autenticità nonché la tecnologia, i metodi e le procedure da utilizzare per il trattamento dei dati sul chip (art. 12 par. 7).
 
 <sup>2</sup>
 
 Essa ha la competenza di concludere trattati internazionali in vista del recepimento di atti di esecuzione del Consiglio dell’UE relativi al codice dei visti, sempreché questi trattati internazionali siano di portata limitata ai sensi dell’articolo 7*a* LOGA e gli atti di esecuzione siano emanati sulla base degli articoli e paragrafi seguenti del codice dei visti e riguardino gli ambiti seguenti:
 
-- a.[^127] la sospensione dell’applicazione dell’esenzione da emolumenti o delle facilitazioni per quanto riguarda la produzione di giustificativi, i termini di trattamento o il rilascio di visti per entrate multiple nei confronti di tutti i cittadini o di determinate categorie di cittadini di un dato Paese terzo che non coopera a sufficienza nell’ambito della riammissione di propri cittadini in situazione irregolare (art. 25<sup>bis</sup> par. 5 lett. a e 6);
-- b.[^128] l’aumento graduale dell’emolumento di visto se il Paese terzo interessato continua a non cooperare a sufficienza (art. 25<sup>bis</sup> par. 5 lett. b e 6);
-- c. la concessione di facilitazioni specifiche a tutti i cittadini o a determinate categorie di cittadini di un dato Stato terzo che coopera a sufficienza nell’ambito della riammissione di persone in situazione irregolare (art. 25<sup>bis</sup> par. 8).[^129]
+- a.[^128] la sospensione dell’applicazione dell’esenzione da emolumenti o delle facilitazioni per quanto riguarda la produzione di giustificativi, i termini di trattamento o il rilascio di visti per entrate multiple nei confronti di tutti i cittadini o di determinate categorie di cittadini di un dato Paese terzo che non coopera a sufficienza nell’ambito della riammissione di propri cittadini in situazione irregolare (art. 25<sup>bis</sup> par. 5 lett. a e 6);
+- b.[^129] l’aumento graduale dell’emolumento di visto se il Paese terzo interessato continua a non cooperare a sufficienza (art. 25<sup>bis</sup> par. 5 lett. b e 6);
+- c. la concessione di facilitazioni specifiche a tutti i cittadini o a determinate categorie di cittadini di un dato Stato terzo che coopera a sufficienza nell’ambito della riammissione di persone in situazione irregolare (art. 25<sup>bis</sup> par. 8).[^130]
 
-###### Art. 34c[^130] Conclusione di trattati internazionali legati all’interoperabilità tra i sistemi d’informazione Schengen/Dublino
+###### Art. 34c[^131] Conclusione di trattati internazionali legati all’interoperabilità tra i sistemi d’informazione Schengen/Dublino
 
 <sup>1</sup>
 
-La SEM ha la competenza di concludere trattati internazionali in vista del recepimento di atti di esecuzione della Commissione europea relativi ai regolamenti (UE) 2019/817[^131] e (UE) 2019/818[^132], sempreché questi trattati internazionali siano di portata limitata ai sensi dell’articolo 7*a* LOGA[^133] e gli atti di esecuzione siano emanati sulla base degli articoli e paragrafi seguenti dei regolamenti (UE) 2019/817 e (UE) 2019/818 e riguardino gli ambiti seguenti:
+La SEM ha la competenza di concludere trattati internazionali in vista del recepimento di atti di esecuzione della Commissione europea relativi ai regolamenti (UE) 2019/817[^132] e (UE) 2019/818[^133], sempreché questi trattati internazionali siano di portata limitata ai sensi dell’articolo 7*a* LOGA[^134] e gli atti di esecuzione siano emanati sulla base degli articoli e paragrafi seguenti dei regolamenti (UE) 2019/817 e (UE) 2019/818 e riguardino gli ambiti seguenti:
 
 - a. un modulo volto a informare la persona interessata della presenza di un collegamento rosso tra due o più sistemi d’informazione Schengen/Dublino (art. 32 par. 5 dei regolamenti [UE] 2019/817 e [UE] 2019/818);
 - b. un modulo volto a informare la persona interessata della presenza di un collegamento bianco tra due o più sistemi d’informazione Schengen/Dublino (art. 33 par. 6 dei regolamenti [UE] 2019/817 e [UE] 2019/818;
-- c.[^134] i dettagli delle procedure e dei meccanismi automatizzati di controllo della qualità dei dati, gli indicatori comuni della qualità dei dati e le norme minime di qualità per conservare i dati nel SIS, nell’Eurodac, nell’ECRIS-TCN, nel BMS e nel CIR, in particolare per quanto riguarda i dati biometrici (art. 37 par. 4);
-- d.[^135] l’istituzione e lo sviluppo di un formato universale dei messaggi per definire le norme relative a determinati elementi relativi al contenuto dello scambio di informazioni transfrontaliero tra i sistemi di informazione, le autorità e/o le organizzazioni (art. 38 par. 3).
+- c.[^135] i dettagli delle procedure e dei meccanismi automatizzati di controllo della qualità dei dati, gli indicatori comuni della qualità dei dati e le norme minime di qualità per conservare i dati nel SIS, nell’Eurodac, nell’ECRIS-TCN, nel BMS e nel CIR, in particolare per quanto riguarda i dati biometrici (art. 37 par. 4);
+- d.[^136] l’istituzione e lo sviluppo di un formato universale dei messaggi per definire le norme relative a determinati elementi relativi al contenuto dello scambio di informazioni transfrontaliero tra i sistemi di informazione, le autorità e/o le organizzazioni (art. 38 par. 3).
 
 <sup>2</sup>
 
@@ -575,22 +575,22 @@ La SEM ha la competenza di concludere trattati internazionali in vista del recep
 - a. le procedure per determinare i casi in cui è possibile considerare che i dati di identità sono identici o simili (art. 28 par. 5 dei regolamenti [UE] 2019/817 e [UE] 2019/818);
 - b. i dettagli relativi al portale web per l’esercizio dei diritti di accesso ai dati personali, nonché di rettifica, cancellazione o limitazione del trattamento di tali dati (art. 49 par. 6 dei regolamenti [UE] 2019/817 e [UE] 2019/818).
 
-###### Art. 34d[^136] Conclusione di trattati internazionali legati al modello uniforme dei visti e dei permessi di soggiorno per cittadini di Stati terzi
+###### Art. 34d[^137] Conclusione di trattati internazionali legati al modello uniforme dei visti e dei permessi di soggiorno per cittadini di Stati terzi
 
-<sup>1</sup> La SEM ha la competenza di concludere trattati internazionali in vista del recepimento di atti di esecuzione della Commissione europea relativi al regolamento (CE) n. 1683/95[^137], sempreché questi trattati internazionali siano di portata limitata ai sensi dell’articolo 7*a* LOGA[^138] e sempreché gli atti di esecuzione siano emanati sulla base dell’articolo 2 del regolamento (CE) n. 1683/95 e stabiliscano prescrizioni tecniche per il modello uniforme dei visti o stabiliscano il carattere segreto di tali prescrizioni.[^139]
+<sup>1</sup> La SEM ha la competenza di concludere trattati internazionali in vista del recepimento di atti di esecuzione della Commissione europea relativi al regolamento (CE) n. 1683/95[^138], sempreché questi trattati internazionali siano di portata limitata ai sensi dell’articolo 7*a* LOGA[^139] e sempreché gli atti di esecuzione siano emanati sulla base dell’articolo 2 del regolamento (CE) n. 1683/95 e stabiliscano prescrizioni tecniche per il modello uniforme dei visti o stabiliscano il carattere segreto di tali prescrizioni.[^140]
 
 <sup>2</sup>
 
-La SEM ha la competenza di concludere trattati internazionali in vista del recepimento di atti di esecuzione della Commissione europea relativi al regolamento (CE) n. 1030/2002[^140], sempreché questi trattati internazionali siano di portata limitata ai sensi dell’articolo 7*a* LOGA e sempreché gli atti di esecuzione siano emanati sulla base degli articoli seguenti del regolamento (CE) n. 1030/2002 e riguardino gli ambiti seguenti:
+La SEM ha la competenza di concludere trattati internazionali in vista del recepimento di atti di esecuzione della Commissione europea relativi al regolamento (CE) n. 1030/2002[^141], sempreché questi trattati internazionali siano di portata limitata ai sensi dell’articolo 7*a* LOGA e sempreché gli atti di esecuzione siano emanati sulla base degli articoli seguenti del regolamento (CE) n. 1030/2002 e riguardino gli ambiti seguenti:
 
 - a. prescrizioni tecniche per il modello uniforme dei permessi di soggiorno per cittadini di Paesi terzi (art. 2 e 3);
 - b. prescrizioni tecniche per il rilevamento dei dati biometrici (art. 4*b*).
 
-###### Art. 34e[^141] Conclusione di trattati internazionali legati al sistema centrale d’informazione visti
+###### Art. 34e[^142] Conclusione di trattati internazionali legati al sistema centrale d’informazione visti
 
 <sup>1</sup>
 
-La SEM ha la competenza di concludere trattati internazionali in vista del recepimento di atti di esecuzione della Commissione europea relativi al regolamento (CE) n. 767/2008[^142], sempreché gli atti di esecuzione siano emanati sulla base degli articoli e paragrafi seguenti del regolamento (CE) n. 767/2008 e sempreché i trattati internazionali siano di portata limitata ai sensi dell’articolo 7*a* LOGA[^143] e riguardino gli ambiti seguenti:
+La SEM ha la competenza di concludere trattati internazionali in vista del recepimento di atti di esecuzione della Commissione europea relativi al regolamento (CE) n. 767/2008[^143], sempreché gli atti di esecuzione siano emanati sulla base degli articoli e paragrafi seguenti del regolamento (CE) n. 767/2008 e sempreché i trattati internazionali siano di portata limitata ai sensi dell’articolo 7*a* LOGA[^144] e riguardino gli ambiti seguenti:
 
 - a. la definizione di norme dettagliate sulla gestione della funzionalità per la gestione centralizzata dell’elenco dei documenti di viaggio riconosciuti e della comunicazione del riconoscimento o del non riconoscimento dei documenti di viaggio figuranti nell’elenco (art. 5<sup>bis</sup> par. 3);
 - b. la definizione di norme dettagliate sulla gestione della funzionalità per la gestione centralizzata dell’elenco delle autorità con accesso al sistema centrale d’informazione visti (C-VIS) (art. 6 par. 5);
@@ -598,8 +598,8 @@ La SEM ha la competenza di concludere trattati internazionali in vista del recep
 - d. la definizione e lo sviluppo del meccanismo e delle procedure per lo svolgimento di controlli di qualità nonché di requisiti appropriati relativi alla conformità qualitativa dei dati inseriti nel C-VIS (art. 29 par. 2<sup>bis</sup>);
 - e. la definizione delle specifiche di tali norme di qualità per la registrazione dei dati inseriti nel C-VIS (art. 29<sup>bis</sup> par. 3);
 - f. la definizione delle misure necessarie per lo sviluppo del C-VIS, delle interfacce nazionali in ciascuno Stato membro e dell’infrastruttura di comunicazione tra il C-VIS e le interfacce (art. 45 par. 1);
-- g.[^144] la definizione delle misure necessarie alla realizzazione tecnica delle funzionalità del C-VIS (art. 45 par. 2 lett. a–f);
-- g<sup>bis</sup>.[^145] la definizione delle misure necessarie alla realizzazione tecnica delle funzionalità della piattaforma dell’UE per le domande di visto, al suo utilizzo, ai formati dei documenti o dati personali da fornire e alle norme relative al trattamento dei dati (art. 45 par. 2 lett. g–r);
+- g.[^145] la definizione delle misure necessarie alla realizzazione tecnica delle funzionalità del C-VIS (art. 45 par. 2 lett. a–f);
+- g<sup>bis</sup>.[^146] la definizione delle misure necessarie alla realizzazione tecnica delle funzionalità della piattaforma dell’UE per le domande di visto, al suo utilizzo, ai formati dei documenti o dati personali da fornire e alle norme relative al trattamento dei dati (art. 45 par. 2 lett. g–r);
 - h. la definizione delle specifiche tecniche per la qualità, la risoluzione e l’uso delle impronte digitali e dell’immagine del volto ai fini delle verifiche biometriche e dell’identificazione nel C-VIS (art. 45 par. 3);
 - i. la definizione di norme dettagliate concernenti le condizioni per il funzionamento del portale per i vettori nonché la protezione dei dati e le norme di sicurezza applicabili (art. 45<sup>quater</sup> par. 3);
 - j. la definizione del metodo di autenticazione per i vettori (art. 45<sup>quater</sup> par. 5);
@@ -610,39 +610,39 @@ La SEM ha la competenza di concludere trattati internazionali in vista del recep
 
 Ha la competenza di concludere trattati internazionali in vista del recepimento di atti delegati della Commissione europea relativi al regolamento (CE) n. 767/2008, sempreché gli atti delegati siano emanati sulla base degli articoli e paragrafi seguenti del regolamento (CE) n. 767/2008 e sempreché i trattati internazionali siano di portata limitata ai sensi dell’articolo 7*a* LOGA e riguardino gli ambiti seguenti:
 
-- a.[^146] la definizione di un modulo di domanda semplificato nella piattaforma dell’UE per le domande di visto, da utilizzare nelle procedure per la conferma del visto valido in un nuovo documento di viaggio o per la proroga del visto (art. 7<sup>ter</sup> par. 7);
-- a<sup>bis</sup>.[^147] l’elaborazione dell’elenco predefinito di occupazioni (art. 9 par. 3);
+- a.[^147] la definizione di un modulo di domanda semplificato nella piattaforma dell’UE per le domande di visto, da utilizzare nelle procedure per la conferma del visto valido in un nuovo documento di viaggio o per la proroga del visto (art. 7<sup>ter</sup> par. 7);
+- a<sup>bis</sup>.[^148] l’elaborazione dell’elenco predefinito di occupazioni (art. 9 par. 3);
 - b. la definizione esatta dei rischi per la sicurezza, di immigrazione illegale o l’alto rischio epidemico (art. 9<sup>undecies</sup> par. 2);
 - c. la predisposizione di un manuale che definisca le procedure e le norme necessarie per interrogazioni, verifiche e valutazioni nel quadro dell’interoperabilità dei sistemi d’informazione (art. 9<sup>nonies</sup> par. 2 e 22<sup>ter</sup> par. 18).
 
-###### Art. 34f[^148] Conclusione di trattati internazionali legati al Fondo di sostegno finanziario per la gestione delle frontiere e la politica dei visti
+###### Art. 34f[^149] Conclusione di trattati internazionali legati al Fondo di sostegno finanziario per la gestione delle frontiere e la politica dei visti
 
-<sup>1</sup> La SEM ha la competenza di concludere trattati internazionali in vista del recepimento di atti di esecuzione della Commissione europea relativi al regolamento (UE) 2021/1148[^149], sempreché gli atti di esecuzione stabiliscano il modello per il bilancio annuale e siano stati adottati sulla base dell’articolo 29 paragrafo 5 del regolamento (UE) 2021/1148 e sempreché i trattati internazionali siano di portata limitata ai sensi dell’articolo 7*a* LOGA[^150].
+<sup>1</sup> La SEM ha la competenza di concludere trattati internazionali in vista del recepimento di atti di esecuzione della Commissione europea relativi al regolamento (UE) 2021/1148[^150], sempreché gli atti di esecuzione stabiliscano il modello per il bilancio annuale e siano stati adottati sulla base dell’articolo 29 paragrafo 5 del regolamento (UE) 2021/1148 e sempreché i trattati internazionali siano di portata limitata ai sensi dell’articolo 7*a* LOGA[^151].
 
 <sup>2</sup> Ha la competenza di concludere trattati internazionali in vista del recepimento di atti delegati della Commissione europea relativi al regolamento (UE) 2021/1148, sempreché gli atti delegati siano stati adottati sulla base dell’articolo 31 paragrafo 2 del regolamento (UE) 2021/1148 e sempreché i trattati internazionali siano di portata limitata ai sensi dell’articolo 7*a* LOGA.
 
 <sup>3</sup>
 
-Ha la competenza di concludere trattati internazionali concernenti gli atti di esecuzione della Commissione europea relativi al regolamento (UE) 2021/1060[^151], sempreché gli atti di esecuzione siano emanati sulla base degli articoli e paragrafi seguenti del regolamento (UE) 2021/1060 e sempreché i trattati internazionali siano di portata limitata ai sensi dell’articolo 7*a* LOGA e riguardino gli ambiti seguenti:
+Ha la competenza di concludere trattati internazionali concernenti gli atti di esecuzione della Commissione europea relativi al regolamento (UE) 2021/1060[^152], sempreché gli atti di esecuzione siano emanati sulla base degli articoli e paragrafi seguenti del regolamento (UE) 2021/1060 e sempreché i trattati internazionali siano di portata limitata ai sensi dell’articolo 7*a* LOGA e riguardino gli ambiti seguenti:
 
 - a. l’approvazione dei programmi nazionali (art. 23 par. 4);
 - b. l’assunzione di decisioni sulle rettifiche finanziarie (art. 104 par. 4).
 
 <sup>4</sup> Ha la competenza di concludere trattati internazionali in vista del recepimento di atti delegati della Commissione europea relativi al regolamento (UE) 2021/1060, sempreché gli atti delegati siano stati adottati sulla base dell’articolo 114 paragrafo 2 del regolamento (UE) 2021/1060 e sempreché i trattati internazionali siano di portata limitata ai sensi dell’articolo 7*a* LOGA.
 
-###### Art. 34g[^152] Conclusione di trattati internazionali legati alla decisione n. 1105/2011/UE
+###### Art. 34g[^153] Conclusione di trattati internazionali legati alla decisione n. 1105/2011/UE
 
-La SEM ha la competenza di concludere trattati internazionali in vista del recepimento di atti di esecuzione della Commissione europea che riguardano l’allestimento o l’aggiornamento dell’elenco dei documenti di viaggio con i quali è consentito attraversare le frontiere esterne e sono emanati sulla base della decisione n. 1105/2011/UE[^153], sempreché questi trattati internazionali siano di portata limitata ai sensi dell’articolo 7*a* LOGA[^154].
+La SEM ha la competenza di concludere trattati internazionali in vista del recepimento di atti di esecuzione della Commissione europea che riguardano l’allestimento o l’aggiornamento dell’elenco dei documenti di viaggio con i quali è consentito attraversare le frontiere esterne e sono emanati sulla base della decisione n. 1105/2011/UE[^154], sempreché questi trattati internazionali siano di portata limitata ai sensi dell’articolo 7*a* LOGA[^155].
 
-###### Art 34h[^155] Conclusione di trattati internazionali legati al regolamento (CE) n. 694/2003
+###### Art 34h[^156] Conclusione di trattati internazionali legati al regolamento (CE) n. 694/2003
 
-La SEM ha la competenza di concludere trattati internazionali in vista del recepimento di atti di esecuzione della Commissione europea relativi al regolamento (CE) n. 694/2003[^156], sempreché questi trattati internazionali siano di portata limitata ai sensi dell*’*articolo 7*a* LOGA[^157] e sempreché gli atti di esecuzione siano emanati sulla base dell*’*articolo 2 del regolamento (CE) n. 694/2003 e stabiliscano prescrizioni tecniche per il modello uniforme di documento di transito agevolato e di documento di transito ferroviario agevolato o stabiliscano il carattere segreto di tali prescrizioni.
+La SEM ha la competenza di concludere trattati internazionali in vista del recepimento di atti di esecuzione della Commissione europea relativi al regolamento (CE) n. 694/2003[^157], sempreché questi trattati internazionali siano di portata limitata ai sensi dell*’*articolo 7*a* LOGA[^158] e sempreché gli atti di esecuzione siano emanati sulla base dell*’*articolo 2 del regolamento (CE) n. 694/2003 e stabiliscano prescrizioni tecniche per il modello uniforme di documento di transito agevolato e di documento di transito ferroviario agevolato o stabiliscano il carattere segreto di tali prescrizioni.
 
-###### Art. 34i[^158] Conclusione di trattati internazionali legati al regolamento (UE) 2016/399
+###### Art. 34i[^159] Conclusione di trattati internazionali legati al regolamento (UE) 2016/399
 
 <sup>1</sup>
 
-La SEM ha la competenza di concludere trattati internazionali in vista del recepimento di atti di esecuzione della Commissione europea relativi al regolamento (UE) 2016/399[^159], sempreché tali trattati internazionali siano di portata limitata ai sensi dell’articolo 7*a* LOGA[^160] e sempreché gli atti di esecuzione siano emanati sulla base degli articoli e paragrafi seguenti del regolamento (UE) 2016/399 e riguardino gli ambiti seguenti:
+La SEM ha la competenza di concludere trattati internazionali in vista del recepimento di atti di esecuzione della Commissione europea relativi al regolamento (UE) 2016/399[^160], sempreché tali trattati internazionali siano di portata limitata ai sensi dell’articolo 7*a* LOGA[^161] e sempreché gli atti di esecuzione siano emanati sulla base degli articoli e paragrafi seguenti del regolamento (UE) 2016/399 e riguardino gli ambiti seguenti:
 
 - a. il modello per la notifica sul ripristino temporaneo dei controlli di frontiera alle frontiere interne (art. 27 par. 6);
 - b. il modello uniforme di relazione sul ripristino dei controlli di frontiera alle frontiere interne (art. 33 par. 4).
@@ -655,18 +655,18 @@ Ha la competenza di concludere trattati internazionali in vista del recepimento 
 - b. modifiche degli Allegati III, IV e VIII del regolamento (UE) 2016/399 (art. 36 par. 1);
 - c. integrazioni di categorie di persone autorizzate a effettuare viaggi essenziali nell’Allegato XI Parte B del regolamento (UE) 2016/399 (art. 36 par. 2).
 
-###### Art. 34j[^161] Conclusione di trattati internazionali legati al regolamento (UE) 2024/1356
+###### Art. 34j[^162] Conclusione di trattati internazionali legati al regolamento (UE) 2024/1356
 
-La SEM ha la competenza di concludere trattati internazionali in vista del recepimento di atti di esecuzione della Commissione europea relativi al regolamento (UE) 2024/1356[^162], sempreché tali trattati internazionali siano di portata limitata ai sensi dell’articolo 7*a* LOGA[^163] e sempreché gli atti di esecuzione siano emanati sulla base degli articoli e paragrafi seguenti del regolamento (UE) 2024/1356 e riguardino gli ambiti seguenti:
+La SEM ha la competenza di concludere trattati internazionali in vista del recepimento di atti di esecuzione della Commissione europea relativi al regolamento (UE) 2024/1356[^163], sempreché tali trattati internazionali siano di portata limitata ai sensi dell’articolo 7*a* LOGA[^164] e sempreché gli atti di esecuzione siano emanati sulla base degli articoli e paragrafi seguenti del regolamento (UE) 2024/1356 e riguardino gli ambiti seguenti:
 
 - a. la procedura del controllo di sicurezza e le specifiche dettagliate per l’estrazione dei dati dei sistemi d’informazione dell’UE (art. 15 par. 5);
 - b. la procedura di cooperazione tra le autorità responsabili per lo svolgimento degli accertamenti, gli uffici centrali nazionali di Interpol e le unità nazionali Europol, rispettivamente, per determinare la minaccia per la sicurezza interna (art. 16 par. 8).
 
-###### Art. 34k[^164] Conclusione di trattati internazionali legati al regolamento (UE) 2025/12
+###### Art. 34k[^165] Conclusione di trattati internazionali legati al regolamento (UE) 2025/12
 
 <sup>1</sup>
 
-La SEM ha la competenza di concludere trattati internazionali in vista del recepimento di atti di esecuzione della Commissione europea relativi al regolamento (UE) 2025/12[^165], sempreché tali trattati internazionali siano di portata limitata ai sensi dell’articolo 7*a* LOGA[^166] e sempreché gli atti di esecuzione siano emanati sulla base degli articoli e paragrafi seguenti del regolamento (UE) 2025/12 e definiscano quanto segue:
+La SEM ha la competenza di concludere trattati internazionali in vista del recepimento di atti di esecuzione della Commissione europea relativi al regolamento (UE) 2025/12[^166], sempreché tali trattati internazionali siano di portata limitata ai sensi dell’articolo 7*a* LOGA[^167] e sempreché gli atti di esecuzione siano emanati sulla base degli articoli e paragrafi seguenti del regolamento (UE) 2025/12 e definiscano quanto segue:
 
 - a. le norme tecniche e procedurali relative alle verifiche del formato e della trasmissione dei dati nonché agli avvisi corrispondenti (art. 13 par. 4);
 - b. le norme tecniche e procedurali relative alla trasmissione delle informazioni anticipate sui passeggeri (dati API) dal router, comprese le prescrizioni relative alla sicurezza dei dati (art. 14 par. 5);
@@ -716,7 +716,7 @@ Il DFAE ha la competenza di autorizzare o rifiutare l’entrata in Svizzera dell
 
 - a. persone che, in ragione della loro posizione politica, sono suscettibili di influire sulle relazioni internazionali della Svizzera;
 - b. titolari di un passaporto diplomatico, di servizio o speciale che entrano o transitano in Svizzera;
-- c. persone che godono di privilegi e immunità in virtù del diritto internazionale o conformemente all’articolo 2 capoverso 2 della legge del 22 giugno 2007[^167] sullo Stato ospite.
+- c. persone che godono di privilegi e immunità in virtù del diritto internazionale o conformemente all’articolo 2 capoverso 2 della legge del 22 giugno 2007[^168] sullo Stato ospite.
 
 <sup>2</sup> È competente per le proroghe dei visti per soggiorni di breve durata e di transito aeroportuale rilasciati in virtù del capoverso 1. Questa competenza può essere delegata ai Cantoni.
 
@@ -733,11 +733,11 @@ Alle autorità cantonali di migrazione compete:
 - a. rilasciare un visto per un soggiorno di breve durata successivo a un soggiorno di lunga durata in Svizzera; e
 - b. prorogare i visti per soggiorni di breve durata a nome della SEM e del DFAE.
 
-###### Art. 39a[^168] Delega di compiti nel quadro della procedura del visto
+###### Art. 39a[^169] Delega di compiti nel quadro della procedura del visto
 
 <sup>1</sup> Il DFAE e la SEM si accertano che la delega di compiti in virtù dell’articolo 98*b* LStrI sia limitata a prestatori di servizi esterni che garantiscono un livello adeguato di protezione dei dati.
 
-<sup>2</sup> Il DFAE conclude una convenzione con i prestatori di servizi incaricati di svolgere compiti nel quadro della procedura del visto, conformemente all’articolo 43 paragrafo 2 e all’allegato X del codice dei visti[^169].
+<sup>2</sup> Il DFAE conclude una convenzione con i prestatori di servizi incaricati di svolgere compiti nel quadro della procedura del visto, conformemente all’articolo 43 paragrafo 2 e all’allegato X del codice dei visti[^170].
 
 <sup>3</sup>
 
@@ -775,25 +775,25 @@ Il DFAE e la SEM sottopongono per parere la domanda di persone che possono pregi
 - d. alle autorità cantonali in materia di migrazione;
 - e. al Servizio delle attività informative della Confederazione.
 
-<sup>2</sup> Se uno Stato Schengen richiede una consultazione (art. 22 del codice dei visti[^170]), la competente rappresentanza all’estero trasmette la domanda di visto alla SEM. Questa provvede alla trasmissione all’autorità estera competente. La procedura è retta dall’articolo 22 del codice dei visti.
+<sup>2</sup> Se uno Stato Schengen richiede una consultazione (art. 22 del codice dei visti[^171]), la competente rappresentanza all’estero trasmette la domanda di visto alla SEM. Questa provvede alla trasmissione all’autorità estera competente. La procedura è retta dall’articolo 22 del codice dei visti.
 
 <sup>3</sup> Nei casi previsti dagli articoli 31 e 34 del codice dei visti, la SEM informa gli altri Stati Schengen.
 
 ###### Art. 42 Rappresentanza nella procedura di rilascio del visto
 
-<sup>1</sup> La rappresentanza nella procedura di rilascio del visto fra le rappresentanze all’estero degli Stati Schengen è retta dagli articoli 5 paragrafo 4 e 8 del codice dei visti[^171]. Sono fatti salvi accordi bilaterali specifici.
+<sup>1</sup> La rappresentanza nella procedura di rilascio del visto fra le rappresentanze all’estero degli Stati Schengen è retta dagli articoli 5 paragrafo 4 e 8 del codice dei visti[^172]. Sono fatti salvi accordi bilaterali specifici.
 
 <sup>2</sup> D’intesa con il DFGP, il DFAE può concludere con gli Stati Schengen accordi di rappresentanza per la procedura di rilascio del visto. Al riguardo tiene conto degli impegni internazionali, nonché del complesso delle relazioni della Svizzera con gli Stati in questione.
 
 ###### Art. 43 Collaborazione consolare in loco
 
-La collaborazione fra le rappresentanze all’estero degli Stati Schengen nella procedura di rilascio del visto è retta dall’articolo 48 del codice dei visti[^172].
+La collaborazione fra le rappresentanze all’estero degli Stati Schengen nella procedura di rilascio del visto è retta dall’articolo 48 del codice dei visti[^173].
 
 ###### Art. 44 Collaborazione fra le autorità svizzere
 
 Le autorità federali e cantonali preposte all’esecuzione delle disposizioni sull’entrata lavorano in stretto contatto tra di loro.
 
-# Sezione 9:[^173] Controllo di frontiera automatizzato negli aeroporti
+# Sezione 9:[^174] Controllo di frontiera automatizzato negli aeroporti
 
 ###### Art. 45
 
@@ -920,7 +920,7 @@ D’intesa con le autorità svizzere di controllo alla frontiera, può concluder
 
 ###### Art. 67 Soggiorno di breve durata e transito aeroportuale
 
-<sup>1</sup> Le decisioni di rifiuto, annullamento e revoca di un visto per soggiorni di breve durata o di transito aeroportuale sono emanate a nome della SEM (art. 35) o del DFAE (art. 38) mediante il modulo standard di cui all’allegato VI del codice dei visti<sup>[^174]</sup>.
+<sup>1</sup> Le decisioni di rifiuto, annullamento e revoca di un visto per soggiorni di breve durata o di transito aeroportuale sono emanate a nome della SEM (art. 35) o del DFAE (art. 38) mediante il modulo standard di cui all’allegato VI del codice dei visti<sup>[^175]</sup>.
 
 <sup>2</sup> Se a uno straniero viene negata l’entrata in Svizzera all’aeroporto, la SEM emana una decisione impugnabile conformemente all’articolo 65 capoverso 2 LStrI.
 
@@ -936,11 +936,11 @@ D’intesa con le autorità svizzere di controllo alla frontiera, può concluder
 
 ###### Art. 69 Abrogazione e modifica di altri atti normativi
 
-<sup>1</sup> L’ordinanza del 22 ottobre 2008<sup>[^175]</sup> concernente l’entrata e il rilascio del visto è abrogata.
+<sup>1</sup> L’ordinanza del 22 ottobre 2008<sup>[^176]</sup> concernente l’entrata e il rilascio del visto è abrogata.
 
 <sup>2</sup> Gli atti normativi qui appresso sono modificati come segue:
 
-...[^176]
+...[^177]
 
 ###### Art. 70 Disposizione transitoria
 
@@ -958,12 +958,12 @@ Allegato 1
 
 Gli accordi di associazione a Schengen comprendono gli accordi seguenti:
 
-- a. Accordo del 26 ottobre 2004[^177] tra la Confederazione Svizzera, l’Unione europea e la Comunità europea, riguardante l’associazione della Svizzera all’attuazione, all’applicazione e allo sviluppo dell’acquis di Schengen;
-- b. Accordo del 26 ottobre 2004[^178] sotto forma di scambio di lettere tra il Consiglio dell’Unione europea e la Confederazione Svizzera concernente i comitati che assistono la Commissione europea nell’esercizio dei suoi poteri esecutivi;
-- c. Convenzione del 22 settembre 2011[^179] tra l’Unione europea e la Repubblica d’Islanda, il Principato del Liechtenstein, il Regno di Norvegia e la Confederazione Svizzera sulla partecipazione di tali Stati ai lavori dei comitati che assistono la Commissione europea nell’esercizio dei suoi poteri esecutivi per quanto riguarda l’attuazione, l’applicazione e lo sviluppo dell’acquis di Schengen;
-- d. Accordo del 17 dicembre 2004[^180] tra la Confederazione Svizzera, la Repubblica d’Islanda e il Regno di Norvegia sull’attuazione, l’applicazione e lo sviluppo dell’acquis di Schengen nonché sui criteri e i meccanismi per determinare lo Stato competente per l’esame di una domanda di asilo presentata in Svizzera, in Islanda o in Norvegia;
-- e. Accordo del 28 aprile 2005[^181] tra la Confederazione Svizzera e il Regno di Danimarca sull’attuazione, l’applicazione e lo sviluppo delle parti dell’acquis di Schengen basate sulle disposizioni del titolo IV del Trattato che istituisce la Comunità europea;
-- f. Protocollo del 28 febbraio 2008[^182] tra la Confederazione Svizzera, l’Unione europea, la Comunità europea e il Principato del Liechtenstein sull’adesione del Principato del Liechtenstein all’accordo tra la Confederazione Svizzera, l’Unione europea e la Comunità europea, riguardante l’associazione della Confederazione Svizzera all’attuazione, all’applicazione e allo sviluppo dell’acquis di Schengen.
+- a. Accordo del 26 ottobre 2004[^178] tra la Confederazione Svizzera, l’Unione europea e la Comunità europea, riguardante l’associazione della Svizzera all’attuazione, all’applicazione e allo sviluppo dell’acquis di Schengen;
+- b. Accordo del 26 ottobre 2004[^179] sotto forma di scambio di lettere tra il Consiglio dell’Unione europea e la Confederazione Svizzera concernente i comitati che assistono la Commissione europea nell’esercizio dei suoi poteri esecutivi;
+- c. Convenzione del 22 settembre 2011[^180] tra l’Unione europea e la Repubblica d’Islanda, il Principato del Liechtenstein, il Regno di Norvegia e la Confederazione Svizzera sulla partecipazione di tali Stati ai lavori dei comitati che assistono la Commissione europea nell’esercizio dei suoi poteri esecutivi per quanto riguarda l’attuazione, l’applicazione e lo sviluppo dell’acquis di Schengen;
+- d. Accordo del 17 dicembre 2004[^181] tra la Confederazione Svizzera, la Repubblica d’Islanda e il Regno di Norvegia sull’attuazione, l’applicazione e lo sviluppo dell’acquis di Schengen nonché sui criteri e i meccanismi per determinare lo Stato competente per l’esame di una domanda di asilo presentata in Svizzera, in Islanda o in Norvegia;
+- e. Accordo del 28 aprile 2005[^182] tra la Confederazione Svizzera e il Regno di Danimarca sull’attuazione, l’applicazione e lo sviluppo delle parti dell’acquis di Schengen basate sulle disposizioni del titolo IV del Trattato che istituisce la Comunità europea;
+- f. Protocollo del 28 febbraio 2008[^183] tra la Confederazione Svizzera, l’Unione europea, la Comunità europea e il Principato del Liechtenstein sull’adesione del Principato del Liechtenstein all’accordo tra la Confederazione Svizzera, l’Unione europea e la Comunità europea, riguardante l’associazione della Confederazione Svizzera all’attuazione, all’applicazione e allo sviluppo dell’acquis di Schengen.
 
 Allegato 2
 
@@ -1124,102 +1124,103 @@ Allegato 5
 [^81]: RS 143.5
 [^82]: Nuovo testo giusta la cifra I dell’O del 15 set. 2023, in vigore dal 15 ott. 2023 (RU 2023 549).
 [^83]: Nuovo testo giusta la cifra I dell’O del 15 set. 2023, in vigore dal 15 ott. 2023 (RU 2023 549).
-[^84]: RS 142.209
-[^85]: Convenzione, del 14 giu. 1985, di applicazione dell’Accordo di Schengen tra i governi degli Stati dell’Unione economica Benelux, della Repubblica federale di Germania e della Repubblica francese relativo all’eliminazione graduale dei controlli alle frontiere comuni; GU L 239 del 22.09.2000 pag. 19.
-[^86]: RS 142.201
-[^87]: Cfr. nota a piè di pagina relativa all’art. 3 cpv. 1.
-[^88]: RS 631.0
-[^89]: Nuovo testo giusta la cifra I dell’O del 10 nov. 2022, in vigore dal 1° mag. 2022 (RU 2021 733).
-[^90]: Cfr. nota a piè di pagina relativa all’art. 3 cpv. 1.
-[^91]: Introdotto dalla cifra I dell’O del 10 nov. 2022, in vigore dal 1° mag. 2022 (RU 2021 733).
-[^92]: RS 631.0
-[^93]: Cfr. nota a piè di pagina relativa all’art. 3 cpv. 1.
+[^84]: Nuovo testo giusta la cifra I dell’O del 12 dic. 2025, in vigore dal 1° feb. 2026 (RU 2025 860).
+[^85]: RS 142.209
+[^86]: Convenzione, del 14 giu. 1985, di applicazione dell’Accordo di Schengen tra i governi degli Stati dell’Unione economica Benelux, della Repubblica federale di Germania e della Repubblica francese relativo all’eliminazione graduale dei controlli alle frontiere comuni; GU L 239 del 22.09.2000 pag. 19.
+[^87]: RS 142.201
+[^88]: Cfr. nota a piè di pagina relativa all’art. 3 cpv. 1.
+[^89]: RS 631.0
+[^90]: Nuovo testo giusta la cifra I dell’O del 10 nov. 2022, in vigore dal 1° mag. 2022 (RU 2021 733).
+[^91]: Cfr. nota a piè di pagina relativa all’art. 3 cpv. 1.
+[^92]: Introdotto dalla cifra I dell’O del 10 nov. 2022, in vigore dal 1° mag. 2022 (RU 2021 733).
+[^93]: RS 631.0
 [^94]: Cfr. nota a piè di pagina relativa all’art. 3 cpv. 1.
-[^95]: Nuovo testo giusta la cifra I dell’O del 10 nov. 2022, in vigore dal 1° mag. 2022 (RU 2021 733).
-[^96]: RS 631.0
-[^97]: Nuovo testo giusta la cifra I dell’O del 10 nov. 2022, in vigore dal 1° mag. 2022 (RU 2021 733).
-[^98]: Abrogato dalla cifra I dell’O del 1° mag. 2019, con effetto dal 1° giu. 2019 (RU 2019 1435).
-[^99]: Nuovo testo giusta la cifra I dell’O del 10 nov. 2022, in vigore dal 1° mag. 2022 (RU 2021 733).
-[^100]: Nuovo testo giusta la cifra I dell’O del 15 set. 2023, in vigore dal 15 ott. 2023 (RU 2023 549).
-[^101]: Nuovo testo giusta la cifra I dell’O del 13 feb. 2019, in vigore dal 1° apr. 2019 (RU 2019 907).
-[^102]: Cfr. la nota a piè di pagina relativa all’art. 1 cpv. 4 lett. bbis.
-[^103]: RS 172.010
-[^104]: Nuovo testo giusta la cifra I dell’O del 17 dic. 2021, in vigore dal 15 gen. 2022 (RU 2021 913).
+[^95]: Cfr. nota a piè di pagina relativa all’art. 3 cpv. 1.
+[^96]: Nuovo testo giusta la cifra I dell’O del 10 nov. 2022, in vigore dal 1° mag. 2022 (RU 2021 733).
+[^97]: RS 631.0
+[^98]: Nuovo testo giusta la cifra I dell’O del 10 nov. 2022, in vigore dal 1° mag. 2022 (RU 2021 733).
+[^99]: Abrogato dalla cifra I dell’O del 1° mag. 2019, con effetto dal 1° giu. 2019 (RU 2019 1435).
+[^100]: Nuovo testo giusta la cifra I dell’O del 10 nov. 2022, in vigore dal 1° mag. 2022 (RU 2021 733).
+[^101]: Nuovo testo giusta la cifra I dell’O del 15 set. 2023, in vigore dal 15 ott. 2023 (RU 2023 549).
+[^102]: Nuovo testo giusta la cifra I dell’O del 13 feb. 2019, in vigore dal 1° apr. 2019 (RU 2019 907).
+[^103]: Cfr. la nota a piè di pagina relativa all’art. 1 cpv. 4 lett. bbis.
+[^104]: RS 172.010
 [^105]: Nuovo testo giusta la cifra I dell’O del 17 dic. 2021, in vigore dal 15 gen. 2022 (RU 2021 913).
-[^106]: Introdotta dalla cifra I dell’O del 17 dic. 2021, in vigore dal 15 gen. 2022 (RU 2021 913).
-[^107]: Nuovo testo giusta la cifra I dell’O dell’11 ago. 2021, in vigore dal 15 set. 2021 (RU 2021 503).
-[^108]: Cfr. nota a piè di pagina relativa all’art. 1 cpv. 4 lett. b.
-[^109]: Introdotto dalla cifra I dell’O del 19 dic. 2018, in vigore dal 1° feb. 2019 (RU 2019 153).
-[^110]: Cfr. nota a piè di pagina relativa all’art. 1 cpv. 4 lett. a.
-[^111]: Nuovo testo gisuta la cifra I dell’O del 19 dic. 2018, in vigore dal 1° feb. 2019 (RU 2019 153).
-[^112]: Introdotta dalla cifra I dell’O del 19 dic. 2018, in vigore dal 1° feb. 2019 (RU 2019 153).
+[^106]: Nuovo testo giusta la cifra I dell’O del 17 dic. 2021, in vigore dal 15 gen. 2022 (RU 2021 913).
+[^107]: Introdotta dalla cifra I dell’O del 17 dic. 2021, in vigore dal 15 gen. 2022 (RU 2021 913).
+[^108]: Nuovo testo giusta la cifra I dell’O dell’11 ago. 2021, in vigore dal 15 set. 2021 (RU 2021 503).
+[^109]: Cfr. nota a piè di pagina relativa all’art. 1 cpv. 4 lett. b.
+[^110]: Introdotto dalla cifra I dell’O del 19 dic. 2018, in vigore dal 1° feb. 2019 (RU 2019 153).
+[^111]: Cfr. nota a piè di pagina relativa all’art. 1 cpv. 4 lett. a.
+[^112]: Nuovo testo gisuta la cifra I dell’O del 19 dic. 2018, in vigore dal 1° feb. 2019 (RU 2019 153).
 [^113]: Introdotta dalla cifra I dell’O del 19 dic. 2018, in vigore dal 1° feb. 2019 (RU 2019 153).
 [^114]: Introdotta dalla cifra I dell’O del 19 dic. 2018, in vigore dal 1° feb. 2019 (RU 2019 153).
-[^115]: Introdotto dalla cifra I dell’O del 13 feb. 2019, in vigore dal 1° apr. 2019 (RU 2019 907).
-[^116]: Regolamento (UE) 2018/1240 del Parlamento europeo e del Consiglio, del 12 set. 2018, che istituisce un sistema europeo di informazione e autorizzazione ai viaggi (ETIAS) e che modifica i regolamenti (UE) n. 1077/2011, (UE) n. 515/2014, (UE) 2016/399, (UE) 2016/1624 e (UE) 2017/2226, versione della GU L 236 del 19.9.2018, pag. 1.
-[^117]: RS 172.010
-[^118]: Nuovo testo giusta la cifra I dell’O dell’11 ago. 2021, in vigore dal 15 set. 2021 (RU 2021 503).
-[^119]: Introdotta dalla cifra I dell’O dell’11 ago. 2021, in vigore dal 15 set. 2021 (RU 2021 503).
+[^115]: Introdotta dalla cifra I dell’O del 19 dic. 2018, in vigore dal 1° feb. 2019 (RU 2019 153).
+[^116]: Introdotto dalla cifra I dell’O del 13 feb. 2019, in vigore dal 1° apr. 2019 (RU 2019 907).
+[^117]: Regolamento (UE) 2018/1240 del Parlamento europeo e del Consiglio, del 12 set. 2018, che istituisce un sistema europeo di informazione e autorizzazione ai viaggi (ETIAS) e che modifica i regolamenti (UE) n. 1077/2011, (UE) n. 515/2014, (UE) 2016/399, (UE) 2016/1624 e (UE) 2017/2226, versione della GU L 236 del 19.9.2018, pag. 1.
+[^118]: RS 172.010
+[^119]: Nuovo testo giusta la cifra I dell’O dell’11 ago. 2021, in vigore dal 15 set. 2021 (RU 2021 503).
 [^120]: Introdotta dalla cifra I dell’O dell’11 ago. 2021, in vigore dal 15 set. 2021 (RU 2021 503).
 [^121]: Introdotta dalla cifra I dell’O dell’11 ago. 2021, in vigore dal 15 set. 2021 (RU 2021 503).
-[^122]: Introdotto dalla cifra I dell’O del 14 ago. 2019, in vigore dal 2 feb. 2020 (RU 2019 2633).
-[^123]: Cfr. nota a piè di pagina relativa all’art. 1 cpv. 4 lett. c.
-[^124]: RS 172.010
-[^125]: Nuovo testo giusta la cifra I dell’O dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2023 808).
-[^126]: Introdotta dalla cifra I dell’O del 10 apr. 2024, in vigore dal 15 mag. 2024 (RU 2024 168).
-[^127]: Nuovo testo giusta la cifra I dell’O del 26 giu. 2024, in vigore dal 1° ago. 2024 (RU 2024 345).
+[^122]: Introdotta dalla cifra I dell’O dell’11 ago. 2021, in vigore dal 15 set. 2021 (RU 2021 503).
+[^123]: Introdotto dalla cifra I dell’O del 14 ago. 2019, in vigore dal 2 feb. 2020 (RU 2019 2633).
+[^124]: Cfr. nota a piè di pagina relativa all’art. 1 cpv. 4 lett. c.
+[^125]: RS 172.010
+[^126]: Nuovo testo giusta la cifra I dell’O dell’8 dic. 2023, in vigore dal 1° feb. 2024 (RU 2023 808).
+[^127]: Introdotta dalla cifra I dell’O del 10 apr. 2024, in vigore dal 15 mag. 2024 (RU 2024 168).
 [^128]: Nuovo testo giusta la cifra I dell’O del 26 giu. 2024, in vigore dal 1° ago. 2024 (RU 2024 345).
-[^129]: Introdotto dalla cifra I dell’O del 14 feb. 2024, in vigore dal 1° mar. 2024 (RU 2024 75).
-[^130]: Introdotto dalla cifra I dell’O del 13 mag. 2020, in vigore dal 15 giu. 2020 (RU 2020 1837).
-[^131]: Cfr. nota a piè di pagina relativa all’art. 1 cpv. 4 lett. d.
-[^132]: Cfr. nota a piè di pagina relativa all’art. 1 cpv. 4 lett. e.
-[^133]: RS 172.010
-[^134]: Introdotta dalla cifra I dell’O dell’11 ago. 2021, in vigore dal 15 set. 2021 (RU 2021 503).
+[^129]: Nuovo testo giusta la cifra I dell’O del 26 giu. 2024, in vigore dal 1° ago. 2024 (RU 2024 345).
+[^130]: Introdotto dalla cifra I dell’O del 14 feb. 2024, in vigore dal 1° mar. 2024 (RU 2024 75).
+[^131]: Introdotto dalla cifra I dell’O del 13 mag. 2020, in vigore dal 15 giu. 2020 (RU 2020 1837).
+[^132]: Cfr. nota a piè di pagina relativa all’art. 1 cpv. 4 lett. d.
+[^133]: Cfr. nota a piè di pagina relativa all’art. 1 cpv. 4 lett. e.
+[^134]: RS 172.010
 [^135]: Introdotta dalla cifra I dell’O dell’11 ago. 2021, in vigore dal 15 set. 2021 (RU 2021 503).
-[^136]: Introdotto dalla cifra I dell’O del 13 mag. 2020, in vigore dal 15 giu. 2020 (RU 2020 1837).
-[^137]: Cfr. nota a piè di pagina relativa all’art. 1 cpv. 4 lett. f.
-[^138]: RS 172.010
-[^139]: Nuovo testo giusta la cifra I dell’O del 10 apr. 2024, in vigore dal 15 mag. 2024 (RU 2024 168).
-[^140]: Cfr. nota a piè di pagina relativa all’art. 1 cpv. 4 lett. g.
-[^141]: Introdotta dalla cifra I dell’O del 17 dic. 2021, in vigore dal 15 gen. 2022 (RU 2021 913).
-[^142]: Cfr. nota a piè di pagina relativa all’art. 1 cpv. 4 lett. h.
-[^143]: RS 172.010
-[^144]: Nuovo testo giusta la cifra I dell’O del 10 apr. 2024, in vigore dal 15 mag. 2024 (RU 2024 168).
-[^145]: Introdotta dalla cifra I dell’O del 10 apr. 2024, in vigore dal 15 mag. 2024 (RU 2024 168).
-[^146]: Nuovo testo giusta la cifra I dell’O del 10 apr. 2024, in vigore dal 15 mag. 2024 (RU 2024 168).
-[^147]: Introdotta dalla cifra I dell’O del 10 apr. 2024, in vigore dal 15 mag. 2024 (RU 2024 168).
-[^148]: Introdotta dalla cifra I dell’O del 17 dic. 2021, in vigore dal 15 gen. 2022 (RU 2021 913).
-[^149]: Cfr. nota a piè di pagina relativa all’art. 1 cpv. 4 lett. i.
-[^150]: RS 172.010
-[^151]: Cfr. nota a piè di pagina relativa all’art. 1 cpv. 4 lett. j.
-[^152]: Introdotto dalla cifra I dell’O del 15 set. 2023, in vigore dal 15 ott. 2023 (RU 2023 549).
-[^153]: Cfr. nota a piè di pagina relativa all’art. 1 cpv. 4 lett. k.
-[^154]: RS 172.010
-[^155]: Introdotto dalla cifra I dell’O del 10 apr. 2024, in vigore dal 15 mag. 2024 (RU 2024 168).
-[^156]: Cfr. nota a piè di pagina relativa all’art. 1 cpv. 4 lett. l.
-[^157]: RS 172.010
-[^158]: Introdotto dalla cifra I dell’O del 26 giu. 2024, in vigore dal 1° ago. 2024 (RU 2024 345).
-[^159]: Cfr. nota a piè di pagina relativa all’art. 1 cpv. 4 lett. m.
-[^160]: RS 172.010
-[^161]: Introdotto dalla cifra I dell’O del 26 feb. 2025, in vigore dal 1° apr. 2025 (RU 2025 163).
-[^162]: Cfr. nota a piè di pagina relativa all’art. 1 cpv. 4 lett. n.
-[^163]: RS 172.010
-[^164]: Introdotto dalla cifra I dell’O del 20 giu. 2025, in vigore dal 1° ago. 2025 (RU 2025 431).
-[^165]: Cfr. nota a piè di pagina relativa all’art. 1 cpv. 4 lett. o.
-[^166]: RS 172.010
-[^167]: RS 192.12
-[^168]: Introdotto dalla cifra I dell’O del 15 set. 2023, in vigore dal 15 ott. 2023 (RU 2023 549).
-[^169]: Cfr. nota a piè di pagina relativa all’art. 1 cpv. 4 lett c.
-[^170]: Cfr. nota a piè di pagina relativa all’art. 1 cpv. 4 lett. c.
+[^136]: Introdotta dalla cifra I dell’O dell’11 ago. 2021, in vigore dal 15 set. 2021 (RU 2021 503).
+[^137]: Introdotto dalla cifra I dell’O del 13 mag. 2020, in vigore dal 15 giu. 2020 (RU 2020 1837).
+[^138]: Cfr. nota a piè di pagina relativa all’art. 1 cpv. 4 lett. f.
+[^139]: RS 172.010
+[^140]: Nuovo testo giusta la cifra I dell’O del 10 apr. 2024, in vigore dal 15 mag. 2024 (RU 2024 168).
+[^141]: Cfr. nota a piè di pagina relativa all’art. 1 cpv. 4 lett. g.
+[^142]: Introdotta dalla cifra I dell’O del 17 dic. 2021, in vigore dal 15 gen. 2022 (RU 2021 913).
+[^143]: Cfr. nota a piè di pagina relativa all’art. 1 cpv. 4 lett. h.
+[^144]: RS 172.010
+[^145]: Nuovo testo giusta la cifra I dell’O del 10 apr. 2024, in vigore dal 15 mag. 2024 (RU 2024 168).
+[^146]: Introdotta dalla cifra I dell’O del 10 apr. 2024, in vigore dal 15 mag. 2024 (RU 2024 168).
+[^147]: Nuovo testo giusta la cifra I dell’O del 10 apr. 2024, in vigore dal 15 mag. 2024 (RU 2024 168).
+[^148]: Introdotta dalla cifra I dell’O del 10 apr. 2024, in vigore dal 15 mag. 2024 (RU 2024 168).
+[^149]: Introdotta dalla cifra I dell’O del 17 dic. 2021, in vigore dal 15 gen. 2022 (RU 2021 913).
+[^150]: Cfr. nota a piè di pagina relativa all’art. 1 cpv. 4 lett. i.
+[^151]: RS 172.010
+[^152]: Cfr. nota a piè di pagina relativa all’art. 1 cpv. 4 lett. j.
+[^153]: Introdotto dalla cifra I dell’O del 15 set. 2023, in vigore dal 15 ott. 2023 (RU 2023 549).
+[^154]: Cfr. nota a piè di pagina relativa all’art. 1 cpv. 4 lett. k.
+[^155]: RS 172.010
+[^156]: Introdotto dalla cifra I dell’O del 10 apr. 2024, in vigore dal 15 mag. 2024 (RU 2024 168).
+[^157]: Cfr. nota a piè di pagina relativa all’art. 1 cpv. 4 lett. l.
+[^158]: RS 172.010
+[^159]: Introdotto dalla cifra I dell’O del 26 giu. 2024, in vigore dal 1° ago. 2024 (RU 2024 345).
+[^160]: Cfr. nota a piè di pagina relativa all’art. 1 cpv. 4 lett. m.
+[^161]: RS 172.010
+[^162]: Introdotto dalla cifra I dell’O del 26 feb. 2025, in vigore dal 1° apr. 2025 (RU 2025 163).
+[^163]: Cfr. nota a piè di pagina relativa all’art. 1 cpv. 4 lett. n.
+[^164]: RS 172.010
+[^165]: Introdotto dalla cifra I dell’O del 20 giu. 2025, in vigore dal 1° ago. 2025 (RU 2025 431).
+[^166]: Cfr. nota a piè di pagina relativa all’art. 1 cpv. 4 lett. o.
+[^167]: RS 172.010
+[^168]: RS 192.12
+[^169]: Introdotto dalla cifra I dell’O del 15 set. 2023, in vigore dal 15 ott. 2023 (RU 2023 549).
+[^170]: Cfr. nota a piè di pagina relativa all’art. 1 cpv. 4 lett c.
 [^171]: Cfr. nota a piè di pagina relativa all’art. 1 cpv. 4 lett. c.
 [^172]: Cfr. nota a piè di pagina relativa all’art. 1 cpv. 4 lett. c.
-[^173]: Nuovo testo giusta la cifra I dell’O del 10 nov. 2022, in vigore dal 1° mag. 2022 (RU 2021 733).
-[^174]: Cfr. nota a piè di pagina relativa all’art. 1 cpv. 4 lett. c.
-[^175]: [RU 2008 5441, 6273 cifra III; 2009 5097, 6937 all. 4 cifra II n. 6; 2010 1205, 5763, 5767; 2011 3317; 2012 3817, 4891; 2013 2733; 2014 1393; 2015 1849 cifra I n. 2, 1867, 3035, 3723, 4237 cifra III; 2016 1283, 3721; 2017 563 cifra I n. 2, 1683, 2549, 3273]
-[^176]: Le mod. possono essere consultate alla RU 2018 3087.
-[^177]: RS 0.362.31
-[^178]: RS 0.362.1
-[^179]: RS 0.362.11
-[^180]: RS 0.362.32
-[^181]: RS 0.362.33
-[^182]: RS 0.362.311
+[^173]: Cfr. nota a piè di pagina relativa all’art. 1 cpv. 4 lett. c.
+[^174]: Nuovo testo giusta la cifra I dell’O del 10 nov. 2022, in vigore dal 1° mag. 2022 (RU 2021 733).
+[^175]: Cfr. nota a piè di pagina relativa all’art. 1 cpv. 4 lett. c.
+[^176]: [RU 2008 5441, 6273 cifra III; 2009 5097, 6937 all. 4 cifra II n. 6; 2010 1205, 5763, 5767; 2011 3317; 2012 3817, 4891; 2013 2733; 2014 1393; 2015 1849 cifra I n. 2, 1867, 3035, 3723, 4237 cifra III; 2016 1283, 3721; 2017 563 cifra I n. 2, 1683, 2549, 3273]
+[^177]: Le mod. possono essere consultate alla RU 2018 3087.
+[^178]: RS 0.362.31
+[^179]: RS 0.362.1
+[^180]: RS 0.362.11
+[^181]: RS 0.362.32
+[^182]: RS 0.362.33
+[^183]: RS 0.362.311
