@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "176.21"
 title: "Décret fixant les émoluments de l’administration cantonale"
 lang: "fr"
-version: "2026-01-01"
-source: "https://www.lexfind.ch/tolv/258211/fr"
+version: "2026-02-01"
+source: "https://www.lexfind.ch/tolv/259994/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8828"
 format: "pdf"
 ---
@@ -1049,7 +1049,6 @@ Permis de débit occasionnel, par jour
 14.
 
 …29)
-Pour les enfants et les jeunes en formation
 
 50 % du coût effectif
 10
@@ -1063,7 +1062,6 @@ Pour les enfants et les jeunes en formation
 70
 
 250
-max. 50
 
 15.40) Jeux de petite envergure
 15.1.
@@ -1137,8 +1135,8 @@ en dehors d'un inventaire officiel
 176.21
 18.4.
 
-Service de
-l’économie rurale
+Contrôle des
+finances
 
 Ordre de procéder à un inventaire
 fiscal, successoral ou public, réception
@@ -1212,23 +1210,38 @@ de poursuite
 
 30
 
-Art. 13 Le Service de l’économie rurale perçoit les émoluments suivants :
+Art. 12a47) Le Contrôle des finances perçoit les émoluments suivants :
 1.
 
-Autorisation de procéder à une
-modification de droit ou à une
-modification effective de l’ancien état
-des propriétés
+Mandat d'organe de révision ou révision
+annuelle récurrente assimilable à un
+mandat d'organe de révision (art. 13, al.
+1, et 27 de la loi sur le Contrôle des
+finances, LCFi48))
 
-100
+1 000
 
 à
 
-150
+20 000
 
 10
 
 176.21
+2.
+
+Service de
+l’économie rurale
+
+1 000
+
+à
+
+70 000
+
+Art. 13 Le Service de l’économie rurale perçoit les émoluments suivants :
+1.
+
 2.
 
 3.
@@ -1244,6 +1257,21 @@ des propriétés
 
 Service de
 l'enseignement
+
+Mandat de contrôle attribué par la
+Confédération (art. 13, al. 2, et 27
+LCFi48))
+
+Autorisation de procéder à une
+modification de droit ou à une
+modification effective de l’ancien état
+des propriétés
+
+100
+
+à
+
+150
 
 Autorisation de modifier l’affectation des
 immeubles ou de les morceler, d’aliéner
@@ -1334,11 +1362,6 @@ Art. 14 Le Service de l'enseignement perçoit les émoluments suivants :
 1.
 2.30)
 
-3.
-4.
-5.
-6.
-
 Reconnaissance d'équivalence d'un titre
 d'enseignement
 
@@ -1364,6 +1387,16 @@ Renouvellement de l'autorisation
 à
 
 500
+11
+
+176.21
+3.
+4.
+5.
+6.
+
+Office de
+l'environnement
 
 Reconnaissance des certificats et diplômes
 délivrés par une école privée
@@ -1400,12 +1433,6 @@ suivent un enseignement en milieu privé
 à
 
 500
-11
-
-176.21
-
-Office de
-l'environnement
 
 Art. 15 L'Office de l’environnement perçoit les émoluments suivants :
 1.
@@ -1458,10 +1485,6 @@ max. 1 000
 
 1.4.3 Construction industrielle et artisanale
 0)
-
-2.
-
-3.30)
 
 selon l'article 5
 
@@ -1545,6 +1568,15 @@ d'examen préalable particulier
 
 5 000
 
+12
+
+176.21
+2.
+
+3.30)
+4.
+5.30)
+
 Evaluation de plans de zones, plans spéciaux
 et plans directeurs
 2.1.
@@ -1586,14 +1618,22 @@ carrière et sablière, par 100 m3
 à
 
 10
-12
-
-176.21
-4.
-5.30)
 
 Décision relative à la mise hors service ou à la
 remise en état de citerne
+
+50
+
+à
+
+500
+
+10
+
+à
+
+750
+
 Pêche, chasse et environnement
 5.1. Permis de pêche
 Dans cette fourchette, l'émolument est
@@ -1610,19 +1650,6 @@ formation
 6.
 
 7.30)
-8.
-
-50
-
-à
-
-500
-
-10
-
-à
-
-750
 
 max. 60
 
@@ -1681,11 +1708,22 @@ législation en matière de protection des eaux
 
 500
 
+13
+
+176.21
+8.
+
 Lutte contre les dégâts dus aux hydrocarbures
 8.1.
 8.1.1.
 
 8.1.2.
+
+8.1.3.
+8.2.
+
+8.3.
+9.
 
 Utilisation de véhicules
 Taxe de base (dans la mesure où les
@@ -1697,21 +1735,6 @@ lutter contre les dégâts dus aux
 hydrocarbures, sans chauffeur
 − remorques munies du même genre
 d'équipement
-
-150
-
-165
-115
-13
-
-176.21
-
-8.1.3.
-8.2.
-
-8.3.
-9.
-
 − citernes à aspiration et citernes à
 pression
 − véhicules pour le contrôle des
@@ -1722,6 +1745,11 @@ remplacés par un montant forfaitaire)
 Indemnité supplémentaire pour les
 véhicules à moteur, par kilomètre
 
+150
+
+165
+115
+90
 45
 
 jusqu’à 3
@@ -1795,7 +1823,27 @@ Extinction d’une concession
 
 2 000
 
-100
+9.2.
+
+Octroi d’une concession
+
+9.3.
+
+Octroi d'une autorisation d'utiliser la
+force hydraulique d'eaux privées
+
+9.4.30) Octroi d'une autorisation d'utiliser une
+eau d'usage publique ou privée
+9.5.
+9.6.
+9.7.
+
+14
+
+176.21
+9.8.28) Octroi d'une concession portant sur une
+pompe à chaleur eau-eau
+10.
 
 à
 
@@ -1828,42 +1876,6 @@ relatif au pétrole et au gaz naturel
 
 40 000
 
-9.2.
-
-Octroi d’une concession
-
-9.3.
-
-Octroi d'une autorisation d'utiliser la
-force hydraulique d'eaux privées
-
-9.4.30) Octroi d'une autorisation d'utiliser une
-eau d'usage publique ou privée
-9.5.
-9.6.
-9.7.
-
-9.8.28) Octroi d'une concession portant sur une
-pompe à chaleur eau-eau
-10.
-
-90
-
-Mines
-10.1.
-10.2.
-10.3.
-
-14
-
-176.21
-10.4.
-10.5.
-
-10.6.
-
-11.
-
 Concession relative au pétrole et au gaz
 naturel
 
@@ -1872,6 +1884,19 @@ naturel
 à
 
 120 000
+
+Mines
+10.1.
+10.2.
+10.3.
+10.4.
+10.5.
+
+10.6.
+
+11.
+
+100
 
 Titulaire de permis de prospection et
 d’exploration relatif au pétrole et au gaz
@@ -1979,6 +2004,17 @@ de forêt et des tiers (art. 25, al. 4, LFOR)
 
 500
 
+16.2.
+17.
+18.
+
+15
+
+176.21
+19.
+
+20.
+
 Décision ordonnant des soins minimaux ou
 d'autres mesures préventives et curatives, en cas
 d'exécution par substitution (art. 29, al. 1, et 44, al.
@@ -1999,41 +2035,11 @@ Approbation des plans de gestion forestière (art.
 
 1 000
 
-16.2.
-17.
-18.
-19.
-
-20.
-
-21.30) Autorisation de prélèvement dans les fonds
-forestiers (art. 19 de l'ordonnance sur les forêts;
-OFOR)
-21.1.
-
-Cas simple
-
-0
-15
-
-176.21
-21.2.
-22.
-23.
-
-24.
-
-25.
-
-Cas complexe
-
-Contrôle des comptes forestiers (art. 38, al. 1,
-LFOR)
-
 50
 
 à
 
+0
 200
 
 100
@@ -2042,6 +2048,23 @@ LFOR)
 
 1 000
 
+21.30) Autorisation de prélèvement dans les fonds
+forestiers (art. 19 de l'ordonnance sur les forêts;
+OFOR)
+21.1.
+21.2.
+22.
+23.
+
+24.
+
+25.
+
+Cas simple
+Cas complexe
+
+Contrôle des comptes forestiers (art. 38, al. 1,
+LFOR)
 Autorisation, prolongation ou attestation pour la
 formation minimale à la sécurité au travail (art. 26
 OFOR)
@@ -2129,7 +2152,9 @@ selon l'article 5
 32.28) Octroi de crédits d'investissement fédéraux
 
 selon l'article 5
+16
 
+176.21
 33.28) Projet de réseau : application de l'ordonnance
 fédérale sur la qualité écologique (OQE)
 
@@ -2141,29 +2166,22 @@ simplifiée
 selon l'article 5
 
 35.28) Autres préavis
-
-100
+Service juridique
 
 à
 
 2 000
-
-16
-
-176.21
-
-Service juridique
-
-Art. 16 Le Service juridique perçoit les émoluments suivants :
-1.
-
-Renseignements juridiques
 
 30
 
 à
 
 2 000
+
+Art. 16 Le Service juridique perçoit les émoluments suivants :
+1.
+
+Renseignements juridiques
 
 2.
 
@@ -2228,6 +2246,8 @@ d'une même peine, cas de rigueur)
 12.
 Police cantonale
 
+100
+
 max. 1 500
 
 Renouvellement ou modification d'une signature
@@ -2285,6 +2305,10 @@ Rédaction d’un rapport de dénonciation
 succinct
 
 30
+17
+
+176.21
+1.4.
 
 Intervention en cas d'arrangement lors
 d’accident
@@ -2297,14 +2321,6 @@ produits stupéfiants sans accident
 (sans le test)
 
 100
-
-1.4.
-1.5.
-
-17
-
-176.21
-1.6.
 
 Intervention en cas de tapage nocturne
 ou de trouble à l'ordre public
@@ -2342,6 +2358,9 @@ par le groupe de l'identité judiciaire
 
 150
 
+1.5.
+
+1.6.
 1.7.
 
 1.10.
@@ -2365,7 +2384,6 @@ télécommunication
 1.15.
 1.1628)
 1.1728)
-2.
 
 150
 200
@@ -2410,6 +2428,11 @@ d'armes
 
 500
 
+18
+
+176.21
+2.
+
 Interventions facturées en fonction du temps
 consacré
 2.1.30)
@@ -2417,14 +2440,6 @@ Action de recherche de personnes ou de
 biens, seulement dès le 3ème jour ou en
 cas de disparition répétée
 
-60 par heure
-et par homme –
-max. 300 par jour
-et par homme
-
-18
-
-176.21
 2.2.30)
 
 Manifestation
@@ -2443,8 +2458,6 @@ b)
 2.7.
 
 2.8.
-
-2.9.30)
 
 Maintien de l'ordre à l'occasion d'une
 manifestation
@@ -2466,9 +2479,10 @@ d’office ou sur réquisition
 Travaux de laboratoire et expertises
 du groupe de l’identité judiciaire
 
-Escorte de transports spéciaux, y compris
-la préparation du trajet (indemnités
-kilométriques en sus)
+60 par heure
+et par homme –
+max. 300 par jour
+et par homme
 
 60 par heure
 et par homme –
@@ -2497,13 +2511,15 @@ max. 300 par jour
 et par homme –
 max. 400 par jour
 
-60 par heure
-et par homme –
-max. 300 par jour
-
 19
 
 176.21
+2.9.30)
+
+Escorte de transports spéciaux, y compris
+la préparation du trajet (indemnités
+kilométriques en sus)
+
 2.10.30) Autres prestations facturées en fonction
 du temps consacré
 
@@ -2520,6 +2536,9 @@ Prestations en matière de secours routier
 Taxe de base par véhicule
 3.2.
 
+60 par heure
+et par homme –
+max. 300 par jour
 60 par heure
 et par homme –
 max. 300 par jour
@@ -2562,8 +2581,6 @@ centre collecteur)
 4.1.3. Alarme de type III (privée)
 4.2.
 
-4.3.
-
 Taxe annuelle
 4.2.1. Alarme de type I (avec
 raccordement direct à la police
@@ -2571,11 +2588,6 @@ cantonale
 4.2.2. Alarme de type II (reliée à un
 centre collecteur)
 4.2.3. Alarme de type III (privée)
-Intervention provoquée par une fausse
-alarme
-4.3.1. Alarme de type I (avec
-raccordement direct à la police
-cantonale
 
 55 par heure et
 par homme
@@ -2589,12 +2601,16 @@ selon le coût effectif
 215
 0
 
-220 dès la 3ème
-fausse alarme
-
 20
 
 176.21
+4.3.
+
+Intervention provoquée par une fausse
+alarme
+4.3.1. Alarme de type I (avec
+raccordement direct à la police
+cantonale
 4.3.2.
 
 4.3.3.
@@ -2603,6 +2619,8 @@ fausse alarme
 Alarme de type II (reliée à un
 centre collecteur)
 
+220 dès la 3ème
+fausse alarme
 220 dès la 3ème
 fausse alarme
 300 dès la 1ère
@@ -2710,6 +2728,9 @@ par kilomètre
 
 5.12.
 
+21
+
+176.21
 5.15.
 
 5.16.
@@ -2727,9 +2748,7 @@ papier
 20
 − Envoi par courrier électronique
 10
-21
 
-176.21
 5.17.
 
 Taxe de pesée des véhicules
@@ -2814,9 +2833,6 @@ Art. 18 Le Service des infrastructures31) perçoit les émoluments suivants :
 2.
 
 3.
-4.
-5.
-6.
 
 Autorisation d'expropriation (permis délivrés en
 première instance, renouvelés ou transférés)
@@ -2843,33 +2859,13 @@ et des signaux, par panneau
 
 230
 
-Autorisation de placer des indicateurs de locaux
-publics
-
-150
-
-Décision en matière d'autorisation d'une réclame
-extérieure et sur la voie publique
-Autorisation de faire des fouilles dans la voie
-publique :
-a) taxe de base
-b) taxe de base liée à un opérateur de
-télécommunications
-
-150
-
-à
-
-3 000
-
-150
-300
 22
 
 176.21
-c) par m' en localité
-d) par m' hors localité
-e) par m' dans la banquette
+4.
+5.
+6.
+
 7.
 
 8.
@@ -2880,9 +2876,35 @@ e) par m' dans la banquette
 Service de la
 population
 
+Autorisation de placer des indicateurs de locaux
+publics
+Décision en matière d'autorisation d'une réclame
+extérieure et sur la voie publique
+
+150
+150
+
+à
+
+Autorisation de faire des fouilles dans la voie
+publique :
+a) taxe de base
+b) taxe de base liée à un opérateur de
+télécommunications
+c) par m' en localité
+d) par m' hors localité
+e) par m' dans la banquette
 Décision liée à une dérogation en matière de
 police de construction des routes (art. 66 et
 suivants LCER)
+
+3 000
+
+150
+300
+30
+35
+15
 
 100
 
@@ -2936,12 +2958,6 @@ Examen d'une déclaration de prise en charge
 5.28) Légalisation de signatures
 6.28) Décision de libération du droit de cité, par
 personne
-Service de la
-santé publique
-
-30
-35
-15
 
 2 000
 
@@ -2958,6 +2974,13 @@ max.
 150
 200
 
+23
+
+176.21
+
+Service de la
+santé publique
+
 Art. 20 En matière de santé publique, il est perçu les émoluments suivants :
 1.30)
 
@@ -2971,28 +2994,6 @@ en qualité de :
 1.6.
 1.7.
 1.8.
-
-Médecin
-Médecin-vétérinaire
-Médecin-dentiste
-Chiropraticien
-Sage-femme
-Pharmacien
-Droguiste
-Physiothérapeute
-
-600
-600
-600
-600
-400
-600
-400
-400
-
-23
-
-176.21
 1.9.
 1.10.
 1.11.
@@ -3007,12 +3008,47 @@ Physiothérapeute
 1.20.
 1.21.
 1.22.
+
 2.30)
 
 3.30)
 
 4.
 
+Médecin
+Médecin-vétérinaire
+Médecin-dentiste
+Chiropraticien
+Sage-femme
+Pharmacien
+Droguiste
+Physiothérapeute
+Podologue
+Opticien ou optométriste
+Infirmier
+Ergothérapeute
+Technicien-dentiste
+Logopédiste
+Diététicien
+Hygiéniste-dentaire
+Masseur médical
+Ostéopathe
+Psychomotricien ou thérapeute en
+psychomotricité
+Psychologue-psychothérapeute
+Chef de laboratoire d'analyses
+médicales
+Etablissement d'une attestation de bonne
+conduite ("certificate of good standing")
+
+600
+600
+600
+600
+400
+600
+400
+400
 400
 400
 400
@@ -3051,27 +3087,6 @@ Décision en matière d'autorisation d'exploiter30)
 
 4.3.
 4.4.
-4.5.28)
-4.6.28)
-5.
-
-Podologue
-Opticien ou optométriste
-Infirmier
-Ergothérapeute
-Technicien-dentiste
-Logopédiste
-Diététicien
-Hygiéniste-dentaire
-Masseur médical
-Ostéopathe
-Psychomotricien ou thérapeute en
-psychomotricité
-Psychologue-psychothérapeute
-Chef de laboratoire d'analyses
-médicales
-Etablissement d'une attestation de bonne
-conduite ("certificate of good standing")
 
 Une pharmacie publique ou une droguerie
 Une pharmacie privée dans le cadre d'un
@@ -3079,15 +3094,20 @@ cabinet médical (renouvellement inclus,
 sous réserve de cas particuliers)
 Une pharmacie d'établissement
 Un commerce d'optique
-Un cabinet de groupe
-Travaux d'inspection, étude de dossier,
-rédaction de rapport, par heure
 
 600
 
 450
 450
 300
+24
+
+176.21
+4.5.28) Un cabinet de groupe
+4.6.28) Travaux d'inspection, étude de dossier,
+rédaction de rapport, par heure
+5.
+
 600
 max. 250
 
@@ -3099,22 +3119,14 @@ dispositifs médicaux
 correspondance
 5.1.3. Stockage du sang ou d'autres
 produits sanguins
-
-200
-200
-200
-
-24
-
-176.21
-5.1.4.
-5.1.5.
-
-Obtention, détention et utilisation
+5.1.4. Obtention, détention et utilisation
 de stupéfiants
-Mise sur le marché de spécialités
+5.1.5. Mise sur le marché de spécialités
 de comptoir
 
+200
+200
+200
 200
 100
 
@@ -3201,7 +3213,14 @@ Fixation des tarifs au sens de la LAMal
 
 5 000
 
+450
+
+25
+
+176.21
 10.
+
+11.
 
 Emoluments prélevés en vertu de la loi sur
 l'acquisition, la mise en service, l'utilisation et le
@@ -3214,6 +3233,7 @@ service un équipement médical
 autorisation
 10.4. Mise hors service d'un équipement
 médical soumis à autorisation
+Suspension ou retrait d'une autorisation
 
 750
 600
@@ -3235,15 +3255,6 @@ médical soumis à autorisation
 à
 
 2 200
-
-450
-
-25
-
-176.21
-11.
-
-Suspension ou retrait d'une autorisation
 
 200
 
@@ -3290,6 +3301,10 @@ comprise)
 
 Autres véhicules
 1.4.
+1.5.
+
+1.6.
+1.7.
 
 Etablissement d'un permis pour véhicule de
 remplacement, valable jusqu'à 30 jours
@@ -3307,13 +3322,19 @@ véhicules de remplacement
 
 430
 
-1.7.
-
 Certificat international, par véhicule
 
 45
 
+26
+
+176.21
 1.8.
+1.9.
+
+1.10.
+
+1.11.
 
 Etablissement d'un nouveau permis de
 circulation
@@ -3335,21 +3356,10 @@ d'immatriculation :
 60
 30
 
-1.5.
-
-1.6.
-
-1.9.
-
-1.10.
-
-26
-
-176.21
-1.11.
-
 Attribution de numéros d'immatriculation
 sur demande du détenteur
+
+200
 
 1.12.
 
@@ -3365,7 +3375,6 @@ circonstances particulières
 1.14.
 1.15.
 
-200
 montant de l'enchère,
 mais
 min. 200
@@ -3424,14 +3433,19 @@ Cyclomoteurs
 Véhicules agricoles, chariots de travail et
 chariots à moteur, remorques de travail
 
+68
 68 à 272
+
+27
+
+176.21
+1.23.
 
 Contrôle partiel après renvoi et contrôle
 d'attelage
 
 34
 
-1.23.
 1.24.
 
 Modifications techniques
@@ -3449,24 +3463,20 @@ d'expertise dans le cadre d'un contrôle
 périodique, sauf dans les cas dûment
 justifiés
 
-68
-
-34 à 204
-émolument de
-l'expertise selon
-catégorie, diminué
-de ¼
-
 25
-27
-
-176.21
-1.27.
 
 Décision en matière d'autorisation
 d'expertiser à l'étranger
 
 25
+
+1.27.
+
+34 à 204
+émolument de
+l'expertise selon
+catégorie, diminué de
+¼
 
 1.28.
 
@@ -3524,8 +3534,6 @@ Plaques professionnelles et permis collectifs
 1.35.
 1.36.
 1.37.
-1.38.
-1.39.
 
 Décision de délivrance de permis de
 circulation collectif
@@ -3541,6 +3549,12 @@ Décision de refus d'octroi de permis de
 circulation collectif
 
 200
+
+28
+
+176.21
+1.38.
+1.39.
 
 Inspection et contrôle du respect des
 exigences, par heure
@@ -3566,14 +3580,6 @@ circulation collectif
 
 2. Dispositions concernant les conducteurs
 2.1.
-
-Etablissement d'un permis de conduire
-international ou traduction
-
-45
-28
-
-176.21
 2.2.
 2.3.
 
@@ -3584,6 +3590,11 @@ international ou traduction
 2.6.
 
 2.7.
+
+Etablissement d'un permis de conduire
+international ou traduction
+
+45
 
 Etablissement d'un permis de conduire
 au format carte de crédit
@@ -3647,6 +3658,9 @@ Examen théorique individuel
 
 165
 
+29
+
+176.21
 3.5.
 
 Etablissement d'un permis d'élève
@@ -3680,13 +3694,6 @@ Examen pratique de la catégorie D
 
 220
 
-3.6.
-
-3.7.
-
-29
-
-176.21
 3.10.
 
 Absence à un examen pratique sans
@@ -3702,6 +3709,10 @@ Examen pratique particulier, par heure
 Procédure d'échange sans examen d'un
 permis de conduire étranger en permis
 de conduire suisse
+
+3.6.
+
+3.7.
 
 émolument de
 l'examen selon
@@ -3757,6 +3768,10 @@ gérer une école de conduite
 
 4.3.
 
+30
+
+176.21
+
 5. Dispositions concernant les bateaux
 5.1.
 5.2.
@@ -3788,12 +3803,8 @@ bateaux
 Etablissement d'un permis de conduire
 
 71
-30
 
-176.21
 6.2.
-
-6.3.
 
 Etablissement d'un nouveau permis de
 conduire suite à une perte, un vol ou
@@ -3807,6 +3818,8 @@ permis de conduire étranger en permis
 de conduire suisse
 
 215
+
+6.3.
 
 7. Dispositions concernant les demandes de
 permis de conduire de bateaux et les
@@ -3857,6 +3870,10 @@ conducteur ou de conduire
 100 à 300
 
 8.5.
+
+31
+
+176.21
 8.6.
 8.7.
 8.8.
@@ -3886,16 +3903,13 @@ droit de conduire après un retrait de durée
 indéterminée, une renonciation, une
 annulation, un refus ou une interdiction de
 conduire
+
+100 à 400
+
 Report du délai d'exécution d'une mesure de
 retrait ou d'interdiction
 
-100 à 400
 50
-
-31
-
-176.21
-8.11.
 
 Autorisation de suivre les cours de formation
 complémentaire
@@ -3912,6 +3926,8 @@ Prolongation du délai d’attente
 
 Autres décisions en matière de mesures
 administratives
+
+8.11.
 
 max. 500
 
@@ -3966,6 +3982,10 @@ Attestations officielles diverses
 
 25
 
+32
+
+176.21
+
 10. Autorisations spéciales
 Autorisation
 unique
@@ -4007,24 +4027,6 @@ OAV)
 120
 
 200
-
-(Les émoluments fédéraux sont
-perçus en sus)
-
-10.1.
-
-10.2.
-
-32
-
-176.21
-10.3.
-
-10.4.
-
-10.5.
-
-10.6.
 
 Transfert ou emploi d'un
 véhicule spécial, immatriculé
@@ -4071,11 +4073,20 @@ par véhicule ou train routier
 
 300
 
-60
+(Les émoluments fédéraux sont
+perçus en sus)
 
-120
+10.1.
 
-200
+10.2.
+
+10.3.
+
+10.4.
+
+10.5.
+
+10.6.
 
 Transports exceptionnels dont
 les poids et dimensions
@@ -4090,11 +4101,22 @@ pour un poids total de 44 000
 pour un poids total supérieur à
 50 000 kg
 
+33
+
+176.21
+
 10.7.
 10.8.
 
 Utilisation industrielle d'un
 véhicule agricole
+
+60
+
+120
+
+200
+
 Modification d'une autorisation
 
 25
@@ -4132,20 +4154,17 @@ pour cyclomoteurs
 
 25
 
-11.5.
-
-33
-
-176.21
 12. Autorisations pour manifestations sur et hors de
 la voie publique
+
+120 à 500
+
+11.5.
 
 Service de la
 consommation
 et des affaires
 vétérinaires
-
-120 à 500
 
 Art. 2330) Le Service de la consommation et des affaires vétérinaires perçoit
 les émoluments suivants :
@@ -4168,8 +4187,6 @@ Etude de dossier, rédaction de rapport et
 décision, par heure
 
 1.3.
-
-2.
 
 max. 250
 
@@ -4206,8 +4223,12 @@ Validation d'un certificat d'exportation
 
 Préavis dans le cadre d'une demande de
 patente ou de permis
+34
+
+176.21
 − préavis sans inspection
 − préavis avec inspection
+2.
 
 60
 120
@@ -4275,19 +4296,6 @@ pareur d'onglons et de maréchal ferrant
 à
 
 250
-
-Affaires vétérinaires
-Décision en matière d'autorisations
-2.1.
-2.2.
-2.3.
-
-2.6.
-
-34
-
-176.21
-2.7.
 
 Autorisation d'organiser un marché ou une
 exposition de bétail
@@ -4387,6 +4395,23 @@ l'exportation
 
 150
 
+Affaires vétérinaires
+Décision en matière d'autorisations
+2.1.
+2.2.
+2.3.
+
+2.6.
+2.7.
+
+Préavis pour les projets de construction relatifs à
+la détention des animaux
+
+Importation/exportation
+
+35
+
+176.21
 2.18. Validation d'un certificat pour l'exportation
 
 30
@@ -4426,11 +4451,6 @@ animaux
 
 500
 
-Préavis pour les projets de construction relatifs à
-la détention des animaux
-
-Importation/exportation
-
 Contrôle des viandes
 Les émoluments perçus pour le contrôle des
 animaux avant abattage et le contrôle des viandes
@@ -4440,9 +4460,6 @@ Commerce du bétail
 de marchand de bétail
 Autres prestations
 
-35
-
-176.21
 2.23. Interventions, contrôles et inspections
 ayant donné lieu à contestation, prestations
 spéciales et autres contrôles qui ne sont
@@ -4479,6 +4496,10 @@ surveillance des droits des patients peuvent, en cas de plainte ou de
 dénonciation téméraire ou abusive, percevoir un émolument compris entre 50
 et 500 points.
 
+36
+
+176.21
+
 Emoluments liés
 à la profession
 d'avocat
@@ -4501,10 +4522,6 @@ entretiens de vérification (art. 37 et suivants de la loi concernant la profess
 d’avocat17)). Le Tribunal cantonal peut, par voie de règlement, prévoir la
 perception partielle de l'émolument lorsque l'examen ne porte que sur une
 partie des épreuves.27)
-
-36
-
-176.21
 Le Tribunal cantonal délivre le brevet d'avocat contre paiement d’un
 émolument de 200 points.26)
 3
@@ -4529,17 +4546,14 @@ Art. 27 Les dispositions du décret fixant les émoluments judiciaires relatives
 aux indemnités de témoin et de traducteur et aux honoraires d'expert
 s'appliquent par analogie.
 
+37
+
+176.21
+
 Réserve
 
 Art. 28 Sont réservés les émoluments fixés dans la législation spéciale,
 notamment :
-a)
-b)
-c)23)
-d)
-e)
-f)
-
 les émoluments du registre foncier2);
 les émoluments en matière de contrôles des habitants3);
 les émoluments en matière de protection de l'enfant et de l'adulte4);
@@ -4547,6 +4561,12 @@ les émoluments judiciaires5);
 les émoluments des notaires6);
 les émoluments en matière de documents cadastraux7).
 
+a)
+b)
+c)23)
+d)
+e)
+f)
 Disposition
 transitoire
 
@@ -4560,11 +4580,6 @@ droit en vigueur
 
 Art. 30 1 Le décret du 4 décembre 1986 fixant les émoluments de
 l'administration cantonale est abrogé.
-
-37
-
-176.21
-
 2 Les dispositions du droit en vigueur sont abrogées ou modifiées comme il
 
 suit :
@@ -4584,6 +4599,10 @@ c) décret du 11 octobre 1984 fixant les taxes perçues en matière de police
 des étrangers, abrogé;
 d) décret du 6 décembre 1978 fixant les émoluments pour la délivrance, le
 renouvellement et l'annulation des actes d'origine, abrogé;
+
+38
+
+176.21
 e) décret du 6 décembre 1978 sur les communes10) :
 Article 18
 Abrogé.
@@ -4599,10 +4618,6 @@ i) décret du 22 décembre 1988 concernant la taxation en matière d'impôts
 directs de l'Etat et des communes12) :
 Article 26, alinéa 3
 …9)
-
-38
-
-176.21
 j) décret du 24 juin 1998 concernant les taxes perçues en matière de
 patentes d'auberge, de licences d'alcool et d'autorisations de spectacle13) :
 Titre de la section 2
@@ -4619,6 +4634,10 @@ k) décret du 19 juin 1991 concernant l’assurance-responsabilité civile des
 détenteurs de cycles et de cyclomoteurs14) :
 Article 4, alinéa 2
 …9)
+
+39
+
+176.21
 Article 4, alinéa 3
 Abrogé.
 l) décret du 6 décembre 1978 sur les redevances et les émoluments dus
@@ -4633,11 +4652,6 @@ Entrée en
 vigueur
 
 Art. 31 1 Le Gouvernement fixe l'entrée en vigueur16) du présent décret.
-
-39
-
-176.21
-
 2 Il fixe l'entrée en vigueur16) de l'abrogation du décret fixant les taxes perçues
 
 en matière de police des étrangers dès que le droit fédéral règle la matière.
@@ -4666,17 +4680,26 @@ RSJU 176.331
 15) RSJU 752.461
 16) 1er janvier 2011
 17) RSJU 188.11
+2)
+
+40
+
+176.21
 18) RSJU 170.41
 19) Nouvelle teneur selon le ch. I du décret du 22 juin 2011, en vigueur depuis le 1 er janvier
+
 2012
 20) Abrogé par le ch. I du décret du 22 juin 2011, en vigueur depuis le 1 er janvier 2012
 21) Introduit par l'art. 25 de la loi du 26 octobre 2011 concernant le guichet virtuel sécurisé, en
+
 vigueur depuis le 1ermai 2012 (RSJU 170.42)
 22) Abrogé par le ch. III de la loi du 29 février 2012 portant adaptation du droit cantonal à la
+
 modification du Code civil suisse du 11 décembre 2009, en vigueur depuis le 1 er juin 2012
 23) Nouvelle teneur selon le ch. VI de la loi du 23 mai 2012 portant modification des actes
+
 législatifs liés à l'adaptation du droit cantonal au nouveau droit fédéral de la protection de
-l'enfant et de l'adulte, en vigueur depuis le 1er janvier 2013
+l'enfant et de l'adulte, en vigueur depuis le 1 er janvier 2013
 24) Introduit par l'article 7, alinéa 1, de la loi du 21 novembre 2012 concernant les nouvelles
 entreprises innovantes, en vigueur depuis le 1erfévrier 2013 (RSJU 901.6)
 25) Nouvelle teneur selon le ch. I du décret du 17 décembre 2014, en vigueur depuis le
@@ -4688,14 +4711,7 @@ entreprises innovantes, en vigueur depuis le 1erfévrier 2013 (RSJU 901.6)
 29) Abrogé par le ch. I du décret du 22 juin 2016, en vigueur depuis le 1 er janvier 2017
 30) Nouvelle teneur selon le ch. I du décret du 22 juin 2016, en vigueur depuis le 1 er janvier
 2017
-2)
-
-40
-
-176.21
-31) Nouvelle
-
-dénomination selon les articles 61 et suivants du décret d'organisation du
+31) Nouvelle dénomination selon les articles 61 et suivants du décret d'organisation du
 Gouvernement et de l'administration cantonale du 25 octobre 1990, en vigueur depuis le
 1er juillet 2013
 32) RS 812.213
@@ -4720,6 +4736,9 @@ le commerce de la pornographie (RSJU 943.1), en vigueur depuis le 1er janvier 20
 1er janvier 2026
 45) Abrogés par le ch. I du décret du 3 septembre 2025, en vigueur depuis le 1 er janvier 2026
 46) Introduit par le ch. I du décret du 3 septembre 2025, en vigueur depuis le 1 er janvier 2026
+47) Introduit par l'article 28, alinéa 3, de la loi du 29 octobre 2025 sur le Contrôle des finances
+(LCFi), en vigueur depuis le 1er février 2026 (RSJU 613)
+48) RSJU 613
 
 41
 
