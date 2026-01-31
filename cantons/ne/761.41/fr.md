@@ -3,172 +3,126 @@ jurisdiction: "NE"
 number: "761.41"
 title: "Arrêté concernant la commission administrative du service cantonal des automobiles et de la navigation"
 lang: "fr"
-version: "2026-01-01"
-source: "https://www.lexfind.ch/tolv/258647/fr"
+version: "2026-02-01"
+source: "https://rsn.ne.ch/DATA/program/books/rsne/htm/761.41.htm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10424"
-format: "pdf"
+format: "portal-html"
 ---
 
-761.41
-10
-décembre
-2014
+10 décembre 2014
 
-Arrêté
-concernant la commission administrative du service
-cantonal des automobiles et de la navigation
+Arrêté<br>concernant la commission administrative du service cantonal des automobiles et de la navigation
 
-Etat au
-1er janvier 2026
+[^1]
+
+Etat au<br>1<sup>er</sup> février 2026
 
 Le Conseil d’Etat de la République et Canton de Neuchâtel,
-vu la loi d'introduction des prescriptions fédérales sur la circulation routière (LILCR), du 1er octobre 19681);
-vu l'arrêté d'exécution de la loi d'introduction des prescriptions fédérales sur la
-circulation routière, du 4 mars 19692);
-sur la proposition du conseiller d'Etat, chef du Département du développement
-territorial et de l'environnement,
+
+vu la loi fédérale sur la circulation routière (LCR), du 19 décembre 1958[^2];
+
+vu la loi fédérale sur la navigation intérieure (LNI), du 3 octobre 1975[^3];
+
+vu la loi d'introduction des prescriptions fédérales sur la circulation routière (LI-LCR), du 1<sup>er</sup> octobre 1968[^4];
+
+vu la loi sur le service cantonal des automobiles et de la navigation (LSCAN), du 24 juin 2008[^5] ;
+
+vu l'arrêté d'exécution de la loi d'introduction des prescriptions fédérales sur la circulation routière, du 4 mars 1969[^6];
+
+vu l'arrêté désignant les départements chargés de l'application de la loi d'introduction de la législation fédérale en matière de navigation intérieure, du 7 janvier 2014[^7];
+
+sur la proposition du conseiller d'Etat, chef du Département du développement territorial et de l'environnement,
+
 arrête:
 
-TITRE PREMIER
-Organisation
-Missions
+# Titre premier Organisation
 
-Article premier 1La commission administrative du service cantonal des
-automobiles et de la navigation (ci-après: SCAN) est chargée de statuer sur les
-mesures administratives découlant de la législation fédérale ou cantonale sur la
-circulation routière.
-2
+###### Article premier[^8] Missions
 
-Elle est rattachée au Département du développement territorial et de
-l'environnement (ci-après: le département).
-Composition
+<sup>1</sup> La commission administrative du service cantonal des automobiles et de la navigation (ci-après: SCAN) peut statuer sur les mesures administratives découlant des législations fédérales ou cantonales sur la circulation routière et sur la navigation intérieure.
 
-Art. 2 La commission se compose de trois membres:
-a) le juriste du SCAN, qui fonctionne comme président et qui peut être remplacé
-par le responsable du bureau des mesures administratives du SCAN;
-b) le chef de la police de la circulation (police neuchâteloise), qui peut être
-remplacé par un officier nommé de la police neuchâteloise;
-c) l'ingénieur trafic et circulation (service des ponts et chaussées), qui peut être
-remplacé par l'inspecteur de la signalisation routière du service des ponts et
-chaussées.
+<sup>2</sup> Elle est rattachée au Département du développement territorial et de l'environnement (ci-après : le département).
 
-Attributions de la
-commission
+###### Art. 2 Composition
 
-Art. 3 La commission statue sur:
-a) le retrait du permis de conduire, l'interdiction de faire usage d'un permis de
-conduire étranger en Suisse ou de conduire un cycle ou un autre véhicule
-pour lequel aucun permis de conduire n'est exigé;
+La commission se compose de trois membres:
 
-FO 2014 No 50
-1) RSN 761.10
-2) RSN 761.100
+- a) le juriste du SCAN, qui fonctionne comme président et qui peut être remplacé par le responsable du bureau des mesures administratives du SCAN;
+- b) le chef de la police de la circulation (police neuchâteloise), qui peut être remplacé par un officier nommé de la police neuchâteloise;
+- c) l'ingénieur trafic et circulation (service des ponts et chaussées), qui peut être remplacé par l'inspecteur de la signalisation routière du service des ponts et chaussées.
 
-1
+###### Art. 3[^9] Attributions de la commission
 
-761.41
-b) les demandes de permis d'élève conducteur lorsque les conditions de l'article
-14, alinéas 2 et 3 de la loi fédérale sur la circulation routière (LCR), du 19
-décembre 19583) ne sont pas remplies;
-c) le délai d'attente (art. 15e, 16c al. 4 et 16d al. 2 LCR);
-d) le refus de délivrance d'un permis d'élève conducteur.
-Attributions du
-président
+La commission statue sur:
 
-Art. 44)
+- a) le retrait du permis de conduire, l'interdiction de faire usage d'un permis de conduire étranger en Suisse ou de conduire un cycle;
+- b) l’interdiction de circuler avec un véhicule pour lequel un permis de conduire n'est pas nécessaire;
+- c) les demandes de permis d'élève conducteur lorsque les conditions de l'article 14, alinéas 2 et 3 de la loi fédérale sur la circulation routière (LCR), du 19 décembre 1958, ne sont pas remplies;
+- d) le délai d'attente (art. 15e, 16c al. 4 et 16d al. 2 LCR);
+- e) le refus de délivrance d'un permis d'élève conducteur;
+- f) toutes les autres mesures administratives prévues par le droit fédéral.
 
-1
+###### Art. 4[^10] Attributions du président
 
-Le président de la commission a notamment les attributions suivantes:
+<sup>1</sup> Le président de la commission a notamment les attributions suivantes:
 
-a) il convoque la commission aussi souvent que les affaires l'exigent;
-b) il préside les séances de la commission;
-c) il signe les décisions;
-d) il prononce les mesures d’urgence;
-e) il instruit les affaires et fait rapport à la commission;
-f) il surveille, avec les cadres du secteur, l’activité du bureau des mesures
-administratives du SCAN.
-2
+- a) il convoque la commission aussi souvent que les affaires l'exigent;
+- b) il préside les séances de la commission;
+- c) il signe les décisions;
+- d) il prononce les mesures d’urgence;
+- e) il instruit les affaires et fait rapport à la commission;
+- f) il surveille, avec les cadres du secteur, l’activité du bureau des mesures administratives du SCAN.
 
-Il statue seul sur les demandes suivantes:
+<sup>2</sup> Il statue seul sur les demandes suivantes:
 
-a) la restitution du permis de conduire et du droit de faire usage d'un permis de
-conduire étranger en Suisse retirés pour une durée indéterminée;
-b) la levée d'une interdiction de conduire un cycle ou un autre véhicule pour
-lequel aucun permis n'est exigé, prononcée pour une durée indéterminée;
-c) la restitution d'un permis de conduire saisi par la police.
-3
+- a) la restitution du permis de conduire et du droit de faire usage d'un permis de conduire étranger en Suisse retirés pour une durée indéterminée;
+- b) la levée d'une interdiction de conduire un cycle ou un autre véhicule pour lequel aucun permis n'est exigé, prononcée pour une durée indéterminée;
+- c) la restitution d'un permis de conduire saisi par la police.
 
-Il est compétent pour prononcer les mesures de retrait du permis de conduire
-prononcées en raison d'une première infraction d'ivresse ou d'excès de vitesse
-ainsi que les mesures d'avertissement. Il peut déléguer ces tâches au
-responsable du bureau des mesures administratives du SCAN. Dans ces cas,
-les membres de la commission peuvent, sur demande, consulter les dossiers.
-Séances
+<sup>3</sup> Il est compétent pour prononcer les mesures de retrait du permis de conduire prononcées en raison d'une première infraction d'ivresse ou d'excès de vitesse ainsi que les mesures d'avertissement. Il peut déléguer ces tâches au responsable du bureau des mesures administratives du SCAN. Dans ces cas, les membres de la commission peuvent, sur demande, consulter les dossiers.
 
-Art. 55) 1La commission peut délibérer si deux membres permanents sont
-présents.
-2
+###### Art. 5[^11] Séances
 
-En cas d'empêchement du président, les tâches citées à l'article 4 sont
-assurées par le responsable du bureau des mesures administratives du SCAN
-ou l'un des autres membres permanents.
-Fonctionnement
+<sup>1</sup> La commission peut délibérer si deux membres permanents sont présents.
 
-Art. 6 1Les cas qui relèvent de la compétence de la commission lui sont soumis
-par son président;
-2
+<sup>2</sup> En cas d'empêchement du président, les tâches citées à l'article 4 sont assurées par le responsable du bureau des mesures administratives du SCAN ou l'un des autres membres permanents.
 
-La commission peut demander au SCAN de procéder ou de faire procéder à
-des enquêtes ou à la recherche de renseignements complémentaires.
-3
+###### Art. 6 Fonctionnement
 
-Le secrétariat de la commission est assuré par le SCAN.
+<sup>1</sup> Les cas qui relèvent de la compétence de la commission lui sont soumis par son président;
 
-Huis clos
+<sup>2</sup> La commission peut demander au SCAN de procéder ou de faire procéder à des enquêtes ou à la recherche de renseignements complémentaires.
 
-Art. 7 La commission délibère à huis clos.
+<sup>3</sup> Le secrétariat de la commission est assuré par le SCAN.
 
-Voies de recours
+###### Art. 7 Huis clos
 
-Art. 8 Les décisions de la commission peuvent faire l'objet de recours au
-département, puis au Tribunal cantonal, conformément à la loi sur la procédure
-administrative (LPA), du 18 mars 20256).
-3)
-4)
-5)
-6)
+La commission délibère à huis clos.
 
-2
+###### Art. 8[^12] Voies de recours
 
-RS 741.01
-Teneur selon A du 14 février 2024 (FO 2024 N° 7) avec effet immédiat
-Teneur selon A du 14 février 2024 (FO 2024 N° 7) avec effet immédiat
-RSN 152.130
+# Titre II Dispositions finales
 
-761.41
-TITRE II
-Dispositions finales
-Abrogation
+###### Art. 9 Abrogation
 
-Art. 9 L'arrêté concernant la commission administrative du service cantonal
-des automobiles et de la navigation, du 31 octobre 19907) est abrogé.
+L'arrêté concernant la commission administrative du service cantonal des automobiles et de la navigation, du 31 octobre 1990[^13] est abrogé.
 
-Entrée en vigueur
+###### Art. 10 Entrée en vigueur
 
-Art. 10
+<sup>1</sup> Le présent arrêté entre en vigueur le 1<sup>er</sup> janvier 2015.
 
-1
+<sup>2</sup> Il sera publié dans la Feuille officielle et inséré au Recueil de la législation neuchâteloise.
 
-Le présent arrêté entre en vigueur le 1er janvier 2015.
-
-2
-
-Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
-neuchâteloise.
-
-7)
-
-RLN XV 238
-
-3
+[^1]: FO 2014 No 50
+[^2]: RS 741.01. Teneur selon A du 19 janvier 2026 (FO 2026 N° 4) avec effet au 1<sup>er</sup> février 2026
+[^3]: RS 747.201. Teneur selon A du 19 janvier 2026 (FO 2026 N° 4) avec effet au 1<sup>er</sup> février 2026
+[^4]: RSN 761.10. Teneur selon A du 19 janvier 2026 (FO 2026 N° 4) avec effet au 1<sup>er</sup> février 2026
+[^5]: RSN 761.400. Teneur selon A du 19 janvier 2026 (FO 2026 N° 4) avec effet au 1<sup>er</sup> février 2026
+[^6]: RSN 761.100. Teneur selon A du 19 janvier 2026 (FO 2026 N° 4) avec effet au 1<sup>er</sup> février 2026
+[^7]: RSN 766.100. Teneur selon A du 19 janvier 2026 (FO 2026 N° 4) avec effet au 1<sup>er</sup> février 2026
+[^8]: Teneur selon A du 19 janvier 2026 (FO 2026 N° 4) avec effet au 1<sup>er</sup> février 2026
+[^9]: Teneur selon A du 19 janvier 2026 (FO 2026 N° 4) avec effet au 1<sup>er</sup> février 2026
+[^10]: Teneur selon A du 14 février 2024 (FO 2024 N° 7) avec effet immédiat
+[^11]: Teneur selon A du 14 février 2024 (FO 2024 N° 7) avec effet immédiat
+[^12]: Abrogé par A du 19 janvier 2026 (FO 2026 N° 4) avec effet au 1<sup>er</sup> février 2026
+[^13]: RLN XV 238
