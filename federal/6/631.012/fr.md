@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/252"
 title: "Ordonnance du DFF du 4 avril 2007 sur les marchandises bénéficiant d'allégements douaniers selon leur emploi (Ordonnance sur les allégements douaniers, OADou)"
 short: "OADou"
 lang: "fr"
-version: "2026-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20260101/fr/xml/fedlex-data-admin-ch-eli-cc-2007-252-20260101-fr-xml-1.xml"
+version: "2026-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/252/20260201/fr/xml/fedlex-data-admin-ch-eli-cc-2007-252-20260201-fr-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance du DFF<br>sur les marchandises bénéficiant d’allégements douanie
 
 (Ordonnance sur les allégements douaniers, OADou)
 
-du 4 avril 2007 (État le 1<sup>er</sup> janvier 2026)
+du 4 avril 2007 (État le 1<sup>er</sup> février 2026)
 
 Le Département fédéral des finances (DFF),
 
@@ -381,7 +381,7 @@ Annexe 1
 | 1008. 30 20 | Alpiste | pour la fabrication de denrées alimentaires avec résidus pour l’affouragement | exempt |
 | 1008. 40 29 | Fonio (Digitaria spp.) | pour la fabrication <br>de denrées alimentaires avec résidus pour l’affouragement | 5.00 |
 | 1008. 50 29 | Quinoa (Chenopodium quinoa) | pour la fabrication <br>de denrées alimentaires avec résidus pour l’affouragement | 5.00 |
-| 1008. 60 39 | Triticale | pour la fabrication <br>de denrées alimentaires avec résidus pour l’affouragement | 5.00 |
+| 1008. 60 39 | Triticale | pour la fabrication <br>de denrées alimentaires avec résidus pour l’affouragement | 5.50 |
 | 1008. 90 27 | Autres céréales | pour la fabrication <br>de denrées alimentaires avec résidus pour l’affouragement | 5.00 |
 | 1101. 00 43 | Farine d’épeautre | pour la fabrication industrielle d’amidon, de gluten et de glucose | —.75 |
 | 1101. 00 48 | Farine de froment | pour la fabrication industrielle d’amidon, de gluten et de glucose | —.75 |
