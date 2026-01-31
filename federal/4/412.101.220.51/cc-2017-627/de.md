@@ -4,8 +4,8 @@ sr: "412.101.220.51"
 eli: "https://fedlex.data.admin.ch/eli/cc/2017/627"
 title: "Verordnung des SBFI vom 12. Oktober 2017 über die berufliche Grundbildung. Automobil-Mechatronikerin/Automobil-Mechatroniker mit eidgenössischem Fähigkeitszeugnis (EFZ)"
 lang: "de"
-version: "2024-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/627/20240401/de/xml/fedlex-data-admin-ch-eli-cc-2017-627-20240401-de-xml-6.xml"
+version: "2026-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/627/20260201/de/xml/fedlex-data-admin-ch-eli-cc-2017-627-20260201-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Verordnung des SBFI<br>über die berufliche Grundbildung <br>Automobil-Mechatronikerin/Automobil-Mechatroniker <br>mit eidgenössischem Fähigkeitszeugnis (EFZ)
 
-vom 12. Oktober 2017 (Stand am 1. April 2024)
+vom 12. Oktober 2017 (Stand am 1. Februar 2026)
 
 | 46321 | Automobil-Mechatronikerin EFZ/Automobil-Mechatroniker EFZ Mécatronicienne d’automobiles CFC/Mécatronicien d’automobiles CFC Meccatronica d’automobili AFC/Meccatronico d’automobili AFC |
 |---|---|
@@ -101,7 +101,7 @@ Die Ausbildung umfasst in den folgenden Handlungskompetenzbereichen die nachsteh
   - 6. Komponenten des Antriebsstranges reparieren,
   - 7. Komfort- und Sicherheitssysteme sowie Zusatzgeräte reparieren,
   - 8. Fahrerassistenz- und Infotainmentsysteme reparieren,
-  - 9. Elektro-, Hybrid- und alternative Antriebskonzepte reparieren;
+  - 9.[^5] Elektro- und Hybridantriebe reparieren;
 - e.
   Diagnostizieren mechatronischer Systeme:
   - 1. Fahrwerksysteme diagnostizieren,
@@ -124,11 +124,11 @@ Die Ausbildung umfasst in den folgenden Handlungskompetenzbereichen die nachsteh
 
 <sup>3</sup> Den Lernenden wird an allen Lernorten das Wissen über nachhaltige Entwicklung, insbesondere über den Ausgleich zwischen gesellschaftlichen, ökologischen und wirtschaftlichen Interessen vermittelt.
 
-<sup>4</sup> In Abweichung von Artikel 4 Absatz 1 ArGV 5 und gemäss den Vorgaben nach Artikel 4*a* Absatz 1[^5] ArGV 5 können die Lernenden entsprechend ihrem Ausbildungsstand für die im Anhang zum Bildungsplan aufgeführten Arbeiten herangezogen werden.
+<sup>4</sup> In Abweichung von Artikel 4 Absatz 1 ArGV 5 und gemäss den Vorgaben nach Artikel 4*a* Absatz 1[^6] ArGV 5 können die Lernenden entsprechend ihrem Ausbildungsstand für die im Anhang zum Bildungsplan aufgeführten Arbeiten herangezogen werden.
 
 <sup>5</sup> Voraussetzung für einen Einsatz nach Absatz 4 ist, dass die Lernenden entsprechend den erhöhten Gefährdungen ausgebildet, angeleitet und überwacht werden; diese besonderen Vorkehrungen werden im Anhang zum Bildungsplan als begleitende Massnahmen der Arbeitssicherheit und des Gesundheitsschutzes festgelegt.
 
-<sup>6</sup> Für die Verwendung von Stoffen und Zubereitungen nach der Chemikalien-Risikoreduktions-Verordnung vom 18. Mai 2005<sup>[^6]</sup> sind besondere Massnahmen zu treffen.
+<sup>6</sup> Für die Verwendung von Stoffen und Zubereitungen nach der Chemikalien-Risikoreduktions-Verordnung vom 18. Mai 2005<sup>[^7]</sup> sind besondere Massnahmen zu treffen.
 
 # 4. Abschnitt: Umfang der Bildung an den einzelnen Lernorten und Unterrichtssprache
 
@@ -154,7 +154,7 @@ Die Ausbildung umfasst in den folgenden Handlungskompetenzbereichen die nachsteh
 
 <sup>2</sup> Bei den Lektionenzahlen sind geringfügige Verschiebungen zwischen den Lehrjahren innerhalb des gleichen Handlungskompetenzbereichs in Absprache mit den zuständigen kantonalen Behörden und den zuständigen Organisationen der Arbeitswelt möglich. Das Erreichen der vorgegebenen Bildungsziele muss in jedem Fall gewährleistet sein.
 
-<sup>3</sup> Für den allgemeinbildenden Unterricht gilt die Verordnung des SBFI vom 27. April 2006[^7] über die Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
+<sup>3</sup> Für den allgemeinbildenden Unterricht gilt die Verordnung des SBFI vom 9. April 2025[^8] über die Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.[^9]
 
 <sup>4</sup> Unterrichtssprache ist die Landessprache des Schulortes. Die Kantone können neben dieser Unterrichtssprache andere Unterrichtssprachen zulassen.
 
@@ -191,7 +191,7 @@ Die Ausbildung umfasst in den folgenden Handlungskompetenzbereichen die nachsteh
 
 ###### Art. 9
 
-<sup>1</sup> Mit dem Inkrafttreten dieser Verordnung liegt ein Bildungsplan[^8] vor, der von der zuständigen Organisation der Arbeitswelt erlassen und vom SBFI genehmigt ist.
+<sup>1</sup> Mit dem Inkrafttreten dieser Verordnung liegt ein Bildungsplan[^10] vor, der von der zuständigen Organisation der Arbeitswelt erlassen und vom SBFI genehmigt ist.
 
 <sup>2</sup>
 
@@ -204,30 +204,37 @@ Der Bildungsplan hat folgenden Inhalt:
   - 3. dem Anforderungsniveau des Berufes.
 - b. Er führt die Inhalte der Grundbildung sowie die Bestimmungen zur Arbeitssicherheit, zum Gesundheitsschutz und zum Umweltschutz aus.
 - c. Er bestimmt, an welchen Lernorten welche Handlungskompetenzen vermittelt und gelernt werden.
-- d. Er führt die für die Verwendung von Stoffen und Zubereitungen erforderlichen Fähigkeiten und Kenntnisse nach der Verordnung des UVEK vom 28. Juni 2005[^9] über die Fachbewilligung für den Umgang mit Kältemitteln genauer aus.
+- d. Er führt die für die Verwendung von Stoffen und Zubereitungen erforderlichen Fähigkeiten und Kenntnisse nach der Verordnung des UVEK vom 28. Juni 2005[^11] über die Fachbewilligung für den Umgang mit Kältemitteln genauer aus.
 
 <sup>3</sup> Dem Bildungsplan angefügt ist das Verzeichnis der Instrumente zur Sicherstellung und Umsetzung der beruflichen Grundbildung sowie zur Förderung der Qualität mit Angabe der Bezugsquelle.
 
-# 6. Abschnitt: Anforderungen an die Berufsbildnerinnen und Berufsbildner und Höchstzahl der Lernenden im Betrieb
+# 6. Abschnitt: Fachliche Anforderungen an die Berufsbildnerinnen und Berufsbildner und Höchstzahl der Lernenden im Betrieb[^12]
 
-###### Art. 10 Fachliche Anforderungen an Berufsbildnerinnen und Berufsbildner
+###### Art. 10[^13] Fachliche Anforderungen an Berufsbildnerinnen und Berufsbildner
+
+<sup>1</sup>
 
 Die fachlichen Anforderungen an eine Berufsbildnerin oder einen Berufsbildner erfüllt, wer über eine der folgenden Qualifikationen verfügt:
 
-- a. Automobil-Mechatronikerin EFZ oder Automobil-Mechatroniker EFZ mit mindestens drei Jahren beruflicher Praxis im Lehrgebiet, einer vom AGVS anerkannten zusätzlichen fachtechnischen Ausbildung mit Abschluss und dem Didaktik-Modul AGVS mit Abschluss;
-- b. einschlägiger Abschluss der höheren Berufsbildung.
+- a. Automobil-Mechatronikerin oder -Mechatroniker EFZ mit mindestens drei Jahren beruflicher Praxis im Lehrgebiet;
+- b. eidgenössisches Fähigkeitszeugnis eines verwandten Berufs mit den notwendigen Berufskenntnissen im Bereich der Automobil-Mechatronikerin und des Automobil-Mechatronikers EFZ und mit mindestens drei Jahren beruflicher Praxis im Lehrgebiet;
+- c. einschlägiger Abschluss der höheren Berufsbildung mit mindestens zwei Jahren beruflicher Praxis im Lehrgebiet.
+
+<sup>2</sup> Berufsbildnerinnen und Berufsbildner müssen zusätzlich zu den Qualifikationen nach Absatz 1 über ein Didaktikmodul des Auto Gewerbe Verbandes Schweiz (AGVS) mit Abschluss verfügen.
 
 ###### Art. 11 Höchstzahl der Lernenden
 
-<sup>1</sup> Betriebe, die eine Berufsbildnerin oder einen Berufsbildner zu 100 Prozent oder zwei Berufsbildnerinnen oder Berufsbildner zu je mindestens 60 Prozent beschäftigen, dürfen eine lernende Person ausbilden.
+<sup>1</sup> Betriebe, die eine Berufsbildnerin oder einen Berufsbildner zu 80 Prozent oder zwei Berufsbildnerinnen oder Berufsbildner zu je mindestens 50 Prozent beschäftigen, dürfen eine lernende Person ausbilden.[^14]
 
-<sup>2</sup> Mit jeder zusätzlichen Beschäftigung einer Fachkraft zu 100 Prozent oder von zwei Fachkräften zu je mindestens 60 Prozent darf eine weitere lernende Person im Betrieb ausgebildet werden.
+<sup>2</sup> Mit jeder zusätzlichen Beschäftigung einer Fachkraft zu 80 Prozent oder von zwei Fachkräften zu je mindestens 50 Prozent darf eine weitere lernende Person im Betrieb ausgebildet werden.[^15]
 
 <sup>3</sup> Als Fachkraft gilt, wer im Fachbereich der lernenden Person über ein eidgenössisches Fähigkeitszeugnis oder über eine gleichwertige Qualifikation verfügt.
 
 <sup>4</sup> In Betrieben, die nur eine lernende Person ausbilden dürfen, kann eine zweite lernende Person ihre Bildung beginnen, wenn die erste in das letzte Jahr der beruflichen Grundbildung eintritt.
 
 <sup>5</sup> In besonderen Fällen kann die kantonale Behörde einem Betrieb, der seit mehreren Jahren Lernende mit überdurchschnittlichem Erfolg ausgebildet hat, die Überschreitung der Höchstzahl der Lernenden bewilligen.
+
+<sup>6</sup> Der Betrieb organisiert die Arbeitszeit der Berufsbildnerinnen oder Berufsbildner und der Fachkräfte so, dass die Lernenden während der beruflichen Praxis von einer Berufsbildnerin oder einem Berufsbildner oder von einer Fachkraft beaufsichtigt sind.[^16]
 
 # 7. Abschnitt: Lerndokumentation, Bildungsbericht und Leistungsdokumentationen
 
@@ -311,7 +318,7 @@ Im Qualifikationsverfahren mit Abschlussprüfung werden die Handlungskompetenzen
 | 5 | Diagnostizieren mechatronischer Systeme | 50 Min. |  | 16⅔ % |
 | 6 | Handlungskompetenzbereiche 1–5 vernetzen (Fachgespräch) |  | 45 Min. | 16⅔ % |
 
-- c. Allgemeinbildung. Der Qualifikationsbereich richtet sich nach der Verordnung des SBFI vom 27. April 2006[^10] über die Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
+- c. Allgemeinbildung: Der Qualifikationsbereich richtet sich nach der Verordnung des SBFI vom 9. April 2025[^17] über die Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.[^18]
 
 <sup>2</sup> In jedem Qualifikationsbereich beurteilen mindestens zwei Prüfungsexpertinnen oder -experten die Leistungen.
 
@@ -353,7 +360,7 @@ Für die Berechnung der Gesamtnote werden die einzelnen Noten wie folgt gewichte
 
 <sup>2</sup> Muss ein Qualifikationsbereich wiederholt werden, so ist er in seiner Gesamtheit zu wiederholen.
 
-<sup>3</sup> Liegt das auf eine Dezimalstelle gerundete Mittel aus der Summe der Note des Qualifikationsbereichs «Berufskenntnisse» und der Note für den Unterricht in den Berufskenntnissen unter der Note 4, müssen die ungenügenden Bewertungsteile dieser Note wiederholt werden. Der Bewertungsteil «Note für den Unterricht in den Berufskenntnissen» kann auch wiederholt werden, wenn er mit einer genügenden Note bewertet wurde.
+<sup>3</sup> …[^19]
 
 <sup>4</sup> Wird die Abschlussprüfung ohne erneuten Besuch des Unterrichts in den Berufskenntnissen wiederholt, so wird die bisherige Note beibehalten. Wird der Unterricht in den Berufskenntnissen während mindestens zwei Semestern wiederholt, so zählen für die Berechnung der Erfahrungsnote nur die neuen Noten.
 
@@ -379,6 +386,8 @@ Für die Berechnung der Gesamtnote werden in diesem Fall die einzelnen Noten wie
 
 <sup>2</sup> Das Fähigkeitszeugnis berechtigt, den gesetzlich geschützten Titel «Automobil-Mechatronikerin EFZ» oder «Automobil-Mechatroniker EFZ» zu führen.
 
+<sup>2bis</sup> Es führt die Fachrichtung auf.[^20]
+
 <sup>3</sup>
 
 Ist das Fähigkeitszeugnis mittels Qualifikationsverfahren mit Abschlussprüfung erworben worden, so werden im Notenausweis aufgeführt:
@@ -395,7 +404,7 @@ Ist das Fähigkeitszeugnis mittels Qualifikationsverfahren mit Abschlussprüfung
 
 Die Schweizerische Kommission für Berufsentwicklung und Qualität der technischen Automobilberufe setzt sich zusammen aus:
 
-- a. sieben bis neun Vertreterinnen oder Vertretern des «Auto Gewerbe Verbandes Schweiz» (AGVS);
+- a.[^21] sieben bis neun Vertreterinnen oder Vertretern des AGVS;
 - b. mindestens einer Vertreterin oder einem Vertreter des «Verbands Schweizerischer Werkstattlehrer» (VSW);
 - c. mindestens einer Vertreterin oder einem Vertreter der «Schweizerischen Vereinigung der Berufsschullehrer für Automobiltechnik» (SVBA – ASETA – ASITA);
 - d. je einer Vertreterin oder einem Vertreter der Sozialpartner;
@@ -437,15 +446,17 @@ Sie hat insbesondere folgende Aufgaben:
 
 ###### Art. 25 Aufhebung eines anderen Erlasses
 
-Die Verordnung des SBFI vom 20. Dezember 2006[^11] über die berufliche Grundbildung Automobil-Mechatronikerin/Automobil-Mechatroniker mit eidgenössischem Fähigkeitszeugnis (EFZ) wird aufgehoben.
+Die Verordnung des SBFI vom 20. Dezember 2006[^22] über die berufliche Grundbildung Automobil-Mechatronikerin/Automobil-Mechatroniker mit eidgenössischem Fähigkeitszeugnis (EFZ) wird aufgehoben.
 
-###### Art. 26 Übergangsbestimmungen und erstmalige Anwendung einzelner Bestimmungen
+###### Art. 26[^23] Übergangsbestimmungen zur Änderung vom 7. November 2025 und erstmalige Anwendung einzelner Bestimmungen
 
-<sup>1</sup> Lernende, die ihre Bildung als Automobil-Mechatronikerin oder Automobil-Mechatroniker vor dem 1. Januar 2018 begonnen haben, schliessen sie nach bisherigem Recht ab, längstens jedoch bis zum 31. Dezember 2023.
+<sup>1</sup> Die Handlungskompetenz nach Artikel 4 Buchstabe d Ziffer 9 der Änderung vom 7. November 2025 wird im Qualifikationsverfahren mit Abschlussprüfung für Automobil-Mechatronikerin oder -Mechatroniker EFZ erstmals ab dem 1. Januar 2030 geprüft.
 
-<sup>2</sup> Kandidierende, die das Qualifikationsverfahren mit Abschlussprüfung für Automobil-Mechatronikerin oder Automobil-Mechatroniker bis zum 31. Dezember 2023 wiederholen, werden nach bisherigem Recht beurteilt. Auf ihren schriftlichen Antrag hin werden sie nach neuem Recht beurteilt.
+<sup>2</sup> Lernende, die ihre Ausbildung als Automobil-Mechatronikerin oder -Mechatroniker EFZ vor dem Inkrafttreten der Änderung vom 7. November 2025 begonnen haben, schliessen sie nach bisherigem Recht ab, sofern der Abschluss vor dem 31. Dezember 2031 erfolgt.
 
-<sup>3</sup> Die Bestimmungen über Qualifikationsverfahren, Ausweise und Titel (Art. 16–22) kommen ab dem 1. Januar 2022 zur Anwendung.
+<sup>3</sup> Lernende, die nach dem Inkrafttreten der Änderung vom 7. November 2025 eine verkürzte Ausbildung beginnen, absolvieren sie nach bisherigem Recht und schliessen sie nach bisherigem Recht ab, sofern der Abschluss vor dem 31. Dezember 2031 erfolgt.
+
+<sup>4</sup> Kandidierende, die das Qualifikationsverfahren mit Abschlussprüfung für Automobil-Mechatronikerin oder -Mechatroniker EFZ gemäss bisherigem Recht absolviert haben und dieses bis zum 31. Dezember 2031 wiederholen, werden nach bisherigem Recht beurteilt.
 
 ###### Art. 27 Inkrafttreten
 
@@ -455,10 +466,22 @@ Diese Verordnung tritt am 1. Januar 2018 in Kraft.
 [^2]: SR 412.101
 [^3]: Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. April 2024 angepasst (siehe AS 2024 156).
 [^4]: SR 822.115
-[^5]: Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. April 2024 angepasst (siehe AS 2024 156).
-[^6]: SR 814.81
-[^7]: SR 412.101.241
-[^8]: Bildungsplan vom 12. Oktober 2017 zur Verordnung des SBFI über die berufliche Grundbildung für Automobil-Mechatronikerin/Automobil-Mechatroniker mit eidgenössischem Fähigkeitszeugnis (EFZ), zu finden auf der Website des SBFI über das Berufsverzeichnis unter: www.bvz.admin.ch > Berufe von A–Z.
-[^9]: SR 814.812.38
-[^10]: SR 412.101.241
-[^11]: [AS 2007 725]
+[^5]: Fassung gemäss Ziff. I der V des SBFI vom 7. Nov. 2025, in Kraft seit 1. Febr. 2026 (AS 2025 743).
+[^6]: Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. April 2024 angepasst (siehe AS 2024 156).
+[^7]: SR 814.81
+[^8]: SR 412.101.241
+[^9]: Fassung gemäss Ziff. I der V des SBFI vom 7. Nov. 2025, in Kraft seit 1. Febr. 2026 (AS 2025 743).
+[^10]: Bildungsplan vom 12. Oktober 2017 zur Verordnung des SBFI über die berufliche Grundbildung für Automobil-Mechatronikerin/Automobil-Mechatroniker mit eidgenössischem Fähigkeitszeugnis (EFZ), zu finden auf der Website des SBFI über das Berufsverzeichnis unter: www.bvz.admin.ch > Berufe von A–Z.
+[^11]: SR 814.812.38
+[^12]: Fassung gemäss Ziff. I der V des SBFI vom 7. Nov. 2025, in Kraft seit 1. Febr. 2026 (AS 2025 743).
+[^13]: Fassung gemäss Ziff. I der V des SBFI vom 7. Nov. 2025, in Kraft seit 1. Febr. 2026 (AS 2025 743).
+[^14]: Fassung gemäss Ziff. I der V des SBFI vom 7. Nov. 2025, in Kraft seit 1. Febr. 2026 (AS 2025 743).
+[^15]: Fassung gemäss Ziff. I der V des SBFI vom 7. Nov. 2025, in Kraft seit 1. Febr. 2026 (AS 2025 743).
+[^16]: Eingefügt durch Ziff. I der V des SBFI vom 7. Nov. 2025, in Kraft seit 1. Febr. 2026 (AS 2025 743).
+[^17]: SR 412.101.241
+[^18]: Fassung gemäss Ziff. I der V des SBFI vom 7. Nov. 2025, in Kraft seit 1. Febr. 2026 (AS 2025 743).
+[^19]: Aufgehoben durch Ziff. I der V des SBFI vom 7. Nov. 2025, mit Wirkung seit 1. Febr. 2026 (AS 2025 742).
+[^20]: Eingefügt durch Ziff. I der V des SBFI vom 7. Nov. 2025, in Kraft seit 1. Febr. 2026 (AS 2025 742).
+[^21]: Fassung gemäss Ziff. I der V des SBFI vom 7. Nov. 2025, in Kraft seit 1. Febr. 2026 (AS 2025 743).
+[^22]: [AS 2007 725]
+[^23]: Fassung gemäss Ziff. I der V des SBFI vom 7. Nov. 2025, in Kraft seit 1. Febr. 2026 (AS 2025 743).
