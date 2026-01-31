@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "832.1"
 title: "Krankenversicherungsgesetz"
 lang: "de"
-version: "2026-01-01"
-source: "https://www.lexfind.ch/tolv/263918/de"
+version: "2026-02-01"
+source: "https://www.lexfind.ch/tolv/258792/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18155"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 832.1
 
 Krankenversicherungsgesetz * (TG KVG)
-vom 25. Oktober 1995 (Stand 1. Januar 2026)
+vom 25. Oktober 1995 (Stand 1. Februar 2026)
 
 1. Allgemeine Bestimmungen
 § 1*
@@ -578,10 +578,31 @@ Aufsicht
 der finanziellen Abgeltungen des Kantons Einsicht in ihre Bücher nach Massgabe
 des KVG.
 
+4a. Zulassung und Zulassungssteuerung *
+§ 40a * Zulassung
+1 Leistungserbringer nach Art. 35 Abs. 2 lit. a bis lit. g, lit. m und lit. n KVG bedürfen zur Tätigkeit zulasten der obligatorischen Krankenpflegeversicherung einer Zulassung des Departements.
+2 Die Zulassungsvoraussetzungen richten sich nach Bundesrecht.
+3 Das Departement beaufsichtigt die Leistungserbringer. Es kann die Aufsicht ganz
+oder teilweise dem Amt für Gesundheit übertragen.
+4 Die Zulassung verfällt, wenn die Tätigkeit nicht innerhalb von sechs Monaten ab
+Zulassungserteilung aufgenommen wird. Das Departement kann die Frist in begründeten Ausnahmefällen um maximal sechs Monate verlängern.
+5 Der Regierungsrat regelt die Einzelheiten, insbesondere das Führen einer Warteliste und die Übertragung von Zulassungen bei Stellenwechsel oder Praxisübergabe.
+§ 40b * Beschränkung der Anzahl Ärztinnen und Ärzte im ambulanten Bereich
+1 Der Regierungsrat legt die Höchstzahlen gemäss Art. 55a KVG fest.
+
+15
+
+832.1
+
+TG KVG
+
+Er kann einen sofortigen Zulassungsstopp in einem bestimmten Fachgebiet anordnen, sofern die Voraussetzungen gemäss Art. 55a Abs. 6 KVG erfüllt sind.
+2
+
 5. … *
 § 41–44 * …
 
-15
+16
 
 832.1
 
@@ -633,8 +654,6 @@ Titel 2.2.
 Titel 2.3.
 Titel 2.3.
 § 14
-
-16
 
 Beschluss
 25.10.1995
@@ -820,10 +839,9 @@ Amtsblatt
 34/2023
 34/2023
 
+17
+
 832.1
-
-TG KVG
-
 Element
 Titel 3.
 Titel 3.1.
@@ -872,6 +890,10 @@ Titel 3.2.
 § 27a Abs. 1
 § 27b
 
+18
+
+TG KVG
+
 Beschluss
 15.09.2010
 15.09.2010
@@ -1064,9 +1086,10 @@ Amtsblatt
 20/2025
 34/2023
 
-17
-
 832.1
+
+TG KVG
+
 Element
 § 27c
 § 27d
@@ -1095,6 +1118,9 @@ Titel 4.2.
 § 38 Abs. 4
 § 39
 § 40
+Titel 4a.
+§ 40a
+§ 40b
 Titel 5.
 Titel 5.
 § 41
@@ -1105,10 +1131,6 @@ Titel 5.
 § 43
 § 44
 § 44
-
-18
-
-TG KVG
 
 Beschluss
 07.05.2025
@@ -1138,6 +1160,9 @@ Beschluss
 16.08.2023
 29.06.2011
 29.06.2011
+10.09.2025
+10.09.2025
+10.09.2025
 29.06.2011
 16.08.2023
 29.06.2011
@@ -1177,6 +1202,9 @@ Inkrafttreten
 01.01.2024
 01.01.2012
 01.01.2012
+01.02.2026
+01.02.2026
+01.02.2026
 01.01.2012
 01.01.2024
 01.01.2012
@@ -1212,6 +1240,9 @@ eingefügt
 eingefügt
 geändert
 geändert
+eingefügt
+eingefügt
+eingefügt
 eingefügt
 eingefügt
 eingefügt
@@ -1255,6 +1286,9 @@ Amtsblatt
 34/2023
 27/2011
 27/2011
+39/2025
+39/2025
+39/2025
 27/2011
 34/2023
 27/2011
@@ -1265,3 +1299,5 @@ Amtsblatt
 34/2023
 27/2011
 34/2023
+
+19
