@@ -4,8 +4,8 @@ sr: "923.31"
 eli: "https://fedlex.data.admin.ch/eli/cc/1997/2417_2417_2417"
 title: "Ordinanza del DATEC del 9 ottobre 1997 concernente la pesca nel Lago Superiore di Costanza"
 lang: "it"
-version: "2024-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2417_2417_2417/20240101/it/xml/fedlex-data-admin-ch-eli-cc-1997-2417_2417_2417-20240101-it-xml-2.xml"
+version: "2026-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2417_2417_2417/20260201/it/xml/fedlex-data-admin-ch-eli-cc-1997-2417_2417_2417-20260201-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordinanza del DATEC<br>concernente la pesca<br>nel Lago Superiore di Costanza<sup>[^1]</sup>
 
-del 9 ottobre 1997 (Stato 1° gennaio 2024)
+del 9 ottobre 1997 (Stato 1° febbraio 2026)
 
 Il Dipartimento federale dell’ambiente, dei trasporti, dell’energia e delle <br>comunicazioni (DATEC)[^2],
 
@@ -202,7 +202,7 @@ Le reti flottanti libere possono essere impiegate soltanto per la cattura di rip
 
 <sup>2</sup> Non sono ammesse le ralinghe superiori natanti. Le estremità delle reti del complesso di reti flottanti libere sono da contrassegnare in quanto tali.[^28]
 
-<sup>3</sup> a <sup>8</sup> ... [^29]
+<sup>3 a <sup>8</sup></sup> ... [^29]
 
 <sup>9</sup> ...[^30]
 
@@ -252,13 +252,6 @@ All’impiego di complessi di reti tese di cui ai capoversi 1 e 3 si applicano l
 - b. dall’11 maggio al 15 ottobre devono essere controllati ogni giorno;
 - c. dall’11 maggio al 15 ottobre devono essere levati di sabato entro le ore 12.00 e nei giorni feriali precedenti i giorni festivi entro le ore 18.00;
 - d. dall’11 maggio al 15 ottobre possono essere posati di domenica e nei giorni festivi soltanto a partire dalle ore 17.00.[^40]
-
-<sup>4</sup>
-
-I complessi di reti tese:
-
-- a. non possono essere levati di domenica e nei giorni festivi dalle ore 12.00 del 10 gennaio alle ore 12.00 del 31 marzo;
-- b. possono essere posati dalle ore 12.00 del 31 marzo alle ore 12.00 del 15 ottobre soltanto dal lunedì al giovedì; devono essere levati al più tardi alle ore 12.00 del venerdì.
 
 <sup>5</sup> Il complesso di reti tese deve essere ancorato ad ambo le estremità. Deve essere posato in modo che almeno una si trovi sul declivio. Nel caso della patente di pesca sul declivio e della patente con limite di età, entrambe le estremità devono trovarsi sul declivio. La distanza da altri complessi di reti tese come pure da reti da posta a maglia grande e da complessi di reti flottanti ancorate deve essere di almeno 200 m.[^41]
 
@@ -311,19 +304,19 @@ Nell’impiego delle reti di fondo conformemente ai capoversi 1 e 2 valgono le s
 
 - a. dall’11 maggio al 30 settembre devono essere levate ogni giorno;
 - b. dall’11 maggio al 30 settembre devono essere levate di sabato non più tardi delle ore 12.00 e nei giorni feriali precedenti i giorni festivi non più tardi delle ore 18.00;
-- c. dal 1° ottobre al 20 aprile non possono essere levate di domenica e nei giorni festivi; è esclusa la cattura di riproduttori dei coregoni;
-- d. dall’11 maggio al 30 settembre possono essere posate di domenica e nei giorni festivi soltanto a partire dalle ore 17.00. [^52]
+- c.[^52] dal 1° ottobre al 30 aprile non possono essere levate di domenica e nei giorni festivi; è esclusa la cattura di riproduttori dei coregoni (Gangfisch);
+- d. dall’11 maggio al 30 settembre possono essere posate di domenica e nei giorni festivi soltanto a partire dalle ore 17.00. [^53]
 
 <sup>4</sup>
 
 Per ogni patente possono essere impiegate simultaneamente al massimo:
 
-- a.[^53] sei reti per il pesce persico e sei reti per i gardon;
-- b. otto reti per pesci grandi.[^54]
+- a.[^54] sei reti per il pesce persico e sei reti per i gardon;
+- b. otto reti per pesci grandi.[^55]
 
-<sup>4bis</sup> In deroga al capoverso 2 lettera c, dal 1° aprile alle ore 12.00 al 31 maggio alle ore 12.00 le otto reti per pesci grandi possono essere posate solo senza mettere in pericolo i luoghi di riproduzione dei luccioperca noti e dal 15 novembre alle ore 12.00 al 10 gennaio alle ore 12.00 solo in alto lago.[^55]
+<sup>4bis</sup> In deroga al capoverso 2 lettera c, dal 1° aprile alle ore 12.00 al 31 maggio alle ore 12.00 le otto reti per pesci grandi possono essere posate solo senza mettere in pericolo i luoghi di riproduzione dei luccioperca noti e dal 15 novembre alle ore 12.00 al 10 gennaio alle ore 12.00 solo in alto lago.[^56]
 
-<sup>5</sup> ...[^56]
+<sup>5</sup> In deroga al capoverso 2, i pescatori di professione che hanno partecipato alla cattura di riproduttori del coregone possono posare sei reti multimonofilo per i gardon con magliatura di 38–44 mm durante le ultime quattro notti di cattura precedenti Natale (ultimo giorno di levata delle reti: al più tardi il 23 dicembre) nell’alto lago e sul declivio (pesca natalizia). Si applicano le disposizioni del capoverso 3 lettera c. I riproduttori della trota di lago catturati durante la pesca natalizia devono essere consegnati ai rispettivi stabilimenti d’incubazione.[^57]
 
 <sup>6</sup>
 
@@ -334,9 +327,9 @@ In deroga ai capoversi 1, 2 e 4, dal 10 gennaio al 31 marzo per la cattura mirat
 - c. lunghezza dei tre elementi di 50 m al massimo;
 - d. altezza dei tre elementi di 2 m al massimo (stato di tensione).
 
-<sup>7</sup> ...[^57]
+<sup>7</sup> ...[^58]
 
-<sup>7bis</sup> ...[^58]
+<sup>7bis</sup> ...[^59]
 
 ###### Art. 15 Grandi bertovelli con ali
 
@@ -344,9 +337,9 @@ In deroga ai capoversi 1, 2 e 4, dal 10 gennaio al 31 marzo per la cattura mirat
 
 <sup>2</sup> L’impiego di grandi bertovelli con ali è autorizzato tutto l’anno; bisogna vuotarli almeno ogni due giorni.
 
-<sup>3</sup> I grandi bertovelli con ali possono essere impiegati soltanto dove la profondità non è superiore all’altezza della rete.
+<sup>3</sup> I grandi bertovelli con ali possono essere impiegati soltanto dove la profondità non è superiore a tre metri.[^60]
 
-<sup>4</sup> Per ogni patente si possono impiegare solo due grandi bertovelli con ali.[^59]
+<sup>4</sup> Per ogni patente si possono impiegare solo due grandi bertovelli con ali.[^61]
 
 ###### Art. 16 Bertovelli
 
@@ -362,17 +355,17 @@ In deroga ai capoversi 1, 2 e 4, dal 10 gennaio al 31 marzo per la cattura mirat
 
 ###### Art. 18 Lenze
 
-<sup>1</sup> La lenza (ami e lenza, con o senza canna) può avere due ami al massimo che, durante la cattura, devono essere muniti di esche naturali o artificiali. Per la moschetta («Hegene») sono ammessi al massimo 5 ami. Nell’esercizio della pesca sportiva dall’imbarcazione, su lenze con più ami la dimensione dei singoli ami deve essere pari almeno a 6 mm.[^60]
+<sup>1</sup> La lenza (ami e lenza, con o senza canna) può avere due ami al massimo che, durante la cattura, devono essere muniti di esche naturali o artificiali. Per la moschetta («Hegene») sono ammessi al massimo 5 ami. Nell’esercizio della pesca sportiva dall’imbarcazione, su lenze con più ami la dimensione dei singoli ami deve essere pari almeno a 6 mm.[^62]
 
 <sup>2</sup> Il pescatore può gettare simultaneamente due lenze al massimo. Contemporaneamente alla moschetta non si possono impiegare altre lenze.
 
-<sup>3</sup> Per la pesca con la tirlindana sono autorizzati al massimo otto ami per patente e per imbarcazione.[^61] Sono ammessi o gli ami semplici con o senza ardiglione o gli ami a due o tre punte (ancorette) senza ardiglione. Dalle ore 12.00 del 1° novembre alle ore 12.00 del 10 gennaio nonché da un’imbarcazione a vela in movimento la pesca con la tirlindana è vietata.
+<sup>3</sup> Per la pesca con la tirlindana sono autorizzati al massimo otto ami per patente e per imbarcazione.[^63] Sono ammessi o gli ami semplici con o senza ardiglione o gli ami a due o tre punte (ancorette) senza ardiglione. Dalle ore 12.00 del 1° novembre alle ore 12.00 del 10 gennaio nonché da un’imbarcazione a vela in movimento la pesca con la tirlindana è vietata.
 
 <sup>4</sup> Il pescatore deve sorvegliare costantemente le lenze.
 
 <sup>5</sup> Lo strappo («Reissen», «Schlenzen» o «Schränzen»), come pure il lancio con la moschetta sono vietati.
 
-<sup>6</sup> Nell’esercizio della pesca con lenze, deve essere rispettata una distanza minima di 25 metri dalle reti, dai bertovelli e dai palamiti.[^62]
+<sup>6</sup> Nell’esercizio della pesca con lenze, deve essere rispettata una distanza minima di 25 metri dalle reti, dai bertovelli e dai palamiti.[^64]
 
 ###### Art. 19 Bilancini («Hamen»)
 
@@ -396,13 +389,13 @@ I guadini (guadino a mano, guadino circolare o semicircolare, con manico) posson
 
 <sup>1</sup> Per la cattura di riproduttori del *Coregonus lavaretus* (Blaufelchen) possono essere impiegate soltanto le reti flottanti libere (art. 10). La corda delle reti flottanti può avere una lunghezza massima di 5 m. Ogni rete deve essere munita di almeno 4 galleggianti a distanza uguale l’uno dall’altro. I Cantoni di San Gallo e di Turgovia possono ordinare deroghe relative alla lunghezza della corda e al numero delle reti, qualora la cattura regolamentare dei riproduttori lo esiga.
 
-<sup>2</sup> ...[^63]
+<sup>2</sup> ...[^65]
 
 ###### Art. 23 Cattura di riproduttori di altri coregoni
 
-<sup>1</sup> Per la cattura di riproduttori del *Coregonus oxyrhynchus* (Gangfisch) possono essere impiegate reti per i gardon (art. 14 cpv. 1 lett. a). I Cantoni di San Gallo e di Turgovia possono ordinare deroghe relative alla magliatura e al numero delle reti, qualora la cattura regolamentare dei riproduttori lo esiga.[^64]
+<sup>1</sup> Per la cattura di riproduttori del *Coregonus oxyrhynchus* (Gangfisch) possono essere impiegate reti per i gardon (art. 14 cpv. 1 lett. a). I Cantoni di San Gallo e di Turgovia possono ordinare deroghe relative alla magliatura e al numero delle reti, qualora la cattura regolamentare dei riproduttori lo esiga.[^66]
 
-<sup>2</sup> e <sup>3</sup> ...[^65]
+<sup>2 e <sup>3</sup></sup> ...[^67]
 
 ###### Art. 24 Cattura di riproduttori della trota di lago
 
@@ -412,7 +405,7 @@ Per la cattura di riproduttori della trota di lago i Cantoni di San Gallo e di T
 
 ###### Art. 25 Catture di massa
 
-<sup>1</sup> Per catture di massa in complessi di reti flottanti ancorate e di reti tese s*’*intendono le catture di un peso di 50 kg o più per patente e giorno, nella misura in cui non si tratti di un caso isolato e fortuito.[^66]
+<sup>1</sup> Per catture di massa in complessi di reti flottanti ancorate e di reti tese s*’*intendono le catture di un peso di 50 kg o più per patente e giorno, nella misura in cui non si tratti di un caso isolato e fortuito.[^68]
 
 <sup>2</sup> Per valutare se vi siano o meno catture di massa e per decidere quali misure debbano eventualmente essere adottate si ricorre a un comitato speciale formato da rappresentanti del Baden-Württemberg, della Baviera, dell’Austria e della Svizzera. I Cantoni di San Gallo e di Turgovia inviano un rappresentante comune in tale comitato.
 
@@ -423,9 +416,9 @@ Le misure ordinate dal comitato speciale singolarmente o in combinazione tra lor
 - a. a una riduzione del numero delle reti;
 - b. a ulteriori giorni di divieto per settimana;
 - c. a una definizione della lunghezza delle corde;
-- d.[^67] a modifiche della magliatura.
+- d.[^69] a modifiche della magliatura.
 
-<sup>4</sup> Le misure devono avere una durata di validità; vanno abrogate non appena il peso delle catture è sceso a 20 kg per complesso di reti flottanti e per giorno.[^68]
+<sup>4</sup> Le misure devono avere una durata di validità; vanno abrogate non appena il peso delle catture è sceso a 20 kg per complesso di reti flottanti e per giorno.[^70]
 
 <sup>5</sup> Il membro svizzero del comitato speciale comunica immediatamente le misure decise ai Cantoni di San Gallo e di Turgovia, i quali informano mediante una decisione individuale i detentori delle patenti di pesca professionale da essi rilasciate. Restano salve ulteriori restrizioni per i Cantoni di San Gallo e di Turgovia.
 
@@ -433,7 +426,7 @@ Le misure ordinate dal comitato speciale singolarmente o in combinazione tra lor
 
 ###### Art. 26 Catture accessorie
 
-<sup>1</sup> Per catture accessorie s’intendono tutte le catture di coregoni e di pesci sottomisura, le catture di pesci effettuate durante i periodi di divieto nonché le trote di lago catturate in complessi di reti tese. Se il loro numero supera quello dei pesci per i quali la rete è destinata in primo luogo, le catture accessorie sono designate come rilevanti.[^69]
+<sup>1</sup> Per catture accessorie s’intendono tutte le catture di coregoni e di pesci sottomisura, le catture di pesci effettuate durante i periodi di divieto nonché le trote di lago catturate in complessi di reti tese. Se il loro numero supera quello dei pesci per i quali la rete è destinata in primo luogo, le catture accessorie sono designate come rilevanti.[^71]
 
 <sup>2</sup>
 
@@ -443,7 +436,7 @@ Per evitare catture accessorie rilevanti, i Cantoni di San Gallo e di Turgovia p
 - b. la limitazione delle reti con determinate magliature;
 - c. altre misure opportune.
 
-<sup>3</sup> Nel caso di siti di riproduzione la cui area è definita in modo chiaro, la misura di cui al capoverso 2 lettera a si applica anche a fini preventivi (bandita).[^70]
+<sup>3</sup> Nel caso di siti di riproduzione la cui area è definita in modo chiaro, la misura di cui al capoverso 2 lettera a si applica anche a fini preventivi (bandita).[^72]
 
 # Capitolo 3: Disposizioni di protezione
 
@@ -453,46 +446,46 @@ Per evitare catture accessorie rilevanti, i Cantoni di San Gallo e di Turgovia p
 
 | Specie | Periodo di divieto | Lunghezza minima |
 |---|---|---|
-| a.[^71] coregoni | 1° gennaio–31 dicembre | – |
-| b.[^72] temolo | 1° febbraio–30 aprile | 35 cm |
-| c. trota | 1° novembre–10 gennaio | 50 cm |
+| a.[^73] coregoni | 1° gennaio–31 dicembre | – |
+| b.[^74] temolo | 1° febbraio–30 aprile | 35 cm |
+| c.[^75] trota | 1° novembre–10 gennaio | 60 cm |
 | d. trota iridea | – | – |
-| e.[^73] salmerino alpino (Rötel) | 1° novembre–31 dicembre | – |
+| e.[^76] salmerino alpino (Rötel) | 1° novembre–31 dicembre | – |
 | f. luccioperca | 1° aprile–31 maggio | 40 cm |
-| g.[^74] pesce persico | 20 aprile–10 maggio | – |
+| g.[^77] pesce persico | 20 aprile–10 maggio | – |
 | h. carpa | – | 25 cm |
 | i. tinca | – | 20 cm |
-| j. anguilla | – | 50 cm.[^75] |
+| j. anguilla | – | 50 cm.[^78] |
 
 <sup>2</sup> I periodi di divieto iniziano e finiscono sempre alle ore 12.00 dei giorni indicati.
 
 <sup>3</sup> Per lunghezza minima si intende la distanza tra l’estremità anteriore della testa e l’estremità posteriore della pinna caudale raccolta a fascio.
 
-<sup>4</sup> I pesci sottomisura catturati con lenze, bertovelli e grandi bertovelli con ali o quelli catturati durante il periodo di divieto devono essere rimessi immediatamente in acqua con la dovuta cura.[^76]
+<sup>4</sup> I pesci sottomisura catturati con lenze, bertovelli e grandi bertovelli con ali o quelli catturati durante il periodo di divieto devono essere rimessi immediatamente in acqua con la dovuta cura.[^79]
 
-<sup>5</sup> Le acerine *(Gymnocephali cernui)* catturate devono essere tirate fuori dall’acqua.[^77]
+<sup>5</sup> Le acerine *(Gymnocephali cernui)* catturate devono essere tirate fuori dall’acqua.[^80]
 
-<sup>6</sup> Le trote pronte a deporre le uova catturate nonché il materiale riproduttivo del *Coregonus lavaretus* (Blaufelchen) e del *Coregonus oxyrhynchus* (Gangfisch) catturati nel periodo di divieto devono essere messi a disposizione dei servizi competenti. Detti pesci vengono restituiti dopo averne prelevato il materiale riproduttivo.[^78]
+<sup>6</sup> Le trote pronte a deporre le uova catturate nonché il materiale riproduttivo del *Coregonus lavaretus* (Blaufelchen) e del *Coregonus oxyrhynchus* (Gangfisch) catturati nel periodo di divieto devono essere messi a disposizione dei servizi competenti. Detti pesci vengono restituiti dopo averne prelevato il materiale riproduttivo.[^81]
 
 <sup>7</sup> Durante la pesca, il pescatore deve portare seco i mezzi ausiliari appropriati per determinare la lunghezza minima.
 
-<sup>8</sup> Dal 10 maggio alle ore 12.00 al 20 aprile alle ore 12.00, un pescatore che si serve di lenze può catturare al massimo 30 pesci persici al giorno. Dal 10 maggio al 15 settembre tutti i pesci persici catturati di lunghezza superiore a 13 cm, e negli altri periodi tutti i pesci persici catturati, devono essere tirati fuori dall’acqua.[^79]
+<sup>8</sup> Dal 10 maggio alle ore 12.00 al 20 aprile alle ore 12.00, un pescatore che si serve di lenze può catturare al massimo 30 pesci persici al giorno. Dal 10 maggio al 15 settembre tutti i pesci persici catturati di lunghezza superiore a 13 cm, e negli altri periodi tutti i pesci persici catturati, devono essere tirati fuori dall’acqua.[^82]
 
-<sup>9</sup> ...[^80]
+<sup>9</sup> ...[^83]
 
-<sup>10</sup> Dal 31 dicembre alle ore 12.00 al 1° novembre alle ore 12.00, un pescatore che si serve di lenze può catturare al massimo cinque salmerini alpini al giorno. Tutti i salmerini alpini catturati devono essere tirati fuori dall’acqua.[^81]
+<sup>10</sup> Dal 31 dicembre alle ore 12.00 al 1° novembre alle ore 12.00, un pescatore che si serve di lenze può catturare al massimo cinque salmerini alpini al giorno. Tutti i salmerini alpini catturati devono essere tirati fuori dall’acqua.[^84]
 
 ###### Art. 28 Zone di protezione
 
 <sup>1</sup> Sul declivio nel loro territorio, i Cantoni di San Gallo e di Turgovia hanno facoltà di delimitare zone in cui gli effettivi dei pesci devono essere protetti per motivi ittiobiologici. A tale scopo la pesca in dette zone può essere limitata o vietata del tutto per un certo periodo o per tutto l’anno.
 
-<sup>2</sup> I Cantoni di San Gallo e di Turgovia, con il consenso della conferenza internazionale dei plenipotenziari, possono delimitare zone di protezione anche in alto lago.[^82]
+<sup>2</sup> I Cantoni di San Gallo e di Turgovia, con il consenso della conferenza internazionale dei plenipotenziari, possono delimitare zone di protezione anche in alto lago.[^85]
 
 ###### Art. 29 Impiego di pesci da esca
 
 <sup>1</sup> Come esca si possono impiegare soltanto *Gymnocephali cernui*(Kaulbarsche) e pesci bianchi che provengono dal Lago di Costanza e per i quali non sono stabiliti né periodi di divieto né lunghezze minime.
 
-<sup>2</sup> È vietato utilizzare pesci da esca vivi.[^83]
+<sup>2</sup> È vietato utilizzare pesci da esca vivi.[^86]
 
 # Capitolo 4: Esecuzione
 
@@ -514,9 +507,9 @@ Su richiesta dei competenti organi di vigilanza sulla pesca, le persone intente 
 
 ###### Art. 31 Statistica dei ripopolamenti e delle catture
 
-<sup>1</sup> Le autorità cantonali competenti comunicano le immissioni di pesci, effettuate nel corso di un anno e ripartite secondo le specie e le classi di età, all’ Ufficio federale dell’ambiente (UFAM)[^84], entro il 31 gennaio dell’anno successivo.
+<sup>1</sup> Le autorità cantonali competenti comunicano le immissioni di pesci, effettuate nel corso di un anno e ripartite secondo le specie e le classi di età, all’ Ufficio federale dell’ambiente (UFAM)[^87], entro il 31 gennaio dell’anno successivo.
 
-<sup>2</sup> I pescatori di professione sono tenuti a registrare sull’apposito formulario, in giornata, le catture (peso totale dei pesci non eviscerati e non squamati) ripartite secondo la specie e a consegnare il formulario al competente organo di vigilanza sulla pesca entro il giorno 5 del mese successivo. I competenti organi di vigilanza sulla pesca raccolgono i risultati mensili dei pescatori di professione assoggettati al loro circondario e ogni trimestre, entro il giorno 10 del mese che segue, li trasmettono, servendosi dell’apposito formulario, all’autorità cantonale competente. Quest’ultima, a sua volta, invia la statistica trimestrale delle catture all’UFAM, entro il giorno 15 del mese successivo.[^85]
+<sup>2</sup> I pescatori di professione sono tenuti a registrare sull’apposito formulario, in giornata, le catture (peso totale dei pesci non eviscerati e non squamati) ripartite secondo la specie e a consegnare il formulario al competente organo di vigilanza sulla pesca entro il giorno 5 del mese successivo. I competenti organi di vigilanza sulla pesca raccolgono i risultati mensili dei pescatori di professione assoggettati al loro circondario e ogni trimestre, entro il giorno 10 del mese che segue, li trasmettono, servendosi dell’apposito formulario, all’autorità cantonale competente. Quest’ultima, a sua volta, invia la statistica trimestrale delle catture all’UFAM, entro il giorno 15 del mese successivo.[^88]
 
 <sup>3</sup> I pescatori sportivi compilano una statistica delle catture secondo le disposizioni dell’autorità cantonale competente in materia. Questa ne trasmette una ricapitolazione all’UFAM, entro il 31 gennaio.
 
@@ -534,7 +527,7 @@ Su richiesta dei competenti organi di vigilanza sulla pesca, le persone intente 
 
 Le reti di fondo con un’altezza massima della rete di 2 m, una magliatura di 42 mm e un numero delle maglie di 28 (cfr. allegato) possono essere ancora impiegate se sono state piombate prima del 26 giugno 1996.
 
-###### Art. 33a[^86]
+###### Art. 33a[^89]
 
 ###### Art. 34 Entrata in vigore
 
@@ -583,89 +576,92 @@ Allegato
 |  | 46 | 81 |
 |  | 48 | 78 |
 
-[^1]: Nuovo testo giusta il n. I dell’O del DATEC del 24 ott. 2005, in vigore dal 1° gen. 2006 (RU 2005 4935).
-[^2]: Nuovo termine giusta il n. I dell’O del DATEC del 30 ago. 1999, in vigore dal 15 set. 1999 (RU 1999 2221). Di detta mod. è tenuto conto in tutto il presente testo.
+[^1]: Nuovo testo giusta la cifra I dell’O del DATEC del 24 ott. 2005, in vigore dal 1° gen. 2006 (RU 2005 4935).
+[^2]: Nuovo termine giusta la cifra I dell’O del DATEC del 30 ago. 1999, in vigore dal 15 set. 1999 (RU 1999 2221). Di detta mod. è tenuto conto in tutto il presente testo.
 [^3]: RS 923.01
-[^4]: Nuovo testo giusta il n. I dell’O del DATEC del 27 nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 7621).
-[^5]: Introdotto dal n. I dell’O del DATEC del 27 nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 7621).
-[^6]: Introdotto dal n. I dell’O del DATEC del 27 nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 7621).
-[^7]: Nuovo testo giusta il n. I dell’O del DATEC del 27 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 757).
-[^8]: Introdotto dal n. I dell’O del DATEC del 27 nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 7621).
-[^9]: Nuovo testo giusta il n. I dell’O del DATEC del 30 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6343).
-[^10]: Nuovo testo giusta il n. I dell’O del DATEC dell’8 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 711).
-[^11]: Nuovo testo giusta il n. I dell’O del DATEC del 30 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6343).
-[^12]: Introdotto dal n. I dell’O del DATEC del 30 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6343).
-[^13]: Introdotto dal n. I dell’O del DATEC del 30 nov. 2020 (RU 2020 6343). Nuovo testo giusta il n. I dell’O del DATEC del 27 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 757).
-[^14]: Introdotto dal n. I dell’O del DATEC del 27 nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 7621).
-[^15]: Nuovo testo giusta il n. I dell’O del DATEC del 15 ott. 2001, in vigore dal 1° gen. 2002 (RU 2001 3581).
-[^16]: Nuovo testo giusta il n. I dell’O del DATEC del 15 ott. 2001, in vigore dal 1° gen. 2002 (RU 2001 3581).
-[^17]: Nuovo testo giusta il n. I dell’O del DATEC del 15 ott. 2001, in vigore dal 1° gen. 2002 (RU 2001 3581).
-[^18]: Abrogato dal n. I dell’O del DATEC del 28 nov. 2003, con effetto dal 1° gen. 2004 (RU 2003 5507).
-[^19]: Nuova espr. giusta il n. I dell’O del DATEC dell’8 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 711). Di detta mod. é tenuto conto in tutto il presente testo.
-[^20]: Introdotto dal n. I dell’O del DATEC del 27 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 757).
-[^21]: Nuovo testo giusta il n. I dell’O del DATEC del 14 dic. 2010, in vigore dal 1° gen. 2011 (RU 2010 6403).
-[^22]: Nuovo testo giusta il n. I dell’O del DATEC del 27 nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 7621).
-[^23]: Nuovo testo giusta il n. I dell’O del DATEC dell’8 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 711).
-[^24]: Introdotto dal n. I dell’O del DATEC del 21 feb. 2017, in vigore dal 15 mar. 2017 (RU 2017 693).
-[^25]: Nuovo testo giusta il n. I dell’O del DATEC dell’8 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 711).
-[^26]: Nuovo testo giusta il n. I dell’O del DATEC del 27 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 757).
-[^27]: Nuovo testo giusta il n. I dell’O del DATEC del 26 nov. 2018, in vigore dal 1° gen. 2019 (RU 2018 4707).
-[^28]: Nuovo testo giusta il n. I dell’O del DATEC del 16 ott. 2000, in vigore dal 1° gen. 2001 (RU 2000 2675).
-[^29]: Abrogati dal n. I dell’O del DATEC del 27 nov. 2023, con effetto dal 1° gen. 2024 (RU 2023 757).
-[^30]: Introdotto dal n. I dell’O del DATEC del 30 ago. 1999 (RU 1999 2221). Abrogato dal n. I dell’O del 30 ago. 2002, con effetto dal 1° set. 2002 (RU 2002 3952).
-[^31]: Nuovo testo giusta il n. I dell’O del DATEC del 27 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 757).
-[^32]: Nuovo testo giusta il n. I dell’O del DATEC del 6 dic. 2006, in vigore dal 1o gen. 2007 (RU 2006 5377).
-[^33]: Nuovo testo giusta il n. I dell’O del DATEC del 30 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6343).
-[^34]: Nuovo testo giusta il n. I dell’O del DATEC del 17 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 741).
-[^35]: Nuovo testo giusta il n. I dell’O del DATEC del 27 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 757).
-[^36]: Introdotto dal n. I dell’O del DATEC del 30 ago. 1999 (RU 1999 2221). Abrogato dal n. I dell’O del DATEC del 27 nov. 2023, con effetto dal 1° gen. 2024 (RU 2023 757).
-[^37]: Nuovo testo giusta il n. I dell’O del DATEC del 27 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 757).
-[^38]: Abrogato dal n. I dell’O del DATEC del 27 nov. 2023, con effetto dal 1° gen. 2024 (RU 2023 757).
-[^39]: Nuovo testo giusta il n. I dell’O del DATEC del 27 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 757).
-[^40]: Nuovo testo giusta il n. I dell’O del DATEC del 27 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 757).
-[^41]: Nuovo testo giusta il n. I dell’O del DATEC del 27 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 757).
-[^42]: Nuovo testo giusta il n. I dell’O del DATEC del 6 dic. 2006, in vigore dal 1o gen. 2007 (RU 2006 5377).
-[^43]: Nuovo testo giusta il n. I dell’O del DATEC del 21 feb. 2017, in vigore dal 15 mar. 2017 (RU 2017 693).
-[^44]: Nuovo testo giusta il n. I dell’O del DATEC del 27 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 757).
-[^45]: Nuovo testo giusta il n. I dell’O del DATEC del 27 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 757).
-[^46]: Nuovo testo giusta il n. I dell’O del DATEC del 30 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6343).
-[^47]: Nuovo testo giusta il n. I dell’O del DATEC del 30 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6343).
-[^48]: Nuovo testo giusta il n. I dell’O del DATEC del 30 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6343).
-[^49]: Nuovo testo giusta il n. I dell’O del DATEC del 27 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 757).
-[^50]: Nuovo testo giusta il n. I dell’O del DATEC del 30 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6343).
-[^51]: Nuovo testo giusta il n. I dell’O del DATEC del 21 feb. 2017, in vigore dal 15 mar. 2017 (RU 2017 693).
-[^52]: Nuovo testo giusta il n. I dell’O del DATEC del 17 apr. 2015, in vigore dal 1° giu. 2015 (RU 2015 1217).
-[^53]: Nuovo testo giusta il n. I dell’O del DATEC del 27 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 757).
-[^54]: Nuovo testo giusta il n. I dell’O del DATEC del 30 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6343).
-[^55]: Introdotto dal n. I dell’O del DATEC del 1° dic. 2009 (RU 2009 6859). Nuovo testo giusta il n. I dell’O del DATEC del 30 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6343).
-[^56]: Abrogato dal n. I dell’O del DATEC del 27 nov. 2023, con effetto dal 1° gen. 2024 (RU 2023 757).
-[^57]: Abrogato dal n. I dell’O del DATEC del 30 nov. 2020, con effetto dal 1° gen. 2021 (RU 2020 6343).
-[^58]: Introdotto dal n. I dell’O del DATEC del 1° dic. 2009 (RU 2009 6859). Abrogato dal n. I dell’O del DATEC del 30 nov. 2020, con effetto dal 1° gen. 2021 (RU 2020 6343).
-[^59]: Nuovo testo giusta il n. I dell’O del DATEC del 26 nov. 2018, in vigore dal 1° gen. 2019 (RU 2018 4707).
-[^60]: Nuovo testo giusta il n. I dell’O del DATEC del 27 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 757).
-[^61]: Nuovo testo del per. giusta il n. I dell’O del DATEC del 30 ago. 1999, in vigore dal 15 set. 1999 (RU 1999 2221).
-[^62]: Nuovo testo giusta il n. I dell’O del DATEC del 25 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 4271).
-[^63]: Abrogato dal n. I dell’O del DATEC del 14 dic. 2012, con effetto dal 1° feb. 2013 (RU 2013 53).
-[^64]: Nuovo testo giusta il n. I dell’O del DATEC del 27 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 757).
-[^65]: Abrogati dal n. I dell’O del DATEC del 28 nov. 2003, con effetto dal 1° gen. 2004 (RU 2003 5507).
-[^66]: Nuovo testo giusta il n. I dell’O del DATEC del 27 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 757).
-[^67]: Nuovo testo giusta il n. I dell’O del DATEC del 27 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 757).
-[^68]: Nuovo testo giusta il n. I dell’O del DATEC del 6 dic. 2006, in vigore dal 1o gen. 2007 (RU 2006 5377).
-[^69]: Nuovo testo giusta il n. I dell’O del DATEC del 27 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 757).
-[^70]: Nuovo testo giusta il n. I dell’O del DATEC del 14 dic. 2012, in vigore dal 1° feb. 2013 (RU 2013 53).
-[^71]: Nuovo testo giusta il n. I dell’O del DATEC del 27 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 757).
-[^72]: Nuovo testo giusta il n. I dell’O del DATEC del 21 feb. 2017, in vigore dal 15 mar. 2017 (RU 2017 693).
-[^73]: Nuovo testo giusta il n. I dell’O del DATEC del 25 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 4271).
-[^74]: Nuovo testo giusta il n. I dell’O del DATEC del 17 apr. 2015, in vigore dal 1° giu. 2015 (RU 2015 1217).
-[^75]: Nuovo testo giusta il n. I dell’O del DATEC del 1° dic. 2009, in vigore dal 1° gen. 2010 (RU 2009 6859).
-[^76]: Nuovo testo giusta il n. I dell’O del DATEC del 21 feb. 2017, in vigore dal 15 mar. 2017 (RU 2017 693).
-[^77]: Nuovo testo giusta il n. I dell’O del DATEC del 21 feb. 2017, in vigore dal 15 mar. 2017 (RU 2017 693).
-[^78]: Nuovo testo giusta il n. I dell’O del DATEC del 14 dic. 2010, in vigore dal 1° gen. 2011 (RU 2010 6403).
-[^79]: Nuovo testo giusta il n. I dell’O del DATEC del 26 nov. 2018, in vigore dal 1° gen. 2019 (RU 2018 4707).
-[^80]: Abrogato dal n. I dell’O del DATEC del 27 nov. 2023, con effetto dal 1° gen. 2024 (RU 2023 757).
-[^81]: Introdotto dal n. I dell’O del DATEC del 25 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 4271).
-[^82]: Introdotto dal n. I dell’O del DATEC del 30 ago. 1999, in vigore dal 15 set. 1999 (RU 1999 2221).
-[^83]: Nuovo testo giusta il n. I dell’O del DATEC del 15 ott. 2001, in vigore dal 1° gen. 2003 (RU 2001 3581).
-[^84]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni (RU 2004 4937). Di detta mod. è tenuto conto in tutto il presente testo.
-[^85]: Nuovo testo giusta il n. I dell’O del DATEC del 1° dic. 2009, in vigore dal 1° gen. 2010 (RU 2009 6859).
-[^86]: Introdotto dal n. I dell’O del DATEC del 30 ago. 1999 (RU 1999 2221). Abrogato dal n. I dell’O del DATEC del 21 feb. 2017, con effetto dal 15 mar. 2017 (RU 2017 693).
+[^4]: Nuovo testo giusta la cifra I dell’O del DATEC del 27 nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 7621).
+[^5]: Introdotto dalla cifra I dell’O del DATEC del 27 nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 7621).
+[^6]: Introdotto dalla cifra I dell’O del DATEC del 27 nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 7621).
+[^7]: Nuovo testo giusta la cifra I dell’O del DATEC del 27 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 757).
+[^8]: Introdotto dalla cifra I dell’O del DATEC del 27 nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 7621).
+[^9]: Nuovo testo giusta la cifra I dell’O del DATEC del 30 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6343).
+[^10]: Nuovo testo giusta la cifra I dell’O del DATEC dell’8 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 711).
+[^11]: Nuovo testo giusta la cifra I dell’O del DATEC del 30 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6343).
+[^12]: Introdotto dalla cifra I dell’O del DATEC del 30 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6343).
+[^13]: Introdotto dalla cifra I dell’O del DATEC del 30 nov. 2020 (RU 2020 6343). Nuovo testo giusta la cifra I dell’O del DATEC del 27 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 757).
+[^14]: Introdotto dalla cifra I dell’O del DATEC del 27 nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 7621).
+[^15]: Nuovo testo giusta la cifra I dell’O del DATEC del 15 ott. 2001, in vigore dal 1° gen. 2002 (RU 2001 3581).
+[^16]: Nuovo testo giusta la cifra I dell’O del DATEC del 15 ott. 2001, in vigore dal 1° gen. 2002 (RU 2001 3581).
+[^17]: Nuovo testo giusta la cifra I dell’O del DATEC del 15 ott. 2001, in vigore dal 1° gen. 2002 (RU 2001 3581).
+[^18]: Abrogato dalla cifra I dell’O del DATEC del 28 nov. 2003, con effetto dal 1° gen. 2004 (RU 2003 5507).
+[^19]: Nuova espr. giusta la cifra I dell’O del DATEC dell’8 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 711). Di detta mod. é tenuto conto in tutto il presente testo.
+[^20]: Introdotto dalla cifra I dell’O del DATEC del 27 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 757).
+[^21]: Nuovo testo giusta la cifra I dell’O del DATEC del 14 dic. 2010, in vigore dal 1° gen. 2011 (RU 2010 6403).
+[^22]: Nuovo testo giusta la cifra I dell’O del DATEC del 27 nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 7621).
+[^23]: Nuovo testo giusta la cifra I dell’O del DATEC dell’8 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 711).
+[^24]: Introdotto dalla cifra I dell’O del DATEC del 21 feb. 2017, in vigore dal 15 mar. 2017 (RU 2017 693).
+[^25]: Nuovo testo giusta la cifra I dell’O del DATEC dell’8 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 711).
+[^26]: Nuovo testo giusta la cifra I dell’O del DATEC del 27 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 757).
+[^27]: Nuovo testo giusta la cifra I dell’O del DATEC del 26 nov. 2018, in vigore dal 1° gen. 2019 (RU 2018 4707).
+[^28]: Nuovo testo giusta la cifra I dell’O del DATEC del 16 ott. 2000, in vigore dal 1° gen. 2001 (RU 2000 2675).
+[^29]: Abrogati dalla cifra I dell’O del DATEC del 27 nov. 2023, con effetto dal 1° gen. 2024 (RU 2023 757).
+[^30]: Introdotto dalla cifra I dell’O del DATEC del 30 ago. 1999 (RU 1999 2221). Abrogato dalla cifra I dell’O del 30 ago. 2002, con effetto dal 1° set. 2002 (RU 2002 3952).
+[^31]: Nuovo testo giusta la cifra I dell’O del DATEC del 27 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 757).
+[^32]: Nuovo testo giusta la cifra I dell’O del DATEC del 6 dic. 2006, in vigore dal 1o gen. 2007 (RU 2006 5377).
+[^33]: Nuovo testo giusta la cifra I dell’O del DATEC del 30 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6343).
+[^34]: Nuovo testo giusta la cifra I dell’O del DATEC del 17 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 741).
+[^35]: Nuovo testo giusta la cifra I dell’O del DATEC del 27 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 757).
+[^36]: Introdotto dalla cifra I dell’O del DATEC del 30 ago. 1999 (RU 1999 2221). Abrogato dalla cifra I dell’O del DATEC del 27 nov. 2023, con effetto dal 1° gen. 2024 (RU 2023 757).
+[^37]: Nuovo testo giusta la cifra I dell’O del DATEC del 27 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 757).
+[^38]: Abrogato dalla cifra I dell’O del DATEC del 27 nov. 2023, con effetto dal 1° gen. 2024 (RU 2023 757).
+[^39]: Nuovo testo giusta la cifra I dell’O del DATEC del 27 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 757).
+[^40]: Nuovo testo giusta la cifra I dell’O del DATEC del 27 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 757).
+[^41]: Nuovo testo giusta la cifra I dell’O del DATEC del 27 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 757).
+[^42]: Nuovo testo giusta la cifra I dell’O del DATEC del 6 dic. 2006, in vigore dal 1o gen. 2007 (RU 2006 5377).
+[^43]: Nuovo testo giusta la cifra I dell’O del DATEC del 21 feb. 2017, in vigore dal 15 mar. 2017 (RU 2017 693).
+[^44]: Nuovo testo giusta la cifra I dell’O del DATEC del 27 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 757).
+[^45]: Nuovo testo giusta la cifra I dell’O del DATEC del 27 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 757).
+[^46]: Nuovo testo giusta la cifra I dell’O del DATEC del 30 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6343).
+[^47]: Nuovo testo giusta la cifra I dell’O del DATEC del 30 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6343).
+[^48]: Nuovo testo giusta la cifra I dell’O del DATEC del 30 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6343).
+[^49]: Nuovo testo giusta la cifra I dell’O del DATEC del 27 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 757).
+[^50]: Nuovo testo giusta la cifra I dell’O del DATEC del 30 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6343).
+[^51]: Nuovo testo giusta la cifra I dell’O del DATEC del 21 feb. 2017, in vigore dal 15 mar. 2017 (RU 2017 693).
+[^52]: Nuovo testo giusta la cifra I dell’O del DATEC del 9 dic. 2025, in vigore dal 1° feb. 2026 (RU 2025 858).
+[^53]: Nuovo testo giusta la cifra I dell’O del DATEC del 17 apr. 2015, in vigore dal 1° giu. 2015 (RU 2015 1217).
+[^54]: Nuovo testo giusta la cifra I dell’O del DATEC del 27 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 757).
+[^55]: Nuovo testo giusta la cifra I dell’O del DATEC del 30 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6343).
+[^56]: Introdotto dalla cifra I dell’O del DATEC del 1° dic. 2009 (RU 2009 6859). Nuovo testo giusta la cifra I dell’O del DATEC del 30 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6343).
+[^57]: Nuovo testo giusta la cifra I dell’O del DATEC del 9 dic. 2025, in vigore dal 1° feb. 2026 (RU 2025 858).
+[^58]: Abrogato dalla cifra I dell’O del DATEC del 30 nov. 2020, con effetto dal 1° gen. 2021 (RU 2020 6343).
+[^59]: Introdotto dalla cifra I dell’O del DATEC del 1° dic. 2009 (RU 2009 6859). Abrogato dalla cifra I dell’O del DATEC del 30 nov. 2020, con effetto dal 1° gen. 2021 (RU 2020 6343).
+[^60]: Nuovo testo giusta la cifra I dell’O del DATEC del 9 dic. 2025, in vigore dal 1° feb. 2026 (RU 2025 858).
+[^61]: Nuovo testo giusta la cifra I dell’O del DATEC del 26 nov. 2018, in vigore dal 1° gen. 2019 (RU 2018 4707).
+[^62]: Nuovo testo giusta la cifra I dell’O del DATEC del 27 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 757).
+[^63]: Nuovo testo del per. giusta la cifra I dell’O del DATEC del 30 ago. 1999, in vigore dal 15 set. 1999 (RU 1999 2221).
+[^64]: Nuovo testo giusta la cifra I dell’O del DATEC del 25 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 4271).
+[^65]: Abrogato dalla cifra I dell’O del DATEC del 14 dic. 2012, con effetto dal 1° feb. 2013 (RU 2013 53).
+[^66]: Nuovo testo giusta la cifra I dell’O del DATEC del 27 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 757).
+[^67]: Abrogati dalla cifra I dell’O del DATEC del 28 nov. 2003, con effetto dal 1° gen. 2004 (RU 2003 5507).
+[^68]: Nuovo testo giusta la cifra I dell’O del DATEC del 27 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 757).
+[^69]: Nuovo testo giusta la cifra I dell’O del DATEC del 27 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 757).
+[^70]: Nuovo testo giusta la cifra I dell’O del DATEC del 6 dic. 2006, in vigore dal 1o gen. 2007 (RU 2006 5377).
+[^71]: Nuovo testo giusta la cifra I dell’O del DATEC del 27 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 757).
+[^72]: Nuovo testo giusta la cifra I dell’O del DATEC del 14 dic. 2012, in vigore dal 1° feb. 2013 (RU 2013 53).
+[^73]: Nuovo testo giusta la cifra I dell’O del DATEC del 27 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 757).
+[^74]: Nuovo testo giusta la cifra I dell’O del DATEC del 21 feb. 2017, in vigore dal 15 mar. 2017 (RU 2017 693).
+[^75]: Nuovo testo giusta la cifra I dell’O del DATEC del 9 dic. 2025, in vigore dal 1° feb. 2026 (RU 2025 858).
+[^76]: Nuovo testo giusta la cifra I dell’O del DATEC del 25 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 4271).
+[^77]: Nuovo testo giusta la cifra I dell’O del DATEC del 17 apr. 2015, in vigore dal 1° giu. 2015 (RU 2015 1217).
+[^78]: Nuovo testo giusta la cifra I dell’O del DATEC del 1° dic. 2009, in vigore dal 1° gen. 2010 (RU 2009 6859).
+[^79]: Nuovo testo giusta la cifra I dell’O del DATEC del 21 feb. 2017, in vigore dal 15 mar. 2017 (RU 2017 693).
+[^80]: Nuovo testo giusta la cifra I dell’O del DATEC del 21 feb. 2017, in vigore dal 15 mar. 2017 (RU 2017 693).
+[^81]: Nuovo testo giusta la cifra I dell’O del DATEC del 14 dic. 2010, in vigore dal 1° gen. 2011 (RU 2010 6403).
+[^82]: Nuovo testo giusta la cifra I dell’O del DATEC del 26 nov. 2018, in vigore dal 1° gen. 2019 (RU 2018 4707).
+[^83]: Abrogato dalla cifra I dell’O del DATEC del 27 nov. 2023, con effetto dal 1° gen. 2024 (RU 2023 757).
+[^84]: Introdotto dalla cifra I dell’O del DATEC del 25 nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 4271).
+[^85]: Introdotto dalla cifra I dell’O del DATEC del 30 ago. 1999, in vigore dal 15 set. 1999 (RU 1999 2221).
+[^86]: Nuovo testo giusta la cifra I dell’O del DATEC del 15 ott. 2001, in vigore dal 1° gen. 2003 (RU 2001 3581).
+[^87]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni (RU 2004 4937). Di detta mod. è tenuto conto in tutto il presente testo.
+[^88]: Nuovo testo giusta la cifra I dell’O del DATEC del 1° dic. 2009, in vigore dal 1° gen. 2010 (RU 2009 6859).
+[^89]: Introdotto dalla cifra I dell’O del DATEC del 30 ago. 1999 (RU 1999 2221). Abrogato dalla cifra I dell’O del DATEC del 21 feb. 2017, con effetto dal 15 mar. 2017 (RU 2017 693).
