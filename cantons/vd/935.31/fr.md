@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "935.31"
 title: "LOI sur les auberges et les débits de boissons"
 lang: "fr"
-version: "2021-01-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/b68944ab-09ed-4958-b5a9-61260875ca25/html"
+version: "2026-02-01"
+source: "https://prestations.vd.ch/pub/blv-publication/actes/consolide/935.31?id=2b5cc544-8cd7-4ab7-bd40-7177bdce3177"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32165"
 format: "portal-html"
 ---
@@ -95,7 +95,7 @@ décrète
 
 <sup>1</sup> La vente itinérante de boissons alcooliques est interdite.
 
-<sup>2</sup> Les municipalités peuvent autoriser la vente à l'emporter de boissons alcooliques fermentées dans le cadre des autorisations de manifestations, de foires ou de marchés qu'elles délivrent.
+<sup>2</sup> Les municipalités peuvent autoriser les prises de commandes et la vente à l'emporter de boissons alcooliques dans le cadre des autorisations de manifestations, de foires ou de marchés qu'elles délivrent.
 
 # Titre II Délégation des compétences
 
