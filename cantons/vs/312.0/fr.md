@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "312.0"
 title: "Einführungsgesetz zur Schweizerischen Strafprozessordnung"
 lang: "fr"
-version: "2024-01-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/312.0/versions/3263/show_as_json"
+version: "2026-02-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/312.0/versions/3566/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18610"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Loi<br>d'application du code de procédure pénale suisse
 
 (LACPP)
 
-du 11.02.2009 (état 01.01.2024)
+du 11.02.2009 (état 01.02.2026)
 
 Le Grand Conseil du canton du Valais
 
@@ -236,6 +236,8 @@ ordonne:
 - a) une autorité ou un service, dans la mesure où une loi spéciale lui attribue cette qualité;
 - b) en tant qu'elles font valoir des conclusions civiles déduites de l'infraction, les institutions de droit public ainsi que l'assureur ayant dédommagé la victime et au bénéfice d'une subrogation légale ou conventionnelle.
 
+<sup>3</sup> L'autorité d'exécution a qualité de partie dans la procédure dont l'objet est la constatation de la violation des articles 3 ou 5 de la Convention européenne des droits de l'homme (CEDH). \*
+
 ###### Art. 21 Immunité pénale
 
 <sup>1</sup> Les membres du Grand Conseil, du Conseil d'Etat ainsi que les autorités judiciaires ne peuvent être poursuivis sans l'autorisation du Grand Conseil pour des propos tenus devant le Parlement, en commission ou dans les rapports qu'ils lui présentent.
@@ -307,9 +309,11 @@ ordonne:
 
 <sup>4</sup> Le Conseil d'Etat arrête dans une ordonnance les dispositions traitant du régime juridique de la détention avant jugement dans les établissements du canton et des frais de détention. \*
 
-###### Art. 30 b) Exécution anticipée des peines et mesures
+###### Art. 30 b) Exécution anticipée des mesures \*
 
-<sup>1</sup> Lorsque la direction de la procédure autorise le prévenu à commencer de manière anticipée l'exécution d'une peine privative de liberté ou d'une mesure, le service fait établir le plan d'exécution dans un délai de 60 jours dès la décision. \*
+<sup>1</sup> … \*
+
+<sup>2</sup> L'exécution anticipée des mesures est subordonnée à l'assentiment de l'autorité d'exécution. \*
 
 ###### Art. 31 c) Mesures de substitution
 
@@ -391,8 +395,8 @@ ordonne:
 <sup>2</sup> Les voies de recours contre ces décisions sont:
 
 - a) la procédure de l'opposition à l'ordonnance pénale lorsque le ministère public est compétent de par le droit fédéral;
-- b) la procédure de recours contre les décisions du juge et application des peines et mesures;
-- c) le procédure de l'appel lorsque la décision ultérieure a été rendue à l'occasion d'un jugement de première instance susceptible d'appel.
+- b) \* la procédure de recours contre les décisions du juge de l'application des peines et mesures.
+- c) \* …
 
 # 8 Voies de recours
 
@@ -545,6 +549,12 @@ RCV BO/Abl. 13/2009, 26/2010
 | 07.09.2023 | 01.01.2024 | Art. 40 al. 3 | abrogé | RO/AGS 2023-130 |
 | 07.09.2023 | 01.01.2024 | Art. 40 al. 4 | introduit | RO/AGS 2023-130 |
 | 07.09.2023 | 01.01.2024 | Art. 45 al. 1, a) | modifié | RO/AGS 2023-130 |
+| 11.09.2025 | 01.02.2026 | Art. 20 al. 3 | introduit | RO/AGS 2026-011 |
+| 11.09.2025 | 01.02.2026 | Art. 30 | titre modifié | RO/AGS 2026-011 |
+| 11.09.2025 | 01.02.2026 | Art. 30 al. 1 | abrogé | RO/AGS 2026-011 |
+| 11.09.2025 | 01.02.2026 | Art. 30 al. 2 | introduit | RO/AGS 2026-011 |
+| 11.09.2025 | 01.02.2026 | Art. 39 al. 2, b) | modifié | RO/AGS 2026-011 |
+| 11.09.2025 | 01.02.2026 | Art. 39 al. 2, c) | abrogé | RO/AGS 2026-011 |
 
 # Tableau des modifications par disposition
 
@@ -577,6 +587,7 @@ RCV BO/Abl. 13/2009, 26/2010
 | Art. 9a | 07.09.2023 | 01.01.2024 | introduit | RO/AGS 2023-130 |
 | Titre 2.3 | 13.09.2012 | 01.01.2013 | modifié | BO/Abl. 39/2012, 52/2012 |
 | Art. 11 | 13.09.2012 | 01.01.2013 | révisé totalement | BO/Abl. 39/2012, 52/2012 |
+| Art. 20 al. 3 | 11.09.2025 | 01.02.2026 | introduit | RO/AGS 2026-011 |
 | Art. 23 al. 2 | 09.05.2019 | 01.03.2020 | modifié | RO/AGS 2019-077, 2019-078 |
 | Art. 23 al. 4 | 09.05.2019 | 01.03.2020 | modifié | RO/AGS 2019-077, 2019-078 |
 | Art. 27 al. 2, a) | 11.11.2016 | 01.01.2018 | modifié | BO/Abl. 49/2016, 49/2017 |
@@ -585,7 +596,10 @@ RCV BO/Abl. 13/2009, 26/2010
 | Art. 29 al. 2 | 12.05.2016 | 01.01.2018 | modifié | BO/Abl. 24/2016, 40/2017 |
 | Art. 29 al. 3 | 12.05.2016 | 01.01.2018 | introduit | BO/Abl. 24/2016, 40/2017 |
 | Art. 29 al. 4 | 12.05.2016 | 01.01.2018 | introduit | BO/Abl. 24/2016, 40/2017 |
+| Art. 30 | 11.09.2025 | 01.02.2026 | titre modifié | RO/AGS 2026-011 |
 | Art. 30 al. 1 | 12.05.2016 | 01.01.2018 | modifié | BO/Abl. 24/2016, 40/2017 |
+| Art. 30 al. 1 | 11.09.2025 | 01.02.2026 | abrogé | RO/AGS 2026-011 |
+| Art. 30 al. 2 | 11.09.2025 | 01.02.2026 | introduit | RO/AGS 2026-011 |
 | Art. 31 al. 1 | 09.09.2020 | 01.01.2021 | modifié | RO/AGS 2020-082, 2020-083 |
 | Art. 31 al. 1, a) | 09.09.2020 | 01.01.2021 | abrogé | RO/AGS 2020-082, 2020-083 |
 | Art. 31 al. 1, b) | 09.09.2020 | 01.01.2021 | abrogé | RO/AGS 2020-082, 2020-083 |
@@ -601,6 +615,8 @@ RCV BO/Abl. 13/2009, 26/2010
 | Art. 38 al. 2 | 13.09.2012 | 01.01.2013 | modifié | BO/Abl. 39/2012, 52/2012 |
 | Art. 38 al. 2, a) | 13.09.2012 | 01.01.2013 | modifié | BO/Abl. 39/2012, 52/2012 |
 | Art. 38 al. 2, b) | 13.09.2012 | 01.01.2013 | modifié | BO/Abl. 39/2012, 52/2012 |
+| Art. 39 al. 2, b) | 11.09.2025 | 01.02.2026 | modifié | RO/AGS 2026-011 |
+| Art. 39 al. 2, c) | 11.09.2025 | 01.02.2026 | abrogé | RO/AGS 2026-011 |
 | Art. 40 al. 1 | 07.09.2023 | 01.01.2024 | modifié | RO/AGS 2023-130 |
 | Art. 40 al. 1<sup>bis</sup> | 07.09.2023 | 01.01.2024 | introduit | RO/AGS 2023-130 |
 | Art. 40 al. 3 | 07.09.2023 | 01.01.2024 | abrogé | RO/AGS 2023-130 |
