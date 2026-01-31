@@ -3,792 +3,489 @@ jurisdiction: "VS"
 number: "314.1"
 title: "Einführungsgesetz zum Bundesgesetz über das Jugendstrafrecht"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/244714/de"
+version: "2026-02-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/314.1/versions/3559/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19348"
-format: "pdf"
+format: "lexwork"
 ---
 
 314.1
 
-Einführungsgesetz zum Bundesgesetz über
-das Jugendstrafrecht
+Einführungsgesetz zum Bundesgesetz über das Jugendstrafrecht
+
 (EGJStG)
-vom 14.09.2006 (Stand 01.01.2018)
+
+vom 14.09.2006 (Stand 01.02.2026)
 
 Der Grosse Rat des Kantons Wallis
-eingesehen das Bundesgesetz über das Jugendstrafrecht vom 20. Juni
-2003 (Jugendstrafrecht, JStG);
+
+eingesehen das Bundesgesetz über das Jugendstrafrecht vom 20. Juni 2003 (Jugendstrafrecht, JStG);
+
 eingesehen die Artikel 31 und 42 Absatz 1 und 2 der Kantonsverfassung;
-eingesehen Artikel 43 des Gesetzes über die Organisation der Räte und die
-Beziehungen zwischen den Gewalten vom 28. März 1996;
+
+eingesehen Artikel 43 des Gesetzes über die Organisation der Räte und die Beziehungen zwischen den Gewalten vom 28. März 1996;
+
 auf Antrag des Staatsrates;
+
 verordnet:
 
-1 Allgemeine Bestimmungen
-Art. 1
+# 1 Allgemeine Bestimmungen
 
-Gegenstand
+###### Art. 1 Gegenstand
 
-Dieses Gesetz regelt die Zuständigkeit der Behörden, die mit der Anwendung des Jugendstrafrechts betraut sind.
-1
+<sup>1</sup> Dieses Gesetz regelt die Zuständigkeit der Behörden, die mit der Anwendung des Jugendstrafrechts betraut sind.
 
-Es enthält zudem die ergänzenden kantonalen Bestimmungen zum Bundesrecht.
-2
+<sup>2</sup> Es enthält zudem die ergänzenden kantonalen Bestimmungen zum Bundesrecht.
 
-3
+<sup>3</sup> Die kantonale und kommunale Spezialgesetzgebung bleibt vorbehalten.
 
-Die kantonale und kommunale Spezialgesetzgebung bleibt vorbehalten.
+###### Art. 2 Gleichstellung von Frau und Mann
 
-Art. 2
+<sup>1</sup> Jede Bezeichnung der Person, des Statuts oder der Funktion gilt in gleicher Weise für Mann oder Frau.
 
-Gleichstellung von Frau und Mann
+###### Art. 3 Persönlicher Geltungsbereich
 
-Jede Bezeichnung der Person, des Statuts oder der Funktion gilt in gleicher Weise für Mann oder Frau.
-1
+<sup>1</sup> Als Jugendlicher im Sinne des vorliegenden Gesetzes gilt, wer zwischen dem vollendeten 10. und dem vollendeten 18. Altersjahr eine mit Strafe bedrohte Tat begeht.
 
-* Änderungstabellen am Schluss des Erlasses
+<sup>2</sup> Begeht eine Person strafbare Handlungen teils vor, teils nach dem 18. Altersjahr, sind die Bestimmungen von Artikel 3 Absatz 2 JStG und die Vollzugsverordnung des Bundesrates anwendbar.
 
-1
+###### Art. 4 Bezug zum Gesetz über die Rechtspflege und zur Strafprozessordnung \*
 
-314.1
-Art. 3
+<sup>1</sup> Die Bestimmungen des Gesetzes über die Rechtspflege (RPflG) und der Strafprozessordnung (StPO) sind anwendbar, sofern die Bestimmungen des vorliegenden Gesetzes nicht abweichen. \*
 
-Persönlicher Geltungsbereich
+###### Art. 5 Allgemeine Grundsätze
 
-Als Jugendlicher im Sinne des vorliegenden Gesetzes gilt, wer zwischen
-dem vollendeten 10. und dem vollendeten 18. Altersjahr eine mit Strafe bedrohte Tat begeht.
-1
+<sup>1</sup> Bei der Anwendung dieses Gesetzes sind das Alter und die Reife des Jugendlichen ausschlaggebend.
 
-Begeht eine Person strafbare Handlungen teils vor, teils nach dem 18. Altersjahr, sind die Bestimmungen von Artikel 3 Absatz 2 JStG und die
-Vollzugsverordnung des Bundesrates anwendbar.
-2
+<sup>2</sup> In jedem Stand des strafrechtlichen Verfahrens achten die zuständigen Behörden den Jugendlichen, hören ihn persönlich an, und geben ihm Gelegenheit, aktiv am Verfahren teilzunehmen. Sie sorgen auch für einen raschen Ablauf des Verfahrens, insbesondere bei der Anordnung von Untersuchungshaft.
 
-Art. 4
+<sup>3</sup> Der Jugendrichter oder jede Person, die von ihm mit einer Abklärung der persönlichen Verhältnisse eines Jugendlichen, einer Beobachtung oder einer Begutachtung oder mit einer Schutzmassnahme beauftragt wurde, kann Informationen, einschliesslich persönlicher und vertraulicher Daten, zur Beurteilung der Situation und einer koordinierten Behandlung mit den nachfolgenden Partnern, die von der Situation betroffen sind, austauschen: \*
 
-Bezug zum Gesetz über die Gerichtsbehörden und zur Strafprozessordnung
+- a) den Dienststellen der kantonalen oder kommunalen Verwaltung, anderen öffentlich-rechtlichen Körperschaften und Einrichtungen;
+- b) den Verwaltungs- und Justizbehörden, Zivil- und Strafbehörden;
+- c) den privaten Organisationen und Institutionen;
+- d) den Gesundheitsfachleuten;
+- e) den Privatpersonen, die direkt an der Situation des betroffenen Jugendlichen beteiligt sind.
 
-Die Bestimmungen des Gesetzes über die Gerichtsbehörden (GGB) und
-der Strafprozessordnung (StPO) sind analog anwendbar, sofern die Bestimmungen des vorliegenden Gesetzes nicht abweichen.
-1
+# 2 Instruktion
 
-Art. 5
+###### Art. 6 \* …
 
-Allgemeine Grundsätze
+###### Art. 7 \* …
 
-Bei der Anwendung dieses Gesetzes sind das Alter und die Reife des Jugendlichen ausschlaggebend.
-1
+###### Art. 8 \* …
 
-In jedem Stand des strafrechtlichen Verfahrens achten die zuständigen Behörden den Jugendlichen, hören ihn persönlich an, und geben ihm Gelegenheit, aktiv am Verfahren teilzunehmen. Sie sorgen auch für einen raschen
-Ablauf des Verfahrens, insbesondere bei der Anordnung von Untersuchungshaft.
-2
+###### Art. 9 Abklärungen zur Person, Beobachtungen und Gutachten
 
-2 Instruktion
-Art. 6 *
+<sup>1</sup> Bei der Prüfung der persönlichen Verhältnisse des Jugendlichen arbeitet der Jugendrichter mit dem zuständigen Amt oder mit den im Bundesgesetz vorgesehenen Partnern zusammen. \*
 
-…
+<sup>1<sup>bis</sup></sup> Die Informationen werden an den Jugendrichter weitergeleitet, ohne dass eine Entbindung vom Amtsgeheimnis erforderlich ist. Das Berufsgeheimnis bleibt vorbehalten. \*
 
-Art. 7 *
+<sup>2</sup> Bei der Anordnung einer ambulanten oder stationären Beobachtung kann sich der Jugendrichter an folgende Partner wenden: \*
 
-…
+- a) \* den Sozialdienst des Jugendgerichts;
+- b) \* das für den Kindes- und Jugendschutz zuständige Amt, das im Jugendgesetz vorgesehen ist (zuständiges Amt);
+- c) \* Personen oder öffentliche oder private Einrichtungen, die im Jugendbereich tätig sind.
 
-Art. 8 *
+<sup>3</sup> Psychiatrische oder psychologische Gutachten sowie medizinische Abklärungen werden folgenden Partnern übertragen: \*
 
-…
+- a) \* den spezialisierten Diensten, die im Jugendgesetz vorgesehen sind;
+- b) \* den Gesundheitsfachleuten.
 
-2
+# 3 … \*
 
-314.1
-Art. 9
+###### Art. 10 \* …
 
-Abklärungen zur Person, Beobachtungen und Gutachten
+###### Art. 11 \* …
 
-Zur Abklärung der persönlichen Verhältnisse des Jugendlichen beansprucht der Jugendrichter das im Jugendgesetz vorgesehene Amt für Kindesschutz (zuständige Amt). Er wendet sich an alle öffentlichen und privaten
-Dienste und ersucht diese, ihm die dienlichen Auskünfte zu erteilen.
-1
+# 4 Vollzug der Schutzmassnahmen und der Strafen
 
-Zur Durchführung stationärer Beobachtungen gemäss Artikel 9 Absatz 1 in
-fine JStG werden die hierfür bestimmten kantonalen oder ausserkantonalen
-Einrichtungen bemüht.
-2
+## 4.1 Allgemeines
 
-Psychiatrische oder psychologische Gutachten sowie medizinische Abklärungen werden den im Jugendgesetz vorgesehenen spezialisierten Diensten
-oder anderen öffentlichen oder privaten Organisationen oder privat praktizierenden Ärzten übertragen.
-3
+###### Art. 12 Vollzugsbehörde - Vollzugsorgane
 
-3…*
-Art. 10 *
+<sup>1</sup> Die zuständige Behörde für den Vollzug der Strafbefehle und Urteile gegen Jugendliche ist der Jugendrichter. \*
 
-…
+<sup>2</sup> Für den Vollzug der Schutzmassnahmen und der Strafen kann sich der Jugendrichter an folgende Partner wenden: \*
 
-Art. 11 *
+- a) \* den Sozialdienst des Jugendgerichts;
+- b) \* das zuständige Amt;
+- c) \* die spezialisierten Dienste, die im Jugendgesetz vorgesehen sind;
+- d) \* die anderen Dienststellen der kantonalen oder kommunalen Verwaltung;
+- e) \* die Gesundheitsfachleute;
+- f) \* die anderen öffentlichen oder privaten Einrichtungen, die im Gesundheits- oder Jugendbereich tätig sind.
 
-…
+<sup>2<sup>bis</sup></sup> Wenn eine Strafe oder Massnahme über das Alter von 18 Jahren hinausgeht oder von einer Jugendstrafbehörde gegen einen Jugendlichen über 18 Jahre verhängt wird, kann die Vollstreckungsbehörde die Dienststelle beiziehen, in deren Zuständigkeitsbereich die Anwendung der Strafen und Massnahmen fällt. \*
 
-4 Vollzug der Schutzmassnahmen und der Strafen
-4.1 Allgemeines
-Art. 12
+<sup>3</sup> Zum Vollzug der Unterbringung greift der Jugendrichter auf Privatpersonen (Pflegefamilien) und auf alle kantonalen und ausserkantonalen Einrichtungen zurück, die eine spezialisierte Betreuung anbieten. \*
 
-Vollzugsbehörde - Vollzugsorgane
-
-Die zuständige Behörde für den Vollzug der Urteile gegen Jugendliche ist
-der Jugendrichter. Der Straf- und Massnahmenvollzugsrichter ist gemäss
-Einführungsgesetz zum Schweizerischen Strafgesetzbuch (EGStGB) nicht
-zuständig für den Vollzug der Urteile gegenüber Jugendlichen.
-1
+<sup>4</sup> Der Jugendrichter wählt die Familie oder Einrichtung aus, die am ehesten in der Lage zu sein scheint, dem Jugendlichen angemessene Erziehungshilfe, Pflege, Unterricht und Ausbildung zu gewähren. \*
 
-3
+<sup>5</sup> … \*
 
-314.1
-Für den Vollzug der Schutzmassnahmen und der Strafen verfügt der Jugendrichter über Sozialarbeiter, die Dienste und Infrastrukturen des zuständigen Amtes und die vom Jugendgesetz vorgesehenen spezialisierten Leistungen gemäss den Modalitäten, die vom Staatsrat in einem Reglement festgesetzt werden. In der Erfüllung ihrer Aufgaben sind die Sozialarbeiter dem
-Jugendrichter unterstellt, welcher verlangen kann, dass sich ihr Arbeitsort innerhalb seines Amtes befindet und dass Bereitschaftsdienste eingerichtet
-werden. Er kann zudem an alle öffentlichen oder privaten Dienste gelangen,
-die ihm entsprechende Unterstützung leisten können, so namentlich die in
-Artikel 9 Absatz 1 dieses Gesetzes genannten Stellen.
-2
-
-Zum Vollzug der Unterbringung greift der Jugendrichter auf Privatpersonen
-(Pflegefamilien) und auf alle anerkannten kantonalen und ausserkantonalen
-Einrichtungen zurück, die eine spezialisierte Betreuung anbieten. Kann die
-Unterbringung nicht in einer anerkannten Einrichtung gewährleistet werden,
-erfolgt sie ausnahmsweise und für eine beschränkte Dauer von höchstens
-sechs Monaten in einer nicht anerkannten Einrichtung. Die Bestimmungen
-über die Aufsicht der Unterbringung von Kindern bleiben vorbehalten.
-3
+###### Art. 13 Begleitung bei Massnahmen und Freiheitsentzug
 
-Hat der beauftragte Dienst die verlangte Abklärung über die persönlichen
-Verhältnisse des Jugendlichen erhoben, bezeichnet der Jugendrichter die
-Familie oder Einrichtung, die am geeignetsten scheint, dem betroffenen Jugendlichen die passende erzieherische Hilfe, Pflege, Schulung und Ausbildung zukommen zu lassen.
-4
+<sup>1</sup> Bei allen stationären Schutzmassnahmen und bei jedem Freiheitsentzug von mehr als 30 Tagen bezeichnet der Jugendrichter eine Person, welche den Jugendlichen beim Vollzug der Massnahme oder der Strafe begleitet. \*
 
-Wenn eine Einrichtung oder eine Familie den Bedürfnissen des Jugendlichen nicht mehr entspricht, so wird dieser in eine andere Einrichtung oder
-Familie versetzt, die seinen Bedürfnissen besser entgegenkommt.
-5
+<sup>2</sup> Diese Person gehört einer der folgenden Einrichtungen an: \*
 
-Art. 13
+- a) \* dem Sozialdienst des Jugendgerichts;
+- b) \* dem zuständigen Amt;
+- c) \* einer anderen öffentlichen oder privaten Einrichtung, die im Jugendbereich tätig ist;
+- d) \* einer anderen öffentlichen oder privaten Einrichtung, die im Bereich der Rückfallverhütung oder der sozialen Eingliederung tätig ist.
 
-Begleitung bei Massnahmen und Freiheitsentzug
+<sup>3</sup> Die zur Begleitung bezeichnete Person gewährleistet die Verbindung zwischen dem Jugendlichen, der Familie, der Einrichtung und der Jugendstrafgerichtsbarkeit und gibt periodisch Bericht über die Entwicklung der Verhältnisse.
 
-Bei allen ambulanten und stationären Schutzmassnahmen und bei jedem
-Freiheitsentzug von mehr als 30 Tagen bezeichnet der Richter eine Person,
-welche den Jugendlichen beim Vollzug der Massnahme oder der Strafe begleitet.
-1
+<sup>4</sup> Der Jugendrichter legt für jeden Fall die Häufigkeit der abzuliefernden Berichte fest. \*
 
-Diese Person gehört dem zuständigen Amt oder anderen in der Jugendarbeit tätigen Diensten an. Für diese Aufgabe kann ebenfalls eine Vertrauensperson bezeichnet werden.
-2
+## 4.2 Schutzmassnahmen
 
-Die zur Begleitung bezeichnete Person gewährleistet die Verbindung zwischen dem Jugendlichen, der Familie, der Einrichtung und der Jugendstrafgerichtsbarkeit und gibt periodisch Bericht über die Entwicklung der Verhältnisse.
-3
+###### Art. 14 Unterbringung in einer geschlossenen Einrichtung
 
-4
+<sup>1</sup> Sind die Voraussetzungen für die Anwendung von Artikel 15 Absatz 2 Buchstabe a JStG erfüllt, wird der Jugendliche einer geschlossenen Erziehungs- und Behandlungseinrichtung anvertraut, die befähigt ist, den Schutz des Jugendlichen gegen sich selbst zu gewährleisten und ihm die erforderliche psychische Behandlung zukommen zu lassen. \*
 
-314.1
-Der Richter legt für jeden Fall die Häufigkeit der abzuliefernden Berichte
-fest.
-4
+<sup>2</sup> Sind die Voraussetzungen für die Anwendung von Artikel 15 Absatz 2 Buchstabe b JStG erfüllt, wird der Jugendliche einer geschlossenen Erziehungs- und Behandlungseinrichtung anvertraut. \*
 
-4.2 Schutzmassnahmen
-Art. 14
+###### Art. 15 Disziplinarische Massnahmen
 
-Unterbringung in einer geschlossenen Einrichtung
+<sup>1</sup> Die Direktion der Einrichtung, der ein Jugendlicher strafrechtlich anvertraut ist, kann die Absonderung des Jugendlichen anordnen. Sie hat den Jugendlichen anzuhören, ihn über die Vorwürfe, die ihm gemacht werden, in Kenntnis zu setzen und ihren Entscheid dem Jugendrichter, der ihr den Betroffenen anvertraut hat, der Person, welche den Fall begleitet, und soweit möglich, den gesetzlichen Vertretern mitzuteilen.
 
-Sind die Voraussetzungen für die Anwendung von Artikel 15 Absatz 2
-Buchstabe a JStG erfüllt, vertraut die Jugendstrafgerichtsbarkeit den Jugendlichen einer geschlossenen Behandlungseinrichtung an, die befähigt ist,
-den Schutz des Jugendlichen gegen sich selbst zu gewährleisten und ihm
-die erforderliche psychische Behandlung zukommen zu lassen.
-1
+<sup>2</sup> Die Absonderung darf nicht länger als sieben aufeinander folgende Tage dauern, ist gemäss den Bedingungen, welche den Zielen der Massnahme entsprechen, auszuführen und in den Einrichtungen zu vollziehen, welche den vom betroffenen Departement gestellten Anforderungen genügen.
 
-Sind die Voraussetzungen für die Anwendung von Artikel 15 Absatz 2
-Buchstabe b JStG erfüllt, vertraut die Jugendstrafgerichtsbarkeit den Jugendlichen einer geschlossenen Erziehungseinrichtung an, die befähigt ist,
-den Schutz der Gesellschaft zu gewährleisten.
-2
+<sup>3</sup> Soweit möglich benutzt die Einrichtung zum Vollzug der disziplinarischen Massnahme ihre eigenen Mittel. Fehlen diese, kann auf die Konkordatseinrichtungen zurückgegriffen werden.
 
-Art. 15
+<sup>4</sup> Der Entscheid der disziplinarischen Massnahme kann mittels Beschwerde an den Jugendrichter weitergezogen werden, unter Vorbehalt der Befugnisse der Konkordatskommission, vorgesehen im Konkordat über den Vollzug der strafrechtlichen Einschliessungen Jugendlicher aus den Westschweizer Kantonen (und teilweise aus dem Kanton Tessin). \*
 
-Disziplinarische Massnahmen
+<sup>5</sup> Die Beschwerde beim Jugendrichter hat keine aufschiebende Wirkung, sofern der Jugendrichter nicht anders entscheidet. Der Jugendliche muss vorgängig angehört werden, nötigenfalls durch eine Delegation. Der Entscheid des Jugendrichters kann beim Kantonsgericht mittels Beschwerde angefochten werden. \*
 
-Die Direktion der Einrichtung, der ein Jugendlicher strafrechtlich anvertraut
-ist, kann die Absonderung des Jugendlichen anordnen. Sie hat den Jugendlichen anzuhören, ihn über die Vorwürfe, die ihm gemacht werden, in Kenntnis zu setzen und ihren Entscheid dem Jugendrichter, der ihr den Betroffenen anvertraut hat, der Person, welche den Fall begleitet, und soweit möglich, den gesetzlichen Vertretern mitzuteilen.
-1
+###### Art. 16 Änderung der Massnahme
 
-Die Absonderung darf nicht länger als sieben aufeinander folgende Tage
-dauern, ist gemäss den Bedingungen, welche den Zielen der Massnahme
-entsprechen, auszuführen und in den Einrichtungen zu vollziehen, welche
-den vom betroffenen Departement gestellten Anforderungen genügen.
-2
+<sup>1</sup> Der Jugendrichter prüft von Amtes wegen mindestens einmal pro Jahr, ob die Schutzmassnahme noch den Bedürfnissen des Jugendlichen entspricht. Sollte dies nicht der Fall sein, ist er befugt, die Massnahme zu ändern beziehungsweise zu beenden. \*
 
-Soweit möglich benutzt die Einrichtung zum Vollzug der disziplinarischen
-Massnahme ihre eigenen Mittel. Fehlen diese, kann auf die Konkordatseinrichtungen zurückgegriffen werden.
-3
+<sup>2</sup> Bei seiner Prüfung hört der Jugendrichter den Jugendlichen an und kann seine gesetzlichen Vertreter sowie alle Institutionen oder Personen anhören, die mit der Angelegenheit befasst sind, unter Vorbehalt besonderer Umstände. Er kann Zusatzberichte verlangen, ein Gutachten in Auftrag geben oder eine neutrale Ansicht einholen. \*
 
-Der Entscheid der disziplinarischen Massnahme kann mittels Beschwerde
-an den Jugendrichter weitergezogen werden. Die Beschwerde hat keine aufschiebende Wirkung, ausser wenn der Jugendrichter diese anordnet. Dieser
-wendet bei der Behandlung der Beschwerde analog die Vorschriften der Artikel 166 bis 175 der Strafprozessordnung an.
-4
+<sup>3</sup> Der Jugendliche und seine gesetzlichen Vertreter können jederzeit eine Änderung der Massnahme beantragen. Der Antrag muss schriftlich formuliert und begründet werden. \*
 
-5
+###### Art. 17 \* …
 
-314.1
-Art. 16
+###### Art. 18 Zusammenarbeit mit den Partnern \*
 
-Änderung der Massnahme
+<sup>1</sup> Der Jugendrichter sorgt für eine enge Zusammenarbeit mit den Kindes- und Erwachsenenschutzbehörden (nachfolgend: KESB) und der Kantonalen Dienststelle für die Jugend im Sinne eines erleichterten gegenseitigen Informationsaustausches. Er pflegt ebenfalls Kontakt zu den anderen öffentlichen und privaten Diensten, die sich mit den Problemen der Jugend im Kanton befassen. \*
 
-Der Jugendrichter überprüft, ob die Massnahme der Entwicklung des Jugendlichen angepasst ist. Verändern sich die Voraussetzungen bedeutsam,
-ist er unter Vorbehalt von Artikel 18 Absatz 1 JStG für die Änderung der
-Massnahme zuständig.
-1
+<sup>2</sup> Der Jugendrichter beziehungsweise das Jugendgericht ist zuständig, die Anträge gemäss Artikel 20 JStG einzureichen oder entgegenzunehmen.
 
-Vor jeder Änderung der Massnahme hört der Jugendrichter den Jugendlichen, seine gesetzlichen Vertreter, die Heimleiter sowie jene Personen und
-Dienste an, die mit der Angelegenheit befasst sind. Er kann Zusatzberichte
-verlangen oder eine neutrale Ansicht einholen.
-2
+## 4.3 Strafen
 
-Der Jugendliche, der im Massnahmevollzug ist, oder seine gesetzlichen
-Vertreter können jederzeit eine Änderung der laufenden Massnahme beantragen. Der Antrag muss schriftlich formuliert und begründet werden.
-3
+###### Art. 19 Begleitung bei aufgeschobenen Strafen
 
-Art. 17
+<sup>1</sup> Der Jugendrichter bezeichnet eine Person, die den Jugendlichen, dessen Strafe aufgeschoben wird, während der Probezeit begleitet:
 
-Beendigung der Massnahmen
+- a) zwingend in den Fällen der Artikel 29 und 35 JStG;
+- b) wahlweise im Falle des Artikels 22 Absatz 2 JStG.
 
-Der Jugendrichter überprüft halbjährlich, ob die Massnahme ihren Zweck
-ganz oder teilweise erreicht hat oder nicht. Ziel dieser Prüfung ist zu entscheiden, ob die Massnahme gemäss Artikel 19 JStG aufgehoben werden
-kann.
-1
+<sup>2</sup> … \*
 
-Vor dem Entscheid über die Beendigung oder Weiterführung der Massnahme hört der Jugendrichter den Jugendlichen, seine gesetzlichen Vertreter,
-die Heimleiter sowie jene Personen und Dienste an, die mit der Angelegenheit befasst sind. Er kann Zusatzberichte verlangen oder eine neutrale Ansicht einholen.
-2
+<sup>3</sup> … \*
 
-Der Jugendliche, der im Massnahmevollzug ist, oder seine gesetzlichen
-Vertreter, können jederzeit die Beendigung der laufenden Massnahme beantragen. Der Antrag muss schriftlich formuliert und begründet werden.
-3
+<sup>4</sup> … \*
 
-In jedem Fall ordnet der Jugendrichter die Beendigung der Massnahme an,
-sobald der Betroffene das 22. Altersjahr erfüllt hat.
-4
+<sup>5</sup> Im Übrigen ist Artikel 13 Absatz 2 und 4 dieses Gesetzes analog anwendbar.
 
-Art. 18
+###### Art. 20 Persönliche Leistungen - Allgemeine Grundsätze
 
-Zusammenarbeit mit den Behörden des Zivilrechts
+<sup>1</sup> Die persönlichen Leistungen gemäss Artikel 23 JStG werden so vollzogen, dass der Jugendliche beim Besuch der Schule und in seiner Ausbildung nicht behindert wird.
 
-Der Jugendrichter sorgt für eine enge Zusammenarbeit mit den Vormundschaftsämtern und der Kantonalen Dienststelle für die Jugend im Sinne eines erleichterten gegenseitigen Informationsaustausches. Er pflegt ebenfalls
-Kontakt zu den andern öffentlichen und privaten Diensten, die sich mit den
-Problemen der Jugend im Kanton befassen.
-1
+<sup>2</sup> Die persönlichen Leistungen können in der Form von Kursbesuchen bestehen, bei dem die aktive Beteiligung des Jugendlichen gefordert wird. Diese Kurse haben eine inhaltliche Verbindung mit der Art der strafbaren Handlung: Verkehrserziehungskurs, Gesundheitserziehungsstunde, Sexualunterricht usw. Die persönliche Leistung kann teils aus Beteiligung an einem Kurs, teils aus Arbeit bestehen.
 
-Der Jugendrichter beziehungsweise das Jugendgericht ist zuständig, die
-Anträge gemäss Artikel 20 JStG einzureichen oder entgegenzunehmen.
-2
+<sup>3</sup> Die persönliche Leistung in Form von Arbeit wird zu Gunsten sozialer Einrichtungen, gemeinnütziger Werke, hilfsbedürftiger Personen oder des Opfers erbracht. Der verurteilte Jugendliche arbeitet in seiner Freizeit und unentgeltlich.
 
-6
+<sup>4</sup> … \*
 
-314.1
-4.3 Strafen
-Art. 19
+<sup>5</sup> Für die Regelung des Schadens, der einem Dritten von der verurteilten Person in Ausübung der persönlichen Leistung zugefügt wird, ist das Gesetz über die Verantwortlichkeit der öffentlichen Gemeinwesen und ihrer Amtsträger anwendbar.
 
-Begleitung bei aufgeschobenen Strafen
+<sup>6</sup> Der Jugendliche, der eine persönliche Leistung erbringt, ist durch den Staat zusätzlich gegen allfällige Unfallrisiken versichert.
 
-Der Jugendrichter bezeichnet eine Person, die den Jugendlichen, dessen
-Strafe aufgeschoben wird, während der Probezeit begleitet:
-1
+###### Art. 21 Persönliche Leistungen - Organisation
 
-a)
-b)
+<sup>1</sup> Der Jugendrichter bestimmt Art und Form der persönlichen Leistung sowie die Art und Weise ihres Vollzugs; er organisiert die persönliche Leistung, legt Tag und Stunde fest, an denen sie zu erbringen ist, entscheidet und organisiert eine eventuelle Aufsicht. \*
 
-zwingend in den Fällen der Artikel 29 und 35 JStG;
-wahlweise im Falle des Artikels 22 Absatz 2 JStG.
+<sup>2</sup> Er lädt den Jugendlichen zum Vollzug der persönlichen Leistung ein, sobald der Strafbefehl oder das Urteil vollstreckbar ist. Der Jugendrichter kann die vorzeitige Vollstreckung genehmigen. \*
 
-Nach Ablauf der Probezeit hat sich der Jugendrichter nach Anhören aller
-mit der Angelegenheit befassten Personen über Erfolg oder Nichterfolg der
-Bewährung zu äussern.
-2
+<sup>3</sup> Nach Erbringen der persönlichen Leistung stellt der Leistungsbegünstigte oder der Vollzugsverantwortliche eine Bestätigung aus, die über die erbrachte Arbeit oder über den besuchten Kurs Aufschluss gibt.
 
-Wenn die Probezeit mit Erfolg bestanden ist, hat er das richterliche Eingreifen zu beenden.
-3
+<sup>4</sup> Leistet der vorgeladene Jugendliche dem Aufgebot ohne genügenden Grund keine Folge oder beachtet er die zur Ausübung der Leistung gestellten Bedingungen nicht, so erteilt ihm der Richter eine Ermahnung und legt einen neuen Termin fest. Er hört, wenn nötig, den Jugendlichen und seine gesetzlichen Vertreter an.
 
-Wenn die Probezeit nicht bestanden wird, hat der Jugendrichter in seiner
-Eigenschaft als Vollzugsbehörde:
-4
+<sup>5</sup> Erbringt der Jugendliche trotz Ermahnung seine Aufgabe nicht und hat er zur Zeit der Tat das 15. Altersjahr nicht vollendet, so verpflichtet der Jugendrichter den Jugendlichen, die persönliche Leistung unter der direkten Aufsicht, des Sozialdienstes des Jugendgerichts, des zuständigen Amtes oder einer anderen Person, die von der Vollstreckungsbehörde ernannt wurde, zu erbringen. Ist der Jugendliche mehr als 15 Jahre alt, übermittelt der Jugendrichter die Akte an die Urteilsbehörde, welche die Zweckmässigkeit der Umwandlung im Sinne von Artikel 23 Absatz 6 JStG prüft. \*
 
-a)
-b)
+###### Art. 22 Qualifizierte persönliche Leistung
 
-bei Missachten der Weisungen den Vollzug der Strafe anzuordnen,
-oder
-bei einer neuen strafbaren Handlung die Angelegenheit der Urteilsbehörde zu neuem Entscheid zu übermitteln.
+<sup>1</sup> … \*
 
-Im Übrigen ist Artikel 13 Absatz 2 und 4 dieses Gesetzes analog anwendbar.
-5
+<sup>2</sup> Die Vollstreckungsbehörde kann einen der folgenden Partner mit der Überwachung der qualifizierten persönlichen Leistung beauftragen: \*
 
-Art. 20
+- a) \* den Sozialdienst des Jugendgerichts;
+- b) \* das zuständige Amt;
+- c) \* eine andere Dienststelle der kantonalen oder kommunalen Verwaltung;
+- d) \* eine andere öffentliche oder private Einrichtung, die im Jugendbereich tätig ist.
 
-Persönliche Leistungen - Allgemeine Grundsätze
+<sup>3</sup> Bei der Verpflichtung zu einem Auswärtsaufenthalt werden die Aufenthalts- und die Reisekosten des Jugendlichen den Strafvollzugskosten gleichgesetzt.
 
-Die persönlichen Leistungen gemäss Artikel 23 JStG werden so vollzogen,
-dass der Jugendliche beim Besuch der Schule und in seiner Ausbildung
-nicht behindert wird.
-1
+<sup>4</sup> Im Übrigen sind Artikel 20 Absatz 3 bis 6 sowie Artikel 21 des vorliegenden Gesetzes anwendbar.
 
-Die persönlichen Leistungen können in der Form von Kursbesuchen bestehen, bei dem die aktive Beteiligung des Jugendlichen gefordert wird. Diese
-Kurse haben eine inhaltliche Verbindung mit der Art der strafbaren Handlung: Verkehrserziehungskurs, Gesundheitserziehungsstunde, Sexualunterricht usw. Die persönliche Leistung kann teils aus Beteiligung an einem
-Kurs, teils aus Arbeit bestehen.
-2
+###### Art. 23 Busse
 
-Die persönliche Leistung in Form von Arbeit wird zu Gunsten sozialer Einrichtungen, gemeinnütziger Werke, hilfsbedürftiger Personen oder des Opfers erbracht. Der verurteilte Jugendliche arbeitet in seiner Freizeit und unentgeltlich.
-3
+<sup>1</sup> Der Jugendrichter besorgt das Inkasso der Bussen. Beim Vollzug dieser Aufgabe achtet er darauf, den finanziellen Verhältnissen des Jugendlichen zum Zeitpunkt des Inkassos Rechnung zu tragen und die Bezahlung des Betrages durch die gesetzlichen Vertreter zu vermeiden.
 
-7
+<sup>2</sup> Der Jugendrichter legt die Frist fest, innert welcher der Jugendliche den Betrag zu entrichten hat. Er kann nach seinem Ermessen Teilzahlungen gewähren oder die Zahlungsfrist erstrecken, wenn stichhaltige Gründe angerufen werden.
 
-314.1
-Der Jugendrichter legt Form und Modalitäten des Vollzuges der persönlichen Leistung, die Organisation der Kurse oder der Arbeit sowie die Beaufsichtigung des verurteilten Jugendlichen fest.
-4
+<sup>3</sup> Ist der Jugendliche ohne sein Verschulden ausserstande, den im Strafbefehl oder im Urteil festgesetzten Betrag der Busse zu entrichten, so kann der Jugendrichter beziehungsweise das Jugendgericht die Busse herabsetzen. Der Jugendliche muss ein schriftliches Gesuch einreichen und seine neuen Verhältnisse sowie die Gründe, die dazu geführt haben, darlegen. Die Urteilsbehörde teilt ihren neuen Entscheid der Vollzugsbehörde mit. \*
 
-Für die Regelung des Schadens, der einem Dritten von der verurteilten
-Person in Ausübung der persönlichen Leistung zugefügt wird, ist das Gesetz
-über die Verantwortlichkeit der öffentlichen Gemeinwesen und ihrer Amtsträger anwendbar.
-5
+<sup>4</sup> Bezahlt der Verurteilte trotz Verwarnung die Busse nicht, übermittelt der Jugendrichter die Akte der Urteilsbehörde, welche die Zweckmässigkeit der Umwandlung im Sinne von Artikel 24 Absatz 5 JStG prüft. \*
 
-Der Jugendliche, der eine persönliche Leistung erbringt, ist durch den
-Staat zusätzlich gegen allfällige Unfallrisiken versichert.
-6
+<sup>5</sup> Auf ausdrückliches Verlangen des Jugendlichen kann der Jugendrichter die Busse ganz oder teilweise in eine persönliche Leistung umwandeln, ausser im Fall von Artikel 24 Absatz 3 in fine JStG. Dabei bestimmt der Richter nach freiem Ermessen den Umwandlungssatz und berücksichtigt dabei das Alter und die Finanzkraft des Betroffenen. Bei dieser Form der Leistung sind die Bestimmungen der Artikel 20 und 21 des vorliegenden Gesetzes anwendbar.
 
-Art. 21
+###### Art. 24 Freiheitsentzug - Allgemeine Bestimmungen
 
-Persönliche Leistungen - Organisation
+<sup>1</sup> Die für den Straf- und Massnahmenvollzug zuständige Dienststelle stellt der Jugendstrafjustiz die geeigneten Strukturen für den Vollzug des Freiheitsentzugs, der in Anwendung von Artikel 25 JStG angeordnet wird, zur Verfügung. Dazu gehört insbesondere das unter ihrer Leitung stehende öffentlich-rechtliche Massnahmenzentrum Pramont. \*
 
-Der Jugendrichter bestimmt Art und Form der zu erbringenden persönlichen Leistung und legt zudem Tag und Stunde des Vollzugs fest.
-1
+<sup>2</sup> … \*
 
-Er lädt den Jugendlichen zur Arbeit oder zum Besuch der Kurse ein, sobald
-das Urteil vollstreckbar ist oder unmittelbar nach Ausfällen des Urteils, wenn
-der Jugendliche und seine gesetzlichen Vertreter damit einverstanden sind
-oder dies verlangen.
-2
+<sup>3</sup> In jedem Fall werden die Jugendlichen von den Erwachsenen getrennt.
 
-Nach Erbringen der persönlichen Leistung stellt der Leistungsbegünstigte
-oder der Vollzugsverantwortliche eine Bestätigung aus, die über die erbrachte Arbeit oder über den besuchten Kurs Aufschluss gibt.
-3
+###### Art. 25 Grundsätze betreffend die Freiheitsentzugsordnung
 
-Leistet der vorgeladene Jugendliche dem Aufgebot ohne genügenden
-Grund keine Folge oder beachtet er die zur Ausübung der Leistung gestellten Bedingungen nicht, so erteilt ihm der Richter eine Ermahnung und legt
-einen neuen Termin fest. Er hört, wenn nötig, den Jugendlichen und seine
-gesetzlichen Vertreter an.
-4
+<sup>1</sup> Der der Freiheit entzogene Jugendliche hat Anspruch auf besonderen Schutz, der sich aus seinem Alter, seiner Verletzlichkeit und der Achtung seiner Rechte ergibt.
 
-Erbringt der Jugendliche trotz Ermahnung seine Aufgabe nicht und hat er
-zur Zeit der Tat das 15. Altersjahr nicht vollendet, so verpflichtet der Richter
-den Jugendlichen, die persönliche Leistung unter der direkten Aufsicht des
-zuständigen Amtes zu erbringen. Ist der Jugendliche mehr als 15 Jahre alt,
-stellt der Jugendrichter die Verweigerung des Jugendlichen fest und übermittelt den Bericht an die Urteilsbehörde zum Umwandlungsentscheid gemäss Artikel 23 Absatz 6 JStG.
-5
+<sup>2</sup> … \*
 
-Art. 22
+<sup>3</sup> Er hat Anspruch auf körperliche und seelische Integrität und auf Sicherheit. Die Strafe soll seine gesellschaftliche Eingliederung fördern.
 
-Qualifizierte persönliche Leistung
+<sup>4</sup> In der Ausübung seiner Rechte wird der Jugendliche nur in dem Masse eingeschränkt, als es der Freiheitsentzug, das Leben in der Gemeinschaft und der normale Tagesablauf der Einrichtung erfordern.
 
-Bei Anwendung von Artikel 23 Absatz 3 zweiter Satz JStG besteht die persönliche Leistung notwendigerweise im Erbringen einer Arbeit allgemeinen
-Nutzens.
-1
+<sup>5</sup> Das Reglement der Einrichtung bestimmt die Rechte und Pflichten des der Freiheit entzogenen Jugendlichen.
 
-8
+<sup>6</sup> Im Übrigen werden die Bestimmungen des Konkordats über den Vollzug der strafrechtlichen Einschliessungen Jugendlicher aus den Westschweizer Kantonen (und teilweise aus dem Kanton Tessin) analog angewendet. \*
 
-314.1
-Die direkte Aufsicht dieser Arbeit obliegt dem zuständigen Amt oder einer
-Organisation, die derartige Leistungen auf kantonaler oder ausserkantonaler
-Ebene erbringt. Im letzteren Fall übernimmt diese Organisation das Deckungsrisiko für allfällige Schäden, die Dritten beim Vollzug der Arbeit zugefügt werden.
-2
+###### Art. 26 \* …
 
-Bei der Verpflichtung zu einem Auswärtsaufenthalt werden die Aufenthaltsund die Reisekosten des Jugendlichen den Strafvollzugskosten gleichgesetzt.
-3
+###### Art. 27 Bedingte Entlassung aus dem Freiheitsentzug
 
-Im Übrigen sind Artikel 20 Absatz 3 bis 6 sowie Artikel 21 des vorliegenden
-Gesetzes anwendbar.
-4
+<sup>1</sup> Bei der bedingten Entlassung aus dem Freiheitsentzug wendet der Jugendrichter die Bestimmungen der Artikel 28 bis 31 JStG an.
 
-Art. 23
+<sup>2</sup> … \*
 
-Busse
+<sup>3</sup> Begeht der verurteilte, inzwischen erwachsen gewordene Jugendliche während der Probezeit eine neue strafbare Handlung, so ist die Urteilsbehörde der ordentlichen Strafjustiz gemäss Artikel 89 StGB für den Widerruf der bedingten Entlassung zuständig.
 
-Der Jugendrichter besorgt das Inkasso der Bussen. Beim Vollzug dieser
-Aufgabe achtet er darauf, den finanziellen Verhältnissen des Jugendlichen
-zum Zeitpunkt des Inkassos Rechnung zu tragen und die Bezahlung des Betrages durch die gesetzlichen Vertreter zu vermeiden.
-1
+###### Art. 28 Zusammentreffen von Schutzmassnahmen und Freiheitsentzug
 
-Der Jugendrichter legt die Frist fest, innert welcher der Jugendliche den
-Betrag zu entrichten hat. Er kann nach seinem Ermessen Teilzahlungen
-gewähren oder die Zahlungsfrist erstrecken, wenn stichhaltige Gründe angerufen werden.
-2
+<sup>1</sup> Treffen Schutzmassnahmen und Freiheitsentzug zusammen, wendet der Jugendrichter die Bestimmungen des Artikel 32 JStG an.
 
-Ist der Jugendliche ohne sein Verschulden ausserstande den durch Urteil
-festgesetzten Betrag der Busse zu entrichten, so kann der Jugendrichter beziehungsweise das Jugendgericht die Busse herabsetzen. Der Jugendliche
-muss ein schriftliches Gesuch einreichen und seine neuen Verhältnisse sowie die Gründe, die dazu geführt haben, darlegen. Die Urteilsbehörde teilt
-ihren neuen Entscheid der Vollzugsbehörde mit.
-3
+<sup>2</sup> Zur Beurteilung, ob die Unterbringung ihren Zweck erfüllt hat, hört der Jugendrichter den Jugendlichen, seine gesetzlichen Vertreter sowie jene Personen und Dienste an, die mit der Angelegenheit befasst sind. Er kann Zusatzberichte verlangen oder die Ansicht eines Unbeteiligten einholen.
 
-Erfüllt der Jugendliche die gestellten Bedingungen nicht, erteilt ihm der
-Richter eine Verwarnung und legt einen neuen Fälligkeitstermin fest. Er hört,
-wenn nötig, den Jugendlichen und seine gesetzlichen Vertreter an. Bezahlt
-der Verurteilte trotz Verwarnung die Busse nicht, stellt der Jugendrichter die
-Tatsache fest und übermittelt den Bericht der Urteilsbehörde zum Umwandlungsentscheid gemäss Artikel 24 Absatz 5 JStG.
-4
+<sup>3</sup> Hat die Unterbringung, die mit Freiheitsentzug zusammentraf, ihren Zweck erfüllt, fällt der Jugendrichter einen begründeten Entscheid, in welchem er vom Vollzug des Freiheitsentzuges Umgang nimmt.
 
-Auf ausdrückliches Verlangen des Jugendlichen kann der Jugendrichter
-die Busse ganz oder teilweise in eine persönliche Leistung umwandeln, ausser im Fall von Artikel 24 Absatz 3 in fine JStG. Dabei bestimmt der Richter
-nach freiem Ermessen den Umwandlungssatz und berücksichtigt dabei das
-Alter und die Finanzkraft des Betroffenen. Bei dieser Form der Leistung sind
-die Bestimmungen der Artikel 20 und 21 des vorliegenden Gesetzes anwendbar.
-5
+<sup>4</sup> Setzt der Jugendrichter der Unterbringung, die mit Freiheitsentzug zusammentraf, aus einem anderen Grund als dem erfolgreichen Ausgang der Massnahme ein Ende, übermittelt er die Akte der Urteilsbehörde, die entscheidet, ob und in welchem Masse der Freiheitsentzug noch zu vollziehen ist. \*
 
-9
+<sup>5</sup> Beim Zusammentreffen von ambulanten Massnahmen mit Freiheitsentzug steht der Urteilsbehörde der Entscheid zu, den Freiheitsentzug zu vollziehen oder nicht. Schiebt sie den Vollzug des Freiheitsentzuges auf, geht der Jugendrichter bei der Aufhebung der erfolgreichen Massnahme nach den Absätzen 2 und 3 und bei erfolglosem Ausgang nach Absatz 4 dieses Artikels vor.
 
-314.1
-Art. 24
+###### Art. 29 \* Kantonales Strafrecht
 
-Freiheitsentzug - Allgemeine Bestimmungen
+<sup>1</sup> Die Bestimmungen des Bundesgesetzes über das Jugendstrafrecht gelten für die Strafverfolgung der Übertretungen des kantonalen oder kommunalen Rechts, mit Ausnahme der Artikel 5, 12, 13, 14, 15, 16a, 23 Absatz 6 Buchstabe b und 25. Die Busse darf ausserdem 1'000 Franken nicht überschreiten und darf nicht in eine Ersatzfreiheitsstrafe umgewandelt werden. \*
 
-Die für den Straf- und Massnahmenvollzug zuständige Dienststelle (nachstehend: Dienststelle) stellt der Jugendstrafjustiz die geeigneten Strukturen
-für den Vollzug des Freiheitsentzugs, der in Anwendung von Artikel 25 JStG
-angeordnet wird, zur Verfügung. Dazu gehört insbesondere die unter ihrer
-Leitung stehende öffentlich-rechtliche Anstalt Pramont. *
-1
+<sup>2</sup> Ergeben sich Anhaltspunkte dafür, dass eine Schutzmassnahme im Sinne des Schweizerischen Zivilgesetzbuchs angeordnet oder geändert werden muss, erfolgt eine Meldung an die KESB des Wohnorts des Jugendlichen. \*
 
-Der tageweise Strafvollzug und der Vollzug in der Form der Halbgefangenschaft werden in den Erziehungsanstalten vollstreckt (Art. 27 JStG).
-2
+<sup>3</sup> Der Jugendrichter, das Polizeigericht und die Verwaltungsbehörde sorgen dafür, dass die in ihre Zuständigkeit fallenden Strafbescheide gegen Übertretungen vollstreckt werden.
 
-3
+# 5 Übergangs- und Schlussbestimmungen
 
-In jedem Fall werden die Jugendlichen von den Erwachsenen getrennt.
+###### Art. 30 Aufbewahren und Einsehen der Akten
 
-Art. 25
+<sup>1</sup> Die Strafakten Jugendlicher unterstehen den besonderen Bestimmungen über die Archivierung der Gerichtsakten.
 
-Grundsätze betreffend die Freiheitsentzugsordnung
+###### Art. 31 \* …
 
-Der der Freiheit entzogene Jugendliche hat Anspruch auf besonderen
-Schutz, der sich aus seinem Alter, seiner Verletzlichkeit und der Achtung
-seiner Rechte ergibt.
-1
+###### Art. 32 Änderung bisherigen Rechts
 
-Er darf nicht wegen seiner Rasse, seiner Hautfarbe, seines Geschlechts,
-seines Alters, seiner Sprache, seiner Nationalität, seiner Religion, seiner religiösen Überzeugungen oder seiner kulturellen Gepflogenheiten diskriminiert
-werden.
-2
+<sup>1</sup> Das Gesetz über die Gerichtsbehörden vom 27. Juni 2000 wird geändert.
 
-Er hat Anspruch auf körperliche und seelische Integrität und auf Sicherheit.
-Die Strafe soll seine gesellschaftliche Eingliederung fördern.
-3
+<sup>2</sup> Die Strafprozessordnung vom 22. Februar 1962 wird geändert.
 
-In der Ausübung seiner Rechte wird der Jugendliche nur in dem Masse
-eingeschränkt, als es der Freiheitsentzug, das Leben in der Gemeinschaft
-und der normale Tagesablauf der Einrichtung erfordern.
-4
+<sup>3</sup> Das Jugendgesetz vom 11. Mai 2000 wird geändert.
 
-Das Reglement der Einrichtung bestimmt die Rechte und Pflichten des der
-Freiheit entzogenen Jugendlichen.
-5
+<sup>4</sup> Das Ausführungsgesetz über die Bundesgesetzgebung betreffend den Strassenverkehr vom 30. September 1987 wird geändert.
 
-Im Übrigen werden die Bestimmungen des Konkordats der Westschweizer
-Kantone über den Vollzug des strafrechtlichen Freiheitsentzuges Jugendlicher analog angewendet.
-6
+###### Art. 33 Aufhebungen
 
-Art. 26
+<sup>1</sup> Alle dem vorliegenden Gesetz widersprechenden Bestimmungen sind aufgehoben.
 
-Verschiedene Formen des Freiheitsentzuges
+###### Art. 34 Schlussbestimmungen
 
-Der Jugendliche, der zu einem Freiheitsentzug von nicht mehr als 30 Tagen verurteilt ist, verbüsst die Strafe in einer geeigneten kantonalen Einrichtung. Er kann in Form des tageweisen Vollzuges (Art. 79 Abs. 2 StGB) oder
-der Halbgefangenschaft (Art. 77b StGB) vollzogen werden.
-1
+<sup>1</sup> Die Artikel 1 bis 31 sowie 33 unterstehen nicht dem fakultativen Referendum, da sie in Anwendung eines Bundesgesetzes verordnet werden.
 
-10
+<sup>2</sup> Artikel 32 wird dem fakultativen Referendum unterstellt.
 
-314.1
-Der Jugendliche, der zu einem Freiheitsentzug von nicht mehr als drei Monaten verurteilt ist, kann mit einem ausdrücklichen Gesuch an den Jugendrichter beziehungsweise an das Jugendgericht die Umwandlung des
-Freiheitsentzuges in eine persönliche Leistung beantragen, ausgenommen
-im Falle von Artikel 26 Ende des ersten Satzes JStG. In diesem Falle ordnet
-der Jugendrichter beziehungsweise das Jugendgericht den Vollzug einer
-persönlichen Leistung gleicher Dauer wie jene des ausgesprochenen
-Freiheitsentzuges an. Dieses Gesuch kann bei Strafantritt für die ganze
-Dauer der Strafe oder während dem Verbüssen der Strafe für deren Restdauer gestellt werden. Bei dieser Form der Leistung sind die Bestimmungen
-der Artikel 20 und 21 des vorliegenden Gesetzes anwendbar.
-2
+<sup>3</sup> Der Staatsrat bestimmt das Datum, an dem das vorliegende Gesetz in Kraft tritt.
 
-Der Jugendliche, der zu einem Freiheitsentzug von nicht mehr als einem
-Jahr verurteilt ist, verbüsst die Strafe in einer geeigneten kantonalen oder in
-einer von den Konkordatsinstanzen zur Verfügung gestellten Einrichtung.
-Der Freiheitsentzug kann in Form der Halbgefangenschaft (Art. 77b StGB)
-vollzogen werden.
-3
+CSW BO/Abl. 38/2006, 52/2006
 
-Der Jugendliche, der zu einem Freiheitsentzug von mehr als einem Jahr
-verurteilt ist, verbüsst seine Strafe in einer geeigneten Einrichtung, die durch
-die Konkordatsinstanzen zur Verfügung gestellt wird.
-4
+# Änderungstabelle - Nach Beschluss
 
-Art. 27
+| Beschluss | Inkrafttreten | Element | Änderung | Quelle Publikation |
+|---|---|---|---|---|
+| 14.09.2006 | 01.01.2007 | Erlass | Erstfassung | BO/Abl. 38/2006, 52/2006 |
+| 12.11.2009 | 01.01.2011 | Art. 6 | aufgehoben | BO/Abl. 49/2009, 26/2010 |
+| 12.11.2009 | 01.01.2011 | Art. 7 | aufgehoben | BO/Abl. 49/2009, 26/2010 |
+| 12.11.2009 | 01.01.2011 | Art. 8 | aufgehoben | BO/Abl. 49/2009, 26/2010 |
+| 12.11.2009 | 01.01.2011 | Titel 3 | aufgehoben | BO/Abl. 49/2009, 26/2010 |
+| 12.11.2009 | 01.01.2011 | Art. 10 | aufgehoben | BO/Abl. 49/2009, 26/2010 |
+| 12.11.2009 | 01.01.2011 | Art. 11 | aufgehoben | BO/Abl. 49/2009, 26/2010 |
+| 12.11.2009 | 01.01.2011 | Art. 29 | totalrevidiert | BO/Abl. 49/2009, 26/2010 |
+| 12.05.2016 | 01.01.2018 | Art. 24 Abs. 1 | geändert | BO/Abl. 24/2016, 40/2017 |
+| 12.05.2016 | 01.01.2018 | Art. 27 Abs. 2 | geändert | BO/Abl. 24/2016, 40/2017 |
+| 11.09.2025 | 01.02.2026 | Art. 4 | Titel geändert | RO/AGS 2026-009 |
+| 11.09.2025 | 01.02.2026 | Art. 4 Abs. 1 | geändert | RO/AGS 2026-009 |
+| 11.09.2025 | 01.02.2026 | Art. 5 Abs. 3 | eingefügt | RO/AGS 2026-009 |
+| 11.09.2025 | 01.02.2026 | Art. 9 Abs. 1 | geändert | RO/AGS 2026-009 |
+| 11.09.2025 | 01.02.2026 | Art. 9 Abs. 1<sup>bis</sup> | eingefügt | RO/AGS 2026-009 |
+| 11.09.2025 | 01.02.2026 | Art. 9 Abs. 2 | geändert | RO/AGS 2026-009 |
+| 11.09.2025 | 01.02.2026 | Art. 9 Abs. 2, a) | eingefügt | RO/AGS 2026-009 |
+| 11.09.2025 | 01.02.2026 | Art. 9 Abs. 2, b) | eingefügt | RO/AGS 2026-009 |
+| 11.09.2025 | 01.02.2026 | Art. 9 Abs. 2, c) | eingefügt | RO/AGS 2026-009 |
+| 11.09.2025 | 01.02.2026 | Art. 9 Abs. 3 | geändert | RO/AGS 2026-009 |
+| 11.09.2025 | 01.02.2026 | Art. 9 Abs. 3, a) | eingefügt | RO/AGS 2026-009 |
+| 11.09.2025 | 01.02.2026 | Art. 9 Abs. 3, b) | eingefügt | RO/AGS 2026-009 |
+| 11.09.2025 | 01.02.2026 | Art. 12 Abs. 1 | geändert | RO/AGS 2026-009 |
+| 11.09.2025 | 01.02.2026 | Art. 12 Abs. 2 | geändert | RO/AGS 2026-009 |
+| 11.09.2025 | 01.02.2026 | Art. 12 Abs. 2, a) | eingefügt | RO/AGS 2026-009 |
+| 11.09.2025 | 01.02.2026 | Art. 12 Abs. 2, b) | eingefügt | RO/AGS 2026-009 |
+| 11.09.2025 | 01.02.2026 | Art. 12 Abs. 2, c) | eingefügt | RO/AGS 2026-009 |
+| 11.09.2025 | 01.02.2026 | Art. 12 Abs. 2, d) | eingefügt | RO/AGS 2026-009 |
+| 11.09.2025 | 01.02.2026 | Art. 12 Abs. 2, e) | eingefügt | RO/AGS 2026-009 |
+| 11.09.2025 | 01.02.2026 | Art. 12 Abs. 2, f) | eingefügt | RO/AGS 2026-009 |
+| 11.09.2025 | 01.02.2026 | Art. 12 Abs. 2<sup>bis</sup> | eingefügt | RO/AGS 2026-009 |
+| 11.09.2025 | 01.02.2026 | Art. 12 Abs. 3 | geändert | RO/AGS 2026-009 |
+| 11.09.2025 | 01.02.2026 | Art. 12 Abs. 4 | geändert | RO/AGS 2026-009 |
+| 11.09.2025 | 01.02.2026 | Art. 12 Abs. 5 | aufgehoben | RO/AGS 2026-009 |
+| 11.09.2025 | 01.02.2026 | Art. 13 Abs. 1 | geändert | RO/AGS 2026-009 |
+| 11.09.2025 | 01.02.2026 | Art. 13 Abs. 2 | geändert | RO/AGS 2026-009 |
+| 11.09.2025 | 01.02.2026 | Art. 13 Abs. 2, a) | eingefügt | RO/AGS 2026-009 |
+| 11.09.2025 | 01.02.2026 | Art. 13 Abs. 2, b) | eingefügt | RO/AGS 2026-009 |
+| 11.09.2025 | 01.02.2026 | Art. 13 Abs. 2, c) | eingefügt | RO/AGS 2026-009 |
+| 11.09.2025 | 01.02.2026 | Art. 13 Abs. 2, d) | eingefügt | RO/AGS 2026-009 |
+| 11.09.2025 | 01.02.2026 | Art. 13 Abs. 4 | geändert | RO/AGS 2026-009 |
+| 11.09.2025 | 01.02.2026 | Art. 14 Abs. 1 | geändert | RO/AGS 2026-009 |
+| 11.09.2025 | 01.02.2026 | Art. 14 Abs. 2 | geändert | RO/AGS 2026-009 |
+| 11.09.2025 | 01.02.2026 | Art. 15 Abs. 4 | geändert | RO/AGS 2026-009 |
+| 11.09.2025 | 01.02.2026 | Art. 15 Abs. 5 | eingefügt | RO/AGS 2026-009 |
+| 11.09.2025 | 01.02.2026 | Art. 16 Abs. 1 | geändert | RO/AGS 2026-009 |
+| 11.09.2025 | 01.02.2026 | Art. 16 Abs. 2 | geändert | RO/AGS 2026-009 |
+| 11.09.2025 | 01.02.2026 | Art. 16 Abs. 3 | geändert | RO/AGS 2026-009 |
+| 11.09.2025 | 01.02.2026 | Art. 17 | aufgehoben | RO/AGS 2026-009 |
+| 11.09.2025 | 01.02.2026 | Art. 18 | Titel geändert | RO/AGS 2026-009 |
+| 11.09.2025 | 01.02.2026 | Art. 18 Abs. 1 | geändert | RO/AGS 2026-009 |
+| 11.09.2025 | 01.02.2026 | Art. 19 Abs. 2 | aufgehoben | RO/AGS 2026-009 |
+| 11.09.2025 | 01.02.2026 | Art. 19 Abs. 3 | aufgehoben | RO/AGS 2026-009 |
+| 11.09.2025 | 01.02.2026 | Art. 19 Abs. 4 | aufgehoben | RO/AGS 2026-009 |
+| 11.09.2025 | 01.02.2026 | Art. 20 Abs. 4 | aufgehoben | RO/AGS 2026-009 |
+| 11.09.2025 | 01.02.2026 | Art. 21 Abs. 1 | geändert | RO/AGS 2026-009 |
+| 11.09.2025 | 01.02.2026 | Art. 21 Abs. 2 | geändert | RO/AGS 2026-009 |
+| 11.09.2025 | 01.02.2026 | Art. 21 Abs. 5 | geändert | RO/AGS 2026-009 |
+| 11.09.2025 | 01.02.2026 | Art. 22 Abs. 1 | aufgehoben | RO/AGS 2026-009 |
+| 11.09.2025 | 01.02.2026 | Art. 22 Abs. 2 | geändert | RO/AGS 2026-009 |
+| 11.09.2025 | 01.02.2026 | Art. 22 Abs. 2, a) | eingefügt | RO/AGS 2026-009 |
+| 11.09.2025 | 01.02.2026 | Art. 22 Abs. 2, b) | eingefügt | RO/AGS 2026-009 |
+| 11.09.2025 | 01.02.2026 | Art. 22 Abs. 2, c) | eingefügt | RO/AGS 2026-009 |
+| 11.09.2025 | 01.02.2026 | Art. 22 Abs. 2, d) | eingefügt | RO/AGS 2026-009 |
+| 11.09.2025 | 01.02.2026 | Art. 23 Abs. 3 | geändert | RO/AGS 2026-009 |
+| 11.09.2025 | 01.02.2026 | Art. 23 Abs. 4 | geändert | RO/AGS 2026-009 |
+| 11.09.2025 | 01.02.2026 | Art. 24 Abs. 1 | geändert | RO/AGS 2026-009 |
+| 11.09.2025 | 01.02.2026 | Art. 24 Abs. 2 | aufgehoben | RO/AGS 2026-009 |
+| 11.09.2025 | 01.02.2026 | Art. 25 Abs. 2 | aufgehoben | RO/AGS 2026-009 |
+| 11.09.2025 | 01.02.2026 | Art. 25 Abs. 6 | geändert | RO/AGS 2026-009 |
+| 11.09.2025 | 01.02.2026 | Art. 26 | aufgehoben | RO/AGS 2026-009 |
+| 11.09.2025 | 01.02.2026 | Art. 27 Abs. 2 | aufgehoben | RO/AGS 2026-009 |
+| 11.09.2025 | 01.02.2026 | Art. 28 Abs. 4 | geändert | RO/AGS 2026-009 |
+| 11.09.2025 | 01.02.2026 | Art. 29 Abs. 1 | geändert | RO/AGS 2026-009 |
+| 11.09.2025 | 01.02.2026 | Art. 29 Abs. 2 | geändert | RO/AGS 2026-009 |
+| 11.09.2025 | 01.02.2026 | Art. 31 | aufgehoben | RO/AGS 2026-009 |
 
-Bedingte Entlassung aus dem Freiheitsentzug
+# Änderungstabelle - Nach Artikel
 
-Bei der bedingten Entlassung aus dem Freiheitsentzug wendet der Jugendrichter die Bestimmungen der Artikel 28 bis 31 JStG an.
-1
-
-Die Kommission gemäss Artikel 28 Absatz 3 JStG besteht aus drei Personen, nämlich aus einem Vertreter der richterlichen Gewalt oder der Staatsanwaltschaft, aus einem Vertreter der Dienststelle und aus einem Psychiater
-oder Psychologen der kantonalen Dienststelle für die Jugend. Der Psychiater oder der Psychologe darf sich früher nicht mit den Verhältnissen des Jugendlichen, dessen bedingte Entlassung zur Entscheidung ansteht, befasst
-haben. *
-2
-
-Begeht der verurteilte, inzwischen erwachsen gewordene Jugendliche
-während der Probezeit eine neue strafbare Handlung, so ist die Urteilsbehörde der ordentlichen Strafjustiz gemäss Artikel 89 StGB für den Widerruf
-der bedingten Entlassung zuständig.
-3
-
-Art. 28
-
-Zusammentreffen von Schutzmassnahmen und Freiheitsentzug
-
-Treffen Schutzmassnahmen und Freiheitsentzug zusammen, wendet der
-Jugendrichter die Bestimmungen des Artikel 32 JStG an.
-1
-
-11
-
-314.1
-Zur Beurteilung, ob die Unterbringung ihren Zweck erfüllt hat, hört der Jugendrichter den Jugendlichen, seine gesetzlichen Vertreter sowie jene Personen und Dienste an, die mit der Angelegenheit befasst sind. Er kann Zusatzberichte verlangen oder die Ansicht eines Unbeteiligten einholen.
-2
-
-Hat die Unterbringung, die mit Freiheitsentzug zusammentraf, ihren Zweck
-erfüllt, fällt der Jugendrichter einen begründeten Entscheid, in welchem er
-vom Vollzug des Freiheitsentzuges Umgang nimmt.
-3
-
-Setzt der Jugendrichter der Unterbringung, die mit Freiheitsentzug zusammentraf, aus einem anderen Grund als dem erfolgreichen Ausgang der
-Massnahme ein Ende, übermittelt er den Bericht der Urteilsbehörde. Diese
-entscheidet, ob und in welchem Masse der Freiheitsentzug noch zu vollziehen ist.
-4
-
-Beim Zusammentreffen von ambulanten Massnahmen mit Freiheitsentzug
-steht der Urteilsbehörde der Entscheid zu, den Freiheitsentzug zu vollziehen
-oder nicht. Schiebt sie den Vollzug des Freiheitsentzuges auf, geht der Jugendrichter bei der Aufhebung der erfolgreichen Massnahme nach den Absätzen 2 und 3 und bei erfolglosem Ausgang nach Absatz 4 dieses Artikels
-vor.
-5
-
-Art. 29 *
-
-Kantonales Strafrecht
-
-Die Bestimmungen des Bundesgesetzes über das Jugendstrafrecht gelten
-für die Strafverfolgung der Übertretungen des kantonalen oder kommunalen
-Rechts, mit Ausnahme der Artikel 5, 12, 13, 14, 15, 23 Absatz 6 Buchstabe
-b und 25. Die Busse darf ausserdem nicht 1'000 Franken überschreiten und
-darf nicht in eine Ersatzfreiheitsstrafe umgewandelt werden.
-1
-
-Ergeben sich Anhaltspunkte dafür, dass eine Schutzmassnahmen im Sinne
-des Schweizerischen Zivilgesetzbuchs angeordnet oder geändert werden
-muss, erfolgt eine Meldung an die Vormundschaftsbehörde des Wohnorts
-des Jugendlichen.
-2
-
-Der Jugendrichter, das Polizeigericht und die Verwaltungsbehörde sorgen
-dafür, dass die in ihre Zuständigkeit fallenden Strafbescheide gegen Übertretungen vollstreckt werden.
-3
-
-12
-
-314.1
-5 Übergangs- und Schlussbestimmungen
-Art. 30
-
-Aufbewahren und Einsehen der Akten
-
-Die Strafakten Jugendlicher unterstehen den besonderen Bestimmungen
-über die Archivierung der Gerichtsakten.
-1
-
-Art. 31
-
-Vollzugskosten
-
-Die Vollzugskosten der ausgesprochenen Schutzmassnahmen werden gemäss dem Jugendgesetz und der Verordnung betreffend verschiedene Einrichtungen für die Jugend aufgeteilt und übernommen.
-1
-
-Gleiches gilt beim Vollzug von Strafen, welche einen Aufenthalt in einer geeigneten Einrichtung (Art. 24 Abs. 2) oder eine Aufenthaltspflicht auferlegen
-(Art. 22 Abs. 3).
-2
-
-3
-
-Die Vollzugskosten der übrigen Strafen gehen zu Lasten des Kantons.
-
-Art. 32
-
-Änderung bisherigen Rechts
-
-1
-
-Das Gesetz über die Gerichtsbehörden vom 27. Juni 2000 wird geändert.
-
-2
-
-Die Strafprozessordnung vom 22. Februar 1962 wird geändert.
-
-3
-
-Das Jugendgesetz vom 11. Mai 2000 wird geändert.
-
-Das Ausführungsgesetz über die Bundesgesetzgebung betreffend den
-Strassenverkehr vom 30. September 1987 wird geändert.
-4
-
-Art. 33
-
-Aufhebungen
-
-Alle dem vorliegenden Gesetz widersprechenden Bestimmungen sind aufgehoben.
-1
-
-Art. 34
-
-Schlussbestimmungen
-
-Die Artikel 1 bis 31 sowie 33 unterstehen nicht dem fakultativen Referendum, da sie in Anwendung eines Bundesgesetzes verordnet werden.
-1
-
-2
-
-Artikel 32 wird dem fakultativen Referendum unterstellt.
-
-Der Staatsrat bestimmt das Datum, an dem das vorliegende Gesetz in
-Kraft tritt.
-3
-
-13
-
-314.1
-
-Änderungstabelle - Nach Beschluss
-Beschluss
-14.09.2006
-12.11.2009
-12.11.2009
-12.11.2009
-12.11.2009
-12.11.2009
-12.11.2009
-12.11.2009
-12.05.2016
-12.05.2016
-
-14
-
-Inkrafttreten
-01.01.2007
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2018
-01.01.2018
-
-Element
-Erlass
-Art. 6
-Art. 7
-Art. 8
-Titel 3
-Art. 10
-Art. 11
-Art. 29
-Art. 24 Abs. 1
-Art. 27 Abs. 2
-
-Änderung
-Erstfassung
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-totalrevidiert
-geändert
-geändert
-
-Quelle Publikation
-BO/Abl. 38/2006, 52/2006
-BO/Abl. 49/2009, 26/2010
-BO/Abl. 49/2009, 26/2010
-BO/Abl. 49/2009, 26/2010
-BO/Abl. 49/2009, 26/2010
-BO/Abl. 49/2009, 26/2010
-BO/Abl. 49/2009, 26/2010
-BO/Abl. 49/2009, 26/2010
-BO/Abl. 24/2016, 40/2017
-BO/Abl. 24/2016, 40/2017
-
-314.1
-
-Änderungstabelle - Nach Artikel
-Element
-Erlass
-Art. 6
-Art. 7
-Art. 8
-Titel 3
-Art. 10
-Art. 11
-Art. 24 Abs. 1
-Art. 27 Abs. 2
-Art. 29
-
-Beschluss
-14.09.2006
-12.11.2009
-12.11.2009
-12.11.2009
-12.11.2009
-12.11.2009
-12.11.2009
-12.05.2016
-12.05.2016
-12.11.2009
-
-Inkrafttreten
-01.01.2007
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2018
-01.01.2018
-01.01.2011
-
-Änderung
-Erstfassung
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-aufgehoben
-geändert
-geändert
-totalrevidiert
-
-Quelle Publikation
-BO/Abl. 38/2006, 52/2006
-BO/Abl. 49/2009, 26/2010
-BO/Abl. 49/2009, 26/2010
-BO/Abl. 49/2009, 26/2010
-BO/Abl. 49/2009, 26/2010
-BO/Abl. 49/2009, 26/2010
-BO/Abl. 49/2009, 26/2010
-BO/Abl. 24/2016, 40/2017
-BO/Abl. 24/2016, 40/2017
-BO/Abl. 49/2009, 26/2010
-
-15
+| Element | Beschluss | Inkrafttreten | Änderung | Quelle Publikation |
+|---|---|---|---|---|
+| Erlass | 14.09.2006 | 01.01.2007 | Erstfassung | BO/Abl. 38/2006, 52/2006 |
+| Art. 4 | 11.09.2025 | 01.02.2026 | Titel geändert | RO/AGS 2026-009 |
+| Art. 4 Abs. 1 | 11.09.2025 | 01.02.2026 | geändert | RO/AGS 2026-009 |
+| Art. 5 Abs. 3 | 11.09.2025 | 01.02.2026 | eingefügt | RO/AGS 2026-009 |
+| Art. 6 | 12.11.2009 | 01.01.2011 | aufgehoben | BO/Abl. 49/2009, 26/2010 |
+| Art. 7 | 12.11.2009 | 01.01.2011 | aufgehoben | BO/Abl. 49/2009, 26/2010 |
+| Art. 8 | 12.11.2009 | 01.01.2011 | aufgehoben | BO/Abl. 49/2009, 26/2010 |
+| Art. 9 Abs. 1 | 11.09.2025 | 01.02.2026 | geändert | RO/AGS 2026-009 |
+| Art. 9 Abs. 1<sup>bis</sup> | 11.09.2025 | 01.02.2026 | eingefügt | RO/AGS 2026-009 |
+| Art. 9 Abs. 2 | 11.09.2025 | 01.02.2026 | geändert | RO/AGS 2026-009 |
+| Art. 9 Abs. 2, a) | 11.09.2025 | 01.02.2026 | eingefügt | RO/AGS 2026-009 |
+| Art. 9 Abs. 2, b) | 11.09.2025 | 01.02.2026 | eingefügt | RO/AGS 2026-009 |
+| Art. 9 Abs. 2, c) | 11.09.2025 | 01.02.2026 | eingefügt | RO/AGS 2026-009 |
+| Art. 9 Abs. 3 | 11.09.2025 | 01.02.2026 | geändert | RO/AGS 2026-009 |
+| Art. 9 Abs. 3, a) | 11.09.2025 | 01.02.2026 | eingefügt | RO/AGS 2026-009 |
+| Art. 9 Abs. 3, b) | 11.09.2025 | 01.02.2026 | eingefügt | RO/AGS 2026-009 |
+| Titel 3 | 12.11.2009 | 01.01.2011 | aufgehoben | BO/Abl. 49/2009, 26/2010 |
+| Art. 10 | 12.11.2009 | 01.01.2011 | aufgehoben | BO/Abl. 49/2009, 26/2010 |
+| Art. 11 | 12.11.2009 | 01.01.2011 | aufgehoben | BO/Abl. 49/2009, 26/2010 |
+| Art. 12 Abs. 1 | 11.09.2025 | 01.02.2026 | geändert | RO/AGS 2026-009 |
+| Art. 12 Abs. 2 | 11.09.2025 | 01.02.2026 | geändert | RO/AGS 2026-009 |
+| Art. 12 Abs. 2, a) | 11.09.2025 | 01.02.2026 | eingefügt | RO/AGS 2026-009 |
+| Art. 12 Abs. 2, b) | 11.09.2025 | 01.02.2026 | eingefügt | RO/AGS 2026-009 |
+| Art. 12 Abs. 2, c) | 11.09.2025 | 01.02.2026 | eingefügt | RO/AGS 2026-009 |
+| Art. 12 Abs. 2, d) | 11.09.2025 | 01.02.2026 | eingefügt | RO/AGS 2026-009 |
+| Art. 12 Abs. 2, e) | 11.09.2025 | 01.02.2026 | eingefügt | RO/AGS 2026-009 |
+| Art. 12 Abs. 2, f) | 11.09.2025 | 01.02.2026 | eingefügt | RO/AGS 2026-009 |
+| Art. 12 Abs. 2<sup>bis</sup> | 11.09.2025 | 01.02.2026 | eingefügt | RO/AGS 2026-009 |
+| Art. 12 Abs. 3 | 11.09.2025 | 01.02.2026 | geändert | RO/AGS 2026-009 |
+| Art. 12 Abs. 4 | 11.09.2025 | 01.02.2026 | geändert | RO/AGS 2026-009 |
+| Art. 12 Abs. 5 | 11.09.2025 | 01.02.2026 | aufgehoben | RO/AGS 2026-009 |
+| Art. 13 Abs. 1 | 11.09.2025 | 01.02.2026 | geändert | RO/AGS 2026-009 |
+| Art. 13 Abs. 2 | 11.09.2025 | 01.02.2026 | geändert | RO/AGS 2026-009 |
+| Art. 13 Abs. 2, a) | 11.09.2025 | 01.02.2026 | eingefügt | RO/AGS 2026-009 |
+| Art. 13 Abs. 2, b) | 11.09.2025 | 01.02.2026 | eingefügt | RO/AGS 2026-009 |
+| Art. 13 Abs. 2, c) | 11.09.2025 | 01.02.2026 | eingefügt | RO/AGS 2026-009 |
+| Art. 13 Abs. 2, d) | 11.09.2025 | 01.02.2026 | eingefügt | RO/AGS 2026-009 |
+| Art. 13 Abs. 4 | 11.09.2025 | 01.02.2026 | geändert | RO/AGS 2026-009 |
+| Art. 14 Abs. 1 | 11.09.2025 | 01.02.2026 | geändert | RO/AGS 2026-009 |
+| Art. 14 Abs. 2 | 11.09.2025 | 01.02.2026 | geändert | RO/AGS 2026-009 |
+| Art. 15 Abs. 4 | 11.09.2025 | 01.02.2026 | geändert | RO/AGS 2026-009 |
+| Art. 15 Abs. 5 | 11.09.2025 | 01.02.2026 | eingefügt | RO/AGS 2026-009 |
+| Art. 16 Abs. 1 | 11.09.2025 | 01.02.2026 | geändert | RO/AGS 2026-009 |
+| Art. 16 Abs. 2 | 11.09.2025 | 01.02.2026 | geändert | RO/AGS 2026-009 |
+| Art. 16 Abs. 3 | 11.09.2025 | 01.02.2026 | geändert | RO/AGS 2026-009 |
+| Art. 17 | 11.09.2025 | 01.02.2026 | aufgehoben | RO/AGS 2026-009 |
+| Art. 18 | 11.09.2025 | 01.02.2026 | Titel geändert | RO/AGS 2026-009 |
+| Art. 18 Abs. 1 | 11.09.2025 | 01.02.2026 | geändert | RO/AGS 2026-009 |
+| Art. 19 Abs. 2 | 11.09.2025 | 01.02.2026 | aufgehoben | RO/AGS 2026-009 |
+| Art. 19 Abs. 3 | 11.09.2025 | 01.02.2026 | aufgehoben | RO/AGS 2026-009 |
+| Art. 19 Abs. 4 | 11.09.2025 | 01.02.2026 | aufgehoben | RO/AGS 2026-009 |
+| Art. 20 Abs. 4 | 11.09.2025 | 01.02.2026 | aufgehoben | RO/AGS 2026-009 |
+| Art. 21 Abs. 1 | 11.09.2025 | 01.02.2026 | geändert | RO/AGS 2026-009 |
+| Art. 21 Abs. 2 | 11.09.2025 | 01.02.2026 | geändert | RO/AGS 2026-009 |
+| Art. 21 Abs. 5 | 11.09.2025 | 01.02.2026 | geändert | RO/AGS 2026-009 |
+| Art. 22 Abs. 1 | 11.09.2025 | 01.02.2026 | aufgehoben | RO/AGS 2026-009 |
+| Art. 22 Abs. 2 | 11.09.2025 | 01.02.2026 | geändert | RO/AGS 2026-009 |
+| Art. 22 Abs. 2, a) | 11.09.2025 | 01.02.2026 | eingefügt | RO/AGS 2026-009 |
+| Art. 22 Abs. 2, b) | 11.09.2025 | 01.02.2026 | eingefügt | RO/AGS 2026-009 |
+| Art. 22 Abs. 2, c) | 11.09.2025 | 01.02.2026 | eingefügt | RO/AGS 2026-009 |
+| Art. 22 Abs. 2, d) | 11.09.2025 | 01.02.2026 | eingefügt | RO/AGS 2026-009 |
+| Art. 23 Abs. 3 | 11.09.2025 | 01.02.2026 | geändert | RO/AGS 2026-009 |
+| Art. 23 Abs. 4 | 11.09.2025 | 01.02.2026 | geändert | RO/AGS 2026-009 |
+| Art. 24 Abs. 1 | 12.05.2016 | 01.01.2018 | geändert | BO/Abl. 24/2016, 40/2017 |
+| Art. 24 Abs. 1 | 11.09.2025 | 01.02.2026 | geändert | RO/AGS 2026-009 |
+| Art. 24 Abs. 2 | 11.09.2025 | 01.02.2026 | aufgehoben | RO/AGS 2026-009 |
+| Art. 25 Abs. 2 | 11.09.2025 | 01.02.2026 | aufgehoben | RO/AGS 2026-009 |
+| Art. 25 Abs. 6 | 11.09.2025 | 01.02.2026 | geändert | RO/AGS 2026-009 |
+| Art. 26 | 11.09.2025 | 01.02.2026 | aufgehoben | RO/AGS 2026-009 |
+| Art. 27 Abs. 2 | 12.05.2016 | 01.01.2018 | geändert | BO/Abl. 24/2016, 40/2017 |
+| Art. 27 Abs. 2 | 11.09.2025 | 01.02.2026 | aufgehoben | RO/AGS 2026-009 |
+| Art. 28 Abs. 4 | 11.09.2025 | 01.02.2026 | geändert | RO/AGS 2026-009 |
+| Art. 29 | 12.11.2009 | 01.01.2011 | totalrevidiert | BO/Abl. 49/2009, 26/2010 |
+| Art. 29 Abs. 1 | 11.09.2025 | 01.02.2026 | geändert | RO/AGS 2026-009 |
+| Art. 29 Abs. 2 | 11.09.2025 | 01.02.2026 | geändert | RO/AGS 2026-009 |
+| Art. 31 | 11.09.2025 | 01.02.2026 | aufgehoben | RO/AGS 2026-009 |
