@@ -1,25 +1,25 @@
 ---
 jurisdiction: "LU"
 number: "546a"
-title: "Reglement über das Weiterbildungsangebot CAS «Palliative Care» der Universität Luzern und des Luzerner Kantonsspitals"
+title: "Reglement über das Weiterbildungsangebot CAS in «Spezialisierter Palliative Care» der Universität Luzern und des Luzerner Kantonsspitals"
 lang: "de"
-version: "2023-05-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/546a/versions/4067/show_as_json"
+version: "2026-02-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/546a/versions/4656/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11934"
 format: "lexwork"
 ---
 
 546a
 
-Reglement<br>über das Weiterbildungsangebot CAS «Palliative Care» der Universität Luzern und des Luzerner Kantonsspitals \*
+Reglement<br>über das Weiterbildungsangebot CAS in «Spezialisierter Palliative Care» der Universität Luzern und des Luzerner Kantonsspitals \*
 
-vom 19.12.2018 (Stand 01.05.2023)
+vom 19.12.2018 (Stand 01.02.2026)
 
 Der Universitätsrat der Universität Luzern,
 
-gestützt auf § 16 Absatz 1g des Universitätsgesetzes vom 17. Januar 2000[^1],
+gestützt auf § 12 Absatz 2b des Statuts der Universität Luzern vom 13. Dezember 2023 (Universitätsstatut[^1]),
 
-auf Antrag des Senats,
+auf Antrag des Senats, \*
 
 beschliesst:
 
@@ -27,7 +27,7 @@ beschliesst:
 
 ###### § 1 Zweck und Lernziele
 
-<sup>1</sup> Das universitäre Weiterbildungsangebot CAS «Palliative Care» ist ein Zertifikatslehrgang der Universität Luzern und des Luzerner Kantonsspitals (LUKS). \*
+<sup>1</sup> Das universitäre Weiterbildungsangebot CAS in «Spezialisierter Palliative Care» ist ein Zertifikatslehrgang der Universität Luzern und des Luzerner Kantonsspitals (LUKS). \*
 
 <sup>2</sup> Ziel dieses Zertifikatslehrgangs ist es, qualifizierte Personen auf wissenschaftlich hohem Niveau und praxisorientiert im Bereich Palliative Care weiterzubilden.
 
@@ -51,7 +51,7 @@ beschliesst:
 
 ###### § 4 Studienleitung \*
 
-<sup>1</sup> Die Studienleitung des Weiterbildungsangebots setzt sich paritätisch aus zwei bis vier Personen der Universität Luzern und des LUKS zusammen. Die Studienleitungsmitglieder werden für vier Jahre gewählt. Wiederwahl ist zulässig. Die Studienleitung kann weitere Mitglieder als Beisitzer ernennen. \*
+<sup>1</sup> Die Studienleitung des Weiterbildungsangebots setzt sich aus zwei bis vier Personen der Universität Luzern und des LUKS zusammen. Die Studienleitungsmitglieder werden für vier Jahre gewählt. Wiederwahl ist zulässig. Die Studienleitung kann weitere Mitglieder als Beisitzende ernennen. \*
 
 <sup>2</sup> Die Studienleitung konstituiert sich selbst. Das Präsidium der Studienleitung wird durch die Universität Luzern gestellt, das Vizepräsidium durch das LUKS. \*
 
@@ -162,15 +162,15 @@ beschliesst:
 
 ###### § 11 Abschlüsse
 
-<sup>1</sup> Die Abschlüsse werden im Namen der Fakultät ausgestellt und von der Präsidentin oder dem Präsidenten der Studienleitung im Namen der Universität Luzern sowie von der Vizepräsidentin oder vom Vizepräsidenten der Studienleitung, welche das LUKS vertritt, unterzeichnet. \*
+<sup>1</sup> Die Abschlüsse werden im Namen der Fakultät ausgestellt und von der Dekanin oder vom Dekan der Fakultät, von der Präsidentin oder vom Präsidenten der Studienleitung im Namen der Universität Luzern sowie von der Vizepräsidentin oder vom Vizepräsidenten der Studienleitung, welche das LUKS vertritt, unterzeichnet. \*
 
 <sup>2</sup> Wer den Weiterbildungslehrgang oder das Weiterbildungsprogramm endgültig nicht besteht, erhält auf Wunsch einen Ausweis über allfällig bestandene Leistungen (Academic Record). \*
 
 ###### § 12 Certificate of Advanced Studies (CAS)
 
-<sup>1</sup> Für den Erwerb eines «Certificate of Advanced Studies in Palliative Care der Universität Luzern» muss der erfolgreiche Abschluss des entsprechenden Zertifikatlehrgangs im Umfang von 15 ECTS-Punkten nachgewiesen werden. \*
+<sup>1</sup> Für den Erwerb eines «Certificate of Advanced Studies in spezialisierter Palliative Care der Universität Luzern» muss der erfolgreiche Abschluss des entsprechenden Zertifikatlehrgangs im Umfang von 15 ECTS-Punkten nachgewiesen werden. \*
 
-<sup>2</sup> Ein Diploma Supplement wird mit dem Abschluss ausgestellt; es gibt Aufschluss über Inhalt und Umfang des Studiengangs sowie über die Thematik der schriftlichen Arbeit.
+<sup>2</sup> Ein Diploma Supplement wird mit dem Abschluss ausgestellt; es gibt Aufschluss über Inhalt und Umfang des Studiengangs sowie über die Thematik und die Note der Zertifikatsarbeit. \*
 
 ###### § 13 Finanzen
 
@@ -198,7 +198,10 @@ G 2018-107
 |---|---|---|---|---|
 | Erlass | 19.12.2018 | 01.01.2019 | Erstfassung | G 2018-107 |
 | Erlasstitel | 26.06.2019 | 01.07.2019 | geändert | G 2019-033 |
+| Erlasstitel | 10.12.2025 | 01.02.2026 | geändert | G 2026-008 |
+| Ingress | 10.12.2025 | 01.02.2026 | geändert | G 2026-008 |
 | § 1 Abs. 1 | 26.06.2019 | 01.07.2019 | geändert | G 2019-033 |
+| § 1 Abs. 1 | 10.12.2025 | 01.02.2026 | geändert | G 2026-008 |
 | § 1 Abs. 4 | 05.04.2023 | 01.05.2023 | geändert | G 2023-035 |
 | § 2 Abs. 1 | 05.04.2023 | 01.05.2023 | geändert | G 2023-035 |
 | § 2 Abs. 3 | 05.04.2023 | 01.05.2023 | geändert | G 2023-035 |
@@ -206,6 +209,7 @@ G 2018-107
 | § 3 Abs. 1 | 05.04.2023 | 01.05.2023 | geändert | G 2023-035 |
 | § 4 | 05.04.2023 | 01.05.2023 | Titel geändert | G 2023-035 |
 | § 4 Abs. 1 | 05.04.2023 | 01.05.2023 | geändert | G 2023-035 |
+| § 4 Abs. 1 | 10.12.2025 | 01.02.2026 | geändert | G 2026-008 |
 | § 4 Abs. 2 | 05.04.2023 | 01.05.2023 | geändert | G 2023-035 |
 | § 4 Abs. 3 | 05.04.2023 | 01.05.2023 | geändert | G 2023-035 |
 | § 4 Abs. 4 | 05.04.2023 | 01.05.2023 | geändert | G 2023-035 |
@@ -245,8 +249,11 @@ G 2018-107
 | § 10 Abs. 5 | 05.04.2023 | 01.05.2023 | geändert | G 2023-035 |
 | § 11 Abs. 1 | 17.12.2021 | 01.02.2022 | geändert | G 2022-007 |
 | § 11 Abs. 1 | 05.04.2023 | 01.05.2023 | geändert | G 2023-035 |
+| § 11 Abs. 1 | 10.12.2025 | 01.02.2026 | geändert | G 2026-008 |
 | § 11 Abs. 2 | 05.04.2023 | 01.05.2023 | eingefügt | G 2023-035 |
 | § 12 Abs. 1 | 26.06.2019 | 01.07.2019 | geändert | G 2019-033 |
+| § 12 Abs. 1 | 10.12.2025 | 01.02.2026 | geändert | G 2026-008 |
+| § 12 Abs. 2 | 10.12.2025 | 01.02.2026 | geändert | G 2026-008 |
 | § 13 Abs. 1 | 05.04.2023 | 01.05.2023 | geändert | G 2023-035 |
 | § 13 Abs. 2 | 05.04.2023 | 01.05.2023 | geändert | G 2023-035 |
 | § 13 Abs. 3 | 05.04.2023 | 01.05.2023 | geändert | G 2023-035 |
@@ -311,8 +318,15 @@ G 2018-107
 | 05.04.2023 | 01.05.2023 | § 13 Abs. 2 | geändert | G 2023-035 |
 | 05.04.2023 | 01.05.2023 | § 13 Abs. 3 | geändert | G 2023-035 |
 | 05.04.2023 | 01.05.2023 | § 13 Abs. 4 | geändert | G 2023-035 |
+| 10.12.2025 | 01.02.2026 | Erlasstitel | geändert | G 2026-008 |
+| 10.12.2025 | 01.02.2026 | Ingress | geändert | G 2026-008 |
+| 10.12.2025 | 01.02.2026 | § 1 Abs. 1 | geändert | G 2026-008 |
+| 10.12.2025 | 01.02.2026 | § 4 Abs. 1 | geändert | G 2026-008 |
+| 10.12.2025 | 01.02.2026 | § 11 Abs. 1 | geändert | G 2026-008 |
+| 10.12.2025 | 01.02.2026 | § 12 Abs. 1 | geändert | G 2026-008 |
+| 10.12.2025 | 01.02.2026 | § 12 Abs. 2 | geändert | G 2026-008 |
 
-[^1]: SRL Nr. 539
+[^1]: SRL Nr. 539c
 [^2]: SRL Nr. 539i
 [^3]: SRL Nr. 539i
 [^4]: SRL Nr. 40
