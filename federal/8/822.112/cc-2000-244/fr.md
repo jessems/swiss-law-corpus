@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/244"
 title: "Ordonnance 2 du 10 mai 2000 relative à la loi sur le travail (OLT 2) (Dispositions spéciales pour certaines catégories d'entreprises ou de travailleurs)"
 short: "OLT 2"
 lang: "fr"
-version: "2025-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/244/20251201/fr/xml/fedlex-data-admin-ch-eli-cc-2000-244-20251201-fr-xml.xml"
+version: "2026-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/244/20260201/fr/xml/fedlex-data-admin-ch-eli-cc-2000-244-20260201-fr-xml.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Ordonnance 2<br>relative à la loi sur le travail
 
 (Dispositions spéciales pour certaines catégories d’entreprises ou de travailleurs)
 
-du 10 mai 2000 (État le 1<sup>er</sup> décembre 2025)
+du 10 mai 2000 (État le 1<sup>er</sup> février 2026)
 
 Le Conseil fédéral suisse,
 
@@ -549,6 +549,10 @@ Est applicable aux entreprises de la branche automobile et aux travailleurs qu�
 
 <sup>2</sup> L’entreprise doit publier les chantiers occupant des travailleurs la nuit en application de l’al. 1 dans la Feuille officielle suisse du commerce au moins 14 jours avant le début des travaux. La publication doit indiquer le nom de l’entreprise, le lieu d’intervention, le nombre de travailleurs concernés et la durée du travail de nuit prévu.
 
+###### Art. 48b[^74] Entreprises de marquage de routes, de mise en place de la signalisation et d’installation de systèmes de protection passive
+
+Est applicable aux entreprises de marquage de routes, de mise en place de la signalisation et d’installation de systèmes de protection passive et aux travailleurs qu’elles occupent l’art. 4, al. 1 et 2, pour toute la nuit et tout le dimanche, pour autant qu’il s’agisse de travaux sur des routes publiques sur mandat de la Confédération, des cantons ou des communes et que le travail de nuit ou du dimanche soit nécessaire pour des raisons de sécurité ou liées aux exigences du trafic.
+
 ###### Art. 49 Entreprises d’approvisionnement en énergie et en eau
 
 Est applicable aux entreprises qui assurent l’approvisionnement en électricité, en gaz, en chaleur ou en eau et aux travailleurs qu’elles affectent à la production et à la bonne marche de la distribution l’art. 4 pour toute la nuit et tout le dimanche ainsi que pour le travail continu.
@@ -557,7 +561,7 @@ Est applicable aux entreprises qui assurent l’approvisionnement en électricit
 
 Est applicable aux entreprises de traitement des ordures ménagères et des eaux usées et aux travailleurs qu’elles affectent à l’exploitation et à l’entretien des installations l’art. 4 pour toute la nuit et tout le dimanche ainsi que pour le travail continu.
 
-###### Art. 51[^74] Entreprises de nettoyage
+###### Art. 51[^75] Entreprises de nettoyage
 
 Sont applicables aux entreprises de nettoyage et aux travailleurs qu’elles occupent pour le nettoyage l’art. 4 pour toute la nuit et pour tout le dimanche, ainsi que l’art. 12, al. 1, pour autant que l’intervention:
 
@@ -568,7 +572,7 @@ Sont applicables aux entreprises de nettoyage et aux travailleurs qu’elles occ
   - 2. qui est au bénéfice d’un permis autorisant un système d’organisation du temps de travail 24 heures sur 24, 7 jours sur 7, ou
   - 3. pour laquelle le travail de nuit et le travail du dimanche est prévu par une loi.
 
-###### Art. 51a[^75] Personnel effectuant des travaux de maintenance
+###### Art. 51a[^76] Personnel effectuant des travaux de maintenance
 
 <sup>1</sup>
 
@@ -579,11 +583,11 @@ Est applicable aux travailleurs qui effectuent des travaux de maintenance l’ar
 
 <sup>2</sup> Sont réputés travaux de maintenance notamment les réparations, les rénovations et les mesures visant à prévenir les interruptions telles que les inspections.
 
-###### Art. 51b[^76] Entreprises effectuant le service d’hiver
+###### Art. 51b[^77] Entreprises effectuant le service d’hiver
 
 Est applicable aux entreprises effectuant des travaux liés au service d’hiver et aux travailleurs qu’elles affectent aux travaux de salage et de déblaiement de la neige l’art. 4 pour toute la nuit et pour tout le dimanche.
 
-###### Art. 52[^77] Entreprises de traitement de produits de l’agriculture
+###### Art. 52[^78] Entreprises de traitement de produits de l’agriculture
 
 <sup>1</sup> Sont applicables aux entreprises de traitement de produits de l’agriculture et aux travailleurs qu’elles occupent l’art. 4 pour toute la nuit et tout le dimanche, les art. 5, 8, al. 1, 9, 10, al. 1, 11, 12, al. 2<sup>bis</sup>, 13 et 14, al. 2, pour autant que le maintien de la qualité des produits exige leur traitement sans délai.
 
@@ -593,9 +597,9 @@ Est applicable aux entreprises effectuant des travaux liés au service d’hiver
 
 ###### Art. 53 Abrogation de l’ancien droit
 
-L’ordonnance II du 14 janvier 1966 concernant l’exécution de la loi fédérale sur le travail dans l’industrie, l’artisanat et le commerce (Dispositions spéciales pour certaines catégories d’entreprises ou de travailleurs)[^78] est abrogée.
+L’ordonnance II du 14 janvier 1966 concernant l’exécution de la loi fédérale sur le travail dans l’industrie, l’artisanat et le commerce (Dispositions spéciales pour certaines catégories d’entreprises ou de travailleurs)[^79] est abrogée.
 
-###### Art. 54[^79]
+###### Art. 54[^80]
 
 ###### Art. 55 Entrée en vigueur
 
@@ -672,11 +676,12 @@ La présente ordonnance entre en vigueur le 1<sup>er</sup> août 2000.
 [^69]: Nouvelle teneur selon le ch. I de l’O du 14 juin 2013, en vigueur depuis le 1er août 2013 (RO 2013 2119).
 [^70]: Nouvelle teneur selon le ch. I de l’O du 2 fév. 2022, en vigueur depuis le 1er avr. 2022 (RO 2022 101).
 [^71]: RS 822.21
-[^72]: Introduit par le ch.I de l’O du 1er sept. 2021, en vigueur depuis le 1er nov. 2021 (RO 2021 543)
+[^72]: Introduit par le ch.I de l’O du 1er sept. 2021, en vigueur depuis le 1er nov. 2021 (RO 2021 543).
 [^73]: RS 725.11
-[^74]: Nouvelle teneur selon le ch. I de l’O du 2 fév. 2022, en vigueur depuis le 1er avr. 2022 (RO 2022 101).
-[^75]: Introduit par le ch. I de l’O du 2 fév. 2022, en vigueur depuis le 1er avr. 2022 (RO 2022 101).
+[^74]: Introduit par le ch. I de l’O du 12 déc. 2025, en vigueur depuis le 1er fév. 2026 (RO 2025 848).
+[^75]: Nouvelle teneur selon le ch. I de l’O du 2 fév. 2022, en vigueur depuis le 1er avr. 2022 (RO 2022 101).
 [^76]: Introduit par le ch. I de l’O du 2 fév. 2022, en vigueur depuis le 1er avr. 2022 (RO 2022 101).
-[^77]: Nouvelle teneur selon le ch. I de l’O du 17 août 2016, en vigueur depuis le 1er sept. 2016 (RO 2016 2949).
-[^78]: [RO 1966 119 1587 ch. III]
-[^79]: Abrogé par le ch. IV 38 de l’O du 22 août 2007 relative à la mise à jour formelle du droit fédéral, avec effet au 1er janv. 2008 (RO 2007 4477).
+[^77]: Introduit par le ch. I de l’O du 2 fév. 2022, en vigueur depuis le 1er avr. 2022 (RO 2022 101).
+[^78]: Nouvelle teneur selon le ch. I de l’O du 17 août 2016, en vigueur depuis le 1er sept. 2016 (RO 2016 2949).
+[^79]: [RO 1966 119 1587 ch. III]
+[^80]: Abrogé par le ch. IV 38 de l’O du 22 août 2007 relative à la mise à jour formelle du droit fédéral, avec effet au 1er janv. 2008 (RO 2007 4477).
