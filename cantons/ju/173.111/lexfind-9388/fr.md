@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "173.111"
 title: "Ordonnance sur le personnel de l'Etat"
 lang: "fr"
-version: "2026-01-01"
-source: "https://www.lexfind.ch/tolv/258159/fr"
+version: "2026-02-01"
+source: "https://www.lexfind.ch/tolv/258849/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9388"
 format: "pdf"
 ---
@@ -2277,9 +2277,10 @@ chef du département auquel ils sont rattachés.
 3
 
 Le Service des ressources humaines statue sur les demandes pour
-lesquelles les coûts totaux ne dépassent pas 10 000 francs. Le département
-auquel est rattaché ce service statue sur les demandes pour lesquelles les
-coûts totaux excèdent ce montant.
+lesquelles les coûts totaux ne dépassent pas le montant prévu à l'article 9,
+alinéa 1, lettre a, de l'ordonnance concernant la délégation de compétences
+financières50). Le département auquel est rattaché ce service statue sur les
+demandes pour lesquelles les coûts totaux excèdent ce montant. 48)
 4 Une réglementation spécifique demeure réservée.
 
 Congés
@@ -2311,9 +2312,18 @@ congés non payés dans la mesure où l'organisation du service le permet.
 
 5 La prise en charge des dépenses engendrées par les cours n'a lieu qu'avec
 
-l'accord du Service des ressources humaines et de l'unité administrative ou, le
-cas échéant, du département auquel est rattaché l'employé. Les montants
-sont prélevés sur le budget de la formation continue dudit service.
+l'accord de l'autorité au sens de l'article 138, alinéa 3, ou de l'unité
+administrative si elle dispose de son propre budget de formation continue,
+respectivement le département auquel elle est rattachée.48)
+6 Le montant des cours est prélevé sur le budget de la formation continue. Les
+
+frais de déplacement, repas et hébergement sont prélevés sur le budget de
+l'unité administrative à laquelle est rattaché l'employé.49)
+
+41
+
+173.111
+
 Dépenses prises
 en charge
 pour un
@@ -2328,10 +2338,6 @@ l'Etat :
 a) les finances de cours;
 b) les taxes d'examen;
 c) les frais de déplacement, de repas et d'hébergement.
-41
-
-173.111
-
 2 Les taxes d’examen sont prises en charge selon les mêmes modalités que
 
 les finances de cours.
@@ -2342,12 +2348,9 @@ d’hébergement sont indemnisés à 100 % de la même manière que pour un
 déplacement professionnel.
 Décompte
 
-Art. 142 1 Les frais engendrés par des cours de perfectionnement et de
-formation sont portés sur les décomptes de frais de l'employé.
-2 Pour les cours qui ont
+Art. 14248) Les frais engendrés par des cours de perfectionnement et de
+formation sont portés sur les décomptes de frais spécifiques.
 
-fait l'objet d'une décision du département, ils sont
-portés sur un décompte particulier au moyen d'un formulaire ad hoc.
 Comptabilisation
 du temps
 consacré au
@@ -2363,7 +2366,7 @@ Obligation de
 rembourser
 
 Art. 144 1 L’employé dont les coûts du perfectionnement professionnel ou de
-formation continue dépassent 5 000 francs est tenu de s’engager à rester au
+formation continue atteignent 10'000 francs est tenu de s’engager à rester au
 service de l'Etat, dès la fin de son perfectionnement professionnel et quelle
 que soit l'issue de celui-ci. L'engagement de l'employé porte sur une durée
 arrêtée en fonction des coûts engendrés par le perfectionnement comprenant
@@ -2374,17 +2377,13 @@ Dépenses prises en charge
 Durée obligatoire de l'emploi après la
 formation
 
-de 5'001 à 10'000 francs
-de 10'001 à 15'000 francs
-de 15'001 à 20'000 francs
-de 20'001 à 30'000 francs
+de 10'000 à 20'000 francs
+de 20'000 à 30'000 francs
 plus de 30'000 francs
 
 12 mois
 24 mois
-36 mois
-48 mois
-supérieure à 48 mois, selon entente.
+36 mois.48)
 
 En cas de départ anticipé, l’employé rembourse les frais engagés par
 l’employeur proportionnellement à la durée de travail non effectuée.
@@ -2500,14 +2499,14 @@ obligatoires
 Art. 149a29) 1 Les formations en emploi qui sont obligatoires pour le
 personnel enseignant au sens de la description de fonction font l'objet d'une
 prise en charge financière totale par l'Etat.
-2
+2 Le Service de l'enseignement ou le Service de la formation postobligatoire,
 
-Le Service de l'enseignement, respectivement le Service de la formation
-postobligatoire, statue sur les demandes pour lesquelles les coûts totaux ne
-dépassent pas 10 000 francs. Le Département de la formation, de la culture et
-des sports statue sur les demandes pour lesquelles les coûts totaux excèdent
-ce montant. Les montants sont prélevés sur le budget de la formation
-continue du service concerné.
+statue sur les demandes pour lesquelles les coûts totaux ne dépassent pas le
+montant prévu à l'article 9, alinéa 1, lettre a, de l'ordonnance concernant la
+délégation de compétences financières50). Le Département de la formation, de
+la culture et des sports statue sur les demandes pour lesquelles les coûts
+totaux excèdent ce montant. Les montants sont prélevés sur le budget de la
+formation continue du service concerné.48)
 3 Les dépenses prises en charge sont celles figurant à l'article 141, alinéa 1.
 
 44
@@ -3177,6 +3176,11 @@ en vigueur depuis le 1er novembre 2025
 2026
 46) RS 834.1
 47) RS 210
+48) Nouvelle teneur selon le ch. I de l'ordonnance du 9 décembre 2025, en vigueur depuis le
+1er février 2026
+49) Introduit par le ch. I de l'ordonnance du 9 décembre 2025, en vigueur depuis le 1er février
+2026
+50) RSJU 611.12
 
 57
 
