@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2012/371"
 title: "Ordinanza dell'UFT del 14 maggio 2012 concernente l'accesso alla rete ferroviaria (OARF-UFT)"
 short: "OARF-UFT"
 lang: "it"
-version: "2025-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/371/20250201/it/xml/fedlex-data-admin-ch-eli-cc-2012-371-20250201-it-xml.xml"
+version: "2026-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/371/20260201/it/xml/fedlex-data-admin-ch-eli-cc-2012-371-20260201-it-xml.xml"
 format: "akn"
 ---
 
@@ -16,26 +16,26 @@ Ordinanza dell’UFT<br>concernente l’accesso alla rete ferroviaria[^1]
 
 (OARF-UFT)
 
-del 14 maggio 2012 (Stato 1° febbraio 2025)
+del 14 maggio 2012 (Stato 1° febbraio 2026)
 
 L’Ufficio federale dei trasporti (UFT),
 
-vista l’ordinanza del 25 novembre 1998[^2] concernente l’accesso alla rete ferroviaria (OARF),[^3]
+visto l’articolo 9*c* capoverso 3<sup>bis</sup> della legge federale del 20 dicembre 1957[^2] sulle ferrovie (Lferr); <br>vista l’ordinanza del 25 novembre 1998[^3] concernente l’accesso alla rete ferroviaria (OARF),[^4]
 
 ordina:
 
-# Sezione 1: Prezzo delle tracce[^4]
+# Sezione 1: Prezzo delle tracce[^5]
 
-###### Art. 1[^5] Prezzo di base (art. 19 OARF)
+###### Art. 1[^6] Prezzo di base (art. 19 OARF)
 
 <sup>1</sup>
 
 Il prezzo di base per traccia è di:
 
-- a.[^6] fr. 2.50/treno-chilometro (tkm) per corse effettuate su tratte della categoria A;
-- b.[^7] fr. 1.15/tkm per corse effettuate su tratte della categoria B;
-- c. fr. 1.15/tkm per corse effettuate su tratte della categoria C;
-- d. fr. 0.70/tkm per corse effettuate su tratte della categoria D.
+- a. 2.50 fr. per treno-chilometro (tkm) per corse effettuate su tratte della categoria A;
+- b. 1.15 fr. per tkm per corse effettuate su tratte della categoria B;
+- c. 1.15 fr. per tkm per corse effettuate su tratte della categoria C;
+- d. 0.70 fr. per tkm per corse effettuate su tratte della categoria D.[^7]
 
 <sup>1bis</sup> Sul prezzo di base per traccia viene concesso per treno uno sconto di 1 centesimo per tkm per ogni metro di carico rimorchiato oltre i 500 metri.[^8]
 
@@ -43,10 +43,10 @@ Il prezzo di base per traccia è di:
 
 <sup>3</sup>
 
-Il prezzo di base in funzione dell’usura, applicabile sulle tratte di cui all’allegato 1, è di:[^9]
+Il prezzo di base in funzione dell’usura, applicabile sulle tratte di cui all’allegato 1, è di:
 
-- a. 0,29 ct./tonnellata-chilometro lorda (tkmL) per corse effettuate su tratte la cui sovrastruttura è concepita per un carico per asse di 13 tonnellate al massimo;
-- b. 0,36 ct./tkmL per corse effettuate sulle altre tratte.[^10]
+- a. 0.29 ct. per tonnellata-chilometro lorda (tkmL) per corse effettuate su tratte la cui sovrastruttura è concepita per un carico per asse di 13 tonnellate al massimo;
+- b. 0.36 ct. per tkmL per corse effettuate sulle altre tratte.[^9]
 
 <sup>4</sup>
 
@@ -58,7 +58,7 @@ Per corse effettuate su tratte a scartamento normale il prezzo di base in funzio
 - d. gli altri veicoli vengono assegnati ad un gruppo di tipi di veicoli affini e gravati di un supplemento del 25 per cento rispetto al prezzo massimo del gruppo per i singoli intervalli di velocità e intervalli di raggi;
 - e. per i veicoli motore rimorchiati viene detratto l’indice della forza di trazione secondo la formula riportata all’allegato 1*a*.
 
-<sup>5</sup> Per le corse su tratte a cremagliera, su tratte a scartamento ridotto, compresi i binari a rotaie multiple, nonché sulle tratte di cui all’allegato 3 si applicano direttamente i prezzi di cui al capoverso 3.[^11]
+<sup>5</sup> Per le corse su tratte a cremagliera, su tratte a scartamento ridotto, compresi i binari a rotaie multiple, nonché sulle tratte di cui all’allegato 3 si applicano direttamente i prezzi di cui al capoverso 3.[^10]
 
 ###### Art. 2 Supplemento per le fermate (art. 19a cpv. 4 OARF)
 
@@ -68,23 +68,36 @@ Per corse effettuate su tratte a scartamento normale il prezzo di base in funzio
 
 <sup>3</sup> Se un treno viene separato o riunito in una stazione come previsto dall’orario ufficiale, il supplemento per questa fermata è riscosso solo una volta.
 
-<sup>4</sup> Il supplemento non viene riscosso per le fermate nelle stazioni di smistamento di cui all’articolo 5.[^12]
+<sup>4</sup> Il supplemento non viene riscosso per le fermate nelle stazioni di smistamento di cui all’articolo 5.[^11]
 
-###### Art. 3[^13] Prezzo dell’energia elettrica (art. 20a OARF)
+###### Art. 3[^12] Prezzo dell’energia elettrica (art. 20a OARF)
 
-<sup>1</sup> Il prezzo per la captazione di energia elettrica dalla linea di contatto (prezzo dell’energia elettrica) è di 14 ct./kWh. È ridotto del 40 per cento tutti i giorni dalle 22.00 alle 6.00 e aumentato del 20 per cento dal lunedì al venerdì dalle 6.00 alle 9.00 e dalle 16.00 alle 19.00.[^14]
+<sup>1</sup> Il prezzo per la captazione di energia elettrica dalla linea di contatto (prezzo dell’energia elettrica) è di 14 ct./kWh. È ridotto del 40 per cento tutti i giorni dalle 22.00 alle 6.00 e aumentato del 20 per cento dal lunedì al venerdì dalle 6.00 alle 9.00 e dalle 16.00 alle 19.00.[^13]
 
 <sup>2</sup> L’UFT approva un prezzo diverso dell’energia elettrica per le ferrovie a corrente continua qualora esse attestino una differenza di costi.
 
-<sup>3</sup> Se le imprese di trasporto ferroviario rinunciano a misurare il consumo di energia elettrica lungo le tratte interoperabili di cui all’articolo 15*a*capoverso 1 lettera a dell’ordinanza del 23 novembre 1983[^15] sulle ferrovie e lungo la tratta non interoperabile a scartamento normale Emmenbrücke-Hübeli (bif.) – Beinwil am See – Lenzburg o non comunicano al gestore dell’infrastruttura il numero di veicolo a dodici cifre attribuito al veicolo motore, il consumo si calcola sulla base dei valori di riferimento di cui all’allegato 5 applicando un supplemento secondo l’articolo 20*a* capoverso 4 OARF. Per le restanti tratte l’UFT stabilisce periodicamente i valori di riferimento forfettari in base ai dati del gestore dell’infrastruttura.[^16]
+<sup>3</sup> Se le imprese di trasporto ferroviario rinunciano a misurare il consumo di energia elettrica lungo le tratte interoperabili di cui all’articolo 15*a*capoverso 1 lettera a dell’ordinanza del 23 novembre 1983[^14] sulle ferrovie e lungo la tratta non interoperabile a scartamento normale Emmenbrücke-Hübeli (bif.) – Beinwil am See – Lenzburg o non comunicano al gestore dell’infrastruttura il numero di veicolo a dodici cifre attribuito al veicolo motore, il consumo si calcola sulla base dei valori di riferimento di cui all’allegato 5 applicando un supplemento secondo l’articolo 20*a* capoverso 4 OARF. Per le restanti tratte l’UFT stabilisce periodicamente i valori di riferimento forfettari in base ai dati del gestore dell’infrastruttura.[^15]
 
-<sup>4</sup> ...[^17]
+<sup>4</sup> ...[^16]
+
+###### Art. 3a[^17] Prezzi per prestazioni di manovra nel traffico merci (art. 9c cpv. 3<sup>bis</sup> Lferr)
+
+I prezzi per le seguenti prestazioni supplementari di manovra nel traffico merci sono i seguenti:
+
+- a. disposizione di percorsi di manovra, 4.85 fr.;
+- b.
+  manovre in stazioni di smistamento:
+  - 1. 5 fr. per vagone in entrata,
+  - 2. 5 fr. per vagone in uscita,
+  - 3. 100 fr. per gruppo di formazione a partire dal secondo gruppo,
+  - 4. 9.50 fr. a titolo di supplemento per vagone con limitazione di trasporto,
+  - 5. 70 fr. a titolo di supplemento per manovre speciali.
 
 ###### Art. 4[^18]
 
 # Sezione 2: Prestazioni supplementari, pubblicazione[^19]
 
-###### Art. 5[^20] Manovre in stazioni di smistamento (art. 22 cpv. 1 lett. g OARF)
+###### Art. 5[^20] Manovre in stazioni di smistamento (art. 9c cpv. 3<sup>bis</sup> Lferr)[^21]
 
 Nelle seguenti stazioni di smistamento le prestazioni supplementari di smistamento si effettuano 24 ore su 24:
 
@@ -94,7 +107,7 @@ Nelle seguenti stazioni di smistamento le prestazioni supplementari di smistamen
 - d. stazione di smistamento Lausanne Triage;
 - e. stazione di smistamento RB Limmattal.
 
-###### Art. 6 Accessibilità di una tratta al di fuori dell’orario di servizio abituale (art. 22 cpv. 1 lett. h OARF)
+###### Art. 6 Liberazione di una tratta al di fuori delle ore di esercizio abituali (art. 22 cpv. 2 lett. d OARF)[^22]
 
 <sup>1</sup> Per orario di servizio abituale su una data tratta si intende il periodo compreso tra il primo e l’ultimo treno passeggeri riportato nell’orario ufficiale.
 
@@ -113,11 +126,11 @@ Il gestore dell’infrastruttura è tenuto:
 
 <sup>2</sup> Il gestore dell’infrastruttura deve rendere note le basi di calcolo dei prezzi delle prestazioni supplementari.
 
-# Sezione 3: Attribuzione delle tracce[^21]
+# Sezione 3: Attribuzione delle tracce[^23]
 
-###### Art. 8 e 9[^22]
+###### Art. 8 e 9[^24]
 
-###### Art. 10[^23] Attribuzione delle tracce in caso di limitazioni della capacità per lavori di costruzione (art. 11b OARF)
+###### Art. 10[^25] Attribuzione delle tracce in caso di limitazioni della capacità per lavori di costruzione (art. 11b OARF)
 
 <sup>1</sup> Se nel piano di utilizzazione della rete non sono previste limitazioni della capacità o non lo sono in via definitiva, il gestore dell’infrastruttura cerca una soluzione di comune intesa con i richiedenti interessati.
 
@@ -125,18 +138,18 @@ Il gestore dell’infrastruttura è tenuto:
 
 <sup>3</sup> Se nel piano di utilizzazione della rete non sono previste limitazioni della capacità o non lo sono in via definitiva, il servizio di assegnazione delle tracce può adeguare le tracce già assegnate.
 
-# Sezione 4:[^24] Limitazioni della capacità per lavori di costruzione[^25]
+# Sezione 4:[^26] Limitazioni della capacità per lavori di costruzione[^27]
 
-###### Art. 10a[^26] Requisiti applicabili alle catene di trasporto nel traffico viaggiatori (art. 11b cpv. 6 OARF)
+###### Art. 10a[^28] Requisiti applicabili alle catene di trasporto nel traffico viaggiatori (art. 11b cpv. 6 OARF)
 
 Nel servizio sostitutivo le catene di trasporto nel traffico viaggiatori sono garantite se il tempo di viaggio totale si allunga:
 
 - a. di non oltre 15 minuti per i viaggi di durata non superiore a un’ora in base a quanto pianificato;
 - b. di non oltre 30 minuti per i viaggi di durata superiore a un’ora in base a quanto pianificato.
 
-###### Art. 10b Costi per le imprese di trasporto ferroviario in caso di limitazioni della capacità (art. 11c OARF)[^27]
+###### Art. 10b Costi per le imprese di trasporto ferroviario in caso di limitazioni della capacità (art. 11c OARF)[^29]
 
-In caso di limitazioni della capacità le imprese di trasporto ferroviario si assumono i propri costi di:[^28]
+In caso di limitazioni della capacità le imprese di trasporto ferroviario si assumono i propri costi di:[^30]
 
 - a. pianificazione e preparazione del servizio sostitutivo e delle deviazioni;
 - b. prestazioni d’esercizio supplementari;
@@ -144,39 +157,39 @@ In caso di limitazioni della capacità le imprese di trasporto ferroviario si as
 - d. distribuzione; e
 - e. comunicazione.
 
-###### Art. 10c Indennizzo nel rimanente traffico (art. 11c cpv. 4 OARF)[^29]
+###### Art. 10c Indennizzo nel rimanente traffico (art. 11c cpv. 4 OARF)[^31]
 
-<sup>1</sup> Nel traffico merci su tratte a scartamento normale, in caso di deviazioni su rotaia il gestore dell’infrastruttura versa all’impresa di trasporto ferroviario un indennizzo di 800 franchi per treno interessato, treni di servizio esclusi. Una deviazione che interessi aree di stazioni ferroviarie è soggetta a indennizzo solo se comporta una riduzione della lunghezza massima o del peso massimo del treno.[^30]
+<sup>1</sup> Nel traffico merci su tratte a scartamento normale, in caso di deviazioni su rotaia il gestore dell’infrastruttura versa all’impresa di trasporto ferroviario un indennizzo di 800 franchi per treno interessato, treni di servizio esclusi. Una deviazione che interessi aree di stazioni ferroviarie è soggetta a indennizzo solo se comporta una riduzione della lunghezza massima o del peso massimo del treno.[^32]
 
 <sup>2</sup> Se la deviazione su rotaia non è possibile, l’indennizzo è di 1500 franchi per treno interessato.
 
 <sup>3</sup> Su tratte a scartamento ridotto l’indennizzo equivale ai costi supplementari causati all’impresa di trasporto ferroviario.
 
-###### Art. 10d[^31] Importo forfettario in caso di annuncio non tempestivo di una limitazione della capacità (art. 11c cpv. 6 OARF)
+###### Art. 10d[^33] Importo forfettario in caso di annuncio non tempestivo di una limitazione della capacità (art. 11c cpv. 6 OARF)
 
 <sup>1</sup> Se non annuncia tempestivamente una limitazione della capacità, il gestore dell’infrastruttura versa all’impresa di trasporto ferroviario un importo forfettario di 2000 franchi per treno interessato.
 
 <sup>2</sup> Se la deviazione su rotaia non è possibile, l’importo forfettario è di 3000 franchi per treno interessato.
 
-# Sezione 5: Disposizioni finali[^32]
+# Sezione 5: Disposizioni finali[^34]
 
-###### Art. 11[^33]
+###### Art. 11[^35]
 
-###### Art. 12[^34]
+###### Art. 12[^36]
 
-###### Art. 12a[^35]
+###### Art. 12a[^37]
 
-###### Art. 12b[^36] Disposizione transitoria concernente la modifica del 15 dicembre 2022
+###### Art. 12b[^38] Disposizione transitoria concernente la modifica del 15 dicembre 2022
 
-<sup>1</sup> Per i treni del traffico regionale viaggiatori beneficiario di indennità secondo l’articolo 28 della legge del 20 marzo 2009<sup>[^37]</sup> sul trasporto di viaggiatori, del carico di autoveicoli e del traffico merci, compresi i relativi treni di locomotive e corse a vuoto, fino al 31 dicembre 2023 il prezzo dell’energia elettrica secondo l’articolo 3 capoverso 1 è di 12 ct./kWh.
+<sup>1</sup> Per i treni del traffico regionale viaggiatori beneficiario di indennità secondo l’articolo 28 della legge del 20 marzo 2009<sup>[^39]</sup> sul trasporto di viaggiatori, del carico di autoveicoli e del traffico merci, compresi i relativi treni di locomotive e corse a vuoto, fino al 31 dicembre 2023 il prezzo dell’energia elettrica secondo l’articolo 3 capoverso 1 è di 12 ct./kWh.
 
-<sup>2</sup> Il termine di cui al capoverso 1 è prorogato fino al 31 dicembre 2024.[^38]
+<sup>2</sup> Il termine di cui al capoverso 1 è prorogato fino al 31 dicembre 2024.[^40]
 
-###### Art. 12c[^39] Disposizione transitoria concernente la modifica del 21 novembre 2024
+###### Art. 12c[^41] Disposizione transitoria concernente la modifica del 21 novembre 2024
 
 Per i treni del traffico merci, compresi i relativi treni di locomotive e corse a vuoto, il prezzo dell’energia elettrica secondo l’articolo 3 capoverso 1 è di 11 ct./kWh fino al 31 dicembre 2025, di 12 ct./kWh dal 1° gennaio al 31 dicembre 2026 e di 13 ct./kWh dal 1° gennaio al 31 dicembre 2027.
 
-###### Art. 13[^40] Entrata in vigore
+###### Art. 13[^42] Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° gennaio 2013.
 
@@ -373,7 +386,7 @@ Allegato 1
 | 511 Triengen-Winikon – Sursee | 311 Interlaken Ost – Lauterbrunnen |
 | 514 Zofingen – Suhr – Lenzburg | 312 Zweilütschinen – Grindelwald |
 | 602 Vitznau – Rigi Kulm | 313 Grütschalp – Mürren |
-| [tab]603 | [tab] |
+| [tab]603 |  |
 | 604 Rigi Staffel – Arth-Goldau | 315 Lauterbrunnen – Wengen |
 | 631 Cadenazzo Ovest – frontiera (– Luino) | 413 Solothurn – Niederbipp – Oensingen |
 | 645 (Lenzburg –) Gruemet – Wettingen | 414 Niederbipp – Langenthal – St. Urban Ziegelei |
@@ -430,7 +443,7 @@ Allegato 1a
 
 # Prezzo di base in funzione dell’usura: formula
 
-Il prezzo di base in funzione dell’usura corrisponde ai costi calcolati secondo la seguente formula[^41]:
+Il prezzo di base in funzione dell’usura corrisponde ai costi calcolati secondo la seguente formula[^43]:
 
 C(V,R)<sub>i</sub> = [k<sub>1</sub>xF<sub>RQ</sub>xQ<sub>f</sub><sup>3</sup>+k<sub>2</sub>xQ<sub>f</sub><sup>1.2</sup>+ α(k<sub>3</sub>xT<sub>pv</sub>)+k4xF<sub>RWb</sub>xW<sub>bf</sub>+k<sub>5</sub>x√(f5<sub>1</sub>xQ<sub>W185</sub><sup>2</sup>+f5<sub>2</sub>xY<sub>W185</sub><sup>2</sup>)]xS
 
@@ -480,13 +493,13 @@ Allegato 1c
 
 (art. 1 cpv. 4 lett. b)
 
-# Prezzo di base in funzione dell’usura: prezzi dei tipi di veicoli per intervalli di velocità e intervalli di raggi secondo l’allegato 1b<sup>[^42]</sup>
+# Prezzo di base in funzione dell’usura: prezzi dei tipi di veicoli per intervalli di velocità e intervalli di raggi secondo l’allegato 1b<sup>[^44]</sup>
 
 Allegato 1d
 
 (art. 1 cpv. 4 lett. c)
 
-# Prezzo di base in funzione dell’usura: veicoli d’epoca[^43]
+# Prezzo di base in funzione dell’usura: veicoli d’epoca[^45]
 
 Allegato 2
 
@@ -706,45 +719,47 @@ Allegato 5
 | 10. Treno di materiale rotabile vuoto del traffico viaggiatori | 0,0248 |
 
 [^1]: Nuovo testo giusta la cifra I dell’O dell’UFT 21 set. 2016, in vigore dal 1° gen. 2017 (RU 2016 3469).
-[^2]: RS 742.122
-[^3]: Nuovo testo giusta la cifra I dell’O dell’UFT del 7 feb. 2017, in vigore dal 1° mar. 2017 (RU 2017 615).
-[^4]: Introdotto dalla cifra I dell’O dell’UFT del 19 dic. 2018, in vigore dal 1° gen. 2019 (RU 2019 29).
-[^5]: Nuovo testo giusta la cifra I dell’O dell’UFT del 21 set. 2016, in vigore dal 1° gen. 2017 (RU 2016 3469).
-[^6]: Nuovo testo giusta la cifra I dell’O dell’UFT del 14 nov. 2019, in vigore dal 1° gen. 2021 (RU 2019 4229).
-[^7]: Nuovo testo giusta la cifra I dell’O dell’UFT del 14 nov. 2019, in vigore dal 1° gen. 2021 (RU 2019 4229).
+[^2]: RS 742.101
+[^3]: RS 742.122
+[^4]: Nuovo testo giusta la cifra I dell’O dell’UFT del 18 dic. 2025, in vigore dal 1° feb. 2026 (RU 2025 870).
+[^5]: Introdotto dalla cifra I dell’O dell’UFT del 19 dic. 2018, in vigore dal 1° gen. 2019 (RU 2019 29).
+[^6]: Nuovo testo giusta la cifra I dell’O dell’UFT del 21 set. 2016, in vigore dal 1° gen. 2017 (RU 2016 3469).
+[^7]: Nuovo testo giusta la cifra I dell’O dell’UFT del 18 dic. 2025, in vigore dal 1° feb. 2026 (RU 2025 870).
 [^8]: Introdotto dalla cifra I dell’O dell’UFT del 14 nov. 2019, in vigore dal 1° gen. 2021 (RU 2019 4229).
-[^9]: Nuovo testo giusta la cifra I dell’O dell’UFT del 20 dic. 2024, in vigore dal 1° feb. 2025 (RU 2025 47).
-[^10]: Nuovo testo giusta la cifra I dell’O dell’UFT del 10 giu. 2024, in vigore dal 1° gen. 2025 (RU 2024 317).
-[^11]: Nuovo testo giusta la cifra I dell’O dell’UFT del 20 dic. 2024, in vigore dal 1° feb. 2025 (RU 2025 47).
-[^12]: Nuovo testo giusta la cifra I dell’O dell’UFT del 19 dic. 2018, in vigore dal 1° gen. 2019 (RU 2019 29).
-[^13]: Nuovo testo giusta la cifra I dell’O dell’UFT del 21 set. 2016, in vigore dal 1° gen. 2017 (RU 2016 3469).
-[^14]: Nuovo testo giusta la cifra I dell’O dell’UFT del 15 dic. 2022, in vigore dal 1° gen. 2023 (RU 2022 829).
-[^15]: RS 742.141.1
-[^16]: Nuovo testo giusta la cifra I dell’O dell’UFT del 20 dic. 2024, in vigore dal 1° feb. 2025 (RU 2025 47).
-[^17]: Abrogato dalla cifra I dell’O dell’UFT del 20 dic. 2024, con effetto dal 1° feb. 2025 (RU 2025 47).
+[^9]: Nuovo testo giusta la cifra I dell’O dell’UFT del 18 dic. 2025, in vigore dal 1° feb. 2026 (RU 2025 870).
+[^10]: Nuovo testo giusta la cifra I dell’O dell’UFT del 20 dic. 2024, in vigore dal 1° feb. 2025 (RU 2025 47).
+[^11]: Nuovo testo giusta la cifra I dell’O dell’UFT del 19 dic. 2018, in vigore dal 1° gen. 2019 (RU 2019 29).
+[^12]: Nuovo testo giusta la cifra I dell’O dell’UFT del 21 set. 2016, in vigore dal 1° gen. 2017 (RU 2016 3469).
+[^13]: Nuovo testo giusta la cifra I dell’O dell’UFT del 15 dic. 2022, in vigore dal 1° gen. 2023 (RU 2022 829).
+[^14]: RS 742.141.1
+[^15]: Nuovo testo giusta la cifra I dell’O dell’UFT del 20 dic. 2024, in vigore dal 1° feb. 2025 (RU 2025 47).
+[^16]: Abrogato dalla cifra I dell’O dell’UFT del 20 dic. 2024, con effetto dal 1° feb. 2025 (RU 2025 47).
+[^17]: Introdotto dalla cifra I dell’O dell’UFT del 18 dic. 2025, in vigore dal 1° feb. 2026 (RU 2025 870).
 [^18]: Abrogato dalla cifra I dell’O dell’UFT del 20 dic. 2024, con effetto dal 1° feb. 2025 (RU 2025 47)
 [^19]: Introdotto dalla cifra I dell’O dell’UFT del 19 dic. 2018, in vigore dal 1° gen. 2019 (RU 2019 29).
 [^20]: Nuovo testo giusta la cifra I dell’O dell’UFT del 7 feb. 2017, in vigore dal 1° mar. 2017 (RU 2017 615).
-[^21]: Introdotto dalla cifra I dell’O dell’UFT del 19 dic. 2018, in vigore dal 1° gen. 2019 (RU 2019 29).
-[^22]: Introdotti dalla cifra I dell’O dell’UFT del 7 feb. 2017 (RU 2017 615). Abrogati dalla cifra I dell’O dell’UFT del 20 dic. 2024, con effetto dal 1° feb. 2025 (RU 2025 47)
-[^23]: Introdotto dalla cifra I dell’O dell’UFT del 7 feb. 2017 (RU 2017 615). Nuovo testo giusta la cifra I dell’O dell’UFT del 20 dic. 2024, in vigore dal 1° feb. 2025 (RU 2025 47).
-[^24]: Introdotta dalla cifra I dell’O dell’UFT del 19 dic. 2018, in vigore dal 1° gen. 2019 (RU 2019 29).
-[^25]: Nuovo testo giusta la cifra I dell’O dell’UFT del 20 dic. 2024, in vigore dal 1° feb. 2025 (RU 2025 47).
-[^26]: Nuovo testo giusta la cifra I dell’O dell’UFT del 20 dic. 2024, in vigore dal 1° feb. 2025 (RU 2025 47).
+[^21]: Nuovo testo giusta la cifra I dell’O dell’UFT del 18 dic. 2025, in vigore dal 1° feb. 2026 (RU 2025 870).
+[^22]: Nuovo testo giusta la cifra I dell’O dell’UFT del 18 dic. 2025, in vigore dal 1° feb. 2026 (RU 2025 870).
+[^23]: Introdotto dalla cifra I dell’O dell’UFT del 19 dic. 2018, in vigore dal 1° gen. 2019 (RU 2019 29).
+[^24]: Introdotti dalla cifra I dell’O dell’UFT del 7 feb. 2017 (RU 2017 615). Abrogati dalla cifra I dell’O dell’UFT del 20 dic. 2024, con effetto dal 1° feb. 2025 (RU 2025 47)
+[^25]: Introdotto dalla cifra I dell’O dell’UFT del 7 feb. 2017 (RU 2017 615). Nuovo testo giusta la cifra I dell’O dell’UFT del 20 dic. 2024, in vigore dal 1° feb. 2025 (RU 2025 47).
+[^26]: Introdotta dalla cifra I dell’O dell’UFT del 19 dic. 2018, in vigore dal 1° gen. 2019 (RU 2019 29).
 [^27]: Nuovo testo giusta la cifra I dell’O dell’UFT del 20 dic. 2024, in vigore dal 1° feb. 2025 (RU 2025 47).
 [^28]: Nuovo testo giusta la cifra I dell’O dell’UFT del 20 dic. 2024, in vigore dal 1° feb. 2025 (RU 2025 47).
 [^29]: Nuovo testo giusta la cifra I dell’O dell’UFT del 20 dic. 2024, in vigore dal 1° feb. 2025 (RU 2025 47).
 [^30]: Nuovo testo giusta la cifra I dell’O dell’UFT del 20 dic. 2024, in vigore dal 1° feb. 2025 (RU 2025 47).
 [^31]: Nuovo testo giusta la cifra I dell’O dell’UFT del 20 dic. 2024, in vigore dal 1° feb. 2025 (RU 2025 47).
-[^32]: Introdotto dalla cifra I dell’O dell’UFT del 19 dic. 2018, in vigore dal 1° gen. 2019 (RU 2019 29).
-[^33]: Originario art. 8. Abrogato dalla cifra I dell’O dell’UFT del 20 dic. 2024, con effetto dal 1° feb. 2025 (RU 2025 47)
-[^34]: Originario art. 8a. Introdotto dalla cifra I dell’O dell’UFT del 21 set. 2016 (RU 2016 3469). Abrogato dalla cifra I dell’O dell’UFT del 20 dic. 2024, con effetto dal 1° feb. 2025 (RU 2025 47)
-[^35]: Introdotto dalla cifra I dell’O dell’UFT del 14 nov. 2019 (RU 2019 4229). Abrogato dalla cifra I dell’O dell’UFT del 20 dic. 2024, con effetto dal 1° feb. 2025 (RU 2025 47)
-[^36]: Introdotto dalla cifra I dell’O dell’UFT del 15 dic. 2022, in vigore dal 1° gen. 2023 (RU 2022 829).
-[^37]: RS 745.1
-[^38]: Introdotto dalla cifra I dell’O dell’UFT del 27 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 718).
-[^39]: Introdotto dalla cifra I dell’O dell’UFT del 21 nov. 2024, in vigore dal 1° gen. 2025 (RU 2024 700).
-[^40]: Originario art. 9.
-[^41]: Le istruzioni per calcolare il prezzo di base in funzione dell’usura, compresi i valori parametrici, sono consultabili gratuitamente sul sito dell’UFT: www.bav.admin.ch > Diritto > Altre basi giuridiche e prescrizioni > Ordinanze del DATEC e dell’UFT.
-[^42]: Non pubblicato nella RU. Consultabile gratuitamente sul sito dell’UFT: www.bav.admin.ch > Diritto > Altre basi giuridiche e prescrizioni > Ordinanze del DATEC e dell’UFT.
-[^43]: Non pubblicato nella RU. Consultabile gratuitamente sul sito dell’UFT: www.bav.admin.ch > Diritto > Altre basi giuridiche e prescrizioni > Ordinanze del DATEC e dell’UFT.
+[^32]: Nuovo testo giusta la cifra I dell’O dell’UFT del 20 dic. 2024, in vigore dal 1° feb. 2025 (RU 2025 47).
+[^33]: Nuovo testo giusta la cifra I dell’O dell’UFT del 20 dic. 2024, in vigore dal 1° feb. 2025 (RU 2025 47).
+[^34]: Introdotto dalla cifra I dell’O dell’UFT del 19 dic. 2018, in vigore dal 1° gen. 2019 (RU 2019 29).
+[^35]: Originario art. 8. Abrogato dalla cifra I dell’O dell’UFT del 20 dic. 2024, con effetto dal 1° feb. 2025 (RU 2025 47)
+[^36]: Originario art. 8a. Introdotto dalla cifra I dell’O dell’UFT del 21 set. 2016 (RU 2016 3469). Abrogato dalla cifra I dell’O dell’UFT del 20 dic. 2024, con effetto dal 1° feb. 2025 (RU 2025 47)
+[^37]: Introdotto dalla cifra I dell’O dell’UFT del 14 nov. 2019 (RU 2019 4229). Abrogato dalla cifra I dell’O dell’UFT del 20 dic. 2024, con effetto dal 1° feb. 2025 (RU 2025 47)
+[^38]: Introdotto dalla cifra I dell’O dell’UFT del 15 dic. 2022, in vigore dal 1° gen. 2023 (RU 2022 829).
+[^39]: RS 745.1
+[^40]: Introdotto dalla cifra I dell’O dell’UFT del 27 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 718).
+[^41]: Introdotto dalla cifra I dell’O dell’UFT del 21 nov. 2024, in vigore dal 1° gen. 2025 (RU 2024 700).
+[^42]: Originario art. 9.
+[^43]: Le istruzioni per calcolare il prezzo di base in funzione dell’usura, compresi i valori parametrici, sono consultabili gratuitamente sul sito dell’UFT: www.bav.admin.ch > Diritto > Altre basi giuridiche e prescrizioni > Ordinanze del DATEC e dell’UFT.
+[^44]: Non pubblicato nella RU. Consultabile gratuitamente sul sito dell’UFT: www.bav.admin.ch > Diritto > Altre basi giuridiche e prescrizioni > Ordinanze del DATEC e dell’UFT.
+[^45]: Non pubblicato nella RU. Consultabile gratuitamente sul sito dell’UFT: www.bav.admin.ch > Diritto > Altre basi giuridiche e prescrizioni > Ordinanze del DATEC e dell’UFT.
