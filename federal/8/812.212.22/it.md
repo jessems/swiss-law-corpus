@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2001/517"
 title: "Ordinanza dell'Istituto svizzero per gli agenti terapeutici del 9 novembre 2001 concernente i requisiti per l'omologazione di medicamenti (Ordinanza per l'omologazione di medicamenti, OOMed)"
 short: "OOMed"
 lang: "it"
-version: "2024-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/517/20240701/it/xml/fedlex-data-admin-ch-eli-cc-2001-517-20240701-it-xml-3.xml"
+version: "2026-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/517/20260201/it/xml/fedlex-data-admin-ch-eli-cc-2001-517-20260201-it-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>dell’Istituto svizzero per gli agenti terapeutici<br>concernente 
 
 (Ordinanza per l’omologazione di medicamenti, OOMed)
 
-del 9 novembre 2001 (Stato 1° luglio 2024)
+del 9 novembre 2001 (Stato 1° febbraio 2026)
 
 Il Consiglio dell’Istituto svizzero per gli agenti terapeutici (Consiglio dell’Istituto),
 
@@ -980,41 +980,41 @@ Allegati 8 e 9
 
 [^1]: RS 812.21
 [^2]: RS 946.51
-[^3]: Nuovo testo giusta il n. I dell’O del Consiglio dell’Istituto del 7 set. 2018, in vigore dal 1° gen. 2019 (RU 2018 3621).
+[^3]: Nuovo testo giusta la cifra I dell’O del Consiglio dell’Istituto del 7 set. 2018, in vigore dal 1° gen. 2019 (RU 2018 3621).
 [^4]: RS 812.212.24
-[^5]: Nuovo testo giusta il n. I dell’O del Consiglio dell’Istituto del 7 set. 2018, in vigore dal 1° gen. 2019 (RU 2018 3621).
-[^6]: Nuovo testo giusta il n. I dell’O del Consiglio dell’Istituto del 7 set. 2018, in vigore dal 1° gen. 2019 (RU 2018 3621).
-[^7]: Introdotta fdal n. I dell’O del Consiglio dell’Istituto del 7 set. 2018, in vigore dal 1° gen. 2019 (RU 2018 3621).
+[^5]: Nuovo testo giusta la cifra I dell’O del Consiglio dell’Istituto del 7 set. 2018, in vigore dal 1° gen. 2019 (RU 2018 3621).
+[^6]: Nuovo testo giusta la cifra I dell’O del Consiglio dell’Istituto del 7 set. 2018, in vigore dal 1° gen. 2019 (RU 2018 3621).
+[^7]: Introdotta dalla cifra I dell’O del Consiglio dell’Istituto del 7 set. 2018, in vigore dal 1° gen. 2019 (RU 2018 3621).
 [^8]: RS 812.212.21. Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1°gen. 2019.
-[^9]: Nuovo termine giusta il n. I dell’O del Consiglio dell’Istituto del 7 set. 2018, in vigore dal 1° gen. 2019 (RU 2018 3621). Di detta mod. é tenuto conto in tutto il presente testo.
-[^10]: Nuovo testo giusta il n. I dell’O del Consiglio dell’Istituto del 7 set. 2018, in vigore dal 1° gen. 2019 (RU 2018 3621).
-[^11]: Introdotto dal n. I dell’O del Consiglio dell’Istituto del 7 set. 2018, in vigore dal 1° gen. 2019 (RU 2018 3621).
-[^12]: Introdotto dal n. I dell’O del Consiglio dell’Istituto del 7 set. 2018, in vigore dal 1° gen. 2019 (RU 2018 3621).
-[^13]: Introdotto dal n. I dell’O del Consiglio dell’Istituto del 7 set. 2018, in vigore dal 1° gen. 2019 (RU 2018 3621).
+[^9]: Nuovo termine giusta la cifra I dell’O del Consiglio dell’Istituto del 7 set. 2018, in vigore dal 1° gen. 2019 (RU 2018 3621). Di detta mod. é tenuto conto in tutto il presente testo.
+[^10]: Nuovo testo giusta la cifra I dell’O del Consiglio dell’Istituto del 7 set. 2018, in vigore dal 1° gen. 2019 (RU 2018 3621).
+[^11]: Introdotto dalla cifra I dell’O del Consiglio dell’Istituto del 7 set. 2018, in vigore dal 1° gen. 2019 (RU 2018 3621).
+[^12]: Introdotto dalla cifra I dell’O del Consiglio dell’Istituto del 7 set. 2018, in vigore dal 1° gen. 2019 (RU 2018 3621).
+[^13]: Introdotto dalla cifra I dell’O del Consiglio dell’Istituto del 7 set. 2018, in vigore dal 1° gen. 2019 (RU 2018 3621).
 [^14]: RS 812.212.21
-[^15]: Nuovo testo giusta il n. I 1 dell’O del Consiglio dell’Istituto del 7 nov. 2018 (Convenzione Medicrime), in vigore dal 1° gen. 2019 (RU 2018 5071).
-[^16]: Nuovo testo giusta il n. I dell’O del Consiglio dell’Istituto del 7 set. 2018, in vigore dal 1° gen. 2019 (RU 2018 3621).
-[^17]: Nuovo testo giusta il n. I dell’O del Consiglio dell’Istituto del 7 set. 2018, in vigore dal 1° gen. 2019 (RU 2018 3621).
+[^15]: Nuovo testo giusta la cifra I n. 1 dell’O del Consiglio dell’Istituto del 7 nov. 2018 (Convenzione Medicrime), in vigore dal 1° gen. 2019 (RU 2018 5071).
+[^16]: Nuovo testo giusta la cifra I dell’O del Consiglio dell’Istituto del 7 set. 2018, in vigore dal 1° gen. 2019 (RU 2018 3621).
+[^17]: Nuovo testo giusta la cifra I dell’O del Consiglio dell’Istituto del 7 set. 2018, in vigore dal 1° gen. 2019 (RU 2018 3621).
 [^18]: RS 812.212.24
-[^19]: Introdotto dal n. I dell’O del Consiglio dell’Istituto del 7 set. 2012, in vigore dal 1° gen. 2013 (RU 2012 5651).
-[^20]: Nuovo testo giusta il n. I dell’O del Consiglio dell’Istituto del 7 set. 2018, in vigore dal 1° gen. 2019 (RU 2018 3621).
-[^21]: Nuovo testo giusta il n. I dell’O del Consiglio dell’Istituto del 7 set. 2018, in vigore dal 1° gen. 2019 (RU 2018 3621).
-[^22]: Introdotto dal n. I dell’O del Consiglio dell’Istituto del 7 set. 2018, in vigore dal 1° gen. 2019 (RU 2018 3621).
-[^23]: Introdotto dal n. I dell’O del Consiglio dell’Istituto del 7 set. 2018, in vigore dal 1° gen. 2019 (RU 2018 3621).
-[^24]: Abrogato dal n. I dell’O del Consiglio dell’Istituto del 7 set. 2018, con effetto dal 1° gen. 2019 (RU 2018 3621).
-[^25]: Nuovo testo giusta il n. I dell’O del Consiglio dell’Istituto del 7 set. 2018, in vigore dal 1° gen. 2019 (RU 2018 3621).
-[^26]: Abrogato dal n. I dell’O del Consiglio dell’Istituto del 7 set. 2018, con effetto dal 1° gen. 2019 (RU 2018 3621).
-[^27]: Introdotta dal n. I dell’O del Consiglio dell’Istituto del 12 set. 2002 (RU 2002 3660). Nuovo testo giusta il n. I dell’O del Consiglio dell’Istituto del 7 set. 2018, in vigore dal 1° gen. 2019 (RU 2018 3621).
-[^28]: Nuovo testo giusta il n. I dell’O del Consiglio dell’Istituto del 12 gen. 2022, in vigore dal 28 gen. 2022 (RU 2022 17).
-[^29]: Nuovo testo giusta il n. I dell’O del Consiglio dell’Istituto del 12 gen. 2022, in vigore dal 28 gen. 2022 (RU 2022 17).
+[^19]: Introdotto dalla cifra I dell’O del Consiglio dell’Istituto del 7 set. 2012, in vigore dal 1° gen. 2013 (RU 2012 5651).
+[^20]: Nuovo testo giusta la cifra I dell’O del Consiglio dell’Istituto del 7 set. 2018, in vigore dal 1° gen. 2019 (RU 2018 3621).
+[^21]: Nuovo testo giusta la cifra I dell’O del Consiglio dell’Istituto del 7 set. 2018, in vigore dal 1° gen. 2019 (RU 2018 3621).
+[^22]: Introdotto dalla cifra I dell’O del Consiglio dell’Istituto del 7 set. 2018, in vigore dal 1° gen. 2019 (RU 2018 3621).
+[^23]: Introdotto dalla cifra I dell’O del Consiglio dell’Istituto del 7 set. 2018, in vigore dal 1° gen. 2019 (RU 2018 3621).
+[^24]: Abrogato dalla cifra I dell’O del Consiglio dell’Istituto del 7 set. 2018, con effetto dal 1° gen. 2019 (RU 2018 3621).
+[^25]: Nuovo testo giusta la cifra I dell’O del Consiglio dell’Istituto del 7 set. 2018, in vigore dal 1° gen. 2019 (RU 2018 3621).
+[^26]: Abrogato dalla cifra I dell’O del Consiglio dell’Istituto del 7 set. 2018, con effetto dal 1° gen. 2019 (RU 2018 3621).
+[^27]: Introdotta dalla cifra I dell’O del Consiglio dell’Istituto del 12 set. 2002 (RU 2002 3660). Nuovo testo giusta la cifra I dell’O del Consiglio dell’Istituto del 7 set. 2018, in vigore dal 1° gen. 2019 (RU 2018 3621).
+[^28]: Nuovo testo giusta la cifra I dell’O del Consiglio dell’Istituto del 12 gen. 2022, in vigore dal 28 gen. 2022 (RU 2022 17).
+[^29]: Nuovo testo giusta la cifra I dell’O del Consiglio dell’Istituto del 12 gen. 2022, in vigore dal 28 gen. 2022 (RU 2022 17).
 [^30]: RS 812.212.21
 [^31]: RS 812.212.21
-[^32]: Nuovo testo giusta il n. I dell’O del Consiglio dell’Istituto del 12 gen. 2022, in vigore dal 28 gen. 2022 (RU 2022 17).
-[^33]: Nuovo testo giusta il n. I dell’O dell’Istituto del 3 giu. 2002, in vigore il 1° lug. 2002 (RU 2002 2502).
+[^32]: Nuovo testo giusta la cifra I dell’O del Consiglio dell’Istituto del 12 gen. 2022, in vigore dal 28 gen. 2022 (RU 2022 17).
+[^33]: Nuovo testo giusta la cifra I dell’O dell’Istituto del 3 giu. 2002, in vigore il 1° lug. 2002 (RU 2002 2502).
 [^34]: RS 812.212.1. Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1°gen. 2019.
-[^35]: Introdotto dal n. I dell’O dell’Istituto del 3 giu. 2002 (RU 2002 2502). Abrogato dal n. I dell’O del Consiglio dell’Istituto del 7 set. 2012, con effetto dal 1° gen. 2013 (RU 2012 5651).
-[^36]: Introdotto dal n. I dell’O del Consiglio dell’Istituto del 7 set. 2012 (RU 2012 5651). Abrogato dal n. I dell’O del Consiglio dell’Istituto del 7 set. 2018, con effetto dal 1° gen. 2019 (RU 2018 3621).
-[^37]: Introdotto dal n. I dell’O del Consiglio dell’Istituto del 7 set. 2018, in vigore dal 1° gen. 2019 (RU 2018 3621).
+[^35]: Introdotto dalla cifra I dell’O dell’Istituto del 3 giu. 2002 (RU 2002 2502). Abrogato dalla cifra I dell’O del Consiglio dell’Istituto del 7 set. 2012, con effetto dal 1° gen. 2013 (RU 2012 5651).
+[^36]: Introdotto dalla cifra I dell’O del Consiglio dell’Istituto del 7 set. 2012 (RU 2012 5651). Abrogato dalla cifra I dell’O del Consiglio dell’Istituto del 7 set. 2018, con effetto dal 1° gen. 2019 (RU 2018 3621).
+[^37]: Introdotto dalla cifra I dell’O del Consiglio dell’Istituto del 7 set. 2018, in vigore dal 1° gen. 2019 (RU 2018 3621).
 [^38]: RS 812.212.24
 [^39]: RS 812.212.24
 [^40]: Il contenuto del presente all. è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2024/209 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
@@ -1024,5 +1024,5 @@ Allegati 8 e 9
 [^44]: RS 812.212.23
 [^45]: RS 812.212.24
 [^46]: RS 812.212.23
-[^47]: Il testo del presente all. non è pubblicato nella RU (art. 5 LPubb; RS 170.512). È disponibile online all’indirizzo: www.swissmedic.ch
+[^47]: Il testo del presente all. non è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2025/820 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
 [^48]: Il contenuto del presente all. è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2024/209 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.

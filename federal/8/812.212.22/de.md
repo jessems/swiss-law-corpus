@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2001/517"
 title: "Verordnung des Schweizerischen Heilmittelinstituts vom 9. November 2001 über die Anforderungen an die Zulassung von Arzneimitteln (Arzneimittel-Zulassungsverordnung, AMZV)"
 short: "AMZV"
 lang: "de"
-version: "2024-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/517/20240701/de/xml/fedlex-data-admin-ch-eli-cc-2001-517-20240701-de-xml-3.xml"
+version: "2026-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/517/20260201/de/xml/fedlex-data-admin-ch-eli-cc-2001-517-20260201-de-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung <br>des Schweizerischen Heilmittelinstituts <br>über die Anforderung
 
 (Arzneimittel-Zulassungsverordnung, AMZV)
 
-vom 9. November 2001 (Stand am 1. Juli 2024)
+vom 9. November 2001 (Stand am 1. Februar 2026)
 
 Der Institutsrat des Schweizerischen Heilmittelinstituts (Institutsrat),
 
@@ -640,7 +640,7 @@ Die Texte sind in der von der Swissmedic vorgesehenen Form zu veröffentlichen.
 | 8. | Interaktionen |
 | 9. | Schwangerschaft, Stillzeit |
 | 10. | Wirkung auf die Fahrtüchtigkeit und auf das Bedienen von Maschinen |
-| 11. | Unerwünschte Wirkungen «Die Meldung des Verdachts auf Nebenwirkungen nach der Zulassung ist von grosser Wichtigkeit. Sie ermöglicht eine kontinuierliche Überwachung des Nutzen-Risiko-Verhältnisses des Arzneimittels. Angehörige von Gesundheitsberufen sind aufgefordert, jeden Verdacht einer neuen oder schwerwiegenden Nebenwirkung über das Online-Portal ElViS (Electronic Vigilance System) anzuzeigen. Informationen dazu finden Sie unter www.swissmedic.ch.» |
+| 11. | Unerwünschte Wirkungen «Die Meldung des Verdachts auf Nebenwirkungen nach der Zulassung ist von grosser Wichtigkeit. Sie ermöglicht eine kontinuierliche Überwachung des Nutzen-Risiko-Verhältnisses des Arzneimittels. Angehörige von Gesundheitsberufen sind aufgefordert, jeden Verdacht einer neuen oder schwerwiegenden Nebenwirkung über das Online-Portal ElViS (Electronic Vigilance System) anzuzeigen. Informationen dazu finden Sie unter: www.swissmedic.ch .» |
 | 12. | Überdosierung |
 | 13. | Eigenschaften/Wirkungen – ATC-Code– Wirkungsmechanismus– Pharmakodynamik– Klinische Wirksamkeit– gegebenenfalls die Genehmigung der Swissmedic, wonach die Gesuchstellerin von der Pflicht, Ergebnisse aus Studien in einer oder mehreren pädiatrischen Altersklassen oder für eine oder mehrere Indikationen einzureichen, freigestellt ist oder einige oder alle Massnahmen aus dem pädiatrischen Prüfkonzept zu einem späteren Zeitpunkt einleiten oder abschliessen kann.– gegebenenfalls einen Hinweis darauf, dass das Arzneimittel befristet und unter besonderen Auflagen zugelassen wurde. |
 | 14. | Pharmakokinetik – Absorption, Distribution, Metabolismus, Elimination– Kinetik spezieller Patientengruppen |
@@ -1033,12 +1033,12 @@ Anhang 8 und 9
 [^36]: Eingefügt durch Ziff. I der V des Institutsrats vom 7. Sept. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 3621).
 [^37]: SR 812.212.24
 [^38]: SR 812.212.24
-[^39]: Der Inhalt dieser Anhänge wird in der AS und in der SR nur durch Verweis veröffentlicht. Er kann abgerufen werden unter https://fedlex.data.admin.ch/eli/oc/2024/209 > Allgemeine Informationen > Umfang der Veröffentlichung > Veröffentlichung eines Textteils durch Verweis.
+[^39]: Der Inhalt dieser Anhänge wird in der AS und in der SR nur durch Verweis veröffentlicht. Er kann abgerufen werden unter: https://fedlex.data.admin.ch/eli/oc/2024/209 > Allgemeine Informationen > Umfang der Veröffentlichung > Veröffentlichung eines Textteils durch Verweis.
 [^40]: SR 812.212.23
 [^41]: SR 812.212.23
 [^42]: SR 812.212.23
 [^43]: SR 812.212.23
 [^44]: SR 812.212.24
 [^45]: SR 812.212.23
-[^46]: Dieser Text dieses Anhangs wird in der AS und in der SR nicht publiziert (Art. 5 PublG; SR 170.512). Er kann unter www.swissmedic.ch abgerufen werden.
-[^47]: Der Inhalt dieser Anhänge wird in der AS und in der SR nur durch Verweis veröffentlicht. Er kann abgerufen werden unter https://fedlex.data.admin.ch/eli/oc/2024/209 > Allgemeine Informationen > Umfang der Veröffentlichung > Veröffentlichung eines Textteils durch Verweis.
+[^46]: Der Inhalt dieses Anhangs wird in der AS und in der SR nur durch Verweis veröffentlicht. Er kann abgerufen werden unter: https://fedlex.data.admin.ch/eli/oc/2025/820 > Allgemeine Informationen > Umfang der Veröffentlichung > Veröffentlichung eines Textteils durch Verweis.
+[^47]: Der Inhalt dieser Anhänge wird in der AS und in der SR nur durch Verweis veröffentlicht. Er kann abgerufen werden unter: https://fedlex.data.admin.ch/eli/oc/2024/209 > Allgemeine Informationen > Umfang der Veröffentlichung > Veröffentlichung eines Textteils durch Verweis.

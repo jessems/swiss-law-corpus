@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2001/517"
 title: "Ordonnance de l'Institut suisse des produits thérapeutiques du 9 novembre 2001 sur les exigences relatives à l'autorisation de mise sur le marché des médicaments (Ordonnance sur les exigences relatives aux médicaments, OEMéd)"
 short: "OEMéd"
 lang: "fr"
-version: "2024-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/517/20240701/fr/xml/fedlex-data-admin-ch-eli-cc-2001-517-20240701-fr-xml-3.xml"
+version: "2026-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/517/20260201/fr/xml/fedlex-data-admin-ch-eli-cc-2001-517-20260201-fr-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance <br>de l’Institut suisse des produits thérapeutiques <br>sur les e
 
 (Ordonnance sur les exigences relatives aux médicaments, OEMéd)
 
-du 9 novembre 2001 (État le 1<sup>er</sup> juillet 2024)
+du 9 novembre 2001 (État le 1<sup>er</sup> février 2026)
 
 Le Conseil de l’Institut suisse des produits thérapeutiques (Conseil de l’institut),
 
@@ -640,7 +640,7 @@ Les textes doivent être publiés sous la forme prévue par Swissmedic.
 | 8. | Interactions |
 | 9. | Grossesse, allaitement |
 | 10. | Effet sur l’aptitude à la conduite et l’utilisation de machines |
-| 11. | Effets indésirables «L’annonce d’effets secondaires présumés après l’autorisation est d’une grande importance. Elle permet un suivi continu du rapport bénéfice-risque du médicament. Les professionnels de santé sont tenus de déclarer toute suspicion d’effet secondaire nouveau ou grave via le portail d’annonce en ligne ElViS (*Electronic Vigilance System*). Vous trouverez des informations à ce sujet sur www.swissmedic.ch.» |
+| 11. | Effets indésirables «L’annonce d’effets secondaires présumés après l’autorisation est d’une grande importance. Elle permet un suivi continu du rapport bénéfice-risque du médicament. Les professionnels de santé sont tenus de déclarer toute suspicion d’effet secondaire nouveau ou grave via le portail d’annonce en ligne ElViS (*Electronic Vigilance System*). Vous trouverez des informations à ce sujet sur www.swissmedic.ch .» |
 | 12. | Surdosage |
 | 13. | Propriétés/Effets – code ATC– mécanisme d’action– pharmacodynamique– efficacité clinique– le cas échéant, approbation de Swissmedic en vertu de laquelle le requérant est libéré de l’obligation de soumettre les résultats d’études réalisées dans une ou plusieurs classes d’âge de la population pédiatrique ou pour une ou plusieurs indications, ou l’autorisant à introduire ou à achever la mise en place de certaines ou toutes les mesures du plan d’investigation pédiatrique à une date ultérieure– le cas échéant, remarque indiquant que le médicament a été autorisé pour une durée limitée et avec des charges particulières |
 | 14. | Pharmacocinétique *–* *absorption, distribution, métabolisme, élimination**–* *cinétique pour certains groupes de patients* |
@@ -812,7 +812,7 @@ Les textes doivent être publiés sous la forme prévue par Swissmedic.
 | 8. | «Comment utiliser …?» |
 |  | Médicaments soumis à ordonnance: «Ne changez pas de votre propre chef le dosage prescrit. Adressez-vous à votre médecin ou à votre pharmacien si vous estimez que l’efficacité du médicament est trop faible ou au contraire trop forte.» |
 |  | Médicaments non soumis à ordonnance: «Veuillez vous conformer au dosage figurant sur la notice d’emballage ou prescrit par votre médecin. Si vous estimez que l’efficacité du<br>médicament est trop faible ou au contraire trop forte, veuillez vous adresser à votre médecin ou à votre pharmacien (ou à votre droguiste*).» * seulement pour les préparations de la catégorie de remise D |
-| 9. | «Quels effets secondaires … peut-il provoquer?» «Si vous remarquez des effets secondaires, veuillez en informer votre médecin, votre pharmacien (ou votre droguiste*). Ceci vaut en particulier pour les effets secondaires non mentionnés dans cette notice d’emballage.» Si aucun effet secondaire n’est connu, introduire la formule suivante: «Aucun effet secondaire de … n’a été constaté à ce jour en cas d’usage conforme à celui auquel le médicament est destiné.» «Si vous remarquez toutefois des effets secondaires, veuillez en informer votre médecin ou votre pharmacien (ou votre droguiste*).» * seulement pour les préparations de la catégorie de remise D[tab] |
+| 9. | «Quels effets secondaires … peut-il provoquer?» «Si vous remarquez des effets secondaires, veuillez en informer votre médecin, votre pharmacien (ou votre droguiste*). Ceci vaut en particulier pour les effets secondaires non mentionnés dans cette notice d’emballage.» Si aucun effet secondaire n’est connu, introduire la formule suivante: «Aucun effet secondaire de … n’a été constaté à ce jour en cas d’usage conforme à celui auquel le médicament est destiné.» «Si vous remarquez toutefois des effets secondaires, veuillez en informer votre médecin ou votre pharmacien (ou votre droguiste*).» * seulement pour les préparations de la catégorie de remise D |
 | 10. | «À quoi faut-il encore faire attention?» «Ce médicament ne doit pas être utilisé au-delà de la date figurant après la mention ‹EXP› sur le récipient.»<sup>1</sup> Instructions de stockage. Mise en garde à propos des enfants. «Pour de plus amples renseignements, consultez votre médecin ou votre pharmacien (ou votre droguiste*), qui disposent d’une information détaillée destinée aux professionnels<sup>2</sup>.» * seulement pour les préparations de la catégorie de remise D<sup>1</sup> *Cette mention est supprimée lorsque l’indication «à utiliser jusqu’à …» figure sur le récipient.*<sup>2</sup> *sauf pour les préparations n’ayant que l’information destinée aux patients* |
 | 11. | «Que contient …?» Désignation des composants phytothérapeutiques actifs dans les trois langues officielles. Forme pharmaceutique et quantité de principe actif par unité. Déclaration en latin moderne possible sur demande et dans les cas dûment justifiés. Le cas échéant: Excipients (désignation abrégée dans les trois langues officielles avec mention des numéros E) |
 | 12. | «Numéro d’autorisation» Numéro d’autorisation (délivré par Swissmedic) |
@@ -1044,5 +1044,5 @@ Annexes 8 et 9
 [^43]: RS 812.212.23
 [^44]: RS 812.212.24
 [^45]: RS 812.212.23
-[^46]: Le texte de la présente annexe n’est publié ni au RO ni au RS (art. 5 LPubl; RS 170.512). Il est consultable sur Internet, à l’adresse: www.swissmedic.ch.
+[^46]: Le contenu de la présente annexe est publié dans le RO et le RS uniquement sous forme de renvoi. Il peut être consulté à l’adresse suivante: https://fedlex.data.admin.ch/eli/oc/2025/820 > Informations générales > Étendue de la publication > Publication d’une partie d’un texte sous la forme d’un renvoi.
 [^47]: Le contenu de cette annexe est publié dans le RO et le RS uniquement sous forme de renvoi. Il peut être consulté à l’adresse suivante: https://fedlex.data.admin.ch/eli/oc/2024/209 > Informations générales > Étendue de la publication > Publication d’une partie d’un texte sous la forme d’un renvoi
