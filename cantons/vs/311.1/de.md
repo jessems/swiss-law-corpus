@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "311.1"
 title: "Einführungsgesetz zum Strafgesetzbuch"
 lang: "de"
-version: "2025-01-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/311.1/versions/3544/show_as_json"
+version: "2026-02-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/311.1/versions/3565/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19067"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Einführungsgesetz zum Strafgesetzbuch
 
 (EGStGB)
 
-vom 12.05.2016 (Stand 01.01.2025)
+vom 12.05.2016 (Stand 01.02.2026)
 
 Der Grosse Rat des Kantons Wallis
 
@@ -250,6 +250,8 @@ verordnet:[^1]
 - a) die Normen der StPO zu den selbstständigen nachträglichen Entscheiden des Gerichts und den Zwangsmassnahmen;
 - b) das Gesetz über das Verwaltungsverfahren und die Verwaltungsrechtspflege (VVRG) darüber hinaus.
 
+<sup>2<sup>bis</sup></sup> Die Vollzugsbehörde hat Parteistellung in den Verfahren betreffend selbstständige nachträgliche richterliche Entscheide, die in die Zuständigkeit der Gerichtsbehörde fallen. \*
+
 <sup>3</sup> Die Rechtsmittel sind in der EGStPO geregelt.
 
 ###### Art. 26 Administrative Strafsachen - Verfahrensregeln
@@ -262,6 +264,8 @@ verordnet:[^1]
 
 - a) die Weigerung, das angeordnete Vollzugsdatum einer Strafe oder Massnahme aufzuschieben;
 - b) eine Disziplinarsanktion.
+
+<sup>2<sup>bis</sup></sup> Die Vollzugsbehörde ist beschwerdeberechtigt gegen selbstständige nachträgliche administrative Entscheide, die in die Zuständigkeit der Gerichtsbehörde fallen. \*
 
 <sup>3</sup> Ohne gegenteilige Bestimmungen unterliegen die erstinstanzlichen Entscheide der Verwaltungsbehörden der Verwaltungsgerichtsbeschwerde an einen Einzelrichter des Kantonsgerichts.
 
@@ -904,6 +908,8 @@ CSW BO/Abl. 24/2016, 40/2017
 | 12.09.2024 | 01.01.2025 | Art. 86c | eingefügt | RO/AGS 2024-137 |
 | 12.09.2024 | 01.01.2025 | Art. 86d | eingefügt | RO/AGS 2024-137 |
 | 12.09.2024 | 01.01.2025 | Art. 86e | eingefügt | RO/AGS 2024-137 |
+| 11.09.2025 | 01.02.2026 | Art. 25 Abs. 2<sup>bis</sup> | eingefügt | RO/AGS 2026-011 |
+| 11.09.2025 | 01.02.2026 | Art. 26 Abs. 2<sup>bis</sup> | eingefügt | RO/AGS 2026-011 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -911,7 +917,9 @@ CSW BO/Abl. 24/2016, 40/2017
 |---|---|---|---|---|
 | Erlass | 12.05.2016 | 01.01.2018 | Erstfassung | BO/Abl. 24/2016, 40/2017 |
 | Art. 24a | 16.03.2023 | 01.01.2024 | eingefügt | RO/AGS 2023-089 |
+| Art. 25 Abs. 2<sup>bis</sup> | 11.09.2025 | 01.02.2026 | eingefügt | RO/AGS 2026-011 |
 | Art. 26 Abs. 1<sup>bis</sup> | 15.06.2023 | 01.03.2024 | eingefügt | RO/AGS 2024-021 |
+| Art. 26 Abs. 2<sup>bis</sup> | 11.09.2025 | 01.02.2026 | eingefügt | RO/AGS 2026-011 |
 | Art. 28 Abs. 3 | 13.09.2019 | 01.01.2020 | geändert | RO/AGS 2020-014, 2020-015 |
 | Art. 28 Abs. 4 | 13.09.2019 | 01.01.2020 | geändert | RO/AGS 2020-014, 2020-015 |
 | Titel 5.3 | 08.06.2021 | 01.09.2021 | eingefügt | RO/AGS 2021-101, 2021-102 |

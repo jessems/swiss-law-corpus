@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "311.1"
 title: "Einführungsgesetz zum Strafgesetzbuch"
 lang: "fr"
-version: "2025-01-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/311.1/versions/3544/show_as_json"
+version: "2026-02-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/311.1/versions/3565/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19067"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Loi<br>d'application du code pénal
 
 (LACP)
 
-du 12.05.2016 (état 01.01.2025)
+du 12.05.2016 (état 01.02.2026)
 
 Le Grand Conseil du canton du Valais
 
@@ -250,6 +250,8 @@ ordonne:[^1]
 - a) les règles du CPP traitant des décisions judiciaires ultérieures indépendantes et des mesures de contrainte;
 - b) la loi sur la procédure et la juridiction administratives (LPJA) pour le surplus.
 
+<sup>2<sup>bis</sup></sup> L'autorité d'exécution a qualité de partie dans la procédure dont l'objet est une décision judiciaire ultérieure indépendante de la compétence de l'autorité judiciaire. \*
+
 <sup>3</sup> La LACPP traite de la voie de recours.
 
 ###### Art. 26 Affaires administratives - Règles de procédure
@@ -262,6 +264,8 @@ ordonne:[^1]
 
 - a) le refus de différer la date d'exécution de la peine ou de la mesure;
 - b) une sanction disciplinaire.
+
+<sup>2<sup>bis</sup></sup> L'autorité d'exécution a qualité pour agir contre les décisions ultérieures indépendantes administratives de la compétence de l'autorité judiciaire. \*
 
 <sup>3</sup> Sauf dispositions contraires, les décisions de première instance des autorités administratives sont susceptibles d'un recours de droit administratif auprès d'un juge du Tribunal cantonal.
 
@@ -904,6 +908,8 @@ RCV BO/Abl. 24/2016, 40/2017
 | 12.09.2024 | 01.01.2025 | Art. 86c | introduit | RO/AGS 2024-137 |
 | 12.09.2024 | 01.01.2025 | Art. 86d | introduit | RO/AGS 2024-137 |
 | 12.09.2024 | 01.01.2025 | Art. 86e | introduit | RO/AGS 2024-137 |
+| 11.09.2025 | 01.02.2026 | Art. 25 al. 2<sup>bis</sup> | introduit | RO/AGS 2026-011 |
+| 11.09.2025 | 01.02.2026 | Art. 26 al. 2<sup>bis</sup> | introduit | RO/AGS 2026-011 |
 
 # Tableau des modifications par disposition
 
@@ -911,7 +917,9 @@ RCV BO/Abl. 24/2016, 40/2017
 |---|---|---|---|---|
 | Acte législatif | 12.05.2016 | 01.01.2018 | première version | BO/Abl. 24/2016, 40/2017 |
 | Art. 24a | 16.03.2023 | 01.01.2024 | introduit | RO/AGS 2023-089 |
+| Art. 25 al. 2<sup>bis</sup> | 11.09.2025 | 01.02.2026 | introduit | RO/AGS 2026-011 |
 | Art. 26 al. 1<sup>bis</sup> | 15.06.2023 | 01.03.2024 | introduit | RO/AGS 2024-021 |
+| Art. 26 al. 2<sup>bis</sup> | 11.09.2025 | 01.02.2026 | introduit | RO/AGS 2026-011 |
 | Art. 28 al. 3 | 13.09.2019 | 01.01.2020 | modifié | RO/AGS 2020-014, 2020-015 |
 | Art. 28 al. 4 | 13.09.2019 | 01.01.2020 | modifié | RO/AGS 2020-014, 2020-015 |
 | Titre 5.3 | 08.06.2021 | 01.09.2021 | introduit | RO/AGS 2021-101, 2021-102 |
