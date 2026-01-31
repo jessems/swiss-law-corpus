@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/416"
 title: "Ordinanza del 23 aprile 2008 sulla protezione degli animali (OPAn)"
 short: "OPAn"
 lang: "it"
-version: "2025-11-27"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/416/20251127/it/xml/fedlex-data-admin-ch-eli-cc-2008-416-20251127-it-xml.xml"
+version: "2026-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/416/20260201/it/xml/fedlex-data-admin-ch-eli-cc-2008-416-20260201-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sulla protezione degli animali
 
 (OPAn)
 
-del 23 aprile 2008 (Stato 27 novembre 2025)
+del 23 aprile 2008 (Stato 1° febbraio 2026)
 
 Il Consiglio federale svizzero,
 
@@ -1506,19 +1506,27 @@ Il direttore del centro di detenzione di animali da laboratorio deve aver conseg
 
 <sup>2</sup> L’autorità cantonale ordina una formazione supplementare se le dimensioni del centro di detenzione, la specie animale, il modello animale o altre ragioni presuppongono conoscenze e capacità particolari.[^169]
 
+###### Art. 115a[^170] Accudimento da parte di un veterinario nei centri di detenzione di animali da laboratorio
+
+<sup>1</sup> In ogni centro di detenzione di animali da laboratorio deve essere designato un veterinario. Deve essere garantita la sua supplenza.
+
+<sup>2</sup> Il veterinario è responsabile della sorveglianza veterinaria e dell’accudimento degli animali da laboratorio.
+
+<sup>3</sup> Il veterinario deve dimostrare di disporre delle conoscenze specialistiche necessarie delle specie animali detenute.
+
 ###### Art. 116 Requisiti per il personale che accudisce gli animali da laboratorio
 
 <sup>1</sup> Nei centri di detenzione di animali da laboratorio la persona che accudisce gli animali deve essere un guardiano di animali.
 
-<sup>2</sup> Il numero dei guardiani di animali deve consentire di regolamentare le supplenze, in particolare per la sorveglianza di animali geneticamente modificati secondo l’articolo 3 lettera d dell’ordinanza del 9 maggio 2012[^170] sull’impiego confinato, di animali con mutazioni patologiche e per i lavori di documentazione prescritti.[^171]
+<sup>2</sup> Il numero dei guardiani di animali deve consentire di regolamentare le supplenze, in particolare per la sorveglianza di animali geneticamente modificati secondo l’articolo 3 lettera d dell’ordinanza del 9 maggio 2012[^171] sull’impiego confinato, di animali con mutazioni patologiche e per i lavori di documentazione prescritti.[^172]
 
 ###### Art. 117 Requisiti per i locali e i parchi
 
-<sup>1</sup> I locali e i parchi in cui sono tenuti animali da laboratorio devono essere illuminati dalla luce naturale oppure da sorgenti luminose artificiali di spettro equivalente. L’intensità dell’illuminazione nella zona in cui si trovano gli animali, le fasi di luce e di oscurità nonché il cambiamento d’illuminazione devono essere adeguati alle esigenze degli animali. Nel caso di sorgenti luminose artificiali, non deve essere percepibile alcun tremolio.[^172]
+<sup>1</sup> I locali e i parchi in cui sono tenuti animali da laboratorio devono essere illuminati dalla luce naturale oppure da sorgenti luminose artificiali di spettro equivalente. L’intensità dell’illuminazione nella zona in cui si trovano gli animali, le fasi di luce e di oscurità nonché il cambiamento d’illuminazione devono essere adeguati alle esigenze degli animali. Nel caso di sorgenti luminose artificiali, non deve essere percepibile alcun tremolio.[^173]
 
 <sup>2</sup> La temperatura, l’umidità dell’aria, l’aerazione e la qualità dell’acqua devono essere adeguabili alle esigenze degli animali.
 
-<sup>3</sup> I locali e i parchi devono soddisfare i requisiti di cui all’allegato 3 e devono consentire di verificare lo stato generale di tutti gli animali senza arrecare loro notevole disturbo. Per le specie animali non elencate nell’allegato 3 sono applicabili i requisiti minimi di cui agli allegati 1 e 2.[^173]
+<sup>3</sup> I locali e i parchi devono soddisfare i requisiti di cui all’allegato 3 e devono consentire di verificare lo stato generale di tutti gli animali senza arrecare loro notevole disturbo. Per le specie animali non elencate nell’allegato 3 sono applicabili i requisiti minimi di cui agli allegati 1 e 2.[^174]
 
 <sup>4</sup>
 
@@ -1537,7 +1545,7 @@ I centri di detenzione di animali da laboratorio devono avere o poter utilizzare
 
 <sup>4</sup> I primati possono essere utilizzati nella sperimentazione animale solo se provenienti da un allevamento.
 
-###### Art. 118a[^174] Numero consentito di animali da laboratorio
+###### Art. 118a[^175] Numero consentito di animali da laboratorio
 
 <sup>1</sup> Il numero di animali da laboratorio allevati o detenuti per garantire l’esecuzione degli esperimenti deve essere il più ridotto possibile.
 
@@ -1547,9 +1555,9 @@ I centri di detenzione di animali da laboratorio devono avere o poter utilizzare
 
 ###### Art. 119 Trattamento degli animali da laboratorio
 
-<sup>1</sup> Gli animali da laboratorio devono essere trattati con riguardo.[^175]
+<sup>1</sup> Gli animali da laboratorio devono essere trattati con riguardo.[^176]
 
-<sup>1bis</sup> Gli animali da laboratorio devono essere sufficientemente abituati, prima dell’inizio di un esperimento, alle condizioni locali di detenzione e al contatto con l’uomo, in particolare alle manipolazioni necessarie nell’esperimento.[^176]
+<sup>1bis</sup> Gli animali da laboratorio devono essere sufficientemente abituati, prima dell’inizio di un esperimento, alle condizioni locali di detenzione e al contatto con l’uomo, in particolare alle manipolazioni necessarie nell’esperimento.[^177]
 
 <sup>2</sup> Gli animali da laboratorio delle specie sociali devono essere tenuti in gruppo con conspecifici. La detenzione individuale di animali incompatibili è consentita in casi eccezionali per una durata limitata.
 
@@ -1571,7 +1579,7 @@ Nei centri di detenzione di animali da laboratorio si devono sorvegliare la salu
 
 <sup>1</sup> Chiunque detiene, alleva o commercia animali da laboratorio necessita di un’autorizzazione cantonale.
 
-<sup>2</sup> Per la domanda è necessario utilizzare il modello di formulario dell’USAV di cui all’articolo 209*a* capoverso 2.[^177]
+<sup>2</sup> Per la domanda è necessario utilizzare il modello di formulario dell’USAV di cui all’articolo 209*a* capoverso 2.[^178]
 
 <sup>3</sup>
 
@@ -1586,10 +1594,10 @@ I centri di detenzione di animali da laboratorio sono autorizzati se sono adempi
 
 <sup>5</sup>
 
-L’autorizzazione può essere vincolata a condizioni e oneri riguardanti in particolare:[^178]
+L’autorizzazione può essere vincolata a condizioni e oneri riguardanti in particolare:[^179]
 
 - a. le specie, il numero degli animali e il volume del commercio;
-- b.[^179] la detenzione, l’alimentazione, la cura, la sorveglianza e il trattamento degli animali;
+- b.[^180] la detenzione, l’alimentazione, la cura, la sorveglianza e il trattamento degli animali;
 - c. la provenienza degli animali e la sorveglianza del loro stato di salute;
 - d. i requisiti e le responsabilità del personale;
 - e. il registro di controllo dell’effettivo degli animali;
@@ -1599,7 +1607,7 @@ L’autorizzazione può essere vincolata a condizioni e oneri riguardanti in par
 
 ## Sezione 3: Detenzione, allevamento e commercio di animali geneticamente modificati e di animali con mutazioni patologiche
 
-###### Art. 123[^180] Animali geneticamente modificati
+###### Art. 123[^181] Animali geneticamente modificati
 
 <sup>1</sup> I discendenti di linee o ceppi con animali geneticamente modificati sono considerati animali geneticamente modificati, salvo se è dimostrato che non presentano la modificazione genetica del genitore.
 
@@ -1615,13 +1623,13 @@ L’autorizzazione può essere vincolata a condizioni e oneri riguardanti in par
 
 <sup>4</sup> Qualora nell’acquisto di animali geneticamente modificati o di animali con mutazioni patologiche si riscontrino lacune nel rilevamento dell’aggravio, esse vanno colmate immediatamente.
 
-###### Art. 125[^181] Misure che riducono l’aggravio e criteri d’interruzione
+###### Art. 125[^182] Misure che riducono l’aggravio e criteri d’interruzione
 
 La limitazione del benessere degli animali con mutazioni patologiche deve essere contenuta il più possibile adottando misure che riducono l’aggravio e criteri d’interruzione.
 
 ###### Art. 126 Obbligo di notifica di linee e ceppi con mutazioni patologiche
 
-<sup>1</sup> Se dal rilevamento dell’aggravio risulta che una linea o un ceppo ha dato origine ad animali con mutazioni patologiche, il fatto deve essere notificato all’autorità cantonale. Questo vale anche se l’adozione di misure che riducono l’aggravio permette di evitare la comparsa dello stesso.[^182]
+<sup>1</sup> Se dal rilevamento dell’aggravio risulta che una linea o un ceppo ha dato origine ad animali con mutazioni patologiche, il fatto deve essere notificato all’autorità cantonale. Questo vale anche se l’adozione di misure che riducono l’aggravio permette di evitare la comparsa dello stesso.[^183]
 
 <sup>2</sup>
 
@@ -1629,12 +1637,12 @@ La notifica deve riportare informazioni sugli aspetti seguenti:
 
 - a. caratterizzazione della linea o del ceppo;
 - b. documentazione di rilevamento dell’aggravio;
-- c.[^183] possibili misure che riducono l’aggravio e criteri d’interruzione;
+- c.[^184] possibili misure che riducono l’aggravio e criteri d’interruzione;
 - d. utilità della linea o del ceppo per fini di ricerca, terapeutici o diagnostici sull’uomo o sull’animale.
 
 ###### Art. 127 Decisione sull’ammissibilità di linee e ceppi con mutazioni patologiche
 
-<sup>1</sup> Per valutare se l’aggravio di una linea o di un ceppo sia ammissibile occorre ponderarne la gravità rispetto alla sua utilità secondo l’articolo 137. Se l’adozione di misure che riducono l’aggravio permette di evitare la comparsa dello stesso, non è necessario procedere a una ponderazione degli interessi.[^184]
+<sup>1</sup> Per valutare se l’aggravio di una linea o di un ceppo sia ammissibile occorre ponderarne la gravità rispetto alla sua utilità secondo l’articolo 137. Se l’adozione di misure che riducono l’aggravio permette di evitare la comparsa dello stesso, non è necessario procedere a una ponderazione degli interessi.[^185]
 
 <sup>2</sup> L’autorità trasmette la notifica di linee o ceppi con mutazioni patologiche alla commissione cantonale per gli esperimenti sugli animali e, in base a una proposta della commissione, decide se e in qual misura la linea o il ceppo possono essere mantenuti.
 
@@ -1658,15 +1666,15 @@ Gli istituti e i laboratori di sperimentazione animale devono disporre di suffic
 
 <sup>2</sup> Se gli animali non sono tenuti nell’istituto o nel laboratorio, il centro di detenzione deve trovarsi nelle vicinanze.
 
-###### Art. 129[^185] Designazione delle persone responsabili
+###### Art. 129[^186] Designazione delle persone responsabili
 
-<sup>1</sup> In ciascun istituto o laboratorio deve essere designato un incaricato della protezione degli animali. Quest’ultimo non può ricoprire la funzione di capounità o responsabile d’esperimento nell’ambito di un esperimento sugli animali di cui è responsabile in qualità di incaricato della protezione degli animali.[^186]
+<sup>1</sup> In ciascun istituto o laboratorio deve essere designato un incaricato della protezione degli animali. Quest’ultimo non può ricoprire la funzione di capounità o responsabile d’esperimento nell’ambito di un esperimento sugli animali di cui è responsabile in qualità di incaricato della protezione degli animali.[^187]
 
 <sup>2</sup> In ciascun istituto o laboratorio deve essere designato un capounità per gli esperimenti sugli animali.
 
 <sup>3</sup> Per ogni esperimento sugli animali deve essere designato un responsabile d’esperimento; deve essere garantita la supplenza. Se vengono designati più responsabili d’esperimento, la loro sfera di competenze deve essere definita in modo inequivocabile.
 
-###### Art. 129a[^187] Competenze dell’incaricato della protezione degli animali
+###### Art. 129a[^188] Competenze dell’incaricato della protezione degli animali
 
 L’incaricato della protezione degli animali garantisce che le domande di autorizzazione per gli esperimenti sugli animali siano complete e coerenti, in particolare per quanto riguarda:
 
@@ -1674,7 +1682,7 @@ L’incaricato della protezione degli animali garantisce che le domande di autor
 - b. i dati sui criteri di sorveglianza e d’interruzione stabiliti e sulle misure che riducono l’aggravio;
 - c. le considerazioni relative alla ponderazione degli interessi per la valutazione dell’ammissibilità degli esperimenti.
 
-###### Art. 129b[^188] Requisiti per l’incaricato della protezione degli animali
+###### Art. 129b[^189] Requisiti per l’incaricato della protezione degli animali
 
 <sup>1</sup> L’incaricato della protezione degli animali deve aver conseguito un titolo universitario che fornisca conoscenze di base in anatomia, fisiologia, zoologia, etologia, genetica e biologia molecolare nonché igiene e biostatistica e aver seguito una formazione concernente la direzione di esperimenti su animali di cui all’articolo 197.
 
@@ -1695,11 +1703,11 @@ Il responsabile d’esperimento:
 
 - a. si assume la responsabilità, dal punto di vista scientifico e della protezione degli animali, per la pianificazione e una corretta esecuzione dell’esperimento;
 - b. è responsabile dell’assegnazione del lavoro, dell’istruzione delle persone che eseguono esperimenti, del controllo dei lavori, dell’organizzazione dell’assistenza adeguata agli animali da laboratorio, della loro sorveglianza e dello svolgimento dei necessari lavori di documentazione;
-- c. stabilisce chi si assume la responsabilità del centro di detenzione per tutta la durata dell’esperimento e ne disciplina i particolari in una convenzione stipulata con il direttore del centro di detenzione;
+- c. stabilisce chi si assume la responsabilità del centro di detenzione per tutta la durata dell’esperimento e ne disciplina i particolari in una convenzione stipulata con il direttore del centro di detenzione.
 
 ###### Art. 132 Requisiti per il responsabile d’esperimento
 
-<sup>1</sup> Il responsabile d’esperimento deve soddisfare i requisiti di cui all’articolo 129*b*.[^189]
+<sup>1</sup> Il responsabile d’esperimento deve soddisfare i requisiti di cui all’articolo 129*b*.[^190]
 
 <sup>2</sup> Per dirigere esperimenti su animali di specie poco utilizzate o con metodi sperimentali non standardizzati è necessario fornire un’attestazione di ulteriori conoscenze specifiche.
 
@@ -1716,7 +1724,7 @@ Essa:
 
 ###### Art. 134 Requisiti per le persone che eseguono esperimenti
 
-<sup>1</sup> Le persone che eseguono esperimenti devono aver conseguito una formazione di cui all’articolo 197 nell’esecuzione di esperimenti. [^190]
+<sup>1</sup> Le persone che eseguono esperimenti devono aver conseguito una formazione di cui all’articolo 197 nell’esecuzione di esperimenti. [^191]
 
 <sup>2</sup> Per eseguire esperimenti su animali di specie poco utilizzate o con metodi sperimentali non standardizzati è necessario fornire attestazione di ulteriori conoscenze specifiche.
 
@@ -1724,7 +1732,7 @@ Essa:
 
 ###### Art. 135 Esecuzione degli esperimenti
 
-<sup>1</sup> Prima dell’inizio dell’esperimento occorre stabilire i criteri d’interruzione.[^191]
+<sup>1</sup> Prima dell’inizio dell’esperimento occorre stabilire i criteri d’interruzione.[^192]
 
 <sup>2</sup> Gli animali devono essere abituati accuratamente alle condizioni sperimentali. Se un animale è intimorito dall’esperimento, occorre prendere provvedimenti adeguati per ridurre al minimo l’ansia e lo stress corrispondenti.
 
@@ -1740,7 +1748,7 @@ Essa:
 
 <sup>8</sup> Se un esperimento ha causato a un animale dolori, sofferenze, lesioni o ansietà di grado elevato oppure di grado medio ma per una durata media o lunga, occorre assicurare mediante misure adeguate che lo stesso animale non venga più utilizzato per tali esperimenti.
 
-<sup>9</sup> Nei locali di detenzione non possono essere uccisi animali e non possono essere eseguiti interventi o misure che provochino dolori, sofferenze, lesioni o ansietà. L’USAV può stabilire deroghe per le misure o gli interventi che non compromettono il benessere degli animali che si trovano nello stesso locale, in particolare la marchiatura, le somministrazioni e i prelievi di campioni.[^192]
+<sup>9</sup> Nei locali di detenzione non possono essere uccisi animali e non possono essere eseguiti interventi o misure che provochino dolori, sofferenze, lesioni o ansietà. L’USAV può stabilire deroghe per le misure o gli interventi che non compromettono il benessere degli animali che si trovano nello stesso locale, in particolare la marchiatura, le somministrazioni e i prelievi di campioni.[^193]
 
 ###### Art. 136 Esperimenti che compromettono il benessere degli animali
 
@@ -1771,7 +1779,7 @@ Il richiedente deve dimostrare che l’obiettivo dell’esperimento:
 - a. è connesso con il mantenimento o la protezione della vita e con la salute dell’uomo e dell’animale;
 - b. promette l’ottenimento di nuove conoscenze su processi vitali fondamentali;
 - c. serve a proteggere l’ambiente naturale; oppure
-- d.[^193] serve a sostituire gli esperimenti sugli animali oppure a ridurre il numero di animali da laboratorio o l’aggravio negli esperimenti sugli animali.
+- d.[^194] serve a sostituire gli esperimenti sugli animali oppure a ridurre il numero di animali da laboratorio o l’aggravio negli esperimenti sugli animali.
 
 <sup>2</sup> Il richiedente deve inoltre dimostrare che l’obiettivo dell’esperimento non può essere conseguito attraverso metodi non implicanti la sperimentazione animale e idonei secondo le conoscenze più recenti.
 
@@ -1796,13 +1804,13 @@ Sono inammissibili gli esperimenti che compromettono il benessere degli animali:
 - c. ai fini dell’insegnamento nelle scuole universitarie e della formazione di specialisti, se esiste un’altra possibilità per spiegare in modo comprensibile fenomeni vitali o per fornire nozioni necessarie all’esercizio della professione o all’esecuzione di esperimenti sugli animali;
 - d. a scopi militari.
 
-<sup>2</sup> La produzione di animali geneticamente modificati è ammessa soltanto per gli scopi di cui all’articolo 9 della legge del 21 marzo 2003[^194] sull’ingegneria genetica.[^195]
+<sup>2</sup> La produzione di animali geneticamente modificati è ammessa soltanto per gli scopi di cui all’articolo 9 della legge del 21 marzo 2003[^195] sull’ingegneria genetica.[^196]
 
 ## Sezione 5: Autorizzazione di esperimenti sugli animali
 
 ###### Art. 139 Procedura di autorizzazione
 
-<sup>1</sup> La domanda di autorizzazione deve essere presentata mediante il sistema d’informazione animex-ch[^196]. In casi motivati l’autorità cantonale può ammettere domande in forma cartacea sul modello di formulario dell’USAV.
+<sup>1</sup> La domanda di autorizzazione deve essere presentata mediante il sistema d’informazione animex-ch[^197]. In casi motivati l’autorità cantonale può ammettere domande in forma cartacea sul modello di formulario dell’USAV.
 
 <sup>1bis</sup>
 
@@ -1812,17 +1820,17 @@ Per ogni esperimento sugli animali la domanda deve contenere:
 - b. il settore in cui è svolto;
 - c. lo scopo dell’esperimento secondo la classificazione riconosciuta sul piano internazionale;
 - d. il numero previsto di animali impiegati per ogni specie; e
-- e. il grado di aggravio previsto.[^197]
+- e. il grado di aggravio previsto.[^198]
 
-<sup>2</sup> ...[^198]
+<sup>2</sup> ...[^199]
 
 <sup>3</sup> L’autorità cantonale esamina la domanda e decide innanzitutto se si tratta di un esperimento che compromette il benessere degli animali.
 
 <sup>4</sup> L’autorità cantonale trasmette le domande di esperimenti che compromettono il benessere degli animali alla commissione cantonale per gli esperimenti sugli animali e decide sulla scorta della proposta della commissione. Se non accoglie la proposta, motiva la sua decisione nei confronti della commissione.
 
-<sup>5</sup> Se un esperimento sugli animali concerne più Cantoni, la domanda deve essere presentata all’autorità del Cantone in cui si svolge la parte preponderante dell’esperimento (Cantone primario). L’autorità del Cantone primario informa tutte le autorità interessate degli altri Cantoni (Cantoni secondari) e tiene conto della loro valutazione ai fini della decisione. Trasmette le domande di esperimenti che compromettono il benessere degli animali alla commissione cantonale per gli esperimenti sugli animali. Per la loro valutazione, i Cantoni secondari possono basarsi sulla proposta della commissione per gli esperimenti sugli animali del Cantone primario. I Cantoni secondari che trasmettono la domanda alla loro commissione per gli esperimenti sugli animali e, nella loro valutazione, non tengono conto della proposta di quest’ultima, devono motivare tale scelta alla commissione.[^199]
+<sup>5</sup> Se un esperimento sugli animali concerne più Cantoni, la domanda deve essere presentata all’autorità del Cantone in cui si svolge la parte preponderante dell’esperimento (Cantone primario). L’autorità del Cantone primario informa tutte le autorità interessate degli altri Cantoni (Cantoni secondari) e tiene conto della loro valutazione ai fini della decisione. Trasmette le domande di esperimenti che compromettono il benessere degli animali alla commissione cantonale per gli esperimenti sugli animali. Per la loro valutazione, i Cantoni secondari possono basarsi sulla proposta della commissione per gli esperimenti sugli animali del Cantone primario. I Cantoni secondari che trasmettono la domanda alla loro commissione per gli esperimenti sugli animali e, nella loro valutazione, non tengono conto della proposta di quest’ultima, devono motivare tale scelta alla commissione.[^200]
 
-###### Art. 140[^200] Condizioni per il rilascio dell’autorizzazione per esperimenti sugli animali
+###### Art. 140[^201] Condizioni per il rilascio dell’autorizzazione per esperimenti sugli animali
 
 <sup>1</sup>
 
@@ -1874,10 +1882,10 @@ L’autorizzazione può essere vincolata a condizioni e oneri riguardanti:
 Le autorizzazioni per la produzione di animali geneticamente modificati mediante metodi riconosciuti sono rilasciate se:
 
 - a. si adottano soltanto metodi di modificazione genetica riconosciuti;
-- b.[^201] non si perseguono obiettivi inammissibili e si rispetta la dignità dell’animale;
+- b.[^202] non si perseguono obiettivi inammissibili e si rispetta la dignità dell’animale;
 - c. sono rispettate le disposizioni sull’esecuzione degli esperimenti;
 - d. sono rispettati i requisiti posti agli istituti e ai laboratori di sperimentazione animale;
-- e.[^202] l’incaricato della protezione degli animali, il direttore del centro di detenzione di animali da laboratorio, il responsabile d’esperimento e le persone che eseguono l’esperimento soddisfano i requisiti previsti; e
+- e.[^203] l’incaricato della protezione degli animali, il direttore del centro di detenzione di animali da laboratorio, il responsabile d’esperimento e le persone che eseguono l’esperimento soddisfano i requisiti previsti; e
 - f. si redige un verbale secondo l’articolo 144.
 
 <sup>2</sup> La validità dell’autorizzazione è limitata a quella del centro di detenzione di animali da laboratorio.
@@ -1900,7 +1908,7 @@ I centri di detenzione di animali da laboratorio tengono un registro di controll
 
 <sup>2</sup> Gli animali geneticamente modificati e gli animali con mutazioni patologiche devono essere iscritti nel registro di controllo dell’effettivo separatamente, secondo il ceppo o la linea.
 
-<sup>3</sup> I verbali devono essere allestiti in modo ben comprensibile ed essere tenuti a disposizione delle autorità esecutive. Devono essere conservati per tre anni.[^203]
+<sup>3</sup> I verbali devono essere allestiti in modo ben comprensibile ed essere tenuti a disposizione delle autorità esecutive. Devono essere conservati per tre anni.[^204]
 
 ###### Art. 144 Verbale dell’esperimento
 
@@ -1931,19 +1939,19 @@ I verbali devono:
 Il direttore del centro di detenzione di animali da laboratorio deve notificare all’autorità cantonale mediante il sistema d’informazione animex-ch:
 
 - a. le linee o i ceppi con mutazioni patologiche secondo l’articolo 126 entro due settimane dalla constatazione dell’aggravio;
-- b.[^204]
+- b.[^205]
   ogni anno civile, entro la fine di febbraio dell’anno successivo, per ogni specie animale e per le linee o i ceppi geneticamente modificati o con mutazioni patologiche:
   - 1. il numero degli animali allevati e prodotti,
   - 2. il numero di animali importati,
   - 3. il numero di animali che non sono stati impiegati in un esperimento ma sono stati ceduti a terzi, uccisi o sono morti, a partire da fine febbraio 2027.
 
-<sup>1bis</sup> L’USAV stabilisce per quali stadi di sviluppo degli animali devono essere fatte le notifiche di cui al capoverso 1 lettera b.[^205]
+<sup>1bis</sup> L’USAV stabilisce per quali stadi di sviluppo degli animali devono essere fatte le notifiche di cui al capoverso 1 lettera b.[^206]
 
 <sup>2</sup>
 
 Per ogni esperimento il capounità deve notificare all’autorità cantonale mediante il sistema d’informazione animex-ch:
 
-- a.[^206] la conclusione di un esperimento o di una serie di esperimenti, i dati sull’attività sperimentale durante l’anno in corso, i dati definitivi sul numero di animali per specie e sul grado di aggravio, la conferma della correttezza dei dati di cui all’articolo 139 capoverso 1<sup>bis</sup> lettere a–c: entro due mesi dalla conclusione dell’esperimento o della serie di esperimenti, al più tardi però due mesi dopo la scadenza dell’autorizzazione;
+- a.[^207] la conclusione di un esperimento o di una serie di esperimenti, i dati sull’attività sperimentale durante l’anno in corso, i dati definitivi sul numero di animali per specie e sul grado di aggravio, la conferma della correttezza dei dati di cui all’articolo 139 capoverso 1<sup>bis</sup> lettere a–c: entro due mesi dalla conclusione dell’esperimento o della serie di esperimenti, al più tardi però due mesi dopo la scadenza dell’autorizzazione;
 - b. le indicazioni sull’attività sperimentale nell’anno civile trascorso, entro la fine di febbraio per gli esperimenti pluriennali.
 
 <sup>3</sup> In casi motivati l’autorità cantonale può ammettere notifiche in forma cartacea sul modello di formulario dell’USAV.
@@ -1958,11 +1966,11 @@ I Cantoni trasmettono all’USAV, mediante il sistema d’informazione animex-ch
   - 2. le decisioni di cui all’articolo 127 capoverso 3, le autorizzazioni per esperimenti sugli animali secondo l’articolo 141 e tutti i documenti relativi alla notifica e alla domanda, nonché la proposta della commissione cantonale per gli esperimenti sugli animali secondo l’articolo 127 capoverso 2 o l’articolo 139 capoverso 4,
   - 3. le notifiche di cui al capoverso 2 lettera a,
   - 4. altre decisioni relative a esperimenti sugli animali e a centri di detenzione di animali da laboratorio;
-- b. entro la fine di aprile di ogni anno: le notifiche di cui ai capoversi 1 lettera b e 2 lettera b.[^207]
+- b. entro la fine di aprile di ogni anno: le notifiche di cui ai capoversi 1 lettera b e 2 lettera b.[^208]
 
 <sup>5</sup> Dopo aver sentito le autorità cantonali, l’USAV può stabilire quali indicazioni possono essere trasmesse in forma diversa da quella elettronica.
 
-###### Art. 145a[^208] Informazione del pubblico
+###### Art. 145a[^209] Informazione del pubblico
 
 A conclusione di un esperimento sugli animali, l’USAV pubblica i dati seguenti:
 
@@ -2004,13 +2012,13 @@ L’USAV tiene, all’attenzione delle autorità di autorizzazione, un registro 
 
 <sup>2</sup> Dopo la loro nomina, i membri delle commissioni cantonali per gli esperimenti sugli animali devono frequentare un corso d’introduzione di una giornata organizzato dall’USAV.
 
-<sup>3</sup> I membri devono dimostrare di aver seguito, sull’arco di quattro anni, quattro giorni di formazione continua su temi della formazione teorica secondo gli articoli 132 o 134.[^209]
+<sup>3</sup> I membri devono dimostrare di aver seguito, sull’arco di quattro anni, quattro giorni di formazione continua su temi della formazione teorica secondo gli articoli 132 o 134.[^210]
 
 # Capitolo 7: Trasporto di animali
 
 ## Sezione 1: Formazione e responsabilità per il trasporto di animali
 
-###### Art. 150[^210] Formazione e formazione continua del personale impiegato nel commercio e nel trasporto di bestiame
+###### Art. 150[^211] Formazione e formazione continua del personale impiegato nel commercio e nel trasporto di bestiame
 
 <sup>1</sup> Nelle imprese di commercio e di trasporto di bestiame, gli autisti, il personale che accudisce gli animali e uno dei responsabili del servizio di trasporto, quale un agente di trasporto o un membro della direzione, devono aver conseguito una formazione di cui all’articolo 197. La formazione deve essere specifica per le mansioni svolte.
 
@@ -2023,7 +2031,7 @@ L’USAV tiene, all’attenzione delle autorità di autorizzazione, un registro 
 Il detentore responsabile dell’azienda da cui l’animale è trasportato deve:
 
 - a. procurarsi anticipatamente i documenti necessari per il trasporto e la consegna affinché possano svolgersi rapidamente;
-- b.[^211] annotare per scritto eventuali lesioni o malattie degli animali, nel documento di accompagnamento nel caso di animali a unghia fessa.
+- b.[^212] annotare per scritto eventuali lesioni o malattie degli animali, nel documento di accompagnamento nel caso di animali a unghia fessa.
 
 <sup>2</sup> Il capoverso 1 si applica per analogia ai responsabili di un mercato.
 
@@ -2035,15 +2043,15 @@ L’autista deve:
 
 - a. accertarsi che siano disponibili i documenti necessari;
 - b. dopo aver caricato gli animali, effettuare il trasporto con riguardo e senza inutili ritardi;
-- c.[^212] annotare per scritto le lesioni subite dagli animali durante il trasporto, nel documento di accompagnamento nel caso di animali a unghia fessa;
+- c.[^213] annotare per scritto le lesioni subite dagli animali durante il trasporto, nel documento di accompagnamento nel caso di animali a unghia fessa;
 - d. comunicare immediatamente al destinatario l’arrivo degli animali;
-- e.[^213] al momento della consegna degli animali a unghia fessa e degli animali trasportati al macello, annotare per scritto il tempo di percorrenza e la durata del trasporto, nel documento di accompagnamento nel caso di animali a unghia fessa.
+- e.[^214] al momento della consegna degli animali a unghia fessa e degli animali trasportati al macello, annotare per scritto il tempo di percorrenza e la durata del trasporto, nel documento di accompagnamento nel caso di animali a unghia fessa.
 
-<sup>1bis</sup> La durata del trasporto di cui al capoverso 1 lettera e viene registrata inserendo l’ora di carico e di scarico; l’ora di carico deve essere inserita prima della partenza.[^214]
+<sup>1bis</sup> La durata del trasporto di cui al capoverso 1 lettera e viene registrata inserendo l’ora di carico e di scarico; l’ora di carico deve essere inserita prima della partenza.[^215]
 
 <sup>2</sup> L’autista è responsabile, dal ritiro alla consegna, del ricovero e dell’accudimento degli animali.
 
-###### Art. 152a[^215] Durata autorizzata del trasporto
+###### Art. 152a[^216] Durata autorizzata del trasporto
 
 <sup>1</sup> La durata autorizzata del trasporto, compreso il tempo di percorrenza, è di otto ore.
 
@@ -2083,9 +2091,9 @@ Il calcolo del tempo di percorrenza e della durata del trasporto inizia da capo 
 
 ###### Art. 157 Personale incaricato di accudire gli animali durante il trasporto
 
-<sup>1</sup> Gli animali possono essere guidati, condotti, caricati o scaricati soltanto da persone esperte o sufficientemente istruite. Queste ultime devono trattare gli animali con riguardo.[^216]
+<sup>1</sup> Gli animali possono essere guidati, condotti, caricati o scaricati soltanto da persone esperte o sufficientemente istruite. Queste ultime devono trattare gli animali con riguardo.[^217]
 
-<sup>2</sup> Durante il trasporto, gli animali devono essere accompagnati da personale esperto o sufficientemente istruito che, se necessario, li abbeveri e li foraggi. Il personale controlla regolarmente gli animali e provvede affinché si riposino debitamente.[^217]
+<sup>2</sup> Durante il trasporto, gli animali devono essere accompagnati da personale esperto o sufficientemente istruito che, se necessario, li abbeveri e li foraggi. Il personale controlla regolarmente gli animali e provvede affinché si riposino debitamente.[^218]
 
 <sup>3</sup> La presenza del personale non è necessaria se è garantito che, all’occorrenza, durante tutto il trasporto o durante le soste intermedie gli animali hanno a disposizione acqua e alimenti e vengono curati.
 
@@ -2099,11 +2107,11 @@ Il calcolo del tempo di percorrenza e della durata del trasporto inizia da capo 
 
 ###### Art. 159 Carico e scarico degli animali
 
-<sup>1</sup> I solipedi e gli ungulati, se non trasportati in contenitori, devono essere caricati e scaricati mediante rampe antisdrucciolevoli se la distanza tra il suolo e lo spigolo superiore del ponte di carico è uguale o superiore a 25 cm. Se la distanza è inferiore a 25 cm, non devono essere utilizzate rampe se gli animali possono entrare e uscire rivolti in avanti.[^218]
+<sup>1</sup> I solipedi e gli ungulati, se non trasportati in contenitori, devono essere caricati e scaricati mediante rampe antisdrucciolevoli se la distanza tra il suolo e lo spigolo superiore del ponte di carico è uguale o superiore a 25 cm. Se la distanza è inferiore a 25 cm, non devono essere utilizzate rampe se gli animali possono entrare e uscire rivolti in avanti.[^219]
 
-<sup>1bis</sup> Le rampe non devono essere troppo ripide né presentare fessure ampie a tal punto che gli animali potrebbero ferirsi.[^219]
+<sup>1bis</sup> Le rampe non devono essere troppo ripide né presentare fessure ampie a tal punto che gli animali potrebbero ferirsi.[^220]
 
-<sup>1ter</sup> Le rampe devono essere provviste di assi trasversali se l’inclinazione supera 10 gradi e di protezioni laterali adeguate alla taglia e al peso degli animali, tranne se questi ultimi vengono condotti a mano, sono abituati al trasporto e l’altezza del ponte di carico non supera i 50 cm.[^220]
+<sup>1ter</sup> Le rampe devono essere provviste di assi trasversali se l’inclinazione supera 10 gradi e di protezioni laterali adeguate alla taglia e al peso degli animali, tranne se questi ultimi vengono condotti a mano, sono abituati al trasporto e l’altezza del ponte di carico non supera i 50 cm.[^221]
 
 <sup>2</sup> Al momento del carico, l’interno del mezzo di trasporto deve essere ben illuminato senza tuttavia abbagliare gli animali.
 
@@ -2111,7 +2119,7 @@ Il calcolo del tempo di percorrenza e della durata del trasporto inizia da capo 
 
 ###### Art. 160 Trattamento di determinate specie animali
 
-<sup>1</sup> Gli equidi devono essere legati durante il trasporto; sono eccettuati gli animali giovani fino all’inizio della loro utilizzazione regolare, tuttavia al massimo fino al raggiungimento dei 30 mesi di età. È vietato legarli a cavezze di corda, a cavezze annodate oppure alle briglie. [^221]
+<sup>1</sup> Gli equidi devono essere legati durante il trasporto; sono eccettuati gli animali giovani fino all’inizio della loro utilizzazione regolare, tuttavia al massimo fino al raggiungimento dei 30 mesi di età. È vietato legarli a cavezze di corda, a cavezze annodate oppure alle briglie. [^222]
 
 <sup>2</sup> È vietato servirsi delle corna, dell’anello nasale o di corde per legare i bovini.
 
@@ -2124,11 +2132,11 @@ I tori di età superiore a 18 mesi devono portare un anello nasale. Si può rinu
 - a. i tori sono tenuti prevalentemente in una mandria all’aperto o in gruppo a stabulazione libera; e
 - b. sono state prese le precauzioni necessarie per garantire un trasporto sicuro nonché un carico e uno scarico sicuri.
 
-<sup>5</sup> La selvaggina d’allevamento non può essere trasportata viva al macello[^222] se non è stata preventivamente abituata al trasporto.
+<sup>5</sup> La selvaggina d’allevamento non può essere trasportata viva al macello[^223] se non è stata preventivamente abituata al trasporto.
 
 <sup>6</sup> I decapodi devono essere mantenuti sufficientemente umidi.
 
-<sup>7</sup> Le rane vive non possono essere trasportate ammassate l’una sull’altra. Se l’ammasso degli animali non può essere evitato durante il trasporto, occorre far uscire immediatamente gli animali dai contenitori usati per il trasporto una volta giunti al luogo di destinazione e trasferirli in un ambiente adatto.[^223]
+<sup>7</sup> Le rane vive non possono essere trasportate ammassate l’una sull’altra. Se l’ammasso degli animali non può essere evitato durante il trasporto, occorre far uscire immediatamente gli animali dai contenitori usati per il trasporto una volta giunti al luogo di destinazione e trasferirli in un ambiente adatto.[^224]
 
 <sup>8</sup> Per il trasporto di animali nel corso di un esperimento o di animali con mutazioni patologiche occorre prendere i provvedimenti necessari per ridurre al minimo la limitazione del loro benessere. I tempi di trasporto devono essere brevi.
 
@@ -2140,7 +2148,7 @@ I tori di età superiore a 18 mesi devono portare un anello nasale. Si può rinu
 
 <sup>2</sup> All’atto della composizione dei treni, i carri ferroviari devono essere spostati il meno possibile e senza urti.
 
-###### Art. 162[^224] Deroghe al tempo massimo di percorrenza
+###### Art. 162[^225] Deroghe al tempo massimo di percorrenza
 
 <sup>1</sup> Il tempo massimo di percorrenza di cui all’articolo 15 capoverso 1 LPAn non si applica ai pulcini, a condizione che giungano nel luogo di destinazione entro 48 ore dalla schiusa delle uova.
 
@@ -2169,13 +2177,13 @@ I mezzi di trasporto devono soddisfare i requisiti seguenti:
 - e. i mezzi di trasporto devono essere dotati di una fonte di illuminazione fissa o portatile di potenza sufficiente per controllare gli animali;
 - f. gli animali devono disporre di uno spazio sufficiente. Per gli animali da reddito devono essere soddisfatti i requisiti di spazio minimo di cui all’allegato 4. Se gli animali dispongono di più del doppio della superficie minima di cui all’allegato 4, è necessario inserire pareti divisorie. Occorre tenere conto delle esigenze delle singole specie, delle condizioni climatiche e segnatamente dello stato di tosatura;
 - g. i mezzi di trasporto devono essere provvisti di aperture adeguatamente collocate che garantiscano un sufficiente afflusso di aria fresca. I mezzi di trasporto in cui i suini sono trasportati su tre piani devono essere muniti di ventilazione. Occorre assicurare la protezione da condizioni meteorologiche avverse e dai gas di scarico del mezzo di trasporto;
-- h.[^225] sulle aperture posteriori dei veicoli e dei rimorchi utilizzati per il trasporto di bovini, suini, ovini e caprini deve essere collocata una griglia;
+- h.[^226] sulle aperture posteriori dei veicoli e dei rimorchi utilizzati per il trasporto di bovini, suini, ovini e caprini deve essere collocata una griglia;
 - i. sui veicoli utilizzati per il trasporto professionale di animali da reddito di cui all’allegato 4, esclusi i volatili, deve essere indicata in modo chiaramente visibile dall’esterno la superficie di carico disponibile in m<sup>2</sup>, eventualmente per piano. Nel veicolo deve essere presente anche una copia dell’allegato 4;
 - j. sui veicoli utilizzati per il trasporto professionale di animali deve essere applicata in modo ben visibile, nella parte anteriore e in quella posteriore, la scritta «Animali vivi» o un’indicazione analoga.
 
-<sup>2</sup> I mezzi di trasporto possono servire come luoghi di ricovero durante le soste superiori a quattro ore soltanto se gli animali dispongono delle dimensioni minime di detenzione indicate nell’allegato 1, se hanno accesso all’acqua e, se necessario, al latte e se vengono foraggiati negli intervalli di tempo consoni alla specie. Inoltre le condizioni climatiche devono essere adeguate alle esigenze degli animali.[^226]
+<sup>2</sup> I mezzi di trasporto possono servire come luoghi di ricovero durante le soste superiori a quattro ore soltanto se gli animali dispongono delle dimensioni minime di detenzione indicate nell’allegato 1, se hanno accesso all’acqua e, se necessario, al latte e se vengono foraggiati negli intervalli di tempo consoni alla specie. Inoltre le condizioni climatiche devono essere adeguate alle esigenze degli animali.[^227]
 
-<sup>3</sup> Per l’utilizzo occasionale di mezzi di trasporto come ricovero temporaneo, l’USAV può prevedere deroghe alle dimensioni minime indicate nell’allegato 1, in particolare per impieghi di servizio, manifestazioni sportive, spettacoli ed esposizioni.[^227]
+<sup>3</sup> Per l’utilizzo occasionale di mezzi di trasporto come ricovero temporaneo, l’USAV può prevedere deroghe alle dimensioni minime indicate nell’allegato 1, in particolare per impieghi di servizio, manifestazioni sportive, spettacoli ed esposizioni.[^228]
 
 ###### Art. 166 Merci trasportate insieme agli animali
 
@@ -2205,7 +2213,7 @@ I contenitori di spedizione devono recare il simbolo di un animale oppure la scr
 - a. i contenitori il cui interno è visibile da ogni lato;
 - b. i contenitori trasportati senza trasbordo, in numero rilevante come spedizione unica, da veicoli appositamente contrassegnati.
 
-<sup>4</sup> I contenitori impilabili devono essere costruiti in modo che rimangano stabilmente sovrapposti, che le aperture d’aerazione non vengano ostruite durante l’impilaggio e che le escrezioni non possano raggiungere, o solo in minima, parte i contenitori sottostanti.[^228]
+<sup>4</sup> I contenitori impilabili devono essere costruiti in modo che rimangano stabilmente sovrapposti, che le aperture d’aerazione non vengano ostruite durante l’impilaggio e che le escrezioni non possano raggiungere, o solo in minima, parte i contenitori sottostanti.[^229]
 
 ###### Art. 168 Deroghe
 
@@ -2235,7 +2243,7 @@ Nei trasporti aerei sono ammesse deroghe alle prescrizioni di trasporto qualora 
 
 ###### Art. 171 Notifica di violazioni
 
-L’USAV comunica allo Stato in cui è registrata l’impresa i dettagli sulle violazioni accertate se esso è parte contraente della Convenzione europea del 6 novembre 2003[^229] sulla protezione degli animali nel trasporto internazionale.
+L’USAV comunica allo Stato in cui è registrata l’impresa i dettagli sulle violazioni accertate se esso è parte contraente della Convenzione europea del 6 novembre 2003[^230] sulla protezione degli animali nel trasporto internazionale.
 
 ###### Art. 172 Piano di trasporto e libretto di bordo
 
@@ -2257,13 +2265,13 @@ I veicoli devono essere muniti di attrezzature adeguate per il carico e lo scari
 
 <sup>4</sup> Il capoverso 1 non si applica al trasporto di animali verso aziende d’estivazione situate nei Paesi esteri limitrofi.
 
-###### Art. 175[^230] Transito di animali
+###### Art. 175[^231] Transito di animali
 
 Il transito di bovini, ovini, caprini, suini, cavalli da macello e pollame da macello in Svizzera è limitato al traffico ferroviario o aereo.
 
 ###### Art. 176 Trasporto aereo
 
-Per il trasporto di animali per via aerea occorre tenere conto delle disposizioni tecniche riconosciute, in particolare di quelle contenute nella normativa IATA[^231].
+Per il trasporto di animali per via aerea occorre tenere conto delle disposizioni tecniche riconosciute, in particolare di quelle contenute nella normativa IATA[^232].
 
 # Capitolo 8: Abbattimento e macellazione di animali
 
@@ -2271,28 +2279,28 @@ Per il trasporto di animali per via aerea occorre tenere conto delle disposizion
 
 ###### Art. 177 Requisiti per il personale addetto all’abbattimento e alla macellazione
 
-<sup>1</sup> Gli animali vertebrati e i decapodi possono essere uccisi soltanto da persone esperte.[^232]
+<sup>1</sup> Gli animali vertebrati e i decapodi possono essere uccisi soltanto da persone esperte.[^233]
 
-<sup>1bis</sup> Sono considerate esperte le persone che hanno potuto acquisire le conoscenze necessarie e l’esperienza pratica nell’uccisione di animali sotto la guida e la supervisione di uno specialista e che uccidono regolarmente animali.[^233]
+<sup>1bis</sup> Sono considerate esperte le persone che hanno potuto acquisire le conoscenze necessarie e l’esperienza pratica nell’uccisione di animali sotto la guida e la supervisione di uno specialista e che uccidono regolarmente animali.[^234]
 
 <sup>2</sup>
 
 Il personale del macello deve aver conseguito una formazione di cui all’articolo 197. La formazione deve essere specifica per le mansioni svolte, ovvero:
 
-- a. lo scarico, la conduzione, la stabulazione e l’accudimento degli animali nei macelli[^234];
+- a. lo scarico, la conduzione, la stabulazione e l’accudimento degli animali nei macelli[^235];
 - b. lo stordimento e il dissanguamento degli animali nei macelli.
 
-<sup>3</sup> Per le persone con un attestato federale di capacità secondo l’articolo 38 LFPr[^235] come macellaia/macellaio o macellaia-salumiere/macellaio-salumiere con l’indirizzo di specializzazione «Produzione» non è richiesta la formazione di cui al capoverso 2.
+<sup>3</sup> Per le persone con un attestato federale di capacità secondo l’articolo 38 LFPr[^236] come macellaia/macellaio o macellaia-salumiere/macellaio-salumiere con l’indirizzo di specializzazione «Produzione» non è richiesta la formazione di cui al capoverso 2.
 
 <sup>4</sup> Per le persone con una formazione agricola di cui all’articolo 194 non è richiesta la formazione di cui al capoverso 2 lettera a.
 
-###### Art. 177a[^236]
+###### Art. 177a[^237]
 
-###### Art. 178[^237] Obbligo di stordimento
+###### Art. 178[^238] Obbligo di stordimento
 
 Gli animali vertebrati e i decapodi possono essere uccisi soltanto dopo essere stati storditi. Se non è possibile praticare lo stordimento, occorre provvedere a tutte le misure necessarie per ridurre al minimo dolori, sofferenze e ansietà.
 
-###### Art. 178a[^238] Deroghe all’obbligo di stordimento
+###### Art. 178a[^239] Deroghe all’obbligo di stordimento
 
 <sup>1</sup>
 
@@ -2304,9 +2312,9 @@ L’uccisione di animali vertebrati o decapodi senza stordimento è ammessa:
 
 <sup>2</sup> L’uccisione delle rane senza stordimento è inoltre ammessa se gli animali, al momento della macellazione, sono decapitati in stato di refrigerazione e se la testa viene distrutta immediatamente.
 
-<sup>3</sup> …[^239]
+<sup>3</sup> …[^240]
 
-###### Art. 179[^240] Uccisione corretta
+###### Art. 179[^241] Uccisione corretta
 
 <sup>1</sup> La persona che esegue l’uccisione deve adottare le precauzioni necessarie per garantire un trattamento rispettoso dell’animale e uno svolgimento senza ritardi dell’uccisione. Deve sorvegliare l’operazione di uccisione fino al sopraggiungere della morte.
 
@@ -2314,38 +2322,38 @@ L’uccisione di animali vertebrati o decapodi senza stordimento è ammessa:
 
 <sup>3</sup> Dopo aver consultato le autorità cantonali, l’USAV può stabilire i metodi di uccisione ammessi per determinate specie animali o per particolari scopi.
 
-###### Art. 179a[^241] Metodi di stordimento ammessi
+###### Art. 179a[^242] Metodi di stordimento ammessi
 
-<sup>1</sup> Sono ammessi i seguenti metodi di stordimento:[^242]
+<sup>1</sup> Sono ammessi i seguenti metodi di stordimento:[^243]
 
 | a. per equidi: | – proiettile captivo o proiettile libero nel cervello; |
 |---|---|
 | b. per bovini: | – proiettile captivo o proiettile libero nel cervello,– pistola pneumatica per la quale è garantito che l’aria compressa non penetra nella scatola cranica,– elettronarcosi; |
-| c.[^243] per suini: | – proiettile captivo o proiettile libero nel cervello,– elettronarcosi,– esposizione ad appropriata miscela di gas; |
+| c.[^244] per suini: | – proiettile captivo o proiettile libero nel cervello,– elettronarcosi,– esposizione ad appropriata miscela di gas; |
 | d. per ovini e caprini: | – proiettile captivo o proiettile libero nel cervello,– elettronarcosi; |
-| [tab]d<sup>bis</sup>.[^244] per lama e alpaca: | – proiettile captivo o proiettile libero nel cervello,– elettronarcosi; |
-| e.[^245] per conigli: | – proiettile captivo o proiettile libero nel cervello,– stordimento per commozione cerebrale; |
-| f.[^246] per pollame: | – elettronarcosi,– forte colpo rintuzzato sulla testa,– stordimento per commozione cerebrale,– proiettile captivo nel cervello,– esposizione ad appropriata miscela di gas, – stordimento mediante bassa pressione atmosferica |
+| [tab]d<sup>bis</sup>.[^245] per lama e alpaca: | – proiettile captivo o proiettile libero nel cervello,– elettronarcosi; |
+| e.[^246] per conigli: | – proiettile captivo o proiettile libero nel cervello,– stordimento per commozione cerebrale; |
+| f.[^247] per pollame: | – elettronarcosi,– forte colpo rintuzzato sulla testa,– stordimento per commozione cerebrale,– proiettile captivo nel cervello,– esposizione ad appropriata miscela di gas, – stordimento mediante bassa pressione atmosferica |
 | g. per ratiti: | – proiettile captivo nel cervello,– elettronarcosi; |
 | h. per selvaggina d’allevamento biungulata: | – proiettile captivo o proiettile libero nel cervello; |
 | i. per pesci: | – forte colpo rintuzzato sulla testa,– dislocazione del collo,– elettronarcosi,– distruzione meccanica del cervello; |
-| j.[^247] per decapodi: | – elettronarcosi. |
+| j.[^248] per decapodi: | – elettronarcosi. |
 
 <sup>2</sup> Dopo aver consultato le autorità cantonali, l’USAV può ammettere altri metodi di stordimento.
 
-###### Art. 179b[^248] Stordimento
+###### Art. 179b[^249] Stordimento
 
 <sup>1</sup> Gli animali devono essere storditi in modo che cadano il più rapidamente possibile e senza dolori o sofferenze in uno stato di insensibilità e di incoscienza che si protrae fino alla morte.
 
 <sup>2</sup> Se è impiegato un apparecchio di stordimento meccanico o elettrico, gli animali devono essere posizionati in modo tale che l’apparecchio possa essere applicato e utilizzato senza difficoltà, con precisione e per la durata necessaria.
 
-<sup>3</sup> Le attrezzature per immobilizzare gli animali non devono arrecare loro dolori o lesioni evitabili e devono garantire che gli animali destinati alla macellazione, eccettuato il pollame, siano storditi in piedi o in posizione eretta.[^249]
+<sup>3</sup> Le attrezzature per immobilizzare gli animali non devono arrecare loro dolori o lesioni evitabili e devono garantire che gli animali destinati alla macellazione, eccettuato il pollame, siano storditi in piedi o in posizione eretta.[^250]
 
 <sup>4</sup> Tranne in caso di macellazione rituale, il pollame deve essere stordito prima del dissanguamento.
 
-<sup>5</sup> Durante lo stordimento del pollame con miscela di gas, i pulcini vivi non possono essere ammassati l’uno sull’altro.[^250]
+<sup>5</sup> Durante lo stordimento del pollame con miscela di gas, i pulcini vivi non possono essere ammassati l’uno sull’altro.[^251]
 
-###### Art. 179c[^251] Apparecchi e impianti di stordimento
+###### Art. 179c[^252] Apparecchi e impianti di stordimento
 
 <sup>1</sup> Gli apparecchi e gli impianti di stordimento devono essere controllati per verificarne il funzionamento tutti i giorni lavorativi, almeno una volta all’inizio del lavoro e, se necessario, puliti più volte al giorno. Gli apparecchi di ricambio devono essere tenuti pronti per l’impiego.
 
@@ -2353,9 +2361,9 @@ L’uccisione di animali vertebrati o decapodi senza stordimento è ammessa:
 
 <sup>3</sup> La manutenzione degli apparecchi e degli impianti di stordimento, il controllo del loro funzionamento e l’eliminazione dei difetti devono essere documentati.
 
-###### Art. 179d[^252] Dissanguamento
+###### Art. 179d[^253] Dissanguamento
 
-<sup>1</sup> Per il dissanguamento occorre recidere le due carotidi oppure incidere i vasi sanguigni principali alla base del collo per via toracica. Il dissanguamento deve avvenire il più rapidamente possibile dopo lo stordimento e finché l’animale è incosciente.[^253]
+<sup>1</sup> Per il dissanguamento occorre recidere le due carotidi oppure incidere i vasi sanguigni principali alla base del collo per via toracica. Il dissanguamento deve avvenire il più rapidamente possibile dopo lo stordimento e finché l’animale è incosciente.[^254]
 
 <sup>2</sup> Fino al sopraggiungere della morte per dissanguamento, gli animali soggetti all’obbligo di stordimento di cui all’articolo 21 LPAn devono trovarsi in uno stato di incoscienza e di insensibilità.
 
@@ -2365,9 +2373,9 @@ L’uccisione di animali vertebrati o decapodi senza stordimento è ammessa:
 
 <sup>5</sup> Dopo lo stordimento i pesci possono essere eviscerati anziché dissanguati.
 
-## Sezione 2: Responsabilità al momento della macellazione e trattamento degli animali nei macelli[^254]
+## Sezione 2: Responsabilità al momento della macellazione e trattamento degli animali nei macelli[^255]
 
-###### Art. 179e[^255] Responsabilità nel macello
+###### Art. 179e[^256] Responsabilità nel macello
 
 <sup>1</sup>
 
@@ -2394,7 +2402,7 @@ L’incaricato della protezione degli animali è autorizzato a emanare istruzion
 
 <sup>1</sup> Se l’ispezione sanitaria *ante mortem* viene effettuata nel macello, il veterinario ufficiale controlla alla consegna lo stato di cura e di salute degli animali. Devono essere controllati anche la densità di occupazione dei veicoli di trasporto e le loro attrezzature.
 
-<sup>2</sup> Nelle aziende in cui in genere il veterinario ufficiale non è presente al momento della consegna degli animali, l’ispezione e il controllo sono effettuati da una persona incaricata dal macello[^256].
+<sup>2</sup> Nelle aziende in cui in genere il veterinario ufficiale non è presente al momento della consegna degli animali, l’ispezione e il controllo sono effettuati da una persona incaricata dal macello[^257].
 
 <sup>3</sup> Le persone incaricate dell’ispezione e del controllo notificano all’autorità cantonale le violazioni alla legislazione sulla protezione degli animali.
 
@@ -2430,29 +2438,29 @@ L’incaricato della protezione degli animali è autorizzato a emanare istruzion
 
 <sup>4</sup> Gli impianti di trasporto devono essere organizzati e gestiti in modo da evitare dolori e ferite agli animali.
 
-###### Art. 183 a 187[^257]
+###### Art. 183 a 187[^258]
 
-## Sezione 3:[^258] Coordinamento dei compiti di controllo nei macelli[^259]
+## Sezione 3:[^259] Coordinamento dei compiti di controllo nei macelli[^260]
 
 ###### Art. 188
 
 <sup>1</sup> I Cantoni disciplinano i compiti e le competenze dei veterinari ufficiali in materia di esecuzione della legislazione sulla protezione degli animali nei macelli.
 
-<sup>2</sup> Le ispezioni e i controlli devono essere effettuati in coordinazione con il controllo degli animali da macello e il controllo delle carni secondo l’ordinanza del 23 novembre 2005[^260] concernente la macellazione e il controllo delle carni.
+<sup>2</sup> Le ispezioni e i controlli devono essere effettuati in coordinazione con il controllo degli animali da macello e il controllo delle carni secondo l’ordinanza del 23 novembre 2005[^261] concernente la macellazione e il controllo delle carni.
 
 <sup>3</sup> Per la sorveglianza ufficiale dell’esecuzione della legislazione sulla protezione degli animali nell’ambito della macellazione non sono riscossi emolumenti.
 
-# Capitolo 9: Formazione e formazione continua in materia di detenzione di animali[^261]
+# Capitolo 9: Formazione e formazione continua in materia di detenzione di animali[^262]
 
 ## Sezione 1: Disposizioni generali
 
-###### Art. 189[^262] Scopo della formazione e della formazione continua
+###### Art. 189[^263] Scopo della formazione e della formazione continua
 
 <sup>1</sup> La formazione e la formazione continua dispensano le conoscenze necessarie a garantire una detenzione adeguata degli animali nonché un trattamento responsabile e rispettoso degli stessi.
 
 <sup>2</sup> La formazione e la formazione continua sono trasmesse in modo specifico tenendo conto delle specie o categorie animali con esigenze simili a livello di detenzione o trattamento.
 
-###### Art. 190[^263] Obbligo di formazione continua
+###### Art. 190[^264] Obbligo di formazione continua
 
 <sup>1</sup>
 
@@ -2461,8 +2469,8 @@ Devono seguire corsi di formazione continua per almeno quattro giorni sull’arc
 - a. i guardiani di animali;
 - b. gli incaricati della protezione degli animali, i responsabili d’esperimento e le persone che eseguono gli esperimenti, nonché i direttori dei centri di detenzione di animali da laboratorio;
 - c. le persone che offrono corsi di formazione per detentori di animali riconosciuti dall’USAV;
-- d.[^264] gli impiegati del commercio al dettaglio nel commercio specializzato di animali con una formazione di cui all’articolo 197;
-- e.[^265] le persone responsabili dell’accudimento degli animali nelle pensioni o nei rifugi con più di cinque posti o nelle altre forme di accudimento professionale di più di cinque animali al giorno.
+- d.[^265] gli impiegati del commercio al dettaglio nel commercio specializzato di animali con una formazione di cui all’articolo 197;
+- e.[^266] le persone responsabili dell’accudimento degli animali nelle pensioni o nei rifugi con più di cinque posti o nelle altre forme di accudimento professionale di più di cinque animali al giorno.
 
 <sup>2</sup>
 
@@ -2474,13 +2482,13 @@ Devono seguire un corso di formazione continua per almeno un giorno sull’arco 
 
 <sup>3</sup> Il DFI disciplina gli obiettivi di apprendimento, la forma, il contenuto e la durata della formazione continua.
 
-###### Art. 191 Formazione e formazione continua ordinate dall’autorità cantonale[^266]
+###### Art. 191 Formazione e formazione continua ordinate dall’autorità cantonale[^267]
 
-<sup>1</sup> Qualora vengano rilevate carenze a livello di alimentazione, accudimento o cura degli animali o altre violazioni alla legislazione sulla protezione degli animali, l’autorità cantonale può obbligare i detentori di animali, il personale o le aziende che accudiscono gli animali a seguire corsi di formazione o formazione continua.[^267]
+<sup>1</sup> Qualora vengano rilevate carenze a livello di alimentazione, accudimento o cura degli animali o altre violazioni alla legislazione sulla protezione degli animali, l’autorità cantonale può obbligare i detentori di animali, il personale o le aziende che accudiscono gli animali a seguire corsi di formazione o formazione continua.[^268]
 
 <sup>2</sup> L’autorità cantonale può obbligare i detentori di cani a frequentare corsi di educazione canina oppure verificare le conoscenze acquisite se ha accertato delle carenze nel modo di trattare il cane.
 
-<sup>3</sup> I costi relativi alla formazione o alla formazione continua supplementare sono a carico delle aziende o dei detentori di animali.[^268]
+<sup>3</sup> I costi relativi alla formazione o alla formazione continua supplementare sono a carico delle aziende o dei detentori di animali.[^269]
 
 ## Sezione 2: Tipi di formazione e indirizzi professionali
 
@@ -2490,7 +2498,7 @@ Devono seguire un corso di formazione continua per almeno un giorno sull’arco 
 
 Ai sensi della presente ordinanza si intendono per formazioni riconosciute:
 
-- a.[^269] una formazione specialistica professionale o universitaria;
+- a.[^270] una formazione specialistica professionale o universitaria;
 - b. una formazione specialistica riconosciuta dall’USAV, non legata a una professione;
 - c. un corso riconosciuto dall’USAV che trasmetta conoscenze o competenze specialistiche;
 
@@ -2506,22 +2514,22 @@ Sono considerati attestati di formazione:
 - b. per una formazione di cui all’articolo 192 capoverso 1 lettera b: conferma di conseguimento della formazione;
 - c. per una formazione di cui all’articolo 192 capoverso 1 lettera c: attestato di competenza.
 
-<sup>2</sup> La formazione specialistica professionale o universitaria esonera dal conseguimento di una formazione specialistica non legata a una professione; quest’ultima esonera dal conseguimento dell’attestato di competenza.[^270]
+<sup>2</sup> La formazione specialistica professionale o universitaria esonera dal conseguimento di una formazione specialistica non legata a una professione; quest’ultima esonera dal conseguimento dell’attestato di competenza.[^271]
 
 <sup>3</sup> All’attestato di competenza di cui al capoverso 1 lettera c è equiparata la conferma ufficiale di un’esperienza almeno triennale con la specie animale in questione.
 
 <sup>4</sup> L’USAV può prescrivere un formulario per l’attestazione della formazione richiesta.
 
-###### Art. 194[^271] Professioni agricole
+###### Art. 194[^272] Professioni agricole
 
 <sup>1</sup>
 
 Ai sensi della presente ordinanza si intende per formazione agricola:
 
-- a.[^272] una formazione professionale di base da agricoltore con un certificato federale di formazione pratica di cui all’articolo 37 LFPr[^273] o un attestato federale di capacità di cui all’articolo 38 LFPr;
+- a.[^273] una formazione professionale di base da agricoltore con un certificato federale di formazione pratica di cui all’articolo 37 LFPr[^274] o un attestato federale di capacità di cui all’articolo 38 LFPr;
 - b. una formazione professionale superiore nelle professioni di cui alla lettera a;
 - c. una formazione presso una scuola universitaria professionale o un’università nelle professioni di cui alla lettera a;
-- d.[^274] una formazione equivalente per una professione specifica nel settore agricolo con riferimento agli animali.
+- d.[^275] una formazione equivalente per una professione specifica nel settore agricolo con riferimento agli animali.
 
 <sup>2</sup>
 
@@ -2534,16 +2542,16 @@ Alla formazione professionale di base di cui al capoverso 1 lettera a è equipar
 
 Ai sensi della presente ordinanza si intendono per guardiani di animali le persone titolari di:
 
-- a. un attestato federale di capacità di cui all’articolo 38 LFPr[^275];
-- b. un certificato di capacità secondo l’ordinanza del DFI del 22 agosto 1986[^276] concernente l’ottenimento del certificato di capacità di guardiano d’animali;
-- c. un certificato di capacità rilasciato dall’USAV prima del 1998[^277].
+- a. un attestato federale di capacità di cui all’articolo 38 LFPr[^276];
+- b. un certificato di capacità secondo l’ordinanza del DFI del 22 agosto 1986[^277] concernente l’ottenimento del certificato di capacità di guardiano d’animali;
+- c. un certificato di capacità rilasciato dall’USAV prima del 1998[^278].
 
 ###### Art. 196 Professioni legate alla pesca
 
 Rientrano nelle professioni legate alla pesca le formazioni seguenti:
 
-- a.[^278] la formazione di pescatrice o pescatore professionista con attestato professionale federale di cui all’articolo 42 LFPr[^279];
-- b.[^280] la formazione di guardapesca con attestato professionale federale di cui all’articolo 42 LFPr;
+- a.[^279] la formazione di pescatrice o pescatore professionista con attestato professionale federale di cui all’articolo 42 LFPr[^280];
+- b.[^281] la formazione di guardapesca con attestato professionale federale di cui all’articolo 42 LFPr;
 - c. una formazione equivalente confermata dall’ufficio cantonale competente o un’esperienza pratica di almeno tre anni.
 
 ###### Art. 197 Formazione specialistica non legata a una professione
@@ -2552,7 +2560,7 @@ Rientrano nelle professioni legate alla pesca le formazioni seguenti:
 
 <sup>2</sup> La formazione comprende una parte teorica e una parte pratica. La parte pratica deve comprendere un numero sufficiente di esercitazioni.
 
-<sup>3</sup> Il DFI disciplina gli obiettivi di apprendimento, la forma, il contenuto e la durata della formazione. La formazione può prevedere periodi di pratica.[^281]
+<sup>3</sup> Il DFI disciplina gli obiettivi di apprendimento, la forma, il contenuto e la durata della formazione. La formazione può prevedere periodi di pratica.[^282]
 
 ###### Art. 198 Formazione con attestato di competenza
 
@@ -2562,7 +2570,7 @@ Rientrano nelle professioni legate alla pesca le formazioni seguenti:
 
 <sup>3</sup> Il DFI disciplina gli obiettivi di apprendimento, la forma, il contenuto e la durata della formazione.
 
-## Sezione 2a:[^282] organizzazioni di formazione e aziende in cui si svolgono periodi di pratica
+## Sezione 2a:[^283] organizzazioni di formazione e aziende in cui si svolgono periodi di pratica
 
 ###### Art. 198a Requisiti per le organizzazioni di formazione
 
@@ -2573,9 +2581,9 @@ Le formazioni specialistiche non legate a una professione possono essere offerte
 - a. un istituto di diritto pubblico;
 - b. un’organizzazione incaricata dal servizio specializzato cantonale;
 - c. un’associazione professionale;
-- d. un’altra organizzazione che dimostri di disporre, da un lato, di personale docente qualificato per impartire tale formazione e, dall’altro, di un certificato ISO 21001:2018[^283] oppure eduQua:2021[^284] valido o di una certificazione equivalente per istituzioni che si occupano di formazione degli adulti.
+- d. un’altra organizzazione che dimostri di disporre, da un lato, di personale docente qualificato per impartire tale formazione e, dall’altro, di un certificato ISO 21001:2018[^284] oppure eduQua:2021[^285] valido o di una certificazione equivalente per istituzioni che si occupano di formazione degli adulti.
 
-<sup>2</sup> La certificazione di cui al capoverso 1 lettera d deve essere stata rilasciata da un organismo di certificazione per i sistemi di gestione accreditato secondo l’ordinanza del 17 giugno 1996[^285] sull’accreditamento e sulla designazione.
+<sup>2</sup> La certificazione di cui al capoverso 1 lettera d deve essere stata rilasciata da un organismo di certificazione per i sistemi di gestione accreditato secondo l’ordinanza del 17 giugno 1996[^286] sull’accreditamento e sulla designazione.
 
 <sup>3</sup> Se la formazione specialistica non legata a una professione non viene offerta o viene offerta solo da poche persone, l’USAV può riconoscere, in singoli casi, la formazione offerta da un’organizzazione che non soddisfa i requisiti di cui al capoverso 1. Questa eccezione non si applica alle formazioni di cui all’articolo 203*a*.
 
@@ -2583,7 +2591,7 @@ Le formazioni specialistiche non legate a una professione possono essere offerte
 
 <sup>1</sup> L’USAV può recarsi presso le organizzazioni di formazione per effettuare controlli a campione e in caso di segnalazione di carenze.
 
-<sup>2</sup> I controlli che hanno dato luogo a reclami possono essere addebitati, in funzione del dispendio di tempo, all’organizzazione di formazione secondo l’ordinanza del 30 ottobre 1985[^286] sulle tasse dell’USAV.
+<sup>2</sup> I controlli che hanno dato luogo a reclami possono essere addebitati, in funzione del dispendio di tempo, all’organizzazione di formazione secondo l’ordinanza del 30 ottobre 1985[^287] sulle tasse dell’USAV.
 
 ###### Art. 198c Requisiti per le aziende in cui si svolgono periodi di pratica
 
@@ -2595,19 +2603,19 @@ Le formazioni specialistiche non legate a una professione possono essere offerte
 
 <sup>4</sup> Un’azienda di servizi che offre un periodo di pratica nell’ambito di una formazione o di una formazione continua secondo la presente ordinanza deve offrire i servizi che il praticante intende a sua volta offrire. La persona responsabile dell’azienda deve disporre della qualifica necessaria per offrire i servizi in questione.
 
-## Sezione 3: Riconoscimento e organizzazione delle formazioni e delle formazioni continue[^287]
+## Sezione 3: Riconoscimento e organizzazione delle formazioni e delle formazioni continue[^288]
 
-###### Art. 199 Riconoscimento: competenze[^288]
+###### Art. 199 Riconoscimento: competenze[^289]
 
-<sup>1</sup> L’USAV riconosce le formazioni specialistiche non legate a una professione nonché i corsi di cui all’articolo 198 capoverso 2. Pubblica l’elenco delle formazioni riconosciute.[^289]
+<sup>1</sup> L’USAV riconosce le formazioni specialistiche non legate a una professione nonché i corsi di cui all’articolo 198 capoverso 2. Pubblica l’elenco delle formazioni riconosciute.[^290]
 
 <sup>2</sup> Esso può affidare a organizzazioni esterne lo svolgimento o il controllo di qualità dei corsi di formazione e perfezionamento. Il capitolato d’oneri e i criteri di qualità devono essere riportati nel mandato di prestazioni.
 
 <sup>3</sup> In casi specifici l’autorità cantonale può riconoscere una formazione diversa da quella richiesta se la persona in questione dimostra di possedere conoscenze e capacità equivalenti o di aver esercitato una professione con requisiti analoghi. Se necessario, può obbligare queste persone ad assolvere una formazione complementare.
 
-<sup>4</sup> L’autorità cantonale riconosce la formazione continua nell’ambito della sperimentazione animale. [^290]
+<sup>4</sup> L’autorità cantonale riconosce la formazione continua nell’ambito della sperimentazione animale. [^291]
 
-###### Art. 199a[^291] Riconoscimento: criteri e procedura
+###### Art. 199a[^292] Riconoscimento: criteri e procedura
 
 <sup>1</sup> La domanda di riconoscimento di una formazione specialistica non legata a una professione o di un corso di cui all’articolo 198 capoverso 2 deve essere presentata all’USAV in forma elettronica corredata della documentazione e del piano di studio.
 
@@ -2627,7 +2635,7 @@ Per quanto riguarda le formazioni specialistiche non legate a una professione, l
 
 <sup>6</sup> Per la domanda di rinnovo del riconoscimento deve essere presentata la documentazione di cui ai capoversi 1–4 e dimostrata la frequentazione della formazione continua del personale docente di cui all’articolo 190 capoverso 1 lettera c.
 
-###### Art. 200[^292] Riconoscimento: misure in caso di carenze
+###### Art. 200[^293] Riconoscimento: misure in caso di carenze
 
 <sup>1</sup>
 
@@ -2638,7 +2646,7 @@ L’USAV può revocare il riconoscimento delle formazioni specialistiche non leg
 
 <sup>2</sup> L’USAV può vietare il rilascio degli attestati di formazione di cui all’articolo 193 capoverso 1 lettere b e c alle persone che offrono formazioni specialistiche non legate a una professione o corsi di cui all’articolo 198 capoverso 2 se è soddisfatto uno dei requisiti di cui al capoverso 1.
 
-###### Art. 200a[^293] Riconoscimento di qualifiche estere
+###### Art. 200a[^294] Riconoscimento di qualifiche estere
 
 <sup>1</sup> L’USAV decide in merito all’equipollenza delle formazioni estere secondo gli articoli 197 e 198.
 
@@ -2646,12 +2654,12 @@ L’USAV può revocare il riconoscimento delle formazioni specialistiche non leg
 
 Le persone che dispongono di una qualifica professionale estera prima di esercitare un’attività per la quale la presente ordinanza prevede una formazione di cui all’articolo 192 capoverso 1 o un diploma specifico devono far riconoscere il loro diploma:
 
-- a. dalla Segreteria di Stato per la formazione, la ricerca e l’innovazione per un diploma federale secondo la LFPr<sup>[^294]</sup> o un diploma secondo la legge federale del 30 settembre 2011<sup>[^295]</sup> sulla promozione e sul coordinamento del settore universitario svizzero;
-- b. dall’autorità competente per altri diplomi<sup>[^296]</sup>.
+- a. dalla Segreteria di Stato per la formazione, la ricerca e l’innovazione per un diploma federale secondo la LFPr<sup>[^295]</sup> o un diploma secondo la legge federale del 30 settembre 2011<sup>[^296]</sup> sulla promozione e sul coordinamento del settore universitario svizzero;
+- b. dall’autorità competente per altri diplomi<sup>[^297]</sup>.
 
-<sup>3</sup> Per le persone che possono far valere l’allegato III dell’Accordo del 21 giugno 1999[^297] tra la Confederazione Svizzera, da una parte, e la Comunità europea ed i suoi Stati membri, dall’altra, sulla libera circolazione delle persone oppure l’allegato K della Convenzione del 4 gennaio 1960[^298] istitutiva dell’Associazione europea di libero scambio (AELS) rimangono salve le disposizioni della legge federale del 14 dicembre 2012[^299] sull’obbligo di dichiarazione e sulla verifica delle qualifiche professionali dei prestatori di servizi in professioni regolamentate.
+<sup>3</sup> Per le persone che possono far valere l’allegato III dell’Accordo del 21 giugno 1999[^298] tra la Confederazione Svizzera, da una parte, e la Comunità europea ed i suoi Stati membri, dall’altra, sulla libera circolazione delle persone oppure l’allegato K della Convenzione del 4 gennaio 1960[^299] istitutiva dell’Associazione europea di libero scambio (AELS) rimangono salve le disposizioni della legge federale del 14 dicembre 2012[^300] sull’obbligo di dichiarazione e sulla verifica delle qualifiche professionali dei prestatori di servizi in professioni regolamentate.
 
-###### Art. 201[^300] Organizzazione delle formazioni e delle formazioni continue specialistiche
+###### Art. 201[^301] Organizzazione delle formazioni e delle formazioni continue specialistiche
 
 <sup>1</sup> Le imprese addette al trasporto professionale di animali organizzano, in collaborazione con le associazioni di categoria, corsi di formazione e formazione continua per il trasporto di animali.
 
@@ -2663,13 +2671,13 @@ Le persone che dispongono di una qualifica professionale estera prima di esercit
 
 ###### Art. 202 Esame
 
-<sup>1</sup> Le formazioni specialistiche non legate a una professione devono concludersi con un esame.[^301]
+<sup>1</sup> Le formazioni specialistiche non legate a una professione devono concludersi con un esame.[^302]
 
 <sup>2</sup> Il DFI emana il regolamento d’esame.
 
 ## Sezione 4: Requisiti per i formatori dei detentori di animali
 
-###### Art. 203[^302] Formatori dei detentori di animali
+###### Art. 203[^303] Formatori dei detentori di animali
 
 <sup>1</sup>
 
@@ -2681,7 +2689,7 @@ Chiunque impartisce ai detentori di animali formazioni specialistiche non legate
 
 <sup>2</sup> In singoli casi, l’USAV può ammettere altre conoscenze specifiche della materia se ne viene dimostrata l’equipollenza.
 
-###### Art. 203a[^303] Formazione specialistica non legata a una professione per i formatori dei detentori di animali
+###### Art. 203a[^304] Formazione specialistica non legata a una professione per i formatori dei detentori di animali
 
 La formazione specialistica non legata a una professione di cui all’articolo 203 capoverso 1 lettera c deve fornire anche le conoscenze seguenti:
 
@@ -2693,9 +2701,9 @@ La formazione specialistica non legata a una professione di cui all’articolo 2
 
 Chiunque impartisce ai detentori di animali una formazione secondo l’articolo 32 per eseguire interventi in anestesia deve essere titolare di un diploma in medicina veterinaria.
 
-###### Art. 205 e 206[^304]
+###### Art. 205 e 206[^305]
 
-# Capitolo 9a:[^305] Infrazioni
+# Capitolo 9a:[^306] Infrazioni
 
 ###### Art. 206a
 
@@ -2703,14 +2711,14 @@ Secondo l’articolo 28 capoverso 3 LPAn e se non è applicabile l’articolo 26
 
 - a. importa delfini o altri cetacei (*Cetacea*; art. 7 cpv. 3 LPAn);
 - b. viola le prescrizioni sull’addestramento di cani per i servizi di difesa (art. 74);
-- c.[^306] viola le prescrizioni sull’addestramento dei cani da caccia (art. 75);
+- c.[^307] viola le prescrizioni sull’addestramento dei cani da caccia (art. 75);
 - d. impiega senza autorizzazione, a scopi terapeutici, apparecchi a scarica elettrica o che emettono segnali acustici molto sgradevoli per il cane oppure non rispetta i relativi obblighi di documentazione (art. 76 cpv. 3 e 4);
-- d<sup>bis</sup>.[^307] non adempie gli obblighi di informazione di cui all’articolo 76*d* capoverso 1;
+- d<sup>bis</sup>.[^308] non adempie gli obblighi di informazione di cui all’articolo 76*d* capoverso 1;
 - e. viola l’obbligo di notifica di incidenti con cani (art. 78);
 - f. mette in commercio senza autorizzazione sistemi e impianti di stabulazione fabbricati in serie destinati ad animali da reddito (art. 81);
 - g. esercita le attività di cui all’articolo 101 lettere b, c o e senza disporre dell’autorizzazione o senza soddisfare i requisiti in materia di personale di cui all’articolo 102;
-- h.[^308] non adempie, in qualità di gestore di un macello, gli obblighi di cui all’articolo 179*e*;
-- i.[^309] non soddisfa, in qualità di formatore, i requisiti previsti (art. 203–204).
+- h.[^309] non adempie, in qualità di gestore di un macello, gli obblighi di cui all’articolo 179*e*;
+- i.[^310] non soddisfa, in qualità di formatore, i requisiti previsti (art. 203–204).
 
 # Capitolo 10: Compiti amministrativi ed esecuzione
 
@@ -2722,7 +2730,7 @@ L’USAV mette a disposizione le basi scientifiche necessarie a elaborare i crit
 
 ###### Art. 208 Sorveglianza, formazione e informazione
 
-<sup>1</sup> L’USAV provvede a un’esecuzione uniforme della LPAn e della presente ordinanza da parte dei Cantoni.[^310]
+<sup>1</sup> L’USAV provvede a un’esecuzione uniforme della LPAn e della presente ordinanza da parte dei Cantoni.[^311]
 
 <sup>2</sup> Mediante l’informazione, l’USAV promuove il trattamento adeguato degli animali e riferisce sugli sviluppi nell’ambito della protezione animale.
 
@@ -2730,13 +2738,13 @@ L’USAV mette a disposizione le basi scientifiche necessarie a elaborare i crit
 
 <sup>1</sup> L’USAV può emanare ordinanze di natura tecnica.
 
-<sup>2</sup> Esso può obbligare le autorità cantonali competenti a inserire le autorizzazioni e i risultati dei controlli ufficiali in ASAN.[^311]
+<sup>2</sup> Esso può obbligare le autorità cantonali competenti a inserire le autorizzazioni e i risultati dei controlli ufficiali in ASAN.[^312]
 
-<sup>3 e <sup>4</sup></sup> …[^312]
+<sup>3 e <sup>4</sup></sup> …[^313]
 
-<sup>5</sup> …[^313]
+<sup>5</sup> …[^314]
 
-###### Art. 209a[^314] Modelli di formulario
+###### Art. 209a[^315] Modelli di formulario
 
 <sup>1</sup> L’USAV redige i modelli per i formulari previsti nella presente ordinanza.
 
@@ -2768,7 +2776,7 @@ Il modello di formulario per le domande di autorizzazione per servizi di accudim
 
 <sup>1</sup> Il veterinario cantonale dirige il servizio specializzato cantonale.
 
-<sup>2</sup> Il Cantone impiega persone in numero tale da assicurare un’esecuzione efficace. Le esigenze sono disciplinate dall’ordinanza del 16 novembre 2011[^315] concernente la formazione, il perfezionamento e l’aggiornamento delle persone impiegate nel settore veterinario pubblico.[^316]
+<sup>2</sup> Il Cantone impiega persone in numero tale da assicurare un’esecuzione efficace. Le esigenze sono disciplinate dall’ordinanza del 16 novembre 2011[^316] concernente la formazione, il perfezionamento e l’aggiornamento delle persone impiegate nel settore veterinario pubblico.[^317]
 
 ###### Art. 211 Cauzione
 
@@ -2784,37 +2792,37 @@ Il modello di formulario per le domande di autorizzazione per servizi di accudim
 
 <sup>3</sup> Sono fatti salvi i provvedimenti di cui agli articoli 23 e 24 LPAn.
 
-###### Art. 212a[^317] Divieti di tenere animali
+###### Art. 212a[^318] Divieti di tenere animali
 
 <sup>1</sup> L’emanazione di un divieto di tenere animali secondo l’articolo 23 LPAn compete all’autorità del Cantone in cui la persona interessata ha il domicilio oppure in cui sono tenuti o allevati gli animali.
 
-<sup>2</sup> Le autorità cantonali competenti provvedono affinché i divieti di tenere animali secondo lʼarticolo 23 LPAn vengano inseriti in ASAN.[^318]
+<sup>2</sup> Le autorità cantonali competenti provvedono affinché i divieti di tenere animali secondo lʼarticolo 23 LPAn vengano inseriti in ASAN.[^319]
 
-###### Art. 212b[^319] Comunicazione di decisioni penali cantonali
+###### Art. 212b[^320] Comunicazione di decisioni penali cantonali
 
 Le autorità cantonali comunicano all’USAV tutte le decisioni penali e le decisioni di abbandono del procedimento pronunciate in applicazione della legislazione sulla protezione degli animali.
 
 ## Sezione 3: Controlli
 
-###### Art. 213[^320] Aziende agricole detentrici di animali
+###### Art. 213[^321] Aziende agricole detentrici di animali
 
 <sup>1</sup> Il servizio specializzato cantonale provvede affinché le detenzioni di bovini, lama, alpaca, equidi, suini, caprini, ovini, conigli e volatili domestici siano controllate.
 
-<sup>2</sup> I controlli si basano sull’ordinanza del 27 maggio 2020[^321] sul piano di controllo nazionale pluriennale della filiera agroalimentare e degli oggetti d’uso.[^322]
+<sup>2</sup> I controlli si basano sull’ordinanza del 27 maggio 2020[^322] sul piano di controllo nazionale pluriennale della filiera agroalimentare e degli oggetti d’uso.[^323]
 
 <sup>3</sup> Il servizio specializzato cantonale redige annualmente, secondo le disposizioni dell’USAV, un rapporto sulla propria attività di controllo e sulle misure disposte.
 
-<sup>4 e <sup>5</sup></sup> …[^323]
+<sup>4 e <sup>5</sup></sup> …[^324]
 
-###### Art. 214[^324] Detenzioni di animali selvatici soggette ad autorizzazione
+###### Art. 214[^325] Detenzioni di animali selvatici soggette ad autorizzazione
 
 <sup>1</sup> Il servizio specializzato cantonale controlla, almeno ogni due anni, le detenzioni di animali selvatici soggette ad autorizzazione. Se due controlli consecutivi non hanno dato adito a contestazioni, l’intervallo tra i controlli può essere prolungato fino a quattro anni al massimo.
 
 <sup>2</sup> I controlli nelle detenzioni di animali selvatici soggette ad autorizzazione che servono alla produzione di derrate alimentari sono retti dall’articolo 213.
 
-###### Art. 215 Aziende che commerciano animali, detenzioni e allevamenti professionali di animali da compagnia, pensioni o rifugi per animali[^325]
+###### Art. 215 Aziende che commerciano animali, detenzioni e allevamenti professionali di animali da compagnia, pensioni o rifugi per animali[^326]
 
-<sup>1</sup> L’autorità cantonale controlla le aziende che commerciano animali almeno una volta all’anno. Se due controlli consecutivi non hanno dato adito a contestazioni, l’intervallo tra i controlli può essere prolungato fino a tre anni al massimo. Le borse di settore, i mercatini e le esposizioni in cui si commerciano animali nonché l’impiego di animali nella pubblicità devono essere controllati a campione.[^326]
+<sup>1</sup> L’autorità cantonale controlla le aziende che commerciano animali almeno una volta all’anno. Se due controlli consecutivi non hanno dato adito a contestazioni, l’intervallo tra i controlli può essere prolungato fino a tre anni al massimo. Le borse di settore, i mercatini e le esposizioni in cui si commerciano animali nonché l’impiego di animali nella pubblicità devono essere controllati a campione.[^327]
 
 <sup>2</sup> Il servizio specializzato cantonale provvede affinché tutte le detenzioni e gli allevamenti di animali da compagnia nonché le pensioni o i rifugi per animali siano controllati ogni due anni. Se due controlli consecutivi non hanno dato adito a contestazioni, l’intervallo tra i controlli può essere prolungato fino a cinque anni al massimo.
 
@@ -2873,7 +2881,7 @@ L’abrogazione e la modifica del diritto previgente sono disciplinate nell’al
 
 ## Sezione 2: Disposizioni transitorie e derogatorie
 
-###### Art. 221 Disposizione transitoria della modifica del 27 giugno 2001[^327]
+###### Art. 221 Disposizione transitoria della modifica del 27 giugno 2001[^328]
 
 Per le detenzioni di animali selvatici esistenti il 1° settembre 2001, per i parchi e i bacini esistenti – a eccezione dei parchi per ara, cacatua e iguane di grossa taglia – è previsto un periodo transitorio fino alla fine di agosto 2011 per l’adeguamento alle dimensioni minime qualora i parchi o i bacini siano inferiori al 90 per cento delle dimensioni minime di cui all’allegato 2 (animali selvatici) o non soddisfino i requisiti relativi all’allestimento dei parchi.
 
@@ -2881,11 +2889,11 @@ Per le detenzioni di animali selvatici esistenti il 1° settembre 2001, per i pa
 
 <sup>1</sup> Le persone che il 1° settembre 2008 erano registrate come gestori di un’azienda agricola o come detentori di animali di cui all’articolo 31 capoverso 4 non devono recuperare la formazione di cui all’articolo 31 capoversi 1 e 4 per poter detenere animali.
 
-<sup>2</sup> Le persone in grado di dimostrare che il 1° settembre 2008 erano registrate come gestori di un’azienda di detenzione professionale di equidi non devono presentare l’attestato di formazione di cui all’articolo 31 capoverso 5.[^328]
+<sup>2</sup> Le persone in grado di dimostrare che il 1° settembre 2008 erano registrate come gestori di un’azienda di detenzione professionale di equidi non devono presentare l’attestato di formazione di cui all’articolo 31 capoverso 5.[^329]
 
 <sup>3</sup> I requisiti di formazione di cui all’articolo 132 per i responsabili d’esperimento e di cui all’articolo 134 per le persone che eseguono esperimenti sugli animali non devono essere soddisfatti dalle persone che esercitavano già questa funzione prima del 1° luglio 1999.
 
-<sup>4</sup> …[^329]
+<sup>4</sup> …[^330]
 
 ###### Art. 223 Disposizioni transitorie per gli esperimenti sugli animali
 
@@ -2903,7 +2911,7 @@ Per la castrazione senza anestesia dei lattonzoli fino al quattordicesimo giorno
 
 Altre disposizioni transitorie figurano nell’allegato 5.
 
-###### Art. 225a[^330] Disposizioni transitorie della modifica del 23 ottobre 2013
+###### Art. 225a[^331] Disposizioni transitorie della modifica del 23 ottobre 2013
 
 <sup>1</sup> Per le persone notificate secondo la versione vigente dell’articolo 101 sono necessarie autorizzazioni secondo il nuovo articolo 101 dal 1° gennaio 2017.
 
@@ -2919,7 +2927,7 @@ Entro il 1° gennaio 2017 devono essere soddisfatti i requisiti riguardanti la f
 
 <sup>4</sup> I compartimenti per il trasporto su ripiani dei veicoli per il trasporto di animali che erano in circolazione il 1° settembre 2010 devono essere conformi, dal 1° settembre 2020, ai requisiti concernenti le altezze minime di cui all’allegato 4.
 
-###### Art. 225b[^331] Disposizioni transitorie della modifica del 10 gennaio 2018
+###### Art. 225b[^332] Disposizioni transitorie della modifica del 10 gennaio 2018
 
 <sup>1</sup> Fino al 28 febbraio 2019 per le detenzioni di piccioni domestici già esistenti al momento dell’entrata in vigore della presente modifica i requisiti di cui all’allegato 1 tabella 9-3 sono retti dal diritto anteriore.
 
@@ -2929,11 +2937,11 @@ Entro il 1° gennaio 2017 devono essere soddisfatti i requisiti riguardanti la f
 
 <sup>4</sup> Le formazioni specialistiche non legate a una professione iniziate entro il 28 febbraio 2018 possono essere concluse secondo il diritto anteriore.
 
-###### Art. 225c[^332] Disposizione derogatoria della modifica del 20 dicembre 2024
+###### Art. 225c[^333] Disposizione derogatoria della modifica del 20 dicembre 2024
 
 Le persone che, al momento dell’entrata in vigore della presente modifica, esercitano un’attività per la quale è richiesta una formazione agricola secondo la presente ordinanza e dispongono di una formazione professionale nel campo professionale «agricoltura e professioni agricole» in virtù del diritto anteriore non sono tenute a soddisfare i requisiti di cui all’articolo 194 capoverso 1.
 
-###### Art. 225d[^333] Disposizioni transitorie della modifica del 20 dicembre 2024
+###### Art. 225d[^334] Disposizioni transitorie della modifica del 20 dicembre 2024
 
 <sup>1</sup> In deroga all’articolo 19 capoverso 2, fino al 31 gennaio 2040 (15 anni dopo l’entrata in vigore) l’accorciamento della coda degli agnelli fino all’età di sette giorni può essere eseguito da parte di una persona esperta secondo l’articolo 15 capoverso 3 senza anestesia tramite una legatura con anello di gomma e a una lunghezza minima di 15 cm.
 
@@ -3145,7 +3153,7 @@ Tabella 7
 | Categoria animale |  | Equide |  |  |  |  |  |
 |---|---|---|---|---|---|---|---|
 | Altezza al garrese |  | < 120 cm | 120–134 cm | 134–148 cm | 148–162 cm | 162–175 cm | > 175 cm |
-| 1 Superficie per equide[^334] |  |  |  |  |  |  |  |
+| 1 Superficie per equide[^335] |  |  |  |  |  |  |  |
 | 11 Box singoli<sup>1, 2</sup>o di gruppo<sup>1, 3, 4</sup> | m<sup>2</sup> | 5,5 | 7 | 8 | 9 | 10,5 | 12 |
 | 12 Valori di tolleranza<sup>5</sup> | m<sup>2</sup> | – | – | 7 | 8 | 9 | 10,5 |
 | 13 Superficie di riposo nella stalla di gruppo con diversi spazi<sup>1, 3, 4, 6</sup> | m<sup>2</sup> | 4 | 4,5 | 5,5 | 6 | 7,5 | 8 |
@@ -3821,14 +3829,14 @@ Tabella 5
 | 35 Eloderma orrido<br>(*Heloderma horridum*) | a) | 2 | 4×3 | – | – | 3 | 2×2 | – | 3) 4) 5) 7) 9) 12) 26) |
 | 35a Mostro di Gila<br>(*Heloderma suspectum*) | a) | 2 | 4×3 | – | – | 2 | 2×2 | – | 3) 5) 7) 9) 12) 26) |
 | Varani (*Varanidae*) |  |  |  |  |  |  |  |  |  |
-| 36 Varani terricoli di grossa taglia provenienti dalle zone aride[^335] | a) | 2 | 5×3 | – | – | 2 | 2×2 | – | 3) 5) 9) 12) 26) determinate specie 4) 6) 7) 8) |
+| 36 Varani terricoli di grossa taglia provenienti dalle zone aride[^336] | a) | 2 | 5×3 | – | – | 2 | 2×2 | – | 3) 5) 9) 12) 26) determinate specie 4) 6) 7) 8) |
 | 37 Varani terricoli di grossa taglia provenienti da zone semiaride e umide<br>(*Varanus bengalensis, V. komodoensis, V. nebulosus*) | a) | 2 | 5×3 | – | – | 2 | 2×2 | – | 2) 3) 5) 6) determinate specie 7) 8) 9) 12) 26) |
-| 38 Varani arboricoli di grossa taglia provenienti da zone umide[^336] | a) | 2 | 5×2 | – | – | 5 | 2×2 | – | 2) 3) 5) 6) 8) 9) 12) 26) |
-| 39 Varani semiacquatici di grossa taglia[^337] | a) | 2 | 5×3 | 2×2 | 0,5 | 2 | 2×2 | 1×1 | 2) 3) 5) 6) 8) 9) 12) 18) 26) |
+| 38 Varani arboricoli di grossa taglia provenienti da zone umide[^337] | a) | 2 | 5×2 | – | – | 5 | 2×2 | – | 2) 3) 5) 6) 8) 9) 12) 26) |
+| 39 Varani semiacquatici di grossa taglia[^338] | a) | 2 | 5×3 | 2×2 | 0,5 | 2 | 2×2 | 1×1 | 2) 3) 5) 6) 8) 9) 12) 18) 26) |
 | 40 Varano acquatico<br>(*Varanus mertensi*) | a) | 2 | 2×2 | 3×2 | 0,5 | 2 | 1×1 | 1×1 | 2) 3) 5) 8) 9) 12) 18) 26) |
 | 41 Varani erbivori di grossa taglia<br>(*Varanus mabitang, V. olivaceus*) | a) | 2 | 5×3 | – | – | 5 | 2×2 | – | 2) 3) 5) 6) 8) 9) 12) 25) 26) |
 | Pitonidi (*Pythonidae*) e boidi (*Boidae*) |  |  |  |  |  |  |  |  |  |
-| 42 Boidi di grossa taglia[^338] | a) | 2 | 1×0,5 | – | – | 0,75 | 0,2×0,2 | – | 2) 3) 5) 10) 12) determinate specie 4) |
+| 42 Boidi di grossa taglia[^339] | a) | 2 | 1×0,5 | – | – | 0,75 | 0,2×0,2 | – | 2) 3) 5) 10) 12) determinate specie 4) |
 | 43 Anaconda<br>(*Eunectes* spp.) | a) | 2 | 1×0,5 | 1×0,5 | 0,2 | 0,75 | 0,2×0,2 | 0,1×0,1 | 2) 3) 5) 12) 17) 18) |
 | 43a Pitoni e boa di piccola e media taglia<br>(p. es. *Boa constrictor, Epicrates cenchria,**Morelia spilota,**Python curtus, P. regius*) |  | 2 | 1×0,5 | – | – | 0,75 | 0,5×0,2 | – | 3) 5) 9) determinate specie 2) 8) |
 | 43b Pitone verde e Corallus<br>(*Morelia viridis, Corallus* spp.) |  | 2 | 1×0,5 | – | – | 0,75 | 0,5×0,2 | – | 3) 5) 8) |
@@ -3847,11 +3855,11 @@ Tabella 5
 | Viperidi (*Viperidae*) |  |  |  |  |  |  |  |  |  |
 | 54 Vipere terrestri<br>(*Atractaspididae* spp., *Homoroselaps* spp.) | a) | 2 | 1×0,5 | – | – | 0,5 | 0,5×0,2 | – | 5) 7) 9) 12) 23) |
 | 55 Vipere e crotali terricoli, escluse specie sidewinder | a) | 2 | 1×0,5 | – | – | 0,5 | 0,5×0,2 | – | 3) 5) 11) 12) 23) determinate specie 4) 13) 26) |
-| 56 Sidewinder e crotali[^339] | a) | 2 | 1,5×0,5 | – | – | 0,5 | 0,5×0,2 | – | 3) 5) 11) 12) 23) 24) determinate specie 4) |
+| 56 Sidewinder e crotali[^340] | a) | 2 | 1,5×0,5 | – | – | 0,5 | 0,5×0,2 | – | 3) 5) 11) 12) 23) 24) determinate specie 4) |
 | 57 Vipere e crotali arboricoli | a) | 2 | 1×0,5 | – | – | 0,7 | 0,5×0,2 | – | 3) 5) 8) 12) 23) determinate specie 13) |
 | 58 Mocassino acquatico<br>(*Agkistrodon piscivorus*) | a) | 2 | 0,5×0,5 | 0,5×0,5 | 0,1 | 0,5 | 0,5×0,1 | 0,5×0,1 | 3) 4) 5) 11) 12) 23) |
 | Coccodrilli (*Crocodylia*) |  |  |  |  |  |  |  |  |  |
-| 59 Coccodrilli[^340] | a) | 1 | 4×2 | 4×2 | 0,5 | 0,5 | 2×2 | 2×2 | 2) 3) 5) 6) 12) 18) 26) tutti gli animali giovani e gli animali adulti di determinate specie 11) |
+| 59 Coccodrilli[^341] | a) | 1 | 4×2 | 4×2 | 0,5 | 0,5 | 2×2 | 2×2 | 2) 3) 5) 6) 12) 18) 26) tutti gli animali giovani e gli animali adulti di determinate specie 11) |
 | Rinocefali (*Rhynchocephalia*) |  |  |  |  |  |  |  |  |  |
 | 60 Tuatara<br>(*Sphenodon*spp.) | a) | 2 | 4×3 | 2×1 | 0,4 | 0,5 | 4×3 | – | 3) 5) 7) 9) 16) |
 
@@ -4305,13 +4313,13 @@ Allegato 6
 
 I
 
-L’ordinanza del 27 maggio 1981[^341] sulla protezione degli animali è abrogata.
+L’ordinanza del 27 maggio 1981[^342] sulla protezione degli animali è abrogata.
 
 II
 
-Le seguenti ordinanze sono modificate come segue:
+Le seguenti ordinanze sono modificate come segue::
 
-…[^342]
+…[^343]
 
 [^1]: RS 455
 [^2]: RS 814.91
@@ -4482,176 +4490,177 @@ Le seguenti ordinanze sono modificate come segue:
 [^167]: Introdotta dalla cifra I dell’O del 20 dic. 2024, in vigore dal 1° feb. 2025 (RU 2025 21).
 [^168]: Nuovo testo giusta la cifra I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014 (RU 2013 3709).
 [^169]: Nuovo testo giusta la cifra I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014 (RU 2013 3709).
-[^170]: RS 814.912
-[^171]: Nuovo testo giusta l’all. 5 n. 2 dell’O del 9 mag. 2012 sull’impiego confinato, in vigore dal 1° giu. 2012 (RU 2012 2777).
-[^172]: Nuovo testo giusta la cifra I dell’O del 20 dic. 2024, in vigore dal 1° feb. 2025 (RU 2025 21).
-[^173]: Nuovo testo giusta la cifra I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014 (RU 2013 3709).
-[^174]: Introdotto dalla cifra I dell’O del 20 dic. 2024, in vigore dal 1° feb. 2025 (RU 2025 21).
-[^175]: Nuovo testo giusta la cifra I dell’O del 20 dic. 2024, in vigore dal 1° feb. 2025 (RU 2025 21).
-[^176]: Introdotto dalla cifra I dell’O del 20 dic. 2024, in vigore dal 1° feb. 2025 (RU 2025 21).
-[^177]: Nuovo testo giusta la cifra I dell’O del 10 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 573).
-[^178]: Nuovo testo giusta la cifra I dell’O del 20 dic. 2024, in vigore dal 1° feb. 2025 (RU 2025 21).
+[^170]: Introdotto dalla cifra I dell’O del 20 dic. 2024, in vigore dal 1° feb 2026 (RU 2025 21).
+[^171]: RS 814.912
+[^172]: Nuovo testo giusta l’all. 5 n. 2 dell’O del 9 mag. 2012 sull’impiego confinato, in vigore dal 1° giu. 2012 (RU 2012 2777).
+[^173]: Nuovo testo giusta la cifra I dell’O del 20 dic. 2024, in vigore dal 1° feb. 2025 (RU 2025 21).
+[^174]: Nuovo testo giusta la cifra I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014 (RU 2013 3709).
+[^175]: Introdotto dalla cifra I dell’O del 20 dic. 2024, in vigore dal 1° feb. 2025 (RU 2025 21).
+[^176]: Nuovo testo giusta la cifra I dell’O del 20 dic. 2024, in vigore dal 1° feb. 2025 (RU 2025 21).
+[^177]: Introdotto dalla cifra I dell’O del 20 dic. 2024, in vigore dal 1° feb. 2025 (RU 2025 21).
+[^178]: Nuovo testo giusta la cifra I dell’O del 10 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 573).
 [^179]: Nuovo testo giusta la cifra I dell’O del 20 dic. 2024, in vigore dal 1° feb. 2025 (RU 2025 21).
-[^180]: Nuovo testo giusta la cifra I dell’O del 10 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 573).
-[^181]: Nuovo testo giusta la cifra I dell’O del 20 dic. 2024, in vigore dal 1° feb. 2025 (RU 2025 21).
+[^180]: Nuovo testo giusta la cifra I dell’O del 20 dic. 2024, in vigore dal 1° feb. 2025 (RU 2025 21).
+[^181]: Nuovo testo giusta la cifra I dell’O del 10 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 573).
 [^182]: Nuovo testo giusta la cifra I dell’O del 20 dic. 2024, in vigore dal 1° feb. 2025 (RU 2025 21).
 [^183]: Nuovo testo giusta la cifra I dell’O del 20 dic. 2024, in vigore dal 1° feb. 2025 (RU 2025 21).
 [^184]: Nuovo testo giusta la cifra I dell’O del 20 dic. 2024, in vigore dal 1° feb. 2025 (RU 2025 21).
-[^185]: Nuovo testo giusta la cifra I dell’O del 10 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 573).
-[^186]: Nuovo testo giusta la cifra I dell’O del 20 dic. 2024, in vigore dal 1° feb. 2025 (RU 2025 21).
-[^187]: Introdotto dalla cifra I dell’O del 10 gen. 2018 (RU 2018 573). Nuovo testo giusta la cifra I dell’O del 20 dic. 2024, in vigore dal 1° feb. 2025 (RU 2025 21).
-[^188]: Introdotto dalla cifra I dell’O del 10 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 573).
-[^189]: Nuovo testo giusta la cifra I dell’O del 10 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 573).
+[^185]: Nuovo testo giusta la cifra I dell’O del 20 dic. 2024, in vigore dal 1° feb. 2025 (RU 2025 21).
+[^186]: Nuovo testo giusta la cifra I dell’O del 10 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 573).
+[^187]: Nuovo testo giusta la cifra I dell’O del 20 dic. 2024, in vigore dal 1° feb. 2025 (RU 2025 21).
+[^188]: Introdotto dalla cifra I dell’O del 10 gen. 2018 (RU 2018 573). Nuovo testo giusta la cifra I dell’O del 20 dic. 2024, in vigore dal 1° feb. 2025 (RU 2025 21).
+[^189]: Introdotto dalla cifra I dell’O del 10 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 573).
 [^190]: Nuovo testo giusta la cifra I dell’O del 10 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 573).
-[^191]: Nuovo testo giusta la cifra I dell’O del 20 dic. 2024, in vigore dal 1° feb. 2025 (RU 2025 21).
-[^192]: Nuovo testo giusta la cifra I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014 (RU 2013 3709).
-[^193]: Introdotta dalla cifra I dell’O del 20 dic. 2024, in vigore dal 1° feb. 2025 (RU 2025 21).
-[^194]: RS 814.91
-[^195]: Nuovo testo giusta la cifra I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014 (RU 2013 3709).
-[^196]: Nuova espr. giusta la cifra III n. 1 dell’O del 10 dic. 2021, in vigore dal 1° feb. 2022 (RU 2021 926). Di detta mod. é tenuto conto in tutto il presente testo.
-[^197]: Introdotto dalla cifra I dell’O del 23 ott. 2013, in vigore dal 1° mag. 2014 (RU 2013 3709).
-[^198]: Abrogato dalla cifra I dell’O del 20 dic. 2024, con effetto dal 1° feb. 2025 (RU 2025 21).
-[^199]: Introdotto dalla cifra I dell’O del 20 dic. 2024, in vigore dal 1° feb. 2025 (RU 2025 21).
-[^200]: Nuovo testo giusta la cifra I dell’O del 20 dic. 2024, in vigore dal 1° feb. 2025 (RU 2025 21).
-[^201]: Nuovo testo giusta la cifra I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014 (RU 2013 3709).
-[^202]: Nuovo testo giusta la cifra I dell’O del 10 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 573).
-[^203]: Nuovo testo giusta la cifra I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014 (RU 2013 3709).
-[^204]: Nuovo testo giusta la cifra I dell’O del 20 dic. 2024, in vigore dal 1° feb. 2025 (RU 2025 21).
-[^205]: Introdotto dalla cifra I dell’O del 20 dic. 2024, in vigore dal 1° feb. 2025 (RU 2025 21).
-[^206]: Nuovo testo giusta la cifra I dell’O del 23 ott. 2013, in vigore dal 1° mag. 2014 (RU 2013 3709).
-[^207]: Nuovo testo giusta la cifra I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014, il cpv. 2 lett. a e il cpv. 4 lett. a n. 3 entrano in vigore il 1° mag. 2014 (RU 2013 3709).
-[^208]: Introdotto dalla cifra I dell’O del 23 ott. 2013 (RU 2013 3709). Nuovo testo giusta la cifra I dell’O del 20 dic. 2024, in vigore dal 1° feb. 2025 (RU 2025 21).
-[^209]: Nuovo testo giusta la cifra I dell’O del 10 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 573).
+[^191]: Nuovo testo giusta la cifra I dell’O del 10 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 573).
+[^192]: Nuovo testo giusta la cifra I dell’O del 20 dic. 2024, in vigore dal 1° feb. 2025 (RU 2025 21).
+[^193]: Nuovo testo giusta la cifra I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014 (RU 2013 3709).
+[^194]: Introdotta dalla cifra I dell’O del 20 dic. 2024, in vigore dal 1° feb. 2025 (RU 2025 21).
+[^195]: RS 814.91
+[^196]: Nuovo testo giusta la cifra I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014 (RU 2013 3709).
+[^197]: Nuova espr. giusta la cifra III n. 1 dell’O del 10 dic. 2021, in vigore dal 1° feb. 2022 (RU 2021 926). Di detta mod. é tenuto conto in tutto il presente testo.
+[^198]: Introdotto dalla cifra I dell’O del 23 ott. 2013, in vigore dal 1° mag. 2014 (RU 2013 3709).
+[^199]: Abrogato dalla cifra I dell’O del 20 dic. 2024, con effetto dal 1° feb. 2025 (RU 2025 21).
+[^200]: Introdotto dalla cifra I dell’O del 20 dic. 2024, in vigore dal 1° feb. 2025 (RU 2025 21).
+[^201]: Nuovo testo giusta la cifra I dell’O del 20 dic. 2024, in vigore dal 1° feb. 2025 (RU 2025 21).
+[^202]: Nuovo testo giusta la cifra I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014 (RU 2013 3709).
+[^203]: Nuovo testo giusta la cifra I dell’O del 10 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 573).
+[^204]: Nuovo testo giusta la cifra I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014 (RU 2013 3709).
+[^205]: Nuovo testo giusta la cifra I dell’O del 20 dic. 2024, in vigore dal 1° feb. 2025 (RU 2025 21).
+[^206]: Introdotto dalla cifra I dell’O del 20 dic. 2024, in vigore dal 1° feb. 2025 (RU 2025 21).
+[^207]: Nuovo testo giusta la cifra I dell’O del 23 ott. 2013, in vigore dal 1° mag. 2014 (RU 2013 3709).
+[^208]: Nuovo testo giusta la cifra I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014, il cpv. 2 lett. a e il cpv. 4 lett. a n. 3 entrano in vigore il 1° mag. 2014 (RU 2013 3709).
+[^209]: Introdotto dalla cifra I dell’O del 23 ott. 2013 (RU 2013 3709). Nuovo testo giusta la cifra I dell’O del 20 dic. 2024, in vigore dal 1° feb. 2025 (RU 2025 21).
 [^210]: Nuovo testo giusta la cifra I dell’O del 10 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 573).
-[^211]: Nuovo testo giusta la cifra I dell’O del 20 dic. 2024, in vigore dal 1° feb. 2025 (RU 2025 21).
+[^211]: Nuovo testo giusta la cifra I dell’O del 10 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 573).
 [^212]: Nuovo testo giusta la cifra I dell’O del 20 dic. 2024, in vigore dal 1° feb. 2025 (RU 2025 21).
-[^213]: Introdotta dalla cifra I dell’O del 23 ott. 2013 (RU 2013 3709). Nuovo testo giusta la cifra I dell’O del 20 dic. 2024, in vigore dal 1° feb. 2025 (RU 2025 21).
-[^214]: Introdotta dalla cifra I dell’O del 20 dic. 2024, in vigore dal 1° gen. 2025 (RU 2025 21).
-[^215]: Introdotto dalla cifra I dell’O del 23 ott. 2013 (RU 2013 3709). Nuovo testo giusta la cifra I dell’O del 28 ott. 2015, in vigore dal 1° dic. 2015 (RU 2015 4245).
-[^216]: Nuovo testo giusta la cifra I dell’O del 10 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 573).
+[^213]: Nuovo testo giusta la cifra I dell’O del 20 dic. 2024, in vigore dal 1° feb. 2025 (RU 2025 21).
+[^214]: Introdotta dalla cifra I dell’O del 23 ott. 2013 (RU 2013 3709). Nuovo testo giusta la cifra I dell’O del 20 dic. 2024, in vigore dal 1° feb. 2025 (RU 2025 21).
+[^215]: Introdotta dalla cifra I dell’O del 20 dic. 2024, in vigore dal 1° gen. 2025 (RU 2025 21).
+[^216]: Introdotto dalla cifra I dell’O del 23 ott. 2013 (RU 2013 3709). Nuovo testo giusta la cifra I dell’O del 28 ott. 2015, in vigore dal 1° dic. 2015 (RU 2015 4245).
 [^217]: Nuovo testo giusta la cifra I dell’O del 10 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 573).
-[^218]: Nuovo testo giusta la cifra I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014 (RU 2013 3709).
-[^219]: Introdotto dalla cifra I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014 (RU 2013 3709).
+[^218]: Nuovo testo giusta la cifra I dell’O del 10 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 573).
+[^219]: Nuovo testo giusta la cifra I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014 (RU 2013 3709).
 [^220]: Introdotto dalla cifra I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014 (RU 2013 3709).
-[^221]: Nuovo testo giusta la cifra I dell’O del 10 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 573).
-[^222]: Nuova espr. giusta la cifra I dell’O del 10 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 573). Di detta mod. é tenuto conto in tutto il presente testo.
-[^223]: Nuovo testo giusta la cifra I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014 (RU 2013 3709).
-[^224]: Nuovo testo giusta la cifra I dell’O del 28 ott. 2015, in vigore dal 1° dic. 2015 (RU 2015 4245).
-[^225]: Nuovo testo giusta la cifra I dell’O del 10 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 573).
-[^226]: Nuovo testo giusta la cifra I dell’O del 28 ott. 2015, in vigore dal 1° dic. 2015 (RU 2015 4245).
-[^227]: Introdotto dalla cifra I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014 (RU 2013 3709).
-[^228]: Nuovo testo giusta la cifra I dell’O del 20 dic. 2024, in vigore dal 1° feb. 2025 (RU 2025 21).
-[^229]: RS 0.452
-[^230]: Nuovo testo giusta la cifra I dell’O dell’11 mar. 2011, in vigore dal 1° apr. 2011 (RU 2011 1071).
-[^231]: Possono essere richieste informazioni al servizio veterinario di confine presso gli aeroporti di Ginevra e Zurigo oppure all’UFV.
-[^232]: Nuovo testo giusta la cifra I dell’O del 10 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 573).
-[^233]: Introdotto dalla cifra I dell’O del 10 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 573).
-[^234]: Nuova espr. giusta la cifra I dell’O del 10 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 573). Di detta mod. é tenuto conto in tutto il presente testo.
-[^235]: RS 412.10
-[^236]: Introdotto dalla cifra I dell’O del 23 ott. 2013 (RU 2013 3709). Abrogato dalla cifra I dell’O del 10 gen. 2018, con effetto dal 1° mar. 2018 (RU 2018 573).
-[^237]: Nuovo testo giusta la cifra I dell’O del 10 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 573).
-[^238]: Introdotto dalla cifra I dell’O del 10 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 573).
-[^239]: Abrogato dalla cifra I dell’O del 23 ott. 2019, con effetto dal 1° gen. 2020 (RU 2019 3355).
-[^240]: Nuovo testo giusta la cifra I dell’O del 10 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 573).
-[^241]: Introdotto dalla cifra I dell’O del 10 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 573).
-[^242]: Nuovo testo giusta la cifra I dell’O del 20 dic. 2024, in vigore dal 1° feb. 2025 (RU 2025 21).
+[^221]: Introdotto dalla cifra I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014 (RU 2013 3709).
+[^222]: Nuovo testo giusta la cifra I dell’O del 10 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 573).
+[^223]: Nuova espr. giusta la cifra I dell’O del 10 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 573). Di detta mod. é tenuto conto in tutto il presente testo.
+[^224]: Nuovo testo giusta la cifra I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014 (RU 2013 3709).
+[^225]: Nuovo testo giusta la cifra I dell’O del 28 ott. 2015, in vigore dal 1° dic. 2015 (RU 2015 4245).
+[^226]: Nuovo testo giusta la cifra I dell’O del 10 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 573).
+[^227]: Nuovo testo giusta la cifra I dell’O del 28 ott. 2015, in vigore dal 1° dic. 2015 (RU 2015 4245).
+[^228]: Introdotto dalla cifra I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014 (RU 2013 3709).
+[^229]: Nuovo testo giusta la cifra I dell’O del 20 dic. 2024, in vigore dal 1° feb. 2025 (RU 2025 21).
+[^230]: RS 0.452
+[^231]: Nuovo testo giusta la cifra I dell’O dell’11 mar. 2011, in vigore dal 1° apr. 2011 (RU 2011 1071).
+[^232]: Possono essere richieste informazioni al servizio veterinario di confine presso gli aeroporti di Ginevra e Zurigo oppure all’UFV.
+[^233]: Nuovo testo giusta la cifra I dell’O del 10 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 573).
+[^234]: Introdotto dalla cifra I dell’O del 10 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 573).
+[^235]: Nuova espr. giusta la cifra I dell’O del 10 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 573). Di detta mod. é tenuto conto in tutto il presente testo.
+[^236]: RS 412.10
+[^237]: Introdotto dalla cifra I dell’O del 23 ott. 2013 (RU 2013 3709). Abrogato dalla cifra I dell’O del 10 gen. 2018, con effetto dal 1° mar. 2018 (RU 2018 573).
+[^238]: Nuovo testo giusta la cifra I dell’O del 10 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 573).
+[^239]: Introdotto dalla cifra I dell’O del 10 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 573).
+[^240]: Abrogato dalla cifra I dell’O del 23 ott. 2019, con effetto dal 1° gen. 2020 (RU 2019 3355).
+[^241]: Nuovo testo giusta la cifra I dell’O del 10 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 573).
+[^242]: Introdotto dalla cifra I dell’O del 10 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 573).
 [^243]: Nuovo testo giusta la cifra I dell’O del 20 dic. 2024, in vigore dal 1° feb. 2025 (RU 2025 21).
-[^244]: Introdotta dalla cifra I dell’O del 20 dic. 2024, in vigore dal 1° feb. 2025 (RU 2025 21).
-[^245]: Nuovo testo giusta la cifra I dell’O del 20 dic. 2024, in vigore dal 1° feb. 2025 (RU 2025 21).
+[^244]: Nuovo testo giusta la cifra I dell’O del 20 dic. 2024, in vigore dal 1° feb. 2025 (RU 2025 21).
+[^245]: Introdotta dalla cifra I dell’O del 20 dic. 2024, in vigore dal 1° feb. 2025 (RU 2025 21).
 [^246]: Nuovo testo giusta la cifra I dell’O del 20 dic. 2024, in vigore dal 1° feb. 2025 (RU 2025 21).
 [^247]: Nuovo testo giusta la cifra I dell’O del 20 dic. 2024, in vigore dal 1° feb. 2025 (RU 2025 21).
-[^248]: Introdotto dalla cifra I dell’O del 10 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 573).
-[^249]: La correzione del 27 nov. 2018 concerne soltanto il testo francese (RU 2018 4283).
-[^250]: Introdotto dalla cifra I dell’O del 20 dic. 2024, in vigore dal 1° feb. 2025 (RU 2025 21).
-[^251]: Introdotto dalla cifra I dell’O del 10 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 573).
+[^248]: Nuovo testo giusta la cifra I dell’O del 20 dic. 2024, in vigore dal 1° feb. 2025 (RU 2025 21).
+[^249]: Introdotto dalla cifra I dell’O del 10 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 573).
+[^250]: La correzione del 27 nov. 2018 concerne soltanto il testo francese (RU 2018 4283).
+[^251]: Introdotto dalla cifra I dell’O del 20 dic. 2024, in vigore dal 1° feb. 2025 (RU 2025 21).
 [^252]: Introdotto dalla cifra I dell’O del 10 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 573).
-[^253]: Nuovo testo giusta la cifra I dell’O del 20 dic. 2024, in vigore dal 1° feb. 2025 (RU 2025 21).
-[^254]: Originario prima dell’art. 180. Nuovo testo giusta la cifra I dell’O del 10 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 573).
-[^255]: Introdotto dalla cifra I dell’O del 10 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 573).
-[^256]: Nuova espr. giusta la cifra I dell’O del 10 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 573). Di detta mod. é tenuto conto in tutto il presente testo.
-[^257]: Abrogati dalla cifra I dell’O del 10 gen. 2018, con effetto dal 1° mar. 2018 (RU 2018 573).
-[^258]: Originaria Sez. 4.
-[^259]: Nuovo testo giusta la cifra I dell’O del 10 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 573).
-[^260]: [RU 2005 5493, 2006 4807 4809, 2007 561 all. 2 n. 2 2711 cifra II n. 1, 2008 5169, 2011 2699 all. 8 cifra II n. 2 5453 all. 2 cifra II n. 2, 2013 3041 cifra I n. 8, 2014 1691 all. 3 cifra II n. 6, 2015 3629 5201 all. cifra II n. 3. RU 2017 411 art. 62]. Vedi ora la l’O del 16 dic. 2016 (RS 817.190).
-[^261]: Nuovo testo giusta la cifra I dell’O del 10 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 573).
+[^253]: Introdotto dalla cifra I dell’O del 10 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 573).
+[^254]: Nuovo testo giusta la cifra I dell’O del 20 dic. 2024, in vigore dal 1° feb. 2025 (RU 2025 21).
+[^255]: Originario prima dell’art. 180. Nuovo testo giusta la cifra I dell’O del 10 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 573).
+[^256]: Introdotto dalla cifra I dell’O del 10 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 573).
+[^257]: Nuova espr. giusta la cifra I dell’O del 10 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 573). Di detta mod. é tenuto conto in tutto il presente testo.
+[^258]: Abrogati dalla cifra I dell’O del 10 gen. 2018, con effetto dal 1° mar. 2018 (RU 2018 573).
+[^259]: Originaria Sez. 4.
+[^260]: Nuovo testo giusta la cifra I dell’O del 10 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 573).
+[^261]: [RU 2005 5493, 2006 4807 4809, 2007 561 all. 2 n. 2 2711 cifra II n. 1, 2008 5169, 2011 2699 all. 8 cifra II n. 2 5453 all. 2 cifra II n. 2, 2013 3041 cifra I n. 8, 2014 1691 all. 3 cifra II n. 6, 2015 3629 5201 all. cifra II n. 3. RU 2017 411 art. 62]. Vedi ora la l’O del 16 dic. 2016 (RS 817.190).
 [^262]: Nuovo testo giusta la cifra I dell’O del 10 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 573).
 [^263]: Nuovo testo giusta la cifra I dell’O del 10 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 573).
-[^264]: Correzione del 20 mar. 2018 (RU 2018 1171).
-[^265]: Introdotta dalla cifra I dell’O del 20 dic. 2024, in vigore dal 1° feb. 2025 (RU 2025 21).
-[^266]: Nuovo testo giusta la cifra I dell’O del 10 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 573).
+[^264]: Nuovo testo giusta la cifra I dell’O del 10 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 573).
+[^265]: Correzione del 20 mar. 2018 (RU 2018 1171).
+[^266]: Introdotta dalla cifra I dell’O del 20 dic. 2024, in vigore dal 1° feb. 2025 (RU 2025 21).
 [^267]: Nuovo testo giusta la cifra I dell’O del 10 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 573).
 [^268]: Nuovo testo giusta la cifra I dell’O del 10 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 573).
 [^269]: Nuovo testo giusta la cifra I dell’O del 10 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 573).
-[^270]: Nuovo testo giusta la cifra I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014 (RU 2013 3709).
-[^271]: Nuovo testo giusta la cifra I dell’O del 10 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 573).
-[^272]: Nuovo testo giusta la cifra I dell’O del 20 dic. 2024, in vigore dal 1° feb. 2025 (RU 2025 21).
-[^273]: RS 412.10
-[^274]: Nuovo testo giusta la cifra I dell’O del 20 dic. 2024, in vigore dal 1° feb. 2025 (RU 2025 21).
-[^275]: RS 412.10
-[^276]: [RU 1986 1511. RU 2008 4303 art. 70]. Vedi ora l’O del 5 set. 2008 concernente le formazioni per la detenzione e il trattamento degli animali (RS 455.109.1).
-[^277]: Art. 75 cpv. 2 dell’O del 27 mag. 1981 sulla protezione degli animali (RU 1981 572).
-[^278]: Correzione del 4 set. 2018 (RU 2018 3151).
-[^279]: RS 412.10
-[^280]: Correzione del 4 set. 2018 (RU 2018 3151).
-[^281]: Nuovo testo giusta la cifra I dell’O del 20 dic. 2024, in vigore dal 1° feb. 2025 (RU 2025 21).
-[^282]: Introdotta dalla cifra I dell’O del 20 dic. 2024, in vigore dal 1° feb. 2025 (RU 2025 21).
-[^283]: La norma menzionata può essere consultata gratuitamente od ottenuta a pagamento presso lʼAssociazione svizzera di normalizzazione (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch .
-[^284]: La norma menzionata può essere consultata gratuitamente all’indirizzo seguente: https://alice.ch/it/ > Qualità > Il label di qualità eduQua.
-[^285]: RS 946.512
-[^286]: RS 916.472
-[^287]: Nuovo testo giusta la cifra I dell’O del 10 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 573).
-[^288]: Nuovo testo giusta la cifra I dell’O del 20 dic. 2024, in vigore dal 1° feb. 2025 (RU 2025 21).
-[^289]: Nuovo testo giusta la cifra I dell’O del 20 dic. 2024, in vigore dal 1° gen. 2025 (RU 2025 21).
-[^290]: Nuovo testo giusta la cifra I dell’O del 10 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 573).
-[^291]: Introdotto dalla cifra I dell’O del 20 dic. 2024, in vigore dal 1° feb. 2025 (RU 2025 21).
-[^292]: Nuovo testo giusta la cifra I dell’O del 20 dic. 2024, in vigore dal 1° feb. 2025 (RU 2025 21).
-[^293]: Introdotto dalla cifra I dell’O del 10 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 573).
-[^294]: RS 412.10
-[^295]: RS 414.20
-[^296]: L’elenco delle autorità competenti è disponibile su: www.sbfi.admin.ch > Formazione > Riconoscimento dei diplomi esteri.
-[^297]: RS 0.142.112.681
-[^298]: RS 0.632.31
-[^299]: RS 935.01
-[^300]: Nuovo testo giusta la cifra I dell’O del 10 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 573).
-[^301]: Nuovo testo giusta la cifra I dell’O del 20 dic. 2024, in vigore dal 1° feb. 2025 (RU 2025 21).
+[^270]: Nuovo testo giusta la cifra I dell’O del 10 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 573).
+[^271]: Nuovo testo giusta la cifra I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014 (RU 2013 3709).
+[^272]: Nuovo testo giusta la cifra I dell’O del 10 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 573).
+[^273]: Nuovo testo giusta la cifra I dell’O del 20 dic. 2024, in vigore dal 1° feb. 2025 (RU 2025 21).
+[^274]: RS 412.10
+[^275]: Nuovo testo giusta la cifra I dell’O del 20 dic. 2024, in vigore dal 1° feb. 2025 (RU 2025 21).
+[^276]: RS 412.10
+[^277]: [RU 1986 1511. RU 2008 4303 art. 70]. Vedi ora l’O del 5 set. 2008 concernente le formazioni per la detenzione e il trattamento degli animali (RS 455.109.1).
+[^278]: Art. 75 cpv. 2 dell’O del 27 mag. 1981 sulla protezione degli animali (RU 1981 572).
+[^279]: Correzione del 4 set. 2018 (RU 2018 3151).
+[^280]: RS 412.10
+[^281]: Correzione del 4 set. 2018 (RU 2018 3151).
+[^282]: Nuovo testo giusta la cifra I dell’O del 20 dic. 2024, in vigore dal 1° feb. 2025 (RU 2025 21).
+[^283]: Introdotta dalla cifra I dell’O del 20 dic. 2024, in vigore dal 1° feb. 2025 (RU 2025 21).
+[^284]: La norma menzionata può essere consultata gratuitamente od ottenuta a pagamento presso lʼAssociazione svizzera di normalizzazione (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch .
+[^285]: La norma menzionata può essere consultata gratuitamente all’indirizzo seguente: https://alice.ch/it/ > Qualità > Il label di qualità eduQua.
+[^286]: RS 946.512
+[^287]: RS 916.472
+[^288]: Nuovo testo giusta la cifra I dell’O del 10 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 573).
+[^289]: Nuovo testo giusta la cifra I dell’O del 20 dic. 2024, in vigore dal 1° feb. 2025 (RU 2025 21).
+[^290]: Nuovo testo giusta la cifra I dell’O del 20 dic. 2024, in vigore dal 1° gen. 2025 (RU 2025 21).
+[^291]: Nuovo testo giusta la cifra I dell’O del 10 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 573).
+[^292]: Introdotto dalla cifra I dell’O del 20 dic. 2024, in vigore dal 1° feb. 2025 (RU 2025 21).
+[^293]: Nuovo testo giusta la cifra I dell’O del 20 dic. 2024, in vigore dal 1° feb. 2025 (RU 2025 21).
+[^294]: Introdotto dalla cifra I dell’O del 10 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 573).
+[^295]: RS 412.10
+[^296]: RS 414.20
+[^297]: L’elenco delle autorità competenti è disponibile su: www.sbfi.admin.ch > Formazione > Riconoscimento dei diplomi esteri.
+[^298]: RS 0.142.112.681
+[^299]: RS 0.632.31
+[^300]: RS 935.01
+[^301]: Nuovo testo giusta la cifra I dell’O del 10 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 573).
 [^302]: Nuovo testo giusta la cifra I dell’O del 20 dic. 2024, in vigore dal 1° feb. 2025 (RU 2025 21).
-[^303]: Introdotto dalla cifra I dell’O del 20 dic. 2024, in vigore dal 1° feb. 2025 (RU 2025 21).
-[^304]: Abrogati dalla cifra I dell’O del 20 dic. 2024, con effetto dal 1° feb. 2025 (RU 2025 21).
-[^305]: Introdotto dalla cifra I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014 (RU 2013 3709).
-[^306]: Nuovo testo giusta la cifra I dell’O del 20 dic. 2024, in vigore dal 1° feb. 2025 (RU 2025 21).
-[^307]: Introdotta dalla cifra I dell’O del 10 gen. 2018 (RU 2018 573). Nuovo testo giusta la cifra I dell’O del 20 dic. 2024, in vigore dal 1° feb. 2025 (RU 2025 21).
-[^308]: Nuovo testo giusta la cifra I dell’O del 20 dic. 2024, in vigore dal 1° feb. 2025 (RU 2025 21).
+[^303]: Nuovo testo giusta la cifra I dell’O del 20 dic. 2024, in vigore dal 1° feb. 2025 (RU 2025 21).
+[^304]: Introdotto dalla cifra I dell’O del 20 dic. 2024, in vigore dal 1° feb. 2025 (RU 2025 21).
+[^305]: Abrogati dalla cifra I dell’O del 20 dic. 2024, con effetto dal 1° feb. 2025 (RU 2025 21).
+[^306]: Introdotto dalla cifra I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014 (RU 2013 3709).
+[^307]: Nuovo testo giusta la cifra I dell’O del 20 dic. 2024, in vigore dal 1° feb. 2025 (RU 2025 21).
+[^308]: Introdotta dalla cifra I dell’O del 10 gen. 2018 (RU 2018 573). Nuovo testo giusta la cifra I dell’O del 20 dic. 2024, in vigore dal 1° feb. 2025 (RU 2025 21).
 [^309]: Nuovo testo giusta la cifra I dell’O del 20 dic. 2024, in vigore dal 1° feb. 2025 (RU 2025 21).
-[^310]: La correzione del 14 lug. 2020 concerne soltanto il testo francese (RU 2020 2905).
-[^311]: Nuovo testo giusta l’all. 4 cifra II n. 1 dell’O del 27 apr. 2022 concernente i sistemi d’informazione dell’USAV per la filiera agroalimentare, in vigore dal 1° giu. 2022 (RU 2022 272).
-[^312]: Abrogati dalla cifra I dell’O del 10 gen. 2018, con effetto dal 1° mar. 2018 (RU 2018 573).
-[^313]: Introdotto dalla cifra I dell’O del 23 ott. 2013 (RU 2013 3709). Abrogato dalla cifra I dell’O del 10 gen. 2018, con effetto dal 1° mar. 2018 (RU 2018 573).
-[^314]: Introdotto dalla cifra I dell’O del 10 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 573).
-[^315]: RS 916.402
-[^316]: Nuovo testo giusta l’all. 2 cifra II n. 2 dell’O del 16 nov. 2011 concernente la formazione, il perfezionamento e l’aggiornamento delle persone impiegate nel settore veterinario pubblico, in vigore dal 1° gen. 2012 (RU 2011 5803).
-[^317]: Introdotto dall’art. 26 dell’O del 29 ott. 2008 concernente il Sistema d’informazione per il Servizio veterinario pubblico (RU 2008 5589). Nuovo testo giusta la cifra I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014 (RU 2013 3709).
-[^318]: Nuovo testo giusta l’all. 3 cifra II n. 2 dell’O del 6 giu. 2014 concernente i sistemi dʼinformazione per il servizio veterinario pubblico, in vigore dal 1° lug. 2014 (RU 2014 1691).
-[^319]: Introdotto dalla cifra I dell’O del 20 ott. 2010, in vigore dal 1° gen. 2011 (RU 2010 5001).
-[^320]: Nuovo testo giusta l’all. 2 n. 1 dell’O del 26 ott. 2011 sul coordinamento dei controlli, in vigore dal 1° gen. 2012 (RU 2011 5297).
-[^321]: RS 817.032
-[^322]: Nuovo testo giusta l’all. 4 n. 2 dell’O del 27 mag. 2020 sul piano di controllo nazionale pluriennale della filiera agroalimentare e degli oggetti d’uso, in vigore dal 1° lug. 2020 (RU 2020 2441).
-[^323]: Abrogati dall’all. 4 n. 2 dell’O del 27 mag. 2020 sul piano di controllo nazionale pluriennale della filiera agroalimentare e degli oggetti d’uso, con effetto dal 1° lug. 2020 (RU 2020 2441).
-[^324]: Nuovo testo giusta la cifra I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014 (RU 2013 3709).
-[^325]: Nuovo testo giusta la cifra I dell’O del 10 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 573).
+[^310]: Nuovo testo giusta la cifra I dell’O del 20 dic. 2024, in vigore dal 1° feb. 2025 (RU 2025 21).
+[^311]: La correzione del 14 lug. 2020 concerne soltanto il testo francese (RU 2020 2905).
+[^312]: Nuovo testo giusta l’all. 4 cifra II n. 1 dell’O del 27 apr. 2022 concernente i sistemi d’informazione dell’USAV per la filiera agroalimentare, in vigore dal 1° giu. 2022 (RU 2022 272).
+[^313]: Abrogati dalla cifra I dell’O del 10 gen. 2018, con effetto dal 1° mar. 2018 (RU 2018 573).
+[^314]: Introdotto dalla cifra I dell’O del 23 ott. 2013 (RU 2013 3709). Abrogato dalla cifra I dell’O del 10 gen. 2018, con effetto dal 1° mar. 2018 (RU 2018 573).
+[^315]: Introdotto dalla cifra I dell’O del 10 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 573).
+[^316]: RS 916.402
+[^317]: Nuovo testo giusta l’all. 2 cifra II n. 2 dell’O del 16 nov. 2011 concernente la formazione, il perfezionamento e l’aggiornamento delle persone impiegate nel settore veterinario pubblico, in vigore dal 1° gen. 2012 (RU 2011 5803).
+[^318]: Introdotto dall’art. 26 dell’O del 29 ott. 2008 concernente il Sistema d’informazione per il Servizio veterinario pubblico (RU 2008 5589). Nuovo testo giusta la cifra I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014 (RU 2013 3709).
+[^319]: Nuovo testo giusta l’all. 3 cifra II n. 2 dell’O del 6 giu. 2014 concernente i sistemi dʼinformazione per il servizio veterinario pubblico, in vigore dal 1° lug. 2014 (RU 2014 1691).
+[^320]: Introdotto dalla cifra I dell’O del 20 ott. 2010, in vigore dal 1° gen. 2011 (RU 2010 5001).
+[^321]: Nuovo testo giusta l’all. 2 n. 1 dell’O del 26 ott. 2011 sul coordinamento dei controlli, in vigore dal 1° gen. 2012 (RU 2011 5297).
+[^322]: RS 817.032
+[^323]: Nuovo testo giusta l’all. 4 n. 2 dell’O del 27 mag. 2020 sul piano di controllo nazionale pluriennale della filiera agroalimentare e degli oggetti d’uso, in vigore dal 1° lug. 2020 (RU 2020 2441).
+[^324]: Abrogati dall’all. 4 n. 2 dell’O del 27 mag. 2020 sul piano di controllo nazionale pluriennale della filiera agroalimentare e degli oggetti d’uso, con effetto dal 1° lug. 2020 (RU 2020 2441).
+[^325]: Nuovo testo giusta la cifra I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014 (RU 2013 3709).
 [^326]: Nuovo testo giusta la cifra I dell’O del 10 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 573).
-[^327]: RU 2001 2063
-[^328]: Nuovo testo giusta la cifra I dell’O del 14 gen. 2009, in vigore dal 1° mar. 2009 (RU 2009 565).
-[^329]: Abrogato dalla cifra I dell’O del 23 nov. 2016, con effetto dal 1° gen. 2017 (RU 2016 4871).
-[^330]: Introdotto dalla cifra I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014 (RU 2013 3709).
-[^331]: Introdotto dalla cifra I dell’O del 10 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 573).
-[^332]: Introdotto dalla cifra I dell’O del 20 dic. 2024, in vigore dal 1° feb. 2025 (RU 2025 21).
+[^327]: Nuovo testo giusta la cifra I dell’O del 10 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 573).
+[^328]: RU 2001 2063
+[^329]: Nuovo testo giusta la cifra I dell’O del 14 gen. 2009, in vigore dal 1° mar. 2009 (RU 2009 565).
+[^330]: Abrogato dalla cifra I dell’O del 23 nov. 2016, con effetto dal 1° gen. 2017 (RU 2016 4871).
+[^331]: Introdotto dalla cifra I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014 (RU 2013 3709).
+[^332]: Introdotto dalla cifra I dell’O del 10 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 573).
 [^333]: Introdotto dalla cifra I dell’O del 20 dic. 2024, in vigore dal 1° feb. 2025 (RU 2025 21).
-[^334]: Nuova espr. giusta la cifra I dell’O del 10 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 573). Di detta mod. é tenuto conto in tutto il presente testo.
-[^335]: Varanus albigularis, V. exanthematicus, V. giganteus, V. gouldii, V. griseus, V. nesterovi, V. panoptes, V. rosenbergi, V. spenceri, V. varius, V. yemenensis.
-[^336]: Varanus caerulivirens, V. cerambonensis, V. doreanus, V. dumerilii, V. finschi, V. indicus, V. jobiensis, V. juxtindicus, V. macraei, V. melinus, V. obor, V. rudicollis, V. salvadorii, V. spinulosus, V. yuwonoi.
-[^337]: Varanus bangonorum, V. cumingi, V. dalubhasa, V. marmoratus, V. niloticus, V. nuchalis, V. ornatus, V. palawanensis, V. rasmusseni, V. salvator, V. togianus.
-[^338]: Epicrates angulifer, Liasis olivaceus, L. oenpelliensis, L. papuanus, Morelia amethistina, M. boeleni, Python molurus, P. natalensis, P. reticulatus, P. sebae.
-[^339]: Bitis peringueyi, B. schneideri, Cerastes spp., Crotalus cerastes, Eristicophis macmahoni, Pseudocerastes persicus.
-[^340]: Alligator spp., Caiman spp., Crocodylus spp., Gavialis spp., Mecistops spp., Melanosuchus spp., Osteolaemus spp., Paleosuchus spp., Tomistoma spp.
-[^341]: [RU 1981 572; 1986 1408; 1991 2349; 1997 1121; 1998 2303; 2001 1337 all. n. 1 2063; 2006 1427, 5217 all. n. 2; 2007 1847 all. 3 n. 1]
-[^342]: Le mod. possono essere consultate alla RU 2008 2985.
+[^334]: Introdotto dalla cifra I dell’O del 20 dic. 2024, in vigore dal 1° feb. 2025 (RU 2025 21).
+[^335]: Nuova espr. giusta la cifra I dell’O del 10 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 573). Di detta mod. é tenuto conto in tutto il presente testo.
+[^336]: Varanus albigularis, V. exanthematicus, V. giganteus, V. gouldii, V. griseus, V. nesterovi, V. panoptes, V. rosenbergi, V. spenceri, V. varius, V. yemenensis.
+[^337]: Varanus caerulivirens, V. cerambonensis, V. doreanus, V. dumerilii, V. finschi, V. indicus, V. jobiensis, V. juxtindicus, V. macraei, V. melinus, V. obor, V. rudicollis, V. salvadorii, V. spinulosus, V. yuwonoi.
+[^338]: Varanus bangonorum, V. cumingi, V. dalubhasa, V. marmoratus, V. niloticus, V. nuchalis, V. ornatus, V. palawanensis, V. rasmusseni, V. salvator, V. togianus.
+[^339]: Epicrates angulifer, Liasis olivaceus, L. oenpelliensis, L. papuanus, Morelia amethistina, M. boeleni, Python molurus, P. natalensis, P. reticulatus, P. sebae.
+[^340]: Bitis peringueyi, B. schneideri, Cerastes spp., Crotalus cerastes, Eristicophis macmahoni, Pseudocerastes persicus.
+[^341]: Alligator spp., Caiman spp., Crocodylus spp., Gavialis spp., Mecistops spp., Melanosuchus spp., Osteolaemus spp., Paleosuchus spp., Tomistoma spp.
+[^342]: [RU 1981 572; 1986 1408; 1991 2349; 1997 1121; 1998 2303; 2001 1337 all. n. 1 2063; 2006 1427, 5217 all. n. 2; 2007 1847 all. 3 n. 1]
+[^343]: Le mod. possono essere consultate alla RU 2008 2985.
