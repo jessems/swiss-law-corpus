@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2013/786"
 title: "Lescha federala dals 14 da december 2012 davart la promoziun da la perscrutaziun e da l'innovaziun (LPPI)"
 short: "LPPI"
 lang: "rm"
-version: "2023-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/786/20230701/rm/xml/fedlex-data-admin-ch-eli-cc-2013-786-20230701-rm-xml-12.xml"
+version: "2026-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/786/20260201/rm/xml/fedlex-data-admin-ch-eli-cc-2013-786-20260201-rm-xml-1.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Lescha federala<br>davart la promoziun da la perscrutaziun e da l’innovaziun
 
 (LPPI)
 
-dals 14 da december 2012 (versiun dal 1. da fanadur 2023)
+dals 14 da december 2012 (versiun dal 1. da favrer 2026)
 
 L’Assamblea federala da la Confederaziun svizra,
 
@@ -212,7 +212,9 @@ Ellas utiliseschan las contribuziuns federalas en spezial per ils suandants inte
 
 <sup>6</sup> Ellas pon sustegnair collecziuns da datas, sistems da documentaziun, revistas scientificas, ediziuns u chaussas sumegliantas che servan sco infrastructuras da perscrutaziun a sviluppar champs spezialisads en Svizra e che na pertutgan betg la cumpetenza da promoziun dal FNS u dals instituts da la perscrutaziun en scolas autas u che na vegnan betg sustegnidas directamain da la Confederaziun.
 
-<sup>7</sup> Il SEFRI fa periodicamain ina cunvegna da prestaziun cun las Academias svizras da las scienzas, e quai sin basa dals conclus finanzials da l’Assamblea federala. En questa cunvegna po il SEFRI incaricar ellas e las singulas instituziuns tenor l’alinea 4 litera a cifra 2 da far evaluaziuns, da realisar projects scientifics, da manar instituziuns tenor l’alinea 6 e da liquidar ulteriuras incumbensas spezialas en il rom da lur incumbensas e cumpetenzas tenor ils alineas 2–6.[^19]
+<sup>6bis</sup> Per garantir la cuntinuitad da lur promoziun da la perscrutaziun pon las Academias svizras da las scienzas duvrar ina part da las contribuziuns da la Confederaziun per furmar agen chapital en furma da reservas. L’onn da gestiun respectiv na dastgan las reservas betg surpassar 10 pertschient da la contribuziun federala annuala respectiva a las Academias svizras da las scienzas.[^19]
+
+<sup>7</sup> Il SEFRI fa periodicamain ina cunvegna da prestaziun cun las Academias svizras da las scienzas, e quai sin basa dals conclus finanzials da l’Assamblea federala. En questa cunvegna po il SEFRI incaricar ellas e las singulas instituziuns tenor l’alinea 4 litera a cifra 2 da far evaluaziuns, da realisar projects scientifics, da manar instituziuns tenor l’alinea 6 e da liquidar ulteriuras incumbensas spezialas en il rom da lur incumbensas e cumpetenzas tenor ils alineas 2–6.[^20]
 
 ###### Art. 12 Integritad scientifica e buna pratica scientifica; sancziuns
 
@@ -231,11 +233,11 @@ En lur reglaments prevesan ellas sancziuns da dretg administrativ en cas da cunt
 
 <sup>4</sup> Ellas pon infurmar l’instituziun patruna davart cuntravenziuns e sancziuns.
 
-<sup>5</sup> Acts chastiabels en il sectur da la promoziun da la perscrutaziun tenor l’artitgel 37 u 38 da la Lescha da subvenziuns dals 5 d’october 1990[^20] vegnan chastiads tenor las disposiziuns da la Lescha federala dals 22 da mars 1974[^21] davart il dretg penal administrativ tras il SEFRI.
+<sup>5</sup> Acts chastiabels en il sectur da la promoziun da la perscrutaziun tenor l’artitgel 37 u 38 da la Lescha da subvenziuns dals 5 d’october 1990[^21] vegnan chastiads tenor las disposiziuns da la Lescha federala dals 22 da mars 1974[^22] davart il dretg penal administrativ tras il SEFRI.
 
 ###### Art. 13 Procedura e protecziun giuridica
 
-<sup>1</sup> Las instituziuns da promoziun da la perscrutaziun reglan lur proceduras per disposiziuns davart contribuziuns. Quellas ston correspunder a las pretensiuns tenor ils artitgels 10 e 26–38 da la Lescha federala dals 20 da december 1968[^22] davart la procedura administrativa (PA).
+<sup>1</sup> Las instituziuns da promoziun da la perscrutaziun reglan lur proceduras per disposiziuns davart contribuziuns. Quellas ston correspunder a las pretensiuns tenor ils artitgels 10 e 26–38 da la Lescha federala dals 20 da december 1968[^23] davart la procedura administrativa (PA).
 
 <sup>2</sup> Per communitgar disposiziuns a petents a l’exteriur en cas da promoziuns transcunfinalas è applitgabel l’artitgel 11*b* PA.
 
@@ -291,7 +293,7 @@ La contribuziun federala importa:
 
 ###### Art. 16 Perscrutaziun da l’administraziun federala
 
-<sup>1</sup> La perscrutaziun da l’administraziun è la perscrutaziun che vegn iniziada da l’administraziun federala; ses resultats vegnan duvrads da l’administraziun federala per ademplir sias incumbensas.[^23]
+<sup>1</sup> La perscrutaziun da l’administraziun è la perscrutaziun che vegn iniziada da l’administraziun federala; ses resultats vegnan duvrads da l’administraziun federala per ademplir sias incumbensas.[^24]
 
 <sup>2</sup>
 
@@ -300,15 +302,15 @@ La perscrutaziun da l’administraziun po cumpigliar las suandantas mesiras:
 - a. conceder incaricas da perscrutaziun (perscrutaziun per incumbensa);
 - b. manar agens instituts federals da perscrutaziun;
 - c. realisar agens programs da perscrutaziun, en spezial en collavuraziun cun instituts da la perscrutaziun en scolas autas, instituziuns da promoziun da la perscrutaziun, la Innosuisse u ulteriuras organisaziuns da promoziun;
-- d. surdar contribuziuns ad instituts da la perscrutaziun en scolas autas per realisar programs da perscrutaziun.[^24]
+- d. surdar contribuziuns ad instituts da la perscrutaziun en scolas autas per realisar programs da perscrutaziun.[^25]
 
-<sup>3</sup> Las instituziuns da perscrutaziun da l’administraziun che n’èn betg instituts federals da perscrutaziun, che ston però realisar agens projects da perscrutaziun sco cumplettaziun da las mesiras tenor l’alinea 2 per ademplir lur incumbensas en moda cunvegnenta, pon suttametter per quest intent a la Innosuisse[^25] sco er ad autras organisaziuns naziunalas ed internaziunalas da promoziun, la dumonda da survegnir meds finanzials u da pudair sa participar a programs.[^26]
+<sup>3</sup> Las instituziuns da perscrutaziun da l’administraziun che n’èn betg instituts federals da perscrutaziun, che ston però realisar agens projects da perscrutaziun sco cumplettaziun da las mesiras tenor l’alinea 2 per ademplir lur incumbensas en moda cunvegnenta, pon suttametter per quest intent a la Innosuisse[^26] sco er ad autras organisaziuns naziunalas ed internaziunalas da promoziun, la dumonda da survegnir meds finanzials u da pudair sa participar a programs.[^27]
 
 <sup>4</sup> La perscrutaziun da l’administraziun è suttamessa als princips tenor l’artitgel 6 alineas 1 literas a e c sco er 3 e 4.
 
 <sup>5</sup> Per la perscrutaziun da l’administraziun èn cumpetents ils departaments en lur champ d’incumbensas respectiv.
 
-<sup>6</sup> En cas da mesiras tenor l’alinea 2 literas c e d pajan las unitads administrativas cumpetentas contribuziuns per indemnisar ils custs da perscrutaziun indirects (*overhead*). Il Cussegl federal regla ils princips per calcular las contribuziuns.[^27]
+<sup>6</sup> En cas da mesiras tenor l’alinea 2 literas c e d pajan las unitads administrativas cumpetentas contribuziuns per indemnisar ils custs da perscrutaziun indirects (*overhead*). Il Cussegl federal regla ils princips per calcular las contribuziuns.[^28]
 
 <sup>7</sup> Las disposiziuns davart la finanziaziun tenor la 8. secziun na vegnan betg applitgadas per la perscrutaziun da l’administraziun.
 
@@ -324,7 +326,7 @@ La perscrutaziun da l’administraziun po cumpigliar las suandantas mesiras:
 
 <sup>5</sup> Sche las mesiras tenor ils alineas 1 e 2 tangheschan incumbensas d’auters organs da perscrutaziun, da la Conferenza universitara svizra u dal Cussegl da las Scolas politecnicas federalas, ston quellas vegnir tadladas ordavant.
 
-<sup>6</sup> Ils instituts federals da perscrutaziun pon suttametter a la Innosuisse sco er ad autras organisaziuns naziunalas ed internaziunalas da promoziun la dumonda da survegnir meds finanzials u da pudair sa participar a programs da talas organisaziuns.[^28]
+<sup>6</sup> Ils instituts federals da perscrutaziun pon suttametter a la Innosuisse sco er ad autras organisaziuns naziunalas ed internaziunalas da promoziun la dumonda da survegnir meds finanzials u da pudair sa participar a programs da talas organisaziuns.[^29]
 
 ## 4. secziun Promoziun da l’innovaziun
 
@@ -336,11 +338,11 @@ La perscrutaziun da l’administraziun po cumpigliar las suandantas mesiras:
 
 Ultra da quai po ella sustegnair:
 
-- a.[^29] mesiras per sviluppar e per rinforzar interpresas che sa basan sin la scienza;
+- a.[^30] mesiras per sviluppar e per rinforzar interpresas che sa basan sin la scienza;
 - b. mesiras per fundar u per constituir interpresas che sa basan sin la scienza;
-- b<sup>bis</sup>.[^30] mesiras per promover persunas fitg qualifitgadas en il sectur da l’innovaziun;
+- b<sup>bis</sup>.[^31] mesiras per promover persunas fitg qualifitgadas en il sectur da l’innovaziun;
 - c. l’utilisaziun da la savida ed il transfer da savida e da tecnologia tranter las scolas autas, l’economia e la societad;
-- d.[^31] l’infurmaziun davart las pussaivladads da promoziun sin plaun naziunal ed internaziunal.
+- d.[^32] l’infurmaziun davart las pussaivladads da promoziun sin plaun naziunal ed internaziunal.
 
 <sup>3</sup> Ella elavura la basa per promover l’innovaziun.
 
@@ -348,18 +350,18 @@ Ultra da quai po ella sustegnair:
 
 ###### Art. 19 Promoziun da projects d’innovaziun
 
-<sup>1</sup> Sco organ da promoziun da la Confederaziun per l’innovaziun che sa basa sin la scienza tenor la Lescha Innosuisse dals 17 da zercladur 2016[^32] po la Innosuisse promover projects d’innovaziun che vegnan realisads tras instituts da la perscrutaziun en scolas autas u tras instituts da perscrutaziun betg commerzials ordaifer il sectur da las scolas autas (partenaris da perscrutaziun) ensemen cun partenaris privats u publics, che procuran per l’utilisaziun (partenaris da realisaziun).[^33]
+<sup>1</sup> Sco organ da promoziun da la Confederaziun per l’innovaziun che sa basa sin la scienza tenor la Lescha Innosuisse dals 17 da zercladur 2016[^33] po la Innosuisse promover projects d’innovaziun che vegnan realisads tras instituts da la perscrutaziun en scolas autas u tras instituts da perscrutaziun betg commerzials ordaifer il sectur da las scolas autas (partenaris da perscrutaziun) ensemen cun partenaris privats u publics, che procuran per l’utilisaziun (partenaris da realisaziun).[^34]
 
-<sup>1bis</sup> La contribuziun da la Innosuisse serva a cuvrir ils custs directs dals projects dals partenaris da perscrutaziun. En sia ordinaziun da contribuziuns po la Innosuisse prevair ch’i vegnian pajadas contribuziuns er als partenaris da realisaziun, sche quai vegn premess per ina collavuraziun internaziunala en il sectur da l’innovaziun che sa basa sin la scienza.[^34]
+<sup>1bis</sup> La contribuziun da la Innosuisse serva a cuvrir ils custs directs dals projects dals partenaris da perscrutaziun. En sia ordinaziun da contribuziuns po la Innosuisse prevair ch’i vegnian pajadas contribuziuns er als partenaris da realisaziun, sche quai vegn premess per ina collavuraziun internaziunala en il sectur da l’innovaziun che sa basa sin la scienza.[^35]
 
 <sup>2</sup>
 
 Contribuziuns vegnan mo concedidas, sche las suandantas premissas èn ademplidas:
 
-- a.[^35] ...
+- a.[^36] ...
 - b. ina realisaziun efficazia dals resultats da perscrutaziun a favur da l’economia e da la societad po vegnir spetgada;
 - c. il project na po probablamain betg vegnir realisà senza la promoziun tras la Confederaziun;
-- d.[^36] ils partenaris da realisaziun sa participeschan al project cun atgnas prestaziuns u cun prestaziuns als partenaris da perscrutaziun, e quai en la dimensiun da 40–60 pertschient dals custs totals dal project;
+- d.[^37] ils partenaris da realisaziun sa participeschan al project cun atgnas prestaziuns u cun prestaziuns als partenaris da perscrutaziun, e quai en la dimensiun da 40–60 pertschient dals custs totals dal project;
 - e. il project contribuescha a la scolaziun pratica da la generaziun giuvna scientifica.
 
 <sup>2bis</sup>
@@ -369,28 +371,28 @@ En cas singuls po la Innosuisse pretender dal partenari da realisaziun ina parti
 - a. il project cuntegna ristgas da realisaziun sur la media ed ha a medem temp in potenzial per in success economic sur la media u per in grond niz per la societad;
 - b. ils resultats spetgads han il potenzial da betg mo nizzegiar al partenari da realisaziun, mabain er ad in vast circul d’utilisaders che n’èn betg participads al project;
 - c. il mument da la concessiun da la contribuziun n’è il partenari da realisaziun betg en cas da contribuir finanzialmain al project en la dimensiun pretendia, ha dentant in potenzial sur la media da realisar ils resultats dal project cun success;
-- d. il project vegn realisà en il rom d’in program spezial da durada limitada tenor l’artitgel 7 alinea 3.[^37]
+- d. il project vegn realisà en il rom d’in program spezial da durada limitada tenor l’artitgel 7 alinea 3.[^38]
 
 <sup>2ter</sup>
 
 En cas singuls po la Innosuisse pretender dal partenari da realisaziun ina participaziun da passa 60 pertschient, sch’ina da las suandantas premissas è ademplida:
 
 - a. il project cuntegna pitschnas ristgas da realisaziun ed ha a medem temp in potenzial per in success economic sur la media per il partenari da realisaziun;
-- b. la capacitad economica dal partenari da realisaziun u las caracteristicas dal project giustifitgeschan ina participaziun pli auta, cunzunt sch’il partenari da realisaziun na finanziescha per part betg sez sia participaziun, perquai ch’el survegn auters sustegns.[^38]
+- b. la capacitad economica dal partenari da realisaziun u las caracteristicas dal project giustifitgeschan ina participaziun pli auta, cunzunt sch’il partenari da realisaziun na finanziescha per part betg sez sia participaziun, perquai ch’el survegn auters sustegns.[^39]
 
-<sup>3</sup> La Innosuisse po promover projects d’innovaziun che vegnan realisads da partenaris da perscrutaziun senza partenari da realisaziun, sch’ils projects han in potenzial d’innovaziun impurtant, che n’è dentant betg anc determinà suffizientamain.[^39]
+<sup>3</sup> La Innosuisse po promover projects d’innovaziun che vegnan realisads da partenaris da perscrutaziun senza partenari da realisaziun, sch’ils projects han in potenzial d’innovaziun impurtant, che n’è dentant betg anc determinà suffizientamain.[^40]
 
-<sup>3bis</sup> Ella po promover projects d’innovaziun d’interpresas giuvnas, sche las lavurs dal project èn necessarias per preparar questas interpresas per lur emprima entrada sin il martgà. La contribuziun da la Innosuisse serva a cuvrir parzialmain u totalmain tant ils custs directs dal project che van sin donn e cust da l’interpresa giuvna sezza, sco er ils custs per prestaziuns da terzs. En sia ordinaziun da contribuziuns fixescha la Innosuisse ils criteris per determinar l’autezza da las atgnas prestaziuns da las interpresas giuvnas. En quest connex resguarda ella cunzunt ils criteris tenor ils alineas 2<sup>bis</sup> e 2<sup>ter</sup>.[^40]
+<sup>3bis</sup> Ella po promover projects d’innovaziun d’interpresas giuvnas, sche las lavurs dal project èn necessarias per preparar questas interpresas per lur emprima entrada sin il martgà. La contribuziun da la Innosuisse serva a cuvrir parzialmain u totalmain tant ils custs directs dal project che van sin donn e cust da l’interpresa giuvna sezza, sco er ils custs per prestaziuns da terzs. En sia ordinaziun da contribuziuns fixescha la Innosuisse ils criteris per determinar l’autezza da las atgnas prestaziuns da las interpresas giuvnas. En quest connex resguarda ella cunzunt ils criteris tenor ils alineas 2<sup>bis</sup> e 2<sup>ter</sup>.[^41]
 
-<sup>3ter</sup> Sche interpresas svizras vegnan exclusas da purschidas da promoziun da la Cumissiun europeica, las qualas èn destinadas a projects singuls, po la Innosuisse promover projects d’innovaziun d’interpresas giuvnas e d’interpresas pitschnas e mesaunas, sche quests projects cuntegnan in potenzial d’innovaziun impurtant, cun la finamira d’ina commerzialisaziun svelta ed efficazia e d’ina creschientscha correspundenta. La contribuziun da la Innosuisse serva a cuvrir parzialmain u totalmain tant ils custs directs dal project, ils quals resultan a l’interpresa sezza, sco er ils custs per prestaziuns da terzas persunas. En sia ordinaziun da contribuziuns fixescha la Innosuisse ils criteris da promoziun sco er ils criteris per determinar l’autezza da las atgnas prestaziuns da las interpresas.[^41]
+<sup>3ter</sup> Sche interpresas svizras vegnan exclusas da purschidas da promoziun da la Cumissiun europeica, las qualas èn destinadas a projects singuls, po la Innosuisse promover projects d’innovaziun d’interpresas giuvnas e d’interpresas pitschnas e mesaunas, sche quests projects cuntegnan in potenzial d’innovaziun impurtant, cun la finamira d’ina commerzialisaziun svelta ed efficazia e d’ina creschientscha correspundenta. La contribuziun da la Innosuisse serva a cuvrir parzialmain u totalmain tant ils custs directs dal project, ils quals resultan a l’interpresa sezza, sco er ils custs per prestaziuns da terzas persunas. En sia ordinaziun da contribuziuns fixescha la Innosuisse ils criteris da promoziun sco er ils criteris per determinar l’autezza da las atgnas prestaziuns da las interpresas.[^42]
 
-<sup>4</sup> Ella po plinavant prevair instruments per la participaziun als custs per scleriments davart la realisabladad efficazia da projects da las interpresas.[^42]
+<sup>4</sup> Ella po plinavant prevair instruments per la participaziun als custs per scleriments davart la realisabladad efficazia da projects da las interpresas.[^43]
 
-<sup>5</sup> Ella promova en spezial projects tenor ils alineas 1, 3, 3<sup>bis</sup>, 3<sup>ter</sup> e 4 che gidan a realisar in’utilisaziun persistenta da las resursas.[^43]
+<sup>5</sup> Ella promova en spezial projects tenor ils alineas 1, 3, 3<sup>bis</sup>, 3<sup>ter</sup> e 4 che gidan a realisar in’utilisaziun persistenta da las resursas.[^44]
 
 <sup>6</sup> Ils projects promovids ston observar ils princips da l’integritad scientifica e da la buna pratica scientifica. En cas da cuntravenziuns valan las sancziuns e l’obligaziun d’infurmaziun tenor l’artitgel 12 alineas 2–4.
 
-###### Art. 20[^44] Promoziun d’interpresas che sa basan sin la scienza
+###### Art. 20[^45] Promoziun d’interpresas che sa basan sin la scienza
 
 <sup>1</sup> La Innosuisse po sustegnair il svilup ed il rinforzament d’interpresas che sa basan sin la scienza tras mesiras da scolaziun e da sensibilisaziun sco er tras purschidas d’infurmaziun e da cussegliaziun per persunas che vulan fundar u han fundà ina interpresa, che surpiglian la successiun en ina interpresa u che vulan orientar da nov lur interpresa.
 
@@ -405,7 +407,7 @@ Ella po promover la fundaziun ed il svilup d’interpresas che sa basan sin la s
 
 <sup>3</sup> Ella designescha ils furniturs da mesiras tenor l’alinea 2 litera a cun agid d’ina procedura da selecziun e maina ina glista publica dals furniturs disponibels.
 
-###### Art. 20a[^45] Promoziun da persunas fitg qualifitgadas
+###### Art. 20a[^46] Promoziun da persunas fitg qualifitgadas
 
 <sup>1</sup> La Innosuisse po sustegnair persunas fitg qualifitgadas d’instituts da la perscrutaziun en scolas autas, d’instituts da perscrutaziun betg commerzials ordaifer il sectur da las scolas autas sco er d’interpresas pitschnas e mesaunas tar l’acquisiziun da cumpetenzas en il sectur da l’innovaziun.
 
@@ -421,7 +423,7 @@ Per quest intent po ella conceder contribuziuns, per che questas persunas possia
 
 <sup>4</sup> Las contribuziuns vegnan concedidas mo, sche la finamira da promoziun na po betg vegnir cuntanschida en il rom d’in project d’innovaziun tenor l’artitgel 19 u cun agid d’ina mesira tenor l’artitgel 20 alinea 1 u 2.
 
-###### Art. 21[^46] Promoziun dal transfer da savida e da tecnologia e da l’intermediaziun d’infurmaziuns
+###### Art. 21[^47] Promoziun dal transfer da savida e da tecnologia e da l’intermediaziun d’infurmaziuns
 
 <sup>1</sup>
 
@@ -436,7 +438,7 @@ La Innosuisse po sustegnair l’utilisaziun da la savida ed il transfer da savid
 
 <sup>3</sup> En ses champ da cumpetenza po ella promover l’infurmaziun davart las pussaivladads da promoziun sin plaun naziunal ed internaziunal e davart l’inoltraziun da dumondas, en spezial cun conceder contribuziuns a terzs che mettan a disposiziun talas purschidas d’infurmaziun.
 
-###### Art. 22[^47] Collavuraziun internaziunala en il sectur da l’innovaziun
+###### Art. 22[^48] Collavuraziun internaziunala en il sectur da l’innovaziun
 
 <sup>1</sup> La Innosuisse po promover la collavuraziun internaziunala en il sectur da l’innovaziun che sa basa sin la scienza.
 
@@ -444,27 +446,27 @@ La Innosuisse po sustegnair l’utilisaziun da la savida ed il transfer da savid
 
 <sup>3</sup> Ella po sa participar ad activitads da promoziun en il senn da l’artitgel 28 alinea 2 litera c.
 
-###### Art. 22a[^48] Collavuraziun cun auters organs da perscrutaziun
+###### Art. 22a[^49] Collavuraziun cun auters organs da perscrutaziun
 
 <sup>1</sup> En il rom da ses instruments tenor ils artitgels 19–21 po la Innosuisse realisar mesiras da promoziun cuminaivlas ensemen cun auters organs da perscrutaziun.
 
 <sup>2</sup> En reglaments cuminaivels fixeschan las partidas participadas las modalitads da la realisaziun e las cundiziuns da promoziun.
 
-###### Art. 23[^49] Indemnisaziun dals custs da perscrutaziun indirects
+###### Art. 23[^50] Indemnisaziun dals custs da perscrutaziun indirects
 
 <sup>1</sup> En il rom da sia promoziun paja la Innosuisse als instituts da la perscrutaziun en scolas autas ed als instituts da perscrutaziun betg commerzials ordaifer il sectur da las scolas autas, contribuziuns per indemnisar ils custs da perscrutaziun indirects (*overhead*).
 
-<sup>1bis</sup> Sch’igl è previs da fixar per ils centers da cumpetenzas tecnologicas che vegnan sustegnids da la Confederaziun (art. 15 al. 3 lit. c) ina tariffa maximala da contribuziun pli auta che per ils ulteriurs instituts da la perscrutaziun en scolas autas e per ils instituts da perscrutaziun betg commerzials ordaifer il sectur da las scolas autas, suttametta il Cussegl federal al Parlament ina proposta correspundenta cun il rom da pajaments tenor l’artitgel 36 litera c.[^50]
+<sup>1bis</sup> Sch’igl è previs da fixar per ils centers da cumpetenzas tecnologicas che vegnan sustegnids da la Confederaziun (art. 15 al. 3 lit. c) ina tariffa maximala da contribuziun pli auta che per ils ulteriurs instituts da la perscrutaziun en scolas autas e per ils instituts da perscrutaziun betg commerzials ordaifer il sectur da las scolas autas, suttametta il Cussegl federal al Parlament ina proposta correspundenta cun il rom da pajaments tenor l’artitgel 36 litera c.[^51]
 
-<sup>2</sup> Dal rest regla il Cussegl federal ils princips per calcular las contribuziuns.[^51]
+<sup>2</sup> Dal rest regla il Cussegl federal ils princips per calcular las contribuziuns.[^52]
 
-###### Art. 24[^52] Applitgabladad da la Lescha da subvenziuns
+###### Art. 24[^53] Applitgabladad da la Lescha da subvenziuns
 
-Per la promoziun da l’innovaziun tras la Innosuisse valan las prescripziuns da la Lescha da subvenziuns dals 5 d’october 1990[^53].
+Per la promoziun da l’innovaziun tras la Innosuisse valan las prescripziuns da la Lescha da subvenziuns dals 5 d’october 1990[^54].
 
 ###### Art. 25 Persecuziun penala
 
-Acts chastiabels en il sectur da la promoziun da l’innovaziun tenor l’artitgel 37 u 38 da la Lescha da subvenziuns dals 5 d’october 1990[^54] vegnan chastiads tenor las disposiziuns da la Lescha federala dals 22 da mars 1974[^55] davart il dretg penal administrativ tras il DEFR.
+Acts chastiabels en il sectur da la promoziun da l’innovaziun tenor l’artitgel 37 u 38 da la Lescha da subvenziuns dals 5 d’october 1990[^55] vegnan chastiads tenor las disposiziuns da la Lescha federala dals 22 da mars 1974[^56] davart il dretg penal administrativ tras il DEFR.
 
 ## 5. secziun Cumpetenza dal Cussegl federal per decretar ulteriuras premissas da promoziun
 
@@ -522,19 +524,19 @@ En il rom da las finamiras surordinadas da la politica internaziunala da perscru
 Il Cussegl federal po pajar las suandantas contribuziuns e prevair las suandantas mesiras en il rom dals credits permess:
 
 - a. contribuziuns a programs e projects da perscrutaziun e da tecnologia che permettan u faciliteschan la collavuraziun da la Svizra vi d’experiments e projects d’organisaziuns e programs internaziunals cun participaziun svizra sco er l’utilisaziun svizra d’instituts da perscrutaziun internaziunals;
-- b.[^56]
+- b.[^57]
   contribuziuns a las suandantas instituziuns, per pussibilitar u facilitar la collavuraziun da la Svizra ad experiments ed a projects d’organisaziuns e da programs internaziunals:
   - 1. instituts da la perscrutaziun en scolas autas,
   - 2. instituts da perscrutaziun betg commerzials ordaifer il sectur da las scolas autas,
   - 3. ulteriuras instituziuns betg commerzialas che perscruteschan en in sectur specific u che sa participeschan ad activitads da perscrutaziun;
-- c.[^57] contribuziuns ad instituts tenor la litera b per la collavuraziun bilaterala u multilaterala en il sectur da la perscrutaziun ubain per activitads da perscrutaziun specificas a l’exteriur ordaifer ils programs e las organisaziuns internaziunalas; en quest connex po il Cussegl federal colliar sias prestaziuns cun la premissa che las instituziuns benefiziarias furneschian atgnas prestaziuns adequatas en l’interess da la politica internaziunala da perscrutaziun e d’innovaziun da la Svizra;
-- d.[^58] contribuziuns ad interpresas svizras per l’elavuraziun da propostas da projects per la participaziun als programs generals da perscrutaziun da l’Uniun europeica;
-- e.[^59] contribuziuns ad interpresas svizras per la promoziun da lur participaziun als programs generals da perscrutaziun da l’Uniun europeica ed ad iniziativas e programs che vegnan confinanziads da quests programs generals, uschenavant ch’i vegn premess che las interpresas survegnan contribuziuns statalas per talas participaziuns;
-- f.[^60]
+- c.[^58] contribuziuns ad instituts tenor la litera b per la collavuraziun bilaterala u multilaterala en il sectur da la perscrutaziun ubain per activitads da perscrutaziun specificas a l’exteriur ordaifer ils programs e las organisaziuns internaziunalas; en quest connex po il Cussegl federal colliar sias prestaziuns cun la premissa che las instituziuns benefiziarias furneschian atgnas prestaziuns adequatas en l’interess da la politica internaziunala da perscrutaziun e d’innovaziun da la Svizra;
+- d.[^59] contribuziuns ad interpresas svizras per l’elavuraziun da propostas da projects per la participaziun als programs generals da perscrutaziun da l’Uniun europeica;
+- e.[^60] contribuziuns ad interpresas svizras per la promoziun da lur participaziun als programs generals da perscrutaziun da l’Uniun europeica ed ad iniziativas e programs che vegnan confinanziads da quests programs generals, uschenavant ch’i vegn premess che las interpresas survegnan contribuziuns statalas per talas participaziuns;
+- f.[^61]
   contribuziuns ad instituziuns ed ad organisaziuns betg commerzialas per las suandantas activitads, uschenavant che quellas na vegnan betg exequidas da la Confederaziun sezza:
   - 1. infurmaziun da circuls interessads en Svizra davart activitads e programs da la collavuraziun scientifica internaziunala en il sectur da la perscrutaziun e da l’innovaziun,
   - 2. cussegliaziun e sustegn da circuls interessads en Svizra tar l’elavuraziun e l’inoltraziun da dumondas concernent programs e projects internaziunals en il sectur da la perscrutaziun e da l’innovaziun;
-- g.[^61] ...
+- g.[^62] ...
 
 <sup>2</sup> Il Cussegl federal regla la calculaziun da las contribuziuns e la procedura.
 
@@ -560,7 +562,7 @@ En ils contracts po el er far cunvegnas davart:
 - c. la garanzia e l’attribuziun da la proprietad intellectuala che resulta u che vegn duvrada en il rom da la collavuraziun scientifica;
 - d. la participaziun da la Confederaziun a persunas giuridicas da dretg public u da dretg privat;
 - e. la participaziun ad organisaziuns internaziunalas;
-- e<sup>bis</sup>.[^62] la participaziun ad infrastructuras da perscrutaziun internaziunalas cun sedia a l’exteriur tenor l’Ordinaziun (CE) nr. 723/2009[^63];
+- e<sup>bis</sup>.[^63] la participaziun ad infrastructuras da perscrutaziun internaziunalas cun sedia a l’exteriur tenor l’Ordinaziun (CE) nr. 723/2009[^64];
 - f. las activitads da controlla da represchentants da terzs stadis e d’organisaziuns internaziunalas en instituts da la perscrutaziun en scolas autas ed en autras instituziuns da perscrutaziun privatas u publicas participadas en Svizra.
 
 <sup>3</sup> Sche las cunvegnas tenor l’alinea 1 tangheschan las incumbensas da tscherts organs da perscrutaziun, da la Conferenza universitara svizra u dal Cussegl da las Scolas politecnicas federalas, ston quellas vegnir consultadas ordavant.
@@ -592,7 +594,7 @@ La Confederaziun po sustegnair il Parc svizzer d’innovaziun cun:
 - c. consegnar bains immobigliars adattads da la Confederaziun en il dretg da construcziun, desistind per in temp limità dals tschains dal dretg da construcziun;
 - d. acquistar bains immobigliars ch’èn en possess da terzas persunas;
 - e. ina cumbinaziun da las mesiras ch’èn menziunadas en las literas a–d;
-- f.[^64] ulteriuras mesiras ch’èn necessarias per ch’ils parcs d’innovaziun hajan success, che na pon betg vegnir realisadas cun la promoziun ordinaria tenor l’artitgel 7 alinea 1, en spezial tras emprests senza tschains a temp limità, tras auters instruments da finanziaziun adattads u tras contribuziuns als custs da manaschi da l’instituziun responsabla tenor l’alinea 2 litera b.
+- f.[^65] ulteriuras mesiras ch’èn necessarias per ch’ils parcs d’innovaziun hajan success, che na pon betg vegnir realisadas cun la promoziun ordinaria tenor l’artitgel 7 alinea 1, en spezial tras emprests senza tschains a temp limità, tras auters instruments da finanziaziun adattads u tras contribuziuns als custs da manaschi da l’instituziun responsabla tenor l’alinea 2 litera b.
 
 <sup>2</sup>
 
@@ -640,9 +642,9 @@ L’Assamblea federala permetta cun in conclus federal simpel mintgamai per ina 
 
 - a. la limita d’expensas per las instituziuns da promoziun da la perscrutaziun;
 - b. la limita d’expensas per las contribuziuns als instituts da perscrutaziun d’impurtanza naziunala;
-- c.[^65] il rom da pajaments per la promoziun da l’innovaziun da la Innosuisse;
+- c.[^66] il rom da pajaments per la promoziun da l’innovaziun da la Innosuisse;
 - d. ils credits d’impegn per las contribuziuns en il rom da la collavuraziun internaziunala en il sectur da la perscrutaziun e da l’innovaziun;
-- e.[^66] la limita d’expensas per ils custs da manaschi da l’instituziun responsabla per il Parc svizzer d’innovaziun tenor l’artitgel 33 alinea 2 litera b.
+- e.[^67] la limita d’expensas per ils custs da manaschi da l’instituziun responsabla per il Parc svizzer d’innovaziun tenor l’artitgel 33 alinea 2 litera b.
 
 ###### Art. 37 Deliberaziun e pajament dals meds finanzials
 
@@ -650,7 +652,7 @@ L’Assamblea federala permetta cun in conclus federal simpel mintgamai per ina 
 
 <sup>2</sup> Las contribuziuns federalas als instituts da perscrutaziun d’impurtanza naziunala (art. 15) vegnan deliberadas tenor las prescripziuns da las disposiziuns da contribuziun e tenor las cunvegnas da prestaziun.
 
-<sup>3</sup> Las contribuziuns federalas deliberadas vegnan pajadas tenor l’artitgel 23 da la Lescha da subvenziuns dals 5 d’october 1990[^67].
+<sup>3</sup> Las contribuziuns federalas deliberadas vegnan pajadas tenor l’artitgel 23 da la Lescha da subvenziuns dals 5 d’october 1990[^68].
 
 <sup>4</sup>
 
@@ -665,9 +667,9 @@ La deliberaziun ed il pajament da las contribuziuns federalas en il rom da la co
 
 <sup>1</sup> Las instituziuns da promoziun da la perscrutaziun pretendan enavos ils meds finanzials concedids, sch’els èn vegnids pajads nungiustifitgadamain u sch’il retschavider n’ha betg ademplì sias obligaziuns, malgrà ch’el è vegnì admonì.
 
-<sup>2</sup> Il dretg da dumandar la restituziun surannescha 3 onns suenter ch’il creditur ha survegnì enconuschientscha da quel, en mintga cas dentant 10 onns suenter ch’il dretg è sa constituì.[^68]
+<sup>2</sup> Il dretg da dumandar la restituziun surannescha 3 onns suenter ch’il creditur ha survegnì enconuschientscha da quel, en mintga cas dentant 10 onns suenter ch’il dretg è sa constituì.[^69]
 
-<sup>2bis</sup> Sch’il retschavider ha commess in malfatg tras ses cumportament, surannescha il dretg da dumandar ina restituziun il pli baud cun l’entrada da la surannaziun da la persecuziun penala. Sche la surannaziun da la persecuziun penala n’entra betg pli en consequenza d’ina sentenzia penala da l’emprima instanza, surannescha il dretg il pli baud 3 onns suenter la communicaziun da la sentenzia.[^69]
+<sup>2bis</sup> Sch’il retschavider ha commess in malfatg tras ses cumportament, surannescha il dretg da dumandar ina restituziun il pli baud cun l’entrada da la surannaziun da la persecuziun penala. Sche la surannaziun da la persecuziun penala n’entra betg pli en consequenza d’ina sentenzia penala da l’emprima instanza, surannescha il dretg il pli baud 3 onns suenter la communicaziun da la sentenzia.[^70]
 
 <sup>3</sup> Las instituziuns da promoziun da la perscrutaziun dovran ils meds finanzials restituids per finanziar las incumbensas delegadas ad ellas da la Confederaziun. Ellas infurmeschan en chaussa en lur rapports annuals.
 
@@ -692,7 +694,7 @@ Sch’ils resultats da la perscrutaziun che vegn finanziada per part u dal tutta
 
 <sup>2</sup> Ils organs da perscrutaziun coordineschan in cun l’auter lur activitads a temp util tras infurmaziuns vicendaivlas.
 
-<sup>3</sup> Las instituziuns da promoziun da la perscrutaziun, la Innosuisse sco er l’administraziun federala, uschenavant ch’ella ademplescha incumbensas da la promoziun da la perscrutaziun e da l’innovaziun, coordineschan lur activitads accordond lur mesiras da promoziun e la collavuraziun en il rom da lur activitads da promoziun. Ellas resguardan tar lur stentas da coordinaziun ils basegns da l’instrucziun, la perscrutaziun che vegn realisada senza agid federal, la perscrutaziun a l’exteriur e la coordinaziun tenor la LASA[^70].
+<sup>3</sup> Las instituziuns da promoziun da la perscrutaziun, la Innosuisse sco er l’administraziun federala, uschenavant ch’ella ademplescha incumbensas da la promoziun da la perscrutaziun e da l’innovaziun, coordineschan lur activitads accordond lur mesiras da promoziun e la collavuraziun en il rom da lur activitads da promoziun. Ellas resguardan tar lur stentas da coordinaziun ils basegns da l’instrucziun, la perscrutaziun che vegn realisada senza agid federal, la perscrutaziun a l’exteriur e la coordinaziun tenor la LASA[^71].
 
 ## 2. secziun Coordinaziun tras il Cussegl federal
 
@@ -749,7 +751,7 @@ Ils meds da la planisaziun da la perscrutaziun e da l’innovaziun èn:
 
 <sup>1</sup> Il DEFR incumbensescha cumissiuns d’experts naziunalas u internaziunalas d’examinar periodicamain la politica svizra da perscrutaziun e d’innovaziun ubain parts da quella.
 
-<sup>2</sup> El sa procura ina posiziun surordinada davart ils resultats tar il Cussegl svizzer da la scienza[^71].
+<sup>2</sup> El sa procura ina posiziun surordinada davart ils resultats tar il Cussegl svizzer da la scienza[^72].
 
 <sup>3</sup> Da cas en cas po el incumbensar il Cussegl svizzer da la scienza da realisar examinaziuns tenor l’alinea 1 u da las coordinar.
 
@@ -778,9 +780,9 @@ Obligads d’elavurar programs da plirs onns èn:
 - c. ils instituts da perscrutaziun d’impurtanza naziunala che vegnan sustegnids tenor questa lescha;
 - d. ils servetschs da l’administraziun federala ch’il Cussegl federal inditgescha.
 
-<sup>2</sup> Las scolas autas che survegnan contribuziuns tenor il chapitel 8 da la LASA[^72] furneschan las infurmaziuns necessarias davart lur perscrutaziun en il rom da las proceduras tenor la LASA.
+<sup>2</sup> Las scolas autas che survegnan contribuziuns tenor il chapitel 8 da la LASA[^73] furneschan las infurmaziuns necessarias davart lur perscrutaziun en il rom da las proceduras tenor la LASA.
 
-<sup>3</sup> Las duas Scolas politecnicas federalas ed ils instituts da perscrutaziun dal sectur SPF furneschan las infurmaziuns necessarias davart lur perscrutaziun en il rom da la procedura tenor la Lescha davart las SPF dals 4 d’october 1991[^73].
+<sup>3</sup> Las duas Scolas politecnicas federalas ed ils instituts da perscrutaziun dal sectur SPF furneschan las infurmaziuns necessarias davart lur perscrutaziun en il rom da la procedura tenor la Lescha davart las SPF dals 4 d’october 1991[^74].
 
 ###### Art. 47 Procedura
 
@@ -840,7 +842,7 @@ Las instituziuns da promoziun da la perscrutaziun, la Innosuisse e l’administr
 
 <sup>1</sup> Il Cussegl federal ordinescha las retschertgas statisticas ch’èn necessarias per applitgar questa lescha.
 
-<sup>2</sup> El consultescha ordavant ils organs da perscrutaziun pertutgads ed, uschenavant che las retschertgas pertutgan retschaviders da contribuziuns tenor la LASA[^74] u tenor la Lescha davart las SPF dals 4 d’october 1991[^75], la Conferenza universitara svizra respectivamain il Cussegl da las Scolas politecnicas federalas.
+<sup>2</sup> El consultescha ordavant ils organs da perscrutaziun pertutgads ed, uschenavant che las retschertgas pertutgan retschaviders da contribuziuns tenor la LASA[^75] u tenor la Lescha davart las SPF dals 4 d’october 1991[^76], la Conferenza universitara svizra respectivamain il Cussegl da las Scolas politecnicas federalas.
 
 <sup>3</sup> El garantescha l’infurmaziun davart ils projects da perscrutaziun e d’innovaziun da l’administraziun federala e dal sectur SPF, uschenavant che quai è pussaivel en il senn da l’artitgel 50.
 
@@ -850,7 +852,7 @@ Las instituziuns da promoziun da la perscrutaziun, la Innosuisse e l’administr
 
 ###### Art. 54 Incumbensas
 
-<sup>1</sup> Il Cussegl svizzer da la scienza (CSS[^76]) è ina cumissiun extraparlamentara en il senn da l’artitgel 57*a* alinea 1 da la Lescha dals 21 da mars 1997[^77] davart l’organisaziun da la regenza e da l’administraziun. El cusseglia ord atgna iniziativa u per incumbensa dal Cussegl federal u dal DEFR il Cussegl federal en tut las dumondas da la politica da perscrutaziun e d’innovaziun.
+<sup>1</sup> Il Cussegl svizzer da la scienza (CSS[^77]) è ina cumissiun extraparlamentara en il senn da l’artitgel 57*a* alinea 1 da la Lescha dals 21 da mars 1997[^78] davart l’organisaziun da la regenza e da l’administraziun. El cusseglia ord atgna iniziativa u per incumbensa dal Cussegl federal u dal DEFR il Cussegl federal en tut las dumondas da la politica da perscrutaziun e d’innovaziun.
 
 <sup>2</sup>
 
@@ -872,7 +874,7 @@ Per incumbensa dal Cussegl federal u dal DEFR ademplescha el las suandantas incu
 
 <sup>2</sup> Il CSS sa cumpona da 10 fin 15 commembers. Quels disponan da cumpetenzas interdisciplinaras cumprovadas en la scienza, en la furmaziun professiunala ed en l’innovaziun.
 
-<sup>3</sup> Il CSS regla sia organisaziun e sia gestiun en in’ordinaziun. Questa ordinaziun sto vegnir approvada dal Cussegl federal.[^78]
+<sup>3</sup> Il CSS regla sia organisaziun e sia gestiun en in’ordinaziun. Questa ordinaziun sto vegnir approvada dal Cussegl federal.[^79]
 
 # 7. chapitel Disposiziuns finalas
 
@@ -882,15 +884,15 @@ Il Cussegl federal decretescha las disposiziuns executivas.
 
 ###### Art. 57 Aboliziun e midada dal dretg vertent
 
-<sup>1</sup> La Lescha federala dals 7 d’october 1983[^79] davart la promoziun da la perscrutaziun e da l’innovaziun vegn abolida cun resalva da l’alinea 2.
+<sup>1</sup> La Lescha federala dals 7 d’october 1983[^80] davart la promoziun da la perscrutaziun e da l’innovaziun vegn abolida cun resalva da l’alinea 2.
 
-<sup>2</sup> Fin che la LASA[^80] entra en vigur restan applitgabels ils artitgels 5 alinea b literas 2 e 3, 6 alinea 1 literas b e c sco er 24 alinea 2 da la Lescha federala dals 7 d’october 1983 davart la promoziun da la perscrutaziun e da l’innovaziun.
+<sup>2</sup> Fin che la LASA[^81] entra en vigur restan applitgabels ils artitgels 5 alinea b literas 2 e 3, 6 alinea 1 literas b e c sco er 24 alinea 2 da la Lescha federala dals 7 d’october 1983 davart la promoziun da la perscrutaziun e da l’innovaziun.
 
 <sup>3</sup> La LASA vegn midada sco suonda:
 
-...[^81]
+...[^82]
 
-###### Art. 57a[^82] Disposiziun transitorica da la midada dals 17 da zercladur 2016
+###### Art. 57a[^83] Disposiziun transitorica da la midada dals 17 da zercladur 2016
 
 Cussegliaders ch’exerciteschan in’activitad en il rom da l’artitgel 20 alineas 2 litera a e 3 il mument da l’entrada en vigur da la midada dals 17 da zercladur 2016, valan sco qualifitgads en il senn da l’artitgel 21 en il rom dal contract current.
 
@@ -902,14 +904,14 @@ Cussegliaders ch’exerciteschan in’activitad en il rom da l’artitgel 20 ali
 
 <sup>3</sup>
 
-El metta en vigur las suandantas disposiziuns ensemen cun la LASA[^83]:
+El metta en vigur las suandantas disposiziuns ensemen cun la LASA[^84]:
 
 - a. artitgel 4 litera c cifra 2;
 - b. artitgel 7 alinea 1 litera b;
 - c. artitgel 46 alinea 2.
-- [tab] <sup>4</sup> Ils artitgels 5 litera b cifras 2 e 3, 6 alinea 1 literas b e c sco er 24 alinea 2 da la Lescha federala dals 7 d’october 1983[^84] davart la promoziun da la perscrutaziun e da l’innovaziun vegnan abolids il mument che la LASA entra en vigur.
+- [tab] <sup>4</sup> Ils artitgels 5 litera b cifras 2 e 3, 6 alinea 1 literas b e c sco er 24 alinea 2 da la Lescha federala dals 7 d’october 1983[^85] davart la promoziun da la perscrutaziun e da l’innovaziun vegnan abolids il mument che la LASA entra en vigur.
 
-Data da l’entrada en vigur: 1. da schaner 2014[^85]<br>Ils artitgels 4 litera c cifra 2, 7 alinea 1 litera b e 46 alinea 2 entran en vigur ensemen cun la LASA[^86] (art. 58 al. 3).
+Data da l’entrada en vigur: 1. da schaner 2014[^86]<br>Ils artitgels 4 litera c cifra 2, 7 alinea 1 litera b e 46 alinea 2 entran en vigur ensemen cun la LASA[^87] (art. 58 al. 3).
 
 [^1]: SR 101
 [^2]: BBl 2011 8827
@@ -929,71 +931,72 @@ Data da l’entrada en vigur: 1. da schaner 2014[^85]<br>Ils artitgels 4 litera 
 [^16]: Versiun tenor la cifra I da la LF dals 17 da dec. 2021 (midadas tar la promoziun da l’innovaziun), en vigur dapi il 1. da schan. 2023 (AS 2022 221; BBl 2021 480).
 [^17]: Versiun tenor la cifra I da la LF dals 17 da dec. 2021 (midadas tar la promoziun da l’innovaziun), en vigur dapi il 1. da schan. 2023 (AS 2022 221; BBl 2021 480).
 [^18]: Versiun tenor la cifra I da la LF dals 17 da dec. 2021 (midadas tar la promoziun da l’innovaziun), en vigur dapi il 1. da schan. 2023 (AS 2022 221; BBl 2021 480).
-[^19]: Versiun tenor la cifra I da la LF dals 17 da dec. 2021 (midadas tar la promoziun da l’innovaziun), en vigur dapi il 1. da schan. 2023 (AS 2022 221; BBl 2021 480).
-[^20]: SR 616.1
-[^21]: SR 313.0
-[^22]: SR 172.021
-[^23]: Versiun tenor la cifra I da la LF dals 17 da dec. 2021 (midadas tar la promoziun da l’innovaziun), en vigur dapi il 1. da schan. 2023 (AS 2022 221; BBl 2021 480).
+[^19]: Integrà tras la cifra I da la LF dals 27 da sett. 2024, en vigur dapi il 1. da favr. 2026 (AS 2025 844; BBl 2024 900).
+[^20]: Versiun tenor la cifra I da la LF dals 17 da dec. 2021 (midadas tar la promoziun da l’innovaziun), en vigur dapi il 1. da schan. 2023 (AS 2022 221; BBl 2021 480).
+[^21]: SR 616.1
+[^22]: SR 313.0
+[^23]: SR 172.021
 [^24]: Versiun tenor la cifra I da la LF dals 17 da dec. 2021 (midadas tar la promoziun da l’innovaziun), en vigur dapi il 1. da schan. 2023 (AS 2022 221; BBl 2021 480).
-[^25]: Expressiun tenor la cifra 2 da l’agiunta da la Lescha Innosuisse dals 17 da zer. 2016, en vigur dapi il 1. da schan. 2018 (AS 2016 4259, 2017 131; BBl 2015 9487). Questa midada è vegnida resguardada en l’entir decret.
-[^26]: Versiun tenor la cifra 2 da l’agiunta da la Lescha Innosuisse dals 17 da zer. 2016, en vigur dapi il 1. da schan. 2018 (AS 2016 4259, 2017 131; BBl 2015 9487).
-[^27]: Versiun tenor la cifra I da la LF dals 17 da dec. 2021 (midadas tar la promoziun da l’innovaziun), en vigur dapi il 1. da schan. 2023 (AS 2022 221; BBl 2021 480).
-[^28]: Integrà tras la cifra 2 da l’agiunta da la Lescha Innosuisse dals 17 da zer. 2016, en vigur dapi il 1. da schan. 2018 (AS 2016 4259, 2017 131; BBl 2015 9487).
-[^29]: Versiun tenor la cifra I da la LF dals 17 da dec. 2021 (midadas tar la promoziun da l’innovaziun), en vigur dapi il 1. da schan. 2023 (AS 2022 221; BBl 2021 480).
-[^30]: Integrà tras la cifra I da la LF dals 17 da dec. 2021 (midadas tar la promoziun da l’innovaziun), en vigur dapi il 1. da schan. 2023 (AS 2022 221; BBl 2021 480).
-[^31]: Integrà tras la cifra 2 da l’agiunta da la Lescha Innosuisse dals 17 da zer. 2016 (AS 2016 4259, 2017 131; BBl 2015 9487). Versiun tenor la cifra I da la LF dals 17 da dec. 2021 (midadas tar la promoziun da l’innovaziun), en vigur dapi il 1. da schan. 2023 (AS 2022 221; BBl 2021 480).
-[^32]: SR 420.2
-[^33]: Versiun tenor la cifra I da la LF dals 17 da dec. 2021 (midadas tar la promoziun da l’innovaziun), en vigur dapi il 1. da schan. 2023 (AS 2022 221; BBl 2021 480).
-[^34]: Integrà tras la cifra I da la LF dals 17 da dec. 2021 (midadas tar la promoziun da l’innovaziun), en vigur dapi il 1. da schan. 2023 (AS 2022 221; BBl 2021 480).
-[^35]: Abolì tras la cifra I da la LF dals 17 da dec. 2021 (midadas tar la promoziun da l’innovaziun), cun effect dapi il 1. da schan. 2023 (AS 2022 221; BBl 2021 480).
-[^36]: Versiun tenor la cifra I da la LF dals 17 da dec. 2021 (midadas tar la promoziun da l’innovaziun), en vigur dapi il 1. da schan. 2023 (AS 2022 221; BBl 2021 480).
-[^37]: Integrà tras la cifra I da la LF dals 17 da dec. 2021 (midadas tar la promoziun da l’innovaziun), en vigur dapi il 1. da schan. 2023 (AS 2022 221; BBl 2021 480).
+[^25]: Versiun tenor la cifra I da la LF dals 17 da dec. 2021 (midadas tar la promoziun da l’innovaziun), en vigur dapi il 1. da schan. 2023 (AS 2022 221; BBl 2021 480).
+[^26]: Expressiun tenor la cifra 2 da l’agiunta da la Lescha Innosuisse dals 17 da zer. 2016, en vigur dapi il 1. da schan. 2018 (AS 2016 4259, 2017 131; BBl 2015 9487). Questa midada è vegnida resguardada en l’entir decret.
+[^27]: Versiun tenor la cifra 2 da l’agiunta da la Lescha Innosuisse dals 17 da zer. 2016, en vigur dapi il 1. da schan. 2018 (AS 2016 4259, 2017 131; BBl 2015 9487).
+[^28]: Versiun tenor la cifra I da la LF dals 17 da dec. 2021 (midadas tar la promoziun da l’innovaziun), en vigur dapi il 1. da schan. 2023 (AS 2022 221; BBl 2021 480).
+[^29]: Integrà tras la cifra 2 da l’agiunta da la Lescha Innosuisse dals 17 da zer. 2016, en vigur dapi il 1. da schan. 2018 (AS 2016 4259, 2017 131; BBl 2015 9487).
+[^30]: Versiun tenor la cifra I da la LF dals 17 da dec. 2021 (midadas tar la promoziun da l’innovaziun), en vigur dapi il 1. da schan. 2023 (AS 2022 221; BBl 2021 480).
+[^31]: Integrà tras la cifra I da la LF dals 17 da dec. 2021 (midadas tar la promoziun da l’innovaziun), en vigur dapi il 1. da schan. 2023 (AS 2022 221; BBl 2021 480).
+[^32]: Integrà tras la cifra 2 da l’agiunta da la Lescha Innosuisse dals 17 da zer. 2016 (AS 2016 4259, 2017 131; BBl 2015 9487). Versiun tenor la cifra I da la LF dals 17 da dec. 2021 (midadas tar la promoziun da l’innovaziun), en vigur dapi il 1. da schan. 2023 (AS 2022 221; BBl 2021 480).
+[^33]: SR 420.2
+[^34]: Versiun tenor la cifra I da la LF dals 17 da dec. 2021 (midadas tar la promoziun da l’innovaziun), en vigur dapi il 1. da schan. 2023 (AS 2022 221; BBl 2021 480).
+[^35]: Integrà tras la cifra I da la LF dals 17 da dec. 2021 (midadas tar la promoziun da l’innovaziun), en vigur dapi il 1. da schan. 2023 (AS 2022 221; BBl 2021 480).
+[^36]: Abolì tras la cifra I da la LF dals 17 da dec. 2021 (midadas tar la promoziun da l’innovaziun), cun effect dapi il 1. da schan. 2023 (AS 2022 221; BBl 2021 480).
+[^37]: Versiun tenor la cifra I da la LF dals 17 da dec. 2021 (midadas tar la promoziun da l’innovaziun), en vigur dapi il 1. da schan. 2023 (AS 2022 221; BBl 2021 480).
 [^38]: Integrà tras la cifra I da la LF dals 17 da dec. 2021 (midadas tar la promoziun da l’innovaziun), en vigur dapi il 1. da schan. 2023 (AS 2022 221; BBl 2021 480).
-[^39]: Versiun tenor la cifra I da la LF dals 17 da dec. 2021 (midadas tar la promoziun da l’innovaziun), en vigur dapi il 1. da schan. 2023 (AS 2022 221; BBl 2021 480).
-[^40]: Integrà tras la cifra I da la LF dals 17 da dec. 2021 (midadas tar la promoziun da l’innovaziun), en vigur dapi il 1. da schan. 2023 (AS 2022 221; BBl 2021 480).
-[^41]: Integrà tras la cifra I da la LF dals 17 da dec. 2021 (midadas tar la promoziun da l’innovaziun), en vigur dapi ils 15 d’avr. 2022 (AS 2022 221; BBl 2021 480).
-[^42]: Versiun tenor la cifra 2 da l’agiunta da la Lescha Innosuisse dals 17 da zer. 2016, en vigur dapi il 1. da schan. 2018 (AS 2016 4259, 2017 131; BBl 2015 9487).
-[^43]: Versiun tenor la cifra I da la LF dals 17 da dec. 2021 (midadas tar la promoziun da l’innovaziun), en vigur dapi ils 15 d’avr. 2022 (AS 2022 221; BBl 2021 480).
-[^44]: Versiun tenor la cifra I da la LF dals 17 da dec. 2021 (midadas tar la promoziun da l’innovaziun), en vigur dapi il 1. da schan. 2023 (AS 2022 221; BBl 2021 480).
-[^45]: Integrà tras la cifra I da la LF dals 17 da dec. 2021 (midadas tar la promoziun da l’innovaziun), en vigur dapi il 1. da schan. 2023 (AS 2022 221; BBl 2021 480).
-[^46]: Versiun tenor la cifra I da la LF dals 17 da dec. 2021 (midadas tar la promoziun da l’innovaziun), en vigur dapi il 1. da schan. 2023 (AS 2022 221; BBl 2021 480).
+[^39]: Integrà tras la cifra I da la LF dals 17 da dec. 2021 (midadas tar la promoziun da l’innovaziun), en vigur dapi il 1. da schan. 2023 (AS 2022 221; BBl 2021 480).
+[^40]: Versiun tenor la cifra I da la LF dals 17 da dec. 2021 (midadas tar la promoziun da l’innovaziun), en vigur dapi il 1. da schan. 2023 (AS 2022 221; BBl 2021 480).
+[^41]: Integrà tras la cifra I da la LF dals 17 da dec. 2021 (midadas tar la promoziun da l’innovaziun), en vigur dapi il 1. da schan. 2023 (AS 2022 221; BBl 2021 480).
+[^42]: Integrà tras la cifra I da la LF dals 17 da dec. 2021 (midadas tar la promoziun da l’innovaziun), en vigur dapi ils 15 d’avr. 2022 (AS 2022 221; BBl 2021 480).
+[^43]: Versiun tenor la cifra 2 da l’agiunta da la Lescha Innosuisse dals 17 da zer. 2016, en vigur dapi il 1. da schan. 2018 (AS 2016 4259, 2017 131; BBl 2015 9487).
+[^44]: Versiun tenor la cifra I da la LF dals 17 da dec. 2021 (midadas tar la promoziun da l’innovaziun), en vigur dapi ils 15 d’avr. 2022 (AS 2022 221; BBl 2021 480).
+[^45]: Versiun tenor la cifra I da la LF dals 17 da dec. 2021 (midadas tar la promoziun da l’innovaziun), en vigur dapi il 1. da schan. 2023 (AS 2022 221; BBl 2021 480).
+[^46]: Integrà tras la cifra I da la LF dals 17 da dec. 2021 (midadas tar la promoziun da l’innovaziun), en vigur dapi il 1. da schan. 2023 (AS 2022 221; BBl 2021 480).
 [^47]: Versiun tenor la cifra I da la LF dals 17 da dec. 2021 (midadas tar la promoziun da l’innovaziun), en vigur dapi il 1. da schan. 2023 (AS 2022 221; BBl 2021 480).
-[^48]: Integrà tras la cifra I da la LF dals 17 da dec. 2021 (midadas tar la promoziun da l’innovaziun), en vigur dapi il 1. da schan. 2023 (AS 2022 221; BBl 2021 480).
-[^49]: Versiun tenor la cifra 2 da l’agiunta da la Lescha Innosuisse dals 17 da zer. 2016, en vigur dapi il 1. da schan. 2018 (AS 2016 4259, 2017 131; BBl 2015 9487).
-[^50]: Integrà tras la cifra I da la LF dals 17 da dec. 2021 (midadas tar la promoziun da l’innovaziun), en vigur dapi il 1. da schan. 2023 (AS 2022 221; BBl 2021 480).
-[^51]: Versiun tenor la cifra I da la LF dals 17 da dec. 2021 (midadas tar la promoziun da l’innovaziun), en vigur dapi il 1. da schan. 2023 (AS 2022 221; BBl 2021 480).
-[^52]: Versiun tenor la cifra 2 da l’agiunta da la Lescha Innosuisse dals 17 da zer. 2016, en vigur dapi il 1. da schan. 2018 (AS 2016 4259, 2017 131; BBl 2015 9487).
-[^53]: SR 616.1
+[^48]: Versiun tenor la cifra I da la LF dals 17 da dec. 2021 (midadas tar la promoziun da l’innovaziun), en vigur dapi il 1. da schan. 2023 (AS 2022 221; BBl 2021 480).
+[^49]: Integrà tras la cifra I da la LF dals 17 da dec. 2021 (midadas tar la promoziun da l’innovaziun), en vigur dapi il 1. da schan. 2023 (AS 2022 221; BBl 2021 480).
+[^50]: Versiun tenor la cifra 2 da l’agiunta da la Lescha Innosuisse dals 17 da zer. 2016, en vigur dapi il 1. da schan. 2018 (AS 2016 4259, 2017 131; BBl 2015 9487).
+[^51]: Integrà tras la cifra I da la LF dals 17 da dec. 2021 (midadas tar la promoziun da l’innovaziun), en vigur dapi il 1. da schan. 2023 (AS 2022 221; BBl 2021 480).
+[^52]: Versiun tenor la cifra I da la LF dals 17 da dec. 2021 (midadas tar la promoziun da l’innovaziun), en vigur dapi il 1. da schan. 2023 (AS 2022 221; BBl 2021 480).
+[^53]: Versiun tenor la cifra 2 da l’agiunta da la Lescha Innosuisse dals 17 da zer. 2016, en vigur dapi il 1. da schan. 2018 (AS 2016 4259, 2017 131; BBl 2015 9487).
 [^54]: SR 616.1
-[^55]: SR 313.0
-[^56]: Versiun tenor la cifra I da la LF dals 17 da dec. 2021 (midadas tar la promoziun da l’innovaziun), en vigur dapi il 1. da schan. 2023 (AS 2022 221; BBl 2021 480).
+[^55]: SR 616.1
+[^56]: SR 313.0
 [^57]: Versiun tenor la cifra I da la LF dals 17 da dec. 2021 (midadas tar la promoziun da l’innovaziun), en vigur dapi il 1. da schan. 2023 (AS 2022 221; BBl 2021 480).
-[^58]: Integrà tras la cifra I da la LF dals 27 da sett. 2013, en vigur dapi il 1. da mars 2014 (AS 2014 463; BBl 2013 1987).
+[^58]: Versiun tenor la cifra I da la LF dals 17 da dec. 2021 (midadas tar la promoziun da l’innovaziun), en vigur dapi il 1. da schan. 2023 (AS 2022 221; BBl 2021 480).
 [^59]: Integrà tras la cifra I da la LF dals 27 da sett. 2013, en vigur dapi il 1. da mars 2014 (AS 2014 463; BBl 2013 1987).
-[^60]: Oriundamain: lit. d. Versiun tenor la cifra I da la LF dals 30 da sett. 2016, en vigur dapi il 1. da mars 2017 (AS 2017 163; BBl 2016 3089).
-[^61]: Oriundamain: lit. e. Abolì tras la cifra I da la LF dals 30 da sett. 2016, cun effect dapi il 1. da mars 2017 (AS 2017 163; BBl 2016 3089).
-[^62]: Integrà tras la cifra I da la LF dals 16 da dec. 2022, en vigur dapi il 1. da fan. 2023 (AS 2023 226; BBl 2022 1137).
-[^63]: Ordinaziun (CE) nr. 723/2009 dal Cussegl dals 25 da zer. 2009 davart in rom giuridic cuminaivel applitgabel per in consorzi per ina infrastructura europeica da perscrutaziun (ERIC), ABl. L 206 dals 8 d’avust 2009, p. 1; midà l’ultima giada tras l’Ordinaziun (UE) nr. 1261/2013, ABl. L 326 dals 6 da dec. 2013, p. 1.
-[^64]: Versiun tenor la cifra I da la LF dals 25 da sett. 2020, en vigur dapi ils 15 d’avr. 2021 (AS 2021 186; BBl 2020 3681).
-[^65]: Versiun tenor la cifra 2 da l’agiunta da la Lescha Innosuisse dals 17 da zer. 2016, en vigur dapi il 1. da schan. 2018 (AS 2016 4259, 2017 131; BBl 2015 9487).
-[^66]: Integrà tras la cifra I da la LF dals 25 da sett. 2020, en vigur dapi ils 15 d’avr. 2021 (AS 2021 186; BBl 2020 3681).
-[^67]: SR 616.1
-[^68]: Versiun tenor la cifra 5 da l’agiunta da la LF dals 15 da zer. 2018 (revisiun dal dretg da surannaziun), en vigur dapi il 1. da schan. 2020 (AS 2018 5343; BBl 2014 235).
-[^69]: Integrà tras la cifra 5 da l’agiunta da la LF dals 15 da zer. 2018 (revisiun dal dretg da surannaziun), en vigur dapi il 1. da schan. 2020 (AS 2018 5343; BBl 2014 235).
-[^70]: SR 414.20
-[^71]: Expressiun tenor la cifra 2 da l’agiunta da la Lescha Innosuisse dals 17 da zer. 2016, en vigur dapi il 1. da schan. 2018 (AS 2016 4259, 2017 131; BBl 2015 9487). Questa midada è vegnida resguardada en l’entir decret.
-[^72]: SR 414.20
-[^73]: SR 414.110
-[^74]: SR 414.20
-[^75]: SR 414.110
-[^76]: Expressiun tenor la cifra 2 da l’agiunta da la Lescha Innosuisse dals 17 da zer. 2016, en vigur dapi il 1. da schan. 2018 (AS 2016 4259, 2017 131; BBl 2015 9487). Questa midada è vegnida resguardada en l’entir decret.
-[^77]: SR 172.010
-[^78]: Versiun tenor la cifra I da la LF dals 17 da dec. 2021 (midadas tar la promoziun da l’innovaziun), en vigur dapi il 1. da schan. 2023 (AS 2022 221; BBl 2021 480).
-[^79]: [AS 1984 28; 1992 1027 art. 19; 1993 901 agiunta cifra 4 2080 agiunta cifra 9; 1996 99; 2000 1858; 2003 4265; 2004 4261; 2006 2197 agiunta cifra 39; 2008 433; 2010 651; 2011 4497 cifra I 1; 2012 3655 cifra I 13; 2013 2639]
-[^80]: SR 414.20
-[^81]: La midada po vegnir consultada en la AS 2013 4425.
-[^82]: Integrà tras la cifra 2 da l’agiunta da la Lescha Innosuisse dals 17 da zer. 2016, en vigur dapi il 1. da schan. 2018 (AS 2016 4259, 2017 131; BBl 2015 9487).
-[^83]: SR 414.20
-[^84]: [AS 1984 28, 2008 433, 2010 651]
-[^85]: COCF dals 29 da nov. 2013.
-[^86]: SR 414.20, en vigur dapi il 1. da schan. 2015 (AS 2014 4103).
+[^60]: Integrà tras la cifra I da la LF dals 27 da sett. 2013, en vigur dapi il 1. da mars 2014 (AS 2014 463; BBl 2013 1987).
+[^61]: Oriundamain: lit. d. Versiun tenor la cifra I da la LF dals 30 da sett. 2016, en vigur dapi il 1. da mars 2017 (AS 2017 163; BBl 2016 3089).
+[^62]: Oriundamain: lit. e. Abolì tras la cifra I da la LF dals 30 da sett. 2016, cun effect dapi il 1. da mars 2017 (AS 2017 163; BBl 2016 3089).
+[^63]: Integrà tras la cifra I da la LF dals 16 da dec. 2022, en vigur dapi il 1. da fan. 2023 (AS 2023 226; BBl 2022 1137).
+[^64]: Ordinaziun (CE) nr. 723/2009 dal Cussegl dals 25 da zer. 2009 davart in rom giuridic cuminaivel applitgabel per in consorzi per ina infrastructura europeica da perscrutaziun (ERIC), ABl. L 206 dals 8 d’avust 2009, p. 1; midà l’ultima giada tras l’Ordinaziun (UE) nr. 1261/2013, ABl. L 326 dals 6 da dec. 2013, p. 1.
+[^65]: Versiun tenor la cifra I da la LF dals 25 da sett. 2020, en vigur dapi ils 15 d’avr. 2021 (AS 2021 186; BBl 2020 3681).
+[^66]: Versiun tenor la cifra 2 da l’agiunta da la Lescha Innosuisse dals 17 da zer. 2016, en vigur dapi il 1. da schan. 2018 (AS 2016 4259, 2017 131; BBl 2015 9487).
+[^67]: Integrà tras la cifra I da la LF dals 25 da sett. 2020, en vigur dapi ils 15 d’avr. 2021 (AS 2021 186; BBl 2020 3681).
+[^68]: SR 616.1
+[^69]: Versiun tenor la cifra 5 da l’agiunta da la LF dals 15 da zer. 2018 (revisiun dal dretg da surannaziun), en vigur dapi il 1. da schan. 2020 (AS 2018 5343; BBl 2014 235).
+[^70]: Integrà tras la cifra 5 da l’agiunta da la LF dals 15 da zer. 2018 (revisiun dal dretg da surannaziun), en vigur dapi il 1. da schan. 2020 (AS 2018 5343; BBl 2014 235).
+[^71]: SR 414.20
+[^72]: Expressiun tenor la cifra 2 da l’agiunta da la Lescha Innosuisse dals 17 da zer. 2016, en vigur dapi il 1. da schan. 2018 (AS 2016 4259, 2017 131; BBl 2015 9487). Questa midada è vegnida resguardada en l’entir decret.
+[^73]: SR 414.20
+[^74]: SR 414.110
+[^75]: SR 414.20
+[^76]: SR 414.110
+[^77]: Expressiun tenor la cifra 2 da l’agiunta da la Lescha Innosuisse dals 17 da zer. 2016, en vigur dapi il 1. da schan. 2018 (AS 2016 4259, 2017 131; BBl 2015 9487). Questa midada è vegnida resguardada en l’entir decret.
+[^78]: SR 172.010
+[^79]: Versiun tenor la cifra I da la LF dals 17 da dec. 2021 (midadas tar la promoziun da l’innovaziun), en vigur dapi il 1. da schan. 2023 (AS 2022 221; BBl 2021 480).
+[^80]: [AS 1984 28; 1992 1027 art. 19; 1993 901 agiunta cifra 4 2080 agiunta cifra 9; 1996 99; 2000 1858; 2003 4265; 2004 4261; 2006 2197 agiunta cifra 39; 2008 433; 2010 651; 2011 4497 cifra I 1; 2012 3655 cifra I 13; 2013 2639]
+[^81]: SR 414.20
+[^82]: La midada po vegnir consultada en la AS 2013 4425.
+[^83]: Integrà tras la cifra 2 da l’agiunta da la Lescha Innosuisse dals 17 da zer. 2016, en vigur dapi il 1. da schan. 2018 (AS 2016 4259, 2017 131; BBl 2015 9487).
+[^84]: SR 414.20
+[^85]: [AS 1984 28, 2008 433, 2010 651]
+[^86]: COCF dals 29 da nov. 2013.
+[^87]: SR 414.20, en vigur dapi il 1. da schan. 2015 (AS 2014 4103).
