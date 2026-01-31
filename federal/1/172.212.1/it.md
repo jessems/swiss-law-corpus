@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/282"
 title: "Ordinanza del 28 giugno 2000 sull'organizzazione del Dipartimento federale dell'interno (OOrg-DFI)"
 short: "OOrg-DFI"
 lang: "it"
-version: "2024-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/282/20241001/it/xml/fedlex-data-admin-ch-eli-cc-2000-282-20241001-it-xml-2.xml"
+version: "2026-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/282/20260201/it/xml/fedlex-data-admin-ch-eli-cc-2000-282-20260201-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sull’organizzazione del Dipartimento federale dell’interno
 
 (OOrg-DFI)
 
-del 28 giugno 2000 (Stato 1° ottobre 2024)
+del 28 giugno 2000 (Stato 1° febbraio 2026)
 
 Il Consiglio federale svizzero,
 
@@ -266,7 +266,7 @@ Assume inoltre, in stretta collaborazione in particolare con gli altri uffici fe
 
 - a. amministratore svizzero dei dati (*Swiss Data Steward*) e amministratore dei dati statistici (*Statistics Data Steward*);
 - b. Centro di competenza per la scienza dei dati (DSCC) della Confederazione;
-- c. segreteria della Rete di competenze per l’intelligenza artificiale (CNAI) della Confederazione;
+- c.[^42] ...
 - d. segreteria per l’Open Government Data dell’Amministrazione federale centrale.
 
 ###### Art. 11 Ufficio federale delle assicurazioni sociali
@@ -277,10 +277,10 @@ Assume inoltre, in stretta collaborazione in particolare con gli altri uffici fe
 
 L’UFAS persegue soprattutto gli obiettivi seguenti:
 
-- a.[^42] garantire la sicurezza sociale contro le conseguenze di vecchiaia, invalidità e perdita della persona che si assume il sostentamento e di perdita di guadagno delle persone che prestano il servizio militare, il servizio civile, il servizio di protezione civile;
+- a.[^43] garantire la sicurezza sociale contro le conseguenze di vecchiaia, invalidità e perdita della persona che si assume il sostentamento e di perdita di guadagno delle persone che prestano il servizio militare, il servizio civile, il servizio di protezione civile;
 - b. sviluppare in modo sostenibile le assicurazioni sociali tenendo conto della situazione sociale ed economica e dei suoi cambiamenti;
 - c. sostenere e promuovere la politica a favore delle famiglie, dei giovani, dei bambini e della maternità;
-- d.[^43] ...
+- d.[^44] ...
 - e. impegnarsi per raggiungere un equilibrio sociale tra gruppi di popolazione in grado di fornire prestazioni economiche differenti;
 
 <sup>3</sup>
@@ -292,9 +292,9 @@ Al fine di raggiungere questi obiettivi, l’UFAS assume le funzioni seguenti:
 - c. informa e consiglia nel settore delle assicurazioni sociali;
 - d. promuove, nel settore delle assicurazioni sociali, la collaborazione tra le cerchie interessate. Coordina ed adegua tra loro le varie misure tanto all’interno del proprio settore di competenze quanto con le ulteriori misure sociopolitiche della Confederazione, dei Cantoni, dei Comuni.
 
-###### Art. 12[^44] Ufficio federale della sicurezza alimentare e di veterinaria
+###### Art. 12[^45] Ufficio federale della sicurezza alimentare e di veterinaria
 
-<sup>1</sup> L’Ufficio federale della sicurezza alimentare e di veterinaria (USAV) è il centro di competenza della Confederazione nei settori della sicurezza alimentare e degli oggetti d’uso, dell’alimentazione, della salute animale, della protezione degli animali, dell’omologazione di prodotti fitosanitari e della protezione delle specie nel commercio internazionale.[^45]
+<sup>1</sup> L’Ufficio federale della sicurezza alimentare e di veterinaria (USAV) è il centro di competenza della Confederazione nei settori della sicurezza alimentare e degli oggetti d’uso, dell’alimentazione, della salute animale, della protezione degli animali, dell’omologazione di prodotti fitosanitari e della protezione delle specie nel commercio internazionale.[^46]
 
 <sup>2</sup>
 
@@ -306,50 +306,50 @@ Sulla base dei risultati della ricerca scientifica, l’USAV persegue soprattutt
 - d. garantire che gli animali siano indenni da epizoozie trasmissibili ad altri animali e agli esseri umani;
 - e. vigilare sulla protezione degli animali contro i dolori, le sofferenze e le lesioni e sull’utilizzazione sostenibile degli animali che vivono allo stato selvatico;
 - f. promuovere l’apertura dei mercati per le derrate alimentari, gli oggetti d’uso, gli animali e i prodotti animali;
-- g.[^46] valutare i prodotti fitosanitari per quanto concerne i loro effetti nocivi sulla salute degli utilizzatori non professionali, dei residenti e degli astanti;
-- h.[^47] garantire che i prodotti fitosanitari siano omologati conformemente alle prescrizioni.
+- g.[^47] valutare i prodotti fitosanitari per quanto concerne i loro effetti nocivi sulla salute degli utilizzatori non professionali, dei residenti e degli astanti;
+- h.[^48] garantire che i prodotti fitosanitari siano omologati conformemente alle prescrizioni.
 
-<sup>3</sup> L’USAV prepara e partecipa all’elaborazione di atti normativi nei settori della sicurezza alimentare e degli oggetti d’uso, dell’alimentazione, della salute animale, della protezione degli animali, dell’omologazione di prodotti fitosanitari e della protezione delle specie nel commercio internazionale. Controlla e coordina la loro esecuzione.[^48]
+<sup>3</sup> L’USAV prepara e partecipa all’elaborazione di atti normativi nei settori della sicurezza alimentare e degli oggetti d’uso, dell’alimentazione, della salute animale, della protezione degli animali, dell’omologazione di prodotti fitosanitari e della protezione delle specie nel commercio internazionale. Controlla e coordina la loro esecuzione.[^49]
 
-<sup>4</sup> All’USAV è subordinato, in quanto istituto di ricerca, l’Istituto di virologia e di immunologia (IVI). L’IVI è il centro di competenza della Confederazione in materia di lotta contro le epizoozie. Si occupa segnatamente della diagnostica, della sorveglianza e del controllo delle epizoozie altamente contagiose nell’intento di impedire danni sanitari ed economici.[^49]
+<sup>4</sup> All’USAV è subordinato, in quanto istituto di ricerca, l’Istituto di virologia e di immunologia (IVI). L’IVI è il centro di competenza della Confederazione in materia di lotta contro le epizoozie. Si occupa segnatamente della diagnostica, della sorveglianza e del controllo delle epizoozie altamente contagiose nell’intento di impedire danni sanitari ed economici.[^50]
 
-<sup>5</sup> All’USAV è aggregata amministrativamente l’Unità federale per la filiera agroalimentare (UFAL). È condotta congiuntamente dai direttori dell’Ufficio federale dell’agricoltura e dell’USAV. Sostiene tali uffici nei compiti di vigilanza sull’esecuzione della legislazione in materia di salute dei vegetali, alimenti per animali, epizoozie, protezione degli animali e derrate alimentari, nonché nell’elaborazione del piano di controllo nazionale pluriennale. Quale organo di coordinamento contribuisce a garantire la sicurezza delle derrate alimentari in tutte le fasi di produzione lungo la catena alimentare.[^50]
+<sup>5</sup> All’USAV è aggregata amministrativamente l’Unità federale per la filiera agroalimentare (UFAL). È condotta congiuntamente dai direttori dell’Ufficio federale dell’agricoltura e dell’USAV. Sostiene tali uffici nei compiti di vigilanza sull’esecuzione della legislazione in materia di salute dei vegetali, alimenti per animali, epizoozie, protezione degli animali e derrate alimentari, nonché nell’elaborazione del piano di controllo nazionale pluriennale. Quale organo di coordinamento contribuisce a garantire la sicurezza delle derrate alimentari in tutte le fasi di produzione lungo la catena alimentare.[^51]
 
-<sup>6</sup> AllʼUSAV è aggregato amministrativamente e tecnicamente il servizio d’omologazione dei prodotti fitosanitari.[^51]
+<sup>6</sup> AllʼUSAV è aggregato amministrativamente e tecnicamente il servizio d’omologazione dei prodotti fitosanitari.[^52]
 
-###### Art. 13[^52]
+###### Art. 13[^53]
 
-###### Art. 14 e 15[^53]
+###### Art. 14 e 15[^54]
 
 # Capitolo 3: Unità amministrative dell’amministrazione federale decentrata
 
-###### Art. 16[^54]
+###### Art. 16[^55]
 
-###### Art. 16a[^55]
+###### Art. 16a[^56]
 
-###### Art. 16b e 16c[^56]
+###### Art. 16b e 16c[^57]
 
-###### Art. 16d[^57] Museo nazionale svizzero
+###### Art. 16d[^58] Museo nazionale svizzero
 
-I compiti e l’organizzazione del Museo nazionale svizzero (MNS) sono disciplinati nella legge del 12 giugno 2009[^58] sui musei e le collezioni.
+I compiti e l’organizzazione del Museo nazionale svizzero (MNS) sono disciplinati nella legge del 12 giugno 2009[^59] sui musei e le collezioni.
 
-###### Art. 16e[^59] Fondazione «Pro Helvetia»
+###### Art. 16e[^60] Fondazione «Pro Helvetia»
 
-<sup>1</sup> I compiti e l’organizzazione della Fondazione «Pro Helvetia» sono disciplinati nella legge dell’11 dicembre 2009[^60] sulla promozione della cultura.
+<sup>1</sup> I compiti e l’organizzazione della Fondazione «Pro Helvetia» sono disciplinati nella legge dell’11 dicembre 2009[^61] sulla promozione della cultura.
 
-<sup>2</sup> Il personale della Fondazione «Pro Helvetia» è assunto secondo le disposizioni del Codice delle obbligazioni[^61].
+<sup>2</sup> Il personale della Fondazione «Pro Helvetia» è assunto secondo le disposizioni del Codice delle obbligazioni[^62].
 
-###### Art. 16f[^62] Istituto svizzero per gli agenti terapeutici
+###### Art. 16f[^63] Istituto svizzero per gli agenti terapeutici
 
 <sup>1</sup> L’Istituto svizzero per gli agenti terapeutici (Swissmedic) con sede a Berna è l’autorità di vigilanza della Confederazione per gli agenti terapeutici.
 
-<sup>2</sup> Il suo statuto, i suoi compiti, le sue competenze e la sua organizzazione sono disciplinati dalla legge del 15 dicembre 2000[^63] sugli agenti terapeutici.
+<sup>2</sup> Il suo statuto, i suoi compiti, le sue competenze e la sua organizzazione sono disciplinati dalla legge del 15 dicembre 2000[^64] sugli agenti terapeutici.
 
-###### Art. 16g[^64]
+###### Art. 16g[^65]
 
-###### Art. 16h[^65] Compenswiss (Fondi di compensazione AVS/AI/IPG)
+###### Art. 16h[^66] Compenswiss (Fondi di compensazione AVS/AI/IPG)
 
-I compiti e l’organizzazione di Compenswiss (Fondi di compensazione AVS/AI/IPG) sono disciplinati nella legge del 16 giugno 2017[^66] sui fondi di compensazione.
+I compiti e l’organizzazione di Compenswiss (Fondi di compensazione AVS/AI/IPG) sono disciplinati nella legge del 16 giugno 2017[^67] sui fondi di compensazione.
 
 # Capitolo 4: Disposizioni finali
 
@@ -359,11 +359,11 @@ Il Dipartimento emana un regolamento interno ai sensi dell’articolo 29 OLOGA.
 
 ###### Art. 18 Abrogazione del diritto vigente
 
-L’ordinanza istitutiva del 24 febbraio 1988[^67] dell’Ufficio per l’uguaglianza fra donna e uomo è abrogata.
+L’ordinanza istitutiva del 24 febbraio 1988[^68] dell’Ufficio per l’uguaglianza fra donna e uomo è abrogata.
 
 ###### Art. 19 Modifica del diritto vigente
 
-...[^68]
+...[^69]
 
 ###### Art. 20 Entrata in vigore
 
@@ -371,69 +371,70 @@ La presente ordinanza entra in vigore il 1° agosto 20
 
 [^1]: RS 172.010
 [^2]: RS 172.010.1
-[^3]: Abrogata dal n. I 4 dell’O del 15 giu. 2012 (Riorganizzazione dei dipartimenti), con effetto dal 1° gen. 2013 (RU 2012 3631).
-[^4]: Nuovo testo giusta il n. I dell’O del 23 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 723).
-[^5]: Introdotta dal n. I dell’O del 23 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 723).
-[^6]: Introdotta dal n. I dell’O del 23 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 723).
-[^7]: Introdotta dal n. I 4 dell’O del 15 giu. 2012 (Riorganizzazione dei dipartimenti), in vigore dal 1° gen. 2013 (RU 2012 3631).
-[^8]: Nuovo testo giusta il n. I dell’O del 23 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 723).
+[^3]: Abrogata dalla cifra I n. 4 dell’O del 15 giu. 2012 (Riorganizzazione dei dipartimenti), con effetto dal 1° gen. 2013 (RU 2012 3631).
+[^4]: Nuovo testo giusta la cifra I dell’O del 23 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 723).
+[^5]: Introdotta dalla cifra I dell’O del 23 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 723).
+[^6]: Introdotta dalla cifra I dell’O del 23 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 723).
+[^7]: Introdotta dalla cifra I n. 4 dell’O del 15 giu. 2012 (Riorganizzazione dei dipartimenti), in vigore dal 1° gen. 2013 (RU 2012 3631).
+[^8]: Nuovo testo giusta la cifra I dell’O del 23 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 723).
 [^9]: Introdotto dall’all. 2 n. 2 dell’O del 19 nov. 2003 sui disabili, in vigore dal 1° gen. 2004 (RU 2003 4501).
 [^10]: Nuovo testo giusta l’art. 13 cpv. 2 dell’O del 14 ott. 2009 sui progetti in favore dei diritti umani e contro il razzismo, in vigore dal 1° gen. 2010 (RU 2009 5327).
-[^11]: Introdotta dall’all. 3 n. II 1 dell’O del 3 nov. 2021 concernente Identitas AG e la banca dati sul traffico di animali, in vigore dal 1° gen. 2022 (RU 2021 751).
+[^11]: Introdotta dall’all. 3 cifra II n. 1 dell’O del 3 nov. 2021 concernente Identitas AG e la banca dati sul traffico di animali, in vigore dal 1° gen. 2022 (RU 2021 751).
 [^12]: RS 916.40
 [^13]: Introdotto dall’all. 2 n. 2 dell’O del 19 nov. 2003 sui disabili, in vigore dal 1° gen. 2004 (RU 2003 4501).
 [^14]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937). Di detta mod. è tenuto conto in tutto il presente testo.
 [^15]: RS 151.3
 [^16]: RS 151.31
-[^17]: Nuovo testo giusta l’all. 3 n. II 1 dell’O del 3 nov. 2021 concernente Identitas AG e la banca dati sul traffico di animali, in vigore dal 1° gen. 2022 (RU 2021 751).
-[^18]: Nuova espr. giusta l’all. 3 n. II 1 dell’O del 3 nov. 2021 concernente Identitas AG e la banca dati sul traffico di animali, in vigore dal 1° gen. 2022 (RU 2021 751).
-[^19]: Nuovo testo giusta il n. I dell’O del 23 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 723).
+[^17]: Nuovo testo giusta l’all. 3 cifra II n. 1 dell’O del 3 nov. 2021 concernente Identitas AG e la banca dati sul traffico di animali, in vigore dal 1° gen. 2022 (RU 2021 751).
+[^18]: Nuova espr. giusta l’all. 3 cifra II n. 1 dell’O del 3 nov. 2021 concernente Identitas AG e la banca dati sul traffico di animali, in vigore dal 1° gen. 2022 (RU 2021 751).
+[^19]: Nuovo testo giusta la cifra I dell’O del 23 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 723).
 [^20]: RS 0.311.35
 [^21]: RS 151.1
 [^22]: RS 311.039.7
 [^23]: RS 172.056.11
 [^24]: Nuovo testo giusta l’art. 28 dell’O del 13 apr. 2005 sul trasferimento dei beni culturali, in vigore dal 1° giu. 2005 (RU 2010 2653).
-[^25]: Abrogata dal n. I dell’O del 10 dic. 2004, con effetto dal 1° gen. 2005 (RU 2004 5255).
+[^25]: Abrogata dalla cifra I dell’O del 10 dic. 2004, con effetto dal 1° gen. 2005 (RU 2004 5255).
 [^26]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937). Di detta mod. è tenuto conto in tutto il presente testo.
-[^27]: Nuovo testo giusta il n. I dell’O del 15 dic. 2003, in vigore dal 1° gen. 2004 (RU 2003 5009).
-[^28]: Introdotta dal n. I dell’O del 15 dic. 2003, in vigore dal 1° gen. 2004 (RU 2003 5009).
-[^29]: Introdotta dal n. I dell’O del 15 dic. 2003, in vigore dal 1° gen. 2004 (RU 2003 5009).
-[^30]: Nuovo testo giusta il n. I dell’O del 15 dic. 2003, in vigore dal 1° gen. 2004 (RU 2003 5009).
-[^31]: Nuovo testo giusta il n. I dell’O dell’8 mag. 2013, in vigore dal 1° gen. 2014 (RU 2013 1447).
-[^32]: Nuovo testo giusta il n. I dell’O dell’8 mag. 2013, in vigore dal 1° gen. 2014 (RU 2013 1447).
-[^33]: Introdotta dal n. I dell’O del 15 dic. 2003 (RU 2003 5009). Nuovo testo giusta il n. I dell’O dell’8 mag. 2013, in vigore dal 1° gen. 2014 (RU 2013 1447).
-[^34]: Introdotto dal n. I dell’O dell’8 mag. 2013 (RU 2013 1447). Nuovo testo giusta l’all. 4 n. II 1 dell’O del 28 ago. 2024 sui prodotti del tabacco, in vigore dal 1° ott. 2024 (RU 2024 491).
-[^35]: Introdotto dal n. I dell’O dell’8 mag. 2013, in vigore dal 1° gen. 2014 (RU 2013 1447).
-[^36]: Introdotto dal n. I dell’O dell’8 mag. 2013, in vigore dal 1° gen. 2014 (RU 2013 1447).
+[^27]: Nuovo testo giusta la cifra I dell’O del 15 dic. 2003, in vigore dal 1° gen. 2004 (RU 2003 5009).
+[^28]: Introdotta dalla cifra I dell’O del 15 dic. 2003, in vigore dal 1° gen. 2004 (RU 2003 5009).
+[^29]: Introdotta dalla cifra I dell’O del 15 dic. 2003, in vigore dal 1° gen. 2004 (RU 2003 5009).
+[^30]: Nuovo testo giusta la cifra I dell’O del 15 dic. 2003, in vigore dal 1° gen. 2004 (RU 2003 5009).
+[^31]: Nuovo testo giusta la cifra I dell’O dell’8 mag. 2013, in vigore dal 1° gen. 2014 (RU 2013 1447).
+[^32]: Nuovo testo giusta la cifra I dell’O dell’8 mag. 2013, in vigore dal 1° gen. 2014 (RU 2013 1447).
+[^33]: Introdotta dalla cifra I dell’O del 15 dic. 2003 (RU 2003 5009). Nuovo testo giusta la cifra I dell’O dell’8 mag. 2013, in vigore dal 1° gen. 2014 (RU 2013 1447).
+[^34]: Introdotto dalla cifra I dell’O dell’8 mag. 2013 (RU 2013 1447). Nuovo testo giusta l’all. 4 cifra II n. 1 dell’O del 28 ago. 2024 sui prodotti del tabacco, in vigore dal 1° ott. 2024 (RU 2024 491).
+[^35]: Introdotto dalla cifra I dell’O dell’8 mag. 2013, in vigore dal 1° gen. 2014 (RU 2013 1447).
+[^36]: Introdotto dalla cifra I dell’O dell’8 mag. 2013, in vigore dal 1° gen. 2014 (RU 2013 1447).
 [^37]: Nuovo testo giusta l’all. n. 3 dell’O del 27 apr. 2005, in vigore dal 1° lug. 2005 (RU 2005 2885).
-[^38]: Nuovo testo giusta il n. I dell’O del 15 dic. 2003, in vigore dal 1° gen. 2004 (RU 2003 5009).
-[^39]: Nuovo testo giusta il n. I dell’O del 15 dic. 2003, in vigore dal 1° gen. 2004 (RU 2003 5009).
-[^40]: Nuovo testo giusta il n. I dell’O del 23 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 723).
+[^38]: Nuovo testo giusta la cifra I dell’O del 15 dic. 2003, in vigore dal 1° gen. 2004 (RU 2003 5009).
+[^39]: Nuovo testo giusta la cifra I dell’O del 15 dic. 2003, in vigore dal 1° gen. 2004 (RU 2003 5009).
+[^40]: Nuovo testo giusta la cifra I dell’O del 23 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 723).
 [^41]: RS 431.01
-[^42]: Nuovo testo giusta il n. I dell’O del 15 dic. 2003, in vigore dal 1° gen. 2004 (RU 2003 5009).
-[^43]: Abrogata dal n. I dell’O del 15 dic. 2003, con effetto dal 1° gen. 2004 (RU 2003 5009).
-[^44]: Nuovo testo giusta il n. I dell’O dell’8 mag. 2013, in vigore dal 1° gen. 2014 (RU 2013 1447).
-[^45]: Nuovo testo giusta l’all. n. 1 dell’O del 17 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 760).
-[^46]: Introdotta dall’all. n. 1 dell’O del 17 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 760).
+[^42]: Abrogata dalla cifra II dell’O del 12 dic. 2025, con effetto dal 1° feb. 2026 (RU 2025 869).
+[^43]: Nuovo testo giusta la cifra I dell’O del 15 dic. 2003, in vigore dal 1° gen. 2004 (RU 2003 5009).
+[^44]: Abrogata dalla cifra I dell’O del 15 dic. 2003, con effetto dal 1° gen. 2004 (RU 2003 5009).
+[^45]: Nuovo testo giusta la cifra I dell’O dell’8 mag. 2013, in vigore dal 1° gen. 2014 (RU 2013 1447).
+[^46]: Nuovo testo giusta l’all. n. 1 dell’O del 17 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 760).
 [^47]: Introdotta dall’all. n. 1 dell’O del 17 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 760).
-[^48]: Nuovo testo giusta l’all. n. 1 dell’O del 17 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 760).
-[^49]: Nuovo testo giusta il n. I dell’O del 23 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 723).
-[^50]: Nuovo testo giusta l’all. 4 n. 1 dell’O del 27 mag. 2020 sul piano di controllo nazionale pluriennale della filiera agroalimentare e degli oggetti d’uso, in vigore dal 1° lug. 2020 (RU 2020 2441).
-[^51]: Introdotto dall’all. n. 1 dell’O del 17 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 760).
-[^52]: Abrogato dal n. I 4 dell’O del 15 giu. 2012 (Riorganizzazione dei dipartimenti), con effetto dal 1° gen. 2013 (RU 2012 3631).
-[^53]: Abrogati dal n. I dell’O del 18 ago. 2004, con effetto dal 1° gen. 2005 (RU 2004 4123).
-[^54]: Abrogato dal n. I 4 dell’O del 15 giu. 2012 (Riorganizzazione dei dipartimenti), con effetto dal 15 gen. 2013 (RU 2012 3631, 2013 199).
-[^55]: Introdotto dall’art. 13 n. 2 dell’O del 28 set. 2001 concernente l’organizzazione dell’Istituto svizzero per gli agenti terapeutici (RU 2001 3025). Abrogato dal n. I 4 dell’O del 15 giu. 2012 (Riorganizzazione dei dipartimenti), con effetto dal 15 gen. 2013 (RU 2012 3631, 2013 199).
-[^56]: Introdotti dall’all. 3 n. 4 dell’O del 30 giu. 2010 (RU 2010 3175). Abrogati dal n. I 4 dell’O del 15 giu. 2012 (Riorganizzazione dei dipartimenti), con effetto dal 15 gen. 2013 (RU 2012 3631, 2013 199).
-[^57]: Introdotto dall’all. 3 n. 4 dell’O del 30 giu. 2010, in vigore dal 1° ago. 2010 (RU 2010 3175).
-[^58]: RS 432.30
-[^59]: Introdotto dall’all. 3 n. 4 dell’O del 30 giu. 2010, in vigore dal 1° ago. 2010 (RU 2010 3175).
-[^60]: RS 442.1. Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1°gen. 2012.
-[^61]: RS 220
-[^62]: Introdotto dall’all. 3 n. 4 dell’O del 30 giu. 2010 (RU 2010 3175). Nuovo testo giusta l’all. 6 n. II 12 dell’O del 21 set. 2018 sui medicamenti, in vigore dal 1° gen. 2019 (RU 2018 3577).
-[^63]: RS 812.21
-[^64]: Introdotto dal n. I dell’O del 10 giu. 2011 (RU 2011 3321). Abrogato dal n. I dell’O del 23 nov. 2022, con effetto dal 1° gen. 2023 (RU 2022 723).
-[^65]: Introdotto dal n. I dell’O del 23 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 723).
-[^66]: RS 830.2
-[^67]: [RU 1988 408]
-[^68]: Le mod. possono essere consultate alla RU 2000 1837.
+[^48]: Introdotta dall’all. n. 1 dell’O del 17 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 760).
+[^49]: Nuovo testo giusta l’all. n. 1 dell’O del 17 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 760).
+[^50]: Nuovo testo giusta la cifra I dell’O del 23 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 723).
+[^51]: Nuovo testo giusta l’all. 4 n. 1 dell’O del 27 mag. 2020 sul piano di controllo nazionale pluriennale della filiera agroalimentare e degli oggetti d’uso, in vigore dal 1° lug. 2020 (RU 2020 2441).
+[^52]: Introdotto dall’all. n. 1 dell’O del 17 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 760).
+[^53]: Abrogato dalla cifra I n. 4 dell’O del 15 giu. 2012 (Riorganizzazione dei dipartimenti), con effetto dal 1° gen. 2013 (RU 2012 3631).
+[^54]: Abrogati dalla cifra I dell’O del 18 ago. 2004, con effetto dal 1° gen. 2005 (RU 2004 4123).
+[^55]: Abrogato dalla cifra I n. 4 dell’O del 15 giu. 2012 (Riorganizzazione dei dipartimenti), con effetto dal 15 gen. 2013 (RU 2012 3631, 2013 199).
+[^56]: Introdotto dall’art. 13 n. 2 dell’O del 28 set. 2001 concernente l’organizzazione dell’Istituto svizzero per gli agenti terapeutici (RU 2001 3025). Abrogato dalla cifra I n. 4 dell’O del 15 giu. 2012 (Riorganizzazione dei dipartimenti), con effetto dal 15 gen. 2013 (RU 2012 3631, 2013 199).
+[^57]: Introdotti dall’all. 3 n. 4 dell’O del 30 giu. 2010 (RU 2010 3175). Abrogati dalla cifra I n. 4 dell’O del 15 giu. 2012 (Riorganizzazione dei dipartimenti), con effetto dal 15 gen. 2013 (RU 2012 3631, 2013 199).
+[^58]: Introdotto dall’all. 3 n. 4 dell’O del 30 giu. 2010, in vigore dal 1° ago. 2010 (RU 2010 3175).
+[^59]: RS 432.30
+[^60]: Introdotto dall’all. 3 n. 4 dell’O del 30 giu. 2010, in vigore dal 1° ago. 2010 (RU 2010 3175).
+[^61]: RS 442.1. Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1°gen. 2012.
+[^62]: RS 220
+[^63]: Introdotto dall’all. 3 n. 4 dell’O del 30 giu. 2010 (RU 2010 3175). Nuovo testo giusta l’all. 6 cifra II n. 12 dell’O del 21 set. 2018 sui medicamenti, in vigore dal 1° gen. 2019 (RU 2018 3577).
+[^64]: RS 812.21
+[^65]: Introdotto dalla cifra I dell’O del 10 giu. 2011 (RU 2011 3321). Abrogato dalla cifra I dell’O del 23 nov. 2022, con effetto dal 1° gen. 2023 (RU 2022 723).
+[^66]: Introdotto dalla cifra I dell’O del 23 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 723).
+[^67]: RS 830.2
+[^68]: [RU 1988 408]
+[^69]: Le mod. possono essere consultate alla RU 2000 1837.
