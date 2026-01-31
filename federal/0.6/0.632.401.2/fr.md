@@ -4,8 +4,8 @@ sr: "0.632.401.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/1972/3163_3217_2997"
 title: "Protocole n<sup>o</sup> 2 du 22 juillet 1972 concernant certains produits agricoles transformés (avec tableaux)"
 lang: "fr"
-version: "2025-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1972/3163_3217_2997/20250201/fr/xml/fedlex-data-admin-ch-eli-cc-1972-3163_3217_2997-20250201-fr-xml.xml"
+version: "2026-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1972/3163_3217_2997/20260201/fr/xml/fedlex-data-admin-ch-eli-cc-1972-3163_3217_2997-20260201-fr-xml.xml"
 format: "akn"
 ---
 
@@ -25,7 +25,7 @@ Ratification suisse communiquée le 21 décembre 1972
 
 Entré en vigueur pour la Suisse le 1<sup>er</sup> janvier 1973
 
-(État le 1<sup>er</sup> février 2025)
+(État le 1<sup>er</sup> février 2026)
 
 ###### Art. 1 Principes généraux
 
@@ -259,18 +259,18 @@ Tableau III
 | Matière première agricole | Prix de <br>référence <br>intérieur suisse | Prix de <br>référence <br>intérieur UE | **Art. 4, par. 1** Appliqué <br>du côté suisse <br>Différence prix <br>de référence <br>Suisse/UE | **Art. 3, par. 3** Appliqué <br>du côté UE <br>Différence prix <br>de référence <br>Suisse/UE |
 |---|---|---|---|---|
 |  | CHF par <br>100 kg net | CHF par <br>100 kg net | CHF par <br>100 kg net | EUR par <br>100 kg net |
-| Blé tendre | 60,35 | 20,93 | 39,40 | 0,00 |
+| Blé tendre | 61,60 | 20,70 | 40,90 | 0,00 |
 | Froment (blé) dur | – | – | 1,20 | 0,00 |
-| Seigle | 47,37 | 18,48 | 28,90 | 0,00 |
+| Seigle | 49,70 | 18,95 | 30,75 | 0,00 |
 | Orge | – | – | – | – |
 | Maïs | – | – | – | – |
-| Farine de blé tendre | 100,37 | 42,47 | 57,90 | 0,00 |
-| Lait entier en poudre | 724,26 | 356,22 | 368,05 | 0,00 |
-| Lait écrémé en poudre | 498,09 | 237,55 | 260,55 | 0,00 |
-| Beurre | 1247,15 | 556,88 | 690,25 | 0,00 |
+| Farine de blé tendre | 99,69 | 41,99 | 57,70 | 0,00 |
+| Lait entier en poudre | 735,42 | 408,49 | 326,95 | 0,00 |
+| Lait écrémé en poudre | 502,50 | 234,21 | 268,30 | 0,00 |
+| Beurre | 1262,92 | 710,62 | 552,30 | 0,00 |
 | Sucre blanc | – | – | – | – |
 | Œufs | – | – | 38,00 | 0,00 |
-| Pommes de terre fraîches | 42,31 | 20,55 | 21,75 | 0,00 |
+| Pommes de terre fraîches | 43,89 | 20,87 | 23,00 | 0,00 |
 | Graisse végétale | – | – | 170,00 | 0,00 |
 
 Tableau IV
@@ -283,18 +283,18 @@ Tableau IV
 | Matière première agricole | **Montant de base appliqué****<br>du côté suisse****<br>**Art. 3, par. 2 | **Montant de base appliqué****<br>du côté UE****<br>**Art. 4, par. 2 |
 |---|---|---|
 |  | CHF par 100 kg net | EUR par 100 kg net |
-| Blé tendre | 29,80 | 0,00 |
+| Blé tendre | 30,65 | 0,00 |
 | Froment (blé) dur | 1,00 | 0,00 |
-| Seigle | 22,75 | 0,00 |
+| Seigle | 24,85 | 0,00 |
 | Orge | – | – |
 | Maïs | – | – |
-| Farine de blé tendre | 47,20 | 0,00 |
-| Lait entier en poudre | 299,95 | 0,00 |
-| Lait écrémé en poudre | 212,35 | 0,00 |
-| Beurre | 549,35 | 0,00 |
+| Farine de blé tendre | 47,05 | 0,00 |
+| Lait entier en poudre | 266,45 | 0,00 |
+| Lait écrémé en poudre | 218,65 | 0,00 |
+| Beurre | 450,10 | 0,00 |
 | Sucre blanc | – | – |
 | Œufs | 30,95 | 0,00 |
-| Pommes de terre fraîches | 15,75 | 0,00 |
+| Pommes de terre fraîches | 16,10 | 0,00 |
 | Graisse végétale | 138,55 | 0,00 |
 
 - c) Le droit de douane pour les produits énumérés dans le tableau ci-dessous est égal à zéro.
