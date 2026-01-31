@@ -4,8 +4,8 @@ sr: "412.101.220.49"
 eli: "https://fedlex.data.admin.ch/eli/cc/2017/625"
 title: "Ordinanza della SEFRI del 12 ottobre 2017 sulla formazione professionale di base Assistente di manutenzione per automobili con certificato federale di formazione pratica (CFP)"
 lang: "it"
-version: "2024-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/625/20240401/it/xml/fedlex-data-admin-ch-eli-cc-2017-625-20240401-it-xml-8.xml"
+version: "2026-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/625/20260201/it/xml/fedlex-data-admin-ch-eli-cc-2017-625-20260201-it-xml.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordinanza della SEFRI<br>sulla formazione professionale di base <br>Assistente di manutenzione per automobili <br>con certificato federale di formazione pratica (CFP)
 
-del 12 ottobre 2017 (Stato 1° aprile 2024)
+del 12 ottobre 2017 (Stato 1° febbraio 2026)
 
 | 46318 | Assistente di manutenzione per automobili CFP Automobil-Assistentin EBA/Automobil-Assistent EBA Assistante en maintenance d’automobiles AFP/ <br>Assistant en maintenance d’automobiles AFP |
 |---|---|
@@ -111,7 +111,7 @@ La formazione professionale pratica in azienda comprende in media quattro giorna
 
 <sup>2</sup> D’intesa con le autorità cantonali e le organizzazioni del mondo del lavoro competenti sono ammessi spostamenti minimi di lezioni da un anno di formazione all’altro in un campo di competenze operative. Deve essere comunque garantito il raggiungimento degli obiettivi di formazione prestabiliti.
 
-<sup>3</sup> Per gli insegnamenti di cultura generale fa stato l’ordinanza della SEFRI del 27 aprile 2006[^6] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
+<sup>3</sup> Per gli insegnamenti di cultura generale fa stato l’ordinanza della SEFRI del 9 aprile 2025[^6] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.[^7]
 
 <sup>4</sup> La lingua d’insegnamento è la lingua nazionale del luogo in cui si trova la scuola professionale. Oltre a questa lingua, i Cantoni possono autorizzare altre lingue d’insegnamento.
 
@@ -140,7 +140,7 @@ La formazione professionale pratica in azienda comprende in media quattro giorna
 
 ###### Art. 9
 
-<sup>1</sup> All’entrata in vigore della presente ordinanza è disponibile un piano di formazione[^7], emanato dalla competente organizzazione del mondo del lavoro e approvato dalla SEFRI.
+<sup>1</sup> All’entrata in vigore della presente ordinanza è disponibile un piano di formazione[^8], emanato dalla competente organizzazione del mondo del lavoro e approvato dalla SEFRI.
 
 <sup>2</sup>
 
@@ -158,28 +158,32 @@ Il piano di formazione:
 
 # Sezione 6: Requisiti per i formatori e numero massimo di persone in formazione in azienda
 
-###### Art. 10 Requisiti professionali richiesti ai formatori
+###### Art. 10[^9] Requisiti professionali richiesti ai formatori
+
+<sup>1</sup>
 
 Il formatore soddisfa i requisiti professionali se possiede una delle qualifiche seguenti:
 
-- a. attestato federale di capacità meccanico di manutenzione per automobili AFC con almeno tre anni di esperienza nel campo d’insegnamento e modulo didattico UPSA con diploma;
-- b. attestato federale di capacità di meccatronico d’automobili AFC con almeno tre anni di esperienza professionale nel campo d’insegnamento e modulo didattico UPSA con diploma;
-- c. riparatore di autoveicoli qualificato con almeno cinque anni di esperienza professionale nel campo d’insegnamento e modulo didattico UPSA con diploma;
-- d. meccanico d’automobili qualificato con almeno tre anni di esperienza professionale nel campo d’insegnamento e modulo didattico UPSA con diploma;
-- e. elettricista-elettronico per autoveicoli qualificato con almeno tre anni di esperienza professionale nel campo d’insegnamento e modulo didattico UPSA con diploma;
-- f. titolo della formazione professionale superiore in ambito pertinente.
+- a. attestato federale di capacità di meccanico di manutenzione per automobili AFC e almeno tre anni di esperienza professionale nel campo d’insegnamento;
+- b. attestato federale di capacità di meccatronico d’automobili AFC e almeno tre anni di esperienza professionale nel campo d’insegnamento;
+- c. attestato federale di capacità di una professione affine con le necessarie conoscenze professionali nel campo di attività del meccanico di manutenzione per automobili AFC o del meccatronico d’automobili AFC e almeno tre anni di esperienza professionale nel campo d’insegnamento;
+- d. titolo della formazione professionale superiore in ambito pertinente e almeno due anni di esperienza professionale nel campo d’insegnamento.
+
+<sup>2</sup> Oltre alle qualifiche di cui al capoverso 1, i formatori hanno conseguito l’attestato di un modulo didattico dell’Unione professionale svizzera dell’automobile (UPSA).
 
 ###### Art. 11 Numero massimo di persone in formazione in azienda
 
-<sup>1</sup> Nelle aziende che impiegano un formatore al 100 per cento o due formatori ciascuno almeno al 60 per cento può svolgere il tirocinio una persona in formazione.
+<sup>1</sup> Nelle aziende che impiegano un formatore all’80 per cento o due formatori ciascuno almeno al 50 per cento può svolgere il tirocinio una persona in formazione.[^10]
 
-<sup>2</sup> Per ogni altro specialista impiegato al 100 per cento o per ogni due specialisti in più impiegati ciascuno almeno al 60 per cento può svolgere il tirocinio una persona in formazione in più.
+<sup>2</sup> Per ogni altro specialista impiegato all’80 per cento o per ogni due specialisti in più impiegati ciascuno almeno al 50 per cento può svolgere il tirocinio una persona in formazione in più.[^11]
 
 <sup>3</sup> È considerato specialista il titolare di un attestato federale di capacità, di un certificato federale di formazione pratica o di una qualifica equivalente nel campo della persona in formazione.
 
 <sup>4</sup> Nelle aziende che possono impiegare soltanto una persona in formazione una seconda persona può iniziare il tirocinio quando la prima inizia l’ultimo anno della formazione professionale di base.
 
 <sup>5</sup> In casi particolari l’autorità cantonale può autorizzare un numero maggiore di persone in formazione nelle aziende che da più anni svolgono la loro funzione di formazione con risultati particolarmente positivi.
+
+<sup>6</sup> L’azienda pianifica gli orari lavorativi dei formatori e degli specialisti affinché, durante la pratica professionale, la persona in formazione possa essere seguita da un formatore o da uno specialista.[^12]
 
 # Sezione 7: Documentazione dell’apprendimento, rapporto di formazione e documentazione delle prestazioni
 
@@ -233,33 +237,22 @@ Nelle procedure di qualificazione occorre dimostrare di aver acquisito le compet
 
 Nella procedura di qualificazione con esame finale sono esaminate, nel modo sotto indicato, le competenze operative nei campi di qualificazione seguenti:
 
-- a.
-  «lavoro pratico», sotto forma di lavoro pratico prestabilito della durata di cinque ore e 50 minuti. Vale quanto segue:
+- a.[^13]
+  «lavoro pratico», sotto forma di lavoro pratico prestabilito della durata di 6 ore e 20 minuti; vale quanto segue:
   - 1. l’esame per questo campo di qualificazione ha luogo verso la fine della formazione professionale di base,
   - 2. la persona in formazione deve dimostrare di essere in grado di svolgere le attività richieste in modo professionalmente corretto e adeguato alle necessità e alla situazione,
   - 3. è ammessa la consultazione della documentazione dell’apprendimento e dei corsi interaziendali,
-  - 4. il campo di qualificazione comprende i campi di competenze operative sottoelencati con le ponderazioni seguenti:
+  - 4. il campo di qualificazione comprende i campi di competenze operative sottoelencati e il colloquio professionale della durata di 30 minuti con le ponderazioni seguenti:
 
 | Voce | Campi di competenze operative | Ponderazione |
 |---|---|---|
-| 1 | Controllo e manutenzione dei veicoli | 33⅓ |
-| 2 | Sostituzione di parti usurate | 33⅓ |
-| 3 | Collaborazione ai processi aziendali | 33⅓ |
+| 1 | Controllo e manutenzione dei veicoli | 25 % |
+| 2 | Sostituzione di parti usurate | 25 % |
+| 3 | Collaborazione ai processi aziendali | 25 % |
+| 4 | Colloquio professionale | 25 % |
 
-- b.
-  «conoscenze professionali», della durata di due ore. Vale quanto segue:
-  - 1. l’esame per questo campo di qualificazione ha luogo verso la fine della formazione professionale di base,
-  - 2. il campo di qualificazione comprende i campi di competenze operative e i tipi di esame sottoelencati con la durata e le ponderazioni seguenti:
-
-| Voce | Campi di competenze operative | Tipo di esame/Durata | Ponderazione |  |
-|---|---|---|---|---|
-|  |  | scritto | orale |  |
-| 1 | Controllo e manutenzione dei veicoli | 35 min. |  | 25 % |
-| 2 | Sostituzione di parti usurate | 35 min. |  | 25 % |
-| 3 | Collaborazione ai processi aziendali | 20 min. |  | 25 % |
-| 4 | Campi di competenze operative 1-3 combinati (colloquio professionale) |  | 30 min. | 25 % |
-
-- c. «cultura generale». A questo campo di qualificazione si applica l’ordinanza della SEFRI del 27 aprile 2006[^8] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
+- b.[^14] *...*
+- c.[^15] «cultura generale»: a questo campo di qualificazione si applica l’ordinanza della SEFRI del 9 aprile 2025[^16] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
 
 <sup>2</sup> Per ogni campo di qualificazione la valutazione è effettuata da almeno due periti d’esame.
 
@@ -272,27 +265,26 @@ La procedura di qualificazione con esame finale è superata se:
 - a. per il campo di qualificazione «lavoro pratico» è attribuito almeno il 4;
 - b. la nota complessiva raggiunge almeno il 4.
 
-<sup>2</sup> La nota complessiva è data dalla media, arrotondata a un decimale, della somma delle note ponderate dei singoli campi di qualificazione dell’esame finale e della nota ponderata dei luoghi di formazione.
+<sup>2</sup>
+
+La nota complessiva è data dalla media, arrotondata a un decimale, della somma delle note ponderate dei singoli campi di qualificazione dell’esame finale e della nota ponderata dei luoghi di formazione; vale la seguente ponderazione:
+
+- a. lavoro pratico: 50 per cento;
+- b. cultura generale: 20 per cento;
+- c. nota dei luoghi di formazione: 30 per cento.[^17]
 
 <sup>3</sup>
 
-Per nota dei luoghi di formazione si intende la media arrotondata a un decimale delle note relative a:
+Per nota dei luoghi di formazione si intende la media arrotondata a un decimale della somma delle note sottoelencate con la ponderazione seguente:
 
-- a. insegnamento delle conoscenze professionali;
-- b. corsi interaziendali.
+- a. nota relativa all’insegnamento delle conoscenze professionali: 60 per cento;
+- b. nota relativa ai corsi interaziendali: 40 per cento.[^18]
 
 <sup>4</sup> Per nota relativa all’insegnamento delle conoscenze professionali si intende la media arrotondata al punto o al mezzo punto della somma delle quattro note delle pagelle semestrali.
 
 <sup>5</sup> Per nota relativa ai corsi interaziendali si intende la media arrotondata al punto o al mezzo punto delle note conseguite nei due controlli delle competenze.
 
-<sup>6</sup>
-
-Per il calcolo della nota complessiva valgono le note sottoelencate con la ponderazione seguente:
-
-- a. lavoro pratico: 40 per cento;
-- b. conoscenze professionali: 20 per cento;
-- c. cultura generale: 20 per cento;
-- d. nota dei luoghi di formazione: 20 per cento.
+<sup>6</sup> ...[^19]
 
 ###### Art. 20 Ripetizioni
 
@@ -312,9 +304,8 @@ Per il calcolo della nota complessiva valgono le note sottoelencate con la ponde
 
 In questo caso, per il calcolo della nota complessiva valgono le note sottoelencate con la seguente ponderazione:
 
-- a. lavoro pratico: 50 per cento;
-- b. conoscenze professionali: 30 per cento;
-- c. cultura generale: 20 per cento.
+- a. lavoro pratico: 80 per cento;
+- b. cultura generale: 20 per cento.[^20]
 
 # Sezione 9: Attestazioni e titolo
 
@@ -339,7 +330,7 @@ Se il certificato federale di formazione pratica è stato conseguito mediante pr
 
 La Commissione svizzera per lo sviluppo professionale e la qualità della formazione delle professioni tecniche dell’automobile è composta da:
 
-- a. 7-9 rappresentanti dell’Unione professionale svizzera dell’automobile (UPSA);
+- a.[^21] da 7 a 9 rappresentanti dell’UPSA;
 - b. almeno un rappresentante dell’Associazione svizzera maestri d’officina (*Verband Schweizerischer Werkstattlehrer - VSW*);
 - c. almeno un rappresentante dell’Associazione svizzera degli insegnanti professionali di tecnica automobilistica (ASITA – SVBA – ASETA);
 - d. un rappresentante di ciascuna delle parti sociali;
@@ -380,17 +371,17 @@ Essa svolge in particolare i seguenti compiti:
 
 ###### Art. 25 Abrogazione di un altro atto normativo
 
-L’ordinanza della SEFRI del 20 dicembre 2006[^9] sulla formazione professionale di base Assistente di manutenzione per automobili con certificato federale di formazione pratica (CFP) è abrogata.
+L’ordinanza della SEFRI del 20 dicembre 2006[^22] sulla formazione professionale di base Assistente di manutenzione per automobili con certificato federale di formazione pratica (CFP) è abrogata.
 
-###### Art. 26 Disposizioni transitorie e prima applicazione di singole disposizioni
+###### Art. 26[^23] Disposizioni transitorie della modifica del 7 novembre 2025 e prima applicazione di singole disposizioni
 
-<sup>1</sup> Le persone che hanno iniziato la formazione di assistente di manutenzione per automobili prima del 1° gennaio 2018 la portano a termine in base al diritto anteriore, al massimo però entro il 31 dicembre 2021.
+<sup>1</sup> Gli articoli 18 capoverso 1 lettere a e b, 19 capoversi 2, 3 e 6 e 21 capoverso 2 della modifica del 7 novembre 2025 si applicano dal 1° gennaio 2028.
 
-<sup>2</sup> I candidati che ripetono la procedura di qualificazione con esame finale per assistente di manutenzione per automobili entro il 31 dicembre 2021 sono valutati in base al diritto anteriore. I candidati che presentano un’apposita richiesta scritta sono valutati in base al nuovo diritto.
+<sup>2</sup> Le persone che hanno iniziato la formazione di assistente di manutenzione per automobili CFP prima dell’entrata in vigore della modifica del 7 novembre 2025 la portano a termine in base al diritto anteriore, al massimo però entro il 31 dicembre 2029.
 
-<sup>3</sup> Le disposizioni concernenti le procedure di qualificazione, le attestazioni e il titolo (art. 16–22) si applicano dal 1° gennaio 2020.
+<sup>3</sup> Le persone che, dopo l’entrata in vigore della modifica del 7 novembre 2025, iniziano una formazione abbreviata che si conclude anteriormente alla prima applicazione degli articoli 18 capoverso 1 lettere a e b, 19 capoversi 2, 3 e 6 e 21 capoverso 2 della modifica del 7 novembre 2025, la svolgono e la portano a termine in base al diritto anteriore, al massimo però entro il 31 dicembre 2029.
 
-<sup>4</sup> I formatori di cui all’articolo 10 lettere a–e devono aver conseguito il diploma del modulo didattico UPSA entro il 31 dicembre 2020.
+<sup>4</sup> I candidati che hanno portato a termine la procedura di qualificazione con esame finale per assistente di manutenzione per automobili CFP in base al diritto anteriore e che la ripetono entro il 31 dicembre 2029 sono valutati in base al diritto anteriore.
 
 ###### Art. 27 Entrata in vigore
 
@@ -402,6 +393,20 @@ La presente ordinanza entra in vigore il 1° gennaio 2018.
 [^4]: RS 822.115
 [^5]: Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° apr. 2024 (vedi RU 2024 156).
 [^6]: RS 412.101.241
-[^7]: Il piano di formazione del 12 ottobre 2017 relativo all’O della SEFRI sulla formazione professionale di base Assistente di manutenzione per automobili con certificato federale di formazione pratica (CFP) è disponibile sul sito SEFRI nell’elenco delle professioni: www.bvz.admin.ch > Professione A–Z.
-[^8]: RS 412.101.241
-[^9]: [RU 2007 721]
+[^7]: Nuovo testo giusta la cifra I dell’O della SEFRI del 7 nov. 2025, in vigore dal 1° feb. 2026 (RU 2025 741).
+[^8]: Il piano di formazione del 12 ott. 2017 relativo all’O della SEFRI sulla formazione professionale di base Assistente di manutenzione per automobili con certificato federale di formazione pratica (CFP) è disponibile sul sito SEFRI nell’elenco delle professioni: www.bvz.admin.ch > Professione A–Z.
+[^9]: Nuovo testo giusta la cifra I dell’O della SEFRI del 7 nov. 2025, in vigore dal 1° feb. 2026 (RU 2025 741).
+[^10]: Nuovo testo giusta la cifra I dell’O della SEFRI del 7 nov. 2025, in vigore dal 1° feb. 2026 (RU 2025 741).
+[^11]: Nuovo testo giusta la cifra I dell’O della SEFRI del 7 nov. 2025, in vigore dal 1° feb. 2026 (RU 2025 741).
+[^12]: Introdotto dalla cifra I dell’O della SEFRI del 7 nov. 2025, in vigore dal 1° feb. 2026 (RU 2025 741).
+[^13]: Nuovo testo giusta la cifra I dell’O della SEFRI del 7 nov. 2025, in vigore dal 1° feb. 2026 (RU 2025 741).
+[^14]: Abrogata dalla cifra I dell’O della SEFRI del 7 nov. 2025, con effetto dal 1° feb. 2026 (RU 2025 741).
+[^15]: Nuovo testo giusta la cifra I dell’O della SEFRI del 7 nov. 2025, in vigore dal 1° feb. 2026 (RU 2025 741).
+[^16]: RS 412.101.241
+[^17]: Nuovo testo giusta la cifra I dell’O della SEFRI del 7 nov. 2025, in vigore dal 1° feb. 2026 (RU 2025 741).
+[^18]: Nuovo testo giusta la cifra I dell’O della SEFRI del 7 nov. 2025, in vigore dal 1° feb. 2026 (RU 2025 741).
+[^19]: Abrogato dalla cifra I dell’O della SEFRI del 7 nov. 2025, con effetto dal 1° feb. 2026 (RU 2025 741).
+[^20]: Nuovo testo giusta la cifra I dell’O della SEFRI del 7 nov. 2025, in vigore dal 1° feb. 2026 (RU 2025 741).
+[^21]: Nuovo testo giusta la cifra I dell’O della SEFRI del 7 nov. 2025, in vigore dal 1° feb. 2026 (RU 2025 741).
+[^22]: [RU 2007 721]
+[^23]: Nuovo testo giusta la cifra I dell’O della SEFRI del 7 nov. 2025, in vigore dal 1° feb. 2026 (RU 2025 741).

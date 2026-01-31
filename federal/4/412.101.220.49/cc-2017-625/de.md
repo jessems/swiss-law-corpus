@@ -4,8 +4,8 @@ sr: "412.101.220.49"
 eli: "https://fedlex.data.admin.ch/eli/cc/2017/625"
 title: "Verordnung des SBFI vom 12. Oktober 2017 über die berufliche Grundbildung Automobil-Assistentin/Automobil-Assistent mit eidgenössischem Berufsattest (EBA)"
 lang: "de"
-version: "2024-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/625/20240401/de/xml/fedlex-data-admin-ch-eli-cc-2017-625-20240401-de-xml-8.xml"
+version: "2026-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/625/20260201/de/xml/fedlex-data-admin-ch-eli-cc-2017-625-20260201-de-xml.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Verordnung des SBFI <br>über die berufliche Grundbildung <br>Automobil-Assistentin/Automobil-Assistent <br>mit eidgenössischem Berufsattest (EBA)
 
-vom 12. Oktober 2017 (Stand am 1. April 2024)
+vom 12. Oktober 2017 (Stand am 1. Februar 2026)
 
 | 46318 | Automobil-Assistentin EBA/Automobil-Assistent EBA Assistante en maintenance d’automobiles AFP / <br>Assistant en maintenance d’automobiles AFP Assistente di manutenzione per automobili CFP |
 |---|---|
@@ -111,7 +111,7 @@ Die Bildung in beruflicher Praxis im Betrieb umfasst über die ganze Dauer der b
 
 <sup>2</sup> Bei den Lektionenzahlen sind geringfügige Verschiebungen zwischen den Lehrjahren innerhalb des gleichen Handlungskompetenzbereichs in Absprache mit den zuständigen kantonalen Behörden und den zuständigen Organisationen der Arbeitswelt möglich. Das Erreichen der vorgegebenen Bildungsziele muss in jedem Fall gewährleistet sein.
 
-<sup>3</sup> Für den allgemeinbildenden Unterricht gilt die Verordnung des SBFI vom 27. April 2006[^6] über die Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
+<sup>3</sup> Für den allgemeinbildenden Unterricht gilt die Verordnung des SBFI vom 9. April 2025[^6] über die Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.[^7]
 
 <sup>4</sup> Unterrichtssprache ist die Landessprache des Schulortes. Die Kantone können neben dieser Unterrichtssprache andere Unterrichtssprachen zulassen.
 
@@ -140,7 +140,7 @@ Die Bildung in beruflicher Praxis im Betrieb umfasst über die ganze Dauer der b
 
 ###### Art. 9
 
-<sup>1</sup> Mit dem Inkrafttreten dieser Verordnung liegt ein Bildungsplan[^7] vor, der von der zuständigen Organisation der Arbeitswelt erlassen und vom SBFI genehmigt ist.
+<sup>1</sup> Mit dem Inkrafttreten dieser Verordnung liegt ein Bildungsplan[^8] vor, der von der zuständigen Organisation der Arbeitswelt erlassen und vom SBFI genehmigt ist.
 
 <sup>2</sup>
 
@@ -156,30 +156,34 @@ Der Bildungsplan hat folgenden Inhalt:
 
 <sup>3</sup> Dem Bildungsplan angefügt ist das Verzeichnis der Instrumente zur Sicherstellung und Umsetzung der beruflichen Grundbildung sowie zur Förderung der Qualität mit Angabe der Bezugsquelle.
 
-# 6. Abschnitt: Anforderungen an die Berufsbildnerinnen und Berufsbildner und Höchstzahl der Lernenden im Betrieb
+# 6. Abschnitt: Fachliche Anforderungen an die Berufsbildnerinnen und Berufsbildner und Höchstzahl der Lernenden im Betrieb[^9]
 
-###### Art. 10 Fachliche Anforderungen an Berufsbildnerinnen und Berufsbildner
+###### Art. 10[^10] Fachliche Anforderungen an Berufsbildnerinnen und Berufsbildner
+
+<sup>1</sup>
 
 Die fachlichen Anforderungen an eine Berufsbildnerin oder einen Berufsbildner erfüllt, wer über eine der folgenden Qualifikationen verfügt:
 
-- a. Automobil-Fachfrau EFZ oder Automobil-Fachmann EFZ mit mindestens drei Jahren beruflicher Praxis im Lehrgebiet und dem Didaktik-Modul AGVS mit Abschluss;
-- b. Automobil-Mechatronikerin EFZ oder Automobil-Mechatroniker EFZ mit mindestens drei Jahren beruflicher Praxis im Lehrgebiet und dem Didaktik-Modul AGVS mit Abschluss;
-- c. gelernte Automonteurin oder gelernter Automonteur mit mindestens fünf Jahren beruflicher Praxis im Lehrgebiet und dem Didaktik-Modul AGVS mit Abschluss;
-- d. gelernte Automechanikerin oder gelernter Automechaniker mit mindestens drei Jahren beruflicher Praxis im Lehrgebiet und dem Didaktik-Modul AGVS mit Abschluss;
-- e. gelernte Fahrzeug-Elektriker-Elektronikerin oder gelernter Fahrzeug-Elektriker-Elektroniker mit mindestens drei Jahren beruflicher Praxis im Lehrgebiet und dem Didaktik-Modul AGVS mit Abschluss;
-- f. einschlägiger Abschluss der höheren Berufsbildung.
+- a. Automobil-Fachfrau oder -Fachmann EFZ mit mindestens drei Jahren beruflicher Praxis im Lehrgebiet;
+- b. Automobil-Mechatronikerin oder -Mechatroniker EFZ mit mindestens drei Jahren beruflicher Praxis im Lehrgebiet;
+- c. eidgenössisches Fähigkeitszeugnis eines verwandten Berufs mit den notwendigen Berufskenntnissen im Bereich der Automobil-Fachfrau und des Automobil-Fachmannes EFZ oder der Automobil-Mechatronikerin und des Automobil-Mechatronikers EFZ und mit mindestens drei Jahren beruflicher Praxis im Lehrgebiet;
+- d. einschlägiger Abschluss der höheren Berufsbildung mit mindestens zwei Jahren beruflicher Praxis im Lehrgebiet.
+
+<sup>2</sup> Berufsbildnerinnen und Berufsbildner müssen zusätzlich zu den Qualifikationen nach Absatz 1 über ein Didaktikmodul des Auto Gewerbe Verbandes Schweiz (AGVS) mit Abschluss verfügen.
 
 ###### Art. 11 Höchstzahl der Lernenden
 
-<sup>1</sup> Betriebe, die eine Berufsbildnerin oder einen Berufsbildner zu 100 Prozent oder zwei Berufsbildnerinnen oder Berufsbildner zu je mindestens 60 Prozent beschäftigen, dürfen eine lernende Person ausbilden.
+<sup>1</sup> Betriebe, die eine Berufsbildnerin oder einen Berufsbildner zu 80 Prozent oder zwei Berufsbildnerinnen oder Berufsbildner zu je mindestens 50 Prozent beschäftigen, dürfen eine lernende Person ausbilden.[^11]
 
-<sup>2</sup> Mit jeder zusätzlichen Beschäftigung einer Fachkraft zu 100 Prozent oder von zwei Fachkräften zu je mindestens 60 Prozent darf eine weitere lernende Person im Betrieb ausgebildet werden.
+<sup>2</sup> Mit jeder zusätzlichen Beschäftigung einer Fachkraft zu 80 Prozent oder von zwei Fachkräften zu je mindestens 50 Prozent darf eine weitere lernende Person im Betrieb ausgebildet werden.[^12]
 
 <sup>3</sup> Als Fachkraft gilt, wer im Fachbereich der lernenden Person über ein eidgenössisches Fähigkeitszeugnis, ein eidgenössisches Berufsattest oder über eine gleichwertige Qualifikation verfügt.
 
 <sup>4</sup> In Betrieben, die nur eine lernende Person ausbilden dürfen, kann eine zweite lernende Person ihre Bildung beginnen, wenn die erste in das letzte Jahr der beruflichen Grundbildung eintritt.
 
 <sup>5</sup> In besonderen Fällen kann die kantonale Behörde einem Betrieb, der seit mehreren Jahren Lernende mit überdurchschnittlichem Erfolg ausgebildet hat, die Überschreitung der Höchstzahl der Lernenden bewilligen.
+
+<sup>6</sup> Der Betrieb organisiert die Arbeitszeit der Berufsbildnerinnen oder Berufsbildner und der Fachkräfte so, dass die Lernenden während der beruflichen Praxis von einer Berufsbildnerin oder einem Berufsbildner oder von einer Fachkraft beaufsichtigt sind.[^13]
 
 # 7. Abschnitt: Lerndokumentation, Bildungsbericht und Leistungsdokumentationen
 
@@ -233,34 +237,22 @@ In den Qualifikationsverfahren ist nachzuweisen, dass die Handlungskompetenzen n
 
 Im Qualifikationsverfahren mit Abschlussprüfung werden die Handlungskompetenzen in den nachstehenden Qualifikationsbereichen wie folgt geprüft:
 
-- a.
-  Praktische Arbeit, als vorgegebene praktische Arbeit (VPA) im Umfang von 5 Stunden 50 Minuten. Dafür gilt Folgendes:
-  - 1. Dieser Qualifikationsbereich wird gegen Ende der beruflichen Grundbildung geprüft.
-  - 2. Die lernende Person muss zeigen, dass sie fähig ist, die geforderten Tätigkeiten fachlich korrekt sowie bedarfs- und situationsgerecht auszuführen.
-  - 3. Die Lerndokumentation und die Unterlagen der überbetrieblichen Kurse dürfen als Hilfsmittel verwendet werden.
-  - 4. Der Qualifikationsbereich umfasst die folgenden Handlungskompetenzbereiche mit den nachstehenden Gewichtungen:
+- a.[^14]
+  praktische Arbeit, als vorgegebene praktische Arbeit (VPA) im Umfang von 6 Stunden 20 Minuten; dafür gilt Folgendes:
+  - 1. dieser Qualifikationsbereich wird gegen Ende der beruflichen Grundbildung geprüft,
+  - 2. die lernende Person muss zeigen, dass sie fähig ist, die geforderten Tätigkeiten fachlich korrekt sowie bedarfs- und situationsgerecht auszuführen,
+  - 3. die Lerndokumentation und die Unterlagen der überbetrieblichen Kurse dürfen als Hilfsmittel verwendet werden,
+  - 4. der Qualifikationsbereich umfasst die folgenden Handlungskompetenzbereiche sowie das Fachgespräch im Umfang von 30 Minuten mit den nachstehenden Gewichtungen:
 
 | Position | Handlungskompetenzbereiche | Gewichtung |
 |---|---|---|
-| 1 | Prüfen und Warten von Fahrzeugen | 33⅓ |
-| 2 | Austauschen von Verschleissteilen | 33⅓ |
-| 3 | Unterstützen von betrieblichen Abläufen | 33⅓ |
+| 1 | Prüfen und Warten von Fahrzeugen | 25 % |
+| 2 | Austauschen von Verschleissteilen | 25 % |
+| 3 | Unterstützen von betrieblichen Abläufen | 25 % |
+| 4 | Fachgespräch | 25 % |
 
-- [tab]
-- b.
-  Berufskenntnisse, im Umfang von 2 Stunden. Dafür gilt Folgendes:
-  - 1. Dieser Qualifikationsbereich wird gegen Ende der beruflichen Grundbildung geprüft.
-  - 2. Der Qualifikationsbereich umfasst die folgenden Handlungskompetenzbereiche und Prüfungsformen in nachstehender Dauer und mit den nachstehenden Gewichtungen:
-
-| Position | Handlungskompetenzbereiche | Prüfungsform und Dauer | Gewichtung |  |
-|---|---|---|---|---|
-|  |  | schriftlich | mündlich |  |
-| 1 | Prüfen und Warten von Fahrzeugen | 35 Min. |  | 25 % |
-| 2 | Austauschen von Verschleissteilen | 35 Min. |  | 25 % |
-| 3 | Unterstützen von betrieblichen Abläufen | 20 Min. |  | 25 % |
-| 4 | Handlungskompetenzbereiche 1–3 vernetzen (Fachgespräch) |  | 30 Min. | 25 % |
-
-- c. Allgemeinbildung. Der Qualifikationsbereich richtet sich nach der Verordnung des SBFI vom 27. April 2006[^8] über die Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
+- b.[^15] …
+- c.[^16] Allgemeinbildung: Der Qualifikationsbereich richtet sich nach der Verordnung des SBFI vom 9. April 2025[^17] über die Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
 
 <sup>2</sup> In jedem Qualifikationsbereich beurteilen mindestens zwei Prüfungsexpertinnen oder -experten die Leistungen.
 
@@ -273,27 +265,26 @@ Das Qualifikationsverfahren mit Abschlussprüfung ist bestanden, wenn:
 - a. der Qualifikationsbereich «praktische Arbeit» mindestens mit der Note 4 bewertet wird; und
 - b. die Gesamtnote mindestens 4 beträgt.
 
-<sup>2</sup> Die Gesamtnote ist das auf eine Dezimalstelle gerundete Mittel aus der Summe der gewichteten Noten der einzelnen Qualifikationsbereiche der Abschlussprüfung und der gewichteten Erfahrungsnote.
+<sup>2</sup>
+
+Die Gesamtnote ist das auf eine Dezimalstelle gerundete Mittel aus der Summe der gewichteten Noten der einzelnen Qualifikationsbereiche der Abschlussprüfung und der gewichteten Erfahrungsnote; dabei gilt folgende Gewichtung:
+
+- a. praktische Arbeit: 50 %;
+- b. Allgemeinbildung: 20 %;
+- c. Erfahrungsnote: 30 %.[^18]
 
 <sup>3</sup>
 
-Die Erfahrungsnote ist das auf eine Dezimalstelle gerundete Mittel aus der Summe der Noten für:
+Die Erfahrungsnote ist das auf eine Dezimalstelle gerundete Mittel aus der Summe der folgenden Noten mit nachstehender Gewichtung:
 
-- a. den Unterricht in den Berufskenntnissen;
-- b. die überbetrieblichen Kurse.
+- a. Note für den Unterricht in den Berufskenntnissen: 60 %;
+- b. Note für die überbetrieblichen Kurse: 40 %.[^19]
 
 <sup>4</sup> Die Note für den Unterricht in den Berufskenntnissen ist das auf eine ganze oder halbe Note gerundete Mittel aus der Summe der vier Semesterzeugnisnoten.
 
 <sup>5</sup> Die Note für die überbetrieblichen Kurse ist das auf eine ganze oder halbe Note gerundete Mittel aus der Summe der zwei benoteten Kompetenznachweise.
 
-<sup>6</sup>
-
-Für die Berechnung der Gesamtnote werden die einzelnen Noten wie folgt gewichtet:
-
-- a. praktische Arbeit: 40 %;
-- b. Berufskenntnisse: 20 %;
-- c. Allgemeinbildung: 20 %;
-- d. Erfahrungsnote: 20 %.
+<sup>6</sup> …[^20]
 
 ###### Art. 20 Wiederholungen
 
@@ -313,9 +304,8 @@ Für die Berechnung der Gesamtnote werden die einzelnen Noten wie folgt gewichte
 
 Für die Berechnung der Gesamtnote werden in diesem Fall die einzelnen Noten wie folgt gewichtet:
 
-- a. praktische Arbeit: 50 %;
-- b. Berufskenntnisse: 30 %;
-- c. Allgemeinbildung: 20 %.
+- a. praktische Arbeit: 80 %;
+- b. Allgemeinbildung: 20 %.[^21]
 
 # 9. Abschnitt: Ausweise und Titel
 
@@ -340,7 +330,7 @@ Ist das Berufsattest mittels Qualifikationsverfahren mit Abschlussprüfung erwor
 
 Die Schweizerische Kommission für Berufsentwicklung und Qualität dertechnischen Automobilberufe setzt sich zusammen aus:
 
-- a. sieben bis neun Vertreterinnen oder Vertretern des «Auto Gewerbe Verbandes Schweiz» (AGVS);
+- a.[^22] sieben bis neun Vertreterinnen oder Vertretern des AGVS;
 - b. mindestens einer Vertreterin oder einem Vertreter des «Verbands Schweizerischer Werkstattlehrer» (VSW);
 - c. mindestens einer Vertreterin oder einem Vertreter der «Schweizerischen Vereinigung der Berufsschullehrer für Automobiltechnik» (SVBA – ASETA – ASITA);
 - d. jeder einer Vertreterin oder einem Vertreter der Sozialpartner;
@@ -381,17 +371,17 @@ Sie hat insbesondere folgende Aufgaben:
 
 ###### Art. 25 Aufhebungeines anderen Erlasses
 
-Die Verordnung des SBFI vom 20. Dezember 2006[^9] über die berufliche Grundbildung Automobil-Assistentin/Automobil-Assistent mit eidgenössischem Berufsattest (EBA) wird aufgehoben.
+Die Verordnung des SBFI vom 20. Dezember 2006[^23] über die berufliche Grundbildung Automobil-Assistentin/Automobil-Assistent mit eidgenössischem Berufsattest (EBA) wird aufgehoben.
 
-###### Art. 26 Übergangsbestimmungen und erstmalige Anwendung einzelner Bestimmungen
+###### Art. 26[^24] Übergangsbestimmungen zur Änderung vom 7. November 2025 und erstmalige Anwendung einzelner geänderter Bestimmungen
 
-<sup>1</sup> Lernende, die ihre Bildung als Automobil-Assistentin oder Automobil-Assistent vor dem 1. Januar 2018 begonnen haben, schliessen sie nach bisherigem Recht ab, längstens jedoch bis zum 31. Dezember 2021.
+<sup>1</sup> Die Artikel 18 Absatz 1 Buchstaben a und b, 19 Absätze 2, 3 und 6 und 21 Absatz 2 der Änderung vom 7. November 2025 kommen ab dem 1. Januar 2028 zur Anwendung.
 
-<sup>2</sup> Kandidierende, die das Qualifikationsverfahren mit Abschlussprüfung für Automobil-Assistentin oder Automobil-Assistent bis zum 31. Dezember 2021 wiederholen, werden nach bisherigem Recht beurteilt. Auf ihren schriftlichen Antrag hin werden sie nach neuem Recht beurteilt.
+<sup>2</sup> Lernende, die ihre Ausbildung als Automobil-Assistentin oder Automobil-Assistent EBA vor dem Inkrafttreten der Änderung vom 7. November 2025 begonnen haben, schliessen sie nach bisherigem Recht ab, sofern der Abschluss vor dem 31. Dezember 2029 erfolgt.
 
-<sup>3</sup> Die Bestimmungen über Qualifikationsverfahren, Ausweise und Titel (Art. 16–22) kommen ab dem 1. Januar 2020 zur Anwendung.
+<sup>3</sup> Lernende, die nach dem Inkrafttreten der Änderung vom 7. November 2025 eine verkürzte Ausbildung beginnen, die vor der erstmaligen Anwendung der Artikel 18 Absatz 1 Buchstaben a und b, 19 Absätze 2, 3 und 6 und 21 Absatz 2 der Änderung vom 7. November 2025 endet, absolvieren sie nach bisherigem Recht und schliessen sie nach bisherigem Recht ab, sofern der Abschluss vor dem 31. Dezember 2029 erfolgt.
 
-<sup>4</sup> Berufsbildnerinnen und Berufsbildner gemäss Artikel 10 Buchstaben a–e müssen den Abschluss des Didaktik-Moduls AGVS bis spätestens am 31. Dezember 2020 erworben haben.
+<sup>4</sup> Kandidierende, die das Qualifikationsverfahren mit Abschlussprüfung für Automobil-Assistentin oder Automobil-Assistent EBA gemäss bisherigem Recht absolviert haben und dieses bis zum 31. Dezember 2029 wiederholen, werden nach bisherigem Recht beurteilt.
 
 ###### Art. 27 Inkrafttreten
 
@@ -403,6 +393,21 @@ Diese Verordnung tritt am 1. Januar 2018 in Kraft.
 [^4]: SR 822.115
 [^5]: Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. April 2024 angepasst (siehe AS 2024 156).
 [^6]: SR 412.101.241
-[^7]: Bildungsplan vom 12. Okt. 2017 zur V des SBFI über die berufliche Grundbildung für Automobil-Assistentin/Automobil-Assistent mit eidgenössischem Berufsattest EBA, zu finden auf der Website des SBFI über das Berufsverzeichnis unter: www.bvz.admin.ch > Berufe von A–Z.
-[^8]: SR 412.101.241
-[^9]: [AS 2007 721]
+[^7]: Fassung gemäss Ziff. I der V des SBFI vom 7. Nov. 2025, in Kraft seit 1. Febr. 2026 (AS 2025 741).
+[^8]: Bildungsplan vom 12. Okt. 2017 zur V des SBFI über die berufliche Grundbildung für Automobil-Assistentin/Automobil-Assistent mit eidgenössischem Berufsattest EBA, zu finden auf der Website des SBFI über das Berufsverzeichnis unter: www.bvz.admin.ch > Berufe von A–Z.
+[^9]: Fassung gemäss Ziff. I der V des SBFI vom 7. Nov. 2025, in Kraft seit 1. Febr. 2026 (AS 2025 741).
+[^10]: Fassung gemäss Ziff. I der V des SBFI vom 7. Nov. 2025, in Kraft seit 1. Febr. 2026 (AS 2025 741).
+[^11]: Fassung gemäss Ziff. I der V des SBFI vom 7. Nov. 2025, in Kraft seit 1. Febr. 2026 (AS 2025 741).
+[^12]: Fassung gemäss Ziff. I der V des SBFI vom 7. Nov. 2025, in Kraft seit 1. Febr. 2026 (AS 2025 741).
+[^13]: Eingefügt durch Ziff. I der V des SBFI vom 7. Nov. 2025, in Kraft seit 1. Febr. 2026 (AS 2025 741).
+[^14]: Fassung gemäss Ziff. I der V des SBFI vom 7. Nov. 2025, in Kraft seit 1. Febr. 2026 (AS 2025 741).
+[^15]: Aufgehoben durch Ziff. I der V des SBFI vom 7. Nov. 2025, mit Wirkung seit 1. Febr. 2026 (AS 2025 741).
+[^16]: Fassung gemäss Ziff. I der V des SBFI vom 7. Nov. 2025, in Kraft seit 1. Febr. 2026 (AS 2025 741).
+[^17]: SR 412.101.241
+[^18]: Fassung gemäss Ziff. I der V des SBFI vom 7. Nov. 2025, in Kraft seit 1. Febr. 2026 (AS 2025 741).
+[^19]: Fassung gemäss Ziff. I der V des SBFI vom 7. Nov. 2025, in Kraft seit 1. Febr. 2026 (AS 2025 741).
+[^20]: Aufgehoben durch Ziff. I der V des SBFI vom 7. Nov. 2025, mit Wirkung seit 1. Febr. 2026 (AS 2025 741).
+[^21]: Fassung gemäss Ziff. I der V des SBFI vom 7. Nov. 2025, in Kraft seit 1. Febr. 2026 (AS 2025 741).
+[^22]: Fassung gemäss Ziff. I der V des SBFI vom 7. Nov. 2025, in Kraft seit 1. Febr. 2026 (AS 2025 741).
+[^23]: [AS 2007 721]
+[^24]: Fassung gemäss Ziff. I der V des SBFI vom 7. Nov. 2025, in Kraft seit 1. Febr. 2026 (AS 2025 741).
