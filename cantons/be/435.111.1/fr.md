@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "435.111.1"
 title: "Direktionsverordnung über die Berufsbildung, die Weiterbildung und die Berufsberatung"
 lang: "fr"
-version: "2025-08-01"
-source: "https://www.lexfind.ch/tolv/254745/fr"
+version: "2026-02-01"
+source: "https://www.lexfind.ch/tolv/259026/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21090"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Ordonnance de Direction
 sur la formation professionnelle, la formation continue et l'orientation
 professionnelle (ODFOP)
-du 06.04.2006 (état au 01.08.2025)
+du 06.04.2006 (état au 01.02.2026)
 
 La Direction de l’instruction publique du canton de Berne,
 vu l’article 141 de l’ordonnance du 9 novembre 2005 sur la formation professionnelle, la formation continue et l’orientation professionnelle (OFOP)1),
@@ -600,7 +600,8 @@ deuxième langue nationale ou d'anglais lorsqu'ils possèdent un diplôme de
 langue international correspondant.
 2
 
-La note de bulletin est déterminée sur la base du résultat figurant sur le diplôme de langue conformément au tableau en annexe 2.
+La note de bulletin semestriel est déterminée sur la base du résultat figurant
+sur le diplôme de langue conformément au tableau dans l'annexe 2. *
 Art. 21d *
 Promotion et fin du cours CGE
 1
@@ -1578,56 +1579,32 @@ Durée des examens
 La durée des examens écrits est fixée comme suit: *
 Branche
 
-MP 2 orientation Economie
-et services, type «économie» *
-
-Autres orientations de MP 2 *
+Durée de l'examen *
 
 Première langue nationale
-
-90 minutes
 
 75 minutes
 
 Deuxième langue nationale
 
-60 minutes
-
 45 minutes
 
 Anglais
-
-60 minutes
 
 45 minutes
 
 Mathématiques
 
-–
-
 75 minutes
+
+2
+
+L'examen d'aptitude en éducation visuelle et manuelle pour la MP 2 orientation Arts visuels et arts appliqués dure 360 minutes. *
 
 435.111.1
 
 30
 
-Branche
-
-MP 2 orientation Economie
-et services, type «économie» *
-
-Autres orientations de MP 2 *
-
-Economie et société
-
-90 minutes
-
-–
-
-2
-
-L'examen d'aptitude en éducation visuelle et manuelle pour la MP orientation
-Arts visuels et arts appliqués dure 360 minutes. *
 Art. 48 Admission extraordinaire
 1
 La direction de l’école peut, sur la base de leur formation préparatoire, dispenser des candidats et des candidates totalement ou partiellement de l’examen d’admission.
@@ -1660,17 +1637,20 @@ En MP 1, la promotion est régie par l'article 17, alinéas 4 et 5, lettre a de 
 
 Les branches comptant pour la promotion sont définies dans le plan d'études
 cadre pour la maturité professionnelle (PEC MP) du SEFRI, édicté le 18 décembre 20127). *
+3–4
+
+…*
+
 6)
-7)
 
 RS 412.103.1
 https://www.sbfi.admin.ch/sbfi/fr/home/formation/maturite/maturite-professionnelle.html
 
+7)
+
 31
-3–4
 
 435.111.1
-…*
 
 Art. 50a *
 2. EC avec MP
@@ -1777,12 +1757,7 @@ Art. 60 * …
 Art. 61 Absence aux examens et irrégularités durant les examens
 1
 Les dispositions de l’article 83 OFOP sont applicables par analogie.
-Art. 62 * Echec à l’examen de MP orientation Economie et services, type
-«économie» *
-1
-En cas d'échec à l'examen de MP orientation Economie et services, type
-«économie», il est possible de prendre les notes de branche de MP comme
-notes de branche pour la procédure de qualification. *
+Art. 62 * … *
 Art. 63 Répétition des examens
 1
 La répétition de l'examen de maturité professionnelle est régie par l'article 26
@@ -2204,13 +2179,16 @@ c
 d
 
 les conseils personnalisés destinés aux adultes, excepté:
-1. les entretiens brefs dans les infothèques,
+1. * les entretiens brefs,
 2. les prestations de conseil avant et pendant une première formation
 au degré secondaire II,
 3. * les prestations de conseil pendant une première formation tertiaire à
 plein temps jusqu'à l'âge de 26 ans révolus,
 4. les prestations de conseil destinées à des personnes se trouvant
 dans des conditions économiques difficiles;
+5. * un bilan de la situation professionnelle tenant compte du marché du
+travail pour les personnes âgées de 40 ans et plus, à hauteur de
+deux consultations au maximum;
 les prestations de conseil élargies destinées aux adolescents et adolescentes et aux adultes, comme les conseils méthodologiques, le coaching,
 les analyses de potentiels, les évaluations, à l’exclusion des prestations
 du Case management Formation professionnelle;
@@ -2237,7 +2215,6 @@ Une adjudication intervient en fonction des critères de qualité et de prix.
 
 L’adjudication est notifiée et motivée par écrit. Elle ne peut être attaquée par
 les voies de recours ordinaires.
-
 9)
 
 RSB 731.2
@@ -2721,9 +2698,31 @@ La procédure de qualification avec examen final pour la formation d'employée
 ou d'employé de commerce CFC est répétée selon l'ancien droit pour la dernière fois en 2027 s'agissant des personnes qui suivent une formation dans
 une EC sans MP et en 2028 s'agissant des personnes qui suivent une formation dans une EC avec MP.
 
+T9 Dispositions transitoires de la modification du 12 février 2026 *
+Art. T9-1 *
+1
+Pour les personnes en formation qui suivent la formation initiale menant au
+CFC d'employée de commerce/employé de commerce (profil E) conformément
+à l'ordonnance du 26 septembre 2011 du SEFRI sur la formation professionnelle initiale d'employée de commerce/employé de commerce avec certificat fédéral de capacité (CFC) dans sa teneur en vigueur jusqu'au 31 décembre
+202212), l'admission sans examen en MP 2 est régie par l'article 46 dans sa teneur en vigueur jusqu'au 31 juillet 2025.
+2
+
+Pour les personnes en formation qui suivent la formation initiale menant au
+CFC d'employée de commerce/employé de commerce (profil E) conformément
+à l'ordonnance du 26 septembre 2011 du SEFRI sur la formation professionnelle initiale d'employée de commerce/employé de commerce avec certificat fédéral de capacité (CFC) et passent en parallèle les examens de maturité professionnelle orientation Economie et services, type «économie», conformément
+à l'ordonnance fédérale du 24 juin 2009 sur la maturité professionnelle fédérale
+(OMPr)13), l'article 62 dans son ancienne teneur s'applique au plus tard jusqu'au
+31 décembre 2028.
+
 Berne, le 20 octobre 2016
 
+12)
+13)
+
 Le Directeur de l'instruction publique: Pulver
+
+https://www.fedlex.admin.ch/eli/cc/2011/811/fr
+RS 412.103.1
 
 53
 
@@ -4424,7 +4423,9 @@ Entrée en vigueur
 30.06.2017
 30.06.2017
 30.06.2017
+30.06.2017
 
+01.08.2017
 01.08.2017
 01.08.2017
 01.08.2017
@@ -4467,9 +4468,8 @@ Art. 47a al. 1
 Art. 47a al. 1, Tableau, "MP 2
 orientation Economie et services,
 type «économie»"
-Art. 47a al. 1, Tableau, "Autres
-orientations de
-MP 2"
+Art. 47a al. 1, Tableau, "Durée de
+l'examen"
 Art. 47a al. 2
 Art. 49a
 Art. 50 al. 2
@@ -4482,6 +4482,7 @@ Art. 59
 Art. 59 al. 1
 Art. 59 al. 2
 Art. 59a
+Art. 62
 
 modifié
 modifié
@@ -4543,7 +4544,9 @@ titre modifié
 modifié
 introduit
 introduit
+titre modifié
 
+17-034
 17-034
 17-034
 17-034
@@ -4568,7 +4571,6 @@ Décision
 30.06.2017
 30.06.2017
 30.06.2017
-30.06.2017
 06.02.2018
 06.02.2018
 06.02.2018
@@ -4581,7 +4583,6 @@ Entrée en vigueur
 01.08.2017
 01.08.2017
 01.08.2017
-01.08.2017
 01.02.2018
 01.02.2018
 01.02.2018
@@ -4632,7 +4633,9 @@ Entrée en vigueur
 06.02.2018
 06.02.2018
 06.02.2018
+06.02.2018
 
+01.02.2018
 01.02.2018
 01.02.2018
 01.02.2018
@@ -4647,7 +4650,6 @@ Modification
 
 Référence ROB
 
-Art. 62
 Art. 62 al. 1
 Art. 63 al. 2
 Art. 76
@@ -4684,8 +4686,8 @@ Art. 50 al. 1
 Art. 53a
 Art. 59 al. 1
 Art. 59 al. 2
+Art. 59 al. 2, a
 
-titre modifié
 modifié
 modifié
 titre modifié
@@ -4703,7 +4705,6 @@ introduit
 17-034
 17-034
 17-034
-17-034
 18-014
 18-014
 18-014
@@ -4754,7 +4755,9 @@ modifié
 introduit
 modifié
 modifié
+introduit
 
+18-014
 18-014
 18-014
 18-014
@@ -4770,7 +4773,7 @@ Décision
 06.02.2018
 06.02.2018
 06.02.2018
-06.02.2018
+25.01.2019
 25.01.2019
 25.01.2019
 25.01.2019
@@ -4817,7 +4820,7 @@ Entrée en vigueur
 01.02.2018
 01.02.2018
 01.02.2018
-01.02.2018
+01.03.2019
 01.03.2019
 01.03.2019
 01.03.2019
@@ -4863,7 +4866,6 @@ Modification
 
 Référence ROB
 
-Art. 59 al. 2, a
 Art. 59 al. 2, b
 Art. 59 al. 2, c
 Art. 64 al. 1
@@ -4907,8 +4909,8 @@ Art. 40 al. 1a
 Art. 45 al. 2
 Art. 45 al. 2, a
 Art. 45 al. 2, b
+Art. 53 al. 2
 
-introduit
 introduit
 introduit
 modifié
@@ -4952,13 +4954,14 @@ modifié
 modifié
 introduit
 introduit
+modifié
 
 18-014
 18-014
 18-014
 18-014
 18-014
-18-014
+19-007
 19-007
 19-007
 19-007
@@ -5014,7 +5017,6 @@ Décision
 25.01.2019
 25.01.2019
 25.01.2019
-25.01.2019
 04.12.2019
 04.12.2019
 19.05.2020
@@ -5022,6 +5024,7 @@ Décision
 19.05.2020
 09.07.2020
 09.07.2020
+30.03.2021
 30.03.2021
 30.03.2021
 30.03.2021
@@ -5061,14 +5064,14 @@ Entrée en vigueur
 01.03.2019
 01.03.2019
 01.03.2019
-01.03.2019
 01.01.2020
 01.01.2020
 20.05.2020
 20.05.2020
 20.05.2020
-01.08.2020
 01.06.2020
+01.08.2020
+01.05.2021
 01.05.2021
 01.05.2021
 01.05.2021
@@ -5098,7 +5101,6 @@ Modification
 
 Référence ROB
 
-Art. 53 al. 2
 Art. 57 al. 1
 Art. 59 al. 1
 Art. 59 al. 2
@@ -5142,11 +5144,11 @@ Art. 74 al. 1, d
 Art. 74 al. 1, e
 Art. 74 al. 2
 Art. 76 al. 2, d
+Art. 76 al. 2, e
 
 modifié
 modifié
 modifié
-modifié
 abrogé
 abrogé
 abrogé
@@ -5163,8 +5165,9 @@ modifié
 introduit
 introduit
 introduit
-abrogé
 introduit
+abrogé
+modifié
 modifié
 modifié
 modifié
@@ -5188,7 +5191,6 @@ modifié
 modifié
 modifié
 
-19-007
 19-007
 19-007
 19-007
@@ -5210,6 +5212,7 @@ modifié
 20-051
 20-070
 20-070
+21-032
 21-032
 21-032
 21-032
@@ -5246,7 +5249,6 @@ Décision
 30.03.2021
 30.03.2021
 30.03.2021
-30.03.2021
 30.11.2021
 30.11.2021
 30.11.2021
@@ -5277,6 +5279,7 @@ Décision
 22.06.2022
 22.06.2022
 22.06.2022
+15.06.2023
 15.06.2023
 15.06.2023
 
@@ -5293,7 +5296,6 @@ Entrée en vigueur
 01.05.2021
 01.05.2021
 01.05.2021
-01.05.2021
 01.01.2022
 01.01.2022
 01.01.2022
@@ -5324,6 +5326,7 @@ Entrée en vigueur
 01.08.2022
 01.08.2022
 01.08.2022
+01.08.2023
 01.08.2023
 01.08.2023
 
@@ -5333,7 +5336,6 @@ Modification
 
 Référence ROB
 
-Art. 76 al. 2, e
 Art. 76 al. 3
 Art. 77 al. 1, e
 Art. 77 al. 2, a
@@ -5377,8 +5379,8 @@ Art. 59a
 Art. 59a al. 1
 Art. 2a al. 1, d
 Titre 2.3.1a
+Art. 9 al. 1, g
 
-modifié
 modifié
 modifié
 modifié
@@ -5422,6 +5424,7 @@ titre modifié
 modifié
 abrogé
 introduit
+modifié
 
 21-032
 21-032
@@ -5434,7 +5437,6 @@ introduit
 21-032
 21-032
 21-032
-21-032
 22-030
 22-030
 22-030
@@ -5465,6 +5467,7 @@ introduit
 22-061
 22-061
 22-061
+23-034
 23-034
 23-034
 
@@ -5500,7 +5503,7 @@ Décision
 15.06.2023
 15.06.2023
 15.06.2023
-15.06.2023
+22.05.2024
 22.05.2024
 22.05.2024
 22.05.2024
@@ -5547,7 +5550,7 @@ Entrée en vigueur
 01.08.2023
 01.08.2023
 01.08.2023
-01.08.2023
+01.08.2024
 01.08.2024
 01.08.2024
 01.08.2024
@@ -5568,7 +5571,6 @@ Modification
 
 Référence ROB
 
-Art. 9 al. 1, g
 Art. 9 al. 1, l
 Titre 2.3.1
 Titre 2.3.2
@@ -5612,9 +5614,9 @@ Titre 2.1.4
 Art. 6b
 Art. 6c
 Art. 6d
+Art. 6e
 
 modifié
-modifié
 abrogé
 introduit
 introduit
@@ -5653,6 +5655,7 @@ modifié
 modifié
 modifié
 modifié
+introduit
 introduit
 introduit
 introduit
@@ -5688,7 +5691,7 @@ introduit
 23-034
 23-034
 23-034
-23-034
+24-027
 24-027
 24-027
 24-027
@@ -5708,7 +5711,6 @@ Décision
 
 66
 
-22.05.2024
 22.05.2024
 22.05.2024
 22.05.2024
@@ -5746,7 +5748,6 @@ Entrée en vigueur
 01.08.2024
 01.08.2024
 01.08.2024
-01.08.2024
 01.08.2025
 01.08.2025
 01.08.2025
@@ -5775,7 +5776,9 @@ Entrée en vigueur
 12.06.2025
 12.06.2025
 12.06.2025
+12.06.2025
 
+01.08.2025
 01.08.2025
 01.08.2025
 01.08.2025
@@ -5795,7 +5798,6 @@ Modification
 
 Référence ROB
 
-Art. 6e
 Art. 11 al. 3
 Art. 13 al. 2
 Art. 13 al. 3
@@ -5836,8 +5838,8 @@ Art. 46 al. 1
 Art. 46 al. 2
 Art. 46 al. 2, a
 Art. 46 al. 2, b
+Art. 46 al. 3
 
-introduit
 modifié
 modifié
 modifié
@@ -5858,7 +5860,6 @@ modifié
 modifié
 abrogé
 
-24-027
 24-027
 24-027
 24-027
@@ -5903,7 +5904,9 @@ modifié
 modifié
 introduit
 introduit
+modifié
 
+25-055
 25-055
 25-055
 25-055
@@ -5926,14 +5929,12 @@ Décision
 12.06.2025
 12.06.2025
 12.06.2025
-12.06.2025
 
 Entrée en vigueur
 01.08.2025
 01.08.2025
 01.08.2025
 01.08.2025
-01.08.2025
 
 12.06.2025
 
@@ -5942,10 +5943,36 @@ Entrée en vigueur
 12.06.2025
 12.06.2025
 12.06.2025
+12.02.2026
+12.02.2026
 
 01.08.2025
 01.08.2025
 01.08.2025
+01.02.2026
+01.02.2026
+
+12.02.2026
+
+01.02.2026
+
+12.02.2026
+
+01.02.2026
+
+12.02.2026
+12.02.2026
+12.02.2026
+12.02.2026
+12.02.2026
+12.02.2026
+
+01.02.2026
+01.02.2026
+01.02.2026
+01.02.2026
+01.02.2026
+01.02.2026
 
 Elément
 
@@ -5953,7 +5980,6 @@ Modification
 
 Référence ROB
 
-Art. 46 al. 3
 Art. 46 al. 4
 Art. 46a
 Art. 46b
@@ -5965,8 +5991,21 @@ et services, type
 Art. 47 al. 3
 Art. 47 al. 3a
 Art. 47 al. 5
+Art. 21c al. 2
+Art. 47a al. 1, Tableau, "MP 2
+orientation Economie et services,
+type «économie»"
+Art. 47a al. 1, Tableau, "Durée de
+l'examen"
+Art. 47a al. 1, Tableau, "Economie
+et société"
+Art. 47a al. 2
+Art. 62
+Art. 83 al. 1, a, 1.
+Art. 83 al. 1, a, 5.
+Titre T9
+Art. T9-1
 
-modifié
 modifié
 introduit
 introduit
@@ -5976,7 +6015,6 @@ abrogé
 25-055
 25-055
 25-055
-25-055
 
 modifié
 
@@ -5985,10 +6023,36 @@ modifié
 modifié
 introduit
 modifié
+modifié
+abrogé
 
 25-055
 25-055
 25-055
+26-008
+26-008
+
+renommé
+
+26-008
+
+abrogé
+
+26-008
+
+modifié
+abrogé
+modifié
+introduit
+introduit
+introduit
+
+26-008
+26-008
+26-008
+26-008
+26-008
+26-008
 
 435.111.1
 
@@ -6952,6 +7016,7 @@ Art. 21a al. 2
 Art. 21a al. 3
 Art. 21b
 Art. 21c
+Art. 21c al. 2
 Art. 21d
 Art. 21d al. 4
 Art. 21e
@@ -6979,7 +7044,6 @@ Art. 22b
 Art. 23
 Art. 23 al. 1
 Art. 24
-Art. 24 al. 1
 
 12.12.2014
 01.05.2015
@@ -6997,6 +7061,7 @@ Art. 24 al. 1
 30.06.2017
 12.12.2014
 12.12.2014
+12.02.2026
 12.12.2014
 30.06.2017
 12.12.2014
@@ -7024,7 +7089,6 @@ Art. 24 al. 1
 12.12.2014
 12.12.2014
 12.12.2014
-12.12.2014
 
 Entrée en vigueur
 01.01.2015
@@ -7043,6 +7107,7 @@ Entrée en vigueur
 01.08.2017
 01.01.2015
 01.01.2015
+01.02.2026
 01.01.2015
 01.08.2017
 01.01.2015
@@ -7070,7 +7135,6 @@ Entrée en vigueur
 01.01.2015
 01.01.2015
 01.01.2015
-01.01.2015
 
 Modification
 
@@ -7092,6 +7156,7 @@ modifié
 modifié
 introduit
 introduit
+modifié
 introduit
 introduit
 introduit
@@ -7119,7 +7184,6 @@ introduit
 titre modifié
 modifié
 titre modifié
-modifié
 
 15-8
 15-39
@@ -7137,6 +7201,7 @@ modifié
 17-034
 15-8
 15-8
+26-008
 15-8
 17-034
 15-8
@@ -7164,7 +7229,6 @@ modifié
 15-8
 15-8
 15-8
-15-8
 
 73
 
@@ -7178,15 +7242,18 @@ Modification
 
 Référence ROB
 
+12.12.2014
 30.06.2017
 06.02.2018
 06.02.2018
 
 Entrée en vigueur
+01.01.2015
 01.08.2017
 01.02.2018
 01.02.2018
 
+Art. 24 al. 1
 Art. 24 al. 1
 Art. 24 al. 1
 Art. 24 al. 1, Tableau, "Première
@@ -7227,12 +7294,13 @@ Art. 33c
 Art. 33d
 Art. 33e
 Art. 33f
-Art. 33g
 
+modifié
 modifié
 modifié
 introduit
 
+15-8
 17-034
 18-014
 18-014
@@ -7279,7 +7347,6 @@ introduit
 15.06.2023
 15.06.2023
 27.05.2011
-18.06.2013
 18.06.2013
 18.06.2013
 18.06.2013
@@ -7321,7 +7388,6 @@ introduit
 01.08.2014
 01.08.2014
 01.08.2014
-01.08.2014
 
 introduit
 modifié
@@ -7356,7 +7422,6 @@ abrogé
 abrogé
 abrogé
 abrogé
-abrogé
 
 18-014
 19-007
@@ -7384,7 +7449,6 @@ abrogé
 23-034
 23-034
 11-87
-13-57
 13-57
 13-57
 13-57
@@ -7409,6 +7473,7 @@ Référence ROB
 18.06.2013
 18.06.2013
 18.06.2013
+18.06.2013
 30.06.2017
 30.06.2017
 30.06.2017
@@ -7424,6 +7489,7 @@ Référence ROB
 12.06.2025
 
 Entrée en vigueur
+01.08.2014
 01.08.2014
 01.08.2014
 01.08.2013
@@ -7442,6 +7508,7 @@ Entrée en vigueur
 01.08.2025
 01.08.2025
 
+Art. 33g
 Art. 33h
 Art. 33i
 Titre 2.4a
@@ -7482,10 +7549,10 @@ Art. 33p al. 1
 Art. 33q
 Art. 33r
 Art. 33r al. 1, e
-Art. 33r al. 1, i
 
 abrogé
 abrogé
+abrogé
 introduit
 introduit
 modifié
@@ -7502,6 +7569,7 @@ introduit
 modifié
 abrogé
 
+13-57
 13-57
 13-57
 13-57
@@ -7558,7 +7626,6 @@ abrogé
 18.06.2013
 18.06.2013
 12.12.2014
-12.12.2014
 
 01.02.2018
 01.03.2019
@@ -7574,7 +7641,6 @@ abrogé
 01.08.2013
 01.08.2013
 01.01.2015
-01.01.2015
 
 introduit
 modifié
@@ -7589,7 +7655,6 @@ introduit
 modifié
 introduit
 introduit
-modifié
 modifié
 
 18-014
@@ -7606,7 +7671,6 @@ modifié
 13-57
 13-57
 15-8
-15-8
 
 75
 
@@ -7616,6 +7680,7 @@ Elément
 
 Décision
 
+Art. 33r al. 1, i
 Art. 33s
 Art. 33t
 Titre 2.5
@@ -7659,8 +7724,8 @@ Art. 35b al. 2
 Art. 35c
 Art. 36 al. 1
 Art. 36 al. 1
-Art. 37 al. 1
 
+12.12.2014
 18.06.2013
 18.06.2013
 30.06.2017
@@ -7704,9 +7769,9 @@ Art. 37 al. 1
 25.01.2019
 12.12.2014
 12.06.2025
-12.12.2014
 
 Entrée en vigueur
+01.01.2015
 01.08.2013
 01.08.2013
 01.08.2017
@@ -7750,12 +7815,12 @@ Entrée en vigueur
 01.03.2019
 01.01.2015
 01.08.2025
-01.01.2015
 
 Modification
 
 Référence ROB
 
+modifié
 introduit
 introduit
 abrogé
@@ -7799,8 +7864,8 @@ modifié
 introduit
 modifié
 modifié
-modifié
 
+15-8
 13-57
 13-57
 17-034
@@ -7844,7 +7909,6 @@ modifié
 19-007
 15-8
 25-055
-15-8
 
 435.111.1
 
@@ -7858,6 +7922,7 @@ Modification
 
 Référence ROB
 
+12.12.2014
 30.06.2017
 12.12.2014
 12.12.2014
@@ -7873,6 +7938,7 @@ Référence ROB
 06.02.2018
 
 Entrée en vigueur
+01.01.2015
 01.08.2017
 01.01.2015
 01.01.2015
@@ -7887,6 +7953,7 @@ Entrée en vigueur
 01.02.2018
 01.02.2018
 
+Art. 37 al. 1
 Art. 37 al. 1
 Art. 37 al. 1, d
 Art. 37 al. 2
@@ -7925,8 +7992,8 @@ Art. 45 al. 2
 Art. 45 al. 2
 Art. 45 al. 2, a
 Art. 45 al. 2, b
-Art. 45 al. 3
 
+modifié
 modifié
 modifié
 abrogé
@@ -7941,6 +8008,7 @@ modifié
 modifié
 renommé
 
+15-8
 17-034
 15-8
 15-8
@@ -8015,7 +8083,6 @@ abrogé
 25.01.2019
 25.01.2019
 25.01.2019
-15.06.2023
 
 01.01.2015
 01.08.2017
@@ -8029,7 +8096,6 @@ abrogé
 01.03.2019
 01.03.2019
 01.03.2019
-01.08.2023
 
 modifié
 modifié
@@ -8041,7 +8107,6 @@ titre modifié
 modifié
 modifié
 modifié
-introduit
 introduit
 introduit
 
@@ -8057,7 +8122,6 @@ introduit
 19-007
 19-007
 19-007
-23-034
 
 77
 
@@ -8071,6 +8135,7 @@ Modification
 
 Référence ROB
 
+15.06.2023
 15.06.2023
 15.06.2023
 12.12.2014
@@ -8097,6 +8162,7 @@ Référence ROB
 Entrée en vigueur
 01.08.2023
 01.08.2023
+01.08.2023
 01.01.2015
 01.08.2017
 01.01.2015
@@ -8118,6 +8184,7 @@ Entrée en vigueur
 01.01.2015
 01.08.2025
 
+Art. 45 al. 3
 Art. 45 al. 4
 Art. 45 al. 5
 Titre 2.6.2
@@ -8158,6 +8225,7 @@ Art. 47a al. 1
 
 introduit
 introduit
+introduit
 modifié
 modifié
 modifié
@@ -8179,6 +8247,7 @@ abrogé
 modifié
 abrogé
 
+23-034
 23-034
 23-034
 15-8
@@ -8278,9 +8347,16 @@ Entrée en vigueur
 Art. 47a al. 1, Tableau, "MP 2
 orientation Economie et services,
 type «économie»"
-Art. 47a al. 1, Tableau, "Autres
-orientations de
-MP 2"
+Art. 47a al. 1, Tableau, "MP 2
+orientation Economie et services,
+type «économie»"
+Art. 47a al. 1, Tableau, "Durée de
+l'examen"
+Art. 47a al. 1, Tableau, "Durée de
+l'examen"
+Art. 47a al. 1, Tableau, "Economie
+et société"
+Art. 47a al. 2
 Art. 47a al. 2
 Art. 48 al. 2
 Art. 49 al. 1
@@ -8306,21 +8382,18 @@ Art. 53
 Art. 53 al. 1
 Art. 53 al. 2
 Art. 53a
-Art. 54 al. 1
-Art. 54 al. 1
-Art. 55
-Art. 56 al. 2
-Art. 57
-Art. 57 al. 1
-Art. 58
-Art. 59
-Art. 59 al. 1
-Art. 59 al. 1
-Art. 59 al. 1
 
 renommé
 
 17-034
+
+12.02.2026
+
+01.02.2026
+
+abrogé
+
+26-008
 
 30.06.2017
 
@@ -8330,7 +8403,24 @@ renommé
 
 17-034
 
+12.02.2026
+
+01.02.2026
+
+renommé
+
+26-008
+
+12.02.2026
+
+01.02.2026
+
+abrogé
+
+26-008
+
 30.06.2017
+12.02.2026
 06.03.2007
 12.12.2014
 12.12.2014
@@ -8355,19 +8445,9 @@ renommé
 30.06.2017
 25.01.2019
 06.02.2018
-12.12.2014
-30.06.2017
-12.12.2014
-12.12.2014
-12.12.2014
-25.01.2019
-12.12.2014
-30.06.2017
-30.06.2017
-06.02.2018
-25.01.2019
 
 01.08.2017
+01.02.2026
 01.04.2007
 01.01.2015
 01.01.2015
@@ -8392,19 +8472,9 @@ renommé
 01.08.2017
 01.03.2019
 01.02.2018
-01.01.2015
-01.08.2017
-01.01.2015
-01.01.2015
-01.01.2015
-01.03.2019
-01.01.2015
-01.08.2017
-01.08.2017
-01.02.2018
-01.03.2019
 
 modifié
+modifié
 abrogé
 modifié
 modifié
@@ -8429,19 +8499,9 @@ modifié
 modifié
 modifié
 introduit
-modifié
-modifié
-modifié
-abrogé
-modifié
-modifié
-abrogé
-titre modifié
-modifié
-modifié
-modifié
 
 17-034
+26-008
 07-38
 15-8
 15-8
@@ -8466,17 +8526,6 @@ modifié
 17-034
 19-007
 18-014
-15-8
-17-034
-15-8
-15-8
-15-8
-19-007
-15-8
-17-034
-17-034
-18-014
-19-007
 
 79
 
@@ -8486,6 +8535,17 @@ Elément
 
 Décision
 
+Art. 54 al. 1
+Art. 54 al. 1
+Art. 55
+Art. 56 al. 2
+Art. 57
+Art. 57 al. 1
+Art. 58
+Art. 59
+Art. 59 al. 1
+Art. 59 al. 1
+Art. 59 al. 1
 Art. 59 al. 2
 Art. 59 al. 2
 Art. 59 al. 2
@@ -8503,6 +8563,7 @@ Art. 59a al. 1
 Art. 60
 Art. 62
 Art. 62
+Art. 62
 Art. 62 al. 1
 Art. 63 al. 1
 Art. 63 al. 2
@@ -8518,19 +8579,18 @@ Art. 66 al. 1, g
 Art. 66 al. 1, h
 Art. 67 al. 3
 Art. 70
-Art. 70 al. 1
-Art. 70a
-Art. 70a al. 2
-Art. 70b al. 1
-Art. 70c
-Art. 70d
-Art. 70e
-Art. 70f
-Art. 70g
-Art. 70h
-Art. 70i
-Art. 71
 
+12.12.2014
+30.06.2017
+12.12.2014
+12.12.2014
+12.12.2014
+25.01.2019
+12.12.2014
+30.06.2017
+30.06.2017
+06.02.2018
+25.01.2019
 30.06.2017
 06.02.2018
 25.01.2019
@@ -8548,6 +8608,7 @@ Art. 71
 12.12.2014
 12.12.2014
 30.06.2017
+12.02.2026
 30.06.2017
 12.12.2014
 30.06.2017
@@ -8563,20 +8624,19 @@ Art. 71
 27.05.2011
 27.05.2011
 27.05.2011
-12.12.2014
-27.05.2011
-15.06.2023
-27.05.2011
-27.05.2011
-27.05.2011
-27.05.2011
-27.05.2011
-27.05.2011
-27.05.2011
-27.05.2011
-12.12.2014
 
 Entrée en vigueur
+01.01.2015
+01.08.2017
+01.01.2015
+01.01.2015
+01.01.2015
+01.03.2019
+01.01.2015
+01.08.2017
+01.08.2017
+01.02.2018
+01.03.2019
 01.08.2017
 01.02.2018
 01.03.2019
@@ -8594,6 +8654,7 @@ Entrée en vigueur
 01.01.2015
 01.01.2015
 01.08.2017
+01.02.2026
 01.08.2017
 01.01.2015
 01.08.2017
@@ -8609,23 +8670,22 @@ Entrée en vigueur
 01.08.2011
 01.08.2011
 01.08.2011
-01.01.2015
-01.08.2011
-01.08.2023
-01.08.2011
-01.08.2011
-01.08.2011
-01.08.2011
-01.08.2011
-01.08.2011
-01.08.2011
-01.08.2011
-01.01.2015
 
 Modification
 
 Référence ROB
 
+modifié
+modifié
+modifié
+abrogé
+modifié
+modifié
+abrogé
+titre modifié
+modifié
+modifié
+modifié
 introduit
 modifié
 modifié
@@ -8643,6 +8703,7 @@ modifié
 abrogé
 modifié
 titre modifié
+abrogé
 modifié
 modifié
 modifié
@@ -8658,19 +8719,18 @@ introduit
 introduit
 modifié
 modifié
-modifié
-modifié
-modifié
-abrogé
-modifié
-abrogé
-abrogé
-abrogé
-abrogé
-abrogé
-abrogé
-titre modifié
 
+15-8
+17-034
+15-8
+15-8
+15-8
+19-007
+15-8
+17-034
+17-034
+18-014
+19-007
 17-034
 18-014
 19-007
@@ -8688,6 +8748,7 @@ titre modifié
 15-8
 15-8
 17-034
+26-008
 17-034
 15-8
 17-034
@@ -8703,18 +8764,6 @@ titre modifié
 11-87
 11-87
 11-87
-15-8
-11-87
-23-034
-11-87
-11-87
-11-87
-11-87
-11-87
-11-87
-11-87
-11-87
-15-8
 
 435.111.1
 
@@ -8724,6 +8773,18 @@ Elément
 
 Décision
 
+Art. 70 al. 1
+Art. 70a
+Art. 70a al. 2
+Art. 70b al. 1
+Art. 70c
+Art. 70d
+Art. 70e
+Art. 70f
+Art. 70g
+Art. 70h
+Art. 70i
+Art. 71
 Art. 71 al. 1
 Art. 71 al. 2
 Art. 71 al. 4
@@ -8756,19 +8817,19 @@ Art. 77 al. 1, e
 Art. 77 al. 1, k
 Art. 77 al. 2
 Art. 77 al. 2, a
-Art. 77 al. 2, b
-Art. 77 al. 2, c
-Art. 77 al. 3
-Art. 77 al. 3
-Art. 77 al. 3
-Art. 78 al. 2
-Art. 79 al. 2, e
-Art. 79 al. 2, e
-Art. 79 al. 2, e
-Art. 80 al. 1, f
-Art. 80 al. 2
-Art. 81
 
+12.12.2014
+27.05.2011
+15.06.2023
+27.05.2011
+27.05.2011
+27.05.2011
+27.05.2011
+27.05.2011
+27.05.2011
+27.05.2011
+27.05.2011
+12.12.2014
 12.12.2014
 27.05.2011
 27.05.2011
@@ -8801,20 +8862,20 @@ Art. 81
 15.06.2023
 18.06.2013
 30.03.2021
-30.03.2021
-30.03.2021
-25.01.2019
-30.03.2021
-22.05.2024
-27.05.2011
-25.01.2019
-30.03.2021
-22.05.2024
-27.05.2011
-27.05.2011
-18.06.2013
 
 Entrée en vigueur
+01.01.2015
+01.08.2011
+01.08.2023
+01.08.2011
+01.08.2011
+01.08.2011
+01.08.2011
+01.08.2011
+01.08.2011
+01.08.2011
+01.08.2011
+01.01.2015
 01.01.2015
 01.08.2011
 01.08.2011
@@ -8847,23 +8908,23 @@ Entrée en vigueur
 01.08.2023
 01.01.2014
 01.05.2021
-01.05.2021
-01.05.2021
-01.03.2019
-01.05.2021
-01.08.2024
-01.08.2011
-01.03.2019
-01.05.2021
-01.08.2024
-01.08.2011
-01.08.2011
-01.01.2014
 
 Modification
 
 Référence ROB
 
+modifié
+modifié
+modifié
+abrogé
+modifié
+abrogé
+abrogé
+abrogé
+abrogé
+abrogé
+abrogé
+titre modifié
 modifié
 modifié
 abrogé
@@ -8896,19 +8957,19 @@ modifié
 modifié
 modifié
 modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-abrogé
-modifié
-titre modifié
 
+15-8
+11-87
+23-034
+11-87
+11-87
+11-87
+11-87
+11-87
+11-87
+11-87
+11-87
+15-8
 15-8
 11-87
 11-87
@@ -8941,18 +9002,6 @@ titre modifié
 23-034
 13-57
 21-032
-21-032
-21-032
-19-007
-21-032
-24-027
-11-87
-19-007
-21-032
-24-027
-11-87
-11-87
-13-57
 
 81
 
@@ -8962,12 +9011,26 @@ Elément
 
 Décision
 
+Art. 77 al. 2, b
+Art. 77 al. 2, c
+Art. 77 al. 3
+Art. 77 al. 3
+Art. 77 al. 3
+Art. 78 al. 2
+Art. 79 al. 2, e
+Art. 79 al. 2, e
+Art. 79 al. 2, e
+Art. 80 al. 1, f
+Art. 80 al. 2
+Art. 81
 Art. 81 al. 1
 Art. 81a
 Titre 4
 Art. 82
 Art. 83
+Art. 83 al. 1, a, 1.
 Art. 83 al. 1, a, 3.
+Art. 83 al. 1, a, 5.
 Art. 86 al. 1
 Art. 88 al. 1
 Art. 89 al. 1
@@ -8992,27 +9055,27 @@ Art. 93 al. 3
 Art. 93 al. 3
 Art. 93 al. 5
 Art. 93 al. 5
-Art. 93a
-Art. 93a
-Art. 95 al. 2
-Titre 6.5
-Art. 95a
-Art. 95b
-Art. 95c
-Titre T1
-Art. T1-1
-Titre T2
-Art. T2-1
-Titre T3
-Art. T3-1
-Titre T4
 
+30.03.2021
+30.03.2021
+25.01.2019
+30.03.2021
+22.05.2024
+27.05.2011
+25.01.2019
+30.03.2021
+22.05.2024
+27.05.2011
+27.05.2011
+18.06.2013
 18.06.2013
 18.06.2013
 27.05.2011
 18.06.2013
 18.06.2013
+12.02.2026
 12.12.2014
+12.02.2026
 27.05.2011
 30.03.2021
 27.05.2011
@@ -9037,28 +9100,28 @@ Titre T4
 27.05.2015
 30.06.2017
 30.03.2021
-09.07.2020
-09.07.2020
-25.01.2019
-22.05.2024
-22.05.2024
-22.05.2024
-22.05.2024
-27.05.2011
-27.05.2011
-18.06.2013
-18.06.2013
-12.12.2014
-12.12.2014
-01.05.2015
 
 Entrée en vigueur
+01.05.2021
+01.05.2021
+01.03.2019
+01.05.2021
+01.08.2024
+01.08.2011
+01.03.2019
+01.05.2021
+01.08.2024
+01.08.2011
+01.08.2011
+01.01.2014
 01.01.2014
 01.01.2014
 01.08.2011
 01.08.2013
 01.08.2013
+01.02.2026
 01.01.2015
+01.02.2026
 01.08.2011
 01.05.2021
 01.08.2011
@@ -9083,32 +9146,32 @@ Entrée en vigueur
 01.01.2016
 01.08.2017
 01.05.2021
-01.06.2020
-01.08.2020
-01.03.2019
-01.08.2024
-01.08.2024
-01.08.2024
-01.08.2024
-01.08.2011
-01.08.2011
-01.08.2013
-01.08.2013
-01.01.2015
-01.01.2015
-01.07.2015
 
 Modification
 
 Référence ROB
 
 modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+abrogé
+modifié
+titre modifié
+modifié
 introduit
 modifié
 abrogé
 modifié
 modifié
 modifié
+introduit
+modifié
 modifié
 modifié
 modifié
@@ -9132,27 +9195,27 @@ modifié
 modifié
 modifié
 modifié
-introduit
-abrogé
-introduit
-introduit
-introduit
-introduit
-introduit
-introduit
-introduit
-introduit
-introduit
-introduit
-introduit
-introduit
 
+21-032
+21-032
+19-007
+21-032
+24-027
+11-87
+19-007
+21-032
+24-027
+11-87
+11-87
+13-57
 13-57
 13-57
 11-87
 13-57
 13-57
+26-008
 15-8
+26-008
 11-87
 21-032
 11-87
@@ -9177,20 +9240,6 @@ introduit
 15-47
 17-034
 21-032
-20-070
-20-070
-19-007
-24-027
-24-027
-24-027
-24-027
-11-87
-11-87
-13-57
-13-57
-15-8
-15-8
-15-39
 
 435.111.1
 
@@ -9200,6 +9249,20 @@ Elément
 
 Décision
 
+Art. 93a
+Art. 93a
+Art. 95 al. 2
+Titre 6.5
+Art. 95a
+Art. 95b
+Art. 95c
+Titre T1
+Art. T1-1
+Titre T2
+Art. T2-1
+Titre T3
+Art. T3-1
+Titre T4
 Art. T4-1
 Titre T5
 Art. T5-1
@@ -9212,11 +9275,27 @@ Titre T6a
 Art. T6a-1
 Titre T8
 Art. T8-1
+Titre T9
+Art. T9-1
 Annexe 1
 Annexe 2
 Annexe 2
 Annexe 3
 
+09.07.2020
+09.07.2020
+25.01.2019
+22.05.2024
+22.05.2024
+22.05.2024
+22.05.2024
+27.05.2011
+27.05.2011
+18.06.2013
+18.06.2013
+12.12.2014
+12.12.2014
+01.05.2015
 01.05.2015
 19.05.2020
 19.05.2020
@@ -9229,12 +9308,28 @@ Annexe 3
 30.11.2021
 15.06.2023
 15.06.2023
+12.02.2026
+12.02.2026
 27.05.2011
 12.12.2014
 30.06.2017
 01.05.2015
 
 Entrée en vigueur
+01.06.2020
+01.08.2020
+01.03.2019
+01.08.2024
+01.08.2024
+01.08.2024
+01.08.2024
+01.08.2011
+01.08.2011
+01.08.2013
+01.08.2013
+01.01.2015
+01.01.2015
+01.07.2015
 01.07.2015
 20.05.2020
 20.05.2020
@@ -9247,6 +9342,8 @@ Entrée en vigueur
 01.01.2022
 01.08.2023
 01.08.2023
+01.02.2026
+01.02.2026
 01.08.2011
 01.01.2015
 01.08.2017
@@ -9256,6 +9353,22 @@ Modification
 
 Référence ROB
 
+introduit
+abrogé
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
 introduit
 introduit
 introduit
@@ -9273,6 +9386,20 @@ Contenu modifié
 Contenu modifié
 introduit
 
+20-070
+20-070
+19-007
+24-027
+24-027
+24-027
+24-027
+11-87
+11-87
+13-57
+13-57
+15-8
+15-8
+15-39
 15-39
 20-051
 20-051
@@ -9285,6 +9412,8 @@ introduit
 22-030
 23-034
 23-034
+26-008
+26-008
 11-87
 15-8
 17-034
