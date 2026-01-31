@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/416"
 title: "Tierschutzverordnung vom 23. April 2008 (TSchV)"
 short: "TSchV"
 lang: "de"
-version: "2025-11-27"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/416/20251127/de/xml/fedlex-data-admin-ch-eli-cc-2008-416-20251127-de-xml.xml"
+version: "2026-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/416/20260201/de/xml/fedlex-data-admin-ch-eli-cc-2008-416-20260201-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Tierschutzverordnung
 
 (TSchV)
 
-vom 23. April 2008 (Stand am 27. November 2025)
+vom 23. April 2008 (Stand am 1. Februar 2026)
 
 Der Schweizerische Bundesrat,
 
@@ -1506,19 +1506,27 @@ Die Leiterin oder der Leiter der Versuchstierhaltung muss über eine Ausbildung 
 
 <sup>2</sup> Die kantonale Behörde verordnet eine zusätzliche Ausbildung, wenn Umfang der Tierhaltung, Tierart, Tiermodell oder andere Gründe besondere Kenntnisse und Fähigkeiten voraussetzen.[^163]
 
+###### Art. 115a[^164] Tierärztliche Betreuung in Versuchstierhaltungen
+
+<sup>1</sup> Für jede Versuchstierhaltung muss eine Tierärztin oder ein Tierarzt bezeichnet sein. Die Stellvertretung ist zu gewährleisten.
+
+<sup>2</sup> Die Tierärztin oder der Tierarzt ist zuständig für die tiermedizinische Überwachung und Betreuung der Versuchstiere.
+
+<sup>3</sup> Sie oder er muss die für die gehaltenen Tierarten notwendigen Fachkenntnisse nachweisen.
+
 ###### Art. 116 Anforderungen an Personen, die Versuchstiere betreuen
 
 <sup>1</sup> In Versuchstierhaltungen muss die für die Betreuung der Tiere verantwortliche Person Tierpflegerin oder Tierpfleger sein.
 
-<sup>2</sup> Die Zahl der Tierpflegerinnen und Tierpfleger muss eine geregelte Stellvertretung erlauben, insbesondere bei der Überwachung von gentechnisch veränderten Tieren nach Artikel 3 Buchstabe d der Einschliessungsverordnung vom 9. Mai 2012[^164] und belasteten Mutanten sowie für die vorgeschriebenen Dokumentationsarbeiten.[^165]
+<sup>2</sup> Die Zahl der Tierpflegerinnen und Tierpfleger muss eine geregelte Stellvertretung erlauben, insbesondere bei der Überwachung von gentechnisch veränderten Tieren nach Artikel 3 Buchstabe d der Einschliessungsverordnung vom 9. Mai 2012[^165] und belasteten Mutanten sowie für die vorgeschriebenen Dokumentationsarbeiten.[^166]
 
 ###### Art. 117 Anforderungen an Räume und Gehege
 
-<sup>1</sup> Räume und Gehege, in denen Versuchstiere gehalten werden, müssen durch Tageslicht oder künstliche Lichtquellen mit ähnlichem Spektrum erhellt werden. Die Beleuchtungsstärke im Bereich der Tiere, die Hell- und Dunkelphasen sowie die Lichtwechsel sind auf die Bedürfnisse der Tiere abzustimmen. Bei künstlichen Lichtquellen darf kein Flimmern wahrnehmbar sein.[^166]
+<sup>1</sup> Räume und Gehege, in denen Versuchstiere gehalten werden, müssen durch Tageslicht oder künstliche Lichtquellen mit ähnlichem Spektrum erhellt werden. Die Beleuchtungsstärke im Bereich der Tiere, die Hell- und Dunkelphasen sowie die Lichtwechsel sind auf die Bedürfnisse der Tiere abzustimmen. Bei künstlichen Lichtquellen darf kein Flimmern wahrnehmbar sein.[^167]
 
 <sup>2</sup> Die Temperatur, die Luftfeuchtigkeit, die Belüftung und die Wasserqualität müssen den Bedürfnissen der Tiere angepasst werden können.
 
-<sup>3</sup> Die Räume und Gehege müssen den Anforderungen in Anhang 3 entsprechen und es erlauben, das Befinden aller Tiere zu überprüfen, ohne sie erheblich zu stören. Für Tierarten, die nicht in Anhang 3 aufgeführt sind, gelten die Mindestanforderungen nach den Anhängen 1 und 2.[^167]
+<sup>3</sup> Die Räume und Gehege müssen den Anforderungen in Anhang 3 entsprechen und es erlauben, das Befinden aller Tiere zu überprüfen, ohne sie erheblich zu stören. Für Tierarten, die nicht in Anhang 3 aufgeführt sind, gelten die Mindestanforderungen nach den Anhängen 1 und 2.[^168]
 
 <sup>4</sup>
 
@@ -1537,7 +1545,7 @@ Versuchstierhaltungen müssen über ausreichend Räume und Einrichtungen verfüg
 
 <sup>4</sup> Primaten dürfen nur in Tierversuchen eingesetzt werden, wenn sie gezüchtet worden sind.
 
-###### Art. 118a[^168] Zulässige Anzahl Versuchstiere
+###### Art. 118a[^169] Zulässige Anzahl Versuchstiere
 
 <sup>1</sup> Die Zucht und die Haltung von Versuchstieren ist auf die kleinstmögliche Anzahl Tiere zu beschränken, mit der gewährleistet ist, dass für die Durchführung von Tierversuchen ausreichend Tiere zur Verfügung stehen.
 
@@ -1547,9 +1555,9 @@ Versuchstierhaltungen müssen über ausreichend Räume und Einrichtungen verfüg
 
 ###### Art. 119 Umgang mit den Versuchstieren
 
-<sup>1</sup> Mit Versuchstieren muss schonend umgegangen werden.[^169]
+<sup>1</sup> Mit Versuchstieren muss schonend umgegangen werden.[^170]
 
-<sup>1bis</sup> Versuchstiere müssen vor dem Beginn eines Versuchs ausreichend an die lokalen Haltungsbedingungen sowie an den Kontakt mit Menschen, insbesondere an die im Versuch notwendige Handhabung, gewöhnt werden.[^170]
+<sup>1bis</sup> Versuchstiere müssen vor dem Beginn eines Versuchs ausreichend an die lokalen Haltungsbedingungen sowie an den Kontakt mit Menschen, insbesondere an die im Versuch notwendige Handhabung, gewöhnt werden.[^171]
 
 <sup>2</sup> Versuchstiere soziallebender Arten müssen in Gruppen mit Artgenossen gehalten werden. Die Einzelhaltung unverträglicher Tiere ist in Ausnahmefällen für eine begrenzte Dauer gestattet.
 
@@ -1571,7 +1579,7 @@ In Versuchstierhaltungen müssen die Gesundheit, das Wohlergehen und der Hygiene
 
 <sup>1</sup> Wer Versuchstiere hält, züchtet oder mit ihnen handelt, benötigt eine kantonale Bewilligung.
 
-<sup>2</sup> Für das Gesuch ist die Formularvorlage des BLV nach Artikel 209*a* Absatz 2 zu verwenden.[^171]
+<sup>2</sup> Für das Gesuch ist die Formularvorlage des BLV nach Artikel 209*a* Absatz 2 zu verwenden.[^172]
 
 <sup>3</sup>
 
@@ -1586,10 +1594,10 @@ Versuchstierhaltungen werden bewilligt, wenn die folgenden Voraussetzungen erfü
 
 <sup>5</sup>
 
-Sie kann mit Bedingungen und Auflagen verbunden werden insbesondere hinsichtlich:[^172]
+Sie kann mit Bedingungen und Auflagen verbunden werden insbesondere hinsichtlich:[^173]
 
 - a. Tierarten, Anzahl Tiere und Umfang des Handels;
-- b.[^173] Haltung, Fütterung, Pflege und Überwachung der Tiere sowie Umgang mit den Tieren;
+- b.[^174] Haltung, Fütterung, Pflege und Überwachung der Tiere sowie Umgang mit den Tieren;
 - c. Herkunft und Gesundheitsüberwachung der Tiere;
 - d. personeller Voraussetzungen und personeller Verantwortlichkeiten;
 - e. Tierbestandeskontrolle;
@@ -1599,7 +1607,7 @@ Sie kann mit Bedingungen und Auflagen verbunden werden insbesondere hinsichtlich
 
 ## 3. Abschnitt: Haltung und Zucht von gentechnisch veränderten Tieren und belasteten Mutanten sowie Handel mit ihnen
 
-###### Art. 123[^174] Gentechnisch veränderte Tiere
+###### Art. 123[^175] Gentechnisch veränderte Tiere
 
 <sup>1</sup> Nachkommen aus Linien oder Stämmen mit gentechnisch veränderten Tieren gelten als gentechnisch verändert, bis nachgewiesen ist, dass sie die genetische Veränderung des Elterntieres nicht tragen.
 
@@ -1615,13 +1623,13 @@ Sie kann mit Bedingungen und Auflagen verbunden werden insbesondere hinsichtlich
 
 <sup>4</sup> Bestehen beim Bezug von gentechnisch veränderten Tieren oder belasteten Mutanten Lücken in der Belastungserfassung, so sind diese unverzüglich zu schliessen.
 
-###### Art. 125[^175] Belastungsmindernde Massnahmen und Abbruchkriterien
+###### Art. 125[^176] Belastungsmindernde Massnahmen und Abbruchkriterien
 
 Die Beeinträchtigung des Wohlergehens belasteter Mutanten ist durch belastungsmindernde Massnahmen und die Anwendung von Abbruchkriterien so gering wie möglich zu halten.
 
 ###### Art. 126 Meldepflicht für belastete Linien und Stämme
 
-<sup>1</sup> Ergibt die Belastungserfassung, dass eine Linie oder ein Stamm belastete Mutanten hervorbringt, so ist dies der kantonalen Behörde zu melden. Dies gilt auch, wenn die Belastung durch belastungsmindernde Massnahmen vermieden werden kann.[^176]
+<sup>1</sup> Ergibt die Belastungserfassung, dass eine Linie oder ein Stamm belastete Mutanten hervorbringt, so ist dies der kantonalen Behörde zu melden. Dies gilt auch, wenn die Belastung durch belastungsmindernde Massnahmen vermieden werden kann.[^177]
 
 <sup>2</sup>
 
@@ -1629,12 +1637,12 @@ Die Meldung muss Angaben zu den folgenden Aspekten enthalten:
 
 - a. Charakterisierung der Linie oder des Stamms;
 - b. Dokumentation der Belastungsfassung;
-- c.[^177] mögliche belastungsmindernde Massnahmen und Abbruchkriterien;
+- c.[^178] mögliche belastungsmindernde Massnahmen und Abbruchkriterien;
 - d. Nutzen der Linie oder des Stamms für die Forschung, die Therapie oder die Diagnostik an Menschen oder Tieren.
 
 ###### Art. 127 Entscheid über die Zulässigkeit belasteter Linien und Stämme
 
-<sup>1</sup> Bei der Beurteilung der zulässigen Belastung einer Linie oder eines Stammes ist nach Artikel 137 die Schwere der Belastung gegenüber dem Nutzen abzuwägen. Kann durch die festgelegten belastungsmindernden Massnahmen das Auftreten von Belastungen ausgeschlossen werden, so muss keine Güterabwägung durchgeführt werden.[^178]
+<sup>1</sup> Bei der Beurteilung der zulässigen Belastung einer Linie oder eines Stammes ist nach Artikel 137 die Schwere der Belastung gegenüber dem Nutzen abzuwägen. Kann durch die festgelegten belastungsmindernden Massnahmen das Auftreten von Belastungen ausgeschlossen werden, so muss keine Güterabwägung durchgeführt werden.[^179]
 
 <sup>2</sup> Die Behörde überweist die Meldung über belastete Linien oder Stämme an die kantonale Tierversuchskommission und entscheidet auf Grund des Antrags der Kommission über die Zulässigkeit und den Umfang des Fortbestands der Linie oder des Stamms.
 
@@ -1658,15 +1666,15 @@ Institute und Laboratorien, die Tierversuche durchführen, müssen über ausreic
 
 <sup>2</sup> Werden die Tiere nicht im Institut oder Laboratorium gehalten, so muss die Versuchstierhaltung örtlich nahe gelegen sein.
 
-###### Art. 129[^179] Bezeichnung der verantwortlichen Personen
+###### Art. 129[^180] Bezeichnung der verantwortlichen Personen
 
-<sup>1</sup> In jedem Institut oder Laboratorium ist eine Tierschutzbeauftragte oder ein Tierschutzbeauftragter zu bezeichnen. Die oder der Tierschutzbeauftragte darf in Bezug auf einen Tierversuch, für den sie oder er als Tierschutzbeauftragte oder Tierschutzbeauftragter zuständig ist, keine Funktion als Bereichsleiterin oder Bereichsleiter oder als Versuchsleiterin oder Versuchsleiter wahrnehmen.[^180]
+<sup>1</sup> In jedem Institut oder Laboratorium ist eine Tierschutzbeauftragte oder ein Tierschutzbeauftragter zu bezeichnen. Die oder der Tierschutzbeauftragte darf in Bezug auf einen Tierversuch, für den sie oder er als Tierschutzbeauftragte oder Tierschutzbeauftragter zuständig ist, keine Funktion als Bereichsleiterin oder Bereichsleiter oder als Versuchsleiterin oder Versuchsleiter wahrnehmen.[^181]
 
 <sup>2</sup> In jedem Institut oder Laboratorium ist für den Tierversuchsbereich eine Bereichsleiterin oder ein Bereichsleiter zu bezeichnen.
 
-<sup>3</sup> Für jeden Tierversuch ist eine Versuchsleiterin oder ein Versuchsleiter zu bezeichnen; die Stellvertretung ist zu gewährleisten. Werden mehrere Versuchsleiterinnen und Versuchsleiter bezeichnet, so muss ihr Verantwortungsbereich eindeutig festgelegt sein.[^181]
+<sup>3</sup> Für jeden Tierversuch ist eine Versuchsleiterin oder ein Versuchsleiter zu bezeichnen; die Stellvertretung ist zu gewährleisten. Werden mehrere Versuchsleiterinnen und Versuchsleiter bezeichnet, so muss ihr Verantwortungsbereich eindeutig festgelegt sein.[^182]
 
-###### Art. 129a[^182] Zuständigkeit der oder des Tierschutzbeauftragten
+###### Art. 129a[^183] Zuständigkeit der oder des Tierschutzbeauftragten
 
 Die oder der Tierschutzbeauftragte stellt sicher, dass die Bewilligungsgesuche für Tierversuche vollständig und kohärent sind, insbesondere hinsichtlich:
 
@@ -1674,7 +1682,7 @@ Die oder der Tierschutzbeauftragte stellt sicher, dass die Bewilligungsgesuche f
 - b. der Angaben zu den festgelegten Überwachungs- und Abbruchkriterien sowie den belastungsmindernden Massnahmen;
 - c. der Ausführungen zur Güterabwägung für die Beurteilung der Zulässigkeit der Versuche.
 
-###### Art. 129b[^183] Anforderungen an Tierschutzbeauftragte
+###### Art. 129b[^184] Anforderungen an Tierschutzbeauftragte
 
 <sup>1</sup> Tierschutzbeauftragte müssen über einen Hochschulabschluss, der Grundwissen in den Fächern Anatomie, Physiologie, Zoologie und Verhaltenskunde, Genetik und Molekularbiologie sowie Hygiene und Biostatistik umfasst, und über eine Ausbildung nach Artikel 197 in der Leitung von Tierversuchen verfügen.
 
@@ -1699,7 +1707,7 @@ Die Versuchsleiterin oder der Versuchsleiter:
 
 ###### Art. 132 Anforderungen an Versuchsleiterinnen und Versuchsleiter
 
-<sup>1</sup> Versuchsleiterinnen und Versuchsleiter müssen die Anforderungen nach Artikel 129*b* erfüllen.[^184]
+<sup>1</sup> Versuchsleiterinnen und Versuchsleiter müssen die Anforderungen nach Artikel 129*b* erfüllen.[^185]
 
 <sup>2</sup> Für die Leitung von Tierversuchen mit wenig verwendeten Tierarten oder mit nicht standardmässigen experimentellen Methoden ist zusätzlich der Nachweis der speziellen Kenntnis zu erbringen.
 
@@ -1716,7 +1724,7 @@ Sie:
 
 ###### Art. 134 Anforderungen an die versuchsdurchführenden Personen
 
-<sup>1</sup> Die versuchsdurchführenden Personen müssen über eine Ausbildung nach Artikel 197 in der Durchführung von Tierversuchen verfügen.[^185]
+<sup>1</sup> Die versuchsdurchführenden Personen müssen über eine Ausbildung nach Artikel 197 in der Durchführung von Tierversuchen verfügen.[^186]
 
 <sup>2</sup> Für die Durchführung von Tierversuchen mit wenig verwendeten Tierarten oder mit nicht standardmässigen experimentellen Methoden ist zusätzlich der Nachweis der speziellen Kenntnis zu erbringen.
 
@@ -1724,7 +1732,7 @@ Sie:
 
 ###### Art. 135 Versuchsdurchführung
 
-<sup>1</sup> Vor Versuchsbeginn sind die Abbruchkriterien festzulegen.[^186]
+<sup>1</sup> Vor Versuchsbeginn sind die Abbruchkriterien festzulegen.[^187]
 
 <sup>2</sup> Die Tiere sind sorgfältig an die Versuchsbedingungen zu gewöhnen. Ängstigt sich ein Tier durch den Versuch, so sind geeignete Massnahmen zu treffen, um die Angst und den damit verbundenen Stress möglichst klein zu halten.
 
@@ -1740,7 +1748,7 @@ Sie:
 
 <sup>8</sup> Hatte ein Versuch für ein Tier hochgradige oder mittel bis länger dauernde mittelgradige Schmerzen, Leiden, Schäden oder Angst zur Folge, so ist durch geeignete Massnahmen sicherzustellen, dass es nicht erneut für solche Versuche verwendet wird.
 
-<sup>9</sup> Das Töten von Tieren sowie Massnahmen oder Eingriffe, die Schmerzen, Leiden, Schäden oder Angst zur Folge haben, dürfen nicht in Räumen durchgeführt werden, in denen Tiere gehalten werden. Das BLV kann Ausnahmen festlegen für Massnahmen und Eingriffe, die für die Tiere im gleichen Raum keine übermässige Belastung darstellen, wie insbesondere Markieren, Verabreichungen und Probenahmen.[^187]
+<sup>9</sup> Das Töten von Tieren sowie Massnahmen oder Eingriffe, die Schmerzen, Leiden, Schäden oder Angst zur Folge haben, dürfen nicht in Räumen durchgeführt werden, in denen Tiere gehalten werden. Das BLV kann Ausnahmen festlegen für Massnahmen und Eingriffe, die für die Tiere im gleichen Raum keine übermässige Belastung darstellen, wie insbesondere Markieren, Verabreichungen und Probenahmen.[^188]
 
 ###### Art. 136 Belastende Tierversuche
 
@@ -1771,7 +1779,7 @@ Die Gesuchstellerin oder der Gesuchsteller muss belegen, dass das Versuchsziel:
 - a. in Zusammenhang mit der Erhaltung oder dem Schutz des Lebens und der Gesundheit von Mensch und Tier steht;
 - b. neue Kenntnisse über grundlegende Lebensvorgänge erwarten lässt;
 - c. dem Schutz der natürlichen Umwelt dient; oder
-- d.[^188] dem Ersatz von Tierversuchen, der Reduktion der Anzahl von Versuchstieren oder der Belastungsminderung in Tierversuchen dient.
+- d.[^189] dem Ersatz von Tierversuchen, der Reduktion der Anzahl von Versuchstieren oder der Belastungsminderung in Tierversuchen dient.
 
 <sup>2</sup> Sie oder er muss ausserdem belegen, dass das Versuchsziel mit Verfahren ohne Tierversuche, die nach dem Stand der Kenntnisse tauglich sind, nicht erreicht werden kann.
 
@@ -1796,13 +1804,13 @@ Unzulässig sind belastende Tierversuche:
 - c. für die Lehre an der Hochschule und die Ausbildung von Fachkräften, wenn eine andere Möglichkeit besteht, Lebensphänomene in verständlicher Weise zu erklären oder Fertigkeiten zu vermitteln, die für die Berufsausübung oder die Durchführung von Tierversuchen notwendig sind;
 - d. zu militärischen Zwecken.
 
-<sup>2</sup> Die Erzeugung von gentechnisch veränderten Tieren ist nur zulässig für Zwecke nach Artikel 9 des Gentechnikgesetzes vom 21. März 2003[^189].[^190]
+<sup>2</sup> Die Erzeugung von gentechnisch veränderten Tieren ist nur zulässig für Zwecke nach Artikel 9 des Gentechnikgesetzes vom 21. März 2003[^190].[^191]
 
 ## 5. Abschnitt: Bewilligung von Tierversuchen
 
 ###### Art. 139 Bewilligungsverfahren
 
-<sup>1</sup> Das Gesuch um die Bewilligung eines Tierversuchs ist über das Informationssystem Animex-ch[^191] einzureichen. Die kantonale Behörde kann in begründeten Fällen Gesuche nach der Formularvorlage des BLV in Papierform zulassen.
+<sup>1</sup> Das Gesuch um die Bewilligung eines Tierversuchs ist über das Informationssystem Animex-ch[^192] einzureichen. Die kantonale Behörde kann in begründeten Fällen Gesuche nach der Formularvorlage des BLV in Papierform zulassen.
 
 <sup>1bis</sup>
 
@@ -1812,17 +1820,17 @@ Das Gesuch muss für jeden Tierversuch enthalten:
 - b. das Fachgebiet;
 - c. den Versuchszweck nach international anerkannter Einteilung;
 - d. die geplante Anzahl Tiere pro Tierart; und
-- e. den voraussichtlichen Schweregrad der Belastung.[^192]
+- e. den voraussichtlichen Schweregrad der Belastung.[^193]
 
-<sup>2</sup> …[^193]
+<sup>2</sup> …[^194]
 
 <sup>3</sup> Die kantonale Behörde prüft das Gesuch und entscheidet vorweg, ob es sich um einen belastenden Tierversuch handelt.
 
 <sup>4</sup> Die kantonale Behörde überweist Gesuche für belastende Tierversuche an die kantonale Tierversuchskommission und entscheidet auf Grund des Antrags der Kommission. Entscheidet die kantonale Behörde gegen den Antrag, so begründet sie dies gegenüber der Kommission.
 
-<sup>5</sup> Bei kantonsübergreifenden Versuchen ist das Gesuch bei der Behörde des Kantons einzureichen, in dem der Versuch hauptsächlich stattfindet (Primärkanton). Die Behörde des Primärkantons informiert alle betroffenen Behörden der übrigen Kantone (Sekundärkantone) und berücksichtigt deren Beurteilung beim Entscheid. Sie überweist Gesuche für belastende Tierversuche an die kantonale Tierversuchskommission. Die Sekundärkantone können sich für ihre Beurteilung auf den Antrag der Tierversuchskommission des Primärkantons abstützen. Überweisen sie das Gesuch an ihre eigene Tierversuchskommission und berücksichtigen sie deren Antrag in ihrer Beurteilung nicht, so begründen sie dies gegenüber der Kommission.[^194]
+<sup>5</sup> Bei kantonsübergreifenden Versuchen ist das Gesuch bei der Behörde des Kantons einzureichen, in dem der Versuch hauptsächlich stattfindet (Primärkanton). Die Behörde des Primärkantons informiert alle betroffenen Behörden der übrigen Kantone (Sekundärkantone) und berücksichtigt deren Beurteilung beim Entscheid. Sie überweist Gesuche für belastende Tierversuche an die kantonale Tierversuchskommission. Die Sekundärkantone können sich für ihre Beurteilung auf den Antrag der Tierversuchskommission des Primärkantons abstützen. Überweisen sie das Gesuch an ihre eigene Tierversuchskommission und berücksichtigen sie deren Antrag in ihrer Beurteilung nicht, so begründen sie dies gegenüber der Kommission.[^195]
 
-###### Art. 140[^195] Bewilligungsvoraussetzungen für Tierversuche
+###### Art. 140[^196] Bewilligungsvoraussetzungen für Tierversuche
 
 <sup>1</sup>
 
@@ -1874,10 +1882,10 @@ Die Bewilligung kann mit Bedingungen und Auflagen verbunden werden hinsichtlich:
 Bewilligungen zum Erzeugen gentechnisch veränderter Tiere mit anerkannten Methoden werden erteilt, wenn:
 
 - a. nur anerkannte gentechnische Methoden eingesetzt werden;
-- b.[^196] keine unzulässigen Zwecke verfolgt werden und die Würde des Tieres geachtet wird;
+- b.[^197] keine unzulässigen Zwecke verfolgt werden und die Würde des Tieres geachtet wird;
 - c. die Durchführungsbestimmungen für Tierversuche eingehalten sind;
 - d. die Voraussetzungen, die Institute und Laboratorien für Tierversuche erfüllen müssen, eingehalten sind;
-- e.[^197] die Anforderungen an die Tierschutzbeauftragte oder den Tierschutzbeauftragten, die Leiterin oder den Leiter der Versuchstierhaltung, die Versuchsleiterin oder den Versuchsleiter und die versuchsdurchführenden Personen erfüllt sind; und
+- e.[^198] die Anforderungen an die Tierschutzbeauftragte oder den Tierschutzbeauftragten, die Leiterin oder den Leiter der Versuchstierhaltung, die Versuchsleiterin oder den Versuchsleiter und die versuchsdurchführenden Personen erfüllt sind; und
 - f. Aufzeichnungen nach Artikel 144 geführt werden.
 
 <sup>2</sup> Die Laufzeit der Bewilligung ist auf jene der Versuchstierhaltung zu befristen.
@@ -1931,19 +1939,19 @@ Die Aufzeichnungen müssen:
 Die Leiterin oder der Leiter einer Versuchstierhaltung muss der kantonalen Behörde über das Informationssystem Animex-ch melden:
 
 - a. Linien oder Stämme mit belasteten Mutanten nach Artikel 126 innerhalb zweier Wochen nach Feststellung der Belastung;
-- b.[^198]
+- b.[^199]
   pro Kalenderjahr, jeweils bis Ende Februar des folgenden Jahres, für jede Tierart sowie für gentechnisch veränderte und belastete Linien oder Stämme:
   - 1. die Anzahl der gezüchteten und erzeugten Tiere,
   - 2. die Anzahl der importierten Tiere,
   - 3. die Anzahl Tiere, die nicht in einem Tierversuch eingesetzt, sondern an Dritte abgegeben wurden, getötet wurden oder verendet sind, erstmals Ende Februar 2027.
 
-<sup>1bis</sup> Das BLV legt fest, für welche Entwicklungsstadien der Tiere die Meldungen nach Absatz 1 Buchstabe b erfolgen müssen.[^199]
+<sup>1bis</sup> Das BLV legt fest, für welche Entwicklungsstadien der Tiere die Meldungen nach Absatz 1 Buchstabe b erfolgen müssen.[^200]
 
 <sup>2</sup>
 
 Die Bereichsleiterin oder der Bereichsleiter muss der kantonalen Behörde über das Informationssystem Animex-ch für jeden Tierversuch melden:
 
-- a.[^200] den Abschluss eines Versuchs oder einer Versuchsreihe, die Angaben über die Versuchstätigkeit im laufenden Kalenderjahr, die endgültigen Angaben zur Anzahl Tiere pro Tierart und zum Schweregrad der Belastung sowie die Bestätigung der Richtigkeit der Angaben nach Artikel 139 Absatz 1<sup>bis</sup> Buchstaben a–c: innerhalb von zwei Monaten nach Beendigung des Versuchs oder der Versuchsreihe, spätestens aber innerhalb von zwei Monaten nach Ablauf der Bewilligung;
+- a.[^201] den Abschluss eines Versuchs oder einer Versuchsreihe, die Angaben über die Versuchstätigkeit im laufenden Kalenderjahr, die endgültigen Angaben zur Anzahl Tiere pro Tierart und zum Schweregrad der Belastung sowie die Bestätigung der Richtigkeit der Angaben nach Artikel 139 Absatz 1<sup>bis</sup> Buchstaben a–c: innerhalb von zwei Monaten nach Beendigung des Versuchs oder der Versuchsreihe, spätestens aber innerhalb von zwei Monaten nach Ablauf der Bewilligung;
 - b. bei Versuchen, die sich über mehrere Jahre erstrecken, jeweils bis Ende Februar die Angaben über die Versuchstätigkeit im abgelaufenen Kalenderjahr.
 
 <sup>3</sup> Die kantonale Behörde kann in begründeten Fällen Meldungen nach der Formularvorlage des BLV in Papierform zulassen.
@@ -1958,11 +1966,11 @@ Die Kantone übermitteln dem BLV über das Informationssystem Animex-ch:
   - 2. die Entscheide nach Artikel 127 Absatz 3, die Bewilligungen für Tierversuche nach Artikel 141 mit den entsprechenden vollständigen Melde- oder Gesuchsunterlagen sowie dem Antrag der kantonalen Tierversuchskommission nach Artikel 127 Absatz 2 oder Artikel 139 Absatz 4,
   - 3. die Meldungen nach Absatz 2 Buchstabe a,
   - 4. weitere Verfügungen im Zusammenhang mit Tierversuchen und Versuchstierhaltungen;
-- b. jeweils bis Ende April: die Meldungen nach Absatz 1 Buchstabe b und nach Absatz 2 Buchstabe b.[^201]
+- b. jeweils bis Ende April: die Meldungen nach Absatz 1 Buchstabe b und nach Absatz 2 Buchstabe b.[^202]
 
 <sup>5</sup> Das BLV kann nach Anhören der kantonalen Behörden festlegen, welche Angaben in anderer als der elektronischen Form übermittelt werden können.
 
-###### Art. 145a[^202] Information der Öffentlichkeit
+###### Art. 145a[^203] Information der Öffentlichkeit
 
 Nach Abschluss eines Tierversuchs veröffentlicht das BLV die folgenden Angaben:
 
@@ -2004,13 +2012,13 @@ Das BLV führt zuhanden der Bewilligungsbehörden ein Register der Entscheide zu
 
 <sup>2</sup> Die Mitglieder der kantonalen Kommissionen für Tierversuche müssen nach der Wahl einen eintägigen, durch das BLV veranstalteten Einführungskurs absolvieren.
 
-<sup>3</sup> Die Mitglieder müssen innerhalb von vier Jahren vier Tage Weiterbildung zu Themen im Bereich der theoretischen Ausbildung nach Artikel 132 oder 134 nachweisen.[^203]
+<sup>3</sup> Die Mitglieder müssen innerhalb von vier Jahren vier Tage Weiterbildung zu Themen im Bereich der theoretischen Ausbildung nach Artikel 132 oder 134 nachweisen.[^204]
 
 # 7. Kapitel: Tiertransporte
 
 ## 1. Abschnitt: Ausbildung und Verantwortlichkeiten beim Tiertransport
 
-###### Art. 150[^204] Aus- und Weiterbildung des Viehhandels- und Transportpersonals
+###### Art. 150[^205] Aus- und Weiterbildung des Viehhandels- und Transportpersonals
 
 <sup>1</sup> In Viehhandels- und Transportunternehmen müssen Fahrerinnen und Fahrer, Betreuerinnen und Betreuer von Tieren sowie eine weitere Person in leitender Funktion bei der Tiertransportdienstleistung, wie eine Disponentin oder ein Disponent oder ein Mitglied der Geschäftsleitung, über eine Ausbildung nach Artikel 197 verfügen. Die Ausbildung muss aufgabenspezifisch erfolgen.
 
@@ -2023,7 +2031,7 @@ Das BLV führt zuhanden der Bewilligungsbehörden ein Register der Entscheide zu
 Die verantwortliche Tierhalterin oder der verantwortliche Tierhalter des Betriebs, von dem das Tier abtransportiert wird, muss:
 
 - a. die für den Transport und die Ablieferung notwendigen Dokumente zum Voraus besorgen, damit der Transport und die Ablieferung rasch durchgeführt werden können;
-- b.[^205] allfällige Verletzungen und Krankheiten der Tiere schriftlich festhalten, bei Klauentieren im Begleitdokument.
+- b.[^206] allfällige Verletzungen und Krankheiten der Tiere schriftlich festhalten, bei Klauentieren im Begleitdokument.
 
 <sup>2</sup> Für Personen, die für einen Markt verantwortlich sind, gilt Absatz 1 sinngemäss.
 
@@ -2035,15 +2043,15 @@ Die Fahrerin oder der Fahrer muss:
 
 - a. sich vergewissern, dass die notwendigen Dokumente vorhanden sind;
 - b. nach dem Einladen den Transport schonend und ohne unnötige Verzögerungen durchführen;
-- c.[^206] die von den Tieren auf dem Transport erlittenen Verletzungen schriftlich festhalten, bei Klauentieren im Begleitdokument;
+- c.[^207] die von den Tieren auf dem Transport erlittenen Verletzungen schriftlich festhalten, bei Klauentieren im Begleitdokument;
 - d. der Empfängerin oder dem Empfänger die Ankunft der Tiere umgehend melden;
-- e.[^207] bei der Übergabe von Klauentieren sowie von Tieren, die zur Schlachtung transportiert werden, die Fahrzeit und die Dauer des Transports schriftlich festhalten, bei Klauentieren im Begleitdokument.
+- e.[^208] bei der Übergabe von Klauentieren sowie von Tieren, die zur Schlachtung transportiert werden, die Fahrzeit und die Dauer des Transports schriftlich festhalten, bei Klauentieren im Begleitdokument.
 
-<sup>1bis</sup> Die Dauer des Transports nach Absatz 1 Buchstabe e wird mit dem Eintragen der Belade- und der Entladezeit festgehalten, wobei die Beladezeit vor der Abfahrt eingetragen werden muss.[^208]
+<sup>1bis</sup> Die Dauer des Transports nach Absatz 1 Buchstabe e wird mit dem Eintragen der Belade- und der Entladezeit festgehalten, wobei die Beladezeit vor der Abfahrt eingetragen werden muss.[^209]
 
 <sup>2</sup> Die Fahrerin oder der Fahrer ist von der Übernahme bis zur Ablieferung an die Empfängerin oder den Empfänger für die Unterbringung und Betreuung der Tiere verantwortlich.
 
-###### Art. 152a[^209] Zulässige Dauer des Transports
+###### Art. 152a[^210] Zulässige Dauer des Transports
 
 <sup>1</sup> Die zulässige Dauer des Transports, einschliesslich Fahrzeit, beträgt acht Stunden.
 
@@ -2099,11 +2107,11 @@ Die Berechnung der Fahrzeit und der Dauer des Transports beginnt nach einem Fahr
 
 ###### Art. 159 Ein- und Ausladen der Tiere
 
-<sup>1</sup> Einhufer und Klauentiere, die nicht in Behältern transportiert werden, müssen über gleitsichere Rampen ein- und ausgeladen werden, wenn der Abstand vom Boden zur Oberkante der Ladebrücke 25 cm oder mehr misst. Misst der Abstand weniger als 25 cm, so müssen keine Rampen verwendet werden, wenn die Tiere vorwärts ein- und aussteigen können.[^210]
+<sup>1</sup> Einhufer und Klauentiere, die nicht in Behältern transportiert werden, müssen über gleitsichere Rampen ein- und ausgeladen werden, wenn der Abstand vom Boden zur Oberkante der Ladebrücke 25 cm oder mehr misst. Misst der Abstand weniger als 25 cm, so müssen keine Rampen verwendet werden, wenn die Tiere vorwärts ein- und aussteigen können.[^211]
 
-<sup>1bis</sup> Die Rampen dürfen nicht zu steil und die Spalten nicht so weit sein, dass die Tiere sich verletzen können.[^211]
+<sup>1bis</sup> Die Rampen dürfen nicht zu steil und die Spalten nicht so weit sein, dass die Tiere sich verletzen können.[^212]
 
-<sup>1ter</sup> Die Rampen müssen mit geeigneten Querleisten versehen sein, wenn das Gefälle 10 Grad überschreitet, und mit einem der Grösse und dem Gewicht der Tiere angepassten Seitenschutz versehen sein, ausser wenn die Tiere von Hand geführt werden, an den Transport gewöhnt sind und die Höhe der Ladebrücke 50 cm nicht übersteigt.[^212]
+<sup>1ter</sup> Die Rampen müssen mit geeigneten Querleisten versehen sein, wenn das Gefälle 10 Grad überschreitet, und mit einem der Grösse und dem Gewicht der Tiere angepassten Seitenschutz versehen sein, ausser wenn die Tiere von Hand geführt werden, an den Transport gewöhnt sind und die Höhe der Ladebrücke 50 cm nicht übersteigt.[^213]
 
 <sup>2</sup> Das Innere der Transporteinheit ist beim Verladen gut zu beleuchten, ohne dass die Tiere geblendet werden.
 
@@ -2111,7 +2119,7 @@ Die Berechnung der Fahrzeit und der Dauer des Transports beginnt nach einem Fahr
 
 ###### Art. 160 Umgang mit bestimmten Tierarten
 
-<sup>1</sup> Equiden müssen während des Transports angebunden werden; davon ausgenommen sind Jungtiere bis zum Beginn der regelmässigen Nutzung, längstens jedoch bis zum Alter von 30 Monaten. Das Anbinden an Strick- oder Knotenhalftern oder am Zaumzeug ist verboten.[^213]
+<sup>1</sup> Equiden müssen während des Transports angebunden werden; davon ausgenommen sind Jungtiere bis zum Beginn der regelmässigen Nutzung, längstens jedoch bis zum Alter von 30 Monaten. Das Anbinden an Strick- oder Knotenhalftern oder am Zaumzeug ist verboten.[^214]
 
 <sup>2</sup> Rinder dürfen nicht an den Hörnern oder am Nasenring und nicht mit Schnüren angebunden werden.
 
@@ -2124,11 +2132,11 @@ Stiere, die mehr als 18 Monate alt sind, müssen einen Nasenring tragen. Auf den
 - a. die Stiere vorwiegend im Freien in einer Herde oder in Laufställen als Gruppe gehalten wurden; und
 - b. spezielle Vorkehrungen für einen sicheren Transport und einen sicheren Ein‑ und Auslad getroffen worden sind.
 
-<sup>5</sup> Gehegewild darf nicht lebend zur Schlachtung transportiert werden, wenn es nicht vorgängig an den Transport gewöhnt worden ist.[^214]
+<sup>5</sup> Gehegewild darf nicht lebend zur Schlachtung transportiert werden, wenn es nicht vorgängig an den Transport gewöhnt worden ist.[^215]
 
 <sup>6</sup> Panzerkrebse sind während des Transports ausreichend feucht zu halten.
 
-<sup>7</sup> Lebende Frösche dürfen nicht aufeinander geschichtet transportiert werden. Kann die Haufenbildung während des Transports nicht verhindert werden, so sind die Tiere am Bestimmungsort unverzüglich aus den Transportbehältern herauszunehmen und in eine geeignete Umgebung zu verbringen.[^215]
+<sup>7</sup> Lebende Frösche dürfen nicht aufeinander geschichtet transportiert werden. Kann die Haufenbildung während des Transports nicht verhindert werden, so sind die Tiere am Bestimmungsort unverzüglich aus den Transportbehältern herauszunehmen und in eine geeignete Umgebung zu verbringen.[^216]
 
 <sup>8</sup> Werden Tiere während eines Versuchs oder belastete Mutanten transportiert, so sind die notwendigen Massnahmen zu treffen, damit ihr Wohlergehen möglichst geringfügig beeinträchtigt wird. Die Transportzeit ist kurz zu halten.
 
@@ -2173,9 +2181,9 @@ Transportmittel müssen folgenden Anforderungen genügen:
 - i. Auf den Fahrzeugen, die für die in Anhang 4 aufgeführten Nutztiere, ausgenommen Geflügel, gewerbsmässig verwendet werden, muss die für die Tiere verfügbare Ladefläche in Quadratmetern, gegebenenfalls pro Stockwerk, von aussen deutlich sichtbar angegeben sein. Ausserdem muss im Fahrzeug eine Kopie von Anhang 4 mitgeführt werden.
 - j. An gewerbsmässig für den Tiertransport verwendeten Fahrzeugen muss vorne und hinten die Aufschrift «Lebende Tiere» oder eine Angabe mit gleicher Bedeutung gut sichtbar angebracht sein.
 
-<sup>2</sup> Transportmittel dürfen bei Fahrunterbrüchen von über vier Stunden nur dann als Aufenthaltsort dienen, wenn die Tiere über die in Anhang 1 aufgeführten Mindestmasse für die Haltung verfügen, Zugang zu Wasser und nötigenfalls zu Milch haben sowie in den der Tierart entsprechenden Zeitintervallen gefüttert werden. Ausserdem müssen die Anforderungen an ein den Tieren angepasstes Klima erfüllt sein.[^216]
+<sup>2</sup> Transportmittel dürfen bei Fahrunterbrüchen von über vier Stunden nur dann als Aufenthaltsort dienen, wenn die Tiere über die in Anhang 1 aufgeführten Mindestmasse für die Haltung verfügen, Zugang zu Wasser und nötigenfalls zu Milch haben sowie in den der Tierart entsprechenden Zeitintervallen gefüttert werden. Ausserdem müssen die Anforderungen an ein den Tieren angepasstes Klima erfüllt sein.[^217]
 
-<sup>3</sup> Das BLV kann für die gelegentliche Nutzung von Transportmitteln als temporäre Unterkunft Ausnahmen von den in Anhang 1 aufgeführten Mindestmassen vorsehen, insbesondere für Diensteinsätze, Sport- oder Showanlässe und Ausstellungen.[^217]
+<sup>3</sup> Das BLV kann für die gelegentliche Nutzung von Transportmitteln als temporäre Unterkunft Ausnahmen von den in Anhang 1 aufgeführten Mindestmassen vorsehen, insbesondere für Diensteinsätze, Sport- oder Showanlässe und Ausstellungen.[^218]
 
 ###### Art. 166 Beigeladene Waren
 
@@ -2205,7 +2213,7 @@ Versandbehälter müssen ein Tiersymbol oder die Aufschrift «Lebende Tiere» tr
 - a. allseitig einsehbare Behälter;
 - b. Behälter, die in grösserer Zahl als ganze Sendung in speziell bezeichneten Fahrzeugen ohne Umlad transportiert werden.
 
-<sup>4</sup> Stapelbehälter müssen so gebaut sein, dass sie sich standfest stapeln lassen, die Lüftungsöffnungen beim Stapeln nicht verschlossen werden und keine oder nur wenig Ausscheidungen in die unteren Behälter gelangen können.[^218]
+<sup>4</sup> Stapelbehälter müssen so gebaut sein, dass sie sich standfest stapeln lassen, die Lüftungsöffnungen beim Stapeln nicht verschlossen werden und keine oder nur wenig Ausscheidungen in die unteren Behälter gelangen können.[^219]
 
 ###### Art. 168 Ausnahmen
 
@@ -2235,7 +2243,7 @@ Für den Lufttransport darf von den Transportvorschriften abgewichen werden, sow
 
 ###### Art. 171 Meldung von Verstössen
 
-Das BLV übermittelt dem Staat, in dem das betreffende Unternehmen registriert ist, detaillierte Informationen über Verletzungen von Vorschriften oder Widerhandlungen, wenn der Staat Vertragspartei des Europäischen Übereinkommens vom 6. November 2003[^219] über den Schutz von Tieren beim internationalen Transport ist.
+Das BLV übermittelt dem Staat, in dem das betreffende Unternehmen registriert ist, detaillierte Informationen über Verletzungen von Vorschriften oder Widerhandlungen, wenn der Staat Vertragspartei des Europäischen Übereinkommens vom 6. November 2003[^220] über den Schutz von Tieren beim internationalen Transport ist.
 
 ###### Art. 172 Transportplan und Fahrtenbuch
 
@@ -2257,13 +2265,13 @@ Fahrzeuge müssen geeignete Einrichtungen zum Verladen und Ausladen mitführen.
 
 <sup>4</sup> Für Tiertransporte im Verkehr mit Sömmerungsbetrieben im angrenzenden Ausland gilt Absatz 1 nicht.
 
-###### Art. 175[^220] Durchfuhr von Tieren
+###### Art. 175[^221] Durchfuhr von Tieren
 
 Rinder, Schafe, Ziegen, Schweine, Schlachtpferde und Schlachtgeflügel dürfen nur im Bahn- oder Luftverkehr durch die Schweiz durchgeführt werden.
 
 ###### Art. 176 Transport mit Flugzeugen
 
-Für den Transport von Tieren mit Flugzeugen sind die anerkannten Regeln der Technik, wie sie insbesondere in der Norm der IATA[^221] festgehalten sind, zu berücksichtigen.
+Für den Transport von Tieren mit Flugzeugen sind die anerkannten Regeln der Technik, wie sie insbesondere in der Norm der IATA[^222] festgehalten sind, zu berücksichtigen.
 
 # 8. Kapitel: Töten und Schlachten von Tieren
 
@@ -2271,28 +2279,28 @@ Für den Transport von Tieren mit Flugzeugen sind die anerkannten Regeln der Tec
 
 ###### Art. 177 Anforderungen an Personen beim Töten und Schlachten
 
-<sup>1</sup> Wirbeltiere und Panzerkrebse dürfen nur von fachkundigen Personen getötet werden.[^222]
+<sup>1</sup> Wirbeltiere und Panzerkrebse dürfen nur von fachkundigen Personen getötet werden.[^223]
 
-<sup>1bis</sup> Als fachkundig gelten Personen, die sich unter kundiger Anleitung und Aufsicht die notwendigen Kenntnisse und die praktische Erfahrung mit der Tötung eines Tieres aneignen konnten und regelmässig Tiere töten.[^223]
+<sup>1bis</sup> Als fachkundig gelten Personen, die sich unter kundiger Anleitung und Aufsicht die notwendigen Kenntnisse und die praktische Erfahrung mit der Tötung eines Tieres aneignen konnten und regelmässig Tiere töten.[^224]
 
 <sup>2</sup>
 
-Das Personal der Schlachtbetriebe muss über eine Ausbildung nach Artikel 197 verfügen. Die Ausbildung muss aufgabenspezifisch erfolgen für:[^224]
+Das Personal der Schlachtbetriebe muss über eine Ausbildung nach Artikel 197 verfügen. Die Ausbildung muss aufgabenspezifisch erfolgen für:[^225]
 
-- a. das Ausladen, das Treiben, die Aufstallung und die Betreuung von Tieren in Schlachtbetrieben[^225];
+- a. das Ausladen, das Treiben, die Aufstallung und die Betreuung von Tieren in Schlachtbetrieben[^226];
 - b. die Betäubung und das Entbluten der Tiere in Schlachtbetrieben.
 
-<sup>3</sup> Personen mit einem eidgenössischen Fähigkeitszeugnis nach Artikel 38 BBG[^226] als Metzgerin oder Metzger sowie als Fleischfachfrau oder Fleischfachmann mit Wahlbereich Gewinnung sind von der Ausbildung nach Absatz 2 befreit.
+<sup>3</sup> Personen mit einem eidgenössischen Fähigkeitszeugnis nach Artikel 38 BBG[^227] als Metzgerin oder Metzger sowie als Fleischfachfrau oder Fleischfachmann mit Wahlbereich Gewinnung sind von der Ausbildung nach Absatz 2 befreit.
 
 <sup>4</sup> Personen mit einer landwirtschaftlichen Ausbildung nach Artikel 194 sind von der Ausbildung nach Absatz 2 Buchstabe a befreit.
 
-###### Art. 177a[^227]
+###### Art. 177a[^228]
 
-###### Art. 178[^228] Betäubungspflicht
+###### Art. 178[^229] Betäubungspflicht
 
 Wirbeltiere und Panzerkrebse dürfen nur unter Betäubung getötet werden. Ist die Betäubung nicht möglich, so muss alles Notwendige unternommen werden, um Schmerzen, Leiden und Angst auf ein Minimum zu reduzieren.
 
-###### Art. 178a[^229] Ausnahmen von der Betäubungspflicht
+###### Art. 178a[^230] Ausnahmen von der Betäubungspflicht
 
 <sup>1</sup>
 
@@ -2304,9 +2312,9 @@ Die Tötung von Wirbeltieren oder Panzerkrebsen ist ohne Betäubung zulässig:
 
 <sup>2</sup> Die Tötung von Fröschen ist zudem ohne Betäubung zulässig, wenn die Frösche bei der Schlachtung in gekühltem Zustand geköpft werden und der Kopf sofort vernichtet wird.
 
-<sup>3</sup> …[^230]
+<sup>3</sup> …[^231]
 
-###### Art. 179[^231] Fachgerechte Tötung
+###### Art. 179[^232] Fachgerechte Tötung
 
 <sup>1</sup> Die ausführende Person muss die notwendigen Vorkehrungen treffen, um einen schonenden Umgang mit dem Tier und einen verzögerungsfreien Ablauf der Tötung sicherzustellen. Sie muss den Vorgang des Tötens bis zum Eintritt des Todes überwachen.
 
@@ -2314,26 +2322,26 @@ Die Tötung von Wirbeltieren oder Panzerkrebsen ist ohne Betäubung zulässig:
 
 <sup>3</sup> Das BLV kann nach Anhörung der kantonalen Behörden die zulässigen Tötungsmethoden für bestimmte Tierarten oder für besondere Zwecke festlegen.
 
-###### Art. 179a[^232] Zulässige Betäubungsmethoden
+###### Art. 179a[^233] Zulässige Betäubungsmethoden
 
-<sup>1</sup> Folgende Betäubungsmethoden sind zulässig für:[^233]
+<sup>1</sup> Folgende Betäubungsmethoden sind zulässig für:[^234]
 
 | a. Equiden: | – Bolzen‑ oder Kugelschuss ins Gehirn; |
 |---|---|
 | b. Rinder: | – Bolzen‑ oder Kugelschuss ins Gehirn,– pneumatische Schussapparate, bei denen sichergestellt ist, dass die Druckluft nicht in den Schädel eindringt,– Elektrizität; |
-| c.[^234] Schweine: | – Bolzen‑ oder Kugelschuss ins Gehirn,– Elektrizität,– geeignete Gasmischung; |
+| c.[^235] Schweine: | – Bolzen‑ oder Kugelschuss ins Gehirn,– Elektrizität,– geeignete Gasmischung; |
 | d. Schafe und Ziegen: | – Bolzen‑ oder Kugelschuss ins Gehirn,– Elektrizität; |
-| [tab]d<sup>bis</sup>.[^235] Lamas und Alpakas: | – Bolzen‑ oder Kugelschuss ins Gehirn,– Elektrizität; |
-| e.[^236] Kaninchen: | – Bolzen‑ oder Kugelschuss ins Gehirn,– stumpfe Schussschlagbetäubung; |
-| f.[^237] Geflügel: | – Elektrizität,– stumpfer, kräftiger Schlag auf den Kopf,– stumpfe Schussschlagbetäubung,– Bolzenschuss ins Gehirn,– geeignete Gasmischung, – Betäubung durch niedrigen Atmosphärendruck; |
+| [tab]d<sup>bis</sup>.[^236] Lamas und Alpakas: | – Bolzen‑ oder Kugelschuss ins Gehirn,– Elektrizität; |
+| e.[^237] Kaninchen: | – Bolzen‑ oder Kugelschuss ins Gehirn,– stumpfe Schussschlagbetäubung; |
+| f.[^238] Geflügel: | – Elektrizität,– stumpfer, kräftiger Schlag auf den Kopf,– stumpfe Schussschlagbetäubung,– Bolzenschuss ins Gehirn,– geeignete Gasmischung, – Betäubung durch niedrigen Atmosphärendruck; |
 | g. Laufvögel: | – Bolzenschuss ins Gehirn,– Elektrizität; |
 | h. Zuchtschalenwild: | – Bolzen- oder Kugelschuss ins Gehirn; |
 | i. Fische: | – stumpfer, kräftiger Schlag auf den Kopf,– Genickbruch,– Elektrizität,– mechanische Zerstörung des Gehirns; |
-| j.[^238] Panzerkrebse: | – Elektrizität. |
+| j.[^239] Panzerkrebse: | – Elektrizität. |
 
 <sup>2</sup> Das BLV kann nach Anhören der kantonalen Behörden weitere zulässige Betäubungsmethoden vorsehen.
 
-###### Art. 179b[^239] Betäubung
+###### Art. 179b[^240] Betäubung
 
 <sup>1</sup> Tiere sind so zu betäuben, dass sie möglichst unverzüglich und unter Vermeidung von Schmerzen oder Leiden in einen bis zum Tod anhaltenden Zustand der Empfindungs‑ und Wahrnehmungslosigkeit versetzt werden.
 
@@ -2343,9 +2351,9 @@ Die Tötung von Wirbeltieren oder Panzerkrebsen ist ohne Betäubung zulässig:
 
 <sup>4</sup> Geflügel muss vor dem Entbluten betäubt werden, ausgenommen beim rituellen Schlachten.
 
-<sup>5</sup> Bei der Betäubung von Geflügel mit einer Gasmischung dürfen lebende Küken nicht aufeinandergeschichtet werden.[^240]
+<sup>5</sup> Bei der Betäubung von Geflügel mit einer Gasmischung dürfen lebende Küken nicht aufeinandergeschichtet werden.[^241]
 
-###### Art. 179c[^241] Betäubungsgeräte und ‑anlagen
+###### Art. 179c[^242] Betäubungsgeräte und ‑anlagen
 
 <sup>1</sup> Betäubungsgeräte und ‑anlagen sind an jedem Arbeitstag mindestens einmal zu Arbeitsbeginn auf ihre Funktionsfähigkeit zu überprüfen und wenn nötig mehrmals täglich zu reinigen. Ersatzgeräte sind einsatzbereit zu halten.
 
@@ -2353,9 +2361,9 @@ Die Tötung von Wirbeltieren oder Panzerkrebsen ist ohne Betäubung zulässig:
 
 <sup>3</sup> Die Wartung der Betäubungsgeräte und ‑anlagen und die Prüfung ihrer Funktionsfähigkeit sowie die Behebung der Mängel sind zu dokumentieren.
 
-###### Art. 179d[^242] Entblutung
+###### Art. 179d[^243] Entblutung
 
-<sup>1</sup> Das Entbluten muss durch einen Schnitt in beide Halsschlagadern oder durch einen Schnitt in die Hauptblutgefässe an der Halsbasis mittels Bruststich erfolgen. Das Entbluten muss möglichst rasch nach dem Betäuben und solange das Tier bewusstlos ist, vorgenommen werden.[^243]
+<sup>1</sup> Das Entbluten muss durch einen Schnitt in beide Halsschlagadern oder durch einen Schnitt in die Hauptblutgefässe an der Halsbasis mittels Bruststich erfolgen. Das Entbluten muss möglichst rasch nach dem Betäuben und solange das Tier bewusstlos ist, vorgenommen werden.[^244]
 
 <sup>2</sup> Bis zum Eintritt des Todes durch Blutentzug müssen sich Tiere, die der Betäubungspflicht nach Artikel 21 TSchG unterliegen, in einem Zustand der Empfindungs- und Wahrnehmungslosigkeit befinden.
 
@@ -2365,9 +2373,9 @@ Die Tötung von Wirbeltieren oder Panzerkrebsen ist ohne Betäubung zulässig:
 
 <sup>5</sup> Fische können nach der Betäubung ausgenommen statt entblutet werden.
 
-## 2. Abschnitt: Verantwortlichkeiten bei der Schlachtung und Umgang mit den Tieren in den Schlachtbetrieben[^244]
+## 2. Abschnitt: Verantwortlichkeiten bei der Schlachtung und Umgang mit den Tieren in den Schlachtbetrieben[^245]
 
-###### Art. 179e[^245] Verantwortlichkeiten im Schlachtbetrieb
+###### Art. 179e[^246] Verantwortlichkeiten im Schlachtbetrieb
 
 <sup>1</sup>
 
@@ -2430,29 +2438,29 @@ Die oder der Tierschutzbeauftragte ist weisungsbefugt. Sie oder er kontrolliert 
 
 <sup>4</sup> Förderanlagen müssen so gestaltet sein und so betrieben werden, dass Schmerzen und Verletzungen vermieden werden.
 
-###### Art. 183–187[^246]
+###### Art. 183–187[^247]
 
-## 3. Abschnitt: Koordination der Kontrollaufgaben in Schlachtbetrieben[^247]
+## 3. Abschnitt: Koordination der Kontrollaufgaben in Schlachtbetrieben[^248]
 
 ###### Art. 188
 
 <sup>1</sup> Die Kantone regeln die Aufgaben und Befugnisse der amtlichen Tierärztinnen und Tierärzte beim Vollzug der Tierschutzgesetzgebung in den Schlachtbetrieben.
 
-<sup>2</sup> Die Untersuchungen und Kontrollen sind koordiniert mit der Schlachttier- und der Fleischuntersuchung nach der Verordnung vom 23. November 2005[^248] über das Schlachten und die Fleischkontrolle durchzuführen.
+<sup>2</sup> Die Untersuchungen und Kontrollen sind koordiniert mit der Schlachttier- und der Fleischuntersuchung nach der Verordnung vom 23. November 2005[^249] über das Schlachten und die Fleischkontrolle durchzuführen.
 
 <sup>3</sup> Für die amtliche Überwachung des Vollzugs der Tierschutzgesetzgebung im Rahmen des Schlachtens werden keine Gebühren erhoben.
 
-# 9. Kapitel: Aus- und Weiterbildung in der Tierhaltung[^249]
+# 9. Kapitel: Aus- und Weiterbildung in der Tierhaltung[^250]
 
 ## 1. Abschnitt: Allgemeine Bestimmungen
 
-###### Art. 189[^250] Zweck der Aus- und Weiterbildung
+###### Art. 189[^251] Zweck der Aus- und Weiterbildung
 
 <sup>1</sup> Die Aus- und Weiterbildung gewährleistet, dass die notwendigen Fachkenntnisse über die tiergerechte Haltung von Tieren und den verantwortungsbewussten und schonenden Umgang mit ihnen vorhanden sind.
 
 <sup>2</sup> Die Aus- und Weiterbildung wird fachspezifisch nach Tierart oder Tiergruppe mit ähnlichen Ansprüchen an Haltung und Umgang vermittelt.
 
-###### Art. 190[^251] Weiterbildungspflicht
+###### Art. 190[^252] Weiterbildungspflicht
 
 <sup>1</sup>
 
@@ -2461,8 +2469,8 @@ An mindestens vier Tagen innerhalb von vier Jahren müssen sich weiterbilden:
 - a. Tierpflegerinnen und Tierpfleger;
 - b. Tierschutzbeauftragte, Versuchsleiterinnen und -leiter, versuchsdurchführende Personen sowie Leiterinnen und Leiter von Versuchstierhaltungen;
 - c. Personen, die vom BLV anerkannte Ausbildungen für Tierhalterinnen und Tierhalter anbieten;
-- d.[^252] Detailhandelsfachleute im Zoofachhandel mit einer Ausbildung nach Artikel 197;
-- e.[^253] Personen, die in Tierheimen mit mehr als fünf Pflegeplätzen oder bei anderer gewerbsmässiger Betreuung von mehr als fünf Tieren pro Tag für die Tierbetreuung verantwortlich sind.
+- d.[^253] Detailhandelsfachleute im Zoofachhandel mit einer Ausbildung nach Artikel 197;
+- e.[^254] Personen, die in Tierheimen mit mehr als fünf Pflegeplätzen oder bei anderer gewerbsmässiger Betreuung von mehr als fünf Tieren pro Tag für die Tierbetreuung verantwortlich sind.
 
 <sup>2</sup>
 
@@ -2474,13 +2482,13 @@ An mindestens einem Tag innerhalb von drei Jahren müssen sich weiterbilden:
 
 <sup>3</sup> Das EDI regelt Lernziele, Form, Inhalt und Umfang der Weiterbildung.
 
-###### Art. 191 Aus- und Weiterbildungsmassnahmen auf Anordnung der kantonalen Behörde[^254]
+###### Art. 191 Aus- und Weiterbildungsmassnahmen auf Anordnung der kantonalen Behörde[^255]
 
-<sup>1</sup> Die kantonale Behörde kann für Tierhalterinnen und Tierhalter, betreuende Personen oder Betriebe Aus- oder Weiterbildungsmassnahmen anordnen, wenn Mängel betreffend die Fütterung, die Betreuung oder die Pflege der Tiere oder andere Verstösse gegen die Bestimmungen der Tierschutzgesetzgebung festgestellt worden sind.[^255]
+<sup>1</sup> Die kantonale Behörde kann für Tierhalterinnen und Tierhalter, betreuende Personen oder Betriebe Aus- oder Weiterbildungsmassnahmen anordnen, wenn Mängel betreffend die Fütterung, die Betreuung oder die Pflege der Tiere oder andere Verstösse gegen die Bestimmungen der Tierschutzgesetzgebung festgestellt worden sind.[^256]
 
 <sup>2</sup> Die kantonale Behörde kann Hundehalterinnen und Hundehalter dazu verpflichten, Hundeerziehungskurse zu besuchen oder die erworbenen Fähigkeiten überprüfen zu lassen, wenn sie Mängel im Umgang mit Hunden festgestellt hat.
 
-<sup>3</sup> Die Kosten für die zusätzliche Aus- oder Weiterbildung gehen zu Lasten der Betriebe oder der Tierhalterinnen und Tierhalter.[^256]
+<sup>3</sup> Die Kosten für die zusätzliche Aus- oder Weiterbildung gehen zu Lasten der Betriebe oder der Tierhalterinnen und Tierhalter.[^257]
 
 ## 2. Abschnitt: Ausbildungstypen und Berufsrichtungen
 
@@ -2490,7 +2498,7 @@ An mindestens einem Tag innerhalb von drei Jahren müssen sich weiterbilden:
 
 Als anerkannte Ausbildungen im Sinne dieser Verordnung gelten:
 
-- a.[^257] eine fachspezifische Berufs- oder Hochschulausbildung;
+- a.[^258] eine fachspezifische Berufs- oder Hochschulausbildung;
 - b. eine vom BLV anerkannte fachspezifische berufsunabhängige Ausbildung;
 - c. eine vom BLV anerkannte fachspezifische Vermittlung von Kenntnissen oder Fähigkeiten.
 
@@ -2506,22 +2514,22 @@ Als Nachweis der Ausbildungen gelten:
 - b. für eine Ausbildung nach Artikel 192 Absatz 1 Buchstabe b: Bestätigung, dass eine entsprechende Ausbildung absolviert wurde;
 - c. für eine Ausbildung nach Artikel 192 Absatz 1 Buchstabe c: Sachkundenachweis.
 
-<sup>2</sup> Die fachspezifische Berufs- oder Hochschulausbildung befreit von der fachspezifischen berufsunabhängigen Ausbildung, die fachspezifische berufsunabhängige Ausbildung befreit vom Sachkundenachweis.[^258]
+<sup>2</sup> Die fachspezifische Berufs- oder Hochschulausbildung befreit von der fachspezifischen berufsunabhängigen Ausbildung, die fachspezifische berufsunabhängige Ausbildung befreit vom Sachkundenachweis.[^259]
 
 <sup>3</sup> Dem Sachkundenachweis nach Absatz 1 Buchstabe c gleichgestellt ist eine amtliche Bestätigung einer mindestens dreijährigen Erfahrung im Umgang mit der betreffenden Tierart.
 
 <sup>4</sup> Das BLV kann ein Formular für den Nachweis der verlangten Ausbildung vorschreiben.
 
-###### Art. 194[^259] Landwirtschaftliche Berufe
+###### Art. 194[^260] Landwirtschaftliche Berufe
 
 <sup>1</sup>
 
 Als landwirtschaftliche Ausbildung im Sinne dieser Verordnung gelten:
 
-- a.[^260] eine berufliche Grundbildung als Landwirtin oder Landwirt mit einem eidgenössischen Berufsattest nach Artikel 37 BBG[^261] oder einem eidgenössischen Fähigkeitszeugnis nach Artikel 38 BBG;
+- a.[^261] eine berufliche Grundbildung als Landwirtin oder Landwirt mit einem eidgenössischen Berufsattest nach Artikel 37 BBG[^262] oder einem eidgenössischen Fähigkeitszeugnis nach Artikel 38 BBG;
 - b. eine höhere Berufsausbildung in den Berufen nach Buchstabe a;
 - c. eine Fachhochschul- oder Hochschulausbildung in den Berufen nach Buchstabe a;
-- d.[^262] eine gleichwertige Ausbildung in einem tierbezogenen landwirtschaftlichen Spezialberuf.
+- d.[^263] eine gleichwertige Ausbildung in einem tierbezogenen landwirtschaftlichen Spezialberuf.
 
 <sup>2</sup>
 
@@ -2534,16 +2542,16 @@ Der beruflichen Grundbildung nach Absatz 1 Buchstabe a gleichgestellt ist eine a
 
 Als Tierpflegerinnen und Tierpfleger im Sinne dieser Verordnung gelten Personen mit:
 
-- a. einem eidgenössischen Fähigkeitszeugnis nach Artikel 38 BBG[^263];
-- b. einem Fähigkeitsausweis nach der Verordnung des EDI vom 22. August 1986[^264] über den Erwerb des Fähigkeitsausweises für Tierpfleger;
-- c. einem Fähigkeitsausweis des BLV, der vor 1998 ausgestellt wurde[^265].
+- a. einem eidgenössischen Fähigkeitszeugnis nach Artikel 38 BBG[^264];
+- b. einem Fähigkeitsausweis nach der Verordnung des EDI vom 22. August 1986[^265] über den Erwerb des Fähigkeitsausweises für Tierpfleger;
+- c. einem Fähigkeitsausweis des BLV, der vor 1998 ausgestellt wurde[^266].
 
 ###### Art. 196 Fischereiberufe
 
 Als Ausbildung in einem Fischereiberuf gelten:
 
-- a.[^266] die Ausbildung als Berufsfischerin oder Berufsfischer mit eidgenössischem Fachausweis nach Artikel 42 BBG[^267];
-- b.[^268] die Ausbildung als Fischereiaufseherin oder Fischereiaufseher mit eidgenössischem Fachausweis nach Artikel 42 BBG;
+- a.[^267] die Ausbildung als Berufsfischerin oder Berufsfischer mit eidgenössischem Fachausweis nach Artikel 42 BBG[^268];
+- b.[^269] die Ausbildung als Fischereiaufseherin oder Fischereiaufseher mit eidgenössischem Fachausweis nach Artikel 42 BBG;
 - c. eine gleichwertige, von der zuständigen kantonalen Stelle bestätigte Ausbildung oder praktische Erfahrung von mindestens drei Jahren.
 
 ###### Art. 197 Fachspezifische berufsunabhängige Ausbildung
@@ -2552,7 +2560,7 @@ Als Ausbildung in einem Fischereiberuf gelten:
 
 <sup>2</sup> Die Ausbildung umfasst einen theoretischen und einen praktischen Teil. Der praktische Teil muss genügend Übungen beinhalten.
 
-<sup>3</sup> Das EDI regelt Lernziele, Form, Inhalt und Umfang der Ausbildung. Es kann Praktika vorsehen.[^269]
+<sup>3</sup> Das EDI regelt Lernziele, Form, Inhalt und Umfang der Ausbildung. Es kann Praktika vorsehen.[^270]
 
 ###### Art. 198 Ausbildung mitSachkundenachweis
 
@@ -2562,7 +2570,7 @@ Als Ausbildung in einem Fischereiberuf gelten:
 
 <sup>3</sup> Das EDI regelt Lernziele, Form, Inhalt und Umfang der Ausbildung.
 
-## 2a. Abschnitt:[^270] Ausbildungsorganisationen und Praktikumsbetriebe
+## 2a. Abschnitt:[^271] Ausbildungsorganisationen und Praktikumsbetriebe
 
 ###### Art. 198a Anforderungen an Ausbildungsorganisationen
 
@@ -2573,9 +2581,9 @@ Fachspezifische berufsunabhängige Ausbildungen können angeboten werden von:
 - a. einer öffentlich-rechtlichen Institution;
 - b. einer von der kantonalen Fachstelle beauftragten Organisation;
 - c. einem Berufsverband;
-- d. einer anderen Organisation, die den Nachweis erbringt, dass sie über die für die Ausbildung qualifizierten Lehrkräfte verfügt und über ein gültiges Zertifikat ISO 21001:2018[^271] oder eduQua:2021[^272] oder eine gleichwertige Zertifizierung für Institutionen in der Erwachsenenbildung verfügt.
+- d. einer anderen Organisation, die den Nachweis erbringt, dass sie über die für die Ausbildung qualifizierten Lehrkräfte verfügt und über ein gültiges Zertifikat ISO 21001:2018[^272] oder eduQua:2021[^273] oder eine gleichwertige Zertifizierung für Institutionen in der Erwachsenenbildung verfügt.
 
-<sup>2</sup> Die Zertifizierung nach Absatz 1 Buchstabe d muss von einer nach der Akkreditierungs- und Bezeichnungsverordnung vom 17. Juni 1996[^273] akkreditierten Zertifizierungsstelle für Managementsysteme erteilt worden sein.
+<sup>2</sup> Die Zertifizierung nach Absatz 1 Buchstabe d muss von einer nach der Akkreditierungs- und Bezeichnungsverordnung vom 17. Juni 1996[^274] akkreditierten Zertifizierungsstelle für Managementsysteme erteilt worden sein.
 
 <sup>3</sup> Gibt es für eine fachspezifische berufsunabhängige Ausbildung keine oder nur sehr wenige Anbieter, so kann das BLV im Einzelfall die Ausbildung einer Organisation anerkennen, die die Anforderungen nach Absatz 1 nicht erfüllt. Dies gilt nicht für Ausbildungen nach Artikel 203*a*.
 
@@ -2583,7 +2591,7 @@ Fachspezifische berufsunabhängige Ausbildungen können angeboten werden von:
 
 <sup>1</sup> Das BLV kann die Ausbildungsorganisationen stichprobenweise und bei der Meldung von Mängeln vor Ort kontrollieren.
 
-<sup>2</sup> Kontrollen, die zu Beanstandungen geführt haben, können der Ausbildungsorganisation nach der Gebührenverordnung BLV vom 30. Oktober 1985[^274] nach Zeitaufwand in Rechnung gestellt werden.
+<sup>2</sup> Kontrollen, die zu Beanstandungen geführt haben, können der Ausbildungsorganisation nach der Gebührenverordnung BLV vom 30. Oktober 1985[^275] nach Zeitaufwand in Rechnung gestellt werden.
 
 ###### Art. 198c Anforderungen an Praktikumsbetriebe
 
@@ -2595,19 +2603,19 @@ Fachspezifische berufsunabhängige Ausbildungen können angeboten werden von:
 
 <sup>4</sup> Ein Dienstleistungsbetrieb, der ein Praktikum im Rahmen einer Aus- oder Weiterbildung nach dieser Verordnung anbietet, muss diejenigen Dienstleistungen anbieten, die die Praktikantin oder der Praktikant anzubieten beabsichtigt. Die für den Betrieb verantwortliche Person muss über die erforderliche Qualifikation zum Anbieten der betreffenden Dienstleistung verfügen.
 
-## 3. Abschnitt: Anerkennung und Organisation der Aus- und Weiterbildungen[^275]
+## 3. Abschnitt: Anerkennung und Organisation der Aus- und Weiterbildungen[^276]
 
-###### Art. 199 Anerkennung: Zuständigkeiten[^276]
+###### Art. 199 Anerkennung: Zuständigkeiten[^277]
 
-<sup>1</sup> Das BLV anerkennt fachspezifische berufsunabhängige Ausbildungen sowie Kurse nach Artikel 198 Absatz 2. Es veröffentlicht die Liste der anerkannten Ausbildungen.[^277]
+<sup>1</sup> Das BLV anerkennt fachspezifische berufsunabhängige Ausbildungen sowie Kurse nach Artikel 198 Absatz 2. Es veröffentlicht die Liste der anerkannten Ausbildungen.[^278]
 
 <sup>2</sup> Es kann Organisationen mit der Durchführung oder der Qualitätskontrolle von Aus- und Weiterbildungen beauftragen. Pflichtenheft und Qualitätskriterien sind im Leistungsauftrag zu umschreiben.
 
 <sup>3</sup> Die kantonale Behörde kann im Einzelfall eine andere als die verlangte Ausbildung anerkennen, wenn die betreffende Person nachweislich über vergleichbare Kenntnisse und Fähigkeiten oder über einen Beruf mit vergleichbaren Voraussetzungen verfügt. Sie kann bei Bedarf diese Personen verpflichten, eine ergänzende Ausbildung zu absolvieren.
 
-<sup>4</sup> Die kantonale Behörde anerkennt die Weiterbildung im Tierversuchsbereich.[^278]
+<sup>4</sup> Die kantonale Behörde anerkennt die Weiterbildung im Tierversuchsbereich.[^279]
 
-###### Art. 199a[^279] Anerkennung: Kriterien und Verfahren
+###### Art. 199a[^280] Anerkennung: Kriterien und Verfahren
 
 <sup>1</sup> Das Gesuch um Anerkennung einer fachspezifischen berufsunabhängigen Ausbildung oder eines Kurses nach Artikel 198 Absatz 2 muss dem BLV zusammen mit der Dokumentation und dem Stundenplan in elektronischer Form zugestellt werden.
 
@@ -2627,7 +2635,7 @@ Für fachspezifische berufsunabhängige Ausbildungen muss sie zudem Angaben enth
 
 <sup>6</sup> Beim Gesuch um Erneuerung der Anerkennung muss die Dokumentation nach den Absätzen 1−4 eingereicht sowie der Besuch der Weiterbildung der Lehrkräfte nach Artikel 190 Absatz 1 Buchstabe c nachgewiesen werden.
 
-###### Art. 200[^280] Anerkennung: Massnahmen bei Mängeln
+###### Art. 200[^281] Anerkennung: Massnahmen bei Mängeln
 
 <sup>1</sup>
 
@@ -2638,7 +2646,7 @@ Das BLV kann die Anerkennung von fachspezifischen berufsunabhängigen Ausbildung
 
 <sup>2</sup> Es kann Anbieterinnen und Anbietern von fachspezifischen berufsunabhängigen Ausbildungen oder von Kursen nach Artikel 198 Absatz 2 die Ausstellung von Ausbildungsnachweisen nach Artikel 193 Absatz 1 Buchstaben b und c untersagen, wenn eine der Voraussetzungen nach Absatz 1 erfüllt ist.
 
-###### Art. 200a[^281] Anerkennung ausländischer Qualifikationen
+###### Art. 200a[^282] Anerkennung ausländischer Qualifikationen
 
 <sup>1</sup> Das BLV bestimmt über die Gleichwertigkeit ausländischer Ausbildungen nach den Artikeln 197 und 198.
 
@@ -2646,12 +2654,12 @@ Das BLV kann die Anerkennung von fachspezifischen berufsunabhängigen Ausbildung
 
 Personen mit einer ausländischen Berufsqualifikation müssen ihren Abschluss vor der Ausübung einer Tätigkeit, für die diese Verordnung eine Ausbildung nach Artikel 192 Absatz 1 oder einen spezifischen Abschluss vorsieht, anerkennen lassen:
 
-- a. vom Staatssekretariat für Bildung, Forschung und Innovation für einen eidgenössischen Abschluss gemäss BBG[^282] oder einen Abschluss gemäss dem Hochschulförderungs- und Koordinationsgesetz vom 30. September 2011[^283];
-- b. von der zuständigen Behörde für andere Abschlüsse.[^284]
+- a. vom Staatssekretariat für Bildung, Forschung und Innovation für einen eidgenössischen Abschluss gemäss BBG[^283] oder einen Abschluss gemäss dem Hochschulförderungs- und Koordinationsgesetz vom 30. September 2011[^284];
+- b. von der zuständigen Behörde für andere Abschlüsse.[^285]
 
-<sup>3</sup> Für Personen, die sich auf Anhang III des Abkommens vom 21. Juni 1999[^285] zwischen der Schweizerischen Eidgenossenschaft einerseits und der Europäischen Gemeinschaft und ihren Mitgliedstaaten andererseits über die Freizügigkeit oder Anhang K des Übereinkommens vom 4. Januar 1960[^286] zur Errichtung der Europäischen Freihandelsassoziation (EFTA) berufen können, bleiben die Bestimmungen des Bundesgesetzes vom 14. Dezember 2012[^287] über die Meldepflicht und die Nachprüfung der Berufsqualifikation von Dienstleistungserbringerinnen und -erbringern in reglementierten Berufen vorbehalten.
+<sup>3</sup> Für Personen, die sich auf Anhang III des Abkommens vom 21. Juni 1999[^286] zwischen der Schweizerischen Eidgenossenschaft einerseits und der Europäischen Gemeinschaft und ihren Mitgliedstaaten andererseits über die Freizügigkeit oder Anhang K des Übereinkommens vom 4. Januar 1960[^287] zur Errichtung der Europäischen Freihandelsassoziation (EFTA) berufen können, bleiben die Bestimmungen des Bundesgesetzes vom 14. Dezember 2012[^288] über die Meldepflicht und die Nachprüfung der Berufsqualifikation von Dienstleistungserbringerinnen und -erbringern in reglementierten Berufen vorbehalten.
 
-###### Art. 201[^288] Organisation der fachspezifischen Aus- und Weiterbildungen
+###### Art. 201[^289] Organisation der fachspezifischen Aus- und Weiterbildungen
 
 <sup>1</sup> Die Unternehmen, die Tiere gewerbsmässig transportieren, organisieren in Zusammenarbeit mit den Fachverbänden Aus- und Weiterbildungskurse für den Transport von Tieren.
 
@@ -2663,13 +2671,13 @@ Personen mit einer ausländischen Berufsqualifikation müssen ihren Abschluss vo
 
 ###### Art. 202 Prüfung
 
-<sup>1</sup> Die fachspezifischen berufsunabhängigen Ausbildungen sind mit einer Prüfung abzuschliessen.[^289]
+<sup>1</sup> Die fachspezifischen berufsunabhängigen Ausbildungen sind mit einer Prüfung abzuschliessen.[^290]
 
 <sup>2</sup> Das EDI erlässt die Prüfungsvorschriften.
 
 ## 4. Abschnitt: Anforderungen an die Ausbilderinnen und Ausbilder im Bereich Tierhaltung
 
-###### Art. 203[^290] Ausbildnerinnen und Ausbildner von Tierhalterinnen und Tierhaltern
+###### Art. 203[^291] Ausbildnerinnen und Ausbildner von Tierhalterinnen und Tierhaltern
 
 <sup>1</sup>
 
@@ -2681,7 +2689,7 @@ Wer Tierhalterinnen und Tierhalter im Rahmen einer fachspezifischen berufsunabh�
 
 <sup>2</sup> Das BLV kann im Einzelfall andere fachspezifische Kenntnisse zulassen, wenn deren Gleichwertigkeit nachgewiesen wird.
 
-###### Art. 203a[^291] Fachspezifische berufsunabhängige Ausbildung für Ausbildnerinnen und Ausbildner von Tierhalterinnen und Tierhaltern
+###### Art. 203a[^292] Fachspezifische berufsunabhängige Ausbildung für Ausbildnerinnen und Ausbildner von Tierhalterinnen und Tierhaltern
 
 Die fachspezifische berufsunabhängige Ausbildung nach Artikel 203 Absatz 1 Buchstabe c muss zusätzlich zu den Anforderungen nach Artikel 197 folgende Inhalte vermitteln:
 
@@ -2693,9 +2701,9 @@ Die fachspezifische berufsunabhängige Ausbildung nach Artikel 203 Absatz 1 Buch
 
 Wer Tierhalterinnen und Tierhaltern eine Ausbildung nach Artikel 32 zur Vornahme von Eingriffen unter Schmerzausschaltung vermittelt, muss über ein tierärztliches Diplom verfügen.
 
-###### Art. 205 und 206[^292]
+###### Art. 205 und 206[^293]
 
-# 9a. Kapitel:[^293] Widerhandlungen
+# 9a. Kapitel:[^294] Widerhandlungen
 
 ###### Art. 206a
 
@@ -2703,14 +2711,14 @@ Nach Artikel 28 Absatz 3 TSchG wird bestraft, sofern nicht Artikel 26 TSchG anwe
 
 - a. Delfine oder andere Walartige (*Cetacea*) einführt (Art. 7 Abs. 3 TSchG);
 - b. gegen die Vorschriften über die Schutzdienstausbildung mit Hunden verstösst (Art. 74);
-- c.[^294] gegen die Vorschriften über die Ausbildung von Jagdhunden verstösst (Art. 75);
+- c.[^295] gegen die Vorschriften über die Ausbildung von Jagdhunden verstösst (Art. 75);
 - d. ohne Bewilligung Geräte, die elektrisieren oder für Hunde sehr unangenehme akustische Signale aussenden, zu therapeutischen Zwecken einsetzt oder die entsprechenden Dokumentationspflichten nicht einhält (Art. 76 Abs. 3 und 4);
-- d<sup>bis</sup>.[^295] den Informationspflichten nach Artikel 76*d* Absatz 1 nicht nachkommt;
+- d<sup>bis</sup>.[^296] den Informationspflichten nach Artikel 76*d* Absatz 1 nicht nachkommt;
 - e. gegen seine Meldepflicht bei Vorfällen mit Hunden verstösst (Art. 78);
 - f. ohne Bewilligung serienmässig hergestellte Aufstallungssysteme und Stalleinrichtungen für Nutztiere in Verkehr bringt (Art. 81);
 - g. die Tätigkeiten nach Artikel 101 Buchstabe b, c oder e ausübt und über keine Bewilligung verfügt oder nicht die entsprechenden personellen Anforderungen nach Artikel 102 erfüllt;
-- h.[^296] als Betreiberin eines Schlachtbetriebs den Verpflichtungen nach Artikel 179*e* nicht nachkommt;
-- i.[^297] als Ausbildnerin oder Ausbildner die Anforderungen nicht erfüllt (Art. 203–204).
+- h.[^297] als Betreiberin eines Schlachtbetriebs den Verpflichtungen nach Artikel 179*e* nicht nachkommt;
+- i.[^298] als Ausbildnerin oder Ausbildner die Anforderungen nicht erfüllt (Art. 203–204).
 
 # 10. Kapitel: Verwaltungsaufgaben und Vollzug
 
@@ -2722,7 +2730,7 @@ Das BLV beschafft die wissenschaftlichen Grundlagen für die Vorgaben und Empfeh
 
 ###### Art. 208 Aufsicht, Ausbildung und Information
 
-<sup>1</sup> Das BLV sorgt für eine einheitliche Anwendung des TSchG und dieser Verordnung durch die Kantone.[^298]
+<sup>1</sup> Das BLV sorgt für eine einheitliche Anwendung des TSchG und dieser Verordnung durch die Kantone.[^299]
 
 <sup>2</sup> Es fördert durch seine Information den tiergerechten Umgang mit Tieren und berichtet über die Entwicklungen im Tierschutz.
 
@@ -2730,13 +2738,13 @@ Das BLV beschafft die wissenschaftlichen Grundlagen für die Vorgaben und Empfeh
 
 <sup>1</sup> Das BLV kann Amtsverordnungen technischer Art erlassen.
 
-<sup>2</sup> Es kann die zuständigen kantonalen Behörden verpflichten, die Bewilligungen und Ergebnisse der amtlichen Kontrollen in das ASAN einzugeben.[^299]
+<sup>2</sup> Es kann die zuständigen kantonalen Behörden verpflichten, die Bewilligungen und Ergebnisse der amtlichen Kontrollen in das ASAN einzugeben.[^300]
 
-<sup>3 und <sup>4</sup></sup> …[^300]
+<sup>3 und <sup>4</sup></sup> …[^301]
 
-<sup>5</sup> …[^301]
+<sup>5</sup> …[^302]
 
-###### Art. 209a[^302] Formularvorlagen
+###### Art. 209a[^303] Formularvorlagen
 
 <sup>1</sup> Das BLV erstellt die Vorlagen für die in dieser Verordnung vorgesehenen Formulare.
 
@@ -2768,7 +2776,7 @@ Die Formularvorlage für Bewilligungsgesuche für Betreuungs- und Pflegedienstle
 
 <sup>1</sup> Die Kantonstierärztin oder der Kantonstierarzt leitet die kantonale Fachstelle.
 
-<sup>2</sup> Der Kanton setzt die für einen wirksamen Vollzug erforderliche Anzahl Personen ein. Die Anforderungen richten sich nach der Verordnung vom 16. November 2011[^303] über die Aus-, Weiter- und Fortbildung der Personen im öffentlichen Veterinärwesen.[^304]
+<sup>2</sup> Der Kanton setzt die für einen wirksamen Vollzug erforderliche Anzahl Personen ein. Die Anforderungen richten sich nach der Verordnung vom 16. November 2011[^304] über die Aus-, Weiter- und Fortbildung der Personen im öffentlichen Veterinärwesen.[^305]
 
 ###### Art. 211 Kaution
 
@@ -2784,37 +2792,37 @@ Die Formularvorlage für Bewilligungsgesuche für Betreuungs- und Pflegedienstle
 
 <sup>3</sup> Vorbehalten bleiben die Massnahmen nach den Artikeln 23 und 24 TSchG.
 
-###### Art. 212a[^305] Tierhalteverbote
+###### Art. 212a[^306] Tierhalteverbote
 
 <sup>1</sup> Zuständig für die Verfügung eines Tierhalteverbots nach Artikel 23 TSchG ist die Behörde des Kantons, in dem die betroffene Person Wohnsitz hat oder in dem die Tiere gehalten oder gezüchtet werden.
 
-<sup>2</sup> Die zuständigen kantonalen Behörden sorgen dafür, dass Tierhalteverbote nach Artikel 23 TSchG in ASAN eingegeben werden.[^306]
+<sup>2</sup> Die zuständigen kantonalen Behörden sorgen dafür, dass Tierhalteverbote nach Artikel 23 TSchG in ASAN eingegeben werden.[^307]
 
-###### Art. 212b[^307] Mitteilung kantonaler Strafentscheide
+###### Art. 212b[^308] Mitteilung kantonaler Strafentscheide
 
 Die kantonalen Behörden teilen dem BLV sämtliche Strafentscheide und Einstellungsverfügungen mit, die nach der Tierschutzgesetzgebung ergangen sind.
 
 ## 3. Abschnitt: Kontrollen
 
-###### Art. 213[^308] Landwirtschaftliche Tierhaltungen
+###### Art. 213[^309] Landwirtschaftliche Tierhaltungen
 
 <sup>1</sup> Die kantonale Fachstelle veranlasst, dass Tierhaltungen, in denen Rinder, Lamas, Alpakas, Equiden, Schweine, Ziegen, Schafe, Kaninchen und Hausgeflügel gehalten werden, kontrolliert werden.
 
-<sup>2</sup> Die Kontrollen richten sich nach der Verordnung vom 27. Mai 2020[^309] über den mehrjährigen nationalen Kontrollplan für die Lebensmittelkette und die Gebrauchsgegenstände.[^310]
+<sup>2</sup> Die Kontrollen richten sich nach der Verordnung vom 27. Mai 2020[^310] über den mehrjährigen nationalen Kontrollplan für die Lebensmittelkette und die Gebrauchsgegenstände.[^311]
 
 <sup>3</sup> Die kantonale Fachstelle erstellt jährlich nach Vorgabe des BLV einen Bericht über ihre Kontrolltätigkeit und über die Massnahmen, die sie getroffen hat.
 
-<sup>4 und <sup>5</sup></sup> …[^311]
+<sup>4 und <sup>5</sup></sup> …[^312]
 
-###### Art. 214[^312] Bewilligungspflichtige Wildtierhaltungen
+###### Art. 214[^313] Bewilligungspflichtige Wildtierhaltungen
 
 <sup>1</sup> Die kantonale Fachstelle kontrolliert die bewilligungspflichtigen Wildtierhaltungen mindestens alle zwei Jahre. Haben zwei aufeinander folgende Kontrollen zu keiner Beanstandung geführt, so kann das Kontrollintervall auf höchstens vier Jahre verlängert werden.
 
 <sup>2</sup> In bewilligungspflichtigen Wildtierhaltungen, die der Lebensmittelproduktion dienen, richten sich die Kontrollen nach Artikel 213.
 
-###### Art. 215 Betriebe, die mit Tieren handeln, gewerbsmässige Heimtierhaltungen und -zuchten, Tierheime[^313]
+###### Art. 215 Betriebe, die mit Tieren handeln, gewerbsmässige Heimtierhaltungen und -zuchten, Tierheime[^314]
 
-<sup>1</sup> Die kantonale Behörde kontrolliert Betriebe, die mit Tieren handeln, mindestens einmal jährlich. Haben zwei aufeinander folgende Kontrollen zu keiner Beanstandung geführt, so kann das Kontrollintervall auf höchstens drei Jahre verlängert werden. Tierbörsen, Tierausstellungen und Kleintiermärkte, an denen mit Tieren gehandelt wird, sowie die Verwendung von Tieren in der Werbung sind stichprobenweise zu kontrollieren.[^314]
+<sup>1</sup> Die kantonale Behörde kontrolliert Betriebe, die mit Tieren handeln, mindestens einmal jährlich. Haben zwei aufeinander folgende Kontrollen zu keiner Beanstandung geführt, so kann das Kontrollintervall auf höchstens drei Jahre verlängert werden. Tierbörsen, Tierausstellungen und Kleintiermärkte, an denen mit Tieren gehandelt wird, sowie die Verwendung von Tieren in der Werbung sind stichprobenweise zu kontrollieren.[^315]
 
 <sup>2</sup> Die kantonale Fachstelle veranlasst, dass die gewerbsmässigen Tierhaltungen, Tierzuchten und Tierheime alle zwei Jahre unangemeldet kontrolliert werden. Haben zwei aufeinander folgende Kontrollen zu keiner Beanstandung geführt, so kann das Kontrollintervall auf höchstens fünf Jahre verlängert werden.
 
@@ -2873,7 +2881,7 @@ Die Aufhebung und die Änderung bisherigen Rechts werden in Anhang 6 geregelt.
 
 ## 2. Abschnitt: Übergangs- und Ausnahmebestimmungen
 
-###### Art. 221 Übergangsbestimmung der Änderung vom 27. Juni 2001[^315]
+###### Art. 221 Übergangsbestimmung der Änderung vom 27. Juni 2001[^316]
 
 Für die am 1. September 2001 bestehenden Wildtierhaltungen gilt mit Ausnahme von Gehegen für Aras, Kakadus und grossen Leguanen für die bestehenden Gehege und Bassins eine Übergangsfrist bis Ende August 2011 zur Anpassung an die Mindestanforderungen, wenn die Gehege oder Bassins kleiner sind als 90 Prozent der Mindestabmessungen nach Anhang 2 (Wildtiere) oder die Anforderungen an die Einrichtung der Gehege nicht erfüllen.
 
@@ -2881,11 +2889,11 @@ Für die am 1. September 2001 bestehenden Wildtierhaltungen gilt mit Ausnahme vo
 
 <sup>1</sup> Personen, die am 1. September 2008 als Bewirtschafterinnen oder Bewirtschafter eines Landwirtschaftsbetriebs bzw. als Halterin oder Halter von Tieren nach Artikel 31 Absatz 4 erfasst waren, müssen für die Tierhaltung die Ausbildung nach Artikel 31 Absätze 1 und 4 nicht nachholen.
 
-<sup>2</sup> Personen, die am 1. September 2008 nachweislich Leiterinnen oder Leiter eines Betriebs zur gewerbsmässigen Haltung von Equiden waren, müssen den Ausbildungsnachweis nach Artikel 31 Absatz 5 nicht erbringen.[^316]
+<sup>2</sup> Personen, die am 1. September 2008 nachweislich Leiterinnen oder Leiter eines Betriebs zur gewerbsmässigen Haltung von Equiden waren, müssen den Ausbildungsnachweis nach Artikel 31 Absatz 5 nicht erbringen.[^317]
 
 <sup>3</sup> Die Ausbildungsanforderungen nach Artikel 132 an Versuchsleiterinnen oder Versuchsleiter und nach Artikel 134 an Personen, die Tierversuche durchführen, gelten nicht für Personen, die diese Funktion bereits vor dem 1. Juli 1999 ausgeübt haben.
 
-<sup>4</sup> …[^317]
+<sup>4</sup> …[^318]
 
 ###### Art. 223 Übergangsbestimmungen für Tierversuche
 
@@ -2903,7 +2911,7 @@ Für das Kastrieren ohne Schmerzausschaltung von männlichen Ferkeln bis zum Alt
 
 Die weiteren Übergangsbestimmungen finden sich in Anhang 5.
 
-###### Art. 225a[^318] Übergangsbestimmungen zur Änderung vom 23. Oktober 2013
+###### Art. 225a[^319] Übergangsbestimmungen zur Änderung vom 23. Oktober 2013
 
 <sup>1</sup> Für Personen, die nach der bisherigen Fassung von Artikel 101 gemeldet sind, sind Bewilligungen nach dem neuen Artikel 101 ab dem 1. Januar 2017 erforderlich.
 
@@ -2919,7 +2927,7 @@ Bis am 1. Januar 2017 müssen die Anforderungen an die Ausbildung erfüllt sein:
 
 <sup>4</sup> Transportabteile in Aufbauten von Tiertransportfahrzeugen, die am 1. September 2010 in Verkehr waren, müssen den Anforderungen bezüglich der Mindesthöhen nach Anhang 4 ab dem 1. September 2020 entsprechen.
 
-###### Art. 225b[^319] Übergangsbestimmungen zur Änderung vom 10. Januar 2018
+###### Art. 225b[^320] Übergangsbestimmungen zur Änderung vom 10. Januar 2018
 
 <sup>1</sup> Für Tierhaltungen mit Haustauben, die beim Inkrafttreten dieser Änderung bereits bestehen, richten sich die Anforderungen nach Anhang 1 Tabelle 9–3 bis zum 28. Februar 2019 nach bisherigem Recht.
 
@@ -2929,11 +2937,11 @@ Bis am 1. Januar 2017 müssen die Anforderungen an die Ausbildung erfüllt sein:
 
 <sup>4</sup> Die bis zum 28. Februar 2018 begonnenen fachspezifischen berufsunabhängigen Ausbildungen können nach bisherigem Recht abgeschlossen werden.
 
-###### Art. 225c[^320] Ausnahmebestimmung zur Änderung vom 20. Dezember 2024
+###### Art. 225c[^321] Ausnahmebestimmung zur Änderung vom 20. Dezember 2024
 
 Personen, die beim Inkrafttreten dieser Änderung eine Tätigkeit ausüben, für die nach dieser Verordnung eine landwirtschaftliche Ausbildung notwendig ist, und über eine Ausbildung aus dem Berufsfeld «Landwirtschaft und deren Berufe» nach bisherigem Recht verfügen, müssen die Anforderungen nach Artikel 194 Absatz 1 nicht erfüllen.
 
-###### Art. 225d[^321] Übergangsbestimmungen zur Änderung vom 20. Dezember 2024
+###### Art. 225d[^322] Übergangsbestimmungen zur Änderung vom 20. Dezember 2024
 
 <sup>1</sup> In Abweichung von Artikel 19 Absatz 2 darf bis zum 31. Januar 2040 durch fachkundige Personen nach Artikel 15 Absatz 3 bei Lämmern bis zum Alter von sieben Tagen der Schwanz ohne Schmerzausschaltung mittels Gummiring-Ligatur auf mindestens 15 cm Länge gekürzt werden.
 
@@ -3821,14 +3829,14 @@ Tabelle 5
 | 35 Skorpions–Krustenechse <br>(*Heloderma horridum*) | a) | 2 | 4×3 | – | – | 3 | 2×2 | – | 3) 4) 5) 7) 9) 12) 26) |
 | 35a Gila–Krustenechse <br>(*Heloderma suspectum*) | a) | 2 | 4×3 | – | – | 2 | 2×2 | – | 3) 5) 7) 9) 12) 26) |
 | Warane (*Varanidae*) |  |  |  |  |  |  |  |  |  |
-| 36 Bodenbewohnende Grosswarane aus trockenen Gebieten[^322] | a) | 2 | 5×3 | – | – | 2 | 2×2 | – | 3) 5) 9) 12) 26) gewisse Arten: 4) 6) 7) 8) |
+| 36 Bodenbewohnende Grosswarane aus trockenen Gebieten[^323] | a) | 2 | 5×3 | – | – | 2 | 2×2 | – | 3) 5) 9) 12) 26) gewisse Arten: 4) 6) 7) 8) |
 | 37 Bodenbewohnende Grosswarane aus halbtrockenen bis feuchten Gebieten (*Varanus bengalensis**, V. komodoensis, V. nebulosus*) | a) | 2 | 5×3 | – | – | 2 | 2×2 | – | 2) 3) 5) 6) gewisse Arten: 7) 8) 9) 12) 26) |
-| 38 Baumbewohnende Grosswarane aus feuchten Gebieten[^323] | a) | 2 | 5×2 | – | – | 5 | 2×2 | – | 2) 3) 5) 6) 8) 9) 12) 26) |
-| 39 Halbaquatisch lebende Grosswarane[^324] | a) | 2 | 5×3 | 2×2 | 0,5 | 2 | 2×2 | 1×1 | 2) 3) 5) 6) 8) 9) 12) 18) 26) |
+| 38 Baumbewohnende Grosswarane aus feuchten Gebieten[^324] | a) | 2 | 5×2 | – | – | 5 | 2×2 | – | 2) 3) 5) 6) 8) 9) 12) 26) |
+| 39 Halbaquatisch lebende Grosswarane[^325] | a) | 2 | 5×3 | 2×2 | 0,5 | 2 | 2×2 | 1×1 | 2) 3) 5) 6) 8) 9) 12) 18) 26) |
 | 40 Wasserwaran (*Varanus mertensi*) | a) | 2 | 2×2 | 3×2 | 0,5 | 2 | 1×1 | 1×1 | 2) 3) 5) 8) 9) 12) 18) 26) |
 | 41 Herbivore Grosswarane (*Varanus mabitang**, V. olivaceus*) | a) | 2 | 5×3 | – | – | 5 | 2×2 | – | 2) 3) 5) 6) 8) 9) 12) 25) 26) |
 | Pythons (*Pythonidae*) und Echte Boas (*Boidae*) |  |  |  |  |  |  |  |  |  |
-| 42 Grosse Riesenschlangen[^325] | a) | 2 | 1×0,5 | – | – | 0,75 | 0,2×0,2 | – | 2) 3) 5) 10) 12) gewisse Arten: 4) |
+| 42 Grosse Riesenschlangen[^326] | a) | 2 | 1×0,5 | – | – | 0,75 | 0,2×0,2 | – | 2) 3) 5) 10) 12) gewisse Arten: 4) |
 | 43 Anakondas (*Eunectes*spp.) | a) | 2 | 1×0,5 | 1×0,5 | 0,2 | 0,75 | 0,2×0,2 | 0,1×0,1 | 2) 3) 5) 12) 17) 18) |
 | 43a Kleine und mittelgrosse Pythons und Boas<br>(z. B. *Boa constrictor, Epicrates cenchria, Morelia spilota, Python curtus, P. regius*) |  | 2 | 1×0,5 | – | – | 0,75 | 0,5×0,2 | – | 3) 5) 9) gewisse Arten: 2) 8) |
 | 43b Chondropython und Hundskopfboas<br>(*Morelia viridis*,*Corallus* spp.) |  | 2 | 1×0,5 | – | – | 0,75 | 0,5×0,2 | – | 3) 5) 8) |
@@ -3847,11 +3855,11 @@ Tabelle 5
 | Vipern (*Viperidae*) |  |  |  |  |  |  |  |  |  |
 | 54 Erdvipern (*Atractaspididae* spp., *<br>**Homoroselaps* spp.) | a) | 2 | 1×0,5 | – | – | 0,5 | 0,5×0,2 | – | 5) 7) 9) 12) 23) |
 | 55 Bodenbewohnende Vipern und Grubenottern, ausgenommen seitenwindende Arten | a) | 2 | 1×0,5 | – | – | 0,5 | 0,5×0,2 | – | 3) 5) 11) 12) 23) gewisse Arten: 4) 13) 26) |
-| 56 Seitenwindende Vipern und Grubenottern[^326] | a) | 2 | 1,5×0,5 | – | – | 0,5 | 0,5×0,2 | – | 3) 5) 11) 12) 23) 24) gewisse Arten: 4) |
+| 56 Seitenwindende Vipern und Grubenottern[^327] | a) | 2 | 1,5×0,5 | – | – | 0,5 | 0,5×0,2 | – | 3) 5) 11) 12) 23) 24) gewisse Arten: 4) |
 | 57 Baumbewohnende Vipern und Grubenottern | a) | 2 | 1×0,5 | – | – | 0,7 | 0,5×0,2 | – | 3) 5) 8) 12) 23) gewisse Arten: 13) |
 | 58 Wassermokassinotter <br>(*Agkistrodon piscivorus*) | a) | 2 | 0,5×0,5 | 0,5×0,5 | 0,1 | 0,5 | 0,5×0,1 | 0,5×0,1 | 3) 4) 5) 11) 12) 23) |
 | Krokodile (*Crocodylia*) |  |  |  |  |  |  |  |  |  |
-| 59 Krokodile[^327] | a) | 1 | 4×2 | 4×2 | 0,5 | 0,5 | 2×2 | 2×2 | 2) 3) 5) 6) 12) 18) 26) alle Jungtiere und Adulte gewisser Arten: 11) |
+| 59 Krokodile[^328] | a) | 1 | 4×2 | 4×2 | 0,5 | 0,5 | 2×2 | 2×2 | 2) 3) 5) 6) 12) 18) 26) alle Jungtiere und Adulte gewisser Arten: 11) |
 | Brückenechsen (*Rhynchocephalia*) |  |  |  |  |  |  |  |  |  |
 | 60 Tuatara (*Sphenodon*spp.) | a) | 2 | 4×3 | 2×1 | 0,4 | 0,5 | 4×3 | – | 3) 5) 7) 9) 16) |
 
@@ -4324,13 +4332,13 @@ Anhang 6
 
 I
 
-Die Tierschutzverordnung vom 27. Mai 1981[^328] wird aufgehoben.
+Die Tierschutzverordnung vom 27. Mai 1981[^329] wird aufgehoben.
 
 II
 
 Die nachstehenden Verordnungen werden wie folgt geändert:
 
-…[^329]
+…[^330]
 
 [^1]: SR 455
 [^2]: SR 814.91
@@ -4495,169 +4503,170 @@ Die nachstehenden Verordnungen werden wie folgt geändert:
 [^161]: Eingefügt durch Ziff. I der V vom 20. Dez. 2024, in Kraft seit 1. Febr. 2025 (AS 2025 21).
 [^162]: Fassung gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 3709).
 [^163]: Fassung gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 3709).
-[^164]: SR 814.912
-[^165]: Fassung gemäss Anhang 5 Ziff. 2 der Einschliessungsverordnung vom 9. Mai 2012, in Kraft seit 1. Juni 2012 (AS 2012 2777).
-[^166]: Fassung gemäss Ziff. I der V vom 20. Dez. 2024, in Kraft seit 1. Febr. 2025 (AS 2025 21).
-[^167]: Fassung gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 3709).
-[^168]: Eingefügt durch Ziff. I der V vom 20. Dez. 2024, in Kraft seit 1. Febr. 2025 (AS 2025 21).
-[^169]: Fassung gemäss Ziff. I der V vom 20. Dez. 2024, in Kraft seit 1. Febr. 2025 (AS 2025 21).
-[^170]: Eingefügt durch Ziff. I der V vom 20. Dez. 2024, in Kraft seit 1. Febr. 2025 (AS 2025 21).
-[^171]: Fassung gemäss Ziff. I der V vom 10. Jan. 2018, in Kraft seit 1. März 2018 (AS 2018 573).
-[^172]: Fassung gemäss Ziff. I der V vom 20. Dez. 2024, in Kraft seit 1. Febr. 2025 (AS 2025 21).
+[^164]: Eingefügt durch Ziff. I der V vom 20. Dez. 2024, in Kraft seit 1. Febr. 2026 (AS 2025 21).
+[^165]: SR 814.912
+[^166]: Fassung gemäss Anhang 5 Ziff. 2 der Einschliessungsverordnung vom 9. Mai 2012, in Kraft seit 1. Juni 2012 (AS 2012 2777).
+[^167]: Fassung gemäss Ziff. I der V vom 20. Dez. 2024, in Kraft seit 1. Febr. 2025 (AS 2025 21).
+[^168]: Fassung gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 3709).
+[^169]: Eingefügt durch Ziff. I der V vom 20. Dez. 2024, in Kraft seit 1. Febr. 2025 (AS 2025 21).
+[^170]: Fassung gemäss Ziff. I der V vom 20. Dez. 2024, in Kraft seit 1. Febr. 2025 (AS 2025 21).
+[^171]: Eingefügt durch Ziff. I der V vom 20. Dez. 2024, in Kraft seit 1. Febr. 2025 (AS 2025 21).
+[^172]: Fassung gemäss Ziff. I der V vom 10. Jan. 2018, in Kraft seit 1. März 2018 (AS 2018 573).
 [^173]: Fassung gemäss Ziff. I der V vom 20. Dez. 2024, in Kraft seit 1. Febr. 2025 (AS 2025 21).
-[^174]: Fassung gemäss Ziff. I der V vom 10. Jan. 2018, in Kraft seit 1. März 2018 (AS 2018 573).
-[^175]: Fassung gemäss Ziff. I der V vom 20. Dez. 2024, in Kraft seit 1. Febr. 2025 (AS 2025 21).
+[^174]: Fassung gemäss Ziff. I der V vom 20. Dez. 2024, in Kraft seit 1. Febr. 2025 (AS 2025 21).
+[^175]: Fassung gemäss Ziff. I der V vom 10. Jan. 2018, in Kraft seit 1. März 2018 (AS 2018 573).
 [^176]: Fassung gemäss Ziff. I der V vom 20. Dez. 2024, in Kraft seit 1. Febr. 2025 (AS 2025 21).
 [^177]: Fassung gemäss Ziff. I der V vom 20. Dez. 2024, in Kraft seit 1. Febr. 2025 (AS 2025 21).
 [^178]: Fassung gemäss Ziff. I der V vom 20. Dez. 2024, in Kraft seit 1. Febr. 2025 (AS 2025 21).
-[^179]: Fassung gemäss Ziff. I der V vom 10. Jan. 2018, in Kraft seit 1. März 2018 (AS 2018 573).
-[^180]: Fassung gemäss Ziff. I der V vom 20. Dez. 2024, in Kraft seit 1. Febr. 2025 (AS 2025 21).
+[^179]: Fassung gemäss Ziff. I der V vom 20. Dez. 2024, in Kraft seit 1. Febr. 2025 (AS 2025 21).
+[^180]: Fassung gemäss Ziff. I der V vom 10. Jan. 2018, in Kraft seit 1. März 2018 (AS 2018 573).
 [^181]: Fassung gemäss Ziff. I der V vom 20. Dez. 2024, in Kraft seit 1. Febr. 2025 (AS 2025 21).
-[^182]: Eingefügt durch Ziff. I der V vom 10. Jan. 2018 (AS 2018 573). Fassung gemäss Ziff. I der V vom 20. Dez. 2024, in Kraft seit 1. Febr. 2025 (AS 2025 21).
-[^183]: Eingefügt durch Ziff. I der V vom 10. Jan. 2018, in Kraft seit 1. März 2018 (AS 2018 573).
-[^184]: Fassung gemäss Ziff. I der V vom 10. Jan. 2018, in Kraft seit 1. März 2018 (AS 2018 573).
+[^182]: Fassung gemäss Ziff. I der V vom 20. Dez. 2024, in Kraft seit 1. Febr. 2025 (AS 2025 21).
+[^183]: Eingefügt durch Ziff. I der V vom 10. Jan. 2018 (AS 2018 573). Fassung gemäss Ziff. I der V vom 20. Dez. 2024, in Kraft seit 1. Febr. 2025 (AS 2025 21).
+[^184]: Eingefügt durch Ziff. I der V vom 10. Jan. 2018, in Kraft seit 1. März 2018 (AS 2018 573).
 [^185]: Fassung gemäss Ziff. I der V vom 10. Jan. 2018, in Kraft seit 1. März 2018 (AS 2018 573).
-[^186]: Fassung gemäss Ziff. I der V vom 20. Dez. 2024, in Kraft seit 1. Febr. 2025 (AS 2025 21).
-[^187]: Fassung gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 3709).
-[^188]: Eingefügt durch Ziff. I der V vom 20. Dez. 2024, in Kraft seit 1. Febr. 2025 (AS 2025 21).
-[^189]: SR 814.91
-[^190]: Fassung gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 3709).
-[^191]: Ausdruck gemäss Ziff. III 1 der V vom 10. Dez. 2021, in Kraft seit 1. Febr. 2022 (AS 2021 926). Diese Änd. wurde im ganzen Erlass berücksichtigt.
-[^192]: Eingefügt durch Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Mai 2014 (AS 2013 3709).
-[^193]: Aufgehoben durch Ziff. I der V vom 20. Dez. 2024, mit Wirkung seit 1. Febr. 2025 (AS 2025 21).
-[^194]: Eingefügt durch Ziff. I der V vom 20. Dez. 2024, in Kraft seit 1. Febr. 2025 (AS 2025 21).
-[^195]: Fassung gemäss Ziff. I der V vom 20. Dez. 2024, in Kraft seit 1. Febr. 2025 (AS 2025 21).
-[^196]: Fassung gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 3709).
-[^197]: Fassung gemäss Ziff. I der V vom 10. Jan. 2018, in Kraft seit 1. März 2018 (AS 2018 573).
-[^198]: Fassung gemäss Ziff. I der V vom 20. Dez. 2024, in Kraft seit 1. Febr. 2025 (AS 2025 21).
-[^199]: Eingefügt durch Ziff. I der V vom 20. Dez. 2024, in Kraft seit 1. Febr. 2025 (AS 2025 21).
-[^200]: Fassung gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Mai 2014 (AS 2013 3709).
-[^201]: Fassung gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014, Bst. a Ziff. 3 in Kraft seit 1. Mai 2014 (AS 2013 3709).
-[^202]: Eingefügt durch Ziff. I der V vom 23. Okt. 2013 (AS 2013 3709). Fassung gemäss Ziff. I der V vom 20. Dez. 2024, in Kraft seit 1. Febr. 2025 (AS 2025 21).
-[^203]: Fassung gemäss Ziff. I der V vom 10. Jan. 2018, in Kraft seit 1. März 2018 (AS 2018 573).
+[^186]: Fassung gemäss Ziff. I der V vom 10. Jan. 2018, in Kraft seit 1. März 2018 (AS 2018 573).
+[^187]: Fassung gemäss Ziff. I der V vom 20. Dez. 2024, in Kraft seit 1. Febr. 2025 (AS 2025 21).
+[^188]: Fassung gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 3709).
+[^189]: Eingefügt durch Ziff. I der V vom 20. Dez. 2024, in Kraft seit 1. Febr. 2025 (AS 2025 21).
+[^190]: SR 814.91
+[^191]: Fassung gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 3709).
+[^192]: Ausdruck gemäss Ziff. III 1 der V vom 10. Dez. 2021, in Kraft seit 1. Febr. 2022 (AS 2021 926). Diese Änd. wurde im ganzen Erlass berücksichtigt.
+[^193]: Eingefügt durch Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Mai 2014 (AS 2013 3709).
+[^194]: Aufgehoben durch Ziff. I der V vom 20. Dez. 2024, mit Wirkung seit 1. Febr. 2025 (AS 2025 21).
+[^195]: Eingefügt durch Ziff. I der V vom 20. Dez. 2024, in Kraft seit 1. Febr. 2025 (AS 2025 21).
+[^196]: Fassung gemäss Ziff. I der V vom 20. Dez. 2024, in Kraft seit 1. Febr. 2025 (AS 2025 21).
+[^197]: Fassung gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 3709).
+[^198]: Fassung gemäss Ziff. I der V vom 10. Jan. 2018, in Kraft seit 1. März 2018 (AS 2018 573).
+[^199]: Fassung gemäss Ziff. I der V vom 20. Dez. 2024, in Kraft seit 1. Febr. 2025 (AS 2025 21).
+[^200]: Eingefügt durch Ziff. I der V vom 20. Dez. 2024, in Kraft seit 1. Febr. 2025 (AS 2025 21).
+[^201]: Fassung gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Mai 2014 (AS 2013 3709).
+[^202]: Fassung gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014, Bst. a Ziff. 3 in Kraft seit 1. Mai 2014 (AS 2013 3709).
+[^203]: Eingefügt durch Ziff. I der V vom 23. Okt. 2013 (AS 2013 3709). Fassung gemäss Ziff. I der V vom 20. Dez. 2024, in Kraft seit 1. Febr. 2025 (AS 2025 21).
 [^204]: Fassung gemäss Ziff. I der V vom 10. Jan. 2018, in Kraft seit 1. März 2018 (AS 2018 573).
-[^205]: Fassung gemäss Ziff. I der V vom 20. Dez. 2024, in Kraft seit 1. Febr. 2025 (AS 2025 21).
+[^205]: Fassung gemäss Ziff. I der V vom 10. Jan. 2018, in Kraft seit 1. März 2018 (AS 2018 573).
 [^206]: Fassung gemäss Ziff. I der V vom 20. Dez. 2024, in Kraft seit 1. Febr. 2025 (AS 2025 21).
-[^207]: Eingefügt durch Ziff. I der V vom 23. Okt. 2013 (AS 2013 3709). Fassung gemäss Ziff. I der V vom 20. Dez. 2024, in Kraft seit 1. Febr. 2025 (AS 2025 21).
-[^208]: Eingefügt durch Ziff. I der V vom 20. Dez. 2024, in Kraft seit 1. Febr. 2025 (AS 2025 21).
-[^209]: Eingefügt durch Ziff. I der V vom 23. Okt. 2013 (AS 2013 3709). Fassung gemäss Ziff. I der V vom 28. Okt. 2015, in Kraft seit 1. Dez. 2015 (AS 2015 4245).
-[^210]: Fassung gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 3709).
-[^211]: Eingefügt durch Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 3709).
+[^207]: Fassung gemäss Ziff. I der V vom 20. Dez. 2024, in Kraft seit 1. Febr. 2025 (AS 2025 21).
+[^208]: Eingefügt durch Ziff. I der V vom 23. Okt. 2013 (AS 2013 3709). Fassung gemäss Ziff. I der V vom 20. Dez. 2024, in Kraft seit 1. Febr. 2025 (AS 2025 21).
+[^209]: Eingefügt durch Ziff. I der V vom 20. Dez. 2024, in Kraft seit 1. Febr. 2025 (AS 2025 21).
+[^210]: Eingefügt durch Ziff. I der V vom 23. Okt. 2013 (AS 2013 3709). Fassung gemäss Ziff. I der V vom 28. Okt. 2015, in Kraft seit 1. Dez. 2015 (AS 2015 4245).
+[^211]: Fassung gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 3709).
 [^212]: Eingefügt durch Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 3709).
-[^213]: Fassung gemäss Ziff. I der V vom 10. Jan. 2018, in Kraft seit 1. März 2018 (AS 2018 573).
-[^214]: Fassung gemäss Ziff. I der V vom 20. Dez. 2024, in Kraft seit 1. Febr. 2025 (AS 2025 21).
-[^215]: Fassung gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 3709).
-[^216]: Fassung gemäss Ziff. I der V vom 28. Okt. 2015, in Kraft seit 1. Dez. 2015 (AS 2015 4245).
-[^217]: Eingefügt durch Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 3709).
-[^218]: Fassung gemäss Ziff. I der V vom 20. Dez. 2024, in Kraft seit 1. Febr. 2025 (AS 2025 21).
-[^219]: SR 0.452
-[^220]: Fassung gemäss Ziff. I der V vom 11. März 2011, in Kraft seit 1. April 2011 (AS 2011 1071).
-[^221]: Die Informationen können bezogen werden beim grenztierärztlichen Dienst an den Flughäfen Genf und Zürich oder beim BLV.
-[^222]: Fassung gemäss Ziff. I der V vom 10. Jan. 2018, in Kraft seit 1. März 2018 (AS 2018 573).
-[^223]: Eingefügt durch Ziff. I der V vom 10. Jan. 2018, in Kraft seit 1. März 2018 (AS 2018 573).
-[^224]: Fassung gemäss Ziff. I der V vom 10. Jan. 2018, in Kraft seit 1. März 2018 (AS 2018 573).
-[^225]: Ausdruck gemäss Ziff. I der V vom 10. Jan. 2018, in Kraft seit 1. März 2018 (AS 2018 573). Diese Änd. wurde in den in der AS genannten Bestimmungen vorgenommen.
-[^226]: SR 412.10
-[^227]: Eingefügt durch Ziff. I der V vom 23. Okt. 2013 (AS 2013 3709). Aufgehoben durch Ziff. I der V vom 10. Jan. 2018, mit Wirkung seit 1. März 2018 (AS 2018 573).
-[^228]: Fassung gemäss Ziff. I der V vom 10. Jan. 2018, in Kraft seit 1. März 2018 (AS 2018 573).
-[^229]: Eingefügt durch Ziff. I der V vom 10. Jan. 2018, in Kraft seit 1. März 2018 (AS 2018 573).
-[^230]: Aufgehoben durch Ziff. I der V vom 23. Okt. 2019, mit Wirkung seit 1. Jan. 2020 (AS 2019 3355).
-[^231]: Fassung gemäss Ziff. I der V vom 10. Jan. 2018, in Kraft seit 1. März 2018 (AS 2018 573).
-[^232]: Eingefügt durch Ziff. I der V vom 10. Jan. 2018, in Kraft seit 1. März 2018 (AS 2018 573).
-[^233]: Fassung gemäss Ziff. I der V vom 20. Dez. 2024, in Kraft seit 1. Febr. 2025 (AS 2025 21).
+[^213]: Eingefügt durch Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 3709).
+[^214]: Fassung gemäss Ziff. I der V vom 10. Jan. 2018, in Kraft seit 1. März 2018 (AS 2018 573).
+[^215]: Fassung gemäss Ziff. I der V vom 20. Dez. 2024, in Kraft seit 1. Febr. 2025 (AS 2025 21).
+[^216]: Fassung gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 3709).
+[^217]: Fassung gemäss Ziff. I der V vom 28. Okt. 2015, in Kraft seit 1. Dez. 2015 (AS 2015 4245).
+[^218]: Eingefügt durch Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 3709).
+[^219]: Fassung gemäss Ziff. I der V vom 20. Dez. 2024, in Kraft seit 1. Febr. 2025 (AS 2025 21).
+[^220]: SR 0.452
+[^221]: Fassung gemäss Ziff. I der V vom 11. März 2011, in Kraft seit 1. April 2011 (AS 2011 1071).
+[^222]: Die Informationen können bezogen werden beim grenztierärztlichen Dienst an den Flughäfen Genf und Zürich oder beim BLV.
+[^223]: Fassung gemäss Ziff. I der V vom 10. Jan. 2018, in Kraft seit 1. März 2018 (AS 2018 573).
+[^224]: Eingefügt durch Ziff. I der V vom 10. Jan. 2018, in Kraft seit 1. März 2018 (AS 2018 573).
+[^225]: Fassung gemäss Ziff. I der V vom 10. Jan. 2018, in Kraft seit 1. März 2018 (AS 2018 573).
+[^226]: Ausdruck gemäss Ziff. I der V vom 10. Jan. 2018, in Kraft seit 1. März 2018 (AS 2018 573). Diese Änd. wurde in den in der AS genannten Bestimmungen vorgenommen.
+[^227]: SR 412.10
+[^228]: Eingefügt durch Ziff. I der V vom 23. Okt. 2013 (AS 2013 3709). Aufgehoben durch Ziff. I der V vom 10. Jan. 2018, mit Wirkung seit 1. März 2018 (AS 2018 573).
+[^229]: Fassung gemäss Ziff. I der V vom 10. Jan. 2018, in Kraft seit 1. März 2018 (AS 2018 573).
+[^230]: Eingefügt durch Ziff. I der V vom 10. Jan. 2018, in Kraft seit 1. März 2018 (AS 2018 573).
+[^231]: Aufgehoben durch Ziff. I der V vom 23. Okt. 2019, mit Wirkung seit 1. Jan. 2020 (AS 2019 3355).
+[^232]: Fassung gemäss Ziff. I der V vom 10. Jan. 2018, in Kraft seit 1. März 2018 (AS 2018 573).
+[^233]: Eingefügt durch Ziff. I der V vom 10. Jan. 2018, in Kraft seit 1. März 2018 (AS 2018 573).
 [^234]: Fassung gemäss Ziff. I der V vom 20. Dez. 2024, in Kraft seit 1. Febr. 2025 (AS 2025 21).
-[^235]: Eingefügt durch Ziff. I der V vom 20. Dez. 2024, in Kraft seit 1. Febr. 2025 (AS 2025 21).
-[^236]: Fassung gemäss Ziff. I der V vom 20. Dez. 2024, in Kraft seit 1. Febr. 2025 (AS 2025 21).
+[^235]: Fassung gemäss Ziff. I der V vom 20. Dez. 2024, in Kraft seit 1. Febr. 2025 (AS 2025 21).
+[^236]: Eingefügt durch Ziff. I der V vom 20. Dez. 2024, in Kraft seit 1. Febr. 2025 (AS 2025 21).
 [^237]: Fassung gemäss Ziff. I der V vom 20. Dez. 2024, in Kraft seit 1. Febr. 2025 (AS 2025 21).
 [^238]: Fassung gemäss Ziff. I der V vom 20. Dez. 2024, in Kraft seit 1. Febr. 2025 (AS 2025 21).
-[^239]: Eingefügt durch Ziff. I der V vom 10. Jan. 2018, in Kraft seit 1. März 2018 (AS 2018 573). Die Berichtigung vom 27. Nov. 2018 betrifft nur den französischen Text (AS 2018 4283).
-[^240]: Eingefügt durch Ziff. I der V vom 20. Dez. 2024, in Kraft seit 1. Febr. 2025 (AS 2025 21).
-[^241]: Eingefügt durch Ziff. I der V vom 10. Jan. 2018, in Kraft seit 1. März 2018 (AS 2018 573).
+[^239]: Fassung gemäss Ziff. I der V vom 20. Dez. 2024, in Kraft seit 1. Febr. 2025 (AS 2025 21).
+[^240]: Eingefügt durch Ziff. I der V vom 10. Jan. 2018, in Kraft seit 1. März 2018 (AS 2018 573). Die Berichtigung vom 27. Nov. 2018 betrifft nur den französischen Text (AS 2018 4283).
+[^241]: Eingefügt durch Ziff. I der V vom 20. Dez. 2024, in Kraft seit 1. Febr. 2025 (AS 2025 21).
 [^242]: Eingefügt durch Ziff. I der V vom 10. Jan. 2018, in Kraft seit 1. März 2018 (AS 2018 573).
-[^243]: Fassung gemäss Ziff. I der V vom 20. Dez. 2024, in Kraft seit 1. Febr. 2025 (AS 2025 21).
-[^244]: Ursprünglich: vor Art. 180. Fassung gemäss Ziff. I der V vom 10. Jan. 2018, in Kraft seit 1. März 2018 (AS 2018 573).
-[^245]: Eingefügt durch Ziff. I der V vom 10. Jan. 2018, in Kraft seit 1. März 2018 (AS 2018 573).
-[^246]: Aufgehoben durch Ziff. I der V vom 10. Jan. 2018, mit Wirkung seit 1. März 2018 (AS 2018 573).
-[^247]: Ursprünglich: 4. Abschn.
-[^248]: [AS 2005 5493; 2006 4807, 4809; 2007 561 Anhang 2 Ziff. 2, 2711 Ziff. II 1; 2008 5169; 2011 2699 Anhang 8 Ziff. II 2, 5453 Anhang 2 Ziff. II 2; 2013 3041 Ziff. I 8; 2014 1691 Anhang 3 Ziff. II 6; 2015 3629, 5201 Anhang Ziff. II 3. AS 2017 411 Art. 62 Abs. 1]. Siehe heute: die V vom 16. Dez. 2016 (SR 817.190).
-[^249]: Fassung gemäss Ziff. I der V vom 10. Jan. 2018, in Kraft seit 1. März 2018 (AS 2018 573).
+[^243]: Eingefügt durch Ziff. I der V vom 10. Jan. 2018, in Kraft seit 1. März 2018 (AS 2018 573).
+[^244]: Fassung gemäss Ziff. I der V vom 20. Dez. 2024, in Kraft seit 1. Febr. 2025 (AS 2025 21).
+[^245]: Ursprünglich: vor Art. 180. Fassung gemäss Ziff. I der V vom 10. Jan. 2018, in Kraft seit 1. März 2018 (AS 2018 573).
+[^246]: Eingefügt durch Ziff. I der V vom 10. Jan. 2018, in Kraft seit 1. März 2018 (AS 2018 573).
+[^247]: Aufgehoben durch Ziff. I der V vom 10. Jan. 2018, mit Wirkung seit 1. März 2018 (AS 2018 573).
+[^248]: Ursprünglich: 4. Abschn.
+[^249]: [AS 2005 5493; 2006 4807, 4809; 2007 561 Anhang 2 Ziff. 2, 2711 Ziff. II 1; 2008 5169; 2011 2699 Anhang 8 Ziff. II 2, 5453 Anhang 2 Ziff. II 2; 2013 3041 Ziff. I 8; 2014 1691 Anhang 3 Ziff. II 6; 2015 3629, 5201 Anhang Ziff. II 3. AS 2017 411 Art. 62 Abs. 1]. Siehe heute: die V vom 16. Dez. 2016 (SR 817.190).
 [^250]: Fassung gemäss Ziff. I der V vom 10. Jan. 2018, in Kraft seit 1. März 2018 (AS 2018 573).
 [^251]: Fassung gemäss Ziff. I der V vom 10. Jan. 2018, in Kraft seit 1. März 2018 (AS 2018 573).
-[^252]: Berichtigung vom 20. März 2018 (AS 2018 1171).
-[^253]: Eingefügt durch Ziff. I der V vom 20. Dez. 2024, in Kraft seit 1. Febr. 2025 (AS 2025 21).
-[^254]: Fassung gemäss Ziff. I der V vom 10. Jan. 2018, in Kraft seit 1. März 2018 (AS 2018 573).
+[^252]: Fassung gemäss Ziff. I der V vom 10. Jan. 2018, in Kraft seit 1. März 2018 (AS 2018 573).
+[^253]: Berichtigung vom 20. März 2018 (AS 2018 1171).
+[^254]: Eingefügt durch Ziff. I der V vom 20. Dez. 2024, in Kraft seit 1. Febr. 2025 (AS 2025 21).
 [^255]: Fassung gemäss Ziff. I der V vom 10. Jan. 2018, in Kraft seit 1. März 2018 (AS 2018 573).
 [^256]: Fassung gemäss Ziff. I der V vom 10. Jan. 2018, in Kraft seit 1. März 2018 (AS 2018 573).
 [^257]: Fassung gemäss Ziff. I der V vom 10. Jan. 2018, in Kraft seit 1. März 2018 (AS 2018 573).
-[^258]: Fassung gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 3709).
-[^259]: Fassung gemäss Ziff. I der V vom 10. Jan. 2018, in Kraft seit 1. März 2018 (AS 2018 573).
-[^260]: Fassung gemäss Ziff. I der V vom 20. Dez. 2024, in Kraft seit 1. Febr. 2025 (AS 2025 21).
-[^261]: SR 412.10
-[^262]: Fassung gemäss Ziff. I der V vom 20. Dez. 2024, in Kraft seit 1. Febr. 2025 (AS 2025 21).
-[^263]: SR 412.10
-[^264]: [AS 1986 1511. AS 2008 4303 Art. 70]. Siehe heute: die V des EDI vom 5. Sept. 2008 über Ausbildungen in der Tierhaltung und im Umgang mit Tieren (SR 455.109.1).
-[^265]: Art. 75 Abs. 2 der Tierschutzverordnung vom 27. Mai 1981 (AS 1981 572).
-[^266]: Die Berichtigung vom 4. Sept. 2018 betrifft nur den italienischen Text (AS 2018 3151).
-[^267]: SR 412.10
-[^268]: Die Berichtigung vom 4. Sept. 2018 betrifft nur den italienischen Text (AS 2018 3151).
-[^269]: Fassung gemäss Ziff. I der V vom 20. Dez. 2024, in Kraft seit 1. Febr. 2025 (AS 2025 21).
-[^270]: Eingefügt durch Ziff. I der V vom 20. Dez. 2024, in Kraft seit 1. Febr. 2025 (AS 2025 21).
-[^271]: Die aufgeführte Norm kann kostenlos eingesehen und gegen Bezahlung bezogen werden bei der Schweizerischen Normen-Vereinigung (SNV), Sulzerallee 70, 8404 Winterthur; www.sunv.ch .
-[^272]: Die aufgeführte Norm kann kostenlos abgerufen werden unter: https://alice.ch > Qualität > Qualitätslabel eduQua.
-[^273]: SR 946.512
-[^274]: SR 916.472
-[^275]: Fassung gemäss Ziff. I der V vom 10. Jan. 2018, in Kraft seit 1. März 2018 (AS 2018 573).
-[^276]: Fassung gemäss Ziff. I der V vom 20. Dez. 2024, in Kraft seit 1. Febr. 2025 (AS 2025 21).
+[^258]: Fassung gemäss Ziff. I der V vom 10. Jan. 2018, in Kraft seit 1. März 2018 (AS 2018 573).
+[^259]: Fassung gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 3709).
+[^260]: Fassung gemäss Ziff. I der V vom 10. Jan. 2018, in Kraft seit 1. März 2018 (AS 2018 573).
+[^261]: Fassung gemäss Ziff. I der V vom 20. Dez. 2024, in Kraft seit 1. Febr. 2025 (AS 2025 21).
+[^262]: SR 412.10
+[^263]: Fassung gemäss Ziff. I der V vom 20. Dez. 2024, in Kraft seit 1. Febr. 2025 (AS 2025 21).
+[^264]: SR 412.10
+[^265]: [AS 1986 1511. AS 2008 4303 Art. 70]. Siehe heute: die V des EDI vom 5. Sept. 2008 über Ausbildungen in der Tierhaltung und im Umgang mit Tieren (SR 455.109.1).
+[^266]: Art. 75 Abs. 2 der Tierschutzverordnung vom 27. Mai 1981 (AS 1981 572).
+[^267]: Die Berichtigung vom 4. Sept. 2018 betrifft nur den italienischen Text (AS 2018 3151).
+[^268]: SR 412.10
+[^269]: Die Berichtigung vom 4. Sept. 2018 betrifft nur den italienischen Text (AS 2018 3151).
+[^270]: Fassung gemäss Ziff. I der V vom 20. Dez. 2024, in Kraft seit 1. Febr. 2025 (AS 2025 21).
+[^271]: Eingefügt durch Ziff. I der V vom 20. Dez. 2024, in Kraft seit 1. Febr. 2025 (AS 2025 21).
+[^272]: Die aufgeführte Norm kann kostenlos eingesehen und gegen Bezahlung bezogen werden bei der Schweizerischen Normen-Vereinigung (SNV), Sulzerallee 70, 8404 Winterthur; www.sunv.ch .
+[^273]: Die aufgeführte Norm kann kostenlos abgerufen werden unter: https://alice.ch > Qualität > Qualitätslabel eduQua.
+[^274]: SR 946.512
+[^275]: SR 916.472
+[^276]: Fassung gemäss Ziff. I der V vom 10. Jan. 2018, in Kraft seit 1. März 2018 (AS 2018 573).
 [^277]: Fassung gemäss Ziff. I der V vom 20. Dez. 2024, in Kraft seit 1. Febr. 2025 (AS 2025 21).
-[^278]: Fassung gemäss Ziff. I der V vom 10. Jan. 2018, in Kraft seit 1. März 2018 (AS 2018 573).
-[^279]: Eingefügt durch Ziff. I der V vom 20. Dez. 2024, in Kraft seit 1. Febr. 2025 (AS 2025 21).
-[^280]: Fassung gemäss Ziff. I der V vom 20. Dez. 2024, in Kraft seit 1. Febr. 2025 (AS 2025 21).
-[^281]: Eingefügt durch Ziff. I der V vom 10. Jan. 2018, in Kraft seit 1. März 2018 (AS 2018 573).
-[^282]: SR 412.10
-[^283]: SR 414.20
-[^284]: Die Liste der zuständigen Behörden findet sich unter: www.sbfi.admin.ch > Bildung > Anerkennung ausländischer Diplome.
-[^285]: SR 0.142.112.681
-[^286]: SR 0.632.31
-[^287]: SR 935.01
-[^288]: Fassung gemäss Ziff. I der V vom 10. Jan. 2018, in Kraft seit 1. März 2018 (AS 2018 573).
-[^289]: Fassung gemäss Ziff. I der V vom 20. Dez. 2024, in Kraft seit 1. Febr. 2025 (AS 2025 21).
+[^278]: Fassung gemäss Ziff. I der V vom 20. Dez. 2024, in Kraft seit 1. Febr. 2025 (AS 2025 21).
+[^279]: Fassung gemäss Ziff. I der V vom 10. Jan. 2018, in Kraft seit 1. März 2018 (AS 2018 573).
+[^280]: Eingefügt durch Ziff. I der V vom 20. Dez. 2024, in Kraft seit 1. Febr. 2025 (AS 2025 21).
+[^281]: Fassung gemäss Ziff. I der V vom 20. Dez. 2024, in Kraft seit 1. Febr. 2025 (AS 2025 21).
+[^282]: Eingefügt durch Ziff. I der V vom 10. Jan. 2018, in Kraft seit 1. März 2018 (AS 2018 573).
+[^283]: SR 412.10
+[^284]: SR 414.20
+[^285]: Die Liste der zuständigen Behörden findet sich unter: www.sbfi.admin.ch > Bildung > Anerkennung ausländischer Diplome.
+[^286]: SR 0.142.112.681
+[^287]: SR 0.632.31
+[^288]: SR 935.01
+[^289]: Fassung gemäss Ziff. I der V vom 10. Jan. 2018, in Kraft seit 1. März 2018 (AS 2018 573).
 [^290]: Fassung gemäss Ziff. I der V vom 20. Dez. 2024, in Kraft seit 1. Febr. 2025 (AS 2025 21).
-[^291]: Eingefügt durch Ziff. I der V vom 20. Dez. 2024, in Kraft seit 1. Febr. 2025 (AS 2025 21).
-[^292]: Aufgehoben durch Ziff. I der V vom 20. Dez. 2024, mit Wirkung seit 1. Febr. 2025 (AS 2025 21).
-[^293]: Eingefügt durch Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 3709).
-[^294]: Fassung gemäss Ziff. I der V vom 20. Dez. 2024, in Kraft seit 1. Febr. 2025 (AS 2025 21).
-[^295]: Eingefügt durch Ziff. I der V vom 10. Jan. 2018 (AS 2018 573). Fassung gemäss Ziff. I der V vom 20. Dez. 2024, in Kraft seit 1. Febr. 2025 (AS 2025 21).
-[^296]: Fassung gemäss Ziff. I der V vom 20. Dez. 2024, in Kraft seit 1. Febr. 2025 (AS 2025 21).
+[^291]: Fassung gemäss Ziff. I der V vom 20. Dez. 2024, in Kraft seit 1. Febr. 2025 (AS 2025 21).
+[^292]: Eingefügt durch Ziff. I der V vom 20. Dez. 2024, in Kraft seit 1. Febr. 2025 (AS 2025 21).
+[^293]: Aufgehoben durch Ziff. I der V vom 20. Dez. 2024, mit Wirkung seit 1. Febr. 2025 (AS 2025 21).
+[^294]: Eingefügt durch Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 3709).
+[^295]: Fassung gemäss Ziff. I der V vom 20. Dez. 2024, in Kraft seit 1. Febr. 2025 (AS 2025 21).
+[^296]: Eingefügt durch Ziff. I der V vom 10. Jan. 2018 (AS 2018 573). Fassung gemäss Ziff. I der V vom 20. Dez. 2024, in Kraft seit 1. Febr. 2025 (AS 2025 21).
 [^297]: Fassung gemäss Ziff. I der V vom 20. Dez. 2024, in Kraft seit 1. Febr. 2025 (AS 2025 21).
-[^298]: Die Berichtigung vom 14. Juli 2020 betrifft nur den französischen Text (AS 2020 2905).
-[^299]: Fassung gemäss Anhang 4 Ziff. II 1 der V vom 27. April 2022 über Informationssysteme des BLV für die Lebensmittelkette, in Kraft seit 1. Juni 2022 (AS 2022 272).
-[^300]: Aufgehoben durch Ziff. I der V vom 10. Jan. 2018, mit Wirkung seit 1. März 2018 (AS 2018 573).
-[^301]: Eingefügt durch Ziff. I der V vom 23. Okt. 2013 (AS 2013 3709). Aufgehoben durch Ziff. I der V vom 10. Jan. 2018, mit Wirkung seit 1. März 2018 (AS 2018 573).
-[^302]: Eingefügt durch Ziff. I der V vom 10. Jan. 2018, in Kraft seit 1. März 2018 (AS 2018 573).
-[^303]: SR 916.402
-[^304]: Fassung gemäss Anhang 2 Ziff. II 2 der V vom 16. Nov. 2011 über die Aus-, Weiter- und Fortbildung der Personen im öffentlichen Veterinärwesen, in Kraft seit 1. Jan. 2012 (AS 2011 5803).
-[^305]: Eingefügt durch Art. 26 der V vom 29. Okt. 2008 über das Informationssystem für den öffentlichen Veterinärdienst (AS 2008 5589). Fassung gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 3709).
-[^306]: Fassung gemäss Anhang 3 Ziff. II 2 der V vom 6. Juni 2014 über die Informationssysteme für den öffentlichen Veterinärdienst, in Kraft seit 1. Juli 2014 (AS 2014 1691).
-[^307]: Eingefügt durch Ziff. I der V vom 20. Okt. 2010, in Kraft seit 1. Jan. 2011 (AS 2010 5001).
-[^308]: Fassung gemäss Anhang 2 Ziff. 1 der Kontrollkoordinationsverordnung vom 26. Okt. 2011, in Kraft seit 1. Jan. 2012 (AS 2011 5297).
-[^309]: SR 817.032
-[^310]: Fassung gemäss Anhang 4 Ziff. 2 der V vom 27. Mai 2020 über den mehrjährigen nationalen Kontrollplan für die Lebensmittelkette und die Gebrauchsgegenstände, in Kraft seit 1. Juli 2020 (AS 2020 2441).
-[^311]: Aufgehoben durch Anhang 4 Ziff. 2 der V vom 27. Mai 2020 über den mehrjährigen nationalen Kontrollplan für die Lebensmittelkette und die Gebrauchsgegenstände, mit Wirkung seit 1. Juli 2020 (AS 2020 2441).
-[^312]: Fassung gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 3709).
-[^313]: Fassung gemäss Ziff. I der V vom 10. Jan. 2018, in Kraft seit 1. März 2018 (AS 2018 573).
+[^298]: Fassung gemäss Ziff. I der V vom 20. Dez. 2024, in Kraft seit 1. Febr. 2025 (AS 2025 21).
+[^299]: Die Berichtigung vom 14. Juli 2020 betrifft nur den französischen Text (AS 2020 2905).
+[^300]: Fassung gemäss Anhang 4 Ziff. II 1 der V vom 27. April 2022 über Informationssysteme des BLV für die Lebensmittelkette, in Kraft seit 1. Juni 2022 (AS 2022 272).
+[^301]: Aufgehoben durch Ziff. I der V vom 10. Jan. 2018, mit Wirkung seit 1. März 2018 (AS 2018 573).
+[^302]: Eingefügt durch Ziff. I der V vom 23. Okt. 2013 (AS 2013 3709). Aufgehoben durch Ziff. I der V vom 10. Jan. 2018, mit Wirkung seit 1. März 2018 (AS 2018 573).
+[^303]: Eingefügt durch Ziff. I der V vom 10. Jan. 2018, in Kraft seit 1. März 2018 (AS 2018 573).
+[^304]: SR 916.402
+[^305]: Fassung gemäss Anhang 2 Ziff. II 2 der V vom 16. Nov. 2011 über die Aus-, Weiter- und Fortbildung der Personen im öffentlichen Veterinärwesen, in Kraft seit 1. Jan. 2012 (AS 2011 5803).
+[^306]: Eingefügt durch Art. 26 der V vom 29. Okt. 2008 über das Informationssystem für den öffentlichen Veterinärdienst (AS 2008 5589). Fassung gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 3709).
+[^307]: Fassung gemäss Anhang 3 Ziff. II 2 der V vom 6. Juni 2014 über die Informationssysteme für den öffentlichen Veterinärdienst, in Kraft seit 1. Juli 2014 (AS 2014 1691).
+[^308]: Eingefügt durch Ziff. I der V vom 20. Okt. 2010, in Kraft seit 1. Jan. 2011 (AS 2010 5001).
+[^309]: Fassung gemäss Anhang 2 Ziff. 1 der Kontrollkoordinationsverordnung vom 26. Okt. 2011, in Kraft seit 1. Jan. 2012 (AS 2011 5297).
+[^310]: SR 817.032
+[^311]: Fassung gemäss Anhang 4 Ziff. 2 der V vom 27. Mai 2020 über den mehrjährigen nationalen Kontrollplan für die Lebensmittelkette und die Gebrauchsgegenstände, in Kraft seit 1. Juli 2020 (AS 2020 2441).
+[^312]: Aufgehoben durch Anhang 4 Ziff. 2 der V vom 27. Mai 2020 über den mehrjährigen nationalen Kontrollplan für die Lebensmittelkette und die Gebrauchsgegenstände, mit Wirkung seit 1. Juli 2020 (AS 2020 2441).
+[^313]: Fassung gemäss Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 3709).
 [^314]: Fassung gemäss Ziff. I der V vom 10. Jan. 2018, in Kraft seit 1. März 2018 (AS 2018 573).
-[^315]: AS 2001 2063
-[^316]: Fassung gemäss Ziff. I der V vom 14. Jan. 2009, in Kraft seit 1. März 2009 (AS 2009 565).
-[^317]: Aufgehoben durch Ziff. I der V vom 23. Nov. 2016, mit Wirkung seit 1. Jan. 2017 (AS 2016 4871).
-[^318]: Eingefügt durch Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 3709).
-[^319]: Eingefügt durch Ziff. I der V vom 10. Jan. 2018, in Kraft seit 1. März 2018 (AS 2018 573).
-[^320]: Eingefügt durch Ziff. I der V vom 20. Dez. 2024, in Kraft seit 1. Febr. 2025 (AS 2025 21).
+[^315]: Fassung gemäss Ziff. I der V vom 10. Jan. 2018, in Kraft seit 1. März 2018 (AS 2018 573).
+[^316]: AS 2001 2063
+[^317]: Fassung gemäss Ziff. I der V vom 14. Jan. 2009, in Kraft seit 1. März 2009 (AS 2009 565).
+[^318]: Aufgehoben durch Ziff. I der V vom 23. Nov. 2016, mit Wirkung seit 1. Jan. 2017 (AS 2016 4871).
+[^319]: Eingefügt durch Ziff. I der V vom 23. Okt. 2013, in Kraft seit 1. Jan. 2014 (AS 2013 3709).
+[^320]: Eingefügt durch Ziff. I der V vom 10. Jan. 2018, in Kraft seit 1. März 2018 (AS 2018 573).
 [^321]: Eingefügt durch Ziff. I der V vom 20. Dez. 2024, in Kraft seit 1. Febr. 2025 (AS 2025 21).
-[^322]: Varanus albigularis, V. exanthematicus, V. giganteus, V. gouldii, V. griseus, V. nesterovi, V. panoptes, V. rosenbergi, V. spenceri, V. varius, V. yemenensis.
-[^323]: Varanus caerulivirens, V. cerambonensis, V. doreanus, V. dumerilii, V. finschi, V. indicus, V. jobiensis, V. juxtindicus, V. macraei, V. melinus, V. obor, V. rudicollis, V. salvadorii, V. spinulosus, V. yuwonoi.
-[^324]: Varanus bangonorum, V. cumingi, V. dalubhasa, V. marmoratus, V. niloticus, V. nuchalis, V. ornatus, V. palawanensis, V. rasmusseni, V. salvator, V. togianus.
-[^325]: Epicrates angulifer, Liasis olivaceus, L. oenpelliensis, L. papuanus, Morelia amethistina, M. boeleni, Python molurus, P. natalensis, P. reticulatus, P. sebae.
-[^326]: Bitis peringueyi, B. schneideri, Cerastes spp., Crotalus cerastes, Eristicophis macmahoni, Pseudocerastes persicus.
-[^327]: Alligator spp., Caiman spp., Crocodylus spp., Gavialis spp., Mecistops spp., Melanosuchus spp., Osteolaemus spp., Paleosuchus spp., Tomistoma spp.
-[^328]: [AS 1981 572; 1986 1408; 1991 2349; 1997 1121; 1998 2303; 2001 1337 Anhang Ziff. 1, 2063; 2006 1427, 5217 Anhang Ziff. 2; 2007 1847 Anhang 3 Ziff. 1]
-[^329]: Die Änderungen können unter AS 2008 2985 konsultiert werden.
+[^322]: Eingefügt durch Ziff. I der V vom 20. Dez. 2024, in Kraft seit 1. Febr. 2025 (AS 2025 21).
+[^323]: Varanus albigularis, V. exanthematicus, V. giganteus, V. gouldii, V. griseus, V. nesterovi, V. panoptes, V. rosenbergi, V. spenceri, V. varius, V. yemenensis.
+[^324]: Varanus caerulivirens, V. cerambonensis, V. doreanus, V. dumerilii, V. finschi, V. indicus, V. jobiensis, V. juxtindicus, V. macraei, V. melinus, V. obor, V. rudicollis, V. salvadorii, V. spinulosus, V. yuwonoi.
+[^325]: Varanus bangonorum, V. cumingi, V. dalubhasa, V. marmoratus, V. niloticus, V. nuchalis, V. ornatus, V. palawanensis, V. rasmusseni, V. salvator, V. togianus.
+[^326]: Epicrates angulifer, Liasis olivaceus, L. oenpelliensis, L. papuanus, Morelia amethistina, M. boeleni, Python molurus, P. natalensis, P. reticulatus, P. sebae.
+[^327]: Bitis peringueyi, B. schneideri, Cerastes spp., Crotalus cerastes, Eristicophis macmahoni, Pseudocerastes persicus.
+[^328]: Alligator spp., Caiman spp., Crocodylus spp., Gavialis spp., Mecistops spp., Melanosuchus spp., Osteolaemus spp., Paleosuchus spp., Tomistoma spp.
+[^329]: [AS 1981 572; 1986 1408; 1991 2349; 1997 1121; 1998 2303; 2001 1337 Anhang Ziff. 1, 2063; 2006 1427, 5217 Anhang Ziff. 2; 2007 1847 Anhang 3 Ziff. 1]
+[^330]: Die Änderungen können unter AS 2008 2985 konsultiert werden.
