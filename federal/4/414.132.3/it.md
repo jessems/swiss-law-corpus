@@ -4,8 +4,8 @@ sr: "414.132.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/653"
 title: "Ordinanza del 14 giugno 2004 sulla formazione che porta al bachelor e al master presso il Politecnico federale di Losanna (Ordinanza sulla formazione al PFL)"
 lang: "it"
-version: "2025-12-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/653/20251215/it/xml/fedlex-data-admin-ch-eli-cc-2004-653-20251215-it-xml.xml"
+version: "2026-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/653/20260201/it/xml/fedlex-data-admin-ch-eli-cc-2004-653-20260201-it-xml.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza<br>sulla formazione che porta al bachelor e al master<br>presso il Pol
 
 (Ordinanza sulla formazione al PFL)
 
-del 14 giugno 2004 (Stato 15 dicembre 2025)
+del 14 giugno 2004 (Stato 1° febbraio 2026)
 
 La Direzione del Politecnico federale di Losanna (PFL),
 
@@ -184,17 +184,17 @@ Allegato I
 | Master of Science MSc | Chimica molecolare e biologica Molecular and Biological Chemistry | Chimico (chim. dipl. PF) |
 | Master of Science MSc | Ingegneria chimica e biotecnologie Chemical Engineering and Biotechnology | Ingegnere chimico (ing. chim. dipl. PF) |
 | Bachelor of Science BSc | Matematica Mathematics |  |
-| Master of Science MSc<sup>a</sup> | Matematica Mathematics | Matematico (mat. dipl. PF) |
+| Master of Science MSc <sup>a</sup> | Matematica Mathematics | Matematico (mat. dipl. PF) |
 | Master of Science MSc | Ingegneria matematica Applied Mathematics | Ingegnere matematico (ing. mat. dipl. PF) |
-| Master of Science MSc | Statistica<br>Statistics | Statistico<br>(stat. dipl. PF) |
+| Master of Science MSc | Statistica Statistics | Statistico (stat. dipl. PF) |
 | Master of Science MSc | Scienza e ingegneria computazionali Computational Science and Engineering | Ingegnere in scienza computazionale (ing. sc. comput. dipl. PF) |
 | Bachelor of Science BSc | Fisica Physics |  |
 | Master of Science MSc | Fisica Physics | Fisico (fis. dipl. PF) |
 | Master of Science MSc | Ingegneria fisica Applied Physics | Ingegnere fisico (ing. fis. dipl. PF) |
 | Master of Science MSc PF Losanna – PF Zurigo | Ingegneria nucleare Nuclear Engineering | Ingegnere nucleare (ing. nucl. dipl. PFL-PFZ) |
-| Master of Science MSc | Scienza e ingegneria quantistiche<br>Quantum Science and Engineering | Ingegnere in scienza quantistica<br>(ing. quant. dipl. PF) |
+| Master of Science MSc | Scienza e ingegneria quantistiche Quantum Science and Engineering | Ingegnere in scienza quantistica (ing. quant. dipl. PF) |
 | Bachelor of Science BSc | Ingegneria elettrica e elettronica Electrical and Electronic Engineering |  |
-| Master of Science MSc<sup>b</sup> | Ingegneria elettrica e elettronica Electrical and Electronic Engineering | Ingegnere elettronico (ing. el. dipl. PF) |
+| Master of Science MSc <sup>b</sup> | Ingegneria elettrica e elettronica Electrical and Electronic Engineering | Ingegnere elettronico (ing. el. dipl. PF) |
 | Master of Science MSc | Scienza e tecnologie dell’energia Energy Science and Technology | Ingegnere in energia (ing. ener. dipl. PF) |
 | Bachelor of Science BSc | Ingegneria meccanica Mechanical Engineering |  |
 | Master of Science MSc | Ingegneria meccanica Mechanical Engineering | Ingegnere meccanico (ing. mecc. dipl. PF) |
@@ -205,18 +205,19 @@ Allegato I
 | Master of Science MSc | Scienza e ingegneria dei materiali Materials Science and Engineering | Ingegnere in scienza dei materiali (ing. sc. mat. dipl. PF) |
 | Bachelor of Science BSc | Informatica Computer Science |  |
 | Master of Science MSc | Informatica Computer Science | Ingegnere informatico (ing. inf. dipl. PF) |
-| Master of Science MSc PF Losanna – PF Zurigo | Informatica – Cibersicurezza Computer Science –Cyber Security | Ingegnere in cibersicurezza (ing. cibersic. dipl. PFL‑PFZ) |
+| Master of Science MSc PF Losanna – PF Zurigo | Informatica – Cibersicurezza Computer Science – Cyber Security | Ingegnere in cibersicurezza (ing. cibersic. dipl. PFL‑PFZ) |
 | Bachelor of Science BSc | Sistemi di comunicazione Communication Systems |  |
 | Master of Science MSc | Sistemi di comunicazione Communication Systems | Ingegnere in sistemi di comunicazione (ing. sist. com. dipl. PF) |
 | Master of Science MSc | Data Science | Ingegnere in data science (ing. data sc. dipl. PF) |
 | Bachelor of Science BSc | Ingegneria delle scienze della vita Life Sciences Engineering |  |
 | Master of Science MSc | Ingegneria delle scienze della vita Life Sciences Engineering | Ingegnere in scienze della vita (ing. sc. della vita dipl. PF) |
-| Master of Science MSc | Neuro-X | Ingegnere in neuro-X<br>(neuro-X-ing. dipl. PF) |
+| Master of Science MSc | Neuro-X | Ingegnere in neuro-X (neuro-X-ing. dipl. PF) |
 | Master of Science MSc | Ingegneria finanziaria Financial Engineering | Ingegnere finanziario (ing. fin. dipl. PF) |
 | Master of Science MSc | Gestione, tecnologia e imprenditoria Management, Technology and Entrepreneurship | Ingegnere in gestione, tecnologia e imprenditoria (ing. gest. tecn. imp. dipl. PF) |
-| Master of Science MSc<sup>c</sup> PF Losanna – Università di Losanna – IMD | Gestione sostenibile e tecnologia Sustainable Management and Technology | Ingegnere in gestione sostenibile e tecnologia (ing. manag. sust. dipl. <br>PFL-UNIL-IMD) |
+| Master of Science MSc <sup>c</sup> PF Losanna – Università di Losanna – IMD | Gestione sostenibile e tecnologia Sustainable Management and Technology |  |
 | Master of Science MSc | Informatica umanistica Digital Humanities | Ingegnere in informatica umanistica (ing. inf. uman. dipl. PF) |
-| a Per il master sono richiesti 90 crediti ECTS (per il ciclo master 60 crediti), per gli altri 120 crediti (per il ciclo master 90 crediti) b Master che offre anche un percorso di formazione specialistica in micro e nanotecnologie per sistemi integrati che si conclude con un Master of Science in ingegneria elettrica e elettronica conferito in comune con il Politecnico di Torino e l’Institut polytechnique de Grenoblec Master conferito in comune con l’Università di Losanna e l’International Institute for Management Development, a partire dal 1° settembre 2021 |  |  |
+| Master of Science MSc | Sistemi urbani e ingegneria Urban Systems Science and Engineering | Ingegnere in sistemi urbani (ing. sist. urb. dipl. PF) |
+| <sup>a</sup> Per il master sono richiesti 90 crediti ECTS (per il ciclo master 60 crediti), per gli altri 120 crediti (per il ciclo master 90 crediti) <sup>b</sup> Master che offre anche un percorso di formazione specialistica in micro e nanotecnologie per sistemi integrati che si conclude con un Master of Science in ingegneria elettrica e elettronica conferito in comune con il Politecnico di Torino e l’Institut polytechnique de Grenoble<sup>c</sup> Master conferito in comune con l’Università di Losanna e l’International Institute for Management Development, a partire dal 1° settembre 2021 |  |  |
 
 Allegato II
 

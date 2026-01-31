@@ -4,8 +4,8 @@ sr: "414.132.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/653"
 title: "Ordonnance du 14 juin 2004 sur la formation menant au bachelor et au master de l'École polytechnique fédérale de Lausanne (Ordonnance sur la formation à l'EPFL)"
 lang: "fr"
-version: "2025-12-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/653/20251215/fr/xml/fedlex-data-admin-ch-eli-cc-2004-653-20251215-fr-xml.xml"
+version: "2026-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/653/20260201/fr/xml/fedlex-data-admin-ch-eli-cc-2004-653-20260201-fr-xml.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordonnance<br>sur la formation menant au bachelor et au master de l’École pol
 
 (Ordonnance sur la formation à l’EPFL)
 
-du 14 juin 2004 (État le 15 décembre 2025)
+du 14 juin 2004 (État le 1<sup>er</sup> février 2026)
 
 La Direction de l’École polytechnique fédérale de Lausanne (EPFL),
 
@@ -172,7 +172,7 @@ Annexe I
 
 # Titres et désignations professionnelles
 
-| Bachelor et master | Sections / Domaines | Désignation professionnelle accompagnant le master |
+| Bachelor et master | Sections/Domaines | Désignation professionnelle accompagnant le master |
 |---|---|---|
 | Bachelor of Science BSc | Architecture Architecture |  |
 | Master of Science MSc | Architecture Architecture | Architecte (arch. dipl. EPF) |
@@ -184,7 +184,7 @@ Annexe I
 | Master of Science MSc | Chimie moléculaire et biologique Molecular and Biological Chemistry | Chimiste (chim. dipl. EPF) |
 | Master of Science MSc | Génie chimique et biotechnologie Chemical Engineering and Biotechnology | Ingénieur chimiste (ing. chim. dipl. EPF) |
 | Bachelor of Science BSc | Mathématiques Mathematics |  |
-| Master of Science MSc<sup>a</sup> | Mathématiques Mathematics | Mathématicien (math. dipl. EPF) |
+| Master of Science MSc <sup>a</sup> | Mathématiques Mathematics | Mathématicien (math. dipl. EPF) |
 | Master of Science MSc | Ingénierie mathématique Applied Mathematics | Ingénieur mathématicien (ing. math. dipl. EPF) |
 | Master of Science MSc | Statistiques Statistics | Statisticien (stat. dipl. EPF) |
 | Master of Science MSc | Science et ingénierie computationnelles Computational Science and Engineering | Ingénieur en science computationnelle (ing. sc. comput. dipl. EPF) |
@@ -194,8 +194,8 @@ Annexe I
 | Master of Science MSc EPF Lausanne – ETH Zürich | Génie nucléaire Nuclear Engineering | Ingénieur en génie nucléaire (ing. nucl. dipl. EPF-ETH) |
 | Master of Science MSc | Science et ingénierie quantiques Quantum Science and Engineering | Ingénieur en science quantique (ing. quant. dipl. EPF) |
 | Bachelor of Science BSc | Génie électrique et électronique Electrical and Electronic Engineering |  |
-| Master of Science MSc<sup>b</sup> | Génie électrique et électronique Electrical and Electronic Engineering | Ingénieur électricien (ing. él. dipl. EPF) |
-| Master of Science MSc | Science et technologie de l’énergie Energy Science and Technology | Ingénieur en énergie (ing. ener. dipl. EPF) |
+| Master of Science MSc <sup>b</sup> | Génie électrique et électronique Electrical and Electronic Engineering | Ingénieur électricien (ing. él. dipl. EPF) |
+| Master of Science MSc | Science et technologie de l’énergie Energy Science and Technology | Ingénieur en énergie (ing. éner. dipl. EPF) |
 | Bachelor of Science BSc | Génie mécanique Mechanical Engineering |  |
 | Master of Science MSc | Génie mécanique Mechanical Engineering | Ingénieur mécanicien (ing. méc. dipl. EPF) |
 | Bachelor of Science BSc | Microtechnique Microengineering |  |
@@ -214,9 +214,10 @@ Annexe I
 | Master of Science MSc | Neuro-X | Ingénieur en neuro-X (neuro-X-ing. dipl. EPF) |
 | Master of Science MSc | Ingénierie financière Financial Engineering | Ingénieur en sciences financières (ing. fin. dipl. EPF) |
 | Master of Science MSc | Management, technologie et entrepreneuriat Management, Technology and Entrepreneurship | Ingénieur en management, technologie et entrepreneuriat (ing. manag. techn. entrepr. dipl. EPF) |
-| Master of Science MSc<sup>c</sup> EPF Lausanne – Université de Lausanne – IMD | Management durable et technologie Sustainable Management and Technology | Ingénieur en management durable et technologie (ing. manag. durable dipl. EPF-UNIL-IMD) |
+| Master of Science MSc <sup>c</sup> EPF Lausanne – Université de Lausanne – IMD | Management durable et technologie Sustainable Management and Technology |  |
 | Master of Science MSc | Humanités digitales Digital Humanities | Ingénieur en humanités digitales (ing. hum. digit. dipl. EPF) |
-| a Master comportant 90 crédits ECTS (cycle master à 60 crédits), les autres masters comportant 120 crédits (cycle master à 90 crédits) b Master offrant également une voie de formation spécialisée en Micro- and Nanotechnologies in Integrated Systems, aboutissant à un master of science en Génie électrique et électronique décerné en commun avec le Politecnico di Torino et l’Institut polytechnique de Grenoblec Master décerné en commun avec l’Université de Lausanne et l’International Institute for Management Development, depuis le 1<sup>er</sup> septembre 2021 |  |  |
+| Master of Science MSc | Systèmes urbains et ingénierie Urban Systems Science and Engineering | Ingénieur en systèmes urbains (ing. sys. urb. dipl. EPF) |
+| <sup>a</sup> Master comportant 90 crédits ECTS (cycle master à 60 crédits), les autres masters comportant 120 crédits (cycle master à 90 crédits) <sup>b</sup> Master offrant également une voie de formation spécialisée en Micro- and Nanotechnologies in Integrated Systems, aboutissant à un master of science en Génie électrique et électronique décerné en commun avec le Politecnico di Torino et l’Institut polytechnique de Grenoble<sup>c</sup> Master décerné en commun avec l’Université de Lausanne et l’International Institute for Management Development, depuis le 1<sup>er</sup> septembre 2021 |  |  |
 
 Annexe II
 
