@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2013/786"
 title: "Legge federale del 14 dicembre 2012 sulla promozione della ricerca e dell'innovazione (LPRI)"
 short: "LPRI"
 lang: "it"
-version: "2023-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/786/20230701/it/xml/fedlex-data-admin-ch-eli-cc-2013-786-20230701-it-xml-13.xml"
+version: "2026-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/786/20260201/it/xml/fedlex-data-admin-ch-eli-cc-2013-786-20260201-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Legge federale<br>sulla promozione della ricerca e dell’innovazione
 
 (LPRI)
 
-del 14 dicembre 2012 (Stato 1° luglio 2023)
+del 14 dicembre 2012 (Stato 1° febbraio 2026)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -210,7 +210,9 @@ Impiegano i sussidi accordati loro dalla Confederazione segnatamente per i segue
 
 <sup>6</sup> Possono sostenere collezioni di dati, sistemi di documentazione, riviste scientifiche, pubblicazioni o strutture analoghe che costituiscono infrastrutture di ricerca utili allo sviluppo di settori scientifici in Svizzera e non rientrano nell’ambito di competenza del FNS o dei centri di ricerca universitari o non sono sostenuti direttamente dalla Confederazione.
 
-<sup>7</sup> La SEFRI conclude periodicamente con le Accademie svizzere delle scienze una convenzione sulle prestazioni fondata sui decreti di finanziamento dell’Assemblea federale. In tale convenzione può incaricare le stesse Accademie e le singole istituzioni di cui all’articolo 4 lettera a numero 2 di effettuare valutazioni, svolgere progetti scientifici, gestire strutture di cui al capoverso 6 e svolgere altri compiti speciali nell’ambito dei compiti e delle competenze di cui ai capoversi 2–6.[^19]
+<sup>6bis</sup> Per garantire la continuità delle loro attività di promozione della ricerca, le Accademie svizzere delle scienze possono impiegare una parte dei sussidi della Confederazione per costituire un capitale proprio sotto forma di riserve. Nel rispettivo anno contabile l’ammontare delle riserve non può eccedere il 10 per cento del sussidio federale annuo.[^19]
+
+<sup>7</sup> La SEFRI conclude periodicamente con le Accademie svizzere delle scienze una convenzione sulle prestazioni fondata sui decreti di finanziamento dell’Assemblea federale. In tale convenzione può incaricare le stesse Accademie e le singole istituzioni di cui all’articolo 4 lettera a numero 2 di effettuare valutazioni, svolgere progetti scientifici, gestire strutture di cui al capoverso 6 e svolgere altri compiti speciali nell’ambito dei compiti e delle competenze di cui ai capoversi 2–6.[^20]
 
 ###### Art. 12 Integrità scientifica e buona prassi scientifica; sanzioni
 
@@ -229,11 +231,11 @@ Nei loro regolamenti prevedono sanzioni di diritto amministrativo per le violazi
 
 <sup>4</sup> Le istituzioni di promozione della ricerca possono informare delle violazioni e delle sanzioni l’istituzione datrice di lavoro.
 
-<sup>5</sup> I reati di cui agli articoli 37 e 38 della legge del 5 ottobre 1990[^20] sui sussidi commessi nell’ambito della promozione della ricerca sono perseguiti dalla SEFRI conformemente alle disposizioni della legge federale del 22 marzo 1974[^21] sul diritto penale amministrativo.
+<sup>5</sup> I reati di cui agli articoli 37 e 38 della legge del 5 ottobre 1990[^21] sui sussidi commessi nell’ambito della promozione della ricerca sono perseguiti dalla SEFRI conformemente alle disposizioni della legge federale del 22 marzo 1974[^22] sul diritto penale amministrativo.
 
 ###### Art. 13 Procedura e tutela giurisdizionale
 
-<sup>1</sup> Le istituzioni di promozione della ricerca disciplinano la procedura di concessione dei loro sussidi. Tale procedura deve essere conforme ai requisiti di cui agli articoli 10 e 26–38 della legge federale del 20 dicembre 1968[^22] sulla procedura amministrativa (PA).
+<sup>1</sup> Le istituzioni di promozione della ricerca disciplinano la procedura di concessione dei loro sussidi. Tale procedura deve essere conforme ai requisiti di cui agli articoli 10 e 26–38 della legge federale del 20 dicembre 1968[^23] sulla procedura amministrativa (PA).
 
 <sup>2</sup> In caso di procedura di promozione transfrontaliera, l’articolo 11*b* PA si applica alla notificazione di decisioni a richiedenti all’estero.
 
@@ -289,7 +291,7 @@ Il sussidio federale ammonta:
 
 ###### Art. 16 Ricerca del settore pubblico
 
-<sup>1</sup> La ricerca del settore pubblico è la ricerca che l’Amministrazione federale avvia e dei cui risultati necessita per l’adempimento dei suoi compiti.[^23]
+<sup>1</sup> La ricerca del settore pubblico è la ricerca che l’Amministrazione federale avvia e dei cui risultati necessita per l’adempimento dei suoi compiti.[^24]
 
 <sup>2</sup>
 
@@ -298,15 +300,15 @@ La ricerca del settore pubblico può contemplare i provvedimenti seguenti:
 - a. il conferimento di mandati di ricerca (ricerca su commissione);
 - b. l’esercizio di centri federali di ricerca;
 - c. la realizzazione di propri programmi di ricerca, segnatamente in collaborazione con centri di ricerca universitari, istituzioni di promozione della ricerca, Innosuisse o altre organizzazioni di promozione;
-- d. la concessione di sussidi a centri di ricerca universitari per la realizzazione di programmi di ricerca.[^24]
+- d. la concessione di sussidi a centri di ricerca universitari per la realizzazione di programmi di ricerca.[^25]
 
-<sup>3</sup> Le istituzioni di ricerca del settore pubblico che non sono centri federali di ricerca, ma che, in aggiunta ai provvedimenti di cui al capoverso 2, devono svolgere propri progetti di ricerca per adempiere i loro compiti in modo appropriato, possono presentare domanda a Innosuisse e ad altre organizzazioni di promozione nazionali e internazionali per ottenere mezzi finanziari di terzi o per partecipare a programmi di tali organizzazioni.[^25]
+<sup>3</sup> Le istituzioni di ricerca del settore pubblico che non sono centri federali di ricerca, ma che, in aggiunta ai provvedimenti di cui al capoverso 2, devono svolgere propri progetti di ricerca per adempiere i loro compiti in modo appropriato, possono presentare domanda a Innosuisse e ad altre organizzazioni di promozione nazionali e internazionali per ottenere mezzi finanziari di terzi o per partecipare a programmi di tali organizzazioni.[^26]
 
 <sup>4</sup> La ricerca del settore pubblico si attiene ai principi di cui all’articolo 6 capoversi 1 lettere a e c, 3 e 4.
 
 <sup>5</sup> I Dipartimenti sono competenti per la ricerca del settore pubblico nei rispettivi settori di attività.
 
-<sup>6</sup> Nell’ambito dei provvedimenti di cui al capoverso 2 lettere c e d, le competenti unità amministrative versano sussidi volti a compensare i costi indiretti di ricerca («overhead»). Il Consiglio federale disciplina i principi del calcolo dei sussidi.[^26]
+<sup>6</sup> Nell’ambito dei provvedimenti di cui al capoverso 2 lettere c e d, le competenti unità amministrative versano sussidi volti a compensare i costi indiretti di ricerca («overhead»). Il Consiglio federale disciplina i principi del calcolo dei sussidi.[^27]
 
 <sup>7</sup> Le disposizioni sul finanziamento di cui alla sezione 8 non si applicano alla ricerca del settore pubblico.
 
@@ -322,7 +324,7 @@ La ricerca del settore pubblico può contemplare i provvedimenti seguenti:
 
 <sup>5</sup> Se i provvedimenti di cui ai capoversi 1 e 2 interessano i loro compiti, gli altri organi di ricerca, la Conferenza svizzera delle scuole universitarie o il Consiglio dei PF devono essere previamente sentiti.
 
-<sup>6</sup> I centri federali di ricerca possono presentare domanda a Innosuisse e ad altre organizzazioni di promozione nazionali e internazionali per ottenere mezzi finanziari di terzi o per partecipare a programmi di tali organizzazioni.[^27]
+<sup>6</sup> I centri federali di ricerca possono presentare domanda a Innosuisse e ad altre organizzazioni di promozione nazionali e internazionali per ottenere mezzi finanziari di terzi o per partecipare a programmi di tali organizzazioni.[^28]
 
 ## Sezione 4: Promozione dell’innovazione
 
@@ -334,11 +336,11 @@ La ricerca del settore pubblico può contemplare i provvedimenti seguenti:
 
 La Confederazione può inoltre sostenere:
 
-- a.[^28] provvedimenti per sviluppare e rafforzare l’imprenditorialità fondata sulla scienza;
+- a.[^29] provvedimenti per sviluppare e rafforzare l’imprenditorialità fondata sulla scienza;
 - b. provvedimenti in favore della costituzione e dello sviluppo di imprese la cui attività è fondata sulla scienza;
-- b<sup>bis</sup>.[^29] provvedimenti per promuovere persone altamente qualificate nel settore dell’innovazione;
+- b<sup>bis</sup>.[^30] provvedimenti per promuovere persone altamente qualificate nel settore dell’innovazione;
 - c. la valorizzazione del sapere e il trasferimento di sapere e tecnologie tra le scuole universitarie, l’economia e la società;
-- d.[^30] l’attività di informazione sulle possibilità di promozione a livello nazionale e internazionale.
+- d.[^31] l’attività di informazione sulle possibilità di promozione a livello nazionale e internazionale.
 
 <sup>3</sup> Elabora le basi per la promozione dell’innovazione.
 
@@ -346,18 +348,18 @@ La Confederazione può inoltre sostenere:
 
 ###### Art. 19 Promozione di progetti d’innovazione
 
-<sup>1</sup> Quale organo della Confederazione incaricato di promuovere l’innovazione fondata sulla scienza secondo la legge del 17 giugno 2016[^31] su Innosuisse, Innosuisse può promuovere progetti d’innovazione condotti da centri di ricerca universitari o da centri di ricerca extrauniversitari a scopo non lucrativo (partner di ricerca) insieme a partner pubblici o privati che provvedono alla loro valorizzazione (partner attuatori).[^32]
+<sup>1</sup> Quale organo della Confederazione incaricato di promuovere l’innovazione fondata sulla scienza secondo la legge del 17 giugno 2016[^32] su Innosuisse, Innosuisse può promuovere progetti d’innovazione condotti da centri di ricerca universitari o da centri di ricerca extrauniversitari a scopo non lucrativo (partner di ricerca) insieme a partner pubblici o privati che provvedono alla loro valorizzazione (partner attuatori).[^33]
 
-<sup>1bis</sup> Il sussidio di Innosuisse serve a coprire i costi diretti di progetto dei partner di ricerca. Nella sua ordinanza sui sussidi Innosuisse può prevedere di concedere sussidi anche ai partner attuatori se ciò è necessario per la cooperazione internazionale nel settore dell’innovazione fondata sulla scienza.[^33]
+<sup>1bis</sup> Il sussidio di Innosuisse serve a coprire i costi diretti di progetto dei partner di ricerca. Nella sua ordinanza sui sussidi Innosuisse può prevedere di concedere sussidi anche ai partner attuatori se ciò è necessario per la cooperazione internazionale nel settore dell’innovazione fondata sulla scienza.[^34]
 
 <sup>2</sup>
 
 I sussidi sono accordati soltanto se sono adempiute le seguenti condizioni:
 
-- a.[^34] ...
+- a.[^35] ...
 - b. i risultati della ricerca potranno presumibilmente essere sfruttati a favore dell’economia e della società;
 - c. il progetto non può verosimilmente essere realizzato senza il sostegno della Confederazione;
-- d.[^35] i partner attuatori partecipano al progetto con prestazioni proprie o con prestazioni a favore dei partner di ricerca nella misura del 40–60 per cento dei costi diretti complessivi del progetto;
+- d.[^36] i partner attuatori partecipano al progetto con prestazioni proprie o con prestazioni a favore dei partner di ricerca nella misura del 40–60 per cento dei costi diretti complessivi del progetto;
 - e. il progetto contribuisce alla formazione orientata alla pratica delle nuove leve scientifiche.
 
 <sup>2bis</sup>
@@ -367,28 +369,28 @@ In singoli casi Innosuisse può esigere dal partner attuatore una partecipazione
 - a. il progetto presenta rischi di realizzazione superiori alla media e nel contempo un potenziale di successo economico superiore alla media o di utilità sociale elevato;
 - b. dai risultati attesi possono potenzialmente trarre beneficio non soltanto il partner attuatore ma anche un’ampia cerchia di utenti non coinvolti nel progetto;
 - c. al momento della concessione del sussidio il partner attuatore non è finanziariamente in grado di partecipare al progetto nella misura richiesta, ma presenta un potenziale di successo superiore alla media per la realizzazione dei risultati del progetto;
-- d. il progetto si svolge nell’ambito di un programma speciale di durata limitata di cui all’articolo 7 capoverso 3.[^36]
+- d. il progetto si svolge nell’ambito di un programma speciale di durata limitata di cui all’articolo 7 capoverso 3.[^37]
 
 <sup>2ter</sup>
 
 In singoli casi può esigere dal partner attuatore una partecipazione superiore al 60 per cento se è adempiuta una delle seguenti condizioni:
 
 - a. il progetto presenta rischi di realizzazione bassi e nel contempo un potenziale di successo economico superiore alla media per il partner attuatore;
-- b. la capacità economica del partner attuatore o le caratteristiche del progetto giustificano una partecipazione più elevata, in particolare se il partner attuatore non finanzia interamente la sua partecipazione perché riceve altri contributi finanziari.[^37]
+- b. la capacità economica del partner attuatore o le caratteristiche del progetto giustificano una partecipazione più elevata, in particolare se il partner attuatore non finanzia interamente la sua partecipazione perché riceve altri contributi finanziari.[^38]
 
-<sup>3</sup> Può promuovere progetti d’innovazione realizzati da partner di ricerca senza partner attuatori qualora presentino un potenziale innovativo importante ma non ancora sufficientemente definito.[^38]
+<sup>3</sup> Può promuovere progetti d’innovazione realizzati da partner di ricerca senza partner attuatori qualora presentino un potenziale innovativo importante ma non ancora sufficientemente definito.[^39]
 
-<sup>3bis</sup> Può promuovere progetti d’innovazione di giovani imprese se i lavori di progetto sono necessari per preparare il loro primo ingresso sul mercato. Il sussidio di Innosuisse serve a coprire parzialmente o interamente sia i costi diretti di progetto a carico delle giovani imprese sia i costi per prestazioni di terzi. Innosuisse stabilisce nella sua ordinanza sui sussidi i criteri per determinare l’importo delle prestazioni proprie delle giovani imprese. A tal fine tiene conto in particolare dei criteri di cui ai capoversi 2<sup>bis</sup> e 2<sup>ter</sup>.[^39]
+<sup>3bis</sup> Può promuovere progetti d’innovazione di giovani imprese se i lavori di progetto sono necessari per preparare il loro primo ingresso sul mercato. Il sussidio di Innosuisse serve a coprire parzialmente o interamente sia i costi diretti di progetto a carico delle giovani imprese sia i costi per prestazioni di terzi. Innosuisse stabilisce nella sua ordinanza sui sussidi i criteri per determinare l’importo delle prestazioni proprie delle giovani imprese. A tal fine tiene conto in particolare dei criteri di cui ai capoversi 2<sup>bis</sup> e 2<sup>ter</sup>.[^40]
 
-<sup>3ter</sup> Qualora alle imprese svizzere sia precluso l’accesso alle offerte di promozione della Commissione europea destinate a progetti individuali, Innosuisse può promuovere i progetti d’innovazione di giovani imprese e di piccole e medie imprese che presentano un potenziale d’innovazione importante, allo scopo di assicurare una commercializzazione rapida ed efficace e una crescita corrispondente. Il sussidio di Innosuisse serve a coprire parzialmente o interamente sia i costi diretti di progetto a carico dell’impresa stessa sia i costi per prestazioni di terzi. Innosuisse stabilisce nella sua ordinanza sui sussidi i criteri per la promozione e i criteri per determinare l’importo delle prestazioni proprie delle imprese.[^40]
+<sup>3ter</sup> Qualora alle imprese svizzere sia precluso l’accesso alle offerte di promozione della Commissione europea destinate a progetti individuali, Innosuisse può promuovere i progetti d’innovazione di giovani imprese e di piccole e medie imprese che presentano un potenziale d’innovazione importante, allo scopo di assicurare una commercializzazione rapida ed efficace e una crescita corrispondente. Il sussidio di Innosuisse serve a coprire parzialmente o interamente sia i costi diretti di progetto a carico dell’impresa stessa sia i costi per prestazioni di terzi. Innosuisse stabilisce nella sua ordinanza sui sussidi i criteri per la promozione e i criteri per determinare l’importo delle prestazioni proprie delle imprese.[^41]
 
 <sup>4</sup> Essa può inoltre prevedere strumenti di partecipazione ai costi degli esami volti a valutare il potenziale di sfruttamento dei progetti delle imprese.
 
-<sup>5</sup> Promuove in particolare i progetti di cui ai capoversi 1, 3, 3<sup>bis</sup>, 3<sup>ter</sup> e 4 che contribuiscono a un uso sostenibile delle risorse.[^41]
+<sup>5</sup> Promuove in particolare i progetti di cui ai capoversi 1, 3, 3<sup>bis</sup>, 3<sup>ter</sup> e 4 che contribuiscono a un uso sostenibile delle risorse.[^42]
 
 <sup>6</sup> I progetti promossi devono rispettare i principi dell’integrità scientifica e della buona prassi scientifica. In caso di violazione di tali principi, si applicano le sanzioni e l’obbligo d’informare di cui all’articolo 12 capoversi 2–4.
 
-###### Art. 20[^42] Promozione dell’imprenditorialità fondata sulla scienza
+###### Art. 20[^43] Promozione dell’imprenditorialità fondata sulla scienza
 
 <sup>1</sup> Innosuisse può sostenere lo sviluppo e il rafforzamento dell’imprenditorialità fondata sulla scienza mediante provvedimenti di formazione e di sensibilizzazione nonché offerte di informazione e di consulenza per le persone che intendono costituire o hanno costituito un’impresa, intendono acquisirne una o vogliono riorientare la propria impresa.
 
@@ -403,7 +405,7 @@ Può sostenere la costituzione e lo sviluppo di imprese la cui attività è fond
 
 <sup>3</sup> Definisce i fornitori di prestazioni per i provvedimenti di cui al capoverso 2 lettera a mediante una procedura di selezione e tiene un elenco accessibile al pubblico dei fornitori selezionati.
 
-###### Art. 20a[^43] Promozione di persone altamente qualificate
+###### Art. 20a[^44] Promozione di persone altamente qualificate
 
 <sup>1</sup> Innosuisse può sostenere persone altamente qualificate provenienti da centri di ricerca universitari e da centri di ricerca extrauniversitari a scopo non lucrativo nonché da piccole e medie imprese nell’acquisire competenze nel settore dell’innovazione.
 
@@ -419,7 +421,7 @@ A tal fine può concedere sussidi affinché queste persone abbiano la possibilit
 
 <sup>4</sup> I sussidi sono accordati soltanto se l’obiettivo di promozione non può essere raggiunto nell’ambito di un progetto d’innovazione di cui all’articolo 19 o di un provvedimento di cui all’articolo 20 capoverso 1 o 2.
 
-###### Art. 21[^44] Promozione del trasferimento di sapere e di tecnologie e della trasmissione delle informazioni
+###### Art. 21[^45] Promozione del trasferimento di sapere e di tecnologie e della trasmissione delle informazioni
 
 <sup>1</sup>
 
@@ -434,7 +436,7 @@ Innosuisse può sostenere la valorizzazione del sapere e il trasferimento di sap
 
 <sup>3</sup> Nel suo ambito di competenza può promuovere l’informazione sulle possibilità di promozione a livello nazionale e internazionale e sulla presentazione di domande di sussidio, in particolare mediante sussidi a terzi che propongono tali offerte di informazione.
 
-###### Art. 22[^45] Cooperazione internazionale nel settore dell’innovazione
+###### Art. 22[^46] Cooperazione internazionale nel settore dell’innovazione
 
 <sup>1</sup> Innosuisse può promuovere la cooperazione internazionale nel settore dell’innovazione fondata sulla scienza.
 
@@ -442,27 +444,27 @@ Innosuisse può sostenere la valorizzazione del sapere e il trasferimento di sap
 
 <sup>3</sup> Può partecipare ad attività di promozione ai sensi dell’articolo 28 capoverso 2 lettera c.
 
-###### Art. 22a[^46] Cooperazione con altri organi di ricerca
+###### Art. 22a[^47] Cooperazione con altri organi di ricerca
 
 <sup>1</sup> Nell’ambito dei suoi strumenti di cui agli articoli 19–21 Innosuisse può attuare provvedimenti di promozione comuni con altri organi di ricerca.
 
 <sup>2</sup> Le parti interessate disciplinano in regolamenti comuni le modalità di attuazione e le condizioni di promozione.
 
-###### Art. 23[^47] Compensazione dei costi indiretti di ricerca
+###### Art. 23[^48] Compensazione dei costi indiretti di ricerca
 
 <sup>1</sup> Nell’ambito delle sue attività di promozione, Innosuisse accorda ai centri di ricerca universitari e ai centri di ricerca extrauniversitari a scopo non lucrativo sussidi volti a compensare i costi indiretti di ricerca («overhead»).
 
-<sup>1bis</sup> Se per i centri di competenza per la tecnologia sostenuti dalla Confederazione (art. 15 cpv. 3 lett. c) si prevede di fissare un’aliquota massima di sussidio più elevata rispetto a quella per gli altri centri di ricerca universitari e per i centri di ricerca extrauniversitari a scopo non lucrativo, il Consiglio federale presenta al Parlamento una proposta in tal senso con il limite di spesa di cui all’articolo 36 lettera c.[^48]
+<sup>1bis</sup> Se per i centri di competenza per la tecnologia sostenuti dalla Confederazione (art. 15 cpv. 3 lett. c) si prevede di fissare un’aliquota massima di sussidio più elevata rispetto a quella per gli altri centri di ricerca universitari e per i centri di ricerca extrauniversitari a scopo non lucrativo, il Consiglio federale presenta al Parlamento una proposta in tal senso con il limite di spesa di cui all’articolo 36 lettera c.[^49]
 
-<sup>2</sup> Per il resto il Consiglio federale disciplina i principi del calcolo dei sussidi.[^49]
+<sup>2</sup> Per il resto il Consiglio federale disciplina i principi del calcolo dei sussidi.[^50]
 
-###### Art. 24[^50] Applicabilità della legge sui sussidi
+###### Art. 24[^51] Applicabilità della legge sui sussidi
 
-Alla promozione dell’innovazione da parte di Innosuisse si applicano le disposizioni della legge del 5 ottobre 1990[^51] sui sussidi.
+Alla promozione dell’innovazione da parte di Innosuisse si applicano le disposizioni della legge del 5 ottobre 1990[^52] sui sussidi.
 
 ###### Art. 25 Perseguimento penale
 
-I reati di cui agli articoli 37 e 38 della legge del 5 ottobre 1990[^52] sui sussidi commessi nell’ambito della promozione dell’innovazione sono perseguiti dal DEFR conformemente alle disposizioni della legge federale del 22 marzo 1974[^53] sul diritto penale amministrativo.
+I reati di cui agli articoli 37 e 38 della legge del 5 ottobre 1990[^53] sui sussidi commessi nell’ambito della promozione dell’innovazione sono perseguiti dal DEFR conformemente alle disposizioni della legge federale del 22 marzo 1974[^54] sul diritto penale amministrativo.
 
 ## Sezione 5: Condizioni supplementari per la promozione: competenza del Consiglio federale
 
@@ -520,19 +522,19 @@ Nell’ambito degli obiettivi superiori della politica internazionale nel settor
 Nei limiti dei crediti stanziati, il Consiglio federale può accordare i sussidi qui appresso e prevedere i seguenti provvedimenti:
 
 - a. sussidi a programmi e progetti di ricerca e tecnologici che permettono o facilitano la partecipazione svizzera a esperimenti e progetti di organizzazioni e programmi internazionali, come pure l’utilizzazione da parte svizzera di strutture di ricerca internazionali;
-- b.[^54]
+- b.[^55]
   sussidi alle seguenti istituzioni per permettere o facilitare la partecipazione svizzera a esperimenti e progetti di organizzazioni o programmi internazionali:
   - 1. centri di ricerca universitari,
   - 2. centri di ricerca extrauniversitari a scopo non lucrativo,
   - 3. altre istituzioni a scopo non lucrativo che svolgono attività di ricerca in un settore specifico o che partecipano ad attività di ricerca;
-- c.[^55] sussidi alle istituzioni di cui alla lettera b per la cooperazione bilaterale o multilaterale nel settore della ricerca o per attività di ricerca specifiche all’estero condotte al di fuori di programmi e organizzazioni internazionali; il Consiglio federale può esigere che le istituzioni beneficiarie forniscano adeguate prestazioni nell’interesse della politica internazionale della Svizzera in materia di ricerca e innovazione;
-- d.[^56] sussidi a imprese svizzere per l’elaborazione di proposte di progetti per la partecipazione ai programmi quadro di ricerca dell’Unione europea;
-- e.[^57] sussidi a imprese svizzere per promuovere la loro partecipazione a programmi quadro di ricerca dell’Unione europea, nonché a iniziative e programmi cofinanziati da tali programmi quadro, per quanto la partecipazione presupponga che le imprese ricevano un sussidio statale;
-- f.[^58]
+- c.[^56] sussidi alle istituzioni di cui alla lettera b per la cooperazione bilaterale o multilaterale nel settore della ricerca o per attività di ricerca specifiche all’estero condotte al di fuori di programmi e organizzazioni internazionali; il Consiglio federale può esigere che le istituzioni beneficiarie forniscano adeguate prestazioni nell’interesse della politica internazionale della Svizzera in materia di ricerca e innovazione;
+- d.[^57] sussidi a imprese svizzere per l’elaborazione di proposte di progetti per la partecipazione ai programmi quadro di ricerca dell’Unione europea;
+- e.[^58] sussidi a imprese svizzere per promuovere la loro partecipazione a programmi quadro di ricerca dell’Unione europea, nonché a iniziative e programmi cofinanziati da tali programmi quadro, per quanto la partecipazione presupponga che le imprese ricevano un sussidio statale;
+- f.[^59]
   sussidi a istituzioni e organizzazioni a scopo non lucrativo per le seguenti attività, nella misura in cui non vengono svolte direttamente dalla Confederazione:
   - 1. informazione delle cerchie interessate in Svizzera su attività e programmi di cooperazione scientifica internazionale nel settore della ricerca e dell’innovazione,
-  - 2. consulenza e supporto alle cerchie interessate in Svizzera nell’elaborazione e nella presentazione di domande concernenti programmi e progetti internazionali nel settore della ricerca e dell’innovazione.
-- g.[^59] …
+  - 2. consulenza e supporto alle cerchie interessate in Svizzera nell’elaborazione e nella presentazione di domande concernenti programmi e progetti internazionali nel settore della ricerca e dell’innovazione;
+- g.[^60] ...
 
 <sup>2</sup> Il Consiglio federale disciplina il calcolo dei sussidi e la procedura.
 
@@ -558,7 +560,7 @@ Nei trattati può anche stipulare accordi concernenti:
 - c. la protezione e l’attribuzione della proprietà intellettuale generata o necessaria nell’ambito della cooperazione scientifica;
 - d. la partecipazione della Confederazione a persone giuridiche di diritto pubblico o privato;
 - e. l’adesione a organizzazioni internazionali;
-- e<sup>bis</sup>.[^60] l’adesione a infrastrutture di ricerca internazionali con sede all’estero rette dal regolamento (CE) n. 723/2009[^61];
+- e<sup>bis</sup>.[^61] l’adesione a infrastrutture di ricerca internazionali con sede all’estero rette dal regolamento (CE) n. 723/2009[^62];
 - f. le attività di controllo svolte da rappresentanti di Paesi terzi e da organizzazioni internazionali in centri di ricerca universitari e in altre istituzioni di ricerca private o pubbliche in Svizzera.
 
 <sup>3</sup> Se i trattati di cui al capoverso 1 interessano i loro compiti, gli organi di ricerca, la Conferenza svizzera delle scuole universitarie e il settore dei PF devono essere previamente sentiti.
@@ -590,7 +592,7 @@ La Confederazione può sostenere il parco svizzero dell’innovazione mediante:
 - c. la cessione di fondi adeguati della Confederazione in diritto di superficie con rinuncia limitata nel tempo agli interessi sul diritto di superficie;
 - d. l’acquisto di fondi appartenenti a terzi;
 - e. una combinazione dei provvedimenti di cui alle lettere a–d;
-- f.[^62] altre misure indispensabili al successo dei parchi dell’innovazione che non possono essere realizzate attraverso la promozione ordinaria di cui all’articolo 7 capoverso 1, in particolare prestiti senza interessi limitati nel tempo, altre modalità di finanziamento appropriate o sussidi per le spese d’esercizio dell’istituzione responsabile di cui al capoverso 2 lettera b.
+- f.[^63] altre misure indispensabili al successo dei parchi dell’innovazione che non possono essere realizzate attraverso la promozione ordinaria di cui all’articolo 7 capoverso 1, in particolare prestiti senza interessi limitati nel tempo, altre modalità di finanziamento appropriate o sussidi per le spese d’esercizio dell’istituzione responsabile di cui al capoverso 2 lettera b.
 
 <sup>2</sup>
 
@@ -638,9 +640,9 @@ L’Assemblea federale stabilisce per un periodo pluriennale, mediante decreto f
 
 - a. il limite di spesa per le istituzioni di promozione della ricerca;
 - b. il limite di spesa per i sussidi destinati alle strutture di ricerca d’importanza nazionale;
-- c.[^63] il limite di spesa per la promozione dell’innovazione da parte di Innosuisse;
+- c.[^64] il limite di spesa per la promozione dell’innovazione da parte di Innosuisse;
 - d. i crediti d’impegno per i sussidi nell’ambito della cooperazione internazionale nel settore della ricerca e dell’innovazione;
-- e.[^64] il limite di spesa per le spese d’esercizio dell’istituzione responsabile del parco svizzero dell’innovazione secondo l’articolo 33 capoverso 2 lettera b.
+- e.[^65] il limite di spesa per le spese d’esercizio dell’istituzione responsabile del parco svizzero dell’innovazione secondo l’articolo 33 capoverso 2 lettera b.
 
 ###### Art. 37 Liberazione e versamento dei mezzi finanziari
 
@@ -648,7 +650,7 @@ L’Assemblea federale stabilisce per un periodo pluriennale, mediante decreto f
 
 <sup>2</sup> I sussidi federali destinati alle strutture di ricerca d’importanza nazionale (art. 15) sono liberati conformemente a quanto disposto nelle relative decisioni e nelle convenzioni sulle prestazioni.
 
-<sup>3</sup> I sussidi federali liberati sono versati conformemente all’articolo 23 della legge del 5 ottobre 1990[^65] sui sussidi.
+<sup>3</sup> I sussidi federali liberati sono versati conformemente all’articolo 23 della legge del 5 ottobre 1990[^66] sui sussidi.
 
 <sup>4</sup>
 
@@ -663,9 +665,9 @@ I sussidi federali destinati alla cooperazione internazionale sono liberati e ve
 
 <sup>1</sup> Le istituzioni di promozione della ricerca esigono la restituzione dei mezzi da loro accordati se sono stati versati a torto o se il beneficiario, nonostante diffida, disattende gli obblighi imposti.
 
-<sup>2</sup> Il diritto alla restituzione si prescrive in tre anni dal momento in cui il finanziatore ne ha avuto conoscenza, ma in ogni caso in dieci anni dal momento in cui è sorto.[^66]
+<sup>2</sup> Il diritto alla restituzione si prescrive in tre anni dal momento in cui il finanziatore ne ha avuto conoscenza, ma in ogni caso in dieci anni dal momento in cui è sorto.[^67]
 
-<sup>2bis</sup> Se il fatto da cui deriva il diritto alla restituzione commesso dal beneficiario costituisce un fatto punibile, tale diritto si prescrive al più presto alla scadenza del termine di prescrizione dell’azione penale. Se la prescrizione dell’azione penale si estingue a seguito di una sentenza penale di prima istanza, esso si prescrive al più presto in tre anni dalla comunicazione della sentenza.[^67]
+<sup>2bis</sup> Se il fatto da cui deriva il diritto alla restituzione commesso dal beneficiario costituisce un fatto punibile, tale diritto si prescrive al più presto alla scadenza del termine di prescrizione dell’azione penale. Se la prescrizione dell’azione penale si estingue a seguito di una sentenza penale di prima istanza, esso si prescrive al più presto in tre anni dalla comunicazione della sentenza.[^68]
 
 <sup>3</sup> Le istituzioni di promozione della ricerca impiegano i mezzi restituiti per i compiti loro conferiti dalla Confederazione. Riferiscono in merito nei loro rapporti annuali.
 
@@ -690,7 +692,7 @@ Se i risultati della ricerca finanziata in tutto o in parte dalla Confederazione
 
 <sup>2</sup> Gli organi di ricerca coordinano le attività tra di loro informandosi reciprocamente e tempestivamente.
 
-<sup>3</sup> Le istituzioni di promozione della ricerca, Innosuisse[^68] e l’Amministrazione federale, per quanto svolga compiti di promozione della ricerca o dell’innovazione, coordinano le loro attività armonizzando i provvedimenti di promozione e collaborando nell’ambito delle rispettive attività di promozione. Nei loro sforzi di coordinamento, tengono conto delle esigenze dell’insegnamento, della ricerca svolta senza l’aiuto della Confederazione, della ricerca condotta all’estero e del coordinamento secondo la LPSU[^69].
+<sup>3</sup> Le istituzioni di promozione della ricerca, Innosuisse[^69] e l’Amministrazione federale, per quanto svolga compiti di promozione della ricerca o dell’innovazione, coordinano le loro attività armonizzando i provvedimenti di promozione e collaborando nell’ambito delle rispettive attività di promozione. Nei loro sforzi di coordinamento, tengono conto delle esigenze dell’insegnamento, della ricerca svolta senza l’aiuto della Confederazione, della ricerca condotta all’estero e del coordinamento secondo la LPSU[^70].
 
 ## Sezione 2: Coordinamento da parte del Consiglio federale
 
@@ -747,7 +749,7 @@ Gli strumenti di pianificazione della politica della ricerca e dell’innovazion
 
 <sup>1</sup> Il DEFR incarica commissioni composte di esperti nazionali o internazionali di verificare periodicamente la politica svizzera di promozione della ricerca e dell’innovazione o parti di essa.
 
-<sup>2</sup> Chiede al Consiglio svizzero della scienza[^70] un parere sui risultati.
+<sup>2</sup> Chiede al Consiglio svizzero della scienza[^71] un parere sui risultati.
 
 <sup>3</sup> In casi specifici può incaricare il Consiglio svizzero della scienza di effettuare o di coordinare le verifiche di cui al capoverso 1.
 
@@ -776,9 +778,9 @@ Devono elaborare programmi pluriennali:
 - c. le strutture di ricerca d’importanza nazionale sostenute secondo la presente legge;
 - d. i servizi dell’Amministrazione federale designati dal Consiglio federale.
 
-<sup>2</sup> Le scuole universitarie che ricevono sussidi secondo il capitolo 8 della LPSU[^71] forniscono le informazioni necessarie sulle loro ricerche nell’ambito della procedura prevista dalla LPSU.
+<sup>2</sup> Le scuole universitarie che ricevono sussidi secondo il capitolo 8 della LPSU[^72] forniscono le informazioni necessarie sulle loro ricerche nell’ambito della procedura prevista dalla LPSU.
 
-<sup>3</sup> I due PF e i centri di ricerca del settore dei PF forniscono le informazioni necessarie sulle loro ricerche nell’ambito della procedura prevista dalla legge del 4 ottobre 1991[^72] sui PF.
+<sup>3</sup> I due PF e i centri di ricerca del settore dei PF forniscono le informazioni necessarie sulle loro ricerche nell’ambito della procedura prevista dalla legge del 4 ottobre 1991[^73] sui PF.
 
 ###### Art. 47 Procedura
 
@@ -838,7 +840,7 @@ Le istituzioni di promozione della ricerca, Innosuisse e l’Amministrazione fed
 
 <sup>1</sup> Il Consiglio federale dispone le rilevazioni statistiche necessarie all’applicazione della presente legge.
 
-<sup>2</sup> Sente dapprima gli organi di ricerca interessati e, se le rilevazioni concernono i beneficiari dei sussidi secondo la LPSU[^73] o la legge del 4 ottobre 1991[^74] sui PF, la Conferenza svizzera delle scuole universitarie o il Consiglio dei PF.
+<sup>2</sup> Sente dapprima gli organi di ricerca interessati e, se le rilevazioni concernono i beneficiari dei sussidi secondo la LPSU[^74] o la legge del 4 ottobre 1991[^75] sui PF, la Conferenza svizzera delle scuole universitarie o il Consiglio dei PF.
 
 <sup>3</sup> Nei limiti previsti dall’articolo 50, assicura l’informazione sui progetti di ricerca e d’innovazione dell’Amministrazione federale e del settore dei PF.
 
@@ -848,7 +850,7 @@ Le istituzioni di promozione della ricerca, Innosuisse e l’Amministrazione fed
 
 ###### Art. 54 Compiti
 
-<sup>1</sup> Il Consiglio svizzero della scienza (CSS[^75]) è una commissione extraparlamentare ai sensi dell’articolo 57*a* capoverso 1 della legge del 21 marzo 1997[^76] sull’organizzazione del Governo e dell’Amministrazione. Presta consulenza al Consiglio federale, di propria iniziativa o su mandato del Consiglio federale o del DEFR, in tutte le questioni relative alla politica della ricerca e dell’innovazione.
+<sup>1</sup> Il Consiglio svizzero della scienza (CSS[^76]) è una commissione extraparlamentare ai sensi dell’articolo 57*a* capoverso 1 della legge del 21 marzo 1997[^77] sull’organizzazione del Governo e dell’Amministrazione. Presta consulenza al Consiglio federale, di propria iniziativa o su mandato del Consiglio federale o del DEFR, in tutte le questioni relative alla politica della ricerca e dell’innovazione.
 
 <sup>2</sup>
 
@@ -870,7 +872,7 @@ Su mandato del Consiglio federale o del DEFR, svolge i seguenti compiti:
 
 <sup>2</sup> Il CSS si compone di 10–15 membri. Questi dispongono di comprovate competenze interdisciplinari in materia di scienza, formazione professionale e innovazione.
 
-<sup>3</sup> Il CSS disciplina la sua organizzazione e la sua gestione in un’ordinanza. Questa sottostà all’approvazione del Consiglio federale.[^77]
+<sup>3</sup> Il CSS disciplina la sua organizzazione e la sua gestione in un’ordinanza. Questa sottostà all’approvazione del Consiglio federale.[^78]
 
 # Capitolo 7: Disposizioni finali
 
@@ -880,15 +882,15 @@ Il Consiglio federale emana le disposizioni d’esecuzione.
 
 ###### Art. 57 Abrogazione e modifica del diritto vigente
 
-<sup>1</sup> Fatto salvo il capoverso 2, la legge federale del 7 ottobre 1983[^78] sulla promozione della ricerca e dell’innovazione è abrogata.
+<sup>1</sup> Fatto salvo il capoverso 2, la legge federale del 7 ottobre 1983[^79] sulla promozione della ricerca e dell’innovazione è abrogata.
 
-<sup>2</sup> Gli articoli 5 lettera b numeri 2 e 3, 6 capoverso 1 lettere b e c nonché 24 capoverso 2 della legge federale del 7 ottobre 1983 sulla promozione della ricerca e dell’innovazione restano applicabili fino all’entrata in vigore della LPSU[^79].
+<sup>2</sup> Gli articoli 5 lettera b numeri 2 e 3, 6 capoverso 1 lettere b e c nonché 24 capoverso 2 della legge federale del 7 ottobre 1983 sulla promozione della ricerca e dell’innovazione restano applicabili fino all’entrata in vigore della LPSU[^80].
 
 <sup>3</sup> La LPSU è modificata come segue:
 
-…[^80]
+…[^81]
 
-###### Art. 57a[^81] Disposizione transitoria della modifica del 17 giugno 2016
+###### Art. 57a[^82] Disposizione transitoria della modifica del 17 giugno 2016
 
 I consulenti che al momento dell’entrata in vigore della modifica del 17 giugno 2016 esercitano una delle attività di cui all’articolo 20 capoversi 2 lettera a e 3 sono considerati qualificati ai sensi dell’articolo 21 nel quadro del contratto in corso.
 
@@ -900,15 +902,15 @@ I consulenti che al momento dell’entrata in vigore della modifica del 17 giugn
 
 <sup>3</sup>
 
-Mette in vigore le disposizioni qui appresso simultaneamente alla LPSU[^82]:
+Mette in vigore le disposizioni qui appresso simultaneamente alla LPSU[^83]:
 
 - a. articolo 4 lettera c numero 2;
 - b. articolo 7 capoverso 1 lettera b;
 - c. articolo 46 capoverso 2.
 
-<sup>4</sup> All’entrata in vigore della LPSU, gli articoli 5 lettera b numeri 2 e 3, 6 capoverso 1 lettere b e c nonché 24 capoverso 2 della legge federale del 7 ottobre 1983[^83] sulla promozione della ricerca e dell’innovazione sono abrogati.
+<sup>4</sup> All’entrata in vigore della LPSU, gli articoli 5 lettera b numeri 2 e 3, 6 capoverso 1 lettere b e c nonché 24 capoverso 2 della legge federale del 7 ottobre 1983[^84] sulla promozione della ricerca e dell’innovazione sono abrogati.
 
-Data dell’entrata in vigore: 1° gennaio 2014[^84] <br>Art. 4 lett. c n. 2, 7 cpv. 1 lett. b e 46 cpv. 2 entrano in vigore simultaneamente alla LPSU <br>(art. 58 cpv. 3).[^85]
+Data dell’entrata in vigore: 1° gennaio 2014[^85] <br>Art. 4 lett. c n. 2, 7 cpv. 1 lett. b e 46 cpv. 2 entrano in vigore simultaneamente alla LPSU <br>(art. 58 cpv. 3).[^86]
 
 [^1]: RS 101
 [^2]: FF 2011 7811
@@ -928,70 +930,71 @@ Data dell’entrata in vigore: 1° gennaio 2014[^84] <br>Art. 4 lett. c n. 2, 7 
 [^16]: Nuovo testo giusta la cifra I della LF del 17 dic. 2021 (Modifiche in materia di promozione dell’innovazione), in vigore dal 1° gen. 2023 (RU 2022 221; FF 2021 480).
 [^17]: Nuovo testo giusta la cifra I della LF del 17 dic. 2021 (Modifiche in materia di promozione dell’innovazione), in vigore dal 1° gen. 2023 (RU 2022 221; FF 2021 480).
 [^18]: Nuovo testo giusta la cifra I della LF del 17 dic. 2021 (Modifiche in materia di promozione dell’innovazione), in vigore dal 1° gen. 2023 (RU 2022 221; FF 2021 480).
-[^19]: Nuovo testo giusta la cifra I della LF del 17 dic. 2021 (Modifiche in materia di promozione dell’innovazione), in vigore dal 1° gen. 2023 (RU 2022 221; FF 2021 480).
-[^20]: RS 616.1
-[^21]: RS 313.0
-[^22]: RS 172.021
-[^23]: Nuovo testo giusta la cifra I della LF del 17 dic. 2021 (Modifiche in materia di promozione dell’innovazione), in vigore dal 1° gen. 2023 (RU 2022 221; FF 2021 480).
+[^19]: Introdotto dalla cifra I della LF del 27 set. 2024, in vigore dal 1° feb. 2026 (RU 2025 844; FF 2024 900).
+[^20]: Nuovo testo giusta la cifra I della LF del 17 dic. 2021 (Modifiche in materia di promozione dell’innovazione), in vigore dal 1° gen. 2023 (RU 2022 221; FF 2021 480).
+[^21]: RS 616.1
+[^22]: RS 313.0
+[^23]: RS 172.021
 [^24]: Nuovo testo giusta la cifra I della LF del 17 dic. 2021 (Modifiche in materia di promozione dell’innovazione), in vigore dal 1° gen. 2023 (RU 2022 221; FF 2021 480).
-[^25]: Nuovo testo giusta l’all. n. 2 della L del 17 giu. 2016 su Innosuisse, in vigore dal 1° gen. 2018 (RU 2016 4259, 2017 131; FF 2015 7833).
-[^26]: Nuovo testo giusta la cifra I della LF del 17 dic. 2021 (Modifiche in materia di promozione dell’innovazione), in vigore dal 1° gen. 2023 (RU 2022 221; FF 2021 480).
-[^27]: Introdotto dall’all. n. 2 della L del 17 giu. 2016 su Innosuisse, in vigore dal 1° gen. 2018 (RU 2016 4259, 2017 131; FF 2015 7833).
-[^28]: Nuovo testo giusta la cifra I della LF del 17 dic. 2021 (Modifiche in materia di promozione dell’innovazione), in vigore dal 1° gen. 2023 (RU 2022 221; FF 2021 480).
-[^29]: Introdotta dalla cifra I della LF del 17 dic. 2021 (Modifiche in materia di promozione dell’innovazione), in vigore dal 1° gen. 2023 (RU 2022 221; FF 2021 480).
-[^30]: Introdotta dall’all. n. 2 della L del 17 giu. 2016 su Innosuisse (RU 2016 4259, 2017 131; FF 2015 7833). Nuovo testo giusta la cifra I della LF del 17 dic. 2021 (Modifiche in materia di promozione dell’innovazione), in vigore dal 1° gen. 2023 (RU 2022 221; FF 2021 480).
-[^31]: RS 420.2
-[^32]: Nuovo testo giusta la cifra I della LF del 17 dic. 2021 (Modifiche in materia di promozione dell’innovazione), in vigore dal 1° gen. 2023 (RU 2022 221; FF 2021 480).
-[^33]: Introdotto dalla cifra I della LF del 17 dic. 2021 (Modifiche in materia di promozione dell’innovazione), in vigore dal 1° gen. 2023 (RU 2022 221; FF 2021 480).
-[^34]: Abrogata dalla cifra I della LF del 17 dic. 2021 (Modifiche in materia di promozione dell’innovazione), con effetto dal 1° gen. 2023 (RU 2022 221; FF 2021 480).
-[^35]: Nuovo testo giusta la cifra I della LF del 17 dic. 2021 (Modifiche in materia di promozione dell’innovazione), in vigore dal 1° gen. 2023 (RU 2022 221; FF 2021 480).
-[^36]: Introdotto dalla cifra I della LF del 17 dic. 2021 (Modifiche in materia di promozione dell’innovazione), in vigore dal 1° gen. 2023 (RU 2022 221; FF 2021 480).
+[^25]: Nuovo testo giusta la cifra I della LF del 17 dic. 2021 (Modifiche in materia di promozione dell’innovazione), in vigore dal 1° gen. 2023 (RU 2022 221; FF 2021 480).
+[^26]: Nuovo testo giusta l’all. n. 2 della L del 17 giu. 2016 su Innosuisse, in vigore dal 1° gen. 2018 (RU 2016 4259, 2017 131; FF 2015 7833).
+[^27]: Nuovo testo giusta la cifra I della LF del 17 dic. 2021 (Modifiche in materia di promozione dell’innovazione), in vigore dal 1° gen. 2023 (RU 2022 221; FF 2021 480).
+[^28]: Introdotto dall’all. n. 2 della L del 17 giu. 2016 su Innosuisse, in vigore dal 1° gen. 2018 (RU 2016 4259, 2017 131; FF 2015 7833).
+[^29]: Nuovo testo giusta la cifra I della LF del 17 dic. 2021 (Modifiche in materia di promozione dell’innovazione), in vigore dal 1° gen. 2023 (RU 2022 221; FF 2021 480).
+[^30]: Introdotta dalla cifra I della LF del 17 dic. 2021 (Modifiche in materia di promozione dell’innovazione), in vigore dal 1° gen. 2023 (RU 2022 221; FF 2021 480).
+[^31]: Introdotta dall’all. n. 2 della L del 17 giu. 2016 su Innosuisse (RU 2016 4259, 2017 131; FF 2015 7833). Nuovo testo giusta la cifra I della LF del 17 dic. 2021 (Modifiche in materia di promozione dell’innovazione), in vigore dal 1° gen. 2023 (RU 2022 221; FF 2021 480).
+[^32]: RS 420.2
+[^33]: Nuovo testo giusta la cifra I della LF del 17 dic. 2021 (Modifiche in materia di promozione dell’innovazione), in vigore dal 1° gen. 2023 (RU 2022 221; FF 2021 480).
+[^34]: Introdotto dalla cifra I della LF del 17 dic. 2021 (Modifiche in materia di promozione dell’innovazione), in vigore dal 1° gen. 2023 (RU 2022 221; FF 2021 480).
+[^35]: Abrogata dalla cifra I della LF del 17 dic. 2021 (Modifiche in materia di promozione dell’innovazione), con effetto dal 1° gen. 2023 (RU 2022 221; FF 2021 480).
+[^36]: Nuovo testo giusta la cifra I della LF del 17 dic. 2021 (Modifiche in materia di promozione dell’innovazione), in vigore dal 1° gen. 2023 (RU 2022 221; FF 2021 480).
 [^37]: Introdotto dalla cifra I della LF del 17 dic. 2021 (Modifiche in materia di promozione dell’innovazione), in vigore dal 1° gen. 2023 (RU 2022 221; FF 2021 480).
-[^38]: Nuovo testo giusta la cifra I della LF del 17 dic. 2021 (Modifiche in materia di promozione dell’innovazione), in vigore dal 1° gen. 2023 (RU 2022 221; FF 2021 480).
-[^39]: Introdotto dalla cifra I della LF del 17 dic. 2021 (Modifiche in materia di promozione dell’innovazione), in vigore dal 1° gen. 2023 (RU 2022 221; FF 2021 480).
-[^40]: Introdotto dalla cifra I della LF del 17 dic. 2021 (Modifiche in materia di promozione dell’innovazione), in vigore dal 15 apr. 2022 (RU 2022 221; FF 2021 480).
-[^41]: Nuovo testo giusta la cifra I della LF del 17 dic. 2021 (Modifiche in materia di promozione dell’innovazione), in vigore dal 15 apr. 2022 (RU 2022 221; FF 2021 480).
-[^42]: Nuovo testo giusta la cifra I della LF del 17 dic. 2021 (Modifiche in materia di promozione dell’innovazione), in vigore dal 1° gen. 2023 (RU 2022 221; FF 2021 480).
-[^43]: Introdotto dalla cifra I della LF del 17 dic. 2021 (Modifiche in materia di promozione dell’innovazione), in vigore dal 1° gen. 2023 (RU 2022 221; FF 2021 480).
-[^44]: Nuovo testo giusta la cifra I della LF del 17 dic. 2021 (Modifiche in materia di promozione dell’innovazione), in vigore dal 1° gen. 2023 (RU 2022 221; FF 2021 480).
+[^38]: Introdotto dalla cifra I della LF del 17 dic. 2021 (Modifiche in materia di promozione dell’innovazione), in vigore dal 1° gen. 2023 (RU 2022 221; FF 2021 480).
+[^39]: Nuovo testo giusta la cifra I della LF del 17 dic. 2021 (Modifiche in materia di promozione dell’innovazione), in vigore dal 1° gen. 2023 (RU 2022 221; FF 2021 480).
+[^40]: Introdotto dalla cifra I della LF del 17 dic. 2021 (Modifiche in materia di promozione dell’innovazione), in vigore dal 1° gen. 2023 (RU 2022 221; FF 2021 480).
+[^41]: Introdotto dalla cifra I della LF del 17 dic. 2021 (Modifiche in materia di promozione dell’innovazione), in vigore dal 15 apr. 2022 (RU 2022 221; FF 2021 480).
+[^42]: Nuovo testo giusta la cifra I della LF del 17 dic. 2021 (Modifiche in materia di promozione dell’innovazione), in vigore dal 15 apr. 2022 (RU 2022 221; FF 2021 480).
+[^43]: Nuovo testo giusta la cifra I della LF del 17 dic. 2021 (Modifiche in materia di promozione dell’innovazione), in vigore dal 1° gen. 2023 (RU 2022 221; FF 2021 480).
+[^44]: Introdotto dalla cifra I della LF del 17 dic. 2021 (Modifiche in materia di promozione dell’innovazione), in vigore dal 1° gen. 2023 (RU 2022 221; FF 2021 480).
 [^45]: Nuovo testo giusta la cifra I della LF del 17 dic. 2021 (Modifiche in materia di promozione dell’innovazione), in vigore dal 1° gen. 2023 (RU 2022 221; FF 2021 480).
-[^46]: Introdotto dalla cifra I della LF del 17 dic. 2021 (Modifiche in materia di promozione dell’innovazione), in vigore dal 1° gen. 2023 (RU 2022 221; FF 2021 480).
-[^47]: Nuovo testo giusta l’all. n. 2 della L del 17 giu. 2016 su Innosuisse, in vigore dal 1° gen. 2018 (RU 2016 4259, 2017 131; FF 2015 7833).
-[^48]: Introdotto dalla cifra I della LF del 17 dic. 2021 (Modifiche in materia di promozione dell’innovazione), in vigore dal 1° gen. 2023 (RU 2022 221; FF 2021 480).
-[^49]: Nuovo testo giusta la cifra I della LF del 17 dic. 2021 (Modifiche in materia di promozione dell’innovazione), in vigore dal 1° gen. 2023 (RU 2022 221; FF 2021 480).
-[^50]: Nuovo testo giusta l’all. n. 2 della L del 17 giu. 2016 su Innosuisse, in vigore dal 1° gen. 2018 (RU 2016 4259, 2017 131; FF 2015 7833).
-[^51]: RS 616.1
+[^46]: Nuovo testo giusta la cifra I della LF del 17 dic. 2021 (Modifiche in materia di promozione dell’innovazione), in vigore dal 1° gen. 2023 (RU 2022 221; FF 2021 480).
+[^47]: Introdotto dalla cifra I della LF del 17 dic. 2021 (Modifiche in materia di promozione dell’innovazione), in vigore dal 1° gen. 2023 (RU 2022 221; FF 2021 480).
+[^48]: Nuovo testo giusta l’all. n. 2 della L del 17 giu. 2016 su Innosuisse, in vigore dal 1° gen. 2018 (RU 2016 4259, 2017 131; FF 2015 7833).
+[^49]: Introdotto dalla cifra I della LF del 17 dic. 2021 (Modifiche in materia di promozione dell’innovazione), in vigore dal 1° gen. 2023 (RU 2022 221; FF 2021 480).
+[^50]: Nuovo testo giusta la cifra I della LF del 17 dic. 2021 (Modifiche in materia di promozione dell’innovazione), in vigore dal 1° gen. 2023 (RU 2022 221; FF 2021 480).
+[^51]: Nuovo testo giusta l’all. n. 2 della L del 17 giu. 2016 su Innosuisse, in vigore dal 1° gen. 2018 (RU 2016 4259, 2017 131; FF 2015 7833).
 [^52]: RS 616.1
-[^53]: RS 313.0
-[^54]: Nuovo testo giusta la cifra I della LF del 17 dic. 2021 (Modifiche in materia di promozione dell’innovazione), in vigore dal 1° gen. 2023 (RU 2022 221; FF 2021 480).
+[^53]: RS 616.1
+[^54]: RS 313.0
 [^55]: Nuovo testo giusta la cifra I della LF del 17 dic. 2021 (Modifiche in materia di promozione dell’innovazione), in vigore dal 1° gen. 2023 (RU 2022 221; FF 2021 480).
-[^56]: Introdotta dalla cifra I della LF del 27 set. 2013, in vigore dal 1° mar. 2014 (RU 2014 463; FF 2013 1687).
+[^56]: Nuovo testo giusta la cifra I della LF del 17 dic. 2021 (Modifiche in materia di promozione dell’innovazione), in vigore dal 1° gen. 2023 (RU 2022 221; FF 2021 480).
 [^57]: Introdotta dalla cifra I della LF del 27 set. 2013, in vigore dal 1° mar. 2014 (RU 2014 463; FF 2013 1687).
-[^58]: Originaria lett. d. Nuovo testo giusta la cifra I della LF del 30 set. 2016, in vigore dal 1° mar. 2017 (RU 2017 163; FF 2016 2701).
-[^59]: Originaria lett. e. Abrogata dalla cifra I della LF del 30 set. 2016, con effetto dal 1° mar. 2017 (RU 2017 163; FF 2016 2701).
-[^60]: Introdotta dalla cifra I della LF del 16 dic. 2022, in vigore dal 1° lug. 2023 (RU 2023 226; FF 2022 1137).
-[^61]: Regolamento (CE) n. 723/2009 del Consiglio, del 25 giugno 2009, relativo al quadro giuridico comunitario applicabile ad un consorzio per un’infrastruttura europea di ricerca (ERIC), GU L 206 dell’8.8.2009, pag. 1; modificato da ultimo dal regolamento (UE) n. 1261/2013, GU L 326 del 6.12.2013, pag. 1.
-[^62]: Nuovo testo giusta la cifra I della LF del 25 set. 2020, in vigore dal 15 apr. 2021 (RU 2021 186; FF 2020 3295).
-[^63]: Nuovo testo giusta l’all. n. 2 della L del 17 giu. 2016 su Innosuisse, in vigore dal 1° gen. 2018 (RU 2016 4259, 2017 131; FF 2015 7833).
-[^64]: Introdotta dalla cifra I della LF del 25 set. 2020, in vigore dal 15 apr. 2021 (RU 2021 186; FF 2020 3295).
-[^65]: RS 616.1
-[^66]: Nuovo testo giusta l’all. n. 5 della LF del 15 giu. 2018 (Revisione della disciplina della prescrizione), in vigore dal 1° gen. 2020 (RU 2018 5343; FF 2014 211).
-[^67]: Introdotto dall’all. n. 5 della LF del 15 giu. (Revisione della disciplina della prescrizione), in vigore dal 1° gen. 2020 (RU 2018 5343; FF 2014 211).
-[^68]: Nuova espr. giusta l’all. n. 2 della L del 17 giu. 2016 su Innosuisse, in vigore dal 1° gen. 2018 (RU 2016 4259, 2017 131; FF 2015 7833). Di detta mod. è tenuto conto in tutto il presente testo.
-[^69]: RS 414.20
-[^70]: Nuova espr. giusta l’all. n. 2 della L del 17 giu. 2016 su Innosuisse, in vigore dal 1° gen. 2018 (RU 2016 4259, 2017 131; FF 2015 7833). Di detta mod. è tenuto conto in tutto il presente testo.
-[^71]: RS 414.20
-[^72]: RS 414.110
-[^73]: RS 414.20
-[^74]: RS 414.110
-[^75]: Nuova espr. giusta l’all. n. 2 della L del 17 giu. 2016 su Innosuisse, in vigore dal 1° gen. 2018 (RU 2016 4259, 2017 131; FF 2015 7833). Di detta mod. è tenuto conto in tutto il presente testo.
-[^76]: RS 172.010
-[^77]: Nuovo testo giusta la cifra I della LF del 17 dic. 2021 (Modifiche in materia di promozione dell’innovazione), in vigore dal 1° gen. 2023 (RU 2022 221; FF 2021 480).
-[^78]: [RU 1984 28; 1992 1027 art. 19; 1993 901 all. 3 n. 3, 2080 all. n. 9; 1996 99; 2000 1858; 2003 4265; 2004 4261; 2006 2197 all. n. 39; 2008 433; 2010 651; 2011 4497 cifra I n. 1; 2012 3655 cifra I n. 13; 2013 2639]
-[^79]: RS 414.20
-[^80]: La mod. può essere consultata alla RU 2013 4425.
-[^81]: Introdotto dall’all. n. 2 della L del 17 giu. 2016 su Innosuisse, in vigore dal 1° gen. 2018 (RU 2016 4259, 2017 131; FF 2015 7833).
-[^82]: RS 414.20
-[^83]: [RU 1984 28, 2008 433]
-[^84]: DCF del 29 nov. 2013.
-[^85]: RS 414.20; in vigore dal 1° gen. 2015 (RU 2014 4103).
+[^58]: Introdotta dalla cifra I della LF del 27 set. 2013, in vigore dal 1° mar. 2014 (RU 2014 463; FF 2013 1687).
+[^59]: Originaria lett. d. Nuovo testo giusta la cifra I della LF del 30 set. 2016, in vigore dal 1° mar. 2017 (RU 2017 163; FF 2016 2701).
+[^60]: Originaria lett. e. Abrogata dalla cifra I della LF del 30 set. 2016, con effetto dal 1° mar. 2017 (RU 2017 163; FF 2016 2701).
+[^61]: Introdotta dalla cifra I della LF del 16 dic. 2022, in vigore dal 1° lug. 2023 (RU 2023 226; FF 2022 1137).
+[^62]: Regolamento (CE) n. 723/2009 del Consiglio, del 25 giugno 2009, relativo al quadro giuridico comunitario applicabile ad un consorzio per un’infrastruttura europea di ricerca (ERIC), GU L 206 dell’8.8.2009, pag. 1; modificato da ultimo dal regolamento (UE) n. 1261/2013, GU L 326 del 6.12.2013, pag. 1.
+[^63]: Nuovo testo giusta la cifra I della LF del 25 set. 2020, in vigore dal 15 apr. 2021 (RU 2021 186; FF 2020 3295).
+[^64]: Nuovo testo giusta l’all. n. 2 della L del 17 giu. 2016 su Innosuisse, in vigore dal 1° gen. 2018 (RU 2016 4259, 2017 131; FF 2015 7833).
+[^65]: Introdotta dalla cifra I della LF del 25 set. 2020, in vigore dal 15 apr. 2021 (RU 2021 186; FF 2020 3295).
+[^66]: RS 616.1
+[^67]: Nuovo testo giusta l’all. n. 5 della LF del 15 giu. 2018 (Revisione della disciplina della prescrizione), in vigore dal 1° gen. 2020 (RU 2018 5343; FF 2014 211).
+[^68]: Introdotto dall’all. n. 5 della LF del 15 giu. (Revisione della disciplina della prescrizione), in vigore dal 1° gen. 2020 (RU 2018 5343; FF 2014 211).
+[^69]: Nuova espr. giusta l’all. n. 2 della L del 17 giu. 2016 su Innosuisse, in vigore dal 1° gen. 2018 (RU 2016 4259, 2017 131; FF 2015 7833). Di detta mod. è tenuto conto in tutto il presente testo.
+[^70]: RS 414.20
+[^71]: Nuova espr. giusta l’all. n. 2 della L del 17 giu. 2016 su Innosuisse, in vigore dal 1° gen. 2018 (RU 2016 4259, 2017 131; FF 2015 7833). Di detta mod. è tenuto conto in tutto il presente testo.
+[^72]: RS 414.20
+[^73]: RS 414.110
+[^74]: RS 414.20
+[^75]: RS 414.110
+[^76]: Nuova espr. giusta l’all. n. 2 della L del 17 giu. 2016 su Innosuisse, in vigore dal 1° gen. 2018 (RU 2016 4259, 2017 131; FF 2015 7833). Di detta mod. è tenuto conto in tutto il presente testo.
+[^77]: RS 172.010
+[^78]: Nuovo testo giusta la cifra I della LF del 17 dic. 2021 (Modifiche in materia di promozione dell’innovazione), in vigore dal 1° gen. 2023 (RU 2022 221; FF 2021 480).
+[^79]: [RU 1984 28; 1992 1027 art. 19; 1993 901 all. 3 n. 3, 2080 all. n. 9; 1996 99; 2000 1858; 2003 4265; 2004 4261; 2006 2197 all. n. 39; 2008 433; 2010 651; 2011 4497 cifra I n. 1; 2012 3655 cifra I n. 13; 2013 2639]
+[^80]: RS 414.20
+[^81]: La mod. può essere consultata alla RU 2013 4425.
+[^82]: Introdotto dall’all. n. 2 della L del 17 giu. 2016 su Innosuisse, in vigore dal 1° gen. 2018 (RU 2016 4259, 2017 131; FF 2015 7833).
+[^83]: RS 414.20
+[^84]: [RU 1984 28, 2008 433]
+[^85]: DCF del 29 nov. 2013
+[^86]: RS 414.20; in vigore dal 1° gen. 2015 (RU 2014 4103).
