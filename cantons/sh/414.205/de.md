@@ -3,377 +3,234 @@ jurisdiction: "SH"
 number: "414.205"
 title: "Verordnung des Hochschulrates über die Zulassung und die Anmeldung zum Studium im Leistungsbereich Ausbildung an der Pädagogischen Hochschule Schaffhausen"
 lang: "de"
-version: "2022-09-01"
-source: "https://www.lexfind.ch/tolv/246746/de"
+version: "2026-02-01"
+source: "https://rechtsbuch.sh.ch/api/de/texts_of_law/414.205/versions/2070/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32858"
-format: "pdf"
+format: "lexwork"
 ---
 
-Kanton Schaffhausen
-
 414.205
 
-Verordnung des Hochschulrates über die
-Zulassung und die Anmeldung zum Studium
-im Leistungsbereich Ausbildung an der
-Pädagogischen Hochschule Schaffhausen
+Verordnung des Hochschulrates über die Zulassung und die Anmeldung zum Studium im Leistungsbereich Ausbildung an der Pädagogischen Hochschule Schaffhausen
+
 (Zulassungsverordnung)
-Vom 24. August 2020 (Stand 1. September 2022)
+
+Vom 24.08.2020 (Stand 01.02.2026)
+
 Der Hochschulrat der Pädagogischen Hochschule Schaffhausen,
-gestützt auf Art. 15 Abs. 2 lit. o und Art. 28 f. des Hochschulgesetzes vom
-2. Dezember 2019,
+
+gestützt auf Art. 15 Abs. 2 lit. o und Art. 28 f. des Hochschulgesetzes vom 2. Dezember 2019,
+
 beschliesst:
 
-1 Allgemeine Bestimmung
-§ 1
+# 1 Allgemeine Bestimmung
 
-Regelungsbereich
+###### § 1 Regelungsbereich
 
-Diese Verordnung regelt die Zulassungsvoraussetzungen und das Anmeldeverfahren an der Pädagogischen Hochschule Schaffhausen (PHSH).
-1
+<sup>1</sup> Diese Verordnung regelt die Zulassungsvoraussetzungen, das Anmeldeverfahren und die Immatrikulation an der Pädagogischen Hochschule Schaffhausen (PHSH). \*
 
-2 Zulassungsvoraussetzungen
-§ 2
-1
+# 2 Zulassungsvoraussetzungen
 
-Vorbildung
+###### § 2 Vorbildung
 
-Die Zulassung für die Studiengänge Primarstufe erfordert alternativ:
+<sup>1</sup> Die Zulassung für die Studiengänge Primarstufe erfordert alternativ:
 
-a)
-b)
-c)
-d)
+- a) eine gymnasiale Maturität
+- b) eine Fachmaturität Pädagogik
+- c) ein Hochschuldiplom
+- d) eine bestandene Ergänzungsprüfung für die Zulassung von Inhaberinnen und Inhabern eines Berufsmaturitätszeugnisses oder eines Fachmaturitätszeugnisses zu den universitären Hochschulen
+- e) den Abschluss einer dreijährigen anerkannten Schule der Sekundarstufe II, ein Berufsmaturitätszeugnis oder ein eidgenössisches Fähigkeitszeugnis mit mehrjähriger Berufserfahrung, sofern vor Studienbeginn im Rahmen einer Prüfung der Äquivalenznachweis zur Fachmaturität für das Berufsfeld Pädagogik erbracht wurde
 
-eine gymnasiale Maturität
-eine Fachmaturität Pädagogik
-ein Hochschuldiplom
-eine bestandene Ergänzungsprüfung für die Zulassung von Inhaberinnen und Inhabern eines Berufsmaturitätszeugnisses oder eines
-Fachmaturitätszeugnisses zu den universitären Hochschulen
+<sup>2</sup> … \*
 
-1
-* Änderungstabellen am Schluss des Erlasses
+<sup>3</sup> Über die Gleichwertigkeit von Vorbildungsausweisen entscheidet die Prorektorin bzw. der Prorektor Ausbildung. Die Anerkennung von ausländischen Vorbildungsausweisen auf Maturitätsniveau richtet sich nach den Vorgaben der Rektorenkonferenz der Schweizer Universitäten für die Zulassung zum Studium an schweizerischen universitären Hochschulen.
 
-414.205
-e)
+###### § 3 Persönliche Voraussetzungen (Eignung) \*
 
-2
+<sup>1</sup> Zur Abklärung der Vertrauenswürdigkeit und des Leumunds ist ein Privatauszug aus dem Strafregister einzureichen. Die Prorektorin bzw. der Prorektor Ausbildung kann weitere Abklärungen anordnen und insbesondere Einsicht in strafregisterrechtliche Sonderprivatauszüge und Strafurteile verlangen. \*
 
-Kanton Schaffhausen
+<sup>2</sup> Eingeleitete Strafverfahren während des Studiums sind der Prorektorin bzw. dem Prorektor Ausbildung unverzüglich zu melden. \*
 
-den Abschluss einer dreijährigen anerkannten Schule der Sekundarstufe II, ein Berufsmaturitätszeugnis oder ein eidgenössisches Fähigkeitszeugnis mit mehrjähriger Berufserfahrung, sofern vor Studienbeginn im Rahmen einer Prüfung der Äquivalenznachweis zur Fachmaturität für das Berufsfeld Pädagogik erbracht wurde
+<sup>3</sup> Die Eignungsabklärung erfolgt nach den entsprechenden Bestimmungen der Verordnung des Hochschulrates betreffend Eignungsabklärung und Leistungsbeurteilung im Leistungsbereich Ausbildung an der Pädagogischen Hochschule Schaffhausen (Prüfungsverordnung) [^1]. \*
 
-…*
+<sup>4</sup> \*
 
-Über die Gleichwertigkeit von Vorbildungsausweisen entscheidet die Prorektorin bzw. der Prorektor Ausbildung. Die Anerkennung von ausländischen
-Vorbildungsausweisen auf Maturitätsniveau richtet sich nach den Vorgaben
-der Rektorenkonferenz der Schweizer Universitäten für die Zulassung zum
-Studium an schweizerischen universitären Hochschulen.
-3
+###### § 4 Deutschkenntnisse
 
-§ 3
+<sup>1</sup> Fremdsprachige Bewerberinnen und Bewerber müssen über das «Goethe-Zertifikat C2» verfügen. Die Prorektorin bzw. der Prorektor Ausbildung kann eine zusätzliche Deutschprüfung anordnen.
 
-Leumund und gesundheitliche Eignung
+###### § 5 Zulassungsvoraussetzungen beim Wechsel von einer anderen Pädagogischen Hochschule
 
-Die Zulassung zum Studium setzt einen guten Leumund, Vertrauenswürdigkeit sowie eine gesundheitliche Eignung zum Lehrerberuf voraus.
-1
+<sup>1</sup> Bewerberinnen bzw. Bewerber von einer anderen Pädagogischen Hochschule haben zusätzlich folgende Voraussetzungen zu erfüllen. Es darf kein Ausschluss: \*
 
-Zur Abklärung des Leumunds ist ein Privatauszug aus dem Strafregister
-einzureichen. Die Prorektorin bzw. der Prorektor Ausbildung kann weitere
-Abklärungen anordnen (z.B. Einsicht in den Sonderprivatauszug) und insbesondere Einsicht in Strafurteile verlangen.
-2
+- a) \* von der abgehenden Institution infolge Nichteignung zum Beruf
+- b) \* aufgrund einer strafrechtlichen Verurteilung oder eines disziplinarrechtlichen Vorfalls
+- c) \* infolge eines definitiven Nichtbestehens von Zwischenprüfungen, Modulprüfungen, Diplomprüfungen oder Praktika
 
-Die Bewerberinnen und Bewerber reichen ein Arztzeugnis ein, in dem die
-gesundheitliche Eignung für den Lehrerberuf bestätigt wird. Wird die Eignung mit Vorbehalten oder gar nicht bestätigt, führt die Prorektorin bzw. der
-Prorektor Ausbildung ein Gespräch mit der Bewerberin bzw. dem Bewerber.
-Die Prorektorin bzw. der Prorektor Ausbildung entscheidet in Absprache mit
-dem Rektor bzw. der Rektorin über die Aufnahme.
-3
+vorliegen.
 
-Eingeleitete Strafverfahren während des Studiums sind der Prorektorin
-bzw. dem Prorektor Ausbildung unverzüglich zu melden.
-4
+<sup>2</sup> Die Erfüllung der Voraussetzungen ist durch die Abgängerinstitution schriftlich zu bestätigen und von der Bewerberin bzw. vom Bewerber einzureichen. \*
 
-§ 4
+<sup>3</sup> Kann eine schriftliche Bestätigung nicht erbracht werden, so ist die Zulassung an die PHSH frühestens zwei Jahre nach Ausschluss aus der abgehenden Institution möglich.
 
-Deutschkenntnisse
+# 3 Anmeldeverfahren
 
-Fremdsprachige Bewerberinnen und Bewerber müssen über das «GoetheZertifikat C2» verfügen. Die Prorektorin bzw. der Prorektor Ausbildung kann
-eine zusätzliche Deutschprüfung anordnen.
-1
+###### § 6 Anmeldung
 
-2
+<sup>1</sup> Die Prorektorin bzw. der Prorektor Ausbildung legt die Einzelheiten der Anmeldung fest und veröffentlicht diese auf der Webseite der PHSH.
 
-Kanton Schaffhausen
-§ 5
+<sup>2</sup> Eine verspätete Anmeldung kann berücksichtigt werden, wenn es die Studierendenzahlen zulassen.
 
-414.205
+###### § 7 Unterlagen
 
-Zulassungsvoraussetzungen beim Wechsel von einer anderen
-Pädagogischen Hochschule
+<sup>1</sup> Für die Anmeldung an die PHSH haben die Bewerberinnen und Bewerber folgende Unterlagen einzureichen: \*
 
-Bewerber bzw. Bewerberinnen von einer anderen Pädagogischen Hochschule haben zusätzlich folgende Voraussetzungen zu erfüllen. Es darf kein
-Ausschluss:
-1
+- a)–b) \* …
+- c) vollständiger Nachweis der für die Zulassung relevanten Abschlüsse mit entsprechenden Ausweisen im Original
+- d) \* Privatauszug aus dem Strafregister, nicht älter als drei Monate, als Papierauszug im Original oder als elektronischer, digital signierter Auszug im PDF Format
+- e) \* …
+- f) persönliche Standortbestimmung in Bezug auf berufsrelevante Kompetenzen
+- g) \* für Ausländerinnen bzw. Ausländer, die in der Schweiz wohnhaft sind, eine Kopie des Ausländerausweises
+- h) \* für fremdsprachige Bewerberinnen bzw. Bewerber der Nachweis über ausreichende Deutschkenntnisse gemäss § 4 dieser Verordnung
+- i) \* für Bewerberinnen bzw. Bewerber gemäss § 5 dieser Verordnung eine Bescheinigung der Exmatrikulation, die für die Erlangung des Lehrdiploms relevanten formalen Bildungs- und Studienleistungen sowie die schriftliche Bestätigung über die Erfüllung der Zulassungsvoraussetzungen gemäss § 5 Abs. 1 dieser Verordnung einzureichen
 
-a)
-b)
-c)
+###### § 8 Übersetzung
 
-von der abgehenden Institution infolge Nichteignung zum Beruf vorliegen
-aufgrund einer strafrechtlichen Verurteilung oder eines disziplinarrechtlichen Vorfalls vorliegen
-infolge eines definitiven Nichtbestehens der Zwischenprüfungen, Modulprüfungen, Diplomprüfungen oder Praktika vorliegen
+<sup>1</sup> Die Unterlagen sind in deutscher Sprache einzureichen. Für Unterlagen in einer anderen Sprache sind amtlich beglaubigte Übersetzungen in deutscher Sprache beizulegen. \*
 
-Die Voraussetzungen sind durch die Abgängerinstitution schriftlich zu bestätigen und vom Bewerber bzw. von der Bewerberin einzureichen.
-2
+# 4 Immatrikulation
 
-Kann eine schriftliche Bestätigung nicht erbracht werden, so ist die Zulassung an die PHSH frühestens zwei Jahre nach Ausschluss aus der abgehenden Institution möglich.
-3
+###### § 9 Zeitpunkt und Voraussetzungen für die Immatrikulation
 
-3 Anmeldeverfahren
-§ 6
+<sup>1</sup> Die Aufnahme bzw. Immatrikulation erfolgt grundsätzlich, wenn alle Anmeldeunterlagen eingereicht wurden, die Zulassungsvoraussetzungen erfüllt sind und die Anmeldegebühr bezahlt ist. \*
 
-Anmeldung
+<sup>2</sup> Die gleichzeitige Immatrikulation an mehr als einer Hochschule ist in der Regel nicht gestattet. Die Prorektorin bzw. der Prorektor Ausbildung kann in begründeten Fällen Ausnahmen gewähren.
 
-Die Prorektorin bzw. der Prorektor Ausbildung legt die Einzelheiten der Anmeldung fest und veröffentlicht diese auf der Webseite der PHSH.
-1
+###### § 10 Mobilitätssemester
 
-Eine verspätete Anmeldung kann berücksichtigt werden, wenn es die Studierendenzahlen zulassen.
-2
+<sup>1</sup> Während eines Mobilitätssemesters im Sinne von § 9 der Verordnung des Hochschulrates betreffend die Studiengänge der Pädagogischen Hochschule Schaffhausen (Studiengangverordnung)[^2] bleiben die Studierenden an der PHSH immatrikuliert und entrichten die Studiensemestergebühr an der PHSH. \*
 
-§ 7
+###### § 11 Studienunterbruch
 
-Unterlagen
+<sup>1</sup> Während eines Studienunterbruchs i.S.v. § 10 der Studiengangverordnung [^3] bleiben die Studierenden immatrikuliert und haben keine Semestergebühren zu entrichten \*
 
-Für die Anmeldung an die PHSH haben die Bewerberinnen und Bewerber
-zusätzlich zum Anmeldeformular folgende Unterlagen einzureichen:
-1
+###### § 12 Änderung persönlicher Daten
 
-a)
-b)
-c)
-d)
-e)
+<sup>1</sup> Die Studierenden sind verpflichtet, Namens-, Zivilstands-, Bürgerrechts- und Bürgerortsänderungen dem Sekretariat der PHSH unter Vorlage der Legitimationskarte und eines amtlichen Ausweises persönlich zu melden.
 
-tabellarischer Lebenslauf
-Passfoto
-vollständiger Nachweis der für die Zulassung relevanten Abschlüsse
-mit entsprechenden Ausweisen im Original
-Privatauszug aus dem Strafregister, nicht älter als drei Monate
-Arztzeugnis betreffend gesundheitliche Eignung
+<sup>2</sup> Adressänderungen sind dem Sekretariat der PHSH innert zehn Tagen bekanntzugeben. Postzustellungen an die bisherige Adresse gelten als rechtmässig erfolgt, wenn die Adressänderung nicht fristgerecht angezeigt wurde.
 
-3
+# 5 Gaststudierende und Hörerinnen bzw. Hörer
 
-414.205
-f)
-g)
-h)
-i)
+###### § 13 Gaststudierende
 
-§ 8
+<sup>1</sup> Als Gaststudierende können an einer anderen Hochschule eingeschriebene Studierende für bestimmte Veranstaltungen zugelassen werden, ohne die ordentlichen Zulassungsvoraussetzungen zu erfüllen.
 
-Kanton Schaffhausen
+<sup>2</sup> Es besteht kein Rechtsanspruch auf Zulassung. Im Übrigen finden die Bestimmungen über die Immatrikulation sinngemäss Anwendung. \*
 
-persönliche Standortbestimmung in Bezug auf berufsrelevante Kompetenzen
-für Ausländer bzw. Ausländerinnen, die in der Schweiz wohnhaft
-sind: Kopie des Ausländerausweises
-für fremdsprachige Bewerber bzw. Bewerberinnen: Nachweis über
-ausreichende Deutschkenntnisse gemäss § 4 dieser Verordnung
-Bewerber bzw. Bewerberinnen gemäss § 5 dieser Verordnung haben
-zusätzlich eine Bescheinigung der Exmatrikulation, die für die Erlangung des Lehrdiploms relevanten formalen Bildungs- und Studienleistungen sowie die schriftliche Bestätigung über die Erfüllung der Zulassungsvoraussetzungen gemäss § 5 Abs. 1 dieser Verordnung einzureichen
-Übersetzung
+<sup>3</sup> Gaststudierende sind nicht berechtigt, Leistungsnachweise zu erbringen. \*
 
-Die Unterlagen sind in deutscher, französischer, italienischer oder englischer Sprache einzureichen. Andernfalls ist eine amtlich beglaubigte Übersetzung in deutscher Sprache beizulegen.
-1
+###### § 14 Hörerinnen bzw. Hörer
 
-4 Immatrikulation
-§ 9
+<sup>1</sup> Personen ab 18 Jahren können als Hörerinnen bzw. Hörer ohne Immatrikulation für höchstens sechs Module pro Semester aufgenommen werden, sofern sie für das betreffende Modul zugelassen werden. Es besteht kein Rechtsanspruch auf Aufnahme. Die Bestimmungen zum Anmeldeverfahren gemäss den §§ 6 ff. dieser Verordnung finden sinngemäss Anwendung. \*
 
-Zeitpunkt und Voraussetzungen für die Immatrikulation
+<sup>2</sup> Hörerinnen bzw. Hörer haben folgende Unterlagen einzureichen:
 
-Die Einschreibung bzw. Immatrikulation erfolgt, wenn alle Anmeldeunterlagen eingereicht wurden, die Zulassungsvoraussetzungen erfüllt sind und die
-Anmeldegebühr bezahlt ist.
-1
+- a)–b) \* …
+- c) \* Zeugnis bzw. Urkunde des Ausbildungsabschlusses im Original
+- d) \* eine schriftliche Begründung für die Aufnahme an die PHSH
 
-Die gleichzeitige Immatrikulation an mehr als einer Hochschule ist in der
-Regel nicht gestattet. Die Prorektorin bzw. der Prorektor Ausbildung kann in
-begründeten Fällen Ausnahmen gewähren.
-2
+<sup>3</sup> Hörerinnen und Hörer sind nicht berechtigt, Leistungsnachweise zu erbringen. Zudem können sie keine ECTS-Kreditpunkte gemäss § 6 Abs. 1 der Studiengangverordnung erlangen. \*
 
-§ 10
+<sup>4</sup> Von Hörerinnen bzw. Hörern erbrachte Studienleistungen werden bei der Prüfung der allgemeinen Zulassungsvoraussetzungen nicht als Vorbildung anerkannt.
 
-Mobilitätssemester
+# 6 Schlussbestimmung
 
-Während eines Mobilitätssemesters im Sinne von § 9 der Verordnung des
-Hochschulrates betreffend die Studiengänge der Pädagogischen Hochschule Schaffhausen (Studiengangverordnung) bleiben die Studierenden an der
-PHSH immatrikuliert und entrichten die Studiensemestergebühr an der
-PHSH.
-1
+###### § 15 Inkrafttreten
 
-4
+<sup>1</sup> Diese Verordnung tritt rückwirkend am 1. August 2020 in Kraft.
 
-Kanton Schaffhausen
-§ 11
-
-414.205
-
-Studienunterbruch
-
-Während eines Studienunterbruchs i.S.v. § 10 der Studiengangverordnung
-bleiben die Studierenden immatrikuliert und haben keine Semestergebühren
-zu entrichten.
-1
-
-§ 12
-
-Änderung persönlicher Daten
-
-Die Studierenden sind verpflichtet, Namens-, Zivilstands-, Bürgerrechtsund Bürgerortsänderungen dem Sekretariat der PHSH unter Vorlage der Legitimationskarte und eines amtlichen Ausweises persönlich zu melden.
-1
-
-Adressänderungen sind dem Sekretariat der PHSH innert zehn Tagen bekanntzugeben. Postzustellungen an die bisherige Adresse gelten als rechtmässig erfolgt, wenn die Adressänderung nicht fristgerecht angezeigt wurde.
-2
-
-5 Gaststudierende und Hörerinnen bzw. Hörer
-§ 13
-
-Gaststudierende
-
-Als Gaststudierende können an einer anderen Hochschule eingeschriebene Studierende für bestimmte Veranstaltungen zugelassen werden, ohne die
-ordentlichen Zulassungsvoraussetzungen zu erfüllen.
-1
-
-Es besteht darauf kein Rechtsanspruch. Im Übrigen finden die Bestimmungen über die Immatrikulation sinngemäss Anwendung.
-2
-
-Gaststudierende sind nicht berechtigt, Zwischen- und Diplomprüfungen
-abzulegen.
-3
-
-§ 14
-
-Hörerinnen bzw. Hörer
-
-Personen ab 18 Jahren können als Hörerinnen bzw. Hörer ohne Immatrikulation für höchstens sechs Module pro Semester zugelassen werden, sofern
-sie für das betreffende Modul zugelassen werden. Es besteht kein Rechtsanspruch auf Zulassung. Die Bestimmungen zum Anmeldeverfahren gemäss den §§ 6 ff. dieser Verordnung finden sinngemäss Anwendung.
-1
-
-2
-
-Hörerinnen bzw. Hörer haben folgende Unterlagen einzureichen:
-
-a)
-b)
-c)
-
-tabellarischer Lebenslauf
-Passfoto
-Kopie des Zeugnisses bzw. der Urkunde des Ausbildungsabschlusses
-5
-
-414.205
-d)
-
-Kanton Schaffhausen
-
-eine schriftliche Begründung für die Zulassung an der PHSH
-
-Hörerinnen und Hörer sind nicht berechtigt, Zwischen- und Diplomprüfungen abzulegen. Zudem können sie keine ECTS-Kreditpunkte gemäss § 6
-Abs. 1 der Studiengangverordnung erlangen.
-3
-
-Von Hörerinnen bzw. Hörern erbrachte Studienleistungen werden bei der
-Prüfung der allgemeinen Zulassungsvoraussetzungen nicht als Vorbildung
-anerkannt.
-4
-
-6 Schlussbestimmung
-§ 15
-1
-
-Inkrafttreten
-
-Diese Verordnung tritt rückwirkend am 1. August 2020 in Kraft.
-
-Sie ist im Amtsblatt zu veröffentlichen1) und in die kantonale Gesetzessammlung aufzunehmen.
-2
-
-1)
-
-6
-
-Amtsblatt 2020, S. 1473
-
-414.205
-
-Kanton Schaffhausen
-
-Änderungstabelle - Nach Beschluss
-Beschluss
-
-Inkrafttreten
-
-Element
-
-Änderung
-
-Fundstelle
-
-24.08.2020
-
-01.08.2020
-
-Erlass
-
-Erstfassung
+<sup>2</sup> Sie ist im Amtsblatt zu veröffentlichen[^4] und in die kantonale Gesetzessammlung aufzunehmen.
 
 Abl. 2020, S. 1473
 
-16.01.2023
+# Änderungstabelle - Nach Beschluss
 
-01.09.2022
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 24.08.2020 | 01.08.2020 | Erlass | Erstfassung | Abl. 2020, S. 1473 |
+| 16.01.2023 | 01.09.2022 | § 2 Abs. 2 | aufgehoben | Abl. 2023, S. 178 |
+| 15.01.2026 | 01.02.2026 | § 1 Abs. 1 | geändert | 2026-01 |
+| 15.01.2026 | 01.02.2026 | § 3 | Titel geändert | 2026-01 |
+| 15.01.2026 | 01.02.2026 | § 3 Abs. 1 | geändert | 2026-01 |
+| 15.01.2026 | 01.02.2026 | § 3 Abs. 2 | geändert | 2026-01 |
+| 15.01.2026 | 01.02.2026 | § 3 Abs. 3 | geändert | 2026-01 |
+| 15.01.2026 | 01.02.2026 | § 3 Abs. 4 | geändert | 2026-01 |
+| 15.01.2026 | 01.02.2026 | § 5 Abs. 1 | geändert | 2026-01 |
+| 15.01.2026 | 01.02.2026 | § 5 Abs. 1, a) | geändert | 2026-01 |
+| 15.01.2026 | 01.02.2026 | § 5 Abs. 1, b) | geändert | 2026-01 |
+| 15.01.2026 | 01.02.2026 | § 5 Abs. 1, c) | geändert | 2026-01 |
+| 15.01.2026 | 01.02.2026 | § 5 Abs. 2 | geändert | 2026-01 |
+| 15.01.2026 | 01.02.2026 | § 7 Abs. 1 | geändert | 2026-01 |
+| 15.01.2026 | 01.02.2026 | § 7 Abs. 1, a) | aufgehoben | 2026-01 |
+| 15.01.2026 | 01.02.2026 | § 7 Abs. 1, b) | aufgehoben | 2026-01 |
+| 15.01.2026 | 01.02.2026 | § 7 Abs. 1, d) | geändert | 2026-01 |
+| 15.01.2026 | 01.02.2026 | § 7 Abs. 1, e) | aufgehoben | 2026-01 |
+| 15.01.2026 | 01.02.2026 | § 7 Abs. 1, g) | geändert | 2026-01 |
+| 15.01.2026 | 01.02.2026 | § 7 Abs. 1, h) | geändert | 2026-01 |
+| 15.01.2026 | 01.02.2026 | § 7 Abs. 1, i) | geändert | 2026-01 |
+| 15.01.2026 | 01.02.2026 | § 8 Abs. 1 | geändert | 2026-01 |
+| 15.01.2026 | 01.02.2026 | § 9 Abs. 1 | geändert | 2026-01 |
+| 15.01.2026 | 01.02.2026 | § 10 Abs. 1 | geändert | 2026-01 |
+| 15.01.2026 | 01.02.2026 | § 11 Abs. 1 | geändert | 2026-01 |
+| 15.01.2026 | 01.02.2026 | § 13 Abs. 2 | geändert | 2026-01 |
+| 15.01.2026 | 01.02.2026 | § 13 Abs. 3 | geändert | 2026-01 |
+| 15.01.2026 | 01.02.2026 | § 14 Abs. 1 | geändert | 2026-01 |
+| 15.01.2026 | 01.02.2026 | § 14 Abs. 2, a) | aufgehoben | 2026-01 |
+| 15.01.2026 | 01.02.2026 | § 14 Abs. 2, b) | aufgehoben | 2026-01 |
+| 15.01.2026 | 01.02.2026 | § 14 Abs. 2, c) | geändert | 2026-01 |
+| 15.01.2026 | 01.02.2026 | § 14 Abs. 2, d) | geändert | 2026-01 |
+| 15.01.2026 | 01.02.2026 | § 14 Abs. 3 | geändert | 2026-01 |
 
-§ 2 Abs. 2
+# Änderungstabelle - Nach Artikel
 
-aufgehoben
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 24.08.2020 | 01.08.2020 | Erstfassung | Abl. 2020, S. 1473 |
+| § 1 Abs. 1 | 15.01.2026 | 01.02.2026 | geändert | 2026-01 |
+| § 2 Abs. 2 | 16.01.2023 | 01.09.2022 | aufgehoben | Abl. 2023, S. 178 |
+| § 3 | 15.01.2026 | 01.02.2026 | Titel geändert | 2026-01 |
+| § 3 Abs. 1 | 15.01.2026 | 01.02.2026 | geändert | 2026-01 |
+| § 3 Abs. 2 | 15.01.2026 | 01.02.2026 | geändert | 2026-01 |
+| § 3 Abs. 3 | 15.01.2026 | 01.02.2026 | geändert | 2026-01 |
+| § 3 Abs. 4 | 15.01.2026 | 01.02.2026 | geändert | 2026-01 |
+| § 5 Abs. 1 | 15.01.2026 | 01.02.2026 | geändert | 2026-01 |
+| § 5 Abs. 1, a) | 15.01.2026 | 01.02.2026 | geändert | 2026-01 |
+| § 5 Abs. 1, b) | 15.01.2026 | 01.02.2026 | geändert | 2026-01 |
+| § 5 Abs. 1, c) | 15.01.2026 | 01.02.2026 | geändert | 2026-01 |
+| § 5 Abs. 2 | 15.01.2026 | 01.02.2026 | geändert | 2026-01 |
+| § 7 Abs. 1 | 15.01.2026 | 01.02.2026 | geändert | 2026-01 |
+| § 7 Abs. 1, a) | 15.01.2026 | 01.02.2026 | aufgehoben | 2026-01 |
+| § 7 Abs. 1, b) | 15.01.2026 | 01.02.2026 | aufgehoben | 2026-01 |
+| § 7 Abs. 1, d) | 15.01.2026 | 01.02.2026 | geändert | 2026-01 |
+| § 7 Abs. 1, e) | 15.01.2026 | 01.02.2026 | aufgehoben | 2026-01 |
+| § 7 Abs. 1, g) | 15.01.2026 | 01.02.2026 | geändert | 2026-01 |
+| § 7 Abs. 1, h) | 15.01.2026 | 01.02.2026 | geändert | 2026-01 |
+| § 7 Abs. 1, i) | 15.01.2026 | 01.02.2026 | geändert | 2026-01 |
+| § 8 Abs. 1 | 15.01.2026 | 01.02.2026 | geändert | 2026-01 |
+| § 9 Abs. 1 | 15.01.2026 | 01.02.2026 | geändert | 2026-01 |
+| § 10 Abs. 1 | 15.01.2026 | 01.02.2026 | geändert | 2026-01 |
+| § 11 Abs. 1 | 15.01.2026 | 01.02.2026 | geändert | 2026-01 |
+| § 13 Abs. 2 | 15.01.2026 | 01.02.2026 | geändert | 2026-01 |
+| § 13 Abs. 3 | 15.01.2026 | 01.02.2026 | geändert | 2026-01 |
+| § 14 Abs. 1 | 15.01.2026 | 01.02.2026 | geändert | 2026-01 |
+| § 14 Abs. 2, a) | 15.01.2026 | 01.02.2026 | aufgehoben | 2026-01 |
+| § 14 Abs. 2, b) | 15.01.2026 | 01.02.2026 | aufgehoben | 2026-01 |
+| § 14 Abs. 2, c) | 15.01.2026 | 01.02.2026 | geändert | 2026-01 |
+| § 14 Abs. 2, d) | 15.01.2026 | 01.02.2026 | geändert | 2026-01 |
+| § 14 Abs. 3 | 15.01.2026 | 01.02.2026 | geändert | 2026-01 |
 
-Abl. 2023, S. 178
-
-7
-
-414.205
-
-Kanton Schaffhausen
-
-Änderungstabelle - Nach Artikel
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-Fundstelle
-
-Erlass
-
-24.08.2020
-
-01.08.2020
-
-Erstfassung
-
-Abl. 2020, S. 1473
-
-§ 2 Abs. 2
-
-16.01.2023
-
-01.09.2022
-
-aufgehoben
-
-Abl. 2023, S. 178
-
-8
+[^1]: SHR 414.206
+[^2]: SHR 414.204
+[^3]: SHR 414.204
+[^4]: Amtsblatt 2020, S. 1473
