@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/282"
 title: "Ordonnance du 28 juin 2000 sur l'organisation du Département fédéral de l'intérieur (Org DFI)"
 short: "Org DFI"
 lang: "fr"
-version: "2024-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/282/20241001/fr/xml/fedlex-data-admin-ch-eli-cc-2000-282-20241001-fr-xml-2.xml"
+version: "2026-02-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/282/20260201/fr/xml/fedlex-data-admin-ch-eli-cc-2000-282-20260201-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur l’organisation du Département fédéral de l’intérieur
 
 (Org DFI)
 
-du 28 juin 2000 (État le 1<sup>er</sup> octobre 2024)
+du 28 juin 2000 (État le 1<sup>er</sup> février 2026)
 
 Le Conseil fédéral suisse,
 
@@ -266,7 +266,7 @@ Il assure au surplus, en étroite collaboration notamment avec les autres office
 
 - a. administrateur suisse des données (*swiss data steward*) et administrateur des données de la statistique (*statistics data steward*);
 - b. centre de compétences en science des données (DSCC) de la Confédération;
-- c. secrétariat du réseau de compétences en intelligence artificielle (CNAI) de la Confédération;
+- c.[^41] …
 - d. secrétariat pour l’Open Government Data de l’administration fédérale centrale.
 
 ###### Art. 11 Office fédéral des assurances sociales
@@ -277,10 +277,10 @@ Il assure au surplus, en étroite collaboration notamment avec les autres office
 
 Il poursuit notamment les objectifs suivants:
 
-- a.[^41] garantir la sécurité sociale en ce qui concerne les conséquences de la vieillesse, de l’invalidité et du décès du soutien de famille ainsi que la perte de gain des personnes devant effectuer le service militaire, le service civil ou la protection civile.
+- a.[^42] garantir la sécurité sociale en ce qui concerne les conséquences de la vieillesse, de l’invalidité et du décès du soutien de famille ainsi que la perte de gain des personnes devant effectuer le service militaire, le service civil ou la protection civile.
 - b. développer durablement les assurances sociales en tenant compte de la conjoncture économique et sociale et de son évolution;
 - c. soutenir et promouvoir la politique en faveur de la famille, des enfants, des jeunes et de la maternité;
-- d.[^42] …
+- d.[^43] …
 - e. s’employer à réaliser un équilibre social entre les catégories ayant des capacités financières différentes;
 
 <sup>3</sup>
@@ -292,9 +292,9 @@ Dans ce cadre, l’OFAS exerce les fonctions suivantes:
 - c. fournir des conseils et des informations dans le domaine des assurances sociales;
 - d. encourager la collaboration entre les milieux intéressés dans le domaine des assurances sociales; coordonner et harmoniser les différentes mesures tant au sein de son propre domaine de compétence qu’avec les autres mesures de politique sociale de la Confédération, des cantons et des communes.
 
-###### Art. 12[^43] Office fédéral de la sécurité alimentaire et des affaires vétérinaires
+###### Art. 12[^44] Office fédéral de la sécurité alimentaire et des affaires vétérinaires
 
-<sup>1</sup> L’Office fédéral de la sécurité alimentaire et des affaires vétérinaires (OSAV) est le centre de compétences de la Confédération dans les domaines de la sécurité alimentaire et des objets usuels, de la nutrition, de la santé animale, de la protection des animaux, de l’homologation des produits phytosanitaires et de la protection des espèces dans le commerce international.[^44]
+<sup>1</sup> L’Office fédéral de la sécurité alimentaire et des affaires vétérinaires (OSAV) est le centre de compétences de la Confédération dans les domaines de la sécurité alimentaire et des objets usuels, de la nutrition, de la santé animale, de la protection des animaux, de l’homologation des produits phytosanitaires et de la protection des espèces dans le commerce international.[^45]
 
 <sup>2</sup>
 
@@ -306,50 +306,50 @@ Se fondant sur les résultats de la recherche scientifique, l’OSAV poursuit no
 - d. garantir que les animaux sont exempts d’épizooties transmissibles à d’autres animaux et à l’homme;
 - e. veiller à la protection des animaux contre les douleurs, les maux ou les dommages et à l’utilisation durable des animaux vivant à l’état sauvage;
 - f. soutenir l’ouverture des marchés aux denrées alimentaires, aux objets usuels, aux animaux et aux produits animaux.
-- g.[^45] évaluer l’effet nocif des produits phytosanitaires sur la santé des utilisateurs non professionnels, des riverains et des personnes présentes;
-- h.[^46] garantir que les produits phytosanitaires sont homologués de manière conforme aux prescriptions.
+- g.[^46] évaluer l’effet nocif des produits phytosanitaires sur la santé des utilisateurs non professionnels, des riverains et des personnes présentes;
+- h.[^47] garantir que les produits phytosanitaires sont homologués de manière conforme aux prescriptions.
 
-<sup>3</sup> L’OSAV participe à la préparation et à l’élaboration des actes normatifs dans les domaines de la sécurité alimentaire et des objets usuels, de la nutrition, de la santé animale, de la protection des animaux, de l’homologation des produits phytosanitaires et de la protection des espèces dans le commerce international. Il surveille et coordonne leur exécution.[^47]
+<sup>3</sup> L’OSAV participe à la préparation et à l’élaboration des actes normatifs dans les domaines de la sécurité alimentaire et des objets usuels, de la nutrition, de la santé animale, de la protection des animaux, de l’homologation des produits phytosanitaires et de la protection des espèces dans le commerce international. Il surveille et coordonne leur exécution.[^48]
 
-<sup>4</sup> L’Institut de virologie et d’immunologie (IVI) est subordonné à l’OSAV, en tant qu’institut de recherche. L’IVI est le centre de compétences de la Confédération en matière de lutte contre les épizooties. Il se consacre notamment au diagnostic, à la surveillance et au contrôle des épizooties hautement contagieuses dans le but d’empêcher les dommages sanitaires et économiques.[^48]
+<sup>4</sup> L’Institut de virologie et d’immunologie (IVI) est subordonné à l’OSAV, en tant qu’institut de recherche. L’IVI est le centre de compétences de la Confédération en matière de lutte contre les épizooties. Il se consacre notamment au diagnostic, à la surveillance et au contrôle des épizooties hautement contagieuses dans le but d’empêcher les dommages sanitaires et économiques.[^49]
 
-<sup>5</sup> L’Unité fédérale pour la chaîne agroalimentaire (UCAL) est rattachée administrativement à l’OSAV. Elle est dirigée conjointement par les directeurs de l’Office fédéral de l’agriculture et de l’OSAV. Elle soutient ces offices dans la surveillance de l’exécution de la législation phytosanitaire et de la législation relative aux aliments pour animaux, aux épizooties, à la protection des animaux et aux denrées alimentaires, ainsi que dans l’élaboration du plan de contrôle national. Par sa fonction de coordination, elle contribue à garantir la sécurité des denrées alimentaires à toutes les étapes de la chaîne de production agroalimentaire.[^49]
+<sup>5</sup> L’Unité fédérale pour la chaîne agroalimentaire (UCAL) est rattachée administrativement à l’OSAV. Elle est dirigée conjointement par les directeurs de l’Office fédéral de l’agriculture et de l’OSAV. Elle soutient ces offices dans la surveillance de l’exécution de la législation phytosanitaire et de la législation relative aux aliments pour animaux, aux épizooties, à la protection des animaux et aux denrées alimentaires, ainsi que dans l’élaboration du plan de contrôle national. Par sa fonction de coordination, elle contribue à garantir la sécurité des denrées alimentaires à toutes les étapes de la chaîne de production agroalimentaire.[^50]
 
-<sup>6</sup> Le service d’homologation des produits phytosanitaires est rattaché administrativement et techniquement à l’OSAV.[^50]
+<sup>6</sup> Le service d’homologation des produits phytosanitaires est rattaché administrativement et techniquement à l’OSAV.[^51]
 
-###### Art. 13[^51]
+###### Art. 13[^52]
 
-###### Art. 14 et 15[^52]
+###### Art. 14 et 15[^53]
 
 # Chapitre 3 Unités de l’administration fédérale décentralisée
 
-###### Art. 16[^53]
+###### Art. 16[^54]
 
-###### Art. 16a[^54]
+###### Art. 16a[^55]
 
-###### Art. 16b et 16c[^55]
+###### Art. 16b et 16c[^56]
 
-###### Art. 16d[^56] Musée national suisse
+###### Art. 16d[^57] Musée national suisse
 
-Les tâches et l’organisation du Musée national suisse (MNS) sont régies par la loi du 12 juin 2009 sur les musées et les collections[^57].
+Les tâches et l’organisation du Musée national suisse (MNS) sont régies par la loi du 12 juin 2009 sur les musées et les collections[^58].
 
-###### Art. 16e[^58] Fondation Pro Helvetia
+###### Art. 16e[^59] Fondation Pro Helvetia
 
-<sup>1</sup> Les tâches et l’organisation de la fondation Pro Helvetia sont régies par la loi du 11 décembre 2009 sur l’encouragement de la culture[^59].
+<sup>1</sup> Les tâches et l’organisation de la fondation Pro Helvetia sont régies par la loi du 11 décembre 2009 sur l’encouragement de la culture[^60].
 
-<sup>2</sup> Le personnel de la fondation Pro Helvetia est engagé sur la base d’un contrat soumis au code des obligations[^60].
+<sup>2</sup> Le personnel de la fondation Pro Helvetia est engagé sur la base d’un contrat soumis au code des obligations[^61].
 
-###### Art. 16f[^61] Institut suisse des produits thérapeutiques
+###### Art. 16f[^62] Institut suisse des produits thérapeutiques
 
 <sup>1</sup> L’Institut suisse des produits thérapeutiques (Swissmedic), sis à Berne, est l’autorité fédérale de surveillance des produits thérapeutiques.
 
-<sup>2</sup> Son statut, ses tâches, ses attributions et son organisation sont régis par la loi du 15 décembre 2000 sur les produits thérapeutiques[^62].
+<sup>2</sup> Son statut, ses tâches, ses attributions et son organisation sont régis par la loi du 15 décembre 2000 sur les produits thérapeutiques[^63].
 
-###### Art. 16g[^63]
+###### Art. 16g[^64]
 
-###### Art. 16h[^64] compenswiss (Fonds de compensation AVS/AI/APG)
+###### Art. 16h[^65] compenswiss (Fonds de compensation AVS/AI/APG)
 
-Les tâches et l’organisation de compenswiss (Fonds de compensation AVS/AI/APG) sont régies par la loi du 16 juin 2017 sur les fonds de compensation[^65].
+Les tâches et l’organisation de compenswiss (Fonds de compensation AVS/AI/APG) sont régies par la loi du 16 juin 2017 sur les fonds de compensation[^66].
 
 # Chapitre 4 Dispositions finales
 
@@ -359,11 +359,11 @@ Le DFI édicte un règlement d’organisation au sens de l’art. 29 OLOGA.
 
 ###### Art. 18 Abrogation du droit en vigueur
 
-L’ordonnance du 24 février 1988 instituant le Bureau de l’égalité entre femmes et hommes[^66] est abrogée.
+L’ordonnance du 24 février 1988 instituant le Bureau de l’égalité entre femmes et hommes[^67] est abrogée.
 
 ###### Art. 19 Modification du droit en vigueur
 
-…[^67]
+…[^68]
 
 ###### Art. 20 Entrée en vigueur
 
@@ -409,30 +409,31 @@ La présente ordonnance entre en vigueur le 1<sup>er</sup> août 2000.
 [^38]: Nouvelle teneur selon le ch. I de l’O du 15 déc. 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 5009).
 [^39]: Nouvelle teneur selon le ch. I de l’O du 23 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 723).
 [^40]: RS 431.01
-[^41]: Nouvelle teneur selon le ch. I de l’O du 15 déc. 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 5009).
-[^42]: Abrogée par le ch. I de l’O du 15 déc. 2003, avec effet au 1er janv. 2004 (RO 2003 5009).
-[^43]: Nouvelle teneur selon le ch. I de l’O du 8 mai 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 1447).
-[^44]: Nouvelle teneur selon l’annexe ch. 1 de l’O du 17 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 760).
-[^45]: Introduite par l’annexe ch. 1 de l’O du 17 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 760).
+[^41]: Abrogée par le ch. II de l’O du 12 déc. 2025, avec effet au 1er fév. 2026 (RO 2025 869).
+[^42]: Nouvelle teneur selon le ch. I de l’O du 15 déc. 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 5009).
+[^43]: Abrogée par le ch. I de l’O du 15 déc. 2003, avec effet au 1er janv. 2004 (RO 2003 5009).
+[^44]: Nouvelle teneur selon le ch. I de l’O du 8 mai 2013, en vigueur depuis le 1er janv. 2014 (RO 2013 1447).
+[^45]: Nouvelle teneur selon l’annexe ch. 1 de l’O du 17 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 760).
 [^46]: Introduite par l’annexe ch. 1 de l’O du 17 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 760).
-[^47]: Nouvelle teneur selon l’annexe ch. 1 de l’O du 17 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 760).
-[^48]: Nouvelle teneur selon le ch. I de l’O du 23 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 723).
-[^49]: Nouvelle teneur selon l’annexe 4 ch. 1 de l’O du 27 mai 2020 sur le plan de contrôle national pluriannuel de la chaîne agroalimentaire et des objets usuels, en vigueur depuis le 1er juil. 2020 (RO 2020 2441).
-[^50]: Introduit par l’annexe ch. 1 de l’O du 17 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 760).
-[^51]: Abrogé par le ch. I 4 de l’O du 15 juin 2012 (Réorganisation des départements), avec effet au 1er janv. 2013 (RO 2012 3631).
-[^52]: Abrogés par le ch. I de l’O du 18 août 2004, avec effet au 1er janv. 2005 (RO 2004 4123).
-[^53]: Abrogé par le ch. I 4 de l’O du 15 juin 2012 (Réorganisation des département), avec effet au 15 janv. 2013 (RO 2012 3631, 2013 199).
-[^54]: Introduit par l’art. 13 ch. 2 de l’O du 28 sept. 2001 sur l’organisation de l’Institut suisse des produits thérapeutiques (RO 2001 3025). Nouvelle teneur selon l’annexe 3 ch. 4 de l’O du 30 juin 2010 (RO 2010 3175). Abrogé par le ch. I 4 de l’O du 15 juin 2012 (Réorganisation des département), avec effet au 15 janv. 2012 (RO 2012 3631, 2013 199).
-[^55]: Introduits par l’annexe 3 ch. 4 de l’O du 30 juin 2010 (RO 2010 3175). Abrogés par le ch. I 4 de l’O du 15 juin 2012 (Réorganisation des département), avec effet au 15 janv. 2012 (RO 2012 3631, 2013 199).
-[^56]: Introduit par l’annexe 3 ch. 4 de l’O du 30 juin 2010, en vigueur depuis le 1er août 2010 (RO 2010 3175).
-[^57]: RS 432.30
-[^58]: Introduit par l’annexe 3 ch. 4 de l’O du 30 juin 2010, en vigueur depuis le 1er août 2010 (RO 2010 3175).
-[^59]: RS 442.1. Le renvoi a été adapté au 1er janvier 2012 en application de l’art. 12 al. 2 de la L du 18 juin 2004 sur les publications officielles (RS 170.512).
-[^60]: RS 220
-[^61]: Introduit par l’annexe 3 ch. 4 de l’O du 30 juin 2010 (RO 2010 3175). Nouvelle teneur selon l’annexe 6 ch. II 2 de l’O du 21 sept. 2018 sur les médicaments, en vigueur depuis le 1er janv. 2019 (RO 2018 3577).
-[^62]: RS 812.21
-[^63]: Introduit par le ch. I de l’O du 10 juin 2011 (RO 2011 3321). Abrogé par le ch. I de l’O du 23 nov. 2022, avec effet au 1er janv. 2023 (RO 2022 723).
-[^64]: Introduit par le ch. I de l’O du 23 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 723).
-[^65]: RS 830.2
-[^66]: [RO 1988 408]
-[^67]: Les mod. peuvent être consultées au RO 2000 1837.
+[^47]: Introduite par l’annexe ch. 1 de l’O du 17 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 760).
+[^48]: Nouvelle teneur selon l’annexe ch. 1 de l’O du 17 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 760).
+[^49]: Nouvelle teneur selon le ch. I de l’O du 23 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 723).
+[^50]: Nouvelle teneur selon l’annexe 4 ch. 1 de l’O du 27 mai 2020 sur le plan de contrôle national pluriannuel de la chaîne agroalimentaire et des objets usuels, en vigueur depuis le 1er juil. 2020 (RO 2020 2441).
+[^51]: Introduit par l’annexe ch. 1 de l’O du 17 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 760).
+[^52]: Abrogé par le ch. I 4 de l’O du 15 juin 2012 (Réorganisation des départements), avec effet au 1er janv. 2013 (RO 2012 3631).
+[^53]: Abrogés par le ch. I de l’O du 18 août 2004, avec effet au 1er janv. 2005 (RO 2004 4123).
+[^54]: Abrogé par le ch. I 4 de l’O du 15 juin 2012 (Réorganisation des département), avec effet au 15 janv. 2013 (RO 2012 3631, 2013 199).
+[^55]: Introduit par l’art. 13 ch. 2 de l’O du 28 sept. 2001 sur l’organisation de l’Institut suisse des produits thérapeutiques (RO 2001 3025). Nouvelle teneur selon l’annexe 3 ch. 4 de l’O du 30 juin 2010 (RO 2010 3175). Abrogé par le ch. I 4 de l’O du 15 juin 2012 (Réorganisation des département), avec effet au 15 janv. 2012 (RO 2012 3631, 2013 199).
+[^56]: Introduits par l’annexe 3 ch. 4 de l’O du 30 juin 2010 (RO 2010 3175). Abrogés par le ch. I 4 de l’O du 15 juin 2012 (Réorganisation des département), avec effet au 15 janv. 2012 (RO 2012 3631, 2013 199).
+[^57]: Introduit par l’annexe 3 ch. 4 de l’O du 30 juin 2010, en vigueur depuis le 1er août 2010 (RO 2010 3175).
+[^58]: RS 432.30
+[^59]: Introduit par l’annexe 3 ch. 4 de l’O du 30 juin 2010, en vigueur depuis le 1er août 2010 (RO 2010 3175).
+[^60]: RS 442.1. Le renvoi a été adapté au 1er janvier 2012 en application de l’art. 12 al. 2 de la L du 18 juin 2004 sur les publications officielles (RS 170.512).
+[^61]: RS 220
+[^62]: Introduit par l’annexe 3 ch. 4 de l’O du 30 juin 2010 (RO 2010 3175). Nouvelle teneur selon l’annexe 6 ch. II 2 de l’O du 21 sept. 2018 sur les médicaments, en vigueur depuis le 1er janv. 2019 (RO 2018 3577).
+[^63]: RS 812.21
+[^64]: Introduit par le ch. I de l’O du 10 juin 2011 (RO 2011 3321). Abrogé par le ch. I de l’O du 23 nov. 2022, avec effet au 1er janv. 2023 (RO 2022 723).
+[^65]: Introduit par le ch. I de l’O du 23 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 723).
+[^66]: RS 830.2
+[^67]: [RO 1988 408]
+[^68]: Les mod. peuvent être consultées au RO 2000 1837.
