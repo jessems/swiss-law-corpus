@@ -4,8 +4,8 @@ sr: "0.916.117.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/608"
 title: "Internationales Kaffee-Übereinkommen von 2007 vom 28. September 2007 (mit Anlagen und Resolution)"
 lang: "de"
-version: "2024-02-02"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/608/20240202/de/xml/fedlex-data-admin-ch-eli-cc-2011-608-20240202-de-xml-4.xml"
+version: "2026-02-02"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/608/20260202/de/xml/fedlex-data-admin-ch-eli-cc-2011-608-20260202-de-xml.xml"
 format: "akn"
 ---
 
@@ -25,7 +25,7 @@ Schweizerische Ratifikationsurkunde hinterlegt am 11. September 2009
 
 Für die Schweiz in Kraft getreten am 2. Februar 2011
 
-(Stand am 2. Februar 2024)
+(Stand am 2. Februar 2026)
 
 *Präambel*
 
@@ -666,5 +666,5 @@ Geltungsbereich am 17. Mai 2022
 [^5]: [AS 1984 107]
 [^6]: [AS 1996 116]
 [^7]: [AS 2005 2647]
-[^8]: Mittels Resolution Nr. 480 vom 28. Sept. 2023 wurde beschlossen, die Geltungsdauer des Übereink. erneut zu verlängern bis zum 1. Febr. 2026 (AS 2024 21; 2022 324; 2020 6601).
+[^8]: Mittels Resolution Nr. 486 vom 27. März 2025 wurde beschlossen, die Geltungsdauer des Übereink. erneut zu verlängern bis zum 1. Febr. 2028 (AS 2026 32; 2024 21; 2022 324; 2020 6601).
 [^9]: SR 0.111

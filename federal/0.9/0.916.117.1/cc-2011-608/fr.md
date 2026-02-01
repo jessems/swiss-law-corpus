@@ -4,8 +4,8 @@ sr: "0.916.117.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/608"
 title: "Accord international de 2007 sur le café du 28 septembre 2007 (avec annexe et résolution)"
 lang: "fr"
-version: "2024-02-02"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/608/20240202/fr/xml/fedlex-data-admin-ch-eli-cc-2011-608-20240202-fr-xml-4.xml"
+version: "2026-02-02"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/608/20260202/fr/xml/fedlex-data-admin-ch-eli-cc-2011-608-20260202-fr-xml.xml"
 format: "akn"
 ---
 
@@ -25,7 +25,7 @@ Instrument de ratification suisse déposé le 11 septembre 2009
 
 Entré en vigueur pour la Suisse le 2 février 2011
 
-(État le 2 février 2024)
+(État le 2 février 2026)
 
 *Préambule*
 
@@ -595,7 +595,7 @@ décide:
 
 Champ d’application le 17 mai 2022
 
-| États parties | Ratification Adhésion (A) |  | Entrée en vigueur |  |
+| États parties | Ratification<br>Adhésion (A) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
 | Angola | 22 septembre | 2009 | 2 février | 2011 |
 | Bolivie | 22 septembre | 2014 | 22 septembre | 2014 |
@@ -654,5 +654,5 @@ Champ d’application le 17 mai 2022
 [^5]: [RO 1984 107]
 [^6]: [RO 1996 116]
 [^7]: [RO 2005 2647]
-[^8]: Prorogé à nouveau jusqu’au 1er fév. 2026 par la résolution no 480 du 28 sept. 2023 (RO 2024 21; 2022 324; 2020 6601).
+[^8]: Prorogé à nouveau jusqu’au 1er fév. 2028 par la résolution no 486 du 27 mars 2025 (RO 2026 32; 2024 21; 2022 324; 2020 6601).
 [^9]: RS 0.111

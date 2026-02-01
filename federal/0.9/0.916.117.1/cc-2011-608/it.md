@@ -4,8 +4,8 @@ sr: "0.916.117.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/608"
 title: "Accordo internazionale del 2007 sul caffè del 28 settembre 2007 (con all. e Risoluzione)"
 lang: "it"
-version: "2024-02-02"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/608/20240202/it/xml/fedlex-data-admin-ch-eli-cc-2011-608-20240202-it-xml-4.xml"
+version: "2026-02-02"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/608/20260202/it/xml/fedlex-data-admin-ch-eli-cc-2011-608-20260202-it-xml.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Accordo internazionale del 2007<br>sul caffè
 
 Concluso a Londra il 28 settembre 2007<br>Approvato dall’Assemblea federale il 10 marzo 2009[^1]<br>Strumento di ratifica depositato dalla Svizzera l’11 settembre 2009<br>Entrato in vigore per la Svizzera il 2 febbraio 2011
 
-(Stato 2 febbraio 2024)
+(Stato 2 febbraio 2026)
 
 *Preambolo*
 
@@ -648,5 +648,5 @@ Campo d’applicazione il 17 maggio 2022
 [^5]: [RU 1984 107]
 [^6]: [RU 1996 116]
 [^7]: [RU 2005 2647]
-[^8]: Validità prorogata nuovamente fino al 1° feb. 2026 dalla risoluzione n. 480 del 28 set. 2023 (RU 2024 21; 2022 324; 2020 6601).
+[^8]: Validità prorogata nuovamente fino al 1° feb. 2028 dalla risoluzione n. 486 del 27 mar. 2025 (RU 2026 32; 2024 21; 2022 324; 2020 6601).
 [^9]: RS 0.111
