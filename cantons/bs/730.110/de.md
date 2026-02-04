@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "730.110"
 title: "Bau- und Planungsverordnung"
 lang: "de"
-version: "2025-11-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/730.110/versions/6681/show_as_json"
+version: "2026-02-05"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/730.110/versions/6759/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3935"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Bau- und Planungsverordnung \*
 
 (BPV)
 
-Vom 19. Dezember 2000 (Stand 1. November 2025)
+Vom 19. Dezember 2000 (Stand 5. Februar 2026)
 
 Der Regierungsrat des Kantons Basel-Stadt,
 
@@ -31,7 +31,7 @@ beschliesst:
 
 ###### § 1
 
-<sup>1</sup> Für die Beurteilung der Baureife von Grundstücken ist das Hochbau- und Planungsamt[^2] zuständig.
+<sup>1</sup> Für die Beurteilung der Baureife von Grundstücken ist die Dienststelle Städtebau und Architektur zuständig. \*
 
 <sup>2</sup> Seine Entscheide im Baubewilligungsverfahren sind für die Bewilligungsbehörde verbindlich.
 
@@ -41,29 +41,29 @@ beschliesst:
 
 ###### § 2
 
-<sup>1</sup> Zur Prüfung der planungsrechtlichen Baureife wird dem Hochbau- und Planungsamt[^3] eine Bodenordnungskommission beigeordnet.
+<sup>1</sup> Zur Prüfung der planungsrechtlichen Baureife wird der Dienststelle Städtebau und Architektur eine Bodenordnungskommission beigeordnet. \*
 
 <sup>2</sup> Die Kommission bezeichnet die Grundstücke, deren Lage, Form oder Grösse für die zulässige bauliche Nutzung nicht zweckmässig ist, und Grundstücke, deren Grenzen für die zulässige Nutzung des umliegenden Gebietes allenfalls verändert werden müssen.
 
 <sup>3</sup> Sie unterrichtet und berät die Eigentümerinnen oder Eigentümer dieser Grundstücke.
 
-<sup>4</sup> Sie prüft Bauvorhaben auf diesen Grundstücken auf ihre Baureife. Das Hochbau- und Planungsamt[^4], das Bauinspektorat[^5], das Grundbuch- und Vermessungsamt und der zuständige Gemeinderat können ihr weitere Baubegehren zur Prüfung überweisen.
+<sup>4</sup> Sie prüft Bauvorhaben auf diesen Grundstücken auf ihre Baureife. Die Dienststelle Städtebau und Architektur, das Bau- und Gastgewerbeinspektorat, das Grundbuch- und Vermessungsamt und der zuständige Gemeinderat können ihr weitere Baubegehren zur Prüfung überweisen. \*
 
 #### b) Organisation
 
 ###### § 3
 
-<sup>1</sup> Die Kommission besteht aus je einem Vertreter oder einer Vertreterin des Hochbau- und Planungsamtes[^6], des Bauinspektorates[^7], des Grundbuch- und Vermessungsamtes und einer nicht der Verwaltung angehörenden, vom Hochbau- und Planungsamt im Einvernehmen mit den beteiligten Ämtern zu bestimmenden Fachperson.
+<sup>1</sup> Die Kommission besteht aus je einer Vertreterin oder einem Vertreter der Dienststelle Städtebau und Architektur, des Bau- und Gastgewerbeinspektorats, des Grundbuch- und Vermessungsamtes und einer nicht der Verwaltung angehörenden, von der Dienststelle Städtebau und Architektur im Einvernehmen mit den beteiligten Ämtern zu bestimmenden Fachperson. \*
 
 <sup>2</sup> Wenn Grundstücke oder Bauvorhaben in Riehen und Bettingen zu beurteilen sind, wird sie durch eine Delegierte oder einen Delegierten dieser Gemeinden ergänzt.
 
-<sup>3</sup> Die Kommission wird vom Hochbau- und Planungsamt[^8] von Amts wegen oder auf Begehren eines beteiligten Amtes oder einer Gemeinde einberufen.
+<sup>3</sup> Die Kommission wird von der Dienststelle Städtebau und Architektur von Amts wegen oder auf Begehren eines beteiligten Amtes oder einer Gemeinde einberufen. \*
 
 #### c) Wirkungen der Entscheide
 
 ###### § 4
 
-<sup>1</sup> Entscheide der Kommission im Baubewilligungsverfahren sind für das Hochbau- und Planungsamt[^9] verbindlich.
+<sup>1</sup> Entscheide der Kommission im Baubewilligungsverfahren sind für die Dienststelle Städtebau und Architektur verbindlich. \*
 
 <sup>2</sup> Befunde, Bescheide und Auskünfte der Kommission ausserhalb des Baubewilligungsverfahrens begründen keine Rechte und Pflichten und können nicht angefochten werden.
 
@@ -75,7 +75,7 @@ beschliesst:
 
 <sup>1</sup> Gesuche um Bewilligung von Nutzungsverlagerungen sind im Baubegehren zu stellen und schriftlich zu begründen.
 
-<sup>2</sup> Für die Beurteilung ist das Hochbau- und Planungsamt[^10] zuständig. Seine Entscheide sind für die Bewilligungsbehörde verbindlich.
+<sup>2</sup> Für die Beurteilung ist die Dienststelle Städtebau und Architektur zuständig. Ihre Entscheide sind für die Bewilligungsbehörde verbindlich. \*
 
 ### II. Vorragende Bauteile (§ 17 BPG)
 
@@ -89,7 +89,7 @@ beschliesst:
 
 ### III. Einfriedungen (§ 57 BPG)
 
-#### (III.)1. Definition[^11]
+#### (III.)1. Definition[^2]
 
 ###### § 7
 
@@ -260,7 +260,7 @@ beschliesst:
 
 <sup>1</sup> Wenn Gesetze und Verordnungen nichts anderes vorschreiben, müssen Bauten und Anlagen nach den anerkannten Regeln der Technik und der Baukunde erstellt, ausgestattet, betrieben und unterhalten werden.
 
-<sup>2</sup> Das Bauinspektorat[^12] führt eine Liste der Normen und Richtlinien, die es als dem Stand der Technik und der Baukunde entsprechend anerkennt. Es macht sie öffentlich zugänglich und gibt sie auf Verlangen ab.
+<sup>2</sup> Das Bau- und Gastgewerbeinspektorat führt eine Liste der Normen und Richtlinien, die es als dem Stand der Technik und der Baukunde entsprechend anerkennt. Es macht sie öffentlich zugänglich und gibt sie auf Verlangen ab. \*
 
 ### (3.)II. Behindertengerechtes Bauen (§ 62 BPG)
 
@@ -296,6 +296,8 @@ beschliesst:
 
 <sup>4</sup> Von der Verwaltung veranlasste Änderungen der Hausnummerierung sind gebührenfrei.
 
+<sup>5</sup> Die Grundeigentümerinnen und Grundeigentümer tragen die Kosten für die von ihnen verursachten Änderungen der Hausnummerierung. \*
+
 ## 4. Kapitel: Abweichungen
 
 ### (4.)1. Befristete Bewilligungen (§§ 79 und 82 BPG)
@@ -328,7 +330,7 @@ beschliesst:
 
 <sup>2</sup> Unter die Bewilligungspflicht fallen ferner:
 
-- a) \* Zweckänderungen von Bauten und Anlagen, die nach den Vorschriften über die zulässigen Arten der baulichen Nutzung, nach der Gesetzgebung über den Umweltschutz und über die Energie oder für das Verkehrsaufkommen wesentlich sind.
+- a) \* Zweckänderungen von Bauten und Anlagen, die nach den Vorschriften über die zulässigen Arten der baulichen Nutzung, nach der Gesetzgebung über den Umwelt- und Gewässerschutz und über die Energie oder für das Verkehrsaufkommen wesentlich sind.
 - b) Arbeiten, die das Terrain verändern, wie Aushub, Aufschüttungen, Abgrabungen oder Bohrungen.
 - c) \* Zweckentfremdungen von Wohnraum.
 
@@ -338,9 +340,9 @@ beschliesst:
 
 ###### § 27
 
-<sup>1</sup> Bei geringfügigen Bauvorhaben genügt eine Anzeige an das Bauinspektorat[^13]. Das Bauinspektorat führt eine Liste von Vorhaben, welche dieser Anforderung genügen. \*
+<sup>1</sup> Bei geringfügigen Bauvorhaben genügt eine Meldung an die Bewilligungsbehörde. \*
 
-<sup>2</sup> Die Meldung ist dem Bauinspektorat[^14] mindestens zwei Wochen vor Arbeitsbeginn auf dem amtlichen Formular zu erstatten. Vorhaben in der Stadt- und Dorfbild-Schutzzone und an eingetragenen Denkmälern sind zwei Monate vorher auch der Denkmalpflege zu melden. \*
+<sup>2</sup> Die Meldung ist der Bewilligungsbehörde mindestens zwei Wochen vor Arbeitsbeginn elektronisch zu erstatten. Vorhaben in der Stadt- und Dorfbild-Schutzzone und an eingetragenen Denkmälern sind zwei Monate vorher auch der Denkmalpflege zu melden. \*
 
 <sup>3</sup> … \*
 
@@ -372,13 +374,13 @@ beschliesst:
 
 ###### § 30 \*
 
-<sup>1</sup> Im ordentlichen Bewilligungsverfahren werden die Vorhaben öffentlich angezeigt. Das Bauinspektorat[^15] legt fest, welche Unterlagen einzureichen sind.
+<sup>1</sup> Im ordentlichen Bewilligungsverfahren werden die Vorhaben publiziert. \*
 
 ##### (5.A.II.)2. Vereinfachtes Bewilligungsverfahren
 
 ###### § 31 \*
 
-<sup>1</sup> Im vereinfachten Bewilligungsverfahren ohne Anzeige und mit beschränkter Abnahme werden Vorhaben von geringer Bedeutung geprüft. Das Bauinspektorat[^16] führt eine Liste der Vorhaben, die dieser Anforderung genügen. Es legt fest, welche Unterlagen einzureichen sind.
+<sup>1</sup> Im vereinfachten Bewilligungsverfahren ohne Publikation und mit beschränkter Abnahme werden Vorhaben von geringer Bedeutung geprüft. \*
 
 ##### (5.A.II.)3. Generelles Baubegehren \*
 
@@ -390,11 +392,11 @@ beschliesst:
 
 #### (5.A.)III. Zuständigkeit
 
-##### (5.A.III.)1. Bauinspektorat[^17]
+##### (5.A.III.)1. Bau- und Gastgewerbeinspektorat \*
 
 ###### § 33
 
-<sup>1</sup> Wenn nichts anderes bestimmt ist, ist das Bauinspektorat[^18] für den Vollzug der Bauvorschriften zuständig. \*
+<sup>1</sup> Wenn nichts anderes bestimmt ist, ist das Bau- und Gastgewerbeinspektorat für den Vollzug der Bauvorschriften zuständig. \*
 
 <sup>2</sup> Es sorgt für eine ausreichende Koordination der Verfahren und der Beurteilungen, wenn ein Vorhaben von mehreren Stellen zu prüfen ist.
 
@@ -410,13 +412,13 @@ beschliesst:
 
 <sup>2</sup> Das Tiefbauamt oder die zuständige Gemeindeverwaltung leitet das Bewilligungsverfahren für Bauten und Anlagen auf der Allmend, die nicht bereits im Verfahren der Nutzungsplanung genehmigt worden sind. Die Zuständigkeit in den Fällen, in welchen durch die Baute oder Anlage sowohl die Allmend als auch Privatparzellen betroffen sind, wird in den Ausführungsbestimmungen gemäss § 67 geregelt. Der Regierungsrat kann dem Tiefbauamt überdies die Leitung für das Bewilligungsverfahren für Bauten und Anlagen auf Privatparzellen im Eigentum des Kantons oder der Einwohnergemeinde, welche wie Allmend genutzt werden, übertragen. \*
 
-<sup>3</sup> Das Bauinspektorat[^19] überweist Baubegehren für Vorhaben, die aufgrund der Energiegesetzgebung bewilligungspflichtig sind, an das Amt für Umwelt und Energie zur Behandlung und zum Entscheid, soweit über diese Vorhaben nicht im Baubewilligungsverfahren entschieden wird. \*
+<sup>3</sup> Das Bau- und Gastgewerbeinspektorat überweist Baubegehren für Vorhaben, die aufgrund der Energiegesetzgebung bewilligungspflichtig sind, an das Amt für Umwelt und Energie zur Behandlung und zum Entscheid, soweit über diese Vorhaben nicht im Baubewilligungsverfahren entschieden wird. \*
 
-<sup>4</sup> Baubegehren für Vorhaben, die aufgrund der Gewässerschutzgesetzgebung bewilligungspflichtig sind und über die nicht im Baubewilligungsverfahren entschieden wird, überweist es zur Behandlung und zum Entscheid an das Tiefbauamt. \*
+<sup>4</sup> Baubegehren für Vorhaben, die aufgrund der Gewässerschutzgesetzgebung bewilligungspflichtig sind und über die nicht im Baubewilligungsverfahren entschieden wird, überweist es zur Behandlung und zum Entscheid an die zuständige Behörde. \*
 
 <sup>5</sup> Es kann weitere Baubegehren, die es selbst nicht zu beurteilen hat und gegen die keine Einsprachen erhoben werden, an eine mitwirkende Behörde zur Behandlung und zum Entscheid überweisen. \*
 
-<sup>6</sup> Die anstelle des Bauinspektorates[^20] handelnden Behörden haben die gleichen Aufgaben und Befugnisse wie das Bauinspektorat. \*
+<sup>6</sup> Die anstelle des Bau- und Gastgewerbeinspektorats handelnden Behörden haben die gleichen Aufgaben und Befugnisse wie das Bau- und Gastgewerbeinspektorat. \*
 
 #### (A.)IV. Verfahrenskoordination
 
@@ -442,7 +444,7 @@ beschliesst:
 
 <sup>2</sup> Von der Koordinationspflicht ausgenommen sind auch Anlagen zur Heizung, Lüftung, Klimatisierung und Kühlung von Räumen, wenn die Gebäudehülle den Anforderungen der Energiegesetzgebung entspricht.
 
-<sup>3</sup> Das Bauinspektorat[^21] kann im Einzelfall weitere Ausnahmen von der Koordinationspflicht bezeichnen.
+<sup>3</sup> Die Bewilligungsbehörde kann im Einzelfall weitere Ausnahmen von der Koordinationspflicht bezeichnen. \*
 
 #### (A.)V. Baubegehren
 
@@ -450,25 +452,25 @@ beschliesst:
 
 ###### § 37
 
-<sup>1</sup> Wer Bauprojekte und Baubegehren verfasst, muss über die nötigen Fachkenntnisse verfügen und sich auf Verlangen des Bauinspektorates[^22] darüber ausweisen.
+<sup>1</sup> Wer Bauprojekte und Baubegehren verfasst, muss über die nötigen Fachkenntnisse verfügen und sich auf Verlangen der Bewilligungsbehörde darüber ausweisen. \*
 
-<sup>2</sup> Auf Baubegehren, die ohne genügende Fachkenntnisse verfasst worden sind, tritt das Bauinspektorat[^23] nicht ein.
+<sup>2</sup> Auf Baubegehren, die ohne genügende Fachkenntnisse verfasst worden sind, tritt die Bewilligungsbehörde nicht ein. \*
 
 ##### (A.V.)2. Form
 
 ###### § 38
 
-<sup>1</sup> Baubegehren sind auf dem amtlichen Formular einzureichen. Die zur Prüfung des Vorhabens nötigen Pläne und Beschreibungen sowie Anträge auf Ausnahmebewilligungen sind beizulegen.
+<sup>1</sup> Baubegehren, für die das Bau- und Gastgewerbeinspektorat zuständig ist, sind elektronisch einzureichen. Die zur Prüfung des Vorhabens nötigen Pläne und Beschreibungen sowie Anträge auf Ausnahmebewilligungen sind beizufügen. \*
 
 <sup>2</sup> Jedes Baubegehren muss genaue Angaben über die Eigentumsverhältnisse, die Verwendung der geplanten Bauten oder Anlagen und über die vorgesehenen Konstruktionen enthalten.
 
-<sup>3</sup> Das Baubegehren ist von der Bauherrschaft und der von ihr bezeichneten Fachperson im Original zu unterzeichnen. Gehört das Grundstück nicht der Bauherrschaft, sind auch die Unterschriften der Grundeigentümerinnen und Grundeigentümer oder bei Baurechtsparzellen der Bauberechtigten erforderlich. \*
+<sup>3</sup> Das Unterschriftenblatt ist von der Bauherrschaft und der von ihr bezeichneten Fachperson zu unterzeichnen. Gehört das Grundstück nicht der Bauherrschaft, sind auch die Unterschriften der Grundeigentümerinnen und Grundeigentümer oder bei Baurechtsparzellen der Bauberechtigten erforderlich. \*
 
 <sup>4</sup> Dienstbarkeiten für Zufahrtsrechte (§ 3 Abs. 2 BPG), Nutzungsverlagerungen (§ 9 Abs. 3 BPG) und zur Sicherung des vorgeschriebenen Lichteinfalls (§ 64 Abs. 4 BPG) sind mit den Unterschriften der Grundpfandgläubiger einzureichen. \*
 
-<sup>5</sup> Die Anforderungen an Inhalt und Form des generellen Baubegehrens legt das Bauinspektorat[^24] nach Anhörung der interessierten Fachinstanzen im Einzelfall fest. Dieser Entscheid ist nicht anfechtbar.
+<sup>5</sup> Die Anforderungen an Inhalt und Unterlagen des generellen Baubegehrens legt die Bewilligungsbehörde im Einzelfall fest. Dieser Entscheid ist nicht anfechtbar. \*
 
-<sup>6</sup> Auf unvollständige Baubegehren tritt das Bauinspektorat[^25] nicht ein.
+<sup>6</sup> Auf unvollständige Baubegehren tritt die Bewilligungsbehörde nicht ein. \*
 
 ###### § 38a \* Dokumentation unterirdischer Anlagen
 
@@ -488,9 +490,9 @@ beschliesst:
 
 ###### § 40
 
-<sup>1</sup> Das Bauinspektorat[^26] führt eine Vorprüfung durch. Sind die Gesuchsunterlagen vollständig, überweist es das Baubegehren an die zur Mitwirkung zuständigen Behörden.
+<sup>1</sup> Die Bewilligungsbehörde führt eine Vorprüfung durch. Sind die Gesuchsunterlagen vollständig, überweist es das Baubegehren an die zur Mitwirkung zuständigen Behörden. \*
 
-<sup>2</sup> Das Bauinspektorat[^27] kann zur Abklärung von Grundsatzfragen oder wesentlichen Teilfragen ein Zulassungsverfahren durchführen. Nach Abschluss des Zulassungsverfahrens wird das Prüfungsverfahren eingeleitet. \*
+<sup>2</sup> Die Bewilligungsbehörde kann zur Abklärung von Grundsatzfragen oder wesentlichen Teilfragen ein Zulassungsverfahren durchführen. Nach Abschluss des Zulassungsverfahrens wird das Prüfungsverfahren eingeleitet. \*
 
 <sup>3</sup> … \*
 
@@ -498,7 +500,7 @@ beschliesst:
 
 ###### § 41
 
-<sup>1</sup> Das Bauinspektorat[^28] entscheidet aufgrund einer umfassenden Interessenabwägung über die Stellungnahmen mitwirkender Behörden. Ausgenommen sind Stellungnahmen, die eine Rechtsnorm als verbindlich bezeichnet.
+<sup>1</sup> Die Bewilligungsbehörde entscheidet aufgrund einer umfassenden Interessenabwägung über die Stellungnahmen mitwirkender Behörden. Ausgenommen sind Stellungnahmen, die eine Rechtsnorm als verbindlich bezeichnet. \*
 
 <sup>2</sup> Ablehnende Stellungnahmen sowie Anträge für Auflagen oder Bedingungen sind von den mitwirkenden Behörden zu begründen.
 
@@ -510,7 +512,7 @@ beschliesst:
 
 <sup>2</sup> Im Prüfungsverfahren bearbeiten die mitwirkenden Behörden die Baubegehren je innerhalb von zwei Wochen. \*
 
-<sup>3</sup> Wird die Kanalisationsbewilligung im Rahmen der Baubewilligung erteilt, so beträgt die Bearbeitungsfrist dafür 8 Wochen. \*
+<sup>3</sup> … \*
 
 <sup>4</sup> Die Frist zur Stellungnahme zu Pflichtenheften für die Erstellung von Umweltverträglichkeitsberichten beträgt zwei Monate.
 
@@ -525,7 +527,7 @@ beschliesst:
 
 ###### § 43
 
-<sup>1</sup> Werden Bearbeitungsfristen nicht eingehalten, kann das Bauinspektorat[^29]
+<sup>1</sup> Werden Bearbeitungsfristen nicht eingehalten, kann das Bau- und Gastgewerbeinspektorat: \*
 
 - a) die säumige Behörde nochmals zur Stellungnahme aufbieten,
 - b) andere Behörden oder Sachverständige mit den Beurteilungen beauftragen, die es für seinen Entscheid braucht.
@@ -534,7 +536,7 @@ beschliesst:
 
 ###### § 44
 
-<sup>1</sup> Bei Vorhaben, deren Prüfung Sachwissen erfordert, über das die mitwirkenden Behörden selbst nicht verfügen, kann das Bauinspektorat[^30] auf Kosten der Bauherrschaft externe Sachverständige beiziehen.
+<sup>1</sup> Bei Vorhaben, deren Prüfung Sachwissen erfordert, über das die mitwirkenden Behörden selbst nicht verfügen, kann das Bau- und Gastgewerbeinspektorat auf Kosten der Bauherrschaft externe Sachverständige beiziehen. \*
 
 ##### (A.V.)5. Auflage- und Einspracheverfahren
 
@@ -542,19 +544,21 @@ beschliesst:
 
 ###### § 45
 
-<sup>1</sup> Das Bauinspektorat[^31] zeigt das ordentliche Baubegehren im Kantonsblatt und im Internet an. \*
+<sup>1</sup> Die Bewilligungsbehörde publiziert das ordentliche Baubegehren mit den notwendigen Gesuchsunterlagen sowie mit den Angaben zur Bauherrschaft und den Projektverfassenden während der Einsprachefrist im Kantonsblatt und im Internet. \*
 
-<sup>2</sup> Das vereinfachte Baubegehren wird nicht angezeigt. \*
+<sup>1<sup>bis</sup></sup> Die Bewilligungsbehörde kann ausnahmsweise auf die Publikation der Gesuchsunterlagen verzichten, wenn dies zum Schutz der öffentlichen Sicherheit notwendig ist. \*
 
-<sup>3</sup> Das generelle Baubegehren wird öffentlich angezeigt. \*
+<sup>2</sup> Das vereinfachte Baubegehren wird nicht publiziert. \*
+
+<sup>3</sup> Das generelle Baubegehren wird publiziert. \*
 
 ##### (A.V.5.)b) Hinweis im Gelände
 
 ###### § 46
 
-<sup>1</sup> Das Bauinspektorat[^32] sorgt dafür, dass auf ordentliche Baubegehren während der Einsprachefrist mit einem oder mehreren Schildern im Gelände hingewiesen wird. Die Schilder müssen mindestens den Text der öffentlichen Anzeige enthalten.
+<sup>1</sup> Das Bau- und Gastgewerbeinspektorat sorgt dafür, dass auf ordentliche Baubegehren während der Einsprachefrist mit einem oder mehreren Schildern im Gelände hingewiesen wird. Die Schilder müssen mindestens den Text der Publikation enthalten. \*
 
-<sup>2</sup> Das Bauinspektorat[^33] kann eine andere Form des Hinweises im Gelände vorschreiben, wenn sich Schilder als unzweckmässig erweisen.
+<sup>2</sup> Das Bau- und Gastgewerbeinspektorat kann eine andere Form des Hinweises im Gelände vorschreiben, wenn sich Schilder als unzweckmässig erweisen. \*
 
 <sup>3</sup> Hinweise in Gelände können unterbleiben,
 
@@ -563,19 +567,17 @@ beschliesst:
 
 ##### (A.V.5.)c) Einsichtnahme \*
 
-###### § 47 \*
-
-<sup>1</sup> Die Gesuchsunterlagen können während der Einsprachefrist beim Bau- und Verkehrsdepartement eingesehen werden. \*
+###### § 47 \* …
 
 ##### (A.V.5.)d) Einsprachen
 
 ###### § 48
 
-<sup>1</sup> Einsprachen sind innert 30 Tagen nach der Anzeige des Baubegehrens im Kantonsblatt im Doppel beim Bauinspektorat[^34] einzureichen. Sie müssen eine Begründung enthalten.
+<sup>1</sup> Einsprachen sind innert 30 Tagen nach der Publikation im Kantonsblatt bei der Bewilligungsbehörde einzureichen. Sie müssen eine Begründung enthalten. \*
 
 <sup>2</sup> Privatrechtliche Ansprüche können nicht geltend gemacht werden.
 
-<sup>3</sup> Das Bauinspektorat[^35] stellt die Einsprachen der Bauherrschaft zu. Es setzt ihr eine Frist zur Stellungnahme, wenn die Einwände nicht offensichtlich unzulässig oder unbegründet sind.
+<sup>3</sup> Die Bewilligungsbehörde stellt die Einsprachen der Bauherrschaft zu. Sie setzt ihr eine Frist zur Stellungnahme, wenn die Einwände nicht offensichtlich unzulässig oder unbegründet sind. \*
 
 ##### (A.V.5.)e) Beschränkung der Einsprachen
 
@@ -587,7 +589,7 @@ beschliesst:
 
 ###### § 50
 
-<sup>1</sup> Das Bauinspektorat[^36] kann verspätete Einsprachen entgegennehmen, wenn die Verspätung auf ein unverschuldetes Hindernis zurückzuführen ist.
+<sup>1</sup> Das Bau- und Gastgewerbeinspektorat kann verspätete Einsprachen entgegennehmen, wenn die Verspätung auf ein unverschuldetes Hindernis zurückzuführen ist. \*
 
 #### (A.)VI. Bauentscheid
 
@@ -595,7 +597,7 @@ beschliesst:
 
 ###### § 51
 
-<sup>1</sup> Das Bauinspektorat[^37] entscheidet über das Baubegehren in Verfügungsform.
+<sup>1</sup> Das Bau- und Gastgewerbeinspektorat entscheidet über das Baubegehren in Verfügungsform. \*
 
 <sup>2</sup> Es eröffnet mit seinem Entscheid auch Entscheide, Bedingungen und Auflagen von übergeordneten und mitwirkenden eidgenössischen, kantonalen und kommunalen Behörden.
 
@@ -620,7 +622,7 @@ beschliesst:
 
 <sup>2</sup> Ein Vorentscheid über ein generelles Baubegehren bindet die Behörden nur, wenn innerhalb von drei Jahren nach seiner Erteilung ein Bewilligungsverfahren eingeleitet wird und wenn sich das anwendbare Recht nicht ändert. \*
 
-<sup>3</sup> Ein begonnenes Bauwerk muss innerhalb angemessener Frist beendet werden. Das Bauinspektorat[^38] kann Fristen setzen.
+<sup>3</sup> Ein begonnenes Bauwerk muss innerhalb angemessener Frist beendet werden. Die Bewilligungsbehörde kann Fristen setzen. \*
 
 ##### (A.VI.)4. Erlöschen der Baubewilligung \*
 
@@ -648,7 +650,7 @@ beschliesst:
 
 <sup>1</sup> Mit der Ausführung bewilligungspflichtiger Bauvorhaben darf erst begonnen werden, wenn die Baubewilligung vollstreckbar geworden ist.
 
-<sup>2</sup> Soll während der Bauausführung wesentlich von den bewilligten Plänen abgewichen werden, ist vorher eine Bewilligung des Bauinspektorates[^39] einzuholen.
+<sup>2</sup> Soll während der Bauausführung wesentlich von den bewilligten Plänen abgewichen werden, ist vorher eine Bewilligung der Bewilligungsbehörde einzuholen. \*
 
 ##### (5.B.I.)2. Verantwortliche Fachperson
 
@@ -658,43 +660,43 @@ beschliesst:
 
 <sup>2</sup> Fehlt bei der Ausführung eine verantwortliche Fachperson, so wird das Bauvorhaben eingestellt.
 
-<sup>3</sup> Das Bauinspektorat[^40] kann verlangen, dass sich die Fachperson über die für die Bauausführung nötigen Kenntnisse ausweist.
+<sup>3</sup> Die Bewilligungsbehörde kann verlangen, dass sich die Fachperson über die für die Bauausführung nötigen Kenntnisse ausweist. \*
 
 ##### (5.B.I.)3. Anzeigen
 
 ###### § 58
 
-<sup>1</sup> Die verantwortliche Fachperson oder die Bauherrschaft hat den Beginn der Bauausführung, die Vollendung des Rohbaues und die Fertigstellung der Bauten und Anlagen dem Bauinspektorat[^41] mit dem amtlichen Formular anzuzeigen.
+<sup>1</sup> Die verantwortliche Fachperson oder die Bauherrschaft hat den Beginn der Bauausführung, die Vollendung des Rohbaus und die Fertigstellung der Bauten und Anlagen der Bewilligungsbehörde elektronisch zu melden. \*
 
-<sup>2</sup> Vor dem Beginn des Rohbaues sind die erforderlichen Absteckungen vom Grundbuch- und Vermessungsamt auszuführen oder kontrollieren zu lassen. Die erfolgte Kontrolle ist dem Bauinspektorat[^42] anzuzeigen.
+<sup>2</sup> Vor dem Beginn des Rohbaus sind die erforderlichen Absteckungen vom Grundbuch- und Vermessungsamt auszuführen oder kontrollieren zu lassen. Die erfolgte Kontrolle ist der Bewilligungsbehörde anzuzeigen. \*
 
-<sup>3</sup> Das Bauinspektorat[^43] legt im Bauentscheid fest, welche Anzeigen erforderlich sind. \*
+<sup>3</sup> Die Bewilligungsbehörde legt im Bauentscheid fest, welche Phasenmeldungen erforderlich sind. \*
 
-<sup>4</sup> Bei Vorhaben, die der Meldepflicht unterliegen, sind keine Anzeigen erforderlich.
+<sup>4</sup> Bei Vorhaben, die der Meldepflicht unterliegen, sind keine Phasenmeldungen erforderlich. \*
 
 #### (5.B.)II. Abnahme und Freigabe
 
 ##### (5.B.II.)1. Abnahmen
 
-##### (5.B.II.1.)a) Durch das Bauinspektorat[^44]
+##### (5.B.II.1.)a) Durch das Bau- und Gastgewerbeinspektorat \*
 
 ###### § 59
 
-<sup>1</sup> Nach Eingang der Fertigstellungsanzeigen ordnet das Bauinspektorat[^45] die erforderlichen Abnahmen an. Wenn nötig bietet es dazu die mitwirkenden Behörden auf.
+<sup>1</sup> Nach Eingang der Fertigstellungsanzeigen ordnet die Bewilligungsbehörde die erforderlichen Abnahmen an. Wenn nötig bietet es dazu die mitwirkenden Behörden auf. \*
 
-<sup>2</sup> Das Bauinspektorat[^46] und die mitwirkenden Behörden können die Bauherrschaft vor Abnahmen zu technischen Prüfungen verpflichten.
+<sup>2</sup> Die Bewilligungsbehörde und die mitwirkenden Behörden können die Bauherrschaft vor Abnahme zu technischen Prüfungen verpflichten. \*
 
 ##### (5.B.II.1.)b) Durch mitwirkende Behörden
 
 ###### § 60
 
-<sup>1</sup> Wenn bei der Abnahme durch das Bauinspektorat[^47] eine abschliessende Prüfung nicht möglich ist, können die mitwirkende Behörden weitere Abnahmen anordnen.
+<sup>1</sup> Wenn bei der Abnahme durch die Bewilligungsbehörde eine abschliessende Prüfung nicht möglich ist, können die mitwirkende Behörden weitere Abnahmen anordnen. \*
 
 ##### (5.B.II.1.)c) Ausnahmen
 
 ###### § 61
 
-<sup>1</sup> Bei Vorhaben, die dem vereinfachten Bewilligungsverfahren unterliegen, unterbleibt die Abnahme, sofern das Bauinspektorat[^48] oder eine mitwirkende Behörde nichts anderes bestimmt. \*
+<sup>1</sup> Bei Vorhaben, die dem vereinfachten Bewilligungsverfahren unterliegen, unterbleibt die Abnahme, sofern die Bewilligungsbehörde oder eine mitwirkende Behörde nichts anderes bestimmt. \*
 
 <sup>2</sup> … \*
 
@@ -704,7 +706,7 @@ beschliesst:
 
 <sup>1</sup> Abnahmen sind innerhalb von zwei Wochen nach den angezeigten Fertigstellungsterminen oder dem Eingang zusätzlich verlangter Prüfberichte vorzunehmen.
 
-<sup>2</sup> Das Bauinspektorat[^49] oder die mitwirkende Behörde, die eine weitere Abnahme angeordnet hat, verzeichnet festgestellte und gemeldete Mängel in einem Abnahmeprotokoll und setzt der Bauherrschaft Frist zu ihrer Behebung.
+<sup>2</sup> Die Bewilligungsbehörde oder die mitwirkende Behörde, die eine weitere Abnahme angeordnet hat, verzeichnet festgestellte und gemeldete Mängel in einem Abnahmeprotokoll und setzt der Bauherrschaft Frist zu ihrer Behebung. \*
 
 <sup>3</sup> Für die Behebung von Mängeln, die nach der Abnahme festgestellt oder gemeldet werden, hat die sachlich zuständige Behörde zu sorgen.
 
@@ -712,11 +714,11 @@ beschliesst:
 
 ###### § 63
 
-<sup>1</sup> Das Bauinspektorat[^50] verfügt die Freigabe der Bauten und Anlagen, wenn sie bei der Abnahme keine wesentlichen Sicherheitsmängel aufweisen und den Anforderungen des Umwelt- und Gesundheitsschutzes entsprechen.
+<sup>1</sup> Die Bewilligungsbehörde verfügt die Freigabe der Bauten und Anlagen, wenn sie bei der Abnahme keine wesentlichen Sicherheitsmängel aufweisen und den Anforderungen des Umwelt-, Gewässer- und Gesundheitsschutzes entsprechen. \*
 
-<sup>2</sup> Bauten und Anlagen dürfen erst bezogen oder in Betrieb genommen werden, wenn sie vom Bauinspektorat[^51] freigegeben worden sind und wenn die nötigen Betriebsbewilligungen vorliegen.
+<sup>2</sup> Bauten und Anlagen dürfen erst bezogen oder in Betrieb genommen werden, wenn sie von der Bewilligungsbehörde freigegeben worden sind und wenn die nötigen Betriebsbewilligungen vorliegen. \*
 
-<sup>3</sup> Mit der Prüfung und Bewilligung einer Baute oder Anlage sowie mit der Abnahme und Freigabe der Bau- und Einrichtungsarbeiten übernimmt die Behörde keine Verantwortung für den durch die Benutzung der Baute oder Anlage oder deren Betrieb entstehenden Schaden.
+<sup>3</sup> Mit der Prüfung und Bewilligung einer Baute oder Anlage sowie mit der Abnahme und Freigabe der Bau- und Einrichtungsarbeiten übernimmt die Bewilligungsbehörde keine Verantwortung für den durch die Benutzung der Baute oder Anlage oder deren Betrieb entstehenden Schaden. \*
 
 #### (5.B.)III. Abwehrmassnahmen
 
@@ -724,7 +726,7 @@ beschliesst:
 
 ###### § 64
 
-<sup>1</sup> Bei drohender Gefahr erlässt das Bauinspektorat[^52] sofort die nötigen mündlichen oder schriftlichen Verfügungen.
+<sup>1</sup> Bei drohender Gefahr erlässt das Bau- und Gastgewerbeinspektorat sofort die nötigen mündlichen oder schriftlichen Verfügungen. \*
 
 ##### (5.B.III.)2. Ausführung bewilligungspflichtiger Vorhaben ohne Bewilligung oder in Abweichung der Bewilligung \*
 
@@ -744,15 +746,15 @@ beschliesst:
 - b) \* Einleitung eines Strafverfahrens wegen Widerhandlung gegen baupolizeiliche Bestimmungen sowie gegen Vorschriften über die Zweckentfremdung von Wohnraum.
 - c) \* Einleitung eines Strafverfahrens wegen Ungehorsams nach Art. 292 des Schweizerischen Strafgesetzbuches vom 21. Dezember 1937, soweit keine andere Strafbestimmung anwendbar ist.
 
-<sup>2</sup> Bevor das Bauinspektorat[^53] zu Zwangsmitteln greift, droht es sie den Pflichtigen an und räumt ihnen eine angemessene Erfüllungsfrist ein.
+<sup>2</sup> Bevor die Bewilligungsbehörde zu Zwangsmitteln greift, droht sie dies den Pflichtigen an und räumt ihnen eine angemessene Erfüllungsfrist ein. \*
 
-<sup>3</sup> Bei der Ersatzvornahme kann das Bauinspektorat[^54] auf die Androhung und die Einräumung einer Erfüllungsfrist verzichten, wenn Gefahr im Verzuge ist.
+<sup>3</sup> Bei der Ersatzvornahme kann die Bewilligungsbehörde auf die Androhung und die Einräumung einer Erfüllungsfrist verzichten, wenn Gefahr im Verzuge ist. \*
 
 ### (5.)C. Ausführungsbestimmungen
 
 ###### § 67
 
-<sup>1</sup> Das Bauinspektorat[^55] kann Ausführungsbestimmungen zu den Vorschriften über das Baubewilligungsverfahren und die Bauaufsicht erlassen. Sie bedürfen der Genehmigung des Bau- und Verkehrsdepartements.
+<sup>1</sup> Das Bau- und Gastgewerbeinspektorat kann Ausführungsbestimmungen zu den Vorschriften über das Baubewilligungsverfahren und die Bauaufsicht erlassen. Sie bedürfen der Genehmigung durch das Bau- und Verkehrsdepartement. \*
 
 ### (5.)D. Anmerkungen im Grundbuch und Führung im ÖREB-Kataster \*
 
@@ -762,7 +764,7 @@ beschliesst:
 
 <sup>1</sup> Die Anmerkung öffentlich-rechtlicher Eigentumsbeschränkungen im Grundbuch wird angeordnet:
 
-- a) Beschränkungen bei der Bewilligung von Bauten und Anlagen (§ 3 Abs. 2, § 9 Abs. 3, § 64 Abs. 4, § 75 Abs. 1, § 79 Abs. 1 und § 82 Abs. 3 BPG, Art. 44 RPV): vom Bauinspektorat[^56];
+- a) \* Beschränkungen bei der Bewilligung von Bauten und Anlagen (§ 3 Abs. 2, § 9 Abs. 3, § 64 Abs. 4, § 75 Abs. 1, § 79 Abs. 1 und § 82 Abs. 3 BPG[^3], Art. 44 RPV[^4]): vom Bau- und Gastgewerbeinspektorat;
 - b) die Haftung des Grundstücks für die Kosten der Ersatzvornahme (§ 90 Abs. 3 BPG): von der für die Ersatzvornahme zuständigen Behörde;
 - c) \* …
 - d) die Grundstückshaftung für Abgaben (§ 123 Abs. 1, § 156 Abs. 2, § 173 Abs. 3 BPG): von der für die Festsetzung der Abgabe zuständigen Behörde;
@@ -886,7 +888,7 @@ beschliesst:
 
 ###### § 80
 
-<sup>1</sup> Vor der Planauflage unterbreiten die Gemeinden Bettingen und Riehen ihre Entwürfe von Zonen-, Linien- und Bebauungsplänen und der nach Art. 47 der Raumplanungsverordnung zu erstattenden Berichte dem Hochbau- und Planungsamt[^57] zur Vorprüfung.
+<sup>1</sup> Vor der Planauflage unterbreiten die Gemeinden Bettingen und Riehen ihre Entwürfe von Zonen-, Linien- und Bebauungsplänen und der nach Art. 47 RPV[^5] zu erstattenden Berichte der Dienststelle Städtebau und Architektur zur Vorprüfung. \*
 
 <sup>2</sup> Die Vorprüfung von Planänderungen kann unterbleiben, wenn keine Interessen der Allgemeinheit oder schutzwürdige Interessen Privater, die der Änderung nicht zugestimmt haben, berührt werden.
 
@@ -894,9 +896,9 @@ beschliesst:
 
 ###### § 80 a \*
 
-<sup>1</sup> Über die Vereinbarkeit von Bauvorhaben mit den Vorschriften über Planungszonen entscheidet das Bauinspektorat[^58] auf Antrag der planenden Behörden.
+<sup>1</sup> Über die Vereinbarkeit von Bauvorhaben mit den Vorschriften über Planungszonen entscheidet die Bewilligungsbehörde auf Antrag der planenden Behörden. \*
 
-<sup>2</sup> Bei Verfügungen über Grundstücke ausserhalb des Baubewilligungsverfahrens entscheidet das Hochbau- und Planungsamt[^59] und bei Planungen der Gemeinden der Gemeinderat.
+<sup>2</sup> Bei Verfügungen über Grundstücke ausserhalb des Baubewilligungsverfahrens entscheidet die Dienststelle Städtebau und Architektur und bei Planungen der Gemeinden der Gemeinderat. \*
 
 <sup>3</sup> Ohne Zustimmung zulässig ist die Veräusserung oder Verpfändung von Grundstücken.
 
@@ -955,7 +957,7 @@ beschliesst:
 
 ###### § 85
 
-<sup>1</sup> Das Bauinspektorat[^60] orientiert die für den Bezug der Abgabe zuständigen Stelle des Bau- und Verkehrsdepartements oder der Gemeinde über den Baubeginn.
+<sup>1</sup> Das Bau- und Gastgewerbeinspektorat orientiert die für den Bezug der Abgabe zuständigen Stelle des Bau- und Verkehrsdepartements oder der Gemeinde über den Baubeginn. \*
 
 <sup>2</sup> Ist die Zahlung bei Baubeginn nicht nachgewiesen, wird den Pflichtigen eine Nachfrist gesetzt und der Verzugszinssatz bekannt gegeben. Ist die grössere Geschossfläche durch eine Ausnahmebewilligung zugestanden worden, wird die Abgabepflicht im Grundbuch angemerkt.
 
@@ -1136,7 +1138,7 @@ beschliesst:
 
 ###### § 102
 
-<sup>1</sup> Vereinreinigungen auf Strassen und Wegen hat zu beseitigen, wer sie verursacht hat.
+<sup>1</sup> Verunreinigungen auf Strassen und Wegen hat zu beseitigen, wer sie verursacht hat. \*
 
 <sup>2</sup> Als Verunreinigungen gelten auch Bemalungen, liegen gelassene oder weggeworfene Gegenstände, Scherben, Streumittelresten und dergleichen.
 
@@ -1176,9 +1178,9 @@ beschliesst:
 
 ###### § 106 \*
 
-<sup>1</sup> Das Bauinspektorat ist[^61] für Verfügungen über Bauverbote und andere Dienstbarkeiten zuständig, deren Änderung oder Löschung der Zustimmung des Bau- und Verkehrsdepartements bedarf.
+<sup>1</sup> Das Bau- und Gastgewerbeinspektorat ist für Verfügungen über Bauverbote und andere Dienstbarkeiten zuständig, deren Änderung oder Löschung der Zustimmung des Bau- und Verkehrsdepartements bedarf. \*
 
-<sup>2</sup> Das Bauinspektorat[^62] lässt nach altem Recht verfügte Anmerkungen von Beseitigungs- und Mehrwertreversen im Grundbuch löschen:
+<sup>2</sup> Das Bau- und Gastgewerbeinspektorat lässt nach altem Recht verfügte Anmerkungen von Beseitigungs- und Mehrwertreversen im Grundbuch löschen: \*
 
 - a) wenn sie wegen Beseitigung des gegen Revers bewilligten Gebäudes gegenstandslos werden;
 - b) wenn seit Beginn eines gegen Revers bewilligten Umbaus 25 Jahre verstrichen sind;
@@ -1186,7 +1188,7 @@ beschliesst:
 
 <sup>3</sup> Befristete Reverse können nach Ablauf der Frist auch von Amtes wegen im Grundbuch gelöscht werden.
 
-<sup>4</sup> Anmerkungen von Beschlüssen, mit denen Strassen als korrektionsbedürftig bezeichnet wurden, und der gestützt darauf ausgestellten Reverse werden auf Antrag des Tiefbauamtes, des Bauinspektorates[^63] oder des zuständigen Gemeinderates im Grundbuch gelöscht.
+<sup>4</sup> Anmerkungen von Beschlüssen, mit denen Strassen als korrektionsbedürftig bezeichnet wurden, und der gestützt darauf ausgestellten Reverse werden auf Antrag des Tiefbauamtes, des Bau- und Gastgewerbeinspektorats oder des zuständigen Gemeinderates im Grundbuch gelöscht. \*
 
 <sup>5</sup> Das Bau- und Verkehrsdepartement veranlasst die Löschung von Dienstbarkeiten, die die Zahlung von Minderwertsentschädigungen an Eigentümerinnen und Eigentümer von Liegenschaften in der Grünzone zum Gegenstand haben.
 
@@ -1393,6 +1395,78 @@ KB 30.12.2000
 | 28.10.2025 | 01.11.2025 | § 103 Abs. 1 | geändert | KB 01.11.2025 |
 | 28.10.2025 | 01.11.2025 | § 103 Abs. 2 | geändert | KB 01.11.2025 |
 | 28.10.2025 | 01.11.2025 | § 103 Abs. 4 | aufgehoben | KB 01.11.2025 |
+| 27.01.2026 | 05.02.2026 | § 1 Abs. 1 | geändert | KB 31.01.2026 |
+| 27.01.2026 | 05.02.2026 | § 2 Abs. 1 | geändert | KB 31.01.2026 |
+| 27.01.2026 | 05.02.2026 | § 2 Abs. 4 | geändert | KB 31.01.2026 |
+| 27.01.2026 | 05.02.2026 | § 3 Abs. 1 | geändert | KB 31.01.2026 |
+| 27.01.2026 | 05.02.2026 | § 3 Abs. 3 | geändert | KB 31.01.2026 |
+| 27.01.2026 | 05.02.2026 | § 4 Abs. 1 | geändert | KB 31.01.2026 |
+| 27.01.2026 | 05.02.2026 | § 5 Abs. 2 | geändert | KB 31.01.2026 |
+| 27.01.2026 | 05.02.2026 | § 19 Abs. 2 | geändert | KB 31.01.2026 |
+| 27.01.2026 | 05.02.2026 | § 23 Abs. 5 | eingefügt | KB 31.01.2026 |
+| 27.01.2026 | 05.02.2026 | § 26 Abs. 2, lit. a) | geändert | KB 31.01.2026 |
+| 27.01.2026 | 05.02.2026 | § 27 Abs. 1 | geändert | KB 31.01.2026 |
+| 27.01.2026 | 05.02.2026 | § 27 Abs. 2 | geändert | KB 31.01.2026 |
+| 27.01.2026 | 05.02.2026 | § 30 Abs. 1 | geändert | KB 31.01.2026 |
+| 27.01.2026 | 05.02.2026 | § 31 Abs. 1 | geändert | KB 31.01.2026 |
+| 27.01.2026 | 05.02.2026 | Titel (5.A.III.)1. | geändert | KB 31.01.2026 |
+| 27.01.2026 | 05.02.2026 | § 33 Abs. 1 | geändert | KB 31.01.2026 |
+| 27.01.2026 | 05.02.2026 | § 34 Abs. 3 | geändert | KB 31.01.2026 |
+| 27.01.2026 | 05.02.2026 | § 34 Abs. 4 | geändert | KB 31.01.2026 |
+| 27.01.2026 | 05.02.2026 | § 34 Abs. 6 | geändert | KB 31.01.2026 |
+| 27.01.2026 | 05.02.2026 | § 36 Abs. 3 | geändert | KB 31.01.2026 |
+| 27.01.2026 | 05.02.2026 | § 37 Abs. 1 | geändert | KB 31.01.2026 |
+| 27.01.2026 | 05.02.2026 | § 37 Abs. 2 | geändert | KB 31.01.2026 |
+| 27.01.2026 | 05.02.2026 | § 38 Abs. 1 | geändert | KB 31.01.2026 |
+| 27.01.2026 | 05.02.2026 | § 38 Abs. 3 | geändert | KB 31.01.2026 |
+| 27.01.2026 | 05.02.2026 | § 38 Abs. 5 | geändert | KB 31.01.2026 |
+| 27.01.2026 | 05.02.2026 | § 38 Abs. 6 | geändert | KB 31.01.2026 |
+| 27.01.2026 | 05.02.2026 | § 40 Abs. 1 | geändert | KB 31.01.2026 |
+| 27.01.2026 | 05.02.2026 | § 40 Abs. 2 | geändert | KB 31.01.2026 |
+| 27.01.2026 | 05.02.2026 | § 41 Abs. 1 | geändert | KB 31.01.2026 |
+| 27.01.2026 | 05.02.2026 | § 42 Abs. 3 | aufgehoben | KB 31.01.2026 |
+| 27.01.2026 | 05.02.2026 | § 43 Abs. 1 | geändert | KB 31.01.2026 |
+| 27.01.2026 | 05.02.2026 | § 44 Abs. 1 | geändert | KB 31.01.2026 |
+| 27.01.2026 | 05.02.2026 | § 45 Abs. 1 | geändert | KB 31.01.2026 |
+| 27.01.2026 | 05.02.2026 | § 45 Abs. 1<sup>bis</sup> | eingefügt | KB 31.01.2026 |
+| 27.01.2026 | 05.02.2026 | § 45 Abs. 2 | geändert | KB 31.01.2026 |
+| 27.01.2026 | 05.02.2026 | § 45 Abs. 3 | geändert | KB 31.01.2026 |
+| 27.01.2026 | 05.02.2026 | § 46 Abs. 1 | geändert | KB 31.01.2026 |
+| 27.01.2026 | 05.02.2026 | § 46 Abs. 2 | geändert | KB 31.01.2026 |
+| 27.01.2026 | 05.02.2026 | § 47 | aufgehoben | KB 31.01.2026 |
+| 27.01.2026 | 05.02.2026 | § 48 Abs. 1 | geändert | KB 31.01.2026 |
+| 27.01.2026 | 05.02.2026 | § 48 Abs. 3 | geändert | KB 31.01.2026 |
+| 27.01.2026 | 05.02.2026 | § 50 Abs. 1 | geändert | KB 31.01.2026 |
+| 27.01.2026 | 05.02.2026 | § 51 Abs. 1 | geändert | KB 31.01.2026 |
+| 27.01.2026 | 05.02.2026 | § 53 Abs. 3 | geändert | KB 31.01.2026 |
+| 27.01.2026 | 05.02.2026 | § 56 Abs. 2 | geändert | KB 31.01.2026 |
+| 27.01.2026 | 05.02.2026 | § 57 Abs. 3 | geändert | KB 31.01.2026 |
+| 27.01.2026 | 05.02.2026 | § 58 Abs. 1 | geändert | KB 31.01.2026 |
+| 27.01.2026 | 05.02.2026 | § 58 Abs. 2 | geändert | KB 31.01.2026 |
+| 27.01.2026 | 05.02.2026 | § 58 Abs. 3 | geändert | KB 31.01.2026 |
+| 27.01.2026 | 05.02.2026 | § 58 Abs. 4 | geändert | KB 31.01.2026 |
+| 27.01.2026 | 05.02.2026 | Titel (5.B.II.1.)a) | geändert | KB 31.01.2026 |
+| 27.01.2026 | 05.02.2026 | § 59 Abs. 1 | geändert | KB 31.01.2026 |
+| 27.01.2026 | 05.02.2026 | § 59 Abs. 2 | geändert | KB 31.01.2026 |
+| 27.01.2026 | 05.02.2026 | § 60 Abs. 1 | geändert | KB 31.01.2026 |
+| 27.01.2026 | 05.02.2026 | § 61 Abs. 1 | geändert | KB 31.01.2026 |
+| 27.01.2026 | 05.02.2026 | § 62 Abs. 2 | geändert | KB 31.01.2026 |
+| 27.01.2026 | 05.02.2026 | § 63 Abs. 1 | geändert | KB 31.01.2026 |
+| 27.01.2026 | 05.02.2026 | § 63 Abs. 2 | geändert | KB 31.01.2026 |
+| 27.01.2026 | 05.02.2026 | § 63 Abs. 3 | geändert | KB 31.01.2026 |
+| 27.01.2026 | 05.02.2026 | § 64 Abs. 1 | geändert | KB 31.01.2026 |
+| 27.01.2026 | 05.02.2026 | § 66 Abs. 2 | geändert | KB 31.01.2026 |
+| 27.01.2026 | 05.02.2026 | § 66 Abs. 3 | geändert | KB 31.01.2026 |
+| 27.01.2026 | 05.02.2026 | § 67 Abs. 1 | geändert | KB 31.01.2026 |
+| 27.01.2026 | 05.02.2026 | § 68 Abs. 1, lit. a) | geändert | KB 31.01.2026 |
+| 27.01.2026 | 05.02.2026 | § 80 Abs. 1 | geändert | KB 31.01.2026 |
+| 27.01.2026 | 05.02.2026 | § 80 a Abs. 1 | geändert | KB 31.01.2026 |
+| 27.01.2026 | 05.02.2026 | § 80 a Abs. 2 | geändert | KB 31.01.2026 |
+| 27.01.2026 | 05.02.2026 | § 85 Abs. 1 | geändert | KB 31.01.2026 |
+| 27.01.2026 | 05.02.2026 | § 102 Abs. 1 | geändert | KB 31.01.2026 |
+| 27.01.2026 | 05.02.2026 | § 106 Abs. 1 | geändert | KB 31.01.2026 |
+| 27.01.2026 | 05.02.2026 | § 106 Abs. 2 | geändert | KB 31.01.2026 |
+| 27.01.2026 | 05.02.2026 | § 106 Abs. 4 | geändert | KB 31.01.2026 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -1400,6 +1474,13 @@ KB 30.12.2000
 |---|---|---|---|---|
 | Erlass | 19.12.2000 | 01.01.2001 | Erstfassung | KB 30.12.2000 |
 | Erlasstitel | 09.12.2008 | 01.01.2009 | geändert | - |
+| § 1 Abs. 1 | 27.01.2026 | 05.02.2026 | geändert | KB 31.01.2026 |
+| § 2 Abs. 1 | 27.01.2026 | 05.02.2026 | geändert | KB 31.01.2026 |
+| § 2 Abs. 4 | 27.01.2026 | 05.02.2026 | geändert | KB 31.01.2026 |
+| § 3 Abs. 1 | 27.01.2026 | 05.02.2026 | geändert | KB 31.01.2026 |
+| § 3 Abs. 3 | 27.01.2026 | 05.02.2026 | geändert | KB 31.01.2026 |
+| § 4 Abs. 1 | 27.01.2026 | 05.02.2026 | geändert | KB 31.01.2026 |
+| § 5 Abs. 2 | 27.01.2026 | 05.02.2026 | geändert | KB 31.01.2026 |
 | § 6 Abs. 3 | 16.05.2006 | 21.05.2006 | aufgehoben | - |
 | § 8 Abs. 2 | 16.05.2006 | 21.05.2006 | aufgehoben | - |
 | § 8 Abs. 3 | 16.05.2006 | 21.05.2006 | aufgehoben | - |
@@ -1427,53 +1508,106 @@ KB 30.12.2000
 | § 17 | 26.02.2013 | 01.07.2013 | totalrevidiert | - |
 | § 17 Abs. 1 | 01.12.2020 | 10.12.2020 | geändert | KB 05.12.2020 |
 | § 17a | 26.02.2013 | 01.07.2013 | eingefügt | - |
+| § 19 Abs. 2 | 27.01.2026 | 05.02.2026 | geändert | KB 31.01.2026 |
 | § 23 Abs. 1 | 19.03.2019 | 01.04.2019 | geändert | KB 23.03.2019 |
 | § 23 Abs. 2 | 19.03.2019 | 01.04.2019 | geändert | KB 23.03.2019 |
 | § 23 Abs. 3 | 19.03.2019 | 01.04.2019 | geändert | KB 23.03.2019 |
+| § 23 Abs. 5 | 27.01.2026 | 05.02.2026 | eingefügt | KB 31.01.2026 |
 | § 26 Abs. 1 | 17.06.2014 | 01.07.2014 | geändert | - |
 | § 26 Abs. 2, lit. a) | 16.05.2006 | 21.05.2006 | eingefügt | - |
+| § 26 Abs. 2, lit. a) | 27.01.2026 | 05.02.2026 | geändert | KB 31.01.2026 |
 | § 26 Abs. 2, lit. c) | 17.06.2014 | 01.07.2014 | eingefügt | - |
 | § 27 Abs. 1 | 16.05.2006 | 21.05.2006 | geändert | - |
+| § 27 Abs. 1 | 27.01.2026 | 05.02.2026 | geändert | KB 31.01.2026 |
 | § 27 Abs. 2 | 16.04.2002 | 05.05.2002 | geändert | - |
+| § 27 Abs. 2 | 27.01.2026 | 05.02.2026 | geändert | KB 31.01.2026 |
 | § 27 Abs. 3 | 28.10.2003 | 01.01.2004 | aufgehoben | - |
 | § 28 Abs. 1 | 16.05.2006 | 21.05.2006 | geändert | - |
 | § 28 Abs. 1, lit. c) | 29.09.2015 | 04.10.2015 | geändert | KB 03.10.2015 |
 | § 29 Abs. 1 | 16.05.2006 | 21.05.2006 | aufgehoben | - |
 | § 30 | 16.05.2006 | 21.05.2006 | totalrevidiert | - |
+| § 30 Abs. 1 | 27.01.2026 | 05.02.2026 | geändert | KB 31.01.2026 |
 | § 31 | 16.05.2006 | 21.05.2006 | totalrevidiert | - |
+| § 31 Abs. 1 | 27.01.2026 | 05.02.2026 | geändert | KB 31.01.2026 |
 | Titel (5.A.II.)3. | 16.05.2006 | 21.05.2006 | eingefügt | - |
+| Titel (5.A.III.)1. | 27.01.2026 | 05.02.2026 | geändert | KB 31.01.2026 |
 | § 33 Abs. 1 | 16.04.2002 | 05.05.2002 | eingefügt | - |
+| § 33 Abs. 1 | 27.01.2026 | 05.02.2026 | geändert | KB 31.01.2026 |
 | § 34 | 16.05.2006 | 21.05.2006 | eingefügt | - |
 | § 34 Abs. 2 | 09.04.2013 | 14.04.2013 | geändert | - |
 | § 34 Abs. 3 | 09.12.2008 | 01.01.2009 | geändert | - |
+| § 34 Abs. 3 | 27.01.2026 | 05.02.2026 | geändert | KB 31.01.2026 |
 | § 34 Abs. 4 | 09.12.2008 | 01.01.2009 | geändert | - |
+| § 34 Abs. 4 | 27.01.2026 | 05.02.2026 | geändert | KB 31.01.2026 |
 | § 34 Abs. 5 | 09.12.2008 | 01.01.2009 | eingefügt | - |
 | § 34 Abs. 6 | 09.12.2008 | 01.01.2009 | eingefügt | - |
+| § 34 Abs. 6 | 27.01.2026 | 05.02.2026 | geändert | KB 31.01.2026 |
 | § 35 Abs. 2 | 16.04.2002 | 05.05.2002 | eingefügt | - |
 | § 35 Abs. 2 | 14.02.2017 | 26.02.2017 | geändert | KB 25.02.2017 |
+| § 36 Abs. 3 | 27.01.2026 | 05.02.2026 | geändert | KB 31.01.2026 |
+| § 37 Abs. 1 | 27.01.2026 | 05.02.2026 | geändert | KB 31.01.2026 |
+| § 37 Abs. 2 | 27.01.2026 | 05.02.2026 | geändert | KB 31.01.2026 |
+| § 38 Abs. 1 | 27.01.2026 | 05.02.2026 | geändert | KB 31.01.2026 |
 | § 38 Abs. 3 | 16.05.2006 | 21.05.2006 | geändert | - |
+| § 38 Abs. 3 | 27.01.2026 | 05.02.2026 | geändert | KB 31.01.2026 |
 | § 38 Abs. 4 | 28.10.2003 | 01.01.2004 | eingefügt | - |
+| § 38 Abs. 5 | 27.01.2026 | 05.02.2026 | geändert | KB 31.01.2026 |
+| § 38 Abs. 6 | 27.01.2026 | 05.02.2026 | geändert | KB 31.01.2026 |
 | § 38a | 01.06.2021 | 10.06.2021 | eingefügt | KB 05.06.2021 |
 | § 39 | 16.05.2006 | 21.05.2006 | aufgehoben | - |
+| § 40 Abs. 1 | 27.01.2026 | 05.02.2026 | geändert | KB 31.01.2026 |
 | § 40 Abs. 2 | 16.04.2002 | 05.05.2002 | geändert | - |
+| § 40 Abs. 2 | 27.01.2026 | 05.02.2026 | geändert | KB 31.01.2026 |
 | § 40 Abs. 3 | 10.08.2012 | 15.08.2010 | aufgehoben | - |
+| § 41 Abs. 1 | 27.01.2026 | 05.02.2026 | geändert | KB 31.01.2026 |
 | § 42 | 16.05.2006 | 21.05.2006 | Titel geändert | - |
 | § 42 Abs. 2 | 16.05.2006 | 21.05.2006 | geändert | - |
 | § 42 Abs. 3 | 16.05.2006 | 21.05.2006 | geändert | - |
+| § 42 Abs. 3 | 27.01.2026 | 05.02.2026 | aufgehoben | KB 31.01.2026 |
+| § 43 Abs. 1 | 27.01.2026 | 05.02.2026 | geändert | KB 31.01.2026 |
+| § 44 Abs. 1 | 27.01.2026 | 05.02.2026 | geändert | KB 31.01.2026 |
 | § 45 Abs. 1 | 16.05.2006 | 21.05.2006 | geändert | - |
+| § 45 Abs. 1 | 27.01.2026 | 05.02.2026 | geändert | KB 31.01.2026 |
+| § 45 Abs. 1<sup>bis</sup> | 27.01.2026 | 05.02.2026 | eingefügt | KB 31.01.2026 |
 | § 45 Abs. 2 | 16.05.2006 | 21.05.2006 | geändert | - |
+| § 45 Abs. 2 | 27.01.2026 | 05.02.2026 | geändert | KB 31.01.2026 |
 | § 45 Abs. 3 | 10.08.2010 | 15.08.2010 | geändert | - |
+| § 45 Abs. 3 | 27.01.2026 | 05.02.2026 | geändert | KB 31.01.2026 |
+| § 46 Abs. 1 | 27.01.2026 | 05.02.2026 | geändert | KB 31.01.2026 |
+| § 46 Abs. 2 | 27.01.2026 | 05.02.2026 | geändert | KB 31.01.2026 |
 | Titel (A.V.5.)c) | 16.05.2006 | 21.05.2006 | eingefügt | - |
 | § 47 | 16.05.2006 | 21.05.2006 | eingefügt | - |
+| § 47 | 27.01.2026 | 05.02.2026 | aufgehoben | KB 31.01.2026 |
 | § 47 Abs. 1 | 08.06.2021 | 17.06.2021 | geändert | KB 12.06.2021 |
+| § 48 Abs. 1 | 27.01.2026 | 05.02.2026 | geändert | KB 31.01.2026 |
+| § 48 Abs. 3 | 27.01.2026 | 05.02.2026 | geändert | KB 31.01.2026 |
 | § 49 | 16.05.2006 | 21.05.2006 | eingefügt | - |
+| § 50 Abs. 1 | 27.01.2026 | 05.02.2026 | geändert | KB 31.01.2026 |
+| § 51 Abs. 1 | 27.01.2026 | 05.02.2026 | geändert | KB 31.01.2026 |
 | § 53 Abs. 1 | 16.05.2006 | 21.05.2006 | geändert | - |
 | § 53 Abs. 2 | 16.05.2006 | 21.05.2006 | geändert | - |
+| § 53 Abs. 3 | 27.01.2026 | 05.02.2026 | geändert | KB 31.01.2026 |
 | Titel (A.VI.)4. | 16.05.2006 | 21.05.2006 | eingefügt | - |
 | § 54 | 16.05.2006 | 21.05.2006 | eingefügt | - |
+| § 56 Abs. 2 | 27.01.2026 | 05.02.2026 | geändert | KB 31.01.2026 |
+| § 57 Abs. 3 | 27.01.2026 | 05.02.2026 | geändert | KB 31.01.2026 |
+| § 58 Abs. 1 | 27.01.2026 | 05.02.2026 | geändert | KB 31.01.2026 |
+| § 58 Abs. 2 | 27.01.2026 | 05.02.2026 | geändert | KB 31.01.2026 |
 | § 58 Abs. 3 | 16.05.2006 | 21.05.2006 | eingefügt | - |
+| § 58 Abs. 3 | 27.01.2026 | 05.02.2026 | geändert | KB 31.01.2026 |
+| § 58 Abs. 4 | 27.01.2026 | 05.02.2026 | geändert | KB 31.01.2026 |
+| Titel (5.B.II.1.)a) | 27.01.2026 | 05.02.2026 | geändert | KB 31.01.2026 |
+| § 59 Abs. 1 | 27.01.2026 | 05.02.2026 | geändert | KB 31.01.2026 |
+| § 59 Abs. 2 | 27.01.2026 | 05.02.2026 | geändert | KB 31.01.2026 |
+| § 60 Abs. 1 | 27.01.2026 | 05.02.2026 | geändert | KB 31.01.2026 |
 | § 61 Abs. 1 | 16.04.2002 | 05.05.2002 | geändert | - |
+| § 61 Abs. 1 | 27.01.2026 | 05.02.2026 | geändert | KB 31.01.2026 |
 | § 61 Abs. 2 | 28.10.2003 | 01.01.2004 | aufgehoben | - |
+| § 62 Abs. 2 | 27.01.2026 | 05.02.2026 | geändert | KB 31.01.2026 |
+| § 63 Abs. 1 | 27.01.2026 | 05.02.2026 | geändert | KB 31.01.2026 |
+| § 63 Abs. 2 | 27.01.2026 | 05.02.2026 | geändert | KB 31.01.2026 |
+| § 63 Abs. 3 | 27.01.2026 | 05.02.2026 | geändert | KB 31.01.2026 |
+| § 64 Abs. 1 | 27.01.2026 | 05.02.2026 | geändert | KB 31.01.2026 |
 | Titel (5.B.III.)2. | 17.06.2014 | 01.07.2014 | geändert | KB 21.06.2014 |
 | Titel (5.B.III.)2. | 17.06.2014 | 26.10.2014 | geändert | - |
 | § 65 | 17.06.2014 | 01.07.2014 | totalrevidiert | - |
@@ -1483,7 +1617,11 @@ KB 30.12.2000
 | § 66 Abs. 1, lit. b) | 05.05.2020 | 01.07.2020 | geändert | KB 09.05.2020 |
 | § 66 Abs. 1, lit. c) | 28.06.2016 | 01.07.2016 | geändert | KB 02.07.2016 |
 | § 66 Abs. 1, lit. c) | 05.05.2020 | 01.07.2020 | geändert | KB 09.05.2020 |
+| § 66 Abs. 2 | 27.01.2026 | 05.02.2026 | geändert | KB 31.01.2026 |
+| § 66 Abs. 3 | 27.01.2026 | 05.02.2026 | geändert | KB 31.01.2026 |
+| § 67 Abs. 1 | 27.01.2026 | 05.02.2026 | geändert | KB 31.01.2026 |
 | Titel (5.)D. | 22.05.2018 | 01.01.2019 | geändert | KB 26.05.2018 |
+| § 68 Abs. 1, lit. a) | 27.01.2026 | 05.02.2026 | geändert | KB 31.01.2026 |
 | § 68 Abs. 1, lit. c) | 22.05.2018 | 01.01.2019 | aufgehoben | KB 26.05.2018 |
 | § 68 Abs. 1, lit. f) | 17.06.2014 | 01.07.2014 | eingefügt | - |
 | § 68 Abs. 2 | 16.04.2002 | 05.05.2002 | geändert | - |
@@ -1532,81 +1670,31 @@ KB 30.12.2000
 | Titel (2.A.I.)7. | 19.09.2023 | 28.09.2023 | aufgehoben | KB 23.09.2023 |
 | § 77 | 19.09.2023 | 28.09.2023 | aufgehoben | KB 23.09.2023 |
 | § 79 Abs. 2 | 16.04.2002 | 05.05.2002 | eingefügt | - |
+| § 80 Abs. 1 | 27.01.2026 | 05.02.2026 | geändert | KB 31.01.2026 |
 | § 80 a | 16.04.2002 | 05.05.2002 | eingefügt | - |
+| § 80 a Abs. 1 | 27.01.2026 | 05.02.2026 | geändert | KB 31.01.2026 |
+| § 80 a Abs. 2 | 27.01.2026 | 05.02.2026 | geändert | KB 31.01.2026 |
 | § 80 b | 16.05.2006 | 21.05.2006 | eingefügt | - |
 | § 80 b Abs. 1 | 22.05.2018 | 01.01.2019 | geändert | KB 26.05.2018 |
+| § 85 Abs. 1 | 27.01.2026 | 05.02.2026 | geändert | KB 31.01.2026 |
 | § 86 | 16.05.2006 | 21.05.2006 | eingefügt | - |
 | § 93 Abs. 2 | 16.05.2006 | 21.05.2006 | aufgehoben | - |
 | § 94 a | 09.12.2008 | 01.01.2009 | eingefügt | - |
 | § 95 Abs. 1, lit. a) | 15.04.2014 | 25.04.2014 | geändert | - |
 | § 98 Abs. 4 | 16.05.2006 | 21.05.2006 | eingefügt | - |
 | § 101 Abs. 2 | 16.05.2006 | 21.05.2006 | eingefügt | - |
+| § 102 Abs. 1 | 27.01.2026 | 05.02.2026 | geändert | KB 31.01.2026 |
 | § 103 Abs. 1 | 28.10.2025 | 01.11.2025 | geändert | KB 01.11.2025 |
 | § 103 Abs. 2 | 28.10.2025 | 01.11.2025 | geändert | KB 01.11.2025 |
 | § 103 Abs. 4 | 28.10.2025 | 01.11.2025 | aufgehoben | KB 01.11.2025 |
 | § 106 | 16.04.2002 | 05.05.2002 | eingefügt | - |
+| § 106 Abs. 1 | 27.01.2026 | 05.02.2026 | geändert | KB 31.01.2026 |
+| § 106 Abs. 2 | 27.01.2026 | 05.02.2026 | geändert | KB 31.01.2026 |
+| § 106 Abs. 4 | 27.01.2026 | 05.02.2026 | geändert | KB 31.01.2026 |
 | § 108 | 18.10.2005 | 01.01.2006 | aufgehoben | - |
 
 [^1]: SG 730.100.
-[^2]: umbenannt von Hochbau- und Planungsamt in Abteilung Städtebau und Architektur
-[^3]: umbenannt von Hochbau- und Planungsamt in Abteilung Städtebau und Architektur
-[^4]: umbenannt von Hochbau- und Planungsamt in Abteilung Städtebau und Architektur
-[^5]: § 2 Abs. 4: Umbenennung in Bau- und Gastgewerbeinspektorat.
-[^6]: umbenannt von Hochbau- und Planungsamt in Abteilung Städtebau und Architektur
-[^7]: § 3 Abs. 1: Jetzt: Bau- und Gastgewerbeinspektorat.
-[^8]: umbenannt von Hochbau- und Planungsamt in Abteilung Städtebau und Architektur
-[^9]: umbenannt von Hochbau- und Planungsamt in Abteilung Städtebau und Architektur
-[^10]: umbenannt von Hochbau- und Planungsamt in Abteilung Städtebau und Architektur
-[^11]: Softwarebedingte, redaktionelle Einfügung von Gliederungsbuchstaben oder -ziffern.
-[^12]: § 19 Abs. 2: Jetzt: Bau- und Gastgewerbeinspektorat.
-[^13]: § 27 Abs. 1: Jetzt: Bau- und Gastgewerbeinspektorat.
-[^14]: § 27 Abs. 2: Jetzt: Bau- und Gastgewerbeinspektorat.
-[^15]: § 30: Jetzt: Bau- und Gastgewerbeinspektorat.
-[^16]: § 31: Jetzt: Bau- und Gastgewerbeinspektorat.
-[^17]: Titel: Jetzt: Bau- und Gastgewerbeinspektorat.
-[^18]: § 33: Jetzt: Bau- und Gastgewerbeinspektorat.
-[^19]: § 34 Abs. 3: Jetzt: Bau- und Gastgewerbeinspektorat.
-[^20]: § 34 Abs. 6: Jetzt: Bau- und Gastgewerbeinspektorat.
-[^21]: § 36 Abs. 3: Jetzt: Bau- und Gastgewerbeinspektorat.
-[^22]: § 37 Abs. 1: Jetzt: Bau- und Gastgewerbeinspektorat.
-[^23]: § 37 Abs. 2: Jetzt: Bau- und Gastgewerbeinspektorat.
-[^24]: § 38 Abs. 5: Jetzt: Bau- und Gastgewerbeinspektorat.
-[^25]: § 38 Abs. 6: Jetzt: Bau- und Gastgewerbeinspektorat.
-[^26]: § 40 Abs. 1: Jetzt: Bau- und Gastgewerbeinspektorat.
-[^27]: § 40 Abs. 2: Jetzt: Bau- und Gastgewerbeinspektorat.
-[^28]: § 41 Abs. 1: Jetzt: Bau- und Gastgewerbeinspektorat.
-[^29]: § 43: Jetzt: Bau- und Gastgewerbeinspektorat.
-[^30]: § 44: Jetzt: Bau- und Gastgewerbeinspektorat.
-[^31]: § 45 Abs. 1: Jetzt: Bau- und Gastgewerbeinspektorat.
-[^32]: § 46 Abs. 1: Jetzt: Bau- und Gastgewerbeinspektorat.
-[^33]: § 46 Abs. 2: Jetzt: Bau- und Gastgewerbeinspektorat.
-[^34]: § 48 Abs. 1: Jetzt: Bau- und Gastgewerbeinspektorat.
-[^35]: § 48 Abs. 3: Jetzt: Bau- und Gastgewerbeinspektorat.
-[^36]: § 50: Jetzt: Bau- und Gastgewerbeinspektorat.
-[^37]: § 51 Abs. 1: Jetzt: Bau- und Gastgewerbeinspektorat.
-[^38]: § 53 Abs. 3: Jetzt: Bau- und Gastgewerbeinspektorat.
-[^39]: § 56 Abs. 2: Jetzt: Bau- und Gastgewerbeinspektorat.
-[^40]: § 57 Abs. 3: Jetzt: Bau- und Gastgewerbeinspektorat.
-[^41]: § 58 Abs. 1: Jetzt: Bau- und Gastgewerbeinspektorat.
-[^42]: § 58 Abs. 2: Jetzt: Bau- und Gastgewerbeinspektorat.
-[^43]: § 58 Abs. 3: Jetzt: Bau- und Gastgewerbeinspektorat.
-[^44]: Titel: Jetzt: Bau- und Gastgewerbeinspektorat.
-[^45]: § 59 Abs. 1: Jetzt: Bau- und Gastgewerbeinspektorat.
-[^46]: § 59 Abs. 2: Jetzt: Bau- und Gastgewerbeinspektorat.
-[^47]: § 60: Jetzt: Bau- und Gastgewerbeinspektorat.
-[^48]: § 61: Jetzt: Bau- und Gastgewerbeinspektorat.
-[^49]: § 62: Jetzt: Bau- und Gastgewerbeinspektorat.
-[^50]: § 63 Abs. 1: Jetzt: Bau- und Gastgewerbeinspektorat.
-[^51]: § 63 Abs. 2: Jetzt: Bau- und Gastgewerbeinspektorat.
-[^52]: § 64: Jetzt: Bau- und Gastgewerbeinspektorat.
-[^53]: § 66 Abs. 2: Jetzt: Bau- und Gastgewerbeinspektorat.
-[^54]: § 66 Abs. 3: Jetzt: Bau- und Gastgewerbeinspektorat.
-[^55]: § 67: Jetzt: Bau- und Gastgewerbeinspektorat.
-[^56]: § 68 Abs. 1 lit. a: Jetzt: Bau- und Gastgewerbeinspektorat.
-[^57]: umbenannt von Hochbau- und Planungsamt in Abteilung Städtebau und Architektur
-[^58]: § 80a Abs. 1: Jetzt: Bau- und Gastgewerbeinspektorat.
-[^59]: umbenannt von Hochbau- und Planungsamt in Abteilung Städtebau und Architektur
-[^60]: § 85 Abs. 1: Jetzt: Bau- und Gastgewerbeinspektorat.
-[^61]: § 106 Abs. 1: Jetzt: Bau- und Gastgewerbeinspektorat.
-[^62]: § 106 Abs. 2: Jetzt: Bau- und Gastgewerbeinspektorat.
-[^63]: § 106 Abs. 4: Jetzt: Bau- und Gastgewerbeinspektorat.
+[^2]: Softwarebedingte, redaktionelle Einfügung von Gliederungsbuchstaben oder -ziffern.
+[^3]: SG 730.100
+[^4]: SR 700.1 (Raumplanungsverordnung, RPV, vom 28. Juni 2000)
+[^5]: SR 700.1
