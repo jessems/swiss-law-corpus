@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2023/410"
 title: "Accordo del 23 dicembre 2020 tra la Confederazione Svizzera e la Repubblica Italiana relativo all’imposizione dei lavoratori frontalieri"
 lang: "it"
-version: "2024-02-21"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2023/410/20240221/it/xml/fedlex-data-admin-ch-eli-cc-2023-410-20240221-it-xml-2.xml"
+version: "2026-02-09"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2023/410/20260209/it/xml/fedlex-data-admin-ch-eli-cc-2023-410-20260209-it-xml.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Accordo <br>tra la Confederazione Svizzera e la Repubblica Italiana relativo all
 
 Concluso il 23 dicembre 2020<br>Approvato dall’Assemblea federale il 18 marzo 2022[^1]<br>Entrato in vigore mediante scambio di note il 17 luglio 2023
 
-(Stato 21 febbraio 2024)
+(Stato 9 febbraio 2026)
 
 Il Consiglio federale svizzero<br>ed<br>il Governo della Repubblica Italiana,
 
@@ -158,7 +158,9 @@ All’atto della firma dell’Accordo concluso in data odierna tra la Confederaz
 
 1. Qualora uno degli Stati contraenti dovesse modificare sostanzialmente il proprio sistema d’imposizione, i due Stati contraenti si consulteranno immediatamente vicendevolmente al fine di valutare possibili modifiche necessarie dell’Accordo. In particolare, viene ad esempio considerato un cambiamento sostanziale il passaggio da un sistema d’imposizione mondiale dei residenti ad un sistema d’imposizione territoriale.
 
-2. Con riferimento al punto iii. della lettera b) dell’articolo 2, resta inteso che, a meno che le autorità competenti decidano diversamente, ad un lavoratore frontaliere che soddisfa le condizioni dei punti i. e ii. della lettera b) dell’articolo 2, è consentito, in linea di principio, di non rientrare quotidianamente al proprio domicilio nello Stato di residenza, per motivi professionali, per un massimo di 45 giorni in un anno civile. I giorni di ferie e di malattia non sono conteggiati in questo limite.
+2.1. Con riferimento al punto iii. della lettera b) dell’articolo 2, resta inteso che, a meno che le autorità competenti decidano diversamente, ad un lavoratore frontaliere che soddisfa le condizioni dei punti i. e ii. della lettera b) dell’articolo 2, è consentito, in linea di principio, di non rientrare quotidianamente al proprio domicilio nello Stato di residenza, per motivi professionali, per un massimo di 45 giorni in un anno civile. I giorni di ferie e di malattia non sono conteggiati in questo limite.
+
+2.2. Con riferimento all’articolo 2, lettera b) dell’Accordo, resta inteso che il lavoratore frontaliere può svolgere al massimo il 25 per cento della sua attività di lavoro dipendente in modalità di telelavoro presso il proprio domicilio nello Stato di residenza nel corso di un anno civile, senza che ciò comporti alcuna modifica dello *status* di lavoratore frontaliere ai sensi dell’Accordo. Tale facoltà vale per tutti i lavoratori frontalieri, così come definiti all’articolo 2, lettera b) dell’Accordo, ivi inclusi coloro che beneficiano del regime transitorio previsto all’articolo 9 dell’Accordo. Non intervenendo alcuna modifica dello *status* di lavoratore frontaliere, nonostante l’articolo 3 dell’Accordo, i salari, gli stipendi e le altre remunerazioni analoghe ricevute dai lavoratori frontalieri e pagate da un datore di lavoro quale corrispettivo di un’attività di lavoro dipendente, svolta in modalità di telelavoro presso il proprio domicilio nello Stato di residenza, fino a un massimo del 25 per cento del tempo di lavoro, sono considerati, ai fini dell’imposizione, quali giorni di lavoro svolti nell’altro Stato contraente presso il datore di lavoro.
 
 3. In relazione ad un potenziale ulteriore sviluppo del telelavoro, gli Stati contraenti si consulteranno periodicamente per verificare se si rendono necessarie modifiche o integrazioni al precedente punto 2 del presente Protocollo aggiuntivo. Resta salva la facoltà degli Stati contraenti di concordare, con procedura di amichevole composizione di cui all’articolo 26, paragrafo 3, della Convenzione contro le doppie imposizioni del 1976[^15], dell’interpretazione o dell’applicazione del presente Accordo in relazione al telelavoro, ivi incluso in situazioni eccezionali.
 

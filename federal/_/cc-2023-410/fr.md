@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2023/410"
 title: "Accord du 23 décembre 2020 entre la Confédération suisse et la République italienne relatif à l’imposition des travailleurs frontaliers"
 lang: "fr"
-version: "2024-02-21"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2023/410/20240221/fr/xml/fedlex-data-admin-ch-eli-cc-2023-410-20240221-fr-xml-2.xml"
+version: "2026-02-09"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2023/410/20260209/fr/xml/fedlex-data-admin-ch-eli-cc-2023-410-20260209-fr-xml.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Accord<br>entre la Confédération suisse et la République italienne relatif à
 
 Conclu le 23 décembre 2020<br>Approuvé par l’Assemblée fédérale le 18 mars 2022[^1]<br>Entré en vigueur par échange de notes le 17 juillet 2023
 
-(État le 21 février 2024)
+(État le 9 février 2026)
 
 Le Conseil fédéral suisse<br>et<br>le Gouvernement de la République italienne,
 
@@ -158,7 +158,9 @@ Lors de la signature de l’Accord relatif à l’imposition des travailleurs fr
 
 1. Si l’un des États contractants devait modifier substantiellement son système d’imposition, les deux États contractants se consulteront immédiatement pour évaluer l’éventuelle nécessité de modifier l’Accord. En particulier est considéré par exemple comme un changement substantiel le passage d’un système d’imposition mondiale à un système d’imposition territoriale.
 
-2. En relation avec le point iii. de la let. b de l’art. 2, il est entendu que, sous réserve d’une décision contraire des autorités compétentes, un travailleur frontalier remplissant les conditions prévues par les points i. et ii. de la let. b de l’art. 2, a en principe le droit de ne pas retourner quotidiennement à son domicile dans son État de résidence, pour des raisons professionnelles, pendant 45 jours au plus par année civile. Les jours de vacances ou de maladie ne sont pas comptés dans cette limite.
+2.1. En ce qui concerne le pt. iii. de la let. b de l’art. 2, il est entendu que, sous réserve d’une décision contraire des autorités compétentes, un travailleur frontalier remplissant les conditions prévues par les points i. et ii. de la let. b de l’art. 2, a en principe le droit de ne pas retourner quotidiennement à son domicile dans son État de résidence, pour des raisons professionnelles, pendant 45 jours au plus par année civile. Les jours de vacances ou de maladie ne sont pas comptés dans cette limite.
+
+2.2. En ce qui concerne l’art. 2, let. b de l’Accord, il est entendu qu’un travailleur frontalier peut exercer au maximum 25 pour cent de son activité lucrative dépendante en télétravail, à son domicile, dans l’État de résidence, au cours d’une année civile, sans que cela n’entraîne de changement du statut de travailleur frontalier au sens de l’Accord. Cette possibilité s’applique à tous les travailleurs frontaliers, tels que définis à l’art. 2, let. b de l’Accord, y compris ceux qui bénéficient du régime transitoire prévu à l’art. 9 de l’Accord. Compte tenu du fait que le statut de travailleur frontalier n’est pas modifié, nonobstant l’art. 3 de l’Accord, les salaires, traitements et autres rémunérations similaires perçus par les travailleurs frontaliers et versés par un employeur au titre de rémunération d’une activité lucrative dépendante effectuée en télétravail, à domicile, dans leur État de résidence, à concurrence de 25 pour cent du temps de travail, sont considérés, aux fins d’imposition, comme des jours travaillés dans l’autre État contractant, auprès de l’employeur.
 
 3. En ce qui concerne le développement potentiel ultérieur du télétravail, les États contractants se consulteront périodiquement afin de déterminer si des modifications ou des ajouts au par. 2 du présent protocole additionnel sont nécessaires. La phrase précédente ne porte pas atteinte au droit des États contractants de convenir, selon la procédure amiable prévue au par. 3 de l’art. 26 de la Convention de 1976 contre la double imposition[^15], de l’interprétation ou de l’application du présent Accord en ce qui concerne le télétravail, y compris dans des situations exceptionnelles.
 
