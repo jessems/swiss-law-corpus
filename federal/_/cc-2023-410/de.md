@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2023/410"
 title: "Abkommen vom 23. Dezember 2020 zwischen der Schweizerischen Eidgenossenschaft und der Italienischen Republik über die Besteuerung der Grenzgängerinnen und Grenzgänger"
 lang: "de"
-version: "2024-02-21"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2023/410/20240221/de/xml/fedlex-data-admin-ch-eli-cc-2023-410-20240221-de-xml-2.xml"
+version: "2026-02-09"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2023/410/20260209/de/xml/fedlex-data-admin-ch-eli-cc-2023-410-20260209-de-xml.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Abkommen<br>zwischen der Schweizerischen Eidgenossenschaft und der Italienischen
 
 Abgeschlossen am 23. Dezember 2020 <br>Von der Bundesversammlung genehmigt am 18. März 2022[^1] <br>In Kraft getreten durch Notenaustausch am 17. Juli 2023
 
-(Stand am 21. Februar 2024)
+(Stand am 9. Februar 2026)
 
 Der Schweizerische Bundesrat <br>und <br>die Regierung der Italienischen Republik,
 
@@ -158,7 +158,9 @@ Bei der Unterzeichnung des heute zwischen der Schweizerischen Eidgenossenschaft 
 
 1. Falls ein Vertragsstaat das eigene Besteuerungssystem wesentlich ändert, konsultieren die beiden Vertragsstaaten einander umgehend, um mögliche notwendige Änderungen des Abkommens zu beurteilen. Als wesentliche Änderung gilt beispielsweise insbesondere der Wechsel von der Besteuerung nach dem Welteinkommensprinzip zur Besteuerung nach dem Territorialitätsprinzip.
 
-2. Hinsichtlich Artikel 2 Buchstabe b Ziffer iii besteht Einvernehmen darüber, dass es einer Grenzgängerin oder einem Grenzgänger, die oder der die Voraussetzungen nach Artikel 2 Buchstabe b Ziffern i und ii erfüllt, grundsätzlich gestattet ist, an höchstens 45 Tagen pro Kalenderjahr aus beruflichen Gründen nicht an ihr oder sein Hauptsteuerdomizil im Ansässigkeitsstaat zurückzukehren, sofern die zuständigen Behörden nichts anderes beschliessen. Ferien- und Krankheitstage fallen nicht unter diese Begrenzung.
+2.1 Hinsichtlich Artikel 2 Buchstabe b Ziffer iii besteht Einvernehmen darüber, dass es einer Grenzgängerin oder einem Grenzgänger, die oder der die Voraussetzungen nach Artikel 2 Buchstabe b Ziffern i und ii erfüllt, grundsätzlich gestattet ist, an höchstens 45 Tagen pro Kalenderjahr aus beruflichen Gründen nicht an ihr oder sein Hauptsteuerdomizil im Ansässigkeitsstaat zurückzukehren, sofern die zuständigen Behörden nichts anderes beschliessen. Ferien- und Krankheitstage fallen nicht unter diese Begrenzung.
+
+2.2. Hinsichtlich Artikel 2 Buchstabe b des Abkommens besteht Einvernehmen darüber, dass die Grenzgängerin oder der Grenzgänger während eines Kalenderjahres höchstens 25 Prozent ihrer bzw. seiner unselbstständigen Erwerbstätigkeit in Form von Telearbeit zu Hause im Ansässigkeitsstaat ausüben kann, ohne dass es zu einer Änderung des Status als Grenzgängerin oder Grenzgänger im Sinne des Abkommens kommt. Diese Möglichkeit gilt für alle Grenzgängerinnen und Grenzgänger gemäss der Definition in Artikel 2 Buchstabe b des Abkommens einschliesslich derjenigen, die unter die in Artikel 9 des Abkommens vorgesehene Übergangsregelung fallen. Da es nicht zu einer Änderung des Status als Grenzgängerin oder Grenzgänger kommt, werden, ungeachtet von Artikel 3 des Abkommens, die Gehälter, Löhne und ähnlichen Vergütungen, die von den Grenzgängerinnen und Grenzgängern bezogen und von einem Arbeitgeber für eine unselbstständige Erwerbstätigkeit gezahlt werden, die bis maximal 25 Prozent der Arbeitszeit in Form von Telearbeit zu Hause im Ansässigkeitsstaat ausgeübt wird, für die Besteuerung den im anderen Vertragsstaat beim Arbeitgeber geleisteten Arbeitstagen zugeordnet.
 
 3. Im Zusammenhang mit der möglichen Weiterentwicklung der Telearbeit konsultieren die Vertragsstaaten einander regelmässig, um festzustellen, ob Änderungen oder Ergänzungen des Absatzes 2 dieses Zusatzprotokolls erforderlich sind. Dies berührt nicht das Recht der Vertragsstaaten, im Rahmen des Verständigungsverfahrens nach Artikel 26 Absatz 3 des Doppelbesteuerungsabkommens von 1976[^15] eine Vereinbarung über die Auslegung oder Anwendung dieses Abkommens in Bezug auf die Telearbeit zu treffen, auch in Ausnahmesituationen.
 
