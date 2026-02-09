@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1996/3393_3393_3393"
 title: "Ordinanza del 20 novembre 1996 sull'imposizione degli oli minerali (OIOm)"
 short: "OIOm"
 lang: "it"
-version: "2026-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/3393_3393_3393/20260101/it/xml/fedlex-data-admin-ch-eli-cc-1996-3393_3393_3393-20260101-it-xml.xml"
+version: "2026-02-10"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1996/3393_3393_3393/20260210/it/xml/fedlex-data-admin-ch-eli-cc-1996-3393_3393_3393-20260210-it-xml-4.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza <br>sull’imposizione degli oli minerali
 
 (OIOm)
 
-del 20 novembre 1996 (Stato 1° gennaio 2026)
+del 20 novembre 1996 (Stato 10 febbraio 2026)
 
 Il Consiglio federale svizzero,
 
@@ -325,9 +325,9 @@ L’importatore o lo stabilimento di fabbricazione deve comunicare immediatament
 La riserva d’uso ha il seguente tenore:
 
 - a. per l’olio da riscaldamento: «Questo olio è stato tassato ad un’aliquota di favore e può pertanto essere destinato solo al riscaldamento. Qualsiasi altro uso (ad es. come carburante o per la pulizia) è vietato. Le infrazioni sono punite conformemente alla legge sull’imposizione degli oli minerali»;
-- b. per le altre merci: «Questa merce è stata tassata ad un’aliquota di favore e può pertanto essere impiegata solo per gli scopi menzionati nella riserva d’uso notificata sulla fattura».
+- b.[^46] per le altre merci: «Questa merce è stata tassata ad un’aliquota di favore e può pertanto essere impiegata solo per gli scopi menzionati nell’impegno d’impiego o nella riserva d’uso notificata sulla fattura».
 
-<sup>3</sup> Per le altre merci di cui al capoverso 2 lettera b l’autorità fiscale può accettare una formulazione diversa della riserva d’uso, a condizione che il contenuto corrisponda a quello del capoverso 2 lettera b.[^46]
+<sup>3</sup> Per le altre merci di cui al capoverso 2 lettera b l’autorità fiscale può accettare una formulazione diversa della riserva d’uso, a condizione che il contenuto corrisponda a quello del capoverso 2 lettera b.[^47]
 
 ###### Art. 25 Olio da riscaldamento extra leggero
 
@@ -339,13 +339,13 @@ La riserva d’uso ha il seguente tenore:
 
 ## Sezione 1: Forniture nell’ambito delle relazioni diplomatiche e consolari
 
-###### Art. 26[^47] Beneficiari
+###### Art. 26[^48] Beneficiari
 
 <sup>1</sup>
 
 Hanno diritto al carburante esente da imposta:
 
-- a. i beneficiari istituzionali ai sensi dell’articolo 2 capoverso 1 della legge del 22 giugno 2007[^48] sullo Stato ospite che godono di privilegi doganali in virtù del diritto internazionale, di accordi conclusi o di decisioni prese conformemente alla legge sullo Stato ospite;
+- a. i beneficiari istituzionali ai sensi dell’articolo 2 capoverso 1 della legge del 22 giugno 2007[^49] sullo Stato ospite che godono di privilegi doganali in virtù del diritto internazionale, di accordi conclusi o di decisioni prese conformemente alla legge sullo Stato ospite;
 - b. le persone beneficiarie ai sensi dell’articolo 2 capoverso 2 della legge sullo Stato ospite che godono di privilegi doganali in virtù del diritto internazionale, di accordi conclusi o di decisioni prese conformemente alla legge sullo Stato ospite;
 - c. i capi di Stato e di Governo nonché altri membri del Governo durante lo svolgimento effettivo di una funzione ufficiale in Svizzera.
 
@@ -354,9 +354,9 @@ Hanno diritto al carburante esente da imposta:
 Non hanno diritto al carburante esente da imposta:
 
 - a. i cittadini svizzeri;
-- b. le persone di nazionalità estera con un permesso di dimora secondo la legge federale del 16 dicembre 2005[^49] sugli stranieri e la loro integrazione[^50] che lavorano presso una missione diplomatica, una missione permanente o un’altra rappresentanza presso organizzazioni intergovernative oppure un posto consolare.
+- b. le persone di nazionalità estera con un permesso di dimora secondo la legge federale del 16 dicembre 2005[^50] sugli stranieri e la loro integrazione[^51] che lavorano presso una missione diplomatica, una missione permanente o un’altra rappresentanza presso organizzazioni intergovernative oppure un posto consolare.
 
-###### Art. 27[^51] Utilizzazione di carburante esente da imposta in veicoli stradali
+###### Art. 27[^52] Utilizzazione di carburante esente da imposta in veicoli stradali
 
 <sup>1</sup> Un beneficiario ai sensi dell’articolo 26 può acquistare carburante esente da imposta destinato a essere utilizzato in veicoli stradali solo se è in possesso di una carta carburante.
 
@@ -371,7 +371,7 @@ Il carburante può essere utilizzato esclusivamente per corse:
 - a. effettuate da un beneficiario istituzionale ai sensi dell’articolo 26 capoverso 1 lettera a per l’adempimento di funzioni ufficiali;
 - b. effettuate da una persona beneficiaria ai sensi dell’articolo 26 capoverso 1 lettera b o da una persona ai sensi dell’articolo 26 capoverso 1 lettera c per uso personale.
 
-###### Art. 28[^52] Carta carburante
+###### Art. 28[^53] Carta carburante
 
 <sup>1</sup> Le carte carburante vanno chieste ai competenti uffici di emissione designati dall’autorità fiscale.
 
@@ -384,7 +384,7 @@ La carta carburante deve essere restituita immediatamente all’ufficio di emiss
 - a. il veicolo menzionatovi è alienato;
 - b. il beneficiario perde il diritto al carburante esente da imposta.
 
-###### Art. 28a[^53] Utilizzazione di carburante esente da imposta in altri veicoli e macchine
+###### Art. 28a[^54] Utilizzazione di carburante esente da imposta in altri veicoli e macchine
 
 <sup>1</sup>
 
@@ -393,11 +393,11 @@ Il carburante esente da imposta può essere utilizzato in veicoli e macchine div
 - a. da un beneficiario istituzionale ai sensi dell’articolo 26 capoverso 1 lettera a: per l’adempimento di funzioni ufficiali;
 - b. da una persona beneficiaria ai sensi dell’articolo 26 capoverso 1 lettera b o da una persona ai sensi dell’articolo 26 capoverso 1 lettera c: per uso personale.
 
-<sup>2</sup> Per gli aeromobili di beneficiari ai sensi dell’articolo 26 il carburante è esente da imposta se è utilizzato secondo il capoverso 1 e se il rifornimento avviene su un aerodromo doganale ai sensi dell’articolo 22 della legge del 18 marzo 2005[^54] sulle dogane. In casi eccezionali e d’intesa con il Dipartimento federale degli affari esteri, l’autorità fiscale può autorizzare il rifornimento su altri aerodromi.
+<sup>2</sup> Per gli aeromobili di beneficiari ai sensi dell’articolo 26 il carburante è esente da imposta se è utilizzato secondo il capoverso 1 e se il rifornimento avviene su un aerodromo doganale ai sensi dell’articolo 22 della legge del 18 marzo 2005[^55] sulle dogane. In casi eccezionali e d’intesa con il Dipartimento federale degli affari esteri, l’autorità fiscale può autorizzare il rifornimento su altri aerodromi.
 
 <sup>3</sup> L’autorità fiscale definisce la procedura per la consegna di carburante esente da imposta.
 
-###### Art. 28b[^55] Combustibili esenti da imposta
+###### Art. 28b[^56] Combustibili esenti da imposta
 
 <sup>1</sup>
 
@@ -434,10 +434,10 @@ L’energia industriale esente da imposta comprende l’energia utilizzata per l
 
 <sup>1</sup>
 
-I carburanti acquistati negli aerodromi doganali a tenore dell’articolo 22 della legge del 18 marzo 2005[^56] sulle dogane destinati al rifornimento di aeromobili impiegati nel traffico di linea sono esenti da imposta, sempre che siano utilizzati:[^57]
+I carburanti acquistati negli aerodromi doganali a tenore dell’articolo 22 della legge del 18 marzo 2005[^57] sulle dogane destinati al rifornimento di aeromobili impiegati nel traffico di linea sono esenti da imposta, sempre che siano utilizzati:[^58]
 
 - a. per voli secondo orario a destinazione dell’estero;
-- b.[^58] per voli tra aerodromi svizzeri che permettono la corrispondenza con un volo secondo orario in provenienza dall’estero o a destinazione dell’estero;
+- b.[^59] per voli tra aerodromi svizzeri che permettono la corrispondenza con un volo secondo orario in provenienza dall’estero o a destinazione dell’estero;
 - c. per voli tra aerodromi svizzeri, necessari al fine della revisione o della manutenzione dell’aeromobile o ai fini del suo impiego per un volo secondo orario a destinazione dell’estero (voli di collaudo);
 - d. per voli scuola o voli di prova;
 - e. per la prova al suolo di motori.
@@ -447,16 +447,16 @@ I carburanti acquistati negli aerodromi doganali a tenore dell’articolo 22 del
 I carburanti acquistati negli aerodromi doganali per rifornire altri aeromobili sono esenti da imposta, se:
 
 - a. sono acquistati prima del loro decollo per un volo diretto a destinazione dell’estero;
-- b.[^59] il volo serve, dietro controprestazione, a trasportare persone o merci oppure a fornire prestazioni di servizio; e
-- c. per il volo si dispone di un’autorizzazione d’esercizio o di un’autorizzazione per scuole di pilotaggio.[^60]
+- b.[^60] il volo serve, dietro controprestazione, a trasportare persone o merci oppure a fornire prestazioni di servizio; e
+- c. per il volo si dispone di un’autorizzazione d’esercizio o di un’autorizzazione per scuole di pilotaggio.[^61]
 
 <sup>3</sup> Trattandosi di aeromobili esteri, i capoversi 1 e 2 sono applicabili unicamente se lo Stato estero accorda la reciprocità.
 
-<sup>3bis</sup> Il petrolio per aeromobili destinato al rifornimento di aeromobili esteri in correlazione con lavori di manutenzione, di riparazione e di trasformazione in officine svizzere indi involo a destinazione dell’estero è esente da imposta. Il petrolio per aeromobili utilizzato nei test di reattori sul banco di prova beneficia di un’agevolazione fiscale; il DFF fissa l’aliquota d’imposta.[^61]
+<sup>3bis</sup> Il petrolio per aeromobili destinato al rifornimento di aeromobili esteri in correlazione con lavori di manutenzione, di riparazione e di trasformazione in officine svizzere indi involo a destinazione dell’estero è esente da imposta. Il petrolio per aeromobili utilizzato nei test di reattori sul banco di prova beneficia di un’agevolazione fiscale; il DFF fissa l’aliquota d’imposta.[^62]
 
 <sup>4</sup> Sono considerati voli a destinazione dell’estero solo quelli in cui l’aeromobile sosta sull’area di stazionamento dell’aerodromo estero.
 
-<sup>5</sup> L’esenzione dall’imposta è concessa sulla base di una dichiarazione fiscale ai sensi dell’articolo 42 capoverso 2 o nella procedura di restituzione.[^62]
+<sup>5</sup> L’esenzione dall’imposta è concessa sulla base di una dichiarazione fiscale ai sensi dell’articolo 42 capoverso 2 o nella procedura di restituzione.[^63]
 
 ###### Art. 34 Carburanti
 
@@ -465,26 +465,26 @@ I carburanti acquistati negli aerodromi doganali per rifornire altri aeromobili 
 I carburanti importati nel serbatoio di un veicolo sono esenti da imposta:
 
 - a. trattandosi di aeromobili, sempre che restino a bordo;
-- b. trattandosi di altri veicoli, sempre che si trovino nei serbatoi incorporati e allacciati al motore e che vengano consumati direttamente con il medesimo veicolo, ma sino a 400 litri al massimo per autoveicolo pesante immatricolato in Svizzera e purché quest’ultimo sia stato rifornito all’estero in correlazione con un trasporto transfrontaliero.[^63]
+- b. trattandosi di altri veicoli, sempre che si trovino nei serbatoi incorporati e allacciati al motore e che vengano consumati direttamente con il medesimo veicolo, ma sino a 400 litri al massimo per autoveicolo pesante immatricolato in Svizzera e purché quest’ultimo sia stato rifornito all’estero in correlazione con un trasporto transfrontaliero.[^64]
 
 <sup>2</sup> I carburanti importati nei bidoni di scorta di un veicolo sono esenti da imposta sino 25 litri al massimo.
 
 ###### Art. 35 Impianti pilota e impianti di dimostrazione
 
-<sup>1</sup> I carburanti prodotti a partire da biomassa o da altri agenti energetici rinnovabili in impianti pilota e in impianti di dimostrazione, ma che non rientrano tra quelli di cui all’articolo 19*a*, sono esenti da imposta; essi possono contenere una quota molto esigua di agenti energetici non rinnovabili, sempre che ciò sia indispensabile per la loro produzione.[^64]
+<sup>1</sup> I carburanti prodotti a partire da biomassa o da altri agenti energetici rinnovabili in impianti pilota e in impianti di dimostrazione, ma che non rientrano tra quelli di cui all’articolo 19*a*, sono esenti da imposta; essi possono contenere una quota molto esigua di agenti energetici non rinnovabili, sempre che ciò sia indispensabile per la loro produzione.[^65]
 
-<sup>2</sup> ...[^65]
+<sup>2</sup> ...[^66]
 
 <sup>3</sup>
 
-Sono considerati impianti pilota e impianti di dimostrazione quelli il cui esercizio corrisponde alla politica energetica e ambientale della Confederazione, nei quali sono ottenuti annualmente al massimo 5 milioni di litri di equivalente diesel, e che:[^66]
+Sono considerati impianti pilota e impianti di dimostrazione quelli il cui esercizio corrisponde alla politica energetica e ambientale della Confederazione, nei quali sono ottenuti annualmente al massimo 5 milioni di litri di equivalente diesel, e che:[^67]
 
 - a. servono a sperimentare sistemi e permettono di raccogliere nuovi dati scientifici o tecnici; oppure
 - b. servono ai sondaggi di mercato permettendo soprattutto di valutare l’impatto economico di un’eventuale introduzione sul mercato.
 
 <sup>4</sup> Su richiesta, il DFF statuisce in merito all’esenzione fiscale. Esso la revoca quando le relative condizioni non sono più adempite.
 
-<sup>5</sup> Se più impianti perseguono lo stesso obiettivo secondo il capoverso 3 lettere a o b e la produzione totale eccede 20 milioni di litri di equivalente diesel, il DFF esonera proporzionatamente dall’imposta i vari richiedenti.[^67]
+<sup>5</sup> Se più impianti perseguono lo stesso obiettivo secondo il capoverso 3 lettere a o b e la produzione totale eccede 20 milioni di litri di equivalente diesel, il DFF esonera proporzionatamente dall’imposta i vari richiedenti.[^68]
 
 # Capitolo 4: Riscossione dell’imposta
 
@@ -534,9 +534,9 @@ L’autorizzazione per la dichiarazione fiscale periodica si estingue:
 
 ###### Art. 41 Procedura in caso di dichiarazione fiscale periodica
 
-<sup>1</sup> La persona assoggettata all’imposta deve presentare la dichiarazione fiscale periodica entro il 10° giorno del mese che segue il giorno in cui sorge il credito fiscale.[^68]
+<sup>1</sup> La persona assoggettata all’imposta deve presentare la dichiarazione fiscale periodica entro il 10° giorno del mese che segue il giorno in cui sorge il credito fiscale.[^69]
 
-<sup>1bis</sup> Sono esentati dagli obblighi di cui al capoverso 1 gli stabilimenti di fabbricazione di carburanti rinnovabili per la produzione di energia elettrica fruenti dell’agevolazione fiscale di cui all’articolo 12*b* LIOm.[^69]
+<sup>1bis</sup> Sono esentati dagli obblighi di cui al capoverso 1 gli stabilimenti di fabbricazione di carburanti rinnovabili per la produzione di energia elettrica fruenti dell’agevolazione fiscale di cui all’articolo 12*b* LIOm.[^70]
 
 <sup>2</sup>
 
@@ -544,7 +544,7 @@ La dichiarazione fiscale dev’essere presentata nella forma prescritta e menzio
 
 - a. le dichiarazioni fiscali provvisorie;
 - b. ogni deposito autorizzato; e
-- c.[^70] i depositi di scorte obbligatorie fuori dei depositi autorizzati.
+- c.[^71] i depositi di scorte obbligatorie fuori dei depositi autorizzati.
 
 <sup>3</sup> Se le aliquote d’imposta cambiano, devono essere presentate delle dichiarazioni fiscali separate per i periodi che precedono e seguono il cambiamento.
 
@@ -560,7 +560,7 @@ La dichiarazione fiscale dev’essere presentata nella forma prescritta e menzio
 
 <sup>1</sup> Per il calcolo dell’imposta fanno stato il genere, la quantità e lo stato della merce al momento in cui sorge il credito fiscale.
 
-<sup>2</sup> Per le merci in un deposito autorizzato tale momento è quello in cui la merce defluisce dal dispositivo di misurazione.[^71]
+<sup>2</sup> Per le merci in un deposito autorizzato tale momento è quello in cui la merce defluisce dal dispositivo di misurazione.[^72]
 
 ###### Art. 44 Imposizione
 
@@ -582,11 +582,11 @@ La dichiarazione fiscale dev’essere presentata nella forma prescritta e menzio
 
 <sup>4</sup> L’autorità fiscale statuisce in merito al condono dell’imposta.
 
-## Sezione 3:[^72] Miscele di carburanti
+## Sezione 3:[^73] Miscele di carburanti
 
 ###### Art. 45a Anticipazione per le miscele di carburanti
 
-<sup>1</sup> L’agevolazione fiscale per la quota di carburanti rinnovabili presente nelle miscele costituite da carburanti fruenti dell’agevolazione fiscale e da altri carburanti è concessa proporzionalmente se sono adempiute le esigenze ecologiche e sociali.[^73]
+<sup>1</sup> L’agevolazione fiscale per la quota di carburanti rinnovabili presente nelle miscele costituite da carburanti fruenti dell’agevolazione fiscale e da altri carburanti è concessa proporzionalmente se sono adempiute le esigenze ecologiche e sociali.[^74]
 
 <sup>2</sup>
 
@@ -602,7 +602,7 @@ Essa è concessa sotto forma di anticipazione per le merci:
 Per le merci di cui all’articolo 45*a* capoverso 2 lettera a, l’importatore indicato sulla dichiarazione d’importazione deve chiedere l’anticipazione:
 
 - a. unitamente alla dichiarazione fiscale periodica;
-- b.[^74] ...
+- b.[^75] ...
 - c. in un altro modo autorizzato dall’autorità fiscale.
 
 <sup>2</sup> Per le merci di cui all’articolo 45*a* capoverso 2 lettera b, il depositario autorizzato deve chiedere l’anticipazione mediante la dichiarazione fiscale periodica.
@@ -619,19 +619,19 @@ L’autorità fiscale chiede la restituzione dell’anticipazione concessa sulle
   - 1. immesse in consumo da un deposito autorizzato o da un deposito di scorte obbligatorie fuori del deposito autorizzato, o
   - 2. per le quali è stata accordata l’esenzione dall’imposta sotto forma di rimborso.
 
-<sup>2</sup> L’anticipazione è restituita in base al tenore effettivo di carburanti rinnovabili. Se il contribuente non può provare il tenore effettivo di carburanti rinnovabili, l’anticipazione è restituita in base alla quantità di carburanti rinnovabili che può essere aggiunta al massimo per merce.[^75]
+<sup>2</sup> L’anticipazione è restituita in base al tenore effettivo di carburanti rinnovabili. Se il contribuente non può provare il tenore effettivo di carburanti rinnovabili, l’anticipazione è restituita in base alla quantità di carburanti rinnovabili che può essere aggiunta al massimo per merce.[^76]
 
-###### Art. 45d[^76] Valore di tolleranza
+###### Art. 45d[^77] Valore di tolleranza
 
 Le quote di carburanti di cui all’articolo 20*a* capoverso 2 LIOm non devono essere dichiarate separatamente se all’atto della manipolazione sono inevitabili e la loro percentuale non supera lo 0,5 per cento vol. della miscela.
 
-## Sezione 4:[^77] Disposizioni speciali concernenti i carburanti rinnovabili e il gas naturale consegnato tramite stazioni di rifornimento collegate alla rete di gas naturale
+## Sezione 4:[^78] Disposizioni speciali concernenti i carburanti rinnovabili e il gas naturale consegnato tramite stazioni di rifornimento collegate alla rete di gas naturale
 
 ###### Art. 45e
 
 <sup>1</sup>
 
-Il biogas, l’idrogeno rinnovabile e il gas sintetico devono essere dichiarati all’organo d’esecuzione di cui all’articolo 64 della legge del 30 settembre 2016[^78] sull’energia se:
+Il biogas, l’idrogeno rinnovabile e il gas sintetico devono essere dichiarati all’organo d’esecuzione di cui all’articolo 64 della legge del 30 settembre 2016[^79] sull’energia se:
 
 - a. sono immessi e misurati nella rete di gas naturale tramite una conduttura fissa; o
 - b. sono raffinati per ottenere un carburante di qualità e sono consegnati direttamente a una stazione di rifornimento.
@@ -660,35 +660,35 @@ Gli stabilimenti di fabbricazione che producono biogas, idrogeno rinnovabile o g
 
 ## Sezione 1: Disposizioni generali
 
-###### Art. 46 Obbligo di custodia e onere della prova[^79]
+###### Art. 46 Obbligo di custodia e onere della prova[^80]
 
 <sup>1</sup> Il beneficiario custodisce durante cinque anni tutti i documenti importanti al fine dell’agevolazione fiscale e, a richiesta, li presenta all’autorità fiscale.
 
-<sup>2</sup> La restituzione non è concessa se il beneficiario dell’agevolazione non può comprovare nel modo prescritto quali quantità di carburante ha utilizzato per scopi fruenti dell’agevolazione.[^80]
+<sup>2</sup> La restituzione non è concessa se il beneficiario dell’agevolazione non può comprovare nel modo prescritto quali quantità di carburante ha utilizzato per scopi fruenti dell’agevolazione.[^81]
 
 ###### Art. 47 Importi esigui
 
 Gli importi inferiori a 100 franchi non sono restituiti.
 
-###### Art. 48[^81] Perenzione del diritto alla restituzione
+###### Art. 48[^82] Perenzione del diritto alla restituzione
 
 <sup>1</sup> Le restituzioni dell’imposta ai sensi dell’articolo 18 capoversi 1<sup>bis</sup>, 1<sup>ter</sup>, 2 e 3 LIOm sono accordate su domanda.
 
-<sup>2</sup> Le domande di restituzione devono essere inoltrate entro sei mesi dalla fine dell’anno d’esercizio nel quale il carburante è stato consumato. La restituzione non è accordata in caso di domande inoltrate in ritardo.[^82]
+<sup>2</sup> Le domande di restituzione devono essere inoltrate entro sei mesi dalla fine dell’anno d’esercizio nel quale il carburante è stato consumato. La restituzione non è accordata in caso di domande inoltrate in ritardo.[^83]
 
 <sup>3</sup>
 
 Per le seguenti restituzioni l’anno civile è considerato come anno d’esercizio:
 
-- a.[^83] restituzioni a richiedenti che non sono legati a un anno d’esercizio;
+- a.[^84] restituzioni a richiedenti che non sono legati a un anno d’esercizio;
 - b. restituzioni per il carburante utilizzato da imprese di trasporto concessionarie della Confederazione;
-- c. restituzioni per il carburante utilizzato per l’agricoltura.[^84]
+- c. restituzioni per il carburante utilizzato per l’agricoltura.[^85]
 
-###### Art. 48a[^85]
+###### Art. 48a[^86]
 
 ## Sezione 2: Restituzione dell’imposta alle imprese di trasporto concessionarie
 
-###### Art. 49[^86] Genere e portata
+###### Art. 49[^87] Genere e portata
 
 <sup>1</sup>
 
@@ -696,9 +696,9 @@ L’imposta è restituita alle seguenti imprese:
 
 - a. imprese con una concessione dell’Ufficio federale dei trasporti (UFT) che effettuano corse con veicoli stradali e veicoli su rotaia per il trasporto di persone al di fuori del traffico locale secondo l’articolo 18 capoverso 1<sup>bis</sup> LIOm;
 - b. imprese con una concessione dell’UFT che effettuano corse con battelli per il trasporto di persone; oppure
-- c. imprese con una concessione federale che effettuano corse con battelli per il trasporto transfrontaliero di persone, purché siano indennizzati i costi non coperti secondo l’articolo 28 della legge del 20 marzo 2009[^87] sul trasporto di viaggiatori.
+- c. imprese con una concessione federale che effettuano corse con battelli per il trasporto transfrontaliero di persone, purché siano indennizzati i costi non coperti secondo l’articolo 28 della legge del 20 marzo 2009[^88] sul trasporto di viaggiatori.
 
-<sup>2</sup> Il traffico locale comprende le linee che in virtù dell’articolo 5 capoversi 1 e 4 dell’ordinanza del 4 novembre 2009[^88] sul trasporto di viaggiatori servono al collegamento capillare di località. L’UFT decide sulle controversie in merito all’attribuzione di una linea al traffico locale.
+<sup>2</sup> Il traffico locale comprende le linee che in virtù dell’articolo 5 capoversi 1 e 4 dell’ordinanza del 4 novembre 2009[^89] sul trasporto di viaggiatori servono al collegamento capillare di località. L’UFT decide sulle controversie in merito all’attribuzione di una linea al traffico locale.
 
 <sup>3</sup> Per le corse con battelli nelle acque di confine il diritto alla restituzione di cui al capoverso 1 lettera b sussiste anche per le corse su tratti di linea al di fuori del territorio nazionale svizzero se almeno una delle banchine della linea si trova sul territorio nazionale svizzero.
 
@@ -708,7 +708,7 @@ L’imposta è restituita alle seguenti imprese:
 
 <sup>6</sup> Il DFF fissa le aliquote ridotte.
 
-###### Art. 50[^89] Condizioni materiali
+###### Art. 50[^90] Condizioni materiali
 
 <sup>1</sup> Il beneficiario deve comprovare quali quantità di carburante ha utilizzato per scopi fruenti dell’agevolazione fiscale; egli deve effettuare a tal riguardo dei controlli del consumo.
 
@@ -718,21 +718,21 @@ I controlli del consumo devono menzionare il genere e la quantità di carburante
 
 - a. la cifra segnata dal contachilometri o dal contatore delle ore di funzionamento all’inizio e alla fine del periodo di restituzione;
 - b. la quantità di chilometri percorsi o di ore di funzionamento, suddivise tra scopi fruenti e scopi non fruenti dell’agevolazione fiscale;
-- c.[^90] i dati necessari per l’identificazione del veicolo, in particolare il numero di matricola o il numero di serie.
+- c.[^91] i dati necessari per l’identificazione del veicolo, in particolare il numero di matricola o il numero di serie.
 
-<sup>3</sup> Il beneficiario può determinare la prestazione chilometrica che beneficia dell’agevolazione fiscale e la prestazione chilometrica che non ne beneficia anche in base alla rispettiva quota percentuale della prestazione chilometrica totale del suo parco veicoli.[^91]
+<sup>3</sup> Il beneficiario può determinare la prestazione chilometrica che beneficia dell’agevolazione fiscale e la prestazione chilometrica che non ne beneficia anche in base alla rispettiva quota percentuale della prestazione chilometrica totale del suo parco veicoli.[^92]
 
 ###### Art. 51 Condizioni formali
 
-<sup>1</sup> Le domande di restituzione devono essere inoltrate all’autorità fiscale nella forma da essa autorizzata.[^92]
+<sup>1</sup> Le domande di restituzione devono essere inoltrate all’autorità fiscale nella forma da essa autorizzata.[^93]
 
-<sup>2</sup> Esse vertono sul consumo durante un periodo di un mese sino a 12 mesi nell’arco di un anno civile.[^93]
+<sup>2</sup> Esse vertono sul consumo durante un periodo di un mese sino a 12 mesi nell’arco di un anno civile.[^94]
 
 ## Sezione 3: Restituzione dell’imposta per gli idrocarburi gassosi
 
 ###### Art. 52 Impianti
 
-Le disposizioni della presente sezione sono applicabili unicamente se gli impianti di travaso del carburante e quelli per il recupero di idrocarburi liquidi gassosi provenienti dal travaso di carburante sono conformi alle disposizioni dell’ordinanza del 16 dicembre 1985[^94] contro l’inquinamento atmosferico.
+Le disposizioni della presente sezione sono applicabili unicamente se gli impianti di travaso del carburante e quelli per il recupero di idrocarburi liquidi gassosi provenienti dal travaso di carburante sono conformi alle disposizioni dell’ordinanza del 16 dicembre 1985[^95] contro l’inquinamento atmosferico.
 
 ###### Art. 53 Condizioni per la restituzione
 
@@ -765,17 +765,17 @@ Il depositario autorizzato tiene un controllo delle ore di funzionamento dell’
 
 Il depositario autorizzato chiede per scritto all’autorità fiscale la restituzione giusta l’articolo 18 capoverso 1 lettera b LIOm. Egli allega alla domanda i mezzi di prova, in particolare quelli concernenti l’uscita dal deposito, l’imposizione e la reimmissione della merce nel deposito autorizzato.
 
-## Sezione 4a:[^95] Restituzione dell’imposta per i veicoli adibiti alla preparazione di piste
+## Sezione 4a:[^96] Restituzione dell’imposta per i veicoli adibiti alla preparazione di piste
 
 ###### Art. 57a Genere e portata
 
-La parte d’imposta di cui all’articolo 18 capoverso 1<sup>ter</sup> della legge è restituita ai gestori di veicoli adibiti alla preparazione di piste; l’importo della restituzione è calcolato in base alla quantità consumata.
+La parte d’imposta di cui all’articolo 18 capoverso 1<sup>qua</sup><sup>ter</sup>[^97] della legge è restituita ai gestori di veicoli adibiti alla preparazione di piste; l’importo della restituzione è calcolato in base alla quantità consumata.
 
 ###### Art. 57b Veicoli adibiti alla preparazione di piste
 
 Sono considerati veicoli adibiti alla preparazione di piste i veicoli cingolati idonei alla preparazione e alla protezione di piste da sci e da snowboard, snowpark, piste da sci di fondo, piste per slitte e sentieri invernali; le slitte a motore e i quad cingolati sono parimenti considerati veicoli adibiti alla preparazione di piste.
 
-###### Art. 57c[^96] Condizioni materiali
+###### Art. 57c[^98] Condizioni materiali
 
 <sup>1</sup> Il beneficiario deve comprovare quali quantità di carburante ha utilizzato per il funzionamento dei veicoli adibiti alla preparazione di piste per un impiego secondo l’articolo 57*b;* egli deve effettuare a tal riguardo dei controlli del consumo.
 
@@ -789,7 +789,7 @@ I controlli del consumo devono menzionare il genere e la quantità di carburante
 
 ###### Art. 57d Condizioni formali
 
-<sup>1</sup> Le domande di restituzione devono essere inoltrate all’autorità fiscale nella forma da essa autorizzata.[^97]
+<sup>1</sup> Le domande di restituzione devono essere inoltrate all’autorità fiscale nella forma da essa autorizzata.[^99]
 
 <sup>2</sup> Esse vertono sul consumo durante un periodo di un mese sino a 12 mesi.
 
@@ -797,9 +797,9 @@ I controlli del consumo devono menzionare il genere e la quantità di carburante
 
 ###### Art. 58 Genere e portata
 
-<sup>1</sup> È restituita l’imposta sulla quantità di carburante che è utilizzata in media in condizioni normali per unità di superficie e genere di coltura (consumo secondo norma).[^98]
+<sup>1</sup> È restituita l’imposta sulla quantità di carburante che è utilizzata in media in condizioni normali per unità di superficie e genere di coltura (consumo secondo norma).[^100]
 
-<sup>2</sup> L’imposta è restituita ai gestori di aziende agricole, ad eccezione delle corporazioni alpestri e delle aziende d’estivazione; l’importo della restituzione è calcolato in base alla differenza tra l’aliquota normale e l’aliquota ridotta nonché sul consumo secondo norma.[^99]
+<sup>2</sup> L’imposta è restituita ai gestori di aziende agricole, ad eccezione delle corporazioni alpestri e delle aziende d’estivazione; l’importo della restituzione è calcolato in base alla differenza tra l’aliquota normale e l’aliquota ridotta nonché sul consumo secondo norma.[^101]
 
 <sup>3</sup>
 
@@ -811,15 +811,15 @@ Il DFF fissa le norme; esso tiene conto a tal fine dei seguenti tipi d’attivit
 - d. trasporti dalla fattoria ai campi e viceversa;
 - e. trasporti di legname dalla foresta a una strada accessibile agli autocarri che provvedono al trasporto.
 
-<sup>4</sup> Il DFF fissa le aliquote d’imposta ridotte.[^100]
+<sup>4</sup> Il DFF fissa le aliquote d’imposta ridotte.[^102]
 
 ###### Art. 59 Procedura di restituzione
 
-<sup>1</sup> Le domande di restituzione devono essere inoltrate su modulo ufficiale all’autorità fiscale.[^101]
+<sup>1</sup> Le domande di restituzione devono essere inoltrate su modulo ufficiale all’autorità fiscale.[^103]
 
 <sup>2</sup> Esse vertono sull’anno civile trascorso.
 
-###### Art. 60[^102]
+###### Art. 60[^104]
 
 ## Sezione 6: Restituzione dell’imposta alla silvicoltura
 
@@ -846,7 +846,7 @@ Il DFF fissa le norme; esso tiene conto a tal fine dei seguenti tipi d’attivit
 
 <sup>2</sup> Esse vertono sull’anno civile trascorso o sull’anno forestale; fa stato la situazione aziendale dell’ultimo giorno del sesto mese.
 
-## Sezione 6a:[^103] Restituzione dell’imposta per l’estrazione della pietra da taglio naturale
+## Sezione 6a:[^105] Restituzione dell’imposta per l’estrazione della pietra da taglio naturale
 
 ###### Art. 62a Genere e portata
 
@@ -854,7 +854,7 @@ Il DFF fissa le norme; esso tiene conto a tal fine dei seguenti tipi d’attivit
 
 <sup>2</sup> Il DFF stabilisce per quali lavori, veicoli e macchine è accordata la restituzione e fissa le aliquote d’imposta ridotte.
 
-###### Art. 62b[^104] Condizioni materiali
+###### Art. 62b[^106] Condizioni materiali
 
 <sup>1</sup> Il beneficiario deve comprovare quali quantità di carburante ha utilizzato per scopi fruenti dell’agevolazione fiscale; egli deve effettuare a tal riguardo dei controlli del consumo.
 
@@ -866,11 +866,11 @@ I controlli del consumo devono menzionare il genere e la quantità di carburante
 - b. la quantità di chilometri percorsi o di ore di funzionamento, suddivise tra scopi fruenti e scopi non fruenti dell’agevolazione fiscale;
 - c. i dati necessari per l’identificazione del veicolo o della macchina, in particolare il numero di telaio o il numero di serie.
 
-<sup>3</sup> Se un veicolo o una macchina non è dotato di serie di un contachilometri o di un contatore delle ore di funzionamento e se il suo equipaggiamento con un contatore risulta sproporzionato, l’autorità fiscale può autorizzare, su domanda, che nel controllo del consumo non siano menzionati i dati di cui al capoverso 2 lettera a.[^105]
+<sup>3</sup> Se un veicolo o una macchina non è dotato di serie di un contachilometri o di un contatore delle ore di funzionamento e se il suo equipaggiamento con un contatore risulta sproporzionato, l’autorità fiscale può autorizzare, su domanda, che nel controllo del consumo non siano menzionati i dati di cui al capoverso 2 lettera a.[^107]
 
 ###### Art. 62c Condizioni formali
 
-<sup>1</sup> Le domande di restituzione devono essere inoltrate all’autorità fiscale nella forma da essa autorizzata.[^106]
+<sup>1</sup> Le domande di restituzione devono essere inoltrate all’autorità fiscale nella forma da essa autorizzata.[^108]
 
 <sup>2</sup> Esse vertono sul consumo durante un periodo di un mese sino a 12 mesi.
 
@@ -878,19 +878,19 @@ I controlli del consumo devono menzionare il genere e la quantità di carburante
 
 ###### Art. 63 Genere e portata
 
-<sup>1</sup> L’imposta è restituita ai titolari di una patente cantonale di pescatore professionale; l’importo della restituzione è calcolato in base alla differenza tra l’aliquota normale e l’aliquota ridotta nonché alla quantità consumata.[^107]
+<sup>1</sup> L’imposta è restituita ai titolari di una patente cantonale di pescatore professionale; l’importo della restituzione è calcolato in base alla differenza tra l’aliquota normale e l’aliquota ridotta nonché alla quantità consumata.[^109]
 
-<sup>1bis</sup> È restituita l’imposta sulla quantità di carburante che è consumata per il funzionamento di pescherecci.[^108]
+<sup>1bis</sup> È restituita l’imposta sulla quantità di carburante che è consumata per il funzionamento di pescherecci.[^110]
 
 <sup>2</sup> Il DFF fissa le aliquote d’imposta ridotte.
 
-###### Art. 64[^109] Condizioni materiali
+###### Art. 64[^111] Condizioni materiali
 
 <sup>1</sup> Il beneficiario deve comprovare quali quantità di carburante ha utilizzato per il funzionamento del peschereccio; egli deve effettuare a tal riguardo dei controlli del consumo.
 
 <sup>2</sup> I controlli del consumo devono menzionare il genere e la quantità di carburante consumato per ogni peschereccio. Devono contenere almeno i dati necessari per l’identificazione del peschereccio, in particolare il numero dello scafo o il numero di serie.
 
-###### Art. 65[^110] Condizioni formali
+###### Art. 65[^112] Condizioni formali
 
 <sup>1</sup> Le domande di restituzione devono essere inoltrate all’autorità fiscale nella forma da essa autorizzata.
 
@@ -898,13 +898,13 @@ I controlli del consumo devono menzionare il genere e la quantità di carburante
 
 ## Sezione 8: Altre restituzioni dell’imposta
 
-###### Art. 66[^111] Genere e portata
+###### Art. 66[^113] Genere e portata
 
 <sup>1</sup> L’imposta è restituita alla persona che consuma carburante per il quale il DFF prevede la restituzione a tenore dell’articolo 18 capoverso 3 LIOm o dell’articolo 22 capoverso 2 della presente ordinanza per scopi diversi da quelli previsti nel capi-tolo 5 sezioni 5–7; l’importo della restituzione è calcolato in base alla differenza tra l’aliquota normale e l’aliquota ridotta nonché alla quantità consumata.
 
 <sup>2</sup> Il DFF stabilisce per quali scopi e per quali macchine e impianti è accordata la restituzione e fissa le aliquote d’imposta ridotte.
 
-###### Art. 66a[^112] Condizioni materiali
+###### Art. 66a[^114] Condizioni materiali
 
 <sup>1</sup> Il beneficiario deve comprovare quali quantità di carburante ha utilizzato per scopi fruenti dell’agevolazione fiscale; egli deve effettuare a tal riguardo dei controlli del consumo.
 
@@ -916,9 +916,9 @@ I controlli del consumo devono menzionare il genere e la quantità di carburante
 - b. la quantità di ore di funzionamento, suddivise tra scopi fruenti e scopi non fruenti dell’agevolazione fiscale;
 - c. i dati necessari per l’identificazione della macchina o dell’impianto, in particolare il numero di serie.
 
-<sup>3</sup> Se una macchina o un impianto non è dotato di serie di un contatore delle ore di funzionamento e se il suo equipaggiamento con un contatore risulta sproporzionato, l’autorità fiscale può autorizzare, su domanda, che nel controllo del consumo non siano menzionati i dati di cui al capoverso 2 lettera a.[^113]
+<sup>3</sup> Se una macchina o un impianto non è dotato di serie di un contatore delle ore di funzionamento e se il suo equipaggiamento con un contatore risulta sproporzionato, l’autorità fiscale può autorizzare, su domanda, che nel controllo del consumo non siano menzionati i dati di cui al capoverso 2 lettera a.[^115]
 
-###### Art. 66b[^114] Condizioni formali
+###### Art. 66b[^116] Condizioni formali
 
 <sup>1</sup> Le domande di restituzione devono essere inoltrate all’autorità fiscale nella forma da essa autorizzata.
 
@@ -1100,7 +1100,7 @@ Per tutte le merci, i depositari autorizzati devono registrare:
 La registrazione deve contenere i seguenti dati:
 
 - a. la data, la quantità e il genere della merce per ogni procedimento;
-- b.[^115] per il trasporto di merci non tassate: il numero del bollettino di scorta, la provenienza e la destinazione, il numero dell’imposizione doganale in caso di importazioni dirette sotto vigilanza doganale (art. 104);
+- b.[^117] per il trasporto di merci non tassate: il numero del bollettino di scorta, la provenienza e la destinazione, il numero dell’imposizione doganale in caso di importazioni dirette sotto vigilanza doganale (art. 104);
 - c. la registrazione contabile conclusiva.
 
 <sup>3</sup>
@@ -1128,14 +1128,14 @@ La contabilità merci deve:
 
 ###### Art. 82 Rapporti
 
-<sup>1</sup> I depositari autorizzati notificano entro il 10° giorno del mese successivo i risultati mensili della contabilità merci secondo le istruzioni dell’autorità fiscale.[^116]
+<sup>1</sup> I depositari autorizzati notificano entro il 10° giorno del mese successivo i risultati mensili della contabilità merci secondo le istruzioni dell’autorità fiscale.[^118]
 
 <sup>2</sup>
 
 I rapporti devono:
 
 - a. essere redatti e trasmessi con un sistema informatico;
-- b. contenere tutti i dati necessari alla verifica della tassazione e al controllo fiscale, in particolare alla sorveglianza del traffico delle merci non tassate e all’esecuzione di provvedimenti relativi all’approvvigionamento economico del Paese (art. 7 dell’O del 6 lug. 1983[^117] concernente la costituzione di scorte obbligatorie di carburanti e combustibili liquidi) nonché alla stesura delle statistiche;
+- b. contenere tutti i dati necessari alla verifica della tassazione e al controllo fiscale, in particolare alla sorveglianza del traffico delle merci non tassate e all’esecuzione di provvedimenti relativi all’approvvigionamento economico del Paese (art. 7 dell’O del 6 lug. 1983[^119] concernente la costituzione di scorte obbligatorie di carburanti e combustibili liquidi) nonché alla stesura delle statistiche;
 - c. comprendere i dati concernenti il mese civile trascorso.
 
 <sup>3</sup> In casi debitamente motivati, l’autorità fiscale può autorizzare la stesura e la trasmissione non informatizzata del rapporto.
@@ -1144,9 +1144,9 @@ I rapporti devono:
 
 Le ditte depositarie che per conto e sotto la responsabilità dei depositari autorizzati si assumono i compiti contemplati dalla presente sezione, redigono la contabilità merci e i rapporti separatamente per ogni depositario.
 
-## Sezione 6: Depositi di scorte obbligatorie fuori dei depositi autorizzati[^118]
+## Sezione 6: Depositi di scorte obbligatorie fuori dei depositi autorizzati[^120]
 
-###### Art. 84[^119] Principio
+###### Art. 84[^121] Principio
 
 Le scorte obbligatorie non imponibili di carburanti, olio da riscaldamento extra leggero colorato e marcato nonché altri combustibili possono essere depositate, sotto sorveglianza della Carbura, fuori dei depositi autorizzati.
 
@@ -1160,9 +1160,9 @@ Le scorte obbligatorie non imponibili di carburanti, olio da riscaldamento extra
 
 Previa consultazione con la Carbura, l’autorità fiscale emana istruzioni concernenti l’esecuzione della legislazione sull’imposizione degli oli minerali. Essa disciplina in particolare le procedure amministrative e le esigenze tecniche cui devono soddisfare le infrastrutture dei depositi.
 
-###### Art. 87[^120]
+###### Art. 87[^122]
 
-###### Art. 88[^121] Divieto d’esportazione
+###### Art. 88[^123] Divieto d’esportazione
 
 L’esportazione di merci non imponibili depositate come scorte obbligatorie fuori dei depositi autorizzati è vietata.
 
@@ -1183,9 +1183,9 @@ L’esportazione di merci non imponibili depositate come scorte obbligatorie fuo
 Per 1000 litri a 15°C l’olio da riscaldamento extra leggero deve contenere, ben amalgamato, almeno:
 
 - a. 4,2 9 N-etil-1-4(4-fenilazofenilazo)naftil-2-ammina, o 5,5 g N-(2-etilesil)-1-[[2-metil-4-[(2-metilfenil)fenil]azo]fenil]azo]naftil-2-ammina, o 6,3 g N-(tridecil)-1-[[2-metil-4-[(2-metilfenil)fenil]azo]fenil]azo]naftil-2-ammina, o una miscela dal potere colorante equivalente composta di tali coloranti; e
-- b.[^122] 6,0 g N-etil-N-[2-(1-isobutossietossi)etil]-4-(fenilazo)anilina (n. CAS 34432-92-3) o 9,5 g butossibenzene (n. CAS 1126-79-0).
+- b.[^124] 6,0 g N-etil-N-[2-(1-isobutossietossi)etil]-4-(fenilazo)anilina (n. CAS 34432-92-3) o 9,5 g butossibenzene (n. CAS 1126-79-0).
 
-<sup>2</sup> Le quantità di cui al capoverso 1 possono essere superate al massimo del 50 per cento.[^123]
+<sup>2</sup> Le quantità di cui al capoverso 1 possono essere superate al massimo del 50 per cento.[^125]
 
 ###### Art. 91 Miscelature all’atto del travaso dai mezzi di trasporto
 
@@ -1193,9 +1193,9 @@ Per 1000 litri a 15°C l’olio da riscaldamento extra leggero deve contenere, b
 
 <sup>2</sup> All’atto del travaso sono tollerate le miscelature con le quantità rimaste nelle condotte, nelle armature e nel tubo di travaso, o in una di queste parti, sempre che non ne derivi un vantaggio fiscale.
 
-<sup>3</sup> Se nelle condotte, nelle armature e nel tubo di travaso o in una di tali parti si trova dell’olio da riscaldamento extra leggero, bisognerà risciacquare le relative parti.[^124]
+<sup>3</sup> Se nelle condotte, nelle armature e nel tubo di travaso o in una di tali parti si trova dell’olio da riscaldamento extra leggero, bisognerà risciacquare le relative parti.[^126]
 
-<sup>4</sup> Se per la risciacquatura viene utilizzato carburante già assoggettato all’imposta, quest’ultima può essere restituita; l’importo della restituzione è calcolato in base alla differenza tra l’aliquota d’imposta per i carburanti e quella per i prodotti utilizzati ad altri scopi nonché secondo la quantità comprovatamente utilizzata. La procedura si fonda sull’articolo 66*b*.[^125]
+<sup>4</sup> Se per la risciacquatura viene utilizzato carburante già assoggettato all’imposta, quest’ultima può essere restituita; l’importo della restituzione è calcolato in base alla differenza tra l’aliquota d’imposta per i carburanti e quella per i prodotti utilizzati ad altri scopi nonché secondo la quantità comprovatamente utilizzata. La procedura si fonda sull’articolo 66*b*.[^127]
 
 ###### Art. 92 Miscelature nei depositi autorizzati
 
@@ -1337,7 +1337,7 @@ Il bollettino di scorta è compilato su modulo ufficiale dell’autorità fiscal
 - a. mittente, destinatario, deposito o ufficio doganale di destinazione, data della spedizione, numero d’ordine;
 - b. mezzo di trasporto, genere di merce secondo tariffa sugli oli minerali, quantità (in litri a 15°C per le merci misurate secondo criteri volumetrici e in chilogrammi per le merci misurate secondo la massa);
 - c. luogo, data e firma;
-- d.[^126] ...
+- d.[^128] ...
 
 <sup>4</sup> L’autorità fiscale può autorizzare l’uso di documenti commerciali invece del modulo ufficiale, sempre che essi contengano i dati necessari, e prescrivere documenti doganali.
 
@@ -1357,7 +1357,7 @@ La procedura termina:
 - a. per merci esportate, nel momento in cui l’ufficio doganale attesta l’esportazione nel bollettino di scorta;
 - b. per altre merci, nel momento in cui la merce giunge al deposito autorizzato e il suo arrivo è attestato nel bollettino di scorta e la quantità è regolarmente scritta nella contabilità merci.
 
-<sup>3</sup> L’immagazzinamento di carburanti, olio da riscaldamento extra leggero e altri combustibili in un deposito di scorte obbligatorie fuori dei depositi autorizzati è attestato dalla Carbura nel bollettino di scorta.[^127]
+<sup>3</sup> L’immagazzinamento di carburanti, olio da riscaldamento extra leggero e altri combustibili in un deposito di scorte obbligatorie fuori dei depositi autorizzati è attestato dalla Carbura nel bollettino di scorta.[^129]
 
 ###### Art. 103 Termini
 
@@ -1365,7 +1365,7 @@ La procedura termina:
 
 <sup>2</sup> L’autorità fiscale può fissare altri termini per casi speciali.
 
-###### Art. 104[^128] Importazione diretta in depositi autorizzati
+###### Art. 104[^130] Importazione diretta in depositi autorizzati
 
 Le merci importate, condotte in un deposito autorizzato sotto vigilanza doganale, sono scritte nella contabilità merci al momento dell’immagazzinamento conformemente alle indicazioni nella dichiarazione doganale.
 
@@ -1390,7 +1390,7 @@ La procedura secondo il capoverso 1:
 
 <sup>3</sup> La procedura di trasporto dev’essere ultimata al più tardi dopo tre mesi.
 
-# Capitolo 8a:[^129] Interesse rimunerativo
+# Capitolo 8a:[^131] Interesse rimunerativo
 
 ###### Art. 106a
 
@@ -1402,7 +1402,7 @@ La procedura secondo il capoverso 1:
 
 ## Sezione 1: ...
 
-###### Art. 107 a 111[^130]
+###### Art. 107 a 111[^132]
 
 ## Sezione 2: Entrata in vigore
 
@@ -1410,31 +1410,31 @@ La procedura secondo il capoverso 1:
 
 La presente ordinanza entra in vigore il 1° gennaio 1997.
 
-# Disposizione transitoria della modifica del 3 luglio 2002[^131]
+# Disposizione transitoria della modifica del 3 luglio 2002[^133]
 
 <sup>1</sup> La modifica dell’articolo 90 capoverso 1 lettera b non è applicabile all’olio da riscaldamento extra leggero già immagazzinato in un deposito autorizzato il 1° agosto 2002.
 
 <sup>2</sup> Le sostanze per la colorazione e la marcatura già immagazzinate in un deposito autorizzato il 1° agosto 2002 possono essere utilizzate ulteriormente per la colorazione e la marcatura.
 
-# Disposizione transitoria della modifica del 4 maggio 2016[^132]
+# Disposizione transitoria della modifica del 4 maggio 2016[^134]
 
 Le agevolazioni fiscali per carburanti provenienti da materie prime rinnovabili concesse prima dell’entrata in vigore della modifica del 4 maggio 2016 rimangono valide fino alla loro scadenza.
 
-# Disposizione transitoria della modifica del 1° luglio 2020[^133]
+# Disposizione transitoria della modifica del 1° luglio 2020[^135]
 
 Le agevolazioni fiscali per carburanti rinnovabili la cui durata di validità non è ancora scaduta il 30 giugno 2020 rimangono valide fino al 31 dicembre 2023.
 
-# Disposizioni transitorie della modifica del 25 ottobre 2023[^134]
+# Disposizioni transitorie della modifica del 25 ottobre 2023[^136]
 
 <sup>1</sup> Le agevolazioni fiscali per carburanti rinnovabili concesse con decisione datata tra il 1° gennaio 2018 e il 31 dicembre 2024 sono valide fino al 31 dicembre 2024.
 
 <sup>2</sup> Alle domande di agevolazione fiscale per carburanti rinnovabili inoltrate prima dell’entrata in vigore della modifica del 25 ottobre 2023 si applica l’articolo 19*d* secondo il diritto anteriore.
 
-# Disposizioni transitorie della modifica del 2 aprile 2025[^135]
+# Disposizioni transitorie della modifica del 2 aprile 2025[^137]
 
 <sup>1</sup> Le agevolazioni fiscali per i carburanti rinnovabili la cui durata di validità termina il 31 dicembre 2024 sono valide fino al 31 dicembre 2030.
 
-<sup>2</sup> Alle domande di restituzione dell’imposta sugli oli minerali a imprese di trasporto concessionarie per i carburanti consumati fino al 31 dicembre 2025 si applica l’articolo 49 secondo il diritto anteriore.[^136]
+<sup>2</sup> Alle domande di restituzione dell’imposta sugli oli minerali a imprese di trasporto concessionarie per i carburanti consumati fino al 31 dicembre 2025 si applica l’articolo 49 secondo il diritto anteriore.[^138]
 
 Allegato 1
 
@@ -1442,10 +1442,10 @@ Allegato 1
 
 1. Sono abrogate:
 
-- a. l’ordinanza del 20 dicembre 1972[^137] concernente il trattamento doganale dell’olio minerale lavorato (ordinanza doganale sulle raffinerie);
-- b. l’ordinanza del 9 agosto 1972[^138] concernente le aliquote ponderali e la restituzione del sopraddazio sui carburanti.
+- a. l’ordinanza del 20 dicembre 1972[^139] concernente il trattamento doganale dell’olio minerale lavorato (ordinanza doganale sulle raffinerie);
+- b. l’ordinanza del 9 agosto 1972[^140] concernente le aliquote ponderali e la restituzione del sopraddazio sui carburanti.
 
-2. a 6. ...[^139]
+2. a 6. ...[^141]
 
 Allegato 2
 
@@ -1516,97 +1516,99 @@ Allegato 2
 [^43]: Introdotto dalla cifra I dell’O del 3 lug. 2002, in vigore il 1° ago. 2002 (RU 2002 2084).
 [^44]: Nuovo testo giusta la cifra I dell’O del 3 lug. 2002, in vigore il 1° ago. 2002 (RU 2002 2084).
 [^45]: Introdotto dalla cifra I dell’O del 3 lug. 2002, in vigore il 1° ago. 2002 (RU 2002 2084).
-[^46]: Introdotto dalla cifra I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014 (RU 2013 4479).
-[^47]: Nuovo testo giusta la cifra I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014 (RU 2013 4479).
-[^48]: RS 192.12
-[^49]: RS 142.20
-[^50]: Il titolo è stato adattato in applicazione dell’art. 12 cpv. 2 della LF del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° gen. 2019.
-[^51]: Nuovo testo giusta la cifra I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014 (RU 2013 4479).
+[^46]: Correzione del 10 feb. 2026 (RU 2026 65).
+[^47]: Introdotto dalla cifra I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014 (RU 2013 4479).
+[^48]: Nuovo testo giusta la cifra I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014 (RU 2013 4479).
+[^49]: RS 192.12
+[^50]: RS 142.20
+[^51]: Il titolo è stato adattato in applicazione dell’art. 12 cpv. 2 della LF del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° gen. 2019.
 [^52]: Nuovo testo giusta la cifra I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014 (RU 2013 4479).
-[^53]: Introdotto dalla cifra I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014 (RU 2013 4479).
-[^54]: RS 631.0
-[^55]: Introdotto dalla cifra I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014 (RU 2013 4479).
-[^56]: RS 631.0
-[^57]: Nuovo testo giusta l’all. 4 n. 29 dell’O del 1° nov. 2006 sulle dogane, in vigore dal 1° mag. 2007 (RU 2007 1469).
-[^58]: Nuovo testo giusta la cifra I dell’O del 27 ago. 2003, in vigore dal 1° lug. 2003 (RU 2003 3521).
-[^59]: Nuovo testo giusta la cifra I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014 (RU 2013 4479).
-[^60]: Nuovo testo giusta la cifra I dell’O del 27 ott. 2004, in vigore dal 1° gen. 2005 (RU 2004 4565).
-[^61]: Introdotto dalla cifra I dell’O del 24 nov. 1999, in vigore dal 1° gen. 2000 (RU 1999 3135).
-[^62]: Introdotto dalla cifra I dell’O del 3 lug. 2002 (RU 2002 2084). Nuovo testo giusta la cifra I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014 (RU 2013 4479).
-[^63]: Nuovo testo giusta la cifra I dell’O del 27 ott. 2004, in vigore dal 1° gen. 2005 (RU 2004 4565).
-[^64]: Nuovo testo giusta la cifra I dell’O del 4 mag. 2016, in vigore dal 1° ago. 2016 (RU 2016 2667).
-[^65]: Abrogato dalla cifra I dell’O del 4 mag. 2016, con effetto dal 1° ago. 2016 (RU 2016 2667).
-[^66]: Nuovo testo giusta la cifra I dell’O del 27 ott. 2004, in vigore dal 1° gen. 2005 (RU 2004 4565).
+[^53]: Nuovo testo giusta la cifra I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014 (RU 2013 4479).
+[^54]: Introdotto dalla cifra I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014 (RU 2013 4479).
+[^55]: RS 631.0
+[^56]: Introdotto dalla cifra I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014 (RU 2013 4479).
+[^57]: RS 631.0
+[^58]: Nuovo testo giusta l’all. 4 n. 29 dell’O del 1° nov. 2006 sulle dogane, in vigore dal 1° mag. 2007 (RU 2007 1469).
+[^59]: Nuovo testo giusta la cifra I dell’O del 27 ago. 2003, in vigore dal 1° lug. 2003 (RU 2003 3521).
+[^60]: Nuovo testo giusta la cifra I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014 (RU 2013 4479).
+[^61]: Nuovo testo giusta la cifra I dell’O del 27 ott. 2004, in vigore dal 1° gen. 2005 (RU 2004 4565).
+[^62]: Introdotto dalla cifra I dell’O del 24 nov. 1999, in vigore dal 1° gen. 2000 (RU 1999 3135).
+[^63]: Introdotto dalla cifra I dell’O del 3 lug. 2002 (RU 2002 2084). Nuovo testo giusta la cifra I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014 (RU 2013 4479).
+[^64]: Nuovo testo giusta la cifra I dell’O del 27 ott. 2004, in vigore dal 1° gen. 2005 (RU 2004 4565).
+[^65]: Nuovo testo giusta la cifra I dell’O del 4 mag. 2016, in vigore dal 1° ago. 2016 (RU 2016 2667).
+[^66]: Abrogato dalla cifra I dell’O del 4 mag. 2016, con effetto dal 1° ago. 2016 (RU 2016 2667).
 [^67]: Nuovo testo giusta la cifra I dell’O del 27 ott. 2004, in vigore dal 1° gen. 2005 (RU 2004 4565).
-[^68]: Nuovo testo giusta la cifra I dell’O del 12 set. 2014, in vigore dal 1° gen. 2015 (RU 2014 3133).
-[^69]: Introdotto dall’all. n. 3 dell’O del 20 nov. 2024, in vigore dal 1° gen. 2025 (RU 2024 702).
-[^70]: Nuovo testo giusta la cifra I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014 (RU 2013 4479).
+[^68]: Nuovo testo giusta la cifra I dell’O del 27 ott. 2004, in vigore dal 1° gen. 2005 (RU 2004 4565).
+[^69]: Nuovo testo giusta la cifra I dell’O del 12 set. 2014, in vigore dal 1° gen. 2015 (RU 2014 3133).
+[^70]: Introdotto dall’all. n. 3 dell’O del 20 nov. 2024, in vigore dal 1° gen. 2025 (RU 2024 702).
 [^71]: Nuovo testo giusta la cifra I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014 (RU 2013 4479).
-[^72]: Introdotta dalla cifra I dell’O del 30 gen. 2008, in vigore dal 1° lug. 2008 (RU 2008 583).
-[^73]: Nuovo testo giusta la cifra I dell’O del 4 mag. 2016, in vigore dal 1° ago. 2016 (RU 2016 2667).
-[^74]: Abrogata dalla cifra I dell’O del 4 mag. 2016, con effetto dal 1° ago. 2016 (RU 2016 2667).
-[^75]: Nuovo testo giusta la cifra I dell’O del 4 mag. 2016, in vigore dal 1° ago. 2016 (RU 2016 2667).
+[^72]: Nuovo testo giusta la cifra I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014 (RU 2013 4479).
+[^73]: Introdotta dalla cifra I dell’O del 30 gen. 2008, in vigore dal 1° lug. 2008 (RU 2008 583).
+[^74]: Nuovo testo giusta la cifra I dell’O del 4 mag. 2016, in vigore dal 1° ago. 2016 (RU 2016 2667).
+[^75]: Abrogata dalla cifra I dell’O del 4 mag. 2016, con effetto dal 1° ago. 2016 (RU 2016 2667).
 [^76]: Nuovo testo giusta la cifra I dell’O del 4 mag. 2016, in vigore dal 1° ago. 2016 (RU 2016 2667).
-[^77]: Originaria avanti l’art. 45d. Introdotta dalla cifra I dell’O del 30 gen. 2008 (RU 2008 583). Nuovo testo giusta l’all. n. 3 dell’O del 20 nov. 2024, in vigore dal 1° gen. 2025 (RU 2024 702).
-[^78]: RS 730.0
-[^79]: Nuovo testo giusta la cifra I dell’O del 3 lug. 2002, in vigore il 1° ago. 2002 (RU 2002 2084).
-[^80]: Introdotto dalla cifra I dell’O del 3 lug. 2002, in vigore il 1° ago. 2002 (RU 2002 2084).
-[^81]: Nuovo testo giusta la cifra I dell’O del 1° lug. 2020, in vigore dal 1° gen. 2021 (RU 2020 3355).
-[^82]: Nuovo testo giusta la cifra I dell’O del 25 ott. 2023, in vigore dal 1° gen. 2024 (RU 2023 629).
-[^83]: Nuovo testo giusta l’all. n. 2 dell’O del 2 apr. 2025 sul CO2, in vigore dal 1° gen. 2025 (RU 2025 248).
-[^84]: Nuovo testo giusta la cifra I dell’O del 25 ott. 2023, in vigore dal 1° gen. 2024 (RU 2023 629).
-[^85]: Introdotto dalla cifra I dell’O del 23 ott. 2013 (RU 2013 4479). Abrogato dalla cifra I dell’O del 4 mag. 2016, con effetto dal 1° ago. 2016 (RU 2016 2667).
-[^86]: Nuovo testo giusta l’all. n. 2 dell’O del 2 apr. 2025, in vigore dal 1° gen. 2026 (RU 2025 248).
-[^87]: RS 745.1
-[^88]: RS 745.11
-[^89]: Nuovo testo giusta la cifra I dell’O del 1° lug. 2020, in vigore dal 1° gen. 2021 (RU 2020 3355).
-[^90]: Nuovo testo giusta l’all. n. 2 dell’O del 2 apr. 2025, in vigore dal 1° gen. 2026 (RU 2025 248).
-[^91]: Introdotto dall’all. n. 2 dell’O del 2 apr. 2025, in vigore dal 1° gen. 2026 (RU 2025 248).
-[^92]: Nuovo testo giusta la cifra I dell’O del 1° lug. 2020, in vigore dal 1° gen. 2021 (RU 2020 3355).
-[^93]: Nuovo testo giusta la cifra I dell’O del 25 ott. 2023, in vigore dal 1° gen. 2024 (RU 2023 629).
-[^94]: RS 814.318.142.1
-[^95]: Introdotta dalla cifra I dell’O del 17 ago. 2016, in vigore dal 1° ott. 2016 (RU 2016 2995).
-[^96]: Nuovo testo giusta la cifra I dell’O del 1° lug. 2020, in vigore dal 1° gen. 2021 (RU 2020 3355).
-[^97]: Nuovo testo giusta la cifra I dell’O del 1° lug. 2020, in vigore dal 1° gen. 2021 (RU 2020 3355).
-[^98]: Nuovo testo giusta la cifra I dell’O del 5 lug. 2006, in vigore dal 1° gen. 2007 (RU 2006 3927).
-[^99]: Nuovo testo giusta la cifra I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014 (RU 2013 4479).
+[^77]: Nuovo testo giusta la cifra I dell’O del 4 mag. 2016, in vigore dal 1° ago. 2016 (RU 2016 2667).
+[^78]: Originaria avanti l’art. 45d. Introdotta dalla cifra I dell’O del 30 gen. 2008 (RU 2008 583). Nuovo testo giusta l’all. n. 3 dell’O del 20 nov. 2024, in vigore dal 1° gen. 2025 (RU 2024 702).
+[^79]: RS 730.0
+[^80]: Nuovo testo giusta la cifra I dell’O del 3 lug. 2002, in vigore il 1° ago. 2002 (RU 2002 2084).
+[^81]: Introdotto dalla cifra I dell’O del 3 lug. 2002, in vigore il 1° ago. 2002 (RU 2002 2084).
+[^82]: Nuovo testo giusta la cifra I dell’O del 1° lug. 2020, in vigore dal 1° gen. 2021 (RU 2020 3355).
+[^83]: Nuovo testo giusta la cifra I dell’O del 25 ott. 2023, in vigore dal 1° gen. 2024 (RU 2023 629).
+[^84]: Nuovo testo giusta l’all. n. 2 dell’O del 2 apr. 2025 sul CO2, in vigore dal 1° gen. 2025 (RU 2025 248).
+[^85]: Nuovo testo giusta la cifra I dell’O del 25 ott. 2023, in vigore dal 1° gen. 2024 (RU 2023 629).
+[^86]: Introdotto dalla cifra I dell’O del 23 ott. 2013 (RU 2013 4479). Abrogato dalla cifra I dell’O del 4 mag. 2016, con effetto dal 1° ago. 2016 (RU 2016 2667).
+[^87]: Nuovo testo giusta l’all. n. 2 dell’O del 2 apr. 2025, in vigore dal 1° gen. 2026 (RU 2025 248).
+[^88]: RS 745.1
+[^89]: RS 745.11
+[^90]: Nuovo testo giusta la cifra I dell’O del 1° lug. 2020, in vigore dal 1° gen. 2021 (RU 2020 3355).
+[^91]: Nuovo testo giusta l’all. n. 2 dell’O del 2 apr. 2025, in vigore dal 1° gen. 2026 (RU 2025 248).
+[^92]: Introdotto dall’all. n. 2 dell’O del 2 apr. 2025, in vigore dal 1° gen. 2026 (RU 2025 248).
+[^93]: Nuovo testo giusta la cifra I dell’O del 1° lug. 2020, in vigore dal 1° gen. 2021 (RU 2020 3355).
+[^94]: Nuovo testo giusta la cifra I dell’O del 25 ott. 2023, in vigore dal 1° gen. 2024 (RU 2023 629).
+[^95]: RS 814.318.142.1
+[^96]: Introdotta dalla cifra I dell’O del 17 ago. 2016, in vigore dal 1° ott. 2016 (RU 2016 2995).
+[^97]: Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° gen. 20.
+[^98]: Nuovo testo giusta la cifra I dell’O del 1° lug. 2020, in vigore dal 1° gen. 2021 (RU 2020 3355).
+[^99]: Nuovo testo giusta la cifra I dell’O del 1° lug. 2020, in vigore dal 1° gen. 2021 (RU 2020 3355).
 [^100]: Nuovo testo giusta la cifra I dell’O del 5 lug. 2006, in vigore dal 1° gen. 2007 (RU 2006 3927).
-[^101]: Nuovo testo giusta la cifra I dell’O del 5 lug. 2006, in vigore dal 1° gen. 2007 (RU 2006 3927).
-[^102]: Abrogato dalla cifra I dell’O del 5 lug. 2006, con effetto dal 1° gen. 2007 (RU 2006 3927).
-[^103]: Introdotta dalla cifra I dell’O del 16 mag. 2007, in vigore dal 1° lug. 2007 (RU 2007 2695).
-[^104]: Nuovo testo giusta la cifra I dell’O del 1° lug. 2020, in vigore dal 1° gen. 2021 (RU 2020 3355).
-[^105]: Introdotto dalla cifra I dell’O del 25 ott. 2023, in vigore dal 1° gen. 2024 (RU 2023 629).
+[^101]: Nuovo testo giusta la cifra I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014 (RU 2013 4479).
+[^102]: Nuovo testo giusta la cifra I dell’O del 5 lug. 2006, in vigore dal 1° gen. 2007 (RU 2006 3927).
+[^103]: Nuovo testo giusta la cifra I dell’O del 5 lug. 2006, in vigore dal 1° gen. 2007 (RU 2006 3927).
+[^104]: Abrogato dalla cifra I dell’O del 5 lug. 2006, con effetto dal 1° gen. 2007 (RU 2006 3927).
+[^105]: Introdotta dalla cifra I dell’O del 16 mag. 2007, in vigore dal 1° lug. 2007 (RU 2007 2695).
 [^106]: Nuovo testo giusta la cifra I dell’O del 1° lug. 2020, in vigore dal 1° gen. 2021 (RU 2020 3355).
-[^107]: Nuovo testo giusta la cifra I dell’O del 1° lug. 2020, in vigore dal 1° gen. 2021 (RU 2020 3355).
-[^108]: Introdotto dalla cifra I dell’O del 1° lug. 2020, in vigore dal 1° gen. 2021 (RU 2020 3355).
+[^107]: Introdotto dalla cifra I dell’O del 25 ott. 2023, in vigore dal 1° gen. 2024 (RU 2023 629).
+[^108]: Nuovo testo giusta la cifra I dell’O del 1° lug. 2020, in vigore dal 1° gen. 2021 (RU 2020 3355).
 [^109]: Nuovo testo giusta la cifra I dell’O del 1° lug. 2020, in vigore dal 1° gen. 2021 (RU 2020 3355).
-[^110]: Nuovo testo giusta la cifra I dell’O del 1° lug. 2020, in vigore dal 1° gen. 2021 (RU 2020 3355).
+[^110]: Introdotto dalla cifra I dell’O del 1° lug. 2020, in vigore dal 1° gen. 2021 (RU 2020 3355).
 [^111]: Nuovo testo giusta la cifra I dell’O del 1° lug. 2020, in vigore dal 1° gen. 2021 (RU 2020 3355).
-[^112]: Introdotto dalla cifra I dell’O del 1° lug. 2020, in vigore dal 1° gen. 2021 (RU 2020 3355).
-[^113]: Introdotto dalla cifra I dell’O del 25 ott. 2023, in vigore dal 1° gen. 2024 (RU 2023 629).
+[^112]: Nuovo testo giusta la cifra I dell’O del 1° lug. 2020, in vigore dal 1° gen. 2021 (RU 2020 3355).
+[^113]: Nuovo testo giusta la cifra I dell’O del 1° lug. 2020, in vigore dal 1° gen. 2021 (RU 2020 3355).
 [^114]: Introdotto dalla cifra I dell’O del 1° lug. 2020, in vigore dal 1° gen. 2021 (RU 2020 3355).
-[^115]: Nuovo testo giusta l’all. 4 n. 29 dell’O del 1° nov. 2006 sulle dogane, in vigore dal 1° mag. 2007 (RU 2007 1469).
-[^116]: Nuovo testo giusta la cifra I dell’O del 12 set. 2014, in vigore dal 1° gen. 2015 (RU 2014 3133).
-[^117]: RS 531.215.41
-[^118]: Nuovo testo giusta la cifra I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014 (RU 2013 4479).
-[^119]: Nuovo testo giusta la cifra I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014 (RU 2013 4479).
-[^120]: Abrogato dalla cifra I dell’O del 27 ott. 2004, con effetto dal 1° gen. 2005 (RU 2004 4565).
+[^115]: Introdotto dalla cifra I dell’O del 25 ott. 2023, in vigore dal 1° gen. 2024 (RU 2023 629).
+[^116]: Introdotto dalla cifra I dell’O del 1° lug. 2020, in vigore dal 1° gen. 2021 (RU 2020 3355).
+[^117]: Nuovo testo giusta l’all. 4 n. 29 dell’O del 1° nov. 2006 sulle dogane, in vigore dal 1° mag. 2007 (RU 2007 1469).
+[^118]: Nuovo testo giusta la cifra I dell’O del 12 set. 2014, in vigore dal 1° gen. 2015 (RU 2014 3133).
+[^119]: RS 531.215.41
+[^120]: Nuovo testo giusta la cifra I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014 (RU 2013 4479).
 [^121]: Nuovo testo giusta la cifra I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014 (RU 2013 4479).
-[^122]: Nuovo testo giusta la cifra I dell’O del 25 ott. 2023, in vigore dal 1° gen. 2024 (RU 2023 629).
+[^122]: Abrogato dalla cifra I dell’O del 27 ott. 2004, con effetto dal 1° gen. 2005 (RU 2004 4565).
 [^123]: Nuovo testo giusta la cifra I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014 (RU 2013 4479).
-[^124]: Introdotto dalla cifra I dell’O del 3 lug. 2002, in vigore il 1° ago. 2002 (RU 2002 2084).
-[^125]: Introdotto dalla cifra I dell’O del 3 lug. 2002 (RU 2002 2084). Nuovo testo giusta la cifra I dell’O del 1° lug. 2020, in vigore dal 1° gen. 2021 (RU 2020 3355).
-[^126]: Introdotta dalla cifraI dell’O del 30 gen. 2008 (RU 2008 583). Abrogata dalla cifra I dell’O del 4 mag. 2016, con effetto dal 1° ago. 2016 (RU 2016 2667).
-[^127]: Nuovo testo giusta la cifra I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014 (RU 2013 4479).
-[^128]: Nuovo testo giusta l’all. 4 n. 29 dell’O del 1° nov. 2006 sulle dogane, in vigore dal 1° mag. 2007 (RU 2007 1469).
-[^129]: Introdotto dalla cifra I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014 (RU 2013 4479).
-[^130]: Abrogati dalla cifra I dell’O del 23 ott. 2013, con effetto dal 1° gen. 2014 (RU 2013 4479).
-[^131]: RU 2002 2084
-[^132]: RU 2016 2667
-[^133]: RU 2020 3355
-[^134]: RU 2023 629
-[^135]: RU 2025 248
-[^136]: In vigore dal 1° gen. 2026.
-[^137]: [RU 1972 2817, 1987 2346]
-[^138]: [RU 1972 1888, 1975 1711, 1985 826, 1986 350, 1987 2366]
-[^139]: Le mod. possono essere consultate alla RU 1996 3393.
+[^124]: Nuovo testo giusta la cifra I dell’O del 25 ott. 2023, in vigore dal 1° gen. 2024 (RU 2023 629).
+[^125]: Nuovo testo giusta la cifra I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014 (RU 2013 4479).
+[^126]: Introdotto dalla cifra I dell’O del 3 lug. 2002, in vigore il 1° ago. 2002 (RU 2002 2084).
+[^127]: Introdotto dalla cifra I dell’O del 3 lug. 2002 (RU 2002 2084). Nuovo testo giusta la cifra I dell’O del 1° lug. 2020, in vigore dal 1° gen. 2021 (RU 2020 3355).
+[^128]: Introdotta dalla cifraI dell’O del 30 gen. 2008 (RU 2008 583). Abrogata dalla cifra I dell’O del 4 mag. 2016, con effetto dal 1° ago. 2016 (RU 2016 2667).
+[^129]: Nuovo testo giusta la cifra I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014 (RU 2013 4479).
+[^130]: Nuovo testo giusta l’all. 4 n. 29 dell’O del 1° nov. 2006 sulle dogane, in vigore dal 1° mag. 2007 (RU 2007 1469).
+[^131]: Introdotto dalla cifra I dell’O del 23 ott. 2013, in vigore dal 1° gen. 2014 (RU 2013 4479).
+[^132]: Abrogati dalla cifra I dell’O del 23 ott. 2013, con effetto dal 1° gen. 2014 (RU 2013 4479).
+[^133]: RU 2002 2084
+[^134]: RU 2016 2667
+[^135]: RU 2020 3355
+[^136]: RU 2023 629
+[^137]: RU 2025 248
+[^138]: In vigore dal 1° gen. 2026.
+[^139]: [RU 1972 2817, 1987 2346]
+[^140]: [RU 1972 1888, 1975 1711, 1985 826, 1986 350, 1987 2366]
+[^141]: Le mod. possono essere consultate alla RU 1996 3393.
