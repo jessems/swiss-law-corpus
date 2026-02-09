@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2025/838"
 title: "Verordnung vom 12. Dezember 2025 über Massnahmen gegenüber der Islamischen Republik Iran"
 lang: "de"
-version: "2025-12-12"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2025/838/20251212/de/xml/fedlex-data-admin-ch-eli-cc-2025-838-20251212-de-xml.xml"
+version: "2026-02-10"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2025/838/20260210/de/xml/fedlex-data-admin-ch-eli-cc-2025-838-20260210-de-xml.xml"
 format: "akn"
 ---
 
@@ -12,7 +12,7 @@ format: "akn"
 
 Verordnung <br>über Massnahmen gegenüber der Islamischen Republik Iran
 
-vom 12. Dezember 2025 (Stand am 12. Dezember 2025)
+vom 12. Dezember 2025 (Stand am 10. Februar 2026)
 
 Der Schweizerische Bundesrat,
 
@@ -392,7 +392,7 @@ Das Verbot nach Absatz 1 gilt nicht für Schiffe, die Hilfe benötigen und aus f
 
 <sup>2</sup> Geldtransfers über 50 000 Franken an eine iranische Person oder Organisation oder von einer iranischen Person oder Organisation bedürfen einer Bewilligung des SECO. Das SECO erteilt die Bewilligung, sofern der Geldtransfer nicht gegen diese Verordnung, das Güterkontrollgesetz vom 13. Dezember 1996[^8] oder das Kriegsmaterialgesetz vom 13. Dezember 1996[^9] verstösst.
 
-<sup>3</sup> Die Meldung muss erfolgen oder das Bewilligungsgesuch gestellt werden durch den Finanzintermediär des Auftraggebers oder des Begünstigten oder, falls der Finanzintermediär nicht in der Schweiz ansässig ist, durch den Zahlungsempfänger oder den Auftraggeber.
+<sup>3</sup> Die Meldung muss erfolgen oder das Bewilligungsgesuch gestellt werden durch den Finanzintermediär des Auftraggebers oder des Begünstigten oder, falls der Finanzintermediär nicht in der Schweiz ansässig ist, durch den Zahlungsempfänger oder den Auftraggeber.[^10]
 
 <sup>4</sup> Die Absätze 1 und 2 gelten auch, wenn der Geldtransfer in mehreren zusammenhängenden Vorgängen durchgeführt wird.
 
@@ -490,7 +490,7 @@ Es kann für natürliche Personen nach den Anhängen 12 und 13 Ausnahmen bewilli
 
 ###### Art. 27 Verbot der Erfüllung bestimmter Forderungen
 
-Es ist verboten, Forderungen der folgenden natürlichen Personen, Unternehmen und Organisationen zu erfüllen, wenn sie auf einen Vertrag oder ein Geschäft zurückzuführen sind, dessen Durchführung direkt oder indirekt durch Massnahmen nach dieser Verordnung, nach der Verordnung vom 19. Januar 2011[^10] über Massnahmen gegenüber der Islamischen Republik Iran, nach der Verordnung vom 14. Februar 2007[^11] über Massnahmen gegenüber der Islamischen Republik Iran oder nach der Verordnung vom 11. November 2015[^12] über Massnahmen gegenüber der Islamischen Republik Iran verhindert oder beeinträchtigt wurden:
+Es ist verboten, Forderungen der folgenden natürlichen Personen, Unternehmen und Organisationen zu erfüllen, wenn sie auf einen Vertrag oder ein Geschäft zurückzuführen sind, dessen Durchführung direkt oder indirekt durch Massnahmen nach dieser Verordnung, nach der Verordnung vom 19. Januar 2011[^11] über Massnahmen gegenüber der Islamischen Republik Iran, nach der Verordnung vom 14. Februar 2007[^12] über Massnahmen gegenüber der Islamischen Republik Iran oder nach der Verordnung vom 11. November 2015[^13] über Massnahmen gegenüber der Islamischen Republik Iran verhindert oder beeinträchtigt wurden:
 
 - a. iranische Personen oder Organisationen;
 - b. natürliche Personen, Unternehmen und Organisationen nach den Anhängen 11–13 und natürliche Personen nach Anhang 14;
@@ -530,7 +530,7 @@ Der Inhalt der Anhänge 12–14 wird in der Amtlichen Sammlung des Bundesrechts 
 
 ###### Art. 32 Aufhebung eines anderen Erlasses
 
-Die Verordnung vom 11. November 2015[^13] über Massnahmen gegenüber der Islamischen Republik Iran wird aufgehoben.
+Die Verordnung vom 11. November 2015[^14] über Massnahmen gegenüber der Islamischen Republik Iran wird aufgehoben.
 
 ###### Art. 33 Übergangsbestimmungen
 
@@ -557,8 +557,8 @@ Anhang 1
 
 ## A. Güter, Technologien und Software
 
-- 1. Güter, Technologien und Software nach Anhang 2 GKV[^14];
-- 2. Kernmaterialien nach Artikel 1 Absatz 1 der Kernenergieverordnung vom 10. Dezember 2004[^15].
+- 1. Güter, Technologien und Software nach Anhang 2 GKV[^15];
+- 2. Kernmaterialien nach Artikel 1 Absatz 1 der Kernenergieverordnung vom 10. Dezember 2004[^16].
 
 ## B. Sonstige Güter
 
@@ -742,7 +742,7 @@ In diesem Anhang bedeuten:
 | ex 3505 10 | Nitrostärke |
 | ex 3601 00 | Schwarzpulver |
 | 3912 20 | Nitrozellulose (CAS-Nr. 9004-70-0) |
-| ex 5402 11<br>ex 5501 11<br>ex 5503 11<br>ex 6815 11<br>ex 6815 12<br>ex 6815 19<br>ex 7019 19 | Faser- und fadenförmige Materialien, nicht von Anhang 2 Teil 2 Nummer 1C010 oder 1C210 GKV[^16] erfasst, zur Verwendung in Verbundwerkstoff-Strukturen und mit einem spezifischen Modul von grösser/gleich 3,18 × 106 m und einer spezifischen Zugfestigkeit von grösser/gleich 7,62 × 104 m |
+| ex 5402 11<br>ex 5501 11<br>ex 5503 11<br>ex 6815 11<br>ex 6815 12<br>ex 6815 19<br>ex 7019 19 | Faser- und fadenförmige Materialien, nicht von Anhang 2 Teil 2 Nummer 1C010 oder 1C210 GKV[^17] erfasst, zur Verwendung in Verbundwerkstoff-Strukturen und mit einem spezifischen Modul von grösser/gleich 3,18 × 106 m und einer spezifischen Zugfestigkeit von grösser/gleich 7,62 × 104 m |
 | ex 2805 30<br>ex 2846 10<br>ex 2846 90<br>ex 5402 11<br>ex 5501 11<br>ex 5503 11<br>ex 6815 11<br>ex 6815 12<br>ex 6815 13<br>ex 6815 19<br>ex 7019 12<br>ex 7019 19 | Nanomaterialien wie folgt:a. Halbleiter-Nanomaterialien;b. Nanoverbundmaterialien; oderc. die folgenden Kohlenstoff-Nanomaterialien:1. Kohlenstoff-Nanoröhren,2. Kohlenstoff-Nanofasern,3. Fullerene,4. Graphene,5. Kohlenstoffzwiebeln. Anmerkungen Für den vorliegenden Zweck sind Nanomaterialien Materialien, die mindestens eines der folgenden Kriterien erfüllen:1. Sie bestehen aus Partikeln mit einem oder mehreren Aussenmassen im Bereich von 1–100 nm bei mehr als 1 % in der Anzahlgrössenverteilung.2. Sie haben in einer oder mehreren Dimensionen interne Oberflächenstrukturen im Bereich von 1–100 nm.3. Sie weisen ein spezifisches Oberflächen-Volumen-Verhältnis von grösser als 60 m<sup>2</sup>/cm<sup>3</sup> auf, mit Ausnahme von Materialien, die aus Partikeln mit einer Grösse von weniger als 1 nm bestehen. |
 | ex 2849 90<br>ex 8101 10<br>ex 8101 94<br>ex 8101 97<br>ex 8101 99 | Wolfram, Wolframcarbid und Legierungen, nicht erfasst von Anhang 2 Teil 2 Nummern 1C117 und 1C226 GKV und von Anhang 2 Teil B Nummer II.A1.013 oder II.A1.017 dieser Verordnung mit mehr als 90 Gew.‑% Wolfram. Anmerkung 1 Für den vorliegenden Zweck ist Draht ausgenommen. Anmerkung 2 Für den vorliegenden Zweck sind chirurgische und medizinische Instrumente ausgenommen. |
 | ex 3901 20<br>ex 5402 39<br>ex 5402 49<br>ex 5402 59<br>ex 5402 69<br>ex 5404 90<br>ex 5407 20<br>ex 5501 90<br>ex 5503 90<br>ex 5506 90<br>ex 5601 30 | Ultra-hochmolekulares Polyethylen (UHMWPE), nicht von Anhang 2 Teil 2 Nummer 1C010 oder 1C210 GKV erfasst, in einer der folgenden Formen:a. Primärformen;b. Filamentgarne oder Einzelfäden;c. Kabel aus Filamenten;d. Filamentstränge (Rovings);e. Stapelfasern oder geschnittene Fasern;f. Gewebe (Stoffe);g. Pulpe oder Flock. |
@@ -848,7 +848,7 @@ Anhang 4
 
 # Güter, die unter die Verbote betreffend die Lieferung und Beschaffung von Rüstungsgütern und Gütern zur internen Repression fallen
 
-- 1 Bomben und Granaten, die nicht von Anhang 1 KMV[^17] und nicht von Anhang 3 GKV[^18] erfasst werden.
+- 1 Bomben und Granaten, die nicht von Anhang 1 KMV[^18] und nicht von Anhang 3 GKV[^19] erfasst werden.
 - 2
   Fahrzeuge, ausgenommen für die Brandbekämpfung besonders konstruierte Fahrzeuge, wie folgt:
   - 2.1 mit einem Wasserwerfer ausgerüstete Fahrzeuge, besonders konstruiert oder geändert für die Bekämpfung von Ausschreitungen und Unruhen;
@@ -1269,19 +1269,19 @@ Anhang 12
 
 (Art. 16 Abs. 1 Bst. a, 2 Bst. a und b, 4 und 5 Bst. c, 17 Abs. 3, <br>26 Abs. 1 und 3, 27 Bst. b sowie 31)
 
-# Natürliche Personen, gegen die sich die Finanzsanktionen und das Ein- und Durchreiseverbot richten, sowie Unternehmen und Organisationen, gegen die sich die Finanzsanktionen richten[^19]
+# Natürliche Personen, gegen die sich die Finanzsanktionen und das Ein- und Durchreiseverbot richten, sowie Unternehmen und Organisationen, gegen die sich die Finanzsanktionen richten[^20]
 
 Anhang 13
 
 (Art. 16 Abs. 1 Bst. b, 2 Bst. c, 4 und 5 Bst. c, 17 Abs. 3, 20 Abs. 4, <br>26 Abs. 1 und 3, 27 Bst. b sowie 31)
 
-# Natürliche Personen, gegen die sich die Finanzsanktionen und das Ein- und Durchreiseverbot richten, sowie Unternehmen und Organisationen, gegen die sich die Finanzsanktionen richten[^20]
+# Natürliche Personen, gegen die sich die Finanzsanktionen und das Ein- und Durchreiseverbot richten, sowie Unternehmen und Organisationen, gegen die sich die Finanzsanktionen richten[^21]
 
 Anhang 14
 
 (Art. 16 Abs. 1 Bst. c, 2 Bst. a, 4 und 5 Bst. c, 17 Abs. 3, 27 Bst. b sowie 31)
 
-# Natürliche Personen, gegen die sich die Finanzsanktionen richten[^21]
+# Natürliche Personen, gegen die sich die Finanzsanktionen richten[^22]
 
 Anhang 15
 
@@ -1301,15 +1301,16 @@ Anhang 15
 [^7]: SR 0.748.127.192.68
 [^8]: SR 946.202
 [^9]: SR 514.51
-[^10]: [AS 2011 383; 2012 3869; 2013 255 Ziff. I 15, 955, 2155, 3285, 5499;2014 3055, 3365, 4697;2015 1369, 2727, 2843]
-[^11]: [AS 2007 403; 2008 1821, 4101; 2010 2879, 3569]
-[^12]: [AS 2016 59, 671 Ziff. I 12, 383, 1477, 1479, 3699; 2017 243, 2697; 2018 1657, 2421; 2019 1341, 1893, 4093; 2020 1411, 2831, 4933; 2021 248, 491, 589; 2022 316, 435; 2023 227, 236 Ziff. I 9, 555, 606, 817; 2024 177, 422, 616; 2025 41, 222, 231, 261, 514, 528 Ziff. I 8, 627]
+[^10]: Die Berichtigung vom 10. Febr. 2026 betrifft nur den italienischen Text (AS 2026 64).
+[^11]: [AS 2011 383; 2012 3869; 2013 255 Ziff. I 15, 955, 2155, 3285, 5499;2014 3055, 3365, 4697;2015 1369, 2727, 2843]
+[^12]: [AS 2007 403; 2008 1821, 4101; 2010 2879, 3569]
 [^13]: [AS 2016 59, 671 Ziff. I 12, 383, 1477, 1479, 3699; 2017 243, 2697; 2018 1657, 2421; 2019 1341, 1893, 4093; 2020 1411, 2831, 4933; 2021 248, 491, 589; 2022 316, 435; 2023 227, 236 Ziff. I 9, 555, 606, 817; 2024 177, 422, 616; 2025 41, 222, 231, 261, 514, 528 Ziff. I 8, 627]
-[^14]: SR 946.202.1
-[^15]: SR 732.11
-[^16]: SR 946.202.1
-[^17]: SR 514.511
-[^18]: SR 946.202.1. Anhang 3 GKV ist auf folgender Internetseite zu finden: www.seco.admin.ch > Aussenwirtschaft & Wirtschaftliche Zusammenarbeit > Exportkontrollen und Sanktionen > Industrieprodukte und besondere militärische Güter > Rechtliche Grundlagen und Güterlisten.
-[^19]: Der Inhalt dieses Anhangs wird in der AS und in der SR nur durch Verweis veröffentlicht. Er kann abgerufen werden unter: https://fedlex.data.admin.ch/eli/oc/2025/838 > Allgemeine Informationen > Umfang der Veröffentlichung > Veröffentlichung eines Textteils durch Verweis.
+[^14]: [AS 2016 59, 671 Ziff. I 12, 383, 1477, 1479, 3699; 2017 243, 2697; 2018 1657, 2421; 2019 1341, 1893, 4093; 2020 1411, 2831, 4933; 2021 248, 491, 589; 2022 316, 435; 2023 227, 236 Ziff. I 9, 555, 606, 817; 2024 177, 422, 616; 2025 41, 222, 231, 261, 514, 528 Ziff. I 8, 627]
+[^15]: SR 946.202.1
+[^16]: SR 732.11
+[^17]: SR 946.202.1
+[^18]: SR 514.511
+[^19]: SR 946.202.1. Anhang 3 GKV ist auf folgender Internetseite zu finden: www.seco.admin.ch > Aussenwirtschaft & Wirtschaftliche Zusammenarbeit > Exportkontrollen und Sanktionen > Industrieprodukte und besondere militärische Güter > Rechtliche Grundlagen und Güterlisten.
 [^20]: Der Inhalt dieses Anhangs wird in der AS und in der SR nur durch Verweis veröffentlicht. Er kann abgerufen werden unter: https://fedlex.data.admin.ch/eli/oc/2025/838 > Allgemeine Informationen > Umfang der Veröffentlichung > Veröffentlichung eines Textteils durch Verweis.
 [^21]: Der Inhalt dieses Anhangs wird in der AS und in der SR nur durch Verweis veröffentlicht. Er kann abgerufen werden unter: https://fedlex.data.admin.ch/eli/oc/2025/838 > Allgemeine Informationen > Umfang der Veröffentlichung > Veröffentlichung eines Textteils durch Verweis.
+[^22]: Der Inhalt dieses Anhangs wird in der AS und in der SR nur durch Verweis veröffentlicht. Er kann abgerufen werden unter: https://fedlex.data.admin.ch/eli/oc/2025/838 > Allgemeine Informationen > Umfang der Veröffentlichung > Veröffentlichung eines Textteils durch Verweis.
