@@ -3,8 +3,8 @@ jurisdiction: "AI"
 number: "173.001"
 title: "Reglement über die Gerichtsberichterstattung"
 lang: "de"
-version: "2021-01-29"
-source: "https://ai.clex.ch/api/de/texts_of_law/173.001/versions/2131/show_as_json"
+version: "2026-02-11"
+source: "https://ai.clex.ch/api/de/texts_of_law/173.001/versions/2428/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1485"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Reglement über die Gerichtsberichterstattung
 
-vom 05.12.2006 (Stand 29.01.2021)
+vom 05.12.2006 (Stand 11.02.2026)
 
 Der Kantonsgerichtspräsident,
 
@@ -35,7 +35,7 @@ beschliesst:
 
 ###### Art. 2 Rechte
 
-<sup>1</sup> Der Gerichtsberichterstatter kann Entscheide einsehen sowie \*
+<sup>1</sup> Der Gerichtsberichterstatter kann Entscheide einsehen, soweit ein Informationsbedürfnis der Allgemeinheit besteht, das die Geheimhaltungsinteressen der Betroffenen überwiegt, sowie \*
 
 - a) in Strafsachen: Anklageschrift und Rechtsschriften;
 - b) in Zivilsachen: Rechtsschriften und Akten mit schriftlicher Zustimmung der Parteien, welche durch den Gerichtsberichterstatter einzuholen ist;
@@ -86,6 +86,7 @@ cGS -
 | 29.01.2021 | 29.01.2021 | Art. 3 Abs. 1, e) | eingefügt | 2021-1 |
 | 29.01.2021 | 29.01.2021 | Art. 3 Abs. 3 | eingefügt | 2021-1 |
 | 29.01.2021 | 29.01.2021 | Art. 4 Abs. 1 | geändert | 2021-1 |
+| 11.02.2026 | 11.02.2026 | Art. 2 Abs. 1 | geändert | 2026-3 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -96,6 +97,7 @@ cGS -
 | Art. 1 Abs. 4 | 29.01.2021 | 29.01.2021 | eingefügt | 2021-1 |
 | Art. 1 Abs. 5 | 29.01.2021 | 29.01.2021 | eingefügt | 2021-1 |
 | Art. 2 Abs. 1 | 29.01.2021 | 29.01.2021 | geändert | 2021-1 |
+| Art. 2 Abs. 1 | 11.02.2026 | 11.02.2026 | geändert | 2026-3 |
 | Art. 2 Abs. 4 | 29.01.2021 | 29.01.2021 | eingefügt | 2021-1 |
 | Art. 3 Abs. 1, a) | 29.01.2021 | 29.01.2021 | geändert | 2021-1 |
 | Art. 3 Abs. 1, c) | 29.01.2021 | 29.01.2021 | geändert | 2021-1 |
