@@ -3,62 +3,45 @@ jurisdiction: "GE"
 number: "B 5 15.22"
 title: "Règlement relatif à l’allocation unique de vie chère"
 lang: "fr"
-version: "2025-02-26"
-source: "https://www.lexfind.ch/tolv/251182/fr"
+version: "2026-02-11"
+source: "https://silgeneve.ch/legis/program/books/rsg/htm/rsg_b5_15p22.htm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31662"
-format: "pdf"
+format: "portal-html"
 ---
 
-rsGE B 5 15.22: Règlement relatif à l’allocation unique de vie chère (RAUVC)
+**Refonte**
 
-Source SILGENEVE PUBLIC
+Règlement relatif à l’allocation unique de vie chère<br>(RAUVC)
 
-Refonte
+du 4 février 2026
 
-Règlement relatif à l’allocation
-unique de vie chère
-(RAUVC)
-
-B 5 15.22
-
-du 19 février 2025
-(Entrée en vigueur : 26 février 2025)
+(Entrée en vigueur : 11 février 2026)
 
 Le CONSEIL D’ÉTAT de la République et canton de Genève,
-vu les articles 2 et 14 de la loi concernant le traitement et les diverses prestations alloués aux membres du
-personnel de l'Etat, du pouvoir judiciaire et des établissements hospitaliers, du 21 décembre 1973 (ci-après : la
-loi),
+
+vu les articles 2 et 14 de la loi concernant le traitement et les diverses prestations alloués aux membres du personnel de l'Etat, du pouvoir judiciaire et des établissements hospitaliers, du 21 décembre 1973 (ci-après : la loi),
+
 arrête :
-Art. 1
-Allocation unique de vie chère
-Le taux de l'allocation unique de vie chère, calculé au sens de l'article 14, alinéas 4 à 6, de la loi, s'élève pour
-l'année 2024 à 0,54%. En conséquence, l’allocation est versée avec le traitement de janvier 2025.
-Art. 2
-Indice de référence
-L’indice de référence est celui de fin octobre 2024, soit 105,7 (base décembre 2020).
-Art. 3
-Clause abrogatoire
-Le règlement relatif à l'allocation unique de vie chère, du 31 janvier 2024, est abrogé.
-Art. 4
-Entrée en vigueur
+
+###### Art. 1 Allocation unique de vie chère
+
+Le taux de l'allocation unique de vie chère, calculé au sens de l'article 14, alinéas 4 à 6, de la loi, s'élève pour l'année 2025 à 0,43%. L’allocation est versée avec le traitement de janvier 2026.
+
+###### Art. 2 Indice de référence
+
+L’indice de référence est celui de fin octobre 2025, soit 106,0 (base décembre 2020).
+
+###### Art. 3 Clause abrogatoire
+
+Le règlement relatif à l'allocation unique de vie chère, du 19 février 2025, est abrogé.
+
+###### Art. 4 Entrée en vigueur
+
 Le présent règlement entre en vigueur le lendemain de sa publication dans la Feuille d'avis officielle.
 
-RSG
+# Tableau des modifications
 
-Intitulé
-
-B 5 15.22 R relatif à l’allocation unique de
-vie chère
-Modification : néant
-
-Date
-d'adoption
-
-Entrée en
-vigueur
-
-19.02.2025
-
-26.02.2025
-
-Source SILGENEVE PUBLIC, 1
+| RSG Intitulé | Date d'adoption | Entrée en vigueur |
+|---|---|---|
+| B 5 15.22 R relatif à l’allocation unique de vie chère | 04.02.2026 | 11.02.2026 |
+| Modification : néant |  |  |
