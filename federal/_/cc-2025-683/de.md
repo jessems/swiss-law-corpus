@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2025/683"
 title: "Verordnung des BLV vom 6. November 2025 über Massnahmen zur Verhinderung der Weiterverbreitung der Aviären Influenza"
 lang: "de"
-version: "2026-01-13"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2025/683/20260113/de/xml/fedlex-data-admin-ch-eli-cc-2025-683-20260113-de-xml.xml"
+version: "2026-02-11"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2025/683/20260211/de/xml/fedlex-data-admin-ch-eli-cc-2025-683-20260211-de-xml.xml"
 format: "akn"
 ---
 
@@ -12,7 +12,7 @@ format: "akn"
 
 Verordnung des BLV <br>über Massnahmen zur Verhinderung der Weiterverbreitung der Aviären Influenza
 
-vom 6. November 2025 (Stand am 13. Januar 2026)
+vom 6. November 2025 (Stand am 11. Februar 2026)
 
 Das Bundesamt für Lebensmittelsicherheit und Veterinärwesen (BLV),
 
@@ -89,17 +89,25 @@ Sie müssen:
 
 <sup>1</sup> In den Kontrollgebieten gilt für Tierhaltungen, in denen mindestens ein Tier der Ordnungen Hühnervögel (*Galliformes*), Gänsevögel (*Anseriformes*) oder Laufvögel (S*truthioniformes*) gehalten wird, eine Verbringungssperre. Die direkte Abgabe von Tieren zur Schlachtung ist erlaubt.
 
-<sup>2</sup> Der Kantonstierarzt oder die Kantonstierärztin kann Ausnahmen bewilligen.
+<sup>2</sup> Ausgenommen von der Verbringungssperre nach Absatz 1 ist Hausgeflügel aus Tierhaltungen, welche die Massnahmen nach Artikel 7 seit mindestens 21 Tagen einhalten.[^7]
+
+<sup>3</sup> Der Kantonstierarzt oder die Kantonstierärztin kann Ausnahmen von der Verbringungssperre bewilligen.[^8]
+
+<sup>4</sup> Die Tierhalterinnen und Tierhalter sind für die Einhaltung der Vorgaben nach den Absätzen 1 und 2 verantwortlich.[^9]
 
 ###### Art. 9 Massnahmen der Tierhalterinnen und Tierhalter in den Beobachtungsgebieten
 
 In den Beobachtungsgebieten müssen die Tierhalterinnen und Tierhalter, die 50 oder mehr Vögel halten, von denen mindestens ein Tier der Ordnungen Hühnervögel (*Galliformes*), Gänsevögel (*Anseriformes*) oder Laufvögel (S*truthioniformes*) gehört, die Massnahmen nach Artikel 7 treffen.
 
-###### Art. 10 Märkte und Ausstellungen in den Beobachtungsgebieten
+###### Art. 10[^10] Märkte, Ausstellungen und ähnliche Veranstaltungen
 
-<sup>1</sup> In den Beobachtungsgebieten darf an Märkten, Ausstellungen und ähnlichen Veranstaltungen nur Hausgeflügel aus Tierhaltungen aufgeführt werden, welche die Massnahmen nach Artikel 7 seit mindestens 21 Tagen einhalten.
+<sup>1</sup> Die Durchführung von Märkten, Ausstellungen und ähnlichen Veranstaltungen für Hausgeflügel in Kontrollgebieten ist verboten.
 
-<sup>2</sup> Die Organisatorinnen und Organisatoren der Veranstaltungen sind dafür verantwortlich, dass nur Tiere aus solchen Tierhaltungen aufgeführt werden.
+<sup>2</sup> Hausgeflügel aus Tierhaltungen in Kontrollgebieten darf nicht an Märkten, Ausstellungen oder ähnlichen Veranstaltungen aufgeführt werden.
+
+<sup>3</sup> Hausgeflügel aus Tierhaltungen in Beobachtungsgebieten darf an Märkten, Ausstellungen und ähnlichen Veranstaltungen nur aufgeführt werden, wenn die Massnahmen nach Artikel 7 seit mindestens 21 Tagen eingehalten werden.
+
+<sup>4</sup> Die Organisatorinnen und Organisatoren der Veranstaltungen sind für die Einhaltung der Vorgaben nach den Absätzen 1–3 verantwortlich.
 
 ###### Art. 11 Melde- und Aufzeichnungspflicht von Tierhalterinnen und Tierhaltern in den Kontroll- und Beobachtungsgebieten
 
@@ -168,3 +176,7 @@ Als Beobachtungsgebiet gilt die ganze Schweiz.
 [^4]: SR 916.443.11
 [^5]: SR 916.443.111
 [^6]: Eingefügt durch Ziff. I der V des BLV vom 12. Jan. 2026, in Kraft seit 13. Jan. 2026 um 12.00 Uhr (AS 2026 9).
+[^7]: Fassung gemäss Ziff. I der V des BLV vom 9. Febr. 2026, in Kraft seit 11. Febr. 2026 (AS 2026 63).
+[^8]: Eingefügt durch Ziff. I der V des BLV vom 9. Febr. 2026, in Kraft seit 11. Febr. 2026 (AS 2026 63).
+[^9]: Eingefügt durch Ziff. I der V des BLV vom 9. Febr. 2026, in Kraft seit 11. Febr. 2026 (AS 2026 63).
+[^10]: Fassung gemäss Ziff. I der V des BLV vom 9. Febr. 2026, in Kraft seit 11. Febr. 2026 (AS 2026 63).
