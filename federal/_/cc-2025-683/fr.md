@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2025/683"
 title: "Ordonnance de l’OSAV du 6 novembre 2025 instituant des mesures destinées à prévenir la propagation de l’influenza aviaire"
 lang: "fr"
-version: "2026-01-13"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2025/683/20260113/fr/xml/fedlex-data-admin-ch-eli-cc-2025-683-20260113-fr-xml.xml"
+version: "2026-02-11"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2025/683/20260211/fr/xml/fedlex-data-admin-ch-eli-cc-2025-683-20260211-fr-xml.xml"
 format: "akn"
 ---
 
@@ -12,7 +12,7 @@ format: "akn"
 
 Ordonnance de l’OSAV <br>instituant des mesures destinées à prévenir la propagation de l’influenza aviaire
 
-du 6 novembre 2025 (État le 13 janvier 2026)
+du 6 novembre 2025 (État le 11 février 2026)
 
 L’Office fédéral de la sécurité alimentaire et des affaires vétérinaires (OSAV),
 
@@ -89,17 +89,25 @@ Ils doivent:
 
 <sup>1</sup> Dans les régions de contrôle, une interdiction de déplacement s’applique aux animaux provenant d’unités d’élevage d’oiseaux qui comptent au moins un animal de l’ordre des galliformes (*Galliformes*), des ansériformes (*Anseriformes*) ou des struthioniformes (*Struthioniformes*). La cession directe d’animaux à des fins d’abattage est admise.
 
-<sup>2</sup> Le vétérinaire cantonal peut accorder des dérogations.
+<sup>2</sup> Les volailles domestiques provenant d’unités d’élevage qui appliquent les mesures prévues à l’art. 7 depuis au moins 21 jours ne sont pas soumises à l’interdiction de déplacement visée à l’al. 1.[^7]
+
+<sup>3</sup> Le vétérinaire cantonal peut accorder des dérogations à l’interdiction de déplacement.[^8]
+
+<sup>4</sup> Il est de la responsabilité des détenteurs d’animaux de veiller au respect des prescriptions prévues aux al. 1 et 2.[^9]
 
 ###### Art. 9 Mesures à prendre par les détenteurs d’animaux dans les régions d’observation
 
 Dans les régions d’observation, les détenteurs de 50 oiseaux ou plus parmi lesquels un animal au moins est de l’ordre des galliformes (*Galliformes*), des ansériformes (*Anseriformes*) ou des struthioniformes (*Struthioniformes*) doivent prendre les mesures prévues à l’art. 7.
 
-###### Art. 10 Marchés et expositions dans les régions d’observation
+###### Art. 10[^10] Marchés, expositions et manifestations semblables
 
-<sup>1</sup> Dans les régions d’observation, seules les volailles domestiques provenant d’unités d’élevage qui appliquent les mesures prévues à l’art. 7 depuis au moins 21 jours peuvent être présentées à des marchés, des expositions ou d’autres manifestations semblables.
+<sup>1</sup> Il est interdit d’organiser dans les régions de contrôle des marchés, des expositions ou des manifestations semblables regroupant des volailles domestiques.
 
-<sup>2</sup> Il est de la responsabilité des organisateurs des manifestations de veiller à ce que seuls des animaux provenant de telles unités d’élevage y soient présentés.
+<sup>2</sup> Les volailles domestiques provenant d’unités d’élevage situées dans les régions de contrôle ne peuvent pas être présentées à des marchés, des expositions ou des manifestations semblables.
+
+<sup>3</sup> Les volailles domestiques provenant d’unités d’élevage situées dans les régions d’observation peuvent être présentées à des marchés, des expositions ou des manifestations semblables uniquement si les mesures prévues à l’art. 7 sont appliquées depuis au moins 21 jours.
+
+<sup>4</sup> Il est de la responsabilité des organisateurs des manifestations de veiller au respect des prescriptions prévues aux al. 1 à 3.
 
 ###### Art. 11 Obligation d’annoncer et de consigner imposée aux détenteurs d’animaux se trouvant dans les régions de contrôle et d’observation
 
@@ -168,3 +176,7 @@ La Suisse tout entière est réputée région d’observation.
 [^4]: RS 916.443.11
 [^5]: RS 916.443.111
 [^6]: Introduit par le ch. I de l’O de l’OSAV du 12 janv. 2026, en vigueur depuis le 13 janv. 2026 à 12 heures (RO 2026 9).
+[^7]: Nouvelle teneur selon le ch. I de l’O de l’OSAV du 9 fév. 2026, en vigueur depuis le 11 fév. 2026 (RO 2026 63).
+[^8]: Introduit par le ch. I de l’O de l’OSAV du 9 fév. 2026, en vigueur depuis le 11 fév. 2026 (RO 2026 63).
+[^9]: Introduit par le ch. I de l’O de l’OSAV du 9 fév. 2026, en vigueur depuis le 11 fév. 2026 (RO 2026 63).
+[^10]: Nouvelle teneur selon le ch. I de l’O de l’OSAV du 9 fév. 2026, en vigueur depuis le 11 fév. 2026 (RO 2026 63).
