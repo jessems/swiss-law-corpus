@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "214.307"
 title: "Kantonale Verordnung über den Kataster der öffentlich-rechtlichen Eigentumsbeschränkungen"
 lang: "de"
-version: "2019-01-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/214.307/versions/4565/show_as_json"
+version: "2026-02-12"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/214.307/versions/6778/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5265"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Kantonale Verordnung über den Kataster der öffentlich-rechtlichen Eigentumsbes
 
 (KÖREBKV)
 
-Vom 22. Mai 2018 (Stand 1. Januar 2019)
+Vom 22. Mai 2018 (Stand 12. Februar 2026)
 
 Der Regierungsrat des Kantons Basel-Stadt,
 
@@ -31,7 +31,7 @@ beschliesst:
 
 ###### § 2 Inhalt des ÖREB-Katasters
 
-<sup>1</sup> Der Inhalt und die Informationstiefe des ÖREB-Katasters richten sich nach Art. 3 und 4 ÖREBKV sowie nach den vom Kanton in Anhang I und II KGeolV als Gegenstand des Katasters bezeichneten Geobasisdaten.
+<sup>1</sup> Der Inhalt und die Informationstiefe des ÖREB-Katasters richten sich nach §§ 3 und 4 ÖREBKV sowie den im Geobasisdatenkatalog (§ 3 KGeoIV) als Gegenstand des Katasters bezeichneten Geobasisdaten. \*
 
 <sup>2</sup> Zudem werden laufende Änderungen in den ÖREB-Kataster aufgenommen.
 
@@ -49,7 +49,7 @@ beschliesst:
 
 ###### § 5 Zuständige Fachstelle und Katasterbearbeitung
 
-<sup>1</sup> Die gemäss Anhang I und Anhang II KGeoIV bezeichnete Fachstelle ist die nach Art. 8 Abs. 1 des Bundesgesetzes über Geoinformation (Geoinformationsgesetz, GeoIG) vom 5. Oktober 2007 zuständige Stelle und sorgt für die Bereitstellung ihrer Daten gemäss Art. 5 ÖREBKV.
+<sup>1</sup> Die im Geobasisdatenkatalog (§ 3 KGeoIV) bezeichnete Fachstelle ist die nach Art. 8 Abs. 1 des Bundesgesetzes über Geoinformation (Geoinformationsgesetz, GeoIG) vom 5. Oktober 2007[^4] zuständige Stelle und sorgt für die Bereitstellung ihrer Daten gemäss § 5 ÖREBKV. \*
 
 <sup>2</sup> Die zuständige Fachstelle trägt die inhaltliche Verantwortung für die Katasterbearbeitung, welche insbesondere die Erfassung und Nachführung der Geobasisdaten, der Hinweise auf die gesetzlichen Grundlagen und der Rechtsvorschriften im ÖREB-Kataster beinhaltet.
 
@@ -57,7 +57,7 @@ beschliesst:
 
 ###### § 6 Kantonales Fachamt
 
-<sup>1</sup> Bei ÖREB-Katasterthemen in Zuständigkeit der Gemeinden gibt die in Anhang I und II KGeoIV bezeichnete Fachstelle des Kantons das Daten- und Darstellungsmodell sowie die Erfassungsrichtlinien vor.
+<sup>1</sup> Bei ÖREB-Katasterthemen in Zuständigkeit der Gemeinden gibt die im Geobasisdatenkatalog (§ 3 KGeoIV) bezeichnete Fachstelle des Kantons das Daten- und Darstellungsmodell sowie die Erfassungsrichtlinien vor. \*
 
 ###### § 7 Publikation
 
@@ -102,13 +102,20 @@ KB 26.05.2018
 | Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
 |---|---|---|---|---|
 | 22.05.2018 | 01.01.2019 | Erlass | Erstfassung | KB 26.05.2018 |
+| 03.02.2026 | 12.02.2026 | § 2 Abs. 1 | geändert | KB 07.02.2026 |
+| 03.02.2026 | 12.02.2026 | § 5 Abs. 1 | geändert | KB 07.02.2026 |
+| 03.02.2026 | 12.02.2026 | § 6 Abs. 1 | geändert | KB 07.02.2026 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 22.05.2018 | 01.01.2019 | Erstfassung | KB 26.05.2018 |
+| § 2 Abs. 1 | 03.02.2026 | 12.02.2026 | geändert | KB 07.02.2026 |
+| § 5 Abs. 1 | 03.02.2026 | 12.02.2026 | geändert | KB 07.02.2026 |
+| § 6 Abs. 1 | 03.02.2026 | 12.02.2026 | geändert | KB 07.02.2026 |
 
 [^1]: SR 510.622.4
 [^2]: SG 214.300
 [^3]: Diese Weisung kann auf der Website des Grundbuch- und Vermessungsamts eingesehen werden.
+[^4]: SR 510.62
