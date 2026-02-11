@@ -4,8 +4,8 @@ sr: "0.451.47"
 eli: "https://fedlex.data.admin.ch/eli/cc/2004/420"
 title: "Accordo del 15 agosto 1996 sulla conservazione degli uccelli acquatici migratori dell'Africa-Eurasia (con allegati)"
 lang: "it"
-version: "2025-03-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/420/20250320/it/xml/fedlex-data-admin-ch-eli-cc-2004-420-20250320-it-xml.xml"
+version: "2026-02-12"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2004/420/20260212/it/xml/fedlex-data-admin-ch-eli-cc-2004-420-20260212-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Accordo<br>sulla conservazione degli uccelli acquatici migratori<br>dell’Afric
 
 Concluso all’Aia il 15 agosto 1996<br>Firmato dalla Svizzera il 15 ottobre 1996[^1]<br>Entrato in vigore per la Svizzera il 1° novembre 1999
 
-(Stato 20 marzo 2025)
+(Stato 12 febbraio 2026)
 
 Le Parti contraenti
 
@@ -320,12 +320,12 @@ I limiti della zona dell’Accordo sono definiti nel modo seguente: dal Polo Nor
 
 Allegato 2
 
-# Specie di uccelli alle quali si applica il presente Accordo
+# Specie di uccelli acquatici migratori alle quali si applica il presente Accordo
 
-| Famiglia ANATIDAE (Anatre, oche, cigni) |  |
+| Famiglia ANATIDAE (anatre, oche, cigni) |  |
 |---|---|
-| Dendrocygna viduata | Anatra fischiatrice facciabianca |
-| Dendrocygna bicolor | Anatra fischiatrice fulva |
+| Dendrocygna viduata | Dendrocigna facciabianca |
+| Dendrocygna bicolor | Dendrocigna fulva |
 | Thalassornis leuconotus | Anatra dorsobianco |
 | Oxyura maccoa | Gobbo maccoa |
 | Oxyura leucocephala | Gobbo rugginoso |
@@ -355,7 +355,7 @@ Allegato 2
 | Tadorna ferruginea | Casarca |
 | Tadorna cana | Casarca sudafricana |
 | Plectropterus gambensis | Oca dello sperone |
-| Sarkidiornis melanotos | Oca dal bernoccolo |
+| Sarkidiornis melanotos | Anatra dal bernoccolo |
 | Nettapus auritus | Oca pigmea africana |
 | Marmaronetta angustirostris | Anatra marmorizzata |
 | Netta rufina | Fistione turco |
@@ -365,36 +365,36 @@ Allegato 2
 | Aythya fuligula | Moretta |
 | Aythya marila | Moretta grigia |
 | Spatula querquedula | Marzaiola |
-| Spatula hottentota | Anatra ottentotta |
+| Spatula hottentota | Anatra beccomacchiato |
 | Spatula clypeata | Mestolone |
 | Mareca strepera | Canapiglia |
 | Mareca penelope | Fischione |
-| Anas undulata | Anatra ondulata |
+| Anas undulata | Anatra beccogiallo |
 | Anas platyrhynchos | Germano reale |
-| Anas capensis | Alzavola del capo |
-| Anas erythrorhyncha | Anatra beccorosso |
+| Anas capensis | Alzavola del Capo |
+| Anas erythrorhyncha | Alzavola beccorosso |
 | Anas acuta | Codone |
 | Anas crecca | Alzavola |
-| Famiglia PODICIPEDIDAE (Svassi) |  |
+| Famiglia PODICIPEDIDAE (svassi) |  |
 | Tachybaptus ruficollis | Tuffetto |
 | Podiceps grisegena | Svasso collorosso |
 | Podiceps cristatus | Svasso maggiore |
 | Podiceps auritus | Svasso cornuto |
 | Podiceps nigricollis | Svasso piccolo |
-| Famiglia PHOENICOPTERIDAE (Fenicotteri) |  |
+| Famiglia PHOENICOPTERIDAE (fenicotteri) |  |
 | Phoenicopterus roseus | Fenicottero |
 | Phoeniconaias minor | Fenicottero minore |
-| Famiglia PHAETHONTIDAE (Fetonti) |  |
-| Phaethon aethereus | Fetonte beccorosso |
+| Famiglia PHAETHONTIDAE (fetonti) |  |
+| Phaethon aethereus | Fetonte |
 | Phaethon rubricauda | Fetonte codarossa |
 | Phaethon lepturus | Fetonte codabianca |
-| Famiglia RALLIDAE (Rallidi, folaga, gallinella d’acqua e simili) |  |
-| Sarothrura elegans | Schiribilla macchiefulve |
+| Famiglia RALLIDAE (rallidi, folaghe, gallinelle d’acqua e simili) |  |
+| Sarothrura elegans | Codapiuma macchiecamoscio |
 | Sarothrura boehmi | Schiribilla pettostriato |
 | Sarothrura ayresi | Schiribilla alibianche |
 | Rallus aquaticus | Porciglione |
 | Rallus caerulescens | Porciglione africano |
-| Crex egregia | Schiribilla africana |
+| Crex egregia | Re di quaglie africano |
 | Crex crex | Re di quaglie |
 | Porzana porzana | Voltolino |
 | Zapornia flavirostra | Schiribilla nera africana |
@@ -403,114 +403,114 @@ Allegato 2
 | Amaurornis marginalis | Schiribilla striata |
 | Porphyrio alleni | Pollo sultano di Allen |
 | Gallinula chloropus | Gallinella d’acqua |
-| Paragallinula angulata | Gallinella d’acqua minore |
+| Paragallinula angulata | Sciabica minore |
 | Fulica cristata | Folaga crestata |
 | Fulica atra | Folaga |
-| Famiglia GRUIDAE (Gru) |  |
-| Balearica regulorum | Gru coronata grigia |
+| Famiglia GRUIDAE (gru) |  |
+| Balearica regulorum | Gru coronata |
 | Balearica pavonina | Gru pavonina |
 | Leucogeranus leucogeranus | Gru siberiana |
 | Bugeranus carunculatus | Gru caruncolata |
 | Anthropoides paradiseus | Gru del Paradiso |
-| Anthropoides virgo | Gru damigella |
+| Anthropoides virgo | Damigella della Numidia |
 | Grus grus | Gru |
-| Famiglia GAVIIDAE (Strolaghe) |  |
+| Famiglia GAVIIDAE (strolaghe) |  |
 | Gavia stellata | Strolaga minore |
 | Gavia arctica | Strolaga mezzana |
 | Gavia immer | Strolaga maggiore |
 | Gavia adamsii | Strolaga beccogiallo |
-| Famiglia SPHENISCIDAE (Pinguini) |  |
-| Spheniscus demersus | Pinguino africano; pinguino del Capo |
-| Famiglia CICONIIDAE (Cigogne) |  |
-| Leptoptilos crumenifer | Marabù africano |
+| Famiglia SPHENISCIDAE (pinguini) |  |
+| Spheniscus demersus | Pinguino africano |
+| Famiglia CICONIIDAE (cicogne e simili) |  |
+| Leptoptilos crumenifer | Marabù |
 | Mycteria ibis | Tantalo africano |
 | Anastomus lamelligerus | Anastomo africano |
 | Ciconia nigra | Cicogna nera |
 | Ciconia abdimii | Cicogna di Abdim |
 | Ciconia microscelis | Cicogna collolanoso |
 | Ciconia ciconia | Cicogna bianca |
-| Famiglia THRESKIORNITHIDAE (Ibis, Spatole) |  |
+| Famiglia THRESKIORNITHIDAE (ibis, spatole) |  |
 | Platalea alba | Spatola bianca |
 | Platalea leucorodia | Spatola |
 | Threskiornis aethiopicus | Ibis sacro |
 | Geronticus eremita | Ibis eremita |
 | Plegadis falcinellus | Mignattaio |
-| Famiglia ARDEIDAE (Aironi, tarabusi, nitticore) |  |
+| Famiglia ARDEIDAE (aironi, tarabusi e nitticore) |  |
 | Botaurus stellaris | Tarabuso |
 | Ixobrychus minutus | Tarabusino |
-| Ixobrychus sturmii | Tarabusino nano africano |
+| Ixobrychus sturmii | Tarabusino nano |
 | Nycticorax nycticorax | Nitticora |
 | Ardeola ralloides | Sgarza ciuffetto |
 | Ardeola idae | Sgarza del Madagascar |
-| Ardeola rufiventris | Sgarza rufiventre |
+| Ardeola rufiventris | Sgarza panciarossiccia |
 | Bubulcus ibis | Airone guardabuoi |
 | Ardea cinerea | Airone cenerino |
 | Ardea melanocephala | Airone testanera |
 | Ardea purpurea | Airone rosso |
-| Ardea alba | Airone bianco maggiore |
+| Ardea alba | Airone bianco |
 | Ardea brachyrhyncha | Airone bianco intermedio |
-| Egretta ardesiaca | Airone nero |
+| Egretta ardesiaca | Garzetta ardesia |
 | Egretta vinaceigula | Garzetta collobruno |
-| Egretta garzetta | Garzetta comune |
+| Egretta garzetta | Garzetta |
 | Egretta gularis | Garzetta gulare; airone gulare; airone schistaceo |
-| Famiglia BALAENICIPITIDAE (Becco a scarpa) |  |
+| Famiglia BALAENICIPITIDAE (becco a scarpa) |  |
 | Balaeniceps rex | Becco a scarpa |
-| Famiglia PELECANIDAE (Pellicani) |  |
+| Famiglia PELECANIDAE (pellicani) |  |
 | Pelecanus crispus | Pellicano riccio |
 | Pelecanus rufescens | Pellicano rossiccio |
 | Pelecanus onocrotalus | Pellicano comune |
-| Famiglia FREGATIDAE (Fregate) |  |
+| Famiglia FREGATIDAE (fregate) |  |
 | Fregata ariel | Fregata ariel |
-| Fregata minor | Fregata minore |
-| Famiglia SULIDAE (Sule) |  |
-| Morus bassanus | Sula settentrionale; sula bassana |
+| Fregata minor | Fregata maggiore |
+| Famiglia SULIDAE (sule) |  |
+| Morus bassanus | Sula |
 | Morus capensis | Sula del Capo |
 | Sula dactylatra | Sula mascherata |
-| Famiglia PHALACROCORACIDAE (Cormorani) |  |
+| Famiglia PHALACROCORACIDAE (cormorani) |  |
 | Microcarbo coronatus | Cormorano coronato |
 | Microcarbo pygmaeus | Marangone minore |
 | Gulosus aristotelis | Marangone dal ciuffo |
 | Phalacrocorax carbo | Cormorano comune |
 | Phalacrocorax capensis | Cormorano del Capo |
 | Phalacrocorax nigrogularis | Cormorano di Socotra |
-| Phalacrocorax neglectus | Cormorano di riva africano |
-| Famiglia BURHINIDAE (Occhioni) |  |
+| Phalacrocorax neglectus | Cormorano ripario |
+| Famiglia BURHINIDAE (occhioni) |  |
 | Burhinus senegalensis | Occhione del Senegal |
-| Famiglia PLUVIANIDAE (Guardiano dei coccodrilli) |  |
+| Famiglia PLUVIANIDAE (guardiano dei coccodrilli) |  |
 | Pluvianus aegyptius | Guardiano dei coccodrilli |
-| Famiglia HAEMATOPODIDAE (Beccacce di mare) |  |
-| Haematopus moquini | Beccaccia di mare nera africana |
+| Famiglia HAEMATOPODIDAE (beccacce di mare) |  |
+| Haematopus moquini | Beccaccia di mare africana |
 | Haematopus ostralegus | Beccaccia di mare |
-| Famiglia RECURVIROSTRIDAE (Avocette, Cavaliere d’Italia) |  |
+| Famiglia RECURVIROSTRIDAE (avocetta, cavaliere d’Italia) |  |
 | Recurvirostra avosetta | Avocetta |
 | Himantopus himantopus | Cavaliere d’Italia |
-| Famiglia CHARADRIIDAE (Pivieri, pavoncelle) |  |
+| Famiglia CHARADRIIDAE (pivieri, pavoncelle) |  |
 | Pluvialis squatarola | Pivieressa |
 | Pluvialis apricaria | Piviere dorato |
-| Pluvialis fulva | Piviere dorato del Pacifico |
+| Pluvialis fulva | Piviere orientale |
 | Eudromias morinellus | Piviere tortolino |
 | Charadrius hiaticula | Corriere grosso |
 | Charadrius dubius | Corriere piccolo |
 | Charadrius pecuarius | Corriere di Kittlitz |
-| Charadrius tricollaris | Corriere dei tre collari |
+| Charadrius tricollaris | Corriere dai tre collari |
 | Charadrius forbesi | Corriere di Forbes |
-| Charadrius marginatus | Corriere marginato |
+| Charadrius marginatus | Corriere frontebianca |
 | Charadrius alexandrinus | Fratino |
-| Charadrius pallidus | Corriere delle sabbie |
-| Charadrius mongolus | Corriere della Mongolia |
+| Charadrius pallidus | Corriere bandacastana |
+| Charadrius atrifrons | Corriere tibetano |
 | Charadrius leschenaultii | Corriere di Leschenault |
 | Charadrius asiaticus | Corriere asiatico |
 | Vanellus vanellus | Pavoncella |
-| Vanellus spinosus | Pavoncella spinosa |
-| Vanellus albiceps | Pavoncella corona bianca |
-| Vanellus lugubris | Pavoncella lugubra |
+| Vanellus spinosus | Pavoncella armata |
+| Vanellus albiceps | Pavoncella testabianca |
+| Vanellus lugubris | Pavoncella dai bargigli |
 | Vanellus melanopterus | Pavoncella alinere |
 | Vanellus coronatus | Pavoncella coronata |
 | Vanellus senegallus | Pavoncella del Senegal |
 | Vanellus superciliosus | Pavoncella pettobruno |
 | Vanellus gregarius | Pavoncella gregaria |
 | Vanellus leucurus | Pavoncella codabianca |
-| Famiglia SCOLOPACIDAE (Beccacce, beccaccini, piovanelli, falaropi e affini) |  |
+| Famiglia SCOLOPACIDAE (beccacce, beccaccini, falaropi e simili) |  |
 | Numenius phaeopus | Chiurlo piccolo |
 | Numenius tenuirostris | Chiurlottello |
 | Numenius arquata | Chiurlo maggiore |
@@ -526,7 +526,7 @@ Allegato 2
 | Calidris alba | Piovanello tridattilo |
 | Calidris alpina | Piovanello pancianera |
 | Calidris maritima | Piovanello violetto |
-| Calidris minuta | Gambecchio |
+| Calidris minuta | Gambecchio comune |
 | Scolopax rusticola | Beccaccia |
 | Gallinago stenura | Beccaccino strenuo |
 | Gallinago media | Croccolone |
@@ -534,7 +534,7 @@ Allegato 2
 | Lymnocryptes minimus | Frullino |
 | Phalaropus lobatus | Falaropo beccosottile |
 | Phalaropus fulicarius | Falaropo beccolargo |
-| Xenus cinereus | Piro-piro terek |
+| Xenus cinereus | Piro-piro del Terek |
 | Actitis hypoleucos | Piro-piro piccolo |
 | Tringa ochropus | Piro-piro culbianco |
 | Tringa erythropus | Totano moro |
@@ -542,20 +542,20 @@ Allegato 2
 | Tringa totanus | Pettegola |
 | Tringa glareola | Piro-piro boschereccio |
 | Tringa stagnatilis | Albastrello |
-| Famiglia DROMADIDAE (Droma) |  |
+| Famiglia DROMADIDAE (droma) |  |
 | Dromas ardeola | Droma |
-| Famiglia GLAREOLIDAE (Pernici di mare e corrioni) |  |
+| Famiglia GLAREOLIDAE (pernici di mare, corrioni) |  |
 | Glareola pratincola | Pernice di mare |
 | Glareola nordmanni | Pernice di mare orientale |
 | Glareola ocularis | Pernice di mare del Madagascar |
-| Glareola nuchalis | Pernice di mare dal collare bianco |
-| Glareola cinerea | Pernice di mare cenerina |
-| Famiglia LARIDAE (Gabbiani, sterne, becchi a cesoie) |  |
+| Glareola nuchalis | Pernice di mare dal collare |
+| Glareola cinerea | Pernice di mare grigia |
+| Famiglia LARIDAE (gabbiani, sterne, becchi a cesoie) |  |
 | Anous stolidus | Sterna stolida bruna |
 | Anous tenuirostris | Sterna stolida minore |
-| Rynchops flavirostris | Becco a cesoie africano; becco <br>a forbice africano |
+| Rynchops flavirostris | Becco a forbice africano |
 | Hydrocoloeus minutus | Gabbianello |
-| Xema sabini | Xema; gabbiano di Sabine |
+| Xema sabini | Gabbiano di sabine |
 | Rissa tridactyla | Gabbiano tridattilo |
 | Larus genei | Gabbiano roseo |
 | Larus ridibundus | Gabbiano comune |
@@ -570,41 +570,41 @@ Allegato 2
 | Larus dominicanus | Zafferano meridionale |
 | Larus fuscus | Zafferano |
 | Larus argentatus | Gabbiano reale nordico |
-| Larus armenicus | Gabbiano di Armenia |
+| Larus armenicus | Gabbiano reale d’Armenia |
 | Larus michahellis | Gabbiano reale |
 | Larus cachinnans | Gabbiano pontico |
-| Larus glaucoides | Gabbiano islandico |
+| Larus glaucoides | Gabbiano d’Islanda |
 | Larus hyperboreus | Gabbiano glauco |
 | Larus marinus | Mugnaiaccio |
-| Onychoprion fuscatus | Rondine di mare oscura |
+| Onychoprion fuscatus | Sterna scura |
 | Onychoprion anaethetus | Sterna dalle redini |
 | Sternula albifrons | Fraticello |
 | Sternula saundersi | Fraticello di Saunders |
-| Sternula balaenarum | Sterna di Damara |
+| Sternula balaenarum | Sterna del Damara |
 | Gelochelidon nilotica | Sterna zampenere |
 | Hydroprogne caspia | Sterna maggiore |
 | Chlidonias hybrida | Mignattino piombato |
 | Chlidonias leucopterus | Mignattino alibianche |
-| Chlidonias niger | Mignattino |
-| Sterna dougallii | Sterna del Dougall |
+| Chlidonias niger | Mignattino comune |
+| Sterna dougallii | Sterna di Dougall |
 | Sterna hirundo | Sterna comune |
 | Sterna repressa | Sterna guancebianche |
 | Sterna paradisaea | Sterna codalunga |
 | Sterna vittata | Sterna antartica |
 | Thalasseus bengalensis | Sterna di Rüppell |
 | Thalasseus sandvicensis | Beccapesci |
-| Thalasseus maximus | Sterna |
-| Thalasseus bergii | Beccapesci di Berg |
-| Famiglia STERCORARIIDAE (Stercorari) |  |
+| Thalasseus maximus | Sterna reale |
+| Thalasseus bergii | Sterna di Bergius |
+| Famiglia STERCORARIIDAE (stercorari) |  |
 | Stercorarius longicaudus | Labbo codalunga |
 | Catharacta skua | Stercorario maggiore |
-| Famiglia ALCIDAE (Pulcinelle di mare, urie, gazze di mare e affini) |  |
+| Famiglia ALCIDAE (pulcinelle di mare, urie, gazze di mare e simili) |  |
 | Fratercula arctica | Pulcinella di mare |
 | Cepphus grylle | Uria nera |
 | Alca torda | Gazza marina |
 | Alle alle | Gazza marina minore |
 | Uria lomvia | Uria di Bruennich |
-| Uria aalge | Uria comune |
+| Uria aalge | Uria |
 
 Allegato 3
 
@@ -612,131 +612,131 @@ Allegato 3
 
 ## 1 Campo d’applicazione
 
-- 1.1 Il Piano d’azione si applica alle popolazioni di uccelli acquatici migratori che figurano nella tabella 1 del presente allegato (chiamata qui di seguito «tabella 1»).
+- 1.1 Il Piano d’azione si applica alle popolazioni di uccelli acquatici migratori che figurano nella tabella 1 del presente allegato (di seguito denominata «tabella 1»).
 - 1.2 La tabella 1 è parte integrante del presente allegato. Ogni riferimento al Piano d’azione costituisce parimenti un riferimento alla tabella 1.
 
 ## 2 Conservazione delle specie
 
 - 2.1 *Misure giuridiche*
 - 2.1.1
-  Le Parti contraenti che contano popolazioni figuranti nella colonna A della tabella 1 del presente Piano d’azione assicurano la protezione di dette popolazioni in virtù dell’articolo III paragrafo 2 (a) dell’Accordo. In particolare, e fatte salve le disposizioni del paragrafo 2.1.3 qui di seguito, dette Parti:
+  Le Parti contraenti che annoverano popolazioni figuranti nella colonna A della tabella 1 del presente Piano d’azione assicurano la protezione di tali popolazioni in virtù dell’articolo III paragrafo 2 (a) dell’Accordo. In particolare, e fatte salve le disposizioni del paragrafo 2.1.3 qui di seguito, dette Parti:
   - a) vietano il prelievo di uccelli e uova di tali popolazioni che si trovano sul loro territorio;
   - b) vietano le perturbazioni intenzionali, nella misura in cui tali perturbazioni sono rilevanti per la conservazione della popolazione interessata; e
-  - c) vietano la detenzione, l’utilizzazione e il commercio degli uccelli di tali popolazioni e delle loro uova quando sono stati prelevati in contravvenzione ai divieti stabiliti in applicazione del succitato capoverso a), nonché la detenzione, l’utilizzazione e il commercio di qualsiasi parte o prodotto facilmente identificabile di tali uccelli e delle loro uova.
-- In deroga, per le popolazioni figuranti nelle categorie 2 e 3 della colonna A e contrassegnate con un asterisco, e per le popolazioni figuranti nella categoria 4 della colonna A, la caccia può continuare sulla base di un’utilizzazione sostenibile[^9]. Detta utilizzazione sostenibile deve essere praticata nell’ambito di un piano d’azione internazionale stabilito per specie, mediante il quale le Parti contraenti tenteranno di realizzare i principi di gestione adattativa dei prelievi[^10]. Tale utilizzazione deve perlomeno sottostare alle stesse misure giuridiche che il prelievo di uccelli da popolazioni figuranti nella colonna B della tabella 1, come richiesto nel paragrafo 2.1.2 seguente.
+  - c) vietano la detenzione, l’utilizzazione e il commercio degli uccelli di tali popolazioni e delle loro uova quando sono stati prelevati in contravvenzione ai divieti stabiliti in applicazione del succitato capoverso a) nonché la detenzione, l’utilizzazione e il commercio di qualsiasi parte o prodotto facilmente identificabile di tali uccelli e delle loro uova.
+- In deroga, per le popolazioni figuranti nelle categorie 2 e 3 della colonna A e contrassegnate con un asterisco, e per le popolazioni figuranti nella categoria 4 della colonna A, la caccia può continuare conformemente al principio dell’utilizzazione sostenibile[^9]. Quest’ultima deve essere praticata nell’ambito di un piano d’azione internazionale stabilito per specie, mediante il quale le Parti contraenti tenteranno di realizzare i principi di gestione adattativa dei prelievi[^10]. Una simile utilizzazione deve perlomeno sottostare alle stesse misure giuridiche che si applicano al prelievo di uccelli da popolazioni figuranti nella colonna B della tabella 1, conformemente a quanto previsto nel paragrafo 2.1.2 seguente.
 - 2.1.2
-  Le Parti contraenti che annoverano popolazioni figuranti nella tabella 1 regolamentano il prelievo di uccelli e uova di tutte le popolazioni riportate nella colonna B della tabella 1. Tale regolamentazione ha lo scopo di mantenere o di contribuire al ripristino di dette popolazioni in uno stato di conservazione favorevole e di assicurarsi che, sulla base delle migliori conoscenze disponibili in materia di dinamica delle popolazioni, qualsiasi prelievo od ogni altra utilizzazione di tali uccelli o delle loro uova sia sostenibile. In particolare, e fatte salve le disposizioni del paragrafo 2.1.3 qui di seguito, detta regolamentazione:
+  Le Parti contraenti che annoverano popolazioni figuranti nella tabella 1 regolamentano il prelievo di uccelli e uova di tutte le popolazioni figuranti nella colonna B della tabella 1. Tale regolamentazione ha lo scopo di mantenere o di contribuire al ripristino di dette popolazioni in uno stato di conservazione favorevole e di garantire che, sulla base delle migliori conoscenze disponibili in materia di dinamica delle popolazioni, qualsiasi prelievo o altra utilizzazione di tali uccelli o di tali uova sia sostenibile. In particolare, e fatte salve le disposizioni del paragrafo 2.1.3 qui di seguito, la regolamentazione:
   - a) vieta il prelievo di uccelli appartenenti alle popolazioni interessate durante le differenti fasi della riproduzione e dell’allevamento dei piccoli e durante il loro ritorno verso i luoghi di riproduzione nella misura in cui tale prelievo ha un effetto sfavorevole sullo stato di conservazione della popolazione interessata;
   - b)
-    regolamenta i modi di prelievo e vieta in particolare l’utilizzazione di tutti i metodi di prelievo sistematico e l’utilizzazione di tutti i mezzi suscettibili di causare distruzioni di massa come pure la scomparsa a livello locale o perturbazioni significative delle popolazioni di una specie, che comprendono:
+    regolamenta i metodi di prelievo e vieta in particolare l’utilizzazione di tutti i metodi di prelievo sistematico nonché l’utilizzazione di tutti i mezzi che possono causare distruzioni di massa, la scomparsa a livello locale o perturbazioni significative delle popolazioni di una specie, tra cui:
     - – collari,
     - – panie,
     - – ami,
-    - – uccelli viventi accecati o mutilati impiegati come richiamo,
+    - – uccelli vivi accecati o mutilati impiegati come richiamo,
     - – registratori e altri apparecchi elettronici,
-    - – apparecchi per elettrocussione,
+    - – apparecchi per elettrocuzione,
     - – fonti di luce artificiale,
-    - – specchi e altri dispositivi accecanti,
+    - – specchi e altri dispositivi abbaglianti,
     - – dispositivi di illuminazione del bersaglio,
-    - – dispositivi di mira comprendenti un convertitore d’immagine o un amplificatore d’immagine elettronico per il tiro notturno,
+    - – dispositivi di mira dotati di un convertitore d’immagine o un amplificatore elettronico d’immagine per il tiro notturno,
     - – esplosivi,
     - – reti,
     - – trappole,
     - – veleno,
     - – esche avvelenate o anestetizzanti,
     - – armi semiautomatiche o automatiche il cui caricatore può contenere più di due cartucce,
-    - – la caccia a partire da aerei, veicoli a motore o battelli con una velocità superiore a 5 chilometri orari (18 km/h in mare aperto),
-  - le Parti contraenti possono concedere deroghe ai divieti definiti nel paragrafo 2.1.2 (b) per consentire l’utilizzazione per scopi di sussistenza, a condizione che tale utilizzazione sia sostenibile;
-  - c) stabilisce limiti di prelievo quando risulti opportuno e istituisce controlli adeguati al fine di assicurarsi che tali limiti sono rispettati; e
-  - d) vieta la detenzione, l’utilizzazione e il commercio degli uccelli delle popolazioni interessate e delle loro uova quando sono stati prelevati in violazione dei divieti definiti dalle disposizioni del presente paragrafo, nonché la detenzione, l’utilizzazione e il commercio di qualsiasi parte o prodotto facilmente identificabile di detti uccelli e delle loro uova.
+    - – la caccia da aerei, veicoli a motore o imbarcazioni che viaggiano a una velocità superiore a 5 km/h (18 km/h in mare aperto),
+  - le Parti contraenti possono concedere deroghe ai divieti di cui al paragrafo 2.1.2 (b) per consentire l’utilizzazione per scopi di sussistenza, a condizione che tale utilizzazione sia sostenibile;
+  - c) stabilisce limiti di prelievo laddove opportuno e istituisce controlli adeguati a garantire il rispetto di tali limiti; e
+  - d) vieta la detenzione, l’utilizzazione e il commercio degli uccelli delle popolazioni interessate e delle loro uova quando sono stati prelevati in violazione dei divieti definiti dalle disposizioni del presente paragrafo nonché la detenzione, l’utilizzazione e il commercio di qualsiasi parte o prodotto facilmente identificabile di tali uccelli e delle loro uova.
 - 2.1.3
-  Quando non vi è un’altra soluzione soddisfacente, le Parti contraenti possono accordare deroghe ai divieti stabiliti ai paragrafi 2.1.1 e 2.1.2 senza pregiudizio delle disposizioni dell’articolo III, paragrafo 5 della Convenzione, per i motivi seguenti:
-  - a) per prevenire i danni importanti alle colture, alle acque e alle peschiere;
-  - b) nell’interesse della sicurezza aerea, della salute e della sicurezza pubblica o di altri motivi imperativi d’interesse pubblico, compresi quelli di natura sociale o economica, o che hanno effetti benefici primordiali per l’ambiente;
-  - c) per la ricerca e l’insegnamento, il ripristino e l’allevamento necessario a tali fini;
-  - d) per permettere, in condizioni strettamente controllate, in modo selettivo e in misura limitata, il prelievo e la detenzione o qualsiasi altra utilizzazione ragionevole di alcuni uccelli in piccole quantità; e
-  - e) per migliorare la propagazione o la sopravvivenza delle popolazioni interessate.
-- Tali deroghe devono essere precise per quanto riguarda il loro contenuto e limitate nello spazio e nel tempo e non devono avere effetti negativi per le popolazioni figuranti nella tabella 1. Le Parti contraenti informano al più presto il Segretariato dell’Accordo di qualsiasi deroga accordata in virtù della presente disposizione.
+  Qualora non vi sia un’altra soluzione soddisfacente, le Parti contraenti possono accordare deroghe ai divieti di cui ai paragrafi 2.1.1 e 2.1.2 senza pregiudizio delle disposizioni dell’articolo III paragrafo 5 della Convenzione per i motivi seguenti:
+  - a) prevenire danni significativi a colture, acque e peschiere;
+  - b) nell’interesse della sicurezza aerea, della salute e della sicurezza pubblica o per altri motivi imperativi d’interesse pubblico, compresi quelli di natura sociale o economica, oppure che hanno un impatto positivo fondamentale sull’ambiente;
+  - c) la ricerca e l’insegnamento nonché il ripristino e l’allevamento necessario a tali fini;
+  - d) permettere, sotto condizioni strettamente controllate, in modo selettivo e in misura limitata, il prelievo e la detenzione o qualsiasi altra utilizzazione ragionevole di alcuni uccelli in piccole quantità; e
+  - e) migliorare la propagazione o la sopravvivenza delle popolazioni interessate.
+- Tali deroghe devono essere precise per quanto riguarda il contenuto, limitate nello spazio e nel tempo e non avere effetti negativi per le popolazioni figuranti nella tabella 1. Le Parti contraenti informano al più presto il Segretariato dell’Accordo di qualsiasi deroga accordata in virtù della presente disposizione.
 - 2.2 *Piano d’azione stabilito per specie*
-- 2.2.1 Le Parti contraenti cooperano per elaborare e attuare i piani d’azione internazionali stabiliti per specie, destinati prioritariamente alle popolazioni che figurano nella categoria 1 della colonna A della tabella 1, nonché alle popolazioni contrassegnate con un asterisco nella colonna A della tabella 1. Il Segretariato dell’Accordo coordina l’elaborazione, l’armonizzazione e l’attuazione di detti piani.
-- 2.2.2 Le Parti contraenti preparano e attuano piani d’azione nazionali stabiliti per specie, al fine di migliorare lo stato di conservazione generale delle popolazioni che figurano nella colonna A della tabella 1. Tali piani comprendono disposizioni speciali che interessano le popolazioni contrassegnate con un asterisco. Quando risulti opportuno, dovrebbe essere preso in considerazione il problema dell’uccisione accidentale degli uccelli da parte di cacciatori in seguito a un’identificazione errata.
+- 2.2.1 Le Parti contraenti cooperano per elaborare e attuare i piani d’azione internazionali stabiliti per specie, destinati alle popolazioni che figurano nella categoria 0 della colonna A della tabella 1, estinte o probabilmente estinte allo stato selvatico nonché, in via prioritaria, alle popolazioni nella categoria 1 della colonna A della tabella 1 e a quelle contrassegnate con un asterisco nella colonna A della tabella 1. Il Segretariato dell’Accordo coordina l’elaborazione, l’armonizzazione e l’attuazione di detti piani.
+- 2.2.2 Le Parti contraenti preparano e attuano piani d’azione nazionali stabiliti per specie al fine di migliorare lo stato di conservazione generale delle popolazioni che figurano nella colonna A della tabella 1. Tali piani comprendono disposizioni speciali che interessano le popolazioni contrassegnate con un asterisco. Laddove opportuno, si dovrebbe considerare il problema dell’uccisione accidentale di uccelli da parte di cacciatori in seguito a un’identificazione errata.
 - 2.3 *Misure d’urgenza*
-- Le Parti contraenti, in collaborazione reciproca ogni qual volta sia possibile e pertinente, elaborano e applicano misure d’urgenza per le popolazioni che figurano nella tabella 1, quando condizioni eccezionalmente sfavorevoli o pericolose si manifestano in qualunque parte della zona dell’Accordo.
+- Le Parti contraenti, in collaborazione reciproca e laddove possibile e pertinente, elaborano e applicano misure d’urgenza per le popolazioni che figurano nella tabella 1 qualora condizioni eccezionalmente sfavorevoli o pericolose si manifestino in qualunque parte della zona dell’Accordo.
 - 2.4 *Reintroduzioni*
-- Le Parti contraenti danno prova della massima vigilanza quando popolazioni che figurano nella tabella 1 vengono reintrodotte nelle zone della loro area di ripartizione tradizionale da cui sono scomparse. Le Parti si sforzano di elaborare e seguire un piano di reintroduzione dettagliato basato su studi scientifici adeguati. I piani di reintroduzione dovrebbero essere parte integrante dei piani d’azione nazionali e, se è il caso, dei piani d’azione internazionali stabiliti per specie. Un piano di reintroduzione dovrebbe comportare uno studio dell’impatto sull’ambiente ed essere ampiamente divulgato. Le Parti contraenti informano in anticipo il Segretariato dell’Accordo su qualsiasi programma di reintroduzione per popolazioni che figura nella tabella 1.
+- Le Parti contraenti danno prova della massima vigilanza quando popolazioni che figurano nella tabella 1 vengono reintrodotte nelle zone della loro area di ripartizione tradizionale da cui sono scomparse. Le Parti contraenti si impegnano a elaborare e seguire un piano di reintroduzione dettagliato basato su studi scientifici adeguati. I piani di reintroduzione dovrebbero essere parte integrante dei piani d’azione nazionali e, se del caso, dei piani d’azione internazionali stabiliti per specie. Un piano di reintroduzione dovrebbe prevedere uno studio dell’impatto sull’ambiente ed essere ampiamente divulgato. Le Parti contraenti informano in anticipo il Segretariato dell’Accordo su qualsiasi programma di reintroduzione per popolazioni che figurano nella tabella 1. Le popolazioni nella categoria 0 della colonna A della tabella 1, estinte o probabilmente estinte allo stato selvatico, devono essere tenute in considerazione per la reintroduzione.
 - 2.5 *Introduzioni*
-- 2.5.1 Le Parti contraenti vietano l’introduzione nell’ambiente di specie animali e vegetali non indigene suscettibili di nuocere alle popolazioni di uccelli acquatici migratori figuranti nella tabella 1.
-- 2.5.2 Le Parti contraenti si assicurano che vengano prese precauzioni adeguate al fine di evitare che animali in cattività, appartenenti a specie non indigene suscettibili di nuocere alle popolazioni figuranti nella tabella 1, fuggano accidentalmente.
-- 2.5.3 Nella misura del possibile e quando risulti opportuno, le Parti contraenti adottano misure, compresi provvedimenti di prelievo, per far sì che quando specie non indigene o i loro ibridi sono già stati introdotti nel loro territorio, dette specie, o i loro ibridi, non costituiscano una potenziale minaccia per le popolazioni che figurano nella tabella 1.
+- 2.5.1 Le Parti contraenti vietano l’introduzione nell’ambiente di specie animali e vegetali non indigene che possono nuocere alle popolazioni di uccelli acquatici migratori figuranti nella tabella 1.
+- 2.5.2 Le Parti contraenti si assicurano che vengano prese precauzioni adeguate al fine di evitare che animali in cattività, appartenenti a specie non indigene che possono nuocere alle popolazioni figuranti nella tabella 1, fuggano accidentalmente.
+- 2.5.3 Laddove possibile e opportuno, le Parti contraenti adottano misure, comprese misure di prelievo, affinché, quando specie non indigene o i loro ibridi sono stati avvistati nel loro territorio, tali specie o i loro ibridi non costituiscano una potenziale minaccia per le popolazioni figuranti nella tabella 1.
 
 ## 3 Conservazione degli habitat
 
 - 3.1 *Inventario degli habitat*
-- 3.1.1 Le Parti contraenti, se opportuno in collegamento con organizzazioni internazionali competenti, elaborano e pubblicano inventari nazionali degli habitat esistenti sul loro territorio e importanti per le popolazioni che figurano nella tabella 1.
-- 3.1.2 Le Parti contraenti si impegnano, prioritariamente, a identificare tutti i siti d’importanza internazionale o nazionale per le popolazioni che figurano nella tabella 1.
+- 3.1.1 Le Parti contraenti, se opportuno in collaborazione con organizzazioni internazionali competenti, elaborano e pubblicano inventari nazionali degli habitat esistenti sul loro territorio e importanti per le popolazioni che figurano nella tabella 1.
+- 3.1.2 Le Parti contraenti si impegnano, in via prioritaria, a identificare tutti i siti d’importanza internazionale o nazionale per le popolazioni che figurano nella tabella 1.
 - 3.2 *Conservazione degli spazi*
-- 3.2.1 Le Parti contraenti si impegnano a proseguire la costituzione di aree protette al fine di conservare habitat importanti per le popolazioni che figurano nella tabella 1 e di elaborare e applicare piani di gestione per tali aree.
+- 3.2.1 Le Parti contraenti si impegnano a proseguire la costituzione di aree protette al fine di conservare habitat importanti per le popolazioni che figurano nella tabella 1 e a elaborare e applicare piani di gestione per tali aree.
 - 3.2.2 Le Parti contraenti si impegnano ad assicurare una protezione speciale alle zone umide[^11] che rispondono ai criteri d’importanza internazionale accettati a livello internazionale.
 - 3.2.3
-  Le Parti contraenti si impegnano a utilizzare in modo razionale e sostenibile tutte le zone umide del loro territorio. Si impegnano in particolare a evitare il degrado e la perdita di habitat ospitanti popolazioni che figurano nella tabella 1, mediante l’adozione di regolamentazioni, norme e misure di controllo adeguate. Si impegnano segnatamente a:
-  - a) fare in modo che, ove possibile, siano adottate misure regolamentari adeguate, conformi a tutte le norme internazionalmente accettate, che vertono sull’utilizzazione di prodotti chimici per uso agricolo e di procedure di lotta contro i nocivi e sullo scarico delle acque di rifiuto, e che hanno come oggetto la riduzione al minimo degli impatti sfavorevoli di tali pratiche sulle popolazioni che figurano nella tabella 1;
-  - b) preparare e divulgare la documentazione nelle lingue indicate, che descriva le regolamentazioni, le norme e le relative misure di controllo in vigore, nonché i loro vantaggi per la popolazione e la vita selvatica.
-- 3.2.4 Le Parti contraenti si impegnano a elaborare strategie fondate sugli ecosistemi per la conservazione degli habitat di tutte le popolazioni che figurano nella tabella 1, ivi compresi gli habitat delle popolazioni disperse.
+  Le Parti contraenti si impegnano a utilizzare in modo razionale e sostenibile tutte le zone umide del loro territorio. Si impegnano in particolare a evitare il degrado e la perdita di habitat ospitanti popolazioni che figurano nella tabella 1 mediante l’adozione di regolamentazioni, norme e misure di controllo adeguate. Si impegnano segnatamente a:
+  - a) fare in modo che siano adottate misure regolamentari adeguate, conformi alle norme accettate a livello internazionale, che vertono sull’utilizzazione di prodotti chimici a uso agricolo, su procedure di lotta contro i parassiti e sullo scarico delle acque reflue, e volte a ridurre al minimo gli impatti sfavorevoli di tali pratiche sulle popolazioni che figurano nella tabella 1;
+  - b) preparare e divulgare la documentazione nelle lingue indicate, che descriva le regolamentazioni, le norme e le relative misure di controllo in vigore nonché i loro vantaggi per la popolazione e la vita selvatica.
+- 3.2.4 Le Parti contraenti si impegnano a elaborare strategie fondate sugli ecosistemi per la conservazione degli habitat di tutte le popolazioni che figurano nella tabella 1, compresi gli habitat delle popolazioni disperse.
 - 3.3 *Riabilitazione e ripristino*
-- Ogni volta che è possibile e opportuno, le Parti contraenti si impegnano a riabilitare e ripristinare le zone che precedentemente erano importanti per le popolazioni che figurano nella tabella 1, ossia le zone che hanno subito degradi a seguito dell’impatto di fattori quali i cambiamenti climatici, i cambiamenti a livello idrologico, l’agricoltura, la propagazione di specie acquatiche esotiche invasive, la successione naturale, fuochi incontrollati, l’utilizzazione non sostenibile, l’eutrofizzazione e l’inquinamento.
+- Laddove possibile e opportuno, le Parti contraenti si impegnano a riabilitare e ripristinare le zone che precedentemente erano importanti per le popolazioni che figurano nella tabella 1, ossia le zone che hanno subito degradi a seguito dell’impatto di fattori quali i cambiamenti climatici e idrologici, l’agricoltura, la propagazione di specie acquatiche esotiche invasive, la successione naturale, incendi incontrollati, l’utilizzazione non sostenibile, l’eutrofizzazione e l’inquinamento.
 
 ## 4 Gestione delle attività umane
 
 - 4.1 *Caccia*
-- 4.1.1 Le Parti contraenti cooperano affinché la loro legislazione sulla caccia metta in opera il principio dell’utilizzazione sostenibile come previsto dal presente Piano d’azione, tenendo conto della totalità dell’area di ripartizione geografica delle popolazioni di uccelli acquatici interessate e delle caratteristiche del loro ciclo biologico.
+- 4.1.1 Le Parti contraenti cooperano affinché la loro legislazione sulla caccia attui il principio dell’utilizzazione sostenibile come previsto dal presente Piano d’azione, tenendo conto della totalità dell’area di ripartizione geografica delle popolazioni di uccelli acquatici interessate e delle caratteristiche del loro ciclo biologico.
 - 4.1.2 Il Segretariato dell’Accordo è informato dalle Parti contraenti in merito alla loro legislazione sulla caccia delle popolazioni che figurano nella tabella 1.
-- 4.1.3 Le Parti cooperano al fine di sviluppare un sistema affidabile e armonizzato di raccolta di dati sui prelievi per valutare il prelievo annuo effettuato sulle popolazioni che figurano nella tabella 1. Esse forniscono al Segretariato dell’Accordo stime sulla totalità dei prelievi annuali per ciascuna popolazione, quando tali informazioni sono disponibili.
-- 4.1.4 Le Parti contraenti si impegnano a sopprimere l’utilizzazione dei pallini di piombo per la caccia nelle zone umide, al più presto e conformemente a calendari che si saranno autoimposte e che avranno provveduto a pubblicare.
-- 4.1.5[^12] ...
-- 4.1.6 Le Parti contraenti elaborano e applicano misure per ridurre e, nella misura del possibile, eliminare i prelievi illegali.
-- 4.1.7 Se del caso, le Parti contraenti incoraggiano i cacciatori, a livello locale, nazionale e internazionale, a costituire le loro proprie associazioni od organizzazioni, al fine di coordinare le attività e realizzare il concetto di utilizzazione sostenibile.
-- 4.1.8 Se del caso, le Parti contraenti promuovono l’esigenza di prove di competenza per i cacciatori, compresa, fra l’altro, l’identificazione degli uccelli.
+- 4.1.3 Le Parti contraenti cooperano al fine di sviluppare un sistema affidabile e armonizzato di raccolta di dati sui prelievi per valutare il prelievo annuo effettuato sulle popolazioni che figurano nella tabella 1. Le Parti contraenti forniscono al Segretariato dell’Accordo stime sulla totalità dei prelievi annui per ciascuna popolazione, quando tali informazioni sono disponibili.
+- 4.1.4 Le Parti contraenti si impegnano a eliminare quanto prima l’utilizzazione dei pallini di piombo per la caccia nelle zone umide, conformemente a calendari che si saranno autoimposte e che avranno provveduto a pubblicare.
+- 4.1.5[^12] …
+- 4.1.6 Le Parti contraenti elaborano e applicano misure per ridurre e, laddove possibile, eliminare i prelievi illegali.
+- 4.1.7 Se del caso, le Parti contraenti incoraggiano i cacciatori, a livello locale, nazionale e internazionale, a costituire le loro proprie associazioni od organizzazioni al fine di coordinare le loro attività e attuare il principio dell’utilizzazione sostenibile.
+- 4.1.8 Se del caso, le Parti contraenti incoraggiano l’istituzione di requisiti di idoneità per i cacciatori, compresa, fra l’altro, la capacità di identificare gli uccelli.
 - 4.2 *Turismo ecologico*
-- 4.2.1 Salvo che si tratti di zone centrali di aree protette, le Parti contraenti incoraggiano, quando risulti opportuno, l’elaborazione di programmi di cooperazione fra tutti gli interessati per sviluppare un turismo ecologico adatto e adeguato nelle zone umide con concentrazioni di popolazioni che figurano nella tabella 1.
-- 4.2.2 Le Parti contraenti, in collaborazione con le organizzazioni internazionali competenti, si impegnano a valutare i costi, i vantaggi e le altre conseguenze che possono scaturire dal turismo ecologico in zone umide scelte a tale scopo, con concentrazioni di popolazioni che figurano nella tabella 1. Comunicano il risultato di ogni valutazione effettuata al Segretariato dell’Accordo.
+- 4.2.1 Salvo che si tratti di zone centrali di aree protette, le Parti contraenti incoraggiano, laddove opportuno, l’elaborazione di programmi di cooperazione fra tutti gli interessati per sviluppare un turismo ecologico adatto e adeguato nelle zone umide, dove si concentrano alcune delle popolazioni che figurano nella tabella 1.
+- 4.2.2 Le Parti contraenti, in collaborazione con le organizzazioni internazionali competenti, si impegnano a valutare i costi, i vantaggi e le altre conseguenze che possono derivare dal turismo ecologico in zone umide scelte a tale scopo, con concentrazioni di popolazioni che figurano nella tabella 1. Le Parti contraenti comunicano il risultato di ogni valutazione effettuata al Segretariato dell’Accordo.
 - 4.3 *Altre attività umane*
-- 4.3.1 Le Parti contraenti valutano l’impatto dei progetti suscettibili di creare conflitti tra le popolazioni figuranti nella tabella 1, che si trovano nelle zone menzionate al paragrafo 3.2 di cui sopra, e gli interessi umani, e fanno sì che i risultati di tali valutazioni siano messi a disposizione del pubblico.
-- 4.3.2 Le Parti contraenti si impegnano a riunire informazioni sui differenti danni causati, segnatamente alle colture e alle peschiere, dalle popolazioni che figurano nella tabella 1 e trasmettono al Segretariato dell’Accordo un rapporto sui risultati ottenuti.
-- 4.3.3 Le Parti contraenti, ricorrendo all’esperienza acquisita altrove nel mondo, cooperano al fine di identificare le tecniche appropriate per ridurre a un livello minimo o attenuare gli effetti dei danni causati, segnatamente alle colture e alle peschiere, dalle popolazioni che figurano nella tabella 1.
-- 4.3.4 Le Parti contraenti cooperano al fine di elaborare piani di gestione stabiliti per specie per le popolazioni che causano danni significativi, in particolare alle colture e alle peschiere. Il Segretariato dell’Accordo coordina l’elaborazione e l’armonizzazione di detti piani.
-- 4.3.5 Le Parti contraenti, nella misura del possibile, incoraggiano l’applicazione di norme ambientali severe nella pianificazione e costruzione di infrastrutture al fine di ridurre a un livello minimo il loro impatto sulle popolazioni che figurano nella tabella 1. Dovrebbero prendere in considerazione le misure da adottare per ridurre a un livello minimo l’impatto delle infrastrutture già esistenti, quando diventa manifesto che queste hanno un impatto negativo sulle popolazioni interessate.
-- 4.3.6 Nel caso in cui le perturbazioni prodotte dalle attività umane minacciassero lo stato di conservazione delle popolazioni di uccelli acquatici che figurano nella tabella 1, le Parti contraenti si impegnano ad adottare misure per ridurne la minaccia. Particolare attenzione merita il problema delle perturbazioni prodotte dalle attività umane nelle colonie di riproduzione degli uccelli acquatici che nidificano in colonie, segnatamente per quelle localizzate in aree molto frequentate per le attività ricreative all’aria aperta. Le misure adatte potrebbero comprendere, tra l’altro, la costituzione, all’interno delle zone protette, di aree libere da qualsiasi perturbazione e il cui accesso sarebbe vietato al pubblico.
-- 4.3.7 Le Parti contraenti sono esortate ad adottare misure appropriate a livello nazionale o nell’ambito delle Organizzazioni regionali per la gestione della pesca (ORGP) e delle organizzazioni internazionali competenti, al fine di minimizzare l’impatto della pesca[^13] sugli uccelli acquatici migratori, nonché a collaborare, ove possibile, all’interno di questi forum per diminuire la mortalità nelle aree interne ed esterne alla giurisdizione nazionale. Misure specifiche vanno adottate in merito all’uccisione e alla cattura accidentali di uccelli acquatici migratori causate dalle attrezzature per la pesca, fra cui le reti da imbrocco, da traino e i palangari.
-- 4.3.8 Le Parti contraenti sono inoltre esortate ad adottare misure appropriate a livello nazionale o nell’ambito delle Organizzazioni regionali per la gestione della pesca (ORGP) e delle organizzazioni internazionali competenti, al fine di minimizzare l’impatto della pesca sugli uccelli acquatici migratori, e in particolare l’impatto prodotto da pratiche di pesca non sostenibili che determinano un impoverimento delle risorse alimentari destinate agli uccelli acquatici migratori.
-- 4.3.9 Le Parti contraenti definiscono e applicano in maniera efficace misure adeguate di controllo dell’inquinamento, sancite da norme di legge e conformi alla normativa e agli accordi giuridici internazionali, in particolare per quanto riguarda le maree nere, lo scarico e il riversamento di rifiuti solidi allo scopo di minimizzare l’impatto sulle popolazioni che figurano nella tabella 1 del presente allegato.
-- 4.3.10 Le Parti contraenti stabiliscono misure appropriate, preferibilmente per eliminare o altrimenti mitigare la minaccia costituita dalle specie non indigene di predatori terrestri nei confronti della popolazione riproduttrice di uccelli acquatici migratori presente in isole e isolotti. Le misure dovrebbero fare riferimento a piani d’emergenza per la prevenzione delle invasioni, ad azioni d’emergenza per l’eliminazione dei predatori ivi introdottisi, nonché a programmi di ripristino per le isole dove le popolazioni di predatori sono già stabili.
-- 4.3.11 Le Parti contraenti sono esortate a mettere in atto misure adeguate a contrastare le minacce provenienti dall’acquacoltura per gli uccelli acquatici migratori. Tali misure dovrebbero includere uno studio dell’impatto ambientale riferito agli sviluppi edilizi che minacciano le zone umide importanti per gli uccelli acquatici (specialmente nel caso di nuove installazioni o di ampliamenti di installazioni già esistenti) e che possono provocare inquinamento (ad es. quello dovuto ai residui dei trattamenti farmaceutici o all’eutrofizzazione), perdita di habitat, rischio per gli uccelli di rimanere impigliati e introduzione di specie non indigene e potenzialmente invasive.
-- 4.3.12 Le Parti contraenti, il Segretariato dell’Accordo e il Comitato tecnico lavorano congiuntamente, se del caso, per fornire un numero maggiore di elementi per comprovare la natura e l’entità dell’impatto dei piombi da pesca sugli uccelli acquatici e per tenere conto di questi elementi, considerando che il piombo, in linea generale, rappresenta una minaccia per l’ambiente con effetti nefasti sugli uccelli acquatici. Le Parti contraenti cercano, se del caso, delle alternative ai piombi da pesca, tenendo conto del loro impatto sugli uccelli acquatici e sulla qualità delle acque.
+- 4.3.1 Le Parti contraenti valutano l’impatto dei progetti che possono generare conflitti tra gli interessi umani e le popolazioni figuranti nella tabella 1, che si trovano nelle zone menzionate al paragrafo 3.2 di cui sopra, e fanno sì che i risultati di tali valutazioni siano messi a disposizione del pubblico.
+- 4.3.2 Le Parti contraenti si impegnano a raccogliere informazioni sui vari danni causati, segnatamente alle colture e alle peschiere, da alcune delle popolazioni che figurano nella tabella 1 e trasmettono al Segretariato dell’Accordo un rapporto sui risultati ottenuti.
+- 4.3.3 Le Parti contraenti, ricorrendo all’esperienza acquisita in altre parti del mondo, cooperano al fine di identificare le tecniche appropriate per ridurre a un livello minimo o attenuare gli effetti dei danni causati, segnatamente alle colture e alle peschiere, dalle popolazioni che figurano nella tabella 1.
+- 4.3.4 Le Parti contraenti cooperano al fine di elaborare piani di gestione stabiliti per specie destinati alle popolazioni che causano danni significativi, in particolare alle colture e alle peschiere. Il Segretariato dell’Accordo coordina l’elaborazione e l’armonizzazione di detti piani.
+- 4.3.5 Le Parti contraenti, nella misura del possibile, incoraggiano l’applicazione di norme ambientali rigorose nella pianificazione e costruzione di infrastrutture al fine di ridurre a un livello minimo il loro impatto sulle popolazioni che figurano nella tabella 1. Dovrebbero prevedere le misure da adottare per ridurre a un livello minimo l’impatto delle infrastrutture già esistenti quando l’impatto negativo di queste ultime sulle popolazioni interessate risulta evidente.
+- 4.3.6 Nel caso in cui le perturbazioni prodotte dalle attività umane minacciassero lo stato di conservazione delle popolazioni di uccelli acquatici che figurano nella tabella 1, le Parti contraenti si impegnano ad adottare misure per ridurne la minaccia. Occorre accordare particolare attenzione al problema delle perturbazioni prodotte dalle attività umane nei luoghi di riproduzione degli uccelli acquatici che nidificano in colonie, segnatamente nei luoghi situati in aree molto frequentate per le attività ricreative all’aria aperta. Le misure appropriate potrebbero comprendere, fra le altre cose, la costituzione, all’interno delle zone protette, di aree libere da qualsiasi perturbazione e il cui accesso sarebbe vietato al pubblico.
+- 4.3.7 Le Parti contraenti sono esortate ad adottare misure appropriate a livello nazionale o nell’ambito delle organizzazioni regionali per la gestione della pesca e delle organizzazioni internazionali interessate al fine di ridurre al minimo l’impatto della pesca[^13] sugli uccelli acquatici migratori nonché a collaborare, laddove possibile, all’interno di questi forum per diminuire la mortalità nelle aree interne ed esterne alla giurisdizione nazionale. Misure specifiche vanno adottate per regolamentare l’uccisione e la cattura accidentali di uccelli acquatici migratori causate dalle attrezzature utilizzate per la pesca con reti da posta, la pesca al palangaro e la pesca a strascico.
+- 4.3.8 Le Parti contraenti sono inoltre esortate ad adottare misure appropriate a livello nazionale o nell’ambito delle organizzazioni regionali per la gestione della pesca e delle organizzazioni internazionali interessate al fine di ridurre al minimo l’impatto della pesca sugli uccelli acquatici migratori, in particolare l’impatto prodotto da pratiche di pesca non sostenibili che generano un impoverimento delle risorse alimentari destinate agli uccelli acquatici migratori.
+- 4.3.9 Le Parti contraenti attuano e rafforzano delle misure volte a regolamentare l’inquinamento, conformi alle norme accettate a livello internazionale e agli accordi giuridici, in particolare per quanto riguarda le maree nere, lo scarico e il riversamento di rifiuti solidi, allo scopo di ridurre al minimo l’impatto sulle popolazioni che figurano nella tabella 1.
+- 4.3.10 Le Parti contraenti attuano misure appropriate, idealmente per eliminare o in alternativa mitigare la minaccia rappresentata dalle specie non indigene di predatori terrestri per gli uccelli acquatici migratori che si riproducono su isole e isolotti. Le misure dovrebbero essere conformi ai piani d’emergenza per la prevenzione delle invasioni, alle azioni d’emergenza per l’eliminazione dei predatori introdotti nonché ai programmi di ripristino per le isole dove le popolazioni di predatori sono già insediate.
+- 4.3.11 Le Parti contraenti sono esortate ad attuare misure appropriate per contrastare le minacce dell’acquacoltura per gli uccelli acquatici migratori. Tali misure dovrebbero includere studi dell’impatto ambientale relativi agli sviluppi edilizi che costituiscono una minaccia per gli uccelli acquatici, specialmente nel caso di nuove installazioni o di ampliamenti di installazioni già esistenti, e che possono provocare inquinamento (dovuto p. es. all’utilizzo dei residui dei trattamenti farmaceutici nell’acquacoltura o all’eutrofizzazione), perdita di habitat, rischio per gli uccelli di rimanere impigliati e introduzione di specie non indigene e potenzialmente invasive.
+- 4.3.12 Le Parti contraenti, il Segretariato dell’Accordo e il Comitato tecnico lavorano congiuntamente, se del caso, per fornire un numero maggiore di elementi allo scopo di comprovare la natura e l’entità dell’impatto dei piombi da pesca sugli uccelli acquatici e per tenere conto di questi elementi, considerando che il piombo, in linea generale, rappresenta una minaccia per l’ambiente con effetti nefasti sugli uccelli acquatici. Le Parti contraenti cercano, se del caso, delle alternative ai piombi da pesca, tenendo conto del loro impatto sugli uccelli acquatici e sulla qualità delle acque.
 
 ## 5 Ricerca e monitoraggio continuo
 
-- 5.1 Le Parti contraenti s’impegnano a effettuare rilevamenti in loco in zone poco conosciute nelle quali potrebbero trovarsi concentrazioni importanti di popolazioni che figurano nella tabella 1. I risultati di tali rilevamenti vengono ampiamente divulgati.
+- 5.1 Le Parti contraenti si impegnano a effettuare rilevamenti in loco in zone poco conosciute nelle quali potrebbero trovarsi concentrazioni importanti di popolazioni che figurano nella tabella 1. I risultati di tali rilevamenti vengono ampiamente divulgati.
 - 5.2 Le Parti contraenti si impegnano a effettuare regolarmente controlli delle popolazioni che figurano nella tabella 1. I risultati di tali controlli sono pubblicati o trasmessi alle organizzazioni internazionali appropriate al fine di permettere l’esame dello stato e delle tendenze delle popolazioni.
 - 5.3 Le Parti contraenti collaborano al fine di migliorare la valutazione delle tendenze delle popolazioni di uccelli quale criterio indicativo dello stato di dette popolazioni.
 - 5.4 Le Parti contraenti collaborano al fine di determinare le rotte migratorie di tutte le popolazioni che figurano nella tabella 1, sia ricorrendo alle conoscenze disponibili sulle ripartizioni di tali popolazioni nei periodi di riproduzione, come pure al di fuori di essi, e sui risultati dei censimenti, sia partecipando a programmi coordinati di marcatura con anello.
-- 5.5 Le Parti contraenti si impegnano a intraprendere e sostenere progetti congiunti di ricerca sull’ecologia e la dinamica delle popolazioni che figurano nella tabella 1 e sui loro habitat, al fine di determinare i loro bisogni specifici, nonché sulle tecniche più adatte alla loro conservazione e gestione.
-- 5.6 Le Parti contraenti si impegnano a effettuare studi relativi sia agli effetti della scomparsa e del degrado delle zone umide, nonché delle perturbazioni della capacità ricettiva delle zone umide utilizzate dalle popolazioni che figurano nella tabella 1, sia alle abitudini (modelli) di migrazione di tali popolazioni.
+- 5.5 Le Parti contraenti si impegnano a intraprendere e sostenere progetti congiunti di ricerca sull’ecologia e sulla dinamica delle popolazioni che figurano nella tabella 1 nonché sui loro habitat, al fine di determinare i loro bisogni specifici e le tecniche più adatte alla loro conservazione e gestione.
+- 5.6 Le Parti contraenti si impegnano a effettuare studi sugli effetti della scomparsa e del degrado delle zone umide, nonché delle alterazioni della capacità delle zone umide di ospitare le popolazioni che figurano nella tabella 1, e sulle abitudini (modelli) di migrazione di tali popolazioni.
 - 5.7 Le Parti contraenti si impegnano a effettuare studi relativi all’impatto della caccia e del commercio sulle popolazioni che figurano nella tabella 1 e all’importanza di tali forme di utilizzazione per l’economia locale e nazionale.
 - 5.8 Le Parti contraenti si impegnano a cooperare con le organizzazioni internazionali competenti e ad accordare il loro sostegno a progetti di ricerca e di monitoraggio continuo.
 
 ## 6 Educazione e informazione
 
-- 6.1 Le Parti contraenti, quando risulti necessario, elaborano programmi di formazione per fare in modo che il personale incaricato dell’applicazione del Piano d’azione abbia conoscenze sufficienti per applicarlo efficacemente.
-- 6.2 Le Parti contraenti collaborano reciprocamente e con il Segretariato dell’Accordo al fine di elaborare programmi di formazione e di scambiare la documentazione disponibile.
+- 6.1 Le Parti contraenti, se necessario, elaborano programmi di formazione affinché il personale incaricato dell’applicazione del Piano d’azione abbia conoscenze sufficienti per applicarlo efficacemente.
+- 6.2 Le Parti contraenti collaborano reciprocamente e con il Segretariato dell’Accordo al fine di elaborare programmi di formazione e di condividere la documentazione disponibile.
 - 6.3 Le Parti contraenti si impegnano a elaborare programmi, documenti e meccanismi d’informazione per meglio sensibilizzare il pubblico in generale sugli obiettivi, le disposizioni e il contenuto del Piano d’azione. A tale proposito, un’attenzione particolare dev’essere accordata alle persone che vivono all’interno e attorno alle zone umide importanti, agli utenti di tali zone (cacciatori, pescatori, turisti ecc.), alle autorità locali e alle altre istanze decisionali.
-- 6.4 Le Parti contraenti si impegnano a lanciare campagne specifiche di sensibilizzazione del pubblico per la conservazione delle popolazioni che figurano nella tabella 1.
+- 6.4 Le Parti contraenti si impegnano a lanciare campagne mirate di sensibilizzazione del pubblico per la conservazione delle popolazioni che figurano nella tabella 1.
 
 ## 7 Misure di applicazione
 
-- 7.1 Quando applicano tale Piano d’azione, le Parti contraenti danno la priorità, <br> se risulti opportuno, alle popolazioni che figurano nella colonna A della tabella 1.
-- 7.2 Quando più popolazioni della stessa specie figurante nella tabella 1 si trovano sul territorio di una Parte contraente, tale Parte applica le misure di conservazione appropriate alla popolazione o alle popolazioni che registrano lo stato di conservazione meno favorevole.
+- 7.1 Quando applicano tale Piano d’azione, le Parti contraenti danno la priorità, se opportuno, alle popolazioni che figurano nella colonna A della tabella 1.
+- 7.2 Quando più popolazioni della stessa specie che figurano nella tabella 1 si trovano sul territorio di una Parte contraente, tale Parte applica le misure di conservazione appropriate alla popolazione o alle popolazioni con lo stato di conservazione meno favorevole.
 - 7.3
-  Il Segretariato dell’Accordo, in coordinamento con il Comitato tecnico e mediante l’assistenza di esperti degli Stati dell’area di ripartizione, coordina l’elaborazione di direttive per la conservazione, conformemente all’articolo IV paragrafo 4 dell’Accordo, per aiutare le Parti contraenti nell’applicazione del Piano d’azione. Il Segretariato dell’Accordo fa in modo, quando risulti possibile, di assicurare la coerenza di tali linee direttive con quelle approvate in virtù di altri strumenti internazionali. Le direttive per la conservazione mirano a introdurre il principio dell’utilizzazione sostenibile. Vertono, fra l’altro, su:
+  Il Segretariato dell’Accordo, in coordinamento con il Comitato tecnico e mediante l’assistenza di esperti degli Stati dell’area di ripartizione, coordina l’elaborazione di direttive per la conservazione, conformemente all’articolo IV paragrafo 4 dell’Accordo, al fine di sostenere le Parti contraenti nell’applicazione del Piano d’azione. Il Segretariato dell’Accordo fa in modo, laddove possibile, di assicurare la coerenza di tali direttive con quelle approvate in virtù di altri strumenti internazionali. Le direttive per la conservazione mirano a introdurre il principio dell’utilizzazione sostenibile. Concernono, fra le altre cose:
   - a) i piani d’azione stabiliti per specie;
   - b) le misure d’urgenza;
   - c) la preparazione degli inventari dei siti e dei metodi di gestione degli habitat;
@@ -746,25 +746,26 @@ Allegato 3
   - g) le misure di riduzione dei danni ai raccolti;
   - h) un protocollo di monitoraggio degli uccelli acquatici.
 - 7.4
-  In coordinamento con il Comitato tecnico e le Parti contraenti, il Segretariato dell’Accordo prepara una serie di studi internazionali necessari all’applicazione del presente Piano d’azione, segnatamente su:
+  In coordinamento con il Comitato tecnico e le Parti contraenti, il Segretariato dell’Accordo prepara gli studi internazionali necessari all’applicazione del presente Piano d’azione, segnatamente le valutazioni relative agli aspetti seguenti che, a seconda dei casi, possono presentarsi come documenti indipendenti o integrati ad altri:
   - a) lo stato delle popolazioni e le loro tendenze;
   - b) le lacune in materia di informazioni provenienti da rilevamenti in loco;
-  - c) le reti di siti utilizzati da ciascuna popolazione, ivi compreso l’esame dello stato di protezione di ogni sito, nonché le misure di gestione adottate in ciascun caso;
-  - d) le legislazioni relative alle specie figuranti nell’allegato 2 del presente Accordo, applicabili alla caccia e al commercio in ogni Paese;
+  - c) le reti di siti utilizzati da ciascuna popolazione, compreso l’esame dello stato di protezione di ogni sito, nonché le misure di gestione adottate in ciascun caso;
+  - d) le legislazioni relative alle specie che figurano nell’allegato 2 del presente Accordo, applicabili alla caccia e al commercio in ogni Paese;
   - e) lo stadio di preparazione e attuazione dei piani d’azione stabiliti per specie;
   - f) i progetti di reintroduzione;
   - g) lo stato delle specie di uccelli acquatici non indigene introdotte e dei loro ibridi.
 - 7.5
-  Il Segretariato dell’Accordo fa tutto il possibile affinché gli studi di cui al summenzionato paragrafo 7.4 siano aggiornati secondo i seguenti intervalli:
-  - a) ogni riunione della Conferenza delle Parti;
-  - b) ogni due riunioni della Conferenza delle Parti;
-  - c) ogni due riunioni della Conferenza delle Parti;
-  - d) ogni tre riunioni della Conferenza delle Parti;
-  - e) ogni due riunioni della Conferenza delle Parti;
-  - f) ogni tre riunioni della Conferenza delle Parti;
-  - g) ogni due riunioni della Conferenza delle Parti.
+  Il Segretariato dell’Accordo fa tutto il possibile affinché gli studi di cui al paragrafo 7.4 siano effettuati secondo i seguenti intervalli:
+  - a) ogni sessione della Conferenza delle Parti;
+  - b) ogni due sessioni della Conferenza delle Parti;
+  - c) ogni due sessioni della Conferenza delle Parti;
+  - d) ogni tre sessioni della Conferenza delle Parti;
+  - e) ogni due sessioni della Conferenza delle Parti;
+  - f) ogni tre sessioni della Conferenza delle Parti;
+  - g) ogni due sessioni della Conferenza delle Parti.
+- Gli intervalli specificati nel presente paragrafo rimangono applicabili anche quando più soggetti di valutazione sono integrati in un unico rapporto.
 - 7.6 Il Comitato tecnico valuta le direttive e gli studi preparati ai sensi dei paragrafi 7.3 e 7.4 ed elabora progetti di raccomandazioni e di risoluzioni relativi alla loro elaborazione, al loro contenuto e alla loro applicazione, che saranno presentati alle sessioni della Conferenza delle Parti.
-- 7.7 Il Segretariato dell’Accordo procede regolarmente all’esame dei meccanismi suscettibili di fornire risorse supplementari (crediti e assistenza tecnica) per l’attuazione del Piano d’azione e sottopone un rapporto in merito alla Conferenza delle Parti, durante ognuna delle sue sedute ordinarie.
+- 7.7 Il Segretariato dell’Accordo procede regolarmente all’esame dei meccanismi suscettibili di fornire risorse supplementari (crediti e assistenza tecnica) per l’attuazione del Piano d’azione e sottopone il relativo rapporto alla Conferenza delle Parti durante ogni sessione ordinaria.
 
 Tabella 1
 
@@ -772,23 +773,24 @@ Tabella 1
 
 ## Spiegazioni relative alla classificazione
 
-La seguente classificazione costituisce la base per l’applicazione del Piano d’azione.
+La seguente classificazione costituisce la base per l’attuazione del Piano d’azione.
 
 Colonna A
 
-| Categoria 1: | (a) specie citate nell’Allegato 1 della Convenzione sulla conservazione delle specie migratrici della fauna selvatica;(b) specie che figurano tra le specie minacciate nella Lista rossa delle specie minacciate dell’UICN, come riportato da BirdLife International nel suo ultimo compendio; oppure(c) popolazioni che contano meno di 10 000 individui circa. |
+| Categoria 0: | specie o popolazioni estinte/possibilmente estinte o estinte/possibilmente estinte allo stato selvatico dopo la loro registrazione nella tabella 1. |
 |---|---|
+| Categoria 1: | (a) specie che figurano nell’allegato 1 della Convenzione sulla conservazione delle specie migratrici della fauna selvatica;(b) specie che figurano tra le specie minacciate nella Lista rossa delle specie minacciate dell’UICN, come riportato da BirdLife International nel suo ultimo compendio; oppure(c) popolazioni che contano meno di 10 000 individui. |
 | Categoria 2: | popolazioni che contano tra 10 000 e 25 000 individui circa. |
-| Categoria 3: | popolazioni che contano tra 25 000 e 100 000 individui circa e che sono considerate minacciate in ragione:(a) di una concentrazione su un numero esiguo di siti a uno stadio qualunque del loro ciclo annuale;(b) della dipendenza da un tipo di habitat gravemente minacciato;(c) della manifestazione di un declino a lungo termine; (d) di forti fluttuazioni nell’importanza della loro popolazione o tendenza in tal senso; (e) della manifestazione di un rapido declino a breve termine; oppure(f) dati insufficienti. |
-| Categoria 4: | specie quasi minacciate che figurano nella Lista rossa delle specie minacciate dell’UICN, come riportato da BirdLife International nel suo ultimo compendio, ma che non adempiono le condizioni per far parte delle categorie 1, 2 o 3 descritte in precedenza e per le quali è opportuna un’azione internazionale. |
+| Categoria 3: | popolazioni che contano tra 25 000 e 100 000 individui circa e che sono considerate minacciate a causa:(a) di una concentrazione su un numero esiguo di siti a uno stadio qualunque del loro ciclo annuale;(b) della dipendenza da un tipo di habitat gravemente minacciato;(c) della manifestazione di un declino a lungo termine;(d) di ampie fluttuazioni della dimensione della popolazione, o tendenza in tal senso; (e) della manifestazione di un rapido declino a breve termine; (f) di dati insufficienti; oppure(g) del loro impoverimento. |
+| Categoria 4: | le specie che rientrano nella categoria «quasi minacciate» della Lista rossa delle specie minacciate dell’UICN, come riportato da BirdLife International nel suo ultimo compendio, ma che non soddisfano i criteri per far parte delle categorie 1, 2 o 3 precedentemente descritte e per le quali è opportuna un’azione internazionale. |
 
-Per le specie che figurano nelle summenzionate categorie 2, 3 e 4, cfr. il paragrafo 2.1.1 del Piano d’azione di cui all’Allegato 3 dell’Accordo.
+Per le specie che figurano nelle summenzionate categorie 2, 3 e 4, cfr. il paragrafo 2.1.1 del Piano d’azione di cui all’allegato 3 dell’Accordo.
 
 Colonna B
 
 | Categoria 1: | popolazioni che contano tra 25 000 e 100 000 individui circa e che non soddisfano i criteri della colonna A summenzionata. |
 |---|---|
-| Categoria 2: | popolazioni che contano più di 100 000 individui circa, e che non soddisfano i criteri della colonna A summenzionata, e che sono considerate come bisognose di un’attenzione particolare in ragione:(a) di una concentrazione su un numero esiguo di siti a uno stadio qualunque del loro ciclo annuale;(b) della dipendenza da un tipo di habitat gravemente minacciato;(c) della manifestazione di un declino a lungo termine; (d) di forti fluttuazioni nell’importanza della loro popolazione o tendenza in tal senso,(e) della manifestazione di un rapido declino a breve termine, oppure(f) dati insufficienti. |
+| Categoria 2: | popolazioni che contano più di 100 000 individui circa, che non soddisfano i criteri della colonna A summenzionata e che sono considerate come bisognose di un’attenzione particolare a causa:(a) di una concentrazione su un numero esiguo di siti a uno stadio qualunque del loro ciclo annuale;(b) della dipendenza da un tipo di habitat gravemente minacciato;(c) della manifestazione di un declino a lungo termine;(d) di ampie fluttuazioni della dimensione della popolazione, o tendenza in tal senso;(e) della manifestazione di un rapido declino a breve termine;(f) di dati insufficienti; oppure(g) del loro impoverimento. |
 
 Colonna C
 
@@ -804,333 +806,333 @@ La presente tabella sarà:
 
 ## Definizione dei termini geografici utilizzati nelle descrizioni delle aree di ripartizione
 
-Occorre ricordare che le aree di ripartizione degli uccelli acquatici conoscono frontiere biologiche ma non politiche e che la corrispondenza perfetta fra entità biologiche e politiche è estremamente rara. Le descrizioni delle aree di ripartizione utilizzate non hanno alcun significato politico e sono fornite solo quale indicazione di ordine generale. Per rilevamenti sintetici e cartografati delle aree di ripartizione degli uccelli acquatici si rimanda allo strumento della Rete dei siti critici http://criticalsites.wetlands.org/fr.
+Occorre ricordare che le aree di ripartizione degli uccelli acquatici conoscono frontiere biologiche ma non politiche e che la corrispondenza perfetta fra entità biologiche e politiche è estremamente rara. Le descrizioni delle aree di ripartizione utilizzate non hanno alcun significato politico e sono fornite esclusivamente a titolo di indicazione generale. Per rilevamenti sintetici e cartografati delle aree di ripartizione degli uccelli acquatici si rimanda allo strumento della Rete dei siti critici <br>http://criticalsites.wetlands.org/fr .
 
-| Africa settentrionale | Algeria, Egitto, Libia, Marocco, Tunisia. |
+| Africa N | Algeria, Egitto, Libia, Marocco, Tunisia. |
 |---|---|
-| Africa occidentale | Benin, Burkina Faso, Camerun, Capo Verde, Ciad, Costa d’Avorio, Gambia, Ghana, Guinea, Guinea-Bissau, Liberia, Mali, Mauritania, Niger, Nigeria, Senegal, Sierra Leone, Togo. |
-| Africa orientale | Burundi, Eritrea, Etiopia, Gibuti, Kenya, Repubblica Unita di Tanzania, Ruanda, Somalia, Sudan, Sudan del Sud, Uganda. |
-| Africa nord-occidentale | Algeria, Marocco, Tunisia. |
-| Africa nord-orientale | Egitto, Eritrea, Etiopia, Gibuti, Somalia, Sudan, Sudan del Sud. |
-| Africa meridionale | Angola, Botswana, Eswatini, Lesotho, Malawi, Mozambico, Namibia, Sudafrica, Zambia, Zimbabwe. |
-| Africa centrale | Camerun, Congo, Gabon, Guinea equatoriale, Repubblica Centrafricana, Repubblica Democratica del Congo, São Tomé e Principe. |
+| Africa O | Benin, Burkina Faso, Camerun, Capo Verde, Ciad, Costa d’Avorio, Gambia, Ghana, Guinea, Guinea-Bissau, Liberia, Mali, Mauritania, Niger, Nigeria, Senegal, Sierra Leone, Togo. |
+| Africa E | Burundi, Eritrea, Etiopia, Gibuti, Kenya, Repubblica Unita di Tanzania, Ruanda, Somalia, Sudan, Sudan del Sud, Uganda. |
+| Africa NO | Algeria, Marocco, Tunisia. |
+| Africa NE | Egitto, Eritrea, Etiopia, Gibuti, Somalia, Sudan, Sudan del Sud. |
+| Africa S | Angola, Botswana, Eswatini, Lesotho, Malawi, Mozambico, Namibia, Sudafrica, Zambia, Zimbabwe. |
+| Africa SO | Angola, Namibia, Sudafrica |
+| Africa C | Camerun, Congo, Gabon, Guinea equatoriale, Repubblica Centrafricana, Repubblica Democratica del Congo, São Tomé e Principe. |
 | Africa subsahariana | Tutti gli Stati africani a sud del Sahara. |
-| Africa tropicale | Africa subsahariana esclusi Eswatini, Lesotho, Namibia, Sudafrica. |
+| Africa tropicale | Africa subsahariana esclusi Eswatini, Lesotho, Namibia e Sudafrica. |
 | Paleartico occidentale | Cfr. definizione dell’*Handbook of the Birds of Europe, the Middle East and North Africa* (Cramp e Simmons, 1977). |
-| Europa nord-occidentale | Belgio, Danimarca, Finlandia, Francia, Germania, Irlanda, Islanda, Lussemburgo, Norvegia, Paesi Bassi, Regno Unito di Gran Bretagna e Irlanda del Nord, Svezia. |
-| Europa occidentale | Europa nord-occidentale con Portogallo e Spagna. |
-| Europa nord-orientale | Parte settentrionale della Federazione Russa a ovest degli Urali. |
-| Europa settentrionale | Europa nord-occidentale ed Europa nord-orientale, come sopra. |
-| Europa orientale | Bielorussia, Federazione Russa a ovest degli Urali, Ucraina. |
-| Europa centrale | Austria, Estonia, Federazione Russa attorno al Golfo di Finlandia e Kaliningrad, Germania, Lettonia, Liechtenstein, Lituania, Polonia, Repubblica Ceca, Slovacchia, Svizzera, Ungheria. |
-| Europa sud-occidentale | Francia mediterranea, Italia, Malta, Portogallo, San Marino, Spagna. |
-| Europa sud-orientale | Albania, Armenia, Bosnia-Erzegovina, Bulgaria, Cipro, Croazia, Georgia, Grecia, Montenegro, Macedonia del Nord, Repubblica di Moldova, Romania, Serbia, Turchia. |
-| Europa meridionale | Europa sud-occidentale ed Europa sud-orientale, come definite sopra. |
-| Atlantico settentrionale | Costa nord-occidentale della Federazione Russa, Groenlandia, Irlanda, Islanda, Isole Faeroer, Norvegia, Regno Unito di Gran Bretagna e Irlanda del Nord, Svalbard. |
-| Atlantico orientale | Litorale atlantico dell’Europa e dell’Africa settentrionale dal nord dalla Norvegia settentrionale al Marocco. |
-| Siberia occidentale | Federazione Russa a est degli Urali fino al fiume Yenisey e a sud fino al confine del Kazakistan. |
-| Siberia centrale | Federazione Russa dal fiume Yenisey fino al confine orientale della penisola del Taimyr e a sud fino alle montagne dell’Altai. |
-| Mediterraneo occidentale | Algeria, Francia, Italia, Malta, Marocco, Portogallo, San Marino, Spagna, Tunisia. |
-| Mediterraneo orientale | Albania, Bosnia-Erzegovina, Cipro, Croazia, Egitto, Grecia, Israele, Libano, Libia, Montenegro, Repubblica Araba Siriana, Macedonia del Nord, Serbia, Slovenia, Turchia. |
-| Mar Nero | Armenia, Bulgaria, Federazione Russa, Georgia, Repubblica di Moldova, Romania, Turchia, Ucraina. |
-| Mar Caspio | Azerbaigian, Kazakistan, Repubblica islamica dell’Iran, sud-ovest della Federazione Russa, Turkmenistan, Uzbekistan. |
-| Asia sud-occidentale | Arabia Saudita, Bahrain, Emirati Arabi Uniti, Giordania, Iraq, Israele, Kazakistan, Kuwait, Libano, Oman, Qatar, Repubblica Araba Siriana, Repubblica Islamica dell’Iran, Turchia orientale, Turkmenistan, Uzbekistan, Yemen. |
-| Golfo | Golfo di Oman, Golfo Persico, Mare Arabico a ovest del Golfo di Aden. |
-| Asia occidentale | Paesi del Mar Caspio e parte occidentale della Federazione Russa a est degli Urali. |
-| Asia centrale | Afghanistan, Kazakistan, Kirghizistan, Tagikistan, Turkmenistan, Uzbekistan. |
-| Asia meridionale | Bangladesh, Bhutan, India, Maldive, Nepal, Pakistan, Sri Lanka. |
-| Occeano Indiano | Isole Comore, Isole Mauritius, Madagascar, Seychelles. |
+| Europa NO | Belgio, Danimarca, Finlandia, Francia, Germania, Irlanda, Islanda, Lussemburgo, Norvegia, Paesi Bassi, Regno Unito di Gran Bretagna e Irlanda del Nord, Svezia. |
+| Europa O | Europa nord-occidentale con Portogallo e Spagna. |
+| Europa NE | Parte settentrionale della Russia a ovest degli Urali. |
+| Europa N | Europa nord-occidentale ed Europa nord-orientale, come sopra. |
+| Europa E | Bielorussia, Russia a ovest degli Urali, Ucraina. |
+| Europa C | Austria, Estonia, Russia attorno al Golfo di Finlandia e Kaliningrad, Germania, Lettonia, Liechtenstein, Lituania, Polonia, Repubblica Ceca, Slovacchia, Svizzera, Ungheria. |
+| Europa SO | Francia mediterranea, Italia, Malta, Monaco, Portogallo, San Marino, Spagna. |
+| Europa SE | Albania, Armenia, Bosnia ed Erzegovina, Bulgaria, Cipro, Croazia, Georgia, Grecia, Macedonia del Nord, Montenegro, Repubblica di Moldova, Romania, Serbia, Slovenia, Turchia. |
+| Europa S | Europa sud-occidentale ed Europa sud-orientale, come definite sopra. |
+| Atlantico N | Canada, costa nord-occidentale della Russia, Groenlandia, Irlanda, Islanda, Isole Faroe, Norvegia, Regno Unito di Gran Bretagna e Irlanda del Nord, Svalbard. |
+| Atlantico NE | Litorale atlantico dell’Europa e dell’Africa settentrionale dal nord della Norvegia al Marocco. |
+| Atlantico E | Litorale atlantico dell’Europa e dell’Africa, dal nord della Norvegia al Sudafrica. |
+| Siberia O | Russia a est degli Urali fino al fiume Enisej e a sud fino al confine con il Kazakistan. |
+| Siberia C | Russia dal fiume Enisej fino al confine orientale della penisola del Tajmyr e a sud fino alle montagne dell’Altai. |
+| Mediterraneo O | Algeria, Francia, Italia, Malta, Marocco, Monaco, Portogallo, San Marino, Spagna, Tunisia. |
+| Mediterraneo E | Albania, Bosnia ed Erzegovina, Cipro, Croazia, Egitto, Grecia, Israele, Libano, Libia, Macedonia del Nord, Montenegro, Repubblica Araba Siriana, Serbia, Slovenia, Turchia. |
+| Mar Nero | Armenia, Bulgaria, Georgia, Repubblica di Moldova, Romania, Russia, Turchia, Ucraina. |
+| Mar Caspio | Azerbaigian, Kazakistan, Repubblica islamica dell’Iran, Russia sud-occidentale, Turkmenistan, Uzbekistan. |
+| Asia SO | Arabia Saudita, Bahrain, Emirati Arabi Uniti, Giordania, Iraq, Israele, Kazakistan, Kuwait, Libano, Oman, Qatar, Repubblica Araba Siriana, Repubblica Islamica dell’Iran, Turchia orientale, Turkmenistan, Uzbekistan, Yemen. |
+| Golfo | Golfo di Oman, Golfo Persico, Mare Arabico fino a ovest del Golfo di Aden. |
+| Asia O | Paesi del Mar Caspio e Russia occidentale a est degli Urali. |
+| Asia C | Afghanistan, Cina occidentale, Kazakistan, Kirghizistan, Mongolia, Tagikistan, Turkmenistan, Uzbekistan. |
+| Asia S | Bangladesh, Bhutan, India, Maldive, Nepal, Pakistan, Sri Lanka. |
+| Oceano Indiano O | Isole Chagos, Isole Comore, Isole Mauritius, Madagascar, Maldive, Mayotte, Oman, Pakistan e costa occidentale dell’India, Seychelles e costa orientale dell’Africa, Yemen. |
 
 ## Elenco delle abbreviazioni e dei simboli
 
-| rip: popolazione riproduttrice | svern: popolazione svernante |
+| rip: popolazione riproduttrice | nrip: popolazione non riproduttrice |
 |---|---|
 | N: Nord | E: Est |
 | S: Sud | O: Ovest |
 | NE: Nord-Est | NO: Nord-Ovest |
 | SE: Sud-Est | SO: Sud-Ovest |
+| C: Centrale |  |
 | (): Lo stato della popolazione è incerto. Lo stato di conservazione è stimato sulla base di tendenze statisticamente incerte o di dimensioni sconosciute della popolazione. |  |
-| *: In deroga alle norme vigenti, le popolazioni figuranti nelle categorie 2 e 3 della colonna A e contrassegnate con un asterisco possono continuare a essere cacciate sulla base di un’utilizzazione sostenibile. Detta utilizzazione sostenibile deve essere eseguita nel quadro delle disposizioni speciali di un piano d’azione internazionale stabilito per specie che cercherà di realizzare i principi di gestione adattativa dei prelievi (cfr. paragrafo 2.1.1 dell’Allegato 3 dell’Accordo). |  |
+| *: In deroga alle norme vigenti, le popolazioni figuranti nelle categorie 2 e 3 della colonna A e contrassegnate con un asterisco possono continuare a essere cacciate sulla base di un’utilizzazione sostenibile. Detta utilizzazione sostenibile deve essere eseguita nel quadro delle disposizioni speciali di un piano d’azione internazionale stabilito per specie che cercherà di realizzare i principi di gestione adattativa dei prelievi (cfr. par. 2.1.1 dell’allegato 3 dell’Accordo). |  |
 
 Note
 
-1. I dati relativi alle popolazioni utilizzati nella tabella 1 corrispondono, nella misura del possibile, al numero di individui della popolazione riproduttrice potenziale nella zona dell’Accordo. Lo stato di conservazione è stabilito a partire dalle migliori stime delle popolazioni disponibili e pubblicate.
+1. I dati relativi alle popolazioni utilizzati nella tabella 1 corrispondono, nella misura del possibile, al numero di individui della popolazione riproduttrice potenziale nella zona dell’Accordo. Lo stato di conservazione è stabilito a partire dalle migliori stime di popolazioni disponibili e pubblicate.
 
-2. Le abbreviazioni (rip) o (svern) nella tabella permettono unicamente di identificare le popolazioni. Non indicano restrizioni stagionali alle azioni condotte nei riguardi di tali popolazioni conformemente a detto Accordo e al Piano d’azione.
+2. Le abbreviazioni (rip) o (nrip) nella tabella permettono di identificare soltanto le popolazioni. Non indicano restrizioni stagionali alle azioni condotte nei riguardi di tali popolazioni nell’ambito di detto Accordo e del Piano d’azione.
 
-3. Le descrizioni sintetiche utilizzate per individuare le popolazioni si basano sulle descrizioni impiegate nell’edizione più recente di *Waterbird Population Estimates*.
+3. Le descrizioni sintetiche utilizzate per identificare le popolazioni sono riprese dall’edizione più recente di *Waterbird Population Estimates*.
 
-4. Le barre (/) sono utilizzate per separare le aree di riproduzione dalle aree di svernamento.
-
-5. Quando la popolazione di una specie figura nella tabella 1 sotto più categorie, gli obblighi previsti dal Piano d’azione si riferiscono alla categoria più rigida.
+4. Quando la popolazione di una specie figura nella tabella 1 sotto più categorie, gli obblighi previsti dal Piano d’azione si riferiscono alla categoria più rigida.
 
 | Popolazioni | A | B | C |
 |---|---|---|---|
-| Famiglia ANATIDAE (Anatre, oche, cigni) |  |  |  |
-| *Dendrocygna viduata* (Anatra fischiatrice facciabianca) |  |  |  |
-| – Africa O (dal Senegal al Ciad) |  | (2e) |  |
-| – Africa E e S |  |  | 1 |
-| *Dendrocygna bicolor* (Anatra fischiatrice fulva) |  |  |  |
-| – Africa O (dal Senegal al Ciad) |  | (1) |  |
-| – Africa E e S |  |  | (1) |
-| *Thalassornis leuconotus leuconotus* <br>(Anatra dorso bianco) |  |  |  |
+| Famiglia ANATIDAE (anatre, oche, cigni) |  |  |  |
+| *Dendrocygna viduata* (Dendrocigna facciabianca) |  |  |  |
+| – Africa O |  |  | (1) |
+| – Africa E e S |  | (2e) |  |
+| *Dendrocygna bicolor* (Dendrocigna fulva) |  |  |  |
+| – Africa O |  | (1) |  |
+| – Africa E e S |  | 2f |  |
+| *Thalassornis leuconotus leuconotus* (Anatra dorso bianco) |  |  |  |
 | – Africa O | 1c |  |  |
 | – Africa E e S | 2* |  |  |
 | *Oxyura maccoa* (Gobbo maccoa) |  |  |  |
-| – Altopiani etiopi | 1b/1c |  |  |
-| [tab] |  |  |  |
-| – Africa S | 1b/1c |  |  |
+| – Altopiani etiopi | 1b 1c |  |  |
+| – Africa E | 1b 1c |  |  |
+| – Africa S | 1b 1c |  |  |
 | *Oxyura leucocephala* (Gobbo rugginoso) |  |  |  |
-| – Mediterraneo O (Spagna e Marocco) | 1a/1b/1c |  |  |
-| – Algeria e Tunisia | 1a/1b/1c |  |  |
-| – Mediterraneo E, Turchia e Asia SO | 1a/1b/2 |  |  |
+| – Spagna e Marocco | 1a 1b 1c |  |  |
+| – Algeria e Tunisia | 1a 1b 1c |  |  |
+| – Mediterraneo E, Turchia e Asia SO | 1a 1b 2 |  |  |
 | *Cygnus olor* (Cigno reale) |  |  |  |
-| – Europa continentale NO ed Europa centrale |  |  | 1 |
+| – Europa NO e C |  |  | 1 |
 | – Mar Nero |  | 1 |  |
-| – Asia O e centrale/Mar Caspio |  |  | 1 |
+| – Mar Caspio |  | 2e |  |
 | *Cygnus cygnus* (Cigno selvatico) |  |  |  |
-| – Islanda/Regno Unito e Irlanda |  | 1 |  |
-| – Europa continentale NO |  |  | 1 |
-| – Europa N e Siberia O/Mar Nero e Mediterraneo E | 2 |  |  |
-| – Siberia O e centrale/Mar Caspio | 2 |  |  |
+| – Islanda (rip) |  | 1 |  |
+| – Europa continentale N (rip) |  |  | 1 |
+| – Mar Nero e Mediterraneo E (nrip) | 2 |  |  |
+| – Mar Caspio e Asia C (nrip) | 2 |  |  |
 | *Cygnus columbianus bewickii* (Cigno minore) |  |  |  |
-| – Siberia O ed Europa NE/Europa NO | 2 |  |  |
-| – Siberia N/Mar Caspio | 1c |  |  |
+| – Europa NO (nrip) | 2 |  |  |
+| – Europa SE e Asia C (nrip) | 1c |  |  |
 | *Branta bernicla bernicla* (Oca colombaccio) |  |  |  |
-| – Siberia O/Europa O |  | 2b |  |
+| – Siberia O (rip) |  | 2b 2e |  |
 | *Branta bernicla hrota* (Oca colombaccio) |  |  |  |
-| – Svalbard, Danimarca e Regno Unito | 2 |  |  |
-| – Canada e Groenlandia/Irlanda | 3a/3e |  |  |
+| – Svalbard e Groenlandia N (rip) | 2 |  |  |
+| – Irlanda (nrip) | 3a |  |  |
 | *Branta leucopsis* (Oca facciabianca) |  |  |  |
-| – Groenlandia E/Scozia e Irlanda |  | 1 |  |
-| – Svalbard/Scozia SO | 3a |  |  |
-| – Russia/Germania e Paesi Bassi |  |  | 1 |
+| – Groenlandia E (rip) | 3e* |  |  |
+| – Svalbard (rip) | 3a |  |  |
+| – Russia (rip) |  |  | 1 |
 | *Branta ruficollis* (Oca collorosso) |  |  |  |
-| – Siberia N/Mar Nero e Mar Caspio | 1a/1b/3a |  |  |
+| – Siberia C (rip) | 1a 1b 3a 3f |  |  |
 | *Anser anser anser* (Oca selvatica) |  |  |  |
-| – Islanda/Regno Unito e Irlanda | 3e* |  |  |
-| – Europa NO/Europa SO |  |  | 1 |
-| – Europa centrale/Africa N |  | 1 |  |
+| – Islanda (rip) | 3c 3e* |  |  |
+| – Europa NO (rip) |  |  | 1 |
+| – Europa C fino all’Africa N (nrip) |  |  | 1 |
 | *Anser anser rubrirostris* (Oca selvatica) |  |  |  |
 | – Mar Nero e Turchia | 3c |  |  |
-| – Siberia O/Mar Caspio e Iraq |  | 2c/2e |  |
+| – Mar Caspio e Iraq (nrip) |  | 2c |  |
 | *Anser fabalis fabalis* (Oca granaiola) |  |  |  |
-| – Scandinavia/Danimarca e Regno Unito | 1c |  |  |
-| – Finlandia e Russia NO/Svezia, Danimarca e Germania | 3c* |  |  |
-| – Siberia O/Polonia e Germania | 2 |  |  |
-| *Anser fabalis johanseni* (Oca granaiola) |  |  |  |
-| – Siberia O e centrale/dal Turkmenistan <br>alla Cina O | 1c |  |  |
+| – Scandinavia (rip) | 1c |  |  |
+| – Finlandia e Russia NO (rip) |  | 1 |  |
+| – Polonia e Germania (nrip) | 2 |  |  |
+| – Asia C (nrip) | 1c |  |  |
 | *Anser fabalis rossicus* (Oca granaiola) |  |  |  |
-| – Siberia O e centrale/Europa NE e SO |  |  | 1 |
+| – Europa NO e C (nrip) |  | 2c 2e |  |
 | *Anser brachyrhynchus* (Oca zamperosse) |  |  |  |
-| – Groenlandia E e Islanda/Regno Unito |  |  | 1 |
-| – Svalbard/Europa NO |  | 1 |  |
+| – Groenlandia e Islanda (rip) |  |  | 1 |
+| – Svalbard (rip) |  | 1 |  |
 | *Anser albifrons albifrons* (Oca lombardella) |  |  |  |
-| – Siberia NO ed Europa NE/Europa NO |  |  | 1 |
-| – Siberia O/Europa centrale |  |  | 1 |
-| – Siberia O/Mar Nero e Turchia |  |  | 1 |
-| – Siberia N/Mar Caspio e Iraq |  |  | (1) |
+| – Mar Baltico e Mare del Nord (nrip) |  |  | 1 |
+| – Pannonia (nrip) |  |  | 1 |
+| – Regione pontica e Anatolia (nrip) |  | 2c 2e |  |
+| – Mar Caspio e Asia SO (nrip) |  |  | (1) |
 | *Anser albifrons flavirostris* (Oca lombardella) |  |  |  |
-| – Groenlandia/Irlanda e Regno Unito | 2* |  |  |
+| – Groenlandia (rip) | 2* |  |  |
 | *Anser erythropus* (Oca lombardella minore) |  |  |  |
-| – Europa NE e Siberia O/Mar Nero e Mar Caspio | 1a/1b/2 |  |  |
-| – Fennoscandia | 1a/1b/1c |  |  |
+| – Principale popolazione occidentale | 1a b 3f |  |  |
+| – Fennoscandia (rip) | 1a 1b 1c |  |  |
 | *Clangula hyemalis* (Moretta codona) |  |  |  |
-| – Islanda e Groenlandia (Br) | 1b |  |  |
-| – Siberia O/Europa N (Br) | 1b |  |  |
+| – Islanda e Groenlandia (rip) | 1b |  |  |
+| – Siberia O e Europa N (rip) | 1b |  |  |
 | *Somateria spectabilis* (Re degli edredoni) |  |  |  |
-| – Groenlandia E, Europa NE e Siberia O |  | (2e) |  |
+| – Europa N e Siberia O (rip) |  | 2c (2e) |  |
 | *Somateria mollissima mollissima* (Edredone) |  |  |  |
 | – Mar Baltico, Mare del Nord e Mar Celtico | 4 |  |  |
 | – Norvegia e Russia | 4 |  |  |
 | *Somateria mollissima borealis* (Edredone) |  |  |  |
-| – Svalbard e Terra di Francesco Giuseppe (rip) | 4 |  |  |
-| – Groenlandia E/Islanda | 4 |  |  |
+| – Svalbard e Terra di Francesco Giuseppe (rip) | 3f |  |  |
+| – Groenlandia E (rip) | 3f |  |  |
 | *Polysticta stelleri* (Edredone di Steller) |  |  |  |
-| – Siberia O/Europa NE | 1a/1b |  |  |
+| – Norvegia N e Mar Baltico SE (nrip) | 1a 1b |  |  |
 | *Melanitta fusca* (Orco marino) |  |  |  |
-| – Siberia O ed Europa N/Europa NO | 1b |  |  |
-| – Mar Nero e Mar Caspio | 1b/1c |  |  |
+| – Siberia ed Europa N (rip) | 1b |  |  |
+| – Caucaso (rip) | 1b 1c |  |  |
 | *Melanitta nigra* (Orchetto marino) |  |  |  |
-| – Siberia O ed Europa N/Europa O e Africa NO |  | 2a |  |
+| – Islanda fino alla Siberia C (rip) |  | 2a |  |
 | *Bucephala clangula clangula* (Quattrocchi) |  |  |  |
-| – Europa NO ed Europa centrale (svern) |  | 2c |  |
-| – Europa NE/Adriatico |  | 2e |  |
-| – Siberia O ed Europa NE |  | 1 |  |
-| – Siberia O/Mar Caspio | (3c/3e) |  |  |
+| – Europa NO e C (nrip) |  |  | 1 |
+| – Europa SE e Adriatico (nrip) |  | 2c 2e |  |
+| – Mar Nero (nrip) |  | (1) |  |
+| – Mar Caspio e Asia C (nrip) | 3c 3e |  |  |
 | *Mergellus albellus* (Pesciaiola) |  |  |  |
-| – Europa NO ed Europa centrale (svern) |  | 1 |  |
-| – Europa NE/Mar Nero e Mediterraneo E | 2 |  |  |
-| – Siberia O/Asia SO |  | (1) |  |
+| – Europa NO e C (nrip) |  | 1 |  |
+| – Mar Nero e Mediterraneo E (nrip) | 2 |  |  |
+| – Asia C e SO (nrip) | 3f |  |  |
 | *Mergus merganser merganser* (Smergo maggiore) |  |  |  |
-| – Europa NO ed Europa centrale (svern) |  |  | 1 |
-| – Europa NE/Mar Nero | 2 |  |  |
-| – Siberia O/Mar Caspio | (2) |  |  |
+| – Europa NO e C (nrip) |  | 2e |  |
+| – Mar Nero (nrip) |  | 1 |  |
+| – Asia C e SO (nrip) | (2) |  |  |
 | *Mergus serrator* (Smergo minore) |  |  |  |
-| – Europa NO e centrale (svern) |  | 2c |  |
-| – Europa NE/Mar Nero e Mediterraneo | 3c |  |  |
-| – Siberia O/Asia SO e Asia centrale | 1c |  |  |
+| – Europa NO e C (nrip) |  |  | 1 |
+| – Mar Nero e Mediterraneo O (nrip) |  | (1) |  |
+| – Asia SO e C (nrip) | 1c |  |  |
 | *Alopochen aegyptiaca* (Oca egiziana) |  |  |  |
 | – Africa O | 1c |  |  |
-| – Africa E e S |  |  | 1 |
+| – Africa E e S |  | 2c 2e |  |
 | *Tadorna tadorna* (Volpoca) |  |  |  |
-| – Europa NO |  | 2a |  |
-| – Mar Nero e Mediterraneo |  |  | 1 |
-| – Asia O e Mar Caspio/Iran e Iraq | 3c/(3e) |  |  |
+| – Europa NO (rip) |  | 2a |  |
+| – Mar Nero e Mediterraneo |  | 2e |  |
+| – Mar Caspio e Asia SO (nrip) | 3c |  |  |
 | *Tadorna ferruginea* (Casarca) |  |  |  |
 | – Africa NO | 1c |  |  |
-| – Mediterraneo E e Mar Nero/Africa NE |  | 1 |  |
-| – Westasien und Kaspisches Meer/Iran und Irak | 3c |  |  |
+| – Mediterraneo O e Mar Nero |  | 1 |  |
+| – Mar Caspio, Asia C e SO |  | 1 |  |
 | *Tadorna cana* (Casarca sudafricana) |  |  |  |
-| – Africa S | 3c/(3e) |  |  |
-| *Plectropterus gambensis gambensis* <br>(Oca dello sperone) |  |  |  |
-| – Africa O |  | 1 |  |
-| – Africa E (dal Sudan allo Zambia) |  |  | 1 |
+| – Africa S | 3c |  |  |
+| *Plectropterus gambensis gambensis* (Oca dello sperone) |  |  |  |
+| – Africa O |  | (1) |  |
+| – Africa E |  | 2c (2e) | 1 |
 | *Plectropterus gambensis niger* (Oca dello sperone) |  |  |  |
-| – Africa S |  | (1) |  |
-| *Sarkidiornis melanotos* (Oca dal bernoccolo) |  |  |  |
-| – Africa O | 3c |  |  |
-| – Africa S ed E |  | (2c/2e) |  |
+| – Africa S |  | 1 |  |
+| *Sarkidiornis melanotos* (Anatra dal bernoccolo) |  |  |  |
+| – Africa O |  | 1 |  |
+| – Africa S ed E |  | (2c) (2e) |  |
 | *Nettapus auritus* (Oca pigmea africana) |  |  |  |
 | – Africa O | 1c |  |  |
-| – Africa S ed E |  |  | 1 |
+| – Africa S ed E |  | 2f |  |
 | *Marmaronetta angustirostris* (Anatra marmorizzata) |  |  |  |
-| – Mediterraneo O/Mediterraneo O e Africa O | 1a/1b/1c |  |  |
-| – Mediterraneo E | 1a/1b/1c |  |  |
-| – Asia SO | 1a/1b/3c |  |  |
+| – Mediterraneo O (rip) | 1a 1c |  |  |
+| – Mediterraneo E | 1a 1c |  |  |
+| – Asia SO (nrip) | 1a 2 |  |  |
 | *Netta rufina* (Fistione turco) |  |  |  |
-| – Europa SO ed Europa centrale/Mediterraneo O |  | 1 |  |
-| – Mar Nero e Mediterraneo E | 3e |  |  |
-| – Asia O e centrale/Asia SO |  | (2c/2e) |  |
-| *Netta erythrophthalma brunnea* <br>(Fistione meridionale) |  |  |  |
-| – Africa S ed E | 3c |  |  |
+| – Europa O e C, Mediterraneo O |  | (1) |  |
+| – Mar Nero e Mediterraneo E (nrip) |  | (1) |  |
+| – Asia C e SO (nrip) |  | (2c) 2e |  |
+| *Netta erythrophthalma brunnea* (Fistione meridionale) |  |  |  |
+| – Africa S ed E | 3c 3e |  |  |
 | *Aythya ferina* (Moriglione) |  |  |  |
-| – Europa NE/Europa NO | 1b |  |  |
-| – Europa centrale e NE/Mar Nero e Mediterraneo | 1b[^14] |  |  |
-| – Siberia O/Asia SO | 1b |  |  |
+| – Europa NE e NO (nrip) | 1b |  |  |
+| – Europa C, Mar Nero e Mediterraneo (nrip) | 1b[^14] |  |  |
+| – Asia SO (nrip) | 1b |  |  |
 | *Aythya nyroca* (Moretta tabaccata) |  |  |  |
-| – Mediterraneo O/Africa N e O | 1a/1c |  |  |
-| – Europa E/Mediterraneo E e Africa saheliana | 1a |  |  |
-| – Asia O/Asia SO e Africa NE | 1a |  |  |
+| – Africa N e O (nrip) | 1a 1c |  |  |
+| – Europa E, Mediterraneo E e Mar Nero (rip) | 1a |  |  |
+| – Asia SO e Africa NE (nrip) | 1a (3e) |  |  |
 | *Aythya fuligula* (Moretta) |  |  |  |
-| – Europa NO (svern) |  | (2c) |  |
-| – Europa centrale, Mar Nero e Mediterraneo (svern) |  |  | 1 |
-| – Siberia O/Asia SO e Africa NE |  | 2c/(2e) |  |
+| – Europa NO (nrip) |  | 2c |  |
+| – Europa C, Mar Nero e Mediterraneo (nrip) |  |  | (1) |
+| – Asia SO e Africa NE (nrip) |  | 2g |  |
 | *Aythya marila marila* (Moretta grigia) |  |  |  |
-| – Europa N/Europa O |  |  | 1 |
-| – Siberia O/Mar Nero e Mar Caspio | (2c/2e) |  |  |
+| – Europa O (nrip) |  |  | 1 |
+| – Mar Nero e Mar Caspio |  | (2c) (2e) |  |
 | *Spatula querquedula* (Marzaiola) |  |  |  |
-| – Siberia O ed Europa/Africa O |  |  | 1 |
-| – Siberia O/Asia SO, Africa NE ed E |  | (2c/2e) |  |
-| *Spatula hottentota* (Anatra ottentotta) |  |  |  |
-| – Bacino del lago Ciad | 1c |  |  |
-| – Africa E (da sud allo Zambia N) |  | 1 |  |
-| – Africa S (da nord allo Zambia S) | 3c/3e |  |  |
+| – Africa O (nrip) |  | (2c) (2e) |  |
+| – Asia SO e Africa NE (nrip) |  | 2f |  |
+| *Spatula hottentota* (Anatra beccomacchiato) |  |  |  |
+| – Bacino del lago Ciad |  | 1c |  |
+| – Africa E |  | (3c) (3e) |  |
+| – Africa S |  | 3c 3e |  |
 | *Spatula clypeata* (Mestolone) |  |  |  |
-| – Europa NO ed Europa centrale (svern) |  | 1 |  |
-| – Siberia O, Europa NE ed E/Europa S e Africa O |  |  | 1 |
-| – Siberia O/Asia SO, Africa NE ed E |  | 2c |  |
+| – Europa NO e C (nrip) |  | 1 |  |
+| – Mar Nero, Mediterraneo e Africa O (nrip) |  | (2c) (2e) |  |
+| – Asia SO, Africa NE ed E (nrip) |  | (2c) (2e) |  |
 | *Mareca strepera strepera* (Canapiglia) |  |  |  |
-| – Europa NO |  |  | 1 |
-| – Europa NE/Mar Nero e Mediterraneo |  |  | 1 |
-| – Siberia O/Asia SO e Africa NE |  | (2c) |  |
+| – Europa NO (rip) |  |  | 1 |
+| – Europa C, Mar Nero e Mediterraneo (nrip) |  |  | (1) |
+| – Asia SO e Africa NE (nrip) |  | (2e) |  |
 | *Mareca penelope* (Fischione) |  |  |  |
-| – Siberia O ed Europa NE/Europa NO |  | 2c |  |
-| – Siberia O ed Europa NE/Mar Nero e Mediterraneo |  | 2c |  |
-| – Siberia O/Asia SO e Africa NE |  | 2c |  |
-| *Anas undulata undulata* (Anatra ondulata) |  |  |  |
-| – Africa S |  |  | (1) |
+| – Europa NO (nrip) |  |  | 1 |
+| – Mar Nero e Mediterraneo (nrip) |  | 2c |  |
+| – Asia SO e Africa NE (nrip) |  | 2e |  |
+| *Anas undulata* *undulata* (Anatra beccogiallo) |  |  |  |
+| – Africa S |  | 2c 2e |  |
 | *Anas platyrhynchos platyrhynchos* (Germano reale) |  |  |  |
-| – Europa NO |  |  | 1 |
-| – Europa N/Mediterraneo O |  | 2c |  |
-| – Europa E/Mar Nero e Mediterraneo E |  |  | 1 |
-| – Siberia O/Asia SO |  | 2c |  |
-| *Anas capensis* (Alzavola del capo) |  |  |  |
-| – Africa E (Rift Valley) | 1c |  |  |
+| – Europa NO (nrip) |  | 2c |  |
+| – Mediterraneo O (nrip) |  | 2c 2e |  |
+| – Mar Nero e Mediterraneo E (nrip) |  | 2g |  |
+| – Asia SO (nrip) |  | 2g |  |
+| *Anas capensis* (Alzavola del Capo) |  |  |  |
+| – Africa E | 1c |  |  |
 | – Bacino del lago Ciad | 1c |  |  |
-| – Africa S (a N di Angola e Zambia) | 3c |  |  |
-| *Anas erythrorhyncha* (Anatra beccorosso) |  |  |  |
-| – Africa S |  | (2c/2e) |  |
-| – Africa E |  |  | 1 |
+| – Africa S | 3c 3e |  |  |
+| *Anas erythrorhyncha* (Alzavola beccorosso) |  |  |  |
+| – Africa S |  | (2c) |  |
+| – Africa E |  | 2c (2e) |  |
 | – Madagascar | 2 |  |  |
 | *Anas acuta* (Codone) |  |  |  |
-| – Europa NO |  | 1 |  |
-| – Siberia O, Europa NE ed E/Europa S e Africa O |  | 2e |  |
-| – Siberia O/Asia SO e Africa E |  | 2c |  |
-| *Anas crecca crecca* (Alzavola) |  |  |  |
-| – Europa NO |  |  | 1 |
-| – Siberia O ed Europa NE/Mar Nero <br>e Mediterraneo |  |  | 1 |
-| – Siberia O/Asia SO e Africa NE |  | 2c |  |
-| Famiglia PODICIPEDIDAE (Svassi) |  |  |  |
+| – Europa NO (nrip) |  |  | 1 |
+| – Mar Nero, Mediterraneo e Africa O (nrip) |  |  | 1 |
+| – Asia SO, Africa E e NE (nrip) |  | 2c 2e |  |
+| *Anas crecca* *crecca* (Alzavola) |  |  |  |
+| – Europa NO (nrip) |  |  | 1 |
+| – Mar Nero e Mediterraneo (nrip) |  | 2c |  |
+| – Asia SO e Africa NE (nrip) |  | (2g) |  |
+| Famiglia PODICIPEDIDAE (svassi) |  |  |  |
 | *Tachybaptus ruficollis ruficollis* (Tuffetto) |  |  |  |
-| – Europa e Africa NO |  |  | 1 |
+| – Europa e Africa NO |  | 2c |  |
 | *Podiceps grisegena grisegena* (Svasso collorosso) |  |  |  |
-| – Europa NO (svern) | 3c |  |  |
-| – Mar Nero e Mediterraneo (svern) | 3c |  |  |
-| – Mar Caspio (svern) | 2 |  |  |
+| – Europa NO (nrip) | 3c |  |  |
+| – Mar Nero e Mediterraneo (nrip) | (3c) (3e) |  |  |
+| – Asia SO (nrip) | 2 |  |  |
 | *Podiceps cristatus cristatus* (Svasso maggiore) |  |  |  |
-| – Europa NO e O |  |  | 1 |
-| – Mar Nero e Mediterraneo (svern) |  |  | 1 |
-| – Mar Caspio e Asia SO (svern) | 3c/3e |  |  |
+| – Europa N e O (nrip) |  | 2c |  |
+| – Mar Nero e Mediterraneo (nrip) |  |  | 1 |
+| – Asia SO (nrip) |  | 1 |  |
 | *Podiceps cristatus infuscatus* (Svasso maggiore) |  |  |  |
-| – Africa E (dall’Etiopia al N dello Zambia) | 1c |  |  |
+| – Africa E | 1c |  |  |
 | – Africa S | 1c |  |  |
 | *Podiceps auritus auritus* (Svasso cornuto) |  |  |  |
-| – Europa NO (becco grande) | 1b/1c |  |  |
-| – Europa NE (becco piccolo) | 1b/2 |  |  |
-| – Mar Caspio e Asia S (svern) | 1b/1c |  |  |
+| – Europa NO becco grande | 1b 1c |  |  |
+| – Europa NE (becco piccolo) | 1b 3g |  |  |
+| – Asia SO e C (nrip) | 1b (3c) (3e) |  |  |
 | *Podiceps nigricollis nigricollis* (Svasso piccolo) |  |  |  |
-| – Europa/Europa S e O e Africa N |  | 2c |  |
-| – Asia O/Asia SO e S | 3c |  |  |
+| – Europa e Africa N |  | 2c |  |
+| – Asia SO e S (nrip) |  | (2g) |  |
 | *Podiceps nigricollis gurneyi* (Svasso piccolo) |  |  |  |
 | – Africa S | 2 |  |  |
-| Famiglia PHOENICOPTERIDAE (Fenicotteri) |  |  |  |
+| Famiglia PHOENICOPTERIDAE (fenicotteri) |  |  |  |
 | *Phoenicopterus roseus* (Fenicottero) |  |  |  |
-| – Africa O |  | 2a |  |
-| – Africa E | 3a/3c/(3e) |  |  |
-| – Africa S (fino al Madagascar) |  | 2a |  |
+| – Africa O |  | 2a 2c (2e) |  |
+| – Africa E |  | 2a 2c |  |
+| – Africa S |  | 2a 2e |  |
 | – Mediterraneo O |  | 2a |  |
 | – Mediterraneo E |  | 2a |  |
-| – Asia SO e S |  | 2a/2c/(2e) |  |
+| – Asia SO e S |  | 2a 2c 2e |  |
 | *Phoeniconaias minor* (Fenicottero minore) |  |  |  |
 | – Africa O | 3a |  |  |
 | – Africa E | 4 |  |  |
-| – Africa S (fino al Madagascar) | 4 |  |  |
-| Famiglia PHAETHONTIDAE (Fetonti) |  |  |  |
-| *Phaethon aetherus aethereus* (Fetonte beccorosso) |  |  |  |
+| – Africa S | 4 |  |  |
+| Famiglia PHAETHONTIDAE (fetonti) |  |  |  |
+| *Phaethon aethereus* *aethereus* (Fetonte) |  |  |  |
 | – Atlantico S | 1c |  |  |
 | *Phaethon aetherus indicus* (Fetonte beccorosso) |  |  |  |
 | – Golfo Persico, Golfo di Aden, Mar Rosso | 1c |  |  |
 | *Phaethon rubricauda rubricauda* (Fetonte codarossa) |  |  |  |
-| – Oceano Indiano |  | 1 |  |
+| – Oceano Indiano | 3f |  |  |
 | *Phaethon lepturus lepturus* (Fetonte codabianca) |  |  |  |
-| – Oceano Indiano O |  | 1 |  |
-| Famiglia RALLIDAE (Rallidi, folaga, gallinella d’acqua e simili) |  |  |  |
-| *Sarothrura elegans reichenovi* <br>(Schiribilla macchiefulve) |  |  |  |
-| – dall’Africa SO all’Africa centrale |  |  | (1) |
-| *Sarothrura elegans elegans* <br>(Schiribilla macchiefulve) |  |  |  |
-| – Africa NE, E e S |  |  | (1) |
+| – Oceano Indiano O | 3f |  |  |
+| Famiglia RALLIDAE (rallidi, folaghe, gallinelle d’acqua e simili) |  |  |  |
+| *Sarothrura elegans reichenovi* (Schiribilla macchiefulve) |  |  |  |
+| – dall’Africa SO all’Africa C |  | 2f |  |
+| *Sarothrura elegans* *elegans* (Codapiuma macchiecamoscio) |  |  |  |
+| – Africa E e S |  | 2f |  |
 | *Sarothrura boehmi* (Schiribilla pettostriato) |  |  |  |
-| – Africa centrale | 1c |  |  |
+| – Africa C | 1c |  |  |
 | *Sarothrura ayresi* (Schiribilla alibianche) |  |  |  |
-| – Etiopia | 1a/1b/1c |  |  |
-| – Africa S | 1a/1b/1c |  |  |
+| – Etiopia | 1a 1b 1c |  |  |
+| – Africa S | 1a 1b 1c |  |  |
 | *Rallus aquaticus aquaticus* (Porciglione) |  |  |  |
 | – Europa e Africa N |  |  | 1 |
-| *Rallus aquaticus korejewi* (Porciglione) |  |  |  |
-| – Siberia O/Asia SO |  |  | (1) |
+| *Rallus aquaticus korejewi* |  |  |  |
+| – Asia C (rip) |  | 2f |  |
 | *Rallus caerulescens* (Porciglione africano) |  |  |  |
-| – Africa S ed E |  |  | (1) |
-| *Crex egregia* (Schiribilla africana) |  |  |  |
-| – Africa subsahariana |  |  | (1) |
+| – Africa subsahariana |  | 2f |  |
+| *Crex egregia* (Re di quaglie africano) |  |  |  |
+| – Africa subsahariana |  | 2f |  |
 | *Crex crex* (Re di quaglie) |  |  |  |
-| – Europa e Asia O/Africa subsahariana |  |  | 1 |
+| – Europa, Asia O e C (rip) |  |  | 1 |
 | *Porzana porzana* (Voltolino) |  |  |  |
-| – Europa/Africa |  | 2c |  |
+| – Europa (rip) |  | 2f |  |
 | *Zapornia flavirostra* (Schiribilla nera africana) |  |  |  |
 | – Africa subsahariana |  |  | 1 |
 | *Zapornia parva* (Schiribilla) |  |  |  |
-| – Eurasia O/Africa |  | 2c |  |
+| – Eurasia O |  | 2c |  |
 | *Zapornia pusilla intermedia* (Schiribilla grigiata) |  |  |  |
 | – Europa (rip) | 1c |  |  |
 | *Amaurornis marginalis* (Schiribilla striata) |  |  |  |
@@ -1138,659 +1140,664 @@ Note
 | *Porphyrio alleni* (Pollo sultano di Allen) |  |  |  |
 | – Africa subsahariana |  | (2c) |  |
 | *Gallinula chloropus chloropus* (Gallinella d’acqua) |  |  |  |
-| – Europa e Africa N |  | 2c |  |
-| – Asia O e SO |  |  | 1 |
-| *Gallinula angulata* (Gallinella d’acqua minore) |  |  |  |
-| – Africa subsahariana | (3c/3e) |  | 1 |
+| – Europa e Africa N (rip) |  | 2c |  |
+| – Asia SO e S (nrip) |  |  | 1 |
+| *Paragallinula angulata* (Sciabica minore) |  |  |  |
+| – Africa subsahariana |  | (2c) (2e) |  |
 | *Fulica cristata* (Folaga crestata) |  |  |  |
-| – Africa subsahariana |  | 2c |  |
+| – Africa subsahariana |  | 2c 2e |  |
 | – Spagna e Marocco | 1c |  |  |
 | *Fulica atra atra* (Folaga) |  |  |  |
-| – Europa NO (svern) |  | 2c |  |
-| – Mar Nero e Mediterraneo (svern) |  | 2c/2e |  |
-| – Asia SO (svern) |  | 2c/2e |  |
-| Famiglia GRUIDAE (Gru) |  |  |  |
-| *Balearica regulorum regulorum* <br>(Gru coronata grigia) |  |  |  |
-| – Africa S (a N di Angola e Zimbabwe S) | 1b/1c |  |  |
-| *Balearica regulorum gibbericeps* <br>(Gru coronata grigia) |  |  |  |
-| – Africa E (dal Kenya al Mozambico) | 1b/2c |  |  |
+| – Europa NO (nrip) |  | 2c |  |
+| – Mar Nero e Mediterraneo (nrip) |  | 2c 2e |  |
+| – Mar Caspio e Asia SO (nrip) |  | 2c |  |
+| Famiglia GRUIDAE (gru) |  |  |  |
+| *Balearica regulorum regulorum* (Gru coronata) |  |  |  |
+| – Africa S | 1b 1c |  |  |
+| *Balearica regulorum gibbericeps* (Gru coronata grigia) |  |  |  |
+| – Africa E | 1b 2 |  |  |
 | *Balearica pavonina pavonina* (Gru pavonina) |  |  |  |
-| – Africa O (dal Senegal al Ciad) | 1b/1c |  |  |
+| – Africa O | 1b 1c |  |  |
 | *Balearica pavonina ceciliae* (Gru pavonina) |  |  |  |
-| – Africa E (dal Sudan all’Uganda) | 1b/3c |  |  |
+| – Africa E | 1b 3c (3e) |  |  |
 | *Leucogeranus leucogeranus* (Gru siberiana) |  |  |  |
-| – Iran (svern) | 1a/1b/1c |  |  |
+| – Occidente | 1a 1b 1c |  |  |
 | *Bugeranus carunculatus* (Gru caruncolata) |  |  |  |
-| – Africa centrale e S | 1b/1c |  |  |
-| *Anthropoides paradiseus* (Gru del Paradiso) |  |  |  |
-| – Estremità Africa S | 1b |  |  |
-| *Anthropoides virgo* (Gru damigella) |  |  |  |
-| – Mar Nero (Ucraina)/Africa NE | 1c |  |  |
-| – Kalmykia/Africa NE | 2 |  |  |
-| – Asia centrale O (rip) |  | 1 |  |
+| – Africa C e S | 1b 1c |  |  |
+| *Anthropoides paradiseus* (Gru del paradiso) |  |  |  |
+| – Sudafrica | 1b (3e) |  |  |
+| *Anthropoides virgo* (Damigella della Numidia) |  |  |  |
+| – Mar Nero (rip) | 1c |  |  |
+| – Turchia (rip) | 0 |  |  |
+| – Calmucchia (rip) | 2 |  |  |
+| – O dell’Asia C (rip) | (3g) |  |  |
 | *Grus grus grus* (Gru) |  |  |  |
-| – Europa NO/Penisola Iberica |  |  | 1 |
-| – Europa NO ed Europa centrale/Africa N |  |  | 1 |
-| – Europa E/Turchia, Medio Oriente e Africa NE |  |  | 1 |
-| – Siberia O/Asia S |  | (1) |  |
+| – Europa NO (rip) |  |  | 1 |
+| – Europa NE e C (rip) |  |  | 1 |
+| – Europa E (rip) |  |  | 1 |
+| – Siberia O (rip) | 3f |  |  |
 | *Grus grus archibaldi* (Gru) |  |  |  |
-| [tab]Turchia e Georgia (rip) | 1c |  |  |
-| Famiglia GAVIIDAE (Strolaghe) |  |  |  |
+| – Turchia e Georgia (rip) | 1c |  |  |
+| Famiglia GAVIIDAE (strolaghe) |  |  |  |
 | *Gavia stellata* (Strolaga minore) |  |  |  |
-| – Europa NO (svern) |  | 2e |  |
-| – Mar Caspio, Mar Nero e Mediterraneo E (svern) | 1c |  |  |
+| – Europa NO (nrip) |  |  | 1 |
+| – Mar Caspio, Mar Nero e Mediterraneo E (nrip) | 1c |  |  |
 | *Gavia arctica arctica* (Strolaga mezzana) |  |  |  |
-| – Europa N e Siberia O/Europa |  | 2c |  |
-| – Siberia centrale/Mar Caspio | 1c |  |  |
+| – Europa N e Siberia O (rip) |  | (2e) |  |
+| – Siberia C (rip) | 1c |  |  |
 | *Gavia immer* (Strolaga maggiore) |  |  |  |
-| – Europa (svern) | 1c |  |  |
+| – Atlantico NE (nrip) | 1c |  |  |
 | *Gavia adamsii* (Strolaga beccogiallo) |  |  |  |
-| – Europa N (svern) | 1c |  |  |
-| Famiglia SPHENISCIDAE (Pinguini) |  |  |  |
-| *Spheniscus demersus* (Pinguino africano; pinguino del Capo) |  |  |  |
-| – Africa S | 1b/3c |  |  |
-| Famiglia CICONIIDAE (Cigogne) |  |  |  |
-| *Leptoptilos crumenifer* (Marabù africano) |  |  |  |
-| – Africa subsahariana |  |  | 1 |
+| – Europa N (nrip) | 1c |  |  |
+| Famiglia SPHENISCIDAE (pinguini) |  |  |  |
+| *Spheniscus demersus* (Pinguino africano) |  |  |  |
+| – Africa S | 1b 3c |  |  |
+| Famiglia CICONIIDAE (cicogne e simili) |  |  |  |
+| *Leptoptilos crumenifer* (Marabù) |  |  |  |
+| – Africa subsahariana |  | (2e) |  |
 | *Mycteria ibis* (Tantalo africano) |  |  |  |
-| – Africa subsahariana (escluso il Madagascar) |  | 2e |  |
-| *Anastomus lamelligerus lamelligerus* (Anastomo africano) |  |  |  |
-| – Africa subsahariana |  | 2e |  |
+| – Africa subsahariana |  |  | 1 |
+| *Anastomus lamelligerus* *lamelligerus* (Anastomo africano) |  |  |  |
+| – Africa subsahariana |  | (2c) (2e) |  |
 | *Ciconia nigra* (Cicogna nera) |  |  |  |
 | – Africa S | 1c |  |  |
-| – Europa SO/Africa O | 1c |  |  |
-| – Europa centrale ed E/Africa subsahariana |  | 1 |  |
+| – Europa SO (rip) | 1c |  |  |
+| – Europa C ed E (rip) |  | 1 |  |
+| – Asia S (nrip) | 1c |  |  |
 | *Ciconia abdimii* (Cicogna di Abdim) |  |  |  |
-| – Africa subsahariana e Arabia SO |  | (2c/2e) |  |
+| – Africa subsahariana e Arabia SO |  | (2c) (2e) |  |
 | *Ciconia microscelis* (Cicogna collolanoso) |  |  |  |
-| – Africa subsahariana |  | (1) |  |
+| – Africa subsahariana | (3c) (3e) |  |  |
 | *Ciconia ciconia ciconia* (Cicogna bianca) |  |  |  |
-| – Africa S | 1c |  |  |
-| – Europa O e Africa NO/Africa subsahariana |  | 2b |  |
-| – Europa centrale ed E/Africa subsahariana |  |  | 1 |
-| – Asia O/Asia SO | 3c |  |  |
-| Famiglia THRESKIORNITHIDAE (Ibis, Spatole) |  |  |  |
+| – Africa S (rip) | 1c |  |  |
+| – Europa O e Africa NO (rip) |  | 2b |  |
+| – Europa C ed E, Siria e Israele (rip) |  |  | 1 |
+| – Asia O (rip) | 2 |  |  |
+| *Ciconia ciconia asiatica* (Cicogna bianca) |  |  |  |
+| – Asia C (rip) | 1c |  |  |
+| Famiglia THRESKIORNITHIDAE (ibis, spatole) |  |  |  |
 | *Platalea alba* (Spatola bianca) |  |  |  |
-| – Africa subsahariana | (3c/3e) |  |  |
+| – Africa subsahariana | 3e |  |  |
 | *Platalea leucorodia leucorodia* (Spatola) |  |  |  |
-| – Europa O/Mediterraneo O e Africa O | 2 |  |  |
-| – Europa centrale Mediterraneo centrale e Africa tropicale | 1c |  |  |
-| – Europa SE/Mediterraneo, Asia SO e Africa E | 1c |  |  |
-| – Asia O/Asia SO e S |  | 1 |  |
+| – Europa O (rip) | 2 |  |  |
+| – Europa C (rip) | 1c |  |  |
+| – Europa SE (rip) | 1c |  |  |
+| – Mar Caspio, Asia C e S (rip) | (3e) |  |  |
 | *Platalea leucorodia balsaci* (Spatola) |  |  |  |
-| – Africa costiera O (Mauritania) | 1c |  |  |
+| – Litorale dell’Africa O | 1c |  |  |
 | *Platalea leucorodia archeri* (Spatola) |  |  |  |
 | – Mar Rosso e Somalia | 1c |  |  |
 | *Threskiornis aethiopicus* (Ibis sacro) |  |  |  |
 | – Africa subsahariana |  |  | 1 |
 | – Iraq e Iran | 1c |  |  |
 | *Geronticus eremita* (Ibis eremita) |  |  |  |
-| – Marocco | 1a/1b/1c |  |  |
-| – Asia SO | 1a/1b/1c |  |  |
+| – Marocco | 1a 1b 1c |  |  |
+| – Asia SO (rip) | 0 1a 1b |  |  |
 | *Plegadis falcinellus* (Mignattaio) |  |  |  |
-| – Africa subsahariana (rip) | (3c/3e) |  |  |
-| – Mar Nero e Mediterraneo/Africa O |  | 1 |  |
-| – Asia SO/Africa E |  | 1 |  |
-| Famiglia ARDEIDAE (Aironi, tarabusi, nitticore) |  |  |  |
+| – Africa subsahariana | (3c) |  |  |
+| – Mar Nero e Mediterraneo (rip) |  |  | 1 |
+| – Mar Caspio e Asia C (rip) |  | 1 |  |
+| Famiglia ARDEIDAE (aironi, tarabusi e nitticore) |  |  |  |
 | *Botaurus stellaris stellaris* (Tarabuso) |  |  |  |
-| – Europa O, Africa NO (rip) | 1c |  |  |
-| – Europa centrale ed E/Mar Nero e Mediterraneo E (rip) |  |  | 1 |
-| – Asia SO (svern) |  | 1 |  |
+| – Europa O e Africa NO (rip) | 1c |  |  |
+| – Europa C ed E, Mar Nero e Mediterraneo E (rip) |  |  | 1 |
+| – Asia O e C (nrip) | 3f |  |  |
 | *Botaurus stellaris capensis* (Tarabuso) |  |  |  |
-| – Africa S | 1c |  |  |
+| – Africa australe | 1c |  |  |
 | *Ixobrychus minutus minutus* (Tarabusino) |  |  |  |
-| – Europa O, Africa NO/Africa subsahariana | 2 |  |  |
-| – Europa centrale ed E, Mar Nero <br>e Mediterraneo E/Africa sub sahariana |  |  | 1 |
-| – Asia O e SO/Africa sub sahariana |  | (1) |  |
+| – Europa O e Africa NO (rip) | 2 |  |  |
+| – Europa C ed E, Mar Nero e Mediterraneo E (rip) |  |  | 1 |
+| – Asia O e SO (rip) | 3f |  |  |
 | *Ixobrychus minutus payesii* (Tarabusino) |  |  |  |
-| – Africa subsahariana |  | (1) |  |
-| *Ixobrychus sturmii* (Tarabusino nano africano) |  |  |  |
-| – Africa subsahariana |  | (1) |  |
+| – Africa subsahariana | 3f |  |  |
+| *Ixobrychus sturmii* (Tarabusino nano) |  |  |  |
+| – Africa subsahariana | 3f |  |  |
 | *Nycticorax nycticorax nycticorax* (Nitticora) |  |  |  |
-| – Africa subsahariana e Madagascar |  |  | 1 |
-| – Europa O, Africa NO (rip) | 3c |  |  |
-| – Europa centrale ed E/Mar Nero e Mediterraneo E (rip) |  | 1 |  |
-| – Asia O/Asia SO/Africa NE |  | (1) |  |
-| *Ardeola ralloides ralloides* (Sgarza ciuffetto) |  |  |  |
-| – Europa SO, Africa NO (rip) | 1c |  |  |
-| – Europa centrale ed E, Mar Nero <br>e Mediterraneo E (rip) | 3c |  |  |
-| – Asia O e SO/Africa subsahariana |  | (1) |  |
-| *Ardeola ralloides paludivaga* (Sgarza ciuffetto) |  |  |  |
-| – Africa subsahariana e Madagascar |  |  | (1) |
-| *Ardeola idae* (Sgarza del Madagascar) |  |  |  |
-| – Madagascar e Aldabra/Africa centrale ed E | 1a/1b/1c |  |  |
-| *Ardeola rufiventris* (Sgarza rufiventre) |  |  |  |
-| – Africa centrale, E e S |  | (1) |  |
-| *Bubulcus ibis ibis* (Airone guardabuoi) |  |  |  |
-| – Africa S |  | 2c |  |
-| – Africa tropicale |  | (2c/2e) |  |
-| – Europa SO |  |  | 1 |
-| – Africa NO |  |  | 1 |
-| – Mediterraneo E e Asia SO |  | 1 |  |
-| *Ardea cinerea cinerea* (Airone cenerino) |  |  |  |
 | – Africa subsahariana |  |  | 1 |
-| – Europa N e O |  |  | 1 |
-| – Europa centrale ed E |  |  | 1 |
-| – Asia O e SO (rip) |  | (2c) |  |
+| – Europa O e Africa NO (rip) | 3c |  |  |
+| – Europa C ed E, Mar Nero e Mediterraneo E (rip) |  |  | 1 |
+| – Asia O (rip) | 3f |  |  |
+| *Ardeola ralloides ralloides* (Sgarza ciuffetto) |  |  |  |
+| – Europa SO e Africa NO (rip) | 1c |  |  |
+| – Europa C ed E, Mar Nero e Mediterraneo E (rip) | 3c |  |  |
+| – Asia SO (rip) | 3f |  |  |
+| *Ardeola ralloides paludivaga* (Sgarza ciuffetto) |  |  |  |
+| – Africa subsahariana |  |  | (1) |
+| *Ardeola idae* (Sgarza del Madagascar) |  |  |  |
+| – Madagascar e Aldabra (rip) | 1a 1b 1c |  |  |
+| *Ardeola rufiventris* (Sgarza panciarossa) |  |  |  |
+| – Africa C, E e S |  | (1) |  |
+| *Bubulcus ibis ibis* (Airone guardabuoi) |  |  |  |
+| – Africa S |  | 2e |  |
+| – Africa tropicale |  |  | 1 |
+| – Europa SO |  |  | 1 |
+| – Africa NO |  | 2e |  |
+| – Mediterraneo E e Asia SO (rip) |  | 1 |  |
+| *Ardea cinerea* *cinerea* (Airone cenerino) |  |  |  |
+| – Africa subsahariana |  |  | 1 |
+| – Europa O e Africa NO (rip) |  |  | 1 |
+| – Europa C ed E (rip) |  |  | 1 |
+| – Asia C e SO (rip) |  |  | 1 |
 | *Ardea melanocephala* (Airone testanera) |  |  |  |
-| – Africa subsahariana |  | 2c |  |
-| *Ardea purpurea purpurea* (Airone rosso) |  |  |  |
-| – Africa tropicale | (3c) |  |  |
-| – Europa O e Mediterraneo O/Africa O |  | 1 |  |
-| – Europa E, Mar Nero e Mediterraneo O/Africa subsahariana |  |  | 1 |
-| – Asia SO | (2) |  |  |
-| *Ardea alba alba* (Airone bianco maggiore) |  |  |  |
-| – Europa O, Europa centrale e SE/Mar Nero e Mediterraneo |  |  | 1 |
-| – Asia O/Asia SO | (2c) |  |  |
+| – Africa subsahariana |  |  | 1 |
+| *Ardea purpurea* *purpurea* (Airone rosso) |  |  |  |
+| – Africa subsahariana | (3e) |  |  |
+| – Europa O e Africa NO (rip) |  | 1 |  |
+| – Europa C ed E, Mar Nero e Mediterraneo E (rip) |  | 1 |  |
+| – Asia SO (rip) | (2) |  |  |
+| *Ardea alba* *alba* (Airone bianco) |  |  |  |
+| – Europa e Africa N (rip) |  |  | 1 |
+| – Mar Caspio e Asia SO (rip) | 3g |  |  |
 | *Ardea alba melanorhynchos* (Airone bianco maggiore) |  |  |  |
-| – Africa subsahariana e Madagascar |  | 2e |  |
-| *Ardea brachyrhyncha* (Airone bianco intermedio) |  |  |  |
-| – Africa subsahariana |  | 1 |  |
-| *Egretta ardesiaca* (Airone nero) |  |  |  |
-| – Africa subsahariana |  | (1) |  |
+| – Africa subsahariana |  |  | 1 |
+| *Ardea brachyrhyncha*(Airone bianco intermedio) |  |  |  |
+| – Africa subsahariana | (3e) |  |  |
+| *Egretta ardesiaca*(Garzetta ardesia) |  |  |  |
+| – Africa subsahariana | (3c) (3e) |  |  |
 | *Egretta vinaceigula* (Garzetta collobruno) |  |  |  |
-| – Africa centro-S | 1b/1c |  |  |
-| *Egretta garzetta garzetta* (Garzetta comune) |  |  |  |
-| – Africa subsahariana |  | 2c |  |
-| – Europa O, Africa NO |  |  | 1 |
-| – Europa centrale ed E, Mar Nero, Mediterraneo E |  | 1 |  |
-| – Asia O/Asia SO, Africa NE ed E | 3c |  |  |
+| – Africa C e S | 1b 1c |  |  |
+| *Egretta garzetta garzetta* (Garzetta) |  |  |  |
+| – Africa subsahariana |  | 2g |  |
+| – Europa O e Africa NO (rip) |  |  | 1 |
+| – Europa C ed E, Mar Nero e Mediterraneo E (rip) |  |  | 1 |
+| – Mar Caspio, Asia C e SO (rip) | 3f |  |  |
 | *Egretta gularis gularis* (Airone schistaceo) |  |  |  |
 | – Africa O | 2 |  |  |
 | *Egretta gularis schistacea* (Airone schistaceo) |  |  |  |
 | – Africa NE e Mar Rosso | 2 |  |  |
-| – Asia SO e Asia S | 2 |  |  |
+| – Asia SO e S | 2 |  |  |
 | *Egretta gularis dimorpha* (Airone schistaceo) |  |  |  |
-| – Africa costiera E | 2 |  |  |
-| Famiglia BALAENICIPITIDAE (Becco a scarpa) |  |  |  |
+| – Litorale dell’Africa E | 2 |  |  |
+| Famiglia BALAENICIPITIDAE (becco a scarpa) |  |  |  |
 | *Balaeniceps rex* (Becco a scarpa) |  |  |  |
-| – Africa centro-tropicale | 1b/1c |  |  |
-| Famiglia PELECANIDAE (Pellicani) |  |  |  |
-| *Pelecanus crispus*(Pellicano riccio) |  |  |  |
-| – Mar Nero e Mediterraneo (svern) | 1a/1c |  |  |
-| – Asia SO e Asia S (svern) | 1a/2 |  |  |
+| – Africa tropicale C | 1b 1c |  |  |
+| Famiglia PELECANIDAE (pellicani) |  |  |  |
+| *Pelecanus crispus* (Pellicano riccio) |  |  |  |
+| – Mar Nero e Mediterraneo E (nrip) | 1a 1c |  |  |
+| – Asia SO e S (nrip) | 1a 2 |  |  |
 | *Pelecanus rufescens* (Pellicano rossiccio) |  |  |  |
-| – Africa tropicale e Arabia SO |  | 1 |  |
-| *Pelecanus onocrotalus*(Pellicano comune) |  |  |  |
-| – Africa S | (3c/3e) |  |  |
+| – Africa subsahariana e Arabia SO | (3e) |  |  |
+| *Pelecanus onocrotalus* (Pellicano comune) |  |  |  |
+| – Africa S | 2 |  |  |
 | – Africa O |  | 1 |  |
-| – Africa E |  | 2e |  |
+| – Africa E |  | (2e) |  |
 | – Europa e Asia O (rip) | 1a |  |  |
-| Famiglia FREGATIDAE (Fregate) |  |  |  |
+| Famiglia FREGATIDAE (fregate) |  |  |  |
 | *Fregata ariel iredalei* (Fregata ariel) |  |  |  |
 | – Oceano Indiano O | 2 |  |  |
-| *Fregata minor aldabrensis* (Fregata minore) |  |  |  |
+| *Fregata minor aldabrensis* (Fregata maggiore) |  |  |  |
 | – Oceano Indiano O | 2 |  |  |
-| Famiglia SULIDAE (Sule) |  |  |  |
-| *Morus bassanus* (Sula settentrionale; sula bassana) |  |  |  |
+| Famiglia SULIDAE (sule) |  |  |  |
+| *Morus bassanus* (Sula) |  |  |  |
 | – Atlantico N |  |  | 1 |
 | *Morus capensis* (Sula del Capo) |  |  |  |
 | – Africa S | 1b |  |  |
 | *Sula dactylatra melanops* (Sula mascherata) |  |  |  |
-| – Oceano Indiano O | 3c |  |  |
-| Famiglia PHALACROCORACIDAE (Cormorani) |  |  |  |
+| – Oceano Indiano O | 3f |  |  |
+| Famiglia PHALACROCORACIDAE (cormorani) |  |  |  |
 | *Microcarbo coronatus* (Cormorano coronato) |  |  |  |
-| – Africa costiera SO | 1c |  |  |
-| *Microcarbo pygmaeus* (Marangone minore) |  |  |  |
+| – Litorale dell’Africa SO | 1c |  |  |
+| *Microcarbo pygmeus* (Marangone minore) |  |  |  |
 | – Mar Nero e Mediterraneo |  | 1 |  |
-| – Asia SO |  | 1 |  |
-| *Gulosus aristotelis desmarestii* <br>(Marangone dal ciuffo) |  |  |  |
-| – Mediterraneo O (Croazia, Mare Adriatico) (rip) | [tab]1c | [tab] | [tab] |
+| – Mar Caspio e Asia SO |  | (1) |  |
+| *Gulosus aristotelis desmarestii* (Marangone dal ciuffo) |  |  |  |
+| – Mar Nero e Mediterraneo E | 2 |  |  |
 | *Phalacrocorax carbo carbo* (Cormorano comune) |  |  |  |
-| – Europa NO |  |  | 1 |
+| – Europa NO |  | 2e |  |
 | *Phalacrocorax carbo sinensis* (Cormorano comune) |  |  |  |
-| – Europa N e Europa centrale |  |  | 1 |
+| – Europa N e C |  |  | 1 |
 | – Mar Nero e Mediterraneo |  |  | 1 |
-| – Asia O e SO |  |  | (1) |
+| – Mar Caspio e Asia SO (rip) |  |  | 1 |
 | *Phalacrocorax carbo lucidus* (Cormorano comune) |  |  |  |
-| – Africa costiera O |  | 1 |  |
-| – Africa centrale ed E |  |  | 1 |
-| – Africa costiera S | 2 |  |  |
+| – Litorale dell’Africa O |  | 1 |  |
+| – Africa C ed E |  |  | (1) |
+| – Africa S | 2 |  |  |
 | *Phalacrocorax capensis* (Cormorano del Capo) |  |  |  |
-| – Africa costeria S | 1b |  |  |
+| – Litorale dell’Africa S | 1b |  |  |
 | *Phalacrocorax nigrogularis* (Cormorano di Socotra) |  |  |  |
-| – Costa arabica | 1b |  |  |
-| – Golfo di Aden, Socotra, Mare Arabico | 1b |  |  |
-| *Phalacrocorax neglectus* <br>(Cormorano di riva africano) |  |  |  |
-| – Africa costiera SO | 1b/2 |  |  |
-| Famiglia BURHINIDAE (Occhioni) |  |  |  |
+| – Golfo Persico | 1b |  |  |
+| – Golfo di Aden, Socotra, Mare di Oman | 1b |  |  |
+| *Phalacrocorax neglectus* (Cormorano ripario) |  |  |  |
+| – Litorale dell’Africa SO | 1b 1c |  |  |
+| Famiglia BURHINIDAE (occhioni) |  |  |  |
 | *Burhinus senegalensis* (Occhione del Senegal) |  |  |  |
-| – Africa O |  | 1 |  |
-| – Africa NE ed E | (3c) |  |  |
-| Famiglia PLUVIANIDAE (Guardiano dei coccodrilli) |  |  |  |
+| – Africa O |  | (1) |  |
+| – Africa NE | (3c) |  |  |
+| Famiglia PLUVIANIDAE (guardiano dei coccodrilli) |  |  |  |
 | *Pluvianus aegyptius* (Guardiano dei coccodrilli) |  |  |  |
 | – Africa O |  | (1) |  |
 | – Africa E | 1c |  |  |
 | – Bacino inferiore del Congo | 1c |  |  |
-| Famiglia HAEMATOPODIDAE (Beccacce di mare) |  |  |  |
-| *Haematopus moquini* <br>(Beccaccia di mare nera africana) |  |  |  |
-| – Africa costiera S | 1c |  |  |
-| *Haematopus ostralegus ostralegus* <br>(Beccaccia di mare) |  |  |  |
-| – Europa/Europa S e O e Africa NO | 4 |  |  |
+| Famiglia HAEMATOPODIDAE (beccacce di mare) |  |  |  |
+| *Haematopus moquini* (Beccaccia di mare africana) |  |  |  |
+| – Litorale dell’Africa S | 1c |  |  |
+| *Haematopus ostralegus ostralegus* (Beccaccia di mare) |  |  |  |
+| – Europa N e O (rip) | 4 |  |  |
 | *Haematopus ostralegus longipes* (Beccaccia di mare) |  |  |  |
-| – Europa SE e Asia O/Asia SO/Asia S e Africa NE | 4/(3c) |  |  |
-| Famiglia RECURVIROSTRIDAE (Avocette, Cavaliere d’Italia) |  |  |  |
+| – Europa E, O e C (rip) | (3e) |  |  |
+| Famiglia RECURVIROSTRIDAE (avocetta, cavaliere d’Italia) |  |  |  |
 | *Recurvirostra avosetta* (Avocetta) |  |  |  |
 | – Africa S | 2 |  |  |
-| – Africa E |  | (1) |  |
-| – Europa O e Africa NO (rip) |  | 1 |  |
-| – Europa SE, Mar Nero e Turchia (rip) |  | 1 |  |
-| – Asia O e SO/Africa E | 2 |  |  |
-| *Himantopus himantopus himantopus* <br>(Cavaliere d’Italia) |  |  |  |
-| – Africa subsahariana (escluso S) |  | 2e |  |
-| – Africa S (*meridionalis*) | 2 |  |  |
-| – Europa SO e Africa NO/Africa O |  | 2e |  |
-| – Europa centrale e Mediterraneo E/Africa centrale, Africa N |  | 1 |  |
-| – Asia O, centrale e SO/Asia SO e Africa NE |  | (1) |  |
-| Famiglia CHARADRIIDAE (Pivieri, pavoncelle) |  |  |  |
+| – Africa E | 1c |  |  |
+| – Europa O (rip) |  | 2e |  |
+| – Mediterraneo ed Europa SE (rip) | 3c 3e |  |  |
+| – Mar Caspio e Asia SO (rip) | 2 |  |  |
+| *Himantopus himantopus himantopus* (Cavaliere d’Italia) |  |  |  |
+| – Africa tropicale |  |  | 1 |
+| – Africa S | 2 |  |  |
+| – Europa O e Africa NO (rip) |  | 2e |  |
+| – Europa C ed E, Mediterraneo E (rip) |  | 1 |  |
+| – Mar Caspio e Asia SO (rip) |  | 1 |  |
+| Famiglia CHARADRIIDAE (pivieri, pavoncelle) |  |  |  |
 | *Pluvialis squatarola squatarola* (Pivieressa) |  |  |  |
-| – Siberia O/Europa O e Africa O |  | 2e |  |
-| – Siberia E e centrale/Asia SO, Africa E e S | 3c |  |  |
+| – Europa O e Africa O (nrip) | 1b |  |  |
+| – Mediterraneo E, Asia SO, Africa E e S (nrip) | 1b 3e |  |  |
 | *Pluvialis apricaria apricaria* (Piviere dorato) |  |  |  |
-| – Gran Bretagna, Irlanda, Danimarca, Germania e Baltico (rip) |  |  | 1 |
+| – Gran Bretagna, Irlanda, Danimarca, Germania e Baltico (rip) |  | 2g |  |
 | *Pluvialis apricaria altifrons* (Piviere dorato) |  |  |  |
-| – Islanda e Faeroer/costa dell’Atlantico E |  |  | 1 |
-| – Europa N/Europa O e Africa NO |  |  | 1 |
-| – Siberia N/Mar Caspio e Asia Minore |  |  | 1 |
-| *Pluvialis fulva* (Piviere dorato del Pacifico) |  |  |  |
-| – Siberia centrale, Siberia N/Asia S e SO, Africa NE | 3c |  |  |
+| – Islanda e Isole Faroe (rip) |  | 2e |  |
+| – Europa N (rip) |  |  | 1 |
+| – Siberia O (rip) |  |  | 1 |
+| *Pluvialis fulva* (Piviere orientale) |  |  |  |
+| – Asia SO e S, Africa NE (nrip) | 3g |  |  |
 | *Eudromias morinellus* (Piviere tortolino) |  |  |  |
-| – Europa/Africa NO | 3c |  |  |
-| – Asia/Medio Oriente | (3c) |  |  |
+| – Europa (rip) | 3c |  |  |
+| – Asia (rip) | (3c) |  |  |
 | *Charadrius hiaticula hiaticula* (Corriere grosso) |  |  |  |
-| – Europa N/Europa e Africa N |  | 1 |  |
+| – Europa NO e Baltico (rip) |  | 1 |  |
 | *Charadrius hiaticula psammodromus* (Corriere grosso) |  |  |  |
-| – Canada, Groenlandia e Islanda/Africa O e S |  | (2c) |  |
+| – Africa O e S (nrip) |  | 2e |  |
 | *Charadrius hiaticula tundrae* (Corriere grosso) |  |  |  |
-| – Europa NE e Siberia/Asia SO, Africa E e S |  |  | 1 |
+| – Europa NE e Siberia (rip) |  |  | (1) |
 | *Charadrius dubius curonicus* (Corriere piccolo) |  |  |  |
-| – Europa e Africa NO/Africa O |  |  | 1 |
-| – Asia O e SO/Africa E |  |  | (1) |
+| – Europa O e C, Africa NO (rip) |  | (2c) |  |
+| – Europa E e Asia O (rip) |  |  | (1) |
 | *Charadrius pecuarius* (Corriere di Kittlitz) |  |  |  |
-| – Africa S ed E |  | (2c/2e) |  |
-| – Africa O |  | 1 |  |
-| *Charadrius tricollaris* (Corriere dei tre collari) |  |  |  |
-| – Africa S ed E |  | 1 |  |
+| – Africa O (rip) |  | 1 |  |
+| – Africa E, C e S |  | (2e) |  |
+| *Charadrius tricollaris* (Corriere dai tre collari) |  |  |  |
+| – Africa E e S | (3e) |  |  |
 | *Charadrius forbesi* (Corriere di Forbes) |  |  |  |
-| – Africa O e centrale | 2 |  |  |
-| *Charadrius marginatus hesperius* <br>(Corriere marginato) |  |  |  |
+| – Africa O e C | 2 |  |  |
+| *Charadrius marginatus hesperius* (Corriere marginato) |  |  |  |
 | – Africa O | 2 |  |  |
-| *Charadrius marginatus mechowi* <br>(Corriere marginato) |  |  |  |
-| – Africa interna E e centrale | 2 |  |  |
+| *Charadrius marginatus mechowi* (Corriere marginato) |  |  |  |
+| – Africa interna E e C | 2 |  |  |
 | *Charadrius alexandrinus alexandrinus* (Fratino) |  |  |  |
-| – Europa O e Mediterraneo O/Africa O | 3c |  |  |
-| – Mar Nero e Mediterraneo E/Sahel E | 3c |  |  |
-| – Asia centrale e SO/Asia SO e Africa NE |  |  | 1 |
-| *Charadrius pallidus pallidus* (Corriere delle sabbie) |  |  |  |
+| – Europa O e Mediterraneo O (rip) | 3g |  |  |
+| – Mar Nero e Mediterraneo E (rip) |  | 1 |  |
+| – Mar Caspio e Asia SO (rip) |  | (2e) |  |
+| *Charadrius pallidus pallidus* (Corriere bandacastana) |  |  |  |
 | – Africa S | 2 |  |  |
 | *Charadrius pallidus venustus* (Corriere delle sabbie) |  |  |  |
 | – Africa E | 1c |  |  |
-| *Charadrius mongolus pamirensis* <br>(Corriere della Mongolia) |  |  |  |
-| – Asia centrale, Asia O/Asia SO e Africa E |  |  | 1 |
-| *Charadrius leschenaultii leschenaultii* <br>(Corriere di Leschenault) |  |  |  |
-| – Asia centrale/Africa O e S | 3e |  |  |
-| *Charadrius leschenaultii columbinus* <br>(Corriere di Leschenault) |  |  |  |
-| – Turchia e Asia SO/Mediterraneo E e Mar Rosso | 1c |  |  |
-| *Charadrius leschenaultii scythicus* <br>(Corriere di Leschenault) |  |  |  |
-| – Mar Caspio e Asia SO/Arabia e Africa NE |  | (1) |  |
+| *Charadrius atrifons pamirensis* (Corriere tibetano) |  |  |  |
+| – Asia O e C (rip) |  |  | 1 |
+| *Charadrius leschenaultii leschenaultii* (Corriere di Leschenault) |  |  |  |
+| – Africa E e S (nrip) | 3e |  |  |
+| *Charadrius leschenaultii columbinus* (Corriere di Leschenault) |  |  |  |
+| – Turchia e Levante (rip) | 1c |  |  |
+| *Charadrius leschenaultii scythicus* (Corriere di Leschenault) |  |  |  |
+| – Mar Caspio (rip) | (3e) |  |  |
 | *Charadrius asiaticus* (Corriere asiatico) |  |  |  |
-| – Europa SE e Asia O/Africa E e centro-S | 3c |  |  |
+| – Mar Caspio (rip) | 2 |  |  |
 | *Vanellus vanellus* (Pavoncella) |  |  |  |
-| – Europa/Asia O/Europa, Africa N e Asia SO | 4 |  |  |
-| *Vanellus spinosus* (Pavoncella spinosa) |  |  |  |
-| – Mediterraneo E e Medio Oriente |  | 1 |  |
-| *Vanellus albiceps* (Pavoncella corona bianca) |  |  |  |
-| – Africa centrale e O | 3e |  |  |
-| *Vanellus lugubris* (Pavoncella lugubra) |  |  |  |
+| – Europa e Asia O (rip) | 4 |  |  |
+| *Vanellus spinosus* (Pavoncella armata) |  |  |  |
+| – Mediterraneo O e Asia SO |  | 1 |  |
+| *Vanellus albiceps* (Pavoncella testabianca) |  |  |  |
+| – Africa O e C | 3c (3e) |  |  |
+| *Vanellus lugubris* (Pavoncella dai bargigli) |  |  |  |
 | – Africa SO | 2 |  |  |
-| – Africa E e centrale |  | (1) |  |
+| – Africa C ed E | 3f |  |  |
 | *Vanellus melanopterus minor* (Pavoncella alinere) |  |  |  |
 | – Africa S | 1c |  |  |
 | *Vanellus coronatus coronatus* (Pavoncella coronata) |  |  |  |
 | – Africa E e S |  | (2c) |  |
-| – Africa centrale | (1c) |  |  |
-| – Africa SO |  | (1) |  |
-| *Vanellus senegallus senegallus* <br>(Pavoncella del Senegal) |  |  |  |
-| – Africa O | (3e) |  |  |
-| *Vanellus senegallus lateralis* <br>(Pavoncella del Senegal) |  |  |  |
-| – Africa E e SO | (3c) |  |  |
+| – Rift Albertino | (1c) |  |  |
+| – Africa SO | 3g |  |  |
+| *Vanellus senegallus senegallus* (Pavoncella del Senegal) |  |  |  |
+| – Africa O, N e C | (3e) |  |  |
+| *Vanellus senegallus lateralis* (Pavoncella del Senegal) |  |  |  |
+| – Africa E e SE |  | (1) |  |
 | *Vanellus superciliosus* (Pavoncella pettobruno) |  |  |  |
-| – Africa centrale e O | (1c) |  |  |
+| – Africa O, C ed E | (1c) |  |  |
 | *Vanellus gregarius* (Pavoncella gregaria) |  |  |  |
-| – Asia centrale/S, Asia SO, Africa NE | 1a/1b/2 |  |  |
+| – Mar Caspio (rip) | 1a 1b 1c |  |  |
 | *Vanellus leucurus* (Pavoncella codabianca) |  |  |  |
-| – Asia centrale e Asia SO/Africa NE, Asia SO e Asia S |  | 1 |  |
-| Famiglia SCOLOPACIDAE (Beccacce, beccaccini, piovanelli, falaropi e affini) |  |  |  |
+| – Asia C e SO (rip) |  | (1) |  |
+| Famiglia SCOLOPACIDAE (beccacce, beccaccini, piovanelli, falaropi e simili) |  |  |  |
 | *Numenius phaeopus phaeopus* (Chiurlo piccolo) |  |  |  |
-| – Europa N/Africa O |  |  | 1 |
-| – Siberia O/Africa S ed E |  |  | (1) |
+| – Europa NE (rip) |  |  | 1 |
+| – Siberia O (rip) |  | 2e |  |
 | *Numenius phaeopus islandicus* (Chiurlo piccolo) |  |  |  |
-| – Islanda, Faeroer e Scozia/Africa O |  |  | 1 |
+| – Islanda, Isole Faroe e Scozia (rip) |  | 2e |  |
 | *Numenius phaeopus alboaxillaris* (Chiurlo piccolo) |  |  |  |
-| – N-Mar Caspio/Africa E | 1c |  |  |
-| *Numenius phaeopus rogachevae*(Chiurlo piccolo) |  |  |  |
-| – Siberia centrale (rip) | [tab]2 | [tab] | [tab] |
+| – Mar Caspio N (rip) | 1c |  |  |
+| *Numenius phaeopus rogachevae* (Chiurlo piccolo) |  |  |  |
+| – Siberia C (rip) | 2 |  |  |
 | *Numenius tenuirostris* (Chiurlottello) |  |  |  |
-| – Siberia centrale/Mediterraneo e Asia SO | 1a/1b/1c |  |  |
+| – Siberia SO (rip) | 0 1a 1b |  |  |
 | *Numenius arquata arquata* (Chiurlo maggiore) |  |  |  |
-| – Europa/Europa, Africa N e O | 4 |  |  |
+| – Europa (rip) | 4 |  |  |
 | *Numenius arquata suschkini* (Chiurlo maggiore) |  |  |  |
-| – Europa SE e Asia SO (rip) | 1c |  |  |
+| – Mar Caspio N (rip) | 1c |  |  |
 | *Numenius arquata orientalis* (Chiurlo maggiore) |  |  |  |
-| – Siberia O/Asia SO, Africa E e S | 4 |  |  |
+| – Africa E e S (nrip) | 4 |  |  |
 | *Limosa lapponica lapponica* (Pittima minore) |  |  |  |
-| – Europa N/Europa O | 4 |  |  |
+| – Europa N (rip) | 4 |  |  |
 | *Limosa lapponica taymyrensis* (Pittima minore) |  |  |  |
-| – Siberia O/Africa O e SO | 4 |  |  |
-| – Siberia centrale/Asia S e SO e Africa E | 4 |  |  |
+| – Africa O e SO (nrip) | 4 |  |  |
+| *Limosa lapponica yamalensis* (Pittima minore) |  |  |  |
+| – Asia SO, O e S, Africa E (nrip) | 4 |  |  |
 | *Limosa limosa limosa* (Pittima reale) |  |  |  |
-| – Europa O/Africa NO e O | 3c/3e |  |  |
-| – Europa E/Africa N | 3c/3e |  |  |
-| – Asia centrale e O/Asia SO e Africa E | 3c |  |  |
+| – Europa O (rip) | 3c 3e |  |  |
+| – Europa E (rip) | 3c 3e |  |  |
+| – Asia O (rip) | 4 |  |  |
 | *Limosa limosa islandica* (Pittima reale) |  |  |  |
-| – Islanda/Europa O | 4 |  |  |
+| – Islanda (rip) | 4 |  |  |
 | *Arenaria interpres interpres* (Voltapietre) |  |  |  |
-| – Canada NE e Groenlandia/Europa O e Africa NO |  |  | 1 |
-| – Europa N/Africa O | 3c |  |  |
-| – Siberia O e centrale/Asia SO, Africa E e S |  | (2c) |  |
+| – Canada NE e Groenlandia (rip) | 4 |  |  |
+| – Europa N (rip) | 3g |  |  |
+| – Asia SO, Africa E e S (nrip) | 3c 3e |  |  |
 | *Calidris tenuirostris* (Piovanello beccosottile) |  |  |  |
-| – Siberia E/Asia SO e Asia meridionale O | 1a/1b/1c |  |  |
+| – Asia SO e S (nrip) | 1a 1b 1c |  |  |
 | *Calidris canutus canutus* (Piovanello maggiore) |  |  |  |
-| – Siberia N/Africa O e S | 4 |  |  |
+| – Siberia N e C (rip) | 4 |  |  |
 | *Calidris canutus islandica* (Piovanello maggiore) |  |  |  |
-| – Canada NE e Groenlandia/Europa O | 4 |  |  |
+| – Canada NE e Groenlandia (rip) | 4 |  |  |
 | *Calidris pugnax* (Combattente) |  |  |  |
-| – Europa N e Siberia O/Africa O |  | 2c |  |
-| – Siberia N/Asia SO, Africa E e S |  | (2c/2e) |  |
+| – Africa O (nrip) |  | 2c |  |
+| – Asia S e SO, Africa E e S (nrip) |  | (2c 2e) |  |
 | *Calidris falcinellus falcinellus* (Gambecchio frullino) |  |  |  |
-| – Europa N/Asia SO e Africa |  | 2c/2e |  |
+| – Europa N (rip) | 1b 3c 3e |  |  |
 | *Calidris ferruginea* (Piovanello) |  |  |  |
-| – Siberia O/Africa O | 4 |  |  |
-| – Siberia centrale/Asia SO, Africa E e S | 4 |  |  |
+| – Africa O (nrip) | 1b |  |  |
+| – Africa E e S (nrip) | 1b |  |  |
 | *Calidris temminckii* (Gambecchio nano) |  |  |  |
-| – Fennoscandia/Africa N e O | 3c/3e |  |  |
-| – Europa NE e Siberia O/Asia SO e Africa E |  | (2c/2e) |  |
+| – Fennoscandia (rip) | 3c 3e |  |  |
+| – Europa NE (rip) |  | (2c) (2e) |  |
 | *Calidris alba alba* (Piovanello tridattilo) |  |  |  |
-| – Europa dell’Atlantico E, Africa O e S (svern) |  |  | 1 |
-| – Asia SO, Africa E e S (svern) |  | (2e) |  |
+| – Atlantico E (nrip) |  | 2e |  |
+| – Asia SO, Africa E e S (nrip) |  | 2c 2e |  |
 | *Calidris alpina alpina* (Piovanello pancianera) |  |  |  |
-| – Europa NE e Siberia NO/Europa O e Africa NO |  |  | 1 |
+| – Europa NE e Siberia NO (rip) | 4 |  |  |
 | *Calidris alpina arctica* (Piovanello pancianera) |  |  |  |
-| – Groenlandia NE/Africa O | 3a |  |  |
+| – Groenlandia NE (rip) | 3a 3f |  |  |
 | *Calidris alpina schinzii* (Piovanello pancianera) |  |  |  |
-| – Islanda e Groenlandia/Africa NO e O |  |  | 1 |
-| – Gran Bretagna e Irlanda/Europa SO e Africa NO | 3e |  |  |
-| – Baltico/Europa SO e Africa NO | 1c |  |  |
+| – Islanda (rip) | 4 |  |  |
+| – Gran Bretagna e Irlanda (rip) | (3g) |  |  |
+| – Mar Baltico (rip) | 1c |  |  |
 | *Calidris alpina centralis* (Piovanello pancianera) |  |  |  |
-| – Siberia centrale/Asia SO e Africa NE |  |  | 1 |
+| – Asia SO e Africa NE (nrip) | 4 |  |  |
 | *Calidris maritima* (Piovanello violetto) |  |  |  |
+| – Canada NE e Groenlandia N (rip) | 2 |  |  |
 | – Europa N e Siberia O (rip) |  | 1 |  |
-| – Canada NE e Groenlandia N/Europa (rip) | 2 |  |  |
-| *Calidris minuta* (Gambecchio) |  |  |  |
-| – Europa N/ Europa S, Africa N e O |  | (2c/2e) |  |
-| – Siberia O/Asia SO, Africa E e S |  | (2c/2e) |  |
+| *Calidris minuta* (Gambecchio comune) |  |  |  |
+| – Europa e Africa O (nrip) |  | 2c 2e |  |
+| – Asia SO, Africa E e S (nrip) |  | (2c 2e) |  |
 | *Scolopax rusticola* (Beccaccia) |  |  |  |
-| – Europa/Europa S e O e Africa N |  | 2c |  |
-| – Siberia O/Asia SO (Mar Caspio) |  |  | (1) |
+| – Europa (rip) |  | 2c |  |
+| – Asia O (rip) |  | 2f |  |
 | *Gallinago stenura* (Beccaccino strenuo) |  |  |  |
-| – Siberia N/Asia S e Africa E |  |  | (1) |
+| – Siberia O (rip) |  | 2f |  |
 | *Gallinago media* (Croccolone) |  |  |  |
-| – Scandinavia/Africa centrale | 4 |  |  |
-| – Siberia O ed Europa NE/Africa SE | 4 |  |  |
+| – Scandinavia (rip) | 4 |  |  |
+| – Europa NE e Siberia O (rip) | 4 |  |  |
 | *Gallinago gallinago gallinago* (Beccaccino) |  |  |  |
-| – Europa/Europa S e O e Africa NO |  | 2c |  |
-| – Siberia O/Asia SO e Africa |  | (2c) |  |
+| – Europa (rip) |  | 2c |  |
+| – Siberia O (rip) |  | (2c) |  |
 | *Gallinago gallinago faeroeensis* (Beccaccino) |  |  |  |
-| – Islanda, Faeroer e Scozia N/Irlanda |  | 2c |  |
+| – Islanda, Isole Faroe e Scozia N (rip) |  | (2g) |  |
 | *Lymnocryptes minimus* (Frullino) |  |  |  |
-| – Europa N/Europa S e O e Africa O |  |  | 1 |
-| – Siberia O/Asia SO e Africa NE |  |  | 1 |
+| – Europa (rip) |  |  | 1 |
+| – Siberia O (rip) |  | (2c) |  |
 | *Phalaropus lobatus* (Falaropo beccosottile) |  |  |  |
-| – Eurasia NO (rip)/Mare Arabico |  |  | (1) |
+| – Eurasia NO (rip) |  | 2f |  |
 | *Phalaropus fulicarius* (Falaropo beccolargo) |  |  |  |
-| – Canada e Groenlandia/costa atlantica dell’Africa |  | 2c |  |
-| *Xenus cinereus* (Piro-piro terek) |  |  |  |
-| – Europa NE e Siberia O/Asia SO, Africa E e S |  |  | 1 |
+| – dal Canada alle Svalbard (rip) |  | 2c |  |
+| *Xenus cinereus* (Piro-piro del Terek) |  |  |  |
+| – Asia SO e Africa E (nrip) |  |  | (1) |
 | *Actitis hypoleucos* (Piro-piro piccolo) |  |  |  |
-| – Europa O e centrale/Africa O |  | 2c |  |
-| – Europa E e Siberia O/Africa centrale, E e S |  |  | (1) |
+| – Europa N, O e C (rip) |  | 2g |  |
+| – Europa E e Asia O (rip) |  |  | (1) |
 | *Tringa ochropus* (Piro-piro culbianco) |  |  |  |
-| – Europa N/Europa S e O, Africa O |  |  | 1 |
-| – Siberia O/Asia SO, Africa NE ed E |  |  | 1 |
+| – Europa (rip) |  |  | 1 |
+| – Asia O (rip) |  |  | 1 |
 | *Tringa erythropus* (Totano moro) |  |  |  |
-| – Europa N/Europa S, Africa N e O | 3c/3e |  |  |
-| – Siberia O/Asia SO, Africa NE ed E |  | 2c/2e |  |
+| – Europa (rip) | (3c) |  |  |
+| – Siberia O e C (rip) |  | 2c (2e) |  |
 | *Tringa nebularia* (Pantana) |  |  |  |
-| – Europa N/ Europa SO, Africa NO e O |  |  | 1 |
-| – Siberia O/Asia SO, Africa E e S |  | (2c) |  |
+| – Europa NO (rip) |  |  | 1 |
+| – Europa NE e Asia O (rip) |  | 2c |  |
 | *Tringa totanus totanus* (Pettegola) |  |  |  |
-| – Europa N (rip) |  | 2c |  |
-| – Europa centrale ed E (rip) |  | 2c/2e |  |
-| – Gran Bretagna e Irlanda/Gran Bretagna, Irlanda, Francia | 3c/3e |  |  |
+| – Europa N (rip) |  | 2g |  |
+| – Europa O, C ed E (rip) |  | 2c 2e |  |
+| – Gran Bretagna e Irlanda (rip) | 3c 3e |  |  |
 | *Tringa totanus robusta* (Pettegola) |  |  |  |
-| – Islanda e Faeroer/Europa O |  |  | 1 |
+| – Islanda e Isole Faroe (rip) |  |  | 1 |
 | *Tringa totanus ussuriensis* (Pettegola) |  |  |  |
-| – Asia O/Asia SO, Africa NE ed E |  | (2c) |  |
+| – Asia SO e Africa E (nrip) |  |  | 1 |
 | *Tringa glareola* (Piro-piro boschereccio) |  |  |  |
-| – Europa NO/Africa O |  |  | 1 |
-| – Europa NE e Siberia O/Africa E e S |  | 2c |  |
+| – Europa NO (rip) |  |  | (1) |
+| – Europa NE e Siberia O (rip) |  |  | (1) |
 | *Tringa stagnatilis* (Albastrello) |  |  |  |
-| – Europa E/Africa O e centrale | (3c) |  |  |
-| – Asia O/Asia SO, Africa E e S |  | (2c/2e) |  |
-| Famiglia DROMADIDAE (Dromas) |  |  |  |
+| – Europa SE e Asia O (rip) | (3e) |  |  |
+| – Europa C e NE (rip) |  | 2c |  |
+| Famiglia DROMADIDAE (droma) |  |  |  |
 | *Dromas ardeola* (Droma) |  |  |  |
-| – Oceano Indiano NO, Mar Rosso e Golfo |  | 1 |  |
-| Famiglia GLAREOLIDAE (Pernici di mare e corrioni) |  |  |  |
+| – Golfo, Mare Arabico e Mar Rosso (rip) | 3e |  |  |
+| Famiglia GLAREOLIDAE (pernici di mare, corrioni) |  |  |  |
 | *Glareola pratincola pratincola* (Pernice di mare) |  |  |  |
-| – Europa O e Africa NO/Africa O | 2 |  |  |
-| – Mar Nero e Mediterraneo E/zona E del Sahel | 2 |  |  |
-| – Asia SO/Asia SO e Africa NE | 3c |  |  |
+| – Mediterraneo O (rip) | 2 |  |  |
+| – Mar Nero e Mediterraneo E (rip) | 2 |  |  |
+| – Asia SO (rip) | 3c |  |  |
 | *Glareola nordmanni* (Pernice di mare orientale) |  |  |  |
-| – Europa SE e Asia O/Africa S | 4 |  |  |
+| – Europa E e Asia O (rip) | 4 |  |  |
 | *Glareola ocularis* (Pernice di mare del Madagascar) |  |  |  |
-| – Madagascar/Africa E | 1c |  |  |
-| *Glareola nuchalis nuchalis* <br>(Pernice di mare dal collare bianco) |  |  |  |
-| – Africa E e centrale |  | (1) |  |
-| *Glareola nuchalis liberiae* <br>(Pernice di mare dal collare bianco) |  |  |  |
-| – Africa O |  | (2c) |  |
-| *Glareola cinerea* (Pernice di mare cenerina) |  |  |  |
-| – Africa occidentale SE e Africa centrale | (2) |  |  |
-| Famiglia LARIDAE (Gabbiani, sterne, becchi a cesoie) |  |  |  |
+| – Madagascar (rip) | 1c |  |  |
+| *Glareola nuchalis nuchalis* (Pernice di mare dal collare) |  |  |  |
+| – Africa E e C |  | (1) |  |
+| *Glareola nuchalis liberiae* (Pernice di mare dal collare bianco) |  |  |  |
+| – Africa O |  | 2f |  |
+| *Glareola cinerea* (Pernice di mare grigia) |  |  |  |
+| – Africa SE, O e C | (2) |  |  |
+| Famiglia LARIDAE (gabbiani, sterne, becchi a cesoie) |  |  |  |
 | *Anous stolidus plumbeigularis* (Sterna stolida bruna) |  |  |  |
-| – Mar Rosso e Golfo di Aden |  |  | 1 |
+| – Mar Rosso e Golfo di Aden (rip) |  | 2f |  |
 | *Anous tenuirostris tenuirostris* (Sterna stolida minore) |  |  |  |
-| – dalle isole dell’Oceano Indiano all’Africa E |  |  | 1 |
-| *Rynchops flavirostris* (Becco a cesoie africano; becco a forbice africano) |  |  |  |
-| – Africa costiera O e Africa centrale | 1c |  |  |
+| – dalle isole dell’Oceano Indiano all’Africa E |  | 2f |  |
+| *Rynchops flavirostris* (Becco a forbice africano) |  |  |  |
+| – Africa O e C | 1c |  |  |
 | – Africa E e S | 1c |  |  |
 | *Hydrocoloeus minutus* (Gabbianello) |  |  |  |
-| – Europa centrale ed E/Europa SO <br>e Mediterraneo O | (3c/3e) |  |  |
-| – Asia O/Mediterraneo E, Mar Nero e Mar Caspio | (3c/3e) |  |  |
-| *Xema sabini sabini* (Xema; gabbiano di Sabine) |  |  |  |
-| – Canada e Groenlandia/Atlantico SE |  |  | (1) |
+| – Europa N, C ed E (rip) |  | (2c) |  |
+| – Russia dell’Europa E e Asia O (rip) |  | 2c |  |
+| *Xema sabini sabini* (Gabbiano di sabine) |  |  |  |
+| – Canada e Groenlandia (rip) |  | 2f |  |
 | *Rissa tridactyla tridactyla* (Gabbiano tridattilo) |  |  |  |
-| – Artico, dal Canada NE a Novaja Zemlja/ N <br>Atlantico | [tab]1b | [tab] | [tab] |
+| – Atlantico N (nrip) | [tab]1b |  |  |
 | *Larus genei* (Gabbiano roseo) |  |  |  |
-| – Africa O (rip) |  | 1 |  |
-| – Mar Nero e Mediterraneo (rip) |  | 2/(2e) |  |
-| – Asia O, SO e S (rip) |  | 2c/2e |  |
+| – Africa O | [tab]3a (3e) |  |  |
+| – Mar Nero e Mediterraneo (rip) |  | [tab]2a |  |
+| – Asia O, SO e S (rip) |  |  | [tab]1 |
 | *Larus ridibundus* (Gabbiano comune) |  |  |  |
-| – Europa O/Europa O, Mediterraneo O, Africa O |  | 2c |  |
-| – Europa E/Mar Nero e Mediterraneo E |  |  | 1 |
-| – Asia O/Asia SO e Africa NE |  |  | 1 |
+| – Europa O e C (rip) |  | [tab]2c |  |
+| – Europa E (rip) |  | [tab]2e |  |
+| – Asia SO, Africa E (nrip) |  |  | [tab]1 |
 | *Larus hartlaubii* (Gabbiano di Hartlaub) |  |  |  |
-| – Africa costiera SO | 3c/3e |  |  |
+| – Litorale dell’Africa SO | [tab]2 |  |  |
 | *Larus cirrocephalus poiocephalus* (Gabbiano testagrigia) |  |  |  |
-| – Africa O |  | (1) |  |
-| – Africa centrale ed E e S |  |  | (1) |
+| – Africa O | [tab](3e) |  |  |
+| – Africa C, E e S |  |  | [tab](1) |
 | *Larus ichthyaetus* (Gabbiano di Pallas) |  |  |  |
-| – Mar Nero e Mar Caspio/Asia SO |  | 2a |  |
+| – Mar Nero e Mar Caspio (rip) |  | [tab]2a 2e |  |
 | *Larus melanocephalus* (Gabbiano corallino) |  |  |  |
-| – Europa O, Mediterraneo e Africa NO |  | 2/2e |  |
+| – Europa O, Mediterraneo e Africa NO |  | [tab]2a |  |
 | *Larus hemprichii* (Gabbiano di Hemprich) |  |  |  |
-| – Mar Rosso, Golfo, Arabia e Africa E | 3c |  |  |
+| – Golfo, Mar Rosso, Mare Arabico e Africa NE | [tab]3e |  |  |
 | *Larus leucophthalmus* (Gabbiano occhibianchi) |  |  |  |
-| – Mar Rosso e coste limitrofe | 1a |  |  |
+| – Mar Rosso e Golfo di Aden | [tab]1a 3f |  |  |
 | *Larus audouinii* (Gabbiano corso) |  |  |  |
-| – Mediterranneo/coste N e O dell’Africa | 1a/3a |  |  |
+| – Mediterraneo (rip) | [tab]1a 1b 3a |  |  |
 | *Larus canus canus* (Gavina) |  |  |  |
-| – Europa NO e centrale/costa atlantica e Mediterraneo |  | 2c |  |
+| – Europa NO e C |  | [tab]2c 2e |  |
 | *Larus canus heinei* (Gavina) |  |  |  |
-| – Europa NE e Siberia O/Mar Nero e Mar Caspio |  | 2c/2e |  |
+| – Europa NE e Siberia O |  | [tab](2c) (2e) |  |
 | *Larus dominicanus vetula* (Zafferano meridionale) |  |  |  |
-| – Africa costiera S | (3c) |  |  |
-| – Africa costiera O | 1c |  |  |
+| – Litorale dell’Africa S |  | [tab]1 |  |
+| – Litorale dell’Africa O | [tab]1c |  |  |
 | *Larus fuscus fuscus* (Zafferano) |  |  |  |
-| – Europa NE/Mar Nero, Asia SO e Africa E | 3c |  |  |
+| – Fennoscandia E (rip) | [tab]3c 3e |  |  |
 | *Larus fuscus graellsii* (Zafferano) |  |  |  |
-| – Europa O/Mediterraneo e Africa O |  | 2e |  |
+| – Europa O (rip) |  | [tab]2e |  |
 | *Larus fuscus intermedius* (Zafferano) |  |  |  |
-| – Scandinavia S, Paesi Bassi, delta dell’Ebro, Spagna |  |  | 1 |
+| – Scandinavia (rip) |  |  | [tab]1 |
 | *Larus fuscus heuglini* (Zafferano) |  |  |  |
-| – Europa NE e Siberia O/Asia SO e Africa NE |  |  | (1) |
+| – Europa NE e Siberia O (rip) |  | [tab]2f |  |
 | *Larus fuscus barabensis* (Zafferano) |  |  |  |
-| – Siberia SO/Asia SO |  |  | 1 |
-| *Larus argentatus argentatus* <br>(Gabbiano reale nordico) |  |  |  |
-| – Europa N e NO |  | 2c/2e |  |
+| [tab]– Asia O (rip) |  | [tab]2f |  |
+| *Larus argentatus argentatus* (Gabbiano reale nordico) |  |  |  |
+| – Europa N e NO (rip) |  | [tab](2c) (2e) |  |
 | *Larus argentatus argenteus* (Gabbiano reale) |  |  |  |
-| – Islanda ed Europa O |  | 2c/2e |  |
-| *Larus armenicus* (Gabbiano di Armenia) |  |  |  |
-| – Armenia, Turchia E e Iran NO | 3a |  |  |
+| – Islanda ed Europa O (rip) |  | [tab](2c) (2e) |  |
+| *Larus armenicus* (Gabbiano reale d’Armenia) |  |  |  |
+| – Armenia, Turchia e Iran NO (rip) | [tab]3a |  |  |
 | *Larus michahellis* (Gabbiano reale) |  |  |  |
-| – Mediterraneo, Penisola Iberica e Marocco |  |  | 1 |
+| – Europa S e C, Africa N (rip) |  | [tab]2e |  |
 | *Larus cachinnans* (Gabbiano reale pontico) |  |  |  |
-| – Mar Nero e Asia O/Asia SO, Africa NE |  |  | 1 |
-| *Larus glaucoides glaucoides* (Gabbiano islandico) |  |  |  |
-| – Groenlandia/Islanda ed Europa NO |  |  | 1 |
+| – Europa C ed E, Asia O (rip) |  |  | 1 |
+| *Larus glaucoides glaucoides* (Gabbiano d’Islanda) |  |  |  |
+| – Groenlandia (rip) |  |  | 1 |
 | *Larus hyperboreus hyperboreus* (Gabbiano glauco) |  |  |  |
-| – Svalbard e Russia N (rip) |  | (1) |  |
+| – Svalbard e Russia N (rip) | (3g) |  |  |
 | *Larus hyperboreus leuceretes* (Gabbiano glauco) |  |  |  |
-| – Canada, Groenlandia e Irlanda (rip) |  |  | (1) |
+| – Canada, Groenlandia e Irlanda (rip) |  | (2c) |  |
 | *Larus marinus* (Mugnaiaccio) |  |  |  |
-| – Europa N e O |  | 2c |  |
+| – Atlantico NE |  | 2c 2e |  |
 | *Onychoprion fuscatus nubilosa* (Sterna scura) |  |  |  |
-| – Mar Rosso, Golfo di Aden, da E al Pacifico |  | 2a |  |
+| – Oceano Indiano |  | 2a 2f |  |
 | *Onychoprion anaethetus melanopterus* (Sterna dalle redini) |  |  |  |
 | – Africa O | 1c |  |  |
 | *Onychoprion anaethetus antarcticus* (Sterna dalle redini) |  |  |  |
-| – Mar Rosso, Africa E, Golfo Persico, dal Mare Arabico all’India O |  |  | 1 |
+| – Mar Rosso, Africa E, Golfo, Mare Arabico |  | 2f |  |
 | – Oceano Indiano O | 2 |  |  |
 | *Sternula albifrons albifrons* (Fraticello) |  |  |  |
-| – Europa N, Mediterraneo (rip) | 2 |  |  |
-| – Mediterraneo O/Africa O (rip) | 3b/3c |  |  |
-| – Mar Nero e Mediterraneo E (rip) | 3b/3c |  |  |
-| – Mar Caspio (rip) | 2 |  |  |
+| – Europa a N del Mediterraneo (rip) | 2 |  |  |
+| – Mediterraneo O (rip) | 2 |  |  |
+| – Europa E (rip) | 3b 3c |  |  |
+| – Mar Caspio e Asia SO (rip) | 2 |  |  |
 | *Sternula albifrons guineae* (Fraticello) |  |  |  |
 | – Africa O (rip) | 1c |  |  |
 | *Sternula saundersi* (Fraticello di Saunders) |  |  |  |
-| – Asia meridionale O, Mar Rosso, Golfo e Africa E | 2 |  |  |
-| *Sternula balaenarum* (Sterna di Damara) |  |  |  |
-| – Namibia e Sudafrica/costa atlantica fino al Ghana | 1c |  |  |
+| – Oceano Indiano NO, Mar Rosso e Golfo (rip) | 2 |  |  |
+| *Sternula balaenarum* (Sterna del Damara) |  |  |  |
+| – Africa SO (rip) | 1c |  |  |
 | *Gelochelidon nilotica nilotica* (Sterna zampenere) |  |  |  |
-| – Westeuropa/Westafrika |  | 1 |  |
-| – Schwarzes Meer und östliches Mittelmeer/<br>Ostafrika | 3c |  |  |
-| – West- und Zentralasien/Südwestasien | 2 |  |  |
+| – Europa O e Africa O (rip) |  | 1 |  |
+| – Mar Nero e Mediterraneo E (rip) | 2 |  |  |
+| – Asia SO (nrip) | 2 |  |  |
 | *Hydroprogne caspia* (Sterna maggiore) |  |  |  |
 | – Madagascar (rip) | 1c |  |  |
 | – Africa S (rip) | 1c |  |  |
-| – Africa O (rip) |  | 1 |  |
-| – Baltico (rip) | 1 |  |  |
+| – Africa O (rip) | 2 |  |  |
+| – Mar Baltico (rip) | 1c |  |  |
 | – Mar Nero (rip) | 1c |  |  |
-| – Mar Caspio (rip) |  | 1 |  |
+| – Mar Caspio e Asia SO (rip) | 3e |  |  |
 | *Chlidonias hybrida hybrida* (Mignattino piombato) |  |  |  |
-| – Europa O e Africa NO (rip) |  | 1 |  |
-| – Mar Nero e Mediterraneo E (rip) |  |  | (1) |
+| – Europa O e Africa NO (rip) | (3c) (3e) |  |  |
+| – Europa C ed E, Mediterraneo E (rip) |  |  | (1) |
 | – Mar Caspio (rip) |  | (1) |  |
-| *Chlidonias hybrida delalandii* <br>(Mignattino piombato) |  |  |  |
-| – Africa E (Kenya e Tanzania) | 2 |  |  |
-| – Africa S (da Malawi e Zambia al Sudafrica) | 1c |  |  |
+| Chlidonias hybrida delalandii |  |  |  |
+| – Africa E | 2 |  |  |
+| – Africa S | 1c |  |  |
 | *Chlidonias leucopterus* (Mignattino alibianche) |  |  |  |
-| – Europa E e Asia O/Africa |  | 2c |  |
-| *Chlidonias niger niger* (Mignattino) |  |  |  |
-| – Europa e Asia O/costa atlantica dell’Africa |  | 2c |  |
-| *Sterna dougallii dougallii* (Sterna del Dougall) |  |  |  |
+| – Europa E e Asia O (rip) |  | (2c) (2e) |  |
+| *Chlidonias niger niger* (Mignattino comune) |  |  |  |
+| – Europa e Asia O (rip) |  | 2c |  |
+| *Sterna dougallii dougallii* (Sterna di Dougall) |  |  |  |
 | – Africa S e Madagascar | 1c |  |  |
 | – Africa E | 2 |  |  |
 | – Europa (rip) | 1c |  |  |
-| *Sterna dougallii gracilis* (Sterna del Dougall) |  |  |  |
+| *Sterna dougallii gracilis* (Sterna di Dougall) |  |  |  |
 | – Seychelles e Mascarene | 1c |  |  |
-| – Mare Arabico N (Oman) | 1c |  |  |
+| – Oman | 1c |  |  |
 | *Sterna hirundo hirundo* (Sterna comune) |  |  |  |
 | – Europa S e O (rip) |  |  | 1 |
 | – Europa N ed E (rip) |  |  | 1 |
-| – Asia O (rip) |  |  | (1) |
+| – Asia O (rip) |  | (2c) 2e |  |
 | *Sterna repressa* (Sterna guancebianche) |  |  |  |
-| – Asia meridionale O, Mar Rosso, Golfo e Africa E |  |  | (1) |
+| – Oceano Indiano NO, Mar Rosso e Golfo (rip) |  | 2f |  |
 | *Sterna paradisaea* (Sterna codalunga) |  |  |  |
-| – Eurasia O (rip) |  |  | 1 |
+| – Atlantico (nrip) |  |  | 1 |
 | *Sterna vittata vittata* (Sterna antartica) |  |  |  |
-| – Isole Prince Edward, Marion, Crozet e Kerguelen/Sudafrica | 1c |  |  |
+| – Isole Prince Edward, Marion, Crozet e Kerguelen (rip) | 1c |  |  |
 | *Sterna vittata tristanensis* (Sterna antartica) |  |  |  |
-| – Isole Tristan da Cunha e Gough/Sudafrica | 1c |  |  |
+| – Isole Tristan da Cunha e Gough (rip) | 1c |  |  |
 | *Sterna vittata sanctipauli* (Sterna antartica) |  |  |  |
-| – Amsterdam e St Paul/Africa S | [tab]1c | [tab] | [tab] |
-| *Thalasseus bengalensis bengalensis* <br>(Sterna di Rüppell) |  |  |  |
-| – Golfo/Asia S |  |  | 1 |
-| – Mar Rosso/Africa E |  |  | (1) |
-| *Thalasseus bengalensis emigratus* <br>(Sterna di Rüppell) |  |  |  |
-| – Mediterraneo S/coste dell’Africa NO e O | 1c |  |  |
+| – Amsterdam e St Paul (rip) | 1c |  |  |
+| *Thalasseus bengalensis bengalensis* (Sterna di Rüppell) |  |  |  |
+| – Golfo e Mare Arabico |  | (2e) |  |
+| – Mar Rosso (rip) |  | 2f |  |
+| *Thalasseus bengalensis emigratus* (Sterna di Rüppell) |  |  |  |
+| – Mediterraneo S (rip) | 1c |  |  |
 | *Thalasseus sandvicensis sandvicensis* (Beccapesci) |  |  |  |
-| – Europa O/Africa O |  |  | 1 |
-| – Mar Nero e Mediterraneo (rip) |  | 2a |  |
-| – Asia O e centrale/Asia SO e S |  | 2c |  |
-| *Thalasseus maximus albidorsalis* (Sterna) |  |  |  |
-| – Africa O (rip) |  | 2/2e |  |
-| *Thalasseus bergii bergii* (Beccapesci di Berg) |  |  |  |
-| – Africa S (Angola–Mozambico) | 2 |  |  |
-| – Madagascar e Mozambico/Africa S | 1c |  |  |
-| *Thalasseus bergii velox* (Beccapesci di Berg) |  |  |  |
-| – Mar Rosso e Africa NE | 2 |  |  |
-| *Thalasseus bergii thalassinus* (Beccapesci di Berg) |  |  |  |
+| – Europa O (rip) |  |  | 1 |
+| – Mar Nero e Mediterraneo E (rip) |  | 2a |  |
+| – Mar Caspio (rip) | (3e) |  |  |
+| *Thalasseus maximus albidorsalis* (Sterna reale) |  |  |  |
+| – Africa O (rip) |  |  | 1 |
+| *Thalasseus bergii bergii* (Sterna di Bergius) |  |  |  |
+| – Africa S | 2 |  |  |
+| – Madagascar e Mozambico (rip) | 1c |  |  |
+| *Thalasseus bergii velox* (Sterna di Bergius) |  |  |  |
+| – Mar Rosso e Africa NE (rip) | 2 |  |  |
+| *Thalasseus bergii thalassinus* (Sterna di Bergius) |  |  |  |
 | – Africa E e Seychelles | 1c |  |  |
-| Famiglia STERCORARIIDAE (Stercorari) |  |  |  |
-| *Stercorarius longicaudus longicaudus* <br>(Labbo codalunga) |  |  |  |
-| – Europa N e Siberia O/Atlantico S | [tab] | [tab] | [tab]1 |
+| Famiglia STERCORARIIDAE (stercorari) |  |  |  |
+| *Stercorarius longicaudus longicaudus* (Labbo codalunga) |  |  |  |
+| – Europa N e Siberia O (rip) |  |  | 1 |
 | *Catharacta skua* (Stercorario maggiore) |  |  |  |
-| – Europa N/Atlantico N |  | 1 |  |
-| Famiglia ALCIDAE (Pulcinelle di mare, urie, gazze di mare e affini) |  |  |  |
+| – Europa N (rip) | 2 |  |  |
+| Famiglia ALCIDAE (pulcinelle di mare, urie, gazze di mare e simili) |  |  |  |
 | *Fratercula arctica* (Pulcinella di mare) |  |  |  |
-| – Atlantico E (rip) | 1b |  |  |
+| – Atlantico NE (rip) | 1b |  |  |
 | *Cepphus grylle grylle* (Uria nera) |  |  |  |
-| – Mar Baltico | ° | 1 |  |
+| – Baltico |  | 1 |  |
 | *Cepphus grylle mandtii* (Uria nera) |  |  |  |
 | – Artico canadese E e Groenlandia O (rip) |  |  | 1 |
-| – Groenlandia E a est del Mare di Laptev (rip) |  |  | (1) |
+| – Groenlandia E a E del Mare di Laptev (rip) |  | 2f |  |
 | *Cepphus grylle arcticus* (Uria nera) |  |  |  |
-| – America NE e Groenlandia S (rip) |  |  | (1) |
-| – Isole britanniche e Europa N |  |  | 1 |
+| – America NE e Groenlandia S (rip) |  | 2f |  |
+| – Isole britanniche ed Europa N |  |  | 1 |
 | *Cepphus grylle islandicus* (Uria nera) |  |  |  |
-| – Islanda | 3c |  |  |
+| – Islanda | (3c) (3e) |  |  |
 | *Cepphus grylle faeroeensis* (Uria nera) |  |  |  |
-| – Isole Faeroer |  | (1) |  |
+| – Isole Faroe | 2 |  |  |
 | *Alca torda torda* (Gazza marina) |  |  |  |
-| – Atlantico O[tab]Atlantique Ouest |  |  | 1 |
-| Atlantique Est |  |  | 1 |
+| – Atlantico O |  |  | 1 |
+| – Atlantico NE |  |  | 1 |
 | *Alca torda islandica* (Gazza marina) |  |  |  |
-| – Islanda, Faeroer, Gran Bretagna, Irlanda, Helgoland, Francia NO |  |  | (1) |
+| – Islanda, Isole Faroe, Gran Bretagna, Irlanda, Helgoland, Francia NO |  |  | (1) |
 | *Alle alle alle* (Gazza marina minore) |  |  |  |
-| – Atlantico O (rip) |  |  | (1) |
-| – Atlantico E (rip) |  |  | (1) |
-| [tab]*Alle alle polaris* (Gazza marina minore) |  |  |  |
-| – Franz Josef e Severnaya Zemlya (rip) |  |  | (1) |
-| *Uria lomvia lomvia* (Uria di Bruennich) |  |  |  |
+| – Atlantico O (rip) |  | 2f |  |
+| – Atlantico NE (rip) |  | 2f |  |
+| *Alle alle polaris* (Gazza marina minore) |  |  |  |
+| – Isole Francesco Giuseppe e Severnaja Zemlja (rip) |  | 2f |  |
+| *Uria lomvia lomvia* (Uria di Brünnich) |  |  |  |
 | – Atlantico O (rip) |  | 2c |  |
-| – Atlantico E (rip) |  | 2c |  |
-| *Uria aalge aalge* (Uria comune) |  |  |  |
-| – Atlantico E (rip) |  |  | 1 |
-| – Baltico (rip) |  | 1 |  |
-| *Uria aalge albionis* (Uria comune) |  |  |  |
-| – Irlanda, Gran Bretagna S, Francia, Penisola Iberica, Helgoland |  |  | 1 |
-| *Uria aalge hyperborea* (Uria comune) |  |  |  |
-| – Svalbard, dalla Norvegia N alla Nuova Zemlya |  | 2 |  |
+| – Atlantico NE (rip) |  | 2c |  |
+| *Uria aalge aalge* (Uria) |  |  |  |
+| – Atlantico NE (rip) |  |  | 1 |
+| – Mar Baltico (rip) |  | 1 |  |
+| *Uria aalge albionis* (Uria) |  |  |  |
+| – Irlanda, Gran Bretagna S, Francia, Penisola Iberica, Helgoland (rip) |  |  | 1 |
+| *Uria aalge hyperborea* (Uria) |  |  |  |
+| – Svalbard, dalla Norvegia N alla Novaja Zemlja (rip) |  | 2c |  |
 
-Campo d’applicazione il 20 marzo 2025
+Campo d’applicazione il 26 febbraio 2026
 
-| Stati partecipanti | Ratifica<br>Adesione (A)<br>Firmato senza riserva di ratificazione (F) |  | Entrata in vigore |  |
+| Stati partecipanti | Ratifica <br>Adesione (A)<br>Firmato senza riserva di ratificazione (F) |  | Entrata in vigore |  |
 |---|---|---|---|---|
 | Albania | 20 giugno | 2001 A | 1° settembre | 2001 |
 | Algeria | 4 luglio | 2006 A | 1° ottobre | 2006 |
@@ -1804,7 +1811,6 @@ Campo d’applicazione il 20 marzo 2025
 | Burkina Faso | 1° luglio | 2013 A | 1° ottobre | 2013 |
 | Burundi | 25 luglio | 2014 A | 1° ottobre | 2014 |
 | Camerun | 7 luglio | 2022 A | 1° ottobre | 2022 |
-| Ceca, Repubblica | 23 giugno | 2006 A | 1° settembre | 2006 |
 | Ciad | 1° agosto | 2011 A | 1° novembre | 2011 |
 | Cipro | 19 giugno | 2008 A | 1° settembre | 2008 |
 | Congo (Brazzaville) | 30 agosto | 1999 | 1° novembre | 1999 |
@@ -1859,7 +1865,7 @@ Campo d’applicazione il 20 marzo 2025
 | Isola di Man | 22 febbraio | 1999 | 1° novembre | 1999 |
 | Jersey | 22 febbraio | 1999 | 1° novembre | 1999 |
 | Sant’Elena e dipendenze <br> (Ascension e Tristan da Cunha) | 22 febbraio | 1999 | 1° novembre | 1999 |
-| Repubblica Ceca | 23 giugno | 2006 A | 1° settembre | 2006 |
+| Repubblica Ceca* | 23 giugno | 2006 A | 1° settembre | 2006 |
 | Rep. Centrafricana | 15 ottobre | 2018 A | 1° gennaio | 2019 |
 | Romania | 4 luglio | 2000 | 1° ottobre | 2000 |
 | Ruanda | 11 giugno | 2014 A | 1° settembre | 2014 |
@@ -1872,7 +1878,7 @@ Campo d’applicazione il 20 marzo 2025
 | Sudafrica | 1° gennaio | 2002 | 1° aprile | 2002 |
 | Sudan | 31 dicembre | 1996 F | 1° novembre | 1999 |
 | Svezia* | 5 ottobre | 1998 F | 1° novembre | 1999 |
-| Svizzera* | 15 ottobre | 1996 F | 1° novembre | 1999 |
+| Svizzera* | 15 ottobre | 1996 | 1° novembre | 1999 |
 | Tanzania | 31 agosto | 1999 | 1° novembre | 1999 |
 | Togo | 22 marzo | 1999 | 1° novembre | 1999 |
 | Tunisia | 26 aprile | 2005 A | 1° luglio | 2005 |
@@ -1883,7 +1889,15 @@ Campo d’applicazione il 20 marzo 2025
 | Unione europea (UE)* | 27 luglio | 2005 | 1° ottobre | 2005 |
 | Uzbekistan | 30 gennaio | 2004 A | 1° aprile | 2004 |
 | Zimbabwe | 8 marzo | 2012 A | 1° giugno | 2012 |
-| * Riserve e dichiarazioni.Le riserve e dichiarazioni non sono pubblicate nella RU, eccetto quelle della Svizzera. Il testo, in inglese, può essere consultato sul sito Internet del Depositario, ossia il Ministero degli Affari Esteri del Regno dei Paesi Bassi: https://treatydatabase.overheid.nl/en/Treaty/Details/007342 oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.<sup>a</sup> Con una riserva riguardante la Groenlandia. |  |  |  |  |
+| * Riserve e dichiarazioni. <br>Le riserve e dichiarazioni non sono pubblicate nella RU, eccetto quelle della Svizzera. Il testo, in inglese, può essere consultato sul sito Internet del Depositario, ossia il Ministero degli Affari Esteri del Regno dei Paesi Bassi: <br> https://treatydatabase.overheid.nl/en/Treaty/Details/007342 oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna. |  |  |  |  |
+
+Riserva
+
+Svizzera
+
+Mediante comunicazione del 2 dicembre 2025, la Svizzera ha informato il depositario di formulare la seguente riserva, conformemente all’articolo X paragrafo 6 dell’Accordo:
+
+La Svizzera intende con la presente formulare una riserva in merito agli emendamenti dell’allegato 3 alla tabella 1 dell’Accordo adottati durante la nona Conferenza delle Parti, tenutasi dall’11 al 14 novembre 2025 a Bonn, in Germania. La riserva della Svizzera verte sulla classificazione delle popolazioni di smergo maggiore (Mergus merganser merganser) dell’Europa nord-occidentale e centrale di cui all’allegato 3, tabella 1, colonna B, categoria 2e dell’Accordo. Di conseguenza, la Svizzera continuerà a considerare tale specie come figurante nella colonna C della tabella 1.
 
 [^1]: Senza riserva di ratifica.
 [^2]: RS 0.451.46
@@ -1893,9 +1907,9 @@ Campo d’applicazione il 20 marzo 2025
 [^6]: RS 0.455
 [^7]: RS 0.120
 [^8]: La carta non è pubblicata nella RU.
-[^9]: Per «utilizzo sostenibile» si intende l’utilizzo delle componenti della diversità biologica in modo e in misura tali che a lungo termine non causi il declino della biodiversità e che consenta quindi al suo potenziale di soddisfare le esigenze e le aspirazioni delle generazioni attuali e future.
-[^10]: La gestione adattativa dei prelievi corrisponde alla procedura periodica di attuazione delle disposizioni sulla caccia, basate su un sistema di controllo delle popolazioni e degli habitat, un controllo dei livelli di prelievo, un’analisi dei dati e la definizione di opzioni legislative.
-[^11]: Ai fini dell’attuazione del presente Acc. si applica la definizione di «zone umide» di cui all’art. 1.1 della Convenzione del 2 feb. 1971 sulle zone umide sulle zone umide d’importanza internazionale segnatamente come habitat degli uccelli acquatici e palustri (RS 0.451.45).
-[^12]: Nuovo tenore secondo le mod. adottate il 18.5.2012, in vigore dal 16.8.2012.
-[^13]: «Pesca» include anche l’acquacoltura e si riferisce sia ai pesci d’acqua dolce sia ai pesci marini, ai crostacei e ai molluschi (ad es. bivalvi, gasteropodi e cefalopodi).
-[^14]: Il 18 feb. 2019 la Svizzera ha presentato una riserva secondo l’art. X dell’Acc. poiché la procedura interna d’approvazione per questo emendamento, quale è stata adottata alla settima Conferenza delle Parti, non è stata conclusa.
+[^9]: Per «utilizzazione sostenibile» si intende l’utilizzo delle componenti della diversità biologica in modo e in misura tali da non comportare un declino a lungo termine della biodiversità, mantenendo così il suo potenziale di soddisfare le esigenze e le aspirazioni delle generazioni attuali e future.
+[^10]: La gestione adattativa dei prelievi è la procedura periodica di attuazione delle disposizioni sulla caccia, basate su un sistema di controllo delle popolazioni e degli habitat, un controllo dei livelli di prelievo, un’analisi dei dati e la definizione di opzioni legislative.
+[^11]: Ai fini dell’attuazione del presente Accordo si applica la definizione di «zone umide» di cui all’articolo 1.1 della Convenzione del 2 febbraio 1971 sulle zone umide d’importanza internazionale segnatamente come habitat degli uccelli acquatici e palustri (RS 0.451.45).
+[^12]: Nuovo tenore secondo le modifiche adottate il 18 maggio 2012, in vigore dal 16 agosto 2012.
+[^13]: «Pesca» include anche l’acquacoltura e si riferisce sia ai pesci marini sia ai pesci d’acqua dolce, ai crostacei e ai molluschi (p. es. bivalvi, gasteropodi e cefalopodi).
+[^14]: Il 18 febbraio 2019 la Svizzera ha formulato una riserva secondo l’articolo X dell’Accordo in attesa della conclusione delle procedure interne d’approvazione per questo emendamento accettato alla settima Conferenza delle Parti.
