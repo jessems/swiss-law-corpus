@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "766.1"
 title: "Verordnung über Schiffsführerausweise"
 lang: "de"
-version: "2025-04-01"
-source: "https://ar.clex.ch/api/de/texts_of_law/766.1/versions/1566/show_as_json"
+version: "2026-02-13"
+source: "https://ar.clex.ch/api/de/texts_of_law/766.1/versions/1616/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/35017"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über Schiffsführerausweise
 
 (Schiffsführerausweisverordnung; SFAV)
 
-vom 18.03.2025 (Stand 01.04.2025)
+vom 18.03.2025 (Stand 13.02.2026)
 
 Der Regierungsrat von Appenzell Ausserrhoden,
 
@@ -44,6 +44,11 @@ verordnet:
 
 <sup>1</sup> Die Gebühren für theoretische und praktische Prüfungen richten sich nach dem anwendbaren Tarif der Durchführungsstelle.
 
+<sup>2</sup> Für die Abnahme von Prüfungen durch das Strassenverkehrsamt werden folgende Gebühren erhoben: \*
+
+- a) Theorieprüfung
+- b) besondere Prüfungen, nach Aufwand
+
 ###### Art. 4 Gebühren für weitere Amtshandlungen
 
 <sup>1</sup> Für weitere Amtshandlungen im Zusammenhang mit der Erteilung oder dem Entzug von Schiffsführerausweisen werden Gebühren nach Massgabe des Gesetzes über die Verwaltungsrechtspflege[^4] erhoben.
@@ -55,12 +60,14 @@ Lf. Nr. / Abl. 1521 / 21.03.2025
 | Beschluss | Inkrafttreten | Element | Änderung | Lf. Nr. / Abl. |
 |---|---|---|---|---|
 | 18.03.2025 | 01.04.2025 | Erlass | Erstfassung | 1521 / 21.03.2025 |
+| 10.02.2026 | 13.02.2026 | Art. 3 Abs. 2 | eingefügt | 1538 / 13.02.2026 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Lf. Nr. / Abl. |
 |---|---|---|---|---|
 | Erlass | 18.03.2025 | 01.04.2025 | Erstfassung | 1521 / 21.03.2025 |
+| Art. 3 Abs. 2 | 10.02.2026 | 13.02.2026 | eingefügt | 1538 / 13.02.2026 |
 
 [^1]: BSG (SR 747.201)
 [^2]: bGS 233.2
