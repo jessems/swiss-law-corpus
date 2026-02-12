@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "406.150"
 title: "Regolamento sull'onere d'insegnamento dei docenti"
 lang: "it"
-version: "2025-12-01"
-source: "https://www.lexfind.ch/tolv/256428/it"
+version: "2026-02-13"
+source: "https://www.lexfind.ch/tolv/258981/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19753"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 406.150
 Regolamento
 sull'onere d'insegnamento dei docenti
-del 23 maggio 2018 (stato 5 dicembre 2025)
+del 23 maggio 2018 (stato 13 febbraio 2026)
 IL CONSIGLIO DI STATO
 DELLA REPUBBLICA E CANTONE TICINO
 vista la legge sull’ordinamento degli impiegati dello Stato e dei docenti del 15 marzo 1995 (LORD),
@@ -164,7 +164,7 @@ Docenti di istruzione religiosa
 Art. 8
 Per i docenti di istruzione religiosa fanno stato le disposizioni della convenzione
 sull’organizzazione dell’insegnamento religioso e sullo statuto dell’insegnante di religione del 20
-aprile 2017. Denominatori per le attività di non insegnamento o le attività particolari
+aprile 2017.
 Denominatori per le attività di non insegnamento o le attività particolari
 Art. 93
 Ai fini del saldo orario e del salario, nel contesto del rapporto di nomina o di incarico, le
@@ -464,8 +464,9 @@ Il presente regolamento è pubblicato nel Bollettino ufficiale delle leggi ed en
 il 1° agosto 2018.
 Pubblicato nel BU 2018, 183.
 
-4
+Cpv. modificato dal R 11.2.2026; in vigore dal 13.2.2026 - BU 2026, 46; precedente modifica: BU 2025,
+332.
 
 4
 
-Cpv. modificato dal R 3.12.2025; in vigore dal 5.12.2025 - BU 2025, 332.
+4
