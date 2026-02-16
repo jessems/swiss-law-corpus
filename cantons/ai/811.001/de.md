@@ -3,523 +3,254 @@ jurisdiction: "AI"
 number: "811.001"
 title: "Standeskommissionsbeschluss über die medizinischen Berufe"
 lang: "de"
-version: "2019-01-01"
-source: "https://www.lexfind.ch/tolv/244202/de"
+version: "2026-02-17"
+source: "https://ai.clex.ch/api/de/texts_of_law/811.001/versions/2431/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/926"
-format: "pdf"
+format: "lexwork"
 ---
 
-Kanton Appenzell Innerrhoden
-
 811.001
 
-Standeskommissionsbeschluss über die
-medizinischen Berufe
-vom 4. Dezember 2018 (Stand 1. Januar 2019)
+Standeskommissionsbeschluss über die medizinischen Berufe
+
+vom 04.12.2018 (Stand 17.02.2026)
+
 Die Standeskommission des Kantons Appenzell I.Rh.,
-gestützt auf Art. 14 Abs. 1 und 2 sowie Art. 16a des Gesundheitsgesetzes
-vom 26. April 1998,
+
+gestützt auf Art. 14 Abs. 1 und 2 sowie Art. 16a des Gesundheitsgesetzes vom 26. April 1998,
+
 beschliesst:
 
-I. Allgemeine Bestimmungen
-Art. 1
-1
+# I. Allgemeine Bestimmungen
 
-Geltungsbereich
+###### Art. 1 Geltungsbereich
 
-Dieser Beschluss regelt:
+<sup>1</sup> Dieser Beschluss regelt:
 
-a)
-b)
-c)
+- a) die Ausübung der medizinischen Berufe in eigener fachlicher Verantwortung;
+- b) die Ersatzabgabe bei einer Befreiung vom Notfalldienst;
+- c) die Übertragung von Befugnissen auf die Kantonsärztin oder den Kantonsarzt, die Kantonstierärztin oder den Kantonstierarzt und die Kantonsapothekerin oder den Kantonsapotheker.
 
-Art. 2
+###### Art. 2 Berufsausübung in eigener fachlicher Verantwortung
 
-die Ausübung der medizinischen Berufe in eigener fachlicher Verantwortung;
-die Ersatzabgabe bei einer Befreiung vom Notfalldienst;
-die Übertragung von Befugnissen auf die Kantonsärztin oder den
-Kantonsarzt, die Kantonstierärztin oder den Kantonstierarzt und die
-Kantonsapothekerin oder den Kantonsapotheker.
-Berufsausübung in eigener fachlicher Verantwortung
+<sup>1</sup> Als Medizinalperson in eigener fachlicher Verantwortung tätig sein darf, wer die Berufsausübungsbewilligung des Kantons besitzt.
 
-Als Medizinalperson in eigener fachlicher Verantwortung tätig sein darf,
-wer die Berufsausübungsbewilligung des Kantons besitzt.
-1
+###### Art. 3 Bewilligungsvoraussetzungen
 
-Art. 3
+<sup>1</sup> Für die Erteilung der Berufsausübungsbewilligung sind die Voraussetzungen der Bundesgesetzgebung über die universitären Medizinalberufe massgebend.
 
-Bewilligungsvoraussetzungen
+<sup>2</sup> Zusätzlich muss der Nachweis der für die Ausübung des Berufes notwendigen Infrastruktur, wie Räumlichkeiten, Einrichtungen und Apparate gemäss den Richtlinien der anerkannten Berufsverbände, erbracht werden.
 
-Für die Erteilung der Berufsausübungsbewilligung sind die Voraussetzungen der Bundesgesetzgebung über die universitären Medizinalberufe
-massgebend.
-1
+###### Art. 4 Sprachkenntnisse
 
-Zusätzlich muss der Nachweis der für die Ausübung des Berufes notwendigen Infrastruktur, wie Räumlichkeiten, Einrichtungen und Apparate gemäss
-den Richtlinien der anerkannten Berufsverbände, erbracht werden.
-2
+<sup>1</sup> Die gesuchstellende Person hat, sofern die Aus- und Weiterbildung nicht mehrheitlich in der deutschen Sprache erfolgt sind, ein international anerkanntes Sprachdiplom in Deutsch der Niveaustufe B2 gemäss dem gemeinsamen europäischen Referenzrahmen für Sprachen nachzuweisen.
 
-1
-* vgl. Änderungstabelle am Schluss des Erlasses
+###### Art. 5 Anstellung von Mitarbeitenden
 
-811.001
-Art. 4
+<sup>1</sup> Bewilligungsinhaberinnen und Bewilligungsinhaber dürfen keine Gesundheitsfachpersonen, die eine der Bewilligungspflicht unterstellte Tätigkeit ausüben, anstellen:
 
-Kanton Appenzell Innerrhoden
-Sprachkenntnisse
+- a) welche die bundesrechtlichen und kantonalen Bewilligungsvoraussetzungen zur Berufsausübung in eigener fachlicher Verantwortung nicht erfüllen;
+- b) denen die Berufsausübungsbewilligung in einem Kanton oder in einem anderen Land entzogen wurde;
+- c) denen gegenüber ein Berufsausübungsverbot ausgesprochen wurde.
 
-Die gesuchstellende Person hat, sofern die Aus- und Weiterbildung nicht
-mehrheitlich in der deutschen Sprache erfolgt sind, ein international anerkanntes Sprachdiplom in Deutsch der Niveaustufe B2 gemäss dem gemeinsamen europäischen Referenzrahmen für Sprachen nachzuweisen.
-1
+<sup>2</sup> Ausgenommen sind Anstellungen für die Dauer der Erlangung eines eidgenössischen oder gesamtschweizerisch anerkannten Diploms, eines eidgenössischen Weiterbildungstitels oder der eidgenössischen Anerkennung des ausländischen Diploms oder Weiterbildungstitels.
 
-Art. 5
+###### Art. 6 Berufsausübung unter fachlicher Verantwortung
 
-Anstellung von Mitarbeitenden
+<sup>1</sup> Medizinalpersonen ohne Berufsausübungsbewilligung dürfen bewilligungspflichtige Tätigkeiten ausüben, wenn die Verantwortung für ihre Tätigkeit wahrgenommen wird:
 
-Bewilligungsinhaberinnen und Bewilligungsinhaber dürfen keine Gesundheitsfachpersonen, die eine der Bewilligungspflicht unterstellte Tätigkeit ausüben, anstellen:
-1
+- a) bei Human-Ärztinnen und Human-Ärzten von einer Person, die über einen Facharzttitel in dem Fachgebiet verfügt, in dem sie die Verantwortung für die Tätigkeit für eine Ärztin oder einen Arzt übernimmt.
+- b) bei den übrigen Medizinalpersonen von einer Person des gleichen Berufs.
 
-a)
-b)
-c)
+<sup>2</sup> Die die Verantwortung wahrnehmende Person muss über die Berufsausübungsbewilligung des Kantons verfügen. Die Verantwortungsübernahme muss vor Tätigkeitsbeginn schriftlich festgehalten werden.
 
-welche die bundesrechtlichen und kantonalen Bewilligungsvoraussetzungen zur Berufsausübung in eigener fachlicher Verantwortung
-nicht erfüllen;
-denen die Berufsausübungsbewilligung in einem Kanton oder in einem anderen Land entzogen wurde;
-denen gegenüber ein Berufsausübungsverbot ausgesprochen wurde.
+<sup>3</sup> Art. 5 dieses Erlasses ist sinngemäss anwendbar, auch wenn kein Arbeitsverhältnis zwischen der unterstellten Person und der die Verantwortung wahrnehmenden Person besteht. Die Verantwortung wahrnehmende Person ist für die Einhaltung dieser Voraussetzungen verantwortlich.
 
-Ausgenommen sind Anstellungen für die Dauer der Erlangung eines eidgenössischen oder gesamtschweizerisch anerkannten Diploms, eines eidgenössischen Weiterbildungstitels oder der eidgenössischen Anerkennung des
-ausländischen Diploms oder Weiterbildungstitels.
-2
+###### Art. 7 Besondere Berufspflicht fachverantwortlicher Personen
 
-Art. 6
+<sup>1</sup> Wer die Verantwortung für die Tätigkeit von anderen Personen übernimmt, hat dafür zu sorgen, dass die unterstellten Personen ihren Beruf sorgfältig und gewissenhaft ausüben, sich an die Grenzen ihrer Kompetenzen halten, die ihnen übertragenen Tätigkeiten beherrschen und die beruflichen Kenntnisse, Fähigkeiten und Fertigkeiten durch ihrem Tätigkeitsgebiet entsprechende Fortbildung vertiefen, erweitern und verbessern.
 
-Berufsausübung unter fachlicher Verantwortung
+<sup>2</sup> Es dürfen nur Verrichtungen übertragen werden, zu deren Beaufsichtigung die übertragende Person befähigt ist und die nicht durch sie persönlich verrichtet werden müssen.
 
-Medizinalpersonen ohne Berufsausübungsbewilligung dürfen bewilligungspflichtige Tätigkeiten ausüben, wenn die Verantwortung für ihre Tätigkeit
-wahrgenommen wird:
-1
+<sup>3</sup> Die verantwortliche Medizinalperson oder ihre Stellvertretung hat in der Regel während der Öffnungszeiten des Betriebes oder der Praxis anwesend zu sein und muss auch bei ihrer Abwesenheit eine genügende Aufsicht sicherstellen.
 
-a)
-b)
+###### Art. 8 Ankündigung
 
-bei Human-Ärztinnen und Human-Ärzten von einer Person, die über
-einen Facharzttitel in dem Fachgebiet verfügt, in dem sie die Verantwortung für die Tätigkeit für eine Ärztin oder einen Arzt übernimmt.
-bei den übrigen Medizinalpersonen von einer Person des gleichen
-Berufs.
+<sup>1</sup> Bei der Ankündigung der Leistungserbringung durch Medizinalpersonen dürfen keine Heilversprechen abgegeben werden.
 
-Die die Verantwortung wahrnehmende Person muss über die Berufsausübungsbewilligung des Kantons verfügen. Die Verantwortungsübernahme
-muss vor Tätigkeitsbeginn schriftlich festgehalten werden.
-2
+<sup>2</sup> Es dürfen nur die vom Bundesrecht anerkannten Berufsbezeichnungen und Titel verwendet werden.
 
-Art. 5 dieses Erlasses ist sinngemäss anwendbar, auch wenn kein Arbeitsverhältnis zwischen der unterstellten Person und der die Verantwortung
-wahrnehmenden Person besteht. Die Verantwortung wahrnehmende Person
-ist für die Einhaltung dieser Voraussetzungen verantwortlich.
-3
+###### Art. 9 Patientendokumentation
 
-2
+<sup>1</sup> Von jeder Patientin und jedem Patienten ist eine laufend nachzuführende Dokumentation anzulegen. Daraus muss unmittelbar ersichtlich sein, welche Person einen Eintrag vorgenommen oder veranlasst hat.
 
-Kanton Appenzell Innerrhoden
-Art. 7
+<sup>2</sup> Die Patientendokumentation kann schriftlich oder elektronisch geführt werden. Sie gibt insbesondere Auskunft über Untersuchungen, Diagnose, Therapie, Pflege und Behandlungsmassnahmen.
 
-811.001
+<sup>3</sup> Die Dokumentation ist während mindestens 10 Jahren nach Abschluss der letzten Behandlung aufzubewahren.
 
-Besondere Berufspflicht fachverantwortlicher Personen
+<sup>4</sup> Die Bewilligungsinhaberin oder der Bewilligungsinhaber sorgt dafür, dass die Dokumentation auch nach ihrem oder seinem Tod oder nach der Aufgabe des Berufs oder Betriebs für die Patientinnen und Patienten unter Wahrung des Berufsgeheimnisses zugänglich bleibt.
 
-Wer die Verantwortung für die Tätigkeit von anderen Personen übernimmt,
-hat dafür zu sorgen, dass die unterstellten Personen ihren Beruf sorgfältig
-und gewissenhaft ausüben, sich an die Grenzen ihrer Kompetenzen halten,
-die ihnen übertragenen Tätigkeiten beherrschen und die beruflichen Kenntnisse, Fähigkeiten und Fertigkeiten durch ihrem Tätigkeitsgebiet entsprechende Fortbildung vertiefen, erweitern und verbessern.
-1
+<sup>5</sup> Stirbt eine Bewilligungsinhaberin oder ein Bewilligungsinhaber oder wird ein Betrieb geschlossen, kann die Dokumentation dem Gesundheits- und Sozialdepartment gegen eine Gebühr zur Aufbewahrung übergeben werden. Die Gebühr ist vom Nachlass der verstorbenen Person oder vom Betrieb zu tragen.
 
-Es dürfen nur Verrichtungen übertragen werden, zu deren Beaufsichtigung
-die übertragende Person befähigt ist und die nicht durch sie persönlich verrichtet werden müssen.
-2
+###### Art. 10 Pflichten gegenüber der Aufsichtsbehörde
 
-Die verantwortliche Medizinalperson oder ihre Stellvertretung hat in der Regel während der Öffnungszeiten des Betriebes oder der Praxis anwesend zu
-sein und muss auch bei ihrer Abwesenheit eine genügende Aufsicht sicherstellen.
-3
+<sup>1</sup> Bewilligungsinhaberinnen und Bewilligungsinhaber sowie ihre Hilfspersonen haben dem Departement und den von ihm beauftragten Dritten jederzeit zwecks Durchführung von Kontrollen den Zugang zu den Räumlichkeiten, Einrichtungen und Aufzeichnungen zu gewähren sowie die notwendigen Auskünfte zu erteilen.
 
-Art. 8
+###### Art. 11 Amtliche Verrichtungen
 
-Ankündigung
+<sup>1</sup> Medizinalpersonen, die über eine Berufsausübungsbewilligung des Kantons verfügen, können verpflichtet werden, amtsärztliche und andere amtlich angeordnete gesundheitspolizeiliche Verrichtungen vorzunehmen.
 
-Bei der Ankündigung der Leistungserbringung durch Medizinalpersonen
-dürfen keine Heilversprechen abgegeben werden.
-1
+###### Art. 12 Mitteilungspflicht
 
-Es dürfen nur die vom Bundesrecht anerkannten Berufsbezeichnungen
-und Titel verwendet werden.
-2
+<sup>1</sup> Die Inhaberin oder der Inhaber einer Berufsausübungsbewilligung meldet dem Departement:
 
-Art. 9
+- a) jede Änderung einer für die Erteilung der Bewilligung massgebenden Tatsache;
+- b) wesentliche Änderungen der betrieblichen Einrichtungen;
+- c) die Eröffnung, Verlegung und Aufgabe der Praxis oder der Apotheke.
 
-Patientendokumentation
+###### Art. 13 Ersatzabgabe
 
-Von jeder Patientin und jedem Patienten ist eine laufend nachzuführende
-Dokumentation anzulegen. Daraus muss unmittelbar ersichtlich sein, welche
-Person einen Eintrag vorgenommen oder veranlasst hat.
-1
+<sup>1</sup> Die volle Grundersatzabgabe bei einer Befreiung von der Mitwirkung am Notfalldienst gemäss Art. 16ff. Gesundheitsgesetz darf durch die zuständige Standesorganisation auf einen Betrag von Fr. 4'000.-- bis Fr. 6'000.-- pro Jahr festgesetzt werden.
 
-Die Patientendokumentation kann schriftlich oder elektronisch geführt werden. Sie gibt insbesondere Auskunft über Untersuchungen, Diagnose,
-Therapie, Pflege und Behandlungsmassnahmen.
-2
+# II. Besondere Bestimmungen für Ärztinnen und Ärzte
 
-Die Dokumentation ist während mindestens 10 Jahren nach Abschluss der
-letzten Behandlung aufzubewahren.
-3
+###### Art. 14 Meldungen
 
-Die Bewilligungsinhaberin oder der Bewilligungsinhaber sorgt dafür, dass
-die Dokumentation auch nach ihrem oder seinem Tod oder nach der Aufgabe des Berufs oder Betriebs für die Patientinnen und Patienten unter Wahrung des Berufsgeheimnisses zugänglich bleibt.
-4
+<sup>1</sup> Die Meldung von Beobachtungen übertragbarer Krankheiten des Menschen gemäss Bundesgesetzgebung sowie weitere Feststellungen von besonderem gesundheitspolizeilichen Interesse müssen unverzüglich der Kantonsärztin oder dem Kantonsarzt gemeldet werden.
 
-3
+# III. Besondere Bestimmungen für Apothekerinnen und Apotheker
 
-811.001
+###### Art. 15 Einbezug einer Drogerie
 
-Kanton Appenzell Innerrhoden
+<sup>1</sup> Eine Apotheke kann ohne zusätzliche Bewilligung als Apotheke und Drogerie geführt werden.
 
-Stirbt eine Bewilligungsinhaberin oder ein Bewilligungsinhaber oder wird
-ein Betrieb geschlossen, kann die Dokumentation dem Gesundheits- und
-Sozialdepartment gegen eine Gebühr zur Aufbewahrung übergeben werden.
-Die Gebühr ist vom Nachlass der verstorbenen Person oder vom Betrieb zu
-tragen.
-5
+###### Art. 16 Impfungen
 
-Art. 10
+<sup>1</sup> Apothekerinnen und Apotheker dürfen ohne ärztliche Verschreibung impfen, wenn:
 
-Pflichten gegenüber der Aufsichtsbehörde
+- a) sie über eine Bewilligung zur Berufsausübung verfügen;
+- b) sie eine schweizerisch anerkannte spezifische Impfausbildung absolviert haben;
+- c) die zu impfende Personen mindestens 16 Jahre alt sind;
+- d) die zu impfenden Personen kein besonderes Impfrisiko aufweisen; und
+- e) sie über eine Haftpflichtversicherung verfügen, die das spezifische Risiko der Impfungen abdeckt.
 
-Bewilligungsinhaberinnen und Bewilligungsinhaber sowie ihre Hilfspersonen haben dem Departement und den von ihm beauftragten Dritten jederzeit
-zwecks Durchführung von Kontrollen den Zugang zu den Räumlichkeiten,
-Einrichtungen und Aufzeichnungen zu gewähren sowie die notwendigen
-Auskünfte zu erteilen.
-1
+<sup>2</sup> Sie dürfen Impfungen gemäss nationalem Impfplan vornehmen. Sie sind nicht befugt, Impfungen mit Lebendimpfstoffen und, unter Vorbehalt anderslautender Weisungen des Gesundheits- und Sozialdepartementes, Off-Label-Use-Impfungen vorzunehmen. \*
 
-Art. 11
+- a) \* …
+- b) \* …
 
-Amtliche Verrichtungen
+<sup>3</sup> Apothekerinnen und Apotheker, die impfen möchten, müssen sich vor Aufnahme der Impftätigkeit beim Departement melden und belegen, dass sie alle Voraussetzungen hierfür erfüllen.
 
-Medizinalpersonen, die über eine Berufsausübungsbewilligung des
-Kantons verfügen, können verpflichtet werden, amtsärztliche und andere
-amtlich angeordnete gesundheitspolizeiliche Verrichtungen vorzunehmen.
-1
+<sup>3a</sup> Apothekerinnen und Apotheker können für das Aufziehen und die Injektion des Impfstoffs Personen mit einer Berufsausbildung im Gesundheitswesen und einer impfspezifischen Aus- oder Weiterbildung beiziehen. Die beigezogenen Personen handeln unter Aufsicht und in Verantwortung der Apothekerin oder des Apothekers. \*
 
-Art. 12
+<sup>4</sup> Das Departement kann ergänzende Weisungen, insbesondere zu Dokumentation, Hygiene und Infrastruktur erlassen.
 
-Mitteilungspflicht
+###### Art. 17 Rezept Ausführung
 
-Die Inhaberin oder der Inhaber einer Berufsausübungsbewilligung meldet
-dem Departement:
-1
+<sup>1</sup> Ärztliche, zahnärztliche und tierärztliche Rezepte dürfen nur von Apotheken ausgeführt werden. Besondere Bestimmungen des Tierarzneimittelrechts des Bundes bleiben vorbehalten.
 
-a)
-b)
-c)
+<sup>2</sup> Das Rezept bedarf folgender Angaben:
 
-jede Änderung einer für die Erteilung der Bewilligung massgebenden
-Tatsache;
-wesentliche Änderungen der betrieblichen Einrichtungen;
-die Eröffnung, Verlegung und Aufgabe der Praxis oder der Apotheke.
+- a) Name, Praxisadresse und eigenhändige Unterschrift der Ärztin oder des Arztes oder der Zahnärztin oder des Zahnarztes;
+- b) Name und Jahrgang der Patientin oder des Patienten;
+- c) Art und Menge sowie Dosierungsvorschriften des verordneten Arzneimittels;
+- d) Datum.
 
-Art. 13
+###### Art. 18 Etikettierung
 
-Ersatzabgabe
+<sup>1</sup> Werden Arzneimittel auf Rezept hergestellt oder auf Verlangen der Ärztin oder des Arztes nicht in der Originalpackung abgegeben, so ist die Verpackung mit folgenden Angaben zu versehen:
 
-Die volle Grundersatzabgabe bei einer Befreiung von der Mitwirkung am
-Notfalldienst gemäss Art. 16ff. Gesundheitsgesetz darf durch die zuständige
-Standesorganisation auf einen Betrag von Fr. 4'000.-- bis Fr. 6'000.-- pro
-Jahr festgesetzt werden.
-1
+- a) Name und Adresse der Apotheke;
+- b) Name des Patienten oder der Patientin;
+- c) ärztliche Gebrauchsanweisung;
+- d) Rezeptnummer oder Chargennummer;
+- e) soweit notwendig Verfalldatum und Aufbewahrungshinweise;
+- f) Abgabedatum.
 
-4
+###### Art. 19 Wiederholung
 
-Kanton Appenzell Innerrhoden
+<sup>1</sup> Das Rezept kann wiederholt ausgeführt werden. Die Apothekerin oder der Apotheker gibt bei jeder Ausführung an:
 
-811.001
+- a) Name und Adresse der Apotheke;
+- b) Menge des Arzneimittels;
+- c) Datum.
 
-II. Besondere Bestimmungen für Ärztinnen und Ärzte
-Art. 14
+<sup>2</sup> Die Wiederholung ist unzulässig, wenn:
 
-Meldungen
+- a) die Ärztin oder der Arzt die Wiederholung durch schriftlichen Vermerk ausschliesst;
+- b) Betäubungsmittel oder verschärft rezeptpflichtige Arzneimittel abgegeben werden.
 
-Die Meldung von Beobachtungen übertragbarer Krankheiten des Menschen gemäss Bundesgesetzgebung sowie weitere Feststellungen von besonderem gesundheitspolizeilichen Interesse müssen unverzüglich der Kantonsärztin oder dem Kantonsarzt gemeldet werden.
-1
+<sup>3</sup> Lassen Wiederholungen auf Missbrauch schliessen, so setzt die Apothekerin oder der Apotheker den Arzt oder die Ärztin in Kenntnis.
 
-III. Besondere Bestimmungen für Apothekerinnen und
-Apotheker
-Art. 15
+###### Art. 20 Sicherheitsmassnahme
 
-Einbezug einer Drogerie
+<sup>1</sup> Rezepte für Mittel, die der verschärften Rezeptpflicht unterstehen oder nach Anordnung der Ärztin oder des Arztes nicht wiederholt abgegeben werden dürfen, sind zurückzubehalten oder zu entwerten.
 
-Eine Apotheke kann ohne zusätzliche Bewilligung als Apotheke und Drogerie geführt werden.
-1
+<sup>2</sup> Andere Rezepte dürfen zum wiederholten Gebrauch zurückgegeben werden.
 
-Art. 16
+# IV. Gesundheitspolizeiliche Organe
 
-Impfungen
+###### Art. 21 Kantonsärztin oder Kantonsarzt
 
-Apothekerinnen und Apotheker dürfen ohne ärztliche Verschreibung impfen, wenn:
-1
+<sup>1</sup> Der Kantonsärztin oder dem Kantonsarzt obliegen insbesondere:
 
-a)
-b)
-c)
-d)
-e)
-2
+- a) die Beratung der Behörden in allen humanmedizinischen Fragen;
+- b) der Vollzug der durch die eidgenössische und die kantonale Gesetzgebung erforderlichen Massnahmen;
+- c) die Ergreifung und Anordnung von Massnahmen gegen übertragbare Krankheiten.
 
-sie über eine Bewilligung zur Berufsausübung verfügen;
-sie eine schweizerisch anerkannte spezifische Impfausbildung absolviert haben;
-die zu impfende Personen mindestens 16 Jahre alt sind;
-die zu impfenden Personen kein besonderes Impfrisiko aufweisen;
-und
-sie über eine Haftpflichtversicherung verfügen, die das spezifische
-Risiko der Impfungen abdeckt.
+<sup>2</sup> Das Departement kann im Rahmen seiner Zuständigkeit der Kantonsärztin oder dem Kantonsarzt selbstständige Befugnisse übertragen.
 
-Sie dürfen folgende Impfungen vornehmen:
+###### Art. 22 Kantonstierärztin oder Kantonstierarzt
 
-a)
-b)
+<sup>1</sup> Der Kantonstierärztin oder dem Kantonstierarzt obliegen insbesondere:
 
-Impfungen gegen Grippe;
-Impfungen gegen Frühsommer-Meningoezephalitis (FSME).
+- a) die Beratung der Behörden in veterinärmedizinischen Fragen;
+- b) der Vollzug der durch die eidgenössische und die kantonale Gesetzgebung erforderlichen Massnahmen.
 
-Apothekerinnen und Apotheker, die impfen möchten, müssen sich vor Aufnahme der Impftätigkeit beim Departement melden und belegen, dass sie alle Voraussetzungen hierfür erfüllen.
-3
+<sup>2</sup> Das Departement kann im Rahmen seiner Zuständigkeit der Kantonstierärztin oder dem Kantonstierarzt selbstständige Befugnisse übertragen.
 
-Das Departement kann ergänzende Weisungen, insbesondere zu Dokumentation, Hygiene und Infrastruktur erlassen.
-4
+###### Art. 23 Kantonsapothekerin oder Kantonsapotheker
 
-5
+<sup>1</sup> Der Kantonsapothekerin oder dem Kantonsapotheker obliegen insbesondere:
 
-811.001
-Art. 17
+- a) die Beratung der Behörden in Heilmittelfragen;
+- b) die Kontrolle von Betrieben für die Herstellung, den Verkehr und die Abgabe von Heilmitteln;
+- c) weitere, ihr oder ihm aufgrund der eidgenössischen und der kantonalen Gesetzgebung übertragene, unmittelbar mit dem Vollzug des Heilmittelrechts in Zusammenhang stehende Aufgaben.
 
-Kanton Appenzell Innerrhoden
-Rezept Ausführung
+<sup>2</sup> Das Departement kann im Rahmen seiner Zuständigkeit der Kantonsapothekerin oder dem Kantonsapotheker selbstständige Befugnisse übertragen.
 
-Ärztliche, zahnärztliche und tierärztliche Rezepte dürfen nur von Apotheken ausgeführt werden. Besondere Bestimmungen des Tierarzneimittelrechts des Bundes bleiben vorbehalten.
-1
+# V. Übergangs- und Schlussbestimmungen
 
-2
+###### Art. 24 Übergangsbestimmung
 
-Das Rezept bedarf folgender Angaben:
+<sup>1</sup> Für neu der Bewilligungspflicht unterstellte Tätigkeiten ist innerhalb von einem Jahr seit Inkrafttreten dieses Standeskommissionsbeschlusses ein Bewilligungsgesuch einzureichen. Wird kein Bewilligungsgesuch eingereicht oder wird ihm nicht entsprochen, ist die weitere Ausübung der Tätigkeit untersagt.
 
-a)
-b)
-c)
-d)
+###### Art. 25 Aufhebung bisherigen Rechts
 
-Name, Praxisadresse und eigenhändige Unterschrift der Ärztin oder
-des Arztes oder der Zahnärztin oder des Zahnarztes;
-Name und Jahrgang der Patientin oder des Patienten;
-Art und Menge sowie Dosierungsvorschriften des verordneten Arzneimittels;
-Datum.
+<sup>1</sup> Der Standeskommissionsbeschluss über die medizinischen Berufe vom 27. Juni 2000 wird aufgehoben.
 
-Art. 18
+###### Art. 26 Inkrafttreten
 
-Etikettierung
+<sup>1</sup> Dieser Beschluss tritt am 1. Januar 2019 in Kraft.
 
-Werden Arzneimittel auf Rezept hergestellt oder auf Verlangen der Ärztin
-oder des Arztes nicht in der Originalpackung abgegeben, so ist die Verpackung mit folgenden Angaben zu versehen:
-1
+cGS --
 
-a)
-b)
-c)
-d)
-e)
-f)
+# Änderungstabelle – Nach Beschluss
 
-Name und Adresse der Apotheke;
-Name des Patienten oder der Patientin;
-ärztliche Gebrauchsanweisung;
-Rezeptnummer oder Chargennummer;
-soweit notwendig Verfalldatum und Aufbewahrungshinweise;
-Abgabedatum.
+| Beschluss | Inkrafttreten | Element | Änderung | cGS Publikation |
+|---|---|---|---|---|
+| 04.12.2018 | 01.01.2019 | Erlass | Erstfassung | -- |
+| 17.02.2026 | 17.02.2026 | Art. 16 Abs. 2 | geändert | 2026-4 |
+| 17.02.2026 | 17.02.2026 | Art. 16 Abs. 2, a) | aufgehoben | 2026-4 |
+| 17.02.2026 | 17.02.2026 | Art. 16 Abs. 2, b) | aufgehoben | 2026-4 |
+| 17.02.2026 | 17.02.2026 | Art. 16 Abs. 3a | eingefügt | 2026-4 |
 
-Art. 19
+# Änderungstabelle – Nach Artikel
 
-Wiederholung
-
-Das Rezept kann wiederholt ausgeführt werden. Die Apothekerin oder der
-Apotheker gibt bei jeder Ausführung an:
-1
-
-a)
-b)
-c)
-2
-
-Die Wiederholung ist unzulässig, wenn:
-
-a)
-b)
-
-6
-
-Name und Adresse der Apotheke;
-Menge des Arzneimittels;
-Datum.
-die Ärztin oder der Arzt die Wiederholung durch schriftlichen Vermerk
-ausschliesst;
-Betäubungsmittel oder verschärft rezeptpflichtige Arzneimittel abgegeben werden.
-
-Kanton Appenzell Innerrhoden
-
-811.001
-
-Lassen Wiederholungen auf Missbrauch schliessen, so setzt die Apothekerin oder der Apotheker den Arzt oder die Ärztin in Kenntnis.
-3
-
-Art. 20
-
-Sicherheitsmassnahme
-
-Rezepte für Mittel, die der verschärften Rezeptpflicht unterstehen oder
-nach Anordnung der Ärztin oder des Arztes nicht wiederholt abgegeben werden dürfen, sind zurückzubehalten oder zu entwerten.
-1
-
-Andere Rezepte dürfen zum wiederholten Gebrauch zurückgegeben werden.
-2
-
-IV. Gesundheitspolizeiliche Organe
-Art. 21
-1
-
-Kantonsärztin oder Kantonsarzt
-
-Der Kantonsärztin oder dem Kantonsarzt obliegen insbesondere:
-
-a)
-b)
-c)
-
-die Beratung der Behörden in allen humanmedizinischen Fragen;
-der Vollzug der durch die eidgenössische und die kantonale Gesetzgebung erforderlichen Massnahmen;
-die Ergreifung und Anordnung von Massnahmen gegen übertragbare
-Krankheiten.
-
-Das Departement kann im Rahmen seiner Zuständigkeit der Kantonsärztin
-oder dem Kantonsarzt selbstständige Befugnisse übertragen.
-2
-
-Art. 22
-1
-
-Kantonstierärztin oder Kantonstierarzt
-
-Der Kantonstierärztin oder dem Kantonstierarzt obliegen insbesondere:
-
-a)
-b)
-
-die Beratung der Behörden in veterinärmedizinischen Fragen;
-der Vollzug der durch die eidgenössische und die kantonale Gesetzgebung erforderlichen Massnahmen.
-
-Das Departement kann im Rahmen seiner Zuständigkeit der Kantonstierärztin oder dem Kantonstierarzt selbstständige Befugnisse übertragen.
-2
-
-7
-
-811.001
-Art. 23
-
-Kanton Appenzell Innerrhoden
-Kantonsapothekerin oder Kantonsapotheker
-
-Der Kantonsapothekerin oder dem Kantonsapotheker obliegen insbesondere:
-1
-
-a)
-b)
-c)
-
-die Beratung der Behörden in Heilmittelfragen;
-die Kontrolle von Betrieben für die Herstellung, den Verkehr und die
-Abgabe von Heilmitteln;
-weitere, ihr oder ihm aufgrund der eidgenössischen und der kantonalen Gesetzgebung übertragene, unmittelbar mit dem Vollzug des
-Heilmittelrechts in Zusammenhang stehende Aufgaben.
-
-Das Departement kann im Rahmen seiner Zuständigkeit der Kantonsapothekerin oder dem Kantonsapotheker selbstständige Befugnisse übertragen.
-2
-
-V. Übergangs- und Schlussbestimmungen
-Art. 24
-
-Übergangsbestimmung
-
-Für neu der Bewilligungspflicht unterstellte Tätigkeiten ist innerhalb von einem Jahr seit Inkrafttreten dieses Standeskommissionsbeschlusses ein Bewilligungsgesuch einzureichen. Wird kein Bewilligungsgesuch eingereicht
-oder wird ihm nicht entsprochen, ist die weitere Ausübung der Tätigkeit untersagt.
-1
-
-Art. 25
-
-Aufhebung bisherigen Rechts
-
-Der Standeskommissionsbeschluss über die medizinischen Berufe vom 27.
-Juni 2000 wird aufgehoben.
-1
-
-Art. 26
-1
-
-8
-
-Inkrafttreten
-
-Dieser Beschluss tritt am 1. Januar 2019 in Kraft.
-
-811.001
-
-Kanton Appenzell Innerrhoden
-
-Änderungstabelle – Nach Beschluss
-Beschluss
-
-Inkrafttreten
-
-Element
-
-Änderung
-
-cGS Publikation
-
-04.12.2018
-
-01.01.2019
-
-Erlass
-
-Erstfassung
-
---
-
-9
-
-811.001
-
-Kanton Appenzell Innerrhoden
-
-Änderungstabelle – Nach Artikel
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-cGS Publikation
-
-Erlass
-
-04.12.2018
-
-01.01.2019
-
-Erstfassung
-
---
-
-10
+| Element | Beschluss | Inkrafttreten | Änderung | cGS Publikation |
+|---|---|---|---|---|
+| Erlass | 04.12.2018 | 01.01.2019 | Erstfassung | -- |
+| Art. 16 Abs. 2 | 17.02.2026 | 17.02.2026 | geändert | 2026-4 |
+| Art. 16 Abs. 2, a) | 17.02.2026 | 17.02.2026 | aufgehoben | 2026-4 |
+| Art. 16 Abs. 2, b) | 17.02.2026 | 17.02.2026 | aufgehoben | 2026-4 |
+| Art. 16 Abs. 3a | 17.02.2026 | 17.02.2026 | eingefügt | 2026-4 |
