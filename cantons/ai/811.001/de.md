@@ -3,8 +3,8 @@ jurisdiction: "AI"
 number: "811.001"
 title: "Standeskommissionsbeschluss über die medizinischen Berufe"
 lang: "de"
-version: "2019-01-01"
-source: "https://ai.clex.ch/api/de/texts_of_law/811.001/versions/1605/show_as_json"
+version: "2026-02-17"
+source: "https://ai.clex.ch/api/de/texts_of_law/811.001/versions/2431/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/926"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Standeskommissionsbeschluss über die medizinischen Berufe
 
-vom 04.12.2018 (Stand 01.01.2019)
+vom 04.12.2018 (Stand 17.02.2026)
 
 Die Standeskommission des Kantons Appenzell I.Rh.,
 
@@ -134,12 +134,14 @@ beschliesst:
 - d) die zu impfenden Personen kein besonderes Impfrisiko aufweisen; und
 - e) sie über eine Haftpflichtversicherung verfügen, die das spezifische Risiko der Impfungen abdeckt.
 
-<sup>2</sup> Sie dürfen folgende Impfungen vornehmen:
+<sup>2</sup> Sie dürfen Impfungen gemäss nationalem Impfplan vornehmen. Sie sind nicht befugt, Impfungen mit Lebendimpfstoffen und, unter Vorbehalt anderslautender Weisungen des Gesundheits- und Sozialdepartementes, Off-Label-Use-Impfungen vorzunehmen. \*
 
-- a) Impfungen gegen Grippe;
-- b) Impfungen gegen Frühsommer-Meningoezephalitis (FSME).
+- a) \* …
+- b) \* …
 
 <sup>3</sup> Apothekerinnen und Apotheker, die impfen möchten, müssen sich vor Aufnahme der Impftätigkeit beim Departement melden und belegen, dass sie alle Voraussetzungen hierfür erfüllen.
+
+<sup>3a</sup> Apothekerinnen und Apotheker können für das Aufziehen und die Injektion des Impfstoffs Personen mit einer Berufsausbildung im Gesundheitswesen und einer impfspezifischen Aus- oder Weiterbildung beiziehen. Die beigezogenen Personen handeln unter Aufsicht und in Verantwortung der Apothekerin oder des Apothekers. \*
 
 <sup>4</sup> Das Departement kann ergänzende Weisungen, insbesondere zu Dokumentation, Hygiene und Infrastruktur erlassen.
 
@@ -238,9 +240,17 @@ cGS --
 | Beschluss | Inkrafttreten | Element | Änderung | cGS Publikation |
 |---|---|---|---|---|
 | 04.12.2018 | 01.01.2019 | Erlass | Erstfassung | -- |
+| 17.02.2026 | 17.02.2026 | Art. 16 Abs. 2 | geändert | 2026-4 |
+| 17.02.2026 | 17.02.2026 | Art. 16 Abs. 2, a) | aufgehoben | 2026-4 |
+| 17.02.2026 | 17.02.2026 | Art. 16 Abs. 2, b) | aufgehoben | 2026-4 |
+| 17.02.2026 | 17.02.2026 | Art. 16 Abs. 3a | eingefügt | 2026-4 |
 
 # Änderungstabelle – Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | cGS Publikation |
 |---|---|---|---|---|
 | Erlass | 04.12.2018 | 01.01.2019 | Erstfassung | -- |
+| Art. 16 Abs. 2 | 17.02.2026 | 17.02.2026 | geändert | 2026-4 |
+| Art. 16 Abs. 2, a) | 17.02.2026 | 17.02.2026 | aufgehoben | 2026-4 |
+| Art. 16 Abs. 2, b) | 17.02.2026 | 17.02.2026 | aufgehoben | 2026-4 |
+| Art. 16 Abs. 3a | 17.02.2026 | 17.02.2026 | eingefügt | 2026-4 |
