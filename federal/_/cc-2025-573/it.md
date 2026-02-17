@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2025/573"
 title: "Ordinanza della SEFRI del 29 agosto 2025 sulla formazione professionale di base Meccanica di produzione AFC / Meccanico di produzione AFC"
 lang: "it"
-version: "2026-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2025/573/20260101/it/xml/fedlex-data-admin-ch-eli-cc-2025-573-20260101-it-xml-1.xml"
+version: "2026-02-18"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2025/573/20260218/it/xml/fedlex-data-admin-ch-eli-cc-2025-573-20260218-it-xml.xml"
 format: "akn"
 ---
 
@@ -12,7 +12,7 @@ format: "akn"
 
 Ordinanza della SEFRI <br>sulla formazione professionale di base<br>Meccanica di produzione AFC / <br>Meccanico di produzione AFC
 
-del 29 agosto 2025 (Stato 1° gennaio 2026)
+del 29 agosto 2025 (Stato 18 febbraio 2026)
 
 | 45717 | Meccanica di produzione AFC / Meccanico di produzione AFC Produktionsmechanikerin EFZ / Produktionsmechaniker EFZ Mécanicienne de production CFC / Mécanicien de production CFC |
 |---|---|
@@ -93,7 +93,7 @@ La formazione prevede, nei campi di competenze operative sotto indicati, le comp
 
 <sup>3</sup> È obbligatorio lo sviluppo di due competenze operative a scelta tra quelle di cui al capoverso 1 lettera a numero 3, b numeri 5−8, lettera c numeri 3−5 nonché lettera d numeri 4−6.[^5]
 
-<sup>4</sup> Le competenze operative obbligatorie di cui al capoverso 3 sono definite congiuntamente dall’azienda di tirocinio e dalla persona in formazione e sono comunicate alla scuola professionale alla fine del secondo anno di formazione. Inoltre, devono essere indicate al momento dell’iscrizione alla procedura di qualificazione con esame finale.
+<sup>4</sup> Le competenze operative obbligatorie di cui al capoverso 3 sono definite congiuntamente dall’azienda di tirocinio e dalla persona in formazione e sono comunicate alla scuola professionale alla fine del secondo anno di formazione. Inoltre, devono essere indicate al momento dell’iscrizione alla procedura di qualificazione con esame finale.[^6]
 
 # Sezione 3: Sicurezza sul lavoro, protezione della salute, protezione dell’ambiente e sviluppo sostenibile
 
@@ -134,7 +134,7 @@ La formazione prevede, nei campi di competenze operative sotto indicati, le comp
 
 <sup>2</sup> D’intesa con le autorità cantonali e le organizzazioni del mondo del lavoro competenti sono ammessi spostamenti minimi di lezioni da un anno di formazione all’altro in un campo di competenze operative. Deve essere comunque garantito il raggiungimento degli obiettivi di formazione prestabiliti.
 
-<sup>3</sup> Per gli insegnamenti di cultura generale fa stato l’ordinanza della SEFRI del 9 aprile 2025[^6] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
+<sup>3</sup> Per gli insegnamenti di cultura generale fa stato l’ordinanza della SEFRI del 9 aprile 2025[^7] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
 
 <sup>4</sup> La lingua d’insegnamento è la lingua nazionale nella variante standard del luogo in cui si trova la scuola professionale. Oltre a questa lingua, i Cantoni possono autorizzare altre lingue d’insegnamento.
 
@@ -169,7 +169,7 @@ La formazione prevede, nei campi di competenze operative sotto indicati, le comp
 
 ###### Art. 9
 
-<sup>1</sup> All’entrata in vigore della presente ordinanza è disponibile un piano di formazione[^7] delle competenti organizzazioni del mondo del lavoro.
+<sup>1</sup> All’entrata in vigore della presente ordinanza è disponibile un piano di formazione[^8] delle competenti organizzazioni del mondo del lavoro.
 
 <sup>2</sup>
 
@@ -296,7 +296,7 @@ Nella procedura di qualificazione con esame finale sono esaminate, nel modo sott
 | 2 | Documentazione della procedura | 30 % |
 | 3 | Analisi della procedura | 20 % |
 
-- d. «cultura generale»: a questo campo di qualificazione si applica l’ordinanza della SEFRI del 9 aprile 2025[^8] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
+- d. «cultura generale»: a questo campo di qualificazione si applica l’ordinanza della SEFRI del 9 aprile 2025[^9] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.
 
 <sup>2</sup> Per ogni campo di qualificazione la valutazione è effettuata da almeno due periti d’esame.
 
@@ -418,7 +418,7 @@ Sono responsabili dei corsi interaziendali:
 
 ###### Art. 24 Abrogazione di un altro atto normativo
 
-L’ordinanza della SEFRI del 3 novembre 2008[^9] sulla formazione professionale di base Meccanica di produzione/Meccanico di produzione con attestato federale di capacità (AFC) è abrogata.
+L’ordinanza della SEFRI del 3 novembre 2008[^10] sulla formazione professionale di base Meccanica di produzione/Meccanico di produzione con attestato federale di capacità (AFC) è abrogata.
 
 ###### Art. 25 Disposizioni transitorie e prima applicazione di singole disposizioni
 
@@ -441,7 +441,8 @@ La presente ordinanza entra in vigore il 1° gennaio 2026.
 [^3]: RS 822.115
 [^4]: Correzione del 6 nov. 2025 (RU 2025 679).
 [^5]: Correzione del 6 nov. 2025 (RU 2025 679).
-[^6]: RS 412.101.241
-[^7]: Il piano del 29 ago. 2025 è disponibile sul sito SEFRI nell’elenco delle professioni: www.bvz.admin.ch > Professioni A–Z.
-[^8]: RS 412.101.241
-[^9]: [RU 2008 6423; 2010 2165; 2012 4575; 2015 4913 cifra I n. 61, cifra II n. 61, cifra III n. 20; 2017 7331; 2024 156]
+[^6]: La correzione del 18 feb. 2026, concerne soltanto i testi tedesco e francese (RU 2026 83).
+[^7]: RS 412.101.241
+[^8]: Il piano del 29 ago. 2025 è disponibile sul sito SEFRI nell’elenco delle professioni: www.bvz.admin.ch > Professioni A–Z.
+[^9]: RS 412.101.241
+[^10]: [RU 2008 6423; 2010 2165; 2012 4575; 2015 4913 cifra I n. 61, cifra II n. 61, cifra III n. 20; 2017 7331; 2024 156]

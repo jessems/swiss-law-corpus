@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2025/573"
 title: "Ordonnance du SEFRI du 29 août 2025 sur la formation professionnelle initiale de mécanicienne de production CFC / mécanicien de production CFC"
 lang: "fr"
-version: "2026-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2025/573/20260101/fr/xml/fedlex-data-admin-ch-eli-cc-2025-573-20260101-fr-xml-1.xml"
+version: "2026-02-18"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2025/573/20260218/fr/xml/fedlex-data-admin-ch-eli-cc-2025-573-20260218-fr-xml.xml"
 format: "akn"
 ---
 
@@ -12,7 +12,7 @@ format: "akn"
 
 Ordonnance du SEFRI <br>sur la formation professionnelle initiale de <br>mécanicienne de production CFC / <br>mécanicien de production CFC
 
-du 29 août 2025 (État le 1<sup>er</sup> janvier 2026)
+du 29 août 2025 (État le 18 février 2026)
 
 | 45717 | Mécanicienne de production CFC / Mécanicien de production CFC Produktionsmechanikerin EFZ / Produktionsmechaniker EFZ Meccanica di produzione AFC / Meccanico di produzione AFC |
 |---|---|
@@ -93,7 +93,7 @@ La formation comprend les compétences opérationnelles ci-après dans les domai
 
 <sup>3</sup> L’acquisition de deux compétences opérationnelles parmi celles qui sont visées à l’al. 1, let. a, ch. 3, b, ch. 5 à 8, c, ch. 3 à 5, et d, ch. 4 à 6, est obligatoire.[^5]
 
-<sup>4</sup> La compétence opérationnelle à acquérir obligatoirement selon l’al. 3 est définie conjointement par l’entreprise formatrice et la personne en formation à la fin de la deuxième année de formation et communiquée à l’école professionnelle. Elle doit être indiquée lors de l’inscription à la procédure de qualification avec examen final.
+<sup>4</sup> Les compétences opérationnelles à acquérir obligatoirement selon l’al. 3 sont définies conjointement par l’entreprise formatrice et la personne en formation à la fin de la deuxième année de formation et communiquées à l’école professionnelle. Elles doivent être indiquées lors de l’inscription à la procédure de qualification avec examen final.[^6]
 
 # Section 3 Sécurité au travail, protection de la santé, protection de l’environnement et développement durable
 
@@ -134,7 +134,7 @@ La formation comprend les compétences opérationnelles ci-après dans les domai
 
 <sup>2</sup> De légers aménagements peuvent être apportés à la répartition du nombre de périodes d’enseignement entre les années d’apprentissage au sein d’un même domaine de compétences opérationnelles, en accord avec les autorités cantonales et les organisations du monde du travail compétentes. L’atteinte des objectifs de formation prescrits doit être garantie dans tous les cas.
 
-<sup>3</sup> L’enseignement de la culture générale est régi par l’ordonnance du SEFRI du 9 avril 2025 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^6].
+<sup>3</sup> L’enseignement de la culture générale est régi par l’ordonnance du SEFRI du 9 avril 2025 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^7].
 
 <sup>4</sup> La langue d’enseignement est la langue nationale, dans sa forme standard, du lieu où se trouve l’école. Les cantons peuvent autoriser des langues d’enseignement supplémentaires.
 
@@ -169,7 +169,7 @@ La formation comprend les compétences opérationnelles ci-après dans les domai
 
 ###### Art. 9
 
-<sup>1</sup> Un plan de formation[^7] édicté par les organisations du monde du travail compétentes est disponible à l’entrée en vigueur de la présente ordonnance.
+<sup>1</sup> Un plan de formation[^8] édicté par les organisations du monde du travail compétentes est disponible à l’entrée en vigueur de la présente ordonnance.
 
 <sup>2</sup>
 
@@ -296,7 +296,7 @@ La procédure de qualification avec examen final porte sur les compétences opé
 | 2 | Documentation des étapes d’élaboration de la solution | 30 % |
 | 3 | Analyse de la manière de procéder | 20 % |
 
-- d. culture générale; ce domaine de qualification est régi par l’ordonnance du SEFRI du 9 avril 2025 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^8].
+- d. culture générale; ce domaine de qualification est régi par l’ordonnance du SEFRI du 9 avril 2025 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^9].
 
 <sup>2</sup> Dans chaque domaine de qualification, les prestations sont évaluées par au moins 2 experts aux examens.
 
@@ -418,7 +418,7 @@ Les organes responsables des cours interentreprises sont:
 
 ###### Art. 24 Abrogation d’un autre acte
 
-L’ordonnance du SEFRI du 3 novembre 2008 sur la formation professionnelle initiale de mécanicienne de production / mécanicien de production avec certificat fédéral de capacité (CFC)[^9] est abrogée.
+L’ordonnance du SEFRI du 3 novembre 2008 sur la formation professionnelle initiale de mécanicienne de production / mécanicien de production avec certificat fédéral de capacité (CFC)[^10] est abrogée.
 
 ###### Art. 25 Dispositions transitoires et première application de dispositions particulières
 
@@ -439,9 +439,10 @@ La présente ordonnance entre en vigueur le 1<sup>er</sup> janvier 2026.
 [^1]: RS 412.10
 [^2]: RS 412.101
 [^3]: RS 822.115
-[^4]: Erratum du 6 nov. 2025 (RO 2025 679)
-[^5]: Erratum du 6 nov. 2025 (RO 2025 679)
-[^6]: RS 412.101.241
-[^7]: Le plan de formation du 29 août 2025 est disponible dans la liste des professions du SEFRI à l’adresse suivante: www.bvz.admin.ch > Professions A-Z.
-[^8]: RS 412.101.241
-[^9]: [RO 2008 6423; 2010 2165; 2012 4575; 2015 4913; 2017 7331 ch. I 61, II 61 et III 20; 2024 156]
+[^4]: Erratum du 6 nov. 2025 (RO 2025 679).
+[^5]: Erratum du 6 nov. 2025 (RO 2025 679).
+[^6]: Erratum du 18 fév. 2026 (RO 2026 83).
+[^7]: RS 412.101.241
+[^8]: Le plan de formation du 29 août 2025 est disponible dans la liste des professions du SEFRI à l’adresse suivante: www.bvz.admin.ch > Professions A-Z.
+[^9]: RS 412.101.241
+[^10]: [RO 2008 6423; 2010 2165; 2012 4575; 2015 4913; 2017 7331 ch. I 61, II 61 et III 20; 2024 156]
