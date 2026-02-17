@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2025/573"
 title: "Verordnung des SBFI vom 29. August 2025 über die berufliche Grundbildung Produktionsmechanikerin EFZ / Produktionsmechaniker EFZ"
 lang: "de"
-version: "2026-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2025/573/20260101/de/xml/fedlex-data-admin-ch-eli-cc-2025-573-20260101-de-xml-1.xml"
+version: "2026-02-18"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2025/573/20260218/de/xml/fedlex-data-admin-ch-eli-cc-2025-573-20260218-de-xml.xml"
 format: "akn"
 ---
 
@@ -12,14 +12,14 @@ format: "akn"
 
 Verordnung des SBFI <br>über die berufliche Grundbildung <br>Produktionsmechanikerin EFZ / <br>Produktionsmechaniker EFZ
 
-vom 29. August 2025 (Stand am 1. Januar 2026)
+vom 29. August 2025 (Stand am 18. Februar 2026)
 
 | 45717 | Produktionsmechanikerin EFZ / Produktionsmechaniker EFZ Mécanicienne de production CFC / Mécanicien de production CFC Meccanica di produzione AFC / Meccanico di produzione AFC |
 |---|---|
 
 Das Staatssekretariat für Bildung, Forschung und Innovation (SBFI),
 
-gestützt auf Artikel 19 des Berufsbildungsgesetzes vom 13. Dezember 2002[^1],<br>auf Artikel 12 der Berufsbildungsverordnung vom 19. November 2003[^2] (BBV) <br>und auf Artikel 4*a* Absatz 1 der Jugendarbeitsschutzverordnung <br>vom 28. September 2007[^3] (ArGV 5),
+gestützt auf Artikel 19 des Berufsbildungsgesetzes vom 13. Dezember 2002[^1], <br>auf Artikel 12 der Berufsbildungsverordnung vom 19. November 2003[^2] (BBV) <br>und auf Artikel 4*a* Absatz 1 der Jugendarbeitsschutzverordnung <br>vom 28. September 2007[^3] (ArGV 5),
 
 verordnet:
 
@@ -93,7 +93,7 @@ Die Ausbildung umfasst in den folgenden Handlungskompetenzbereichen die nachsteh
 
 <sup>3</sup> In den Handlungskompetenzen nach Absatz 1 Buchstabe a Ziffer 3, b Ziffern 5–8, Buchstabe c Ziffern 3–5 sowie Buchstabe d Ziffern 4–6 ist der Aufbau von zwei Handlungskompetenzen verbindlich.[^5]
 
-<sup>4</sup> Die gemäss Absatz 3 verbindliche Handlungskompetenz wird durch den Lehrbetrieb und die lernende Person Ende des zweiten Lehrjahres gemeinsam definiert und der Berufsfachschule mitgeteilt. Zusätzlich ist sie bei der Anmeldung zum Qualifikationsverfahren mit Abschlussprüfung anzugeben.
+<sup>4</sup> Die gemäss Absatz 3 verbindlichen Handlungskompetenzen werden durch den Lehrbetrieb und die lernende Person Ende des zweiten Lehrjahres gemeinsam definiert und der Berufsfachschule mitgeteilt. Zusätzlich sind sie bei der Anmeldung zum Qualifikationsverfahren mit Abschlussprüfung anzugeben.[^6]
 
 # 3. Abschnitt: Arbeitssicherheit, Gesundheitsschutz, Umweltschutz und nachhaltige Entwicklung
 
@@ -134,7 +134,7 @@ Die Ausbildung umfasst in den folgenden Handlungskompetenzbereichen die nachsteh
 
 <sup>2</sup> Bei der Anzahl Lektionen sind geringfügige Verschiebungen zwischen den Lehrjahren innerhalb des gleichen Handlungskompetenzbereichs in Absprache mit den zuständigen kantonalen Behörden und den zuständigen Organisationen der Arbeitswelt möglich. Das Erreichen der vorgegebenen Bildungsziele muss in jedem Fall gewährleistet sein.
 
-<sup>3</sup> Für den allgemeinbildenden Unterricht gilt die Verordnung des SBFI vom 9. April 2025[^6] über Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
+<sup>3</sup> Für den allgemeinbildenden Unterricht gilt die Verordnung des SBFI vom 9. April 2025[^7] über Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
 
 <sup>4</sup> Unterrichtssprache ist die Landessprache des Schulorts in ihrer Standardform. Die Kantone können neben dieser Unterrichtssprache andere Unterrichtssprachen zulassen.
 
@@ -169,7 +169,7 @@ Die Ausbildung umfasst in den folgenden Handlungskompetenzbereichen die nachsteh
 
 ###### Art. 9
 
-<sup>1</sup> Mit dem Inkrafttreten dieser Verordnung liegt ein Bildungsplan[^7] der zuständigen Organisationen der Arbeitswelt vor.
+<sup>1</sup> Mit dem Inkrafttreten dieser Verordnung liegt ein Bildungsplan[^8] der zuständigen Organisationen der Arbeitswelt vor.
 
 <sup>2</sup>
 
@@ -296,7 +296,7 @@ Im Qualifikationsverfahren mit Abschlussprüfung werden die Handlungskompetenzen
 | 2 | Dokumentation des Lösungswegs | 30 % |
 | 3 | Reflexion des Vorgehens | 20 % |
 
-- d. Allgemeinbildung: Der Qualifikationsbereich richtet sich nach der Verordnung des SBFI vom 9. April 2025[^8] über Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
+- d. Allgemeinbildung: Der Qualifikationsbereich richtet sich nach der Verordnung des SBFI vom 9. April 2025[^9] über Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.
 
 <sup>2</sup> In jedem Qualifikationsbereich beurteilen mindestens zwei Prüfungsexpertinnen oder -experten die Leistungen.
 
@@ -418,7 +418,7 @@ Träger für die überbetrieblichen Kurse sind:
 
 ###### Art. 24 Aufhebung eines anderen Erlasses
 
-Die Verordnung des SBFI vom 3. November 2008[^9] über die berufliche Grundbildung für Produktionsmechanikerin/Produktionsmechaniker mit eidgenössischem Fähigkeitszeugnis (EFZ) wird aufgehoben.
+Die Verordnung des SBFI vom 3. November 2008[^10] über die berufliche Grundbildung für Produktionsmechanikerin/Produktionsmechaniker mit eidgenössischem Fähigkeitszeugnis (EFZ) wird aufgehoben.
 
 ###### Art. 25 Übergangsbestimmungen und erstmalige Anwendung einzelner Bestimmungen
 
@@ -441,7 +441,8 @@ Diese Verordnung tritt am 1. Januar 2026 in Kraft.
 [^3]: SR 822.115
 [^4]: Berichtigung vom 6. Nov. 2025 (AS 2025 679).
 [^5]: Berichtigung vom 6. Nov. 2025 (AS 2025 679).
-[^6]: SR 412.101.241
-[^7]: Der Bildungsplan vom 29. August 2025 ist zu finden auf der Website des SBFI über das Berufsverzeichnis unter: www.bvz.admin.ch > Berufe A–Z.
-[^8]: SR 412.101.241
-[^9]: [AS 2008 6423; 2010 2165; 2012 4575; 2015 4913; 2017 7331 Ziff. I 61, II 61, III 20; 2024 156]
+[^6]: Berichtigung vom 18. Febr. 2026 (AS 2026 83).
+[^7]: SR 412.101.241
+[^8]: Der Bildungsplan vom 29. August 2025 ist zu finden auf der Website des SBFI über das Berufsverzeichnis unter: www.bvz.admin.ch > Berufe A–Z.
+[^9]: SR 412.101.241
+[^10]: [AS 2008 6423; 2010 2165; 2012 4575; 2015 4913; 2017 7331 Ziff. I 61, II 61, III 20; 2024 156]
