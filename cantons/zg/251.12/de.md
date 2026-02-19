@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "251.12"
 title: "Verordnung zum Einführungsgesetz zum Bundesgesetz über die Harmonisierung der Einwohnerregister und anderer amtlicher Personenregister"
 lang: "de"
-version: "2023-04-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/251.12/versions/2419/show_as_json"
+version: "2026-02-20"
+source: "https://bgs.zg.ch/api/de/texts_of_law/251.12/versions/2986/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21205"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>zum Einführungsgesetz zum Bundesgesetz über die Harmonisierung d
 
 (Verordnung zum EG RHG)
 
-Vom 3. März 2009 (Stand 1. April 2023)
+Vom 3. März 2009 (Stand 20. Februar 2026)
 
 Der Regierungsrat des Kantons Zug,
 
@@ -117,7 +117,7 @@ beschliesst:
 
 ###### § 12 Unbekannter Aufenthalt
 
-<sup>1</sup> Personen, deren Aufenthalt seit mehr als drei Monaten unbekannt ist, sind von Amtes wegen abzumelden. Ihr Heimatschein ist während mindestens einem Jahr nach der Abmeldung aufzubewahren.
+<sup>1</sup> Personen, deren Aufenthalt seit mehr als drei Monaten unbekannt ist, sind von Amtes wegen abzumelden. \*
 
 ###### § 13 Fahrende
 
@@ -176,6 +176,7 @@ GS 30, 81
 | 14.03.2023 | 01.04.2023 | § 14 Abs. 1 | geändert | GS 2023/014 |
 | 14.03.2023 | 01.04.2023 | Titel 5. | aufgehoben | GS 2023/014 |
 | 14.03.2023 | 01.04.2023 | § 15 | aufgehoben | GS 2023/014 |
+| 16.12.2025 | 20.02.2026 | § 12 Abs. 1 | geändert | GS 2026/010 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -216,6 +217,7 @@ GS 30, 81
 | § 10 | 27.11.2012 | 01.01.2013 | Titel geändert | GS 31, 687 |
 | § 10 Abs. 1 | 27.11.2012 | 01.01.2013 | geändert | GS 31, 687 |
 | § 11 | 14.03.2023 | 01.04.2023 | aufgehoben | GS 2023/014 |
+| § 12 Abs. 1 | 16.12.2025 | 20.02.2026 | geändert | GS 2026/010 |
 | § 13 Abs. 1 | 14.03.2023 | 01.04.2023 | geändert | GS 2023/014 |
 | § 14 Abs. 1 | 14.03.2023 | 01.04.2023 | geändert | GS 2023/014 |
 | Titel 5. | 14.03.2023 | 01.04.2023 | aufgehoben | GS 2023/014 |
