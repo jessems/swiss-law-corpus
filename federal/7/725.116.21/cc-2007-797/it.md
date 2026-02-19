@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/797"
 title: "Ordinanza del 7 novembre 2007 concernente l'utilizzazione dell'imposta sugli oli minerali a destinazione vincolata e di altri mezzi a destinazione vincolata per il traffico stradale (OUMin)"
 short: "OUMin"
 lang: "it"
-version: "2025-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/797/20251101/it/xml/fedlex-data-admin-ch-eli-cc-2007-797-20251101-it-xml-1.xml"
+version: "2026-02-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/797/20260220/it/xml/fedlex-data-admin-ch-eli-cc-2007-797-20260220-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>concernente l’utilizzazione dell’imposta sugli oli minerali a d
 
 (OUMin)[^1]
 
-del 7 novembre 2007 (Stato 1° novembre 2025)
+del 7 novembre 2007 (Stato 20 febbraio 2026)
 
 Il Consiglio federale svizzero,
 
@@ -901,7 +901,7 @@ Allegato 6
 [^20]: Introdotto dalla cifra I dell’O del 22 nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 6801).
 [^21]: Nuovo testo giusta la cifra I dell’O del 20 giu. 2025, in vigore dal 1° ago. 2025 (RU 2025 445).
 [^22]: Nuovo testo giusta la cifra I dell’O del 25 ago. 2021, in vigore dal 1° ott. 2021 (RU 2021 512).
-[^23]: Nuovo testo giusta la cifra I dell’O del 20 giu. 2025, in vigore dal 1° ago. 2025 (RU 2025 445).
+[^23]: Nuovo testo giusta la cifra I dell’O del 20 giu. 2025, in vigore dal 1° ago. 2025 (RU 2025 445). La correzione del 20 feb. 2026, concerne soltanto il testo francese (RU 2026 86).
 [^24]: Nuovo testo giusta la cifra I dell’O del 20 giu. 2025, in vigore dal 1° ago. 2025 (RU 2025 445).
 [^25]: Introdotto dalla cifra I dell’O del 22 nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 6801).
 [^26]: Nuovo testo giusta la cifra I dell’O del 20 giu. 2025, in vigore dal 1° ago. 2025 (RU 2025 445).

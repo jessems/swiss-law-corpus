@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/797"
 title: "Ordonnance du 7 novembre 2007 concernant l'utilisation de l'impôt sur les huiles minérales à affectation obligatoire et des autres moyens affectés à la circulation routière (OUMin)"
 short: "OUMin"
 lang: "fr"
-version: "2025-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/797/20251101/fr/xml/fedlex-data-admin-ch-eli-cc-2007-797-20251101-fr-xml-1.xml"
+version: "2026-02-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/797/20260220/fr/xml/fedlex-data-admin-ch-eli-cc-2007-797-20260220-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>concernant l’utilisation de l’impôt sur les huiles minérales
 
 (OUMin)[^1]
 
-du 7 novembre 2007 (État le 1<sup>er</sup> novembre 2025)
+du 7 novembre 2007 (État le 20 février 2026)
 
 Le Conseil fédéral suisse,
 
@@ -238,7 +238,7 @@ Le DETEC fixe les exigences requises pour les projets d’agglomération et règ
 
 ###### Art. 20[^21] Demandes
 
-Les demandes de contributions destinées aux infrastructures de transport dans les villes et les agglomérations doivent être déposées auprès de l’Office fédéral du développement territorial (ARE) dans le cadre du projet d’agglomération de la Confédération à un projet d’agglomération représente, en fonction de l’efficacité.
+Les demandes de contributions destinées aux infrastructures de transport dans les villes et les agglomérations doivent être déposées auprès de l’Office fédéral du développement territorial (ARE) dans le cadre du projet d’agglomération.
 
 ###### Art. 21 Frais imputables
 
@@ -902,7 +902,7 @@ Annexe 6
 [^18]: Introduit par le ch. I de l’O du 22 nov. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 6801).
 [^19]: Nouvelle teneur selon le ch. I de l’O du 20 juin 2025, en vigueur depuis le 1er août 2025 (RO 2025 445).
 [^20]: Nouvelle teneur selon le ch. I de l’O du 25 août 2021, en vigueur depuis le 1er oct. 2021 (RO 2021 512).
-[^21]: Nouvelle teneur selon le ch. I de l’O du 20 juin 2025, en vigueur depuis le 1er août 2025 (RO 2025 445).
+[^21]: Nouvelle teneur selon le ch. I de l’O du 20 juin 2025, en vigueur depuis le 1er août 2025 (RO 2025 445). Erratum du 20 fév. 2026 (RO 2026 86).
 [^22]: Nouvelle teneur selon le ch. I de l’O du 20 juin 2025, en vigueur depuis le 1er août 2025 (RO 2025 445).
 [^23]: Introduit par le ch. I de l’O du 22 nov. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 6801).
 [^24]: Nouvelle teneur selon le ch. I de l’O du 20 juin 2025, en vigueur depuis le 1er août 2025 (RO 2025 445).
