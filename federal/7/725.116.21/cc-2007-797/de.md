@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/797"
 title: "Verordnung vom 7. November 2007 über die Verwendung der zweckgebundenen Mineralölsteuer und weiterer für den Strassenverkehr zweckgebundener Mittel (MinVV)"
 short: "MinVV"
 lang: "de"
-version: "2025-11-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/797/20251101/de/xml/fedlex-data-admin-ch-eli-cc-2007-797-20251101-de-xml-1.xml"
+version: "2026-02-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/797/20260220/de/xml/fedlex-data-admin-ch-eli-cc-2007-797-20260220-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung <br>über die Verwendung der zweckgebundenen Mineralölsteuer und wei
 
 (MinVV)
 
-vom 7. November 2007 (Stand am 1. November 2025)
+vom 7. November 2007 (Stand am 20. Februar 2026)
 
 Der Schweizerische Bundesrat,
 
@@ -900,7 +900,7 @@ Anhang 6
 [^20]: Eingefügt durch Ziff. I der V vom 22. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6801).
 [^21]: Fassung gemäss Ziff. I der V vom 20. Juni 2025, in Kraft seit 1. Aug. 2025 (AS 2025 445).
 [^22]: Fassung gemäss Ziff. I der V vom 25. Aug. 2021, in Kraft seit 1. Okt. 2021 (AS 2021 512).
-[^23]: Fassung gemäss Ziff. I der V vom 20. Juni 2025, in Kraft seit 1. Aug. 2025 (AS 2025 445).
+[^23]: Fassung gemäss Ziff. I der V vom 20. Juni 2025, in Kraft seit 1. Aug. 2025 (AS 2025 445). Die Berichtigung vom 20. Febr. 2026 betrifft nur den französischen Text (AS 2026 86).
 [^24]: Fassung gemäss Ziff. I der V vom 20. Juni 2025, in Kraft seit 1. Aug. 2025 (AS 2025 445).
 [^25]: Eingefügt durch Ziff. I der V vom 22. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6801).
 [^26]: Fassung gemäss Ziff. I der V vom 20. Juni 2025, in Kraft seit 1. Aug. 2025 (AS 2025 445).
