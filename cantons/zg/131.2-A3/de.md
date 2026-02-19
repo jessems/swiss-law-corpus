@@ -3,15 +3,17 @@ jurisdiction: "ZG"
 number: "131.2-A3"
 title: "Verordnung zum Wahl- und Abstimmungsgesetz (Anhang 3)"
 lang: "de"
-version: "2022-07-30"
-source: "https://www.lexfind.ch/tolv/219738/de"
+version: "2026-02-20"
+source: "https://www.lexfind.ch/tolv/260266/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21580"
 format: "pdf"
 ---
 
-Staatskanzlei, 7. Juli 2022 (Muster)
+Staatskanzlei, 12. Juni 2025 (Muster)
 
 Hier falzen!
+
+165 mm, (max. 170 mm, passend für Stimmkuvert B6, 176 mm breit)
 
 99 mm
 
@@ -19,94 +21,63 @@ Hier falzen!
 
 (nur) hier perforieren
 und falzen!
+99 mm
 
 BGS 131.2-A3
 
-99 mm
+Wahlanleitung Majorz
 
 Beiblatt
 
-max. 185 mm
+Wahlzettel
 
-Wahlanleitung Majorz
-Wahl des Regierungsrats
-2. Oktober 2022
-7 Sitze
+[Wahl bzw. Ergänzungswahl] für ein Mitglied des [Organ]
+[Datum]
+1 Sitz
+
+[Wahl bzw. Ergänzungswahl] für ein Mitglied des [Organ]
+[Datum]
+1 Sitz
+
+[Wahl bzw. Ergänzungswahl] für ein Mitglied des [Organ]
+[Datum]
+1 Sitz
 
 Gültig wählen
-– Ich trenne den Wahlzettel vom Wahlzettelbogen ab.
-– Ich darf den Wahlzettel nur handschriftlich ausfüllen.
 
-Hier falzen!
-
-– Ich darf auf dem Wahlzettel nur Namen der kandidierenden Personen vom Beiblatt aufführen.
-– Ich darf den Wahlzettel ganz oder teilweise mit
-Namen von kandidierenden Personen ausfüllen.
-– Ich darf den Namen der gleichen kandidierenden Person nur einmal aufführen (kumulieren nicht erlaubt).
-– Ich darf auf dem Wahlzettel nur so viele Namen von
-kandidierenden Personen aufführen, wie zu wählen
-sind.
-Ich führe aus zähltechnischen Gründen zusätzlich zu den
-Namen der kandidierenden Personen auch ihre jeweilige
-Nummer auf.
-
-Wahl des Regierungsrats
-2. Oktober 2022
-7 Sitze
 Nr. Kandidierende Personen
-01	
-Nachname Vorname, Jahrgang , Berufsbezeichnung,
-Wohnadresse, Parteibezeichnung,
-Ganzer Block maximum drei Zeilen, bisher oder leer
-02	
-Nachname Vorname, Jahrgang , Berufsbezeichnung,
-Wohnadresse, Parteibezeichnung,
-Ganzer Block maximum drei Zeilen, bisher oder leer
-03	
-Nachname Vorname, Jahrgang , Berufsbezeichnung,
-Wohnadresse, Parteibezeichnung,
-Ganzer Block maximum drei Zeilen, bisher oder leer
-04 Nachname Vorname, Jahrgang , Berufsbezeichnung,
-Wohnadresse, Parteibezeichnung,
-Ganzer Block maximum drei Zeilen, bisher oder leer
-05 Nachname Vorname, Jahrgang , Berufsbezeichnung,
-Wohnadresse, Parteibezeichnung,
-Ganzer Block maximum drei Zeilen, bisher oder leer
-06 Nachname Vorname, Jahrgang , Berufsbezeichnung,
-Wohnadresse, Parteibezeichnung,
-Ganzer Block maximum drei Zeilen, bisher oder leer
-07	
-Nachname Vorname, Jahrgang , Berufsbezeichnung,
-Wohnadresse, Parteibezeichnung,
-Ganzer Block maximum drei Zeilen, bisher oder leer
-08 Nachname Vorname, Jahrgang , Berufsbezeichnung,
-Wohnadresse, Parteibezeichnung,
-Ganzer Block maximum drei Zeilen, bisher oder leer
-09 Nachname Vorname, Jahrgang , Berufsbezeichnung,
-Wohnadresse, Parteibezeichnung,
-Ganzer Block maximum drei Zeilen, bisher oder leer
-10 Nachname Vorname, Jahrgang , Berufsbezeichnung,
-Wohnadresse, Parteibezeichnung,
-Ganzer Block maximum drei Zeilen, bisher oder leer
 
-Hier falzen!
-
-Wahlzettel
-Wahl des Regierungsrats
-2. Oktober 2022
-7 Sitze
 Unbedingt beachten:
+
+– Ich trenne den Wahlzettel vom Wahlzettelbogen ab.
+
+01
+
+– Ich darf den Wahlzettel nur handschriftlich ausfüllen.
+– Ich darf auf dem Wahlzettel maximal einen Namen
+der kandidierenden Personen vom Beiblatt aufführen.
+Ich schreibe aus zähltechnischen Gründen zusätzlich zum Namen der kandidierenden Person auch
+ihre jeweilige Nummer auf.
+
+[Nachame Vorname], [Jahrgang], [Berufsbezeichnung], [PLZ/Ort], [Partei], [ggf. (bisher)]
+
+02 [Nachame Vorname], [Jahrgang], [Berufsbezeichnung], [PLZ/Ort], [Partei], [ggf. (bisher)]
+03 [Nachame Vorname], [Jahrgang], [Berufsbezeichnung], [PLZ/Ort], [Partei], [ggf. (bisher)]
+04 [Nachame Vorname], [Jahrgang], [Berufsbezeichnung], [PLZ/Ort], [Partei], [ggf. (bisher)]
+05 [Nachame Vorname], [Jahrgang], [Berufsbezeichnung], [PLZ/Ort], [Partei], [ggf. (bisher)]
+
 – Wahlzettel abtrennen.
 – Wahlzettel handschriftlich ausfüllen.
-– Maximal 7 kandidierende Personen vom Beiblatt
+– Maximal 1 kandidierende Person vom Beiblatt
 übertragen.
-7 Mitglieder des Regierungsrats
+1 [Mitglied] des [Organ]
 Nr.
 
 Nachname, Vorname
 
-Nur Wahlzettel ins
-Stimmzettelkuver t oder
-in die Urne legen!
+06 [Nachame Vorname], [Jahrgang], [Berufsbezeichnung], [PLZ/Ort], [Partei], [ggf. (bisher)]
+Nur Wahlzettel
+ins Stimmzettelkuvert
+oder in die Urne legen!
 
 Hier falzen!
