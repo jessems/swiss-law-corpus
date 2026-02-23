@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2022/151"
 title: "Ordinanza del 4 marzo 2022 che istituisce provvedimenti in relazione alla situazione in Ucraina"
 lang: "it"
-version: "2026-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/151/20260201/it/xml/fedlex-data-admin-ch-eli-cc-2022-151-20260201-it-xml-1.xml"
+version: "2026-02-24"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/151/20260224/it/xml/fedlex-data-admin-ch-eli-cc-2022-151-20260224-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -12,7 +12,7 @@ format: "akn"
 
 Ordinanza <br>che istituisce provvedimenti in relazione <br>alla situazione in Ucraina
 
-del 4 marzo 2022 (Stato 1° febbraio 2026)
+del 4 marzo 2022 (Stato 24 febbraio 2026)
 
 Il Consiglio federale svizzero,
 
@@ -3278,22 +3278,35 @@ Allegato 30
 
 # Materiali del settore minerario
 
-| Alluminio, compresa la bauxite |
-|---|
-| Cobalto |
-| Concimi minerali, compresi potassio e fosforite |
-| Cromo |
-| Minerale di ferro |
-| Molibdeno |
-| Nichel |
-| Palladio |
-| Rame |
-| Rodio |
-| Scandio |
-| Terre rare leggere (cerio, lantanio, neodimio, praseodimio, samario) |
-| Terre rare pesanti (disprosio, erbio, europio, gadolinio, olmio, lutezio, terbio, tulio, itterbio, ittrio) |
-| Titanio |
-| Vanadio |
+Alluminio, compresa la bauxite
+
+Cobalto
+
+Concimi minerali, compresi potassio e fosforite
+
+Cromo
+
+Minerale di ferro
+
+Molibdeno
+
+Nichel
+
+Palladio
+
+Rame
+
+Rodio
+
+Scandio
+
+Terre rare leggere (cerio, lantanio, neodimio, praseodimio, samario)
+
+Terre rare pesanti (disprosio, erbio, europio, gadolinio, olmio, lutezio, terbio, tulio, itterbio, ittrio)
+
+Titanio
+
+Vanadio
 
 Allegato 31
 
@@ -3873,7 +3886,7 @@ Allegato 37
 [^450]: Il contenuto del presente all. è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2025/662 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
 [^451]: Il contenuto del presente all. è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2025/837 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
 [^452]: In vigore dal 20 mar. 2024.
-[^453]: Il contenuto del presente all. è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2026/11 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
+[^453]: Il contenuto del presente all. è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2026/87 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
 [^454]: Questo all. non è pubblicato né nella RU né nella RS. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2022/432 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
 [^455]: Questo all. non è pubblicato né nella RU né nella RS. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2022/432 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
 [^456]: Questo all. non è pubblicato né nella RU né nella RS. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2022/432 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
@@ -3887,7 +3900,7 @@ Allegato 37
 [^464]: In vigore dal 20 mar. 2024.
 [^465]: Il contenuto del presente all. è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2025/662 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
 [^466]: Il contenuto del presente all. è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2025/255 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
-[^467]: Il contenuto del presente allegato è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2024/564 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
+[^467]: Il contenuto del presente all. è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2024/564 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
 [^468]: Il contenuto del presente all. è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2026/11 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
 [^469]: Il contenuto del presente all. è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2025/310 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando..
 [^470]: Il contenuto del presente all. è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2025/662 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
