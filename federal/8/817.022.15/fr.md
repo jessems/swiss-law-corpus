@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/156"
 title: "Ordonnance du DFI du 16 décembre 2016 sur les teneurs maximales en contaminants (Ordonnance sur les contaminants, OCont)"
 short: "OCont"
 lang: "fr"
-version: "2026-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/156/20260101/fr/xml/fedlex-data-admin-ch-eli-cc-2017-156-20260101-fr-xml.xml"
+version: "2026-02-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/156/20260225/fr/xml/fedlex-data-admin-ch-eli-cc-2017-156-20260225-fr-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance du DFI<br>sur les teneurs maximales en contaminants
 
 (Ordonnance sur les contaminants, OCont)
 
-du 16 décembre 2016 (État le 1<sup>er</sup> janvier 2026)
+du 16 décembre 2016 (État le 25 février 2026)
 
 Le Département fédéral de l’intérieur (DFI),
 
@@ -328,8 +328,11 @@ Dans la somme inférieure, la contribution de chaque épimère non quantifié es
 | " | produits de la mouture de maïs | 750 µg/kg | destinés à la consommation humaine directe |
 | " | produits de la mouture de maïs | 1000 µg/kg | non destinés à la consommation humaine directe |
 | Fumonisines (somme de B<sub>1</sub> et B<sub>2</sub>) | céréales pour petit déjeuner et collations à base de maïs | 800 µg/kg |  |
-| " | produits de mouture de maïs | 1400 µg/kg | moins de 90 %, mesurés en poids, des particules du produit de mouture ont une taille ≤ 500 micromètres; non destinés à la consommation humaine directe |
 | " | farine de maïs et produits de mouture de maïs | 2000 µg/kg | au moins 90 %, mesurés en poids, des particules du produit de mouture ont une taille ≤ 500 micromètres; non destinés à la consommation humaine directe |
+| " | maïs brut | 4000 µg/kg | sauf maïs brut destiné à être transformé par mouture humide |
+|  | maïs destiné à la consommation humaine directe | 1000 µg/kg | sauf céréales pour petit déjeuner et collations à base de maïs et préparations à base de céréales et autres aliments à base de maïs pour nourrissons et enfants en bas âge; denrées alimentaires à base de maïs destinées à la consommation humaine directe |
+|  | préparations à base de céréales et autres aliments à base de maïs pour nourrissons et enfants en bas âge | 200 µg/kg |  |
+|  | produits de mouture de maïs | 1400 µg/kg | moins de 90 %, mesurés en poids, des particules du produit de mouture ont une taille ≤ 500 micromètres; non destinés à la consommation humaine directe |
 | Ochratoxine A | boissons non alcooliques à base de malt | 3 µg/kg |  |
 | " | café soluble | 5 µg/kg |  |
 | " | café torréfié | 3 µg/kg | sauf café soluble; en grains ou moulu |

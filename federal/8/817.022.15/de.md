@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/156"
 title: "Verordnung des EDI vom 16. Dezember 2016 über die Höchstgehalte für Kontaminanten (Kontaminantenverordnung, VHK)"
 short: "VHK"
 lang: "de"
-version: "2026-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/156/20260101/de/xml/fedlex-data-admin-ch-eli-cc-2017-156-20260101-de-xml.xml"
+version: "2026-02-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/156/20260225/de/xml/fedlex-data-admin-ch-eli-cc-2017-156-20260225-de-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung des EDI<br>über die Höchstgehalte für Kontaminanten
 
 (Kontaminantenverordnung, VHK)
 
-vom 16. Dezember 2016 (Stand am 1. Januar 2026)
+vom 16. Dezember 2016 (Stand am 25. Februar 2026)
 
 Das Eidgenössische Departement des Innern (EDI),
 
@@ -328,6 +328,9 @@ Bei der Untergrenze der Summe wird der Beitrag jedes nicht quantifizierten Epime
 | " | Getreidebeikost für Säuglinge und Kleinkinder | 20 µg/kg |  |
 | " | Weizengluten | 400 µg/kg |  |
 | Fumonisine (Summe von B<sub>1</sub> und B<sub>2</sub>) | Frühstückscerealien und Snacks auf Maisbasis | 800 µg/kg |  |
+| " | Getreidebeikost und andere Beikost auf <br>Maisbasis für Säuglinge und Kleinkinder | 200 µg/kg |  |
+| " | Mais, unverarbeitet | 4000 µg/kg | ausgenommen unverarbeiteter Mais, der zur Verarbeitung durch Nassmahlen bestimmt ist |
+| " | Mais, zum unmittelbaren menschlichen <br>Verzehr bestimmt | 1000 µg/kg | ausgenommen Frühstückscerealien und Snacks auf Maisbasis und Getreidebeikost und andere Beikost auf Maisbasis für Säuglinge und Kleinkinder; zum unmittelbaren menschlichen Verzehr bestimmte Lebensmittel auf Maisbasis |
 | " | Maismahlerzeugnisse | 1400 µg/kg | weniger als 90 % der Partikel im Mahlerzeugnis haben eine Grösse von ≤ 500 Mikrometer (nach dem Gewicht bestimmt); nicht zum unmittelbaren menschlichen Verzehr bestimmt |
 | " | Maismehl und Maismahlerzeugnisse | 2000 µg/kg | mindestens 90 % der Partikel im Mahlerzeugnis haben eine Grösse von ≤ 500 Mikrometer (nach dem Gewicht bestimmt); nicht zum unmittelbaren menschlichen Verzehr bestimmt |
 | Mutterkorn-Sklerotien | Getreide | 0,2 g/kg | unverarbeitet; ausgenommen Mais, Reis und Roggen |
