@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "923.170"
 title: "5-Jahres-Beschluss über die Ausübung der Fischerei im Wallis für die Jahre 2024-2028"
 lang: "fr"
-version: "2025-02-01"
-source: "https://www.lexfind.ch/tolv/250464/fr"
+version: "2026-02-25"
+source: "https://www.lexfind.ch/tolv/259363/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19716"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Arrêté
 quinquennal sur l'exercice de la pêche en
 Valais pour les années 2024-2028
-du 21.02.2024 (état 01.02.2025)
+du 21.02.2024 (état 25.02.2026)
 
 Le Conseil d'Etat du canton du Valais
 vu la loi fédérale sur la pêche du 21 juin 1991 (LFSP);
@@ -174,67 +174,42 @@ suivants:
 a)
 b)
 
-c)
-d)
-e)
-f)
-g)
-
 le Totensee;
 le Geschinersee, à l'exception de la partie est du lac, définie par balisage. Dans la partie ouverte du lac, seule la pêche à la mouche est
 autorisée. La fermeture de la pêche intervient le dernier dimanche
 d'octobre;
+c)
 la retenue de Zen-Binnen;
+d)
 l’Hobschensee;
-le Mattmarksee;
-le Ginalsee (Grosssee);
-le lac Ferdensee jusqu’au pont du Kastlersteg;
+e) * le lac de Sera;
+f) * le Mattmarksee;
+g) * le Ginalsee (Grosssee);
 3
 
 923.170
-h)
-i)
-j)
-k)
-l)
-m)
-n)
-o)
-p)
-q)
-r)
-s)
-t)
-u)
-v)
-w)
-x)
-y)
-z)
-aa)
-
-le Meidsee;
-l’Illsee;
-le Lämmerensee;
-le lac de Moiry;
-le lac de Zeuzier;
-le lac de la Moubra, à l’exception de la partie ouest du lac, définie par
+h) * le lac Ferdensee jusqu’au pont du Kastlersteg;
+i) * le Meidsee;
+j) * l’Illsee;
+k) * le Lämmerensee;
+l) * le lac de Moiry;
+m) * le lac de Zeuzier;
+n) * le lac de la Moubra, à l’exception de la partie ouest du lac, définie par
 balisage;
-le lac de la Grande-Dixence;
-le lac du Grand Désert;
-le lac de Cleuson;
-le lac du Sanetsch;
-le lac du Godet (Derborence);
-les trois lacs des Vaux;
-le lac de Louvie, la pêche est autorisée uniquement depuis la berge;
-le lac des Toules;
-le lac de Mauvoisin;
-le grand lac supérieur de Fully;
-le lac d’Emosson;
-le lac de Salanfe;
-le lac d'Anthème;
-le lac de Tanay.
-
+o) * le lac de la Grande-Dixence;
+p) * le lac du Grand Désert;
+q) * le lac de Cleuson;
+r) * le lac du Sanetsch;
+s) * le lac du Godet (Derborence);
+t) * les trois lacs des Vaux;
+u) * le lac de Louvie, la pêche est autorisée uniquement depuis la berge;
+v) * le lac des Toules;
+w) * le lac de Mauvoisin;
+x) * le grand lac supérieur de Fully;
+y) * le lac d’Emosson;
+z) * le lac de Salanfe;
+aa) * le lac d'Anthème;
+ab) * le lac de Tanay.
 Art. 5
 1
 
@@ -599,10 +574,11 @@ Art. 13
 
 Canal de Lavey
 
-Les titulaires d’un permis de pêche valaisan domiciliées ou domiciliés dans
-le district de Saint-Maurice ont l'autorisation de pêcher dans le canal de décharge de l’usine électrique de Lavey, sur la rive gauche uniquement, en
-conformité avec le règlement cantonal vaudois sur la pêche. Les poissons
-capturés sur ce parcours doivent être inscrits sur le carnet de prises valaisan.
+Les titulaires d’un permis de pêche valaisan domiciliés dans le district de
+Saint-Maurice ont l'autorisation de pêcher dans le canal de décharge de
+l’usine électrique de Lavey, sur la rive gauche uniquement, en conformité
+avec le règlement cantonal vaudois sur la pêche. Les poissons capturés sur
+ce parcours doivent être inscrits sur le carnet de prises valaisan. *
 1
 
 2 Permis
@@ -705,12 +681,12 @@ Pour les permis journaliers et deux jours, un supplément de 5 francs maximum es
 2
 
 Les jeunes qui ont atteint l’âge de 13 ans révolus ont droit à une réduction
-de 50 pour cent de la taxe de base. Le tarif adulte est dû dès 16 ans révolus.
+de 50 pour cent de la taxe de base. Le tarif adulte est dû dès 16 ans révolus. *
 3
 
 Les personnes étrangères, en possession d’un permis de séjour et dont le
 domicile est en Valais, s’acquittent du prix du permis fixé pour les personnes
-résidant en Valais.
+résidant en Valais. *
 4
 
 Art. 16
@@ -776,12 +752,12 @@ Pour les permis journaliers et deux jours, un supplément de 5 francs maximum es
 2
 
 Les jeunes qui ont atteint l’âge de 13 ans révolus ont droit à une réduction
-de 50 pour cent de la taxe de base. Le tarif adulte est dû dès 16 ans révolus.
+de 50 pour cent de la taxe de base. Le tarif adulte est dû dès 16 ans révolus. *
 3
 
 Les personnes étrangères, en possession d’un permis de séjour et dont le
 domicile est en Valais, s’acquittent du prix du permis fixé pour les personnes
-résidant en Valais.
+résidant en Valais. *
 4
 
 11
@@ -800,11 +776,10 @@ Art. 18
 
 d) Supplément pour les non-membres
 
-La pêcheuse ou le pêcheur, quel que soit son domicile, non membre d’une
-section de pêche affiliée à la FCVPA, est tenue ou tenu de verser un supplé ment de 80 francs par permis annuel et de 40 francs par permis mi-mensuel
-en compensation du travail de repeuplement effectué par les sections et de
-leur collaboration avec l’Etat pour la pratique de la pêche dans le canton. Ce
-supplément est ristourné à la FCVPA.
+Le titulaire d'un permis de pêche, quel que soit son domicile, non membre
+d’une section de pêche affiliée à la FCVPA, est tenue ou tenu de verser un
+supplément de 80 francs par permis annuel et de 40 francs par permis mimensuel en compensation du travail de repeuplement effectué par les sections et de leur collaboration avec l’Etat pour la pratique de la pêche dans le
+canton. Ce supplément est ristourné à la FCVPA. *
 1
 
 Art. 19
@@ -836,17 +811,15 @@ Art. 21
 
 Surtaxe pour les plans d'eau affermés
 
-La pêcheuse ou le pêcheur qui n'est pas titulaire du permis cantonal ou du
-permis canaux pour l’année en cours, doit payer une surtaxe régalienne d’un
-montant maximal de 50 francs par an, le cas échéant d’un montant de 2
-francs par jour ou de 10 francs pour une semaine.
+Le pêcheur qui n'est pas titulaire du permis cantonal ou du permis canaux
+pour l’année en cours, doit payer une surtaxe régalienne d’un montant maximal de 50 francs par an, le cas échéant d’un montant de 2 francs par jour ou
+de 10 francs pour une semaine. *
 1
 
 Cette perception se fait au moyen de timbres fournis annuellement par le
-service, sur demande de la fermière ou du fermier. La fermière ou le fermier
-est responsable de toute pêche pratiquée dans son plan d’eau. En cas de
-pêche sans timbres sur le document faisant office de permis, elle ou il encourt des sanctions pénales et administratives allant jusqu'à la révocation du
-contrat d’affermage en cas de faute grave ou répétée.
+service, sur demande du fermier. Le fermier est responsable de toute pêche
+pratiquée dans son plan d’eau. En cas de pêche sans timbres sur le document faisant office de permis, il encourt des sanctions pénales et administratives allant jusqu'à la révocation du contrat d’affermage en cas de faute
+grave ou répétée. *
 2
 
 12
@@ -954,26 +927,186 @@ Adoption
 21.02.2024
 15.01.2025
 15.01.2025
+25.02.2026
+25.02.2026
+25.02.2026
+25.02.2026
+25.02.2026
+25.02.2026
+25.02.2026
+25.02.2026
+25.02.2026
+25.02.2026
+25.02.2026
+25.02.2026
+25.02.2026
+25.02.2026
+25.02.2026
+25.02.2026
+25.02.2026
+25.02.2026
+25.02.2026
+25.02.2026
+25.02.2026
+25.02.2026
+25.02.2026
+25.02.2026
+25.02.2026
+25.02.2026
+25.02.2026
+25.02.2026
+25.02.2026
+25.02.2026
+25.02.2026
+25.02.2026
 
 Entrée en vigueur
 21.02.2024
 01.02.2025
 01.02.2025
+25.02.2026
+25.02.2026
+25.02.2026
+25.02.2026
+25.02.2026
+25.02.2026
+25.02.2026
+25.02.2026
+25.02.2026
+25.02.2026
+25.02.2026
+25.02.2026
+25.02.2026
+25.02.2026
+25.02.2026
+25.02.2026
+25.02.2026
+25.02.2026
+25.02.2026
+25.02.2026
+25.02.2026
+25.02.2026
+25.02.2026
+25.02.2026
+25.02.2026
+25.02.2026
+25.02.2026
+25.02.2026
+25.02.2026
+25.02.2026
+25.02.2026
+25.02.2026
 
 Elément
 Acte législatif
 Art. 8 al. 1, e), 1.
 Art. 8 al. 1, e), 2.
+Art. 4 al. 1, e)
+Art. 4 al. 1, f)
+Art. 4 al. 1, g)
+Art. 4 al. 1, h)
+Art. 4 al. 1, i)
+Art. 4 al. 1, j)
+Art. 4 al. 1, k)
+Art. 4 al. 1, l)
+Art. 4 al. 1, m)
+Art. 4 al. 1, n)
+Art. 4 al. 1, o)
+Art. 4 al. 1, p)
+Art. 4 al. 1, q)
+Art. 4 al. 1, r)
+Art. 4 al. 1, s)
+Art. 4 al. 1, t)
+Art. 4 al. 1, u)
+Art. 4 al. 1, v)
+Art. 4 al. 1, w)
+Art. 4 al. 1, x)
+Art. 4 al. 1, y)
+Art. 4 al. 1, z)
+Art. 4 al. 1, aa)
+Art. 4 al. 1, ab)
+Art. 13 al. 1
+Art. 15 al. 3
+Art. 15 al. 4
+Art. 16 al. 3
+Art. 16 al. 4
+Art. 18 al. 1
+Art. 21 al. 1
+Art. 21 al. 2
 
 Modification
 première version
 modifié
 introduit
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
 
 Source publication
 RO/AGS 2024-022
 RO/AGS 2025-013
 RO/AGS 2025-013
+RO/AGS 2026-022
+RO/AGS 2026-022
+RO/AGS 2026-022
+RO/AGS 2026-022
+RO/AGS 2026-022
+RO/AGS 2026-022
+RO/AGS 2026-022
+RO/AGS 2026-022
+RO/AGS 2026-022
+RO/AGS 2026-022
+RO/AGS 2026-022
+RO/AGS 2026-022
+RO/AGS 2026-022
+RO/AGS 2026-022
+RO/AGS 2026-022
+RO/AGS 2026-022
+RO/AGS 2026-022
+RO/AGS 2026-022
+RO/AGS 2026-022
+RO/AGS 2026-022
+RO/AGS 2026-022
+RO/AGS 2026-022
+RO/AGS 2026-022
+RO/AGS 2026-022
+RO/AGS 2026-022
+RO/AGS 2026-022
+RO/AGS 2026-022
+RO/AGS 2026-022
+RO/AGS 2026-022
+RO/AGS 2026-022
+RO/AGS 2026-022
+RO/AGS 2026-022
 
 15
 
@@ -982,27 +1115,187 @@ RO/AGS 2025-013
 Tableau des modifications par disposition
 Elément
 Acte législatif
+Art. 4 al. 1, e)
+Art. 4 al. 1, f)
+Art. 4 al. 1, g)
+Art. 4 al. 1, h)
+Art. 4 al. 1, i)
+Art. 4 al. 1, j)
+Art. 4 al. 1, k)
+Art. 4 al. 1, l)
+Art. 4 al. 1, m)
+Art. 4 al. 1, n)
+Art. 4 al. 1, o)
+Art. 4 al. 1, p)
+Art. 4 al. 1, q)
+Art. 4 al. 1, r)
+Art. 4 al. 1, s)
+Art. 4 al. 1, t)
+Art. 4 al. 1, u)
+Art. 4 al. 1, v)
+Art. 4 al. 1, w)
+Art. 4 al. 1, x)
+Art. 4 al. 1, y)
+Art. 4 al. 1, z)
+Art. 4 al. 1, aa)
+Art. 4 al. 1, ab)
 Art. 8 al. 1, e), 1.
 Art. 8 al. 1, e), 2.
+Art. 13 al. 1
+Art. 15 al. 3
+Art. 15 al. 4
+Art. 16 al. 3
+Art. 16 al. 4
+Art. 18 al. 1
+Art. 21 al. 1
+Art. 21 al. 2
 
 16
 
 Adoption
 21.02.2024
+25.02.2026
+25.02.2026
+25.02.2026
+25.02.2026
+25.02.2026
+25.02.2026
+25.02.2026
+25.02.2026
+25.02.2026
+25.02.2026
+25.02.2026
+25.02.2026
+25.02.2026
+25.02.2026
+25.02.2026
+25.02.2026
+25.02.2026
+25.02.2026
+25.02.2026
+25.02.2026
+25.02.2026
+25.02.2026
+25.02.2026
+25.02.2026
 15.01.2025
 15.01.2025
+25.02.2026
+25.02.2026
+25.02.2026
+25.02.2026
+25.02.2026
+25.02.2026
+25.02.2026
+25.02.2026
 
 Entrée en vigueur
 21.02.2024
+25.02.2026
+25.02.2026
+25.02.2026
+25.02.2026
+25.02.2026
+25.02.2026
+25.02.2026
+25.02.2026
+25.02.2026
+25.02.2026
+25.02.2026
+25.02.2026
+25.02.2026
+25.02.2026
+25.02.2026
+25.02.2026
+25.02.2026
+25.02.2026
+25.02.2026
+25.02.2026
+25.02.2026
+25.02.2026
+25.02.2026
+25.02.2026
 01.02.2025
 01.02.2025
+25.02.2026
+25.02.2026
+25.02.2026
+25.02.2026
+25.02.2026
+25.02.2026
+25.02.2026
+25.02.2026
 
 Modification
 première version
 modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
 introduit
+modifié
+introduit
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
 
 Source publication
 RO/AGS 2024-022
+RO/AGS 2026-022
+RO/AGS 2026-022
+RO/AGS 2026-022
+RO/AGS 2026-022
+RO/AGS 2026-022
+RO/AGS 2026-022
+RO/AGS 2026-022
+RO/AGS 2026-022
+RO/AGS 2026-022
+RO/AGS 2026-022
+RO/AGS 2026-022
+RO/AGS 2026-022
+RO/AGS 2026-022
+RO/AGS 2026-022
+RO/AGS 2026-022
+RO/AGS 2026-022
+RO/AGS 2026-022
+RO/AGS 2026-022
+RO/AGS 2026-022
+RO/AGS 2026-022
+RO/AGS 2026-022
+RO/AGS 2026-022
+RO/AGS 2026-022
+RO/AGS 2026-022
 RO/AGS 2025-013
 RO/AGS 2025-013
+RO/AGS 2026-022
+RO/AGS 2026-022
+RO/AGS 2026-022
+RO/AGS 2026-022
+RO/AGS 2026-022
+RO/AGS 2026-022
+RO/AGS 2026-022
+RO/AGS 2026-022
