@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/156"
 title: "Ordinanza del DFI del 16 dicembre 2016 sui tenori massimi di contaminanti (Ordinanza sui contaminanti, OCont)"
 short: "OCont"
 lang: "it"
-version: "2026-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/156/20260101/it/xml/fedlex-data-admin-ch-eli-cc-2017-156-20260101-it-xml.xml"
+version: "2026-02-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/156/20260225/it/xml/fedlex-data-admin-ch-eli-cc-2017-156-20260225-it-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza del DFI <br>sui tenori massimi di contaminanti
 
 (Ordinanza sui contaminanti, OCont)
 
-del 16 dicembre 2016 (Stato 1° gennaio 2026)
+del 16 dicembre 2016 (Stato 25 febbraio 2026)
 
 Il Dipartimento federale dell’interno (DFI),
 
@@ -328,8 +328,11 @@ Nella somma del limite inferiore il contributo di ciascun epimero non quantifica
 | " | prodotti di macinazione di mais | 750 µg/kg | destinati al consumo umano diretto |
 | " | prodotti di macinazione di mais | 1000 µg/kg | non destinati al consumo umano diretto |
 | Fumonisine (somma di B<sub>1</sub> e B<sub>2</sub>) | cereali da colazione e merende a base di mais | 800 µg/kg |  |
-| " | prodotti della molitura del mais | 1400 µg/kg | meno del 90 %, misurato in peso, delle particelle del prodotto della molitura presenta dimensioni ≤ 500 micrometri, non destinati al consumo umano diretto |
+| " | cereali e altri alimenti a base di mais destinati ai lattanti e ai bambini piccoli | 200 µg/kg |  |
 | " | farina di mais e prodotti della molitura del mais | 2000 µg/kg | almeno il 90 %, misurato in peso, delle particelle del prodotto della molitura presenta dimensioni ≤ 500 micrometri, non destinati al consumo umano diretto |
+| " | mais destinato al consumo umano diretto | 1000 µg/kg | eccetto cereali da colazione e merende a base di mais nonché alimenti a base di mais e altri alimenti destinati ai lattanti e ai bambini piccoli; prodotti a base di mais destinati al consumo umano diretto |
+| " | mais non trasformato | 4000 µg/kg | eccetto mais non trasformato destinato alla molitura ad umido |
+| " | prodotti della molitura del mais | 1400 µg/kg | meno del 90 %, misurato in peso, delle particelle del prodotto della molitura presenta dimensioni ≤ 500 micrometri, non destinati al consumo umano diretto |
 | Ocratossina A | alimenti a base di cereali e altri alimenti destinati ai lattanti e ai bambini piccoli | 0,5 µg/kg |  |
 | " | alimenti a fini medici speciali destinati ai lattanti e ai bambini nella prima infanzia | 0,5 µg/kg |  |
 | " | bevande analcoliche a base di malto | 3 µg/kg |  |
