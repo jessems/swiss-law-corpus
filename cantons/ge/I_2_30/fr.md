@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "I 2 30"
 title: "Loi sur les ventes volontaires aux enchères publiques"
 lang: "fr"
-version: "2021-08-31"
-source: "https://www.lexfind.ch/tolv/247138/fr"
+version: "2026-02-27"
+source: "https://www.lexfind.ch/tolv/259232/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30909"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE I 2 30: Loi sur les ventes volontaires aux enchères publiques (LVVE)
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 31 août 2021
+Dernières modifications au 27 février 2026
 
 Loi sur les ventes volontaires aux
 enchères publiques
@@ -37,7 +37,7 @@ Principe
 1 Toute vente volontaire aux enchères publiques d’objets mobiliers doit être faite par l’intermédiaire d’un huissier
 judiciaire, agissant en qualité d’officier public.
 2 L’huissier peut, sous sa responsabilité, se faire assister par un crieur autorisé par le département de
-l’économie et de l’emploi(9) (ci-après : département).
+l’économie, de l’emploi et de l’énergie(10) (ci-après : département).
 Art. 2
 Exception
 1 Les corporations de droit public peuvent être autorisées par le département à procéder elles-mêmes aux
@@ -238,6 +238,7 @@ Modifications :
 7. n.t. : rectification selon 7C/1, B 2 05 (1/2)
 8. n.t. : rectification selon 7C/1, B 2 05 (1/2)
 9. n.t. : rectification selon 7C/1, B 2 05 (1/2)
+10. n.t. : rectification selon 7C/1, B 2 05 (1/2)
 
 Date
 d'adoption
@@ -258,6 +259,7 @@ vigueur
 04.09.2018
 14.05.2019
 31.08.2021
+27.02.2026
 
 25.06.1994
 30.05.2006
@@ -268,5 +270,6 @@ vigueur
 04.09.2018
 14.05.2019
 31.08.2021
+27.02.2026
 
 Source SILGENEVE PUBLIC, 4
