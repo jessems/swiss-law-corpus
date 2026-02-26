@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "I 2 22.01"
 title: "Règlement d'exécution de la loi sur la restauration, le débit de boissons, l'hébergement et le divertissement"
 lang: "fr"
-version: "2026-01-28"
-source: "https://www.lexfind.ch/tolv/258566/fr"
+version: "2026-02-27"
+source: "https://www.lexfind.ch/tolv/259254/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31995"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE I 2 22.01: Règlement d'exécution de la loi sur la restauration, le débit
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 28 janvier 2026
+Dernières modifications au 27 février 2026
 
 Règlement d'exécution de la loi
 sur la restauration, le débit de
@@ -65,8 +65,8 @@ et pièces complémentaires peuvent être requises.
 6 L’article 62 du présent règlement régit les voies de droit.
 Art. 3
 Autorité compétente
-1 Le département de l’économie et de l’emploi(12) (ci-après : département) est chargé de l'application de la loi et
-du présent règlement.
+1 Le département de l’économie, de l’emploi et de l’énergie (17) (ci-après : département) est chargé de l'application
+de la loi et du présent règlement.
 2 Il délègue cette compétence à la direction de la police du commerce et de lutte contre le travail au noir (13) (ciaprès : la direction(13)).
 Source SILGENEVE PUBLIC, 1
 
@@ -919,7 +919,7 @@ notamment en raison d’un changement de catégorie (locaux exploités de maniè
 ou qui ne sont pas équipés conformément à leur catégorie).
 2 En cas de non-paiement de la taxe annuelle, la direction(13) procède à la révocation de l’autorisation d’exploiter
 après avoir sommé en vain l’exploitant propriétaire ou, lorsque l’exploitant n’est pas le propriétaire de
-l’entreprise, l’exploitant et le propriétaire de s’acquitter de la taxe dans un ultime délai fixé par la direction(13).
+l’entreprise, l’exploitant et le propriétaire de s’acquitter de la taxe dans un ultime délai fixé par la direction (13).
 
 Chapitre III
 
@@ -1697,6 +1697,7 @@ phr. 1, 33/6, 33/7, 33/8, 33/12, 33/15,
 14. n.t. : 31/7g, 35/10, 48/2, 52/2
 15. n.t. : 45/9
 16. n. : 7A
+17. n.t. : rectification selon 7C/1, B 2 05 (3/1)
 
 03.09.2019
 
@@ -1717,9 +1718,11 @@ phr. 1, 33/6, 33/7, 33/8, 33/12, 33/15,
 18.12.2024
 14.05.2025
 21.01.2026
+27.02.2026
 
 01.01.2025
 21.05.2025
 28.01.2026
+27.02.2026
 
 Source SILGENEVE PUBLIC, 25
