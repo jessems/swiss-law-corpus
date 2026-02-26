@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "K 4 25.02"
 title: "Règlement d’exécution de la loi fédérale sur les produits chimiques"
 lang: "fr"
-version: "2024-04-03"
-source: "https://www.lexfind.ch/tolv/238859/fr"
+version: "2026-02-27"
+source: "https://www.lexfind.ch/tolv/259236/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31100"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE K 4 25.02: Règlement d’exécution de la loi fédérale sur les produits 
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 3 avril 2024
+Dernières modifications au 27 février 2026
 
 Règlement d’exécution de la loi
 fédérale sur les produits
@@ -42,19 +42,19 @@ Art. 1
 Autorités compétentes
 1 Le département de la santé et des mobilités, soit pour lui le service de la consommation et des affaires
 vétérinaires, est l'autorité compétente pour l'exécution de la loi fédérale et des ordonnances fédérales dans le
-canton de Genève. Les alinéas 2, 3 et 4 du présent article sont réservés.(14)
+canton de Genève. Les alinéas 2, 3 et 4 du présent article sont réservés. (14)
 2 L’office cantonal de l’agriculture et de la nature du département du territoire est l'autorité compétente pour le
 contrôle des dispositions relatives à l'application des produits phytosanitaires en agriculture et horticulture
 productrice. En cas d'infraction à ces dispositions, il dénonce les faits au service de la consommation et des
-affaires vétérinaires afin que ce dernier prenne les mesures prévues par la loi fédérale.(14)
+affaires vétérinaires afin que ce dernier prenne les mesures prévues par la loi fédérale. (14)
 3 Le service de l'air, du bruit et des rayonnements non ionisants du département du territoire est l'autorité
-compétente pour l'application de l'article 75, alinéa 6, de l'ordonnance fédérale sur les produits chimiques.(14)
-4 L'office cantonal de l'inspection et des relations du travail du département de l’économie et de l’emploi (12) est
-l'autorité compétente pour le contrôle des dispositions relatives à la sécurité et à la santé des travailleurs
-découlant de la loi fédérale sur le travail dans l'industrie, l'artisanat et le commerce, du 13 mars 1964, et de la
-loi fédérale sur l'assurance-accidents, du 20 mars 1981, dans les entreprises et les établissements
-d'enseignement lors de l'utilisation de substances ou préparations, ainsi que prévu à l'article 25, alinéa 2, de la
-loi fédérale.
+compétente pour l'application de l'article 75, alinéa 6, de l'ordonnance fédérale sur les produits chimiques. (14)
+4 L'office cantonal de l'inspection et des relations du travail du département de l’économie, de l’emploi et de
+l’énergie(15) est l'autorité compétente pour le contrôle des dispositions relatives à la sécurité et à la santé des
+travailleurs découlant de la loi fédérale sur le travail dans l'industrie, l'artisanat et le commerce, du 13 mars
+1964, et de la loi fédérale sur l'assurance-accidents, du 20 mars 1981, dans les entreprises et les
+établissements d'enseignement lors de l'utilisation de substances ou préparations, ainsi que prévu à l'article 25,
+alinéa 2, de la loi fédérale.
 Art. 2
 Echange d'informations et collaboration
 Les autorités d'exécution échangent toute information nécessaire à l'accomplissement de leurs tâches et
@@ -129,6 +129,7 @@ Modifications :
 1/4)
 13. n.t. : rectification selon 7C/1, B 2 05 (1/1)
 14. n.t. : 2°cons., 4°cons., 1/1, 1/2, 1/3
+15. n.t. : rectification selon 7C/1, B 2 05 (1/4)
 
 Date
 d'adoption
@@ -182,8 +183,10 @@ vigueur
 
 29.08.2023
 27.03.2024
+27.02.2026
 
 29.08.2023
 03.04.2024
+27.02.2026
 
 Source SILGENEVE PUBLIC, 2
