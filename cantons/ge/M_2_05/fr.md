@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "M 2 05"
 title: "Loi sur la promotion de l'agriculture"
 lang: "fr"
-version: "2021-09-25"
-source: "https://www.lexfind.ch/tolv/247139/fr"
+version: "2026-02-27"
+source: "https://www.lexfind.ch/tolv/259233/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30933"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE M 2 05: Loi sur la promotion de l'agriculture (LPromAgr)
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 25 septembre 2021
+Dernières modifications au 27 février 2026
 
 Loi sur la promotion de
 l'agriculture
@@ -67,7 +67,8 @@ Mise en œuvre
 Sont en particulier favorisés, dans le cadre de la réalisation des buts de la présente loi, le développement
 durable de l’agriculture genevoise, ainsi que l’esprit d’entreprise des agriculteurs et de leurs organisations
 professionnelles.
-Art. 4(10) Champ d’application
+Art. 4(10)
+Champ d’application
 La présente loi s’applique à tous les secteurs de l’agriculture au sens de la loi fédérale.
 Source SILGENEVE PUBLIC, 1
 
@@ -112,7 +113,7 @@ Modes de production
 animales.
 2 Sont en particulier favorisées les reconversions d’exploitations à l’agriculture biologique. (7)
 3 Il soutient également la production animale, le développement de l'élevage et les abattoirs de proximité,
-notamment en application de la législation fédérale en la matière.(7)
+notamment en application de la législation fédérale en la matière. (7)
 Art. 8A(10) Santé des végétaux et protection des cultures
 1 Le département est l’autorité compétente pour l’exécution de la législation fédérale et cantonale en matière
 de santé des végétaux.
@@ -306,7 +307,7 @@ Art. 31
 Montant des contributions et perception(10)
 1 Les contributions visées à l’article 29, alinéa 2, qui s’échelonnent entre 1 franc et 1 000 francs par hectare et
 par unité de gros bétail, sont fixées par voie réglementaire en fonction de la surface agricole utile, du type de
-production et du nombre d’animaux de rente détenus par l’exploitation. (10)
+production et du nombre d’animaux de rente détenus par l’exploitation.(10)
 2 Les contributions relatives aux produits viti-vinicoles sont fixées dans la loi sur la viticulture, du 17 mars 2000.
 3 Ces contributions sont perçues au moyen de bordereaux notifiés par le département et peuvent faire l'objet
 d'une réclamation auprès du département, dans les 30 jours à compter de leur notification.
@@ -346,7 +347,7 @@ Octroi des prestations
 2 Les conditions et charges liées à ces prestations sont définies par voie réglementaire.
 3 Aucune prestation ne peut être octroyée lorsque le bénéficiaire fait l'objet, en vertu de l'article 13 de la loi
 fédérale concernant des mesures en matière de lutte contre le travail au noir, du 17 juin 2005, d'une sanction
-en force prononcée par le département de l’économie et de l’emploi(11).
+en force prononcée par le département de l’économie, de l’emploi et de l’énergie(12).
 Art. 35
 Délégation de compétences
 Le canton peut déléguer certaines tâches d’exécution de la présente loi à des organisations professionnelles
@@ -445,6 +446,8 @@ n.t. : 1/1, 1/2, 4, 5A/1, chap. III, 9 (note),
 a. : 26, 27, 30, 32
 11. n.t. : rectification selon 7C/1, B 2 05
 (34/3)
+12. n.t. : rectification selon 7C/1, B 2 05
+(34/3)
 
 Date
 d'adoption
@@ -487,5 +490,9 @@ vigueur
 31.08.2021
 
 31.08.2021
+
+27.02.2026
+
+27.02.2026
 
 Source SILGENEVE PUBLIC, 7
