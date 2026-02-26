@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "915.21"
 title: "Vollziehungsverordnung zum Gesetz über Standortentwicklung"
 lang: "de"
-version: "2026-01-01"
-source: "https://www.lexfind.ch/tolv/257562/de"
+version: "2026-02-27"
+source: "https://www.lexfind.ch/tolv/259205/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/35294"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ Kanton Zug
 Vollziehungsverordnung zum Gesetz über
 Standortentwicklung
 (Standortentwicklungsverordnung; SEVO)
-Vom 9. Dezember 2025 (Stand 1. Januar 2026)
+Vom 9. Dezember 2025 (Stand 27. Februar 2026)
 
 Der Regierungsrat des Kantons Zug,
 gestützt auf § 3 Abs. 2 und 3, § 4 Abs. 1 und 2, § 6, § 8 Abs. 4 und
@@ -42,7 +42,8 @@ Förderungsberechtigte Unternehmen
 Förderberechtigt sind persönlich und wirtschaftlich zugehörige juristische
 Personen nach §§ 51 und 52 Steuergesetz2), sofern die Voraussetzungen der
 beantragten Förderinstrumente nach §§ 3 ff. erfüllt sind.
-
+2
+Gesuche von Unternehmen in Liquidation oder mit substanziellen Zahlungsausständen können abgelehnt werden. *
 1)
 2)
 
@@ -60,7 +61,8 @@ Geförderte Tätigkeiten
 1
 In den Jahren 2026 bis 2028 werden Unternehmen gefördert, welche die
 Intensität der vorgelagerten Treibhausgasemissionen (Scope 3 Kategorie 1
-«Gekaufte Waren und Dienstleistungen» gemäss GHG-Protokoll) 3) reduzieren.
+«Gekaufte Waren und Dienstleistungen» gemäss GHG-Protokoll 3) oder ISO
+14064) reduzieren. *
 2
 Die Förderung erfolgt durch wirkungsorientierte Beiträge, um überobligatorische Nachhaltigkeitsziele zu erreichen.
 § 4
@@ -69,27 +71,19 @@ Bemessungsgrundlage der Förderung
 Wirkungsorientierte Förderbeiträge werden gewährt, sofern das Unternehmen nachweist, dass:
 a) die Emissionsintensität der eingekauften Waren und Dienstleistungen
 reduziert wurde;
-b) aufgrund dieser Reduktion der Emissionsintensität mindestens 50 000
-Tonnen CO₂-Äquivalente (CO₂eq) eingespart wurden; und
-c) dafür keine Offsets oder ähnliche Instrumente eingesetzt worden sind.
+b) * aufgrund dieser Reduktion der Emissionsintensität weltweit mindestens 50 000 Tonnen CO₂-Äquivalente (CO₂eq) eingespart wurden;
+c) * dafür keine Offsets oder ähnliche Instrumente eingesetzt worden sind;
+und
+d) * das Unternehmen im Geschäftsjahr im Kanton Zug einen Personalaufwand von mindestens 1,5 Millionen Franken hatte.
 2
-Der Nachweis gemäss Abs. 1 erfolgt anhand von branchenüblichen Wirkungskennzahlen im Rahmen der nichtfinanziellen Berichterstattung, die
-von einem staatlich beaufsichtigten Revisionsunternehmen 4) geprüft worden
-ist.
+Der Nachweis gemäss Abs. 1 erfolgt anhand von branchenüblichen Wirkungskennzahlen auf der Basis der geprüften nichtfinanziellen Berichterstattung oder eines geprüften Treibhausgasinventars. Die branchenüblichen
+Wirkungskennzahlen müssen zudem von einem staatlich beaufsichtigten
+Revisionsunternehmen4) geprüft worden sein. *
 § 5
 Berechnung des wirkungsorientierten Förderbeitrags
 1
 Der maximale jährliche wirkungsorientierte Förderumfang berechnet sich
-wie folgt: Anzahl der im massgebenden Jahr eingesparten Tonnen CO ₂eq
-gemäss § 4 Abs. 1 und 2 multipliziert mit 30 Franken.
-
-3. Aufwandseitige Innovationsförderung
-§ 6
-Geförderte Tätigkeiten
-1
-Der aufwandseitigen Innovationsförderung unterliegen:
-a) die innovativen Tätigkeiten gemäss Abs. 2; und
-b) in der Schweiz durchgeführte klinische Studien.
+wie folgt: Anzahl der im massgebenden Jahr im Vergleich zum Vorjahr eingesparten Tonnen CO₂eq gemäss § 4 Abs. 1 und 2 multipliziert mit 30 Franken. *
 
 3)
 4)
@@ -100,8 +94,14 @@ Greenhouse Gas Protokoll; https://ghgprotocol.org/
 Eidgenössische Revisionsaufsichtsbehörde (RAB); https://www.rab-asr.ch/#/publicregister/
 
 915.21
+3. Aufwandseitige Innovationsförderung
+§ 6
+Geförderte Tätigkeiten
+1
+Der aufwandseitigen Innovationsförderung unterliegen:
+a) die innovativen Tätigkeiten gemäss Abs. 2; und
+b) in der Schweiz durchgeführte klinische Studien.
 2
-
 Als innovative Tätigkeiten gelten:
 a) Grundlagenforschung: Die Grundlagenforschung fasst alle Tätigkeiten
 zusammen, die der Aneignung von Grundlagenwissen dienen, ohne
@@ -125,17 +125,18 @@ Unter die Personalaufwendungen für die qualifizierenden innovativen Tätigkeite
 a) der im massgebenden Geschäftsjahr im Kanton Zug steuerlich abzugsfähige Personalaufwand der Mitarbeitenden, die den in § 6 Abs. 2 beschriebenen Tätigkeiten zugerechnet werden können, wobei der Aufwand nach § 60a des Steuergesetzes von der Förderung ausgeschlossen ist; und
 b) der pauschale Zuschlag für Infrastrukturausgaben im Umfang von 35
 Prozent des massgebenden Personalaufwands gemäss Bst. a).
+
 3
+
+915.21
+3
+
 Die Aufwendungen für die Durchführung von klinischen Studien umfassen:
 a) die Sachaufwendungen für die Durchführung von klinischen Studien
 in der Schweiz sowie für die Herstellung der notwendigen Wirkstoffe
 für ebendiese Studien; und
 b) die Aufwendungen für die Durchführung von klinischen Studien in
 der Schweiz durch einen beauftragten Dritten.
-
-3
-
-915.21
 § 8
 Berechnung des aufwandseitigen Förderbeitrags
 1
@@ -164,7 +165,6 @@ wird der Förderbeitrag im gekürzten Umfang trotzdem gewährt.
 Der Regierungsrat legt den allgemein gültigen Höchstbetrag des jährlichen
 Förderbeitrags pro gesuchstellendes Unternehmen oder pro gesuchstellende
 Unternehmensgruppe unter Berücksichtigung der verfügbaren Mittel gemäss § 2 Abs. 1 und 2 GSE 6), der Gesuchslage und der internationalen Entwicklungen auf Antrag der Finanzdirektion fest.
-
 5)
 6)
 
@@ -193,13 +193,15 @@ Auszahlung oder Verrechnung von Beiträgen;
 g) Berichterstattung.
 3
 Gesuche um Ausrichtung von Förderbeiträgen sind bis zum 31. Mai des
-zweiten auf den Geschäftsabschluss folgenden Kalenderjahres einzureichen.
-Auf verspätet eingereichte Gesuche wird nicht eingetreten.
+zweiten auf den Jahresabschluss folgenden Kalenderjahrs (massgebendes
+Geschäftsjahr) einzureichen. Pro Förderjahr kann nur für ein Geschäftsjahr
+ein Fördergesuch gestellt werden. Auf verspätet eingereichte Gesuche wird
+nicht eingetreten. *
 4
 Zum Zeitpunkt der Einreichung des Fördergesuchs muss das gesuchstellende Unternehmen die Voraussetzung der Zugehörigkeit gemäss § 2 Abs. 1
 erfüllen.
 5
-Den Gesuchen ist eine Bestätigung der eingereichten Berechnungsgrundlagen durch die Revisionsstelle beizulegen.
+Den Gesuchen ist die ordentlich geprüfte Jahresrechnung inklusive dazugehörigem Bericht der Revisionsstelle beizulegen. *
 6
 Entscheide können elektronisch über die elektronische Plattform oder
 schriftlich per Post zugestellt werden.
@@ -207,47 +209,142 @@ schriftlich per Post zugestellt werden.
 Auszahlung
 1
 Wird ein Förderbeitrag bewilligt, erfolgt die Auszahlung auf ein vom Unternehmen zu benennendes Konto, sofern keine Verrechnung erfolgt.
-2
-Gesuche, welche bis zum 31. Mai eingereicht werden, gelangen bei Bewilligung im Kalenderjahr der Einreichung zur Auszahlung.
 
 5
+
+915.21
+2
+
+Gesuche, welche bis zum 31. Mai eingereicht werden, gelangen bei Bewilligung im Kalenderjahr der Einreichung zur Auszahlung.
+
+6
 
 915.21
 
 Änderungstabelle - Nach Beschluss
 Beschluss
 09.12.2025
-
-6
+24.02.2026
+24.02.2026
+24.02.2026
+24.02.2026
+24.02.2026
+24.02.2026
+24.02.2026
+24.02.2026
+24.02.2026
 
 Inkrafttreten
 01.01.2026
+27.02.2026
+27.02.2026
+27.02.2026
+27.02.2026
+27.02.2026
+27.02.2026
+27.02.2026
+27.02.2026
+27.02.2026
 
 Element
 Erlass
+§ 2 Abs. 2
+§ 3 Abs. 1
+§ 4 Abs. 1, b)
+§ 4 Abs. 1, c)
+§ 4 Abs. 1, d)
+§ 4 Abs. 2
+§ 5 Abs. 1
+§ 11 Abs. 3
+§ 11 Abs. 5
 
 Änderung
 Erstfassung
+eingefügt
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
 
 GS Fundstelle
 GS 2025/061
+GS 2026/012
+GS 2026/012
+GS 2026/012
+GS 2026/012
+GS 2026/012
+GS 2026/012
+GS 2026/012
+GS 2026/012
+GS 2026/012
+
+7
 
 915.21
 
 Änderungstabelle - Nach Artikel
 Element
 Erlass
+§ 2 Abs. 2
+§ 3 Abs. 1
+§ 4 Abs. 1, b)
+§ 4 Abs. 1, c)
+§ 4 Abs. 1, d)
+§ 4 Abs. 2
+§ 5 Abs. 1
+§ 11 Abs. 3
+§ 11 Abs. 5
+
+8
 
 Beschluss
 09.12.2025
+24.02.2026
+24.02.2026
+24.02.2026
+24.02.2026
+24.02.2026
+24.02.2026
+24.02.2026
+24.02.2026
+24.02.2026
 
 Inkrafttreten
 01.01.2026
+27.02.2026
+27.02.2026
+27.02.2026
+27.02.2026
+27.02.2026
+27.02.2026
+27.02.2026
+27.02.2026
+27.02.2026
 
 Änderung
 Erstfassung
+eingefügt
+geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
 
 GS Fundstelle
 GS 2025/061
-
-7
+GS 2026/012
+GS 2026/012
+GS 2026/012
+GS 2026/012
+GS 2026/012
+GS 2026/012
+GS 2026/012
+GS 2026/012
+GS 2026/012
