@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2023/379"
 title: "Ordinanza del DEFR del 10 luglio 2023 concernente la liberazione di scorte obbligatorie di vaccini della medicina umana"
 lang: "it"
-version: "2024-02-26"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2023/379/20240226/it/xml/fedlex-data-admin-ch-eli-cc-2023-379-20240226-it-xml-2.xml"
+version: "2026-02-27"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2023/379/20260227/it/xml/fedlex-data-admin-ch-eli-cc-2023-379-20260227-it-xml.xml"
 format: "akn"
 ---
 
@@ -12,7 +12,7 @@ format: "akn"
 
 Ordinanza del DEFR<br>concernente la liberazione di scorte obbligatorie di vaccini della medicina umana
 
-del 10 luglio 2023 (Stato 26 febbraio 2024)
+del 10 luglio 2023 (Stato 27 febbraio 2026)
 
 Il Dipartimento federale dell’economia, della formazione e della ricerca (DEFR),
 
@@ -42,15 +42,15 @@ La quantità massima che può essere liberata corrisponde alla differenza tra il
 
 La merce è prelevata dalla scorta obbligatoria previo adeguamento del contratto per la costituzione di scorte obbligatorie stipulato con l’Ufficio federale per l’approvvigionamento economico del Paese (UFAE).
 
-###### Art. 5 Fornitura e uso delle scorte obbligatorie[^3]
+###### Art. 5 Obbligo di fornitura
 
 <sup>1</sup> Un proprietario autorizzato a liberare scorte obbligatorie è tenuto a fornire la merce ai clienti svizzeri.
 
 <sup>2</sup> Il proprietario di scorte obbligatorie può fornire ai clienti soltanto le quantità necessarie per coprire il loro fabbisogno effettivo.
 
-<sup>2bis</sup> Un vaccino antirabbico[^4] prelevato da una scorta obbligatoria può essere utilizzato esclusivamente a scopo di profilassi post-esposizione oppure, in ambito professionale, di profilassi pre-esposizione. Il proprietario di scorte obbligatorie è tenuto a informare i clienti di queste indicazioni d’uso.[^5]
+<sup>2bis</sup> ...[^3]
 
-<sup>3</sup> Il settore specializzato Agenti terapeutici può revocare una liberazione già autorizzata o respingerne una prevista se un proprietario di scorte obbligatorie non adempie ai suoi obblighi secondo i capoversi 1–2<sup>bis</sup>.[^6]
+<sup>3</sup> Il settore specializzato Agenti terapeutici può revocare una liberazione già autorizzata o respingerne una prevista se un proprietario di scorte obbligatorie non adempie ai suoi obblighi secondo i capoversi 1 e 2.
 
 <sup>4</sup> Il proprietario di scorte obbligatorie può rifiutarsi di fornire la merce a clienti insolvibili.
 
@@ -64,11 +64,11 @@ I proprietari sono tenuti a contabilizzare tutte le loro scorte nonché le varia
 
 ###### Art. 8 Opposizioni alle decisioni
 
-Fondandosi sull’articolo 45 della legge del 17 giugno 2016[^7] sull’approv-vigionamento del Paese (LAP), il proprietario di scorte obbligatorie può impugnare mediante opposizione le decisioni del settore specializzato Agenti terapeutici entro cinque giorni dalla notifica della decisione.
+Fondandosi sull’articolo 45 della legge del 17 giugno 2016[^4] sull’approv-vigionamento del Paese (LAP), il proprietario di scorte obbligatorie può impugnare mediante opposizione le decisioni del settore specializzato Agenti terapeutici entro cinque giorni dalla notifica della decisione.
 
 ###### Art. 9 Disposizioni penali
 
-Le infrazioni alle prescrizioni della presente ordinanza sono punite conformemente all’articolo 49 LAP[^8].
+Le infrazioni alle prescrizioni della presente ordinanza sono punite conformemente all’articolo 49 LAP[^5].
 
 ###### Art. 10 Esecuzione
 
@@ -80,9 +80,6 @@ La presente ordinanza entra in vigore il 15 luglio 2023.
 
 [^1]: RS 531.11
 [^2]: Il codice ATC (Anatomical Therapeutic Chemical Classification System) può essere consultato in inglese (versione ufficiale) sul sito del Collaborating Centre for Drug Statistics Methodology dell’Organizzazione mondiale della sanità (OMS) all’indirizzo seguente: www.whocc.no > ATC/DDD Index.
-[^3]: Nuovo testo giusta il n. I dell’O del DEFR del 12 feb. 2024, in vigore dal 26 feb. 2024 al 26 feb. 2026 (RU 2024 71).
-[^4]: Codice ATC J07BG
-[^5]: Introdotto dal n. I dell’O del DEFR del 12 feb. 2024, in vigore dal 26 feb. 2024 al 26 feb. 2026 (RU 2024 71).
-[^6]: Nuovo testo giusta il n. I dell’O del DEFR del 12 feb. 2024, in vigore dal 26 feb. 2024 al 26 feb. 2026 (RU 2024 71).
-[^7]: RS 531
-[^8]: RS 531
+[^3]: Introdotto dalla cifra I dell’O del DEFR del 12 feb. 2024, in vigore dal 26 feb. 2024 al 26 feb. 2026 (RU 2024 71).
+[^4]: RS 531
+[^5]: RS 531

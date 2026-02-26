@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2023/379"
 title: "Ordonnance du DEFR du 10 juillet 2023 sur la libération de réserves obligatoires de vaccins à usage humain"
 lang: "fr"
-version: "2024-02-26"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2023/379/20240226/fr/xml/fedlex-data-admin-ch-eli-cc-2023-379-20240226-fr-xml-2.xml"
+version: "2026-02-27"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2023/379/20260227/fr/xml/fedlex-data-admin-ch-eli-cc-2023-379-20260227-fr-xml.xml"
 format: "akn"
 ---
 
@@ -12,7 +12,7 @@ format: "akn"
 
 Ordonnance du DEFR<br>sur la libération de réserves obligatoires de vaccins à usage humain
 
-du 10 juillet 2023 (État le 26 février 2024)
+du 10 juillet 2023 (État le 27 février 2026)
 
 Le Département fédéral de l’économie, de la formation et de la recherche (DEFR),
 
@@ -42,15 +42,15 @@ La quantité maximale pouvant être libérée correspond à la différence entre
 
 Avant que les vaccins à usage humain ne soient prélevés d’une réserve obligatoire, il faut adapter le contrat de stockage obligatoire conclu avec l’Office fédéral pour l’approvisionnement économique du pays (OFAE).
 
-###### Art. 5 Livraison et utilisation des réserves obligatoires[^4]
+###### Art. 5 Obligation de livrer
 
 <sup>1</sup> Le propriétaire d’une réserve obligatoire ayant reçu une autorisation de libération est tenu de ravitailler les clients suisses.
 
 <sup>2</sup> Il ne peut fournir à un client que la quantité dont ce dernier a effectivement besoin.
 
-<sup>2bis</sup> Un vaccin antirabique[^5] prélevé dans une réserve obligatoire ne doit être administré que dans le cadre d’une prophylaxie post-exposition, ou pré-exposition si c’est à titre professionnel. Le propriétaire d’une réserve obligatoire est tenu d’informer ses clients de ces restrictions d’utilisation.[^6]
+<sup>2bis</sup> …[^4]
 
-<sup>3</sup> Si un propriétaire ne se conforme pas aux obligations prévues aux al. 1 à 2<sup>bis</sup>, le domaine Produits thérapeutiques peut révoquer son autorisation de libérer une réserve obligatoire ou refuser de lui en accorder d’autres.[^7]
+<sup>3</sup> Tant qu’un propriétaire n’a pas honoré les obligations prévues aux al. 1 et 2, le domaine produits thérapeutiques peut révoquer son autorisation de libérer une réserve obligatoire ou refuser de lui en accorder d’autres.
 
 <sup>4</sup> Le propriétaire d’une réserve obligatoire peut refuser de livrer des vaccins à usage humain à un client qui n’est pas solvable.
 
@@ -64,11 +64,11 @@ Les propriétaires sont tenus de comptabiliser tous leurs stocks, ainsi que les 
 
 ###### Art. 8 Opposition
 
-En vertu de l’art. 45 de la loi du 17 juin 2016 sur l’approvisionnement du pays (LAP)[^8], le propriétaire d’une réserve obligatoire peut s’opposer par écrit à une décision du domaine Produits thérapeutiques dans les cinq jours qui suivent sa notification.
+En vertu de l’art. 45 de la loi du 17 juin 2016 sur l’approvisionnement du pays (LAP)[^5], le propriétaire d’une réserve obligatoire peut s’opposer par écrit à une décision du domaine Produits thérapeutiques dans les cinq jours qui suivent sa notification.
 
 ###### Art. 9 Dispositions pénales
 
-Les infractions aux dispositions de la présente ordonnance sont punies conformément à l’art. 49 LAP[^9].
+Les infractions aux dispositions de la présente ordonnance sont punies conformément à l’art. 49 LAP[^6].
 
 ###### Art. 10 Exécution
 
@@ -81,9 +81,6 @@ La présente ordonnance entre en vigueur le 15 juillet 2023.
 [^1]: RS 531.11
 [^2]: Les codes ATC (Anatomical Therapeutic Chemical Classification System) peuvent être consultés en anglais (version officielle) sur le site du Centre collaborateur de l’OMS pour la méthodologie sur les statistiques pharmaceutiques à l’adresse suivante: www.whocc.no > ATC/DDD Index.
 [^3]: Nouvelle expression selon le ch. I de l’O du DEFR du 12 fév. 2024, en vigueur depuis le 26 fév. 2024 (RO 2024 71).
-[^4]: Nouvelle teneur selon le ch. I de l’O du DEFR du 12 fév. 2024, en vigueur du 26 fév. 2024 au 26 fév. 2026 (RO 2024 71).
-[^5]: Code ATC J07BG
-[^6]: Introduit par le ch. I de l’O du DEFR du 12 fév. 2024, en vigueur du 26 fév. 2024 au 26 fév. 2026 (RO 2024 71).
-[^7]: Nouvelle teneur selon le ch. I de l’O du DEFR du 12 fév. 2024, en vigueur du 26 fév. 2024 au 26 fév. 2026 (RO 2024 71).
-[^8]: RS 531
-[^9]: RS 531
+[^4]: Introduit par le ch. I de l’O du DEFR du 12 fév. 2024, en vigueur du 26 fév. 2024 au 26 fév. 2026 (RO 2024 71).
+[^5]: RS 531
+[^6]: RS 531
