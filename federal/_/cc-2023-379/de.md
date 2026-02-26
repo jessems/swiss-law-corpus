@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2023/379"
 title: "Verordnung des WBF vom 10. Juli 2023 über die Pflichtlagerfreigabe von Impfstoffen der Humanmedizin"
 lang: "de"
-version: "2024-02-26"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2023/379/20240226/de/xml/fedlex-data-admin-ch-eli-cc-2023-379-20240226-de-xml-2.xml"
+version: "2026-02-27"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2023/379/20260227/de/xml/fedlex-data-admin-ch-eli-cc-2023-379-20260227-de-xml.xml"
 format: "akn"
 ---
 
@@ -12,7 +12,7 @@ format: "akn"
 
 Verordnung des WBF <br>über die Pflichtlagerfreigabe von Impfstoffen der Humanmedizin
 
-vom 10. Juli 2023 (Stand am 26. Februar 2024)
+vom 10. Juli 2023 (Stand am 27. Februar 2026)
 
 Das Eidgenössische Departement für Wirtschaft, Bildung und Forschung (WBF),
 
@@ -42,15 +42,15 @@ Die Menge, die höchstens freigegeben werden kann, entspricht der Differenz zwis
 
 Vor der Entnahme der Ware aus dem Pflichtlager ist der Pflichtlagervertrag mit dem Bundesamt für wirtschaftliche Landesversorgung (BWL) anzupassen.
 
-###### Art. 5 Lieferung und Verwendung von Pflichtlagerware[^3]
+###### Art. 5 Lieferpflicht
 
 <sup>1</sup> Hat ein Pflichtlagerhalter die Freigabe erhalten, so ist er verpflichtet, die schweizerische Kundschaft mit der Ware zu beliefern.
 
 <sup>2</sup> Der Pflichtlagerhalter darf Kundinnen und Kunden nur die Mengen liefern, die diese benötigen, um ihren effektiven Bedarf zu decken.
 
-<sup>2bis</sup> Der Tollwut-Impfstoff[^4] aus dem Pflichtlager darf ausschliesslich zur postexpositionellen oder zur beruflich bedingten präexpositionellen Prophylaxe angewendet werden. Der Pflichtlagerhalter ist verpflichtet, seine Kundinnen und Kunden über den zulässigen Anwendungsbereich zu informieren.[^5]
+<sup>2bis</sup> ...[^3]
 
-<sup>3</sup> Der Fachbereich Heilmittel kann eine bewilligte Freigabe widerrufen oder eine geplante Freigabe verweigern, wenn ein Pflichtlagerhalter seinen Pflichten nach den Absätzen 1–2<sup>bis</sup> nicht nachkommt.[^6]
+<sup>3</sup> Der Fachbereich Heilmittel kann eine bewilligte Freigabe widerrufen oder eine geplante Freigabe verweigern, wenn ein Pflichtlagerhalter seinen Pflichten nach den Absätzen 1 und 2 nicht nachkommt.
 
 <sup>4</sup> Der Pflichtlagerhalter kann die Lieferung der Ware verweigern, wenn die Kundin oder der Kunde zahlungsunfähig ist.
 
@@ -64,11 +64,11 @@ Die Pflichtlagerhalter sind verpflichtet, über sämtliche Vorräte und Verände
 
 ###### Art. 8 Einsprachen gegen Verfügungen
 
-Gegen Verfügungen des Fachbereichs Heilmittel kann der Pflichtlagerhalter gestützt auf Artikel 45 des Landesversorgungsgesetzes vom 17. Juni 2016[^7] (LVG) innerhalb von fünf Tagen nach Eröffnung Einsprache erheben.
+Gegen Verfügungen des Fachbereichs Heilmittel kann der Pflichtlagerhalter gestützt auf Artikel 45 des Landesversorgungsgesetzes vom 17. Juni 2016[^4] (LVG) innerhalb von fünf Tagen nach Eröffnung Einsprache erheben.
 
 ###### Art. 9 Strafbestimmungen
 
-Widerhandlungen gegen die Vorschriften dieser Verordnung werden nach Artikel 49 LVG[^8] bestraft.
+Widerhandlungen gegen die Vorschriften dieser Verordnung werden nach Artikel 49 LVG[^5] bestraft.
 
 ###### Art. 10 Vollzug
 
@@ -80,9 +80,6 @@ Diese Verordnung tritt am 15. Juli 2023 in Kraft.
 
 [^1]: SR 531.11
 [^2]: Der ATC-Code (Anatomical Therapeutic Chemical Classification System) kann auf Englisch (offizielle Fassung) auf der Website des Collaborating Centre for Drug Statistics Methodology der Weltgesundheitsorganisation (WHO) unter folgender Adresse abgerufen werden: www.whocc.no > ATC/DDD Index.
-[^3]: Fassung gemäss Ziff. I der V des WBF vom 12. Febr. 2024, in Kraft vom 26. Febr. 2024 bis zum 26. Febr. 2026 (AS 2024 71).
-[^4]: ATC-Code J07BG
-[^5]: Eingefügt durch Ziff. I der V des WBF vom 12. Febr. 2024, in Kraft vom 26. Febr. 2024 bis zum 26. Febr. 2026 (AS 2024 71).
-[^6]: Fassung gemäss Ziff. I der V des WBF vom 12. Febr. 2024, in Kraft vom 26. Febr. 2024 bis zum 26. Febr. 2026 (AS 2024 71).
-[^7]: SR 531
-[^8]: SR 531
+[^3]: Eingefügt durch Ziff. I der V des WBF vom 12. Febr. 2024, in Kraft vom 26. Febr. 2024 bis zum 26. Febr. 2026 (AS 2024 71).
+[^4]: SR 531
+[^5]: SR 531
