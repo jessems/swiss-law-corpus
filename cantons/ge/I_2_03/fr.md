@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "I 2 03"
 title: "Loi sur l’exercice des professions ou industries permanentes, ambulantes et temporaires"
 lang: "fr"
-version: "2024-09-01"
-source: "https://www.lexfind.ch/tolv/245581/fr"
+version: "2026-02-27"
+source: "https://www.lexfind.ch/tolv/259243/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31330"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE I 2 03: Loi sur l’exercice des professions ou industries permanentes, amb
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 1er septembre 2024
+Dernières modifications au 27 février 2026
 
 Loi sur l’exercice des
 professions ou industries
@@ -38,7 +38,7 @@ Industries permanentes
 Art. 1
 1 Toute personne qui, pour la première fois, exerce à domicile une profession libérale, commerciale ou
 industrielle, ou qui la reprend après l’avoir précédemment exercée, doit, au préalable, se faire inscrire au
-département des finances, des ressources humaines et des affaires extérieures (22). Les étrangers doivent, en
+département des finances, des ressources humaines et des affaires extérieures(22). Les étrangers doivent, en
 outre, obtenir l’autorisation du Conseil d’Etat et être au bénéfice d’un permis d’établissement.
 2 C’est sous réserve des dispositions spéciales régissant certaines professions, ainsi que de l’inscription au
 registre du commerce dans les cas prévus par la loi.
@@ -67,7 +67,7 @@ Professions ambulantes et temporaires
 
 Art. 4(11)
 1 L’exercice de toute profession ambulante ou temporaire est assujetti à l’obtention préalable d’une patente
-délivrée par le département de l’économie et de l’emploi(20) (ci-après : département).
+délivrée par le département de l’économie, de l’emploi et de l’énergie (23) (ci-après : département).
 2 La vente ambulante ou temporaire d’alcool, de produits du tabac et de produits assimilés au tabac est régie
 par la loi sur la remise à titre gratuit et la vente à l’emporter de boissons alcooliques, de produits du tabac et de
 produits assimilés au tabac, du 17 janvier 2020.(19)
@@ -211,9 +211,9 @@ a) à ceux qui ne se conforment pas aux lois et règlements et notamment à ceux
 conditions prévues par la présente loi et par les règlements spéciaux sur l’exercice de certains commerces
 et industries;
 b) à ceux qui, n’étant pas genevois, ne sont pas porteurs d’une attestation ou d’un permis de séjour ou
-d’établissement ou encore d’une autorisation régulière de séjour temporaire.(8)
+d’établissement ou encore d’une autorisation régulière de séjour temporaire. (8)
 L’obligation préalable de prendre un permis ne peut cependant être imposée pour la délivrance des
-patentes exigées pour l’exercice des professions prévues à l’article 6, alinéa 1, 2e phrase, et alinéa 2, lettre
+patentes exigées pour l’exercice des professions prévues à l’article 6, alinéa 1, 2 e phrase, et alinéa 2, lettre
 a, de cet article;
 c) à ceux qui ont encouru, dans les 5 ans qui précèdent leur demande, une condamnation pour crime, délit,
 contravention de mendicité ou de vagabondage;
@@ -628,6 +628,7 @@ a. : chap. V, 31, 32, 33, 34, 35, 36, 37
 20. n.t. : rectification selon 7C/1, B 2 05 (4/1)
 21. n.t. : 20/2
 22. n.t. : rectification selon 7C/1, B 2 05 (1/1)
+23. n.t. : rectification selon 7C/1, B 2 05 (4/1)
 
 Date
 d'adoption
@@ -690,11 +691,13 @@ vigueur
 31.08.2021
 02.03.2023
 29.08.2023
+27.02.2026
 
 14.05.2019
 04.07.2020
 31.08.2021
 01.09.2024
 29.08.2023
+27.02.2026
 
 Source SILGENEVE PUBLIC, 8
