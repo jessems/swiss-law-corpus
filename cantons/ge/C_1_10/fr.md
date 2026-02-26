@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "C 1 10"
 title: "Loi sur l’instruction publique"
 lang: "fr"
-version: "2024-09-01"
-source: "https://www.lexfind.ch/tolv/245582/fr"
+version: "2026-02-27"
+source: "https://www.lexfind.ch/tolv/259244/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31331"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE C 1 10: Loi sur l’instruction publique (LIP)
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 1er septembre 2024
+Dernières modifications au 27 février 2026
 
 Loi sur l’instruction publique
 (LIP)
@@ -171,7 +171,7 @@ département toutes les infractions aux lois et règlements.
 9 Les autorités communales peuvent visiter un établissement scolaire après autorisation du département.
 10 L’accueil à journée continue des élèves du degré primaire de l’enseignement public est de la compétence
 exclusive des communes, conformément à la loi sur la répartition des tâches entre les communes et le canton
-(1er train), du 18 mars 2016, et à la loi sur l’accueil à journée continue, du 22 mars 2019.(8)
+(1er train), du 18 mars 2016, et à la loi sur l’accueil à journée continue, du 22 mars 2019. (8)
 Art. 9
 Commissions consultatives
 1 Le département peut constituer des commissions consultatives.
@@ -552,7 +552,7 @@ privées.(17)
 un nombre suffisant de cours en français, permettant aux élèves d’être intégrés dans la société locale. (17)
 5 Le département peut exiger de la direction de l’école privée, respectivement des parents en cas de
 scolarisation à domicile, les renseignements et les documents nécessaires et charger un de ses représentants
-de visiter les locaux, d’assister à l’enseignement et de procéder à l’évaluation des élèves. (17)
+de visiter les locaux, d’assister à l’enseignement et de procéder à l’évaluation des élèves.(17)
 6 Si le département constate que l’enseignement donné dans une école privée ou à domicile est insuffisant, il
 prend les mesures destinées à garantir le droit à l’éducation de l’élève; il met notamment en demeure les parents
 de les envoyer dans une autre école, de les confier à d’autres professeurs ou de les scolariser à l’école
@@ -572,8 +572,8 @@ l’amende.
 
 Chapitre VIII
 
-Dispositions générales communes aux degrés primaire et secondaires
-I et II et tertiaire B
+Dispositions générales communes aux degrés primaire et
+secondaires I et II et tertiaire B
 
 Art. 46
 Année scolaire
@@ -638,7 +638,7 @@ comme les frais de transport, d’hébergement, de repas ou pour le coût du bil
 manifestation culturelle ou sportive. A l’école obligatoire, la participation des élèves aux sorties, notamment les
 sorties culturelles, sportives et les camps, est obligatoire. Dans ce cas, la participation financière demandée
 aux élèves ne peut pas dépasser le montant des frais économisés par les parents en raison de l’absence de
-leur enfant. Le coût additionnel est pris en charge par le canton et les communes.(15)
+leur enfant. Le coût additionnel est pris en charge par le canton et les communes. (15)
 4 Un émolument pour l’établissement d’attestations particulières et de duplicatas peut être fixé par règlement
 du Conseil d’Etat.
 5 Une participation aux frais d’inscription est demandée dans certaines filières du degré tertiaire B aux candidats
@@ -792,7 +792,7 @@ Organisation et admission
 
 Art. 67
 Durée
-Le degré secondaire I (cycle d’orientation) dure 3 ans. Il comprend les 9e, 10e et 11e années de la scolarité
+Le degré secondaire I (cycle d’orientation) dure 3 ans. Il comprend les 9 e, 10e et 11e années de la scolarité
 obligatoire.
 Art. 68
 Programme d’études et moyens d’enseignement
@@ -1208,8 +1208,8 @@ Formation continue des adultes
 
 Art. 104 Rôle du département et d’autres départements
 1 Le département est chargé de l’application de la loi sur la formation continue des adultes, du 18 mai 2000.
-2 Demeurent réservées les compétences dévolues au département de l’économie et de l’emploi(14), en
-application de la loi sur la formation professionnelle, du 15 juin 2007.
+2 Demeurent réservées les compétences dévolues au département de l’économie, de l’emploi et de l’énergie (20),
+en application de la loi sur la formation professionnelle, du 15 juin 2007.
 Art. 105 Financement
 Les dépenses affectées à la formation continue figurent au budget de l’Etat. Des émoluments peuvent être
 perçus.
@@ -1251,8 +1251,8 @@ des 31 mai et 27 septembre 2001, qui assure en exclusivité la formation profess
 metteurs en scène.
 Art. 107
 
-Utilisation des médias, images et technologies de l’information et de la communication dans
-les écoles
+Utilisation des médias, images et technologies de l’information et de la communication
+dans les écoles
 1 L’utilisation des médias, images et technologies de l’information et de la communication (MITIC) et leurs accès
 dans les écoles sont réglés dans des directives du département.
 2 Le département prend toutes les mesures adéquates pour assurer la gestion du parc informatique et son
@@ -1272,7 +1272,10 @@ Chapitre XVI
 
 [Art. 108, 109, 110, 111, 112, 113](8)
 
-Chapitre XVII Dispositions propres aux élèves
+Chapitre XVII
+
+Dispositions propres aux élèves
+
 Art. 114 Droits des élèves
 1 Chaque élève a droit, dans le cadre scolaire, à une protection particulière de son intégrité physique et
 psychique et au respect de sa dignité.
@@ -1718,7 +1721,7 @@ Disposition transitoire relative à l’âge de la retraite pour l’enseignemen
 la loi sur l’instruction publique, du 6 novembre 1940)
 1 Les pensions complémentaires en cours de versement en faveur des enseignants du primaire à la retraite à
 la date de l’entrée en vigueur de l’article 127, alinéa 1, dans sa teneur issue de la loi 11308, du 20 décembre
-2013, sont garanties et payées selon les termes de l’article 127, alinéas 2, 2 e et 3e phrases, 3, 4 et 5, dans sa
+2013, sont garanties et payées selon les termes de l’article 127, alinéas 2, 2e et 3e phrases, 3, 4 et 5, dans sa
 Source SILGENEVE PUBLIC, 26
 
 rsGE C 1 10: Loi sur l’instruction publique (LIP)
@@ -1732,7 +1735,8 @@ RSG
 
 Intitulé
 
-C 1 10 L sur l’instruction publique
+C 1 10
+L sur l’instruction publique
 Modifications :
 1. n.t. : 147
 2. n. : 111/4; n.t. : 111/1, 113
@@ -1761,6 +1765,8 @@ a. : chap. XVI, 108, 109, 110, 111, 112,
 17. n. : (d. : 43/2-4 >> 43/4-6) 43/2, 43/3
 18. n.t. : 137/2
 19. n. : 141A; n.t. : 147/2; a. : 147/1
+20. n.t. : rectification selon 7C/1, B 2 05
+(104/2)
 
 Date
 d'adoption
@@ -1817,11 +1823,13 @@ vigueur
 24.03.2023
 23.11.2023
 26.01.2024
+27.02.2026
 
 30.04.2022
 01.07.2023
 20.05.2023
 01.09.2024
 11.05.2024
+27.02.2026
 
 Source SILGENEVE PUBLIC, 27
