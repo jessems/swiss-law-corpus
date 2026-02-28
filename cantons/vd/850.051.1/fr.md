@@ -3,14 +3,14 @@ jurisdiction: "VD"
 number: "850.051.1"
 title: "RÈGLEMENT d'application de la loi du 2 décembre 2003 sur l'action sociale vaudoise"
 lang: "fr"
-version: "2023-03-01"
-source: "https://www.lexfind.ch/tolv/256431/fr"
+version: "2026-03-01"
+source: "https://www.lexfind.ch/tolv/263747/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22130"
 format: "pdf"
 ---
 
-Entrée en vigueur dès le 01.03.2023 jusqu'au 28.02.2026 (Actuelle)
-Document généré le : 05.12.2025
+Entrée en vigueur dès le 01.03.2026 jusqu'au 31.12.2026 (Actuelle)
+Document généré le : 24.11.2026
 
 RÈGLEMENT
 850.051.1
@@ -769,23 +769,17 @@ précitée.
 
 Art. 22a
 
-Frais de loyer 4, 6, 8
+Frais de loyer 4, 6, 8, 11
 
-1 Lorsque le taux de vacance cantonal est inférieur à 1,5%, le département en charge de l'action
+1 ...
+1bis ...
+2 Lorsque les frais de loyer dépassent le barème, le loyer effectif est pris en charge au plus tard jusqu'à
 
-sociale[B] peut fixer un taux de majoration des frais de loyer d'au maximum 20%.
+l'échéance du bail ou jusqu'à une année dès l'octroi du RI si le bail est conclu pour plus d'une année. Le
+dépassement du barème est toutefois plafonné à Fr. 800.-- pour une personne seule et à Fr. 1'200.-pour une famille.
+3 En cas de modification du barème des normes en cours de droit, les dispositions d'accompagnement
 
-1bis Ce taux de majoration ne s'applique pas aux frais de loyer des jeunes adultes visés à l'article 31,
-
-alinéa 2bis LASV[A].
-
-2 Lorsque les frais de loyer dépassent le barème, taux de majoration compris, le loyer effectif est pris en
-
-charge au plus tard jusqu'à l'échéance du bail ou jusqu'à une année dès l'octroi du RI si le bail est
-conclu pour plus d'une année. Le dépassement du barème est toutefois plafonné à Fr. 800.-- pour une
-personne seule et à Fr. 1'200.-- pour une famille.
-[A] Loi du 02.12.2003 sur l'action sociale vaudoise (BLV 850.051)
-[B] Voir l'organigramme de l'Etat de Vaud
+pour les frais de loyer prévues en début de droit s'appliquent au bénéficiaire RI par analogie.
 
 Art. 22b
 
@@ -819,15 +813,16 @@ ponctuelle peut être allouée au jeune adulte sans formation achevée et sans a
 
 jeunes adultes visés à l'article 31, alinéa 2 bis LASV, permet au bénéficiaire de faire face à un besoin
 essentiel, concret et urgent.
-4
-6
-8
-5
 
 Modifié par le règlement du 11.01.2012 entré en vigueur le 01.01.2012
 Modifié par le règlement du 28.09.2016 entré en vigueur le 01.01.2017
+8
 Modifié par le règlement du 27.03.2019 entré en vigueur le 01.01.2019
+11 Modifié par le règlement du 10.09.2025 entré en vigueur le 01.03.2026
+5
 Modifié par le règlement du 16.05.2012 entré en vigueur le 01.01.2013
+4
+6
 
 11
 
@@ -1535,23 +1530,43 @@ Art. 56
 
 sociales est abrogé.
 
+Art. 56a
+
+Dispositions transitoires de la modification du 10 septembre 2025 11
+
+1 Le nouveau barème de loyer entre en vigueur au 1er mars 2026, à l'exception de celui pour les jeunes
+
+adultes visés à l'article 31, alinéa 2bis LASV, pour lesquels l'entrée en vigueur du nouveau barème sera
+fixée ultérieurement par arrêté du Conseil d'Etat et pour lesquels le barème actuel demeure entre-temps
+en vigueur.
+2 L'ancien droit reste applicable pendant 2 ans à compter de l'entrée en vigueur de la présente
+
+modification aux bénéficiaires du RI dont un montant est alloué pour les frais de loyer et pour lesquels
+la modification du barème des normes entraîne une diminution ou une perte du montant relatif aux
+frais de loyer pris en charge.
+3 Le barème des normes fixant les frais de loyer défini à l'article 22 ne s'applique qu'aux prestations
+
+versées après l'entrée en vigueur de la présente modification.
+
 Art. 57
 1 Le Département de la santé et de l'action sociale est chargé de l'exécution du présent règlement qui
 
 entre en vigueur le 1er janvier 2006.
 
-Annexes 3, 4, 5, 6, 10
+Annexes 3, 4, 5, 6, 10, 11
 1. Bareme RI
 
+Modifié par le règlement du 10.09.2025 entré en vigueur le 01.03.2026
 Modifié par le règlement du 16.01.2008 entré en vigueur le 01.02.2008
+4
 Modifié par le règlement du 11.01.2012 entré en vigueur le 01.01.2012
 5
 Modifié par le règlement du 16.05.2012 entré en vigueur le 01.01.2013
 6
 Modifié par le règlement du 28.09.2016 entré en vigueur le 01.01.2017
 10 Modifié par le règlement du 01.02.2023 entré en vigueur le 01.03.2023
+11
 3
-4
 
 21
 
@@ -1599,85 +1614,86 @@ Fr. 67.- pour une famille monoparentale
 FORFAIT : entretien jeunes adultes 18-25 ans (art. 31 al. 2bis LASV)
 Fr. 809.Supplément forfaitaire Fr. 202.-
 
-LOYER : les montants régionaux maximum admis sont les suivants :
-
-Jeune 18-25 ans seul ou
-en colocation
-(art. 31 LASV al. 2 bis
-LASV)
-Régions
-Groupe 1
-Morges-Aubonne-Cossonay
-Nyon
-Groupe 2
-Est lausannois-Oron-Lavaux
-Jura-Nord vaudois
-Lausanne
-Ouest lausannois
-Prilly-Echallens
-Riviera
-Groupe 3
-Bex
-Broye-Vully
+LOYER : les montants maximum admis par zone sont les suivants :
 
 Personne seule
 
+Zones
+A
+B
+C
+D
+E
+F
+
+1 personne
+
+Fr.
+1'200.Charges en sus
+1'200.Charges en sus
+1'100.Charges en sus
+1'015.Charges en sus
+925.Charges en sus
+775.Charges en sus
+
 Ménage
-
-1 pers.
-
-2 pers.
-
-3 pers.
-
-4 pers.
-
-5 pers. et +
+2 personnes
 
 Fr.
+1'600.Charges en sus
+1'600.Charges en sus
+1'450.Charges en sus
+1'300.Charges en sus
+1'100.Charges en sus
+950.Charges en sus
+
+3 personnes
 
 Fr.
+2'300.Charges en sus
+2'300.Charges en sus
+2'100.Charges en sus
+1'800.Charges en sus
+1'475.Charges en sus
+1'200.Charges en sus
+
+4 personnes
 
 Fr.
+2'300.Charges en sus
+2'300.Charges en sus
+2'100.Charges en sus
+1'800.Charges en sus
+1'475.Charges en sus
+1'200.Charges en sus
+
+5 personnes et plus
 
 Fr.
+2'600.Charges en sus
+2'600.Charges en sus
+2'400.Charges en sus
+2'400.Charges en sus
+1'950.Charges en sus
+1'550.Charges en sus
 
+LOYER : les montants maximum admis par zone pour les jeunes 18-25 ans seul ou en colocation (art. 31 al. 2 bis LASV) sont les suivants :
+
+Jeune 18-25 ans seul ou en colocation (art. 31 al. 2 bis LASV)
+
+Zones
+A
+B
+C
+D
+E
+F
+
+JAD
 Fr.
-
-Fr.
-
-697.charges en comprises
-
-936.charges en sus
-
-1'106.charges en sus
-
-1'607.charges en sus
-
-1'607.charges en sus
-
-2'019.charges en sus
-
-666.charges en comprises
-
-842.charges en sus
-
-1'007.charges en sus
-
-1'485.-.charges en sus
-
-1'485.charges en sus
-
-1'870.charges en sus
-
-584.charges en comprises
-
-787.charges en sus
-
-930.charges en sus
-
-1'348.charges en sus
-
-1'348.charges en sus
-
-1'678.charges en sus
+924.Charges comprises
+924.Charges comprises
+847.Charges comprises
+782.Charges comprises
+713.Charges comprises
+597.Charges comprises
