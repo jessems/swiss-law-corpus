@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/170"
 title: "Ordonnance du 25 novembre 1998 sur l'organisation du gouvernement et de l'administration (OLOGA)"
 short: "OLOGA"
 lang: "fr"
-version: "2026-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/170/20260101/fr/xml/fedlex-data-admin-ch-eli-cc-1999-170-20260101-fr-xml-2.xml"
+version: "2026-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/170/20260301/fr/xml/fedlex-data-admin-ch-eli-cc-1999-170-20260301-fr-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur l’organisation du gouvernement et de l’administration
 
 (OLOGA)
 
-du 25 novembre 1998 (État le 1<sup>er</sup> janvier 2026)
+du 25 novembre 1998 (État le 1<sup>er</sup> mars 2026)
 
 Le Conseil fédéral suisse,
 
@@ -1059,7 +1059,7 @@ L’administration fédérale se compose des unités suivantes:
 |  |  |  |  |  | Aucune |
 |  |  |  | **2.2** | **Corporations, établissements et fondations devenus juridiquement autonomes:** |  |
 |  |  |  |  | 2.2.1 | Schweizerisches Nationalmuseum (SNM) Musée national suisse (MNS) Museo nazionale svizzero (MNS) Museum naziunal svizzer (MNS) |
-|  |  |  |  | 2.2.2 | Pro Helvetia Pro Helvetia Pro Helvetia Pro Helvetia |
+|  |  |  |  | 2.2.2 | Schweizer Kulturstiftung (Pro Helvetia) Fondation suisse pour la culture (Pro Helvetia) Fondazione svizzera per la cultura (Pro Helvetia) Fundaziun culturala svizra (Pro Helvetia) |
 |  |  |  |  | 2.2.3 | Schweizerisches Heilmittelinstitut (Swissmedic) Institut suisse des produits thérapeutiques (Swissmedic) Istituto svizzero per gli agenti terapeutici (Swissmedic) Institut svizzer per products terapeutics (Swissmedic) |
 |  |  |  |  | 2.2.4 | Ausgleichsfonds AHV/IV/EO (Compenswiss) Fonds de compensation AVS/AI/APG (compenswiss) Fondi di compensazione AVS/AI/IPG (compenswiss) Fonds da cumpensaziun AVS/AI/UCG (Compenswiss) |
 |  |  |  | **2.3** | **Sociétés anonymes dans lesquelles la Confédération détient une participation majoritaire:** |  |
@@ -1075,8 +1075,8 @@ L’administration fédérale se compose des unités suivantes:
 |  |  | **2.** | **Unités de l’administration fédérale**décentralisée**:** |  |  |
 |  |  |  | **2.1** | **Unités administratives sans personnalité juridique devenues autonomes sur le plan organisationnel:** |  |
 |  |  |  |  | 2.1.1 | *abrogé* |
-|  |  |  |  | 2.1.2 | Dienst Überwachung Post- und Fernmeldeverkehr (ÜPF) Service Surveillance de la correspondance par poste et télécommunication (SCPT) Servizio Sorveglianza della corrispondenza postale e del traffico delle telecomunicazioni (SCPT) Servetsch Surveglianza da la correspundenza postala e dal traffic da telecommunicaziun (SCPT) |
-|  |  |  |  | 2.1.3 | Kommission zur Verhütung von Folter Commission de prévention de la torture Commissione per la prevenzione della tortura Cumissiun per la prevenziun cunter la tortura |
+|  |  |  |  | 2.1.2 | Dienst Überwachung Post- und Fernmeldeverkehr <br>(Dienst ÜPF) Service Surveillance de la correspondance par poste et télécommunication (Service SCPT) Servizio Sorveglianza della corrispondenza postale e <br>del traffico delle telecomunicazioni (Servizio SCPT) Servetsch Surveglianza da la correspundenza postala e dal traffic da telecommunicaziun (Servetsch SCPT) |
+|  |  |  |  | 2.1.3 | Nationale Kommission zur Verhütung von Folter (NKVF) Commission nationale de prévention de la torture (CNPT) Commissione nazionale per la prevenzione della tortura (CNPT) Cumissiun naziunala per la prevenziun cunter la tortura (CNPT) |
 |  |  |  | **2.2** | **Corporations, établissements et fondations devenus juridiquement autonomes:** |  |
 |  |  |  |  | 2.2.1 | Schweizerisches Institut für Rechtsvergleichung (SIR) Institut suisse de droit comparé (ISDC) Istituto svizzero di diritto comparato (ISDC) Institut svizzer da dretg cumparativ (ISDC) |
 |  |  |  |  | 2.2.2 | Eidgenössisches Institut für Geistiges Eigentum (IGE) Institut Fédéral de la Propriété Intellectuelle (IPI) Istituto Federale della Proprietà Intellettuale (IPI) Institut Federal da Proprietad Intellectuala (IPI) |
@@ -1152,7 +1152,7 @@ L’administration fédérale se compose des unités suivantes:
 |  |  |  |  | 2.2.6 | Eidgenössische Technische Hochschule Lausanne (ETHL) École polytechnique fédérale de Lausanne (EPFL) Politecnico federale di Losanna (PFL) Scola politecnica federala Losanna (SPFL) |
 |  |  |  |  | 2.2.7 | Paul-Scherrer-Institut (PSI) Institut Paul Scherrer (PSI) Istituto Paul Scherrer (PSI) Institut Paul Scherrer (PSI) |
 |  |  |  |  | 2.2.8 | Eidgenössische Forschungsanstalt für Wald, Schnee und Landschaft (WSL) Institut fédéral de recherches sur la forêt, la neige et le paysage (WSL) Istituto federale di ricerca per la foresta, la neve e il paesaggio (WSL) Institut federal per la perscrutaziun da guaud, naiv e cuntrada (WSL) |
-|  |  |  |  | 2.2.9 | Eidgenössische Materialprüfungs- und Forschungsanstalt (EMPA) Laboratoire fédéral d’essai des matériaux et de recherche (EMPA) Laboratorio federale di prova dei materiali e di ricerca (EMPA) Institut federal da controlla da material e da perscrutaziun (EMPA) |
+|  |  |  |  | 2.2.9 | Eidgenössische Materialprüfungs- und Forschungsanstalt (Empa) Laboratoire fédéral d’essai des matériaux et de recherche (Empa) Laboratorio federale di prova dei materiali e di ricerca (Empa) Institut federal da controlla da material e da perscrutaziun (Empa) |
 |  |  |  |  | 2.2.10 | Eidgenössische Anstalt für Wasserversorgung, Abwasserreinigung und Gewässerschutz (EAWAG) Institut fédéral pour l’aménagement, l’épuration et la protection des eaux (EAWAG) Istituto federale per l’approvvigionamento, la depurazione e la protezione delle acque (EAWAG) Institut federal per provediment, serenaziun e protecziun da las auas (EAWAG) |
 |  |  |  |  | 2.2.11 | Schweizerische Agentur für Innovationsförderung (Innosuisse) Agence suisse pour l’encouragement de l’innovation (Innosuisse) Agenzia svizzera per la promozione dell’innovazione (Innosuisse) Agentura svizra per la promoziun da l’innovaziun (Innosuisse) |
 |  |  |  | **2.3** | **Sociétés anonymes dans lesquelles la Confédération détient une participation majoritaire:** |  |
@@ -1195,7 +1195,7 @@ Annexe 2
 | DEFR | Commission de surveillance du fonds de compensation de l’assurance-chômage Conseil de l’organisation du territoire Conseil suisse de la science (CSS) |
 | DETEC | Commission fédérale d’experts pour la sécurité biologique Commission fédérale d’éthique pour la biotechnologie dans le domaine non humain Commission fédérale des médias Commission fédérale de sécurité nucléaire Commission fédérale pour la protection de la nature et du paysage Commission fédérale pour la recherche énergétique Commission fédérale de l’hygiène de l’air Commission fédérale pour la lutte contre le bruit Plate-forme nationale «Dangers naturels» |
 | DFF | Commission fédérale des produits de construction Commission pour les examens fédéraux d’essayeurs-jurés |
-| DFI | Commission d’examens du secteur vétérinaire public Commission des produits radiopharmaceutiques Commission des professions médicales Commission des professions de la psychologie Commission fédérale de monitorage des coûts et de la qualité dans l’assurance obligatoire des soins Commission fédérale des monuments historiques Commission fédérale de radioprotection Commission fédérale pour la qualité Commission fédérale pour les expériences sur animaux Commission fédérale pour l’analyse génétique humaine Commission nationale d’éthique dans le domaine de la médecine humaine |
+| DFI | Commission d’examens du secteur vétérinaire public Commission des produits radiopharmaceutiques Commission des professions médicales Commission des professions de la psychologie Commission fédérale de monitorage des coûts et de la qualité dans l’assurance obligatoire des soins Commission fédérale des monuments historiques Commission fédérale de radioprotection Commission fédérale pour la qualité Commission fédérale pour les expériences sur animaux Commission fédérale pour l’analyse génétique humaine Commission nationale d’éthique dans le domaine de la médecine humaine Commission pour le patrimoine culturel au passé problématique |
 | DFJP | Commission fédérale chargée de juger les possibilités de traiter les personnes internées à vie |
 
 ### 1.2 Type S2; indemnité journalière: 400 francs
