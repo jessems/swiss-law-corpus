@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "451.21"
 title: "Verordnung über den Schutz von Bau- und Kulturdenkmälern (Denkmalschutzverordnung, DSV)"
 lang: "de"
-version: "2016-07-01"
-source: "https://www.lexfind.ch/tolv/236807/de"
+version: "2026-03-01"
+source: "https://www.lexfind.ch/tolv/259288/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12907"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 Verordnung
 über den Schutz von Bau- und Kulturdenkmälern
 (Denkmalschutzverordnung, DSV)
-vom 30. März 1990 (Stand 1. Juli 2016)
+vom 30. März 1990 (Stand 1. März 2026)
 Der Kantonsrat des Kantons Obwalden erlässt,
 gestützt auf Artikel 31 und 72 Ziffer 1 und 2 der Kantonsverfassung vom
 19. Mai19681) sowie Artikel 15 des Kulturgesetzes vom 10. März 2016, *
@@ -130,31 +130,32 @@ Schutzmassnahmen.
 3. Schutzmassnahmen und -wirkungen
 Art. 8 *
 
-Nutzungsplanung
-a. Grundsatz
+Schutzpläne
+a. Grundsatz *
 
 1
 
 Schützenswerte Ortsbilder, schützenswerte Kulturobjekte samt ihrer
-Umgebung sowie archäologische Fundstellen und Gebiete werden im öffentlich-rechtlichen Verfahren der Nutzungsplanung2) durch die zuständigen Behörden unter Schutz gestellt. Sie werden damit zu Ortsbildschutzgebieten, Schutzobjekten, Umgebungsschutzgebieten und archäologischen Schutzgebieten.
+Umgebung sowie archäologische Fundstellen und Gebiete werden durch
+die zuständigen Behörden unter Schutz gestellt. Sie werden damit zu
+Ortsbildschutzgebieten, Schutzobjekten, Umgebungsschutzgebieten und
+archäologischen Schutzgebieten. *
 Art. 9
 
 b. Vorsorgliche Massnahmen
 
 1
 
-Fehlt ein verbindlicher Gebiets- oder Objektschutz, so kann die zuständige Behörde für gefährdete, genau abgegrenzte Areale eine Planungszone3) als vorsorgliche Massnahme verfügen. Innerhalb der Planungszone
-darf nichts unternommen werden, was dem Schutzziel widerspricht.
+Fehlt ein verbindlicher Gebiets- oder Objektschutz oder muss ein solcher angepasst werden, so kann die zuständige Behörde für gefährdete,
+genau abgegrenzte Areale eine Planungszone als vorsorgliche Massnahme verfügen. Innerhalb der Planungszone darf nichts unternommen werden, was dem voraussichtlichen Schutzziel widerspricht. *
 2
 
-Das Verfahren für die Planungszone richtet sich nach dem Baugesetz.
-Einsprachen gegen die Planungszone kommt keine aufschiebende Wirkung zu.
+Das Verfahren für die Planungszone richtet sich sinngemäss nach Art.
+45 f. des Planungs- und Baugesetzes2). *
 
 2)
-3)
 
-Art. 9 und 11 BauG (GDB 710.1)
-Art. 25 BauG
+GDB 710.1
 3
 
 451.21
@@ -168,9 +169,7 @@ In Ortsbildschutzgebieten sind die Baukörper in Grösse, Anordnung, Erscheinung
 wahren, ebenso der Charakter und die Dimension der von ihnen eingeschlossenen Freiräume.
 2
 
-Die Einwohnergemeinden regeln in ihren Baureglementen, wie weit
-Neubauten, Umbauten und Renovationen sich bezüglich Gebäudeform
-und -stellung, Dachform und -neigung, Gebäude- und Firsthöhe, Fassadengliederung, Material und Farben an den bestehenden Bauten zu orientieren haben. Abweichende Lösungen müssen mindestens gleichwertige Qualitäten aufweisen.
+Neubauten, Umbauten und Renovationen haben sich insbesondere bezüglich Gebäudeform und -stellung, Dachform und -neigung, Gesamtund Fassadenhöhe, Fassadengliederung, Material und Farben an den bestehenden Bauten zu orientieren. Abweichende Lösungen müssen mindestens gleichwertige Qualitäten aufweisen. *
 3
 
 Abbrüche können bewilligt werden, wenn die Ausführung eines bewilligten Ersatzbaus gesichert ist oder die entsprechende Lücke im Ortsbild
@@ -265,7 +264,7 @@ bezeichnen und die Art und Weise von Unterhalt und Renovationsarbeiten festzuleg
 2
 
 Vereinbarungen werden auf Anmeldung der zuständigen Behörde im
-Grundbuch als öffentlich-rechtliche Eigentumsbeschränkung4) angemerkt.
+Grundbuch als öffentlich-rechtliche Eigentumsbeschränkung3) angemerkt.
 Art. 16
 
 Schutzverfügung
@@ -278,7 +277,7 @@ muss dem Schutzziel entsprechen und verhältnismässig sein.
 2
 
 Verfügungen werden auf Anmeldung der zuständigen Behörde im
-Grundbuch als öffentlich-rechtliche Eigentumsbeschränkung5) angemerkt.
+Grundbuch als öffentlich-rechtliche Eigentumsbeschränkung4) angemerkt.
 Art. 17
 
 Beiträge
@@ -321,8 +320,8 @@ b. Verfahren
 Der Kantonsrat legt die für die Erhaltung privater Schutzobjekte zur Verfügung stehenden Mittel jährlich im Staatsvoranschlag fest. *
 2
 
+3)
 4)
-5)
 
 6
 
@@ -359,12 +358,12 @@ hat.
 Ändert ein Schutzobjekt, für das ein Kantons- oder Gemeindebeitrag
 gewährt wurde, innerhalb von zehn Jahren nach Auszahlung der Beiträge
 (nach der Schlusszahlung) mit Gewinn die Hand, so können die vom
-Kanton und der Gemeinde bezogenen Leistungen ganz oder teilweise zurückgefordert werden. Massgebend ist grundsätzlich der Veräusserungsgewinn nach der kantonalen Steuergesetzgebung6), wobei jedoch Beiträge von Bund, Kanton und Gemeinde von den Anlagekosten abgezogen
+Kanton und der Gemeinde bezogenen Leistungen ganz oder teilweise zurückgefordert werden. Massgebend ist grundsätzlich der Veräusserungsgewinn nach der kantonalen Steuergesetzgebung5), wobei jedoch Beiträge von Bund, Kanton und Gemeinde von den Anlagekosten abgezogen
 werden, unabhängig davon, ob sie rückerstattungspflichtig werden oder
 nicht. *
 3
 
-Die Rückerstattungspflicht ist als öffentlich-rechtliche Eigentumsbeschränkung7) auf Anmeldung der beitragssprechenden Behörde im Grundbuch anzumerken.
+Die Rückerstattungspflicht ist als öffentlich-rechtliche Eigentumsbeschränkung6) auf Anmeldung der beitragssprechenden Behörde im Grundbuch anzumerken.
 5. Zuständigkeiten
 Art. 21 *
 
@@ -376,8 +375,8 @@ Die Unterschutzstellung von Ortsbildern und archäologischen Gebieten
 fällt in die Zuständigkeit der Einwohnergemeinden. Das Bildungs- und
 Kulturdepartement ist vorgängig anzuhören.
 
+5)
 6)
-7)
 
 Art. 49 Abs. 1 StG, OGS 1980, 28 (heute Art. 148 StG, GDB 641.4)
 Art. 702 ZGB, SR 210
@@ -392,8 +391,11 @@ es sich um solche von lokaler Bedeutung handelt.
 3
 
 Die Unterschutzstellung durch den Kanton erfolgt im Rahmen kantonaler
-Schutzpläne8), jene durch die Einwohnergemeinden im Rahmen ihrer Zonenpläne9). Die Einwohnergemeinden haben in ihren Zonenplänen auf
-vom Kanton geschützte Schutzobjekte hinzuweisen.
+Schutzpläne. Das Verfahren richtet sich sinngemäss nach Art. 16 bis 20
+des Planungs- und Baugesetzes7). Die Unterschutzstellung durch die
+Einwohnergemeinden erfolgt im Rahmen ihrer Bau- und Zonenordnung.
+Die Einwohnergemeinden haben in ihren Zonenplänen auf vom Kanton
+geschützte Schutzobjekte hinzuweisen. *
 Art. 22 *
 
 Vollzug
@@ -404,12 +406,12 @@ Soweit in dieser Verordnung keine andere Vollzugsbehörde bestimmt
 ist, obliegt der Vollzug der Schutzbestimmungen, Bedingungen und Auflagen der Behörde, die den Schutz verfügt hat.
 2
 
-Baugesuche und Quartierpläne10) die Ortsbildschutzgebiete, Schutzobjekte, Umgebungsschutzgebiete und archäologische Schutzgebiete
-betreffen, sind von der Baubewilligungs- bzw. Quartierplanbewilligungsbehörde an die Fachstelle für Denkmalpflege weiterzuleiten, die eine denkmalpflegerische Beurteilung vornimmt.
+Baugesuche und Quartierpläne8) die Ortsbildschutzgebiete, Schutzobjekte, Umgebungsschutzgebiete und archäologische Schutzgebiete betreffen, sind von der Baubewilligungs- bzw. Quartierplanbewilligungsbehörde
+an die Fachstelle für Denkmalpflege weiterzuleiten, die eine denkmalpflegerische Beurteilung vornimmt.
 3
 
-Vom Gemeinderat aufgestellte oder genehmigte Quartierpläne 11), vom
-Regierungsrat genehmigte Quartierpläne12) sowie Baubewilligungen und
+Vom Gemeinderat aufgestellte oder genehmigte Quartierpläne 9), vom
+Regierungsrat genehmigte Quartierpläne10) sowie Baubewilligungen und
 Vereinbarungen nach Art. 15 dieser Verordnung sind der kantonalen
 Fachstelle für Denkmalpflege zuzustellen, sofern sie Schutzgebiete oder
 Schutzobjekte betreffen.
@@ -427,24 +429,24 @@ kantonale Schutzobjekte. *
 Soweit in dieser Verordnung keine andere kantonale Vollzugsbehörde
 bestimmt ist und sich die Zuständigkeit auch nicht aus anderen kantonalen Erlassen ergibt, vollzieht das Bildungs- und Kulturdepartement die
 Aufgaben im Denkmalschutz.
-Art. 24 *
+
+7)
 8)
 9)
 10)
-11)
-12)
 
 8
 
-…
-
-Art. 9 BauG
-Art. 11 BauG
+GDB 710.1
 Art. 11 Verordnung zum Baugesetz (GDB 710.11)
 Art. 14 Abs. 2 Verordnung zum Baugesetz (GDB 710.11)
 Art. 14 Abs. 3 Verordnung zum Baugesetz (GDB 710.11)
 
 451.21
+Art. 24 *
+
+…
+
 Art. 25 *
 
 Kantonale Fachstelle für Denkmalpflege
@@ -456,7 +458,7 @@ zuhanden des Bildungs- und Kulturdepartements. Sie kann die Denkmalpflegekommiss
 2
 
 Die kantonale Fachstelle beurteilt Quartierplan- und Baubewilligungsgesuche in Ortsbild-, Umgebungs- und archäologischen Schutzgebieten und
-stellt der Denkmalpflegekommission erforderlichenfalls Antrag. Bewilligungsgesuche von beschränkter Bedeutung bearbeitet die Fachstelle innerhalb der vorgesehenen Fristen13) selbstständig. *
+stellt der Denkmalpflegekommission erforderlichenfalls Antrag. Bewilligungsgesuche von beschränkter Bedeutung bearbeitet die Fachstelle innerhalb der vorgesehenen Fristen11) selbstständig. *
 3
 
 Die kantonale Fachstelle ist zuständig für die Belange der Archäologie. *
@@ -495,17 +497,15 @@ archäologisches Schutzgebiet verändern.
 
 In schweren Fällen oder bei wiederholten Widerhandlungen kann mit der
 Busse eine Freiheitsstrafe bis zu drei Jahren verbunden werden.
-3
-
-Zuständigkeit und Verfahren richten sich nach der Strafprozessordnung14).
-13)
-14)
+11)
 
 Art. 32 Abs. 4 Verordnung zum Baugesetz (GDB 710.11)
-GDB 320.11
 9
 
 451.21
+3
+
+Zuständigkeit und Verfahren richten sich nach der Strafprozessordnung12).
 4
 
 Anstiftung und Gehilfenschaft sind strafbar.
@@ -543,20 +543,21 @@ Den kantonalen Vereinigungen und den kantonalen Sektionen schweizerischer Verein
 steht, sofern sie mindestens zehn Jahre vor der Einreichung der Einsprache oder Beschwerde gegründet worden sind, im Bereich des Denkmalschutzes die Einsprache- und Beschwerdebefugnis zu.
 7. Übergangs- und Schlussbestimmungen
 Art. 30–32 * …
+
+12)
+
+10
+
+GDB 320.11
+
+451.21
 Art. 33
 1
 
 Änderung bisherigen Rechts
 
-...15)
+...13)
 
-15)
-
-10
-
-Die Änderungen bisherigen Rechts sind in den entsprechenden Erlassen nachgeführt und können unter OGS 1991, 5 konsultiert werden
-
-451.21
 Art. 34
 
 Aufhebung bisherigen Rechts
@@ -565,21 +566,41 @@ Aufhebung bisherigen Rechts
 
 Die dieser Verordnung widersprechenden Bestimmungen werden aufgehoben, namentlich:
 a.
-...16)
+...14)
 b.
-...17)
+...15)
 Art. 35
 1
 
 Inkrafttreten
 
-Der Regierungsrat bestimmt, wann diese Verordnung in Kraft tritt.18)
+Der Regierungsrat bestimmt, wann diese Verordnung in Kraft tritt.16)
 
 2
 
 Artikel 15 Absatz 2, Artikel 16 Absatz 2 und Artikel 20 Absatz 3 dieser
-Verordnung bedürfen der Genehmigung des Bundesrates.19)
+Verordnung bedürfen der Genehmigung des Bundesrates.17)
 
+13)
+
+14)
+
+15)
+
+16)
+17)
+
+Die Änderungen bisherigen Rechts sind in den entsprechenden Erlassen nachgeführt und können unter OGS 1991, 5 konsultiert werden
+Die Verordnung über Natur- und Heimatschutz und die Erhaltung von Altertümern
+und Kunstdenkmälern vom 8. November 1932 (OGS 1932, 100, und 1962, 85) wurde durch die Verordnung über den Schutz von Bau- und Kulturdenkmälern (Denkmalschutzverordnung) vom 30. März 1990 und die Verordnung über den Natur- und
+Landschaftsschutz (Naturschutzverordnung) vom 30. März 1990 (GDB 786.11) aufgehoben
+Die Änderung bisherigen Rechts ist im entsprechenden Erlass nachgeführt und
+kann unter OGS 1991, 5 konsultiert werden
+Vom Regierungsrat auf 1. November 1990 in Kraft gesetzt
+Art. 962 Abs. 2 ZGB, SR 210; vom Bundesrat am 12. Juni 1990 genehmigt
+11
+
+451.21
 Informationen zum Erlass
 Ursprüngliche Fundstelle: OGS 1991, 5
 geändert durch
@@ -595,22 +616,12 @@ geändert durch
 - Nachtrag vom 25. April 2008, in Kraft seit 1. Juli 2008 (OGS 2008, 37),
 - Kulturgesetz vom 10. März 2016 (OGS 2016, 17), Botschaft und Vorlage des Regierungsrats vom 23. Juni 2015, Kantonsratssitzungen vom 28.
 Januar und 10. März 2016 (22.15.04), in Kraft seit 1. Juli 2016 (OGS
-2016, 23)
-16)
+2016, 23),
+- Planungs- und Baugesetz vom 4. Dezember 2025 (OGS 2026, 002),
+Botschaft und Vorlage des Regierungsrats vom 29. April 2025, Kantonsratsitzungen vom 23. Oktober und 4. Dezember 2025 (22.25.05), in Kraft
+seit 1. März 2026
 
-17)
-
-18)
-19)
-
-Die Verordnung über Natur- und Heimatschutz und die Erhaltung von Altertümern
-und Kunstdenkmälern vom 8. November 1932 (OGS 1932, 100, und 1962, 85) wurde durch die Verordnung über den Schutz von Bau- und Kulturdenkmälern (Denkmalschutzverordnung) vom 30. März 1990 und die Verordnung über den Natur- und
-Landschaftsschutz (Naturschutzverordnung) vom 30. März 1990 (GDB 786.11) aufgehoben
-Die Änderung bisherigen Rechts ist im entsprechenden Erlass nachgeführt und
-kann unter OGS 1991, 5 konsultiert werden
-Vom Regierungsrat auf 1. November 1990 in Kraft gesetzt
-Art. 962 Abs. 2 ZGB, SR 210; vom Bundesrat am 12. Juni 1990 genehmigt
-11
+12
 
 451.21
 
@@ -819,8 +830,7 @@ OGS 2008, 37
 OGS 2008, 37
 OGS 2008, 37
 OGS 2008, 37
-
-12
+13
 
 451.21
 
@@ -840,6 +850,12 @@ Fundstelle
 10.03.2016
 10.03.2016
 10.03.2016
+04.12.2025
+04.12.2025
+04.12.2025
+04.12.2025
+04.12.2025
+04.12.2025
 
 01.07.2016
 01.07.2016
@@ -847,6 +863,12 @@ Fundstelle
 01.07.2016
 01.07.2016
 01.07.2016
+01.03.2026
+01.03.2026
+01.03.2026
+01.03.2026
+01.03.2026
+01.03.2026
 
 Ingress
 Art. 1
@@ -854,6 +876,12 @@ Art. 2
 Art. 24
 Art. 25 Abs. 1
 Art. 25 Abs. 2
+Art. 8
+Art. 8 Abs. 1
+Art. 9 Abs. 1
+Art. 9 Abs. 2
+Art. 10 Abs. 2
+Art. 21 Abs. 3
 
 geändert
 aufgehoben
@@ -861,6 +889,12 @@ aufgehoben
 aufgehoben
 geändert
 geändert
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+geändert
 
 OGS 2016, 17
 OGS 2016, 17
@@ -868,8 +902,14 @@ OGS 2016, 17
 OGS 2016, 17
 OGS 2016, 17
 OGS 2016, 17
+2026, 002
+2026, 002
+2026, 002
+2026, 002
+2026, 002
+2026, 002
 
-13
+14
 
 451.21
 
@@ -895,6 +935,11 @@ Art. 5
 Art. 5 Abs. 1
 Art. 6
 Art. 8
+Art. 8
+Art. 8 Abs. 1
+Art. 9 Abs. 1
+Art. 9 Abs. 2
+Art. 10 Abs. 2
 Art. 11
 Art. 12
 Art. 13
@@ -912,16 +957,11 @@ Art. 18 Abs. 2
 Art. 18 Abs. 3
 Art. 20 Abs. 2
 Art. 21
+Art. 21 Abs. 3
 Art. 22
 Art. 23 Abs. 1
 Art. 24
 Art. 24 Abs. 2
-Art. 24 Abs. 2
-Art. 25
-Art. 25 Abs. 1
-Art. 25 Abs. 2
-Art. 25 Abs. 3
-Art. 26
 
 30.03.1990
 10.03.2016
@@ -934,6 +974,11 @@ Art. 26
 20.09.2001
 25.04.2008
 25.04.2008
+04.12.2025
+04.12.2025
+04.12.2025
+04.12.2025
+04.12.2025
 25.04.2008
 25.04.2008
 25.04.2008
@@ -951,16 +996,11 @@ Art. 26
 20.09.2001
 25.04.2008
 25.04.2008
+04.12.2025
 25.04.2008
 25.04.2008
 10.03.2016
 25.03.1993
-25.04.2008
-25.04.2008
-10.03.2016
-10.03.2016
-25.03.1993
-25.04.2008
 
 01.11.1990
 01.07.2016
@@ -973,6 +1013,11 @@ Art. 26
 01.01.2002
 01.07.2008
 01.07.2008
+01.03.2026
+01.03.2026
+01.03.2026
+01.03.2026
+01.03.2026
 01.07.2008
 01.07.2008
 01.07.2008
@@ -990,16 +1035,11 @@ Art. 26
 01.01.2002
 01.07.2008
 01.07.2008
+01.03.2026
 01.07.2008
 01.07.2008
 01.07.2016
 01.07.1993
-01.07.2008
-01.07.2008
-01.07.2016
-01.07.2016
-01.07.1993
-01.07.2008
 
 Erstfassung
 geändert
@@ -1012,6 +1052,11 @@ totalrevidiert
 geändert
 totalrevidiert
 totalrevidiert
+Titel geändert
+geändert
+geändert
+geändert
+geändert
 totalrevidiert
 Titel geändert
 totalrevidiert
@@ -1029,16 +1074,11 @@ geändert
 geändert
 geändert
 totalrevidiert
+geändert
 totalrevidiert
 geändert
 aufgehoben
 geändert
-geändert
-totalrevidiert
-geändert
-geändert
-geändert
-totalrevidiert
 
 OGS 1991, 5
 OGS 2016, 17
@@ -1051,6 +1091,11 @@ OGS 2008, 37
 OGS 2001, 83
 OGS 2008, 37
 OGS 2008, 37
+2026, 002
+2026, 002
+2026, 002
+2026, 002
+2026, 002
 OGS 2008, 37
 OGS 2008, 37
 OGS 2008, 37
@@ -1068,18 +1113,12 @@ OGS 2001, 83
 OGS 2001, 83
 OGS 2008, 37
 OGS 2008, 37
+2026, 002
 OGS 2008, 37
 OGS 2008, 37
 OGS 2016, 17
 OGS 1993, 89
-OGS 2008, 37
-OGS 2008, 37
-OGS 2016, 17
-OGS 2016, 17
-OGS 1993, 89
-OGS 2008, 37
-
-14
+15
 
 451.21
 
@@ -1093,6 +1132,12 @@ Inkrafttreten
 
 Fundstelle
 
+Art. 24 Abs. 2
+Art. 25
+Art. 25 Abs. 1
+Art. 25 Abs. 2
+Art. 25 Abs. 3
+Art. 26
 Titel 6.
 Art. 28
 Art. 28a
@@ -1102,11 +1147,23 @@ Art. 32
 
 25.04.2008
 25.04.2008
+10.03.2016
+10.03.2016
+25.03.1993
+25.04.2008
+25.04.2008
+25.04.2008
 25.04.2008
 15.03.2007
 25.04.2008
 25.04.2008
 
+01.07.2008
+01.07.2008
+01.07.2016
+01.07.2016
+01.07.1993
+01.07.2008
 01.07.2008
 01.07.2008
 01.07.2008
@@ -1116,6 +1173,12 @@ Art. 32
 
 geändert
 totalrevidiert
+geändert
+geändert
+geändert
+totalrevidiert
+geändert
+totalrevidiert
 eingefügt
 aufgehoben
 aufgehoben
@@ -1123,9 +1186,15 @@ aufgehoben
 
 OGS 2008, 37
 OGS 2008, 37
+OGS 2016, 17
+OGS 2016, 17
+OGS 1993, 89
+OGS 2008, 37
+OGS 2008, 37
+OGS 2008, 37
 OGS 2008, 37
 OGS 2007, 13
 OGS 2008, 37
 OGS 2008, 37
 
-15
+16
