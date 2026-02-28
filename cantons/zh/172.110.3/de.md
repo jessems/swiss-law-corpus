@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "172.110.3"
 title: "Organisationsverordnung der Finanzdirektion"
 lang: "de"
-version: "2025-04-01"
-source: "https://www.lexfind.ch/tolv/251546/de"
+version: "2026-03-01"
+source: "https://www.lexfind.ch/tolv/259318/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23981"
 format: "pdf"
 ---
@@ -42,7 +42,7 @@ Direktion sicher,
 b. legt die Legislaturziele und die ordentliche Aufgaben- und Finanzplanung der Direktion fest,
 c. genehmigt Planungen und Anträge der Verwaltungseinheiten,
 
-1. 4. 25 - 128
+1. 4. 26 - 132
 
 1
 
@@ -127,7 +127,7 @@ VOG RR4 dem Personalamt statt dem Generalsekretariat zugewiesen.
 4 Die Direktionsassistentin oder der Direktionsassistent und die oder
 der Compliancebeauftragte sind dem Generalsekretariat organisatorisch angegliedert.
 
-1. 4. 25 - 128
+1. 4. 26 - 132
 
 3
 
@@ -208,7 +208,7 @@ entscheidet erstinstanzlich namens der Direktion.
 a. als erste
 Instanz
 
-1. 4. 25 - 128
+1. 4. 26 - 132
 
 5
 
@@ -221,6 +221,10 @@ Organisationsverordnung der Finanzdirektion (OV FD)
 Namen in den Zuständigkeitsbereichen gemäss dem Anhang zu dieser
 Verordnung und in den anderen von der Rechtsordnung vorgesehenen
 Fällen.
+4 Die Direktionsvorsteherin oder der Direktionsvorsteher entscheidet jedoch in jedem Fall über:15
+a. den Abschluss und die Kündigung von Kapitalmarktgeschäften (ausser für Legate und Stiftungen),
+b. die Festlegung der Geldhandelslimiten mit möglichen Gegenparteien,
+c. den Abschluss und die Kündigung von derivativen Instrumenten.
 
 b. als Rechtsmittelinstanz
 
@@ -250,8 +254,6 @@ soweit nicht die Verwaltungseinheiten zuständig sind.
 a. neue oder gebundene einmalige Ausgaben bis Fr. 500 000,
 b. neue oder gebundene wiederkehrende Ausgaben bis jährlich
 Fr. 100 000,
-c. gebundene wiederkehrende Ausgaben über jährlich Fr. 100 000, sofern sie zulasten eines der im Anhang 1 der Finanzcontrollingverordnung (FCV) vom 5. März 20085 aufgeführten Konten des kantonalen Kontenplans zu verbuchen sind oder aufgrund einer der im
-Anhang 2 der FCV aufgeführten Bestimmungen bewilligt werden.
 
 6
 
@@ -259,9 +261,9 @@ Organisationsverordnung der Finanzdirektion (OV FD)
 
 172.110.3
 
-3
-
-Diese Ausgabenkompetenzen gelten sinngemäss auch für:
+c. gebundene wiederkehrende Ausgaben über jährlich Fr. 100 000, sofern sie zulasten eines der im Anhang 1 der Finanzcontrollingverordnung (FCV) vom 5. März 20085 aufgeführten Konten des kantonalen Kontenplans zu verbuchen sind oder aufgrund einer der im
+Anhang 2 der FCV aufgeführten Bestimmungen bewilligt werden.
+3 Diese Ausgabenkompetenzen gelten sinngemäss auch für:
 a. den Abschluss von Verträgen zur Umsetzung von Ausgabenbewilligungen, insbesondere die Vergabe von Aufträgen an Dritte,
 b. die Übertragung nicht mehr benötigter Vermögenswerte des Verwaltungsvermögens ins Finanzvermögen sowie deren Veräusserung,
 c. den Abschluss von Verträgen, die zu Einnahmen führen.
@@ -286,11 +288,8 @@ g. Strom-, Wasser- und Heizmaterialrechnungen,
 h. Zahlungen aufgrund von Urteilen verwaltungsunabhängiger Gerichtsbehörden,
 i. Kapitalrückzahlungen und Zinszahlungen,
 j. interne Verrechnungen.
-§ 16. 1 Entscheide und Ausgabenbewilligungen werden von der- Unterschrift
-jenigen Person unterzeichnet, die für den Entscheid oder die Ausgabenbewilligung zuständig ist.
-2 Im Übrigen ist die sachverantwortliche Person zur Unterzeichnung von Schriftstücken berechtigt, soweit diese Verordnung und das
-anwendbare Organisationsreglement nichts anderes vorsehen.
-1. 4. 25 - 128
+
+1. 4. 26 - 132
 
 7
 
@@ -298,6 +297,11 @@ anwendbare Organisationsreglement nichts anderes vorsehen.
 
 Organisationsverordnung der Finanzdirektion (OV FD)
 
+Unterschrift
+
+§ 16. 1 Entscheide und Ausgabenbewilligungen werden von derjenigen Person unterzeichnet, die für den Entscheid oder die Ausgabenbewilligung zuständig ist.
+2 Im Übrigen ist die sachverantwortliche Person zur Unterzeichnung von Schriftstücken berechtigt, soweit diese Verordnung und das
+anwendbare Organisationsreglement nichts anderes vorsehen.
 3 Verträge, die zu Verpflichtungen des Kantons führen, werden mit
 Doppelunterschrift unterzeichnet, wobei die linienvorgesetzte Person
 links und die sachverantwortliche Person rechts unterzeichnet.
@@ -330,9 +334,6 @@ Amtsrapporte
 führt die Direktionsvorsteherin oder der Direktionsvorsteher regelmässig
 Rapporte mit den Leiterinnen und Leitern der einzelnen Verwaltungseinheiten und der oder dem Compliancebeauftragten durch. An den
 Rapporten nehmen auch die Generalsekretärin oder der Generalsekretär und bei Bedarf weitere Personen teil.12
-2 In den Rapporten werden insbesondere die folgenden Inhalte
-thematisiert:
-a. Führungs-, Planungs- und Steuerungsaufgaben sowie Auftragserteilung der Direktionsvorsteherin oder des Direktionsvorstehers,
 
 8
 
@@ -340,11 +341,15 @@ Organisationsverordnung der Finanzdirektion (OV FD)
 
 172.110.3
 
+2 In den Rapporten werden insbesondere die folgenden Inhalte
+thematisiert:
+a. Führungs-, Planungs- und Steuerungsaufgaben sowie Auftragserteilung der Direktionsvorsteherin oder des Direktionsvorstehers,
 b. Projektkoordination und einheitliches Vorgehen bei Querschnittaufgaben in den Bereichen Personal, Finanzen, Ressourcenmanagement, Controlling, Informationsmanagement und Kommunikation,
 c. Berichterstattung über die Verwaltungseinheit anhand von Führungskennzahlen des Controllings (Budget, Rechnung, Jahresbericht, Zwischenberichte, Personal- und IT-Controlling usw.),
 d. Orientierung über wichtige Projekte, Entwicklungen, besondere
 Vorfälle und Personalia aus der Verwaltungseinheit und ihrem
 Umfeld.
+
 § 20. Für den persönlichen und vertraulichen Austausch führt die Chefgespräche
 Direktionsvorsteherin oder der Direktionsvorsteher regelmässig Chefgespräche mit den Leiterinnen und Leitern der einzelnen Verwaltungseinheiten durch.
 
@@ -362,15 +367,8 @@ Anhang zu dieser Verordnung besonders betroffen sind, zur Stellungnahme unterbre
 § 23. Die Verantwortlichen der Verwaltungseinheiten für die Quer- Koordination
 schnittaufgaben Finanzen und Controlling, Personal, Informatik und bei QuerschnittKommunikation sorgen für die erforderliche Koordination unter den aufgaben
 Verwaltungseinheiten und für die erforderliche Weiterleitung von Informationen in ihrer jeweiligen Verwaltungseinheit.
-§ 24. 1 Die Leiterin oder der Leiter der Verwaltungseinheit infor- Information
-miert die Direktionsvorsteherin oder den Direktionsvorsteher frühzei- über Planungen
-und Projekte
-tig über die folgenden Geschäfte:
-a. grundlegende Planungen und Zielfestlegungen,
-b. Projekte von besonderer politischer Bedeutung, mit erheblichen
-organisatorischen, personellen oder finanziellen Auswirkungen
-oder mit erheblichem Aufwand.
-1. 4. 25 - 128
+
+1. 4. 26 - 132
 
 9
 
@@ -378,6 +376,15 @@ oder mit erheblichem Aufwand.
 
 Organisationsverordnung der Finanzdirektion (OV FD)
 
+Information
+über Planungen
+und Projekte
+
+§ 24. 1 Die Leiterin oder der Leiter der Verwaltungseinheit informiert die Direktionsvorsteherin oder den Direktionsvorsteher frühzeitig über die folgenden Geschäfte:
+a. grundlegende Planungen und Zielfestlegungen,
+b. Projekte von besonderer politischer Bedeutung, mit erheblichen
+organisatorischen, personellen oder finanziellen Auswirkungen
+oder mit erheblichem Aufwand.
 2 Über Projektschritte, Zielerreichungen und den Vollzug von Aufgaben wird die Direktionsvorsteherin oder der Direktionsvorsteher
 regelmässig informiert.
 
@@ -407,18 +414,15 @@ Vier-AugenPrinzip
 § 27. Wichtige Entscheidungen, insbesondere solche mit wesentlichen rechtlichen oder finanziellen Auswirkungen, werden nach dem
 Vier-Augen-Prinzip vorbereitet, soweit keine gleichwertigen allgemeinen Vorkehren bestehen.
 
-Personalauskünfte
-
-§ 28. 1 Die zuständige Abteilung des Personalamtes steht den
-Mitarbeitenden für personalrechtliche Fragen und für die persönliche
-Beratung direkt zur Verfügung.
-2 Die Anfragen werden vertraulich behandelt.
-
 10
 
 Organisationsverordnung der Finanzdirektion (OV FD)
 
 172.110.3
+
+§ 28. 1 Die zuständige Abteilung des Personalamtes steht den PersonalMitarbeitenden für personalrechtliche Fragen und für die persönliche auskünfte
+Beratung direkt zur Verfügung.
+2 Die Anfragen werden vertraulich behandelt.
 
 4. Teil: Aussenkontakte
 § 29. 1 Die Verwaltungseinheiten äussern sich zu Geschäften und Grundsatz
@@ -447,26 +451,32 @@ Regel selber. Bei Geschäften ohne besondere Tragweite kann sie oder
 er dies im Einzelfall oder allgemein für bestimmte Fälle der zuständigen Verwaltungseinheit überlassen.
 § 32. 1 Medienmitteilungen und Medienkonferenzen werden von Medienmitteilungen
 der oder dem Kommunikationsbeauftragten koordiniert.
-und
-2 Sie oder er holt dafür vorab das Einverständnis der Direktions-konferenzen
-vorsteherin oder des Direktionsvorstehers ein und besorgt die Koordination mit der Kommunikationsabteilung des Regierungsrates.
-§ 33. Die Kommunikation mit dem Kantonsrat, politischen Par- Kommunikation
-teien, Interessenverbänden und dem Stiftungsrat der BVK Personal- mit dem
-vorsorge des Kantons Zürich erfolgt über die Direktionsvorsteherin Kantonsrat,
-Parteien,
-oder den Direktionsvorsteher oder in ihrem oder seinem Auftrag.
-Verbänden und
-der BVK
 
-1. 4. 25 - 128
+und
+-konferenzen
+
+1. 4. 26 - 132
 
 11
 
 172.110.3
-Gesuche um
-Informationszugang
 
 Organisationsverordnung der Finanzdirektion (OV FD)
+
+2 Sie oder er holt dafür vorab das Einverständnis der Direktionsvorsteherin oder des Direktionsvorstehers ein und besorgt die Koordination mit der Kommunikationsabteilung des Regierungsrates.
+
+Kommunikation
+mit dem
+Kantonsrat,
+Parteien,
+Verbänden und
+der BVK
+
+§ 33. Die Kommunikation mit dem Kantonsrat, politischen Parteien, Interessenverbänden und dem Stiftungsrat der BVK Personalvorsorge des Kantons Zürich erfolgt über die Direktionsvorsteherin
+oder den Direktionsvorsteher oder in ihrem oder seinem Auftrag.
+
+Gesuche um
+Informationszugang
 
 § 34. 1 Die Verwaltungseinheiten behandeln Gesuche um Informationszugang gemäss dem Gesetz über die Information und den Datenschutz (IDG) vom 12. Februar 20072 in ihrem Zuständigkeitsbereich
 gemäss dem Anhang zu dieser Verordnung.
@@ -527,7 +537,9 @@ Kraft seit 1. März 2022.
 In Kraft seit 1. März 2022.
 14 Fassung gemäss Vfg. vom 24. Februar 2025 (OS 80, 54; ABl 2025-02-28). In
 Kraft seit 1. April 2025.
-1. 4. 25 - 128
+15 Eingefügt durch Vfg. vom 27. November 2025 (OS 81, 39; ABl 2025-12-05). In
+Kraft seit 1. März 2026.
+1. 4. 26 - 132
 
 13
 
@@ -663,6 +675,6 @@ Compliance
 
 Compliancebeauftragte/r
 
-1. 4. 25 - 128
+1. 4. 26 - 132
 
 15
