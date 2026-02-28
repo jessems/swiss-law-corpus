@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "850.61"
 title: "LOI sur les mesures d'aide et d'intégration pour personnes handicapées"
 lang: "fr"
-version: "2024-03-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/de893ac2-f879-4d2d-a80b-6c62aad8a6a7/html"
+version: "2026-03-01"
+source: "https://prestations.vd.ch/pub/blv-publication/actes/consolide/850.61?id=8515f5f1-5503-47fa-8ea7-9df0c12c04d5"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24160"
 format: "portal-html"
 ---
@@ -767,14 +767,14 @@ Dans ces domaines, il collabore directement avec la direction de l'établissemen
 
 ###### Art. 48 Obligation de remboursement[^91]
 
-<sup>1</sup> La personne qui, dès sa majorité, a obtenu une aide individuelle ou pour laquelle le département s'est substitué pour le paiement de la contribution personnelle, est tenue à son remboursement :
+<sup>1</sup> La personne qui, dès sa majorité, a obtenu une aide individuelle (art. 37), une aide individuelle pour les frais annexes au placement (art. 38) ou une aide consistant dans le paiement par substitution de la contribution personnelle (art. 39 al. 3) est tenue à son remboursement :
 
 - a. lorsqu'elle l'a obtenue indûment;
 - b. en cas de restitution prévue par les lois fédérales ou des conventions intercantonales;
 - c. lorsqu'elle a obtenu une aide lui permettant de subvenir à ses besoins en attendant de réaliser ses biens;
 - d. lorsqu'elle est entrée en possession d'une fortune.
 
-<sup>2</sup> Les conditions des lettres c et d ne sont applicables que dans les cas où le département s'est substitué pour le paiement de la contribution personnelle et/ou des frais annexes au placement.
+<sup>2</sup> Les conditions des lettres c et d ne sont applicables que dans les cas où le département s'est substitué pour le paiement de la contribution personnelle et/ou dans les cas où le département a couvert tout ou partie des frais annexes au placement.
 
 <sup>3</sup> Le règlement[^53] fixe les modalités.
 
@@ -794,7 +794,7 @@ Dans ces domaines, il collabore directement avec la direction de l'établissemen
 
 ###### Art. 49 Héritiers[^93]
 
-<sup>1</sup> Les héritiers sont tenus au remboursement de l'aide touchée par le bénéficiaire défunt, pour autant qu'ils tirent profit de la situation, et jusqu'à concurrence de celui-ci, que l'aide ait été obtenue indûment ou que le département se soit substitué pour le paiement de la contribution personnelle et/ou des frais annexes au placement.
+<sup>1</sup> Les héritiers sont tenus au remboursement de l'aide touchée par le bénéficiaire défunt, pour autant qu'ils tirent profit de la situation, et jusqu'à concurrence de celui-ci, que l'aide ait été obtenue indûment ou que l'aide doive être remboursée au sens de l'article 48 de la présente loi.
 
 ###### Art. 50 Subrogation
 
