@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "172.110.3"
 title: "Organisationsverordnung der Finanzdirektion"
 lang: "de"
-version: "2025-04-01"
-source: "https://zh.odat.ch/cc/172.110.3-128.html"
+version: "2026-03-01"
+source: "https://zh.odat.ch/cc/172.110.3-132.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23981"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -162,6 +162,12 @@ Die Leiterin oder der Leiter der Verwaltungseinheit trägt die Verantwortung fü
 
 <sup>3</sup> Die Verwaltungseinheiten entscheiden erstinstanzlich in eigenem Namen in den Zuständigkeitsbereichen gemäss dem Anhang zu dieser Verordnung und in den anderen von der Rechtsordnung vorgesehenen Fällen.
 
+<sup>4</sup> Die Direktionsvorsteherin oder der Direktionsvorsteher entscheidet jedoch in jedem Fall über:[^8]
+
+- a. den Abschluss und die Kündigung von Kapitalmarktgeschäften (ausser für Legate und Stiftungen),
+- b. die Festlegung der Geldhandelslimiten mit möglichen Gegenparteien,
+- c. den Abschluss und die Kündigung von derivativen Instrumenten.
+
 ###### § 13 b. als Rechtsmittelinstanz
 
 <sup>1</sup> Das Generalsekretariat entscheidet über Rekurse und Aufsichtsbeschwerden namens der Direktion.
@@ -170,7 +176,7 @@ Die Leiterin oder der Leiter der Verwaltungseinheit trägt die Verantwortung fü
 
 <sup>3</sup> Die Direktionsvorsteherin oder der Direktionsvorsteher kann die Entscheidkompetenz für bestimmte Arten von Geschäften einer anderen Verwaltungseinheit, insbesondere dem Steueramt, übertragen. Entsprechende Regelungen werden im Internet veröffentlicht.
 
-###### § 13a[^8] c. Vertretung vor Rechtsmittelinstanzen
+###### § 13a[^9] c. Vertretung vor Rechtsmittelinstanzen
 
 <sup>1</sup> Hat die Direktionsvorsteherin oder der Direktionsvorsteher namens der Direktion entschieden, vertritt sie oder er diese auch vor den Rechtsmittelinstanzen. Sie oder er kann eine Verwaltungseinheit zur Vertretung ermächtigen.
 
@@ -186,7 +192,7 @@ Die Leiterin oder der Leiter der Verwaltungseinheit trägt die Verantwortung fü
 
 - a. neue oder gebundene einmalige Ausgaben bis Fr. 500 000,
 - b. neue oder gebundene wiederkehrende Ausgaben bis jährlich Fr. 100 000,
-- c. gebundene wiederkehrende Ausgaben über jährlich Fr. 100 000, sofern sie zulasten eines der im Anhang 1 der Finanzcontrollingverordnung (FCV) vom 5. März 2008[^9] aufgeführten Konten des kantonalen Kontenplans zu verbuchen sind oder aufgrund einer der im Anhang 2 der FCV aufgeführten Bestimmungen bewilligt werden.
+- c. gebundene wiederkehrende Ausgaben über jährlich Fr. 100 000, sofern sie zulasten eines der im Anhang 1 der Finanzcontrollingverordnung (FCV) vom 5. März 2008[^10] aufgeführten Konten des kantonalen Kontenplans zu verbuchen sind oder aufgrund einer der im Anhang 2 der FCV aufgeführten Bestimmungen bewilligt werden.
 
 <sup>3</sup> Diese Ausgabenkompetenzen gelten sinngemäss auch für:
 
@@ -335,7 +341,7 @@ Wichtige Entscheidungen, insbesondere solche mit wesentlichen rechtlichen oder f
 - b. Geschäfte, die eine politische Komponente beinhalten,
 - c. Geschäfte, die nicht eingeschätzt werden können (insbesondere hinsichtlich ihrer politischen oder fachlichen Bedeutung),
 - d. Interviews und grössere Publikationen,
-- e. [^10] Personalgeschäfte,
+- e. [^11] Personalgeschäfte,
 - f. Krisensituationen.
 
 ###### § 31 Medienanfragen und Öffentlichkeitsarbeiten
@@ -356,7 +362,7 @@ Die Kommunikation mit dem Kantonsrat, politischen Parteien, Interessenverbänden
 
 ###### § 34 Gesuche um Informationszugang
 
-<sup>1</sup> Die Verwaltungseinheiten behandeln Gesuche um Informationszugang gemäss dem Gesetz über die Information und den Datenschutz (IDG) vom 12. Februar 2007[^11] in ihrem Zuständigkeitsbereich gemäss dem Anhang zu dieser Verordnung.
+<sup>1</sup> Die Verwaltungseinheiten behandeln Gesuche um Informationszugang gemäss dem Gesetz über die Information und den Datenschutz (IDG) vom 12. Februar 2007[^12] in ihrem Zuständigkeitsbereich gemäss dem Anhang zu dieser Verordnung.
 
 <sup>2</sup> Betrifft ein Gesuch Belange der gesamten Direktion oder die Zuständigkeitsbereiche mehrerer Verwaltungseinheiten, wird es vom Generalsekretariat behandelt.
 
@@ -387,18 +393,18 @@ Die Leiterinnen und Leiter der Verwaltungseinheiten übermitteln der Generalsekr
 | Zuständigkeitsbereiche der Direktion gemäss Anhang 1 VOG RR |  |  |
 | 1. | Finanz- und Rechnungswesen | Finanzverwaltung (direktionsübergreifend und direktionsintern) |
 | Finanzcontrolling | Finanzverwaltung (direktionsübergreifend) Generalsekretariat (direktionsintern) |  |
-| 2.<sup>[^12]</sup> | Vermögensverwaltung und Tresorerie | Finanzverwaltung |
+| 2.<sup>[^13]</sup> | Vermögensverwaltung und Tresorerie | Finanzverwaltung |
 | 3. | Steuerwesen und Steuerverwaltung | Steueramt |
 | 4. | Finanzpolitik einschliesslich Finanz- und Lastenausgleich mit Bund und Kantonen | Finanzverwaltung |
 | 5. | Versicherungswesen und Staatshaftung | Generalsekretariat |
-| 6.<sup>[^8]</sup> | Erbschaften und Zuwendungen Dritter | Generalsekretariat |
-| 7.<sup>[^13]</sup> | Salzregal | Generalsekretariat |
-| 8.<sup>[^14]</sup> | Notariatswesen | Generalsekretariat |
+| 6.<sup>[^9]</sup> | Erbschaften und Zuwendungen Dritter | Generalsekretariat |
+| 7.<sup>[^14]</sup> | Salzregal | Generalsekretariat |
+| 8.<sup>[^15]</sup> | Notariatswesen | Generalsekretariat |
 | 9.<sup>[^4]</sup> | Gemeinnütziger Fonds | Generalsekretariat |
 | 10. | Zentrales Personalwesen | Personalamt |
 | 11. | Personalvorsorge | Personalamt |
 | 12. | Zentrale Beschaffung von Drucksachen und Material | Kantonale Drucksachen- und Materialzentrale |
-| 13.<sup>[^12]</sup> | Querschnittdienstleistungen in den Bereichen: – Personalwesen und Personalentwicklung | Personalamt |
+| 13.<sup>[^13]</sup> | Querschnittdienstleistungen in den Bereichen: – Personalwesen und Personalentwicklung | Personalamt |
 | – Rechnungswesen | Finanzverwaltung |  |
 | – Informatik | Amt für Informatik |  |
 
@@ -418,10 +424,11 @@ Die Leiterinnen und Leiter der Verwaltungseinheiten übermitteln der Generalsekr
 [^5]: Aufgehoben durch Vfg. vom 26. November 2021 (OS 77, 59; ABl 2021-12-03). In Kraft seit 1. März 2022.
 [^6]: Eingefügt durch Vfg. vom 26. November 2021 (OS 77, 59; ABl 2021-12-03). In Kraft seit 1. März 2022.
 [^7]: LS 631.51.
-[^8]: Eingefügt durch Vfg. vom 30. September 2016 (OS 71, 470; ABl 2016-10-07). In Kraft seit 1. Januar 2017.
-[^9]: LS 611.2.
-[^10]: Eingefügt durch Vfg. vom 18. August 2017 (OS 72, 448; ABl 2017-08-25). In Kraft seit 1. Januar 2018.
-[^11]: LS 170.4.
-[^12]: Fassung gemäss Vfg. vom 18. August 2017 (OS 72, 448; ABl 2017-08-25). In Kraft seit 1. Januar 2018.
-[^13]: Fassung gemäss Vfg. vom 30. September 2016 (OS 71, 470; ABl 2016-10-07). In Kraft seit 1. Januar 2017.
-[^14]: Fassung gemäss Vfg. vom 24. Februar 2025 (OS 80, 54; ABl 2025-02-28). In Kraft seit 1. April 2025.
+[^8]: Eingefügt durch Vfg. vom 27. November 2025 (OS 81, 39; ABl 2025-12-05). In Kraft seit 1. März 2026.
+[^9]: Eingefügt durch Vfg. vom 30. September 2016 (OS 71, 470; ABl 2016-10-07). In Kraft seit 1. Januar 2017.
+[^10]: LS 611.2.
+[^11]: Eingefügt durch Vfg. vom 18. August 2017 (OS 72, 448; ABl 2017-08-25). In Kraft seit 1. Januar 2018.
+[^12]: LS 170.4.
+[^13]: Fassung gemäss Vfg. vom 18. August 2017 (OS 72, 448; ABl 2017-08-25). In Kraft seit 1. Januar 2018.
+[^14]: Fassung gemäss Vfg. vom 30. September 2016 (OS 71, 470; ABl 2016-10-07). In Kraft seit 1. Januar 2017.
+[^15]: Fassung gemäss Vfg. vom 24. Februar 2025 (OS 80, 54; ABl 2025-02-28). In Kraft seit 1. April 2025.
