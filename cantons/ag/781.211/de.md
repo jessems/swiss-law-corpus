@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "781.211"
 title: "Verordnung zum Einführungsgesetz zur Bundesgesetzgebung über den Schutz von Umwelt und Gewässern"
 lang: "de"
-version: "2025-08-30"
-source: "https://www.lexfind.ch/tolv/255298/de"
+version: "2026-03-01"
+source: "https://www.lexfind.ch/tolv/259272/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1387"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 Verordnung
 zum Einführungsgesetz zur Bundesgesetzgebung über den
 Schutz von Umwelt und Gewässern (V EG UWR)
-Vom 14. Mai 2008 (Stand 30. August 2025)
+Vom 14. Mai 2008 (Stand 1. März 2026)
 
 Der Regierungsrat des Kantons Aargau,
 gestützt auf die §§ 24 Abs. 3 und 40 des Einführungsgesetzes zur Bundesgesetzgebung über den Schutz von Umwelt und Gewässern (EG Umweltrecht, EG UWR) vom
@@ -146,7 +146,8 @@ Feuerwehren mit Sonderaufgaben Fachberatende zugeteilt.
 Die Fachberatenden tragen im Einsatz keine operative Verantwortung.
 § 13
 Feuerwehren mit Sonderaufgaben
-1 Die Fachstelle schliesst für Sonderaufgaben, wie Öl-, Strahlen-, Chemie- und BWehr mit Betreiberinnen und Betreibern von dafür geeigneten Feuerwehren schriftliche Verträge ab. Die Verträge regeln Einsatz, Ausrüstung, Ausbildung und Entschädigung für die übertragenen Sonderaufgaben.
+1 Die Fachstelle schliesst für Sonderaufgaben, wie Öl-, Strahlen-, Chemie- und
+B-Wehr mit Betreiberinnen und Betreibern von dafür geeigneten Feuerwehren schriftliche Verträge ab. Die Verträge regeln Einsatz, Ausrüstung, Ausbildung und Entschädigung für die übertragenen Sonderaufgaben.
 2 Die Fachstelle informiert die Gemeinden sowie die nach § 10 für den Schadendienst
 zuständigen Stellen über diese Verträge.
 § 14
@@ -517,24 +518,21 @@ Gewerbliche Tätigkeiten im Freien
 1 Gewerbliche Tätigkeiten wie Spritzen, Lackieren und Schleifen, bei denen schädliche oder lästige Luftverunreinigungen entstehen können und die üblicherweise in Gebäuden oder Anlagen durchgeführt werden, sind im Freien verboten.
 2 Vor der Ausführung einer Oberflächensanierung an Objekten im Freien ist das Vorhaben der Fachstelle schriftlich zu melden, wenn die zu behandelnde Gesamtfläche
 50 m² übersteigt. Die Fachstelle stellt ein Meldeformular bereit und verfügt die nötigen Massnahmen. *
-§ 46
-Übermässige Immissionen und Grossemittenten
-1 Die Gebiete mit übermässigen Immissionen sind im Anhang 3 aufgeführt.
 
 13
 
 781.211
-2 Betriebe gelten als Grossemittenten von Stickoxiden, wenn die Gesamtheit von An-
-
-lagen auf dem gleichen Firmengelände trotz Einhaltung der für sie geltenden vorsorglichen Emissionsbegrenzungen zusammen pro Jahr mehr als 10 Tonnen Stickoxide
+§ 46
+Übermässige Immissionen und Grossemittenten
+1 Die Gebiete mit übermässigen Immissionen sind im Anhang 3 aufgeführt.
+2 Betriebe gelten als Grossemittenten von Stickoxiden, wenn die Gesamtheit von Anlagen auf dem gleichen Firmengelände trotz Einhaltung der für sie geltenden vorsorglichen Emissionsbegrenzungen zusammen pro Jahr mehr als 10 Tonnen Stickoxide
 emittieren.
 3 Betriebe gelten als Grossemittenten von organischen gas- und dampfförmigen Stoffen (Volatile organic Compounds, VOC), wenn die Gesamtheit von Anlagen auf dem
 gleichen Firmengelände trotz Einhaltung der für sie geltenden vorsorglichen Emissionsbegrenzungen zusammen pro Jahr mehr als 4 Tonnen VOC emittieren.
 § 47
 Verwendung von Heizöl «Mittel» oder «Schwer»
 1 Heizöl «Mittel» oder «Schwer» darf nicht verwendet werden.
-2
-Vom Verbot ausgenommen sind Feuerungsanlagen, welche trotz der Verwendung
+2 Vom Verbot ausgenommen sind Feuerungsanlagen, welche trotz der Verwendung
 von Heizöl «Mittel» oder «Schwer» bezüglich der Emissionen von Feststoffen (Russzahl), Stickoxiden, Schwefeldioxid und Kohlenmonoxid mindestens die Anforderungen an eine Feuerungsanlage für Heizöl «Extraleicht» erfüllen.
 3 Die Fachstelle kann weitere Ausnahmen vom Verbot zulassen, wenn die Emissionen
 der Anlage vom eingesetzten Brennstoff weitgehend unabhängig sind.
@@ -557,11 +555,13 @@ Stickoxidemissionen eines bestimmten Grossemittenten gegenüber dem Istzustand
 um mindestens 25 % oder unter 10 Tonnen pro Jahr reduziert werden können, informiert die Behörde die Anlagebetreiberin beziehungsweise den Anlagebetreiber und
 holt von ihnen eine entsprechende Stellungnahme ein. Diese hat sich über die technischen, betrieblichen und wirtschaftlichen Konsequenzen eines allfälligen Einsatzes
 dieser Massnahmen im Betrieb zu äussern.
-4 Ist die Reduktion verhältnismässig, erlässt die Behörde die entsprechende Sanierungsverfügung.
 
 14
 
 781.211
+4 Ist die Reduktion verhältnismässig, erlässt die Behörde die entsprechende Sanie-
+
+rungsverfügung.
 § 50
 Gas- und dampfförmige organische Verbindungen
 1 Grossemittenten von VOC haben ihre VOC-Emissionen jeweils so weit zu reduzieren, als dies verhältnismässig ist.
@@ -577,8 +577,7 @@ wie zum Beispiel Produktionsumstellungen, Rezeptur- und Produktanpassungen. *
 § 51
 Emissionsbegrenzung für Baustellen und Abbaustellen
 1 Für Baustellen sind die Emissionsbegrenzungen nach der entsprechenden Bundesrichtlinie verbindlich.
-2
-Bei Abbaustellen müssen die eingesetzten Maschinen und Geräte mit einer Leistung
+2 Bei Abbaustellen müssen die eingesetzten Maschinen und Geräte mit einer Leistung
 des Verbrennungsmotors mit Kompressionszündung von mehr als 18 kW die Anforderungen gemäss Anhang 4 Ziffer 3 LRV einhalten. *
 3…*
 § 52
@@ -586,6 +585,10 @@ Verbrennen im Freien
 1 In Wohngebieten ist das Verbrennen von natürlichen Wald-, Feld- und Gartenabfällen im Freien verboten.
 2 Die Gemeinden können weitergehende Einschränkungen erlassen, namentlich wenn
 Angebote für die Verwertung solcher Abfälle zur Verfügung stehen.
+
+15
+
+781.211
 § 53
 Sanierungsfristen für Feuerungsanlagen
 1…*
@@ -593,12 +596,7 @@ Sanierungsfristen für Feuerungsanlagen
 Kontrolle durch die Gemeinde unterstehen, legt die Fachstelle die Sanierungsfristen
 in den entsprechenden Weisungen fest. Sie berücksichtigt dabei das Alter der Anlage
 sowie die Höhe der Überschreitung der Emissionsbegrenzung.
-
-15
-
-781.211
 3 Für die übrigen Feuerungsanlagen wird die Sanierungsfrist unter Berücksichtigung
-
 des Alters der Anlage sowie der Höhe der Überschreitung der Emissionsbegrenzung
 im Einzelfall festgelegt.
 § 53a * Verbrennungsmotoren von Notstromgruppen
@@ -624,12 +622,11 @@ für grössere Feuerungsanlagen» gemäss der Vollzugshilfe «Mindesthöhe von K
 Anlagen verlangt werden.
 5 Spitzenlastabdeckungen (Stromnetz) durch Notstromgruppen sind untersagt, wenn
 die Anforderungen gemäss den Absätzen 1–4 nicht erfüllt sind.
-§ 53b * Emissionsbegrenzungen für stationäre Verbrennungsmotoren bis 100 kW
-Feuerungswärmeleistung
+§ 53b * Emissionsbegrenzungen für stationäre Verbrennungsmotoren bis
+100 kW Feuerungswärmeleistung
 1 Die Kohlenmonoxid-Emissionen (CO) von stationären Verbrennungsmotoren bis
 100 kW Feuerungswärmeleistung dürfen, unabhängig vom eingesetzten Brenn- oder
 Treibstoff, den Emissionsgrenzwert von 650 mg/m³ – bezogen auf einen Sauerstoffgehalt im Abgas von 5 Prozent (% vol) – nicht überschreiten.
-
 6)
 
 16
@@ -1135,6 +1132,7 @@ Beschluss
 28.05.2025
 28.05.2025
 28.05.2025
+21.01.2026
 
 22
 
@@ -1142,21 +1140,25 @@ Inkrafttreten
 30.08.2025
 30.08.2025
 30.08.2025
+01.03.2026
 
 Element
 § 53c
 § 53d
 § 67a
+Anhang 4
 
 Änderung
 eingefügt
 eingefügt
 eingefügt
+Inhalt geändert
 
 AGS Fundstelle
 2025/05-03
 2025/05-03
 2025/05-03
+2026/01-04
 
 781.211
 Änderungstabelle - Nach Paragraph
@@ -1497,6 +1499,7 @@ Element
 § 67a
 Anhang 3
 Anhang 4
+Anhang 4
 
 24
 
@@ -1504,21 +1507,25 @@ Beschluss
 28.05.2025
 13.09.2017
 22.08.2012
+21.01.2026
 
 Inkrafttreten
 30.08.2025
 01.11.2017
 29.10.2012
+01.03.2026
 
 Änderung
 eingefügt
 Inhalt geändert
 eingefügt
+Inhalt geändert
 
 AGS Fundstelle
 2025/05-03
 2017/8-06
 2012/6-11
+2026/01-04
 
 781.211
 
@@ -1761,7 +1768,7 @@ Böztal per 1. Januar 2022 (GRB 2020-1958)
 1
 
 781.211
-Anhang 4 1 (Stand 29. Oktober 2012)
+Anhang 4 1 (Stand 1. März 2026)
 
 1
 
@@ -1771,6 +1778,7 @@ Anhang 4 1 (Stand 29. Oktober 2012)
 5
 6
 7
+8
 
 Fachbereich (Bundesverordnung)
 
@@ -1788,7 +1796,8 @@ Departement Gesundheit und Soziales
 6. und 7. Kapitel
 
 Abteilung Landschaft und Gewässer,
-Departement Bau, Verkehr und Umwelt
+Departement Bau, Verkehr und
+Umwelt
 
 3. Verordnung über
 Getränkeverpackungen (VGV) vom
@@ -1813,24 +1822,31 @@ Organismen in der Umwelt
 vom 10. September 2008 6
 
 Amt für Verbraucherschutz,
-Departement Gesundheit und Soziales
+Departement Gesundheit und Soziales,
+soweit § 20 der Allgemeinen
+Landwirtschaftsverordnung (ALaV)
+vom 23. Mai 2012 7 keine andere
+Zuständigkeit vorsieht.
 
 6. Verordnung über den Umgang mit
 Organismen in geschlossenen
 Systemen
 (Einschliessungsverordnung, ESV)
-vom 9. Mai 2012 7
+vom 9. Mai 2012 8
 
 Amt für Verbraucherschutz,
 Departement Gesundheit und Soziales
 
-Anhang 4 zur Verordnung zum Einführungsgesetz zur Bundesgesetzgebung über den
-Schutz von Umwelt und Gewässer (V EG UWR) vom 14. Mai 2008 (SAR 781.211)
+Anhang 4 zur Verordnung zum Einführungsgesetz zur Bundesgesetzgebung über den Schutz
+von Umwelt und Gewässer (V EG UWR) vom 14. Mai 2008 (SAR 781.211)
 SR 814.012
 SR 814.201
 SR 814.621
 SR 814.81
 SR 814.911
+SAR 910.215
 SR 814.912
 
 1
+
+2
