@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "741.109"
 title: "Beschluss betreffend die Beschränkungen des Motorfahrzeugverkehrs auf der Kantonsstrasse NG 13 Täsch - Zermatt"
 lang: "fr"
-version: "2022-06-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/741.109/versions/3031/show_as_json"
+version: "2026-03-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/741.109/versions/3592/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19231"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Arrêté<br>concernant les restrictions de circulation pour les véhicules à moteur sur la route cantonale NG13 Täsch - Zermatt
 
-du 24.06.2020 (état 01.06.2022)
+du 24.06.2020 (état 01.03.2026)
 
 Le Conseil d'Etat du canton du Valais
 
@@ -39,13 +39,13 @@ arrête:
 
 ###### Art. 2
 
-<sup>1</sup> Les véhicules d’un poids d’ensemble supérieur à 3,5 tonnes ainsi que les transports exceptionnels peuvent utiliser la route cantonale NG 13 Täsch - Zermatt uniquement munis d'une autorisation spéciale délivrée par le service en charge de la mobilité. \*
+<sup>1</sup> Les véhicules motorisés peuvent utiliser la route cantonale NG 13 Täsch-Zermatt uniquement munis d'une autorisation spéciale délivrée par le service en charge de la mobilité. Le service en charge de la mobilité peut mettre en place un système d'information sur l'état de la route destiné aux usagers. \*
 
 - a) \* …
 - b) \* …
 - c) \* …
 
-<sup>2</sup> L'autorisation pour emprunter la route cantonale NG 13 Täsch - Zermatt avec des véhicules à moteur d’un poids d’ensemble inférieur à 3,5 tonnes est délivrée par la Police cantonale. \*
+<sup>2</sup> \*
 
 <sup>3</sup> Le Conseil d'Etat fixe le montant de l'émolument de l'autorisation ainsi que sa durée par un arrêté séparé. \*
 
@@ -63,7 +63,7 @@ arrête:
 - f) résidents disposant d'une attestation de domicile de la commune de Zermatt et d'une résidence principale ou secondaire à Zermatt ainsi que d'une place de parc sur territoire de la commune de Zermatt;
 - g) \* détenteurs de véhicules agricoles pour des activités agricoles sur territoire des communes concernées;
 - h) \* propriétaires de l'infrastructure ferroviaire et leurs exploitants pour des activités en lien avec un service de bus, y inclus des services de remplacement des rails;
-- i) détenteurs de véhicules exerçant dans une forme quelconque de transport de matériel et/ou de marchandises autorisé par la Police cantonale.
+- i) \* détenteurs de véhicules exerçant dans une forme quelconque de transport de matériel et/ou de marchandises autorisé par le service en charge de la mobilité.
 
 ###### Art. 5
 
@@ -93,6 +93,9 @@ RCV RO/AGS 2020-055
 | 23.02.2022 | 01.06.2022 | Art. 4 al. 1, e) | modifié | RO/AGS 2022-013 |
 | 23.02.2022 | 01.06.2022 | Art. 4 al. 1, g) | modifié | RO/AGS 2022-013 |
 | 23.02.2022 | 01.06.2022 | Art. 4 al. 1, h) | modifié | RO/AGS 2022-013 |
+| 25.03.2026 | 01.03.2026 | Art. 2 al. 1 | modifié | RO/AGS 2026-040 |
+| 25.03.2026 | 01.03.2026 | Art. 2 al. 2 | modifié | RO/AGS 2026-040 |
+| 25.03.2026 | 01.03.2026 | Art. 4 al. 1, i) | modifié | RO/AGS 2026-040 |
 
 # Tableau des modifications par disposition
 
@@ -102,13 +105,16 @@ RCV RO/AGS 2020-055
 | Préambule | 23.02.2022 | 01.06.2022 | modifié | RO/AGS 2022-013 |
 | Art. 1 al. 3 | 23.02.2022 | 01.06.2022 | abrogé | RO/AGS 2022-013 |
 | Art. 2 al. 1 | 23.02.2022 | 01.06.2022 | modifié | RO/AGS 2022-013 |
+| Art. 2 al. 1 | 25.03.2026 | 01.03.2026 | modifié | RO/AGS 2026-040 |
 | Art. 2 al. 1, a) | 23.02.2022 | 01.06.2022 | abrogé | RO/AGS 2022-013 |
 | Art. 2 al. 1, b) | 23.02.2022 | 01.06.2022 | abrogé | RO/AGS 2022-013 |
 | Art. 2 al. 1, c) | 23.02.2022 | 01.06.2022 | abrogé | RO/AGS 2022-013 |
 | Art. 2 al. 2 | 23.02.2022 | 01.06.2022 | modifié | RO/AGS 2022-013 |
+| Art. 2 al. 2 | 25.03.2026 | 01.03.2026 | modifié | RO/AGS 2026-040 |
 | Art. 2 al. 3 | 23.02.2022 | 01.06.2022 | introduit | RO/AGS 2022-013 |
 | Art. 3 | 23.02.2022 | 01.06.2022 | abrogé | RO/AGS 2022-013 |
 | Art. 4 al. 1, b) | 23.02.2022 | 01.06.2022 | modifié | RO/AGS 2022-013 |
 | Art. 4 al. 1, e) | 23.02.2022 | 01.06.2022 | modifié | RO/AGS 2022-013 |
 | Art. 4 al. 1, g) | 23.02.2022 | 01.06.2022 | modifié | RO/AGS 2022-013 |
 | Art. 4 al. 1, h) | 23.02.2022 | 01.06.2022 | modifié | RO/AGS 2022-013 |
+| Art. 4 al. 1, i) | 25.03.2026 | 01.03.2026 | modifié | RO/AGS 2026-040 |
