@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "930.1"
 title: "Einführungsgesetz zum Bundesgesetz über den Wald"
 lang: "de"
-version: "2025-01-01"
-source: "https://www.lexfind.ch/tolv/249329/de"
+version: "2026-03-01"
+source: "https://www.lexfind.ch/tolv/259295/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13942"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 Einführungsgesetz
 zum Bundesgesetz über den Wald
 (kantonales Waldgesetz, kWaG)
-vom 10. März 2016 (Stand 1. Januar 2025)
+vom 10. März 2016 (Stand 1. März 2026)
 Der Kantonsrat des Kantons Obwalden,
 in Ausführung des Bundesgesetzes über den Wald (Waldgesetz, WaG)
 vom 4. Oktober 19911) sowie der Verordnung über den Wald (Waldverordnung, WaV) vom 30. November 19922),
@@ -122,7 +122,7 @@ erteilt Rodungsbewilligungen, die in kantonaler Zuständigkeit liegen;
 930.1
 d.
 e.
-f.
+f. *
 g.
 h.
 i.
@@ -131,8 +131,7 @@ k.
 
 erteilt Bewilligungen für nachteilige Nutzungen gemäss Art. 11 dieses Gesetzes;
 erlässt Waldfeststellungsverfügungen;
-ist zuständig für die Genehmigung von Waldunterabständen nach
-Art. 40 Abs. 1 Bst. g des Baugesetzes5);
+…
 ist zuständig für die Erarbeitung und die Nachführung der Grundlagen und der Gefahrenkarten nach Art. 16 Abs. 1 dieses Gesetzes;
 erlässt die Grundlagen der forstlichen Planung nach Art. 19 dieses
 Gesetzes;
@@ -161,7 +160,7 @@ c.
 bestimmt die Nutzungsmenge (Art. 22 Abs. 1 dieses Gesetzes);
 d.
 ist für den forstlichen Pflanzenschutz verantwortlich (Art. 24 dieses
-Gesetzes) und erteilt Bewilligungen für die Anwendung von Pflanzenschutzmitteln und Düngern im Wald6);
+Gesetzes) und erteilt Bewilligungen für die Anwendung von Pflanzenschutzmitteln und Düngern im Wald5);
 e.
 erarbeitet ein Konzept zur Verhütung von Wildschäden (Art. 25 Abs.
 2 dieses Gesetzes);
@@ -169,16 +168,16 @@ f.
 sorgt für die Aus- und die Weiterbildung des Forstpersonals und bewilligt Ausnahmen gemäss Art. 26 Abs. 2 dieses Gesetzes;
 g.
 prüft die Eignung und den Aufgabenkreis von Personen (Art. 34 dieses Gesetzes);
+h.
+sorgt für die Wiederherstellung des rechtmässigen Zustands und ist
+zur Ersatzvornahme befugt (Art. 38 Abs. 1 und 2 dieses Gesetzes);
 5)
-6)
 
-GDB 710.1
 Art. 4 Bst. a Chemikalien-Risikoreduktions-Verordnung vom 18. Mai 2005,
 ChemRRV (SR 814.81)
 3
 
 930.1
-h.
 i.
 j.
 
@@ -186,8 +185,6 @@ k.
 
 l.
 
-sorgt für die Wiederherstellung des rechtmässigen Zustands und ist
-zur Ersatzvornahme befugt (Art. 38 Abs. 1 und 2 dieses Gesetzes);
 nimmt die Beratungs- und die Informationsaufgaben gemäss Art. 30
 und 34 WaG wahr;
 ist berechtigt, öffentlich-rechtliche Eigentumsbeschränkungen auf
@@ -260,7 +257,7 @@ Ersatzleistungen.
 
 Der Fonds wird gespiesen durch Ersatz- und Ausgleichsabgaben nach
 Art. 7 und 8 dieses Gesetzes sowie nach Art. 17a und Art. 35 Abs. 2
-der Naturschutzverordnung7).
+der Naturschutzverordnung6).
 Art. 10
 
 Waldfeststellung
@@ -272,9 +269,9 @@ erfolgen, werden auf Kosten des Gesuchstellers oder der Gesuchstellerin
 durchgeführt.
 2
 
-Gebiete ausserhalb der Bauzone, in denen eine Waldzunahme verhindert werden soll8), sind:
+Gebiete ausserhalb der Bauzone, in denen eine Waldzunahme verhindert werden soll7), sind:
 a.
-wertvolle Lebensräume gemäss dem Bundesgesetz über den Naturund Heimatschutz9) oder der Naturschutzverordnung10);
+wertvolle Lebensräume gemäss dem Bundesgesetz über den Naturund Heimatschutz8) oder der Naturschutzverordnung9);
 b.
 weitere Gebiete mit hoher landschaftlicher oder ökologischer Qualität;
 c.
@@ -287,10 +284,10 @@ Nachteilige Nutzungen
 1
 
 Als nachteilige Nutzungen gemäss Art. 16 WaG gelten insbesondere Erholungseinrichtungen im Wald oder die Niederhaltung von Bäumen.
+6)
 7)
 8)
 9)
-10)
 
 GDB 786.11
 Art. 10 Abs. 2 Bst. b WaG
@@ -308,7 +305,7 @@ Art. 12
 
 Waldabstand
 
-Der Waldabstand richtet sich nach dem Baugesetz11).
+Der Waldabstand richtet sich nach dem Planungs- und Baugesetz. *
 
 Art. 13
 
@@ -347,17 +344,15 @@ Waldstrassen und -wegen und gekennzeichneten Pisten zu erlauben, sofern dadurch 
 
 Die Mitbenützung von signalisierten Fuss- und Wanderwegen richtet
 sich nach der Vollziehungsverordnung zum Bundesgesetz über Fuss- und
-Wanderwege12).
+Wanderwege10).
 4
 
 Spezielle Schutzbestimmungen und Vorschriften bleiben vorbehalten.
 
-11)
-12)
+10)
 
 6
 
-Art. 40 Abs. 1 Bst. g BauG, GDB 710.1
 GDB 720.71
 
 930.1
@@ -368,10 +363,10 @@ Motorfahrzeugverkehr
 1
 
 Verkehrsbeschränkungen und Signalisationen auf Waldstrassen werden
-durch das Sicherheits- und Sozialdepartement13) verfügt.14)
+durch das Sicherheits- und Sozialdepartement11) verfügt.12)
 2
 
-Zusätzlich zu den von der Waldverordnung vorgegebenen Zwecken 15)
+Zusätzlich zu den von der Waldverordnung vorgegebenen Zwecken 13)
 kann das Befahren von Waldstrassen bewilligt werden für:
 a.
 die Land- und Alpwirtschaft;
@@ -400,20 +395,20 @@ zuständig. Er kann die Projektträgerschaft an die jeweilige Gemeinde
 oder an Nutzniesser delegieren.
 4
 
-Das Verfahren richtet sich sinngemäss nach Art. 3 bis 8 der Wasserbauverordnung16).
+Das Verfahren richtet sich sinngemäss nach Art. 3 bis 8 der Wasserbauverordnung14).
 5
 
 Die Gemeinden sind für den Unterhalt der Schutzbauten und -anlagen
 zuständig. Der Gemeinderat kann die Unterhaltsaufgaben an Nutzniesser
 delegieren.
 
+11)
+
+12)
+
 13)
 
 14)
-
-15)
-
-16)
 
 Die Departementsbezeichnung wurde in Anwendung von Art. 11c Abs. 3 des Publikationsgesetzes (GDB 131.1) auf den 1. Juli 2022 (OGS 2022, 20) angepasst
 Art. 4 Abs. 2 des Einführungsgesetzes zum Bundesgesetz über den Strassenverkehr (kantonales Strassenverkehrsgesetz, GDB 771.1)
@@ -829,7 +824,10 @@ Geändert durch:
 - Nachtrag vom 23. Mai 2024 (OGS 2024, 7), Botschaft und Vorlage des
 Regierungsrats vom 23. Januar 2024, Kantonsratssitzungen vom 14.
 März und 23. Mai 2024 (22.24.02), in Kraft seit 1. Januar 2025 (OGS
-2024, 18)
+2024, 18),
+- Planungs- und Baugesetz vom 4. Dezember 2025 (OGS 2026, 002),
+Botschaft und Vorlage des Regierungsrats vom 29. April 2025, Kantonsratsitzungen vom 23. Oktober und 4. Dezember 2025 (22.25.05), in Kraft
+seit 1. März 2026
 
 15
 
@@ -848,18 +846,28 @@ Fundstelle
 
 10.03.2016
 23.05.2024
+04.12.2025
+04.12.2025
 
 01.06.2016
 01.01.2025
+01.03.2026
+01.03.2026
 
 Erlass
 Anhang 1
+Art. 4 Abs. 1, f.
+Art. 12 Abs. 1
 
 Erstfassung
 Inhalt geändert
+aufgehoben
+geändert
 
 OGS 2016, 16
 OGS 2024, 7
+2026, 002
+2026, 002
 
 16
 
@@ -877,18 +885,28 @@ Inkrafttreten
 Fundstelle
 
 Erlass
+Art. 4 Abs. 1, f.
+Art. 12 Abs. 1
 Anhang 1
 
 10.03.2016
+04.12.2025
+04.12.2025
 23.05.2024
 
 01.06.2016
+01.03.2026
+01.03.2026
 01.01.2025
 
 Erstfassung
+aufgehoben
+geändert
 Inhalt geändert
 
 OGS 2016, 16
+2026, 002
+2026, 002
 OGS 2024, 7
 
 17
