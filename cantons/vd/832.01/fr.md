@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "832.01"
 title: "LOI d'application vaudoise de la loi fédérale sur l'assurance-maladie"
 lang: "fr"
-version: "2021-03-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/6b65d9b0-d407-4745-a35c-c5e825e02575/html"
+version: "2026-03-01"
+source: "https://prestations.vd.ch/pub/blv-publication/actes/consolide/832.01?id=604dfd14-925f-4149-ba81-bf2d4ecb9284"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23389"
 format: "portal-html"
 ---
@@ -186,7 +186,9 @@ décrète
 
 <sup>1</sup> Seules les primes de l'assurance obligatoire des soins donnent droit à un subside.
 
-<sup>2</sup> La différence entre le subside déterminé et la prime effective facturée par l'assureur est à la charge de l'assuré.
+<sup>1bis</sup> Les primes de l'assurance obligatoire des soins sont subsidiables jusqu'à concurrence de la prime facturée par l'assureur.
+
+<sup>2</sup> La différence entre le subside déterminé et la prime facturée par l'assureur est à la charge de l'assuré.
 
 ###### Art. 17 Calcul du subside[^27]
 
