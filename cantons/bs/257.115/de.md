@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "257.115"
 title: "Verordnung über das kantonale Ordnungsbussenverfahren"
 lang: "de"
-version: "2026-01-01"
-source: "https://www.lexfind.ch/tolv/257111/de"
+version: "2026-03-01"
+source: "https://www.lexfind.ch/tolv/259279/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4577"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Ordnungsbussenverordnung
 
 Verordnung über das kantonale Ordnungsbussenverfahren
 (Kantonale Ordnungsbussenverordnung, KOBV)
-Vom 5. Mai 2020 (Stand 1. Januar 2026)
+Vom 5. Mai 2020 (Stand 1. März 2026)
 Der Regierungsrat des Kantons Basel-Stadt,
 gestützt auf §§ 23 Abs. 2 und 32 des Übertretungsstrafgesetzes (ÜStG) vom 13. Februar 2019 1),
 unter Verweis auf seine Erläuterungen Nr. P200656,
@@ -33,9 +33,10 @@ Zuständige Polizeiorgane
 
 Ordnungsbussen nach den Ziffern 02.1., 02.2., 02.4., 05.1. - 05.04. und 09.1. der Ordnungsbussenliste können auch von Angehörigen der Kantonspolizei in zivil erhoben werden. *
 2
-Ordnungsbussen nach den Ziffern 06.2., 06.3., 12.1., 12.2., 12.3., 12.4., 12.5., 14.1., 14.2., 14.3.,
-14.4., 14.5., 14.6., 14.7. und 14.8. der Ordnungsbussenliste können auch von Angehörigen des Amts
-für Umwelt und Energie erhoben werden, die durch ihre Kleidung als solche gekennzeichnet sind. *
+Ordnungsbussen nach den Ziffern 06.2., 06.3., 07.1., 8.1., 12.1., 12.2., 12.3., 12.4., 12.5., 14.1., 14.2.,
+14.3., 14.4., 14.5., 14.6., 14.7. und 14.8. der Ordnungsbussenliste können auch von Angehörigen des
+Amts für Umwelt und Energie erhoben werden, die durch ihre Kleidung als solche gekennzeichnet
+sind. *
 3
 Ordnungsbussen nach den Ziffern 13.1. und 13.2. können auch von den Revierförsterinnen und Revierförstern, der Kreisforstingenieurin oder dem Kreisforstingenieur und der Kantonsforstingenieurin
 oder dem Kantonsforstingenieur erhoben werden, die durch ihre Kleidung als solche gekennzeichnet
@@ -82,15 +83,13 @@ a)
 Name, Vorname, Geburtsdatum, Heimatort/Staatsangehörigkeit und Wohnort der fehlbaren Person;
 b)
 Datum der Abgabe des Formulars;
-c)
-Hinweis, dass das ordentliche Strafverfahren durchgeführt wird, sofern die Busse nicht
-innerhalb von 30 Tagen bezahlt wird; vorbehalten bleibt lit. d;
 SG 253.100
 
 1
 
 Ordnungsbussenverordnung
 
+c)
 d)
 
 e)
@@ -103,6 +102,8 @@ k)
 
 257.115
 
+Hinweis, dass das ordentliche Strafverfahren durchgeführt wird, sofern die Busse nicht
+innerhalb von 30 Tagen bezahlt wird; vorbehalten bleibt lit. d;
 Hinweis, dass der hinterlegte Betrag mit der Ordnungsbusse verrechnet wird, sofern die
 fehlbare Person die Ordnungsbusse innerhalb von 30 Tagen ausdrücklich akzeptiert oder
 die Bedenkfrist unbenutzt abläuft;
@@ -201,6 +202,26 @@ Inhalt geändert
 
 KB 20.12.2025
 
+10.02.2026
+
+01.03.2026
+
+§ 2 Abs. 2
+
+geändert
+
+KB 14.02.2026
+
+10.02.2026
+
+01.03.2026
+
+Anhang 01
+
+Inhalt geändert
+
+KB 14.02.2026
+
 3
 
 257.115
@@ -248,6 +269,16 @@ geändert
 
 KB 20.12.2025
 
+§ 2 Abs. 2
+
+10.02.2026
+
+01.03.2026
+
+geändert
+
+KB 14.02.2026
+
 Anhang 01
 
 24.08.2021
@@ -268,6 +299,16 @@ Inhalt geändert
 
 KB 20.12.2025
 
+Anhang 01
+
+10.02.2026
+
+01.03.2026
+
+Inhalt geändert
+
+KB 14.02.2026
+
 4
 
 Kantonale Ordnungsbussenverordnung
@@ -280,8 +321,6 @@ Anhang
 Ordnungsbussenliste 1)
 Übertretungsstrafgesetz (ÜStG) vom 13. Februar 2019:
 Ziffer
-
-1)
 
 Tatbestand
 
@@ -357,7 +396,7 @@ von allgemein zugänglichen Orten (§ 7 Abs. 1 lit. a ÜStG)
 
 100
 
-Fassung vom 14. Oktober 2025, in Kraft seit 1. Januar 2026 (KB 20.12.2025)
+1) Fassung vom 10. Februar 2026, in Kraft seit 1. März 2026 (KB 14.02.2026)
 
 1
 
@@ -623,26 +662,24 @@ Tatbestand
 257.115
 Fr.
 
-2. Unzeitiges Bereitstellen von Abfall auf uneingefriedeten privaten Vorplätzen in der Nähe der Allmendgrenze, auf dem Trottoir oder am Strassenrand
-(§§ 28 Abs. 1 und 51a Abs. 1 lit. a USG BS und § 8 Abs. 1 und Abs. 2 der
-Verordnung über Abfallsammlungen in der Stadt Basel vom 11. Mai 1993)
+2. Unzeitiges Bereitstellen oder Entsorgen von Abfall wie Hauskehricht, Altpapier oder Altglas im öffentlichen Raum, auf Bereitstellungsplätzen oder in
+bezeichneten Sammelstellen (§§ 28 Abs. 1 und 51a Abs. 1 lit. a USG BS)
 
 50
 
 3. Verbotenes Beseitigen von Kleinabfällen, sogenanntes Littering
-(§§ 28 Abs. 1 und 51a Abs. 1 lit. g USG BS und § 18 Abs. 1 lit. b der Verordnung über Abfallsammlungen in der Stadt Basel vom 11. Mai 1993)
+(§§ 28 Abs. 1 und 51a Abs. 1 lit. g USG BS)
 
 100
 
 4. Verbotenes Beseitigen von Haushaltabfällen in Abfallbehältern auf Strassen,
 Plätzen und in öffentlichen Anlagen (§§ 28 Abs. 1 und 51a Abs. 1 lit. g
-USG BS und § 18 Abs. 1 lit. d der Verordnung über Abfallsammlungen in
-der Stadt Basel vom 11. Mai 1993)
+USG BS)
 
 100
 
-5. Verbotenes Beseitigen von Haushaltabfällen, Sperrgut und Elektroschrott im
-öffentlichen Raum (§§ 28 Abs. 1 und 51a Abs. 1 lit. g USG BS)
+5. Verbotenes Beseitigen von Abfällen wie Haushaltabfällen, Sperrgut und
+Elektroschrott im öffentlichen Raum, auf Bereitstellungsplätzen oder bezeichneten Sammelstellen (§§ 28 Abs. 1 und 51a Abs. 1 lit. g USG BS)
 
 200
 
@@ -660,10 +697,8 @@ Fr.
 100
 50
 
-Gesetz über die Fischerei im Kanton Basel-Stadt vom 13. Dezember 1978 2):
+Gesetz über die Fischerei im Kanton Basel-Stadt vom 13. Dezember 1978:
 Ziffer
-
-2
 
 Tatbestand
 
@@ -693,19 +728,17 @@ Fischereiverordnung vom 8. Februar 2011)
 
 100
 
-Fassung vom 14. Oktober 2025, in Kraft seit 1. Januar 2026 (KB 20.12.2025)
+5. Verwendung von Bleigewichten und von Unterfangnetzen aus Metall
+(§ 4 Abs. 1 Gesetz über die Fischerei im Kanton Basel-Stadt und § 13 Abs. 4
+Fischereiverordnung vom 8. Februar 2011)
+
+100
 
 5
 
 Anhang
 
 257.115
-
-5. Verwendung von Bleigewichten und von Unterfangnetzen aus Metall
-(§ 4 Abs. 1 Gesetz über die Fischerei im Kanton Basel-Stadt und § 13 Abs. 4
-Fischereiverordnung vom 8. Februar 2011)
-
-100
 
 6. Nichtmitführen eines Unterfangnetzes
 (§ 4 Abs. 1 Gesetz über die Fischerei im Kanton Basel-Stadt und § 13 Abs. 6
