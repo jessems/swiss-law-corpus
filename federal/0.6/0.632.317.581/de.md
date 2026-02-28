@@ -2,10 +2,10 @@
 jurisdiction: "CH"
 sr: "0.632.317.581"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/737"
-title: "Freihandelsabkommen vom 17. Dezember 2004 zwischen den EFTA-Staaten und der Republik Tunesien (mit Prot. und Anhängen)"
+title: "Freihandelsabkommen vom 17. Dezember 2004 zwischen den EFTA-Staaten und der Tunesischen Republik (mit Prot. und Anhängen)"
 lang: "de"
-version: "2005-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/737/20050601/de/xml/fedlex-data-admin-ch-eli-cc-2005-737-20050601-de-xml-3.xml"
+version: "2026-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/737/20260301/de/xml/fedlex-data-admin-ch-eli-cc-2005-737-20260301-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -13,13 +13,13 @@ format: "akn"
 
 AS **2005** 5387; BBl **2006** 1783
 
-Übersetzung[^1]
+Übersetzung
 
-Freihandelsabkommen <br>zwischen den EFTA-Staaten und der Tunesische Republik
+Freihandelsabkommen <br>zwischen den EFTA-Staaten und der Tunesischen Republik
 
-Abgeschlossen in Genf am 17. Dezember 2004 <br>Schweizerische Erklärung über die provisorische Anwendung hinterlegt am 6. April 2005 <br>Von der Schweiz provisorisch angewendet ab 1. Juni 2005[^2]
+Abgeschlossen in Genf am 17. Dezember 2004 <br>Schweizerische Erklärung über die provisorische Anwendung hinterlegt am 6. April 2005 <br>Von der Schweiz provisorisch angewendet ab 1. Juni 2005[^1]
 
-(Stand am 1. Juni 2005)
+(Stand am 1. März 2026)
 
 Die Republik Island, das Fürstentum Liechtenstein, das Königreich Norwegen <br>und die Schweizerische Eidgenossenschaft als Mitglieder der Europäischen <br>Freihandelsassoziation (im Folgenden die EFTA-Staaten genannt) einerseits,<br>und <br>die Tunesische Republik (im Folgenden Tunesien genannt) andererseits,<br>im Folgenden gemeinsam Parteien genannt:
 
@@ -27,11 +27,11 @@ in Erwägung der Bedeutung der zwischen den EFTA-Staaten und Tunesien bestehende
 
 eingedenk ihrer Absicht, sich am Prozess der wirtschaftlichen Integration innerhalb der Region Europa-Mittelmeer und der Gründung einer erweiterten und harmonischen Freihandelszone zwischen den Staaten Europas und des Mittelmeerraumes aktiv zu beteiligen, und im Bewusstsein der Integrationsziele der Staaten des Maghreb,
 
-in Anbetracht der Wichtigkeit, die die Parteien den Prinzipien der Charta der Vereinten Nationen[^3] beimessen, insbesondere der Beachtung der Menschenrechte und der politischen und wirtschaftlichen Freiheiten, welche die Grundlagen der Zusammenarbeit zwischen den EFTA-Staaten und Tunesien bilden,
+in Anbetracht der Wichtigkeit, die die Parteien den Prinzipien der Charta der Vereinten Nationen[^2] beimessen, insbesondere der Beachtung der Menschenrechte und der politischen und wirtschaftlichen Freiheiten, welche die Grundlagen der Zusammenarbeit zwischen den EFTA-Staaten und Tunesien bilden,
 
 in der Absicht, günstige Voraussetzungen zur Ausweitung und Diversifizierung des gegenseitigen Handels zu schaffen sowie die handels- und wirtschaftspolitische Zusammenarbeit in Bereichen von gemeinsamem Interesse auf der Grundlage der Gleichberechtigung, des beiderseitigen Nutzens, der Nichtdiskriminierung und des Völkerrechts zu fördern,
 
-aufbauend auf ihren gegenseitigen Rechten und Pflichten gemäss dem Abkommen von Marrakesch zur Errichtung der Welthandelsorganisation[^4] (im Folgenden WTO genannt) sowie anderer multilateraler und bilateraler Instrumente der Zusammenarbeit,
+aufbauend auf ihren gegenseitigen Rechten und Pflichten gemäss dem Abkommen von Marrakesch zur Errichtung der Welthandelsorganisation[^3] (im Folgenden WTO genannt) sowie anderer multilateraler und bilateraler Instrumente der Zusammenarbeit,
 
 entschlossen, dieses Abkommen mit dem Ziel zu verwirklichen, die Umwelt zu erhalten und zu schützen und eine optimale Nutzung der natürlichen Ressourcen in Übereinstimmung mit den Prinzipien der nachhaltigen Entwicklung sicherzustellen,
 
@@ -55,7 +55,7 @@ haben zur Erreichung dieser Ziele folgendes Abkommen (im Folgenden «dieses <br>
 
 Die Ziele dieses Abkommens, das auf den Handelsbeziehungen zwischen marktwirtschaftlich orientierten Ländern fusst, sind:
 
-- (a) den Warenhandel in Übereinstimmung mit Artikel XXIV des Allgemeinen Zoll- und Handelsabkommens (im Folgenden «GATT 1994[^5]» genannt) zu liberalisieren;
+- (a) den Warenhandel in Übereinstimmung mit Artikel XXIV des Allgemeinen Zoll- und Handelsabkommens (im Folgenden «GATT 1994[^4]» genannt) zu liberalisieren;
 - (b) schrittweise einen für die Zunahme von Investitionen und Handel mit Dienstleistungen förderlichen Rahmen zu schaffen;
 - (c) für faire Wettbewerbsbedingungen im Handel unter den Parteien dieses Abkommens zu sorgen sowie einen angemessenen und wirksamen Schutz der Rechte an geistigem Eigentum sicherzustellen; und
 - (d) die harmonische Entwicklung der Wirtschaftsbeziehungen zwischen den Parteien durch die Ausweitung des Handels, durch die wirtschaftliche Zusammenarbeit und durch technische Unterstützung zu fördern.
@@ -76,7 +76,7 @@ Dieses Abkommen findet, unter Vorbehalt von Anhang I, im Hoheitsgebiet der Parte
 
 Dieses Kapitel gilt für die folgenden Erzeugnisse mit Ursprung in einem EFTA-Staat oder in Tunesien:
 
-- (a) für alle Erzeugnisse, die unter die Kapitel 25 bis 97 des Harmonisierten Systems (HS) zur Bezeichnung und Codierung der Waren[^6] fallen, mit Ausnahme der in Anhang II aufgezählten Erzeugnisse;
+- (a) für alle Erzeugnisse, die unter die Kapitel 25 bis 97 des Harmonisierten Systems (HS) zur Bezeichnung und Codierung der Waren[^5] fallen, mit Ausnahme der in Anhang II aufgezählten Erzeugnisse;
 - (b) für im Protokoll A aufgeführte verarbeitete Landwirtschaftsprodukte, unter gebührender Beachtung der in diesem Protokoll enthaltenen Bestimmungen;
 - (c) für Fische und andere Meeresprodukte, die in Anhang III aufgeführt sind.
 
@@ -127,7 +127,7 @@ Unbeschadet der Bestimmungen des GATT 1994 gilt Folgendes:
 
 ###### Art. 12 Technische Vorschriften
 
-<sup>1.</sup> Die Rechte und Pflichten der Parteien in Bezug auf technische Vorschriften, Normen und Konformitätsbewertung werden durch das WTO-Übereinkommen über technische Handelshemmnisse[^7] geregelt.
+<sup>1.</sup> Die Rechte und Pflichten der Parteien in Bezug auf technische Vorschriften, Normen und Konformitätsbewertung werden durch das WTO-Übereinkommen über technische Handelshemmnisse[^6] geregelt.
 
 <sup>2.</sup> Die Parteien verstärken ihre Zusammenarbeit in den Bereichen der technischen Vorschriften, der Normen und der Konformitätsbewertung mit dem Ziel, das gegenseitige Verständnis der jeweiligen Systeme zu vertiefen und den Zugang zu ihren jeweiligen Märkten zu erleichtern und somit eine Grundlage für den Abschluss von Abkommen über die gegenseitige Anerkennung vorzubereiten. Die Parteien konsultieren einander im Gemischten Ausschuss, um diese Ziele umzusetzen.
 
@@ -135,7 +135,7 @@ Unbeschadet der Bestimmungen des GATT 1994 gilt Folgendes:
 
 ###### Art. 13 Gesundheitspolizeiliche und pflanzenschutzrechtliche Massnahmen
 
-Die Rechte und Pflichten der Parteien in gesundheitspolizeilichen und pflanzenschutzrechtlichen Belangen werden durch das WTO-Übereinkommen über die Anwendung gesundheitspolizeilicher und pflanzenschutzrechtlicher Massnahmen[^8] geregelt.
+Die Rechte und Pflichten der Parteien in gesundheitspolizeilichen und pflanzenschutzrechtlichen Belangen werden durch das WTO-Übereinkommen über die Anwendung gesundheitspolizeilicher und pflanzenschutzrechtlicher Massnahmen[^7] geregelt.
 
 ###### Art. 14 Staatsmonopole
 
@@ -145,7 +145,7 @@ Die Rechte und Pflichten der Parteien in gesundheitspolizeilichen und pflanzensc
 
 ###### Art. 15 Subventionen
 
-<sup>1.</sup> Die Rechte und Pflichten der Parteien bezüglich Subventionen richten sich nach den Artikeln VI und XVI des GATT 1994, nach dem WTO-Übereinkommen über Subventionen und Ausgleichsmassnahmen[^9] sowie nach dem WTO-Übereinkommen über die Landwirtschaft[^10].
+<sup>1.</sup> Die Rechte und Pflichten der Parteien bezüglich Subventionen richten sich nach den Artikeln VI und XVI des GATT 1994, nach dem WTO-Übereinkommen über Subventionen und Ausgleichsmassnahmen[^8] sowie nach dem WTO-Übereinkommen über die Landwirtschaft[^9].
 
 <sup>2.</sup> Ist eine Partei der Auffassung, dass sich gewährte Subventionen auf den Handel mit einer andern Partei auswirken, so kann die betroffene Partei in Übereinstimmung mit den oben genannten Übereinkommen und mit den relevanten internen Umsetzungsbestimmungen angemessene Massnahmen ergreifen.
 
@@ -153,7 +153,7 @@ Die Rechte und Pflichten der Parteien in gesundheitspolizeilichen und pflanzensc
 
 ###### Art. 16 Antidumping
 
-1. Die Rechte und Pflichten der Parteien bezüglich der Anwendung von Antidumpingmassnahmen werden durch Artikel VI des GATT 1994 und durch das Abkommen über die Durchführung von Artikel VI des GATT 1994[^11] geregelt.
+1. Die Rechte und Pflichten der Parteien bezüglich der Anwendung von Antidumpingmassnahmen werden durch Artikel VI des GATT 1994 und durch das Abkommen über die Durchführung von Artikel VI des GATT 1994[^10] geregelt.
 
 <sup>2.</sup> Nachdem ein EFTA-Staat oder Tunesien, je nach Fall, einen gut dokumentierten Antrag erhalten hat und bevor eine Untersuchung nach dem in Absatz 1 genannten Abkommen eingeleitet wird, unterrichtet die betroffene Partei die andere Partei, deren Güter angeblich gedumpt werden, schriftlich über den Antrag und ermöglicht Konsultationen, um eine beiderseits annehmbare Lösung zu finden. Die Ergebnisse der Konsultationen werden den anderen Parteien bekannt gegeben.
 
@@ -176,7 +176,7 @@ Soweit sie geeignet sind, den Handel zwischen einem EFTA-Staat und Tunesien zu b
 
 ###### Art. 18 Schutzmassnahmen bei der Einfuhr bestimmter Waren
 
-<sup>1.</sup> Wird ein Erzeugnis mit Ursprung in einer Partei infolge der Anwendung dieses Abkommens in derart erhöhten Mengen und unter derartigen Bedingungen in das Hoheitsgebiet einer anderen Partei eingeführt, dass den inländischen Erzeugern gleichartiger oder unmittelbar konkurrierender Erzeugnisse im Hoheitsgebiet der einführenden Partei erheblicher Schaden zugefügt wird oder zugefügt zu werden droht oder dass ernste Störungen in einem Wirtschaftzweig oder Schwierigkeiten, die regional zu einer ernsthaften Verschlechterung der Wirtschaftslage führen können, bewirkt werden oder bewirkt zu werden drohen, so kann die einführende Partei Schutzmassnahmen in Übereinstimmung mit Artikel XIX des GATT 1994 und dem WTO-Übereinkommen über Schutzmassnahmen[^12] treffen.
+<sup>1.</sup> Wird ein Erzeugnis mit Ursprung in einer Partei infolge der Anwendung dieses Abkommens in derart erhöhten Mengen und unter derartigen Bedingungen in das Hoheitsgebiet einer anderen Partei eingeführt, dass den inländischen Erzeugern gleichartiger oder unmittelbar konkurrierender Erzeugnisse im Hoheitsgebiet der einführenden Partei erheblicher Schaden zugefügt wird oder zugefügt zu werden droht oder dass ernste Störungen in einem Wirtschaftzweig oder Schwierigkeiten, die regional zu einer ernsthaften Verschlechterung der Wirtschaftslage führen können, bewirkt werden oder bewirkt zu werden drohen, so kann die einführende Partei Schutzmassnahmen in Übereinstimmung mit Artikel XIX des GATT 1994 und dem WTO-Übereinkommen über Schutzmassnahmen[^11] treffen.
 
 <sup>2.</sup> Bevor Schutzmassnahmen nach Artikel XIX des GATT 1994 und dem WTO-Übereinkommen über Schutzmassnahmen angewendet werden, lässt die Partei, die Schutzmassnahmen zu ergreifen beabsichtigt, dem Gemischten Ausschuss alle relevanten Informationen zukommen, die für eine eingehende Prüfung im Hinblick auf eine für die Parteien akzeptable Lösung notwendig sind.
 
@@ -239,7 +239,7 @@ Dieses Abkommen hindert eine Partei nicht daran, Massnahmen zu ergreifen, die si
 
 <sup>1.</sup> In Übereinstimmung mit den diesem Artikel, mit Anhang V dieses Abkommens und mit den darin erwähnten internationalen Abkommen gewähren und gewährleisten die Parteien einen angemessenen, wirksamen und nicht diskriminierenden Schutz der Rechte an geistigem Eigentum, der den Erlass von Massnahmen einschliesst, welche die Beachtung dieser Rechte im Falle von Verletzung, Fälschung und Nachahmung vorsehen.
 
-<sup>2.</sup> Die Parteien gewähren den Staatsangehörigen der anderen Parteien eine Behandlung, die nicht ungünstiger ist als diejenige, die sie ihren eigenen Staatsangehörigen gewähren. Ausnahmen von dieser Verpflichtung müssen in Übereinstimmung stehen mit den materiellen Bestimmungen von Artikel 3 des WTO-Abkommens über handelsbezogene Aspekte der Rechte an geistigem Eigentum[^13] (im Folgenden TRIPS-Abkommen genannt).
+<sup>2.</sup> Die Parteien gewähren den Staatsangehörigen der anderen Parteien eine Behandlung, die nicht ungünstiger ist als diejenige, die sie ihren eigenen Staatsangehörigen gewähren. Ausnahmen von dieser Verpflichtung müssen in Übereinstimmung stehen mit den materiellen Bestimmungen von Artikel 3 des WTO-Abkommens über handelsbezogene Aspekte der Rechte an geistigem Eigentum[^12] (im Folgenden TRIPS-Abkommen genannt).
 
 <sup>3.</sup> Die Parteien gewähren den Staatsangehörigen der anderen Parteien eine Behandlung, die nicht ungünstiger ist als diejenige, die sie den Angehörigen eines jeden anderen Staates gewähren. Ausnahmen von dieser Verpflichtung müssen in Übereinstimmung mit den materiellen Bestimmungen des TRIPS-Abkommens, insbesondere mit dessen Artikeln 4 und 5, stehen.
 
@@ -266,7 +266,7 @@ Die Parteien anerkennen die Wichtigkeit der Förderung von gegenseitigen Investi
 
 ###### Art. 26 Dienstleistungshandel
 
-<sup>1.</sup> Die Parteien streben eine schrittweise Liberalisierung und gegenseitige Öffnung ihrer Märkte für den Dienstleistungshandel an, in Übereinstimmung mit dem Allgemeinen Abkommen über den Handel mit Dienstleistungen[^14] (im Folgenden GATS genannt) und unter Berücksichtigung der laufenden Arbeiten im Rahmen der WTO. Zu diesem Zweck überprüfen die Parteien gemeinsam Entwicklungen im Dienstleistungssektor und prüfen die Verwirklichung von Liberalisierungsmassnahmen, unter Berücksichtigung von Artikel V des GATS.
+<sup>1.</sup> Die Parteien streben eine schrittweise Liberalisierung und gegenseitige Öffnung ihrer Märkte für den Dienstleistungshandel an, in Übereinstimmung mit dem Allgemeinen Abkommen über den Handel mit Dienstleistungen[^13] (im Folgenden GATS genannt) und unter Berücksichtigung der laufenden Arbeiten im Rahmen der WTO. Zu diesem Zweck überprüfen die Parteien gemeinsam Entwicklungen im Dienstleistungssektor und prüfen die Verwirklichung von Liberalisierungsmassnahmen, unter Berücksichtigung von Artikel V des GATS.
 
 <sup>2.</sup> Gewährt eine Partei einer Nicht-Partei nach Inkrafttreten dieses Abkommens zusätzliche Vorteile für den Zugang zu ihren Dienstleistungsmärkten, so erklärt sie sich bereit, im Gemischten Ausschuss Konsultationen aufzunehmen, um die Angelegenheit im Lichte der in Absatz 1 aufgeführten Ziele zu behandeln.
 
@@ -282,7 +282,7 @@ Was die Transaktionen bezüglich des Kapitalverkehrs in der Zahlungsbilanz anbel
 
 ###### Art. 29 Zahlungsbilanzschwierigkeiten
 
-Bei bereits eingetretenen oder bei unmittelbar drohenden Zahlungsbilanzschwierigkeiten eines EFTA-Staates oder Tunesiens können die EFTA-Staaten oder Tunesien, je nach Fall, in Übereinstimmung mit den Bestimmungen des GATT 1994 und mit den Artikeln VIII und XIV des Übereinkommens über den Internationalen Währungsfonds[^15] Beschränkungen für laufende Zahlungen erlassen, die zeitlich begrenzt sind und das zur Behebung der Zahlungsbilanzschwierigkeiten unbedingt notwendige Mass nicht überschreiten. Die EFTA-Staaten oder Tunesien unterrichten die anderen Parteien unverzüglich hiervon und unterbreiten ihnen so schnell wie möglich einen Zeitplan für die Beseitigung der entsprechenden Massnahmen.
+Bei bereits eingetretenen oder bei unmittelbar drohenden Zahlungsbilanzschwierigkeiten eines EFTA-Staates oder Tunesiens können die EFTA-Staaten oder Tunesien, je nach Fall, in Übereinstimmung mit den Bestimmungen des GATT 1994 und mit den Artikeln VIII und XIV des Übereinkommens über den Internationalen Währungsfonds[^14] Beschränkungen für laufende Zahlungen erlassen, die zeitlich begrenzt sind und das zur Behebung der Zahlungsbilanzschwierigkeiten unbedingt notwendige Mass nicht überschreiten. Die EFTA-Staaten oder Tunesien unterrichten die anderen Parteien unverzüglich hiervon und unterbreiten ihnen so schnell wie möglich einen Zeitplan für die Beseitigung der entsprechenden Massnahmen.
 
 # VII Öffentliches Beschaffungswesen
 
@@ -453,27 +453,29 @@ Liste der Anhänge
 |  | Table V to Protocol A – Tunisia |
 | **Protocol B** | Referred to in Article 5 – Concerning the definition of the concept of <br>«originating products» and methods of administrative co-operation |
 |  | Annex I to Protocol B – Introductory notes to the list in Annex II |
-|  | Annex II to Protocol B – List of working or processing required to be carried out on non-originating materials in order that the product manufactured can obtain originating status |
-|  | Annex III A to Protocol B – Specimens of movement certificate EUR 1 and application for a movement certificate EUR 1 |
-|  | Annex III B to Protocol B – Specimens of movement certificate EUR-MED and application for a movement certificate EUR-MED |
-|  | Annex IV A to Protocol B – Text of the invoice declaration |
-|  | Annex IV B to Protocol B – Text of the invoice declaration EUR-MED |
-|  | Annex V to Protocol B – List of countries or territories participating in the Euro-Mediterranean partnership |
+|  | Annex II to Protocol B – List rules |
+|  | Annex III A to Protocol B –Movement certificate EUR 1 |
+|  | Annex III B to Protocol B – Movement certificate EUR-MED |
+|  | Annex IV A to Protocol B – Invoice declaration |
+|  | Annex IV B to Protocol B – Invoice declaration EUR-MED |
+|  | Annex V to Protocol B – List of countries |
 |  | Annex VI to Protocol B – Supplier’s declaration |
 |  | Annex VII to Protocol B – Long-term supplier’s declaration |
+| ***Joint Committee Decisions*** |  |
+| No 1/2007 | Rules of procedure of the Joint Committee |
+| No 1/2024 | Amending Protocol B (Concept of «originating products» and methods of <br>administrative cooperation) |
 
-[^1]: Der französische Originaltext findet sich unter der gleichen Nummer in der entsprechenden Ausgabe dieser Sammlung.
-[^2]: Der Geltungsbereich für dieses Abk. wird anlässlich seines Inkrafttretens veröffentlicht.
-[^3]: SR 0.120
-[^4]: SR 0.632.20
-[^5]: SR 0.632.20 Anhang 1A.1
-[^6]: SR 0.632.11
-[^7]: SR 0.632.20 Anhang 1A.6
-[^8]: SR 0.632.20 Anhang 1A.4
-[^9]: SR 0.632.20 Anhang 1A.13
-[^10]: SR 0.632.20 Anhang 1A.3
-[^11]: SR 0.632.20 Anhang 1A.8
-[^12]: SR 0.632.20 Anhang 1A.14
-[^13]: SR 0.632.20 Anhang 1C
-[^14]: SR 0.632.20 Anhang 1B
-[^15]: SR 0.979.1
+[^1]: Der Geltungsbereich für dieses Abk. wird anlässlich seines Inkrafttretens veröffentlicht.
+[^2]: SR 0.120
+[^3]: SR 0.632.20
+[^4]: SR 0.632.20 Anhang 1A.1
+[^5]: SR 0.632.11
+[^6]: SR 0.632.20 Anhang 1A.6
+[^7]: SR 0.632.20 Anhang 1A.4
+[^8]: SR 0.632.20 Anhang 1A.13
+[^9]: SR 0.632.20 Anhang 1A.3
+[^10]: SR 0.632.20 Anhang 1A.8
+[^11]: SR 0.632.20 Anhang 1A.14
+[^12]: SR 0.632.20 Anhang 1C
+[^13]: SR 0.632.20 Anhang 1B
+[^14]: SR 0.979.1
