@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "381.1"
 title: "Sozialhilfegesetz"
 lang: "de"
-version: "2026-01-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/381.1/versions/3833/show_as_json"
+version: "2026-03-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/381.1/versions/3876/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14880"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Sozialhilfegesetz
 
 (SHG)
 
-vom 27.09.1998 (Stand 01.01.2026)
+vom 27.09.1998 (Stand 01.03.2026)
 
 Der Grosse Rat des Kantons St.Gallen
 
@@ -109,13 +109,7 @@ als Gesetz:[^2]
 
 <sup>2</sup> Die Regierung regelt in Abstimmung mit den Gemeinden die Zuständigkeiten, die Finanzierung und den Vollzug von Aufgaben des Kantons betreffend Sozialhilfe im Asylbereich.
 
-###### Art. 6a\* Fach- und Anlaufstelle Radikalisierung und Extremismus
-
-<sup>1</sup> Für Früherkennung sowie zur Beratung und Unterstützung von Jugendlichen, Erwachsenen und Fachpersonen besteht eine Fach- und Anlaufstelle Radikalisierung und Extremismus.
-
-<sup>2</sup> Die Regierung legt die zuständige Stelle fest und schliesst eine Leistungsvereinbarung ab.
-
-<sup>3</sup> Die Fach- und Anlaufstelle Radikalisierung und Extremismus steht unter der Aufsicht des Departementes des Innern.
+###### Art. 6a\* …
 
 ## (2.2.) 2. Betreuende Sozialhilfe
 
@@ -865,6 +859,7 @@ nGS 33–104
 | Art. 6<sup>bis</sup>, Abs. 1, c) | eingefügt | 2017-064 | 25.04.2017 | 01.01.2018 |
 | Art. 6<sup>ter</sup> | eingefügt | 2019-024 | 29.01.2019 | 01.01.2019 |
 | Art. 6a | eingefügt | 2024-026 | 25.06.2024 | 01.01.2025 |
+| Art. 6a | aufgehoben | 2026-004 | 27.01.2026 | 01.03.2026 |
 | Art. 7, Abs. 1 | geändert | 2017-064 | 25.04.2017 | 01.01.2018 |
 | Art. 7, Abs. 1, a) | eingefügt | 2017-064 | 25.04.2017 | 01.01.2018 |
 | Art. 7, Abs. 1, b) | eingefügt | 2017-064 | 25.04.2017 | 01.01.2018 |
@@ -1271,6 +1266,7 @@ nGS 33–104
 | 24.11.2024 | 01.01.2025 | Art. 45f, Abs. 1 | geändert | 2024-051 |
 | 11.11.2025 | 01.01.2026 | Art. 10, Abs. 4 | eingefügt | 2025-058 |
 | 11.11.2025 | 01.01.2026 | Art. 10, Abs. 5 | eingefügt | 2025-058 |
+| 27.01.2026 | 01.03.2026 | Art. 6a | aufgehoben | 2026-004 |
 
 [^1]: ABl 1997, 1769.
 [^2]: Abgekürzt SHG. Vom Grossen Rat erlassen am 5. Mai 1998; in der Volksabstimmung angenommen worden und rechtsgültig geworden am 27. September 1998; in Vollzug ab 1. Januar 1999.
