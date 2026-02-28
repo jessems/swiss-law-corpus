@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "741.109"
 title: "Beschluss betreffend die Beschränkungen des Motorfahrzeugverkehrs auf der Kantonsstrasse NG 13 Täsch - Zermatt"
 lang: "de"
-version: "2022-06-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/741.109/versions/3031/show_as_json"
+version: "2026-03-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/741.109/versions/3592/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19231"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Beschluss<br>betreffend die Beschränkungen des Motorfahrzeugverkehrs auf der Kantonsstrasse NG 13 Täsch - Zermatt
 
-vom 24.06.2020 (Stand 01.06.2022)
+vom 24.06.2020 (Stand 01.03.2026)
 
 Der Staatsrat des Kantons Wallis
 
@@ -39,13 +39,13 @@ beschliesst:
 
 ###### Art. 2
 
-<sup>1</sup> Fahrzeuge mit einem Gesamtgewicht von über 3,5 Tonnen sowie Ausnahmetransporte dürfen die Kantonsstrasse NG 13 Täsch – Zermatt nur benutzen, wenn sie über eine von der für die Mobilität zuständigen Dienstelle erteilte Spezialbewilligung verfügen. \*
+<sup>1</sup> Motorfahrzeuge dürfen die Kantonsstrasse NG 13 Täsch – Zermatt nur benutzen, wenn sie über eine von der für die Mobilität zuständigen Dienststelle erteilte Spezialbewilligung verfügen. Die für die Mobilität zuständigen Dienststelle kann für die Strassenbenutzer ein Informationssystem über den Strassenzustand einrichten. \*
 
 - a) \* …
 - b) \* …
 - c) \* …
 
-<sup>2</sup> Die Bewilligung für das Befahren der Kantonsstrasse NG 13 Täsch – Zermatt mit einem Motofahrzeug mit einem Gewicht von unter 3,5 Tonnen wird von der Kantonspolizei ausgestellt. \*
+<sup>2</sup> \*
 
 <sup>3</sup> Der Staatsrat legt die Höhe der Bewilligungsgebühr mittels separatem Beschluss fest. \*
 
@@ -63,7 +63,7 @@ beschliesst:
 - f) Einwohner im Besitze einer Wohnsitzbestätigung der Einwohnergemeinde Zermatt, die über einen Haupt- oder Zweitwohnsitz sowie einen Parkplatz auf Gebiet der Gemeinde Zermatt verfügen;
 - g) \* Halter von Landwirtschaftsfahrzeugen für Einsätze auf Gebiet der betreffenden Gemeinden;
 - h) \* Eigentümer der Bahninfrastruktur und deren Betreiber für Tätigkeiten im Zusammenhang mit dem Bustransport, einschliesslich des Schienenersatzverkehrs;
-- i) Halter von Fahrzeugen, die irgendeine Form des Material- und/oder des Gütertransportes ausführen, der von der Kantonspolizei als solcher genehmigt worden ist.
+- i) \* Halter von Fahrzeugen, die irgendeine Form des Material- und/oder Gütertransportes ausführen, der von der für die Mobilität zuständigen Dienststelle als solcher bewilligt worden ist.
 
 ###### Art. 5
 
@@ -93,6 +93,9 @@ CSW RO/AGS 2020-055
 | 23.02.2022 | 01.06.2022 | Art. 4 Abs. 1, e) | geändert | RO/AGS 2022-013 |
 | 23.02.2022 | 01.06.2022 | Art. 4 Abs. 1, g) | geändert | RO/AGS 2022-013 |
 | 23.02.2022 | 01.06.2022 | Art. 4 Abs. 1, h) | geändert | RO/AGS 2022-013 |
+| 25.03.2026 | 01.03.2026 | Art. 2 Abs. 1 | geändert | RO/AGS 2026-040 |
+| 25.03.2026 | 01.03.2026 | Art. 2 Abs. 2 | geändert | RO/AGS 2026-040 |
+| 25.03.2026 | 01.03.2026 | Art. 4 Abs. 1, i) | geändert | RO/AGS 2026-040 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -102,13 +105,16 @@ CSW RO/AGS 2020-055
 | Ingress | 23.02.2022 | 01.06.2022 | geändert | RO/AGS 2022-013 |
 | Art. 1 Abs. 3 | 23.02.2022 | 01.06.2022 | aufgehoben | RO/AGS 2022-013 |
 | Art. 2 Abs. 1 | 23.02.2022 | 01.06.2022 | geändert | RO/AGS 2022-013 |
+| Art. 2 Abs. 1 | 25.03.2026 | 01.03.2026 | geändert | RO/AGS 2026-040 |
 | Art. 2 Abs. 1, a) | 23.02.2022 | 01.06.2022 | aufgehoben | RO/AGS 2022-013 |
 | Art. 2 Abs. 1, b) | 23.02.2022 | 01.06.2022 | aufgehoben | RO/AGS 2022-013 |
 | Art. 2 Abs. 1, c) | 23.02.2022 | 01.06.2022 | aufgehoben | RO/AGS 2022-013 |
 | Art. 2 Abs. 2 | 23.02.2022 | 01.06.2022 | geändert | RO/AGS 2022-013 |
+| Art. 2 Abs. 2 | 25.03.2026 | 01.03.2026 | geändert | RO/AGS 2026-040 |
 | Art. 2 Abs. 3 | 23.02.2022 | 01.06.2022 | eingefügt | RO/AGS 2022-013 |
 | Art. 3 | 23.02.2022 | 01.06.2022 | aufgehoben | RO/AGS 2022-013 |
 | Art. 4 Abs. 1, b) | 23.02.2022 | 01.06.2022 | geändert | RO/AGS 2022-013 |
 | Art. 4 Abs. 1, e) | 23.02.2022 | 01.06.2022 | geändert | RO/AGS 2022-013 |
 | Art. 4 Abs. 1, g) | 23.02.2022 | 01.06.2022 | geändert | RO/AGS 2022-013 |
 | Art. 4 Abs. 1, h) | 23.02.2022 | 01.06.2022 | geändert | RO/AGS 2022-013 |
+| Art. 4 Abs. 1, i) | 25.03.2026 | 01.03.2026 | geändert | RO/AGS 2026-040 |
