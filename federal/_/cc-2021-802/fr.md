@@ -4,8 +4,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2021/802"
 title: "Ordonnance de l’OFAG du 30 novembre 2021 sur l’estimation et la classification des animaux des espèces bovine, porcine, chevaline, ovine et caprine (OESC-OFAG)"
 short: "OESC-OFAG"
 lang: "fr"
-version: "2025-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/802/20250101/fr/xml/fedlex-data-admin-ch-eli-cc-2021-802-20250101-fr-xml-3.xml"
+version: "2026-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/802/20260301/fr/xml/fedlex-data-admin-ch-eli-cc-2021-802-20260301-fr-xml.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordonnance de l’OFAG<br>sur l’estimation et la classification des animaux<br
 
 (OESC-OFAG)
 
-du 30 novembre 2021 (État le 1<sup>er</sup> janvier 2025)
+du 30 novembre 2021 (État le 1<sup>er</sup> mars 2026)
 
 L’Office fédéral de l’agriculture (OFAG),
 
@@ -104,17 +104,17 @@ Les animaux sur pied et les carcasses sont estimés en évaluant successivement 
 
 ### 2.1 Catégories d’animaux de boucherie et d’animaux à l’engrais
 
-Compte tenu de l’âge, du sexe et des possibilités de mise en valeur des demi-carcasses, les animaux de boucherie et à l’engrais sont répartis dans les catégories suivantes:
+Compte tenu de l’âge, du sexe et des possibilités de mise en valeur des demi-carcasses, les animaux de boucherie et les animaux à l’engrais sont répartis dans les catégories suivantes:
 
 | Catégorie | Abréviation |
 |---|---|
 | veaux jusqu’à 240 jours | KV |
 | jeune bétail jusqu’à 300 jours, si les animaux sont destinés à l’engraissement; catégorisation valable seulement pour les marchés publics surveillés | JB |
-| taureaux, de 241 à 540 jours | MT |
-| taureaux de plus de 540 jours et bœufs de plus de 730 jours | MA |
-| bœufs, de 241 à 730 jours | OB |
-| génisses n’ayant pas encore vêlé, de 241 à 900 jours | RG |
-| vaches et génisses de plus de 900 jours et génisses ayant vêlé, jusqu’à 900 jours | VK |
+| taureaux de 241 à 600 jours | MT |
+| taureaux de plus de 600 jours | MA |
+| bœufs de plus de 240 jours | OB |
+| génisses de 241 à 900 jours | RG |
+| vaches de plus de 240 jours et génisses de plus de 900 jours | VK |
 
 ### 2.2 Détermination de la classe commerciale
 
@@ -463,4 +463,4 @@ Annexe 7
 
 [^1]: RS 916.341
 [^2]: [RO 1999 3143; 2002 555; 2015 1097]
-[^3]: [RO 1999 2880; 2003 3741]
+[^3]: [RO 1999 2880 ; 2003 3741 ]
