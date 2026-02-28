@@ -3,15 +3,15 @@ jurisdiction: "FR"
 number: "780.1"
 title: "Mobilitätsgesetz"
 lang: "fr"
-version: "2024-03-01"
-source: "https://www.lexfind.ch/tolv/236402/fr"
+version: "2026-03-01"
+source: "https://www.lexfind.ch/tolv/259282/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5988"
 format: "pdf"
 ---
 
 780.1
 Loi sur la mobilité (LMob)
-du 05.11.2021 (version entrée en vigueur le 01.03.2024)
+du 05.11.2021 (version entrée en vigueur le 01.03.2026)
 
 Le Grand Conseil du canton de Fribourg
 Vu la Constitution du canton de Fribourg du 16 mai 2004 (Cst.), notamment
@@ -21,10 +21,11 @@ Sur la proposition de cette autorité,
 
 Décrète:
 1
+1.1
 
 Dispositions générales
+Buts, objet et principes
 
-1.1 Buts, objet et principes
 Art. 1
 Buts
 1
@@ -306,7 +307,9 @@ Mobilité – L
 
 c)
 d)
+
 e)
+
 f)
 g)
 h)
@@ -371,7 +374,10 @@ Art. 20
 La mobilité douce comprend tout mode de transport utilisant la force musculaire qui est durable, respectueux de l'environnement, socialement adéquat
 et sûr, en particulier la marche à pied et le vélo ou tout mode qui pourrait s'y
 apparenter.
-1.3.3.2 Chemins de mobilité douce
+1.3.3.2
+
+Chemins de mobilité douce
+
 Art. 21
 1
 Les chemins de mobilité douce sont des infrastructures de mobilité destinées exclusivement à la mobilité douce.
@@ -491,7 +497,10 @@ c) il existe un intérêt public à son utilisation.
 2
 En cas de litige, la commune constate par décision si le passage est public
 après avoir entendu le ou la propriétaire et les autres parties intéressées.
-1.3.4 Transport public
+1.3.4
+
+Transport public
+
 Art. 29
 Définition
 1
@@ -815,6 +824,7 @@ réseaux communaux et cantonaux;
 Mobilité – L
 
 c)
+
 d)
 e)
 f)
@@ -830,7 +840,7 @@ permettant la détente, lorsqu'il s'agit d'un itinéraire pour les loisirs.
 Art. 54
 Consultation
 1
-Lors de l'établissement des instruments de planification cantonaux, la Direction consulte les services et les communes concernés ainsi que les acteurs intéressés.
+Lors de l'établissement des instruments de planification cantonaux, la Direction consulte les services et les communes concernés ainsi que les acteurs in téressés.
 2
 Lors de la planification de leurs réseaux, les communes consultent les services cantonaux concernés, les communes limitrophes et les acteurs intéressés.
 3
@@ -854,7 +864,10 @@ peut être déléguée.
 3
 La commune est consultée préalablement à toute mesure de gestion du trafic
 la concernant.
-3.2 Suppression d'un itinéraire de mobilité douce
+3.2
+
+Suppression d'un itinéraire de mobilité douce
+
 Art. 56
 Conditions
 1
@@ -898,8 +911,12 @@ Exécution et modification du plan
 La suppression ne peut être exécutée qu'après la mise en service de l'itinéraire de remplacement.
 2
 En cas de suppression définitive, la Direction procède ou demande de procéder à la modification du plan du réseau concerné.
-3.3 Signalisation
-3.3.1 Notion et principes
+3.3
+3.3.1
+
+Signalisation
+Notion et principes
+
 Art. 59
 Notion
 1
@@ -908,7 +925,7 @@ Art. 60
 
 Principes
 
-La mise en place ou la suppression d'une signalisation est soumise à déci sion selon la législation fédérale sur la signalisation.
+La mise en place ou la suppression d'une signalisation est soumise à décision selon la législation fédérale sur la signalisation.
 1
 
 18
@@ -987,9 +1004,10 @@ cas échéant, par les particuliers dont les concessions ou les ouvrages la rend
 nécessaire, à l'exception des signaux d'avis de tempête, qui sont de la compétence de la Direction.
 2
 La surveillance de la signalisation relève de la compétence de la Direction.
-3.4 Entretien
+3.4
 3.4.1
 
+Entretien
 Définition
 
 Art. 69
@@ -1366,6 +1384,8 @@ s'inscrire dans un concept global et être intégrées au plan directeur communa
 2
 Pour les projets de réaménagement de traversées de localité sur routes cantonales et communales, une attention particulière est portée à leur valorisation
 pour réduire les nuisances et les conflits qu'engendre le trafic et pour améliorer la qualité de l'espace public.
+3
+En raison de leur fonction dans le réseau, la vitesse maximale est, en principe, maintenue à minimum 50 km/h sur les routes cantonales. Une dérogation à ce régime ne peut se faire que dans des cas particuliers prévus par la législation fédérale.
 
 27
 
@@ -1373,7 +1393,10 @@ pour réduire les nuisances et les conflits qu'engendre le trafic et pour améli
 
 Mobilité – L
 
-4.1.1.5 Procédure
+4.1.1.5
+
+Procédure
+
 Art. 99
 Procédure ordinaire – Principe
 1
@@ -1476,7 +1499,7 @@ construire.
 Art. 106 Durée de validité
 1
 L'approbation des plans est caduque si les travaux de réalisation du projet
-n'ont pas commencé dans les cinq ans qui suivent l'entrée en force de la décision d'approbation.
+n'ont pas commencé dans les cinq ans qui suivent l'entrée en force de la déci sion d'approbation.
 2
 En cas de justes motifs, la Direction peut prolonger de trois ans au plus la
 durée de validité des plans. Toute prolongation est exclue si les conditions
@@ -1642,7 +1665,10 @@ b) d'y installer des bornes de recharge électriques.
 
 Mobilité – L
 
-4.2.2 Conduites de service
+4.2.2
+
+Conduites de service
+
 Art. 121 Principe
 1
 Les conduites de service dans une infrastructure de mobilité peuvent être
@@ -1785,7 +1811,7 @@ L'utilisation de ces fonds ne doit, notamment, pas créer de problèmes de sécu
 de mobilité et des accès.
 3
 La Direction, pour les itinéraires de mobilité passant sur un bien-fonds en
-propriété de l'Etat, et la commune, pour les autres itinéraires de mobilité, ordonnent la suppression de la cause de danger existante.
+propriété de l'Etat, et la commune, pour les autres itinéraires de mobilité, or donnent la suppression de la cause de danger existante.
 2
 
 Art. 132 Modification du terrain
@@ -2004,7 +2030,10 @@ l'infrastructure doit veiller à ce qu'un autre accès au réseau soit assuré. 
 
 Mobilité – L
 
-5 Transport public
+5
+
+Transport public
+
 5.1
 
 Commanditaires
@@ -2349,7 +2378,10 @@ n'est pas emprunté par un itinéraire officiel pour les loisirs figurant dans l
 plan cantonal le finance.
 3
 Le soutien financier prévu par la législation sur le tourisme reste réservé.
-6.4.4 Transports publics
+6.4.4
+
+Transports publics
+
 Art. 174 Principe
 1
 Les infrastructures dédiées au transport public faisant partie intégrante de la
@@ -2474,12 +2506,14 @@ Mobilité – L
 b)
 c)
 
+6.5.2
+
 l'application, par les entreprises de transport qui ne reçoivent pas de
 subventions fédérales, des principes de comptabilité qu'il prescrit;
 la transmission par les entreprises de transport de tous les renseignements et documents utiles, en particulier les documents comptables et
 les reçus, ainsi que toutes les données relatives à l'utilisation des lignes.
+Contributions financières ordinaires
 
-6.5.2 Contributions financières ordinaires
 Art. 183 Aide à l'exploitation – Trafic régional de voyageurs
 1
 L'indemnisation des entreprises de transport pour les déficits d'exploitation
@@ -2503,13 +2537,16 @@ ligne de trafic local.
 3
 Lorsque plusieurs communes commandent ensemble une ligne de trafic local, la part communale est répartie entre elles par l'application analogique de
 l'article 183 al. 3, sauf si elles en conviennent autrement.
-6.5.3 Contributions financières extraordinaires
+6.5.3
+
+Contributions financières extraordinaires
+
 Art. 185 Lignes ou prestations d'essai
 1
 Lorsqu'une ligne de transports publics pour le trafic régional ou local est
 créée et qu'elle répond aux besoins, l'Etat peut accorder aux entreprises de
 transport une contribution financière à la couverture des coûts d'exploitation
-de cette ligne. Il peut, s'il le juge nécessaire, exiger au préalable l'établissement d'une étude d'opportunité.
+de cette ligne. Il peut, s'il le juge nécessaire, exiger au préalable l'établisse ment d'une étude d'opportunité.
 
 52
 
@@ -2563,16 +2600,17 @@ nouveaux modes de transport;
 Mobilité – L
 
 e)
+
 f)
+7
+
+7.1
 
 la construction d'installations servant au transport des marchandises à
 condition que lesdites installations permettent d'escompter un changement de mode de transport; ou
 des mesures liées au développement de la digitalisation.
-
-7 Transport de personnes en taxi et en voiture de transport avec
+Transport de personnes en taxi et en voiture de transport avec
 chauffeur
-7.1
-
 Régime d'autorisation
 
 Art. 189 Principe
@@ -2616,7 +2654,10 @@ Art. 192 Compétence
 L'Etat est compétent pour délivrer les autorisations prévues à l'article 189.
 2
 La réglementation d'exécution règle les détails.
-7.2 Types d'autorisation
+7.2
+
+Types d'autorisation
+
 Art. 193 Carte de taxi
 1
 La carte de taxi est délivrée sur demande à qui:
@@ -2765,7 +2806,7 @@ Le plan du réseau des routes cantonales valable avant l'entrée en vigueur de
 la loi est considéré comme acquis. Il est complété par les nouveaux tronçons
 figurant dans le message.
 2
-Le tronçon Route de Chésalles passe au statut de routes cantonale en attendant la construction de la liaison Marly-Matran.
+Le tronçon Route de Chésalles passe au statut de routes cantonale en atten dant la construction de la liaison Marly-Matran.
 3
 Le Conseil d'Etat adopte le plan du réseau des routes cantonales figurant en
 annexe pour la date de la mise en vigueur de la loi.
@@ -2841,6 +2882,7 @@ Elément touché
 24.11.2023
 24.11.2023
 24.11.2023
+19.12.2025
 
 Acte
 Art. 88 al. 1
@@ -2849,6 +2891,7 @@ Art. 89 al. 2
 Art. 90 al. 3
 Art. 108 al. 1
 Art. 109 al. 3
+Art. 98 al. 3
 
 Type de
 modification
@@ -2859,6 +2902,7 @@ modifié
 introduit
 modifié
 modifié
+introduit
 
 Entrée en
 vigueur
@@ -2869,6 +2913,7 @@ vigueur
 01.03.2024
 01.03.2024
 01.03.2024
+01.03.2026
 
 Source (ROF depuis 2002)
 
@@ -2879,6 +2924,7 @@ vigueur
 01.03.2024
 01.03.2024
 01.03.2024
+01.03.2026
 01.03.2024
 01.03.2024
 
@@ -2891,6 +2937,7 @@ Source (ROF depuis 2002)
 2023_113
 2023_113
 2023_113
+2025_110
 
 Tableau des modifications – Par article
 Elément touché
@@ -2899,6 +2946,7 @@ Art. 88 al. 1
 Art. 89 al. 1
 Art. 89 al. 2
 Art. 90 al. 3
+Art. 98 al. 3
 Art. 108 al. 1
 Art. 109 al. 3
 
@@ -2908,6 +2956,7 @@ acte de base
 modifié
 modifié
 modifié
+introduit
 introduit
 modifié
 modifié
@@ -2918,6 +2967,7 @@ Adoption
 24.11.2023
 24.11.2023
 24.11.2023
+19.12.2025
 24.11.2023
 24.11.2023
 
@@ -2928,6 +2978,7 @@ Adoption
 2023_113
 2023_113
 2023_113
+2025_110
 2023_113
 2023_113
 

@@ -3,15 +3,15 @@ jurisdiction: "FR"
 number: "780.1"
 title: "Mobilitätsgesetz"
 lang: "de"
-version: "2024-03-01"
-source: "https://www.lexfind.ch/tolv/236402/de"
+version: "2026-03-01"
+source: "https://www.lexfind.ch/tolv/259282/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5988"
 format: "pdf"
 ---
 
 780.1
 Mobilitätsgesetz (MobG)
-vom 05.11.2021 (Fassung in Kraft getreten am 01.03.2024)
+vom 05.11.2021 (Fassung in Kraft getreten am 01.03.2026)
 
 Der Grosse Rat des Kantons Freiburg
 gestützt auf die Verfassung des Kantons Freiburg vom 16. Mai 2004 (KV),
@@ -21,10 +21,11 @@ auf Antrag dieser Behörde,
 
 beschliesst:
 1
+1.1
 
 Allgemeine Bestimmungen
+Zweck, Gegenstand und Grundsätze
 
-1.1 Zweck, Gegenstand und Grundsätze
 Art. 1
 Zweck
 1
@@ -114,7 +115,10 @@ für die Erreichung der gesetzten Ziele notwendig ist und einem überwiegenden �
 6
 Die Gemeinde oder der Gemeindeverband kann unter Berücksichtigung derselben Datenschutzbedingungen zusätzliche Daten erheben, die es braucht,
 um einem öffentlichen Interesse zu entsprechen.
-1.2 Zuständigkeiten
+1.2
+
+Zuständigkeiten
+
 Art. 5
 Staatsrat
 1
@@ -175,9 +179,10 @@ werden und unter denen fünf vom Grossen Rat und fünf vom Freiburgischen
 Gemeindeverband ernannt werden.
 4
 Sie kann für die verschiedenen sektoriellen Politikbereiche oder für konkrete Projekte Arbeitsgruppen bilden. Sie kann Expertinnen oder Experten beiziehen.
-1.3 Bezeichnungen und Begriffe
+1.3
 1.3.1
 
+Bezeichnungen und Begriffe
 Mobilitätsinfrastrukturen und Mobilitätsrouten
 
 Art. 10
@@ -293,6 +298,7 @@ Mobilität – G
 b)
 c)
 d)
+
 e)
 f)
 g)
@@ -346,10 +352,11 @@ der übrigen Beteiligten mit Entscheid fest, ob die Privatstrasse der öffentlic
 Mobilität – G
 
 1.3.3
+1.3.3.1
 
 Sanfte Mobilität
+Begriff
 
-1.3.3.1 Begriff
 Art. 20
 1
 Sanfte Mobilität ist jede Art der Mobilität unter Einsatz der Muskelkraft, die
@@ -373,7 +380,10 @@ der Mobilitätsinfrastrukturen bewilligt.
 4
 Auch wenn sie sich entlang einer öffentlichen Strasse befinden, gelten für
 sie eigene Regelungen.
-1.3.3.3 Routen der sanften Mobilität
+1.3.3.3
+
+Routen der sanften Mobilität
+
 Art. 22
 Begriff
 1
@@ -523,8 +533,7 @@ Verkehrs verwaltungsrechtliche Verträge ab, mit denen diese sich zur Einführun
 Art. 32
 Für den öffentlichen Verkehr bestimmte Infrastrukturen
 1
-Zu den für den öffentlichen Verkehr bestimmten Infrastrukturen gehören
-alle Bauwerke und Anlagen, die vorrangig dem öffentlichen Verkehr dienen.
+Zu den für den öffentlichen Verkehr bestimmten Infrastrukturen gehören alle Bauwerke und Anlagen, die vorrangig dem öffentlichen Verkehr dienen.
 2
 Als für den öffentlichen Verkehr bestimmte Infrastrukturen gelten insbesondere Eisenbahnanlagen, Busbahnhöfe, Seilbahnen, Hafenanlagen, Wasserwege und ihre Umgebung, Bushaltestellen, Busstreifen, Oberleitungen und
 Park-and-Ride-Anlagen sowie die dazugehörigen Bauten, Park- und Wendeplätze.
@@ -792,7 +801,9 @@ Ausbaustandard aufweist;
 Mobilität – G
 
 b)
+
 c)
+
 d)
 e)
 f)
@@ -879,9 +890,10 @@ Die Aufhebung darf nicht vor Inbetriebnahme der Ersatzroute erfolgen.
 2
 Im Falle einer definitiven Aufhebung geht die Direktion zur Änderung über
 oder sie verlangt eine solche für das betreffende Netz.
-3.3 Signalisierung
+3.3
 3.3.1
 
+Signalisierung
 Begriff und Grundsätze
 
 Art. 59
@@ -920,7 +932,8 @@ Die Kosten können den betroffenen Dritten auferlegt werden. Das Ausführungsreg
 Art. 62
 Delegation
 1
-Die Direktion, das offizielle Tourismusorgan des Kantons und die Gemeinde können ihre Zuständigkeiten delegieren.
+Die Direktion, das offizielle Tourismusorgan des Kantons und die
+Gemeinde können ihre Zuständigkeiten delegieren.
 Art. 63
 Ersatzvornahme
 1
@@ -1125,7 +1138,10 @@ Verkehrssicherheit gewährleistet bleibt.
 
 Mobilitätsinfrastrukturen
 
-4.1 Bau und Ausbau
+4.1
+
+Bau und Ausbau
+
 4.1.1
 4.1.1.1
 
@@ -1162,7 +1178,10 @@ Die Signalisierung ist Gegenstand eines separaten Verfahrens gemäss der
 Spezialgesetzgebung.
 3
 
-4.1.1.2 Provisorische Massnahmen
+4.1.1.2
+
+Provisorische Massnahmen
+
 Art. 87
 Temporäres Bauverbot
 1
@@ -1354,6 +1373,9 @@ müssen grundsätzlich Teil eines Gesamtkonzepts sein und in den Gemeinderichtpl
 Bei Projekten zur Neugestaltung von Ortsdurchfahrten auf Kantons- und
 Gemeindestrassen wird im Besonderen darauf geachtet, dass die vom Verkehr verursachten Belastungen und Konflikte reduziert und die Qualität des
 öffentlichen Raums verbessert werden.
+3
+Auf Kantonsstrassen gilt aufgrund ihrer Funktion im Strassennetz grundsätzlich eine minimale Höchstgeschwindigkeit von 50 km/h. Abweichungen
+davon sind nur in den besonderen Fällen gemäss Bundesgesetzgebung möglich.
 4.1.1.5
 
 Verfahren
@@ -1381,17 +1403,19 @@ Betrifft der Mobilitätsinfrastrukturplan den Bau einer gemäss der Bundesgesetz
 insbesondere eines Skilifts oder einer Kleinseilbahn, so gilt die Genehmigung
 der Direktion als kantonale Bewilligung gemäss der Bundesgesetzgebung
 über die Seilbahnen zur Personenbeförderung.
-3
-Bei der Genehmigung eines Strassenbauprojekts mit grossen Auswirkungen
-auf den Verkehr müssen begleitende Massnahmen zum Verkehrsmanagement
-angeordnet werden.
-4
-Jeder Mobilitätsinfrastrukturplan kann Gegenstand eines Vorprüfungsgesuchs sein, um die Zulässigkeit des Projekts zu prüfen.
+
 28
 
 780.1
 
 Mobilität – G
+
+Bei der Genehmigung eines Strassenbauprojekts mit grossen Auswirkungen
+auf den Verkehr müssen begleitende Massnahmen zum Verkehrsmanagement
+angeordnet werden.
+4
+Jeder Mobilitätsinfrastrukturplan kann Gegenstand eines Vorprüfungsgesuchs sein, um die Zulässigkeit des Projekts zu prüfen.
+3
 
 Art. 101 Vereinfachtes Verfahren
 1
@@ -1422,15 +1446,16 @@ Nebenanlagen, so kann für das Projekt ein Detailbebauungsplan gemäss Artikel 6
 3
 Der Detailbebauungsplan hat bezüglich der Mobilitätsinfrastrukturen den
 Anforderungen von Artikel 41 ff. RPBG zu genügen.
-4
-Betrifft der Detailbebauungsplan eine Mobilitätsinfrastruktur in der Zuständigkeit des Kantons, so muss vorab die Genehmigung der Direktion eingeholt
-werden.
 
 29
 
 780.1
 
 Mobilität – G
+
+Betrifft der Detailbebauungsplan eine Mobilitätsinfrastruktur in der Zuständigkeit des Kantons, so muss vorab die Genehmigung der Direktion eingeholt
+werden.
+4
 
 Art. 103 Sperrwirkung
 1
@@ -1592,9 +1617,10 @@ Entschädigung ausbezahlt. Kommt keine Einigung zustande, so wird die Entschädi
 Art. 117 Inbetriebnahme
 1
 Die Mobilitätsinfrastrukturen dürfen dem Verkehr erst dann übergeben werden, wenn der Stand der Bauarbeiten und die getroffenen Sicherheitsmassnahmen dies erlauben.
-4.2 Benutzung
+4.2
 4.2.1
 
+Benutzung
 Grundsätze
 
 Art. 118
@@ -1990,10 +2016,11 @@ der Infrastruktur trägt die betroffene Grundeigentümerschaft.
 Im Interesse der Verkehrssicherheit kann die Zufahrt zu einem Grundstück
 durch ein Fahrverbot oder eine Änderung der Mobilitätsinfrastruktur aufgehoben oder eingeschränkt werden. Im Falle einer Aufhebung muss die Infrastruktureigentümerschaft sicherstellen, dass ein alternativer Netzzugang sichergestellt wird. Ist dies nicht der Fall, muss sie einen ausreichenden Zugang schaffen oder eine angemessene Abgeltung leisten.
 5
+5.1
 
 Öffentlicher Verkehr
+Bestellerinnen und Besteller
 
-5.1 Bestellerinnen und Besteller
 Art. 148 Allgemeines
 1
 Bestellerinnen und Besteller von Angeboten des öffentlichen Personenverkehrs sind der Bund, der Staat und die Gemeinden.
@@ -2017,7 +2044,10 @@ Gemeinde ganz oder teilweise in den festgelegten Perimeter einschliessen.
 
 Mobilität – G
 
-5.2 Bestellung von Angeboten des öffentlichen Verkehrs
+5.2
+
+Bestellung von Angeboten des öffentlichen Verkehrs
+
 Art. 150 Grundsatz
 1
 Die Bestellerinnen oder Besteller bestellen die Verkehrsangebote von den
@@ -2032,8 +2062,7 @@ Transportleistungen auszuschreiben sind, wie die Verfahren zu koordinieren
 sind und in welchen Fällen auf eine Ausschreibung verzichtet werden kann.
 Art. 151 Zielvereinbarung
 1
-Die Bestellerin oder der Besteller kann für die bestellten Transportleistungen, die nicht ausgeschrieben werden, mit dem betroffenen Unternehmen
-eine Zielvereinbarung abschliessen.
+Die Bestellerin oder der Besteller kann für die bestellten Transportleistungen, die nicht ausgeschrieben werden, mit dem betroffenen Unternehmen eine Zielvereinbarung abschliessen.
 2
 Die Zielvereinbarung kann namentlich Ziele zu den Leistungen, zur Qualität, zur Quantität, zu Einnahmen und Kosten sowie zu den Umweltvorgaben
 und sozialen Gesichtspunkten des Verkehrsangebots enthalten, die das Unternehmen in einem bestimmten Zeitraum erreichen muss. Sie kann Massnahmen für den Fall vorsehen, dass die Ziele nicht erreicht werden.
@@ -2110,7 +2139,10 @@ Art. 156 Zuweisung des Ertragsüberschusses
 Die Regelungen des Bundes über die Zuweisung und die Obergrenze des
 Überschusses aus dem regionalen Personenverkehr gelten sinngemäss für den
 Personenverkehr von kantonalem Interesse und den lokalen Personenverkehr.
-5.3 Bewilligung zum Betrieb einer Seilbahn
+5.3
+
+Bewilligung zum Betrieb einer Seilbahn
+
 Art. 157
 1
 Der Betrieb einer Seilbahn, für den es keine Konzession gemäss Bundesgesetzgebung braucht, namentlich von Skiliften und Kleinseilbahnen, bedarf einer Bewilligung der Direktion.
@@ -2217,10 +2249,11 @@ Der Staat fördert im Hinblick auf die nachhaltige Entwicklung, die Sicherheit u
 sowie zum Bau und Unterhalt von Mobilitätsinfrastrukturen und unterstützt
 sie finanziell.
 6.4
+6.4.1
 
 Mobilitätsinfrastrukturen
+Kostenaufteilung
 
-6.4.1 Kostenaufteilung
 Art. 165
 1
 Sind mehrere Parteien an einem Bau- oder Ausbauprojekt beteiligt, insbesondere verschiedene Gemeinwesen, Unternehmen des öffentlichen Verkehrs
@@ -2549,10 +2582,11 @@ Massnahmen im Zusammenhang mit der Entwicklung der Digitalisierung.
 Mobilität – G
 
 7
+7.1
 
 Personentransport mit Taxis und Limousinen
+Bewilligungsverfahren
 
-7.1 Bewilligungsverfahren
 Art. 189 Grundsatz
 1
 Für den berufsmässigen Personentransport mit als solchen gekennzeichneten Taxis ist eine Bewilligung für das Führen eines Taxis (Taxiausweis) und
@@ -2601,7 +2635,10 @@ Der Staat ist zuständig für die Erteilung der Bewilligungen gemäss Artikel
 189.
 2
 Im Ausführungsreglement werden die Details dazu festgelegt.
-7.2 Bewilligungsarten
+7.2
+
+Bewilligungsarten
+
 Art. 193 Taxiausweis
 1
 Der Taxiausweis wird auf Antrag ausgestellt an Personen:
@@ -2657,7 +2694,10 @@ Das Gesuch muss die Einzelheiten der Fahrtenvermittlung angeben, wie z.
 B. die mögliche Nutzung elektronischer Plattformen und die Liste der Fahrerinnen und Fahrer.
 3
 Die Bewilligung ist 5 Jahre gültig und wird auf Gesuch hin erneuert.
-7.3 Betriebsvorschriften
+7.3
+
+Betriebsvorschriften
+
 Art. 198 Informationspflicht
 1
 Der Taxi- oder Limousinenausweis ist mit einem Foto der Fahrerin oder des
@@ -2806,6 +2846,7 @@ Beschluss
 24.11.2023
 24.11.2023
 24.11.2023
+19.12.2025
 
 Berührtes Element
 Erlass
@@ -2815,6 +2856,7 @@ Art. 89 Abs. 2
 Art. 90 Abs. 3
 Art. 108 Abs. 1
 Art. 109 Abs. 3
+Art. 98 Abs. 3
 
 Änderungstyp
 Grunderlass
@@ -2824,6 +2866,7 @@ geändert
 eingefügt
 geändert
 geändert
+eingefügt
 
 Inkrafttreten
 01.01.2023
@@ -2833,6 +2876,7 @@ Inkrafttreten
 01.03.2024
 01.03.2024
 01.03.2024
+01.03.2026
 
 Quelle (ASF seit 2002)
 2021_147
@@ -2842,6 +2886,7 @@ Quelle (ASF seit 2002)
 2023_113
 2023_113
 2023_113
+2025_110
 
 Inkrafttreten
 01.01.2023
@@ -2849,6 +2894,7 @@ Inkrafttreten
 01.03.2024
 01.03.2024
 01.03.2024
+01.03.2026
 01.03.2024
 01.03.2024
 
@@ -2858,6 +2904,7 @@ Quelle (ASF seit 2002)
 2023_113
 2023_113
 2023_113
+2025_110
 2023_113
 2023_113
 
@@ -2868,6 +2915,7 @@ Art. 88 Abs. 1
 Art. 89 Abs. 1
 Art. 89 Abs. 2
 Art. 90 Abs. 3
+Art. 98 Abs. 3
 Art. 108 Abs. 1
 Art. 109 Abs. 3
 
@@ -2876,6 +2924,7 @@ Grunderlass
 geändert
 geändert
 geändert
+eingefügt
 eingefügt
 geändert
 geändert
@@ -2886,6 +2935,7 @@ Beschluss
 24.11.2023
 24.11.2023
 24.11.2023
+19.12.2025
 24.11.2023
 24.11.2023
 
