@@ -4,8 +4,8 @@ sr: "784.101.113"
 eli: "https://fedlex.data.admin.ch/eli/cc/1998/480_480_480"
 title: "Ordonnance de l'OFCOM du 9 décembre 1997 sur les services de télécommunication et les ressources d'adressage"
 lang: "fr"
-version: "2026-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/480_480_480/20260101/fr/xml/fedlex-data-admin-ch-eli-cc-1998-480_480_480-20260101-fr-xml.xml"
+version: "2026-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/480_480_480/20260301/fr/xml/fedlex-data-admin-ch-eli-cc-1998-480_480_480-20260301-fr-xml.xml"
 format: "akn"
 ---
 
@@ -13,11 +13,11 @@ format: "akn"
 
 Ordonnance de l’OFCOM<br>sur les services de télécommunication et <br>les ressources d’adressage[^1]
 
-du 9 décembre 1997 (État le 1<sup>er</sup> janvier 2026)
+du 9 décembre 1997 (État le 1<sup>er</sup> mars 2026)
 
 L’Office fédéral de la communication (OFCOM),
 
-vu l’art. 28 de la loi du 30 avril 1997 sur les télécommunications[^2],<br>vu les art. 7, al. 4, 15, al. 3, 16, al. 5, 17, al. 5, 21, al. 2, 30, al. 3, 31, al. 5, 96, al. 2, et 105, al. 1, de l’ordonnance du 9 mars 2007 sur les services de télécommunication[^3],<br>vu les art. 2, al. 1, 13*m*, al. 2, 18, 20, al. 3, 24*a*, al. 1, 24*b*, 24*e*, al. 3, 24*h*, al. 1, 31*a*, al. 4, et 52, al. 1, de l’ordonnance du 6 octobre 1997 sur les ressources d’adressage dans le domaine des télécommunications[^4],<br>vu les art. 9, al. 3, 24, al. 3 et 4, 25, al. 1, let. a, et 60, al. 1, de l’ordonnance du 5 novembre 2014 sur les domaines Internet[^5],[^6]
+vu l’art. 28 de la loi du 30 avril 1997 sur les télécommunications[^2], <br>vu les art. 7, al. 4, 15, al. 3, 16, al. 5, 17, al. 5, 21, al. 2, 30, al. 3, 31, al. 5, 94*a*, al. 4, let. a et b, et 5, 94*b*, 96, al. 2, 96*h*, al. 1 et 2, 96*i*, al. 2, 105, al. 1, et 108*d*, al. 2, let. a et b, de l’ordonnance du 9 mars 2007 sur les services de télécommunication[^3], <br>vu les art. 2, al. 1, 13*m*, al. 2, 18, 20, al. 3, 24*a*, al. 1, 24*b*, 24*e*, al. 3, 24*h*, al. 1, 31*a*, al. 4, et 52, al. 1, de l’ordonnance du 6 octobre 1997 sur les ressources d’adressage dans le domaine des télécommunications[^4],<br>vu les art. 9, al. 3, 24, al. 3 et 4, 25, al. 1, let. a, et 60, al. 1, de l’ordonnance <br>du 5 novembre 2014 sur les domaines Internet[^5],[^6]
 
 arrête:
 
@@ -52,6 +52,7 @@ Annexe 1
 - 11. Prescriptions techniques et administratives concernant le libre choix du fournisseur des liaisons nationales et internationales (1<sup>re</sup> édition)
 - 12. Prescriptions techniques et administratives concernant la manipulation non autorisée d’installations de télécommunication au moyen de techniques de transmission des télécommunications ( 2 <sup>e</sup> édition )
 - 13. Prescriptions techniques et administratives concernant la sécurité des réseaux et des services exploités par les concessionnaires de radiocommunication mobile ( 1 <sup>re</sup> édition )
+- 14. Prescriptions techniques et administratives concernant le renforcement des réseaux de radiocommunication mobile contre les perturbations de l’approvisionnement en électricité ( 1 <sup>re</sup> édition )
 
 Annexe 2
 
@@ -63,9 +64,11 @@ Annexe 2
 - 2. Prescriptions techniques et administratives concernant le plan de numérota-tion et la répartition des numéros E.164 ( 8 <sup>e</sup> édition )
 - 3. Prescriptions techniques et administratives concernant le plan de numérotation télex F.69 (3<sup>e</sup> édition)
 - 4. Prescriptions techniques et administratives concernant le plan de numérotation X.121 (2<sup>e</sup> édition)
-- 5. et 6. …
+- 5. …
+- 6. …
 - 7. Prescriptions techniques et administratives concernant la gestion des paramètres de communication (8<sup>e</sup> édition)
-- 8. et 9. …
+- 8. …
+- 9. …
 - 10. Prescriptions techniques et administratives concernant l’attribution de numéros individuels (9<sup>e</sup> édition)
 - 11. …
 - 12. Prescriptions techniques et administratives concernant les numéros courts des services de renseignements sur les annuaires (9<sup>e</sup> édition)
@@ -78,6 +81,6 @@ Annexe 2
 [^3]: RS 784.101.1
 [^4]: RS 784.104
 [^5]: RS 784.104.2
-[^6]: Nouvelle teneur selon le ch. I de l’O de l’OFCOM du 12 déc. 2016, en vigueur depuis le 1er janv. 2018 (RO 2017 19).
+[^6]: Nouvelle teneur selon le ch. I de l’O de l’OFCOM du 27 janv. 2026, en vigueur depuis le 1er mars 2026 (RO 2026 62).
 [^7]: Le contenu des prescriptions no 1, 4 et 11 n’est pas publié au RO. Commmande: Office fédéral de la communication, rue de l’Avenir 44, case postale, 2501 Bienne; téléchargement: www.ofcom.admin.ch > L’OFCOM > Bases légales > Pratique en matière d’exécution > Télécommunication. Le contenu des autres prescriptions est publié dans le RO et le RS uniquement sous forme de renvoi. Il peut être consulté sur www.fedlex.admin.ch > Recueil officiel > Éditions du RO > année > séquence > Informations générales > Étendue de la publication > Publication d’une partie d’un texte sous la forme d’un renvoi.
 [^8]: Le contenu des plans et prescriptions n° 3, 4, 7, 10, 12 à 15 n’est pas publié au RO. Il peut être obtenu auprès de l’Office fédéral de la communication, rue de l’Avenir 44, case postale, 2501 Bienne ou téléchargé à l’adresse www.ofcom.admin.ch > L’OFCOM > Bases légales > Pratique en matière d’exécution > Télécommunication. Le contenu des plans et prescriptions no 2 est publié dans le RO et le RS uniquement sous forme de renvoi. Il peut être consulté sur www.fedlex.admin.ch > Recueil officiel > Éditions du RO > année > séquence > Informations générales > Étendue de la publication > Publication d’une partie d’un texte sous la forme d’un renvoi.
