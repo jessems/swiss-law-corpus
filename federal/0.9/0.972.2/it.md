@@ -4,8 +4,8 @@ sr: "0.972.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/1971/860_861_861"
 title: "Accordo di fondazione della Banca asiatica di sviluppo, del 4 dicembre 1965"
 lang: "it"
-version: "2022-05-13"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1971/860_861_861/20220513/it/xml/fedlex-data-admin-ch-eli-cc-1971-860_861_861-20220513-it-xml-12.xml"
+version: "2026-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1971/860_861_861/20260301/it/xml/fedlex-data-admin-ch-eli-cc-1971-860_861_861-20260301-it-xml-4.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Accordo<br>di fondazione della Banca asiatica per lo sviluppo
 
 Conchiuso a Manila il 4 dicembre 1965<br>Approvato dall’Assemblea federale il 5 dicembre 1967[^1]<br>Strumento d’accettazione depositato dalla Svizzera il 29 dicembre 1967<br>Entrato in vigore per la Svizzera il 31 dicembre 1967
 
-(Stato 13 maggio 2022)
+(Stato 1° marzo 2026)
 
 Le Parti contraenti,
 
@@ -146,11 +146,11 @@ Riservate le condizioni stipulate nel presente Accordo, la Banca ha la facoltà 
 - iii) Investendo i mezzi di cui ai capoversi i) e ii) nel capitale sociale d’una istituzione o impresa, restando inteso che un tale investimento può essere effettuato soltanto se il Consiglio dei Governatori, a maggioranza del plenum rappresentante la maggioranza assoluta del totale delle voci attribuite ai Paesi membri, abbia deciso che la Banca è in grado di svolgere simili operazioni; oppure
 - iv) Garantendo, totalmente o in parte, come primo o secondo debitore, mutui per lo sviluppo economico a cui essa partecipa.
 
-###### Art. 12 Limiti delle operazioni ordinarie
+###### Art. 12[^2] Limiti delle operazioni ordinarie
 
-<sup>1.</sup> Il montante totale in corso delle operazioni di mutuo, di sottoscrizione di azioni e di garanzia effettuate dalla Banca nell’ambito ordinario, non dovrà mai eccedere il capitale, sottoscritto e non ridotto, le riserve e gli eccedenti compresi nel capitale ordinario, eccettuate la riserva speciale giusta l’articolo 17 e le altre riserve non utilizzabili in operazioni ordinarie.
+<sup>1.</sup> *...*
 
-<sup>2.</sup> Se la Banca concede mutui mediante mezzi che si è procurata con l’assunzione di crediti e che pertanto sono soggetti al richiamo di cui all’articolo 6, paragrafo 5, la somma complessiva dei mutui aperti e rifondibile in una determinata valuta non potrà mai eccedere quella dei crediti in corso, assunti dalla Banca e pagabili nella medesima valuta.
+<sup>2.</sup> Se la Banca concede mutui mediante mezzi che si è procurata con l’assunzione di crediti e che pertanto sono soggetti al richiamo di cui all’articolo 6 paragrafo 5, la somma complessiva dei mutui aperti e rifondibile in una determinata valuta non potrà mai eccedere quella dei crediti in corso, assunti dalla Banca e pagabili nella medesima valuta.
 
 <sup>3.</sup> Se parte del capitale ordinario è investita in capitali sociali, la somma investita non deve superare il dieci (10) per cento di quella complessiva del capitale azionario, integro liberato e, in un determinato momento, effettivamente versato nonché delle riserve ed eccedenze attinenti ai mezzi ordinari, senza la riserva speciale di cui all’articolo 17.
 
@@ -215,7 +215,9 @@ I pagamenti destinati a liberare la Banca dagli impegni contratti per crediti o 
 
 <sup>3.</sup> Ogni qualvolta sia necessario, per pagare interessi contrattuali, altri oneri od ammortamenti di mutui contratti dalla Banca nell’ambito delle operazioni ordinarie, o per adempiere a simili obblighi di pagamento inerenti a mutui garantiti e computabili nel capitale ordinario, la Banca ha facoltà di richiamare un montante adeguato del capitale sottoscritto soggetto a richiamo conformemente all’articolo 6, paragrafi 6 e 7.
 
-<sup>4.</sup> Nell’eventualità di mora nel pagamento di un mutuo accordato mediante mezzi prestati o garantiti dalla Banca nell’ambito delle operazioni ordinarie, essa può, se ritiene che la mora abbia a persistere, liberare una frazione addizionale di capitale soggetto a richiamo, sempreché tale frazione, non superi, annualmente, l’uno (1) per cento del totale delle sottoscrizioni dei Paesi membri a detto capitale.
+<sup>4.</sup>
+
+Nell’eventualità di mora nel pagamento di un mutuo accordato mediante mezzi prestati o garantiti dalla Banca nell’ambito delle operazioni ordinarie, essa può, se ritiene che la mora abbia a persistere, liberare una frazione addizionale di capitale soggetto a richiamo, sempreché tale frazione, non superi, annualmente, l’uno (1) per cento del totale delle sottoscrizioni dei Paesi membri a detto capitale:
 
 - i) per sciogliere o altrimenti adempiere l’impegno relativo a tutto o a parte della somma mutuata, non rimborsata di ogni muto da essa garantito e per il quale il debitore è in mora; e
 - ii) per riscattare, parzialmente o completamente, o altrimenti adempiere gli impegni della Banca inerenti a mezzi da essa assunti e non ancora rifusi.
@@ -255,10 +257,10 @@ Oltre le competenze ad essa riconosciute dal presente Accordo, la Banca ha la fa
 
 - i)
   Contrarre mutui nei Paesi membri od altrove e, all’uopo, prestare fideiussioni e altre garanzie da essa giudicate come adeguate, restando tuttavia inteso che:
-  - a) prima di mettere in vendita proprie obbligazioni sul territorio di un Paese, la Banca abbia il consenso da quest’ultimo,
-  - b) se dette obbligazioni devono essere nella valuta di un Paese membro, occorre il consenso di quest’ultimo,
-  - c) essa ottenga l’assenso dei Paesi di cui alle lettere a e b del presente paragrafo affinché il reddito dei mutui possa essere cambiato, senza restrizioni, nella valuta di qualsiasi Paese membro,
-  - d) prima di emettere dette obbligazioni in un determinato Paese, la Banca esaminerà il montante da essa, eventualmente, già mutuato nel Paese in questione, nonché in altri Paesi e la possibilità di trovare dei fondi in quest’ultimi; essa terrà debitamente conto del principio secondo cui i mutui assunti siano distribuiti nella maggior misura possibile fra i Paesi finanziatori;
+  - a) prima di mettere in vendita proprie obbligazioni sul territorio di un Paese, la Banca abbia il consenso da quest’ultimo;
+  - b) se dette obbligazioni devono essere nella valuta di un Paese membro, occorre il consenso di quest’ultimo;
+  - c) essa ottenga l’assenso dei Paesi di cui alle lettere a e b del presente paragrafo affinché il reddito dei mutui possa essere cambiato, senza restrizioni, nella valuta di qualsiasi Paese membro;
+  - d) prima di emettere dette obbligazioni in un determinato Paese, la Banca esaminerà il montante da essa, eventualmente, già mutuato nel Paese in questione, nonché in altri Paesi e la possibilità di trovare dei fondi in quest’ultimi; essa terrà debitamente conto del principio secondo cui i mutui assunti siano distribuiti nella maggior misura possibile fra i Paesi finanziatori.
 - ii) Acquistare e vendere titoli da essa emessi o garantiti od in cui essa abbia investito dei fondi; rimane tuttavia riservato il previo consenso del Paese sul cui territorio i titoli sono acquistati o venduti.
 - iii) Garantire per facilitarne la vendita, titoli in cui essa abbia fatto degli investimenti.
 - iv) Garantire, o partecipare alla garanzia di sottoscrizione, dei titoli emessi da una qualsiasi corporazione od impresa le cui finalità siano in armonia con quelle della Banca.
@@ -309,9 +311,29 @@ La Banca non utilizza l’oro e le valute in suo possesso per acquistare altre d
 
 ###### Art. 25 Mantenimento del valore degli averi della Banca
 
-<sup>1.</sup> Ogni volta che a) la parità della valuta di un Paese membro, dichiarata al Fondo Monetario Internazionale, è ridotta rispetto al dollaro definito all’articolo 4 del presente Accordo, oppure b) a giudizio della Banca, previa consultazione del Fondo Monetario Internazionale, il cambio della valuta di un Paese membro abbia subito un notevole deprezzamento, il Paese membro versa alla Banca, in un lasso ragionevole di tempo, la valuta necessaria al mantenimento del valore dell’avere della Banca in detta valuta in cui non sono compresi a) i fondi che essa si è procurata contraendo mutui e b) i Fondi speciali accettati conformemente all’articolo 19, paragrafo 1 ii); rimangono tuttavia riservate eventuali disposizioni contrarie dell’accordo di fondazione dei summenzionati Fondi.
+<sup>1.</sup>
 
-<sup>2.</sup> Ogni volta che, a) la parità della valuta di un Paese membro dichiarata al Fondo Monetario Internazionale, è aumentata rispetto al dollaro definito all’articolo 4 del presente Accordo, oppure b) a giudizio della Banca, previa consultazione del Fondo Monetario Internazionale, il cambio della valuta d’un Paese membro, è sensibilmente aumentato, la Banca, ristorna a detto Paese membro, entro un termine ragionevole, la valuta sufficiente a riadeguare l’avere in detta valuta, in cui non sono compresi: a) i fondi che essa si è procurata contraendo mutui e b) i Fondi speciali da essa accettati conformemente all’articolo 19, paragrafo 1 ii); rimangono tuttavia riservate le eventuali disposizioni contrarie dell’accordo di fondazione dei summenzionati Fondi.
+Ogni volta che:
+
+- a) la parità della valuta di un Paese membro, dichiarata al Fondo Monetario Internazionale, è ridotta rispetto al dollaro definito all’articolo 4 del presente Accordo, oppure
+- b) a giudizio della Banca, previa consultazione del Fondo Monetario Internazionale, il cambio della valuta di un Paese membro abbia subito un notevole deprezzamento,
+
+il Paese membro versa alla Banca, in un lasso ragionevole di tempo, la valuta necessaria al mantenimento del valore dell’avere della Banca in detta valuta in cui non sono compresi:
+
+- a) i fondi che essa si è procurata contraendo mutui e
+- b) i Fondi speciali accettati conformemente all’articolo 19, paragrafo 1 ii); rimangono tuttavia riservate eventuali disposizioni contrarie dell’accordo di fondazione dei summenzionati Fondi.
+
+<sup>2.</sup>
+
+Ogni volta che:
+
+- a) la parità della valuta di un Paese membro dichiarata al Fondo Monetario Internazionale, è aumentata rispetto al dollaro definito all’articolo 4 del presente Accordo, oppure
+- b) a giudizio della Banca, previa consultazione del Fondo Monetario Internazionale, il cambio della valuta d’un Paese membro, è sensibilmente aumentato,
+
+la Banca, ristorna a detto Paese membro, entro un termine ragionevole, la valuta sufficiente a riadeguare l’avere in detta valuta, in cui non sono compresi:
+
+- a) i fondi che essa si è procurata contraendo mutui e
+- b) i Fondi speciali da essa accettati conformemente all’articolo 19, paragrafo 1 ii); rimangono tuttavia riservate le eventuali disposizioni contrarie dell’accordo di fondazione dei summenzionati Fondi.
 
 <sup>3.</sup> La Banca ha la facoltà di rinunciare all’applicazione delle disposizioni del presente articolo, allorquando la modifica della parità è proporzionale e uniforme per tutte le valute dei Paesi membri.
 
@@ -366,8 +388,8 @@ Il Consiglio dei Governatori ha la facoltà di delegare parte o totalità delle 
 
 - 1. i)
   Il Consiglio d’amministrazione è composto di dieci (10) membri non appartenenti al Consiglio dei Governatori, di cui:
-  - a. sette (7), eletti dai Governatori rappresentanti i Paesi membri della regione; e
-  - b. tre (3) dai Governatori nominati dai Paesi membri non appartenenti alla regione.
+  - a) sette (7), eletti dai Governatori rappresentanti i Paesi membri della regione; e
+  - b) tre (3) dai Governatori nominati dai Paesi membri non appartenenti alla regione.
 - Gli Amministratori saranno persone profondamente competenti nel ramo finanziario ed economico e verranno eletti in conformità all’Allegato B del presente Accordo.
 - ii) Durante la seconda assemblea annuale del Consiglio dei Governatori, che farà seguito all’assemblea inaugurale, quest’ultimo riesaminerà l’effettivo e la composizione del Consiglio d’amministrazione ed aumenterà, a suo giudizio, il numero degli amministratori, tenendo debitamente conto dell’opportunità d’accrescere secondo le circostanze, la rappresentanza dei Paesi membri piccoli e meno sviluppati. Il Consiglio dei Governatori prende le decisioni di cui nel presente paragrafo a maggioranza del plenum rappresentante almeno i due terzi delle voci attribuite ai Paesi membri.
 
@@ -570,12 +592,16 @@ I Governatori, Amministratori, supplenti, funzionari ed impiegati della Banca, c
 
 <sup>2.</sup> Nessuna imposta è riscossa su o a cagione di salari ed onorari pagati dalla Banca ai propri Amministratori, supplenti, funzionari o impiegati, compresi gli esperti in missione, tranne qualora il Paese membro, depositando lo strumento di ratifica o d’accettazione, abbia dichiarato di riservare a se stesso, o a una sua suddivisone politica, il diritto di riscuotere imposte sui salari ed onorari della Banca pagati ai suoi cittadini o attinenti.
 
-<sup>3.</sup> Non può essere riscossa, sulle obbligazioni o suoi valori emessi dalla Banca, presso qualunque possessore, né sui pertinenti dividendi o interessi, alcuna imposta, di qualunque specie,
+<sup>3.</sup>
+
+Non può essere riscossa, sulle obbligazioni o suoi valori emessi dalla Banca, presso qualunque possessore, né sui pertinenti dividendi o interessi, alcuna imposta, di qualunque specie:
 
 - i) la quale discrimini tale obbligazione o valore per l’unico motivo d’essere stati emessi dalla Banca; oppure
 - ii) la quale riposi sull’unica base giuridica del luogo o della valuta d’emissione o pagamento, o della sede d’un ufficio o d’un centro operativo della Banca.
 
-<sup>4.</sup> Non può essere riscossa, sulle obbligazioni o sui valori garantiti dalla Banca, presso qualunque detentore, né sui pertinenti dividenti o interessi, alcuna imposta, di qualunque specie,
+<sup>4.</sup>
+
+Non può essere riscossa, sulle obbligazioni o sui valori garantiti dalla Banca, presso qualunque detentore, né sui pertinenti dividenti o interessi, alcuna imposta, di qualunque specie:
 
 - i) la quale discrimini tale obbligazione o valore per l’unico motivo d’essere stati garantiti dalla Banca; oppure
 - ii) la quale riposi sull’unica base giuridica della sede d’un ufficio o d’un centro operativo della Banca.
@@ -640,7 +666,9 @@ Il presente Accordo entra in vigore non appena gli strumenti di ratificazione o 
 
 <sup>1.</sup> Entrato in vigore l’Accordo, ciascun Paese membro provvede a nominare un Governatore e il Segretario esecutivo della Commissione economica dell’ONU per l’Asia e l’Estremo Oriente provvede a convocare l’assemblea inaugurale del Consiglio dei Governatori.
 
-<sup>2.</sup> Il Consiglio, nella sua prima assemblea,
+<sup>2.</sup>
+
+Il Consiglio, nella sua prima assemblea:
 
 - i) prende le disposizioni per l’elezione degli Amministratori della Banca, giusta il paragrafo 1 dell’articolo 30 del presente Accordo; e
 - ii) prende le disposizioni per stabilire la data d’inizio delle operazioni della Banca.
@@ -814,9 +842,7 @@ Campo d’applicazione il 13 maggio 2022
 | Uzbekistan <sup>a</sup> | 31 agosto | 1995 | 31 agosto | 1995 |
 | Vanuatu | 15 aprile | 1982 | 15 aprile | 1982 |
 | Vietnam | 22 settembre | 1966 | 22 settembre | 1966 |
-| * Riserve e dichiarazioni.Le riserve e le dichiarazioni, ad eccezione di quelle della Svizzera, non sono pubblicate nella RU. Il testo, francese ed inglese, può essere consultato sul sito Internet dell’Organizzazione delle Nazioni Unite: http://treaties.un.org > Enregistrement et Publication > Recueil des Traités des Nations Unies, oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna. |  |  |  |  |
-| <sup>a</sup> Ammissione conformemente all’art. 3 cpv. 2. |  |  |  |  |
-| <sup>b</sup> Ammissione conformemente all’art. 3 cpv. 3. |  |  |  |  |
+| * Riserve e dichiarazioni.Le riserve e le dichiarazioni, ad eccezione di quelle della Svizzera, non sono pubblicate nella RU. Il testo, francese ed inglese, può essere consultato sul sito Internet dell’Organizzazione delle Nazioni Unite (ONU): http://treaties.un.org oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.<sup>a</sup> Ammissione conformemente all’art. 3 cpv. 2.<sup>b</sup> Ammissione conformemente all’art. 3 cpv. 3. |  |  |  |  |
 
 Riserve e dichiarazioni
 
@@ -825,3 +851,4 @@ Svizzera
 Conformemente al paragrafo 2 dell’articolo 56 dell’Accordo, la Svizzera si riserva il diritto di sottoporre all’imposta federale, cantonale e comunale sul reddito gli stipendi e le retribuzioni pagati dalla Banca a cittadini svizzeri residenti in Svizzera.
 
 [^1]: RU 1971 860
+[^2]: Nuovo testo giusta la Ris. n. 437 approvata dal Consiglio dei Governatori il 30 nov. 2025, in vigore per la Svizzera dal 1° mar. 2026 (RU 2026 121).
