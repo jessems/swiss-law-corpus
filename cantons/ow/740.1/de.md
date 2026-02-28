@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "740.1"
 title: "Gesetz über den Wasserbau und die Wassernutzung"
 lang: "de"
-version: "2019-01-01"
-source: "https://gdb.ow.ch/api/de/texts_of_law/740.1/versions/1705/show_as_json"
+version: "2026-03-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/740.1/versions/1984/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13211"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über den Wasserbau und die Wassernutzung
 
 (Wasserbaugesetz, WBG)
 
-vom 31.05.2001 (Stand 01.01.2019)
+vom 31.05.2001 (Stand 01.03.2026)
 
 Der Kantonsrat des Kantons Obwalden,
 
@@ -88,7 +88,7 @@ beschliesst:
 
 - a. die Beschaffung und Nachführung der Grundlagen, die für den Vollzug dieses Gesetzes erforderlich sind;
 - b. das Ausarbeiten und Nachführen der Gefahrenkataster und Gefahrenkarten sowie den Aufbau und den Betrieb der Frühwarndienste;
-- c. die Vorprüfung und die Genehmigung der Ausführungsprojekte;
+- c. \* die Vorprüfung und die Genehmigung der Ausführungsprojekte, einschliesslich der damit verbundenen Anpassung der Bau- und Zonenordnung;
 - d. die Erteilung der kantonalen Bewilligungen, insbesondere für die Inanspruchnahme der Gewässer durch Bauten und Anlagen, für Materialentnahmen und für die Nutzung zu Trink-, Gebrauchs- oder Wärmezwecken;
 - e. das Führen der Verzeichnisse der Konzessionen und Bewilligungen;
 - f. die Festsetzung und das Erheben der Grundeigentümerbeiträge in seinem Zuständigkeitsbereich;
@@ -173,6 +173,18 @@ beschliesst:
 <sup>2</sup> Der Hochwasserschutz ist in erster Linie durch den Gewässerunterhalt und raumplanerische Massnahmen sicherzustellen. Reicht dies nicht aus, so sind wasserbauliche Massnahmen zu treffen, die mit jenen aus anderen Bereichen gesamthaft und in ihrem Zusammenwirken zu beurteilen sind (integrale Planung).
 
 <sup>3</sup> Ist der Wasserbau Nebensache eines Vorhabens nach einem anderen Gesetz, wie namentlich des Waldgesetzes[^8], so richtet sich das ganze Vorhaben nach dem betreffenden Gesetz; das nach diesem Gesetz zuständige Departement ist dazu anzuhören.
+
+###### Art. 12a \* Entlastungskorridore
+
+<sup>1</sup> Entlastungskorridore dienen der Ableitung von Wasser, welches im Falle eines Hochwassers ausserhalb von Gerinnen abfliesst. Sie werden als überlagerte Zonen im kommunalen Nutzungsplan festgelegt.
+
+<sup>2</sup> Sämtliche baulichen Massnahmen und Vorkehrungen in Entlastungskorridoren unterstehen der Bewilligungspflicht, einschliesslich temporärer Einrichtungen, Lagerplätze, Nutzungsänderungen, Terrainveränderungen, Einfriedungen und Bepflanzungen mit einer Wuchshöhe von über 0,5 m. Das zuständige Departement legt fest, in welchen Fällen ein Meldeverfahren ausreicht.
+
+<sup>3</sup> Bauliche Massnahmen und andere Vorkehrungen können mit Zustimmung des Amts für Wald und Landschaft bewilligt werden, wenn von der Bauherrschaft nachgewiesen wird, dass sie:
+
+- a. die Funktionsfähigkeit des Entlastungskorridors nicht beeinträchtigen,
+- b. die Abflusskapazität nur unmassgeblich verringern und
+- c. nicht zu einer Erhöhung des Schadenspotenzials führen.
 
 ###### Art. 13 Enteignung
 
@@ -547,7 +559,8 @@ geändert durch:
 - das Gesetz über die Umsetzung der Neuverteilung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA) vom 29. Juni 2007, in Kraft seit 1. Januar 2008 (OGS 2007, 38),
 - das Gesetz über das Konsolidierungs- und Aufgabenüberprüfungspaket vom 19. Mai 2016 (OGS 2016, 35), Botschaft und Vorlage des Regierungsrats vom 15. Dezember 2015, Kantonsratssitzungen vom 14. April und 19. Mai 2016 (22.15.07), in Kraft seit 1. Januar 2017 (OGS 2016, 35 und 44),
 - Nachtrag zum Gesetz betreffend die Einführung des Schweizerischen Zivilgesetzbuches vom 1. Dezember 2016 (OGS 2016, 79), Botschaft und Vorlage des Regierungsrats vom 16. August 2016 (22.16.02), Kantonsratssitzung vom 26. Oktober und 1. Dezember 2016, vom Eidgenössischen Justiz- und Polizeidepartement genehmigt am 16. Februar 2016, in Kraft seit 1. Juni 2017 (OGS 2017, 26),
-- Nachtrag vom 27. Oktober 2017 (OGS 2017, 51), Botschaft und Vorlage des Regierungsrats vom 20. Juni 2017, Kantonsratssitzungen vom 7. September und 27. Oktober 2017 (22.17.05), in Kraft seit 1. Januar 2019 (OGS 2017, 63)
+- Nachtrag vom 27. Oktober 2017 (OGS 2017, 51), Botschaft und Vorlage des Regierungsrats vom 20. Juni 2017, Kantonsratssitzungen vom 7. September und 27. Oktober 2017 (22.17.05), in Kraft seit 1. Januar 2019 (OGS 2017, 63),
+- Planungs- und Baugesetz vom 4. Dezember 2025 (OGS 2026, 002), Botschaft und Vorlage des Regierungsrats vom 29. April 2025, Kantonsratsitzungen vom 23. Oktober und 4. Dezember 2025 (22.25.05), in Kraft seit 1. März 2026
 
 OGS 2001, 82
 
@@ -572,12 +585,16 @@ OGS 2001, 82
 | 19.05.2016 | 01.01.2017 | Art. 46a Abs. 4, Tabelle, "Lungerersee" / "gedeckt" | geändert | OGS 2016, 35 |
 | 01.12.2016 | 01.06.2017 | Art. 25 Abs. 1 | geändert | OGS 2016, 79 |
 | 27.10.2017 | 01.01.2019 | Art. 23a | eingefügt | OGS 2017, 51 |
+| 04.12.2025 | 01.03.2026 | Art. 6 Abs. 2, c. | geändert | 2026, 002 |
+| 04.12.2025 | 01.03.2026 | Art. 12a | eingefügt | 2026, 002 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 31.05.2001 | 01.01.2005 | Erstfassung | OGS 2001, 82 |
+| Art. 6 Abs. 2, c. | 04.12.2025 | 01.03.2026 | geändert | 2026, 002 |
+| Art. 12a | 04.12.2025 | 01.03.2026 | eingefügt | 2026, 002 |
 | Art. 19 Abs. 2 | 29.06.2007 | 01.01.2008 | geändert | OGS 2007, 38 |
 | Art. 19 Abs. 3 | 29.06.2007 | 01.01.2008 | aufgehoben | OGS 2007, 38 |
 | Art. 20a | 29.06.2007 | 01.01.2008 | eingefügt | OGS 2007, 38 |
