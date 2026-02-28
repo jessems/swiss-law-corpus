@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/317"
 title: "Federal Act of 20 June 2003 on the International Transfer of Cultural Property (Cultural Property Transfer Act, CPTA)"
 short: "CPTA"
 lang: "en"
-version: "2021-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/317/20210201/en/xml/fedlex-data-admin-ch-eli-cc-2005-317-20210201-en-xml-8.xml"
+version: "2026-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/317/20260301/en/xml/fedlex-data-admin-ch-eli-cc-2005-317-20260301-en-xml.xml"
 format: "akn"
 ---
 
@@ -18,11 +18,11 @@ Federal Act <br>on the International Transfer of Cultural Property
 
 (Cultural Property Transfer Act, CPTA)
 
-of 20 June 2003 (Status as of 1 February 2021)
+of 20 June 2003 (Last amended on 1 March 2026)
 
 The Federal Assembly of the Swiss Confederation,
 
-on the basis of Articles 69 paragraph 2 and 95 paragraph 1 of the Federal Constitution[^1],<br>in implementation of the Convention of 14 November 1970[^2] on the Means of Prohibiting and Preventing the Illicit Import, Export and Transfer of Ownership of Cultural Property (1970 UNESCO Convention) <br>and of the Convention of 2 November 2001[^3] on the Protection of the Underwater Cultural Heritage (2001 UNESCO Convention),[^4]
+on the basis of Articles 69 paragraph 2 and 95 paragraph 1 of the Federal Constitution[^1],<br>in implementation of the Convention of 14 November 1970[^2] on the Means of Prohibiting and Preventing the Illicit Import, Export and Transfer of Ownership of Cultural Property (1970 UNESCO Convention) <br>and of the Convention of 2 November 2001[^3] on the Protection of the Underwater Cultural Heritage (2001 UNESCO Convention),[^4]<br>having considered the Federal Council Dispatch of 21 November 2001[^5],
 
 decrees:
 
@@ -36,15 +36,17 @@ decrees:
 
 ###### Art. 2 Definitions
 
-<sup>1</sup> *Cultural property* means property that is important on religious or secular grounds to archaeology, pre-history, history, literature, art or science and which belongs to one of the categories specified in Article 1 of the 1970 UNESCO Convention or Article 1 paragraph 1 letter a of the 2001 UNESCO Convention.[^5]
+<sup>1</sup> *Cultural property* means property that is important on religious or secular grounds to archaeology, pre-history, history, literature, art or science and which belongs to one of the categories specified in Article 1 of the 1970 UNESCO Convention or Article 1 paragraph 1 letter a of the 2001 UNESCO Convention.[^6]
 
 <sup>2</sup> *Cultural heritage* means the entirety of cultural property belonging to one of the categories specified in Article 4 of the 1970 UNESCO Convention.
+
+<sup>2bis</sup> *Historically problematic cultural heritage* means any cultural property whose provenance or ownership raises questions because of transfers of title that took place in the context of National Socialism or colonialism.[^7]
 
 <sup>3</sup> *Contracting states* means states that have ratified the 1970 UNESCO Convention.
 
 <sup>4</sup> *Specialised Body* means the administrative body responsible for carrying out the tasks specified in Article 18.
 
-<sup>5</sup> *Unlawful import, transit or export*means any import, transit or export that violates an agreement pursuant to Article 7 or a measure pursuant to Article 8 paragraph 1 letter a.[^6]
+<sup>5</sup> *Unlawful import, transit or export*means any import, transit or export that violates an agreement pursuant to Article 7 or a measure pursuant to Article 8 paragraph 1 letter a.[^8]
 
 # Section 2 Registers of Cultural Property
 
@@ -81,9 +83,9 @@ In order to simplify border controls, cantons that regulate the export of cultur
 
 <sup>2</sup> The cantons may declare that cultural property in their registers may neither be acquired by adverse possession nor acquired in good faith and that the right to recovery is not subject to a statute of limitations.
 
-# Section 3 Import, Transit and Export[^7]
+# Section 3 Import, Transit and Export[^9]
 
-###### Art. 4a[^8] Customs declaration
+###### Art. 4a[^10] Customs declaration
 
 Any person who imports, carries in transit or exports cultural property as defined in Article 2 paragraph 1 must declare it to customs.
 
@@ -153,7 +155,7 @@ If cultural property of a contracting State is lent temporarily by a contracting
 
 <sup>2</sup> If the request clearly does not meet the requirements for granting a guarantee of return, it shall be rejected and not published.
 
-<sup>3</sup> Any person who is a party under the Federal Act of 20 December 1968[^9] on Administrative Procedure may file a written objection within 30 days with the Specialised Body. The 30-day period begins on publication of the notice.
+<sup>3</sup> Any person who is a party under the Federal Act of 20 December 1968[^11] on Administrative Procedure may file a written objection within 30 days with the Specialised Body. The 30-day period begins on publication of the notice.
 
 <sup>4</sup> Unless a person has filed an objection, they may not participate in the remainder of the proceedings.
 
@@ -177,7 +179,7 @@ The guarantee of return has the effect that private individuals and public autho
 
 # Section 5 Financial Assistance for the Preservation of Cultural Heritage
 
-###### Art. 14 Financial assistance[^10]
+###### Art. 14 Financial assistance[^12]
 
 <sup>1</sup>
 
@@ -185,7 +187,8 @@ The Confederation may grant financial assistance:
 
 - a. to museums or similar institutions in Switzerland for the temporary fiduciary custody and conservational supervision of cultural property that forms part of the cultural heritage of other states and that is at risk there due to exceptional events;
 - b. for projects to maintain cultural heritage in other contracting states;
-- c. under exceptional circumstances, to facilitate restitution of the cultural heritage of contracting states.
+- c. under exceptional circumstances, to facilitate restitution of the cultural heritage of contracting states;
+- d.[^13] for the development and operation of a publicly accessible database for research into the provenance of cultural assets.
 
 <sup>2</sup>
 
@@ -194,9 +197,9 @@ Financial assistance under paragraph 1 letter a may only be paid out if fiduciar
 - a. takes place by agreement with the authorities of the other State; or
 - b. takes place under the auspices of UNESCO or of another international organisation for the protection of cultural property.
 
-###### Art. 14a[^11] Funding
+###### Art. 14a[^14] Funding
 
-The funding of financial assistance under Article 14 is governed by Article 27 of the Culture Promotion Act of 11 December 2009[^12].
+The funding of financial assistance under Article 14 is governed by Article 27 of the Culture Promotion Act of 11 December 2009[^15].
 
 # Section 6 Transfer of Cultural Property
 
@@ -229,7 +232,7 @@ Persons active in the art trade and in the auction business are required:
 - c. to keep written records on the acquisition of cultural property and in particular the origin of the cultural property, insofar as it is known, and the name and the address of the supplier or seller, a description and the purchase price of the cultural property;
 - d. to provide the Specialised Body with all the information that it requires on fulfilling this duty of diligence.
 
-<sup>3</sup> Records and receipts must be stored for 30 years. Article 962 paragraph 2 of the Code of Obligations[^13] applies by analogy.
+<sup>3</sup> Records and receipts must be stored for 30 years. Article 962 paragraph 2 of the Code of Obligations[^16] applies by analogy.
 
 ###### Art. 17 Inspection
 
@@ -252,6 +255,26 @@ The Confederation shall appoint a Specialised Body to implement this Act, which 
 - g. it maintains and publishes the Federal Register in the form of an electronic database (Art. 3);
 - h. it issues guarantees of return (Art. 10–13);
 - i. it verifies compliance with duties of diligence by persons active in the art trade and auction business (Art. 16 and 17).
+
+###### Art. 18a[^17] Commission for Historically Problematic Cultural Heritage
+
+<sup>1</sup> The Federal Council shall appoint a Commission for Historically Problematic Cultural Heritage. It shall be an administrative commission established under Article 8*a* paragraph 2 of the Ordinance of 25 November 1998 on the Organisation of the Government and the Federal Administration[^18].
+
+<sup>2</sup>
+
+The Commission shall have the following tasks:
+
+- a. It shall advise the Federal Council and the Federal Administration on matters relating to historically problematic cultural heritage.
+- b. It shall advise the Federal Council and the Federal Administration on how to deal with historically problematic cultural property owned by the Swiss Confederation.
+- c. On request and in agreement with the parties, it shall draw up non-binding recommendations in individual cases concerning historically problematic cultural property; it may, on request from individuals or from museums or collections or their sponsors, draw up non-binding recommendations in individual cases concerning cultural property associated with National Socialism and held in publicly funded museums or collections.
+
+<sup>3</sup> In order to carry out its tasks under paragraph 2 letters b and c, the Commission may process, disclose and make publicly available data relating to natural persons and legal entities, including sensitive data.
+
+<sup>4</sup> The Commission may adopt procedural rules for the purpose of carrying out its tasks under paragraph 2 letter c. It shall only consider requests where a credible claim to ownership of disputed cultural property has been established and where reasonable efforts have been made to reach a settlement and to investigate the provenance of the cultural property. The Commission shall notify the parties that the request has been received. They shall be entitled to a hearing.
+
+###### Art. 18b[^19] Evaluation
+
+Within three years of Article 18*a* coming into force, the Federal Council shall evaluate the procedures of the Commission for Historically Problematic Cultural Heritage and submit a report thereon to Parliament.
 
 ###### Art. 19 Customs
 
@@ -300,25 +323,25 @@ The federal authorities may disclose the data under paragraph 2 on their own ini
 
 ###### Art. 23 Relationship with the Mutual Assistance Act
 
-The competent foreign authorities may be granted mutual assistance in connection with offences under this Act. Such offences are not deemed to be currency, trade or economic offences in terms of Article 3 paragraph 3 of the Mutual Assistance Act of 20 March 1981[^14]; the procedural provisions of the Mutual Assistance Act apply.
+The competent foreign authorities may be granted mutual assistance in connection with offences under this Act. Such offences are not deemed to be currency, trade or economic offences in terms of Article 3 paragraph 3 of the Mutual Assistance Act of 20 March 1981[^20]; the procedural provisions of the Mutual Assistance Act apply.
 
-# Section 9 Criminal Provisions[^15]
+# Section 9 Criminal Provisions[^21]
 
 ###### Art. 24 Misdemeanours
 
 <sup>1</sup>
 
-Unless the offence carries a higher penalty under another legal provision, anyone who wilfully commits any of the following acts is liable to a custodial sentence not exceeding one year or to a monetary penalty:[^16]
+Unless the offence carries a higher penalty under another legal provision, anyone who wilfully commits any of the following acts is liable to a custodial sentence not exceeding one year or to a monetary penalty:[^22]
 
 - a. imports, sells, offers for sale, supplies or brokers the sale of, acquires or exports cultural property that has been stolen or lost against the owner’s will;
-- b. appropriates excavation finds in terms of Article 724 of the Civil Code[^17];
-- c.[^18] unlawfully imports, carries in transit, or exports cultural property;
-- c<sup>bis</sup>.[^19] fails to make a customs declaration or makes a false customs declaration regarding cultural property when importing, carrying in transit or exporting cultural property;
-- d.[^20] exports cultural property registered in the Federal Register without authorisation.
+- b. appropriates excavation finds in terms of Article 724 of the Civil Code[^23];
+- c.[^24] unlawfully imports, carries in transit, or exports cultural property;
+- c<sup>bis</sup>.[^25] fails to make a customs declaration or makes a false customs declaration regarding cultural property when importing, carrying in transit or exporting cultural property;
+- d.[^26] exports cultural property registered in the Federal Register without authorisation.
 
 <sup>2</sup> If the offender acts through negligence, the penalty shall be a fine not exceeding 20,000 francs.
 
-<sup>3</sup> If the offender acts for commercial gain, the penalty shall be a custodial sentence not exceeding two years or monetary penalty.[^21]
+<sup>3</sup> If the offender acts for commercial gain, the penalty shall be a custodial sentence not exceeding two years or monetary penalty.[^27]
 
 ###### Art. 25 Contraventions
 
@@ -331,11 +354,11 @@ Unless the offence carries a higher penalty under another legal provision, any p
 
 <sup>2</sup> Attempt and complicity are also offences.
 
-<sup>3</sup> ...[^22]
+<sup>3</sup> ...[^28]
 
 ###### Art. 26 Offences by businesses
 
-Articles 6 and 7 of the Federal Act of 22 March 1974[^23] on Administrative Criminal Law apply to offences committed by businesses.
+Articles 6 and 7 of the Federal Act of 22 March 1974[^29] on Administrative Criminal Law apply to offences committed by businesses.
 
 ###### Art. 27 Prosecution
 
@@ -343,7 +366,7 @@ The cantons are responsible for the prosecution and judgment of offences under t
 
 ###### Art. 28 Forfeiture of cultural property and assets
 
-Cultural property and assets forfeited under Articles 69–72 of the Criminal Code[^24] shall pass to the Confederation.[^25] It shall take account of the objectives of this Act.
+Cultural property and assets forfeited under Articles 69–72 of the Criminal Code[^30] shall pass to the Confederation.[^31] It shall take account of the objectives of this Act.
 
 ###### Art. 29 Notification requirement
 
@@ -367,7 +390,7 @@ The Federal Council shall issue the implementing provisions.
 
 The following enactments are amended as follows:
 
-...[^26]
+...[^32]
 
 ###### Art. 33 Prohibition of retroactive effect
 
@@ -379,32 +402,38 @@ This Act does not apply with retroactive effect. In particular it does not apply
 
 <sup>2</sup> The Federal Council shall determine the commencement date.
 
-Commencement date: 1 June 2005[^27]
+Commencement date: 1 June 2005[^33]
 
 [^1]: SR 101
 [^2]: SR 0.444.1
 [^3]: SR 0.444.2
 [^4]: Amended by Annex No 1 of the FD of 21 June 2019 on the Approval of the Convention on the Protection of Underwater Cultural Heritage, in force since 1 Nov. 2020 (AS 2020 3793; BBl 2019 467).
-[^5]: Amended by Annex No 1 of the FD of 21 June 2019 on the Approval of the Convention on the Protection of Underwater Cultural Heritage, in force since 1 Nov. 2020 (AS 2020 3793; BBl 2019 467).
-[^6]: Amended by No I of the FA of 25 Sept. 2020, in force since 1 Feb. 2021 (AS 2021 50; BBl 2020 3131).
-[^7]: Amended by No I of the FA of 25 Sept. 2020, in force since 1 Feb. 2021 (AS 2021 50; BBl 2020 3131).
-[^8]: Inserted by No I of the FA of 25 Sept. 2020, in force since 1 Feb. 2021 (AS 2021 50; BBl 2020 3131).
-[^9]: SR 172.021
-[^10]: Inserted by Annex No II 4 des Culture Promotion Act of 11 Dec. 2009, in force since 1 Jan. 2012 (AS 2011 6127; BBl 2007 4819 4857).
-[^11]: Inserted by Annex No II 4 des Culture Promotion Act of 11 Dec. 2009, in force since 1 Jan. 2012 (AS 2011 6127; BBl 2007 4819 4857).
-[^12]: SR 442.1
-[^13]: SR 220
-[^14]: SR 351.1
-[^15]: From 1 Jan. 2007 the penalties and limitation periods must be interpreted or recalculated in application of Art. 333 paras 2–6 of the Criminal Code (SR 311.0) in its version in the FA of 13 Dec. 2002 (AS 2006 3459; BBl 1999 1979).
-[^16]: Amended by No I of the FA of 25 Sept. 2020, in force since 1 Feb. 2021 (AS 2021 50; BBl 2020 3131).
-[^17]: SR 210
-[^18]: Amended by No I of the FA of 25 Sept. 2020, in force since 1 Feb. 2021 (AS 2021 50; BBl 2020 3131).
-[^19]: Inserted by No I of the FA of 25 Sept. 2020, in force since 1 Feb. 2021 (AS 2021 50; BBl 2020 3131).
-[^20]: Amended by No I of the FA of 25 Sept. 2020, in force since 1 Feb. 2021 (AS 2021 50; BBl 2020 3131).
-[^21]: Amended by No I of the FA of 25 Sept. 2020, in force since 1 Feb. 2021 (AS 2021 50; BBl 2020 3131).
-[^22]: Repealed by No I of the FA of 25 Sept. 2020, with effect from 1 Feb. 2021 (AS 2021 50; BBl 2020 3131).
-[^23]: SR 313.0
-[^24]: SR 311.0
-[^25]: Amended by No I of the FA of 25 Sept. 2020, in force since 1 Feb. 2021 (AS 2021 50; BBl 2020 3131).
-[^26]: The amendment may be consulted under AS 2005 1869.
-[^27]: FCD of 13 April 2005.
+[^5]: BBl 2002 535
+[^6]: Amended by Annex No 1 of the FD of 21 June 2019 on the Approval of the Convention on the Protection of Underwater Cultural Heritage, in force since 1 Nov. 2020 (AS 2020 3793; BBl 2019 467).
+[^7]: Inserted by No I of the FA of 21 March 2025, in force since 1 March 2026 (AS 2026 47; BBl 2024 753).
+[^8]: Amended by No I of the FA of 25 Sept. 2020, in force since 1 Feb. 2021 (AS 2021 50; BBl 2020 3131).
+[^9]: Amended by No I of the FA of 25 Sept. 2020, in force since 1 Feb. 2021 (AS 2021 50; BBl 2020 3131).
+[^10]: Inserted by No I of the FA of 25 Sept. 2020, in force since 1 Feb. 2021 (AS 2021 50; BBl 2020 3131).
+[^11]: SR 172.021
+[^12]: Inserted by Annex No II 4 des Culture Promotion Act of 11 Dec. 2009, in force since 1 Jan. 2012 (AS 2011 6127; BBl 2007 4819 4857).
+[^13]: Inserted by No I of the FA of 21 March 2025, in force since 1 March 2026 (AS 2026 47; BBl 2024 753).
+[^14]: Inserted by Annex No II 4 des Culture Promotion Act of 11 Dec. 2009, in force since 1 Jan. 2012 (AS 2011 6127; BBl 2007 4819 4857).
+[^15]: SR 442.1
+[^16]: SR 220
+[^17]: Inserted by No I of the FA of 21 March 2025, in force since 1 March 2026 (AS 2026 47; BBl 2024 753).
+[^18]: SR 172.010.1
+[^19]: Inserted by No I of the FA of 21 March 2025, in force since 1 March 2026 (AS 2026 47; BBl 2024 753).
+[^20]: SR 351.1
+[^21]: From 1 Jan. 2007 the penalties and limitation periods must be interpreted or recalculated in application of Art. 333 paras 2–6 of the Criminal Code (SR 311.0) in its version in the FA of 13 Dec. 2002 (AS 2006 3459; BBl 1999 1979).
+[^22]: Amended by No I of the FA of 25 Sept. 2020, in force since 1 Feb. 2021 (AS 2021 50; BBl 2020 3131).
+[^23]: SR 210
+[^24]: Amended by No I of the FA of 25 Sept. 2020, in force since 1 Feb. 2021 (AS 2021 50; BBl 2020 3131).
+[^25]: Inserted by No I of the FA of 25 Sept. 2020, in force since 1 Feb. 2021 (AS 2021 50; BBl 2020 3131).
+[^26]: Amended by No I of the FA of 25 Sept. 2020, in force since 1 Feb. 2021 (AS 2021 50; BBl 2020 3131).
+[^27]: Amended by No I of the FA of 25 Sept. 2020, in force since 1 Feb. 2021 (AS 2021 50; BBl 2020 3131).
+[^28]: Repealed by No I of the FA of 25 Sept. 2020, with effect from 1 Feb. 2021 (AS 2021 50; BBl 2020 3131).
+[^29]: SR 313.0
+[^30]: SR 311.0
+[^31]: Amended by No I of the FA of 25 Sept. 2020, in force since 1 Feb. 2021 (AS 2021 50; BBl 2020 3131).
+[^32]: The amendment may be consulted under AS 2005 1869.
+[^33]: FCD of 13 April 2005.
