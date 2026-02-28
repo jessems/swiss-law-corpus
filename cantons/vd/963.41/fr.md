@@ -3,1948 +3,985 @@ jurisdiction: "VD"
 number: "963.41"
 title: "LOI concernant l'assurance des bâtiments et du mobilier contre l'incendie et les éléments naturels"
 lang: "fr"
-version: "2016-07-01"
-source: "https://www.lexfind.ch/tolv/212790/fr"
+version: "2026-03-01"
+source: "https://prestations.vd.ch/pub/blv-publication/actes/consolide/963.41?id=6752fd2c-215b-4dff-9bd6-e0e0587e2cd4"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32161"
-format: "pdf"
+format: "portal-html"
 ---
 
-Entrée en vigueur dès le 01.07.2016 (Actuelle)
-Document généré le : 01.01.2022
-
 LOI
-963.41
-concernant l'assurance des bâtiments et du mobilier contre
-l'incendie et les éléments naturels
+
+concernant l'assurance des bâtiments et du mobilier contre l'incendie et les éléments naturels
+
 (LAIEN)
+
 du 17 novembre 1952
+
 LE GRAND CONSEIL DU CANTON DE VAUD
+
 vu le projet de loi présenté par le Conseil d'Etat
+
 décrète
 
-Titre I
-Art. 1
+# Titre I Dispositions générales - organisation[^1]
 
-Dispositions générales - organisation 11
-7, 11
+###### Art. 1[^2]
 
-1 L'Etablissement d'assurance contre l'incendie et les éléments naturels du Canton de Vaud (ECA), ci-
+<sup>1</sup> L'Etablissement d'assurance contre l'incendie et les éléments naturels du Canton de Vaud (ECA), ci-après l'Etablissement, est une institution de droit public ayant la personnalité morale et fonctionnant sous le contrôle de l'Etat.
 
-après l'Etablissement, est une institution de droit public ayant la personnalité morale et fonctionnant
-sous le contrôle de l'Etat.
-2…
-3…
+<sup>2</sup> …
 
-Art. 1a
+<sup>3</sup> …
 
-11
+###### Art. 1a[^3]
 
-1 L'Etablissement a pour but l'assurance mutuelle et obligatoire contre les pertes résultant de l'incendie
+<sup>1</sup> L'Etablissement a pour but l'assurance mutuelle et obligatoire contre les pertes résultant de l'incendie et des éléments naturels causées aux bâtiments et aux biens mobiliers.
 
-et des éléments naturels causées aux bâtiments et aux biens mobiliers.
+<sup>2</sup> Il est chargé de veiller à la sécurité des biens et des personnes dans le domaine de la prévention et de la défense contre l'incendie et les dangers résultant des éléments naturels.
 
-2 Il est chargé de veiller à la sécurité des biens et des personnes dans le domaine de la prévention et de
+<sup>3</sup> Il doit chercher à favoriser la préservation du patrimoine immobilier vaudois.
 
-la défense contre l'incendie et les dangers résultant des éléments naturels.
+<sup>4</sup> Il exécute toutes les autres tâches que lui confère la législation et celles qui pourraient lui être conventionnellement confiées par l'Etat.
 
-3 Il doit chercher à favoriser la préservation du patrimoine immobilier vaudois.
-4 Il exécute toutes les autres tâches que lui confère la législation et celles qui pourraient lui être
+###### Art. 2[^4]
 
-conventionnellement confiées par l'Etat.
+<sup>1</sup> …
 
-11
-7
+<sup>2</sup> Il est exempté des impôts cantonaux et communaux[^5] , à l'exception :
 
-Modifié par la loi du 21.06.1999 entrée en vigueur le 01.01.2000
-Modifié par la loi du 23.09.1980 entrée en vigueur le 01.01.1981
+- 1. de l'impôt foncier communal sans défalcation des dettes qui sera perçu selon les règles applicables aux immeubles de l'Etat ;
+- 2. du droit de timbre[^6] et du droit de mutation sur les transferts à titre onéreux des immeubles de placement[^7] ;
+- 3. de l'impôt sur les gains immobiliers sur les immeubles de placement.
 
-1
+<sup>3</sup> Si le résultat annuel net après affectation aux réserves et provisions nécessaires à l'accomplissement des tâches fixées à l'article 1a le permet, l'Etablissement versera à l'Etat un montant s'élevant au maximum à sept millions de francs, mais au minimum à 1 million de francs. Ce montant est indexé selon l'article 25.
 
-Art. 2
+<sup>4</sup> La fortune de l'Etablissement est indépendante de celle de l'Etat (Cst. art. 50 al. 2[^8] ).
 
-2, 7, 11, 12
+###### Art. 3[^9]
 
-1…
-2 Il est exempté des impôts cantonaux et communaux [A] , à l'exception :
+<sup>1</sup> Les organes de l'Etablissement sont:
 
-1.
+- a. le conseil d'administration,
+- b. la direction,
+- c. l'organe de révision.
 
-de l'impôt foncier communal sans défalcation des dettes qui sera perçu selon les règles applicables
-aux immeubles de l'Etat ;
+<sup>2</sup> …
 
-2.
+###### Art. 3a[^10]
 
-du droit de timbre [B] et du droit de mutation sur les transferts à titre onéreux des immeubles de
-placement [C] ;
+<sup>1</sup> Le conseil d'administration veille à la bonne marche de l'Etablissement et à l'exécution des tâches qui lui sont confiées. Il édicte les règlements, directives et instructions internes nécessaires à cet effet.
 
-3.
+<sup>2</sup> Il détermine les bases générales du traitement des membres de la direction et du personnel, donne son préavis au Conseil d'Etat pour la nomination du directeur général et nomme les membres de la direction.
 
-de l'impôt sur les gains immobiliers sur les immeubles de placement.
+<sup>3</sup> Le conseil d'administration est formé d'un président, d'un vice-président et de cinq à sept membres. Il est nommé pour une période de quatre ans, renouvelable au maximum deux fois consécutivement. Son secrétaire est un membre de la direction.
 
-3 Si le résultat annuel net après affectation aux réserves et provisions nécessaires à l'accomplissement
+###### Art. 3b[^11]
 
-des tâches fixées à l'article 1a le permet, l'Etablissement versera à l'Etat un montant s'élevant au
-maximum à deux millions de francs, mais au minimum à 1 million de francs. Ces montants sont
-indexés selon l'article 25.
-4 La fortune de l'Etablissement est indépendante de celle de l'Etat (Cst. art. 50 al. 2 [D] ).
+<sup>1</sup> La direction gère l'Etablissement dans les limites fixées par la législation et les règles établies par le conseil d'administration.
 
-[A] Voir la loi du 04.07.2000 sur les impôts directs cantonaux (BLV 642.11)
-[B] Loi du 10.12.2013 sur le droit de timbre (BLV 652.11)
-[C] Loi du 27.02.1963 concernant le droit de mutation sur les transferts immobiliers et l'impôt sur
+<sup>2</sup> Sous réserve de compétences particulières du conseil d'administration, la direction représente l'Etablissement à l'égard des tiers.
 
-les successions et donations ( BLV 648.11)
-[D] Constitution du Canton de Vaud du 14.04.2003 (BLV 101.01)
+<sup>3</sup> La direction est composée d'un directeur général, qui la préside et assiste aux séances du conseil d'administration avec voix consultative, et de directeurs dont le cahier des charges est fixé par le conseil d'administration.
 
-Art. 3
+###### Art. 3c[^12]
 
-7, 11
+<sup>1</sup> L'organe de révision est chargé du contrôle des comptes.
 
-1 Les organes de l'Etablissement sont:
+<sup>2</sup> Le rapport de l'organe de révision des comptes, ainsi que les comptes, le bilan et le rapport annuels de l'Etablissement sont publics.
 
-a.
+###### Art. 3d[^13]
 
-le conseil d'administration,
+<sup>1</sup> Le Conseil d'Etat est chargé de la surveillance de l'Etablissement. A ce titre, il contrôle et approuve:
 
-b.
+- le règlement d'organisation,
+- la convention collective de travail,
+- le rapport annuel,
+- les comptes et le bilan de l'Etablissement.
 
-la direction,
+<sup>2</sup> Le Conseil d'Etat prend acte du rapport de l'organe de révision.
 
-c.
+<sup>3</sup> Il nomme les membres du conseil d'administration et le directeur général.
 
-l'organe de révision.
+<sup>4</sup> Il désigne l'organe de révision des comptes. Les compétences du contrôle cantonal des finances sont réservées.
 
-2…
+###### Art. 3e[^14]
 
-Art. 3a
+<sup>1</sup> Le Conseil d'Etat peut déléguer à l'Etablissement certaines attributions que lui confère la législation relative à l'assurance obligatoire, à la prévention et à la lutte contre le feu et les éléments naturels.
 
-11
+<sup>2</sup> Cette délégation peut porter notamment sur la collaboration entre l'Etablissement et les services de l'administration cantonale, sur la fixation de l'indice et le tarif des primes d'assurance, sur les autorisations d'exercer certaines activités, ainsi que sur l'élaboration et l'exécution de mesures liées à la prévention des incendies ou au service de défense contre l'incendie et de secours.
 
-1 Le conseil d'administration veille à la bonne marche de l'Etablissement et à l'exécution des tâches qui
+<sup>3</sup> La délégation s'opère moyennant un accord sur les modalités de contrôle des activités de l'Etablissement et de ses performances.
 
-lui sont confiées. Il édicte les règlements, directives et instructions internes nécessaires à cet effet.
+###### Art. 3f[^15]
 
-2 Il détermine les bases générales du traitement des membres de la direction et du personnel, donne
+<sup>1</sup> Les rapports de service entre l'Etablissement et son personnel sont fixés par une convention collective de travail.
 
-son préavis au Conseil d'Etat pour la nomination du directeur général et nomme les membres de la
-direction.
+###### Art. 4[^16]
 
-Modifié par la loi du 05.12.1956 entrée en vigueur le 01.01.1957
-Modifié par la loi du 23.09.1980 entrée en vigueur le 01.01.1981
-11 Modifié par la loi du 21.06.1999 entrée en vigueur le 01.01.2000
-12 Modifié par la loi du 14.12.1999 entrée en vigueur le 01.01.2000
-2
-7
+<sup>1</sup> Il y a dans chaque district une agence et une commission d'estimation des bâtiments.
 
-2
+<sup>2</sup> Les membres des commissions de taxe doivent avoir des connaissances professionnelles suffisantes concernant les bâtiments.
 
-3 Le conseil d'administration est formé d'un président, d'un vice-président et de cinq à sept membres. Il
+<sup>3</sup> …
 
-est nommé pour une période de quatre ans, renouvelable au maximum deux fois consécutivement. Son
-secrétaire est un membre de la direction.
+###### Art. 5
 
-Art. 3b
+<sup>1</sup> Le Conseil d'Etat peut confier à l'Etablissement des tâches administratives ou techniques découlant de l'application des lois et règlements en vigueur, moyennant rétribution par l'Etat.
 
-11
+<sup>2</sup> Le Conseil d'Etat peut également imposer aux organes de l'Etat et des communes l'obligation de concourir à l'administration de l'Etablissement, moyennant rétribution par celui-ci.
 
-1 La direction gère l'Etablissement dans les limites fixées par la législation et les règles établies par le
+# Titre II étendue de l'assurance
 
-conseil d'administration.
+###### Art. 6[^17]
 
-2 Sous réserve de compétences particulières du conseil d'administration, la direction représente
+<sup>1</sup> Tous les bâtiments construits ou en construction sur le territoire du canton sont obligatoirement soumis à l'assurance.
 
-l'Etablissement à l'égard des tiers.
+<sup>2</sup> L'assurance des bâtiments peut englober des ouvrages extérieurs fixés à demeure.
 
-3 La direction est composée d'un directeur général, qui la préside et assiste aux séances du conseil
+###### Art. 6a[^18]
 
-d'administration avec voix consultative, et de directeurs dont le cahier des charges est fixé par le
-conseil d'administration.
+<sup>1</sup> Tous les biens mobiliers sont obligatoirement soumis à l'assurance.
 
-Art. 3c
+<sup>2</sup> Sont cependant assurés facultativement :
 
-11
+- 1. le numéraire et les papiers-valeurs ;
+- 2. les collections, ainsi que tous objets auxquels le propriétaire attribue une valeur d'affection ;
+- 3. les médailles, les bijoux, les pierres précieuses, les tableaux et objets d'art d'une valeur supérieure à 10 000 francs ou dont la valeur totale dépasse 100 000 francs ;
+- 4. les véhicules à moteur, à l'exception des voitures automobiles de travail au sens de l'ordonnance du Conseil fédéral sur la construction et l'équipement des véhicules routiers du 27 août 1969[^19] , qui restent soumises à l'assurance obligatoire ;
+- 5. les avions, les bateaux et le matériel roulant des chemins de fer.
 
-1 L'organe de révision est chargé du contrôle des comptes.
-2 Le rapport de l'organe de révision des comptes, ainsi que les comptes, le bilan et le rapport annuels de
+###### Art. 7[^20]
 
-l'Etablissement sont publics.
+<sup>1</sup> L'Etablissement peut assurer, par convention spéciale, des installations immobilières industrielles qui ne sont pas considérées comme des bâtiments.
 
-Art. 3d
+<sup>2</sup> …
 
-11
+###### Art. 7a[^21]
 
-1 Le Conseil d'Etat est chargé de la surveillance de l'Etablissement. A ce titre, il contrôle et approuve:
+<sup>1</sup> L'Etablissement est autorisé à conclure des contrats de réassurance et de coassurance, à passer des accords avec d'autres assureurs et à participer à des pools.
 
--
+###### Art. 8[^22]
 
-le règlement d'organisation,
+<sup>1</sup> L'Etablissement couvre les dommages causés aux biens assurés par:
 
--
+- 1. l'incendie;
+- 2. la foudre et les décharges atmosphériques;
+- 3. les explosions;
+- 4. la carbonisation des fourrages;
+- 5. la fumée (action soudaine et accidentelle);
+- 6. la chute d'aéronefs ou de parties qui s'en détachent.
 
-la convention collective de travail,
+<sup>2</sup> Les dommages inférieurs à 50 francs ne sont pas indemnisés.
 
--
+###### Art. 8a[^23]
 
-le rapport annuel,
+<sup>1</sup> Ne sont couverts qu'en vertu d'une convention particulière les dommages causés:
 
--
+- 1. par roussissement, brûlures, fermentation, détérioration interne ou échauffement, sans qu'il y ait eu incendie;
+- 2. à des choses exposées à la chaleur, au feu ou à l'action normale ou graduelle de la fumée;
+- 3. à des machines, appareils, cordons, conduites et installations électriques sous tension et dus à l'effet de l'énergie électrique elle-même (courts-circuits), aux surtensions, à l'échauffement provoqué par une surcharge, ainsi que les dommages résultant du fonctionnement normal des installations de protection;
+- 4. par la force centrifuge et les autres phénomènes mécaniques.
 
-les comptes et le bilan de l'Etablissement.
+###### Art. 9[^24]
 
-2 Le Conseil d'Etat prend acte du rapport de l'organe de révision.
-3 Il nomme les membres du conseil d'administration et le directeur général.
-4 Il désigne l'organe de révision des comptes. Les compétences du contrôle cantonal des finances sont
+<sup>1</sup> L'Etablissement couvre également les dommages causés aux biens assurés par les éléments naturels suivants:
 
-réservées.
+- 1. les éboulements de rochers et chutes de pierres ;
+- 2. les glissements de terrain ;
+- 3. les avalanches ;
+- 4. le poids excessif et le glissement de la neige ;
+- 5. les hautes eaux et inondations ;
+- 6. les ouragans : violentes tempêtes qui renversent des arbres ou qui découvrent des maisons dans le voisinage des biens endommagés ;
+- 7. la grêle ;
+- 8. ...
+- 9. la doline : affaissements et effondrements sur phénomènes karstiques.
 
-Art. 3e
+<sup>2</sup> L'assuré supporte une franchise de 200 francs par dommage.
 
-11
+###### Art. 9a[^25]
 
-1 Le Conseil d'Etat peut déléguer à l'Etablissement certaines attributions que lui confère la législation
+<sup>1</sup> Ne sont couverts qu'en vertu d'une convention particulière les dommages causés par les éléments naturels:
 
-relative à l'assurance obligatoire, à la prévention et à la lutte contre le feu et les éléments naturels.
+- 1. aux constructions inachevées; aux constructions ou parties de constructions facilement transportables ou qui sont particulièrement exposées à subir des détériorations par les forces naturelles en raison de leur nature ou situation; aux constructions légères, sans fondement, sur socle ou sur pilotis (telles que halles de fêtes et d'exposition, tentes, toiles de tente, de camping, structures gonflables, hangars à bateaux, maisonnettes de bains, maisons de week-end, mobilhomes, roulottes, caravanes, etc.), ainsi qu'à leur contenu; aux serres, vitrages, châssis, marquises, coupoles; aux biens mobiliers particulièrement exposés aux éléments naturels;
+- 2. aux dépôts de marchandises de tout genre se trouvant en plein air;
+- 3. aux aéronefs et bateaux de tout genre, aux chemins de fer de montagne, aux funiculaires, skilifts, téléphériques; aux ponts en bois, aux lignes électriques aériennes avec pylônes; aux antennes;
+- 4. aux choses se trouvant sur des chantiers de construction;
+- 5. aux cultures et récoltes.
 
-2 Cette délégation peut porter notamment sur la collaboration entre l'Etablissement et les services de
+###### Art. 10[^26]
 
-l'administration cantonale, sur la fixation de l'indice et le tarif des primes d'assurance, sur les
-autorisations d'exercer certaines activités, ainsi que sur l'élaboration et l'exécution de mesures liées à
-la prévention des incendies ou au service de défense contre l'incendie et de secours.
-11
+<sup>1</sup> Sont exclus les dommages occasionnés par:
 
-Modifié par la loi du 21.06.1999 entrée en vigueur le 01.01.2000
+- 1. les mouvements de terrain dus à des travaux de terrassement; le mauvais état du terrain, du bâtiment, de fondations ou d'isolation; des fondations insuffisantes; le tassement de la construction;
+- 2. les eaux souterraines, la crue ou le débordement périodique des cours ou nappes d'eau et, sans égard à leur cause, les dégâts dus à l'eau des lacs artificiels ou provenant d'autres installations hydrauliques;
+- 3. les ruptures de conduites, les infiltrations d'eau, l'engorgement, le refoulement des eaux dans les canalisations, quelle qu'en soit la cause;
+- 4. les travaux d'exploitation, notamment ceux qui surviennent lors de travaux de génie civil et lors de la construction de galeries, lors de l'extraction de pierres, gravier, sable, argile, etc.;
+- 5. les chutes de pierres au bétail en alpage;
+- 6. les éléments naturels à tous les biens assurés affectés d'un vice de construction, d'un défaut d'entretien, d'omission de mesures de précautions requises par les circonstances.
 
-3
+###### Art. 10bis …[^27]
 
-3 La délégation s'opère moyennant un accord sur les modalités de contrôle des activités de
+###### Art. 11[^28]
 
-l'Etablissement et de ses performances.
+<sup>1</sup> Sont admis en outre comme dommages:
 
-Art. 3f
+- a. les frais occasionnés lors d'un sinistre par les travaux de protection, par le déblaiement des ruines ou par les démolitions ordonnées par l'autorité compétente pour empêcher un plus grand dommage;
+- b. les dépenses résultant des mesures prises en vue de conserver des parties non détruites des bâtiments et mobiliers assurés, pour autant que ces mesures, comme celles prévues sous lettre a), sont de nature à diminuer les dommages indemnisables;
+- c. les dégâts provenant des mesures prises pour combattre le sinistre ou d'un déménagement nécessaire à cet effet et qui consistent dans la destruction, la détérioration ou la disparition d'objets assurés.
 
-11
+<sup>2</sup> Les frais occasionnés par l'intervention de corps officiels de sapeurs-pompiers ou d'autres organes tenus de prêter secours ne sont pas remboursés, sous réserve des subsides prévus aux articles 73c et 75, alinéa 2.
 
-1 Les rapports de service entre l'Etablissement et son personnel sont fixés par une convention
+###### Art. 11a[^29]
 
-collective de travail.
+<sup>1</sup> L'Etablissement indemnise les propriétaires qui, ensuite d'un dommage couvert selon les articles 8 et 9 ci-dessus, subissent un préjudice par suite de l'impossibilité d'occuper ou de louer, partiellement ou entièrement, les locaux sinistrés.
 
-Art. 4
+<sup>2</sup> L'indemnité est due au plus tard jusqu'à la remise en état des locaux sinistrés, mais pour deux ans au plus dès la date du sinistre; elle ne peut dépasser le 5 % de l'indemnité immobilière allouée.
 
-7, 11
+<sup>3</sup> L'indemnité n'est due qu'en cas de rétablissement des locaux sinistrés.
 
-1 Il y a dans chaque district une agence et une commission d'estimation des bâtiments.
-2 Les membres des commissions de taxe doivent avoir des connaissances professionnelles suffisantes
+###### Art. 11b[^30]
 
-concernant les bâtiments.
-3…
+<sup>1</sup> L'Etablissement alloue une indemnité pour frais de déblaiement comprenant notamment, outre le déblaiement, le transport des décombres jusqu'à l'emplacement le plus proche où ils pourront être déposés, ainsi que la démolition des restes du bâtiment jugés sans valeur.
 
-Art. 5
-1 Le Conseil d'Etat peut confier à l'Etablissement des tâches administratives ou techniques découlant
+<sup>2</sup> A défaut d'une convention spéciale, l'indemnité pour frais de déblaiement ne peut excéder le 5 % de l'indemnité immobilière allouée.
 
-de l'application des lois et règlements en vigueur, moyennant rétribution par l'Etat.
+###### Art. 12[^31]
 
-2 Le Conseil d'Etat peut également imposer aux organes de l'Etat et des communes l'obligation de
+<sup>1</sup> Les ouvrages extérieurs non mentionnés dans la police conformément à l'article 6, deuxième alinéa, les aménagements extérieurs, arbres et cultures faisant partie intégrante de la propriété et sis dans un rayon de vingt mètres sont couverts contre les dommages consécutifs au sinistre touchant le bâtiment jusqu'à concurrence de 5 % de l'indemnité immobilière allouée.
 
-concourir à l'administration de l'Etablissement, moyennant rétribution par celui-ci.
+<sup>2</sup> Ce taux peut être modifié par convention spéciale.
 
-Titre II
-Art. 6
+###### Art. 13[^32]
 
-étendue de l'assurance
-7
+<sup>1</sup> Moyennant convention spéciale, l'Etablissement peut couvrir les frais de déblaiement des biens mobiliers sinistrés, les frais de déménagement ainsi que les frais supplémentaires que devrait supporter le titulaire d'une police mobilière du fait de l'impossibilité d'occuper les locaux sinistrés.
 
-1 Tous les bâtiments construits ou en construction sur le territoire du canton sont obligatoirement
+###### Art. 14[^33]
 
-soumis à l'assurance.
+<sup>1</sup> Sous réserve de dispositions particulières du Conseil d'Etat, l'Etablissement ne répond d'aucun sinistre dû à la guerre, aux violations de la neutralité, aux émeutes, aux tremblements de terre ou à la modification de la structure du noyau de l'atome.
 
-2 L'assurance des bâtiments peut englober des ouvrages extérieurs fixés à demeure.
+###### Art. 15[^34]
 
-Art. 6a
+<sup>1</sup> Les bâtiments et les biens mobiliers soumis à l'assurance cantonale obligatoire ne doivent pas être assurés auprès d'une autre compagnie.
 
-7
+<sup>2</sup> L'assuré qui ne se conforme pas à cette prescription sera privé, en cas de dommage, de tout droit à l'indemnité de la part de l'Etablissement, sans qu'il puisse prétendre au remboursement des contributions versées. Il peut être tenu de rembourser toute indemnité que l'Etablissement lui aurait déjà payée. S'il a contracté une double assurance dans une intention de lucre, il est en outre passible de la pénalité prévue à l'article 71.
 
-1 Tous les biens mobiliers sont obligatoirement soumis à l'assurance.
-2 Sont cependant assurés facultativement :
+<sup>3</sup> Demeurent réservés, conformément à l'article 65 ci-après, les droits des tiers garantis par gage sur la chose assurée et dont les créances ne sont pas couvertes par l'indemnité provenant de l'assurance contractée ailleurs.
 
-1.
+# Titre III Assurance des bâtiments
 
-le numéraire et les papiers-valeurs ;
+###### Art. 16[^35]
 
-2.
+<sup>1</sup> L'assurance d'un bâtiment comprend ses parties intégrantes (Code civil, art. 642) et peut s'étendre aux ouvrages extérieurs au sens de l'article 6, alinéa 2.
 
-les collections, ainsi que tous objets auxquels le propriétaire attribue une valeur d'affection ;
+<sup>2</sup> L'assurance d'un bâtiment en construction s'étend, sous réserve de l'article 9a, aux matériaux destinés à sa construction et se trouvant sur le chantier.
 
-3.
+<sup>3</sup> Les objets mobiliers constituant ou susceptibles de constituer des accessoires (Code civil, art. 644) relèvent en principe de l'assurance mobilière.
 
-les médailles, les bijoux, les pierres précieuses, les tableaux et objets d'art d'une valeur supérieure
-à 10 000 francs ou dont la valeur totale dépasse 100 000 francs ;
+<sup>4</sup> Il en est de même, sauf décision contraire de l'Etablissement, des constructions légères non soumises à l'enquête publique.
 
-11
-7
+###### Art. 17
 
-Modifié par la loi du 21.06.1999 entrée en vigueur le 01.01.2000
-Modifié par la loi du 23.09.1980 entrée en vigueur le 01.01.1981
+<sup>1</sup> Tout bâtiment est assuré au nom du propriétaire du sol ou au nom du bénéficiaire d'un droit distinct et permanent de superficie.
 
-4
+<sup>2</sup> Celui qui veut faire assurer un bâtiment construit sur le sol d'autrui doit prouver qu'il s'agit d'une construction élevée sans intention de l'établir à demeure (Code civil, art. 677[^36] ) ou qu'il est au bénéfice d'une concession.
 
-4.
+###### Art. 18[^37]
 
-les véhicules à moteur, à l'exception des voitures automobiles de travail au sens de l'ordonnance du
-Conseil fédéral sur la construction et l'équipement des véhicules routiers du 27 août 1969 [E] , qui
-restent soumises à l'assurance obligatoire ;
+<sup>1</sup> Les demandes d'assurance et de taxation incombent en première ligne au propriétaire du bâtiment, qui répond de tout retard. Il doit aviser immédiatement l'Etablissement de l'achèvement des travaux (demande de taxation).
 
-5.
+<sup>2</sup> Les communes sont tenues d'informer immédiatement l'Etablissement de tout permis de construire délivré. Cette communication vaut demande d'assurance.
 
-les avions, les bateaux et le matériel roulant des chemins de fer.
-[E] Ordonnance du 19.06.1995 concernant les exigences techniques requises pour les véhicules
+###### Art. 19[^38]
 
-routiers (RS 741.41)
+<sup>1</sup> Tout bâtiment soumis à l'assurance est taxé par une commission de taxe et aux frais de l'Etablissement.
 
-Art. 7
+<sup>2</sup> Toutefois, la taxe peut être convenue par une entente directe entre l'Etablissement et l'assuré lorsque la taxation concerne des immeubles ou des biens dont la valeur peut être déterminée sur le vu de pièces justificatives suffisantes.
 
-7
+<sup>3</sup> Les opérations ordinaires de taxe aux frais de l'Etablissement ont lieu en principe une fois par trimestre.
 
-1 L'Etablissement peut assurer, par convention spéciale, des installations immobilières industrielles qui
+<sup>4</sup> Le propriétaire peut demander en tout temps une taxation à ses frais.
 
-ne sont pas considérées comme des bâtiments.
-2…
+<sup>5</sup> L'Etablissement peut de même procéder, en tout temps, à ses frais, à la revision d'une ou plusieurs taxes.
 
-Art. 7a
+<sup>6</sup> …
 
-7
+###### Art. 20
 
-1 L'Etablissement est autorisé à conclure des contrats de réassurance et de coassurance, à passer des
+<sup>1</sup> L'Etablissement peut transférer à l'assurance mobilière une construction légère, mais soumise à l'enquête publique; l'assurance comme bâtiment subsiste dans ce cas jusqu'à la décision de transfert.
 
-accords avec d'autres assureurs et à participer à des pools.
+###### Art. 21
 
-Art. 8
+<sup>1</sup> Exceptionnellement, l'Etablissement peut exclure de l'assurance ou refuser d'assurer seul, ou encore soumettre à des conditions d'assurance particulières un bâtiment présentant des risques extraordinaires en raison de sa situation ou de sa destination pour autant que ces risques sont créés ou sensiblement aggravés après l'entrée en vigueur de la présente loi.
 
-7
+<sup>2</sup> L'exclusion totale ou partielle permet au propriétaire du bâtiment de l'assurer ou de compléter l'assurance auprès d'une compagnie concessionnée en Suisse; mais elle ne l'y oblige pas.
 
-1 L'Etablissement couvre les dommages causés aux biens assurés par:
+###### Art. 22[^39]
 
-1.
+<sup>1</sup> L'Etablissement assure en principe les bâtiments à la valeur à neuf.
 
-l'incendie;
+<sup>2</sup> On entend par valeur à neuf d'un bien immobilier le coût, au moment de la taxation, d'un bâtiment semblable mais neuf, édifié sur le même emplacement.
 
-2.
+###### Art. 22a[^40]
 
-la foudre et les décharges atmosphériques;
+<sup>1</sup> L'Etablissement et l'assuré peuvent convenir d'assurer les biens immobiliers à la valeur actuelle.
 
-3.
+<sup>2</sup> On entend par valeur actuelle d'un bien immobilier le coût, au moment de la taxation, d'un bâtiment semblable édifié sur le même emplacement, compte tenu du degré de vétusté, de l'état d'entretien et de l'usure.
 
-les explosions;
+###### Art. 22b[^41]
 
-4.
+<sup>1</sup> Lorsque les circonstances le justifient, notamment lorsqu'il paraît probable que le bâtiment ne sera pas rétabli ou qu'il sera reconstruit avec une autre destination, l'Etablissement et l'assuré peuvent convenir d'assurer les biens immobiliers à une valeur inférieure à la valeur actuelle.
 
-la carbonisation des fourrages;
+###### Art. 23[^42]
 
-5.
+<sup>1</sup> Les bâtiments en construction ou en transformation sont taxés ou retaxés après l'achèvement des travaux.
 
-la fumée (action soudaine et accidentelle);
+<sup>2</sup> Cependant, l'Etablissement peut procéder à des taxations provisoires avant l'achèvement des travaux.
 
-6.
+<sup>3</sup> En cas de sinistre avant la taxation, il est tenu compte de la valeur des travaux réalisés au moment du sinistre.
 
-la chute d'aéronefs ou de parties qui s'en détachent.
+###### Art. 24[^43]
 
-2 Les dommages inférieurs à 50 francs ne sont pas indemnisés.
+<sup>1</sup> La taxe ne tient pas compte:
 
-Art. 8a
+- 1. de la valeur du sol sur lequel le bâtiment est construit;
+- 2. des travaux tels qu'aménagements du terrain, terrassements, fondations spéciales et autres frais similaires;
+- 3. des avantages de la situation du bâtiment et des droits qui y sont attachés;
+- 4. de la valeur historique du bâtiment.
 
-7
+###### Art. 25
 
-1 Ne sont couverts qu'en vertu d'une convention particulière les dommages causés:
+<sup>1</sup> La somme assurée varie selon l'indice du coût de la construction.
 
-7
+<sup>2</sup> Elle est égale, chaque année, à la taxe divisée par l'indice de l'année de la taxation et multipliée par l'indice de l'année courante.
 
-1.
+<sup>3</sup> Le Conseil d'Etat fixe l'indice au début de chaque année.
 
-par roussissement, brûlures, fermentation, détérioration interne ou échauffement, sans qu'il y ait eu
-incendie;
+###### Art. 26[^44]
 
-2.
+<sup>1</sup> L'assurance déploie ses effets:
 
-à des choses exposées à la chaleur, au feu ou à l'action normale ou graduelle de la fumée;
+- 1. dès réception des demandes d'assurance ou de taxation par l'Etablissement (art. 18);
+- 2. en cas de révision de taxation (art. 19, al. 4 et 5), dès le jour de celle-ci.
 
-Modifié par la loi du 23.09.1980 entrée en vigueur le 01.01.1981
+# Titre IV Assurance mobilière
 
-5
+###### Art. 27
 
-3.
+<sup>1</sup> Toute personne ayant en sa possession des biens mobiliers situés dans le canton est tenue de les assurer auprès de l'Etablissement.
 
-à des machines, appareils, cordons, conduites et installations électriques sous tension et dus à
-l'effet de l'énergie électrique elle-même (courts-circuits), aux surtensions, à l'échauffement provoqué
-par une surcharge, ainsi que les dommages résultant du fonctionnement normal des installations de
-protection;
+<sup>2</sup> Cette obligation ne s'étend pas aux biens mobiliers introduits dans le canton et déjà assurés auprès de compagnies concessionnées en Suisse, à condition que leur possesseur présente à l'Etablissement la police qui les concerne. Toutefois, ces biens doivent être assurés auprès de l'Etablissement à l'expiration de la police et au plus tard cinq ans après leur introduction dans le canton.
 
-4.
+<sup>3</sup> Les municipalités et les agents de district veillent à ce que ces obligations soient exactement remplies.
 
-par la force centrifuge et les autres phénomènes mécaniques.
+###### Art. 28[^45]
 
-Art. 9
+<sup>1</sup> Pour les polices d'assurance relatives au mobilier de ménage, la somme assurée varie selon l'indice du coût des biens mobiliers.
 
-7, 15
+<sup>2</sup> Elle est égale, chaque année, à la valeur d'assurance au jour de la conclusion de la police divisée par l'indice existant à ce moment-là et multipliée par l'indice de l'année courante.
 
-1 L'Etablissement couvre également les dommages causés aux biens assurés par les éléments naturels
+<sup>3</sup> Le Conseil d'Etat fixe l'indice au début de chaque année.
 
-suivants:
-1.
+###### Art. 29
 
-les éboulements de rochers et chutes de pierres ;
+<sup>1</sup> Exceptionnellement, l'Etablissement peut exclure de l'assurance des biens mobiliers, ou refuser de les assurer seul, ou encore les soumettre à des conditions d'assurance particulières, lorsqu'il s'agit de quantités considérables de biens faciles à endommager ou d'installations présentant des risques extraordinaires.
 
-2.
+<sup>2</sup> L'exclusion totale ou partielle permet au propriétaire d'assurer ces biens ou de compléter leur assurance auprès d'une compagnie concessionnée en Suisse; mais elle ne l'y oblige pas.
 
-les glissements de terrain ;
+###### Art. 30
 
-3.
+<sup>1</sup> Les biens transportés temporairement hors du canton pour les besoins d'un travail, d'un voyage ou d'un séjour de vacances restent assurés, sans surprime, jusqu'à concurrence d'une somme de vingt mille francs par police et pendant soixante jours au plus.
 
-les avalanches ;
+<sup>2</sup> Sur demande préalable de l'assuré, l'Etablissement peut admettre, à des conditions spéciales, que les biens transportés temporairement hors du canton restent au bénéfice de l'assurance pour une plus longue durée ou pour une valeur supérieure.
 
-4.
+<sup>3</sup> Les effets transportés hors du canton pour les besoins d'un service militaire restent également assurés, sans surprime, pendant la durée de ce service.
 
-le poids excessif et le glissement de la neige ;
+<sup>4</sup> Les véhicules à moteur sont couverts par l'assurance tant au garage, quel qu'il soit, qu'en dehors du garage, à l'arrêt ou en marche, dans toute l'Europe et dans l'Afrique du Nord (Tunisie, Algérie et Maroc).
 
-5.
+###### Art. 30a[^46]
 
-les hautes eaux et inondations ;
+<sup>1</sup> Pour les biens mobiliers transportés définitivement hors du canton, mais qui restent dans les limites du territoire suisse, y compris le Liechtenstein, l'assurance est maintenue jusqu'à la fin de l'année civile.
 
-6.
+###### Art. 31
 
-les ouragans : violentes tempêtes qui renversent des arbres ou qui découvrent des maisons dans le
-voisinage des biens endommagés ;
+<sup>1</sup> La police mobilière est établie par l'assuré. Elle indique les biens assurés, leur valeur et le bâtiment où ils se trouvent.
 
-7.
+###### Art. 32
 
-la grêle ;
+<sup>1</sup> Lorsqu'un possesseur de biens mobiliers refuse de les assurer, l'Etablissement fait établir d'office la ou les polices, aux frais de l'assuré, sans préjudice de la pénalité prévue à l'article 71.
 
-8.
+###### Art. 33[^47]
 
-...
+<sup>1</sup> L'Etablissement assure en principe les biens mobiliers à la valeur à neuf.
 
-9.
+<sup>2</sup> On entend par valeur à neuf d'un bien mobilier la somme qui devrait être dépensée au moment du dépôt de la police pour acquérir un objet semblable mais neuf, de mêmes nature et qualité.
 
-la doline : affaissements et effondrements sur phénomènes karstiques.
+###### Art. 33a[^48]
 
-2 L'assuré supporte une franchise de 200 francs par dommage.
+<sup>1</sup> L'Etablissement et l'assuré peuvent convenir d'assurer les biens mobiliers à la valeur actuelle.
 
-Art. 9a
+<sup>2</sup> On entend par valeur actuelle d'un bien mobilier la somme qui devrait être dépensée au moment du dépôt de la police, pour acquérir un objet semblable de mêmes nature et qualité, compte tenu de la dépréciation pour usage, vétusté ou toute autre cause.
 
-7
+###### Art. 33b[^49]
 
-1 Ne sont couverts qu'en vertu d'une convention particulière les dommages causés par les éléments
+<sup>1</sup> L'Etablissement et l'assuré peuvent convenir d'assurer des biens mobiliers dont l'état, la quantité ou la valeur sont sujets à de fréquentes fluctuations, à une valeur d'assurance différente de la valeur des biens existants au moment du dépôt de la police.
 
-naturels:
-1.
+###### Art. 33c[^50]
 
-aux constructions inachevées; aux constructions ou parties de constructions facilement
-transportables ou qui sont particulièrement exposées à subir des détériorations par les forces
-naturelles en raison de leur nature ou situation; aux constructions légères, sans fondement, sur socle
-ou sur pilotis (telles que halles de fêtes et d'exposition, tentes, toiles de tente, de camping, structures
-gonflables, hangars à bateaux, maisonnettes de bains, maisons de week-end, mobilhomes, roulottes,
-caravanes, etc.), ainsi qu'à leur contenu; aux serres, vitrages, châssis, marquises, coupoles; aux
-biens mobiliers particulièrement exposés aux éléments naturels;
+<sup>1</sup> L'assurance des récoltes s'étend aux céréales sur pied arrivées à maturité, ainsi qu'aux céréales et fourrages fauchés, même non rentrés.
 
-2.
+###### Art. 34
 
-aux dépôts de marchandises de tout genre se trouvant en plein air;
+<sup>1</sup> Si les valeurs ou les quantités indiquées dans la police paraissent trop élevées ou trop faibles, l'Etablissement peut les faire modifier.
 
-3.
+###### Art. 35
 
-aux aéronefs et bateaux de tout genre, aux chemins de fer de montagne, aux funiculaires, skilifts,
-téléphériques; aux ponts en bois, aux lignes électriques aériennes avec pylônes; aux antennes;
+<sup>1</sup> L'assurance déploie ses effets dès le dépôt de la police auprès de l'Etablissement. En cas d'envoi par la poste, le sceau postal fait foi.
 
-4.
+###### Art. 35a[^51]
 
-aux choses se trouvant sur des chantiers de construction;
+<sup>1</sup> L'Etablissement peut contracter des polices temporaires et accorder des couvertures provisoires qui cessent de déployer leurs effets à l'échéance d'un délai expressément fixé.
 
-7
-15
+###### Art. 36
 
-Modifié par la loi du 23.09.1980 entrée en vigueur le 01.01.1981
-Modifié par la loi du 01.03.2016 entrée en vigueur le 01.07.2016
+<sup>1</sup> Le chef de famille est tenu de veiller à ce que tous les biens mobiliers se trouvant à son domicile soient assurés, quel qu'en soit le propriétaire.
 
-6
+<sup>2</sup> La même obligation incombe à tout tiers (chef d'entreprise, hôtelier, maître de pension, garagiste, artisan, etc.) pour les biens se trouvant dans ses locaux professionnels.
 
-5.
+<sup>3</sup> Le présent article ne modifie pas la responsabilité incombant selon la loi civile au chef de famille et au tiers envers le propriétaire des biens.
 
-aux cultures et récoltes.
+###### Art. 37
 
-Art. 10
+<sup>1</sup> Lorsqu'un bien mobilier est assuré à la fois par son propriétaire et par un tiers (chef d'entreprise, hôtelier, maître de pension, garagiste, artisan, etc.) les droits découlant de la police contractée par le propriétaire l'emportent, sauf convention contraire entre le propriétaire et le tiers.
 
-7
+###### Art. 38[^52]
 
-1 Sont exclus les dommages occasionnés par:
+<sup>1</sup> Lorsque l'ensemble des biens mobiliers faisant l'objet d'une police change de possesseur, le bénéfice de l'assurance passe de plein droit au nouveau possesseur. L'Etablissement doit cependant être avisé du changement dans les deux mois dès le transfert s'agissant d'un transfert entre vifs et dans l'année dès le décès s'agissant d'un transfert pour cause de mort, sous peine de réduction de l'indemnité relative à ces biens de 10 % au plus.
 
-1.
+<sup>2</sup> Lorsque les biens mobiliers isolés changent de possesseur, les effets de l'assurance cessent, sauf convention contraire avec l'Etablissement.
 
-les mouvements de terrain dus à des travaux de terrassement; le mauvais état du terrain, du
-bâtiment, de fondations ou d'isolation; des fondations insuffisantes; le tassement de la construction;
+###### Art. 39
 
-2.
+<sup>1</sup> Lorsque l'ensemble des biens mobiliers faisant l'objet d'une police est déplacé dans le canton, le titulaire de la police est tenu de notifier ce déplacement à l'Etablissement dans les deux mois, sous peine de subir en cas de sinistre, sur l'indemnité relative aux biens déplacés, une réduction de 10 % au plus.
 
-les eaux souterraines, la crue ou le débordement périodique des cours ou nappes d'eau et, sans
-égard à leur cause, les dégâts dus à l'eau des lacs artificiels ou provenant d'autres installations
-hydrauliques;
+###### Art. 40[^53]
 
-3.
+<sup>1</sup> En cas de faillite de l'assuré, la masse lui succède de plein droit comme titulaire de la police, mais elle est tenue de payer immédiatement la prime et la contribution de l'année courante, au sens de l'article 42, alinéa 1, si celles-ci n'ont pas déjà été acquittées, ainsi que celles des années subséquentes tant que la faillite n'est pas liquidée.
 
-les ruptures de conduites, les infiltrations d'eau, l'engorgement, le refoulement des eaux dans les
-canalisations, quelle qu'en soit la cause;
+<sup>2</sup> Si, parmi les objets assurés, se trouvent des biens insaisissables (loi fédérale sur la poursuite pour dettes et la faillite, art. 92[^54] ), le bénéfice de l'assurance reste acquis pour ces objets au débiteur et à sa famille.
 
-4.
+###### Art. 41[^55]
 
-les travaux d'exploitation, notamment ceux qui surviennent lors de travaux de génie civil et lors de la
-construction de galeries, lors de l'extraction de pierres, gravier, sable, argile, etc.;
+<sup>1</sup> La destruction totale du mobilier assuré entraîne l'annulation de la police.
 
-5.
+<sup>2</sup> Si le sinistre ne détruit qu'une partie des objets assurés, la police demeure en vigueur jusqu'à la fin de l'année pour le reste de la somme assurée. Dans tous les cas, la prime et la contribution entières, au sens de l'article 42, alinéa 1, sont dues pour l'année dans laquelle le sinistre a eu lieu.
 
-les chutes de pierres au bétail en alpage;
+# Titre V Fixation et perception des primes
 
-6.
+###### Art. 42[^56]
 
-les éléments naturels à tous les biens assurés affectés d'un vice de construction, d'un défaut
-d'entretien, d'omission de mesures de précautions requises par les circonstances.
+<sup>1</sup> Le Conseil d'Etat fixe et l'Etablissement perçoit chaque année :
 
-Art. 10bis
+- a. une prime ;
+- b. une contribution aux frais de prévention et de défense contre l'incendie et les éléments naturels (ci-après : la contribution).
 
-… 3, 7
+<sup>1bis</sup> La prime et la contribution sont proportionnelles à la valeur et aux risques des biens assurés.
 
-Art. 11
+<sup>2</sup> Dans chaque police, les biens soumis à une prime de même taux forment une catégorie.
 
-10
+<sup>3</sup> Pour les bâtiments en construction, la prime et la contribution sont dues dès le début des travaux.
 
-1 Sont admis en outre comme dommages:
+###### Art. 43[^57]
 
-a.
+<sup>1</sup> L'Etablissement peut percevoir une prime complémentaire sur tous les bâtiments et mobiliers assurés dans une commune tant que les moyens de défense contre l'incendie et autres dommages sont reconnus insuffisants.
 
-les frais occasionnés lors d'un sinistre par les travaux de protection, par le déblaiement des ruines ou
-par les démolitions ordonnées par l'autorité compétente pour empêcher un plus grand dommage;
+<sup>2</sup> …
 
-b.
+###### Art. 44[^58]
 
-les dépenses résultant des mesures prises en vue de conserver des parties non détruites des
-bâtiments et mobiliers assurés, pour autant que ces mesures, comme celles prévues sous lettre a),
-sont de nature à diminuer les dommages indemnisables;
+<sup>1</sup> La prime et la contribution échoient le jour de l'entrée en vigueur de l'assurance, puis le 1er janvier de chaque année.
 
-c.
+<sup>2</sup> L'Etablissement fixe le mode et la date de perception des primes et des contributions ; il peut ordonner le paiement d'un intérêt de retard dès la date de perception.
 
-les dégâts provenant des mesures prises pour combattre le sinistre ou d'un déménagement
-nécessaire à cet effet et qui consistent dans la destruction, la détérioration ou la disparition d'objets
-assurés.
+<sup>3</sup> L'Etablissement peut percevoir des primes et des contributions mensuelles ou trimestrielles lorsque les circonstances justifient un changement de police en cours d'année.
 
-2 Les frais occasionnés par l'intervention de corps officiels de sapeurs-pompiers ou d'autres organes
+###### Art. 45
 
-tenus de prêter secours ne sont pas remboursés, sous réserve des subsides prévus aux articles 73c et
-75, alinéa 2.
+<sup>1</sup> Lorsque le titulaire d'une police habite hors du canton et ne paie pas la prime, les effets de l'assurance sont suspendus à l'expiration du délai de quatorze jours dès l'envoi de la sommation de payer. La sommation doit rappeler les conséquences du retard.
 
-Modifié par la loi du 23.09.1980 entrée en vigueur le 01.01.1981
-Modifié par la loi du 18.05.1959 entrée en vigueur le 22.05.1959
-10 Modifié par la loi du 23.09.1997 entrée en vigueur le 01.01.1998
-7
-3
+<sup>2</sup> L'assurance reprend ses effets à partir du moment où la prime arriérée a été acquittée avec les intérêts et les frais.
 
-7
+###### Art. 46[^59]
 
-Art. 11a
+<sup>1</sup> En cas de changement de propriétaire ou de titulaire de la police, le précédent assuré et le nouveau sont solidairement responsables envers l'Etablissement du paiement de la prime et de la contribution de l'année d'assurance en cours.
 
-7
+<sup>2</sup> Dans l'assurance pour compte d'autrui, l'Etablissement peut réclamer le paiement de la prime et de la contribution à l'assuré ou à celui qui revendique la propriété du mobilier, lorsque le titulaire de la police est devenu insolvable.
 
-1 L'Etablissement indemnise les propriétaires qui, ensuite d'un dommage couvert selon les articles 8 et
+###### Art. 47[^60]
 
-9 ci-dessus, subissent un préjudice par suite de l'impossibilité d'occuper ou de louer, partiellement ou
-entièrement, les locaux sinistrés.
+<sup>1</sup> La prime et la contribution font l'objet d'une seule facture. La facture a force exécutoire au sens de l'article 80 de la loi fédérale sur la poursuite pour dettes et la faillite[^54] .
 
-2 L'indemnité est due au plus tard jusqu'à la remise en état des locaux sinistrés, mais pour deux ans au
+<sup>2</sup> Pour le recouvrement des primes d'assurance immobilière et des contributions y relatives, l'Etablissement est au bénéfice d'une hypothèque légale privilégiée, conformément au code de droit privé judiciaire vaudois[^61] .
 
-plus dès la date du sinistre; elle ne peut dépasser le 5 % de l'indemnité immobilière allouée.
-3 L'indemnité n'est due qu'en cas de rétablissement des locaux sinistrés.
+<sup>3</sup> L'hypothèque d'un montant supérieur à mille francs est inscrite au Registre foncier sur la réquisition de l'Etablissement indiquant le nom du débiteur, l'immeuble grevé et la durée de la garantie. La réquisition est accompagnée d'une copie du bordereau certifiée conforme à l'original.
 
-Art. 11b
+<sup>4</sup> Le droit de l'Etablissement à la perception d'une prime ou d'une contribution se prescrit par cinq ans dès la date de son exigibilité ; le droit d'un assuré à la restitution d'une prime ou d'une contribution payée en trop se prescrit par cinq ans dès le paiement.
 
-7
+# Titre VI Déclaration et constatation du dommage
 
-1 L'Etablissement alloue une indemnité pour frais de déblaiement comprenant notamment, outre le
+###### Art. 48
 
-déblaiement, le transport des décombres jusqu'à l'emplacement le plus proche où ils pourront être
-déposés, ainsi que la démolition des restes du bâtiment jugés sans valeur.
+<sup>1</sup> Le preneur d'assurance ou l'ayant droit qui demande la réparation d'un dommage est tenu :
 
-2 A défaut d'une convention spéciale, l'indemnité pour frais de déblaiement ne peut excéder le 5 % de
+- 1. d'aviser l'Etablissement dès qu'il a connaissance du sinistre ;
+- 2. de donner à l'Etablissement tous renseignements demandés sur la cause, l'importance et les circonstances du sinistre et de lui permettre de faire toutes enquêtes utiles à cet effet ;
+- 3. de fournir toutes pièces nécessaires motivant son droit à l'indemnité ;
+- 4. de faire tout ce qui est possible, pendant et après le sinistre, pour conserver et sauver les choses assurées et restreindre le dommage et de se conformer aux ordres donnés par l'Etablissement à cet effet ;
+- 5. de s'abstenir d'apporter aux choses endommagées des changements qui pourraient rendre difficile ou impossible la détermination de la cause du sinistre ou de l'importance du dommage, à moins que le changement ne soit apporté pour diminuer le dommage ou dans l'intérêt public.
 
-l'indemnité immobilière allouée.
+<sup>2</sup> L'Etablissement ne répond pas de l'aggravation du dommage provenant de l'inobservation du présent article. Les dispositions des titres IX et XII sont en outre réservées.
 
-Art. 12
+###### Art. 49
 
-7
+<sup>1</sup> L'Etablissement a le droit de prendre connaissance des enquêtes pénales ou administratives instruites ensuite de sinistres. Il doit toutefois respecter le secret de l'enquête à l'égard des faits sans pertinence pour l'application de la présente loi.
 
-1 Les ouvrages extérieurs non mentionnés dans la police conformément à l'article 6, deuxième alinéa,
+# Titre VII évaluation du dommage
 
-les aménagements extérieurs, arbres et cultures faisant partie intégrante de la propriété et sis dans un
-rayon de vingt mètres sont couverts contre les dommages consécutifs au sinistre touchant le bâtiment
-jusqu'à concurrence de 5 % de l'indemnité immobilière allouée.
-2 Ce taux peut être modifié par convention spéciale.
+###### Art. 50
 
-Art. 13
+<sup>1</sup> L'ayant droit de même que l'Etablissement peuvent exiger que le dommage soit immédiatement évalué.
 
-7
+<sup>2</sup> L'ayant droit doit prouver l'importance du dommage. La somme assurée ne constitue une preuve ni de l'existence ni de la valeur des choses assurées au moment du sinistre.
 
-1 Moyennant convention spéciale, l'Etablissement peut couvrir les frais de déblaiement des biens
+<sup>3</sup> L'Etablissement n'est pas tenu de reprendre les choses sauvées ou endommagées.
 
-mobiliers sinistrés, les frais de déménagement ainsi que les frais supplémentaires que devrait
-supporter le titulaire d'une police mobilière du fait de l'impossibilité d'occuper les locaux sinistrés.
+<sup>4</sup> Le dommage est évalué soit par les parties elles-mêmes, soit par la commission de taxe prévue à l'article 4, soit selon la procédure fixée à l'article 51. Chaque partie peut demander l'application de cette procédure.
 
-Art. 14
+<sup>5</sup> Dans l'assurance pour compte d'autrui, la fixation du dommage a lieu exclusivement entre le preneur d'assurance et l'Etablissement.
 
-7
+###### Art. 51[^62]
 
-1 Sous réserve de dispositions particulières du Conseil d'Etat, l'Etablissement ne répond d'aucun
+<sup>1</sup> La procédure prévue à l'article 50, alinéa 4, est soumise aux règles suivantes :
 
-sinistre dû à la guerre, aux violations de la neutralité, aux émeutes, aux tremblements de terre ou à la
-modification de la structure du noyau de l'atome.
+- 1. Chaque partie désigne un expert ; ces deux experts désignent un troisième expert qui préside. Le président du tribunal d'arrondissement du lieu du sinistre nomme l'expert que la partie néglige de désigner, ainsi que l'expert-président à défaut d'accord des experts ; le cas échéant, il statue sur les demandes de récusation et pourvoit au remplacement des experts récusés.
+- 2. Les experts déterminent librement l'importance du dommage en répondant aux questions qui leur sont posées sur la valeur, avant et après le sinistre, des biens assurés, endommagés et sauvés, ainsi que sur le préjudice couvert par les articles 11a, 11b, 12 et 13. Sauf convention contraire, ils ne sont pas liés par les dispositions des titres VIII et IX.
+- 3. Chacun des experts désignés par les parties formule ses conclusions ; si elles divergent, l'expert-président décide dans les limites de ces conclusions.
+- 4. Les conclusions des experts ou, si elles divergent, celles de l'expert-président fixent définitivement le montant du dommage, à moins qu'une partie n'établisse selon la procédure de l'article 70 qu'elles s'écartent manifestement ou sensiblement de l'état de fait.
+- 5. Chaque partie supporte les frais de son expert et la moitié de ceux de l'expert-président.
 
-Art. 15
+# Titre VIII Fixation de l'indemnité
 
-7
+###### Art. 52
 
-1 Les bâtiments et les biens mobiliers soumis à l'assurance cantonale obligatoire ne doivent pas être
+<sup>1</sup> L'Etablissement et l'ayant droit fixent d'un commun accord le montant de l'indemnité, en tenant compte de l'évaluation du dommage et des règles du présent titre.
 
-assurés auprès d'une autre compagnie.
+<sup>2</sup> A défaut d'accord, l'Etablissement statue, sous réserve de recours. Les dispositions du titre IX sont réservées.
 
-7
+###### Art. 53[^63]
 
-Modifié par la loi du 23.09.1980 entrée en vigueur le 01.01.1981
+<sup>1</sup> L'indemnité est calculée sur la base de la valeur de remplacement des choses assurées au moment du sinistre, sous déduction de la valeur d'utilisation que pourraient représenter les restes.
 
-8
+<sup>2</sup> …
 
-2 L'assuré qui ne se conforme pas à cette prescription sera privé, en cas de dommage, de tout droit à
+<sup>3</sup> …
 
-l'indemnité de la part de l'Etablissement, sans qu'il puisse prétendre au remboursement des
-contributions versées. Il peut être tenu de rembourser toute indemnité que l'Etablissement lui aurait
-déjà payée. S'il a contracté une double assurance dans une intention de lucre, il est en outre passible
-de la pénalité prévue à l'article 71.
-3 Demeurent réservés, conformément à l'article 65 ci-après, les droits des tiers garantis par gage sur la
+###### Art. 53a[^64]
 
-chose assurée et dont les créances ne sont pas couvertes par l'indemnité provenant de l'assurance
-contractée ailleurs.
+<sup>1</sup> En cas d'assurance à la valeur à neuf, la valeur de remplacement est égale à la valeur locale de construction si le bâtiment est réparé ou reconstruit au sens de l'article 53b.
 
-Titre III
-Art. 16
+<sup>2</sup> En cas d'assurance à la valeur actuelle, la valeur de remplacement est égale, lorsque le bâtiment est réparé ou reconstruit au sens de l'article 53b, à la valeur locale de construction, déduction faite de la diminution de cette valeur depuis la construction.
 
-Assurance des bâtiments
-7
+<sup>3</sup> Si le bâtiment n'est pas réparé ou reconstruit, la valeur de remplacement ne peut dépasser la valeur vénale.
 
-1 L'assurance d'un bâtiment comprend ses parties intégrantes (Code civil, art. 642) et peut s'étendre
+###### Art. 53b[^65]
 
-aux ouvrages extérieurs au sens de l'article 6, alinéa 2.
+<sup>1</sup> On entend par reconstruction, le rétablissement du bâtiment par l'assuré au même endroit ou dans un voisinage immédiat, avec la même destination et dans des dimensions semblables.
 
-2 L'assurance d'un bâtiment en construction s'étend, sous réserve de l'article 9a, aux matériaux
+<sup>2</sup> Cependant, l'Etablissement peut admettre des dérogations si la reconstruction du bâtiment au sens de l'alinéa premier est empêchée par des motifs d'intérêt public ou inopportune pour des exigences fondées de rationalisation. Il peut réduire l'indemnité de reconstruction en tenant compte de l'ensemble des circonstances, mais au plus jusqu'à la valeur vénale.
 
-destinés à sa construction et se trouvant sur le chantier.
+###### Art. 53c[^66]
 
-3 Les objets mobiliers constituant ou susceptibles de constituer des accessoires (Code civil, art. 644)
+<sup>1</sup> Lorsque le bâtiment était, à la survenance du sinistre, destiné à la démolition, l'indemnité est limitée à la valeur de démolition. Cette valeur est égale à la valeur de récupération des matériaux diminuée des frais de démolition.
 
-relèvent en principe de l'assurance mobilière.
+<sup>2</sup> Dans certains cas et si le bâtiment était encore utilisé au moment du sinistre, il doit être également tenu compte de façon équitable du préjudice effectif subi par suite de l'impossibilité d'occuper les locaux sinistrés.
 
-4 Il en est de même, sauf décision contraire de l'Etablissement, des constructions légères non soumises
+<sup>3</sup> Un bâtiment est réputé destiné à la démolition lorsque le propriétaire a requis un permis de démolir ou lorsque d'autres circonstances permettent d'établir qu'il était objectivement voué à la démolition.
 
-à l'enquête publique.
+###### Art. 54[^67]
 
-Art. 17
-1 Tout bâtiment est assuré au nom du propriétaire du sol ou au nom du bénéficiaire d'un droit distinct
+<sup>1</sup> En cas d'assurance à la valeur à neuf, la valeur de remplacement des biens mobiliers est égale au prix qu'exigerait l'acquisition de choses semblables.
 
-et permanent de superficie.
+<sup>2</sup> Si les objets sinistrés ne sont pas réparés ou remplacés, la valeur de remplacement ne peut dépasser la valeur actuelle.
 
-2 Celui qui veut faire assurer un bâtiment construit sur le sol d'autrui doit prouver qu'il s'agit d'une
+<sup>3</sup> En cas d'assurance à la valeur actuelle, la valeur de remplacement est égale au prix qu'exigerait l'acquisition de choses semblables, déduction faite de la dépréciation pour usure, vétusté ou toute autre cause.
 
-construction élevée sans intention de l'établir à demeure (Code civil, art. 677 [F] ) ou qu'il est au bénéfice
-d'une concession.
-[F] Code civil suisse du 10 décembre 1907, RS 210
+<sup>4</sup> La valeur de remplacement des marchandises et des produits naturels est égale à leur prix de revient.
 
-Art. 18
+###### Art. 55[^68]
 
-7
+<sup>1</sup> L'indemnité totale ne peut en aucun cas dépasser la somme assurée totale.
 
-1 Les demandes d'assurance et de taxation incombent en première ligne au propriétaire du bâtiment,
+<sup>2</sup> Si la somme assurée est inférieure à la valeur de remplacement (sous-assurance), le dommage n'est indemnisé que dans la proportion qui existe entre la somme assurée et la valeur de remplacement.
 
-qui répond de tout retard. Il doit aviser immédiatement l'Etablissement de l'achèvement des travaux
-(demande de taxation).
+<sup>3</sup> En principe, la compensation entre rubriques est possible, toutefois en matière mobilière, elle n'est admise qu'en faveur de rubriques assurées à un taux inférieur.
 
-2 Les communes sont tenues d'informer immédiatement l'Etablissement de tout permis de construire
+<sup>4</sup> Dans l'assurance au premier risque, le dommage est indemnisé jusqu'à concurrence de la somme assurée, sans égard à une sous-assurance éventuelle.
 
-délivré. Cette communication vaut demande d'assurance.
+###### Art. 56
 
-7
+<sup>1</sup> Lorsqu'un sinistre enlève à un bâtiment plus des trois quarts de sa valeur et que les restes sont rendus totalement ou partiellement inutilisables en vertu de dispositions légales ou réglementaires de droit public en vigueur lors du sinistre, l'indemnité ordinaire est augmentée de la valeur nette des restes ainsi rendus inutilisables.
 
-Modifié par la loi du 23.09.1980 entrée en vigueur le 01.01.1981
+<sup>2</sup> Le complément d'indemnité est alors dû pour une moitié par l'Etablissement, l'autre moitié étant due:
 
-9
+- a. par l'Etat, s'il s'agit d'un bâtiment détruit en bordure d'une route cantonale, en dehors de la «traversée» d'une localité;
+- b. par la commune, dans les autres cas.
 
-Art. 19
+###### Art. 57[^69]
 
-7
+<sup>1</sup> Le bâtiment doit être reconstruit dans les deux ans dès le sinistre. Sur requête de l'assuré, l'Etablissement peut prolonger ce délai pour de justes motifs.
 
-1 Tout bâtiment soumis à l'assurance est taxé par une commission de taxe et aux frais de
+<sup>2</sup> …
 
-l'Etablissement.
+# Titre IX Réduction ou suppression de l'indemnité
 
-2 Toutefois, la taxe peut être convenue par une entente directe entre l'Etablissement et l'assuré lorsque
+###### Art. 58[^70]
 
-la taxation concerne des immeubles ou des biens dont la valeur peut être déterminée sur le vu de
-pièces justificatives suffisantes.
-3 Les opérations ordinaires de taxe aux frais de l'Etablissement ont lieu en principe une fois par
+<sup>1</sup> L'Etablissement peut réduire l'indemnité si le sinistre a été causé ou aggravé:
 
-trimestre.
+- a. par une contravention aux prescriptions de police relatives aux précautions contre l'incendie ou autres dommages couverts par la présente loi ou par l'inobservation de décisions prises à ce sujet par l'autorité compétente;
+- b. par la présence non déclarée de denrées, marchandises ou objets quelconques ayant augmenté les risques assurés, ou par l'exercice non déclaré d'une industrie ou profession plus dangereuse que celle mentionnée dans la police;
+- c. par une autre négligence ou imprudence de l'assuré.
 
-4 Le propriétaire peut demander en tout temps une taxation à ses frais.
-5 L'Etablissement peut de même procéder, en tout temps, à ses frais, à la revision d'une ou plusieurs
+<sup>2</sup> L'assuré est responsable de la négligence ou imprudence des personnes dont il répond d'après la loi civile, pour autant qu'il l'a rendue possible par sa propre négligence ou imprudence.
 
-taxes.
-6…
+<sup>3</sup> La réduction est proportionnée à la gravité de la faute; elle ne peut excéder la moitié de l'indemnité.
 
-Art. 20
-1 L'Etablissement peut transférer à l'assurance mobilière une construction légère, mais soumise à
+<sup>4</sup> L'exclusion de tout droit à une indemnité en vertu des articles 8a, 9a et 10 est réservée.
 
-l'enquête publique; l'assurance comme bâtiment subsiste dans ce cas jusqu'à la décision de transfert.
+###### Art. 59
 
-Art. 21
-1 Exceptionnellement, l'Etablissement peut exclure de l'assurance ou refuser d'assurer seul, ou encore
+<sup>1</sup> L'Etablissement peut priver de tout ou partie de l'indemnité:
 
-soumettre à des conditions d'assurance particulières un bâtiment présentant des risques
-extraordinaires en raison de sa situation ou de sa destination pour autant que ces risques sont créés
-ou sensiblement aggravés après l'entrée en vigueur de la présente loi.
-2 L'exclusion totale ou partielle permet au propriétaire du bâtiment de l'assurer ou de compléter
+- a. l'assuré qui exagère sciemment l'importance des dommages;
+- b. celui qui indique comme détruits des biens qu'il savait ne pas exister au moment du sinistre;
+- c. celui qui cache tout ou partie des objets sauvés;
+- d. celui qui emploie sciemment, comme justification, des moyens ou documents mensongers;
+- e. celui qui refuse sciemment de fournir les renseignements nécessaires pour établir le dommage;
+- f. celui qui, dans une intention frauduleuse, apporte aux objets détériorés des changements qui pourraient rendre plus difficiles ou impossibles la détermination des causes du sinistre et la constatation du dommage;
+- g. celui qui invoque une police établie après le début du sinistre.
 
-l'assurance auprès d'une compagnie concessionnée en Suisse; mais elle ne l'y oblige pas.
+###### Art. 60
 
-Art. 22
+<sup>1</sup> L'assuré perd tout droit à l'indemnité si le sinistre a été causé ou aggravé par un délit intentionnel dont il est l'auteur, l'instigateur ou le complice.
 
-7
+<sup>2</sup> Il peut être poursuivi pour le remboursement des indemnités et des frais que l'Etablissement doit ou qu'il a payés à des tiers. L'Etablissement est subrogé, jusqu'à due concurrence, aux droits des tiers.
 
-1 L'Etablissement assure en principe les bâtiments à la valeur à neuf.
-2 On entend par valeur à neuf d'un bien immobilier le coût, au moment de la taxation, d'un bâtiment
+<sup>3</sup> L'auteur, l'instigateur ou le complice d'un délit intentionnel qui a causé ou aggravé le sinistre, alors même qu'il est acquitté par le juge pénal pour irresponsabilité ou absence de discernement, ou pour toute autre cause légale de non-culpabilité, peut cependant, suivant les circonstances, être déchu de tout ou partie du droit à l'indemnité pour les dommages causés à son propre bâtiment ou mobilier et être tenu au remboursement de tout ou partie des indemnités et des frais payés à des tiers.
 
-semblable mais neuf, édifié sur le même emplacement.
+###### Art. 61
 
-Art. 22a
+<sup>1</sup> Les décisions prises par l'Etablissement en vertu du présent titre n'excluent pas, le cas échéant, des poursuites pénales.
 
-7
+# Titre X Paiement de l'indemnité et prescription
 
-1 L'Etablissement et l'assuré peuvent convenir d'assurer les biens immobiliers à la valeur actuelle.
-2 On entend par valeur actuelle d'un bien immobilier le coût, au moment de la taxation, d'un bâtiment
+###### Art. 62[^71]
 
-semblable édifié sur le même emplacement, compte tenu du degré de vétusté, de l'état d'entretien et de
-l'usure.
+<sup>1</sup> Toute indemnité due en vertu de la présente loi est échue trente jours après sa fixation définitive.
 
-7
+<sup>2</sup> L'obligation de paiement est différée aussi longtemps qu'une faute du preneur d'assurance ou de l'ayant droit empêche de fixer ou de payer l'indemnité.
 
-Modifié par la loi du 23.09.1980 entrée en vigueur le 01.01.1981
+<sup>3</sup> L'indemnité n'est notamment pas échue aussi longtemps:
 
-10
+- 1. que le preneur d'assurance ou l'ayant droit fait l'objet d'une enquête de police ou d'une instruction pénale en raison du sinistre et que la procédure n'est pas terminée;
+- 2. en matière immobilière, tant que les réparations ou la reconstruction ne sont pas terminées ou, si le bâtiment n'est pas reconstruit, tant que les ruines n'ont pas été déblayées.
 
-Art. 22b
+###### Art. 63
 
-7
+<sup>1</sup> L'Etablissement peut, sur demande de l'assuré, payer des acomptes avant la fixation définitive de l'indemnité.
 
-1 Lorsque les circonstances le justifient, notamment lorsqu'il paraît probable que le bâtiment ne sera
+###### Art. 64 …[^72]
 
-pas rétabli ou qu'il sera reconstruit avec une autre destination, l'Etablissement et l'assuré peuvent
-convenir d'assurer les biens immobiliers à une valeur inférieure à la valeur actuelle.
+###### Art. 65
 
-Art. 23
+<sup>1</sup> L'Etablissement garantit aux créanciers hypothécaires le montant de leurs créances non couvertes par les biens du débiteur. Cette garantie est consentie jusqu'à concurrence de l'indemnité due, sans tenir compte des motifs de réduction ou de suppression prévus au titre IX. Elle n'est pas due au créancier hypothécaire qui a causé le sinistre intentionnellement ou par faute grave.
 
-7
+<sup>2</sup> Si un bien mobilier fait l'objet d'un droit de gage ou d'une réserve de propriété notifiés à l'Etablissement, l'indemnité n'est payée qu'avec l'assentiment du créancier ou moyennant des garanties acceptées par ce dernier.
 
-1 Les bâtiments en construction ou en transformation sont taxés ou retaxés après l'achèvement des
+###### Art. 66
 
-travaux.
+<sup>1</sup> Les prétentions que l'ayant droit peut avoir contre des tiers en raison d'actes illicites passent à l'Etablissement, jusqu'à concurrence de l'indemnité payée.
 
-2 Cependant, l'Etablissement peut procéder à des taxations provisoires avant l'achèvement des travaux.
-3 En cas de sinistre avant la taxation, il est tenu compte de la valeur des travaux réalisés au moment du
+<sup>2</sup> L'ayant droit est responsable de tout acte qui compromettrait ce droit de l'Etablissement.
 
-sinistre.
+###### Art. 67
 
-Art. 24
+<sup>1</sup> Toute prétention à une indemnité se prescrit par deux ans dès la date du sinistre.
 
-7
+<sup>2</sup> Toutefois, dans les cas prévus à l'article 57, la prescription n'est acquise que deux ans après l'expiration du délai fixé par l'Etablissement.
 
-1 La taxe ne tient pas compte:
+<sup>3</sup> Au surplus, les règles du Code des obligations[^73] en matière de prescription sont applicables.
 
-1.
+# Titre XI Contestations
 
-de la valeur du sol sur lequel le bâtiment est construit;
+###### Art. 68[^74]
 
-2.
+<sup>1</sup> Sous réserve des dispositions spéciales de l'article 68a concernant la contribution mentionnée à l'article 42, alinéa 1, lettre b), l'assuré qui conteste une décision prise à son égard, indépendamment de tout sinistre, par l'Etablissement ou par une commission d'estimation, peut recourir contre cette décision, par acte motivé adressé à l'Etablissement, dans les dix jours dès sa notification par avis reproduisant le présent alinéa ; ce délai peut être prolongé par convention. Dans le cas de l'article 21, le même droit appartient aux créanciers hypothécaires.
 
-des travaux tels qu'aménagements du terrain, terrassements, fondations spéciales et autres frais
-similaires;
+<sup>2</sup> L'Etablissement peut aussi recourir contre toute décision prise indépendamment de tout sinistre par une commission de taxe dans les dix jours dès celui où cette décision lui a été communiquée.
 
-3.
+<sup>3</sup> Le recours de l'Etablissement doit être notifié à l'assuré.
 
-des avantages de la situation du bâtiment et des droits qui y sont attachés;
+<sup>4</sup> Le recours est instruit et jugé par un ou trois arbitres choisis d'entente entre les parties ou, à ce défaut, par le président du tribunal d'arrondissement de l'emplacement ordinaire des biens mentionnés dans la police.
 
-4.
+<sup>5</sup> Les arbitres instruisent librement le litige; ils peuvent entendre des experts. Ils statuent sur le fond et sur les frais; ils peuvent allouer des dépens.
 
-de la valeur historique du bâtiment.
+<sup>6</sup> Les décisions des arbitres peuvent être portées dans les dix jours devant le Tribunal cantonal, qui examine librement tous les moyens de recours, tant en réforme qu'en nullité, sur le fond et sur les frais et dépens. Cependant, l'indication de faits et de moyens de preuve nouveaux n'est pas admise en seconde instance.
 
-Art. 25
-1 La somme assurée varie selon l'indice du coût de la construction.
-2 Elle est égale, chaque année, à la taxe divisée par l'indice de l'année de la taxation et multipliée par
+<sup>7</sup> La procédure de recours fixée au présent article a effet suspensif; elle est dispensée du timbre en première instance.
 
-l'indice de l'année courante.
+<sup>8</sup> Pour le surplus, les règles sur l'arbitrage du Code de procédure civile suisse[^75] sont applicables à titre de droit cantonal supplétif.
 
-3 Le Conseil d'Etat fixe l'indice au début de chaque année.
+###### Art. 68a[^76]
 
-Art. 26
+<sup>1</sup> Les décisions relatives à la contribution mentionnée à l'article 42, alinéa 1, lettre b) peuvent faire l'objet d'une réclamation écrite auprès de l'Etablissement dans les trente jours dès leur notification.
 
-7
+<sup>2</sup> L'Etablissement doit se prononcer dans un délai de trente jours suivant la réception de la réclamation. Les décisions sur réclamation sont rendues sans frais.
 
-1 L'assurance déploie ses effets:
+<sup>3</sup> Le recours au Tribunal cantonal contre les décisions sur réclamation s'exerce conformément à la loi sur la procédure administrative[^77] .
 
-7
+###### Art. 69
 
-1.
+<sup>1</sup> L'assuré qui conteste une décision prise à son égard par l'Etablissement ou par une commission de taxe à la suite d'un sinistre et portant sur le principe ou le montant de l'indemnité peut attaquer cette décision devant les tribunaux ordinaires et selon les règles de la procédure civile, sous réserve des dispositions ci-après. La même voie est ouverte à l'assuré qui entend provoquer une décision.
 
-dès réception des demandes d'assurance ou de taxation par l'Etablissement (art. 18);
+<sup>2</sup> Le demandeur peut ouvrir action, à son choix, devant le juge du siège de l'Etablissement ou celui du lieu du sinistre, s'il est survenu dans le canton.
 
-2.
+<sup>3</sup> Pour être recevable, l'action doit être ouverte dans les trente jours dès la notification, par avis reproduisant le présent article, de la décision attaquée. Ce délai peut être prolongé par convention. L'action ouverte pour provoquer une décision n'est soumise à aucun délai. Dans tous les cas, le délai de prescription de l'article 67 doit être respecté.
 
-en cas de révision de taxation (art. 19, al. 4 et 5), dès le jour de celle-ci.
+<sup>4</sup> L'assuré peut, à son choix, faire juger une partie ou l'ensemble de ses prétentions contre l'Etablissement. L'Etablissement peut à son tour, lorsqu'une action partielle est ouverte contre lui, requérir un jugement sur l'ensemble des prétentions de l'assuré. Cependant, les décisions et conventions antérieures demeurent toujours en force.
 
-Modifié par la loi du 23.09.1980 entrée en vigueur le 01.01.1981
+###### Art. 70
 
-11
+<sup>1</sup> En cas de contestation sur les conclusions de l'expertise mise en oeuvre conformément à l'article 51, les dispositions de l'article 69 sont applicables par analogie, chaque partie pouvant se porter demanderesse et requérir un jugement sur l'ensemble des questions encore litigieuses.
 
-Titre IV
+# Titre XII Contraventions
 
-Assurance mobilière
+###### Art. 71[^78]
 
-Art. 27
-1 Toute personne ayant en sa possession des biens mobiliers situés dans le canton est tenue de les
+<sup>1</sup> Celui qui assure ailleurs des biens qui sont ou doivent être assurés auprès de l'Etablissement (art. 15);
 
-assurer auprès de l'Etablissement.
+celui qui refuse sans droit d'établir une police d'assurance mobilière (art. 27);
 
-2 Cette obligation ne s'étend pas aux biens mobiliers introduits dans le canton et déjà assurés auprès
+celui qui omet intentionnellement de demander l'assurance d'un bâtiment ou la révision d'une police pour changement de valeur ou de risques, de propriétaire ou de domicile (art. 18, 38, 39);
 
-de compagnies concessionnées en Suisse, à condition que leur possesseur présente à l'Etablissement
-la police qui les concerne. Toutefois, ces biens doivent être assurés auprès de l'Etablissement à
-l'expiration de la police et au plus tard cinq ans après leur introduction dans le canton.
-3 Les municipalités et les agents de district veillent à ce que ces obligations soient exactement
+celui qui contrevient intentionnellement aux dispositions de l'article 48 concernant les obligations de l'ayant droit en cas de sinistre,
 
-remplies.
-
-Art. 28
-
-7, 8
-
-1 Pour les polices d'assurance relatives au mobilier de ménage, la somme assurée varie selon l'indice
-
-du coût des biens mobiliers.
-
-2 Elle est égale, chaque année, à la valeur d'assurance au jour de la conclusion de la police divisée par
-
-l'indice existant à ce moment-là et multipliée par l'indice de l'année courante.
-3 Le Conseil d'Etat fixe l'indice au début de chaque année.
-
-Art. 29
-1 Exceptionnellement, l'Etablissement peut exclure de l'assurance des biens mobiliers, ou refuser de les
-
-assurer seul, ou encore les soumettre à des conditions d'assurance particulières, lorsqu'il s'agit de
-quantités considérables de biens faciles à endommager ou d'installations présentant des risques
-extraordinaires.
-2 L'exclusion totale ou partielle permet au propriétaire d'assurer ces biens ou de compléter leur
-
-assurance auprès d'une compagnie concessionnée en Suisse; mais elle ne l'y oblige pas.
-
-Art. 30
-1 Les biens transportés temporairement hors du canton pour les besoins d'un travail, d'un voyage ou
-
-d'un séjour de vacances restent assurés, sans surprime, jusqu'à concurrence d'une somme de vingt
-mille francs par police et pendant soixante jours au plus.
-
-2 Sur demande préalable de l'assuré, l'Etablissement peut admettre, à des conditions spéciales, que les
-
-biens transportés temporairement hors du canton restent au bénéfice de l'assurance pour une plus
-longue durée ou pour une valeur supérieure.
-3 Les effets transportés hors du canton pour les besoins d'un service militaire restent également
-
-assurés, sans surprime, pendant la durée de ce service.
-
-7
-8
-
-Modifié par la loi du 23.09.1980 entrée en vigueur le 01.01.1981
-Modifié par la loi du 26.09.1989 entrée en vigueur le 01.01.1990
-
-12
-
-4 Les véhicules à moteur sont couverts par l'assurance tant au garage, quel qu'il soit, qu'en dehors du
-
-garage, à l'arrêt ou en marche, dans toute l'Europe et dans l'Afrique du Nord (Tunisie, Algérie et Maroc).
-
-Art. 30a
-
-7
-
-1 Pour les biens mobiliers transportés définitivement hors du canton, mais qui restent dans les limites
-
-du territoire suisse, y compris le Liechtenstein, l'assurance est maintenue jusqu'à la fin de l'année civile.
-
-Art. 31
-1 La police mobilière est établie par l'assuré. Elle indique les biens assurés, leur valeur et le bâtiment où
-
-ils se trouvent.
-
-Art. 32
-1 Lorsqu'un possesseur de biens mobiliers refuse de les assurer, l'Etablissement fait établir d'office la
-
-ou les polices, aux frais de l'assuré, sans préjudice de la pénalité prévue à l'article 71.
-
-Art. 33
-
-7
-
-1 L'Etablissement assure en principe les biens mobiliers à la valeur à neuf.
-2 On entend par valeur à neuf d'un bien mobilier la somme qui devrait être dépensée au moment du
-
-dépôt de la police pour acquérir un objet semblable mais neuf, de mêmes nature et qualité.
-
-Art. 33a
-
-7
-
-1 L'Etablissement et l'assuré peuvent convenir d'assurer les biens mobiliers à la valeur actuelle.
-2 On entend par valeur actuelle d'un bien mobilier la somme qui devrait être dépensée au moment du
-
-dépôt de la police, pour acquérir un objet semblable de mêmes nature et qualité, compte tenu de la
-dépréciation pour usage, vétusté ou toute autre cause.
-
-Art. 33b
-
-7
-
-1 L'Etablissement et l'assuré peuvent convenir d'assurer des biens mobiliers dont l'état, la quantité ou la
-
-valeur sont sujets à de fréquentes fluctuations, à une valeur d'assurance différente de la valeur des
-biens existants au moment du dépôt de la police.
-
-Art. 33c
-
-7
-
-1 L'assurance des récoltes s'étend aux céréales sur pied arrivées à maturité, ainsi qu'aux céréales et
-
-fourrages fauchés, même non rentrés.
-
-Art. 34
-1 Si les valeurs ou les quantités indiquées dans la police paraissent trop élevées ou trop faibles,
-
-l'Etablissement peut les faire modifier.
-
-7
-
-Modifié par la loi du 23.09.1980 entrée en vigueur le 01.01.1981
-
-13
-
-Art. 35
-1 L'assurance déploie ses effets dès le dépôt de la police auprès de l'Etablissement. En cas d'envoi par
-
-la poste, le sceau postal fait foi.
-
-Art. 35a
-
-7
-
-1 L'Etablissement peut contracter des polices temporaires et accorder des couvertures provisoires qui
-
-cessent de déployer leurs effets à l'échéance d'un délai expressément fixé.
-
-Art. 36
-1 Le chef de famille est tenu de veiller à ce que tous les biens mobiliers se trouvant à son domicile
-
-soient assurés, quel qu'en soit le propriétaire.
-
-2 La même obligation incombe à tout tiers (chef d'entreprise, hôtelier, maître de pension, garagiste,
-
-artisan, etc.) pour les biens se trouvant dans ses locaux professionnels.
-
-3 Le présent article ne modifie pas la responsabilité incombant selon la loi civile au chef de famille et au
-
-tiers envers le propriétaire des biens.
-
-Art. 37
-1 Lorsqu'un bien mobilier est assuré à la fois par son propriétaire et par un tiers (chef d'entreprise,
-
-hôtelier, maître de pension, garagiste, artisan, etc.) les droits découlant de la police contractée par le
-propriétaire l'emportent, sauf convention contraire entre le propriétaire et le tiers.
-
-Art. 38
-
-7
-
-1 Lorsque l'ensemble des biens mobiliers faisant l'objet d'une police change de possesseur, le bénéfice
-
-de l'assurance passe de plein droit au nouveau possesseur. L'Etablissement doit cependant être avisé
-du changement dans les deux mois dès le transfert s'agissant d'un transfert entre vifs et dans l'année
-dès le décès s'agissant d'un transfert pour cause de mort, sous peine de réduction de l'indemnité
-relative à ces biens de 10 % au plus.
-2 Lorsque les biens mobiliers isolés changent de possesseur, les effets de l'assurance cessent, sauf
-
-convention contraire avec l'Etablissement.
-
-Art. 39
-1 Lorsque l'ensemble des biens mobiliers faisant l'objet d'une police est déplacé dans le canton, le
-
-titulaire de la police est tenu de notifier ce déplacement à l'Etablissement dans les deux mois, sous
-peine de subir en cas de sinistre, sur l'indemnité relative aux biens déplacés, une réduction de 10 % au
-plus.
-
-7
-
-Modifié par la loi du 23.09.1980 entrée en vigueur le 01.01.1981
-
-14
-
-Art. 40
-
-14
-
-1 En cas de faillite de l'assuré, la masse lui succède de plein droit comme titulaire de la police, mais elle
-
-est tenue de payer immédiatement la prime et la contribution de l'année courante, au sens de
-l'article 42, alinéa 1, si celles-ci n'ont pas déjà été acquittées, ainsi que celles des années subséquentes
-tant que la faillite n'est pas liquidée.
-2 Si, parmi les objets assurés, se trouvent des biens insaisissables (loi fédérale sur la poursuite pour
-
-dettes et la faillite, art. 92 [G] ), le bénéfice de l'assurance reste acquis pour ces objets au débiteur et à
-sa famille.
-[G] Loi fédérale du 11.04.1889 sur la poursuite pour dettes et la faillite, RS 281.1
-
-Art. 41
-
-14
-
-1 La destruction totale du mobilier assuré entraîne l'annulation de la police.
-2 Si le sinistre ne détruit qu'une partie des objets assurés, la police demeure en vigueur jusqu'à la fin de
-
-l'année pour le reste de la somme assurée. Dans tous les cas, la prime et la contribution entières, au
-sens de l'article 42, alinéa 1, sont dues pour l'année dans laquelle le sinistre a eu lieu.
-
-Titre V
-Art. 42
-
-Fixation et perception des primes
-14
-
-1 Le Conseil d'Etat fixe et l'Etablissement perçoit chaque année :
-
-a.
-
-une prime ;
-
-b.
-
-une contribution aux frais de prévention et de défense contre l'incendie et les éléments naturels (ciaprès : la contribution).
-
-1bis La prime et la contribution sont proportionnelles à la valeur et aux risques des biens assurés.
-2 Dans chaque police, les biens soumis à une prime de même taux forment une catégorie.
-3 Pour les bâtiments en construction, la prime et la contribution sont dues dès le début des travaux.
-
-Art. 43
-
-9
-
-1 L'Etablissement peut percevoir une prime complémentaire sur tous les bâtiments et mobiliers assurés
-
-dans une commune tant que les moyens de défense contre l'incendie et autres dommages sont
-reconnus insuffisants.
-2…
-
-14
-9
-
-Modifié par la loi du 23.08.2011 entrée en vigueur le 01.12.2011
-Modifié par la loi du 18.12.1989 entrée en vigueur le 01.07.1991
-
-15
-
-Art. 44
-
-1, 7, 14
-
-1 La prime et la contribution échoient le jour de l'entrée en vigueur de l'assurance, puis le 1er janvier de
-
-chaque année.
-
-2 L'Etablissement fixe le mode et la date de perception des primes et des contributions ; il peut
-
-ordonner le paiement d'un intérêt de retard dès la date de perception.
-
-3 L'Etablissement peut percevoir des primes et des contributions mensuelles ou trimestrielles lorsque
-
-les circonstances justifient un changement de police en cours d'année.
-
-Art. 45
-1 Lorsque le titulaire d'une police habite hors du canton et ne paie pas la prime, les effets de l'assurance
-
-sont suspendus à l'expiration du délai de quatorze jours dès l'envoi de la sommation de payer. La
-sommation doit rappeler les conséquences du retard.
-2 L'assurance reprend ses effets à partir du moment où la prime arriérée a été acquittée avec les
-
-intérêts et les frais.
-
-Art. 46
-
-14
-
-1 En cas de changement de propriétaire ou de titulaire de la police, le précédent assuré et le nouveau
-
-sont solidairement responsables envers l'Etablissement du paiement de la prime et de la contribution
-de l'année d'assurance en cours.
-2 Dans l'assurance pour compte d'autrui, l'Etablissement peut réclamer le paiement de la prime et de la
-
-contribution à l'assuré ou à celui qui revendique la propriété du mobilier, lorsque le titulaire de la police
-est devenu insolvable.
-
-Art. 47
-
-4, 7, 13, 14
-
-1 La prime et la contribution font l'objet d'une seule facture. La facture a force exécutoire au sens de
-
-l'article 80 de la loi fédérale sur la poursuite pour dettes et la faillite [G] .
-
-2 Pour le recouvrement des primes d'assurance immobilière et des contributions y relatives,
-
-l'Etablissement est au bénéfice d'une hypothèque légale privilégiée, conformément au code de droit
-privé judiciaire vaudois [H] .
-3 L'hypothèque d'un montant supérieur à mille francs est inscrite au Registre foncier sur la réquisition
-
-de l'Etablissement indiquant le nom du débiteur, l'immeuble grevé et la durée de la garantie. La
-réquisition est accompagnée d'une copie du bordereau certifiée conforme à l'original.
-
-4 Le droit de l'Etablissement à la perception d'une prime ou d'une contribution se prescrit par cinq ans
-
-dès la date de son exigibilité ; le droit d'un assuré à la restitution d'une prime ou d'une contribution
-payée en trop se prescrit par cinq ans dès le paiement.
-
-Modifié par la loi du 08.09.1954 entrée en vigueur le 28.09.1954
-Modifié par la loi du 23.09.1980 entrée en vigueur le 01.01.1981
-14 Modifié par la loi du 23.08.2011 entrée en vigueur le 01.12.2011
-4
-Modifié par la loi du 27.02.1963 entrée en vigueur le 01.04.1963
-13 Modifié par la loi du 16.12.2009 entrée en vigueur le 01.01.2011
-1
-7
-
-16
-
-[G] Loi fédérale du 11.04.1889 sur la poursuite pour dettes et la faillite, RS 281.1
-[H] Code de droit privé judiciaire vaudois du 12.01.2010 (BLV 211.02)
-
-Titre VI
-
-Déclaration et constatation du dommage
-
-Art. 48
-1 Le preneur d'assurance ou l'ayant droit qui demande la réparation d'un dommage est tenu :
-
-1.
-
-d'aviser l'Etablissement dès qu'il a connaissance du sinistre ;
-
-2.
-
-de donner à l'Etablissement tous renseignements demandés sur la cause, l'importance et les
-circonstances du sinistre et de lui permettre de faire toutes enquêtes utiles à cet effet ;
-
-3.
-
-de fournir toutes pièces nécessaires motivant son droit à l'indemnité ;
-
-4.
-
-de faire tout ce qui est possible, pendant et après le sinistre, pour conserver et sauver les choses
-assurées et restreindre le dommage et de se conformer aux ordres donnés par l'Etablissement à cet
-effet ;
-
-5.
-
-de s'abstenir d'apporter aux choses endommagées des changements qui pourraient rendre difficile
-ou impossible la détermination de la cause du sinistre ou de l'importance du dommage, à moins que
-le changement ne soit apporté pour diminuer le dommage ou dans l'intérêt public.
-
-2 L'Etablissement ne répond pas de l'aggravation du dommage provenant de l'inobservation du présent
-
-article. Les dispositions des titres IX et XII sont en outre réservées.
-
-Art. 49
-1 L'Etablissement a le droit de prendre connaissance des enquêtes pénales ou administratives
-
-instruites ensuite de sinistres. Il doit toutefois respecter le secret de l'enquête à l'égard des faits sans
-pertinence pour l'application de la présente loi.
-
-Titre VII
-
-évaluation du dommage
-
-Art. 50
-1 L'ayant droit de même que l'Etablissement peuvent exiger que le dommage soit immédiatement
-
-évalué.
-
-2 L'ayant droit doit prouver l'importance du dommage. La somme assurée ne constitue une preuve ni de
-
-l'existence ni de la valeur des choses assurées au moment du sinistre.
-
-3 L'Etablissement n'est pas tenu de reprendre les choses sauvées ou endommagées.
-4 Le dommage est évalué soit par les parties elles-mêmes, soit par la commission de taxe prévue à
-
-l'article 4, soit selon la procédure fixée à l'article 51. Chaque partie peut demander l'application de cette
-procédure.
-17
-
-5 Dans l'assurance pour compte d'autrui, la fixation du dommage a lieu exclusivement entre le preneur
-
-d'assurance et l'Etablissement.
-
-Art. 51
-
-7
-
-1 La procédure prévue à l'article 50, alinéa 4, est soumise aux règles suivantes :
-
-1.
-
-Chaque partie désigne un expert ; ces deux experts désignent un troisième expert qui préside. Le
-président du tribunal d'arrondissement du lieu du sinistre nomme l'expert que la partie néglige de
-désigner, ainsi que l'expert-président à défaut d'accord des experts ; le cas échéant, il statue sur les
-demandes de récusation et pourvoit au remplacement des experts récusés.
-
-2.
-
-Les experts déterminent librement l'importance du dommage en répondant aux questions qui leur
-sont posées sur la valeur, avant et après le sinistre, des biens assurés, endommagés et sauvés, ainsi
-que sur le préjudice couvert par les articles 11a, 11b, 12 et 13. Sauf convention contraire, ils ne sont
-pas liés par les dispositions des titres VIII et IX.
-
-3.
-
-Chacun des experts désignés par les parties formule ses conclusions ; si elles divergent, l'expertprésident décide dans les limites de ces conclusions.
-
-4.
-
-Les conclusions des experts ou, si elles divergent, celles de l'expert-président fixent définitivement le
-montant du dommage, à moins qu'une partie n'établisse selon la procédure de l'article 70 qu'elles
-s'écartent manifestement ou sensiblement de l'état de fait.
-
-5.
-
-Chaque partie supporte les frais de son expert et la moitié de ceux de l'expert-président.
-
-Titre VIII
-
-Fixation de l'indemnité
-
-Art. 52
-1 L'Etablissement et l'ayant droit fixent d'un commun accord le montant de l'indemnité, en tenant
-
-compte de l'évaluation du dommage et des règles du présent titre.
-
-2 A défaut d'accord, l'Etablissement statue, sous réserve de recours. Les dispositions du titre IX sont
-
-réservées.
-
-Art. 53
-
-7
-
-1 L'indemnité est calculée sur la base de la valeur de remplacement des choses assurées au moment
-
-du sinistre, sous déduction de la valeur d'utilisation que pourraient représenter les restes.
-2…
-3…
-
-Art. 53a
-
-7
-
-1 En cas d'assurance à la valeur à neuf, la valeur de remplacement est égale à la valeur locale de
-
-construction si le bâtiment est réparé ou reconstruit au sens de l'article 53b.
-
-7
-
-Modifié par la loi du 23.09.1980 entrée en vigueur le 01.01.1981
-
-18
-
-2 En cas d'assurance à la valeur actuelle, la valeur de remplacement est égale, lorsque le bâtiment est
-
-réparé ou reconstruit au sens de l'article 53b, à la valeur locale de construction, déduction faite de la
-diminution de cette valeur depuis la construction.
-
-3 Si le bâtiment n'est pas réparé ou reconstruit, la valeur de remplacement ne peut dépasser la valeur
-
-vénale.
-
-Art. 53b
-
-7
-
-1 On entend par reconstruction, le rétablissement du bâtiment par l'assuré au même endroit ou dans un
-
-voisinage immédiat, avec la même destination et dans des dimensions semblables.
-
-2 Cependant, l'Etablissement peut admettre des dérogations si la reconstruction du bâtiment au sens
-
-de l'alinéa premier est empêchée par des motifs d'intérêt public ou inopportune pour des exigences
-fondées de rationalisation. Il peut réduire l'indemnité de reconstruction en tenant compte de l'ensemble
-des circonstances, mais au plus jusqu'à la valeur vénale.
-
-Art. 53c
-
-7
-
-1 Lorsque le bâtiment était, à la survenance du sinistre, destiné à la démolition, l'indemnité est limitée à
-
-la valeur de démolition. Cette valeur est égale à la valeur de récupération des matériaux diminuée des
-frais de démolition.
-2 Dans certains cas et si le bâtiment était encore utilisé au moment du sinistre, il doit être également
-
-tenu compte de façon équitable du préjudice effectif subi par suite de l'impossibilité d'occuper les
-locaux sinistrés.
-
-3 Un bâtiment est réputé destiné à la démolition lorsque le propriétaire a requis un permis de démolir ou
-
-lorsque d'autres circonstances permettent d'établir qu'il était objectivement voué à la démolition.
-
-Art. 54
-
-7
-
-1 En cas d'assurance à la valeur à neuf, la valeur de remplacement des biens mobiliers est égale au prix
-
-qu'exigerait l'acquisition de choses semblables.
-
-2 Si les objets sinistrés ne sont pas réparés ou remplacés, la valeur de remplacement ne peut dépasser
-
-la valeur actuelle.
-
-3 En cas d'assurance à la valeur actuelle, la valeur de remplacement est égale au prix qu'exigerait
-
-l'acquisition de choses semblables, déduction faite de la dépréciation pour usure, vétusté ou toute
-autre cause.
-4 La valeur de remplacement des marchandises et des produits naturels est égale à leur prix de revient.
-
-Art. 55
-
-7
-
-1 L'indemnité totale ne peut en aucun cas dépasser la somme assurée totale.
-2 Si la somme assurée est inférieure à la valeur de remplacement (sous-assurance), le dommage n'est
-
-indemnisé que dans la proportion qui existe entre la somme assurée et la valeur de remplacement.
-
-7
-
-Modifié par la loi du 23.09.1980 entrée en vigueur le 01.01.1981
-
-19
-
-3 En principe, la compensation entre rubriques est possible, toutefois en matière mobilière, elle n'est
-
-admise qu'en faveur de rubriques assurées à un taux inférieur.
-
-4 Dans l'assurance au premier risque, le dommage est indemnisé jusqu'à concurrence de la somme
-
-assurée, sans égard à une sous-assurance éventuelle.
-
-Art. 56
-1 Lorsqu'un sinistre enlève à un bâtiment plus des trois quarts de sa valeur et que les restes sont
-
-rendus totalement ou partiellement inutilisables en vertu de dispositions légales ou réglementaires de
-droit public en vigueur lors du sinistre, l'indemnité ordinaire est augmentée de la valeur nette des restes
-ainsi rendus inutilisables.
-2 Le complément d'indemnité est alors dû pour une moitié par l'Etablissement, l'autre moitié étant due:
-
-a.
-
-par l'Etat, s'il s'agit d'un bâtiment détruit en bordure d'une route cantonale, en dehors de la
-«traversée» d'une localité;
-
-b.
-
-par la commune, dans les autres cas.
-
-Art. 57
-
-7
-
-1 Le bâtiment doit être reconstruit dans les deux ans dès le sinistre. Sur requête de l'assuré,
-
-l'Etablissement peut prolonger ce délai pour de justes motifs.
-2…
-
-Titre IX
-Art. 58
-
-Réduction ou suppression de l'indemnité
-7
-
-1 L'Etablissement peut réduire l'indemnité si le sinistre a été causé ou aggravé:
-
-a.
-
-par une contravention aux prescriptions de police relatives aux précautions contre l'incendie ou
-autres dommages couverts par la présente loi ou par l'inobservation de décisions prises à ce sujet
-par l'autorité compétente;
-
-b.
-
-par la présence non déclarée de denrées, marchandises ou objets quelconques ayant augmenté les
-risques assurés, ou par l'exercice non déclaré d'une industrie ou profession plus dangereuse que
-celle mentionnée dans la police;
-
-c.
-
-par une autre négligence ou imprudence de l'assuré.
-
-2 L'assuré est responsable de la négligence ou imprudence des personnes dont il répond d'après la loi
-
-civile, pour autant qu'il l'a rendue possible par sa propre négligence ou imprudence.
-
-3 La réduction est proportionnée à la gravité de la faute; elle ne peut excéder la moitié de l'indemnité.
-4 L'exclusion de tout droit à une indemnité en vertu des articles 8a, 9a et 10 est réservée.
-
-7
-
-Modifié par la loi du 23.09.1980 entrée en vigueur le 01.01.1981
-
-20
-
-Art. 59
-1 L'Etablissement peut priver de tout ou partie de l'indemnité:
-
-a.
-
-l'assuré qui exagère sciemment l'importance des dommages;
-
-b.
-
-celui qui indique comme détruits des biens qu'il savait ne pas exister au moment du sinistre;
-
-c.
-
-celui qui cache tout ou partie des objets sauvés;
-
-d.
-
-celui qui emploie sciemment, comme justification, des moyens ou documents mensongers;
-
-e.
-
-celui qui refuse sciemment de fournir les renseignements nécessaires pour établir le dommage;
-
-f.
-
-celui qui, dans une intention frauduleuse, apporte aux objets détériorés des changements qui
-pourraient rendre plus difficiles ou impossibles la détermination des causes du sinistre et la
-constatation du dommage;
-
-g.
-
-celui qui invoque une police établie après le début du sinistre.
-
-Art. 60
-1 L'assuré perd tout droit à l'indemnité si le sinistre a été causé ou aggravé par un délit intentionnel
-
-dont il est l'auteur, l'instigateur ou le complice.
-
-2 Il peut être poursuivi pour le remboursement des indemnités et des frais que l'Etablissement doit ou
-
-qu'il a payés à des tiers. L'Etablissement est subrogé, jusqu'à due concurrence, aux droits des tiers.
-
-3 L'auteur, l'instigateur ou le complice d'un délit intentionnel qui a causé ou aggravé le sinistre, alors
-
-même qu'il est acquitté par le juge pénal pour irresponsabilité ou absence de discernement, ou pour
-toute autre cause légale de non-culpabilité, peut cependant, suivant les circonstances, être déchu de
-tout ou partie du droit à l'indemnité pour les dommages causés à son propre bâtiment ou mobilier et
-être tenu au remboursement de tout ou partie des indemnités et des frais payés à des tiers.
-
-Art. 61
-1 Les décisions prises par l'Etablissement en vertu du présent titre n'excluent pas, le cas échéant, des
-
-poursuites pénales.
-
-Titre X
-Art. 62
-
-Paiement de l'indemnité et prescription
-7
-
-1 Toute indemnité due en vertu de la présente loi est échue trente jours après sa fixation définitive.
-2 L'obligation de paiement est différée aussi longtemps qu'une faute du preneur d'assurance ou de
-
-l'ayant droit empêche de fixer ou de payer l'indemnité.
-
-3 L'indemnité n'est notamment pas échue aussi longtemps:
-
-7
-
-Modifié par la loi du 23.09.1980 entrée en vigueur le 01.01.1981
-
-21
-
-1.
-
-que le preneur d'assurance ou l'ayant droit fait l'objet d'une enquête de police ou d'une instruction
-pénale en raison du sinistre et que la procédure n'est pas terminée;
-
-2.
-
-en matière immobilière, tant que les réparations ou la reconstruction ne sont pas terminées ou, si le
-bâtiment n'est pas reconstruit, tant que les ruines n'ont pas été déblayées.
-
-Art. 63
-1 L'Etablissement peut, sur demande de l'assuré, payer des acomptes avant la fixation définitive de
-
-l'indemnité.
-
-Art. 64
-
-…7
-
-Art. 65
-1 L'Etablissement garantit aux créanciers hypothécaires le montant de leurs créances non couvertes
-
-par les biens du débiteur. Cette garantie est consentie jusqu'à concurrence de l'indemnité due, sans
-tenir compte des motifs de réduction ou de suppression prévus au titre IX. Elle n'est pas due au
-créancier hypothécaire qui a causé le sinistre intentionnellement ou par faute grave.
-2 Si un bien mobilier fait l'objet d'un droit de gage ou d'une réserve de propriété notifiés à
-
-l'Etablissement, l'indemnité n'est payée qu'avec l'assentiment du créancier ou moyennant des garanties
-acceptées par ce dernier.
-
-Art. 66
-1 Les prétentions que l'ayant droit peut avoir contre des tiers en raison d'actes illicites passent à
-
-l'Etablissement, jusqu'à concurrence de l'indemnité payée.
-
-2 L'ayant droit est responsable de tout acte qui compromettrait ce droit de l'Etablissement.
-
-Art. 67
-1 Toute prétention à une indemnité se prescrit par deux ans dès la date du sinistre.
-2 Toutefois, dans les cas prévus à l'article 57, la prescription n'est acquise que deux ans après
-
-l'expiration du délai fixé par l'Etablissement.
-
-3 Au surplus, les règles du Code des obligations [I] en matière de prescription sont applicables.
-
-[I] Code des obligations du 30 mars 1911, RS 220
-
-7
-
-Modifié par la loi du 23.09.1980 entrée en vigueur le 01.01.1981
-
-22
-
-Titre XI
-Art. 68
-
-Contestations
-13, 14
-
-1 Sous réserve des dispositions spéciales de l'article 68a concernant la contribution mentionnée à
-
-l'article 42, alinéa 1, lettre b), l'assuré qui conteste une décision prise à son égard, indépendamment de
-tout sinistre, par l'Etablissement ou par une commission d'estimation, peut recourir contre cette
-décision, par acte motivé adressé à l'Etablissement, dans les dix jours dès sa notification par avis
-reproduisant le présent alinéa ; ce délai peut être prolongé par convention. Dans le cas de l'article 21, le
-même droit appartient aux créanciers hypothécaires.
-2 L'Etablissement peut aussi recourir contre toute décision prise indépendamment de tout sinistre par
-
-une commission de taxe dans les dix jours dès celui où cette décision lui a été communiquée.
-3 Le recours de l'Etablissement doit être notifié à l'assuré.
-
-4 Le recours est instruit et jugé par un ou trois arbitres choisis d'entente entre les parties ou, à ce
-
-défaut, par le président du tribunal d'arrondissement de l'emplacement ordinaire des biens mentionnés
-dans la police.
-5 Les arbitres instruisent librement le litige; ils peuvent entendre des experts. Ils statuent sur le fond et
-
-sur les frais; ils peuvent allouer des dépens.
-
-6 Les décisions des arbitres peuvent être portées dans les dix jours devant le Tribunal cantonal, qui
-
-examine librement tous les moyens de recours, tant en réforme qu'en nullité, sur le fond et sur les frais
-et dépens. Cependant, l'indication de faits et de moyens de preuve nouveaux n'est pas admise en
-seconde instance.
-7 La procédure de recours fixée au présent article a effet suspensif; elle est dispensée du timbre en
-
-première instance.
-
-8 Pour le surplus, les règles sur l'arbitrage du Code de procédure civile suisse [J] sont applicables à titre
-
-de droit cantonal supplétif.
-
-[J] Code de procédure civile suisse du 19.12.2008 (RS 272)
-
-Art. 68a
-
-14
-
-1 Les décisions relatives à la contribution mentionnée à l'article 42, alinéa 1, lettre b) peuvent faire
-
-l'objet d'une réclamation écrite auprès de l'Etablissement dans les trente jours dès leur notification.
-2 L'Etablissement doit se prononcer dans un délai de trente jours suivant la réception de la réclamation.
-
-Les décisions sur réclamation sont rendues sans frais.
-
-3 Le recours au Tribunal cantonal contre les décisions sur réclamation s'exerce conformément à la loi
-
-sur la procédure administrative [K] .
-
-[K] Loi du 28.10.2008 sur la procédure administrative ( BLV 173.36)
-
-13
-14
-
-Modifié par la loi du 16.12.2009 entrée en vigueur le 01.01.2011
-Modifié par la loi du 23.08.2011 entrée en vigueur le 01.12.2011
-
-23
-
-Art. 69
-1 L'assuré qui conteste une décision prise à son égard par l'Etablissement ou par une commission de
-
-taxe à la suite d'un sinistre et portant sur le principe ou le montant de l'indemnité peut attaquer cette
-décision devant les tribunaux ordinaires et selon les règles de la procédure civile, sous réserve des
-dispositions ci-après. La même voie est ouverte à l'assuré qui entend provoquer une décision.
-
-2 Le demandeur peut ouvrir action, à son choix, devant le juge du siège de l'Etablissement ou celui du
-
-lieu du sinistre, s'il est survenu dans le canton.
-
-3 Pour être recevable, l'action doit être ouverte dans les trente jours dès la notification, par avis
-
-reproduisant le présent article, de la décision attaquée. Ce délai peut être prolongé par convention.
-L'action ouverte pour provoquer une décision n'est soumise à aucun délai. Dans tous les cas, le délai de
-prescription de l'article 67 doit être respecté.
-4 L'assuré peut, à son choix, faire juger une partie ou l'ensemble de ses prétentions contre
-
-l'Etablissement. L'Etablissement peut à son tour, lorsqu'une action partielle est ouverte contre lui,
-requérir un jugement sur l'ensemble des prétentions de l'assuré. Cependant, les décisions et
-conventions antérieures demeurent toujours en force.
-
-Art. 70
-1 En cas de contestation sur les conclusions de l'expertise mise en oeuvre conformément à l'article 51,
-
-les dispositions de l'article 69 sont applicables par analogie, chaque partie pouvant se porter
-demanderesse et requérir un jugement sur l'ensemble des questions encore litigieuses.
-
-Titre XII
-Art. 71
-
-Contraventions
-7
-
-1
-
-1. Celui qui assure ailleurs des biens qui sont ou doivent être assurés auprès de l'Etablissement
-(art. 15);
-2. celui qui refuse sans droit d'établir une police d'assurance mobilière (art. 27);
-3. celui qui omet intentionnellement de demander l'assurance d'un bâtiment ou la révision d'une
-police pour changement de valeur ou de risques, de propriétaire ou de domicile (art. 18, 38, 39);
-4. celui qui contrevient intentionnellement aux dispositions de l'article 48 concernant les
-obligations de l'ayant droit en cas de sinistre,
 est passible d'une amende de 50 à 5'000 francs.
-2 Le maximum est doublé en cas de récidive et triplé en cas d'ultérieure récidive.
-3 L'amende est prononcée par le préfet, qui procède conformément à la loi sur les contraventions [L] .
 
-7
+<sup>2</sup> Le maximum est doublé en cas de récidive et triplé en cas d'ultérieure récidive.
 
-Modifié par la loi du 23.09.1980 entrée en vigueur le 01.01.1981
+<sup>3</sup> L'amende est prononcée par le préfet, qui procède conformément à la loi sur les contraventions[^79] .
 
-24
+# Titre XIII Rôle en matière de sécurité, participation financière et récompenses
 
-[L] Loi du 19.05.2009 sur les contraventions (BLV 312.11)
+###### Art. 72[^80]
 
-Titre XIII
+<sup>1</sup> Sous réserve de dispositions contraires, l'Etablissement est chargé de l'application des lois et règlements en matière de prévention des incendies[^81] et des dangers résultant des éléments naturels, ainsi qu'en matière de défense contre l'incendie et de secours.
 
-Art. 72
+###### Art. 73 …[^82]
 
-Rôle en matière de sécurité, participation financière et
-récompenses
-10
+###### Art. 73a[^83]
 
-1 Sous réserve de dispositions contraires, l'Etablissement est chargé de l'application des lois et
+<sup>1</sup> L'Etablissement participe aux frais de prévention des incendies et à ceux du service de défense contre l'incendie et de secours (SDIS) par la mise à disposition des communes d'équipements, de matériel et de véhicules, par l'allocation de subventions et par d'autres prestations prévues par les articles 73d et 73e de la présente loi. Le montant annuel total de cette participation ne peut pas dépasser le 35 % des primes encaissées l'année précédente.
 
-règlements en matière de prévention des incendies [M] et des dangers résultant des éléments naturels,
-ainsi qu'en matière de défense contre l'incendie et de secours.
-[M] Loi du 19.06.1970 sur la prévention des incendies et les dangers résultant des éléments
+###### Art. 73b[^84]
 
-naturels (BLV 963.11)
+<sup>1</sup> Par mise à disposition, il faut entendre l'acquisition par l'Etablissement des équipements, matériel et véhicules indispensables au fonctionnement rationnel et efficace du SDIS et leur attribution aux communes ou groupements de communes.
 
-Art. 73
+<sup>2</sup> A l'exception de l'équipement personnel, les objets mis à disposition restent la propriété de l'Etablissement.
 
-… 7, 15
+###### Art. 73c[^85]
 
-Art. 73a
+<sup>1</sup> Les subventions portent sur:
 
-10
+- a. le renforcement de la résistance au feu de parties de constructions,
+- b. l'installation de dispositifs d'extinction, de détection et d'alarme en cas d'incendie,
+- c. l'installation de dispositifs de protection contre la foudre,
+- d. la création, l'extension ou l'entretien par des collectivités publiques de réseaux d'eau d'extinction,
+- e. les frais relatifs au fonctionnement des corps de sapeurs-pompiers,
+- f. les frais d'intervention des corps de sapeurs-pompiers suite à des sinistres touchant des biens assurés auprès de l'Etablissement,
+- g. les frais d'entretien de certains équipements, matériel et véhicules du SDIS,
+- h. l'acquisition ou le renouvellement par des entreprises ou établissements présentant des risques particuliers de certains équipements, matériel et véhicules destinés à la lutte contre le feu.
 
-1 L'Etablissement participe aux frais de prévention des incendies et à ceux du service de défense contre
+<sup>2</sup> Pour les subventions mentionnées sous lettre d) ci-dessus, il est tenu compte de la capacité financière des communes telle qu'établie par la classification prévue par la loi sur les communes[^86] .
 
-l'incendie et de secours (SDIS) par la mise à disposition des communes d'équipements, de matériel et
-de véhicules, par l'allocation de subventions et par d'autres prestations prévues par les articles 73d et
-73e de la présente loi. Le montant annuel total de cette participation ne peut pas dépasser le 35 % des
-primes encaissées l'année précédente.
+<sup>3</sup> Toute subvention est subordonnée à l'existence d'un besoin nécessaire au fonctionnement rationnel et efficace du SDIS et doit faire l'objet d'une demande préalable à l'Etablissement.
 
-Art. 73b
+<sup>4</sup> Les modalités relatives aux taux, aux conditions et à la procédure d'octroi et de paiement des subventions, ainsi qu'au contrôle de leur utilisation sont fixées par voie réglementaire.
 
-10
+###### Art. 73d[^87]
 
-1 Par mise à disposition, il faut entendre l'acquisition par l'Etablissement des équipements, matériel et
+<sup>1</sup> L'Etablissement prend en charge les frais relatifs:
 
-véhicules indispensables au fonctionnement rationnel et efficace du SDIS et leur attribution aux
-communes ou groupements de communes.
-2 A l'exception de l'équipement personnel, les objets mis à disposition restent la propriété de
+- a. à l'exercice de son activité dans les domaines de la prévention des incendies et des dommages résultant des éléments naturels, ainsi que du SDIS;
+- b. aux cours cantonaux et régionaux d'instruction et de formation des sapeurs-pompiers.
 
-l'Etablissement.
+###### Art. 73e[^88]
 
-Art. 73c
+<sup>1</sup> L'Etablissement prévoit des assurances contre les conséquences découlant:
 
-10
+- 1. des accidents et de la maladie des sapeurs-pompiers en service et des civils réquisitionnés en cas de sinistre;
+- 2. de la responsabilité civile des corps de sapeurs-pompiers et des civils réquisitionnés en cas de sinistre;
+- 3. des dommages survenant aux véhicules à moteur utilisés pour les besoins du service.
 
-1 Les subventions portent sur:
+<sup>2</sup> La couverture est complémentaire et subsidiaire à celle des assurances conclues par les communes ou par les personnes en cause.
 
-a.
+###### Art. 74[^89]
 
-le renforcement de la résistance au feu de parties de constructions,
+<sup>1</sup> En vue d'encourager la prévention des dommages provoqués par les éléments naturels extraordinaires et difficilement prévisibles et d'éviter ou de limiter, dans l'intérêt général, les conséquences de ceux-ci sur les biens assurés, le Conseil d'Etat est autorisé à créer un fonds géré et administré par l'Etablissement.
 
-b.
+<sup>2</sup> Le fonds est alimenté par une partie du produit des bénéfices annuels après affectation aux réserves et provisions; son financement ne doit pas compromettre la gestion de l'Etablissement ni les intérêts de l'ensemble des assurés.
 
-l'installation de dispositifs d'extinction, de détection et d'alarme en cas d'incendie,
+<sup>3</sup> Il n'existe pas de droit à une prestation du fonds.
 
-c.
+<sup>4</sup> Le Conseil d'Etat règle l'organisation du fonds et fixe l'étendue et les limites, ainsi que les conditions d'octroi des prestations.
 
-l'installation de dispositifs de protection contre la foudre,
+###### Art. 75[^90]
 
-d.
+<sup>1</sup> L'Etablissement peut accorder des primes ou des récompenses aux particuliers et aux corps de sapeurs-pompiers pour des services extraordinaires.
 
-la création, l'extension ou l'entretien par des collectivités publiques de réseaux d'eau d'extinction,
+<sup>2</sup> Exceptionnellement, lorsque par suite de circonstances extraordinaires, les dépenses occasionnées pour combattre un sinistre sont hors de proportion avec celles qui incombent généralement aux communes en pareil cas, l'Etablissement participe à tout ou partie des frais.
 
-Modifié par la loi du 23.09.1997 entrée en vigueur le 01.01.1998
-Modifié par la loi du 23.09.1980 entrée en vigueur le 01.01.1981
-15 Modifié par la loi du 01.03.2016 entrée en vigueur le 01.07.2016
-10
-7
+###### Art. 76
 
-25
+<sup>1</sup> Les compagnies d'assurance qui opèrent dans le canton contribuent, en proportion des capitaux qu'elles assurent contre les risques couverts par la présente loi, aux frais occasionnés à l'Etablissement par l'application des articles 72 à 75 ci-dessus.
 
-e.
+<sup>2</sup> A cet effet, les compagnies sont tenues d'indiquer, chaque année, à l'Etablissement le total des valeurs assurées par elles dans le canton. Si les compagnies ne fournissent pas ces indications, elles sont taxées d'office. L'Etablissement peut procéder aux mesures de contrôle autorisées par l'article premier de la loi fédérale du 25 juin 1885 concernant la surveillance des entreprises privées en matière d'assurance[^91] .
 
-les frais relatifs au fonctionnement des corps de sapeurs-pompiers,
+# Titre XIV Dispositions finales et transitoires
 
-f.
+###### Art. 76a Disposition transitoire de la loi du 21.06.1999
 
-les frais d'intervention des corps de sapeurs-pompiers suite à des sinistres touchant des biens
-assurés auprès de l'Etablissement,
+<sup>1</sup> Un délai d'une année dès son entrée en fonction est fixé au conseil d'administration de l'Etablissement pour soumettre au Conseil d'Etat la convention collective de travail et le règlement d'organisation.
 
-g.
+<sup>2</sup> Jusqu'à l'entrée en vigueur, après approbation par le Conseil d'Etat, de la convention collective de travail, le personnel de l'Etablissement conservera son statut actuel.
 
-les frais d'entretien de certains équipements, matériel et véhicules du SDIS,
+###### Art. 77
 
-h.
+<sup>1</sup> Sont abrogés:
 
-l'acquisition ou le renouvellement par des entreprises ou établissements présentant des risques
-particuliers de certains équipements, matériel et véhicules destinés à la lutte contre le feu.
-
-2 Pour les subventions mentionnées sous lettre d) ci-dessus, il est tenu compte de la capacité
-
-financière des communes telle qu'établie par la classification prévue par la loi sur les communes [N] .
-3 Toute subvention est subordonnée à l'existence d'un besoin nécessaire au fonctionnement rationnel
-
-et efficace du SDIS et doit faire l'objet d'une demande préalable à l'Etablissement.
-
-4 Les modalités relatives aux taux, aux conditions et à la procédure d'octroi et de paiement des
-
-subventions, ainsi qu'au contrôle de leur utilisation sont fixées par voie réglementaire.
-[N] Loi du 28.02.1956 sur les communes (BLV 175.11)
-
-Art. 73d
-
-10
-
-1 L'Etablissement prend en charge les frais relatifs:
-
-a.
-
-à l'exercice de son activité dans les domaines de la prévention des incendies et des dommages
-résultant des éléments naturels, ainsi que du SDIS;
-
-b.
-
-aux cours cantonaux et régionaux d'instruction et de formation des sapeurs-pompiers.
-
-Art. 73e
-
-10
-
-1 L'Etablissement prévoit des assurances contre les conséquences découlant:
-
-1.
-
-des accidents et de la maladie des sapeurs-pompiers en service et des civils réquisitionnés en cas
-de sinistre;
-
-2.
-
-de la responsabilité civile des corps de sapeurs-pompiers et des civils réquisitionnés en cas de
-sinistre;
-
-3.
-
-des dommages survenant aux véhicules à moteur utilisés pour les besoins du service.
-
-2 La couverture est complémentaire et subsidiaire à celle des assurances conclues par les communes
-
-ou par les personnes en cause.
-
-10
-
-Modifié par la loi du 23.09.1997 entrée en vigueur le 01.01.1998
-
-26
-
-Art. 74
-
-1, 6, 7, 10
-
-1 En vue d'encourager la prévention des dommages provoqués par les éléments naturels
-
-extraordinaires et difficilement prévisibles et d'éviter ou de limiter, dans l'intérêt général, les
-conséquences de ceux-ci sur les biens assurés, le Conseil d'Etat est autorisé à créer un fonds géré et
-administré par l'Etablissement.
-2 Le fonds est alimenté par une partie du produit des bénéfices annuels après affectation aux réserves
-
-et provisions; son financement ne doit pas compromettre la gestion de l'Etablissement ni les intérêts
-de l'ensemble des assurés.
-3 Il n'existe pas de droit à une prestation du fonds.
-
-4 Le Conseil d'Etat règle l'organisation du fonds et fixe l'étendue et les limites, ainsi que les conditions
-
-d'octroi des prestations.
-
-Art. 75
-
-10
-
-1 L'Etablissement peut accorder des primes ou des récompenses aux particuliers et aux corps de
-
-sapeurs-pompiers pour des services extraordinaires.
-
-2 Exceptionnellement, lorsque par suite de circonstances extraordinaires, les dépenses occasionnées
-
-pour combattre un sinistre sont hors de proportion avec celles qui incombent généralement aux
-communes en pareil cas, l'Etablissement participe à tout ou partie des frais.
-
-Art. 76
-1 Les compagnies d'assurance qui opèrent dans le canton contribuent, en proportion des capitaux
-
-qu'elles assurent contre les risques couverts par la présente loi, aux frais occasionnés à
-l'Etablissement par l'application des articles 72 à 75 ci-dessus.
-
-2 A cet effet, les compagnies sont tenues d'indiquer, chaque année, à l'Etablissement le total des
-
-valeurs assurées par elles dans le canton. Si les compagnies ne fournissent pas ces indications, elles
-sont taxées d'office. L'Etablissement peut procéder aux mesures de contrôle autorisées par l'article
-premier de la loi fédérale du 25 juin 1885 concernant la surveillance des entreprises privées en matière
-d'assurance [O] .
-[O] Loi fédérale du 17.12.2004 sur la surveillance des entreprises d’assurance (RS 961.01)
-
-Titre XIV
-Art. 76a
-
-Dispositions finales et transitoires
-Disposition transitoire de la loi du 21.06.1999
-
-1 Un délai d'une année dès son entrée en fonction est fixé au conseil d'administration de
-
-l'Etablissement pour soumettre au Conseil d'Etat la convention collective de travail et le règlement
-d'organisation.
-Modifié par la loi du 08.09.1954 entrée en vigueur le 28.09.1954
-Modifié par la loi du 23.02.1972 entrée en vigueur le 01.04.1972
-7
-Modifié par la loi du 23.09.1980 entrée en vigueur le 01.01.1981
-10 Modifié par la loi du 23.09.1997 entrée en vigueur le 01.01.1998
-1
-6
-
-27
-
-2 Jusqu'à l'entrée en vigueur, après approbation par le Conseil d'Etat, de la convention collective de
-
-travail, le personnel de l'Etablissement conservera son statut actuel.
-
-Art. 77
-1 Sont abrogés:
-
-a.
-
-la loi du 19 mai 1925 sur l'assurance des bâtiments et du mobilier contre l'incendie et autres
-dommages, modifiée par
--
-
-la loi du 30 novembre 1925 complétant les dispositions transitoires;
-
--
-
-la loi du 16 novembre 1927 révisant l'article 66, avant-dernier alinéa;
-
--
-
-la loi du 26 août 1931 révisant les articles 89 et 94;
-
--
-
-l'article 10 de la loi du 19 novembre 1940 de coordination de diverses lois vaudoises avec le
-Code pénal suisse, révisant l'article 83;
-
--
-
-l'article 30 de la loi du 17 décembre 1947 de coordination de diverses lois vaudoises avec la loi
-du 9 juin 1947 sur le statut général des fonctions publiques cantonales, introduisant un article
-101bis;
-
-b.
-
-les articles 9 alinéa 3, 10 alinéa 2, 11 alinéa 2, 12 alinéa 2, 13 alinéa 2, 15 et 16 alinéa 1, deuxième
-phrase de la loi du 28 novembre 1916 sur le service de défense contre l'incendie;
-
-c.
-
-toutes autres dispositions légales ou réglementaires contraires à la présente loi.
-
-Art. 78
-
-5, 15
-
-1 La loi du 19 mai 1925 demeure applicable au règlement des sinistres survenus avant son abrogation.
-2…
-3 Les sinistres sont réglés conformément aux dispositions légales en vigueur lors de leur survenance.
-4 Les dommages dus aux dolines survenus avant la date d'entrée en vigueur de la couverture
-
-d'assurance pour ce risque ne seront pas indemnisés.
-
-Art. 79
-1 Le Conseil d'Etat est chargé de l'exécution de la présente loi qui entrera en vigueur dès sa
-
-promulgation.
-
-5
-15
-
-Modifié par la loi du 27.05.1970 entrée en vigueur le 19.06.1970
-Modifié par la loi du 01.03.2016 entrée en vigueur le 01.07.2016
-
-28
+- a. la loi du 19 mai 1925 sur l'assurance des bâtiments et du mobilier contre l'incendie et autres dommages, modifiée par
+  - la loi du 30 novembre 1925 complétant les dispositions transitoires;
+  - la loi du 16 novembre 1927 révisant l'article 66, avant-dernier alinéa;
+  - la loi du 26 août 1931 révisant les articles 89 et 94;
+  - l'article 10 de la loi du 19 novembre 1940 de coordination de diverses lois vaudoises avec le Code pénal suisse, révisant l'article 83;
+  - l'article 30 de la loi du 17 décembre 1947 de coordination de diverses lois vaudoises avec la loi du 9 juin 1947 sur le statut général des fonctions publiques cantonales, introduisant un article 101bis;
+- b. les articles 9 alinéa 3, 10 alinéa 2, 11 alinéa 2, 12 alinéa 2, 13 alinéa 2, 15 et 16 alinéa 1, deuxième phrase de la loi du 28 novembre 1916 sur le service de défense contre l'incendie;
+- c. toutes autres dispositions légales ou réglementaires contraires à la présente loi.
+
+###### Art. 78[^92]
+
+<sup>1</sup> La loi du 19 mai 1925 demeure applicable au règlement des sinistres survenus avant son abrogation.
+
+<sup>2</sup> …
+
+<sup>3</sup> Les sinistres sont réglés conformément aux dispositions légales en vigueur lors de leur survenance.
+
+<sup>4</sup> Les dommages dus aux dolines survenus avant la date d'entrée en vigueur de la couverture d'assurance pour ce risque ne seront pas indemnisés.
+
+###### Art. 79
+
+<sup>1</sup> Le Conseil d'Etat est chargé de l'exécution de la présente loi qui entrera en vigueur dès sa promulgation.
+
+[^1]: Historique: Modif. 11 du 21.06.1999 (Modification ; entrée en vigueur au 01.01.2000)
+[^2]: Historique: Modif. 7 du 23.09.1980 (Modification Al. 1,2; entrée en vigueur au 01.01.1981) / Modif. 11 du 21.06.1999 (Modification Al. 1; entrée en vigueur au 01.01.2000; Abrogation Al. 2,3; entrée en vigueur au 01.01.2000)
+[^3]: Historique: Modif. 11 du 21.06.1999 (Introduction Art. 1a; entrée en vigueur au 01.01.2000)
+[^4]: Historique: Modif. 2 du 05.12.1956 (Modification Al. 2,3; entrée en vigueur au 01.01.1957) / Modif. 7 du 23.09.1980 (Modification Al. 2,3; entrée en vigueur au 01.01.1981) / Modif. 11 du 21.06.1999 (Abrogation Al. 1; entrée en vigueur au 01.01.2000) / Modif. 12 du 14.12.1999 (Modification Al. 3; entrée en vigueur au 01.01.2000) / Modif. 16 du 17.12.2025 (Modification Al. 3; entrée en vigueur au 01.03.2026)
+[^5]: Voir la loi du 04.07.2000 sur les impôts directs cantonaux (BLV 642.11)
+[^6]: Loi du 10.12.2013 sur le droit de timbre (BLV 652.11)
+[^7]: Loi du 27.02.1963 concernant le droit de mutation sur les transferts immobiliers et l'impôt sur les successions et donations ( BLV 648.11)
+[^8]: Constitution du Canton de Vaud du 14.04.2003 (BLV 101.01)
+[^9]: Historique: Modif. 7 du 23.09.1980 (Modification Art. 3; entrée en vigueur au 01.01.1981) / Modif. 11 du 21.06.1999 (Modification Al. 1; entrée en vigueur au 01.01.2000; Abrogation Al. 2; entrée en vigueur au 01.01.2000)
+[^10]: Historique: Modif. 11 du 21.06.1999 (Introduction Al. 1; entrée en vigueur au 01.01.2000)
+[^11]: Historique: Modif. 11 du 21.06.1999 (Introduction Art. 3b; entrée en vigueur au 01.01.2000)
+[^12]: Historique: Modif. 11 du 21.06.1999 (Introduction Art. 3c; entrée en vigueur au 01.01.2000)
+[^13]: Historique: Modif. 11 du 21.06.1999 (Introduction Art. 3d; entrée en vigueur au 01.01.2000)
+[^14]: Historique: Modif. 11 du 21.06.1999 (Introduction Art. 3e; entrée en vigueur au 01.01.2000)
+[^15]: Historique: Modif. 11 du 21.06.1999 (Introduction Art. 3f; entrée en vigueur au 01.01.2000)
+[^16]: Historique: Modif. 7 du 23.09.1980 (Modification Al. 1,2; entrée en vigueur au 01.01.1981; Abrogation Al. 3; entrée en vigueur au 01.01.1981) / Modif. 11 du 21.06.1999 (Modification Al. 1; entrée en vigueur au 01.01.2000)
+[^17]: Historique: Modif. 7 du 23.09.1980 (Modification Art. 6; entrée en vigueur au 01.01.1981)
+[^18]: Historique: Modif. 7 du 23.09.1980 (Introduction Art. 6a; entrée en vigueur au 01.01.1981)
+[^19]: Ordonnance du 19.06.1995 concernant les exigences techniques requises pour les véhicules routiers (RS 741.41)
+[^20]: Historique: Modif. 7 du 23.09.1980 (Abrogation Al. 2; entrée en vigueur au 01.01.1981)
+[^21]: Historique: Modif. 7 du 23.09.1980 (Introduction Art. 7a; entrée en vigueur au 01.01.1981)
+[^22]: Historique: Modif. 7 du 23.09.1980 (Modification Art. 8; entrée en vigueur au 01.01.1981)
+[^23]: Historique: Modif. 7 du 23.09.1980 (Introduction Art. 8a; entrée en vigueur au 01.01.1981)
+[^24]: Historique: Modif. 7 du 23.09.1980 (Modification Art. 9; entrée en vigueur au 01.01.1981) / Modif. 15 du 01.03.2016 (Abrogation Al. 1 ch.8; entrée en vigueur au 01.07.2016; Introduction Al. 1 ch.9; entrée en vigueur au 01.07.2016)
+[^25]: Historique: Modif. 7 du 23.09.1980 (Introduction Art. 9a; entrée en vigueur au 01.01.1981)
+[^26]: Historique: Modif. 7 du 23.09.1980 (Modification Art. 10; entrée en vigueur au 01.01.1981)
+[^27]: Historique: Modif. 3 du 18.05.1959 (Introduction Art. 10bis; entrée en vigueur au 22.05.1959) / Modif. 7 du 23.09.1980 (Abrogation Art. 10bis; entrée en vigueur au 01.01.1981)
+[^28]: Historique: Modif. 10 du 23.09.1997 (Modification Al. 2; entrée en vigueur au 01.01.1998)
+[^29]: Historique: Modif. 7 du 23.09.1980 (Introduction Art. 11a; entrée en vigueur au 01.01.1981)
+[^30]: Historique: Modif. 7 du 23.09.1980 (Introduction Art. 11b; entrée en vigueur au 01.01.1981)
+[^31]: Historique: Modif. 7 du 23.09.1980 (Modification Art. 12; entrée en vigueur au 01.01.1981)
+[^32]: Historique: Modif. 7 du 23.09.1980 (Modification Art. 13; entrée en vigueur au 01.01.1981)
+[^33]: Historique: Modif. 7 du 23.09.1980 (Modification Art. 14; entrée en vigueur au 01.01.1981)
+[^34]: Historique: Modif. 7 du 23.09.1980 (Modification Al. 1; entrée en vigueur au 01.01.1981)
+[^35]: Historique: Modif. 7 du 23.09.1980 (Modification Al. 1,2; entrée en vigueur au 01.01.1981)
+[^36]: Code civil suisse du 10 décembre 1907, RS 210
+[^37]: Historique: Modif. 7 du 23.09.1980 (Modification Art. 18; entrée en vigueur au 01.01.1981)
+[^38]: Historique: Modif. 7 du 23.09.1980 (Modification Al. 1; entrée en vigueur au 01.01.1981; Abrogation Al. 6; entrée en vigueur au 01.01.1981)
+[^39]: Historique: Modif. 7 du 23.09.1980 (Modification Art. 22; entrée en vigueur au 01.01.1981)
+[^40]: Historique: Modif. 7 du 23.09.1980 (Introduction Art. 22a; entrée en vigueur au 01.01.1981)
+[^41]: Historique: Modif. 7 du 23.09.1980 (Introduction Art. 22b; entrée en vigueur au 01.01.1981)
+[^42]: Historique: Modif. 7 du 23.09.1980 (Modification Art. 23; entrée en vigueur au 01.01.1981)
+[^43]: Historique: Modif. 7 du 23.09.1980 (Modification Art. 24; entrée en vigueur au 01.01.1981)
+[^44]: Historique: Modif. 7 du 23.09.1980 (Modification Art. 26; entrée en vigueur au 01.01.1981)
+[^45]: Historique: Modif. 7 du 23.09.1980 (Abrogation Art. 28; entrée en vigueur au 01.01.1981) / Modif. 8 du 26.09.1989 (Modification Art. 28; entrée en vigueur au 01.01.1990)
+[^46]: Historique: Modif. 7 du 23.09.1980 (Introduction Art. 30a; entrée en vigueur au 01.01.1981)
+[^47]: Historique: Modif. 7 du 23.09.1980 (Modification Art. 33; entrée en vigueur au 01.01.1981)
+[^48]: Historique: Modif. 7 du 23.09.1980 (Introduction Art. 33a; entrée en vigueur au 01.01.1981)
+[^49]: Historique: Modif. 7 du 23.09.1980 (Introduction Art. 33b; entrée en vigueur au 01.01.1981)
+[^50]: Historique: Modif. 7 du 23.09.1980 (Introduction Art. 33c; entrée en vigueur au 01.01.1981)
+[^51]: Historique: Modif. 7 du 23.09.1980 (Introduction Art. 35a; entrée en vigueur au 01.01.1981)
+[^52]: Historique: Modif. 7 du 23.09.1980 (Modification Art. 38; entrée en vigueur au 01.01.1981)
+[^53]: Historique: Modif. 14 du 23.08.2011 (Modification Al. 1; entrée en vigueur au 01.12.2011)
+[^54]: Loi fédérale du 11.04.1889 sur la poursuite pour dettes et la faillite, RS 281.1
+[^55]: Historique: Modif. 14 du 23.08.2011 (Modification Al. 2; entrée en vigueur au 01.12.2011)
+[^56]: Historique: Modif. 14 du 23.08.2011 (Modification Al. 1,3; entrée en vigueur au 01.12.2011; Introduction Al. 1bis; entrée en vigueur au 01.12.2011)
+[^57]: Historique: Modif. 9 du 18.12.1989 (Abrogation Al. 2; entrée en vigueur au 01.07.1991)
+[^58]: Historique: Modif. 1 du 08.09.1954 (Modification Al. 2; entrée en vigueur au 28.09.1954) / Modif. 7 du 23.09.1980 (Modification Al. 2; entrée en vigueur au 01.01.1981) / Modif. 14 du 23.08.2011 (Modification Art. 44; entrée en vigueur au 01.12.2011)
+[^59]: Historique: Modif. 14 du 23.08.2011 (Modification Art. 46; entrée en vigueur au 01.12.2011)
+[^60]: Historique: Modif. 4 du 27.02.1963 (Modification Art. 47; entrée en vigueur au 01.04.1963) / Modif. 7 du 23.09.1980 (Modification Al. 4; entrée en vigueur au 01.01.1981) / Modif. 13 du 16.12.2009 (Modification Al. 2; entrée en vigueur au 01.01.2011) / Modif. 14 du 23.08.2011 (Modification Al. 1,2,4; entrée en vigueur au 01.12.2011)
+[^61]: Code de droit privé judiciaire vaudois du 12.01.2010 (BLV 211.02)
+[^62]: Historique: Modif. 7 du 23.09.1980 (Modification Al. 1 ch.2; entrée en vigueur au 01.01.1981)
+[^63]: Historique: Modif. 7 du 23.09.1980 (Modification Al. 1; entrée en vigueur au 01.01.1981; Abrogation Al. 2,3; entrée en vigueur au 01.01.1981)
+[^64]: Historique: Modif. 7 du 23.09.1980 (Introduction Art. 53a; entrée en vigueur au 01.01.1981)
+[^65]: Historique: Modif. 7 du 23.09.1980 (Introduction Art. 53b; entrée en vigueur au 01.01.1981)
+[^66]: Historique: Modif. 7 du 23.09.1980 (Introduction Art. 53c; entrée en vigueur au 01.01.1981)
+[^67]: Historique: Modif. 7 du 23.09.1980 (Modification Art. 54; entrée en vigueur au 01.01.1981)
+[^68]: Historique: Modif. 7 du 23.09.1980 (Modification Art. 55; entrée en vigueur au 01.01.1981)
+[^69]: Historique: Modif. 7 du 23.09.1980 (Modification Al. 1; entrée en vigueur au 01.01.1981; Abrogation Al. 2; entrée en vigueur au 01.01.1981)
+[^70]: Historique: Modif. 7 du 23.09.1980 (Modification Al. 4; entrée en vigueur au 01.01.1981)
+[^71]: Historique: Modif. 7 du 23.09.1980 (Modification Art. 62; entrée en vigueur au 01.01.1981)
+[^72]: Historique: Modif. 7 du 23.09.1980 (Abrogation Art. 64; entrée en vigueur au 01.01.1981)
+[^73]: Code des obligations du 30 mars 1911, RS 220
+[^74]: Historique: Modif. 13 du 16.12.2009 (Modification Al. 4; entrée en vigueur au 01.01.2011; Introduction Al. 8; entrée en vigueur au 01.01.2011) / Modif. 14 du 23.08.2011 (Modification Al. 1; entrée en vigueur au 01.12.2011)
+[^75]: Code de procédure civile suisse du 19.12.2008 (RS 272)
+[^76]: Historique: Modif. 14 du 23.08.2011 (Introduction Art. 68a; entrée en vigueur au 01.12.2011)
+[^77]: Loi du 28.10.2008 sur la procédure administrative ( BLV 173.36)
+[^78]: Historique: Modif. 7 du 23.09.1980 (Modification Al. 1,3; entrée en vigueur au 01.01.1981)
+[^79]: Loi du 19.05.2009 sur les contraventions (BLV 312.11)
+[^80]: Historique: Modif. 10 du 23.09.1997 (Modification Art. 72; entrée en vigueur au 01.01.1998)
+[^81]: Loi du 19.06.1970 sur la prévention des incendies et les dangers résultant des éléments naturels (BLV 963.11)
+[^82]: Historique: Modif. 7 du 23.09.1980 (Modification Art. 73; entrée en vigueur au 01.01.1981) / Modif. 15 du 01.03.2016 (Abrogation Art. 73; entrée en vigueur au 01.07.2016)
+[^83]: Historique: Modif. 10 du 23.09.1997 (Introduction Art. 73a; entrée en vigueur au 01.01.1998)
+[^84]: Historique: Modif. 10 du 23.09.1997 (Introduction Art. 73b; entrée en vigueur au 01.01.1998)
+[^85]: Historique: Modif. 10 du 23.09.1997 (Introduction Art. 73c; entrée en vigueur au 01.01.1998)
+[^86]: Loi du 28.02.1956 sur les communes (BLV 175.11)
+[^87]: Historique: Modif. 10 du 23.09.1997 (Introduction Art. 73d; entrée en vigueur au 01.01.1998)
+[^88]: Historique: Modif. 10 du 23.09.1997 (Introduction Art. 73e; entrée en vigueur au 01.01.1998)
+[^89]: Historique: Modif. 1 du 08.09.1954 (Modification Al. 3; entrée en vigueur au 28.09.1954) / Modif. 6 du 23.02.1972 (Modification Al. 3; entrée en vigueur au 01.04.1972) / Modif. 7 du 23.09.1980 (Modification Al. 1; entrée en vigueur au 01.01.1981; Abrogation Al. 3; entrée en vigueur au 01.01.1981) / Modif. 10 du 23.09.1997 (Modification Art. 74; entrée en vigueur au 01.01.1998)
+[^90]: Historique: Modif. 10 du 23.09.1997 (Modification Al. 2; entrée en vigueur au 01.01.1998)
+[^91]: Loi fédérale du 17.12.2004 sur la surveillance des entreprises d’assurance (RS 961.01)
+[^92]: Historique: Modif. 5 du 27.05.1970 (Abrogation Al. 2; entrée en vigueur au 19.06.1970) / Modif. 15 du 01.03.2016 (Introduction Al. 3,4; entrée en vigueur au 01.07.2016)
+[^93]: Loi fédérale du 30.03.1911 complétant le code civil suisse (RS 220)
+[^94]: Loi fédérale du 11.04.1889 sur la poursuite pour dettes et la faillite (RS 281.1)
