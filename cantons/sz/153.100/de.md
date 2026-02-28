@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "153.100"
 title: "Finanzhaushaltsgesetz für die Bezirke und Gemeinden"
 lang: "de"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/206654/de"
+version: "2026-03-01"
+source: "https://www.lexfind.ch/tolv/260351/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17437"
 format: "pdf-layout"
 ---
@@ -420,7 +420,79 @@ Der Anhang der Jahresrechnung umfasst:
 
 In der Berichterstattung gemäss § 14 ist die Erfüllung der Leistungsaufträge aufzuzeigen.
 
-# VII. Zuständigkeiten
+# VII. Gebühren[^2]
+
+###### § 47a[^3] 1. Allgemeines – a) Gegenstand der Abgabe
+
+<sup>1</sup> Gebühren werden von den Bezirken und Gemeinden, im Rahmen ihrer Autonomie, erhoben für:
+
+- a) Amtshandlungen der Verwaltung der Bezirke und Gemeinden (Verwaltungsgebühren);
+- b) die Benützung von öffentlichen Sachen oder Einrichtungen (Benützungsgebühren);
+- c) die Erteilung von Konzessionen (Konzessionsgebühren).
+
+<sup>2</sup> Die Bestimmungen finden Anwendung, soweit nicht nach Bundesrecht, Staatsverträgen oder besonderen Erlassen des Kantons sowie der Bezirke und Gemeinden eine abweichende Regelung gilt.
+
+###### § 47b[^4] b) Gebührenpflicht
+
+<sup>1</sup> Gebührenpflichtig ist, wer eine Amtshandlung veranlasst oder verursacht oder eine öffentliche Sache oder Einrichtung benützt.
+
+<sup>2</sup> Sind mehrere Personen gebührenpflichtig, haften sie solidarisch.
+
+###### § 47c[^5] 2. Gebührenbemessung – a) Kostendeckungsprinzip
+
+<sup>1</sup> Gebühren werden so bemessen, dass der Gesamtertrag die Gesamtkosten des betreffenden Verwaltungszweiges nicht übersteigt.
+
+<sup>2</sup> Abweichend davon kann bei Benützungs- und Konzessionsgebühren, die kostenunabhängig sind, der Gesamtertrag die Gesamtkosten übersteigen.
+
+###### § 47d[^6] b) Äquivalenzprinzip
+
+Bei der Gebührenbemessung werden insbesondere der Aufwand für die Amtshandlung, die Bedeutung der Angelegenheit und der Nutzen für die gebührenpflichtige Person berücksichtigt.
+
+###### § 47e[^7] c) Rechtsgleichheitsgebot
+
+<sup>1</sup> Gebühren sind nach dem Grundsatz der Rechtsgleichheit zu bemessen.
+
+<sup>2</sup> Für Personen, die ihren Wohnsitz ausserhalb des Bezirks bzw. der Gemeinde haben, können höher angesetzt werden:
+
+- a) Konzessionsgebühren, die kostenunabhängig sind;
+- b) Benützungsgebühren, sofern sich infolge der Benützung durch auswärtige Personen höhere Kosten ergeben oder die öffentliche Sache oder Einrichtung aus allgemeinen Steuermitteln mitfinanziert wird.
+
+###### § 47f[^8] d) Gebührentarife
+
+<sup>1</sup> Der Bezirks- oder Gemeinderat erlässt unter Vorbehalt von § 12 Abs. 1 Bst. b des Gesetzes über die Organisation der Gemeinden und Bezirke vom 25. Oktober 2017[^9] (Gemeindeorganisationsgesetz, GOG) die Gebührentarife.
+
+<sup>2</sup> Es kann ein Pauschalbetrag festgelegt, ein Gebührenrahmen mit einem Mindest- und Höchstansatz erlassen oder die Bemessung nach Zeitaufwand oder anderen Kriterien vorgesehen werden.
+
+<sup>3</sup> Wenn eine Amtshandlung einen besonders grossen bzw. besonders kleinen Aufwand verursacht und ein offensichtliches Missverhältnis zum Pauschalbetrag oder zum Höchst- bzw. Mindestansatz besteht oder eine Gebühr unter Berücksichtigung des Kostendeckungs- und Äquivalenzprinzips anderweitig offensichtlich überhöht oder zu tief erscheint, kann die entsprechende Gebührenhöhe über- bzw. unterschritten werden.
+
+<sup>4</sup> Für die Benützung von Räumlichkeiten, welche politische, kulturelle, sportliche oder gemeinnützige Organisationen für ihre nichtkommerzielle Tätigkeit benützen, können die Gebühren ermässigt oder ganz erlassen werden.
+
+###### § 47g[^10] e) Festsetzung innerhalb des Gebührenrahmens
+
+<sup>1</sup> Die Gebühr ist innerhalb des massgebenden Gebührenrahmens festzusetzen, soweit kein Pauschalbetrag festgelegt und keine Bemessung nach Zeitaufwand oder anderen Kriterien vorgesehen ist.
+
+<sup>2</sup> Dabei sind die konkreten Umstände zu berücksichtigen, insbesondere:
+
+- a) der Arbeitsaufwand;
+- b) die Bedeutung der Angelegenheit;
+- c) die Dauer der Benutzung einer öffentlichen Sache oder Einrichtung;
+- d) der Nutzen für die gebührenpflichtige Person.
+
+###### § 47h[^11] f) Auslagen
+
+<sup>1</sup> Auslagen sind Kosten, die bei Amtshandlungen oder bei der Benützung von öffentlichen Sachen oder Einrichtungen anfallen, namentlich:
+
+- a) Kosten für Sachverhaltsabklärungen, Beweiserhebungen und Beschaffung von Unterlagen;
+- b) Entschädigungen für Sachverständige, Beauftragte, Zeugen und Auskunftspersonen;
+- c) Porti, Telefon- und weitere Übermittlungskosten;
+- d) Kosten für Veröffentlichungen;
+- e) Reise- und Transportkosten.
+
+<sup>2</sup> Auslagen sind von der gebührenpflichtigen Person zu ersetzen.
+
+<sup>3</sup> Geringe Auslagen sind in den Gebühren enthalten und werden nicht gesondert in Rechnung gestellt.
+
+# VIII. Zuständigkeiten[^12]
 
 ###### § 48 1. Stimmberechtigte
 
@@ -474,11 +546,11 @@ In der Berichterstattung gemäss § 14 ist die Erfüllung der Leistungsaufträge
 
 <sup>3</sup> Berichte und Anträge an die Gemeindeversammlung sind mit der Einladung zu versenden und zu veröffentlichen.
 
-# VIII. Übergangs- und Schlussbestimmungen
+# IX. Übergangs- und Schlussbestimmungen[^13]
 
 ###### § 52 1. Übergangsbestimmungen – a) Geltungsdauer
 
-<sup>1</sup> Das Finanzhaushaltsgesetz für die Bezirke und Gemeinden vom 27. Januar 1994[^2] bleibt anwendbar für:
+<sup>1</sup> Das Finanzhaushaltsgesetz für die Bezirke und Gemeinden vom 27. Januar 1994[^14] bleibt anwendbar für:
 
 - a) den Vollzug des Voranschlages des letzten Finanzjahres vor Inkrafttreten des vorliegenden Gesetzes;
 - b) den Antrag und die Genehmigung der dazugehörenden Jahresrechnung;
@@ -504,11 +576,11 @@ In der Berichterstattung gemäss § 14 ist die Erfüllung der Leistungsaufträge
 
 ###### § 55 2. Aufhebung bisherigen Rechts
 
-Unter Vorbehalt von § 52 Abs. 1 wird mit Inkrafttreten dieses Gesetzes das Finanzhaushaltsgesetz für die Bezirke und Gemeinden vom 27. Januar 1994[^3] aufgehoben.
+Unter Vorbehalt von § 52 Abs. 1 wird mit Inkrafttreten dieses Gesetzes das Finanzhaushaltsgesetz für die Bezirke und Gemeinden vom 27. Januar 1994[^15] aufgehoben.
 
 ###### § 56 3. Änderung bisherigen Rechts
 
-Das Gesetz über den Finanzausgleich vom 7. Februar 2001[^4] wird wie folgt geändert:
+Das Gesetz über den Finanzausgleich vom 7. Februar 2001[^16] wird wie folgt geändert:
 
 § 14 Abs. 1
 
@@ -528,10 +600,22 @@ Das Gesetz über den Finanzausgleich vom 7. Februar 2001[^4] wird wie folgt geä
 
 <sup>2</sup> Es wird im Amtsblatt veröffentlicht und nach Inkrafttreten in die Gesetzsammlung aufgenommen.
 
-<sup>3</sup> Der Regierungsrat wird mit dem Vollzug beauftragt. Er bestimmt den Zeitpunkt des Inkrafttretens.[^5]
+<sup>3</sup> Der Regierungsrat wird mit dem Vollzug beauftragt. Er bestimmt den Zeitpunkt des Inkrafttretens.[^17]
 
-[^1]: GS 25-42.
-[^2]: GS 18-501.
-[^3]: SRSZ 153.100.
-[^4]: SRSZ 154.100.
-[^5]: 1. Januar 2021 (Abl 2021 164).
+[^1]: GS 25-42 mit Änderungen vom 22. Oktober 2025 (GS 27-80).
+[^2]: Haupttitel neu eingefügt am 22. Oktober 2025, bisherige Haupttitel VII. und VIII. werden zu Haupttitel VIII. und IX.
+[^3]: Neu eingefügt am 22. Oktober 2025.
+[^4]: Neu eingefügt am 22. Oktober 2025.
+[^5]: Neu eingefügt am 22. Oktober 2025.
+[^6]: Neu eingefügt am 22. Oktober 2025.
+[^7]: Neu eingefügt am 22. Oktober 2025.
+[^8]: Neu eingefügt am 22. Oktober 2025.
+[^9]: SRSZ 152.100.
+[^10]: Neu eingefügt am 22. Oktober 2025.
+[^11]: Neu eingefügt am 22. Oktober 2025.
+[^12]: Haupttitel in der Fassung vom 22. Oktober 2025.
+[^13]: Haupttitel in der Fassung vom 22. Oktober 2025.
+[^14]: GS 18-501.
+[^15]: SRSZ 153.100.
+[^16]: SRSZ 154.100.
+[^17]: 1. Januar 2021 (Abl 2021 164); Änderungen vom 22. Oktober 2025 am 1. März 2026 (Abl RE-SZ18-0000000030) in Kraft getreten.
