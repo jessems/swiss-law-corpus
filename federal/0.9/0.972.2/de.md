@@ -4,8 +4,8 @@ sr: "0.972.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/1971/860_861_861"
 title: "Übereinkommen vom 4. Dezember 1965 über die Errichtung der Asiatischen Entwicklungsbank"
 lang: "de"
-version: "2022-05-13"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1971/860_861_861/20220513/de/xml/fedlex-data-admin-ch-eli-cc-1971-860_861_861-20220513-de-xml-12.xml"
+version: "2026-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1971/860_861_861/20260301/de/xml/fedlex-data-admin-ch-eli-cc-1971-860_861_861-20260301-de-xml-4.xml"
 format: "akn"
 ---
 
@@ -17,9 +17,9 @@ format: "akn"
 
 Übereinkommen <br>über die Errichtung der Asiatischen Entwicklungsbank
 
-Abgeschlossen in Manila am 4. Dezember 1965<br>Von der Bundesversammlung genehmigt am 5. Dezember 1967[^1]<br>Schweizerische Annahme‑Urkunde hinterlegt am 29. Dezember 1967<br>In Kraft getreten für die Schweiz am 31. Dezember 1967
+Abgeschlossen in Manila am 4. Dezember 1965 <br>Von der Bundesversammlung genehmigt am 5. Dezember 1967[^1] <br>Schweizerische Annahme‑Urkunde hinterlegt am 29. Dezember 1967 <br>In Kraft getreten für die Schweiz am 31. Dezember 1967
 
-(Stand am 13. Mai 2022)
+(Stand am 1. März 2026)
 
 Die Vertragsparteien
 
@@ -88,7 +88,9 @@ Zur Erfüllung ihres Zwecks hat die Bank folgende Aufgaben:
 
 <sup>1.</sup> Die Einzahlung des von jedem Unterzeichner dieses Übereinkommens, der nach Artikel 64 Mitglied wird, ursprünglich gezeichneten Betrags des einzuzahlenden Stammkapitals der Bank erfolgt in fünf (5) Raten von je zwanzig (20) Prozent des Betrags. Die erste Rate wird von jedem Mitglied innerhalb von dreissig (30) Tagen seit Inkrafttreten dieses Übereinkommens oder bis zum Tage der Hinterlegung seiner Ratifikations‑ oder Annahmeurkunde nach Artikel 64 Absatz 1 bezahlt, je nachdem, welcher Zeitpunkt der spätere ist. Die zweite Rate wird ein (1) Jahr nach Inkrafttreten des Übereinkommens fällig. Die restlichen drei (3) Raten werden jeweils ein (1) Jahr nach Fälligwerden der vorhergegangenen Rate fällig.
 
-<sup>2.</sup> Zur Einzahlung der Erstzeichnung auf das ursprüngliche einbezahlte Stammkapital sind von jeder Rate
+<sup>2.</sup>
+
+Zur Einzahlung der Erstzeichnung auf das ursprüngliche einbezahlte Stammkapital sind von jeder Rate:
 
 - a) fünfzig (50) Prozent in Gold oder konvertierbarer Währung; und
 - b) fünfzig (50) Prozent in der Währung des betreffenden Mitglieds einzuzahlen.
@@ -144,9 +146,9 @@ Unter Vorbehalt der in diesem Übereinkommen festgesetzten Bedingungen kann die 
 - iii) durch Anlage der unter den Ziffern i) und ii) erwähnten Mittel im Grundkapital einer Institution oder eines Unternehmens; jedoch dürfen derartige Anlagen erst vorgenommen werden, nachdem der Gouverneursrat mit den Stimmen der Mehrheit aller Gouverneure, die eine Mehrheit der Gesamtstimmenzahl der Mitglieder vertreten, festgestellt hat, dass die Bank in der Lage ist, diese Art von Geschäftstätigkeit einzuleiten; oder
 - iv) durch die gesamte oder teilweise Übernahme von Garantien als Primär- oder Sekundär‑Schuldner für Darlehen für die wirtschaftliche Entwicklung, an denen sich die Bank beteiligt.
 
-###### Art. 12 Grenzen der ordentlichen Geschäftstätigkeit
+###### Art. 12[^2] Grenzen der ordentlichen Geschäftstätigkeit
 
-<sup>1.</sup> Der ausstehende Gesamtbetrag der von der Bank im Rahmen ihrer ordentlichen Geschäftstätigkeit gewährten Darlehen, Anlagen in Grundkapital und Garantien darf den Gesamtbetrag ihres unverminderten gezeichneten Kapitals, ihrer Reserven und Überschüsse, die zu ihren ordentlichen Kapitalbeständen gehören, mit Ausnahme der in Artikel 17 vorgesehenen Sonderreserve und sonstiger nicht für die ordentliche Geschäftstätigkeit verfügbarer Reserven, zu keiner Zeit übersteigen.
+<sup>1.</sup> …
 
 <sup>2.</sup> Werden Darlehen aus Mitteln gewährt, welche die Bank durch Kreditaufnahme beschafft hat und auf welche die Verpflichtung gemäss Artikel 6 Absatz 5 über den Abruf anwendbar ist, so darf der Gesamtbetrag der ausstehenden und in einer bestimmten Währung an die Bank zahlbaren Darlehen den Gesamtkapitalbetrag der von der Bank aufgenommenen ausstehenden Kredite, die in derselben Währung zahlbar sind, zu keiner Zeit übersteigen.
 
@@ -204,7 +206,9 @@ Die gemäss Artikel 16 von der Bank eingenommenen Kommissionen und Garantiegebü
 
 <sup>1.</sup> Tritt im Rahmen ihrer ordentlichen Geschäftstätigkeit bei Darlehen, die die Bank gewährt, an denen sie beteiligt ist oder die sie garantiert, ein Zahlungsverzug ein, so trifft sie alle ihr geeignet erscheinenden Massnahmen zur Änderung der Darlehensbedingungen; ausgenommen hiervon ist jedoch die Änderung der Rückzahlungswährung.
 
-<sup>2.</sup> Zahlungen zur Erfüllung von Verbindlichkeiten der Bank aus Krediten oder Garantien nach Artikel 11 Ziffern ii) und iv), die aus den ordentlichen Kapitalbeständen zu bestreiten sind, gehen
+<sup>2.</sup>
+
+Zahlungen zur Erfüllung von Verbindlichkeiten der Bank aus Krediten oder Garantien nach Artikel 11 Ziffern ii) und iv), die aus den ordentlichen Kapitalbeständen zu bestreiten sind, gehen:
 
 - i) vorerst zu Lasten der in Artikel 17 vorgesehenen Sonderreserve; und
 - ii) sodann, soweit erforderlich und nach freiem Ermessen der Bank zu Lasten der übrigen Reserven, des Überschusses und des Kapitals, über welche die Bank verfügt.
@@ -222,7 +226,9 @@ Tritt bei einem Darlehen, das die Bank im Rahmen ihrer ordentlichen Geschäftst�
 
 ###### Art. 19 Sonderfonds
 
-<sup>1.</sup> Die Bank kann
+<sup>1.</sup>
+
+Die Bank kann:
 
 - i) mit den Stimmen von zwei Dritteln aller Gouverneure, die dabei mindestens drei Viertel der Gesamtstimmenzahl der Mitglieder vertreten, vom unverminderten einbezahlten Kapital der Bank höchstens je zehn (10) Prozent des von den Mitgliedern gemäss Artikel 6 Absatz 2 Buchstabe a und des gemäss Artikel 6 Absatz 2 Buchstabe b einbezahlten Teils abzweigen und daraus einen oder mehrere Sonderfonds errichten; sowie
 - ii) die Verwaltung von Sonderfonds übernehmen, die dazu bestimmt sind, dem Zweck der Bank zu dienen, und in ihren Aufgabenbereich fallen.
@@ -235,7 +241,7 @@ Tritt bei einem Darlehen, das die Bank im Rahmen ihrer ordentlichen Geschäftst�
 
 ###### Art. 20 Sonderfondsmittel
 
-In diesem Übereinkommen bezieht sich der Ausdruck «Sonderfondsmittel» auf die Mittel jedes Sonderfonds und umfasst
+In diesem Übereinkommen bezieht sich der Ausdruck «Sonderfondsmittel» auf die Mittel jedes Sonderfonds und umfasst:
 
 - a) Mittel, die vom einbezahlten Kapital für einen Sonderfonds ausgeschieden oder auf andere Weise ursprünglich in einen Sonderfonds eingelegt wurden,
 - b) Mittel, welche die Bank zur Einlage in einen Sonderfonds übernommen hat,
@@ -284,7 +290,9 @@ Die Mitglieder dürfen keine Beschränkungen beibehalten oder einführen, welche
 - iv) Gold oder Währungen, die die Bank als Kapitalrückzahlungen, Zinsen, Dividenden oder andere Spesen im Zusammenhang mit Darlehen oder Kapitalanlagen, welche mit den in Ziffern i) bis iii) dieses Absatzes erwähnten Mitteln erfolgten, oder die sie als Gebühren für von der Bank übernommene Garantien erhält, und
 - v) andere Währungen als die des Mitglieds, welche das Mitglied von der Bank bei Verteilung des Reingewinns der Bank gemäss Artikel 40 des Abkommens erhält.
 
-<sup>2.</sup> Die Mitglieder dürfen keine Beschränkungen aufrechterhalten oder einführen, welche die Bank oder einen Empfänger der Bank daran hindern, für Zahlungen in irgendeinem Land die Währungen eines Mitglieds, die die Bank erhalten hat und die nicht unter die Bestimmungen des vorerwähnten Absatzes fallen, zu verwenden oder zu halten, es sei denn,
+<sup>2.</sup>
+
+Die Mitglieder dürfen keine Beschränkungen aufrechterhalten oder einführen, welche die Bank oder einen Empfänger der Bank daran hindern, für Zahlungen in irgendeinem Land die Währungen eines Mitglieds, die die Bank erhalten hat und die nicht unter die Bestimmungen des vorerwähnten Absatzes fallen, zu verwenden oder zu halten, es sei denn:
 
 - i) ein in Entwicklung befindliches Mitgliedland beschränkt nach Beratung mit der Bank und vorbehältlich periodischer Überprüfung durch diese die Verwendung seiner Währung ganz oder teilweise für Zahlungen für Güter oder Dienstleistungen, die in seinem Gebiet erzeugt werden und zur dortigen Verwendung bestimmt sind; oder
 - ii) ein Mitglied, dessen Zeichnungsbetrag in Teil A des Anhanges A zu diesem Abkommen festgelegt worden ist und dessen Ausfuhr an Industrieerzeugnissen keinen bedeutenden Teil seiner Gesamtausfuhr ausmacht, hinterlegt zusammen mit seiner Ratifikations‑ oder Annahmeurkunde eine Erklärung, wonach es die Verwendung des gemäss Artikel 6 Absatz 2 (b) einbezahlten Teiles seiner Zeichnung ganz oder teilweise für Zahlungen für in seinem Gebiet erzeugte Güter oder erbrachte Dienstleistungen zu beschränken wünscht; dies mit der Massgabe, dass solche Beschränkungen periodischen Überprüfungen durch und Konsultationen mit der Bank unterliegen und dass unter Vorbehalt der üblichen Ausschreibung auf Wettbewerbsbasis Ausgaben für Güter oder Dienstleistungen im Gebiet des betreffenden Mitglieds zuerst dem gemäss Artikel 6 Absatz 2 (b) einbezahlten Teil seiner Zeichnung belastet werden sollen; oder
@@ -292,7 +300,9 @@ Die Mitglieder dürfen keine Beschränkungen beibehalten oder einführen, welche
 
 <sup>3.</sup> Die Mitglieder dürfen keine Beschränkungen aufrechterhalten oder einführen in Bezug auf den Besitz und die Verwendung von Währungen durch die Bank, mit welchen sie Amortisationen oder Vorauszahlungen oder vollständige oder teilweise Rückkäufe ihrer Verbindlichkeiten vornehmen will, und welche die Bank als Rückzahlung auf direkten, aus ihren ordentlichen Kapitalbeständen gewährten Darlehen erhalten hat; dies jedoch mit der Massgabe, dass dieser Besitz oder diese Verwendung bis zu dem Zeitpunkt, in dem das gezeichnete abrufbare Stammkapital der Bank voll abgerufen ist, allen gemäss Absatz 2 Ziffer i) dieses Artikels auferlegten Beschränkungen unterliegt, ausgenommen in Bezug auf Verbindlichkeiten, die in der Währung des betreffenden Mitglieds zahlbar sind.
 
-<sup>4.</sup> Gold oder Währungen im Besitz der Bank werden von ihr nicht zum Kauf anderer Währungen von Mitgliedern oder Nichtmitgliedern verwendet, es sei denn,
+<sup>4.</sup>
+
+Gold oder Währungen im Besitz der Bank werden von ihr nicht zum Kauf anderer Währungen von Mitgliedern oder Nichtmitgliedern verwendet, es sei denn:
 
 - i) um die Verpflichtungen der Bank im ordentlichen Geschäftsbetrieb zu erfüllen; oder
 - ii) nach einem mit den Stimmen von Direktoren, die dabei mindestens zwei Drittel der Gesamtstimmenzahl der Mitglieder vertreten, gefassten Beschluss des Direktoriums.
@@ -339,7 +349,9 @@ Die Bank soll einen Gouverneursrat, ein Direktorium, einen Präsidenten, einen o
 
 <sup>1.</sup> Alle Befugnisse der Bank stehen dem Gouverneursrat zu.
 
-<sup>2.</sup> Der Gouverneursrat kann seine Befugnisse ganz oder teilweise dem Direktorium übertragen, jedoch mit Ausnahme der Befugnis,
+<sup>2.</sup>
+
+Der Gouverneursrat kann seine Befugnisse ganz oder teilweise dem Direktorium übertragen, jedoch mit Ausnahme der Befugnis:
 
 - i) neue Mitglieder aufzunehmen und die Bedingungen für ihre Aufnahme festzusetzen,
 - ii) das genehmigte Stammkapital der Bank zu erhöhen oder herabzusetzen,
@@ -382,7 +394,7 @@ Die Bank soll einen Gouverneursrat, ein Direktorium, einen Präsidenten, einen o
 
 ###### Art. 31 Das Direktorium: Befugnisse
 
-Das Direktorium ist für die Leitung der allgemeinen Geschäftstätigkeit der Bank verantwortlich und übt zu diesem Zwecke neben den ihm in diesem Übereinkommen ausdrücklich zugewiesenen Befugnissen alle ihm vom Gouverneursrat übertragenen Befugnisse aus und hat insbesondere
+Das Direktorium ist für die Leitung der allgemeinen Geschäftstätigkeit der Bank verantwortlich und übt zu diesem Zwecke neben den ihm in diesem Übereinkommen ausdrücklich zugewiesenen Befugnissen alle ihm vom Gouverneursrat übertragenen Befugnisse aus und hat insbesondere:
 
 - i) die Arbeit des Gouverneursrats vorzubereiten;
 - ii) in Übereinstimmung mit den allgemeinen Weisungen des Gouverneursrats Entscheide über Darlehen, Garantien, Anlagen in Beteiligungskapital, Kreditaufnahmen durch die Bank, die Bereitstellung technischer Hilfe und die sonstige Geschäftstätigkeit der Bank zu treffen;
@@ -531,7 +543,7 @@ Um es der Bank zu ermöglichen, in wirksamer Weise ihren Zweck zu erfüllen und 
 
 ###### Art. 49 Rechtsstellung
 
-Die Bank besitzt volle Rechtspersönlichkeit und insbesondere die uneingeschränkte Fähigkeit,
+Die Bank besitzt volle Rechtspersönlichkeit und insbesondere die uneingeschränkte Fähigkeit:
 
 - i) Verträge zu schliessen;
 - ii) unbewegliches und bewegliches Vermögen zu erwerben und darüber zu verfügen; sowie
@@ -563,7 +575,7 @@ Jedes Mitglied behandelt den amtlichen Nachrichtenverkehr der Bank nicht weniger
 
 ###### Art. 55 Immunitäten und Vorrechte des Bankpersonals
 
-Alle Gouverneure, Direktoren, Stellvertreter, Beamten und Angestellten der Bank einschliesslich der Sachverständigen, die im Auftrag der Bank tätig sind,
+Alle Gouverneure, Direktoren, Stellvertreter, Beamten und Angestellten der Bank einschliesslich der Sachverständigen, die im Auftrag der Bank tätig sind:
 
 - i) geniessen Immunität von der Gerichtsbarkeit für ihre in amtlicher Eigenschaft vorgenommenen Handlungen, sofern nicht die Bank diese Immunität aufhebt;
 - ii) geniessen, falls sie nicht Inländer oder Staatsbürger sind, die gleiche Immunität von Einwanderungsbeschränkungen, von der Meldepflicht für Ausländer und von staatlichen Dienstpflichten sowie die gleichen Erleichterungen in Bezug auf Devisenvorschriften, wie sie die Mitglieder den in vergleichbarem Rang stehenden Vertretern, Beamten und Angestellten anderer Mitglieder gewähren; und
@@ -575,12 +587,16 @@ Alle Gouverneure, Direktoren, Stellvertreter, Beamten und Angestellten der Bank 
 
 <sup>2.</sup> Auf oder für Gehälter und sonstige Bezüge, welche die Bank ihren Direktoren, Stellvertretern, Beamten und Angestellten, einschliesslich der im Auftrag der Bank tätigen Sachverständigen, zahlt, werden keine Steuern erhoben, es sei denn, dass ein Mitglied mit seiner Ratifikations‑ oder Annahmeurkunde eine Erklärung hinterlegt, wonach es sich und seinen Gebietskörperschaften das Recht vorbehält, die von der Bank an seine eigenen Staatsbürger oder Staatsangehörigen bezahlten Gehälter und sonstigen Bezüge zu besteuern.
 
-<sup>3.</sup> Von der Bank ausgegebene Obligationen oder Wertpapiere, einschliesslich der darauf entfallenden Dividenden oder Zinsen, gleichviel in wessen Besitz sie sich befinden, unterliegen keiner Steuer,
+<sup>3.</sup>
+
+Von der Bank ausgegebene Obligationen oder Wertpapiere, einschliesslich der darauf entfallenden Dividenden oder Zinsen, gleichviel in wessen Besitz sie sich befinden, unterliegen keiner Steuer:
 
 - i) die solche Obligationen oder Wertpapiere nur deswegen benachteiligt, weil sie von der Bank ausgegeben sind; oder
 - ii) deren einzige rechtliche Grundlage der Ort oder die Währung ist, in der diese Papiere ausgegeben werden, zahlbar sind oder bezahlt werden, oder der Ort einer von der Bank unterhaltenen Geschäftsstelle oder Geschäftseinrichtung ist.
 
-<sup>4.</sup> Von der Bank garantierte Obligationen oder Wertpapiere, einschliesslich der darauf entfallenden Dividenden oder Zinsen, gleichviel in wessen Besitz sie sich befinden, unterliegen keiner Steuer,
+<sup>4.</sup>
+
+Von der Bank garantierte Obligationen oder Wertpapiere, einschliesslich der darauf entfallenden Dividenden oder Zinsen, gleichviel in wessen Besitz sie sich befinden, unterliegen keiner Steuer:
 
 - i) die solche Obligationen oder Wertpapiere nur deswegen benachteiligt, weil sie von der Bank garantiert sind; oder
 - ii) deren einzige rechtliche Grundlage der Ort einer von der Bank unterhaltenen Geschäftsstelle oder Geschäftseinrichtung ist.
@@ -599,7 +615,9 @@ Die Bank kann nach ihrem eigenen Ermessen in jedem einzelnen Falle auf Vorrechte
 
 <sup>1.</sup> Dieses Übereinkommen kann nur durch eine Entschliessung des Gouverneursrats geändert werden, deren Annahme der Stimmen von zwei Dritteln aller Gouverneure bedarf, die dabei mindestens drei Viertel der Gesamtstimmenzahl der Mitglieder vertreten.
 
-<sup>2.</sup> Ungeachtet des Absatzes 1 ist die Einstimmigkeit im Gouverneursrat erforderlich für jede Änderung
+<sup>2.</sup>
+
+Ungeachtet des Absatzes 1 ist die Einstimmigkeit im Gouverneursrat erforderlich für jede Änderung:
 
 - i) des Rechts zum Austritt aus der Bank;
 - ii) der Haftungsbeschränkungen nach Artikel 5 Absätze 6 und 7; und
@@ -643,7 +661,9 @@ Dieses Übereinkommen tritt in Kraft, wenn die Ratifikations‑ oder Annahmeurku
 
 <sup>1.</sup> Sobald dieses Übereinkommen in Kraft tritt, ernennt jedes Mitglied einen Gouverneur, und der Exekutivsekretär der Wirtschaftskommission der Vereinten Nationen für Asien und den Fernen Osten beruft die Eröffnungsversammlung des Gouverneursrats ein.
 
-<sup>2.</sup> An seiner Eröffnungssitzung trifft der Gouverneursrat
+<sup>2.</sup>
+
+An seiner Eröffnungssitzung trifft der Gouverneursrat:
 
 - i) Vorkehren für die Wahl der Direktoren der Bank nach Artikel 30 Absatz 1 dieses Übereinkommens; und
 - ii) Vorkehren für die Bestimmung des Zeitpunktes, an dem die Bank ihre Geschäftstätigkeit aufnimmt.
@@ -817,9 +837,7 @@ Geltungsbereich am 13. Mai 2022
 | Vereinigte Staaten* | 16. August | 1966 | 22. August | 1966 |
 | Vereinigtes Königreich* | 26. September | 1966 | 26. September | 1966 |
 | Vietnam | 22. September | 1966 | 22. September | 1966 |
-| * Vorbehalte und Erklärungen siehe hiernach.Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme der Vorbehalte und Erklärungen der Schweiz. |  |  |  |  |
-| <sup>a</sup> Aufnahme gemäss Art. 3 Abs. 2. |  |  |  |  |
-| <sup>b</sup> Aufnahme gemäss Art. 3 Abs. 3. |  |  |  |  |
+| * Vorbehalte und Erklärungen siehe hiernach.Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme der Vorbehalte und Erklärungen der Schweiz. Die französischen und englischen Texte können auf der Internetseite der Organisation der Vereinten Nationen (UNO): http://treaties.un.org eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.<sup>a</sup> Aufnahme gemäss Art. 3 Abs. 2.<sup>b</sup> Aufnahme gemäss Art. 3 Abs. 3. |  |  |  |  |
 
 Vorbehalte und Erklärungen
 
@@ -828,3 +846,4 @@ Schweiz
 Gemäss Artikel 56 Absatz 2 des Übereinkommens über die Errichtung der Asiatischen Entwicklungsbank behält sich die Schweiz das Recht vor, die Gehälter und sonstigen Bezüge, die von der Bank an Schweizerbürger mit Wohnsitz in der Schweiz ausbezahlt werden, der Einkommenssteuer der Eidgenossenschaft, der Kantone und Gemeinden zu unterstellen.
 
 [^1]: AS 1971 858
+[^2]: Fassung gemäss Resolution Nr. 437 des Gouverneursrats vom 30. Nov. 2025 (Streichung der Begrenzung für die Darlehensvergabe), in Kraft für die Schweiz seit 1. März 2026 (AS 2026 121).
