@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "720.71"
 title: "Vollziehungsverordnung zum Bundesgesetz über Fuss- und Wanderwege"
 lang: "de"
-version: "2016-06-01"
-source: "https://gdb.ow.ch/api/de/texts_of_law/720.71/versions/1706/show_as_json"
+version: "2026-03-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/720.71/versions/1983/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13245"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Vollziehungsverordnung<br>zum Bundesgesetz über Fuss- und Wanderwege
 
 (VV FWG)
 
-vom 19.10.1989 (Stand 01.06.2016)
+vom 19.10.1989 (Stand 01.03.2026)
 
 Der Kantonsrat des Kantons Obwalden erlässt,
 
@@ -41,11 +41,11 @@ als Verordnung:
 
 ###### Art. 4 Verfahren
 
-<sup>1</sup> Die Betroffenen sowie die interessierten Organisationen und Bundesstellen sind bei der Richtplanung anzuhören.
+<sup>1</sup> Für den Erlass, die Überarbeitung und die Anpassung des kommunalen Richtplans für das Fusswegnetz gilt sinngemäss das Verfahren für den Erlass der kommunalen Richtpläne gemäss dem Planungs- und Baugesetz[^3]. \*
 
-<sup>2</sup> Die zuständige Behörde verabschiedet den Entwurf des Richtplanes zuhanden der öffentlichen Planauflage. Der Planentwurf ist sodann unter Bekanntgabe im Amtsblatt während 90 Tagen öffentlich aufzulegen. Die zuständige Behörde sorgt während der ersten 60 Tage der Auflagefrist für eine zweckmässige Information der Öffentlichkeit über den Richtplanentwurf. Sie lädt die privaten Fachorganisationen, die kantonalen Amtsstellen, welche raumwirksame Aufgaben erfüllen, die Nachbargemeinden, die Nachbarkantone (für die Wanderwege) und den Bund zur Vernehmlassung ein.
+<sup>2</sup> Im Genehmigungsentscheid darf das Bau- und Raumentwicklungsdepartement nach vorheriger Anhörung der Einwohnergemeinde Änderungen vornehmen. \*
 
-<sup>3</sup> Während der Auflagefrist kann jedermann zu den Fussweg-Richtplanentwürfen beim Einwohnergemeinderat und zu den Wanderweg-Richtplanentwürfen beim Regierungsrat schriftlich Einwendungen erheben. Die zuständige Behörde nimmt zu diesen Einwendungen Stellung und bestimmt dafür das Verfahren. \*
+<sup>3</sup> Für den Erlass, die Überarbeitung und die Anpassung des kantonalen Richtplans für das Wanderwegnetz gilt sinngemäss das Verfahren für den Erlass des kantonalen Richtplans gemäss dem Planungs- und Baugesetz[^4]. \*
 
 <sup>4</sup> Nach erfolgter Bereinigung wird der Richtplan für das Fusswegnetz vom Einwohnergemeinderat, der Richtplan für das Wanderwegnetz vom Regierungsrat erlassen. \*
 
@@ -55,19 +55,7 @@ als Verordnung:
 
 <sup>2</sup> Die kantonale Fachstelle koordiniert das Wanderwegnetz mit den Nachbarkantonen sowie mit den raumwirksamen Tätigkeiten der Kantone und des Bundes.
 
-###### Art. 6 Genehmigung und Verbindlichkeit
-
-<sup>1</sup> Der Richtplan für das Fusswegnetz bedarf der Genehmigung des Regierungsrates, der im Genehmigungsentscheid nach vorheriger Anhörung der Einwohnergemeinde Änderungen vornehmen kann. \*
-
-<sup>2</sup> Der Richtplan für das Wanderwegnetz bedarf der abschliessenden Genehmigung des Kantonsrates.
-
-<sup>3</sup> Mit der Genehmigung werden die Richtpläne für die Behörden verbindlich.
-
-###### Art. 7 Überprüfung, Anpassung und Änderung
-
-<sup>1</sup> Die Richtpläne für Fuss- und Wanderwegnetze sind in der Regel alle zehn Jahre von der erlassenden Instanz zu überprüfen und nötigenfalls anzupassen.
-
-<sup>2</sup> Für die Anpassung und Änderung gilt das gleiche Verfahren wie für den Entwurf; mit Ausnahme von Gesamtüberarbeitungen ist jedoch nur eine Auflagefrist von 30 Tagen zu beachten. Geringfügige Anpassungen und Änderungen sind der Genehmigungsbehörde nur zur Kenntnis zu bringen.
+###### Art. 6–7 \* …
 
 # 2. Anlage und Erhaltung
 
@@ -91,7 +79,7 @@ als Verordnung:
 
 <sup>2</sup> Die Pläne sind auf den zuständigen Gemeindekanzleien während 20 Tagen aufzulegen. Innerhalb dieser Zeit müssen die Einsprachen schriftlich beim zuständigen Gemeinderat eingereicht werden. Die Bekanntmachung der Auflage erfolgt im Amtsblatt.
 
-<sup>3</sup> Die Einsprachen werden, soweit sie gegen die Erstellung der geplanten Wege gerichtet sind oder sich auf die Art der Ausführung, die Linienführung usw. der geplanten Wege beziehen, vom Regierungsrat erledigt. Hinsichtlich der Abtretungspflicht und der Festsetzung der Abtretungsentschädigung ist das Gesetz über die Zwangsenteignung[^3] massgebend.
+<sup>3</sup> Die Einsprachen werden, soweit sie gegen die Erstellung der geplanten Wege gerichtet sind oder sich auf die Art der Ausführung, die Linienführung usw. der geplanten Wege beziehen, vom Regierungsrat erledigt. Hinsichtlich der Abtretungspflicht und der Festsetzung der Abtretungsentschädigung ist das Gesetz über die Zwangsenteignung[^5] massgebend.
 
 ###### Art. 10 Zugangssicherung
 
@@ -172,7 +160,8 @@ geändert durch
 - Nachtrag vom 17. Dezember 1998, in Kraft seit 1. Oktober 1998 (OGS 1999, 56),
 - das Gesetz über die Aufgabenteilung zwischen Kanton und Gemeinden (Finanzpaket) vom 20. September 2001, in Kraft seit 1. Januar 2002 (OGS 2001, 83),
 - das Gesetz über die Bereinigung der amtlichen Gesetzessammlung (Bereinigungsgesetz II) vom 15. März 2007, in Kraft seit 1. August 2007 (OGS 2007, 13),
-- Einführungsgesetz zum Bundesgesetz über den Wald (kantonales Waldgesetz) vom 10. März 2016 (OGS 2016, 16), Botschaft und Vorlage des Regierungsrats vom 3. November 2015, Kantonsratssitzungen vom 28. Januar und 10. März 2016 (22.15.06), in Kraft seit 1. Juni 2016 (OGS 2016, 22)
+- Einführungsgesetz zum Bundesgesetz über den Wald (kantonales Waldgesetz) vom 10. März 2016 (OGS 2016, 16), Botschaft und Vorlage des Regierungsrats vom 3. November 2015, Kantonsratssitzungen vom 28. Januar und 10. März 2016 (22.15.06), in Kraft seit 1. Juni 2016 (OGS 2016, 22),
+- Planungs- und Baugesetz vom 4. Dezember 2025 (OGS 2026, 002), Botschaft und Vorlage des Regierungsrats vom 29. April 2025, Kantonsratsitzungen vom 23. Oktober und 4. Dezember 2025 (22.25.05), in Kraft seit 1. März 2026
 
 OGS 1989, 133
 
@@ -213,6 +202,11 @@ OGS 1989, 133
 | 15.03.2007 | 01.08.2007 | Art. 16 Abs. 5 | geändert | OGS 2007, 13 |
 | 15.03.2007 | 01.08.2007 | Art. 21 Abs. 1 | geändert | OGS 2007, 13 |
 | 10.03.2016 | 01.06.2016 | Art. 11a | eingefügt | OGS 2016, 16 |
+| 04.12.2025 | 01.03.2026 | Art. 4 Abs. 1 | geändert | 2026, 002 |
+| 04.12.2025 | 01.03.2026 | Art. 4 Abs. 2 | geändert | 2026, 002 |
+| 04.12.2025 | 01.03.2026 | Art. 4 Abs. 3 | geändert | 2026, 002 |
+| 04.12.2025 | 01.03.2026 | Art. 6 | aufgehoben | 2026, 002 |
+| 04.12.2025 | 01.03.2026 | Art. 7 | aufgehoben | 2026, 002 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -220,10 +214,15 @@ OGS 1989, 133
 |---|---|---|---|---|
 | Erlass | 19.10.1989 | 01.01.1990 | Erstfassung | OGS 1989, 133 |
 | Art. 2 Abs. 1 | 15.03.2007 | 01.08.2007 | geändert | OGS 2007, 13 |
+| Art. 4 Abs. 1 | 04.12.2025 | 01.03.2026 | geändert | 2026, 002 |
+| Art. 4 Abs. 2 | 04.12.2025 | 01.03.2026 | geändert | 2026, 002 |
 | Art. 4 Abs. 3 | 15.03.2007 | 01.08.2007 | geändert | OGS 2007, 13 |
+| Art. 4 Abs. 3 | 04.12.2025 | 01.03.2026 | geändert | 2026, 002 |
 | Art. 4 Abs. 4 | 15.03.2007 | 01.08.2007 | geändert | OGS 2007, 13 |
 | Art. 5 Abs. 1 | 15.03.2007 | 01.08.2007 | geändert | OGS 2007, 13 |
+| Art. 6 | 04.12.2025 | 01.03.2026 | aufgehoben | 2026, 002 |
 | Art. 6 Abs. 1 | 15.03.2007 | 01.08.2007 | geändert | OGS 2007, 13 |
+| Art. 7 | 04.12.2025 | 01.03.2026 | aufgehoben | 2026, 002 |
 | Art. 8 Abs. 1 | 15.03.2007 | 01.08.2007 | geändert | OGS 2007, 13 |
 | Art. 8 Abs. 2 | 15.03.2007 | 01.08.2007 | geändert | OGS 2007, 13 |
 | Art. 8 Abs. 4 | 15.03.2007 | 01.08.2007 | geändert | OGS 2007, 13 |
@@ -254,4 +253,6 @@ OGS 1989, 133
 
 [^1]: SR 704
 [^2]: GDB 101.0
-[^3]: GDB 760.1
+[^3]: GDB 710.1
+[^4]: GDB 710.1
+[^5]: GDB 760.1
