@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "173.7"
 title: "Gesetz über den Justizrat"
 lang: "fr"
-version: "2024-01-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/173.7/versions/3262/show_as_json"
+version: "2026-03-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/173.7/versions/3586/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32841"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Loi<br>sur le Conseil de la magistrature
 
 (LCDM)
 
-du 13.09.2019 (état 01.01.2024)
+du 13.09.2019 (état 01.03.2026)
 
 Le Grand Conseil du canton du Valais
 
@@ -114,11 +114,11 @@ ordonne:[^1]
 
 <sup>3</sup> A leur entrée en fonction et lors de toute modification, les membres du Conseil de la magistrature signalent leurs liens d'intérêts tels que définis dans le règlement d'organisation. Le président du Conseil de la magistrature établit un registre public des indications fournies et le publie sur le site officiel du Conseil de la magistrature.
 
-###### Art. 11 Rémunération
+###### Art. 11 Rémunération et décharge \*
 
 <sup>1</sup> Le président du Conseil de la magistrature perçoit un montant d'honoraires annuel forfaitaire de 3'000 francs.
 
-<sup>2</sup> Les juges et les procureurs ne perçoivent aucune indemnité de fonction.
+<sup>2</sup> Les juges et les procureurs ne perçoivent aucune indemnité de fonction. Ils ont droit à une décharge dans leur activité. Les modalités de leur décharge sont fixées par le Tribunal cantonal, respectivement par le ministère public. \*
 
 <sup>3</sup> Les autres membres perçoivent les mêmes indemnités de fonction journalières, demi-journalières et horaires que celles allouées aux députés.
 
@@ -148,7 +148,7 @@ ordonne:[^1]
 
 ###### Art. 16 Secrétariat
 
-<sup>1</sup> Le Conseil de la magistrature dispose de son propre secrétariat composé de juristes et de personnel administratif.
+<sup>1</sup> Le Conseil de la magistrature dispose de son propre secrétariat composé de juristes ou de personnel administratif. \*
 
 ###### Art. 17 Rapports
 
@@ -228,7 +228,7 @@ ordonne:[^1]
 
 ###### Art. 25 Prescription
 
-<sup>1</sup> La responsabilité disciplinaire est prescrite si aucune procédure disciplinaire n'est ouverte dans le délai d'une année après la découverte du manquement aux devoirs de fonction et dans tous les cas cinq ans après le dernier manquement aux dits devoirs.
+<sup>1</sup> La responsabilité disciplinaire est prescrite si aucune procédure disciplinaire n'est ouverte dans le délai de 2 ans après la découverte du manquement aux devoirs de fonction et dans tous les cas 5 ans après le dernier manquement auxdits devoirs. \*
 
 <sup>2</sup> La prescription est suspendue pendant la durée des procédures de recours concernant la procédure disciplinaire.
 
@@ -412,6 +412,10 @@ RCV RO/AGS 2020-054
 | 07.09.2023 | 01.01.2024 | Art. 3 al. 1, b) | modifié | RO/AGS 2023-130 |
 | 07.09.2023 | 01.01.2024 | Art. 5 al. 1, a) | modifié | RO/AGS 2023-130 |
 | 07.09.2023 | 01.01.2024 | Art. 24 al. 2 | modifié | RO/AGS 2023-130 |
+| 13.11.2025 | 01.03.2026 | Art. 11 | titre modifié | RO/AGS 2026-027 |
+| 13.11.2025 | 01.03.2026 | Art. 11 al. 2 | modifié | RO/AGS 2026-027 |
+| 13.11.2025 | 01.03.2026 | Art. 16 al. 1 | modifié | RO/AGS 2026-027 |
+| 13.11.2025 | 01.03.2026 | Art. 25 al. 1 | modifié | RO/AGS 2026-027 |
 
 # Tableau des modifications par disposition
 
@@ -420,8 +424,12 @@ RCV RO/AGS 2020-054
 | Acte législatif | 13.09.2019 | 01.09.2020 | première version | RO/AGS 2020-054 |
 | Art. 3 al. 1, b) | 07.09.2023 | 01.01.2024 | modifié | RO/AGS 2023-130 |
 | Art. 5 al. 1, a) | 07.09.2023 | 01.01.2024 | modifié | RO/AGS 2023-130 |
+| Art. 11 | 13.11.2025 | 01.03.2026 | titre modifié | RO/AGS 2026-027 |
+| Art. 11 al. 2 | 13.11.2025 | 01.03.2026 | modifié | RO/AGS 2026-027 |
+| Art. 16 al. 1 | 13.11.2025 | 01.03.2026 | modifié | RO/AGS 2026-027 |
 | Art. 23 al. 1 | 11.03.2022 | 01.01.2024 | modifié | RO/AGS 2022-102 |
 | Art. 24 al. 2 | 07.09.2023 | 01.01.2024 | modifié | RO/AGS 2023-130 |
+| Art. 25 al. 1 | 13.11.2025 | 01.03.2026 | modifié | RO/AGS 2026-027 |
 | Art. 26 al. 2 | 11.03.2022 | 01.01.2024 | modifié | RO/AGS 2022-102 |
 | Art. 26 al. 5 | 11.03.2022 | 01.01.2024 | modifié | RO/AGS 2022-102 |
 | Art. 27 al. 1 | 11.03.2022 | 01.01.2024 | modifié | RO/AGS 2022-102 |

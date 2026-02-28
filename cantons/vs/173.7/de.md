@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "173.7"
 title: "Gesetz über den Justizrat"
 lang: "de"
-version: "2024-01-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/173.7/versions/3262/show_as_json"
+version: "2026-03-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/173.7/versions/3586/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32841"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über den Justizrat
 
 (GJR)
 
-vom 13.09.2019 (Stand 01.01.2024)
+vom 13.09.2019 (Stand 01.03.2026)
 
 Der Grosse Rat des Kantons Wallis
 
@@ -114,11 +114,11 @@ beschliesst:[^1]
 
 <sup>3</sup> Die Mitglieder des Justizrates legen bei Amtsantritt und bei jeder erfolgten Änderung die im Organisationsreglement umschriebenen Interessenbindungen offen. Der Präsident des Justizrates erstellt ein öffentlich einsehbares Register mit den gemachten Angaben und veröffentlicht es auf der offiziellen Website des Justizrates.
 
-###### Art. 11 Entschädigung
+###### Art. 11 Entschädigung und Entlastung \*
 
 <sup>1</sup> Der Präsident des Justizrates erhält ein Pauschalhonorar von jährlich 3'000 Franken.
 
-<sup>2</sup> Die Richter und Staatsanwälte erhalten keine Amtsentschädigung.
+<sup>2</sup> Die Richter und Staatsanwälte erhalten keine Amtsentschädigung. Sie haben Anspruch auf eine Entlastung von ihrer Tätigkeit. Die Modalitäten ihrer Entlastung werden vom Kantonsgericht beziehungsweise von der Staatsanwaltschaft festgelegt. \*
 
 <sup>3</sup> Die übrigen Mitglieder erhalten die gleiche Amtsentschädigung wie sie den Grossräten pro Tag, Halbtag oder pro Stunde gewährt wird.
 
@@ -148,7 +148,7 @@ beschliesst:[^1]
 
 ###### Art. 16 Sekretariat
 
-<sup>1</sup> Der Justizrat verfügt über ein eigenes Sekretariat, das sich aus Juristen und Verwaltungspersonal zusammensetzt.
+<sup>1</sup> Der Justizrat verfügt über ein eigenes Sekretariat, das sich aus Juristen oder Verwaltungspersonal zusammensetzt. \*
 
 ###### Art. 17 Berichte
 
@@ -228,7 +228,7 @@ beschliesst:[^1]
 
 ###### Art. 25 Verjährung
 
-<sup>1</sup> Die disziplinarische Verantwortlichkeit verjährt, wenn innert Frist eines Jahres nach Bekanntwerden der Dienstpflichtverletzung kein Disziplinarverfahren eröffnet wurde und in jedem Fall fünf Jahre nach der letzten Verletzung dieser Pflichten.
+<sup>1</sup> Die disziplinarische Verantwortlichkeit verjährt, wenn innert 2 Jahren nach Bekanntwerden der Dienstpflichtverletzung kein Disziplinarverfahren eröffnet wurde und in jedem Fall 5 Jahre nach der letzten Verletzung dieser Pflichten. \*
 
 <sup>2</sup> Während eines Beschwerdeverfahrens betreffend das Disziplinarverfahren wird die Verjährung unterbrochen.
 
@@ -412,6 +412,10 @@ CSW RO/AGS 2020-054
 | 07.09.2023 | 01.01.2024 | Art. 3 Abs. 1, b) | geändert | RO/AGS 2023-130 |
 | 07.09.2023 | 01.01.2024 | Art. 5 Abs. 1, a) | geändert | RO/AGS 2023-130 |
 | 07.09.2023 | 01.01.2024 | Art. 24 Abs. 2 | geändert | RO/AGS 2023-130 |
+| 13.11.2025 | 01.03.2026 | Art. 11 | Titel geändert | RO/AGS 2026-027 |
+| 13.11.2025 | 01.03.2026 | Art. 11 Abs. 2 | geändert | RO/AGS 2026-027 |
+| 13.11.2025 | 01.03.2026 | Art. 16 Abs. 1 | geändert | RO/AGS 2026-027 |
+| 13.11.2025 | 01.03.2026 | Art. 25 Abs. 1 | geändert | RO/AGS 2026-027 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -420,8 +424,12 @@ CSW RO/AGS 2020-054
 | Erlass | 13.09.2019 | 01.09.2020 | Erstfassung | RO/AGS 2020-054 |
 | Art. 3 Abs. 1, b) | 07.09.2023 | 01.01.2024 | geändert | RO/AGS 2023-130 |
 | Art. 5 Abs. 1, a) | 07.09.2023 | 01.01.2024 | geändert | RO/AGS 2023-130 |
+| Art. 11 | 13.11.2025 | 01.03.2026 | Titel geändert | RO/AGS 2026-027 |
+| Art. 11 Abs. 2 | 13.11.2025 | 01.03.2026 | geändert | RO/AGS 2026-027 |
+| Art. 16 Abs. 1 | 13.11.2025 | 01.03.2026 | geändert | RO/AGS 2026-027 |
 | Art. 23 Abs. 1 | 11.03.2022 | 01.01.2024 | geändert | RO/AGS 2022-102 |
 | Art. 24 Abs. 2 | 07.09.2023 | 01.01.2024 | geändert | RO/AGS 2023-130 |
+| Art. 25 Abs. 1 | 13.11.2025 | 01.03.2026 | geändert | RO/AGS 2026-027 |
 | Art. 26 Abs. 2 | 11.03.2022 | 01.01.2024 | geändert | RO/AGS 2022-102 |
 | Art. 26 Abs. 5 | 11.03.2022 | 01.01.2024 | geändert | RO/AGS 2022-102 |
 | Art. 27 Abs. 1 | 11.03.2022 | 01.01.2024 | geändert | RO/AGS 2022-102 |
