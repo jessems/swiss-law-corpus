@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "210.1"
 title: "Gesetz betreffend die Einführung des Schweizerischen Zivilgesetzbuches"
 lang: "de"
-version: "2026-01-01"
-source: "https://gdb.ow.ch/api/de/texts_of_law/210.1/versions/1950/show_as_json"
+version: "2026-03-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/210.1/versions/1987/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13074"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>betreffend die Einführung des Schweizerischen Zivilgesetzbuches
 
 (EG ZGB)
 
-vom 30.04.1911 (Stand 01.01.2026)
+vom 30.04.1911 (Stand 01.03.2026)
 
 Die Landsgemeinde des Kantons Unterwalden ob dem Wald,
 
@@ -454,6 +454,10 @@ erlässt folgendes Gesetz:
 
 <sup>1</sup> Fundanzeigen (720) sind an den Einwohnergemeindepräsidenten zu richten. Derselbe ordnet dann nötigenfalls auch die Versteigerung an (721).
 
+###### Art. 103a \* Bergregal
+
+<sup>1</sup> Der Regierungsrat ist zuständig für die Genehmigung des gewerbsmässigen Abbaus von Steinen und Erden.
+
 ### 2.4.2. Nachbarrecht
 
 ###### Art. 104 Betreten des nachbarlichen Grundstückes
@@ -657,11 +661,7 @@ In diesem Falle ist voller Schadenersatz zu leisten.
 
 <sup>2</sup> Bei Enteignung von Wasserkräften kann, wo die besondern Umstände dies als angezeigt erscheinen lassen, die Entschädigung ganz oder teilweise durch Zuweisung von elektrischer Kraft geleistet werden.
 
-###### Art. 135 \* …
-
-###### Art. 136 Anbringen von Bezeichnungstafeln
-
-<sup>1</sup> Die Gemeinde- und Ortsgemeindebehörden sind berechtigt, auf Privatgrundstücken oder an Privatbauten Tafeln mit Strassennamen, Höhenbezeichnungen, Vermessungs-Versicherungspunkte, Angaben betreffend Wasser- und Lichtleitungen, sowie öffentliche Beleuchtungsvorrichtungen und dgl. anzubringen, ohne dass dafür Entschädigung verlangt werden kann. Billige Wünsche der betreffenden Eigentümer über die Art und Weise der Anbringung derartiger Einrichtungen sind tunlichst zu berücksichtigen. In Streitfällen entscheidet der Regierungsrat.
+###### Art. 135–136 \* …
 
 ###### Art. 137 Befugnisse der Gemeinden betreffend Bauten, Strassen, Anlagen, Bäume, Zierpflanzen und dgl.
 
@@ -677,11 +677,7 @@ In diesem Falle ist voller Schadenersatz zu leisten.
 
 <sup>3</sup> Die auf Grundlage dieses Artikels erlassenen Vorschriften unterliegen der Genehmigung des Regierungsrates.
 
-###### Art. 138–139 \* …
-
-###### Art. 140 Entschädigung bei veränderten Abstandsgrenzen
-
-<sup>1</sup> Wird bei der Wiederherstellung abgetragener oder abgebrannter Gebäude in Dörfern der Baugrundeigentümer zu einer veränderten Abstandsgrenze verhalten, so dass dadurch die bisherige Baufläche eine wesentliche Wertverminderung erleidet, so hat er ein Anrecht auf Entschädigung. Die Entschädigung kann auch durch Überlassung von hinter dem Grundstück gelegenem Land geleistet werden.
+###### Art. 138–140 \* …
 
 ## 2.5. Grundpfandrecht: Zinsfuss, Schatzung, Belastungsgrenze und Kündigung
 
@@ -883,7 +879,8 @@ geändert durch:
 - Nachtrag vom 28. Oktober 2021 (OGS 2021, 37), Botschaft und Vorlage des Regierungsrats vom 1. Juli 2021, Kantonsratssitzungen vom 9. September und 28. Oktober 2021 (22.21.03), in Kraft seit 1. Januar 2022 (OGS 2021, 42),
 - Nachtrag vom 27. Januar 2022 (OGS 2022, 2), Botschaft und Vorlage des Regierungsrats vom 7. April 2020, Kantonsratssitzungen vom 2. Dezember 2021 und 27. Januar 2022 (22.21.05), in Kraft seit 1. April 2022 (OGS 2022, 4),
 - Nachtrag vom 27. Januar 2022 (OGS 2022, 1), Botschaft und Vorlage des Regierungsrats vom 7. April 2020, Kantonsratssitzungen vom 2. Dezember 2021 und 27. Januar 2022 (22.21.04), in Kraft seit 1. April 2022 (OGS 2022, 5),
-- das Gesetz über das Amtsblatt und die Gesetzessammlungen vom 23. Oktober 2025 (OGS 2025, 18), Botschaft und Vorlage des Regierungsrats vom 3. Juni 2005, Kantonsratssitzungen vom 11. September und 23. Oktober 2025 (22.25.04), in Kraft seit 1. Januar 2026 (OGS 2025, 23)
+- das Gesetz über das Amtsblatt und die Gesetzessammlungen vom 23. Oktober 2025 (OGS 2025, 18), Botschaft und Vorlage des Regierungsrats vom 3. Juni 2005, Kantonsratssitzungen vom 11. September und 23. Oktober 2025 (22.25.04), in Kraft seit 1. Januar 2026 (OGS 2025, 23),
+- das Planungs- und Baugesetz vom 4. Dezember 2025 (OGS 2026, 002), Botschaft und Vorlage des Regierungsrats vom 29. April 2025, Kantonsratsitzungen vom 23. Oktober und 4. Dezember 2025 (22.25.05), in Kraft seit 1. März 2026
 
 OGS 1922, 6
 
@@ -1077,6 +1074,9 @@ OGS 1922, 6
 | 27.01.2022 | 01.04.2022 | Art. 66 Abs. 3 | eingefügt | OGS 2022, 1 |
 | 27.01.2022 | 01.04.2022 | Art. 66 Abs. 4 | eingefügt | OGS 2022, 1 |
 | 23.10.2025 | 01.01.2026 | Art. 168b Abs. 3 | geändert | OGS 2025, 18 |
+| 04.12.2025 | 01.03.2026 | Art. 103a | eingefügt | 2026, 002 |
+| 04.12.2025 | 01.03.2026 | Art. 136 | aufgehoben | 2026, 002 |
+| 04.12.2025 | 01.03.2026 | Art. 140 | aufgehoben | 2026, 002 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -1188,6 +1188,7 @@ OGS 1922, 6
 | Art. 90 | 21.05.2010 | 01.01.2011 | totalrevidiert | OGS 2010, 33 |
 | Art. 96 Abs. 1 | 15.03.2007 | 01.08.2007 | geändert | OGS 2007, 13 |
 | Art. 100 | 15.03.2007 | 01.08.2007 | aufgehoben | OGS 2007, 13 |
+| Art. 103a | 04.12.2025 | 01.03.2026 | eingefügt | 2026, 002 |
 | Art. 105 | 04.06.1972 | 04.06.1972 | aufgehoben | OGS 1973, 14 |
 | Art. 112 | 08.06.1986 | 01.01.1989 | totalrevidiert | OGS 1986, 117 |
 | Art. 115 | 08.06.1986 | 01.01.1989 | totalrevidiert | OGS 1986, 117 |
@@ -1199,9 +1200,11 @@ OGS 1922, 6
 | Art. 128<sup>bis</sup> | 31.05.2001 | 01.01.2002 | aufgehoben | OGS 2001, 82 |
 | Art. 133 | 04.06.1972 | 04.06.1972 | aufgehoben | OGS 1973, 14 |
 | Art. 135 | 04.06.1972 | 04.06.1972 | aufgehoben | OGS 1973, 14 |
+| Art. 136 | 04.12.2025 | 01.03.2026 | aufgehoben | 2026, 002 |
 | Art. 137 Abs. 1, 1. | 04.06.1972 | 04.06.1972 | aufgehoben | OGS 1973, 14 |
 | Art. 138 | 04.06.1972 | 04.06.1972 | aufgehoben | OGS 1973, 14 |
 | Art. 139 | 04.06.1972 | 04.06.1972 | aufgehoben | OGS 1973, 14 |
+| Art. 140 | 04.12.2025 | 01.03.2026 | aufgehoben | 2026, 002 |
 | Art. 141 | 08.06.1986 | 01.01.1989 | aufgehoben | OGS 1986, 117 |
 | Art. 142 | 08.06.1986 | 01.01.1989 | aufgehoben | OGS 1986, 117 |
 | Art. 143 | 08.06.1986 | 01.01.1989 | aufgehoben | OGS 1986, 117 |
