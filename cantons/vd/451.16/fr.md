@@ -3,1163 +3,612 @@ jurisdiction: "VD"
 number: "451.16"
 title: "LOI sur la protection du patrimoine culturel immobilier"
 lang: "fr"
-version: "2022-06-01"
-source: "https://www.lexfind.ch/tolv/239331/fr"
+version: "2026-03-01"
+source: "https://prestations.vd.ch/pub/blv-publication/actes/consolide/451.16?id=f984aee9-7a19-49c1-9536-8b97cda27a78"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33933"
-format: "pdf"
+format: "portal-html"
 ---
 
-Entrée en vigueur dès le 01.06.2022 (Actuelle)
-Document généré le : 02.05.2024
-
 LOI
+
 sur la protection du patrimoine culturel immobilier
+
 (LPrPCI)
 
-451.16
-
 du 30 novembre 2021
+
 LE GRAND CONSEIL DU CANTON DE VAUD
+
 vu le projet de loi présenté par le Conseil d'Etat
+
 décrète
 
-Chapitre I
-Art. 1
+# Chapitre I Dispositions générales
 
-Dispositions générales
-Buts
+###### Art. 1 Buts
 
-1 La présente loi a pour but, dans l'intérêt de la communauté :
+<sup>1</sup> La présente loi a pour but, dans l'intérêt de la communauté :
 
-a.
+- a. d'identifier, de protéger et de conserver le patrimoine culturel immobilier ;
+- b. de promouvoir toute mesure éducative et de formation relative à la protection du patrimoine culturel immobilier ;
+- c. de permettre et faciliter la recherche scientifique du patrimoine culturel immobilier et d'en promouvoir la diffusion et la valorisation des résultats.
 
-d'identifier, de protéger et de conserver le patrimoine culturel immobilier ;
+###### Art. 2 Champ d'application
 
-b.
+<sup>1</sup> La présente loi s'applique au patrimoine culturel immobilier sis dans le Canton de Vaud.
 
-de promouvoir toute mesure éducative et de formation relative à la protection du patrimoine culturel
-immobilier ;
+###### Art. 3 Définition
 
-c.
+<sup>1</sup> Mérite d'être protégé au sens de la présente loi, le patrimoine culturel immobilier défini à l'alinéa 2 qui présente un intérêt archéologique, historique, architectural, technique, éducatif, culturel, esthétique, artistique, scientifique ou urbanistique.
 
-de permettre et faciliter la recherche scientifique du patrimoine culturel immobilier et d'en
-promouvoir la diffusion et la valorisation des résultats.
+<sup>2</sup> Le patrimoine culturel immobilier comprend :
 
-Art. 2
+- a. tout objet bâti ainsi que les monuments préhistoriques et historiques, qu'il s'agisse de construction isolée ou d'ensemble ainsi que leur environnement, lorsque ce dernier participe à l'intérêt du site ou du bâtiment ;
+- b. les sites construits ;
+- c. les parcs et jardins historiques ;
+- d. les sites archéologiques ;
+- e. les choses mobilières indissociables des objets bâtis et les objets archéologiques provenant notamment des sites archéologiques ;
+- f. les objets navals lacustres.
 
-Champ d'application
+###### Art. 4 Principes
 
-1 La présente loi s'applique au patrimoine culturel immobilier sis dans le Canton de Vaud.
+<sup>1</sup> Les objets définis à l'article 3 sont protégés conformément à la présente loi. Aucune atteinte ne peut être portée au patrimoine culturel immobilier qui en altère le caractère ou la substance. En cas d'atteinte ou de danger imminent, l'autorité compétente prend les mesures de sauvegarde appropriées, prévues notamment aux articles 9 et 10 de la présente loi.
 
-Art. 3
+<sup>2</sup> Dans leurs décisions, les autorités prennent en compte la protection du patrimoine culturel immobilier et les intérêts de la loi cantonale sur l'énergie du 16 mai 2006[^1] (LVLEne ; BLV 730.01). Afin de concilier les intérêts divergents, le Conseil d'Etat élabore une directive interne.
 
-Définition
+<sup>3</sup> Les autorités, collectivités, propriétaires ainsi que toute personne concernée veillent à prendre soin du patrimoine culturel immobilier.
 
-1 Mérite d'être protégé au sens de la présente loi, le patrimoine culturel immobilier défini à l'alinéa 2 qui
+# Chapitre II Autorités
 
-présente un intérêt archéologique, historique, architectural, technique, éducatif, culturel, esthétique,
-artistique, scientifique ou urbanistique.
-2 Le patrimoine culturel immobilier comprend :
+###### Art. 5 Collaboration
 
-a.
+<sup>1</sup> Pour la sauvegarde du patrimoine culturel immobilier, l'Etat collabore avec les communes, les autres cantons et la Confédération, les propriétaires de biens immobiliers, les institutions et organisations œuvrant pour la sauvegarde du patrimoine culturel immobilier et mobilier.
 
-tout objet bâti ainsi que les monuments préhistoriques et historiques, qu'il s'agisse de construction
-isolée ou d'ensemble ainsi que leur environnement, lorsque ce dernier participe à l'intérêt du site ou
-du bâtiment ;
+## Section I CONSEIL D'ETAT
 
-b.
+###### Art. 6 Compétences du Conseil d'Etat
 
-les sites construits ;
+<sup>1</sup> Indépendamment des autres compétences qui lui sont attribuées par la présente loi ou son règlement d'application, le Conseil d'Etat :
 
-c.
+- a. tranche les conflits de compétence que pourrait soulever l'application de la présente loi ;
+- b. prend toutes les mesures utiles pour assurer la collaboration avec les autorités des autres cantons en matière de protection du patrimoine culturel immobilier ;
+- c. définit dans le règlement d'application le cercle des titulaires de droits réels visés par la présente loi.
 
-les parcs et jardins historiques ;
+<sup>2</sup> Le Conseil d'Etat exerce la haute surveillance en matière de protection du patrimoine culturel immobilier.
 
-d.
+## Section II DEPARTEMENT
 
-les sites archéologiques ;
+###### Art. 7 Autorité cantonale compétente
 
-1
+<sup>1</sup> L'exécution de la présente loi relève du département en charge de la protection du patrimoine culturel immobilier[^2] (ci-après : le département).
 
-e.
+<sup>2</sup> Le département propose, coordonne et met en œuvre les mesures nécessaires pour assurer la protection du patrimoine culturel immobilier.
 
-les choses mobilières indissociables des objets bâtis et les objets archéologiques provenant
-notamment des sites archéologiques ;
+<sup>3</sup> Afin d'assurer la meilleure protection du patrimoine culturel immobilier, le département collabore avec les différents services de l'Etat, notamment ceux en charge de l'énergie et de la protection de la nature, du paysage et de l'environnement[^2], ainsi qu'avec celui en charge de la culture[^2]. Le règlement fixe les modalités.
 
-f.
+## Section III COMMUNES
 
-les objets navals lacustres.
+###### Art. 8 Compétences communales
 
-Art. 4
+<sup>1</sup> Les communes participent à la protection du patrimoine culturel immobilier et prennent les mesures suivantes à cet effet :
 
-Principes
+- a. elles réglementent la protection du patrimoine culturel immobilier, en particulier celui d'importance locale ou ne faisant l'objet d'aucune mesure de protection cantonale ;
+- b. dans leur planification, elles intègrent les inventaires fédéraux prévus à l'article 5 de la loi fédérale du 1er juillet 1966 sur la protection de la nature et du paysage (LPN)[^3], les inventaires d'importance régionale, le recensement architectural, les objets inscrits à l'inventaire ou classés ainsi que les sites et les régions archéologiques. Pour ce faire, elles se basent sur le préavis du département ;
+- c. dans le cadre de l'octroi des permis de construire, elles prennent en considération les objectifs de sauvegarde énoncés par les inventaires fédéraux prévus à l'article 5 LPN et favorisent la préservation des objets du patrimoine culturel immobilier en se basant sur le recensement et les décisions de classement et d'inscription à l'inventaire mentionnés à la lettre b ;
+- d. elles transmettent pour préavis au département toute demande d'autorisation de construire, respectivement de dispense d'autorisation visant le patrimoine culturel immobilier d'importance locale et si elles l'estiment nécessaire, les demandes d'autorisation relatives à des bâtiments considérés comme bien intégrés. Le règlement fixe les modalités. Une délégation de compétence du département aux municipalités est possible par convention de droit public ;
+- e. elles informent le département dès qu'elles constatent un danger menaçant le patrimoine culturel immobilier ;
+- f. elles requièrent le préavis du département pour tous les travaux non assujettis à autorisation de construire annoncés touchant un site archéologique répertorié.
 
-1 Les objets définis à l'article 3 sont protégés conformément à la présente loi. Aucune atteinte ne peut
+# Chapitre III Dispositions spéciales
 
-être portée au patrimoine culturel immobilier qui en altère le caractère ou la substance. En cas
-d'atteinte ou de danger imminent, l'autorité compétente prend les mesures de sauvegarde appropriées,
-prévues notamment aux articles 9 et 10 de la présente loi.
-2 Dans leurs décisions, les autorités prennent en compte la protection du patrimoine culturel immobilier
+###### Art. 9 Mesures conservatoires
 
-et les intérêts de la loi cantonale sur l'énergie du 16 mai 2006[A] (LVLEne ; BLV 730.01). Afin de concilier
-les intérêts divergents, le Conseil d'Etat élabore une directive interne.
+<sup>1</sup> Le département peut prendre toutes les mesures nécessaires pour protéger le patrimoine culturel immobilier menacé, indépendamment de l'éventuelle mesure de protection dont il fait l'objet.
 
-3 Les autorités, collectivités, propriétaires ainsi que toute personne concernée veillent à prendre soin du
+<sup>2</sup> Il peut notamment ordonner :
 
-patrimoine culturel immobilier.
+- a. l'arrêt immédiat de travaux ;
+- b. le rétablissement de l'état antérieur ;
+- c. l'exécution de travaux de consolidation ou d'entretien ;
+- d. la mise en place d'ouvrages de protection.
 
-[A] Loi du 16.05.2006 sur l'énergie (BLV 730.01)
+<sup>3</sup> Le département peut ordonner des fouilles archéologiques d'urgence dans le cadre de l'exécution de travaux dans le sol ou sous les eaux mettant au jour des traces matérielles de l'activité humaine passée.
 
-Chapitre II
-Art. 5
+<sup>4</sup> En cas d'inexécution des mesures ordonnées, le département peut faire réaliser les travaux aux frais du propriétaire défaillant.
 
-Autorités
+<sup>5</sup> En cas de danger imminent, le département peut intervenir sans sommation préalable.
 
-Collaboration
+###### Art. 10 Validité des mesures conservatoires
 
-1 Pour la sauvegarde du patrimoine culturel immobilier, l'Etat collabore avec les communes, les autres
+<sup>1</sup> Les mesures conservatoires prévues par l'article 9, alinéa 2, lettres a, c et d de la présente loi sont caduques après six mois à compter de leur notification, à moins qu'une enquête publique en vue du classement de l'objet n'ait été ouverte. En cas de nécessité, le département peut prolonger ce délai de six mois au plus.
 
-cantons et la Confédération, les propriétaires de biens immobiliers, les institutions et organisations
-œuvrant pour la sauvegarde du patrimoine culturel immobilier et mobilier.
+###### Art. 11 Hypothèque légale
 
-Section I
-Art. 6
+<sup>1</sup> Les frais engagés par l'Etat en application de l'article 9 sont garantis par une hypothèque légale, conformément au code de droit privé judiciaire vaudois[^4].
 
-CONSEIL D'ETAT
-Compétences du Conseil d'Etat
+<sup>2</sup> L'hypothèque d'un montant supérieur à mille francs est inscrite au Registre foncier sur réquisition du département avec indication du nom du débiteur et des immeubles grevés. La réquisition est accompagnée d'une copie de la décision prévoyant l'hypothèque légale conforme à l'originale ainsi que, le cas échéant, des décisions prises par l'autorité de recours.
 
-1 Indépendamment des autres compétences qui lui sont attribuées par la présente loi ou son règlement
+# Chapitre IV Identification et mesures de protection
 
-d'application, le Conseil d'Etat :
-a.
+###### Art. 12 Identification et mesures de protection du patrimoine culturel immobilier
 
-tranche les conflits de compétence que pourrait soulever l'application de la présente loi ;
+<sup>1</sup> L'identification du patrimoine culturel immobilier est assurée au moyen du recensement architectural.
 
-b.
+<sup>2</sup> La protection du patrimoine culturel immobilier est assurée par l'inscription à l'inventaire et par le classement.
 
-prend toutes les mesures utiles pour assurer la collaboration avec les autorités des autres cantons
-en matière de protection du patrimoine culturel immobilier ;
+<sup>3</sup> Les sites archéologiques sont répertoriés spécifiquement sur la carte y relative.
 
-c.
+<sup>4</sup> Le recensement, l'inventaire et la carte des sites archéologiques sont continuellement mis à jour par le département.
 
-définit dans le règlement d'application le cercle des titulaires de droits réels visés par la présente loi.
+###### Art. 13 Investigations
 
-2 Le Conseil d'Etat exerce la haute surveillance en matière de protection du patrimoine culturel
+<sup>1</sup> Le département peut moyennant préavis procéder aux recherches nécessaires pour déterminer la note à attribuer aux objets relevant de la présente loi, ou pour inscrire un objet à l'inventaire, le classer ou le localiser.
 
-immobilier.
+<sup>2</sup> Moyennant annonce préalable, il peut notamment visiter l'objet et le site concernés, exécuter des relevés photographiques, lever des plans, faire des recherches dans les archives, consulter des pièces relatives à l'objet ou procéder à des recherches archéologiques. Il assure la conservation de la documentation produite grâce aux recherches effectuées.
 
-2
+<sup>3</sup> Le propriétaire est tenu d'offrir son concours en produisant les documents dont il dispose et en donnant l'accès au bien concerné.
 
-Section II
-Art. 7
+## Section I RECENSEMENT
 
-DEPARTEMENT
-Autorité cantonale compétente
+###### Art. 14 Recensement architectural[^5]
 
-1 L'exécution de la présente loi relève du département en charge de la protection du patrimoine culturel
+<sup>1</sup> Le recensement architectural permet d'identifier, de connaître, d'évaluer et de répertorier le patrimoine culturel immobilier, à l'exclusion des sites archéologiques et des objets navals lacustres.
 
-immobilier[B] (ci-après : le département).
+<sup>2</sup> Le département établit le recensement en collaboration avec les communes en prenant notamment en compte les inventaires fédéraux.
 
-2 Le département propose, coordonne et met en œuvre les mesures nécessaires pour assurer la
+<sup>2bis</sup> Les frais découlant de l'établissement du recensement architectural sont supportés conjointement par l'Etat et les communes. La part communale est fixée par le département en fonction du nombre de bâtiments référencés sis sur le territoire communal, calculé selon l'identificateur fédéral de bâtiment (EGID). La part communale à une révision du recensement architectural est au minimum de CHF 20'000.- et au maximum de CHF 400'000.-. Le règlement fixe le montant forfaitaire par bâtiment ainsi que les modalités de la participation financière communale.
 
-protection du patrimoine culturel immobilier.
+<sup>3</sup> Une note est attribuée à chaque objet recensé. Des notes de sites peuvent être attribuées si cela se justifie. La signification de chaque note est donnée par le règlement d'application de la présente loi.
 
-3 Afin d'assurer la meilleure protection du patrimoine culturel immobilier, le département collabore avec
+<sup>4</sup> Le recensement est public.
 
-les différents services de l'Etat, notamment ceux en charge de l'énergie et de la protection de la nature,
-du paysage et de l'environnement[B], ainsi qu'avec celui en charge de la culture[B]. Le règlement fixe les
-modalités.
-[B]
+## Section II INSCRIPTION A L'INVENTAIRE
 
-Voir l'organigramme de l'Etat de Vaud
+###### Art. 15 Inscription à l'inventaire
 
-Section III
-Art. 8
+<sup>1</sup> Sont inscrits à l'inventaire les objets définis à l'article 3 méritant d'être protégés qui nécessitent une surveillance du département.
 
-COMMUNES
-Compétences communales
+<sup>2</sup> L'inventaire est public.
 
-1 Les communes participent à la protection du patrimoine culturel immobilier et prennent les mesures
+###### Art. 16 Procédure
 
-suivantes à cet effet :
-a.
+<sup>1</sup> Lorsque le département envisage l'inscription d'un objet à l'inventaire, il informe préalablement, par acte écrit recommandé :
 
-elles réglementent la protection du patrimoine culturel immobilier, en particulier celui d'importance
-locale ou ne faisant l'objet d'aucune mesure de protection cantonale ;
+- a. les titulaires de droits réels sur l'objet en question ;
+- b. la commune concernée.
 
-b.
+<sup>2</sup> Les personnes consultées disposent d'un délai de 20 jours ouvrables pour déposer leurs observations.
 
-dans leur planification, elles intègrent les inventaires fédéraux prévus à l'article 5 de la loi fédérale du
-1er juillet 1966 sur la protection de la nature et du paysage (LPN)[C], les inventaires d'importance
-régionale, le recensement architectural, les objets inscrits à l'inventaire ou classés ainsi que les sites
-et les régions archéologiques. Pour ce faire, elles se basent sur le préavis du département ;
+<sup>3</sup> Dès l'ouverture de la procédure au sens de l'alinéa 1, le titulaire de droits réels sur l'objet concerné ne peut procéder à des travaux sans autorisation préalable du département.
 
-c.
+###### Art. 17 Décision d'inscrire un objet à l'inventaire
 
-dans le cadre de l'octroi des permis de construire, elles prennent en considération les objectifs de
-sauvegarde énoncés par les inventaires fédéraux prévus à l'article 5 LPN et favorisent la préservation
-des objets du patrimoine culturel immobilier en se basant sur le recensement et les décisions de
-classement et d'inscription à l'inventaire mentionnés à la lettre b ;
+<sup>1</sup> La décision d'inscrire un objet à l'inventaire est prise par le département.
 
-d.
+<sup>2</sup> Elle est notifiée à toutes les personnes et entités concernées ainsi qu'à la commune.
 
-elles transmettent pour préavis au département toute demande d'autorisation de construire,
-respectivement de dispense d'autorisation visant le patrimoine culturel immobilier d'importance
-locale et si elles l'estiment nécessaire, les demandes d'autorisation relatives à des bâtiments
-considérés comme bien intégrés. Le règlement fixe les modalités. Une délégation de compétence du
-département aux municipalités est possible par convention de droit public ;
+<sup>3</sup> L'inscription d'un objet à l'inventaire est publiée dans la «Feuille des avis officiels du Canton de Vaud». Les associations d'importance cantonale qui, aux termes de leurs statuts, se vouent à la protection du patrimoine culturel immobilier, en sont informées.
 
-e.
+###### Art. 18 Mention au registre foncier
 
-elles informent le département dès qu'elles constatent un danger menaçant le patrimoine culturel
-immobilier ;
+<sup>1</sup> L'inscription à l'inventaire est mentionnée au registre foncier, conformément à l'article 962 du Code civil suisse[^6], sur réquisition du département.
 
-f.
+###### Art. 19 Contenu de l'inscription à l'inventaire
 
-elles requièrent le préavis du département pour tous les travaux non assujettis à autorisation de
-construire annoncés touchant un site archéologique répertorié.
-[C] Ordonnance du 16.01.1991 sur la protection de la nature et du paysage, RS 451.1
+<sup>1</sup> L'inscription à l'inventaire comprend :
 
-3
+- a. la désignation et la description de l'objet inscrit ;
+- b. l'intérêt qu'il présente ;
+- c. le cas échéant, de la documentation et des photographies récentes.
 
-Chapitre III
-Art. 9
+###### Art. 20 Étendue de l'inscription à l'inventaire
 
-Dispositions spéciales
+<sup>1</sup> Sauf décision contraire, l'inscription à l'inventaire s'étend à l'ensemble de l'objet, y compris la parcelle sur laquelle il se situe. Au besoin, un plan accompagnant l'inscription à l'inventaire délimite l'aire géographique d'application de la décision.
 
-Mesures conservatoires
+###### Art. 21 Effets de l'inscription à l'inventaire
 
-1 Le département peut prendre toutes les mesures nécessaires pour protéger le patrimoine culturel
+<sup>1</sup> Le titulaire d'un droit réel sur un objet inscrit à l'inventaire a l'obligation d'annoncer au département tous travaux envisagés sur cet objet.
 
-immobilier menacé, indépendamment de l'éventuelle mesure de protection dont il fait l'objet.
-2 Il peut notamment ordonner :
+<sup>2</sup> Il prend contact avec le département avant l'élaboration du projet définitif et la demande de permis (demande préalable).
 
-a.
+<sup>3</sup> Aucune intervention sur l'objet inscrit ne peut avoir lieu avant que le département n'ait délivré l'autorisation y relative.
 
-l'arrêt immédiat de travaux ;
+<sup>4</sup> L'autorisation peut être subordonnée à des charges et des conditions.
 
-b.
+<sup>5</sup> Les objets inscrits à l'inventaire doivent en principe être conservés.
 
-le rétablissement de l'état antérieur ;
+###### Art. 22 Autorisation du département
 
-c.
+<sup>1</sup> En cas d'intervention sur l'objet inscrit, le département peut:
 
-l'exécution de travaux de consolidation ou d'entretien ;
+- a. délivrer l'autorisation avec ou sans charges et conditions ou
+- b. refuser l'autorisation.
 
-d.
+<sup>2</sup> En cas de refus, le département ouvre une enquête publique en vue du classement.
 
-la mise en place d'ouvrages de protection.
+<sup>3</sup> Aucune atteinte ne peut être portée à l'objet inscrit à l'inventaire durant l'enquête publique.
 
-3 Le département peut ordonner des fouilles archéologiques d'urgence dans le cadre de l'exécution de
+###### Art. 23 Entretien de l'objet inscrit à l'inventaire
 
-travaux dans le sol ou sous les eaux mettant au jour des traces matérielles de l'activité humaine
-passée.
+<sup>1</sup> L'entretien d'un objet inscrit à l'inventaire incombe au propriétaire, cas échéant aux titulaires d'un autre droit réel.
 
-4 En cas d'inexécution des mesures ordonnées, le département peut faire réaliser les travaux aux frais
+<sup>2</sup> Si besoin, le département fixe un délai convenable pour effectuer les travaux d'entretien nécessaires.
 
-du propriétaire défaillant.
+<sup>3</sup> Le département peut si besoin et sur demande du propriétaire fournir conseils et expertises auprès de ce dernier, cas échéant auprès du titulaire d'un autre droit réel, portant sur les travaux d'entretien à entreprendre.
 
-5 En cas de danger imminent, le département peut intervenir sans sommation préalable.
+###### Art. 24 Modification ou abrogation de l'inscription à l'inventaire
 
-Art. 10
+<sup>1</sup> Toute modification ou abrogation d'une inscription à l'inventaire est soumise aux articles 16 et 17.
 
-Validité des mesures conservatoires
+<sup>2</sup> La modification peut intervenir lorsque la protection de l'objet n'est plus assurée de manière adéquate par l'inscription à l'inventaire en vigueur.
 
-1 Les mesures conservatoires prévues par l'article 9, alinéa 2, lettres a, c et d de la présente loi sont
+<sup>3</sup> L'abrogation ne peut intervenir que pour des motifs d'intérêt public prépondérants.
 
-caduques après six mois à compter de leur notification, à moins qu'une enquête publique en vue du
-classement de l'objet n'ait été ouverte. En cas de nécessité, le département peut prolonger ce délai de
-six mois au plus.
+## Section III CLASSEMENT
 
-Art. 11
+###### Art. 25 Classement
 
-Hypothèque légale
+<sup>1</sup> Sont classés les objets définis à l'article 3 nécessitant une mesure de protection particulière.
 
-1 Les frais engagés par l'Etat en application de l'article 9 sont garantis par une hypothèque légale,
+###### Art. 26 Procédure
 
-conformément au code de droit privé judiciaire vaudois[D].
+<sup>1</sup> Lorsque le département envisage de classer un objet, il informe préalablement, par acte écrit recommandé :
 
-2 L'hypothèque d'un montant supérieur à mille francs est inscrite au Registre foncier sur réquisition du
+- a. les titulaires de droits réels sur l'objet en question ;
+- b. la commune concernée.
 
-département avec indication du nom du débiteur et des immeubles grevés. La réquisition est
-accompagnée d'une copie de la décision prévoyant l'hypothèque légale conforme à l'originale ainsi que,
-le cas échéant, des décisions prises par l'autorité de recours.
-[D] Code de droit privé judiciaire vaudois du 12.01.2010 (BLV 211.02)
+<sup>2</sup> Les personnes consultées disposent d'un délai de 30 jours pour déposer leurs observations.
 
-Chapitre IV
-Art. 12
+<sup>3</sup> Aucune intervention sur l'objet ne peut avoir lieu avant que le département n'ait délivré l'autorisation y relative.
 
-Identification et mesures de protection
+<sup>4</sup> Une demande de classement peut être formulée par le propriétaire ou le titulaire d'un autre droit réel sur l'objet à protéger. La requête motivée est déposée auprès du département.
 
-Identification et mesures de protection du patrimoine culturel immobilier
+###### Art. 27 Enquête publique
 
-1 L'identification du patrimoine culturel immobilier est assurée au moyen du recensement architectural.
+<sup>1</sup> Le projet de décision de classement fait l'objet d'une enquête publique de 30 jours.
 
-4
+<sup>2</sup> Durant l'enquête, le dossier est disponible pour consultation auprès du département et du greffe municipal de la commune concernée.
 
-2 La protection du patrimoine culturel immobilier est assurée par l'inscription à l'inventaire et par le
+<sup>3</sup> Avis est donné de ce dépôt par affichage au pilier public, par insertion dans la « Feuille des avis officiels du Canton de Vaud » et dans un journal, si possible régional.
 
-classement.
+<sup>4</sup> Les oppositions et les observations sur le projet de décision sont déposées par écrit au greffe municipal concerné durant le délai d'enquête.
 
-3 Les sites archéologiques sont répertoriés spécifiquement sur la carte y relative.
-4 Le recensement, l'inventaire et la carte des sites archéologiques sont continuellement mis à jour par
+###### Art. 28 Conciliation
 
-le département.
+<sup>1</sup> Le département entend les opposants, à leur demande, au cours d'une séance de conciliation. Il peut les entendre d'office.
 
-Art. 13
+###### Art. 29 Approbation et notification
 
-Investigations
+<sup>1</sup> Le département statue sur le classement, cas échéant sur les oppositions, par décisions motivées.
 
-1 Le département peut moyennant préavis procéder aux recherches nécessaires pour déterminer la
+<sup>2</sup> Les décisions sont notifiées aux parties à la procédure. La décision de classement fait l'objet d'une publication dans la « Feuille des Avis officiels du Canton de Vaud ».
 
-note à attribuer aux objets relevant de la présente loi, ou pour inscrire un objet à l'inventaire, le classer
-ou le localiser.
-2 Moyennant annonce préalable, il peut notamment visiter l'objet et le site concernés, exécuter des
+###### Art. 30 Mention au registre foncier
 
-relevés photographiques, lever des plans, faire des recherches dans les archives, consulter des pièces
-relatives à l'objet ou procéder à des recherches archéologiques. Il assure la conservation de la
-documentation produite grâce aux recherches effectuées.
-3 Le propriétaire est tenu d'offrir son concours en produisant les documents dont il dispose et en
+<sup>1</sup> La décision de classement oblige le titulaire de droits réels et est mentionnée au registre foncier, conformément à l'article 962 du Code civil suisse[^6], sur réquisition du département.
 
-donnant l'accès au bien concerné.
+###### Art. 31 Contenu de la décision de classement
 
-Section I
-Art. 14
+<sup>1</sup> La décision de classement définit notamment :
 
-RECENSEMENT
-Recensement architectural
+- a. l'objet classé et l'intérêt qu'il présente ;
+- b. les mesures de protection déjà prises ;
+- c. les mesures de protection prévues pour sa conservation, son entretien et sa restauration.
 
-1 Le recensement architectural permet d'identifier, de connaître, d'évaluer et de répertorier le patrimoine
+###### Art. 32 Étendue du classement
 
-culturel immobilier, à l'exclusion des sites archéologiques et des objets navals lacustres.
+<sup>1</sup> En principe, la mesure de classement s'étend à l'ensemble de l'objet, y compris la parcelle sur laquelle il se situe. Au besoin, un plan de classement délimite l'aire géographique d'application de la décision.
 
-2 Le département établit le recensement en collaboration avec les communes en prenant notamment
+###### Art. 33 Effets du classement
 
-en compte les inventaires fédéraux.
+<sup>1</sup> Les objets classés doivent en principe être conservés dans leur intégrité.
 
-3 Une note est attribuée à chaque objet recensé. Des notes de sites peuvent être attribuées si cela se
+<sup>2</sup> Le titulaire d'un droit réel sur un objet classé a l'obligation d'annoncer au département tous travaux envisagés sur cet objet.
 
-justifie. La signification de chaque note est donnée par le règlement d'application de la présente loi.
-4 Le recensement est public.
+<sup>3</sup> Le titulaire d'un droit réel sur un objet classé prend contact avec le département avant l'élaboration du projet définitif et la demande de permis (demande préalable).
 
-Section II
-Art. 15
+<sup>4</sup> Aucune intervention ne peut être effectuée sur un objet classé sans autorisation préalable du département.
 
-INSCRIPTION A L'INVENTAIRE
-Inscription à l'inventaire
+<sup>5</sup> L'autorisation peut être subordonnée à des charges et des conditions.
 
-1 Sont inscrits à l'inventaire les objets définis à l'article 3 méritant d'être protégés qui nécessitent une
+<sup>6</sup> Le département peut exiger que la direction des travaux soit assurée par un mandataire qualifié au sens de l'article 124 LATC[^7].
 
-surveillance du département.
-2 L'inventaire est public.
+###### Art. 34 Entretien de l'objet classé
 
-Art. 16
+<sup>1</sup> L'entretien d'un objet classé incombe au propriétaire, cas échéant au titulaire d'un autre droit réel.
 
-Procédure
+<sup>2</sup> Si besoin, le département fixe un délai convenable pour effectuer les travaux d'entretien nécessaires.
 
-1 Lorsque le département envisage l'inscription d'un objet à l'inventaire, il informe préalablement, par
+<sup>3</sup> Le département peut fournir conseils et expertises auprès du propriétaire, cas échéant auprès du titulaire d'un autre droit réel, portant sur les travaux d'entretien à entreprendre.
 
-acte écrit recommandé :
-a.
+###### Art. 35 Atteinte à l'objet classé
 
-les titulaires de droits réels sur l'objet en question ;
+<sup>1</sup> Lorsque le propriétaire d'un objet classé lui a porté atteinte sans autorisation, il est tenu de le rétablir dans son état antérieur.
 
-5
+<sup>2</sup> Le département lui fixe un délai convenable à cet effet.
 
-b.
+<sup>3</sup> Les articles 9 et 11 sont applicables.
 
-la commune concernée.
+###### Art. 36 Modification ou abrogation du classement
 
-2 Les personnes consultées disposent d'un délai de 20 jours ouvrables pour déposer leurs
+<sup>1</sup> Toute modification ou abrogation d'une décision de classement est soumise aux articles 26 à 30.
 
-observations.
+<sup>2</sup> La modification peut intervenir lorsque les nécessités de sauvegarde de l'objet ne sont plus assurées par la décision de classement en vigueur.
 
-3 Dès l'ouverture de la procédure au sens de l'alinéa 1, le titulaire de droits réels sur l'objet concerné ne
+<sup>3</sup> L'abrogation ne peut intervenir que pour des motifs d'intérêt public prépondérant ou si l'objet ne présente plus d'intérêt du point de vue de la présente loi.
 
-peut procéder à des travaux sans autorisation préalable du département.
+###### Art. 37 Acquisition par l'Etat
 
-Art. 17
+<sup>1</sup> L'Etat peut procéder par voie contractuelle ou par voie d'expropriation à l'acquisition d'un objet classé.
 
-Décision d'inscrire un objet à l'inventaire
+<sup>2</sup> La loi cantonale du 25 novembre 1974 sur l'expropriation[^8] est applicable.
 
-1 La décision d'inscrire un objet à l'inventaire est prise par le département.
-2 Elle est notifiée à toutes les personnes et entités concernées ainsi qu'à la commune.
-3 L'inscription d'un objet à l'inventaire est publiée dans la «Feuille des avis officiels du Canton de Vaud».
+###### Art. 38 Droit de préemption
 
-Les associations d'importance cantonale qui, aux termes de leurs statuts, se vouent à la protection du
-patrimoine culturel immobilier, en sont informées.
+<sup>1</sup> La commune dans laquelle se situe l'objet classé a un droit de préemption légal sur celui-ci. Les articles 681 à 682 du Code civil[^6] sont applicables.
 
-Art. 18
+<sup>2</sup> L'Etat dispose d'un même droit si la commune ne l'exerce pas.
 
-Mention au registre foncier
+<sup>3</sup> Le droit de préemption ne peut s'exercer en cas de vente à ses descendants, à ses pères et mères, à ses frères et sœurs, à ses demi-frères et demi-sœurs, à son conjoint, à son partenaire enregistré ou à son concubin.
 
-1 L'inscription à l'inventaire est mentionnée au registre foncier, conformément à l'article 962 du Code
+## Section IV SITES ARCHEOLOGIQUES
 
-civil suisse[E], sur réquisition du département.
+###### Art. 39 Sites archéologiques
 
-[E] Code civil suisse du 10.12.1907, RS 210
+<sup>1</sup> Le département centralise les données et les références documentaires qui permettent de répertorier les sites archéologiques dans la carte archéologique.
 
-Art. 19
+<sup>2</sup> Par site archéologique, on entend tout lieu où sont préservées des traces matérielles de l'activité humaine passée et son environnement.
 
-Contenu de l'inscription à l'inventaire
+<sup>3</sup> Le répertoire des sites archéologiques est une géodonnée de base à accès restreint au sens de la loi cantonale du 8 mai 2012 sur la géoinformation (LGéo-VD).
 
-1 L'inscription à l'inventaire comprend :
+###### Art. 40 Régions archéologiques
 
-a.
+<sup>1</sup> Le département détermine les régions archéologiques dans lesquelles tous travaux dans le sol ou sous les eaux doivent faire l'objet d'une autorisation spéciale soumise à charges et conditions.
 
-la désignation et la description de l'objet inscrit ;
+<sup>2</sup> Par région archéologique, on entend un périmètre d'alerte au sein duquel il pourrait exister des traces matérielles de l'activité humaine passée.
 
-b.
+<sup>3</sup> Le département tient à jour la liste et les périmètres des régions archéologiques qui sont des géodonnées de base au sens de la LGéo-VD. La mise à jour des régions archéologiques l'emporte sur les données figurant dans les plans d'affectation.
 
-l'intérêt qu'il présente ;
+<sup>4</sup> La carte des régions archéologiques est publique. Elle peut être consultée auprès du département.
 
-c.
+###### Art. 41 Travaux d'importance dans le sol
 
-le cas échéant, de la documentation et des photographies récentes.
+<sup>1</sup> Le département est informé, préalablement à la mise à l'enquête publique, de tous travaux dans le sol impactant une surface supérieure à 5'000 mètres carrés.
 
-Art. 20
+<sup>2</sup> Ils doivent faire l'objet d'une autorisation spéciale qui peut être soumise à des charges et des conditions.
 
-Étendue de l'inscription à l'inventaire
+<sup>3</sup> Le Conseil d'Etat peut prévoir, par règlement, d'autres types de travaux qui doivent être annoncés au préalable au département.
 
-1 Sauf décision contraire, l'inscription à l'inventaire s'étend à l'ensemble de l'objet, y compris la parcelle
+###### Art. 42 Trouvailles
 
-sur laquelle il se situe. Au besoin, un plan accompagnant l'inscription à l'inventaire délimite l'aire
-géographique d'application de la décision.
+<sup>1</sup> La découverte dans le sol ou sous les eaux de tout élément du patrimoine archéologique doit immédiatement être signalée au département, conformément à l'article 27 de la loi du 8 avril 2014 sur le patrimoine mobilier et immatériel.
 
-Art. 21
+<sup>2</sup> Les travaux sont suspendus et ne peuvent être poursuivis que moyennant l'autorisation du département.
 
-Effets de l'inscription à l'inventaire
+###### Art. 43 Sondages et fouilles archéologiques
 
-1 Le titulaire d'un droit réel sur un objet inscrit à l'inventaire a l'obligation d'annoncer au département
+<sup>1</sup> Aucun sondage ou fouille archéologique ne peut être entrepris sans l'autorisation du département.
 
-tous travaux envisagés sur cet objet.
+<sup>2</sup> L'autorisation d'entreprendre de telles opérations n'entraîne aucun droit sur les objets découverts.
 
-2 Il prend contact avec le département avant l'élaboration du projet définitif et la demande de permis
+<sup>3</sup> L'autorisation ne peut être accordée qu'à des personnes dont les capacités professionnelles sont garantes de la qualité des travaux à effectuer et du respect des conditions dont l'autorisation peut être assortie.
 
-(demande préalable).
+<sup>4</sup> Par sondages archéologiques, on entend notamment les tranchées, les forages et les carottages.
 
-3 Aucune intervention sur l'objet inscrit ne peut avoir lieu avant que le département n'ait délivré
+<sup>5</sup> Par fouilles archéologiques, on entend notamment les fouilles archéologiques préventives, les fouilles archéologiques d'urgence et les fouilles archéologiques programmées.
 
-l'autorisation y relative.
+###### Art. 44 Fouilles préventives
 
-4 L'autorisation peut être subordonnée à des charges et des conditions.
+<sup>1</sup> Lorsqu'un site ou un lieu de découverte archéologique ne peut pas être conservé in situ, il fait l'objet d'une fouille archéologique préventive.
 
-6
+<sup>2</sup> Les fouilles sont mises en œuvre dans le cadre de travaux de construction, sur décision du département.
 
-5 Les objets inscrits à l'inventaire doivent en principe être conservés.
+<sup>3</sup> Elles sont ordonnées par le département, qui peut soit les réaliser avec son personnel soit mandater des entreprises spécialisées au bénéfice d'une accréditation.
 
-Art. 22
+<sup>4</sup> L'accréditation est délivrée par le département. Le règlement en fixe les conditions et modalités.
 
-Autorisation du département
+<sup>5</sup> Elles comprennent :
 
-1 En cas d'intervention sur l'objet inscrit, le département peut:
+- a. la fouille à proprement parler et, notamment, l'inventaire des données et le nettoyage et conditionnement des objets ;
+- b. l'élaboration des données collectées ainsi que la conservation et la restauration des objets découverts, de même que la documentation et la publication des résultats (postfouilles). Cette étude est menée dans un délai raisonnable.
 
-a.
+<sup>6</sup> La présente disposition s'applique par analogie aux fouilles d'urgences nécessitées par les projets de construction.
 
-délivrer l'autorisation avec ou sans charges et conditions ou
+###### Art. 45 Fouilles programmées
 
-b.
+<sup>1</sup> Les fouilles archéologiques programmées ont lieu dans le cadre d'une démarche scientifique et sont accompagnées d'un programme définissant leurs déroulement et objectifs.
 
-refuser l'autorisation.
+###### Art. 46 Obligations du propriétaire
 
-2 En cas de refus, le département ouvre une enquête publique en vue du classement.
-3 Aucune atteinte ne peut être portée à l'objet inscrit à l'inventaire durant l'enquête publique.
+<sup>1</sup> Le propriétaire ou le titulaire d'un autre droit réel sur une parcelle susceptible de contenir des vestiges archéologiques offrant un intérêt scientifique est tenu de permettre les sondages et les fouilles archéologiques nécessaires.
 
-Art. 23
+<sup>2</sup> De telles fouilles peuvent donner droit à une indemnité au sens de l'article 724, alinéa 2 du Code civil suisse[^6].
 
-Entretien de l'objet inscrit à l'inventaire
+###### Art. 47 Frais de sondages et de fouilles archéologiques – a) principe
 
-1 L'entretien d'un objet inscrit à l'inventaire incombe au propriétaire, cas échéant aux titulaires d'un
+<sup>1</sup> Lorsque le département délivre une autorisation requise selon la section IV du présent chapitre, il détermine l'intervention nécessaire et procède à l'estimation des frais de sondages ou de fouilles archéologiques.
 
-autre droit réel.
+<sup>2</sup> Il fixe la répartition des frais selon l'article 48 ou l'article 49.
 
-2 Si besoin, le département fixe un délai convenable pour effectuer les travaux d'entretien nécessaires.
-3 Le département peut si besoin et sur demande du propriétaire fournir conseils et expertises auprès de
+<sup>3</sup> Quiconque entreprend des sondages, des fouilles ou tous travaux archéologiques sans autorisation répond envers l'Etat du dommage occasionné.
 
-ce dernier, cas échéant auprès du titulaire d'un autre droit réel, portant sur les travaux d'entretien à
-entreprendre.
+###### Art. 48 Frais de sondages et de fouilles archéologiques – b) propriétaires privés
 
-Art. 24
+<sup>1</sup> Le propriétaire privé ou le titulaire privé d'un autre droit réel sur la parcelle concernée finance entre 30% et 70% des frais relatifs aux fouilles archéologiques préventives rendues nécessaires par les travaux qu'il souhaite entreprendre dans le sol. Le département fixe le montant maximal à charge du propriétaire.
 
-Modification ou abrogation de l'inscription à l'inventaire
+<sup>2</sup> La répartition des charges entre l'Etat et le propriétaire privé ou le titulaire privé d'un autre droit réel ainsi que le montant maximal à la charge de ce dernier sont fixés sur la base de l'estimation prévue à l'article 47.
 
-1 Toute modification ou abrogation d'une inscription à l'inventaire est soumise aux articles 16
+<sup>3</sup> Les frais de sondages et de postfouilles sont à la charge de l'Etat.
 
-et 17.
+<sup>4</sup> Le règlement fixe les modalités et les critères de la répartition des charges.
 
-2 La modification peut intervenir lorsque la protection de l'objet n'est plus assurée de manière adéquate
+<sup>5</sup> L'Etat peut financer par un décret spécifique les objets particuliers et exceptionnels.
 
-par l'inscription à l'inventaire en vigueur.
+###### Art. 49 Frais de sondages et de fouilles archéologiques – c) collectivités publiques
 
-3 L'abrogation ne peut intervenir que pour des motifs d'intérêt public prépondérants.
+<sup>1</sup> Les communes financent entre 30% et 70% des frais de fouilles et de sondages, à l'exclusion des frais de postfouilles qui sont à la charge de l'Etat.
 
-Section III
-Art. 25
+<sup>2</sup> Le règlement fixe les modalités et les critères de la répartition des charges.
 
-CLASSEMENT
-Classement
+<sup>3</sup> La répartition des charges entre l'Etat et les collectivités ainsi que le montant maximal à la charge de ces dernières sont fixés sur la base de l'estimation prévue à l'article 47.
 
-1 Sont classés les objets définis à l'article 3 nécessitant une mesure de protection particulière.
+<sup>4</sup> L'Etat peut financer par un décret spécifique les objets particuliers et exceptionnels.
 
-Art. 26
+###### Art. 50 Prospection
 
-Procédure
+<sup>1</sup> La prospection archéologique, notamment au moyen d'appareils détecteurs d'objets, en particulier de métaux, est soumise pour tout le territoire cantonal à l'autorisation du département. L'autorisation peut être assortie de conditions et de charges nécessaires à la protection des sites.
 
-1 Lorsque le département envisage de classer un objet, il informe préalablement, par acte écrit
+<sup>2</sup> Le règlement fixe les conditions et les modalités.
 
-recommandé :
-a.
+# Chapitre V Aides et subventions
 
-les titulaires de droits réels sur l'objet en question ;
+###### Art. 51 Aides
 
-b.
+<sup>1</sup> Les biens inscrits à l'inventaire peuvent faire l'objet d'une aide exceptionnelle et ponctuelle.
 
-la commune concernée.
+###### Art. 52 Mesures subventionnées
 
-2 Les personnes consultées disposent d'un délai de 30 jours pour déposer leurs observations.
-3 Aucune intervention sur l'objet ne peut avoir lieu avant que le département n'ait délivré l'autorisation y
+<sup>1</sup> L'Etat peut octroyer une subvention pour :
 
-relative.
+- a. la conservation, l'entretien et la restauration du patrimoine culturel immobilier classé ;
+- b. l'organisation d'actions relatives à la protection et à la promotion des mesures éducatives et de formation en faveur de la protection du patrimoine culturel immobilier ;
+- c. la recherche scientifique dans le domaine de la protection du patrimoine culturel immobilier.
 
-7
+<sup>2</sup> La présente loi ne confère aucun droit à l'octroi d'une subvention.
 
-4 Une demande de classement peut être formulée par le propriétaire ou le titulaire d'un autre droit réel
+<sup>3</sup> Les modalités et les taux de subventionnement sont fixés dans le règlement.
 
-sur l'objet à protéger. La requête motivée est déposée auprès du département.
+###### Art. 53 Autorités d'octroi
 
-Art. 27
+<sup>1</sup> Le département est compétent pour octroyer, renouveler et révoquer les subventions jusqu'à 200'000 francs, de même que pour en assurer le suivi et le contrôle.
 
-Enquête publique
+<sup>2</sup> Le Conseil d'Etat statue sur les demandes de subvention supérieures à 200'000 francs ainsi que sur leur renouvellement et leur révocation, le département restant compétent pour le suivi et le contrôle.
 
-1 Le projet de décision de classement fait l'objet d'une enquête publique de 30 jours.
-2 Durant l'enquête, le dossier est disponible pour consultation auprès du département et du greffe
+###### Art. 54 Bénéficiaires
 
-municipal de la commune concernée.
+<sup>1</sup> Le bénéficiaire de la subvention est le propriétaire ou le titulaire d'un autre droit réel sur la parcelle, cas échéant sur le bâtiment qui s'y trouve.
 
-3 Avis est donné de ce dépôt par affichage au pilier public, par insertion dans la « Feuille des avis
+###### Art. 55 Critères d'octroi et de révocation des subventions
 
-officiels du Canton de Vaud » et dans un journal, si possible régional.
+<sup>1</sup> Les subventions de l'Etat sont octroyées en fonction de leur nécessité, de leur utilité et de leur efficacité pour la protection et la conservation du patrimoine culturel immobilier.
 
-4 Les oppositions et les observations sur le projet de décision sont déposées par écrit au greffe
+<sup>2</sup> Les bases et modalités de calcul de la subvention de l'Etat à la sauvegarde du patrimoine culturel immobilier tiennent notamment compte de :
 
-municipal concerné durant le délai d'enquête.
+- a. son état de conservation ;
+- b. sa rareté ;
+- c. sa représentativité ;
+- d. son intérêt patrimonial.
 
-Art. 28
+<sup>3</sup> Le règlement précise les bases et modalités de calcul de la subvention.
 
-Conciliation
+<sup>4</sup> La subvention de l'Etat peut être assortie de charges ou de conditions.
 
-1 Le département entend les opposants, à leur demande, au cours d'une séance de conciliation. Il peut
+<sup>5</sup> La subvention est révoquée si elle n'est pas utilisée conformément à son but, si les charges ou conditions ne sont pas respectées ou lorsqu'elle a été accordée indûment. L'inobservation des conditions lors de l'octroi de la subvention entraîne l'obligation pour le bénéficiaire de rembourser la subvention.
 
-les entendre d'office.
+###### Art. 56 Demande
 
-Art. 29
+<sup>1</sup> La demande de subvention doit être adressée à l'autorité compétente par écrit avant le début des travaux.
 
-Approbation et notification
+###### Art. 57 Forme des subventions
 
-1 Le département statue sur le classement, cas échéant sur les oppositions, par décisions motivées.
-2 Les décisions sont notifiées aux parties à la procédure. La décision de classement fait l'objet d'une
+<sup>1</sup> Les subventions accordées par l'Etat à titre ponctuel font l'objet d'une décision.
 
-publication dans la « Feuille des Avis officiels du Canton de Vaud ».
+<sup>2</sup> Les subventions à caractère durable octroyées pour la sauvegarde d'un objet classé sont accordées par convention d'une durée maximale de quatre ans.
 
-Art. 30
+<sup>3</sup> Les subventions peuvent être accordées sous forme de prestations pécuniaires et d'avantages économiques.
 
-Mention au registre foncier
+# Chapitre VI Fonds cantonal des monuments historiques
 
-1 La décision de classement oblige le titulaire de droits réels et est mentionnée au registre foncier,
+###### Art. 58 Fonds
 
-conformément à l'article 962 du Code civil suisse[E], sur réquisition du département.
-[E] Code civil suisse du 10.12.1907, RS 210
+<sup>1</sup> Le financement des tâches incombant à l'Etat en matière de protection du patrimoine culturel immobilier est notamment assuré par le « Fonds cantonal des monuments historiques », qui sert à encourager et soutenir la protection et la conservation des objets protégés au sens de la présente loi.
 
-Art. 31
+###### Art. 59 Financement du fonds
 
-Contenu de la décision de classement
+<sup>1</sup> Ce fonds est alimenté par :
 
-1 La décision de classement définit notamment :
+- a. un crédit annuel prévu au budget de l'Etat ;
+- b. des libéralités et autres prestations.
 
-a.
+<sup>2</sup> Il est géré par le département.
 
-l'objet classé et l'intérêt qu'il présente ;
+<sup>3</sup> Un règlement dispose sur les modalités du fonds.
 
-b.
+# Chapitre VII Commission du patrimoine culturel immobilier
 
-les mesures de protection déjà prises ;
+###### Art. 60 Composition
 
-c.
+<sup>1</sup> La commission du patrimoine culturel immobilier (ci-après : la commission) est composée de neuf à onze membres, y compris le président, nommés par le Conseil d'Etat.
 
-les mesures de protection prévues pour sa conservation, son entretien et sa restauration.
+<sup>2</sup> Elle comprend des professionnels actifs dans le domaine de l'architecture, de l'archéologie, de l'histoire, de l'histoire de l'art et dans la formation académique de ces disciplines. Deux membres sont proposés par des associations privées d'importance cantonale poursuivant les buts définis par la présente loi et deux autres par les associations de communes. Le conservateur cantonal et l'archéologue cantonal peuvent participer aux séances avec voix consultative.
 
-Art. 32
+<sup>3</sup> Un représentant du département en charge du patrimoine mobilier et immatériel, désigné par son chef de département, participe aux travaux de la commission lorsque ceux-ci ont une incidence sur des objets de sa compétence.
 
-Étendue du classement
+###### Art. 61 Compétences
 
-1 En principe, la mesure de classement s'étend à l'ensemble de l'objet, y compris la parcelle sur laquelle
+<sup>1</sup> La commission a un rôle consultatif.
 
-il se situe. Au besoin, un plan de classement délimite l'aire géographique d'application de la décision.
+<sup>2</sup> Elle peut être consultée, notamment lors de modifications légales ou réglementaires ou lors de procédures particulières de classement.
 
-8
+<sup>3</sup> Elle peut proposer toutes mesures propres à concourir aux buts de la présente loi.
 
-Art. 33
+<sup>4</sup> La commission publie périodiquement un rapport.
 
-Effets du classement
+###### Art. 62 Commissions spéciales
 
-1 Les objets classés doivent en principe être conservés dans leur intégrité.
-2 Le titulaire d'un droit réel sur un objet classé a l'obligation d'annoncer au département tous travaux
+<sup>1</sup> Le Conseil d'Etat peut nommer des commissions spéciales pour l'exécution de missions déterminées relatives à la protection du patrimoine culturel immobilier.
 
-envisagés sur cet objet.
+# Chapitre VIII Droit de recours
 
-3 Le titulaire d'un droit réel sur un objet classé prend contact avec le département avant l'élaboration du
+###### Art. 63 En général
 
-projet définitif et la demande de permis (demande préalable).
+<sup>1</sup> La commune sur le territoire de laquelle est situé l'objet et les associations d'importance cantonale qui, aux termes de leurs statuts, se vouent à la protection du patrimoine culturel immobilier, ont qualité pour recourir contre les décisions prises en application de la présente loi ou qui sont susceptibles de porter atteinte au patrimoine culturel immobilier.
 
-4 Aucune intervention ne peut être effectuée sur un objet classé sans autorisation préalable du
+<sup>2</sup> Pour le surplus, l'article 75 de la loi du 28 octobre 2008 sur la procédure administrative est applicable.
 
-département.
+###### Art. 64 Recours du département
 
-5 L'autorisation peut être subordonnée à des charges et des conditions.
-6 Le département peut exiger que la direction des travaux soit assurée par un mandataire qualifié au
+<sup>1</sup> Le département est compétent pour recourir contre les décisions de permis de construire lorsqu'il s'agit d'assurer la protection du patrimoine culturel immobilier.
 
-sens de l'article 124 LATC[F].
+# Chapitre IX Contraventions
 
-[F] Loi du 04.12.1985 sur l'aménagement du territoire et les constructions (BLV 700.11)
+###### Art. 65 Amende
 
-Art. 34
+<sup>1</sup> Celui qui contrevient à la présente loi ou à son règlement d'application, ainsi qu'aux mesures prises en exécution de ces loi ou règlement, est passible d'une amende de deux cents francs à cinquante mille francs.
 
-Entretien de l'objet classé
+<sup>2</sup> Celui qui entreprend ou exécute des travaux sans disposer des autorisations exigées par la présente loi ou en violation des autorisations exigées par la présente loi, est passible d'une amende d'un montant minimum de deux mille francs à cent mille francs.
 
-1 L'entretien d'un objet classé incombe au propriétaire, cas échéant au titulaire d'un autre droit réel.
-2 Si besoin, le département fixe un délai convenable pour effectuer les travaux d'entretien nécessaires.
-3 Le département peut fournir conseils et expertises auprès du propriétaire, cas échéant auprès du
+<sup>3</sup> La tentative et la complicité sont punissables.
 
-titulaire d'un autre droit réel, portant sur les travaux d'entretien à entreprendre.
+<sup>4</sup> La poursuite a lieu conformément à la loi sur les contraventions[^9].
 
-Art. 35
+###### Art. 66 Communication des décisions et consultation du dossier
 
-Atteinte à l'objet classé
+<sup>1</sup> Toute décision prise par une autorité pénale du canton en application de la loi fédérale du 1er juillet 1966 sur la protection de la nature et du paysage, de la présente loi ou de ses dispositions d'exécution est communiquée au département.
 
-1 Lorsque le propriétaire d'un objet classé lui a porté atteinte sans autorisation, il est tenu de le rétablir
+<sup>2</sup> Le dossier pénal est remis en consultation au département, si celui-ci en fait la demande.
 
-dans son état antérieur.
+# Chapitre X Dispositions finales
 
-2 Le département lui fixe un délai convenable à cet effet.
-3 Les articles 9 et 11 sont applicables.
+###### Art. 67 Dispositions transitoires
 
-Art. 36
+<sup>1</sup> Les objets patrimoniaux inscrits à l'inventaire avant l'entrée en vigueur de la présente loi feront l'objet de l'inscription d'une mention au registre foncier conformément à l'article 18, au plus tard dans un délai de quatre ans.
 
-Modification ou abrogation du classement
+<sup>2</sup> Sont et demeurent classés en vertu de la présente loi, les monuments historiques ou les antiquités ainsi que les sites classés selon la loi du 4 juin 1951 sur la conservation des antiquités et des monuments historiques et celle du 10 décembre 1969 sur la protection de la nature, des monuments et des sites[^10]. Les régions archéologiques déterminées en application desdites lois subsistent également.
 
-1 Toute modification ou abrogation d'une décision de classement est soumise aux articles 26 à 30.
-2 La modification peut intervenir lorsque les nécessités de sauvegarde de l'objet ne sont plus assurées
+<sup>3</sup> L'intégration des inventaires fédéraux au sens de l'article 8, lettre b a lieu dans le cadre du réexamen des plans d'affectations communaux prévu par l'article 27 de la loi du 4 décembre 1985 sur l'aménagement du territoire et les constructions (LATC)[^7].
 
-par la décision de classement en vigueur.
+###### Art. 68 Exécution
 
-3 L'abrogation ne peut intervenir que pour des motifs d'intérêt public prépondérant ou si l'objet ne
+<sup>1</sup> Le Conseil d'Etat est chargé de l'exécution de la présente loi. Il en publiera le texte conformément à l'article 84, alinéa 1, lettre a) de la Constitution cantonale et en fixera, par voie d'arrêté, la date d'entrée en vigueur.
 
-présente plus d'intérêt du point de vue de la présente loi.
-
-Art. 37
-
-Acquisition par l'Etat
-
-1 L'Etat peut procéder par voie contractuelle ou par voie d'expropriation à l'acquisition d'un objet classé.
-2 La loi cantonale du 25 novembre 1974 sur l'expropriation[G] est applicable.
-
-9
-
-[G] Loi du 25.11.1974 sur l'expropriation (BLV 710.01)
-
-Art. 38
-
-Droit de préemption
-
-1 La commune dans laquelle se situe l'objet classé a un droit de préemption légal sur celui-ci. Les
-
-articles 681 à 682 du Code civil[E] sont applicables.
-
-2 L'Etat dispose d'un même droit si la commune ne l'exerce pas.
-3 Le droit de préemption ne peut s'exercer en cas de vente à ses descendants, à ses pères et mères, à
-
-ses frères et sœurs, à ses demi-frères et demi-sœurs, à son conjoint, à son partenaire enregistré ou à
-son concubin.
-[E] Code civil suisse du 10.12.1907, RS 210
-
-Section IV
-Art. 39
-
-SITES ARCHEOLOGIQUES
-Sites archéologiques
-
-1 Le département centralise les données et les références documentaires qui permettent de
-
-les sites archéologiques dans la carte archéologique.
-
-répertorier
-
-2 Par site archéologique, on entend tout lieu où sont préservées des traces matérielles de l'activité
-
-humaine passée et son environnement.
-
-3 Le répertoire des sites archéologiques est une géodonnée de base à accès restreint au sens de la loi
-
-cantonale du 8 mai 2012 sur la géoinformation (LGéo-VD).
-
-Art. 40
-
-Régions archéologiques
-
-1 Le département détermine les régions archéologiques dans lesquelles tous travaux dans le sol ou
-
-sous les eaux doivent faire l'objet d'une autorisation spéciale soumise à charges et conditions.
-
-2 Par région archéologique, on entend un périmètre d'alerte au sein duquel il pourrait exister des traces
-
-matérielles de l'activité humaine passée.
-
-3 Le département tient à jour la liste et les périmètres des régions archéologiques qui sont des
-
-géodonnées de base au sens de la LGéo-VD. La mise à jour des régions archéologiques l'emporte sur
-les données figurant dans les plans d'affectation.
-4 La carte des régions archéologiques est publique. Elle peut être consultée auprès du département.
-
-Art. 41
-
-Travaux d'importance dans le sol
-
-1 Le département est informé, préalablement à la mise à l'enquête publique, de tous travaux dans le sol
-
-impactant une surface supérieure à 5'000 mètres carrés.
-
-2 Ils doivent faire l'objet d'une autorisation spéciale qui peut être soumise à des charges et des
-
-conditions.
-
-10
-
-3 Le Conseil d'Etat peut prévoir, par règlement, d'autres types de travaux qui doivent être annoncés au
-
-préalable au département.
-
-Art. 42
-
-Trouvailles
-
-1 La découverte dans le sol ou sous les eaux de tout élément du patrimoine archéologique doit
-
-immédiatement être signalée au département, conformément à l'article 27 de la loi du 8 avril 2014 sur
-le patrimoine mobilier et immatériel.
-2 Les travaux sont suspendus et ne peuvent être poursuivis que moyennant l'autorisation du
-
-département.
-
-Art. 43
-
-Sondages et fouilles archéologiques
-
-1 Aucun sondage ou fouille archéologique ne peut être entrepris sans l'autorisation du département.
-2 L'autorisation d'entreprendre de telles opérations n'entraîne aucun droit sur les objets découverts.
-3 L'autorisation ne peut être accordée qu'à des personnes dont les capacités professionnelles sont
-
-garantes de la qualité des travaux à effectuer et du respect des conditions dont l'autorisation peut être
-assortie.
-4 Par sondages archéologiques, on entend notamment les tranchées, les forages et les carottages.
-5 Par fouilles archéologiques, on entend notamment les fouilles archéologiques préventives, les fouilles
-
-archéologiques d'urgence et les fouilles archéologiques programmées.
-
-Art. 44
-
-Fouilles préventives
-
-1 Lorsqu'un site ou un lieu de découverte archéologique ne peut pas être conservé in situ, il fait l'objet
-
-d'une fouille archéologique préventive.
-
-2 Les fouilles sont mises en œuvre dans le cadre de travaux de construction, sur décision du
-
-département.
-
-3 Elles sont ordonnées par le département, qui peut soit les réaliser avec son personnel soit mandater
-
-des entreprises spécialisées au bénéfice d'une accréditation.
-
-4 L'accréditation est délivrée par le département. Le règlement en fixe les conditions et modalités.
-5 Elles comprennent :
-
-a.
-
-la fouille à proprement parler et, notamment, l'inventaire des données et le nettoyage et
-conditionnement des objets ;
-
-b.
-
-l'élaboration des données collectées ainsi que la conservation et la restauration des objets
-découverts, de même que la documentation et la publication des résultats (postfouilles). Cette étude
-est menée dans un délai raisonnable.
-
-6 La présente disposition s'applique par analogie aux fouilles d'urgences nécessitées par les projets de
-
-construction.
-
-11
-
-Art. 45
-
-Fouilles programmées
-
-1 Les fouilles archéologiques programmées ont lieu dans le cadre d'une démarche scientifique et sont
-
-accompagnées d'un programme définissant leurs déroulement et objectifs.
-
-Art. 46
-
-Obligations du propriétaire
-
-1 Le propriétaire ou le titulaire d'un autre droit réel sur une parcelle susceptible de contenir des vestiges
-
-archéologiques offrant un intérêt scientifique est tenu de permettre les sondages et les fouilles
-archéologiques nécessaires.
-
-2 De telles fouilles peuvent donner droit à une indemnité au sens de l'article 724, alinéa 2 du Code civil
-
-suisse[E].
-
-[E] Code civil suisse du 10.12.1907, RS 210
-
-Art. 47
-
-Frais de sondages et de fouilles archéologiques
-
-a) principe
-
-1 Lorsque le département délivre une autorisation requise selon la section IV du présent chapitre, il
-
-détermine l'intervention nécessaire et procède à l'estimation des frais de sondages ou de fouilles
-archéologiques.
-2 Il fixe la répartition des frais selon l'article 48 ou l'article 49.
-
-3 Quiconque entreprend des sondages, des fouilles ou tous travaux archéologiques sans autorisation
-
-répond envers l'Etat du dommage occasionné.
-
-Art. 48
-
-Frais de sondages et de fouilles archéologiques
-
-b) propriétaires privés
-
-1 Le propriétaire privé ou le titulaire privé d'un autre droit réel sur la parcelle concernée finance entre
-
-30% et 70% des frais relatifs aux fouilles archéologiques préventives rendues nécessaires par les
-travaux qu'il souhaite entreprendre dans le sol. Le département fixe le montant maximal à charge du
-propriétaire.
-2 La répartition des charges entre l'Etat et le propriétaire privé ou le titulaire privé d'un autre droit réel
-
-ainsi que le montant maximal à la charge de ce dernier sont fixés sur la base de l'estimation prévue à
-l'article 47.
-3 Les frais de sondages et de postfouilles sont à la charge de l'Etat.
-4 Le règlement fixe les modalités et les critères de la répartition des charges.
-5 L'Etat peut financer par un décret spécifique les objets particuliers et exceptionnels.
-
-Art. 49
-
-Frais de sondages et de fouilles archéologiques
-
-c) collectivités publiques
-
-1 Les communes financent entre 30% et 70% des frais de fouilles et de sondages,
-
-de postfouilles qui sont à la charge de l'Etat.
-
-à l'exclusion des frais
-
-12
-
-2 Le règlement fixe les modalités et les critères de la répartition des charges.
-3 La répartition des charges entre l'Etat et les collectivités ainsi que le montant maximal à la charge de
-
-ces dernières sont fixés sur la base de l'estimation prévue à l'article 47.
-
-4 L'Etat peut financer par un décret spécifique les objets particuliers et exceptionnels.
-
-Art. 50
-
-Prospection
-
-1 La prospection archéologique, notamment au moyen d'appareils détecteurs d'objets, en particulier de
-
-métaux, est soumise pour tout le territoire cantonal à l'autorisation du département. L'autorisation peut
-être assortie de conditions et de charges nécessaires à la protection des sites.
-2 Le règlement fixe les conditions et les modalités.
-
-Chapitre V
-Art. 51
-
-Aides et subventions
-
-Aides
-
-1 Les biens inscrits à l'inventaire peuvent faire l'objet d'une aide exceptionnelle et ponctuelle.
-
-Art. 52
-
-Mesures subventionnées
-
-1 L'Etat peut octroyer une subvention pour :
-
-a.
-
-la conservation, l'entretien et la restauration du patrimoine culturel immobilier classé ;
-
-b.
-
-l'organisation d'actions relatives à la protection et à la promotion des mesures éducatives et de
-formation en faveur de la protection du patrimoine culturel immobilier ;
-
-c.
-
-la recherche scientifique dans le domaine de la protection du patrimoine culturel immobilier.
-
-2 La présente loi ne confère aucun droit à l'octroi d'une subvention.
-3 Les modalités et les taux de subventionnement sont fixés dans le règlement.
-
-Art. 53
-
-Autorités d'octroi
-
-1 Le département est compétent pour octroyer, renouveler et révoquer les subventions jusqu'à 200'000
-
-francs, de même que pour en assurer le suivi et le contrôle.
-
-2 Le Conseil d'Etat statue sur les demandes de subvention supérieures à 200'000 francs ainsi que sur
-
-leur renouvellement et leur révocation, le département restant compétent pour le suivi et le contrôle.
-
-Art. 54
-
-Bénéficiaires
-
-1 Le bénéficiaire de la subvention est le propriétaire ou le titulaire d'un autre droit réel sur la parcelle,
-
-cas échéant sur le bâtiment qui s'y trouve.
-
-13
-
-Art. 55
-
-Critères d'octroi et de révocation des subventions
-
-1 Les subventions de l'Etat sont octroyées en fonction de leur nécessité, de leur utilité et de leur
-
-efficacité pour la protection et la conservation du patrimoine culturel immobilier.
-
-2 Les bases et modalités de calcul de la subvention de l'Etat à la sauvegarde du patrimoine culturel
-
-immobilier tiennent notamment compte de :
-a.
-
-son état de conservation ;
-
-b.
-
-sa rareté ;
-
-c.
-
-sa représentativité ;
-
-d.
-
-son intérêt patrimonial.
-
-3 Le règlement précise les bases et modalités de calcul de la subvention.
-4 La subvention de l'Etat peut être assortie de charges ou de conditions.
-5 La subvention est révoquée si elle n'est pas utilisée conformément à son but, si les charges ou
-
-conditions ne sont pas respectées ou lorsqu'elle a été accordée indûment. L'inobservation des
-conditions lors de l'octroi de la subvention entraîne l'obligation pour le bénéficiaire de rembourser la
-subvention.
-
-Art. 56
-
-Demande
-
-1 La demande de subvention doit être adressée à l'autorité compétente par écrit avant le début des
-
-travaux.
-
-Art. 57
-
-Forme des subventions
-
-1 Les subventions accordées par l'Etat à titre ponctuel font l'objet d'une décision.
-2 Les subventions à caractère durable octroyées pour la sauvegarde d'un objet classé sont accordées
-
-par convention d'une durée maximale de quatre ans.
-
-3 Les subventions peuvent être accordées sous forme de prestations pécuniaires et d'avantages
-
-économiques.
-
-Chapitre VI
-Art. 58
-
-Fonds cantonal des monuments historiques
-
-Fonds
-
-1 Le financement des tâches incombant à l'Etat en matière de protection du patrimoine culturel
-
-immobilier est notamment assuré par le « Fonds cantonal des monuments historiques », qui sert à
-encourager et soutenir la protection et la conservation des objets protégés au sens de la présente loi.
-
-Art. 59
-
-Financement du fonds
-
-1 Ce fonds est alimenté par :
-
-a.
-
-un crédit annuel prévu au budget de l'Etat ;
-
-14
-
-b.
-
-des libéralités et autres prestations.
-
-2 Il est géré par le département.
-3 Un règlement dispose sur les modalités du fonds.
-
-Chapitre VII
-Art. 60
-
-Commission du patrimoine culturel immobilier
-
-Composition
-
-1 La commission du patrimoine culturel immobilier
-
-(ci-après : la commission) est composée de neuf à
-onze membres, y compris le président, nommés par le Conseil d'Etat.
-2 Elle comprend des professionnels actifs dans le domaine de l'architecture, de l'archéologie, de
-
-l'histoire, de l'histoire de l'art et dans la formation académique de ces disciplines. Deux membres sont
-proposés par des associations privées d'importance cantonale poursuivant les buts définis par la
-présente loi et deux autres par les associations de communes. Le conservateur cantonal et
-l'archéologue cantonal peuvent participer aux séances avec voix consultative.
-3 Un représentant du département en charge du patrimoine mobilier et immatériel, désigné par son chef
-
-de département, participe aux travaux de la commission lorsque ceux-ci ont une incidence sur des
-objets de sa compétence.
-
-Art. 61
-
-Compétences
-
-1 La commission a un rôle consultatif.
-2 Elle peut être consultée, notamment lors de modifications légales ou réglementaires ou lors de
-
-procédures particulières de classement.
-
-3 Elle peut proposer toutes mesures propres à concourir aux buts de la présente loi.
-4 La commission publie périodiquement un rapport.
-
-Art. 62
-
-Commissions spéciales
-
-1 Le Conseil d'Etat peut nommer des commissions spéciales pour l'exécution de missions déterminées
-
-relatives à la protection du patrimoine culturel immobilier.
-
-Chapitre VIII
-Art. 63
-
-Droit de recours
-
-En général
-
-1 La commune sur le territoire de laquelle est situé l'objet et les associations d'importance cantonale
-
-qui, aux termes de leurs statuts, se vouent à la protection du patrimoine culturel immobilier, ont qualité
-pour recourir contre les décisions prises en application de la présente loi ou qui sont susceptibles de
-porter atteinte au patrimoine culturel immobilier.
-2 Pour le surplus, l'article 75 de la loi du 28 octobre 2008 sur la procédure administrative est applicable.
-
-15
-
-Art. 64
-
-Recours du département
-
-1 Le département est compétent pour recourir contre les décisions de permis de construire lorsqu'il
-
-s'agit d'assurer la protection du patrimoine culturel immobilier.
-
-Chapitre IX
-Art. 65
-
-Contraventions
-
-Amende
-
-1 Celui qui contrevient à la présente loi ou à son règlement d'application, ainsi qu'aux mesures prises en
-
-exécution de ces loi ou règlement, est passible d'une amende de deux cents francs à cinquante mille
-francs.
-
-2 Celui qui entreprend ou exécute des travaux sans disposer des autorisations exigées par la présente
-
-loi ou en violation des autorisations exigées par la présente loi, est passible d'une amende d'un
-montant minimum de deux mille francs à cent mille francs.
-3 La tentative et la complicité sont punissables.
-4 La poursuite a lieu conformément à la loi sur les contraventions[H].
-
-[H] Loi du 18.11.1969 sur les contraventions (BLV 312.11)
-
-Art. 66
-
-Communication des décisions et consultation du dossier
-
-1 Toute décision prise par une autorité pénale du canton en application de la loi fédérale du 1er juillet
-
-1966 sur la protection de la nature et du paysage, de la présente loi ou de ses dispositions d'exécution
-est communiquée au département.
-2 Le dossier pénal est remis en consultation au département, si celui-ci en fait la demande.
-
-Chapitre X
-Art. 67
-
-Dispositions finales
-
-Dispositions transitoires
-
-1 Les objets patrimoniaux inscrits à l'inventaire avant l'entrée en vigueur de la présente loi feront l'objet
-
-de l'inscription d'une mention au registre foncier conformément à l'article 18, au plus tard dans un délai
-de quatre ans.
-2 Sont et demeurent classés en vertu de la présente loi, les monuments historiques ou les antiquités
-
-ainsi que les sites classés selon la loi du 4 juin 1951 sur la conservation des antiquités et des
-monuments historiques et celle du 10 décembre 1969 sur la protection de la nature, des monuments et
-des sites[I]. Les régions archéologiques déterminées en application desdites lois subsistent également.
-3 L'intégration des inventaires fédéraux au sens de l'article 8, lettre b a lieu dans le cadre du réexamen
-
-des plans d'affectations communaux prévu par l'article 27 de la loi du 4 décembre 1985 sur
-l'aménagement du territoire et les constructions (LATC)[F].
-
-[F] Loi du 04.12.1985 sur l'aménagement du territoire et les constructions (BLV 700.11)
-[I] Loi du 10.12.1969 sur la protection de la nature, des monuments et des sites (BLV 450.11)
-
-16
-
-Art. 68
-
-Exécution
-
-1 Le Conseil d'Etat est chargé de l'exécution de la présente loi. Il en publiera le texte conformément à
-
-l'article 84, alinéa 1, lettre a) de la Constitution cantonale et en fixera, par voie d'arrêté, la date d'entrée
-en vigueur.
-
-17
+[^1]: Loi du 16.05.2006 sur l'énergie (BLV 730.01)
+[^2]: Voir l'organigramme de l'Etat de Vaud
+[^3]: Ordonnance du 16.01.1991 sur la protection de la nature et du paysage, RS 451.1
+[^4]: Code de droit privé judiciaire vaudois du 12.01.2010 (BLV 211.02)
+[^5]: Historique: Modif. 1 du 17.12.2025 (Introduction Al. 2bis; entrée en vigueur au 01.03.2026)
+[^6]: Code civil suisse du 10.12.1907, RS 210
+[^7]: Loi du 04.12.1985 sur l'aménagement du territoire et les constructions (BLV 700.11)
+[^8]: Loi du 25.11.1974 sur l'expropriation (BLV 710.01)
+[^9]: Loi du 18.11.1969 sur les contraventions (BLV 312.11)
+[^10]: Loi du 10.12.1969 sur la protection de la nature, des monuments et des sites (BLV 450.11)
