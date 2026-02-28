@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "211.61"
 title: "Grundbuchverordnung Basel-Landschaft"
 lang: "de"
-version: "2026-01-01"
-source: "https://www.lexfind.ch/tolv/259771/de"
+version: "2026-03-01"
+source: "https://www.lexfind.ch/tolv/259939/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2879"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 1
 
 Grundbuchverordnung Basel-Landschaft (GBV BL)
-Vom 6. November 2018 (Stand 1. Januar 2026)
+Vom 6. November 2018 (Stand 1. März 2026)
 Der Regierungsrat des Kantons Basel-Landschaft,
 gestützt auf § 74 Abs. 2 der Verfassung des Kantons Basel-Landschaft vom
 17. Mai 19841) und § 154 Abs. 4 des Gesetzes vom 16. November 20062) über
@@ -462,6 +462,16 @@ Inhalt geändert
 
 GS 2022.046
 
+20.01.2026
+
+01.03.2026
+
+Anhang I
+
+Inhalt geändert
+
+2026.011
+
 27.01.2026
 
 01.01.2026
@@ -663,6 +673,16 @@ GS 2022.046
 
 Anhang I
 
+20.01.2026
+
+01.03.2026
+
+Inhalt geändert
+
+2026.011
+
+Anhang I
+
 27.01.2026
 
 01.01.2026
@@ -676,16 +696,21 @@ Inhalt geändert
 GS 2019.004
 
 SGS 211.61 - Anhang 1
-Stand: 01.01.2026
+Stand: 01.03.2026
 
 Anhang I:
 
 Den Ämtern und Dienststellen der kantonalen Verwaltung und kantonalen Gerichten sowie den Dienstzweigen der
-Gemeinden und Gemeindeverbänden wird jeweils zur Erfüllung ihrer gesetzlichen Aufgaben eine der
-nachstehenden Rollen und Suchfunktionen sowie optional Zusatzrollen zugeteilt:
+Gemeinden und Gemeindeverbänden wird jeweils zur Erfüllung ihrer gesetzlichen Aufgaben eine der nachstehenden
+Rollen und Suchfunktionen sowie optional Zusatzrollen zugeteilt:
 Rollen
 R1 R2 R3
 Anzeigen von Daten aus dem Grundbuch
+x
+x
+x
+x
+
 Eigentum
 Dominierte Grundstücke
 Dientbarkeiten
@@ -699,12 +724,6 @@ x
 x
 x
 x
-
-x
-x
-x
-x
-
 x
 
 x
@@ -767,7 +786,7 @@ x
 x
 
 SGS 211.61 - Anhang 1
-Den Ämtern und Dienststellen der kantonalen Verwaltung und kantonalen Gerichten sowie den Dienstzweigen der Stand: 01.01.2026
+Den Ämtern und Dienststellen der kantonalen Verwaltung und kantonalen Gerichten sowie den Dienstzweigen der Stand: 01.03.2026
 Gemeinden und Gemeindeverbänden werden die nachstehenden Zugriffsrechte gewährt:
 Rollen
 
@@ -778,21 +797,23 @@ Suche
 R1 R2 R3 S1 S2 S3 Z1 Z2
 Kantonale Verwaltung
 Volkswirtschafts- und Gesundheitsdirektion
-Generalsekretariat
 Amt für Geoinformation
 Kantonales Amt für Industrie, Gewerbe und Arbeit (KIGA)
-Amt für Wald beider Basel
+Amt für Wald und Wild beider Basel
 Ebenrain-Zentrum für Landwirtschaft, Natur und Ernährung
 Landwirtschaftliche Kreditkasse
 Standortförderung
 Schlichtungsstelle für Mietangelegenheiten
 
 x
+x
+x
+x
+x
 
 Sicherheitsdirektion
-Generalsekretariat
 Rechtsdienst von Regierungsrat und Landrat
-Zivilrechtsverwaltung, Finanz und Administration
+Zivilrechtsverwaltung, Grundbuchamt
 Betreibungs- und Konkursamt
 Polizei Basel-Landschaft
 Amt für Militär und Bevölkerungsschutz
@@ -801,50 +822,27 @@ Staatsanwaltschaft
 x
 
 x
-
-x
-x
-x
-x
-x
-x
-x
-
-x
-x
-
-x
 x
 
 x
 
 Bildungs-, Kultur- und Sportdirektion
-Generalsekretariat
 Amt für Kultur
-
-x
-
-x
-x
-x
-x
+Sportamt
 
 x
 x
 
 Finanz- und Kirchendirektion
-Generalsekretariat
 Steuerverwaltung
 Kantonales Sozialamt
-Amt für Daten und Statistik
+Statistisches Amt
 
-x
 x
 x
 
 Bau- und Umweltschutzdirektion
 Generalsekretariat
-Abt. Informatik, Leitung GIS
 Amt für Industrielle Betriebe
 Amt für Raumplanung
 Bauinspektorat
@@ -852,6 +850,7 @@ Baurekurskommission
 Hochbauamt
 Hochbauamt, Fachbereich Immobilienverkehr
 Tiefbauamt
+Lufthygieneamt beider Basel
 Amt für Umweltschutz und Energie
 
 x
@@ -865,12 +864,12 @@ x
 x
 
 Kantonale Anstalten / Institutionen / Besondere Behörden
-Landeskanzlei
 Basellandschaftliche Gebäudeversicherung
 Schweizerische Rheinhäfen
 Staatsarchiv
 Finanzkontrolle
 Ombudsmann
+Basellandschaftliche Pensionskasse
 
 x
 x
@@ -882,45 +881,21 @@ Gerichte / weitere Behörden
 Kantonsgericht
 Zivilkreisgerichte
 Steuer- und Enteignungsgericht
-Zwangsmassnahmengericht
 Dienstzweige der Gemeinden und Gemeindekooperationen
-Notariat der Gemeinde Muttenz
+Mandatsträger Gemeinwesen
+
+x
+x
+x
+
 Sonderfälle
 Stiftung Kirchengut BL
-
-x
-x
-x
-x
-x
-
-x
-x
-x
 
 x
 
 2/2
 
 x
-
-x
-
-x
-x
-
-x
-
-x
-
-x
-
-x
-x
-
-x
-
-x
 x
 x
 x
@@ -933,6 +908,19 @@ x
 x
 x
 x
+x
+x
+
+x
+x
+x
+
+x
+
+x
+
+x
+x
 
 x
 x
@@ -940,7 +928,16 @@ x
 x
 x
 x
+x
+x
+x
+x
 
+x
+x
+x
+x
+x
 x
 x
 x
