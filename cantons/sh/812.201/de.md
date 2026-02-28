@@ -3,874 +3,362 @@ jurisdiction: "SH"
 number: "812.201"
 title: "Verordnung über den Verkehr mit Heilmitteln"
 lang: "de"
-version: "2023-07-01"
-source: "https://www.lexfind.ch/tolv/246627/de"
+version: "2026-03-01"
+source: "https://rechtsbuch.sh.ch/api/de/texts_of_law/812.201/versions/2072/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14576"
-format: "pdf"
+format: "lexwork"
 ---
-
-Kanton Schaffhausen
 
 812.201
 
 Verordnung über den Verkehr mit Heilmitteln
+
 (Heilmittelverordnung, HMV)
-Vom 5. Juli 2016 (Stand 1. Juli 2023)
+
+Vom 05.07.2016 (Stand 01.03.2026)
+
 Der Regierungsrat des Kantons Schaffhausen,
-gestützt auf das Heilmittelgesetz vom 15. Dezember 2000 (HMG)1), das Medizinalberufegesetz vom 23. Juni 2006 (MedBG)2), das Betäubungsmittelgesetz vom 3. Oktober 1951 (BetmG)3) und in Ausführung von Art. 21 und 51
-des Gesundheitsgesetzes vom 21. Mai 2012 (GesG)4),
+
+gestützt auf das Heilmittelgesetz vom 15. Dezember 2000 (HMG)[^1], das Medizinalberufegesetz vom 23. Juni 2006 (MedBG)[^2], das Betäubungsmittelgesetz vom 3. Oktober 1951 (BetmG)[^3] und in Ausführung von Art. 21 und 51 des Gesundheitsgesetzes vom 21. Mai 2012 (GesG)[^4],
+
 beschliesst:
 
-1 Allgemeine Bestimmungen
-Art. 1
+# 1 Allgemeine Bestimmungen
 
-Geltungsbereich
+###### Art. 1 Geltungsbereich
 
-Diese Verordnung regelt den in den Zuständigkeitsbereich des Kantons fallenden Vollzug der Bundesgesetzgebung über die Arzneimittel und Medizinprodukte im Humanbereich sowie den Vollzug des Betäubungsmittelrechts,
-soweit er dem Kanton obliegt.
-1
+<sup>1</sup> Diese Verordnung regelt den in den Zuständigkeitsbereich des Kantons fallenden Vollzug der Bundesgesetzgebung über die Arzneimittel und Medizinprodukte im Humanbereich sowie den Vollzug des Betäubungsmittelrechts, soweit er dem Kanton obliegt.
 
-Diese Verordnung gilt auch für Tierarzneimittel, vorbehältlich abweichender
-Bestimmungen der Tierarzneimittelverordnung vom 18. August 2004
-(TAMV)5).
-2
+<sup>2</sup> Diese Verordnung gilt auch für Tierarzneimittel, vorbehältlich abweichender Bestimmungen der Tierarzneimittelverordnung vom 18. August 2004 (TAMV)[^5].
 
-Art. 2
+###### Art. 2 Bewilligungen
 
-Bewilligungen
+<sup>1</sup> Für die Erteilung, den Entzug, die Beendigung und das Erlöschen der heilmittelrechtlichen Bewilligungen gelten die allgemeinen Bestimmungen des GesG und der Verordnung zum Gesundheitsgesetz vom 26. Februar 2013 (GesV)[^6] für die Berufe im Gesundheitswesen.
 
-Für die Erteilung, den Entzug, die Beendigung und das Erlöschen der heilmittelrechtlichen Bewilligungen gelten die allgemeinen Bestimmungen des
-GesG und der Verordnung zum Gesundheitsgesetz vom 26. Februar 2013
-(GesV)6) für die Berufe im Gesundheitswesen.
-1
+# 2 Heilmittel
 
-SR 812.21.
-SR 811.11.
-3)
-SR 812.121.
-4)
-SHR 810.100.
-5)
-SR 812.212.27.
-6)
-SHR 810.102.
-1)
-2)
+## 2.1 Arzneimittel
 
-1
-* Änderungstabellen am Schluss des Erlasses
+###### Art. 3 Bewilligung zur Herstellung von Arzneimitteln
 
-812.201
+<sup>1</sup> Die Kantonale Heilmittelkontrolle bewilligt die Herstellung von Arzneimitteln nach Massgabe der Vorschriften der Pharmakopöe (Herstellung in kleinen Mengen).
 
-Kanton Schaffhausen
+<sup>2</sup> Mit der Erteilung einer Bewilligung zur Führung einer öffentlichen Apotheke oder Drogerie gemäss § 13 dieser Verordnung gilt die Bewilligung zur Herstellung von Arzneimitteln im Rahmen der Abgabekompetenz als erteilt.
 
-2 Heilmittel
-2.1 Arzneimittel
-Art. 3
+<sup>3</sup> Werden Arzneimittel nach eigener Formel (Hausspezialitäten) defekturmässig hergestellt, sind diese der Kantonalen Heilmittelkontrolle vor der ersten Abgabe zu melden. Einzureichen sind dazu alle erforderlichen Angaben und Unterlagen, insbesondere die Bezeichnung, die Zusammensetzung, die Kennzeichnung und die Arzneimittelinformation.
 
-Bewilligung zur Herstellung von Arzneimitteln
+<sup>4</sup> Die Kantonale Heilmittelkontrolle führt ein Verzeichnis der gemeldeten Hausspezialitäten. Sie löscht diese nach zehn Jahren aus dem Verzeichnis. Soll die Hausspezialität über diesen Zeitpunkt hinaus defekturmässig hergestellt werden, ist eine erneute Meldung erforderlich.
 
-Die Kantonale Heilmittelkontrolle bewilligt die Herstellung von Arzneimitteln
-nach Massgabe der Vorschriften der Pharmakopöe (Herstellung in kleinen
-Mengen).
-1
+###### Art. 4 Versandhandelsbewilligung
 
-Mit der Erteilung einer Bewilligung zur Führung einer öffentlichen Apotheke
-oder Drogerie gemäss § 13 dieser Verordnung gilt die Bewilligung zur Herstellung von Arzneimitteln im Rahmen der Abgabekompetenz als erteilt.
-2
+<sup>1</sup> Das Departement des Innern bewilligt den Versandhandel mit Arzneimitteln, wenn die Voraussetzungen des HMG[^7] und der Verordnung über die Arzneimittel vom 17. Oktober 2001 (VAM)[^8] erfüllt sind.
 
-Werden Arzneimittel nach eigener Formel (Hausspezialitäten) defekturmässig hergestellt, sind diese der Kantonalen Heilmittelkontrolle vor der ersten
-Abgabe zu melden. Einzureichen sind dazu alle erforderlichen Angaben und
-Unterlagen, insbesondere die Bezeichnung, die Zusammensetzung, die
-Kennzeichnung und die Arzneimittelinformation.
-3
+###### Art. 5 Bewilligung zur Lagerung von Blut und Blutprodukten
 
-Die Kantonale Heilmittelkontrolle führt ein Verzeichnis der gemeldeten
-Hausspezialitäten. Sie löscht diese nach zehn Jahren aus dem Verzeichnis.
-Soll die Hausspezialität über diesen Zeitpunkt hinaus defekturmässig hergestellt werden, ist eine erneute Meldung erforderlich.
-4
+<sup>1</sup> Das Departement des Innern erteilt Betrieben die Bewilligung zur Lagerung von Blut und Blutprodukten, wenn diese nachweisen, dass:
 
-Art. 4
+- a) die für die Lagerung verantwortliche Person über die notwendige Sachkenntnis und Erfahrung verfügt
+- b) sie die geeigneten qualitätssichernden Massnahmen ergreifen, um den sachgemässen Umgang mit Blut und Blutprodukten sicherzustellen (Regeln der Guten Herstellungspraxis GMP; Art. 37 Abs. 1 HMG[^9]
+- c) geeignete Räumlichkeiten und Einrichtungen vorhanden sind
 
-Versandhandelsbewilligung
+###### Art. 6 Beschriftung der Arzneimittel
 
-Das Departement des Innern bewilligt den Versandhandel mit Arzneimitteln, wenn die Voraussetzungen des HMG 7) und der Verordnung über die
-Arzneimittel vom 17. Oktober 2001 (VAM)8) erfüllt sind.
-1
+<sup>1</sup> Zusätzlich zu den in der Pharmakopöe vorgeschriebenen Kennzeichnungen sind:
 
-Art. 5
+- a) Arzneimittel im Sinne der VAM[^10] so zu kennzeichnen, dass die Abgabestelle identifiziert ist
+- b) Arzneimittel nach Formula magistralis mit dem Namen der Patientin oder des Patienten sowie dem Datum der Abgabe zu versehen
 
-Bewilligung zur Lagerung von Blut und Blutprodukten
+<sup>2</sup> Weitere Kennzeichnungen sind vorzunehmen, wenn das Rezept es anordnet.
 
-Das Departement des Innern erteilt Betrieben die Bewilligung zur Lagerung
-von Blut und Blutprodukten, wenn diese nachweisen, dass:
-1
+## 2.2 Betäubungsmittel
 
-a)
+###### Art. 7 Behandlung Betäubungsmittelabhängiger
 
-7)
-8)
+<sup>1</sup> Das Departement des Innern kann Ärztinnen, Ärzte und Institutionen allgemein oder im Einzelfall bewilligen, im Rahmen einer ärztlichen Behandlung betäubungsmittelabhängigen Personen Betäubungsmittel zu verschreiben, abzugeben und zu verabreichen. Die Zuständigkeit des Bundesamtes für Gesundheit für die Erteilung von Bewilligungen nach der Verordnung über die Betäubungsmittelsucht und andere suchtbedingte Störungen vom 25. Mai 2011 (BetmSV)[^11] bleibt vorbehalten.
 
-2
+<sup>2</sup> Das Departement des Innern kann Ärztinnen, Ärzten und Institutionen sowie Patientinnen und Patienten bei wiederholten und schweren Verstössen von der weiteren Behandlung mit Betäubungsmitteln ausschliessen.
 
-die für die Lagerung verantwortliche Person über die notwendige
-Sachkenntnis und Erfahrung verfügt
+<sup>3</sup> Das Departement des Innern kann Richtlinien über die Behandlung betäubungsmittelabhängiger Personen mit Betäubungsmitteln erlassen.
 
-SR 812.21.
-SR 812.212.21.
+###### Art. 8 Verzeichnis und wissenschaftliche Auswertung
 
-Kanton Schaffhausen
-b)
-c)
-Art. 6
+<sup>1</sup> Die Ärztinnen und Ärzte melden dem Kantonsärztlichen Dienst Beginn und Ende der Behandlung betäubungsmittelabhängiger Personen mit Betäubungsmitteln sowie die Personalien der zu Behandelnden. Der Kantonsärztliche Dienst führt ein Verzeichnis der Meldungen. Sofern medizinische Gründe es erfordern, kann er anderen Ärztinnen und Ärzten daraus Auskunft erteilen.
 
-812.201
+<sup>2</sup> Verlauf und Ergebnisse der Behandlung betäubungsmittelabhängiger Personen mit Betäubungsmitteln sind wissenschaftlich zu prüfen. Die Ärztinnen, Ärzte und Institutionen melden der vom Departement des Innern beauftragten Auswertungsstelle die benötigten Daten anonymisiert.
 
-sie die geeigneten qualitätssichernden Massnahmen ergreifen, um
-den sachgemässen Umgang mit Blut und Blutprodukten sicherzustellen (Regeln der Guten Herstellungspraxis GMP; Art. 37 Abs. 1 HMG9)
-geeignete Räumlichkeiten und Einrichtungen vorhanden sind
-Beschriftung der Arzneimittel
+###### Art. 9 Lagerung
 
-Zusätzlich zu den in der Pharmakopöe vorgeschriebenen Kennzeichnungen sind:
-1
+<sup>1</sup> Betäubungsmittel müssen diebstahlsicher aufbewahrt werden. Die Kantonale Heilmittelkontrolle kann im Einzelfall weitergehende Sicherheitsvorkehrungen verlangen, wenn Betäubungsmittel in grossen Mengen gelagert werden.
 
-a)
-b)
+# 3 Rezepte
 
-Arzneimittel im Sinne der VAM10) so zu kennzeichnen, dass die Abgabestelle identifiziert ist
-Arzneimittel nach Formula magistralis mit dem Namen der Patientin
-oder des Patienten sowie dem Datum der Abgabe zu versehen
+###### Art. 10 Verschreibung von Heilmitteln
 
-Weitere Kennzeichnungen sind vorzunehmen, wenn das Rezept es anordnet.
-2
+<sup>1</sup> Rezepte für Arzneimittel und Medizinprodukte sind gültig, wenn sie enthalten:
 
-2.2 Betäubungsmittel
-Art. 7
+- a) den Namen und Vornamen der ausstellenden Person sowie deren Praxis- oder Betriebsadresse in Druckschrift
+- b) das Ausstellungsdatum und die Unterschrift der ausstellenden Person
+- c) den Namen und Vornamen sowie das Geburtsdatum der Patientin oder des Patienten
+- d) das Datum der Ausstellung
+- e) die Art und Menge des abzugebenden Heilmittels sowie die Dosierung
 
-Behandlung Betäubungsmittelabhängiger
+<sup>2</sup> Rezepte für Arzneimittel und Medizinprodukte sind, wenn nichts anderes verordnet ist oder sich aus den Umständen ergibt, längstens sechs Monate, Dauerrezepte längstens ein Jahr gültig.
 
-Das Departement des Innern kann Ärztinnen, Ärzte und Institutionen allgemein oder im Einzelfall bewilligen, im Rahmen einer ärztlichen Behandlung
-betäubungsmittelabhängigen Personen Betäubungsmittel zu verschreiben,
-abzugeben und zu verabreichen. Die Zuständigkeit des Bundesamtes für
-Gesundheit für die Erteilung von Bewilligungen nach der Verordnung über
-die Betäubungsmittelsucht und andere suchtbedingte Störungen vom
-25. Mai 2011 (BetmSV)11) bleibt vorbehalten.
-1
+<sup>3</sup> Rezepte für Betäubungsmittel werden nach den Vorschriften der Pharmakopöe und Art. 46 der Verordnung über die Betäubungsmittelkontrolle vom 25. Mai 2011 (BetmKV)[^12] ausgestellt.
 
-Das Departement des Innern kann Ärztinnen, Ärzten und Institutionen sowie Patientinnen und Patienten bei wiederholten und schweren Verstössen
-von der weiteren Behandlung mit Betäubungsmitteln ausschliessen.
-2
+<sup>4</sup> Für Rezepte für Tierarzneimittel gelten die Bestimmungen der TAMV[^13].
 
-Das Departement des Innern kann Richtlinien über die Behandlung betäubungsmittelabhängiger Personen mit Betäubungsmitteln erlassen.
-3
+###### Art. 11 Ausführung von Rezepten
 
-SR 812.21.
-SR 812.212.21.
-11)
-SR 812.121.6.
-9)
+<sup>1</sup> Rezepte sind nach den Vorschriften der rezeptausstellenden Person auszuführen. Bei Unstimmigkeiten im Rezept nimmt die Abgabestelle mit dieser Kontakt auf.
 
-10)
+<sup>2</sup> Bei auffälligen Rezepten überzeugt sich die Abgabestelle, dass das Rezept von einer berechtigten Person ausgestellt wurde.
 
-3
+<sup>3</sup> Auffällige oder missbräuchlich verwendete Rezepte sind zurückzubehalten und der Kantonalen Heilmittelkontrolle zuzustellen.
 
-812.201
-Art. 8
+<sup>4</sup> Auf Rezepten für verschreibungspflichtige Heilmittel sind bei jeder Abgabe der Name der Apotheke, die abgegebene Menge, das Visum der abgebenden Person und das Datum der Abgabe zu vermerken.
 
-Kanton Schaffhausen
-Verzeichnis und wissenschaftliche Auswertung
+###### Art. 12 Dokumentation
 
-Die Ärztinnen und Ärzte melden dem Kantonsärztlichen Dienst Beginn und
-Ende der Behandlung betäubungsmittelabhängiger Personen mit Betäubungsmitteln sowie die Personalien der zu Behandelnden. Der Kantonsärztliche Dienst führt ein Verzeichnis der Meldungen. Sofern medizinische Gründe es erfordern, kann er anderen Ärztinnen und Ärzten daraus Auskunft erteilen.
-1
+<sup>1</sup> Wer Arzneimittel nach Formula magistralis oder nicht in Originalpackungen abgibt, macht darüber in geeigneter Weise Aufzeichnungen. Diese enthalten die Angaben gemäss § 10 Abs. 1 und das Datum der Abgabe, das Verfallsdatum sowie die Chargennummer.
 
-Verlauf und Ergebnisse der Behandlung betäubungsmittelabhängiger Personen mit Betäubungsmitteln sind wissenschaftlich zu prüfen. Die Ärztinnen,
-Ärzte und Institutionen melden der vom Departement des Innern beauftragten Auswertungsstelle die benötigten Daten anonymisiert.
-2
+<sup>2</sup> Wer ein verschreibungspflichtiges Arzneimittel ohne Rezept im Sinne von Art. 24 Abs. 1 Bst. a HMG[^14] abgibt, protokolliert dies analog nach Abs. 1 unter Angabe des Grundes.
 
-Art. 9
+# 4 Detailhandelsgeschäfte
 
-Lagerung
+## 4.1 Gemeinsame Bestimmungen
 
-Betäubungsmittel müssen diebstahlsicher aufbewahrt werden. Die Kantonale Heilmittelkontrolle kann im Einzelfall weitergehende Sicherheitsvorkehrungen verlangen, wenn Betäubungsmittel in grossen Mengen gelagert werden.
-1
+###### Art. 13 Detailhandelsbewilligung
 
-3 Rezepte
-Art. 10
+<sup>1</sup> Wer Arzneimittel abgibt, benötigt eine Detailhandelsbewilligung des Departements des Innern.
 
-Verschreibung von Heilmitteln
+<sup>2</sup> Institutionen im Sinne von Art. 19 GesG[^15] wird die Detailhandelsbewilligung bei Vorliegen der Voraussetzungen auf entsprechendes Gesuch hin entweder auf die Institution oder auf die fachlich verantwortliche Person ausgestellt.
 
-Rezepte für Arzneimittel und Medizinprodukte sind gültig, wenn sie enthalten:
-1
+<sup>3</sup> Es werden für folgende Detailhandelsgeschäfte Bewilligungen erteilt:
 
-a)
-b)
-c)
-d)
-e)
+- a) öffentliche Apotheken
+- b) ärztliche und zahnärztliche Praxisapotheken zur Abgabe von Arzneimitteln an Patientinnen und Patienten
+- c) tierärztliche Praxisapotheken zur Abgabe von Arzneimitteln für Tiere und Tiergruppen
+- d) Spitalapotheken und Apotheken von Heimen und Institutionen (wie Gefängnissen und Arbeitsstätten) zur Abgabe an Patientinnen und Patienten oder Heimbewohnerinnen und Heimbewohner
+- e) Drogerien
+- f) Fachpersonen der anerkannten Komplementär- und Alternativmedizin nach Art. 6 GesG[^16] mit einer Ausbildung, welche die Therapie mit komplementärmedizinischen Arzneimitteln beinhaltet
+- g) weitere Abgabestellen wie Zoo- oder Imkerfachgeschäfte
 
-den Namen und Vornamen der ausstellenden Person sowie deren
-Praxis- oder Betriebsadresse in Druckschrift
-das Ausstellungsdatum und die Unterschrift der ausstellenden Person
-den Namen und Vornamen sowie das Geburtsdatum der Patientin
-oder des Patienten
-das Datum der Ausstellung
-die Art und Menge des abzugebenden Heilmittels sowie die Dosierung
+<sup>4</sup> Die Bewilligung wird nur unter dem Vorbehalt einer erfolgreichen Inspektion der Räume, der Ausrüstung und des Qualitätssicherungssystems erteilt.
 
-Rezepte für Arzneimittel und Medizinprodukte sind, wenn nichts anderes
-verordnet ist oder sich aus den Umständen ergibt, längstens sechs Monate,
-Dauerrezepte längstens ein Jahr gültig.
-2
+###### Art. 14 Qualitätssicherung
 
-4
+<sup>1</sup> Jedes Detailhandelsgeschäft im Sinne von Art. 30 HMG[^17] unterhält ein geeignetes Qualitätssicherungssystem, das der Art, der Bedeutung und dem Umfang der durchzuführenden Arbeiten und Dienstleistungen angemessen ist.
 
-Kanton Schaffhausen
+###### Art. 15 Räumlichkeiten und Einrichtungen
 
-812.201
+<sup>1</sup> Detailhandelsgeschäfte sind so einzurichten, dass Arzneimittel der Abgabekategorien A bis D Fremdpersonen nicht zugänglich sind.
 
-Rezepte für Betäubungsmittel werden nach den Vorschriften der Pharmakopöe und Art. 46 der Verordnung über die Betäubungsmittelkontrolle vom
-25. Mai 2011 (BetmKV)12) ausgestellt.
-3
+<sup>2</sup> Hinsichtlich Hygiene gelten Art. 7, 10, 11, 15 und 21 der Hygieneverordnung des EDI vom 23. November 2005 (HyV)[^18] sinngemäss.
 
-4
+<sup>3</sup> Öffentliche Apotheken verfügen über einen separaten Raum für Herstellungstätigkeiten und analytische Arbeiten. Falls in Drogerien entsprechende Tätigkeiten vorgenommen werden, müssen sie auch über einen solchen Raum verfügen.
 
-Für Rezepte für Tierarzneimittel gelten die Bestimmungen der TAMV 13).
+###### Art. 16 Fachlich verantwortliche Person
 
-Art. 11
+<sup>1</sup> Die fachlich verantwortliche Person leitet das Detailhandelsgeschäft und führt es persönlich. Sie oder eine Stellvertretung muss während den Öffnungszeigen des Geschäfts anwesend sein.
 
-Ausführung von Rezepten
+<sup>2</sup> Die verantwortliche Person ist befugt, sich durch Personen mit einer gleichwertigen Ausbildung vertreten zu lassen. Es gelten die besonderen Vertretungsbestimmungen nach Art. 11 GesG[^19] und § 25 GesV[^20].
 
-Rezepte sind nach den Vorschriften der rezeptausstellenden Person auszuführen. Bei Unstimmigkeiten im Rezept nimmt die Abgabestelle mit dieser
-Kontakt auf.
-1
+<sup>3</sup> Die fachlich verantwortliche Person übt die unmittelbare fachliche Aufsicht aus und stellt insbesondere den sachgemässen Umfang mit Arzneimitteln sicher. Sie ist in ihrem Tätigkeitsbereich weisungsbefugt.
 
-Bei auffälligen Rezepten überzeugt sich die Abgabestelle, dass das Rezept
-von einer berechtigten Person ausgestellt wurde.
-2
+###### Art. 17 Abgabebeschränkungen und Vermittlung
 
-Auffällige oder missbräuchlich verwendete Rezepte sind zurückzubehalten
-und der Kantonalen Heilmittelkontrolle zuzustellen.
-3
+<sup>1</sup> Arzneimittel der Abgabekategorien A bis D dürfen nicht in Selbstbedienung angeboten werden.
 
-Auf Rezepten für verschreibungspflichtige Heilmittel sind bei jeder Abgabe
-der Name der Apotheke, die abgegebene Menge, das Visum der abgebenden Person und das Datum der Abgabe zu vermerken.
-4
+<sup>2</sup> Arzneimittel der Abgabekategorien A bis D dürfen ausserhalb der ständigen Geschäftsräume nur im Rahmen von Haus- und Bestandesbesuchen sowie im Notfall abgegeben werden. Das Departement des Innern kann für Arzneimittel der Abgabekategorien C und D die Abgabe an Messen und Ausstellungen bewilligen. Für Tierarzneimittel bleiben die Bestimmungen der TAMV[^21] vorbehalten.
 
-Art. 12
+<sup>3</sup> Es ist verboten, Arzneimittel an Personen abzugeben, von denen die abgebende Person weiss oder annehmen muss, dass sie sie missbräuchlich verwenden.
 
-Dokumentation
+<sup>4</sup> Die Vermittlung von Arzneimitteln ist nur zulässig, wenn die Vermittelnden selbst befugt sind, die betreffenden Arzneimittel an die bestellende Person abzugeben.
 
-Wer Arzneimittel nach Formula magistralis oder nicht in Originalpackungen
-abgibt, macht darüber in geeigneter Weise Aufzeichnungen. Diese enthalten
-die Angaben gemäss § 10 Abs. 1 und das Datum der Abgabe, das Verfallsdatum sowie die Chargennummer.
-1
+###### Art. 18 Lagerung
 
-Wer ein verschreibungspflichtiges Arzneimittel ohne Rezept im Sinne von
-Art. 24 Abs. 1 Bst. a HMG14) abgibt, protokolliert dies analog nach Abs. 1 unter Angabe des Grundes.
-2
+<sup>1</sup> Detailhandelsgeschäfte bewahren Arzneimittel der Abgabekategorien A bis D getrennt von anderen Waren auf.
 
-SR 812.121.1.
-SR 812.212.27.
-14)
-SR 812.21.
-12)
-13)
+<sup>2</sup> Sie lagern keine Heilmittel, zu deren Abgabe oder Verarbeitung sie nicht befugt sind.
 
-5
+###### Art. 19 Aufbewahrung von Rechnungen
 
-812.201
+<sup>1</sup> Rechnungen, die Heilmittel betreffen, müssen fünf Jahre aufbewahrt werden. Die einzelnen Rechnungspositionen müssen vollständig ersichtlich sein.
 
-Kanton Schaffhausen
+## 4.2 Besondere Bestimmungen
 
-4 Detailhandelsgeschäfte
-4.1 Gemeinsame Bestimmungen
-Art. 13
+###### Art. 20 Öffentliche Apotheken
 
-Detailhandelsbewilligung
+<sup>1</sup> Öffentliche Apotheken führen ein Sortiment mit den gebräuchlichen Arzneimitteln.
 
-Wer Arzneimittel abgibt, benötigt eine Detailhandelsbewilligung des Departements des Innern.
-1
+<sup>2</sup> An geschlossenen öffentlichen Apotheken ist in gut sichtbarer Weise anzugeben, wo im Notfall Heilmittel bezogen werden können.
 
-Institutionen im Sinne von Art. 19 GesG15) wird die Detailhandelsbewilligung bei Vorliegen der Voraussetzungen auf entsprechendes Gesuch hin
-entweder auf die Institution oder auf die fachlich verantwortliche Person ausgestellt.
-2
+<sup>3</sup> Apothekerinnen und Apotheker dürfen in öffentlichen Apotheken Aufgaben zur Förderung und Erhaltung der Gesundheit sowie zur Verhütung von Krankheiten übernehmen, sofern sie aufgrund der Fachkenntnisse befähigt sind, diese nach dem aktuellen Stand der Wissenschaften auszuführen.
 
-3
+<sup>4</sup> Mit Bewilligung des Departements des Innern sind sie befugt, ohne ärztliche Verschreibung an gesunden Personen ab 16 Jahren folgende Impfungen vorzunehmen:
 
-Es werden für folgende Detailhandelsgeschäfte Bewilligungen erteilt:
+- a) \* alle Impfungen gemäss schweizerischem Impfplan
+- b)–c) \* …
+- d) \* Impfung gegen Covid-19
 
-a)
-b)
-c)
-d)
-e)
-f)
-g)
+<sup>5</sup> Die Bewilligung nach Abs. 4 wird Apothekerinnen und Apothekern erteilt, wenn sie über eine genügende fachliche Aus- oder Weiterbildung verfügen.
 
-öffentliche Apotheken
-ärztliche und zahnärztliche Praxisapotheken zur Abgabe von Arzneimitteln an Patientinnen und Patienten
-tierärztliche Praxisapotheken zur Abgabe von Arzneimitteln für Tiere
-und Tiergruppen
-Spitalapotheken und Apotheken von Heimen und Institutionen (wie
-Gefängnissen und Arbeitsstätten) zur Abgabe an Patientinnen und
-Patienten oder Heimbewohnerinnen und Heimbewohner
-Drogerien
-Fachpersonen der anerkannten Komplementär- und Alternativmedizin nach Art. 6 GesG16) mit einer Ausbildung, welche die Therapie mit
-komplementärmedizinischen Arzneimitteln beinhaltet
-weitere Abgabestellen wie Zoo- oder Imkerfachgeschäfte
+<sup>6</sup> Apothekerinnen und Apotheker, die Impfungen durchführen, verfügen über eine Haftpflichtversicherung, die das spezifische Risiko der Impftätigkeit abdeckt. \*
 
-Die Bewilligung wird nur unter dem Vorbehalt einer erfolgreichen Inspektion der Räume, der Ausrüstung und des Qualitätssicherungssystems erteilt.
-4
+<sup>6<sup>bis</sup></sup> Apothekerinnen und Apotheker können für das Aufziehen und die Injektion des Impfstoffs Personen mit Berufen aus dem Gesundheitswesen mit entsprechender Aus- oder Weiterbildung beiziehen. Die beigezogenen Personen handeln unter Aufsicht und in Verantwortung der Apothekerin oder des Apothekers. \*
 
-Art. 14
+<sup>7</sup> Die Kantonale Heilmittelkontrolle erlässt ergänzende Weisungen, insbesondere zu Dokumentation, Hygiene und Infrastruktur.
 
-Qualitätssicherung
+###### Art. 21 Praxisapotheken
 
-Jedes Detailhandelsgeschäft im Sinne von Art. 30 HMG17) unterhält ein geeignetes Qualitätssicherungssystem, das der Art, der Bedeutung und dem
-Umfang der durchzuführenden Arbeiten und Dienstleistungen angemessen
-ist.
-1
+<sup>1</sup> Die Abgabe von Arzneimitteln gemäss Art. 22 GesG[^22] hat durch die Medizinalperson im Sinne des MedBG[^23] selbst oder unter ihrer unmittelbaren Aufsicht und Verantwortung zu erfolgen.
 
-SHR 810.100.
-SHR 810.100.
-17)
-SR 812.21.
-15)
-16)
+###### Art. 22 Spitalapotheken und Apotheken in Heimen und anderen Institutionen
 
-6
+<sup>1</sup> Die Bewilligung wird erteilt, wenn die Apotheke durch eine Person geführt wird, die Inhaberin oder Inhaber eines eidgenössischen oder eidgenössisch anerkannten ausländischen Apotheker- oder Arztdiploms ist.
 
-Kanton Schaffhausen
-Art. 15
+<sup>2</sup> Wird die Apotheke durch eine Ärztin oder einen Arzt geführt, ist periodisch eine zugelassene Apothekerin bzw. ein zugelassener Apotheker konsiliarisch beizuziehen.
 
-812.201
+<sup>3</sup> Arzneimittel dürfen nur an eigene Patientinnen und Patienten abgegeben werden mit Ausnahme von Notfällen.
 
-Räumlichkeiten und Einrichtungen
+<sup>4</sup> Werden in einem Spital, Heim oder einem anderen Betrieb im Gesundheitswesen lediglich Arzneimittel für bestimmte Patientinnen und Patienten verwaltet oder auf ärztliches Rezept hin beschafft, ist keine Bewilligung gemäss § 13 dieser Verordnung erforderlich. Abs. 2 gilt diesfalls sinngemäss.
 
-Detailhandelsgeschäfte sind so einzurichten, dass Arzneimittel der Abgabekategorien A bis D Fremdpersonen nicht zugänglich sind.
-1
+###### Art. 23 Spitalapotheke in den «Spitälern Schaffhausen»
 
-Hinsichtlich Hygiene gelten Art. 7, 10, 11, 15 und 21 der Hygieneverordnung des EDI vom 23. November 2005 (HyV)18) sinngemäss.
-2
+<sup>1</sup> Die Spitalapotheke in den «Spitälern Schaffhausen» kann zusätzliche Aufgaben der Heilmittelversorgung des Kantons übernehmen, insbesondere ist sie befugt:
 
-Öffentliche Apotheken verfügen über einen separaten Raum für Herstellungstätigkeiten und analytische Arbeiten. Falls in Drogerien entsprechende
-Tätigkeiten vorgenommen werden, müssen sie auch über einen solchen
-Raum verfügen.
-3
+- a) medizinische Anstalten und Institutionen im Kanton mit Heilmitteln zu versorgen
+- b) Aufgaben im Zusammenhang mit der Heilmittelabgabe der Kantonalen Heilmittelkontrolle zu übernehmen
 
-Art. 16
+###### Art. 24 Fachpersonen der Komplementär- und Alternativmedizin
 
-Fachlich verantwortliche Person
+<sup>1</sup> Die nach Art. 6 Abs. 1 lit. f bzw. Art. 53 GesG[^24] zugelassenen Fachpersonen der anerkannten Komplementär- und Alternativmedizin mit einer Ausbildung, welche die Therapie mit komplementärmedizinischen Arzneimittel beinhaltet, sind zur Abgabe von nicht verschreibungspflichtigen komplementärmedizinischen Arzneimitteln berechtigt, die üblicherweise zum Tätigkeitsbereich des betreffenden Berufes und zur sorgfältigen Berufsausübung gehören.
 
-Die fachlich verantwortliche Person leitet das Detailhandelsgeschäft und
-führt es persönlich. Sie oder eine Stellvertretung muss während den Öffnungszeigen des Geschäfts anwesend sein.
-1
+<sup>2</sup> Die Voraussetzungen und Anforderungen für die Führung einer Praxisapotheke nach Art. 22 Abs. 2 bis Abs. 5 GesG[^25] gelten dabei sinngemäss.
 
-Die verantwortliche Person ist befugt, sich durch Personen mit einer gleichwertigen Ausbildung vertreten zu lassen. Es gelten die besonderen Vertretungsbestimmungen nach Art. 11 GesG19) und § 25 GesV20).
-2
+###### Art. 25 Zoo- und Imkerfachgeschäfte
 
-Die fachlich verantwortliche Person übt die unmittelbare fachliche Aufsicht
-aus und stellt insbesondere den sachgemässen Umfang mit Arzneimitteln sicher. Sie ist in ihrem Tätigkeitsbereich weisungsbefugt.
-3
+<sup>1</sup> Das Veterinäramt erteilt Zoo- und Imkerfachgeschäften die Bewilligung für die Abgabe von Tierarzneimitteln, wenn diese die Voraussetzungen nach Art. 9 TAMV[^26] erfüllen.
 
-Art. 17
+###### Art. 26 Anwendung verschreibungspflichtiger Arzneimittel
 
-Abgabebeschränkungen und Vermittlung
+<sup>1</sup> Im Rahmen der Berufsausübung darf vom Kantonsärztlichen Dienst bezeichnete verschreibungspflichtige Arzneimittel anwenden sowie davon Vorräte halten, wer mit Bewilligung des Departements des Innern in einer Berufskategorie gemäss Art. 27a Abs. 2 VAM[^27] tätig ist.
 
-Arzneimittel der Abgabekategorien A bis D dürfen nicht in Selbstbedienung
-angeboten werden.
-1
+<sup>2</sup> Die anwendungsberechtigte Person hält die Bestimmungen dieses Erlasses über den Detailhandel ein.
 
-Arzneimittel der Abgabekategorien A bis D dürfen ausserhalb der ständigen Geschäftsräume nur im Rahmen von Haus- und Bestandesbesuchen
-sowie im Notfall abgegeben werden. Das Departement des Innern kann für
-Arzneimittel der Abgabekategorien C und D die Abgabe an Messen und
-Ausstellungen bewilligen. Für Tierarzneimittel bleiben die Bestimmungen der
-TAMV21) vorbehalten.
-2
+<sup>3</sup> Das Departement des Innern untersagt die Anwendung von verschreibungspflichtigen Arzneimitteln, wenn gegen die Bestimmungen dieses Erlasses über den Detailhandel verstossen wird oder andere als die von ihr bezeichneten Arzneimittel eingesetzt werden.
 
-SR 817.024.1.
-SHR 810.100.
-20)
-SHR 810.102.
-21)
-SR 812.212.27.
-18)
-19)
+# 5 Verfahren und Vollzug
 
-7
+###### Art. 27 Befugnisse der Kontrollorgane / Beschlagnahmung
 
-812.201
+<sup>1</sup> Den Kontrollorganen stehen insbesondere die in Art. 58 und Art. 66 HMG[^28] aufgeführten Befugnisse zu.
 
-Kanton Schaffhausen
+<sup>2</sup> Über Beschlagnahmungen wird eine Quittung erstellt. Das Departement des Innern entscheidet über die definitive Einziehung beschlagnahmter Ware.
 
-Es ist verboten, Arzneimittel an Personen abzugeben, von denen die abgebende Person weiss oder annehmen muss, dass sie sie missbräuchlich verwenden.
-3
+<sup>3</sup> Die durch die Beschlagnahmung entstehenden Kosten trägt der Betrieb.
 
-Die Vermittlung von Arzneimitteln ist nur zulässig, wenn die Vermittelnden
-selbst befugt sind, die betreffenden Arzneimittel an die bestellende Person
-abzugeben.
-4
+###### Art. 28 Proben
 
-Art. 18
+<sup>1</sup> Bei der Entnahme von Proben wird auf Verlangen eine Quittung ausgestellt und eine weitere gleiche Probe zu Handen des Betriebs entnommen.
 
-Lagerung
+<sup>2</sup> Bei Beanstandung von Proben werden die Kosten für die Analyse dem Betrieb auferlegt.
 
-Detailhandelsgeschäfte bewahren Arzneimittel der Abgabekategorien A bis
-D getrennt von anderen Waren auf.
-1
+<sup>3</sup> Bei Beanstandung von Proben kann innert zehn Tagen beim Departement des Innern Einsprache erhoben werden und gegen Leistung eines angemessenen Kostenvorschusses eine Oberexpertise verlangt werden.
 
-Sie lagern keine Heilmittel, zu deren Abgabe oder Verarbeitung sie nicht
-befugt sind.
-2
+<sup>4</sup> Nach unbenutztem Ablauf der Einsprachefrist oder nach Abweisung der Einsprache erlässt das Departement des Innern die erforderlichen Verfügungen.
 
-Art. 19
+<sup>5</sup> Notwendige Sofortmassnahmen werden durch das Einspracheverfahren nicht berührt.
 
-Aufbewahrung von Rechnungen
+###### Art. 29 Mängel
 
-Rechnungen, die Heilmittel betreffen, müssen fünf Jahre aufbewahrt werden. Die einzelnen Rechnungspositionen müssen vollständig ersichtlich
-sein.
-1
+<sup>1</sup> Werden im Rahmen einer Kontrolle eines Detailhandelsgeschäftes Mängel festgestellt, so wird das Geschäft vom zuständigen Kontrollorgan zur Mängelbehebung oder zur Einreichung eines Massnahmenplans inklusive Zeitplan zur Behebung der Mängel aufgefordert.
 
-4.2 Besondere Bestimmungen
-Art. 20
+<sup>2</sup> Werden die verlangten Massnahmen nicht umgesetzt, so erteilt das zuständige Kontrollorgan die erforderlichen Weisungen. Bei Nichterfüllung der Weisung kann das zuständige Kontrollorgan beim Departement des Innern Anzeige erstatten und dieses kann die Bewilligung entziehen.
 
-Öffentliche Apotheken
+# 6 Übergangs- und Schlussbestimmungen
 
-Öffentliche Apotheken führen ein Sortiment mit den gebräuchlichen Arzneimitteln.
-1
+###### Art. 30 Übergangsbestimmung
 
-An geschlossenen öffentlichen Apotheken ist in gut sichtbarer Weise anzugeben, wo im Notfall Heilmittel bezogen werden können.
-2
+<sup>1</sup> Bewilligungen, die aufgrund früherer Erlasse erteilt worden sind, bleiben in Kraft.
 
-Apothekerinnen und Apotheker dürfen in öffentlichen Apotheken Aufgaben
-zur Förderung und Erhaltung der Gesundheit sowie zur Verhütung von
-Krankheiten übernehmen, sofern sie aufgrund der Fachkenntnisse befähigt
-sind, diese nach dem aktuellen Stand der Wissenschaften auszuführen.
-3
+<sup>2</sup> Die Vorschriften dieser Verordnung gelten auch für Detailhandelsgeschäfte mit Bewilligungen, die aufgrund früherer Erlasse erteilt wurden.
 
-Mit Bewilligung des Departements des Innern sind sie befugt, ohne ärztliche Verschreibung an gesunden Personen ab 16 Jahren folgende Impfungen vorzunehmen:
-4
+<sup>3</sup> Arzneimittel nach eigener Formel, die defekturmässig hergestellt werden, sind innerhalb eines Jahres nach Inkrafttreten dieser Verordnung der Kantonalen Heilmittelkontrolle zu melden. Bis zur Meldung dürfen sie weiter abgegeben werden.
 
-a) *
-alle Impfungen gemäss schweizerischem Impfplan
-b)–c) * …
-d) *
-Impfung gegen Covid-19
-8
+###### Art. 31 Aufhebung bisherigen Rechts
 
-Kanton Schaffhausen
+<sup>1</sup> Mit dem Inkrafttreten dieser Verordnung werden aufgehoben:
 
-812.201
+- a) die Verordnung über den Verkehr mit Heilmitteln vom 7. Februar 2006
+- b) die Verordnung zum Bundesgesetz über die Betäubungsmittel vom 3. August 1982
+- c) die Richtlinien der Sanitätsdirektion für die Einrichtung und Ausstattung der öffentlichen Apotheken sowie die Abgabe von Medikamenten vom 1. November 1983
+- d) die Richtlinien der Sanitätsdirektion für die Einrichtung und Ausstattung in einer ärztlichen Privatapotheke sowie die Abgabe von Medikamenten vom 1. November 1983
 
-Die Bewilligung nach Abs. 4 wird Apothekerinnen und Apothekern erteilt,
-wenn sie über eine genügende fachliche Aus- oder Weiterbildung verfügen.
-5
+###### Art. 32 Änderung bisherigen Rechts[^29]
 
-Apothekerinnen und Apotheker, die Impfungen durchführen, verfügen über
-eine Haftpflichtversicherung, die das spezifische Risiko der Impftätigkeit abdeckt. *
-6
+###### Art. 33 Inkrafttreten
 
-Die Kantonale Heilmittelkontrolle erlässt ergänzende Weisungen, insbesondere zu Dokumentation, Hygiene und Infrastruktur.
-7
+<sup>1</sup> Diese Verordnung tritt auf den 1. Juli 2016 in Kraft.
 
-Art. 21
-
-Praxisapotheken
-
-Die Abgabe von Arzneimitteln gemäss Art. 22 GesG22) hat durch die Medizinalperson im Sinne des MedBG 23) selbst oder unter ihrer unmittelbaren
-Aufsicht und Verantwortung zu erfolgen.
-1
-
-Art. 22
-
-Spitalapotheken und Apotheken in Heimen und anderen Institutionen
-
-Die Bewilligung wird erteilt, wenn die Apotheke durch eine Person geführt
-wird, die Inhaberin oder Inhaber eines eidgenössischen oder eidgenössisch
-anerkannten ausländischen Apotheker- oder Arztdiploms ist.
-1
-
-Wird die Apotheke durch eine Ärztin oder einen Arzt geführt, ist periodisch
-eine zugelassene Apothekerin bzw. ein zugelassener Apotheker konsiliarisch beizuziehen.
-2
-
-Arzneimittel dürfen nur an eigene Patientinnen und Patienten abgegeben
-werden mit Ausnahme von Notfällen.
-3
-
-Werden in einem Spital, Heim oder einem anderen Betrieb im Gesundheitswesen lediglich Arzneimittel für bestimmte Patientinnen und Patienten
-verwaltet oder auf ärztliches Rezept hin beschafft, ist keine Bewilligung gemäss § 13 dieser Verordnung erforderlich. Abs. 2 gilt diesfalls sinngemäss.
-4
-
-Art. 23
-
-Spitalapotheke in den «Spitälern Schaffhausen»
-
-Die Spitalapotheke in den «Spitälern Schaffhausen» kann zusätzliche Aufgaben der Heilmittelversorgung des Kantons übernehmen, insbesondere ist
-sie befugt:
-1
-
-a)
-22)
-23)
-
-medizinische Anstalten und Institutionen im Kanton mit Heilmitteln zu
-versorgen
-
-SHR 810.100.
-SR 811.11.
-
-9
-
-812.201
-b)
-
-Kanton Schaffhausen
-
-Aufgaben im Zusammenhang mit der Heilmittelabgabe der Kantonalen Heilmittelkontrolle zu übernehmen
-
-Art. 24
-
-Fachpersonen der Komplementär- und Alternativmedizin
-
-Die nach Art. 6 Abs. 1 lit. f bzw. Art. 53 GesG24) zugelassenen Fachpersonen der anerkannten Komplementär- und Alternativmedizin mit einer Ausbildung, welche die Therapie mit komplementärmedizinischen Arzneimittel
-beinhaltet, sind zur Abgabe von nicht verschreibungspflichtigen komplementärmedizinischen Arzneimitteln berechtigt, die üblicherweise zum Tätigkeitsbereich des betreffenden Berufes und zur sorgfältigen Berufsausübung gehören.
-1
-
-Die Voraussetzungen und Anforderungen für die Führung einer Praxisapotheke nach Art. 22 Abs. 2 bis Abs. 5 GesG25) gelten dabei sinngemäss.
-2
-
-Art. 25
-
-Zoo- und Imkerfachgeschäfte
-
-Das Veterinäramt erteilt Zoo- und Imkerfachgeschäften die Bewilligung für
-die Abgabe von Tierarzneimitteln, wenn diese die Voraussetzungen nach
-Art. 9 TAMV26) erfüllen.
-1
-
-Art. 26
-
-Anwendung verschreibungspflichtiger Arzneimittel
-
-Im Rahmen der Berufsausübung darf vom Kantonsärztlichen Dienst bezeichnete verschreibungspflichtige Arzneimittel anwenden sowie davon Vorräte halten, wer mit Bewilligung des Departements des Innern in einer
-Berufskategorie gemäss Art. 27a Abs. 2 VAM27) tätig ist.
-1
-
-Die anwendungsberechtigte Person hält die Bestimmungen dieses Erlasses über den Detailhandel ein.
-2
-
-Das Departement des Innern untersagt die Anwendung von verschreibungspflichtigen Arzneimitteln, wenn gegen die Bestimmungen dieses Erlasses über den Detailhandel verstossen wird oder andere als die von ihr be zeichneten Arzneimittel eingesetzt werden.
-3
-
-SHR 810.100.
-SHR 810.100.
-26)
-SR 812.212.27.
-27)
-SR 812.212.21.
-24)
-25)
-
-10
-
-Kanton Schaffhausen
-
-812.201
-
-5 Verfahren und Vollzug
-Art. 27
-
-Befugnisse der Kontrollorgane / Beschlagnahmung
-
-Den Kontrollorganen stehen insbesondere die in Art. 58 und Art. 66 HMG28)
-aufgeführten Befugnisse zu.
-1
-
-Über Beschlagnahmungen wird eine Quittung erstellt. Das Departement
-des Innern entscheidet über die definitive Einziehung beschlagnahmter Ware.
-2
-
-3
-
-Die durch die Beschlagnahmung entstehenden Kosten trägt der Betrieb.
-
-Art. 28
-
-Proben
-
-Bei der Entnahme von Proben wird auf Verlangen eine Quittung ausgestellt
-und eine weitere gleiche Probe zu Handen des Betriebs entnommen.
-1
-
-Bei Beanstandung von Proben werden die Kosten für die Analyse dem
-Betrieb auferlegt.
-2
-
-Bei Beanstandung von Proben kann innert zehn Tagen beim Departement
-des Innern Einsprache erhoben werden und gegen Leistung eines angemessenen Kostenvorschusses eine Oberexpertise verlangt werden.
-3
-
-Nach unbenutztem Ablauf der Einsprachefrist oder nach Abweisung der
-Einsprache erlässt das Departement des Innern die erforderlichen Verfügungen.
-4
-
-Notwendige Sofortmassnahmen werden durch das Einspracheverfahren
-nicht berührt.
-5
-
-Art. 29
-
-Mängel
-
-Werden im Rahmen einer Kontrolle eines Detailhandelsgeschäftes Mängel
-festgestellt, so wird das Geschäft vom zuständigen Kontrollorgan zur Mängelbehebung oder zur Einreichung eines Massnahmenplans inklusive Zeitplan zur Behebung der Mängel aufgefordert.
-1
-
-Werden die verlangten Massnahmen nicht umgesetzt, so erteilt das zuständige Kontrollorgan die erforderlichen Weisungen. Bei Nichterfüllung der
-Weisung kann das zuständige Kontrollorgan beim Departement des Innern
-Anzeige erstatten und dieses kann die Bewilligung entziehen.
-2
-
-28)
-
-SR 812.21.
-
-11
-
-812.201
-
-Kanton Schaffhausen
-
-6 Übergangs- und Schlussbestimmungen
-Art. 30
-
-Übergangsbestimmung
-
-Bewilligungen, die aufgrund früherer Erlasse erteilt worden sind, bleiben in
-Kraft.
-1
-
-Die Vorschriften dieser Verordnung gelten auch für Detailhandelsgeschäfte
-mit Bewilligungen, die aufgrund früherer Erlasse erteilt wurden.
-2
-
-Arzneimittel nach eigener Formel, die defekturmässig hergestellt werden,
-sind innerhalb eines Jahres nach Inkrafttreten dieser Verordnung der Kantonalen Heilmittelkontrolle zu melden. Bis zur Meldung dürfen sie weiter abgegeben werden.
-3
-
-Art. 31
-1
-
-Aufhebung bisherigen Rechts
-
-Mit dem Inkrafttreten dieser Verordnung werden aufgehoben:
-
-a)
-b)
-c)
-d)
-
-die Verordnung über den Verkehr mit Heilmitteln vom 7. Februar
-2006
-die Verordnung zum Bundesgesetz über die Betäubungsmittel vom
-3. August 1982
-die Richtlinien der Sanitätsdirektion für die Einrichtung und Ausstattung der öffentlichen Apotheken sowie die Abgabe von Medikamenten vom 1. November 1983
-die Richtlinien der Sanitätsdirektion für die Einrichtung und Ausstattung in einer ärztlichen Privatapotheke sowie die Abgabe von Medikamenten vom 1. November 1983
-
-Art. 32
-
-Änderung bisherigen Rechts29)
-
-Art. 33
-
-Inkrafttreten
-
-1
-
-Diese Verordnung tritt auf den 1. Juli 2016 in Kraft.
-
-Sie ist im Amtsblatt zu veröffentlichen30) und in die kantonale Gesetzessammlung aufzunehmen.
-2
-
-29)
-30)
-
-12
-
-Gegenstandslos.
-Amtsblatt 2016, S. 1019.
-
-812.201
-
-Kanton Schaffhausen
-
-Änderungstabelle - Nach Beschluss
-Beschluss
-
-Inkrafttreten
-
-Element
-
-Änderung
-
-Fundstelle
-
-05.07.2016
-
-01.07.2016
-
-Erlass
-
-Erstfassung
+<sup>2</sup> Sie ist im Amtsblatt zu veröffentlichen[^30] und in die kantonale Gesetzessammlung aufzunehmen.
 
 Abl. 2016, S. 1019
 
-04.05.2021
-
-07.05.2021
-
-Art. 20 Abs. 4, d)
-
-eingefügt
-
-Abl. 2021, S. 831
-
-20.06.2023
-
-01.07.2023
-
-Art. 20 Abs. 4, a)
-
-geändert
-
-Abl. 2023, S. 1095
-
-20.06.2023
-
-01.07.2023
-
-Art. 20 Abs. 4, b)
-
-aufgehoben
-
-Abl. 2023, S. 1095
-
-20.06.2023
-
-01.07.2023
-
-Art. 20 Abs. 4, c)
-
-aufgehoben
-
-Abl. 2023, S. 1095
-
-20.06.2023
-
-01.07.2023
-
-Art. 20 Abs. 6
-
-eingefügt
-
-Abl. 2023, S. 1095
-
-20.06.2023
-
-01.07.2023
-
-Art. 20 Abs. 6
-
-eingefügt
-
-Abl. 2023, S. 1095
-
-13
-
-812.201
-
-Kanton Schaffhausen
-
-Änderungstabelle - Nach Artikel
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-Fundstelle
-
-Erlass
-
-05.07.2016
-
-01.07.2016
-
-Erstfassung
-
-Abl. 2016, S. 1019
-
-Art. 20 Abs. 4, a)
-
-20.06.2023
-
-01.07.2023
-
-geändert
-
-Abl. 2023, S. 1095
-
-Art. 20 Abs. 4, b)
-
-20.06.2023
-
-01.07.2023
-
-aufgehoben
-
-Abl. 2023, S. 1095
-
-Art. 20 Abs. 4, c)
-
-20.06.2023
-
-01.07.2023
-
-aufgehoben
-
-Abl. 2023, S. 1095
-
-Art. 20 Abs. 4, d)
-
-04.05.2021
-
-07.05.2021
-
-eingefügt
-
-Abl. 2021, S. 831
-
-Art. 20 Abs. 6
-
-20.06.2023
-
-01.07.2023
-
-eingefügt
-
-Abl. 2023, S. 1095
-
-Art. 20 Abs. 6
-
-20.06.2023
-
-01.07.2023
-
-eingefügt
-
-Abl. 2023, S. 1095
-
-14
+# Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 05.07.2016 | 01.07.2016 | Erlass | Erstfassung | Abl. 2016, S. 1019 |
+| 04.05.2021 | 07.05.2021 | Art. 20 Abs. 4, d) | eingefügt | Abl. 2021, S. 831 |
+| 20.06.2023 | 01.07.2023 | Art. 20 Abs. 4, a) | geändert | Abl. 2023, S. 1095 |
+| 20.06.2023 | 01.07.2023 | Art. 20 Abs. 4, b) | aufgehoben | Abl. 2023, S. 1095 |
+| 20.06.2023 | 01.07.2023 | Art. 20 Abs. 4, c) | aufgehoben | Abl. 2023, S. 1095 |
+| 20.06.2023 | 01.07.2023 | Art. 20 Abs. 6 | eingefügt | Abl. 2023, S. 1095 |
+| 20.06.2023 | 01.07.2023 | Art. 20 Abs. 6 | eingefügt | Abl. 2023, S. 1095 |
+| 10.02.2026 | 01.03.2026 | Art. 20 Abs. 6<sup>bis</sup> | eingefügt | 2026-02 |
+
+# Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 05.07.2016 | 01.07.2016 | Erstfassung | Abl. 2016, S. 1019 |
+| Art. 20 Abs. 4, a) | 20.06.2023 | 01.07.2023 | geändert | Abl. 2023, S. 1095 |
+| Art. 20 Abs. 4, b) | 20.06.2023 | 01.07.2023 | aufgehoben | Abl. 2023, S. 1095 |
+| Art. 20 Abs. 4, c) | 20.06.2023 | 01.07.2023 | aufgehoben | Abl. 2023, S. 1095 |
+| Art. 20 Abs. 4, d) | 04.05.2021 | 07.05.2021 | eingefügt | Abl. 2021, S. 831 |
+| Art. 20 Abs. 6 | 20.06.2023 | 01.07.2023 | eingefügt | Abl. 2023, S. 1095 |
+| Art. 20 Abs. 6 | 20.06.2023 | 01.07.2023 | eingefügt | Abl. 2023, S. 1095 |
+| Art. 20 Abs. 6<sup>bis</sup> | 10.02.2026 | 01.03.2026 | eingefügt | 2026-02 |
+
+[^1]: SR 812.21.
+[^2]: SR 811.11.
+[^3]: SR 812.121.
+[^4]: SHR 810.100.
+[^5]: SR 812.212.27.
+[^6]: SHR 810.102.
+[^7]: SR 812.21.
+[^8]: SR 812.212.21.
+[^9]: SR 812.21.
+[^10]: SR 812.212.21.
+[^11]: SR 812.121.6.
+[^12]: SR 812.121.1.
+[^13]: SR 812.212.27.
+[^14]: SR 812.21.
+[^15]: SHR 810.100.
+[^16]: SHR 810.100.
+[^17]: SR 812.21.
+[^18]: SR 817.024.1.
+[^19]: SHR 810.100.
+[^20]: SHR 810.102.
+[^21]: SR 812.212.27.
+[^22]: SHR 810.100.
+[^23]: SR 811.11.
+[^24]: SHR 810.100.
+[^25]: SHR 810.100.
+[^26]: SR 812.212.27.
+[^27]: SR 812.212.21.
+[^28]: SR 812.21.
+[^29]: Gegenstandslos.
+[^30]: Amtsblatt 2016, S. 1019.
