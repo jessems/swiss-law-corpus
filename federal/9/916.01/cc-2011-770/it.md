@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/770"
 title: "Ordinanza del 26 ottobre 2011 concernente l'importazione di prodotti agricoli (Ordinanza sulle importazioni agricole, OIAgr)"
 short: "OIAgr"
 lang: "it"
-version: "2026-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/770/20260201/it/xml/fedlex-data-admin-ch-eli-cc-2011-770-20260201-it-xml.xml"
+version: "2026-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/770/20260301/it/xml/fedlex-data-admin-ch-eli-cc-2011-770-20260301-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>concernente l’importazione di prodotti agricoli
 
 (Ordinanza sulle importazioni agricole, OIAgr)
 
-del 26 ottobre 2011 (Stato 1° febbraio 2026)
+del 26 ottobre 2011 (Stato 1° marzo 2026)
 
 Il Consiglio federale svizzero,
 
@@ -2513,44 +2513,44 @@ Allegato 2
 
 (art. 4 e 28)
 
-# Aliquote di dazio dei disciplinamenti di mercato: cereali da semina, alimenti per animali, semi oleosi, merci dalla cui trasformazione si ottengono alimenti per animali nonché aliquote di dazio sui cereali grezzi per l’alimentazione umana
+# Aliquote di dazio dei disciplinamenti di mercato: <br>cereali da semina, alimenti per animali, semi oleosi, merci dalla cui trasformazione si ottengono alimenti per animali nonché aliquote di dazio sui cereali grezzi per l’alimentazione umana
 
-| Voce di<br>tariffa | Aliquota<br>di dazio<br>per 100 kg<br>lordi<br>(CHF) |  | Voce di<br>tariffa | Aliquota<br>di dazio<br>per 100 kg<br>lordi<br>(CHF) |  | Voce di<br>tariffa | Aliquota<br>di dazio<br>per 100 kg<br>lordi<br>(CHF) |  | Voce di<br>tariffa | Aliquota<br>di dazio<br>per100 kg<br>lordi<br>(CHF) |  |
+| Voce di <br>tariffa | Aliquota <br>di dazio <br>per 100 kg <br>lordi<br>(CHF) |  | Voce di <br>tariffa | Aliquota <br>di dazio <br>per 100 kg <br>lordi<br>(CHF) |  | Voce di <br>tariffa | Aliquota <br>di dazio <br>per 100 kg <br>lordi<br>(CHF) |  | Voce di <br>tariffa | Aliquota <br>di dazio <br>per 100 kg <br>lordi<br>(CHF) |  |
 |---|---|---|---|---|---|---|---|---|---|---|---|
 |  | **[1]** |  |  | **[1]** |  |  | **[1]** |  |  | **[1]** |  |
 | 0505.9011 | 1.70 |  | 0508.0091 | 1.70 |  | 0511.9110 | 0.00 |  | 0511.9911 | 0.70 |  |
-| 0511.9919 | 0.70 |  | 0708.9010 | 5.00 | * | 0709.9991 | 9.00 |  | 0712.9070 | 9.00 |  |
-| 0713.1011 | 4.00 | * | 0713.1012 | 0.40 | * | 0713.1091 | 4.00 | * | 0713.2011 | 4.00 | * |
-| 0713.2012 | 0.40 | * | 0713.2091 | 4.00 | * | 0713.3111 | 5.00 | * | 0713.3112 | 0.50 | * |
-| 0713.3191 | 5.00 | * | 0713.3211 | 5.00 | * | 0713.3212 | 0.50 | * | 0713.3291 | 5.00 | * |
-| 0713.3311 | 5.00 | * | 0713.3312 | 0.50 | * | 0713.3391 | 5.00 | * | 0713.3411 | 4.00 | * |
-| 0713.3412 | 0.40 | * | 0713.3491 | 4.00 | * | 0713.3511 | 5.00 | * | 0713.3512 | 0.50 | * |
-| 0713.3591 | 5.00 | * | 0713.3911 | 5.00 | * | 0713.3912 | 0.50 | * | 0713.3991 | 5.00 | * |
-| 0713.4011 | 5.00 | * | 0713.4012 | 0.50 | * | 0713.4091 | 5.00 | * | 0713.5012 | 4.00 | * |
-| 0713.5013 | 0.40 | * | 0713.5091 | 5.00 | * | 0713.6011 | 4.00 | * | 0713.6012 | 0.40 | * |
-| 0713.6091 | 4.00 | * | 0713.9021 | 5.00 | * | 0713.9022 | 0.50 | * | 0713.9081 | 5.00 | * |
+| 0511.9919 | 0.70 |  | 0708.9010 | 5.00 |  | 0709.9991 | 9.00 |  | 0712.9070 | 9.00 |  |
+| 0713.1011 | 4.00 |  | 0713.1012 | 0.40 |  | 0713.1091 | 4.00 |  | 0713.2011 | 4.00 |  |
+| 0713.2012 | 0.40 |  | 0713.2091 | 4.00 |  | 0713.3111 | 5.00 |  | 0713.3112 | 0.50 |  |
+| 0713.3191 | 5.00 |  | 0713.3211 | 5.00 |  | 0713.3212 | 0.50 |  | 0713.3291 | 5.00 |  |
+| 0713.3311 | 5.00 |  | 0713.3312 | 0.50 |  | 0713.3391 | 5.00 |  | 0713.3411 | 4.00 |  |
+| 0713.3412 | 0.40 |  | 0713.3491 | 4.00 |  | 0713.3511 | 5.00 |  | 0713.3512 | 0.50 |  |
+| 0713.3591 | 5.00 |  | 0713.3911 | 5.00 |  | 0713.3912 | 0.50 |  | 0713.3991 | 5.00 |  |
+| 0713.4011 | 5.00 |  | 0713.4012 | 0.50 |  | 0713.4091 | 5.00 |  | 0713.5012 | 4.00 |  |
+| 0713.5013 | 0.40 |  | 0713.5091 | 5.00 |  | 0713.6011 | 4.00 |  | 0713.6012 | 0.40 |  |
+| 0713.6091 | 4.00 |  | 0713.9021 | 5.00 |  | 0713.9022 | 0.50 |  | 0713.9081 | 5.00 |  |
 | 0714.1010 | 0.00 |  | 0714.2010 | 0.00 |  | 0714.3010 | 0.00 |  | 0714.4010 | 0.00 |  |
 | 0714.5010 | 0.00 |  | 0714.9020 | 0.00 |  | 0802.2110 | 0.00 |  | 0802.2120 | 0.00 |  |
 | 0802.2210 | 0.00 |  | 0802.2220 | 0.00 |  | 0802.3110 | 0.00 |  | 0802.3120 | 0.00 |  |
 | 0802.3210 | 0.00 |  | 0802.3220 | 0.00 |  | 0813.4081 | 0.00 |  | 0813.4092 | 0.00 |  |
 | 0813.5012 | 0.00 |  | 0813.5021 | 0.00 |  | 0813.5081 | 0.00 |  | 0813.5092 | 0.00 |  |
-| 0901.9011 | 0.00 |  | 1001.1100 | 11.90 |  | 1001.1931 | 11.00 | * | 1001.1939 | 10.00 |  |
-| 1001.1940 | 1.00 |  | 1001.9100 | 40.00 |  | 1001.9931 | 11.00 | * | 1001.9939 | 10.00 |  |
-| 1001.9940 | 1.00 |  | 1002.1000 | 55.00 |  | 1002.9031 | 11.00 | * | 1002.9039 | 10.00 |  |
+| 0901.9011 | 0.00 |  | 1001.1100 | 11.90 |  | 1001.1931 | 11.00 |  | 1001.1939 | 10.00 |  |
+| 1001.1940 | 1.00 |  | 1001.9100 | 40.00 |  | 1001.9931 | 11.00 |  | 1001.9939 | 10.00 |  |
+| 1001.9940 | 1.00 |  | 1002.1000 | 55.00 |  | 1002.9031 | 11.00 |  | 1002.9039 | 10.00 |  |
 | 1002.9040 | 1.00 |  | 1003.1000 | 51.50 |  | 1003.9020 | 4.50 |  | 1003.9030 | 0.25 |  |
-| 1003.9041 | 2.05 |  | 1003.9051 | 11.00 | * | 1003.9059 | 9.00 |  | 1003.9060 | 1.35 |  |
-| 1004.1000 | 42.00 |  | 1004.9021 | 0.70 |  | 1004.9031 | 11.00 | * | 1004.9039 | 4.00 |  |
-| 1004.9040 | 1.00 |  | 1005.1000 | 43.00 |  | 1005.9021 | 2.25 |  | 1005.9031 | 11.00 | * |
-| 1005.9039 | 9.00 |  | 1005.9040 | 0.90 |  | 1006.1021 | 11.00 | * | 1006.1029 | 0.00 |  |
-| 1006.2021 | 11.00 | * | 1006.2029 | 0.00 |  | 1006.3021 | 11.00 | * | 1006.3029 | 0.00 |  |
-| 1006.4021 | 11.00 | * | 1006.4029 | 0.00 |  | 1007.9031 | 11.00 | * | 1007.9039 | 6.00 |  |
-| 1007.9040 | 0.20 |  | 1008.1031 | 11.00 | * | 1008.1039 | 0.00 |  | 1008.1040 | 0.00 |  |
-| 1008.2931 | 11.00 | * | 1008.2939 | 0.00 |  | 1008.2940 | 0.00 |  | 1008.3031 | 11.00 | * |
-| 1008.3039 | 0.00 |  | 1008.3040 | 0.00 |  | 1008.4031 | 11.00 | * | 1008.4039 | 10.00 |  |
-| 1008.4040 | 0.30 |  | 1008.5031 | 11.00 | * | 1008.5039 | 10.00 |  | 1008.5040 | 0.30 |  |
-| 1008.6010 | 57.00 |  | 1008.6041 | 11.00 | * | 1008.6049 | 11.00 | * | 1008.6050 | 1.10 | * |
-| 1008.9035 | 11.00 | * | 1008.9037 | 10.00 |  | 1008.9040 | 0.30 |  | 1101.0051 | 17.00 |  |
-| 1101.0059 | 21.00 |  | 1102.2010 | 23.20 |  | 1102.2020 | 11.00 |  | 1102.9013 | 22.00 | * |
+| 1003.9041 | 2.05 |  | 1003.9051 | 11.00 |  | 1003.9059 | 9.00 |  | 1003.9060 | 1.35 |  |
+| 1004.1000 | 42.00 |  | 1004.9021 | 0.70 |  | 1004.9031 | 11.00 |  | 1004.9039 | 4.00 |  |
+| 1004.9040 | 1.00 |  | 1005.1000 | 43.00 |  | 1005.9021 | 2.25 |  | 1005.9031 | 11.00 |  |
+| 1005.9039 | 9.00 |  | 1005.9040 | 0.90 |  | 1006.1021 | 11.00 |  | 1006.1029 | 0.00 |  |
+| 1006.2021 | 11.00 |  | 1006.2029 | 0.00 |  | 1006.3021 | 11.00 |  | 1006.3029 | 0.00 |  |
+| 1006.4021 | 11.00 |  | 1006.4029 | 0.00 |  | 1007.9031 | 11.00 |  | 1007.9039 | 6.00 |  |
+| 1007.9040 | 0.20 |  | 1008.1031 | 11.00 |  | 1008.1039 | 0.00 |  | 1008.1040 | 0.00 |  |
+| 1008.2931 | 11.00 |  | 1008.2939 | 0.00 |  | 1008.2940 | 0.00 |  | 1008.3031 | 11.00 |  |
+| 1008.3039 | 0.00 |  | 1008.3040 | 0.00 |  | 1008.4031 | 11.00 |  | 1008.4039 | 10.00 |  |
+| 1008.4040 | 0.30 |  | 1008.5031 | 11.00 |  | 1008.5039 | 10.00 |  | 1008.5040 | 0.30 |  |
+| 1008.6010 | 57.00 |  | 1008.6041 | 11.00 |  | 1008.6049 | 11.00 |  | 1008.6050 | 1.10 |  |
+| 1008.9035 | 11.00 |  | 1008.9037 | 10.00 |  | 1008.9040 | 0.30 |  | 1101.0051 | 17.00 |  |
+| 1101.0059 | 21.00 |  | 1102.2010 | 23.20 |  | 1102.2020 | 11.00 |  | 1102.9013 | 22.00 |  |
 | 1102.9045 | 16.00 |  | 1102.9046 | 14.00 |  | 1102.9052 | 2.00 |  | 1102.9062 | 21.00 |  |
 | 1103.1112 | 20.00 |  | 1103.1192 | 18.00 |  | 1103.1320 | 16.00 |  | 1103.1390 | 24.50 |  |
 | 1103.1912 | 19.00 |  | 1103.1922 | 22.00 |  | 1103.1929 | 21.15 |  | 1103.1932 | 3.00 |  |
@@ -2560,7 +2560,7 @@ Allegato 2
 | 1104.2320 | 6.00 |  | 1104.2390 | 26.25 |  | 1104.2912 | 18.00 |  | 1104.2923 | 0.00 |  |
 | 1104.2932 | 22.95 |  | 1104.2933 | 17.00 |  | 1104.2993 | 16.00 |  | 1104.3070 | 0.00 |  |
 | 1104.3081 | 0.00 |  | 1104.3093 | 0.00 |  | 1105.1021 | 0.00 |  | 1105.2021 | 0.00 |  |
-| 1106.1010 | 7.00 | * | 1106.2010 | 0.00 |  | 1106.3010 | 8.00 |  | 1107.1013 | 0.00 |  |
+| 1106.1010 | 7.00 |  | 1106.2010 | 0.00 |  | 1106.3010 | 8.00 |  | 1107.1013 | 0.00 |  |
 | 1107.1094 | 0.00 |  | 1107.2013 | 0.00 |  | 1107.2094 | 0.00 |  | 1108.1120 | 0.00 |  |
 | 1108.1220 | 0.00 |  | 1108.1320 | 0.00 |  | 1108.1420 | 0.00 |  | 1108.1912 | 0.00 |  |
 | 1108.1992 | 0.00 |  | 1108.2020 | 0.00 |  | 1201.9010 | 0.00 |  | 1201.9021 | 0.10 |  |
@@ -2619,17 +2619,17 @@ Allegato 2
 | 1516.2010 | 0.00 |  | 1516.3010 | 0.00 |  | 1517.1010 | 0.00 |  | 1517.9010 | 0.00 |  |
 | 1518.0011 | 0.00 |  | 1518.0081 | 0.00 |  | 1518.0093 | 0.00 |  | 1702.3021 | 0.00 |  |
 | 1702.3033 | 0.00 |  | 1702.4011 | 0.00 |  | 1702.6022 | 0.00 |  | 1702.9011 | 0.00 |  |
-| 1703.9091 | 2.00 |  | 1802.0010 | 0.00 |  | 1905.9021 | 15.00 |  | 2102.1091 | 0.00 |  |
+| 1703.9091 | 2.00 |  | 1802.0010 | 0.00 |  | 1905.9021 | 16.00 | * | 2102.1091 | 0.00 |  |
 | 2102.2011 | 0.00 |  | 2102.2021 | 0.00 |  | 2103.3011 | 0.00 |  | 2301.1011 | 0.00 |  |
 | 2301.1019 | 0.00 |  | 2301.2010 | 0.00 |  | 2302.1010 | 20.00 |  | 2302.3020 | 9.00 |  |
 | 2302.4030 | 10.00 |  | 2302.4091 | 10.00 |  | 2302.5010 | 0.00 |  | 2303.1011 | 0.00 |  |
-| 2303.1012 | 0.00 |  | 2303.1018 | 0.00 |  | 2303.2010 | 2.00 | * | 2303.3010 | 0.00 |  |
+| 2303.1012 | 0.00 |  | 2303.1018 | 0.00 |  | 2303.2010 | 2.00 |  | 2303.3010 | 0.00 |  |
 | 2304.0010 | 0.00 |  | 2305.0010 | 0.00 |  | 2306.1010 | 0.00 |  | 2306.2010 | 0.00 |  |
-| 2306.3010 | 0.00 |  | 2306.4110 | 3.00 | * | 2306.4910 | 3.00 | * | 2306.5010 | 0.00 |  |
+| 2306.3010 | 0.00 |  | 2306.4110 | 1.00 | * | 2306.4910 | 1.00 | * | 2306.5010 | 0.00 |  |
 | 2306.6010 | 0.00 |  | 2306.9011 | 0.00 |  | 2306.9021 | 0.00 |  | 2308.0020 | 0.00 |  |
 | 2308.0030 | 0.00 |  | 2308.0040 | 0.00 |  | 2308.0050 | 1.00 |  | 2308.0060 | 0.00 |  |
-| 2309.9011 | 5.30 | * | 2309.9041 | 0.00 |  | 2309.9081 | 158.45 |  | 2309.9082 | 5.30 | * |
-| 2309.9089 | 5.30 | * | 3505.1010 | 0.00 |  | 3505.2010 | 0.00 |  | 3809.1010 | 0.00 |  |
+| 2309.9011 | 5.25 | * | 2309.9041 | 0.00 |  | 2309.9081 | 158.45 |  | 2309.9082 | 5.25 | * |
+| 2309.9089 | 5.25 | * | 3505.1010 | 0.00 |  | 3505.2010 | 0.00 |  | 3809.1010 | 0.00 |  |
 | 3823.1110 | 0.00 |  | 3823.1210 | 0.00 |  | 3823.1910 | 0.00 |  |  |  |  |
 | **[1]**Le aliquote di dazio possono divergere dalla tariffa generale. Le nuove aliquote di dazio sono contrassegnate con «*». |  |  |  |  |  |  |  |  |  |  |  |
 
@@ -2696,7 +2696,7 @@ Allegato 3
 | 06.4 | Altra carne prodotta prevalentemente sulla base <br>di foraggio concentrato: | **<br>47 463** |
 |  | di pollame, comprese le conserve di pollame<br>e le frattaglie di pollame | **42 200****<br>[2]** |
 |  | di maiale, compresi pâté e granulato di carne per <br>la fabbricazione di minestre nonché suini da macello <br>provenienti dalle zone franche | 5323<br>[2] |
-| **[1]****In grassetto le indicazioni che divergono dalla tariffa generale. Le importazioni****<br>****dalle zone franche secondo il regolamento del 22 dic. 1933 concernente le importazioni****<br>****in Svizzera dei prodotti delle zone franche (RS*****0.631.256.934.953*****) non vengono****<br>****computate****sul contingente da ripartire.****[2]****Quantità indicativa.** |  |  |
+| **[1]****In grassetto le indicazioni che divergono dalla tariffa generale. Le importazioni****<br>****dalle zone franche secondo il regolamento del 22 dic. 1933 concernente le importazioni****<br>****in Svizzera dei prodotti delle zone franche (RS***0.631.256.934.953***) non vengono****<br>****computate****sul contingente da ripartire.****[2]****Quantità indicativa.** |  |  |
 
 ## 4. Disciplinamenti del mercato: latte e latticini, nonché caseina
 
@@ -2742,7 +2742,7 @@ Allegato 3
 | 09.3 | Uova da cova e uova che non provengono da galline *Gallus domesticus* | **[2]** |
 | 10 | Prodotti di uova, essiccati | 977<br>**[3]** |
 | 11 | Prodotti diversi da quelli di uova, essiccati | 6866<br>**[3]** |
-| **[1]****I****n grassetto le indicazioni che divergono dalla tariffa generale. Le importazioni dalle zone franche secondo il regolamento del 22 dic. 1933 concernente le importazioni in Svizzera dei prodotti delle zone franche (RS*****0.631.256.934.953*****) non vengono****computate****sul contingente da ripartire****.**[tab]**[2] La ripartizione non è disciplinata. È pertanto possibile superare la quantità prevista dal contingente doganale parziale.****[3]****È possibile superare la quantità prevista dal contingente doganale.** |  |  |
+| **[1]****I****n grassetto le indicazioni che divergono dalla tariffa generale. Le importazioni dalle zone franche secondo il regolamento del 22 dic. 1933 concernente le importazioni in Svizzera dei prodotti delle zone franche (RS***0.631.256.934.953***) non vengono****computate****sul contingente da ripartire****.**[tab]**[2] La ripartizione non è disciplinata. È pertanto possibile superare la quantità prevista dal contingente doganale parziale.****[3]****È possibile superare la quantità prevista dal contingente doganale.** |  |  |
 
 ## 6. Disciplinamento del mercato: fiori recisi
 
@@ -2753,25 +2753,18 @@ Allegato 3
 
 ## 7. Disciplinamento del mercato: patate e prodotti a base di patate
 
-| Contingente doganale n. | Prodotto | Volume del contingente doganale (tonnellate) |
+| Contingente doganale n. | Prodotto | Volume del <br>contingente doganale (tonnellate) |
 |---|---|---|
 | **[1]** | **[1]** | **[1]** |
-| **14** | **Patate e prodotti a base di patate, in equivalenti****di patate, di cui:** | **23 750** |
-| **14.1** | **Patate da semina** | **4000** |
-| **14.1.1** | Aumento temporaneo del contingente doganale <br>parziale per il 2025: dal 1° marzo al 31 dicembre 2025 | **3000** |
-| **14.2** | **Patate destinate alla valorizzazione** | **9250** |
-| **14.2.1** | **Aumento temporaneo del contingente doganale parziale per il 2025: dal 1° gennaio al 30 giugno 2025** | **20 000** |
-| 14.2.2 | Aumento temporaneo del contingente doganale <br>parziale per il 2025: dal 1° marzo al 30 giugno 2025 | **20 000** |
-| 14.2.3 | Aumento temporaneo del contingente doganale parziale<br>per il 2024: dal 1° aprile al 31 luglio 2024 | 12 000 |
-| 14.2.4 | Aumento temporaneo del contingente doganale parziale<br>per il 2024: dal 1° settembre al 31 dicembre 2024 | **15 000** |
-| 14.2.5 | Aumento temporaneo del contingente doganale parziale <br>per il 2024: dal 1° novembre al 31 dicembre 2024 | 15 000 |
-| **14.3** | **Patate da tavola** | **6500** |
-| 14.3.1 | Aumento temporaneo del contingente doganale <br>parziale per il 2025: dal 1° marzo al 31 luglio 2025 | **7000** |
-| 14.3.2 | Aumento temporaneo del contingente doganale parziale per il 2025: dal 1° maggio al 31 luglio 2025 | 3000 |
-| **14.4** | **Prodotti a base di patate, di cui:** | **4000** |
-| **14.4.1** | **Categoria di merce prodotti semilavorati** | **1000** |
-| **14.4.2** | **Categoria di merce prodotti finiti** | **3000** |
-| **[1]****In grassetto le indicazioni che divergono dalla tariffa generale. Le importazioni dalle zone franche secondo il regolamento del 22 dic. 1933 concernente le importazioni in Svizzera dei prodotti delle zone franche (RS*****0.631.256.934.953*****) non sono computate sul contingente da ripartire.** |  |  |
+| 14 | Patate e prodotti a base di patate, in equivalenti di patate, di cui: | **23 750** |
+| 14.1 | Patate da semina | **4000** |
+| 14.1.1 | Aumento temporaneo del contingente doganale parziale per il 2026: dal 1° marzo al 31 dicembre 2026 | **1500** |
+| 14.2 | Patate destinate alla valorizzazione | **9250** |
+| 14.3 | Patate da tavola | **6500** |
+| 14.4 | Prodotti a base di patate, di cui: | **4000** |
+| 14.4.1 | Categoria di merce prodotti semilavorati | **1000** |
+| 14.4.2 | Categoria di merce prodotti finiti | **3000** |
+| **[1]****In grassetto le indicazioni che divergono dalla tariffa generale. Le importazioni dalle zone franche secondo il regolamento del 22 dic. 1933 concernente le importazioni in Svizzera dei prodotti delle zone franche (RS***0.631.256.934.953***) non sono computate sul contingente da ripartire.** |  |  |
 
 ## 8. Disciplinamento del mercato: ortaggi o legumi freschi
 
