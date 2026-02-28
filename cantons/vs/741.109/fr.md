@@ -3,275 +3,118 @@ jurisdiction: "VS"
 number: "741.109"
 title: "Beschluss betreffend die Beschränkungen des Motorfahrzeugverkehrs auf der Kantonsstrasse NG 13 Täsch - Zermatt"
 lang: "fr"
-version: "2022-06-01"
-source: "https://www.lexfind.ch/tolv/244246/fr"
+version: "2026-03-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/741.109/versions/3592/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19231"
-format: "pdf"
+format: "lexwork"
 ---
 
 741.109
 
-Arrêté
-concernant les restrictions de circulation
-pour les véhicules à moteur sur la route
-cantonale NG13 Täsch - Zermatt
-du 24.06.2020 (état 01.06.2022)
+Arrêté<br>concernant les restrictions de circulation pour les véhicules à moteur sur la route cantonale NG13 Täsch - Zermatt
+
+du 24.06.2020 (état 01.03.2026)
 
 Le Conseil d'Etat du canton du Valais
-vu l'article 3 alinéa 4 de la loi fédérale sur la circulation routière du 19 dé cembre 1958 (LCR);
-vu l'article 1 de la loi d'application de la législation fédérale sur la circulation
-routière du 30 septembre 1987 (LALCR);
+
+vu l'article 3 alinéa 4 de la loi fédérale sur la circulation routière du 19 décembre 1958 (LCR);
+
+vu l'article 1 de la loi d'application de la législation fédérale sur la circulation routière du 30 septembre 1987 (LALCR);
+
 vu l'article 230 alinéa 1 de la loi sur les routes du 3 septembre 1965 (LR);
-vu la convention du 24 juin 2020 et le courrier du 28 octobre 2020 qui pré cisent les conditions conclues entre la Confédération, le Canton et la Commune de Zermatt concernant l'étape d'aménagement de la liaison ferroviaire
-Täsch – Zermatt;
-sur la proposition du département en charge de la mobilité, *
+
+vu la convention du 24 juin 2020 et le courrier du 28 octobre 2020 qui précisent les conditions conclues entre la Confédération, le Canton et la Commune de Zermatt concernant l'étape d'aménagement de la liaison ferroviaire Täsch – Zermatt;
+
+sur la proposition du département en charge de la mobilité, \*
+
 arrête:
-Art. 1
-La circulation des véhicules à moteur sur la route cantonale NG 13 Täsch Zermatt est soumise aux restrictions fonctionnelles de circulation du présent
-arrêté.
-1
 
-Seuls peuvent emprunter la route cantonale NG 13 Täsch - Zermatt les véhicules et les détenteurs de véhicules mis au bénéfice d'une autorisation
-spéciale valable.
-2
+###### Art. 1
 
-3
+<sup>1</sup> La circulation des véhicules à moteur sur la route cantonale NG 13 Täsch - Zermatt est soumise aux restrictions fonctionnelles de circulation du présent arrêté.
 
-…*
+<sup>2</sup> Seuls peuvent emprunter la route cantonale NG 13 Täsch - Zermatt les véhicules et les détenteurs de véhicules mis au bénéfice d'une autorisation spéciale valable.
 
-* Tableaux des modifications à la fin du document
+<sup>3</sup> … \*
 
-1
+###### Art. 2
 
-741.109
-Art. 2
-Les véhicules d’un poids d’ensemble supérieur à 3,5 tonnes ainsi que les
-transports exceptionnels peuvent utiliser la route cantonale NG 13 Täsch Zermatt uniquement munis d'une autorisation spéciale délivrée par le service en charge de la mobilité. *
-1
+<sup>1</sup> Les véhicules motorisés peuvent utiliser la route cantonale NG 13 Täsch-Zermatt uniquement munis d'une autorisation spéciale délivrée par le service en charge de la mobilité. Le service en charge de la mobilité peut mettre en place un système d'information sur l'état de la route destiné aux usagers. \*
 
-a) * …
-b) * …
-c) * …
-L'autorisation pour emprunter la route cantonale NG 13 Täsch - Zermatt
-avec des véhicules à moteur d’un poids d’ensemble inférieur à 3,5 tonnes
-est délivrée par la Police cantonale. *
-2
+- a) \* …
+- b) \* …
+- c) \* …
 
-Le Conseil d'Etat fixe le montant de l'émolument de l'autorisation ainsi que
-sa durée par un arrêté séparé. *
-3
+<sup>2</sup> \*
 
-Art. 3 *
+<sup>3</sup> Le Conseil d'Etat fixe le montant de l'émolument de l'autorisation ainsi que sa durée par un arrêté séparé. \*
 
-…
+###### Art. 3 \* …
 
-Art. 4
-L'autorisation d'emprunter la route cantonale NG 13 Täsch - Zermatt avec
-des véhicules à moteur peut être délivrée aux:
-1
+###### Art. 4
 
-a)
-services de secours (organisation des feux bleus);
-b) * organes cantonaux, les Communes municipales et les Communes
-bourgeoisiales de Täsch et de Zermatt;
-c)
-entreprises privées et personnes physiques exercant une activité professionnelle régulière à Zermatt sur la base d'une attestation adéquate;
-d)
-entreprises privées et personnes physiques exerçannt le transport professionnel de personnes;
-e) * bordiers disposant de leur résidence principale le long de la route cantonale NG 13 Täsch - Zermatt, après la restriction de circulation signalisée, sur présentation d'une attestation de domicile de la commune de
-Täsch;
-f)
-résidents disposant d'une attestation de domicile de la commune de
-Zermatt et d'une résidence principale ou secondaire à Zermatt ainsi
-que d'une place de parc sur territoire de la commune de Zermatt;
-g) * détenteurs de véhicules agricoles pour des activités agricoles sur territoire des communes concernées;
+<sup>1</sup> L'autorisation d'emprunter la route cantonale NG 13 Täsch - Zermatt avec des véhicules à moteur peut être délivrée aux:
 
-2
+- a) services de secours (organisation des feux bleus);
+- b) \* organes cantonaux, les Communes municipales et les Communes bourgeoisiales de Täsch et de Zermatt;
+- c) entreprises privées et personnes physiques exercant une activité professionnelle régulière à Zermatt sur la base d'une attestation adéquate;
+- d) entreprises privées et personnes physiques exerçannt le transport professionnel de personnes;
+- e) \* bordiers disposant de leur résidence principale le long de la route cantonale NG 13 Täsch - Zermatt, après la restriction de circulation signalisée, sur présentation d'une attestation de domicile de la commune de Täsch;
+- f) résidents disposant d'une attestation de domicile de la commune de Zermatt et d'une résidence principale ou secondaire à Zermatt ainsi que d'une place de parc sur territoire de la commune de Zermatt;
+- g) \* détenteurs de véhicules agricoles pour des activités agricoles sur territoire des communes concernées;
+- h) \* propriétaires de l'infrastructure ferroviaire et leurs exploitants pour des activités en lien avec un service de bus, y inclus des services de remplacement des rails;
+- i) \* détenteurs de véhicules exerçant dans une forme quelconque de transport de matériel et/ou de marchandises autorisé par le service en charge de la mobilité.
 
-741.109
-h) * propriétaires de l'infrastructure ferroviaire et leurs exploitants pour des
-activités en lien avec un service de bus, y inclus des services de remplacement des rails;
-i)
-détenteurs de véhicules exerçant dans une forme quelconque de
-transport de matériel et/ou de marchandises autorisé par la Police cantonale.
-Art. 5
-Tout stationnement de véhicules à moteur sur la chaussée de la route cantonale NG 13 Täsch - Zermatt en dehors des places de stationnement auto risées est interdit.
-1
+###### Art. 5
 
-Art. 6
-Les décisions prises par l'autorité compétente sur la base de cet arrêté
-peuvent faire l'objet d'un recours auprès du Conseil d'Etat dans les formes
-et les délais prévus par la loi sur la procédure et la juridiction administratives.
-1
+<sup>1</sup> Tout stationnement de véhicules à moteur sur la chaussée de la route cantonale NG 13 Täsch - Zermatt en dehors des places de stationnement autorisées est interdit.
 
-3
+###### Art. 6
 
-741.109
+<sup>1</sup> Les décisions prises par l'autorité compétente sur la base de cet arrêté peuvent faire l'objet d'un recours auprès du Conseil d'Etat dans les formes et les délais prévus par la loi sur la procédure et la juridiction administratives.
 
-Tableau des modifications par date de décision
-Adoption
-24.06.2020
-23.02.2022
-23.02.2022
-23.02.2022
-23.02.2022
-23.02.2022
-23.02.2022
-23.02.2022
-23.02.2022
-23.02.2022
-23.02.2022
-23.02.2022
-23.02.2022
-23.02.2022
+RCV RO/AGS 2020-055
 
-4
+# Tableau des modifications par date de décision
 
-Entrée en vigueur
-17.07.2020
-01.06.2022
-01.06.2022
-01.06.2022
-01.06.2022
-01.06.2022
-01.06.2022
-01.06.2022
-01.06.2022
-01.06.2022
-01.06.2022
-01.06.2022
-01.06.2022
-01.06.2022
+| Adoption | Entrée en vigueur | Elément | Modification | Source publication |
+|---|---|---|---|---|
+| 24.06.2020 | 17.07.2020 | Acte législatif | première version | RO/AGS 2020-055 |
+| 23.02.2022 | 01.06.2022 | Préambule | modifié | RO/AGS 2022-013 |
+| 23.02.2022 | 01.06.2022 | Art. 1 al. 3 | abrogé | RO/AGS 2022-013 |
+| 23.02.2022 | 01.06.2022 | Art. 2 al. 1 | modifié | RO/AGS 2022-013 |
+| 23.02.2022 | 01.06.2022 | Art. 2 al. 1, a) | abrogé | RO/AGS 2022-013 |
+| 23.02.2022 | 01.06.2022 | Art. 2 al. 1, b) | abrogé | RO/AGS 2022-013 |
+| 23.02.2022 | 01.06.2022 | Art. 2 al. 1, c) | abrogé | RO/AGS 2022-013 |
+| 23.02.2022 | 01.06.2022 | Art. 2 al. 2 | modifié | RO/AGS 2022-013 |
+| 23.02.2022 | 01.06.2022 | Art. 2 al. 3 | introduit | RO/AGS 2022-013 |
+| 23.02.2022 | 01.06.2022 | Art. 3 | abrogé | RO/AGS 2022-013 |
+| 23.02.2022 | 01.06.2022 | Art. 4 al. 1, b) | modifié | RO/AGS 2022-013 |
+| 23.02.2022 | 01.06.2022 | Art. 4 al. 1, e) | modifié | RO/AGS 2022-013 |
+| 23.02.2022 | 01.06.2022 | Art. 4 al. 1, g) | modifié | RO/AGS 2022-013 |
+| 23.02.2022 | 01.06.2022 | Art. 4 al. 1, h) | modifié | RO/AGS 2022-013 |
+| 25.03.2026 | 01.03.2026 | Art. 2 al. 1 | modifié | RO/AGS 2026-040 |
+| 25.03.2026 | 01.03.2026 | Art. 2 al. 2 | modifié | RO/AGS 2026-040 |
+| 25.03.2026 | 01.03.2026 | Art. 4 al. 1, i) | modifié | RO/AGS 2026-040 |
 
-Elément
-Acte législatif
-Préambule
-Art. 1 al. 3
-Art. 2 al. 1
-Art. 2 al. 1, a)
-Art. 2 al. 1, b)
-Art. 2 al. 1, c)
-Art. 2 al. 2
-Art. 2 al. 3
-Art. 3
-Art. 4 al. 1, b)
-Art. 4 al. 1, e)
-Art. 4 al. 1, g)
-Art. 4 al. 1, h)
+# Tableau des modifications par disposition
 
-Modification
-première version
-modifié
-abrogé
-modifié
-abrogé
-abrogé
-abrogé
-modifié
-introduit
-abrogé
-modifié
-modifié
-modifié
-modifié
-
-Source publication
-RO/AGS 2020-055
-RO/AGS 2022-013
-RO/AGS 2022-013
-RO/AGS 2022-013
-RO/AGS 2022-013
-RO/AGS 2022-013
-RO/AGS 2022-013
-RO/AGS 2022-013
-RO/AGS 2022-013
-RO/AGS 2022-013
-RO/AGS 2022-013
-RO/AGS 2022-013
-RO/AGS 2022-013
-RO/AGS 2022-013
-
-741.109
-
-Tableau des modifications par disposition
-Elément
-Acte législatif
-Préambule
-Art. 1 al. 3
-Art. 2 al. 1
-Art. 2 al. 1, a)
-Art. 2 al. 1, b)
-Art. 2 al. 1, c)
-Art. 2 al. 2
-Art. 2 al. 3
-Art. 3
-Art. 4 al. 1, b)
-Art. 4 al. 1, e)
-Art. 4 al. 1, g)
-Art. 4 al. 1, h)
-
-Adoption
-24.06.2020
-23.02.2022
-23.02.2022
-23.02.2022
-23.02.2022
-23.02.2022
-23.02.2022
-23.02.2022
-23.02.2022
-23.02.2022
-23.02.2022
-23.02.2022
-23.02.2022
-23.02.2022
-
-Entrée en vigueur
-17.07.2020
-01.06.2022
-01.06.2022
-01.06.2022
-01.06.2022
-01.06.2022
-01.06.2022
-01.06.2022
-01.06.2022
-01.06.2022
-01.06.2022
-01.06.2022
-01.06.2022
-01.06.2022
-
-Modification
-première version
-modifié
-abrogé
-modifié
-abrogé
-abrogé
-abrogé
-modifié
-introduit
-abrogé
-modifié
-modifié
-modifié
-modifié
-
-Source publication
-RO/AGS 2020-055
-RO/AGS 2022-013
-RO/AGS 2022-013
-RO/AGS 2022-013
-RO/AGS 2022-013
-RO/AGS 2022-013
-RO/AGS 2022-013
-RO/AGS 2022-013
-RO/AGS 2022-013
-RO/AGS 2022-013
-RO/AGS 2022-013
-RO/AGS 2022-013
-RO/AGS 2022-013
-RO/AGS 2022-013
-
-5
+| Elément | Adoption | Entrée en vigueur | Modification | Source publication |
+|---|---|---|---|---|
+| Acte législatif | 24.06.2020 | 17.07.2020 | première version | RO/AGS 2020-055 |
+| Préambule | 23.02.2022 | 01.06.2022 | modifié | RO/AGS 2022-013 |
+| Art. 1 al. 3 | 23.02.2022 | 01.06.2022 | abrogé | RO/AGS 2022-013 |
+| Art. 2 al. 1 | 23.02.2022 | 01.06.2022 | modifié | RO/AGS 2022-013 |
+| Art. 2 al. 1 | 25.03.2026 | 01.03.2026 | modifié | RO/AGS 2026-040 |
+| Art. 2 al. 1, a) | 23.02.2022 | 01.06.2022 | abrogé | RO/AGS 2022-013 |
+| Art. 2 al. 1, b) | 23.02.2022 | 01.06.2022 | abrogé | RO/AGS 2022-013 |
+| Art. 2 al. 1, c) | 23.02.2022 | 01.06.2022 | abrogé | RO/AGS 2022-013 |
+| Art. 2 al. 2 | 23.02.2022 | 01.06.2022 | modifié | RO/AGS 2022-013 |
+| Art. 2 al. 2 | 25.03.2026 | 01.03.2026 | modifié | RO/AGS 2026-040 |
+| Art. 2 al. 3 | 23.02.2022 | 01.06.2022 | introduit | RO/AGS 2022-013 |
+| Art. 3 | 23.02.2022 | 01.06.2022 | abrogé | RO/AGS 2022-013 |
+| Art. 4 al. 1, b) | 23.02.2022 | 01.06.2022 | modifié | RO/AGS 2022-013 |
+| Art. 4 al. 1, e) | 23.02.2022 | 01.06.2022 | modifié | RO/AGS 2022-013 |
+| Art. 4 al. 1, g) | 23.02.2022 | 01.06.2022 | modifié | RO/AGS 2022-013 |
+| Art. 4 al. 1, h) | 23.02.2022 | 01.06.2022 | modifié | RO/AGS 2022-013 |
+| Art. 4 al. 1, i) | 25.03.2026 | 01.03.2026 | modifié | RO/AGS 2026-040 |
