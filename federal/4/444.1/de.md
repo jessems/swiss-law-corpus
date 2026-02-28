@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/317"
 title: "Bundesgesetz vom 20. Juni 2003 über den internationalen Kulturgütertransfer (Kulturgütertransfergesetz, KGTG)"
 short: "KGTG"
 lang: "de"
-version: "2021-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/317/20210201/de/xml/fedlex-data-admin-ch-eli-cc-2005-317-20210201-de-xml-8.xml"
+version: "2026-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/317/20260301/de/xml/fedlex-data-admin-ch-eli-cc-2005-317-20260301-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz *<br>*über den internationalen Kulturgütertransfer
 
 (Kulturgütertransfergesetz, KGTG)
 
-vom 20. Juni 2003 (Stand am 1. Februar 2021)
+vom 20. Juni 2003 (Stand am 1. März 2026)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -38,11 +38,13 @@ beschliesst:
 
 <sup>2</sup> Als *kulturelles Erbe* gilt die Gesamtheit der Kulturgüter, die einer der Kategorien nach Artikel 4 der UNESCO-Konvention 1970 angehören.
 
+<sup>2bis</sup> Als *historisch belastetes Kulturerbe* gilt die Gesamtheit der Kulturgüter, deren Herkunft oder Eigentumsverhältnisse aufgrund von Rechtsübertragungen im Kontext des Nationalsozialismus oder des Kolonialismus Fragen aufwerfen.[^7]
+
 <sup>3</sup> Als *Vertragsstaaten* gelten Staaten, welche die UNESCO-Konvention 1970 ratifiziert haben.
 
 <sup>4</sup> Als *Fachstelle* gilt die Verwaltungsstelle, die für den Vollzug der in Artikel 18 bezeichneten Aufgaben zuständig ist.
 
-<sup>5</sup> Als *rechtswidrige Ein-, Durch- oder Ausfuhr*gilt eine Ein-, Durch- oder Ausfuhr, die eine Vereinbarung im Sinne von Artikel 7 oder eine Massnahme im Sinne von Artikel 8 Absatz 1 Buchstabe a verletzt.[^7]
+<sup>5</sup> Als *rechtswidrige Ein-, Durch- oder Ausfuhr*gilt eine Ein-, Durch- oder Ausfuhr, die eine Vereinbarung im Sinne von Artikel 7 oder eine Massnahme im Sinne von Artikel 8 Absatz 1 Buchstabe a verletzt.[^8]
 
 # 2. Abschnitt: Kulturgüterverzeichnisse
 
@@ -79,9 +81,9 @@ Zur Vereinfachung der Kontrolle an der Grenze können die Kantone, welche die Au
 
 <sup>2</sup> Die Kantone können erklären, dass Kulturgüter in ihren Verzeichnissen weder ersessen noch gutgläubig erworben werden können und dass der Herausgabeanspruch nicht verjährt.
 
-# 3. Abschnitt: Ein-, Durch- und Ausfuhr[^8]
+# 3. Abschnitt: Ein-, Durch- und Ausfuhr[^9]
 
-###### Art. 4a[^9] Zollanmeldung
+###### Art. 4a[^10] Zollanmeldung
 
 Wer Kulturgut nach Artikel 2 Absatz 1 ein-, durch- oder ausführt, hat dies beim Zoll anzumelden.
 
@@ -151,7 +153,7 @@ Wird ein Kulturgut aus einem Vertragsstaat für eine Ausstellung an ein Museum o
 
 <sup>2</sup> Erfüllt der Antrag die Bedingungen für die Erteilung einer Rückgabegarantie offensichtlich nicht, so wird er abgelehnt und nicht veröffentlicht.
 
-<sup>3</sup> Wer nach den Bestimmungen des Bundesgesetzes vom 20. Dezember 1968[^10] über das Verwaltungsverfahren Partei ist, kann innert 30 Tagen bei der Fachstelle schriftlich Einsprache erheben. Die Frist beginnt mit der Veröffentlichung.
+<sup>3</sup> Wer nach den Bestimmungen des Bundesgesetzes vom 20. Dezember 1968[^11] über das Verwaltungsverfahren Partei ist, kann innert 30 Tagen bei der Fachstelle schriftlich Einsprache erheben. Die Frist beginnt mit der Veröffentlichung.
 
 <sup>4</sup> Wer keine Einsprache erhoben hat, ist vom weiteren Verfahren ausgeschlossen.
 
@@ -175,7 +177,7 @@ Die Rückgabegarantie bewirkt, dass Private und Behörden keine Rechtsansprüche
 
 # 5. Abschnitt: Finanzhilfen zu Gunsten der Erhaltung des kulturellen Erbes
 
-###### Art. 14 Finanzhilfen[^11]
+###### Art. 14 Finanzhilfen[^12]
 
 <sup>1</sup>
 
@@ -183,7 +185,8 @@ Der Bund kann Finanzhilfen gewähren:
 
 - a. Museen oder ähnlichen Institutionen in der Schweiz für die vorübergehende treuhänderische Aufbewahrung und konservatorische Betreuung von Kulturgütern, die Teil des kulturellen Erbes anderer Staaten sind und die dort wegen ausserordentlicher Ereignisse gefährdet sind;
 - b. für Projekte zur Erhaltung des kulturellen Erbes in andern Vertragsstaaten;
-- c. in Ausnahmefällen, um die Wiedererlangung des kulturellen Erbes von Vertragsstaaten zu erleichtern.
+- c. in Ausnahmefällen, um die Wiedererlangung des kulturellen Erbes von Vertragsstaaten zu erleichtern;
+- d.[^13] für den Aufbau und den Betrieb einer öffentlich zugänglichen Datenbank zur Provenienzforschung zu Kulturgütern.
 
 <sup>2</sup>
 
@@ -192,9 +195,9 @@ Finanzhilfen nach Absatz 1 Buchstabe a können nur ausgerichtet werden, wenn die
 - a. im Einvernehmen mit den Behörden des anderen Staates stattfindet; oder
 - b. unter der Schirmherrschaft der UNESCO oder einer anderen internationalen Organisation zum Schutz von Kulturgut steht.
 
-###### Art. 14a[^12] Finanzierung
+###### Art. 14a[^14] Finanzierung
 
-Die Finanzierung der Finanzhilfen nach Artikel 14 richtet sich nach Artikel 27 des Kulturförderungsgesetzes vom 11. Dezember 2009[^13].
+Die Finanzierung der Finanzhilfen nach Artikel 14 richtet sich nach Artikel 27 des Kulturförderungsgesetzes vom 11. Dezember 2009[^15].
 
 # 6. Abschnitt: Übertragung von Kulturgut
 
@@ -227,7 +230,7 @@ Die im Kunsthandel und im Auktionswesen tätigen Personen sind verpflichtet:
 - c. über die Beschaffung von Kulturgut Buch zu führen und namentlich den Ursprung des Kulturgutes, soweit er bekannt ist, und den Namen und die Adresse der einliefernden Person oder der Verkäuferin oder des Verkäufers, die Beschreibung sowie den Ankaufspreis des Kulturguts aufzuzeichnen;
 - d. der Fachstelle alle nötigen Auskünfte über die Erfüllung dieser Sorgfaltspflichten zu erteilen.
 
-<sup>3</sup> Die Aufzeichnungen und Belege sind während 30 Jahren aufzubewahren. Artikel 962 Absatz 2 des Obligationenrechts[^14] gilt sinngemäss.
+<sup>3</sup> Die Aufzeichnungen und Belege sind während 30 Jahren aufzubewahren. Artikel 962 Absatz 2 des Obligationenrechts[^16] gilt sinngemäss.
 
 ###### Art. 17 Kontrolle
 
@@ -250,6 +253,26 @@ Für den Vollzug dieses Gesetzes bezeichnet der Bund eine Fachstelle, die nament
 - g. sie führt das Bundesverzeichnis in Form einer elektronischen Datenbank und veröffentlicht es (Art. 3);
 - h. sie erteilt Rückgabegarantien (Art. 10–13);
 - i. sie kontrolliert die Einhaltung der Sorgfaltspflichten der im Kunsthandel und Auktionswesen tätigen Personen (Art. 16 und 17).
+
+###### Art. 18a[^17] Kommission für historisch belastetes Kulturerbe
+
+<sup>1</sup> Der Bundesrat setzt eine Kommission für historisch belastetes Kulturerbe ein. Sie ist eine Verwaltungskommission nach Artikel 8*a* Absatz 2 der Regierungs- und Verwaltungsorganisationsverordnung vom 25. November 1998[^18].
+
+<sup>2</sup>
+
+Die Kommission hat folgende Aufgaben:
+
+- a. Sie berät den Bundesrat und die Bundesverwaltung in Fragen im Zusammenhang mit historisch belastetem Kulturerbe.
+- b. Sie berät den Bundesrat und die Bundesverwaltung betreffend den Umgang mit historisch belasteten Kulturgütern im Eigentum der Eidgenossenschaft.
+- c. Sie erarbeitet auf Gesuch und im Einverständnis mit den Parteien im Einzelfall nicht bindende Empfehlungen zu historisch belasteten Kulturgütern; sie kann auf Gesuch von natürlichen Personen oder auf Gesuch von Museen oder Sammlungen oder deren Trägern im Einzelfall nicht bindende Empfehlungen erarbeiten für Kulturgüter, die im Zusammenhang mit dem Nationalsozialismus stehen und sich in Museen oder Sammlungen befinden, die mit öffentlichen Geldern finanziert werden.
+
+<sup>3</sup> Die Kommission kann zur Erfüllung ihrer Aufgaben nach Absatz 2 Buchstaben b und c Daten natürlicher und juristischer Personen, einschliesslich besonders schützenswerter Daten, bearbeiten, bekanntgeben und öffentlich zugänglich machen.
+
+<sup>4</sup> Die Kommission kann zur Erfüllung ihrer Aufgaben nach Absatz 2 Buchstabe c Verfahrensvorschriften erlassen. Sie tritt nur auf Gesuche ein, bei denen der Eigentumsanspruch auf das umstrittene Kulturgut glaubhaft gemacht ist und angemessene Bestrebungen zur Einigung sowie zur Nachforschung der Provenienz des Kulturgutes erfolgt sind. Die Kommission informiert die Parteien über den Gesuchseingang. Diese haben einen Anspruch auf Anhörung.
+
+###### Art. 18b[^19] Evaluation
+
+Der Bundesrat evaluiert innerhalb von drei Jahren ab Inkrafttreten von Artikel 18*a* die Funktionsweise der Kommission für belastetes Kulturerbe und legt dem Parlament einen entsprechenden Bericht vor.
 
 ###### Art. 19 Zoll
 
@@ -298,25 +321,25 @@ Die Bundesbehörden können die Daten nach Absatz 2 von sich aus oder auf Ersuch
 
 ###### Art. 23 Verhältnis zum Rechtshilfegesetz
 
-Bei Widerhandlungen gegen dieses Gesetz kann den zuständigen ausländischen Behörden Rechtshilfe geleistet werden. Solche Widerhandlungen gelten nicht als währungs-, handels- oder wirtschaftspolitische Delikte im Sinne von Artikel 3 Absatz 3 des Rechtshilfegesetzes vom 20. März 1981[^15]; dessen Verfahrensbestimmungen bleiben anwendbar.
+Bei Widerhandlungen gegen dieses Gesetz kann den zuständigen ausländischen Behörden Rechtshilfe geleistet werden. Solche Widerhandlungen gelten nicht als währungs-, handels- oder wirtschaftspolitische Delikte im Sinne von Artikel 3 Absatz 3 des Rechtshilfegesetzes vom 20. März 1981[^20]; dessen Verfahrensbestimmungen bleiben anwendbar.
 
-# 9. Abschnitt: Strafbestimmungen[^16]
+# 9. Abschnitt: Strafbestimmungen[^21]
 
 ###### Art. 24 Vergehen
 
 <sup>1</sup>
 
-Sofern die Tat nicht nach einer anderen Bestimmung mit höherer Strafe bedroht ist, wird mit Freiheitsstrafe bis zu einem Jahr oder Geldstrafe bestraft, wer vorsätzlich:[^17]
+Sofern die Tat nicht nach einer anderen Bestimmung mit höherer Strafe bedroht ist, wird mit Freiheitsstrafe bis zu einem Jahr oder Geldstrafe bestraft, wer vorsätzlich:[^22]
 
 - a. gestohlene oder gegen den Willen der Eigentümerin oder des Eigentümers abhanden gekommene Kulturgüter einführt, verkauft, vertreibt, vermittelt, erwirbt oder ausführt;
-- b. sich Grabungsfunde im Sinne von Artikel 724 des Zivilgesetzbuches[^18] aneignet;
-- c.[^19] Kulturgut rechtswidrig ein-, durch- oder ausführt;
-- c<sup>bis</sup>.[^20] bei der Ein-, Durch- oder Ausfuhr von Kulturgut in der Zollanmeldung keine oder falsche Angaben darüber macht;
-- d.[^21] im Bundesverzeichnis erfasste Kulturgüter ohne Bewilligung ausführt.
+- b. sich Grabungsfunde im Sinne von Artikel 724 des Zivilgesetzbuches[^23] aneignet;
+- c.[^24] Kulturgut rechtswidrig ein-, durch- oder ausführt;
+- c<sup>bis</sup>.[^25] bei der Ein-, Durch- oder Ausfuhr von Kulturgut in der Zollanmeldung keine oder falsche Angaben darüber macht;
+- d.[^26] im Bundesverzeichnis erfasste Kulturgüter ohne Bewilligung ausführt.
 
 <sup>2</sup> Handelt die Täterin oder der Täter fahrlässig, so ist die Strafe Busse bis zu 20 000 Franken.
 
-<sup>3</sup> Handelt der Täter oder die Täterin gewerbsmässig, so ist die Strafe Freiheitsstrafe bis zu zwei Jahren oder Geldstrafe.[^22]
+<sup>3</sup> Handelt der Täter oder die Täterin gewerbsmässig, so ist die Strafe Freiheitsstrafe bis zu zwei Jahren oder Geldstrafe.[^27]
 
 ###### Art. 25 Übertretungen
 
@@ -329,11 +352,11 @@ Sofern die Tat nicht nach einer anderen Bestimmung mit höherer Strafe bedroht i
 
 <sup>2</sup> Versuch und Gehilfenschaft sind strafbar.
 
-<sup>3</sup> ...[^23]
+<sup>3</sup> ...[^28]
 
 ###### Art. 26 Widerhandlung in Geschäftsbetrieben
 
-Für Widerhandlungen in Geschäftsbetrieben gelten die Artikel 6 und 7 des Bundesgesetzes vom 22. März 1974[^24] über das Verwaltungsstrafrecht.
+Für Widerhandlungen in Geschäftsbetrieben gelten die Artikel 6 und 7 des Bundesgesetzes vom 22. März 1974[^29] über das Verwaltungsstrafrecht.
 
 ###### Art. 27 Strafverfolgung
 
@@ -341,7 +364,7 @@ Für die Verfolgung und die Beurteilung der strafbaren Handlungen nach diesem Ge
 
 ###### Art. 28 Einziehung von Kulturgütern und Vermögenswerten
 
-Die nach den Artikeln 69–72 des Strafgesetzbuchs[^25] eingezogenen Kulturgüter und Vermögenswerte fallen an den Bund.[^26] Er berücksichtigt dabei die Ziele dieses Gesetzes.
+Die nach den Artikeln 69–72 des Strafgesetzbuchs[^30] eingezogenen Kulturgüter und Vermögenswerte fallen an den Bund.[^31] Er berücksichtigt dabei die Ziele dieses Gesetzes.
 
 ###### Art. 29 Mitteilungspflicht
 
@@ -365,7 +388,7 @@ Der Bundesrat erlässt die Ausführungsbestimmungen.
 
 Die nachstehenden Erlasse werden wie folgt geändert:
 
-...[^27]
+...[^32]
 
 ###### Art. 33 Verbot der Rückwirkung
 
@@ -377,7 +400,7 @@ Dieses Gesetz ist nicht rückwirkend anwendbar. Insbesondere findet es keine Anw
 
 <sup>2</sup> Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens: 1. Juni 2005[^28]
+Datum des Inkrafttretens: 1. Juni 2005[^33]
 
 [^1]: SR 101
 [^2]: SR 0.444.1
@@ -385,25 +408,30 @@ Datum des Inkrafttretens: 1. Juni 2005[^28]
 [^4]: Fassung gemäss Anhang Ziff. 1 des BB vom 21. Juni 2019 über die Genehmigung des Übereinkommens über den Schutz des Unterwasser-Kulturerbes und über seine Umsetzung, in Kraft seit 1. Nov. 2020 (AS 2020 3793; BBl 2019 467).
 [^5]: BBl 2002 535
 [^6]: Fassung gemäss Anhang Ziff. 1 des BB vom 21. Juni 2019 über die Genehmigung des Übereinkommens über den Schutz des Unterwasser-Kulturerbes und über seine Umsetzung, in Kraft seit 1. Nov. 2020 (AS 2020 3793; BBl 2019 467).
-[^7]: Fassung gemäss Ziff. I des BG vom 25. Sept. 2020, in Kraft seit 1. Febr. 2021 (AS 2021 50; BBl 2020 3131).
+[^7]: Eingefügt durch Ziff. I des BG vom 21. März 2025, in Kraft seit 1. März 2026 (AS 2026 47; BBl 2024 753).
 [^8]: Fassung gemäss Ziff. I des BG vom 25. Sept. 2020, in Kraft seit 1. Febr. 2021 (AS 2021 50; BBl 2020 3131).
-[^9]: Eingefügt durch Ziff. I des BG vom 25. Sept. 2020, in Kraft seit 1. Febr. 2021 (AS 2021 50; BBl 2020 3131).
-[^10]: SR 172.021
-[^11]: Eingefügt durch Anhang Ziff. II 4 des Kulturförderungsgesetzes vom 11. Dez. 2009, in Kraft seit 1. Jan. 2012 (AS 2011 6127; BBl 2007 4819 4857).
+[^9]: Fassung gemäss Ziff. I des BG vom 25. Sept. 2020, in Kraft seit 1. Febr. 2021 (AS 2021 50; BBl 2020 3131).
+[^10]: Eingefügt durch Ziff. I des BG vom 25. Sept. 2020, in Kraft seit 1. Febr. 2021 (AS 2021 50; BBl 2020 3131).
+[^11]: SR 172.021
 [^12]: Eingefügt durch Anhang Ziff. II 4 des Kulturförderungsgesetzes vom 11. Dez. 2009, in Kraft seit 1. Jan. 2012 (AS 2011 6127; BBl 2007 4819 4857).
-[^13]: SR 442.1
-[^14]: SR 220
-[^15]: SR 351.1
-[^16]: Ab 1. Jan. 2007 sind die angedrohten Strafen und die Verjährungsfristen in Anwendung von Art. 333 Abs. 2–6 des Strafgesetzbuches (SR 311.0) in der Fassung des BG vom 13. Dez. 2002 (AS 2006 3459; BBl 1999 1979) zu interpretieren beziehungsweise umzurechnen.
-[^17]: Fassung gemäss Ziff. I des BG vom 25. Sept. 2020, in Kraft seit 1. Febr. 2021 (AS 2021 50; BBl 2020 3131).
-[^18]: SR 210
-[^19]: Fassung gemäss Ziff. I des BG vom 25. Sept. 2020, in Kraft seit 1. Febr. 2021 (AS 2021 50; BBl 2020 3131).
-[^20]: Eingefügt durch Ziff. I des BG vom 25. Sept. 2020, in Kraft seit 1. Febr. 2021 (AS 2021 50; BBl 2020 3131).
-[^21]: Fassung gemäss Ziff. I des BG vom 25. Sept. 2020, in Kraft seit 1. Febr. 2021 (AS 2021 50; BBl 2020 3131).
+[^13]: Eingefügt durch Ziff. I des BG vom 21. März 2025, in Kraft seit 1. März 2026 (AS 2026 47; BBl 2024 753).
+[^14]: Eingefügt durch Anhang Ziff. II 4 des Kulturförderungsgesetzes vom 11. Dez. 2009, in Kraft seit 1. Jan. 2012 (AS 2011 6127; BBl 2007 4819 4857).
+[^15]: SR 442.1
+[^16]: SR 220
+[^17]: Eingefügt durch Ziff. I des BG vom 21. März 2025, in Kraft seit 1. März 2026 (AS 2026 47; BBl 2024 753).
+[^18]: SR 172.010.1
+[^19]: Eingefügt durch Ziff. I des BG vom 21. März 2025, in Kraft seit 1. März 2026 (AS 2026 47; BBl 2024 753).
+[^20]: SR 351.1
+[^21]: Ab 1. Jan. 2007 sind die angedrohten Strafen und die Verjährungsfristen in Anwendung von Art. 333 Abs. 2–6 des Strafgesetzbuches (SR 311.0) in der Fassung des BG vom 13. Dez. 2002 (AS 2006 3459; BBl 1999 1979) zu interpretieren beziehungsweise umzurechnen.
 [^22]: Fassung gemäss Ziff. I des BG vom 25. Sept. 2020, in Kraft seit 1. Febr. 2021 (AS 2021 50; BBl 2020 3131).
-[^23]: Aufgehoben durch Ziff. I des BG vom 25. Sept. 2020, mit Wirkung seit 1. Febr. 2021 (AS 2021 50; BBl 2020 3131).
-[^24]: SR 313.0
-[^25]: SR 311.0
+[^23]: SR 210
+[^24]: Fassung gemäss Ziff. I des BG vom 25. Sept. 2020, in Kraft seit 1. Febr. 2021 (AS 2021 50; BBl 2020 3131).
+[^25]: Eingefügt durch Ziff. I des BG vom 25. Sept. 2020, in Kraft seit 1. Febr. 2021 (AS 2021 50; BBl 2020 3131).
 [^26]: Fassung gemäss Ziff. I des BG vom 25. Sept. 2020, in Kraft seit 1. Febr. 2021 (AS 2021 50; BBl 2020 3131).
-[^27]: Die Änderungen können unter AS 2005 1869 konsultiert werden.
-[^28]: BRB vom 13. April 2005
+[^27]: Fassung gemäss Ziff. I des BG vom 25. Sept. 2020, in Kraft seit 1. Febr. 2021 (AS 2021 50; BBl 2020 3131).
+[^28]: Aufgehoben durch Ziff. I des BG vom 25. Sept. 2020, mit Wirkung seit 1. Febr. 2021 (AS 2021 50; BBl 2020 3131).
+[^29]: SR 313.0
+[^30]: SR 311.0
+[^31]: Fassung gemäss Ziff. I des BG vom 25. Sept. 2020, in Kraft seit 1. Febr. 2021 (AS 2021 50; BBl 2020 3131).
+[^32]: Die Änderungen können unter AS 2005 1869 konsultiert werden.
+[^33]: BRB vom 13. April 2005

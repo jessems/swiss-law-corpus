@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/317"
 title: "Loi fédérale du 20 juin 2003 sur le transfert international des biens culturels (Loi sur le transfert des biens culturels, LTBC)"
 short: "LTBC"
 lang: "fr"
-version: "2021-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/317/20210201/fr/xml/fedlex-data-admin-ch-eli-cc-2005-317-20210201-fr-xml-8.xml"
+version: "2026-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/317/20260301/fr/xml/fedlex-data-admin-ch-eli-cc-2005-317-20260301-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Loi fédérale<br>sur le transfert international des biens culturels
 
 (Loi sur le transfert des biens culturels, LTBC)
 
-du 20 juin 2003 (État le 1<sup>er</sup> février 2021)
+du 20 juin 2003 (État le 1<sup>er</sup> mars 2026)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -38,11 +38,13 @@ arrête:
 
 <sup>2</sup> Par *patrimoine culturel,* on entend les biens culturels qui font partie de l’une des catégories prévues à l’art. 4 de la convention de l’UNESCO de 1970.
 
+<sup>2bis</sup> Par *patrimoine culturel au passé problématique*, on entend tous les biens culturels dont la provenance ou les rapports de propriété soulèvent des questions en raison de transferts de droits dans les contextes du national-socialisme ou du colonialisme.[^7]
+
 <sup>3</sup> Par *États parties,*on entend les États qui ont ratifié la convention de l’UNESCO de 1970.
 
 <sup>4</sup> Par *service spécialisé,* on entend l’unité administrative chargée de l’exécution des tâches prévues à l’art. 18.
 
-<sup>5</sup> Par *importation, transit ou exportation* *illicites*, on entend une importation, un transit ou une exportation qui contreviennent à un accord au sens de l’art. 7 ou à une mesure au sens de l’art. 8, al. 1, let. a.[^7]
+<sup>5</sup> Par *importation, transit ou exportation* *illicites*, on entend une importation, un transit ou une exportation qui contreviennent à un accord au sens de l’art. 7 ou à une mesure au sens de l’art. 8, al. 1, let. a.[^8]
 
 # Section 2 Inventaires des biens culturels
 
@@ -79,9 +81,9 @@ Afin de faciliter le contrôle à la frontière, les cantons qui règlent l’ex
 
 <sup>2</sup> Les cantons peuvent déclarer que les biens culturels figurant dans leurs inventaires ne peuvent faire l’objet d’une prescription acquisitive ni être acquis de bonne foi et que le droit à la restitution n’est pas soumis à prescription.
 
-# Section 3 Importation, transit et exportation[^8]
+# Section 3 Importation, transit et exportation[^9]
 
-###### Art. 4a[^9] Déclaration en douane
+###### Art. 4a[^10] Déclaration en douane
 
 Quiconque importe, fait transiter ou exporte un bien culturel au sens de l’art. 2, al. 1, est tenu de le déclarer à la douane.
 
@@ -151,7 +153,7 @@ Si un bien culturel provenant d’un État partie est prêté temporairement à 
 
 <sup>2</sup> Si la demande ne remplit manifestement pas les conditions d’attribution d’une garantie de restitution, elle est rejetée et n’est pas publiée.
 
-<sup>3</sup> Toute personne ayant qualité de partie au sens de la loi fédérale du 20 décembre 1968 sur la procédure administrative[^10] peut faire opposition par écrit dans les 30 jours auprès du service spécialisé. Le délai court à partir de la date de publication.
+<sup>3</sup> Toute personne ayant qualité de partie au sens de la loi fédérale du 20 décembre 1968 sur la procédure administrative[^11] peut faire opposition par écrit dans les 30 jours auprès du service spécialisé. Le délai court à partir de la date de publication.
 
 <sup>4</sup> Quiconque n’a pas fait opposition est exclu de la suite de la procédure.
 
@@ -175,7 +177,7 @@ La garantie de restitution a pour effet que les particuliers et les autorités n
 
 # Section 5 Aides financières pour la préservation du patrimoine culturel
 
-###### Art. 14 Aides financières[^11]
+###### Art. 14 Aides financières[^12]
 
 <sup>1</sup>
 
@@ -183,7 +185,8 @@ La Confédération peut allouer des aides financières:
 
 - a. à des musées ou à des institutions similaires en Suisse pour la garde en dépôt temporaire à titre fiduciaire et la conservation de biens culturels faisant partie du patrimoine culturel d’autres États et qui, en raison d’événements extraordinaires, sont mis en danger sur leur territoire;
 - b. à des projets visant à conserver le patrimoine culturel dans d’autres États parties;
-- c. dans des cas exceptionnels, pour faciliter le retour du patrimoine culturel d’un État partie.
+- c. dans des cas exceptionnels, pour faciliter le retour du patrimoine culturel d’un État partie;
+- d.[^13] pour la création et l’exploitation d’une banque de données sur la recherche de provenance de biens culturels accessible au public.
 
 <sup>2</sup>
 
@@ -192,9 +195,9 @@ Les aides financières visées à l’al. 1, let. a, ne sont allouées que si le
 - a. a lieu avec l’accord des autorités de l’autre État, ou
 - b. est placé sous l’égide de l’UNESCO ou d’une autre organisation internationale œuvrant en faveur de la protection du patrimoine culturel.
 
-###### Art. 14a[^12] Financement
+###### Art. 14a[^14] Financement
 
-Le financement des aides financières visées à l’art. 14 se fonde sur l’art. 27 de la loi du 11 décembre 2009 sur l’encouragement de la culture[^13].
+Le financement des aides financières visées à l’art. 14 se fonde sur l’art. 27 de la loi du 11 décembre 2009 sur l’encouragement de la culture[^15].
 
 # Section 6 Transfert des biens culturels
 
@@ -227,7 +230,7 @@ Les commerçants d’art et les personnes pratiquant la vente aux enchères sont
 - c. de tenir un registre des acquisitions de biens culturels, qui doit notamment mentionner l’origine du bien culturel, si elle est connue, le nom et l’adresse du fournisseur ou du vendeur ainsi que la description et le prix d’achat du bien culturel;
 - d. de fournir au service spécialisé tous les renseignements nécessaires concernant l’accomplissement de ce devoir de diligence.
 
-<sup>3</sup> Les enregistrements et les pièces justificatives doivent être conservés pendant 30 ans. L’art. 962, al. 2, du code des obligations[^14] est applicable par analogie.
+<sup>3</sup> Les enregistrements et les pièces justificatives doivent être conservés pendant 30 ans. L’art. 962, al. 2, du code des obligations[^16] est applicable par analogie.
 
 ###### Art. 17 Contrôle
 
@@ -250,6 +253,26 @@ La Confédération désigne un service spécialisé chargé d’exécuter la pr�
 - g. tenir l’inventaire fédéral sous forme de banque de données électronique et le publier (art. 3);
 - h. délivrer les garanties de restitution (art. 10 à 13);
 - i. s’assurer que les commerçants d’art et les personnes pratiquant la vente aux enchères respectent leur devoir de diligence (art. 16 et 17).
+
+###### Art. 18a[^17] Commission pour le patrimoine culturel au passé problématique
+
+<sup>1</sup> Le Conseil fédéral institue une Commission pour le patrimoine culturel au passé problématique. Celle-ci est une commission consultative au sens de l’art. 8*a,* al. 2, de l’ordonnance du 25 novembre 1998 sur l’organisation du gouvernement et de l’administration[^18].
+
+<sup>2</sup>
+
+La commission est chargée des tâches suivantes:
+
+- a elle conseille le Conseil fédéral et l’administration fédérale sur les questions en lien avec le patrimoine culturel au passé problématique;
+- b. elle conseille le Conseil fédéral et l’administration fédérale sur la manière de traiter des biens culturels au passé problématique qui appartiennent à la Confédération;
+- c. elle émet, au cas par cas, sur demande et avec l’accord de toutes les parties, des recommandations non contraignantes pour des biens culturels au passé problématique; elle peut, à la demande de personnes physiques ou à celle de musées ou de collections ou de leurs organismes responsables, émettre, au cas par cas, des recommandations non contraignantes pour des biens culturels qui sont liés au national-socialisme et se trouvent dans des musées ou collections financés par des fonds publics.
+
+<sup>3</sup> Dans l’accomplissement des tâches définies à l’al. 2, let. b et c, la commission peut traiter, communiquer et rendre accessibles au public des données de personnes physiques ou morales, y compris des données sensibles.
+
+<sup>4</sup> Dans l’accomplissement des tâches définies à l’al. 2, let. c, la commission peut édicter des règles de procédure. Elle ne donne suite qu’aux demandes pour lesquelles le droit de propriété sur le bien culturel contesté est rendu vraisemblable et pour lesquelles les efforts que l’on pouvait raisonnablement attendre ont été accomplis pour parvenir à un accord ainsi que pour rechercher la provenance du bien culturel. La commission informe les parties de la réception de la demande. Celles-ci ont le droit d’être entendues.
+
+###### Art. 18b[^19] évaluation
+
+Dans un délai de trois ans à compter de l’entrée en vigueur de l’art. 18*a*, le Conseil fédéral évalue le fonctionnement de la commission pour le patrimoine culturel au passé problématique et présente au Parlement un rapport à ce sujet.
 
 ###### Art. 19 Autorités douanières
 
@@ -298,25 +321,25 @@ Les autorités fédérales peuvent communiquer d’office les données visées �
 
 ###### Art. 23 Rapport avec la loi sur l’entraide pénale internationale
 
-En cas d’infractions à la présente loi, l’entraide judiciaire peut être accordée aux autorités étrangères compétentes. Ces infractions ne sont pas considérées comme des actes contrevenant à des mesures monétaires, économiques ou commerciales au sens de l’art. 3, al. 3, de la loi du 20 mars 1981 sur l’entraide pénale internationale[^15]; les dispositions procédurales de cette dernière sont applicables.
+En cas d’infractions à la présente loi, l’entraide judiciaire peut être accordée aux autorités étrangères compétentes. Ces infractions ne sont pas considérées comme des actes contrevenant à des mesures monétaires, économiques ou commerciales au sens de l’art. 3, al. 3, de la loi du 20 mars 1981 sur l’entraide pénale internationale[^20]; les dispositions procédurales de cette dernière sont applicables.
 
-# Section 9 Dispositions pénales[^16]
+# Section 9 Dispositions pénales[^21]
 
 ###### Art. 24 Délits
 
 <sup>1</sup>
 
-Pour autant que l’infraction ne tombe pas sous le coup d’une disposition prévoyant une peine plus sévère, est passible d’une peine privative de liberté d’un an au plus ou d’une peine pécuniaire quiconque, intentionnellement:[^17]
+Pour autant que l’infraction ne tombe pas sous le coup d’une disposition prévoyant une peine plus sévère, est passible d’une peine privative de liberté d’un an au plus ou d’une peine pécuniaire quiconque, intentionnellement:[^22]
 
 - a. importe, vend, distribue, procure, acquiert ou exporte des biens culturels volés ou dont le propriétaire s’est trouvé dessaisi sans sa volonté;
-- b. s’approprie le produit de fouilles au sens de l’art. 724 du code civil[^18];
-- c.[^19] importe, fait transiter ou exporte illicitement des biens culturels;
-- c<sup>bis</sup>.[^20] lors de l’importation, du transit ou de l’exportation de biens culturels, omet de fournir des informations ou fournit de fausses informations au moment de la déclaration en douane;
-- d.[^21] exporte sans autorisation des biens culturels inscrits dans l’inventaire fédéral.
+- b. s’approprie le produit de fouilles au sens de l’art. 724 du code civil[^23];
+- c.[^24] importe, fait transiter ou exporte illicitement des biens culturels;
+- c<sup>bis</sup>.[^25] lors de l’importation, du transit ou de l’exportation de biens culturels, omet de fournir des informations ou fournit de fausses informations au moment de la déclaration en douane;
+- d.[^26] exporte sans autorisation des biens culturels inscrits dans l’inventaire fédéral.
 
 <sup>2</sup> Si l’auteur agit par négligence, la peine est une amende de 20 000 francs au plus.
 
-<sup>3</sup> L’auteur qui agit par métier est passible d’une peine privative de liberté de deux ans au plus ou d’une peine pécuniaire.[^22]
+<sup>3</sup> L’auteur qui agit par métier est passible d’une peine privative de liberté de deux ans au plus ou d’une peine pécuniaire.[^27]
 
 ###### Art. 25 Contraventions
 
@@ -329,11 +352,11 @@ Pour autant que l’infraction ne tombe pas sous le coup d’une disposition pr�
 
 <sup>2</sup> La tentative et la complicité sont punissables.
 
-<sup>3</sup> ...[^23]
+<sup>3</sup> ...[^28]
 
 ###### Art. 26 Infractions dans les entreprises
 
-Les art. 6 et 7 de la loi fédérale du 22 mars 1974 sur le droit pénal administratif[^24] sont applicables aux infractions commises dans les entreprises.
+Les art. 6 et 7 de la loi fédérale du 22 mars 1974 sur le droit pénal administratif[^29] sont applicables aux infractions commises dans les entreprises.
 
 ###### Art. 27 Poursuite pénale
 
@@ -341,7 +364,7 @@ La poursuite et le jugement des actes punissables selon la présente loi incombe
 
 ###### Art. 28 Confiscation de biens culturels et de valeurs
 
-Les biens culturels et les valeurs confisqués en vertu des art. 69 à 72 du code pénal[^25] sont dévolus à la Confédération.[^26] Le Conseil fédéral règle leur affectation. Il tient compte à cet effet des buts de la présente loi.
+Les biens culturels et les valeurs confisqués en vertu des art. 69 à 72 du code pénal[^30] sont dévolus à la Confédération.[^31] Le Conseil fédéral règle leur affectation. Il tient compte à cet effet des buts de la présente loi.
 
 ###### Art. 29 Obligation de dénoncer
 
@@ -363,7 +386,7 @@ Le Conseil fédéral édicte les dispositions d’exécution.
 
 ###### Art. 32 Modification du droit en vigueur
 
-...[^27]
+...[^32]
 
 ###### Art. 33 Interdiction de la rétroactivité
 
@@ -375,7 +398,7 @@ La présente loi n’est pas rétroactive. En particulier, elle ne s’applique 
 
 <sup>2</sup> Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur: 1<sup>er</sup> juin 2005[^28]
+Date de l’entrée en vigueur: 1<sup>er</sup> juin 2005[^33]
 
 [^1]: RS 101
 [^2]: RS 0.444.1
@@ -383,25 +406,30 @@ Date de l’entrée en vigueur: 1<sup>er</sup> juin 2005[^28]
 [^4]: Nouvelle teneur selon l’annexe ch. 1 de l’AF du 21 juin 2019 portant approbation et mise en œuvre de la convention sur la protection du patrimoine culturel subaquatique, en vigueur depuis le 1er nov. 2020 (RO 2020 3793; FF 2019 461).
 [^5]: FF 2002 505
 [^6]: Nouvelle teneur selon l’annexe ch. 1 de l’AF du 21 juin 2019 portant approbation et mise en œuvre de la convention sur la protection du patrimoine culturel subaquatique, en vigueur depuis le 1er nov. 2020 (RO 2020 3793; FF 2019 461).
-[^7]: Nouvelle teneur selon le ch. I de la LF du 25 sept. 2020, en vigueur depuis le 1er fév. 2021 (RO 2021 50; FF 2020 3037).
+[^7]: Introduit par le ch. I de la LF du 21 mars 2025, en vigueur depuis le 1er mars 2026 (RO 2026 47; FF 2024 753).
 [^8]: Nouvelle teneur selon le ch. I de la LF du 25 sept. 2020, en vigueur depuis le 1er fév. 2021 (RO 2021 50; FF 2020 3037).
-[^9]: Introduit par le ch. I de la LF du 25 sept. 2020, en vigueur depuis le 1er fév. 2021 (RO 2021 50; FF 2020 3037).
-[^10]: RS 172.021
-[^11]: Introduit par l’annexe ch. II 4 de la L du 11 déc. 2009 sur l’encouragement de la culture, en vigueur depuis le 1er janv. 2012 (RO 2011 6127; FF 2007 4579 4617).
+[^9]: Nouvelle teneur selon le ch. I de la LF du 25 sept. 2020, en vigueur depuis le 1er fév. 2021 (RO 2021 50; FF 2020 3037).
+[^10]: Introduit par le ch. I de la LF du 25 sept. 2020, en vigueur depuis le 1er fév. 2021 (RO 2021 50; FF 2020 3037).
+[^11]: RS 172.021
 [^12]: Introduit par l’annexe ch. II 4 de la L du 11 déc. 2009 sur l’encouragement de la culture, en vigueur depuis le 1er janv. 2012 (RO 2011 6127; FF 2007 4579 4617).
-[^13]: RS 442.1
-[^14]: RS 220
-[^15]: RS 351.1
-[^16]: À partir du 1er janv. 2007, les peines et les délais de prescription doivent être adaptés selon la clé de conversion de l’art. 333 al. 2 à 6 du CP, dans la teneur de la LF du 13 déc. 2002 (RO 2006 3459; FF 1999 1787 ).
-[^17]: Nouvelle teneur selon le ch. I de la LF du 25 sept. 2020, en vigueur depuis le 1er fév. 2021 (RO 2021 50; FF 2020 3037).
-[^18]: RS 210
-[^19]: Nouvelle teneur selon le ch. I de la LF du 25 sept. 2020, en vigueur depuis le 1er fév. 2021 (RO 2021 50; FF 2020 3037).
-[^20]: Introduite par le ch. I de la LF du 25 sept. 2020, en vigueur depuis le 1er fév. 2021 (RO 2021 50; FF 2020 3037).
-[^21]: Nouvelle teneur selon le ch. I de la LF du 25 sept. 2020, en vigueur depuis le 1er fév. 2021 (RO 2021 50; FF 2020 3037).
+[^13]: Introduite par le ch. I de la LF du 21 mars 2025, en vigueur depuis le 1er mars 2026 (RO 2026 47; FF 2024 753).
+[^14]: Introduit par l’annexe ch. II 4 de la L du 11 déc. 2009 sur l’encouragement de la culture, en vigueur depuis le 1er janv. 2012 (RO 2011 6127; FF 2007 4579 4617).
+[^15]: RS 442.1
+[^16]: RS 220
+[^17]: Introduit par le ch. I de la LF du 21 mars 2025, en vigueur depuis le 1er mars 2026 (RO 2026 47; FF 2024 753).
+[^18]: RS 172.010.1
+[^19]: Introduit par le ch. I de la LF du 21 mars 2025, en vigueur depuis le 1er mars 2026 (RO 2026 47; FF 2024 753).
+[^20]: RS 351.1
+[^21]: À partir du 1er janv. 2007, les peines et les délais de prescription doivent être adaptés selon la clé de conversion de l’art. 333 al. 2 à 6 du CP, dans la teneur de la LF du 13 déc. 2002 (RO 2006 3459; FF 1999 1787 ).
 [^22]: Nouvelle teneur selon le ch. I de la LF du 25 sept. 2020, en vigueur depuis le 1er fév. 2021 (RO 2021 50; FF 2020 3037).
-[^23]: Abrogé par le ch. I de la LF du 25 sept. 2020, avec effet au 1er fév. 2021 (RO 2021 50; FF 2020 3037).
-[^24]: RS 313.0
-[^25]: RS 311.0
+[^23]: RS 210
+[^24]: Nouvelle teneur selon le ch. I de la LF du 25 sept. 2020, en vigueur depuis le 1er fév. 2021 (RO 2021 50; FF 2020 3037).
+[^25]: Introduite par le ch. I de la LF du 25 sept. 2020, en vigueur depuis le 1er fév. 2021 (RO 2021 50; FF 2020 3037).
 [^26]: Nouvelle teneur selon le ch. I de la LF du 25 sept. 2020, en vigueur depuis le 1er fév. 2021 (RO 2021 50; FF 2020 3037).
-[^27]: Les mod. peuvent être consultées au RO 2005 1869.
-[^28]: ACF du 13 avr. 2005
+[^27]: Nouvelle teneur selon le ch. I de la LF du 25 sept. 2020, en vigueur depuis le 1er fév. 2021 (RO 2021 50; FF 2020 3037).
+[^28]: Abrogé par le ch. I de la LF du 25 sept. 2020, avec effet au 1er fév. 2021 (RO 2021 50; FF 2020 3037).
+[^29]: RS 313.0
+[^30]: RS 311.0
+[^31]: Nouvelle teneur selon le ch. I de la LF du 25 sept. 2020, en vigueur depuis le 1er fév. 2021 (RO 2021 50; FF 2020 3037).
+[^32]: Les mod. peuvent être consultées au RO 2005 1869.
+[^33]: ACF du 13 avr. 2005
