@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "720.11"
 title: "Strassenverordnung"
 lang: "de"
-version: "2007-08-01"
-source: "https://gdb.ow.ch/api/de/texts_of_law/720.11/versions/189/show_as_json"
+version: "2026-03-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/720.11/versions/1982/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12674"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Strassenverordnung
 
-vom 14.09.1935 (Stand 01.08.2007)
+vom 14.09.1935 (Stand 01.03.2026)
 
 Der Kantonsrat des Kantons Unterwalden ob dem Wald erlässt,
 
@@ -157,11 +157,13 @@ folgende Verordnung:
 
 ###### Art. 17
 
-<sup>1</sup> Für die Neuanlage und den Ausbau der Kantonsstrassen können Strassenpläne mit allgemeiner Verbindlichkeit aufgestellt werden.
+<sup>1</sup> Für die Neuanlage und den Ausbau der Kantonsstrassen können Strassenpläne mit allgemeiner Verbindlichkeit, einschliesslich der damit verbundenen Anpassung der Bau- und Zonenordnung, aufgestellt werden. \*
 
-<sup>2</sup> Die Pläne sind auf den zuständigen Gemeindekanzleien während vierzehn Tagen aufzulegen, innerhalb welcher Zeit die Einsprachen schriftlich eingereicht werden müssen. Die Bekanntmachung der Auflage erfolgt im Amtsblatt, unter Bezeichnung der Stelle, bei der die Eingaben zu erfolgen haben.
+<sup>2</sup> Die Pläne sind auf den zuständigen Gemeindekanzleien während 30 Tagen aufzulegen, innerhalb welcher Zeit die Einsprachen schriftlich eingereicht werden müssen. Die Bekanntmachung der Auflage erfolgt im Amtsblatt, unter Bezeichnung der Stelle, bei der die Eingaben zu erfolgen haben. \*
 
-<sup>3</sup> Die Einsprachen werden, soweit sie gegen die Erstellung der geplanten Anlage gerichtet sind oder sich auf die Art der Ausführung, die Linienführung usw. der geplanten Strasse beziehen, vom Regierungsrat erledigt. Hinsichtlich der Abtretungspflicht und der Festsetzung der Abtretungsentschädigungen ist das Gesetz über die Zwangsenteignung massgebend.
+<sup>3</sup> Die Einsprachen werden, soweit sie gegen die Erstellung der geplanten Anlage gerichtet sind oder sich auf die Art der Ausführung, die Linienführung usw. der geplanten Strasse oder die damit verbundene Zonenplananpassung beziehen, vom Regierungsrat im Rahmen der Genehmigung der Strassenpläne und der Anpassung der Bau- und Zonenordnung erledigt. Hinsichtlich der Abtretungspflicht und der Festsetzung der Abtretungsentschädigungen ist das Gesetz über die Zwangsenteignung massgebend. \*
+
+<sup>4</sup> Haben Strassenpläne die Anpassung der Bau- und Zonenordnung zur Folge, ist bei der öffentlichen Auflage darauf hinzuweisen. \*
 
 ###### Art. 18 \*
 
@@ -173,7 +175,7 @@ folgende Verordnung:
 
 ###### Art. 19
 
-<sup>1</sup> Die Neuanlage und der Ausbau von Gemeindestrassen ist Sache der Einwohner- und Ortseinwohnergemeinden oder gegebenenfalls der Bürgergemeinden oder Korporationen oder öffentlich-rechtlichen Genossenschaften (Art. 114 ff. EG zum ZGB[^5]).
+<sup>1</sup> Die Neuanlage und der Ausbau von Gemeindestrassen ist Sache der Einwohner- und Ortseinwohnergemeinden oder gegebenenfalls der Bürgergemeinden oder Korporationen oder öffentlich-rechtlichen Genossenschaften (Art. 114 ff. EG zum ZGB[^5]). Ist mit dem Strassenplan eine Anpassung der Bau- und Zonenordnung verbunden, bedarf dieser der Genehmigung des Bau- und Raumentwicklungsdepartements. \*
 
 ###### Art. 20
 
@@ -438,35 +440,7 @@ Diese Organe sind verpflichtet, alle Widerhandlungen gegen die Bestimmungen dies
 
 ## 3.3. Bestimmungen über das an die öffentlichen Strassen angrenzende Gebiet
 
-###### Art. 55
-
-<sup>1</sup> Neuauszuführende Gebäude sowie An- und Höherbauten an bestehenden Gebäuden müssen bei Kantons- und Gemeindestrassen in einer Entfernung von mindestens vier Metern angelegt werden. An Verkehrswegen in Dörfern, die vermöge ihrer Bedeutung als öffentliche zu betrachten sind, dürfen Gebäude nur in einem Abstand von wenigstens zweieinhalb Metern erstellt werden.
-
-<sup>2</sup> Vordächer, Dachgesimse, einzelne Treppenstufen und Balkone dürfen höchstens einen Meter über diese Baulinien vorspringen.
-
-<sup>3</sup> In Dörfern und bei besonderen Bodenschwierigkeiten kann für Kantonsstrassen vom Regierungsrat eine geringere Entfernung gestattet werden. Für die übrigen Strassen und Wege können derartige Bewilligungen durch den Einwohner- oder Ortseinwohnergemeinderat erteilt werden (Art. 139 EG zum ZGB).
-
-<sup>4</sup> In Kurven ist ein den Verhältnissen entsprechender grösserer Abstand, als in Abs. 1 vorgeschrieben, einzuhalten.
-
-<sup>5</sup> Vor Inangriffnahme von Neu- und Umbauten an öffentlichen Strassen haben die Eigentümer Baugespanne aufzustellen und ein schriftliches Gesuch einzureichen. Mit dem Bau darf erst nach Erledigung des Gesuches begonnen werden.
-
-###### Art. 56
-
-<sup>1</sup> Wird bei der Wiederherstellung abgetragener oder abgebrannter Gebäude in Dörfern der Baugrundeigentümer zu einer veränderten Abstandsgrenze verhalten, so dass dadurch die bisherige Baufläche eine wesentliche Wertverminderung erleidet, so hat er ein Anrecht auf Entschädigung. Die Entschädigung kann auch durch Überlassung von hinter dem Grundstück gelegenem Land geleistet werden (Art. 140 EG zum ZGB).
-
-###### Art. 57
-
-<sup>1</sup> An Gebäuden, bei denen der gesetzliche Bauabstand gegenüber einer öffentlichen Strasse nicht vorhanden ist, dürfen An- und Umbauten innerhalb des Bauabstandes nur mit Bewilligung des Regierungsrates bzw. der zuständigen Gemeindebehörde vorgenommen werden.
-
-###### Art. 58
-
-<sup>1</sup> Brunnen, Dünger- und Jauchegruben sowie deren Ausläufe und dgl. müssen bei Neuerstellung oder bei baulichen Veränderungen auf eine Entfernung von mindestens drei Metern von der Grenze der Strassenfahrbahn bzw. des Trottoirs zurückgesetzt und so angelegt werden, dass eine Verunreinigung der öffentlichen Strassen und eine Gefährdung der öffentlichen Gesundheit nicht möglich ist.
-
-<sup>2</sup> Für öffentliche Brunnen an Kantonsstrassen kann unter speziellen Bedingungen ein verminderter Abstand bewilligt werden.
-
-<sup>3</sup> Bei den übrigen Strassen kann der Strasseneigentümer weitere Ausnahmen von der Abstandsvorschrift bewilligen oder er kann generelle Vorschriften mit reduzierter Abstandsgrenze aufstellen.
-
-<sup>4</sup> Es kann auch die Zurücksetzung bereits bestehender Anlagen auf den vorgeschriebenen Abstand verlangt werden. Die Kosten gehen unter Vorbehalt besonderer Abmachungen und Verpflichtungen zu Lasten des Strasseneigentümers.
+###### Art. 55–58 \* …
 
 ###### Art. 59
 
@@ -482,13 +456,13 @@ Diese Organe sind verpflichtet, alle Widerhandlungen gegen die Bestimmungen dies
 
 ###### Art. 61
 
-<sup>1</sup> Längs der öffentlichen Strassen und Wege dürfen tote Häge die Höhe von zwei Meter, Lebhäge die Höhe von einem Meter nicht übersteigen. Tote Häge dürfen auf die Strassenmark gestellt werden; neuzuerstellende Lebhäge haben einen Abstand von dreissig Zentimeter von der Strassenmark einzuhalten. Stacheldrahtzäune sind Strassen und Wegen entlang verboten (Art. 105 EG zum ZGB).
+<sup>1</sup> Stacheldrahtzäune entlang von Strassen und Wegen sind verboten. \*
 
 <sup>2</sup> Die den Hauptstrassen entlang befindlichen Grünhäge sind vom Eigentümer alljährlich ein- bis zweimal, auf vom Strasseneigentümer zu erlassende Aufforderung hin, gegen die Strasse zu und in der Höhe gehörig zu beschneiden. Hinsichtlich der Grünhäge an Kantonsstrassen geschieht die Aufforderung durch das zuständige Departement im Amtsblatt.
 
 <sup>3</sup> Die Hagpflicht an öffentlichen Strassen und Wegen ist Sache des Anstössers, sofern eine Einfriedung notwendig ist und Vertrag und Herkommen nicht etwas anderes bestimmen (Art. 106 EG zum ZGB).
 
-<sup>4</sup> Für Einfriedungen in Kurven und unübersichtlichen Strassenstellen kann der Strasseneigentümer von Fall zu Fall weitergehende Bestimmungen aufstellen. Der Strasseneigentümer trägt die Mehrkosten bezüglicher, von ihm speziell verlangter Massnahmen.
+<sup>4</sup> … \*
 
 ###### Art. 62
 
@@ -605,7 +579,8 @@ geändert durch
 - die Verordnung über Strassenbeiträge (Strassenbeitragsverordnung) vom 29. März 1996, in Kraft seit 1. Januar 1996 (OGS 1997, 10),
 - das Gesetz über das Entlastungsprogramm (GAP) für den Staatshaushalt vom 2. Dezember 2004, in Kraft seit 1. März 2005 (OGS 2004, 73),
 - das Allgemeine Gebührengesetz vom 21. April 2005, in Kraft seit 1. Juli 2005 (OGS 2005, 29),
-- das Gesetz über die Bereinigung der amtlichen Gesetzessammlung (Bereinigungsgesetz II) vom 15. März 2007, in Kraft seit 1. August 2007 (OGS 2007, 13)
+- das Gesetz über die Bereinigung der amtlichen Gesetzessammlung (Bereinigungsgesetz II) vom 15. März 2007, in Kraft seit 1. August 2007 (OGS 2007, 13),
+- Planungs- und Baugesetz vom 4. Dezember 2025 (OGS 2026, 002), Botschaft und Vorlage des Regierungsrats vom 29. April 2025, Kantonsratsitzungen vom 23. Oktober und 4. Dezember 2025 (22.25.05), in Kraft seit 1. März 2026
 
 OGS 1943, 37
 
@@ -631,6 +606,17 @@ OGS 1943, 37
 | 15.03.2007 | 01.08.2007 | Art. 10 Abs. 2 | aufgehoben | OGS 2007, 13 |
 | 15.03.2007 | 01.08.2007 | Art. 10 Abs. 6 | geändert | OGS 2007, 13 |
 | 15.03.2007 | 01.08.2007 | Art. 10 Abs. 9 | geändert | OGS 2007, 13 |
+| 04.12.2025 | 01.03.2026 | Art. 17 Abs. 1 | geändert | 2026, 002 |
+| 04.12.2025 | 01.03.2026 | Art. 17 Abs. 2 | geändert | 2026, 002 |
+| 04.12.2025 | 01.03.2026 | Art. 17 Abs. 3 | geändert | 2026, 002 |
+| 04.12.2025 | 01.03.2026 | Art. 17 Abs. 4 | eingefügt | 2026, 002 |
+| 04.12.2025 | 01.03.2026 | Art. 19 Abs. 1 | geändert | 2026, 002 |
+| 04.12.2025 | 01.03.2026 | Art. 55 | aufgehoben | 2026, 002 |
+| 04.12.2025 | 01.03.2026 | Art. 56 | aufgehoben | 2026, 002 |
+| 04.12.2025 | 01.03.2026 | Art. 57 | aufgehoben | 2026, 002 |
+| 04.12.2025 | 01.03.2026 | Art. 58 | aufgehoben | 2026, 002 |
+| 04.12.2025 | 01.03.2026 | Art. 61 Abs. 1 | geändert | 2026, 002 |
+| 04.12.2025 | 01.03.2026 | Art. 61 Abs. 4 | aufgehoben | 2026, 002 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -647,12 +633,23 @@ OGS 1943, 37
 | Art. 10 Abs. 2 | 15.03.2007 | 01.08.2007 | aufgehoben | OGS 2007, 13 |
 | Art. 10 Abs. 6 | 15.03.2007 | 01.08.2007 | geändert | OGS 2007, 13 |
 | Art. 10 Abs. 9 | 15.03.2007 | 01.08.2007 | geändert | OGS 2007, 13 |
+| Art. 17 Abs. 1 | 04.12.2025 | 01.03.2026 | geändert | 2026, 002 |
+| Art. 17 Abs. 2 | 04.12.2025 | 01.03.2026 | geändert | 2026, 002 |
+| Art. 17 Abs. 3 | 04.12.2025 | 01.03.2026 | geändert | 2026, 002 |
+| Art. 17 Abs. 4 | 04.12.2025 | 01.03.2026 | eingefügt | 2026, 002 |
 | Art. 18 | 16.06.1953 | 16.06.1953 | totalrevidiert | OGS 1958, 58 |
+| Art. 19 Abs. 1 | 04.12.2025 | 01.03.2026 | geändert | 2026, 002 |
 | Art. 20 Abs. 1 | 29.03.1996 | 01.01.1996 | aufgehoben | OGS 1997, 10 |
 | Art. 27 | 27.11.1948 | 27.11.1948 | totalrevidiert | OGS 1950, 87 |
 | Art. 36 | 02.12.2004 | 01.03.2005 | totalrevidiert | OGS 2004, 73 |
 | Art. 36 Abs. 1, 1. | 26.01.1979 | 01.04.1979 | geändert | OGS 1980, 5 |
 | Art. 39a | 21.04.2005 | 01.07.2005 | eingefügt | OGS 2005, 29 |
+| Art. 55 | 04.12.2025 | 01.03.2026 | aufgehoben | 2026, 002 |
+| Art. 56 | 04.12.2025 | 01.03.2026 | aufgehoben | 2026, 002 |
+| Art. 57 | 04.12.2025 | 01.03.2026 | aufgehoben | 2026, 002 |
+| Art. 58 | 04.12.2025 | 01.03.2026 | aufgehoben | 2026, 002 |
+| Art. 61 Abs. 1 | 04.12.2025 | 01.03.2026 | geändert | 2026, 002 |
+| Art. 61 Abs. 4 | 04.12.2025 | 01.03.2026 | aufgehoben | 2026, 002 |
 | Art. 65a | 20.10.1951 | 20.10.1951 | eingefügt | OGS 1958, 16 |
 
 [^1]: OGS 1900, 60
