@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "622.1"
 title: "Gesetz über den Bau und Unterhalt der Strassen"
 lang: "de"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/229395/de"
+version: "2026-03-01"
+source: "https://www.lexfind.ch/tolv/259284/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12603"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 Gesetz
 über den Bau und Unterhalt der Strassen *
 (Strassengesetz, StrG)
-vom 24. April 1966 (Stand 1. Januar 2016)
+vom 24. April 1966 (Stand 1. März 2026)
 
 1 Allgemeine Bestimmungen
 Art. 1
@@ -29,8 +29,7 @@ auch auf Wege und Plätze anwendbar.
 2
 
 Vorbehalten bleibt die eidgenössische und kantonale Gesetzgebung
-über die Nationalstrassen1), über Fuss- und Wanderwege2) sowie die als
-Bodenverbesserungswerke erstellten Flurstrassen3). *
+über die Nationalstrassen1), über Fuss-, Wander- und Mountainbikewege2) sowie die als Bodenverbesserungswerke erstellten Flurstrassen3). *
 3
 
 Art. 2
@@ -54,7 +53,7 @@ zur technisch richtigen Ausgestaltung der Strassen erforderlich sind, sowie Bös
 1
 
 SR 725.11; NG 621
-SR 704; NG 614.1
+NG 614.1
 3)
 NG 211.0
 1)
@@ -106,8 +105,7 @@ Zu den Kantonsstrassen gehören:
 1.
 die Hauptverkehrsstrassen, die für den Durchgangsverkehr notwendig sind;
 2.
-die Verbindungsstrassen, die den Anschluss wichtiger Kantonsteile an die Hauptverkehrsstrassen herstellen und nicht durch
-eine Flurgenossenschaft erstellt worden sind.
+die Verbindungsstrassen, die den Anschluss wichtiger Kantonsteile an die Hauptverkehrsstrassen herstellen und nicht durch eine Flurgenossenschaft erstellt worden sind.
 1
 
 Der Landrat legt das Kantonsstrassennetz im kantonalen Strassenrichtplan5) fest; dabei muss er alle Strassen zu Kantonsstrassen erklären, welche die Voraussetzungen gemäss Absatz 1 erfüllen. *
@@ -600,7 +598,7 @@ allfälligen künftigen Ausbaus der Strasse Rücksicht zu nehmen.
 10
 
 622.1
-Die Strassenabstände nach der Planungs- und Baugesetzgebung 11)
+Die Strassenabstände nach der Planungs- und Baugesetzgebung11)
 können durch den Gemeinderat, bei Kantonsstrassen mit Genehmigung
 der Direktion: *
 1.
@@ -912,7 +910,7 @@ Art. 46
 2. Vergabe von Arbeiten und Lieferungen
 
 Die Vergabe von Arbeiten und Lieferungen obliegt:
-1. * für Kantonsstrassen der nach der Submissionsgesetzgebung 14)
+1. * für Kantonsstrassen der nach der Submissionsgesetzgebung14)
 zuständigen kantonalen Stelle;
 2. * für Gemeindestrassen dem Gemeinderat, soweit hierfür nach der
 Gemeindeordnung nicht die Kommission nach Art. 17 Abs. 1
@@ -980,7 +978,7 @@ Gewässern, Seilbahnen, Leitungen aller Art und ähnlichen Anlagen sowie von Ein
 allfälligen künftigen Ausbau nicht beeinträchtigen.
 1
 
-Die Bewilligung einer baulichen Umgestaltung im Bereich von Kantonsstrassen wird durch die zuständige Direktion 15), im Bereich der übrigen Strassen durch den Gemeinderat erteilt. *
+Die Bewilligung einer baulichen Umgestaltung im Bereich von Kantonsstrassen wird durch die zuständige Direktion15), im Bereich der übrigen Strassen durch den Gemeinderat erteilt. *
 2
 
 Unabhängig von der Einleitung oder vom Ausgang eines Strafverfahrens kann das Strassenbauorgan auf Kosten des Widerhandelnden die
@@ -1334,8 +1332,8 @@ Erstellung von festen Einfriedungen nach Möglichkeit zu unterlassen.
 3
 
 Neue sichtbehindernde Einfriedungen entlang von öffentlichen
-Strassen dürfen ohne Bewilligung der Strassenaufsichtsbehörde die
-Höhe von 1.20 m nicht übersteigen; an unübersichtlichen Strassenstellen sowie an Kreuzungen und Einmündungen dürfen sie die Strassenfahrbahn um höchstens 80 cm überragen.
+Strassen dürfen ohne Bewilligung der Strassenaufsichtsbehörde die Höhe von 1.20 m nicht übersteigen; an unübersichtlichen Strassenstellen
+sowie an Kreuzungen und Einmündungen dürfen sie die Strassenfahrbahn um höchstens 80 cm überragen.
 4
 
 Art. 70
@@ -1595,7 +1593,7 @@ strafbar, wenn sie bei den Widerhandlungen mitgewirkt haben.
 27
 
 622.1
-Fehlbare sind für Kantonsstrassen durch die zuständige Direktion 24)
+Fehlbare sind für Kantonsstrassen durch die zuständige Direktion24)
 sowie für alle übrigen Strassen durch den Gemeinderat zur Wiederherstellung des gesetzmässigen Zustandes zu verpflichten. *
 3
 
@@ -1639,8 +1637,7 @@ können Verfügungen und Entscheide des Regierungsrates beim Obergericht angefoc
 
 Art. 88a *
 
-Übergangsbestimmungen zur Änderung vom
-11. Juni 2014
+Übergangsbestimmungen zur Änderung vom 11. Juni 2014
 
 Bei Neuanlagen und Ausbauprojekte von Strassen, für welche beim Inkrafttreten der Änderung vom 11. Juni 2014 bereits Kredite für die Ausführung beschlossen wurden, gelten bezüglich Kostenverteilung, Finanzkompetenz und Referendumsrecht weiterhin die bisherigen Bestimmungen26).
 1
@@ -1708,6 +1705,7 @@ A 1911, 129
 29
 
 622.1
+
 Änderungstabelle - Nach Beschluss
 Beschluss
 
@@ -2382,9 +2380,20 @@ geändert
 
 A 2015, 881, 1338
 
+26.11.2025
+
+01.03.2026
+
+Art. 1 Abs. 3
+
+geändert
+
+2026-011
+
 31
 
 622.1
+
 Änderungstabelle - Nach Artikel
 Element
 
@@ -2425,6 +2434,16 @@ Art. 1 Abs. 3
 geändert
 
 A 1990, 838
+
+Art. 1 Abs. 3
+
+26.11.2025
+
+01.03.2026
+
+geändert
+
+2026-011
 
 Art. 6 Abs. 2
 
@@ -2736,16 +2755,6 @@ geändert
 
 A 2005, 171, 547
 
-Art. 48 Abs. 4
-
-27.05.2015
-
-01.01.2016
-
-geändert
-
-A 2015, 881, 1338
-
 32
 
 622.1
@@ -2758,6 +2767,16 @@ Inkrafttreten
 Änderung
 
 Fundstelle
+
+Art. 48 Abs. 4
+
+27.05.2015
+
+01.01.2016
+
+geändert
+
+A 2015, 881, 1338
 
 Art. 50 Abs. 2
 
