@@ -3,933 +3,437 @@ jurisdiction: "VS"
 number: "173.7"
 title: "Gesetz über den Justizrat"
 lang: "fr"
-version: "2024-01-01"
-source: "https://www.lexfind.ch/tolv/244897/fr"
+version: "2026-03-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/173.7/versions/3586/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32841"
-format: "pdf"
+format: "lexwork"
 ---
 
 173.7
 
-Loi
-sur le Conseil de la magistrature
+Loi<br>sur le Conseil de la magistrature
+
 (LCDM)
-du 13.09.2019 (état 01.01.2024)
+
+du 13.09.2019 (état 01.03.2026)
 
 Le Grand Conseil du canton du Valais
-vu les articles 31 alinéa 1 lettre a, 42 alinéa 1 et 65a de la Constitution can tonale;
-vu l'article 39 de la loi sur l'organisation des Conseils et les rapports entre
-les pouvoirs du 28 mars 1996 (LOCRP);
+
+vu les articles 31 alinéa 1 lettre a, 42 alinéa 1 et 65a de la Constitution cantonale;
+
+vu l'article 39 de la loi sur l'organisation des Conseils et les rapports entre les pouvoirs du 28 mars 1996 (LOCRP);
+
 sur la proposition du Conseil d'Etat,
-ordonne:1)
 
-1 Dispositions générales
-Art. 1
-1
+ordonne:[^1]
 
-Objet de la loi
+# 1 Dispositions générales
 
-La présente loi a pour but d'arrêter:
+###### Art. 1 Objet de la loi
 
-a)
-b)
-c)
-d)
-e)
-f)
-g)
+<sup>1</sup> La présente loi a pour but d'arrêter:
 
-la composition du Conseil de la magistrature et le mode de désignation
-de ses membres;
-l'organisation du Conseil de la magistrature;
-la surveillance administrative exercée par le Conseil de la magistrature;
-la surveillance disciplinaire exercée par le Conseil de la magistrature;
-la voie de recours contre les décisions disciplinaires;
-les rapports du Conseil de la magistrature avec le Grand Conseil, les
-autorités judiciaires et le ministère public;
-la collaboration du Conseil de la magistrature aux élections judiciaires.
+- a) la composition du Conseil de la magistrature et le mode de désignation de ses membres;
+- b) l'organisation du Conseil de la magistrature;
+- c) la surveillance administrative exercée par le Conseil de la magistrature;
+- d) la surveillance disciplinaire exercée par le Conseil de la magistrature;
+- e) la voie de recours contre les décisions disciplinaires;
+- f) les rapports du Conseil de la magistrature avec le Grand Conseil, les autorités judiciaires et le ministère public;
+- g) la collaboration du Conseil de la magistrature aux élections judiciaires.
 
-Dans la présente loi, toute désignation de personne, de statut ou de fonction vise indifféremment l'homme ou la femme.
-* Tableaux des modifications à la fin du document
-1)
+###### Art. 2 Statut du Conseil de la magistrature
 
-1
+<sup>1</sup> Le Conseil de la magistrature est l'organe de surveillance:
 
-173.7
-Art. 2
-1
+- a) des autorités judiciaires cantonales instituées par la loi sur l'organisation de la Justice (LOJ);
+- b) des magistrats du ministère public.
 
-Statut du Conseil de la magistrature
+<sup>2</sup> Dans l'exercice de sa tâche, il respecte le principe d'indépendance des juges, des juges suppléants, des assesseurs, des procureurs, des substituts, des juges et des procureurs extraordinaires.
 
-Le Conseil de la magistrature est l'organe de surveillance:
+<sup>3</sup> Il est indépendant des pouvoirs législatif, exécutif et judiciaire.
 
-a)
-b)
+<sup>4</sup> Demeure réservée la haute surveillance du Grand Conseil.
 
-des autorités judiciaires cantonales instituées par la loi sur l'organisation de la Justice (LOJ);
-des magistrats du ministère public.
+###### Art. 3 Réserves de la loi
 
-Dans l'exercice de sa tâche, il respecte le principe d'indépendance des
-juges, des juges suppléants, des assesseurs, des procureurs, des substituts, des juges et des procureurs extraordinaires.
-2
+<sup>1</sup> Demeurent réservées les dispositions de la législation cantonale traitant:
 
-3
+- a) de la direction administrative, de l'organisation interne et de la gestion des tribunaux et des offices du ministère public;
+- b) \* de la surveillance sur les greffiers et le personnel administratif des tribunaux et du ministère public;
+- c) du contrôle financier de la gestion administrative et financière des tribunaux et des offices du ministère public.
 
-Il est indépendant des pouvoirs législatif, exécutif et judiciaire.
+# 2 Composition du Conseil de la magistrature et mode de désignation de ses membres
 
-4
+###### Art. 4 Composition
 
-Demeure réservée la haute surveillance du Grand Conseil.
+<sup>1</sup> Le Conseil de la magistrature comprend 9 membres, dont 3 membres de droit, 6 membres élus par le Grand Conseil.
 
-Art. 3
-1
+###### Art. 5 Membres
 
-Réserves de la loi
+<sup>1</sup> Sont membres de droit:
 
-Demeurent réservées les dispositions de la législation cantonale traitant:
+- a) \* un membre du Bureau du ministère public désigné par celui-ci;
+- b) un membre du Conseil de l'Ordre des avocats valaisans désigné par celui-ci;
+- c) un membre de la commission administrative du Tribunal cantonal désigné par celle-ci.
 
-a)
+###### Art. 6 Membres
 
-de la direction administrative, de l'organisation interne et de la gestion
-des tribunaux et des offices du ministère public;
-b) * de la surveillance sur les greffiers et le personnel administratif des tribunaux et du ministère public;
-c)
-du contrôle financier de la gestion administrative et financière des tribunaux et des offices du ministère public.
+<sup>1</sup> Sont élus par le Grand Conseil à la session suivant la session constitutive et pour une période de 4 ans renouvelable deux fois:
 
-2 Composition du Conseil de la magistrature et mode de
-désignation de ses membres
-Art. 4
+- a) un avocat, sur proposition du Conseil de l'Ordre des avocats valaisans;
+- b) un juge de première instance, sur proposition de la Conférence des juges de première instance;
+- c) un procureur, sur proposition du Bureau du ministère public;
+- d) un membre du Grand Conseil, qui ne fait pas partie de la commission de justice, sur proposition du Bureau;
+- e) deux membres disposant de connaissances spéciales, sur proposition du Conseil d'Etat, le Conseil de la magistrature entendu quant aux compétences recherchées. Ces membres ne peuvent pas appartenir à une institution publique étatique ni être inscrits dans un registre cantonal ou un tableau public des avocats.
 
-Composition
+<sup>2</sup> Dans le cadre de la procédure d'élection, le Grand Conseil dispose d'un droit de veto; il ne peut cependant pas émettre de contre-propositions.
 
-Le Conseil de la magistrature comprend 9 membres, dont 3 membres de
-droit, 6 membres élus par le Grand Conseil.
-1
+<sup>3</sup> Les membres entrent en fonction le premier jour du mois suivant leur élection.
 
-Art. 5
-1
+###### Art. 7 Membres extraordinaires
 
-Membres
+<sup>1</sup> Si le quorum ne peut pas être atteint (art. 14 al. 1) en raison de l'empêchement ou de la récusation de plusieurs membres, un ou des membres extraordinaires sont élus par le Grand Conseil, sur proposition de la commission de justice.
 
-Sont membres de droit:
+# 3 Organisation du Conseil de la magistrature
 
-a) * un membre du Bureau du ministère public désigné par celui-ci;
-b)
-un membre du Conseil de l'Ordre des avocats valaisans désigné par
-celui-ci;
-c)
-un membre de la commission administrative du Tribunal cantonal désigné par celle-ci.
-2
+###### Art. 8 Principe
 
-173.7
-Art. 6
+<sup>1</sup> Sous réserve des dispositions qui suivent, le Conseil de la magistrature arrête, dans un règlement, son organisation et son fonctionnement, ainsi que l'organisation et la tenue des archives.
 
-Membres
+###### Art. 9 Présidence
 
-Sont élus par le Grand Conseil à la session suivant la session constitutive
-et pour une période de 4 ans renouvelable deux fois:
-1
+<sup>1</sup> Le Conseil de la magistrature nomme en son sein le président et le vice-président pour une période de 2 ans. Ceux-ci peuvent être reconduits une fois dans leur fonction.
 
-a)
-b)
-c)
-d)
-e)
+<sup>2</sup> Ne peuvent être président ou vice-président du Conseil de la magistrature: le président du Tribunal cantonal et le procureur général.
 
-un avocat, sur proposition du Conseil de l'Ordre des avocats valaisans;
-un juge de première instance, sur proposition de la Conférence des
-juges de première instance;
-un procureur, sur proposition du Bureau du ministère public;
-un membre du Grand Conseil, qui ne fait pas partie de la commission
-de justice, sur proposition du Bureau;
-deux membres disposant de connaissances spéciales, sur proposition
-du Conseil d'Etat, le Conseil de la magistrature entendu quant aux
-compétences recherchées. Ces membres ne peuvent pas appartenir à
-une institution publique étatique ni être inscrits dans un registre cantonal ou un tableau public des avocats.
+###### Art. 10 Membres
 
-Dans le cadre de la procédure d'élection, le Grand Conseil dispose d'un
-droit de veto; il ne peut cependant pas émettre de contre-propositions.
-2
+<sup>1</sup> Avant leur entrée en fonction, les membres du Conseil de la magistrature s'engagent par serment ou promesse solennelle à remplir en conscience les devoirs de leur fonction. Ils prêtent serment ou font la promesse solennelle devant le Grand Conseil. La formule du serment et de la promesse solennelle est celle arrêtée par le règlement du Grand Conseil.
 
-Les membres entrent en fonction le premier jour du mois suivant leur élection.
-3
+<sup>2</sup> Les membres du Conseil de la magistrature sont tenus de garder le secret de fonction sur les faits qui parviennent à leur connaissance dans l'exercice de leur activité officielle. Le Conseil de la magistrature fait office d'autorité supérieure pour lever le secret de fonction de ses membres.
 
-Art. 7
+<sup>3</sup> A leur entrée en fonction et lors de toute modification, les membres du Conseil de la magistrature signalent leurs liens d'intérêts tels que définis dans le règlement d'organisation. Le président du Conseil de la magistrature établit un registre public des indications fournies et le publie sur le site officiel du Conseil de la magistrature.
 
-Membres extraordinaires
+###### Art. 11 Rémunération et décharge \*
 
-Si le quorum ne peut pas être atteint (art. 14 al. 1) en raison de l'empêchement ou de la récusation de plusieurs membres, un ou des membres extraordinaires sont élus par le Grand Conseil, sur proposition de la commission
-de justice.
-1
+<sup>1</sup> Le président du Conseil de la magistrature perçoit un montant d'honoraires annuel forfaitaire de 3'000 francs.
 
-3 Organisation du Conseil de la magistrature
-Art. 8
+<sup>2</sup> Les juges et les procureurs ne perçoivent aucune indemnité de fonction. Ils ont droit à une décharge dans leur activité. Les modalités de leur décharge sont fixées par le Tribunal cantonal, respectivement par le ministère public. \*
 
-Principe
+<sup>3</sup> Les autres membres perçoivent les mêmes indemnités de fonction journalières, demi-journalières et horaires que celles allouées aux députés.
 
-Sous réserve des dispositions qui suivent, le Conseil de la magistrature arrête, dans un règlement, son organisation et son fonctionnement, ainsi que
-l'organisation et la tenue des archives.
-1
+<sup>4</sup> Les indemnités de déplacement du président et des membres du Conseil de la magistrature sont identiques à celles des députés du Grand Conseil.
 
-3
+###### Art. 12 Récusation
 
-173.7
-Art. 9
+<sup>1</sup> Les dispositions de la loi sur la procédure et la juridiction administratives (LPJA) relatives à la récusation s'appliquent par analogie aux membres du Conseil de la magistrature.
 
-Présidence
+###### Art. 13 Siège
 
-Le Conseil de la magistrature nomme en son sein le président et le viceprésident pour une période de 2 ans. Ceux-ci peuvent être reconduits une
-fois dans leur fonction.
-1
+<sup>1</sup> Le siège du Conseil de la magistrature est à Sion.
 
-Ne peuvent être président ou vice-président du Conseil de la magistrature:
-le président du Tribunal cantonal et le procureur général.
-2
+###### Art. 14 Décisions
 
-Art. 10
+<sup>1</sup> Le Conseil de la magistrature délibère valablement lorsque la majorité des membres est présente.
 
-Membres
+<sup>2</sup> Il prend ses décisions à la majorité des votants.
 
-Avant leur entrée en fonction, les membres du Conseil de la magistrature
-s'engagent par serment ou promesse solennelle à remplir en conscience les
-devoirs de leur fonction. Ils prêtent serment ou font la promesse solennelle
-devant le Grand Conseil. La formule du serment et de la promesse solennelle est celle arrêtée par le règlement du Grand Conseil.
-1
+<sup>3</sup> En cas d'égalité des voix, celle du président est prépondérante.
 
-Les membres du Conseil de la magistrature sont tenus de garder le secret
-de fonction sur les faits qui parviennent à leur connaissance dans l'exercice
-de leur activité officielle. Le Conseil de la magistrature fait office d'autorité
-supérieure pour lever le secret de fonction de ses membres.
-2
+<sup>4</sup> Les séances du Conseil de la magistrature ne sont pas publiques. Demeure toutefois réservée, en procédure disciplinaire, la faculté pour le magistrat dénoncé de demander, de manière expresse et irrévocable, d'organiser un débat public.
 
-A leur entrée en fonction et lors de toute modification, les membres du
-Conseil de la magistrature signalent leurs liens d'intérêts tels que définis
-dans le règlement d'organisation. Le président du Conseil de la magistrature
-établit un registre public des indications fournies et le publie sur le site officiel du Conseil de la magistrature.
-3
+###### Art. 15 Délégation de tâches
 
-Art. 11
+<sup>1</sup> Le Conseil de la magistrature peut déléguer à un ou plusieurs de ses membres l'instruction de procédures et la préparation de décisions.
 
-Rémunération
+###### Art. 16 Secrétariat
 
-Le président du Conseil de la magistrature perçoit un montant d'honoraires
-annuel forfaitaire de 3'000 francs.
-1
+<sup>1</sup> Le Conseil de la magistrature dispose de son propre secrétariat composé de juristes ou de personnel administratif. \*
 
-2
+###### Art. 17 Rapports
 
-Les juges et les procureurs ne perçoivent aucune indemnité de fonction.
+<sup>1</sup> Le Conseil de la magistrature adopte son rapport annuel d'activité ainsi que ses éventuels rapports complémentaires sur proposition du président.
 
-Les autres membres perçoivent les mêmes indemnités de fonction journalières, demi-journalières et horaires que celles allouées aux députés.
-3
+<sup>2</sup> Il détermine la forme du rapport et l'étendue de la publication.
 
-Les indemnités de déplacement du président et des membres du Conseil
-de la magistrature sont identiques à celles des députés du Grand Conseil.
-4
+###### Art. 18 Information
 
-Art. 12
+<sup>1</sup> Le Conseil de la magistrature informe le public de son activité.
 
-Récusation
+<sup>2</sup> Il peut en particulier se prononcer publiquement sur des affaires qui ressortent de sa compétence.
 
-Les dispositions de la loi sur la procédure et la juridiction administratives
-(LPJA) relatives à la récusation s'appliquent par analogie aux membres du
-Conseil de la magistrature.
-1
+# 4 Surveillance administrative
 
-4
+###### Art. 19 Principes
 
-173.7
-Art. 13
-1
+<sup>1</sup> L'organisation et le fonctionnement des autorités judiciaires et des magistrats du ministère public sont soumis à la surveillance administrative du Conseil de la magistrature.
 
-Siège
+<sup>2</sup> Sont exclues de la surveillance administrative:
 
-Le siège du Conseil de la magistrature est à Sion.
+- a) l'application du droit formel et matériel dans le traitement des dossiers judiciaires;
+- b) la gestion financière.
 
-Art. 14
+<sup>3</sup> La surveillance administrative a pour but de s'assurer que:
 
-Décisions
+- a) les tâches incombant aux autorités judiciaires et au ministère public sont exécutées conformément à la loi, de manière efficace et économique;
+- b) les juges et les procureurs exercent leur charge avec assiduité, diligence et rigueur.
 
-Le Conseil de la magistrature délibère valablement lorsque la majorité des
-membres est présente.
-1
+<sup>4</sup> Demeure réservé le contrôle exercé par le Tribunal cantonal, les doyens des autorités judiciaires de première instance, le procureur général et les premiers procureurs sur l'organisation interne des tribunaux et des offices du ministère public telle qu'arrêtée par la législation spéciale, ainsi que par les instructions et les directives du Tribunal cantonal et du procureur général.
 
-2
+###### Art. 20 Exercice de la surveillance administrative
 
-Il prend ses décisions à la majorité des votants.
+<sup>1</sup> Le Conseil de la magistrature exerce d'office la surveillance administrative, sur la base des informations qu'il recueille.
 
-3
+<sup>2</sup> Il doit en particulier:
 
-En cas d'égalité des voix, celle du président est prépondérante.
+- a) examiner les rapports des autorités judiciaires et du ministère public;
+- b) traiter des dénonciations concernant les juges et les procureurs.
 
-Les séances du Conseil de la magistrature ne sont pas publiques. Demeure toutefois réservée, en procédure disciplinaire, la faculté pour le magistrat dénoncé de demander, de manière expresse et irrévocable, d'organiser un débat public.
-4
+<sup>3</sup> Les autorités judiciaires et le ministère public sont tenus de communiquer au Conseil de la magistrature tous les renseignements et documents nécessaires à l'exercice de la surveillance administrative, le secret de fonction ne pouvant lui être opposé.
 
-Art. 15
+<sup>4</sup> Lorsqu'il estime que des faits peuvent donner lieu à une sanction, le Conseil de la magistrature ouvre une procédure disciplinaire et informe le Tribunal cantonal, respectivement le Bureau du ministère public.
 
-Délégation de tâches
+###### Art. 21 Moyens d'intervention
 
-Le Conseil de la magistrature peut déléguer à un ou plusieurs de ses
-membres l'instruction de procédures et la préparation de décisions.
-1
+<sup>1</sup> Le Conseil de la magistrature peut notamment:
 
-Art. 16
+- a) ordonner une enquête pour élucider des faits;
+- b) procéder à l'inspection d'un tribunal ou d'un office du ministère public s'il l'estime nécessaire;
+- c) émettre des directives de portée générale, donner des instructions et prendre toute autre mesure nécessaire pour améliorer l'organisation et le fonctionnement des autorités judiciaires et du ministère public, ou encore pour faciliter l'exercice de la surveillance administrative;
+- d) faire des propositions au Grand Conseil pour améliorer le fonctionnement de la Justice.
 
-Secrétariat
+###### Art. 22 Rapport annuel
 
-Le Conseil de la magistrature dispose de son propre secrétariat composé
-de juristes et de personnel administratif.
-1
+<sup>1</sup> Le Conseil de la magistrature rend compte de son activité de surveillance administrative dans son rapport annuel d'activité adressé au Grand Conseil.
 
-Art. 17
+<sup>2</sup> Lorsque le rapport annuel d'activité renseigne sur le résultat d'une enquête, les autorités et/ou les personnes concernées peuvent prendre position et demander que leurs déterminations soient consignées.
 
-Rapports
+# 5 Surveillance disciplinaire
 
-Le Conseil de la magistrature adopte son rapport annuel d'activité ainsi
-que ses éventuels rapports complémentaires sur proposition du président.
-1
+###### Art. 23 Principe
 
-2
+<sup>1</sup> Le juge, le juge assesseur ou le procureur est passible de sanctions disciplinaires lorsqu'il enfreint, intentionnellement ou par négligence, ses devoirs de fonction. \*
 
-Il détermine la forme du rapport et l'étendue de la publication.
+###### Art. 24 Procédure
 
-Art. 18
-1
+<sup>1</sup> Une sanction disciplinaire ne peut être prononcée qu'après enquête. La personne concernée est informée de l'ouverture de la procédure.
 
-Information
+<sup>2</sup> L'enquête est conduite par le président du Conseil de la magistrature ou par le membre désigné par le Conseil de la magistrature, le secret de fonction ne pouvant lui être opposé. \*
 
-Le Conseil de la magistrature informe le public de son activité.
+<sup>3</sup> La personne concernée est entendue. Au terme de l'enquête, elle peut déposer un mémoire et demander un complément d'enquête.
 
-Il peut en particulier se prononcer publiquement sur des affaires qui res sortent de sa compétence.
-2
+<sup>4</sup> L'enquêteur transmet ensuite son rapport final au Conseil de la magistrature.
 
-5
+<sup>5</sup> La LPJA s'applique pour le surplus.
 
-173.7
-4 Surveillance administrative
-Art. 19
+###### Art. 25 Prescription
 
-Principes
+<sup>1</sup> La responsabilité disciplinaire est prescrite si aucune procédure disciplinaire n'est ouverte dans le délai de 2 ans après la découverte du manquement aux devoirs de fonction et dans tous les cas 5 ans après le dernier manquement auxdits devoirs. \*
 
-L'organisation et le fonctionnement des autorités judiciaires et des magistrats du ministère public sont soumis à la surveillance administrative du
-Conseil de la magistrature.
-1
+<sup>2</sup> La prescription est suspendue pendant la durée des procédures de recours concernant la procédure disciplinaire.
 
-2
+###### Art. 26 Sanctions disciplinaires
 
-Sont exclues de la surveillance administrative:
+<sup>1</sup> Les sanctions disciplinaires suivantes peuvent être prononcées:
 
-a)
-b)
-3
+- a) le blâme écrit;
+- b) la diminution du traitement mensuel jusqu'à concurrence du tiers, pour une durée maximale d'une année;
+- c) le transfert dans une autre fonction ou à un poste, équivalent ou inférieur avec traitement correspondant à la nouvelle situation;
+- d) la révocation disciplinaire
 
-l'application du droit formel et matériel dans le traitement des dossiers
-judiciaires;
-la gestion financière.
+<sup>2</sup> La sanction disciplinaire est fixée selon la gravité des faits et la conduite antérieure du juge, du juge assesseur ou du procureur. \*
 
-La surveillance administrative a pour but de s'assurer que:
+<sup>4</sup> Si la faute commise est légère, il peut être renoncé à toute sanction disciplinaire.
 
-a)
+<sup>5</sup> En cas de démission présentée par le juge, le juge assesseur ou le procureur concerné, l'autorité compétente peut renoncer à une sanction disciplinaire et accepter la démission, si cette solution s'avère la plus adéquate au vu de l'ensemble des circonstances et des divers intérêts en présence. \*
 
-b)
+###### Art. 27 Compétences du Grand Conseil
 
-les tâches incombant aux autorités judiciaires et au ministère public
-sont exécutées conformément à la loi, de manière efficace et économique;
-les juges et les procureurs exercent leur charge avec assiduité, diligence et rigueur.
+<sup>1</sup> Lorsque le Conseil de la magistrature estime, au terme de son enquête, que les faits peuvent justifier la révocation disciplinaire d'un juge, d'un juge assesseur ou d'un procureur élu par le Grand Conseil, il transmet le dossier au Grand Conseil qui le remet à la commission de justice pour préavis. \*
 
-Demeure réservé le contrôle exercé par le Tribunal cantonal, les doyens
-des autorités judiciaires de première instance, le procureur général et les
-premiers procureurs sur l'organisation interne des tribunaux et des offices du
-ministère public telle qu'arrêtée par la législation spéciale, ainsi que par les
-instructions et les directives du Tribunal cantonal et du procureur général.
-4
+<sup>2</sup> La commission de justice examine le dossier, entend la personne concernée et fait une proposition au plenum.
 
-Art. 20
+<sup>3</sup> Les débats ont lieu à huis clos et le vote à bulletins secrets.
 
-Exercice de la surveillance administrative
+<sup>4</sup> Le Grand Conseil peut prononcer la révocation disciplinaire ou renoncer à toute sanction si une démission est présentée. A défaut, il renvoie le dossier au Conseil de la magistrature comme objet de sa compétence.
 
-Le Conseil de la magistrature exerce d'office la surveillance administrative,
-sur la base des informations qu'il recueille.
-1
+###### Art. 28 Compétences du Conseil de la magistrature
 
-2
+<sup>1</sup> Le Conseil de la magistrature est compétent:
 
-Il doit en particulier:
+- a) pour prononcer les sanctions disciplinaires ne relevant pas du Grand Conseil;
+- b) pour renoncer à toute sanction disciplinaire au sens de l'article 26 alinéa 3 ou 26 alinéa 4.
 
-a)
-b)
+###### Art. 29 Suspension provisoire
 
-examiner les rapports des autorités judiciaires et du ministère public;
-traiter des dénonciations concernant les juges et les procureurs.
+<sup>1</sup> Si les faits reprochés sont susceptibles d'entraîner une révocation disciplinaire, le Conseil de la magistrature peut suspendre la personne concernée à titre de mesure provisionnelle.
 
-Les autorités judiciaires et le ministère public sont tenus de communiquer
-au Conseil de la magistrature tous les renseignements et documents nécessaires à l'exercice de la surveillance administrative, le secret de fonction ne
-pouvant lui être opposé.
-3
+<sup>2</sup> Il peut, en outre, ordonner une suppression totale ou partielle du salaire.
 
-Lorsqu'il estime que des faits peuvent donner lieu à une sanction, le
-Conseil de la magistrature ouvre une procédure disciplinaire et informe le
-Tribunal cantonal, respectivement le Bureau du ministère public.
-4
+<sup>3</sup> Durant la suspension, la personne concernée reste affiliée aux assurances et à l'institution de prévoyance.
 
-6
+<sup>4</sup> Si la suspension se révèle injustifiée, la personne concernée est réintégrée dans ses droits. Elle recouvre, notamment, le salaire dont elle a été privée. Ses prétentions en dommages-intérêts sont réservées.
 
-173.7
-Art. 21
-1
+###### Art. 30 Rapport annuel
 
-Moyens d'intervention
+<sup>1</sup> Le Conseil de la magistrature rend compte de son activité de surveillance disciplinaire dans son rapport annuel d'activité adressé au Grand Conseil, en veillant à ce que l'identité des personnes concernées ne soit pas connue du public.
 
-Le Conseil de la magistrature peut notamment:
+###### Art. 31 Exécution
 
-a)
-b)
-c)
+<sup>1</sup> Le Conseil de la magistrature informe le Tribunal cantonal, respectivement le Bureau du ministère public, de l'issue de la procédure disciplinaire et pourvoit à l'exécution des sanctions disciplinaires en force.
 
-d)
+# 6 Voie de recours contre les décisions disciplinaires
 
-ordonner une enquête pour élucider des faits;
-procéder à l'inspection d'un tribunal ou d'un office du ministère public
-s'il l'estime nécessaire;
-émettre des directives de portée générale, donner des instructions et
-prendre toute autre mesure nécessaire pour améliorer l'organisation et
-le fonctionnement des autorités judiciaires et du ministère public, ou
-encore pour faciliter l'exercice de la surveillance administrative;
-faire des propositions au Grand Conseil pour améliorer le fonctionnement de la Justice.
+###### Art. 32 Principe
 
-Art. 22
+<sup>1</sup> Sont sujettes à recours auprès de la commission de recours:
 
-Rapport annuel
+- a) les décisions de procédure de l'enquêteur;
+- b) les décisions du Conseil de la magistrature;
+- c) la révocation disciplinaire prononcée par le Grand Conseil.
 
-Le Conseil de la magistrature rend compte de son activité de surveillance
-administrative dans son rapport annuel d'activité adressé au Grand Conseil.
-1
+###### Art. 33 Commission de recours
 
-Lorsque le rapport annuel d'activité renseigne sur le résultat d'une enquête,
-les autorités et/ou les personnes concernées peuvent prendre position et demander que leurs déterminations soient consignées.
-2
+<sup>1</sup> La commission de recours comprend 3 membres et 2 suppléants proposés et élus pour 4 ans par le Grand Conseil et assermentés par celui-ci.
 
-5 Surveillance disciplinaire
-Art. 23
+<sup>2</sup> Ne peuvent être élus:
 
-Principe
+- a) \* les juges, les juges assesseurs et les procureurs en fonction dans le canton;
+- b) les employés des tribunaux et du ministère public en fonction dans le canton;
+- c) les membres en fonction du Conseil d'Etat et du Grand Conseil du canton du Valais.
 
-Le juge, le juge assesseur ou le procureur est passible de sanctions disciplinaires lorsqu'il enfreint, intentionnellement ou par négligence, ses devoirs
-de fonction. *
-1
+<sup>3</sup> Les membres et les suppléants doivent être titulaires du brevet d'avocat. Les titulaires d'une licence, master ou doctorat en droit, ou d'un titre universitaire équivalent, sont éligibles à condition de justifier d'une formation pratique suffisante.
 
-Art. 24
+<sup>4</sup> La commission de recours arrête dans un règlement son organisation et son fonctionnement.
 
-Procédure
+###### Art. 34 Greffe
 
-Une sanction disciplinaire ne peut être prononcée qu'après enquête. La
-personne concernée est informée de l'ouverture de la procédure.
-1
+<sup>1</sup> Le président de la commission de recours peut désigner un greffier pour le traitement d'une cause déterminée.
 
-L'enquête est conduite par le président du Conseil de la magistrature ou
-par le membre désigné par le Conseil de la magistrature, le secret de fonction ne pouvant lui être opposé. *
-2
+###### Art. 35 Rémunération
 
-La personne concernée est entendue. Au terme de l'enquête, elle peut déposer un mémoire et demander un complément d'enquête.
-3
+<sup>1</sup> Les membres de la commission de recours et le greffier perçoivent les indemnités suivantes, en sus de l'indemnité de déplacement:
 
-7
+- a) 700 francs par jour;
+- b) 350 francs par demi-journée;
+- c) 80 francs par heure, jusqu'à concurrence de 3 heures.
 
-173.7
-L'enquêteur transmet ensuite son rapport final au Conseil de la magistrature.
-4
+###### Art. 36 Procédure
 
-5
+<sup>1</sup> Est applicable la procédure du recours de droit administratif auprès du Tribunal cantonal prévue par la LPJA.
 
-La LPJA s'applique pour le surplus.
+# 7 Rapports du Conseil de la magistrature avec le Grand Conseil, les autorités judiciaires et le ministère public
 
-Art. 25
+## 7.1 Rapports avec le Grand Conseil
 
-Prescription
+###### Art. 37 Budget - Compte
 
-La responsabilité disciplinaire est prescrite si aucune procédure disciplinaire n'est ouverte dans le délai d'une année après la découverte du man quement aux devoirs de fonction et dans tous les cas cinq ans après le dernier manquement aux dits devoirs.
-1
+<sup>1</sup> Le Conseil de la magistrature soumet au Grand Conseil son projet de budget par l'intermédiaire du Conseil d'Etat.
 
-La prescription est suspendue pendant la durée des procédures de recours
-concernant la procédure disciplinaire.
-2
+<sup>2</sup> En cas de divergences entre le Conseil d'Etat et le Conseil de la magistrature, ce dernier, par son président, peut saisir directement le Grand Conseil. Le président du Conseil de la magistrature peut être autorisé à participer, avec voix consultative, aux séances du Grand Conseil.
 
-Art. 26
-1
+<sup>3</sup> Le compte est soumis au contrôle de l'Inspection cantonale des finances dans la mesure que requiert la haute surveillance exercée par le Grand Conseil.
 
-Sanctions disciplinaires
+###### Art. 38 Rapport annuel d'activité et rapports complémentaires
 
-Les sanctions disciplinaires suivantes peuvent être prononcées:
+<sup>1</sup> Le Conseil de la magistrature soumet au Grand Conseil son rapport annuel d'activité pour la session de juin.
 
-a)
-b)
-c)
-d)
+<sup>2</sup> Il lui adresse, en outre, un rapport chaque fois que la situation l'exige.
 
-le blâme écrit;
-la diminution du traitement mensuel jusqu'à concurrence du tiers, pour
-une durée maximale d'une année;
-le transfert dans une autre fonction ou à un poste, équivalent ou inférieur avec traitement correspondant à la nouvelle situation;
-la révocation disciplinaire
+<sup>3</sup> La commission de justice examine les rapports du Conseil de la magistrature adressés au Grand Conseil. Le président du Conseil de la magistrature présente son rapport et répond aux questions qui lui sont posées.
 
-La sanction disciplinaire est fixée selon la gravité des faits et la conduite
-antérieure du juge, du juge assesseur ou du procureur. *
-2
+###### Art. 39 Droit à l'information de la commission de justice
 
-Si la faute commise est légère, il peut être renoncé à toute sanction disciplinaire.
-4
+<sup>1</sup> Les dispositions de la LOCRP traitant du droit à l'information dans les relations entre les commissions parlementaires et le Conseil d'Etat s'appliquent par analogie dans les rapports entre la commission de justice et le Conseil de la magistrature.
 
-En cas de démission présentée par le juge, le juge assesseur ou le procureur concerné, l'autorité compétente peut renoncer à une sanction disciplinaire et accepter la démission, si cette solution s'avère la plus adéquate au
-vu de l'ensemble des circonstances et des divers intérêts en présence. *
-5
+###### Art. 40 Haute surveillance sur le Conseil de la magistrature
 
-Art. 27
+<sup>1</sup> Les dispositions de la LOCRP et du règlement du Grand Conseil traitant de la haute surveillance sur les autorités judiciaires s'appliquent par analogie à la haute surveillance exercée par le Grand Conseil sur le Conseil de la magistrature.
 
-Compétences du Grand Conseil
+###### Art. 41 Relations avec une commission d'enquête parlementaire
 
-Lorsque le Conseil de la magistrature estime, au terme de son enquête,
-que les faits peuvent justifier la révocation disciplinaire d'un juge, d'un juge
-assesseur ou d'un procureur élu par le Grand Conseil, il transmet le dossier
-au Grand Conseil qui le remet à la commission de justice pour préavis. *
-1
+<sup>1</sup> Si le Grand Conseil institue une commission d'enquête en raison de faits graves survenus dans l'administration de la Justice, le président du Conseil de la magistrature peut participer, avec voix consultative, aux délibérations de la commission.
 
-8
+###### Art. 42 Echanges de vues
 
-173.7
-La commission de justice examine le dossier, entend la personne concernée et fait une proposition au plenum.
-2
+<sup>1</sup> Le Conseil de la magistrature peut organiser régulièrement des échanges de vues avec la commission de justice sur des questions d'actualité concernant les autorités judiciaires.
 
-3
+## 7.2 Rapports avec les autorités judiciaires et le ministère public
 
-Les débats ont lieu à huis clos et le vote à bulletins secrets.
+###### Art. 43 Principe
 
-Le Grand Conseil peut prononcer la révocation disciplinaire ou renoncer à
-toute sanction si une démission est présentée. A défaut, il renvoie le dossier
-au Conseil de la magistrature comme objet de sa compétence.
-4
+<sup>1</sup> Les rapports du Conseil de la magistrature avec les autorités judiciaires et le ministère public sont principalement arrêtés par les dispositions de la présente loi traitant de la surveillance administrative, de la surveillance disciplinaire et de la collaboration aux élections judiciaires.
 
-Art. 28
-1
+###### Art. 44 Rapports d'activité
 
-Compétences du Conseil de la magistrature
+<sup>1</sup> Sont transmis au Conseil de la magistrature, dès leur adoption, les rapports annuels d'activité des autorités judiciaires et du ministère public.
 
-Le Conseil de la magistrature est compétent:
+<sup>2</sup> Demeurent réservées les dispositions légales prescrivant au Tribunal cantonal et au procureur général d'adresser ces rapports au Grand Conseil par l'intermédiaire du Conseil d'Etat.
 
-a)
-b)
+###### Art. 45 Audition préalable
 
-pour prononcer les sanctions disciplinaires ne relevant pas du Grand
-Conseil;
-pour renoncer à toute sanction disciplinaire au sens de l'article 26 alinéa 3 ou 26 alinéa 4.
+<sup>1</sup> Avant d'émettre des directives de portée générale sur l'organisation et le fonctionnement des autorités judiciaires et du ministère public (art. 21 let. c) ou de faire des propositions au Grand Conseil pour améliorer le fonctionnement de la Justice (art. 21 let. d), le Conseil de la magistrature entend le Tribunal cantonal, la Conférence des autorités judiciaires de première instance ou le ministère public.
 
-Art. 29
+# 8 Collaboration du Conseil de la magistrature aux élections judiciaires
 
-Suspension provisoire
+###### Art. 46 Principe
 
-Si les faits reprochés sont susceptibles d'entraîner une révocation disciplinaire, le Conseil de la magistrature peut suspendre la personne concernée à
-titre de mesure provisionnelle.
-1
+<sup>1</sup> Les juges cantonaux, les juges assesseurs et les procureurs membres du Bureau du Ministère public sont élus par le Grand Conseil sur proposition de la commission de justice après rapport du Conseil de la magistrature. Sont éligibles par le Grand Conseil toutes les candidatures déposées en bonne et due forme et en temps voulu auprès du Conseil de la magistrature. \*
 
-2
+###### Art. 47 Procédure
 
-Il peut, en outre, ordonner une suppression totale ou partielle du salaire.
+<sup>1</sup> En prévision d'une élection, le Conseil de la magistrature met au concours le poste vacant dans le Bulletin officiel et les principaux quotidiens. Il peut, en outre, procéder à la mise au concours par d'autres moyens.
 
-Durant la suspension, la personne concernée reste affiliée aux assurances
-et à l'institution de prévoyance.
-3
+<sup>2</sup> L'avis indique que les actes de candidature doivent être déposés dans un délai de 30 jours auprès du Conseil de la magistrature.
 
-Si la suspension se révèle injustifiée, la personne concernée est réintégrée
-dans ses droits. Elle recouvre, notamment, le salaire dont elle a été privée.
-Ses prétentions en dommages-intérêts sont réservées.
-4
+<sup>3</sup> Lors de l'examen des candidatures, le Conseil de la magistrature:
 
-Art. 30
+- a) vérifie que les conditions d'éligibilité arrêtées par la LOJ, ainsi que les exigences d'honorabilité et de solvabilité liées à la fonction sont réalisées;
+- b) vérifie l'incidence de chaque candidature sur les exigences de représentativité arrêtées par la LOJ;
+- c) évalue les candidatures;
+- d) auditionne les candidats qu'elle a retenus sur la base des dossiers, et
+- e) soumet son rapport à la commission de justice.
 
-Rapport annuel
+<sup>4</sup> La commission de justice soumet ses propositions au Grand Conseil.
 
-Le Conseil de la magistrature rend compte de son activité de surveillance
-disciplinaire dans son rapport annuel d'activité adressé au Grand Conseil,
-en veillant à ce que l'identité des personnes concernées ne soit pas connue
-du public.
-1
+RCV RO/AGS 2020-054
 
-Art. 31
+# Tableau des modifications par date de décision
 
-Exécution
+| Adoption | Entrée en vigueur | Elément | Modification | Source publication |
+|---|---|---|---|---|
+| 13.09.2019 | 01.09.2020 | Acte législatif | première version | RO/AGS 2020-054 |
+| 11.03.2022 | 01.01.2024 | Art. 23 al. 1 | modifié | RO/AGS 2022-102 |
+| 11.03.2022 | 01.01.2024 | Art. 26 al. 2 | modifié | RO/AGS 2022-102 |
+| 11.03.2022 | 01.01.2024 | Art. 26 al. 5 | modifié | RO/AGS 2022-102 |
+| 11.03.2022 | 01.01.2024 | Art. 27 al. 1 | modifié | RO/AGS 2022-102 |
+| 11.03.2022 | 01.01.2023 | Art. 33 al. 2, a) | modifié | RO/AGS 2022-102 |
+| 11.03.2022 | 01.01.2023 | Art. 46 al. 1 | modifié | RO/AGS 2022-102 |
+| 07.09.2023 | 01.01.2024 | Art. 3 al. 1, b) | modifié | RO/AGS 2023-130 |
+| 07.09.2023 | 01.01.2024 | Art. 5 al. 1, a) | modifié | RO/AGS 2023-130 |
+| 07.09.2023 | 01.01.2024 | Art. 24 al. 2 | modifié | RO/AGS 2023-130 |
+| 13.11.2025 | 01.03.2026 | Art. 11 | titre modifié | RO/AGS 2026-027 |
+| 13.11.2025 | 01.03.2026 | Art. 11 al. 2 | modifié | RO/AGS 2026-027 |
+| 13.11.2025 | 01.03.2026 | Art. 16 al. 1 | modifié | RO/AGS 2026-027 |
+| 13.11.2025 | 01.03.2026 | Art. 25 al. 1 | modifié | RO/AGS 2026-027 |
 
-Le Conseil de la magistrature informe le Tribunal cantonal, respectivement
-le Bureau du ministère public, de l'issue de la procédure disciplinaire et
-pourvoit à l'exécution des sanctions disciplinaires en force.
-1
+# Tableau des modifications par disposition
 
-9
+| Elément | Adoption | Entrée en vigueur | Modification | Source publication |
+|---|---|---|---|---|
+| Acte législatif | 13.09.2019 | 01.09.2020 | première version | RO/AGS 2020-054 |
+| Art. 3 al. 1, b) | 07.09.2023 | 01.01.2024 | modifié | RO/AGS 2023-130 |
+| Art. 5 al. 1, a) | 07.09.2023 | 01.01.2024 | modifié | RO/AGS 2023-130 |
+| Art. 11 | 13.11.2025 | 01.03.2026 | titre modifié | RO/AGS 2026-027 |
+| Art. 11 al. 2 | 13.11.2025 | 01.03.2026 | modifié | RO/AGS 2026-027 |
+| Art. 16 al. 1 | 13.11.2025 | 01.03.2026 | modifié | RO/AGS 2026-027 |
+| Art. 23 al. 1 | 11.03.2022 | 01.01.2024 | modifié | RO/AGS 2022-102 |
+| Art. 24 al. 2 | 07.09.2023 | 01.01.2024 | modifié | RO/AGS 2023-130 |
+| Art. 25 al. 1 | 13.11.2025 | 01.03.2026 | modifié | RO/AGS 2026-027 |
+| Art. 26 al. 2 | 11.03.2022 | 01.01.2024 | modifié | RO/AGS 2022-102 |
+| Art. 26 al. 5 | 11.03.2022 | 01.01.2024 | modifié | RO/AGS 2022-102 |
+| Art. 27 al. 1 | 11.03.2022 | 01.01.2024 | modifié | RO/AGS 2022-102 |
+| Art. 33 al. 2, a) | 11.03.2022 | 01.01.2023 | modifié | RO/AGS 2022-102 |
+| Art. 46 al. 1 | 11.03.2022 | 01.01.2023 | modifié | RO/AGS 2022-102 |
 
-173.7
-6 Voie de recours contre les décisions disciplinaires
-Art. 32
-1
-
-Principe
-
-Sont sujettes à recours auprès de la commission de recours:
-
-a)
-b)
-c)
-
-les décisions de procédure de l'enquêteur;
-les décisions du Conseil de la magistrature;
-la révocation disciplinaire prononcée par le Grand Conseil.
-
-Art. 33
-
-Commission de recours
-
-La commission de recours comprend 3 membres et 2 suppléants proposés
-et élus pour 4 ans par le Grand Conseil et assermentés par celui-ci.
-1
-
-2
-
-Ne peuvent être élus:
-
-a) * les juges, les juges assesseurs et les procureurs en fonction dans le
-canton;
-b)
-les employés des tribunaux et du ministère public en fonction dans le
-canton;
-c)
-les membres en fonction du Conseil d'Etat et du Grand Conseil du
-canton du Valais.
-Les membres et les suppléants doivent être titulaires du brevet d'avocat.
-Les titulaires d'une licence, master ou doctorat en droit, ou d'un titre universitaire équivalent, sont éligibles à condition de justifier d'une formation pratique suffisante.
-3
-
-La commission de recours arrête dans un règlement son organisation et
-son fonctionnement.
-4
-
-Art. 34
-
-Greffe
-
-Le président de la commission de recours peut désigner un greffier pour le
-traitement d'une cause déterminée.
-1
-
-Art. 35
-
-Rémunération
-
-Les membres de la commission de recours et le greffier perçoivent les indemnités suivantes, en sus de l'indemnité de déplacement:
-1
-
-a)
-b)
-10
-
-700 francs par jour;
-350 francs par demi-journée;
-
-173.7
-c)
-
-80 francs par heure, jusqu'à concurrence de 3 heures.
-
-Art. 36
-
-Procédure
-
-Est applicable la procédure du recours de droit administratif auprès du Tribunal cantonal prévue par la LPJA.
-1
-
-7 Rapports du Conseil de la magistrature avec le Grand Conseil,
-les autorités judiciaires et le ministère public
-7.1 Rapports avec le Grand Conseil
-Art. 37
-
-Budget - Compte
-
-Le Conseil de la magistrature soumet au Grand Conseil son projet de budget par l'intermédiaire du Conseil d'Etat.
-1
-
-En cas de divergences entre le Conseil d'Etat et le Conseil de la magistrature, ce dernier, par son président, peut saisir directement le Grand Conseil.
-Le président du Conseil de la magistrature peut être autorisé à participer,
-avec voix consultative, aux séances du Grand Conseil.
-2
-
-Le compte est soumis au contrôle de l'Inspection cantonale des finances
-dans la mesure que requiert la haute surveillance exercée par le Grand
-Conseil.
-3
-
-Art. 38
-
-Rapport annuel d'activité et rapports complémentaires
-
-Le Conseil de la magistrature soumet au Grand Conseil son rapport annuel
-d'activité pour la session de juin.
-1
-
-2
-
-Il lui adresse, en outre, un rapport chaque fois que la situation l'exige.
-
-La commission de justice examine les rapports du Conseil de la magistrature adressés au Grand Conseil. Le président du Conseil de la magistrature
-présente son rapport et répond aux questions qui lui sont posées.
-3
-
-11
-
-173.7
-Art. 39
-
-Droit à l'information de la commission de justice
-
-Les dispositions de la LOCRP traitant du droit à l'information dans les rela tions entre les commissions parlementaires et le Conseil d'Etat s'appliquent
-par analogie dans les rapports entre la commission de justice et le Conseil
-de la magistrature.
-1
-
-Art. 40
-
-Haute surveillance sur le Conseil de la magistrature
-
-Les dispositions de la LOCRP et du règlement du Grand Conseil traitant de
-la haute surveillance sur les autorités judiciaires s'appliquent par analogie à
-la haute surveillance exercée par le Grand Conseil sur le Conseil de la magistrature.
-1
-
-Art. 41
-
-Relations avec une commission d'enquête parlementaire
-
-Si le Grand Conseil institue une commission d'enquête en raison de faits
-graves survenus dans l'administration de la Justice, le président du Conseil
-de la magistrature peut participer, avec voix consultative, aux délibérations
-de la commission.
-1
-
-Art. 42
-
-Echanges de vues
-
-Le Conseil de la magistrature peut organiser régulièrement des échanges
-de vues avec la commission de justice sur des questions d'actualité concernant les autorités judiciaires.
-1
-
-7.2 Rapports avec les autorités judiciaires et le ministère public
-Art. 43
-
-Principe
-
-Les rapports du Conseil de la magistrature avec les autorités judiciaires et
-le ministère public sont principalement arrêtés par les dispositions de la présente loi traitant de la surveillance administrative, de la surveillance disciplinaire et de la collaboration aux élections judiciaires.
-1
-
-Art. 44
-
-Rapports d'activité
-
-Sont transmis au Conseil de la magistrature, dès leur adoption, les rapports annuels d'activité des autorités judiciaires et du ministère public.
-1
-
-12
-
-173.7
-Demeurent réservées les dispositions légales prescrivant au Tribunal cantonal et au procureur général d'adresser ces rapports au Grand Conseil par
-l'intermédiaire du Conseil d'Etat.
-2
-
-Art. 45
-
-Audition préalable
-
-Avant d'émettre des directives de portée générale sur l'organisation et le
-fonctionnement des autorités judiciaires et du ministère public (art. 21 let. c)
-ou de faire des propositions au Grand Conseil pour améliorer le fonctionnement de la Justice (art. 21 let. d), le Conseil de la magistrature entend le Tribunal cantonal, la Conférence des autorités judiciaires de première instance
-ou le ministère public.
-1
-
-8 Collaboration du Conseil de la magistrature aux élections
-judiciaires
-Art. 46
-
-Principe
-
-Les juges cantonaux, les juges assesseurs et les procureurs membres du
-Bureau du Ministère public sont élus par le Grand Conseil sur proposition de
-la commission de justice après rapport du Conseil de la magistrature. Sont
-éligibles par le Grand Conseil toutes les candidatures déposées en bonne et
-due forme et en temps voulu auprès du Conseil de la magistrature. *
-1
-
-Art. 47
-
-Procédure
-
-En prévision d'une élection, le Conseil de la magistrature met au concours
-le poste vacant dans le Bulletin officiel et les principaux quotidiens. Il peut,
-en outre, procéder à la mise au concours par d'autres moyens.
-1
-
-L'avis indique que les actes de candidature doivent être déposés dans un
-délai de 30 jours auprès du Conseil de la magistrature.
-2
-
-3
-
-Lors de l'examen des candidatures, le Conseil de la magistrature:
-
-a)
-
-b)
-c)
-d)
-
-vérifie que les conditions d'éligibilité arrêtées par la LOJ, ainsi que les
-exigences d'honorabilité et de solvabilité liées à la fonction sont réalisées;
-vérifie l'incidence de chaque candidature sur les exigences de représentativité arrêtées par la LOJ;
-évalue les candidatures;
-auditionne les candidats qu'elle a retenus sur la base des dossiers, et
-13
-
-173.7
-e)
-4
-
-14
-
-soumet son rapport à la commission de justice.
-
-La commission de justice soumet ses propositions au Grand Conseil.
-
-173.7
-
-Tableau des modifications par date de décision
-Adoption
-13.09.2019
-11.03.2022
-11.03.2022
-11.03.2022
-11.03.2022
-11.03.2022
-11.03.2022
-07.09.2023
-07.09.2023
-07.09.2023
-
-Entrée en vigueur
-01.09.2020
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2023
-01.01.2023
-01.01.2024
-01.01.2024
-01.01.2024
-
-Elément
-Acte législatif
-Art. 23 al. 1
-Art. 26 al. 2
-Art. 26 al. 5
-Art. 27 al. 1
-Art. 33 al. 2, a)
-Art. 46 al. 1
-Art. 3 al. 1, b)
-Art. 5 al. 1, a)
-Art. 24 al. 2
-
-Modification
-première version
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-
-Source publication
-RO/AGS 2020-054
-RO/AGS 2022-102
-RO/AGS 2022-102
-RO/AGS 2022-102
-RO/AGS 2022-102
-RO/AGS 2022-102
-RO/AGS 2022-102
-RO/AGS 2023-130
-RO/AGS 2023-130
-RO/AGS 2023-130
-
-15
-
-173.7
-
-Tableau des modifications par disposition
-Elément
-Acte législatif
-Art. 3 al. 1, b)
-Art. 5 al. 1, a)
-Art. 23 al. 1
-Art. 24 al. 2
-Art. 26 al. 2
-Art. 26 al. 5
-Art. 27 al. 1
-Art. 33 al. 2, a)
-Art. 46 al. 1
-
-16
-
-Adoption
-13.09.2019
-07.09.2023
-07.09.2023
-11.03.2022
-07.09.2023
-11.03.2022
-11.03.2022
-11.03.2022
-11.03.2022
-11.03.2022
-
-Entrée en vigueur
-01.09.2020
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2023
-01.01.2023
-
-Modification
-première version
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-modifié
-
-Source publication
-RO/AGS 2020-054
-RO/AGS 2023-130
-RO/AGS 2023-130
-RO/AGS 2022-102
-RO/AGS 2023-130
-RO/AGS 2022-102
-RO/AGS 2022-102
-RO/AGS 2022-102
-RO/AGS 2022-102
-RO/AGS 2022-102
+[^1]: Dans la présente loi, toute désignation de personne, de statut ou de fonction vise indifféremment l'homme ou la femme.
