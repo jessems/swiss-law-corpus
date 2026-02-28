@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/166"
 title: "Ordinanza del 9 marzo 2007 sui servizi di telecomunicazione (OST)"
 short: "OST"
 lang: "it"
-version: "2025-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/166/20250601/it/xml/fedlex-data-admin-ch-eli-cc-2007-166-20250601-it-xml-1.xml"
+version: "2026-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/166/20260301/it/xml/fedlex-data-admin-ch-eli-cc-2007-166-20260301-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sui servizi di telecomunicazione
 
 (OST)
 
-del 9 marzo 2007 (Stato 1° giugno 2025)
+del 9 marzo 2007 (Stato 1° marzo 2026)
 
 Il Consiglio federale svizzero,
 
@@ -1322,7 +1322,7 @@ I fornitori di servizi di telecomunicazione possono essere chiamati a mettere a 
 
 ## Sezione 2: Limitazione del traffico delle telecomunicazioni
 
-###### Art. 94[^150] Provvedimenti
+###### Art. 94[^150] Provvedimenti nel settore della comunicazione a garanzia della sicurezza[^151]
 
 <sup>1</sup> Purché la tecnica impiegata lo consenta, il DATEC può ordinare che, in situazioni straordinarie, si effettuino restrizioni al traffico civile delle telecomunicazioni a favore degli organi di cui all’articolo 47 capoverso 1 LTC.
 
@@ -1330,13 +1330,52 @@ I fornitori di servizi di telecomunicazione possono essere chiamati a mettere a 
 
 <sup>3</sup> I fornitori di servizi di telecomunicazione possono effettuare restrizioni al traffico civile delle telecomunicazioni a favore degli organi di cui all’articolo 47 capoverso 1 LTC per 36 ore al massimo, se constatano un sovraccarico della propria rete. Ne informano senza indugio l’UFCOM.
 
-###### Art. 95[^151] Provvedimenti preparatori
+###### Art. 94a[^152] Provvedimenti a favore del traffico di radiocomunicazione mobile in caso di interruzione di corrente
+
+<sup>1</sup> In caso di interruzione di corrente i concessionari di radiocomunicazione mobile possono effettuare restrizioni al traffico di radiocomunicazione mobile solo nella misura necessaria.
+
+<sup>2</sup> Se una restrizione si rivela necessaria, devono in via prioritaria limitare l’accesso a Internet ai servizi che utilizzano grandi quantità di dati e sono principalmente destinati all’intrattenimento.
+
+<sup>3</sup> Devono informare delle restrizioni gli utenti e l’UFCOM.
+
+<sup>4</sup>
+
+Non possono essere soggetti a restrizioni:
+
+- a. i servizi di chiamata d’emergenza;
+- b. il servizio telefonico pubblico;
+- c. i servizi per audiolesi (art. 15 cpv. 1 lett. e);
+- d. le prestazioni secondo l’articolo 90;
+- e. i programmi radiofonici.
+
+<sup>5</sup>
+
+Non possono essere soggette a restrizioni neppure le seguenti prestazioni di terzi fornite via Internet, a condizione che sia tecnicamente possibile escluderle dalla restrizione:
+
+- a. comunicazioni e messaggi ufficiali;
+- b. applicazioni di telemedicina;
+- c. applicazioni che servono alla sicurezza pubblica.
+
+<sup>6</sup> I fornitori delle prestazioni di cui al capoverso 5 devono informare i concessionari di radiocomunicazione mobile in merito alle prestazioni che non possono essere soggette a restrizioni.
+
+###### Art. 94b[^153] Punto di contatto
+
+<sup>1</sup>
+
+I concessionari di radiocomunicazione mobile devono gestire un punto di contatto per le seguenti segnalazioni:
+
+- a. informazioni secondo l’articolo 94*a* capoverso 6;
+- b. segnalazioni di prestazioni che sono state ingiustamente oggetto di restrizione.
+
+<sup>2</sup> Devono pubblicarne i dati di contatto.
+
+###### Art. 95[^154] Provvedimenti preparatori
 
 <sup>1</sup> In collaborazione con i fornitori di servizi di telecomunicazione, la Commissione federale per la telematica in ambito di salvataggio e sicurezza prende i provvedimenti di cui all’articolo 94 capoversi 1 e 2.
 
 <sup>2</sup> Nella misura in cui le restrizioni di cui all’articolo 94 non comportino vantaggi commerciali per i fornitori, la Confederazione assume i costi dei provvedimenti preparatori.
 
-## Sezione 3:[^152] Segnalazione di interferenze
+## Sezione 3:[^155] Segnalazione di interferenze
 
 ###### Art. 96
 
@@ -1344,7 +1383,7 @@ I fornitori di servizi di telecomunicazione possono essere chiamati a mettere a 
 
 <sup>2</sup> La Centrale nazionale d’allarme informa l’UFCOM in merito alle interferenze segnalate.
 
-## Sezione 4:[^153] Manipolazione illecita di impianti di telecomunicazione
+## Sezione 4:[^156] Manipolazione illecita di impianti di telecomunicazione
 
 ###### Art. 96a Misure di sicurezza
 
@@ -1363,11 +1402,11 @@ Se mettono a disposizione dei loro clienti impianti di telecomunicazione, essi d
 
 I fornitori di servizi di accesso a Internet gestiscono un servizio che riceve le segnalazioni di manipolazioni illecite di impianti di telecomunicazione commesse con trasmissioni di telecomunicazione. Essi avviano le misure difensive appropriate entro un periodo di tempo adeguato.
 
-###### Art. 96c[^154] Esecuzione
+###### Art. 96c[^157] Esecuzione
 
 L’UFCOM esegue le disposizioni della presente sezione in collaborazione con l’Ufficio federale della cibersicurezza.
 
-## Sezione 5:[^155] Sicurezza delle reti e dei servizi dei concessionari di radiocomunicazione mobile
+## Sezione 5:[^158] Sicurezza delle reti e dei servizi dei concessionari di radiocomunicazione mobile
 
 ###### Art. 96d Applicazione
 
@@ -1391,6 +1430,28 @@ Gli articoli 96*e*‒96*g* si applicano alle reti mobili conformi alle specifich
 
 <sup>2</sup> In caso di sospetto fondato di violazione del diritto e se necessario per accertare i fatti, l’UFCOM può esigere che i concessionari di radiocomunicazione mobile si sottopongano a proprie spese a un audit da parte di un organismo qualificato o facciano verificare i loro impianti di telecomunicazione.
 
+## Sezione 6:[^159] Disponibilità delle reti e dei servizi dei concessionari di radiocomunicazione mobile in caso di problemi di approvvigionamento elettrico
+
+###### Art. 96h Obbligo di preparazione e portata della garanzia
+
+<sup>1</sup> I concessionari di radiocomunicazione mobile devono adottare i provvedimenti necessari per garantire che, in caso di interruzioni di corrente della durata massima di quattro ore, seguite da una fase di ripristino della corrente di durata almeno doppia rispetto all’interruzione, possano garantire i servizi di telecomunicazione di cui all’articolo 94*a* capoversi 4 e 5 e il servizio di accesso a Internet.
+
+<sup>2</sup> Devono garantire che, in caso di interruzione di corrente secondo il capoverso 1, in ogni Comune almeno il 99 per cento dei loro clienti abbia accesso ai servizi di telecomunicazione mobile all’indirizzo contrattuale.
+
+<sup>3</sup> Se in situazione normale la copertura è inferiore al 99 per cento, devono garantire almeno questo valore.
+
+<sup>4</sup> In caso di altri problemi di approvvigionamento elettrico, i servizi di telecomunicazione devono essere garantiti per quanto possibile.
+
+###### Art. 96i Test
+
+<sup>1</sup> I concessionari di radiocomunicazione mobile devono effettuare test periodici.
+
+<sup>2</sup> Devono riferire annualmente all’UFCOM sull’esecuzione e sui risultati dei test.
+
+###### Art. 96j Audit
+
+Se vi è il sospetto fondato che un concessionario di radiocomunicazione mobile non adempia agli obblighi di cui all’articolo 96*h*, l’UFCOM può far eseguire un audit a spese del concessionario in questione.
+
 # Capitolo 11: Statistica ufficiale sulle telecomunicazioni
 
 ###### Art. 97 Competenze dell’UFCOM
@@ -1399,7 +1460,7 @@ Gli articoli 96*e*‒96*g* si applicano alle reti mobili conformi alle specifich
 
 <sup>2</sup> Garantisce la raccolta e il trattamento dei dati, nonché tutti i lavori statistici nell’ambito del capoverso 1.
 
-<sup>3</sup> Collabora e coordina questi lavori con l’Ufficio federale di statistica conformemente all’ordinanza del 30 aprile 2025[^156] sulla statistica federale.[^157]
+<sup>3</sup> Collabora e coordina questi lavori con l’Ufficio federale di statistica conformemente all’ordinanza del 30 aprile 2025[^160] sulla statistica federale.[^161]
 
 ###### Art. 98 Dati raccolti dall’UFCOM
 
@@ -1462,9 +1523,9 @@ Le persone incaricate dei lavori statistici sono tenute a mantenere il segreto s
 
 ###### Art. 104
 
-<sup>1</sup> I fornitori di servizi internazionali di telecomunicazione o i fornitori i cui servizi potrebbero provocare interferenze dannose sono considerati «gestioni riconosciute» secondo l’articolo 19 della Convenzione del 22 dicembre 1992[^158] dell’Unione internazionale delle telecomunicazioni (Convenzione dell’UIT).
+<sup>1</sup> I fornitori di servizi internazionali di telecomunicazione o i fornitori i cui servizi potrebbero provocare interferenze dannose sono considerati «gestioni riconosciute» secondo l’articolo 19 della Convenzione del 22 dicembre 1992[^162] dell’Unione internazionale delle telecomunicazioni (Convenzione dell’UIT).
 
-<sup>2</sup> Il segretario dell’Unione internazionale delle telecomunicazioni (UIT) può riconoscere la qualità di «membro dei Settori» ai sensi dell’articolo 19 della Convenzione dell’UIT agli altri fornitori di servizi di telecomunicazione nonché a organizzazioni o enti che hanno la loro sede o la loro attività commerciale in Svizzera, se questi garantiscono di rispettare le esigenze dell’UIT.[^159]
+<sup>2</sup> Il segretario dell’Unione internazionale delle telecomunicazioni (UIT) può riconoscere la qualità di «membro dei Settori» ai sensi dell’articolo 19 della Convenzione dell’UIT agli altri fornitori di servizi di telecomunicazione nonché a organizzazioni o enti che hanno la loro sede o la loro attività commerciale in Svizzera, se questi garantiscono di rispettare le esigenze dell’UIT.[^163]
 
 # Capitolo 13: Disposizioni finali
 
@@ -1480,29 +1541,40 @@ Le persone incaricate dei lavori statistici sono tenute a mantenere il segreto s
 
 ###### Art. 106 Diritto previgente: abrogazione
 
-L’ordinanza del 31 ottobre 2001[^160] sui servizi di telecomunicazione è abrogata.
+L’ordinanza del 31 ottobre 2001[^164] sui servizi di telecomunicazione è abrogata.
 
-###### Art. 106a[^161] Abrogazione di un altro atto normativo
+###### Art. 106a[^165] Abrogazione di un altro atto normativo
 
-L’ordinanza del DATEC del 15 dicembre 1997[^162] sui collegamenti di telecomunicazione al di fuori dei centri abitati è abrogata.
+L’ordinanza del DATEC del 15 dicembre 1997[^166] sui collegamenti di telecomunicazione al di fuori dei centri abitati è abrogata.
 
 ###### Art. 107 Modifica del diritto vigente
 
-...[^163]
+...[^167]
 
 ## Sezione 3: Disposizioni transitorie
 
-###### Art. 108[^164]
+###### Art. 108[^168]
 
-###### Art. 108a[^165]
+###### Art. 108a[^169]
 
-###### Art. 108b[^166] Disposizione transitoria relativa alla modifica del 18 novembre 2020
+###### Art. 108b[^170] Disposizione transitoria relativa alla modifica del 18 novembre 2020
 
 I fornitori di servizi a valore aggiunto che, all’entrata in vigore della presente ordinanza, non hanno né sede né stabile organizzazione in Svizzera devono indicare entro sei mesi una sede o una stabile organizzazione in Svizzera.
 
-###### Art. 108c[^167] Disposizione transitoria relativa alla modifica del 16 novembre 2022
+###### Art. 108c[^171] Disposizione transitoria relativa alla modifica del 16 novembre 2022
 
 L’articolo 96*a* capoversi 2 e 3 va attuato al più tardi entro il 1° gennaio 2024.
+
+###### Art. 108d[^172] Disposizioni transitorie relative alla modifica del 14 gennaio 2026
+
+<sup>1</sup> I concessionari di radiocomunicazione mobile devono attuare i provvedimenti di cui all’articolo 96*h* riguardanti i servizi di chiamata di emergenza entro il 31 gennaio 2031 e i provvedimenti riguardanti gli altri servizi entro il 31 gennaio 2034.
+
+<sup>2</sup>
+
+Devono presentare all’UFCOM:
+
+- a. un piano sull’attuazione dei provvedimenti secondo gli articoli 94*a*, 96*h* e 96*i* entro il 31 gennaio 2027;
+- b. un rapporto intermedio ogni anno, la prima volta il 31 gennaio 2028 e l’ultima volta il 31 gennaio 2034.
 
 ## Sezione 4: Entrata in vigore
 
@@ -1664,20 +1736,25 @@ L’articolo 96*a* capoversi 2 e 3 va attuato al più tardi entro il 1° gennaio
 [^148]: Nuovo testo giusta la cifra I dell’O del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6183).
 [^149]: Nuovo testo giusta la cifra I dell’O del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6183).
 [^150]: Nuovo testo giusta la cifra I dell’O del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6183).
-[^151]: Nuovo testo giusta la cifra I dell’O del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6183).
-[^152]: Nuovo testo giusta la cifra I dell’O del 16 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 726).
-[^153]: Introdotta dalla cifra I dell’O del 16 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 726).
-[^154]: Nuovo testo giusta la cifra II n. 12 dell’O del 22 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 746).
-[^155]: Introdotta dalla cifra I dell’O del 16 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 726).
-[^156]: RS 431.011
-[^157]: Nuovo testo giusta l’all. 3 n. 13 dell’O del 30 apr. 2025 sulla statistica federale, in vigore dal 1° giu. 2025 (RU 2025 318).
-[^158]: RS 0.784.02
-[^159]: Nuovo testo giusta la cifra I dell’O del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6183).
-[^160]: [RU 2001 2759, 3170; 2002 158, 271; 2003 544, 4767; 2005 669, 3555; 2006 3939]
-[^161]: Introdotto dalla cifra I dell’O del 2 dic. 2016, in vigore dal 1° gen. 2018 (RU 2017 13).
-[^162]: [RU 1998 483, 2006 4393, 2009 477, 2013 4077]
-[^163]: Le mod. possono essere consultate alla RU 2007 945.
-[^164]: Abrogato dalla cifra I dell’O del 18 nov. 2020, con effetto dal 1° gen. 2021 (RU 2020 6183).
-[^165]: Introdotto dalla cifra I dell’O del 2 dic. 2016 (RU 2017 13). Abrogato dalla cifra I dell’O del 16 dic. 2022, con effetto dal 1° gen. 2024 (RU 2022 849).
-[^166]: Introdotto dalla cifra I dell’O del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6183).
-[^167]: Introdotto dalla cifra I dell’O del 16 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 726).
+[^151]: Nuovo testo giusta la cifra I dell’O del 14 gen. 2026, in vigore dal 1° mar. 2026 (RU 2026 42).
+[^152]: Introdotto dalla cifra I dell’O del 14 gen. 2026, in vigore dal 1° mar. 2026 (RU 2026 42).
+[^153]: Introdotto dalla cifra I dell’O del 14 gen. 2026, in vigore dal 1° mar. 2026 (RU 2026 42).
+[^154]: Nuovo testo giusta la cifra I dell’O del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6183).
+[^155]: Nuovo testo giusta la cifra I dell’O del 16 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 726).
+[^156]: Introdotta dalla cifra I dell’O del 16 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 726).
+[^157]: Nuovo testo giusta la cifra II n. 12 dell’O del 22 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 746).
+[^158]: Introdotta dalla cifra I dell’O del 16 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 726).
+[^159]: Introdotta dalla cifra I dell’O del 14 gen. 2026, in vigore dal 1° mar. 2026 (RU 2026 42).
+[^160]: RS 431.011
+[^161]: Nuovo testo giusta l’all. 3 n. 13 dell’O del 30 apr. 2025 sulla statistica federale, in vigore dal 1° giu. 2025 (RU 2025 318).
+[^162]: RS 0.784.02
+[^163]: Nuovo testo giusta la cifra I dell’O del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6183).
+[^164]: [RU 2001 2759, 3170; 2002 158, 271; 2003 544, 4767; 2005 669, 3555; 2006 3939]
+[^165]: Introdotto dalla cifra I dell’O del 2 dic. 2016, in vigore dal 1° gen. 2018 (RU 2017 13).
+[^166]: [RU 1998 483, 2006 4393, 2009 477, 2013 4077]
+[^167]: Le mod. possono essere consultate alla RU 2007 945.
+[^168]: Abrogato dalla cifra I dell’O del 18 nov. 2020, con effetto dal 1° gen. 2021 (RU 2020 6183).
+[^169]: Introdotto dalla cifra I dell’O del 2 dic. 2016 (RU 2017 13). Abrogato dalla cifra I dell’O del 16 dic. 2022, con effetto dal 1° gen. 2024 (RU 2022 849).
+[^170]: Introdotto dalla cifra I dell’O del 18 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6183).
+[^171]: Introdotto dalla cifra I dell’O del 16 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 726).
+[^172]: Introdotto dalla cifra I dell’O del 14 gen. 2026, in vigore dal 1° mar. 2026 (RU 2026 42).

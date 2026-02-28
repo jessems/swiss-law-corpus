@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/166"
 title: "Ordonnance du 9 mars 2007 sur les services de télécommunication (OST)"
 short: "OST"
 lang: "fr"
-version: "2025-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/166/20250601/fr/xml/fedlex-data-admin-ch-eli-cc-2007-166-20250601-fr-xml-1.xml"
+version: "2026-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/166/20260301/fr/xml/fedlex-data-admin-ch-eli-cc-2007-166-20260301-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur les services de télécommunication
 
 (OST)
 
-du 9 mars 2007 (État le 1<sup>er</sup> juin 2025)
+du 9 mars 2007 (État le 1<sup>er</sup> mars 2026)
 
 Le Conseil fédéral suisse,
 
@@ -1322,7 +1322,7 @@ Les fournisseurs de services de télécommunication peuvent être amenés à off
 
 ## Section 2 Restrictions des télécommunications
 
-###### Art. 94[^145] Mesures
+###### Art. 94[^145] Mesures dans le domaine de la communication de sécurité[^146]
 
 <sup>1</sup> Pour autant que la technique choisie le permette, le DETEC peut ordonner, dans des situations extraordinaires, que les télécommunications civiles soient limitées aux organismes visés à l’art. 47, al. 1, LTC.
 
@@ -1330,13 +1330,52 @@ Les fournisseurs de services de télécommunication peuvent être amenés à off
 
 <sup>3</sup> Les fournisseurs de services de télécommunication peuvent limiter les télécommunications civiles en faveur des organismes visés à l’art. 47, al. 1, LTC pour 36 heures au maximum lorsqu’ils constatent une surcharge de leur réseau. Ils en informent l’OFCOM immédiatement.
 
-###### Art. 95[^146] Mesures préparatoires
+###### Art. 94a[^147] Mesures destinées à la radiocommunication mobile en cas de pannes d’électricité
+
+<sup>1</sup> En cas de panne d’électricité, les concessionnaires de radiocommunication mobile ne peuvent restreindre les télécommunications mobiles que dans la mesure où cela est nécessaire.
+
+<sup>2</sup> Si une restriction se révèle nécessaire, ils doivent restreindre en priorité le service d’accès à Internet pour les services qui nécessitent de gros volumes de données et servent principalement au divertissement.
+
+<sup>3</sup> Ils doivent communiquer les restrictions aux utilisateurs et à l’OFCOM.
+
+<sup>4</sup>
+
+Ils ne peuvent pas restreindre:
+
+- a. les services d’appel d’urgence;
+- b. le service téléphonique public;
+- c. les services pour malentendants (art. 15, al. 1, let. e);
+- d. les prestations énoncées à l’art. 90;
+- e. les programmes de radio.
+
+<sup>5</sup>
+
+Ils ne peuvent pas non plus restreindre les services de tiers ci-après fournis par Internet, pour autant qu’ils puissent techniquement les exclure de la restriction:
+
+- a. les communications et messages des autorités;
+- b. les applications de télémédecine;
+- c. les applications destinées à assurer la sécurité publique.
+
+<sup>6</sup> Les fournisseurs de services visés à l’al. 5 doivent informer les concessionnaires de radiocommunication mobile sur les services qu’ils ne peuvent pas restreindre.
+
+###### Art. 94b[^148] Point de contact
+
+<sup>1</sup>
+
+Les concessionnaires de radiocommunication mobile doivent disposer d’un point de contact, chargé de recenser:
+
+- a. les informations visées à l’art. 94*a*, al. 6;
+- b. les annonces concernant des services restreints à tort.
+
+<sup>2</sup> Ils doivent publier les coordonnées de leur point de contact.
+
+###### Art. 95[^149] Mesures préparatoires
 
 <sup>1</sup> La Commission fédérale de la télématique dans le domaine du sauvetage et de la sécurité prépare les mesures prévues à l’art. 94, al. 1 et 2, en collaboration avec les fournisseurs de services de télécommunication.
 
 <sup>2</sup> La Confédération prend en charge les frais des mesures préparatoires pour autant que les limitations prévues à l’art. 94 n’apportent pas d’avantages commerciaux aux fournisseurs.
 
-## Section 3[^147] Signalement de perturbations
+## Section 3[^150] Signalement de perturbations
 
 ###### Art. 96
 
@@ -1344,7 +1383,7 @@ Les fournisseurs de services de télécommunication peuvent être amenés à off
 
 <sup>2</sup> La Centrale nationale d’alarme informe l’OFCOM des perturbations qui lui sont signalées.
 
-## Section 4[^148] Manipulation non autorisée d’installations de télécommunication
+## Section 4[^151] Manipulation non autorisée d’installations de télécommunication
 
 ###### Art. 96a Mesures de sécurité
 
@@ -1363,11 +1402,11 @@ Lorsqu’ils mettent à la disposition de leurs clients des installations de té
 
 Les fournisseurs d’accès à Internet exploitent un service qui recueille les signalements de manipulations non autorisées d’installations de télécommunication par des transmissions au moyen de techniques de télécommunication. Ils prennent les mesures défensives appropriées dans un délai raisonnable.
 
-###### Art. 96c[^149] Exécution
+###### Art. 96c[^152] Exécution
 
 L’OFCOM exécute les dispositions de la présente section en collaboration avec l’Office fédéral de la cybersécurité.
 
-## Section 5[^150] Sécurité des réseaux et des services des concessionnaires de radiocommunication mobile
+## Section 5[^153] Sécurité des réseaux et des services des concessionnaires de radiocommunication mobile
 
 ###### Art. 96d Application
 
@@ -1391,6 +1430,28 @@ Les art. 96*e* à 96*g* s’appliquent aux réseaux de radiocommunication mobile
 
 <sup>2</sup> S’il existe un soupçon fondé de violation du droit et que cela s’avère nécessaire pour constater les faits, l’OFCOM peut obliger les concessionnaires de radiocommunication mobile à se soumettre à leurs frais à un audit réalisé par un organisme qualifié ou à faire contrôler leurs installations de télécommunication.
 
+## Section 6[^154] Disponibilité des réseaux et services des concessionnaires de radiocommunication mobile en cas de perturbation de l’approvisionnement en électricité
+
+###### Art. 96h Obligation de préparation et étendue de la garantie
+
+<sup>1</sup> En cas de panne d’électricité ne dépassant pas 4 heures, suivie d’une phase d’alimentation au moins deux fois aussi longue que la panne, les concessionnaires de radiocommunication mobile doivent prendre les mesures nécessaires pour assurer les services de télécommunication visés à l’art. 94*a*, al. 4 et 5, ainsi que le service d’accès à Internet.
+
+<sup>2</sup> En cas de panne d’électricité visée à l’al. 1, ils doivent garantir que, dans chaque commune, au moins 99 % de leurs clients disposent d’un accès aux services de télécommunication mobile à l’adresse figurant sur leur contrat.
+
+<sup>3</sup> Si la couverture n’atteint pas 99 % en situation normale, ils doivent au moins garantir la couverture habituelle.
+
+<sup>4</sup> En cas d’autres perturbations de l’approvisionnement en électricité, les services de télécommunication doivent être assurés autant que possible.
+
+###### Art. 96i Tests
+
+<sup>1</sup> Les concessionnaires de radiocommunication mobile doivent effectuer des tests réguliers.
+
+<sup>2</sup> Ils doivent remettre chaque année à l’OFCOM un rapport sur la réalisation et les résultats des tests.
+
+###### Art. 96j Audit
+
+S’il existe un soupçon fondé qu’un concessionnaire de radiocommunication mobile ne remplit pas les obligations prévues à l’art. 96*h*, l’OFCOM peut faire réaliser un audit aux frais du concessionnaire.
+
 # Chapitre 11 Statistique officielle sur les télécommunications
 
 ###### Art. 97 Compétences de l’OFCOM
@@ -1399,7 +1460,7 @@ Les art. 96*e* à 96*g* s’appliquent aux réseaux de radiocommunication mobile
 
 <sup>2</sup> Il assure la collecte et le traitement des données, ainsi que l’ensemble des travaux statistiques dans le cadre de l’al. 1.
 
-<sup>3</sup> Il collabore et coordonne ses travaux statistiques avec l’Office fédéral de la statistique en application de l’ordonnance du 30 avril 2025 sur la statistique fédérale[^151].[^152]
+<sup>3</sup> Il collabore et coordonne ses travaux statistiques avec l’Office fédéral de la statistique en application de l’ordonnance du 30 avril 2025 sur la statistique fédérale[^155].[^156]
 
 ###### Art. 98 Données collectées par l’OFCOM
 
@@ -1462,9 +1523,9 @@ Les personnes chargées des travaux statistiques sont tenues de garder le secret
 
 ###### Art. 104
 
-<sup>1</sup> Les fournisseurs de services de télécommunication internationaux ou les fournisseurs dont les services sont susceptibles de causer des brouillages préjudiciables ont le statut «d’exploitation reconnue» au sens de l’art. 19 de la Convention de l’Union internationale des télécommunications du 22 décembre 1992[^153] (Convention de l’UIT).
+<sup>1</sup> Les fournisseurs de services de télécommunication internationaux ou les fournisseurs dont les services sont susceptibles de causer des brouillages préjudiciables ont le statut «d’exploitation reconnue» au sens de l’art. 19 de la Convention de l’Union internationale des télécommunications du 22 décembre 1992[^157] (Convention de l’UIT).
 
-<sup>2</sup> Le Secrétaire général de l’Union internationale des télécommunications (UIT) peut reconnaître comme membres des Secteurs au sens de l’art. 19 de la Convention de l’UIT tout autre fournisseur de services de télécommunication ainsi que toute autre organisation ou institution ayant son siège ou son activité commerciale en Suisse, s’ils garantissent qu’ils satisfont aux exigences de l’UIT.[^154]
+<sup>2</sup> Le Secrétaire général de l’Union internationale des télécommunications (UIT) peut reconnaître comme membres des Secteurs au sens de l’art. 19 de la Convention de l’UIT tout autre fournisseur de services de télécommunication ainsi que toute autre organisation ou institution ayant son siège ou son activité commerciale en Suisse, s’ils garantissent qu’ils satisfont aux exigences de l’UIT.[^158]
 
 # Chapitre 13 Dispositions finales
 
@@ -1480,29 +1541,40 @@ Les personnes chargées des travaux statistiques sont tenues de garder le secret
 
 ###### Art. 106 Abrogation du droit en vigueur
 
-L’ordonnance du 31 octobre 2001 sur les services de télécommunication[^155] est abrogée.
+L’ordonnance du 31 octobre 2001 sur les services de télécommunication[^159] est abrogée.
 
-###### Art. 106a[^156] Abrogation d’un autre acte
+###### Art. 106a[^160] Abrogation d’un autre acte
 
-L’ordonnance du DETEC du 15 décembre 1997 sur les raccordements de télécommunication situés hors des zones habitées[^157] est abrogée.
+L’ordonnance du DETEC du 15 décembre 1997 sur les raccordements de télécommunication situés hors des zones habitées[^161] est abrogée.
 
 ###### Art. 107 Modification du droit en vigueur
 
-…[^158]
+…[^162]
 
 ## Section 3 Dispositions transitoires
 
-###### Art. 108[^159]
+###### Art. 108[^163]
 
-###### Art. 108a[^160]
+###### Art. 108a[^164]
 
-###### Art. 108b[^161] Disposition transitoire relative à la modification du 18 novembre 2020
+###### Art. 108b[^165] Disposition transitoire relative à la modification du 18 novembre 2020
 
 Les fournisseurs de services à valeur ajoutée qui n’ont ni leur siège ni un établissement en Suisse au moment de l’entrée en vigueur de la présente ordonnance doivent indiquer un siège ou un établissement en Suisse dans un délai de six mois.
 
-###### Art. 108c[^162] Dispositions transitoires sur la modification du 16 novembre 2022
+###### Art. 108c[^166] Dispositions transitoires sur la modification du 16 novembre 2022
 
 L’art. 96*a*, al. 2 et 3, doit être mis en oeuvre au plus tard le 1<sup>er</sup> janvier 2024.
+
+###### Art. 108d[^167] Dispositions transitoires relatives à la modification du 14 janvier 2026
+
+<sup>1</sup> Les concessionnaires de radiocommunication mobile ont jusqu’au 31 janvier 2031 pour mettre en œuvre les mesures énumérées à l’art. 96*h* concernant les services d’appel d’urgence, et jusqu’au 31 janvier 2034 pour mettre en œuvre les mesures concernant les autres services.
+
+<sup>2</sup>
+
+Ils sont tenus de remettre à l’OFCOM:
+
+- a. un plan de mise en œuvre des mesures énumérées aux art. 94*a*, 96*h* et 96*i* au plus tard le 31 janvier 2027;
+- b. un rapport annuel intermédiaire, la première fois le 31 janvier 2028, et la dernière fois le 31 janvier 2034.
 
 ## Section 4 Entrée en vigueur
 
@@ -1659,20 +1731,25 @@ L’art. 96*a*, al. 2 et 3, doit être mis en oeuvre au plus tard le 1<sup>er</s
 [^143]: Nouvelle teneur selon le ch. I de l’O du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6183).
 [^144]: Nouvelle teneur selon le ch. I de l’O du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6183).
 [^145]: Nouvelle teneur selon le ch. I de l’O du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6183).
-[^146]: Nouvelle teneur selon le ch. I de l’O du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6183).
-[^147]: Nouvelle teneur selon le ch. I de l’O du 16 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 726).
-[^148]: Introduite par le ch. I de l’O du 16 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 726).
-[^149]: Nouvelle teneur selon le ch. II 12 de l’O du 22 nov. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 746).
-[^150]: Introduite par le ch. I de l’O du 16 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 726).
-[^151]: RS 431.011
-[^152]: Nouvelle teneur selon l’annexe 3 ch. 13 de l’O du 30 avr. 2025 sur la statistique fédérale, en vigueur depuis le 1er juin 2025 (RO 2025 318).
-[^153]: RS 0.784.02
-[^154]: Nouvelle teneur selon le ch. I de l’O du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6183).
-[^155]: [RO 2001 2759; 2002 158, 271; 2003 544, 4767; 2005 669, 3555; 2006 3939]
-[^156]: Introduit par le ch. I de l’O du 2 déc. 2016, en vigueur depuis le 1er janv. 2018 (RO 2017 13).
-[^157]: [RO 1998 483; 2006 4393; 2009 477; 2013 4077]
-[^158]: La mod. peut être consultée au RO 2007 945.
-[^159]: Abrogé par le ch. I de l’O du 18 nov. 2020, avec effet au 1er janv. 2021 (RO 2020 6183).
-[^160]: Introduit par le ch. I de l’O du 2 déc. 2016 (RO 2017 13). Abrogé par le ch. I de l’O du 16 déc. 2022, avec effet au 1er janv. 2024 (RO 2022 849).
-[^161]: Introduit par le ch. I de l’O du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6183).
-[^162]: Introduit par le ch. I de l’O du 16 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 726).
+[^146]: Nouvelle teneur selon le ch. I de l’O du 14 janv. 2026, en vigueur depuis le 1er mars 2026 (RO 2026 42).
+[^147]: Introduit par le ch. I de l’O du 14 janv. 2026, en vigueur depuis le 1er mars 2026 (RO 2026 42).
+[^148]: Introduit par le ch. I de l’O du 14 janv. 2026, en vigueur depuis le 1er mars 2026 (RO 2026 42).
+[^149]: Nouvelle teneur selon le ch. I de l’O du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6183).
+[^150]: Nouvelle teneur selon le ch. I de l’O du 16 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 726).
+[^151]: Introduite par le ch. I de l’O du 16 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 726).
+[^152]: Nouvelle teneur selon le ch. II 12 de l’O du 22 nov. 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 746).
+[^153]: Introduite par le ch. I de l’O du 16 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 726).
+[^154]: Introduite par le ch. I de l’O du 14 janv. 2026, en vigueur depuis le 1er mars 2026 (RO 2026 42).
+[^155]: RS 431.011
+[^156]: Nouvelle teneur selon l’annexe 3 ch. 13 de l’O du 30 avr. 2025 sur la statistique fédérale, en vigueur depuis le 1er juin 2025 (RO 2025 318).
+[^157]: RS 0.784.02
+[^158]: Nouvelle teneur selon le ch. I de l’O du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6183).
+[^159]: [RO 2001 2759; 2002 158, 271; 2003 544, 4767; 2005 669, 3555; 2006 3939]
+[^160]: Introduit par le ch. I de l’O du 2 déc. 2016, en vigueur depuis le 1er janv. 2018 (RO 2017 13).
+[^161]: [RO 1998 483; 2006 4393; 2009 477; 2013 4077]
+[^162]: La mod. peut être consultée au RO 2007 945.
+[^163]: Abrogé par le ch. I de l’O du 18 nov. 2020, avec effet au 1er janv. 2021 (RO 2020 6183).
+[^164]: Introduit par le ch. I de l’O du 2 déc. 2016 (RO 2017 13). Abrogé par le ch. I de l’O du 16 déc. 2022, avec effet au 1er janv. 2024 (RO 2022 849).
+[^165]: Introduit par le ch. I de l’O du 18 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6183).
+[^166]: Introduit par le ch. I de l’O du 16 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 726).
+[^167]: Introduit par le ch. I de l’O du 14 janv. 2026, en vigueur depuis le 1er mars 2026 (RO 2026 42).

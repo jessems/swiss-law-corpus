@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/166"
 title: "Verordnung vom 9. März 2007 über Fernmeldedienste (FDV)"
 short: "FDV"
 lang: "de"
-version: "2025-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/166/20250601/de/xml/fedlex-data-admin-ch-eli-cc-2007-166-20250601-de-xml-1.xml"
+version: "2026-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/166/20260301/de/xml/fedlex-data-admin-ch-eli-cc-2007-166-20260301-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>über Fernmeldedienste
 
 (FDV)
 
-vom 9. März 2007 (Stand am 1. Juni 2025)
+vom 9. März 2007 (Stand am 1. März 2026)
 
 Der Schweizerische Bundesrat,
 
@@ -1322,7 +1322,7 @@ Die Anbieterinnen von Fernmeldediensten können zur Unterstützung der Organe na
 
 ## 2. Abschnitt: Einschränkung des Fernmeldeverkehrs
 
-###### Art. 94[^148] Massnahmen
+###### Art. 94[^148] Massnahmen im Bereich der Sicherheitskommunikation[^149]
 
 <sup>1</sup> Soweit es die gewählte Technik zulässt, kann das UVEK in ausserordentlichen Lagen anordnen, dass der zivile Fernmeldeverkehr zugunsten der Organe nach Artikel 47 Absatz 1 FMG eingeschränkt wird.
 
@@ -1330,13 +1330,52 @@ Die Anbieterinnen von Fernmeldediensten können zur Unterstützung der Organe na
 
 <sup>3</sup> Die Anbieterinnen von Fernmeldediensten können den zivilen Fernmeldeverkehr zugunsten der Organe nach Artikel 47 Absatz 1 FMG für höchstens 36 Stunden einschränken, wenn sie eine Überlastung ihrer Netze feststellen. Sie informieren das BAKOM unverzüglich.
 
-###### Art. 95[^149] Vorbereitungsmassnahmen
+###### Art. 94a[^150] Massnahmen bei Stromausfällen zugunsten des Mobilfunkverkehrs
+
+<sup>1</sup> Die Mobilfunkkonzessionärinnen dürfen den Mobilfunkverkehr bei einem Stromausfall nur so weit wie nötig einschränken.
+
+<sup>2</sup> Ist eine Einschränkung erforderlich, so müssen sie in erster Priorität den Zugangsdienst zum Internet für Dienste einschränken, die grosse Datenmengen beanspruchen und hauptsächlich der Unterhaltung dienen.
+
+<sup>3</sup> Sie müssen die Nutzerinnen und Nutzer und das BAKOM über die Einschränkungen informieren.
+
+<sup>4</sup>
+
+Nicht eingeschränkt werden dürfen:
+
+- a. die Notrufdienste;
+- b. der öffentliche Telefondienst;
+- c. die Grundversorgungsdienste für Hörbehinderte (Art. 15 Abs. 1 Bst. e);
+- d. Leistungen nach Artikel 90;
+- e. Radioprogramme.
+
+<sup>5</sup>
+
+Ebenfalls nicht eingeschränkt werden dürfen die folgenden, über das Internet erbrachten Dienstleistungen Dritter, sofern sie technisch von der Einschränkung ausgenommen werden können:
+
+- a. behördliche Mitteilungen und Nachrichten;
+- b. telemedizinische Anwendungen;
+- c. Anwendungen, die der öffentlichen Sicherheit dienen.
+
+<sup>6</sup> Die Anbieterinnen der Dienstleistungen nach Absatz 5 müssen die Mobilfunkkonzessionärinnen über Dienstleistungen, die nicht eingeschränkt werden dürfen, informieren.
+
+###### Art. 94b[^151] Kontaktstelle
+
+<sup>1</sup>
+
+Die Mobilfunkkonzessionärinnen müssen eine Kontaktstelle betreiben, welche die folgenden Meldungen entgegennimmt:
+
+- a. Informationen nach Artikel 94*a* Absatz 6;
+- b. Meldungen von zu Unrecht eingeschränkten Dienstleistungen.
+
+<sup>2</sup> Sie müssen deren Kontaktangaben veröffentlichen.
+
+###### Art. 95[^152] Vorbereitungsmassnahmen
 
 <sup>1</sup> Die Eidgenössische Kommission für Telematik im Bereich Rettung und Sicherheit bereitet zusammen mit den Anbieterinnen von Fernmeldediensten die Massnahmen nach Artikel 94 Absätze 1 und 2 vor.
 
 <sup>2</sup> Soweit die Einschränkungen nach Artikel 94 den Anbieterinnen keine kommerziellen Vorteile bringen, trägt der Bund die Kosten der Vorbereitungsmassnahmen.
 
-## 3. Abschnitt:[^150] Störungsmeldung
+## 3. Abschnitt:[^153] Störungsmeldung
 
 ###### Art. 96
 
@@ -1344,7 +1383,7 @@ Die Anbieterinnen von Fernmeldediensten können zur Unterstützung der Organe na
 
 <sup>2</sup> Die Nationale Alarmzentrale informiert das BAKOM über die gemeldeten Störungen.
 
-## 4. Abschnitt:[^151] Unbefugte Manipulation von Fernmeldeanlagen
+## 4. Abschnitt:[^154] Unbefugte Manipulation von Fernmeldeanlagen
 
 ###### Art. 96a Sicherheitsmassnahmen
 
@@ -1363,11 +1402,11 @@ Stellen sie ihren Kundinnen und Kunden Fernmeldeanlagen zur Verfügung, so konfi
 
 Die Anbieterinnen von Internetzugängen betreiben eine Stelle, die Meldungen über unbefugte Manipulationen von Fernmeldeanlagen durch fernmeldetechnische Übertragungen entgegennimmt. Sie leiten innert angemessener Frist geeignete Abwehrmassnahmen ein.
 
-###### Art. 96c[^152] Vollzug
+###### Art. 96c[^155] Vollzug
 
 Das BAKOM vollzieht die Bestimmungen dieses Abschnitts in Zusammenarbeit mit dem Bundesamt für Cybersicherheit.
 
-## 5. Abschnitt:[^153] Sicherheit von Netzen und Diensten der Mobilfunkkonzessionärinnen
+## 5. Abschnitt:[^156] Sicherheit von Netzen und Diensten der Mobilfunkkonzessionärinnen
 
 ###### Art. 96d Geltung
 
@@ -1391,6 +1430,28 @@ Die Artikel 96*e*–96*g* gelten für Mobilfunknetze, die den international fest
 
 <sup>2</sup> Besteht ein begründeter Verdacht auf eine Rechtsverletzung und erweist es sich zur Feststellung des Sachverhalts als notwendig, so kann das BAKOM von den Mobilfunkkonzessionärinnen verlangen, sich auf eigene Kosten einem Audit durch eine qualifizierte Stelle zu unterziehen oder ihre Fernmeldeanlagen prüfen zu lassen.
 
+## 6. Abschnitt:[^157] Verfügbarkeit von Netzen und Diensten der Mobilfunkkonzessionärinnen bei einer Störung der Stromversorgung
+
+###### Art. 96h Pflicht zur Vorbereitung und Umfang der Gewährleistung
+
+<sup>1</sup> Die Mobilfunkkonzessionärinnen müssen die erforderlichen Massnahmen treffen, damit sie bei Stromausfällen von bis zu 4 Stunden, gefolgt von einer Phase mit Strom, die mindestens zweimal so lange dauert wie der Ausfall, die Fernmeldedienste nach Artikel 94*a*Absätze 4 und 5 sowie den Zugangsdienst zum Internet gewährleisten können.
+
+<sup>2</sup> Sie müssen gewährleisten, dass bei einem Stromausfall nach Absatz 1 pro Gemeinde mindestens 99 Prozent ihrer Kundinnen und Kunden an ihrer Vertragsadresse Zugang zu den mobilen Fernmeldediensten haben.
+
+<sup>3</sup> Beträgt die Abdeckung in der normalen Lage weniger als 99 Prozent, so müssen sie mindestens diesen Wert gewährleisten.
+
+<sup>4</sup> Bei anderen Störungen der Stromversorgung sind die Fernmeldedienste so gut wie möglich zu gewährleisten.
+
+###### Art. 96i Tests
+
+<sup>1</sup> Die Mobilfunkkonzessionärinnen müssen regelmässig Tests durchführen.
+
+<sup>2</sup> Sie müssen dem BAKOM über die Durchführung und die Resultate der Tests jährlich Bericht erstatten.
+
+###### Art. 96j Audit
+
+Besteht der begründete Verdacht, dass eine Mobilfunkkonzessionärin ihre Pflichten nach Artikel 96*h* nicht erfüllt, so kann das BAKOM auf Kosten der Mobilfunkkonzessionärin ein Audit durchführen lassen.
+
 # 11. Kapitel: Amtliche Fernmeldestatistik
 
 ###### Art. 97 Befugnisse des BAKOM
@@ -1399,7 +1460,7 @@ Die Artikel 96*e*–96*g* gelten für Mobilfunknetze, die den international fest
 
 <sup>2</sup> Es stellt die Erhebung und Bearbeitung der Daten sowie sämtliche statistischen Arbeiten im Rahmen von Absatz 1 sicher.
 
-<sup>3</sup> In Anwendung der Bundesstatistikverordnung vom 30. April 2025[^154] koordiniert es seine statistischen Arbeiten mit dem Bundesamt für Statistik und arbeitet mit diesem zusammen.[^155]
+<sup>3</sup> In Anwendung der Bundesstatistikverordnung vom 30. April 2025[^158] koordiniert es seine statistischen Arbeiten mit dem Bundesamt für Statistik und arbeitet mit diesem zusammen.[^159]
 
 ###### Art. 98 Durch das BAKOM erhobene Daten
 
@@ -1462,9 +1523,9 @@ Die mit der Durchführung von statistischen Arbeiten betrauten Personen unterlie
 
 ###### Art. 104
 
-<sup>1</sup> Anbieterinnen von internationalen Fernmeldediensten oder Anbieterinnen, deren Dienste schädliche Störungen verursachen könnten, gelten als anerkannte Betriebsunternehmen im Sinne von Artikel 19 der Konvention der Internationalen Fernmeldeunion vom 22. Dezember 1992[^156] (ITU-Konvention).
+<sup>1</sup> Anbieterinnen von internationalen Fernmeldediensten oder Anbieterinnen, deren Dienste schädliche Störungen verursachen könnten, gelten als anerkannte Betriebsunternehmen im Sinne von Artikel 19 der Konvention der Internationalen Fernmeldeunion vom 22. Dezember 1992[^160] (ITU-Konvention).
 
-<sup>2</sup> Die Generalsekretärin oder der Generalsekretär der Internationalen Fernmeldeunion (ITU) kann andere Anbieterinnen von Fernmeldediensten sowie andere Organisationen und Institutionen mit Sitz oder Geschäftstätigkeit in der Schweiz als Mitglieder der Sektoren im Sinne von Artikel 19 der ITU-Konvention anerkennen, wenn sie Gewähr bieten, dass sie die Anforderungen der ITU erfüllen.[^157]
+<sup>2</sup> Die Generalsekretärin oder der Generalsekretär der Internationalen Fernmeldeunion (ITU) kann andere Anbieterinnen von Fernmeldediensten sowie andere Organisationen und Institutionen mit Sitz oder Geschäftstätigkeit in der Schweiz als Mitglieder der Sektoren im Sinne von Artikel 19 der ITU-Konvention anerkennen, wenn sie Gewähr bieten, dass sie die Anforderungen der ITU erfüllen.[^161]
 
 # 13. Kapitel: Schlussbestimmungen
 
@@ -1480,29 +1541,40 @@ Die mit der Durchführung von statistischen Arbeiten betrauten Personen unterlie
 
 ###### Art. 106 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 31. Oktober 2001[^158] über Fernmeldedienste wird aufgehoben.
+Die Verordnung vom 31. Oktober 2001[^162] über Fernmeldedienste wird aufgehoben.
 
-###### Art. 106a[^159] Aufhebung eines anderen Erlasses
+###### Art. 106a[^163] Aufhebung eines anderen Erlasses
 
-Die Verordnung des UVEK vom 15. Dezember 1997[^160] über Fernmeldeanschlüsse ausserhalb des Siedlungsgebiets wird aufgehoben.
+Die Verordnung des UVEK vom 15. Dezember 1997[^164] über Fernmeldeanschlüsse ausserhalb des Siedlungsgebiets wird aufgehoben.
 
 ###### Art. 107 Änderung bisherigen Rechts
 
-…[^161]
+…[^165]
 
 ## 3. Abschnitt: Übergangsbestimmungen
 
-###### Art. 108[^162]
+###### Art. 108[^166]
 
-###### Art. 108a[^163]
+###### Art. 108a[^167]
 
-###### Art. 108b[^164] Übergangsbestimmung zur Änderung vom 18. November 2020
+###### Art. 108b[^168] Übergangsbestimmung zur Änderung vom 18. November 2020
 
 Die Anbieterinnen von Mehrwertdiensten, die im Zeitpunkt des Inkrafttretens dieser Verordnung weder ihren Sitz noch eine Niederlassung in der Schweiz haben, müssen innerhalb von sechs Monaten einen Sitz oder eine Niederlassung in der Schweiz bezeichnen.
 
-###### Art. 108c[^165] Übergangsbestimmung zur Änderung vom 16. November 2022
+###### Art. 108c[^169] Übergangsbestimmung zur Änderung vom 16. November 2022
 
 Artikel 96*a* Absätze 2 und 3 ist spätestens bis zum 1. Januar 2024 umzusetzen.
+
+###### Art. 108d[^170] Übergangsbestimmungen zur Änderung vom 14. Januar 2026
+
+<sup>1</sup> Die Mobilfunkkonzessionärinnen müssen die Massnahmen nach Artikel 96*h* betreffend die Notrufdienste bis zum 31. Januar 2031 umsetzen, die Massnahmen betreffend die weiteren Dienste bis zum 31. Januar 2034.
+
+<sup>2</sup>
+
+Sie müssen dem BAKOM wie folgt Bericht erstatten:
+
+- a. Sie reichen bis zum 31. Januar 2027 einen Plan über die Umsetzung der Massnahmen nach den Artikeln 94*a*, 96*h* und *96i* ein.
+- b. Sie reichen jährlich einen Zwischenstandsbericht ein, erstmals am 31. Januar 2028, letztmals am 31. Januar 2034.
 
 ## 4. Abschnitt: Inkrafttreten
 
@@ -1662,20 +1734,25 @@ Artikel 96*a* Absätze 2 und 3 ist spätestens bis zum 1. Januar 2024 umzusetzen
 [^146]: Fassung gemäss Ziff. I der V vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6183).
 [^147]: Fassung gemäss Ziff. I der V vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6183).
 [^148]: Fassung gemäss Ziff. I der V vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6183).
-[^149]: Fassung gemäss Ziff. I der V vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6183).
-[^150]: Fassung gemäss Ziff. I der V vom 16. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 726).
-[^151]: Eingefügt durch Ziff. I der V vom 16. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 726).
-[^152]: Fassung gemäss Ziff. II 12 der V vom 22. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 746).
-[^153]: Eingefügt durch Ziff. I der V vom 16. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 726).
-[^154]: SR 431.011
-[^155]: Fassung gemäss Anhang 3 Ziff. 13 der Bundesstatistikverordnung vom 30. April 2025, in Kraft seit 1. Juni 2025 (AS 2025 318).
-[^156]: SR 0.784.02
-[^157]: Fassung gemäss Ziff. I der V vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6183).
-[^158]: [AS 2001 2759; 2002 158, 271; 2003 544, 4767; 2005 669, 3555; 2006 3939]
-[^159]: Eingefügt durch Ziff. I der V vom 2. Dez. 2016, in Kraft seit 1. Jan. 2018 (AS 2017 13).
-[^160]: [AS 1998 483; 2006 4393; 2009 477; 2013 4077]
-[^161]: Die Änderungen können unter AS 2007 945 konsultiert werden.
-[^162]: Aufgehoben durch Ziff. I der V vom 18. Nov. 2020, mit Wirkung seit 1. Jan. 2021 (AS 2020 6183).
-[^163]: Eingefügt durch Ziff. I der V vom 2. Dez. 2016 (AS 2017 13). Aufgehoben durch Ziff. I der V vom 16. Dez. 2022, mit Wirkung seit 1. Jan. 2024 (AS 2022 849).
-[^164]: Eingefügt durch Ziff. I der V vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6183).
-[^165]: Eingefügt durch Ziff. I der V vom 16. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 726).
+[^149]: Fassung gemäss Ziff. I der V vom 14. Jan. 2026, in Kraft seit 1. März 2026 (AS 2026 42).
+[^150]: Eingefügt durch Ziff. I der V vom 14. Jan. 2026, in Kraft seit 1. März 2026 (AS 2026 42).
+[^151]: Eingefügt durch Ziff. I der V vom 14. Jan. 2026, in Kraft seit 1. März 2026 (AS 2026 42).
+[^152]: Fassung gemäss Ziff. I der V vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6183).
+[^153]: Fassung gemäss Ziff. I der V vom 16. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 726).
+[^154]: Eingefügt durch Ziff. I der V vom 16. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 726).
+[^155]: Fassung gemäss Ziff. II 12 der V vom 22. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 746).
+[^156]: Eingefügt durch Ziff. I der V vom 16. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 726).
+[^157]: Eingefügt durch Ziff. I der V vom 14. Jan. 2026, in Kraft seit 1. März 2026 (AS 2026 42).
+[^158]: SR 431.011
+[^159]: Fassung gemäss Anhang 3 Ziff. 13 der Bundesstatistikverordnung vom 30. April 2025, in Kraft seit 1. Juni 2025 (AS 2025 318).
+[^160]: SR 0.784.02
+[^161]: Fassung gemäss Ziff. I der V vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6183).
+[^162]: [AS 2001 2759; 2002 158, 271; 2003 544, 4767; 2005 669, 3555; 2006 3939]
+[^163]: Eingefügt durch Ziff. I der V vom 2. Dez. 2016, in Kraft seit 1. Jan. 2018 (AS 2017 13).
+[^164]: [AS 1998 483; 2006 4393; 2009 477; 2013 4077]
+[^165]: Die Änderungen können unter AS 2007 945 konsultiert werden.
+[^166]: Aufgehoben durch Ziff. I der V vom 18. Nov. 2020, mit Wirkung seit 1. Jan. 2021 (AS 2020 6183).
+[^167]: Eingefügt durch Ziff. I der V vom 2. Dez. 2016 (AS 2017 13). Aufgehoben durch Ziff. I der V vom 16. Dez. 2022, mit Wirkung seit 1. Jan. 2024 (AS 2022 849).
+[^168]: Eingefügt durch Ziff. I der V vom 18. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6183).
+[^169]: Eingefügt durch Ziff. I der V vom 16. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 726).
+[^170]: Eingefügt durch Ziff. I der V vom 14. Jan. 2026, in Kraft seit 1. März 2026 (AS 2026 42).
