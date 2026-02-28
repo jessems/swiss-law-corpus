@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "922.12"
 title: "Reglement über die Fähigkeitsprüfung für die Jagd"
 lang: "de"
-version: "2024-07-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/922.12/versions/7989/show_as_json"
+version: "2026-03-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/922.12/versions/8430/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5960"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Reglement über die Fähigkeitsprüfung für die Jagd
 
-vom 12.10.2021 (Fassung in Kraft getreten am 01.07.2024)
+vom 12.10.2021 (Fassung in Kraft getreten am 01.03.2026)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -81,8 +81,8 @@ beschliesst:
 <sup>3</sup> Die praktische Prüfung umfasst in der Regel folgende Disziplinen:
 
 - a) Bestimmen von Tieren;
-- b) Schätzen von Entfernungen für die Jagd mit der Waffe mit glattem Lauf und mit der Waffe mit gezogenem Lauf;
-- c) Waffenkunde (Waffen mit glattem Lauf und Waffen mit gezogenem Lauf) und optische Instrumente;
+- b) Schätzen von Entfernungen für die Jagd mit der Waffe mit glattem Lauf;
+- c) Waffenkunde (Waffen mit glattem Lauf) und optische Instrumente;
 - d) Umgang mit der Waffe mit glattem Lauf und Sicherheitsmassnahmen;
 - e) Schiessen mit der Waffe mit glattem Lauf.
 
@@ -91,7 +91,8 @@ beschliesst:
 <sup>1</sup> Die Zusatzprüfung umfasst in der Regel folgende Disziplinen:
 
 - a) Schiessen mit der Waffe mit gezogenem Lauf;
-- b) Umgang mit der Waffe mit gezogenem Lauf und Sicherheitsmassnahmen.
+- b) Umgang mit der Waffe mit gezogenem Lauf und Sicherheitsmassnahmen;
+- c) Schätzen von Entfernungen für die Jagd mit der Waffe mit gezogenem Lauf.
 
 ## 2.2 Zulassung
 
@@ -177,7 +178,7 @@ beschliesst:
 
 <sup>2</sup> Wer die praktischen Teilprüfungen der Grundprüfung nicht bestanden hat, kann diese höchstens einmal während der gleichen Prüfungssession wiederholen. Der Jagdparcours muss vollständig wiederholt werden. Bei den Schiessdisziplinen müssen nur die nicht bestandenen wiederholt werden.
 
-<sup>3</sup> Wer die praktischen Teilprüfungen der Zusatzprüfung nicht bestanden hat, kann diese höchstens einmal während der gleichen Prüfungssession wiederholen und muss sämtliche praktischen Teilprüfungen nochmals ablegen. In jedem Fall können diese an einer folgenden Prüfungssession wiederholt werden.
+<sup>3</sup> Wer die praktischen Teilprüfungen der Zusatzprüfung nicht bestanden hat, kann diese höchstens einmal während der gleichen Prüfungssession wiederholen. Bei Nichtbestehen einer der Disziplinen der Schiessprüfung oder der Handhabung einer Waffe müssen beide Disziplinen wiederholt werden. Bei Nichtbestehen der Schätzung der Entfernungen muss nur diese Disziplin wiederholt werden. In jedem Fall kann die Kandidatin oder der Kandidat sich an einer folgenden Prüfungssession anmelden.
 
 <sup>4</sup> Es werden in der Regel keine ausserordentlichen Teilprüfungen für Kandidatinnen und Kandidaten organisiert, die an den ordentlichen Teilprüfungen verhindert waren.
 
@@ -246,11 +247,19 @@ beschliesst:
 | 12.10.2021 | Erlass | Grunderlass | 01.11.2021 | 2021_127 |
 | 05.03.2024 | Art. 12 Abs. 2 | geändert | 01.07.2024 | 2024_021 |
 | 05.03.2024 | Art. 15 Abs. 1 | geändert | 01.07.2024 | 2024_021 |
+| 23.02.2026 | Art. 5 Abs. 3, b) | geändert | 01.03.2026 | 2026_019 |
+| 23.02.2026 | Art. 5 Abs. 3, c) | geändert | 01.03.2026 | 2026_019 |
+| 23.02.2026 | Art. 6 Abs. 1, c) | eingefügt | 01.03.2026 | 2026_019 |
+| 23.02.2026 | Art. 17 Abs. 3 | geändert | 01.03.2026 | 2026_019 |
 
 # Änderungstabelle – Nach Artikel
 
 | Berührtes Element | Änderungstyp | Beschluss | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 12.10.2021 | 01.11.2021 | 2021_127 |
+| Art. 5 Abs. 3, b) | geändert | 23.02.2026 | 01.03.2026 | 2026_019 |
+| Art. 5 Abs. 3, c) | geändert | 23.02.2026 | 01.03.2026 | 2026_019 |
+| Art. 6 Abs. 1, c) | eingefügt | 23.02.2026 | 01.03.2026 | 2026_019 |
 | Art. 12 Abs. 2 | geändert | 05.03.2024 | 01.07.2024 | 2024_021 |
 | Art. 15 Abs. 1 | geändert | 05.03.2024 | 01.07.2024 | 2024_021 |
+| Art. 17 Abs. 3 | geändert | 23.02.2026 | 01.03.2026 | 2026_019 |
