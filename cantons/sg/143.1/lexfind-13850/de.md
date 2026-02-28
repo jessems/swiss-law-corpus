@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "143.1"
 title: "Personalgesetz"
 lang: "de"
-version: "2026-01-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/143.1/versions/3811/show_as_json"
+version: "2026-03-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/143.1/versions/3877/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13850"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Personalgesetz
 
 (PersG)
 
-vom 25.01.2011 (Stand 01.01.2026)
+vom 25.01.2011 (Stand 01.03.2026)
 
 Der Kantonsrat des Kantons St.Gallen
 
@@ -375,11 +375,11 @@ als Gesetz:[^2]
 
 <sup>2</sup> Die Referenzfunktionskommission kann Fälle von grundsätzlicher Bedeutung, welche die Zuordnung von Stellen zu Referenzfunktionen in den Departementen und der Staatskanzlei betreffen, der Regierung zum Entscheid vorlegen.
 
-###### Art. 39 Zulagen a) Geburts- und Kinderzulage
+###### Art. 39 Zulagen a) Kinderzulage\*
 
 <sup>1</sup> Es werden ausgerichtet:
 
-- a) die Geburtszulage bei Geburt eines Kindes;
+- a)\* …
 - b) die Kinderzulage nach Massgabe der Gesetzgebung über die Kinderzulagen.[^6]
 
 ###### Art. 40 b) Funktions- und Marktzulage
@@ -881,6 +881,8 @@ nGS 47–31
 | Art. 36, Abs. 1, b) | geändert | 2025-048 | 06.05.2025 | 01.01.2026 |
 | Art. 36, Abs. 1, c) | eingefügt | 2025-048 | 06.05.2025 | 01.01.2026 |
 | Art. 38a | eingefügt | 2025-048 | 06.05.2025 | 01.01.2026 |
+| Art. 39 | Artikeltitel geändert | 2026-005 | 27.01.2026 | 01.03.2026 |
+| Art. 39, Abs. 1, a) | aufgehoben | 2026-005 | 27.01.2026 | 01.03.2026 |
 | Art. 52, Abs. 1 | geändert | 2025-048 | 06.05.2025 | 01.01.2026 |
 | Art. 52, Abs. 2 | eingefügt | 2016-039 | 04.08.2015 | 01.06.2016 |
 | Art. 56, Abs. 1<sup>bis</sup> | eingefügt | 2019-003 | 20.11.2018 | 01.01.2019 |
@@ -941,6 +943,8 @@ nGS 47–31
 | 06.05.2025 | 01.01.2026 | Art. 36, Abs. 1, c) | eingefügt | 2025-048 |
 | 06.05.2025 | 01.01.2026 | Art. 38a | eingefügt | 2025-048 |
 | 06.05.2025 | 01.01.2026 | Art. 52, Abs. 1 | geändert | 2025-048 |
+| 27.01.2026 | 01.03.2026 | Art. 39 | Artikeltitel geändert | 2026-005 |
+| 27.01.2026 | 01.03.2026 | Art. 39, Abs. 1, a) | aufgehoben | 2026-005 |
 
 [^1]: ABl 2010, 1585 ff.
 [^2]: Abgekürzt PersG. Vom Kantonsrat erlassen am 1. Dezember 2010; nach unbenützter Referendumsfrist rechtsgültig geworden am 25. Januar 2011; die Änderung von Art. 28 des Gemeindegesetzes in Art. 93 in Vollzug ab 1. Januar 2011, Art. 47 in Vollzug ab 1. Januar 2013, übrige Bestimmungen in Vollzug ab 1. Juni 2012.
