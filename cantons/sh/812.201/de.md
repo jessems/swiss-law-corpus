@@ -3,8 +3,8 @@ jurisdiction: "SH"
 number: "812.201"
 title: "Verordnung über den Verkehr mit Heilmitteln"
 lang: "de"
-version: "2023-07-01"
-source: "https://rechtsbuch.sh.ch/api/de/texts_of_law/812.201/versions/1369/show_as_json"
+version: "2026-03-01"
+source: "https://rechtsbuch.sh.ch/api/de/texts_of_law/812.201/versions/2072/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14576"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung über den Verkehr mit Heilmitteln
 
 (Heilmittelverordnung, HMV)
 
-Vom 05.07.2016 (Stand 01.07.2023)
+Vom 05.07.2016 (Stand 01.03.2026)
 
 Der Regierungsrat des Kantons Schaffhausen,
 
@@ -206,6 +206,8 @@ beschliesst:
 
 <sup>6</sup> Apothekerinnen und Apotheker, die Impfungen durchführen, verfügen über eine Haftpflichtversicherung, die das spezifische Risiko der Impftätigkeit abdeckt. \*
 
+<sup>6<sup>bis</sup></sup> Apothekerinnen und Apotheker können für das Aufziehen und die Injektion des Impfstoffs Personen mit Berufen aus dem Gesundheitswesen mit entsprechender Aus- oder Weiterbildung beiziehen. Die beigezogenen Personen handeln unter Aufsicht und in Verantwortung der Apothekerin oder des Apothekers. \*
+
 <sup>7</sup> Die Kantonale Heilmittelkontrolle erlässt ergänzende Weisungen, insbesondere zu Dokumentation, Hygiene und Infrastruktur.
 
 ###### Art. 21 Praxisapotheken
@@ -315,6 +317,7 @@ Abl. 2016, S. 1019
 | 20.06.2023 | 01.07.2023 | Art. 20 Abs. 4, c) | aufgehoben | Abl. 2023, S. 1095 |
 | 20.06.2023 | 01.07.2023 | Art. 20 Abs. 6 | eingefügt | Abl. 2023, S. 1095 |
 | 20.06.2023 | 01.07.2023 | Art. 20 Abs. 6 | eingefügt | Abl. 2023, S. 1095 |
+| 10.02.2026 | 01.03.2026 | Art. 20 Abs. 6<sup>bis</sup> | eingefügt | 2026-02 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -327,6 +330,7 @@ Abl. 2016, S. 1019
 | Art. 20 Abs. 4, d) | 04.05.2021 | 07.05.2021 | eingefügt | Abl. 2021, S. 831 |
 | Art. 20 Abs. 6 | 20.06.2023 | 01.07.2023 | eingefügt | Abl. 2023, S. 1095 |
 | Art. 20 Abs. 6 | 20.06.2023 | 01.07.2023 | eingefügt | Abl. 2023, S. 1095 |
+| Art. 20 Abs. 6<sup>bis</sup> | 10.02.2026 | 01.03.2026 | eingefügt | 2026-02 |
 
 [^1]: SR 812.21.
 [^2]: SR 811.11.
