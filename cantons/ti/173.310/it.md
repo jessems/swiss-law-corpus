@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "173.310"
 title: "Regolamento concernente le funzioni e le classificazioni dei dipendenti dello Stato"
 lang: "it"
-version: "2026-01-01"
-source: "https://www.lexfind.ch/tolv/258426/it"
+version: "2026-03-01"
+source: "https://www.lexfind.ch/tolv/259307/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21126"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 173.310
 Regolamento
 concernente le funzioni e le classificazioni dei dipendenti dello Stato
-dell’11 luglio 2017 (stato 1° gennaio 2026)
+dell’11 luglio 2017 (stato 1° marzo 2026)
 IL CONSIGLIO DI STATO
 DELLA REPUBBLICA E CANTONE TICINO
 richiamata la legge sugli stipendi degli impiegati dello Stato e dei docenti del 23 gennaio 2017, in
@@ -1337,9 +1337,11 @@ FD
 
 DIVISIONE DELLA SCUOLA
 Ufficio dell’orientamento scolastico e professionale
+Ufficio della gestione finanziaria e della statistica scolastica
 Direttore/trice Divisione della scuola
 Aggiunto/a al/alla direttore/trice I
 Capo ufficio II
+Capo ufficio III
 Responsabile di settore
 Capo sede ufficio orientamento
 Collaboratore/trice scientifico/a I
@@ -1349,14 +1351,14 @@ Collaboratore/trice scientifico/a II
 Economista II
 Giurista II
 Orientatore/trice scolastico/a e professionale
-Capo servizio II
-Collaboratore/trice tecnico amministrativo/a
 
 FD * 18
 FD
 13
 FD
 13
+FD
+12
 11
 10
 10
@@ -1366,12 +1368,12 @@ FD
 9
 9
 9
-7
-7
 
 9
 
 173.310
+Capo servizio II
+Collaboratore/trice tecnico amministrativo/a
 Docente Centro federale d’asilo
 Documentalista - redattore/trice
 Capo servizio III
@@ -1444,11 +1446,11 @@ Esperto/a della scuola dell’obbligo
 Psicologo/a I
 Vicedirettore/trice SME
 Psicologo/a II
-Docente SME
-Docente di sostegno pedagogico SME
 
 10
 
+7
+7
 7
 6
 6
@@ -1527,12 +1529,12 @@ FD
 10
 9
 9
-8
-8
 
 FD
 
 173.310
+Docente SME
+Docente di sostegno pedagogico SME
 Bibliotecario/a I
 Educatore/trice (con diploma)
 Operatore/trice della differenziazione curricolare
@@ -1605,9 +1607,9 @@ Capo settore II
 Docente SP con titolo terziario B
 Ispettore/trice di formazione con titolo terziario B
 Docente SSS senza titolo
-Docente SP senza titolo
-Ispettore/trice di formazione senza titolo
 
+8
+8
 6
 6
 6
@@ -1682,12 +1684,12 @@ FD
 8
 8
 8
-7
-7
 
 11
 
 173.310
+Docente SP senza titolo
+Ispettore/trice di formazione senza titolo
 Ispettore/trice del tirocinio (docente)
 Controllore/a di gestione
 Bibliotecario/a I
@@ -1760,11 +1762,11 @@ Sezione della formazione sanitaria e sociale
 Scuola superiore in cure infermieristiche
 Scuole superiori medico-tecniche
 Scuola specializzata per le professioni sanitarie e sociali
-Scuole medico-tecniche
-Scuola per operatori sociosanitari
 
 12
 
+7
+7
 secondo funzione di nomina
 6
 6
@@ -1828,6 +1830,8 @@ FD
 2
 
 173.310
+Scuole medico-tecniche
+Scuola per operatori sociosanitari
 Capo sezione II
 Direttore/trice di centro professionale con SSS
 Direttore/trice di centro professionale
@@ -1978,11 +1982,11 @@ FD
 2
 2
 
-DIPARTIMENTO DEL TERRITORIO
-
 13
 
 173.310
+
+DIPARTIMENTO DEL TERRITORIO
 Direzione e Segreteria
 Coordinatore/trice dipartimentale
 Collaboratore/trice personale
@@ -2091,7 +2095,6 @@ Responsabile chiosco
 Operaio/a
 Aiuto chiosco
 Guida I
-Guida II
 
 14
 
@@ -2134,9 +2137,9 @@ FD
 2
 2
 salario annuo
-salario annuo
 
 173.310
+Guida II
 Ufficio dell’educazione ambientale
 Capo ufficio III
 Collaboratore/trice scientifico/a I
@@ -2163,6 +2166,7 @@ Capo circondario guarda caccia e pesca
 Guarda caccia e pesca
 Segretario/a II
 
+salario annuo
 FD
 
 12
@@ -2275,19 +2279,16 @@ Operaio/a
 3
 2
 
+FD
+FD
+
 DIVISIONE DELLO SVILUPPO TERRITORIALE E DELLA MOBILITÀ
-Direttore/trice Divisione dello sviluppo territoriale e della mobilità
-Aggiunto/a al/alla direttore/trice II
-
-FD
-FD
-
-FD * 18
-12
 
 15
 
 173.310
+Direttore/trice Divisione dello sviluppo territoriale e della mobilità
+Aggiunto/a al/alla direttore/trice II
 Segretario/a II
 Sezione della mobilità
 Ufficio della pianificazione della mobilità
@@ -2359,11 +2360,11 @@ Capo ufficio V
 Collaboratore/trice scientifico/a I
 Collaboratore/trice scientifico/a II
 Collaboratore/trice tecnico/a
-Direttore/trice dei lavori Divisione delle costruzioni
-Assistente di progetto
 
 16
 
+FD * 18
+12
 4
 
 FD
@@ -2435,10 +2436,10 @@ FD
 10
 9
 9
-8
-8
 
 173.310
+Direttore/trice dei lavori Divisione delle costruzioni
+Assistente di progetto
 Collaboratore/trice tecnico-amministrativo/a
 Capo assistente
 Capo servizio III
@@ -2512,6 +2513,8 @@ Operaio/a specialista
 Sostituto/a capo operai/e
 Operaio/a
 
+8
+8
 7
 6
 6
@@ -2589,11 +2592,11 @@ FD
 3
 2
 
-DIPARTIMENTO DELLE FINANZE E DELL’ECONOMIA
-
 17
 
 173.310
+
+DIPARTIMENTO DELLE FINANZE E DELL’ECONOMIA
 Direzione e Segreteria
 Coordinatore/trice dipartimentale
 Collaboratore/trice personale
@@ -2683,8 +2686,6 @@ Capo progetto I
 Chief Technology Officer
 Consulente informatico/a II
 Informatico/a aziendale II
-Pianificatore/trice di architetture II
-Progettista II
 
 18
 
@@ -2743,10 +2744,10 @@ FD
 10
 9
 9
-9
-9
 
 173.310
+Pianificatore/trice di architetture II
+Progettista II
 Relationship manager II
 Sistemista II
 Perito/a organizzatore/trice II
@@ -2820,9 +2821,9 @@ Collaboratore/trice tecnico/a
 Consulente informatico/a II
 Giurista II
 Gestore/trice immobiliare I
-Programmatore/trice in logistica
-Tecnico/a di manutenzione
 
+9
+9
 9
 9
 9
@@ -2895,12 +2896,12 @@ FD
 9
 9
 9
-8
-8
 
 19
 
 173.310
+Programmatore/trice in logistica
+Tecnico/a di manutenzione
 Capo servizio I
 Gestore/trice immobiliare II
 Consulente informatico/a III
@@ -3011,11 +3012,11 @@ Segretario/a II
 Ufficio dell’amministrazione e del controlling
 Capo ufficio III
 Economista I
-Economista II
-Collaboratore/trice tecnico-amministrativo/a
 
 20
 
+8
+8
 8
 8
 7
@@ -3050,10 +3051,10 @@ FD
 
 12
 10
-9
-7
 
 173.310
+Economista II
+Collaboratore/trice tecnico-amministrativo/a
 Ispettore/trice amministrazione e controlling
 Segretario/a I
 Segretario/a II
@@ -3123,9 +3124,9 @@ Capo sezione I
 Aggiunto/a al capo sezione I
 Capo ufficio III
 Capo ufficio V
-Collaboratore/trice scientifico/a I
-Giurista I
 
+9
+7
 6
 5
 4
@@ -3204,12 +3205,12 @@ FD
 12
 12
 10
-10
-10
 
 21
 
 173.310
+Collaboratore/trice scientifico/a I
+Giurista I
 Collaboratore/trice scientifico/a II
 Giurista II
 Capo servizio I
@@ -3241,6 +3242,8 @@ Segretario/a II
 Segretario/a aggiunto/a
 Collaboratore/trice amministrativo/a
 
+10
+10
 9
 9
 8
@@ -3351,18 +3354,18 @@ MAGISTRATURA DEI MINORENNI
 Segretario/a giudiziario/a I
 Segretario/a giudiziario/a II
 Segretario/a giudiziario/a III
-Operatore/trice sociale I
-Operatore/trice sociale II
 
 11
 10
 7
-6
-5
 
 173.310
+Operatore/trice sociale I
+Operatore/trice sociale II
 Segretario/a II
 
+6
+5
 4
 
 PRETURE
@@ -3433,6 +3436,6 @@ Modifiche: BU 2017, 383 e 402; BU 2018, 4, 5, 6, 206, 220, 265, 409 e 471; BU 20
 386, 398 e 441; BU 2020, 16, 145, 203, 226, 324, 380 e 408; BU 2021, 31, 115, 143, 237, 273, 279,
 305 e 313; BU 2022, 35, 44, 126, 139, 189, 216, 219, 231, 245, 246 e 247; BU 2023, 3, 27, 128, 193,
 259, 293, 317, 371 e 424; BU 2024, 24, 73, 126, 168, 263 e 325; BU 2025, 45, 53, 83, 160, 176 e 332;
-BU 2026, 3.
+BU 2026, 3, 88.
 
 23
