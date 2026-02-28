@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "774.11"
 title: "Verordnung über die Schifffahrt"
 lang: "de"
-version: "2009-01-15"
-source: "https://gdb.ow.ch/api/de/texts_of_law/774.11/versions/1617/show_as_json"
+version: "2026-03-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/774.11/versions/1989/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13008"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über die Schifffahrt
 
 (VSF)
 
-vom 04.12.2008 (Stand 15.01.2009)
+vom 04.12.2008 (Stand 01.03.2026)
 
 Der Kantonsrat des Kantons Obwalden,
 
@@ -58,7 +58,7 @@ beschliesst:
 - e. bewilligt Startgassen und Wasserflächen für das Wasserskifahren auf dem Alpnachersee (Art. 54 Abs. 2 BSV);
 - f. bezeichnet die für das Fahren mit Drachensegelbrettern oder ähnlichen Geräten freigegebenen Wasserflächen (Art. 54 Abs. 2bis BSV);
 - g. kann die Höchstgeschwindigkeit in der äusseren Uferzone aufheben (Art. 53 Abs. 4 BSV);
-- h. genehmigt den Richtplan über Anlagen für die Schifffahrt und bewilligt Ausnahmen.
+- h. \* …
 
 <sup>2</sup> Er hört vorgängig die an der Schifffahrt besonders interessierten natürlichen und juristischen Personen sowie die Ufergemeinden an.
 
@@ -81,7 +81,7 @@ beschliesst:
 
 ###### Art. 7 Bau- und Raumentwicklungsdepartement
 
-<sup>1</sup> Das Bau- und Raumentwicklungsdepartement erstellt in Zusammenarbeit mit dem Sicherheits- und Sozialdepartement und den Ufergemeinden einen Richtplan über sämtliche Anlagen für die Schifffahrt, welcher der Genehmigung durch den Regierungsrat bedarf.
+<sup>1</sup> Das Bau- und Raumentwicklungsdepartement erstellt in Zusammenarbeit mit dem Sicherheits- und Sozialdepartement und den Ufergemeinden einen Richtplan über sämtliche Anlagen für die Schifffahrt. Für den Erlass, die Überarbeitung, Anpassung und Fortschreibung des Richtplans gelten sinngemäss die entsprechenden Vorschriften zum kantonalen Richtplan gemäss dem Planungs- und Baugesetz[^5]. \*
 
 <sup>2</sup> Es ist im Rahmen des Richtplans zuständig für die Bewilligungserteilung zur baulichen Inanspruchnahme öffentlicher Gewässer. Dies gilt insbesondere für Boots- und Badehütten, Boots- und Badestege, bauliche Vorkehren für die Schifffahrt am Ufer, Schifffahrtsrinnen, Bojen und Wasserungsstellen sowie Sprungtürme.
 
@@ -89,7 +89,7 @@ beschliesst:
 
 <sup>1</sup> Die Kantonspolizei hat von sich aus oder auf Anzeige des VSZ die Einhaltung der Vorschriften über die Schifffahrt zu überwachen und Fehlbare zur Rechenschaft zu ziehen (Art. 59 BSG).
 
-<sup>2</sup> Sie ist berechtigt, die Angetrunkenheit einer Schiffsführerin oder eines Schiffsführers festzustellen oder feststellen zu lassen. Art. 55 des Strassenverkehrsgesetzes (SVG)[^5] und Art. 10 bis 19 der Strassenverkehrskontrollverordnung (SKV)[^6] sind sinngemäss anwendbar.
+<sup>2</sup> Sie ist berechtigt, die Angetrunkenheit einer Schiffsführerin oder eines Schiffsführers festzustellen oder feststellen zu lassen. Art. 55 des Strassenverkehrsgesetzes (SVG)[^6] und Art. 10 bis 19 der Strassenverkehrskontrollverordnung (SKV)[^7] sind sinngemäss anwendbar.
 
 <sup>3</sup> Sie:
 
@@ -125,7 +125,7 @@ beschliesst:
 
 <sup>1</sup> Bewilligungen für die Inanspruchnahme öffentlicher Gewässer für Bauten und Anlagen der Schifffahrt können nur erteilt werden, wenn diese im Anlagebereich gemäss Richtplan liegen, gemeinschaftlich benutzt werden und die öffentlichen Interessen, insbesondere bezüglich Schifffahrt, Fischerei sowie Natur-, Ufer-, Gewässer- und Landschaftsschutz, nicht überwiegen.
 
-<sup>2</sup> Ausnahmebewilligungen können erteilt werden, wenn die Benützung einer gemeinschaftlichen Anlage nicht zumutbar ist und keine öffentlichen Interessen entgegenstehen.
+<sup>2</sup> Ausnahmebewilligungen können vom Bau- und Raumentwicklungsdepartement erteilt werden, wenn die Benützung einer gemeinschaftlichen Anlage nicht zumutbar ist und keine öffentlichen Interessen entgegenstehen. \*
 
 <sup>3</sup> Die Beseitigung von Bojen kann verfügt werden, wenn die Ersatzbeschaffung in einer gemeinschaftlichen Boots- oder Steganlage möglich und zumutbar ist.
 
@@ -216,15 +216,25 @@ beschliesst:
 
 ###### Art. 25 Änderung bisherigen Rechts
 
-<sup>1</sup> ...[^7]
+<sup>1</sup> ...[^8]
 
 ###### Art. 26 Aufhebung bisherigen Rechts
 
-<sup>1</sup> Die Verordnung über die Schifffahrt vom 26. Februar 1982[^8] wird aufgehoben.
+<sup>1</sup> Die Verordnung über die Schifffahrt vom 26. Februar 1982[^9] wird aufgehoben.
 
 ###### Art. 27 Inkrafttreten
 
-<sup>1</sup> Der Regierungsrat bestimmt, wann diese Verordnung in Kraft tritt.[^9]
+<sup>1</sup> Der Regierungsrat bestimmt, wann diese Verordnung in Kraft tritt.[^10]
+
+**Informationen zum Erlass**
+
+Ursprüngliche Fundstelle: OGS 2008, 111
+
+Ursprüngliches Inkrafttreten: 15. Januar 2009
+
+Geändert durch:
+
+- Planungs- und Baugesetz vom 4. Dezember 2025 (OGS 2026, 002), Botschaft und Vorlage des Regierungsrats vom 29. April 2025, Kantonsratsitzungen vom 23. Oktober und 4. Dezember 2025 (22.25.05), in Kraft seit 1. März 2026
 
 OGS 2008, 111
 
@@ -233,19 +243,26 @@ OGS 2008, 111
 | Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
 |---|---|---|---|---|
 | 04.12.2008 | 15.01.2009 | Erlass | Erstfassung | OGS 2008, 111 |
+| 04.12.2025 | 01.03.2026 | Art. 4 Abs. 1, h. | aufgehoben | 2026, 002 |
+| 04.12.2025 | 01.03.2026 | Art. 7 Abs. 1 | geändert | 2026, 002 |
+| 04.12.2025 | 01.03.2026 | Art. 12 Abs. 2 | geändert | 2026, 002 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 04.12.2008 | 15.01.2009 | Erstfassung | OGS 2008, 111 |
+| Art. 4 Abs. 1, h. | 04.12.2025 | 01.03.2026 | aufgehoben | 2026, 002 |
+| Art. 7 Abs. 1 | 04.12.2025 | 01.03.2026 | geändert | 2026, 002 |
+| Art. 12 Abs. 2 | 04.12.2025 | 01.03.2026 | geändert | 2026, 002 |
 
 [^1]: SR 747.201
 [^2]: GDB 101.0
 [^3]: Die Departementsbezeichnung wurde in Anwendung von Art. 11c Abs. 3 des Publikationsgesetzes (GDB 131.1) auf den 1. Juli 2022 (OGS 2022, 20) angepasst. Die Anpassung wurde im ganzen Erlass vorgenommen.
 [^4]: Verordnung über die Schifffahrt auf schweizerischen Gewässern (Binnenschifffahrtsverordnung, BSV) vom 8. November 1978 (SR 747.201.1)
-[^5]: SR 741.01
-[^6]: SR 741.013
-[^7]: Die Änderung bisherigen Rechts ist im entsprechenden Erlass nachgeführt und kann unter OGS 2008, 111 konsultiert werden
-[^8]: OGS 1983, 36, OGS 1989, 84, OGS 1993, 142, OGS 2001, 81, OGS 2001, 82, OGS 2005, 83
-[^9]: Vom Regierungsrat auf 15. Januar 2009 in Kraft gesetzt (OGS 2009, 6)
+[^5]: GDB 710.1
+[^6]: SR 741.01
+[^7]: SR 741.013
+[^8]: Die Änderung bisherigen Rechts ist im entsprechenden Erlass nachgeführt und kann unter OGS 2008, 111 konsultiert werden
+[^9]: OGS 1983, 36, OGS 1989, 84, OGS 1993, 142, OGS 2001, 81, OGS 2001, 82, OGS 2005, 83
+[^10]: Vom Regierungsrat auf 15. Januar 2009 in Kraft gesetzt (OGS 2009, 6)
