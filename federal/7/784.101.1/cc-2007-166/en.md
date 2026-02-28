@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/166"
 title: "Ordinance of 9 March 2007 on Telecommunications Services (OTS)"
 short: "OTS"
 lang: "en"
-version: "2025-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/166/20250601/en/xml/fedlex-data-admin-ch-eli-cc-2007-166-20250601-en-xml.xml"
+version: "2026-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/166/20260301/en/xml/fedlex-data-admin-ch-eli-cc-2007-166-20260301-en-xml.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Ordinance<br>on Telecommunications Services
 
 (OTS)
 
-of 9 March 2007 (Status as of 1 June 2025)
+of 9 March 2007 (Last amended on 1 March 2026)
 
 The Swiss Federal Council,
 
@@ -1267,7 +1267,7 @@ When technically feasible with justifiable outlay, telecommunications service pr
 
 <sup>1</sup> Customers appearing in a directory shall have the right to indicate clearly therein that they do not wish to receive advertising communications from persons with whom they have no commercial relationship and that their particulars may not be communicated for direct canvassing.[^136]
 
-<sup>2</sup> and <sup>3</sup> ...[^137]
+<sup>2 and <sup>3</sup></sup> ...[^137]
 
 <sup>4</sup> Suppliers of online directories shall adopt the appropriate technical and organisational measures to prevent the contents of an entry or part of the directory from being changed or deleted by unauthorised persons.
 
@@ -1328,7 +1328,7 @@ Telecommunications service providers may be enlisted to support the bodies refer
 
 ## Section 2 Restriction of Telecommunications
 
-###### Art. 94[^148] Measures
+###### Art. 94[^148] Measures related to security communication[^149]
 
 <sup>1</sup> Provided the chosen technology allows, DETEC may in exceptional situations order that civil telecommunications be restricted for the benefit of the bodies referred to in Article 47 paragraph 1 TCA.
 
@@ -1336,13 +1336,52 @@ Telecommunications service providers may be enlisted to support the bodies refer
 
 <sup>3</sup> Telecommunications service providers are authorised to partially restrict telecommunications for the benefit of the bodies referred to in Article 47 paragraph 1 TCA for no more than 36 hours if they find that their networks are overloaded. They shall notify OFCOM immediately.
 
-###### Art. 95[^149] Preparatory measures
+###### Art. 94a[^150] Measures to be taken in the event of power outages to ensure mobile communications
+
+<sup>1</sup> Mobile telephony licensees may restrict mobile communications in the event of a power outage only to the extent required.
+
+<sup>2</sup> If restrictions are necessary, they must, as a matter of priority, restrict internet access for services that consume large amounts of data and are primarily intended for entertainment purposes.
+
+<sup>3</sup> They must inform users and OFCOM of the restrictions.
+
+<sup>4</sup>
+
+The following shall not be restricted:
+
+- a. emergency services;
+- b. the public telephone service;
+- c. basic services for the hearing impaired (Art. 15 para. 1 let. e);
+- d. services under Article 90;
+- e. radio broadcasts.
+
+<sup>5</sup>
+
+The following third-party services provided via the internet shall also not be restricted, provided that it is technically possible to exempt them from the restriction:
+
+- a. official communications and announcements;
+- b. telemedicine applications;
+- c. applications that serve public safety.
+
+<sup>6</sup> Providers of the services referred to in paragraph 5 must inform mobile telephony licensees of services that may not be restricted.
+
+###### Art. 94b[^151] Contact point
+
+<sup>1</sup>
+
+Mobile telephony licensees must operate a contact point to receive the following reports:
+
+- a. information pursuant to Article 94*a* paragraph 6;
+- b. reports of services that have been wrongly restricted.
+
+<sup>2</sup> They must publish the contact details for the contact point.
+
+###### Art. 95[^152] Preparatory measures
 
 <sup>1</sup> Federal Commission for Telematics in the field of Rescue and Security, together with telecommunications service providers, shall prepare the measures in accordance with Article 94 paragraphs 1 and 2.
 
 <sup>2</sup> The Confederation shall bear the costs of the preparatory measures, unless the restrictions in accordance with Article 94 prove to be commercially beneficial to providers.
 
-## Section 3[^150] Reporting Faults
+## Section 3[^153] Reporting Faults
 
 ###### Art. 96
 
@@ -1350,7 +1389,7 @@ Telecommunications service providers may be enlisted to support the bodies refer
 
 <sup>2</sup> The National Emergency Operations Centre shall inform OFCOM of the faults reported.
 
-## Section 4[^151] Unauthorised Manipulation of Telecommunications Installations
+## Section 4[^154] Unauthorised Manipulation of Telecommunications Installations
 
 ###### Art. 96a Security measures
 
@@ -1369,11 +1408,11 @@ If they provide their customers with telecommunications installations, they shal
 
 The internet access providers shall operate a contact point to receive reports of unauthorised manipulation of telecommunications installations by means of telecommunications transmissions. They shall take appropriate measures to counter the manipulation within a reasonable time.
 
-###### Art. 96c[^152] Enforcement
+###### Art. 96c[^155] Enforcement
 
 OFCOM shall enforce the provisions of this Section in cooperation with the National Cyber Security Centre.
 
-## Section 5[^153] Security of Mobile Telephony Licensees’ Networks and Services
+## Section 5[^156] Security of Mobile Telephony Licensees’ Networks and Services
 
 ###### Art. 96d Applicability
 
@@ -1397,6 +1436,28 @@ Articles 96*e*–96*g* apply to mobile telephony networks that meet the internat
 
 <sup>2</sup> If there is justified suspicion of an infringement of the law and if it proves necessary to establish the circumstances, OFCOM may request the mobile telephony licensees to undergo an audit by a suitably qualified body at their expense or to have their telecommunications installations investigated.
 
+## Section 6[^157] Availability of Mobile Telephony Licensees’ Networks and Services in the event of a Power Outage
+
+###### Art. 96h Duty to prepare and scope of guarantee
+
+<sup>1</sup> Mobile telephony licensees must take the necessary measures to ensure that, in the event of power outages lasting up to four hours, followed by a period of power supply lasting at least twice as long as the outage, they are able to maintain the telecommunications services referred to in Article 94*a* paragraphs 4 and 5 and internet access services.
+
+<sup>2</sup> They must ensure that, in the event of a power outage as referred to in paragraph 1, at least 99 per cent of their customers in each commune have access to mobile telecommunications services at their registered address.
+
+<sup>3</sup> If coverage under normal circumstances is less than 99 per cent, they must ensure that at least this lower level of coverage is achieved.
+
+<sup>4</sup> In the event of other power supply disruptions, the best possible level of telecommunications services must be guaranteed.
+
+###### Art. 96i Tests
+
+<sup>1</sup> Mobile telephony licensees must carry out regular tests.
+
+<sup>2</sup> They must report annually to OFCOM on the conduct and results of the tests.
+
+###### Art. 96j Audit
+
+If there is reasonable suspicion that a mobile telephony licensee is failing to fulfil its obligations under Article 96*h*, OFCOM may commission an audit at the licensee’s expense.
+
 # Chapter 11 Official Telecommunications Statistics
 
 ###### Art. 97 OFCOM’s powers
@@ -1405,7 +1466,7 @@ Articles 96*e*–96*g* apply to mobile telephony networks that meet the internat
 
 <sup>2</sup> It shall ensure the collection and processing of the data as well as all statistical work within the framework of paragraph 1.
 
-<sup>3</sup> Pursuant to the Federal Statistics Ordinance of 30 April 2025[^154], it shall co-ordinate its statistical work with the Federal Statistical Office and co-operate with that office.[^155]
+<sup>3</sup> Pursuant to the Federal Statistics Ordinance of 30 April 2025[^158], it shall co-ordinate its statistical work with the Federal Statistical Office and co-operate with that office.[^159]
 
 ###### Art. 98 Data collected by OFCOM
 
@@ -1468,9 +1529,9 @@ The persons entrusted with carrying out statistical work are subject to professi
 
 ###### Art. 104
 
-<sup>1</sup> Providers of international telecommunications services or providers whose services might cause damaging interference shall have the status of «Recognised Operating Agencies» as defined in Article 19 of the International Telecommunication Union Convention of 22 December 1992[^156] (ITU Convention).
+<sup>1</sup> Providers of international telecommunications services or providers whose services might cause damaging interference shall have the status of «Recognised Operating Agencies» as defined in Article 19 of the International Telecommunication Union Convention of 22 December 1992[^160] (ITU Convention).
 
-<sup>2</sup> The Secretary-General of the International Telecommunication Union (ITU) may recognise as «Sector Members» (Article 19, ITU Convention) other telecommunications service providers and other organisations or institutions with a registered office or commercial activities in Switzerland if they guarantee that they fulfil the ITU’s requirements.[^157]
+<sup>2</sup> The Secretary-General of the International Telecommunication Union (ITU) may recognise as «Sector Members» (Article 19, ITU Convention) other telecommunications service providers and other organisations or institutions with a registered office or commercial activities in Switzerland if they guarantee that they fulfil the ITU’s requirements.[^161]
 
 # Chapter 13 Final Provisions
 
@@ -1486,29 +1547,40 @@ The persons entrusted with carrying out statistical work are subject to professi
 
 ###### Art. 106 Repeal of current legislation
 
-The Ordinance on Telecommunications Services of 31 October 2001[^158] is repealed.
+The Ordinance on Telecommunications Services of 31 October 2001[^162] is repealed.
 
-###### Art. 106a[^159] Repeal of a further enactment
+###### Art. 106a[^163] Repeal of a further enactment
 
-The DETEC Ordinance of 15 December 1997[^160] on Telecommunications Services outside Residential Areas is repealed.
+The DETEC Ordinance of 15 December 1997[^164] on Telecommunications Services outside Residential Areas is repealed.
 
 ###### Art. 107 Amendment of current legislation
 
-...[^161]
+...[^165]
 
 ## Section 3 Transitional Provisions
 
-###### Art. 108[^162]
+###### Art. 108[^166]
 
-###### Art. 108a[^163]
+###### Art. 108a[^167]
 
-###### Art. 108b[^164] Transitional provision to the Amendment of 18 November 2020
+###### Art. 108b[^168] Transitional provision to the Amendment of 18 November 2020
 
 Providers of value-added services that do not have a registered office or a permanent settlement in Switzerland on the date that this Ordinance comes into force must designate a registered office or a permanent settlement in Switzerland within six months.
 
-###### Art. 108c[^165] Transitional provision to the Amendment of 16 November 2022
+###### Art. 108c[^169] Transitional provision to the Amendment of 16 November 2022
 
 Article 96*a* paragraphs 2 and 3 must be implemented by 1 January 2024 at the latest.
+
+###### Art. 108d[^170] Transitional provisions to the Amendment of 14 January 2026
+
+<sup>1</sup> Mobile telephony licensees must implement the measures set out in Article 96*h* relating to emergency services by 31 January 2031, and the measures relating to other services by 31 January 2034.
+
+<sup>2</sup>
+
+They must report to OFCOM as follows:
+
+- a. They shall submit a plan for the implementation of the measures set out in Articles 94*a*, 96*h* and 96*i* by 31 January 2027.
+- b. They shall submit an interim progress report annually, starting on 31 January 2028 and ending on 31 January 2034.
 
 ## Section 4 Commencement
 
@@ -1668,20 +1740,25 @@ Article 96*a* paragraphs 2 and 3 must be implemented by 1 January 2024 at the la
 [^146]: Amended by No I of the O of 18 Nov. 2020, in force since 1 Jan. 2021 (AS 2020 6183).
 [^147]: Amended by No I of the O of 18 Nov. 2020, in force since 1 Jan. 2021 (AS 2020 6183).
 [^148]: Amended by No I of the O of 18 Nov. 2020, in force since 1 Jan. 2021 (AS 2020 6183).
-[^149]: Amended by No I of the O of 18 Nov. 2020, in force since 1 Jan. 2021 (AS 2020 6183).
-[^150]: Amended by No I of the O of 16 Nov. 2022, in force since 1 Jan. 2023 (AS 2022 726).
-[^151]: Inserted by No I of the O of 16 Nov. 2022, in force since 1 Jan. 2023 (AS 2022 726).
-[^152]: Amended by No II 12 of the O of 22 Nov. 2023, in force since 1 Jan. 2024 (AS 2023 746).
-[^153]: Inserted by No I of the O of 16 Nov. 2022, in force since 1 Jan. 2023 (AS 2022 726).
-[^154]: SR 431.011
-[^155]: Amended by Annex 3 No 13 of the Federal Statistics Ordinance of 30 April 2025, in force since 1 June 2025 (AS 2025 318).
-[^156]: SR 0.784.02
-[^157]: Amended by No I of the O of 18 Nov. 2020, in force since 1 Jan. 2021 (AS 2020 6183).
-[^158]: [AS 2001 2759; 2002 158, 271, 2003 544, 4767, 2005 669, 3555, 2006 3939]
-[^159]: Inserted by No I of the O of 2 Dec. 2016, in force since 1 Jan. 2018 (AS 2017 13).
-[^160]: [AS 1998 483, 2006 4393, 2009 477, 2013 4077]
-[^161]: The amendments may be consulted under AS 2007 945.
-[^162]: Repealed by No I of the O of 18 Nov. 2020, with effect from 1 Jan. 2021 (AS 2020 6183).
-[^163]: Inserted by No I of the O of 2 Dec. 2016 (AS 2017 13). Repealed by No I of the O of 16 Dec. 2022, with effect from 1 Jan. 2024 (AS 2022 849).
-[^164]: Inserted by No I of the O of 18 Nov. 2020, in force since 1 Jan. 2021 (AS 2020 6183).
-[^165]: Inserted by No I of the O of 16 Nov. 2022, in force since 1 Jan. 2023 (AS 2022 726).
+[^149]: Amended by No I of the O of 14 Jan. 2026, in force since 1 March 2026 (AS 2026 42).
+[^150]: Inserted by No I of the O of 14 Jan. 2026, in force since 1 March 2026 (AS 2026 42).
+[^151]: Inserted by No I of the O of 14 Jan. 2026, in force since 1 March 2026 (AS 2026 42).
+[^152]: Amended by No I of the O of 18 Nov. 2020, in force since 1 Jan. 2021 (AS 2020 6183).
+[^153]: Amended by No I of the O of 16 Nov. 2022, in force since 1 Jan. 2023 (AS 2022 726).
+[^154]: Inserted by No I of the O of 16 Nov. 2022, in force since 1 Jan. 2023 (AS 2022 726).
+[^155]: Amended by No II 12 of the O of 22 Nov. 2023, in force since 1 Jan. 2024 (AS 2023 746).
+[^156]: Inserted by No I of the O of 16 Nov. 2022, in force since 1 Jan. 2023 (AS 2022 726).
+[^157]: Inserted by No I of the O of 14 Jan. 2026, in force since 1 March 2026 (AS 2026 42).
+[^158]: SR 431.011
+[^159]: Amended by Annex 3 No 13 of the Federal Statistics Ordinance of 30 April 2025, in force since 1 June 2025 (AS 2025 318).
+[^160]: SR 0.784.02
+[^161]: Amended by No I of the O of 18 Nov. 2020, in force since 1 Jan. 2021 (AS 2020 6183).
+[^162]: [AS 2001 2759; 2002 158, 271, 2003 544, 4767, 2005 669, 3555, 2006 3939]
+[^163]: Inserted by No I of the O of 2 Dec. 2016, in force since 1 Jan. 2018 (AS 2017 13).
+[^164]: [AS 1998 483, 2006 4393, 2009 477, 2013 4077]
+[^165]: The amendments may be consulted under AS 2007 945.
+[^166]: Repealed by No I of the O of 18 Nov. 2020, with effect from 1 Jan. 2021 (AS 2020 6183).
+[^167]: Inserted by No I of the O of 2 Dec. 2016 (AS 2017 13). Repealed by No I of the O of 16 Dec. 2022, with effect from 1 Jan. 2024 (AS 2022 849).
+[^168]: Inserted by No I of the O of 18 Nov. 2020, in force since 1 Jan. 2021 (AS 2020 6183).
+[^169]: Inserted by No I of the O of 16 Nov. 2022, in force since 1 Jan. 2023 (AS 2022 726).
+[^170]: Inserted by No I of the O of 14 Jan. 2026, in force since 1 March 2026 (AS 2026 42).
