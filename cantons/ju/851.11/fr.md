@@ -3,199 +3,145 @@ jurisdiction: "JU"
 number: "851.11"
 title: "Ordonnance concernant l’avance et le versement provisionnel de contributions d’entretien"
 lang: "fr"
-version: "2013-01-01"
-source: "https://www.lexfind.ch/tolv/45134/fr"
+version: "2026-03-01"
+source: "https://www.lexfind.ch/tolv/259393/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8411"
-format: "pdf"
+format: "pdf-tagged"
 ---
 
-851.11
+Ordonnance concernant l’avance et le versement provisionnel de contributions d’entretien
 
-Ordonnance
-concernant l’avance et le versement provisionnel de
-contributions d’entretien
 du 5 décembre 2000
 
 Le Gouvernement de la République et Canton du Jura,
-vu l’article 39 de la loi du 21 juin 2000 sur l’aide au recouvrement, l’avance
-et le versement provisionnel de contributions d’entretien1),
+
+vu l’article 39 de la loi du 21 juin 2000 sur l’aide au recouvrement, l’avance et le versement provisionnel de contributions d’entretien[^1],
+
 arrête :
 
-Principe
+###### Article premier Principe
 
-Article premier 1 Des avances ou des versements provisionnels ne
-peuvent être versés qu’au créancier dont le revenu et la fortune sont
-inférieurs aux montants fixés dans la présente ordonnance.
-2 Lorsque le créancier est un enfant, il est tenu compte du revenu et de la
+<sup>1</sup> Des avances ou des versements provisionnels ne peuvent être versés qu’au créancier dont le revenu et la fortune sont inférieurs aux montants fixés dans la présente ordonnance.
 
-fortune du parent qui en a la garde ou, lorsqu’il est majeur, du parent chez
-lequel il vit.
-3 Le revenu et la fortune entrant en considération sont le revenu mensuel
+<sup>2</sup> Lorsque le créancier est un enfant, il est tenu compte du revenu et de la fortune du parent qui en a la garde ou, lorsqu’il est majeur, du parent chez lequel il vit ou vivait avant d'avoir son propre logement.[^2]
 
-net et la fortune imposable.
-Revenu
-déterminant
+<sup>3</sup> Le revenu et la fortune entrant en considération sont le revenu mensuel net et la fortune imposable.
 
-Art. 2 Au sens de la présente ordonnance, le revenu mensuel net
-comprend :
-a) tous les revenus en espèces et en nature provenant d’une activité
-lucrative dépendante ou indépendante, desquels ont été déduits les
-cotisations AVS, AI, APG, AC, les cotisations de la prévoyance
-professionnelle, à l’exclusion de celles destinées à un rachat, les primes
-obligatoires pour la couverture des accidents non professionnels
-(AANP), ainsi que, sur présentation des justificatifs, les frais de garde
-supportés durant le temps de travail, mais au maximum 2 000 francs par
-année pour chaque enfant de moins de 15 ans dont le créancier a la
-charge;
-b) les allocations familiales;
-c) le rendement imposable de la fortune mobilière et immobilière;
-d) les rentes viagères et autres revenus périodiques analogues;
-e) tous les revenus provenant de la prévoyance sociale ou professionnelle,
-y compris les prestations complémentaires AVS/AI;
+###### Art. 2 Revenu déterminant
 
-1
+<sup>1</sup> Au sens de la présente ordonnance, le revenu mensuel net comprend :
 
-851.11
-f) les autres revenus définis à l’article 22 de la loi d’impôt, à l’exclusion des
-pensions alimentaires et contributions d’entretien pour lesquelles le
-créancier sollicite des avances;
-g) les gains immobiliers.
-Limites de
-revenu
+a)[^2] tous les revenus en espèces et en nature provenant d’une activité lucrative dépendante ou indépendante, desquels ont été déduits les cotisations AVS, AI, APG, AC, les cotisations de la prévoyance professionnelle, à l’exclusion de celles destinées à un rachat, les primes obligatoires pour la couverture des accidents non professionnels (AANP), ainsi que, sur présentation des justificatifs, les frais de garde supportés durant le temps de travail, mais au maximum 2 000 francs par année pour chaque enfant de moins de 15 ans dont le créancier a la charge, et les contributions d'entretien effectivement versées;
 
-Art. 3 1 Les avances totales et partielles ne sont accordées que si le revenu
-mensuel net du créancier est inférieur à 2 908 francs.
-2
+- b) les allocations familiales;
+- c) le rendement imposable de la fortune mobilière et immobilière;
+- d) les rentes viagères et autres revenus périodiques analogues;
+- e) tous les revenus provenant de la prévoyance sociale ou professionnelle, y compris les prestations complémentaires AVS/AI;
+- f) les autres revenus définis à l’article 22 de la loi d’impôt, à l’exclusion des pensions alimentaires et contributions d’entretien pour lesquelles le créancier sollicite des avances;
+- g) les gains immobiliers.
 
-Cette limite est majorée comme suit par enfant dont le créancier a la
-charge :
-a) pour les deux premiers enfants, par enfant
-b) pour les troisième et quatrième enfants, par enfant
-c) dès le cinquième enfant, par enfant
+<sup>2</sup> Si le revenu déterminant est celui du couple, les frais suivants peuvent être déduits du revenu mensuel net du conjoint, du concubin ou du partenaire enregistré :
 
-738 francs;
-492 francs;
-246 francs.
+- a) les frais de santé effectifs sur indication médicale;
+- b) les contributions d’entretien effectivement versées;
+- c) les charges obligatoires mensuelles effectives;
+- d) les frais d’assurances conclues précédemment, les frais de leasing, le remboursement effectif de dettes existantes à l’ouverture du droit aux prestations, si le mode de remboursement de ces charges n’est pas négociable.[^3]
 
-3 En
+###### Art. 3 Limites de revenu
 
-cas de remariage du créancier ou de situation analogue, le revenu
-déterminant est celui du couple. La limite de revenu est alors majorée d’un
-montant net de 700 francs.
-4 Lorsque le revenu déterminant est celui de l’enfant, les avances totales et
+<sup>1</sup> Les avances totales et partielles ne sont accordées que si le revenu mensuel net du créancier est inférieur à 2 908 francs.
 
-partielles ne sont accordées que si le revenu mensuel net du créancier est
-inférieur à 2 226 francs.
-Revenus de
-l’enfant à charge
+<sup>2</sup> Cette limite est majorée comme suit par enfant dont le créancier a la charge :
 
-Art. 4 1 Les revenus de l’enfant dont le créancier a la charge s’ajoutent aux
-revenus de ce dernier pour la part dépassant le montant net de 300 francs
-par mois.
-2 Si l’enfant est au bénéfice d’une bourse de formation, cette dernière n’est
+| a) pour les deux premiers enfants, par enfant |  | 738 francs; |
+|---|---|---|
+| b) pour les troisième et quatrième enfants, par enfant |  | 492 francs; |
+| c) dès le cinquième enfant, par enfant |  | 246 francs. |
 
-pas prise en considération.
-Limites de
-fortune
+<sup>3</sup> Lorsque le créancier est marié, lié par un partenariat enregistré ou lorsqu'il vit en concubinage stable, le revenu déterminant est celui du couple. La limite de revenu est alors majorée d’un montant net de 700 francs.[^2]
 
-Art. 5 1 La limite de fortune consiste en une fortune imposable de 30 000
-francs ou, lorsque la fortune déterminante est celle de l’enfant, en une
-fortune imposable de 10 000 francs.
-2 En cas de remariage du créancier ou de situation analogue, la fortune
+<sup>3bis</sup> La notion de concubinage stable est identique à celle définie par les normes de la Conférence suisse des institutions d'action sociale (normes CSIAS).[^3]
 
-déterminante est celle du couple.
-3 Le Service de l’aide sociale peut déroger à cette limite lorsque l’on ne peut
+<sup>4</sup> Lorsque le revenu déterminant est celui de l’enfant, les avances totales et partielles ne sont accordées que si le revenu mensuel net du créancier est inférieur à 2 226 francs.
 
-exiger du créancier qu’il réalise sa fortune immobilisée.
-Fortune de
-l’enfant à charge
+###### Art. 4 Revenus de l’enfant à charge
 
-Art. 6 La fortune de l’enfant dont le créancier a la charge s’ajoute à la
-fortune de ce dernier.
+<sup>1</sup> Les revenus de l’enfant dont le créancier a la charge s’ajoutent aux revenus de ce dernier. Lorsqu’il s’agit de revenus professionnels, seule la part dépassant un montant net de 300 francs par mois est prise en compte.[^2]
 
-2
+<sup>2</sup> Si l’enfant est au bénéfice d’une bourse de formation, cette dernière n’est pas prise en considération.
 
-851.11
+###### Art. 5 Limites de fortune
 
-Montant des
-prestations
-a) Principe
+<sup>1</sup> La limite de fortune consiste en une fortune imposable de 30 000 francs ou, lorsque la fortune déterminante est celle de l’enfant, en une fortune imposable de 10 000 francs.
 
-Art. 7 Le montant des avances allouées représente la différence entre la
-limite de revenu (art. 3) et le revenu mensuel net du créancier (art. 2).
+<sup>2</sup> En cas de remariage du créancier ou de situation analogue, la fortune déterminante est celle du couple.
 
-b) Limites
+<sup>3</sup> Le Service de l’aide sociale peut déroger à cette limite lorsque l’on ne peut exiger du créancier qu’il réalise sa fortune immobilisée.
 
-Art. 8 Le montant maximal d’avances consenti mensuellement par
-personne ne peut toutefois être supérieur au montant de la créance
-alimentaire déterminée judiciairement ou conventionnellement, ni dépasser
-les limites suivantes:
-a) pour le conjoint
-b) pour les deux premiers enfants, par enfant
-c) pour les troisième et quatrième enfants, par enfant
-d) dès le cinquième enfant, par enfant
+###### Art. 6 Fortune de l’enfant à charge
 
-c) Revenus
-complémentaires
+La fortune de l’enfant dont le créancier a la charge s’ajoute à la fortune de ce dernier.
 
-704 francs;
-738 francs;
-492 francs;
-246 francs.
+###### Art. 7 Montant des prestations a) Principe
 
-Art. 9 1 Lorsque le créancier bénéficie de revenus qui s’ajoutent à la
-contribution d’entretien, tels que notamment des rentes complémentaires AI
-pour épouse ou des rentes pour enfant AI, le total de ces revenus et des
-avances consenties ne peut excéder le montant de l’avance maximale.
-2 Lorsque le créancier ne bénéficie de tels revenus complémentaires que
+Le montant des avances allouées représente la différence entre la limite de revenu (art. 3) et le revenu mensuel net du créancier (art. 2).
 
-postérieurement à la fixation de la contribution d’entretien, le Service de
-l’aide sociale réduit les avances du montant des revenus ainsi obtenus.
-Versement des
-avances
+###### Art. 8 b) Limites
 
-Art. 10 1 Il n’est procédé à aucun paiement inférieur à 100 francs.
-2 Les avances non versées sont reportées sur les avances à venir.
+Le montant maximal d’avances consenti mensuellement par personne ne peut toutefois être supérieur au montant de la créance alimentaire déterminée judiciairement ou conventionnellement, ni dépasser les limites suivantes:
 
-Indexation
+| a) pour le conjoint |  | 704 francs; |
+|---|---|---|
+| b) pour les deux premiers enfants, par enfant |  | 738 francs; |
+| c) pour les troisième et quatrième enfants, par enfant |  | 492 francs; |
+| d) dès le cinquième enfant, par enfant |  | 246 francs. |
 
-Art. 113) Les montants fixés aux articles 3, alinéas 1 (uniquement la part
-dépassant le montant de 1 500 francs), 2 et 4 (uniquement la part
-dépassant le montant de 750 francs), et 8 de la présente ordonnance sont
-adaptés par voie d’arrêté au 1er janvier, en fonction de l’évolution des
-montants destinés à la couverture des besoins vitaux définis par l’article 10,
-alinéa 1, lettre a, de la loi fédérale du 6 octobre 2006 sur les prestations
-complémentaires à l’AVS et à l'AI.2)
+###### Art. 9 c) Revenus complémentaires
 
-Clause
-abrogatoire
+<sup>1</sup> Lorsque le créancier bénéficie de revenus qui s’ajoutent à la contribution d’entretien, tels que notamment des rentes complémentaires AI pour épouse ou des rentes pour enfant AI, le total de ces revenus et des avances consenties ne peut excéder le montant de l’avance maximale.
 
-Art. 12 L’ordonnance du 21 décembre 1982 fixant les limites de revenu et
-de fortune pour l’obtention d’une avance ou d’un versement provisionnel sur
-contribution d’entretien est abrogée.
+<sup>2</sup> Lorsque le créancier ne bénéficie de tels revenus complémentaires que postérieurement à la fixation de la contribution d’entretien, le Service de l’aide sociale réduit les avances du montant des revenus ainsi obtenus.
 
-3
+###### Art. 10 Versement des avances
 
-851.11
+<sup>1</sup> Il n’est procédé à aucun paiement inférieur à 100 francs.
 
-Entrée en
-vigueur
+<sup>2</sup> Les avances non versées sont reportées sur les avances à venir.
 
-Art. 13 La présente ordonnance entre en vigueur le 1er janvier 2001.
+###### Art. 11[^4] Indexation
+
+Les montants fixés aux articles 3, alinéas 1 (uniquement la part dépassant le montant de 1 500 francs), 2 et 4 (uniquement la part dépassant le montant de 750 francs), et 8 de la présente ordonnance sont adaptés par voie d’arrêté au 1er janvier, en fonction de l’évolution des montants destinés à la couverture des besoins vitaux définis par l’article 10, alinéa 1, lettre a, de la loi fédérale du 6 octobre 2006 sur les prestations complémentaires à l’AVS et à l'AI.[^5]
+
+###### Art. 11a[^3] Accès aux données fiscales et traitement
+
+<sup>1</sup> Le Service de l’action sociale a accès aux données fiscales suivantes, y compris le cas échéant par communication en ligne :
+
+- a) le nom, le prénom et le numéro du contribuable;
+- b) la date de dépôt de la déclaration d’impôt et les informations concernant le délai de dépôt, notamment la demande, l’échéance et le statut;
+- c) la déclaration d’impôt, respectivement les données saisies;
+- d) la personne en charge de la taxation;
+- e) les informations concernant le rendement et la valeur des immeubles (formule 4), ainsi que les intérêts hypothécaires;
+- f) la décision de taxation;
+- g) le statut de la taxation.
+
+<sup>2</sup> Il est autorisé à traiter ces données exclusivement dans le cadre d’une demande pendante d’avance ou d'aide au recouvrement.
+
+<sup>3</sup> Seules les personnes traitant une demande d’avance ou d'aide au recouvrement ont accès aux données fiscales nécessaires au traitement de celle-ci.
+
+###### Art. 12 Clause abrogatoire
+
+L’ordonnance du 21 décembre 1982 fixant les limites de revenu et de fortune pour l’obtention d’une avance ou d’un versement provisionnel sur contribution d’entretien est abrogée.
+
+###### Art. 13 Entrée en vigueur
+
+La présente ordonnance entre en vigueur le 1er janvier 2001.
+
 Delémont, le 5 décembre 2000
 
-AU NOM DU GOUVERNEMENT DE LA
-REPUBLIQUE ET CANTON DU JURA
-Le président : Pierre Kohler
-Le chancelier : Sigismond Jacquod
+AU NOM DU GOUVERNEMENT DE LA REPUBLIQUE ET CANTON DU JURA Le président : Pierre Kohler Le chancelier : Sigismond Jacquod
 
-1)
-2)
-3)
-
-RSJU 851.1
-RS 831.30
-Nouvelle teneur selon le ch. I de l'ordonnance du 18 décembre 2012, en vigueur depuis
-le 1er janvier 2013
-
-4
+[^1]: RSJU 851.1
+[^2]: Nouvelle teneur selon le ch. I de l'ordonnance du 11 novembre 2025, en vigueur depuis le 1er mars 2026
+[^3]: Introduit par le ch. I de l'ordonnance du 11 novembre 2025, en vigueur depuis le 1er mars 2026
+[^4]: Nouvelle teneur selon le ch. I de l'ordonnance du 18 décembre 2012, en vigueur depuis le 1er janvier 2013
+[^5]: RS 831.30
