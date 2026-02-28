@@ -3,19 +3,15 @@ jurisdiction: "GL"
 number: "VIII E/21/5"
 title: "Verordnung über die Bemessung der wirtschaftlichen Sozialhilfe und der Hilfe in Notlagen in Ausnahme der Richtlinien der Schweizerischen Konferenz für Sozialhilfe"
 lang: "de"
-version: "2022-06-01"
-source: "https://gesetze.gl.ch/api/de/texts_of_law/VIII%20E/21/5/versions/2299/show_as_json"
+version: "2026-03-01"
+source: "https://www.lexfind.ch/tolv/259283/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33931"
-format: "lexwork"
+format: "pdf-tagged"
 ---
 
-VIII E/21/5
+Verordnung über die Bemessung der wirtschaftlichen Sozialhilfe und der Hilfe in Notlagen in Ausnahme der Richtlinien der Schweizerischen Konferenz für Sozialhilfe (Sozialhilfeverordnung, SHV)
 
-Verordnung über die Bemessung der wirtschaftlichen Sozialhilfe und der Hilfe in Notlagen in Ausnahme der Richtlinien der Schweizerischen Konferenz für Sozialhilfe
-
-(Sozialhilfeverordnung, SHV)
-
-Vom 19.05.2022 (Stand 01.06.2022)
+Vom 19. Mai 2022 (Stand 1. März 2026)
 
 Das Departement Volkswirtschaft und Inneres des Kantons Glarus,
 
@@ -66,14 +62,14 @@ erlässt:
 
 <sup>1</sup> An das Unterstützungsbudget sind höchstens folgende Mietzinsen anrechenbar:
 
-| Haushaltgrösse | Nettomiete | Bruttomiete |
-|---|---|---|
-| 1 | 600 Fr. | 690 Fr. |
-| 2 | 868 Fr. | 988 Fr. |
-| 3 | 1108 Fr. | 1249 Fr. |
-| 4 | 1238 Fr. | 1410 Fr. |
-| 5 | 1364 Fr. | 1553 Fr. |
-| 6 | 1490 Fr. | 1696 Fr. |
+| Haushaltgrösse | Glarus Nord Nettomiete \* | Glarus Nord Bruttomiete \* | Glarus Nettomiete \* | Glarus Bruttomiete \* | Glarus Süd Nettomiete \* | Glarus Süd Bruttomiete \* |
+|---|---|---|---|---|---|---|
+| 1 Person \* | 888 Fr. | 978 Fr. | 744 Fr. | 834 Fr. | 672 Fr. | 762 Fr. |
+| 2 Personen \* | 1032 Fr. | 1152 Fr. | 888 Fr. | 1008 Fr. | 868 Fr. | 988 Fr. |
+| 3 Personen \* | 1108 Fr. | 1249 Fr. | 1108 Fr. | 1249 Fr. | 1108 Fr. | 1249 Fr. |
+| 4 Personen \* | 1238 Fr. | 1410 Fr. | 1238 Fr. | 1410 Fr. | 1238 Fr. | 1410 Fr. |
+| 5 Personen \* | 1364 Fr. | 1553 Fr. | 1364 Fr. | 1553 Fr. | 1364 Fr. | 1553 Fr. |
+| 6 Personen \* | 1490 Fr. | 1696 Fr. | 1490 Fr. | 1696 Fr. | 1490 Fr. | 1696 Fr. |
 
 <sup>2</sup> Die Maximalbeträge erhöhen sich um jeweils 50 Franken für jede weitere, im entsprechenden Haushalt lebende Person.
 
@@ -111,9 +107,9 @@ erlässt:
 
 <sup>3</sup> Sofern eine krankheits- oder berufsbedingte Notwendigkeit für die Benützung eines Fahrzeugs besteht, wird eine Kilometerentschädigung für entsprechende Fahrten ausgerichtet. Diese beträgt für:
 
-- a. Personenwagen
-- b. Motorräder
-- c. Mofas
+- a. Personenwagen 60 Rp./km, max. 300 Fr./Monat
+- b. Motorräder 30 Rp./km, max. 150 Fr./Monat
+- c. Mofas 10 Rp./km, max. 50 Fr./Monat
 
 <sup>4</sup> Mehrkosten für Hauptmahlzeiten auswärts werden mit zehn Franken pro Tag, maximal jedoch 200 Franken pro Monat vergütet.
 
@@ -180,18 +176,42 @@ erlässt:
 
 <sup>1</sup> Auf den Zeitpunkt des Inkrafttretens dieser Verordnung werden die Sozial- und Nothilferichtlinien vom 1. Dezember 2020 aufgehoben.
 
-SBE 2022 20
-
-# Änderungstabelle - Nach Beschluss
+Änderungstabelle - Nach Beschluss
 
 | Beschluss | Inkrafttreten | Element | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
-| 19.05.2022 | 01.06.2022 | Erlass | Erstfassung | SBE 2022 20 |
+| 09.02.2026 | 01.03.2026 | Art. 5 Abs. 1, Tabelle, "1 Person" | umbenannt | SBE 2026 03 |
+| 09.02.2026 | 01.03.2026 | Art. 5 Abs. 1, Tabelle, "Nettomiete" | aufgehoben | SBE 2026 03 |
+| 09.02.2026 | 01.03.2026 | Art. 5 Abs. 1, Tabelle, "Bruttomiete" | aufgehoben | SBE 2026 03 |
+| 09.02.2026 | 01.03.2026 | Art. 5 Abs. 1, Tabelle, "Glarus Nord Nettomiete" | eingefügt | SBE 2026 03 |
+| 09.02.2026 | 01.03.2026 | Art. 5 Abs. 1, Tabelle, "Glarus Nord Bruttomiete" | eingefügt | SBE 2026 03 |
+| 09.02.2026 | 01.03.2026 | Art. 5 Abs. 1, Tabelle, "Glarus Nettomiete" | eingefügt | SBE 2026 03 |
+| 09.02.2026 | 01.03.2026 | Art. 5 Abs. 1, Tabelle, "Glarus Bruttomiete" | eingefügt | SBE 2026 03 |
+| 09.02.2026 | 01.03.2026 | Art. 5 Abs. 1, Tabelle, "Glarus Süd Nettomiete" | eingefügt | SBE 2026 03 |
+| 09.02.2026 | 01.03.2026 | Art. 5 Abs. 1, Tabelle, "Glarus Süd Bruttomiete" | eingefügt | SBE 2026 03 |
+| 09.02.2026 | 01.03.2026 | Art. 5 Abs. 1, Tabelle, "2 Personen" | umbenannt | SBE 2026 03 |
+| 09.02.2026 | 01.03.2026 | Art. 5 Abs. 1, Tabelle, "3 Personen" | umbenannt | SBE 2026 03 |
+| 09.02.2026 | 01.03.2026 | Art. 5 Abs. 1, Tabelle, "4 Personen" | umbenannt | SBE 2026 03 |
+| 09.02.2026 | 01.03.2026 | Art. 5 Abs. 1, Tabelle, "5 Personen" | umbenannt | SBE 2026 03 |
+| 09.02.2026 | 01.03.2026 | Art. 5 Abs. 1, Tabelle, "6 Personen" | umbenannt | SBE 2026 03 |
 
-# Änderungstabelle - Nach Artikel
+Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | SBE Fundstelle |
 |---|---|---|---|---|
-| Erlass | 19.05.2022 | 01.06.2022 | Erstfassung | SBE 2022 20 |
+| Art. 5 Abs. 1, Tabelle, "1 Person" | 09.02.2026 | 01.03.2026 | umbenannt | SBE 2026 03 |
+| Art. 5 Abs. 1, Tabelle, "Nettomiete" | 09.02.2026 | 01.03.2026 | aufgehoben | SBE 2026 03 |
+| Art. 5 Abs. 1, Tabelle, "Bruttomiete" | 09.02.2026 | 01.03.2026 | aufgehoben | SBE 2026 03 |
+| Art. 5 Abs. 1, Tabelle, "Glarus Nord Nettomiete" | 09.02.2026 | 01.03.2026 | eingefügt | SBE 2026 03 |
+| Art. 5 Abs. 1, Tabelle, "Glarus Nord Bruttomiete" | 09.02.2026 | 01.03.2026 | eingefügt | SBE 2026 03 |
+| Art. 5 Abs. 1, Tabelle, "Glarus Nettomiete" | 09.02.2026 | 01.03.2026 | eingefügt | SBE 2026 03 |
+| Art. 5 Abs. 1, Tabelle, "Glarus Bruttomiete" | 09.02.2026 | 01.03.2026 | eingefügt | SBE 2026 03 |
+| Art. 5 Abs. 1, Tabelle, "Glarus Süd Nettomiete" | 09.02.2026 | 01.03.2026 | eingefügt | SBE 2026 03 |
+| Art. 5 Abs. 1, Tabelle, "Glarus Süd Bruttomiete" | 09.02.2026 | 01.03.2026 | eingefügt | SBE 2026 03 |
+| Art. 5 Abs. 1, Tabelle, "2 Personen" | 09.02.2026 | 01.03.2026 | umbenannt | SBE 2026 03 |
+| Art. 5 Abs. 1, Tabelle, "3 Personen" | 09.02.2026 | 01.03.2026 | umbenannt | SBE 2026 03 |
+| Art. 5 Abs. 1, Tabelle, "4 Personen" | 09.02.2026 | 01.03.2026 | umbenannt | SBE 2026 03 |
+| Art. 5 Abs. 1, Tabelle, "5 Personen" | 09.02.2026 | 01.03.2026 | umbenannt | SBE 2026 03 |
+| Art. 5 Abs. 1, Tabelle, "6 Personen" | 09.02.2026 | 01.03.2026 | umbenannt | SBE 2026 03 |
 
 [^1]: GS VIII E/21/3
