@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "625.11"
 title: "Fischereigesetz"
 lang: "de"
-version: "2018-01-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/625.11/versions/4671/show_as_json"
+version: "2026-03-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/625.11/versions/5616/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15092"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Fischereigesetz
 
 (FiG)
 
-Vom 12.03.2008 (Stand 01.01.2018)
+Vom 12.03.2008 (Stand 01.03.2026)
 
 Der Kantonsrat von Solothurn
 
@@ -69,15 +69,42 @@ beschliesst:
 
 <sup>4</sup> Der Regierungsrat regelt Ausnahmen und Einzelheiten.
 
+###### § 6<sup>bis</sup>\* Hegearbeit
+
+<sup>1</sup> Wer ein Jahrespatent erwerben will, muss den Nachweis für geleistete Hegearbeiten erbringen oder eine Hegeersatzabgabe bezahlen.
+
+<sup>2</sup> Als Hegearbeiten gelten Arbeiten, welche die natürliche Artenvielfalt und den Bestand einheimischer Fische, Krebse und Fischnährtiere sowie deren Lebensräume im Kanton Solothurn fördern.
+
+<sup>3</sup> Die Mitgliedschaft in einem vom Regierungsrat anerkannten Fischereiverein gilt als Nachweis für geleistete Hegearbeiten. Das Departement publiziert die Vereine, deren Mitglieder von der Hegeersatzabgabe befreit sind.
+
+<sup>4</sup> Das Departement kann für die Kontrolle des Nachweises der Hegearbeit im Rahmen der Mitgliedschaft in einem Fischereiverein gemäss Absatz 3 Personendaten der Patentinhaber und der Patentinhaberinnen mit den Fischereivereinen austauschen.
+
+<sup>5</sup> Der Regierungsrat regelt durch Verordnung
+
+- a) die Voraussetzungen für eine Anerkennung der zu leistenden Hegearbeiten;
+- b) den Datenaustausch mit den Fischereivereinen gemäss Absatz 4.
+
+###### § 6<sup>ter</sup>\* Hegeersatzabgabe
+
+<sup>1</sup> Wird beim Erwerb des Jahrespatents der Nachweis geleisteter Hegearbeiten nicht erbracht, ist eine Hegeersatzabgabe geschuldet. Die Hegeersatzabgabe beträgt jährlich im Minimum 20 Franken und im Maximum 100 Franken. Der Regierungsrat legt die Höhe der Hegeersatzabgabe durch Verordnung fest.
+
+<sup>2</sup> Die Hegeersatzabgabe wird zweckgebunden für Arbeiten verwendet, welche die natürliche Artenvielfalt und den Bestand einheimischer Fische, Krebse und Fischnährtiere sowie deren Lebensräume im Kanton Solothurn fördern.
+
+<sup>3</sup> Das Departement schliesst zur Umsetzung von Absatz 2 Leistungsvereinbarungen mit Dritten ab, welche unter anderem die Pflichten und die Berichterstattung regeln.
+
 ###### § 7 Patentgewässer
 
 <sup>1</sup> Der Regierungsrat bezeichnet die Patentgewässer.
 
 ###### § 8 Pacht
 
-<sup>1</sup> Das Departement bestimmt die Pachtgewässer, legt den Mindestpachtwert und die Pachtdauer fest.
+<sup>1</sup> Das Departement bestimmt die Pachtgewässer und legt den Mindestpachtzins sowie die Pachtdauer pro Gewässer fest.\*
 
-<sup>2</sup> Pachtgewässer werden öffentlich versteigert.
+<sup>2</sup> Pachtgewässer werden öffentlich versteigert. Die meistbietende Person erhält den Zuschlag.\*
+
+<sup>2<sup>bis</sup></sup> Für Pachtgewässer, an denen in der vorangegangenen Pachtperiode Hegearbeit gemäss § 6<sup>bis</sup> geleistet wurde, legt das Departement einen Höchstpachtzins von 150 % des Mindestpachtzinses fest.\*
+
+<sup>2<sup>ter</sup></sup> Steigern mehrere Personen bis zum festgelegten Höchstpachtzins, erhält diejenige Person den Zuschlag, welche am betreffenden Pachtgewässer in der vorangegangenen Pachtperiode Hegearbeit geleistet hat. Erfüllen mehrere Personen diese Voraussetzungen, entscheidet das Los. Wird der Höchstpreis nicht geboten, erhält die meistbietende Person den Zuschlag.\*
 
 <sup>3</sup> Das Departement erlässt die Pacht- und Steigerungsbedingungen.
 
@@ -122,7 +149,7 @@ beschliesst:
 
 ###### § 14 Schutzvorschriften
 
-<sup>1</sup> Der Regierungsrat kann insbesondere
+<sup>1</sup> Der Regierungsrat kann durch Verordnung insbesondere\*
 
 - a) Schutz- und Schongebiete schaffen;
 - b) Fangbeschränkungen oder –verbote für gefährdete Fisch- und Krebsarten erlassen;
@@ -132,7 +159,8 @@ beschliesst:
 <sup>2</sup> Das Departement kann insbesondere
 
 - a) geeignete Lebensräume wiederbesetzen;
-- b) eine einseitige Bewirtschaftung einzelner Arten oder Rassen verhindern.
+- b)\* eine einseitige Bewirtschaftung einzelner Arten oder Rassen verhindern;
+- c)\* zeitlich und örtlich beschränkte Fischerei- und Betretungsverbote in Gewässern erlassen, soweit es zum Schutz von Fischen, Krebsen und Fischnährtieren erforderlich ist.
 
 ###### § 15 Nachhaltige Nutzung
 
@@ -155,9 +183,9 @@ beschliesst:
 
 ###### § 16 Uferbegehungsrecht und Zutrittsverbote
 
-<sup>1</sup> Zur Ausübung der Fischerei ist es gestattet, die Ufer und das Gewässerbett zu begehen und zu betreten.
+<sup>1</sup> Zur Ausübung der Fischerei ist es gestattet, die Ufer und das Gewässerbett zu begehen und zu betreten. Fischer und Fischerinnen haften für vermeidbaren Schaden.\*
 
-<sup>2</sup> Eingezäunte Grundstücke dürfen nur mit Einwilligung der Grundeigentümerin oder des Grundeigentümers betreten werden. Fischer und Fischerinnen haften für vermeidbaren Schaden.
+<sup>2</sup> Eingezäunte Grundstücke dürfen nur mit Einwilligung der Grundeigentümerin oder des Grundeigentümers betreten werden.\*
 
 <sup>3</sup> Grundeigentümer und Grundeigentümerinnen dürfen am Gewässer nur mit Bewilligung des Departements Zutrittsverbote erlassen oder bauliche Veränderungen und Umzäunungen vornehmen, welche die Begehung des Ufers dauernd verunmöglichen oder beeinträchtigen.
 
@@ -234,6 +262,12 @@ beschliesst:
 
 <sup>1</sup> Pachtverhältnisse für Gewässer, die unter bisherigem Recht entstanden und neu als Patentgewässer ausgeschieden sind, enden am 31. Dezember 2008.
 
+###### § 23<sup>bis</sup>\* Übergangsbestimmung zur Teilrevision vom 02.07.2025
+
+<sup>1</sup> Vor Inkrafttreten der Änderungen dieses Gesetzes für Pachtgewässer abgeschlossene Pachtverträge behalten ihre Gültigkeit bis zu ihrem regulären Ablauf.
+
+<sup>2</sup> Die Hegeersatzabgabe wird erstmalig im Folgejahr nach Inkrafttreten der Änderungen dieses Gesetzes erhoben.
+
 ###### § 24 Änderung des Gesetzes über die Jagd und den Schutz wildlebender Säugetiere und Vögel vom 25. September 1988
 
 <sup>1</sup> Die Änderungen wurden im entsprechenden Erlass nachgeführt.
@@ -271,12 +305,35 @@ GS 103, 17
 | 09.11.2016 | 01.01.2018 | § 20 Abs. 1, c) | aufgehoben | GS 2016, 38 |
 | 09.11.2016 | 01.01.2018 | § 20 Abs. 1, d) | aufgehoben | GS 2016, 38 |
 | 09.11.2016 | 01.01.2018 | § 20 Abs. 2 | aufgehoben | GS 2016, 38 |
+| 02.07.2025 | 01.03.2026 | § 6<sup>bis</sup> | eingefügt | GS 2025, 24 |
+| 02.07.2025 | 01.03.2026 | § 6<sup>ter</sup> | eingefügt | GS 2025, 24 |
+| 02.07.2025 | 01.03.2026 | § 8 Abs. 1 | geändert | GS 2025, 24 |
+| 02.07.2025 | 01.03.2026 | § 8 Abs. 2 | geändert | GS 2025, 24 |
+| 02.07.2025 | 01.03.2026 | § 8 Abs. 2<sup>bis</sup> | eingefügt | GS 2025, 24 |
+| 02.07.2025 | 01.03.2026 | § 8 Abs. 2<sup>ter</sup> | eingefügt | GS 2025, 24 |
+| 02.07.2025 | 01.03.2026 | § 14 Abs. 1 | geändert | GS 2025, 24 |
+| 02.07.2025 | 01.03.2026 | § 14 Abs. 2, b) | geändert | GS 2025, 24 |
+| 02.07.2025 | 01.03.2026 | § 14 Abs. 2, c) | eingefügt | GS 2025, 24 |
+| 02.07.2025 | 01.03.2026 | § 16 Abs. 1 | geändert | GS 2025, 24 |
+| 02.07.2025 | 01.03.2026 | § 16 Abs. 2 | geändert | GS 2025, 24 |
+| 02.07.2025 | 01.03.2026 | § 23<sup>bis</sup> | eingefügt | GS 2025, 24 |
 
 # \* Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 12.03.2008 | 01.01.2009 | Erstfassung | GS 103, 17 |
+| § 6<sup>bis</sup> | 02.07.2025 | 01.03.2026 | eingefügt | GS 2025, 24 |
+| § 6<sup>ter</sup> | 02.07.2025 | 01.03.2026 | eingefügt | GS 2025, 24 |
+| § 8 Abs. 1 | 02.07.2025 | 01.03.2026 | geändert | GS 2025, 24 |
+| § 8 Abs. 2 | 02.07.2025 | 01.03.2026 | geändert | GS 2025, 24 |
+| § 8 Abs. 2<sup>bis</sup> | 02.07.2025 | 01.03.2026 | eingefügt | GS 2025, 24 |
+| § 8 Abs. 2<sup>ter</sup> | 02.07.2025 | 01.03.2026 | eingefügt | GS 2025, 24 |
+| § 14 Abs. 1 | 02.07.2025 | 01.03.2026 | geändert | GS 2025, 24 |
+| § 14 Abs. 2, b) | 02.07.2025 | 01.03.2026 | geändert | GS 2025, 24 |
+| § 14 Abs. 2, c) | 02.07.2025 | 01.03.2026 | eingefügt | GS 2025, 24 |
+| § 16 Abs. 1 | 02.07.2025 | 01.03.2026 | geändert | GS 2025, 24 |
+| § 16 Abs. 2 | 02.07.2025 | 01.03.2026 | geändert | GS 2025, 24 |
 | § 17 Abs. 2 | 09.11.2016 | 01.01.2018 | geändert | GS 2016, 38 |
 | § 18 Abs. 2 | 09.11.2016 | 01.01.2018 | geändert | GS 2016, 38 |
 | Titel 5. | 09.11.2016 | 01.01.2018 | geändert | GS 2016, 38 |
@@ -287,6 +344,7 @@ GS 103, 17
 | § 20 Abs. 1, c) | 09.11.2016 | 01.01.2018 | aufgehoben | GS 2016, 38 |
 | § 20 Abs. 1, d) | 09.11.2016 | 01.01.2018 | aufgehoben | GS 2016, 38 |
 | § 20 Abs. 2 | 09.11.2016 | 01.01.2018 | aufgehoben | GS 2016, 38 |
+| § 23<sup>bis</sup> | 02.07.2025 | 01.03.2026 | eingefügt | GS 2025, 24 |
 
 [^1]: SR 923.0.
 [^2]: BGS 111.1.
