@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "311.1"
 title: "Gesundheitsgesetz"
 lang: "de"
-version: "2025-01-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/311.1/versions/3672/show_as_json"
+version: "2026-03-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/311.1/versions/3878/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15469"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesundheitsgesetz
 
 (GesG)
 
-vom 28.06.1979 (Stand 01.01.2025)
+vom 28.06.1979 (Stand 01.03.2026)
 
 Der Grosse Rat des Kantons St.Gallen
 
@@ -395,37 +395,114 @@ als Gesetz:[^4]
 
 <sup>1</sup> Medizinalpersonen leisten in dringenden Fällen Beistand.\*
 
-###### Art. 50<sup>bis</sup>\* Notfalldienst a) Grundsatz
+###### Art. 50<sup>bis</sup>\* …
 
-<sup>1</sup> Die kantonalen Standesorganisationen der Medizinalberufe nach Art. 41 dieses Erlasses[^20] sorgen soweit nötig für eine zweckmässige Organisation des Notfalldienstes.
+###### Art. 50<sup>ter</sup>\* …
 
-<sup>2</sup> Medizinalpersonen mit einer Berufsausübungsbewilligung nach Art. 44 dieses Erlasses sind unabhängig von einer persönlichen Mitgliedschaft in ihrer Standesorganisation zur Beteiligung an deren Notfalldienst verpflichtet. Davon ausgenommen sind Amtsärzte, die amtsärztlichen Notfalldienst leisten.
+###### Art. 50<sup>quater</sup>\* …
 
-<sup>3</sup> Wer Notfalldienst leistet, wählt seinen Aufenthaltsort während dieser Zeit so, dass der Notfalldienst gewährleistet ist.
+###### Art. 50<sup>quinquies</sup>\* …
 
-###### Art. 50<sup>ter</sup>\* b) Dispensation und Ersatzabgabe
+###### Art. 50<sup>sexies</sup>\* …
 
-<sup>1</sup> Die Standesorganisation kann eine zum Notfalldienst verpflichtete Medizinalperson auf Gesuch hin oder von sich aus von dieser Pflicht befreien. Sie kann die von der Dienstpflicht befreite Medizinalperson zur Leistung einer Ersatzabgabe verpflichten und dazu Ausnahmeregelungen vorsehen.
+###### Art. 50a\* Dienstpflicht a) Grundsatz
 
-<sup>2</sup> Die Ersatzabgabe beträgt höchstens 2,5 Prozent des AHV-pflichtigen Jahreseinkommens aus medizinischer Tätigkeit der betroffenen Medizinalperson, höchstens jedoch Fr. 5'000.– je Jahr.
+<sup>1</sup> Wer eine Berufsausübungsbewilligung nach dem Bundesgesetz über die universitären Medizinalberufe vom 23. Juni 2006[^20] hat und die bewilligungspflichtige Tätigkeit im Kanton ausübt, leistet Notfalldienst.
 
-<sup>3</sup> Die Ersatzabgaben werden zur Organisation und Sicherstellung des Notfalldienstes verwendet und fliessen zu diesem Zweck an den Notfalldienstfonds der Standesorganisation.
+<sup>2</sup> Die Dienstpflicht wird im Rahmen des Notfalldienstes erfüllt, der von der Standesorganisation organisiert wird.
 
-###### Art. 50<sup>quater</sup>\* c) Reglement der Standesorganisation und Delegation an die regionalen Organisationen
+<sup>3</sup> Der Umfang des Notfalldienstes, den eine dienstpflichtige Person leistet, richtet sich nach dem Pensum ihrer bewilligungspflichtigen Tätigkeit im Kanton.
 
-<sup>1</sup> Die Standesorganisation regelt die sich aus dem Notfalldienst ergebenden Rechte und Pflichten, insbesondere Dispensation und Ersatzabgabe, durch Reglement und bringt dieses dem zuständigen Departement zur Kenntnis.
+###### Art. 50b\* b) Ausnahmen
 
-<sup>2</sup> Die kantonale Standesorganisation kann die Regelung und den Vollzug des Notfalldienstes an ihre regionalen Organisationen delegieren. Die Entscheide der regionalen Standesorganisationen betreffend die Notfalldienstpflicht und die Leistung von Ersatzabgaben können im Streitfall der kantonalen Standesorganisation unterbreitet werden. Kommt keine Einigung zustande, erlässt die kantonale Standesorganisation eine Verfügung.
+<sup>1</sup> Von der Dienstpflicht ausgenommen sind:
 
-###### Art. 50<sup>quinquies</sup>\* d) Rechtsmittel
+- a) Amtsärztinnen und Amtsärzte;
+- b) Ärztinnen und Ärzte, die gleichwertigen Notfalldienst leisten:
+  -  in einem Betrieb mit einer Notfallaufnahme, der auf einer Spitalliste im Sinn von Art. 8 des Gesetzes über die Spitalplanung und -finanzierung vom 31. Januar 2012[^21] aufgeführt ist;
+  -  für eine andere Organisation an einem Betriebsstandort, der durch eine Leistungsvereinbarung mit dem Kanton zum Betrieb eines Notfalldienstes verpflichtet ist;
+- c) Tierärztinnen und Tierärzte;
+- d) weitere von der Regierung bezeichnete universitäre Medizinalberufe.
 
-<sup>1</sup> Verfügungen der kantonalen Standesorganisation betreffend die Notfalldienstpflicht und die Leistung von Ersatzabgaben können beim zuständigen Departement mit Rekurs angefochten werden.
+###### Art. 50c\* c) Beginn und Ende
 
-<sup>2</sup> Das Verfahren richtet sich nach dem Gesetz über die Verwaltungsrechtspflege vom 16. Mai 1965[^21].
+<sup>1</sup> Die Dienstpflicht beginnt mit Eintritt der Rechtskraft der Berufsausübungsbewilligung.
 
-###### Art. 50<sup>sexies</sup>\* e) Leistungsvereinbarung
+<sup>2</sup> Sie endet mit der Aufgabe der beruflichen Tätigkeit im Kanton, spätestens aber mit Erreichen des Referenzalters nach Art. 21 des Bundesgesetzes über die Alters- und Hinterlassenenversicherung vom 20. Dezember 1946[^22].
 
-<sup>1</sup> Das zuständige Departement kann mit der Standesorganisation eine Leistungsvereinbarung über den Notfalldienst abschliessen.
+###### Art. 50d\* Dispensation von der persönlichen Erfüllung der Dienstpflicht
+
+<sup>1</sup> Dienstpflichtige, die aus fachlichen oder aus gewichtigen persönlichen Gründen nicht für den Notfalldienst geeignet sind, werden auf Gesuch oder von Amtes wegen von der persönlichen Erfüllung der Dienstpflicht dispensiert.
+
+<sup>2</sup> Die Dispensation entbindet nicht von der Pflicht, die Ersatzabgabe nach Art. 50e ff. dieses Erlasses zu bezahlen.
+
+###### Art. 50e\* Ersatzabgabe a) Grundsatz
+
+<sup>1</sup> Wer die Dienstpflicht nicht erfüllt, bezahlt eine Ersatzabgabe.
+
+<sup>2</sup> Die Ersatzabgabe beträgt Fr. 5'000.– je Jahr, höchstens aber 2,5 Prozent des AHV-pflichtigen Jahreseinkommens aus der bewilligungspflichtigen Tätigkeit im Kalenderjahr, für das die Ersatzabgabe verlangt wird.
+
+###### Art. 50f\* b) Kürzungen
+
+<sup>1</sup> Die Ersatzabgabe wird anteilsmässig gekürzt, wenn die abgabepflichtige Person:
+
+- a) nicht während des ganzen Kalenderjahrs notfalldienstpflichtig ist;
+- b) die Dienstpflicht nur während eines Teils des Kalenderjahrs nicht erfüllt;
+- c) auch in einem anderen Kanton eine bewilligungspflichtige Tätigkeit im Sinn des Bundesgesetzes über die universitären Medizinalberufe vom 23. Juni 2006[^23] ausübt;
+- d) ihre Dienstpflicht wegen krankheits- oder unfallbedingter Arbeitsunfähigkeit ganz oder teilweise nicht erfüllt.
+
+###### Art. 50g\* c) Veranlagung 1. Pauschalveranlagung
+
+<sup>1</sup> Die zuständige Organisation zieht bei der abgabepflichtigen Person im Kalenderjahr, für das die Ersatzabgabe geschuldet ist, die Pauschale nach Art. 50e Abs. 2 dieses Erlasses ein.
+
+<sup>2</sup> Sie kann die Pauschale auf Fr. 3'000.– kürzen, wenn die abgabepflichtige Person glaubhaft macht, dass ihr AHV-pflichtiges Jahreseinkommen aus der bewilligungspflichtigen Tätigkeit höchstens Fr. 120'000.– betrug.
+
+<sup>3</sup> Die Pauschale nach Abs. 1 oder 2 dieser Bestimmung wird anteilsmässig gekürzt, wenn die abgabepflichtige Person Kürzungsgründe nach Art. 50f dieses Erlasses nachweist.
+
+###### Art. 50h\* 2. ordentliche Veranlagung
+
+<sup>1</sup> Die abgabepflichtige Person kann verlangen, dass die Ersatzabgabe aufgrund ihres AHV-pflichtigen Jahreseinkommens veranlagt wird.
+
+<sup>2</sup> Sie weist die Höhe ihres AHV-pflichtigen Jahreseinkommens durch eine rechtskräftige Steuerveranlagung oder die steuerrechtlichen Lohnausweise nach. Ganz oder teilweise selbständig erwerbstätige Personen weisen das AHV-pflichtige Jahreseinkommen durch die Beitragsverfügung nach der AHV-Gesetzgebung[^24] nach.
+
+<sup>3</sup> Das Gesuch um ordentliche Veranlagung kann innert drei Jahren ab Rechtskraft der Steuerveranlagung eingereicht werden. Bei ganz oder teilweise selbständig erwerbstätigen Personen ist die Rechtskraft der Beitragsverfügung nach der AHV-Gesetzgebung[^25] massgebend. Nach unbenutztem Ablauf der Frist verwirkt der Anspruch auf eine ordentliche Veranlagung der Ersatzabgabe für das betroffene Kalenderjahr.
+
+###### Art. 50i\* d) Verwendung und Rechenschaftspflicht
+
+<sup>1</sup> Die Ersatzabgabe wird ausschliesslich zur Organisation und Durchführung des Notfalldienstes verwendet.
+
+<sup>2</sup> Die Standesorganisation legt gegenüber dem zuständigen Departement jährlich Rechenschaft über die Einnahmen und die Verwendung der Ersatzabgabe ab.
+
+###### Art. 50j\* Organisation a) Grundsatz
+
+<sup>1</sup> Die Standesorganisation organisiert den Notfalldienst für den von ihr vertretenen universitären Medizinalberuf. Als Standesorganisation gilt ein Berufsverband, der den ganzen Kanton abdeckt oder überkantonal organisiert ist.
+
+<sup>2</sup> Sie kann den Notfalldienst nach Regionen oder Berufsrichtungen gliedern und die Organisation und Durchführung des Notfalldienstes sowie die Verwendung der Ersatzabgabe ihren regionalen Organisationen übertragen.
+
+<sup>3</sup> Die Standesorganisationen und die Listenspitäler sorgen für eine Koordination zwischen dem ambulanten Notfalldienst und der stationären Notfallversorgung.
+
+###### Art. 50k\* b) Vollzugszuständigkeiten
+
+<sup>1</sup> Die Standesorganisation:
+
+- a) entscheidet über die Dispensation von der persönlichen Erfüllung der Dienstpflicht;
+- b) veranlagt und bezieht die Ersatzabgabe.
+
+<sup>2</sup> Sie kann den Entscheid über die Dispensation von der Erfüllung der persönlichen Dienstpflicht sowie die Veranlagung und den Bezug der Ersatzabgabe ihren regionalen Organisationen übertragen.
+
+<sup>3</sup> Die zuständige Organisation ist berechtigt, im Bereich ihrer Vollzugszuständigkeit durch Verfügung zu handeln.
+
+<sup>4</sup> Verfügungen der zuständigen Organisation können mit Rekurs beim zuständigen Departement angefochten werden.
+
+###### Art. 50l\* Beiträge des Kantons
+
+<sup>1</sup> Der Kanton kann der Standesorganisation einen jährlichen Beitrag an die Organisation und Durchführung des Notfalldienstes gewähren.
+
+<sup>2</sup> Er kann der Standesorganisation Beiträge gewähren:
+
+- a) an die Entwicklung von neuen Modellen der ambulanten Notfallversorgung;
+- b) für Pilotprojekte, in denen Modelle der ambulanten Notfallversorgung erprobt werden;
+- c) für die Entwicklung und Umsetzung von Massnahmen zur Koordination zwischen dem Notfalldienst und der stationären Notfallversorgung.
 
 ## (3.2.) 2. Private Einrichtungen
 
@@ -487,7 +564,7 @@ als Gesetz:[^4]
 
 ###### Art. 52<sup>quinquies</sup>\* …
 
-###### Art. 52<sup>sexies</sup>\* b) Rauchzimmer[^22]
+###### Art. 52<sup>sexies</sup>\* b) Rauchzimmer[^26]
 
 <sup>1</sup> Rauchzimmer sind abgeschlossene Nebenräume des Betriebs ohne eigene Ausschankeinrichtung wie Buffet oder Bar.
 
@@ -502,7 +579,7 @@ als Gesetz:[^4]
 
 ###### Art. 53<sup>bis</sup>\* Schutz vor Schall und Laser
 
-<sup>1</sup> Die politische Gemeinde vollzieht die Bundesgesetzgebung über den Schutz des Publikums von Veranstaltungen vor gesundheitsgefährdenden Schalleinwirkungen und Laserstrahlen.[^23]
+<sup>1</sup> Die politische Gemeinde vollzieht die Bundesgesetzgebung über den Schutz des Publikums von Veranstaltungen vor gesundheitsgefährdenden Schalleinwirkungen und Laserstrahlen.[^27]
 
 ###### Art. 54 Örtliche Vorkehren
 
@@ -512,23 +589,23 @@ als Gesetz:[^4]
 
 ###### Art. 54<sup>bis</sup>\* Vollzug
 
-<sup>1</sup> Die eidgenössische Heilmittelgesetzgebung[^24] wird vollzogen durch:
+<sup>1</sup> Die eidgenössische Heilmittelgesetzgebung[^28] wird vollzogen durch:
 
 - a) die Kantonsapotheke;
-- b) das Amt für Gesundheits- und Verbraucherschutz, soweit dies die eidgenössische Heilmittelgesetzgebung vorsieht.[^25]
+- b) das Amt für Gesundheits- und Verbraucherschutz, soweit dies die eidgenössische Heilmittelgesetzgebung vorsieht.[^29]
 
 <sup>2</sup> Das zuständige Departement kann Vollzugsaufgaben regionalen oder anderen kantonalen Inspektoraten übertragen.
 
 ###### Art. 54<sup>ter</sup>\* Verordnungsrecht
 
-<sup>1</sup> Die Regierung regelt durch Verordnung den Vollzug der eidgenössischen Heilmittelgesetzgebung[^26], namentlich:
+<sup>1</sup> Die Regierung regelt durch Verordnung den Vollzug der eidgenössischen Heilmittelgesetzgebung[^30], namentlich:
 
-- a) Abgabe von Arzneimitteln im Detailhandel;[^27]
-- b) Abgabe und Anwendung bei der Berufsausübung;[^28]
-- c) Abgabe von Tierarzneimitteln;[^29]
-- d) Herstellung von Arzneimitteln in kleinen Mengen;[^30]
-- e) Lagerung von Blut und Blutprodukten;[^31]
-- f) klinische Versuche mit Heilmitteln.[^32]
+- a) Abgabe von Arzneimitteln im Detailhandel;[^31]
+- b) Abgabe und Anwendung bei der Berufsausübung;[^32]
+- c) Abgabe von Tierarzneimitteln;[^33]
+- d) Herstellung von Arzneimitteln in kleinen Mengen;[^34]
+- e) Lagerung von Blut und Blutprodukten;[^35]
+- f) klinische Versuche mit Heilmitteln.[^36]
 
 <sup>2</sup> Zum Detailhandel gehören:
 
@@ -552,7 +629,7 @@ als Gesetz:[^4]
 
 <sup>1</sup> Die Kontrollorgane können jederzeit und ohne Voranmeldung Proben erheben sowie in Bestell- und Lieferscheine, Buchhaltungen, Anbau- und Abnahmeverträge und weitere Unterlagen, die im Zusammenhang mit dem Hanfanbau stehen, Einsicht nehmen.
 
-<sup>2</sup> Unabhängig von einem Strafverfahren nach Art. 55 Bst. d dieses Erlasses oder wegen Verstössen gegen das eidgenössische Betäubungsmittelgesetz vom 3. Oktober 1951[^33] kann die zuständige Behörde den angepflanzten Hanf bei einer Verletzung der Meldepflicht:
+<sup>2</sup> Unabhängig von einem Strafverfahren nach Art. 55 Bst. d dieses Erlasses oder wegen Verstössen gegen das eidgenössische Betäubungsmittelgesetz vom 3. Oktober 1951[^37] kann die zuständige Behörde den angepflanzten Hanf bei einer Verletzung der Meldepflicht:
 
 - a) beschlagnahmen;
 - b) vernichten, wenn keine oder keine sofortige gesetzeskonforme Verwertung möglich ist.
@@ -578,29 +655,29 @@ als Gesetz:[^4]
 
 ###### Art. 56 Beschlagnahme
 
-<sup>1</sup> Das zuständige Departement[^34] kann bei Gefahr für die öffentliche Gesundheit beschlagnahmen:
+<sup>1</sup> Das zuständige Departement[^38] kann bei Gefahr für die öffentliche Gesundheit beschlagnahmen:
 
 - a) Einrichtungen oder Geräte, die einer verbotenen Tätigkeit dienen oder gedient haben;
 - b) Stoffe, die unrechtmässig abgegeben worden oder zur unrechtmässigen Abgabe bestimmt sind.
 
 <sup>2</sup> Es verfügt die Rückgabe, sobald keine Gefahr mehr besteht. Ist mit einer dauernden Gefahr zu rechnen, so verfügt es die Verwertung oder die Vernichtung. Der Eigentümer erhält den Verwertungserlös nach Abzug der Kosten.
 
-<sup>3</sup> Die Gesetzgebung über die Strafrechtspflege[^35] bleibt vorbehalten.
+<sup>3</sup> Die Gesetzgebung über die Strafrechtspflege[^39] bleibt vorbehalten.
 
 ###### Art. 57 Aufhebung bisherigen Rechts
 
 <sup>1</sup> Es werden aufgehoben:
 
-- a) das Gesetz über das Sanitätswesen vom 1. Januar 1894;[^36]
-- b) das Nachtragsgesetz zum Gesetz über das Sanitätswesen vom 27. Dezember 1926;[^37]
-- c) das Gesetz betreffend Schutzpockenimpfung vom 4. Januar 1886;[^38]
-- d) der Grossratsbeschluss betreffend Einteilung der Physikatsbezirke vom 14. Mai 1945.[^39]
+- a) das Gesetz über das Sanitätswesen vom 1. Januar 1894;[^40]
+- b) das Nachtragsgesetz zum Gesetz über das Sanitätswesen vom 27. Dezember 1926;[^41]
+- c) das Gesetz betreffend Schutzpockenimpfung vom 4. Januar 1886;[^42]
+- d) der Grossratsbeschluss betreffend Einteilung der Physikatsbezirke vom 14. Mai 1945.[^43]
 
-###### Art. 58 [^40]
+###### Art. 58 [^44]
 
-###### Art. 59 [^41]
+###### Art. 59 [^45]
 
-###### Art. 60 [^42]
+###### Art. 60 [^46]
 
 ###### Art. 61 Übergangsbestimmungen a) Privatapotheken
 
@@ -612,6 +689,14 @@ als Gesetz:[^4]
 
 - a) einen anderen Beruf der Gesundheitspflege ausgeübt hat und ihn gemäss Art. 46 dieses Gesetzes weiterhin ausüben will;
 - b) eine private Einrichtung betrieben hat und sie gemäss Art. 51 dieses Gesetzes weiterhin betreiben will.
+
+###### Art. 62a\* c) des XV. Nachtrags vom 27. Januar 2026
+
+<sup>1</sup> Die Ersatzabgabe nach Art. 50e ff. dieses Erlasses ist für das Kalenderjahr, in dem dieser Nachtrag in Vollzug tritt, pro rata temporis geschuldet.
+
+<sup>2</sup> Gesuche um Dispensation vom Notfalldienst, die bei Vollzugsbeginn dieses Nachtrags bei einer Standesorganisation oder einer regionalen Organisation hängig sind, werden nach neuem Recht weitergeführt.
+
+<sup>3</sup> Die Anfechtung von Verfügungen einer Standesorganisation betreffend Dispensation, die bei Vollzugsbeginn dieses Erlasses bereits eröffnet wurden, richtet sich nach Art. 50<sup>bis</sup> bis 50<sup>quinquies</sup> dieses Erlasses in der Fassung vor Vollzugsbeginn dieses Nachtrags.
 
 ###### Art. 63 Vereinbarungen und Verträge
 
@@ -684,10 +769,27 @@ nGS 15–33
 | Art. 50 | Artikeltitel geändert | 2017-060 | 27.06.2017 | 01.01.2018 |
 | Art. 50, Abs. 1 | geändert | 2017-060 | 27.06.2017 | 01.01.2018 |
 | Art. 50<sup>bis</sup> | eingefügt | 2017-060 | 27.06.2017 | 01.01.2018 |
+| Art. 50<sup>bis</sup> | aufgehoben | 2026-006 | 27.01.2026 | 01.03.2026 |
 | Art. 50<sup>ter</sup> | eingefügt | 2017-060 | 27.06.2017 | 01.01.2018 |
+| Art. 50<sup>ter</sup> | aufgehoben | 2026-006 | 27.01.2026 | 01.03.2026 |
 | Art. 50<sup>quater</sup> | eingefügt | 2017-060 | 27.06.2017 | 01.01.2018 |
+| Art. 50<sup>quater</sup> | aufgehoben | 2026-006 | 27.01.2026 | 01.03.2026 |
 | Art. 50<sup>quinquies</sup> | eingefügt | 2017-060 | 27.06.2017 | 01.01.2018 |
+| Art. 50<sup>quinquies</sup> | aufgehoben | 2026-006 | 27.01.2026 | 01.03.2026 |
 | Art. 50<sup>sexies</sup> | eingefügt | 2017-060 | 27.06.2017 | 01.01.2018 |
+| Art. 50<sup>sexies</sup> | aufgehoben | 2026-006 | 27.01.2026 | 01.03.2026 |
+| Art. 50a | eingefügt | 2026-006 | 27.01.2026 | 01.03.2026 |
+| Art. 50b | eingefügt | 2026-006 | 27.01.2026 | 01.03.2026 |
+| Art. 50c | eingefügt | 2026-006 | 27.01.2026 | 01.03.2026 |
+| Art. 50d | eingefügt | 2026-006 | 27.01.2026 | 01.03.2026 |
+| Art. 50e | eingefügt | 2026-006 | 27.01.2026 | 01.03.2026 |
+| Art. 50f | eingefügt | 2026-006 | 27.01.2026 | 01.03.2026 |
+| Art. 50g | eingefügt | 2026-006 | 27.01.2026 | 01.03.2026 |
+| Art. 50h | eingefügt | 2026-006 | 27.01.2026 | 01.03.2026 |
+| Art. 50i | eingefügt | 2026-006 | 27.01.2026 | 01.03.2026 |
+| Art. 50j | eingefügt | 2026-006 | 27.01.2026 | 01.03.2026 |
+| Art. 50k | eingefügt | 2026-006 | 27.01.2026 | 01.03.2026 |
+| Art. 50l | eingefügt | 2026-006 | 27.01.2026 | 01.03.2026 |
 | Art. 51 | geändert | 44–81 | 28.07.2009 | *keine Angabe* |
 | Art. 52<sup>bis</sup> | geändert | 43–56 | 22.01.2008 | *keine Angabe* |
 | Art. 52<sup>ter</sup> | eingefügt | 41–51 | 01.08.2006 | *keine Angabe* |
@@ -705,6 +807,7 @@ nGS 15–33
 | Art. 54<sup>quinquies</sup> | eingefügt | 44–81 | 28.07.2009 | *keine Angabe* |
 | Art. 54<sup>sexies</sup> | eingefügt | 44–81 | 28.07.2009 | *keine Angabe* |
 | Art. 55 | geändert | 42–30 | 21.11.2006 | *keine Angabe* |
+| Art. 62a | eingefügt | 2026-006 | 27.01.2026 | 01.03.2026 |
 | Art. 63, Abs. 1 | geändert | 33–68 | 18.06.1998 | *keine Angabe* |
 | Art. 64, Abs. 1 | geändert | 33–68 | 18.06.1998 | *keine Angabe* |
 
@@ -792,6 +895,24 @@ nGS 15–33
 | 25.06.2024 | 01.01.2025 | Art. 18 | Artikeltitel geändert | 2024-028 |
 | 25.06.2024 | 01.01.2025 | Art. 18, Abs. 1 | geändert | 2024-028 |
 | 25.06.2024 | 01.01.2025 | Art. 21<sup>ter</sup> | eingefügt | 2024-028 |
+| 27.01.2026 | 01.03.2026 | Art. 50<sup>bis</sup> | aufgehoben | 2026-006 |
+| 27.01.2026 | 01.03.2026 | Art. 50<sup>ter</sup> | aufgehoben | 2026-006 |
+| 27.01.2026 | 01.03.2026 | Art. 50<sup>quater</sup> | aufgehoben | 2026-006 |
+| 27.01.2026 | 01.03.2026 | Art. 50<sup>quinquies</sup> | aufgehoben | 2026-006 |
+| 27.01.2026 | 01.03.2026 | Art. 50<sup>sexies</sup> | aufgehoben | 2026-006 |
+| 27.01.2026 | 01.03.2026 | Art. 50a | eingefügt | 2026-006 |
+| 27.01.2026 | 01.03.2026 | Art. 50b | eingefügt | 2026-006 |
+| 27.01.2026 | 01.03.2026 | Art. 50c | eingefügt | 2026-006 |
+| 27.01.2026 | 01.03.2026 | Art. 50d | eingefügt | 2026-006 |
+| 27.01.2026 | 01.03.2026 | Art. 50e | eingefügt | 2026-006 |
+| 27.01.2026 | 01.03.2026 | Art. 50f | eingefügt | 2026-006 |
+| 27.01.2026 | 01.03.2026 | Art. 50g | eingefügt | 2026-006 |
+| 27.01.2026 | 01.03.2026 | Art. 50h | eingefügt | 2026-006 |
+| 27.01.2026 | 01.03.2026 | Art. 50i | eingefügt | 2026-006 |
+| 27.01.2026 | 01.03.2026 | Art. 50j | eingefügt | 2026-006 |
+| 27.01.2026 | 01.03.2026 | Art. 50k | eingefügt | 2026-006 |
+| 27.01.2026 | 01.03.2026 | Art. 50l | eingefügt | 2026-006 |
+| 27.01.2026 | 01.03.2026 | Art. 62a | eingefügt | 2026-006 |
 
 [^1]: ABl 1978, 747.
 [^2]: Aufgehoben, nGS 25–61 (sGS 111.1).
@@ -812,26 +933,30 @@ nGS 15–33
 [^17]: BG über die universitären Medizinalberufe vom 23. Juni 2006, SR 811.11.
 [^18]: Art. 30 Abs. 2 des BG über Arzneimittel und Medizinprodukte vom 1. Dezember 2000, SR 812.21.
 [^19]: BG über die universitären Medizinalberufe vom 23. Juni 2006, SR 811.11.
-[^20]: Siehe auch Art. 2 des BG über die universitären Medizinalberufe vom 23. Juni 2006, SR 811.11.
-[^21]: sGS 951.1.
-[^22]: Im ursprünglichen Erlasstext des XII. Nachtrags zum Gesundheitsgesetz (nGS 214-011) war diese Bestimmung mit Art. 52quinquies bezeichnet. Da die erneute Verwendung einer aufgehobenen Bestimmung aus technischen Gründen seit Oktober 2013 nicht mehr möglich ist, wird sie hier als Art. 52sexies bezeichnet und mit einem nächsten Nachtrag formell umbenannt.
-[^23]: EidgV über den Schutz des Publikums von Veranstaltungen vor gesundheitsgefährdenden Schalleinwirkungen und Laserstrahlen vom 28. Februar 2007, SR 814.49.
-[^24]: SR 812.2.
-[^25]: Art. 30 und 37 der eidg Tierarzneimittelverordnung vom 18. August 2004, SR 812.212.27.
-[^26]: SR 812.2.
-[^27]: Art. 30 des BG über Arzneimittel und Medizinprodukte vom 15. Dezember 2000, SR 812.21; Art. 6 der eidg Arzneimittelbewilligungsverordnung vom 17. Oktober 2001, SR 812.212.1.
-[^28]: Art. 27a der eidg Arzneimittelverordnung vom 17. Oktober 2001, SR 812.212.21.
-[^29]: SR 812.212.27.
-[^30]: Art. 9 Abs. 2 Bst. a, b und c des BG über Arzneimittel und Medizinprodukte vom 15. Dezember 2000, SR 812.21.
-[^31]: Art. 34 Abs. 4 des BG über Arzneimittel und Medizinprodukte vom 15. Dezember 2000, SR 812.21.
-[^32]: Art. 57 Abs. 4 des BG über Arzneimittel und Medizinprodukte vom 15. Dezember 2000, SR 812.21.
-[^33]: SR 812.121.
-[^34]: Gesundheitsdepartement; Art. 26<sup>bis</sup> GeschR, sGS 141.3.
-[^35]: sGS 962.
-[^36]: bGS 2, 3 (sGS 311.1).
-[^37]: bGS 2, 14 (sGS 311.11).
-[^38]: bGS 2, 55 (sGS 313.3).
-[^39]: bGS 2, 15 (sGS 311.15).
-[^40]: Änderungen bisherigen Rechts werden nicht aufgeführt.
-[^41]: Änderungen bisherigen Rechts werden nicht aufgeführt.
-[^42]: Änderungen bisherigen Rechts werden nicht aufgeführt.
+[^20]: SR 811.11.
+[^21]: sGS 320.1.
+[^22]: SR 831.10.
+[^23]: SR 811.11.
+[^24]: Art. 9 des Bundesgesetzes über die Alters- und Hinterlassenenversicherung vom 20. Dezember 1946, SR 831.10, und Art. 25 der eidgenössischen Verordnung über die Alters- und Hinterlassenenversicherung vom 31. Oktober 1947, SR 831.101.
+[^25]: Art. 9 des Bundesgesetzes über die Alters- und Hinterlassenenversicherung vom 20. Dezember 1946, SR 831.10, und Art. 25 der eidgenössischen Verordnung über die Alters- und Hinterlassenenversicherung vom 31. Oktober 1947, SR 831.101.
+[^26]: Im ursprünglichen Erlasstext des XII. Nachtrags zum Gesundheitsgesetz (nGS 214-011) war diese Bestimmung mit Art. 52quinquies bezeichnet. Da die erneute Verwendung einer aufgehobenen Bestimmung aus technischen Gründen seit Oktober 2013 nicht mehr möglich ist, wird sie hier als Art. 52sexies bezeichnet und mit einem nächsten Nachtrag formell umbenannt.
+[^27]: EidgV über den Schutz des Publikums von Veranstaltungen vor gesundheitsgefährdenden Schalleinwirkungen und Laserstrahlen vom 28. Februar 2007, SR 814.49.
+[^28]: SR 812.2.
+[^29]: Art. 30 und 37 der eidg Tierarzneimittelverordnung vom 18. August 2004, SR 812.212.27.
+[^30]: SR 812.2.
+[^31]: Art. 30 des BG über Arzneimittel und Medizinprodukte vom 15. Dezember 2000, SR 812.21; Art. 6 der eidg Arzneimittelbewilligungsverordnung vom 17. Oktober 2001, SR 812.212.1.
+[^32]: Art. 27a der eidg Arzneimittelverordnung vom 17. Oktober 2001, SR 812.212.21.
+[^33]: SR 812.212.27.
+[^34]: Art. 9 Abs. 2 Bst. a, b und c des BG über Arzneimittel und Medizinprodukte vom 15. Dezember 2000, SR 812.21.
+[^35]: Art. 34 Abs. 4 des BG über Arzneimittel und Medizinprodukte vom 15. Dezember 2000, SR 812.21.
+[^36]: Art. 57 Abs. 4 des BG über Arzneimittel und Medizinprodukte vom 15. Dezember 2000, SR 812.21.
+[^37]: SR 812.121.
+[^38]: Gesundheitsdepartement; Art. 26<sup>bis</sup> GeschR, sGS 141.3.
+[^39]: sGS 962.
+[^40]: bGS 2, 3 (sGS 311.1).
+[^41]: bGS 2, 14 (sGS 311.11).
+[^42]: bGS 2, 55 (sGS 313.3).
+[^43]: bGS 2, 15 (sGS 311.15).
+[^44]: Änderungen bisherigen Rechts werden nicht aufgeführt.
+[^45]: Änderungen bisherigen Rechts werden nicht aufgeführt.
+[^46]: Änderungen bisherigen Rechts werden nicht aufgeführt.
