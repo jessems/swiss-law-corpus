@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "740.11"
 title: "Wasserbauverordnung"
 lang: "de"
-version: "2017-06-01"
-source: "https://gdb.ow.ch/api/de/texts_of_law/740.11/versions/1704/show_as_json"
+version: "2026-03-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/740.11/versions/1985/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12653"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Wasserbauverordnung
 
 (WBV)
 
-vom 31.05.2001 (Stand 01.06.2017)
+vom 31.05.2001 (Stand 01.03.2026)
 
 Der Kantonsrat des Kantons Obwalden,
 
@@ -83,19 +83,20 @@ beschliesst:
 - c. eine Übersicht über die bestehende Naturgefahrensituation, die möglichen Schäden und die gewählten Schutzziele;
 - d. die Beurteilung der Notwendigkeit der baulichen Massnahmen und deren Auswirkungen;
 - e. den allfälligen Bericht über die Umweltverträglichkeit;
-- f. Angaben über die Vereinbarkeit mit der Richt- und Nutzungsplanung.
+- f. \* Angaben über die Vereinbarkeit mit der Richt- und Nutzungsplanung;
+- g. \* Anpassungen der Bau- und Zonenordnung.
 
 <sup>2</sup> Das zuständige Departement kann weitere Unterlagen, das Aufstellen eines Baugespanns und dergleichen verlangen sowie eine Planungszone verfügen. Es sorgt für die Koordination unter den zuständigen kantonalen und eidgenössischen Amtsstellen.
 
 ###### Art. 6 Bekanntmachung
 
-<sup>1</sup> Nach der Vorprüfung durch das zuständige Departement ist das Ausführungsprojekt in der betreffenden Gemeinde während zehn Tagen öffentlich aufzulegen und gleichzeitig im Amtsblatt unter Hinweis auf die Einsprachemöglichkeit bekannt zu machen.
+<sup>1</sup> Nach der Vorprüfung durch das zuständige Departement ist das Ausführungsprojekt in der betreffenden Gemeinde während 30 Tagen öffentlich aufzulegen und gleichzeitig im Amtsblatt unter Hinweis auf die Einsprachemöglichkeit bekannt zu machen. \*
 
 <sup>2</sup> Der Gemeinderat stellt die Einsprachen zusammen mit seiner Vernehmlassung umgehend dem zuständigen Departement zu.
 
 ###### Art. 7 Genehmigung
 
-<sup>1</sup> Das zuständige Departement holt die erforderlichen kantonalen und eidgenössischen Bewilligungen ein, hört vom Vorhaben betroffene Departemente oder Amtsstellen an, entscheidet über die Einsprachen, soweit diese nicht gütlich erledigt werden können, und genehmigt anschliessend das Ausführungsprojekt.
+<sup>1</sup> Das zuständige Departement holt die erforderlichen kantonalen und eidgenössischen Bewilligungen ein, hört vom Vorhaben betroffene Departemente oder Amtsstellen an, entscheidet über die Einsprachen, soweit diese nicht gütlich erledigt werden können und genehmigt anschliessend das Ausführungsprojekt sowie mit dem Projekt verbundene Anpassungen der Bau- und Zonenordnung. \*
 
 <sup>2</sup> Nach erfolgter Genehmigung stellt das zuständige Departement beim zuständigen Bundesamt das Gesuch um die bundesrechtliche Genehmigung des Projektes und um Abgeltungen oder Finanzhilfen[^2]. Liegt noch kein Beschluss über einen Kantonsbeitrag vor, so ist ein entsprechender Antrag zu unterbreiten. Vorbehalten bleibt die Regelung in einer Programmvereinbarung zwischen dem Bund und dem Kanton. \*
 
@@ -233,7 +234,8 @@ geändert durch
 
 - das Gesetz über die Umsetzung der Neuverteilung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA) vom 29. Juni 2007, in Kraft seit 1. Januar 2008 (OGS 2007, 38),
 - die Verordnung über die Schifffahrt vom 4. Dezember 2008, in Kraft seit 15. Januar 2009 (OGS 2008, 111),
-- Nachtrag zum Gesetz betreffend die Einführung des Schweizerischen Zivilgesetzbuches vom 1. Dezember 2016 (OGS 2016, 79), Botschaft und Vorlage des Regierungsrats vom 16. August 2016 (22.16.02), Kantonsratssitzung vom 26. Oktober und 1. Dezember 2016, vom Eidgenössischen Justiz- und Polizeidepartement genehmigt am 16. Februar 2016, in Kraft seit 1. Juni 2017 (OGS 2017, 26)
+- Nachtrag zum Gesetz betreffend die Einführung des Schweizerischen Zivilgesetzbuches vom 1. Dezember 2016 (OGS 2016, 79), Botschaft und Vorlage des Regierungsrats vom 16. August 2016 (22.16.02), Kantonsratssitzung vom 26. Oktober und 1. Dezember 2016, vom Eidgenössischen Justiz- und Polizeidepartement genehmigt am 16. Februar 2016, in Kraft seit 1. Juni 2017 (OGS 2017, 26),
+- Planungs- und Baugesetz vom 4. Dezember 2025 (OGS 2026, 002), Botschaft und Vorlage des Regierungsrats vom 29. April 2025, Kantonsratsitzungen vom 23. Oktober und 4. Dezember 2025 (22.25.05), in Kraft seit 1. März 2026
 
 OGS 2001, 82
 
@@ -248,6 +250,10 @@ OGS 2001, 82
 | 04.12.2008 | 15.01.2009 | Art. 9 Abs. 1 | geändert | OGS 2008, 111 |
 | 01.12.2016 | 01.06.2017 | Art. 11 Abs. 2 | geändert | OGS 2016, 79 |
 | 01.12.2016 | 01.06.2017 | Art. 18 Abs. 1 | geändert | OGS 2016, 79 |
+| 04.12.2025 | 01.03.2026 | Art. 5 Abs. 1, f. | geändert | 2026, 002 |
+| 04.12.2025 | 01.03.2026 | Art. 5 Abs. 1, g. | eingefügt | 2026, 002 |
+| 04.12.2025 | 01.03.2026 | Art. 6 Abs. 1 | geändert | 2026, 002 |
+| 04.12.2025 | 01.03.2026 | Art. 7 Abs. 1 | geändert | 2026, 002 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -256,6 +262,10 @@ OGS 2001, 82
 | Erlass | 31.05.2001 | 01.01.2002 | Erstfassung | OGS 2001, 82 |
 | Art. 4 Abs. 1 | 29.06.2007 | 01.01.2008 | geändert | OGS 2007, 38 |
 | Art. 4 Abs. 3 | 29.06.2007 | 01.01.2008 | geändert | OGS 2007, 38 |
+| Art. 5 Abs. 1, f. | 04.12.2025 | 01.03.2026 | geändert | 2026, 002 |
+| Art. 5 Abs. 1, g. | 04.12.2025 | 01.03.2026 | eingefügt | 2026, 002 |
+| Art. 6 Abs. 1 | 04.12.2025 | 01.03.2026 | geändert | 2026, 002 |
+| Art. 7 Abs. 1 | 04.12.2025 | 01.03.2026 | geändert | 2026, 002 |
 | Art. 7 Abs. 2 | 29.06.2007 | 01.01.2008 | geändert | OGS 2007, 38 |
 | Art. 9 Abs. 1 | 04.12.2008 | 15.01.2009 | geändert | OGS 2008, 111 |
 | Art. 11 Abs. 2 | 01.12.2016 | 01.06.2017 | geändert | OGS 2016, 79 |
