@@ -4,8 +4,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2021/802"
 title: "Verordnung des BLW vom 30. November 2021 über die Einschätzung und Klassifizierung von Tieren der Rindvieh-, Schweine-, Pferde-, Schaf- und Ziegengattung (EKV-BLW)"
 short: "EKV-BLW"
 lang: "de"
-version: "2025-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/802/20250101/de/xml/fedlex-data-admin-ch-eli-cc-2021-802-20250101-de-xml-3.xml"
+version: "2026-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/802/20260301/de/xml/fedlex-data-admin-ch-eli-cc-2021-802-20260301-de-xml.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Verordnung des BLW<br>über die Einschätzung und Klassifizierung von Tieren <br
 
 (EKV-BLW)
 
-vom 30. November 2021 (Stand am 1. Januar 2025)
+vom 30. November 2021 (Stand am 1. März 2026)
 
 Das Bundesamt für Landwirtschaft (BLW),
 
@@ -110,11 +110,11 @@ Die Schlacht- und Masttiere werden unter Berücksichtigung von Alter, Geschlecht
 |---|---|
 | Kälber bis 240 Tage | KV |
 | Jungvieh bis 300 Tage, wenn für Weitermast verwendet; die Einteilung in diese Kategorie darf nur auf überwachten öffentlichen Märkten vorgenommen werden. | JB |
-| Stiere (Muni) 241–540 Tage | MT |
-| Stiere (Muni) älter als 540 Tage und Ochsen älter als 730 Tage | MA |
-| Ochsen 241–730 Tage | OB |
-| Rinder 241–900 Tage, nicht gekalbt | RG |
-| Kühe und Rinder älter als 900 Tage sowie gekalbte Rinder bis 900 Tage | VK |
+| Stiere (Muni) 241–600 Tage | MT |
+| Stiere (Muni) älter als 600 Tage | MA |
+| Ochsen älter als 240 Tage | OB |
+| Rinder 241–900 Tage | RG |
+| Kühe älter als 240 Tage und Rinder älter als 900 Tage | VK |
 
 ### 2.2 Bestimmung der Handelsklasse
 
