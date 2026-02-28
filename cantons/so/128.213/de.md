@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "128.213"
 title: "Juristische Prüfungsverordnung"
 lang: "de"
-version: "2026-01-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/128.213/versions/5545/show_as_json"
+version: "2026-03-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/128.213/versions/5603/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15865"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Juristische Prüfungsverordnung
 
 (JPV)
 
-Vom 04.07.2000 (Stand 01.01.2026)
+Vom 04.07.2000 (Stand 01.03.2026)
 
 Der Regierungsrat des Kantons Solothurn
 
@@ -48,9 +48,9 @@ beschliesst:
 <sup>1</sup> Zur Notariatsprüfung wird zugelassen, wer sich ausweist über:
 
 - a) das Schweizer Bürgerrecht;
-- b) Wohnsitz im Kanton Solothurn während mindestens zwei Jahren seit Vollendung des 18. Altersjahres;
+- b)\* …
 - c) Arbeit von 3 Jahren auf einer solothurnischen Amtschreiberei (Notariat, Grundbuchamt, Erbschaftsamt, Handelsregister, Betreibungs- und Konkursamt);
-- d)\* den lückenlosen Besuch der Ausbildung gemäss der Verordnung über Seminarkurse für Angestellte der Amtschreibereien zur Vorbereitung auf die solothurnische Notariatsprüfung vom 7. Juni 2005[^5];
+- d)\* den lückenlosen Besuch der Ausbildung gemäss der Verordnung über Seminarkurse für Angestellte der Amtschreibereien zur Vorbereitung auf die solothurnische Notariatsprüfung vom 7. Juni 2005[^5], wobei das Departement in begründeten Ausnahmefällen geringfügige Abweichungen von dieser Voraussetzung bewilligen kann;
 - e)\* die Empfehlung in fachlicher Hinsicht durch die Konferenz der Fachlehrkräfte.
 
 <sup>2</sup> Zur Notariatsprüfung wird ferner zugelassen, wer sich ausweist über:
@@ -307,6 +307,8 @@ GS 95, 178
 | 25.03.2025 | 01.06.2025 | § 5 Abs. 3 | geändert | GS 2025, 9 |
 | 25.03.2025 | 01.06.2025 | § 13 Abs. 3 | geändert | GS 2025, 9 |
 | 25.03.2025 | 01.06.2025 | § 23<sup>quater</sup> | eingefügt | GS 2025, 9 |
+| 17.11.2025 | 01.03.2026 | § 4 Abs. 1, b) | aufgehoben | GS 2025, 46 |
+| 17.11.2025 | 01.03.2026 | § 4 Abs. 1, d) | geändert | GS 2025, 46 |
 
 # \* Änderungstabelle - Nach Artikel
 
@@ -319,7 +321,9 @@ GS 95, 178
 | § 3 | 17.12.2024 | 01.01.2026 | aufgehoben | GS 2024, 49 |
 | § 3 Abs. 1, b) | 22.04.2008 | 01.07.2008 | geändert | - |
 | § 3 Abs. 1, c) | 22.04.2008 | 01.07.2008 | geändert | - |
+| § 4 Abs. 1, b) | 17.11.2025 | 01.03.2026 | aufgehoben | GS 2025, 46 |
 | § 4 Abs. 1, d) | 26.09.2006 | 01.01.2007 | geändert | - |
+| § 4 Abs. 1, d) | 17.11.2025 | 01.03.2026 | geändert | GS 2025, 46 |
 | § 4 Abs. 1, e) | 26.09.2006 | 01.01.2007 | eingefügt | - |
 | § 4 Abs. 2, c) | 26.09.2006 | 01.01.2007 | geändert | - |
 | § 4<sup>bis</sup> | 24.02.2009 | 01.05.2009 | eingefügt | - |
