@@ -4,8 +4,8 @@ sr: "0.814.288.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/1988/1652_1652_1652"
 title: "Protokoll von 1978 zu den Internationalen Übereinkommen von 1973 zur Verhütung der Meeresverschmutzung durch Schiffe, vom 17. Februar 1978 (mit Anlagen)"
 lang: "de"
-version: "2026-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1652_1652_1652/20260101/de/xml/fedlex-data-admin-ch-eli-cc-1988-1652_1652_1652-20260101-de-xml-2.xml"
+version: "2026-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1652_1652_1652/20260301/de/xml/fedlex-data-admin-ch-eli-cc-1988-1652_1652_1652-20260301-de-xml.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Protokoll von 1978 <br>zu dem Internationalen Übereinkommen von 1973 <br>zur Ve
 
 Abgeschlossen in London am 17. Februar 1978 <br>Von der Bundesversammlung genehmigt am 9. März 1987[^1] <br>Schweizerische Beitrittsurkunde hinterlegt am 15. Dezember 1987 <br>In Kraft getreten für die Schweiz am 15. März 1988
 
-(Stand am 1. Januar 2026)
+(Stand am 1. März 2026)
 
 Die Vertragsparteien dieses Protokolls,
 
@@ -641,11 +641,11 @@ Geltungsbereich am 20. November 2024
 | * Vorbehalte und Erklärungen.** Einwendungen.Die Vorbehalte, Erklärungen und Einwendungen werden in der AS nicht veröffentlicht. Diese Informationen sowie jene über die Annahme der fakultativen Anlagen I–VI durch die Vertragsstaaten können in englischer Sprache auf der Internetseite der Internationalen Seeschifffahrtsorganisation (IMO): www.imo.org/fr > Qui nous sommes > Conventions > État des conventions > Status Book eingesehen oder bei der Direktion für Völkerrecht, <br>Sektion Staatsverträge, 3003 Bern, bezogen werden. |  |  |  |  |
 
 [^1]: Art. 3 Bst. a des BB vom 17. Feb. 1978 (AS 1988 1240)
-[^2]: Diese Anlage und ihre Änderungen sind in der AS nicht veröffentlicht (AS 1989 636; 1993 2522; 2024 618; 2025 286). Die englischen Texte können auf der Internetseite der Internationalen Seeschifffahrts-Organisation (IMO): www.imo.org/en/KnowledgeCentre/IndexofIMOResolutions/Pages/Default.aspx eingesehen werden. Dort werden sie in den Resolutionen des zuständigen IMO-Komitees jeweils nachgeführt. Der französische Text sowie eine konsolidierte englische Version können beim Schweizerischen Seeschifffahrtsamt, Elisabethenstrasse 33, 4010 Basel, eingesehen werden.
+[^2]: Diese Anlage und ihre Änderungen sind in der AS nicht veröffentlicht (AS 1989 636; 1993 2522; 2024 618; 2025 286, 847). Die englischen Texte können auf der Internetseite der Internationalen Seeschifffahrts-Organisation (IMO): www.imo.org/en/KnowledgeCentre/IndexofIMOResolutions/Pages/Default.aspx eingesehen werden. Dort werden sie in den Resolutionen des zuständigen IMO-Komitees jeweils nachgeführt. Der französische Text sowie eine konsolidierte englische Version können beim Schweizerischen Seeschifffahrtsamt, Elisabethenstrasse 33, 4010 Basel, eingesehen werden.
 [^3]: Die Organisation führt ab 22. Mai 1982 den Namen «Internationale Seeschiffahrts-Organisation».
 [^4]: SR 0.120
 [^5]: SR 0.814.288.1
-[^6]: Diese Anlagen und ihre Änderungen sind in der AS nicht veröffentlicht (AS 1989 866; 1990 1366; 1991 2077; 1992 937; 1996 943; 2003 3229; 2013 5525; 2024 618). Die englischen Texte können auf der Internetseite der Internationalen Seeschifffahrts-Organisation (IMO): www.imo.org/en/KnowledgeCentre/IndexofIMOResolutions/Pages/Default.aspx eingesehen werden. Die französischen Texte sowie eine konsolidierte englische Version können beim Schweizerischen Seeschifffahrtsamt, Elisabethenstrasse 31, 4010 Basel eingesehen werden.
+[^6]: Diese Anlagen und ihre Änderungen sind in der AS nicht veröffentlicht (AS 1989 866; 1990 1366; 1991 2077; 1992 937; 1996 943; 2003 3229; 2013 5525; 2024 618; 2025 286, 847). Die englischen Texte können auf der Internetseite der Internationalen Seeschifffahrts-Organisation (IMO): www.imo.org/en/KnowledgeCentre/IndexofIMOResolutions/Pages/Default.aspx eingesehen werden. Die französischen Texte sowie eine konsolidierte englische Version können beim Schweizerischen Seeschifffahrtsamt, Elisabethenstrasse 33, 4010 Basel eingesehen werden.
 [^7]: SR 0.814.287
 [^8]: Die Organisation führt ab 22. Mai 1982 den Namen «Internationale Seeschiffahrts-Organisation».
 [^9]: Siehe jedoch Art. III des Prot. von 1978, hiervor.
