@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "921.01"
 title: "LOI forestière"
 lang: "fr"
-version: "2025-01-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/cd39dcce-bbee-4b4e-8cd4-2ef60480abfc/html"
+version: "2026-03-01"
+source: "https://prestations.vd.ch/pub/blv-publication/actes/consolide/921.01?id=41b5f7b0-9b3b-49f4-bbd8-32e09cde5ac5"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22601"
 format: "portal-html"
 ---
@@ -777,6 +777,8 @@ décrète
 - d. d'éventuelles particularités régionales ;
 - e. des difficultés spéciales d'exécution ;
 - f. du solde des frais à la charge du bénéficiaire.
+
+<sup>3</sup> L'Etat n'accorde pas de subvention d'un montant total inférieur à CHF 500.-.
 
 ###### Art. 84 Obligation de renseigner
 
