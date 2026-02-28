@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "922.121"
 title: "Verordnung ILFD über die Teilprüfungen der Fähigkeitsprüfung für die Jagd und die Bedingungen für den Prüfungserfolg"
 lang: "fr"
-version: "2021-11-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/922.121/versions/7256/show_as_json"
+version: "2026-03-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/922.121/versions/8432/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5962"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Ordonnance DIAF concernant les épreuves et les conditions de réussite de l'examen d'aptitude à la chasse
 
-du 21.10.2021 (version entrée en vigueur le 01.11.2021)
+du 21.10.2021 (version entrée en vigueur le 01.03.2026)
 
 La Direction des institutions, de l'agriculture et des forêts
 
@@ -107,13 +107,13 @@ Exigence minimale: chaque touché sur les cibles donne droit à 1 point. L'exige
 |---|---|
 | Maniement de l'arme et mesures de sécurité | Manipulation d'une arme à canon lisse et mesures de sécurité donnant droit à 6 points au maximum. L'exigence minimale pour avoir réussi est de 4 points, chaque réponse correcte donne droit à 1 point. |
 | Identification d'animaux | Identification d'au moins 4 des 6 animaux naturalisés (toutes les espèces mentionnées dans le livre «Chasser en Suisse»). L'exigence minimale pour avoir réussi est de 4 points, chaque réponse correcte donne droit à 1 point. |
-| Estimation de distances | Estimation des distances auxquelles des animaux sont placés (de 10 à 200 mètres), avec un écart de 10 % jusqu'à 50 mètres et de 15 % au-delà. L'estimation des distances peut aussi se faire sur des silhouettes d'animaux. L'exigence minimale est de 2 points, chaque réponse correcte donne droit à 1 point. L'estimation des distances donne droit à 4 points au maximum. |
+| Estimation de distances | Estimation des distances auxquelles des animaux sont placés (de 10 à 70 mètres), avec un écart de 10 % jusqu'à 50 mètres et de 15 % au-delà. L'estimation des distances peut aussi se faire sur des silhouettes d'animaux. L'exigence minimale est de 2 points, chaque réponse correcte donne droit à 1 point. L'estimation des distances donne droit à 4 points au maximum. |
 
-L'utilisation de jumelles et de lunettes de visée est autorisée. L'utilisation des appareils électroniques de mesures de distance et d'autres instruments optiques est strictement interdite (neutralisation du système électronique).
+L'utilisation de jumelles est autorisée. L'utilisation des appareils électroniques de mesures de distance et d'autres instruments optiques est strictement interdite (neutralisation du système électronique).
 
 ###### Art. 6 Armes et munitions
 
-<sup>1</sup> Tous les types d'armes autorisés pour la chasse dans le canton de Fribourg sont admis. Les armes doivent être en bon état; toute arme dangereuse ou dont le fonctionnement est douteux est refusée.
+<sup>1</sup> Tous les types d'armes à canon lisse autorisés pour la chasse dans le canton de Fribourg sont admis. Les armes doivent être en bon état; toute arme dangereuse ou dont le fonctionnement est douteux est refusée.
 
 <sup>2</sup> Pour le tir avec l'arme à canon lisse, la munition est fournie contre paiement au stand de tir.
 
@@ -141,7 +141,10 @@ L'utilisation de jumelles et de lunettes de visée est autorisée. L'utilisation
   -  munition: calibre minimal de 6,5 mm; munition de chasse (balles mi-blindées);
   -  les points d'impact ne sont pas indiqués aux personnes candidates;
   -  touchés: il y a touché lorsque le coup atteint le «10», le «9» ou le «8»; chaque touché donne droit à 1 point;
-- b) maniement de l'arme et mesures de sécurité: manipulation d'une arme à canon rayé, donnant droit à 6 points au maximum.
+- b) maniement de l'arme et mesures de sécurité: manipulation d'une arme à canon rayé, donnant droit à 6 points au maximum;
+- c) estimation des distances auxquelles des cibles sont placées (de 10 à 250 mètres), avec un écart de 10 % jusqu'à 50 mètres et de 15 % au-delà. L'estimation des distances donne droit à 4 points au maximum.
+
+<sup>2</sup> L'utilisation de jumelles et de lunettes de visée est autorisée. L'utilisation des appareils électroniques de mesures de distance et d'autres instruments optiques est strictement interdite (neutralisation du système électronique).
 
 ###### Art. 9 Armes et munitions
 
@@ -151,9 +154,12 @@ L'utilisation de jumelles et de lunettes de visée est autorisée. L'utilisation
 
 ###### Art. 10 Conditions de réussite
 
-<sup>1</sup> L'examen complémentaire est réputé réussi lorsque le candidat ou la candidate obtient 6 points au tir, mais au moins un touché par cible, et 4 points au maniement de l'arme.
+<sup>1</sup> L'examen complémentaire est réputé réussi lorsque le candidat ou la candidate obtient 6 points au tir, mais au moins un touché par cible, 4 points au maniement de l'arme et 2 points à l'estimation des distances.
 
-<sup>2</sup> Le candidat ou la candidate qui n'atteint pas l'exigence minimale peut répéter la totalité des disciplines, une seule fois, lors de la même session d'examen complémentaire.
+<sup>2</sup> Le candidat ou la candidate qui n'atteint pas l'exigence minimale peut répéter les disciplines, une seule fois, lors de la même session d'examen complémentaire, selon les modalités suivantes:
+
+- a) en cas d'échec dans une des disciplines de l'épreuve de tir ou de maniement de l'arme, les deux disciplines devront être répétées;
+- b) en cas d'échec dans la discipline de l'estimation de distance, seule cette discipline devra être répétée.
 
 ### 2.3.3 Dispositions communes
 
@@ -204,9 +210,27 @@ L'utilisation de jumelles et de lunettes de visée est autorisée. L'utilisation
 | Adoption | Elément touché | Type de modification | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | 21.10.2021 | Acte | acte de base | 01.11.2021 | 2021_131 |
+| 25.02.2026 | Art. 5 al. 3 | modifié | 01.03.2026 | 2026_020 |
+| 25.02.2026 | Art. 5 al. 3, Tableau, "Estimation de distances" / "Exigences" | modifié | 01.03.2026 | 2026_020 |
+| 25.02.2026 | Art. 6 al. 1 | modifié | 01.03.2026 | 2026_020 |
+| 25.02.2026 | Art. 8 al. 1, c) | introduit | 01.03.2026 | 2026_020 |
+| 25.02.2026 | Art. 8 al. 2 | introduit | 01.03.2026 | 2026_020 |
+| 25.02.2026 | Art. 10 al. 1 | modifié | 01.03.2026 | 2026_020 |
+| 25.02.2026 | Art. 10 al. 2 | modifié | 01.03.2026 | 2026_020 |
+| 25.02.2026 | Art. 10 al. 2, a) | introduit | 01.03.2026 | 2026_020 |
+| 25.02.2026 | Art. 10 al. 2, b) | introduit | 01.03.2026 | 2026_020 |
 
 # Tableau des modifications – Par article
 
 | Elément touché | Type de modification | Adoption | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | Acte | acte de base | 21.10.2021 | 01.11.2021 | 2021_131 |
+| Art. 5 al. 3 | modifié | 25.02.2026 | 01.03.2026 | 2026_020 |
+| Art. 5 al. 3, Tableau, "Estimation de distances" / "Exigences" | modifié | 25.02.2026 | 01.03.2026 | 2026_020 |
+| Art. 6 al. 1 | modifié | 25.02.2026 | 01.03.2026 | 2026_020 |
+| Art. 8 al. 1, c) | introduit | 25.02.2026 | 01.03.2026 | 2026_020 |
+| Art. 8 al. 2 | introduit | 25.02.2026 | 01.03.2026 | 2026_020 |
+| Art. 10 al. 1 | modifié | 25.02.2026 | 01.03.2026 | 2026_020 |
+| Art. 10 al. 2 | modifié | 25.02.2026 | 01.03.2026 | 2026_020 |
+| Art. 10 al. 2, a) | introduit | 25.02.2026 | 01.03.2026 | 2026_020 |
+| Art. 10 al. 2, b) | introduit | 25.02.2026 | 01.03.2026 | 2026_020 |
