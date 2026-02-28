@@ -3,906 +3,329 @@ jurisdiction: "UR"
 number: "70.1125"
 title: "Reglement über die Berufsmaturitätsschule"
 lang: "de"
-version: "2023-08-01"
-source: "https://www.lexfind.ch/tolv/256852/de"
+version: "2026-03-01"
+source: "https://rechtsbuch.ur.ch/api/de/texts_of_law/70.1125/versions/1109/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17790"
-format: "pdf"
+format: "lexwork"
 ---
 
 70.1125
 
-Kanton Uri
+Reglement<br>über die Berufsmaturitätsschule
 
-Reglement
-über die Berufsmaturitätsschule
-Vom 3. März 2009 (Stand 1. August 2023)
+Vom 03.03.2009 (Stand 01.03.2026)
+
 Der Regierungsrat des Kantons Uri,
-gestützt auf Artikel 23 Absatz 2 der Verordnung vom 20. Dezember 2006
-über die Berufs- und Weiterbildung (BWV, RB 70.1103),
+
+gestützt auf Artikel 23 Absatz 2 der Verordnung vom 20. Dezember 2006 über die Berufs- und Weiterbildung (BWV, RB 70.1103),
+
 beschliesst:
 
-1 Allgemeine Bestimmungen
-Artikel 1
+# 1 Allgemeine Bestimmungen
 
-Gegenstand
+###### Artikel 1 Gegenstand
 
-Dieses Reglement vollzieht die Verordnung über die Berufsmaturität
-(Berufsmaturitätsverordnung, SR 412.103.1). *
-1
+<sup>1</sup> Dieses Reglement vollzieht die Verordnung über die Berufsmaturität (Berufsmaturitätsverordnung, SR 412.103.1). \*
 
-Es regelt das Angebot, die Organisation, das Aufnahmeverfahren und die
-Promotion an der Berufsmaturitätsschule.
-2
+<sup>2</sup> Es regelt das Angebot, die Organisation, das Aufnahmeverfahren und die Promotion an der Berufsmaturitätsschule.
 
-Artikel 2 * Zweck
-Die Berufsmaturitätsschule bereitet auf den Erwerb der eidgenössischen
-Berufsmaturität vor.
-1
+###### Artikel 2 \* Zweck
 
-2 Angebot
-Artikel 3
-Die Berufsmaturitätsschule wird als Vollzeitmodell für die Ausrichtung
-Technik, Architektur, Life Sciences und für die Ausrichtung Gesundheit und
-Soziales sowie als lehrbegleitender Unterricht für die Ausrichtung Wirtschaft
-und Dienstleistungen, Typ Wirtschaft, angeboten. *
-1
+<sup>1</sup> Die Berufsmaturitätsschule bereitet auf den Erwerb der eidgenössischen Berufsmaturität vor.
 
-1
-* Änderungstabellen am Schluss des Erlasses
+# 2 Angebot
 
-70.1125
+###### Artikel 3
 
-Kanton Uri
+<sup>1</sup> Die Berufsmaturitätsschule wird als Vollzeitmodell für die Ausrichtung Technik, Architektur, Life Sciences und für die Ausrichtung Gesundheit und Soziales sowie als lehrbegleitender Unterricht für die Ausrichtung Wirtschaft und Dienstleistungen, Typ Wirtschaft, angeboten. \*
 
-Artikel 4 * Kosten
-Der Unterricht an der Berufsmaturitätsschule ist gemäss Artikel 25 Absatz 4 des Berufsbildungsgesetzes (SR 412.10) unentgeltlich.
-1
+###### Artikel 4 \* Kosten
 
-Für Studierende mit Wohnsitz ausserhalb des Kantons Uri wird dem Wohnortskanton der entsprechende Betrag gemäss Berufsfachschulvereinbarung
-in Rechnung gestellt.
-2
+<sup>1</sup> Der Unterricht an der Berufsmaturitätsschule ist gemäss Artikel 25 Absatz 4 des Berufsbildungsgesetzes (SR 412.10) unentgeltlich.
 
-Die Studierenden tragen die übrigen Kosten wie jene für Lehrmittel, Schulmaterialien, Exkursionen, Reisespesen und eine allfällige Maturareise,
-Sprachaufenthalte und Sprachdiplome.
-3
+<sup>2</sup> Für Studierende mit Wohnsitz ausserhalb des Kantons Uri wird dem Wohnortskanton der entsprechende Betrag gemäss Berufsfachschulvereinbarung in Rechnung gestellt.
 
-3 Organisation
-Artikel 5
+<sup>3</sup> Die Studierenden tragen die übrigen Kosten wie jene für Lehrmittel, Schulmaterialien, Exkursionen, Reisespesen und eine allfällige Maturareise, Sprachaufenthalte und Sprachdiplome.
 
-Schulträger
+# 3 Organisation
 
-Schulträger ist die Berufsfachschule Uri. Soweit dieses Reglement nichts
-anderes bestimmt, gelten die Bestimmungen über die Berufsfachschule
-sinngemäss auch für die Berufsmaturitätsschule.
-1
+###### Artikel 5 Schulträger
 
-Artikel 6 * Amt für Berufsbildung
-1
+<sup>1</sup> Schulträger ist die Berufsfachschule Uri. Soweit dieses Reglement nichts anderes bestimmt, gelten die Bestimmungen über die Berufsfachschule sinngemäss auch für die Berufsmaturitätsschule.
 
-Das Amt für Berufsbildung:
+###### Artikel 6 \* Amt für Berufsbildung
 
-a)
-b)
-c)
+<sup>1</sup> Das Amt für Berufsbildung:
 
-übt die Aufsicht über die Berufsmaturitätsschule aus
-stellt dem Staatssekretariat für Bildung, Forschung und Innovation
-Antrag zur eidgenössischen Anerkennung für die Bildungsgänge der
-Berufsmaturität
-sorgt für den notwendigen Kontakt zu den eidgenössischen und regionalen Berufsmaturitätsgremien
+- a) übt die Aufsicht über die Berufsmaturitätsschule aus
+- b) stellt dem Staatssekretariat für Bildung, Forschung und Innovation Antrag zur eidgenössischen Anerkennung für die Bildungsgänge der Berufsmaturität
+- c) sorgt für den notwendigen Kontakt zu den eidgenössischen und regionalen Berufsmaturitätsgremien
 
-Artikel 7
+###### Artikel 7 Schulkommission
 
-Schulkommission
+<sup>1</sup> Die Schulkommission regelt die organisatorische Eingliederung der Berufsmaturitätsschule in die Berufsfachschule. Sie wählt die Leitung der Berufsmaturitätsschule und auf Antrag der Berufsmaturitätskonferenz die Prüfungsexpertinnen und Prüfungsexperten. Sie übernimmt weitere Aufgaben, die ihr in diesem Reglement zugewiesen werden.
 
-Die Schulkommission regelt die organisatorische Eingliederung der Berufsmaturitätsschule in die Berufsfachschule. Sie wählt die Leitung der Berufsmaturitätsschule und auf Antrag der Berufsmaturitätskonferenz die Prüfungsexpertinnen und Prüfungsexperten. Sie übernimmt weitere Aufgaben,
-die ihr in diesem Reglement zugewiesen werden.
-1
+###### Artikel 8 Berufsmaturitätskonferenz
 
-Artikel 8
-1
+<sup>1</sup> Pro Angebot wird eine Berufsmaturitätskonferenz gebildet.
 
-2
+<sup>2</sup> Jede Berufsmaturitätskonferenz besteht aus der Leitung der Berufsmaturitätsschule sowie den prüfenden Fachlehrpersonen des jeweiligen Angebots.
 
-Berufsmaturitätskonferenz
+###### Artikel 9 Klassenkonferenzen
 
-Pro Angebot wird eine Berufsmaturitätskonferenz gebildet.
+<sup>1</sup> Die Klassenkonferenzen bestehen aus allen Lehrpersonen, die in den jeweiligen Klassen Unterricht erteilen. Die Leitung der Berufsmaturitätsschule leitet die Klassenkonferenzen.
 
-70.1125
+###### Artikel 10 Lehrpersonen
 
-Kanton Uri
+<sup>1</sup> Die Lehrpersonen verfügen über die in der Berufsmaturitätsverordnung (SR 412.103.1) festgelegten beruflichen Qualifikationen.
 
-Jede Berufsmaturitätskonferenz besteht aus der Leitung der Berufsmaturitätsschule sowie den prüfenden Fachlehrpersonen des jeweiligen Angebots.
-2
+###### Artikel 11 Prüfungsexpertinnen und Prüfungsexperten
 
-Artikel 9
+<sup>1</sup> Die Prüfungsexpertinnen und Prüfungsexperten begutachten die schriftlichen und überwachen den ordnungsgemässen Verlauf der mündlichen Berufsmaturitätsprüfungen. Sie verfassen ein Prüfungsprotokoll.
 
-Klassenkonferenzen
+<sup>2</sup> Die Entschädigung richtet sich nach Artikel 11 des Reglements über die Berufs- und Weiterbildung (BWR, RB 70.1105).
 
-Die Klassenkonferenzen bestehen aus allen Lehrpersonen, die in den jeweiligen Klassen Unterricht erteilen. Die Leitung der Berufsmaturitätsschule
-leitet die Klassenkonferenzen.
-1
+# 4 Aufnahme
 
-Artikel 10 Lehrpersonen
-Die Lehrpersonen verfügen über die in der Berufsmaturitätsverordnung
-(SR 412.103.1) festgelegten beruflichen Qualifikationen.
-1
+###### Artikel 12 Aufnahmebedingungen
 
-Artikel 11 Prüfungsexpertinnen und Prüfungsexperten
-Die Prüfungsexpertinnen und Prüfungsexperten begutachten die schriftlichen und überwachen den ordnungsgemässen Verlauf der mündlichen
-Berufsmaturitätsprüfungen. Sie verfassen ein Prüfungsprotokoll.
-1
+<sup>1</sup> In die Berufsmaturitätsschule wird aufgenommen, wer die Aufnahmeprüfung bestanden hat oder prüfungsfrei zugelassen worden ist.
 
-Die Entschädigung richtet sich nach Artikel 11 des Reglements über die
-Berufs- und Weiterbildung (BWR, RB 70.1105).
-2
+<sup>2</sup> Die Aufnahme in das Vollzeitmodell bedingt den vorgängigen Abschluss in einer beruflichen Grundbildung.
 
-4 Aufnahme
-Artikel 12 Aufnahmebedingungen
-In die Berufsmaturitätsschule wird aufgenommen, wer die Aufnahmeprüfung bestanden hat oder prüfungsfrei zugelassen worden ist.
-1
+<sup>3</sup> Die Aufnahme in das lehrbegleitende Modell bedingt einen gültigen Lehrvertrag für eine berufliche Grundbildung mit eidgenössischem Fähigkeitszeugnis (EFZ).
 
-Die Aufnahme in das Vollzeitmodell bedingt den vorgängigen Abschluss in
-einer beruflichen Grundbildung.
-2
+###### Artikel 13 Aufnahmeprüfung
 
-Die Aufnahme in das lehrbegleitende Modell bedingt einen gültigen Lehrvertrag für eine berufliche Grundbildung mit eidgenössischem Fähigkeitszeugnis (EFZ).
-3
+<sup>1</sup> Die Aufnahmeprüfung findet in schriftlicher Form statt. Die Schulkommission legt die Prüfungsfächer und die zu verwendenden Prüfungsunterlagen fest.
 
-Artikel 13 Aufnahmeprüfung
-Die Aufnahmeprüfung findet in schriftlicher Form statt. Die Schulkommission legt die Prüfungsfächer und die zu verwendenden Prüfungsunterlagen
-fest.
-1
+<sup>2</sup> Das Amt für Berufsbildung kann Studierende, die eine lehrbegleitende Berufsmatura ausserhalb des Kantons Uri erwerben wollen, zur Aufnahmeprüfung zuweisen. \*
 
-3
+<sup>3</sup> Die Aufnahmeprüfung wird durch die Leitung und durch Lehrpersonen der Berufsmaturitätsschule durchgeführt und beurteilt.
 
-70.1125
+<sup>4</sup> Die Aufnahmeprüfung gilt als bestanden, wenn der Notendurchschnitt der beiden Bereiche Mathematik und Sprachen mindestens 4.0 beträgt. Für die Ausrichtung «Technik, Architektur, Life Sciences» muss zusätzlich die Note in Mathematik mindestens 4.0 betragen. \*
 
-Kanton Uri
+<sup>5</sup> Das Prüfungsergebnis bleibt zwei Jahre gültig.
 
-Das Amt für Berufsbildung kann Studierende, die eine lehrbegleitende
-Berufsmatura ausserhalb des Kantons Uri erwerben wollen, zur Aufnahmeprüfung zuweisen. *
-2
+###### Artikel 14 \* Prüfungsfreie Aufnahme
 
-Die Aufnahmeprüfung wird durch die Leitung und durch Lehrpersonen der
-Berufsmaturitätsschule durchgeführt und beurteilt.
-3
+<sup>1</sup> Prüfungsfrei ins lehrbegleitende Modell wird aufgenommen, wer im Durchschnitt der Fächer Deutsch, Französisch, Englisch und Mathematik im 5. Semester der Oberstufe eine 5.0 erreicht und in allen Fächern die höchste Niveaustufe besucht hat. Massgebend für die Berechnung des Durchschnitts sind die Noten im Zeugnis. Definiert eine aufnehmende Schule einen früheren Zeitpunkt des Aufnahmeverfahrens, bildet das Zeugnis des 4. Semesters der Oberstufe die Grundlage für die Berechnung. In diesem Fall kann die Bescheinigung einer prüfungsfreien Aufnahme provisorischen Charakter haben, falls die aufnehmende Schule zu einem späteren Zeitpunkt zusätzlich das Zeugnis des 5. Semesters der Oberstufe einer Beurteilung unterziehen will. \*
 
-Die Aufnahmeprüfung gilt als bestanden, wenn der Durchschnitt aller Fachnoten mindestens 4.0 beträgt und nicht mehr als eine Fachnote unter 4.0
-liegt.
-4
+<sup>2</sup> Prüfungsfrei ins Vollzeitmodell wird aufgenommen, wer innerhalb der letzten zwei Kalenderjahre vor Eintritt in den Berufsmaturitätsunterricht das eidgenössische Fähigkeitszeugnis (EFZ) mit einer Gesamtnote von mindestens 5.0 erlangt hat. Diese Regelung gilt sinngemäss auch für berufsbegleitende Teilzeitmodelle des Berufsmaturitätsunterrichts für Personen mit abgeschlossenem EFZ.
 
-5
+<sup>3</sup> Liegt im Zeitpunkt des Entscheids über die prüfungsfreie Zulassung das EFZ noch nicht vor, weil die Lernenden sich noch in der Lehre befinden, wird von der Berufsfachschule eine Zulassungsnote berechnet. Diese auf eine Dezimale gerundete Zulassungsnote muss mindestens 5.0 betragen. Sie errechnet sich analog zum Qualifikationsverfahren aus den Noten der beruflichen Grundbildung bis zum Ende des ersten Semesters des letzten Schuljahrs. Die Zulassungsnote gilt im Jahr des Erlangens und solange kein EFZ vorliegt. Danach gilt die Gesamtnote im Notenausweis zum EFZ gemäss Absatz 2.
 
-Das Prüfungsergebnis bleibt zwei Jahre gültig.
+<sup>4</sup> Analog zu Absatz 2 und 3 gilt die Möglichkeit zur prüfungsfreien Aufnahme auch für Personen, die den Berufsmaturitätsunterricht an einer ausserkantonalen Schule besuchen, wenn sie die Voraussetzungen erfüllen.
 
-Artikel 14 *Prüfungsfreie Aufnahme
-Prüfungsfrei ins lehrbegleitende Modell wird aufgenommen, wer im Durchschnitt der Fächer Deutsch, Französisch, Englisch und Mathematik im 5. Semester der Oberstufe eine 5.0 erreicht und in allen Fächern die höchste Ni veaustufe besucht hat. Massgebend für die Berechnung des Durchschnitts
-sind die Noten im Zeugnis.
-1
+<sup>5</sup> Für die Ausrichtung Wirtschaft und Dienstleistungen können spezielle Aufnahmebedingungen gelten, die durch die jeweiligen Kantone und Berufsfachschulen mit dem entsprechenden Angebot dieser Ausrichtung definiert werden. Auch in dieser Ausrichtung ist aber eine prüfungsfreie Aufnahme möglich, wenn die entsprechenden Aufnahmebedingungen erfüllt sind.
 
-Prüfungsfrei ins Vollzeitmodell wird aufgenommen, wer innerhalb der letzten zwei Kalenderjahre vor Eintritt in den Berufsmaturitätsunterricht das eidgenössische Fähigkeitszeugnis (EFZ) mit einer Gesamtnote von mindestens
-5.0 erlangt hat. Diese Regelung gilt sinngemäss auch für berufsbegleitende
-Teilzeitmodelle des Berufsmaturitätsunterrichts für Personen mit abgeschlossenem EFZ.
-2
+<sup>6</sup> Für die Ausrichtung Gestaltung und Kunst ist ein gestalterisches Eignungsverfahren zu absolvieren, das die anbietenden Kantone und Berufsfachschulen definieren. Auch in dieser Ausrichtung ist aber eine prüfungsfreie Aufnahme möglich, wenn die entsprechenden Aufnahmebedingungen erfüllt sind.
 
-Liegt im Zeitpunkt des Entscheids über die prüfungsfreie Zulassung das
-EFZ noch nicht vor, weil die Lernenden sich noch in der Lehre befinden, wird
-von der Berufsfachschule eine Zulassungsnote berechnet. Diese auf eine
-Dezimale gerundete Zulassungsnote muss mindestens 5.0 betragen. Sie errechnet sich analog zum Qualifikationsverfahren aus den Noten der beruflichen Grundbildung bis zum Ende des ersten Semesters des letzten Schuljahrs. Die Zulassungsnote gilt im Jahr des Erlangens und solange kein EFZ
-vorliegt. Danach gilt die Gesamtnote im Notenausweis zum EFZ gemäss Absatz 2.
-3
+<sup>7</sup> Bei Unklarheiten entscheidet das Amt für Berufsbildung.
 
-Analog zu Absatz 2 und 3 gilt die Möglichkeit zur prüfungsfreien Aufnahme
-auch für Personen, die den Berufsmaturitätsunterricht an einer ausserkantonalen Schule besuchen, wenn sie die Voraussetzungen erfüllen.
-4
+###### Artikel 15 Anmeldung
 
-4
+<sup>1</sup> Die Anmeldung für die Aufnahme in die Berufsmaturitätsschule ist an diese zu richten.
 
-Kanton Uri
+<sup>2</sup> Im Vollzeitmodell hat die Anmeldung zu enthalten:
 
-70.1125
+- a) eine Bestätigung, dass die Aufnahmeprüfung für die Berufsmaturitätsschule bestanden wurde oder eine Bescheinigung über die prüfungsfreie Aufnahme
+- b) bei Studierenden nach Artikel 4 Absatz 2 den Nachweis der Kostengutsprache durch den Wohnkanton oder, sofern dieser nicht beizubringen ist, die Zusicherung, die Kosten selber zu übernehmen
 
-Für die Ausrichtung Wirtschaft und Dienstleistungen können spezielle Aufnahmebedingungen gelten, die durch die jeweiligen Kantone und Berufsfachschulen mit dem entsprechenden Angebot dieser Ausrichtung definiert
-werden. Auch in dieser Ausrichtung ist aber eine prüfungsfreie Aufnahme
-möglich, wenn die entsprechenden Aufnahmebedingungen erfüllt sind.
-5
+# 5 Unterricht
 
-Für die Ausrichtung Gestaltung und Kunst ist ein gestalterisches Eignungsverfahren zu absolvieren, das die anbietenden Kantone und Berufsfachschulen definieren. Auch in dieser Ausrichtung ist aber eine prüfungsfreie Aufnahme möglich, wenn die entsprechenden Aufnahmebedingungen erfüllt
-sind.
-6
+###### Artikel 16 \* Unterricht
 
-7
+<sup>1</sup> Die Schulkommission bestimmt im Rahmen der Berufsmaturitätsverordnung (SR 412.103.1) und auf der Grundlage des Rahmenlehrplans für die Berufsmaturität (RLP-BM) des Bunds die Unterrichtsfächer.
 
-Bei Unklarheiten entscheidet das Amt für Berufsbildung.
+###### Artikel 17 \* Dispensation vom Unterricht
 
-Artikel 15 Anmeldung
-Die Anmeldung für die Aufnahme in die Berufsmaturitätsschule ist an diese
-zu richten.
-1
+<sup>1</sup> Wer in einem oder mehreren Fächern über die Kenntnisse gemäss Rahmenlehrplan für die Berufsmaturität (RLP-BM) verfügt, kann durch die Rektorin oder den Rektor vom Unterricht im jeweiligen Fach dispensiert werden.
 
-2
+# 6 Promotion
 
-Im Vollzeitmodell hat die Anmeldung zu enthalten:
+###### Artikel 18
 
-a)
-b)
+<sup>1</sup> Die Promotion richtet sich nach dem 4. Abschnitt der Berufsmaturitätsverordnung (SR 412.103.1). \*
 
-eine Bestätigung, dass die Aufnahmeprüfung für die Berufsmaturitätsschule bestanden wurde oder eine Bescheinigung über die prüfungsfreie Aufnahme
-bei Studierenden nach Artikel 4 Absatz 2 den Nachweis der Kostengutsprache durch den Wohnkanton oder, sofern dieser nicht beizubringen ist, die Zusicherung, die Kosten selber zu übernehmen
+<sup>2</sup> Die Klassenkonferenzen entscheiden aufgrund des Zeugnisses über die Promotion.
 
-5 Unterricht
-Artikel 16 *Unterricht
-Die Schulkommission bestimmt im Rahmen der Berufsmaturitätsverordnung (SR 412.103.1) und auf der Grundlage des Rahmenlehrplans für die
-Berufsmaturität (RLP-BM) des Bunds die Unterrichtsfächer.
-1
+# 7 Berufsmaturitätsprüfung
 
-Artikel 17 *Dispensation vom Unterricht
-Wer in einem oder mehreren Fächern über die Kenntnisse gemäss Rahmenlehrplan für die Berufsmaturität (RLP-BM) verfügt, kann durch die Rektorin oder den Rektor vom Unterricht im jeweiligen Fach dispensiert werden.
-1
+###### Artikel 19 \* Zulassung
 
-5
+<sup>1</sup> Zu den Abschlussprüfungen wird zugelassen, wer die Berufsmaturitätsschule besucht hat und die Promotion gemäss Artikel 18 erfüllt.
 
-70.1125
+###### Artikel 20 Prüfungsorganisation
 
-Kanton Uri
+<sup>1</sup> Die Schulkommission bestimmt die Prüfungsorganisation.
 
-6 Promotion
-Artikel 18
-Die Promotion richtet sich nach dem 4. Abschnitt der Berufsmaturitätsverordnung (SR 412.103.1). *
-1
+###### Artikel 21 \* Prüfungsfächer
 
-Die Klassenkonferenzen entscheiden aufgrund des Zeugnisses über die
-Promotion.
-2
+<sup>1</sup> Die Prüfungsfächer richten sich nach den Bestimmungen der Berufsmaturitätsverordnung (SR 412.103.1) und nach dem Rahmenlehrplan für die Berufsmaturität (RLP-BM) des Bunds.
 
-7 Berufsmaturitätsprüfung
-Artikel 19 *Zulassung
-Zu den Abschlussprüfungen wird zugelassen, wer die Berufsmaturitätsschule besucht hat und die Promotion gemäss Artikel 18 erfüllt.
-1
+###### Artikel 22 \* Prüfungsstoff
 
-Artikel 20 Prüfungsorganisation
-1
+<sup>1</sup> Der Prüfungsstoff orientiert sich am Rahmenlehrplan für die Berufsmaturität (RLP-BM) des Bunds und an den Schullehrplänen.
 
-Die Schulkommission bestimmt die Prüfungsorganisation.
+<sup>2</sup> Die Schulkommission entscheidet zuhanden der Leitung der Berufsmaturitätsschule, welche Fremdsprachendiplomprüfungen zum Ersatz der Abschlussprüfung führen können. Die Leitung der Berufsmaturitätsschule definiert, wie das Ergebnis der Fremdsprachendiplomprüfung in die Prüfungsnote umgerechnet wird. \*
 
-Artikel 21 *Prüfungsfächer
-Die Prüfungsfächer richten sich nach den Bestimmungen der Berufsmaturitätsverordnung (SR 412.103.1) und nach dem Rahmenlehrplan für die
-Berufsmaturität (RLP-BM) des Bunds.
-1
+<sup>3</sup> Wer in einem Fach die erforderlichen Kenntnisse und Fähigkeiten nachweist, kann durch die Rektorin oder den Rektor von den entsprechenden Abschlussprüfungen dispensiert werden. \*
 
-Artikel 22 *Prüfungsstoff
-Der Prüfungsstoff orientiert sich am Rahmenlehrplan für die Berufsmaturität (RLP-BM) des Bunds und an den Schullehrplänen.
-1
+###### Artikel 23 \* Zeitpunkt und Form
 
-Die Leitung der Berufsmaturitätsschule kann in den Sprachfächern Diplome gemäss den Vorgaben des Staatssekretariats für Bildung, Forschung
-und Innovation für die Berufsmaturitätsprüfung anrechnen.
-2
+<sup>1</sup> Der Zeitpunkt und die Form der Prüfungen orientieren sich am Rahmenlehrplan für die Berufsmaturität (RLP-BM) des Bunds.
 
-Artikel 23 *Zeitpunkt und Form
-Der Zeitpunkt und die Form der Prüfungen orientieren sich am Rahmenlehrplan für die Berufsmaturität (RLP-BM) des Bunds.
-1
+<sup>2</sup> Im Falle der lehrbegleitenden Ausbildung können drei Prüfungsfächer am Ende des vierten Semesters abgeschlossen werden. Die Prüfungsfächer werden bei Beginn des Studiengangs durch die Schulkommission festgelegt.
 
-6
+###### Artikel 24 Vorbereitung und Durchführung der Prüfungen
 
-Kanton Uri
+<sup>1</sup> Die Lehrpersonen nehmen zusammen mit den Prüfungsexpertinnen und Prüfungsexperten die Prüfungen ab. \*
 
-70.1125
+<sup>2</sup> Die Lehrpersonen und die Prüfungsexpertinnen oder Prüfungsexperten bestätigen die Richtigkeit der Prüfungsnoten durch ihre Unterschrift auf dem Notenblatt.
 
-Im Falle der lehrbegleitenden Ausbildung können drei Prüfungsfächer am
-Ende des vierten Semesters abgeschlossen werden. Die Prüfungsfächer
-werden bei Beginn des Studiengangs durch die Schulkommission festgelegt.
-2
+<sup>3</sup> Bei Uneinigkeit zwischen Lehrperson und Prüfungsexpertin oder Prüfungsexperte entscheidet die prüfende Lehrperson über die endgültige Note.
 
-Artikel 24 Vorbereitung und Durchführung der Prüfungen
-Die Lehrpersonen nehmen zusammen mit den Prüfungsexpertinnen und
-Prüfungsexperten die Prüfungen ab. *
-1
+###### Artikel 25 \* Verhinderung
 
-Die Lehrpersonen und die Prüfungsexpertinnen oder Prüfungsexperten bestätigen die Richtigkeit der Prüfungsnoten durch ihre Unterschrift auf dem
-Notenblatt.
-2
+<sup>1</sup> Wer an die Prüfungen oder an Teile davon aus wichtigen Gründen wie Krankheit oder Unfall nicht antreten oder diese nicht zu Ende führen kann, hat die Rektorin oder den Rektor umgehend zu informieren und die Absenz zu begründen, beispielsweise mit einem Arztzeugnis. Liegen wichtige Gründe vor, kann die Rektorin oder der Rektor besondere Nachprüfungen anordnen.
 
-Bei Uneinigkeit zwischen Lehrperson und Prüfungsexpertin oder Prüfungsexperte entscheidet die prüfende Lehrperson über die endgültige Note.
-3
+<sup>2</sup> Fehlen wichtige Gründe, gelten die verpassten Teile der Prüfung als nicht bestanden und werden mit der Note 1 bewertet. Die angemeldete Person hat die verursachten Kosten zu tragen.
 
-Artikel 25 *Verhinderung
-Wer an die Prüfungen oder an Teile davon aus wichtigen Gründen wie
-Krankheit oder Unfall nicht antreten oder diese nicht zu Ende führen kann,
-hat die Rektorin oder den Rektor umgehend zu informieren und die Absenz
-zu begründen, beispielsweise mit einem Arztzeugnis. Liegen wichtige Gründe vor, kann die Rektorin oder der Rektor besondere Nachprüfungen anordnen.
-1
+###### Artikel 26 Unregelmässigkeiten
 
-Fehlen wichtige Gründe, gelten die verpassten Teile der Prüfung als nicht
-bestanden und werden mit der Note 1 bewertet. Die angemeldete Person
-hat die verursachten Kosten zu tragen.
-2
+<sup>1</sup> Bei Unregelmässigkeiten im Zusammenhang mit den Prüfungen wie Gebrauch unerlaubter Hilfsmittel, unerlaubte Kommunikation mit Dritten, nicht selbstständige Erarbeitung von schriftlichen Arbeiten oder Erstellung von Plagiaten kann die Prüfung in diesem Fach von der Rektorin oder vom Rektor, je nach Schwere der Verfehlung, als nicht bestanden erklärt werden. \*
 
-Artikel 26 Unregelmässigkeiten
-Bei Unregelmässigkeiten im Zusammenhang mit den Prüfungen wie Gebrauch unerlaubter Hilfsmittel, unerlaubte Kommunikation mit Dritten, nicht
-selbstständige Erarbeitung von schriftlichen Arbeiten oder Erstellung von
-Plagiaten kann die Prüfung in diesem Fach von der Rektorin oder vom Rek tor, je nach Schwere der Verfehlung, als nicht bestanden erklärt werden. *
-1
+<sup>2</sup> Der Rektor oder die Rektorin entscheidet, ob die Prüfung im betreffenden Fach wiederholt werden kann.
 
-Der Rektor oder die Rektorin entscheidet, ob die Prüfung im betreffenden
-Fach wiederholt werden kann.
-2
+<sup>3</sup> In besonders schweren Fällen kann der Rektor oder die Rektorin den Ausschluss für die gesamte Prüfung verfügen.
 
-In besonders schweren Fällen kann der Rektor oder die Rektorin den Ausschluss für die gesamte Prüfung verfügen.
-3
+###### Artikel 27 \* Bestehen der Berufsmaturitätsprüfung
 
-7
+<sup>1</sup> Die Berufsmaturitätsprüfung ist bestanden, wenn die Voraussetzungen nach dem 6. Abschnitt der Berufsmaturitätsverordnung (SR 412.103.1) erfüllt sind. \*
 
-70.1125
+###### Artikel 28 Wiederholung der Berufsmaturitätsprüfung
 
-Kanton Uri
+<sup>1</sup> Das Verfahren zur Wiederholung der Berufsmaturitätsprüfung richtet sich nach Artikel 25 der Berufsmaturitätsverordnung (SR 412.103.1). \*
 
-Artikel 27 *Bestehen der Berufsmaturitätsprüfung
-Die Berufsmaturitätsprüfung ist bestanden, wenn die Voraussetzungen
-nach dem 5. Abschnitt der Berufsmaturitätsverordnung (SR 412.103.1) erfüllt sind.
-1
+<sup>2</sup> Die Wiederholung findet in der Regel frühestens nach einem Jahr statt. Über Ausnahmen entscheidet der Rektor oder die Rektorin.
 
-Artikel 28 Wiederholung der Berufsmaturitätsprüfung
-Das Verfahren zur Wiederholung der Berufsmaturitätsprüfung richtet sich
-nach Artikel 26 der Berufsmaturitätsverordnung (SR 412.103.1). *
-1
+<sup>3</sup> Besteht Unklarheit, in welcher Form (mündlich oder schriftlich) eine Wiederholungsprüfung durchgeführt werden soll, entscheidet die Schulkommission zuhanden der Leitung der Berufsmaturitätsschule. \*
 
-Die Wiederholung findet in der Regel frühestens nach einem Jahr statt.
-Über Ausnahmen entscheidet der Rektor oder die Rektorin.
-2
+###### Artikel 29 \* Notenberechnung
 
-Artikel 29 *Notenberechnung
-Die Notengebung richtet sich nach der Verordnung über die Berufsbildung
-(SR 412.101) und nach Artikel 16 der Berufsmaturitätsverordnung
-(SR 412.103.1).
-1
+<sup>1</sup> Die Notengebung richtet sich nach der Verordnung über die Berufsbildung (SR 412.101) und nach Artikel 23 der Berufsmaturitätsverordnung (SR 412.103.1). \*
 
-Die Berufsmaturitätskonferenz, ergänzt durch die Rektorin oder den Rektor, bestimmt unter Leitung eines Mitglieds der Schulkommission die Berufsmaturitätsnoten im Einzelfall.
-2
+<sup>2</sup> Die Berufsmaturitätskonferenz, ergänzt durch die Rektorin oder den Rektor, bestimmt unter Leitung eines Mitglieds der Schulkommission die Berufsmaturitätsnoten im Einzelfall.
 
-Die Noten des Interdisziplinären Arbeitens werden im Berufsmaturitätszeugnis ausgewiesen. Sie werden in die Gesamtnote einberechnet. *
-3
+<sup>3</sup> Die Noten des Interdisziplinären Arbeitens werden im Berufsmaturitätszeugnis ausgewiesen. Sie werden in die Gesamtnote einberechnet. \*
 
-Artikel 30 Berufsmaturitätszeugnis
-1
+###### Artikel 30 Berufsmaturitätszeugnis
 
-Die Berufsmaturitätsnoten werden vom Rektor oder der Rektorin eröffnet.
+<sup>1</sup> Die Berufsmaturitätsnoten werden vom Rektor oder der Rektorin eröffnet.
 
-Das Berufsmaturitätszeugnis wird von der Schulkommission ausgestellt
-und vom Rektor oder der Rektorin der Berufsfachschule mit unterzeichnet.
-2
+<sup>2</sup> Das Berufsmaturitätszeugnis wird von der Schulkommission ausgestellt und vom Rektor oder der Rektorin der Berufsfachschule mit unterzeichnet.
 
-8 Rechtsschutz
-Artikel 31
-Der Rechtsschutz richtet sich nach der BWV. Im gleichen Sinn anfechtbar
-sind Verfügungen der Schulleitung und des Rektors oder der Rektorin.
-1
+# 8 Rechtsschutz
 
-Einsprachentscheide können mit Verwaltungsbeschwerde bei der Bildungs- und Kulturdirektion angefochten werden. Deren Entscheid unterliegt
-direkt der Verwaltungsgerichtsbeschwerde an das Obergericht.
-2
+###### Artikel 31
 
-8
+<sup>1</sup> Der Rechtsschutz richtet sich nach der BWV. Im gleichen Sinn anfechtbar sind Verfügungen der Schulleitung und des Rektors oder der Rektorin.
 
-70.1125
+<sup>2</sup> Einsprachentscheide können mit Verwaltungsbeschwerde bei der Bildungs- und Kulturdirektion angefochten werden. Deren Entscheid unterliegt direkt der Verwaltungsgerichtsbeschwerde an das Obergericht.
 
-Kanton Uri
+# 9 Schlussbestimmungen
 
-9 Schlussbestimmungen
-Artikel 32 Aufhebung bisherigen Rechts
-Das Reglement der kantonalen Berufsbildungskommission Uri über die
-Berufsmaturität im Kanton Uri vom 9. März 1999 wird aufgehoben.
-1
+###### Artikel 32 Aufhebung bisherigen Rechts
 
-Artikel 32a *
+<sup>1</sup> Das Reglement der kantonalen Berufsbildungskommission Uri über die Berufsmaturität im Kanton Uri vom 9. März 1999 wird aufgehoben.
 
-Übergangsbestimmung zur Änderung vom 30. Juni 2015
+###### Artikel 32a \* Übergangsbestimmung zur Änderung vom 4. November 2025 \*
 
-Für Berufsmaturandinnen und Berufsmaturanden, die ihre Berufsmaturitätsausbildung vor dem 1. Januar 2015 begonnen haben, gilt das bisherige
-Recht.
-1
+<sup>1</sup> Für Berufsmaturandinnen und Berufsmaturanden, die ihre Berufsmaturitätsausbildung vor dem 1. März 2026 begonnen haben, gilt das bisherige Recht. \*
 
-Die Wiederholung der Berufsmaturitätsprüfung findet letztmals 2019 nach
-bisherigem Recht statt.
-2
+<sup>2</sup> Berufsmaturitätsprüfungen nach bisherigem Recht finden letztmals 2033 statt. \*
 
-Artikel 33 Inkrafttreten
-1
+###### Artikel 33 Inkrafttreten
 
-Dieses Reglement tritt am 1. April 2009 in Kraft.
-
-9
-
-70.1125
-
-Kanton Uri
-
-Änderungstabelle - Nach Beschluss
-Beschluss
-
-Inkrafttreten
-
-Element
-
-Änderung
-
-CRS Fundstelle
-
-03.03.2009
-
-01.04.2009
-
-Erlass
-
-Erstfassung
+<sup>1</sup> Dieses Reglement tritt am 1. April 2009 in Kraft.
 
 AB 20.03.2009
 
-30.06.2015
-
-01.08.2015
-
-Artikel 1 Abs. 1
-
-geändert
-
-AB 10.07.2015
-
-30.06.2015
-
-01.08.2015
-
-Artikel 3 Abs. 1
-
-geändert
-
-AB 10.07.2015
-
-30.06.2015
-
-01.08.2015
-
-Artikel 18 Abs. 1
-
-geändert
-
-AB 10.07.2015
-
-30.06.2015
-
-01.08.2015
-
-Artikel 28 Abs. 1
-
-geändert
-
-AB 10.07.2015
-
-30.06.2015
-
-01.08.2015
-
-Artikel 29
-
-totalrevidiert
-
-AB 10.07.2015
-
-30.06.2015
-
-01.08.2015
-
-Artikel 32a
-
-eingefügt
-
-AB 10.07.2015
-
-25.10.2016
-
-01.12.2016
-
-Artikel 2
-
-totalrevidiert
-
-AB 04.11.2016
-
-25.10.2016
-
-01.12.2016
-
-Artikel 4
-
-totalrevidiert
-
-AB 04.11.2016
-
-25.10.2016
-
-01.12.2016
-
-Artikel 6
-
-totalrevidiert
-
-AB 04.11.2016
-
-25.10.2016
-
-01.12.2016
-
-Artikel 13 Abs. 2
-
-geändert
-
-AB 04.11.2016
-
-25.10.2016
-
-01.12.2016
-
-Artikel 16
-
-totalrevidiert
-
-AB 04.11.2016
-
-25.10.2016
-
-01.12.2016
-
-Artikel 17
-
-totalrevidiert
-
-AB 04.11.2016
-
-25.10.2016
-
-01.12.2016
-
-Artikel 19
-
-totalrevidiert
-
-AB 04.11.2016
-
-25.10.2016
-
-01.12.2016
-
-Artikel 21
-
-totalrevidiert
-
-AB 04.11.2016
-
-25.10.2016
-
-01.12.2016
-
-Artikel 22
-
-totalrevidiert
-
-AB 04.11.2016
-
-25.10.2016
-
-01.12.2016
-
-Artikel 23
-
-totalrevidiert
-
-AB 04.11.2016
-
-25.10.2016
-
-01.12.2016
-
-Artikel 24 Abs. 1
-
-geändert
-
-AB 04.11.2016
-
-25.10.2016
-
-01.12.2016
-
-Artikel 25
-
-totalrevidiert
-
-AB 04.11.2016
-
-25.10.2016
-
-01.12.2016
-
-Artikel 26 Abs. 1
-
-geändert
-
-AB 04.11.2016
-
-25.10.2016
-
-01.12.2016
-
-Artikel 27
-
-totalrevidiert
-
-AB 04.11.2016
-
-25.10.2016
-
-01.12.2016
-
-Artikel 29 Abs. 3
-
-geändert
-
-AB 04.11.2016
-
-24.01.2023
-
-01.08.2023
-
-Artikel 14
-
-totalrevidiert
-
-AB 03.02.2023
-
-10
-
-70.1125
-
-Kanton Uri
-
-Änderungstabelle - Nach Artikel
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-CRS Fundstelle
-
-Erlass
-
-03.03.2009
-
-01.04.2009
-
-Erstfassung
-
-AB 20.03.2009
-
-Artikel 1 Abs. 1
-
-30.06.2015
-
-01.08.2015
-
-geändert
-
-AB 10.07.2015
-
-Artikel 2
-
-25.10.2016
-
-01.12.2016
-
-totalrevidiert
-
-AB 04.11.2016
-
-Artikel 3 Abs. 1
-
-30.06.2015
-
-01.08.2015
-
-geändert
-
-AB 10.07.2015
-
-Artikel 4
-
-25.10.2016
-
-01.12.2016
-
-totalrevidiert
-
-AB 04.11.2016
-
-Artikel 6
-
-25.10.2016
-
-01.12.2016
-
-totalrevidiert
-
-AB 04.11.2016
-
-Artikel 13 Abs. 2
-
-25.10.2016
-
-01.12.2016
-
-geändert
-
-AB 04.11.2016
-
-Artikel 14
-
-24.01.2023
-
-01.08.2023
-
-totalrevidiert
-
-AB 03.02.2023
-
-Artikel 16
-
-25.10.2016
-
-01.12.2016
-
-totalrevidiert
-
-AB 04.11.2016
-
-Artikel 17
-
-25.10.2016
-
-01.12.2016
-
-totalrevidiert
-
-AB 04.11.2016
-
-Artikel 18 Abs. 1
-
-30.06.2015
-
-01.08.2015
-
-geändert
-
-AB 10.07.2015
-
-Artikel 19
-
-25.10.2016
-
-01.12.2016
-
-totalrevidiert
-
-AB 04.11.2016
-
-Artikel 21
-
-25.10.2016
-
-01.12.2016
-
-totalrevidiert
-
-AB 04.11.2016
-
-Artikel 22
-
-25.10.2016
-
-01.12.2016
-
-totalrevidiert
-
-AB 04.11.2016
-
-Artikel 23
-
-25.10.2016
-
-01.12.2016
-
-totalrevidiert
-
-AB 04.11.2016
-
-Artikel 24 Abs. 1
-
-25.10.2016
-
-01.12.2016
-
-geändert
-
-AB 04.11.2016
-
-Artikel 25
-
-25.10.2016
-
-01.12.2016
-
-totalrevidiert
-
-AB 04.11.2016
-
-Artikel 26 Abs. 1
-
-25.10.2016
-
-01.12.2016
-
-geändert
-
-AB 04.11.2016
-
-Artikel 27
-
-25.10.2016
-
-01.12.2016
-
-totalrevidiert
-
-AB 04.11.2016
-
-Artikel 28 Abs. 1
-
-30.06.2015
-
-01.08.2015
-
-geändert
-
-AB 10.07.2015
-
-Artikel 29
-
-30.06.2015
-
-01.08.2015
-
-totalrevidiert
-
-AB 10.07.2015
-
-Artikel 29 Abs. 3
-
-25.10.2016
-
-01.12.2016
-
-geändert
-
-AB 04.11.2016
-
-Artikel 32a
-
-30.06.2015
-
-01.08.2015
-
-eingefügt
-
-AB 10.07.2015
-
-11
+# Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | CRS Fundstelle |
+|---|---|---|---|---|
+| 03.03.2009 | 01.04.2009 | Erlass | Erstfassung | AB 20.03.2009 |
+| 30.06.2015 | 01.08.2015 | Artikel 1 Abs. 1 | geändert | AB 10.07.2015 |
+| 30.06.2015 | 01.08.2015 | Artikel 3 Abs. 1 | geändert | AB 10.07.2015 |
+| 30.06.2015 | 01.08.2015 | Artikel 18 Abs. 1 | geändert | AB 10.07.2015 |
+| 30.06.2015 | 01.08.2015 | Artikel 28 Abs. 1 | geändert | AB 10.07.2015 |
+| 30.06.2015 | 01.08.2015 | Artikel 29 | totalrevidiert | AB 10.07.2015 |
+| 30.06.2015 | 01.08.2015 | Artikel 32a | eingefügt | AB 10.07.2015 |
+| 25.10.2016 | 01.12.2016 | Artikel 2 | totalrevidiert | AB 04.11.2016 |
+| 25.10.2016 | 01.12.2016 | Artikel 4 | totalrevidiert | AB 04.11.2016 |
+| 25.10.2016 | 01.12.2016 | Artikel 6 | totalrevidiert | AB 04.11.2016 |
+| 25.10.2016 | 01.12.2016 | Artikel 13 Abs. 2 | geändert | AB 04.11.2016 |
+| 25.10.2016 | 01.12.2016 | Artikel 16 | totalrevidiert | AB 04.11.2016 |
+| 25.10.2016 | 01.12.2016 | Artikel 17 | totalrevidiert | AB 04.11.2016 |
+| 25.10.2016 | 01.12.2016 | Artikel 19 | totalrevidiert | AB 04.11.2016 |
+| 25.10.2016 | 01.12.2016 | Artikel 21 | totalrevidiert | AB 04.11.2016 |
+| 25.10.2016 | 01.12.2016 | Artikel 22 | totalrevidiert | AB 04.11.2016 |
+| 25.10.2016 | 01.12.2016 | Artikel 23 | totalrevidiert | AB 04.11.2016 |
+| 25.10.2016 | 01.12.2016 | Artikel 24 Abs. 1 | geändert | AB 04.11.2016 |
+| 25.10.2016 | 01.12.2016 | Artikel 25 | totalrevidiert | AB 04.11.2016 |
+| 25.10.2016 | 01.12.2016 | Artikel 26 Abs. 1 | geändert | AB 04.11.2016 |
+| 25.10.2016 | 01.12.2016 | Artikel 27 | totalrevidiert | AB 04.11.2016 |
+| 25.10.2016 | 01.12.2016 | Artikel 29 Abs. 3 | geändert | AB 04.11.2016 |
+| 24.01.2023 | 01.08.2023 | Artikel 14 | totalrevidiert | AB 03.02.2023 |
+| 04.11.2025 | 01.03.2026 | Artikel 13 Abs. 4 | geändert | AB 14.11.2025 |
+| 04.11.2025 | 01.03.2026 | Artikel 14 Abs. 1 | geändert | AB 14.11.2025 |
+| 04.11.2025 | 01.03.2026 | Artikel 22 Abs. 2 | geändert | AB 14.11.2025 |
+| 04.11.2025 | 01.03.2026 | Artikel 22 Abs. 3 | eingefügt | AB 14.11.2025 |
+| 04.11.2025 | 01.03.2026 | Artikel 27 Abs. 1 | geändert | AB 14.11.2025 |
+| 04.11.2025 | 01.03.2026 | Artikel 28 Abs. 1 | geändert | AB 14.11.2025 |
+| 04.11.2025 | 01.03.2026 | Artikel 28 Abs. 3 | eingefügt | AB 14.11.2025 |
+| 04.11.2025 | 01.03.2026 | Artikel 29 Abs. 1 | geändert | AB 14.11.2025 |
+| 04.11.2025 | 01.03.2026 | Artikel 32a | Titel geändert | AB 14.11.2025 |
+| 04.11.2025 | 01.03.2026 | Artikel 32a Abs. 1 | geändert | AB 14.11.2025 |
+| 04.11.2025 | 01.03.2026 | Artikel 32a Abs. 2 | geändert | AB 14.11.2025 |
+
+# Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | CRS Fundstelle |
+|---|---|---|---|---|
+| Erlass | 03.03.2009 | 01.04.2009 | Erstfassung | AB 20.03.2009 |
+| Artikel 1 Abs. 1 | 30.06.2015 | 01.08.2015 | geändert | AB 10.07.2015 |
+| Artikel 2 | 25.10.2016 | 01.12.2016 | totalrevidiert | AB 04.11.2016 |
+| Artikel 3 Abs. 1 | 30.06.2015 | 01.08.2015 | geändert | AB 10.07.2015 |
+| Artikel 4 | 25.10.2016 | 01.12.2016 | totalrevidiert | AB 04.11.2016 |
+| Artikel 6 | 25.10.2016 | 01.12.2016 | totalrevidiert | AB 04.11.2016 |
+| Artikel 13 Abs. 2 | 25.10.2016 | 01.12.2016 | geändert | AB 04.11.2016 |
+| Artikel 13 Abs. 4 | 04.11.2025 | 01.03.2026 | geändert | AB 14.11.2025 |
+| Artikel 14 | 24.01.2023 | 01.08.2023 | totalrevidiert | AB 03.02.2023 |
+| Artikel 14 Abs. 1 | 04.11.2025 | 01.03.2026 | geändert | AB 14.11.2025 |
+| Artikel 16 | 25.10.2016 | 01.12.2016 | totalrevidiert | AB 04.11.2016 |
+| Artikel 17 | 25.10.2016 | 01.12.2016 | totalrevidiert | AB 04.11.2016 |
+| Artikel 18 Abs. 1 | 30.06.2015 | 01.08.2015 | geändert | AB 10.07.2015 |
+| Artikel 19 | 25.10.2016 | 01.12.2016 | totalrevidiert | AB 04.11.2016 |
+| Artikel 21 | 25.10.2016 | 01.12.2016 | totalrevidiert | AB 04.11.2016 |
+| Artikel 22 | 25.10.2016 | 01.12.2016 | totalrevidiert | AB 04.11.2016 |
+| Artikel 22 Abs. 2 | 04.11.2025 | 01.03.2026 | geändert | AB 14.11.2025 |
+| Artikel 22 Abs. 3 | 04.11.2025 | 01.03.2026 | eingefügt | AB 14.11.2025 |
+| Artikel 23 | 25.10.2016 | 01.12.2016 | totalrevidiert | AB 04.11.2016 |
+| Artikel 24 Abs. 1 | 25.10.2016 | 01.12.2016 | geändert | AB 04.11.2016 |
+| Artikel 25 | 25.10.2016 | 01.12.2016 | totalrevidiert | AB 04.11.2016 |
+| Artikel 26 Abs. 1 | 25.10.2016 | 01.12.2016 | geändert | AB 04.11.2016 |
+| Artikel 27 | 25.10.2016 | 01.12.2016 | totalrevidiert | AB 04.11.2016 |
+| Artikel 27 Abs. 1 | 04.11.2025 | 01.03.2026 | geändert | AB 14.11.2025 |
+| Artikel 28 Abs. 1 | 30.06.2015 | 01.08.2015 | geändert | AB 10.07.2015 |
+| Artikel 28 Abs. 1 | 04.11.2025 | 01.03.2026 | geändert | AB 14.11.2025 |
+| Artikel 28 Abs. 3 | 04.11.2025 | 01.03.2026 | eingefügt | AB 14.11.2025 |
+| Artikel 29 | 30.06.2015 | 01.08.2015 | totalrevidiert | AB 10.07.2015 |
+| Artikel 29 Abs. 1 | 04.11.2025 | 01.03.2026 | geändert | AB 14.11.2025 |
+| Artikel 29 Abs. 3 | 25.10.2016 | 01.12.2016 | geändert | AB 04.11.2016 |
+| Artikel 32a | 30.06.2015 | 01.08.2015 | eingefügt | AB 10.07.2015 |
+| Artikel 32a | 04.11.2025 | 01.03.2026 | Titel geändert | AB 14.11.2025 |
+| Artikel 32a Abs. 1 | 04.11.2025 | 01.03.2026 | geändert | AB 14.11.2025 |
+| Artikel 32a Abs. 2 | 04.11.2025 | 01.03.2026 | geändert | AB 14.11.2025 |
