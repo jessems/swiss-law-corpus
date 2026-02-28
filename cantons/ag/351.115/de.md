@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "351.115"
 title: "Heilmittel- und Betäubungsmittelverordnung"
 lang: "de"
-version: "2021-03-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/351.115/versions/3646/show_as_json"
+version: "2026-03-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/351.115/versions/3926/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1429"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Heilmittel- und Betäubungsmittelverordnung
 
 (HBV)
 
-Vom 11.11.2009 (Stand 01.03.2021)
+Vom 11.11.2009 (Stand 01.03.2026)
 
 Der Regierungsrat des Kantons Aargau,
 
@@ -110,7 +110,7 @@ beschliesst:
 <sup>1</sup> Rezepte sind gültig, wenn sie folgende Angaben enthalten:
 
 - a) Name und Praxisadresse der ausstellenden Person in Druckschrift,
-- b) eigenhändige Unterschrift der ausstellenden Person oder qualifizierte elektronische Signatur gemäss Art. 14 Abs. 2bis des Obligationenrechts (OR) vom 30. März 1911[^4],
+- b) eigenhändige Unterschrift der ausstellenden Person oder qualifizierte elektronische Signatur gemäss Art. 14 Abs. 2<sup>bis</sup> des Obligationenrechts (OR) vom 30. März 1911[^4],
 - c) Datum der Ausstellung,
 - d) Name und Jahrgang der Patientin oder des Patienten,
 - e) Art und Menge des abzugebenden Heilmittels.
@@ -206,14 +206,18 @@ beschliesst:
 
 <sup>2</sup> Die Sicherstellung der Fachberatung wird durch die Inspektionsorgane anhand der betrieblichen Verhältnisse überprüft.
 
-###### § 22a \* Impfungen durch Apothekerinnen und Apotheker
+###### § 22a \* Impfungen in Apotheken \*
 
 <sup>1</sup> Apothekerinnen und Apotheker können ohne ärztliche Verschreibung folgende Impfungen an Personen vornehmen:
 
 - a) Impfung gegen Grippe,
 - b) Impfung gegen Frühsommer-Meningoenzephalitis (FSME),
 - c) \* Tetanus-Prophylaxe bei Verletzungen (Kombinationsimpfstoff),
-- d) \* Impfung gegen Covid-19.
+- d) \* Impfung gegen Covid-19,
+- e) \* Impfung gegen Diphtherie, Tetanus und Pertussis,
+- f) \* Impfung gegen Hepatitis A, Hepatitis B sowie Hepatitis A und B,
+- g) \* Impfung gegen Herpes Zoster (Gürtelrose),
+- h) \* Impfung gegen Poliomyelitis.
 
 <sup>2</sup> Apothekerinnen und Apotheker dürfen keine Impfungen vornehmen bei
 
@@ -226,6 +230,8 @@ beschliesst:
 - a) verfügen über den Fähigkeitsausweis FPH Impfen und Blutentnahme oder über eine gleichwertige Ausbildung und erfüllen die damit verbundenen Fortbildungspflichten,
 - b) melden sich vorgängig mit dem dafür vorgesehenen Formular bei der Kantonsapothekerin oder dem Kantonsapotheker.
 
+<sup>3<sup>bis</sup></sup> Apothekerinnen und Apotheker, welche die Voraussetzungen gemäss Absatz 3 erfüllen, können die Durchführung der Impfungen unter ihrer fachlichen Aufsicht und Verantwortung an Fachpersonen mit entsprechender Aus- und regelmässiger Fortbildung delegieren. \*
+
 <sup>4</sup> Die Apotheke, in der Impfungen durchgeführt werden, verfügt über:
 
 - a) geeignete Räumlichkeiten, insbesondere über einen abgetrennten und nicht einsehbaren Bereich mit der Möglichkeit, die zu impfende Person in liegender Position zu lagern,
@@ -235,11 +241,21 @@ beschliesst:
 
 <sup>5</sup> Die Kantonsapothekerin oder der Kantonsapotheker kann Weisungen für den Vollzug erlassen.
 
-###### § 23 Anwendung von Arzneimitteln
+###### § 23 \* …
 
-<sup>1</sup> Personen gemäss Art. 27a Abs. 2 lit. a–d der Verordnung über die Arzneimittel (Arzneimittelverordnung, VAM) vom 17. Oktober 2001[^5] sind berechtigt, die in ihrem Beruf notwendigen Arzneimittel anzuwenden.
+###### § 23a \* Verschreibungspflichtige Arzneimittel
 
-<sup>2</sup> Naturheilpraktikerinnen und Naturheilpraktiker unter eidgenössisch anerkanntem Diplom sind zur Anwendung von Arzneimitteln der Abgabekategorien C und D berechtigt. \*
+<sup>1</sup> Zur Abgabe von verschreibungspflichtigen Arzneimitteln sind vorbehältlich § 44 GesG Medizinal- und Fachpersonen im Gesundheitswesen (Fachpersonen) gemäss Art. 24 Abs. 1 und 2 des Bundesgesetzes über Arzneimittel und Medizinprodukte (Heilmittelgesetz, HMG) vom 15. Dezember 2000[^5] berechtigt.
+
+<sup>2</sup> Im Rahmen ihrer Berufsausübung ist es neben Medizinalpersonen auch Personen der Berufskategorien gemäss Art. 52 Abs. 2 der Verordnung über die Arzneimittel (Arzneimittelverordnung, VAM) vom 21. September 2018[^6] gestattet, eigenverantwortlich verschreibungspflichtige Arzneimittel anzuwenden.
+
+<sup>3</sup> Die Bewilligung zur Berufsausübung gemäss § 10 VBOB oder die Betriebsbewilligung gemäss § 35 VBOB beinhaltet die Bewilligung zur Anwendung von verschreibungspflichtigen Arzneimitteln durch die in Absatz 2 genannten Fachpersonen.
+
+<sup>4</sup> Die Kantonsapothekerin oder der Kantonsapotheker bestimmt die Arzneimittel, welche die in Absatz 2 genannten Fachpersonen anwenden dürfen.
+
+###### § 23b \* Nicht verschreibungspflichtige Arzneimittel
+
+<sup>1</sup> Zur Abgabe von nicht verschreibungspflichtigen Arzneimitteln sind Fachpersonen gemäss Art. 25 Abs. 1 HMG im Rahmen ihrer Abgabekompetenz berechtigt.
 
 ###### § 24 Privatapotheke von Ärztinnen und Ärzten
 
@@ -345,6 +361,16 @@ Dr. Grünenfelder
 | 20.01.2021 | 01.03.2021 | § 21 Abs. 2 | geändert | AGS 2021/02-06 |
 | 20.01.2021 | 01.03.2021 | § 22a Abs. 1, lit. c) | geändert | AGS 2021/02-06 |
 | 20.01.2021 | 01.03.2021 | § 22a Abs. 1, lit. d) | eingefügt | AGS 2021/02-06 |
+| 21.01.2026 | 01.03.2026 | § 22a | Titel geändert | 2026/01-03 |
+| 21.01.2026 | 01.03.2026 | § 22a Abs. 1, lit. d) | geändert | 2026/01-03 |
+| 21.01.2026 | 01.03.2026 | § 22a Abs. 1, lit. e) | eingefügt | 2026/01-03 |
+| 21.01.2026 | 01.03.2026 | § 22a Abs. 1, lit. f) | eingefügt | 2026/01-03 |
+| 21.01.2026 | 01.03.2026 | § 22a Abs. 1, lit. g) | eingefügt | 2026/01-03 |
+| 21.01.2026 | 01.03.2026 | § 22a Abs. 1, lit. h) | eingefügt | 2026/01-03 |
+| 21.01.2026 | 01.03.2026 | § 22a Abs. 3<sup>bis</sup> | eingefügt | 2026/01-03 |
+| 21.01.2026 | 01.03.2026 | § 23 | aufgehoben | 2026/01-03 |
+| 21.01.2026 | 01.03.2026 | § 23a | eingefügt | 2026/01-03 |
+| 21.01.2026 | 01.03.2026 | § 23b | eingefügt | 2026/01-03 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -354,13 +380,24 @@ Dr. Grünenfelder
 | Ingress | 08.11.2017 | 01.01.2018 | geändert | 2017/9-25 |
 | § 21 Abs. 2 | 20.01.2021 | 01.03.2021 | geändert | AGS 2021/02-06 |
 | § 22a | 16.09.2020 | 01.10.2020 | eingefügt | 2020/14-06 |
+| § 22a | 21.01.2026 | 01.03.2026 | Titel geändert | 2026/01-03 |
 | § 22a Abs. 1, lit. c) | 20.01.2021 | 01.03.2021 | geändert | AGS 2021/02-06 |
 | § 22a Abs. 1, lit. d) | 20.01.2021 | 01.03.2021 | eingefügt | AGS 2021/02-06 |
+| § 22a Abs. 1, lit. d) | 21.01.2026 | 01.03.2026 | geändert | 2026/01-03 |
+| § 22a Abs. 1, lit. e) | 21.01.2026 | 01.03.2026 | eingefügt | 2026/01-03 |
+| § 22a Abs. 1, lit. f) | 21.01.2026 | 01.03.2026 | eingefügt | 2026/01-03 |
+| § 22a Abs. 1, lit. g) | 21.01.2026 | 01.03.2026 | eingefügt | 2026/01-03 |
+| § 22a Abs. 1, lit. h) | 21.01.2026 | 01.03.2026 | eingefügt | 2026/01-03 |
+| § 22a Abs. 3<sup>bis</sup> | 21.01.2026 | 01.03.2026 | eingefügt | 2026/01-03 |
+| § 23 | 21.01.2026 | 01.03.2026 | aufgehoben | 2026/01-03 |
 | § 23 Abs. 2 | 08.11.2017 | 01.01.2018 | eingefügt | 2017/9-25 |
+| § 23a | 21.01.2026 | 01.03.2026 | eingefügt | 2026/01-03 |
+| § 23b | 21.01.2026 | 01.03.2026 | eingefügt | 2026/01-03 |
 | § 24 Abs. 3 | 25.05.2010 | 25.05.2010 | aufgehoben | 2010 S. 201 |
 
 [^1]: SAR 301.100
 [^2]: SAR 311.121
 [^3]: Berichtigung: AGS 2010 S. 38
 [^4]: SR 220
-[^5]: SR 812.212.21
+[^5]: SR 812.21
+[^6]: SR 812.212.21
