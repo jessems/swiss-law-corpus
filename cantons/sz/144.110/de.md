@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "144.110"
 title: "Gesetz über den kantonalen Finanzhaushalt"
 lang: "de"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/85253/de"
+version: "2026-03-01"
+source: "https://www.lexfind.ch/tolv/260357/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17287"
 format: "pdf-layout"
 ---
@@ -414,7 +414,83 @@ Der Anhang der Jahresrechnung umfasst:
 
 Der Regierungsrat regelt die Zulässigkeit von zusätzlichen Abschreibungen.
 
-# V. Zuständigkeiten
+# V. Gebühren[^5]
+
+## A. Allgemeines[^6]
+
+###### § 48a[^7] 1. Gegenstand der Abgabe
+
+<sup>1</sup> Gebühren werden erhoben für:
+
+- a) Amtshandlungen der Verwaltung des Kantons (Verwaltungsgebühren);
+- b) die Benützung von öffentlichen Sachen oder Einrichtungen (Benützungsgebühren);
+- c) die Erteilung von Konzessionen (Konzessionsgebühren).
+
+<sup>2</sup> Die Bestimmungen finden Anwendung, soweit nicht nach Bundesrecht, Staatsverträgen oder besonderen Erlassen des Kantons eine abweichende Regelung gilt.
+
+###### § 48b[^8] 2. Gebührenpflicht
+
+<sup>1</sup> Gebührenpflichtig ist, wer eine Amtshandlung veranlasst oder verursacht oder eine öffentliche Sache oder Einrichtung benützt.
+
+<sup>2</sup> Sind mehrere Personen gebührenpflichtig, haften sie solidarisch.
+
+## B. Gebührenbemessung[^9]
+
+###### § 48c[^10] 1. Kostendeckungsprinzip
+
+<sup>1</sup> Gebühren werden so bemessen, dass der Gesamtertrag die Gesamtkosten des betreffenden Verwaltungszweiges nicht übersteigt.
+
+<sup>2</sup> Abweichend davon kann bei Benützungs- und Konzessionsgebühren, die kostenunabhängig sind, der Gesamtertrag die Gesamtkosten übersteigen.
+
+###### § 48d[^11] 2. Äquivalenzprinzip
+
+Bei der Gebührenbemessung werden insbesondere der Aufwand für die Amtshandlung, die Bedeutung der Angelegenheit und der Nutzen für die gebührenpflichtige Person berücksichtigt.
+
+###### § 48e[^12] 3. Rechtsgleichheitsgebot
+
+<sup>1</sup> Gebühren sind nach dem Grundsatz der Rechtsgleichheit zu bemessen.
+
+<sup>2</sup> Für Personen, die ihren Wohnsitz ausserhalb des Kantons haben, können höher angesetzt werden:
+
+- a) Konzessionsgebühren, die kostenunabhängig sind;
+- b) Benützungsgebühren, sofern sich infolge der Benützung durch auswärtige Personen höhere Kosten ergeben oder die öffentliche Sache oder Einrichtung aus allgemeinen Steuermitteln mitfinanziert wird.
+
+###### § 48f[^13] 4. Gebührentarife
+
+<sup>1</sup> Der Regierungsrat erlässt die Gebührentarife.
+
+<sup>2</sup> Es kann ein Pauschalbetrag festgelegt, ein Gebührenrahmen mit einem Mindest- und Höchstansatz erlassen oder die Bemessung nach Zeitaufwand oder anderen Kriterien vorgesehen werden.
+
+<sup>3</sup> Wenn eine Amtshandlung einen besonders grossen bzw. besonders kleinen Aufwand verursacht und ein offensichtliches Missverhältnis zum Pauschalbetrag oder zum Höchst- bzw. Mindestansatz besteht oder eine Gebühr unter Berücksichtigung des Kostendeckungs- und Äquivalenzprinzips anderweitig offensichtlich überhöht oder zu tief erscheint, kann die entsprechende Gebührenhöhe über- bzw. unterschritten werden.
+
+<sup>4</sup> Für die Benützung von Räumlichkeiten, welche politische, kulturelle, sportliche oder gemeinnützige Organisationen für ihre nichtkommerzielle Tätigkeit benützen, können die Gebühren ermässigt oder ganz erlassen werden.
+
+###### § 48g[^14] 5. Festsetzung innerhalb des Gebührenrahmens
+
+<sup>1</sup> Die Gebühr ist innerhalb des massgebenden Gebührenrahmens festzusetzen, soweit kein Pauschalbetrag festgelegt und keine Bemessung nach Zeitaufwand oder anderen Kriterien vorgesehen ist.
+
+<sup>2</sup> Dabei sind die konkreten Umstände zu berücksichtigen, insbesondere:
+
+- a) der Arbeitsaufwand;
+- b) die Bedeutung der Angelegenheit;
+- c) die Dauer der Benutzung einer öffentlichen Sache oder Einrichtung;
+- d) der Nutzen für die gebührenpflichtige Person.
+
+###### § 48h[^15] 6. Auslagen
+
+<sup>1</sup> Auslagen sind Kosten, die bei Amtshandlungen oder bei der Benützung von öffentlichen Sachen oder Einrichtungen anfallen, namentlich:
+
+- a) Kosten für Sachverhaltsabklärungen, Beweiserhebungen und Beschaffung von Unterlagen;
+- b) Entschädigungen für Sachverständige, Beauftragte sowie Zeugen und Auskunftspersonen;
+- c) Porti, Telefon- und weitere Übermittlungskosten;
+- d) Kosten für Veröffentlichungen;
+- e) Reise- und Transportkosten.
+
+<sup>2</sup> Auslagen sind von der gebührenpflichtigen Person zu ersetzen.
+
+<sup>3</sup> Geringe Auslagen sind in den Gebühren enthalten und werden nicht gesondert in Rechnung gestellt.
+
+# VI. Zuständigkeiten[^16]
 
 ###### § 49 1. Regierungsrat
 
@@ -463,16 +539,16 @@ Der Regierungsrat kann die ihm gemäss diesem Gesetz zustehenden Kompetenzen an 
 
 <sup>2</sup> Sie sorgen für die Dokumentation der Geschäftsvorfälle, der Inventarführung und der Archivierung.
 
-# VI. Schlussbestimmungen
+# VII. Schlussbestimmungen[^17]
 
 ###### § 54 1. Übergangsbestimmungen – a) Geltungsdauer
 
-Die Verordnung über den Finanzhaushalt vom 22. Oktober 1986[^5] bleibt anwendbar auf:
+Die Verordnung über den Finanzhaushalt vom 22. Oktober 1986[^18] bleibt anwendbar auf:
 
 - a) den Vollzug des letzten vor Inkrafttreten dieses Gesetzes beschlossenen Voranschlages;
 - b) den Entwurf und die Genehmigung der dazugehörenden Jahresrechnung.
 
-###### § 55[^6]
+###### § 55[^19]
 
 ###### § 56 c) Eröffnungsbilanz
 
@@ -490,20 +566,16 @@ Die Verordnung über den Finanzhaushalt vom 22. Oktober 1986[^5] bleibt anwendba
 
 Unter Vorbehalt von § 54 und § 55 werden mit Inkrafttreten dieses Gesetzes aufgehoben:
 
-- a) die Verordnung über den Finanzhaushalt vom 22. Oktober 1986;[^7]
-
-### b) die Verordnung über die wirkungsorientierte Verwaltungsführung (WOV) vom 17. März 1999.[^8]
+- a) die Verordnung über den Finanzhaushalt vom 22. Oktober 1986;[^20]
+- b) die Verordnung über die wirkungsorientierte Verwaltungsführung (WOV) vom 17. März 1999.[^21]
 
 ###### § 59 3. Änderung bisherigen Rechts
 
-- 1. Die Geschäftsordnung für den Kantonsrat des Kantons Schwyz vom 28. April 1977[^9] wird wie folgt geändert:
+- 1. Die Geschäftsordnung für den Kantonsrat des Kantons Schwyz vom 28. April 1977[^22] wird wie folgt geändert:
 
 § 8 Abs. 2[^2] Die Amtsdauer der ständigen Kommissionen beginnt am Tag ihrer Bestellung und endigt am Tag ihrer Neubestellung. Die Berichterstattung über den Jahresbericht und die Geschäftsberichte für das dem Wahljahr vorausgehende Jahr obliegt aber den Kommissionen, die im Berichtsjahr im Amt waren. Gehört kein Mitglied einer solchen Kommission mehr dem Kantonsrat an, so erstattet die Kommission ihren Bericht schriftlich.
 
-| § 14a (neu) | Vorberatung |
-|---|---|
-
-Die Staatswirtschaftskommission kann bei der Vorberatung des Aufgaben- und Finanzplans eine Delegation der ständigen Kommission des Kantonsrates zur Prüfung hinzuziehen, die von der Vorlage in ihrem Aufgabenbereich betroffen ist.
+§ 14a (neu) Vorberatung Die Staatswirtschaftskommission kann bei der Vorberatung des Aufgaben- und Finanzplans eine Delegation der ständigen Kommission des Kantonsrates zur Prüfung hinzuziehen, die von der Vorlage in ihrem Aufgabenbereich betroffen ist.
 
 § 34 Abs. 3[^3] Der Jahresbericht ist den Ratsmitgliedern im Druck dreissig Tage vor der Sommersitzung, der Aufgaben- und Finanzplan inklusive des Voranschlages dreissig Tage vor der Wintersitzung zuzustellen.
 
@@ -511,8 +583,7 @@ Die Staatswirtschaftskommission kann bei der Vorberatung des Aufgaben- und Finan
 
 - b) der Aufgaben- und Finanzplan inklusive des Voranschlages, der Jahresbericht des Regierungsrates, des Kantonsgerichtes und des Verwaltungsgerichtes sowie die Geschäftsberichte der Kantonalbank und des Bürgschaftsfonds;
 
-| § 50a (neu) | Erklärungen zum Aufgaben- und Finanzplan |
-|---|---|
+§ 50a (neu) Erklärungen zum Aufgaben- und Finanzplan
 
 <sup>1</sup> Die Mitglieder des Kantonsrates können an der Wintersitzung Anträge für Erklärungen zum Aufgaben- und Finanzplan einreichen.
 
@@ -524,29 +595,27 @@ Die Staatswirtschaftskommission kann bei der Vorberatung des Aufgaben- und Finan
 
 Anhang:
 
-Aufgabenbereiche der ständigen Kommissionen des Kantonsrates
+## Aufgabenbereiche der ständigen Kommissionen des Kantonsrates
 
 Staatswirtschaftskommission
 
-- − Vorberatung des Aufgaben- und Finanzplans inklusive des Voranschlages, der Nachtragskredite und des Jahresberichts
+- – Vorberatung des Aufgaben- und Finanzplans inklusive des Voranschlages, der Nachtragskredite und des Jahresberichts
 
-2. Die Justizverordnung vom 18. November 2009[^10] wird wie folgt geändert:
+2. Die Justizverordnung vom 18. November 2009[^23] wird wie folgt geändert:
 
-| § 46a (neu) | Controlling und Rechnungslegung, Ausgabenbewilligung |
-|---|---|
+§ 46a (neu) Controlling und Rechnungslegung, Ausgabenbewilligung
 
-<sup>1</sup> Die kantonalen Gerichte sind dem Gesetz über den kantonalen Finanzhaushalt (FHG) vom 20. November 2013[^11] und den dazugehörenden Vollzugserlassen unterstellt.
+<sup>1</sup> Die kantonalen Gerichte sind dem Gesetz über den kantonalen Finanzhaushalt (FHG) vom 20. November 2013[^24] und den dazugehörenden Vollzugserlassen unterstellt.
 
 <sup>2</sup> Das Kantonsgericht und das Verwaltungsgericht unterbreiten dem Kantonsrat jährlich eine Übersicht über die Entwicklung der Finanzen und Leistungen, einen Voranschlagsentwurf sowie die Rechnung, die in den Aufgaben- und Finanzplan, den Voranschlag und in die Jahresrechnung integriert werden. Sie können dafür die Unterstützung der kantonalen Verwaltung beanspruchen.
 
 <sup>3</sup> Die kantonalen Gerichte sind bezüglich Ausgabenbewilligungskompetenz dem Regierungsrat gleichgestellt. §§ 25-31 FHG gelten sinngemäss.
 
-- 3. Die Spitalverordnung vom 22. Oktober 2003[^12] wird wie folgt geändert:
+- 3. Die Spitalverordnung vom 22. Oktober 2003[^25] wird wie folgt geändert:
 
-| § 17 Abs. 2 und 3 | b) Globalkredit |
-|---|---|
+§ 17 Abs. 2 und 3 b) Globalkredit
 
-<sup>2</sup> Er umfasst eine ganze Leistungsperiode und hat die Wirkung einer Ausgabenbewilligung im Sinne von § 29 Gesetz über den kantonalen Finanzhaushalt vom 20. November 2013[^13].
+<sup>2</sup> Er umfasst eine ganze Leistungsperiode und hat die Wirkung einer Ausgabenbewilligung im Sinne von § 29 Gesetz über den kantonalen Finanzhaushalt vom 20. November 2013[^26].
 
 <sup>3</sup> Wird ein Leistungsauftrag während der Leistungsperiode geändert und reicht dafür der bewilligte Globalkredit nicht aus, ist beim Kantonsrat eine Erhöhung der Ausgabenbewilligung zu beantragen.
 
@@ -556,19 +625,32 @@ Staatswirtschaftskommission
 
 <sup>2</sup> Er wird im Amtsblatt veröffentlicht und nach dem Inkrafttreten in die Gesetzsammlung aufgenommen.
 
-<sup>3</sup> Der Regierungsrat wird mit dem Vollzug beauftragt. Er bestimmt den Zeitpunkt des Inkrafttretens.[^14]
+<sup>3</sup> Der Regierungsrat wird mit dem Vollzug beauftragt. Er bestimmt den Zeitpunkt des Inkrafttretens.[^27]
 
-[^1]: GS 23-83 mit Änderungen vom 13. Dezember 2017 (GS 25-18).
+[^1]: GS 23-83 mit Änderungen vom 13. Dezember 2017 (GS 25-18) und vom 22. Oktober 2025 (GS 27-79).
 [^2]: SRSZ 100.100.
 [^3]: Abs. 3 aufgehoben am 13. Dezember 2017.
 [^4]: Überschrift, Abs. 1, 2 und 3 in der Fassung vom 13. Dezember 2017.
-[^5]: SRSZ 144.110.
-[^6]: Aufgehoben am 13. Dezember 2017.
-[^7]: SRSZ 144.110.
-[^8]: SRSZ 143.210.
-[^9]: SRSZ 142.110.
-[^10]: SRSZ 231.110.
-[^11]: SRSZ 144.110.
-[^12]: SRSZ 574.110.
-[^13]: SRSZ 144.110.
-[^14]: 1. Januar 2016 (Abl 2015 2211); Änderungen vom 13. Dezember 2017 am 1. Januar 2018 (Abl 2018 499) in Kraft getreten.
+[^5]: Haupttitel neu eingefügt am 22. Oktober 2025, bisherige Haupttitel V. und VI. werden zu Haupttitel VI. und VII.
+[^6]: Gliederungstitel neu eingefügt am 22. Oktober 2025.
+[^7]: Neu eingefügt am 22. Oktober 2025.
+[^8]: Neu eingefügt am 22. Oktober 2025.
+[^9]: Gliederungstitel neu eingefügt am 22. Oktober 2025.
+[^10]: Neu eingefügt am 22. Oktober 2025.
+[^11]: Neu eingefügt am 22. Oktober 2025.
+[^12]: Neu eingefügt am 22. Oktober 2025.
+[^13]: Neu eingefügt am 22. Oktober 2025.
+[^14]: Neu eingefügt am 22. Oktober 2025.
+[^15]: Neu eingefügt am 22. Oktober 2025.
+[^16]: Haupttitel in der Fassung vom 22. Oktober 2025.
+[^17]: Haupttitel in der Fassung vom 22. Oktober 2025.
+[^18]: SRSZ 144.110.
+[^19]: Aufgehoben am 13. Dezember 2017.
+[^20]: SRSZ 144.110.
+[^21]: SRSZ 143.210.
+[^22]: SRSZ 142.110.
+[^23]: SRSZ 231.110.
+[^24]: SRSZ 144.110.
+[^25]: SRSZ 574.110.
+[^26]: SRSZ 144.110.
+[^27]: 1. Januar 2016 (Abl 2015 2211); Änderungen vom 13. Dezember 2017 am 1. Januar 2018 (Abl 2018 499) und vom 22. Oktober 2025 am 1. März 2026 (Abl RE-SZ18-0000000030) in Kraft getreten.
