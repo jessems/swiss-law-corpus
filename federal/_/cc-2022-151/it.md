@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2022/151"
 title: "Ordinanza del 4 marzo 2022 che istituisce provvedimenti in relazione alla situazione in Ucraina"
 lang: "it"
-version: "2026-02-26"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/151/20260226/it/xml/fedlex-data-admin-ch-eli-cc-2022-151-20260226-it-xml-2.xml"
+version: "2026-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/151/20260301/it/xml/fedlex-data-admin-ch-eli-cc-2022-151-20260301-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -12,7 +12,7 @@ format: "akn"
 
 Ordinanza <br>che istituisce provvedimenti in relazione <br>alla situazione in Ucraina
 
-del 4 marzo 2022 (Stato 26 febbraio 2026)
+del 4 marzo 2022 (Stato 1° marzo 2026)
 
 Il Consiglio federale svizzero,
 
@@ -3629,8 +3629,8 @@ Allegato 37
 [^8]: Introdotta dalla cifra I dell’O del 25 gen. 2023, in vigore dal 25 gen. 2023 alle ore 18.00 (RU 2023 31).
 [^9]: Abrogato dalla cifra I dell’O del 23 nov. 2022, con effetto dal 23 nov. 2022 alle ore 18.00 (RU 2022 708).
 [^10]: Introdotto dalla cifra I dell’O del 23 nov. 2022, in vigore dal 23 nov. 2022 alle ore 18.00 (RU 2022 708).
-[^11]: Con effetto fino al 22 nov. 2026 (RU 2023 452 cifra III).
-[^12]: Introdotto dalla cifra I dell’O del 29 mar. 2023, in vigore dal 29 mar. 2023 alle ore 20.00 al 28 mar. 2027 (RU 2023 168).
+[^11]: In vigore fino al 22 nov. 2026, prolungato fino al 1° mar. 2030 (RU 2023 452 cifra III; 2025 779 cifra I n. 3).
+[^12]: Introdotto dalla cifra I dell’O del 29 mar. 2023, in vigore dal 29 mar. 2023 alle ore 20.00 al 28 mar. 2027, prolungato fino al 1° mar. 2030 (RU 2023 168; 2025 779 cifra I n. 4).
 [^13]: Introdotto dalla cifra I dell’O del 16 ago. 2023 (RU 2023 452). Nuovo testo giusta la cifra I dell’O del 14 mag. 2025, in vigore dal 15 mag. 2025 (RU 2025 310).
 [^14]: Nuovo testo giusta la cifra I dell’O del 16 ago. 2023, in vigore dal 16 ago. 2023 alle ore 18.00 (RU 2023 452).
 [^15]: Nuovo testo giusta la cifra I dell’O del 16 ago. 2023, in vigore dal 16 ago. 2023 alle ore 18.00 (RU 2023 452).
@@ -3642,26 +3642,26 @@ Allegato 37
 [^21]: Abrogato dalla cifra I dell’O del 23 nov. 2022, con effetto dal 23 nov. 2022 alle ore 18.00 (RU 2022 708).
 [^22]: RS 946.202.1
 [^23]: Nuovo testo giusta la cifra I dell’O del 25 gen. 2023, in vigore dal 25 gen. 2023 alle ore 18.00 (RU 2023 31).
-[^24]: In vigore fino al 28 feb. 2026 (RU 2022 198).
+[^24]: In vigore fino al 28 feb. 2026, prolungato fino al 1° mar. 2030 (RU 2022 198; 2025 779 cifra I n. 1).
 [^25]: Introdotta dalla cifra I dell’O del 14 mag. 2025, in vigore dal 15 mag. 2025 (RU 2025 310).
 [^26]: Introdotto dalla cifra I dell’O del 29 mar. 2023, in vigore dal 29 mar. 2023 alle ore 20.00 (RU 2023 168).
-[^27]: In vigore fino al 28 feb. 2026 (RU 2022 198).
+[^27]: In vigore fino al 28 feb. 2026, prolungato fino al 1° mar. 2030 (RU 2022 198; 2025 779 cifra i n. 1).
 [^28]: Introdotta dalla cifra I dell’O del 14 mag. 2025, in vigore dal 15 mag. 2025 (RU 2025 310).
-[^29]: Con effetto fino al 15 ago. 2027 (RU 2023 452).
+[^29]: In vigore fino al 15 ago. 2027, prolungato fino al 1° mar. 2030 (RU 2023 452; 2025 779 cifra I n. 5).
 [^30]: Introdotta dalla cifra I dell’O del 14 mag. 2025, in vigore dal 15 mag. 2025 (RU 2025 310).
 [^31]: Introdotto dalla cifra I dell’O del 16 ago. 2023, in vigore dal 16 ago. 2023 alle ore 18.00 (RU 2023 452).
 [^32]: Nuovo testo giusta la cifra I dell’O del 23 nov. 2022, in vigore dal 23 nov. 2022 alle ore 18.00 (RU 2022 708).
-[^33]: Nuovo testo giusta la cifra I dell’O del 25 mar. 2022, in vigore dal 25 mar. 2022 alle ore 23.00 al 28 feb. 2026 (RU 2022 198).
+[^33]: Nuovo testo giusta la cifra I dell’O del 25 mar. 2022, in vigore dal 25 mar. 2022 alle ore 23.00 al 28 feb. 2026, prolungato fino al 1° mar. 2030 (RU 2022 198; 2025 779 cifra I n. 1).
 [^34]: Introdotta dalla cifra I dell’O del 14 mag. 2025, in vigore dal 15 mag. 2025 (RU 2025 310).
 [^35]: Introdotto dalla cifra I dell’O del 16 ago. 2023, in vigore dal 16 ago. 2023 alle ore 18.00, la lett. b con effetto fino al 15 ago. 2027 (RU 2023 452).
 [^36]: Introdotto dalla cifra I dell’O del 29 ott. 2025, in vigore dal 30 ott. 2025 (RU 2025 662).
-[^37]: In vigore fino al 28 feb. 2026 (RU 2022 198).
+[^37]: In vigore fino al 28 feb. 2026, prolungato fino al 1° mar. 2030 (RU 2022 198; 2025 779 cifra I n. 1).
 [^38]: Introdotta dalla cifra I dell’O del 14 mag. 2025, in vigore dal 15 mag. 2025 (RU 2025 310).
-[^39]: Con effetto fino al 15 ago. 2027 (RU 2023 452).
+[^39]: In vigore fino al 15 ago. 2027, prolungato fino al 1° mar. 2030 (RU 2023 452; 2025 779 cifra I n. 5).
 [^40]: Introdotta dalla cifra I dell’O del 14 mag. 2025, in vigore dal 15 mag. 2025 (RU 2025 310).
 [^41]: Introdotto dalla cifra I dell’O del 16 ago. 2023, in vigore dal 16 ago. 2023 alle ore 18.00 (RU 2023 452).
-[^42]: Nuovo testo giusta la cifra I dell’O del 25 mar. 2022, in vigore dal 25 mar. 2022 alle ore 23.00 al 28 feb. 2026 (RU 2022 198).
-[^43]: In vigore fino al 28 feb. 2026 (RU 2022 198).
+[^42]: Nuovo testo giusta la cifra I dell’O del 25 mar. 2022, in vigore dal 25 mar. 2022 alle ore 23.00 al 28 feb. 2026, prolungato fino al 1° mar. 2030 (RU 2022 198; 2025 779 cifra I n. 1).
+[^43]: In vigore fino al 28 feb. 2026, prolungato fino al 1° mar. 2030 (RU 2022 198; 2025 779 cifra I n. 1).
 [^44]: Nuovo testo giusta la cifra I dell’O del 14 mag. 2025, in vigore dal 15 mag. 2025 (RU 2025 310).
 [^45]: Nuovo testo giusta la cifra I dell’O del 14 mag. 2025, in vigore dal 15 mag. 2025 (RU 2025 310).
 [^46]: Abrogate dalla cifra I dell’O del 14 mag. 2025, con effetto dal 15 mag. 2025 (RU 2025 310).
@@ -3698,20 +3698,20 @@ Allegato 37
 [^77]: Introdotto dalla cifra I dell’O del 16 ott. 2024, in vigore dal 17 ott. 2024 (RU 2024 564).
 [^78]: Introdotto dalla cifra I dell’O del 31 ago. 2022, in vigore dal 31 ago. 2022 alle ore 18.00 (RU 2022 477).
 [^79]: Introdotto dalla cifra I dell’O del 25 mar. 2022, in vigore dal 25 mar. 2022 alle ore 23.00 (RU 2022 198).
-[^80]: In vigore fino al 28 feb. 2026 (RU 2022 198).
-[^81]: In vigore fino al 28 feb. 2026 (RU 2022 198).
-[^82]: Con effetto fino al 15 ago. 2027 (RU 2023 452).
+[^80]: In vigore fino al 28 feb. 2026, prolungato fino al 1° mar. 2030 (RU 2022 198; 2025 779 cifra I n. 1).
+[^81]: In vigore fino al 28 feb. 2026, prolungato fino al 1° mar. 2030 (RU 2022 198; 2025 779 cifra I n. 1).
+[^82]: In vigore fino al 15 ago. 2027, prolungato fino al 1° mar. 2030 (RU 2023 452; 2025 779 cifra I n. 5).
 [^83]: Introdotto dalla cifra I dell’O del 16 ago. 2023, in vigore dal 16 ago. 2023 alle ore 18.00 (RU 2023 452).
-[^84]: In vigore fino al 28 feb. 2026 (RU 2022 198).
+[^84]: In vigore fino al 28 feb. 2026, prolungato fino al 1° mar. 2030 (RU 2022 198; 2025 779 cifra I n. 1).
 [^85]: Introdotto dalla cifra I dell’O del 14 mag. 2025, in vigore dal 15 mag. 2025 (RU 2025 310).
-[^86]: In vigore fino al 28 feb. 2026 (RU 2022 198).
+[^86]: In vigore fino al 28 feb. 2026, prolungato fino al 1° mar. 2030 (RU 2022 198; 2025 779 cifra I n. 1).
 [^87]: Introdotto dalla cifra I dell’O del 27 apr. 2022, in vigore dal 27 apr. 2022 alle ore 18.00 (RU 2022 260).
-[^88]: Nuovo testo giusta la cifra I dell’O del 16 ago. 2023, in vigore dal 16 ago. 2023 alle ore 18.00 fino al 26 apr. 2026 (RU 2023 452).
-[^89]: Con effetto fino al 15 ago. 2027 (RU 2023 452).
+[^88]: In vigore fino al 26 apr. 2026, prolungato fino al 1° mar. 2030 (RU 2022 260; 2025 779 cifra I n. 2).
+[^89]: In vigore fino al 15 ago. 2027, prolungato fino al 1° mar. 2030 (RU 2023 452; 2025 779 cifra I n. 5).
 [^90]: Introdotto dalla cifra I dell’O del 16 ago. 2023, in vigore dal 16 ago. 2023 alle ore 18.00 (RU 2023 452).
-[^91]: In vigore fino al 26 apr. 2026 (RU 2022 260).
+[^91]: In vigore fino al 26 apr. 2026, prolungato fino al 1° mar. 2030 (RU 2022 260; 2025 779 cifra I n. 2).
 [^92]: Nuovo testo giusta la cifra I dell’O del 16 ago. 2023, in vigore dal 16 ago. 2023 alle ore 18.00 (RU 2023 452).
-[^93]: Con effetto fino al 15 ago. 2027 (RU 2023 452).
+[^93]: In vigore fino al 15 ago. 2027, prolungato fino al 1° mar. 2030 (RU 2023 452; 2025 779 cifra I n. 5).
 [^94]: Introdotto dalla cifra I dell’O del 16 ago. 2023, in vigore dal 16 ago. 2023 alle ore 18.00 (RU 2023 452).
 [^95]: Introdotto dalla cifra I dell’O del 14 mag. 2025, in vigore dal 15 mag. 2025 (RU 2025 310).
 [^96]: Originario cpv. 2ter. Introdotto dalla cifra I dell’O del 16 ago. 2023, in vigore dal 16 ago. 2023 alle ore 18.00 (RU 2023 452).

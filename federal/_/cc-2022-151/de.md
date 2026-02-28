@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2022/151"
 title: "Verordnung vom 4. März 2022 über Massnahmen im Zusammenhang mit der Situation in der Ukraine"
 lang: "de"
-version: "2026-02-26"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/151/20260226/de/xml/fedlex-data-admin-ch-eli-cc-2022-151-20260226-de-xml-1.xml"
+version: "2026-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/151/20260301/de/xml/fedlex-data-admin-ch-eli-cc-2022-151-20260301-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -12,7 +12,7 @@ format: "akn"
 
 Verordnung<br>über Massnahmen im Zusammenhang <br>mit der Situation in der Ukraine
 
-vom 4. März 2022 (Stand am 26. Februar 2026)
+vom 4. März 2022 (Stand am 1. März 2026)
 
 Der Schweizerische Bundesrat,
 
@@ -546,7 +546,7 @@ Das Verbot nach Absatz 1 gilt nicht für:
 
 ###### Art. 12g[^160] Kauf und Einfuhr von Flüssigerdgas
 
-<sup>1</sup> ...
+<sup>1</sup> …
 
 <sup>2</sup> Die Erbringung von Dienstleistungen aller Art, einschliesslich Finanzdienstleistungen, Vermittlung und technischer Hilfe, sowie die Gewährung von Finanzmitteln im Zusammenhang mit Flüssigerdgas nach Absatz 1 sind verboten.
 
@@ -1413,19 +1413,19 @@ Die folgenden Tätigkeiten sind verboten:
   der Erwerb einer neuen und die Ausweitung einer bestehenden Beteiligung am Eigentum oder an der Kontrolle von:
   - 1. juristischen Personen, Unternehmen oder Organisationen, die als in den Sonderwirtschafts-, Innovations- oder Präferenzzonen der Russischen Föderation nach Anhang 14*b*Ziffer 1 oder 2 ansässig registriert sind oder dort ihren Sitz, ihre Hauptniederlassung oder ihre Betriebsstätte haben,
   - 2. juristischen Personen, Unternehmen oder Organisationen im Eigentum oder unter Kontrolle von juristischen Personen, Unternehmen oder Organisationen nach Ziffer 1;
-- b. ...
+- b. …
 - c.
   die Gründung eines neuen Joint Venture:
   - 1. in den Sonderwirtschafts-, Innovations- oder Präferenzzonen der Russischen Föderation nach Anhang 14*b*Ziffer 1 oder 2,
   - 2. mit juristischen Personen, Unternehmen oder Organisationen nach Buchstabe a;
-- d. ...
+- d. …
 - e. die Gründung neuer Niederlassungen oder Repräsentationsbüros in den Sonderwirtschafts-, Innovations- oder Präferenzzonen der Russischen Föderation nach Anhang 14*b*Ziffer 1 oder 2;
-- f. ...
+- f. …
 - g.
   der Abschluss neuer Verträge oder Vereinbarungen über:
   - 1. die Lieferung von Gütern an juristische Personen, Unternehmen oder Organisationen nach Buchstabe a,
   - 2. die Erbringung von Dienstleistungen und die Bereitstellung damit zusammenhängender Rechte des geistigen Eigentums oder von Geschäftsgeheimnissen für juristische Personen, Unternehmen oder Organisationen nach Buchstabe a;
-- h. ...
+- h. …
 - i.
   die Gewährung oder Bereitstellung von Darlehen, Krediten oder sonstiger Finanzmittel, einschliesslich Eigenkapital, an:
   - 1. juristische Personen, Unternehmen oder Organisationen nach den Buchstaben a und b,
@@ -1817,7 +1817,7 @@ Das SECO kann bis zum 31. Dezember 2026 nach Rücksprache mit den zuständigen S
 
 <sup>2</sup> Es lehnt das Gesuch um Bewilligung einer Ausnahme nach Absatz 1 ab, wenn es hinreichende Gründe zur Annahme hat, dass die Dienstleistungen oder die Software mittelbar oder unmittelbar für die Regierung der Russischen Föderation, militärische Endnutzerinnen und Endnutzer oder eine militärische Endverwendung in der Russischen Föderation bestimmt sein könnten.[^373]
 
-<sup>3</sup> ...[^374]
+<sup>3</sup> …[^374]
 
 ###### Art. 30c<sup>bis</sup>[^375] Ausnahmen vom Verbot der Erfüllung bestimmter Forderungen
 
@@ -1978,7 +1978,7 @@ Die Verordnung vom 27. August 2014[^404] über Massnahmen im Zusammenhang mit de
 
 <sup>9</sup> Artikel 10 ist nicht auf Geschäfte anwendbar, die vor dem 5. März 2022 vertraglich vereinbart wurden und bis zum 3. Juni 2022 erfüllt sind.[^408]
 
-<sup>10</sup> ...[^409]
+<sup>10</sup> …[^409]
 
 <sup>11</sup> Artikel 11*a* Absätze 1, 2 und 2<sup>bis</sup> ist nicht anwendbar auf Geschäfte im Zusammenhang mit Gütern nach Anhang 23 Ziffer 2, die vor dem 30. Oktober 2025 vertraglich vereinbart wurden und bis zum 31. Januar 2026 erfüllt sind.[^410]
 
@@ -3631,8 +3631,8 @@ Anhang 37
 [^9]: Eingefügt durch Ziff. I der V vom 25. Jan. 2023, in Kraft seit 25. Jan. 2023 um 18.00 Uhr (AS 2023 31).
 [^10]: Aufgehoben durch Ziff. I der V vom 23. Nov. 2022, mit Wirkung seit 23. Nov. 2022 um 18.00 Uhr (AS 2022 708).
 [^11]: Eingefügt durch Ziff. I der V vom 23. Nov. 2022, in Kraft seit 23. Nov. 2022 um 18.00 Uhr (AS 2022 708).
-[^12]: In Kraft bis zum 22. Nov. 2026 (AS 2023 452 Ziff. III).
-[^13]: Eingefügt durch Ziff. I der V vom 29. März 2023, in Kraft vom 29. März 2023 um 20.00 Uhr bis zum 28. März 2027 (AS 2023 168).
+[^12]: In Kraft bis zum 22. Nov. 2026, verlängert bis zum 1. März 2030 (AS 2023 452 Ziff. III; 2025 779 Ziff. I 3).
+[^13]: Eingefügt durch Ziff. I der V vom 29. März 2023, in Kraft vom 29. März 2023 um 20.00 Uhr bis zum 28. März 2027, verlängert bis zum 1. März 2030 (AS 2023 168; 2025 779 Ziff. I 4).
 [^14]: Eingefügt durch Ziff. I der V vom 16. Aug. 2023 (AS 2023 452). Fassung gemäss Ziff. I der V vom 14. Mai 2025, in Kraft seit 15. Mai 2025 (AS 2025 310).
 [^15]: Fassung gemäss Ziff. I der V vom 16. Aug. 2023, in Kraft seit 16. Aug. 2023 um 18.00 Uhr (AS 2023 452).
 [^16]: Fassung gemäss Ziff. I der V vom 16. Aug. 2023, in Kraft seit 16. Aug. 2023 um 18.00 Uhr (AS 2023 452).
@@ -3644,27 +3644,27 @@ Anhang 37
 [^22]: Aufgehoben durch Ziff. I der V vom 23. Nov. 2022, mit Wirkung seit 23. Nov. 2022 um 18.00 Uhr (AS 2022 708).
 [^23]: SR 946.202.1
 [^24]: Fassung gemäss Ziff. I der V vom 25. Jan. 2023, in Kraft seit 25. Jan. 2023 um 18.00 Uhr (AS 2023 31).
-[^25]: In Kraft bis 28. Febr. 2026 (AS 2022 198).
+[^25]: In Kraft bis 28. Febr. 2026, verlängert bis zum 1. März 2030 (AS 2022 198; 2025 779 Ziff. I 1).
 [^26]: Eingefügt durch Ziff. I der V vom 14. Mai 2025, in Kraft seit 15. Mai 2025 (AS 2025 310).
 [^27]: Eingefügt durch Ziff. I der V vom 29. März 2023, in Kraft seit 29. März 2023 um 20.00 Uhr (AS 2023 168).
-[^28]: In Kraft bis 28. Febr. 2026 (AS 2022 198).
+[^28]: In Kraft bis 28. Febr. 2026, verlängert bis zum 1. März 2030 (AS 2022 198; 2025 779 Ziff. I 1).
 [^29]: Eingefügt durch Ziff. I der V vom 14. Mai 2025, in Kraft seit 15. Mai 2025 (AS 2025 310).
-[^30]: In Kraft bis zum 15. Aug. 2027 (AS 2023 452).
+[^30]: In Kraft bis zum 15. Aug. 2027, verlängert bis zum 1. März 2030 (AS 2023 452; 2025 779 Ziff. I 5).
 [^31]: Eingefügt durch Ziff. I der V vom 14. Mai 2025, in Kraft seit 15. Mai 2025 (AS 2025 310).
 [^32]: Eingefügt durch Ziff. I der V vom 16. Aug. 2023, in Kraft seit 16. Aug. 2023 um 18.00 Uhr (AS 2023 452).
 [^33]: Fassung gemäss Ziff. I der V vom 23. Nov. 2022, in Kraft seit 23. Nov. 2022 um 18.00 Uhr (AS 2022 708).
-[^34]: Fassung gemäss Ziff. I der V vom 25. März 2022, in Kraft vom 25. März 2022 um 23.00 Uhr bis zum 28. Febr. 2026 (AS 2022 198).
+[^34]: Fassung gemäss Ziff. I der V vom 25. März 2022, in Kraft vom 25. März 2022 um 23.00 Uhr bis zum 28. Febr. 2026, verlängert bis zum 1. März 2030 (AS 2022 198; 2025 779 Ziff. I 1).
 [^35]: Eingefügt durch Ziff. I der V vom 14. Mai 2025, in Kraft seit 15. Mai 2025 (AS 2025 310).
 [^36]: Eingefügt durch Ziff. I der V vom 16. Aug. 2023, in Kraft seit 16. Aug. 2023 um 18.00 Uhr (AS 2023 452).
 [^37]: Eingefügt durch Ziff. I der V vom 29. Okt. 2025, in Kraft seit 30. Okt. 2025 (AS 2025 662).
 [^38]: Fassung gemäss Ziff. I der V vom 16. Aug. 2023, in Kraft seit 16. Aug. 2023 um 18.00 Uhr (AS 2023 452).
-[^39]: In Kraft bis 28. Febr. 2026 (AS 2022 198).
+[^39]: In Kraft bis 28. Febr. 2026, verlängert bis zum 1. März 2030 (AS 2022 198; 2025 779 Ziff. I 1).
 [^40]: Eingefügt durch Ziff. I der V vom 14. Mai 2025, in Kraft seit 15. Mai 2025 (AS 2025 310).
-[^41]: In Kraft bis zum 15. Aug. 2027 (AS 2023 452).
+[^41]: In Kraft bis zum 15. Aug. 2027, verlängert bis zum 1. März 2030 (AS 2023 452; 2025 779 Ziff. I 5).
 [^42]: Eingefügt durch Ziff. I der V vom 14. Mai 2025, in Kraft seit 15. Mai 2025 (AS 2025 310).
 [^43]: Eingefügt durch Ziff. I der V vom 16. Aug. 2023, in Kraft seit 16. Aug. 2023 um 18.00 Uhr (AS 2023 452).
-[^44]: Fassung gemäss Ziff. I der V vom 25. März 2022, in Kraft vom 25. März 2022 um 23.00 Uhr bis zum 28. Febr. 2026 (AS 2022 198).
-[^45]: In Kraft bis 28. Febr. 2026 (AS 2022 198).
+[^44]: Fassung gemäss Ziff. I der V vom 25. März 2022, in Kraft vom 25. März 2022 um 23.00 Uhr bis zum 28. Febr. 2026, verlängert bis zum 1. März 2030 (AS 2022 198; 2025 779 Ziff. I 1).
+[^45]: In Kraft bis 28. Febr. 2026, verlängert bis zum 1. März 2030 (AS 2022 198; 2025 779 Ziff. I 1).
 [^46]: Fassung gemäss Ziff. I der V vom 14. Mai 2025, in Kraft seit 15. Mai 2025 (AS 2025 310).
 [^47]: Fassung gemäss Ziff. I der V vom 14. Mai 2025, in Kraft seit 15. Mai 2025 (AS 2025 310).
 [^48]: Aufgehoben durch Ziff. I der V vom 14. Mai 2025, mit Wirkung seit 15. Mai 2025 (AS 2025 310).
@@ -3703,20 +3703,20 @@ Anhang 37
 [^81]: Eingefügt durch Ziff. I der V vom 31. Aug. 2022, in Kraft seit 31. Aug. 2022 um 18.00 Uhr (AS 2022 477).
 [^82]: Eingefügt durch Ziff. I der V vom 25. März 2022, in Kraft seit 25. März 2022 um 23.00 Uhr (AS 2022 198).
 [^83]: Fassung gemäss Ziff. I der V vom 16. Aug. 2023, in Kraft seit 16. Aug. 2023 um 18.00 Uhr (AS 2023 452).
-[^84]: In Kraft bis 28. Febr. 2026 (AS 2022 198).
-[^85]: In Kraft bis 28. Febr. 2026 (AS 2022 198).
-[^86]: In Kraft bis zum 15. Aug. 2027 (AS 2023 452).
+[^84]: In Kraft bis 28. Febr. 2026, verlängert bis zum 1. März 2030 (AS 2022 198; 2025 779 Ziff. I 1).
+[^85]: In Kraft bis 28. Febr. 2026, verlängert bis zum 1. März 2030 (AS 2022 198; 2025 779 Ziff. I 1).
+[^86]: In Kraft bis zum 15. Aug. 2027, verlängert bis zum 1. März 2030 (AS 2023 452; 2025 779 Ziff. I 5).
 [^87]: Eingefügt durch Ziff. I der V vom 16. Aug. 2023, in Kraft seit 16. Aug. 2023 um 18.00 Uhr (AS 2023 452).
-[^88]: In Kraft bis 28. Febr. 2026 (AS 2022 198).
+[^88]: In Kraft bis 28. Febr. 2026, verlängert bis zum 1. März 2030 (AS 2022 198; 2025 779 Ziff. I 1).
 [^89]: Eingefügt durch Ziff. I der V vom 14. Mai 2025, in Kraft seit 15. Mai 2025 (AS 2025 310).
-[^90]: In Kraft bis 28. Febr. 2026 (AS 2022 198).
+[^90]: In Kraft bis 28. Febr. 2026, verlängert bis zum 1. März 2030 (AS 2022 198; 2025 779 Ziff. I 1).
 [^91]: Eingefügt durch Ziff. I der V vom 27. April 2022, in Kraft seit 27. April 2022 um 18.00 Uhr (AS 2022 260).
-[^92]: In Kraft bis zum 26. April 2026 (AS 2022 260).
-[^93]: In Kraft bis zum 15. Aug. 2027 (AS 2023 452).
+[^92]: In Kraft bis zum 26. April 2026, verlängert bis zum 1. März 2030 (AS 2022 260; 2025 779 Ziff. I 2).
+[^93]: In Kraft bis zum 15. Aug. 2027, verlängert bis zum 1. März 2030 (AS 2023 452; 2025 779 Ziff. I 5).
 [^94]: Eingefügt durch Ziff. I der V vom 16. Aug. 2023, in Kraft seit 16. Aug. 2023 um 18.00 Uhr (AS 2023 452).
-[^95]: In Kraft bis zum 26. April 2026 (AS 2022 260).
+[^95]: In Kraft bis zum 26. April 2026, verlängert bis zum 1. März 2030 (AS 2022 260; 2025 779 Ziff. I 2).
 [^96]: Fassung gemäss Ziff. I der V vom 16. Aug. 2023, in Kraft seit 16. Aug. 2023 um 18.00 Uhr (AS 2023 452).
-[^97]: In Kraft bis zum 15. Aug. 2027 (AS 2023 452).
+[^97]: In Kraft bis zum 15. Aug. 2027, verlängert bis zum 1. März 2030 (AS 2023 452; 2025 779 Ziff. I 5).
 [^98]: Eingefügt durch Ziff. I der V vom 16. Aug. 2023, in Kraft seit 16. Aug. 2023 um 18.00 Uhr (AS 2023 452).
 [^99]: Eingefügt durch Ziff. I der V vom 14. Mai 2025, in Kraft seit 15. Mai 2025 (AS 2025 310).
 [^100]: Ursprünglich: Abs. 2ter. Eingefügt durch Ziff. I der V vom 16. Aug. 2023, in Kraft seit 16. Aug. 2023 um 18.00 Uhr (AS 2023 452).

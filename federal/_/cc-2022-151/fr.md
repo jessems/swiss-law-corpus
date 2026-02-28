@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2022/151"
 title: "Ordonnance du 4 mars 2022 instituant des mesures en lien avec la situation en Ukraine"
 lang: "fr"
-version: "2026-02-26"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/151/20260226/fr/xml/fedlex-data-admin-ch-eli-cc-2022-151-20260226-fr-xml-2.xml"
+version: "2026-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/151/20260301/fr/xml/fedlex-data-admin-ch-eli-cc-2022-151-20260301-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -12,7 +12,7 @@ format: "akn"
 
 Ordonnance<br>instituant des mesures en lien avec la situation <br>en Ukraine
 
-du 4 mars 2022 (État le 26 février 2026)
+du 4 mars 2022 (État le 1<sup>er</sup> mars 2026)
 
 Le Conseil fédéral suisse,
 
@@ -3637,8 +3637,8 @@ Annexe 37
 [^8]: Introduite par le ch. I de l’O du 25 janv. 2023, en vigueur depuis le 25 janv. 2023 à 18 heures (RO 2023 31).
 [^9]: Abrogé par le ch. I de l’O du 23 nov. 2022, avec effet au 23 nov. 2022 à 18 heures (RO 2022 708).
 [^10]: Introduit par le ch. I de l’O du 23 nov. 2022, en vigueur depuis le 23 nov. 2022 à 18 heures (RO 2022 708).
-[^11]: En vigueur jusqu’au 22 nov. 2026 (RO 2023 452 ch. III).
-[^12]: Introduit par le ch. I de l’O du 29 mars 2023, en vigueur du 29 mars 2023 à 20 heures au 28 mars 2027 (RO 2023 168).
+[^11]: En vigueur jusqu’au 22 nov. 2026, prolongé jusqu’au 1er mars 2030 (RO 2023 452 ch. III; 2025 779 ch. I 3).
+[^12]: Introduit par le ch. I de l’O du 29 mars 2023, en vigueur du 29 mars 2023 à 20 heures au 28 mars 2027, prolongé jusqu’au 1er mars 2030 (RO 2023 168; 2025 779 ch. I 4).
 [^13]: Introduit par le ch. I de l’O du 16 août 2023 (RO 2023 452). Nouvelle teneur selon le ch. I de l’O du 14 mai 2025, en vigueur depuis le 15 mai 2025 (RO 2025 310).
 [^14]: Nouvelle teneur selon le ch. I de l’O du 16 août 2023, en vigueur depuis le 16 août 2023 à 18 heures (RO 2023 452).
 [^15]: Nouvelle teneur selon le ch. I de l’O du 16 août 2023, en vigueur depuis le 16 août 2023 à 18 heures (RO 2023 452).
@@ -3650,26 +3650,26 @@ Annexe 37
 [^21]: Abrogé par le ch. I de l’O du 23 nov. 2022, avec effet au 23 nov. 2022 à 18 heures (RO 2022 708).
 [^22]: RS 946.202.1
 [^23]: Nouvelle teneur selon le ch. I de l’O du 25 janv. 2023, en vigueur depuis le 25 janv. 2023 à 18 heures (RO 2023 31).
-[^24]: En vigueur jusqu’au 28 fév. 2026 (RO 2022 198).
+[^24]: En vigueur jusqu’au 28 fév. 2026, prolongé jusqu’au 1er mars 2030 (RO 2022 198; 2025 779 ch. I 1).
 [^25]: Introduite par le ch. I de l’O du 14 mai 2025, en vigueur depuis le 15 mai 2025 (RO 2025 310).
 [^26]: Introduit par le ch. I de l’O du 29 mars 2023, en vigueur depuis le 29 mars 2023 à 20 heures (RO 2023 168).
-[^27]: En vigueur jusqu’au 28 fév. 2026 (RO 2022 198).
+[^27]: En vigueur jusqu’au 28 fév. 2026, prolongé jusqu’au 1er mars 2030 (RO 2022 198; 2025 779 ch. I 1).
 [^28]: Introduite par le ch. I de l’O du 14 mai 2025, en vigueur depuis le 15 mai 2025 (RO 2025 310).
-[^29]: En vigueur jusqu’au 15 août 2027 (RO 2023 452).
+[^29]: En vigueur jusqu’au 15 août 2027, prolongé jusqu’au 1er mars 2030 (RO 2023 452; 2025 779 ch. I 5).
 [^30]: Introduite par le ch. I de l’O du 14 mai 2025, en vigueur depuis le 15 mai 2025 (RO 2025 310).
 [^31]: Introduit par le ch. I de l’O du 16 août 2023, en vigueur depuis le 16 août 2023 à 18 heures (RO 2023 452).
 [^32]: Nouvelle teneur selon le ch. I de l’O du 23 nov. 2022, en vigueur depuis le 23 nov. 2022 à 18 heures (RO 2022 708).
-[^33]: Nouvelle teneur selon le ch. I de l’O du 25 mars 2022, en vigueur du 25 mars 2022 à 23 heures au 28 fév. 2026 (RO 2022 198).
+[^33]: Nouvelle teneur selon le ch. I de l’O du 25 mars 2022, en vigueur du 25 mars 2022 à 23 heures au 28 fév. 2026, prolongée jusqu’au 1er mars 2030 (RO 2022 198; 2025 779 ch. I 1).
 [^34]: Introduite par le ch. I de l’O du 14 mai 2025, en vigueur depuis le 15 mai 2025 (RO 2025 310).
 [^35]: Introduit par le ch. I de l’O du 16 août 2023, en vigueur depuis le 16 août 2023 à 18 heures (RO 2023 452).
 [^36]: Introduit par le ch. I de l’O du 29 oct. 2025, en vigueur depuis le 30 oct. 2025 (RO 2025 662).
-[^37]: En vigueur jusqu’au 28 fév. 2026 (RO 2022 198).
+[^37]: En vigueur jusqu’au 28 fév. 2026, prolongé jusqu’au 1er mars 2030 (RO 2022 198; 2025 779 ch. I 1).
 [^38]: Introduite par le ch. I de l’O du 14 mai 2025, en vigueur depuis le 15 mai 2025 (RO 2025 310).
-[^39]: En vigueur jusqu’au 15 août 2027 (RO 2023 452).
+[^39]: En vigueur jusqu’au 15 août 2027, prolongé jusqu’au 1er mars 2030 (RO 2023 452; 2025 779 ch. I 5).
 [^40]: Introduite par le ch. I de l’O du 14 mai 2025, en vigueur depuis le 15 mai 2025 (RO 2025 310).
 [^41]: Introduit par le ch. I de l’O du 16 août 2023, en vigueur depuis le 16 août 2023 à 18 heures (RO 2023 452).
-[^42]: Nouvelle teneur selon le ch. I de l’O du 25 mars 2022, en vigueur du 25 mars 2022 à 23 heures au 28 fév. 2026 (RO 2022 198).
-[^43]: En vigueur jusqu’au 28 fév. 2026 (RO 2022 198).
+[^42]: Nouvelle teneur selon le ch. I de l’O du 25 mars 2022, en vigueur du 25 mars 2022 à 23 heures au 28 fév. 2026, prolongée jusqu’au 1er mars 2030 (RO 2022 198; 2025 779 ch. I 1).
+[^43]: En vigueur jusqu’au 28 fév. 2026 prolongé jusqu’au 1er mars 2030 (RO 2022 198; 2025 779 ch. I 1).
 [^44]: Nouvelle teneur selon le ch. I de l’O du 14 mai 2025, en vigueur depuis le 15 mai 2025 (RO 2025 310).
 [^45]: Nouvelle teneur selon le ch. I de l’O du 14 mai 2025, en vigueur depuis le 15 mai 2025 (RO 2025 310).
 [^46]: Abrogées par le ch. I de l’O du 14 mai 2025, avec effet au 15 mai 2025 (RO 2025 310).
@@ -3706,19 +3706,19 @@ Annexe 37
 [^77]: Introduit par le ch. I de l’O du 16 oct. 2024, en vigueur depuis le 17 oct. 2024 (RO 2024 564).
 [^78]: Introduit par le ch. I de l’O du 31 août 2022, en vigueur depuis le 31 août 2022 à 18 heures (RO 2022 477).
 [^79]: Introduit par le ch. I de l’O du 25 mars 2022, en vigueur depuis le 25 mars 2022 à 23 heures (RO 2022 198).
-[^80]: En vigueur jusqu’au 28 fév. 2026 (RO 2022 198).
-[^81]: En vigueur jusqu’au 28 fév. 2026 (RO 2022 198).
-[^82]: En vigueur jusqu’au 15 août 2027 (RO 2023 452).
+[^80]: En vigueur jusqu’au 28 fév. 2026, prolongé jusqu’au 1er mars 2030 (RO 2022 198; 2025 779 ch. I 1).
+[^81]: En vigueur jusqu’au 28 fév. 2026, prolongé jusqu’au 1er mars 2030 (RO 2022 198; 2025 779 ch. I 1).
+[^82]: En vigueur jusqu’au 15 août 2027, prolongé jusqu’au 1er mars 2030 (RO 2023 452; 2025 779 ch. I 5).
 [^83]: Introduit par le ch. I de l’O du 16 août 2023, en vigueur depuis le 16 août 2023 à 18 heures (RO 2023 452).
-[^84]: En vigueur jusqu’au 28 fév. 2026 (RO 2022 198).
+[^84]: En vigueur jusqu’au 28 fév. 2026, prolongé jusqu’au 1er mars 2030 (RO 2022 198; 2025 779 ch. I 1).
 [^85]: Introduit par le ch. I de l’O du 14 mai 2025, en vigueur depuis le 15 mai 2025 (RO 2025 310).
-[^86]: En vigueur jusqu’au 28 fév. 2026 (RO 2022 198).
+[^86]: En vigueur jusqu’au 28 fév. 2026, prolongé jusqu’au 1er mars 2030 (RO 2022 198; 2025 779 ch. I 1).
 [^87]: Introduit par le ch. I de l’O du 27 avr. 2022, en vigueur depuis le 27 avr. 2022 à 18 heures (RO 2022 260).
-[^88]: En vigueur jusqu’au 26 avr. 2026 (RO 2022 260).
-[^89]: En vigueur jusqu’au 15 août 2027 (RO 2023 452).
+[^88]: En vigueur jusqu’au 26 avr. 2026, prolongé jusqu’au 1er mars 2030 (RO 2022 260; 2025 779 ch. I 2).
+[^89]: En vigueur jusqu’au 15 août 2027, prolongé jusqu’au 1er mars 2030 (RO 2023 452; 2025 779 ch. I 5).
 [^90]: Introduit par le ch. I de l’O du 16 août 2023, en vigueur depuis le 16 août 2023 à 18 heures (RO 2023 452).
-[^91]: En vigueur jusqu’au 26 avr. 2026 (RO 2022 260).
-[^92]: En vigueur jusqu’au 15 août 2027 (RO 2023 452).
+[^91]: En vigueur jusqu’au 26 avr. 2026, prolongé jusqu’au 1er mars 2030 (RO 2022 260; 2025 779 ch. I 2).
+[^92]: En vigueur jusqu’au 15 août 2027, prolongé jusqu’au 1er mars 2030 (RO 2023 452; 2025 779 ch. I 5).
 [^93]: Introduit par le ch. I de l’O du 16 août 2023, en vigueur depuis le 16 août 2023 à 18 heures (RO 2023 452).
 [^94]: Introduit par le ch. I de l’O du 14 mai 2025, en vigueur depuis le 15 mai 2025 (RO 2025 310).
 [^95]: Anciennement al. 2ter. Introduit par le ch. I de l’O du 16 août 2023, en vigueur depuis le 16 août 2023 à 18 heures (RO 2023 452).
