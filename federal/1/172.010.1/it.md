@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/170"
 title: "Ordinanza del 25 novembre 1998 sull'organizzazione del Governo e dell'Amministrazione (OLOGA)"
 short: "OLOGA"
 lang: "it"
-version: "2026-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/170/20260101/it/xml/fedlex-data-admin-ch-eli-cc-1999-170-20260101-it-xml-2.xml"
+version: "2026-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/170/20260301/it/xml/fedlex-data-admin-ch-eli-cc-1999-170-20260301-it-xml-3.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sull’organizzazione del Governo e dell’Amministrazione
 
 (OLOGA)
 
-del 25 novembre 1998 (Stato 1° gennaio 2026)
+del 25 novembre 1998 (Stato 1° marzo 2026)
 
 Il Consiglio federale svizzero,
 
@@ -661,11 +661,15 @@ Le unità amministrative possono gestire propri profili nei media sociali allo s
 
 ###### Art. 23b[^83] Gestione di profili interattivi
 
-- [tab] <sup>1</sup> Le unità amministrative possono gestire nei media sociali profili con funzioni interattive se su tali profili:
+<sup>1</sup>
+
+Le unità amministrative possono gestire nei media sociali profili con funzioni interattive se su tali profili:
+
 - a. tutte le persone maggiorenni residenti in Svizzera possono apportare contribuiti;
 - b. le unità amministrative possono reagire con contributi propri ai contributi degli utenti; e
 - c. le unità amministrative possono nascondere, cancellare o sopprimere in altro modo i contributi degli utenti.
-- [tab] <sup>2</sup> Esse garantiscono la possibilità di essere contattate attraverso i propri profili.
+
+<sup>2</sup> Esse garantiscono la possibilità di essere contattate attraverso i propri profili.
 
 ###### Art. 23c[^84] Moderazione di profili interattivi
 
@@ -1055,7 +1059,7 @@ L’Amministrazione federale consta delle seguenti unità amministrative:
 |  |  |  |  |  | Nessuna |
 |  |  |  | **2.2** | **Enti, istituti e fondazioni autonomi sul piano giuridico:** |  |
 |  |  |  |  | 2.2.1 | Schweizerisches Nationalmuseum (SNM) Musée national suisse (MNS) Museo nazionale svizzero (MNS) Museum naziunal svizzer (MNS) |
-|  |  |  |  | 2.2.2 | Pro Helvetia Pro Helvetia Pro Helvetia Pro Helvetia |
+|  |  |  |  | 2.2.2 | Schweizer Kulturstiftung (Pro Helvetia) Fondation suisse pour la culture (Pro Helvetia) Fondazione svizzera per la cultura (Pro Helvetia) Fundaziun culturala svizra (Pro Helvetia) |
 |  |  |  |  | 2.2.3 | Schweizerisches Heilmittelinstitut (Swissmedic) Institut suisse des produits thérapeutiques (Swissmedic) Istituto svizzero per gli agenti terapeutici (Swissmedic) Institut svizzer per products terapeutics (Swissmedic) |
 |  |  |  |  | 2.2.4 | Ausgleichsfonds AHV/IV/EO (Compenswiss) Fonds de compensation AVS/AI/APG (compenswiss) Fondi di compensazione AVS/AI/IPG (compenswiss) Fonds da compensaziun AVS/AI/UCG (Compenswiss) |
 |  |  |  | **2.3** | **Società anonime con una partecipazione maggioritaria della Confederazione:** |  |
@@ -1071,8 +1075,8 @@ L’Amministrazione federale consta delle seguenti unità amministrative:
 |  |  | **2.** | **Unità amministrative dell’Amministrazione federale**<br>decentralizzata**:** |  |  |
 |  |  |  | **2.1** | **Unità amministrative senza personalità giuridica autonome sul piano organizzativo:** |  |
 |  |  |  |  | 2.1.1 | *Abrogato* |
-|  |  |  |  | 2.1.2 | Dienst Überwachung Post- und Fernmeldeverkehr (ÜPF) Service Surveillance de la correspondance par poste et télécommunication (SCPT) Servizio Sorveglianza della corrispondenza postale e del traffico delle telecomunicazioni (SCPT) Servetsch Surveglianza da la correspundenza postala e dal traffic da telecommunicaziun (SCPT) |
-|  |  |  |  | 2.1.3 | Kommission zur Verhütung von Folter Commission de prévention de la torture Commissione per la prevenzione della tortura Cumissiun per la prevenziun cunter la tortura |
+|  |  |  |  | 2.1.2 | Dienst Überwachung Post- und Fernmeldeverkehr <br>(Dienst ÜPF) Service Surveillance de la correspondance par poste et télécommunication (Service SCPT) Servizio Sorveglianza della corrispondenza postale e <br>del traffico delle telecomunicazioni (Servizio SCPT) Servetsch Surveglianza da la correspundenza postala e dal traffic da telecommunicaziun (Servetsch SCPT) |
+|  |  |  |  | 2.1.3 | Nationale Kommission zur Verhütung von Folter (NKVF) Commission nationale de prévention de la torture (CNPT) Commissione nazionale per la prevenzione della tortura (CNPT) Cumissiun naziunala per la prevenziun cunter la tortura (CNPT) |
 |  |  |  | **2.2** | **Enti, istituti e fondazioni autonomi sul piano giuridico:** |  |
 |  |  |  |  | 2.2.1 | Schweizerisches Institut für Rechtsvergleichung (SIR) Institut suisse de droit comparé (ISDC) Istituto svizzero di diritto comparato (ISDC) Institut svizzer da dretg cumparativ (ISDC) |
 |  |  |  |  | 2.2.2 | Eidgenössisches Institut für Geistiges Eigentum (IGE) Institut Fédéral de la Propriété Intellectuelle (IPI) Istituto Federale della Proprietà Intellettuale (IPI) Institut Federal da Proprietad Intellectuala (IPI) |
@@ -1147,7 +1151,7 @@ L’Amministrazione federale consta delle seguenti unità amministrative:
 |  |  |  |  | 2.2.6 | Eidgenössische Technische Hochschule Lausanne (ETHL) Ecole polytechnique fédérale de Lausanne (EPFL) Politecnico federale di Losanna (PFL) Scola politecnica federala Losanna (SPFL) |
 |  |  |  |  | 2.2.7 | Paul-Scherrer-Institut (PSI) Institut Paul Scherrer (PSI) Istituto Paul Scherrer (PSI) Institut Paul Scherrer (PSI) |
 |  |  |  |  | 2.2.8 | Eidgenössische Forschungsanstalt für Wald, Schnee und Landschaft (WSL) Institut fédéral de recherches sur la forêt, la neige et le paysage (WSL) Istituto federale di ricerca per la foresta, la neve e il paesaggio (WSL) Institut federal per la perscrutaziun da guaud, naiv e cuntrada (WSL) |
-|  |  |  |  | 2.2.9 | Eidgenössische Materialprüfungs- und Forschungsanstalt (EMPA) Laboratoire fédéral d’essai des matériaux et de recherche (EMPA) Laboratorio federale di prova dei materiali e di ricerca (EMPA) Institut federal da controlla da material e da perscrutaziun (EMPA) |
+|  |  |  |  | 2.2.9 | Eidgenössische Materialprüfungs- und Forschungsanstalt (Empa) Laboratoire fédéral d’essai des matériaux et de recherche (Empa) Laboratorio federale di prova dei materiali e di ricerca (Empa) Institut federal da controlla da material e da perscrutaziun (Empa) |
 |  |  |  |  | 2.2.10 | Eidgenössische Anstalt für Wasserversorgung, Abwasserreinigung und Gewässerschutz (EAWAG) Institut fédéral pour l’aménagement, l’épuration et la protection des eaux (EAWAG) Istituto federale per l’approvvigionamento, la depurazione e la protezione delle acque (EAWAG) Institut federal per provediment, serenaziun e protecziun da las auas (EAWAG) |
 |  |  |  |  | 2.2.11 | Schweizerische Agentur für Innovationsförderung (Innosuisse) Agence suisse pour l’encouragement de l’innovation (Innosuisse) Agenzia svizzera per la promozione dell’innovazione (Innosuisse) Agentura svizra per la promoziun da l’innovaziun (Innosuisse) |
 |  |  |  | **2.3** | **Società anonime con una partecipazione maggioritaria della Confederazione:** |  |
@@ -1189,12 +1193,12 @@ Allegato 2
 
 | Dipartimento competente | Commissione extraparlamentare |
 |---|---|
-| DFI | Commissione d’esame del settore veterinario pubblico Commissione delle professioni mediche Commissione delle professioni psicologiche Commissione federale per gli esami genetici sull’essere umano Commissione federale dei monumenti storici Commissione federale della radioprotezione Commissione federale per gli esperimenti sugli animali Commissione nazionale d’etica in materia di medicina umana Commissione tecnica per i radiofarmaci Commissione federale per la qualità Commissione federale per il monitoraggio dei costi e della qualità nell’assicurazione obbligatoria delle cure medico-sanitarie |
+| DFI | Commissione d’esame del settore veterinario pubblico Commissione delle professioni mediche Commissione delle professioni psicologiche Commissione federale dei monumenti storici Commissione federale della radioprotezione Commissione federale per gli esami genetici sull’essere umano Commissione federale per gli esperimenti sugli animali Commissione federale per il monitoraggio dei costi e della qualità nell’assicurazione obbligatoria delle cure medico-sanitarie Commissione federale per la qualità Commissione nazionale d’etica in materia di medicina umana Commissione per il patrimonio culturale storicamente problematico Commissione tecnica per i radiofarmaci |
 | DFGP | Commissione peritale federale incaricata di valutare l’idoneità alla terapia dei criminali internati a vita |
 | DFF | Commissione degli esami federali dei saggiatori giurati Commissione federale dei prodotti da costruzione |
 | DEFR | Commissione di sorveglianza per il fondo di compensazione dell’assicurazione contro la disoccupazione Consiglio per l’assetto del territorio Consiglio svizzero della scienza (CSS) |
-| DATEC | Commissione federale d’etica per la biotecnologia nel settore non umano Commissione federale dei media Commissione federale per la protezione della natura e del paesaggio Commissione federale per la ricerca energetica Commissione federale per la sicurezza biologica Commissione federale per la sicurezza nucleare Commissione federale per la lotta contro il rumore Commissione federale d’igiene dell’aria Piattaforma nazionale «Pericoli naturali» |
-| DDPS | Commissione federale di geologia Commissione federale per la protezione NBC Commissione federale per la medicina militare e la medicina in caso di catastrofi Commissione federale della protezione dei beni culturali |
+| DATEC | Commissione federale d’etica per la biotecnologia nel settore non umano Commissione federale d’igiene dell’aria Commissione federale dei media Commissione federale per la lotta contro il rumore Commissione federale per la protezione della natura e del paesaggio Commissione federale per la ricerca energetica Commissione federale per la sicurezza biologica Commissione federale per la sicurezza nucleare Piattaforma nazionale «Pericoli naturali» |
+| DDPS | Commissione federale della protezione dei beni culturali Commissione federale di geologia Commissione federale per la protezione NBC Commissione federale per la medicina militare e la medicina in caso di catastrofi |
 
 ### 1.2 Categoria S2, diaria 400 franchi
 
