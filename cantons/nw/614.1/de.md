@@ -1,357 +1,362 @@
 ---
 jurisdiction: "NW"
 number: "614.1"
-title: "Einführungsgesetz zur Bundesgesetzgebung über Fuss- und Wanderwege"
+title: "Gesetz über die Fuss-, Wander-, und Mountainbikewege"
 lang: "de"
-version: "2016-01-01"
-source: "https://gesetze.nw.ch/api/de/texts_of_law/614.1/versions/813/show_as_json"
+version: "2026-03-01"
+source: "https://gesetze.nw.ch/api/de/texts_of_law/614.1/versions/1478/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12610"
 format: "lexwork"
 ---
 
 614.1
 
-Einführungsgesetz<br>zur Bundesgesetzgebung über Fuss- und Wanderwege \*
+Gesetz<br>über die Fuss-, Wander-, und Mountainbikewege
 
-(Kantonales Fuss- und Wanderweggesetz, kFWG)
+(Fuss-, Wander- und Mountainbikeweggesetz, FWMG)
 
-vom 29.04.1990 (Stand 01.01.2016)
+vom 26.11.2025 (Stand 01.03.2026)
 
-Die Landsgemeinde,
+Der Landrat von Nidwalden,
 
-gestützt auf Art. 52 der Kantonsverfassung, in Ausführung der Bundesgesetzgebung über Fuss- und Wanderwege[^1],
+gestützt auf Art. 60 Abs. 1 der Kantonsverfassung, in Ausführung des Bundesgesetzes vom 4. Oktober 1985 über Fuss- und Wanderwege (FWG)[^1] und des Bundesgesetzes vom 18. März 2022 über Velowege (Veloweggesetz)[^2],
 
 beschliesst:
 
 # 1 Allgemeine Bestimmungen
 
-###### Art. 1 Zweck
+###### Art. 1 Gegenstand, Geltungsbereich
 
-<sup>1</sup> Dieses Gesetz regelt die Planung, den Bau, den Unterhalt, die Erhaltung und den Ersatz von zusammenhängenden Fuss- und Wanderwegnetzen im Interesse der Bevölkerung und des Tourismus.
+<sup>1</sup> Dieses Gesetz regelt die Planung, die Anlage, den Unterhalt, die Erhaltung und den Ersatz von zusammenhängenden Fuss-, Wander- und Mountainbikewegnetzen im Interesse der Bevölkerung und des Tourismus.
 
-###### Art. 2 Begriffe
+<sup>2</sup> Es enthält Regelungen zur Haftung.
 
-<sup>1</sup> Der Plan der Fusswegnetze im Sinne von Art. 2 des Bundesgesetzes über Fuss- und Wanderwege (Bundesgesetz)[^2] gibt Auskunft über die bestehende und vorgesehene Erschliessung der Siedlungsgebiete durch Fusswege.
+<sup>3</sup> Es gilt nicht für:
 
-<sup>2</sup> Der Plan der Wanderwegnetze im Sinne von Art. 3 des Bundesgesetzes gibt Auskunft über die bestehende und vorgesehene Erschliessung von Erholungsgebieten und Aussichtspunkten; Wanderwege liegen in der Regel ausserhalb des Siedlungsgebietes.
+- 1. Strassen, Velowege, Plätze, Trottoirs und dergleichen, die auch als Fuss-, Wander- oder Mountainbikeweg dienen und vom Geltungsbereich des Strassengesetzes (StrG)[^3] erfasst sind;
+- 2. Mountainbikeanlagen und Mountainbikepisten, sofern diese nicht Bestandteil einer Mountainbikeroute sind.
 
-<sup>3</sup> Öffentliche Fuss- und Wanderwege privater Eigentümer sind Wege im Eigentum öffentlich-rechtlicher Körperschaften oder Privater, die von jedermann benützt werden können, insbesondere alle öffentlichen Wege, die im Grundbuch eingetragen sind oder die schon vor dem Jahre 1900 öffentlich benützt worden sind.
+<sup>4</sup> Die Bestimmungen der Planungs- und Baugesetzgebung[^4] betreffend die Überbindung der Erstellung von Erschliessungsanlagen an die betroffenen Grundeigentümerinnen und Grundeigentümer bleiben vorbehalten.
 
-###### Art. 3 Träger der Planung
+###### Art. 2 Begriffe 1. Fuss- und Wanderwege
 
-<sup>1</sup> Träger der Planung sind für die Wanderwegnetze (Wanderwegpläne) der Kanton und für die Fusswegnetze (Fusswegpläne) die politischen Gemeinden.
+<sup>1</sup> Als Fusswege gelten diejenigen Wege des Fusswegnetzes gemäss Art. 2 des Bundesgesetzes über Fuss- und Wanderwege (FWG)[^5], die im kommunalen Fusswegplan bezeichnet sind.
+
+<sup>2</sup> Als Wanderwege gelten diejenigen Wege des Wanderwegnetzes gemäss Art. 3 FWG, die im kantonalen Wanderwegplan bezeichnet sind.
+
+###### Art. 3 2. Mountainbikewege
+
+<sup>1</sup> Als Mountainbikewege gelten diejenigen Wege des Velowegnetzes für die Freizeit gemäss Art. 4 Veloweggesetz[^6], die im kantonalen Mountainbikewegplan bezeichnet sind. Es handelt sich um Wege, die aufgrund des hügeligen und bergigen Geländes üblicherweise mit Mountainbikes befahren werden.
+
+<sup>2</sup> Mountainbikerouten sind signalisierte Mountainbikewege zwischen einem Ausgangspunkt und einem Ziel. Sie beginnen und enden in der Regel an Schnittstellen zum öffentlichen Verkehr oder zum weiteren Velowegnetz.
 
 ###### Art. 4 Koordination
 
-<sup>1</sup> Die Träger der Planung und alle ihre Behörden und Amtsstellen arbeiten bei der Ausübung von Tätigkeiten, die sich auf die Fuss- oder Wanderwege auswirken, zusammen und sind für die nötige Koordination besorgt; diese Verpflichtung obliegt dem Kanton auch gegenüber den Nachbarkantonen und dem Bund.
+<sup>1</sup> Die Planungs- und Vollzugsbehörden koordinieren ihre Tätigkeiten, die sich auf Fuss-, Wander- oder Mountainbikewege auswirken.
 
-<sup>2</sup> Die Planungs- und Vollzugsbehörden berücksichtigen andere vorhandene Interessen, insbesondere jene der Land- und Forstwirtschaft.
+<sup>2</sup> Sie stellen die Koordination mit Nachbarkantonen und dem Bund sicher.
 
-###### Art. 5 Änderung der Pläne
+###### Art. 5 Fachstellen
 
-<sup>1</sup> Die Fuss- und Wanderwegpläne sind in der Regel alle zehn Jahre gesamthaft zu prüfen und nötigenfalls anzupassen.
+<sup>1</sup> Der Regierungsrat bezeichnet in einer Verordnung die Fachstelle für Fusswege gemäss Art. 13 FWG[^7] und die Fachstelle für Wander- und Mountainbikewege gemäss Art. 13 FWG und Art. 17 Veloweggesetz[^8].
 
-###### Art. 6 Gemeingebrauch
+# 2 Planung
 
-<sup>1</sup> Die diesem Gesetz unterstellten Fuss- und Wanderwege dürfen im Rahmen ihrer Zweckbestimmung, ihrer Gestaltung, der örtlichen Verhältnisse und der geltenden Vorschriften von jedermann unentgeltlich und ohne besondere Bewilligung benützt werden.
+###### Art. 6 Planungsträger
 
-###### Art. 7 Ersatz
+<sup>1</sup> Träger der Planung sind:
 
-<sup>1</sup> Müssen die in den Plänen festgehaltenen Fuss- oder Wanderwege gemäss Art. 7 des Bundesgesetzes[^3] durch vorhandene oder neu zu schaffende Wege ersetzt werden, hat der Verursacher die Kosten zu tragen, wenn er dazu in finanzieller Hinsicht in der Lage ist; werden diese Kosten dem Verursacher nicht überbunden, hat sie die Gemeinde zu tragen.
+- 1. für die Fusswege die Gemeinden;
+- 2. für die Wanderwege und Mountainbikewege der Kanton.
 
-<sup>2</sup> Ist ein Ersatz nicht möglich, hat der Verursacher eine Entschädigung zu leisten; diese Entschädigung muss zweckgebunden für die Anlegung oder den Unterhalt von Fuss- beziehungsweise Wanderwegen verwendet werden.
+<sup>2</sup> Der Kanton hat die Gemeinden bei der Planung der Wanderwege und Mountainbikewege miteinzubeziehen und anzuhören.
 
-# 2 Organisation
+###### Art. 7 Planungsgrundsätze
 
-###### Art. 8 Landrat
+<sup>1</sup> Die Planunterlagen sind aufeinander abzustimmen, damit ein möglichst zusammenhängendes Wegnetz sichergestellt werden kann.
 
-<sup>1</sup> Dem Landrat obliegt der Erlass des kantonalen Wanderwegplanes.
+<sup>2</sup> Die Planungsträger berücksichtigen die öffentlichen und privaten Interessen angemessen. Sie nehmen insbesondere auf die Anliegen der Verkehrs- und Siedlungsplanung, der Land-, Alp- und Forstwirtschaft, des Natur- und Heimatschutzes sowie anderer raumwirksamer Tätigkeiten Rücksicht.
 
-###### Art. 9 Regierungsrat
+<sup>3</sup> Wanderwege und Mountainbikewege verlaufen möglichst abseits von Strassen. Sie weisen in der Regel keine grösseren Wegstrecken mit bitumen-, teer- oder zementgebundenen Deckbelägen auf.
 
-<sup>1</sup> Der Regierungsrat übt die Aufsicht über den Vollzug der eidgenössischen und kantonalen Vorschriften über Fuss- und Wanderwege aus.
+<sup>4</sup> Die Planungsträger haben bei der Planung die beschwerdeberechtigten Organisationen sowie die Grundeigentümerinnen und Grundeigentümer miteinzubeziehen und anzuhören.
 
-<sup>2</sup> Ihm obliegt insbesondere:
+###### Art. 8 Planunterlagen
 
-- 1. die Genehmigung der Fusswegpläne;
-- 2. die Vornahme von geringfügigen Änderungen des Wanderwegplanes;
-- 3. die Beschlussfassung betreffend die Ersatzpflicht und die Kostentragung gemäss Art. 7, wenn ein Wanderweg ersetzt werden muss;
-- 4. die Erfüllung der weiteren ihm durch die Gesetzgebung übertragenen Aufgaben.
+<sup>1</sup> Die vorgesehenen Wege werden in einem Fusswegrichtplan, einem Wanderwegrichtplan und einem Mountainbikewegrichtplan festgelegt. Diese Wegrichtpläne sind für die Behörden aller Stufen verbindlich. Unwesentliche Abweichungen sind zulässig.
 
-###### Art. 10 Baudirektion
+<sup>2</sup> Die bestehenden Wege werden in einem Fusswegplan, einem Wanderwegplan und einem Mountainbikewegplan abgebildet. Diese Wegpläne sind für die Grundeigentümerinnen und Grundeigentümer verbindlich.
 
-<sup>1</sup> Der Baudirektion obliegt die Koordination der Fusswegpläne.
+<sup>3</sup> Die Wegrichtpläne und die Wegpläne sind in elektronischer Form öffentlich zugänglich.
 
-<sup>2</sup> Ihr ist die kantonale Fachstelle für Fusswege im Sinne von Art. 13 des Bundesgesetzes[^4] unterstellt.
+###### Art. 9 Behördenverbindliche Wegrichtpläne 1. allgemein
 
-###### Art. 11 Forstwirtschaftsdirektion
+<sup>1</sup> Die Wegrichtpläne geben einen Gesamtüberblick über die vorgesehenen Wege und deren räumliche Abstimmung.
 
-<sup>1</sup> Der Forstwirtschaftsdirektion obliegt die Erarbeitung der Planungsgrundlagen für den Erlass des kantonalen Wanderwegplanes.
+<sup>2</sup> Sie sind in der Regel alle zehn Jahre gesamthaft zu überprüfen und bei Bedarf anzupassen.
 
-<sup>2</sup> Sie ist beim Vollzug der Gesetzgebung über die Fuss- und Wanderwege[^5] für alle Verfügungen und Entscheide zuständig, die nicht ausdrücklich einer andern Instanz zugewiesen werden.
+<sup>3</sup> Der Bund ist beim erstmaligen Erlass des Wanderwegrichtplans und des Mountainbikewegrichtplans sowie bei wesentlichen Anpassungen vorgängig anzuhören.
 
-<sup>3</sup> Das Oberforstamt ist ihr als kantonale Fachstelle für Wanderwege im Sinne von Art. 13 des Bundesgesetzes[^6] unterstellt.
+###### Art. 10 2. Vorprüfung und Genehmigung bei Fusswegrichtplänen
 
-###### Art. 12 Gemeinderat
+<sup>1</sup> Die Gemeinden haben die Fusswegrichtpläne der Direktion zur Vorprüfung einzureichen.
 
-<sup>1</sup> Der Gemeinderat vollzieht unter dem Vorbehalt der Befugnisse der Gemeindeversammlung die in die Zuständigkeit der Gemeinde fallenden Aufgaben der Gesetzgebung über die Fuss- und Wanderwege[^7].
+<sup>2</sup> Die Fusswegrichtpläne bedürfen zur Rechtsgültigkeit der Genehmigung des Regierungsrates. Er prüft, ob die Fusswegrichtpläne mit den gesetzlichen Vorschriften und den Wegrichtplänen der Nachbargemeinden übereinstimmen.
 
-<sup>2</sup> Ihm obliegt insbesondere:
+<sup>3</sup> Er kann im Rahmen der Genehmigung Änderungen beschliessen oder den Fusswegrichtplan an die Gemeinde zurückweisen. Der Gemeinderat sowie die betroffenen Personen und Organisationen sind vorgängig anzuhören.
 
-- 1. die Vornahme von geringfügigen Änderungen des Fusswegplanes;
-- 2. die Zuteilung der im Voranschlag enthaltenen Mittel für den Unterhalt und den Bau von Fuss- und Wanderwegen;
-- 3. die Beschlussfassung betreffend die Ersatzpflicht und die Kostentragung gemäss Art. 7, wenn ein Fussweg ersetzt werden muss;
-- 4. die Erfüllung der weiteren ihm durch die Gesetzgebung übertragenen Aufgaben.
+<sup>4</sup> Der Regierungsrat hat Änderungen im Amtsblatt zu veröffentlichen.
 
-# 3 Planungsvorschriften
+###### Art. 11 3. Zuständigkeit
 
-## 3.1 Rechtswirkung der Pläne
+<sup>1</sup> Die Gemeindeversammlung legt den Fusswegrichtplan fest.
 
-###### Art. 13 Bestehende Wege
+<sup>2</sup> Der Landrat legt den Wanderwegrichtplan und den Mountainbikewegrichtplan fest.
 
-<sup>1</sup> Die im Fuss- und Wanderwegplan festgehaltenen bestehenden Wege sind für die betreffenden Grundeigentümer verbindlich.
+###### Art. 12 4. öffentliche Auflage
 
-<sup>2</sup> Die Grundeigentümer haben die bestimmungsgemässe Benutzung und Kennzeichnung der Fuss- und Wanderwege zu dulden.
+<sup>1</sup> Der Gemeinderat beziehungsweise der Regierungsrat legt den Entwurf des Wegrichtplans während 30 Tagen öffentlich auf.
 
-###### Art. 14 Vorgesehene Wege
+<sup>2</sup> Während dieser Frist können beim Gemeinderat beziehungsweise Regierungsrat schriftlich und begründet Anregungen und Vorschläge eingereicht werden.
 
-<sup>1</sup> Die im Fuss- oder Wanderwegplan enthaltenen vorgesehenen Wege sind für die Behörden der Gemeinde und des Kantons verbindlich; für die Bundesstellen sind sie gemäss Art. 10 des Bundesgesetzes[^8] verbindlich.
+###### Art. 13 5. Beschlussfassung a) bei Fusswegrichtplänen
 
-## 3.2 Planung des Fusswegnetzes
+<sup>1</sup> Der Gemeinderat nimmt zu den Anregungen und Vorschlägen zuhanden der Gemeindeversammlung Stellung.
 
-###### Art. 15 Grundsätze
+<sup>2</sup> Abänderungsanträge im Sinne des Gemeindegesetzes[^9] sind von den Stimmberechtigten spätestens zehn Tage vor der Gemeindeversammlung schriftlich und begründet beim Gemeinderat einzureichen.
 
-<sup>1</sup> Die politische Gemeinde erstellt entsprechend ihren Bedürfnissen den Fusswegplan.
+<sup>3</sup> Der Gemeinderat orientiert die betroffenen Grundeigentümerinnen und Grundeigentümer sowie die Direktion über den Eingang von Abänderungsanträgen.
 
-<sup>2</sup> Sie ist verpflichtet, die bestehenden öffentlichen Fusswege privater Eigentümer in den Fusswegplan aufzunehmen.
+<sup>4</sup> Der Gemeinderat unterbreitet den Stimmberechtigten die Abänderungsanträge zur Beschlussfassung und nimmt dazu Stellung.
 
-###### Art. 16 Zuständigkeit
+###### Art. 14 b) bei Wanderwegrichtplänen und Mountainbikewegrichtplänen
 
-<sup>1</sup> Für den Erlass des Fusswegplanes ist die Gemeindeversammlung zuständig.
+<sup>1</sup> Der Regierungsrat nimmt zu den Anregungen und Vorschlägen zuhanden des Landrates Stellung.
 
-<sup>2</sup> Die erforderlichen Vorarbeiten sind unter Beizug von kantonalen Fachorganisationen durch den Gemeinderat zu leisten.
+<sup>2</sup> Beschliesst der Landrat Änderungen, orientiert das Amt die betroffenen Grundeigentümerinnen und Grundeigentümer.
 
-###### Art. 17 Vorprüfung
+###### Art. 15 Grundeigentümerverbindliche Wegpläne 1. allgemein
 
-<sup>1</sup> Der Fusswegplan ist vor der öffentlichen Auflage beziehungsweise vor der Änderung gemäss Art. 12 Abs. 2 Ziff. 1 der Baudirektion zur Vorprüfung einzureichen.
+<sup>1</sup> Die Wegpläne bilden die bestehenden Fusswege, Wanderwege und Mountainbikewege parzellenscharf ab.
 
-###### Art. 18 Genehmigung
+<sup>2</sup> Die Aufnahme eines Weges in den Wegplan bedarf der Zustimmung der betroffenen Grundeigentümerschaft.
 
-<sup>1</sup> Der Fusswegplan bedarf der Genehmigung durch den Regierungsrat. \*
+###### Art. 16 2. Vorprüfung und Zustimmung bei Fusswegplänen
 
-<sup>2</sup> Bei der Genehmigung sind die Pläne auf ihre Übereinstimmung mit den gesetzlichen Vorschriften und den Plänen der Nachbargemeinden zu überprüfen.
+<sup>1</sup> Die Gemeinden haben die Fusswegpläne der Direktion zur Vorprüfung einzureichen.
 
-<sup>3</sup> Änderungen im Hinblick auf die Übereinstimmung mit den Nachbargemeinden dürfen im Genehmigungsentscheid nur nach erfolgter Anhörung der betreffenden Gemeinderäte, der kantonalen Fachorganisationen und der Betroffenen vorgenommen werden.
+<sup>2</sup> Die Fusswegpläne bedürften zur Rechtsgültigkeit die Zustimmung der Direktion. Diese prüft, ob sich die Fusswegpläne an den Fusswegrichtplänen orientieren.
 
-<sup>4</sup> Mit der Genehmigung ist über allfällige Beschwerden zu entscheiden.
+###### Art. 17 3. öffentliche Auflage
 
-###### Art. 19 \* Verfahren 1. Auflage
+<sup>1</sup> Die Planungsträger veröffentlichen den Fusswegplan, den Wanderwegplan und den Mountainbikewegplan unter Hinweis auf die Möglichkeit zur Einwendung während 20 Tagen im Amtsblatt und legen die Planunterlagen zur öffentlichen Einsicht auf.
 
-<sup>1</sup> Der Entwurf des Fusswegplans ist unter Hinweis auf die Möglichkeit zur Einwendung sowie zu Anregungen und Vorschlägen im Amtsblatt zu veröffentlichen und zusammen mit den Beilagen während 30 Tagen zur öffentlichen Einsicht bei der Gemeinde aufzulegen.
+<sup>2</sup> Im veröffentlichten Wegplan sind die betroffenen Grundstücke zu bezeichnen.
 
-<sup>2</sup> Während der Auflagefrist können stimmberechtigte Personen sowie die gemäss dem Verwaltungsrechtspflegegesetz[^9] Legitimierten schriftlich und begründet Einwendungen, Anregungen und Vorschläge einreichen. \*
+<sup>3</sup> Die Grundeigentümerinnen und Grundeigentümer und weitere betroffene Personen sind schriftlich über die öffentliche Auflage zu informieren, soweit sie bekannt sind.
 
-###### Art. 20 \* 2. Behandlung der Eingaben
+<sup>4</sup> Das Auflageverfahren ist mit dem baurechtlichen Verfahren zu koordinieren.
 
-<sup>1</sup> Hat die Behandlung der Einwendungen, Anregungen und Vorschläge wesentliche Änderungen zur Folge, ist das Verfahren für betroffene Dritte und kantonale Fachorganisationen zu wiederholen.
+###### Art. 18 4. Einwendung, Entscheid
 
-<sup>2</sup> Kann die Einwendung nicht gütlich erledigt werden, teilt der Gemeinderat der einwendenden Person mit, warum er den Stimmberechtigten die Abweisung der Einwendung beantragen werde.
+<sup>1</sup> Während der Auflagefrist kann beim Gemeinderat beziehungsweise bei der Direktion Einwendung erhoben werden.
 
-<sup>3</sup> Der Gemeinderat nimmt zu den nicht berücksichtigten Anregungen und Vorschlägen gesamthaft und abschliessend in einem Bericht zuhanden der Gemeindeversammlung Stellung.
+<sup>2</sup> Der Gemeinderat beziehungsweise die Direktion entscheidet über den Wegplan und die öffentlich-rechtlichen Einwendungen.
 
-###### Art. 21 \* 3. Abänderungsanträge, Abstimmung, Eröffnung
+<sup>3</sup> Ändert der Planungsträger den Wegplan wesentlich, ist das Verfahren zu wiederholen.
 
-<sup>1</sup> Abänderungsanträge im Sinne des Gemeindegesetzes[^10] sind von den Stimmberechtigten spätestens zehn Tage vor der Gemeindeversammlung schriftlich und begründet beim Gemeinderat einzureichen.
+###### Art. 19 5. zulässige Nutzung, Rechtswirkung
 
-<sup>2</sup> Der Gemeinderat orientiert die betroffenen Grundeigentümerinnen und Grundeigentümer sowie die Direktion über den Eingang von Abänderungsanträgen.
+<sup>1</sup> Die in den Wegplänen bezeichneten Wege dürfen nach deren Erstellung im Rahmen der zugelassenen Nutzung, ihrer Gestaltung, der örtlichen Verhältnisse und der geltenden Vorschriften von der Allgemeinheit unentgeltlich und ohne Bewilligung benutzt werden.
 
-<sup>3</sup> Der Gemeinderat unterbreitet den Stimmberechtigten den Fusswegplan mit dem begründeten Antrag auf Abweisung der nicht gütlich erledigten Einwendungen und die Abänderungsanträge zur Beschlussfassung. Dabei sind allfällige wesentliche Differenzen zum Vorprüfungsbericht gemäss Art. 17 bekanntzugeben und zu begründen.
+<sup>2</sup> Wanderwege und Mountainbikewege dürfen durch Fussgängerinnen und Fussgänger sowie Mountainbikerinnen und -biker benutzt werden, soweit:
 
-<sup>4</sup> Der Gemeinderat eröffnet den einwendenden Personen den Entscheid über die Einwendungen und den betroffenen Grundeigentümerinnen oder Grundeigentümern die beschlossenen Änderungen.
+- 1. das Befahren durch die Rechtsordnung nicht untersagt ist; oder
+- 2. die zulässige Nutzung aufgrund übergeordneter Schutz- oder Nutzungsinteressen in den Wegplänen nicht eingeschränkt wird.
 
-## 3.3 Planung des Wanderwegnetzes
+<sup>3</sup> Mountainbikerinnen und Mountainbiker haben im Grundsatz die Mountainbikewege zu benutzen.
 
-###### Art. 22 \* Vorarbeiten
+<sup>4</sup> Mountainbiken abseits der Wander- und Mountainbikewege ist verboten. Vorbehalten bleiben die kantonale Waldgesetzgebung[^10] und abweichende Bestimmungen des Bundesrechts.
 
-<sup>1</sup> Die erforderlichen Vorarbeiten sind unter Beizug von kantonalen Fachorganisationen durch eine vom Landrat gewählte Kommission zu leisten.
+<sup>5</sup> Die betroffenen Grundeigentümerinnen und Grundeigentümer haben zu dulden, dass die im Wegplan bezeichneten Wege angelegt, gekennzeichnet, bestimmungsgemäss benutzt und unterhalten werden.
 
-<sup>2</sup> Die bestehenden öffentlichen Wanderwege sind in den Wanderwegplan aufzunehmen.
+<sup>6</sup> Die Planungsträger lassen den Wegplan bei den betroffenen Grundstücken im Grundbuch anmerken.
 
-###### Art. 23 \* Verfahren 1. Auflage
+###### Art. 20 6. Ersatz
 
-<sup>1</sup> Der Entwurf des Wanderwegplans ist unter Hinweis auf die Möglichkeit zur Einwendung sowie zu Anregungen und Vorschlägen im Amtsblatt zu veröffentlichen und zusammen mit den Beilagen während 30 Tagen zur öffentlichen Einsicht auf der Direktion und in den betroffenen Gemeinden aufzulegen.
+<sup>1</sup> Müssen die in den Wegplänen bezeichneten Wege gemäss Art. 7 FWG[^11] beziehungsweise Art. 9 Veloweggesetz[^12] durch vorhandene oder neu zu schaffende Wege ersetzt werden, haben die Verursacherinnen und Verursacher die Kosten zu tragen.
 
-<sup>2</sup> Während der Auflagefrist können stimmberechtigte Personen sowie die gemäss dem Verwaltungsrechtspflegegesetz[^11] Legitimierten schriftlich und begründet Einwendungen, Anregungen und Vorschläge einreichen. \*
+<sup>2</sup> Die Gemeinden müssen sich an den Kostenfolgen der Grundeigentümerinnen und Grundeigentümer beteiligen, wenn der Wegersatz Vorteile für die Nutzerinnen und Nutzer der Wege bringt.
 
-###### Art. 24 \* 2. Behandlung der Eingaben
+<sup>3</sup> Ist ein Ersatz nicht möglich, haben die Verursacherinnen und Verursacher eine Entschädigung zu leisten. Diese Entschädigung muss für die Erstellung oder den Unterhalt von Wegen verwendet werden.
 
-<sup>1</sup> Hat die Behandlung der Einwendungen, Anregungen und Vorschläge wesentliche Änderungen zur Folge, ist das Verfahren für betroffene Dritte und kantonale Fachorganisationen zu wiederholen.
+<sup>4</sup> Sind die Verursacherinnen und Verursacher finanziell nicht in der Lage, die Kosten für die Erstellung oder die Entschädigung zu tragen, kann die Gemeinde diese übernehmen, wenn vorgängig ein Gesuch und eine Kostengutsprache erfolgt.
 
-<sup>2</sup> Kann die Einwendung nicht gütlich erledigt werden, teilt die Kommission der einsprechenden Person mit, warum sie dem Landrat die Abweisung der Einwendung beantragen werde.
+###### Art. 21 7. Änderung oder Erneuerung von Wegen
 
-<sup>3</sup> Die Kommission nimmt zu den nicht berücksichtigten Anregungen und Vorschlägen gesamthaft und abschliessend in einem Bericht zuhanden des Landrates Stellung.
+<sup>1</sup> Bei der Änderung oder Erneuerung von Wegen können die Wegpläne im entsprechenden Gebiet durch die Bewilligungsinstanz angepasst werden. Die Anpassung darf sich nicht nachteilig auf das Wegnetz auswirken.
 
-###### Art. 25 \* 3. Inkraftsetzung
+<sup>2</sup> Die öffentliche Auflage muss den Vorgaben gemäss Art. 17 Rechnung tragen.
 
-<sup>1</sup> Der Landrat erlässt den kantonalen Wanderwegplan.
+<sup>3</sup> Der Planungsträger sowie die Grundeigentümerinnen und Grundeigentümer müssen der Änderung vor der öffentlichen Auflage zustimmen.
 
-<sup>2</sup> Er entscheidet über die nicht erledigten Einwendungen.
+# 3 Anlage, Kennzeichnung und Unterhalt
 
-# 4 Bau und Unterhalt der Fuss- und Wanderwege
+###### Art. 22 Zuständigkeit
 
-###### Art. 26 Fusswege
+<sup>1</sup> Die Fuss-, Wander- und Mountainbikewege sind durch die Gemeinden anzulegen, zu kennzeichnen und zu unterhalten. Vorbehalten bleibt die Ersterstellung gemäss Art. 34.
 
-<sup>1</sup> Fusswege sind durch die Gemeinde zu bauen und zu kennzeichnen; sie sind unter dem Vorbehalt geltender Grunddienstbarkeiten durch die Gemeinde zu unterhalten.
+<sup>2</sup> Der Gemeinderat kann mittels Vereinbarung:
 
-<sup>2</sup> Der Gemeinderat kann mit touristischen Vereinigungen oder privaten Fachorganisationen eine Vereinbarung treffen über die Kennzeichnung der Fusswege sowie über den Unterhalt jener Fusswege, die von der Gemeinde unterhalten werden müssen.
+- 1. den Unterhalt an Grundeigentümerinnen und Grundeigentümer übertragen;
+- 2. die Kennzeichnung oder den Unterhalt mittels Vereinbarung touristischen Organisationen oder privaten Fachorganisationen übertragen.
 
-###### Art. 27 Wanderwege
+<sup>3</sup> Vereinbarungen gemäss Abs. 2 Ziff. 1 können im Grundbuch als öffentlich-rechtliche Eigentumsbeschränkung angemerkt werden.
 
-<sup>1</sup> Wanderwege sind durch die Gemeinde zu bauen und zu kennzeichnen; sie sind unter dem Vorbehalt geltender Grunddienstbarkeiten durch die Gemeinde zu unterhalten.
+###### Art. 23 Sicherheitsabschrankungen, Einfriedungen
 
-<sup>2</sup> Der Gemeinderat kann mit touristischen Vereinigungen oder privater Fachorganisationen eine Vereinbarung treffen über die Kennzeichnung der Wanderwege sowie über den Unterhalt jener Wanderwege, die von der Gemeinde unterhalten werden müssen.
+<sup>1</sup> Die Erstellung und der Unterhalt von Sicherheitsabschrankungen obliegen der Gemeinde.
 
-<sup>3</sup> Der Gemeinderat ist zuständig, mit den Eigentümern von Flurstrassen, die keinen staubfreien Deckbelag aufweisen und die als Wanderwege benutzt werden, die Beteiligung der Gemeinde an den Unterhaltsaufwendungen zu regeln.
+<sup>2</sup> Die Erstellung und der Unterhalt von Einfriedungen entlang von Wegen obliegen den Anstösserinnen und Anstössern.
 
-###### Art. 28 \* …
+<sup>3</sup> Die Beschaffenheit der Einfriedungen richtet sich nach den Bestimmungen des Einführungsgesetzes zum Zivilgesetzbuch[^13].
 
-###### Art. 29 Baubewilligungsverfahren 1. Baubeschluss
+###### Art. 24 Haftung
 
-<sup>1</sup> Der Gemeinderat beschliesst den Bau neuer Fuss- oder Wanderwege im Rahmen des Fuss- oder Wanderwegplanes.
+<sup>1</sup> Die Gemeinde haftet für Schäden, die wegen Mängel des Weges einschliesslich fehlender Sicherheitsabschrankungen oder mangelhaftem Unterhalt entstanden sind.
 
-###### Art. 30 \* Auflage des Projektes
+<sup>2</sup> Die Haftung richtet sich nach dem kantonalen Haftungsgesetz[^14], soweit die Haftung nicht durch Bundesrecht oder abweichende kantonale Haftungsvorschriften geregelt ist.
 
-<sup>1</sup> Das Ausführungsprojekt ist unter Hinweis auf die Möglichkeit zur Einwendung im Amtsblatt zu veröffentlichen und zusammen mit den Beilagen während 20 Tagen zur öffentlichen Einsicht bei der Gemeinde aufzulegen.
+<sup>3</sup> Schadenersatzpflichtige Grundeigentümerinnen und Grundeigentümer können für Schäden gemäss Abs. 1 auf die Gemeinde Rückgriff nehmen, wenn sie allfällige Schadenersatzforderungen umgehend nach Bekanntwerden der Gemeinde melden.
 
-<sup>2</sup> Bei Wanderwegen ist das Ausführungsprojekt auch bei der Direktion aufzulegen.
+<sup>4</sup> Die Nutzerinnen und Nutzer von Fuss-, Wander- und Mountainbikewegen tragen eine hohe Eigenverantwortung.
 
-###### Art. 31 \* Einwendungsverfahren
+###### Art. 25 Ersatzvornahme
 
-<sup>1</sup> Während der Auflagefrist kann gegen das Ausführungsprojekt beim Gemeinderat Einwendung erhoben werden.
+<sup>1</sup> Der Regierungsrat kann die einer Gemeinde obliegenden Aufgaben auf deren Kosten ganz oder teilweise übernehmen, wenn:
 
-<sup>2</sup> Rügen, die bereits im Planungsverfahren hätten erhoben werden können, sind im Baubewilligungsverfahren nicht mehr zulässig.
+- 1. es die Sicherung eines Wanderweges oder Mountainbikeweges oder die Vollendung eines Fuss-, Wanderweg- oder Mountainbikewegnetzes erfordert; und
+- 2. die Gemeinde die ihr übertragenen Aufgaben nicht innert einer angemessenen Frist ausführt.
 
-###### Art. 32 Einfriedungen
+<sup>2</sup> Die gleichen Befugnisse stehen dem Gemeinderat gegenüber Grundeigentümerinnen und Grundeigentümern, touristischen Organisationen oder privaten Fachorganisationen zu, denen Aufgaben übertragen wurden.
 
-<sup>1</sup> Erstellung und Unterhalt der Einfriedungen, die entlang von Fuss- und Wanderwegen im Sinne dieses Gesetzes erforderlich sind, obliegt den Anstössern, soweit keine andern Vereinbarungen getroffen werden.
+# 4 Nutzungsvorschriften
 
-<sup>2</sup> Die Beschaffenheit der Einfriedungen richtet sich nach den Bestimmungen des Einführungsgesetzes zum Zivilgesetzbuch[^12].
+###### Art. 26 Rücksichtnahme
 
-<sup>3</sup> Die Erstellung und der Unterhalt von Sicherheitsabschrankungen obliegen den Bau- und Unterhaltspflichtigen gemäss Art. 26 und Art. 27.
+<sup>1</sup> Nutzerinnen und Nutzer von Fuss-, Wander- und Mountainbikewegen haben aufeinander und auf die betroffene Grundeigentümerschaft, auf tägliche Arbeiten für die Alp-, Forst- und Landwirtschaft sowie auf Natur und Umwelt Rücksicht zu nehmen.
 
-###### Art. 33 Ersatzvornahme
+###### Art. 27 Kennzeichnung von Nutzungseinschränkungen
 
-<sup>1</sup> Durch Beschluss des Regierungsrates kann der Kanton die einer Gemeinde nach Massgabe dieses Gesetzes obliegenden Aufgaben auf Kosten der Gemeinde ganz oder teilweise übernehmen, wenn es die Sicherung eines Wanderweges oder die Vollendung eines Fuss- oder Wanderwegnetzes erfordert und die Gemeinde sich weigert, binnen einer vom Regierungsrat festzusetzenden angemessenen Frist die ihr übertragenen Aufgaben auszuführen.
+<sup>1</sup> Nutzungseinschränkungen gemäss Art. 19 Abs. 2 Ziff. 2 sind durch die Gemeinde zusätzlich zu kennzeichnen.
 
-<sup>2</sup> Die gleichen Befugnisse stehen dem Gemeinderat gegenüber den belasteten Grundeigentümern in bezug auf öffentliche Fusswege zu.
+# 5 Finanzierung
 
-###### Art. 34 Vorbehalt der Strassen- und Baugesetzgebung
+###### Art. 28 Kostentragung
 
-<sup>1</sup> Bau und Unterhalt von öffentlichen Strassen, Radrouten, Plätzen und Trottoirs, die auch als Fuss- oder Wanderwege dienen, richtet sich nach den Bestimmungen des Strassengesetzes[^13].
+<sup>1</sup> Der Kanton trägt die Kosten, die bei der Erfüllung der kantonalen Aufgaben gemäss diesem Gesetz anfallen. Dazu zählen insbesondere die Kosten:
 
-<sup>2</sup> Die Bestimmungen der Planungs- und Baugesetzgebung[^14] betreffend die Überbindung der Erstellung von Erschliessungsanlagen an die interessierten Grundeigentümerinnen und Grundeigentümer bleiben vorbehalten. \*
+- 1. für die Erstellung der Planungsinstrumente für die Wanderwege und Mountainbikewege;
+- 2. für die Genehmigung der Fusswegrichtpläne;
+- 3. für die Fachstelle für Wander- und Mountainbikewege und die Fachstelle für Fusswege.
 
-# 5 Rechtsschutz
+<sup>2</sup> Die Gemeinden tragen unter Vorbehalt von Art. 34 die Kosten, die bei der Erfüllung der kommunalen Aufgaben gemäss diesem Gesetz anfallen. Dazu zählen insbesondere die Kosten:
 
-###### Art. 35 \* Rechtsmittel
+- 1. für die Erstellung der Planungsinstrumente für die Fusswege;
+- 2. für die Anlage, die Kennzeichnung und den Unterhalt von Fuss-, Wander- und Mountainbikewegen.
 
-<sup>1</sup> Gegen Entscheide des Landrates gemäss Art. 25 kann binnen 20 Tagen nach erfolgter Zustellung Beschwerde beim Verwaltungsgericht erhoben werden.
+# 6 Rechtsschutz- und Strafbestimmungen
 
-<sup>2</sup> Im Übrigen richten sich die Rechtsmittel nach dem Verwaltungsrechtspflegegesetz[^15].
+###### Art. 29 Rechtsschutz 1. Rechtsmittel
 
-###### Art. 36 \* Legitimation
+<sup>1</sup> Die Rechtsmittel richten sich nach dem Verwaltungsrechtspflegegesetz[^15].
 
-<sup>1</sup> Sektionen schweizerischer Fachorganisationen, die seit mindestens 10 Jahren im Kanton tätig sind und nach deren Statuten die Förderung von Fuss- oder Wanderwegen zu den dauernden Hauptaufgaben zählt, sind zur Erhebung einer Einwendung oder Beschwerde legitimiert, soweit sie an der Abweisung, Änderung oder Aufhebung des angefochtenen Beschlusses oder Entscheides ein schutzwürdiges Interesse haben.
+<sup>2</sup> Gegen Wegrichtpläne ist die Verwaltungs- und Verwaltungsgerichtsbeschwerde ausgeschlossen.
 
-<sup>2</sup> Im Übrigen richtet sich die Legitimation nach dem Verwaltungsrechtspflegegesetz[^16].
+###### Art. 30 2. Legitimation von Sektionen schweizerischer Fachorganisationen
 
-# 6 Schlussbestimmungen
+<sup>1</sup> Sektionen schweizerischer Fachorganisationen sind zur Einwendung und Beschwerde legitimiert, wenn:
 
-###### Art. 37 Vollzug
+- 1. sie seit mindestens 10 Jahren im Kanton tätig sind;
+- 2. die Förderung von Fuss-, Wander-, Mountainbike- oder Velowegen gemäss den Statuten zu den dauernden Hauptaufgaben zählt; und
+- 3. sie rein ideelle Zwecke verfolgen; allfällige wirtschaftliche Tätigkeiten müssen der Erreichung der ideellen Zwecke dienen.
 
-<sup>1</sup> Der Landrat erlässt die zum Vollzug dieses Gesetzes erforderlichen Vorschriften.
+<sup>2</sup> Zuständig für die Erhebung der Einwendung beziehungsweise Beschwerde ist das oberste Exekutivorgan der Sektion.
 
-###### Art. 38 Änderung bestehender Erlasse 1. Strassengesetz
+###### Art. 31 Strafbarkeit
 
-<sup>1</sup> Art. 1 Abs. 3 des Gesetzes vom 24. April 1966 über den Bau und den Unterhalt der Strassen (Strassengesetz)[^17] wird aufgehoben.
+<sup>1</sup> Vorsätzliche Widerhandlungen gegen Nutzungsvorschriften oder Nutzungseinschränkungen auf Wanderwegen oder Mountainbikewegen werden mit Busse bestraft.
 
-<sup>2</sup> Das Strassengesetz lautet neu: …
+<sup>2</sup> Strafbar macht sich insbesondere, wer gegen gekennzeichnete Nutzungseinschränkungen verstösst (Art. 19 Abs. 2 Ziff. 2 und Art. 27) oder abseits der Wander- und Mountainbikewege widerrechtlich das Mountainbike benutzt (Art. 19 Abs. 4).
 
-###### Art. 39 2. Fremdenverkehrsgesetz
+<sup>3</sup> Die Strafverfolgung verjährt fünf Jahre nach der strafbaren Handlung.
 
-<sup>1</sup> Art. 1 Abs. 2 des Gesetzes vom 25. April 1971 über die Förderung des Fremdenverkehrs (Fremdenverkehrsgesetz)[^18] wird aufgehoben.
+# 7 Vollzugs-, Übergangs- und Schlussbestimmungen
 
-<sup>2</sup> Das Fremdenverkehrsgesetz lautet neu: …
+###### Art. 32 Überprüfung der Auswirkungen
 
-###### Art. 40 Rechtskraft
+<sup>1</sup> Der Regierungsrat überprüft spätestens acht Jahre nach Inkrafttreten dieses Gesetzes dessen Auswirkungen und unterbreitet dem Landrat einen Bericht.
 
-<sup>1</sup> Dieses Gesetz tritt mit der Annahme durch die Landsgemeinde in Kraft.
+###### Art. 33 Vollzug
 
-<sup>2</sup> Es ist im Amtsblatt zu veröffentlichen und in die Gesetzessammlung aufzunehmen.
+<sup>1</sup> Der Regierungsrat erlässt die zum Vollzug erforderlichen Bestimmungen in einer Verordnung.
 
-A 1990, 829
+###### Art. 34 Übergangsbestimmungen 1. Ersterstellung von Mountainbikewegen a) Zuständigkeit, Finanzierung
+
+<sup>1</sup> Der Kanton ist während den ersten acht Jahren nach Inkrafttreten dieses Gesetzes für die Ersterstellung und -kennzeichnung der Mountainbikewege zuständig.
+
+<sup>2</sup> Der Landrat beschliesst für die Ersterstellung und -kennzeichnung einen Rahmenkredit.
+
+<sup>3</sup> Die Gemeinden haben dem Kanton gemeinsam nach Einwohnerzahl 50 Prozent der angefallenen Kosten zu entrichten. Der Regierungsrat schliesst mit den Gemeinden eine Vereinbarung zur Regelung der Kostenbeteiligung ab; bei Bedarf erlässt er eine Verfügung. Massgebend ist die Einwohnerzahl zu Beginn des Jahres, in dem die Vereinbarung abgeschlossen beziehungsweise die Verfügung erlassen wird.
+
+###### Art. 35 b) Entschädigung
+
+<sup>1</sup> Grundeigentümerinnen und Grundeigentümer haben im Rahmen der Ersterstellung der Mountainbikewege für neue Flächenbeanspruchungen bei der Anlage neuer Wege oder der Verbreiterung bestehender Wege einen einmaligen Entschädigungsanspruch.
+
+<sup>2</sup> Die Entschädigung orientiert sich am Verkehrswert. Der Regierungsrat legt in einer Verordnung die Kriterien für die Festlegung der Entschädigung fest.
+
+<sup>3</sup> Die Direktion legt die Entschädigung fest. Sie kann für die Festlegung eine Schatzung beim kantonalen Steueramt einholen.
+
+###### Art. 36 2. Überführung der bisherigen Fuss- und Wanderwegpläne
+
+<sup>1</sup> Mit Inkrafttreten dieses Gesetzes werden die bisherigen Fuss- und Wanderwegpläne gemäss dem Einführungsgesetz vom 29. April 1990 zur Bundesgesetzgebung über Fuss- und Wanderwege (Kantonales Fuss- und Wanderweggesetz, kFWG)[^16] ohne öffentliche Auflage in die neuen Planunterlagen überführt:
+
+- 1. In den behördenverbindlichen Wegrichtplänen werden die vorgesehenen und bestehenden Wege abgebildet.
+- 2. In den grundeigentümerverbindlichen Wegplänen werden die bestehenden Wege abgebildet.
+
+<sup>2</sup> Der Planungsträger kann bestehende Dienstbarkeiten im Einvernehmen mit der Grundeigentümerschaft löschen lassen, wenn sie aufgrund der grundeigentümerverbindlichen Wegpläne keine Bedeutung mehr haben.
+
+###### Art. 37 3. Mountainbikewegrichtplan
+
+<sup>1</sup> Der Kanton legt den Mountainbikewegrichtplan spätestens innert zweier Jahre nach Inkrafttreten dieses Gesetzes öffentlich auf.
+
+2026-011
 
 # Änderungstabelle - Nach Beschluss
 
 | Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
 |---|---|---|---|---|
-| 29.04.1990 | 29.04.1990 | Erlass | Erstfassung | A 1990, 829 |
-| 03.06.1998 | 01.01.1999 | Art. 28 | aufgehoben | A 1998, 1023, 1530 |
-| 21.05.2014 | 01.01.2015 | Erlasstitel | geändert | A 2014, 874, 2227, 2228 |
-| 21.05.2014 | 01.01.2015 | Art. 19 | totalrevidiert | A 2014, 874, 2227, 2228 |
-| 21.05.2014 | 01.01.2015 | Art. 20 | totalrevidiert | A 2014, 874, 2227, 2228 |
-| 21.05.2014 | 01.01.2015 | Art. 21 | totalrevidiert | A 2014, 874, 2227, 2228 |
-| 21.05.2014 | 01.01.2015 | Art. 23 | totalrevidiert | A 2014, 874, 2227, 2228 |
-| 21.05.2014 | 01.01.2015 | Art. 24 | totalrevidiert | A 2014, 874, 2227, 2228 |
-| 21.05.2014 | 01.01.2015 | Art. 25 | totalrevidiert | A 2014, 874, 2227, 2228 |
-| 21.05.2014 | 01.01.2015 | Art. 30 | totalrevidiert | A 2014, 874, 2227, 2228 |
-| 21.05.2014 | 01.01.2015 | Art. 34 Abs. 2 | geändert | A 2014, 874, 2227, 2228 |
-| 27.05.2015 | 01.01.2016 | Art. 18 Abs. 1 | geändert | A 2015, 881, 1338 |
-| 27.05.2015 | 01.01.2016 | Art. 19 Abs. 2 | geändert | A 2015, 881, 1338 |
-| 27.05.2015 | 01.01.2016 | Art. 22 | totalrevidiert | A 2015, 881, 1338 |
-| 27.05.2015 | 01.01.2016 | Art. 23 Abs. 2 | geändert | A 2015, 881, 1338 |
-| 27.05.2015 | 01.01.2016 | Art. 31 | totalrevidiert | A 2015, 881, 1338 |
-| 27.05.2015 | 01.01.2016 | Art. 35 | totalrevidiert | A 2015, 881, 1338 |
-| 27.05.2015 | 01.01.2016 | Art. 36 | totalrevidiert | A 2015, 881, 1338 |
+| 26.11.2025 | 01.03.2026 | Erlass | Erstfassung | 2026-011 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
-| Erlass | 29.04.1990 | 29.04.1990 | Erstfassung | A 1990, 829 |
-| Erlasstitel | 21.05.2014 | 01.01.2015 | geändert | A 2014, 874, 2227, 2228 |
-| Art. 18 Abs. 1 | 27.05.2015 | 01.01.2016 | geändert | A 2015, 881, 1338 |
-| Art. 19 | 21.05.2014 | 01.01.2015 | totalrevidiert | A 2014, 874, 2227, 2228 |
-| Art. 19 Abs. 2 | 27.05.2015 | 01.01.2016 | geändert | A 2015, 881, 1338 |
-| Art. 20 | 21.05.2014 | 01.01.2015 | totalrevidiert | A 2014, 874, 2227, 2228 |
-| Art. 21 | 21.05.2014 | 01.01.2015 | totalrevidiert | A 2014, 874, 2227, 2228 |
-| Art. 22 | 27.05.2015 | 01.01.2016 | totalrevidiert | A 2015, 881, 1338 |
-| Art. 23 | 21.05.2014 | 01.01.2015 | totalrevidiert | A 2014, 874, 2227, 2228 |
-| Art. 23 Abs. 2 | 27.05.2015 | 01.01.2016 | geändert | A 2015, 881, 1338 |
-| Art. 24 | 21.05.2014 | 01.01.2015 | totalrevidiert | A 2014, 874, 2227, 2228 |
-| Art. 25 | 21.05.2014 | 01.01.2015 | totalrevidiert | A 2014, 874, 2227, 2228 |
-| Art. 28 | 03.06.1998 | 01.01.1999 | aufgehoben | A 1998, 1023, 1530 |
-| Art. 30 | 21.05.2014 | 01.01.2015 | totalrevidiert | A 2014, 874, 2227, 2228 |
-| Art. 31 | 27.05.2015 | 01.01.2016 | totalrevidiert | A 2015, 881, 1338 |
-| Art. 34 Abs. 2 | 21.05.2014 | 01.01.2015 | geändert | A 2014, 874, 2227, 2228 |
-| Art. 35 | 27.05.2015 | 01.01.2016 | totalrevidiert | A 2015, 881, 1338 |
-| Art. 36 | 27.05.2015 | 01.01.2016 | totalrevidiert | A 2015, 881, 1338 |
+| Erlass | 26.11.2025 | 01.03.2026 | Erstfassung | 2026-011 |
 
 [^1]: SR 704
-[^2]: SR 704.1
-[^3]: SR 704.1
-[^4]: SR 704.1
+[^2]: SR 705
+[^3]: NG 622.1
+[^4]: NG 611.1
 [^5]: SR 704
-[^6]: SR 704.1
+[^6]: SR 705
 [^7]: SR 704
-[^8]: SR 704.1
-[^9]: NG 265.1
-[^10]: NG 171.1
-[^11]: NG 265.1
-[^12]: NG 211.1
-[^13]: NG 622.1
-[^14]: NG 611.1
+[^8]: SR 705
+[^9]: NG 171.1
+[^10]: NG 831.1
+[^11]: SR 704
+[^12]: SR 705
+[^13]: NG 211.1
+[^14]: NG 161.2
 [^15]: NG 265.1
-[^16]: NG 265.1
-[^17]: NG 622.1
-[^18]: NG 865.1
+[^16]: A 1990, 829
