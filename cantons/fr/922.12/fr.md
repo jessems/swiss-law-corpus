@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "922.12"
 title: "Reglement über die Fähigkeitsprüfung für die Jagd"
 lang: "fr"
-version: "2024-07-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/922.12/versions/7989/show_as_json"
+version: "2026-03-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/922.12/versions/8430/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5960"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Règlement concernant l'examen d'aptitude à la chasse
 
-du 12.10.2021 (version entrée en vigueur le 01.07.2024)
+du 12.10.2021 (version entrée en vigueur le 01.03.2026)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -81,8 +81,8 @@ Arrête:
 <sup>3</sup> L'examen pratique comprend, en règle générale, les disciplines suivantes:
 
 - a) l'identification d'animaux;
-- b) l'estimation de distances pour la chasse avec l'arme à canon lisse et avec l'arme à canon rayé;
-- c) la connaissance des armes à canon lisse et canon rayé ainsi que des instruments optiques;
+- b) l'estimation de distances pour la chasse avec l'arme à canon lisse;
+- c) la connaissance des armes à canon lisse ainsi que des instruments optiques;
 - d) le maniement de l'arme à canon lisse et les mesures de sécurité;
 - e) le tir avec l'arme à canon lisse.
 
@@ -91,7 +91,8 @@ Arrête:
 <sup>1</sup> L'examen complémentaire comprend, en règle générale, les disciplines suivantes:
 
 - a) le tir avec l'arme à canon rayé;
-- b) le maniement de l'arme à canon rayé et les mesures de sécurité.
+- b) le maniement de l'arme à canon rayé et les mesures de sécurité;
+- c) l'estimation de distances pour la chasse avec l'arme à canon rayé.
 
 ## 2.2 Admission
 
@@ -177,7 +178,7 @@ Arrête:
 
 <sup>2</sup> La personne qui a échoué aux épreuves pratiques de l'examen de base peut se représenter au maximum une fois durant la même session d'examen. Le parcours de chasse doit être répété dans sa totalité. S'agissant des disciplines de tir, seules celles soldées par un échec doivent être répétées.
 
-<sup>3</sup> La personne qui a échoué aux épreuves pratiques de l'examen complémentaire peut se représenter au maximum une fois durant la même session d'examen et doit subir à nouveau toutes les épreuves pratiques. Dans tous les cas, elle pourra se représenter lors d'une prochaine session d'examens.
+<sup>3</sup> La personne qui a échoué aux épreuves pratiques de l'examen complémentaire peut se représenter au maximum une fois durant la même session d'examen. En cas d'échec au tir ou au maniement de l'arme, toutes ces disciplines doivent être répétées. En cas d'échec à l'estimation des distances, seule cette discipline est à refaire. Dans tous les cas, le candidat ou la candidate pourra se représenter lors d'une prochaine session d'examens.
 
 <sup>4</sup> Il n'est en principe pas organisé d'épreuves particulières pour les personnes empêchées de se présenter aux épreuves ordinaires.
 
@@ -246,13 +247,21 @@ Arrête:
 | 12.10.2021 | Acte | acte de base | 01.11.2021 | 2021_127 |
 | 05.03.2024 | Art. 12 al. 2 | modifié | 01.07.2024 | 2024_021 |
 | 05.03.2024 | Art. 15 al. 1 | modifié | 01.07.2024 | 2024_021 |
+| 23.02.2026 | Art. 5 al. 3, b) | modifié | 01.03.2026 | 2026_019 |
+| 23.02.2026 | Art. 5 al. 3, c) | modifié | 01.03.2026 | 2026_019 |
+| 23.02.2026 | Art. 6 al. 1, c) | introduit | 01.03.2026 | 2026_019 |
+| 23.02.2026 | Art. 17 al. 3 | modifié | 01.03.2026 | 2026_019 |
 
 # Tableau des modifications – Par article
 
 | Elément touché | Type de modification | Adoption | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | Acte | acte de base | 12.10.2021 | 01.11.2021 | 2021_127 |
+| Art. 5 al. 3, b) | modifié | 23.02.2026 | 01.03.2026 | 2026_019 |
+| Art. 5 al. 3, c) | modifié | 23.02.2026 | 01.03.2026 | 2026_019 |
+| Art. 6 al. 1, c) | introduit | 23.02.2026 | 01.03.2026 | 2026_019 |
 | Art. 12 al. 2 | modifié | 05.03.2024 | 01.07.2024 | 2024_021 |
 | Art. 15 al. 1 | modifié | 05.03.2024 | 01.07.2024 | 2024_021 |
+| Art. 17 al. 3 | modifié | 23.02.2026 | 01.03.2026 | 2026_019 |
 
 [^1]: Note d'auteur: dans le présent article, le masculin générique a dû être utilisé pour des raisons de lisibilité et désigne donc aussi les personnes de sexe féminin.
