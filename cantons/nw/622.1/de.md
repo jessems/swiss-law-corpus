@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "622.1"
 title: "Gesetz über den Bau und Unterhalt der Strassen"
 lang: "de"
-version: "2016-01-01"
-source: "https://gesetze.nw.ch/api/de/texts_of_law/622.1/versions/1074/show_as_json"
+version: "2026-03-01"
+source: "https://gesetze.nw.ch/api/de/texts_of_law/622.1/versions/1479/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12603"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über den Bau und Unterhalt der Strassen \*
 
 (Strassengesetz, StrG)
 
-vom 24.04.1966 (Stand 01.01.2016)
+vom 24.04.1966 (Stand 01.03.2026)
 
 # 1 Allgemeine Bestimmungen
 
@@ -25,7 +25,7 @@ vom 24.04.1966 (Stand 01.01.2016)
 
 <sup>2</sup> Die Bestimmungen, die es für die Strassen aufstellt, sind sinngemäss auch auf Wege und Plätze anwendbar.
 
-<sup>3</sup> Vorbehalten bleibt die eidgenössische und kantonale Gesetzgebung über die Nationalstrassen[^1], über Fuss- und Wanderwege[^2] sowie die als Bodenverbesserungswerke erstellten Flurstrassen[^3]. \*
+<sup>3</sup> Vorbehalten bleibt die eidgenössische und kantonale Gesetzgebung über die Nationalstrassen[^1], über Fuss-, Wander- und Mountainbikewege[^2] sowie die als Bodenverbesserungswerke erstellten Flurstrassen[^3]. \*
 
 ###### Art. 2 Grundsätze für die Ausgestaltung der Strassen
 
@@ -832,6 +832,7 @@ A 1966, 554
 | 27.05.2015 | 01.01.2016 | Art. 48 Abs. 4 | geändert | A 2015, 881, 1338 |
 | 27.05.2015 | 01.01.2016 | Art. 56 Abs. 2 | geändert | A 2015, 881, 1338 |
 | 27.05.2015 | 01.01.2016 | Art. 63 Abs. 4 | geändert | A 2015, 881, 1338 |
+| 26.11.2025 | 01.03.2026 | Art. 1 Abs. 3 | geändert | 2026-011 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -840,6 +841,7 @@ A 1966, 554
 | Erlass | 24.04.1966 | 01.01.1967 | Erstfassung | A 1966, 554 |
 | Erlasstitel | 11.06.2014 | 01.10.2014 | geändert | A 2014, 1119, 1578 |
 | Art. 1 Abs. 3 | 29.04.1990 | 29.04.1990 | geändert | A 1990, 838 |
+| Art. 1 Abs. 3 | 26.11.2025 | 01.03.2026 | geändert | 2026-011 |
 | Art. 6 Abs. 2 | 26.04.1981 | 26.04.1981 | geändert | A 1981, 517 |
 | Art. 10a | 26.04.1981 | 26.04.1981 | eingefügt | A 1981, 517 |
 | Art. 14 | 26.04.1981 | 26.04.1981 | totalrevidiert | A 1981, 517 |
@@ -904,7 +906,7 @@ A 1966, 554
 | Art. 88a | 11.06.2014 | 01.10.2014 | eingefügt | A 2014, 1119, 1578 |
 
 [^1]: SR 725.11; NG 621
-[^2]: SR 704; NG 614.1
+[^2]: NG 614.1
 [^3]: NG 211.0
 [^4]: SR 725.113.11
 [^5]: NG 622.12
