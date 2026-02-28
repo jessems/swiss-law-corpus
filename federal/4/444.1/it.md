@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/317"
 title: "Legge federale del 20 giugno 2003 sul trasferimento internazionale dei beni culturali (Legge sul trasferimento dei beni culturali, LTBC)"
 short: "LTBC"
 lang: "it"
-version: "2021-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/317/20210201/it/xml/fedlex-data-admin-ch-eli-cc-2005-317-20210201-it-xml-8.xml"
+version: "2026-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/317/20260301/it/xml/fedlex-data-admin-ch-eli-cc-2005-317-20260301-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Legge federale<br>sul trasferimento internazionale dei beni culturali
 
 (Legge sul trasferimento dei beni culturali, LTBC)
 
-del 20 giugno 2003 (Stato 1° febbraio 2021)
+del 20 giugno 2003 (Stato 1° marzo 2026)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -38,11 +38,13 @@ decreta:
 
 <sup>2</sup> Per *patrimonio culturale* si intende l’insieme dei beni culturali appartenenti a una delle categorie definite nell’articolo 4 della Convenzione UNESCO 1970.
 
+<sup>2bis</sup> Per*patrimonio culturale storicamente problematico*si intende l’insieme dei beni culturali la cui origine o i cui rapporti di proprietà sollevano questioni a seguito di trasferimenti di diritti avvenuti nel contesto del nazionalsocialismo o del colonialismo.[^7]
+
 <sup>3</sup> Per *Stati contraenti* s’intendono gli Stati che hanno ratificato la Convenzione UNESCO 1970.
 
 <sup>4</sup> Per *Servizio specializzato* si intende l’organo amministrativo cui incombe l’esecuzione dei compiti definiti nell’articolo 18.
 
-<sup>5</sup> Per *importazione,* *transito* *o* *esportazione* *illeciti* s’intende un’importazione, un transito o un’esportazione che viola una convenzione secondo l’articolo 7 o un provvedimento secondo l’articolo 8 capoverso 1 lettera a.[^7]
+<sup>5</sup> Per *importazione,* *transito* *o* *esportazione* *illeciti* s’intende un’importazione, un transito o un’esportazione che viola una convenzione secondo l’articolo 7 o un provvedimento secondo l’articolo 8 capoverso 1 lettera a.[^8]
 
 # Sezione 2: Elenchi dei beni culturali
 
@@ -79,9 +81,9 @@ Per semplificare i controlli al confine, i Cantoni che disciplinano l’esportaz
 
 <sup>2</sup> I Cantoni possono dichiarare che i beni culturali iscritti nei loro elenchi non possono essere acquistati né per usucapione né in buona fede e che il diritto alla loro riconsegna è imprescrittibile.
 
-# Sezione 3: Importazione, transito ed esportazione[^8]
+# Sezione 3: Importazione, transito ed esportazione[^9]
 
-###### Art. 4a[^9] Dichiarazione doganale
+###### Art. 4a[^10] Dichiarazione doganale
 
 Chiunque importa, fa transitare o esporta beni culturali ai sensi dell’articolo 2 capoverso 1 deve dichiararlo alla dogana.
 
@@ -151,7 +153,7 @@ Se un bene culturale proveniente da uno Stato contraente è temporaneamente dato
 
 <sup>2</sup> Se non adempie manifestamente le condizioni per il rilascio di una garanzia di restituzione, la richiesta è respinta e non è pubblicata.
 
-<sup>3</sup> Chi è parte ai sensi delle disposizioni della legge federale del 20 dicembre 1968[^10] sulla procedura amministrativa può fare opposizione per scritto, entro 30 giorni, presso il Servizio specializzato. Il termine di opposizione decorre dalla pubblicazione.
+<sup>3</sup> Chi è parte ai sensi delle disposizioni della legge federale del 20 dicembre 1968[^11] sulla procedura amministrativa può fare opposizione per scritto, entro 30 giorni, presso il Servizio specializzato. Il termine di opposizione decorre dalla pubblicazione.
 
 <sup>4</sup> Chi non ha fatto opposizione è escluso dalla procedura ulteriore.
 
@@ -175,7 +177,7 @@ La garanzia di restituzione implica che né i privati né le autorità possono f
 
 # Sezione 5: Aiuti finanziari a favore del mantenimento del patrimonio culturale
 
-###### Art. 14 Aiuti finanziari[^11]
+###### Art. 14 Aiuti finanziari[^12]
 
 <sup>1</sup>
 
@@ -183,7 +185,8 @@ La Confederazione può concedere aiuti finanziari:
 
 - a. ai musei o istituti analoghi in Svizzera, per la custodia provvisoria a titolo fiduciario e la cura conservativa dei beni culturali che sono parte del patrimonio culturale di altri Stati in cui sono minacciati da eventi straordinari;
 - b. per progetti destinati al mantenimento del patrimonio culturale in altri Stati contraenti;
-- c. in casi eccezionali, per facilitare il rimpatrio del patrimonio culturale di uno Stato contraente.
+- c. in casi eccezionali, per facilitare il rimpatrio del patrimonio culturale di uno Stato contraente;
+- d.[^13] per la creazione e la gestione di una banca dati accessibile al pubblico destinata alla ricerca sulla provenienza dei beni culturali.
 
 <sup>2</sup>
 
@@ -192,9 +195,9 @@ Gli aiuti finanziari secondo il capoverso 1 lettera a sono versati soltanto se l
 - a. d’intesa con le autorità dell’altro Stato; o
 - b. sotto gli auspici dell’UNESCO o di un’altra organizzazione internazionale dedita alla protezione dei beni culturali.
 
-###### Art. 14a[^12] Finanziamento
+###### Art. 14a[^14] Finanziamento
 
-Il finanziamento degli aiuti finanziari secondo l’articolo 14 è retto dall’articolo 27 della legge dell’11 dicembre 2009<sup>[^13]</sup> sulla promozione della cultura.
+Il finanziamento degli aiuti finanziari secondo l’articolo 14 è retto dall’articolo 27 della legge dell’11 dicembre 2009<sup>[^15]</sup> sulla promozione della cultura.
 
 # Sezione 6: Trasferimento di beni culturali
 
@@ -227,7 +230,7 @@ Le persone operanti nel commercio d’arte e nelle aste pubbliche sono tenute a:
 - c. tenere un registro dei dati concernenti l’acquisto di beni culturali, menzionandovi in particolare l’origine dei beni culturali, se è nota, il nome e l’indirizzo del fornitore o venditore, la descrizione e il prezzo d’acquisto dei beni;
 - d. fornire al Servizio specializzato tutte le informazioni necessarie per l’adempimento degli obblighi di diligenza.
 
-<sup>3</sup> I registri e i documenti giustificativi sono conservati per 30 anni. L’articolo 962 capoverso 2 del Codice delle obbligazioni[^14] si applica per analogia.
+<sup>3</sup> I registri e i documenti giustificativi sono conservati per 30 anni. L’articolo 962 capoverso 2 del Codice delle obbligazioni[^16] si applica per analogia.
 
 ###### Art. 17 Controllo
 
@@ -250,6 +253,26 @@ Per l’esecuzione della presente legge la Confederazione designa un Servizio sp
 - g. gestisce l’Elenco federale in forma di banca dati elettronica e lo pubblica (art. 3);
 - h. rilascia garanzie di restituzione (art. 10–13);
 - i. controlla il rispetto degli obblighi di diligenza da parte delle persone operanti nel commercio d’arte e nelle aste pubbliche (art. 16 e 17).
+
+###### Art. 18a[^17] Commissione per il patrimonio culturale storicamente problematico
+
+<sup>1</sup> Il Consiglio federale istituisce una Commissione per il patrimonio culturale storicamente problematico. Essa è una commissione consultiva ai sensi dell’articolo 8*a* capoverso 2 dell’ordinanza del 25 novembre 1998[^18] sull’organizzazione del Governo e dell’Amministrazione.
+
+<sup>2</sup>
+
+La Commissione ha i compiti seguenti:
+
+- a. fornisce consulenza al Consiglio federale e all’Amministrazione federale per questioni relative al patrimonio culturale storicamente problematico;
+- b. fornisce consulenza al Consiglio federale e all’Amministrazione federale sul trattamento dei beni culturali storicamente problematici di proprietà della Confederazione;
+- c. su richiesta di tutte le parti e d’intesa con esse, elabora raccomandazioni non vincolanti in merito a casi specifici di beni culturali storicamente problematici; su richiesta di persone fisiche oppure di musei o collezioni o dei loro organi responsabili, la Commissione può elaborare raccomandazioni non vincolanti in merito a casi specifici di beni culturali legati al nazionalsocialismo e che si trovano in musei o collezioni finanziati con fondi pubblici.
+
+<sup>3</sup> Per adempiere i compiti di cui al capoverso 2 lettere b e c, la Commissione può trattare, comunicare e rendere accessibili al pubblico dati su persone fisiche e giuridiche, inclusi quelli degni di particolare protezione.
+
+<sup>4</sup> Per adempiere i compiti di cui al capoverso 2 lettera c, la Commissione può emanare prescrizioni procedurali. Dà seguito unicamente alle richieste in cui il diritto di proprietà relativo al bene culturale contestato è reso verosimile e se sono stati compiuti sforzi appropriati al fine di giungere a un accordo e determinare la provenienza del bene culturale. La Commissione informa le parti della ricezione della richiesta. Le parti hanno il diritto di essere sentite.
+
+###### Art. 18b[^19] Valutazione
+
+Entro tre anni dall’entrata in vigore dell’articolo 18*a*, il Consiglio federale valuta l’operato della Commissione per il patrimonio culturale storicamente problematico e presenta un rapporto in merito al Parlamento.
 
 ###### Art. 19 Dogana
 
@@ -298,25 +321,25 @@ Le autorità federali possono comunicare i dati secondo il capoverso 2, di propr
 
 ###### Art. 23 Rapporto con la legge sull’assistenza internazionale in materia penale
 
-In caso di infrazione alla presente legge, alle autorità estere competenti può essere concessa assistenza giudiziaria. Simili infrazioni non sono considerate reati di politica monetaria, commerciale o economica ai sensi dell’articolo 3 capoverso 3 della legge federale del 20 marzo 1981[^15] sull’assistenza internazionale in materia penale; le disposizioni procedurali di tale legge rimangono nondimeno applicabili.
+In caso di infrazione alla presente legge, alle autorità estere competenti può essere concessa assistenza giudiziaria. Simili infrazioni non sono considerate reati di politica monetaria, commerciale o economica ai sensi dell’articolo 3 capoverso 3 della legge federale del 20 marzo 1981[^20] sull’assistenza internazionale in materia penale; le disposizioni procedurali di tale legge rimangono nondimeno applicabili.
 
-# Sezione 9: Disposizioni penali[^16]
+# Sezione 9: Disposizioni penali[^21]
 
 ###### Art. 24 Delitti
 
 <sup>1</sup>
 
-Salvo che per il reato sia comminata una pena più severa in virtù di un’altra disposizione, è punito con una pena detentiva fino a un anno o con una pena pecuniaria chiunque, intenzionalmente:[^17]
+Salvo che per il reato sia comminata una pena più severa in virtù di un’altra disposizione, è punito con una pena detentiva fino a un anno o con una pena pecuniaria chiunque, intenzionalmente:[^22]
 
 - a. importa, vende, distribuisce, procura per mediazione, acquista o esporta beni culturali rubati o andati persi contro la volontà del proprietario;
-- b. si appropria di prodotti di scavi ai sensi dell’articolo 724 del Codice civile[^18];
-- c.[^19] importa, fa transitare o esporta illecitamente beni culturali;
-- c<sup>bis</sup>.[^20] all’atto dell’importazione, del transito o dell’esportazione di beni culturali, omette informazioni nella dichiarazione doganale o vi fornisce informazioni false;
-- d.[^21] esporta senza autorizzazione beni culturali iscritti nell’Elenco federale.
+- b. si appropria di prodotti di scavi ai sensi dell’articolo 724 del Codice civile[^23];
+- c.[^24] importa, fa transitare o esporta illecitamente beni culturali;
+- c<sup>bis</sup>.[^25] all’atto dell’importazione, del transito o dell’esportazione di beni culturali, omette informazioni nella dichiarazione doganale o vi fornisce informazioni false;
+- d.[^26] esporta senza autorizzazione beni culturali iscritti nell’Elenco federale.
 
 <sup>2</sup> Chi ha agito per negligenza è punito con la multa fino a 20 000 franchi.
 
-<sup>3</sup> Chi ha agito per mestiere è punito con una pena detentiva fino a due anni o con una pena pecuniaria.[^22]
+<sup>3</sup> Chi ha agito per mestiere è punito con una pena detentiva fino a due anni o con una pena pecuniaria.[^27]
 
 ###### Art. 25 Contravvenzioni
 
@@ -329,11 +352,11 @@ Salvo che per il reato sia comminata una pena più severa in virtù di un’altr
 
 <sup>2</sup> Il tentativo e la complicità sono punibili.
 
-<sup>3</sup> ...[^23]
+<sup>3</sup> ...[^28]
 
 ###### Art. 26 Infrazioni commesse nell’azienda
 
-Alle infrazioni commesse nell’azienda sono applicabili gli articoli 6 e 7 della legge federale del 22 marzo 1974[^24] sul diritto penale amministrativo.
+Alle infrazioni commesse nell’azienda sono applicabili gli articoli 6 e 7 della legge federale del 22 marzo 1974[^29] sul diritto penale amministrativo.
 
 ###### Art. 27 Perseguimento penale
 
@@ -341,7 +364,7 @@ Il perseguimento e il giudizio dei reati secondo la presente legge competono ai 
 
 ###### Art. 28 Confisca di beni culturali e valori patrimoniali
 
-I beni culturali e valori patrimoniali confiscati secondo gli articoli 69–72 del Codice penale[^25] sono devoluti alla Confederazione.[^26] Il Consiglio federale ne disciplina l’impiego. A tal fine tiene conto degli obiettivi della presente legge.
+I beni culturali e valori patrimoniali confiscati secondo gli articoli 69–72 del Codice penale[^30] sono devoluti alla Confederazione.[^31] Il Consiglio federale ne disciplina l’impiego. A tal fine tiene conto degli obiettivi della presente legge.
 
 ###### Art. 29 Obbligo d’informare
 
@@ -363,7 +386,7 @@ Il Consiglio federale emana le disposizioni d’esecuzione.
 
 ###### Art. 32 Modifica del diritto vigente
 
-...[^27]
+...[^32]
 
 ###### Art. 33 Irretroattività
 
@@ -375,7 +398,7 @@ La presente legge non è applicabile retroattivamente. In particolare, non si ap
 
 <sup>2</sup> Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore: 1° giugno 2005[^28]
+Data dell’entrata in vigore: 1° giugno 2005[^33]
 
 [^1]: RS 101
 [^2]: RS 0.444.1
@@ -383,25 +406,30 @@ Data dell’entrata in vigore: 1° giugno 2005[^28]
 [^4]: Nuovo testo giusta l’all. n. 1 del DF del 21 giu. 2019 che approva la Convenzione sulla protezione del patrimonio culturale subacqueo e la traspone nel diritto svizzero, in vigore dal 1° nov. 2020 (RU 2020 3793; FF 2019 423).
 [^5]: FF 2002 457
 [^6]: Nuovo testo giusta l’all. n. 1 del DF del 21 giu. 2019 che approva la Convenzione sulla protezione del patrimonio culturale subacqueo e la traspone nel diritto svizzero, in vigore dal 1° nov. 2020 (RU 2020 3793; FF 2019 423).
-[^7]: Nuovo testo giusta la cifra I della LF del 25 set. 2020, in vigore dal 1° feb. 2021 (RU 2021 50; FF 2020 2813).
+[^7]: Introdotto dalla cifra I della LF del 21 mar. 2025, in vigore dal 1° mar. 2026 (RU 2026 47; FF 2024 753).
 [^8]: Nuovo testo giusta la cifra I della LF del 25 set. 2020, in vigore dal 1° feb. 2021 (RU 2021 50; FF 2020 2813).
-[^9]: Introdotto dalla cifra I della LF del 25 set. 2020, in vigore dal 1° feb. 2021 (RU 2021 50; FF 2020 2813).
-[^10]: RS 172.021
-[^11]: Introdotto dall’all. cifra II n. 4 della LF dell’11 dic. 2009 sulla promozione della cultura, in vigore dal 1° gen. 2012 (RU 2011 6127; FF 2007 4421 4459).
+[^9]: Nuovo testo giusta la cifra I della LF del 25 set. 2020, in vigore dal 1° feb. 2021 (RU 2021 50; FF 2020 2813).
+[^10]: Introdotto dalla cifra I della LF del 25 set. 2020, in vigore dal 1° feb. 2021 (RU 2021 50; FF 2020 2813).
+[^11]: RS 172.021
 [^12]: Introdotto dall’all. cifra II n. 4 della LF dell’11 dic. 2009 sulla promozione della cultura, in vigore dal 1° gen. 2012 (RU 2011 6127; FF 2007 4421 4459).
-[^13]: RS 442.1
-[^14]: RS 220
-[^15]: RS 351.1
-[^16]: A partire dal 1° gen. 2007 le pene e i termini di prescrizione devono essere adattati giusta la chiave di conversione dell’art. 333 cpv. 2−6 del Codice penale (RS 311.0), nel testo della LF del 13 dic. 2002 (RU 2006 3459; FF 1999 1669).
-[^17]: Nuovo testo giusta la cifra I della LF del 25 set. 2020, in vigore dal 1° feb. 2021 (RU 2021 50; FF 2020 2813).
-[^18]: RS 210
-[^19]: Nuovo testo giusta la cifra I della LF del 25 set. 2020, in vigore dal 1° feb. 2021 (RU 2021 50; FF 2020 2813).
-[^20]: Introdotta dalla cifra I della LF del 25 set. 2020, in vigore dal 1° feb. 2021 (RU 2021 50; FF 2020 2813).
-[^21]: Nuovo testo giusta la cifra I della LF del 25 set. 2020, in vigore dal 1° feb. 2021 (RU 2021 50; FF 2020 2813).
+[^13]: Introdotta dalla cifra I della LF del 21 mar. 2025, in vigore dal 1° mar. 2026 (RU 2026 47; FF 2024 753).
+[^14]: Introdotto dall’all. cifra II n. 4 della LF dell’11 dic. 2009 sulla promozione della cultura, in vigore dal 1° gen. 2012 (RU 2011 6127; FF 2007 4421 4459).
+[^15]: RS 442.1
+[^16]: RS 220
+[^17]: Introdotto dalla cifra I della LF del 21 mar. 2025, in vigore dal 1° mar. 2026 (RU 2026 47; FF 2024 753).
+[^18]: RS 172.010.1
+[^19]: Introdotto dalla cifra I della LF del 21 mar. 2025, in vigore dal 1° mar. 2026 (RU 2026 47; FF 2024 753).
+[^20]: RS 351.1
+[^21]: A partire dal 1° gen. 2007 le pene e i termini di prescrizione devono essere adattati giusta la chiave di conversione dell’art. 333 cpv. 2−6 del Codice penale (RS 311.0), nel testo della LF del 13 dic. 2002 (RU 2006 3459; FF 1999 1669).
 [^22]: Nuovo testo giusta la cifra I della LF del 25 set. 2020, in vigore dal 1° feb. 2021 (RU 2021 50; FF 2020 2813).
-[^23]: Abrogato dalla cifra I della LF del 25 set. 2020, con effetto dal 1° feb. 2021 (RU 2021 50; FF 2020 2813).
-[^24]: RS 313.0
-[^25]: RS 311.0
+[^23]: RS 210
+[^24]: Nuovo testo giusta la cifra I della LF del 25 set. 2020, in vigore dal 1° feb. 2021 (RU 2021 50; FF 2020 2813).
+[^25]: Introdotta dalla cifra I della LF del 25 set. 2020, in vigore dal 1° feb. 2021 (RU 2021 50; FF 2020 2813).
 [^26]: Nuovo testo giusta la cifra I della LF del 25 set. 2020, in vigore dal 1° feb. 2021 (RU 2021 50; FF 2020 2813).
-[^27]: Le mod. possono essere consultate alla RU 2005 1869.
-[^28]: DCF del 13 apr. 2005.
+[^27]: Nuovo testo giusta la cifra I della LF del 25 set. 2020, in vigore dal 1° feb. 2021 (RU 2021 50; FF 2020 2813).
+[^28]: Abrogato dalla cifra I della LF del 25 set. 2020, con effetto dal 1° feb. 2021 (RU 2021 50; FF 2020 2813).
+[^29]: RS 313.0
+[^30]: RS 311.0
+[^31]: Nuovo testo giusta la cifra I della LF del 25 set. 2020, in vigore dal 1° feb. 2021 (RU 2021 50; FF 2020 2813).
+[^32]: Le mod. possono essere consultate alla RU 2005 1869.
+[^33]: DCF del 13 apr. 2005.
