@@ -3,8 +3,8 @@ jurisdiction: "UR"
 number: "70.1125"
 title: "Reglement über die Berufsmaturitätsschule"
 lang: "de"
-version: "2023-08-01"
-source: "https://rechtsbuch.ur.ch/api/de/texts_of_law/70.1125/versions/831/show_as_json"
+version: "2026-03-01"
+source: "https://rechtsbuch.ur.ch/api/de/texts_of_law/70.1125/versions/1109/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17790"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Reglement<br>über die Berufsmaturitätsschule
 
-Vom 03.03.2009 (Stand 01.08.2023)
+Vom 03.03.2009 (Stand 01.03.2026)
 
 Der Regierungsrat des Kantons Uri,
 
@@ -103,13 +103,13 @@ beschliesst:
 
 <sup>3</sup> Die Aufnahmeprüfung wird durch die Leitung und durch Lehrpersonen der Berufsmaturitätsschule durchgeführt und beurteilt.
 
-<sup>4</sup> Die Aufnahmeprüfung gilt als bestanden, wenn der Durchschnitt aller Fachnoten mindestens 4.0 beträgt und nicht mehr als eine Fachnote unter 4.0 liegt.
+<sup>4</sup> Die Aufnahmeprüfung gilt als bestanden, wenn der Notendurchschnitt der beiden Bereiche Mathematik und Sprachen mindestens 4.0 beträgt. Für die Ausrichtung «Technik, Architektur, Life Sciences» muss zusätzlich die Note in Mathematik mindestens 4.0 betragen. \*
 
 <sup>5</sup> Das Prüfungsergebnis bleibt zwei Jahre gültig.
 
 ###### Artikel 14 \* Prüfungsfreie Aufnahme
 
-<sup>1</sup> Prüfungsfrei ins lehrbegleitende Modell wird aufgenommen, wer im Durchschnitt der Fächer Deutsch, Französisch, Englisch und Mathematik im 5. Semester der Oberstufe eine 5.0 erreicht und in allen Fächern die höchste Niveaustufe besucht hat. Massgebend für die Berechnung des Durchschnitts sind die Noten im Zeugnis.
+<sup>1</sup> Prüfungsfrei ins lehrbegleitende Modell wird aufgenommen, wer im Durchschnitt der Fächer Deutsch, Französisch, Englisch und Mathematik im 5. Semester der Oberstufe eine 5.0 erreicht und in allen Fächern die höchste Niveaustufe besucht hat. Massgebend für die Berechnung des Durchschnitts sind die Noten im Zeugnis. Definiert eine aufnehmende Schule einen früheren Zeitpunkt des Aufnahmeverfahrens, bildet das Zeugnis des 4. Semesters der Oberstufe die Grundlage für die Berechnung. In diesem Fall kann die Bescheinigung einer prüfungsfreien Aufnahme provisorischen Charakter haben, falls die aufnehmende Schule zu einem späteren Zeitpunkt zusätzlich das Zeugnis des 5. Semesters der Oberstufe einer Beurteilung unterziehen will. \*
 
 <sup>2</sup> Prüfungsfrei ins Vollzeitmodell wird aufgenommen, wer innerhalb der letzten zwei Kalenderjahre vor Eintritt in den Berufsmaturitätsunterricht das eidgenössische Fähigkeitszeugnis (EFZ) mit einer Gesamtnote von mindestens 5.0 erlangt hat. Diese Regelung gilt sinngemäss auch für berufsbegleitende Teilzeitmodelle des Berufsmaturitätsunterrichts für Personen mit abgeschlossenem EFZ.
 
@@ -168,7 +168,9 @@ beschliesst:
 
 <sup>1</sup> Der Prüfungsstoff orientiert sich am Rahmenlehrplan für die Berufsmaturität (RLP-BM) des Bunds und an den Schullehrplänen.
 
-<sup>2</sup> Die Leitung der Berufsmaturitätsschule kann in den Sprachfächern Diplome gemäss den Vorgaben des Staatssekretariats für Bildung, Forschung und Innovation für die Berufsmaturitätsprüfung anrechnen.
+<sup>2</sup> Die Schulkommission entscheidet zuhanden der Leitung der Berufsmaturitätsschule, welche Fremdsprachendiplomprüfungen zum Ersatz der Abschlussprüfung führen können. Die Leitung der Berufsmaturitätsschule definiert, wie das Ergebnis der Fremdsprachendiplomprüfung in die Prüfungsnote umgerechnet wird. \*
+
+<sup>3</sup> Wer in einem Fach die erforderlichen Kenntnisse und Fähigkeiten nachweist, kann durch die Rektorin oder den Rektor von den entsprechenden Abschlussprüfungen dispensiert werden. \*
 
 ###### Artikel 23 \* Zeitpunkt und Form
 
@@ -200,17 +202,19 @@ beschliesst:
 
 ###### Artikel 27 \* Bestehen der Berufsmaturitätsprüfung
 
-<sup>1</sup> Die Berufsmaturitätsprüfung ist bestanden, wenn die Voraussetzungen nach dem 5. Abschnitt der Berufsmaturitätsverordnung (SR 412.103.1) erfüllt sind.
+<sup>1</sup> Die Berufsmaturitätsprüfung ist bestanden, wenn die Voraussetzungen nach dem 6. Abschnitt der Berufsmaturitätsverordnung (SR 412.103.1) erfüllt sind. \*
 
 ###### Artikel 28 Wiederholung der Berufsmaturitätsprüfung
 
-<sup>1</sup> Das Verfahren zur Wiederholung der Berufsmaturitätsprüfung richtet sich nach Artikel 26 der Berufsmaturitätsverordnung (SR 412.103.1). \*
+<sup>1</sup> Das Verfahren zur Wiederholung der Berufsmaturitätsprüfung richtet sich nach Artikel 25 der Berufsmaturitätsverordnung (SR 412.103.1). \*
 
 <sup>2</sup> Die Wiederholung findet in der Regel frühestens nach einem Jahr statt. Über Ausnahmen entscheidet der Rektor oder die Rektorin.
 
+<sup>3</sup> Besteht Unklarheit, in welcher Form (mündlich oder schriftlich) eine Wiederholungsprüfung durchgeführt werden soll, entscheidet die Schulkommission zuhanden der Leitung der Berufsmaturitätsschule. \*
+
 ###### Artikel 29 \* Notenberechnung
 
-<sup>1</sup> Die Notengebung richtet sich nach der Verordnung über die Berufsbildung (SR 412.101) und nach Artikel 16 der Berufsmaturitätsverordnung (SR 412.103.1).
+<sup>1</sup> Die Notengebung richtet sich nach der Verordnung über die Berufsbildung (SR 412.101) und nach Artikel 23 der Berufsmaturitätsverordnung (SR 412.103.1). \*
 
 <sup>2</sup> Die Berufsmaturitätskonferenz, ergänzt durch die Rektorin oder den Rektor, bestimmt unter Leitung eines Mitglieds der Schulkommission die Berufsmaturitätsnoten im Einzelfall.
 
@@ -236,11 +240,11 @@ beschliesst:
 
 <sup>1</sup> Das Reglement der kantonalen Berufsbildungskommission Uri über die Berufsmaturität im Kanton Uri vom 9. März 1999 wird aufgehoben.
 
-###### Artikel 32a \* Übergangsbestimmung zur Änderung vom 30. Juni 2015
+###### Artikel 32a \* Übergangsbestimmung zur Änderung vom 4. November 2025 \*
 
-<sup>1</sup> Für Berufsmaturandinnen und Berufsmaturanden, die ihre Berufsmaturitätsausbildung vor dem 1. Januar 2015 begonnen haben, gilt das bisherige Recht.
+<sup>1</sup> Für Berufsmaturandinnen und Berufsmaturanden, die ihre Berufsmaturitätsausbildung vor dem 1. März 2026 begonnen haben, gilt das bisherige Recht. \*
 
-<sup>2</sup> Die Wiederholung der Berufsmaturitätsprüfung findet letztmals 2019 nach bisherigem Recht statt.
+<sup>2</sup> Berufsmaturitätsprüfungen nach bisherigem Recht finden letztmals 2033 statt. \*
 
 ###### Artikel 33 Inkrafttreten
 
@@ -275,6 +279,17 @@ AB 20.03.2009
 | 25.10.2016 | 01.12.2016 | Artikel 27 | totalrevidiert | AB 04.11.2016 |
 | 25.10.2016 | 01.12.2016 | Artikel 29 Abs. 3 | geändert | AB 04.11.2016 |
 | 24.01.2023 | 01.08.2023 | Artikel 14 | totalrevidiert | AB 03.02.2023 |
+| 04.11.2025 | 01.03.2026 | Artikel 13 Abs. 4 | geändert | AB 14.11.2025 |
+| 04.11.2025 | 01.03.2026 | Artikel 14 Abs. 1 | geändert | AB 14.11.2025 |
+| 04.11.2025 | 01.03.2026 | Artikel 22 Abs. 2 | geändert | AB 14.11.2025 |
+| 04.11.2025 | 01.03.2026 | Artikel 22 Abs. 3 | eingefügt | AB 14.11.2025 |
+| 04.11.2025 | 01.03.2026 | Artikel 27 Abs. 1 | geändert | AB 14.11.2025 |
+| 04.11.2025 | 01.03.2026 | Artikel 28 Abs. 1 | geändert | AB 14.11.2025 |
+| 04.11.2025 | 01.03.2026 | Artikel 28 Abs. 3 | eingefügt | AB 14.11.2025 |
+| 04.11.2025 | 01.03.2026 | Artikel 29 Abs. 1 | geändert | AB 14.11.2025 |
+| 04.11.2025 | 01.03.2026 | Artikel 32a | Titel geändert | AB 14.11.2025 |
+| 04.11.2025 | 01.03.2026 | Artikel 32a Abs. 1 | geändert | AB 14.11.2025 |
+| 04.11.2025 | 01.03.2026 | Artikel 32a Abs. 2 | geändert | AB 14.11.2025 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -287,19 +302,30 @@ AB 20.03.2009
 | Artikel 4 | 25.10.2016 | 01.12.2016 | totalrevidiert | AB 04.11.2016 |
 | Artikel 6 | 25.10.2016 | 01.12.2016 | totalrevidiert | AB 04.11.2016 |
 | Artikel 13 Abs. 2 | 25.10.2016 | 01.12.2016 | geändert | AB 04.11.2016 |
+| Artikel 13 Abs. 4 | 04.11.2025 | 01.03.2026 | geändert | AB 14.11.2025 |
 | Artikel 14 | 24.01.2023 | 01.08.2023 | totalrevidiert | AB 03.02.2023 |
+| Artikel 14 Abs. 1 | 04.11.2025 | 01.03.2026 | geändert | AB 14.11.2025 |
 | Artikel 16 | 25.10.2016 | 01.12.2016 | totalrevidiert | AB 04.11.2016 |
 | Artikel 17 | 25.10.2016 | 01.12.2016 | totalrevidiert | AB 04.11.2016 |
 | Artikel 18 Abs. 1 | 30.06.2015 | 01.08.2015 | geändert | AB 10.07.2015 |
 | Artikel 19 | 25.10.2016 | 01.12.2016 | totalrevidiert | AB 04.11.2016 |
 | Artikel 21 | 25.10.2016 | 01.12.2016 | totalrevidiert | AB 04.11.2016 |
 | Artikel 22 | 25.10.2016 | 01.12.2016 | totalrevidiert | AB 04.11.2016 |
+| Artikel 22 Abs. 2 | 04.11.2025 | 01.03.2026 | geändert | AB 14.11.2025 |
+| Artikel 22 Abs. 3 | 04.11.2025 | 01.03.2026 | eingefügt | AB 14.11.2025 |
 | Artikel 23 | 25.10.2016 | 01.12.2016 | totalrevidiert | AB 04.11.2016 |
 | Artikel 24 Abs. 1 | 25.10.2016 | 01.12.2016 | geändert | AB 04.11.2016 |
 | Artikel 25 | 25.10.2016 | 01.12.2016 | totalrevidiert | AB 04.11.2016 |
 | Artikel 26 Abs. 1 | 25.10.2016 | 01.12.2016 | geändert | AB 04.11.2016 |
 | Artikel 27 | 25.10.2016 | 01.12.2016 | totalrevidiert | AB 04.11.2016 |
+| Artikel 27 Abs. 1 | 04.11.2025 | 01.03.2026 | geändert | AB 14.11.2025 |
 | Artikel 28 Abs. 1 | 30.06.2015 | 01.08.2015 | geändert | AB 10.07.2015 |
+| Artikel 28 Abs. 1 | 04.11.2025 | 01.03.2026 | geändert | AB 14.11.2025 |
+| Artikel 28 Abs. 3 | 04.11.2025 | 01.03.2026 | eingefügt | AB 14.11.2025 |
 | Artikel 29 | 30.06.2015 | 01.08.2015 | totalrevidiert | AB 10.07.2015 |
+| Artikel 29 Abs. 1 | 04.11.2025 | 01.03.2026 | geändert | AB 14.11.2025 |
 | Artikel 29 Abs. 3 | 25.10.2016 | 01.12.2016 | geändert | AB 04.11.2016 |
 | Artikel 32a | 30.06.2015 | 01.08.2015 | eingefügt | AB 10.07.2015 |
+| Artikel 32a | 04.11.2025 | 01.03.2026 | Titel geändert | AB 14.11.2025 |
+| Artikel 32a Abs. 1 | 04.11.2025 | 01.03.2026 | geändert | AB 14.11.2025 |
+| Artikel 32a Abs. 2 | 04.11.2025 | 01.03.2026 | geändert | AB 14.11.2025 |
