@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "786.11"
 title: "Verordnung über den Natur- und Landschaftsschutz"
 lang: "de"
-version: "2017-06-01"
-source: "https://gdb.ow.ch/api/de/texts_of_law/786.11/versions/1698/show_as_json"
+version: "2026-03-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/786.11/versions/1986/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12790"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über den Natur- und Landschaftsschutz
 
 (Naturschutzverordnung, NSV)
 
-vom 30.03.1990 (Stand 01.06.2017)
+vom 30.03.1990 (Stand 01.03.2026)
 
 Der Kantonsrat des Kantons Obwalden erlässt,
 
@@ -90,21 +90,21 @@ als Verordnung:
 
 # 3. Schutzmassnahmen und -wirkungen
 
-###### Art. 9 \* Nutzungsplanung a. Grundsatz
+###### Art. 9 \* Schutzpläne a. Grundsatz \*
 
-<sup>1</sup> Landschaftsschutzgebiete, Naturschutzzonen und Naturschutzobjekte werden im öffentlich-rechtlichen Verfahren der Nutzungsplanung[^5] durch die zuständigen Behörden unter Schutz gestellt.
+<sup>1</sup> Landschaftsschutzgebiete, Naturschutzzonen und Naturschutzobjekte werden durch die zuständigen Behörden unter Schutz gestellt. \*
 
 ###### Art. 10 b. Vorsorgliche Massnahmen
 
-<sup>1</sup> Solange ein verbindlicher Gebiets- oder Objektschutz noch aussteht, kann die zuständige Behörde für gefährdete, genau abgegrenzte Areale eine Planungszone[^6] als vorsorgliche Massnahme verfügen. Innerhalb der Planungszone darf nichts unternommen werden, was dem Schutzziel widerspricht.
+<sup>1</sup> Fehlt ein verbindlicher Gebiets- oder Objektschutz oder muss ein solcher angepasst werden, kann die zuständige Behörde für gefährdete, genau abgegrenzte Areale eine Planungszone als vorsorgliche Massnahme verfügen. Innerhalb der Planungszone darf nichts unternommen werden, was dem voraussichtlichen Schutzziel widerspricht. \*
 
-<sup>2</sup> Das Verfahren für die Planungszone richtet sich nach dem Baugesetz. Einsprachen gegen die Planungszone kommt keine aufschiebende Wirkung zu.
+<sup>2</sup> Das Verfahren für die Planungszone richtet sich nach Art. 45 f. des Planungs- und Baugesetzes[^5]. \*
 
 ###### Art. 11 c. Wirkungen des Landschaftsschutzes
 
 <sup>1</sup> In Landschaftsschutzgebieten können Eingriffe, die eine nachhaltige Veränderung des Landschaftsbildes zur Folge haben, nur unter grösstmöglicher Schonung der Landschaft und mit entsprechenden Auflagen bewilligt werden. Dies betrifft insbesondere umfangreiche Ablagerungen aller Art sowie den Materialabbau.
 
-<sup>2</sup> Zulässige Bauten und Anlagen haben erhöhten Anforderungen in bezug auf Gestaltung, Materialwahl, Farbgebung und Einpassung ins Landschaftsbild zu genügen.
+<sup>2</sup> Zulässige Bauten und Anlagen haben erhöhten Anforderungen in Bezug auf Gestaltung, Materialwahl, Farbgebung und Einpassung ins Landschaftsbild zu genügen. Die Gestaltungsvorgaben dürfen die Bauten und Anlagen in ihren zulässigen Dimensionen nicht einschränken. \*
 
 <sup>3</sup> Das Landschaftsbild störende Umgebungsgestaltungen durch unpassende Terrainveränderungen und auffällige Pflanzungen exotischer Gehölze sind untersagt.
 
@@ -144,7 +144,7 @@ als Verordnung:
 
 ###### Art. 16 Funde von Naturgegenständen
 
-<sup>1</sup> Werden naturgeschichtliche Funde gemacht, so sind diese unverzüglich dem Bau- und Raumentwicklungsdepartement[^7] zu melden. Dieses entscheidet über Bergung und Aufbewahrung der Gegenstände.
+<sup>1</sup> Werden naturgeschichtliche Funde gemacht, so sind diese unverzüglich dem Bau- und Raumentwicklungsdepartement[^6] zu melden. Dieses entscheidet über Bergung und Aufbewahrung der Gegenstände.
 
 <sup>2</sup> Naturgeschichtlich bedeutsame Fundgegenstände fallen ins Eigentum des Kantons.
 
@@ -174,19 +174,19 @@ In jedem Falle sind die Schutzziele so weit möglich zu verwirklichen.
 
 <sup>1</sup> Der Schutzumfang im Einzelnen kann für Naturschutzzonen, Naturschutzobjekte und Elemente des ökologischen Ausgleichs durch öffentlich-rechtliche Vereinbarungen zwischen dem Amt für Wald und Landschaft und dem betroffenen Grundeigentümer geregelt werden. Bei Naturschutzzonen, Naturschutzobjekten und Elementen des ökologischen Ausgleichs von lokaler Bedeutung sind die Gemeinden vorgängig anzuhören. In dieser Vereinbarung sind die zu unterlassenden Tätigkeiten sowie Art und Umfang der erforderlichen Pflege festzulegen und die Abgeltung von Mehraufwand oder Ertragseinbussen durch Beiträge der öffentlichen Hand zu regeln. \*
 
-<sup>2</sup> Vereinbarungen werden auf Anmeldung der zuständigen Behörde im Grundbuch als öffentlich-rechtliche Eigentumsbeschränkung[^8] angemerkt.
+<sup>2</sup> Vereinbarungen werden auf Anmeldung der zuständigen Behörde im Grundbuch als öffentlich-rechtliche Eigentumsbeschränkung[^7] angemerkt.
 
-###### Art. 19 Schutzreglement bzw. -verfügung \*
+###### Art. 19 Schutzverfügung \*
 
-<sup>1</sup> Kommt eine erforderliche Vereinbarung nicht zustande, so kann die zuständige Behörde von sich aus den Schutzumfang durch ein öffentlich-rechtliches Schutzreglement bzw. durch eine öffentlich-rechtliche Schutzverfügung festlegen. \*
+<sup>1</sup> Kommt eine erforderliche Vereinbarung nicht zustande, so kann das Amt für Wald und Landschaft von sich aus den Schutzumfang durch eine Schutzverfügung festlegen. \*
 
-<sup>2</sup> Im Schutzreglement bzw. in der Schutzverfügung ist der Umfang einer allfälligen Beitragszahlung zu regeln. \*
+<sup>2</sup> In der Schutzverfügung ist der Umfang einer allfälligen Beitragszahlung zu regeln. \*
 
-<sup>3</sup> Die zuständige Behörde lässt die Schutzreglemente bzw. -verfügungen auf den belasteten Parzellen im Grundbuch als öffentlich-rechtliche Eigentumsbeschränkung anmerken. \*
+<sup>3</sup> Das Amt für Wald und Landschaft lässt die Schutzverfügungen auf den belasteten Grundstücken im Grundbuch als öffentlich-rechtliche Eigentumsbeschränkung anmerken. \*
 
 ###### Art. 20 \* Schutzmassnahmen im Waldareal
 
-<sup>1</sup> Die Schutzmassnahmen für Schutzgebiete und -objekte im Waldareal gemäss Waldgesetzgebung[^9] werden im Rahmen der Waldentwicklungspläne geregelt und mit Leistungsvereinbarungen, Verträgen oder Verfügungen sichergestellt. \*
+<sup>1</sup> Die Schutzmassnahmen für Schutzgebiete und -objekte im Waldareal gemäss Waldgesetzgebung[^8] werden im Rahmen der Waldentwicklungspläne geregelt und mit Leistungsvereinbarungen, Verträgen oder Verfügungen sichergestellt. \*
 
 ###### Art. 21 \* Beiträge a. Grundsatz
 
@@ -218,7 +218,7 @@ In jedem Falle sind die Schutzziele so weit möglich zu verwirklichen.
 
 <sup>2</sup> Der Anspruch auf Rückerstattung erlischt spätestens zehn Jahre nach der Handlung , welche die Rückerstattungspflicht begründet.
 
-<sup>3</sup> Die Rückerstattungspflicht ist als öffentlich-rechtliche Eigentumsbeschränkung[^10] auf Anmeldung der zuständigen Behörde im Grundbuch anzumerken.
+<sup>3</sup> Die Rückerstattungspflicht ist als öffentlich-rechtliche Eigentumsbeschränkung[^9] auf Anmeldung der zuständigen Behörde im Grundbuch anzumerken.
 
 ###### Art. 24 Beiträge an Obstbäume
 
@@ -230,13 +230,13 @@ In jedem Falle sind die Schutzziele so weit möglich zu verwirklichen.
 
 ###### Art. 25 Landschaftsschutz
 
-<sup>1</sup> Landschaftsschutzgebiete werden in kantonalen Schutzplänen nach Baugesetz bezeichnet. Das Verfahren richtet sich nach kantonalem Baugesetz.
+<sup>1</sup> Landschaftsschutzgebiete werden in kantonalen Schutzplänen bezeichnet. Das Verfahren richtet sich nach Art. 16 bis 20 des Planungs- und Baugesetzes[^10]. \*
 
 ###### Art. 26 Naturschutzzonen und Naturschutzobjekte
 
-<sup>1</sup> Naturschutzzonen und Naturschutzobjekte von regionaler und nationaler Bedeutung werden in kantonalen Schutzplänen nach Baugesetz bezeichnet. Das Verfahren richtet sich nach kantonalem Baugesetz.
+<sup>1</sup> Naturschutzzonen und Naturschutzobjekte von regionaler und nationaler Bedeutung werden in kantonalen Schutzplänen bezeichnet. Das Verfahren richtet sich nach Art. 16 bis 20 des Planungs- und Baugesetzes[^11]. \*
 
-<sup>2</sup> Naturschutzzonen und Naturschutzobjekte von lokaler Bedeutung werden von den Einwohnergemeinden im Rahmen ihrer Zonenpläne bezeichnet. \*
+<sup>2</sup> Naturschutzzonen und Naturschutzobjekte von lokaler Bedeutung werden von den Einwohnergemeinden im Rahmen ihrer Bau- und Zonenordnung bezeichnet. \*
 
 ###### Art. 27 Artenschutz
 
@@ -258,9 +258,7 @@ In jedem Falle sind die Schutzziele so weit möglich zu verwirklichen.
 
 <sup>2</sup> Soweit in dieser Verordnung keine andere kantonale Vollzugsbehörde bestimmt ist und sich die Zuständigkeit auch nicht aus anderen kantonalen Erlassen ergibt, vollzieht das Amt für Wald und Landschaft die Aufgaben des Natur- und Landschaftsschutzes. Es ist zuständig für die Information der Öffentlichkeit. \*
 
-<sup>3</sup> Für den Erlass der kantonalen Schutzpläne ist der Regierungsrat zuständig.
-
-<sup>4</sup> Kantonale Schutzpläne bedürfen der Genehmigung durch den Kantonsrat. \*
+<sup>3–4</sup> … \*
 
 ###### Art. 30 Kantonale Natur- und Landschaftsschutzkommission
 
@@ -274,9 +272,9 @@ In jedem Falle sind die Schutzziele so weit möglich zu verwirklichen.
 
 ###### Art. 32 \* Amt für Wald und Landschaft
 
-<sup>1</sup> Das Amt für Wald und Landschaft ist die Fachstelle im Sinne von Art. 25 des Gesetzes über den Natur- und Heimatschutz[^11].
+<sup>1</sup> Das Amt für Wald und Landschaft ist die Fachstelle im Sinne von Art. 25 des Gesetzes über den Natur- und Heimatschutz[^12].
 
-<sup>2</sup> Es behandelt die laufenden Geschäfte des Natur- und Landschaftsschutzes, erarbeitet Schutz- und Nutzungsplanungen, schliesst Bewirtschaftungsverträge ab und berät die Gemeinden bei ihren Aufgaben in diesem Bereich. \*
+<sup>2</sup> Es behandelt die laufenden Geschäfte des Natur- und Landschaftsschutzes, schliesst Bewirtschaftungsverträge ab und berät die Gemeinden bei ihren Aufgaben in diesem Bereich. \*
 
 <sup>3</sup> Bei wichtigen Fragen des Natur- und Landschaftsschutzes holt das Amt für Wald und Landschaft die Stellungnahme der kantonalen Natur- und Landschaftsschutzkommission ein. Weitere Fachleute können beigezogen werden.
 
@@ -334,25 +332,25 @@ In jedem Falle sind die Schutzziele so weit möglich zu verwirklichen.
 
 ###### Art. 41 Änderung bisherigen Rechts
 
-<sup>1</sup> ...[^12]
+<sup>1</sup> ...[^13]
 
 ###### Art. 42 Aufhebung bisherigen Rechts
 
 <sup>1</sup> Die dieser Verordnung widersprechenden Bestimmungen werden aufgehoben , namentlich:
 
-- a. ...[^13]
-- b. die Pflanzenschutzverordnung vom 12. Juli 1973[^14];
-- c. die Verordnung zum Schutz des Sarnersees und seiner Umgebung vom 9. Juli 1964[^15];
-- d. die Verordnung zum Schutz der Landschaft vom Ranft und Umgebung, Gemeinde Sachseln und Kerns, vom 3. September 1966[^16];
-- e. der Regierungsratsbeschluss über den Natur- und Heimatschutz an den Obwaldner Seen vom 6. November 1961[^17].
+- a. ...[^14]
+- b. die Pflanzenschutzverordnung vom 12. Juli 1973[^15];
+- c. die Verordnung zum Schutz des Sarnersees und seiner Umgebung vom 9. Juli 1964[^16];
+- d. die Verordnung zum Schutz der Landschaft vom Ranft und Umgebung, Gemeinde Sachseln und Kerns, vom 3. September 1966[^17];
+- e. der Regierungsratsbeschluss über den Natur- und Heimatschutz an den Obwaldner Seen vom 6. November 1961[^18].
 
 ###### Art. 43 Inkrafttreten
 
-<sup>1</sup> Der Regierungsrat bestimmt, wann diese Verordnung in Kraft tritt.[^18]
+<sup>1</sup> Der Regierungsrat bestimmt, wann diese Verordnung in Kraft tritt.[^19]
 
 <sup>2</sup> Diese Verordnung ist dem Bundesamt für Umwelt, Wald und Landschaft bekanntzugeben.
 
-<sup>3</sup> Art. 18 Abs. 2 und Art. 19 Abs. 3 sowie Art. 23 Abs. 3 dieser Verordnung bedürfen der Genehmigung des Bundesrates.[^19]
+<sup>3</sup> Art. 18 Abs. 2 und Art. 19 Abs. 3 sowie Art. 23 Abs. 3 dieser Verordnung bedürfen der Genehmigung des Bundesrates.[^20]
 
 **Weitere Informationen zum Erlass**
 
@@ -366,7 +364,8 @@ geändert durch:
 - den Nachtrag vom 25. Oktober 2007, in Kraft seit 15. Dezember 2007 (OGS 2007, 69),
 - das Gesetz über die Umsetzung der Neuverteilung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA) vom 29. Juni 2007, in Kraft seit 1. Januar 2008 (OGS 2007, 38),
 - Einführungsgesetz zum Bundesgesetz über den Wald (kantonales Waldgesetz) vom 10. März 2016 (OGS 2016, 16), Botschaft und Vorlage des Regierungsrats vom 3. November 2015, Kantonsratssitzungen vom 28. Januar und 10. März 2016 (22.15.06), in Kraft seit 1. Juni 2016 (OGS 2016, 22),
-- Nachtrag zum Gesetz betreffend die Einführung des Schweizerischen Zivilgesetzbuches vom 1. Dezember 2016 (OGS 2016, 79), Botschaft und Vorlage des Regierungsrats vom 16. August 2016 (22.16.02), Kantonsratssitzung vom 26. Oktober und 1. Dezember 2016, vom Eidgenössischen Justiz- und Polizeidepartement genehmigt am 16. Februar 2016, in Kraft seit 1. Juni 2017 (OGS 2017, 26)
+- Nachtrag zum Gesetz betreffend die Einführung des Schweizerischen Zivilgesetzbuches vom 1. Dezember 2016 (OGS 2016, 79), Botschaft und Vorlage des Regierungsrats vom 16. August 2016 (22.16.02), Kantonsratssitzung vom 26. Oktober und 1. Dezember 2016, vom Eidgenössischen Justiz- und Polizeidepartement genehmigt am 16. Februar 2016, in Kraft seit 1. Juni 2017 (OGS 2017, 26),
+- Planungs- und Baugesetz vom 4. Dezember 2025 (OGS 2026, 002), Botschaft und Vorlage des Regierungsrats vom 29. April 2025, Kantonsratsitzungen vom 23. Oktober und 4. Dezember 2025 (22.25.05), in Kraft seit 1. März 2026
 
 OGS 1991, 4
 
@@ -410,6 +409,21 @@ OGS 1991, 4
 | 25.10.2007 | 15.12.2007 | Art. 37 Abs. 1 | aufgehoben | OGs 2007, 69 |
 | 10.03.2016 | 01.06.2016 | Art. 20 Abs. 1 | geändert | OGS 2016, 16 |
 | 01.12.2016 | 01.06.2017 | Art. 19 Abs. 3 | geändert | OGS 2016, 79 |
+| 04.12.2025 | 01.03.2026 | Art. 9 | Titel geändert | 2026, 002 |
+| 04.12.2025 | 01.03.2026 | Art. 9 Abs. 1 | geändert | 2026, 002 |
+| 04.12.2025 | 01.03.2026 | Art. 10 Abs. 1 | geändert | 2026, 002 |
+| 04.12.2025 | 01.03.2026 | Art. 10 Abs. 2 | geändert | 2026, 002 |
+| 04.12.2025 | 01.03.2026 | Art. 11 Abs. 2 | geändert | 2026, 002 |
+| 04.12.2025 | 01.03.2026 | Art. 19 | Titel geändert | 2026, 002 |
+| 04.12.2025 | 01.03.2026 | Art. 19 Abs. 1 | geändert | 2026, 002 |
+| 04.12.2025 | 01.03.2026 | Art. 19 Abs. 2 | geändert | 2026, 002 |
+| 04.12.2025 | 01.03.2026 | Art. 19 Abs. 3 | geändert | 2026, 002 |
+| 04.12.2025 | 01.03.2026 | Art. 25 Abs. 1 | geändert | 2026, 002 |
+| 04.12.2025 | 01.03.2026 | Art. 26 Abs. 1 | geändert | 2026, 002 |
+| 04.12.2025 | 01.03.2026 | Art. 26 Abs. 2 | geändert | 2026, 002 |
+| 04.12.2025 | 01.03.2026 | Art. 29 Abs. 3 | aufgehoben | 2026, 002 |
+| 04.12.2025 | 01.03.2026 | Art. 29 Abs. 4 | aufgehoben | 2026, 002 |
+| 04.12.2025 | 01.03.2026 | Art. 32 Abs. 2 | geändert | 2026, 002 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -420,6 +434,11 @@ OGS 1991, 4
 | Art. 3 Abs. 3 | 25.10.2007 | 15.12.2007 | geändert | OGS 2007, 69 |
 | Art. 4 Abs. 1 | 25.10.2007 | 15.12.2007 | geändert | OGS 2007, 69 |
 | Art. 9 | 25.10.2007 | 15.12.2007 | totalrevidiert | OGS 2007, 69 |
+| Art. 9 | 04.12.2025 | 01.03.2026 | Titel geändert | 2026, 002 |
+| Art. 9 Abs. 1 | 04.12.2025 | 01.03.2026 | geändert | 2026, 002 |
+| Art. 10 Abs. 1 | 04.12.2025 | 01.03.2026 | geändert | 2026, 002 |
+| Art. 10 Abs. 2 | 04.12.2025 | 01.03.2026 | geändert | 2026, 002 |
+| Art. 11 Abs. 2 | 04.12.2025 | 01.03.2026 | geändert | 2026, 002 |
 | Art. 12 Abs. 1 | 25.10.2007 | 15.12.2007 | geändert | OGS 2007, 69 |
 | Art. 14 | 25.10.2007 | 15.12.2007 | Titel geändert | OGS 2007, 69 |
 | Art. 15 | 25.10.2007 | 15.12.2007 | Titel geändert | OGS 2007, 69 |
@@ -428,10 +447,14 @@ OGS 1991, 4
 | Art. 17a | 25.10.2007 | 15.12.2007 | eingefügt | OGS 2007, 69 |
 | Art. 18 Abs. 1 | 25.10.2007 | 15.12.2007 | geändert | OGS 2007, 69 |
 | Art. 19 | 07.07.1994 | 01.09.1994 | Titel geändert | OGS 1995, 23 |
+| Art. 19 | 04.12.2025 | 01.03.2026 | Titel geändert | 2026, 002 |
 | Art. 19 Abs. 1 | 07.07.1994 | 01.09.1994 | geändert | OGS 1995, 23 |
+| Art. 19 Abs. 1 | 04.12.2025 | 01.03.2026 | geändert | 2026, 002 |
 | Art. 19 Abs. 2 | 07.07.1994 | 01.09.1994 | geändert | OGS 1995, 23 |
+| Art. 19 Abs. 2 | 04.12.2025 | 01.03.2026 | geändert | 2026, 002 |
 | Art. 19 Abs. 3 | 07.07.1994 | 01.09.1994 | geändert | OGs 1995, 23 |
 | Art. 19 Abs. 3 | 01.12.2016 | 01.06.2017 | geändert | OGS 2016, 79 |
+| Art. 19 Abs. 3 | 04.12.2025 | 01.03.2026 | geändert | 2026, 002 |
 | Art. 20 | 25.10.2007 | 15.12.2007 | totalrevidiert | OGS 2007, 69 |
 | Art. 20 Abs. 1 | 10.03.2016 | 01.06.2016 | geändert | OGS 2016, 16 |
 | Art. 21 | 29.06.2007 | 01.01.2008 | totalrevidiert | OGS 2007, 38 |
@@ -439,14 +462,20 @@ OGS 1991, 4
 | Art. 21 Abs. 5 | 25.10.2007 | 15.12.2007 | eingefügt | OGS 2007, 69 |
 | Art. 22 | 25.10.2007 | 15.12.2007 | totalrevidiert | OGs 2007, 69 |
 | Art. 23 Abs. 1 | 07.07.1994 | 01.09.1994 | geändert | OGS 1995, 23 |
+| Art. 25 Abs. 1 | 04.12.2025 | 01.03.2026 | geändert | 2026, 002 |
+| Art. 26 Abs. 1 | 04.12.2025 | 01.03.2026 | geändert | 2026, 002 |
 | Art. 26 Abs. 2 | 25.10.2007 | 15.12.2007 | geändert | OGS 2007, 69 |
+| Art. 26 Abs. 2 | 04.12.2025 | 01.03.2026 | geändert | 2026, 002 |
 | Art. 28 Abs. 2 | 25.10.2007 | 15.12.2007 | geändert | OGS 2007, 69 |
 | Art. 28 Abs. 3 | 25.10.2007 | 15.12.2007 | geändert | OGS 2007, 69 |
 | Art. 28 Abs. 4 | 25.10.2007 | 15.12.2007 | geändert | OGs 2007, 69 |
 | Art. 29 Abs. 2 | 25.10.2007 | 15.12.2007 | geändert | OGS 2007, 69 |
+| Art. 29 Abs. 3 | 04.12.2025 | 01.03.2026 | aufgehoben | 2026, 002 |
 | Art. 29 Abs. 4 | 07.07.1994 | 01.09.1994 | eingefügt | OGS 1995, 23 |
+| Art. 29 Abs. 4 | 04.12.2025 | 01.03.2026 | aufgehoben | 2026, 002 |
 | Art. 32 | 25.10.2007 | 15.12.2007 | totalrevidiert | OGS 2007, 69 |
 | Art. 32 Abs. 2 | 07.07.1994 | 01.09.1994 | geändert | OGS 1995, 23 |
+| Art. 32 Abs. 2 | 04.12.2025 | 01.03.2026 | geändert | 2026, 002 |
 | Art. 34 | 25.10.2007 | 15.12.2007 | totalrevidiert | OGS 2007, 69 |
 | Art. 35 | 25.10.2007 | 15.12.2007 | totalrevidiert | OGs 2007, 69 |
 | Art. 37 Abs. 1 | 25.10.2007 | 15.12.2007 | aufgehoben | OGs 2007, 69 |
@@ -456,18 +485,19 @@ OGS 1991, 4
 [^2]: GDB 101.0
 [^3]: GDB 210.1
 [^4]: Neuer Ausdruck gemäss OGS 2007, 13; diese Änderung ist im ganzen Erlass berücksichtigt
-[^5]: Art. 9 und 11 BauG (GDB 710.1)
-[^6]: Art. 25 BauG
-[^7]: Neuer Ausdruck gemäss OGS 2007, 13; diese Änderung ist im ganzen Erlass berücksichtigt
-[^8]: Art. 702 ZGB, SR 210
-[^9]: SR 921.0
-[^10]: Art. 702 ZGB, SR 210
-[^11]: SR 451
-[^12]: Die Änderungen bisherigen Rechts sind in den entsprechenden Erlassen nachgeführt und können unter OGS 1991, 4 konsultiert werden
-[^13]: Die Verordnung über Natur- und Heimatschutz und die Erhaltung von Altertümern und Kunstdenkmälern vom 8. November 1932 (OGS 1932, 100, und 1962, 85) wurde durch die Verordnung über den Natur- und Landschaftsschutz (Naturschutzverordnung) vom 30. März 1990 und die Verordnung über den Schutz von Bau- und Kulturdenkmälern (Denkmalschutzverordnung) vom 30. März 1990 (GDB 451.21) aufgehoben
-[^14]: OGS 1974, 73
-[^15]: OGS 1966, 52, OGS OGS 1966, 96
-[^16]: OGS 1966, 116
-[^17]: OGS 1962, 92
-[^18]: Vom Regierungsrat auf 1. Januar 1991 in Kraft gesetzt
-[^19]: Art. 962 Abs. 2 ZGB, SR 211; vom Bundesrat am 12. Juni 1990 genehmigt
+[^5]: GDB 710.1
+[^6]: Neuer Ausdruck gemäss OGS 2007, 13; diese Änderung ist im ganzen Erlass berücksichtigt
+[^7]: Art. 702 ZGB, SR 210
+[^8]: SR 921.0
+[^9]: Art. 702 ZGB, SR 210
+[^10]: GDB 710.1
+[^11]: GDB 710.1
+[^12]: SR 451
+[^13]: Die Änderungen bisherigen Rechts sind in den entsprechenden Erlassen nachgeführt und können unter OGS 1991, 4 konsultiert werden
+[^14]: Die Verordnung über Natur- und Heimatschutz und die Erhaltung von Altertümern und Kunstdenkmälern vom 8. November 1932 (OGS 1932, 100, und 1962, 85) wurde durch die Verordnung über den Natur- und Landschaftsschutz (Naturschutzverordnung) vom 30. März 1990 und die Verordnung über den Schutz von Bau- und Kulturdenkmälern (Denkmalschutzverordnung) vom 30. März 1990 (GDB 451.21) aufgehoben
+[^15]: OGS 1974, 73
+[^16]: OGS 1966, 52, OGS OGS 1966, 96
+[^17]: OGS 1966, 116
+[^18]: OGS 1962, 92
+[^19]: Vom Regierungsrat auf 1. Januar 1991 in Kraft gesetzt
+[^20]: Art. 962 Abs. 2 ZGB, SR 211; vom Bundesrat am 12. Juni 1990 genehmigt
