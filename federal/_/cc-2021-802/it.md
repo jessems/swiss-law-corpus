@@ -4,8 +4,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2021/802"
 title: "Ordinanza dell’UFAG del 30 novembre 2021 concernente la valutazione e la classificazione di animali delle specie bovina, suina, equina, ovina e caprina (OVC-UFAG)"
 short: "OVC-UFAG"
 lang: "it"
-version: "2025-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/802/20250101/it/xml/fedlex-data-admin-ch-eli-cc-2021-802-20250101-it-xml-3.xml"
+version: "2026-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/802/20260301/it/xml/fedlex-data-admin-ch-eli-cc-2021-802-20260301-it-xml.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza dell’UFAG<br>concernente la valutazione e la classificazione di anim
 
 (OVC-UFAG)
 
-del 30 novembre 2021 (Stato 1° gennaio 2025)
+del 30 novembre 2021 (Stato 1° marzo 2026)
 
 L’Ufficio federale dell’agricoltura (UFAG),
 
@@ -110,11 +110,11 @@ Gli animali da macello e da ingrasso vengono classificati nelle seguenti categor
 |---|---|
 | Vitelli fino a 240 giorni | KV |
 | Bestiame giovane fino a 300 giorni se utilizzato per l’ingrasso di proseguimento; la classificazione in questa categoria può essere effettuata solo sui mercati pubblici sorvegliati | JB |
-| Tori (torelli) 241–540 giorni | MT |
-| Tori (torelli) a partire da 540 giorni e buoi a partire da 730 giorni | MA |
-| Buoi 241–730 giorni | OB |
-| Manze 241–900 giorni, che non hanno partorito | RG |
-| Vacche e manze a partire da 900 giorni nonché manze che hanno partorito fino a 900 giorni | VK |
+| Tori (torelli) 241–600 giorni | MT |
+| Tori (torelli) a partire da 600 giorni | MA |
+| Buoi a partire da 240 giorni | OB |
+| Manze 241–900 giorni | RG |
+| Vacche a partire da 240 giorni e manze a partire da 900 giorni | VK |
 
 ### 2.2 Determinazione della classe commerciale
 
