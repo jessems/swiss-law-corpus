@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "910.215"
 title: "Allgemeine Landwirtschaftsverordnung"
 lang: "de"
-version: "2024-07-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/910.215/versions/3515/show_as_json"
+version: "2026-03-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/910.215/versions/3928/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1593"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Allgemeine Landwirtschaftsverordnung
 
 (ALaV)
 
-Vom 23.05.2012 (Stand 01.07.2024)
+Vom 23.05.2012 (Stand 01.03.2026)
 
 Der Regierungsrat des Kantons Aargau,
 
@@ -59,6 +59,17 @@ beschliesst:
 
 <sup>2</sup> Die ALK prüft die Voraussetzungen für die Gewährung von Darlehen und ist für den Vollzug der §§ 5–12 zuständig.
 
+<sup>3</sup> Der ALK wird für die Verwaltung von landwirtschaftlichen Darlehen ein Startkapital zur Verfügung gestellt. Dieses Startkapital wird als Rotationsfonds laufend für die wiederkehrenden Darlehensvergaben eingesetzt. \*
+
+<sup>4</sup> Der Rotationsfonds befindet sich im Fremdkapital der ALK und wird in der Staatsrechnung als Eventualguthaben ausgewiesen. \*
+
+<sup>5</sup> Die ALK ist berechtigt neue Mittel zu beantragen, sofern \*
+
+- a) im Zeitpunkt der Beantragung die nicht vergebenen Mittel insgesamt Fr. 1 Mio. nicht übersteigen und
+- b) die in § 33 Abs. 4 LwG AG festgesetzte Limite des gesamten Darlehensbestands nicht überschritten wird.
+
+<sup>6</sup> Bei Verkleinerung oder Aufhebung der Investitionshilfen oder bei Aufhebung der ALK sind die zur Verfügung gestellten Mittel innert angemessener Frist an den Kanton zurückzuerstatten. \*
+
 ###### § 5 Gewährung von Darlehen
 
 <sup>1</sup> Darlehen können ausgerichtet werden für
@@ -90,7 +101,7 @@ beschliesst:
 
 ###### § 6a \* Form
 
-<sup>1</sup> Darlehen werden durch Vertrag gewährt.
+<sup>1</sup> Darlehen werden durch Verfügung gewährt. \*
 
 ###### § 7 Höhe der Darlehen
 
@@ -118,7 +129,7 @@ beschliesst:
 
 ###### § 11 Sicherung der Darlehen
 
-<sup>1</sup> Die Darlehen sind durch Grundpfand oder in Ausnahmefällen anderweitig sicherzustellen. Bei Darlehen bis zu Fr. 20'000.– kann die Sicherstellung auch durch die Abtretung einer Forderung erfolgen.
+<sup>1</sup> Die Darlehen sind durch Grundpfand oder bei Gewährleistung genügender Sicherheit anderweitig sicherzustellen. \*
 
 ###### § 12 Widerruf von Darlehen \*
 
@@ -140,31 +151,32 @@ beschliesst:
 
 <sup>2</sup> Die Gemeinden beteiligen sich im Auftrag des kantonalen Pflanzenschutzdienstes gegen eine angemessene Entschädigung am Vollzug der Massnahmen auf ihrem Gebiet namentlich durch die Bereitstellung personeller, technischer, infrastruktureller und logistischer Ressourcen.
 
+<sup>3</sup> Die Gemeinden können nach Absprache mit dem Kanton auf ihrem Gebiet eigene Massnahmen ergreifen. \*
+
+###### § 14a \* Entschädigung an die Gemeinden
+
+<sup>1</sup> Beteiligen sich die Gemeinden am Vollzug von Massnahmen gemäss den Art. 13 Abs. 1 Bst. d, g, h und i, 16 Abs. 3, 17 Abs. 3, 18, 19 Abs. 1 sowie 22 Bst. c der Verordnung über den Schutz von ​Pflanzen vor besonders gefährlichen Schadorganismen (Pflanzengesundheitsverordnung, PGesV) vom 31. Oktober 2018[^4], werden die Gemeinden mit dem in Art. 21 der Verordnung des WBF und des UVEK zur Pflanzengesundheitsverordnung (PGesV-WBF-UVEK) vom 14. November 2019[^5] festgelegten Tagesansatz entschädigt.
+
+<sup>2</sup> Für den Vollzug von Massnahmen im Zusammenhang mit allen übrigen Schadorganismen gelten als angemessene Entschädigung:
+
+- a) für Kontrollen und Bekämpfung Fr. 38.– pro Stunde,
+- b) für die Verwendung von Motorfahrzeugen eine Kilometerentschädigung gemäss § 6 Abs. 1 der Verordnung über Spesen, Sitzungsgelder und übrige Entschädigungen (Spesenverordnung, SpesenV) vom 31. Januar 2001[^6],
+- c) für die Maschinenkosten die Richtwerte gemäss Kostenkatalog von Agroscope.
+
 ###### § 15 Aufgaben
 
 <sup>1</sup> Dem Pflanzenschutzdienst obliegen folgende Aufgaben:
 
-- a) Anordnung von Massnahmen wie namentlich die Vernichtung von Befallsherden zur wirksamen Bekämpfung, Verhinderung und Verbreitung von Schadorganismen gemäss § 16,
-- b) Anordnung der Beschlagnahme gemäss Art. 42 der Verordnung über Pflanzenschutz (Pflanzenschutzverordnung, PSV) vom 27. Oktober 2010[^4],
-- c) Überwachung des Gesundheitszustands der landwirtschaftlichen Kulturen, der Massnahmen zur Bekämpfung von Schadorganismen sowie der dafür erforderlichen Schutzvorkehrungen,
+- a) \* ​Ergreifen der Massnahmen ​sowie Vollzug der Aufgaben gemäss Art. 104 PGesV,
+- b) \* ​Umsetzung und Kontrolle der ​Massnahmen sowie Überwachung der Freilassung von Organismen gemäss Art. ​8 Abs. 1 und 2 der Verordnung über ​koordinierte Massnahmen zur Bekämpfung von Schadorganismen der Kulturpflanzen vom ​29. Oktober 2025[^7],
+- c) \* Überwachung des Gesundheitszustands der landwirtschaftlichen Kulturen, Ergreifen der Massnahmen zur Bekämpfung von Schadorganismen sowie der dafür erforderlichen Schutzvorkehrungen,
 - d) Förderung von Anbaumethoden, die der Lebensmittelhygiene sowie der Erhaltung der Bodenfruchtbarkeit dienen und die Umwelt schonen, sofern sie wirtschaftlich vertretbar sind,
-- e) Weiterbildung und Beratung im Pflanzenschutzdienst,
+- e) \* Weiterbildung und Beratung im Pflanzenschutz,
 - f) Erteilung von Bewilligungen für den Einsatz von Pflanzenschutzmitteln,
-- g) \* Aufbau und Betrieb einer öffentlich zugänglichen Dokumentations- und Informationsstelle.
+- g) \* Aufbau und Betrieb einer öffentlich zugänglichen Dokumentations- und Informationsstelle,
+- h) \* Umsetzung der Feuerbrandstrategie.
 
-###### § 16 Kantonale Massnahmen \*
-
-<sup>1</sup> Im Umgang mit besonders gefährlichen Schadorganismen gilt:
-
-- a) \* der Anbau und das Anpflanzen von Chaenomeles Lindl. (Feuerbusch, Scheinquitte, Japanische Quitte), Eriobotrya Lindl. (Wollmispel), Mespilus L. (Mispel) und Pyracantha Roem. (Feuerdorn) ist auf dem ganzen Kantonsgebiet verboten,
-- b) \* der Anbau und das Anpflanzen aller Arten von Weissdorn (Crataegus spp.) ist ausserhalb der Feuerbrand-Befallszone in Schutzobjekten gemäss Art. 2 lit. l PSV verboten. Der Pflanzenschutzdienst entscheidet auf Gesuch hin über die Ausscheidung der Schutzobjekte,
-- c) \* das Vorkommen von Erdmandelgras (Cyperus escultentus) ist dem Pflanzenschutzdienst durch die Bewirtschafterinnen und Bewirtschafter landwirtschaftlicher Grundstücke umgehend zu melden. Die Meldepflicht gilt auf dem ganzen Kantonsgebiet bis 31. Dezember 2021.
-
-<sup>1<sup>bis</sup></sup> Auf Gesuch hin entscheidet der Pflanzenschutzdienst über die Ausscheidung von Schutzobjekten gemäss Art. 2 lit. l PSV in Verbindung mit Art. 46 Abs. 1 PSV in der Feuerbrand-Befallszone. \*
-
-<sup>2</sup> Der Pflanzenschutzdienst kann Sofortmassnahmen zur Bekämpfung von lokal auftretenden Schadorganismen ergreifen.
-
-<sup>3</sup> Die Gemeinden können nach Absprache mit dem Kanton auf ihrem Gebiet eigene Massnahmen ergreifen.
+###### § 16 \* … \*
 
 ###### § 17 Abfindung
 
@@ -189,7 +201,7 @@ beschliesst:
 
 <sup>1</sup> Das DFR ist zuständig für
 
-- a) die Bewilligung von Vereinbarungen mit einer kürzeren Pachtdauer gemäss Art. 7 Abs. 2 des Bundesgesetzes über die landwirtschaftliche Pacht (LPG) vom 4. Oktober 1985[^5],
+- a) die Bewilligung von Vereinbarungen mit einer kürzeren Pachtdauer gemäss Art. 7 Abs. 2 des Bundesgesetzes über die landwirtschaftliche Pacht (LPG) vom 4. Oktober 1985[^8],
 - b) die Bewilligung von Vereinbarungen mit einer Fortsetzung der Pacht auf kürzere Zeit gemäss Art. 8 Abs. 2 LPG,
 - c) die Bewilligung der parzellenweisen Verpachtung landwirtschaftlicher Gewerbe gemäss Art. 30 LPG,
 - d) die Bewilligung des Pachtzinses für Gewerbe gemäss Art. 42 LPG,
@@ -208,8 +220,9 @@ beschliesst:
 
 - a) Kontrolle der vorschriftsgemässen Verwendung von Pflanzenschutzmitteln,
 - b) Kontrolle der Einhaltung der Verwendungsverbote von Düngern,
-- c) \* Koordination der Kontrollen gemäss Art. 3 der Verordnung über die Koordination der Kontrollen auf Landwirtschaftsbetrieben (VKKL) vom 23. Oktober 2013[^6] und Art. 2 Abs. 4 der Verordnung über den nationalen Kontrollplan für die Lebensmittelkette und die Gebrauchsgegenstände (NKPV) vom 16. Dezember 2016[^7],
-- d) Erhebung landwirtschaftlicher Daten.
+- c) \* Koordination der Kontrollen gemäss Art. 3 der Verordnung über die Koordination der Kontrollen auf Landwirtschaftsbetrieben (VKKL) vom 23. Oktober 2013[^9] und Art. 2 Abs. 4 der Verordnung über den nationalen Kontrollplan für die Lebensmittelkette und die Gebrauchsgegenstände (NKPV) vom 16. Dezember 2016[^10],
+- d) \* Erhebung landwirtschaftlicher Daten,
+- e) \* Koordination der Massnahmen im Bereich der invasiven Organismen in Zusammenarbeit mit dem Departement Bau, Verkehr und Umwelt (BVU).
 
 ###### § 21 Zuständigkeiten des DGS
 
@@ -217,10 +230,10 @@ beschliesst:
 
 - a) die Marktüberwachung von Pflanzenschutzmitteln,
 - b) die Marktüberwachung von in Verkehr gebrachten Düngern,
-- c) die Weinhandelskontrolle bei nicht der Schweizerischen Weinhandelskontrolle unterstellten Betrieben,
+- c) \* …
 - d) die Kontrolle der Einhaltung der Bestimmungen über die Primärproduktion,
 - e) den Vollzug der Bestimmungen über die Hygiene der Milchproduktion,
-- f) den Vollzug im Bereich der invasiven Organismen im Kanton in Zusammenarbeit mit dem DFR und dem Departement Bau, Verkehr und Umwelt (BVU).
+- f) \* …
 
 # 6. … \*
 
@@ -321,6 +334,25 @@ Grünenfelder
 | 13.03.2024 | 01.07.2024 | § 24 | aufgehoben | 2024/04-03 |
 | 13.03.2024 | 01.07.2024 | § 24a | aufgehoben | 2024/04-03 |
 | 13.03.2024 | 01.07.2024 | § 24b | aufgehoben | 2024/04-03 |
+| 21.01.2026 | 01.03.2026 | § 4 Abs. 3 | eingefügt | 2026/01-04 |
+| 21.01.2026 | 01.03.2026 | § 4 Abs. 4 | eingefügt | 2026/01-04 |
+| 21.01.2026 | 01.03.2026 | § 4 Abs. 5 | eingefügt | 2026/01-04 |
+| 21.01.2026 | 01.03.2026 | § 4 Abs. 6 | eingefügt | 2026/01-04 |
+| 21.01.2026 | 01.03.2026 | § 6a Abs. 1 | geändert | 2026/01-04 |
+| 21.01.2026 | 01.03.2026 | § 11 Abs. 1 | geändert | 2026/01-04 |
+| 21.01.2026 | 01.03.2026 | § 14 Abs. 3 | eingefügt | 2026/01-04 |
+| 21.01.2026 | 01.03.2026 | § 14a | eingefügt | 2026/01-04 |
+| 21.01.2026 | 01.03.2026 | § 15 Abs. 1, lit. a) | geändert | 2026/01-04 |
+| 21.01.2026 | 01.03.2026 | § 15 Abs. 1, lit. b) | geändert | 2026/01-04 |
+| 21.01.2026 | 01.03.2026 | § 15 Abs. 1, lit. c) | geändert | 2026/01-04 |
+| 21.01.2026 | 01.03.2026 | § 15 Abs. 1, lit. e) | geändert | 2026/01-04 |
+| 21.01.2026 | 01.03.2026 | § 15 Abs. 1, lit. g) | geändert | 2026/01-04 |
+| 21.01.2026 | 01.03.2026 | § 15 Abs. 1, lit. h) | eingefügt | 2026/01-04 |
+| 21.01.2026 | 01.03.2026 | § 16 | aufgehoben | 2026/01-04 |
+| 21.01.2026 | 01.03.2026 | § 20 Abs. 1, lit. d) | geändert | 2026/01-04 |
+| 21.01.2026 | 01.03.2026 | § 20 Abs. 1, lit. e) | eingefügt | 2026/01-04 |
+| 21.01.2026 | 01.03.2026 | § 21 Abs. 1, lit. c) | aufgehoben | 2026/01-04 |
+| 21.01.2026 | 01.03.2026 | § 21 Abs. 1, lit. f) | aufgehoben | 2026/01-04 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -331,6 +363,10 @@ Grünenfelder
 | Ingress | 13.03.2024 | 01.07.2024 | geändert | 2024/04-03 |
 | Titel 2. | 20.03.2019 | 01.05.2019 | geändert | 2019/2-06 |
 | § 4 Abs. 1 | 20.03.2019 | 01.05.2019 | geändert | 2019/2-06 |
+| § 4 Abs. 3 | 21.01.2026 | 01.03.2026 | eingefügt | 2026/01-04 |
+| § 4 Abs. 4 | 21.01.2026 | 01.03.2026 | eingefügt | 2026/01-04 |
+| § 4 Abs. 5 | 21.01.2026 | 01.03.2026 | eingefügt | 2026/01-04 |
+| § 4 Abs. 6 | 21.01.2026 | 01.03.2026 | eingefügt | 2026/01-04 |
 | § 5 Abs. 1, lit. h) | 20.03.2019 | 01.05.2019 | geändert | 2019/2-06 |
 | § 5 Abs. 1, lit. i) | 20.03.2019 | 01.05.2019 | geändert | 2019/2-06 |
 | § 5 Abs. 1, lit. j) | 20.03.2019 | 01.05.2019 | eingefügt | 2019/2-06 |
@@ -339,14 +375,25 @@ Grünenfelder
 | § 6 Abs. 1 | 20.03.2019 | 01.05.2019 | geändert | 2019/2-06 |
 | § 6 Abs. 4 | 20.03.2019 | 01.05.2019 | geändert | 2019/2-06 |
 | § 6a | 20.03.2019 | 01.05.2019 | eingefügt | 2019/2-06 |
+| § 6a Abs. 1 | 21.01.2026 | 01.03.2026 | geändert | 2026/01-04 |
 | § 7a | 20.03.2019 | 01.05.2019 | eingefügt | 2019/2-06 |
 | § 10 | 20.03.2019 | 01.05.2019 | aufgehoben | 2019/2-06 |
+| § 11 Abs. 1 | 21.01.2026 | 01.03.2026 | geändert | 2026/01-04 |
 | § 12 | 20.03.2019 | 01.05.2019 | Titel geändert | 2019/2-06 |
 | § 12 Abs. 1 | 20.03.2019 | 01.05.2019 | geändert | 2019/2-06 |
 | § 12 Abs. 2 | 20.03.2019 | 01.05.2019 | geändert | 2019/2-06 |
 | § 14 Abs. 1 | 20.03.2019 | 01.05.2019 | geändert | 2019/2-06 |
+| § 14 Abs. 3 | 21.01.2026 | 01.03.2026 | eingefügt | 2026/01-04 |
+| § 14a | 21.01.2026 | 01.03.2026 | eingefügt | 2026/01-04 |
+| § 15 Abs. 1, lit. a) | 21.01.2026 | 01.03.2026 | geändert | 2026/01-04 |
+| § 15 Abs. 1, lit. b) | 21.01.2026 | 01.03.2026 | geändert | 2026/01-04 |
+| § 15 Abs. 1, lit. c) | 21.01.2026 | 01.03.2026 | geändert | 2026/01-04 |
+| § 15 Abs. 1, lit. e) | 21.01.2026 | 01.03.2026 | geändert | 2026/01-04 |
 | § 15 Abs. 1, lit. g) | 20.03.2019 | 01.05.2019 | geändert | 2019/2-06 |
+| § 15 Abs. 1, lit. g) | 21.01.2026 | 01.03.2026 | geändert | 2026/01-04 |
+| § 15 Abs. 1, lit. h) | 21.01.2026 | 01.03.2026 | eingefügt | 2026/01-04 |
 | § 16 | 20.03.2019 | 01.05.2019 | Titel geändert | 2019/2-06 |
+| § 16 | 21.01.2026 | 01.03.2026 | aufgehoben | 2026/01-04 |
 | § 16 Abs. 1, lit. a) | 20.03.2019 | 01.05.2019 | geändert | 2019/2-06 |
 | § 16 Abs. 1, lit. b) | 20.03.2019 | 01.05.2019 | geändert | 2019/2-06 |
 | § 16 Abs. 1, lit. c) | 20.03.2019 | 01.05.2019 | eingefügt | 2019/2-06 |
@@ -358,6 +405,10 @@ Grünenfelder
 | § 18 Abs. 1, lit. f) | 20.03.2019 | 01.05.2019 | geändert | 2019/2-06 |
 | § 19 | 20.03.2019 | 01.05.2019 | Titel geändert | 2019/2-06 |
 | § 20 Abs. 1, lit. c) | 20.03.2019 | 01.05.2019 | geändert | 2019/2-06 |
+| § 20 Abs. 1, lit. d) | 21.01.2026 | 01.03.2026 | geändert | 2026/01-04 |
+| § 20 Abs. 1, lit. e) | 21.01.2026 | 01.03.2026 | eingefügt | 2026/01-04 |
+| § 21 Abs. 1, lit. c) | 21.01.2026 | 01.03.2026 | aufgehoben | 2026/01-04 |
+| § 21 Abs. 1, lit. f) | 21.01.2026 | 01.03.2026 | aufgehoben | 2026/01-04 |
 | Titel 6. | 13.03.2024 | 01.07.2024 | aufgehoben | 2024/04-03 |
 | § 22 | 20.03.2019 | 01.05.2019 | Titel geändert | 2019/2-06 |
 | § 22 | 13.03.2024 | 01.07.2024 | aufgehoben | 2024/04-03 |
@@ -386,6 +437,9 @@ Grünenfelder
 [^2]: SR 910.1
 [^3]: SR 211.412.11
 [^4]: SR 916.20
-[^5]: SR 221.213.2
-[^6]: SR 910.15
-[^7]: SR 817.032
+[^5]: SR 916.201
+[^6]: SAR 165.171
+[^7]: SR 916.23
+[^8]: SR 221.213.2
+[^9]: SR 910.15
+[^10]: SR 817.032
