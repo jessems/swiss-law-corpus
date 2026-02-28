@@ -3,130 +3,71 @@ jurisdiction: "BE"
 number: "439.34"
 title: "Grossratsbeschluss betreffend den Abschluss der Vereinbarung zwischen dem Kanton Bern und der Interkantonalen Hochschule für Heilpädagogik Zürich (HfH)"
 lang: "de"
-version: "2023-04-01"
-source: "https://www.lexfind.ch/tolv/242510/de"
+version: "2026-03-01"
+source: "https://www.lexfind.ch/tolv/259278/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20814"
-format: "pdf"
+format: "pdf-tagged"
 ---
 
-1
+Grossratsbeschluss betreffend den Abschluss der Vereinbarung zwischen dem Kanton Bern und der Interkantonalen Hochschule für Heilpädagogik Zürich (HfH)
 
-439.34
-
-Grossratsbeschluss
-betreffend den Abschluss der Vereinbarung zwischen dem Kanton Bern
-und der Interkantonalen Hochschule für Heilpädagogik Zürich (HfH)
-vom 21.04.2004 (Stand 01.04.2023)
+vom 10.06.2025 (Stand 01.03.2026)
 
 Der Grosse Rat des Kantons Bern,
-gestützt auf Artikel 74 Absatz 2 der Verfassung vom 6. Juni 1993 des Kantons
-Bern (KV)1), Artikel 2 Absatz 2 und Artikel 80 Absatz 1 des Gesetzes vom 9.
-Mai 1995 über die Lehrerinnen- und Lehrerbildung (LLBG)2),
+
+gestützt auf Artikel 74 Absatz 2 Buchstabe b der Kantonsverfassung (KV)[^1],
+
 auf Antrag des Regierungsrates,
+
 beschliesst:
-Art. 1
-1
-Die unter der BSG-Nummer 439.34-1 veröffentlichte Vereinbarung vom 22.
-September 2003/ 3. November 2003 zwischen dem Kanton Bern und der Interkantonalen Hochschule für Heilpädagogik Zürich (HfH) wird genehmigt.
-2
 
-Die Änderung vom 15. Februar 2023 / 4. März 2023 der Vereinbarung wird
-genehmigt. *
-Art. 2
-1
-Der Regierungsrat wird ermächtigt, Änderungen der Vereinbarung zuzustimmen, soweit es sich um Anpassungen der Kosten, des Verfahrens, der Anzahl
-und Verteilung der Studienplätze oder der Dauer der Studiengänge handelt. *
-Art. 2a *
-1
-Der Regierungsrat wird ermächtigt, die Vereinbarung gemäss deren Artikel 8
-zu kündigen.
-Art. 3
-1
-Die Vereinbarung ist in die Gesetzessammlung aufzunehmen.
+###### Art. 1 Abschluss
 
-1)
+<sup>1</sup> Der Kanton Bern ist Unterzeichnerkanton der unter der BSG-Nummer 439.34-1 veröffentlichten Vereinbarung vom 22. September 2003/3. November 2003 zwischen dem Kanton Bern und der Interkantonalen Hochschule für Heilpädagogik Zürich (HfH).
 
-BSG 101.1
-Aufgehoben durch G vom 8. 9. 2004 über die deutschsprachige Pädagogische Hochschule;
-BSG 436.91
-* Änderungstabellen am Schluss des Erlasses
-04-47
-2)
+<sup>2</sup> Er genehmigt die unter der BAG-Nummer 25-113 wiedergegebenen Änderungen vom 12. Dezember 2024/29. Januar 2025 der Vereinbarung zwischen dem Kanton Bern und der Interkantonalen Hochschule für Heilpädagogik Zürich (HfH).
 
-439.34
-Bern, 21. April 2004
+###### Art. 2 Änderungen der Vereinbarung
 
-2
-Im Namen des Grossen Rates
-Der Vizepräsident: Dätwyler
-Der Vizestaatsschreiber: Krähenbühl
+<sup>1</sup> Der Regierungsrat wird ermächtigt, Änderungen der Vereinbarung zuzustimmen, soweit es sich um Anpassungen des Studienangebots, der Kosten, des Verfahrens, der Anzahl und Verteilung der Studienplätze oder der Dauer der Studiengänge handelt.
 
-3
+<sup>2</sup> Bei Anpassungen des Studienangebots sind jeweils die Kosten, die Ausbildungsalternativen und der Bedarf der Schulen nach den entsprechenden Fachkräften zu berücksichtigen.
 
-439.34
+###### Art. 3 Kosten
+
+<sup>1</sup> Der Regierungsrat bewilligt die Ausgaben für die Kosten, die sich aus der Vereinbarung ergeben, abschliessend.
+
+###### Art. 4 Kündigung
+
+<sup>1</sup> Der Regierungsrat wird ermächtigt, die Vereinbarung gemäss deren Artikel 8 zu kündigen.
+
+###### Art. 5 Aufhebung von bisherigem Recht
+
+<sup>1</sup> Der Grossratsbeschluss vom 21. April 2004 betreffend den Abschluss der Vereinbarung zwischen dem Kanton Bern und der Interkantonalen Hochschule für Heilpädagogik Zürich (HfH)[^2] wird aufgehoben.
+
+###### Art. 6 Inkrafttreten
+
+<sup>1</sup> Dieser Beschluss tritt am 1. März 2026 in Kraft.
+
+###### Art. 7 Fakultative Volksabstimmung
+
+<sup>1</sup> Dieser Beschluss unterliegt der fakultativen Volksabstimmung.
+
+Bern, 10. Juni 2025 Im Namen des Grossen Rates Die Präsidentin: Siegenthaler Der Generalsekretär: Trees
+
+Auszug aus dem Protokoll des Regierungsrates vom 12. November 2025 Der Regierungsrat stellt fest, dass vom Referendumsrecht zum Grossratsbeschluss betreffend den Abschluss der Vereinbarung zwischen dem Kanton Bern und der Interkantonalen Hochschule für Heilpädagogik Zürich (HfH) innerhalb der festgesetzten Frist kein Gebrauch gemacht worden ist. Der Grossratsbeschluss ist in die Bernische Amtliche Gesetzessammlung aufzunehmen. Für getreuen Protokollauszug Der Staatsschreiber: Auer
 
 Änderungstabelle - nach Beschluss
-Beschluss
-21.04.2004
-12.06.2007
-20.03.2014
-15.02.2023
 
-Inkrafttreten
-01.09.2004
-01.08.2007
-01.01.2015
-01.04.2023
-
-Element
-Erlass
-Art. 2a
-Art. 2 Abs. 1
-Art. 1 Abs. 2
-
-Änderung
-Erstfassung
-eingefügt
-geändert
-eingefügt
-
-BAG-Fundstelle
-04-47
-07-72
-14-72
-23-013
-
-439.34
-
-4
+| Beschluss | Inkrafttreten | Element | Änderung | BAG-Fundstelle |
+|---|---|---|---|---|
+| 10.06.2025 | 01.03.2026 | Erlass | Erstfassung | 25-112 |
 
 Änderungstabelle - nach Artikel
-Element
-Erlass
-Art. 1 Abs. 2
-Art. 2 Abs. 1
-Art. 2a
 
-Beschluss
-21.04.2004
-15.02.2023
-20.03.2014
-12.06.2007
+| Element | Beschluss | Inkrafttreten | Änderung | BAG-Fundstelle |
+|---|---|---|---|---|
+| Erlass | 10.06.2025 | 01.03.2026 | Erstfassung | 25-112 |
 
-Inkrafttreten
-01.09.2004
-01.04.2023
-01.01.2015
-01.08.2007
-
-Änderung
-Erstfassung
-eingefügt
-geändert
-eingefügt
-
-BAG-Fundstelle
-04-47
-23-013
-14-72
-07-72
+[^1]: BSG 101.1
+[^2]: BSG 439.34
