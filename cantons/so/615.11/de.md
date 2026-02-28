@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "615.11"
 title: "Gebührentarif"
 lang: "de"
-version: "2026-01-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/615.11/versions/5605/show_as_json"
+version: "2026-03-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/615.11/versions/5606/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15444"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gebührentarif
 
 (GT)
 
-Vom 08.03.2016 (Stand 01.01.2026)
+Vom 08.03.2016 (Stand 01.03.2026)
 
 Der Kantonsrat von Solothurn
 
@@ -718,7 +718,11 @@ beschliesst:
 
 ###### § 76 Bauen ausserhalb der Bauzone
 
-<sup>1</sup> Die Gebühren für die Bewilligung zum Bauen ausserhalb der Bauzone betragen 50-700 Franken.
+<sup>1</sup> Die Gebühren für die Bewilligung zum Bauen ausserhalb der Bauzone betragen 100-5'000 Franken.\*
+
+###### § 76<sup>bis</sup>\* Departement als Baubehörde
+
+<sup>1</sup> Die Gebühren für Entscheide des Departementes als Baubehörde betragen 100-7'000 Franken.
 
 ###### § 77 Nutzungspläne und Baulandumlegungen
 
@@ -1052,7 +1056,8 @@ beschliesst:
 
 - a) Kontrolle und Erlass einer Verfügung
 - b) Emissions- und Immissionsmessungen
-- c) Ausbildung und Beratung der Feuerungskontrolleure und Feuerungskontrolleurinnen, pro Kontrolle
+- c)\* Ausbildung und Beratung der Feuerungskontrolleure und Feuerungskontrolleurinnen, pro Kontrolle
+- d)\* aufwändige Beratungen für Inhaber und Inhaberinnen einer Anlage sowie beauftragte Dritte gemäss LRV
 
 <sup>5</sup> Für Tätigkeiten nach der eidgenössischen Lärmschutz-Verordnung (LSV) vom 15. Dezember 1986[^44] und der eidgenössischen Verordnung über den Schutz des Publikums von Veranstaltungen vor gesundheitsgefährdenden Schalleinwirkungen und Laserstrahlen (Schall- und Laserverordnung, SLV) vom 28. Februar 2007[^45] sind folgende Gebühren geschuldet:
 
@@ -1823,9 +1828,20 @@ GS 2016, 8
 | 03.09.2025 | 01.01.2026 | § 85 Abs. 1 | geändert | GS 2025, 35 |
 | 03.09.2025 | 01.01.2026 | § 87 | aufgehoben | GS 2025, 35 |
 | 03.09.2025 | 01.01.2026 | § 115 Abs. 1, b) | geändert | GS 2025, 35 |
+| 11.11.2025 | 01.03.2026 | § 76 Abs. 1 | geändert | GS 2025, 49 |
+| 11.11.2025 | 01.03.2026 | § 76<sup>bis</sup> | eingefügt | GS 2025, 49 |
 | 11.11.2025 | 01.01.2026 | § 89 Abs. 1, d) | geändert | GS 2025, 50 |
 | 11.11.2025 | 01.01.2026 | § 89 Abs. 1, e) | geändert | GS 2025, 50 |
 | 11.11.2025 | 01.01.2026 | § 89 Abs. 1, f) | eingefügt | GS 2025, 50 |
+| 11.11.2025 | 01.03.2026 | § 105 Abs. 1, c), 2. | geändert | GS 2025, 49 |
+| 11.11.2025 | 01.03.2026 | § 105 Abs. 1, d), 2. | geändert | GS 2025, 49 |
+| 11.11.2025 | 01.03.2026 | § 105 Abs. 1, f), 2. | geändert | GS 2025, 49 |
+| 11.11.2025 | 01.03.2026 | § 105 Abs. 1, g), 2. | geändert | GS 2025, 49 |
+| 11.11.2025 | 01.03.2026 | § 105 Abs. 1, k), 1. | geändert | GS 2025, 49 |
+| 11.11.2025 | 01.03.2026 | § 105 Abs. 1, o), 2. | geändert | GS 2025, 49 |
+| 11.11.2025 | 01.03.2026 | § 105 Abs. 1, o), 3. | geändert | GS 2025, 49 |
+| 11.11.2025 | 01.03.2026 | § 106 Abs. 4, c) | geändert | GS 2025, 49 |
+| 11.11.2025 | 01.03.2026 | § 106 Abs. 4, d) | eingefügt | GS 2025, 49 |
 
 # \* Änderungstabelle - Nach Artikel
 
@@ -1927,6 +1943,8 @@ GS 2016, 8
 | § 72 Abs. 1 | 07.11.2023 | 01.04.2024 | geändert | GS 2023, 49 |
 | § 72 Abs. 2 | 07.11.2023 | 01.04.2024 | eingefügt | GS 2023, 49 |
 | § 73<sup>bis</sup> | 06.05.2020 | 01.03.2021 | eingefügt | GS 2020, 22 |
+| § 76 Abs. 1 | 11.11.2025 | 01.03.2026 | geändert | GS 2025, 49 |
+| § 76<sup>bis</sup> | 11.11.2025 | 01.03.2026 | eingefügt | GS 2025, 49 |
 | § 84 Abs. 1 | 03.09.2025 | 01.01.2026 | geändert | GS 2025, 35 |
 | § 85 Abs. 1 | 03.09.2025 | 01.01.2026 | geändert | GS 2025, 35 |
 | § 86<sup>bis</sup> | 19.12.2018 | 01.09.2019 | eingefügt | GS 2018, 35 |
@@ -1945,6 +1963,15 @@ GS 2016, 8
 | Titel 2.2.16.<sup>bis</sup> | 20.12.2017 | 01.01.2018 | eingefügt | GS 2017, 63 |
 | § 99<sup>bis</sup> | 20.12.2017 | 01.01.2018 | eingefügt | GS 2017, 63 |
 | § 99<sup>ter</sup> | 20.12.2017 | 01.01.2018 | eingefügt | GS 2017, 63 |
+| § 105 Abs. 1, c), 2. | 11.11.2025 | 01.03.2026 | geändert | GS 2025, 49 |
+| § 105 Abs. 1, d), 2. | 11.11.2025 | 01.03.2026 | geändert | GS 2025, 49 |
+| § 105 Abs. 1, f), 2. | 11.11.2025 | 01.03.2026 | geändert | GS 2025, 49 |
+| § 105 Abs. 1, g), 2. | 11.11.2025 | 01.03.2026 | geändert | GS 2025, 49 |
+| § 105 Abs. 1, k), 1. | 11.11.2025 | 01.03.2026 | geändert | GS 2025, 49 |
+| § 105 Abs. 1, o), 2. | 11.11.2025 | 01.03.2026 | geändert | GS 2025, 49 |
+| § 105 Abs. 1, o), 3. | 11.11.2025 | 01.03.2026 | geändert | GS 2025, 49 |
+| § 106 Abs. 4, c) | 11.11.2025 | 01.03.2026 | geändert | GS 2025, 49 |
+| § 106 Abs. 4, d) | 11.11.2025 | 01.03.2026 | eingefügt | GS 2025, 49 |
 | § 115 Abs. 1, b) | 03.09.2025 | 01.01.2026 | geändert | GS 2025, 35 |
 | § 115 Abs. 1, c) | 13.11.2024 | 01.01.2026 | aufgehoben | GS 2024, 44 |
 | § 118<sup>bis</sup> | 17.05.2017 | 01.10.2017 | eingefügt | GS 2017, 27 |
