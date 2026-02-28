@@ -4,8 +4,8 @@ sr: "0.814.288.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/1988/1652_1652_1652"
 title: "Protocole de 1978 relatif à la Convention internationale de 1973 pour la prévention de la pollution par les navires, du 17 février 1978 (avec annexes)"
 lang: "fr"
-version: "2026-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1652_1652_1652/20260101/fr/xml/fedlex-data-admin-ch-eli-cc-1988-1652_1652_1652-20260101-fr-xml-2.xml"
+version: "2026-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1652_1652_1652/20260301/fr/xml/fedlex-data-admin-ch-eli-cc-1988-1652_1652_1652-20260301-fr-xml.xml"
 format: "akn"
 ---
 
@@ -25,7 +25,7 @@ Instrument d’adhésion déposé par la Suisse le 15 décembre 1987
 
 Entré en vigueur pour la Suisse le 15 mars 1988
 
-(État le 1<sup>er</sup> janvier 2026)
+(État le 1<sup>er</sup> mars 2026)
 
 Les Parties au présent Protocole,
 
@@ -651,11 +651,11 @@ Champ d’application le 20 novembre 2024
 | * Réserves et déclarations.** Objections.Les réserves, déclarations et objections ne sont pas publiées au RO. Ces informations ainsi que celles relatives à l’acceptation par les États parties des annexes facultatives I–VI peuvent être consultées en anglais à l’adresse du site Internet de l’Organisation maritime internationale (OMI): www.imo.org/fr > Qui nous sommes > Conventions > État des conventions > Status Book ou obtenues à la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne. |  |  |  |  |
 
 [^1]: Art. 3 let. a de l’AF du 9 mars 1987 (RO 1988 1240).
-[^2]: Cette annexe et ses amendements ne sont pas publiés au RO (RO 1989 636; 1993 2522; 2024 618; 2025 286). Le texte des amendements peut être consulté en anglais à l’adresse du site Internet de l’Organisation maritime internationale (OMI): www.imo.org/en/KnowledgeCentre/IndexofIMOResolutions/Pages/Default.aspx . Le texte français ainsi qu’une version consolidée en anglais peut être consulté auprès de l’Office suisse de la navigation maritime, Elisabethenstrasse 33, 4010 Bâle.
+[^2]: Cette annexe et ses amendements ne sont pas publiés au RO (RO 1989 636; 1993 2522; 2024 618; 2025 286, 847). Le texte des amendements peut être consulté en anglais à l’adresse du site Internet de l’Organisation maritime internationale (OMI): www.imo.org/en/KnowledgeCentre/IndexofIMOResolutions/Pages/Default.aspx . Le texte français ainsi qu’une version consolidée en anglais peut être consulté auprès de l’Office suisse de la navigation maritime, Elisabethenstrasse 33, 4010 Bâle.
 [^3]: Depuis le 22 mai 1982, l’Organisation porte le nom d’Organisation Maritime Internationale.
 [^4]: RS 0.120
 [^5]: RS 0.814.288.1
-[^6]: Ces annexes et leurs amendements ne sont pas publiés au RO (RO 1989 866; 1990 1366; 1991 2077; 1992 937; 1996 943; 2003 3229; 2013 5525; 2024 618). Le texte des amendements peut être consulté en anglais à l’adresse du site Internet de l’Organisation maritime internationale (OMI): https://www.imo.org/en/KnowledgeCentre/IndexofIMOResolutions/Pages/Default.aspx . Le texte français ainsi qu’une version consolidée en anglais peut être consulté auprès de l’Office suisse de la navigation maritime, Elisabethenstrasse 33, 4010 Bâle.
+[^6]: Ces annexes et leurs amendements ne sont pas publiés au RO (RO 1989 866; 1990 1366; 1991 2077; 1992 937; 1996 943; 2003 3229; 2013 5525; 2024 618; 2025 286, 847). Le texte de ces amendements n’est pas publié au RO. Il peut être consulté en anglais à l’adresse du site Internet de l’Organisation maritime internationale (OMI): www.imo.org/en/KnowledgeCentre/IndexofIMOResolutions/Pages/Default.aspx . Le texte français ainsi qu’une version consolidée en anglais peut être consulté auprès de l’Office suisse de la navigation maritime, Elisabethenstrasse 33, 4010 Bâle.
 [^7]: RS 0.814.287
 [^8]: Depuis le 22 mai 1982, l’Organisation porte le nom d’Organisation Maritime Internationale.
 [^9]: RS 0.120
