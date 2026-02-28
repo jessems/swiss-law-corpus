@@ -4,8 +4,8 @@ sr: "0.972.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/1971/860_861_861"
 title: "Accord du 4 décembre 1965 portant création de la Banque asiatique de développement"
 lang: "fr"
-version: "2022-05-13"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1971/860_861_861/20220513/fr/xml/fedlex-data-admin-ch-eli-cc-1971-860_861_861-20220513-fr-xml-12.xml"
+version: "2026-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1971/860_861_861/20260301/fr/xml/fedlex-data-admin-ch-eli-cc-1971-860_861_861-20260301-fr-xml-4.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Accord<br>portant création de la Banque asiatique de développement
 
 Conclu à Manille le 4 décembre 1965<br>Approuvé par l’Assemblée fédérale le 5 décembre 1967[^1]<br>Instrument d’acceptation déposé par la Suisse le 29 décembre 1967<br>Entré en vigueur pour la Suisse le 31 décembre 1967
 
-(État le 13 mai 2022)
+(État le 1<sup>er</sup> mars 2026)
 
 Les Parties contractantes,
 
@@ -88,7 +88,9 @@ Pour atteindre son but, la Banque exerce les fonctions suivantes:
 
 <sup>1.</sup> Le montant que chaque partie au présent Accord qui devient membre conformément à l’art. 64 souscrit initialement au capital‑actions de la Banque à libérer entièrement est payé en cinq (5) versements, représentant chacun vingt (20) % dudit montant. Le premier versement est effectué par chaque pays membre dans les trente (30) jours suivant l’entrée en vigueur du présent Accord, ou dès ou avant la date du dépôt, en son nom, de son instrument de ratification ou d’acceptation conformément au par. 1 de l’art. 64, selon celle des deux dates qui est postérieure à l’autre. Le deuxième versement vient à échéance un (1) an après l’entrée en vigueur du présent Accord. Les trois (3) derniers versements viennent à échéance, successivement, un (1) an après le jour de l’échéance du versement précédent.
 
-<sup>2.</sup> Sur chaque versement effectué en règlement des souscriptions initiales au capital‑actions autorisé initial,
+<sup>2.</sup>
+
+Sur chaque versement effectué en règlement des souscriptions initiales au capital‑actions autorisé initial:
 
 - a) cinquante (50) % sont payés en or ou en monnaie convertible;
 - b) cinquante (50) % dans la monnaie du pays membre.
@@ -144,9 +146,9 @@ Sous réserve des conditions énoncées au présent Accord, la Banque peut procu
 - iii) En investissant les fonds visés aux al. i et ii ci‑dessus dans le capital social d’une institution ou d’une entreprise, étant entendu qu’un tel investissement n’est effectué que lorsque le Conseil des gouverneurs, à la majorité du nombre total des gouverneurs, représentant la majorité du nombre total des voix attribuées aux pays membres, décide que la Banque est en mesure d’entreprendre de telles opérations; ou
 - iv) En garantissant au titre de premier ou de second avaliseur, en totalité ou en partie, des prêts consentis par d’autres à des fins de développement économique et auxquels elle participe.
 
-###### Art. 12 Limites des opérations ordinaires
+###### Art. 12[^2] Limites des opérations ordinaires
 
-<sup>1.</sup> L’encours total afférent aux opérations de prêt, de souscription d’actions et de garantie réalisées par la Banque au titre de ses opérations ordinaires n’excède à aucun moment le montant total du capital souscrit et non grevé de la Banque, des réserves et de l’actif compris dans ses ressources ordinaires en capital, à l’exclusion toutefois de la réserve spéciale prévue à l’art. 17 du présent Accord et des autres réserves non utilisables pour les opérations ordinaires.
+<sup>1.</sup> …
 
 <sup>2.</sup> Dans le cas de prêts accordés sur les fonds empruntés par la Banque, auxquels s’appliquent les dispositions du par. 5 de l’art. 6 du présent Accord concernant l’obligation d’appel, le montant total du principal restant à régler et payable à la Banque dans une monnaie donnée n’excède à aucun moment le montant total du principal restant à régler pour les fonds que la Banque a empruntés et qui sont remboursables dans la même monnaie.
 
@@ -224,7 +226,9 @@ En cas de défaut concernant un prêt consenti sur des fonds empruntés ou garan
 
 ###### Art. 19 Fonds spéciaux
 
-<sup>1.</sup> La Banque peut
+<sup>1.</sup>
+
+La Banque peut:
 
 - i) Réserver, à la suite d’une décision prise à la majorité des deux tiers du nombre total des gouverneurs, représentant au moins les trois quarts du nombre total des voix attribuées aux pays membres, un montant ne dépassant pas dix (10) % de la fraction du capital entièrement libéré et non grevé de la Banque versée par les membres en vertu de l’al. a du par. 2 de l’art. 6, et dix (10) % de la fraction de ce capital versée en vertu de l’al. b du par. 2 de l’art. 6, et affecter ce montant à un ou plusieurs fonds spéciaux.
 - ii) Accepter la gestion de fonds spéciaux destinés à servir ses fins dans le cadre de ses fonctions.
@@ -307,9 +311,29 @@ La Banque n’utilise pas l’or ou les monnaies qu’elle détient pour acheter
 
 ###### Art. 25 Maintien de la valeur des avoirs de la Banque en devises
 
-<sup>1.</sup> Lorsque a) pour le Fonds monétaire international, la valeur nominale de la monnaie d’un pays membre par rapport au dollar, tel qu’il est défini à l’art. 4 du présent Accord, est réduite, ou que b) de l’avis de la Banque, après consultation du Fonds monétaire international, le taux de change de la monnaie d’un pays membre a subi une dépréciation notable, ledit pays membre verse à la Banque, dans des délais raisonnables, le montant supplémentaire de sa monnaie nécessaire pour maintenir la valeur de tous les avoirs que la Banque détient dans cette monnaie, à l’exclusion a) des fonds qu’elle s’est procurés par voie d’emprunt et b) sauf dispositions contraires de l’accord portant création de ces fonds, des ressources de fonds spéciaux acceptés par la Banque en application du par. 1, ii, de l’art. 19.
+<sup>1.</sup>
 
-<sup>2.</sup> Lorsque a) pour le Fonds monétaire international, la valeur nominale de la monnaie d’un pays membre par rapport audit dollar est augmentée, ou que b) de l’avis de la Banque, après consultation du Fonds monétaire international, le taux de change de la monnaie d’un pays membre a connu une valorisation notable, la Banque reverse audit pays membre, dans des délais raisonnables, le montant de sa monnaie nécessaire pour ajuster la valeur de tous les avoirs que la Banque détient dans cette monnaie, à l’exclusion a) des fonds qu’elle s’est procurés par voie d’emprunt et b) sauf dispositions contraires de l’accord portant création de ces fonds, des ressources de fonds spéciaux acceptés par la Banque en application du par. 1, ii, de l’art. 19.
+Lorsque:
+
+- a) pour le Fonds monétaire international, la valeur nominale de la monnaie d’un pays membre par rapport au dollar, tel qu’il est défini à l’art. 4 du présent Accord, est réduite, ou que
+- b) de l’avis de la Banque, après consultation du Fonds monétaire international, le taux de change de la monnaie d’un pays membre a subi une dépréciation notable,
+
+ledit pays membre verse à la Banque, dans des délais raisonnables, le montant supplémentaire de sa monnaie nécessaire pour maintenir la valeur de tous les avoirs que la Banque détient dans cette monnaie, à l’exclusion:
+
+- a) des fonds qu’elle s’est procurés par voie d’emprunt, et
+- b) sauf dispositions contraires de l’accord portant création de ces fonds, des ressources de fonds spéciaux acceptés par la Banque en application du par. 1, ii, de l’art. 19.
+
+<sup>2.</sup>
+
+Lorsque:
+
+- a) pour le Fonds monétaire international, la valeur nominale de la monnaie d’un pays membre par rapport audit dollar est augmentée, ou que
+- b) de l’avis de la Banque, après consultation du Fonds monétaire international, le taux de change de la monnaie d’un pays membre a connu une valorisation notable,
+
+la Banque reverse audit pays membre, dans des délais raisonnables, le montant de sa monnaie nécessaire pour ajuster la valeur de tous les avoirs que la Banque détient dans cette monnaie, à l’exclusion:
+
+- a) des fonds qu’elle s’est procurés par voie d’emprunt, et
+- b) sauf dispositions contraires de l’accord portant création de ces fonds, des ressources de fonds spéciaux acceptés par la Banque en application du par. 1, ii, de l’art. 19.
 
 <sup>3.</sup> La Banque peut renoncer à appliquer les dispositions du présent article lorsque la valeur nominale des monnaies de tous les pays membres est modifiée dans une proportion uniforme.
 
@@ -764,7 +788,7 @@ Annexe B
 
 6. En cas d’accroissement du nombre des administrateurs qui doivent être élus par les gouverneurs représentant les pays membres n’appartenant pas à la région, le Conseil des gouverneurs ajustera en conséquence les pourcentages minimum et maximum indiqués aux par. 2, 3 et 4 du chapitre B de la présente annexe.
 
-(Suivent les signatures)<br>
+(Suivent les signatures)
 
 Champ d’application le 13 mai 2022
 
@@ -818,9 +842,7 @@ Champ d’application le 13 mai 2022
 | Tonga<sup>a</sup> | 29 mars | 1972 | 29 mars | 1972 |
 | Vanuatu<sup>a</sup> | 15 avril | 1982 | 15 avril | 1982 |
 | Vietnam | 22 septembre | 1966 | 22 septembre | 1966 |
-| * Réserves et déclarationsLes réserves et déclarations, à l’exception de celles de la Suisse, ne sont pas publiées au RO.<br>Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet des Nations Unies: https://treaties.un.org > Enregistrement et Publication > Recueil des Traités des Nations Unies, ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne. |  |  |  |  |
-| <sup>a</sup> Admission conformément à l’art. 3, al. 2. |  |  |  |  |
-| <sup>b</sup> Admission conformément à l’art. 3, al. 3. |  |  |  |  |
+| * Réserves et déclarationsLes réserves et déclarations, à l’exception de celles de la Suisse, ne sont pas publiées au RO.<br>Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet de l’Organisation des Nations Unies (ONU): http://treaties.un.org ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.<sup>a</sup> Admission conformément à l’art. 3, al. 2.<sup>b</sup> Admission conformément à l’art. 3, al. 3. |  |  |  |  |
 
 Réserves et déclarations
 
@@ -829,3 +851,4 @@ Suisse
 Conformément au par. 2 de l’art. 56 de l’Accord, la Suisse se réserve le droit de soumettre à l’impôt fédéral, cantonal et communal sur le revenu les traitements et émoluments payés par la Banque aux citoyens suisses résidant en Suisse.
 
 [^1]: RS 972.2
+[^2]: Nouvelle teneur selon la Résolution n° 437 adoptée par le Conseil des gouverneurs le 30 nov. 2025, en vigueur pour la Suisse depuis le 1er mars 2026 (RO 2026 121).
