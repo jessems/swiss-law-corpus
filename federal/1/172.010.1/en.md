@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/170"
 title: "Government and Administration Organisation Ordinance of 25 November 1998 (GAOO)"
 short: "GAOO"
 lang: "en"
-version: "2026-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/170/20260101/en/xml/fedlex-data-admin-ch-eli-cc-1999-170-20260101-en-xml-1.xml"
+version: "2026-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/170/20260301/en/xml/fedlex-data-admin-ch-eli-cc-1999-170-20260301-en-xml-2.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Government and<br>Administration Organisation Ordinance
 
 (GAOO)
 
-of 25 November 1998 (Status as of 1 January 2026)
+of 25 November 1998 (Last amended on 1 March 2026)
 
 The Swiss Federal Council,
 
@@ -235,9 +235,9 @@ An excess number of members is justified in particular if:
 The establishment order shall have the following in particular as content:
 
 - a. It justifies the need for the commission and describes its tasks in detail.
-- b.[^23] …
+- b.[^23] ...
 - c.[^24] It states the number of members and, if applicable, the reasons for exceeding the legal maximum number of members.
-- d.[^25] …
+- d.[^25] ...
 - e. It regulates how the commission is organised.
 - f. It regulates reporting procedures and the provision of information to the public.
 - g. It regulates the duty of confidentiality.
@@ -1028,7 +1028,7 @@ The Federal Administration consists of the following administrative units:
 |  | **2.** | **Administrative units of the**decentralised**Federal Administration:** |  |  |
 |  |  | **2.1** | **Organisationally independent administrative units without legal personality:** |  |
 |  |  |  | 2.1.1 | Eidgenössischer Datenschutz- und Öffentlichkeitsbeauftragter (EDÖB) Préposé fédéral à la protection des données et à la transparence (PFPDT) Incaricato federale della protezione dei dati e della trasparenza (IFPDT) Incumbensà federal per la protecziun da datas e per la transparenza (IFPDT) Federal Data Protection and Information Commissioner (FDPIC) |
-|  |  | **2.2** | **Legally dependent corporations, institutions and****<br>foundations:** |  |
+|  |  | **2.2** | **Legally dependent corporations, institutions and foundations:** |  |
 |  |  |  | None |  |
 |  |  | **2.3** | **Companies limited by shares in which the Confederation holds a majority stake:** |  |
 |  |  |  | None |  |
@@ -1065,7 +1065,7 @@ The Federal Administration consists of the following administrative units:
 |  |  |  |  |  | None |
 |  |  |  | **2.2** | **Legally dependent corporations, institutions and foundations:** |  |
 |  |  |  |  | 2.2.1 | Schweizerisches Nationalmuseum (SNM) Musée national suisse (MNS) Museo nazionale svizzero (MNS) Museum naziunal svizzer (MNS) Swiss National Museum (SNM) |
-|  |  |  |  | 2.2.2 | Pro Helvetia Pro Helvetia Pro Helvetia Pro Helvetia Pro Helvetia |
+|  |  |  |  | 2.2.2 | Schweizer Kulturstiftung (Pro Helvetia) Fondation suisse pour la culture (Pro Helvetia) Fondazione svizzera per la cultura (Pro Helvetia) Fundaziun culturala svizra (Pro Helvetia) Swiss Arts Council Pro Helvetia (Pro Helvetia) |
 |  |  |  |  | 2.2.3 | Schweizerisches Heilmittelinstitut (Swissmedic) Institut suisse des produits thérapeutiques (Swissmedic) Istituto svizzero per gli agenti terapeutici (Swissmedic) Institut svizzer per products terapeutics (Swissmedic) Swiss Agency for Therapeutic Products (Swissmedic) |
 |  |  |  |  | 2.2.4 | Ausgleichfonds AHV/IV/EO (Compenswiss) Fonds de compensation AVS/AI/APG (compenswiss) Fondi die compensazione AVS/AI/IPG (compenswiss) Fonds da cumpensaziun AVS/AI/UCG (compenswiss) Social Security Funds AHV/IV/EO (compenswiss) |
 |  |  |  | **2.3** | **Companies limited by shares in which the Confederation holds a majority stake:** |  |
@@ -1081,8 +1081,8 @@ The Federal Administration consists of the following administrative units:
 |  |  | **2.** | **Administrative units of the**decentralised**Federal Administration:** |  |  |
 |  |  |  | **2.1** | **Organisationally independent administrative units without legal personality:** |  |
 |  |  |  |  | 2.1.1 | *Repealed* |
-|  |  |  |  | 2.1.2 | Dienst Überwachung Post- und Fernmeldeverkehr (ÜPF) Service Surveillance de la correspondance par poste et télécommunication (SCPT) Servizio Sorveglianza della corrispondenza postale e del traffico delle telecomunicazioni (SCPT) Servetsch Surveglianza da la correspundenza postala e dal traffic da telecommunicaziun SCPT)<br>Post and Telecommunications Surveillance Service (PTSS) |
-|  |  |  |  | 2.1.3 | Kommission zur Verhütung von Folter (NKVF) Commission de prévention de la torture (CNPT) Commissione per la prevenzione della tortura (CNPT) Cumissiun per la prevenziun cunter la tortura (CNPT) National Commission for the Prevention of Torture (NCPT) |
+|  |  |  |  | 2.1.2 | Dienst Überwachung Post- und Fernmeldeverkehr (Dienst ÜPF) Service Surveillance de la correspondance par poste et télécommunication (Service SCPT) Servizio Sorveglianza della corrispondenza postale e <br>del traffico delle telecomunicazioni (Servizio SCPT) Servetsch Surveglianza da la correspundenza postala e dal traffic da telecommunicaziun (Servetsch SCPT) Post and Telecommunications Surveillance Service (PTSS) |
+|  |  |  |  | 2.1.3 | Nationale Kommission zur Verhütung von Folter (NKVF) Commission nationale de prévention de la torture (CNPT) Commissione nazionale per la prevenzione della tortura (CNPT) Cumissiun naziunala per la prevenziun cunter la tortura (CNPT) National Commission for the Prevention of Torture (NCPT) |
 |  |  |  | **2.2** | **Legally dependent corporations, institutions and foundations:** |  |
 |  |  |  |  | 2.2.1 | Schweizerisches Institut für Rechtsvergleichung (SIR) Institut suisse de droit comparé (ISDC) Istituto svizzero di diritto comparato (ISDC) Institut svizzer da dretg cumparativ (ISDC) Swiss Institute of Comparative Law (SICL) |
 |  |  |  |  | 2.2.2 | Eidgenössisches Institut für Geistiges Eigentum (IGE) Institut Fédéral de la Propriété Intellectuelle (IPI) Istituto Federale della Proprietà Intellettuale (IPI) Institut Federal da Proprietad Intellectuala (IPI) Swiss Federal Institute of Intellectual Property (IPI) |
@@ -1197,7 +1197,7 @@ Annex 2
 
 | Responsible <br>Department | Extra-Parliamentary Commission |
 |---|---|
-| FDHA | Federal Commission for Cost and Quality Monitoring in Compulsory Health Insurance Federal Commission for Monument Preservation Federal Commission for Radiological Protection Swiss Committee on Animal Experiments Federal Commission for Human Genetic Testing National Advisory Commission on Biomedical Ethics Expert Commission for Radiopharmaceuticals Commission for Medical Professions Commission for Psychology Professions Veterinary Examination Board Federal Quality Commission |
+| FDHA | Federal Commission for Cost and Quality Monitoring in Compulsory Health Insurance Federal Commission for Monument Preservation Federal Commission for Human Genetic Testing Federal Commission for Radiological Protection Swiss Committee on Animal Experiments Federal Quality Commission Expert Commission for Radiopharmaceuticals Commission for Historically Problematic Cultural Heritage Commission for Medical Professions National Advisory Commission on Biomedical Ethics Commission for Psychology Professions Veterinary Examination Board |
 | FDJP | Federal Commission for the Assessment of the Treatability of <br>Offenders subject to Lifelong Incarceration |
 | FDF | Federal Commission for Construction Products Commission for Federal Examinations in Precious Metal Testing |
 | EAER | Supervisory Commission for the Unemployment Insurance Fund Territorial Development Policy Board Swiss Science Council (SSC) |
