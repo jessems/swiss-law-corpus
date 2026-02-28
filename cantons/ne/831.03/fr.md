@@ -3,178 +3,111 @@ jurisdiction: "NE"
 number: "831.03"
 title: "Arrêté fixant les normes pour le calcul de l'aide matérielle versée aux requérant-e-s d'asile, aux personnes admises provisoirement et aux personnes bénéficiaires d’une protection provisoire"
 lang: "fr"
-version: "2025-05-27"
-source: "https://www.lexfind.ch/tolv/254424/fr"
+version: "2026-03-01"
+source: "https://rsn.ne.ch/DATA/program/books/rsne/htm/831.03.htm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10103"
-format: "pdf"
+format: "portal-html"
 ---
 
-831.03
-29
-janvier
-2007
+29 janvier 2007
 
-Arrêté
-fixant les normes pour le calcul de l'aide matérielle versée
-aux requérant-e-s d'asile, aux personnes admises
-provisoirement et aux personnes bénéficiaires d’une
-protection provisoire1)
+Arrêté<br>fixant les normes pour le calcul de l'aide matérielle versée aux requérant-e-s d'asile, aux personnes admises provisoirement et aux personnes bénéficiaires d’une protection provisoire[^1]
 
-Etat au
-27 mai 2025
+[^2]
+
+Etat au<br>1<sup>er</sup> mars 2026
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
-vu la loi sur l'action sociale (LASoc), du 25 juin 19962);
-vu l'arrêté d'application de la législation fédérale sur l'asile (ALAsi), du 15 février
-20123);
+
+vu la loi sur l'action sociale (LASoc), du 25 juin 1996[^3];
+
+vu l'arrêté d'application de la législation fédérale sur l'asile (ALAsi), du 15 février 2012[^4];
+
 sur la proposition du conseiller d'Etat, chef du Département de l'économie,
+
 arrête:
 
-But
+###### Article premier[^5] But
 
-Article premier4) Le présent arrêté fixe les normes de calcul de l’aide
-matérielle versée aux requérant-e-s d’asile (permis N), aux personnes admises
-provisoirement (permis F) et aux personnes bénéficiaires d’une protection
-provisoire (permis S).
+Le présent arrêté fixe les normes de calcul de l’aide matérielle versée aux requérant-e-s d’asile (permis N), aux personnes admises provisoirement (permis F) et aux personnes bénéficiaires d’une protection provisoire (permis S).
 
-Prestations versées dans les centres de premier accueil
-Entretien du
-1er accueil
+# Prestations versées dans les centres de premier accueil
 
-Art. 25) 1Les montants forfaitaires mensuels pour l'entretien des personnes
-hébergées en centre de premier accueil sont de:
-Fr.
-a) pour une personne majeure ou un mineur non accompagné dès
-15 ans ........................................................................................
-b) pour une personne de 1 an à 17 ans révolus ..............................
-c) pour une personne dès la naissance jusqu'à 12 mois révolus ....
+###### Art. 2[^6] Entretien du 1<sup>er</sup>accueil
 
-310.—
-186.—
-207.—
+<sup>1</sup> Les montants forfaitaires mensuels pour l'entretien des personnes hébergées en centre de premier accueil sont de:
 
-2
+|  | *Fr.* |
+|---|---|
+| *a)* pour une personne majeure ou un mineur non accompagné dès 15 ans ............................................................................................ | 340.— |
+| *b)* pour une personne de 1 an à 17 ans révolus ............................... | 216.— |
+| *c)* pour une personne dès la naissance jusqu'à 12 mois révolus ..... | 237.— |
 
-Un montant de 10 francs est alloué par participation aux nettoyages du centre
-et de 15 francs par participation aux nettoyages spécifiques.
+<sup>2</sup> Un montant de 10 francs est alloué par participation aux nettoyages du centre et de 15 francs par participation aux nettoyages spécifiques.
 
-Prestations versées aux personnes vivant en appartement
-Entretien du
-second accueil
+# Prestations versées aux personnes vivant en appartement
 
-Art. 36) 1Les montants forfaitaires mensuels pour l'entretien des personnes
-hébergées en second accueil en appartement sont de:
+###### Art. 3[^7] Entretien du second accueil
 
-1)
+<sup>1</sup> Les montants forfaitaires mensuels pour l'entretien des personnes hébergées en second accueil en appartement sont de:
 
-Teneur selon A du 15 février 2023 (FO 2023 N° 7) avec effet au 1er avril 2023
-FO 2007 No 9
-2) RSN 831.0
-3) RSN 132.09. Teneur selon A du 17 décembre 2014 (FO 2014 N° 51) avec effet au 1er janvier
-2015
-4) Teneur selon A du 15 février 2023 (FO 2023 N° 7) avec effet au 1er avril 2023
-5) Teneur selon A du 15 février 2023 (FO 2023 N° 7) avec effet au 1er avril 2023
-6) Teneur selon A du 17 décembre 2014 (FO 2014 N° 51) avec effet au 1er janvier 2015 et A du
-15 février 2023 (FO 2023 N° 7) avec effet au 1er avril 2023
+|  | *Fr.* |
+|---|---|
+| *a)* pour une personne majeure ou un mineur non accompagné dès 15 ans ............................................................................................ | 502.— |
+| *b)* pour une personne de 12 ans à 17 ans révolus ........................... | 315.— |
+| *c)* pour une personne placée, de 16 ans à 17 ans révolus .............. | 439.— |
+| *d)* pour une personne de 1 an à 11 ans révolus ............................... | 238.— |
+| *e)* pour une personne dès la naissance jusqu'à 12 mois révolus ..... | 343.— |
 
-1
+<sup>2</sup> A la naissance, une prime unique de 300 francs est versée à la mère de l'enfant, sur présentation de l'acte de naissance.
 
-831.03
-Fr.
-a) pour une personne majeure ou un mineur non accompagné dès
-15 ans ........................................................................................
-b) pour une personne de 12 ans à 17 ans révolus ..........................
-c) pour une personne placée, de 16 ans à 17 ans révolus ..............
+# Prestations versées aux personnes vivant en centre d'accueil ou en appartement
 
-502.—
-315.—
-439.—
+###### Art. 4 Hospitalisation
 
-d) pour une personne de 1 an à 11 ans révolus ..............................
+En cas d'hospitalisation, en lieu et place du montant forfaitaire mensuel pour l'entretien, les bénéficiaires reçoivent un montant forfaitaire par semaine de:
 
-238.—
+|  | *Fr.* |
+|---|---|
+| *a)* pour une personne majeure ou un mineur non accompagné dès 15 ans ............................................................................................ | 25.— |
+| *b)* pour une personne de 12 ans à 17 ans révolus ........................... | 10.— |
+| *c)* pour une personne dès la naissance jusqu'à 11 ans révolus ....... | 5.— |
 
-e) pour une personne dès la naissance jusqu'à 12 mois révolus ....
+###### Art. 5[^8] Franchise mensuelle
 
-343.—
+1Une franchise mensuelle de 400 francs sur les revenus provenant de l'activité lucrative est accordée aux personnes qui exercent un emploi correspondant à un taux mensuel supérieur à 50%.
 
-2
+2La franchise mensuelle est réduite de moitié en cas d'activité lucrative correspondant à un taux mensuel inférieur ou égal à 50%.
 
-A la naissance, une prime unique de 300 francs est versée à la mère de l'enfant,
-sur présentation de l'acte de naissance.
+3La franchise mensuelle se monte à 70 francs par enfant mineur si la personne qui en a la charge ou le ou les parents exercent une activité lucrative.
 
-Prestations versées aux personnes vivant en centre d'accueil ou en
-appartement
-Hospitalisation
+4Le montant mensuel maximum qui résulte du cumul de franchises est fixé à 850 francs par ménage. Le montant accordé ne peut pas excéder les revenus mensuels du ménage.
 
-Art. 4 En cas d'hospitalisation, en lieu et place du montant forfaitaire mensuel
-pour l'entretien, les bénéficiaires reçoivent un montant forfaitaire par semaine
-de:
-Fr.
-a) pour une personne majeure ou un mineur non accompagné dès
-15 ans ........................................................................................
-b) pour une personne de 12 ans à 17 ans révolus ..........................
-c) pour une personne dès la naissance jusqu'à 11 ans révolus ......
+# Directives d'exécution et dispositions finales
 
-Franchise
-mensuelle
+###### Art. 6 Directives
 
-25.—
-10.—
-5.—
+Le service des migrations émet pour le surplus les directives d'application nécessaires.
 
-Art. 57) 1Une franchise mensuelle de 400 francs sur les revenus provenant de
-l'activité lucrative est accordée aux personnes qui exercent un emploi
-correspondant à un taux mensuel supérieur à 50%.
-2La
+###### Art. 7 Abrogation
 
-franchise mensuelle est réduite de moitié en cas d'activité lucrative
-correspondant à un taux mensuel inférieur ou égal à 50%.
-3La franchise mensuelle se monte à 70 francs par enfant mineur si la personne
+L'arrêté fixant les normes pour le calcul de l'aide matérielle versée aux requérants d'asile et personnes admises provisoirement, du 13 janvier 2006, est abrogé[^9].
 
-qui en a la charge ou le ou les parents exercent une activité lucrative.
-4Le montant mensuel maximum qui résulte du cumul de franchises est fixé à 850
+###### Art. 8 Entrée en vigueur
 
-francs par ménage. Le montant accordé ne peut pas excéder les revenus
-mensuels du ménage.
+Le présent arrêté entre en vigueur le 1<sup>er</sup> février 2007.
 
-Directives d'exécution et dispositions finales
-Directives
+###### Art. 9[^10] Exécution et publication
 
-Art. 6 Le service des migrations émet pour le surplus les directives
-d'application nécessaires.
+Le Département de l’économie et de la cohésion sociale est chargé de l'application du présent arrêté qui sera publié dans la Feuille officielle et inséré au Recueil de la législation neuchâteloise.
 
-Abrogation
-
-Art. 7 L'arrêté fixant les normes pour le calcul de l'aide matérielle versée aux
-requérants d'asile et personnes admises provisoirement, du 13 janvier 2006, est
-abrogé8).
-
-Entrée en vigueur
-
-Art. 8 Le présent arrêté entre en vigueur le 1er février 2007.
-
-7)
-8)
-
-2
-
-Teneur selon A du 17 décembre 2014 (FO 2014 N° 51) avec effet au 1er janvier 2015
-FO 2006 N° 4
-
-Exécution et
-publication
-
-Art. 99) Le Département de l’économie et de la cohésion sociale est chargé de
-l'application du présent arrêté qui sera publié dans la Feuille officielle et inséré
-au Recueil de la législation neuchâteloise.
-
-9)
-
-La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
-attributions et l'organisation des départements et de la chancellerie d'État, du 26 juillet 2013
-(FO 2013 N° 31) et de l’A portant modification de l’A fixant les attributions et l'organisation des
-départements et de la chancellerie d'État, du 27 mai 2025 (FO 2025 N° 23), avec effet
-immédiat.
-
-3
+[^1]: Teneur selon A du 15 février 2023 (FO 2023 N° 7) avec effet au 1<sup>er</sup> avril 2023
+[^2]: FO 2007 No 9
+[^3]: RSN 831.0
+[^4]: RSN 132.09. Teneur selon A du 17 décembre 2014 (FO 2014 N° 51) avec effet au 1<sup>er</sup> janvier 2015
+[^5]: Teneur selon A du 15 février 2023 (FO 2023 N° 7) avec effet au 1<sup>er</sup> avril 2023
+[^6]: Teneur selon A du 15 février 2023 (FO 2023 N° 7) avec effet au 1<sup>er</sup> avril 2023 et A du 16 février 2026 (FO2026 N°8) avec effet au 1<sup>er</sup> mars 2026
+[^7]: Teneur selon A du 17 décembre 2014 (FO 2014 N° 51) avec effet au 1<sup>er</sup> janvier 2015 et A du 15 février 2023 (FO 2023 N° 7) avec effet au 1<sup>er</sup> avril 2023
+[^8]: Teneur selon A du 17 décembre 2014 (FO 2014 N° 51) avec effet au 1<sup>er</sup> janvier 2015
+[^9]: FO 2006 N° 4
+[^10]: La désignation du département a été adaptée en application de l'article 12 de l'A fixant les attributions et l'organisation des départements et de la chancellerie d'état, du 26 juillet 2013 (FO 2013 N° 31) et de l’A portant modification de l’A fixant les attributions et l'organisation des départements et de la chancellerie d'état, du 27 mai 2025 (FO 2025 N° 23), avec effet immédiat.
