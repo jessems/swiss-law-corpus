@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "413.250.9"
 title: "Aufnahmereglement für die Kantonale Maturitätsschule für Erwachsene"
 lang: "de"
-version: "2020-08-01"
-source: "https://zh.odat.ch/cc/413.250.9-110.html"
+version: "2026-03-01"
+source: "https://zh.odat.ch/cc/413.250.9-132.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21999"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -64,11 +64,9 @@ Kandidatinnen und Kandidaten mit fortgeschrittenen Kenntnissen können in das 3.
 <sup>1</sup> Inhaberinnen und Inhaber eines eidgenössisch anerkannten Berufsmaturitäts- oder Fachmaturitätszeugnisses können in den Vorbereitungskurs für die Ergänzungsprüfung aufgenommen werden, wenn
 
 - a. die Zeugnisse der Berufsmaturitäts- oder Fachmittelschule[^4] ein sehr gutes Leistungsbild vermitteln,
-- b. die Schulleitung der KME aufgrund der eingereichten Anmeldeakten und eines Aufnahmegespräches die Motivation und Eignung einer Kandidatin oder eines Kandidaten positiv beurteilt.
+- b. die Schulleitung der KME aufgrund der eingereichten Anmeldeakten und eines Aufnahmegespräches die Motivation und Eignung einer Kandidatin oder eines Kandidaten positiv beurteilt. 2 ... 8
 
-<sup>2</sup> Der Besuch des Vorbereitungskurses muss unmittelbar im Anschluss an die Berufs- oder Fachmaturität erfolgen. In begründeten Fällen ist ein Zwischenjahr möglich.
-
-###### § 6[^4] Besondere Aufnahme: HMS, IMS, FMS
+###### § 6[^4] .Besondere Aufnahme: HMS, IMS, FMS
 
 <sup>1</sup> Absolventinnen und Absolventen einer Handelsmittelschule (HMS), einer Informatikmittelschule (IMS) oder einer Fachmittelschule (FMS) an einer zürcherischen Kantonsschule oder einer nichtstaatlichen Mittelschule mit vom Kanton Zürich anerkanntem HMS-, IMS- oder FMS-Abschluss, genehmigtem Lehrplan und Standort im Kanton Zürich können im Rahmen der Vereinbarung zwischen den Schulträgern und der KME prüfungsfrei in das 3. Semester der Vollzeit- oder Teilzeitschule aufgenommen werden, wenn
 
@@ -109,3 +107,4 @@ Dieses Reglement tritt auf Beginn des Herbstsemesters 1998/ 1999[^7] in Kraft. E
 [^5]: Fassung gemäss RRB vom 21. Dezember 2016 (OS 72, 103; ABl 2017-01-13). In Kraft seit 1. Mai 2017.
 [^6]: LS 413.251.2.
 [^7]: Das vorliegende, neu vom Regierungsrat erlassene Reglement tritt am 1. März 2010 in Kraft. Es ersetzt das gleichnamige Reglement des Erziehungsrates vom 11. August 1998.
+[^8]: Aufgehoben durch RRB vom 3. Dezember 2025 (OS 81, 42; ABl 2025-12-19). In Kraft seit 1. März 2026.
