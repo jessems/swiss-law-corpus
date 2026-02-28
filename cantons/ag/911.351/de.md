@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "911.351"
 title: "Verordnung über die Aargauische Landwirtschaftliche Kreditkasse"
 lang: "de"
-version: "2019-05-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/911.351/versions/2709/show_as_json"
+version: "2026-03-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/911.351/versions/3929/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1586"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über die Aargauische Landwirtschaftliche Kreditkasse
 
 (ALK-Verordnung)
 
-Vom 23.05.2012 (Stand 01.05.2019)
+Vom 23.05.2012 (Stand 01.03.2026)
 
 Der Regierungsrat des Kantons Aargau,
 
@@ -33,14 +33,14 @@ beschliesst:
 
 <sup>2</sup> Gestützt auf § 57 Abs. 2 LwG AG werden ihr zusätzlich folgende Aufgaben übertragen:
 
-- a) Gewährung von Investitionskrediten gemäss Art. 87 des Bundesgesetzes über die Landwirtschaft (Landwirtschaftsgesetz, LwG) vom 29. April 1998[^2],
+- a) \* Gewährung von Investitionskrediten gemäss den Art. 105–109 des Bundesgesetzes über die Landwirtschaft (Landwirtschaftsgesetz, LwG) vom 29. April 1998[^2],
 - b) Gewährung von forstlichen Investitionskrediten gemäss Art. 40 des Bundesgesetzes über den Wald (Waldgesetz, WaG) vom 4. Oktober 1991[^3],
-- c) Gewährung von Betriebshilfen gemäss Art. 78 LwG,
-- d) Gewährung von kantonalen Beiträgen an landwirtschaftliche Hochbauten gemäss § 31 LwG AG,
-- e) Beantragung von Bundesbeiträgen an landwirtschaftliche Hochbauten gemäss Art. 93 LwG,
+- c) \* Gewährung von Betriebshilfen gemäss den Art. 78–83 LwG,
+- d) \* Gewährung von kantonalen Beiträgen an Strukturverbesserungsprojekte gemäss § 8 Abs. 1 LwG AG,
+- e) \* Beantragung von Bundesbeiträgen an Strukturverbesserungsprojekte gemäss den Art. 93–97 LwG,
 - f) \* Gewährung von landwirtschaftlichen Darlehen gemäss § 33 Abs. 1 LwG AG.
 
-<sup>3</sup> Aufgaben und Pflichten der ALK werden in Form einer Leistungsvereinbarung mit dem Departement Finanzen und Ressourcen (DFR) festgehalten.
+<sup>3</sup> Die Modalitäten der Aufgabenübertragung an die ALK werden in Form eines Leistungsvertrags mit dem Departement Finanzen und Ressourcen (DFR) festgehalten. \*
 
 ###### § 3 Organisation
 
@@ -52,7 +52,7 @@ beschliesst:
 
 <sup>4</sup> Er errichtet eine Geschäftsstelle.
 
-<sup>5</sup> Er erlässt ein Geschäftsreglement, das vom Regierungsrat zu genehmigen ist.
+<sup>5</sup> Er erlässt ein Geschäftsreglement und unterbreitet es dem DFR zur Kenntnisnahme. \*
 
 <sup>6</sup> Er wählt die Revisionsstelle.
 
@@ -68,7 +68,9 @@ beschliesst:
 
 ###### § 6 Geldanlage
 
-<sup>1</sup> Die verfügbaren Geldmittel der ALK sind, soweit sie nicht für Unterstützungen oder zur Deckung von Betriebskosten verwendet werden müssen, gemäss Anlagereglement des Stiftungsrats einzusetzen.
+<sup>1</sup> Die verfügbaren Geldmittel der ALK sind, soweit sie nicht für Unterstützungen oder zur Deckung von Betriebskosten verwendet werden müssen, so zu bewirtschaften, dass das Eigenkapital erhalten bleibt und angemessene Erträge erwirtschaftet werden. Die Sicherheit ist dabei der Rendite übergeordnet. \*
+
+<sup>2</sup> Der Stiftungsrat erlässt hierfür ein Anlagereglement. \*
 
 ###### § 7 Aufsicht
 
@@ -102,13 +104,29 @@ Grünenfelder
 |---|---|---|---|---|
 | 23.05.2012 | 01.08.2012 | Erlass | Erstfassung | 2012/4-07 |
 | 20.03.2019 | 01.05.2019 | § 2 Abs. 2, lit. f) | geändert | 2019/2-06 |
+| 21.01.2026 | 01.03.2026 | § 2 Abs. 2, lit. a) | geändert | 2026/01-05 |
+| 21.01.2026 | 01.03.2026 | § 2 Abs. 2, lit. c) | geändert | 2026/01-05 |
+| 21.01.2026 | 01.03.2026 | § 2 Abs. 2, lit. d) | geändert | 2026/01-05 |
+| 21.01.2026 | 01.03.2026 | § 2 Abs. 2, lit. e) | geändert | 2026/01-05 |
+| 21.01.2026 | 01.03.2026 | § 2 Abs. 3 | geändert | 2026/01-05 |
+| 21.01.2026 | 01.03.2026 | § 3 Abs. 5 | geändert | 2026/01-05 |
+| 21.01.2026 | 01.03.2026 | § 6 Abs. 1 | geändert | 2026/01-05 |
+| 21.01.2026 | 01.03.2026 | § 6 Abs. 2 | eingefügt | 2026/01-05 |
 
 # Änderungstabelle - Nach Paragraph
 
 | Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 23.05.2012 | 01.08.2012 | Erstfassung | 2012/4-07 |
+| § 2 Abs. 2, lit. a) | 21.01.2026 | 01.03.2026 | geändert | 2026/01-05 |
+| § 2 Abs. 2, lit. c) | 21.01.2026 | 01.03.2026 | geändert | 2026/01-05 |
+| § 2 Abs. 2, lit. d) | 21.01.2026 | 01.03.2026 | geändert | 2026/01-05 |
+| § 2 Abs. 2, lit. e) | 21.01.2026 | 01.03.2026 | geändert | 2026/01-05 |
 | § 2 Abs. 2, lit. f) | 20.03.2019 | 01.05.2019 | geändert | 2019/2-06 |
+| § 2 Abs. 3 | 21.01.2026 | 01.03.2026 | geändert | 2026/01-05 |
+| § 3 Abs. 5 | 21.01.2026 | 01.03.2026 | geändert | 2026/01-05 |
+| § 6 Abs. 1 | 21.01.2026 | 01.03.2026 | geändert | 2026/01-05 |
+| § 6 Abs. 2 | 21.01.2026 | 01.03.2026 | eingefügt | 2026/01-05 |
 
 [^1]: SAR 910.200
 [^2]: SR 910.1
