@@ -4,8 +4,8 @@ sr: "0.632.317.581"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/737"
 title: "Accordo di libero scambio del 17 dicembre 2004 tra gli Stati dell'AELS e la Repubblica Tunisina (con prot. e all.)"
 lang: "it"
-version: "2005-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/737/20050601/it/xml/fedlex-data-admin-ch-eli-cc-2005-737-20050601-it-xml-3.xml"
+version: "2026-03-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/737/20260301/it/xml/fedlex-data-admin-ch-eli-cc-2005-737-20260301-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -13,13 +13,13 @@ format: "akn"
 
 RU **2005** 5387; FF **2006** 1663
 
-Traduzione*[^1]*
+Traduzione
 
 Accordo di libero scambio <br>tra gli Stati dell’AELS e la Repubblica Tunisina
 
-Concluso a Ginevra il 17 dicembre 2004 <br>Dichiarazione di applicazione provvisoria depositata dalla Svizzera il 6 aprile 2005 <br>Applicato provvisoriamente dalla Svizzera dal 1° giugno 2005[^2]
+Concluso a Ginevra il 17 dicembre 2004 <br>Dichiarazione di applicazione provvisoria depositata dalla Svizzera il 6 aprile 2005 <br>Applicato provvisoriamente dalla Svizzera dal 1° giugno 2005[^1]
 
-(Stato 1° giugno 2005)
+(Stato 1° marzo 2026)
 
 La Repubblica d’Islanda, il Principato del Liechtenstein, il Regno di Norvegia, <br>la Confederazione Svizzera in qualità di Membri dell’Associazione europea di libero scambio (qui di seguito: gli Stati dell’AELS) <br>e <br>la Repubblica Tunisina (qui di seguito: la Tunisia),
 
@@ -29,11 +29,11 @@ considerata l’importanza dei legami che esistono tra gli Stati dell’AELS e l
 
 richiamata la loro intenzione di partecipare attivamente al processo di integrazione economica nella regione euromediterranea e all’istituzione di una vasta e armonica zona di libero scambio tra i Paesi europei e del bacino mediterraneo e coscienti degli obiettivi d’integrazione fra i Paesi del Maghreb,
 
-considerata l’importanza che le Parti attribuiscono all’osservanza dei principi dello Statuto delle Nazioni Unite[^3] e, in particolare, al rispetto dei diritti dell’uomo e delle libertà politiche ed economiche che sono il fondamento stesso di una cooperazione fra gli Stati dell’AELS e la Tunisia,
+considerata l’importanza che le Parti attribuiscono all’osservanza dei principi dello Statuto delle Nazioni Unite[^2] e, in particolare, al rispetto dei diritti dell’uomo e delle libertà politiche ed economiche che sono il fondamento stesso di una cooperazione fra gli Stati dell’AELS e la Tunisia,
 
 animati dal desiderio di creare condizioni propizie allo sviluppo e alla diversificazione dei loro scambi commerciali nonché alla promozione della cooperazione commerciale ed economica in zone di comune interesse, sulla base dei principi di equità, mutuo vantaggio e non discriminazione e sulla base del diritto internazionale,
 
-richiamati gli impegni assunti riguardo all’osservanza dei diritti e degli obblighi che risultano dall’Accordo che istituisce l’Organizzazione mondiale del commercio[^4] (qui di seguito: l’OMC), nonché da ulteriori strumenti della cooperazione multilaterale e bilaterale,
+richiamati gli impegni assunti riguardo all’osservanza dei diritti e degli obblighi che risultano dall’Accordo che istituisce l’Organizzazione mondiale del commercio[^3] (qui di seguito: l’OMC), nonché da ulteriori strumenti della cooperazione multilaterale e bilaterale,
 
 determinati ad applicare il presente Accordo, prefiggendosi l’obiettivo di preservare e proteggere l’ambiente e di assicurare un impiego ottimale delle risorse naturali, in virtù del principio dello sviluppo sostenibile,
 
@@ -47,7 +47,7 @@ convinti che il presente Accordo realizzi condizioni favorevoli al consolidament
 
 hanno deciso, nell’intento di raggiungere tali obiettivi, di stipulare il seguente Accordo (qui di seguito: il presente Accordo):
 
-# I. Disposizioni generali
+# I Disposizioni generali
 
 ###### Art. 1 Obiettivi
 
@@ -57,7 +57,7 @@ hanno deciso, nell’intento di raggiungere tali obiettivi, di stipulare il segu
 
 Il presente Accordo, che si fonda su relazioni commerciali fra economie di mercato, si prefigge di:
 
-- (a) realizzare la liberalizzazione degli scambi conformemente all’art. XXIV dell’Accordo generale sulle tariffe doganali e il commercio[^5] (qui di seguito: GATT 1994);
+- (a) realizzare la liberalizzazione degli scambi conformemente all’art. XXIV dell’Accordo generale sulle tariffe doganali e il commercio[^4] (qui di seguito: GATT 1994);
 - (b) sviluppare progressivamente un contesto favorevole all’incremento dei flussi d’investimento e del commercio di servizi;
 - (c) prevedere condizioni di equa concorrenza negli scambi tra le Parti al presente Accordo e garantire una protezione adeguata ed efficace dei diritti della proprietà intellettuale;
 - (d) sostenere lo sviluppo armonico delle relazioni economiche tra le Parti mediante l’estensione degli scambi, della cooperazione economica e dell’assistenza tecnica.
@@ -78,13 +78,13 @@ Il presente Accordo è applicabile al territorio delle Parti, fatte salve le dis
 
 Il presente capitolo si applica ai seguenti prodotti originari di uno Stato dell’AELS o della Tunisia:
 
-- (a) tutti i prodotti contemplati nei capitoli 25–97 del Sistema armonizzato di designazione e di codificazione delle merci[^6] (SA), esclusi i prodotti elencati nell’Allegato II;
+- (a) tutti i prodotti contemplati nei capitoli 25–97 del Sistema armonizzato di designazione e di codificazione delle merci[^5] (SA), esclusi i prodotti elencati nell’Allegato II;
 - (b) i prodotti agricoli trasformati che figurano nel Protocollo A, tenuto conto delle modalità particolari previste in tale Protocollo;
 - (c) i pesci e gli altri prodotti del mare che figurano nell’Allegato III.
 
 <sup>2.</sup> Gli accordi bilaterali sul commercio di prodotti agricoli conclusi fra la Tunisia ed ognuno degli Stati dell’AELS rappresentano una parte degli strumenti che istituiscono una zona di libero scambio tra gli Stati dell’AELS e la Tunisia.
 
-###### Art. 5 Regole d’origine e metodi di cooperazione in materia di <br>amministrazione doganale
+###### Art. 5 Regole d’origine e metodi di cooperazione in materia di amministrazione doganale
 
 Il Protocollo B stabilisce le regole d’origine e i metodi di cooperazione amministrativa.
 
@@ -129,7 +129,7 @@ Fatte salve le disposizioni del GATT 1994:
 
 ###### Art. 12 Regolamenti tecnici
 
-<sup>1.</sup> I diritti e gli obblighi delle Parti in materia di regolamenti tecnici, di norme e di procedure di valutazione della conformità sono retti dalle disposizioni dell’Accordo dell’OMC sugli ostacoli tecnici agli scambi[^7].
+<sup>1.</sup> I diritti e gli obblighi delle Parti in materia di regolamenti tecnici, di norme e di procedure di valutazione della conformità sono retti dalle disposizioni dell’Accordo dell’OMC sugli ostacoli tecnici agli scambi[^6].
 
 <sup>2.</sup> Le Parti rafforzano la loro cooperazione nel settore dei regolamenti tecnici, degli standard e delle procedure di valutazione della conformità al fine di migliorare la comprensione reciproca dei rispettivi sistemi e di facilitare l’accesso ai rispettivi mercati preparando contemporaneamente il terreno per accordi di riconoscimento reciproco. Le Parti si consultano reciprocamente nel quadro del Comitato misto in vista della concretizzazione di questi obiettivi.
 
@@ -137,7 +137,7 @@ Fatte salve le disposizioni del GATT 1994:
 
 ###### Art. 13 Misure sanitarie e fitosanitarie
 
-I diritti e gli obblighi delle Parti in materia sanitaria e fitosanitaria sono disciplinati dall’Accordo dell’OMC sull’applicazione delle misure sanitarie e fitosanitarie[^8].
+I diritti e gli obblighi delle Parti in materia sanitaria e fitosanitaria sono disciplinati dall’Accordo dell’OMC sull’applicazione delle misure sanitarie e fitosanitarie[^7].
 
 ###### Art. 14 Monopoli di Stato
 
@@ -147,7 +147,7 @@ I diritti e gli obblighi delle Parti in materia sanitaria e fitosanitaria sono d
 
 ###### Art. 15 Sovvenzioni
 
-<sup>1.</sup> I diritti e gli obblighi delle Parti relativi alle sovvenzioni sono retti dagli articoli VI e XVI del GATT 1994, dall’Accordo dell’OMC sulle sovvenzioni e sulle misure compensative[^9] e dall’Accordo dell’OMC sull’agricoltura[^10].
+<sup>1.</sup> I diritti e gli obblighi delle Parti relativi alle sovvenzioni sono retti dagli articoli VI e XVI del GATT 1994, dall’Accordo dell’OMC sulle sovvenzioni e sulle misure compensative[^8] e dall’Accordo dell’OMC sull’agricoltura[^9].
 
 <sup>2.</sup> Qualora ritenga che le sovvenzioni accordate incidano sugli scambi con un’altra Parte, uno Stato Parte al presente Accordo può adottare provvedimenti adeguati sulla base degli Accordi summenzionati e dei pertinenti regolamenti interni d’applicazione.
 
@@ -155,7 +155,7 @@ I diritti e gli obblighi delle Parti in materia sanitaria e fitosanitaria sono d
 
 ###### Art. 16 Misure antidumping
 
-<sup>1.</sup> I diritti e gli obblighi delle Parti quanto all’applicazione delle misure antidumping sono retti dall’articolo VI del GATT 1994 e dall’Accordo relativo all’applicazione dell’articolo VI del GATT 1994[^11].
+<sup>1.</sup> I diritti e gli obblighi delle Parti quanto all’applicazione delle misure antidumping sono retti dall’articolo VI del GATT 1994 e dall’Accordo relativo all’applicazione dell’articolo VI del GATT 1994[^10].
 
 <sup>2.</sup> Dopo che uno Stato dell’AELS o la Tunisia ha ricevuto una domanda debitamente documentata e prima dell’apertura di un’inchiesta conformemente alle disposizioni dell’Accordo di cui al capoverso 1, detta Parte lo notifica per scritto alla Parte le cui merci sono sospettate di essere l’oggetto di una pratica di dumping e permetterà l’avvio di consultazioni al fine di trovare una soluzione accettabile per entrambe. Il risultato delle consultazioni è comunicato alle altre Parti.
 
@@ -178,7 +178,7 @@ Sono incompatibili con il buon funzionamento del presente Accordo in quanto susc
 
 ###### Art. 18 Misure d’urgenza applicabili all’importazione di prodotti specifici
 
-<sup>1.</sup> Qualora, in seguito all’applicazione del presente Accordo, le importazioni di un determinato prodotto originario di una Parte e destinato al territorio di un’altra Parte aumentino in proporzioni e a condizioni che causano o rischiano di causare un pregiudizio grave ai produttori nazionali di prodotti simili o direttamente concorrenziali nel territorio della Parte importatrice, o gravi distorsioni in un settore qualsiasi dell’economia o difficoltà che possono condurre ad un deterioramento grave della situazione economica di una regione della Parte importatrice, quest’ultima può adottare misure di salvaguardia in virtù dell’articolo XIX del GATT 1994 e dell’Accordo dell’OMC sulle misure di salvaguardia[^12].
+<sup>1.</sup> Qualora, in seguito all’applicazione del presente Accordo, le importazioni di un determinato prodotto originario di una Parte e destinato al territorio di un’altra Parte aumentino in proporzioni e a condizioni che causano o rischiano di causare un pregiudizio grave ai produttori nazionali di prodotti simili o direttamente concorrenziali nel territorio della Parte importatrice, o gravi distorsioni in un settore qualsiasi dell’economia o difficoltà che possono condurre ad un deterioramento grave della situazione economica di una regione della Parte importatrice, quest’ultima può adottare misure di salvaguardia in virtù dell’articolo XIX del GATT 1994 e dell’Accordo dell’OMC sulle misure di salvaguardia[^11].
 
 <sup>2.</sup> Prima di applicare misure di salvaguardia in virtù dell’articolo XIX del GATT 1994 e dell’Accordo dell’OMC sulle misure di salvaguardia, le Parti che intendono adottare tali misure devono fornire al Comitato misto tutte le informazioni richieste per un esame completo della situazione al fine di giungere ad una soluzione accettabile per le Parti.
 
@@ -242,7 +242,7 @@ Nessuna disposizione del presente Accordo impedisce a una Parte di adottare i pr
 
 <sup>1.</sup> Le Parti accordano e assicurano una protezione adeguata, effettiva e non discriminatoria dei diritti relativi alla proprietà intellettuale adottando anche provvedimenti atti a tutelare tali diritti da infrazioni, contraffazione e pirateria, conformemente alle disposizioni del presente articolo, dell’Allegato V del presente Accordo e degli accordi internazionali da questi menzionati.
 
-<sup>2.</sup> Le Parti accordano ai cittadini delle altre Parti un trattamento non meno favorevole di quello riservato ai propri cittadini. Le deroghe a tale obbligo devono essere conformi alle disposizioni materiali dell’articolo 3 dell’Accordo dell’OMC sugli aspetti dei diritti di proprietà intellettuale attinenti al commercio[^13] (qui di seguito: ADPIC).
+<sup>2.</sup> Le Parti accordano ai cittadini delle altre Parti un trattamento non meno favorevole di quello riservato ai propri cittadini. Le deroghe a tale obbligo devono essere conformi alle disposizioni materiali dell’articolo 3 dell’Accordo dell’OMC sugli aspetti dei diritti di proprietà intellettuale attinenti al commercio[^12] (qui di seguito: ADPIC).
 
 <sup>3.</sup> Le Parti accordano ai cittadini delle altre Parti un trattamento non meno favorevole di quello riservato ai cittadini di qualsiasi altro Stato. Le deroghe a tale obbligo devono essere conformi alle disposizioni materiali dell’Accordo sugli ADPIC, in particolare agli articoli 4 e 5.
 
@@ -269,7 +269,7 @@ Le Parti riconoscono l’importanza della promozione reciproca dei flussi di inv
 
 ###### Art. 26 Scambi di servizi
 
-<sup>1.</sup> Le Parti si adoperano per giungere a una liberalizzazione graduale e all’apertura reciproca dei mercati nell’ambito degli scambi di servizi sulla base delle disposizioni dell’Accordo generale sugli scambi di servizi[^14] (qui di seguito: AGSS), tenendo conto dei lavori compiuti sotto l’egida dell’OMC. A tal fine, le Parti si impegnano a vagliare congiuntamente le evoluzioni nell’ambito dei servizi e a prendere in considerazione l’adozione di misure di liberalizzazione tenendo conto l’articolo V AGSS.
+<sup>1.</sup> Le Parti si adoperano per giungere a una liberalizzazione graduale e all’apertura reciproca dei mercati nell’ambito degli scambi di servizi sulla base delle disposizioni dell’Accordo generale sugli scambi di servizi[^13] (qui di seguito: AGSS), tenendo conto dei lavori compiuti sotto l’egida dell’OMC. A tal fine, le Parti si impegnano a vagliare congiuntamente le evoluzioni nell’ambito dei servizi e a prendere in considerazione l’adozione di misure di liberalizzazione tenendo conto l’articolo V AGSS.
 
 <sup>2.</sup> Ove, dopo l’entrata in vigore del presente Accordo, una Parte conceda ad una Parte non contraente benefici supplementari in materia di accesso al proprio mercato dei servizi, essa si dichiara disposta a sottoporre la questione a consultazioni in seno al Comitato misto, alla luce degli obiettivi di cui al capoverso 1.
 
@@ -285,7 +285,7 @@ Per quanto attiene alle transazioni riguardanti il conto capitale della bilancia
 
 ###### Art. 29 Difficoltà nella bilancia dei pagamenti
 
-La Tunisia o uno o più Stati dell’AELS che si trovano o rischiano di trovarsi in gravi difficoltà inerenti la bilancia dei pagamenti possono adottare, conformemente alle condizioni previste dal GATT 1994 e agli articoli VIII e XIV dell’Accordo sul Fondo monetario internazionale[^15], restrizioni sulle transazioni correnti che abbiano una durata limitata e che non superino la portata strettamente necessaria per rimediare alla situazione della bilancia dei pagamenti. Gli Stati dell’AELS o la Tunisia informano immediatamente le altre Parti e, appena possibile, comunicano il calendario per la revoca delle misure in questione.
+La Tunisia o uno o più Stati dell’AELS che si trovano o rischiano di trovarsi in gravi difficoltà inerenti la bilancia dei pagamenti possono adottare, conformemente alle condizioni previste dal GATT 1994 e agli articoli VIII e XIV dell’Accordo sul Fondo monetario internazionale[^14], restrizioni sulle transazioni correnti che abbiano una durata limitata e che non superino la portata strettamente necessaria per rimediare alla situazione della bilancia dei pagamenti. Gli Stati dell’AELS o la Tunisia informano immediatamente le altre Parti e, appena possibile, comunicano il calendario per la revoca delle misure in questione.
 
 # VII Appalti pubblici
 
@@ -456,27 +456,30 @@ Lista degli allegati
 |  | Table V to Protocol A – Tunisia |
 | **Protocol B** | Referred to in Article 5 – Concerning the definition of the concept of <br>«originating products» and methods of administrative co-operation |
 |  | Annex I to Protocol B – Introductory notes to the list in Annex II |
-|  | Annex II to Protocol B – List of working or processing required to be carried out on non-originating materials in order that the product manufactured can obtain originating status |
-|  | Annex III A to Protocol B – Specimens of movement certificate EUR 1 and application for a movement certificate EUR 1 |
-|  | Annex III B to Protocol B – Specimens of movement certificate EUR-MED and application for a movement certificate EUR-MED |
-|  | Annex IV A to Protocol B – Text of the invoice declaration |
-|  | Annex IV B to Protocol B – Text of the invoice declaration EUR-MED |
-|  | Annex V to Protocol B – List of countries or territories participating in the Euro-Mediterranean partnership |
+|  | Annex II to Protocol B – List rules |
+|  | Annex III A to Protocol B –Movement certificate EUR 1 |
+|  | Annex III B to Protocol B – Movement certificate EUR-MED |
+|  | Annex IV A to Protocol B – Invoice declaration |
+|  | Annex IV B to Protocol B – Invoice declaration EUR-MED |
+|  | Annex V to Protocol B – List of countries |
 |  | Annex VI to Protocol B – Supplier’s declaration |
 |  | Annex VII to Protocol B – Long-term supplier’s declaration |
 
-[^1]: Il testo originale francese è pubblicato sotto lo stesso numero nell’ediz. franc. della presente Raccolta.
-[^2]: Il campo d’applicazione relativo al presente Accordo sarà pubblicato in occasione della sua entrata in vigore.
-[^3]: RS 0.120
-[^4]: RS 0.632.20
-[^5]: R 0.632.20, All. 1A.1
-[^6]: RS 0.632.11
-[^7]: RS 0.632.20, All. 1A.6
-[^8]: RS 0.632.20, All. 1A.4
-[^9]: RS 0.632.20, All. 1A.13
-[^10]: RS 0.632.20, All. 1A.3
-[^11]: RS 0.632.20, All. 1A.8
-[^12]: RS 0.632.20, All. 1A.14
-[^13]: RS 0.632.20, All. 1C
-[^14]: RS 0.632.20, All. 1B
-[^15]: RS 0.979.1
+| ***Joint Committee Decisions*** |  |
+|---|---|
+| No 1-24 | Amendments to Protocol B |
+
+[^1]: Il campo d’applicazione relativo al presente Acc. sarà pubblicato in occasione della sua entrata in vigore.
+[^2]: RS 0.120
+[^3]: RS 0.632.20
+[^4]: R 0.632.20, All. 1A.1
+[^5]: RS 0.632.11
+[^6]: RS 0.632.20, All. 1A.6
+[^7]: RS 0.632.20, All. 1A.4
+[^8]: RS 0.632.20, All. 1A.13
+[^9]: RS 0.632.20, All. 1A.3
+[^10]: RS 0.632.20, All. 1A.8
+[^11]: RS 0.632.20, All. 1A.14
+[^12]: RS 0.632.20, All. 1C
+[^13]: RS 0.632.20, All. 1B
+[^14]: RS 0.979.1
