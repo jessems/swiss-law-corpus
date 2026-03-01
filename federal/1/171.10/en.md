@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2003/510"
 title: "Federal Act of 13 December 2002 on the Federal Assembly (Parliament Act, ParlA)"
 short: "ParlA"
 lang: "en"
-version: "2025-09-08"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/510/20250908/en/xml/fedlex-data-admin-ch-eli-cc-2003-510-20250908-en-xml-1.xml"
+version: "2026-03-02"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/510/20260302/en/xml/fedlex-data-admin-ch-eli-cc-2003-510-20260302-en-xml-2.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Federal Act<br>on the Federal Assembly
 
 (Parliament Act, ParlA)
 
-of 13 December 2002 (Last amended on 8 September 2025)
+of 13 December 2002 (Last amended on 2 March 2026)
 
 The Federal Assembly of the Swiss Confederation,
 
@@ -51,7 +51,7 @@ One quarter of the members of a council or of the Federal Council may request th
 - a. drafts by the Federal Council or of a Federal Assembly committee of a Federal Assembly enactment;
 - b. identical motions that have been submitted in both councils;
 - c. elections;
-- d. declarations by the Federal Council or identical drafts submitted in both councils for declarations by the National Council and des Council of States.[^4]
+- d. declarations by the Federal Council or identical drafts submitted in both councils for declarations by the National Council and the Council of States.[^4]
 
 <sup>3bis</sup>
 
@@ -430,6 +430,16 @@ The organs of the Federal Assembly are:
 
 <sup>3</sup> If it is not possible to convene in Bern, the Conference for Coordination may decide that the Federal Assembly shall meet at a different location.[^44]
 
+###### Art. 32a[^45] Council meetings held virtually
+
+<sup>1</sup> If an in-person meeting is not possible, a council’s office may decide to hold individual council meetings virtually. Council decisions to the contrary remain reserved.
+
+<sup>2</sup> Elections and meetings in camera in accordance with Article 4 paragraph 2 shall not be held virtually.
+
+<sup>3</sup> Votes shall not be held again if assembly members are unable to cast their votes on technical grounds.
+
+<sup>4</sup> Subject to any other decisions taken by the council, the office shall determine which meetings are to be held virtually and the items on the agenda for those meetings. It may adopt temporary organisational measures that deviate from the rules of procedure of the relevant council.
+
 ###### Art. 33 Convening meetings
 
 <sup>1</sup> The National Council and the Council of States are convened by their Offices.
@@ -438,7 +448,7 @@ The organs of the Federal Assembly are:
 
 <sup>3</sup> The President of the National Council or, in the event of his or her incapacity, the President of the Council of States is obliged to convene the councils if the security of the federal authorities is endangered or the Federal Council is unable to act.
 
-###### Art. 33a[^45] Postponement or early termination of a session
+###### Art. 33a[^46] Postponement or early termination of a session
 
 <sup>1</sup> The decision of one Council to postpone or prematurely end the session requires the consent of the other Council.
 
@@ -470,9 +480,9 @@ Each council shall issue standing orders with the implementing provisions relati
 
 The Conference for Coordination has the following duties:
 
-- a.[^46] It decides on the calendar week in which the ordinary and extraordinary sessions are held.
+- a.[^47] It decides on the calendar week in which the ordinary and extraordinary sessions are held.
 - b. It deals with business between the two councils and between the councils and the Federal Council.
-- c.[^47] …
+- c.[^48] …
 - d. It elects the General Secretary of the Federal Assembly. The election must be confirmed by the United Federal Assembly.
 - e. It approves the formation of new parliamentary groups in accordance with the criteria stated in Article 61.
 
@@ -480,13 +490,13 @@ The Conference for Coordination has the following duties:
 
 <sup>4</sup> The decisions of the Conference for Coordination require the agreement of the Offices of the National Council and of the Council of States. Elections in accordance with paragraph 2 letter d shall take place by an absolute majority of the voting members.
 
-<sup>5</sup> ...[^48]
+<sup>5</sup> ...[^49]
 
 ###### Art. 38 Administration Delegation
 
 <sup>1</sup> The Administration Delegation comprises three members from each of the Offices of the councils as appointed by the Conference for Coordination. The Administration Delegation shall appoint one of its members as its delegate. It constitutes itself.
 
-<sup>2</sup> The Administration Delegation is responsible for the overall management of the administration of Parliament. Within the scope of its responsibilities for the draft budget of the Federal Assembly, it shall ensure in particular that the Federal Assembly and its bodies have the necessary resources and infrastructure at their disposal. It may issue directives on the allocation of human and financial resources.[^49]
+<sup>2</sup> The Administration Delegation is responsible for the overall management of the administration of Parliament. Within the scope of its responsibilities for the draft budget of the Federal Assembly, it shall ensure in particular that the Federal Assembly and its bodies have the necessary resources and infrastructure at their disposal. It may issue directives on the allocation of human and financial resources.[^50]
 
 <sup>3</sup> The Administration Delegation shall take decisions by a simple majority of its voting members.
 
@@ -512,7 +522,7 @@ The Conference for Coordination has the following duties:
 
 <sup>4</sup> It may inspect the application and the files on the investigation, the court proceedings and the execution of the judgement.
 
-###### Art. 40a[^50] Judiciary Committee
+###### Art. 40a[^51] Judiciary Committee
 
 <sup>1</sup>
 
@@ -521,17 +531,17 @@ The Judiciary Committee is responsible for the preparation for the appointment a
 - a. judges of the federal courts;
 - b. members of the Supervisory Authority for the Office of the Attorney General of Switzerland;
 - c. the Attorney General of Switzerland and the deputies of the Attorney General of Switzerland;
-- d.[^51] the Federal Data Protection and Information Commissioner (the Commissioner).[^52]
+- d.[^52] the Federal Data Protection and Information Commissioner (the Commissioner).[^53]
 
-<sup>2</sup> It issues public invitations for applications for vacant positions as federal judges, the Attorney General of Switzerland, the deputies of the Attorney General of Switzerland and the Commissioner.[^53] If the law permits part-time positions, the level of occupation is stated in the invitation to apply.[^54]
+<sup>2</sup> It issues public invitations for applications for vacant positions as federal judges, the Attorney General of Switzerland, the deputies of the Attorney General of Switzerland and the Commissioner.[^54] If the law permits part-time positions, the level of occupation is stated in the invitation to apply.[^55]
 
 <sup>3</sup> The Judiciary Committee submits its election nominations and proposals for removal from office to the United Federal Assembly.
 
-<sup>4</sup> It determines the details of the employment contracts of the judges, the Attorney General of Switzerland, or the deputies of the Attorney General of Switzerland.[^55]
+<sup>4</sup> It determines the details of the employment contracts of the judges, the Attorney General of Switzerland, or the deputies of the Attorney General of Switzerland.[^56]
 
 <sup>5</sup> Each parliamentary group has the right to at least one seat on the Committee.
 
-<sup>6</sup> The Control Committees and the Finance Delegation shall notify the Judiciary Committee of findings that raise serious questions as to the professional or personal suitability of judges, the Attorney General of Switzerland, the deputies of the Attorney General of Switzerland, and the Commissioner.[^56]
+<sup>6</sup> The Control Committees and the Finance Delegation shall notify the Judiciary Committee of findings that raise serious questions as to the professional or personal suitability of judges, the Attorney General of Switzerland, the deputies of the Attorney General of Switzerland, and the Commissioner.[^57]
 
 ###### Art. 41 Procedure in the United Federal Assembly
 
@@ -557,7 +567,7 @@ The Judiciary Committee is responsible for the preparation for the appointment a
 
 <sup>2</sup> Unless otherwise provided by this Act, the chairpersons of joint committees of both councils and of committees of the United Federal Assembly shall be elected by the Conference for Coordination. The president and the vice-president may not belong to the same council.
 
-<sup>2bis</sup> The Conference for Coordination ensures that die Presidents of the Control Committees of both councils do not belong to the same parliamentary group.[^57]
+<sup>2bis</sup> The Conference for Coordination ensures that die Presidents of the Control Committees of both councils do not belong to the same parliamentary group.[^58]
 
 <sup>3</sup> The composition of the committees and the allocation of seats among the committee chairpersons are determined by the strengths of the parliamentary groups in the relevant council. Wherever possible, appropriate account should be taken of the official languages and regions of the country.
 
@@ -573,7 +583,7 @@ In accordance with the terms of reference under this Act or the standing orders,
 - b. they consider and decide on the business referred to them for final decision in terms of this Act;
 - c. they monitor the social and political developments in their areas of responsibility;
 - d. they draw up proposals relevant to their areas of responsibility;
-- e. [^58] they are responsible for impact assessments in their areas of responsibility. They submit related proposals to the competent bodies of the Federal Assembly, or issue related mandates to the Federal Council;
+- e. [^59] they are responsible for impact assessments in their areas of responsibility. They submit related proposals to the competent bodies of the Federal Assembly, or issue related mandates to the Federal Council;
 - f. they take account of the results of impact assessments.
 
 <sup>2</sup> The committees shall submit reports on the business referred to them and their proposals thereon to their respective council.
@@ -591,7 +601,7 @@ In order to fulfil their duties, the committees may:
 
 <sup>2</sup> The committees may appoint sub-committees from their members. These shall report and submit proposals to the committee. Joint sub-committees may be appointed by two or more committees.
 
-###### Art. 45a[^59] Meetings
+###### Art. 45a[^60] Meetings
 
 <sup>1</sup> The meetings of the committees are generally held in accordance with an annual meeting schedule.
 
@@ -599,7 +609,7 @@ In order to fulfil their duties, the committees may:
 
 <sup>3</sup> Between ordinary meetings, the committee shall be convened on an unscheduled meeting day if the majority of committee members have agreed to a corresponding request by circular resolution, in which an item of business is specified, the handling of which is urgent.
 
-###### Art. 45b[^60] Virtual meetings
+###### Art. 45b[^61] Virtual meetings
 
 <sup>1</sup>
 
@@ -623,7 +633,7 @@ The following persons may be connected virtually to a committee meeting taking p
 
 <sup>2</sup> Resolutions of joint committees of both councils require the agreement of the majority of the voting members from each council, unless this Act provides otherwise.
 
-<sup>3</sup> Persons in the service of the Confederation must normally provide written documents and visual presentations for the committees in two official languages. External experts and representatives of cantons and interest groups shall be notified in the invitation to the committee meeting that they should, if possible, take account of committee being multilingual.[^61]
+<sup>3</sup> Persons in the service of the Confederation must normally provide written documents and visual presentations for the committees in two official languages. External experts and representatives of cantons and interest groups shall be notified in the invitation to the committee meeting that they should, if possible, take account of committee being multilingual.[^62]
 
 ###### Art. 47 Confidentiality
 
@@ -631,7 +641,7 @@ The following persons may be connected virtually to a committee meeting taking p
 
 <sup>2</sup> The committees may decide to hold public hearings.
 
-###### Art. 47a[^62] Classification of minutes and other documents
+###### Art. 47a[^63] Classification of minutes and other documents
 
 <sup>1</sup> Minutes of meetings and other committee documents must be classified; the exception being documents that are already publicly available before being passed to the committee.
 
@@ -651,7 +661,7 @@ The committees shall inform the general public of the results of their deliberat
 
 <sup>4</sup> In the case of matters concerning more than one area of responsibility, other committees may submit reports to the committees responsible for the preliminary examination.
 
-<sup>5</sup> ...[^63]
+<sup>5</sup> ...[^64]
 
 ### Section 2 Finance Committees
 
@@ -659,17 +669,17 @@ The committees shall inform the general public of the results of their deliberat
 
 <sup>1</sup> The Finance Committees (FCs) are responsible for the financial management of the Confederation; they shall conduct a preliminary examination of the financial planning, the draft budget and its supplements and the state accounts. They exercise supervisory control over the entire financial budget in accordance with Article 26 paragraph 2, unless this Act provides otherwise.
 
-<sup>2</sup> They may submit reports regarding legislative bills with substantial financial repercussions to the committees responsible for their preliminary examination. Such legislative bills may be referred to them for an accompanying report or for a preliminary examination.[^64]
+<sup>2</sup> They may submit reports regarding legislative bills with substantial financial repercussions to the committees responsible for their preliminary examination. Such legislative bills may be referred to them for an accompanying report or for a preliminary examination.[^65]
 
-<sup>3</sup> The Finance Committees shall be invited to report on drafts for appropriation credits and payment limits that are not assigned to them for preliminary examination. They have the same rights as the committees responsible for the preliminary examination with regard to representing their proposals in the Assembly.[^65]
+<sup>3</sup> The Finance Committees shall be invited to report on drafts for appropriation credits and payment limits that are not assigned to them for preliminary examination. They have the same rights as the committees responsible for the preliminary examination with regard to representing their proposals in the Assembly.[^66]
 
 ###### Art. 51 Finance Delegation
 
-<sup>1</sup> The Finance Committees shall each appoint three of their members and a permanent deputy for each of those members to the Finance Delegation (FinDel). The Delegation constitutes itself.[^66]
+<sup>1</sup> The Finance Committees shall each appoint three of their members and a permanent deputy for each of those members to the Finance Delegation (FinDel). The Delegation constitutes itself.[^67]
 
 <sup>2</sup> The Finance Delegation is responsible for the detailed examination and supervision of the entire financial budget.
 
-<sup>3</sup> The dealings between the Finance Delegation and the Federal Audit Office are governed by Articles 14, 15 and 18 of the Federal Act of 28 June 1967[^67] on the Federal Audit Office.
+<sup>3</sup> The dealings between the Finance Delegation and the Federal Audit Office are governed by Articles 14, 15 and 18 of the Federal Act of 28 June 1967[^68] on the Federal Audit Office.
 
 <sup>4</sup> The Finance Delegation shall submit reports and proposals to the Finance Committees.
 
@@ -689,21 +699,21 @@ The committees shall inform the general public of the results of their deliberat
 
 <sup>1</sup> The Control Committees each appoint three of their members to the Control Delegation (CDel). The Delegation constitutes itself.
 
-<sup>2</sup> The Delegation supervises activities in the field of state security and the intelligence services and supervises state activities in matters that must be kept secret because their disclosure to unauthorised persons may be seriously detrimental to national interests.[^68]
+<sup>2</sup> The Delegation supervises activities in the field of state security and the intelligence services and supervises state activities in matters that must be kept secret because their disclosure to unauthorised persons may be seriously detrimental to national interests.[^69]
 
 <sup>3</sup> It accepts additional specific mandates that are assigned to it by a Control Committee.
 
-<sup>3bis</sup> The Federal Council shall inform the Delegation at the latest 24 hours after making its decision of orders to safeguard the interests of the country or to safeguard internal or external security.[^69]
+<sup>3bis</sup> The Federal Council shall inform the Delegation at the latest 24 hours after making its decision of orders to safeguard the interests of the country or to safeguard internal or external security.[^70]
 
-<sup>4</sup> The Delegation shall submit reports and its proposals thereon to the Control Committees.[^70]
+<sup>4</sup> The Delegation shall submit reports and its proposals thereon to the Control Committees.[^71]
 
 <sup>5</sup> It reaches decisions by a simple majority of its voting members.
 
-### Section 4 Reporting to the Council[^71]
+### Section 4 Reporting to the Council[^72]
 
-###### Art. 54[^72]
+###### Art. 54[^73]
 
-###### Art. 55 ...[^73]
+###### Art. 55 ...[^74]
 
 The Finance and Control Committees shall report to their respective council once a year on the principal results of their work.
 
@@ -723,7 +733,7 @@ The Finance and Control Committees shall report to their respective council once
 
 <sup>1</sup> The Drafting Committee verifies the wording of legislative texts and determines the final version prior to the final vote.
 
-<sup>1bis</sup> It is also responsible for editorial corrections which are not subject to a final vote in legislative texts.[^74]
+<sup>1bis</sup> It is also responsible for editorial corrections which are not subject to a final vote in legislative texts.[^75]
 
 <sup>2</sup> It ensures that the texts are formulated in a concise and understandable manner. It shall examine whether they conform to the intentions of the Federal Assembly, and ensures that the versions in the three official languages are consistent.
 
@@ -769,7 +779,7 @@ The organisation, duties and procedures of delegations that represent the Federa
 
 <sup>4</sup> Parliamentary groups may establish their own secretariats. These receive the same documents as the assembly members and are subject to official secrecy in accordance with Article 8.
 
-<sup>5</sup> Parliamentary groups shall receive a subsidy to cover the costs of their secretariats. The details of the foregoing are regulated by the Parliamentary Resources Act of 18 March 1988[^75].
+<sup>5</sup> Parliamentary groups shall receive a subsidy to cover the costs of their secretariats. The details of the foregoing are regulated by the Parliamentary Resources Act of 18 March 1988[^76].
 
 ## Chapter 6 Cross-Party Groups
 
@@ -796,7 +806,7 @@ They carry out the following tasks:
 - a. they plan and organise the sessions and the meetings of the committees;
 - b. they are responsible for providing secretarial services, carrying out translation work and taking the minutes of the resolutions and debates of the councils, the United Federal Assembly and the committees;
 - c. they keep records and offer services in relation to records and information technologies;
-- c<sup>bis</sup>.[^76] they operate information systems used to evaluate data for the fulfilment of the tasks of the Federal Assembly, its organs and the members of the councils; this data processing may also include particularly sensitive personal data; a Federal Assembly ordinance shall specify the sources used for this purpose and regulate access authorisations and how this data may be disclosed;
+- c<sup>bis</sup>.[^77] they operate information systems used to evaluate data for the fulfilment of the tasks of the Federal Assembly, its organs and the members of the councils; this data processing may also include particularly sensitive personal data; a Federal Assembly ordinance shall specify the sources used for this purpose and regulate access authorisations and how this data may be disclosed;
 - d. they advise the assembly members, and in particular the Presiding Colleges of the councils and the chairpersons of the committees on factual and procedural matters;
 - e. they inform the general public about the Federal Assembly and its activities;
 - f. they assist the Federal Assembly in its activities with regard to international relations;
@@ -832,7 +842,7 @@ The offices of the Parliamentary Services have the same rights to information as
 
 <sup>2</sup> Each assembly member may have an entry pass issued for a specified period to any two persons who wish to have access to the parts of the Parliament Building that are not accessible to the public. The details of these persons and their functions must be recorded in a register that is available for public inspection.
 
-###### Art. 69a[^77]
+###### Art. 69a[^78]
 
 ###### Art. 70 Implementing regulations
 
@@ -881,13 +891,13 @@ Business in the Federal Assembly includes in particular:
 
 <sup>2</sup> If it approves the introduction of a bill, it must thereafter examine the enactment article by article (detailed consideration).
 
-<sup>3</sup> Introduction shall be mandatory in the case of popular initiatives, budgets, annual reports, accounts, objections to treaties between cantons or between cantons and foreign states, the guarantee of cantonal constitutions, and in relation to the legislature plan and the financial plan.[^78]
+<sup>3</sup> Introduction shall be mandatory in the case of popular initiatives, budgets, annual reports, accounts, objections to treaties between cantons or between cantons and foreign states, the guarantee of cantonal constitutions, and in relation to the legislature plan and the financial plan.[^79]
 
 <sup>4</sup> After the conclusion of the first detailed consideration, a vote is taken in each council on the text in its entirety. If approval of introduction is mandatory, no vote is taken on the text in its entirety other than in the case of budgets and accounts.
 
 <sup>5</sup> If a bill is rejected by a council in the vote on the entire text, this is equivalent to non-approval of introduction. The rejection of a budget or of accounts in the vote on the entire text is equivalent to a referral back to the Federal Council.
 
-<sup>6</sup> If a bill is approved for introduction, it may be abandoned at the request of the committee responsible for the preliminary examination or the Federal Council if it has become unnecessary.[^79]
+<sup>6</sup> If a bill is approved for introduction, it may be abandoned at the request of the committee responsible for the preliminary examination or the Federal Council if it has become unnecessary.[^80]
 
 ###### Art. 75 Referral for review
 
@@ -906,15 +916,15 @@ Business in the Federal Assembly includes in particular:
 A bill may only be submitted with a proposal if thereby:
 
 - a. a pending bill is to be divided up;
-- b. a counter-proposal is to be made to a popular initiative on the same constitutional issue (Art. 101).[^80]
+- b. a counter-proposal is to be made to a popular initiative on the same constitutional issue (Art. 101).[^81]
 
 <sup>2</sup> Proposals that relate to procedure (points of order) must normally be dealt with immediately.
 
-<sup>3</sup> A reconsideration of any decision made may be requested by means of a point of order until a council has concluded its deliberations on an item of business.[^81]
+<sup>3</sup> A reconsideration of any decision made may be requested by means of a point of order until a council has concluded its deliberations on an item of business.[^82]
 
-<sup>3bis</sup> A point of order requesting the reconsideration of a decision on introduction is not permitted.[^82]
+<sup>3bis</sup> A point of order requesting the reconsideration of a decision on introduction is not permitted.[^83]
 
-<sup>3ter</sup> A point of order requesting the repeat of a vote concluding the Council’s deliberations on an item of business may only be made immediately after the vote.[^83]
+<sup>3ter</sup> A point of order requesting the repeat of a vote concluding the Council’s deliberations on an item of business may only be made immediately after the vote.[^84]
 
 <sup>4</sup> Proposals that have been rejected by the majority of a committee may be submitted as minority proposals.
 
@@ -924,7 +934,7 @@ A bill may only be submitted with a proposal if thereby:
 
 <sup>2</sup> A decision on the urgency clause may be made only after a successful resolution of differences.
 
-<sup>3</sup> If the urgency clause is rejected, the Drafting Committee shall correct the wording of the provisions on the referendum and its entry into force after consulting the presidents of the committees entrusted with the preliminary examination.[^84]
+<sup>3</sup> If the urgency clause is rejected, the Drafting Committee shall correct the wording of the provisions on the referendum and its entry into force after consulting the presidents of the committees entrusted with the preliminary examination.[^85]
 
 ###### Art. 78 Voting procedure
 
@@ -943,7 +953,7 @@ The number of votes is always counted in the case of:
 - a. votes on entire bills;
 - b. votes on a compromise motion;
 - c. votes on provisions requiring the agreement of a majority of the members of each of the two parliamentary councils (Art. 159 para. 3 Cst.);
-- d. final votes.[^85]
+- d. final votes.[^86]
 
 ###### Art. 79 Elimination vote
 
@@ -953,7 +963,7 @@ The number of votes is always counted in the case of:
 
 <sup>3</sup> If it is not possible to decide on the order of voting according to the criteria laid down in paragraph 2, an elimination vote is held dealing firstly with the proposals of the assembly members, then the proposals of the committee minorities and finally the proposal of the Federal Council. A vote is then held to decide between the proposal that wins the elimination vote and the proposal of the committee majority.
 
-<sup>4</sup> The order of voting on the proposals may not be altered by a contingent proposal.[^86]
+<sup>4</sup> The order of voting on the proposals may not be altered by a contingent proposal.[^87]
 
 ###### Art. 80 Voting by the Council President
 
@@ -969,9 +979,9 @@ A final vote shall be held on:
 
 - a. a federal act;
 - b. an ordinance of the Federal Assembly;
-- c. a federal decree that is subject to a mandatory or an optional referendum.[^87]
+- c. a federal decree that is subject to a mandatory or an optional referendum.[^88]
 
-<sup>1bis</sup> The final vote shall be held as soon as the councils have reached unanimous decisions on the bill and have approved the wording revised by the Drafting Committee. The two councils shall hold the final vote on the same day.[^88]
+<sup>1bis</sup> The final vote shall be held as soon as the councils have reached unanimous decisions on the bill and have approved the wording revised by the Drafting Committee. The two councils shall hold the final vote on the same day.[^89]
 
 <sup>2</sup> If both councils approve the bill then the enactment has been passed by the Federal Assembly.
 
@@ -1011,7 +1021,7 @@ The standing orders of the councils shall determine the cases in which the resul
 
 <sup>3</sup> Where the drafts of more than one bill are submitted to the Federal Assembly accompanied by the same Federal Council dispatch or a report, these bills may be passed on individually to the other council after the first council has voted on them all.
 
-<sup>4</sup> A federal decree on the counter proposal to a popular initiative must be passed on to the other council with the federal decree on the related popular initiative.[^89]
+<sup>4</sup> A federal decree on the counter proposal to a popular initiative must be passed on to the other council with the federal decree on the related popular initiative.[^90]
 
 ###### Art. 87 Referral to the Federal Council and adjournment of the procedure
 
@@ -1039,7 +1049,7 @@ The standing orders of the councils shall determine the cases in which the resul
 
 <sup>3</sup> A council may reconsider any other issue only if this becomes necessary as a result of decisions taken in the intervening period or if the preliminary consultation committees of both councils move jointly for the issue to be reconsidered.
 
-###### Art. 90[^90] Abandonment of a bill
+###### Art. 90[^91] Abandonment of a bill
 
 The councils may in response to a joint motion from their respective preliminary consultation committees abandon a bill during or on completion of the procedure for the resolution of differences.
 
@@ -1049,7 +1059,7 @@ The councils may in response to a joint motion from their respective preliminary
 
 <sup>2</sup> The preliminary consultation committees shall each contribute 13 members to the conciliation committee. If the preliminary consultation committee of a council comprises fewer than 13 members, additional members must be added to reach this number. The composition of the delegations from each committee is governed by Article 43 paragraph 3.
 
-<sup>3</sup> The committee president of the first council shall chair the conciliation committee. The president's deputy and the members of the conciliation committee are appointed in accordance with the relevant provisions of the standing orders.[^91]
+<sup>3</sup> The committee president of the first council shall chair the conciliation committee. The president's deputy and the members of the conciliation committee are appointed in accordance with the relevant provisions of the standing orders.[^92]
 
 ###### Art. 92 Decisions of the conciliation committee
 
@@ -1069,11 +1079,11 @@ The councils may in response to a joint motion from their respective preliminary
 
 Where a compromise motion on a Federal Decree on the Federal Budget or a supplementary credit is rejected, the decree based on the third round of deliberations that provides for a lower amount shall be accepted.
 
-###### Art. 94a[^92] Settlement of differences relating to the legislature plan, the financial plan, and the financial framework in the budget[^93]
+###### Art. 94a[^93] Settlement of differences relating to the legislature plan, the financial plan, and the financial framework in the budget[^94]
 
 <sup>1</sup> If the federal decree on the legislature plan is the subject of differences between the councils following the first reading of the bill, the conciliation committee shall be appointed.
 
-<sup>2</sup> In the case of the federal decrees on the legislature plan, the financial plan and the financial framework in the budget, the conciliation committee shall propose a compromise motion in respect of each difference.[^94] A separate vote is held on each motion.[^95]
+<sup>2</sup> In the case of the federal decrees on the legislature plan, the financial plan and the financial framework in the budget, the conciliation committee shall propose a compromise motion in respect of each difference.[^95] A separate vote is held on each motion.[^96]
 
 <sup>3</sup> If any motion is rejected, the related provision shall be deleted.
 
@@ -1087,9 +1097,9 @@ If the divergent decisions of the two councils relate to an entire item of busin
 - d. the guarantee of a cantonal constitution;
 - e. an opinion on a popular initiative in the form of a general proposal;
 - f. the urgency clause;
-- g.[^96] the decision on whether a cantonal initiative should be endorsed;
+- g.[^97] the decision on whether a cantonal initiative should be endorsed;
 - h. the approval of Federal Council ordinances;
-- i.[^97] ...
+- i.[^98] ...
 - j. the continuation of an item of business in respect of which a motion for abandonment has been made.
 
 ## Chapter 3 Procedure for Popular Initiatives
@@ -1113,9 +1123,9 @@ The Federal Council shall submit to the Federal Assembly:
 - a. at the latest one year after submission of a successful popular initiative, a dispatch and the draft of a federal decree for the consideration of the Federal Assembly;
 - b. at the latest one year after the approval of the people or of the Federal Assembly of an initiative submitted in the form of a general proposal, a dispatch and the draft of a federal decree for a partial revision of the Federal Constitution.
 
-<sup>2</sup> If the Federal Council decides to draw up a draft federal decree on a counter-proposal or a bill that is closely related to the popular initiative, the foregoing period shall be extended to 18 months.[^98]
+<sup>2</sup> If the Federal Council decides to draw up a draft federal decree on a counter-proposal or a bill that is closely related to the popular initiative, the foregoing period shall be extended to 18 months.[^99]
 
-<sup>3</sup> If the Federal Council does not submit its dispatch and the draft of a federal decree to the Federal Assembly in due time, a relevant committee may draw up the necessary bill.[^99]
+<sup>3</sup> If the Federal Council does not submit its dispatch and the draft of a federal decree to the Federal Assembly in due time, a relevant committee may draw up the necessary bill.[^100]
 
 ###### Art. 98 Validity of popular initiatives
 
@@ -1123,13 +1133,13 @@ The Federal Council shall submit to the Federal Assembly:
 
 <sup>2</sup> If the decisions of the two councils in relation to the validity of the popular initiative or of parts thereof diverge from each other and the council that has approved the validity of the initiative confirms its decision, the popular initiative or, depending on the case, its disputed part, shall be held to be valid.
 
-<sup>3</sup> If the compromise motion on the voting recommendation is rejected, in derogation from Article 93 para. 2 only the provision concerned shall be deleted.[^100]
+<sup>3</sup> If the compromise motion on the voting recommendation is rejected, in derogation from Article 93 para. 2 only the provision concerned shall be deleted.[^101]
 
 ###### Art. 99 Prohibition of the amendment of popular initiatives
 
 <sup>1</sup> Popular initiatives, or all the valid parts thereof, must be submitted to the vote of the people as they stand.
 
-<sup>2</sup> The Drafting Committee reserves the right to correct obvious translation errors and to make any formal adjustments necessary to incorporate the proposed constitutional amendment into the Constitution. The Committee shall give the initiative committee the opportunity to express its opinion.[^101]
+<sup>2</sup> The Drafting Committee reserves the right to correct obvious translation errors and to make any formal adjustments necessary to incorporate the proposed constitutional amendment into the Constitution. The Committee shall give the initiative committee the opportunity to express its opinion.[^102]
 
 #### b. Popular Initiative in the Form of a Draft Proposal
 
@@ -1137,7 +1147,7 @@ The Federal Council shall submit to the Federal Assembly:
 
 The Federal Assembly shall decide within 30 months of the submission of a popular initiative in the form of a draft proposal whether it recommends that the people and the Cantons accept or reject the initiative.
 
-###### Art. 101[^102] Counter-proposal
+###### Art. 101[^103] Counter-proposal
 
 <sup>1</sup> The Federal Assembly may submit its own counter-proposal on the same constitutional issue to the vote of the people and the Cantons at the same time as the popular initiative.
 
@@ -1145,7 +1155,7 @@ The Federal Assembly shall decide within 30 months of the submission of a popula
 
 <sup>3</sup> The final vote on the federal decree on the counter-proposal shall take place no more than eight days before the end of the session which precedes the expiry of the deadline for dealing with the popular initiative. If the federal decree is rejected by either council in the final vote, the conciliation committee shall submit a proposal on the voting recommendation in the federal decree on the popular initiative. A counter-proposal may no longer be put forward.
 
-###### Art. 102[^103] Decisions on voting recommendations and counter-proposals
+###### Art. 102[^104] Decisions on voting recommendations and counter-proposals
 
 <sup>1</sup>
 
@@ -1178,7 +1188,7 @@ Where the Federal Assembly submits a counter proposal in addition to the popular
 
 <sup>1</sup> If one council reaches a decision on a counter-proposal or on a bill closely related to a popular initiative, the Federal Assembly may extend the deadline for dealing with the matter by one year.
 
-<sup>1bis</sup> ...[^104]
+<sup>1bis</sup> ...[^105]
 
 <sup>2</sup> If the councils are unable to agree on an extension of deadline, no extension shall be granted.
 
@@ -1188,7 +1198,7 @@ If the councils are unable to reach a unanimous decision by the statutory deadli
 
 ## Chapter 4 Procedure for Parliamentary Initiatives
 
-###### Art. 107[^105] Subject matter and form
+###### Art. 107[^106] Subject matter and form
 
 <sup>1</sup> A parliamentary initiative may be used to propose that committee prepare a draft Federal Assembly bill.
 
@@ -1204,15 +1214,15 @@ The parliamentary initiative of a council member or of a parliamentary group sha
 
 <sup>1</sup> Parliamentary initiatives brought by a council member or a parliamentary group, together with proposals submitted to a committee for the preparation of an initiative by that committee shall be subject to a preliminary examination.
 
-<sup>2</sup> The relevant committee of the council to which the initiative has been submitted shall decide within one year of being assigned the initiative whether to endorse the initiative or whether to instruct its council not to endorse the initiative. If the council follows the instructions of the committee, the initiative is regarded as having been dealt with.[^106]
+<sup>2</sup> The relevant committee of the council to which the initiative has been submitted shall decide within one year of being assigned the initiative whether to endorse the initiative or whether to instruct its council not to endorse the initiative. If the council follows the instructions of the committee, the initiative is regarded as having been dealt with.[^107]
 
-<sup>3</sup> The decision to endorse an initiative or to have the committee prepare its own initiative requires the consent of the relevant committee of the other council. This committee shall invite the committee responsible for the initial consideration to appoint a delegation to present its decision. If the latter committee does not consent, the initiative is only endorsed if both councils agree. If the second council does not agree, the initiative is irrevocably rejected.[^107]
+<sup>3</sup> The decision to endorse an initiative or to have the committee prepare its own initiative requires the consent of the relevant committee of the other council. This committee shall invite the committee responsible for the initial consideration to appoint a delegation to present its decision. If the latter committee does not consent, the initiative is only endorsed if both councils agree. If the second council does not agree, the initiative is irrevocably rejected.[^108]
 
-<sup>3bis</sup> The committee of the other council and, in the event of disagreement, the relevant committees of the councils decide in accordance with paragraph 3 or submit their proposal to their council one year at the latest after the preceding committee or Council decision on the initiative.[^108]
+<sup>3bis</sup> The committee of the other council and, in the event of disagreement, the relevant committees of the councils decide in accordance with paragraph 3 or submit their proposal to their council one year at the latest after the preceding committee or Council decision on the initiative.[^109]
 
-<sup>4</sup> If the author of an initiative or the request for the preparation of an initiative is not a member of the committee, he or she may participate in the preliminary examination in an advisory capacity at the meetings of the committee of his or her council.[^109]
+<sup>4</sup> If the author of an initiative or the request for the preparation of an initiative is not a member of the committee, he or she may participate in the preliminary examination in an advisory capacity at the meetings of the committee of his or her council.[^110]
 
-<sup>5</sup> If the author of an initiative leaves the council and if no other assembly member takes up the initiative during the first week of the following session, the initiative shall be abandoned without a council decision unless the committee has already endorsed the initiative.[^110]
+<sup>5</sup> If the author of an initiative leaves the council and if no other assembly member takes up the initiative during the first week of the following session, the initiative shall be abandoned without a council decision unless the committee has already endorsed the initiative.[^111]
 
 ###### Art. 110 Subject matter of the preliminary examination
 
@@ -1224,7 +1234,7 @@ A parliamentary initiative shall in particular be judged appropriate if:
 
 - a. the initiative proposes a bill relating to the organisation or procedures of the Federal Assembly;
 - b. the Federal Council has not prepared a bill in time, despite a motion being passed to this effect; or
-- c.[^111] the preparation of a bill by this means will probably be achieved more quickly than by a motion.
+- c.[^112] the preparation of a bill by this means will probably be achieved more quickly than by a motion.
 
 <sup>3</sup> The committee shall examine how it can prepare the bill in the time required, taking account of the methods at its disposal.
 
@@ -1232,21 +1242,21 @@ A parliamentary initiative shall in particular be judged appropriate if:
 
 <sup>1</sup> If an initiative is endorsed, the relevant committee of the council to which the initiative was submitted shall prepare a bill within two years.
 
-<sup>2</sup> If the author of an initiative or the request for the preparation of an initiative is not a member of the committee, he or she may participate in the preliminary examination in an advisory capacity at the meetings of the committee of his or her council.[^112]
+<sup>2</sup> If the author of an initiative or the request for the preparation of an initiative is not a member of the committee, he or she may participate in the preliminary examination in an advisory capacity at the meetings of the committee of his or her council.[^113]
 
 <sup>3</sup> The report explaining the committee bill to the Federal Assembly shall fulfil the requirements for a Federal Council Dispatch (Art. 141).
 
-<sup>4</sup> The obligations to conduct an assessment under Article 4 and the obligation to estimate regulatory costs under Article 5 of the Business Cost Relief Act of 29 September 2023[^113] apply by analogy.[^114]
+<sup>4</sup> The obligations to conduct an assessment under Article 4 and the obligation to estimate regulatory costs under Article 5 of the Business Cost Relief Act of 29 September 2023[^114] apply by analogy.[^115]
 
 ###### Art. 112 Cooperation with the Federal Council and the Federal Administration
 
 <sup>1</sup> The committee may involve the Federal Department responsible in order to obtain all the legal and material information required for the preparation of a bill.
 
-<sup>2</sup> It shall submit the preliminary draft and its explanatory report for consultation in accordance with the provisions of the Consultation Procedure Act of 18 March 2005[^115].[^116]
+<sup>2</sup> It shall submit the preliminary draft and its explanatory report for consultation in accordance with the provisions of the Consultation Procedure Act of 18 March 2005[^116].[^117]
 
-<sup>3</sup> It shall submit the report and bill that it submits to its Council to the Federal Council at the same time in order that the Federal Council may state its opinion thereon within an appropriate period; excepted from the foregoing are provisions on the organisation or the procedures of the Federal Assembly that are not laid down by statute and which do not directly affect Federal Council.[^117]
+<sup>3</sup> It shall submit the report and bill that it submits to its Council to the Federal Council at the same time in order that the Federal Council may state its opinion thereon within an appropriate period; excepted from the foregoing are provisions on the organisation or the procedures of the Federal Assembly that are not laid down by statute and which do not directly affect Federal Council.[^118]
 
-<sup>3bis</sup> In the case of a draft bill under Article 165 or Article 173 paragraph 1 letter c of the Federal Constitution, the deadline for the Federal Council's opinion may be set in such a way that it can be dealt with in the next ordinary or extraordinary session.[^118]
+<sup>3bis</sup> In the case of a draft bill under Article 165 or Article 173 paragraph 1 letter c of the Federal Constitution, the deadline for the Federal Council's opinion may be set in such a way that it can be dealt with in the next ordinary or extraordinary session.[^119]
 
 <sup>4</sup> If the Federal Council requests any alteration, the committee shall discuss the opinion of the Federal Council before consideration of the bill in the first council.
 
@@ -1263,15 +1273,15 @@ The committee may request the council to abandon the initiative if:
 
 ###### Art. 114 Debate on the bill in the Assembly
 
-<sup>1</sup> If the council approves its committee's bill in the vote on the bill in its entirety, the initiative is submitted to the other council and is further considered in accordance with the ordinary procedure for bills.[^119]
+<sup>1</sup> If the council approves its committee's bill in the vote on the bill in its entirety, the initiative is submitted to the other council and is further considered in accordance with the ordinary procedure for bills.[^120]
 
-<sup>1bis</sup> If the council does not approve the introduction of its committee's bill or rejects it in the vote on the bill in its entirety, the initiative is regarded as having been dealt with.[^120]
+<sup>1bis</sup> If the council does not approve the introduction of its committee's bill or rejects it in the vote on the bill in its entirety, the initiative is regarded as having been dealt with.[^121]
 
 <sup>2</sup> In the committee of the second council, the draft from the first council is presented by a member of the committee that prepared it.
 
 ## Chapter 5 Procedure for Cantonal Initiatives
 
-###### Art. 115[^121] Subject matter and form
+###### Art. 115[^122] Subject matter and form
 
 <sup>1</sup> Any canton may by means of a cantonal initiative propose that a committee prepare a draft Federal Assembly bill.
 
@@ -1285,7 +1295,7 @@ The committee may request the council to abandon the initiative if:
 
 <sup>3</sup> The decision to endorse an initiative requires the agreement of the committees responsible in both councils. If one committee does not agree, the council shall decide. If the council does not agree, the initiative shall go to the other council. The second rejection by a council is final.
 
-<sup>3bis</sup> The committees are subject to the time limits in Article 109 paragraphs 2 and 3<sup>bis</sup>.[^122]
+<sup>3bis</sup> The committees are subject to the time limits in Article 109 paragraphs 2 and 3<sup>bis</sup>.[^123]
 
 <sup>4</sup> The committee of the first council shall hear a representative of the Canton at the preliminary examination.
 
@@ -1316,30 +1326,30 @@ Parliamentary procedural requests are:
 
 <sup>4</sup> They shall be addressed to the federal courts if they relate to the conduct of business or financial budget of the federal courts; motions are excluded.
 
-<sup>4bis</sup> They shall be addressed to the Supervisory Authority for the Office of the Attorney General of Switzerland if they relate to the management or budget of the Office of the Attorney General of Switzerland or its Supervisory Authority; motions are excluded.[^123]
+<sup>4bis</sup> They shall be addressed to the Supervisory Authority for the Office of the Attorney General of Switzerland if they relate to the management or budget of the Office of the Attorney General of Switzerland or its Supervisory Authority; motions are excluded.[^124]
 
-<sup>4ter</sup> They shall be addressed to the Federal Data Protection and Information Commissioner (FDPIC) if they relate to the FDPIC’s management or budget; motions are excluded.[^124]
+<sup>4ter</sup> They shall be addressed to the Federal Data Protection and Information Commissioner (FDPIC) if they relate to the FDPIC’s management or budget; motions are excluded.[^125]
 
-<sup>5</sup> In the case of procedural requests made to the offices of the councils and to the federal courts, Articles 120–125 apply by analogy.[^125]
+<sup>5</sup> In the case of procedural requests made to the offices of the councils and to the federal courts, Articles 120–125 apply by analogy.[^126]
 
 ###### Art. 119 General procedural provisions for procedural requests
 
 <sup>1</sup> Procedural requests may be submitted by the majority of the members of a committee, as well as by a parliamentary group or an assembly member during a parliamentary session.
 
-<sup>2</sup> If a procedural request relates to more than one material or formal point, a separate discussion and vote may be held on each point.[^126]
+<sup>2</sup> If a procedural request relates to more than one material or formal point, a separate discussion and vote may be held on each point.[^127]
 
-<sup>3</sup> The wording of a procedural request may not be altered after its submission; Article 121 paragraph 4 letter b is reserved.[^127]
+<sup>3</sup> The wording of a procedural request may not be altered after its submission; Article 121 paragraph 4 letter b is reserved.[^128]
 
-<sup>4</sup> ...[^128]
+<sup>4</sup> ...[^129]
 
 <sup>5</sup>
 
 A procedural request made by a council member or a parliamentary group shall be abandoned without a council decision if:
 
 - a. the council has not finished dealing with the procedural request within two years of its submission; or
-- b. the author leaves the council and no other assembly member takes up the procedural request during the first week of the following session.[^129]
+- b. the author leaves the council and no other assembly member takes up the procedural request during the first week of the following session.[^130]
 
-<sup>6</sup> ...[^130]
+<sup>6</sup> ...[^131]
 
 ### Section 2 Motions
 
@@ -1351,13 +1361,13 @@ A procedural request made by a council member or a parliamentary group shall be 
 
 <sup>3</sup> A motion shall be inadmissible if it seeks to influence an administrative ruling or an appeal decision that must be taken as part of a procedure regulated by the law.
 
-###### Art. 121[^131] Procedure in the Assembly
+###### Art. 121[^132] Procedure in the Assembly
 
 <sup>1</sup> The Federal Council shall normally propose the acceptance or rejection of a motion by the start of the next ordinary session following its submission. It shall submit its proposal in relation to a committee motion that is submitted less than a month before the start of the next ordinary session by the start of the session following the next session.
 
-<sup>1bis</sup> If identical motions have been submitted by committees of both councils no later than one week before the next ordinary or extraordinary session, the Federal Council shall submit its proposal by the time the motion is discussed in that session.[^132]
+<sup>1bis</sup> If identical motions have been submitted by committees of both councils no later than one week before the next ordinary or extraordinary session, the Federal Council shall submit its proposal by the time the motion is discussed in that session.[^133]
 
-<sup>1ter</sup> Committee motions that request the Federal Council to enact or amend an ordinance based on Article 184 paragraph 3 or Article 185 paragraph 3 of the Federal Constitution or on a statutory authorisation to deal with a crisis in accordance with Annex 2 shall be placed on the agenda of the next or current ordinary or extraordinary session. The Federal Council shall submit its proposal in writing or orally.[^133]
+<sup>1ter</sup> Committee motions that request the Federal Council to enact or amend an ordinance based on Article 184 paragraph 3 or Article 185 paragraph 3 of the Federal Constitution or on a statutory authorisation to deal with a crisis in accordance with Annex 2 shall be placed on the agenda of the next or current ordinary or extraordinary session. The Federal Council shall submit its proposal in writing or orally.[^134]
 
 <sup>2</sup> If one council rejects a motion, the motion is regarded as having been dealt with. If the council to which the motion has been submitted approves the same, the motion goes to the other council.
 
@@ -1374,9 +1384,9 @@ If the second council makes an amendment, the first council may in the second co
 
 - a. agree to the amendment;
 - b. stand by its decision to accept the motion in its original form; or
-- c. irrevocably reject the motion.[^134]
+- c. irrevocably reject the motion.[^135]
 
-<sup>4bis</sup> If the first council in the second consideration stands by its decision to accept the motion in its original form, the second council may agree to this decision or irrevocably reject the motion.[^135]
+<sup>4bis</sup> If the first council in the second consideration stands by its decision to accept the motion in its original form, the second council may agree to this decision or irrevocably reject the motion.[^136]
 
 <sup>5</sup>
 
@@ -1385,18 +1395,18 @@ A motion accepted by the first council without the agreement of the second counc
 - a. it relates to organisational or procedural issues of the council to which it has been submitted; or
 - b. it is a committee motion and an identical committee motion is accepted in the other council.
 
-###### Art. 122[^136] Procedure for approved motions
+###### Art. 122[^137] Procedure for approved motions
 
-<sup>1</sup> If a motion is still pending after two years, the Federal Council shall report to the Federal Assembly each year on what it has done in relation thereto and on how it intends to fulfil the mandate.[^137]
+<sup>1</sup> If a motion is still pending after two years, the Federal Council shall report to the Federal Assembly each year on what it has done in relation thereto and on how it intends to fulfil the mandate.[^138]
 
 <sup>1bis</sup>
 
 The Federal Council shall report immediately if:
 
 - a. a committee motion requesting the amendment of a Federal Council ordinance that has been in force for less than one year or of a draft Federal Council ordinance is still pending after six months; or
-- b. a committee motion requesting the enactment or amendment of an ordinance based on Article 184 paragraph 3 or Article 185 paragraph 3 of the Federal Constitution or on a statutory authorisation to manage a crisis in accordance with Annex 2 is still pending after the deadline for reporting provided for in the motion text has expired.[^138]
+- b. a committee motion requesting the enactment or amendment of an ordinance based on Article 184 paragraph 3 or Article 185 paragraph 3 of the Federal Constitution or on a statutory authorisation to manage a crisis in accordance with Annex 2 is still pending after the deadline for reporting provided for in the motion text has expired.[^139]
 
-<sup>1ter</sup> The Federal Council's report shall be forwarded to the relevant committees.[^139]
+<sup>1ter</sup> The Federal Council's report shall be forwarded to the relevant committees.[^140]
 
 <sup>2</sup> A committee or the Federal Council shall request that a motion be closed if its mandate has been fulfilled. The request shall be addressed to both councils unless the motion relates to issues of the organisation or procedure of a specific council.
 
@@ -1421,7 +1431,7 @@ A postulate mandates the Federal Council to examine and report on whether to sub
 
 ###### Art. 124 Procedure
 
-<sup>1</sup> The Federal Council shall normally propose the acceptance or rejection of postulates before the start of the next session. When a committee postulate is submitted less than a month before the start of the next ordinary session, it shall submit its proposal by the start of the session following the next session.[^140]
+<sup>1</sup> The Federal Council shall normally propose the acceptance or rejection of postulates before the start of the next session. When a committee postulate is submitted less than a month before the start of the next ordinary session, it shall submit its proposal by the start of the session following the next session.[^141]
 
 <sup>2</sup> The postulate shall be accepted if either council approves it.
 
@@ -1447,9 +1457,9 @@ A postulate mandates the Federal Council to examine and report on whether to sub
 
 ## Chapter 7 Procedure for Petitions and Submissions
 
-### Section 1 Petitions[^141]
+### Section 1 Petitions[^142]
 
-###### Art. 126[^142] General Provisions
+###### Art. 126[^143] General Provisions
 
 <sup>1</sup> The responsible committee in each council shall decide whether to endorse a petition or whether it shall request its council not to endorse the petition.
 
@@ -1464,11 +1474,11 @@ The presidents of the committees responsible for the preliminary examination in 
 - a. its aim cannot be achieved by a parliamentary initiative, a procedural request or a proposal;
 - b. its content is clearly absurd, querulous or offensive.
 
-###### Art. 127[^143] Committee decision to endorse a petition
+###### Art. 127[^144] Committee decision to endorse a petition
 
 If the committee endorses a petition, it shall take up the matter to which the petition relates by preparing a parliamentary initiative or a procedural request.
 
-###### Art. 128[^144] Committee decision to not to endorse a petition
+###### Art. 128[^145] Committee decision to not to endorse a petition
 
 <sup>1</sup>
 
@@ -1480,13 +1490,13 @@ The committee shall request its council not to endorse the petition if it:
 
 <sup>2</sup> If the council disregards the proposal of the committee and endorses the petition, it shall refer the petition and mandate back to the committee and instruct the committee to take up the matter in a parliamentary initiative or a procedural request.
 
-### Section 2 Submissions[^145]
+### Section 2 Submissions[^146]
 
 ###### Art. 129
 
 A submission on the conduct of business and on the financial policy of the Federal Council, the Federal Administration, the federal courts or of other persons entrusted with tasks by the Confederation shall be allocated to the Control or Finance Committees for a direct response.
 
-## Chapter 8[^146] Procedure for Objections to Treaties between Cantons or between Cantons and Foreign States
+## Chapter 8[^147] Procedure for Objections to Treaties between Cantons or between Cantons and Foreign States
 
 ###### Art. 129a
 
@@ -1494,7 +1504,7 @@ A submission on the conduct of business and on the financial policy of the Feder
 
 <sup>2</sup> If a Canton files an objection, the responsible committee of the first council shall submit to its council the draft of a simple federal decree on the approval of the treaty.
 
-# Title 6 Elections and Verification of Elections, and Declaration of Inability to Discharge the Duties of Office[^147]
+# Title 6 Elections and Verification of Elections, and Declaration of Inability to Discharge the Duties of Office[^148]
 
 ## Chapter 1 General Provisions on Elections
 
@@ -1539,7 +1549,7 @@ Excluded from the election are:
 
 ###### Art. 133 Election to vacant seats
 
-<sup>1</sup> Elections in respect of vacant seats are normally held in the session following receipt of the letter of resignation of the member, following a member unexpectedly vacating his or her seat or following the declaration that the member is unable to discharge his or her duties of office.[^148]
+<sup>1</sup> Elections in respect of vacant seats are normally held in the session following receipt of the letter of resignation of the member, following a member unexpectedly vacating his or her seat or following the declaration that the member is unable to discharge his or her duties of office.[^149]
 
 <sup>2</sup> The newly elected member assumes office at the latest two months after his or her election.
 
@@ -1600,7 +1610,7 @@ The Federal Assembly shall conduct other elections provided for by the Constitut
 
 <sup>3</sup> The United Federal Assembly shall decide by secret ballot and by a majority of its voting members whether the election is to be confirmed or not. If the election is rejected, the nominating authority must hold a new election.
 
-## Chapter 6[^149] Declaration that a Federal Councillor or the Federal Chancellor is unable to Discharge the Duties of Office
+## Chapter 6[^150] Declaration that a Federal Councillor or the Federal Chancellor is unable to Discharge the Duties of Office
 
 ###### Art. 140a
 
@@ -1633,20 +1643,20 @@ Inability to discharge the duties of office must be presumed if the following re
 In the dispatch, the Federal Council shall provide justification for the bill and if necessary comment on the individual provisions. In addition, it shall explain the following points in particular, on condition that it is possible to provide a substantial amount of information thereon:
 
 - the legal background, the consequences for constitutional rights, compatibility with superior law and the relationship with European law;
-- a<sup>bis</sup>.<sup>[^150]</sup> the use of Switzerland’s room for manoeuvre in adopting international law;
-- a<sup>ter</sup>.[^151] the observance of the principle of subsidiarity in the allocation and performance of state tasks and the impact of the bill on communes, towns and cities, urban agglomerations and mountain areas;
-- a<sup>quater</sup>.[^152] any examination of time limit on the bill;
+- a<sup>bis</sup>.<sup>[^151]</sup> the use of Switzerland’s room for manoeuvre in adopting international law;
+- a<sup>ter</sup>.[^152] the observance of the principle of subsidiarity in the allocation and performance of state tasks and the impact of the bill on communes, towns and cities, urban agglomerations and mountain areas;
+- a<sup>quater</sup>.[^153] any examination of time limit on the bill;
 - b. the delegation of powers provided for in a draft act;
 - c. the points of view debated in the preliminary stages of the legislative process and their alternatives and the related position of the Federal Council;
 - d. the planned implementation of the enactment, the planned evaluation of its implementation and the assessment of the planned implementation that took place in the preliminary stages of the legislative process;
 - e. the coordination of tasks and funding;
-- f.[^153] the consequences for staffing and finances of the bill and its implementation for the federal government, cantons and communes, the methods for meeting the costs and the cost-benefit ratio;
-- g.[^154] the consequences for the economy, society, the environment and future generations;
-- g<sup>bis</sup>.[^155] the safeguarding of the responsibility and room for manoeuvre of the private individuals affected by a regulation;
-- g<sup>ter</sup>.[^156] the impact on the need for information and communication technologies and the related expenditure;
-- h.[^157] the position of the bill in relation to the planning of legislation and the financial plan;
+- f.[^154] the consequences for staffing and finances of the bill and its implementation for the federal government, cantons and communes, the methods for meeting the costs and the cost-benefit ratio;
+- g.[^155] the consequences for the economy, society, the environment and future generations;
+- g<sup>bis</sup>.[^156] the safeguarding of the responsibility and room for manoeuvre of the private individuals affected by a regulation;
+- g<sup>ter</sup>.[^157] the impact on the need for information and communication technologies and the related expenditure;
+- h.[^158] the position of the bill in relation to the planning of legislation and the financial plan;
 - i. the consequences for gender equality;
-- j.[^158] the consequences of the bill for the Swiss living abroad.
+- j.[^159] the consequences of the bill for the Swiss living abroad.
 
 ###### Art. 142 Budget, updates and the state accounts
 
@@ -1654,17 +1664,17 @@ In the dispatch, the Federal Council shall provide justification for the bill an
 
 The Federal Council shall submit to the Federal Assembly:
 
-- a.[^159] the draft for the Federal Budget;
+- a.[^160] the draft for the Federal Budget;
 - b. the drafts for the ordinary updates and additional credits, two months prior to the start of the session in which they are to be considered;
 - c. the state accounts, every year two months prior to the start of the session in which they are to be considered.
 
-<sup>2</sup> It shall accept the drafts for the budget as well as the accounts of the Federal Assembly, the federal courts, the Federal Audit Office, the Office of the Attorney General of Switzerland, the Supervisory Authority for the Office of the Attorney General of Switzerland and the FDPIC without modification and incorporate them into its draft budget and the state accounts.[^160]
+<sup>2</sup> It shall accept the drafts for the budget as well as the accounts of the Federal Assembly, the federal courts, the Federal Audit Office, the Office of the Attorney General of Switzerland, the Supervisory Authority for the Office of the Attorney General of Switzerland and the FDPIC without modification and incorporate them into its draft budget and the state accounts.[^161]
 
-<sup>3</sup> The Federal Supreme Court is responsible for presenting the draft budget and the draft accounts of the federal courts to the Federal Assembly. The Administration Delegation of the Federal Assembly is responsible for presenting the draft budget and accounts of the Federal Assembly, the Finance Delegation for presenting the draft budget and accounts of the Federal Audit Office, and the Supervisory Authority for the Office of the Attorney General of Switzerland for itself and for the Office of the Attorney General of Switzerland. The FDPIC shall present the draft of its budget and its accounts to the Federal Assembly.[^161] [^162]
+<sup>3</sup> The Federal Supreme Court is responsible for presenting the draft budget and the draft accounts of the federal courts to the Federal Assembly. The Administration Delegation of the Federal Assembly is responsible for presenting the draft budget and accounts of the Federal Assembly, the Finance Delegation for presenting the draft budget and accounts of the Federal Audit Office, and the Supervisory Authority for the Office of the Attorney General of Switzerland for itself and for the Office of the Attorney General of Switzerland. The FDPIC shall present the draft of its budget and its accounts to the Federal Assembly.[^162] [^163]
 
-<sup>4</sup> The Federal Council shall arrange for projections on the expected annual return to be issued as per 30 June and 30 September. It shall notify the Finance Committees thereof.[^163]
+<sup>4</sup> The Federal Council shall arrange for projections on the expected annual return to be issued as per 30 June and 30 September. It shall notify the Finance Committees thereof.[^164]
 
-###### Art. 143[^164] Financial Plan
+###### Art. 143[^165] Financial Plan
 
 <sup>1</sup> The Financial Plan covers the three years following the year to which the budget relates.
 
@@ -1682,15 +1692,15 @@ The Federal Council shall submit to the Federal Assembly:
 
 <sup>2</sup> The Federal Council shall submit to the Federal Assembly the reports on the conduct of its business in the previous year two months before the start of the session in which they are to be considered.
 
-<sup>3</sup> In its annual report, the Federal Council presents the main aspects of its activities during the financial year. It provides information on whether the main annual objectives for the financial year have been achieved, on the implementation of the legislature plan and of the legislative programme and on the status of the indicators relevant to the general assessment of the situation and the verification of the achievement of objectives. It must justify any divergences from the planned objectives as well as any unplanned activities.[^165]
+<sup>3</sup> In its annual report, the Federal Council presents the main aspects of its activities during the financial year. It provides information on whether the main annual objectives for the financial year have been achieved, on the implementation of the legislature plan and of the legislative programme and on the status of the indicators relevant to the general assessment of the situation and the verification of the achievement of objectives. It must justify any divergences from the planned objectives as well as any unplanned activities.[^166]
 
 ###### Art. 145 Procedure for the annual report
 
-<sup>1</sup> The President of the Confederation is responsible for presenting the report of the Federal Council on the conduct of its business to the Assembly, unless the standing orders of the councils provide otherwise.[^166]
+<sup>1</sup> The President of the Confederation is responsible for presenting the report of the Federal Council on the conduct of its business to the Assembly, unless the standing orders of the councils provide otherwise.[^167]
 
 <sup>2</sup> The Federal Assembly shall approve the report by means of a simple Federal Decree.
 
-###### Art. 146[^167] Legislature plan
+###### Art. 146[^168] Legislature plan
 
 <sup>1</sup> At the start of each legislature period, the Federal Council shall submit to the Federal Assembly a dispatch on the legislature plan and a draft simple federal decree on the legislature plan.
 
@@ -1700,7 +1710,7 @@ The Federal Council shall submit to the Federal Assembly:
 
 <sup>4</sup> The dispatch shall present the legislature financial plan. This shall set out the financial requirements for the legislature period, and indicate how the requirements are to be met. The objectives and measures of the legislature plan and the legislature financial plan shall be coordinated with each other in terms of subject matter and time scheduling.
 
-###### Art. 147[^168] Procedure for the legislature plan
+###### Art. 147[^169] Procedure for the legislature plan
 
 <sup>1</sup> The two councils shall consider the legislature plan in two successive sessions.
 
@@ -1719,9 +1729,9 @@ The standing orders of the councils may provide that:
 
 <sup>3</sup> The Federal Council shall submit a regular report to the Federal Assembly on Switzerland’s foreign policy.
 
-<sup>3bis</sup> It shall report regularly to the Federal Assembly on the achievement of the strategic goals laid down for the units that have become autonomous in accordance with Article 8 paragraph 5 of the Government and Administration Organisation Act of 21 March 1997[^169].[^170]
+<sup>3bis</sup> It shall report regularly to the Federal Assembly on the achievement of the strategic goals laid down for the units that have become autonomous in accordance with Article 8 paragraph 5 of the Government and Administration Organisation Act of 21 March 1997[^170].[^171]
 
-<sup>3ter</sup> Once the European Commission’s legislative proposal for the multiannual financial framework of the European Union has been made available, the Federal Council shall submit a planning report to the Federal Assembly on all its intended associations with the programmes and agencies of the European Union in areas outside of access to the internal market.[^171]
+<sup>3ter</sup> Once the European Commission’s legislative proposal for the multiannual financial framework of the European Union has been made available, the Federal Council shall submit a planning report to the Federal Assembly on all its intended associations with the programmes and agencies of the European Union in areas outside of access to the internal market.[^172]
 
 <sup>4</sup> The Federal Assembly may also take decisions in principle and planning decisions on important plans and reports in the form of a simple federal decree or a federal decree.
 
@@ -1748,7 +1758,7 @@ The committees and the sub-committees appointed by them are, for the fulfilment 
 They have no right to information:
 
 - a. from the joint reporting procedure or the deliberations in Federal Council meetings;
-- b. that is classified as secret in the interests of state security or the intelligence services or the disclosure of which to unauthorised persons may be seriously detrimental to national interests.[^172]
+- b. that is classified as secret in the interests of state security or the intelligence services or the disclosure of which to unauthorised persons may be seriously detrimental to national interests.[^173]
 
 <sup>3</sup> They shall take appropriate precautions to ensure the preservation of secrecy. They may in particular provide that information that is subject to official secrecy in terms of Article 8 is passed on to only one sub-committee.
 
@@ -1766,7 +1776,7 @@ They have no right to information:
 
 <sup>2</sup> If an ordinance requires to be amended or enacted following the adoption of an enactment of the Federal Assembly, the committee shall decide in the vote on the bill in its entirety whether it wishes to be consulted.
 
-<sup>2bis</sup> The Federal Council shall consult the relevant committees on the draft ordinances and amendments to ordinances that it issues on the basis of Article 185 paragraph 3 of the Federal Constitution or on the basis of a statutory authorisation to deal with a crisis in accordance with Annex 2. If the draft contains information classified as ‘confidential’ or ‘secret’, it shall inform the Finance Delegation and the Control Delegation instead.[^173]
+<sup>2bis</sup> The Federal Council shall consult the relevant committees on the draft ordinances and amendments to ordinances that it issues on the basis of Article 185 paragraph 3 of the Federal Constitution or on the basis of a statutory authorisation to deal with a crisis in accordance with Annex 2. If the draft contains information classified as ‘confidential’ or ‘secret’, it shall inform the Finance Delegation and the Control Delegation instead.[^174]
 
 <sup>3</sup> The Federal Council shall inform the Federal Assembly of the ordinances that it is preparing.
 
@@ -1776,28 +1786,28 @@ They have no right to information:
 
 <sup>2</sup> The Federal Council shall inform the Presiding Colleges of the councils and the committees responsible for foreign policy regularly, comprehensively and in good time of important foreign policy developments. The committees responsible for foreign policy shall also pass on this information to other committees involved in foreign policy related matters.
 
-<sup>3</sup> The Federal Council shall consult the committees responsible for foreign policy on important plans, on planned changes to the number of Switzerland’s diplomatic and consular representations abroad, and on the guidelines and directives relating to mandates for important international negotiations before it decides on or amends the same. It shall inform these committees of the status of its plans and of the progress made in negotiations.[^174]
+<sup>3</sup> The Federal Council shall consult the committees responsible for foreign policy on important plans, on planned changes to the number of Switzerland’s diplomatic and consular representations abroad, and on the guidelines and directives relating to mandates for important international negotiations before it decides on or amends the same. It shall inform these committees of the status of its plans and of the progress made in negotiations.[^175]
 
 <sup>3bis</sup>
 
 The Federal Council shall consult the committees responsible before it:
 
 - a. provisionally applies an international treaty that must be concluded or approved by the Federal Assembly; or
-- b. urgently withdraws from an international treaty when any withdrawal should be approved by the Federal Assembly.[^175]
+- b. urgently withdraws from an international treaty when any withdrawal should be approved by the Federal Assembly.[^176]
 
-<sup>3ter</sup> If the committees of both councils are against provisional application or immediate withdrawal, the Federal Council shall refrain therefrom.[^176]
+<sup>3ter</sup> If the committees of both councils are against provisional application or immediate withdrawal, the Federal Council shall refrain therefrom.[^177]
 
 <sup>4</sup> In urgent cases, the Federal Council shall consult the presidents of the committees responsible for foreign policy. The presidents shall inform their committees without delay.
 
 <sup>5</sup> The committees responsible for foreign policy or other relevant committees may request that they be informed or consulted by the Federal Council.
 
-###### Art. 153[^177] Rights to information of the supervisory committees
+###### Art. 153[^178] Rights to information of the supervisory committees
 
 <sup>1</sup> In addition to the rights to information under Article 150, the supervisory committees have the right to deal directly with any authorities, offices and other agencies entrusted with the tasks of the Confederation and to obtain the information and documents from them that they require in application of Article 156. They may assign the responsibility for individual investigations to their secretariat.
 
-<sup>2</sup> They may obtain information and documents from persons and offices outside the Federal Administration, provided this is necessary for the fulfilment of their supervisory control. Persons outside the Federal Administration who were previously in the service of the Confederation remain subject to Article 156. The right to refuse to testify under Article 42 of the Federal Act of 4 December 1947[^178] on Federal Civil Procedure applies by analogy.
+<sup>2</sup> They may obtain information and documents from persons and offices outside the Federal Administration, provided this is necessary for the fulfilment of their supervisory control. Persons outside the Federal Administration who were previously in the service of the Confederation remain subject to Article 156. The right to refuse to testify under Article 42 of the Federal Act of 4 December 1947[^179] on Federal Civil Procedure applies by analogy.
 
-<sup>3</sup> They may summon persons required to provide information by means of a ruling issued by the committee president in analogous application of the Article 49, 50 and 201–209 the Criminal Procedure Code[^179] and, in the event that such persons fail to appear without excuse, have them brought before the committees by federal or cantonal police officers.
+<sup>3</sup> They may summon persons required to provide information by means of a ruling issued by the committee president in analogous application of the Article 49, 50 and 201–209 the Criminal Procedure Code[^180] and, in the event that such persons fail to appear without excuse, have them brought before the committees by federal or cantonal police officers.
 
 <sup>4</sup> An objection may be filed against rulings on summonses or enforced appearances within ten days with the president of the council to which the committee president making the decision belongs. The objection has no suspensive effect. If the council president holds that the ruling is unlawful or unreasonable, he or she may award the person making the objection compensation in satisfaction. The decision on the objection is final.
 
@@ -1824,11 +1834,11 @@ For the purpose of fulfilling their duties, the delegations to the supervisory c
   to obtain:
   - 1. minutes of Federal Council meetings,
   - 2. documents that are classified as secret in the interests of state security or the intelligence services or the disclosure of which to unauthorised persons may be seriously detrimental to national interests;
-- b. to question persons as witnesses; Article 153 paragraphs 3 and 4 applies by analogy to summonses and enforced appearances.[^180]
+- b. to question persons as witnesses; Article 153 paragraphs 3 and 4 applies by analogy to summonses and enforced appearances.[^181]
 
-<sup>3</sup> All Federal Council decisions including the proposals and accompanying reports shall be notified to the Finance Delegation and the Control Delegation as they are made. They shall jointly specify the details on service, inspection and safekeeping.[^181]
+<sup>3</sup> All Federal Council decisions including the proposals and accompanying reports shall be notified to the Finance Delegation and the Control Delegation as they are made. They shall jointly specify the details on service, inspection and safekeeping.[^182]
 
-###### Art. 154a[^182] Effect of investigations by the Control Delegation on other procedures and enquiries
+###### Art. 154a[^183] Effect of investigations by the Control Delegation on other procedures and enquiries
 
 <sup>1</sup> Federal disciplinary or administrative investigations relating to persons or circumstances that are the subject of an investigation by the Control Delegation may only be commenced or continued with the authorisation of the Control Delegation.
 
@@ -1846,7 +1856,7 @@ For the purpose of fulfilling their duties, the delegations to the supervisory c
 
 <sup>3</sup> If an investigation is directed solely or mainly towards one person, that person may be interviewed only as a person providing information.
 
-<sup>4</sup> Witnesses must be reminded of their duty to give evidence and their obligation to tell the truth, and persons providing information of their right to refuse to give information. The right to refuse to testify in terms of Article 42 paragraph 1 of the Federal Act of 4 December 1947<sup>[^183]</sup> on Federal Civil Procedure is reserved.
+<sup>4</sup> Witnesses must be reminded of their duty to give evidence and their obligation to tell the truth, and persons providing information of their right to refuse to give information. The right to refuse to testify in terms of Article 42 paragraph 1 of the Federal Act of 4 December 1947<sup>[^184]</sup> on Federal Civil Procedure is reserved.
 
 <sup>5</sup> In order to maintain a record of the proceedings, the hearings shall be recorded on audio tape. The transcript of the tape shall be signed by the persons interviewed.
 
@@ -1856,7 +1866,7 @@ For the purpose of fulfilling their duties, the delegations to the supervisory c
 
 <sup>1</sup> Persons in the service of the Confederation are obliged to provide information completely and truthfully and to indicate all useful documents.
 
-<sup>2</sup> The right to refuse to testify in terms of Article 42 Paragraph 1 of the Federal Act of 4 December 1947[^184] on Federal Civil Procedure is applicable by analogy.
+<sup>2</sup> The right to refuse to testify in terms of Article 42 Paragraph 1 of the Federal Act of 4 December 1947[^185] on Federal Civil Procedure is applicable by analogy.
 
 <sup>3</sup> Persons in the service of the Confederation may not suffer any prejudice as a result of making truthful statements to a committee. No proceedings may be taken against them based on statements made to a committee without the prior consultation of the committee concerned.
 
@@ -1894,7 +1904,7 @@ The authority concerned shall have the opportunity to express its opinion before
 
 The Federal Chancellor is responsible for matters relating to the business of the Federal Chancellery in the Assembly and in the committees.
 
-# Title 8 Procedural Relations between the Federal Assembly and the Federal Courts and Supervisory Authority for the Office of the Attorney General of Switzerland[^185]
+# Title 8 Procedural Relations between the Federal Assembly and the Federal Courts and Supervisory Authority for the Office of the Attorney General of Switzerland[^186]
 
 ###### Art. 162
 
@@ -1913,7 +1923,7 @@ The following provisions on procedural relations between the Federal Assembly an
 
 <sup>4</sup> The committees shall allow the federal courts the opportunity to express their views where a bill subject to their preliminary examination relates to the competencies, the organisation or the administration of the federal courts.
 
-<sup>5</sup> Paragraphs 1–4 apply by analogy to the Supervisory Authority for the Office of the Attorney General of Switzerland and the FDPIC.[^186]
+<sup>5</sup> Paragraphs 1–4 apply by analogy to the Supervisory Authority for the Office of the Attorney General of Switzerland and the FDPIC.[^187]
 
 # Title 9 Parliamentary Investigation Committee
 
@@ -1949,7 +1959,7 @@ The following provisions on procedural relations between the Federal Assembly an
 
 <sup>4</sup> Persons questioned by the investigating officer have the right to refuse to make a statement or to hand over documents. In such cases, such persons shall be interviewed by the investigation committee.
 
-<sup>5</sup> For the gathering of evidence, Articles 42–48 and 51–54 of the Federal Act of 4 December 1947[^187] on Federal Civil Procedure apply by analogy, provided there is no provision to the contrary in this Act.
+<sup>5</sup> For the gathering of evidence, Articles 42–48 and 51–54 of the Federal Act of 4 December 1947[^188] on Federal Civil Procedure apply by analogy, provided there is no provision to the contrary in this Act.
 
 ###### Art. 167 Rights of the Federal Council
 
@@ -1979,11 +1989,11 @@ The following provisions on procedural relations between the Federal Assembly an
 
 <sup>2</sup> After the submission of the report, the general provisions on the confidentiality of committee meetings apply.
 
-<sup>3</sup> The president and the vice-president of the investigation committee, or if they are no longer members of the council, the president and the vice-president of the Control Delegation shall decide on applications to inspect files during the protective period that applies in terms of Articles 9–12 of the Archiving Act of 26 June 1998[^188].
+<sup>3</sup> The president and the vice-president of the investigation committee, or if they are no longer members of the council, the president and the vice-president of the Control Delegation shall decide on applications to inspect files during the protective period that applies in terms of Articles 9–12 of the Archiving Act of 26 June 1998[^189].
 
 ###### Art. 170 Perjury by witnesses and expert witnesses
 
-<sup>1</sup> Any person who appears as a witness in proceedings before the investigation committee and gives false evidence or appears as an expert witness and provides a false report or a false expert opinion shall be liable to the penalties provided under Article 307 of the Swiss Criminal Code[^189].
+<sup>1</sup> Any person who appears as a witness in proceedings before the investigation committee and gives false evidence or appears as an expert witness and provides a false report or a false expert opinion shall be liable to the penalties provided under Article 307 of the Swiss Criminal Code[^190].
 
 <sup>2</sup> Any person who refuses without lawful reason to make a statement or to hand over documents shall be liable to the penalties provided under Article 292 of the Swiss Criminal Code.
 
@@ -1995,7 +2005,7 @@ The following provisions on procedural relations between the Federal Assembly an
 
 <sup>2</sup> The appointment of an investigation committee shall not prevent the conduct of civil or administrative court proceedings or of preliminary investigations and court proceedings under criminal law.
 
-<sup>3</sup> Disciplinary[^190] or administrative inquiries at federal level that relate to matters or persons that are or have been the subject of a parliamentary investigation may only be initiated with the authorisation of the investigation committee. Ongoing proceedings must be suspended until the investigation committee authorises their continuation.
+<sup>3</sup> Disciplinary[^191] or administrative inquiries at federal level that relate to matters or persons that are or have been the subject of a parliamentary investigation may only be initiated with the authorisation of the investigation committee. Ongoing proceedings must be suspended until the investigation committee authorises their continuation.
 
 <sup>4</sup> In the event of any dispute as to whether authorisation is required, the investigation committee decides. If the investigation committee has been disbanded, the president and the vice-president of the Control Delegation decide.
 
@@ -2003,7 +2013,7 @@ The following provisions on procedural relations between the Federal Assembly an
 
 ###### Art. 172 Repeal and amendment of current legislation
 
-The repeal and the amendment of the current legislation are regulated in the Annex[^191].
+The repeal and the amendment of the current legislation are regulated in the Annex[^192].
 
 ###### Art. 173 Transitional provisions
 
@@ -2025,17 +2035,17 @@ The previous law also applies to business that is pending in either council on t
 
 Articles 163–171 apply to parliamentary investigation committees that are appointed after the date on which this Act comes into force.
 
-### 5.[^192] Transitional provision relating to Art. 40a (Judiciary Committee)
+### 5.[^193] Transitional provision relating to Art. 40a (Judiciary Committee)
 
 <sup>1</sup> The Judiciary Committee is responsible for the initial appointment of judges to the divisions of the Federal Administrative Court.
 
 <sup>2</sup> In making the appointments, appropriate account shall be taken of the specialist knowledge of the judges and the official languages shall be taken.
 
-### 6. [^193] Transitional provision relating to Art. 86 para. 4, 97 para. 2 and 101 para. 2 and 3 (Popular Initiatives)
+### 6. [^194] Transitional provision relating to Art. 86 para. 4, 97 para. 2 and 101 para. 2 and 3 (Popular Initiatives)
 
 The amendments to Articles 86 paragraph 4, 97 paragraph 2 and 101 paragraphs 2 and 3 apply to popular initiatives in respect of which the Federal Council has yet to submit a draft federal decree on the popular initiative to the Federal Assembly as of the commencement of the amendment to this Act of 3 October 2008.
 
-### 7.[^194] Transitional provision relating to Art. 105 para. 1<sup>bi</sup> in accordance with the Amendment of 25 September 2009 (Extension of the period for dealing with a Popular Initiative)
+### 7.[^195] Transitional provision relating to Art. 105 para. 1<sup>bi</sup> in accordance with the Amendment of 25 September 2009 (Extension of the period for dealing with a Popular Initiative)
 
 The new law applies to federal popular initiatives that are pending when the Amendment to this Act of 25 September 2009 comes into force.
 
@@ -2045,19 +2055,19 @@ The new law applies to federal popular initiatives that are pending when the Ame
 
 <sup>2</sup> The Conference for Coordination shall determine the date on which this Act comes into force.
 
-<sup>3</sup> Articles 14, 15 and 61 shall come into force at the start of the first session following the first general election to the National Council to take place after the date on which this Act comes into force.[^195] On the same date, Article 18 of the Federal Act of 17 December 1976[^196] on Political Rights (Annex[^197] No II 1) shall be repealed.
+<sup>3</sup> Articles 14, 15 and 61 shall come into force at the start of the first session following the first general election to the National Council to take place after the date on which this Act comes into force.[^196] On the same date, Article 18 of the Federal Act of 17 December 1976[^197] on Political Rights (Annex[^198] No II 1) shall be repealed.
 
-Commencement Date: 1 Dec. 2003[^198]
+Commencement Date: 1 Dec. 2003[^199]
 
-# Transitional Provision relating to the Amendment of 5 October 2007[^199]
+# Transitional Provision relating to the Amendment of 5 October 2007[^200]
 
 Article 122 applies in its new version of 5 October 2007 to motions that have not yet been adopted by both councils at the time at which this amendment takes effect.
 
-# Transitional Provision relating to the Amendment of 17 June 2011[^200]
+# Transitional Provision relating to the Amendment of 17 June 2011[^201]
 
 The previous law applies when dealing with applications to lift immunity and similar applications that were pending when the Amendment to this Act of 17 June 2011 came into force.
 
-# Transitional Provision relating to Articles 109 paragraphs 2 and 3<sup>bis</sup> and 116 paragraph 3<sup>bis</sup> in accordance with the Amendment of 21 June 2013[^201]
+# Transitional Provision relating to Articles 109 paragraphs 2 and 3<sup>bis</sup> and 116 paragraph 3<sup>bis</sup> in accordance with the Amendment of 21 June 2013[^202]
 
 The previous law applies to parliamentary initiatives and cantonal initiatives that have already been assigned to a committee for preliminary examination when this amendment comes into force.
 
@@ -2071,9 +2081,9 @@ I
 
 Following enactments are repealed:
 
-- 1. Guarantee Act of 26 March 1934[^202].
-- 2. Decree the Federal Assembly of 15 November 1848[^203] relating to Oath of Office sworn by the Supreme Federal Authorities.
-- 3. Parliamentary Procedure Act of 23 March 1962[^204]. Article 8<sup>septies</sup> remains in force until Article 61 of the Parliament Act comes into force (Art. 174 para. 3).
+- 1. Guarantee Act of 26 March 1934[^203].
+- 2. Decree the Federal Assembly of 15 November 1848[^204] relating to Oath of Office sworn by the Supreme Federal Authorities.
+- 3. Parliamentary Procedure Act of 23 March 1962[^205]. Article 8<sup>septies</sup> remains in force until Article 61 of the Parliament Act comes into force (Art. 174 para. 3).
 
 II
 
@@ -2085,12 +2095,12 @@ Annex 2
 
 The following provisions contain legal authorisations to deal with a crisis:
 
-- 1. Article 55 of the Asylum Act of 26 June 1998[^205],
-- 2. Article 62 of the Debt Enforcement and Bankruptcy Act of 11 April 1889[^206],
-- 3. Articles 31–34 of the National Economic Supply Act of 17 June 2016[^207],
-- 4. Articles 6 and 7 of the Customs Tariff Act of 9 October 1986[^208],
-- 5. Article 48 of the Telecommunications Act of 30 April 1997[^209],
-- 6. Articles 6 and 7 of the Epidemics Act of 28 September 2012[^210].
+- 1. Article 55 of the Asylum Act of 26 June 1998[^206],
+- 2. Article 62 of the Debt Enforcement and Bankruptcy Act of 11 April 1889[^207],
+- 3. Articles 31–34 of the National Economic Supply Act of 17 June 2016[^208],
+- 4. Articles 6 and 7 of the Customs Tariff Act of 9 October 1986[^209],
+- 5. Article 48 of the Telecommunications Act of 30 April 1997[^210],
+- 6. Articles 6 and 7 of the Epidemics Act of 28 September 2012[^211].
 
 [^1]: SR 101
 [^2]: BBl 2001 3467
@@ -2136,169 +2146,170 @@ The following provisions contain legal authorisations to deal with a crisis:
 [^42]: Amended by No I 1 of the FA of 17 Dec. 2010 on the Participation of the Federal Assembly in the Management of Autonomous Units, in force since 1 Jan. 2012 (AS 2011 5859; BBl 2010 3377, 3413).
 [^43]: Inserted by No I 1 of the FA of 17 Dec. 2010 on the Participation of the Federal Assembly in the Management of Autonomous Units, in force since 1 Jan. 2012 (AS 2011 5859; BBl 2010 3377, 3413).
 [^44]: Inserted by No I of the FA of 17 March 2023 (Improvements in the Organisation and Procedures of Parliament, Especially in Crisis Situations), in force since 4 Dec. 2023 (AS 2023 483; BBl 2022 301, 433).
-[^45]: Inserted by No I of the FA of 17 March 2023 (Improvements in the Organisation and Procedures of Parliament, Especially in Crisis Situations), in force since 4 Dec. 2023 (AS 2023 483; BBl 2022 301, 433).
-[^46]: Amended by No I of the FA of 21 June 2013 (Improvements in the Organisation and Procedures of Parliament), in force since 25 Nov. 2013 (AS 2013 3687; BBl 2011 6793, 6829).
-[^47]: Repealed by No I of the FA of 17 March 2023 (Improvements in the Organisation and Procedures of Parliament, Especially in Crisis Situations), with effect from 4 Dec. 2023 (AS 2023 483; BBl 2022 301, 433).
-[^48]: Repealed by No I of the FA of 15 June 2018, with effect from 26 Nov. 2018 (AS 2018 3461; BBl 2017 6797, 6865).
-[^49]: Amended by No I of the FA of 17 March 2023 (Improvements in the Organisation and Procedures of Parliament, Especially in Crisis Situations), in force since 4 Dec. 2023 (AS 2023 483; BBl 2022 301, 433).
-[^50]: Inserted by No II of the FA of 13 Dec 2003, in force since 1 Aug. 2003 (AS 2003 2119; BBl 2001 4202, 2002 1181).
-[^51]: Inserted by Annex 1 No II 12 of the Data Protection Act of 25 Sept. 2020, in force since 1 Sept. 2023 (AS 2022 491; BBl 2017 6941).
-[^52]: Amended by Annex No II 2 of the Law Enforcement Authorities Act of 19 March 2010, in force since 1 Jan. 2011 (AS 2010 3267; BBl 2008 8125).
-[^53]: Amended by Annex 1 No II 12 of the Data Protection Act of 25 Sept. 2020, in force since 1 Sept. 2023 (AS 2022 491; BBl 2017 6941).
-[^54]: Amended by Annex No II 2 of the Law Enforcement Authorities Act of 19 March 2010, in force since 1 Jan. 2011 (AS 2010 3267; BBl 2008 8125).
+[^45]: Inserted by No I of the FA of 17 March 2023 (Improvements in the Organisation and Procedures of Parliament, Especially in Crisis Situations), in force since 2 March 2026 (AS 2023 483; 2026 78; BBl 2022 301, 433).
+[^46]: Inserted by No I of the FA of 17 March 2023 (Improvements in the Organisation and Procedures of Parliament, Especially in Crisis Situations), in force since 4 Dec. 2023 (AS 2023 483; BBl 2022 301, 433).
+[^47]: Amended by No I of the FA of 21 June 2013 (Improvements in the Organisation and Procedures of Parliament), in force since 25 Nov. 2013 (AS 2013 3687; BBl 2011 6793, 6829).
+[^48]: Repealed by No I of the FA of 17 March 2023 (Improvements in the Organisation and Procedures of Parliament, Especially in Crisis Situations), with effect from 4 Dec. 2023 (AS 2023 483; BBl 2022 301, 433).
+[^49]: Repealed by No I of the FA of 15 June 2018, with effect from 26 Nov. 2018 (AS 2018 3461; BBl 2017 6797, 6865).
+[^50]: Amended by No I of the FA of 17 March 2023 (Improvements in the Organisation and Procedures of Parliament, Especially in Crisis Situations), in force since 4 Dec. 2023 (AS 2023 483; BBl 2022 301, 433).
+[^51]: Inserted by No II of the FA of 13 Dec 2003, in force since 1 Aug. 2003 (AS 2003 2119; BBl 2001 4202, 2002 1181).
+[^52]: Inserted by Annex 1 No II 12 of the Data Protection Act of 25 Sept. 2020, in force since 1 Sept. 2023 (AS 2022 491; BBl 2017 6941).
+[^53]: Amended by Annex No II 2 of the Law Enforcement Authorities Act of 19 March 2010, in force since 1 Jan. 2011 (AS 2010 3267; BBl 2008 8125).
+[^54]: Amended by Annex 1 No II 12 of the Data Protection Act of 25 Sept. 2020, in force since 1 Sept. 2023 (AS 2022 491; BBl 2017 6941).
 [^55]: Amended by Annex No II 2 of the Law Enforcement Authorities Act of 19 March 2010, in force since 1 Jan. 2011 (AS 2010 3267; BBl 2008 8125).
-[^56]: Amended by Annex 1 No II 12 of the Data Protection Act of 25 Sept. 2020, in force since 1 Sept. 2023 (AS 2022 491; BBl 2017 6941).
-[^57]: Inserted by No I of the FA of 21 June 2013 (Improvements in the Organisation and Procedures of Parliament), in force since 25 Nov. 2013 (AS 2013 3687; BBl 2011 6793, 6829).
-[^58]: Amended by No I of the FA of 3 Oct. 2008 (Parliamentary Law. Miscellaneous Amendments), in force since 2 March 2009 (AS 2009 725; BBl 2008 1869, 3177).
-[^59]: Inserted by No I of the FA of 17 March 2023 (Improvements in the Organisation and Procedures of Parliament, Especially in Crisis Situations), in force since 4 Dec. 2023 (AS 2023 483; BBl 2022 301, 433).
+[^56]: Amended by Annex No II 2 of the Law Enforcement Authorities Act of 19 March 2010, in force since 1 Jan. 2011 (AS 2010 3267; BBl 2008 8125).
+[^57]: Amended by Annex 1 No II 12 of the Data Protection Act of 25 Sept. 2020, in force since 1 Sept. 2023 (AS 2022 491; BBl 2017 6941).
+[^58]: Inserted by No I of the FA of 21 June 2013 (Improvements in the Organisation and Procedures of Parliament), in force since 25 Nov. 2013 (AS 2013 3687; BBl 2011 6793, 6829).
+[^59]: Amended by No I of the FA of 3 Oct. 2008 (Parliamentary Law. Miscellaneous Amendments), in force since 2 March 2009 (AS 2009 725; BBl 2008 1869, 3177).
 [^60]: Inserted by No I of the FA of 17 March 2023 (Improvements in the Organisation and Procedures of Parliament, Especially in Crisis Situations), in force since 4 Dec. 2023 (AS 2023 483; BBl 2022 301, 433).
-[^61]: Inserted by No I of the FA of 21 June 2013 (Improvements in the Organisation and Procedures of Parliament), in force since 25 Nov. 2013 (AS 2013 3687; BBl 2011 6793, 6829).
-[^62]: Inserted by No I of the FA of 15 June 2018, in force since 2 Dec. 2019 (AS 2018 3461; BBl 2017 6797, 6865).
-[^63]: Repealed by No I of the FA of 3 Oct. 2008 (Parliamentary Law. Miscellaneous Amendments), with effect from 2 March 2009 (AS 2009 725; BBl 2008 1869, 3177).
-[^64]: Amended by No I of the FA of 3 Oct. 2008 (Parliamentary Law. Miscellaneous Amendments), in force since 2 March 2009 (AS 2009 725; BBl 2008 1869, 3177).
-[^65]: Inserted by Annex No 1 of the FA of 26 Sept. 2014 (New Management Model for the Federal Administration), in force since 1 July 2015 (AS 2015 1583; BBl 2014 767).
-[^66]: Amended by No I 2 of the FA of 17 Dec. 2010 on Safeguarding Democracy, the Rule of Law and the Capacity to Act in Extraordinary Situations, in force since 1 May 2011 (AS 2011 1381; BBl 2010 1563, 2803).
-[^67]: SR 614.0
-[^68]: Amended by No I of the FA of 17 June 2011 (Specification of the Information Rights of the Supervisory Committees), in force since 1 Nov. 2011 (AS 2011 4537; BBl 2011 1817, 1839).
-[^69]: Inserted by No I 2 of the FA of 17 Dec. 2010 on Safeguarding Democracy, the Rule of Law and the Capacity to Act in Extraordinary Situations, in force since 1 May 2011 (AS 2011 1381; BBl 2010 1563, 2803).
-[^70]: Amended by No I 2 of the FA of 17 Dec. 2010 on Safeguarding Democracy, the Rule of Law and the Capacity to Act in Extraordinary Situations, in force since 1 May 2011 (AS 2011 1381; BBl 2010 1563, 2803).
-[^71]: Amended by No I of the FA of 3 Oct. 2008 (Parliamentary Law. Miscellaneous Amendments), in force since 2 March 2009 (AS 2009 725; BBl 2008 1869, 3177).
-[^72]: Repealed by No I of the FA of 3 Oct. 2008 (Parliamentary Law. Miscellaneous Amendments), with effect from 2 March 2009 (AS 2009 725; BBl 2008 1869, 3177).
+[^61]: Inserted by No I of the FA of 17 March 2023 (Improvements in the Organisation and Procedures of Parliament, Especially in Crisis Situations), in force since 4 Dec. 2023 (AS 2023 483; BBl 2022 301, 433).
+[^62]: Inserted by No I of the FA of 21 June 2013 (Improvements in the Organisation and Procedures of Parliament), in force since 25 Nov. 2013 (AS 2013 3687; BBl 2011 6793, 6829).
+[^63]: Inserted by No I of the FA of 15 June 2018, in force since 2 Dec. 2019 (AS 2018 3461; BBl 2017 6797, 6865).
+[^64]: Repealed by No I of the FA of 3 Oct. 2008 (Parliamentary Law. Miscellaneous Amendments), with effect from 2 March 2009 (AS 2009 725; BBl 2008 1869, 3177).
+[^65]: Amended by No I of the FA of 3 Oct. 2008 (Parliamentary Law. Miscellaneous Amendments), in force since 2 March 2009 (AS 2009 725; BBl 2008 1869, 3177).
+[^66]: Inserted by Annex No 1 of the FA of 26 Sept. 2014 (New Management Model for the Federal Administration), in force since 1 July 2015 (AS 2015 1583; BBl 2014 767).
+[^67]: Amended by No I 2 of the FA of 17 Dec. 2010 on Safeguarding Democracy, the Rule of Law and the Capacity to Act in Extraordinary Situations, in force since 1 May 2011 (AS 2011 1381; BBl 2010 1563, 2803).
+[^68]: SR 614.0
+[^69]: Amended by No I of the FA of 17 June 2011 (Specification of the Information Rights of the Supervisory Committees), in force since 1 Nov. 2011 (AS 2011 4537; BBl 2011 1817, 1839).
+[^70]: Inserted by No I 2 of the FA of 17 Dec. 2010 on Safeguarding Democracy, the Rule of Law and the Capacity to Act in Extraordinary Situations, in force since 1 May 2011 (AS 2011 1381; BBl 2010 1563, 2803).
+[^71]: Amended by No I 2 of the FA of 17 Dec. 2010 on Safeguarding Democracy, the Rule of Law and the Capacity to Act in Extraordinary Situations, in force since 1 May 2011 (AS 2011 1381; BBl 2010 1563, 2803).
+[^72]: Amended by No I of the FA of 3 Oct. 2008 (Parliamentary Law. Miscellaneous Amendments), in force since 2 March 2009 (AS 2009 725; BBl 2008 1869, 3177).
 [^73]: Repealed by No I of the FA of 3 Oct. 2008 (Parliamentary Law. Miscellaneous Amendments), with effect from 2 March 2009 (AS 2009 725; BBl 2008 1869, 3177).
-[^74]: Inserted by No I of the FA of 15 June 2018, in force since 26 Nov. 2018 (AS 2018 3461; BBl 2017 6797, 6865).
-[^75]: SR 171.21
-[^76]: Inserted by No I of the FA of 16 March 2018 (Up-to-date parliamentary information and documentation services), in force since 26 Nov. 2018 (AS 2018 3547; BBl 2017 6877, 6889).
-[^77]: Inserted by No I of the FA of 1 Oct. 2021, in force from 2 Oct. 2021 to 31 Dec. 2022 (AS 2021 588; BBl 2021 2181, 2183).
-[^78]: Amended by Annex No 1 of the FA of 26 Sept. 2014 (New Management Model for the Federal Administration), in force since 1 Jan. 2016 (AS 2015 1583; BBl 2014 767).
-[^79]: Inserted by No I of the FA of 21 June 2013 (Improvements in the Organisation and Procedures of Parliament), in force since 25 Nov. 2013 (AS 2013 3687; BBl 2011 6793, 6829).
+[^74]: Repealed by No I of the FA of 3 Oct. 2008 (Parliamentary Law. Miscellaneous Amendments), with effect from 2 March 2009 (AS 2009 725; BBl 2008 1869, 3177).
+[^75]: Inserted by No I of the FA of 15 June 2018, in force since 26 Nov. 2018 (AS 2018 3461; BBl 2017 6797, 6865).
+[^76]: SR 171.21
+[^77]: Inserted by No I of the FA of 16 March 2018 (Up-to-date parliamentary information and documentation services), in force since 26 Nov. 2018 (AS 2018 3547; BBl 2017 6877, 6889).
+[^78]: Inserted by No I of the FA of 1 Oct. 2021, in force from 2 Oct. 2021 to 31 Dec. 2022 (AS 2021 588; BBl 2021 2181, 2183).
+[^79]: Amended by Annex No 1 of the FA of 26 Sept. 2014 (New Management Model for the Federal Administration), in force since 1 Jan. 2016 (AS 2015 1583; BBl 2014 767).
 [^80]: Inserted by No I of the FA of 21 June 2013 (Improvements in the Organisation and Procedures of Parliament), in force since 25 Nov. 2013 (AS 2013 3687; BBl 2011 6793, 6829).
-[^81]: Amended by No I of the FA of 15 June 2018, in force since 26 Nov. 2018 (AS 2018 3461; BBl 2017 6797, 6865).
-[^82]: Inserted by No I of the FA of 15 June 2018, in force since 26 Nov. 2018 (AS 2018 3461; BBl 2017 6797, 6865).
+[^81]: Inserted by No I of the FA of 21 June 2013 (Improvements in the Organisation and Procedures of Parliament), in force since 25 Nov. 2013 (AS 2013 3687; BBl 2011 6793, 6829).
+[^82]: Amended by No I of the FA of 15 June 2018, in force since 26 Nov. 2018 (AS 2018 3461; BBl 2017 6797, 6865).
 [^83]: Inserted by No I of the FA of 15 June 2018, in force since 26 Nov. 2018 (AS 2018 3461; BBl 2017 6797, 6865).
-[^84]: Amended by No I of the FA of 15 June 2018, in force since 26 Nov. 2018 (AS 2018 3461; BBl 2017 6797, 6865).
-[^85]: Inserted by No I of the FA of 15 June 2018, in force since 26 Nov. 2018 (AS 2018 3461; BBl 2017 6797, 6865).
-[^86]: Inserted by No I of the FA of 21 June 2013 (Improvements in the Organisation and Procedures of Parliament), in force since 25 Nov. 2013 (AS 2013 3687; BBl 2011 6793, 6829).
-[^87]: Amended by No I of the FA of 15 June 2018, in force since 26 Nov. 2018 (AS 2018 3461; BBl 2017 6797, 6865).
-[^88]: Inserted by No I of the FA of 15 June 2018, in force since 26 Nov. 2018 (AS 2018 3461; BBl 2017 6797, 6865).
-[^89]: Inserted by No I of the FA of 3 Oct. 2008, in force since 2 March 2009 (AS 2009 725; BBl 2008 1869, 3177).
-[^90]: Amended by No I of the FA of 21 June 2013 (Improvements in the Organisation and Procedures of Parliament), in force since 25 Nov. 2013 (AS 2013 3687; BBl 2011 6793, 6829).
-[^91]: Second sentence inserted by No I of the FA of 21 June 2013 (Improvements in the Organisation and Procedures of Parliament), in force since 25 Nov. 2013 (AS 2013 3687; BBl 2011 6793, 6829).
-[^92]: Inserted by No I of the FA of 22 June 2007 (Legislature Plan), in force since 1 Dec. 2007 (AS 2007 5231; BBl 2006 1837, 1857).
-[^93]: Amended by No I of the FA of 15 March 2024 (Budget Debate), in force since 9 Sept. 2024 (AS 2024 450; BBl 2023 2157, 2159).
+[^84]: Inserted by No I of the FA of 15 June 2018, in force since 26 Nov. 2018 (AS 2018 3461; BBl 2017 6797, 6865).
+[^85]: Amended by No I of the FA of 15 June 2018, in force since 26 Nov. 2018 (AS 2018 3461; BBl 2017 6797, 6865).
+[^86]: Inserted by No I of the FA of 15 June 2018, in force since 26 Nov. 2018 (AS 2018 3461; BBl 2017 6797, 6865).
+[^87]: Inserted by No I of the FA of 21 June 2013 (Improvements in the Organisation and Procedures of Parliament), in force since 25 Nov. 2013 (AS 2013 3687; BBl 2011 6793, 6829).
+[^88]: Amended by No I of the FA of 15 June 2018, in force since 26 Nov. 2018 (AS 2018 3461; BBl 2017 6797, 6865).
+[^89]: Inserted by No I of the FA of 15 June 2018, in force since 26 Nov. 2018 (AS 2018 3461; BBl 2017 6797, 6865).
+[^90]: Inserted by No I of the FA of 3 Oct. 2008, in force since 2 March 2009 (AS 2009 725; BBl 2008 1869, 3177).
+[^91]: Amended by No I of the FA of 21 June 2013 (Improvements in the Organisation and Procedures of Parliament), in force since 25 Nov. 2013 (AS 2013 3687; BBl 2011 6793, 6829).
+[^92]: Second sentence inserted by No I of the FA of 21 June 2013 (Improvements in the Organisation and Procedures of Parliament), in force since 25 Nov. 2013 (AS 2013 3687; BBl 2011 6793, 6829).
+[^93]: Inserted by No I of the FA of 22 June 2007 (Legislature Plan), in force since 1 Dec. 2007 (AS 2007 5231; BBl 2006 1837, 1857).
 [^94]: Amended by No I of the FA of 15 March 2024 (Budget Debate), in force since 9 Sept. 2024 (AS 2024 450; BBl 2023 2157, 2159).
-[^95]: Amended by Annex No 1 of the FA of 26 Sept. 2014 (New Management Model for the Federal Administration), in force since 1 Jan. 2016 (AS 2015 1583; BBl 2014 767).
-[^96]: Amended by No I of the FA of 3 Oct. 2008, in force since 2 March 2009 (AS 2009 725; BBl 2008 1869, 3177).
-[^97]: Repealed by No I of the FA of 17 June 2011 (Requests to lift Immunity), with effect from 5 Dec. 2011 (AS 2011 4627; BBl 2010 7345, 7385).
-[^98]: Amended by No I of the FA of 15 June 2018, in force since 26 Nov. 2018 (AS 2018 3461; BBl 2017 6797, 6865).
+[^95]: Amended by No I of the FA of 15 March 2024 (Budget Debate), in force since 9 Sept. 2024 (AS 2024 450; BBl 2023 2157, 2159).
+[^96]: Amended by Annex No 1 of the FA of 26 Sept. 2014 (New Management Model for the Federal Administration), in force since 1 Jan. 2016 (AS 2015 1583; BBl 2014 767).
+[^97]: Amended by No I of the FA of 3 Oct. 2008, in force since 2 March 2009 (AS 2009 725; BBl 2008 1869, 3177).
+[^98]: Repealed by No I of the FA of 17 June 2011 (Requests to lift Immunity), with effect from 5 Dec. 2011 (AS 2011 4627; BBl 2010 7345, 7385).
 [^99]: Amended by No I of the FA of 15 June 2018, in force since 26 Nov. 2018 (AS 2018 3461; BBl 2017 6797, 6865).
-[^100]: Inserted by No I of the FA of 15 June 2018, in force since 26 Nov. 2018 (AS 2018 3461; BBl 2017 6797, 6865).
+[^100]: Amended by No I of the FA of 15 June 2018, in force since 26 Nov. 2018 (AS 2018 3461; BBl 2017 6797, 6865).
 [^101]: Inserted by No I of the FA of 15 June 2018, in force since 26 Nov. 2018 (AS 2018 3461; BBl 2017 6797, 6865).
-[^102]: Amended by No I of the FA of 3 Oct. 2008, in force since 2 March 2009 (AS 2009 725; BBl 2008 1869, 3177).
+[^102]: Inserted by No I of the FA of 15 June 2018, in force since 26 Nov. 2018 (AS 2018 3461; BBl 2017 6797, 6865).
 [^103]: Amended by No I of the FA of 3 Oct. 2008, in force since 2 March 2009 (AS 2009 725; BBl 2008 1869, 3177).
-[^104]: Inserted by No II of the FA of 25 Sept. 2009 (Conditional Withdrawal of a Popular Initiative) (AS 2010 271; BBl 2009 3591, 3609). Repealed by No I of the FA of 21 June 2013 (Improvements in the Organisation and Procedures of Parliament), with effect from 25 Nov. 2013 (AS 2013 3687; BBl 2011 6793, 6829).
-[^105]: Amended by No I of the FA of 21 June 2013 (Improvements in the Organisation and Procedures of Parliament), in force since 25 Nov. 2013 (AS 2013 3687; BBl 2011 6793, 6829).
-[^106]: Amended by No I of the FA of 21 June 2013 (Improvements in the Organisation and Procedures of Parliament), in force since 25 Nov. 2013 (AS 2013 3687; BBl 2011 6793, 6829). See also the transitional provision for this amendment at the end of this text.
-[^107]: Fourth sentence inserted by No I of the FA of 3 Oct. 2008, in force since 2 March 2009 (AS 2009 725; BBl 2008 1869, 3177).
-[^108]: Inserted by No I of the FA of 21 June 2013 (Improvements in the Organisation and Procedures of Parliament), in force since 25 Nov. 2013 (AS 2013 3687; BBl 2011 6793, 6829). See also the transitional provision for this amendment at the end of this text.
-[^109]: Amended by No I of the FA of 21 June 2013 (Improvements in the Organisation and Procedures of Parliament), in force since 25 Nov. 2013 (AS 2013 3687; BBl 2011 6793, 6829).
-[^110]: Inserted by No I of the FA of 3 Oct. 2008, in force since 2 March 2009 (AS 2009 725; BBl 2008 1869, 3177).
-[^111]: The correction made by the Federal Assembly Drafting Committee dated 17 Feb. 2016, published 1 March 2016, relates to the Italian text only (AS 2016 657).
-[^112]: Amended by No I of the FA of 21 June 2013 (Improvements in the Organisation and Procedures of Parliament), in force since 25 Nov. 2013 (AS 2013 3687; BBl 2011 6793, 6829).
-[^113]: SR 930.31
-[^114]: Inserted by Art. 21 of the Business Cost Relief Act of 29 Sept. 2023, in force since 1 Oct. 2024 (AS 2024 118; BBl 2023 166).
-[^115]: SR 172.061
-[^116]: Amended by Art. 12 No 1 of the Consultation Procedure Act of 18 March 2005, in force since 1 Sept. 2005 (AS 2005 4099; BBl 2004 533).
-[^117]: Amended by No I of the FA of 21 June 2013 (Improvements in the Organisation and Procedures of Parliament), in force since 25 Nov. 2013 (AS 2013 3687; BBl 2011 6793, 6829).
-[^118]: Inserted by No I of the FA of 17 March 2023 (Improvements in the Organisation and Procedures of Parliament, Especially in Crisis Situations), in force since 4 Dec. 2023 (AS 2023 483; BBl 2022 301, 433).
-[^119]: Amended by No I of the FA of 21 June 2013 (Improvements in the Organisation and Procedures of Parliament), in force since 25 Nov. 2013 (AS 2013 3687; BBl 2011 6793, 6829).
-[^120]: Inserted by No I of the FA of 21 June 2013 (Improvements in the Organisation and Procedures of Parliament), in force since 25 Nov. 2013 (AS 2013 3687; BBl 2011 6793, 6829).
-[^121]: Amended by No I of the FA of 21 June 2013 (Improvements in the Organisation and Procedures of Parliament), in force since 25 Nov. 2013 (AS 2013 3687; BBl 2011 6793, 6829).
-[^122]: Inserted by No I of the FA of 21 June 2013 (Improvements in the Organisation and Procedures of Parliament), in force since 25 Nov. 2013 (AS 2013 3687; BBl 2011 6793, 6829). See also the transitional provision for this amendment at the end of this text.
-[^123]: Inserted by No I of the FA of 21 June 2013 (Improvements in the Organisation and Procedures of Parliament), in force since 25 Nov. 2013 (AS 2013 3687; BBl 2011 6793, 6829).
-[^124]: Inserted by No I of the FA of 21 March 2025 (f Procedural Requests and Parliamentary Initiatives), in force since 8 Sept. 2025 (AS 2025 530; BBl 2024 1799, 2462).
-[^125]: The correction by the Federal Assembly Drafting Committee of 15 Feb. 2018, published 27 Feb. 2018, relates to the French text only (AS 2018 935).
-[^126]: Amended by No I of the FA of 21 March 2025 (Submission of Procedural Requests and Parliamentary Initiatives), in force since 8 Sept. 2025 (AS 2025 530; BBl 2024 1799, 2462).
-[^127]: Amended by No I of the FA of 3 Oct. 2008, in force since 2 March 2009 (AS 2009 725; BBl 2008 1869, 3177).
-[^128]: Repealed by No I of the FA of 3 Oct. 2008, with effect from 2 March 2009 (AS 2009 725; BBl 2008 1869, 3177).
-[^129]: Amended by No I of the FA of 3 Oct. 2008, in force since 2 March 2009 (AS 2009 725; BBl 2008 1869, 3177).
-[^130]: Repealed by No I of the FA of 3 Oct. 2008, with effect from 2 March 2009 (AS 2009 725; BBl 2008 1869, 3177).
-[^131]: Amended by No I of the FA of 3 Oct. 2008, in force since 2 March 2009 (AS 2009 725; BBl 2008 1869, 3177).
-[^132]: Inserted by No I of the FA of 17 March 2023 (Improvements in the Organisation and Procedures of Parliament, Especially in Crisis Situations), in force since 4 Dec. 2023 (AS 2023 483; BBl 2022 301, 433).
+[^104]: Amended by No I of the FA of 3 Oct. 2008, in force since 2 March 2009 (AS 2009 725; BBl 2008 1869, 3177).
+[^105]: Inserted by No II of the FA of 25 Sept. 2009 (Conditional Withdrawal of a Popular Initiative) (AS 2010 271; BBl 2009 3591, 3609). Repealed by No I of the FA of 21 June 2013 (Improvements in the Organisation and Procedures of Parliament), with effect from 25 Nov. 2013 (AS 2013 3687; BBl 2011 6793, 6829).
+[^106]: Amended by No I of the FA of 21 June 2013 (Improvements in the Organisation and Procedures of Parliament), in force since 25 Nov. 2013 (AS 2013 3687; BBl 2011 6793, 6829).
+[^107]: Amended by No I of the FA of 21 June 2013 (Improvements in the Organisation and Procedures of Parliament), in force since 25 Nov. 2013 (AS 2013 3687; BBl 2011 6793, 6829). See also the transitional provision for this amendment at the end of this text.
+[^108]: Fourth sentence inserted by No I of the FA of 3 Oct. 2008, in force since 2 March 2009 (AS 2009 725; BBl 2008 1869, 3177).
+[^109]: Inserted by No I of the FA of 21 June 2013 (Improvements in the Organisation and Procedures of Parliament), in force since 25 Nov. 2013 (AS 2013 3687; BBl 2011 6793, 6829). See also the transitional provision for this amendment at the end of this text.
+[^110]: Amended by No I of the FA of 21 June 2013 (Improvements in the Organisation and Procedures of Parliament), in force since 25 Nov. 2013 (AS 2013 3687; BBl 2011 6793, 6829).
+[^111]: Inserted by No I of the FA of 3 Oct. 2008, in force since 2 March 2009 (AS 2009 725; BBl 2008 1869, 3177).
+[^112]: The correction made by the Federal Assembly Drafting Committee dated 17 Feb. 2016, published 1 March 2016, relates to the Italian text only (AS 2016 657).
+[^113]: Amended by No I of the FA of 21 June 2013 (Improvements in the Organisation and Procedures of Parliament), in force since 25 Nov. 2013 (AS 2013 3687; BBl 2011 6793, 6829).
+[^114]: SR 930.31
+[^115]: Inserted by Art. 21 of the Business Cost Relief Act of 29 Sept. 2023, in force since 1 Oct. 2024 (AS 2024 118; BBl 2023 166).
+[^116]: SR 172.061
+[^117]: Amended by Art. 12 No 1 of the Consultation Procedure Act of 18 March 2005, in force since 1 Sept. 2005 (AS 2005 4099; BBl 2004 533).
+[^118]: Amended by No I of the FA of 21 June 2013 (Improvements in the Organisation and Procedures of Parliament), in force since 25 Nov. 2013 (AS 2013 3687; BBl 2011 6793, 6829).
+[^119]: Inserted by No I of the FA of 17 March 2023 (Improvements in the Organisation and Procedures of Parliament, Especially in Crisis Situations), in force since 4 Dec. 2023 (AS 2023 483; BBl 2022 301, 433).
+[^120]: Amended by No I of the FA of 21 June 2013 (Improvements in the Organisation and Procedures of Parliament), in force since 25 Nov. 2013 (AS 2013 3687; BBl 2011 6793, 6829).
+[^121]: Inserted by No I of the FA of 21 June 2013 (Improvements in the Organisation and Procedures of Parliament), in force since 25 Nov. 2013 (AS 2013 3687; BBl 2011 6793, 6829).
+[^122]: Amended by No I of the FA of 21 June 2013 (Improvements in the Organisation and Procedures of Parliament), in force since 25 Nov. 2013 (AS 2013 3687; BBl 2011 6793, 6829).
+[^123]: Inserted by No I of the FA of 21 June 2013 (Improvements in the Organisation and Procedures of Parliament), in force since 25 Nov. 2013 (AS 2013 3687; BBl 2011 6793, 6829). See also the transitional provision for this amendment at the end of this text.
+[^124]: Inserted by No I of the FA of 21 June 2013 (Improvements in the Organisation and Procedures of Parliament), in force since 25 Nov. 2013 (AS 2013 3687; BBl 2011 6793, 6829).
+[^125]: Inserted by No I of the FA of 21 March 2025 (f Procedural Requests and Parliamentary Initiatives), in force since 8 Sept. 2025 (AS 2025 530; BBl 2024 1799, 2462).
+[^126]: The correction by the Federal Assembly Drafting Committee of 15 Feb. 2018, published 27 Feb. 2018, relates to the French text only (AS 2018 935).
+[^127]: Amended by No I of the FA of 21 March 2025 (Submission of Procedural Requests and Parliamentary Initiatives), in force since 8 Sept. 2025 (AS 2025 530; BBl 2024 1799, 2462).
+[^128]: Amended by No I of the FA of 3 Oct. 2008, in force since 2 March 2009 (AS 2009 725; BBl 2008 1869, 3177).
+[^129]: Repealed by No I of the FA of 3 Oct. 2008, with effect from 2 March 2009 (AS 2009 725; BBl 2008 1869, 3177).
+[^130]: Amended by No I of the FA of 3 Oct. 2008, in force since 2 March 2009 (AS 2009 725; BBl 2008 1869, 3177).
+[^131]: Repealed by No I of the FA of 3 Oct. 2008, with effect from 2 March 2009 (AS 2009 725; BBl 2008 1869, 3177).
+[^132]: Amended by No I of the FA of 3 Oct. 2008, in force since 2 March 2009 (AS 2009 725; BBl 2008 1869, 3177).
 [^133]: Inserted by No I of the FA of 17 March 2023 (Improvements in the Organisation and Procedures of Parliament, Especially in Crisis Situations), in force since 4 Dec. 2023 (AS 2023 483; BBl 2022 301, 433).
-[^134]: Amended by No I of the FA of 18 June 2021 (Resolution of Differences in the case of Motions), in force since 1 Nov. 2021 (AS 2021 612; BBl 2020 9309; 2021 138).
-[^135]: Inserted by No I of the FA of 18 June 2021 (Resolution of Differences in the case of Motions), in force since 1 Nov. 2021 (AS 2021 612; BBl 2020 9309; 2021 138).
-[^136]: Amended by No I of the FA of 5 Oct. 2007 (Binding effect of the motion), in force since 26 May 2008 (AS 2008 2113; BBl 2007 1457, 2149). See also the transitional provision for this amendment at the end of this text.
-[^137]: Amended by No I of the FA of 17 March 2023 (Improvements in the Organisation and Procedures of Parliament, Especially in Crisis Situations), in force since 4 Dec. 2023 (AS 2023 483; BBl 2022 301, 433).
-[^138]: Inserted by No I of the FA of 17 March 2023 (Improvements in the Organisation and Procedures of Parliament, Especially in Crisis Situations), in force since 4 Dec. 2023 (AS 2023 483; BBl 2022 301, 433).
+[^134]: Inserted by No I of the FA of 17 March 2023 (Improvements in the Organisation and Procedures of Parliament, Especially in Crisis Situations), in force since 4 Dec. 2023 (AS 2023 483; BBl 2022 301, 433).
+[^135]: Amended by No I of the FA of 18 June 2021 (Resolution of Differences in the case of Motions), in force since 1 Nov. 2021 (AS 2021 612; BBl 2020 9309; 2021 138).
+[^136]: Inserted by No I of the FA of 18 June 2021 (Resolution of Differences in the case of Motions), in force since 1 Nov. 2021 (AS 2021 612; BBl 2020 9309; 2021 138).
+[^137]: Amended by No I of the FA of 5 Oct. 2007 (Binding effect of the motion), in force since 26 May 2008 (AS 2008 2113; BBl 2007 1457, 2149). See also the transitional provision for this amendment at the end of this text.
+[^138]: Amended by No I of the FA of 17 March 2023 (Improvements in the Organisation and Procedures of Parliament, Especially in Crisis Situations), in force since 4 Dec. 2023 (AS 2023 483; BBl 2022 301, 433).
 [^139]: Inserted by No I of the FA of 17 March 2023 (Improvements in the Organisation and Procedures of Parliament, Especially in Crisis Situations), in force since 4 Dec. 2023 (AS 2023 483; BBl 2022 301, 433).
-[^140]: Amended by No I of the FA of 3 Oct. 2008, in force since 2 March 2009 (AS 2009 725; BBl 2008 1869, 3177).
-[^141]: Inserted by No I of the FA of 3 Oct. 2008 (Parliamentary Law. Miscellaneous Amendments), in force since 2 March 2009 (AS 2009 725; BBl 2008 1869, 3177).
-[^142]: Amended by No I of the FA of 3 Oct. 2008 (Parliamentary Law. Miscellaneous Amendments), in force since 2 March 2009 (AS 2009 725; BBl 2008 1869, 3177).
+[^140]: Inserted by No I of the FA of 17 March 2023 (Improvements in the Organisation and Procedures of Parliament, Especially in Crisis Situations), in force since 4 Dec. 2023 (AS 2023 483; BBl 2022 301, 433).
+[^141]: Amended by No I of the FA of 3 Oct. 2008, in force since 2 March 2009 (AS 2009 725; BBl 2008 1869, 3177).
+[^142]: Inserted by No I of the FA of 3 Oct. 2008 (Parliamentary Law. Miscellaneous Amendments), in force since 2 March 2009 (AS 2009 725; BBl 2008 1869, 3177).
 [^143]: Amended by No I of the FA of 3 Oct. 2008 (Parliamentary Law. Miscellaneous Amendments), in force since 2 March 2009 (AS 2009 725; BBl 2008 1869, 3177).
 [^144]: Amended by No I of the FA of 3 Oct. 2008 (Parliamentary Law. Miscellaneous Amendments), in force since 2 March 2009 (AS 2009 725; BBl 2008 1869, 3177).
-[^145]: Inserted by No I of the FA of 3 Oct. 2008 (Parliamentary Law. Miscellaneous Amendments), in force since 2 March 2009 (AS 2009 725; BBl 2008 1869, 3177).
-[^146]: Inserted by No II of the FA of 7 Oct. 2005, in force since 1 June 2006 (AS 2006 1265; BBl 2004 7103).
-[^147]: Amended by No I of the FA of 3 Oct. 2008 (Parliamentary Law. Miscellaneous Amendments), in force since 2 March 2009 (AS 2009 725; BBl 2008 1869, 3177).
+[^145]: Amended by No I of the FA of 3 Oct. 2008 (Parliamentary Law. Miscellaneous Amendments), in force since 2 March 2009 (AS 2009 725; BBl 2008 1869, 3177).
+[^146]: Inserted by No I of the FA of 3 Oct. 2008 (Parliamentary Law. Miscellaneous Amendments), in force since 2 March 2009 (AS 2009 725; BBl 2008 1869, 3177).
+[^147]: Inserted by No II of the FA of 7 Oct. 2005, in force since 1 June 2006 (AS 2006 1265; BBl 2004 7103).
 [^148]: Amended by No I of the FA of 3 Oct. 2008 (Parliamentary Law. Miscellaneous Amendments), in force since 2 March 2009 (AS 2009 725; BBl 2008 1869, 3177).
-[^149]: Inserted by No I of the FA of 3 Oct. 2008 (Parliamentary Law. Miscellaneous Amendments), in force since 2 March 2009 (AS 2009 725; BBl 2008 1869, 3177).
-[^150]: Inserted by No I of the FA of 15 June 2018, in force since 26 Nov. 2018 (AS 2018 3461; BBl 2017 6797, 6865).
+[^149]: Amended by No I of the FA of 3 Oct. 2008 (Parliamentary Law. Miscellaneous Amendments), in force since 2 March 2009 (AS 2009 725; BBl 2008 1869, 3177).
+[^150]: Inserted by No I of the FA of 3 Oct. 2008 (Parliamentary Law. Miscellaneous Amendments), in force since 2 March 2009 (AS 2009 725; BBl 2008 1869, 3177).
 [^151]: Inserted by No I of the FA of 15 June 2018, in force since 26 Nov. 2018 (AS 2018 3461; BBl 2017 6797, 6865).
 [^152]: Inserted by No I of the FA of 15 June 2018, in force since 26 Nov. 2018 (AS 2018 3461; BBl 2017 6797, 6865).
-[^153]: Amended by No I of the FA of 15 June 2018, in force since 26 Nov. 2018 (AS 2018 3461; BBl 2017 6797, 6865).
-[^154]: Amended by No I of the FA of 3 Oct. 2008 (Parliamentary Law. Miscellaneous Amendments), in force since 2 March 2009 (AS 2009 725; BBl 2008 1869, 3177).
-[^155]: Inserted by No I of the FA of 15 June 2018, in force since 26 Nov. 2018 (AS 2018 3461; BBl 2017 6797, 6865).
+[^153]: Inserted by No I of the FA of 15 June 2018, in force since 26 Nov. 2018 (AS 2018 3461; BBl 2017 6797, 6865).
+[^154]: Amended by No I of the FA of 15 June 2018, in force since 26 Nov. 2018 (AS 2018 3461; BBl 2017 6797, 6865).
+[^155]: Amended by No I of the FA of 3 Oct. 2008 (Parliamentary Law. Miscellaneous Amendments), in force since 2 March 2009 (AS 2009 725; BBl 2008 1869, 3177).
 [^156]: Inserted by No I of the FA of 15 June 2018, in force since 26 Nov. 2018 (AS 2018 3461; BBl 2017 6797, 6865).
-[^157]: Amended by No I of the FA of 15 June 2018, in force since 26 Nov. 2018 (AS 2018 3461; BBl 2017 6797, 6865).
-[^158]: Inserted by No I of the FA of 15 June 2018, in force since 26 Nov. 2018 (AS 2018 3461; BBl 2017 6797, 6865).
-[^159]: Amended by Art. 65 No 1 of the Financial Budget Act of 7 Oct. 2005, in force since 1 May 2006 (AS 2006 1275; BBl 2005 5).
-[^160]: Amended by No I of the FA of 21 March 2025 (Submission of Procedural Requests and Parliamentary Initiatives), in force since 8 Sept. 2025 (AS 2025 530; BBl 2024 1799, 2462).
-[^161]: Third sentence inserted by Annex 1 No II 12 of the Data Protection Act of 25 Sept. 2020, in force since 1 Sept. 2023 (AS 2022 491; BBl 2017 6941).
-[^162]: Amended by Annex No II 2 of the Law Enforcement Authorities Act of 19 March 2010, in force since 1 Jan. 2011 (AS 2010 3267; BBl 2008 8125).
-[^163]: Inserted by Art. 65 No 1 of the Financial Budget Act of 7 Oct. 2005, in force since 1 May 2006 (AS 2006 1275; BBl 2005 5).
-[^164]: Amended by Annex No 1 of the FA of 26 Sept. 2014 (New Management Model for the Federal Administration), in force since 1 Jan. 2016 (AS 2015 1583; BBl 2014 767).
-[^165]: Amended by No I of the FA of 22 June 2007 (Legislature plan), in force since 1 Dec. 2007 (AS 2007 5231; BBl 2006 1837, 1857).
-[^166]: Amended by No I of the FA of 3 Oct. 2008 (Annual Report of the Federal Council), in force since 1 March 2009 (AS 2009 697; BBl 2008 1095, 1105).
-[^167]: Amended by No I of the FA of 22 June 2007 (Legislature plan), in force since 1 Dec. 2007 (AS 2007 5231; BBl 2006 1837, 1857).
+[^157]: Inserted by No I of the FA of 15 June 2018, in force since 26 Nov. 2018 (AS 2018 3461; BBl 2017 6797, 6865).
+[^158]: Amended by No I of the FA of 15 June 2018, in force since 26 Nov. 2018 (AS 2018 3461; BBl 2017 6797, 6865).
+[^159]: Inserted by No I of the FA of 15 June 2018, in force since 26 Nov. 2018 (AS 2018 3461; BBl 2017 6797, 6865).
+[^160]: Amended by Art. 65 No 1 of the Financial Budget Act of 7 Oct. 2005, in force since 1 May 2006 (AS 2006 1275; BBl 2005 5).
+[^161]: Amended by No I of the FA of 21 March 2025 (Submission of Procedural Requests and Parliamentary Initiatives), in force since 8 Sept. 2025 (AS 2025 530; BBl 2024 1799, 2462).
+[^162]: Third sentence inserted by Annex 1 No II 12 of the Data Protection Act of 25 Sept. 2020, in force since 1 Sept. 2023 (AS 2022 491; BBl 2017 6941).
+[^163]: Amended by Annex No II 2 of the Law Enforcement Authorities Act of 19 March 2010, in force since 1 Jan. 2011 (AS 2010 3267; BBl 2008 8125).
+[^164]: Inserted by Art. 65 No 1 of the Financial Budget Act of 7 Oct. 2005, in force since 1 May 2006 (AS 2006 1275; BBl 2005 5).
+[^165]: Amended by Annex No 1 of the FA of 26 Sept. 2014 (New Management Model for the Federal Administration), in force since 1 Jan. 2016 (AS 2015 1583; BBl 2014 767).
+[^166]: Amended by No I of the FA of 22 June 2007 (Legislature plan), in force since 1 Dec. 2007 (AS 2007 5231; BBl 2006 1837, 1857).
+[^167]: Amended by No I of the FA of 3 Oct. 2008 (Annual Report of the Federal Council), in force since 1 March 2009 (AS 2009 697; BBl 2008 1095, 1105).
 [^168]: Amended by No I of the FA of 22 June 2007 (Legislature plan), in force since 1 Dec. 2007 (AS 2007 5231; BBl 2006 1837, 1857).
-[^169]: SR 172.010
-[^170]: Inserted by No I 1 of the FA of 17 Dec. 2010 on the Participation of the Federal Assembly in the Management of Autonomous Units, in force since 1 Jan. 2012 (AS 2011 5859; BBl 2010 3377, 3413).
-[^171]: Inserted by No I of the FA of 22 Dec. 2023 (Planning Report), in force since 1 June 2024 (AS 2024 200; BBl 2023 1081, 1482).
-[^172]: Amended by No I of the FA of 17 June 2011 (Specification of the Information Rights of the Supervisory Committees), in force since 1 Nov. 2011 (AS 2011 4537; BBl 2011 1817, 1839).
-[^173]: Inserted by No I of the FA of 17 March 2023 (Improvements in the Organisation and Procedures of Parliament, Especially in Crisis Situations), in force since 4 Dec. 2023 (AS 2023 483; BBl 2022 301, 433).
-[^174]: Amended by Annex No III 1 of the Swiss Abroad Act of 26 Sept. 2014, in force since 1 Nov. 2015 (AS 2015 3857; BBl 2014 1915, 2617).
-[^175]: Inserted by No I 2 of the FA of 8 Oct. 2004 on the Provisional Application of International Treaties (AS 2005 1245; BBl 2004 761 1017). Amended by No I 1 of the FA of 21 June 2019 on the Authority to Conclude, Amend and Withdraw from International Treaties, in force since 2 Dec. 2019 (AS 2019 3119; BBl 2018 3471, 5315).
-[^176]: Inserted by No I 1 of the FA of 21 June 2019 on the Authority to Conclude, Amend and Withdraw from International Treaties, in force since 2 Dec. 2019 (AS 2019 3119; BBl 2018 3471, 5315).
-[^177]: Amended by No I of the FA of 17 June 2011 (Specification of the Information Rights of the Supervisory Committees), in force since 1 Nov. 2011 (AS 2011 4537; BBl 2011 1817, 1839).
-[^178]: SR 273
-[^179]: SR 312.0
-[^180]: Amended by No I of the FA of 17 June 2011 (Specification of the Information Rights of the Supervisory Committees), in force since 1 Nov. 2011 (AS 2011 4537; BBl 2011 1817, 1839).
+[^169]: Amended by No I of the FA of 22 June 2007 (Legislature plan), in force since 1 Dec. 2007 (AS 2007 5231; BBl 2006 1837, 1857).
+[^170]: SR 172.010
+[^171]: Inserted by No I 1 of the FA of 17 Dec. 2010 on the Participation of the Federal Assembly in the Management of Autonomous Units, in force since 1 Jan. 2012 (AS 2011 5859; BBl 2010 3377, 3413).
+[^172]: Inserted by No I of the FA of 22 Dec. 2023 (Planning Report), in force since 1 June 2024 (AS 2024 200; BBl 2023 1081, 1482).
+[^173]: Amended by No I of the FA of 17 June 2011 (Specification of the Information Rights of the Supervisory Committees), in force since 1 Nov. 2011 (AS 2011 4537; BBl 2011 1817, 1839).
+[^174]: Inserted by No I of the FA of 17 March 2023 (Improvements in the Organisation and Procedures of Parliament, Especially in Crisis Situations), in force since 4 Dec. 2023 (AS 2023 483; BBl 2022 301, 433).
+[^175]: Amended by Annex No III 1 of the Swiss Abroad Act of 26 Sept. 2014, in force since 1 Nov. 2015 (AS 2015 3857; BBl 2014 1915, 2617).
+[^176]: Inserted by No I 2 of the FA of 8 Oct. 2004 on the Provisional Application of International Treaties (AS 2005 1245; BBl 2004 761 1017). Amended by No I 1 of the FA of 21 June 2019 on the Authority to Conclude, Amend and Withdraw from International Treaties, in force since 2 Dec. 2019 (AS 2019 3119; BBl 2018 3471, 5315).
+[^177]: Inserted by No I 1 of the FA of 21 June 2019 on the Authority to Conclude, Amend and Withdraw from International Treaties, in force since 2 Dec. 2019 (AS 2019 3119; BBl 2018 3471, 5315).
+[^178]: Amended by No I of the FA of 17 June 2011 (Specification of the Information Rights of the Supervisory Committees), in force since 1 Nov. 2011 (AS 2011 4537; BBl 2011 1817, 1839).
+[^179]: SR 273
+[^180]: SR 312.0
 [^181]: Amended by No I of the FA of 17 June 2011 (Specification of the Information Rights of the Supervisory Committees), in force since 1 Nov. 2011 (AS 2011 4537; BBl 2011 1817, 1839).
-[^182]: Inserted by No I of the FA of 17 Dec. 2004, in force since 1 May 2005 (AS 2005 4793; BBl 2004 1469, 1477).
-[^183]: SR 273
+[^182]: Amended by No I of the FA of 17 June 2011 (Specification of the Information Rights of the Supervisory Committees), in force since 1 Nov. 2011 (AS 2011 4537; BBl 2011 1817, 1839).
+[^183]: Inserted by No I of the FA of 17 Dec. 2004, in force since 1 May 2005 (AS 2005 4793; BBl 2004 1469, 1477).
 [^184]: SR 273
-[^185]: Amended by Annex No II 2 of the Law Enforcement Authorities Act of 19 March 2010, in force since 1 Jan. 2011 (AS 2010 3267; BBl 2008 8125).
-[^186]: Inserted by Annex No II 2 of the Law Enforcement Authorities Act of 19 March 2010 (AS 2010 3267; BBl 2008 8125). Amended by No I of the FA of 21 March 2025 (Submission of Procedural Requests and Parliamentary Initiatives), in force since 8 Sept. 2025 (AS 2025 530; BBl 2024 1799, 2462).
-[^187]: SR 273
-[^188]: SR 152.1
-[^189]: SR 311.0
-[^190]: Term in accordance with No I of the FA of 17 Dec. 2004, in force since 1 May 2005 (AS 2005 4793; BBl 2004 1469, 1477).
-[^191]: Today: Annex 1.
-[^192]: Inserted by Art. 5 No 1 of the FA of 18 March 2005 on the Establishment of the Federal Administrative Court, in force from 1 Oct. 2005 until 31 Dec. 2006 (AS 2005 4603; BBl 2004 4787).
-[^193]: Inserted by No I of the FA of 3 Oct. 2008 (Parliamentary Law. Miscellaneous Amendments), in force since 2 March 2009 (AS 2009 725; BBl 2008 1869, 3177).
-[^194]: Inserted by No II of the FA of 25 Sept. 2009 (Conditional Withdrawal of a Popular Initiative), in force since 1 Feb. 2010 (AS 2010 271; BBl 2009 3591, 3609).
-[^195]: First day of the winter session 2007 (3 Dec. 2007).
-[^196]: SR 161.1
-[^197]: Today: Annex 1.
-[^198]: Ordained by the Coordination Conference of the FA of 16 Sept. 2002 (AS 2003 3593).
-[^199]: AS 2008 2113; BBl 2007 1457, 2149
-[^200]: AS 2011 4627; BBl 2010 7345, 7385
-[^201]: AS 2013 3687; BBl 2011 6793, 6829
-[^202]: [BS 1 152; AS 1962 773 Art. 60 para. 2; 1977 2249 No I 121; 1987 226,2000 273 Annex No I 414; 2003 2133 Annex No 3]
-[^203]: [BS 1 461]
-[^204]: [AS 1962 811; 1984 768, 1985 452; 1987 600 Art. 16 No 3; 1989 257; 1990 1642; 1992 2344; 2000 273]
-[^205]: SR 142.31
-[^206]: SR 281.1
-[^207]: SR 531
-[^208]: SR 632.10
-[^209]: SR 784.10
-[^210]: SR 818.101..
+[^185]: SR 273
+[^186]: Amended by Annex No II 2 of the Law Enforcement Authorities Act of 19 March 2010, in force since 1 Jan. 2011 (AS 2010 3267; BBl 2008 8125).
+[^187]: Inserted by Annex No II 2 of the Law Enforcement Authorities Act of 19 March 2010 (AS 2010 3267; BBl 2008 8125). Amended by No I of the FA of 21 March 2025 (Submission of Procedural Requests and Parliamentary Initiatives), in force since 8 Sept. 2025 (AS 2025 530; BBl 2024 1799, 2462).
+[^188]: SR 273
+[^189]: SR 152.1
+[^190]: SR 311.0
+[^191]: Term in accordance with No I of the FA of 17 Dec. 2004, in force since 1 May 2005 (AS 2005 4793; BBl 2004 1469, 1477).
+[^192]: Today: Annex 1.
+[^193]: Inserted by Art. 5 No 1 of the FA of 18 March 2005 on the Establishment of the Federal Administrative Court, in force from 1 Oct. 2005 until 31 Dec. 2006 (AS 2005 4603; BBl 2004 4787).
+[^194]: Inserted by No I of the FA of 3 Oct. 2008 (Parliamentary Law. Miscellaneous Amendments), in force since 2 March 2009 (AS 2009 725; BBl 2008 1869, 3177).
+[^195]: Inserted by No II of the FA of 25 Sept. 2009 (Conditional Withdrawal of a Popular Initiative), in force since 1 Feb. 2010 (AS 2010 271; BBl 2009 3591, 3609).
+[^196]: First day of the winter session 2007 (3 Dec. 2007).
+[^197]: SR 161.1
+[^198]: Today: Annex 1.
+[^199]: Ordained by the Coordination Conference of the FA of 16 Sept. 2002 (AS 2003 3593).
+[^200]: AS 2008 2113; BBl 2007 1457, 2149
+[^201]: AS 2011 4627; BBl 2010 7345, 7385
+[^202]: AS 2013 3687; BBl 2011 6793, 6829
+[^203]: [BS 1 152; AS 1962 773 Art. 60 para. 2; 1977 2249 No I 121; 1987 226,2000 273 Annex No I 414; 2003 2133 Annex No 3]
+[^204]: [BS 1 461]
+[^205]: [AS 1962 811; 1984 768, 1985 452; 1987 600 Art. 16 No 3; 1989 257; 1990 1642; 1992 2344; 2000 273]
+[^206]: SR 142.31
+[^207]: SR 281.1
+[^208]: SR 531
+[^209]: SR 632.10
+[^210]: SR 784.10
+[^211]: SR 818.101..
