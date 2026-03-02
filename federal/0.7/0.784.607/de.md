@@ -4,8 +4,8 @@ sr: "0.784.607"
 eli: "https://fedlex.data.admin.ch/eli/cc/1989/1926_1926_1926"
 title: "Übereinkommen vom 3. September 1976 über die Internationale Organisation für mobile Satellitenkommunikation (mit Anhang und Betriebsvereinbarung samt Anhang)"
 lang: "de"
-version: "2023-03-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1989/1926_1926_1926/20230323/de/xml/fedlex-data-admin-ch-eli-cc-1989-1926_1926_1926-20230323-de-xml-9.xml"
+version: "2026-03-03"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1989/1926_1926_1926/20260303/de/xml/fedlex-data-admin-ch-eli-cc-1989-1926_1926_1926-20260303-de-xml.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ AS **1989** 1926
 
 Abgeschlossen in London am 3. September 1976<br>Von der Bundesversammlung genehmigt am 16. Dezember 1988[^2]<br>Schweizerische Beitrittsurkunde hinterlegt am 17. Mai 1989<br>In Kraft getreten für die Schweiz am 17. Mai 1989
 
-(Stand am 23. März 2023)
+(Stand am 3. März 2026)
 
 Die Vertragsstaaten dieses Übereinkommens,
 
@@ -580,7 +580,7 @@ f) Tritt eine neue Vertragspartei in die Organisation ein oder tritt eine Vertra
 
 g) Die nach Artikel V Absatz 8 der Betriebsvereinbarung festgelegten Investitionsanteile von 0,05 Prozent werden nicht nach den Buchstaben c, d, e und f dieses Anhangs erhöht.
 
-Geltungsbereich am 23. März 2023
+Geltungsbereich am 3. März 2026
 
 | Vertragsstaaten | Ratifikation Beitritt (B) Nachfolgeerklärung (N) <br>Unterzeichnet ohne Ratifikationsvorbehalt (U) |  | Inkrafttreten |  |
 |---|---|---|---|---|
@@ -593,6 +593,7 @@ Geltungsbereich am 23. März 2023
 | Bahamas | 12. Mai | 1994 B | 12. Mai | 1994 |
 | Bahrain | 8. Januar | 1986 B | 8. Januar | 1986 |
 | Bangladesch | 17. September | 1993 B | 17. September | 1993 |
+| Barbados | 8. März | 2023 B | 8. März | 2023 |
 | Belarus | 29. März | 1979 | 16. Juli | 1979 |
 | Belgien | 14. Juli | 1979 | 16. Juli | 1979 |
 | Bolivien | 9. März | 2018 B | 9. März | 2018 |
@@ -615,6 +616,7 @@ Geltungsbereich am 23. März 2023
 | Georgien | 12. Januar | 2015 B | 12. Januar | 2015 |
 | Ghana | 11. Juli | 1995 B | 11. Juli | 1995 |
 | Griechenland | 13. Juli | 1979 | 16. Juli | 1979 |
+| Haiti | 28. November | 2025 B | 28. November | 2025 |
 | Honduras | 16. November | 2016 B | 16. November | 2016 |
 | Indien | 6. Juni | 1978 | 16. Juli | 1979 |
 | Indonesien* | 9. Oktober | 1986 B | 9. Oktober | 1986 |
@@ -642,6 +644,7 @@ Geltungsbereich am 23. März 2023
 | Liberia | 14. November | 1980 | 14. November | 1980 |
 | Libyen | 29. Januar | 1999 B | 29. Januar | 1999 |
 | Malaysia | 12. Juni | 1986 B | 12. Juni | 1986 |
+| Malediven | 20. Juli | 2023 B | 20. Juli | 2023 |
 | Malta | 11. Januar | 1991 B | 11. Januar | 1991 |
 | Marokko | 4. August | 1999 B | 4. August | 1999 |
 | Marshallinseln | 12. Mai | 1997 B | 12. Mai | 1997 |
@@ -677,6 +680,7 @@ Geltungsbereich am 23. März 2023
 | Serbien | 19. Februar | 2002 N | 27. April | 1992 |
 | Singapur | 29. Juni | 1979 U | 16. Juli | 1979 |
 | Slowakei | 20. Juli | 1993 B | 20. Juli | 1993 |
+| Somalia | 27. November | 2025 B | 27. November | 2025 |
 | Spanien | 5. September | 1978 | 16. Juli | 1979 |
 | Sri Lanka | 15. Dezember | 1981 B | 15. Dezember | 1981 |
 | Südafrika | 3. März | 1994 B | 3. März | 1994 |
@@ -686,6 +690,7 @@ Geltungsbereich am 23. März 2023
 | Tschechische Republik | 31. Dezember | 1992 N | 1. Januar | 1993 |
 | Tunesien | 9. Mai | 1983 B | 9. Mai | 1983 |
 | Türkei | 16. November | 1989 | 16. November | 1989 |
+| Tuvalu | 8. August | 2023 B | 8. August | 2023 |
 | Ukraine | 29. März | 1979 | 16. Juli | 1979 |
 | Ungarn | 24. Juli | 1997 B | 24. Juli | 1997 |
 | Uruguay | 16. September | 2022 B | 16. September | 2022 |

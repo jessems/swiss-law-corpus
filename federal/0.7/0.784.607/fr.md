@@ -4,8 +4,8 @@ sr: "0.784.607"
 eli: "https://fedlex.data.admin.ch/eli/cc/1989/1926_1926_1926"
 title: "Convention du 3 septembre 1976 portant création de l'Organisation internationale de télécommunications mobiles par satellites (avec ac. d'exploitation et annexes)"
 lang: "fr"
-version: "2023-03-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1989/1926_1926_1926/20230323/fr/xml/fedlex-data-admin-ch-eli-cc-1989-1926_1926_1926-20230323-fr-xml-9.xml"
+version: "2026-03-03"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1989/1926_1926_1926/20260303/fr/xml/fedlex-data-admin-ch-eli-cc-1989-1926_1926_1926-20260303-fr-xml.xml"
 format: "akn"
 ---
 
@@ -25,7 +25,7 @@ Instrument d’adhésion déposé par la Suisse le 17 mai 1989
 
 Entrée en vigueur pour la Suisse le 17 mai 1989
 
-(État le 23 mars 2023)
+(État le 3 mars 2026)
 
 Les États Parties à la présente Convention,
 
@@ -35,17 +35,17 @@ considérant les dispositions pertinentes du Traité sur les principes régissan
 
 résolus à cet effet, à continuer à fournir pour le bien des utilisateurs de télécommunications de tous les pays, en recourant à la technique de télécommunications spatiales la plus avancée et la plus appropriée, les moyens les plus efficaces et les plus économiques dans toute la mesure compatible avec l’utilisation la plus efficace et la plus équitable de spectre des fréquences radioélectriques et des orbites de satellites,
 
-reconnaissant que l’Organisation internationale de télécommunications mobiles par satellites a, conformément à son objectif d’origine, créé un système mondial de communications mobiles par satellite pour les communications maritimes, notamment des moyens permettant les communications de détresse et de sécurité, qui sont spécifiées dans la Convention internationale de 1974[^4] pour la sauvegarde de la vie humaine en mer, avec ses modifications, et dans le Règlement des radiocommunications[^5] tel que stipulé dans la Constitution[^6] et la Convention de l’Union internationale des télécommunications[^7], avec ses modifications, comme répondant à certaines exigences de radiocommunications du Système mondial de détresse et de sécurité en mer (SMDSM);
+reconnaissant que l’Organisation internationale de télécommunications mobiles par satellites a, conformément à son objectif d’origine, créé un système mondial de communications mobiles par satellite pour les communications maritimes, notamment des moyens permettant les communications de détresse et de sécurité, qui sont spécifiées dans la Convention internationale de 1974[^4] pour la sauvegarde de la vie humaine en mer, avec ses modifications, et dans le Règlement des radiocommunications[^5] tel que stipulé dans la Constitution[^6] et la Convention de l’Union internationale des télécommunications[^7], avec ses modifications, comme répondant à certaines exigences de radiocommunications du Système mondial de détresse et de sécurité en mer (SMDSM),
 
-rappelant que l’Organisation avait élargi son objectif d’origine en mettant en place des communications aéronautiques et mobiles terrestres, ainsi que des communications aéronautiques par satellites pour la gestion du trafic aérien et du contrôle opérationnel des aéronefs (services de sécurité aéronautique), et qu’elle met en place également des services de radiorepérage;
+rappelant que l’Organisation avait élargi son objectif d’origine en mettant en place des communications aéronautiques et mobiles terrestres, ainsi que des communications aéronautiques par satellites pour la gestion du trafic aérien et du contrôle opérationnel des aéronefs (services de sécurité aéronautique), et qu’elle met en place également des services de radiorepérage,
 
-reconnaissant que l’augmentation de la concurrence sur le marché des services de communications mobiles par satellite a rendu nécessaire que le système à satellites d’Inmarsat fonctionne par l’intermédiaire de la Société telle que définie à l’art. 1 afin de pouvoir rester viable du point de vue commercial et assurer ainsi, comme principe de base, la continuité des services de communications maritimes par satellite de détresse et de sécurité pour le Système mondial de détresse et de sécurité en mer (SMDSM);
+reconnaissant que l’augmentation de la concurrence sur le marché des services de communications mobiles par satellite a rendu nécessaire que le système à satellites d’Inmarsat fonctionne par l’intermédiaire de la Société telle que définie à l’art. 1 afin de pouvoir rester viable du point de vue commercial et assurer ainsi, comme principe de base, la continuité des services de communications maritimes par satellite de détresse et de sécurité pour le Système mondial de détresse et de sécurité en mer (SMDSM),
 
-ayant l’intention que la Société observe certains autres principes de base, notamment de ne pas effectuer de discrimination sur la base de la nationalité, de mener des activités orientées exclusivement vers des objectifs pacifiques, de viser à desservir toutes les régions où il existe un besoin de communications mobiles par satellite, et de garantir le principe de concurrence loyale;
+ayant l’intention que la Société observe certains autres principes de base, notamment de ne pas effectuer de discrimination sur la base de la nationalité, de mener des activités orientées exclusivement vers des objectifs pacifiques, de viser à desservir toutes les régions où il existe un besoin de communications mobiles par satellite, et de garantir le principe de concurrence loyale,
 
-notant que la Société fonctionnera selon des principes financiers et économiques sains, compte tenu des principes commerciaux généralement reconnus;
+notant que la Société fonctionnera selon des principes financiers et économiques sains, compte tenu des principes commerciaux généralement reconnus,
 
-affirmant qu’un contrôle intergouvernemental est nécessaire pour assurer que la Société remplit les obligations de prestataire de services pour le Système mondial de détresse et de sécurité en mer (SMDSM) et respecte les autres principes de base;
+affirmant qu’un contrôle intergouvernemental est nécessaire pour assurer que la Société remplit les obligations de prestataire de services pour le Système mondial de détresse et de sécurité en mer (SMDSM) et respecte les autres principes de base,
 
 sont convenus de ce qui suit:
 
@@ -586,9 +586,9 @@ f) Lorsqu’une nouvelle Partie devient Membre de l’Organisation ou lorsqu’u
 
 g) Les parts d’investissement de 0,05 % déterminées conformément au par. 8) de l’art. V de l’Accord d’exploitation ne sont pas relevées en application des par. c), d), e) et f) de la présente Annexe.
 
-Champ d’application le 23 mars 2023
+Champ d’application le 3 mars 2026
 
-| États parties | Ratification Adhésion (A) Déclaration de succession (S) Signature sans réserve de ratification (Si) |  | Entrée en vigueur |  |
+| États parties | Ratification<br>Adhésion (A)<br>Déclaration de succession (S)<br>Signature sans réserve de ratification (Si) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
 | Afrique du Sud | 3 mars | 1994 A | 3 mars | 1994 |
 | Algérie | 15 juillet | 1979 Si | 16 juillet | 1979 |
@@ -601,6 +601,7 @@ Champ d’application le 23 mars 2023
 | Bahamas | 12 mai | 1994 A | 12 mai | 1994 |
 | Bahreïn | 8 janvier | 1986 A | 8 janvier | 1986 |
 | Bangladesh | 17 septembre | 1993 A | 17 septembre | 1993 |
+| Barbade | 8 mars | 2023 A | 8 mars | 2023 |
 | Bélarus | 29 mars | 1979 | 16 juillet | 1979 |
 | Belgique | 14 juillet | 1979 | 16 juillet | 1979 |
 | Bolivie | 9 mars | 2018 A | 9 mars | 2018 |
@@ -634,6 +635,7 @@ Champ d’application le 23 mars 2023
 | Géorgie | 12 janvier | 2015 A | 12 janvier | 2015 |
 | Ghana | 11 juillet | 1995 A | 11 juillet | 1995 |
 | Grèce | 13 juillet | 1979 | 16 juillet | 1979 |
+| Haïti | 28 novembre | 2025 A | 28 novembre | 2025 |
 | Honduras | 16 novembre | 2016 A | 16 novembre | 2016 |
 | Hongrie | 24 juillet | 1997 A | 24 juillet | 1997 |
 | Îles Cook | 31 octobre | 2007 A | 31 octobre | 2007 |
@@ -655,6 +657,7 @@ Champ d’application le 23 mars 2023
 | Libéria | 14 novembre | 1980 | 14 novembre | 1980 |
 | Libye | 29 janvier | 1999 A | 29 janvier | 1999 |
 | Malaisie | 12 juin | 1986 A | 12 juin | 1986 |
+| Maldives | 20 juillet | 2023 A | 20 juillet | 2023 |
 | Malte | 11 janvier | 1991 A | 11 janvier | 1991 |
 | Maroc | 4 août | 1999 A | 4 août | 1999 |
 | Maurice | 7 décembre | 1992 A | 7 décembre | 1992 |
@@ -689,6 +692,7 @@ Champ d’application le 23 mars 2023
 | Serbie | 19 février | 2002 S | 27 avril | 1992 |
 | Singapour | 29 juin | 1979 Si | 16 juillet | 1979 |
 | Slovaquie | 20 juillet | 1993 A | 20 juillet | 1993 |
+| Somalie | 27 novembre | 2025 A | 27 novembre | 2025 |
 | Sri Lanka | 15 décembre | 1981 A | 15 décembre | 1981 |
 | Suède | 19 juin | 1979 Si | 16 juillet | 1979 |
 | Suisse | 17 mai | 1989 A | 17 mai | 1989 |
@@ -697,13 +701,14 @@ Champ d’application le 23 mars 2023
 | Tonga | 18 septembre | 2003 A | 18 septembre | 2003 |
 | Tunisie | 9 mai | 1983 A | 9 mai | 1983 |
 | Turquie | 16 novembre | 1989 | 16 novembre | 1989 |
+| Tuvalu | 8 août | 2023 A | 8 août | 2023 |
 | Ukraine | 29 mars | 1979 | 16 juillet | 1979 |
 | Uruguay | 16 septembre | 2022 A | 16 septembre | 2022 |
 | Vanuatu | 20 août | 2008 | 20 août | 2008 |
 | Venezuela | 27 avril | 2005 A | 27 avril | 2005 |
 | Vietnam | 15 avril | 1998 A | 15 avril | 1998 |
 | Yémen | 24 janvier | 2011 A | 24 janvier | 2011 |
-| <sup>*</sup> Réserves et déclarations.Les réserves et déclarations ne sont pas publiées au RO. Les textes en anglais peuvent être obtenus à l’adresse du site Internet l’Organisation maritime internationale (OMI): www.imo.org > Publications > Catalogue & Code Listings, ou auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.<sup>a</sup> Pour le Royaume en Europe. |  |  |  |  |
+| * Réserves et déclarations.Les réserves et déclarations ne sont pas publiées au RO. Les textes en anglais peuvent être obtenus à l’adresse du site Internet l’Organisation maritime internationale (OMI): www.imo.org > Publications > Catalogue & listes de codes, ou auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.<sup>a</sup> Pour le Royaume en Europe. |  |  |  |  |
 
 [^1]: La présente Conv., ainsi que son annexe et son accord d’exploitation, a été mise à jour selon les Amendements de l’Assemblée d’Inmarsat du 16 oct. 1985, du 19 janv. 1989 (RO 2007 3365), du 9 déc. 1994 (RO 2007 3949) et du 24 avril 1998, en vigueur depuis le 31 juil. 2001 (RO 2007 3937).
 [^2]: Art. 1 al. 1 de l’AF du 16 déc. 1988 (RO 1989 1925)
