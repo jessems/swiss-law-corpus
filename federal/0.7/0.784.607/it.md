@@ -4,8 +4,8 @@ sr: "0.784.607"
 eli: "https://fedlex.data.admin.ch/eli/cc/1989/1926_1926_1926"
 title: "Convenzione del 3 settembre 1976 istitutiva dell'Organizzazione internazionale per le telecomunicazioni mobili via satellite (con Acc. operativo e All.)"
 lang: "it"
-version: "2023-03-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1989/1926_1926_1926/20230323/it/xml/fedlex-data-admin-ch-eli-cc-1989-1926_1926_1926-20230323-it-xml-9.xml"
+version: "2026-03-03"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1989/1926_1926_1926/20260303/it/xml/fedlex-data-admin-ch-eli-cc-1989-1926_1926_1926-20260303-it-xml.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Convenzione istitutiva<br>dell’Organizzazione internazionale per le telecomuni
 
 Conclusa a Londra il 3 settembre 1976<br>Approvata dall’Assemblea federale il 16 dicembre 1988[^2]<br>Strumento d’adesione depositato dalla Svizzera il 17 maggio 1989<br>Entrata in vigore per la Svizzera il 17 maggio 1989
 
-(Stato 23 marzo 2023)
+(Stato 3 marzo 2026)
 
 Gli Stati parti della presente convenzione,
 
@@ -580,9 +580,9 @@ f) Quando una nuova Parte diviene Membro dell’Organizzazione, o quando una Par
 
 g) Le quote di investimento dello 0,05 per cento determinate conformemente al paragrafo 8) dell’articolo V dell’accordo operativo non saranno aumentate sulla base dei paragrafi c), d), e) e f) del presente allegato.
 
-Campo d’applicazione il 23 marzo 2023
+Campo d’applicazione il 3 marzo 2026
 
-| Stati partecipanti | Ratifica Adesione (A) Dichiarazione di <br>successione (S) Firmato senza riserva di ratificazione (F) |  | Entrata in vigore |  |
+| Stati partecipanti | Ratifica<br>Adesione (A)<br>Dichiarazione di <br>successione (S)<br>Firmato senza riserva di ratificazione (F) |  | Entrata in vigore |  |
 |---|---|---|---|---|
 | Algeria | 15 luglio | 1979 F | 16 luglio | 1979 |
 | Angola | 7 febbraio | 2022 A | 7 febbraio | 2022 |
@@ -593,6 +593,7 @@ Campo d’applicazione il 23 marzo 2023
 | Bahamas | 12 maggio | 1994 A | 12 maggio | 1994 |
 | Bahrein | 8 gennaio | 1986 A | 8 gennaio | 1986 |
 | Bangladesh | 17 settembre | 1993 A | 17 settembre | 1993 |
+| Barbados | 8 marzo | 2023 A | 8 marzo | 2023 |
 | Belarus | 29 marzo | 1979 | 16 luglio | 1979 |
 | Belgio | 14 luglio | 1979 | 16 luglio | 1979 |
 | Bolivia | 9 marzo | 2018 A | 9 marzo | 2018 |
@@ -630,22 +631,24 @@ Campo d’applicazione il 23 marzo 2023
 | Giappone | 25 novembre | 1977 | 16 luglio | 1979 |
 | Giordania | 18 novembre | 2014 A | 18 novembre | 2014 |
 | Grecia | 13 luglio | 1979 | 16 luglio | 1979 |
+| Haiti | 28 novembre | 2025 A | 28 novembre | 2025 |
+| Honduras | 16 novembre | 2016 A | 16 novembre | 2016 |
 | India | 6 giugno | 1978 | 16 luglio | 1979 |
 | Indonesia<sup>*</sup> | 9 ottobre | 1986 A | 9 ottobre | 1986 |
 | Iran | 12 ottobre | 1984 A | 12 ottobre | 1984 |
 | Iraq | 21 luglio | 1980 | 21 luglio | 1980 |
 | Islanda | 26 marzo | 1991 A | 26 marzo | 1991 |
+| Isole Salomone | 20 novembre | 2020 A | 20 novembre | 2020 |
 | Israele | 13 ottobre | 1987 A | 13 ottobre | 1987 |
 | Italia | 10 luglio | 1979 | 16 luglio | 1979 |
 | Kenya | 21 luglio | 1998 A | 21 luglio | 1998 |
-| Honduras | 16 novembre | 2016 A | 16 novembre | 2016 |
-| Isole Salomone | 20 novembre | 2020 A | 20 novembre | 2020 |
 | Kuwait | 25 febbraio | 1977 | 16 luglio | 1979 |
 | Lettonia | 22 marzo | 1995 A | 22 marzo | 1995 |
 | Libano | 29 dicembre | 1994 A | 29 dicembre | 1994 |
 | Liberia | 14 novembre | 1980 | 14 novembre | 1980 |
 | Libia | 29 gennaio | 1999 A | 29 gennaio | 1999 |
 | Malaysia | 12 giugno | 1986 A | 12 giugno | 1986 |
+| Maldive | 20 luglio | 2023 A | 20 luglio | 2023 |
 | Malta | 11 gennaio | 1991 A | 11 gennaio | 1991 |
 | Marocco | 4 agosto | 1999 A | 4 agosto | 1999 |
 | Marshall, Isole | 12 maggio | 1997 A | 12 maggio | 1997 |
@@ -679,6 +682,7 @@ Campo d’applicazione il 23 marzo 2023
 | Serbia | 19 febbraio | 2002 S | 27 aprile | 1992 |
 | Singapore | 29 giugno | 1979 F | 16 luglio | 1979 |
 | Slovacchia | 20 luglio | 1993 A | 20 luglio | 1993 |
+| Somalia | 27 novembre | 2025 A | 27 novembre | 2025 |
 | Spagna | 5 settembre | 1978 | 16 luglio | 1979 |
 | Sri Lanka | 15 dicembre | 1981 A | 15 dicembre | 1981 |
 | Stati Uniti | 15 febbraio | 1979 F | 16 luglio | 1979 |
@@ -690,6 +694,7 @@ Campo d’applicazione il 23 marzo 2023
 | Tonga | 18 settembre | 2003 A | 18 settembre | 2003 |
 | Tunisia | 9 maggio | 1983 A | 9 maggio | 1983 |
 | Turchia | 16 novembre | 1989 | 16 novembre | 1989 |
+| Tuvalu | 8 agosto | 2023 A | 8 agosto | 2023 |
 | Ucraina | 29 marzo | 1979 | 16 luglio | 1979 |
 | Ungheria | 24 luglio | 1997 A | 24 luglio | 1997 |
 | Uruguay | 16 settembre | 2022 A | 16 settembre | 2022 |
