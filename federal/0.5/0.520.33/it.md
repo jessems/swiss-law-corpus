@@ -4,8 +4,8 @@ sr: "0.520.33"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/29"
 title: "Secondo Protocollo del 26 marzo 1999 relativo alla Convenzione dell'Aia del 1954 per la protezione dei beni culturali in caso di conflitto armato"
 lang: "it"
-version: "2024-07-11"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/29/20240711/it/xml/fedlex-data-admin-ch-eli-cc-2005-29-20240711-it-xml-2.xml"
+version: "2026-03-03"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/29/20260303/it/xml/fedlex-data-admin-ch-eli-cc-2005-29-20260303-it-xml-4.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Secondo Protocollo<br>relativo alla Convenzione dell’Aia del 1954 per<br>la pr
 
 Concluso all’Aia il 26 marzo 1999<br>Approvato dall’Assemblea federale il 19 marzo 2004[^2]<br>Strumento di ratifica depositato dalla Svizzera il 9 luglio 2004<br>Entrato in vigore per la Svizzera il 9 ottobre 2004
 
-(Stato 11 luglio 2024)
+(Stato 3 marzo 2026)
 
 Le Parti,
 
@@ -489,7 +489,7 @@ Fatto all’Aia, il 26 marzo 1999, in un solo esemplare che sarà depositato nel
 
 (Seguono le firme)
 
-Campo d’applicazione l’11 luglio 2024
+Campo d’applicazione il 3 marzo 2026
 
 | Stati partecipanti | Ratifica<br>Adesione (A)<br>Dichiarazione di successione (S) |  | Entrata in vigore |  |
 |---|---|---|---|---|
@@ -514,9 +514,10 @@ Campo d’applicazione l’11 luglio 2024
 | Cile | 11 settembre | 2008 A | 11 dicembre | 2008 |
 | Cipro | 16 maggio | 2001 | 9 marzo | 2004 |
 | Colombia | 24 novembre | 2010 | 24 febbraio | 2011 |
+| Congo (Kinshasa) <sup>a</sup> | 28 agosto | 2024 | 28 agosto | 2024 |
 | Costa Rica | 9 dicembre | 2003 A | 9 marzo | 2004 |
 | Croazia | 8 febbraio | 2006 | 8 maggio | 2006 |
-| Danimarca <sup>a</sup> | 5 settembre | 2018 A | 5 dicembre | 2018 |
+| Danimarca <sup>b</sup> | 5 settembre | 2018 A | 5 dicembre | 2018 |
 | Ecuador | 2 agosto | 2004 | 2 novembre | 2004 |
 | Egitto | 3 agosto | 2005 | 3 novembre | 2005 |
 | El Salvador | 27 marzo | 2002 A | 9 marzo | 2004 |
@@ -532,6 +533,7 @@ Campo d’applicazione l’11 luglio 2024
 | Grecia | 20 aprile | 2005 | 20 luglio | 2005 |
 | Guatemala | 4 febbraio | 2005 A | 4 maggio | 2005 |
 | Guinea equatoriale | 19 novembre | 2003 A | 9 marzo | 2004 |
+| Haiti | 19 maggio | 2025 A | 19 agosto | 2025 |
 | Honduras | 26 gennaio | 2003 A | 9 marzo | 2004 |
 | Iran* | 24 maggio | 2005 A | 24 agosto | 2005 |
 | Iraq | 6 aprile | 2022 A | 6 luglio | 2022 |
@@ -544,10 +546,12 @@ Campo d’applicazione l’11 luglio 2024
 | Lussemburgo | 30 giugno | 2005 | 30 settembre | 2005 |
 | Macedonia del Nord | 19 aprile | 2002 | 9 marzo | 2004 |
 | Madagascar | 3 luglio | 2018 | 3 ottobre | 2018 |
-| Mali <sup>b</sup> | 15 novembre | 2012 A | 15 novembre | 2012 |
+| Mali <sup>a</sup> | 15 novembre | 2012 A | 15 novembre | 2012 |
+| Malta | 12 febbraio | 2025 A | 12 maggio | 2025 |
 | Marocco | 5 dicembre | 2013 | 5 marzo | 2014 |
 | Mauritania | 7 luglio | 2023 | 7 ottobre | 2023 |
 | Messico | 7 ottobre | 2003 A | 9 marzo | 2004 |
+| Moldova | 16 gennaio | 2026 A | 16 aprile | 2026 |
 | Montenegro | 26 aprile | 2007 S | 3 giugno | 2006 |
 | Nicaragua | 1° giugno | 2001 A | 9 marzo | 2004 |
 | Niger | 16 giugno | 2006 A | 16 settembre | 2006 |
@@ -568,6 +572,7 @@ Campo d’applicazione l’11 luglio 2024
 | Repubblica Ceca | 8 giugno | 2007 A | 8 settembre | 2007 |
 | Repubblica Dominicana | 3 marzo | 2009 A | 3 giugno | 2009 |
 | Romania | 7 agosto | 2006 | 7 novembre | 2006 |
+| San Marino | 10 dicembre | 2024 A | 10 marzo | 2025 |
 | Serbia | 2 settembre | 1999 A | 9 marzo | 2004 |
 | Slovacchia | 11 febbraio | 2004 | 11 maggio | 2004 |
 | Slovenia | 13 aprile | 2004 A | 13 luglio | 2004 |
@@ -578,11 +583,11 @@ Campo d’applicazione l’11 luglio 2024
 | Tagikistan | 21 febbraio | 2006 A | 21 maggio | 2006 |
 | Togo | 24 gennaio | 2017 A | 24 aprile | 2017 |
 | Turkmenistan | 22 gennaio | 2018 A | 22 aprile | 2018 |
-| Ucraina* <sup>b</sup> | 30 giugno | 2020 A | 30 giugno | 2020 |
+| Ucraina* <sup>a</sup> | 30 giugno | 2020 A | 30 giugno | 2020 |
 | Ungheria | 26 ottobre | 2005 | 26 gennaio | 2006 |
 | Uruguay | 3 gennaio | 2007 A | 3 aprile | 2007 |
 | Yemen | 1° giugno | 2023 | 1° settembre | 2023 |
-| * Riserve e dichiarazioni.Le riserve e le dichiarazioni non sono pubblicate nella RU, ad eccezione di quelle della Svizzera. I testi, francese ed inglese, possono essere consultati sul sito Internet dell’Organizzazione delle Nazioni Unite per l’educazione, la scienza e la cultura (UNESCO): www.unesco.org > Français > Ressources > Documents, oppure ottenuti presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.<sup>a</sup> Il Protocollo non vale né per le Isole Féroé né per la Groenlandia.<sup>b</sup> Adesione con applicazione che dà effetto immediato nel senso dell’art. 44 del Protocollo.<sup>c</sup> Il Protocollo non vale per Tokelau. |  |  |  |  |
+| * Riserve e dichiarazioni.Le riserve e le dichiarazioni non sono pubblicate nella RU, ad eccezione di quelle della Svizzera. I testi in francese e in inglese si possono consultare sul sito internet dell’Organizzazione delle Nazioni Unite per l’educazione, la scienza e la cultura (UNESCO) https://www.unesco.org/fr/legal-affairs/second-protocol-hague-convention-1954-protection-cultural-property-event-armed-conflict?hub=66535 oppure richiedere alla Direzione del diritto internazionale pubblico (DDIP), Sezione dei trattati internazionali, 3003 Berna.<sup>a</sup> Adesione con applicazione che dà effetto immediato nel senso dell’art. 44 del Protocollo.<sup>b</sup> Il Protocollo non vale né per le Isole Féroé né per la Groenlandia. <sup>c</sup> Il Protocollo non vale per Tokelau. |  |  |  |  |
 
 [^1]: Al momento della sua conclusione, la versione originale francese del Secondo Protocollo conteneva discrepanze linguistiche con la versione originale inglese. Il Comitato per la protezione dei beni culturali in caso di conflitto armato ha adottato delle correzioni, entrate in vigore il 7 settembre 2017, per ripristinare la concordanza linguistica (RU 2024 382).
 [^2]: RU 2005 147
