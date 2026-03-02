@@ -4,8 +4,8 @@ sr: "0.520.33"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/29"
 title: "Deuxième Protocole du 26 mars 1999 relatif à la Convention de la Haye de 1954 pour la protection des biens culturels en cas de conflit armé"
 lang: "fr"
-version: "2024-07-11"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/29/20240711/fr/xml/fedlex-data-admin-ch-eli-cc-2005-29-20240711-fr-xml-2.xml"
+version: "2026-03-03"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/29/20260303/fr/xml/fedlex-data-admin-ch-eli-cc-2005-29-20260303-fr-xml-4.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Deuxième protocole <br>relatif à la Convention de La Haye de 1954 pour la prot
 
 Conclu à La Haye le 26 mars 1999<br>Approuvé par l’Assemblée fédérale le 19 mars 2004[^2]<br>Instrument de ratification déposé par la Suisse le 9 juillet 2004<br>Entré en vigueur pour la Suisse le 9 octobre 2004
 
-(État le 11 juillet 2024)
+(État le 3 mars 2026)
 
 Les Parties,
 
@@ -489,7 +489,7 @@ Fait à La Haye, le 26 mars 1999, en un seul exemplaire qui sera déposé dans l
 
 (Suivent les signatures)
 
-Champ d’application le 11 juillet 2024
+Champ d’application le 3 mars 2026
 
 | États parties | Ratification<br>Adhésion (A)<br>Déclaration de succession (S) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
@@ -516,9 +516,10 @@ Champ d’application le 11 juillet 2024
 | Chili | 11 septembre | 2008 A | 11 décembre | 2008 |
 | Chypre | 16 mai | 2001 | 9 mars | 2004 |
 | Colombie | 24 novembre | 2010 | 24 février | 2011 |
+| Congo (Kinshasa)<sup>a</sup> | 28 août | 2024 | 28 août | 2024 |
 | Costa Rica | 9 décembre | 2003 A | 9 mars | 2004 |
 | Croatie | 8 février | 2006 | 8 mai | 2006 |
-| Danemark <sup>a</sup> | 5 septembre | 2018 A | 5 décembre | 2018 |
+| Danemark <sup>b</sup> | 5 septembre | 2018 A | 5 décembre | 2018 |
 | Djibouti | 9 avril | 2018 A | 9 juillet | 2018 |
 | Égypte | 3 août | 2005 | 3 novembre | 2005 |
 | El Salvador | 27 mars | 2002 A | 9 mars | 2004 |
@@ -532,6 +533,7 @@ Champ d’application le 11 juillet 2024
 | Grèce | 20 avril | 2005 | 20 juillet | 2005 |
 | Guatemala | 4 février | 2005 A | 4 mai | 2005 |
 | Guinée équatoriale | 19 novembre | 2003 A | 9 mars | 2004 |
+| Haïti | 19 mai | 2025 A | 19 août | 2025 |
 | Honduras | 26 janvier | 2003 A | 9 mars | 2004 |
 | Hongrie | 26 octobre | 2005 | 26 janvier | 2006 |
 | Iran* | 24 mai | 2005 A | 24 août | 2005 |
@@ -547,10 +549,12 @@ Champ d’application le 11 juillet 2024
 | Luxembourg | 30 juin | 2005 | 30 septembre | 2005 |
 | Macédoine du Nord | 19 avril | 2002 | 9 mars | 2004 |
 | Madagascar | 3 juillet | 2018 | 3 octobre | 2018 |
-| Mali <sup>b</sup> | 15 novembre | 2012 A | 15 novembre | 2012 |
+| Mali <sup>a</sup> | 15 novembre | 2012 A | 15 novembre | 2012 |
+| Malte | 12 février | 2025 A | 12 mai | 2025 |
 | Maroc | 5 décembre | 2013 | 5 mars | 2014 |
 | Mauritanie | 7 juillet | 2023 | 7 octobre | 2023 |
 | Mexique | 7 octobre | 2003 A | 9 mars | 2004 |
+| Moldova | 16 janvier | 2026 A | 16 avril | 2026 |
 | Monténégro | 26 avril | 2007 S | 3 juin | 2006 |
 | Nicaragua | 1<sup>er</sup> juin | 2001 A | 9 mars | 2004 |
 | Niger | 16 juin | 2006 A | 16 septembre | 2006 |
@@ -571,6 +575,7 @@ Champ d’application le 11 juillet 2024
 | République tchèque | 8 juin | 2007 A | 8 septembre | 2007 |
 | Roumanie | 7 août | 2006 | 7 novembre | 2006 |
 | Royaume-Uni* | 12 septembre | 2017 A | 12 décembre | 2017 |
+| Saint-Marin | 10 décembre | 2024 A | 10 mars | 2025 |
 | Serbie | 2 septembre | 1999 A | 9 mars | 2004 |
 | Slovaquie | 11 février | 2004 | 11 mai | 2004 |
 | Slovénie | 13 avril | 2004 A | 13 juillet | 2004 |
@@ -579,10 +584,10 @@ Champ d’application le 11 juillet 2024
 | Tadjikistan | 21 février | 2006 A | 21 mai | 2006 |
 | Togo | 24 janvier | 2017 A | 24 avril | 2017 |
 | Turkménistan | 22 janvier | 2018 A | 22 avril | 2018 |
-| Ukraine* <sup>b</sup> | 30 juin | 2020 A | 30 juin | 2020 |
+| Ukraine* <sup>a</sup> | 30 juin | 2020 A | 30 juin | 2020 |
 | Uruguay | 3 janvier | 2007 A | 3 avril | 2007 |
 | Yémen | 1<sup>er</sup> juin | 2023 | 1<sup>er</sup> septembre | 2023 |
-| * Réserves et déclarations.Les réserves et déclarations ne sont pas publiées au RO, à l’exception de celles de la Suisse. Les textes en français et en anglais pourront être consultés à l’adresse du site Internet de l’Organisation des Nations Unies pour l’éducation, la science et la culture (UNESCO) https://www.unesco.org/fr/legal-affairs/second-protocol-hague-convention-1954-protection-cultural-property-event-armed-conflict?hub=66535 ou obtenus à la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.<sup>a</sup> Le protocole ne s’applique ni aux Îles Féroé ni au Groënland.<sup>b</sup> Adhésion avec application à effet immédiat selon art. 44 du protocole.<sup>c</sup> Le protocole ne s’applique pas à Tokélaou.[tab] |  |  |  |  |
+| * Réserves et déclarations.Les réserves et déclarations ne sont pas publiées au RO, à l’exception de celles de la Suisse. Les textes en français et en anglais pourront être consultés à l’adresse du site Internet de l’Organisation des Nations Unies pour l’éducation, la science et la culture (UNESCO) https://www.unesco.org/fr/legal-affairs/second-protocol-hague-convention-1954-protection-cultural-property-event-armed-conflict?hub=66535 ou obtenus à la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.<sup>a</sup> Adhésion avec application à effet immédiat selon art. 44 du protocole.<sup>b</sup> Le protocole ne s’applique ni aux Îles Féroé ni au Groënland.<sup>c</sup> Le protocole ne s’applique pas à Tokélaou. |  |  |  |  |
 
 [^1]: Lors de sa conclusion, la version originale française du Deuxième Protocole contenait des divergences linguistiques par rapport à la version originale anglaise. Afin de rétablir la concordance linguistique, le Comité pour la protection des biens culturels en cas de conflit armé a adopté des corrections qui ont pris effet le 7 septembre 2017 (RO 2024 382).
 [^2]: RO 2005 147
