@@ -4,8 +4,8 @@ sr: "0.520.33"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/29"
 title: "Zweites Protokoll vom 26. März 1999 zum Haager Abkommen von 1954 für den Schutz von Kulturgut bei bewaffneten Konflikten"
 lang: "de"
-version: "2024-07-11"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/29/20240711/de/xml/fedlex-data-admin-ch-eli-cc-2005-29-20240711-de-xml-2.xml"
+version: "2026-03-03"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/29/20260303/de/xml/fedlex-data-admin-ch-eli-cc-2005-29-20260303-de-xml-4.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Zweites Protokoll <br>zum Haager Abkommen von 1954 für den Schutz von Kulturgut
 
 Abgeschlossen in Den Haag am 26. März 1999 <br>Von der Bundesversammlung genehmigt am 19. März 2004[^3] <br>Schweizerische Ratifikationsurkunde hinterlegt am 9. Juli 2004 <br>In Kraft getreten für die Schweiz am 9. Oktober 2004
 
-(Stand am 11. Juli 2024)
+(Stand am 3. März 2026)
 
 Die Vertragsparteien,
 
@@ -489,7 +489,7 @@ Geschehen zu Den Haag am 26. März 1999 in einer Urschrift, die im Archiv der UN
 
 (Es folgen die Unterschriften)
 
-Geltungsbereich am 11. Juli 2024
+Geltungsbereich am 3. März 2026
 
 | Vertragsstaaten | Ratifikation<br>Beitritt (B)<br>Nachfolgeerklärung (N) |  | Inkrafttreten |  |
 |---|---|---|---|---|
@@ -524,6 +524,7 @@ Geltungsbereich am 11. Juli 2024
 | Georgien | 13. September | 2010 B | 13. Dezember | 2010 |
 | Griechenland | 20. April | 2005 | 20. Juli | 2005 |
 | Guatemala | 4. Februar | 2005 B | 4. Mai | 2005 |
+| Haiti | 19. Mai | 2025 B | 19. August | 2025 |
 | Honduras | 26. Januar | 2003 B | 9. März | 2004 |
 | Irak | 6. April | 2022 B | 6. Juli | 2022 |
 | Iran* | 24. Mai | 2005 B | 24. August | 2005 |
@@ -536,6 +537,7 @@ Geltungsbereich am 11. Juli 2024
 | Kanada | 29. November | 2005 B | 28. Februar | 2006 |
 | Katar | 4. September | 2000 | 9. März | 2004 |
 | Kolumbien | 24. November | 2010 | 24. Februar | 2011 |
+| Kongo (Kinshasa)<sup>b</sup> | 28. August | 2024 | 28. August | 2024 |
 | Kroatien | 8. Februar | 2006 | 8. Mai | 2006 |
 | Libanon | 8. Oktober | 2020 B | 8. Januar | 2021 |
 | Libyen | 20. Juli | 2001 B | 9. März | 2004 |
@@ -544,9 +546,11 @@ Geltungsbereich am 11. Juli 2024
 | Luxemburg | 30. Juni | 2005 | 30. September | 2005 |
 | Madagaskar | 3. Juli | 2018 | 3. Oktober | 2018 |
 | Mali <sup>b</sup> | 15. November | 2012 B | 15. November | 2012 |
+| Malta | 12. Februar | 2025 B | 12. Mai | 2025 |
 | Marokko | 5. Dezember | 2013 | 5. März | 2014 |
 | Mauretanien | 7. Juli | 2023 | 7. Oktober | 2023 |
 | Mexiko | 7. Oktober | 2003 B | 9. März | 2004 |
+| Moldau | 16. Januar | 2026 B | 16. April | 2026 |
 | Montenegro | 26. April | 2007 N | 3. Juni | 2006 |
 | Neuseeland <sup>c</sup> | 23. Oktober | 2013 B | 23. Januar | 2014 |
 | Nicaragua | 1. Juni | 2001 B | 9. März | 2004 |
@@ -565,6 +569,7 @@ Geltungsbereich am 11. Juli 2024
 | Polen | 3. Januar | 2012 B | 3. April | 2012 |
 | Portugal | 9. April | 2018 B | 9. Juli | 2018 |
 | Rumänien | 7. August | 2006 | 7. November | 2006 |
+| San Marino | 10. Dezember | 2024 B | 10. März | 2025 |
 | Saudi-Arabien | 6. November | 2007 B | 6. Februar | 2008 |
 | Schweden | 10. November | 2017 | 10. Februar | 2018 |
 | Schweiz | 9. Juli | 2004 | 9. Oktober | 2004 |
@@ -582,7 +587,7 @@ Geltungsbereich am 11. Juli 2024
 | Uruguay | 3. Januar | 2007 B | 3. April | 2007 |
 | Vereinigtes Königreich* | 12. September | 2017 B | 12. Dezember | 2017 |
 | Zypern | 16. Mai | 2001 | 9. März | 2004 |
-| * Vorbehalte und Erklärungen.Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme jener der Schweiz. Die französischen und englischen Texte können auf der <br>Internetseite der Organisation der Vereinten Nationen für Erziehung, Wissenschaft und Kultur (UNESCO): www.unesco.org > Français > Ressources > Documents et publications <br>eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.<sup>a</sup> Das Protokoll gilt nicht für die Färöerinseln und Grönland.<sup>b</sup> Beitritt mit sofortiger Wirkung gemäss Art. 44 des Protokolls.<sup>c</sup> Das Protokoll gilt nicht für Tokelau.[tab] |  |  |  |  |
+| * Vorbehalte und Erklärungen.Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme jener der Schweiz. Die französischen und englischen Texte können auf der <br>Internetseite der Organisation der Vereinten Nationen für Erziehung, Wissenschaft und Kultur (UNESCO): www.u n esco.org > Français > Ressources > Documents et publications <br>eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.<sup>a</sup> Das Protokoll gilt nicht für die Färöerinseln und Grönland.<sup>b</sup> Beitritt mit sofortiger Wirkung gemäss Art. 44 des Protokolls.<sup>c</sup> Das Protokoll gilt nicht für Tokelau. |  |  |  |  |
 
 [^1]: Die französische Originalfassung des Zweiten Protokolls enthielt beim Abschluss sprachliche Abweichungen von der englischen Originalfassung. Um die sprachliche Übereinstimmung wiederherzustellen hat der Ausschuss für den Schutz von Kulturgut bei bewaffneten Konflikten Korrekturen angenommen, die am 7. September 2017 wirksam geworden sind (AS 2024 382).
 [^2]: Titel für Deutschland: «Zweites Protokoll zur Haager Konvention von 1954 zum Schutz von Kulturgut bei bewaffneten Konflikten».
