@@ -4,8 +4,8 @@ sr: "0.747.712"
 eli: "https://fedlex.data.admin.ch/eli/cc/2010/459"
 title: "Protocollo del 2005 del 14 ottobre 2005 relativo alla Convenzione per la repressione di atti illeciti contro la sicurezza della navigazione marittima"
 lang: "it"
-version: "2023-03-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/459/20230323/it/xml/fedlex-data-admin-ch-eli-cc-2010-459-20230323-it-xml-2.xml"
+version: "2026-03-05"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/459/20260305/it/xml/fedlex-data-admin-ch-eli-cc-2010-459-20260305-it-xml.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Protocollo del 2005<br>relativo alla Convenzione per la repressione di atti<br>i
 
 Concluso a Londra il 14 ottobre 2005<br>Approvato dall’Assemblea federale il 13 giugno 2008[^1]<br>Strumento di ratifica depositato il 15 ottobre 2008<br>Entrato in vigore per la Svizzera il 28 luglio 2010
 
-(Stato 23 marzo 2023)
+(Stato 5 marzo 2026)
 
 *Preambolo*
 
@@ -511,17 +511,19 @@ Fatto a Londra il quattordici ottobre due mila cinque.
 
 (Seguono le firme)
 
-Campo d’applicazione il 23 marzo 2023
+Campo d’applicazione il 5 marzo 2026
 
-| Stati partecipanti | Ratifica Adesione (A) |  | Entrata in vigore |  |
+| Stati partecipanti | Ratifica<br>Adesione (A) |  | Entrata in vigore |  |
 |---|---|---|---|---|
 | Algeria | 25 gennaio | 2011 A | 25 aprile | 2011 |
 | Antigua e Barbuda | 24 novembre | 2015 A | 22 febbraio | 2016 |
 | Arabia Saudita | 31 luglio | 2013 A | 29 ottobre | 2013 |
 | Austria | 18 giugno | 2010 | 16 settembre | 2010 |
+| Barbados | 8 marzo | 2023 A | 6 giugno | 2023 |
 | Belgio | 2 luglio | 2019 A | 2 ottobre | 2019 |
 | Benin | 28 giugno | 2018 A | 26 settembre | 2018 |
 | Bulgaria | 7 ottobre | 2010 | 5 gennaio | 2011 |
+| Cipro | 28 aprile | 2025 A | 27 luglio | 2025 |
 | Congo (Kinshasa) | 28 maggio | 2015 A | 26 agosto | 2015 |
 | Côte d’Ivoire | 23 marzo | 2012 A | 21 giugno | 2012 |
 | Cuba | 10 aprile | 2014 A | 9 luglio | 2014 |

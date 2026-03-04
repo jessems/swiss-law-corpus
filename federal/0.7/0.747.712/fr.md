@@ -4,8 +4,8 @@ sr: "0.747.712"
 eli: "https://fedlex.data.admin.ch/eli/cc/2010/459"
 title: "Protocole de 2005 du 14 octobre 2005 relatif à la Convention pour la répression d'actes illicites contre la sécurité de la navigation maritime"
 lang: "fr"
-version: "2023-03-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/459/20230323/fr/xml/fedlex-data-admin-ch-eli-cc-2010-459-20230323-fr-xml-2.xml"
+version: "2026-03-05"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/459/20260305/fr/xml/fedlex-data-admin-ch-eli-cc-2010-459-20260305-fr-xml.xml"
 format: "akn"
 ---
 
@@ -25,7 +25,7 @@ Instrument de ratification déposé par la Suisse le 15 octobre 2008
 
 Entré en vigueur pour la Suisse le 28 juillet 2010
 
-(État le 23 mars 2023)
+(État le 5 mars 2026)
 
 *Préambule*
 
@@ -99,8 +99,7 @@ Aux fins de la présente Convention:
       - A) des fins industrielles, agricoles, de recherche, des fins médicales, pharmaceutiques ou d’autres fins pacifiques ou
       - B) des fins de protection, à savoir les fins ayant un rapport direct avec la protection contre les produits chimiques toxiques et la protection contre les armes chimiques ou
       - C) des fins militaires sans rapport avec l’emploi d’armes chimiques et qui ne sont pas tributaires de l’emploi, en tant que moyen de guerre, des propriétés toxiques de produits chimiques ou
-      - D) des fins de maintien de l’ordre public, y compris de lutte antiémeute sur le plan intérieur,
-      - aussi longtemps que les types et quantités en jeu sont compatibles avec de telles fins,
+      - D) des fins de maintien de l’ordre public, y compris de lutte antiémeute sur le plan intérieur, aussi longtemps que les types et quantités en jeu sont compatibles avec de telles fins,
     - 2. des munitions et dispositifs spécifiquement conçus pour provoquer la mort ou d’autres dommages par l’action toxique des produits chimiques toxiques définis à l’al. ii) 1), qui seraient libérés du fait de l’emploi de ces munitions et dispositifs,
     - 3. tout matériel spécifiquement conçu pour être utilisé en liaison directe avec l’emploi des munitions et dispositifs définis à l’al. ii) 2);
   - iii) des armes nucléaires et autres dispositifs explosifs nucléaires.
@@ -518,18 +517,20 @@ Fait à Londres, ce quatorze octobre deux mille cinq.
 
 (Suivent les signatures)
 
-Champ d’application le 23 mars 2023
+Champ d’application le 5 mars 2026
 
-| États parties | Ratification Adhésion (A) |  | Entrée en vigueur |  |
+| États parties | Ratification<br>Adhésion (A) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
 | Algérie | 25 janvier | 2011 A | 25 avril | 2011 |
 | Allemagne | 29 janvier | 2016 A | 28 avril | 2016 |
 | Antigua-et-Barbuda | 24 novembre | 2015 A | 22 février | 2016 |
 | Arabie Saoudite | 31 juillet | 2013 A | 29 octobre | 2013 |
 | Autriche | 18 juin | 2010 | 16 septembre | 2010 |
+| Barbade | 8 mars | 2023 A | 6 juin | 2023 |
 | Belgique | 2 juillet | 2019 A | 2 octobre | 2019 |
 | Bénin | 28 juin | 2018 A | 26 septembre | 2018 |
 | Bulgarie | 7 octobre | 2010 | 5 janvier | 2011 |
+| Chypre | 28 avril | 2025 A | 27 juillet | 2025 |
 | Congo (Kinshasa) | 28 mai | 2015 A | 26 août | 2015 |
 | Côte d’Ivoire | 23 mars | 2012 A | 21 juin | 2012 |
 | Cuba | 10 avril | 2014 A | 9 juillet | 2014 |
@@ -574,7 +575,7 @@ Champ d’application le 23 mars 2023
 | Turquie | 19 juillet | 2010 | 17 octobre | 2010 |
 | Uruguay | 29 avril | 2015 A | 28 juillet | 2015 |
 | Vanuatu | 20 août | 2008 A | 28 juillet | 2010 |
-| * Réserves et déclarations.Les réserves et déclarations, à l’exception de celles de la Suisse, ne sont pas publiées au RO. Les textes en anglais peuvent être obtenus à l’adresse du site Internet l’Organisation maritime internationale (OMI): www.imo.org/ > Publications > Catalogue & Code Listings, ou auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.<sup>a</sup> Le protocole ne s’applique ni aux Îles Féroé ni au Groënland.<sup>b</sup> Pour le Royaume en Europe et la partie caribienne des Pays-Bas (Bonaire, Sint Eustatius et Saba). |  |  |  |  |
+| * Réserves et déclarations.Les réserves et déclarations, à l’exception de celles de la Suisse, ne sont pas publiées au RO. Les textes en anglais peuvent être obtenus à l’adresse du site Internet l’Organisation maritime internationale (OMI): www.imo.org > Publications > Catalogue & listes de codes, ou auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.<sup>a</sup> Le protocole ne s’applique ni aux Îles Féroé ni au Groënland.<sup>b</sup> Pour le Royaume en Europe et la partie caribienne des Pays-Bas (Bonaire, Sint Eustatius et Saba). |  |  |  |  |
 
 Déclaration
 
