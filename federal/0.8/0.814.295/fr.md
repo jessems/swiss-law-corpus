@@ -4,8 +4,8 @@ sr: "0.814.295"
 eli: "https://fedlex.data.admin.ch/eli/cc/2013/889"
 title: "Convention internationale de 2001 du 5 octobre 2001 sur le contrôle des systèmes antisalissure nuisibles sur les navires (avec annexes)"
 lang: "fr"
-version: "2023-03-29"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/889/20230329/fr/xml/fedlex-data-admin-ch-eli-cc-2013-889-20230329-fr-xml-3.xml"
+version: "2026-03-05"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/889/20260305/fr/xml/fedlex-data-admin-ch-eli-cc-2013-889-20260305-fr-xml.xml"
 format: "akn"
 ---
 
@@ -25,7 +25,7 @@ Instrument d’adhésion déposé par la Suisse le 24 septembre 2013
 
 Entrée en vigueur pour la Suisse le 24 décembre 2013
 
-(État le 29 mars 2023)
+(État le 5 mars 2026)
 
 Les Parties à la présente Convention,
 
@@ -335,11 +335,12 @@ Fait à Londres, ce cinq octobre deux mille un.
 
 Annexes 1 à 4
 
-Champ d’application le 29 mars 2023
+Champ d’application le 5 mars 2026
 
 | États parties | Ratification<br>Adhésion (A)<br>Signature sans réserve de ratification (Si) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
 | Afrique du Sud | 2 juillet | 2008 A | 2 octobre | 2008 |
+| Albanie | 9 juillet | 2024 A | 9 octobre | 2024 |
 | Allemagne | 20 août | 2008 A | 20 novembre | 2008 |
 | Antigua-et-Barbuda | 6 janvier | 2003 A | 17 septembre | 2008 |
 | Arabie Saoudite | 25 avril | 2018 A | 25 juillet | 2018 |
@@ -364,10 +365,10 @@ Champ d’application le 29 mars 2023
 | Croatie | 2 décembre | 2006 A | 17 septembre | 2008 |
 | Danemark*<sup>a</sup> | 19 février | 2003 Si | 17 septembre | 2008 |
 | Îles Féroé | 4 juin | 2010 | 4 juin | 2010 |
-| Égypte<sup>*</sup> | 26 septembre | 2012 A | 26 décembre | 2012 |
+| Égypte* | 26 septembre | 2012 A | 26 décembre | 2012 |
 | Espagne | 16 février | 2004 A | 17 septembre | 2008 |
 | Estonie | 23 janvier | 2009 A | 23 avril | 2009 |
-| États-Unis<sup>*</sup> | 21 août | 2012 | 21 novembre | 2012 |
+| États-Unis* | 21 août | 2012 | 21 novembre | 2012 |
 | Éthiopie | 14 juillet | 2009 A | 14 octobre | 2009 |
 | Fidji | 8 mars | 2016 A | 8 juin | 2016 |
 | Finlande | 9 juillet | 2010 | 9 juillet | 2010 |
@@ -377,13 +378,16 @@ Champ d’application le 29 mars 2023
 | Grèce | 22 décembre | 2005 A | 17 septembre | 2008 |
 | Grenade | 26 juillet | 2018 A | 26 octobre | 2018 |
 | Guinée-Bissau | 12 mai | 2022 A | 12 août | 2022 |
+| Guinée équatoriale | 3 décembre | 2025 A | 3 mars | 2026 |
 | Guyana | 20 février | 2019 A | 20 mai | 2019 |
 | Hongrie | 30 janvier | 2008 A | 17 novembre | 2008 |
 | Îles Cook | 12 mars | 2007 A | 17 septembre | 2008 |
 | Îles Marshall | 9 mai | 2008 A | 17 septembre | 2008 |
+| Îles Salomon | 30 septembre | 2024 A | 30 décembre | 2024 |
 | Inde | 24 avril | 2015 A | 27 juillet | 2015 |
 | Indonésie | 11 septembre | 2014 A | 11 décembre | 2014 |
-| Iran<sup>*</sup> | 6 avril | 2011 A | 6 juillet | 2011 |
+| Iran* | 6 avril | 2011 A | 6 juillet | 2011 |
+| Iraq | 8 août | 2023 A | 8 novembre | 2023 |
 | Irlande | 20 octobre | 2011 A | 20 janvier | 2012 |
 | Italie | 21 janvier | 2013 A | 21 avril | 2013 |
 | Japon | 8 juillet | 2003 A | 17 septembre | 2008 |
@@ -409,7 +413,7 @@ Champ d’application le 29 mars 2023
 | Oman | 6 mars | 2019 A | 6 juin | 2019 |
 | Palaos | 28 septembre | 2011 A | 28 décembre | 2011 |
 | Panama | 17 septembre | 2007 A | 17 septembre | 2008 |
-| Pays-Bas<sup>*</sup> | 16 avril | 2008 A | 17 septembre | 2008 |
+| Pays-Bas* | 16 avril | 2008 A | 17 septembre | 2008 |
 | Partie caraïbe (Bonaire,<br> Sint Eustatius et Saba) | 10 octobre | 2010 | 10 octobre | 2010 |
 | Pérou | 2 juillet | 2019 A | 2 octobre | 2019 |
 | Philippines | 6 juin | 2018 A | 6 septembre | 2018 |
@@ -425,12 +429,13 @@ Champ d’application le 29 mars 2023
 | Saint-Kitts-et-Nevis | 30 août | 2005 A | 17 septembre | 2008 |
 | Sao Tomé-et-Principe | 15 août | 2022 A | 15 novembre | 2022 |
 | Serbie | 8 juillet | 2010 A | 8 octobre | 2010 |
+| Seychelles | 28 novembre | 2023 A | 28 février | 2024 |
 | Sierra Leone | 21 novembre | 2007 A | 17 septembre | 2008 |
 | Singapour | 31 décembre | 2009 A | 31 mars | 2010 |
 | Slovénie | 18 mai | 2007 A | 17 septembre | 2008 |
 | Suède | 10 décembre | 2003 | 17 septembre | 2008 |
 | Suisse | 24 septembre | 2013 A | 24 décembre | 2013 |
-| Syrie<sup>*</sup> | 24 avril | 2009 A | 24 juillet | 2009 |
+| Syrie* | 24 avril | 2009 A | 24 juillet | 2009 |
 | Togo | 6 février | 2017 A | 6 mai | 2017 |
 | Tonga | 16 avril | 2014 A | 16 juillet | 2014 |
 | Trinité-et-Tobago | 3 janvier | 2012 A | 3 avril | 2012 |
@@ -441,7 +446,7 @@ Champ d’application le 29 mars 2023
 | Uruguay | 26 mars | 2013 A | 26 juin | 2013 |
 | Vanuatu | 20 août | 2008 A | 20 novembre | 2008 |
 | Vietnam | 27 novembre | 2015 A | 27 février | 2015 |
-| * Réserves et déclarationsLes réserves et déclarations ne sont pas publiées au RO. Les textes en anglais peuvent être obtenus à l’adresse du site Internet l’Organisation maritime internationale (OMI): www.imo.org > Publications > Catalogue & Code Listings, ou auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.<sup>a</sup> La Convention ne s’applique pas au Groënland. |  |  |  |  |
+| * Réserves et déclarationsLes réserves et déclarations ne sont pas publiées au RO. Les textes en anglais peuvent être obtenus à l’adresse du site Internet l’Organisation maritime internationale (OMI): www.imo.org > Publications > Catalogue & listes de codes, ou auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.<sup>a</sup> La Convention ne s’applique pas au Groënland. |  |  |  |  |
 
 [^1]: Art. 1 al. 1 let. c de l’AF du 22 mars 2013 (RO 2013 5523)
 [^2]: RS 0.747.305.412
