@@ -4,8 +4,8 @@ sr: "0.814.295"
 eli: "https://fedlex.data.admin.ch/eli/cc/2013/889"
 title: "Convenzione internazionale del 2001 del 5 ottobre 2001 sul controllo dei sistemi antivegetativi nocivi sulle navi (con all.)"
 lang: "it"
-version: "2023-03-29"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/889/20230329/it/xml/fedlex-data-admin-ch-eli-cc-2013-889-20230329-it-xml-3.xml"
+version: "2026-03-05"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/889/20260305/it/xml/fedlex-data-admin-ch-eli-cc-2013-889-20260305-it-xml.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Convenzione internazionale del 2001 <br>sul controllo dei sistemi antivegetativi
 
 Conclusa a Londra il 5 ottobre 2001<br>Approvata dall’Assemblea federale il 22 marzo 2013[^1]<br>Strumento di adesione depositato dalla Svizzera il 24 settembre 2013<br>Entrata in vigore per la Svizzera il 24 dicembre 2013
 
-(Stato 29 marzo 2023)
+(Stato 5 marzo 2026)
 
 Le Parti contraenti la presente Convenzione,
 
@@ -329,10 +329,11 @@ Fatta a Londra, il 5 ottobre duemilauno.
 
 Allegato 1 a 4
 
-Campo d’applicazione il 29 marzo 2023
+Campo d’applicazione il 5 marzo 2026
 
 | Stati Parti | Ratifica<br>Adesione (A)<br>Firmato senza riserva di ratifica (F) |  | Entrata in vigore |  |
 |---|---|---|---|---|
+| Albania | 9 luglio | 2024 A | 9 ottobre | 2024 |
 | Antigua e Barbuda | 6 gennaio | 2003 A | 17 settembre | 2008 |
 | Arabia Saudita | 25 aprile | 2018 A | 25 luglio | 2018 |
 | Australia | 9 gennaio | 2007 | 17 settembre | 2008 |
@@ -372,11 +373,14 @@ Campo d’applicazione il 29 marzo 2023
 | Grecia | 22 dicembre | 2005 A | 17 settembre | 2008 |
 | Grenada | 26 luglio | 2018 A | 26 ottobre | 2018 |
 | Guinea-Bissau | 12 maggio | 2022 A | 12 agosto | 2022 |
+| Guinea Equatoriale | 3 dicembre | 2025 A | 3 marzo | 2026 |
 | Guyana | 20 febbraio | 2019 A | 20 maggio | 2019 |
 | India | 24 aprile | 2015 A | 27 luglio | 2015 |
 | Indonesia | 11 settembre | 2014 A | 11 dicembre | 2014 |
 | Iran<sup>*</sup> | 6 aprile | 2011 A | 6 luglio | 2011 |
+| Iraq | 8 agosto | 2023 A | 8 novembre | 2023 |
 | Irlanda | 20 ottobre | 2011 A | 20 gennaio | 2012 |
+| Isole Salomone | 30 settembre | 2024 A | 30 dicembre | 2024 |
 | Italia | 21 gennaio | 2013 A | 21 aprile | 2013 |
 | Kenya | 7 luglio | 2015 A | 7 ottobre | 2015 |
 | Kiribati | 5 febbraio | 2007 A | 17 settembre | 2008 |
@@ -415,6 +419,7 @@ Campo d’applicazione il 29 marzo 2023
 | Santa Lucia | 2 dicembre | 2020 A | 2 marzo | 2021 |
 | São Tomé e Príncipe | 15 agosto | 2022 A | 15 novembre | 2022 |
 | Serbia | 8 luglio | 2010 A | 8 ottobre | 2010 |
+| Seycelles | 28 novembre | 2023 A | 28 febbraio | 2024 |
 | Sierra Leone | 21 novembre | 2007 A | 17 settembre | 2008 |
 | Singapore | 31 dicembre | 2009 A | 31 marzo | 2010 |
 | Siria<sup>*</sup> | 24 aprile | 2009 A | 24 luglio | 2009 |

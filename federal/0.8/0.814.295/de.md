@@ -4,8 +4,8 @@ sr: "0.814.295"
 eli: "https://fedlex.data.admin.ch/eli/cc/2013/889"
 title: "Internationales Übereinkommen von 2001 vom 5. Oktober 2001 über die Beschränkung des Einsatzes schädlicher Bewuchsschutzsysteme auf Schiffen (mit Anlagen)"
 lang: "de"
-version: "2023-03-29"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/889/20230329/de/xml/fedlex-data-admin-ch-eli-cc-2013-889-20230329-de-xml-3.xml"
+version: "2026-03-05"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/889/20260305/de/xml/fedlex-data-admin-ch-eli-cc-2013-889-20260305-de-xml.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Internationales Übereinkommen von 2001 <br>über die Beschränkung des Einsatze
 
 Abgeschlossen in London am 5. Oktober 2001 <br>Von der Bundesversammlung genehmigt am 22. März 2013[^1] <br>Schweizerische Beitrittsurkunde hinterlegt am 24. September 2013 <br>In Kraft getreten für die Schweiz am 24. Dezember 2013
 
-(Stand am 29. März 2023)
+(Stand am 5. März 2026)
 
 Die Vertragsparteien dieses Übereinkommens,
 
@@ -329,12 +329,14 @@ Geschehen zu London am 5. Oktober 2001.
 
 Anlagen 1–4
 
-Geltungsbereich am 29. März 2023
+Geltungsbereich am 5. März 2026
 
 | Vertragsstaaten | Ratifikation Beitritt (B) Unterzeichnet ohne Ratifikationsvorbehalt (U) |  | Inkrafttreten |  |
 |---|---|---|---|---|
 | Ägypten<sup>*</sup> | 26. September | 2012 B | 26. Dezember | 2012 |
+| Albanien | 9. Juli | 2024 B | 9. Oktober | 2024 |
 | Antigua und Barbuda | 6. Januar | 2003 B | 17. September | 2008 |
+| Äquatorialguinea | 3. Dezember | 2025 B | 3. März | 2026 |
 | Äthiopien | 14. Juli | 2009 B | 14. Oktober | 2009 |
 | Australien | 9. Januar | 2007 | 17. September | 2008 |
 | Bahamas | 30. Januar | 2008 B | 17. November | 2008 |
@@ -365,6 +367,7 @@ Geltungsbereich am 29. März 2023
 | Guyana | 20. Februar | 2019 B | 20. Mai | 2019 |
 | Indien | 24. April | 2015 B | 27. Juli | 2015 |
 | Indonesien | 11. September | 2014 B | 11. Dezember | 2014 |
+| Irak | 8. August | 2023 B | 8. November | 2023 |
 | Iran<sup>*</sup> | 6. April | 2011 B | 6. Juli | 2011 |
 | Irland | 20. Oktober | 2011 B | 20. Januar | 2012 |
 | Italien | 21. Januar | 2013 B | 21. April | 2013 |
@@ -405,10 +408,12 @@ Geltungsbereich am 29. März 2023
 | Portugal | 8. Januar | 2019 B | 8. April | 2019 |
 | Rumänien | 16. Februar | 2005 B | 17. September | 2008 |
 | Russland | 19. Oktober | 2012 B | 19. Januar | 2012 |
+| Salomoninseln | 30. September | 2024 B | 30. Dezember | 2024 |
 | São Tomé und Príncipe | 15. August | 2022 B | 15. November | 2022 |
 | Saudi-Arabien | 25. April | 2018 B | 25. Juli | 2018 |
 | Schweden | 10. Dezember | 2003 | 17. September | 2008 |
 | Schweiz | 24. September | 2013 B | 24. Dezember | 2013 |
+| Seychellen | 28. November | 2023 B | 28. Februar | 2024 |
 | Serbien | 8. Juli | 2010 B | 8. Oktober | 2010 |
 | Sierra Leone | 21. November | 2007 B | 17. September | 2008 |
 | Singapur | 31. Dezember | 2009 B | 31. März | 2010 |
@@ -435,7 +440,7 @@ Geltungsbereich am 29. März 2023
 | Insel Man | 21. Mai | 2014 | 21. Mai | 2014 |
 | Vietnam | 27. November | 2015 B | 27. Februar | 2015 |
 | Zypern | 23. Dezember | 2005 B | 17. September | 2008 |
-| * Vorbehalte und Erklärungen.Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die englischen Texte können auf der Internetseite der Internationalen Seeschifffahrtsorganisation (OMI): www.imo.org > Publications > Catalogue & Code Listings oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.<sup>a</sup> Das Übereinkommen gilt nicht für Grönland. |  |  |  |  |
+| * Vorbehalte und Erklärungen.Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die englischen Texte können auf der Internetseite der Internationalen Seeschifffahrtsorganisation (OMI): www.imo.org/ > Publications > Catalogue & Code Listings oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.<sup>a</sup> Das Übereinkommen gilt nicht für Grönland. |  |  |  |  |
 
 [^1]: Art. 1 Abs. 1 Bst. c des BB vom 22. März 2013 (AS 2013 5523).
 [^2]: SR 0.747.305.412
