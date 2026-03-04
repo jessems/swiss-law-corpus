@@ -4,8 +4,8 @@ sr: "0.747.712"
 eli: "https://fedlex.data.admin.ch/eli/cc/2010/459"
 title: "Protokoll von 2005 vom 14. Oktober 2005 zum Übereinkommen zur Bekämpfung widerrechtlicher Handlungen gegen die Sicherheit der Seeschifffahrt"
 lang: "de"
-version: "2023-03-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/459/20230323/de/xml/fedlex-data-admin-ch-eli-cc-2010-459-20230323-de-xml-2.xml"
+version: "2026-03-05"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2010/459/20260305/de/xml/fedlex-data-admin-ch-eli-cc-2010-459-20260305-de-xml.xml"
 format: "akn"
 ---
 
@@ -25,7 +25,7 @@ Schweizerische Ratifikationsurkunde hinterlegt am 15. Oktober 2008
 
 In Kraft getreten für die Schweiz am 28. Juli 2010
 
-(Stand am 23. März 2023)
+(Stand am 5. März 2026)
 
 *Präambel*
 
@@ -130,21 +130,19 @@ Im Sinne dieses Übereinkommens:
 
 ## Der einleitende Halbsatz des Artikels 3 Absatz 1 des Übereinkommens wird durch folgenden Wortlaut ersetzt:
 
-Eine Straftat im Sinne dieses Übereinkommens begeht, wer widerrechtlich und vorsätzlich ...
+Eine Straftat im Sinne dieses Übereinkommens begeht, wer widerrechtlich und vorsätzlich …
 
-<sup>2.</sup>
+## Artikel 3 Absatz 1 Buchstabe f des Übereinkommens wird durch folgenden Wortlaut ersetzt:
 
-Artikel 3 Absatz 1 Buchstabe f des Übereinkommens wird durch folgenden Wortlaut ersetzt:
+- f) …wissentlich unrichtige Angaben macht und dadurch die sichere Führung eines Schiffes gefährdet.
 
-- f) ...wissentlich unrichtige Angaben macht und dadurch die sichere Führung eines Schiffes gefährdet.
+## Artikel 3 Absatz 1 Buchstabe g des Übereinkommens wird gestrichen.
 
-<sup>3.</sup> Artikel 3 Absatz 1 Buchstabe g des Übereinkommens wird gestrichen.
-
-<sup>4.</sup> Artikel 3 Absatz 2 des Übereinkommens wird durch folgenden Wortlaut ersetzt:
+## Artikel 3 Absatz 2 des Übereinkommens wird durch folgenden Wortlaut ersetzt:
 
 <sup>2.</sup> Eine Straftat begeht auch, wer droht, eine der in Absatz 1 Buchstaben b, c und e genannten Straftaten zu begehen, sofern diese Drohung geeignet ist, die sichere Führung des betreffenden Schiffes zu gefährden, gleichviel ob die Drohung nach innerstaatlichem Recht mit einer Bedingung verknüpft ist, die darauf abzielt, eine natürliche oder juristische Person zu einem Tun oder Unterlassen zu nötigen.
 
-<sup>5.</sup> Folgender Wortlaut wird als Artikel 3<sup>bis</sup> des Übereinkommens eingefügt:
+## Folgender Wortlaut wird als Artikel 3bis des Übereinkommens eingefügt:
 
 ## Art. 3<sup>bis</sup>
 
@@ -168,13 +166,13 @@ Artikel 3 Absatz 1 Buchstabe f des Übereinkommens wird durch folgenden Wortlaut
 - a) die sich daraus ergebende Weitergabe oder Entgegennahme des Gegenstands oder Materials, auch innerhalb eines Staates, den Verpflichtungen dieses Vertragsstaats aus dem Vertrag über die Nichtverbreitung von Kernwaffen nicht widerspricht, und
 - b) falls der Gegenstand oder das Material für Trägersysteme von Kernwaffen oder sonstigen Kernsprengkörpern eines Vertragsstaats des Vertrags über die Nichtverbreitung von Kernwaffen bestimmt ist, der Besitz solcher Waffen oder Sprengkörper nicht den Verpflichtungen dieses Vertragsstaats aus jenem Vertrag widerspricht.
 
-<sup>6.</sup> Folgender Wortlaut wird als Artikel 3<sup>ter</sup> des Übereinkommens eingefügt:
+## Folgender Wortlaut wird als Artikel 3ter des Übereinkommens eingefügt:
 
 ## Art. 3<sup>ter</sup>
 
 Eine Straftat im Sinne dieses Übereinkommens begeht, wer widerrechtlich und vorsätzlich eine andere Person an Bord eines Schiffes befördert in der Kenntnis, dass diese Person eine Handlung begangen hat, die eine in Artikel 3, 3<sup>bis</sup> oder 3<sup>quater</sup> genannte Straftat oder eine in einem der in der Anlage aufgeführten Verträge genannte Straftat darstellt, und beabsichtigt, dieser Person zu helfen, sich der Strafverfolgung zu entziehen.
 
-<sup>7.</sup> Folgender Wortlaut wird als Artikel 3<sup>quater</sup> des Übereinkommens eingefügt:
+## Folgender Wortlaut wird als Artikel 3quater des Übereinkommens eingefügt:
 
 ## Art. 3<sup>quater</sup>
 
@@ -194,7 +192,7 @@ Eine Straftat im Sinne dieses Übereinkommens begeht auch, wer:
 
 Jeder Vertragsstaat bedroht die in den Artikeln 3, 3<sup>bis</sup>, 3<sup>ter</sup> und 3<sup>quater</sup> genannten Straftaten mit angemessenen Strafen, welche die Schwere der Tat berücksichtigen.
 
-<sup>2.</sup> Folgender Wortlaut wird als Artikel 5<sup>bis</sup> des Übereinkommens eingefügt:
+## Folgender Wortlaut wird als Artikel 5bis des Übereinkommens eingefügt:
 
 ## Art. 5<sup>bis</sup>
 
@@ -455,7 +453,7 @@ Staaten können ihre Zustimmung, durch dieses Protokoll gebunden zu sein, ausdr�
 
 <sup>2.</sup> Der Generalsekretär beruft eine Konferenz der Vertragsstaaten dieses Protokolls zur Revision oder Änderung des Protokolls ein, wenn ein Drittel der Vertragsstaaten oder zehn Vertragsstaaten, je nachdem, welche Zahl grösser ist, dies verlangen.
 
-<sup>3.</sup> Jede nach Inkrafttreten einer Änderung dieses Protokolls hinterlegte Ratifikations-, Annahme-, Genehmigungs- oder Beitrittsurkunde gilt für das Protokoll in seiner geänderten Fassung.
+<sup>3.</sup> Jede nach Inkrafttreten einer Änderung dieses Protokolls hinterlegte Ratifikations‑, Annahme-, Genehmigungs- oder Beitrittsurkunde gilt für das Protokoll in seiner geänderten Fassung.
 
 ###### Art. 21 Erklärungen
 
@@ -467,7 +465,9 @@ Staaten können ihre Zustimmung, durch dieses Protokoll gebunden zu sein, ausdr�
 
 ###### Art. 22 Änderungen der Anlage
 
-<sup>1.</sup> Die Anlage kann durch das Hinzufügen einschlägiger Verträge geändert werden, die
+<sup>1.</sup>
+
+Die Anlage kann durch das Hinzufügen einschlägiger Verträge geändert werden, die:
 
 - a) für alle Staaten zur Teilnahme offen stehen;
 - b) in Kraft getreten sind; und
@@ -509,12 +509,13 @@ Geschehen zu London am 14. Oktober 2005.
 
 (Es folgen die Unterschriften)
 
-Geltungsbereich am 23. März 2023
+Geltungsbereich am 5. März 2026
 
 | Vertragsstaaten | Ratifikation Beitritt (B) |  | Inkrafttreten |  |
 |---|---|---|---|---|
 | Algerien | 25. Januar | 2011 B | 25. April | 2011 |
 | Antigua und Barbuda | 24. November | 2015 B | 22. Februar | 2016 |
+| Barbados | 8. März | 2023 B | 6. Juni | 2023 |
 | Belgien | 2. Juli | 2019 B | 2. Oktober | 2019 |
 | Benin | 28. Juni | 2018 B | 26. September | 2018 |
 | Bulgarien | 7. Oktober | 2010 | 5. Januar | 2011 |
@@ -565,7 +566,8 @@ Geltungsbereich am 23. März 2023
 | Uruguay | 29. April | 2015 B | 28. Juli | 2015 |
 | Vanuatu | 20. August | 2008 B | 28. Juli | 2010 |
 | Vereinigte Staaten | 28. August | 2015 | 26. November | 2015 |
-| * Vorbehalte und Erklärungen. <br>Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme jener der Schweiz. Die englischen Texte können auf der Internetseite der Internationalen Seeschifffahrtsorganisation (OMI): www.imo.org > Publications > Catalogue & Code Listings oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern bezogen werden. |  |  |  |  |
+| Zypern | 28. April | 2025 B | 27. Juli | 2025 |
+| * Vorbehalte und Erklärungen. <br>Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme jener der Schweiz. Die englischen Texte können auf der Internetseite der Internationalen Seeschifffahrtsorganisation (OMI): www.imo.org/ > Publications > Catalogue & Code Listings oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern bezogen werden. |  |  |  |  |
 | <sup>a</sup> Das Protokoll gilt nicht für die Färöer und Grönland. |  |  |  |  |
 | <sup>b</sup> Für das Königreich in Europa und den karibischen Teil der Niederlande (Bonaire, Sint Eustatius und Saba). |  |  |  |  |
 
