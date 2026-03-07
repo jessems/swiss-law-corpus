@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/404"
 title: "Costituzione federale della Confederazione Svizzera del 18 aprile 1999"
 short: "Cost."
 lang: "it"
-version: "2024-03-03"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/404/20240303/it/xml/fedlex-data-admin-ch-eli-cc-1999-404-20240303-it-xml-10.xml"
+version: "2026-03-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/404/20260308/it/xml/fedlex-data-admin-ch-eli-cc-1999-404-20260308-it-xml.xml"
 format: "akn"
 ---
 
@@ -14,7 +14,7 @@ format: "akn"
 
 Costituzione federale <br>della Confederazione Svizzera
 
-del 18 aprile 1999 (Stato 3 marzo 2024)
+del 18 aprile 1999 (Stato 8 marzo 2026)
 
 **Preambolo**
 
@@ -363,7 +363,7 @@ A complemento della responsabilità e dell’iniziativa private, la Confederazio
 
 <sup>1</sup> La Confederazione adempie i compiti che le sono assegnati dalla Costituzione.
 
-<sup>2</sup> ...[^8]
+<sup>2</sup> …[^8]
 
 ###### Art. 43 Compiti dei Cantoni
 
@@ -548,7 +548,7 @@ Su domanda dei Cantoni interessati, la Confederazione può dichiarare di obbliga
 
 <sup>1</sup> La legislazione militare nonché l’organizzazione, l’istruzione e l’equipaggiamento dell’esercito competono alla Confederazione.
 
-<sup>2</sup> ...[^20]
+<sup>2</sup> …[^20]
 
 <sup>3</sup> La Confederazione può, contro equa indennità, assumere in proprio installazioni militari cantonali.
 
@@ -997,7 +997,11 @@ Prende provvedimenti:
 
 <sup>1</sup> Il settore monetario compete alla Confederazione; essa soltanto ha il diritto di battere moneta e di emettere banconote.
 
+<sup>1bis</sup> L’unità monetaria svizzera è il franco.[^58]
+
 <sup>2</sup> La Banca nazionale svizzera, in quanto banca centrale indipendente, conduce una politica monetaria nell’interesse generale del Paese; è amministrata con la collaborazione e sotto la vigilanza della Confederazione.
+
+<sup>2bis</sup> La Banca nazionale garantisce l’approvvigionamento in numerario.[^59]
 
 <sup>3</sup> La Banca nazionale costituisce sufficienti riserve monetarie attingendo ai suoi proventi; parte di tali riserve è costituita in oro.
 
@@ -1023,13 +1027,13 @@ Prende provvedimenti:
 
 <sup>2</sup> In casi speciali può prendere provvedimenti a tutela dell’economia indigena. Se necessario può derogare al principio della libertà economica.
 
-###### Art. 102 Approvvigionamento del Paese[^58]*
+###### Art. 102 Approvvigionamento del Paese[^60]*
 
 <sup>1</sup> La Confederazione assicura l’approvvigionamento del Paese in beni e servizi vitali in caso di minacce d’ordine egemonico o bellico nonché in caso di gravi situazioni di penuria cui l’economia non è in grado di rimediare da sé. Prende misure preventive.
 
 <sup>2</sup> Se necessario, può derogare al principio della libertà economica.
 
-###### Art. 103 Politica strutturale[^59]*
+###### Art. 103 Politica strutturale[^61]*
 
 La Confederazione può sostenere le regioni del Paese economicamente minacciate nonché promuovere rami economici e professioni che, nonostante le misure di solidarietà che si possono ragionevolmente esigere da loro, non riescono ad assicurare la propria esistenza. Se necessario, può derogare al principio della libertà economica.
 
@@ -1058,7 +1062,7 @@ La Confederazione imposta i provvedimenti in modo che l’agricoltura possa svol
 
 <sup>4</sup> Impiega a tali scopi mezzi finanziari a destinazione vincolata del settore agricolo e proprie risorse generali.
 
-###### Art. 104a[^60] Sicurezza alimentare
+###### Art. 104a[^62] Sicurezza alimentare
 
 Al fine di garantire l’approvvigionamento della popolazione con derrate alimentari la Confederazione crea presupposti per:
 
@@ -1072,7 +1076,7 @@ Al fine di garantire l’approvvigionamento della popolazione con derrate alimen
 
 La legislazione sulla fabbricazione, l’importazione, la rettificazione e la vendita di distillati compete alla Confederazione. La Confederazione tiene conto in particolare degli effetti nocivi del consumo di alcol.
 
-###### Art. 106[^61] Giochi in denaro
+###### Art. 106[^63] Giochi in denaro
 
 <sup>1</sup> La Confederazione emana prescrizioni sui giochi in denaro; al riguardo tiene conto degli interessi dei Cantoni.
 
@@ -1118,7 +1122,7 @@ I Cantoni sono competenti per l’autorizzazione e la sorveglianza:
 
 <sup>2</sup> Può emanare prescrizioni sul conferimento dell’obbligatorietà generale a contratti quadro di locazione. I contratti quadro possono essere dichiarati di obbligatorietà generale soltanto se tengono adeguatamente conto di legittimi interessi minoritari e delle diversità regionali e non pregiudicano l’uguaglianza giuridica.
 
-###### Art. 110 Lavoro[^62]*
+###### Art. 110 Lavoro[^64]*
 
 <sup>1</sup>
 
@@ -1152,7 +1156,7 @@ La Confederazione può emanare prescrizioni su:
 In tale ambito si attiene ai principi seguenti:
 
 - a. l’assicurazione è obbligatoria;
-- a<sup>bis</sup>.[^63] versa prestazioni in denaro e in natura;
+- a<sup>bis</sup>.[^65] versa prestazioni in denaro e in natura;
 - b. le rendite devono coprire adeguatamente il fabbisogno vitale;
 - c. la rendita massima non può superare il doppio di quella minima;
 - d. le rendite vanno adattate almeno all’evoluzione dei prezzi.
@@ -1162,21 +1166,21 @@ In tale ambito si attiene ai principi seguenti:
 L’assicurazione è finanziata:
 
 - a. con i contributi degli assicurati; la metà dei contributi dei dipendenti è a carico del datore di lavoro;
-- b.[^64] con prestazioni finanziarie della Confederazione.
+- b.[^66] con prestazioni finanziarie della Confederazione.
 
-<sup>4</sup> Le prestazioni della Confederazione assommano a non oltre la metà delle spese.[^65]
+<sup>4</sup> Le prestazioni della Confederazione assommano a non oltre la metà delle spese.[^67]
 
 <sup>5</sup> Le prestazioni della Confederazione sono coperte anzitutto con il prodotto netto dell’imposta sul tabacco, dell’imposta sulle bevande distillate e della tassa sui casinò.
 
-<sup>6</sup> ...[^66]
+<sup>6</sup> …[^68]
 
-###### Art. 112a[^67] Prestazioni complementari
+###### Art. 112a[^69] Prestazioni complementari
 
 <sup>1</sup> La Confederazione e i Cantoni versano prestazioni complementari a persone il cui fabbisogno vitale non è coperto dall’assicurazione vecchiaia, superstiti e invalidità.
 
 <sup>2</sup> La legge stabilisce l’entità delle prestazioni complementari nonché i compiti e le competenze di Confederazione e Cantoni.
 
-###### Art. 112b[^68] Promozione dell’integrazione degli invalidi[^69]*
+###### Art. 112b[^70] Promozione dell’integrazione degli invalidi[^71]*
 
 <sup>1</sup> La Confederazione promuove l’integrazione degli invalidi versando prestazioni in denaro e in natura. A questo scopo può utilizzare fondi dell’assicurazione invalidità.
 
@@ -1184,13 +1188,13 @@ L’assicurazione è finanziata:
 
 <sup>3</sup> La legge stabilisce gli obiettivi, i principi e i criteri dell’integrazione degli invalidi.
 
-###### Art. 112c[^70] Aiuto agli anziani e ai disabili[^71]*
+###### Art. 112c[^72] Aiuto agli anziani e ai disabili[^73]*
 
 <sup>1</sup> I Cantoni provvedono all’aiuto e alle cure a domicilio per gli anziani e i disabili.
 
 <sup>2</sup> La Confederazione sostiene sforzi a livello nazionale a favore degli anziani e dei disabili. A questo scopo può utilizzare fondi dell’assicurazione vecchiaia, superstiti e invalidità.
 
-###### Art. 113 Previdenza professionale[^72]*
+###### Art. 113 Previdenza professionale[^74]*
 
 <sup>1</sup> La Confederazione emana prescrizioni sulla previdenza professionale.
 
@@ -1246,7 +1250,7 @@ Gli indigenti sono assistiti dal loro Cantone di domicilio. La Confederazione di
 
 <sup>2</sup> Può dichiararne obbligatoria l’affiliazione, in generale o per singoli gruppi della popolazione.
 
-###### Art. 117a[^73] Cure mediche di base
+###### Art. 117a[^75] Cure mediche di base
 
 <sup>1</sup> Nell’ambito delle loro competenze, la Confederazione e i Cantoni provvedono affinché tutti abbiano accesso a cure mediche di base sufficienti e di qualità. Entrambi riconoscono e promuovono la medicina di famiglia come componente fondamentale di tali cure.
 
@@ -1257,7 +1261,7 @@ La Confederazione emana prescrizioni concernenti:
 - a. la formazione e il perfezionamento per le professioni delle cure mediche di base, nonché i requisiti per l’esercizio delle stesse;
 - b. l’adeguata remunerazione delle prestazioni della medicina di famiglia.
 
-###### Art. 117b[^74] Cure infermieristiche[^75]*
+###### Art. 117b[^76] Cure infermieristiche[^77]*
 
 <sup>1</sup> La Confederazione e i Cantoni riconoscono e promuovono le cure infermieristiche come componente importante dell’assistenza sanitaria e provvedono affinché tutti abbiano accesso a cure infermieristiche sufficienti e di qualità.
 
@@ -1272,14 +1276,14 @@ La Confederazione emana prescrizioni concernenti:
 Emana prescrizioni su:
 
 - a. l’impiego di alimenti, nonché di farmaci, stupefacenti, organismi, sostanze chimiche e oggetti che possono mettere in pericolo la salute;
-- b.[^76] la lotta contro malattie trasmissibili, fortemente diffuse o maligne dell’uomo e degli animali; vieta in particolare ogni forma di pubblicità per i prodotti del tabacco che raggiunge fanciulli e adolescenti; [^77]*
+- b.[^78] la lotta contro malattie trasmissibili, fortemente diffuse o maligne dell’uomo e degli animali; vieta in particolare ogni forma di pubblicità per i prodotti del tabacco che raggiunge fanciulli e adolescenti; [^79]*
 - c. la protezione dalle radiazioni ionizzanti.
 
-###### Art. 118a[^78] Medicina complementare
+###### Art. 118a[^80] Medicina complementare
 
 Nell’ambito delle loro competenze, la Confederazione e i Cantoni provvedono alla considerazione della medicina complementare.
 
-###### Art. 118b[^79] Ricerca sull’essere umano
+###### Art. 118b[^81] Ricerca sull’essere umano
 
 <sup>1</sup> La Confederazione emana prescrizioni in materia di ricerca sull’essere umano, per quanto la tutela della dignità umana e della personalità lo richieda. In tale ambito salvaguarda la libertà della ricerca e tiene conto dell’importanza della ricerca per la salute e la società.
 
@@ -1302,13 +1306,13 @@ La Confederazione emana prescrizioni sull’impiego del patrimonio germinale e g
 
 - a. tutti i tipi di clonazione e gli interventi nel patrimonio genetico di cellule germinali e embrioni umani sono inammissibili;
 - b. il patrimonio germinale e genetico non umano non può essere trasferito nel patrimonio genetico umano né fuso con quest’ultimo;
-- c.[^80] le tecniche di procreazione assistita possono essere applicate solo quando non vi sono altri modi per curare l’infecondità o per ovviare al pericolo di trasmissione di malattie gravi, non però per preformare determinati caratteri nel nascituro o a fini di ricerca; la fecondazione di oociti umani fuori del corpo della donna è permessa solo alle condizioni stabilite dalla legge; fuori del corpo della donna può essere sviluppato in embrioni soltanto il numero di oociti umani necessario ai fini della procreazione assistita;
+- c.[^82] le tecniche di procreazione assistita possono essere applicate solo quando non vi sono altri modi per curare l’infecondità o per ovviare al pericolo di trasmissione di malattie gravi, non però per preformare determinati caratteri nel nascituro o a fini di ricerca; la fecondazione di oociti umani fuori del corpo della donna è permessa solo alle condizioni stabilite dalla legge; fuori del corpo della donna può essere sviluppato in embrioni soltanto il numero di oociti umani necessario ai fini della procreazione assistita;
 - d. la donazione di embrioni e ogni altra forma di maternità sostitutiva sono inammissibili;
 - e. non può essere fatto commercio di patrimonio germinale umano né di prodotti da embrioni;
 - f. il patrimonio genetico di una persona può essere analizzato, registrato o rivelato soltanto con il suo consenso o in base a una prescrizione legale;
 - g. ognuno ha accesso ai suoi dati genetici.
 
-###### Art. 119a[^81] Medicina dei trapianti
+###### Art. 119a[^83] Medicina dei trapianti
 
 <sup>1</sup> La Confederazione emana prescrizioni in materia di trapianto di organi, tessuti e cellule. Provvede in tale ambito alla protezione della dignità umana, della personalità e della salute.
 
@@ -1316,7 +1320,7 @@ La Confederazione emana prescrizioni sull’impiego del patrimonio germinale e g
 
 <sup>3</sup> La donazione di organi, tessuti e cellule umane è gratuita. Il commercio di organi umani è vietato.
 
-###### Art. 120 Ingegneria genetica in ambito non umano[^82]*
+###### Art. 120 Ingegneria genetica in ambito non umano[^84]*
 
 <sup>1</sup> L’essere umano e il suo ambiente vanno protetti dagli abusi dell’ingegneria genetica.
 
@@ -1324,7 +1328,7 @@ La Confederazione emana prescrizioni sull’impiego del patrimonio germinale e g
 
 ### Sezione 9: Dimora e domicilio degli stranieri
 
-###### Art. 121 Legislazione sugli stranieri e sull’asilo[^83]* [^84]
+###### Art. 121 Legislazione sugli stranieri e sull’asilo[^85]* [^86]
 
 <sup>1</sup> La legislazione sull’entrata, l’uscita, la dimora e il domicilio degli stranieri nonché sulla concessione dell’asilo compete alla Confederazione.
 
@@ -1335,15 +1339,15 @@ La Confederazione emana prescrizioni sull’impiego del patrimonio germinale e g
 A prescindere dallo statuto loro riconosciuto in base alla legislazione sugli stranieri, gli stranieri perdono il diritto di dimora in Svizzera e ogni diritto di soggiorno se:
 
 - a. sono stati condannati con sentenza passata in giudicato per omicidio intenzionale, violenza carnale o un altro grave reato sessuale, per un reato violento quale ad esempio la rapina, per tratta di esseri umani, traffico di stupefacenti o effrazione; o
-- b. hanno percepito abusivamente prestazioni delle assicurazioni sociali o dell’aiuto sociale.[^85]
+- b. hanno percepito abusivamente prestazioni delle assicurazioni sociali o dell’aiuto sociale.[^87]
 
-<sup>4</sup> Il legislatore definisce le fattispecie di cui al capoverso 3. Può aggiungervi altre fattispecie.[^86]
+<sup>4</sup> Il legislatore definisce le fattispecie di cui al capoverso 3. Può aggiungervi altre fattispecie.[^88]
 
-<sup>5</sup> L’autorità competente espelle gli stranieri che perdono il diritto di dimora e ogni diritto di soggiorno secondo i capoversi 3 e 4 e pronuncia nei loro confronti un divieto d’entrata di durata compresa tra 5 e 15 anni. In caso di recidiva, la durata del divieto d’entrata è di 20 anni.[^87]
+<sup>5</sup> L’autorità competente espelle gli stranieri che perdono il diritto di dimora e ogni diritto di soggiorno secondo i capoversi 3 e 4 e pronuncia nei loro confronti un divieto d’entrata di durata compresa tra 5 e 15 anni. In caso di recidiva, la durata del divieto d’entrata è di 20 anni.[^89]
 
-<sup>6</sup> Chi trasgredisce il divieto d’entrata o entra in Svizzera in modo altrimenti illegale è punibile. Il legislatore emana le relative disposizioni.[^88]
+<sup>6</sup> Chi trasgredisce il divieto d’entrata o entra in Svizzera in modo altrimenti illegale è punibile. Il legislatore emana le relative disposizioni.[^90]
 
-###### Art. 121a[^89] Regolazione dell’immigrazione[^90]*
+###### Art. 121a[^91] Regolazione dell’immigrazione[^92]*
 
 <sup>1</sup> La Svizzera gestisce autonomamente l’immigrazione degli stranieri.
 
@@ -1357,13 +1361,13 @@ A prescindere dallo statuto loro riconosciuto in base alla legislazione sugli st
 
 ### Sezione 10: Diritto civile, diritto penale, metrologia
 
-###### Art. 122[^91] Diritto civile
+###### Art. 122[^93] Diritto civile
 
 <sup>1</sup> La legislazione nel campo del diritto civile e della procedura civile compete alla Confederazione.
 
 <sup>2</sup> L’organizzazione dei tribunali e l’amministrazione della giustizia in materia civile competono ai Cantoni, salvo diversa disposizione della legge.
 
-###### Art. 123[^92] Diritto penale
+###### Art. 123[^94] Diritto penale
 
 <sup>1</sup> La legislazione nel campo del diritto penale e della procedura penale compete alla Confederazione.
 
@@ -1375,9 +1379,9 @@ La Confederazione può emanare prescrizioni concernenti l’esecuzione delle pen
 
 - a. per la costruzione di stabilimenti;
 - b. per migliorie nell’esecuzione delle pene e delle misure;
-- c. per istituzioni dove vengono eseguite misure educative nei confronti di fanciulli, adolescenti e giovani adulti.[^93]
+- c. per istituzioni dove vengono eseguite misure educative nei confronti di fanciulli, adolescenti e giovani adulti.[^95]
 
-###### Art. 123a[^94]
+###### Art. 123a[^96]
 
 <sup>1</sup> Considerato il forte rischio di ricaduta, il criminale sessuomane o violento che nelle perizie necessarie alla formulazione della sentenza è stato definito estremamente pericoloso e classificato come refrattario alla terapia deve essere internato a vita. Liberazioni anticipate e permessi di libera uscita sono esclusi.
 
@@ -1385,11 +1389,11 @@ La Confederazione può emanare prescrizioni concernenti l’esecuzione delle pen
 
 <sup>3</sup> Tutte le perizie necessarie al giudizio del criminale sessuomane o violento devono essere redatte da almeno due periti esperti reciprocamente indipendenti e tenendo conto di tutti gli elementi importanti per il giudizio.
 
-###### Art. 123b[^95] Imprescrittibilità dell’azione penale e della pena per gli autori di reati sessuali o di pornografia commessi su fanciulli impuberi
+###### Art. 123b[^97] Imprescrittibilità dell’azione penale e della pena per gli autori di reati sessuali o di pornografia commessi su fanciulli impuberi
 
 L’azione penale e la pena per i reati sessuali o di pornografia commessi su fanciulli impuberi sono imprescrittibili.
 
-###### Art. 123c[^96] Misura conseguente ai reati sessuali commessi su fanciulli o su persone inette a resistere o incapaci di discernimento
+###### Art. 123c[^98] Misura conseguente ai reati sessuali commessi su fanciulli o su persone inette a resistere o incapaci di discernimento
 
 Chi è condannato per aver leso l’integrità sessuale di un fanciullo o di una persona dipendente è definitivamente privato del diritto di esercitare un’attività professionale od onorifica a contatto con minorenni o persone dipendenti.
 
@@ -1403,7 +1407,7 @@ La legislazione sulla metrologia compete alla Confederazione.
 
 ## Capitolo 3: Ordinamento finanziario
 
-###### Art. 126[^97] Gestione finanziaria
+###### Art. 126[^99] Gestione finanziaria
 
 <sup>1</sup> La Confederazione equilibra a lungo termine le sue uscite ed entrate.
 
@@ -1423,21 +1427,21 @@ La legislazione sulla metrologia compete alla Confederazione.
 
 <sup>3</sup> La doppia imposizione intercantonale è vietata. La Confederazione prende i provvedimenti necessari.
 
-###### Art. 128 Imposte dirette[^98]*
+###### Art. 128 Imposte dirette[^100]*
 
 <sup>1</sup>
 
 La Confederazione può riscuotere un’imposta diretta:
 
 - a. sul reddito delle persone fisiche, con un’aliquota massima dell’11,5 per cento;
-- b.[^99] sul reddito netto delle persone giuridiche, con un’aliquota massima dell’8,5 per cento;
-- c.[^100] ...
+- b.[^101] sul reddito netto delle persone giuridiche, con un’aliquota massima dell’8,5 per cento;
+- c.[^102] …
 
 <sup>2</sup> Nella determinazione delle aliquote la Confederazione prende in considerazione l’onere causato dalle imposte dirette cantonali e comunali.
 
 <sup>3</sup> Le conseguenze della progressione a freddo per l’imposta sul reddito delle persone fisiche sono compensate periodicamente.
 
-<sup>4</sup> I Cantoni provvedono all’imposizione e all’esazione. Ad essi spetta almeno il 17 per cento del gettito fiscale lordo. Questa quota può essere ridotta sino al 15 per cento qualora lo esigano gli effetti della perequazione finanziaria.[^101]
+<sup>4</sup> I Cantoni provvedono all’imposizione e all’esazione. Ad essi spetta almeno il 17 per cento del gettito fiscale lordo. Questa quota può essere ridotta sino al 15 per cento qualora lo esigano gli effetti della perequazione finanziaria.[^103]
 
 ###### Art. 129 Armonizzazione fiscale
 
@@ -1447,7 +1451,7 @@ La Confederazione può riscuotere un’imposta diretta:
 
 <sup>3</sup> La Confederazione può emanare prescrizioni contro il conferimento di agevolazioni fiscali ingiustificate.
 
-###### Art. 129a[^102] Imposizione speciale dei grandi gruppi di imprese
+###### Art. 129a[^104] Imposizione speciale dei grandi gruppi di imprese
 
 <sup>1</sup> La Confederazione può emanare, per i grandi gruppi di imprese, disposizioni concernenti un’imposizione nello Stato di commercializzazione e un’imposizione minima.
 
@@ -1462,23 +1466,23 @@ Per tutelare gli interessi dell’economia nazionale, la Confederazione può der
 - c. alle disposizioni concernenti l’esecuzione di cui all’articolo 128 capoverso 4 primo periodo;
 - d. alle esclusioni dall’armonizzazione fiscale di cui all’articolo 129 capoverso 2, secondo periodo.
 
-###### Art. 130[^103] Imposta sul valore aggiunto[^104]*
+###### Art. 130[^105] Imposta sul valore aggiunto[^106]*
 
 <sup>1</sup> La Confederazione può riscuotere un’imposta sul valore aggiunto, con un’aliquota normale massima del 6,5 per cento e un’aliquota ridotta non inferiore al 2,0 per cento, sulle forniture di beni e sulle prestazioni di servizi, compreso il consumo proprio, nonché sulle importazioni.
 
-<sup>2</sup> Per l’imposizione delle prestazioni del settore alberghiero la legge può stabilire un’aliquota superiore a quella ridotta e inferiore a quella normale.[^105]
+<sup>2</sup> Per l’imposizione delle prestazioni del settore alberghiero la legge può stabilire un’aliquota superiore a quella ridotta e inferiore a quella normale.[^107]
 
-<sup>3</sup> Se, a causa dell’evolversi della piramide delle età, il finanziamento dell’assicurazione vecchiaia, superstiti e invalidità non fosse più garantito, l’aliquota normale può essere maggiorata di 1 punto percentuale al massimo e l’aliquota ridotta di 0,3 punti percentuali al massimo mediante legge federale.[^106]
+<sup>3</sup> Se, a causa dell’evolversi della piramide delle età, il finanziamento dell’assicurazione vecchiaia, superstiti e invalidità non fosse più garantito, l’aliquota normale può essere maggiorata di 1 punto percentuale al massimo e l’aliquota ridotta di 0,3 punti percentuali al massimo mediante legge federale.[^108]
 
-<sup>3bis</sup> Per finanziare l’infrastruttura ferroviaria le aliquote sono aumentate di 0,1 punti percentuali.[^107]
+<sup>3bis</sup> Per finanziare l’infrastruttura ferroviaria le aliquote sono aumentate di 0,1 punti percentuali.[^109]
 
-<sup>3ter</sup> Per garantire il finanziamento dell’assicurazione per la vecchiaia e per i superstiti, il Consiglio federale aumenta l’aliquota ordinaria di 0,4 punti percentuali, l’aliquota ridotta di 0,1 punti percentuali e l’aliquota speciale per prestazioni del settore alberghiero di 0,1 punti percentuali, sempreché la legge sancisca il principio dell’armonizzazione dell’età di riferimento per gli uomini e per le donne nell’assicurazione per la vecchiaia e per i superstiti.[^108]
+<sup>3ter</sup> Per garantire il finanziamento dell’assicurazione per la vecchiaia e per i superstiti, il Consiglio federale aumenta l’aliquota ordinaria di 0,4 punti percentuali, l’aliquota ridotta di 0,1 punti percentuali e l’aliquota speciale per prestazioni del settore alberghiero di 0,1 punti percentuali, sempreché la legge sancisca il principio dell’armonizzazione dell’età di riferimento per gli uomini e per le donne nell’assicurazione per la vecchiaia e per i superstiti.[^110]
 
-<sup>3quater</sup> I proventi degli aumenti di cui al capoverso 3<sup>ter</sup> sono devoluti integralmente al fondo di compensazione dell’assicurazione per la vecchiaia e per i superstiti.[^109]
+<sup>3quater</sup> I proventi degli aumenti di cui al capoverso 3<sup>ter</sup> sono devoluti integralmente al fondo di compensazione dell’assicurazione per la vecchiaia e per i superstiti.[^111]
 
 <sup>4</sup> Il 5 per cento del gettito d’imposta la cui destinazione non è vincolata è impiegato per la riduzione dei premi dell’assicurazione malattie a favore delle classi di reddito inferiori, per quanto non si stabilisca per legge un’altra utilizzazione volta a sgravare queste classi di reddito.
 
-###### Art. 131 Imposte speciali di consumo[^110]
+###### Art. 131 Imposte speciali di consumo[^112]
 
 <sup>1</sup>
 
@@ -1495,9 +1499,9 @@ La Confederazione può riscuotere imposte speciali di consumo su:
 La Confederazione può inoltre riscuotere:
 
 - a. un supplemento sull’imposta di consumo sui carburanti, eccetto i carburanti per l’aviazione;
-- b. un’imposta in caso di impiego, nei veicoli a motore, di mezzi di propulsione diversi dai carburanti di cui al capoverso 1 lettera e.[^111]
+- b. un’imposta in caso di impiego, nei veicoli a motore, di mezzi di propulsione diversi dai carburanti di cui al capoverso 1 lettera e.[^113]
 
-<sup>2bis</sup> Se i mezzi non sono sufficienti ai fini dell’adempimento dei compiti connessi al traffico aereo di cui all’articolo 87*b*, la Confederazione riscuote un supplemento sull’imposta di consumo sui carburanti per l’aviazione.[^112]
+<sup>2bis</sup> Se i mezzi non sono sufficienti ai fini dell’adempimento dei compiti connessi al traffico aereo di cui all’articolo 87*b*, la Confederazione riscuote un supplemento sull’imposta di consumo sui carburanti per l’aviazione.[^114]
 
 <sup>3</sup> Il 10 per cento del prodotto netto dell’imposizione delle bevande distillate è devoluto ai Cantoni. È impiegato per combattere, nelle sue cause e nei suoi effetti, l’abuso di sostanze che generano dipendenza.
 
@@ -1505,7 +1509,7 @@ La Confederazione può inoltre riscuotere:
 
 <sup>1</sup> La Confederazione può riscuotere una tassa di bollo sui titoli, sulle quietanze di premi d’assicurazione e su altri documenti delle operazioni commerciali; ne sono eccettuati i documenti delle operazioni fondiarie e ipotecarie.
 
-<sup>2</sup> La Confederazione può riscuotere un’imposta preventiva sul reddito dei capitali mobili, sulle vincite alle lotterie e sulle prestazioni assicurative. Il 10 per cento del gettito dell’imposta spetta ai Cantoni.[^113]
+<sup>2</sup> La Confederazione può riscuotere un’imposta preventiva sul reddito dei capitali mobili, sulle vincite alle lotterie e sulle prestazioni assicurative. Il 10 per cento del gettito dell’imposta spetta ai Cantoni.[^115]
 
 ###### Art. 133 Dazi
 
@@ -1515,7 +1519,7 @@ La legislazione sui dazi e su altri tributi riscossi sul traffico transfrontalie
 
 Ciò che la legislazione federale sottomette all’imposta sul valore aggiunto, alle imposte speciali di consumo, alla tassa di bollo e all’imposta preventiva, o che dichiara esente da queste imposte, non può essere gravato da imposte dello stesso genere da parte dei Cantoni e dei Comuni.
 
-###### Art. 135[^114] Perequazione finanziaria e degli oneri
+###### Art. 135[^116] Perequazione finanziaria e degli oneri
 
 <sup>1</sup> La Confederazione emana prescrizioni su un’adeguata perequazione finanziaria e degli oneri tra Confederazione e Cantoni e tra i Cantoni.
 
@@ -1549,11 +1553,11 @@ I partiti partecipano alla formazione dell’opinione e della volontà popolari.
 
 ###### Art. 138 Iniziativa popolare per la revisione totale della Costituzione federale
 
-<sup>1</sup> 100 000 aventi diritto di voto possono proporre la revisione totale della Costituzione entro diciotto mesi dalla pubblicazione ufficiale della relativa iniziativa.[^115]
+<sup>1</sup> 100 000 aventi diritto di voto possono proporre la revisione totale della Costituzione entro diciotto mesi dalla pubblicazione ufficiale della relativa iniziativa.[^117]
 
 <sup>2</sup> Tale proposta va sottoposta al Popolo per approvazione.
 
-###### Art. 139[^116] Iniziativa popolare per la revisione parziale della Costituzione federale
+###### Art. 139[^118] Iniziativa popolare per la revisione parziale della Costituzione federale
 
 <sup>1</sup> 100 000 aventi diritto di voto possono chiedere la revisione parziale della Costituzione entro diciotto mesi dalla pubblicazione ufficiale della relativa iniziativa.
 
@@ -1565,11 +1569,11 @@ I partiti partecipano alla formazione dell’opinione e della volontà popolari.
 
 <sup>5</sup> L’iniziativa presentata in forma di progetto elaborato è sottoposta al voto del Popolo e dei Cantoni. L’Assemblea federale ne raccomanda l’accettazione o il rifiuto. Può contrapporle un controprogetto.
 
-###### Art. 139a[^117]
+###### Art. 139a[^119]
 
-###### Art. 139b[^118] Procedura in caso di votazione su un’iniziativa e sul relativo controprogetto
+###### Art. 139b[^120] Procedura in caso di votazione su un’iniziativa e sul relativo controprogetto
 
-<sup>1</sup> Gli aventi diritto di voto si pronunciano nel contempo sull’iniziativa e sul controprogetto.[^119]
+<sup>1</sup> Gli aventi diritto di voto si pronunciano nel contempo sull’iniziativa e sul controprogetto.[^121]
 
 <sup>2</sup> Possono approvare entrambi i testi. Nella domanda risolutiva possono indicare a quale dei due va la loro preferenza nel caso risultino entrambi accettati.
 
@@ -1590,15 +1594,15 @@ Sottostanno al voto del Popolo e dei Cantoni:
 Sottostanno al voto del Popolo:
 
 - a. le iniziative popolari per la revisione totale della Costituzione;
-- a<sup>bis</sup>.[^120] ...
-- b.[^121] le iniziative popolari per la revisione parziale della Costituzione presentate in forma di proposta generica e respinte dall’Assemblea federale;
+- a<sup>bis</sup>.[^122] …
+- b.[^123] le iniziative popolari per la revisione parziale della Costituzione presentate in forma di proposta generica e respinte dall’Assemblea federale;
 - c. il principio di una revisione totale della Costituzione in caso di disaccordo fra le due Camere.
 
 ###### Art. 141 Referendum facoltativo
 
 <sup>1</sup>
 
-Se 50 000 aventi diritto di voto o otto Cantoni ne fanno richiesta entro cento giorni dalla pubblicazione ufficiale dell’atto, sono sottoposti al voto del Popolo:[^122]
+Se 50 000 aventi diritto di voto o otto Cantoni ne fanno richiesta entro cento giorni dalla pubblicazione ufficiale dell’atto, sono sottoposti al voto del Popolo:[^124]
 
 - a. le leggi federali;
 - b. le leggi federali dichiarate urgenti e con durata di validità superiore a un anno;
@@ -1607,11 +1611,11 @@ Se 50 000 aventi diritto di voto o otto Cantoni ne fanno richiesta entro cento g
   i trattati internazionali:
   - 1. di durata indeterminata e indenunciabili,
   - 2. prevedenti l’adesione a un’organizzazione internazionale,
-  - 3.[^123] comprendenti disposizioni importanti che contengono norme di diritto o per l’attuazione dei quali è necessaria l’emanazione di leggi federali.
+  - 3.[^125] comprendenti disposizioni importanti che contengono norme di diritto o per l’attuazione dei quali è necessaria l’emanazione di leggi federali.
 
-<sup>2</sup> ...[^124]
+<sup>2</sup> …[^126]
 
-###### Art. 141a[^125] Attuazione dei trattati internazionali
+###### Art. 141a[^127] Attuazione dei trattati internazionali
 
 <sup>1</sup> Se il decreto di approvazione di un trattato internazionale sottostà al referendum obbligatorio, l’Assemblea federale può includere nel decreto le modifiche costituzionali necessarie per l’attuazione del trattato.
 
@@ -1709,7 +1713,7 @@ I membri dell’Assemblea federale possono costituirsi in gruppi.
 
 ###### Art. 155 Servizi del Parlamento
 
-L’Assemblea federale dispone di servizi parlamentari. Può far capo ai servizi <br>dell’Amministrazione federale. La legge disciplina i particolari.
+L’Assemblea federale dispone di servizi parlamentari. Può far capo ai servizi dell’Amministrazione federale. La legge disciplina i particolari.
 
 ### Sezione 2: Procedura
 
@@ -1724,9 +1728,9 @@ L’Assemblea federale dispone di servizi parlamentari. Può far capo ai servizi
 La legge prevede deroghe al fine di garantire che, in caso di disaccordo fra le due Camere, sia presa una decisione concernente:
 
 - a. la validità o la nullità parziale di un’iniziativa popolare;
-- b.[^126] la concretizzazione di un’iniziativa popolare presentata in forma di proposta generica e accettata dal Popolo;
-- c.[^127] la concretizzazione di un decreto federale che dispone la revisione totale della Costituzione ed è stato accettato dal Popolo;
-- d. il preventivo o un’aggiunta al medesimo.[^128]
+- b.[^128] la concretizzazione di un’iniziativa popolare presentata in forma di proposta generica e accettata dal Popolo;
+- c.[^129] la concretizzazione di un decreto federale che dispone la revisione totale della Costituzione ed è stato accettato dal Popolo;
+- d. il preventivo o un’aggiunta al medesimo.[^130]
 
 ###### Art. 157 Deliberazione in comune
 
@@ -1756,9 +1760,9 @@ Richiedono tuttavia il consenso della maggioranza dei membri di ciascuna Camera:
 
 - a. la dichiarazione dell’urgenza di leggi federali;
 - b. le disposizioni in materia di sussidi contenute in leggi e decreti federali di obbligatorietà generale nonché i crediti d’impegno e le dotazioni finanziarie implicanti nuove spese uniche di oltre 20 milioni di franchi o nuove spese ricorrenti di oltre 2 milioni di franchi;
-- c.[^129] l’aumento delle uscite totali in caso di fabbisogno finanziario eccezionale ai sensi dell’articolo 126 capoverso 3.
+- c.[^131] l’aumento delle uscite totali in caso di fabbisogno finanziario eccezionale ai sensi dell’articolo 126 capoverso 3.
 
-<sup>4</sup> L’Assemblea federale può adeguare al rincaro mediante ordinanza gli importi di cui al capoverso 3 lettera b.[^130]
+<sup>4</sup> L’Assemblea federale può adeguare al rincaro mediante ordinanza gli importi di cui al capoverso 3 lettera b.[^132]
 
 ###### Art. 160 Diritto di iniziativa e di proposta
 
@@ -1885,9 +1889,9 @@ Il Consiglio federale è la suprema autorità direttiva ed esecutiva della Confe
 
 <sup>2</sup> I membri del Consiglio federale sono eletti dall’Assemblea federale dopo ogni rinnovo integrale del Consiglio nazionale.
 
-<sup>3</sup> Sono eletti per quattro anni fra tutti i cittadini svizzeri eleggibili al Consiglio nazionale.[^131]
+<sup>3</sup> Sono eletti per quattro anni fra tutti i cittadini svizzeri eleggibili al Consiglio nazionale.[^133]
 
-<sup>4</sup> Le diverse regioni e le componenti linguistiche del Paese devono essere equamente rappresentate.[^132]
+<sup>4</sup> Le diverse regioni e le componenti linguistiche del Paese devono essere equamente rappresentate.[^134]
 
 ###### Art. 176 Presidenza
 
@@ -1982,7 +1986,7 @@ Il Consiglio federale ha inoltre i compiti e le attribuzioni seguenti:
 
 <sup>2</sup> La legge può conferire al Consiglio federale altri compiti e attribuzioni.
 
-## Capitolo 4:[^133] Tribunale federale e altre autorità giudiziarie
+## Capitolo 4:[^135] Tribunale federale e altre autorità giudiziarie
 
 ###### Art. 188 Statuto del Tribunale federale
 
@@ -2005,7 +2009,7 @@ Il Tribunale federale giudica le controversie per violazione:
 - e. dell’autonomia comunale e di altre garanzie che i Cantoni conferiscono ad altri enti di diritto pubblico;
 - f. delle disposizioni federali e cantonali sui diritti politici.
 
-<sup>1bis</sup> ... [^134]
+<sup>1bis</sup> … [^136]
 
 <sup>2</sup> Il Tribunale federale giudica inoltre le controversie tra la Confederazione e i Cantoni e quelle tra Cantoni.
 
@@ -2027,7 +2031,7 @@ Le leggi federali e il diritto internazionale sono determinanti per il Tribunale
 
 <sup>4</sup> La legge può prevedere una procedura semplificata per ricorsi manifestamente infondati.
 
-###### Art. 191a[^135] Altre autorità giudiziarie della Confederazione
+###### Art. 191a[^137] Altre autorità giudiziarie della Confederazione
 
 <sup>1</sup> La Confederazione istituisce una Corte penale; la Corte giudica in prima istanza le cause penali che la legge attribuisce alla giurisdizione federale. La legge può conferirle altre competenze.
 
@@ -2079,7 +2083,7 @@ La Costituzione federale interamente o parzialmente riveduta entra in vigore con
 
 ## Capitolo 2: Disposizioni transitorie
 
-###### Art. 196 Disposizioni transitorie secondo il decreto federale<br>del 18 dicembre 1998 su una nuova Costituzione federale[^136]
+###### Art. 196 Disposizioni transitorie secondo il decreto federale<br>del 18 dicembre 1998 su una nuova Costituzione federale[^138]
 
 #### Disposizione transitoria dell’art. 84 (Transito alpino)
 
@@ -2106,7 +2110,7 @@ Il trasferimento del trasporto merci di transito dalla strada alla ferrovia deve
 
 <sup>3</sup> L’ammontare della tassa può essere adattato mediante legge federale, sempreché i costi del traffico stradale lo giustifichino.
 
-<sup>4</sup> Inoltre, il Consiglio federale può, mediante ordinanza, adeguare la categoria tariffale dalle 12 tonnellate in poi secondo il capoverso 2 a eventuali modifiche delle categorie di peso nella legge federale del 19 dicembre 1958[^137] sulla circolazione stradale.
+<sup>4</sup> Inoltre, il Consiglio federale può, mediante ordinanza, adeguare la categoria tariffale dalle 12 tonnellate in poi secondo il capoverso 2 a eventuali modifiche delle categorie di peso nella legge federale del 19 dicembre 1958[^139] sulla circolazione stradale.
 
 <sup>5</sup> Per i veicoli che non circolano in Svizzera tutto l’anno, il Consiglio federale gradua corrispondentemente l’ammontare della tassa; considera il dispendio causato dalla riscossione.
 
@@ -2114,19 +2118,19 @@ Il trasferimento del trasporto merci di transito dalla strada alla ferrovia deve
 
 <sup>7</sup> In via legislativa si potrà rinunciare interamente o parzialmente alla tassa.
 
-<sup>8</sup> Il presente articolo ha effetto sino all’entrata in vigore della legge del 19 dicembre 1997[^138] concernente una tassa sul traffico pesante commisurata alle prestazioni.
+<sup>8</sup> Il presente articolo ha effetto sino all’entrata in vigore della legge del 19 dicembre 1997[^140] concernente una tassa sul traffico pesante commisurata alle prestazioni.
 
-#### Disposizioni transitorie dell’articolo 86 (Impiego di tasse per compiti e spese connessi alla circolazione stradale), dell’articolo 87 (Ferrovie e altri mezzi di trasporto) e dell’articolo 87a (Infrastruttura ferroviaria [^139]
+#### Disposizioni transitorie dell’articolo 86 (Impiego di tasse per compiti e spese connessi alla circolazione stradale), dell’articolo 87 (Ferrovie e altri mezzi di trasporto) e dell’articolo 87a (Infrastruttura ferroviaria [^141]
 
 <sup>1</sup> I grandi progetti ferroviari comprendono la nuova ferrovia transalpina (NFTA), Ferrovia 2000, il raccordo della Svizzera orientale e occidentale alla rete ferroviaria europea ad alta velocità e il miglioramento, per mezzo di provvedimenti attivi e passivi, della protezione contro l’inquinamento fonico lungo le tratte ferroviarie.
 
-<sup>2</sup> Fino alla conclusione della rimunerazione e del rimborso degli anticipi al fondo di cui all’articolo 87*a* capoverso 2, i mezzi di cui all’articolo 86 capoverso 2 lettera e sono accreditati al finanziamento speciale del traffico stradale di cui all’articolo 86 capoverso 4 anziché al fondo di cui all’articolo 86 capoverso 2.[^140]
+<sup>2</sup> Fino alla conclusione della rimunerazione e del rimborso degli anticipi al fondo di cui all’articolo 87*a* capoverso 2, i mezzi di cui all’articolo 86 capoverso 2 lettera e sono accreditati al finanziamento speciale del traffico stradale di cui all’articolo 86 capoverso 4 anziché al fondo di cui all’articolo 86 capoverso 2.[^142]
 
-<sup>2bis</sup> Il Consiglio federale può utilizzare i mezzi di cui al capoverso 2 fino al 31 dicembre 2018 per finanziare l’infrastruttura ferroviaria e, in seguito, per rimunerare e rimborsare gli anticipi al fondo di cui all’articolo 87*a* capoverso 2. I mezzi sono calcolati conformemente all’articolo 86 capoverso 2 lettera e.[^141]
+<sup>2bis</sup> Il Consiglio federale può utilizzare i mezzi di cui al capoverso 2 fino al 31 dicembre 2018 per finanziare l’infrastruttura ferroviaria e, in seguito, per rimunerare e rimborsare gli anticipi al fondo di cui all’articolo 87*a* capoverso 2. I mezzi sono calcolati conformemente all’articolo 86 capoverso 2 lettera e.[^143]
 
-<sup>2ter</sup> L’aliquota di cui all’articolo 86 capoverso 2 lettera f si applica due anni dopo l’entrata in vigore di tale disposizione. Prima di tale data ammonta al 5 per cento.[^142]
+<sup>2ter</sup> L’aliquota di cui all’articolo 86 capoverso 2 lettera f si applica due anni dopo l’entrata in vigore di tale disposizione. Prima di tale data ammonta al 5 per cento.[^144]
 
-<sup>3</sup> Il finanziamento dei grandi progetti ferroviari conformemente al capoverso 1 avviene tramite il fondo di cui all’articolo 87*a* capoverso 2.[^143]
+<sup>3</sup> Il finanziamento dei grandi progetti ferroviari conformemente al capoverso 1 avviene tramite il fondo di cui all’articolo 87*a* capoverso 2.[^145]
 
 <sup>4</sup> I quattro grandi progetti ferroviari previsti nel capoverso 1 sono decisi mediante leggi federali. Occorre provare la necessità e la realizzabilità di ogni grande progetto nel suo insieme. Per il progetto NFTA ogni diversa fase di costruzione è integrata nella legge federale. L’Assemblea federale stanzia i necessari mezzi finanziari mediante crediti d’impegno. Il Consiglio federale approva le tappe dei lavori e stabilisce le scadenze.
 
@@ -2150,104 +2154,104 @@ Fino all’emanazione della pertinente legislazione federale, i Cantoni sono ten
 
 Per non oltre dieci anni dall’entrata in vigore della presente Costituzione, i Cantoni possono mantenere i loro disciplinamenti che, per assicurare l’esistenza di parti significative di un determinato ramo dell’industria alberghiera e della ristorazione, subordinano alla prova del bisogno l’apertura di nuovi esercizi pubblici.
 
-#### ...[^144]
+#### …[^146]
 
 #### Disposizione transitoria dell’art. 110 cpv. 3 (Festa nazionale)
 
 <sup>1</sup> Sino all’entrata in vigore della nuova legislazione federale, il Consiglio federale disciplina i particolari.
 
-<sup>2</sup> Il giorno della festa nazionale non è computato nel numero dei giorni festivi secondo l’articolo 18 capoverso 2 della legge del 13 marzo 1964[^145] sul lavoro.
+<sup>2</sup> Il giorno della festa nazionale non è computato nel numero dei giorni festivi secondo l’articolo 18 capoverso 2 della legge del 13 marzo 1964[^147] sul lavoro.
 
-#### ...[^146]
+#### …[^148]
 
 #### Disposizione transitoria dell’art. 113 (Previdenza professionale)
 
 Gli assicurati che appartengono alla generazione d’entrata e che non dispongono pertanto di un periodo intero di contribuzione devono poter beneficiare della protezione minima prescritta dalla legge, a seconda dell’importo del loro reddito, entro 10–20 anni dall’entrata in vigore di quest’ultima.
 
-#### ...[^147]
+#### …[^149]
 
-#### 13.[^148] Disposizione transitoria dell’art. 128 (Durata della riscossione dell’imposta)
+#### 13.[^150] Disposizione transitoria dell’art. 128 (Durata della riscossione dell’imposta)
 
 La facoltà di riscuotere l’imposta federale diretta decade alla fine del 2035.
 
-#### 14.[^149] Disposizioni transitorie ad art. 130 (Imposta sul valore aggiunto)[^150]
+#### 14.[^151] Disposizioni transitorie ad art. 130 (Imposta sul valore aggiunto)[^152]
 
-<sup>1</sup> La facoltà di riscuotere l’imposta sul valore aggiunto decade alla fine del 2035.[^151]
+<sup>1</sup> La facoltà di riscuotere l’imposta sul valore aggiunto decade alla fine del 2035.[^153]
 
 <sup>2</sup>
 
 Per garantire il finanziamento dell’assicurazione invalidità, il Consiglio federale aumenta le aliquote dell’imposta sul valore aggiunto, dal 1° gennaio 2011 al 31 dicembre 2017, come segue:
 
-- [tab] ...
+- [tab] …
 
-<sup>3</sup> Il provento dell’aumento secondo il capoverso 2 è devoluto integralmente al fondo di compensazione dell’assicurazione invalidità.[^152]
+<sup>3</sup> Il provento dell’aumento secondo il capoverso 2 è devoluto integralmente al fondo di compensazione dell’assicurazione invalidità.[^154]
 
-<sup>4</sup> Per garantire il finanziamento dell’infrastruttura ferroviaria, dal 1° gennaio 2018 il Consiglio federale aumenta di 0,1 punti percentuali le aliquote secondo l’articolo 25 della legge del 12 giugno 2009[^153] sull’IVA; in caso di proroga del termine di cui al capoverso 1, l’aumento si applica al più tardi sino al 31 dicembre 2030.[^154]
+<sup>4</sup> Per garantire il finanziamento dell’infrastruttura ferroviaria, dal 1° gennaio 2018 il Consiglio federale aumenta di 0,1 punti percentuali le aliquote secondo l’articolo 25 della legge del 12 giugno 2009[^155] sull’IVA; in caso di proroga del termine di cui al capoverso 1, l’aumento si applica al più tardi sino al 31 dicembre 2030.[^156]
 
-<sup>5</sup> Il provento dell’aumento secondo il capoverso 4 è devoluto integralmente al fondo di cui all’articolo 87*a.*[^155]
+<sup>5</sup> Il provento dell’aumento secondo il capoverso 4 è devoluto integralmente al fondo di cui all’articolo 87*a.*[^157]
 
-#### ...[^156]
+#### …[^158]
 
-#### ...[^157]
+#### …[^159]
 
-###### Art. 197[^158] Disposizioni transitorie successive all’accettazione<br>della Costituzione federale del 18 aprile 1999
+###### Art. 197[^160] Disposizioni transitorie successive all’accettazione<br>della Costituzione federale del 18 aprile 1999
 
 #### Adesione della Svizzera all’ONU
 
 <sup>1</sup> La Svizzera aderisce all’Organizzazione delle Nazioni Unite.
 
-<sup>2</sup> Il Consiglio federale è abilitato a rivolgere al Segretario generale dell’Organizzazione delle Nazioni Unite una richiesta della Svizzera ai fini dell’ammissione in seno a tale organizzazione e una dichiarazione di intenti per l’adempimento degli obblighi che risultano dallo Statuto delle Nazioni Unite[^159].
+<sup>2</sup> Il Consiglio federale è abilitato a rivolgere al Segretario generale dell’Organizzazione delle Nazioni Unite una richiesta della Svizzera ai fini dell’ammissione in seno a tale organizzazione e una dichiarazione di intenti per l’adempimento degli obblighi che risultano dallo Statuto delle Nazioni Unite[^161].
 
-#### 2.[^160] Disposizione transitoria dell’art. 62 (Scuola)
+#### 2.[^162] Disposizione transitoria dell’art. 62 (Scuola)
 
-Dall’entrata in vigore del decreto federale del 3 ottobre 2003[^161] concernente la nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni, questi ultimi assumono, fino all’adozione di una propria strategia in materia di istruzione scolastica speciale ma almeno per tre anni, le prestazioni dell’assicurazione invalidità in materia di istruzione scolastica speciale (inclusa quella precoce di natura pedagogico–terapeutica secondo l’art. 19 della LF del 19 giu. 1959[^162] sull’assicurazione per l’invalidità).
+Dall’entrata in vigore del decreto federale del 3 ottobre 2003[^163] concernente la nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni, questi ultimi assumono, fino all’adozione di una propria strategia in materia di istruzione scolastica speciale ma almeno per tre anni, le prestazioni dell’assicurazione invalidità in materia di istruzione scolastica speciale (inclusa quella precoce di natura pedagogico–terapeutica secondo l’art. 19 della LF del 19 giu. 1959[^164] sull’assicurazione per l’invalidità).
 
-#### 3.[^163] Disposizione transitoria dell’art. 83 (Strade nazionali)
+#### 3.[^165] Disposizione transitoria dell’art. 83 (Strade nazionali)
 
-I Cantoni portano a termine la costruzione delle strade nazionali elencate nel decreto federale del 21 giugno 1960[^164] concernente la rete delle strade nazionali (stato all’entrata in vigore del DF del 3 ott. 2003[^165] concernente la nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni) secondo le prescrizioni e sotto l’alta vigilanza della Confederazione. La Confederazione e i Cantoni sopperiscono insieme alle spese. La quota a carico dei singoli Cantoni è commisurata all’onere causato loro dalle strade nazionali, nonché al loro interesse per quest’ultime e alla loro capacità finanziaria.
+I Cantoni portano a termine la costruzione delle strade nazionali elencate nel decreto federale del 21 giugno 1960[^166] concernente la rete delle strade nazionali (stato all’entrata in vigore del DF del 3 ott. 2003[^167] concernente la nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni) secondo le prescrizioni e sotto l’alta vigilanza della Confederazione. La Confederazione e i Cantoni sopperiscono insieme alle spese. La quota a carico dei singoli Cantoni è commisurata all’onere causato loro dalle strade nazionali, nonché al loro interesse per quest’ultime e alla loro capacità finanziaria.
 
-#### 4.[^166] Disposizione transitoria dell’art. 112b (Promozione dell’integrazione<br>degli invalidi)
+#### 4.[^168] Disposizione transitoria dell’art. 112b (Promozione dell’integrazione<br>degli invalidi)
 
-Dall’entrata in vigore del decreto federale del 3 ottobre 2003[^167] concernente la nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni, questi ultimi assumono le prestazioni dell’assicurazione invalidità in materia di stabilimenti, laboratori e case per invalidi fino all’adozione di una loro propria strategia a favore degli invalidi che includa anche la concessione di sussidi cantonali alla costruzione e alla gestione di istituzioni che accolgono anche residenti fuori Cantone, ma almeno per tre anni.
+Dall’entrata in vigore del decreto federale del 3 ottobre 2003[^169] concernente la nuova impostazione della perequazione finanziaria e della ripartizione dei compiti tra Confederazione e Cantoni, questi ultimi assumono le prestazioni dell’assicurazione invalidità in materia di stabilimenti, laboratori e case per invalidi fino all’adozione di una loro propria strategia a favore degli invalidi che includa anche la concessione di sussidi cantonali alla costruzione e alla gestione di istituzioni che accolgono anche residenti fuori Cantone, ma almeno per tre anni.
 
-#### 5.[^168] Disposizione transitoria dell’art. 112c (Aiuto agli anziani e ai disabili)
+#### 5.[^170] Disposizione transitoria dell’art. 112c (Aiuto agli anziani e ai disabili)
 
-Fino all’entrata in vigore di un disciplinamento cantonale in materia, i Cantoni continuano a versare agli anziani e ai disabili le prestazioni per l’assistenza e le cure a domicilio conformemente all’articolo 101<sup>bis</sup> della legge federale del 20 dicembre 1946[^169] sull’assicurazione per la vecchiaia e per i superstiti.
+Fino all’entrata in vigore di un disciplinamento cantonale in materia, i Cantoni continuano a versare agli anziani e ai disabili le prestazioni per l’assistenza e le cure a domicilio conformemente all’articolo 101<sup>bis</sup> della legge federale del 20 dicembre 1946[^171] sull’assicurazione per la vecchiaia e per i superstiti.
 
-#### 6.[^170]
+#### 6.[^172]
 
-#### 7.[^171] Disposizione transitoria dell’art. 120 (Ingegneria genetica in ambito non umano)
+#### 7.[^173] Disposizione transitoria dell’art. 120 (Ingegneria genetica in ambito non umano)
 
 Nei cinque anni seguenti l’accettazione della presente disposizione costituzionale l’agricoltura svizzera non utilizza organismi geneticamente modificati. Non possono in particolare essere importati né messi in circolazione:
 
 - a. le piante, le parti di piante e le sementi geneticamente modificate che possono riprodursi e sono destinate a essere utilizzate nell’ambiente per fini agricoli, orticoli o forestali;
 - b. gli animali geneticamente modificati destinati alla produzione di alimenti e altri prodotti agricoli.
 
-#### 8.[^172] Disposizione transitoria dell’art. 121 (Dimora e domicilio degli stranieri)
+#### 8.[^174] Disposizione transitoria dell’art. 121 (Dimora e domicilio degli stranieri)
 
 Entro cinque anni dall’accettazione dell’articolo 121 capoversi 3–6 da parte del Popolo e dei Cantoni, il legislatore definisce e completa le fattispecie di cui all’articolo 121 capoverso 3 ed emana le disposizioni penali relative all’entrata illegale di cui all’articolo 121 capoverso 6.
 
-#### 9.[^173] Disposizioni transitorie dell’art. 75b (Abitazioni secondarie)
+#### 9.[^175] Disposizioni transitorie dell’art. 75b (Abitazioni secondarie)
 
 <sup>1</sup> Se la pertinente legislazione non entra in vigore entro due anni dall’accettazione dell’articolo 75*b*, il Consiglio federale emana mediante ordinanza le necessarie disposizioni d’esecuzione per la costruzione, la vendita e l’iscrizione nel registro fondiario.
 
 <sup>2</sup> I permessi di costruzione per residenze secondarie concessi tra il 1° gennaio dell’anno che segue l’accettazione dell’articolo 75*b* e l’entrata in vigore delle disposizioni d’esecuzione sono nulli.
 
-#### 10.[^174] Disposizione transitoria dell’art. 95 cpv. 3
+#### 10.[^176] Disposizione transitoria dell’art. 95 cpv. 3
 
 Entro un anno dall’accettazione dell’articolo 95 capoverso 3 da parte del Popolo e dei Cantoni, il Consiglio federale emana le disposizioni di esecuzione necessarie, che rimangono valide fino all’entrata in vigore delle disposizioni legali.
 
-#### 11.[^175] Disposizione transitoria dell’art. 121a (Regolazione dell’immigrazione)
+#### 11.[^177] Disposizione transitoria dell’art. 121a (Regolazione dell’immigrazione)
 
 <sup>1</sup> I trattati internazionali che contraddicono all’articolo 121*a* devono essere rinegoziati e adeguati entro tre anni dall’accettazione di detto articolo da parte del Popolo e dei Cantoni.
 
 <sup>2</sup> Se la legislazione d’esecuzione relativa all’articolo 121*a* non è entrata in vigore entro tre anni dall’accettazione di detto articolo da parte del Popolo e dei Cantoni, il Consiglio federale emana provvisoriamente le disposizioni d’esecuzione in via d’ordinanza.
 
-#### 12.[^176] Disposizione transitoria dell’art. 10a (Divieto di dissimulare il proprio viso)
+#### 12.[^178] Disposizione transitoria dell’art. 10a (Divieto di dissimulare il proprio viso)
 
 La legislazione d’esecuzione relativa all’articolo 10*a* è elaborata entro due anni dall’accettazione di detto articolo da parte del Popolo e dei Cantoni.
 
-#### 13.[^177] Disposizione transitoria dell’art. 117b (Cure infermieristiche)
+#### 13.[^179] Disposizione transitoria dell’art. 117b (Cure infermieristiche)
 
 <sup>1</sup>
 
@@ -2263,11 +2267,11 @@ Nell’ambito delle sue competenze, la Confederazione emana disposizioni di esec
 
 <sup>2</sup> L’Assemblea federale adotta le disposizioni legislative di esecuzione entro quattro anni dall’accettazione dell’articolo 117*b* da parte del Popolo e dei Cantoni. Entro diciotto mesi dall’accettazione dell’articolo 117*b* da parte del Popolo e dei Cantoni, il Consiglio federale prende provvedimenti efficaci per ovviare alla mancanza di infermieri diplomati; tali provvedimenti hanno effetto fino all’entrata in vigore delle disposizioni legislative di esecuzione.
 
-#### 14.[^178] Disposizione transitoria dell’art. 118 cpv. 2 lett. b (Protezione della salute)
+#### 14.[^180] Disposizione transitoria dell’art. 118 cpv. 2 lett. b (Protezione della salute)
 
 L’Assemblea federale adotta le disposizioni legislative di esecuzione entro tre anni dall’accettazione dell’articolo 118 capoverso 2 lettera b da parte del Popolo e dei Cantoni.
 
-#### 15.[^179] Disposizione transitoria dell’art. 129a (Imposizione speciale dei grandi gruppi di imprese)
+#### 15.[^181] Disposizione transitoria dell’art. 129a (Imposizione speciale dei grandi gruppi di imprese)
 
 <sup>1</sup> Fino all’entrata in vigore delle disposizioni di legge, il Consiglio federale può emanare le disposizioni necessarie concernenti l’imposizione minima dei grandi gruppi di imprese.
 
@@ -2308,7 +2312,7 @@ Il Consiglio federale può emanare disposizioni complementari per l’attuazione
 
 <sup>9</sup> La Confederazione utilizza la propria quota del gettito lordo dell’imposta integrativa, al netto delle maggiori uscite per la perequazione finanziaria e la compensazione degli oneri generate da tale imposta, per promuovere ulteriormente l’attrattiva della piazza economica svizzera.
 
-#### 16.[^180] Disposizione transitoria dell’art. 112 (Assicurazione vecchiaia, superstiti e invalidità)
+#### 16.[^182] Disposizione transitoria dell’art. 112 (Assicurazione vecchiaia, superstiti e invalidità)
 
 <sup>1</sup> I beneficiari di una rendita di vecchiaia hanno diritto a un supplemento annuo pari a un dodicesimo della loro rendita annua.
 
@@ -2316,29 +2320,29 @@ Il Consiglio federale può emanare disposizioni complementari per l’attuazione
 
 <sup>3</sup> La legge assicura che il supplemento annuo non comporti né la riduzione delle prestazioni complementari né la perdita del diritto a tali prestazioni.
 
-Data dell’entrata in vigore: 1° gennaio 2000[^181]
+Data dell’entrata in vigore: 1° gennaio 2000[^183]
 
 # Disposizioni finali del Decreto federale del 18 dicembre 1998
 
 II
 
-<sup>1</sup> La Costituzione federale della Confederazione Svizzera del 29 maggio 1874[^182] è abrogata.
+<sup>1</sup> La Costituzione federale della Confederazione Svizzera del 29 maggio 1874[^184] è abrogata.
 
 <sup>2</sup> Le seguenti disposizioni della Costituzione federale abrogata che devono essere trasposte a livello di legge rimangono nondimeno applicabili fino all’entrata in vigore delle pertinenti disposizioni legislative:
 
-a. Art. 32<sup>quater</sup> cpv. 6[^183]
+a. Art. 32<sup>quater</sup> cpv. 6[^185]
 
 Per le bevande spiritose sono vietati il commercio ambulante e ogni forma di vendita girovaga.
 
-b. Art. 36<sup>quinquies</sup> cpv. 1 primo periodo, 2 dal secondo all’ultimo periodo, e 4 secondo periodo[^184]
+b. Art. 36<sup>quinquies</sup> cpv. 1 primo periodo, 2 dal secondo all’ultimo periodo, e 4 secondo periodo[^186]
 
-<sup>1</sup> La Confederazione riscuote, per l’utilizzazione delle strade nazionali di prima e seconda classe, una tassa annuale di 40 franchi sui veicoli a motore e sui rimorchi immatricolati in Svizzera o all’estero, il cui peso complessivo non superi le 3,5 tonnellate. ...
+<sup>1</sup> La Confederazione riscuote, per l’utilizzazione delle strade nazionali di prima e seconda classe, una tassa annuale di 40 franchi sui veicoli a motore e sui rimorchi immatricolati in Svizzera o all’estero, il cui peso complessivo non superi le 3,5 tonnellate. …
 
-<sup>2</sup> ... [Il Consiglio federale] Può esentare dalla tassa determinati veicoli e prevedere disposizioni speciali, segnatamente per gli spostamenti nelle zone di confine. Queste disposizioni non devono privilegiare i veicoli immatricolati all’estero. Il Consiglio federale può prevedere multe in casi di contravvenzione. I Cantoni prelevano la tassa sui veicoli immatricolati in Svizzera e sorvegliano l’osservanza delle prescrizioni per tutti i veicoli.
+<sup>2</sup> … [Il Consiglio federale] Può esentare dalla tassa determinati veicoli e prevedere disposizioni speciali, segnatamente per gli spostamenti nelle zone di confine. Queste disposizioni non devono privilegiare i veicoli immatricolati all’estero. Il Consiglio federale può prevedere multe in casi di contravvenzione. I Cantoni prelevano la tassa sui veicoli immatricolati in Svizzera e sorvegliano l’osservanza delle prescrizioni per tutti i veicoli.
 
-<sup>4</sup> ... Essa [la tassa] può anche essere applicata ad altre categorie di veicoli che non sono assoggettati alla tassa sul traffico pesante.
+<sup>4</sup> … Essa [la tassa] può anche essere applicata ad altre categorie di veicoli che non sono assoggettati alla tassa sul traffico pesante.
 
-c. Art. 121<sup>bis</sup> cpv. 1, 2 e 3 primo e secondo periodo[^185]
+c. Art. 121<sup>bis</sup> cpv. 1, 2 e 3 primo e secondo periodo[^187]
 
 <sup>1</sup> Se l’Assemblea federale adotta un controprogetto, ai votanti sono poste sulla stessa scheda tre domande. Ogni votante può dichiarare senza riserve:
 
@@ -2348,7 +2352,7 @@ c. Art. 121<sup>bis</sup> cpv. 1, 2 e 3 primo e secondo periodo[^185]
 
 <sup>2</sup> La maggioranza assoluta è accertata separatamente per ogni domanda. Non è tenuto conto delle domande lasciate senza risposta.
 
-<sup>3</sup> Se risultano accettati sia l’iniziativa sia il controprogetto, è determinante l’esito della terza domanda. Entra in vigore il testo che, secondo le risposte a questa domanda, ha raccolto il maggior numero di voti del Popolo e dei Cantoni. ...
+<sup>3</sup> Se risultano accettati sia l’iniziativa sia il controprogetto, è determinante l’esito della terza domanda. Entra in vigore il testo che, secondo le risposte a questa domanda, ha raccolto il maggior numero di voti del Popolo e dei Cantoni. …
 
 III
 
@@ -4976,131 +4980,133 @@ Voto
 [^55]: * Con disposizione transitoria.
 [^56]: * Con disposizione transitoria.
 [^57]: Accettato nella votazione popolare del 3 mar. 2013, in vigore dal 3 mar. 2013 (DCF del 15 nov. 2012 e 30 apr. 2013 – RU 2013 1303; FF 2006 8055, 2008 2225, 2009 265, 2012 8099, 2013 2619).
-[^58]: * Con disposizione transitoria.
-[^59]: * Con disposizione transitoria.
-[^60]: Accettato nella votazione popolare del 24 set. 2017, in vigore dal 24 set. 2017 (DF del 14 mar. 2017, DCF del 30 nov. 2017 – RU 2017 6735; FF 2014 5289, 2015 4749, 2017 2177 6715).
-[^61]: Accettato nella votazione popolare dell’11 mar. 2012, in vigore dall’11 mar. 2012 (DF del 29 set. 2011, DCF del 20 giu. 2012 – RU 2012 3629; FF 2009 6125, 2010 7023, 2012 5909).
-[^62]: * Con disposizione transitoria.
-[^63]: Accettata nella votazione popolare del 28 nov. 2004, in vigore dal 1° gen. 2008 (DF del 3 ott. 2003, DCF del 26 gen. 2005, DCF del 7 nov. 2007 – RU 2007 5765; FF 2002 2065, 2003 5745, 2005 849).
-[^64]: Accettata nella votazione popolare del 28 nov. 2004, in vigore dal 1° gen. 2008 (DF del 3 ott. 2003, DCF del 26 gen. 2005, DCF del 7 nov. 2007 – RU 2007 5765; FF 2002 2065, 2003 5745, 2005 849).
-[^65]: Accettato nella votazione popolare del 28 nov. 2004, in vigore dal 1° gen. 2008 (DF del 3 ott. 2003, DCF del 26 gen. 2005, DCF del 7 nov. 2007 – RU 2007 5765; FF 2002 2065, 2003 5745, 2005 849).
-[^66]: Abrogato nella votazione popolare del 28 nov. 2004, con effetto dal 1° gen. 2008 (DF del 3 ott. 2003, DCF del 26 gen. 2005, DCF del 7 nov. 2007 – RU 2007 5765; FF 2002 2065, 2003 5745, 2005 849).
+[^58]: Accettato nella votazione popolare dell’8 mar. 2026, in vigore dal 8 mar. 2026 (DF del 17 set. 2025, DCF del 7 dic. 2026; RU 2026 738; FF 2023 602; 2024 1679; 2026 3252).
+[^59]: Accettato nella votazione popolare dell’8 mar. 2026, in vigore dal 8 mar. 2026 (DF del 17 set. 2025, DCF del 7 dic. 2026; RU 2026 738; FF 2023 602; 2024 1679; 2026 3252).
+[^60]: * Con disposizione transitoria.
+[^61]: * Con disposizione transitoria.
+[^62]: Accettato nella votazione popolare del 24 set. 2017, in vigore dal 24 set. 2017 (DF del 14 mar. 2017, DCF del 30 nov. 2017 – RU 2017 6735; FF 2014 5289, 2015 4749, 2017 2177 6715).
+[^63]: Accettato nella votazione popolare dell’11 mar. 2012, in vigore dall’11 mar. 2012 (DF del 29 set. 2011, DCF del 20 giu. 2012 – RU 2012 3629; FF 2009 6125, 2010 7023, 2012 5909).
+[^64]: * Con disposizione transitoria.
+[^65]: Accettata nella votazione popolare del 28 nov. 2004, in vigore dal 1° gen. 2008 (DF del 3 ott. 2003, DCF del 26 gen. 2005, DCF del 7 nov. 2007 – RU 2007 5765; FF 2002 2065, 2003 5745, 2005 849).
+[^66]: Accettata nella votazione popolare del 28 nov. 2004, in vigore dal 1° gen. 2008 (DF del 3 ott. 2003, DCF del 26 gen. 2005, DCF del 7 nov. 2007 – RU 2007 5765; FF 2002 2065, 2003 5745, 2005 849).
 [^67]: Accettato nella votazione popolare del 28 nov. 2004, in vigore dal 1° gen. 2008 (DF del 3 ott. 2003, DCF del 26 gen. 2005, DCF del 7 nov. 2007 – RU 2007 5765; FF 2002 2065, 2003 5745, 2005 849).
-[^68]: Accettato nella votazione popolare del 28 nov. 2004, in vigore dal 1° gen. 2008 (DF del 3 ott. 2003, DCF del 26 gen. 2005, DCF del 7 nov. 2007 – RU 2007 5765; FF 2002 2065, 2003 5745, 2005 849).
-[^69]: * Con disposizione transitoria.
+[^68]: Abrogato nella votazione popolare del 28 nov. 2004, con effetto dal 1° gen. 2008 (DF del 3 ott. 2003, DCF del 26 gen. 2005, DCF del 7 nov. 2007 – RU 2007 5765; FF 2002 2065, 2003 5745, 2005 849).
+[^69]: Accettato nella votazione popolare del 28 nov. 2004, in vigore dal 1° gen. 2008 (DF del 3 ott. 2003, DCF del 26 gen. 2005, DCF del 7 nov. 2007 – RU 2007 5765; FF 2002 2065, 2003 5745, 2005 849).
 [^70]: Accettato nella votazione popolare del 28 nov. 2004, in vigore dal 1° gen. 2008 (DF del 3 ott. 2003, DCF del 26 gen. 2005, DCF del 7 nov. 2007 – RU 2007 5765; FF 2002 2065, 2003 5745, 2005 849).
 [^71]: * Con disposizione transitoria.
-[^72]: * Con disposizione transitoria.
-[^73]: Accettato nella votazione popolare del 18 mag. 2014, in vigore il 18 mag. 2014 (DF del 19 set. 2013, DCF del 18 ago. 2014 – RU 2014 2769; FF 2010 2581, 2011 6713, 2013 6299, 2014 5431).
-[^74]: Accettato nella votazione popolare del 28 nov. 2021, in vigore dal 28 nov. 2021 (DF del 18 giu. 2021, DCF dell’11 apr. 2022 – RU 2022 240; FF 2017 6626; 2018 6465; 2021 1488, 2022 894).
-[^75]: * Con disposizione transitoria.
-[^76]: Accettata nella votazione popolare del 13 feb. 2022, in vigore dal 13 feb. 2022 (DF del 1° ott. 2021, DCF dell’11 apr. 2022 – RU 2022 241; FF 2019 5707; 2020 6165; 2021 2315; 2022 895).
+[^72]: Accettato nella votazione popolare del 28 nov. 2004, in vigore dal 1° gen. 2008 (DF del 3 ott. 2003, DCF del 26 gen. 2005, DCF del 7 nov. 2007 – RU 2007 5765; FF 2002 2065, 2003 5745, 2005 849).
+[^73]: * Con disposizione transitoria.
+[^74]: * Con disposizione transitoria.
+[^75]: Accettato nella votazione popolare del 18 mag. 2014, in vigore il 18 mag. 2014 (DF del 19 set. 2013, DCF del 18 ago. 2014 – RU 2014 2769; FF 2010 2581, 2011 6713, 2013 6299, 2014 5431).
+[^76]: Accettato nella votazione popolare del 28 nov. 2021, in vigore dal 28 nov. 2021 (DF del 18 giu. 2021, DCF dell’11 apr. 2022 – RU 2022 240; FF 2017 6626; 2018 6465; 2021 1488, 2022 894).
 [^77]: * Con disposizione transitoria.
-[^78]: Accettato nella votazione popolare del 17 mag. 2009, in vigore dal 17 mag. 2009 (DF del 3 ott. 2008, DCF del 21 ott. 2009 – RU 2009 5325; FF 2005 5341, 2006 6953, 2008 7191, 2009 6571).
-[^79]: Accettato nella votazione popolare del 7 mar. 2010, in vigore dal 7 mar. 2010 (DF del 25 set. 2009, DCF del 15 apr. 2010 – RU 2010 1569; FF 2007 6099, 2009 5789, 2010 2317).
-[^80]: Accettato nella votazione popolare del 14 giu. 2015, in vigore dal 14 giu. 2015 (DF del 12 dic. 2014, DCF del 21 ago. 2015 – RU 2015 2887; FF 2013 5041, 2014 8363, 2015 5163).
-[^81]: Accettato nella votazione popolare del 7 feb. 1999, in vigore dal 1° gen. 2000 (DF del 26 giu. 1998, DCF del 23 mar. 1999 – RU 1999 1341; FF 1997 III 557, 1998 2741, 1999 2511 7589).
-[^82]: * Con disposizione transitoria.
-[^83]: * Con disposizione transitoria.
-[^84]: Accettato nella votazione popolare del 9 feb. 2014, in vigore dal 9 feb. 2014 (DF del 27 set. 2013, DCF del 13 mag. 2014 – RU20141391;FF 2011 5663, 2012 3451,2013 2756303,2014 3511).
-[^85]: Accettato nella votazione popolare del 28 nov. 2010, in vigore dal 28 nov. 2010 (DF del 18 giu. 2010, DCF del 17 mag. 2011 – RU 2011 1199; FF 2008 1649, 2009 4427, 2010 3171, 2011 2529).
-[^86]: Accettato nella votazione popolare del 28 nov. 2010, in vigore dal 28 nov. 2010 (DF del 18 giu. 2010, DCF del 17 mag. 2011 – RU 2011 1199; FF 2008 1649, 2009 4427, 2010 3171, 2011 2529).
-[^87]: Accettato nella votazione popolare del 28 nov. 2010, in vigore dal 28 nov. 2010 (DF del 18 giu. 2010, DCF del 17 mag. 2011 – RU 2011 1199; FF 2008 1649, 2009 4427,2010 3171, 2011 2529).
+[^78]: Accettata nella votazione popolare del 13 feb. 2022, in vigore dal 13 feb. 2022 (DF del 1° ott. 2021, DCF dell’11 apr. 2022 – RU 2022 241; FF 2019 5707; 2020 6165; 2021 2315; 2022 895).
+[^79]: * Con disposizione transitoria.
+[^80]: Accettato nella votazione popolare del 17 mag. 2009, in vigore dal 17 mag. 2009 (DF del 3 ott. 2008, DCF del 21 ott. 2009 – RU 2009 5325; FF 2005 5341, 2006 6953, 2008 7191, 2009 6571).
+[^81]: Accettato nella votazione popolare del 7 mar. 2010, in vigore dal 7 mar. 2010 (DF del 25 set. 2009, DCF del 15 apr. 2010 – RU 2010 1569; FF 2007 6099, 2009 5789, 2010 2317).
+[^82]: Accettato nella votazione popolare del 14 giu. 2015, in vigore dal 14 giu. 2015 (DF del 12 dic. 2014, DCF del 21 ago. 2015 – RU 2015 2887; FF 2013 5041, 2014 8363, 2015 5163).
+[^83]: Accettato nella votazione popolare del 7 feb. 1999, in vigore dal 1° gen. 2000 (DF del 26 giu. 1998, DCF del 23 mar. 1999 – RU 1999 1341; FF 1997 III 557, 1998 2741, 1999 2511 7589).
+[^84]: * Con disposizione transitoria.
+[^85]: * Con disposizione transitoria.
+[^86]: Accettato nella votazione popolare del 9 feb. 2014, in vigore dal 9 feb. 2014 (DF del 27 set. 2013, DCF del 13 mag. 2014 – RU20141391;FF 2011 5663, 2012 3451,2013 2756303,2014 3511).
+[^87]: Accettato nella votazione popolare del 28 nov. 2010, in vigore dal 28 nov. 2010 (DF del 18 giu. 2010, DCF del 17 mag. 2011 – RU 2011 1199; FF 2008 1649, 2009 4427, 2010 3171, 2011 2529).
 [^88]: Accettato nella votazione popolare del 28 nov. 2010, in vigore dal 28 nov. 2010 (DF del 18 giu. 2010, DCF del 17 mag. 2011 – RU 2011 1199; FF 2008 1649, 2009 4427, 2010 3171, 2011 2529).
-[^89]: * Con disposizione transitoria. Accettato nella votazione popolare del 9 feb. 2014, in vigore dal 9 feb. 2014 (DF del 27 set. 2013, DCF del 13 mag. 2014 – RU20141391;FF 2011 5663, 2012 3451, 2013 2756303, 2014 3511).
-[^90]: * Con disposizione transitoria.
-[^91]: Accettato nella votazione popolare del 12 mar. 2000, in vigore dal 1° gen. 2007 (DF dell’8 ott. 1999, DCF del 17 mag. 2000, DF del 8 mar. 2005 – RU 2002 3148, 2006 1059; FF 1997 I 1, 1999 7454, 2000 2656, 2001 3764).
-[^92]: Accettato nella votazione popolare del 12 mar. 2000, in vigore dal 1° apr. 2003 (DF dell’8 ott. 1999, DCF del 17 mag. 2000, DF del 24 set. 2002 – RU 2002 3148; FF 1997 I 1, 1999 7454, 2000 2656, 2001 3764).
-[^93]: Accettato nella votazione popolare del 28 nov. 2004, in vigore dal 1° gen. 2008 (DF del 3 ott. 2003, DCF del 26 gen. 2005, DCF del 7 nov. 2007 – RU 2007 5765; FF 2002 2065, 2003 5745, 2005 849).
-[^94]: Accettato nella votazione popolare dell’8 feb. 2004, in vigore dall’8 feb. 2004 (DF del 20 giu. 2003, DCF del 21 apr. 2004 – RU 2004 2341; FF 2000 2947, 2001 3063, 2003 3833, 2004 1935).
-[^95]: Accettato nella votazione popolare del 30 nov. 2008, in vigore dal 30 nov. 2008 (DF del 13 giu. 2008, DCF del 23 gen. 2009 – RU 2009 471; FF 2006 3529, 2007 4931, 2008 4577, 2009 483).
-[^96]: Accettato nella votazione popolare del 18 mag. 2014, in vigore dal 18 mag. 2014 (DCF del 20 feb. 2014 – RU 2014 2771; FF 2009 6127, 2011 3995, 2012 7765,2014 1611 5431).
-[^97]: Accettato nella votazione popolare del 2 dic. 2001, in vigore dal 2 dic. 2001 (DF del 22 giu. 2001, DCF del 4 feb. 2002 – RU 2002 241; FF 2000 4047, 2001 2093 2565, 2002 1101).
-[^98]: * Con disposizione transitoria.
-[^99]: Accettata nella votazione popolare del 28 nov. 2004, in vigore dal 1° gen. 2007 (DF del 19 mar. 2004, DCF del 26 gen. 2005, DCF del 2 feb. 2006 – RU 2006 1057; FF 2003 1361, 2004 1175, 2005 849).
-[^100]: Abrogata nella votazione popolare del 28 nov. 2004, con effetto dal 1° gen. 2007 (DF del 19 mar. 2004, DCF del 26 gen. 2005, DCF del 2 feb. 2006 – RU 2006 1057; FF 2003 1361, 2004 1175, 2005 849).
-[^101]: Accettato nella votazione popolare del 28 nov. 2004, in vigore dal 1° gen. 2008 (DF del 3 ott. 2003, DCF del 26 gen. 2005, DCF del 7 nov. 2007 – RU 2007 5765; FF 2002 2065, 2003 5745, 2005 849).
-[^102]: Accettato nella votazione popolare del 18 giu. 2023, in vigore dal 1° gen. 2024 (DF del 16 dic. 2022, DCF del 12 apr. 2023, DCF del 28 ago. 2023 – RU 2023 482; FF 2022 1700; 2023 970, 2015).
-[^103]: Accettato nella votazione popolare del 28 nov. 2004, in vigore dal 1° gen. 2007 (DF del 19 mar. 2004, DCF del 26 gen. 2005, DCF del 2 feb. 2006 – RU 2006 1057; FF 2003 1361, 2004 1175, 2005 849).
-[^104]: * Con disposizione transitoria.
-[^105]: Dal 1° gen. 2024 l’aliquota speciale per le prestazioni del settore alberghiero ammonta al 3,8 % (art. 25 cpv. 4 della L del 12 giu. 2009 sull’IVA; RS 641.20).
-[^106]: Dal 1° gen. 2024 l’aliquota normale ammonta al 8,1 % e l’aliquota ridotta al 2,6 % (art. 25 cpv. 1 e 2 della L del 12 giu. 2009 sull’IVA; RS 641.20).
-[^107]: Accettato nella votazione popolare del 9 feb. 2014, in vigore dal 1° gen. 2016 (DF del 20 giu. 2013, DCF del 13 mag. 2014, DCF del 2 giu. 2014, DCF del 6 giu. 2014 – RU 2015 645; FF 2010 5843, 2012 1283, 2013 4003 5646, 2014 3507 3511).
-[^108]: Accettato nella votazione popolare del 25 set. 2022, in vigore dal 1° gen. 2024 (DF del 17 dic. 2021, DCF del 9 dic. 2022, DCF del 20 feb. 2023; RU 2023 91; FF 2019 5179; 2021 2991; 2023 486).
-[^109]: Accettato nella votazione popolare del 25 set. 2022, in vigore dal 1° gen. 2024 (DF del 17 dic. 2021, DCF del 9 dic. 2022, DCF del 20 feb. 2023; RU 2023 91; FF 2019 5179; 2021 2991; 2023 486).
-[^110]: * Con disposizione transitoria.
-[^111]: Accettato nella votazione popolare del 12 feb. 2017, in vigore dal 1° gen. 2018 (DF del 30 set. 2016, DCF del 10 nov. 2016; RU 2017 6731; FF 2015 1717, 2016 6825, 2017 2961).
-[^112]: Accettato nella votazione popolare del 12 feb. 2017, in vigore dal 1° gen. 2018 (DF del 30 set. 2016, DCF del 10 nov. 2016; RU 2017 6731; FF 2015 1717, 2016 6825, 2017 2961).
-[^113]: Accettato nella votazione popolare del 28 nov. 2004, in vigore dal 1° gen. 2008 (DF del 3 ott. 2003, DCF del 26 gen. 2005, DCF del 7 nov. 2007 – RU 2007 5765; FF 2002 2065, 2003 5745, 2005 849).
-[^114]: Accettato nella votazione popolare del 28 nov. 2004, in vigore dal 1° gen. 2008 (DF del 3 ott. 2003, DCF del 26 gen. 2005, DCF del 7 nov. 2007 – RU 2007 5765; FF 2002 2065, 2003 5745, 2005 849).
-[^115]: Accettato nella votazione popolare del 9 feb. 2003, in vigore dal 1° ago. 2003 (DF del 4 ott. 2002, DCF del 25 mar. 2003, DF del 19 giu. 2003 – RU 2003 1949; FF 2001 4315 4511, 2002 5783, 2003 2713 3394 3401).
-[^116]: Accettato nella votazione popolare del 27 set. 2009, in vigore dal 27 set. 2009 (DF del 19 dic. 2008, DCF del 1° dic. 2009 – RU 2009 6409; FF 2008 2421 2437, 2009 13 7599).
-[^117]: Accettato nella votazione popolare del 9 feb. 2003 (DF 4 ott. 2002, DCF 25 mar. 2003 – RU 2003 1949; FF 2001 4315 4511, 2002 5783, 2003 2713). Abrogato nella votazione popolare del 27 set. 2009, con effetto dal 27 set. 2009 (DF del 19 dic. 2008, DCF del 1° dic. 2009 – RU 2009 6409; FF 2008 2421 2437, 2009 13 7599). Questo art. non è mai entrato in vigore nel testo del DF del 4 ott. 2002.
-[^118]: Accettato nella votazione popolare del 9 feb. 2003, in vigore per i cpv. 2 e 3 dal 1° ago. 2003 (DF 4 ott. 2002, DCF 25 mar. 2003, DF 19 giu. 2003 – RU 2003 1949; FF 2001 4315 4511, 2002 5783, 2003 2713 3394 3401). Il cpv. 1 non è mai entrato in vigore nel testo del DF del 4 ott. 2002.
-[^119]: Accettato nella votazione popolare del 27 set. 2009, in vigore dal 27 set. 2009 (DF del 19 dic. 2008, DCF del 1° dic. 2009 – RU 2009 6409; FF 2008 2421 2437, 2009 13 7599).
-[^120]: Accettata nella votazione popolare del 9 feb. 2003 (DF 4 ott. 2002, DCF 25 mar. 2003 – RU 2003 1949; FF 2001 4315 4511, 2002 5783, 2003 2713). Abrogata nella votazione popolare del 27 set. 2009, con effetto dal 27 set. 2009 (DF del 19 dic. 2008, DCF del 1° dic. 2009 – RU 2009 6409; FF 2008 2421 2437, 2009 13 7599). Questa lett. non è mai entrata in vigore nel testo del DF del 4 ott. 2002.
-[^121]: Accettata nella votazione popolare del 27 set. 2009, in vigore dal 27 set. 2009 (DF del 19 dic. 2008, DCF del 1° dic. 2009 – RU 2009 6409; FF 2008 2421 2437, 2009 13 7599).
-[^122]: Accettato nella votazione popolare del 9 feb. 2003, in vigore dal 1° ago. 2003 (DF 4 ott. 2002, DCF 25 mar. 2003, DF 19 giu. 2003 – RU 2003 1949; FF 2001 4315 4511, 2002 5783, 2003 2713 3394 3401).
-[^123]: Accettato nella votazione popolare del 9 feb. 2003, in vigore dal 1° ago. 2003 (DF 4 ott. 2002, DCF 25 mar. 2003, DF 19 giu. 2003 – RU 2003 1949; FF 2001 4315 4511, 2002 5783, 2003 2713 3394 3401).
-[^124]: Abrogato nella votazione popolare del 9 feb. 2003, con effetto dal 1° ago. 2003 (DF 4 ott. 2002, DCF 25 mar. 2003, DF 19 giu. 2003 – RU 2003 1949; FF 2001 4315 4511, 2002 5783, 2003 2713).
-[^125]: Accettato nella votazione popolare del 9 feb. 2003, in vigore dal 1° ago. 2003 (DF 4 ott. 2002, DCF 25 mar. 2003, DF 19 giu. 2003 – RU 2003 1949; FF 2001 4315 4511, 2002 5783, 2003 2713).
-[^126]: Accettata nella votazione popolare del 27 set. 2009, in vigore dal 27 set. 2009 (DF del 19 dic. 2008, DCF del 1° dic. 2009 – RU 2009 6409; FF 2008 2421 2437, 2009 13 7599).
-[^127]: Accettata nella votazione popolare del 27 set. 2009, in vigore dal 27 set. 2009 (DF del 19 dic. 2008, DCF del 1° dic. 2009 – RU 2009 6409; FF 2008 2421 2437, 2009 13 7599).
-[^128]: Accettato nella votazione popolare del 9 feb. 2003, in vigore dal 1° ago 2003, in vigore per le lett. a e d dal 1° ago. 2003 (DF 4 ott. 2002, DCF 25 mar. 2003, DF 19 giu. 2003 – RU 2003 1949; FF 2001 4315 4511, 2002 5783, 2003 2713 3394 3401).
-[^129]: Accettata nella votazione popolare del 2 dic. 2001, in vigore dal 2 dic. 2001 (DF del 22 giu. 2001, DCF del 4 feb. 2002 – RU 2002 241; FF 2000 4047, 2001 2093 2565, 2002 1101).
-[^130]: Accettato nella votazione popolare del 2 dic. 2001, in vigore dal 2 dic. 2001 (DF del 22 giu. 2001, DCF del 4 feb. 2002 – RU 2002 241; FF 2000 4047, 2001 2093 2565, 2002 1101).
-[^131]: Accettato nella votazione popolare del 7 feb. 1999, in vigore dal 1° gen. 2000 (DF del 9 ott. 1998, DCF del 2 mar. 1999 – RU 1999 1239; FF 1993 IV 501, 1994 III 1236, 1998 3787, 1999 2144 7589).
-[^132]: Accettato nella votazione popolare del 7 feb. 1999, in vigore dal 1° gen. 2000 (DF del 9 ott. 1998, DCF del 2 mar. 1999 – RU 1999 1239; FF 1993 IV 501, 1994 III 1236, 1998 3787, 1999 2144 7589).
-[^133]: Accettato nella votazione popolare del 12 mar. 2000, in vigore dal 1° gen. 2007 (DF dell’8 ott. 1999, DCF del 17 mag. 2000, DF del 8 mar. 2005 – RU 2002 3148, 2006 1059; FF 1997 I 1, 1999 7454, 2000 2656, 2001 3764).
-[^134]: Accettata nella votazione popolare del 9 feb. 2003 (DF 4 ott. 2002, DCF 25 mar. 2003 – RU 2003 1949; FF 2001 4315 4511, 2002 5783, 2003 2713). Abrogato nella votazione popolare del 27 set. 2009, con effetto dal 27 set. 2009 (DF del 19 dic. 2008, DCF del 1° dic. 2009 – RU 2009 6409; FF 2008 2421 2437, 2009 13 7599). Questo cpv. non è mai entrato in vigore nel testo del DF del 4 ott. 2002.
-[^135]: Accettato nella votazione popolare del 12 mar. 2000, in vigore per il cpv. 1 dal 1° apr. 2003, per i cpv. 2 e 3 dal 1° set. 2005 (DF dell’8 ott. 1999, DCF del 17 mag. 2000, DF del 24 set. 2002, DF del 2 mar. 2005 – RU 2002 3148, 2005 1475; FF 1997 I 1, 1999 7454, 2000 2656, 2001 3764 e 2004 4228).
-[^136]: Accettato nella votazione popolare del 3 mar. 2002, in vigore dal 3 mar. 2002 (DF del 5 ott. 2001, DCF del 26 apr. 2002 – RU 2002 885; FF 2000 2204, 2001 1035 5157, 2002 3320).
-[^137]: RS 741.01
-[^138]: RS 641.81
-[^139]: Accettato nella votazione popolare del 12 feb. 2017, in vigore dal 1° gen. 2018 (DF del 18 feb. 2015, DF del 30 set. 2016, DCF del 10 nov. 2016, DCF 13 apr. 2017; RU 2017 6731; FF 2015 1717, 2016 6825 7467, 2017 2961).
-[^140]: Accettato nella votazione popolare del 12 feb. 2017, in vigore dal 1° gen. 2018 (DF del 18 feb. 2015, DF del 30 set. 2016, DCF del 10 nov. 2016, DCF 13 apr. 2017; RU 2017 6731; FF 2015 1717, 2016 6825 7467, 2017 2961).
+[^89]: Accettato nella votazione popolare del 28 nov. 2010, in vigore dal 28 nov. 2010 (DF del 18 giu. 2010, DCF del 17 mag. 2011 – RU 2011 1199; FF 2008 1649, 2009 4427,2010 3171, 2011 2529).
+[^90]: Accettato nella votazione popolare del 28 nov. 2010, in vigore dal 28 nov. 2010 (DF del 18 giu. 2010, DCF del 17 mag. 2011 – RU 2011 1199; FF 2008 1649, 2009 4427, 2010 3171, 2011 2529).
+[^91]: * Con disposizione transitoria. Accettato nella votazione popolare del 9 feb. 2014, in vigore dal 9 feb. 2014 (DF del 27 set. 2013, DCF del 13 mag. 2014 – RU20141391;FF 2011 5663, 2012 3451, 2013 2756303, 2014 3511).
+[^92]: * Con disposizione transitoria.
+[^93]: Accettato nella votazione popolare del 12 mar. 2000, in vigore dal 1° gen. 2007 (DF dell’8 ott. 1999, DCF del 17 mag. 2000, DF del 8 mar. 2005 – RU 2002 3148, 2006 1059; FF 1997 I 1, 1999 7454, 2000 2656, 2001 3764).
+[^94]: Accettato nella votazione popolare del 12 mar. 2000, in vigore dal 1° apr. 2003 (DF dell’8 ott. 1999, DCF del 17 mag. 2000, DF del 24 set. 2002 – RU 2002 3148; FF 1997 I 1, 1999 7454, 2000 2656, 2001 3764).
+[^95]: Accettato nella votazione popolare del 28 nov. 2004, in vigore dal 1° gen. 2008 (DF del 3 ott. 2003, DCF del 26 gen. 2005, DCF del 7 nov. 2007 – RU 2007 5765; FF 2002 2065, 2003 5745, 2005 849).
+[^96]: Accettato nella votazione popolare dell’8 feb. 2004, in vigore dall’8 feb. 2004 (DF del 20 giu. 2003, DCF del 21 apr. 2004 – RU 2004 2341; FF 2000 2947, 2001 3063, 2003 3833, 2004 1935).
+[^97]: Accettato nella votazione popolare del 30 nov. 2008, in vigore dal 30 nov. 2008 (DF del 13 giu. 2008, DCF del 23 gen. 2009 – RU 2009 471; FF 2006 3529, 2007 4931, 2008 4577, 2009 483).
+[^98]: Accettato nella votazione popolare del 18 mag. 2014, in vigore dal 18 mag. 2014 (DCF del 20 feb. 2014 – RU 2014 2771; FF 2009 6127, 2011 3995, 2012 7765,2014 1611 5431).
+[^99]: Accettato nella votazione popolare del 2 dic. 2001, in vigore dal 2 dic. 2001 (DF del 22 giu. 2001, DCF del 4 feb. 2002 – RU 2002 241; FF 2000 4047, 2001 2093 2565, 2002 1101).
+[^100]: * Con disposizione transitoria.
+[^101]: Accettata nella votazione popolare del 28 nov. 2004, in vigore dal 1° gen. 2007 (DF del 19 mar. 2004, DCF del 26 gen. 2005, DCF del 2 feb. 2006 – RU 2006 1057; FF 2003 1361, 2004 1175, 2005 849).
+[^102]: Abrogata nella votazione popolare del 28 nov. 2004, con effetto dal 1° gen. 2007 (DF del 19 mar. 2004, DCF del 26 gen. 2005, DCF del 2 feb. 2006 – RU 2006 1057; FF 2003 1361, 2004 1175, 2005 849).
+[^103]: Accettato nella votazione popolare del 28 nov. 2004, in vigore dal 1° gen. 2008 (DF del 3 ott. 2003, DCF del 26 gen. 2005, DCF del 7 nov. 2007 – RU 2007 5765; FF 2002 2065, 2003 5745, 2005 849).
+[^104]: Accettato nella votazione popolare del 18 giu. 2023, in vigore dal 1° gen. 2024 (DF del 16 dic. 2022, DCF del 12 apr. 2023, DCF del 28 ago. 2023 – RU 2023 482; FF 2022 1700; 2023 970, 2015).
+[^105]: Accettato nella votazione popolare del 28 nov. 2004, in vigore dal 1° gen. 2007 (DF del 19 mar. 2004, DCF del 26 gen. 2005, DCF del 2 feb. 2006 – RU 2006 1057; FF 2003 1361, 2004 1175, 2005 849).
+[^106]: * Con disposizione transitoria.
+[^107]: Dal 1° gen. 2024 l’aliquota speciale per le prestazioni del settore alberghiero ammonta al 3,8 % (art. 25 cpv. 4 della L del 12 giu. 2009 sull’IVA; RS 641.20).
+[^108]: Dal 1° gen. 2024 l’aliquota normale ammonta al 8,1 % e l’aliquota ridotta al 2,6 % (art. 25 cpv. 1 e 2 della L del 12 giu. 2009 sull’IVA; RS 641.20).
+[^109]: Accettato nella votazione popolare del 9 feb. 2014, in vigore dal 1° gen. 2016 (DF del 20 giu. 2013, DCF del 13 mag. 2014, DCF del 2 giu. 2014, DCF del 6 giu. 2014 – RU 2015 645; FF 2010 5843, 2012 1283, 2013 4003 5646, 2014 3507 3511).
+[^110]: Accettato nella votazione popolare del 25 set. 2022, in vigore dal 1° gen. 2024 (DF del 17 dic. 2021, DCF del 9 dic. 2022, DCF del 20 feb. 2023; RU 2023 91; FF 2019 5179; 2021 2991; 2023 486).
+[^111]: Accettato nella votazione popolare del 25 set. 2022, in vigore dal 1° gen. 2024 (DF del 17 dic. 2021, DCF del 9 dic. 2022, DCF del 20 feb. 2023; RU 2023 91; FF 2019 5179; 2021 2991; 2023 486).
+[^112]: * Con disposizione transitoria.
+[^113]: Accettato nella votazione popolare del 12 feb. 2017, in vigore dal 1° gen. 2018 (DF del 30 set. 2016, DCF del 10 nov. 2016; RU 2017 6731; FF 2015 1717, 2016 6825, 2017 2961).
+[^114]: Accettato nella votazione popolare del 12 feb. 2017, in vigore dal 1° gen. 2018 (DF del 30 set. 2016, DCF del 10 nov. 2016; RU 2017 6731; FF 2015 1717, 2016 6825, 2017 2961).
+[^115]: Accettato nella votazione popolare del 28 nov. 2004, in vigore dal 1° gen. 2008 (DF del 3 ott. 2003, DCF del 26 gen. 2005, DCF del 7 nov. 2007 – RU 2007 5765; FF 2002 2065, 2003 5745, 2005 849).
+[^116]: Accettato nella votazione popolare del 28 nov. 2004, in vigore dal 1° gen. 2008 (DF del 3 ott. 2003, DCF del 26 gen. 2005, DCF del 7 nov. 2007 – RU 2007 5765; FF 2002 2065, 2003 5745, 2005 849).
+[^117]: Accettato nella votazione popolare del 9 feb. 2003, in vigore dal 1° ago. 2003 (DF del 4 ott. 2002, DCF del 25 mar. 2003, DF del 19 giu. 2003 – RU 2003 1949; FF 2001 4315 4511, 2002 5783, 2003 2713 3394 3401).
+[^118]: Accettato nella votazione popolare del 27 set. 2009, in vigore dal 27 set. 2009 (DF del 19 dic. 2008, DCF del 1° dic. 2009 – RU 2009 6409; FF 2008 2421 2437, 2009 13 7599).
+[^119]: Accettato nella votazione popolare del 9 feb. 2003 (DF 4 ott. 2002, DCF 25 mar. 2003 – RU 2003 1949; FF 2001 4315 4511, 2002 5783, 2003 2713). Abrogato nella votazione popolare del 27 set. 2009, con effetto dal 27 set. 2009 (DF del 19 dic. 2008, DCF del 1° dic. 2009 – RU 2009 6409; FF 2008 2421 2437, 2009 13 7599). Questo art. non è mai entrato in vigore nel testo del DF del 4 ott. 2002.
+[^120]: Accettato nella votazione popolare del 9 feb. 2003, in vigore per i cpv. 2 e 3 dal 1° ago. 2003 (DF 4 ott. 2002, DCF 25 mar. 2003, DF 19 giu. 2003 – RU 2003 1949; FF 2001 4315 4511, 2002 5783, 2003 2713 3394 3401). Il cpv. 1 non è mai entrato in vigore nel testo del DF del 4 ott. 2002.
+[^121]: Accettato nella votazione popolare del 27 set. 2009, in vigore dal 27 set. 2009 (DF del 19 dic. 2008, DCF del 1° dic. 2009 – RU 2009 6409; FF 2008 2421 2437, 2009 13 7599).
+[^122]: Accettata nella votazione popolare del 9 feb. 2003 (DF 4 ott. 2002, DCF 25 mar. 2003 – RU 2003 1949; FF 2001 4315 4511, 2002 5783, 2003 2713). Abrogata nella votazione popolare del 27 set. 2009, con effetto dal 27 set. 2009 (DF del 19 dic. 2008, DCF del 1° dic. 2009 – RU 2009 6409; FF 2008 2421 2437, 2009 13 7599). Questa lett. non è mai entrata in vigore nel testo del DF del 4 ott. 2002.
+[^123]: Accettata nella votazione popolare del 27 set. 2009, in vigore dal 27 set. 2009 (DF del 19 dic. 2008, DCF del 1° dic. 2009 – RU 2009 6409; FF 2008 2421 2437, 2009 13 7599).
+[^124]: Accettato nella votazione popolare del 9 feb. 2003, in vigore dal 1° ago. 2003 (DF 4 ott. 2002, DCF 25 mar. 2003, DF 19 giu. 2003 – RU 2003 1949; FF 2001 4315 4511, 2002 5783, 2003 2713 3394 3401).
+[^125]: Accettato nella votazione popolare del 9 feb. 2003, in vigore dal 1° ago. 2003 (DF 4 ott. 2002, DCF 25 mar. 2003, DF 19 giu. 2003 – RU 2003 1949; FF 2001 4315 4511, 2002 5783, 2003 2713 3394 3401).
+[^126]: Abrogato nella votazione popolare del 9 feb. 2003, con effetto dal 1° ago. 2003 (DF 4 ott. 2002, DCF 25 mar. 2003, DF 19 giu. 2003 – RU 2003 1949; FF 2001 4315 4511, 2002 5783, 2003 2713).
+[^127]: Accettato nella votazione popolare del 9 feb. 2003, in vigore dal 1° ago. 2003 (DF 4 ott. 2002, DCF 25 mar. 2003, DF 19 giu. 2003 – RU 2003 1949; FF 2001 4315 4511, 2002 5783, 2003 2713).
+[^128]: Accettata nella votazione popolare del 27 set. 2009, in vigore dal 27 set. 2009 (DF del 19 dic. 2008, DCF del 1° dic. 2009 – RU 2009 6409; FF 2008 2421 2437, 2009 13 7599).
+[^129]: Accettata nella votazione popolare del 27 set. 2009, in vigore dal 27 set. 2009 (DF del 19 dic. 2008, DCF del 1° dic. 2009 – RU 2009 6409; FF 2008 2421 2437, 2009 13 7599).
+[^130]: Accettato nella votazione popolare del 9 feb. 2003, in vigore dal 1° ago 2003, in vigore per le lett. a e d dal 1° ago. 2003 (DF 4 ott. 2002, DCF 25 mar. 2003, DF 19 giu. 2003 – RU 2003 1949; FF 2001 4315 4511, 2002 5783, 2003 2713 3394 3401).
+[^131]: Accettata nella votazione popolare del 2 dic. 2001, in vigore dal 2 dic. 2001 (DF del 22 giu. 2001, DCF del 4 feb. 2002 – RU 2002 241; FF 2000 4047, 2001 2093 2565, 2002 1101).
+[^132]: Accettato nella votazione popolare del 2 dic. 2001, in vigore dal 2 dic. 2001 (DF del 22 giu. 2001, DCF del 4 feb. 2002 – RU 2002 241; FF 2000 4047, 2001 2093 2565, 2002 1101).
+[^133]: Accettato nella votazione popolare del 7 feb. 1999, in vigore dal 1° gen. 2000 (DF del 9 ott. 1998, DCF del 2 mar. 1999 – RU 1999 1239; FF 1993 IV 501, 1994 III 1236, 1998 3787, 1999 2144 7589).
+[^134]: Accettato nella votazione popolare del 7 feb. 1999, in vigore dal 1° gen. 2000 (DF del 9 ott. 1998, DCF del 2 mar. 1999 – RU 1999 1239; FF 1993 IV 501, 1994 III 1236, 1998 3787, 1999 2144 7589).
+[^135]: Accettato nella votazione popolare del 12 mar. 2000, in vigore dal 1° gen. 2007 (DF dell’8 ott. 1999, DCF del 17 mag. 2000, DF del 8 mar. 2005 – RU 2002 3148, 2006 1059; FF 1997 I 1, 1999 7454, 2000 2656, 2001 3764).
+[^136]: Accettata nella votazione popolare del 9 feb. 2003 (DF 4 ott. 2002, DCF 25 mar. 2003 – RU 2003 1949; FF 2001 4315 4511, 2002 5783, 2003 2713). Abrogato nella votazione popolare del 27 set. 2009, con effetto dal 27 set. 2009 (DF del 19 dic. 2008, DCF del 1° dic. 2009 – RU 2009 6409; FF 2008 2421 2437, 2009 13 7599). Questo cpv. non è mai entrato in vigore nel testo del DF del 4 ott. 2002.
+[^137]: Accettato nella votazione popolare del 12 mar. 2000, in vigore per il cpv. 1 dal 1° apr. 2003, per i cpv. 2 e 3 dal 1° set. 2005 (DF dell’8 ott. 1999, DCF del 17 mag. 2000, DF del 24 set. 2002, DF del 2 mar. 2005 – RU 2002 3148, 2005 1475; FF 1997 I 1, 1999 7454, 2000 2656, 2001 3764 e 2004 4228).
+[^138]: Accettato nella votazione popolare del 3 mar. 2002, in vigore dal 3 mar. 2002 (DF del 5 ott. 2001, DCF del 26 apr. 2002 – RU 2002 885; FF 2000 2204, 2001 1035 5157, 2002 3320).
+[^139]: RS 741.01
+[^140]: RS 641.81
 [^141]: Accettato nella votazione popolare del 12 feb. 2017, in vigore dal 1° gen. 2018 (DF del 18 feb. 2015, DF del 30 set. 2016, DCF del 10 nov. 2016, DCF 13 apr. 2017; RU 2017 6731; FF 2015 1717, 2016 6825 7467, 2017 2961).
 [^142]: Accettato nella votazione popolare del 12 feb. 2017, in vigore dal 1° gen. 2018 (DF del 18 feb. 2015, DF del 30 set. 2016, DCF del 10 nov. 2016, DCF 13 apr. 2017; RU 2017 6731; FF 2015 1717, 2016 6825 7467, 2017 2961).
-[^143]: Accettato nella votazione popolare del 9 feb. 2014, in vigore dal 1° gen. 2016 (DF del 20 giu. 2013, DCF 13 mag. 2014, DCF 2 giu. 2014, DCF 6 giu. 2014 – RU 2015 645; FF 2010 5843, 2012 1283, 2013 4003 5646, 2014 3507 3511).
-[^144]: L’art. 106 ha un nuovo testo dall’11 mar. 2012, le disp. trans. sono prive d’oggetto.
-[^145]: RS 822.11
-[^146]: Abrogato nella votazione popolare del 28 nov. 2004, con effetto dal 1° gen. 2008 (DF del 3 ott. 2003, DCF del 26 gen. 2005, DCF del 7 nov. 2007 – RU 2007 5765; FF 2002 2065, 2003 5745, 2005 849).
-[^147]: L’art. 126 ha un nuovo testo dal 2 dic. 2001, le disp. trans. sono prive d’oggetto.
-[^148]: Accettato nella votazione popolare del 4 mar. 2018, in vigore dal 1° gen. 2021 (DF del 16. giu. 2017, DCF del 13 feb. 2019 – RU 2019 769; FF 2016 5609, 2017 3611, 2018 2297).
-[^149]: Accettato nella votazione popolare del 28 nov. 2004, in vigore dal 1° gen. 2007 (DF del 19 mar. 2004, DCF del 26 gen. 2005, DCF del 2 feb. 2006 – RU 2006 1057; FF 2003 1361, 2004 1175, 2005 849).
-[^150]: Accettato nella votazione popolare del 26 set. 2009, in vigore dal 1° gen. 2011 (DF del 13 giu. 2008 e del 12 giu. 2009, DCF del 7 set. 2010 – RU 2010 3821; FF 2005 4151, 2008 4573, 2009 3753 3759 3761 7599).
-[^151]: Accettato nella votazione popolare del 4 mar. 2018, in vigore dal 1° gen. 2021 (DF del 16. giu. 2017, DCF del 13 feb. 2019 – RU 2019 769; FF 2016 5609, 2017 3611, 2018 2297).
+[^143]: Accettato nella votazione popolare del 12 feb. 2017, in vigore dal 1° gen. 2018 (DF del 18 feb. 2015, DF del 30 set. 2016, DCF del 10 nov. 2016, DCF 13 apr. 2017; RU 2017 6731; FF 2015 1717, 2016 6825 7467, 2017 2961).
+[^144]: Accettato nella votazione popolare del 12 feb. 2017, in vigore dal 1° gen. 2018 (DF del 18 feb. 2015, DF del 30 set. 2016, DCF del 10 nov. 2016, DCF 13 apr. 2017; RU 2017 6731; FF 2015 1717, 2016 6825 7467, 2017 2961).
+[^145]: Accettato nella votazione popolare del 9 feb. 2014, in vigore dal 1° gen. 2016 (DF del 20 giu. 2013, DCF 13 mag. 2014, DCF 2 giu. 2014, DCF 6 giu. 2014 – RU 2015 645; FF 2010 5843, 2012 1283, 2013 4003 5646, 2014 3507 3511).
+[^146]: L’art. 106 ha un nuovo testo dall’11 mar. 2012, le disp. trans. sono prive d’oggetto.
+[^147]: RS 822.11
+[^148]: Abrogato nella votazione popolare del 28 nov. 2004, con effetto dal 1° gen. 2008 (DF del 3 ott. 2003, DCF del 26 gen. 2005, DCF del 7 nov. 2007 – RU 2007 5765; FF 2002 2065, 2003 5745, 2005 849).
+[^149]: L’art. 126 ha un nuovo testo dal 2 dic. 2001, le disp. trans. sono prive d’oggetto.
+[^150]: Accettato nella votazione popolare del 4 mar. 2018, in vigore dal 1° gen. 2021 (DF del 16. giu. 2017, DCF del 13 feb. 2019 – RU 2019 769; FF 2016 5609, 2017 3611, 2018 2297).
+[^151]: Accettato nella votazione popolare del 28 nov. 2004, in vigore dal 1° gen. 2007 (DF del 19 mar. 2004, DCF del 26 gen. 2005, DCF del 2 feb. 2006 – RU 2006 1057; FF 2003 1361, 2004 1175, 2005 849).
 [^152]: Accettato nella votazione popolare del 26 set. 2009, in vigore dal 1° gen. 2011 (DF del 13 giu. 2008 e del 12 giu. 2009, DCF del 7 set. 2010 – RU 2010 3821; FF 2005 4151, 2008 4573, 2009 3753 3759 3761 7599).
-[^153]: RS 641.20
-[^154]: Accettato nella votazione popolare del 9 feb. 2014, in vigore dal 1° gen. 2016 (DF del 20 giu. 2013, DCF 13 mag. 2014, DCF 2 giu. 2014, DCF 6 giu. 2014 – RU 2015 645; FF 2010 5843, 2012 1283, 2013 4003 5646, 2014 3507 3511).
-[^155]: Accettato nella votazione popolare del 9 feb. 2014, in vigore dal 1° gen. 2016 (DF del 20 giu. 2013, DCF 13 mag. 2014, DCF 2 giu. 2014, DCF 6 giu. 2014 – RU 2015 645; FF 2010 5843, 2012 1283, 2013 4003 5646, 2014 3507 3511).
-[^156]: Abrogato dalla votazione popolare del 4 mar. 2018, con effetto dal 1° gen. 2021 (DF del 16. giu. 2017, DCF del 13 feb. 2019 – RU 2019 769; FF 2016 5609, 2017 3611, 2018 2297).
-[^157]: Abrogato nella votazione popolare del 28 nov. 2004, con effetto dal 1° gen. 2008 (DF del 3 ott. 2003, DCF del 26 gen. 2005, DCF del 7 nov. 2007 – RU 2007 5765; FF 2002 2065, 2003 5745, 2005 849).
-[^158]: Accettato nella votazione popolare del 3 mar. 2002, in vigore dal 3 mar. 2002 (DF del 5 ott. 2001, DCF del 26 apr. 2002 – RU 2002 885; FF 2000 2204, 2001 1035 5157, 2002 3320).
-[^159]: RS 0.120
-[^160]: Accettato nella votazione popolare del 28 nov. 2004, in vigore dal 1° gen. 2008 (DF del 3 ott. 2003, DCF del 26 gen. 2005, DCF del 7 nov. 2007 – RU 2007 5765; FF 2002 2065, 2003 5745, 2005 849).
-[^161]: RU 2007 5765
-[^162]: RS 831.20
-[^163]: L’art. 83 ha un nuovo testo. Accettato nella votazione popolare del 28 nov. 2004, in vigore dal 1° gen. 2008 (DF del 3 ott. 2003, DCF del 26 gen. 2005, DCF del 7 nov. 2007 – RU 2007 5765; FF 2002 2065, 2003 5745, 2005 849).
-[^164]: RS 725.113.11
-[^165]: RU 2007 5765
-[^166]: Accettato nella votazione popolare del 28 nov. 2004, in vigore dal 1° gen. 2008 (DF del 3 ott. 2003, DCF del 26 gen. 2005, DCF del 7 nov. 2007 – RU 2007 5765; FF 2002 2065, 2003 5745, 2005 849).
+[^153]: Accettato nella votazione popolare del 4 mar. 2018, in vigore dal 1° gen. 2021 (DF del 16. giu. 2017, DCF del 13 feb. 2019 – RU 2019 769; FF 2016 5609, 2017 3611, 2018 2297).
+[^154]: Accettato nella votazione popolare del 26 set. 2009, in vigore dal 1° gen. 2011 (DF del 13 giu. 2008 e del 12 giu. 2009, DCF del 7 set. 2010 – RU 2010 3821; FF 2005 4151, 2008 4573, 2009 3753 3759 3761 7599).
+[^155]: RS 641.20
+[^156]: Accettato nella votazione popolare del 9 feb. 2014, in vigore dal 1° gen. 2016 (DF del 20 giu. 2013, DCF 13 mag. 2014, DCF 2 giu. 2014, DCF 6 giu. 2014 – RU 2015 645; FF 2010 5843, 2012 1283, 2013 4003 5646, 2014 3507 3511).
+[^157]: Accettato nella votazione popolare del 9 feb. 2014, in vigore dal 1° gen. 2016 (DF del 20 giu. 2013, DCF 13 mag. 2014, DCF 2 giu. 2014, DCF 6 giu. 2014 – RU 2015 645; FF 2010 5843, 2012 1283, 2013 4003 5646, 2014 3507 3511).
+[^158]: Abrogato dalla votazione popolare del 4 mar. 2018, con effetto dal 1° gen. 2021 (DF del 16. giu. 2017, DCF del 13 feb. 2019 – RU 2019 769; FF 2016 5609, 2017 3611, 2018 2297).
+[^159]: Abrogato nella votazione popolare del 28 nov. 2004, con effetto dal 1° gen. 2008 (DF del 3 ott. 2003, DCF del 26 gen. 2005, DCF del 7 nov. 2007 – RU 2007 5765; FF 2002 2065, 2003 5745, 2005 849).
+[^160]: Accettato nella votazione popolare del 3 mar. 2002, in vigore dal 3 mar. 2002 (DF del 5 ott. 2001, DCF del 26 apr. 2002 – RU 2002 885; FF 2000 2204, 2001 1035 5157, 2002 3320).
+[^161]: RS 0.120
+[^162]: Accettato nella votazione popolare del 28 nov. 2004, in vigore dal 1° gen. 2008 (DF del 3 ott. 2003, DCF del 26 gen. 2005, DCF del 7 nov. 2007 – RU 2007 5765; FF 2002 2065, 2003 5745, 2005 849).
+[^163]: RU 2007 5765
+[^164]: RS 831.20
+[^165]: L’art. 83 ha un nuovo testo. Accettato nella votazione popolare del 28 nov. 2004, in vigore dal 1° gen. 2008 (DF del 3 ott. 2003, DCF del 26 gen. 2005, DCF del 7 nov. 2007 – RU 2007 5765; FF 2002 2065, 2003 5745, 2005 849).
+[^166]: RS 725.113.11
 [^167]: RU 2007 5765
 [^168]: Accettato nella votazione popolare del 28 nov. 2004, in vigore dal 1° gen. 2008 (DF del 3 ott. 2003, DCF del 26 gen. 2005, DCF del 7 nov. 2007 – RU 2007 5765; FF 2002 2065, 2003 5745, 2005 849).
-[^169]: RS 831.10
-[^170]: Questa cifra non è stata utilizzata.
-[^171]: Accettato nella votazione popolare del 27 nov. 2005, in vigore dal 27 nov. 2005 (DF del 17 giu. 2005, DCF del 19 gen. 2006 – RU 2006 89; FF 2003 6017, 2004 4365, 2005 3637, 2006 973).
-[^172]: Accettato nella votazione popolare del 28 nov. 2010, in vigore dal 28 nov. 2010 (DF del 18 giu. 2010, DCF del 17 mag. 2011 – RU 2011 1199; FF 2008 1649, 2009 4427, 2010 3171, 2011 2529).
-[^173]: Accettato nella votazione popolare dell’11 mar. 2012, in vigore dall’11 mar. 2012 (DF del 17 giu. 2011, DCF del 20 giu. 2012 – RU 2012 3627; FF 2008 955 7597, 2011 4317, 2012 5909).
-[^174]: Accettato nella votazione popolare del 3 mar. 2013, in vigore dal 3 mar. 2013 (DCF del 15 nov. 2012 e 30 apr. 2013 – RU 2013 1303; FF 2006 8055, 2008 2225, 2009 265, 2012 8099, 2013 2619).
-[^175]: Accettato nella votazione popolare del 9 feb. 2014, in vigore dal 9 feb. 2014 (DF del 27 set. 2013, DCF del 13 mag. 2014 – RU20141391;FF 2011 5663, 2012 3451,2013 2756303,2014 3511).
-[^176]: Accettato nella votazione popolare del 7 mar. 2001, in vigore dal 7 mar. 2021 (DF del 19 giu. 2020, DCF 31 mag. 2021 – RU 2021 310; FF 2017 5515; 2019 2519; 2020 4923; 2021 1185).
-[^177]: Accettato nella votazione popolare del 28 nov. 2021, in vigore dal 28 nov. 2021 (DF del 18 giu. 2021, DCF dell’11 apr. 2022 – RU 2022 240; FF 2017 6626; 2018 6465; 2021 1488, 2022 894).
-[^178]: Accettato nella votazione popolare del 13 feb. 2022, in vigore dal 13 feb. 2022 (DF del 1° ott. 2021, DCF dell’11 apr. 2022 – RU 2022 241; FF 2019 5707; 2020 6165; 2021 2315; 2022 895).
-[^179]: Accettato nella votazione popolare del 18 giu. 2023, in vigore dal 1° gen. 2024 (DF del 16 dic. 2022, DCF del 12 apr. 2023, DCF del 28 ago. 2023 – RU 2023 482; FF 2022 1700; 2023 970, 2015).
-[^180]: Accettato nella votazione popolare del 3 mar. 2024, in vigore dal 3 mar. 2024 (DF del 17 mar. 2023, DCF del 7 mag. 2024 – RU 2024 197; FF 2021 1505; 2022 1485; 2023 781; 2024 996).
-[^181]: DF del 28 set. 1999 (RU 1999 2555; FF 1999 6784).
-[^182]: [RS 1 3; RU 1949 1544 art. 2, 1951 619 art. 2, 1957 1065 art. 2, 1958 375 art. 2 804 art. 2 806 art. 2, 1959 234 art. 2 933 art. 2, 1961 498 art. 2, 1962 803 art. 2 1717 art. 2 1888, 1964 93 art. 2, 1966 1714 art. 2, 1969 1267 art. 2, 1970 1653 art. 2, 1971 329 art. 2 905 art. 2 907 art. 2, 1972 1681 art. 2 1684 art. 2, 1973 429 art. 2 n. I a IV 1049 art. 2 1455, 1974 721 art. 2 n. 1, 1975 1205 art. 2, 1976 713 715 2003, 1977 807 art. 2 1849 2228 2230, 1978 212 484 1578 n. I e II, 1979 678, 1980 380, 1981 1243 1244, 1982 138, 1983 240 444, 1984 290, 1985 150 151 658 659 1025 n. I e II, 1026 n. I e II 1648, 1987 282 art. 2 cpv. 2 1125, 1988 art. 1, cpv. 2, 1991 246 247 art. 1, cpv. 2 1122 1578, 1992 1579 art. 2, cpv. 2, 1993 3040 3041 art. 1, cpv. 2, 1994 258 n. I e II 263 n. I e II 265 267 n. II 1096 1097 1099 1101 art. 1, cpv. 2, 1995 1455, 1996 1490 a 1492 2502, 1998 918 2031, 1999 741 743 1239 1341]
-[^183]: Art. 105
-[^184]: Art. 86 cpv. 2
-[^185]: Ora art. 139b
+[^169]: RU 2007 5765
+[^170]: Accettato nella votazione popolare del 28 nov. 2004, in vigore dal 1° gen. 2008 (DF del 3 ott. 2003, DCF del 26 gen. 2005, DCF del 7 nov. 2007 – RU 2007 5765; FF 2002 2065, 2003 5745, 2005 849).
+[^171]: RS 831.10
+[^172]: Questa cifra non è stata utilizzata.
+[^173]: Accettato nella votazione popolare del 27 nov. 2005, in vigore dal 27 nov. 2005 (DF del 17 giu. 2005, DCF del 19 gen. 2006 – RU 2006 89; FF 2003 6017, 2004 4365, 2005 3637, 2006 973).
+[^174]: Accettato nella votazione popolare del 28 nov. 2010, in vigore dal 28 nov. 2010 (DF del 18 giu. 2010, DCF del 17 mag. 2011 – RU 2011 1199; FF 2008 1649, 2009 4427, 2010 3171, 2011 2529).
+[^175]: Accettato nella votazione popolare dell’11 mar. 2012, in vigore dall’11 mar. 2012 (DF del 17 giu. 2011, DCF del 20 giu. 2012 – RU 2012 3627; FF 2008 955 7597, 2011 4317, 2012 5909).
+[^176]: Accettato nella votazione popolare del 3 mar. 2013, in vigore dal 3 mar. 2013 (DCF del 15 nov. 2012 e 30 apr. 2013 – RU 2013 1303; FF 2006 8055, 2008 2225, 2009 265, 2012 8099, 2013 2619).
+[^177]: Accettato nella votazione popolare del 9 feb. 2014, in vigore dal 9 feb. 2014 (DF del 27 set. 2013, DCF del 13 mag. 2014 – RU20141391;FF 2011 5663, 2012 3451,2013 2756303,2014 3511).
+[^178]: Accettato nella votazione popolare del 7 mar. 2001, in vigore dal 7 mar. 2021 (DF del 19 giu. 2020, DCF 31 mag. 2021 – RU 2021 310; FF 2017 5515; 2019 2519; 2020 4923; 2021 1185).
+[^179]: Accettato nella votazione popolare del 28 nov. 2021, in vigore dal 28 nov. 2021 (DF del 18 giu. 2021, DCF dell’11 apr. 2022 – RU 2022 240; FF 2017 6626; 2018 6465; 2021 1488, 2022 894).
+[^180]: Accettato nella votazione popolare del 13 feb. 2022, in vigore dal 13 feb. 2022 (DF del 1° ott. 2021, DCF dell’11 apr. 2022 – RU 2022 241; FF 2019 5707; 2020 6165; 2021 2315; 2022 895).
+[^181]: Accettato nella votazione popolare del 18 giu. 2023, in vigore dal 1° gen. 2024 (DF del 16 dic. 2022, DCF del 12 apr. 2023, DCF del 28 ago. 2023 – RU 2023 482; FF 2022 1700; 2023 970, 2015).
+[^182]: Accettato nella votazione popolare del 3 mar. 2024, in vigore dal 3 mar. 2024 (DF del 17 mar. 2023, DCF del 7 mag. 2024 – RU 2024 197; FF 2021 1505; 2022 1485; 2023 781; 2024 996).
+[^183]: DF del 28 set. 1999 (RU 1999 2555; FF 1999 6784).
+[^184]: [RS 1 3; RU 1949 1544 art. 2, 1951 619 art. 2, 1957 1065 art. 2, 1958 375 art. 2 804 art. 2 806 art. 2, 1959 234 art. 2 933 art. 2, 1961 498 art. 2, 1962 803 art. 2 1717 art. 2 1888, 1964 93 art. 2, 1966 1714 art. 2, 1969 1267 art. 2, 1970 1653 art. 2, 1971 329 art. 2 905 art. 2 907 art. 2, 1972 1681 art. 2 1684 art. 2, 1973 429 art. 2 n. I a IV 1049 art. 2 1455, 1974 721 art. 2 n. 1, 1975 1205 art. 2, 1976 713 715 2003, 1977 807 art. 2 1849 2228 2230, 1978 212 484 1578 cifra I e II, 1979 678, 1980 380, 1981 1243 1244, 1982 138, 1983 240 444, 1984 290, 1985 150 151 658 659 1025 n. I e II, 1026 cifra I e II 1648, 1987 282 art. 2 cpv. 2 1125, 1988 art. 1, cpv. 2, 1991 246 247 art. 1, cpv. 2 1122 1578, 1992 1579 art. 2, cpv. 2, 1993 3040 3041 art. 1, cpv. 2, 1994 258 cifra I e II 263 cifra I e II 265 267 cifra II n. 1096 1097 1099 1101 art. 1, cpv. 2, 1995 1455, 1996 1490 a 1492 2502, 1998 918 2031, 1999 741 743 1239 1341]
+[^185]: Art. 105
+[^186]: Art. 86 cpv. 2
+[^187]: Ora art. 139b
