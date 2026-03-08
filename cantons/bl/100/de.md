@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "100"
 title: "Verfassung des Kantons Basel-Landschaft"
 lang: "de"
-version: "2023-11-20"
-source: "https://bl.clex.ch/api/de/texts_of_law/100/versions/3853/show_as_json"
+version: "2026-03-09"
+source: "https://bl.clex.ch/api/de/texts_of_law/100/versions/4531/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3696"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verfassung<br>des Kantons Basel-Landschaft
 
-Vom 17.05.1984 (Stand 20.11.2023)
+Vom 17.05.1984 (Stand 09.03.2026)
 
 Das Baselbieter Volk,
 
@@ -1049,11 +1049,17 @@ medizinischen Lehre und ordnet die Ausübung der Heilberufe.
 
 <sup>4</sup> Der Kanton fördert die Anwendung umweltgerechter Technologien.
 
-###### § 113 Abwässer und Abfälle
+###### § 113 Rohstoffe, Abfälle, Abwasser \*
 
-<sup>1</sup> Kanton und Gemeinden sorgen für eine umweltgerechte Ableitung der Abwässer und Abfallbeseitigung. Der Verursacher ist mitverantwortlich.
+<sup>1</sup> Kanton und Gemeinden schaffen günstige Rahmenbedingungen, die: \*
 
-<sup>2</sup> Abfälle sind der Wiederverwertung zuzuführen, sofern dies möglich und sinnvoll ist.
+- a. \* einen schonenden Umgang mit Rohstoffen, Materialien und Gütern fördern und zur Schliessung von Stoffkreisläufen führen;
+- b. \* eine umweltgerechte Abwasserwirtschaft und -behandlung gewährleisten.
+
+<sup>2</sup> Sie treffen Massnahmen, damit: \*
+
+- a. \* Abfälle vermieden sowie die Wiederverwendung und die stoffliche Verwertung von Materialien und Gütern gefördert werden;
+- b. \* Abwasser möglichst vermieden wird und das anfallende, verschmutzte Abwasser stofflich und energetisch genutzt sowie Nährstoffkreisläufe sinnvoll geschlossen werden können.
 
 ###### § 114 Wasserversorgung
 
@@ -1410,7 +1416,7 @@ GS 29.276
 
 # Anhänge
 
-- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/19894)
+- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/27390)
 
 # Änderungstabelle - Nach Beschlussdatum
 
@@ -1555,6 +1561,13 @@ GS 29.276
 | 19.11.2023 | 20.11.2023 | § 131 Abs. 1, Bst. i. | geändert | GS 2023.111 |
 | 19.11.2023 | 20.11.2023 | § 131 Abs. 1, Bst. j. | eingefügt | GS 2023.111 |
 | 19.11.2023 | 20.11.2023 | Anhang 1 | Inhalt geändert | GS 2023.111 |
+| 08.03.2026 | 09.03.2026 | § 113 | Titel geändert | 2026.028 |
+| 08.03.2026 | 09.03.2026 | § 113 Abs. 1 | geändert | 2026.028 |
+| 08.03.2026 | 09.03.2026 | § 113 Abs. 1, Bst. a. | eingefügt | 2026.028 |
+| 08.03.2026 | 09.03.2026 | § 113 Abs. 1, Bst. b. | eingefügt | 2026.028 |
+| 08.03.2026 | 09.03.2026 | § 113 Abs. 2 | geändert | 2026.028 |
+| 08.03.2026 | 09.03.2026 | § 113 Abs. 2, Bst. a. | eingefügt | 2026.028 |
+| 08.03.2026 | 09.03.2026 | § 113 Abs. 2, Bst. b. | eingefügt | 2026.028 |
 
 # Änderungstabelle - Nach Paragraf
 
@@ -1673,6 +1686,13 @@ GS 29.276
 | § 106a Abs. 2 | 09.02.2014 | 01.03.2014 | geändert | GS 2014.023 |
 | § 106a Abs. 4 | 09.02.2014 | 01.03.2014 | geändert | GS 2014.023 |
 | § 106a Abs. 5 | 09.02.2014 | 01.03.2014 | eingefügt | GS 2014.023 |
+| § 113 | 08.03.2026 | 09.03.2026 | Titel geändert | 2026.028 |
+| § 113 Abs. 1 | 08.03.2026 | 09.03.2026 | geändert | 2026.028 |
+| § 113 Abs. 1, Bst. a. | 08.03.2026 | 09.03.2026 | eingefügt | 2026.028 |
+| § 113 Abs. 1, Bst. b. | 08.03.2026 | 09.03.2026 | eingefügt | 2026.028 |
+| § 113 Abs. 2 | 08.03.2026 | 09.03.2026 | geändert | 2026.028 |
+| § 113 Abs. 2, Bst. a. | 08.03.2026 | 09.03.2026 | eingefügt | 2026.028 |
+| § 113 Abs. 2, Bst. b. | 08.03.2026 | 09.03.2026 | eingefügt | 2026.028 |
 | § 118 Abs. 3 | 13.02.2014 | 01.01.2015 | eingefügt | GS 2014.059 |
 | § 121 Abs. 4 | 05.06.2005 | 06.06.2005 | eingefügt | GS 35.892 |
 | § 124 | 11.06.1998 | 01.01.1999 | totalrevidiert | GS 33.498 |
