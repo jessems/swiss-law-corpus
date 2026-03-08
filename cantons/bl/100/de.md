@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "100"
 title: "Verfassung des Kantons Basel-Landschaft"
 lang: "de"
-version: "2023-11-20"
-source: "https://www.lexfind.ch/tolv/252334/de"
+version: "2026-03-09"
+source: "https://www.lexfind.ch/tolv/261080/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3696"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Verfassung
 des Kantons Basel-Landschaft
-Vom 17. Mai 1984 (Stand 20. November 2023)
+Vom 17. Mai 1984 (Stand 9. März 2026)
 Das Baselbieter Volk,
 eingedenk seiner Verantwortung vor Gott für Mensch, Gemeinschaft und Umwelt, im Willen, Freiheit und Recht im Rahmen seiner demokratischen Tradition
 und Ordnung zu schützen, gewiss, dass die Stärke des Volkes sich misst am
@@ -1532,11 +1532,19 @@ Der Kanton fördert die Anwendung umweltgerechter Technologien.
 3
 
 § 113
-Abwässer und Abfälle
+Rohstoffe, Abfälle, Abwasser *
 1
-Kanton und Gemeinden sorgen für eine umweltgerechte Ableitung der Abwässer und Abfallbeseitigung. Der Verursacher ist mitverantwortlich.
+Kanton und Gemeinden schaffen günstige Rahmenbedingungen, die: *
+a. * einen schonenden Umgang mit Rohstoffen, Materialien und Gütern fördern und zur Schliessung von Stoffkreisläufen führen;
+*
+b.
+eine umweltgerechte Abwasserwirtschaft und -behandlung gewährleisten.
 2
-Abfälle sind der Wiederverwertung zuzuführen, sofern dies möglich und sinnvoll ist.
+Sie treffen Massnahmen, damit: *
+a. * Abfälle vermieden sowie die Wiederverwendung und die stoffliche Verwertung von Materialien und Gütern gefördert werden;
+b. * Abwasser möglichst vermieden wird und das anfallende, verschmutzte
+Abwasser stofflich und energetisch genutzt sowie Nährstoffkreisläufe
+sinnvoll geschlossen werden können.
 § 114
 Wasserversorgung
 1
@@ -1554,12 +1562,6 @@ Der Kanton erlässt ein Konzept, das die Grundsätze der kantonalen Energiepolit
 Nachbarschaft keine Atomkraftwerke nach dem Prinzip der Kernspaltung, Aufbereitungsanlagen für Kernbrennstoffe und Lagerstätten für mittel- und hochradioaktive Rückstände errichtet werden.2)
 3
 Kanton und Gemeinden können sich an Anlagen der Energieversorgung beteiligen und nötigenfalls solche Anlagen selbst erstellen und betreiben.
-6.7 Raumordnung und Verkehr
-§ 116
-Raumplanung
-1
-Kanton und Gemeinden stellen die geordnete Besiedlung des Landes, die
-zweckmässige Nutzung des Bodens und die Erhaltung von Erholungsraum sicher.
 
 2) Satz 2 unter dem Vorbehalt von Art. 24quinquies der BV vom 29. Mai 1874 (Art. 90 der BV vom 18. April 1999) und der darauf beruhenden BG gewährleistet (BBI 1986 II 681).
 
@@ -1571,6 +1573,13 @@ GS 29.276
 
 100
 
+6.7 Raumordnung und Verkehr
+§ 116
+Raumplanung
+1
+Kanton und Gemeinden stellen die geordnete Besiedlung des Landes, die
+zweckmässige Nutzung des Bodens und die Erhaltung von Erholungsraum sicher.
+2
 Der Kanton erlässt Richtpläne, welche die Planungsziele des Kantons oder
 einer Region darstellen und die Planungsmassnahmen von Kanton und
 Gemeinden aufeinander abstimmen, sowie Detailpläne zur Verwirklichung der
@@ -1581,8 +1590,6 @@ Die Gemeinden erlassen die Nutzungspläne im Rahmen der Richtplanung.
 Erhebliche Vor- und Nachteile, die durch Planung entstehen, werden im Rahmen des Gesetzes angemessen ausgeglichen.
 5
 Die für land- und forstwirtschaftliche Nutzung gesamthaft ausgeschiedene Zonenfläche soll erhalten werden.
-2
-
 § 117
 Mitwirkung bei der Planung
 1
@@ -1614,7 +1621,6 @@ Sie sorgen für eine umweltgerechte, volkswirtschaftlich möglichst günstige
 Verkehrsordnung.
 3
 Der Kanton fördert zusammen mit den Gemeinden den öffentlichen Verkehr.
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 29.276
@@ -3536,6 +3542,76 @@ Inhalt geändert
 
 GS 2023.111
 
+08.03.2026
+
+09.03.2026
+
+§ 113
+
+Titel geändert
+
+2026.028
+
+08.03.2026
+
+09.03.2026
+
+§ 113 Abs. 1
+
+geändert
+
+2026.028
+
+08.03.2026
+
+09.03.2026
+
+§ 113 Abs. 1, Bst. a.
+
+eingefügt
+
+2026.028
+
+08.03.2026
+
+09.03.2026
+
+§ 113 Abs. 1, Bst. b.
+
+eingefügt
+
+2026.028
+
+08.03.2026
+
+09.03.2026
+
+§ 113 Abs. 2
+
+geändert
+
+2026.028
+
+08.03.2026
+
+09.03.2026
+
+§ 113 Abs. 2, Bst. a.
+
+eingefügt
+
+2026.028
+
+08.03.2026
+
+09.03.2026
+
+§ 113 Abs. 2, Bst. b.
+
+eingefügt
+
+2026.028
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 29.276
@@ -4719,6 +4795,93 @@ eingefügt
 
 GS 2014.023
 
+§ 113
+
+08.03.2026
+
+09.03.2026
+
+Titel geändert
+
+2026.028
+
+§ 113 Abs. 1
+
+08.03.2026
+
+09.03.2026
+
+geändert
+
+2026.028
+
+§ 113 Abs. 1, Bst. a.
+
+08.03.2026
+
+09.03.2026
+
+eingefügt
+
+2026.028
+
+§ 113 Abs. 1, Bst. b.
+
+08.03.2026
+
+09.03.2026
+
+eingefügt
+
+2026.028
+
+§ 113 Abs. 2
+
+08.03.2026
+
+09.03.2026
+
+geändert
+
+2026.028
+
+§ 113 Abs. 2, Bst. a.
+
+08.03.2026
+
+09.03.2026
+
+eingefügt
+
+2026.028
+
+§ 113 Abs. 2, Bst. b.
+
+08.03.2026
+
+09.03.2026
+
+eingefügt
+
+2026.028
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 29.276
+
+100
+
+47
+Element
+
+Beschlussdatum
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
+
 § 118 Abs. 3
 
 13.02.2014
@@ -4788,23 +4951,6 @@ GS 2017.092
 eingefügt
 
 GS 2017.092
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 29.276
-
-100
-
-47
-Element
-
-Beschlussdatum
-
-Inkraft seit
-
-Wirkung
-
-Publiziert mit
 
 § 131 Abs. 1, Bst. h.
 
