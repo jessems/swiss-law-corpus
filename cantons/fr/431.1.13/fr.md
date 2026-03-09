@@ -1,225 +1,130 @@
 ---
 jurisdiction: "FR"
 number: "431.1.13"
-title: "Verordnung über die Aufnahmekapazität und den Eignungstest für den Bachelor of Medicine (BMed) an der Universität Freiburg im akademischen Jahr 2025/26"
+title: "Verordnung über die Aufnahmekapazität und den Eignungstest für den Bachelor of Medicine (BMed) an der Universität Freiburg im akademischen Jahr 2026/27"
 lang: "fr"
-version: "2025-04-01"
-source: "https://www.lexfind.ch/tolv/251670/fr"
+version: "2026-03-10"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/431.1.13/versions/8476/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6628"
-format: "pdf"
+format: "lexwork"
 ---
 
 431.1.13
-Ordonnance concernant la capacité d'accueil et le test
-d'aptitudes pour le Bachelor of Medicine (BMed)
-à l'Université de Fribourg pour l'année académique 2025/26
-du 01.04.2025 (version entrée en vigueur le 01.04.2025)
+
+Ordonnance concernant la capacité d'accueil et le test d'aptitudes pour le Bachelor of Medicine (BMed) à l'Université de Fribourg pour l'année académique 2026/27
+
+du 17.03.2026 (version entrée en vigueur le 10.03.2026)
 
 Le Conseil d'Etat du canton de Fribourg
+
 Vu la loi du 19 novembre 1997 sur l'Université (LUni);
+
 Considérant:
-Le 28 février 2025, la Conférence suisse des hautes écoles, après avoir
-constaté que les capacités d'accueil étaient une nouvelle fois largement dépassées et que des transferts d'une université à l'autre ne parvenaient pas à résoudre les problèmes posés, a renouvelé sa recommandation aux cantons universitaires de Bâle-Ville, Bâle-Campagne, Berne, Fribourg, Tessin et Zurich
-ainsi qu'au Conseil des EPF de procéder au test d'aptitudes pour les études de
-médecine humaine et dentaire.
-Procéder au test d'aptitudes à Fribourg assure aux étudiants et étudiantes la
-possibilité de poursuivre leurs études dans une autre université, étant donné
-qu'une grande partie d'entre eux continuent leurs études dans l'une des universités alémaniques qui ont introduit le test d'aptitudes.
-Les changements d'universités ou de cursus sont, depuis l'année académique
-2025/26, limités aux personnes ayant obtenu un master en médecine dentaire,
-vétérinaire ou chiropratique.
-Le Rectorat de l'Université de Fribourg, en sa séance du 13 janvier 2025, a
-préavisé favorablement le recours au test d'aptitudes dans ces conditions.
+
+Le 26 février 2026, la Conférence suisse des hautes écoles, après avoir constaté que les capacités d'accueil étaient une nouvelle fois largement dépassées et que des transferts d'une université à l'autre ne parvenaient pas à résoudre les problèmes posés, a renouvelé sa recommandation aux cantons universitaires de Bâle-Ville, Bâle-Campagne, Berne, Fribourg, Tessin et Zurich ainsi qu'au Conseil des EPF de procéder au test d'aptitudes pour les études de médecine humaine et dentaire.
+
+Procéder au test d'aptitudes à Fribourg assure aux étudiants et étudiantes la possibilité de poursuivre leurs études dans une autre université, étant donné qu'une grande partie d'entre eux continuent leurs études dans l'une des universités alémaniques qui ont introduit le test d'aptitudes.
+
+Les changements d'universités ou de cursus sont, depuis l'année académique 2025/26, limités aux personnes ayant obtenu un master en médecine dentaire, vétérinaire ou chiropratique.
+
+Le Rectorat de l'Université de Fribourg, en sa séance du 12 janvier 2026, a préavisé favorablement le recours au test d'aptitudes dans ces conditions.
+
 Sur la proposition de la Direction de la formation et des affaires culturelles,
 
 Arrête:
-Art. 1
-Champ d'application
-1
-La présente ordonnance règle la limitation de l'accès au Bachelor of Medicine (BMed) par le biais d'un test d'aptitudes.
-Art. 2
-Capacité d'accueil
-1
-Pour l'année académique 2025/26, la capacité d'accueil pour la première année d'études de médecine humaine a été fixée à 125 places.
-1
 
-431.1.13
+###### Art. 1 Champ d'application
 
-Université, Bachelor of Medicine (BMed) – O
+<sup>1</sup> La présente ordonnance règle la limitation de l'accès au *Bachelor of Medicine* (BMed) par le biais d'un test d'aptitudes.
 
-Art. 3
-Inscription aux études de médecine humaine
-1
-L'inscription aux études de médecine humaine doit se faire dans les délais
-fixés, auprès de swissuniversities.
-Art. 4
-Aptitudes aux études – Test d'aptitudes
-1
-Toute personne qui s'est inscrite aux études de médecine humaine doit se
-soumettre à un test qui a pour but de déterminer ses aptitudes à entreprendre
-de telles études.
-Art. 5
-Organisation et déroulement
-1
-swissuniversities est chargée de l'organisation et du déroulement du test
-d'aptitudes ainsi que de la procédure d'attribution des places d'études.
-Art. 6
-Participation aux frais
-1
-Les candidats et candidates doivent s'acquitter d'une participation de
-300 francs aux frais liés au déroulement du test d'aptitudes.
-2
-Toute personne n'ayant pas versé ce montant jusqu'au 20 mai 2025 au plus
-tard à swissuniversities n'est pas admise à passer le test d'aptitudes. Son inscription est considérée comme retirée.
-Art. 7
-Date du test d'aptitudes
-1
-Conformément à la décision de la Conférence suisse des hautes écoles, le
-test d'aptitudes pour l'année académique 2025/26 est fixé au 4 juillet 2025.
-Art. 8
-Irrégularités pendant le test d'aptitudes
-1
-Quiconque perturbe le bon déroulement du test d'aptitudes peut être renvoyé
-avant la fin du test par la personne chargée de la surveillance. Le résultat du
-test pris en compte est celui qui est atteint au moment de l'exclusion.
-2
-Quiconque essaie d'influer sur le résultat du test d'aptitudes en usant de procédés frauduleux peut être renvoyé avant la fin du test par la personne chargée de la surveillance. Sont réputés frauduleux notamment l'usage de matériel
-non autorisé ou l'accomplissement d'une partie du test en dehors du temps
-imparti.
-3
-Lorsque le renvoi d'un candidat ou d'une candidate est prononcé en cours de
-test pour cause de fraude ou que la fraude est constatée à l'issue du test d'apti tudes, le résultat de celui-ci est de zéro point.
+###### Art. 2 Capacité d'accueil
 
-2
+<sup>1</sup> Pour l'année académique 2026/27, la capacité d'accueil pour la première année d'études de médecine humaine a été fixée à 125 places.
 
-431.1.13
+###### Art. 3 Inscription aux études de médecine humaine
 
-Université, Bachelor of Medicine (BMed) – O
+<sup>1</sup> L'inscription aux études de médecine humaine doit se faire dans les délais fixés, auprès de swissuniversities.
 
-Cette réglementation s'applique aux candidats et candidates qui ont indiqué
-l'Université de Fribourg en premier choix, quel que soit l'endroit où se déroule le test d'aptitudes. Les candidats et candidates qui contestent la mesure
-prise à leur égard peuvent demander au Rectorat de l'Université de rendre une
-décision sujette à recours.
-4
+###### Art. 4 Aptitudes aux études – Test d'aptitudes
 
-Art. 9
-Attribution des places d'études
-1
-Les candidats et candidates sont admis aux études de médecine sur la base
-d'un test d'aptitudes (art. 4).
-2
-L'attribution des places d'études est effectuée par swissuniversities, conformément à son règlement du 25 octobre 2023 relatif à l'attribution des places
-d'études.
-3
-Demeurent réservées les conditions d'admission de l'Université de Fribourg.
-Art. 10
-Candidats et candidates refusés
-1
-Les candidats et candidates qui, en raison des résultats acquis au test d'aptitudes, n'ont pas obtenu de place d'études peuvent s'inscrire à nouveau aux
-études de médecine et répéter le test. Seuls sont pris en compte les résultats
-du dernier test d'aptitudes passé.
-2
-Celui ou celle qui s'inscrit à nouveau aux études de médecine dans l'année
-qui suit l'accomplissement du test d'aptitudes peut renoncer à se représenter
-au test. Les résultats obtenus l'année précédente sont alors recalculés selon
-une échelle équivalant à celle du test de l'année en cours. Est pris en compte
-le résultat ainsi obtenu.
-Art. 11
-Décision d'admission
-1
-Le Service d'admission et d'inscription communique la décision d'admission
-aux candidats et candidates qui ont opté en premier choix pour l'Université de
-Fribourg.
-2
-En outre, il communique la décision d'admission aux candidats et candidates
-qui ont opté en premier choix pour une autre université et qui, à la suite d'un
-transfert, ont obtenu une place d'études à l'Université de Fribourg.
-Art. 12
-Confirmation de la place d'études
-1
-Toute personne qui est admise et qui veut faire valoir sa place d'études doit
-le confirmer au Service d'admission et d'inscription dans les dix jours à
-compter de la réception de la décision d'admission.
+<sup>1</sup> Toute personne qui s'est inscrite aux études de médecine humaine doit se soumettre à un test qui a pour but de déterminer ses aptitudes à entreprendre de telles études.
 
-3
+###### Art. 5 Organisation et déroulement
 
-431.1.13
+<sup>1</sup> swissuniversities est chargée de l'organisation et du déroulement du test d'aptitudes ainsi que de la procédure d'attribution des places d'études.
 
-Université, Bachelor of Medicine (BMed) – O
+###### Art. 6 Participation aux frais
 
-En l'absence de cette confirmation, la décision d'admission est annulée et la
-place d'études devient disponible. Les places d'études vacantes sont alors attribuées, selon la procédure décrite à l'article 9, aux candidats et candidates
-de la même volée du test d'aptitudes qui n'ont pas encore obtenu de place
-d'études.
-3
-Dix jours avant le début des cours, la procédure d'attribution est considérée
-comme terminée.
-2
+<sup>1</sup> Les candidats et candidates doivent s'acquitter d'une participation de 300 francs aux frais liés au déroulement du test d'aptitudes.
 
-Art. 13
-Changement d'université, changement de voie d'études
-1
-Les étudiants et étudiantes qui, après des études de master réussies en médecine dentaire ou vétérinaire ou en chiropratique (MMed), souhaitent effectuer
-des études en médecine humaine peuvent être admis, dans la mesure où ils
-satisfont aux autres conditions d'admission et où des places d'études sont disponibles.
-Art. 14
-Dispositions réservées
-1
-Demeurent réservées les conditions d'admission générales de l'Université de
-Fribourg ainsi que les dispositions concernant l'admission des candidats et
-candidates étrangers aux études de médecine à l'Université de Fribourg.
-Art. 15
-Voies de droit
-1
-Les décisions du Service d'admission et d'inscription peuvent faire l'objet
-d'un recours auprès du Rectorat.
-2
-Les décisions du Rectorat peuvent faire l'objet d'un recours auprès de la
-Commission de recours de l'Université de Fribourg.
+<sup>2</sup> Toute personne n'ayant pas versé ce montant jusqu'au 19 mai 2026 au plus tard à swissuniversities n'est pas admise à passer le test d'aptitudes. Son inscription est considérée comme retirée.
 
-4
+###### Art. 7 Date du test d'aptitudes
 
-431.1.13
+<sup>1</sup> Conformément à la décision de la Conférence suisse des hautes écoles, le test d'aptitudes pour l'année académique 2026/27 est fixé au 3 juillet 2026.
 
-Université, Bachelor of Medicine (BMed) – O
-Tableau des modifications – Par date d'adoption
-Adoption
+###### Art. 8 Irrégularités pendant le test d'aptitudes
 
-Elément touché
+<sup>1</sup> Quiconque perturbe le bon déroulement du test d'aptitudes peut être renvoyé avant la fin du test par la personne chargée de la surveillance. Le résultat du test pris en compte est celui qui est atteint au moment de l'exclusion.
 
-01.04.2025
+<sup>2</sup> Quiconque essaie d'influer sur le résultat du test d'aptitudes en usant de procédés frauduleux peut être renvoyé avant la fin du test par la personne chargée de la surveillance. Sont réputés frauduleux notamment l'usage de matériel non autorisé ou l'accomplissement d'une partie du test en dehors du temps imparti.
 
-Acte
+<sup>3</sup> Lorsque le renvoi d'un candidat ou d'une candidate est prononcé en cours de test pour cause de fraude ou que la fraude est constatée à l'issue du test d'aptitudes, le résultat de celui-ci est de zéro point.
 
-Type de
-modification
-acte de base
+<sup>4</sup> Cette réglementation s'applique aux candidats et candidates qui ont indiqué l'Université de Fribourg en premier choix, quel que soit l'endroit où se déroule le test d'aptitudes. Les candidats et candidates qui contestent la mesure prise à leur égard peuvent demander au Rectorat de l'Université de rendre une décision sujette à recours.
 
-Entrée en
-vigueur
-01.04.2025
+###### Art. 9 Attribution des places et des lieux d'études
 
-Source (ROF depuis 2002)
+<sup>1</sup> Les candidats et candidates sont admis aux études de médecine sur la base d'un test d'aptitudes (art. 4).
 
-Entrée en
-vigueur
-01.04.2025
+<sup>2</sup> L'attribution des places d'études est effectuée par swissuniversities, conformément à son règlement du 25 octobre 2023 relatif à l'attribution des places d'études.
 
-Source (ROF depuis 2002)
+<sup>3</sup> Demeurent réservées les conditions d'admission de l'Université de Fribourg.
 
-2025_015
+###### Art. 10 Candidats et candidates refusés
 
-Tableau des modifications – Par article
-Elément touché
-Acte
+<sup>1</sup> Les candidats et candidates qui, en raison des résultats acquis au test d'aptitudes, n'ont pas obtenu de place d'études peuvent s'inscrire à nouveau aux études de médecine et répéter le test. Seuls sont pris en compte les résultats du dernier test d'aptitudes passé.
 
-Type de
-modification
-acte de base
+<sup>2</sup> Celui ou celle qui s'inscrit à nouveau aux études de médecine dans l'année qui suit l'accomplissement du test d'aptitudes peut renoncer à se représenter au test. Les résultats obtenus l'année précédente sont alors recalculés selon une échelle équivalant à celle du test de l'année en cours. Est pris en compte le résultat ainsi obtenu.
 
-Adoption
-01.04.2025
+###### Art. 11 Décision d'admission
 
-5
+<sup>1</sup> Le Service d'admission et d'inscription communique la décision d'admission aux candidats et candidates qui ont opté en premier choix pour l'Université de Fribourg.
 
-2025_015
+<sup>2</sup> En outre, il communique la décision d'admission aux candidats et candidates qui ont opté en premier choix pour une autre université et qui, à la suite d'un transfert, ont obtenu une place d'études à l'Université de Fribourg.
+
+###### Art. 12 Confirmation de la place d'études
+
+<sup>1</sup> Toute personne qui est admise et qui veut faire valoir sa place d'études doit le confirmer au Service d'admission et d'inscription dans les dix jours à compter de la réception de la décision d'admission.
+
+<sup>2</sup> En l'absence de cette confirmation, la décision d'admission est annulée et la place d'études devient disponible. Les places d'études vacantes sont alors attribuées, selon la procédure décrite à l'article 9, aux candidats et candidates de la même volée du test d'aptitudes qui n'ont pas encore obtenu de place d'études.
+
+<sup>3</sup> Dix jours avant le début des cours, la procédure d'attribution est considérée comme terminée.
+
+###### Art. 13 Changement d'université, changement de voie d'études
+
+<sup>1</sup> Les étudiants et étudiantes qui, après des études de master réussies en médecine humaine, dentaire ou vétérinaire ou en chiropratique (MMed), souhaitent effectuer des études en médecine humaine peuvent être admis, dans la mesure où ils satisfont aux autres conditions d'admission et où des places d'études sont disponibles.
+
+###### Art. 14 Dispositions réservées
+
+<sup>1</sup> Demeurent réservées les conditions d'admission générales de l'Université de Fribourg ainsi que les dispositions concernant l'admission des candidats et candidates étrangers aux études de médecine à l'Université de Fribourg.
+
+###### Art. 15 Voies de droit
+
+<sup>1</sup> Les décisions du Service d'admission et d'inscription peuvent faire l'objet d'un recours auprès du Rectorat.
+
+<sup>2</sup> Les décisions du Rectorat peuvent faire l'objet d'un recours auprès de la Commission de recours de l'Université de Fribourg.
+
+2026_024
+
+# Tableau des modifications – Par date d'adoption
+
+| Adoption | Elément touché | Type de modification | Entrée en vigueur | Source (ROF depuis 2002) |
+|---|---|---|---|---|
+| 17.03.2026 | Acte | acte de base | 10.03.2026 | 2026_024 |
+
+# Tableau des modifications – Par article
+
+| Elément touché | Type de modification | Adoption | Entrée en vigueur | Source (ROF depuis 2002) |
+|---|---|---|---|---|
+| Acte | acte de base | 17.03.2026 | 10.03.2026 | 2026_024 |
