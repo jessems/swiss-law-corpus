@@ -4,8 +4,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2025/803"
 title: "Abkommen vom 21. Dezember 2023 zwischen der Schweizerischen Eidgenossenschaft und dem Vereinigten Königreich von Grossbritannien und Nordirland über die gegenseitige Anerkennung im Bereich der Finanzdienstleistungen (Berne Financial Services Agreement, BFSA)"
 short: "BFSA"
 lang: "de"
-version: "2026-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2025/803/20260101/de/xml/fedlex-data-admin-ch-eli-cc-2025-803-20260101-de-xml.xml"
+version: "2026-03-10"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2025/803/20260310/de/xml/fedlex-data-admin-ch-eli-cc-2025-803-20260310-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -21,7 +21,7 @@ Abkommen<br>zwischen der Schweizerischen Eidgenossenschaft und dem Vereinigten K
 
 Abgeschlossen in Bern am 21. Dezember 2023 <br>Von der Bundesversammlung genehmigt am 21. März 2025[^1] <br>In Kraft getreten durch Notenaustausch am 1. Januar 2026
 
-(Stand am 1. Januar 2026)
+(Stand am 10. März 2026)
 
 *Präambel*
 
