@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2025/838"
 title: "Verordnung vom 12. Dezember 2025 über Massnahmen gegenüber der Islamischen Republik Iran"
 lang: "de"
-version: "2026-02-10"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2025/838/20260210/de/xml/fedlex-data-admin-ch-eli-cc-2025-838-20260210-de-xml.xml"
+version: "2026-03-10"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2025/838/20260310/de/xml/fedlex-data-admin-ch-eli-cc-2025-838-20260310-de-xml.xml"
 format: "akn"
 ---
 
@@ -12,7 +12,7 @@ format: "akn"
 
 Verordnung <br>über Massnahmen gegenüber der Islamischen Republik Iran
 
-vom 12. Dezember 2025 (Stand am 10. Februar 2026)
+vom 12. Dezember 2025 (Stand am 10. März 2026)
 
 Der Schweizerische Bundesrat,
 
@@ -719,13 +719,14 @@ In diesem Anhang bedeuten:
 |  | Energetische Materialien wie folgt und Mischungen daraus: |
 | ex 2812 90 | Difluoramin (CAS-Nr. 10405-27-3) |
 | ex 2850 00<br>ex 2908 99<br>ex 3602 00 | Bleiazid (CAS-Nr. 13424-46-9), normales Bleistyphnat (CAS‑Nr. 15245‑44‑0) und basisches Bleistyphnat (CAS‑Nr. 12403‑82‑6) und sonstige Anzünder, die Azide oder komplexe Azide enthalten |
-| ex 2904 20 | Trinitronaphthalin (CUS-Nr. 90003) |
+| ex 2902 41<br>ex 2902 42<br>ex 2902 43<br>ex 2902 44 | Trinitroxylene |
+| ex 2904 20 | Trinitronaphthalin |
 | ex 2904 20 | Tetranitronaphthalin |
 | ex 2904 20 | Trinitroxylol |
 | ex 2904 20 | 2,4,6-Trinitrotoluol (TNT) (CAS-Nr. 118-96-7) |
 | ex 2905 59 | 2,2-Dinitropropanol (CAS-Nr. 918-52-5) |
 | ex 2908 99 | Ammoniumpikrat (CAS-Nr. 131-74-8) |
-| ex 2909 30 | Trinitroanisol (CAS-Nr. 606-35-9) |
+| ex 2909 30 | Trinitroanisol |
 | ex 2916 12 | Ethylhexylacrylat (CAS-Nr. 103-11-7) |
 | ex 2917 19 | Dioctylmaleat (CAS-Nr. 142-16-5) |
 | ex 2920 90 | Nitroglycerin (oder Glycerinnitrat) (NG) (CAS‑Nr. 55‑63‑0) |
@@ -770,6 +771,12 @@ In diesem Anhang bedeuten:
 | 8532 22 | Aluminium-Elektrolytkondensatoren |
 | 8532 24 | Mehrschichtige Keramikkondensatoren |
 | ex 8536 69<br>ex 8536 90 | Elektrische Stecker, Verbindungselemente, Buchsen, Jumper, Anschlüsse, Sockel oder Adapter mit einer der folgenden Eigenschaften:a. ausgelegt für eine Betriebstemperatur über 398 K (125 °C);b. ausgelegt für eine Betriebstemperatur unter 218 K (– 55 °C); oderc. ausgelegt für einen Betriebstemperaturbereich von 218 K (– 55 °C) bis 398 K (125 °C). |
+| 8504 40 | Statische Umformer |
+| 8486 10 | Maschinen, Apparate und Geräte zum Herstellen von Halbleiterbarren (Boules) oder Halbleiterscheiben (Wafers) |
+| 8486 20 | Maschinen, Apparate und Geräte zum Herstellen von Halbleiterbauelementen oder elektronischen integrierten Schaltungen |
+| 9030 20 | Oszilloskope und Oszillografen |
+| 9030 82 | Instrumente, Apparate und Geräte zum Messen oder Prüfen von Halbleiterscheiben (Wafers) oder Halbleiterbauelementen (einschl. integrierte Schaltungen) |
+| 8543 20 | Signalgeneratoren |
 | ex 8541 10<br>ex 8541 21<br>ex 8541 29<br>ex 8541 30<br>ex 8541 49<br>ex 8541 51<br>ex 8541 59 | Halbleiterbauelemente, die den Militärstandard MIL-STD-750D oder einen anderen gleichwertigen Standard erfüllen. Technische Anmerkung Für den vorliegenden Zweck sind Halbleiterbauelemente elektronische Bauteile, die auf die elektronischen Eigenschaften eines Halbleitermaterials angewiesen sind, wie Dioden, Transducer, lichtempfindliche Halbleiterbauelemente, Thyristoren, Diacs, Triacs oder Transistoren, einschliesslich Feldeffekttransistoren in MOS-Technik (MOSFET), FETs, FinFETs, IGBT. |
 | 8541 60 | Gefasste oder montierte piezoelektrische Kristalle |
 | ex 8542 31<br>ex 8542 39 | Integrierte Schaltungen wie folgt: anwenderprogrammierbares Logikgatter (*Field Programmable Gate Array*, FPGA), Mikrocontroller, Mikroprozessoren, Signalprozessoren, Signalanalysatoren, Analog-Digital-Wandler (ADC), Spannungsregler, Video-Encoder und Gleichstrom-Gleichstrom-Wandler |
@@ -801,9 +808,10 @@ In diesem Anhang bedeuten:
 | ex 8525 89<br>ex 9006 30 | Kameras, die die Kriterien von Anhang 2 Teil 2 Nummer 6A003 Buchstabe b Ziffer 4 GKV erfüllen |
 | ex 8529 90<br>ex 8542 39<br>ex 9006 91<br>ex 9013 80<br>ex 9025 80<br>ex 9025 90<br>ex 9026 80<br>ex 9026 90<br>ex 9027 50<br>ex 9032 10 | Optische Sensoren wie folgt:a. Bildverstärkerröhren und besonders konstruierte Bestandteile hierfür wie folgt:1. Bildverstärkerröhren mit folgenden Eigenschaften:– Spitzenempfindlichkeit innerhalb des Wellenlängenbereichs grösser als 400 nm und kleiner/gleich 1050 nm– Mikrokanalplatte zur elektronischen Bildverstärkung mit einem Lochabstand (Lochmitte zu Lochmitte) kleiner als 25 μm; und– mit einer der folgenden Eigenschaften:1. eine S‑20-, S‑25- oder multialkalische Fotokathode2. eine GaAs- oder GaInAs-Fotokathode,2. besonders konstruierte Mikrokanalplatten mit folgenden Eigenschaften:– 15 000 oder mehr Röhrchen je Platte und– Lochabstand (Lochmitte zu Lochmitte) kleiner als 25 μm;b. Ausrüstung zur direkten Bildgebung für das sichtbare oder Infrarot-Spektrum mit Bildverstärkerröhren mit den Eigenschaften der Bildverstärkerröhren, die in dieser Erfassung enthalten sind. |
 | ex 9006 30 | Luftbild-Überwachungskameras |
+| 9013 10 | Zielfernrohre für Waffen; Periskope; Fernrohre für Maschinen, Apparate oder Instrumente dieses Kapitels oder des Abschnitts XVI |
 | ex 9013 20<br>ex 9013 80<br>ex 9013 90<br>ex 9015 10<br>ex 9015 80<br>ex 9015 90<br>ex 9031 80<br>ex 9031 90<br>ex 9033 | Luftgestützte Laser-Entfernungsmesser |
 | ex 8506 | Primärzellen oder Batterien und Komponenten mit einer Energiedichte grösser/gleich 150 Wh/kg bei 293 K (20 °C) Technische Anmerkungen 1. Für den vorliegenden Zweck wird die Energiedichte (Wh/kg) berechnet aus der Nominalspannung multipliziert mit der nominellen Kapazität (in Amperestunden [Ah]) geteilt durch die Masse (in Kilogramm). Falls die nominelle Kapazität nicht angegeben ist, wird die Energiedichte berechnet aus der quadrierten Nominalspannung multipliziert mit der Entladedauer (in Stunden), dividiert durch die Entladelast (in Ohm) und die Masse (in Kilogramm).2. Für den vorliegenden Zweck wird «Zelle» definiert als ein elektrochemisches Bauelement, das über positive und negative Elektroden sowie über einen Elektrolyten verfügt und eine Quelle für elektrische Energie ist. Sie ist die Grundeinheit einer Batterie.3. Für den vorliegenden Zweck wird «Primärzelle» definiert als eine Zelle, die nicht durch irgendeine andere Quelle aufgeladen werden kann. |
-| ex 8526 10<br>ex 8529 90<br>ex 9015 10<br>ex 90 | Andere als von der GKV erfasste Radarsysteme, -geräte und wichtige Bestandteile sowie besonders konstruierte Bestandteile hierfür, wie folgt:a. andere als von der GKV erfasste Luftfahrzeug- Bordradarsysteme und besonders konstruierte Bestandteile hierfür;b. weltraumgeeignetes Laser- oder Lichtradar (*Light Detection And Ranging,*LIDAR), besonders konstruiert für die Landvermessung oder für meteorologische Beobachtung;c. Millimeterwellen-Enhanced-Vision-Bildgebungssysteme für Radar, besonders konstruiert für Luftfahrzeuge mit rotierenden Tragflächen und mit folgenden Eigenschaften:1. Betriebsfrequenz 94 GHz,2. mittlere Ausgangsleistung kleiner als 20 mW,3. Radarbündelbreite 1 Grad, und4. Betriebsbereich grösser/gleich 1500 m. |
+| ex 8526 10<br>ex 8529 90<br>ex 9015 10<br>ex 90 | Andere als von der GKV erfasste Radarsysteme, -geräte und wichtige Bestandteile sowie besonders konstruierte Bestandteile hierfür, wie folgt:a. andere als von der GKV erfasste Luftfahrzeug-Bordradarsysteme und besonders konstruierte Bestandteile hierfür;b. weltraumgeeignetes Laser- oder Lichtradar (*Light Detection And Ranging,*LIDAR), besonders konstruiert für die Landvermessung oder für meteorologische Beobachtung;c. Millimeterwellen-Enhanced-Vision-Bildgebungssysteme für Radar, besonders konstruiert für Luftfahrzeuge mit rotierenden Tragflächen und mit folgenden Eigenschaften:1. Betriebsfrequenz 94 GHz,2. mittlere Ausgangsleistung kleiner als 20 mW,3. Radarbündelbreite 1 Grad, und4. Betriebsbereich grösser/gleich 1500 m. |
 | ex 9015 80<br>ex 9031 80 | Magnetometer, supraleitende elektromagnetische Sensoren und besonders konstruierte Bestandteile hierfür, wie folgt:a. andere als von der GKV erfasste Magnetometer mit einer Empfindlichkeit kleiner (besser) als 1,0 nT (rms)/√Hz; *Technische Anmerkung:* Für den vorliegenden Zweck bezeichnet «Empfindlichkeit» (Rauschpegel) den quadratischen Mittelwert des geräteseitig begrenzten Grundrauschens, bei dem es sich um das kleinste messbare Signal handelt. b. supraleitende elektromagnetische Sensoren, Bestandteile aus supraleitenden Werkstoffen oder Materialien:1. konstruiert zum Betrieb mindestens eines ihrer supraleitenden Bestandteile bei Temperaturen unterhalb der kritischen Temperatur (einschliesslich Josephson-Elementen und SQUIDs [*Super Conductive Quantum Interference Devices*]),2. konstruiert zum Erkennen von Änderungen des elektromagnetischen Felds bei Frequenzen kleiner/gleich 1 kHz, sowie3. mit einer der folgenden Eigenschaften:– mit Dünnfilm-SQUIDs, deren kleinste Strukturabmessung kleiner ist als 2 μm, und mit zugehörigen Ein- und Ausgangskopplungsschaltungen– konstruiert zum Betrieb mit einer Magnetfeldänderungsgeschwindigkeit von mehr als 1 × 10<sup>6</sup> magnetischen Flussquanten pro Sekunde– konstruiert zum Betrieb ohne magnetische Abschirmung innerhalb des Erdmagnetfelds– mit einem Temperaturkoeffizienten kleiner (weniger) als 0,1 magnetische Flussquanten/K. |
 | ex 9015 80 | Andere als von der GKV erfasste Schwerkraftmesser (Gravimeter) konstruiert oder geändert für die Verwendung an Land, wie folgt:a. mit einer statischen Genauigkeit kleiner (besser) als 100 μGal; oderb. solche mit Quarzelement (Worden-Prinzip). |
 |  | Andere als von der GKV erfasste Software, besonders entwickelt für die Entwicklung, Herstellung oder Verwendung von Gütern, die von Anhang 2 Teil 2 Nummer 6A002 und 6A003 GKV erfasst werden, sowie Radare, Magnetometer und Schwerkraftmesser, die in die vorliegende Kategorie 6 fallen. |
@@ -812,14 +820,14 @@ In diesem Anhang bedeuten:
 
 | HS-Code | Beschreibung |
 |---|---|
-| ex 8517 61<br>ex 8526 92<br>ex 8537 10<br>ex 8543 70 90<br>ex 8807 30 | Fernsteuerungsgeräte für unbemannte Luftfahrzeuge (UAV) |
+| ex 8517 61<br>ex 8526 92<br>ex 8537 10<br>ex 8543 70<br>ex 8807 30 | Fernsteuerungsgeräte für unbemannte Luftfahrzeuge (UAV) |
 | ex 8517 62<br>ex 8517 69 | Telekommunikationsapparate, -geräte oder -anlagen für Luftfahrzeuge |
 | ex 8517 71<br>ex 8529 10 | Antennen und Antennenreflektoren für Luftfahrzeuge |
 | ex 8517 71<br>ex 8526 10<br>ex 8526 91<br>ex 8526 92<br>ex 8529 10<br>ex 8529 90 | Ausrüstung für Satellitennavigationssysteme, einschliesslich für den Empfang von GNSS-Signalen geeigneter Antennen |
 | ex 8526 10<br>ex 8529 90 | Radargeräte für unbemannte Luftfahrzeuge (UAV) und speziell konzipierte Komponenten hierfür, namentlich folgende Radargeräte: Lichtradar (LIDAR), Funkmessvisier (*Airborne Intercept*, AI), Zielverfolgungsradar (*Target Tracking*, TT), Flugabwehrartillerie (*Anti-aircraft Artillery*, AAA), Zielerfassungsradar (Target Acquisition, TA), luftgestützte Frühwarnung (*Airborne Early Warning*, AEW) |
 | ex 8526 91<br>ex 8529 90 | Funknavigationsgeräte für Luftfahrzeuge und speziell konzipierte Komponenten hierfür |
 | ex 8537 10<br>ex 8807 30 | Flugsteuerorgane (FCU) für unbemannte Luftfahrzeuge (UAV) |
-| ex 8543 70 | Digitale Flugdatenschreiber *Anmerkung:* Umfasst nicht Flugdatenschreiber mit folgenden Eigenschaften:a. zugelassen von den zivilen Luftfahrtbehörden eines oder mehrerer EU-Mitgliedstaaten oder Teilnehmerstaaten des Wassenaar-Arrangements; undb. bestimmt für ein nichtmilitärisches Luftfahrzeug, für das eines der folgenden Dokumente von einem oder mehreren EU‑Mitgliedstaaten oder Teilnehmerstaaten des Wassenaar-Arrangements für ein Luftfahrzeug mit diesem speziellen Triebwerkstyp ausgestellt wurde:1. eine zivile Musterzulassung, oder2. ein gleichwertiges, von der Internationalen Zivilluftfahrt-Organisation (ICAO) anerkanntes Dokument. |
+| ex 8543 70 | Digitale Flugdatenschreiber |
 | ex 9014 20<br>ex 9014 80<br>ex 9014 90 | Trägheitsnavigationssysteme, Trägheitsplattformen (IMU), Beschleunigungsmesser oder Kreisel |
 
 ## I. Kategorie 9 – Luftfahrt, Raumfahrt und Antriebe
@@ -830,7 +838,7 @@ In diesem Anhang bedeuten:
 | ex 8408 90 | Kolbenmotoren mit Kompressionszündung (Diesel- oder Halbdieselmotoren) für Luftfahrzeuge |
 | 8409 10 | Teile, erkennbar ausschliesslich oder hauptsächlich für Motoren für Luftfahrzeuge bestimmt |
 | ex 8411 11<br>ex 8411 12<br>ex 8411 21<br>ex 8411 22<br>ex 8411 91 | Turbostrahltriebwerke und Turbopropellertriebwerke für Luftfahrzeuge sowie Teile dafür |
-| ex 8526 92<br>ex 8529 90 | Systeme für die Flugbeendigung und speziell konstruierte Komponenten. *Anmerkung:* Für den vorliegenden Zweck werden digitale und analoge Kommunikationsstandards für Flugbeendigungssysteme, einschliesslich verschlüsselter Betriebsarten, erfasst. Technische Anmerkungen 1. Für den vorliegenden Zweck kann die Flugbeendigung einen kontrollierten Sinkflug, eine Selbstzerstörung oder eine Detonation der Gefechtsköpfe zur Minimierung des Risikos von Kollateralschäden umfassen.2. Für den vorliegenden Zweck sind Komponenten Boden- und Bordausrüstung, Befehlsauslöser, Codierer, Verstärker-Kontroller, Empfänger zur Befehlsüberprüfung, Verstärker, Sender, Decoder und Empfänger. |
+| ex 8526 92<br>ex 8529 90 | Systeme für die Flugbeendigung und speziell konstruierte Komponenten. *Anmerkung:* Für den vorliegenden Zweck werden digitale und analoge Kommunikationsstandards für Flugbeendigungssysteme, einschliesslich verschlüsselter Betriebsarten, erfasst. Technische Anmerkungen 1. Für den vorliegenden Zweck kann die Flugbeendigung einen kontrollierten Sinkflug, eine Selbstzerstörung oder eine Detonation der Gefechtsköpfe zur Minimierung des Risikos von Kollateralschäden umfassen.2. Für den vorliegenden Zweck sind Komponenten Boden- und Bordausrüstung, Befehlsauslöser, Codierer, Verstärker‑Kontroller, Empfänger zur Befehlsüberprüfung, Verstärker, Sender, Decoder und Empfänger. |
 | ex 8805 10 | Bodendienstgeräte für unbemannte Luftfahrzeuge (UAV) |
 | ex 8501<br>ex 8807 30 | Servomotoren für unbemannte Luftfahrzeuge (UAV) |
 | ex 8805 10<br>ex 8807 30 | Startapparate und -vorrichtungen für unbemannte Luftfahrzeuge (UAV) |
@@ -1311,6 +1319,6 @@ Anhang 15
 [^17]: SR 946.202.1
 [^18]: SR 514.511
 [^19]: SR 946.202.1. Anhang 3 GKV ist auf folgender Internetseite zu finden: www.seco.admin.ch > Aussenwirtschaft & Wirtschaftliche Zusammenarbeit > Exportkontrollen und Sanktionen > Industrieprodukte und besondere militärische Güter > Rechtliche Grundlagen und Güterlisten.
-[^20]: Der Inhalt dieses Anhangs wird in der AS und in der SR nur durch Verweis veröffentlicht. Er kann abgerufen werden unter: https://fedlex.data.admin.ch/eli/oc/2025/838 > Allgemeine Informationen > Umfang der Veröffentlichung > Veröffentlichung eines Textteils durch Verweis.
-[^21]: Der Inhalt dieses Anhangs wird in der AS und in der SR nur durch Verweis veröffentlicht. Er kann abgerufen werden unter: https://fedlex.data.admin.ch/eli/oc/2025/838 > Allgemeine Informationen > Umfang der Veröffentlichung > Veröffentlichung eines Textteils durch Verweis.
-[^22]: Der Inhalt dieses Anhangs wird in der AS und in der SR nur durch Verweis veröffentlicht. Er kann abgerufen werden unter: https://fedlex.data.admin.ch/eli/oc/2025/838 > Allgemeine Informationen > Umfang der Veröffentlichung > Veröffentlichung eines Textteils durch Verweis.
+[^20]: Der Inhalt dieser Anhänge wird in der AS und in der SR nur durch Verweis veröffentlicht. Er kann abgerufen werden unter: https://fedlex.data.admin.ch/eli/oc/2026/111 > Allgemeine Informationen > Umfang der Veröffentlichung > Veröffentlichung eines Textteils durch Verweis.
+[^21]: Der Inhalt dieser Anhänge wird in der AS und in der SR nur durch Verweis veröffentlicht. Er kann abgerufen werden unter: https://fedlex.data.admin.ch/eli/oc/2026/111 > Allgemeine Informationen > Umfang der Veröffentlichung > Veröffentlichung eines Textteils durch Verweis.
+[^22]: Der Inhalt dieser Anhänge wird in der AS und in der SR nur durch Verweis veröffentlicht. Er kann abgerufen werden unter: https://fedlex.data.admin.ch/eli/oc/2026/111 > Allgemeine Informationen > Umfang der Veröffentlichung > Veröffentlichung eines Textteils durch Verweis.
