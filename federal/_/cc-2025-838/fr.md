@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2025/838"
 title: "Ordonnance du 12 décembre 2025 instituant des mesures à l’encontre de la République islamique d’Iran"
 lang: "fr"
-version: "2026-02-10"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2025/838/20260210/fr/xml/fedlex-data-admin-ch-eli-cc-2025-838-20260210-fr-xml.xml"
+version: "2026-03-10"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2025/838/20260310/fr/xml/fedlex-data-admin-ch-eli-cc-2025-838-20260310-fr-xml.xml"
 format: "akn"
 ---
 
@@ -12,7 +12,7 @@ format: "akn"
 
 Ordonnance <br>instituant des mesures à l’encontre de la République islamique d’Iran
 
-du 12 décembre 2025 (État le 10 février 2026)
+du 12 décembre 2025 (État le 10 mars 2026)
 
 Le Conseil fédéral suisse,
 
@@ -719,6 +719,7 @@ On entend par:
 |  | Matières énergétiques suivantes et leurs mélanges: |
 | ex 2812 90 | Difluoroamine (n<sup>o</sup> CAS 10405-27-3) |
 | ex 2850 00<br>ex 2908 99<br>ex 3602 00 | Azoture de plomb (n<sup>o</sup> CAS 13424-46-9), styphnate de plomb normal (n<sup>o</sup> CAS 15245‑44‑0) et styphnate de plomb basique (n<sup>o</sup> CAS 12403‑82‑6), et explosifs primaires ou compositions d’amorçage contenant des azotures ou des complexes d’azotures |
+| ex 2902 41<br>ex 2902 42<br>ex 2902 43<br>ex 2902 44 | Trinitroxylène |
 | ex 2904 20 | Trinitronaphtalène (CUS 90003) |
 | ex 2904 20 | Tétranitronaphtalène |
 | ex 2904 20 | Trinitroxylène |
@@ -770,6 +771,12 @@ On entend par:
 | 8532 22 | Condensateurs électrolytiques à l’aluminium |
 | 8532 24 | Condensateurs à diélectrique en céramique, multicouches |
 | ex 8536 69<br>ex 8536 90 | Fiches, connecteurs, cavaliers, bornes, prises ou adaptateurs électriques présentant l’une des caractéristiques suivantes:a. prévus pour fonctionner à une température ambiante supérieure à 398 K (125 °C);b. prévus pour fonctionner à une température ambiante inférieure à 218 K (– 55 °C);c. prévus pour fonctionner dans toute la gamme de températures ambiantes comprise entre 218 K (– 55 °C) et 398 K (125 °C). |
+| 8504 40 | Convertisseurs statiques |
+| 8486 10 | Machines et appareils pour la fabrication de lingots ou de plaquettes à semi-conducteur |
+| 8486 20 | Machines et appareils pour la fabrication de dispositifs à semi-conducteur ou des circuits intégrés électroniques |
+| 9030 20 | Oscilloscopes et oscillographes |
+| 9030 82 | Instruments et appareils pour la mesure ou le contrôle des disques ou des dispositifs à semi-conducteur (y compris les circuits intégrés) |
+| 8543 20 | Générateurs de signaux |
 | ex 8541 10<br>ex 8541 21<br>ex 8541 29<br>ex 8541 30<br>ex 8541 49<br>ex 8541 51<br>ex 8541 59 | Dispositifs à semi-conducteur répondant à la norme militaire MIL‑STD‑750D ou à une autre norme équivalente. *Note technique:* aux fins de ce contrôle, les dispositifs à semi-conducteur sont des composants électroniques qui reposent sur les propriétés électroniques d’un matériau semi-conducteur, tels que diodes, transducteurs, dispositifs photosensibles, thyristors, diacs, triacs ou transistors, y compris les transistors à effet de champ à structure métal-oxyde (MOSFET), les transistors à effet de champ (TEC), les transistors à effet de champ à ailettes (FinFET) et les transistors bipolaires à grille isolée (IGBT). |
 | 8541 60 | Cristaux piézo-électriques montés |
 | ex 8542 31<br>ex 8542 39 | Circuits intégrés, comme suit: réseau programmable de portes (FPGA), microcontrôleurs, microprocesseurs, dispositifs de traitement des signaux, analyseurs de signaux, convertisseurs analogique-numérique, régulateurs de tension, encodeurs vidéo et convertisseurs CC‑CC |
@@ -798,9 +805,10 @@ On entend par:
 |---|---|
 | ex 8506 | Piles primaires ou batteries ayant une densité d’énergie de 150 Wh/kg ou plus à 293 K (20 °C) |
 | 8525 83 | Caméras à vision nocturne |
-| ex 8525 89<br>ex 9006 30 | Appareils de prise de vue qui remplissent les critères de l’annexe 2, partie 2, n<sup>o</sup>. 6A003, let. b, ch. 4, OCB |
+| ex 8525 89<br>ex 9006 30 | Appareils de prise de vue qui remplissent les critères de l’annexe 2, partie 2, n<sup>o</sup> 6A003, let. b, ch. 4, OCB |
 | ex 8529 90<br>ex 8542 39<br>ex 9006 91<br>ex 9013 80<br>ex 9025 80<br>ex 9025 90<br>ex 9026 80<br>ex 9026 90<br>ex 9027 50<br>ex 9032 10 | Capteurs optiques suivants:a. tubes intensificateurs d’image et leurs composants spécialement conçus, comme suit:1. tubes intensificateurs d’image présentant les caractéristiques suivantes:– une réponse de crête dans la gamme de longueurs d’onde supérieure à 400 nm mais non supérieure à 1050 nm– une plaque à microcanaux pour l’amplification électronique de l’image, présentant un espacement des trous (espacement centre à centre) inférieur à 25 μm– disposant:1. d’une photocathode S-20, S-25 ou multialcaline, ou2. d’une photocathode GaAs ou GaInAs,2. plaques à microcanaux spécialement conçues présentant l’ensemble des caractéristiques suivantes:– 15 000 tubes creux ou plus par plaque– espacement des trous (espacement entre les centres) de moins de 25 μm;b. matériels d’imagerie à vision directe opérant dans le spectre visible ou l’infrarouge et comportant des tubes intensificateurs d’image présentant les caractéristiques du tube intensificateur d’image visé dans ce contrôle. |
 | ex 9006 30 | Appareils de prise de vue aérienne |
+| 9013 10 | Lunettes de visée pour armes; périscopes; lunettes pour machines, appareils ou instruments du présent Chapitre ou de la Section XVI |
 | ex 9013 20<br>ex 9013 80<br>ex 9013 90<br>ex 9015 10<br>ex 9015 80<br>ex 9015 90<br>ex 9031 80<br>ex 9031 90<br>ex 9033 | Télémètres laser aéroportés |
 | ex 8506 | Éléments primaires ou batteries et composants ayant une densité d’énergie de 150 Wh/kg ou plus à 293 K (20 °C) Notes techniques 1. Aux fins de ce contrôle, la densité d’énergie (Wh/kg) est calculée à partir du voltage nominal, multiplié par la capacité nominale en ampères heures (Ah), divisé par la masse en kilogrammes. Si la capacité nominale n’est pas indiquée, la densité d’énergie est calculée à partir du voltage nominal au carré puis multiplié par la durée de décharge exprimée en heures et divisé par la résistance de décharge en ohms et la masse en kilogrammes.2. Aux fins de ce contrôle, on entend par élément un dispositif électrochimique, doté d’électrodes positives et négatives et d’un électrolyte, qui constitue une source d’énergie électrique. Il s’agit du composant de base d’une pile ou batterie.3. Aux fins de ce contrôle, on entend par élément primaire un élément qui n’est pas conçu pour être chargé par une autre source. |
 | ex 8526 10<br>ex 8529 90<br>ex 9015 10<br>ex 90 | Systèmes radar, matériels radar et composants radar importants autres que ceux spécifiés dans l’OCB, et leurs composants spécialement conçus, comme suit:a. matériels radar aéroportés autres que ceux spécifiés dans l’OCB, et leurs composants spécialement conçus;b. matériels radar à laser ou équipement de détection et mesure de distance par onde lumineuse (LIDAR) qualifiés pour l’usage spatial spécialement conçus pour la topographie ou l’observation météorologique;c. systèmes d’imagerie radar à vision augmentée à ondes millimétriques spécialement conçus pour les aéronefs à voilure rotative et présentant l’ensemble des caractéristiques suivantes:1. une fréquence de fonctionnement de 94 GHz,2. une puissance moyenne de sortie inférieure à 20 mW,3. une largeur de faisceau radar de 1 degré, 4. une gamme de fonctionnement égale ou supérieure à 1500 m. |
@@ -812,14 +820,14 @@ On entend par:
 
 | Code SH | Description |
 |---|---|
-| ex 8517 61<br>ex 8526 92<br>ex 8537 10<br>ex 8543 70 90<br>ex 8807 30 | Télécommandes pour véhicules aériens sans pilote (UAV) |
+| ex 8517 61<br>ex 8526 92<br>ex 8537 10<br>ex 8543 70 <br>ex 8807 30 | Télécommandes pour véhicules aériens sans pilote (UAV) |
 | ex 8517 62<br>ex 8517 69 | Appareils, dispositifs et machines de télécommunication pour aéronefs |
 | ex 8517 71<br>ex 8529 10 | Antennes et réflecteurs d’antennes pour aéronefs |
 | ex 8517 71<br>ex 8526 10<br>ex 8526 91<br>ex 8526 92<br>ex 8529 10<br>ex 8529 90 | Équipements de système de navigation par satellite, y compris les antennes adaptées à la réception des signaux GNSS |
 | ex 8526 10<br>ex 8529 90 | Radars pour véhicules aériens sans pilote (UAV) et leurs composants spécialement conçus, notamment les radars suivants: radars de télédétection et télémétrie par onde lumineuse (LIDAR), radars d’interception aéroportés, radars de poursuite de cibles (TT), artillerie antiaérienne, acquisition d’objectif, alerte lointaine par moyens aéroportés |
 | ex 8526 91<br>ex 8529 90 | Appareils de radionavigation pour aéronefs et leurs composants spécialement conçus |
 | ex 8537 10<br>ex 8807 30 | Modules de commande de vol (FCU) pour véhicules aériens sans pilote (UAV) |
-| ex 8543 70 | Enregistreurs numériques de données de vol *Note:* ne s’applique pas aux enregistreurs numériques de données de vol qui remplissent les conditions suivantes:a. ils ont été certifiés par les services de l’aviation civile d’un ou de plusieurs États membres de l’UE ou États participant à l’arrangement de Wassenaar;b. ils sont destinés à un aéronef non militaire pour lequel l’un des documents ci-après a été délivré par les services de l’aviation civile d’un ou de plusieurs États membres de l’UE ou États participant à l’arrangement de Wassenaar pour l’aéronef, avec ce type de moteur spécifique:1. un certificat de type civil,2. un document équivalent reconnu par l’Organisation de l’aviation civile internationale. |
+| ex 8543 70 | Enregistreurs numériques de données de vol |
 | ex 9014 20<br>ex 9014 80<br>ex 9014 90 | Systèmes de navigation à inertie, unités de mesure inertielles (IMU), accéléromètres ou gyroscopes |
 
 ## I. Catégorie 9 – Aérospatiale et propulsion
@@ -1311,6 +1319,6 @@ Annexe 15
 [^17]: RS 946.202.1
 [^18]: RS 514.511
 [^19]: RS 946.202.1. L’annexe 3 peut être consultée sur le site du SECO à l’adresse suivante: www.seco.admin.ch > Économie extérieure et Coopération économique > Contrôles à l’exportation et sanctions > Produits industriels et biens militaires spécifiques > Bases légales et listes des biens.
-[^20]: Le contenu de la présente annexe est publié dans le RO et le RS uniquement sous forme de renvoi. Il peut être consulté à l’adresse suivante: https://fedlex.data.admin.ch/eli/oc/2025/838 > Informations générales > Étendue de la publication > Publication d’une partie d’un texte sous la forme d’un renvoi.
-[^21]: Le contenu de la présente annexe est publié dans le RO et le RS uniquement sous forme de renvoi. Il peut être consulté à l’adresse suivante: https://fedlex.data.admin.ch/eli/oc/2025/838 > Informations générales > Étendue de la publication > Publication d’une partie d’un texte sous la forme d’un renvoi.
-[^22]: Le contenu de la présente annexe est publié dans le RO et le RS uniquement sous forme de renvoi. Il peut être consulté à l’adresse suivante: https://fedlex.data.admin.ch/eli/oc/2025/838 > Informations générales > Étendue de la publication > Publication d’une partie d’un texte sous la forme d’un renvoi.
+[^20]: Le contenu de la présente annexe est publié dans le RO et le RS uniquement sous forme de renvoi. Il peut être consulté à l’adresse suivante: https://fedlex.data.admin.ch/eli/oc/2026/111 > Informations générales > Étendue de la publication > Publication d’une partie d’un texte sous la forme d’un renvoi.
+[^21]: Le contenu de la présente annexe est publié dans le RO et le RS uniquement sous forme de renvoi. Il peut être consulté à l’adresse suivante: https://fedlex.data.admin.ch/eli/oc/2026/111 > Informations générales > Étendue de la publication > Publication d’une partie d’un texte sous la forme d’un renvoi.
+[^22]: Le contenu de la présente annexe est publié dans le RO et le RS uniquement sous forme de renvoi. Il peut être consulté à l’adresse suivante: https://fedlex.data.admin.ch/eli/oc/2026/111 > Informations générales > Étendue de la publication > Publication d’une partie d’un texte sous la forme d’un renvoi.
