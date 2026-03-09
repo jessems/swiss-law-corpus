@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2025/838"
 title: "Ordinanza del 12 dicembre 2025 che istituisce provvedimenti nei confronti della Repubblica Islamica dell’Iran"
 lang: "it"
-version: "2026-02-10"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2025/838/20260210/it/xml/fedlex-data-admin-ch-eli-cc-2025-838-20260210-it-xml.xml"
+version: "2026-03-10"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2025/838/20260310/it/xml/fedlex-data-admin-ch-eli-cc-2025-838-20260310-it-xml.xml"
 format: "akn"
 ---
 
@@ -12,7 +12,7 @@ format: "akn"
 
 Ordinanza<br>che istituisce provvedimenti nei confronti <br>della Repubblica Islamica dell’Iran
 
-del 12 dicembre 2025 (Stato 10 febbraio 2026)
+del 12 dicembre 2025 (Stato 10 marzo 2026)
 
 Il Consiglio federale svizzero,
 
@@ -547,7 +547,7 @@ L’articolo 8 capoversi 1 e 2 non si applica:
 
 ###### Art. 34 Entrata in vigore
 
-La presente ordinanza entra in vigore il 12 dicembre 2025 alle ore 23[^17].
+La presente ordinanza entra in vigore il 12 dicembre 2025 alle ore 23.
 
 Allegato 1
 
@@ -557,8 +557,8 @@ Allegato 1
 
 ## A. Beni, tecnologie e software
 
-- 1. Beni, tecnologie e software di cui all’allegato 2 parte 1 OBDI[^18];
-- 2. Materiali nucleari di cui all’articolo 1 dell’ordinanza del 10 dicembre 2004[^19] sull’energia nucleare.
+- 1. Beni, tecnologie e software di cui all’allegato 2 parte 1 OBDI[^17];
+- 2. Materiali nucleari di cui all’articolo 1 dell’ordinanza del 10 dicembre 2004[^18] sull’energia nucleare.
 
 ## B. Altri beni
 
@@ -719,13 +719,14 @@ Nel presente allegato s’intende per:
 |  | Materiali energetici, come segue, e relative miscele: |
 | ex 2812 90 | difluoroammina (n. CAS 10405-27-3) |
 | ex 2850 00<br>ex 2908 99<br>ex 3602 00 | azoturo di piombo (n. CAS 13424-46-9), stifnato normale di piombo (n. CAS 15245‑44‑0) e stifnato basico di piombo (n. CAS 12403‑82‑6) ed esplosivi primari o composizioni di innesco contenenti azoturi o complessi di azoturi |
+| ex 2902 41<br>ex 2902 42<br>ex 2902 43<br>ex 2902 44 | trinitrossilene |
 | ex 2904 20 | trinitronaftalina (CUS 90003) |
 | ex 2904 20 | tetranitronaftalina |
 | ex 2904 20 | trinitrossilene |
 | ex 2904 20 | 2,4,6-trinitrotoluene (TNT) (n. CAS 118-96-7) |
 | ex 2905 59 | 2,2-dinitropropanolo (n. CAS 918-52-5) |
 | ex 2908 99 | picrato di ammonio (n. CAS 131-74-8) |
-| ex 2909 30 | trinitroanisolo (n. CAS 606-35-9) |
+| ex 2909 30 | trinitroanisolo |
 | ex 2916 12 | etilesilacrilato (n. CAS 103-11-7) |
 | ex 2917 19 | diottimaleato (n. CAS 142-16-5) |
 | ex 2920 90 | nitroglicerina (o trinitrato di glicerina, trinitroglicerina) (NG) (n. CAS 55‑63‑0) |
@@ -742,7 +743,7 @@ Nel presente allegato s’intende per:
 | ex 3505 10 | nitroamido (n. CAS 9056-38-6) |
 | ex 3601 00 | Polvere nera |
 | 3912 20 | nitrocellulosa (n. CAS 9004-70-0) |
-| ex 5402 11<br>ex 5501 11<br>ex 5503 11<br>ex 6815 11<br>ex 6815 12<br>ex 6815 19<br>ex 7019 19 | Materiali fibrosi o filamentosi non sottoposti ad autorizzazione nell’allegato 2, parte 2, voci 1C010 o 1C210 OBDI[^20], destinati all’uso in strutture composite con modulo specifico di 3,18 × 10<sup>6</sup> m o più e carico di rottura specifico di 7,62 × 10<sup>4</sup> m o più. |
+| ex 5402 11<br>ex 5501 11<br>ex 5503 11<br>ex 6815 11<br>ex 6815 12<br>ex 6815 19<br>ex 7019 19 | Materiali fibrosi o filamentosi non sottoposti ad autorizzazione nell’allegato 2, parte 2, voci 1C010 o 1C210 OBDI[^19], destinati all’uso in strutture composite con modulo specifico di 3,18 × 10<sup>6</sup> m o più e carico di rottura specifico di 7,62 × 10<sup>4</sup> m o più. |
 | ex 2805 30<br>ex 2846 10<br>ex 2846 90<br>ex 5402 11<br>ex 5501 11<br>ex 5503 11<br>ex 6815 11<br>ex 6815 12<br>ex 6815 13<br>ex 6815 19<br>ex 7019 12<br>ex 7019 19 | Nanomateriali, come segue:a. nanomateriali semiconduttori;b. nanomateriali a base di compositi; oppurec. qualsiasi dei seguenti nanomateriali a base di carbonio:1. nanotubi di carbonio;2. nanofibre di carbonio;3. fullereni;4. grafeni; oppure5. nanoparticelle sferiche concentriche di carbonio (cipolle). Note Ai fini della presente autorizzazione, per nanomateriale si intende un materiale che soddisfa almeno uno dei criteri seguenti:1. consiste di particelle aventi una o più dimensioni esterne comprese fra 1 nm e 100 nm per oltre l’1 % della distribuzione dimensionale numerica;2. presenta strutture interne o di superficie aventi una o più dimensioni comprese fra 1 nm e 100 nm;3. ha una superficie specifica in volume superiore a 60 m<sup>2</sup>/cm<sup>3</sup>, ad esclusione dei materiali che consistono di particelle di dimensioni inferiori a 1 nm. |
 | ex 2849 90<br>ex 8101 10<br>ex 8101 94<br>ex 8101 97<br>ex 8101 99 | Tungsteno, carburo di tungsteno e leghe di tungsteno, non sottoposti ad autorizzazione nell’allegato 2, parte 2, voci 1C117 e 1C226 OBDI e nell’allegato 2, parte B, voce II.A1.013 o II.A1.017 della presente ordinanza, contenenti in peso più del 90 % di tungsteno. Nota 1 Ai fini della presente autorizzazione, sono esclusi i fili. Nota 2 Ai fini della presente autorizzazione, sono esclusi gli strumenti medici o chirurgici. |
 | ex 3901 20<br>ex 5402 39<br>ex 5402 49<br>ex 5402 59<br>ex 5402 69<br>ex 5404 90<br>ex 5407 20<br>ex 5501 90<br>ex 5503 90<br>ex 5506 90<br>ex 5601 30 | Polietilene ad altissimo peso molecolare (UHMWPE), non sottoposto ad autorizzazione nell’allegato 2, parte 2, voce 1C010 o 1C210 OBDI, presentato in una delle forme seguenti:a. forme primarie;b. filati o monofilamenti;c. fasci di filamenti;d. fasci di fibre (rovings);e. fibre in fiocco o tagliate;f. tessuti;g. pasta o borre. |
@@ -770,6 +771,12 @@ Nel presente allegato s’intende per:
 | 8532 22 | Condensatori elettrolitici all’alluminio |
 | 8532 24 | Condensatori a dielettrico di ceramica, a più strati |
 | ex 8536 69<br>ex 8536 90 | Spine di corrente, connettori, spine a jack, ponti, terminali, prese o adattatori, aventi una delle caratteristiche seguenti:a. qualificati per funzionare ad una temperatura ambiente superiore a 398 K (125 °C);b. qualificati per funzionare ad una temperatura ambiente inferiore a 218 K (– 55 °C);c. qualificati per funzionare nell’intera gamma di temperatura ambiente da 218 K (– 55 °C) a 398 K (125 °C). |
+| 8504 40 | Convertitori statici |
+| 8486 10 | Macchine e apparecchi per la fabbricazione di lingotti o di placchette semiconduttori |
+| 8486 20 | Macchine e apparecchi per la fabbricazione di dispositivi semiconduttori o di circuiti integrati elettronici |
+| 9030 20 | Oscilloscopi e oscillografi |
+| 9030 82 | Strumenti e apparecchi per la misura o il controllo di dischi (wafer) o di dispositivi a semiconduttore |
+| 8543 20 | Generatori di segnali |
 | ex 8541 10<br>ex 8541 21<br>ex 8541 29<br>ex 8541 30<br>ex 8541 49<br>ex 8541 51<br>ex 8541 59 | Dispositivi a semiconduttore che rispettano la norma militare MIL‑STD‑750D o altre norme equivalenti. Nota tecnica ai fini della presente autorizzazione, i dispositivi a semiconduttore sono componenti elettronici che si basano sulle proprietà elettroniche di un materiale semiconduttore, ad esempio diodi, trasduttori, dispositivi fotosensibili, tiristori, diac, triac o transistor, compresi transistor a effetto di campo in tecnologia MOS (MOSFET), FET, FINFETs, IGBT. |
 | 8541 60 | Cristalli piezoelettrici montati |
 | ex 8542 31<br>ex 8542 39 | Circuiti integrati, come segue: rete di porte programmabili dall’utilizzatore (FPGA), microcontrollori, microprocessori, processori di segnale, analizzatori di segnale, convertitori analogico-digitale (ADC), regolatori di tensione, codificatori video e convertitori CC/CC. |
@@ -801,6 +808,7 @@ Nel presente allegato s’intende per:
 | ex 8525 89<br>ex 9006 30 | Apparecchi da ripresa che soddisfano i criteri dell’allegato 2 parte 2 voce 6A003 lettera b numero 4 OBDI |
 | ex 8529 90<br>ex 8542 39<br>ex 9006 91<br>ex 9013 80<br>ex 9025 80<br>ex 9025 90<br>ex 9026 80<br>ex 9026 90<br>ex 9027 50<br>ex 9032 10 | Sensori ottici, come segue:a. tubi intensificatori d’immagine e loro componenti appositamente progettati, come segue:1. tubi intensificatori d’immagine aventi le caratteristiche seguenti:– risposta di picco nella gamma di lunghezze d’onda superiori a 400 nm, ma non superiori a 1050 nm,– una placca a microcanali per amplificazione elettronica dell’immagine con una spaziatura dei fori (da centro a centro) inferiore a 25 μm, e– una delle caratteristiche seguenti:1. un fotocatodo S-20, S-25 o multialcalino,2. un fotocatodo GaAs o GaInAs;2. placche a microcanali appositamente progettate aventi le caratteristiche seguenti:– 15 000 o più tubi cavi per placca, e– spaziatura dei fori (da centro a centro) inferiore a 25 μm;b. apparecchiature per l’immagine a visione diretta funzionanti nello spettro visibile o all’infrarosso che incorporano tubi intensificatori d’immagine aventi le caratteristiche del tubo intensificatore d’immagine di cui alla presente autorizzazione. |
 | ex 9006 30 | Apparecchi da ripresa per rilevazione aerea |
+| 9013 10 | Cannocchiali con mirino di puntamento per armi; periscopi; cannocchiali per macchine, apparecchi o strumenti di questo capitolo o della sezione XVI |
 | ex 9013 20<br>ex 9013 80<br>ex 9013 90<br>ex 9015 10<br>ex 9015 80<br>ex 9015 90<br>ex 9031 80<br>ex 9031 90<br>ex 9033 | Telemetri laser avionici |
 | ex 8506 | Celle primarie o batterie e componenti aventi una densità di energia di 150 Wh/kg o più alla temperatura di 293 K (20 <sup>o</sup>C) Note tecniche 1. Ai fini della presente autorizzazione, la densità di energia (Wh/kg) è calcolata moltiplicando la tensione nominale per la capacità nominale espressa in ampere/ora (Ah) e dividendo il prodotto ottenuto per la massa espressa in chilogrammi. Se la capacità nominale non è definita, la densità di energia è calcolata moltiplicando il quadrato della tensione nominale per la durata della scarica, espressa in ore, e dividendo il prodotto ottenuto per il carico di scarica espresso in ohm e la massa espressa in chilogrammi.2. Ai fini della presente autorizzazione, per cella si intende un dispositivo elettrochimico che è dotato di elettrodi positivi e negativi e di un elettrolito e costituisce una sorgente di energia elettrica. È l’elemento costitutivo principale di una batteria.3. Ai fini della presente autorizzazione, per cella primaria si intende una cella che non è progettata per essere caricata da un’altra sorgente. |
 | ex 8526 10<br>ex 8529 90<br>ex 9015 10<br>ex 90 | Sistemi e apparecchiature radar e componenti principali per radar, diversi da quelli specificati nell’OBDI, e loro componenti appositamente progettati, come segue:a. apparecchiature radar avioniche, diverse da quelle specificate nell’OBDI, e loro componenti appositamente progettati;b. apparecchiature radar a laser oppure apparecchiature per la rivelazione e la misura della distanza a mezzo della luce (LIDAR) qualificate per impiego spaziale appositamente progettate per effettuare rilevamenti o per l’osservazione meteorologica;c. sistemi visivi potenziati per mappatura mediante radar a onde millimetriche appositamente progettati per aeromobili ad ala rotante, aventi le caratteristiche seguenti:1. funzionanti a una frequenza di 94 GHz,2. potenza media di uscita inferiore a 20 mW,3. larghezza del fascio radar di 1 grado, e4. gamma di funzionamento uguale o superiore a 1500 m. |
@@ -812,14 +820,14 @@ Nel presente allegato s’intende per:
 
 | Codice SA | Designazione |
 |---|---|
-| ex 8517 61<br>ex 8526 92<br>ex 8537 10<br>ex 8543 70 90<br>ex 8807 30 | Unità di controllo a distanza per veicoli aerei senza equipaggio (UAV) |
+| ex 8517 61<br>ex 8526 92<br>ex 8537 10<br>ex 8543 70 <br>ex 8807 30 | Unità di controllo a distanza per veicoli aerei senza equipaggio (UAV) |
 | ex 8517 62<br>ex 8517 69 | Apparecchiature, dispositivi o macchinari di telecomunicazione per aeromobili |
 | ex 8517 71<br>ex 8529 10 | Antenne e riflettori di antenne per aeromobili |
 | ex 8517 71<br>ex 8526 10<br>ex 8526 91<br>ex 8526 92<br>ex 8529 10<br>ex 8529 90 | Attrezzature per sistemi di navigazione via satellite, comprese le antenne adatte alla ricezione di segnali GNSS |
 | ex 8526 10<br>ex 8529 90 | Radar per veicoli aerei senza equipaggio (UAV) e loro componenti appositamente progettati, fra gli altri i sistemi radar seguenti: a rivelazione e misura della distanza a mezzo della luce (LIDAR), avioportato da intercettazione, di inseguimento del bersaglio (TT), di artiglieria contraerea , di acquisizione del bersaglio , avioportato di allarme tempestivo |
 | ex 8526 91<br>ex 8529 90 | Apparecchi di radionavigazione per aeromobili e loro componenti appositamente progettati |
 | ex 8537 10<br>ex 8807 30 | Unità di controllo di volo (FCU) per veicoli aerei senza equipaggio (UAV) |
-| ex 8543 70 | Registratori digitali di dati di volo Nota: non si applica ai registratori di dati di volo che soddisfano le caratteristiche seguenti:a. omologati dalle autorità dell’aviazione civile di uno o più Stati membri dell’UE o Stati partecipanti all’intesa di Wassenaar; eb. destinati ad aeromobili non militari per i quali le autorità dell’aviazione civile di uno o più Stati membri dell’UE o Stati partecipanti all’intesa di Wassenaar hanno rilasciato per l’aeromobile con quello specifico tipo di motore:1. una certificazione di tipo civile, oppure2. un documento equivalente riconosciuto dall’Organizzazione dell’aviazione civile internazionale (ICAO) |
+| ex 8543 70 | Registratori digitali di dati di volo |
 | ex 9014 20<br>ex 9014 80<br>ex 9014 90 | Sistemi di navigazione inerziale, unità di misura inerziali (IMU), accelerometri o giroscopi |
 
 ## I. Categoria 9 – Materiale aerospaziale e propulsione
@@ -848,7 +856,7 @@ Allegato 4
 
 # Beni soggetti ai divieti concernenti la fornitura e l’acquisizione di materiale d’armamento e di beni che potrebbero essere utilizzati per la repressione interna
 
-- 1 Bombe e bombe a mano non menzionate nell’allegato 1 OMB[^21] e nell’allegato 3 OBDI[^22].
+- 1 Bombe e bombe a mano non menzionate nell’allegato 1 OMB[^20] e nell’allegato 3 OBDI[^21].
 - 2
   I seguenti veicoli, fatta eccezione per i veicoli appositamente progettati per la lotta antincendio:
   - 2.1 veicoli dotati di cannone ad acqua appositamente progettati o modificati a fini antisommossa;
@@ -1269,19 +1277,19 @@ Allegato 12
 
 (art. 16 cpv. 1 lett. a, 2 lett. a e b, 4, 5 lett. c, 17 cpv. 3, <br>26 cpv. 1 e 3, 27 lett. b e 31)
 
-# Persone fisiche soggette alle sanzioni finanziarie e al divieto di ingresso e di transito nonché imprese e organizzazioni soggette alle sanzioni finanziarie [^23]
+# Persone fisiche soggette alle sanzioni finanziarie e al divieto di ingresso e di transito nonché imprese e organizzazioni soggette alle sanzioni finanziarie [^22]
 
 Allegato 13
 
 (art. 16 cpv. 1 lett. b, 2 lett. c, 4, 5 lett. c, 17 cpv. 3, 20 cpv. 4, <br>26 cpv. 1 e 3, 27 lett. b e 31)
 
-# Persone fisiche soggette alle sanzioni finanziarie e al divieto di ingresso e di transito nonché imprese e organizzazioni soggette alle sanzioni finanziarie [^24]
+# Persone fisiche soggette alle sanzioni finanziarie e al divieto di ingresso e di transito nonché imprese e organizzazioni soggette alle sanzioni finanziarie [^23]
 
 Allegato 14
 
 (art. 16 cpv. 1 lett. c, 2 lett. a, 4, 5 lett. c, 17 cpv. 3, 27 lett. b e 31)
 
-# Persone fisiche soggette alle sanzioni finanziarie[^25]
+# Persone fisiche soggette alle sanzioni finanziarie[^24]
 
 Allegato 15
 
@@ -1308,12 +1316,11 @@ Allegato 15
 [^14]: [RU 2007 403; 2008 1821, 4101; 2010 2879, 3569]
 [^15]: [RU 2016 59, 383, 1477, 1479, 3699; 2017 243, 2697; 2018 1657, 2421; 2019 1341, 1893, 4093; 2020 1411, 2831, 3607, 4933; 2021 248, 491, 589; 2022 316, 435; 2023 227, 236 cifra I n. 9, 555, 606, 817; 2024 177, 422, 616; 2025 41, 222, 231, 261, 514, 528 cifra I n. 8, 627]
 [^16]: [RU 2016 59, 383, 1477, 1479, 3699; 2017 243, 2697; 2018 1657, 2421; 2019 1341, 1893, 4093; 2020 1411, 2831, 3607, 4933; 2021 248, 491, 589; 2022 316, 435; 2023 227, 236 cifra I n. 9, 555, 606, 817; 2024 177, 422, 616; 2025 41, 222, 231, 261, 514, 528 cifra I n. 8, 627]
-[^17]: Pubblicazione urgente del 12 dic. 2025 ai sensi dell’art. 7 cpv. 3 della legge del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512).
-[^18]: RS 946.202.1
-[^19]: RS 732.11
-[^20]: RS 946.202.1
-[^21]: RS 514.511
-[^22]: RS 946.202.1. L’all. 3 OBDI può essere consultato sul seguente indirizzo Internet: www.seco.admin.ch > Politica economica esterna e cooperazione economica > Controlli all’esportazione e sanzioni > Prodotti industriali e beni militari speciali > Legge e elenchi dei beni.
-[^23]: Il contenuto del presente allegato è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2025/838 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
-[^24]: Il contenuto del presente allegato è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2025/838 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
-[^25]: Il contenuto del presente allegato è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2025/838 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
+[^17]: RS 946.202.1
+[^18]: RS 732.11
+[^19]: RS 946.202.1
+[^20]: RS 514.511
+[^21]: RS 946.202.1. L’all. 3 OBDI può essere consultato sul seguente indirizzo Internet: www.seco.admin.ch > Politica economica esterna e cooperazione economica > Controlli all’esportazione e sanzioni > Prodotti industriali e beni militari speciali > Legge e elenchi dei beni.
+[^22]: Il contenuto del presente all. è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2026/111 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
+[^23]: Il contenuto del presente all. è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2026/111 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
+[^24]: Il contenuto del presente all. è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2026/111 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
