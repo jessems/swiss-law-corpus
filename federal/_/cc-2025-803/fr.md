@@ -4,8 +4,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2025/803"
 title: "Accord du 21 décembre 2023 de reconnaissance mutuelle entre la Confédération suisse et le Royaume-Uni de Grande-Bretagne et d’Irlande du Nord dans le domaine des services financiers (Berne Financial Services Agreement, BFSA)"
 short: "BFSA"
 lang: "fr"
-version: "2026-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2025/803/20260101/fr/xml/fedlex-data-admin-ch-eli-cc-2025-803-20260101-fr-xml.xml"
+version: "2026-03-10"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2025/803/20260310/fr/xml/fedlex-data-admin-ch-eli-cc-2025-803-20260310-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -21,7 +21,7 @@ Accord<br>de reconnaissance mutuelle entre la Confédération suisse et le Royau
 
 Conclu à Berne le 21 décembre 2023<br>Approuvé par l’Assemblée fédérale le 21 mars 2025[^1]<br>Entré en vigueur par échange de notes le 1<sup>er</sup> janvier 2026
 
-(État le 1<sup>er</sup> janvier 2026)
+(État le 10 mars 2026)
 
 *Préambule*
 
@@ -35,7 +35,7 @@ ci-après dénommés collectivement les «parties» et individuellement une «pa
 
 *résolus* à éliminer les entraves à la fourniture de services financiers et à supprimer les obstacles réglementaires aux activités transfrontalières sur la base de et assuré par la reconnaissance mutuelle et par une coopération étroite en matière de réglementation et de surveillance,
 
-*s**’**efforçant* de renforcer leur coopération en lien avec les services financiers visés par le présent accord de reconnaissance mutuelle dans le domaine des services financiers («accord») et d’assurer que les entreprises bénéficient d’un cadre réglementaire prévisible, même en cas de révocation de la reconnaissance mutuelle,
+*s’efforçant* de renforcer leur coopération en lien avec les services financiers visés par le présent accord de reconnaissance mutuelle dans le domaine des services financiers («accord») et d’assurer que les entreprises bénéficient d’un cadre réglementaire prévisible, même en cas de révocation de la reconnaissance mutuelle,
 
 *décidés* à garantir la stabilité financière, l’intégrité du marché et la protection des investisseurs et des consommateurs dans le champ d’application de l’accord,
 
@@ -603,7 +603,7 @@ Sauf disposition contraire, les notifications et les autres informations sont é
 
 Fait en deux exemplaires à Berne, le 21 décembre 2023, en langues allemande et anglaise, chaque texte faisant également foi. En cas de contradiction entre les versions faisant foi, le texte anglais prévaut.
 
-| Pour la <br>Confédération suisse<br> Karin Keller-Sutter | Pour le <br>Royaume-Uni de Grande-Bretagne <br>et d’Irlande Jeremy Hunt |
+| Pour la <br>Confédération suisse<br> Karin Keller-Sutter | Pour le <br>Royaume-Uni de Grande-Bretagne <br>et d’Irlande du Nord Jeremy Hunt |
 |---|---|
 
 Annexe
@@ -2068,7 +2068,7 @@ Lorsqu’une partie se conforme aux exigences internes en matière d’autorisat
     - i. mettre à disposition les informations nécessaires pour contribuer à l’examen des éléments visés au par. a par l’autorité de surveillance du Royaume-Uni compétente, et
     - ii. si nécessaire, prendre des mesures pour corriger sans délai la situation.
   - d. Lorsque le dialogue visé au par. b n’a pas permis de résoudre le cas, l’autorité de surveillance du Royaume-Uni compétente peut se renseigner directement auprès d’un prestataire de services financiers couvert suisse.
-  - e. Dans la mesure où cela est raisonnablement possible et en tenant compte de l’urgence d’une situation spécifique, l’autorité de surveillance compétente informe la FINMA de toute demande de renseignements visée à la lettre b ou, dans les cas urgents, parallèlement à la demande adressée au prestataire de services financiers couvert.
+  - e. Dans la mesure où cela est raisonnablement possible et en tenant compte de l’urgence d’une situation spécifique, l’autorité de surveillance compétente informe la FINMA de toute demande de renseignements visée à la lettre d ou, dans les cas urgents, parallèlement à la demande adressée au prestataire de services financiers couvert.
   - f. Dans les limites de leur cadre juridique respectif, les autorités de surveillance prennent toutes les mesures nécessaires pour permettre la transmission directe d’informations confidentielles par les prestataires de services financiers couverts à l’autorité de surveillance compétente de l’autre partie.
 - 4. Droit d’intervention de l’État hôte
   - a. Lorsque le dialogue visé au par. 3.b ne résout pas le cas énoncé au par. 3.a, l’autorité de surveillance du Royaume-Uni peut restreindre tout ou partie des services couverts pertinents fournis au Royaume-Uni par un prestataire de services financiers couvert suisse si elle estime que cela est nécessaire pour atténuer le risque en question.
