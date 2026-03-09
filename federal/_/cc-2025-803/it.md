@@ -4,8 +4,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2025/803"
 title: "Accordo del 21 dicembre 2023 tra la Confederazione Svizzera e il Regno Unito di Gran Bretagna e d’Irlanda del Nord concernente il riconoscimento reciproco nel settore dei servizi finanziari (Berne Financial Services Agreement, BFSA)"
 short: "BFSA"
 lang: "it"
-version: "2026-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2025/803/20260101/it/xml/fedlex-data-admin-ch-eli-cc-2025-803-20260101-it-xml.xml"
+version: "2026-03-10"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2025/803/20260310/it/xml/fedlex-data-admin-ch-eli-cc-2025-803-20260310-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -15,11 +15,13 @@ format: "akn"
 
 Traduzione
 
-Accordo<br>tra la Confederazione Svizzera e <br>il Regno Unito di Gran Bretagna e d’Irlanda del Nord<br>concernente il riconoscimento reciproco <br>nel settore dei servizi finanziari<br>(Berne Financial Services Agreement, BFSA)
+Accordo<br>tra la Confederazione Svizzera e <br>il Regno Unito di Gran Bretagna e d’Irlanda del Nord<br>concernente il riconoscimento reciproco <br>nel settore dei servizi finanziari
+
+(Berne Financial Services Agreement, BFSA)
 
 Concluso a Berna il 21 dicembre 2023<br>Approvato dall’Assemblea federale il 21 marzo 2025[^1]<br>Entrato in vigore mediante scambio di note il 1° gennaio 2026
 
-(Stato 1° gennaio 2026)
+(Stato 10 marzo 2026)
 
 Preambolo
 
