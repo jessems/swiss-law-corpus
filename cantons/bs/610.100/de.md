@@ -3,19 +3,19 @@ jurisdiction: "BS"
 number: "610.100"
 title: "Gesetz über den kantonalen Finanzhaushalt"
 lang: "de"
-version: "2016-07-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/610.100/versions/3842/show_as_json"
+version: "2026-03-12"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/610.100/versions/6799/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3007"
 format: "lexwork"
 ---
 
 610.100
 
-Gesetz über den kantonalen Finanzhaushalt
+Gesetz über den kantonalen Finanzhaushalt \*
 
-(Finanzhaushaltgesetz)
+(Finanzhaushaltgesetz, FHG)
 
-Vom 14. März 2012 (Stand 1. Juli 2016)
+Vom 14. März 2012 (Stand 12. März 2026)
 
 Der Grosse Rat des Kantons Basel-Stadt,
 
@@ -59,9 +59,9 @@ beschliesst:
 
 <sup>1</sup> Der Regierungsrat überprüft die kantonalen Tätigkeiten periodisch, mindestens ein Mal pro Legislaturperiode, auf ihre staatliche Notwendigkeit, ihre Wirksamkeit und die Effizienz ihrer Erbringung sowie auf die Tragbarkeit ihrer finanziellen Auswirkungen.
 
-<sup>2</sup> Er kann dabei Schwerpunkte vornehmen und orientiert sich an Vergleichsgrössen ausserhalb der kantonalen Verwaltung.
+<sup>2</sup> Er kann dabei Schwerpunkte vornehmen und orientiert sich an Vergleichsgrössen ausserhalb der kantonalen Verwaltung. Er setzt sich konkrete Entlastungsziele. \*
 
-<sup>3</sup> Der Regierungsrat unterbreitet dem Grossen Rat das Ergebnis der Prüfung zur Kenntnisnahme und veranlasst gegebenenfalls das Erforderliche.
+<sup>3</sup> Der Regierungsrat unterbreitet dem Grossen Rat das Ergebnis der Prüfung zur Kenntnisnahme und veranlasst gegebenenfalls das Erforderliche. Er berichtet über die Erreichung der Entlastungsziele. \*
 
 ###### § 8 Vorprüfung von Vorlagen auf finanzielle Auswirkungen
 
@@ -540,12 +540,18 @@ KB 17.03.2012
 | 28.02.2016 | 29.02.2016 | § 50 Abs. 1 | geändert | - |
 | 28.02.2016 | 29.02.2016 | § 50a | eingefügt | - |
 | 28.02.2016 | 29.02.2016 | § 50b | eingefügt | - |
+| 14.01.2026 | 12.03.2026 | Erlasstitel | geändert | KB 17.01.2026 |
+| 14.01.2026 | 12.03.2026 | § 7 Abs. 2 | geändert | KB 17.01.2026 |
+| 14.01.2026 | 12.03.2026 | § 7 Abs. 3 | geändert | KB 17.01.2026 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 14.03.2012 | 01.04.2012 | Erstfassung | KB 17.03.2012 |
+| Erlasstitel | 14.01.2026 | 12.03.2026 | geändert | KB 17.01.2026 |
+| § 7 Abs. 2 | 14.01.2026 | 12.03.2026 | geändert | KB 17.01.2026 |
+| § 7 Abs. 3 | 14.01.2026 | 12.03.2026 | geändert | KB 17.01.2026 |
 | § 49 | 03.06.2015 | 01.07.2016 | Titel geändert | KB 06.06.2015 |
 | § 49 Abs. 1 | 03.06.2015 | 01.07.2016 | geändert | KB 06.06.2015 |
 | § 50 Abs. 1 | 28.02.2016 | 29.02.2016 | geändert | - |
