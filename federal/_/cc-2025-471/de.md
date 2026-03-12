@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2025/471"
 title: "Verordnung des BLV vom 17. Juli 2025 über Massnahmen im Zusammenhang mit der Dermatitis nodularis (Lumpy Skin Disease)​"
 lang: "de"
-version: "2025-10-24"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2025/471/20251024/de/xml/fedlex-data-admin-ch-eli-cc-2025-471-20251024-de-xml-3.xml"
+version: "2026-03-13"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2025/471/20260313/de/xml/fedlex-data-admin-ch-eli-cc-2025-471-20260313-de-xml.xml"
 format: "akn"
 ---
 
@@ -12,7 +12,7 @@ format: "akn"
 
 Verordnung des BLV <br>über Massnahmen im Zusammenhang mit der Dermatitis nodularis (Lumpy Skin Disease)
 
-vom 17. Juli 2025 (Stand am 24. Oktober 2025)
+vom 17. Juli 2025 (Stand am 13. März 2026)
 
 Das Bundesamt für Lebensmittelsicherheit und Veterinärwesen (BLV),
 
@@ -33,6 +33,12 @@ Der Umfang der Schutz- und Überwachungszonen nach Artikel 88 Absatz 1 TSV ist i
 ###### Art. 3 Anwendbares Recht
 
 Die Ein- und Ausfuhr von Tieren empfänglicher Arten sowie von Fleisch, Milch und tierischen Nebenprodukten solcher Tiere in beziehungsweise aus den Schutz- und Überwachungszonen richten sich nach den Bestimmungen der Verordnung des EDI vom 18. November 2015[^5] über die Ein-, Durch- und Ausfuhr von Tieren und Tierprodukten im Verkehr mit den EU-Mitgliedstaaten, Island und Norwegen sowie Nordirland und den Bestimmungen der EDAV‑DS.
+
+# 1a. Abschnitt:[^6] Einschränkung des grenzüberschreitenden Tierverkehrs
+
+###### Art. 3a Verbot der Sömmerung und des Grenzweidgangs in Frankreich
+
+Die Sömmerung und der Grenzweidegang von Tieren empfänglicher Arten in Frankreich sind verboten.
 
 # 2. Abschnitt: Massnahmen in den Schutzzonen
 
@@ -77,7 +83,7 @@ Tierische Nebenprodukte von Tieren empfänglicher Arten aus der Überwachungszon
 - a. aus Gebieten oder Betrieben der Überwachungszonen verbracht werden;
 - b. als Futtermittel oder zur Herstellung von Düngemitteln oder technischen Produkten verwendet werden.
 
-<sup>2</sup> Die Artikel 43 und 44 der Verordnung vom 25. Mai 2011[^6] über tierische Nebenprodukte (VTNP) bleiben vorbehalten.
+<sup>2</sup> Die Artikel 43 und 44 der Verordnung vom 25. Mai 2011[^7] über tierische Nebenprodukte (VTNP) bleiben vorbehalten.
 
 ###### Art. 9 Verfütterung von Rohmilch
 
@@ -87,7 +93,7 @@ Tierische Nebenprodukte von Tieren empfänglicher Arten aus der Überwachungszon
 
 # 4. Abschnitt: Impfmassnahmen
 
-###### Art. 10[^7] Impfzonen und Impfpflicht
+###### Art. 10[^8] Impfzonen und Impfpflicht
 
 <sup>1</sup> Tiere empfänglicher Arten, die in den Impfzonen gehalten werden, müssen gegen LSD geimpft werden.
 
@@ -95,24 +101,19 @@ Tierische Nebenprodukte von Tieren empfänglicher Arten aus der Überwachungszon
 
 ###### Art. 11 Impfstoffe und Anwendung
 
-<sup>1</sup>
-
-Für die Impfung werden die folgenden Präparate verwendet:
-
-- a. Bovilis Lumpyvax-E der Herstellerin Intervet International B.V. – MSD Animal Health;
-- b. OBP Lumpy Skin Disease der Herstellerin Onderstepoort Biological Products SOC Ltd.
+<sup>1</sup> Für die Impfung wird das Präparat Bovilis Lumpyvax-E der Herstellerin Intervet International B.V. – MSD Animal Health verwendet.[^9]
 
 <sup>2</sup> Die Standarddosis wird bei gesunden Tieren appliziert.
 
-<sup>3</sup> Im Weiteren richtet sich die Applikation nach der Packungsbeilage des jeweiligen Impfstoffes.
+<sup>3</sup> Die Applikation richtet sich nach der Packungsbeilage des Impfstoffes.[^10]
 
-###### Art. 12 Absetzfristen
+###### Art. 12[^11] Absetzfristen
 
-Die Absetzfristen richten sich nach der Packungsbeilage des jeweiligen Impfstoffes.
+Die Absetzfristen richten sich nach der Packungsbeilage des Impfstoffes.
 
-###### Art. 13 Impfschutz
+###### Art. 13[^12] Impfschutz
 
-Die Grundimmunität richtet sich nach der Packungsbeilage des jeweiligen Impfstoffes.
+Die Grundimmunität richtet sich nach der Packungsbeilage des Impfstoffes.
 
 ###### Art. 14 Zuteilung der Impfstoffdosen an die Kantone
 
@@ -126,7 +127,7 @@ Die Grundimmunität richtet sich nach der Packungsbeilage des jeweiligen Impfsto
 
 <sup>2</sup> Die Kantonstierärztinnen und Kantonstierärzte sind für die Durchführung der Impfungen verantwortlich. Sie erteilen namentlich die Aufträge an die Tierärztinnen und Tierärzte.
 
-<sup>3</sup> Das den Impfstoff vertreibende Unternehmen sorgt dafür, dass die Impfstoffe sachgerecht gelagert und termingerecht an die von den Kantonstierärztinnen und Kantonstierärzten bezeichneten Stellen geliefert werden. Es gelten die Regeln der Guten Vertriebspraxis gemäss Anhang 4 der Arzneimittel-Bewilligungsverordnung vom 14. November 2018[^8].
+<sup>3</sup> Das den Impfstoff vertreibende Unternehmen sorgt dafür, dass die Impfstoffe sachgerecht gelagert und termingerecht an die von den Kantonstierärztinnen und Kantonstierärzten bezeichneten Stellen geliefert werden. Es gelten die Regeln der Guten Vertriebspraxis gemäss Anhang 4 der Arzneimittel-Bewilligungsverordnung vom 14. November 2018[^13].
 
 <sup>4</sup> Die Tierärztinnen und Tierärzte sind verantwortlich für die fachgerechte Applikation der Impfstoffe.
 
@@ -153,11 +154,11 @@ Die Daten werden im ASAN registriert. Die Eingabe erfolgt durch:
 
 Aus der Impfzone dürfen lebende Tiere empfänglicher Arten verstellt werden, wenn:
 
-- a.[^9] sie mindestens 28 Tage zuvor geimpft wurden;
+- a.[^14] sie mindestens 28 Tage zuvor geimpft wurden;
 - b. alle anderen Tiere des gleichen Bestandes mindestens 28 Tage zuvor geimpft wurden;
 - c. alle anderen Tiere des gleichen Bestandes einer klinischen und nötigenfalls einer Laboruntersuchung mit negativem Ergebnis unterzogen wurden;
-- d.[^10] die Tiere seit ihrer Geburt oder während eines ununterbrochenen Zeitraumes von mindestens 28 Tagen vor dem Verstelldatum in ihrem Ursprungsbetrieb gehalten wurden; und
-- e.[^11] alle Tiere empfänglicher Arten im Umkreis von 50 Kilometern um den Ursprungsbetrieb der Verstellung mindestens 60 Tage vor dem Verstelldatum geimpft oder wiedergeimpft wurden.
+- d.[^15] die Tiere seit ihrer Geburt oder während eines ununterbrochenen Zeitraumes von mindestens 28 Tagen vor dem Verstelldatum in ihrem Ursprungsbetrieb gehalten wurden; und
+- e.[^16] alle Tiere empfänglicher Arten im Umkreis von 50 Kilometern um den Ursprungsbetrieb der Verstellung mindestens 60 Tage vor dem Verstelldatum geimpft oder wiedergeimpft wurden.
 
 <sup>2</sup> Von Absatz 1 ausgenommen sind Tiere, die nach der Genehmigung der Kantonstierärztin oder des Kantonstierarztes direkt zur Schlachtung verbracht werden.
 
@@ -176,21 +177,21 @@ Innerhalb der Impfzone und zwischen Impfzonen dürfen lebende Tiere empfänglich
 
 ###### Art. 20 Versand von tierischen Nebenprodukten, Kolostrum, Milch und Milcherzeugnissen
 
-<sup>1</sup> Unverarbeitete tierische Nebenprodukte dürfen innerhalb der Schweiz an von der Kantonstierärztin oder vom Kantonstierarzt genannte Betriebe versendet werden, sofern sie unter der amtlichen Aufsicht der zuständigen Behörden für eine Verarbeitung oder Beseitigung in einer bewilligten Anlage nach Anhang 1*b* VTNP[^12] versendet werden. Ausgenommen sind unverarbeitete Häute und Felle.
+<sup>1</sup> Unverarbeitete tierische Nebenprodukte dürfen innerhalb der Schweiz an von der Kantonstierärztin oder vom Kantonstierarzt genannte Betriebe versendet werden, sofern sie unter der amtlichen Aufsicht der zuständigen Behörden für eine Verarbeitung oder Beseitigung in einer bewilligten Anlage nach Anhang 1*b* VTNP[^17] versendet werden. Ausgenommen sind unverarbeitete Häute und Felle.
 
 <sup>2</sup> Unverarbeitete Häute und Felle dürfen nur in einen Betrieb in der Impfzone verbracht werden, sofern sie unter der amtlichen Aufsicht der zuständigen Behörden zur Verarbeitung oder Beseitigung an eine bewilligte Anlage nach Anhang 1*b* VTNP versendet werden.
 
 <sup>3</sup> Kolostrum, Milch oder Milcherzeugnisse, die als tierische Nebenprodukte verwendet werden, dürfen nach der Pasteurisation aus der Impfzone heraus transportiert werden.
 
-<sup>4</sup> Die Einschränkungen nach den Absätzen 1–3 finden keine Anwendung auf die tierischen Nebenprodukte eines Tieres, bei dem die Bedingungen von Artikel 17 Absatz 1 erfüllt sind.[^13]
+<sup>4</sup> Die Einschränkungen nach den Absätzen 1–3 finden keine Anwendung auf die tierischen Nebenprodukte eines Tieres, bei dem die Bedingungen von Artikel 17 Absatz 1 erfüllt sind.[^18]
 
 ###### Art. 21 Anforderungen an die Fahrzeuge
 
 <sup>1</sup> Fahrzeuge, die für den Transport von Tieren empfänglicher Arten oder von tierischen Nebenprodukten solcher Tiere verwendet werden, müssen dicht sein und sowohl vor als auch nach jeder Fahrt gereinigt, desinfiziert und mit einem Insektenbekämpfungsmittel behandelt werden.
 
-<sup>2</sup> Beim Transport von Tieren empfänglicher Arten direkt zu einem Schlachthof oder bei jeglichem Transport von tierischen Nebenprodukten solcher Tiere genügt die Reinigung nach dem Transport.[^14]
+<sup>2</sup> Beim Transport von Tieren empfänglicher Arten direkt zu einem Schlachthof oder bei jeglichem Transport von tierischen Nebenprodukten solcher Tiere genügt die Reinigung nach dem Transport.[^19]
 
-###### Art. 21a[^15] Überwachungsmassnahmen
+###### Art. 21a[^20] Überwachungsmassnahmen
 
 Die Kantonstierärztin oder der Kantonstierarzt ordnet in den Impfzonen für die Bestände mit Tieren empfänglicher Arten die für die Überwachung nötigen Untersuchungen an.
 
@@ -202,7 +203,9 @@ Die Kantonstierärztin oder der Kantonstierarzt ordnet in den Impfzonen für die
 
 <sup>2</sup> Sie gilt bis zum 31. Dezember 2025.
 
-<sup>3</sup> Die Geltungsdauer dieser Verordnung wird bis zum 16. Mai 2026 verlängert.[^16]
+<sup>3</sup> Die Geltungsdauer dieser Verordnung wird bis zum 16. Mai 2026 verlängert.[^21]
+
+<sup>4</sup> Die Geltungsdauer dieser Verordnung wird bis zum 28. Februar 2027 verlängert.[^22]
 
 Anhang 1
 
@@ -240,14 +243,20 @@ Als Impfzonen gelten:
 [^3]: SR 916.443.10
 [^4]: SR 916.443.11
 [^5]: SR 916.443.111
-[^6]: SR 916.441.22
-[^7]: Fassung gemäss Ziff. I der V des BLV vom 22. Okt. 2025, in Kraft seit 24. Okt. 2025 (AS 2025 637).
-[^8]: SR 812.212.1
-[^9]: Die Berichtigung vom 18. Aug. 2025 betrifft nur den französischen Text (AS 2025 512).
-[^10]: Fassung gemäss Ziff. I der V des BLV vom 22. Okt. 2025, in Kraft seit 24. Okt. 2025 (AS 2025 637).
-[^11]: Fassung gemäss Ziff. I der V des BLV vom 22. Okt. 2025, in Kraft seit 24. Okt. 2025 (AS 2025 637).
-[^12]: SR 916.441.22
-[^13]: Eingefügt durch Ziff. I der V des BLV vom 22. Okt. 2025, in Kraft seit 24. Okt. 2025 (AS 2025 637).
-[^14]: Eingefügt durch Ziff. I der V des BLV vom 22. Okt. 2025, in Kraft seit 24. Okt. 2025 (AS 2025 637).
-[^15]: Eingefügt durch Ziff. I der V des BLV vom 22. Okt. 2025, in Kraft seit 24. Okt. 2025 (AS 2025 637).
-[^16]: Eingefügt durch Ziff. I der V des BLV vom 22. Okt. 2025, in Kraft seit 24. Okt. 2025 (AS 2025 637).
+[^6]: Eingefügt durch Ziff. I der V des BLV vom 11. März 2026, in Kraft seit 13. März 2026 (AS 2026 116).
+[^7]: SR 916.441.22
+[^8]: Fassung gemäss Ziff. I der V des BLV vom 22. Okt. 2025, in Kraft seit 24. Okt. 2025 (AS 2025 637).
+[^9]: Fassung gemäss Ziff. I der V des BLV vom 11. März 2026, in Kraft seit 13. März 2026 (AS 2026 116).
+[^10]: Fassung gemäss Ziff. I der V des BLV vom 11. März 2026, in Kraft seit 13. März 2026 (AS 2026 116).
+[^11]: Fassung gemäss Ziff. I der V des BLV vom 11. März 2026, in Kraft seit 13. März 2026 (AS 2026 116).
+[^12]: Fassung gemäss Ziff. I der V des BLV vom 11. März 2026, in Kraft seit 13. März 2026 (AS 2026 116).
+[^13]: SR 812.212.1
+[^14]: Die Berichtigung vom 18. Aug. 2025 betrifft nur den französischen Text (AS 2025 512).
+[^15]: Fassung gemäss Ziff. I der V des BLV vom 22. Okt. 2025, in Kraft seit 24. Okt. 2025 (AS 2025 637).
+[^16]: Fassung gemäss Ziff. I der V des BLV vom 22. Okt. 2025, in Kraft seit 24. Okt. 2025 (AS 2025 637).
+[^17]: SR 916.441.22
+[^18]: Eingefügt durch Ziff. I der V des BLV vom 22. Okt. 2025, in Kraft seit 24. Okt. 2025 (AS 2025 637).
+[^19]: Eingefügt durch Ziff. I der V des BLV vom 22. Okt. 2025, in Kraft seit 24. Okt. 2025 (AS 2025 637).
+[^20]: Eingefügt durch Ziff. I der V des BLV vom 22. Okt. 2025, in Kraft seit 24. Okt. 2025 (AS 2025 637).
+[^21]: Eingefügt durch Ziff. I der V des BLV vom 22. Okt. 2025, in Kraft seit 24. Okt. 2025 (AS 2025 637).
+[^22]: Eingefügt durch Ziff. I der V des BLV vom 11. März 2026, in Kraft seit 13. März 2026 (AS 2026 116).

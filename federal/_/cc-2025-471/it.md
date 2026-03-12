@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2025/471"
 title: "Ordinanza dell’USAV del 17 luglio 2025 che istituisce misure in relazione alla dermatite nodulare contagiosa (Lumpy skin disease)"
 lang: "it"
-version: "2025-10-24"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2025/471/20251024/it/xml/fedlex-data-admin-ch-eli-cc-2025-471-20251024-it-xml-3.xml"
+version: "2026-03-13"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2025/471/20260313/it/xml/fedlex-data-admin-ch-eli-cc-2025-471-20260313-it-xml.xml"
 format: "akn"
 ---
 
@@ -12,7 +12,7 @@ format: "akn"
 
 Ordinanza dell’USAV <br>che istituisce misure in relazione alla dermatite nodulare contagiosa (Lumpy skin disease)
 
-del 17 luglio 2025 (Stato 24 ottobre 2025)
+del 17 luglio 2025 (Stato 13 marzo 2026)
 
 L’Ufficio federale della sicurezza alimentare e di veterinaria (USAV),
 
@@ -33,6 +33,12 @@ L’estensione delle zone di protezione e di sorveglianza ai sensi dell’artico
 ###### Art. 3 Diritto applicabile
 
 L’importazione di animali delle specie ricettive, di carne, latte e sottoprodotti di origine animale di tali animali nelle zone di protezione e di sorveglianza nonché l’esportazione da tali zone sono disciplinate dalle disposizioni dell’ordinanza del DFI del 18 novembre 2015[^5] concernente l’importazione, il transito e l’esportazione di animali e prodotti animali nel traffico con Stati membri dell’UE, Islanda e Norvegia nonché Irlanda del Nord e dalle disposizioni dell’OITE‑PT.
+
+# Sezione 1a:[^6] Limitazione del traffico internazionale di animali
+
+###### Art. 3a Divieto di estivazione e pascolo frontaliero in Francia
+
+L’estivazione e il pascolo frontaliero di animali delle specie ricettive in Francia sono vietati.
 
 # Sezione 2: Misure nelle zone di protezione
 
@@ -77,7 +83,7 @@ I sottoprodotti di animali delle specie ricettive provenienti dalla zona di sorv
 - a. essere trasferiti da aree o aziende situate nelle zone di sorveglianza;
 - b. essere utilizzati come alimenti per animali o per la produzione di concimi o prodotti tecnici.
 
-<sup>2</sup> Sono fatti salvi gli articoli 43 e 44 dell’ordinanza del 25 maggio 2011[^6] concernente i sottoprodotti di origine animale (OSOAn).
+<sup>2</sup> Sono fatti salvi gli articoli 43 e 44 dell’ordinanza del 25 maggio 2011[^7] concernente i sottoprodotti di origine animale (OSOAn).
 
 ###### Art. 9 Somministrazione di latte crudo
 
@@ -87,7 +93,7 @@ I sottoprodotti di animali delle specie ricettive provenienti dalla zona di sorv
 
 # Sezione 4: Misure di vaccinazione
 
-###### Art. 10[^7] Zone di vaccinazione e obbligo di vaccinazione
+###### Art. 10[^8] Zone di vaccinazione e obbligo di vaccinazione
 
 <sup>1</sup> Gli animali delle specie ricettive tenuti nelle zone di vaccinazione devono essere vaccinati contro la LSD.
 
@@ -95,24 +101,19 @@ I sottoprodotti di animali delle specie ricettive provenienti dalla zona di sorv
 
 ###### Art. 11 Vaccini e impiego
 
-<sup>1</sup>
-
-Per la vaccinazione vengono impiegati i seguenti preparati:
-
-- a. Bovilis Lumpyvax-E del fabbricante Intervet International B.V. – MSD Animal Health;
-- b. OBP Lumpy Skin Disease del fabbricante Onderstepoort Biological Products SOC Ltd.
+<sup>1</sup> Per la vaccinazione è impiegato il preparato Bovilis Lumpyvax-E del fabbricante Intervet International B.V. – MSD Animal Health.[^9]
 
 <sup>2</sup> La dose standard si applica ad animali sani.
 
-<sup>3</sup> Inoltre, il vaccino è applicato secondo il rispettivo foglietto illustrativo.
+<sup>3</sup> Il vaccino è applicato secondo il foglietto illustrativo.[^10]
 
-###### Art. 12 Termini di attesa
+###### Art. 12[^11] Termini di attesa
 
-I termini di attesa sono stabiliti secondo il foglietto illustrativo del rispettivo vaccino.
+I termini di attesa sono stabiliti secondo il foglietto illustrativo del vaccino.
 
-###### Art. 13 Protezione vaccinale
+###### Art. 13[^12] Protezione vaccinale
 
-L’immunità di base è stabilita secondo il foglietto illustrativo del rispettivo vaccino.
+L’immunità di base è stabilita secondo il foglietto illustrativo del vaccino.
 
 ###### Art. 14 Attribuzione delle dosi di vaccino ai Cantoni
 
@@ -126,7 +127,7 @@ L’immunità di base è stabilita secondo il foglietto illustrativo del rispett
 
 <sup>2</sup> I veterinari cantonali sono responsabili dell’esecuzione delle vaccinazioni. In particolare, assegnano i mandati ai veterinari.
 
-<sup>3</sup> L’impresa che distribuisce il vaccino provvede affinché i vaccini siano immagazzinati in modo appropriato e forniti entro il termine convenuto agli organi designati dai veterinari cantonali. Si applicano le norme della Buona prassi di distribuzione ai sensi dell’allegato 4 dell’ordinanza del 14 novembre 2018[^8] sull’autorizzazione dei medicamenti.
+<sup>3</sup> L’impresa che distribuisce il vaccino provvede affinché i vaccini siano immagazzinati in modo appropriato e forniti entro il termine convenuto agli organi designati dai veterinari cantonali. Si applicano le norme della Buona prassi di distribuzione ai sensi dell’allegato 4 dell’ordinanza del 14 novembre 2018[^13] sull’autorizzazione dei medicamenti.
 
 <sup>4</sup> I veterinari sono responsabili della somministrazione a regola d’arte dei vaccini.
 
@@ -153,11 +154,11 @@ I dati sono registrati in ASAN. La registrazione è effettuata:
 
 Gli animali vivi delle specie ricettive possono essere trasferiti dalla zona di vaccinazione se:
 
-- a.[^9] sono stati vaccinati almeno 28 giorni prima;
+- a.[^14] sono stati vaccinati almeno 28 giorni prima;
 - b. tutti gli altri animali dello stesso effettivo sono stati vaccinati almeno 28 giorni prima;
 - c. tutti gli altri animali dello stesso effettivo sono stati sottoposti a un esame clinico e, se necessario, a un esame di laboratorio con esito negativo;
-- d.[^10] gli animali sono stati tenuti nell’azienda di origine dalla nascita o per un periodo ininterrotto di almeno 28 giorni prima della data del trasferimento; e
-- e.[^11] tutti gli animali delle specie ricettive nel raggio di 50 chilometri intorno all’azienda di origine del trasferimento sono stati vaccinati o rivaccinati almeno 60 giorni prima della data di trasferimento.
+- d.[^15] gli animali sono stati tenuti nell’azienda di origine dalla nascita o per un periodo ininterrotto di almeno 28 giorni prima della data del trasferimento; e
+- e.[^16] tutti gli animali delle specie ricettive nel raggio di 50 chilometri intorno all’azienda di origine del trasferimento sono stati vaccinati o rivaccinati almeno 60 giorni prima della data di trasferimento.
 
 <sup>2</sup> Il capoverso 1 non si applica agli animali trasportati direttamente per la macellazione previa autorizzazione del veterinario cantonale.
 
@@ -176,21 +177,21 @@ All’interno della zona di vaccinazione e tra le zone di vaccinazione gli anima
 
 ###### Art. 20 Invio di sottoprodotti di origine animale, colostro, latte e prodotti a base di latte
 
-<sup>1</sup> I sottoprodotti di origine animale non trasformati possono essere inviati all’interno della Svizzera a stabilimenti designati dal veterinario cantonale, a condizione che siano inviati sotto la vigilanza ufficiale delle autorità competenti per essere trasformati o eliminati in un impianto autorizzato in conformità all’allegato 1*b* OSOAn[^12]. Sono esclusi le pelli e il pelame non lavorati.
+<sup>1</sup> I sottoprodotti di origine animale non trasformati possono essere inviati all’interno della Svizzera a stabilimenti designati dal veterinario cantonale, a condizione che siano inviati sotto la vigilanza ufficiale delle autorità competenti per essere trasformati o eliminati in un impianto autorizzato in conformità all’allegato 1*b* OSOAn[^17]. Sono esclusi le pelli e il pelame non lavorati.
 
 <sup>2</sup> Le pelli e il pelame non lavorati possono essere trasferiti soltanto in uno stabilimento nella zona di vaccinazione, a condizione che siano inviati sotto la vigilanza ufficiale delle autorità competenti per essere trasformati o eliminati in un impianto autorizzato in conformità all’allegato 1*b* OSOAn.
 
 <sup>3</sup> Il colostro, il latte o i prodotti a base di latte utilizzati come sottoprodotti di origine animale possono essere trasportati fuori dalla zona di vaccinazione dopo la pastorizzazione.
 
-<sup>4</sup> Le restrizioni di cui ai capoversi 1–3 non si applicano ai sottoprodotti di origine animale di un animale che soddisfa le condizioni di cui all’articolo 17 capoverso 1.[^13]
+<sup>4</sup> Le restrizioni di cui ai capoversi 1–3 non si applicano ai sottoprodotti di origine animale di un animale che soddisfa le condizioni di cui all’articolo 17 capoverso 1.[^18]
 
 ###### Art. 21 Requisiti dei veicoli
 
 <sup>1</sup> I veicoli utilizzati per il trasporto di animali delle specie ricettive o dei sottoprodotti di origine animale di tali animali devono essere a tenuta stagna e devono essere puliti, disinfettati e trattati con un insetticida sia prima sia dopo ogni trasporto.
 
-<sup>2</sup> Per il trasporto di animali di specie ricettive direttamente a un macello o per qualsiasi trasporto di sottoprodotti di tali animali è sufficiente effettuare la pulizia dopo il trasporto.[^14]
+<sup>2</sup> Per il trasporto di animali di specie ricettive direttamente a un macello o per qualsiasi trasporto di sottoprodotti di tali animali è sufficiente effettuare la pulizia dopo il trasporto.[^19]
 
-###### Art. 21a[^15] Misure di sorveglianza
+###### Art. 21a[^20] Misure di sorveglianza
 
 Il veterinario cantonale ordina nelle zone di vaccinazione le analisi necessarie per sorvegliare gli effettivi delle specie ricettive.
 
@@ -202,7 +203,9 @@ Il veterinario cantonale ordina nelle zone di vaccinazione le analisi necessarie
 
 <sup>2</sup> Ha effetto sino al 31 dicembre 2025.
 
-<sup>3</sup> La durata di validità della presente ordinanza è prorogata sino al 16 maggio 2026.[^16]
+<sup>3</sup> La durata di validità della presente ordinanza è prorogata sino al 16 maggio 2026.[^21]
+
+<sup>4</sup> La durata di validità della presente ordinanza è prorogata sino al 28 febbraio 2027.[^22]
 
 Allegato 1
 
@@ -240,14 +243,20 @@ Sono zone di vaccinazione:
 [^3]: RS 916.443.10
 [^4]: RS 916.443.11
 [^5]: RS 916.443.111
-[^6]: RS 916.441.22
-[^7]: Nuovo testo giusta la cifra I dell’O dell’USAV del 22 ott. 2025, in vigore dal 24 ott. 2025 (RU 2025 637).
-[^8]: RS 812.212.1
-[^9]: Correzione del 18 ago. 2025, concerne soltanto il testo francese (RU 2025 512).
-[^10]: Nuovo testo giusta la cifra I dell’O dell’USAV del 22 ott. 2025, in vigore dal 24 ott. 2025 (RU 2025 637).
-[^11]: Nuovo testo giusta la cifra I dell’O dell’USAV del 22 ott. 2025, in vigore dal 24 ott. 2025 (RU 2025 637).
-[^12]: RS 916.441.22
-[^13]: Introdotto dalla cifra I dell’O dell’USAV del 22 ott. 2025, in vigore dal 24 ott. 2025 (RU 2025 637).
-[^14]: Introdotto dalla cifra I dell’O dell’USAV del 22 ott. 2025, in vigore dal 24 ott. 2025 (RU 2025 637).
-[^15]: Introdotto dalla cifra I dell’O dell’USAV del 22 ott. 2025, in vigore dal 24 ott. 2025 (RU 2025 637).
-[^16]: Introdotto dalla cifra I dell’O dell’USAV del 22 ott. 2025, in vigore dal 24 ott. 2025 (RU 2025 637).
+[^6]: Introdotta dalla cifra I dell’O dell’USAV dell’11 mar. 2026, in vigore dal 13 mar. 2026 (RU 2026 116).
+[^7]: RS 916.441.22
+[^8]: Nuovo testo giusta la cifra I dell’O dell’USAV del 22 ott. 2025, in vigore dal 24 ott. 2025 (RU 2025 637).
+[^9]: Nuovo testo giusta la cifra I dall’O dell’USAV dell’11 mar. 2026, in vigore dal 13 mar. 2026 (RU 2026 116).
+[^10]: Nuovo testo giusta la cifra I dall’O dell’USAV dell’11 mar. 2026, in vigore dal 13 mar. 2026 (RU 2026 116).
+[^11]: Nuovo testo giusta la cifra I dall’O dell’USAV dell’11 mar. 2026, in vigore dal 13 mar. 2026 (RU 2026 116).
+[^12]: Nuovo testo giusta la cifra I dall’O dell’USAV dell’11 mar. 2026, in vigore dal 13 mar. 2026 (RU 2026 116).
+[^13]: RS 812.212.1
+[^14]: Correzione del 18 ago. 2025, concerne soltanto il testo francese (RU 2025 512).
+[^15]: Nuovo testo giusta la cifra I dell’O dell’USAV del 22 ott. 2025, in vigore dal 24 ott. 2025 (RU 2025 637).
+[^16]: Nuovo testo giusta la cifra I dell’O dell’USAV del 22 ott. 2025, in vigore dal 24 ott. 2025 (RU 2025 637).
+[^17]: RS 916.441.22
+[^18]: Introdotto dalla cifra I dell’O dell’USAV del 22 ott. 2025, in vigore dal 24 ott. 2025 (RU 2025 637).
+[^19]: Introdotto dalla cifra I dell’O dell’USAV del 22 ott. 2025, in vigore dal 24 ott. 2025 (RU 2025 637).
+[^20]: Introdotto dalla cifra I dell’O dell’USAV del 22 ott. 2025, in vigore dal 24 ott. 2025 (RU 2025 637).
+[^21]: Introdotto dalla cifra I dell’O dell’USAV del 22 ott. 2025, in vigore dal 24 ott. 2025 (RU 2025 637).
+[^22]: Introdotto dalla cifra I dall’O dell’USAV dell’11 mar. 2026, in vigore dal 13 mar. 2026 (RU 2026 116).
