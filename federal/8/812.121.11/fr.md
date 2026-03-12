@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/363"
 title: "Ordonnance du DFI du 30 mai 2011 sur les tableaux des stupéfiants, des substances psychotropes, des précurseurs et des adjuvants chimiques (Ordonnance sur les tableaux des stupéfiants, OTStup-DFI)"
 short: "OTStup-DFI"
 lang: "fr"
-version: "2025-05-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/363/20250515/fr/xml/fedlex-data-admin-ch-eli-cc-2011-363-20250515-fr-xml.xml"
+version: "2026-03-13"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/363/20260313/fr/xml/fedlex-data-admin-ch-eli-cc-2011-363-20260313-fr-xml-6.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance du DFI<br>sur les tableaux des stupéfiants, des substances psychotro
 
 (Ordonnance sur les tableaux des stupéfiants, OTStup-DFI)
 
-du 30 mai 2011 (État le 15 mai 2025)
+du 30 mai 2011 (État le 13 mars 2026)
 
 Le Département fédéral de l’intérieur (DFI),
 
@@ -104,8 +104,8 @@ Annexe 1
 | **acétylfentanyl,**N-[1-(2-phényléthyl)-4-pipéridyl]-N-phénylacétamide | 7611746960522 | d |
 | **acétylméthadol**[(±)-isomère] | 7611746002000 | a |
 | **acétyl-alpha-méthylfentanyl** | 7611746240006 | a |
-| **acide 4-hydroxybutyrique** L’ester gamma-butyrolactone (GBL) est soustrait au contrôle lorsqu’il est à usage industriel. L’usage privé d’ester gamma-butyrolactone (GBL) n’est pas soustrait au contrôle. | 7611746400004 | a |
-| **acide lysergide, diéthylamide de l’** voir sous diéthylamide de l’acide lysergique (LSD-25) |  | d |
+| **acide 4-hydroxybutyrique** L’ester gamma-butyrolactone ( GBL ) est soustrait au contrôle lorsqu’il est à usage industriel. L’usage privé d’ester gamma-butyrolactone ( GBL ) n’est pas soustrait au contrôle. | 7611746400004 | a |
+| **acide lysergide, diéthylamide de l’** voir sous diéthylamide de l’acide lysergique(LSD-25) |  | d |
 | **acrylfentanyl****,**acryloylfentanyl, N-(1-phénéthylpipéridin-4-yl)-N-phénylacrylamide | 7611746941194 | d |
 | **ADB-BUTINACA****<br>**N-[1-(aminocarbonyl)-2,2-diméthylpropyl]-1-butyl-1H-indazole-3-carboxamide | 7611746946465 | d |
 | **ADB-CHMINACA (MAB-CHMINACA)****,****<br>**N-[1-(aminocarbonyl)-2,2-diméthylpropyl]-1-(cyclohexylméthyl)-1H-indazole-3-carboxamide,<br>N-[1-amino-3,3-diméthyl-1-oxobutane-2-yl]-1-(cyclohexylméthyl)-1H-indazole-3-carboxamide | 7611746943273 | d |
@@ -261,7 +261,7 @@ Annexe 1
 | **2,5-diméthoxyamphétamine**(DMA) | 7611746136002 | d |
 | **2,5-diméthoxy-4-éthylamphétamine**(DOET) [(±)‑isomère] | 7611746138006 | d |
 | **2,5-diméthoxy-4-iodo-phenéthylamine**(2C-I) | 7611746137023 | d |
-| **2,5-diméthoxy-4-méthylamphétamine**(DOM, STP) [(±)-isomère] | 7611746133001 | d |
+| **2,5-diméthoxy-4-méthylamphétamine**( DOM , STP) [(±)-isomère] | 7611746133001 | d |
 | **2,5-diméthoxy-4-(n)-propylthiophenéthylamine**(2C‑T-7) | 7611746138013 | d |
 | **6-diméthylamino-4,4-diphényl-3-heptanone** voir sous méthadone | 7611746064008 | a |
 | **3-(2-diméthylaminoéthyl)-indole** voir sous N,N-diméthyltryptamine | 7611746297000 | d |
@@ -301,8 +301,8 @@ Annexe 1
 | **éthinamate** | 7611746184003 | b |
 | **N-éthylamphétamine** voir sous étilamfétamine | 7611746186007 | b |
 | **éthyl-loflazépate** | 7611746185000 | b |
-| **N-éthyl-****MDA** voir sous N-éthyl-3,4-méthylènedioxyamphétamine | 7611746132004 | d |
-| **N-éthyl-3,4-méthylènedioxyamphétamine** (MDE, MDEA) [(±)-isomère] | 7611746132004 | d |
+| **N-éthyl-** **MDA** voir sous N-éthyl-3,4-méthylènedioxyamphétamine | 7611746132004 | d |
+| **N-éthyl-3,4-méthylènedioxyamphétamine** (MDE, MDEA ) [(±)-isomère] | 7611746132004 | d |
 | **alpha-éthyl-N-méthyl-3,4-méthylènedioxyamphétamine**(MBDB) | 7611746976806 | d |
 | **éthylméthylthiambutène** | 7611746042006 | a |
 | **éthylmorphine** *(sous réserve des dispositions applicables aux préparations contenant de l’éthylmorphine)* | 7611746043003 | a |
@@ -354,8 +354,8 @@ Annexe 1
 | **1-hydroxy-3-(1,2-diméthylheptyl)-7,8,9,10-tétrahydro-6,6,9-triméthyl-6H-dibenzo[b,d]pyranne** voir sous diméthylheptyltétrahydrocannabinol | 7611746141006 | d |
 | **beta-hydroxyfentanyl** | 7611746054009 | a |
 | **1-hydroxy-3-n-hexyl-7,8,9,10-tétrahydro-6,6,9-triméthyl-6H-benzo[b,d]pyranne** voir sous parahexyl | 7611746149002 | d |
-| **N-hydroxy-****MDA** voir sous N-hydroxy-3,4-méthylènedioxyamphétamine | 7611746142003 | d |
-| **N-hydroxy-3,4-méthylènedioxyamphétamine**(N‑hydroxy-MDA) | 7611746142003 | d |
+| **N-hydroxy-** **MDA** voir sous N-hydroxy-3,4-méthylènedioxyamphétamine | 7611746142003 | d |
+| **N-hydroxy-3,4-méthylènedioxyamphétamine**(N‑hydroxy- MDA ) | 7611746142003 | d |
 | **7-hydroxymitragynine** | 7611746958147 | a |
 | **beta-hydroxy-3-méthylfentanyl** | 7611746055006 | a |
 | **hydroxypéthidine** | 7611746056003 | a |
@@ -369,7 +369,7 @@ Annexe 1
 | **kétamine** Sont soustraites au contrôle les préparations injectables prêtes à l’emploi qui sont destinées à des personnes autorisées à manier des substances soumises à contrôle figurant dans le tableau b. | 7611746941163 | b |
 | **kétazolam** | 7611746195009 | b |
 | **LAAM** voir sous lévacétylméthadol | 7611746236009 | a |
-| **léfétamine**(SPA) | 7611746196006 | b |
+| **léfétamine**( SPA ) | 7611746196006 | b |
 | **lévacétylméthadol**[(-)-isomère] (LAAM) | 7611746236009 | a |
 | **lévamphétamine** [(-)-isomère] | 7611746197003 | a |
 | **lévometamphétamine** | 7611746290001 | a |
@@ -428,7 +428,7 @@ Annexe 1
 | **N-méthyl-1-(1,3-benzodioxol-5-yle)-2-butylamine** voir sous alpha-éthyl-N-méthyl-3,4-méthylènedioxyamphétamine | 7611746976806 | d |
 | **méthyldésorphine** | 7611746066002 | a |
 | **méthyldihydromorphine** | 7611746067009 | a |
-| **3,4-méthylènedioxyamphétamine**(MDA) [(±)‑isomère] | 7611746459002 | d |
+| **3,4-méthylènedioxyamphétamine**( MDA )[(±)‑isomère] | 7611746459002 | d |
 | **3,4-méthylènedioxyméthamphétamine**(MDMA) [(±)‑isomère] | 7611746148005 | d |
 | **3,4-méthylènedioxyméthcathinone**(méthylone) | 7611746990987 | d |
 | **(3,4-méthylènedioxyphényl)-2-méthylaminopropan-1-one** voir sous 3,4-méthylènedioxyméthcathinone | 7611746990987 | d |
@@ -441,8 +441,8 @@ Annexe 1
 | **méthylphénidate** | 7611746122005 | a |
 | **méthylphénobarbital** | 7611746199007 | b |
 | **1-(4-méthylphényl)-2-méthylaminopropan-1-one** voir sous 4-méthylméthcathinone | 7611746991007 | d |
-| **1-méthyl-4-phényl-4-propionoxypipéridine**(MPPP) | 7611746070009 | a |
-| **4-méthylthioamphétamine** (4-MTA) | 7611746354000 | d |
+| **1-méthyl-4-phényl-4-propionoxypipéridine**( MPPP ) | 7611746070009 | a |
+| **4-méthylthioamphétamine** (4- MTA ) | 7611746354000 | d |
 | **alpha-méthylthiofentanyl** | 7611746071006 | a |
 | **3-méthylthiofentanyl** | 7611746072003 | a |
 | **méthyprylone** | 7611746206002 | b |
@@ -458,7 +458,7 @@ Annexe 1
 | **morphine-N-oxide** | 7611746080008 | a |
 | **MPPP** voir sous 1-méthyl-4-phényl-4-propionoxypipéridine | 7611746070009 | a |
 | **MT-45,**1-cyclohexyl-4-(1,2-diphényléthyl)pipérazine | 7611746958130 | d |
-| **4-****MTA** voir sous 4-méthylthioamphétamine | 7611746354000 | d |
+| **4-** **MTA** voir sous 4-méthylthioamphétamine | 7611746354000 | d |
 | **muscimole****<br>**5-(aminométhyl)-1,2-oxazol-3-ol L’usage industriel de même que l’usage scientifique sont soustraits au contrôle. L’usage privé n’est pas soustrait au contrôle. | 7611746949305 | a |
 | **myrophine** | 7611746081005 | a |
 | **(naphtalène-1-yl)(1-butyl-1H-indol-3-yl)méthanone** voir sous JWH-073 | 7611746990901 | d |
@@ -525,7 +525,7 @@ Annexe 1
 | **phénampromide** | 7611746098003 | a |
 | **phénazépam** | 7611746965435 | b |
 | **phénazocine** | 7611746099000 | a |
-| **phencyclidine**(PCP) | 7611746124009 | a |
+| **phencyclidine**( PCP ) | 7611746124009 | a |
 | **phendimétrazine**[(±)-isomère; trans] | 7611746205012 | b |
 | **1-(2-phénéthyl)-4-phényl-4-acétoxypipéridine** (PEPAP) | 7611746100003 | a |
 | **phenmétrazine** | 7611746125006 | a |
@@ -566,7 +566,7 @@ Annexe 1
 | **secbutabarbital** | 7611746231004 | b |
 | **sécobarbital** | 7611746128137 | b |
 | **SPA** voir sous léfétamine | 7611746196006 | b |
-| **STP**(DOM) voir sous 2,5-diméthoxy-4-méthylamphétamine | 7611746133001 | d |
+| **STP**( DOM ) voir sous 2,5-diméthoxy-4-méthylamphétamine | 7611746133001 | d |
 | **stropharia** voir sous champignons hallucinogènes | 7611746370000 | d |
 | **sufentanil** | 7611746112006 | a |
 | **synhexyl** voir sous parahexyl | 7611746149002 | d |
@@ -574,7 +574,7 @@ Annexe 1
 | **TCP** voir sous ténocyclidine | 7611746154006 | d |
 | **témazépam** | 7611746220008 | b |
 | **ténamfétamine** voir sous 3,4-méthylènedioxyamphétamine | 7611746459002 | d |
-| **ténocyclidine**(TCP) | 7611746154006 | d |
+| **ténocyclidine**( TCP ) | 7611746154006 | d |
 | **tétrabamate** | 7611746998358 | b |
 | **(-)-trans-delta-9-tétrahydrocannabinol** (dronabinol, <br>[-]-trans-Δ<sup>9</sup>-THC) (sous réserve des dispositions applicables au (-)-trans-delta-9-tétrahydrocannabinol destiné à des fins médicales) | 7611746155010 | d |
 | **(-)-trans-delta-9-tétrahydrocannabinol destiné à des fins médicales**(dronabinol, [-]-trans-Δ<sup>9</sup>-THC) | 7611746946380 | a |
@@ -596,8 +596,8 @@ Annexe 1
 | **trifluorométhylphénylpipérazine**(TFMPP) | 7611746991014 | d |
 | **1-(3-trifluorométhylphényl)pipérazine** voir sous trifluorométhylphénylpipérazine | 7611746991014 | d |
 | **trimépéridine** | 7611746117001 | a |
-| **2,4,5-triméthoxyamphétamine**(TMA-2) | 7611746136019 | d |
-| **3,4,5-triméthoxyamphétamine**(TMA) | 7611746156000 | d |
+| **2,4,5-triméthoxyamphétamine**( TMA -2) | 7611746136019 | d |
+| **3,4,5-triméthoxyamphétamine**( TMA ) | 7611746156000 | d |
 | **1-(3,4,5-triméthoxyphényl)-2-aminoéthane** voir sous mescaline | 7611746144007 | d |
 | **UR-144****,**(1-pentyl-1H-indol-3-yl)(2,2,3,3-tétraméthylcyclopropyl)méthanone | 7611746941255 | d |
 | **valérylfentanyl****,**N-phényl-N-[1-(2-phényléthyl)pipéridine-4-yl]pentanamide | 7611746943235 | d |
@@ -618,7 +618,7 @@ Annexe 2
 | **acétyldihydrocodéine** | 7611746001003 | a |
 | **acétylméthadol**[(±)-isomère] | 7611746002000 | a |
 | **acétyl-alpha-méthylfentanyl** | 7611746240006 | a |
-| **acide 4-hydroxybutyrique** L’ester gamma-butyrolactone (GBL) est soustrait au contrôle lorsqu’il est à usage industriel. L’usage privé d’ester gamma-butyrolactone (GBL) n’est pas soustrait au contrôle. | 7611746400004 | a |
+| **acide 4-hydroxybutyrique** L’ester gamma-butyrolactone ( GBL ) est soustrait au contrôle lorsqu’il est à usage industriel. L’usage privé d’ester gamma-butyrolactone ( GBL ) n’est pas soustrait au contrôle. | 7611746400004 | a |
 | **alfentanil** | 7611746003007 | a |
 | **allylprodine** | 7611746004004 | a |
 | **alphacétylméthadol**[(+)-isomère] | 7611746005001 | a |
@@ -718,7 +718,7 @@ Annexe 2
 | **alpha-méthylfentanyl** | 7611746068006 | a |
 | **3-méthylfentanyl** | 7611746997795 | a |
 | **méthylphénidate** | 7611746122005 | a |
-| **1-méthyl-4-phényl-4-propionoxypipéridine**(MPPP) | 7611746070009 | a |
+| **1-méthyl-4-phényl-4-propionoxypipéridine**( MPPP ) | 7611746070009 | a |
 | **alpha-méthylthiofentanyl** | 7611746071006 | a |
 | **3-méthylthiofentanyl** | 7611746072003 | a |
 | **métopon** | 7611746073000 | a |
@@ -766,7 +766,7 @@ Annexe 2
 | **phénadoxone** | 7611746097006 | a |
 | **phénampromide** | 7611746098003 | a |
 | **phénazocine** | 7611746099000 | a |
-| **phencyclidine**(PCP) | 7611746124009 | a |
+| **phencyclidine**( PCP ) | 7611746124009 | a |
 | **1-(2-phénéthyl)-4-phényl-4-acétoxypipéridine** (PEPAP) | 7611746100003 | a |
 | **phenmétrazine** | 7611746125006 | a |
 | **phénomorphane** | 7611746101000 | a |
@@ -845,7 +845,7 @@ Annexe 3
 | **haloxazolam** | 7611746194002 | b |
 | kétamine Sont soustraites au contrôle les préparations injectables prêtes à l’emploi qui sont destinées à des personnes autorisées à manier des substances soumises à contrôle figurant dans le tableau b. | 7611746941163 | b |
 | **kétazolam** | 7611746195009 | b |
-| **léfétamine**(SPA) | 7611746196006 | b |
+| **léfétamine**( SPA ) | 7611746196006 | b |
 | **loflazépate d’éthyle** | 7611746185000 | b |
 | **loprazolam** | 7611746198000 | b |
 | **lorazépam** | 7611746228004 | b |
@@ -916,7 +916,7 @@ Annexe 5
 | **AB-FUBINACA,**N-[1-(aminocarbonyl)-2-méthylpropyl]-1-[(4-fluorophényl)méthyl]-1H-indazole-3-carboxamide, N-[1-amino-3-méthyl-1-oxobutane-2-yl]-1-[(4-fluorophényl)méthyl]-1H-indazole-3-carboxamide | 7611746964346 | d |
 | **AB-PINACA****,** N-[1-(aminocarbonyl)-2-méthylpropyl]-1-pentyl-1H-indazolyl-3-carboxamide | 7611746941248 | d |
 | **acétylfentanyl,**N-[1-(2-phényléthyl)-4-pipéridyl]-N-phénylacétamide | 7611746960522 | d |
-| **acide lysergide, diéthylamide de l’** voir sous diéthylamide de l’acide lysergique (LSD-25) |  | d |
+| **acide lysergide, diéthylamide de l’** voir sous diéthylamide de l’acide lysergique(LSD-25) |  | d |
 | **acrylfentanyl****,**acryloylfentanyl, N-(1-phénéthylpipéridin-4-yl)-N-phénylacrylamide | 7611746941194 | d |
 | **ADB-BUTINACA****<br>**N-[1-(aminocarbonyl)-2,2-diméthylpropyl]-1-butyl-1H-indazole-3-carboxamide | 7611746946465 | d |
 | **ADB-CHMINACA (MAB-CHMINACA)****,****<br>**N-[1-(aminocarbonyl)-2,2-diméthylpropyl]-1-(cyclohexylméthyl)-1H-indazole-3-carboxamide,<br>N-[1-amino-3,3-diméthyl-1-oxobutane-2-yl]-1-(cyclohexylméthyl)-1H-indazole-3-carboxamide | 7611746943273 | d |
@@ -987,7 +987,7 @@ Annexe 5
 | **2,5-diméthoxyamphétamine**(DMA) | 7611746136002 | d |
 | **2,5-diméthoxy-4-éthylamphétamine**(DOET) [(±)‑isomère] | 7611746138006 | d |
 | **2,5-diméthoxy-4-iodo-phenéthylamine**(2C-I) | 7611746137023 | d |
-| **2,5-diméthoxy-4-méthylamphétamine**(DOM, STP) [(±)-isomère] | 7611746133001 | d |
+| **2,5-diméthoxy-4-méthylamphétamine**( DOM , STP) [(±)-isomère] | 7611746133001 | d |
 | **2,5-diméthoxy-4-(n)-propylthiophenéthylamine**(2C‑T‑7) | 7611746138013 | d |
 | **3-(2-diméthylaminoéthyl)-indole** voir sous N,N-diméthyltryptamine | 7611746297000 | d |
 | **3-(2-diméthylaminoéthyl)-indol-4-ol** voir sous psilocine | 7611746151005 | d |
@@ -1014,7 +1014,7 @@ Annexe 5
 | **dronabinol** <br>voir (-)-trans-delta-9-tétrahydrocannabinol (sous réserve des dispositions applicables au dronabinol destiné à des fins médicales) | 7611746155010 | d |
 | **éphédrone** voir sous méthcathinone | 7611746331001 | d |
 | **étazène**<br>2-[(4-éthoxyphényl)méthyl]-N,N-diéthyl-1H-benzimidazole-1-éthanamine | 7611746947103 | d |
-| **N-éthyl-****MDA** voir sous N-éthyl-3,4-méthylènedioxyamphétamine | 7611746132004 | d |
+| **N-éthyl-** **MDA** voir sous N-éthyl-3,4-méthylènedioxyamphétamine | 7611746132004 | d |
 | **N-éthyl-3,4-méthylènedioxyamphétamine**(MDE, MDEA) [(±)-isomère] | 7611746132004 | d |
 | **alpha-éthyl-N-méthyl-3,4-méthylènedioxyamphétamine**(MBDB) | 7611746976806 | d |
 | **N-éthyl-1-phényl-cyclohexylamine** voir sous éticyclidine | 7611746140009 | d |
@@ -1043,8 +1043,8 @@ Annexe 5
 | **1-hexyl-3-(1-naphthoyl)indole** voir sous JWH-019 | 7611746990918 | d |
 | **1-hydroxy-3-(1,2-diméthylheptyl)-7,8,9,10-tétrahydro-6,6,9-triméthyl-6H-dibenzo[b,d]pyranne** voir sous diméthylheptyltétrahydrocannabinol | 7611746141006 | d |
 | **1-hydroxy-3-n-hexyl-7,8,9,10-tétrahydro-6,6,9-triméthyl-6H-benzo[b,d]pyranne** voir sous parahexyl | 7611746149002 | d |
-| **N-hydroxy-****MDA** voir sous N-hydroxy-3,4-méthylènedioxyamphétamine | 7611746142003 | d |
-| **N-hydroxy-3,4-méthylènedioxyamphétamine**(N‑hydroxy-MDA) | 7611746142003 | d |
+| **N-hydroxy-** **MDA** voir sous N-hydroxy-3,4-méthylènedioxyamphétamine | 7611746142003 | d |
+| **N-hydroxy-3,4-méthylènedioxyamphétamine**(N‑hydroxy- MDA ) | 7611746142003 | d |
 | **ibogaine** | 7611746235002 | d |
 | **isotonitazène****<br>**N,N-diéthyl-2-(2-(4-isopropoxybenzyl)-5-nitro-1H-benzo[d]imidazol-1-yl)éthan-1-amine | 7611746948322 | d |
 | **JWH-018, 1-pentyl-3-(1-naphthoyl)indole** | 7611746990925 | d |
@@ -1081,7 +1081,7 @@ Annexe 5
 | **2-(méthylamino)-1-phénylpropan-1-on** voir sous méthcathinone | 7611746331001 | d |
 | **4-méthylaminorex** | 7611746999379 | d |
 | **N-méthyl-1-(1,3-benzodioxol-5-yle)-2-butylamine** voir sous alpha-éthyl-N-méthyl-3,4-méthylènedioxyamphétamine | 7611746976806 | d |
-| **3,4-méthylènedioxyamphétamine**(MDA) [(±)‑isomère] | 7611746459002 | d |
+| **3,4-méthylènedioxyamphétamine**( MDA )[(±)‑isomère] | 7611746459002 | d |
 | **3,4-méthylènedioxyméthamphétamine**(MDMA) [(±)‑isomère] | 7611746148005 | d |
 | **3,4-méthylènedioxyméthcathinone**(méthylone) | 7611746990987 | d |
 | **(3,4-méthylènedioxyphényl)-2-méthylaminopropan-1-one** voir sous 3,4-méthylènedioxyméthcathinone | 7611746990987 | d |
@@ -1090,11 +1090,11 @@ Annexe 5
 | **4-méthylméthcathinone**(méphédrone) | 7611746991007 | d |
 | **méthylone** voir sous 3,4-méthylènedioxyméthcathinone | 7611746990987 | d |
 | **1-(4-méthylphényl)-2-méthylaminopropan-1-one** voir sous 4-méthylméthcathinone | 7611746991007 | d |
-| **4-méthylthioamphétamine** (4-MTA) | 7611746354000 | d |
+| **4-méthylthioamphétamine** (4- MTA ) | 7611746354000 | d |
 | **métonitazène****<br>**N,N-diéthyl-2-(2-(4-méthoxybenzyl)-5-nitro-1H-benzo[d]imidazol-1-yl)éthan-1-amine | 7611746948483 | d |
 | **MMDA** voir sous 5-méthoxy-3,4-méthylènedioxyamphétamine | 7611746145004 | d |
 | **MT-45,**1-cyclohexyl-4-(1,2-diphényléthyl)pipérazine | 7611746958130 | d |
-| **4-****MTA** voir sous 4-méthylthioamphétamine | 7611746354000 | d |
+| **4-** **MTA** voir sous 4-méthylthioamphétamine | 7611746354000 | d |
 | **(naphtalène-1-yl)(1-butyl-1H-indol-3-yl)méthanone** voir sous JWH-073 | 7611746990901 | d |
 | **(naphtalène-1-yl)(1-hexyl-1H-indol-3-yl)méthanone** voir sous JWH-019 | 7611746990918 | d |
 | **(naphtalène-1-yl)(1-pentyl-1H-indol-3-yl)méthanone** voir sous JWH-018 | 7611746990925 | d |
@@ -1127,12 +1127,12 @@ Annexe 5
 | **salvia divinorum**(sauge divinatoire) | 7611746271000 | d |
 | **salvinorine A** | 7611746965428 | d |
 | **san pedro**(trichocereus pachanoi) | 7611746372004 | d |
-| **STP**(DOM) voir sous 2,5-diméthoxy-4-méthylamphétamine | 7611746133001 | d |
+| **STP**( DOM ) voir sous 2,5-diméthoxy-4-méthylamphétamine | 7611746133001 | d |
 | **stropharia** voir sous champignons hallucinogènes | 7611746370000 | d |
 | **synhexyl** voir sous parahexyl | 7611746149002 | d |
 | **TCP** voir sous ténocyclidine | 7611746154006 | d |
 | **ténamfétamine** voir sous 3,4-méthylènedioxyamphétamine | 7611746459002 | d |
-| **ténocyclidine**(TCP) | 7611746154006 | d |
+| **ténocyclidine**( TCP ) | 7611746154006 | d |
 | **(-)-trans-delta-9-tétrahydrocannabinol** (dronabinol, <br>[-]-trans-Δ<sup>9</sup>-THC) (sous réserve des dispositions applicables au (-)-trans-delta-9-tétrahydrocannabinol destiné à des fins médicales) | 7611746155010 | d |
 | **tétrahydrocannabinol (THC)****<br>**tous les isomères et leurs variantes stéréochimiques à l’exception du (-)-trans-Δ<sup>9</sup>-THC (sous réserve des dispositions applicables au tétrahydrocannabinol (THC) destiné à des fins médicales) | 7611746155003 | d |
 | **tétrahydrofuranylfentanyl****,**N-(1-phénéthylpipéridin-4-yl)-N-phényltétrahydrofuran-2-carboxamide | 7611746941217 | d |
@@ -1143,8 +1143,8 @@ Annexe 5
 | **trichocereus pachanoi** voir sous san pedro | 7611746372004 | d |
 | **trifluorométhylphénylpipérazine**(TFMPP) | 7611746991014 | d |
 | **1-(3-trifluorométhylphényl)pipérazine** voir sous trifluorométhylphénylpipérazine | 7611746991014 | d |
-| **2,4,5-triméthoxyamphétamine**(TMA-2) | 7611746136019 | d |
-| **3,4,5-triméthoxyamphétamine**(TMA) | 7611746156000 | d |
+| **2,4,5-triméthoxyamphétamine**( TMA -2) | 7611746136019 | d |
+| **3,4,5-triméthoxyamphétamine**( TMA ) | 7611746156000 | d |
 | **1-(3,4,5-triméthoxyphényl)-2-aminoéthane** voir sous mescaline | 7611746144007 | d |
 | **U-47700,**3,4-dichloro-N-(2-diméthylamino-cyclohéxyl)-N-méthyl-benzamide | 7611746958109 | d |
 | **UR-144****,**(1-pentyl-1H-indol-3-yl)(2,2,3,3-tétraméthylcyclopropyl)méthanone | 7611746941255 | d |
@@ -1155,7 +1155,7 @@ Annexe 6
 
 (art. 2, al. 2)
 
-# Tableau e:<br>Matières premières et produits ayant un effet présumé semblable à celui des stupéfiants
+# Tableau e:<br>Matières premières et produits ayant un effet supposé similaire à celui des stupéfiants
 
 | Numéro | Désignation |
 |---|---|
@@ -1185,7 +1185,7 @@ Annexe 6
 | 24 | … |
 | 25 | Pentylone bk-MBDP 1-(1,3-benzodioxol-5-yl)-2-(méthylamino)pentan-1-one |
 | 26 | 4-Méthylbuphédrone 4-MeMABP 2-(Méthylamino)-1-(4-méthylphenyl)butan-1-one |
-| 27 | Pyrrolidinopropiophénone alpha-PPP 1-Phényl-2-(1-pyrrolidinyl)-1-propanone |
+| 27 | Pyrrolidinopropiophénone alpha- PPP 1-Phényl-2-(1-pyrrolidinyl)-1-propanone |
 | 28 | Pyrrolidinobutiophénone alpha-PBP 1-Phényl-2-(1-pyrrolidinyl)-1-butanone |
 | 29 | … |
 | 30 | Méthylendioxypyrrolidinobutiophénone MDPBP 1-(3,4-Méthylenedioxyphényl)-2-(1-pyrrolidinyl)-1-butanone |
@@ -1288,8 +1288,8 @@ Annexe 6
 | 127 | N-Éthyl-norKétamine NEK 2-(2-Chlorophényl)- 2-(éthylamino)cyclohexane-1-one |
 | 128 | 3,4-Dichlorométhylphénidate 3,4-CTMP Méthyl-2-(3,4-dichlorophényl)-2-(pipéridine-2-yl)acétate |
 | 129 | 5-IT 5-(2-Aminopropyl)indole |
-| 130 | Toute substance (à l’exception des substances soumises au contrôle qui figurent dans les tableaux a, b, d et f) dont la structure est dérivée de la phénéthylamine, de la N-alkyl-phénéthylamine, de l’a‑méthylphénéthylamine, de la N-alkyl-a-méthylphénéthylamine, de l’a‑éthylphénéthylamine, ou de la N-alkyl-a-éthylphénéthylamine suite à une substitution au niveau du cycle phényl, à n’importe quelle extension, avec des substituants alkyl, alkoxy, alkyléndioxy ou halide, encore substitués ou non dans le cycle phényl par un ou plusieurs autres substituants univalents. L’usage industriel de même que l’usage scientifique sont soustraits au contrôle. L’usage privé n’est pas soustrait au contrôle. |
-| 131 | Toute substance dont la structure est dérivée de substances décrites au numéro 130 du présent tableau, suite à une substitution au niveau de l’atome d’azote du groupe amine avec un groupe benzyle, que ce dernier soit substitué ou non de quelque manière que ce soit dans le cycle phényl du groupe benzyle. Font exception les substances soumises au contrôle mentionnées dans les tableaux a, b, d et f. L’usage industriel de même que l’usage scientifique sont soustraits au contrôle. L’usage privé n’est pas soustrait au contrôle. |
+| 130 | … |
+| 131 | … |
 | 132 | NM2AI N-Méthyl-2-aminoindane N-Méthyl-2-indanamine |
 | 133 | Nitracaïne 3-Diéthylamino-2,2-diméthylpropyl-4-nitrobenzoate L’usage industriel dans le cadre d’activités de recherche et développement est soustrait au contrôle. L’usage privé n’est pas soustrait au contrôle. |
 | 134 | … |
@@ -1461,7 +1461,7 @@ Annexe 6
 | 300 | Etonitazépipne 2-[(4-éthoxyphényl)méthyl]-5-nitro-1-(2-pipéridine-1-yléthyl)-1H-benzimidazole |
 | 301 | Hexahydrocannabinol 6a,7,8,9,10,10a-hexahydro-6,6,9-triméthyl-3-pentyl-6H-dibenzo[b,d]pyrane‑1-ole HHC |
 | 302 | Hydroxétamine 2-(éthylamino)-2-(3-hydroxyphényl)cyclohexane-1-on HXE |
-| 303 | Cannabinoïdes de synthèse 2 Toute substance (à l’exception des substances soumises à contrôle figurant dans les tableaux a, b, d et f) dont la structure est dérivée du 6H‑benzo(c)chromène-1-ol (6H-dibenzo(b,d)pyrane-1-ol), quel que soit le taux d’hydrogénation de l’anneau de benzène non phénolique, suite à une substitution: [Bild] – au niveau des positions 3, 6 et 9 par n’importe quel groupe alkyle. Ces structures peuvent également être substituées de l**’**une ou de plusieurs des manières suivantes:– au niveau de n’importe quelle position et dans n’importe quelle mesure par des groupes alkyle, alcoxyle, halogène et hydroxyle. L’usage industriel de même que l’usage scientifique sont soustraits au contrôle. L’usage privé n’est pas soustrait au contrôle. |
+| 303 | Cannabinoïdes Toute substance (à l’exception de celles figurant dans les tableaux a, b, d et f) dont la structure est dérivée du 6H-benzo(c)chromène-1-ol (6H-dibenzo(b,d)pyrane-1-ol), quel que soit le taux d’hydrogénation de l’anneau de benzène non phénolique, par substitution: [Bild] – au niveau des positions 3, 6 et 9 par n’importe quel groupe alkyle. Ces structures peuvent également être substituées d’une ou de plusieurs des manières suivantes:– à n’importe quelle position et dans n’importe quelle mesure par des groupes alkyles, alcoxyles, halogènes et hydroxyles. L’usage industriel de même que l’usage scientifique sont soustraits au contrôle. L’usage privé n’est pas soustrait au contrôle. |
 | 304 | Gidazépam 2-(7-bromo-2-oxo-5-phényl-2,3-dihydro-1H-1,4-benzodiazépine-1-yl)acétate hydrique hydazépam L’usage industriel de même que l’usage scientifique sont soustraits au contrôle. L’usage privé n’est pas soustrait au contrôle. |
 | 305 | Désalkylgidazépam 7-bromo-5-phényl-1,3-dihydro-2H-1,4-benzodiazépine-2-one bromonordiazépam L’usage industriel de même que l’usage scientifique sont soustraits au contrôle. L’usage privé n’est pas soustrait au contrôle. |
 | 306 | 1D-LSD 1-(1,2-diméthylcyclobutane-1-carbonyl)-N,N-diéthyl-6-méthyl-9,10-didéhydroergoline-8-carboxamide 1-(1,2-diméthylcyclobutane-1-carbonyl)-acide lysergique diéthylamide |
@@ -1473,6 +1473,12 @@ Annexe 6
 | 312 | … |
 | 313 | H4CBD 2-(2-isopropyl-5-méthylcyclohexyl)-5-pentylbenzo-1,3-diol tetrahydrocannabidiol L’usage industriel de même que l’usage scientifique sont soustraits au contrôle. L’usage privé n’est pas soustrait au contrôle. |
 | 314 | Nitrométhaqualone 2-méthyl-3-(2-méthoxy-4-nitrophényl)-4(3H)-quinazolinone L’usage industriel de même que l’usage scientifique sont soustraits au contrôle. L’usage privé n’est pas soustrait au contrôle. |
+| 315 | Phénylalkylamine Toute substance (à l’exception de celles soumises à contrôle figurant dans les tableaux a, b, d et f) dont la structure est dérivée de la phényléthylamine: [Bild] dès lors qu’elle est:– non substituée sur la chaîne alkyle en position R1 ou substituée par un groupe alkyle,– non substituée dans le cycle phényl ou substituée, à n’importe quelle extension, par des substituants alkyles, alcoxyles, alkylénedioxyles, halogènes ou hydroxyles, encore substitués ou non dans le cycle phényl par un ou plusieurs autres substituants univalents,– non substituée sur l’atome d’azote du groupe amine ou substituée, à n’importe quelle extension, par un ou plusieurs groupes alkyles ou benzyles, encore substitués ou non dans le cycle phényl du groupe benzyle. L’usage industriel de même que l’usage scientifique sont soustraits au contrôle. L’usage privé n’est pas soustrait au contrôle. |
+| 316 | Dérivés du desnitazène Toute substance (à l’exception de celles soumises à contrôle figurant dans les tableaux a, b, d et f) dont la structure est dérivée du desnitazène: [Bild] dès lors qu’elle est: – non substituée dans le cycle phényl (R1) et dans le cycle phényl du benzimidazole (R2) ou substituée d’une quelconque manière et dans n’importe quelle mesure; et qu’elle est – non substituée sur l’azote du groupe amine (R3 et R4) ou substituée dans n’importe quelle mesure par des groupes alkyles. L’usage industriel de même que l’usage scientifique sont soustraits au contrôle. L’usage privé n’est pas soustrait au contrôle. |
+| 317 | Dérivés de l’orphine (dérivés de la pipéridylbenzimidazolone) Toute substance (à l’exception de celles soumises à contrôle figurant dans les tableaux a, b, d et f) dont la structure est dérivée de l’orphine: [Bild] dès lors qu’elle est: – non substituée dans le cycle phényl (R1), dans la structure benzimidazole (R2, R3) ou dans le cycle pipéridinyl (R4) ou substituée, d’une quelconque manière et dans n’importe quelle mesure, par des groupes alkyles, alkényles, alcoxyles, alkylénedioxyles, halogènes, hydroxyles ou nitros. L’usage industriel de même que l’usage scientifique sont soustraits au contrôle. L’usage privé n’est pas soustrait au contrôle. |
+| 318 | CH-PIATA (CH-PIACA) N-cyclohexyl-2-(1-pentyl-1H-indol-3-yl)acétamide |
+| 319 | Rilmazafone 1-[4-chloro-2-(2-chlorobenzoyl)phényl]-5-[(glycylamino)méthyl]-N,N-diméthyl-1H-1,2,4-triazole-3-carboxamide L’usage industriel de même que l’usage scientifique sont soustraits au contrôle. L’usage privé n’est pas soustrait au contrôle. |
+| 320 | Clonazafone glycyl-N-[2-(2-chlorobenzoyl)-4-nitrophényl]glycinamide |
 
 Annexe 7
 
