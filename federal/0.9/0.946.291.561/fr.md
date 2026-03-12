@@ -4,8 +4,8 @@ sr: "0.946.291.561"
 eli: "https://fedlex.data.admin.ch/eli/cc/2001/11"
 title: "Accord de commerce et de coopération économique du 19 novembre 1998 entre le Conseil fédéral suisse et le Gouvernement de la République d'Arménie"
 lang: "fr"
-version: "2000-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/11/20000101/fr/xml/fedlex-data-admin-ch-eli-cc-2001-11-20000101-fr-xml-6.xml"
+version: "2026-03-13"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/11/20260313/fr/xml/fedlex-data-admin-ch-eli-cc-2001-11-20260313-fr-xml.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Accord<br>de commerce et de coopération économique<br>entre le Conseil fédér
 
 Conclu le 19 novembre 1998<br>Approuvé par l’Assemblée fédérale le 18 mars 1999[^1]<br>Entré en vigueur par échange de notes le 1<sup>er</sup> janvier 2000
 
-(État le 1<sup>er</sup> janvier 2000)
+(État le 13 mars 2026)
 
 Le Conseil fédéral suisse<br>et<br>le Gouvernement de la République d’Arménie,
 
@@ -181,7 +181,7 @@ Le Comité mixte devra en particulier:
 - – offrir un lieu de rencontre pour des consultations en rapport avec l’art. 9 (Perturbations du marché);
 - – offrir un lieu de rencontre pour des consultations au sujet de problèmes bilatéraux et d’événements internationaux dans le domaine des droits de propriété intellectuelle; de telles consultations peuvent aussi avoir lieu entre experts des Parties contractantes;
 - – développer la coopération économique en application de l’art. 12;
-- – formuler puis soumettre aux autorités des Parties contractantes des amendements au présent Accord pour tenir compte de faits nouveaux, ainsi que des recommandations au sujet de l’exécution du présent Accord et de l’élargissement de son champ d’application au sens de l’art. 14 (Révision de l’Accord et extension du champ d’application).
+- – formuler puis soumettre aux autorités des Parties contractantes des amendements au présent Accord pour tenir compte de faits nouveaux, ainsi que des recommandations au sujet de l’exécution du présent Accord et de l’élargissement de son champ d’application au sens de l’art. 14 (Révision de l’Accord et extension du champ d’application).[^12]
 
 ###### Art. 14 Révision de l’Accord et extension du champ d’application
 
@@ -191,7 +191,7 @@ Le Comité mixte devra en particulier:
 
 ###### Art. 15 Application territoriale
 
-Le présent Accord s’applique également à la Principauté de Liechtenstein aussi longtemps que ce pays est lié à la Confédération par l’accord bilatéral du 29 mars 1923[^12].
+Le présent Accord s’applique également à la Principauté de Liechtenstein aussi longtemps que ce pays est lié à la Confédération par l’accord bilatéral du 29 mars 1923[^13].
 
 ###### Art. 16 Entrée en vigueur
 
@@ -221,4 +221,5 @@ Fait à Berne, le 19 novembre 1998, en deux exemplaires originaux, chacun en fra
 [^9]: RS 0.232.112.3
 [^10]: RS 0.232.112.4
 [^11]: RS 0.232.121.12
-[^12]: RS 0.631.112.514
+[^12]: Erratum du 13 mars 2026, ne concerne que le texte italien (RO 2026 120).
+[^13]: RS 0.631.112.514

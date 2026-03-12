@@ -4,8 +4,8 @@ sr: "0.946.291.561"
 eli: "https://fedlex.data.admin.ch/eli/cc/2001/11"
 title: "Accordo di commercio e di cooperazione economica del 19 novembre 1998 tra il Consiglio federale svizzero e il Governo della Repubblica di Armenia"
 lang: "it"
-version: "2000-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/11/20000101/it/xml/fedlex-data-admin-ch-eli-cc-2001-11-20000101-it-xml-6.xml"
+version: "2026-03-13"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/11/20260313/it/xml/fedlex-data-admin-ch-eli-cc-2001-11-20260313-it-xml.xml"
 format: "akn"
 ---
 
@@ -13,13 +13,13 @@ format: "akn"
 
 RU **2001**51; FF **1999** 939
 
-Traduzione[^1]
+Traduzione
 
 Accordo<br>di commercio e di cooperazione economica<br>tra il Consiglio federale svizzero<br>e il Governo della Repubblica di Armenia
 
-Concluso il 19 novembre 1998<br>Approvato dall’Assemblea federale il 18 marzo 1999[^2]<br>Entrato in vigore mediante scambio di note il 1° gennaio 2000
+Concluso il 19 novembre 1998<br>Approvato dall’Assemblea federale il 18 marzo 1999[^1]<br>Entrato in vigore mediante scambio di note il 1° gennaio 2000
 
-(Stato 1° gennaio 2000)
+(Stato 13 marzo 2026)
 
 Il Consiglio federale svizzero<br>e<br>il Governo della Repubblica di Armenia,
 
@@ -35,7 +35,7 @@ animati dal desiderio di creare le condizioni favorevoli ad uno sviluppo concret
 
 dichiarandosi pronti a esaminare le possibilità di sviluppare e approfondire le loro relazioni e di estenderle a settori non coperti dal presente Accordo;
 
-decisi a sviluppare le loro relazioni commerciali nel rispetto dei principi fondamentali dell’Accordo generale sulle tariffe doganali e il commercio[^3] (GATT) e dell’Accordo che istituisce l’Organizzazione mondiale del commercio[^4] (OMC);
+decisi a sviluppare le loro relazioni commerciali nel rispetto dei principi fondamentali dell’Accordo generale sulle tariffe doganali e il commercio[^2] (GATT) e dell’Accordo che istituisce l’Organizzazione mondiale del commercio[^3] (OMC);
 
 consapevoli dello statuto della Svizzera in quanto membro dell’OMC e di quello di osservatore della Repubblica d’Armenia;
 
@@ -60,7 +60,7 @@ Le Parti contraenti si adoperano per promuovere, sviluppare e diversificare i lo
 Il paragrafo 1 del presente articolo non va inteso come obbligo per le Parti contraenti di far beneficiare l’altra Parte dei vantaggi che essa concede:
 
 - – per agevolare il commercio frontaliero;
-- – allo scopo di creare un’unione doganale o una zona di libero scambio o in seguito alla creazione di un’unione doganale o di un’unione di libero scambio in conformità con l’articolo XXIV del GATT 1994[^5];
+- – allo scopo di creare un’unione doganale o una zona di libero scambio o in seguito alla creazione di un’unione doganale o di un’unione di libero scambio in conformità con l’articolo XXIV del GATT 1994[^4];
 - – ai Paesi in sviluppo, in applicazione del GATT/OMC o di altri accordi internazionali.
 
 ###### Art. 4 Non discriminazione
@@ -111,10 +111,10 @@ Ognuna delle Parti contraenti rende accessibile all’altra Parte la propria leg
 
 Le Parti contraenti adottano tutti i provvedimenti necessari per conformarsi alle seguenti convenzioni multilaterali:
 
-- (1) Accordo dell’OMC del 15 aprile 1994[^6] sugli aspetti dei diritti di proprietà intellettuale attinenti al commercio (Accordo TRIPS);
-- (2) Convenzione di Parigi del 20 marzo 1883[^7] per la protezione della proprietà industriale (Atto di Stoccolma, 1967);
-- (3) Convenzione di Berna del 9 settembre 1886[^8] per la protezione delle opere letterarie e artistiche (Atto di Parigi, 1971);
-- (4) Convenzione internazionale del 26 ottobre 1961[^9] sui diritti degli artisti interpreti o esecutori e dei produttori di registrazioni sonore (Convenzione di Roma).
+- (1) Accordo dell’OMC del 15 aprile 1994[^5] sugli aspetti dei diritti di proprietà intellettuale attinenti al commercio (Accordo TRIPS);
+- (2) Convenzione di Parigi del 20 marzo 1883[^6] per la protezione della proprietà industriale (Atto di Stoccolma, 1967);
+- (3) Convenzione di Berna del 9 settembre 1886[^7] per la protezione delle opere letterarie e artistiche (Atto di Parigi, 1971);
+- (4) Convenzione internazionale del 26 ottobre 1961[^8] sui diritti degli artisti interpreti o esecutori e dei produttori di registrazioni sonore (Convenzione di Roma).
 
 Inoltre, le Parti contraenti che non sono parti ad almeno una di queste convenzioni si sforzeranno di aderirvi entro cinque anni dall’entrata in vigore del presente Accordo.
 
@@ -122,9 +122,9 @@ Inoltre, le Parti contraenti che non sono parti ad almeno una di queste convenzi
 
 Le Parti contraenti che non sono parti ad almeno uno dei seguenti accordi si sforzeranno di aderirvi al massimo entro cinque anni dall’entrata in vigore del presente Accordo:
 
-- (1) Accordo di Madrid del 14 aprile 1891[^10] per la registrazione internazionale dei marchi (Atto di Stoccolma, 1967);
-- (2) Protocollo del 27 giugno 1989[^11] relativo all’Accordo di Madrid per la registrazione internazionale dei marchi;
-- (3) Accordo dell’Aia del 6 novembre 1925[^12] concernente il deposito internazionale dei disegni o modelli industriali (Stoccolma, 1967).
+- (1) Accordo di Madrid del 14 aprile 1891[^9] per la registrazione internazionale dei marchi (Atto di Stoccolma, 1967);
+- (2) Protocollo del 27 giugno 1989[^10] relativo all’Accordo di Madrid per la registrazione internazionale dei marchi;
+- (3) Accordo dell’Aia del 6 novembre 1925[^11] concernente il deposito internazionale dei disegni o modelli industriali (Stoccolma, 1967).
 
 <sup>7.</sup> Ogni Parte contraente accorda ai cittadini dell’altra Parte un trattamento non meno favorevole di quello che riserva ai propri cittadini. Le eccezioni a quest’obbligo devono essere conformi alle disposizioni materiali previste nell’articolo 3 dell’Accordo sugli ADPIC.
 
@@ -180,9 +180,10 @@ Il Comitato misto ha in particolare il compito di:
 - – esaminare questioni che concernono gli scambi fra le Parti contraenti;
 - – valutare i progressi compiuti nello sviluppo degli scambi e della cooperazione fra le Parti contraenti;
 - – scambiare informazioni e previsioni commerciali nonché informazioni ai sensi dell’articolo 8 (Trasparenza);
+- – fungere da forum per consultazioni ai sensi dell’articolo 9 (Perturbazioni del mercato);
 - – fungere da forum per le consultazioni su problemi bilaterali e l’evoluzione internazionale nell’ambito dei diritti di proprietà intellettuale; tali consultazioni possono parimenti svolgersi fra i periti delle Parti contraenti;
 - – sviluppare la cooperazione economica conformemente all’articolo 12;
-- – formulare e in seguito sottoporre alle autorità delle Parti contraenti emendamenti al presente Accordo al fine di tenere conto delle nuove evoluzioni nonché delle raccomandazioni in merito all’esecuzione del presente Accordo e all’estensione del suo campo d’applicazione ai sensi dell’articolo 14 (Revisione dell’Accordo ed estensione del campo d’applicazione).
+- – formulare e in seguito sottoporre alle autorità delle Parti contraenti emendamenti al presente Accordo al fine di tenere conto delle nuove evoluzioni nonché delle raccomandazioni in merito all’esecuzione del presente Accordo e all’estensione del suo campo d’applicazione ai sensi dell’articolo 14 (Revisione dell’Accordo ed estensione del campo d’applicazione).[^12]
 
 ###### Art. 14 Revisione dell’Accordo ed estensione del campo d’applicazione
 
@@ -211,16 +212,16 @@ Fatto a Berna, il 19 novembre 1998, in due esemplari originali, in francese, in 
 | Per il<br>Consiglio federale svizzero: Pascal Couchepin | Per il Governo<br>della Repubblica di Armenia: Vartan Oskanian |
 |---|---|
 
-[^1]: Dal testo originale francese.
-[^2]: RU 2001 50
-[^3]: RS 0.632.21
+[^1]: RU 2001 50
+[^2]: RS 0.632.21
+[^3]: RS 0.632.20
 [^4]: RS 0.632.20
-[^5]: RS 0.632.20
-[^6]: RS 0.632.20, Allegato 1C
-[^7]: RS 0.232.04
-[^8]: RS 0.231.15
-[^9]: RS 0.231.171
-[^10]: RS 0.232.112.3
-[^11]: RS 0.232.112.4
-[^12]: RS 0.232.121.12
+[^5]: RS 0.632.20, Allegato 1C
+[^6]: RS 0.232.04
+[^7]: RS 0.231.15
+[^8]: RS 0.231.171
+[^9]: RS 0.232.112.3
+[^10]: RS 0.232.112.4
+[^11]: RS 0.232.121.12
+[^12]: Correzione del 13 mar. 2026 (RU 2026 120).
 [^13]: RS 0.631.112.514
