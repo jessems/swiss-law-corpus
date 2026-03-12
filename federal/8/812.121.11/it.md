@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/363"
 title: "Ordinanza del DFI del 30 maggio 2011 sugli elenchi degli stupefacenti, delle sostanze psicotrope, dei precursori e dei coadiuvanti chimici (Ordinanza del DFI sugli elenchi degli stupefacenti, OEStup-DFI)"
 short: "OEStup-DFI"
 lang: "it"
-version: "2025-05-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/363/20250515/it/xml/fedlex-data-admin-ch-eli-cc-2011-363-20250515-it-xml.xml"
+version: "2026-03-13"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/363/20260313/it/xml/fedlex-data-admin-ch-eli-cc-2011-363-20260313-it-xml-6.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza del DFI<br>sugli elenchi degli stupefacenti, delle sostanze psicotrope
 
 (Ordinanza del DFI sugli elenchi degli stupefacenti, OEStup-DFI)
 
-del 30 maggio 2011 (Stato 15 maggio 2025)
+del 30 maggio 2011 (Stato 13 marzo 2026)
 
 Il Dipartimento federale dell’interno (DFI),
 
@@ -105,7 +105,7 @@ Allegato 1
 | **acetilfentanile,**N-[1-(2-feniletil)-4-piperidil]-N-fenilacetammide | 7611746960522 | d |
 | **acetilmetadolo**[(±)-isomero] | 7611746002000 | a |
 | **acetorfina** | 7611746000006 | a |
-| **acido 4-idrossibutirrico****<br>**l’estere gamma-butirrolattone (GBL) è escluso dalle misure di controllo quando è destinato all’uso industriale.<br>L’impiego privato dell’estere gamma-butirrolattone (GBL) non è escluso dalle misure di controllo. | 7611746400004 | a |
+| **acido 4-idrossibutirrico****<br>**l’estere gamma-butirrolattone ( GBL ) è escluso dalle misure di controllo quando è destinato all’uso industriale.<br>L’impiego privato dell’estere gamma-butirrolattone ( GBL ) non è escluso dalle misure di controllo. | 7611746400004 | a |
 | **acido lisergico, dietilamide dell’****<br>**vedere dietilamide dell’acido lisergico (LSD-25) | 7611746143000 | d |
 | **acrilfentanil****,**Acriloilfentanil, N-(1-fenetilpiperidin-4-il)-N-fenilacrilammide | 7611746941194 | d |
 | **ADB-CHMINACA (MAB-CHMINACA)****,****<br>**N-[1-(amminocarbonil)-2,2-dimetilpropil]-1-(cicloesilmetil)-1H-indazolo-3-carbossammide, N-[1-ammino-3,3-dimetil-1-ossobutan-2-il]-1-(cicloesilmetil)-1H-indazolo-3-carbossammide | 7611746943273 | d |
@@ -275,7 +275,7 @@ Allegato 1
 | **N,N-dimetiltriptamina**(DMT) | 7611746297000 | d |
 | **2,5-dimetossi-4-etilanfetamina** (DOET) [(±)-isomero] | 7611746138006 | d |
 | **2,5-dimetossi-4-iodofenetilamina**(2C-I) | 7611746137023 | d |
-| **2,5-dimetossi-4-metilanfetamina** (DOM, STP) <br>[(±)-isomero] | 7611746133001 | d |
+| **2,5-dimetossi-4-metilanfetamina** ( DOM , STP) <br>[(±)-isomero] | 7611746133001 | d |
 | **2,5-dimetossi-4-(n)-propiltiofenetilamina**(2C-T-7) | 7611746138013 | d |
 | **2,5-dimetossianfetamina**(DMA) | 7611746136002 | d |
 | **diossafetilbutirrato** | 7611746037002 | a |
@@ -302,8 +302,8 @@ Allegato 1
 | **N-etilanfetamina**vedere sotto etilanfetamina | 7611746186007 | b |
 | **etilanfetamina**[(+)-isomero] | 7611746186007 | b |
 | **N-etil-1-fenil-cicloesilamina** vedere sotto eticiclidina | 7611746140009 | d |
-| **N-etil-****MDA****<br>**vedere sotto N-etil-3,4-metilendiossianfetamina | 7611746132004 | d |
-| **N-etil-3,4-metilendiossianfetamina** (MDE, MDEA) [(±)-isomero] | 7611746132004 | d |
+| **N-etil-** **MDA** **<br>**vedere sotto N-etil-3,4-metilendiossianfetamina | 7611746132004 | d |
+| **N-etil-3,4-metilendiossianfetamina** (MDE, MDEA ) [(±)-isomero] | 7611746132004 | d |
 | **etilfenidato**, etil-2-fenil-2-(piperidin-2-il)acetato | 7611746965169 | d |
 | **etilloflazepato** | 7611746185000 | b |
 | **α****-etil-N-metil-3,4-metilendiossianfetamina** (MBDB) | 7611746976806 | d |
@@ -327,7 +327,7 @@ Allegato 1
 | **fenazepam** | 7611746965435 | b |
 | **fenazocina** | 7611746099000 | a |
 | **fencamfamina** | 7611746187004 | b |
-| **fenciclidina**(PCP) | 7611746124009 | a |
+| **fenciclidina**( PCP ) | 7611746124009 | a |
 | **fendimetrazina** [(±)-isomero, trans] | 7611746205012 | b |
 | **fenetillina** | 7611746120001 | a |
 | **1-(1-fenilcicloesil)-pirrolidina****<br>**vedere sotto roliciclidina | 7611746153009 | d |
@@ -370,8 +370,8 @@ Allegato 1
 | **1-idrossi-3-(1,2-dimetileptil)-7,8,9,10-tetraidro-6,6,9-trimetil-6H-dibenzo[b,d]pirano****<br>**vedere sotto dimetileptiltetraidrocannabinolo | 7611746141006 | d |
 | **1-idrossi-3-n-esil-7,8,9,10-tetraidro-6,6,9-trimetil-6H-benzo[b,d]pirano**vedere sotto paraesile | 7611746149002 | d |
 | **β****-idrossifentanile** | 7611746054009 | a |
-| **N-idrossi-3,4-metilendiossianfetamina****<br>**(N-idrossi-MDA) | 7611746142003 | d |
-| **N-idrossi-****MDA****<br>**vedere sotto N-idrossi-3,4-metilendiossianfetamina | 7611746142003 | d |
+| **N-idrossi-3,4-metilendiossianfetamina****<br>**(N-idrossi- MDA ) | 7611746142003 | d |
+| **N-idrossi-** **MDA** **<br>**vedere sotto N-idrossi-3,4-metilendiossianfetamina | 7611746142003 | d |
 | **β****-idrossimetil-3-fentanile** | 7611746055006 | a |
 | **7-idrossimitraginina** | 7611746958147 | a |
 | **idrossipetidina** | 7611746056003 | a |
@@ -384,7 +384,7 @@ Allegato 1
 | **ketamina** Sono esclusi dal controllo i medicamenti pronti per l’uso utilizzati per iniezione per coloro che sono autorizzati all’impiego di sostanze controllate dell’elenco b. | 7611746941163 | b |
 | **ketazolam** | 7611746195009 | b |
 | **LAAM**vedere sotto levoacetilmetadolo | 7611746236009 | a |
-| **lefetamina**(SPA) | 7611746196006 | b |
+| **lefetamina**( SPA ) | 7611746196006 | b |
 | **levanfetamina**[(-)-isomero] | 7611746197003 | a |
 | **levoacetilmetadolo** [(-)-isomero] (LAAM) | 7611746236009 | a |
 | **levofenacilmorfano** | 7611746061007 | a |
@@ -438,19 +438,19 @@ Allegato 1
 | **N-metil-1-(1,3-benzodiossol-5-il)-2-butilamina** vedere sotto alpha-etil-N-metil-3,4-metilendiossianfetamina | 7611746976806 | d |
 | **metildesorfina** | 7611746066002 | a |
 | **metildiidromorfina** | 7611746067009 | a |
-| **3,4-metilendiossianfetamina**(MDA) [(±)-isomero] | 7611746459002 | d |
+| **3,4-metilendiossianfetamina**( MDA ) [(±)-isomero] | 7611746459002 | d |
 | **(3,4-metilendiossifenil)-2-metilaminopropan-1-one**vedere sotto 3,4-metilendiossimetcatinone | 7611746990987 | d |
 | **3,4-metilendiossimetanfetamina**(MDMA) <br>[(±)-isomero] | 7611746148005 | d |
 | **3,4-metilendiossimetcatinone**(Methylone) | 7611746990987 | d |
 | **3,4-metilendiossipirovalerone**(MDPV) | 7611746990970 | d |
 | **metilfenidato** | 7611746122005 | a |
 | **1-(4-metilfenil)-2-metilaminopropan-1-one****<br>**vedere sotto 4-metilmetcatinone | 7611746991007 | d |
-| **1-metil-4-fenil-4-propionossipiperidina**(MPPP) | 7611746070009 | a |
+| **1-metil-4-fenil-4-propionossipiperidina**( MPPP ) | 7611746070009 | a |
 | **metilfenobarbitale** | 7611746199007 | b |
 | **α****-metilfentanile** | 7611746068006 | a |
 | **3-metilfentanile** | 7611746997795 | a |
 | **4-metilmetcatinone**(mephedrone) | 7611746991007 | d |
-| **4-metiltioanfetamina**(4-MTA) | 7611746354000 | d |
+| **4-metiltioanfetamina**(4- MTA ) | 7611746354000 | d |
 | **α****-metiltiofentanile** | 7611746071006 | a |
 | **3-metiltiofentanile** | 7611746072003 | a |
 | **metiopropamina, MPA,**N-metil-1-(tiofen-2-il)propan-2-ammina | 7611746965145 | d |
@@ -475,7 +475,7 @@ Allegato 1
 | **morfina N-ossido** | 7611746080008 | a |
 | **MPPP**vedere sotto 1-metil-4-fenil-4-propionossipiperidina | 7611746070009 | a |
 | **MT-45,**1-cicloesil-4-(1,2-difeniletil)piperazina | 7611746958130 | d |
-| **4-****MTA**vedere sotto 4-metiltioanfetamina | 7611746354000 | d |
+| **4-** **MTA** vedere sotto 4-metiltioanfetamina | 7611746354000 | d |
 | **(naftalene-1-il)(1-butil-1H-indol-3-il)metanone****<br>**vedere sotto JWH-073 | 7611746990901 | d |
 | **(naftalene-1-il)(1-esil-1H-indol-3-il)metanone****<br>**vedere sotto JWH-019 | 7611746990918 | d |
 | **(naftalene-1-il)(1-pentil-1H-indol-3-il)metanone****<br>**vedere sotto JWH-018 | 7611746990925 | d |
@@ -565,7 +565,7 @@ Allegato 1
 | **secobarbitale** | 7611746128137 | b |
 | **sinesile**vedere sotto paraesile | 7611746149002 | d |
 | **SPA**vedere sotto lefetamina | 7611746196006 | b |
-| **STP**(DOM) vedere sotto <br>2,5-dimetossi-4-metilanfetamina | 7611746133001 | d |
+| **STP**( DOM ) vedere sotto <br>2,5-dimetossi-4-metilanfetamina | 7611746133001 | d |
 | **stropharia**vedere sotto funghi allucinogeni | 7611746370000 | d |
 | **sufentanile** | 7611746112006 | a |
 | **tapentadolo** | 7611746990888 | a |
@@ -573,7 +573,7 @@ Allegato 1
 | **tebacone** | 7611746113003 | a |
 | **tebaina** | 7611746114000 | a |
 | **temazepam** | 7611746220008 | b |
-| **tenociclidina**(TCP) | 7611746154006 | d |
+| **tenociclidina**( TCP ) | 7611746154006 | d |
 | **tetrabamato** | 7611746998358 | b |
 | **(-)-trans-delta-9-tetraidrocannabinolo per scopi****<br>medici**(dronabinolo, [-]-trans-Δ<sup>9</sup>-THC) | 7611746946380 | a |
 | **(-)-trans-delta-9-tetraidrocannabinolo** (dronabinolo, <br>[-]-trans-Δ<sup>9</sup>-THC) (fatte salve le disposizioni applicabili al (-)-trans-delta-9-tetraidrocannabinolo per scopi medici) | 7611746155010 | d |
@@ -594,8 +594,8 @@ Allegato 1
 | **trifluorometilfenilpiperazina**(TFMPP) | 7611746991014 | d |
 | **1-(3-trifluorometilfenil)piperazina** <br>vedere sotto trifluorometilfenilpiperazina | 7611746991014 | d |
 | **trimeperidina** | 7611746117001 | a |
-| **2,4,5-trimetossianfetamina** (TMA-2) | 7611746156000 | d |
-| **3,4,5-trimetossianfetamina**(TMA) | 7611746136019 | d |
+| **2,4,5-trimetossianfetamina** ( TMA -2) | 7611746156000 | d |
+| **3,4,5-trimetossianfetamina**( TMA ) | 7611746136019 | d |
 | **1-(3,4,5-trimetossifenil)-2-aminoetano**vedere sotto mescalina | 7611746144007 | d |
 | **U-47700,**3,4-dicloro-N-(2-(dimetilamino)cicloesile)-N-metilbenzammide | 7611746958109 | d |
 | **UR-144****,**(1-pentil-1H-indolo-3-il](2,2,3,3-tetrametilciclopropil)metanone | 7611746941255 | d |
@@ -617,7 +617,7 @@ Allegato 2
 | **acetilmetadolo**[(±)-isomero] | 7611746002000 | a |
 | **acetil-****α****-metilfentanil** | 7611746240006 | a |
 | **acetorfina** | 7611746000006 | a |
-| **acido 4-idrossibutirrico****<br>**l’estere gamma-butirrolattone (GBL) è escluso dalle misure di controllo quando è destinato all’uso industriale.<br>L’impiego privato dell’estere gamma-butirrolattone (GBL) non è escluso dalle misure di controllo. | 7611746400004 | a |
+| **acido 4-idrossibutirrico****<br>**l’estere gamma-butirrolattone ( GBL ) è escluso dalle misure di controllo quando è destinato all’uso industriale.<br>L’impiego privato dell’estere gamma-butirrolattone ( GBL ) non è escluso dalle misure di controllo. | 7611746400004 | a |
 | **alfacetilmetadolo** [(+)-isomero] | 7611746005001 | a |
 | **alfameprodina** | 7611746006008 | a |
 | **alfametadolo** | 7611746007005 | a |
@@ -684,7 +684,7 @@ Allegato 2
 | **fenadossone** | 7611746097006 | a |
 | **fenampromide** | 7611746098003 | a |
 | **fenazocina** | 7611746099000 | a |
-| **fenciclidina**(PCP) | 7611746124009 | a |
+| **fenciclidina**( PCP ) | 7611746124009 | a |
 | **fenetillina** | 7611746120001 | a |
 | **1-(2-feniletil)-4-fenil-4-acetossipiperidina**(PEPAP) | 7611746100003 | a |
 | **fenmetrazina** | 7611746125006 | a |
@@ -723,7 +723,7 @@ Allegato 2
 | **metildesorfina** | 7611746066002 | a |
 | **metildiidromorfina** | 7611746067009 | a |
 | **metilfenidato** | 7611746122005 | a |
-| **1-metil-4-fenil-4-propionossipiperidina**(MPPP) | 7611746070009 | a |
+| **1-metil-4-fenil-4-propionossipiperidina**( MPPP ) | 7611746070009 | a |
 | **α****-metilfentanile** | 7611746068006 | a |
 | **3-metilfentanile** | 7611746997795 | a |
 | **α****-metiltiofentanile** | 7611746071006 | a |
@@ -848,7 +848,7 @@ Allegato 3
 | **glutetimide** | 7611746192008 | b |
 | ketamina Sono esclusi dal controllo i medicamenti pronti per l’uso utilizzati per iniezione per coloro che sono autorizzati all’impiego di sostanze controllate dell’elenco b. | 7611746941163 | b |
 | **ketazolam** | 7611746195009 | b |
-| **lefetamina**(SPA) | 7611746196006 | b |
+| **lefetamina**( SPA ) | 7611746196006 | b |
 | **loflazepato d’etile**vedere sotto etilloflazepato | 7611746185000 | b |
 | **loprazolam** | 7611746198000 | b |
 | **lorazepam** | 7611746228004 | b |
@@ -997,7 +997,7 @@ Allegato 5
 | **N,N-dimetiltriptamina**(DMT) | 7611746297000 | d |
 | **2,5-dimetossi-4-etilanfetamina** (DOET) [(±)-isomero] | 7611746138006 | d |
 | **2,5-dimetossi-4-iodofenetilamina**(2C-I) | 7611746137023 | d |
-| **2,5-dimetossi-4-metilanfetamina** (DOM, STP) <br>[(±)-isomero] | 7611746133001 | d |
+| **2,5-dimetossi-4-metilanfetamina** ( DOM , STP) <br>[(±)-isomero] | 7611746133001 | d |
 | **2,5-dimetossi-4-(n)-propiltiofenetilamina**(2C-T-7) | 7611746138013 | d |
 | **2,5-dimetossianfetamina**(DMA) | 7611746136002 | d |
 | Dipentilone<br>1-(1,3-benzodiossol-5-il)-2-(dimetilammino)pentan-1-one N,N-dimetilpentilone | 7611746946946 | d |
@@ -1016,10 +1016,10 @@ Allegato 5
 | **eticiclidina**(PCE) | 7611746140009 | d |
 | **etilfenidato**, etil-2-fenil-2-(piperidin-2-il)acetato | 7611746965169 | d |
 | **N-etil-1-fenil-cicloesilamina** vedere sotto eticiclidina | 7611746140009 | d |
-| **N-etil-****MDA**vedere sotto <br>N-etil-3,4-metilendiossianfetamina | 7611746132004 | d |
+| **N-etil-** **MDA** vedere sotto <br>N-etil-3,4-metilendiossianfetamina | 7611746132004 | d |
 | **N-etilnoresedrone, N-etilesedrone,** 2-(etilamino)-1-fenilesan-1-one | 7611746943389 | d |
 | **N-etilnorpentilone (efilone)****,** 1-(2H-1,3-benzodiossol-5-il)-2-(etilamino)pentan-1-one | 7611746943259 | d |
-| **N-etil-3,4-metilendiossianfetamina** (MDE, MDEA) [(±)-isomero] | 7611746132004 | d |
+| **N-etil-3,4-metilendiossianfetamina** (MDE, MDEA ) [(±)-isomero] | 7611746132004 | d |
 | **α****-etil-N-metil-3,4-metilendiossianfetamina** (MBDB) | 7611746976806 | d |
 | **etilone**,1-(2H-1,3-benzodiossol-5-il)-2-(etilamino)propan-1-one | 7611746958086 | d |
 | **4-etiltio-2,5-dimetossifenetilamina** (2C-T-2) | 7611746137016 | d |
@@ -1042,8 +1042,8 @@ Allegato 5
 | **ibogaina** | 7611746235002 | d |
 | **1-idrossi-3-(1,2-dimetileptil)-7,8,9,10-tetraidro-6,6,9-trimetil-6H-dibenzo[b,d]pirano**vedere sotto dimetileptiltetraidrocannabinolo | 7611746141006 | d |
 | **1-idrossi-3-n-esil-7,8,9,10-tetraidro-6,6,9-trimetil-6H-benzo[b,d]pirano**vedere sotto paraesile | 7611746149002 | d |
-| **N-idrossi-3,4-metilendiossianfetamina****<br>**(N-idrossi-MDA) | 7611746142003 | d |
-| **N-idrossi-****MDA**vedere sotto N-idrossi-3,4-metilendiossianfetamina | 7611746142003 | d |
+| **N-idrossi-3,4-metilendiossianfetamina****<br>**(N-idrossi- MDA ) | 7611746142003 | d |
+| **N-idrossi-** **MDA** vedere sotto N-idrossi-3,4-metilendiossianfetamina | 7611746142003 | d |
 | **isotonitazene****<br>**N,N-dietil-2-(2-(4-isopropossibenzil)-5-nitro-1H-benzo[d]imidazol-1-il)etan-1-ammina | 7611746948322 | d |
 | **JWH-018, 1-pentil-3-(1-naftoil)indolo** | 7611746990925 | d |
 | **JWH-019, 1-esil-3-(1-naftoil)indolo** | 7611746990918 | d |
@@ -1077,14 +1077,14 @@ Allegato 5
 | **4-metilaminorex** | 7611746999379 | d |
 | **N-metil-1-(1,3-benzodiossol-5-il)-2-butilamina** vedere sotto alpha-etil-N-metil-3,4-metilendiossianfetamina | 7611746976806 | d |
 | **1-(4-metilfenil)-2-metilaminopropan-1-one****<br>**vedere sotto 4-metilmetcatinone | 7611746991007 | d |
-| **3,4-metilendiossianfetamina**(MDA) [(±)-isomero] | 7611746459002 | d |
+| **3,4-metilendiossianfetamina**( MDA ) [(±)-isomero] | 7611746459002 | d |
 | **(3,4-metilendiossifenil)-2-metilaminopropan-1-one**vedere sotto 3,4-metilendiossimetcatinone | 7611746990987 | d |
 | **3,4-metilendiossimetanfetamina**(MDMA) [(±)-isomero] | 7611746148005 | d |
 | **3,4-metilendiossimetcatinone**(methylone) | 7611746990987 | d |
 | **3,4-metilendiossipirovalerone**(MDPV) | 7611746990970 | d |
 | **4-metilmetcatinone**(mephedrone) | 7611746991007 | d |
 | **metilone**vedere sotto 3,4-metilendiossimetcatinone | 7611746990987 | d |
-| **4-metiltioanfetamina**(4-MTA) | 7611746354000 | d |
+| **4-metiltioanfetamina**(4- MTA ) | 7611746354000 | d |
 | **metiopropamina, MPA,**N-metil-1-(tiofen-2-il)propan-2-ammina | 7611746965145 | d |
 | **metossetamina**, 2-(3-metossifenil)-2-(etilamino cicloesanone | 7611746964728 | d |
 | **p-metossianfetamina** (PMA) | 7611746150008 | d |
@@ -1093,7 +1093,7 @@ Allegato 5
 | **5-metossi-3,4-metilendiossianfetamina**(MMDA) | 7611746145004 | d |
 | **MMDA**vedere sotto 5-metossi-3,4-metilendiossianfetamina | 7611746145004 | d |
 | **MT-45,**1-cicloesil-4-(1,2-difeniletil)piperazina | 7611746958130 | d |
-| **4-****MTA**vedere sotto 4-metiltioanfetamina | 7611746354000 | d |
+| **4-** **MTA** vedere sotto 4-metiltioanfetamina | 7611746354000 | d |
 | **(naftalene-1-il)(1-butil-1H-indol-3-il)metanone****<br>**vedere sotto JWH-073 | 7611746990901 | d |
 | **(naftalene-1-il)(1-esil-1H-indol-3-il)metanone****<br>**vedere sotto JWH-019 | 7611746990918 | d |
 | **(naftalene-1-il)(1-pentil-1H-indol-3-il)metanone****<br>**vedere sotto JWH-018 | 7611746990925 | d |
@@ -1126,11 +1126,11 @@ Allegato 5
 | **salvinorina A** | 7611746965428 | d |
 | **san pedro**(Trichocereus pachanoi) | 7611746372004 | d |
 | **sinesile**vedere sotto paraesile | 7611746149002 | d |
-| **STP**(DOM) <br>vedere sotto 2,5-dimetossi-4-metilanfetamina | 7611746133001 | d |
+| **STP**( DOM ) <br>vedere sotto 2,5-dimetossi-4-metilanfetamina | 7611746133001 | d |
 | **stropharia**vedere sotto funghi allucinogeni | 7611746370000 | d |
 | **TCP**vedere sotto tenociclidina | 7611746154006 | d |
 | **tenanfetamina**vedere sotto 3,4-metilendiossianfetamina | 7611746459002 | d |
-| **tenociclidina**(TCP) | 7611746154006 | d |
+| **tenociclidina**( TCP ) | 7611746154006 | d |
 | **(-)-trans-delta-9-tetraidrocannabinolo** (dronabinolo, <br>[-]-trans-Δ<sup>9</sup>-THC) (fatte salve le disposizioni applicabili al (-)-trans-delta-9-tetraidrocannabinolo per scopi medici) | 7611746155010 | d |
 | **tetraidrocannabinolo (THC)**<br>tutti gli isomeri e le loro varianti stereochimiche salvo <br>(-)-trans-Δ<sup>9</sup>-THC (fatte salve le disposizioni applicabili al tetraidrocannabinolo (THC) per scopi medici) | 7611746155003 | d |
 | **tetraidrofuranilfentanil****,** N-(1-fenetilpiperidin-4-il)-N-fenil-tetraidrofurano-2-carbossammide | 7611746941217 | d |
@@ -1141,8 +1141,8 @@ Allegato 5
 | **Trichocereus pachanoi**vedere sotto san pedro | 7611746372004 | d |
 | **trifluorometilfenilpiperazina**(TFMPP) | 7611746991014 | d |
 | **1-(3-trifluorometilfenil)piperazina** <br>vedere sotto trifluorometilfenilpiperazina | 7611746991014 | d |
-| **2,4,5-trimetossianfetamina** (TMA-2) | 7611746156000 | d |
-| **3,4,5-trimetossianfetamina**(TMA) | 7611746136019 | d |
+| **2,4,5-trimetossianfetamina** ( TMA -2) | 7611746156000 | d |
+| **3,4,5-trimetossianfetamina**( TMA ) | 7611746136019 | d |
 | **1-(3,4,5-trimetossifenil)-2-aminoetano****<br>**vedere sotto mescalina | 7611746144007 | d |
 | **U-47700,**3,4-dicloro-N-(2-(dimetilamino)cicloesile)-N-metilbenzammide | 7611746958109 | d |
 | **UR-144****,**(1-pentil-1H-indolo-3-il](2,2,3,3-tetrametilciclopropil)metanone | 7611746941255 | d |
@@ -1175,17 +1175,17 @@ Allegato 6
 | 16 | 4-FMA 4-Fluormetanfetamina 1-(4-Fluorfenil)-N-metilpropan-2-amina |
 | 17 | Etcatinone 2-Etilamino-1-fenil-propan-1-one |
 | 18 | Bufedrone 2-(Metilamino)-1-fenilbutan-1-one |
-| 19 | ... |
+| 19 | … |
 | 20 | 3,4-DMMC 3,4-Dimetilmetcatinone 1-(3,4-Dimetilfenil)-2-(metilamino)propan-1-one |
 | 21 | 2-FMC 2-Fluormetcatinone 1-(2-Fluorfenil)-2-(metilamino)propan-1-one |
 | 22 | 3-FMC 3-Fluormetcatinone 1-(3-Fluorfenil)-2-(metilamino)propan-1-one |
 | 23 | 4-FMC 4-Fluormetcatinone (Flefedrone) 1-(4-Fluorfenil)-2-(metilamino)propan-1-one |
-| 24 | ... |
+| 24 | … |
 | 25 | Pentilone bk-MBDP 1-(1,3-benzodiossol-5-il)-2-(metilamino)pentan-1-one |
 | 26 | 4-Metilbufedrone 4-MeMABP 2-(Metilamino)-1-(4-metilfenil)butan-1-one |
 | 27 | Pirrolidinopropiofenone alfa-PPP 1-Fenil-2-(1-pirrolidinil)-1-propanone |
 | 28 | Pirrolidinobutiofenone alfa-PBP 1-Fenil-2-(1-pirrolidinil)-1-butanone |
-| 29 | ... |
+| 29 | … |
 | 30 | Metilendiossipirrolidinobutiofenone MDPBP 1-(3,4-Metilenediossifenil)-2-(1-pirrolidinil)-1-butanone |
 | 31 | Nafirone O-2482 1-Naftalen-2-il-2-pirrolidin-1-ilpentan-1-one |
 | 32 | N-Benzil-3,4-metilendiossicatinone |
@@ -1203,7 +1203,7 @@ Allegato 6
 | 43 | JWH-307 (5-(2-Fluorfenil)-1-pentilpirrol-3-il)-naftalen-1-ilmetanone |
 | 44 | RCS-4 1-pentil-3-(4-metossibenzoil)indolo 2-(4-Metossifenil)-1-(1-pentil-indol-3-il)metanone |
 | 45 | AM-694 1-[(5-Fluorpentil)-indol-3-il]-(2-iodofenil)metanone |
-| 46 | ... |
+| 46 | … |
 | 47 | RCS-8 1-(2-Cicloesiletil)-3-(2-metossifenilacetil)indolo |
 | 48 | Metilendiossiaminoindano MDAI 5,6-Metilenediossi-2-aminoindano |
 | 49 | 5-Iodaminoindano 5-IAI 5-Iodo-2-aminoindano |
@@ -1213,13 +1213,13 @@ Allegato 6
 | 53 | p-FPP Parafluorfenilpiperazina 1-(4-Fluorfenil)piperazina |
 | 54 | m-FPP Metafluorfenilpiperazina 1-(3-Fluorfenil)piperazina |
 | 55 | o-FPP Ortofluorfenilpiperazina 1-(2-Fluorfenil)piperazina |
-| 56 | ... |
-| 57 | ... |
+| 56 | … |
+| 57 | … |
 | 58 | Difenilprolinolo D2PM Difenil(pirrolidin-2-il)metanolo |
 | 59 | 6,7-Metilendiossi-aminotetralina MDAT 5,6,7,8-Tetraidrobenzo[f][1,3]benzodiossol-6-amina |
 | 60 | 2C-C 4-Cloro-2,5-dimetossifenetilamina 1-(4-Cloro-2,5-dimetossifenil)-2-aminoetano |
-| 61 | ... |
-| 62 | ... |
+| 61 | … |
+| 62 | … |
 | 63 | AM-1220 [1-[(1-Metilpiperidin-2-il)metil]-1H-indol-3-il]-(naftalen-1-il)metanone (1-[(1-Metil-2-piperidinil)metil]-1H-indol-3-il)-1-naftilmetanone |
 | 64 | AM-1248 1-[(N-Metilpiperidin-2-il)metil]-3-(adamant-1-oil)indolo |
 | 65 | AM-2232 1-(4-Cianobutil)-3-(1-naftoil)indolo |
@@ -1230,9 +1230,9 @@ Allegato 6
 | 70 | A-836,339 N-[3-(2-metossietil)-4,5-dimetil-1,3-tiazol-2-ilidene]-2,2,3,3-tetrametilciclopropan-1-carbossamide |
 | 71 | AKB-48 N-(Adamant-1-il)-1-pentil-1H-indazol-3-carbossamide |
 | 72 | CB-13 1-Naftil[4-(pentiloxy)-1-naftalenil]metanone |
-| 73 | ... |
+| 73 | … |
 | 74 | STS-135 1-(5-Fluoropentil)-N-triciclo[3.3.1.13,7]dec-1-il-1H-indol-3-carbossamide |
-| 75 | ... |
+| 75 | … |
 | 76 | URB-597 [3-(3-Carbamoilfenil)fenil] N-cicloesilcarbamato |
 | 77 | URB-754 6-Metil-2-[(4-metilfenil)amino]-1-benzossazin-4-one |
 | 78 | 4-Acetossi-N,N-dialliltriptamina 4-AcO-DALT 3-[2-(Diprop-2-en-1-ilamino)etil]-1H-indol-4-il acetato |
@@ -1247,7 +1247,7 @@ Allegato 6
 | 87 | 5-Metossi-N,N-dimetiltriptamina 5-MeO-DMT 5-Metossi-N,N-dimetil-1H-indol-3-etanamina |
 | 88 | 5-Metossi-N,N-dialliltriptamina 5-MeO-DALT 5-Metossi-N,N-di-2-propen-1-il-1H-indol-3-etanamina |
 | 89 | Canfetamina N-Metil-3-fenil-3-norbornan-2-amina |
-| 90 | ... |
+| 90 | … |
 | 91 | 4-Fluorotropacocaina pFBT (8-Metil-8-azabiciclo[3.2.1]ottan-3-il)-4-fluorobenzoato |
 | 92 | 3-Fluorotropacocaina mFBT (8-Metil-8-azabiciclo[3.2.1]ottan-3-il)-3-fluorobenzoato |
 | 93 | 2-Fluorotropacocaina oFBT (8-Metil-8-azabiciclo[3.2.1]ottan-3-il)-2-fluorobenzoato |
@@ -1261,13 +1261,13 @@ Allegato 6
 | 101 | JWH 018 adamantil carbossamide APICA 1-Pentil-N-triciclo[3.3.1.13,7]dec-1-il-1H-indol-3-carbossamide |
 | 102 | 4-Clorofenilisobutilamina 4-CAB 1-(4-Clorofenil)butan-2-amina |
 | 103 | 4-Metossifenciclidina 4-MeO-PCP 1-[1-(4-Metossifenil)cicloesil]-piperidina |
-| 104 | ... |
+| 104 | … |
 | 105 | Indanilaminopropano IAP 1-(2,3-Diidro-1H-inden-5-il)propan-2-amina |
 | 106 | PB22 Chinolin-8-il-[1-pentil-1H-indol-3-il]-carbossilato Chinolin-8-il-[1-pentil-1H-indol]-3-carbossilato |
 | 107 | BB22 Chinolin-8-il-[1-(cicloesilmetil)-1H-indol-3-il]-carbossilato Chinolin-8-il-[1-(cicloesilmetil)-1H-indol]-3-carbossilato |
-| 108 | ... |
-| 109 | ... |
-| 110 | ... |
+| 108 | … |
+| 109 | … |
+| 110 | … |
 | 111 | 25D-NBOMe 2-(4-Metil-2,5-dimetossifenil)-N-(2-metossibenzil)etilamina 4-Metil-2,5-dimetossi)-N-(2-metossibenzil)fenetilamina |
 | 112 | 4-Bromanfetamina para-Bromanfetamina 1-(4-Bromofenil)propil-2-amina |
 | 113 | 3-Bromanfetamina meta-Bromanfetamina 1-(3-Bromofenil)propil-2-amina |
@@ -1275,9 +1275,9 @@ Allegato 6
 | 115 | W-15 4-Cloro-N-(1-fenetilpiperidin-2-iliden)fenilsulfonamide |
 | 116 | HU-210 1,1-Dimetileptil-11-idrossitetraidrocannabinolo |
 | 117 | WIN-55,212-2 [2,3-Diidro-5-metil-3-(4-morfolinilmetil)pirrolil[1,2,3-de]-1,4-benzossazin-6-il]-1-naftalinilmetanone |
-| 118 | ... |
-| 119 | ... |
-| 120 | ... |
+| 118 | … |
+| 119 | … |
+| 120 | … |
 | 121 | 5-MAPB 5-(N-Metil-2-aminopropil)benzofurano 1-(Benzofuran-5-il)-N-metilpropan-2-amina |
 | 122 | 6-MAPB 6-(N-Metil-2-aminopropil)benzofurano 1-(Benzofuran-6-il)-N-metilpropan-2-amina |
 | 123 | 5-EAPB 5-(N-Etil-2-aminopropil)benzofurano 1-(Benzofuran-5-il)-N-etilpropan-2-amina |
@@ -1287,15 +1287,15 @@ Allegato 6
 | 127 | N-Etil-norKetamina NEK 2-(2-Clorofenil)- 2-(etilamino)cicloesan-1-one |
 | 128 | 3,4-Diclorometilfenidato 3,4-CTMP Metil-2-(3,4-diclorofenil)-2-(piperidin-2-il)acetato |
 | 129 | 5-IT 5-(2-Aminopropil)indolo |
-| 130 | Ogni sostanza (tranne le sostanze controllate degli elenchi a, b, d e f), la cui struttura deriva da fenetilamina, N-alchil-fenetilamina, a-metilfenetilamina, N-alchil-a-metilfenetilamina, a-etilfenetilamina, o N-alchil-a-etilfenetilamina per sostituzione, di qualsiasi portata, nell’anello fenilico con gruppi alchilici, alcossi, alchilendiossi o alogenuri, indipendentemente dal fatto che questi gruppi siano ulteriormente sostituiti, nell’anello fenilico, da uno o più sostituenti univalenti di altro tipo. L’uso industriale e scientifico è escluso dalle misure di controllo. L’impiego privato non è escluso dalle misure di controllo. |
-| 131 | Ogni sostanza la cui struttura deriva dalle sostanze descritte nel numero 130 del presente elenco per sostituzione nell’atomo di azoto del gruppo aminico con un gruppo benzilico, indipendentemente dal fatto che questo gruppo sia sostituito nell’anello fenilico in qualsiasi portata. Sono escluse le sostanze controllate degli elenchi a, b, d e f. L’uso industriale e scientifico è escluso dalle misure di controllo. L’impiego privato non è escluso dalle misure di controllo. |
+| 130 | … |
+| 131 | … |
 | 132 | NM2AI N-Metil-2-aminoindano N-Metil-2-indanamina |
 | 133 | Nitracaina 3-Dietilamino-2,2-dimetilpropil-4-nitrobenzoato L’uso industriale per la ricerca e lo sviluppo è escluso dalle misure di controllo. L’impiego privato non è escluso dalle misure di controllo. |
-| 134 | ... |
+| 134 | … |
 | 135 | Pirazolam 8-Brom-1-metil-6-(2-pyridinil)-4H-[1,2,4]triazol[4,3-a][1,4]benzo-diazepina L’uso industriale per la ricerca e lo sviluppo è escluso dalle misure di controllo. L’impiego privato non è escluso dalle misure di controllo. |
 | 136 | Flubromazepam 7-Brom-5-(2-fluorfenil)-1,3-diidro-2H-1,4-benzodiazepin-2-one L’uso industriale per la ricerca e lo sviluppo è escluso dalla misure di controllo. L’impiego privato non è escluso dalle misure di controllo. |
 | 137 | bk-2C-B 2-Amino-1-(4-brom-2,5-dimetossifenil)etanone |
-| 138 | ... |
+| 138 | … |
 | 139 | Metossifenidina 1-[1-(2-Metossifenil)-2-feniletil]piperidina |
 | 140 | EAM-2201 (4-Etil-1-naftalinil)[1-(5-fluorpentil)-1H-indol-3-il]metanone 3-(4-Etil-1-naftoil)-1-(5-fluorpentil)-1H-indolo |
 | 141 | FUB-PB-22 Chinolin-8-il-1-(4-fluorbenzil)-1H-indol-3-carbossilato |
@@ -1327,28 +1327,28 @@ Allegato 6
 | 167 | AL-LAD N-allil-nor-dietilamide dell’acido lisergico 9,10-dideidro-N,N-dietil-6-(2-propenil)-ergolina-8-carbossamide |
 | 168 | LSZ Acido lisergico 2,4-dimetilazetidide 1[(9,10-dideidro-6-metilergolina-8-ile)-carbonil]-2,4-dimetilazetidina |
 | 169 | 2-MAPB 2-(N-metil-2-amminopropil)benzofurano N,a-dimetil-2-benzofuranetanammina |
-| 170 | ... |
-| 171 | ... |
+| 170 | … |
+| 171 | … |
 | 172 | MDMB-CHMINACA Metil-2-(1-(cicloesilmetil)-1H-indazolo-3-carbossamide)-3,3-dimetilbutanoato |
-| 173 | ... |
+| 173 | … |
 | 174 | EG-018 3-(1-naftoil)-1-pentilcarbazolo |
 | 175 | Descloretizolam 2-etil-9-metil-4-fenil-6H-tiene[3,2-f][1,2,4]triazolo[4,3-a][1,4]diazepina L’uso industriale per la ricerca e lo sviluppo è escluso dalle misure di controllo. L’impiego privato non è escluso dalle misure di controllo. |
-| 176 | ... |
+| 176 | … |
 | 177 | Fladrafinil 2-{[bis(4-fluorofenil)metil]sulfinil}-N-idrossiacetamide L’uso industriale per la ricerca e lo sviluppo è escluso dalle misure di controllo. L’impiego privato non è escluso dalle misure di controllo. |
 | 178 | HDMP-28 Metilnaftidato Metil-2-naftil-2-piperidinilacetato |
-| 179 | ... |
-| 180 | ... |
+| 179 | … |
+| 180 | … |
 | 181 | 3-fluorofenmetrazina 3-FPM 2-(3-fluorofenil)-3-metilmorfolina |
-| 182 | ... |
+| 182 | … |
 | 183 | 5F-MN-18 1-(5-fluoropentil)-N-(naftalen-1-ile)-1H-indazolo-3-carbossamide |
-| 184 | ... |
+| 184 | … |
 | 185 | MAM-2201 (N-clorpentil-derivato) [1-(5-cloropentil)-1H-indolo-3-il](4-metil-1-naftil)metanone JWH-122 (N-cloropentil-analogo) |
 | 186 | NM-2201 (1-(5-fluoropentil)-1H-indolo-3-il)(naftalene-1-il)metanone CBL-2201 |
 | 187 | 5F-CUMYL-PINACA N-cumile-1-(5-fluoropentil)-1H-indazolo-3-carbossammide CUMYL-5F-PINACA |
 | 188 | MMB-CHMICA metil-2-(1-(cicloesilmetil)-1H-indolo-3-carbossammide)-3-metilbutanoato |
 | 189 | 5F-AB-PINACA N-[1-(amminocarbonil)-2-metilpropil]-1-(5-fluoropentil)-1H-indazolo-3-carbossammide |
 | 190 | FUB-AKB48 N-(adamantan-1-il)-1-[(4-fluorofenil)metil]-1H-indazolo-3-carbossammide FUB-APINACA |
-| 191 | ... |
+| 191 | … |
 | 192 | MO-CHMINACA 1-metossi-3,3-dimetil-1-ossobutan-2-il 1-(cicloesilmetil)-1H-indazolo-3-carbossilato MDMB-CHMINAC MO-AMB |
 | 193 | MDMB-PCZCA Metil-9-pentil-9H-carbazolo-3-ilamminocarbonil)-3,3-dimetilbutanoato |
 | 194 | MDMB-CHMCZCA Metil-2-(9-cicloesilmetil)-9H-carbazolo-3-ilamminocarbonil)-3,3-dimetilbutanoato |
@@ -1358,10 +1358,10 @@ Allegato 6
 | 198 | Isopropilfenidato Propano-2-il-2-fenil-2-(piperidina-2-il)acetato IPH |
 | 199 | 4-metilmetilfenidato Metil-2-(4-metilfenil)-2-(piperidina-2-il)acetato 4-MeTMP 4-MMPH |
 | 200 | 3-MeO-PCMO 4-[1-(3-metossifenil)cicloesile]morfolino |
-| 201 | ... |
-| 202 | ... |
+| 201 | … |
+| 202 | … |
 | 203 | Nifoxipam 5-(2-fluorofenil)-3-idrossi-7-nitro-1,3-diidro-2H-1,4-benzodiazepina-2-on L’uso industriale e scientifico è escluso dalle misure di controllo. L’impiego privato non è escluso dalle misure di controllo. |
-| 204 | ... |
+| 204 | … |
 | 205 | Efenidina N-etil-1,2-difeniletilammina |
 | 206 | Mefenmetrazina 3-metil-2-(4-metilfenil)morfolina 4-MPM 4-Metilfenmetrazina |
 | 207 | Mexedrone 3-metossi-2-(metilamino)-1-(4-metilfenil)propan-1-one |
@@ -1369,54 +1369,54 @@ Allegato 6
 | 209 | Metamnetamina N-Metil-1-(2-naftil)propan-2-amina MNA |
 | 210 | Descloroketamina 2-fenil-(2-metilamino)-cicloesanone DXE |
 | 211 | Fenetrazina 3‐etil‐2‐fenilmorfolina |
-| 212 | ... |
+| 212 | … |
 | 213 | 1P-ETH-LAD N-etil-nor-1-propionil-dietilammide dell’acido lisergico 1P-ETH-LSD |
 | 214 | 5-MeO-DiBF [2-(5-metossi-1-benzofurano-3-il)etil]bis(propano-2-il)amina |
 | 215 | N-benzilmefedrone 1-(4-metilfenil)-2-(benzilmetilammino)propano-1-one |
-| 216 | ... |
+| 216 | … |
 | 217 | 5B-APINACA 5B-AKB48 N-(1-adamantil)-[1-(5-bromopentil)-1H-indazolo-3-il]-carbossamide |
 | 218 | 5C-APINACA 5C-AKB48 N-(1-adamantil)-[1-(5-cloropentil)-1H-indazolo-3-il]-carbossamide |
-| 219 | ... |
+| 219 | … |
 | 220 | THJ-018 1-naftil-(1-pentil-1H-indazolo-3-il)metanone |
 | 221 | 5F-APP-PICA PX-1 N-(1-amino-1-ossi-3-fenilpropan-2-il)-1-(5-fluoropentil)-1H-indolo-3-carbossamide |
 | 222 | ADB-PINACA N-[1-(amminocarbonil)-2,2-dimetilpropil]-1-pentil-1H-indazolo-3-carbossamide |
 | 223 | N-Cumile-4CN-B7AICA N-cumile-(4-cianobutil)-7-azaindolo-3-carbossamide |
-| 224 | ... |
-| 225 | ... |
+| 224 | … |
+| 225 | … |
 | 226 | Benzilfentanil N-(1-benzilpiperidin-4-il)-N-fenil-propanamide |
-| 227 | ... |
+| 227 | … |
 | 228 | 4-AcO-MET 4-acetossi-N-etil-N-metiltriptamina |
 | 229 | Benzedrone 1-(4-metilfenil)-2-(benzilamino)propano-1-one |
 | 230 | 4-Fluoroetilfenidato 4F-EPH etil-2-(4-fluorofenil)-2-(piperidin-2-il)acetato |
 | 231 | Meclonazepam 5-(2-clorofenil)-1,3-diidro-3-metil-7-nitro-2H-1,4-benzodiazepin-2-one L’uso industriale e scientifico è escluso dalle misure di controllo. L’impiego privato non è escluso dalle misure di controllo. |
 | 232 | 3-MeO-PCE 3-metossieticiclidina N-etil-1-(3-metossifenil)cicloesano-1-ammina |
 | 233 | ALD-52 1-acetildietilamide dell’acido lisergico 4-acetil-N,N-dietil-7-metil-4,6,6a,7,8,9-esaidroindolo[4,3-fg]chinolina-9-carbossamide |
-| 234 | ... |
-| 235 | ... |
+| 234 | … |
+| 235 | … |
 | 236 | Fentanili Qualsiasi sostanza (tranne le sostanze controllate degli elenchi a, b, d nonché f) la cui struttura deriva dalla 4-amminopiridina [Bild] a condizione che:– sia sostituita sull’azoto dell’anello piperidinico con gruppi aril-alchilici o etero-aril-alchilici, e questi gruppi, così come la struttura C dell’anello piperidinico, possano essere ulteriormente sostituiti da gruppi alcossi, alcossicarbonilici, alchilici, arilici, alogeni e idrossilici in qualsiasi misura e in qualsiasi posizione; e inoltre – sia sostituita al gruppo amminico di 4-amminopiperidina con un gruppo arilico o etero-arilico, e questo gruppo possa essere ulteriormente sostituito da gruppi alcossi, alchilici, alogeni e idrossilici in qualsiasi misura e in qualsiasi posizione; e che infine – sia sostituita al gruppo amminico di 4-amminopiperidina con un qualsiasi gruppo acilico. L’uso industriale e scientifico è escluso dalle misure di controllo. L’impiego privato non è escluso dalle misure di controllo. |
 | 237 | Flunitrazolam 1-metil-8-nitro-6-(2-fluorofenil)-4H-[1,2,4]triazolo[4,3-a][1,4] benzodiazepina L’uso industriale e scientifico è escluso dalle misure di controllo. L’impiego privato non è escluso dalle misure di controllo. |
 | 238 | Adinazolam 1-(8-cloro-6-fenil-4H-[1,2,4] triazolo[4,3-a] [1,4] benzodiazepina-1-il)-N,N-dimetilmetanamina L’uso industriale e scientifico è escluso dalle misure di controllo. L’impiego privato non è escluso dalle misure di controllo. |
 | 239 | Dicloropano metil-3-(3,4-diclorofenil)-8-metil-8-azabiciclo[3.2.1]ottan-2-carbossilato |
-| 240 | ... |
+| 240 | … |
 | 241 | 3-HO-PCE 3-[1-(etilammino)cicloesil]fenolo 3-idrossieticiclidina |
 | 242 | Fluclotizolam 2-clor-4-(2-fluorofenil)-9-metil-6H-tieno[3,2-f][1,2,4]triazolo[4,3-a][1,4] diazepina L’uso industriale e scientifico è escluso dalle misure di controllo. L’impiego privato non è escluso dalle misure di controllo. |
 | 243 | Troparil metil-8-metil-3-fenil-8-azabiciclo[3.2.1]ottano-2-carbossilato L’uso industriale e scientifico è escluso dalle misure di controllo. L’impiego privato non è escluso dalle misure di controllo. |
-| 244 | ... |
+| 244 | … |
 | 245 | EMB-FUBINACA etil-2-[[1-[(4-fluorofenil)metil]-indazolo-3-carbonil]ammino]-3-metilbutanoato etil-(1-(4-fluorobenzil)-1H-indazol-3-carbonil)valinato |
 | 246 | Metizolam 4-(2-clorofenil)-2-etil-6H-tieno[3,2-f][1,2,4]triazolo[4,3-a][1,4]diazepina L’uso industriale e scientifico è escluso dalle misure di controllo. L’impiego privato non è escluso dalle misure di controllo. |
-| 247 | ... |
+| 247 | … |
 | 248 | 5F-Cumyl-P7AICA (1-(5-fluoropentil)-N-(2-fenilpropan-2-il)-7-azaindolo-3-carbossamide 1-(5-fluoropentil)-N-(2-fenilpropan-2-il)pirrolo[2,3-b]piridina-3-carbossammide |
-| 249 | ... |
+| 249 | … |
 | 250 | 1,4-butandiolo L’uso industriale è escluso dalle misure di controllo. L’impiego privato non è escluso dalle misure di controllo. |
-| 251 | ... |
+| 251 | … |
 | 252 | N,N-dimetilamfetamina N,N,α-trimetilfeniletilammina Metrotonina |
 | 253 | DPT N,N-dipropiltriptamina |
 | 254 | 5F-EMB-PINACA Etil-2-[[1-(5-fluoropentil)indazolo-3-carbonil]ammino]-3-metilbutanoato 5F-AEB |
 | 255 | 5F-Cumil-Pegaclone 5-(5-fluoropentil)-2-(2-fenilpropano-2-il)-2,5-diidro-1H-pirido[4,3-b]indolo-1-one |
 | 256 | 5F-MDMB-P7AICA Metil-2-[(1-(5-fluoropentil)-1H-pirrolo[2,3-b]piridina-3-carbossamide)]-3,3-dimetilbutanoato |
 | 257 | 3-HO-PCP 3-[1-(1-piperidinil)cicloesil]fenolo 3-idrossifenciclidina |
-| 258 | ... |
-| 259 | ... |
+| 258 | … |
+| 259 | … |
 | 260 | 4'-fluoro-4-metilaminorex 5-(4-fluorofenil)-4,5-diidro-4-metil-2-ossazolamina 4F-MAR |
 | 261 | Tiotinone 2-(metilammino)-1-(2-tiofenil)-1-propanone βk-MPA |
 | 262 | MMB-CHMINACA Metil-2-[[1-(cicloesilmetil)-1H-indazolo-3-carbonil]ammino]-3-metilbutanoato AMB-CHMINACA |
@@ -1430,7 +1430,7 @@ Allegato 6
 | 270 | 5-MeO-N,N-DiBT 5-metossi-N,N-diisobutiltriptammina |
 | 271 | Morfodrolo α, α- difenil- 3- morfolinilmetanolo |
 | 272 | 5F-EDMB-PINACA etil-2-[1-(5-fluoropentil)-1H-indazolo-3-carbossamide]-3.3-dimetilbutanoato |
-| 273 | ... |
+| 273 | … |
 | 274 | FUB-144 [1-(4-fluorobenzil)-1H-indol-3-il](2,2,3,3-tetrametilciclopropil)metanone |
 | 275 | ACHMINACA N-(adamantan-1-il)-1-(cicloesilmetil)-1H-indazolo-3-carbossamide |
 | 276 | MMB-022 MMB-4en-PICA metil-2-[1-(pent-4-en-1-il)-1H-indol-3-carbossamide]-3-metilbutanoato |
@@ -1460,7 +1460,7 @@ Allegato 6
 | 300 | Etonitazepipne 2-[(4-etossifenil)metil]-5-nitro-1-(2-piperidin-1-iletil)-1H-benzimidazolo |
 | 301 | Esaidrocannabinolo 6a,7,8,9,10,10a-esaidro-6,6,9-trimetil-3-pentil-6H-dibenzo[b,d]piran-1-olo HHC |
 | 302 | Idrossietamina 2-(etilammino)-2-(3-idrossifenil)cicloesan-1-one HXE |
-| 303 | Cannabinoidi sintetici 2 Qualsiasi sostanza (tranne le sostanze controllate degli elenchi a, b, d e f) la cui struttura deriva da 6H-benzo(c)cromen-1-olo (6H-dibenzo(b,d)piran-1‑olo), indipendentemente dal grado di idrogenazione dell’anello benzenico non fenolico, per sostituzione: [Bild] – sulle posizioni 3, 6 e 9 con qualsiasi gruppo alchilico. Queste strutture possono inoltre essere sostituite in uno o più dei seguenti modi:– su qualsiasi posizione in qualsiasi misura con gruppi alchilici, alcossi, alogeni e idrossilici. L’uso industriale e scientifico è escluso dalle misure di controllo. L’impiego privato non è escluso dalle misure di controllo. |
+| 303 | Cannabinoidi Qualsiasi sostanza (tranne le sostanze controllate degli elenchi a, b, d ed f) la cui struttura deriva da 6H-benzo(c)cromen-1-olo (6H-dibenzo(b,d)piran-1-olo), indipendentemente dal grado di idrogenazione dell’anello benzenico non fenolico, per sostituzione: [Bild] – sulle posizioni 3, 6 e 9 con qualsiasi gruppo alchilico. Queste strutture possono essere sostituite in uno o più dei seguenti modi:– su qualsiasi posizione in qualsiasi misura con gruppi alchilici, alcossi, alogeni e idrossilici. L’uso industriale e scientifico è escluso dalle misure di controllo. L’impiego privato non è escluso dalle misure di controllo. |
 | 304 | Gidazepam 2-(7-bromo-2-osso-5-fenil-2,3-diidro-1H-1,4-benzodiazepin-1-il)acetoidrazide Hydazepam L’uso industriale e scientifico è escluso dalle misure di controllo. L’impiego privato non è escluso dalle misure di controllo. |
 | 305 | Desalchilgidazepam 7-bromo-5-fenil-1,3-diidro-2H-1,4-benzodiazepin-2-one Bromonordiazepam L’uso industriale e scientifico è escluso dalle misure di controllo. L’impiego privato non è escluso dalle misure di controllo. |
 | 306 | 1D-LSD 1-(1,2-dimetilciclobutano-1-carbonil)-N,N-dietil-6-metil-9,10-dideidroergolina-8-carbossamide 1-(1,2-dimetilciclobutano-1-carbonil)-dietilamideacidolisergico |
@@ -1469,11 +1469,15 @@ Allegato 6
 | 309 | delta-8-THCP 3-eptil-6,6,9-trimetil-6a,7,10,10a-tetraidro-6H-benzo[c]cromen-1-olo delta-8-tetraidrocannabiforolo L’uso industriale e scientifico è escluso dalle misure di controllo. L’impiego privato non è escluso dalle misure di controllo. |
 | 310 | A-PONASA N-adamantil-4-(pentilossinaftalen-1-il)-sulfonamide |
 | 311 | A-FUBIATA N-(adamantan-1-il)-2-(1-(4-fluorobenzil)-1H-indol-3-il)acetamide |
-| 312 | ... |
+| 312 | … |
 | 313 | H4CBD 2-(2-isopropil-5-metilcicloesil)-5-pentilbenzo-1,3-diolo Tetraidrocannabidiolo L’uso industriale e scientifico è escluso dalle misure di controllo. L’impiego privato non è escluso dalle misure di controllo. |
-| 314Nitrometaqualone2-metil-3-(2-metossi-4-nitrofenil)-4(3H)-quinazolinoneL’uso industriale e scientifico è escluso dalle misure di controllo. L’impiego privato non è escluso dalle misure di controllo. | Nitrometaqualone2-metil-3-(2-metossi-4-nitrofenil)-4(3H)-quinazolinoneL’uso industriale e scientifico è escluso dalle misure di controllo. L’impiego privato non è escluso dalle misure di controllo. |
 | 314 | Nitrometaqualone 2-metil-3-(2-metossi-4-nitrofenil)-4(3H)-quinazolinone L’uso industriale e scientifico è escluso dalle misure di controllo. L’impiego privato non è escluso dalle misure di controllo. |
-| Nitrometaqualone 2-metil-3-(2-metossi-4-nitrofenil)-4(3H)-quinazolinone L’uso industriale e scientifico è escluso dalle misure di controllo. L’impiego privato non è escluso dalle misure di controllo. |  |
+| 315 | Fenilalchilamine Qualsiasi sostanza (tranne le sostanze controllate degli elenchi a, b, d ed f) la cui struttura deriva dalla feniletilammina: [Bild] a condizione che:– non sia sostituita sulla catena alchilica in posizione R1 o sia sostituita da un gruppo alchilico;– non sia sostituita sull’anello fenilico o sia sostituita, in qualsiasi misura, con gruppi alchilici, alcossi, alchilenediossi, alogenuri o idrossili, indipendentemente dal fatto che questi gruppi siano ulteriormente sostituiti, nell’anello fenilico, da uno o più sostituenti univalenti di altro tipo;– non sia sostituita sull’atomo di azoto del gruppo amminico o sia sostituita con uno o più gruppi alchilici o benzilici, indipendentemente dal fatto che sia sostituita in qualsiasi modo nell’anello fenilico del gruppo benzilico. L’uso industriale e scientifico è escluso dalle misure di controllo. L’impiego privato non è escluso dalle misure di controllo. |
+| 316 | Derivati del desnitazene Qualsiasi sostanza (tranne le sostanze controllate degli elenchi a, b, d ed f) la cui struttura deriva da desnitazene: [Bild] a condizione che:– non sia sostituita sull’anello fenilico (R1) e sull’anello fenilico del benzimidazolo (R2) o sia sostituita in qualsiasi modo e in qualsiasi misura; e che infine – non sia sostituita nell’azoto del gruppo amminico (R3 e R4) o sia sostituita in qualsiasi misura da gruppi alchilici. L’uso industriale e scientifico è escluso dalle misure di controllo. L’impiego privato non è escluso dalle misure di controllo. |
+| 317 | Derivati delle orfine (derivati di benzamide piperidinica) Qualsiasi sostanza (tranne le sostanze controllate degli elenchi a, b, d ed f) la cui struttura deriva dalle orfine: [Bild] a condizione che:– non sia sostituita sull’anello fenilico (R1), sulla struttura benzimidazolica (R2, R3) o sia sostituita sull’anello piperidinico (R4) in qualsiasi modo e in qualsiasi misura da gruppi alchilici, alcossi, alogenuri, idrossilici o nitrici. L’uso industriale e scientifico è escluso dalle misure di controllo. L’impiego privato non è escluso dalle misure di controllo. |
+| 318 | CH-PIATA (CH-PIACA) N-cicloesil-2-(1-pentil-1H-indol-3-il)acetamide |
+| 319 | Rilmazafone 1-[4-cloro-2-(2-cloro benzoil)fenil]-5-[(glicilamino)metil]-N,N-dimetil-1H-1,2,4-triazolo-3-carbossamide L’uso industriale e scientifico è escluso dalle misure di controllo. L’impiego privato non è escluso dalle misure di controllo. |
+| 320 | Clonazafone Glicil-N-[2-(2-clorobenzil)-4-nitrofenil]glicinammide |
 
 Allegato 7
 
@@ -1506,8 +1510,8 @@ Allegato 7
 | 21 | N-fenetil-4-piperidone (NPP) |
 | 22 | 4-aminofenil-N-fenetilpiperidina (4-ANPP) |
 | 23 | 3-osso-2-fenilbutanammide (APAA, alfa-fenilacetoacetamide) |
-| 24 | ... |
-| 25 | ... |
+| 24 | … |
+| 25 | … |
 | 26 | **Metil-alfa-fenilacetoacetato (metil-alfa-fenilacetoacetato, MAPA,****<br>metil-3-osso-2-fenilbutanoato)** |
 | 27 | N-fenil-4-piperidinammina (4-AP, 4-anilinopiperidine) |
 | 28 | terz-butil 4-(fenilammino)piperidina-1-carbossilato <br>(1-boc-4-anilinopiperidine, 1-boc-4-AP) |
@@ -1520,13 +1524,13 @@ Allegato 7
 | 101 | preparati contenenti efedrina Sono esclusi dal controllo i preparati che contengono uno o più altri componenti (principi attivi o sostanze ausiliarie) e una quantità di efedrina, calcolata come base, che non supera i 15 mg per unità di somministrazione, o non è superiore ai 10 mg/ml nelle forme non divise. |
 | 102 | cloroefedrina Sono escluse dal controllo le aziende con autorizzazione di esercizio per l’impiego di sostanze controllate dell’elenco f. |
 | 103 | cloropseudoefedrina Sono escluse dal controllo le aziende con autorizzazione di esercizio per l’impiego di sostanze controllate dell’elenco f. |
-| 104 | ... |
+| 104 | … |
 | 105 | acido fenil-2-idrossipropansolfonico Sono escluse dal controllo le aziende con autorizzazione di esercizio per l’impiego di sostanze controllate dell’elenco f. |
 | 106 | estere dell’acido fenilacetico da 100 g Sono escluse dal controllo le aziende con autorizzazione di esercizio per l’impiego di sostanze controllate dell’elenco f. |
-| 107 | ... |
+| 107 | … |
 | 108 | acido 3-metil-3-fenilossirancarbonico e i suoi esteri da 100 g |
 |  | Sono escluse dal controllo le aziende con autorizzazione di esercizio per l’impiego di sostanze controllate dell’elenco f. |
-| 109 | ... |
+| 109 | … |
 | 110 | acido N-alchil-N-[3’,4’-(metilendiossi)fenil]propan-2-ilcarbaminico e i suoi esteri da 100 g Sono escluse dal controllo le aziende con autorizzazione di esercizio per l’impiego di sostanze controllate dell’elenco f. |
 | 111 | acido N-[3’,4’-(metilendiossi)fenil]propan-2-ilcarbaminico e i suoi esteri da 100 g Sono escluse dal controllo le aziende con autorizzazione di esercizio per l’impiego di sostanze controllate dell’elenco f. |
 | 112 | **Olivetolo (5-pentilbenzen-1,3-diolo)** Sono escluse dal controllo le aziende con autorizzazione di esercizio per l’impiego di sostanze controllate dell’elenco f. |
