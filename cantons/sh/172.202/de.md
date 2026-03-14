@@ -3,8 +3,8 @@ jurisdiction: "SH"
 number: "172.202"
 title: "Verordnung über den elektronischen Rechtsverkehr in Verfahren vor Verwaltungsbehörden"
 lang: "de"
-version: "2014-01-01"
-source: "https://rechtsbuch.sh.ch/api/de/texts_of_law/172.202/versions/1421/show_as_json"
+version: "2026-03-15"
+source: "https://rechtsbuch.sh.ch/api/de/texts_of_law/172.202/versions/2074/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14837"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung über den elektronischen Rechtsverkehr in Verfahren vor Verwaltungsbe
 
 (VERV)
 
-Vom 19.11.2013 (Stand 01.01.2014)
+Vom 19.11.2013 (Stand 15.03.2026)
 
 Der Regierungsrat des Kantons Schaffhausen,
 
@@ -27,9 +27,9 @@ verordnet:
 
 ###### Art. 1 Gegenstand und Geltungsbereich
 
-<sup>1</sup> Diese Verordnung regelt den elektronischen Verkehr in Verfahren vor Verwaltungsbehörden des Kantons gemäss Art. 1 des Verwaltungsrechtspflegegesetzes (VRG)[^2].
+<sup>1</sup> Diese Verordnung regelt den elektronischen Verkehr, insbesondere die Anforderungen an die elektronischen Eingaben Dritter sowie an die Mitteilungen der Behörden im Verfahren vor Verwaltungsbehörden des Kantons und der Gemeinden gemäss Art. 1 des Verwaltungsrechtspflegegesetzes (VRG)[^2]. \*
 
-<sup>2</sup> Für das Verfahren vor Gemeindebehörden gilt diese Verordnung, wenn die Gemeinde den elektronischen Verkehr ausdrücklich vorsieht.
+<sup>2</sup> … \*
 
 ###### Art. 2 Zustellplattform
 
@@ -41,7 +41,9 @@ verordnet:
 
 <sup>1</sup> Die unterschriftsbedürftigen Dokumente müssen mit einer qualifizierten elektronischen Signatur versehen sein.
 
-<sup>2</sup> Sie muss auf einem qualifizierten Zertifikat eines anerkannten Anbieters von Zertifizierungsdiensten nach dem Bundesgesetz über Zertifizierungsdienste im Bereich der elektronischen Signatur (ZertES)[^4] beruhen.
+<sup>2</sup> Behördenseitig ausgestellte Dokumente können auch mit einem elektronischen Siegel versehen sein. \*
+
+<sup>3</sup> Die Voraussetzungen für Signatur und Siegel richten sich nach dem Bundesgesetz über die elektronische Signatur vom 18. März 2016 (ZertES)[^4] \*
 
 ###### Art. 4 Format
 
@@ -104,12 +106,20 @@ Abl. 2013, S. 1719
 | Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
 |---|---|---|---|---|
 | 19.11.2013 | 01.01.2014 | Erlass | Erstfassung | Abl. 2013, S. 1719 |
+| 10.03.2026 | 15.03.2026 | Art. 1 Abs. 1 | geändert | 2026-03 |
+| 10.03.2026 | 15.03.2026 | Art. 1 Abs. 2 | aufgehoben | 2026-03 |
+| 10.03.2026 | 15.03.2026 | Art. 3 Abs. 2 | geändert | 2026-03 |
+| 10.03.2026 | 15.03.2026 | Art. 3 Abs. 3 | eingefügt | 2026-03 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 19.11.2013 | 01.01.2014 | Erstfassung | Abl. 2013, S. 1719 |
+| Art. 1 Abs. 1 | 10.03.2026 | 15.03.2026 | geändert | 2026-03 |
+| Art. 1 Abs. 2 | 10.03.2026 | 15.03.2026 | aufgehoben | 2026-03 |
+| Art. 3 Abs. 2 | 10.03.2026 | 15.03.2026 | geändert | 2026-03 |
+| Art. 3 Abs. 3 | 10.03.2026 | 15.03.2026 | eingefügt | 2026-03 |
 
 [^1]: SHR 172.200.
 [^2]: SHR 172.200.
