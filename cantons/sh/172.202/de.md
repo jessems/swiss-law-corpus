@@ -3,240 +3,126 @@ jurisdiction: "SH"
 number: "172.202"
 title: "Verordnung über den elektronischen Rechtsverkehr in Verfahren vor Verwaltungsbehörden"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.lexfind.ch/tolv/246719/de"
+version: "2026-03-15"
+source: "https://rechtsbuch.sh.ch/api/de/texts_of_law/172.202/versions/2074/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14837"
-format: "pdf"
+format: "lexwork"
 ---
 
-Kanton Schaffhausen
-
 172.202
 
-Verordnung über den elektronischen
-Rechtsverkehr in Verfahren vor
-Verwaltungsbehörden
+Verordnung über den elektronischen Rechtsverkehr in Verfahren vor Verwaltungsbehörden
+
 (VERV)
-Vom 19. November 2013 (Stand 1. Januar 2014)
+
+Vom 19.11.2013 (Stand 15.03.2026)
+
 Der Regierungsrat des Kantons Schaffhausen,
-gestützt auf Art. 3a des Gesetzes über den Rechtsschutz in Verwaltungssachen (Verwaltungsrechtspflegegesetz) vom 20. September 19711),
+
+gestützt auf Art. 3a des Gesetzes über den Rechtsschutz in Verwaltungssachen (Verwaltungsrechtspflegegesetz) vom 20. September 1971[^1],
+
 verordnet:
 
-1 Allgemeine Bestimmungen
-Art. 1
+# 1 Allgemeine Bestimmungen
 
-Gegenstand und Geltungsbereich
+###### Art. 1 Gegenstand und Geltungsbereich
 
-Diese Verordnung regelt den elektronischen Verkehr in Verfahren vor Verwaltungsbehörden des Kantons gemäss Art. 1 des Verwaltungsrechtspflegegesetzes (VRG)2).
-1
+<sup>1</sup> Diese Verordnung regelt den elektronischen Verkehr, insbesondere die Anforderungen an die elektronischen Eingaben Dritter sowie an die Mitteilungen der Behörden im Verfahren vor Verwaltungsbehörden des Kantons und der Gemeinden gemäss Art. 1 des Verwaltungsrechtspflegegesetzes (VRG)[^2]. \*
 
-Für das Verfahren vor Gemeindebehörden gilt diese Verordnung, wenn die
-Gemeinde den elektronischen Verkehr ausdrücklich vorsieht.
-2
+<sup>2</sup> … \*
 
-Art. 2
-1
+###### Art. 2 Zustellplattform
 
-Zustellplattform
+<sup>1</sup> Der elektronische Verkehr hat über eine Zustellplattform zu erfolgen.
 
-Der elektronische Verkehr hat über eine Zustellplattform zu erfolgen.
+<sup>2</sup> Die Zustellplattform muss nach Art. 3 der Verordnung des Bundesrates über die elektronische Übermittlung im Rahmen von Zivil- und Strafprozessen sowie von Schuldbetreibungs- und Konkursverfahren[^3] anerkannt sein.
 
-Die Zustellplattform muss nach Art. 3 der Verordnung des Bundesrates
-über die elektronische Übermittlung im Rahmen von Zivil- und Strafprozessen sowie von Schuldbetreibungs- und Konkursverfahren3) anerkannt sein.
-2
+###### Art. 3 Signatur
 
-SHR 172.200.
-SHR 172.200.
-3)
-SR 272.1.
-1)
-2)
+<sup>1</sup> Die unterschriftsbedürftigen Dokumente müssen mit einer qualifizierten elektronischen Signatur versehen sein.
 
-1
-* Änderungstabellen am Schluss des Erlasses
+<sup>2</sup> Behördenseitig ausgestellte Dokumente können auch mit einem elektronischen Siegel versehen sein. \*
 
-172.202
-Art. 3
+<sup>3</sup> Die Voraussetzungen für Signatur und Siegel richten sich nach dem Bundesgesetz über die elektronische Signatur vom 18. März 2016 (ZertES)[^4] \*
 
-Kanton Schaffhausen
-Signatur
+###### Art. 4 Format
 
-Die unterschriftsbedürftigen Dokumente müssen mit einer qualifizierten
-elektronischen Signatur versehen sein.
-1
+<sup>1</sup> Eingaben müssen im Format PDF oder PDF/A übermittelt werden.
 
-Sie muss auf einem qualifizierten Zertifikat eines anerkannten Anbieters
-von Zertifizierungsdiensten nach dem Bundesgesetz über Zertifizierungsdienste im Bereich der elektronischen Signatur (ZertES)4) beruhen.
-2
+<sup>2</sup> Die Behörde kann die Formatgrösse von Eingaben beschränken und bei Bedarf verlangen, dass Eingaben oder Beilagen in Papierform nachgereicht werden.
 
-Art. 4
-1
+# 2 Eingaben an eine Behörde
 
-Format
+###### Art. 5 Zustelladresse
 
-Eingaben müssen im Format PDF oder PDF/A übermittelt werden.
+<sup>1</sup> Eingaben an eine Behörde sind an die Adresse auf der von ihr verwendeten Zustellplattform zu senden.
 
-Die Behörde kann die Formatgrösse von Eingaben beschränken und bei
-Bedarf verlangen, dass Eingaben oder Beilagen in Papierform nachgereicht
-werden.
-2
+###### Art. 6 Zertifikat
 
-2 Eingaben an eine Behörde
-Art. 5
+<sup>1</sup> Ist das qualifizierte Zertifikat mit dem Signaturprüfschlüssel weder im Verzeichnis der anerkannten Anbieter gemäss ZertES aufgeführt noch auf der von der Behörde verwendeten Zustellplattform zugänglich, so muss es der Sendung beigefügt werden.
 
-Zustelladresse
+###### Art. 7 Signaturprüfung und Papierausdruck
 
-Eingaben an eine Behörde sind an die Adresse auf der von ihr verwendeten Zustellplattform zu senden.
-1
+<sup>1</sup> Die Behörde prüft die elektronische Signatur von Eingaben.
 
-Art. 6
+<sup>2</sup> Sie fügt dem Papierausdruck das Ergebnis der Signaturprüfung bei sowie eine Bestätigung, dass der Ausdruck den Inhalt der elektronischen Eingabe korrekt wiedergibt.
 
-Zertifikat
+###### Art. 8 Fristwahrung
 
-Ist das qualifizierte Zertifikat mit dem Signaturprüfschlüssel weder im Verzeichnis der anerkannten Anbieter gemäss ZertES aufgeführt noch auf der
-von der Behörde verwendeten Zustellplattform zugänglich, so muss es der
-Sendung beigefügt werden.
-1
+<sup>1</sup> Der Fristenlauf gemäss Art. 9 Abs. 2 VRG ist gewahrt, wenn die Zustellplattform den Empfang vor Ablauf der Frist bestätigt hat.
 
-Art. 7
-1
+# 3 Zustellung durch eine Behörde
 
-Signaturprüfung und Papierausdruck
+###### Art. 9 Zustimmung
 
-Die Behörde prüft die elektronische Signatur von Eingaben.
+<sup>1</sup> Eine elektronische Zustellung bedarf der Zustimmung der Adressaten.
 
-Sie fügt dem Papierausdruck das Ergebnis der Signaturprüfung bei sowie
-eine Bestätigung, dass der Ausdruck den Inhalt der elektronischen Eingabe
-korrekt wiedergibt.
-2
+<sup>2</sup> Die Zustimmung kann auf ein konkretes Verfahren beschränkt oder für regelmässig wiederkehrende Verfahren vor einer bestimmten Behörde erteilt und jederzeit widerrufen werden.
 
-4)
+<sup>3</sup> Zustimmung und Widerruf müssen schriftlich erfolgen; sie können auch mündlich zu Protokoll gegeben werden. Eine elektronische Eingabe gilt als Zustimmung für elektronische Zustellungen durch die Behörde im konkreten Verfahren.
 
-2
+###### Art. 10 Modalitäten
 
-SR 943.03.
+<sup>1</sup> Wer Zustellungen von einer Behörde auf elektronischem Weg erhalten will, hat die Zustellplattform zu bezeichnen und sich dort eintragen zu lassen.
 
-Kanton Schaffhausen
-Art. 8
+###### Art. 11 Zeitpunkt der Zustellung
 
-172.202
+<sup>1</sup> Die Zustellung gilt im Zeitpunkt des Herunterladens von der Zustellplattform als erfolgt.
 
-Fristwahrung
+<sup>2</sup> Eine Zustellung, die nicht heruntergeladen wird, gilt am siebten Tag nach der Bereitstellung als zugestellt.
 
-Der Fristenlauf gemäss Art. 9 Abs. 2 VRG ist gewahrt, wenn die Zustellplattform den Empfang vor Ablauf der Frist bestätigt hat.
-1
+# 4 Schlussbestimmungen
 
-3 Zustellung durch eine Behörde
-Art. 9
-1
+###### Art. 12 Inkrafttreten
 
-Zustimmung
+<sup>1</sup> Diese Verordnung tritt auf den 1. Januar 2014 in Kraft.
 
-Eine elektronische Zustellung bedarf der Zustimmung der Adressaten.
-
-Die Zustimmung kann auf ein konkretes Verfahren beschränkt oder für regelmässig wiederkehrende Verfahren vor einer bestimmten Behörde erteilt
-und jederzeit widerrufen werden.
-2
-
-Zustimmung und Widerruf müssen schriftlich erfolgen; sie können auch
-mündlich zu Protokoll gegeben werden. Eine elektronische Eingabe gilt als
-Zustimmung für elektronische Zustellungen durch die Behörde im konkreten
-Verfahren.
-3
-
-Art. 10
-
-Modalitäten
-
-Wer Zustellungen von einer Behörde auf elektronischem Weg erhalten will,
-hat die Zustellplattform zu bezeichnen und sich dort eintragen zu lassen.
-1
-
-Art. 11
-
-Zeitpunkt der Zustellung
-
-Die Zustellung gilt im Zeitpunkt des Herunterladens von der Zustellplattform
-als erfolgt.
-1
-
-Eine Zustellung, die nicht heruntergeladen wird, gilt am siebten Tag nach
-der Bereitstellung als zugestellt.
-2
-
-4 Schlussbestimmungen
-Art. 12
-1
-
-Inkrafttreten
-
-Diese Verordnung tritt auf den 1. Januar 2014 in Kraft.
-
-3
-
-172.202
-
-Kanton Schaffhausen
-
-Sie ist im Amtsblatt zu veröffentlichen 5) und in die kantonale Gesetzessammlung aufzunehmen.
-2
-
-5)
-
-4
-
-Amtsblatt 2013, S. 1719.
-
-172.202
-
-Kanton Schaffhausen
-
-Änderungstabelle - Nach Beschluss
-Beschluss
-
-Inkrafttreten
-
-Element
-
-Änderung
-
-Fundstelle
-
-19.11.2013
-
-01.01.2014
-
-Erlass
-
-Erstfassung
+<sup>2</sup> Sie ist im Amtsblatt zu veröffentlichen[^5] und in die kantonale Gesetzessammlung aufzunehmen.
 
 Abl. 2013, S. 1719
 
-5
+# Änderungstabelle - Nach Beschluss
 
-172.202
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 19.11.2013 | 01.01.2014 | Erlass | Erstfassung | Abl. 2013, S. 1719 |
+| 10.03.2026 | 15.03.2026 | Art. 1 Abs. 1 | geändert | 2026-03 |
+| 10.03.2026 | 15.03.2026 | Art. 1 Abs. 2 | aufgehoben | 2026-03 |
+| 10.03.2026 | 15.03.2026 | Art. 3 Abs. 2 | geändert | 2026-03 |
+| 10.03.2026 | 15.03.2026 | Art. 3 Abs. 3 | eingefügt | 2026-03 |
 
-Kanton Schaffhausen
+# Änderungstabelle - Nach Artikel
 
-Änderungstabelle - Nach Artikel
-Element
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 19.11.2013 | 01.01.2014 | Erstfassung | Abl. 2013, S. 1719 |
+| Art. 1 Abs. 1 | 10.03.2026 | 15.03.2026 | geändert | 2026-03 |
+| Art. 1 Abs. 2 | 10.03.2026 | 15.03.2026 | aufgehoben | 2026-03 |
+| Art. 3 Abs. 2 | 10.03.2026 | 15.03.2026 | geändert | 2026-03 |
+| Art. 3 Abs. 3 | 10.03.2026 | 15.03.2026 | eingefügt | 2026-03 |
 
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-Fundstelle
-
-Erlass
-
-19.11.2013
-
-01.01.2014
-
-Erstfassung
-
-Abl. 2013, S. 1719
-
-6
+[^1]: SHR 172.200.
+[^2]: SHR 172.200.
+[^3]: SR 272.1.
+[^4]: SR 943.03.
+[^5]: Amtsblatt 2013, S. 1719.
