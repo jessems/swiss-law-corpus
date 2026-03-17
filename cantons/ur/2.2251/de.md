@@ -3,8 +3,8 @@ jurisdiction: "UR"
 number: "2.2251"
 title: "Nebenamtsverordnung"
 lang: "de"
-version: "2023-06-01"
-source: "https://www.lexfind.ch/tolv/256526/de"
+version: "2026-03-18"
+source: "https://www.lexfind.ch/tolv/263575/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18104"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Kanton Uri
 2.2251
 
 Nebenamtsverordnung *
-Vom 23. Oktober 1974 (Stand 1. Juni 2023)
+Vom 23. Oktober 1974 (Stand 18. März 2026)
 Der Landrat des Kantons Uri,
 gestützt auf Artikel 90 Absatz 2 der Kantonsverfassung (RB 1.1101), *
 beschliesst:
@@ -89,17 +89,7 @@ Die Bestimmungen der Verordnung vom 24. Mai 2000 über die Vorsorge
 für Mitglieder des Regierungsrates (RB 2.3325) bleiben vorbehalten. *
 5
 
-Artikel 3a *
-Ein Mitglied des Regierungsrates, das nach Ablauf der Amtsdauer nicht
-wieder gewählt wird, erhält eine einmalige Abgangsentschädigung in der Höhe von sechs Monatsgehältern. Keine Entschädigung erhält das Mitglied des
-Regierungsrates, das im Zeitpunkt der Nichtwiederwahl das 62. Altersjahr
-erfüllt hat.
-1
-
-Absatz 1 gilt auch, wenn die im ersten Wahlgang nicht wieder gewählte
-Person auf eine Kandidatur für den zweiten Wahlgang verzichtet.
-2
-
+Artikel 3a *…
 1.4 Gerichte
 Artikel 4
 1
@@ -109,6 +99,12 @@ Von den richterlichen Behörden beziehen eine jährliche Entschädigung: *
 a)
 b)
 c) *
+d)
+e)
+f) *
+g) *
+h)
+
 2
 
 Vizepräsidium des Obergerichtes:
@@ -116,16 +112,6 @@ Stundenhonorar
 der oder die nebenamtliche Vorsitzende einer Abteilung des Obergerichtes:
 6'925 Franken
 …
-
-Kanton Uri
-d)
-e)
-f) *
-g) *
-h)
-
-2.2251
-
 Präsidium des Jugendgerichtes:
 4'848 Franken
 Mitglieder des Obergerichtes:
@@ -135,6 +121,10 @@ Mitglieder des Landgerichts:
 …
 der oder die Vorsitzende der Schlichtungsbehörde sowie deren oder dessen Stellvertretung:
 Stundenhonorar
+
+Kanton Uri
+
+2.2251
 
 Bekleidet eine Person mehrere Funktionen, etwa als Vizepräsident und als
 Vorsitzender einer Abteilung, gilt die höhere der in Betracht fallenden Entschädigungen. *
@@ -188,21 +178,21 @@ Im Übrigen richten sich die Spesenentschädigungen nach Artikel 9 und 10
 dieser Verordnung.
 2
 
-3
-
-2.2251
-
-Kanton Uri
-
 Artikel 7a *
 Den landrätlichen Fraktionen werden pro Jahr folgende Entschädigungen
 ausgerichtet:
 1
 
 a)
-b)
 
 ein Grundbeitrag von 3'000 Franken
+3
+
+2.2251
+b)
+
+Kanton Uri
+
 ein Zuschuss von 150 Franken pro Fraktionsmitglied
 
 Mitgliedern des Landrates, die keiner Fraktion angehören, wird eine Entschädigung von 200 Franken im Jahr ausgerichtet.
@@ -934,6 +924,16 @@ geändert
 
 AB 14.09.2018
 
+08.03.2026
+
+18.03.2026
+
+Artikel 3a
+
+aufgehoben
+
+2026-01
+
 10
 
 2.2251
@@ -1090,6 +1090,16 @@ Artikel 3a
 eingefügt
 
 AB 17.06.2005
+
+Artikel 3a
+
+08.03.2026
+
+18.03.2026
+
+aufgehoben
+
+2026-01
 
 Artikel 4 Abs. 1
 
@@ -1261,16 +1271,6 @@ totalrevidiert
 
 AB 21.11.2003
 
-Titel 2.2
-
-15.12.1999
-
-01.01.2001
-
-geändert
-
-AB 24.12.1999
-
 11
 
 2.2251
@@ -1286,6 +1286,16 @@ Inkrafttreten
 Änderung
 
 CRS Fundstelle
+
+Titel 2.2
+
+15.12.1999
+
+01.01.2001
+
+geändert
+
+AB 24.12.1999
 
 Artikel 14
 
