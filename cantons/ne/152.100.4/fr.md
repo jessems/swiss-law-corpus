@@ -3,136 +3,94 @@ jurisdiction: "NE"
 number: "152.100.4"
 title: "Arrêté concernant la relocalisation de services et la création de centres de compétences au sein de l’administration cantonale (Vitamine)"
 lang: "fr"
-version: "2021-03-01"
-source: "https://www.lexfind.ch/tolv/200564/fr"
+version: "2026-03-18"
+source: "https://rsn.ne.ch/DATA/program/books/rsne/htm/152.100.4.htm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33400"
-format: "pdf"
+format: "portal-html"
 ---
 
-152.100.4
-10
-février
-2021
+18 mars 2026
 
-Arrêté
-concernant la relocalisation de services et la création de
-centres de compétences au sein de l’administration
-cantonale (Vitamine)
+Arrêté concernant la relocalisation de services et la création de centres de compétences au sein de l’administration cantonale (Vitamine)
 
-État au
-1er mars 2021
+[^1]
+
+État au 18 mars 2026
 
 Le Conseil d’État de la République et Canton de Neuchâtel,
-vu l’article 77 de la Constitution de la République et Canton de Neuchâtel (Cst.
-NE), du 24 septembre 2000 ;
-vu la loi sur l’organisation du Conseil d’État et de l’administration cantonale
-(LCE), du 22 mars 1983 ;
-sur la proposition du conseiller d'État, chef du Département des finances et de
-la santé,
-arrête :
 
-But
+vu l’article 77 de la Constitution de la République et Canton de Neuchâtel (Cst. NE), du 24 septembre 2000[^2] ;
 
-Article premier Le présent arrêté vise à fixer les axes du programme de
-relocalisation de services sur deux pôles principaux et de création de centres de
-compétences au sein de l’administration cantonale (Vitamine).
+vu la loi sur l’organisation du Conseil d’État et de l’administration cantonale (LCE), du 22 mars 1983[^3] ;
 
-Centres de
-compétences
+sur la proposition du conseiller d'État, chef du Département de la santé, de la jeunesse et des sports,
 
-Art. 2
+*arrête :*
 
-1
+###### Article premier But
 
-Les centres de compétences suivants sont créés :
+Le présent arrêté vise à fixer les axes du programme de relocalisation de services sur deux pôles principaux et de création de centres de compétences au sein de l’administration cantonale (Vitamine).
 
-a) Formation et emploi situé sur le pôle de La Chaux-de-Fonds ;
-b) Culture et patrimoine situé sur le pôle de La Chaux-de-Fonds ;
-c) Santé et social situé sur le pôle de Neuchâtel ;
-d) Mobilité situé sur le pôle de Neuchâtel.
-À l’avenir, d’autres centres de compétences pourraient être créés.
+###### Art. 2 Centres de compétences
 
-2
+<sup>1</sup> Les centres de compétences suivants sont créés :
 
-Formation et
-emploi
+- a) formation, emploi, culture et sports situé sur le pôle de La Chaux- de- Fonds ;
+- b) santé et social situé sur le pôle de Neuchâtel et de La Chaux- de- Fonds ;
+- c) territoire, mobilité et patrimoine situé sur le pôle de Neuchâtel.
 
-Art. 3 1Le centre de compétences « Formation et emploi » regroupera les
-entités suivantes :
-a) le centre d’accompagnement et de prévention pour les professionnels des
-établissements scolaires (CAPPES) ;
-b) le service de l’enseignement obligatoire (SEO) ;
-c) le service des formations postobligatoires et de l’orientation (SFPO) ;
-d) le service des sports (SSPO) ;
-e) le service de l’emploi (SEMP).
-2
+###### Art. 3 Formation et emploi
 
-Le SFPO conserve une antenne à Neuchâtel.
+<sup>1</sup> Le centre de compétences « Formation, emploi, culture et sports » regroupera les entités suivantes :
 
-Culture et
-patrimoine
+- a) le service de l’enseignement obligatoire (SEEO) ;
+- b) le service des formations postobligatoires et de l’orientation (SFPO) ;
+- c) le service de l’emploi (SEMP) ;
+- d) la direction du service de la culture (SCNE) ;
+- e) le service des sports (SSPO).
 
-Art. 4 Le centre de compétences « Culture et patrimoine » regroupera les
-services suivants :
+<sup>2</sup> Le SFPO conserve une antenne à Neuchâtel.
 
-FO 2021 No 7
+###### Art. 4 Santé et social
 
-1
+Le centre de compétences « Santé et social » regroupera les entités suivantes :
 
-152.100.4
-a) le service de la culture (SCNE), sous réserve de la section archéologie et du
-Laténium ;
-b) le service des bâtiments (SBAT) ;
-c) le service de l’aménagement du territoire (SCAT).
-Santé et social
+- a) le service de la santé publique (SCSP) ;
+- b) le service d’accompagnement et d’hébergement de l’adulte (SAHA) ;
+- c) le service de l’action sociale (SASO) ;
+- d) le service de protection de l’adulte et de la jeunesse (SPAJ).
 
-Art. 5 1Le centre de compétences « Santé et social » regroupera les services
-suivants :
-a) le service de la santé publique (SCSP) ;
-b) le service d’accompagnement et d’hébergement de l’adulte (SAHA) ;
-c) le service de l’action sociale (SASO) ;
-d) le service de protection de l’adulte et de la jeunesse (SPAJ).
-2
+###### Art. 5 Territoire, mobilité et patrimoine
 
-Le SPAJ conserve une antenne à La Chaux-de-Fonds.
+Le centre de compétences « Territoire, mobilité et patrimoine » regroupera les entités suivantes :
 
-Mobilité
+- a) le service des transports (SCTR) ;
+- b) le service des ponts et chaussées (SPCH) ;
+- c) le service de l’aménagement du territoire (SCAT) ;
+- d) le service de la géomatique et du registre foncier (SGRF) ;
+- e) l*e service des bâtiments de l’État (SBAT) ;
+- f) l’office cantonal du patrimoine bâti et immatériel (OCPI).
 
-Art. 6 Le centre de compétences « Mobilité » regroupera les services
-suivants :
-a) le service des transports (SCTR) ;
-b) le service des ponts et chaussées (SPCH).
+###### Art. 6 Autres services et offices
 
-Autres services et
-offices
+Sont également regroupées les entités suivantes :
 
-Art. 7 Sont également regroupées les entités suivantes :
-a) sur le pôle de La Chaux-de-Fonds : le service de la cohésion multicuturelle
-(COSM), le service des contributions (SCCO) ainsi que les antennes du
-service des migrations (SMIG) et du SPAJ ;
-b) sur le pôle de Neuchâtel : le service de la justice (JUST), l’office du registre
-du commerce (OCRC), l’office d’organisation (OORG), l’office de la politique
-familiale et de l’égalité (OPFE), le service des communes (SCOM), le service
-des transports (SCTR), le service des poursuites et faillites (SEPF), le service
-financier (SFIN), l’antenne du SFPO, le service de la géomatique et du
-registre foncier (SGFR), le SMIG, le SPCH, le service des ressources
-humaines (SRHE) et le service de statistique (STAT).
+- a) sur le pôle de La Chaux-de-Fonds : le service des contributions (SCCO) ainsi que l’antenne du service des migrations (SMIG) ;
+- b) sur le pôle de Neuchâtel : le service cantonal de la population (SCPO), l’office du registre du commerce (OCRC), l’office d’organisation (OORG), l’office de la politique familiale et de l’égalité (OPFE), le service des poursuites et faillites (SEPF), le service financier (SFIN), le service des migrations (SMIG), le service des ressources humaines (SRHE) et le service de statistique (STAT).
 
-Déménagement
+###### Art. 7 Déménagement
 
-Art. 8 La mise en œuvre du déménagement des services concernés
-interviendra, par étapes, dès 2022, selon calendrier à adopter en fonction des
-travaux d’assainissement sur les immeubles, et de construction des nouveaux
-bâtiments.
+La mise en œuvre du déménagement des services concernés intervient, par étapes, dès 2022, selon calendrier à adopter en fonction des travaux d’assainissement sur les immeubles, et de construction des nouveaux bâtiments.
 
-Entrée en vigueur
-et publication
+###### Art. 8 Entrée en vigueur et publication
 
-Art. 9 1Le présent arrêté entre en vigueur le 1er mars 2021. Il annule et
-remplace l’arrêté adopté par le Conseil d’État le 3 février 2021.
-2
+<sup>1</sup> Le présent arrêté entre en vigueur avec effet immédiat et est valable jusqu’au 30 avril 2029.
 
-Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
-neuchâteloise.
+<sup>2</sup> Il annule et remplace l’arrêté adopté par le Conseil d’État le 10 février 2021[^4].
 
-2
+<sup>3</sup> Il sera publié dans la Feuille officielle et inséré au Recueil de la législation neuchâteloise.
+
+[^1]: FO 2026 No 12
+[^2]: RSN 101
+[^3]: RSN 152.100
+[^4]: FO 2021 N° 7
