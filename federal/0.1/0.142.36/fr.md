@@ -2,10 +2,10 @@
 jurisdiction: "CH"
 sr: "0.142.36"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/93"
-title: "Accord du 1<sup>er</sup> juin 1993 entre la Confédération suisse et la République d'Autriche concernant l'établissement et le fonctionnement du Centre international pour le développement de politiques migratoires (CIDPM) à Vienne"
+title: "Accord du 1<sup>er</sup> juin 1993 concernant l’établissement et le fonctionnement du Centre international pour le développement des politiques migratoires (CIDPM) à Vienne, modifié le 27 mars 1996, le 26 avril 1996 ainsi que le 25 juin 2003"
 lang: "fr"
-version: "2004-04-30"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/93/20040430/fr/xml/fedlex-data-admin-ch-eli-cc-2005-93-20040430-fr-xml-2.xml"
+version: "2026-03-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/93/20260323/fr/xml/fedlex-data-admin-ch-eli-cc-2005-93-20260323-fr-xml.xml"
 format: "akn"
 ---
 
@@ -13,9 +13,9 @@ format: "akn"
 
 <sup></sup>RO **2005** 757; FF **2003** 3297
 
-Traduction*[^1]*
+Traduction
 
-Accord<br>entre la Confédération suisse et la République d’Autriche concernant l’établissement et le fonctionnement du Centre international pour le développement de politiques migratoires (CIDPM) à Vienne
+Accord du 1<sup>er</sup><sup></sup>juin 1993<br>concernant l’établissement et le fonctionnement du Centre international pour le développement des politiques migratoires (CIDPM) à Vienne, modifié le 27 mars 1996, le 26 avril 1996 ainsi que le 25 juin 2003[^1]
 
 Conclu à Vienne le 1<sup>er</sup> juin 1993
 
@@ -23,7 +23,7 @@ Approuvé par l’Assemblée fédérale le 18 juin 2004[^2]
 
 Entré en vigueur pour la Suisse avec effet rétroactif le 1<sup>er</sup> mai 1993
 
-(Etat le 30 avril 2004)
+(État le 23 mars 2026)
 
 ###### Art. 1 Objectifs de l’Accord
 
@@ -119,21 +119,34 @@ Vienne, le 1<sup>er</sup> juin 1993.
 | Pour la<br>Confédération suisse: P. Arbenz | Pour la<br>République d’Autriche: M. Matzka |
 |---|---|
 
-Champ d’application de l’Accord le 13 décembre 2004
+Champ d’application le 23 mars 2026
 
-| Etats parties | Ratification |  | Entrée en vigueur |  |
+| États parties | Ratification<br>Adhésion (A) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
-| Autriche | 30 mars | 2004 | 30 avril | 2004 |
-| Bulgarie | 29 avril | 2004 | 30 avril | 2004 |
-| Croatie | 14 septembre | 2004 | 30 avril | 2004 |
-| Hongrie | 24 juin | 2004 | 30 avril | 2004 |
-| Pologne | 6 décembre | 2004 | 30 avril | 2004 |
-| République tchèque | 21 avril | 2004 | 30 avril | 2004 |
-| Slovénie | 7 décembre | 2004 | 30 avril | 2004 |
-| Suède | 1<sup>er</sup> octobre | 2003 | 30 avril | 2004 |
-| Suisse | 12 novembre | 2004 | 30 avril | 2004 |
+| Allemagne | 22 avril | 2020 A | 22 avril | 2020 |
+| Autriche <sup>a</sup> | 1<sup>er</sup> juin | 1993 | 1<sup>er</sup> mai | 1993 |
+| Bosnie et Herzégovine | 11 juin | 2012 A | 11 juin | 2012 |
+| Bulgarie | 27 juin | 2003 | 27 juin | 2003 |
+| Croatie | 16 mars | 2004 A | 30 avril | 2004 |
+| Grèce | 18 octobre | 2021 A | 18 octobre | 2021 |
+| Hongrie | 8 septembre | 1995 A | 30 avril | 2004 |
+| Irlande | 18 juillet | 2024 A | 18 juillet | 2024 |
+| Macédoine du Nord | 9 septembre | 2015 A | 9 septembre | 2015 |
+| Malte | 27 avril | 2018 A | 27 avril | 2018 |
+| Pays-Bas <sup>b</sup> | 21 avril | 2023 A | 21 avril | 2023 |
+| Pologne | 28 novembre | 2003 | 28 novembre | 2003 |
+| Portugal | 25 septembre | 2018 | 30 avril | 2004 |
+| République tchèque | 26 septembre | 2001 A | 26 septembre | 2001 |
+| Roumanie | 24 octobre | 2011 A | 24 octobre | 2011 |
+| Serbie | 22 janvier | 2014 A | 22 janvier | 2014 |
+| Slovaquie | 10 février | 2006 A | 10 février | 2006 |
+| Slovénie | 6 août | 1998 A | 30 avril | 2004 |
+| Suisse <sup>a</sup> | 1<sup>er</sup> juin | 1993 | 1<sup>er</sup> mai | 1993 |
+| Suède | 2 décembre | 2002 A | 2 décembre | 2002 |
+| Turquie | 1<sup>er</sup> mai | 2018 A | 1<sup>er</sup> mai | 2018 |
+| <sup>a</sup> Entré en vigueur avec effet rétroactif au 1<sup>er</sup> mai 1993, conformément à l’art. 12 de l’accord dans sa version du 1<sup>er</sup> juin 1993.<sup>b</sup> Pour le Royaume en Europe. |  |  |  |  |
 
-[^1]: Texte original allemand.
+[^1]: Nouvelle teneur selon la mod. du 26 avr. 1996 (RO 2026 128).
 [^2]: RO 2005 755
 [^3]: Suite à l’Ac. du 26 avr. 1996 entre la Suisse, l’Autriche et la Hongrie, le présent Ac. a été complété et modifié.
 [^4]: Suite à l’Ac. du 27 mars 1996 entre la Suisse, l’Autriche et la Hongrie le présent Ac. a été modifié et prolongé.
