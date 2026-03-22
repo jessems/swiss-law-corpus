@@ -2,28 +2,24 @@
 jurisdiction: "CH"
 sr: "0.142.36"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/93"
-title: "Accordo del 1° giugno 1993 tra la Confederazione Svizzera e la Repubblica d'Austria concernente l'istituzione e il funzionamento del Centro internazionale per lo sviluppo delle politiche migratorie (ICMPD) a Vienna"
+title: "Accordo del 1° giugno 1993 concernente l’istituzione e il funzionamento del Centro internazionale per lo sviluppo delle politiche migratorie (ICMPD) a Vienna, modificato il 27 marzo 1996, il 26 aprile 1996 e il 25 giugno 2003"
 lang: "it"
-version: "2004-04-30"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/93/20040430/it/xml/fedlex-data-admin-ch-eli-cc-2005-93-20040430-it-xml-2.xml"
+version: "2026-03-23"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/93/20260323/it/xml/fedlex-data-admin-ch-eli-cc-2005-93-20260323-it-xml.xml"
 format: "akn"
 ---
 
 0.142.36
 
+<sup></sup>RU **2005** 757; FF **2003** 3181
+
 Traduzione
 
-Accordo
+Accordo del 1° giugno 1993<br>concernente l’istituzione e il funzionamento del Centro internazionale per lo sviluppo delle politiche migratorie (ICMPD) a Vienna, modificato il 27 marzo 1996, il 26 aprile 1996 e il 25 giugno 2003[^1]
 
-tra la Confederazione Svizzera e la Repubblica d’Austria<br>concernente l’istituzione e il funzionamento del Centro<br>internazionale per lo sviluppo delle politiche migratorie (ICMPD)<br>a Vienna
+Concluso a Vienna il 1° giugno 1993<br>Approvato dall’Assemblea federale il 18 giugno 2004[^2]<br>Entrato in vigore per la Svizzera retroattivamente il 1° maggio 1993
 
-Concluso a Vienna il 1° giugno 1993
-
-Approvato dall’Assemblea federale il 18 giugno 2004[^1]
-
-Entrato in vigore per la Svizzera retroattivamente il 1° maggio 1993
-
-(Stato 30 aprile 2004)
+(Stato 23 marzo 2026)
 
 ###### Art. 1 Obiettivi dell’Accordo
 
@@ -31,7 +27,7 @@ Nel corso degli ultimi anni, ai crescenti movimenti migratori illegali di richie
 
 Il presente Accordo mira a promuovere la cooperazione internazionale e la ricerca nell’ambito della politica migratoria.
 
-###### Art. 2[^2] Centro internazionale per lo sviluppo delle politiche migratorie
+###### Art. 2[^3] Centro internazionale per lo sviluppo delle politiche migratorie
 
 <sup>(1)</sup> Le Parti contraenti costituiscono il Centro internazionale per lo sviluppo delle politiche migratorie(ICMPD), con sede a Vienna, come organizzazione internazionale. L’ICMPD analizza i flussi migratori attuali e potenziali verso i Paesi di destinazione europei, segue ed esamina la situazione nei principali Paesi di provenienza dei migranti ed elabora misure adeguate per migliorare il riconoscimento e il controllo dei movimenti migratori.
 
@@ -82,7 +78,7 @@ Qualora lo ritengano necessario, possono mettere tali risultati a disposizione d
 
 Entro i limiti delle loro capacità, i servizi dell’ICMPD sono a totale disposizione delle Parti contraenti.
 
-###### Art. 7[^3] Finanziamento dell’ICMPD
+###### Art. 7[^4] Finanziamento dell’ICMPD
 
 Le Parti contraenti assumono la piena responsabilità finanziaria dei costi correnti dell’ICMPD.
 
@@ -96,21 +92,21 @@ Le modifiche delle pianificazioni del preventivo, compreso ogni eventuale aument
 
 Il Comitato d’orientamento può invitare altri Stati o organizzazioni internazionali ad aderire al presente Accordo.
 
-L’adesione di altre parti al presente Accordo deve basarsi sulla fiducia reciproca e su interessi comuni[^4].
+L’adesione di altre parti al presente Accordo deve basarsi sulla fiducia reciproca e su interessi comuni[^5].
 
 ###### Art. 9 Organo consultivo
 
 Il direttore dell’ICMPD è assistito da un organo consultivo, che può essere costituito di personalità del mondo politico e scientifico, provenienti da diversi Paesi e organizzazioni internazionali. L’organo consultivo non può dare istruzioni al direttore dell’ICMPD, ma può proporre progetti e aiutare a raccogliere i fondi necessari alla loro attuazione.
 
-###### Art. 10[^5] Sede e amministrazione dell’ICMPD
+###### Art. 10[^6] Sede e amministrazione dell’ICMPD
 
 La Repubblica d’Austria si impegna a facilitare, per quanto possibile, il funzionamento e le attività dell’ICMPD e del suo personale nell’esecuzione del presente Accordo.
 
-###### Art. 11[^6] Denuncia dell’Accordo
+###### Art. 11[^7] Denuncia dell’Accordo
 
 Ciascuna Parte contraente può denunciare il presente Accordo con un preavviso di tre mesi.
 
-###### Art. 12[^7] Entrata in vigore
+###### Art. 12[^8] Entrata in vigore
 
 Il presente Accordo entra in vigore retroattivamente il 1° maggio 1993.
 
@@ -119,24 +115,38 @@ Vienna, 1° giugno 1993
 | Per la<br>Confederazione Svizzera: P. Arbenz | Per la<br>Repubblica d’Austria: M. Matzka |
 |---|---|
 
-Campo d’applicazione il 13 dicembre 2004
+Campo d’applicazione il 23 marzo 2026
 
-| Stati partecipanti | Ratifica |  | Entrata in vigore |  |
+| Stati partecipanti | Ratifica<br>Adesione (A) |  | Entrata in vigore |  |
 |---|---|---|---|---|
-| Austria | 30 marzo | 2004 | 30 aprile | 2004 |
-| Bulgaria | 29 aprile | 2004 | 30 aprile | 2004 |
-| Ceca, Repubblica | 21 aprile | 2004 | 30 aprile | 2004 |
-| Croazia | 14 settembre | 2004 | 30 aprile | 2004 |
-| Polonia | 6 dicembre | 2004 | 30 aprile | 2004 |
-| Slovenia | 7 dicembre | 2004 | 30 aprile | 2004 |
-| Svezia | 1° ottobre | 2003 | 30 aprile | 2004 |
-| Svizzera | 12 novembre | 2004 | 30 aprile | 2004 |
-| Ungheria | 24 giugno | 2004 | 30 aprile | 2004 |
+| Austria <sup>a</sup> | 1° giugno | 1993 | 1° maggio | 1993 |
+| Bosnia ed Erzegovina | 11 giugno | 2012 A | 11 giugno | 2012 |
+| Bulgaria | 27 giugno | 2003 | 27 giugno | 2003 |
+| Croazia | 16 marzo | 2004 A | 30 aprile | 2004 |
+| Germania | 22 aprile | 2020 A | 22 aprile | 2020 |
+| Grecia | 18 ottobre | 2021 A | 18 ottobre | 2021 |
+| Irlanda | 18 luglio | 2024 A | 18 luglio | 2024 |
+| Macedonia del Nord | 9 settembre | 2015 A | 9 settembre | 2015 |
+| Malta | 27 aprile | 2018 A | 27 aprile | 2018 |
+| Paesi Bassi <sup>b</sup> | 21 aprile | 2023 A | 21 aprile | 2023 |
+| Polonia | 28 novembre | 2003 | 28 novembre | 2003 |
+| Portogallo | 25 settembre | 2018 | 30 aprile | 2004 |
+| Repubblica Ceca | 26 settembre | 2001 A | 26 settembre | 2001 |
+| Romania | 24 ottobre | 2011 A | 24 ottobre | 2011 |
+| Serbia | 22 gennaio | 2014 A | 22 gennaio | 2014 |
+| Slovacchia | 10 febbraio | 2006 A | 10 febbraio | 2006 |
+| Slovenia | 6 agosto | 1998 A | 30 aprile | 2004 |
+| Svezia | 2 dicembre | 2002 A | 2 dicembre | 2002 |
+| Svizzera <sup>a</sup> | 1° giugno | 1993 | 1° maggio | 1993 |
+| Turchia | 1° maggio | 2018 A | 1° maggio | 2018 |
+| Ungheria | 8 settembre | 1995 A | 30 aprile | 2004 |
+| <sup>a</sup> Entrato in vigore con effetto retroattivo al 1° mag. 1993, conformemente all’art. 12 dell’Acc. nella versione del 1° giu. 1993.<sup>b</sup> Per il Regno in Europa. |  |  |  |  |
 
-[^1]: RU 2005 755
-[^2]: In virtù dell’Acc. del 26 apr. 1996 tra la Confederazione Svizzera, la Repubblica d’Austria e la Repubblica d’Ungheria il presente Acc. è stato completato e modificato.
-[^3]: In virtù dell’Acc. del 27 mar. 1996 tra la Confederazione Svizzera, la Repubblica d’Austria e la Repubblica d’Ungheria il presente Acc. è stato modificato e prorogato.
-[^4]: Nuovo testo giusta l’art. 1 n. 1 dell’Acc. del 25 giu. 2003, in vigore per la Svizzera dal 30 apr. 2004 (RU 2005 763).
-[^5]: In virtù dell’Acc. del 26 apr. 1996 tra la Confederazione Svizzera, la Repubblica d’Austria e la Repubblica d’Ungheria il presente Acc. è stato completato e modificato.
-[^6]: Nuova numerazione a seguito dell’abrogazione dell’art. 11 da parte dell’art. 1 n. 2 e 3 dell’Acc. del 25 giu. 2003, con effetto per la Svizzera dal 30 apr. 2004 (RU 2005 763).
+[^1]: Nuovo testo giusta la mod. 26 apr. 1996 (RU 2026 128).
+[^2]: RU 2005 755
+[^3]: In virtù dell’Acc. del 26 apr. 1996 tra la Confederazione Svizzera, la Repubblica d’Austria e la Repubblica d’Ungheria il presente Acc. è stato completato e modificato.
+[^4]: In virtù dell’Acc. del 27 mar. 1996 tra la Confederazione Svizzera, la Repubblica d’Austria e la Repubblica d’Ungheria il presente Acc. è stato modificato e prorogato.
+[^5]: Nuovo testo giusta l’art. 1 n. 1 dell’Acc. del 25 giu. 2003, in vigore per la Svizzera dal 30 apr. 2004 (RU 2005 763).
+[^6]: In virtù dell’Acc. del 26 apr. 1996 tra la Confederazione Svizzera, la Repubblica d’Austria e la Repubblica d’Ungheria il presente Acc. è stato completato e modificato.
 [^7]: Nuova numerazione a seguito dell’abrogazione dell’art. 11 da parte dell’art. 1 n. 2 e 3 dell’Acc. del 25 giu. 2003, con effetto per la Svizzera dal 30 apr. 2004 (RU 2005 763).
+[^8]: Nuova numerazione a seguito dell’abrogazione dell’art. 11 da parte dell’art. 1 n. 2 e 3 dell’Acc. del 25 giu. 2003, con effetto per la Svizzera dal 30 apr. 2004 (RU 2005 763).
