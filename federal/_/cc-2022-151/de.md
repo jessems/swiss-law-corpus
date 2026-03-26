@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2022/151"
 title: "Verordnung vom 4. März 2022 über Massnahmen im Zusammenhang mit der Situation in der Ukraine"
 lang: "de"
-version: "2026-03-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/151/20260320/de/xml/fedlex-data-admin-ch-eli-cc-2022-151-20260320-de-xml.xml"
+version: "2026-03-27"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/151/20260327/de/xml/fedlex-data-admin-ch-eli-cc-2022-151-20260327-de-xml.xml"
 format: "akn"
 ---
 
@@ -12,7 +12,7 @@ format: "akn"
 
 Verordnung<br>über Massnahmen im Zusammenhang <br>mit der Situation in der Ukraine
 
-vom 4. März 2022 (Stand am 20. März 2026)
+vom 4. März 2022 (Stand am 27. März 2026)
 
 Der Schweizerische Bundesrat,
 
@@ -1524,7 +1524,10 @@ Die direkte oder indirekte Erbringung von Dienstleistungen in den folgenden Bere
 - b. Rechnungswesen, Wirtschaftsprüfung, einschliesslich Abschlussprüfung, Buchführung, Steuerberatung und Unternehmens- und Managementberatung, und Öffentlichkeitsarbeit;
 - c. Bauwesen, Architektur, Ingenieurwesen, integriertes Ingenieurwesen, Stadtplanung, mit Ingenieurdienstleistungen zusammenhängende wissenschaftliche und technische Beratungsdienstleistungen und technische Prüf- und Analysedienste;
 - d. Werbung, Markt- und Meinungsforschung;
-- e. IT-Beratung.
+- e. IT-Beratung;
+- f. gewerbliche weltraumgestützte Dienstleistungen in Bezug auf Erdbeobachtung und Satellitennavigation;
+- g. Dienstleistungen im Bereich der künstlichen Intelligenz in Bezug auf den Zugang zu Modellen oder Plattformen für deren Training, Feinabstimmung und Inferenz;
+- h. Hochleistungsrechendienste, einschliesslich des Zugangs zu durch Grafikprozessoren beschleunigter Rechentechnik, und Quanteninformatikdienstleistungen.
 
 <sup>2</sup> Die Verbote nach Absatz 1 Buchstaben a–c und e gelten auch für juristische Personen, Unternehmen oder Organisationen in den in Anhang 6 bezeichneten Gebieten.
 
@@ -3948,7 +3951,7 @@ Anhang 37
 [^326]: Fassung gemäss Ziff. I der V vom 23. Nov. 2022, in Kraft seit 23. Nov. 2022 um 18.00 Uhr (AS 2022 708).
 [^327]: Eingefügt durch Ziff. I der V vom 29. Juni 2022, in Kraft seit 29. Juni 2022 um 18.00 Uhr (AS 2022 381).
 [^328]: Eingefügt durch Ziff. I der V vom 29. Juni 2022, in Kraft seit 1. Aug. 2022 (AS 2022 381).
-[^329]: Eingefügt durch Ziff. I der V vom 29. Juni 2022 (AS 2022 381). Fassung gemäss Ziff. I der V vom 25. Febr. 2026, in Kraft seit 26. Febr. 2026 (AS 2026 92).
+[^329]: Eingefügt durch Ziff. I der V vom 29. Juni 2022 (AS 2022 381). Fassung gemäss Ziff. I der V vom 25. Febr. 2026, in Kraft seit 26. Febr. 2026, Abs. 1 Bst. f–h in Kraft seit 27. März 2026 (AS 2026 92).
 [^330]: Eingefügt durch Ziff. I der V vom 29. März 2023, in Kraft seit 27. April 2023 (AS 2023 168).
 [^331]: Eingefügt durch Ziff. I der V vom 16. Okt. 2024, in Kraft seit 17. Okt. 2024 (AS 2024 564).
 [^332]: Eingefügt durch Ziff. I der V vom 25. Febr. 2026, in Kraft seit 26. Febr. 2026 (AS 2026 92).
