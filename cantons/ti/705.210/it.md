@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "705.210"
 title: "Regolamento sulla protezione antincendio"
 lang: "it"
-version: "2026-01-30"
-source: "https://www.lexfind.ch/tolv/258771/it"
+version: "2026-03-27"
+source: "https://www.lexfind.ch/tolv/259671/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/34482"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 Regolamento
 sulla protezione antincendio
 (RPA)
-del 6 dicembre 2023 (stato 30 gennaio 2026)
+del 6 dicembre 2023 (stato 27 marzo 2026)
 IL CONSIGLIO DI STATO
 DELLA REPUBBLICA E CANTONE TICINO
 vista la legge sulla protezione antincendio del 14 dicembre 2022 (LPA),
@@ -89,67 +89,80 @@ Protezione delle costruzioni esistenti
 Controlli periodici (art. 7 cpv. 2 e 3 LPA)
 1Per gli edifici e impianti soggetti ai controlli periodici che non dispongono del certificato
 Art. 6
-di collaudo antincendio deve essere elaborata una perizia attestante il rischio residuo d’incendio
-accettabile.
+di collaudo antincendio deve essere presentata al Municipio una perizia attestante il rischio residuo
+d’incendio accettabile.3
 2I controlli ai sensi dell’articolo 7 della legge sono obbligatori, con le seguenti scadenze e per le
 seguenti costruzioni:
 a) ogni dieci anni per:
 - edifici amministrativi;
 - locali per il parcheggio di veicoli a motore con una superficie da 150 a 600 mq;
-- locali di vendita con una superficie da 100 a 600 mq;
-- locali con concentrazione di persone ridotta in cui possono trattenersi da 50 a 300 persone,
-in particolare sale multiuso, palestre e padiglioni espositivi, sale teatro, cinema e ristoranti;
+- locali di vendita con una superficie fino a 1'200 mq;
+- locali con concentrazione di persone ridotta in cui possono trattenersi da 20 a 100 persone;
+- edifici destinati ad attività di alloggio temporaneo (per es. alloggio turistico) da 7 a 19 posti
+letto;
 b) ogni cinque anni per:
 - edifici destinati ad attività di alloggio (tipo a, b, c secondo l'articolo 13 della norma di
-protezione antincendio, di seguito NA) che ospitano permanentemente o temporaneamente
-20 o più persone, in particolare: ospedali, case di riposo, case di cura, alberghi, pensioni,
-colonie di vacanza, attività di alloggio isolate per escursionisti di montagna, non
-completamente servite e allacciate;
+protezione antincendio dell’Associazione degli istituti cantonali di assicurazione antincendio,
+di seguito NA) che ospitano permanentemente o temporaneamente 20 o più persone, in
+particolare: ospedali, case di riposo, case di cura, alberghi, pensioni, colonie di vacanza,
+attività di alloggio isolate per escursionisti di montagna, non completamente servite e
+allacciate;
 - edifici alti più di 30 m di altezza complessiva;
 - edifici agricoli con un volume superiore a 3000 mc;
 - negozi di vendita con superficie complessiva del compartimento tagliafuoco superiore a
 1200 mq;
-- locali di vendita con una superficie di vendita superiore a 600 mq;
-- locali a grande concentrazione di persone in cui possono trattenersi più di 300 persone; in
-particolare sale multiuso, palestre, padiglioni espositivi, sale, teatri, cinema, ristoranti e
-luoghi di riunione simili;
-- locali notturni e discoteche;
+- locali con concentrazione di persone ridotta in cui possono trattenersi da 101 a 300 persone,
+in particolare, sale multiuso, palestre e padiglioni espositivi, sale teatro, cinema e ristoranti;
 - parcheggi con una superficie superiore a 600 mq;
 - esercizi artigianali ed industriali;
 - edifici scolastici, scuole dell’infanzia, strutture di custodia collettiva diurna;
-c) ogni due anni per costruzioni con locali o settori a rischio di esplosione.
+c) ogni due anni per:
+- locali o settori a rischio di esplosione;
+- locali notturni, erotici e discoteche;
+- locali pubblici e aperti al pubblico interrati;
+- locali a grande concentrazione di persone in cui possono trattenersi più di 300 persone; in
+particolare sale multiuso, palestre, padiglioni espositivi, sale, teatri, cinema, ristoranti e
+luoghi di riunione simili.4
 3I controlli devono assicurare almeno che:
 a) le costruzioni siano utilizzate conformemente alla destinazione d’uso;
 b) l'operatività dei dispositivi tecnici di protezione antincendio e delle installazioni tecniche sia
 garantita e certificata;
 c) il personale sia sensibilizzato e istruito nell’ambito antincendio;
-d) gli impianti di combustione e di evacuazione del fumo vengano mantenuti in buono stato;
-e) l’eventuale materiale combustibile sia depositato ad una distanza sufficiente da fonti di calore;
-f) i residui di combustione, cenere, mozziconi e simili siano stoccati secondo le prescrizioni;
-g) le vie di fuga verticali e orizzontali, le uscite di sicurezza siano accessibili liberamente e non
+Cpv. modificato dal R 16.4.2025; in vigore dal 18.4.2025 - BU 2025, 84.
+Cpv. modificato dal R 25.3.2026; in vigore dal 27.3.2026 - BU 2026, 124.
+4 Cpv. modificato dal R 25.3.2026; in vigore dal 27.3.2026 - BU 2026, 124.
+2
+3
+
+2
+
+705.210
+d)
+e)
+f)
+g)
+
+gli impianti di combustione e di evacuazione del fumo vengano mantenuti in buono stato;
+l’eventuale materiale combustibile sia depositato ad una distanza sufficiente da fonti di calore;
+i residui di combustione, cenere, mozziconi e simili siano stoccati secondo le prescrizioni;
+le vie di fuga verticali e orizzontali, le uscite di sicurezza siano accessibili liberamente e non
 adibite ad altri usi;
 h) i muri tagliafuoco, compartimenti tagliafuoco o serramenti antincendio siano esenti da difetti
 funzionali visibili;
-2
-
-2
-
-Cpv. modificato dal R 16.4.2025; in vigore dal 18.4.2025 - BU 2025, 84.
-
-705.210
 i)
-j)
-k)
-
 i dispositivi di spegnimento fissi e mobili siano accessibili, pronti all'uso e funzionanti;
+j)
 carburanti o altre sostanze pericolose vengano conservati secondo le prescrizioni;
-veicoli, attrezzi o macchine con motori a combustione siano stazionati e installati in modo
+k) veicoli, attrezzi o macchine con motori a combustione siano stazionati e installati in modo
 conforme alle prescrizioni.
 4La documentazione antincendio (piani di intervento, schemi di principio, lista contatti) va tenuta
 aggiornata.
-5In caso di difetti dal profilo della sicurezza antincendio, il tecnico riconosciuto li segnala al
-proprietario, il quale è tenuto a porvi rimedio.
-6…3
+5Il tecnico riconosciuto notifica al municipio l’avvenuto controllo. In caso di difetti dal profilo della
+sicurezza antincendio, li segnala al proprietario, il quale è tenuto a porvi rimedio; in caso di difetti
+gravi che comportano un rischio d’incendio non accettabile li segnala anche al municipio, che
+verifica l’avvenuta eliminazione e ha facoltà di intervenire.5
+6Il municipio tiene un elenco degli edifici e impianti soggetti ai controlli periodici. L’elenco contiene
+le indicazioni sui controlli effettuati, in particolare la data dell’ultimo controllo e la periodicità.6
 7I controlli periodici degli impianti di rivelazione incendio o di spegnimento devono essere eseguiti
 da ditte abilitate secondo la norma ISO/IEC 17020 secondo scadenziari definiti dalle direttive
 specifiche.
@@ -183,13 +196,25 @@ Sezione protezione aria, acqua e suolo (SPAAS);
 d) richiedere alla SPAAS l’assegnazione di un numero di esercizio aziendale quale fornitore di
 rifiuti speciali (numero di esercizio VeVa) per lo smaltimento dei rifiuti speciali o altri rifiuti
 soggetti a controllo conformemente ai disposti dell’OTRif.
-7…4
+7…7
 8Per le prestazioni dello spazzacamino la tariffa massima applicabile è stabilita nell’allegato 2.
 Sistema informatico cantonale degli impianti fissi (art. 10 cpv. 2 LPA)
+Cpv. modificato dal R 25.3.2026; in vigore dal 27.3.2026 - BU 2026, 124.
+Cpv. reintrodotto dal R 25.3.2026; in vigore dal 27.3.2026 - BU 2026, 124; precedente modifica: BU
+2025, 84.
+7 Cpv. non ancora in vigore - BU 2023, 352.
+5
+6
+
+3
+
+705.210
 Art. 8
-…5
+
+…8
 Capitolo quarto
 Organizzazione della protezione antincendio
+
 Responsabile della garanzia della qualità (art. 12 cpv. 1 e 2 LPA)
 1Nell’ambito dei compiti stabiliti dalla legge il responsabile della garanzia della qualità
 Art. 9
@@ -197,15 +222,6 @@ assicura che tutte le misure di garanzia della qualità imposte dalle prescrizio
 attuate correttamente.
 2Per il ruolo di responsabile della garanzia della qualità fanno stato i requisiti professionali stabiliti
 dalle prescrizioni antincendio, ritenuto che al minimo è richiesto quello di specialista antincendio
-Cpv. abrogato dal R 16.4.2025; in vigore dal 18.4.2025 - BU 2025, 84.
-Cpv. non ancora in vigore - BU 2023, 352.
-5 Art. non ancora in vigore - BU 2023, 352.
-3
-4
-
-3
-
-705.210
 rilasciato da un ente accreditato secondo le norme SN EN ISO/IEC 17024 “Accreditamento di
 organismi di certificazione di persone”.
 3Per gli edifici alti complessivamente più di 30 m è richiesta la qualifica di esperto antincendio
@@ -254,7 +270,17 @@ Commissione cantonale per la protezione antincendio
 1La Commissione cantonale per la protezione antincendio (CCPA) è nominata dal
 Art. 11
 Consiglio di Stato per un periodo di quattro anni ed è composta da un presidente e almeno otto
-membri.6
+membri.9
+8
+9
+
+3.
+4
+
+Art. non ancora in vigore - BU 2023, 352.
+Cpv. modificato dal R 28.1.2026; in vigore dal 30.1.2026 - BU 2026, 27; precedente modifica: BU 2026,
+
+705.210
 1bisLa composizione della Commissione deve comprendere una maggioranza di membri esperti o
 specialisti in protezione antincendio, e inoltre rappresentare i seguenti enti o associazioni:
 - Associazione Svizzera d’Assicurazioni;
@@ -265,22 +291,10 @@ specialisti in protezione antincendio, e inoltre rappresentare i seguenti enti o
 - Conferenza delle Associazioni Tecniche del Cantone Ticino;
 - Comuni.
 Della stessa possono inoltre far parte rappresentanti del Dipartimento del territorio e del
-Dipartimento delle finanze e dell’economia.7
-6
-
-Cpv. modificato dal R 28.1.2026; in vigore dal 30.1.2026 - BU 2026, 27; precedente modifica: BU 2026,
-
-3.
-7
-
-4
-
-Cpv. introdotto dal R 28.1.2026; in vigore dal 30.1.2026 - BU 2026, 27.
-
-705.210
+Dipartimento delle finanze e dell’economia.10
 1terI membri esperti o specialisti in protezione antincendio non sono soggetti alla limitazione della
 durata del mandato ai sensi dell’articolo 1a del regolamento concernente le commissioni, i gruppi di
-lavoro e le rappresentanze presso gli enti di nomina del Consiglio di Stato del 6 maggio 2008.8
+lavoro e le rappresentanze presso gli enti di nomina del Consiglio di Stato del 6 maggio 2008.11
 2In particolare la CCPA:
 a) designa al suo interno i rappresentanti cantonali nei gremi specialistici federali e intercantonali;
 b) promuove e coordina la formazione nell’ambito della protezione antincendio;
@@ -289,7 +303,7 @@ d) verifica l’adempimento dei requisiti e decide l’iscrizione dei tecnici ri
 all’articolo 13 capoverso 3 della legge, cura la tenuta a giorno del medesimo e provvede alle
 necessarie pubblicazioni;
 e) coadiuva l’autorità cantonale nelle tematiche attinenti alla protezione antincendio e nei compiti
-di vigilanza di cui all’articolo 15 della legge per quanto attiene alla protezione antincendio.9
+di vigilanza di cui all’articolo 15 della legge per quanto attiene alla protezione antincendio.12
 
 Abrogazione
 Art. 12
@@ -308,13 +322,30 @@ e 8 di questo regolamento, al termine di ogni intervento e al più tardi entro 3
 trasmette al municipio l’attestazione dell’avvenuto controllo visivo e della pulizia dell’impianto ai
 sensi dell’articolo 9 della legge mediante l’apposito registro di controllo accessibile su internet e
 gestito dalla SCST oppure per scritto mediante invio postale.
-3I termini per i controlli obbligatori di cui all’articolo 6 capoverso 1 decorrono a far tempo dall’entrata
-in vigore del presente regolamento.
+3Per gli edifici e impianti soggetti ai controlli periodici che non dispongono di un certificato di collaudo
+antincendio, la perizia attestante il rischio residuo d’incendio accettabile deve essere elaborata entro
+il 31 dicembre 2027.13
+4Il primo controllo periodico obbligatorio di cui all’articolo 6 capoverso 2 deve essere fatto:
+per le costruzioni di cui alla lettera a) entro il 31 dicembre 2034
+per le costruzioni di cui alla lettera b) entro il 31 dicembre 2029
+per le costruzioni di cui alla lettera c) entro il 31 dicembre 2027.14
 Entrata in vigore
 1Il presente regolamento entra in vigore il 1° gennaio 2024.
 Art. 14
 2L’entrata in vigore degli articoli 7 capoverso 7 e 8 viene differita e sarà fissata successivamente.
 Pubblicato nel BU 2023, 352.
+
+Cpv. introdotto dal R 28.1.2026; in vigore dal 30.1.2026 - BU 2026, 27.
+Cpv. introdotto dal R 28.1.2026; in vigore dal 30.1.2026 - BU 2026, 27.
+12 Lett. modificata dal R 28.1.2026; in vigore dal 30.1.2026 - BU 2026, 27.
+13 Cpv. modificato dal R 25.3.2026; in vigore dal 27.3.2026 - BU 2026, 124.
+14 Cpv. introdotto dal R 25.3.2026; in vigore dal 27.3.2026 - BU 2026, 124.
+10
+11
+
+5
+
+705.210
 Allegato 1
 Numero minimo di controlli o pulizie
 I Impianti a combustione destinati al riscaldamento di locali o di acqua sanitaria oppure alla
@@ -330,9 +361,7 @@ cottura di cibi (esclusi i fornelli a gas)
 3.1
 3.2
 3.3
-
-8
-9
+4
 
 Impianti alimentati con combustibili solidi
 Installazioni di riscaldamento primario
@@ -345,6 +374,7 @@ Impianti alimentati con combustibili gassosi
 Impianti ad aria soffiata con potenza termica nominale ≤ 70 kW
 Impianti ad aria soffiata con potenza termica nominale > 70 kW
 Impianti con bruciatore atmosferico
+Impianti funzionanti con due combustibili
 
 due volte all’anno
 una volta all’anno*
@@ -354,16 +384,6 @@ due volte all’anno
 una volta ogni due anni
 una volta all’anno
 una volta ogni due anni
-
-Cpv. introdotto dal R 28.1.2026; in vigore dal 30.1.2026 - BU 2026, 27.
-Lett. modificata dal R 28.1.2026; in vigore dal 30.1.2026 - BU 2026, 27.
-5
-
-705.210
-4
-
-Impianti funzionanti con due combustibili
-
 i termini d’intervento indicati alle
 cifre I.1, I.2 e I.3 sono applicabili
 per analogia, in funzione della
@@ -406,25 +426,6 @@ Riscaldamenti
 4.1 Tariffa di base
 4.2 Fino a 150 kW, ogni kW
 4.3 Da 151 kW fino a 250 kW, ogni kW
-4.4 Oltre 250 kW, ogni kW
-4.5 Trattamento chimico
-4.6 Lavaggio chimico
-4.7 Supplemento per smontaggio, pulizia e rimontaggio elementi;
-pulizia parti meccaniche; prova di funzionamento
-5
-Impianti artigianali
-6
-Lavori
-6.1 Maestro spazzacamino
-6.2 Capo squadra
-6.3 Spazzacamino AFC
-6.4 Aiuto spazzacamino
-6.5 Apprendista
-
-7
-Lavori festivi e fuori orario
-7.1 Sabato secondo contratto lavorativo
-7.2 Giorni festivi
 
 6
 
@@ -447,6 +448,54 @@ fr.
 fr. 75.00
 fr. 1.00
 fr. 0.80
+
+705.210
+4.4
+4.5
+4.6
+4.7
+5
+6
+6.1
+6.2
+6.3
+6.4
+6.5
+
+Oltre 250 kW, ogni kW
+Trattamento chimico
+Lavaggio chimico
+Supplemento per smontaggio, pulizia e rimontaggio elementi;
+pulizia parti meccaniche; prova di funzionamento
+Impianti artigianali
+Lavori
+Maestro spazzacamino
+Capo squadra
+Spazzacamino AFC
+Aiuto spazzacamino
+Apprendista
+
+7
+7.1
+7.2
+7.3
+8
+
+Lavori festivi e fuori orario
+Sabato secondo contratto lavorativo
+Giorni festivi
+Lavori notturni (dalle ore 18.00 alle ore 06.00)
+Fatturazione minima
+
+9
+
+Spostamento
+
+10
+
+Notifica dell’avvenuto controllo e pulizia impianto tramite il
+sistema informatico cantonale (SICIF)
+
 fr. 0.45
 a regia oraria
 a regia oraria
@@ -462,21 +511,6 @@ fr. 60.00
 3° anno fr. 45.00
 aumento del 50%
 aumento del 100%
-
-705.210
-7.3 Lavori notturni (dalle ore 18.00 alle ore 06.00)
-8
-Fatturazione minima
-
-9
-
-Spostamento
-
-10
-
-Notifica dell’avvenuto controllo e pulizia impianto tramite il
-sistema informatico cantonale (SICIF)
-
 aumento del 50%
 il totale della fattura per un
 intervento è al minimo di fr.
