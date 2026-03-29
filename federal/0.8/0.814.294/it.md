@@ -4,8 +4,8 @@ sr: "0.814.294"
 eli: "https://fedlex.data.admin.ch/eli/cc/2013/888"
 title: "Convenzione internazionale del 2001 del 23 marzo 2001 sulla responsabilità civile per i danni derivanti dall'inquinamento determinato dal carburante delle navi (con all.)"
 lang: "it"
-version: "2024-01-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/888/20240123/it/xml/fedlex-data-admin-ch-eli-cc-2013-888-20240123-it-xml-2.xml"
+version: "2026-03-30"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/888/20260330/it/xml/fedlex-data-admin-ch-eli-cc-2013-888-20260330-it-xml.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Convenzione internazionale del 2001 <br>sulla responsabilità civile per i danni
 
 Conclusa a Londra il 23 marzo 2001<br>Approvata dall’Assemblea federale il 22 marzo 2013[^1]<br>Strumento di adesione depositato dalla Svizzera il 24 settembre 2013<br>Entrata in vigore per la Svizzera il 24 dicembre 2013
 
-(Stato 23 gennaio 2024)
+(Stato 30 marzo 2026)
 
 Gli Stati contraenti della presente Convenzione,
 
@@ -334,9 +334,9 @@ Note esplicative
 
 5. La voce «nome e indirizzo dell’assicuratore (o degli assicuratori) e/o del garante (o dei garanti)» deve contenere l’indirizzo della sede principale dell’assicuratore (o degli assicuratori) e/o del garante (o dei garanti). Se necessario, andrà indicato il luogo della sede presso cui l’assicurazione o la garanzia sono state sottoscritte.
 
-Campo d’applicazione il 23 gennaio 2024
+Campo d’applicazione il 30 marzo 2026
 
-| Stati partecipanti | Ratifica Adesione (A) |  | Entrata in vigore |  |
+| Stati partecipanti | Ratifica<br>Adesione (A) |  | Entrata in vigore |  |
 |---|---|---|---|---|
 | Albania | 30 aprile | 2010 A | 30 luglio | 2010 |
 | Antigua e Barbuda | 19 dicembre | 2008 A | 19 marzo | 2010 |
@@ -381,6 +381,7 @@ Campo d’applicazione il 23 gennaio 2024
 | Grecia | 22 dicembre | 2005 A | 21 novembre | 2008 |
 | Grenada | 26 luglio | 2018 A | 26 ottobre | 2018 |
 | Guinea-Bissau | 12 maggio | 2022 A | 12 agosto | 2022 |
+| Guinea Equatoriale | 3 dicembre | 2025 A | 3 marzo | 2026 |
 | Guyana | 20 febbraio | 2019 A | 20 maggio | 2019 |
 | Honduras | 15 febbraio | 2022 A | 15 maggio | 2022 |
 | Indonesia | 11 settembre | 2014 A | 11 dicembre | 2014 |
@@ -424,6 +425,8 @@ Campo d’applicazione il 23 gennaio 2024
 | Bermuda | 16 gennaio | 2009 | 16 gennaio | 2009 |
 | Cayman, Isole | 12 gennaio | 2011 | 12 gennaio | 2011 |
 | Gibilterra | 28 novembre | 2009 | 28 novembre | 2009 |
+| Guernsey | 12 gennaio | 2023 | 12 gennaio | 2023 |
+| Isole Falkland | 2 agosto | 2023 | 2 agosto | 2023 |
 | Man, Isola di | 21 novembre | 2008 | 21 novembre | 2008 |
 | Vergini Britanniche, Isole | 9 settembre | 2013 | 9 settembre | 2013 |
 | Romania<sup>*</sup> | 15 giugno | 2009 A | 15 settembre | 2009 |
@@ -442,17 +445,19 @@ Campo d’applicazione il 23 gennaio 2024
 | Slovacchia | 1° maggio | 2013 A | 1° agosto | 2013 |
 | Slovenia | 20 maggio | 2004 A | 21 novembre | 2008 |
 | Spagna<sup>*</sup> | 10 dicembre | 2003 | 21 novembre | 2008 |
+| Sudafrica | 11 marzo | 2026 A | 11 giugno | 2026 |
 | Svezia<sup>*</sup> | 3 giugno | 2013 | 3 settembre | 2013 |
 | Svizzera | 24 settembre | 2013 A | 24 dicembre | 2013 |
 | Togo | 23 aprile | 2012 A | 23 luglio | 2012 |
 | Tonga | 18 settembre | 2003 A | 21 novembre | 2008 |
 | Tunisia<sup>*</sup> | 5 settembre | 2011 A | 5 dicembre | 2011 |
 | Turchia | 12 settembre | 2013 A | 12 dicembre | 2013 |
+| Turkmenistan | 23 gennaio | 2024 A | 23 aprile | 2024 |
 | Tuvalu | 12 gennaio | 2009 A | 12 aprile | 2009 |
 | Ungheria | 30 gennaio | 2008 A | 21 novembre | 2008 |
 | Vanuatu | 20 agosto | 2008 A | 21 novembre | 2008 |
 | Vietnam | 18 giugno | 2010 A | 18 settembre | 2010 |
-| * Riserve e dichiarazioni.Le riserve e le dichiarazioni non sono pubblicate nella RU, eccetto quelle della Svizzera. I testi in inglese possono essere ottenuti sul sito Internet dell’Organizzazione internazionale marittima (IMO): www.imo.org > Publications > Catalogue et listes de code, oppure presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna |  |  |  |  |
+| * Riserve e dichiarazioni.Le riserve e le dichiarazioni non sono pubblicate nella RU, eccetto quelle della Svizzera. I testi in inglese possono essere ottenuti sul sito Internet dell’Organizzazione internazionale marittima (IMO): www.imo.org > Publications > Catalogue et listes de code , oppure presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna |  |  |  |  |
 | <sup>a</sup> La Conv. non si applica a Tokelau. |  |  |  |  |
 
 [^1]: Art. 1 cpv. 1 lett. b del DF del 22 mar. 2013 (RU 2013 5523).
