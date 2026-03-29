@@ -4,8 +4,8 @@ sr: "0.814.294"
 eli: "https://fedlex.data.admin.ch/eli/cc/2013/888"
 title: "Internationales Übereinkommen von 2001 vom 23. März 2001 über die zivilrechtliche Haftung für Bunkerölverschmutzungsschäden (mit Anhang)"
 lang: "de"
-version: "2024-01-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/888/20240123/de/xml/fedlex-data-admin-ch-eli-cc-2013-888-20240123-de-xml-2.xml"
+version: "2026-03-30"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/888/20260330/de/xml/fedlex-data-admin-ch-eli-cc-2013-888-20260330-de-xml.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Internationales Übereinkommen von 2001 <br>über die zivilrechtliche Haftung <b
 
 Abgeschlossen in London am 23. März 2001 <br>Von der Bundesversammlung genehmigt am 22. März 2013[^1] <br>Schweizerische Beitrittsurkunde hinterlegt am 24. September 2013 <br>Für die Schweiz in Kraft getreten am 24. Dezember 2013
 
-(Stand am 23. Januar 2024)
+(Stand am 30. März 2026)
 
 Die Vertragsstaaten dieses Übereinkommens,
 
@@ -334,13 +334,14 @@ Erläuterungen
 
 5. Die Eintragung «Anschrift» des (der) Versicherers (Versicherer) und/oder Sicherheitsgebers (Sicherheitsgeber) hat die Anschrift des Hauptgeschäftssitzes des (der) Versicherers (Versicherer) und/oder Sicherheitsgebers (Sicherheitsgeber) zu enthalten. Gegebenenfalls ist der Geschäftssitz anzugeben, an dem die Versicherung oder sonstige Sicherheit abgeschlossen wurde.
 
-Geltungsbereich am 23. Januar 2024
+Geltungsbereich am 30. März 2026
 
 | Vertragsstaaten | Ratifikation Beitritt (B) |  | Inkrafttreten |  |
 |---|---|---|---|---|
 | Ägypten<sup>*</sup> | 15. Februar | 2010 B | 15. Mai | 2010 |
 | Albanien | 30. April | 2010 B | 30. Juli | 2010 |
 | Antigua und Barbuda | 19. Dezember | 2008 B | 19. März | 2010 |
+| Äquatorialguinea | 3. Dezember | 2025 B | 3. März | 2026 |
 | Aserbaidschan | 22. Juni | 2010 B | 22. September | 2010 |
 | Äthiopien | 17. Februar | 2009 B | 17. Mai | 2009 |
 | Australien | 16. März | 2009 | 16. Juni | 2009 |
@@ -431,9 +432,10 @@ Geltungsbereich am 23. Januar 2024
 | Slowakei | 1. Mai | 2013 B | 1. August | 2013 |
 | Slowenien | 20. Mai | 2004 B | 21. November | 2008 |
 | Spanien<sup>*</sup> | 10. Dezember | 2003 | 21. November | 2008 |
-| St. Lucia | 26. Mai | 2016 B | 26. August | 2016 |
 | St. Kitts und Nevis | 21. Oktober | 2009 B | 21. Januar | 2010 |
+| St. Lucia | 26. Mai | 2016 B | 26. August | 2016 |
 | St. Vincent und die Grenadinen | 26. November | 2008 B | 26. Februar | 2009 |
+| Südafrika | 11. März | 2026 B | 11. Juni | 2026 |
 | Syrien<sup>*</sup> | 24. April | 2009 B | 24. Juli | 2009 |
 | Togo | 23. April | 2012 B | 23. Juli | 2012 |
 | Tonga | 18. September | 2003 B | 21. November | 2008 |
@@ -441,13 +443,16 @@ Geltungsbereich am 23. Januar 2024
 | Tunesien<sup>*</sup> | 5. September | 2011 B | 5. Dezember | 2011 |
 | Tuvalu | 12. Januar | 2009 B | 12. April | 2009 |
 | Türkei | 12. September | 2013 B | 12. Dezember | 2013 |
+| Turkmenistan | 23. Januar | 2024 B | 23. April | 2024 |
 | Ungarn | 30. Januar | 2008 B | 21. November | 2008 |
 | Vanuatu | 20. August | 2008 B | 21. November | 2008 |
 | Vereinigte Arabische Emirate | 23. März | 2021 | 23. Juni | 2021 |
 | Vereinigtes Königreich<sup>*</sup> | 29. Juni | 2006 | 21. November | 2008 |
 | Bermudas | 16. Januar | 2009 | 16. Januar | 2009 |
 | Britische Jungferninseln | 9. September | 2013 | 9. September | 2013 |
+| Falklandinseln | 2. August | 2023 | 2. August | 2023 |
 | Gibraltar | 28. November | 2009 | 28. November | 2009 |
+| Guernsey | 12. Januar | 2023 | 12. Januar | 2023 |
 | Insel Man | 21. November | 2008 | 21. November | 2008 |
 | Kaimaninseln | 12. Januar | 2011 | 12. Januar | 2011 |
 | Vietnam | 18. Juni | 2010 B | 18. September | 2010 |
