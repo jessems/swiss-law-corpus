@@ -4,8 +4,8 @@ sr: "0.814.294"
 eli: "https://fedlex.data.admin.ch/eli/cc/2013/888"
 title: "Convention internationale de 2001 du 23 mars 2001 sur la responsabilité civile pour les dommages dus à la pollution par les hydrocarbures de soute (avec annexe)"
 lang: "fr"
-version: "2024-01-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/888/20240123/fr/xml/fedlex-data-admin-ch-eli-cc-2013-888-20240123-fr-xml-2.xml"
+version: "2026-03-30"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/888/20260330/fr/xml/fedlex-data-admin-ch-eli-cc-2013-888-20260330-fr-xml.xml"
 format: "akn"
 ---
 
@@ -25,7 +25,7 @@ Instrument d’adhésion déposé par la Suisse le 24 septembre 2013
 
 Entrée en vigueur pour la Suisse le 24 décembre 2013
 
-(État le 23 janvier 2024)
+(État le 30 mars 2026)
 
 Les États parties à la présente Convention,
 
@@ -340,10 +340,11 @@ Notes explicatives:
 
 5. Dans la rubrique «Adresse de l’assureur (ou des assureurs) et/ou du garant (ou des garants)», il convient d’indiquer l’adresse de l’établissement principal de l’assureur (ou des assureurs) et/ou du garant (ou des garants). Si nécessaire, il convient d’indiquer le lieu de l’établissement auprès duquel l’assurance ou la garantie a été souscrite.
 
-Champ d’application le 23 janvier 2024
+Champ d’application le 30 mars 2026
 
 | États parties | Ratification<br>Adhésion (A) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
+| Afrique du Sud | 11 mars | 2026 A | 11 juin | 2026 |
 | Albanie | 30 avril | 2010 A | 30 juillet | 2010 |
 | Allemagne | 24 avril | 2007 | 21 novembre | 2008 |
 | Antigua-et-Barbuda | 19 décembre | 2008 A | 19 mars | 2010 |
@@ -384,6 +385,7 @@ Champ d’application le 23 janvier 2024
 | Grèce | 22 décembre | 2005 A | 21 novembre | 2008 |
 | Grenade | 26 juillet | 2018 A | 26 octobre | 2018 |
 | Guinée-Bissau | 12 mai | 2022 A | 12 août | 2022 |
+| Guinée équatoriale | 3 décembre | 2025 A | 3 mars | 2026 |
 | Guyana | 20 février | 2019 A | 20 mai | 2019 |
 | Honduras | 15 février | 2022 A | 15 mai | 2022 |
 | Hongrie | 30 janvier | 2008 A | 21 novembre | 2008 |
@@ -432,8 +434,10 @@ Champ d’application le 23 janvier 2024
 | Royaume-Uni* | 29 juin | 2006 | 21 novembre | 2008 |
 | Bermudes | 16 janvier | 2009 | 16 janvier | 2009 |
 | Gibraltar | 28 novembre | 2009 | 28 novembre | 2009 |
+| Guernesey | 12 janvier | 2023 | 12 janvier | 2023 |
 | Île de Man | 21 novembre | 2008 | 21 novembre | 2008 |
 | Îles Cayman | 12 janvier | 2011 | 12 janvier | 2011 |
+| Îles Falkland | 2 août | 2023 | 2 août | 2023 |
 | Îles Vierges britanniques | 9 septembre | 2013 | 9 septembre | 2013 |
 | Russie | 24 février | 2009 A | 24 mai | 2009 |
 | Saint-Kitts-et-Nevis | 21 octobre | 2009 A | 21 janvier | 2010 |
@@ -454,6 +458,7 @@ Champ d’application le 23 janvier 2024
 | Togo | 23 avril | 2012 A | 23 juillet | 2012 |
 | Tonga | 18 septembre | 2003 A | 21 novembre | 2008 |
 | Tunisie* | 5 septembre | 2011 A | 5 décembre | 2011 |
+| Turkménistan | 23 janvier | 2024 A | 23 avril | 2024 |
 | Turquie | 12 septembre | 2013 A | 12 décembre | 2013 |
 | Tuvalu | 12 janvier | 2009 A | 12 avril | 2009 |
 | Vanuatu | 20 août | 2008 A | 21 novembre | 2008 |
