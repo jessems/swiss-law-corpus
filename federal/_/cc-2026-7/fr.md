@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2026/7"
 title: "Accord-cadre du 28 octobre 2025 entre le Conseil fédéral suisse et le Gouvernement de la République de Bulgarie sur la mise en œuvre de la deuxième contribution de la Suisse en faveur de certains États membres de l’Union européenne visant à soutenir des mesures dans le domaine de la migration"
 lang: "fr"
-version: "2025-10-28"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2026/7/20251028/fr/xml/fedlex-data-admin-ch-eli-cc-2026-7-20251028-fr-xml.xml"
+version: "2026-03-31"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2026/7/20260331/fr/xml/fedlex-data-admin-ch-eli-cc-2026-7-20260331-fr-xml.xml"
 format: "akn"
 ---
 
@@ -16,9 +16,9 @@ Traduction
 
 Accord-cadre<br>entre le Conseil fédéral suisse et le Gouvernement de <br>la République de Bulgarie sur la mise en œuvre de la deuxième contribution de la Suisse en faveur de certains États membres de l’Union européenne visant à soutenir des mesures dans le domaine de la migration
 
-Conclu le 28 octobre 2025<br>Appliqué provisoirement dès le 28 octobre 2025
+Conclu le 28 octobre 2025<br>Appliqué provisoirement dès le 28 octobre 2025<br>Entré en vigueur par échange de notes le 31 mars 2026[^1]
 
-(État le 28 octobre 2025)
+(État le 31 mars 2026)
 
 Le Conseil fédéral suisse
 
@@ -58,7 +58,7 @@ Aux fins du présent Accord-cadre, on entend par:
 
 «contribution»: le montant maximum de la contribution financière non remboursable accordée à la Bulgarie par la Suisse dans le cadre du présent Accord-cadre;
 
-«convention spécifique au pays» (annexe 1[^1]): la répartition thématique de la contribution et les règles spécifiques convenues entre la Suisse et la Bulgarie ainsi que l’attribution des responsabilités et des tâches aux entités participant à la mise en œuvre du programme de coopération Suisse– Bulgarie ou aux mesures de soutien;
+«convention spécifique au pays» (annexe 1[^2]): la répartition thématique de la contribution et les règles spécifiques convenues entre la Suisse et la Bulgarie ainsi que l’attribution des responsabilités et des tâches aux entités participant à la mise en œuvre du programme de coopération Suisse– Bulgarie ou aux mesures de soutien;
 
 «Mémorandum d’entente»: le «Mémorandum d’entente entre l’Union européenne et la Suisse relatif à une contribution de la Suisse destinée à réduire les disparités économiques et sociales et à favoriser la coopération dans le domaine de la migration au sein de l’Union européenne» signé le 30 juin 2022 pour un montant total de 1 302 000 000 CHF (un milliard trois cent deux millions de francs suisses) en faveur de certains États membres de l’UE pour la coopération dans les domaines de la cohésion et de la migration;
 
@@ -194,4 +194,5 @@ Signé à Sofia le 28 octobre 2025 en deux exemplaires originaux, rédigés en a
 | Pour le <br>Conseil fédéral suisse: Hendrick Krauskopf | Pour le <br>Gouvernement de la République de Bulgarie: Tomislav Donchev |
 |---|---|
 
-[^1]: Le contenu de la présente annexe est publié dans le RO et le RS uniquement sous forme de renvoi. Il peut être consulté à l’adresse suivante: https://fedlex.data.admin.ch/eli/oc/2026/7 > Informations générales > Étendue de la publication > Publication d’une partie d’un texte sous la forme d’un renvoi.
+[^1]: RO 2026 151
+[^2]: Le contenu de la présente annexe est publié dans le RO et le RS uniquement sous forme de renvoi. Il peut être consulté à l’adresse suivante: https://fedlex.data.admin.ch/eli/oc/2026/7 > Informations générales > Étendue de la publication > Publication d’une partie d’un texte sous la forme d’un renvoi.

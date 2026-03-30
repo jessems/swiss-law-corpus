@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2026/7"
 title: "Rahmenabkommen vom 28. Oktober 2025 zwischen dem Schweizerischen Bundesrat und der Regierung der Republik Bulgarien über die Umsetzung des zweiten Schweizer Beitrags an ausgewählte Mitgliedstaaten der Europäischen Union zur Unterstützung von Massnahmen im Bereich der Migration"
 lang: "de"
-version: "2025-10-28"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2026/7/20251028/de/xml/fedlex-data-admin-ch-eli-cc-2026-7-20251028-de-xml.xml"
+version: "2026-03-31"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2026/7/20260331/de/xml/fedlex-data-admin-ch-eli-cc-2026-7-20260331-de-xml.xml"
 format: "akn"
 ---
 
@@ -16,9 +16,9 @@ AS **2026** 7
 
 Rahmenabkommen<br>zwischen dem Schweizerischen Bundesrat und der Regierung der Republik Bulgarien über die Umsetzung des zweiten Schweizer Beitrags an ausgewählte Mitgliedstaaten der Europäischen Union zur Unterstützung von Massnahmen im Bereich der Migration
 
-Abgeschlossen am 28. Oktober 2025 <br>Vorläufig angewendet ab dem 28. Oktober 2025
+Abgeschlossen am 28. Oktober 2025 <br>Vorläufig angewendet ab dem 28. Oktober 2025 <br>In Kraft getreten durch Notenaustausch am 31. März 2026[^1]
 
-(Stand am 28. Oktober 2025)
+(Stand am 31. März 2026)
 
 Der Schweizerische Bundesrat
 
@@ -58,7 +58,7 @@ Für die Zwecke dieses Rahmenabkommens bezeichnet der Ausdruck:
 
 «Beitrag» den von der Schweiz im Rahmen dieses Rahmenabkommens gewährten, nicht rückzahlbaren finanziellen Beitrag an Bulgarien;
 
-«länderspezifische Vereinbarung» (Anhang 1[^1]) die vereinbarte thematische Aufteilung des Beitrags und die spezifischen Regeln zwischen der Schweiz und Bulgarien sowie die Zuweisung von Zuständigkeiten und Aufgaben an Einrichtungen, die an der Umsetzung des schweizerisch-bulgarischen Zusammenarbeitsprogramms bzw. an Unterstützungsmassnahmen beteiligt sind;
+«länderspezifische Vereinbarung» (Anhang 1[^2]) die vereinbarte thematische Aufteilung des Beitrags und die spezifischen Regeln zwischen der Schweiz und Bulgarien sowie die Zuweisung von Zuständigkeiten und Aufgaben an Einrichtungen, die an der Umsetzung des schweizerisch-bulgarischen Zusammenarbeitsprogramms bzw. an Unterstützungsmassnahmen beteiligt sind;
 
 «Vereinbarung» die am 30. Juni 2022 unterzeichnete Vereinbarung zwischen der Europäischen Union und der Schweiz über einen Beitrag der Schweiz zur Verringerung der wirtschaftlichen und sozialen Ungleichheiten und zur Zusammenarbeit im Bereich Migration in der Europäischen Union über einen Gesamtbetrag von 1 302 000 000 Schweizer Franken (eine Milliarde dreihundertzwei Millionen Schweizer Franken) an ausgewählte EU-Mitgliedstaaten für die Zusammenarbeit in den Bereichen Kohäsion und Migration;
 
@@ -194,4 +194,5 @@ Unterzeichnet in Sofia am 28. Oktober 2025 in zwei Ausfertigungen in englischer 
 | Für den <br>Schweizerischen Bundesrat: Hendrick Krauskopf | Für die <br>Regierung der Republik Bulgarien: Tomislav Donchev |
 |---|---|
 
-[^1]: Der Inhalt dieses Anhangs wird in der AS und in der SR nur durch Verweis veröffentlicht. Er kann abgerufen werden unter: https://fedlex.data.admin.ch/eli/oc/2026/7 > Allgemeine Informationen > Umfang der Veröffentlichung > Veröffentlichung eines Textteils durch Verweis.
+[^1]: AS 2026 151
+[^2]: Der Inhalt dieses Anhangs wird in der AS und in der SR nur durch Verweis veröffentlicht. Er kann abgerufen werden unter: https://fedlex.data.admin.ch/eli/oc/2026/7 > Allgemeine Informationen > Umfang der Veröffentlichung > Veröffentlichung eines Textteils durch Verweis.
