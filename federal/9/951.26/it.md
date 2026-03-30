@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2020/982"
 title: "Legge federale del 18 dicembre 2020 concernente i crediti garantiti da una fideiussione solidale in seguito al coronavirus (Legge sulle fideiussioni solidali COVID-19, LFiS-COVID-19)"
 short: "LFiS-COVID-19"
 lang: "it"
-version: "2025-03-31"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/982/20250331/it/xml/fedlex-data-admin-ch-eli-cc-2020-982-20250331-it-xml.xml"
+version: "2026-03-31"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/982/20260331/it/xml/fedlex-data-admin-ch-eli-cc-2020-982-20260331-it-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Legge federale<br>concernente i crediti garantiti da una fideiussione <br>solida
 
 (Legge sulle fideiussioni solidali COVID-19, LFiS-COVID-19)
 
-del 18 dicembre 2020 (Stato 31 marzo 2025)
+del 18 dicembre 2020 (Stato 31 marzo 2026)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -84,8 +84,8 @@ La fideiussione solidale dura al massimo otto anni:
 
 Il tasso d’interesse ammonta:
 
-- a.[^10] allo 0,25 per cento annuo, per l’importo di credito garantito da una fideiussione solidale di cui all’articolo 3 OFis-COVID-19[^11];
-- b.[^12] allo 0,75 per cento annuo in caso di limite sul conto corrente e allo 0,75 per cento annuo in caso di anticipi con scadenza fissa, per l’importo di credito garantito da una fideiussione solidale di cui all’articolo 4 OFis-COVID-19;
+- a.[^10] allo 0,0 per cento annuo, per l’importo di credito garantito da una fideiussione solidale di cui all’articolo 3 OFis-COVID-19[^11];
+- b.[^12] allo 0,5 per cento annuo in caso di limite sul conto corrente e allo 0,5 per cento annuo in caso di anticipi con scadenza fissa, per l’importo di credito garantito da una fideiussione solidale di cui all’articolo 4 OFis-COVID-19;
 - c. al tasso fissato nel contratto di credito, per l’importo di credito non garantito da una fideiussione solidale secondo l’OFis-COVID-19.
 
 <sup>2</sup> Su proposta del Dipartimento federale delle finanze (DFF), a partire dal 2021 il Consiglio federale adegua ogni anno agli sviluppi del mercato, con effetto a decorrere dal 31 marzo, i tassi d’interesse di cui al capoverso 1 lettere a e b. Il tasso d’interesse secondo il capoverso 1 lettera a ammonta ad almeno lo 0,0 per cento e il tasso d’interesse secondo il capoverso 1 lettera b ad almeno lo 0,5 per cento. Il DFF consulta previamente le banche mutuanti.
@@ -393,9 +393,9 @@ All’entrata in vigore della modifica del 19 giugno 2020<sup>[^36]</sup> del Co
 [^7]: RS 221.301
 [^8]: RS 220
 [^9]: RU 2020 1077
-[^10]: Nuovo testo giusta la cifra I dell’O del 21 mar. 2025 sull’adeguamento dei tassi d’interesse secondo la legge sulle fideiussioni solidali COVID-19, in vigore dal 31 mar. 2025 (RU 2025 202).
+[^10]: Nuovo testo giusta la cifra I dell’O del 20 mar. 2026 sull’adeguamento dei tassi d’interesse secondo la legge sulle fideiussioni solidali COVID-19, in vigore dal 31 mar. 2026 (RU 2026 131).
 [^11]: RU 2020 1077
-[^12]: Nuovo testo giusta la cifra I dell’O del 21 mar. 2025 sull’adeguamento dei tassi d’interesse secondo la legge sulle fideiussioni solidali COVID-19, in vigore dal 31 mar. 2025 (RU 2025 202).
+[^12]: Nuovo testo giusta la cifra I dell’O del 20 mar. 2026 sull’adeguamento dei tassi d’interesse secondo la legge sulle fideiussioni solidali COVID-19, in vigore dal 31 mar. 2026 (RU 2026 131).
 [^13]: [RU 2020 1077, 1207, 1233 art. 21, 3799]
 [^14]: [RU 2020 1077, 1207, 1233 art. 21, 3799]
 [^15]: RS 281.1

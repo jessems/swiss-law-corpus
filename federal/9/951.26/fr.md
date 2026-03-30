@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2020/982"
 title: "Loi fédérale du 18 décembre 2020 sur les crédits garantis par un cautionnement solidaire à la suite du coronavirus (Loi sur les cautionnements solidaires liés au COVID-19, LCaS-COVID-19)"
 short: "LCaS-COVID-19"
 lang: "fr"
-version: "2025-03-31"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/982/20250331/fr/xml/fedlex-data-admin-ch-eli-cc-2020-982-20250331-fr-xml.xml"
+version: "2026-03-31"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/982/20260331/fr/xml/fedlex-data-admin-ch-eli-cc-2020-982-20260331-fr-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Loi fédérale<br>sur les crédits garantis par un cautionnement<br>solidaire à
 
 (Loi sur les cautionnements solidaires liés au COVID-19, <br>LCaS-COVID-19)
 
-du 18 décembre 2020 (État le 31 mars 2025)
+du 18 décembre 2020 (État le 31 mars 2026)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -84,8 +84,8 @@ Un cautionnement solidaire dure au maximum huit ans:
 
 Le taux d’intérêt s’élève à:
 
-- a.[^10] pour les crédits garantis par un cautionnement solidaire au sens de l’art. 3 OCaS-COVID-19[^11]: 0,25 % par an;
-- b.[^12] pour les crédits garantis par un cautionnement solidaire au sens de l’art. 4 OCaS-COVID-19: en cas de limite en compte courant, 0,75 % par an et, en cas d’avance à échéance fixe, 0,75 % par an;
+- a.[^10] pour les crédits garantis par un cautionnement solidaire au sens de l’art. 3 OCaS-COVID-19[^11]: 0,0 % par an;
+- b.[^12] pour les crédits garantis par un cautionnement solidaire au sens de l’art. 4 OCaS-COVID-19: en cas de limite en compte courant, 0,5 % par an et, en cas d’avance à échéance fixe, 0,5 % par an;
 - c. pour les parts de crédits qui ne sont pas garanties par un cautionnement solidaire au sens de l’OCaS-COVID-19: selon le contrat de crédit.
 
 <sup>2</sup> Sur proposition du Département fédéral des finances (DFF), le Conseil fédéral adapte chaque année au 31 mars les taux d’intérêt définis à l’al. 1, let. a et b, à l’évolution du marché, la première fois le 31 mars 2021. Le taux d’intérêt défini à l’al. 1, let. a, s’élève au moins à 0,0 % et celui défini à l’al. 1, let. b, au moins à 0,5 %. Le DFF entend au préalable les banques créancières.
@@ -393,9 +393,9 @@ Les actes mentionnés ci-après sont modifiés comme suit:
 [^7]: RS 221.301
 [^8]: RS 220
 [^9]: RO 2020 1077
-[^10]: Nouvelle teneur selon le ch. I de l’O du 21 mars 2025 concernant l’adaptation des taux d’intérêt visés par la loi sur les cautionnements solidaires liés au COVID-19, en vigueur depuis le 31 mars 2025 (RO 2025 202).
+[^10]: Nouvelle teneur selon le ch. I de l’O du 20 mars 2026 concernant l’adaptation des taux d’intérêt visés par la loi sur les cautionnements solidaires liés au COVID-19, en vigueur depuis le 31 mars 2026 (RO 2026 131).
 [^11]: RO 2020 1077
-[^12]: Nouvelle teneur selon le ch. I de l’O du 21 mars 2025 concernant l’adaptation des taux d’intérêt visés par la loi sur les cautionnements solidaires liés au COVID-19, en vigueur depuis le 31 mars 2025 (RO 2025 202).
+[^12]: Nouvelle teneur selon le ch. I de l’O du 20 mars 2026 concernant l’adaptation des taux d’intérêt visés par la loi sur les cautionnements solidaires liés au COVID-19, en vigueur depuis le 31 mars 2026 (RO 2026 131).
 [^13]: [RO 2020 1077 1207 1233 art. 21 3799]
 [^14]: [RO 2020 1077 1207 1233 art. 21 3799]
 [^15]: RS 281.1
