@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2026/7"
 title: "Accordo quadro del 28 ottobre 2025 tra il Consiglio federale svizzero e il Governo della Repubblica di Bulgaria concernente l’attuazione del secondo contributo svizzero ad alcuni Stati membri dell’Unione europea per il sostegno di misure nel settore della migrazione"
 lang: "it"
-version: "2025-10-28"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2026/7/20251028/it/xml/fedlex-data-admin-ch-eli-cc-2026-7-20251028-it-xml.xml"
+version: "2026-03-31"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2026/7/20260331/it/xml/fedlex-data-admin-ch-eli-cc-2026-7-20260331-it-xml.xml"
 format: "akn"
 ---
 
@@ -16,9 +16,9 @@ Traduzione
 
 Accordo quadro<br>tra il Consiglio federale svizzero e <br>il Governo della Repubblica di Bulgaria concernente <br>l’attuazione del secondo contributo svizzero <br>ad alcuni Stati membri dell’Unione europea per <br>il sostegno di misure nel settore della migrazione
 
-Concluso il 28 ottobre 2025<br>Applicato provvisoriamente dal 28 ottobre 2025
+Concluso il 28 ottobre 2025<br>Applicato provvisoriamente dal 28 ottobre 2025<br>Entrato in vigore mediante scambio di note il 31 marzo 2026[^1]
 
-(Stato 28 ottobre 2025)
+(Stato 31 marzo 2026)
 
 Il Consiglio federale svizzero
 
@@ -58,7 +58,7 @@ Ai fini del presente Accordo valgono le seguenti definizioni:
 
 «contributo»: contributo finanziario massimo non rimborsabile concesso dalla Svizzera alla Bulgaria in virtù del presente Accordo quadro;
 
-«accordo specifico per il Paese» (allegato 1[^1]): assegnazione tematica del contributo e regole specifiche concordate tra la Svizzera e la Bulgaria nonché attribuzione delle responsabilità e dei compiti agli organismi coinvolti nell’attuazione del programma di cooperazione tra la Svizzera e la Bulgaria e nelle misure di sostegno;
+«accordo specifico per il Paese» (allegato 1[^2]): assegnazione tematica del contributo e regole specifiche concordate tra la Svizzera e la Bulgaria nonché attribuzione delle responsabilità e dei compiti agli organismi coinvolti nell’attuazione del programma di cooperazione tra la Svizzera e la Bulgaria e nelle misure di sostegno;
 
 «memorandum d’intesa»: memorandum d’intesa tra l’Unione europea e la Svizzera relativo a un contributo svizzero per la riduzione delle disparità economiche e sociali nell’UE nonché a sostegno della cooperazione in ambito migratorio sottoscritto il 30 giugno 2022 e complessivamente pari a 1 302 000 000 franchi (un miliardo trecentodue milioni di franchi svizzeri) destinato ad alcuni Stati membri dell’UE per cooperare negli ambiti della coesione e della migrazione;
 
@@ -194,4 +194,5 @@ Fatto a Sofia, il 28 ottobre 2025, in due esemplari originali in lingua inglese.
 | Per il <br>Consiglio federale svizzero: Hendrick Krauskopf | Per il <br>Governo della Repubblica di Bulgaria: Tomislav Donchev |
 |---|---|
 
-[^1]: Il contenuto di questo all. è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2026/7 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
+[^1]: RU 2026 151
+[^2]: Il contenuto di questo allegato è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2026/7 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
