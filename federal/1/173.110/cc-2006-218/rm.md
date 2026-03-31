@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/218"
 title: "Lescha federala dals 17 da zercladur 2005 davart il Tribunal federal (Lescha davart il tribunal federal, LTF)"
 short: "LTF"
 lang: "rm"
-version: "2025-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/218/20250101/rm/xml/fedlex-data-admin-ch-eli-cc-2006-218-20250101-rm-xml.xml"
+version: "2026-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/218/20260401/rm/xml/fedlex-data-admin-ch-eli-cc-2006-218-20260401-rm-xml-1.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Lescha federala<br>davart il Tribunal federal[^1]*
 
 (Lescha davart il Tribunal federal, LTF)
 
-dals 17 da zercladur 2005 (versiun dal 1. da schaner 2025)
+dals 17 da zercladur 2005 (versiun dal 1. d’avrigl 2026)
 
 L’Assamblea federala da la Confederaziun svizra,
 
@@ -889,7 +889,9 @@ Il recurs è inadmissibel cunter:
 - w.[^80] decisiuns en il sectur dal dretg d’electricitad concernent l’approvaziun dals plans d’implants electrics da current ferm e da current lev e concernent l’expropriaziun dals dretgs necessaris per construir e per manar tals implants, sch’i na sa tschentan naginas dumondas giuridicas d’impurtanza fundamentala;
 - x.[^81] decisiuns concernent la concessiun da contribuziuns da solidaritad tenor la Lescha federala dals 30 da settember 2016[^82] davart las mesiras repressivas preventivas ed ils plazzaments extrafamigliars avant 1981, nun ch’i sa tractia d’ina dumonda giuridica d’impurtanza fundamentala u ch’i saja avant maun per auters motivs in cas spezialmain impurtant;
 - y.[^83] decisiuns dal Tribunal administrativ federal en proceduras da mediaziun per evitar ina imposiziun da taglia che na correspunda betg a las cunvegnas internaziunalas applitgablas en il sectur fiscal;
-- z.[^84] decisiuns concernent las permissiuns da construcziun numnadas en l’artitgel 71*c* alinea 1 litera b da la Lescha d’energia dals 30 da settember 2016[^85] e concernent las permissiuns ch’èn en la cumpetenza dals chantuns e che stattan necessariamain en connex cun las permissiuns da construcziun per implants d’energia da vent d’interess naziunal, sch’i na resultan naginas dumondas giuridicas d’impurtanza fundamentala.
+- z.[^84] decisiuns concernent las permissiuns da construcziun numnadas en l’artitgel 71*c* alinea 1 litera b da la Lescha d’energia dals 30 da settember 2016[^85] e concernent las permissiuns ch’èn en la cumpetenza dals chantuns e che stattan necessariamain en connex cun las permissiuns da construcziun per implants d’energia da vent d’interess naziunal, sch’i na resultan naginas dumondas giuridicas d’impurtanza fundamentala;
+- z<sup>bis</sup>.[^86] decisiuns davart l’approvaziun da concessiuns dal dretg da las auas per stabiliments tenor l’artitgel 9*a* alinea 3 en cumbinaziun cun l’agiunta 2 da la Lescha dals 23 da mars 2007[^87] davart il provediment d’electricitad, sch’i na sa tschentan naginas dumondas giuridicas d’impurtanza fundamentala;
+- z<sup>ter</sup>.[^88] decisiuns davart recurs d’organisaziuns tenor l’artitgel 55 da la Lescha dals 7 d’october 1983[^89] davart la protecziun da l’ambient e tenor l’artitgel 12 da la Lescha federala dal 1. da fanadur 1966[^90] davart la protecziun da la natira e da la patria concernent ovras idraulicas tenor l’artitgel 9*a* alinea 3 e l’agiunta 2 da la Lescha davart il provediment d’electricitad en la versiun dals 29 da settember 2023[^91].
 
 ###### Art. 84 Assistenza giudiziala internaziunala en chaussas penalas
 
@@ -897,7 +899,7 @@ Il recurs è inadmissibel cunter:
 
 <sup>2</sup> In cas è spezialmain impurtant, sch’i dat motivs da supponer ch’ils princips da procedura elementars sajan vegnids violads u che la procedura a l’exteriur haja grevas mancanzas.
 
-###### Art. 84a[^86] Agid uffizial internaziunal en chaussas fiscalas
+###### Art. 84a[^92] Agid uffizial internaziunal en chaussas fiscalas
 
 Cunter ina decisiun en il sectur da l’agid uffizial internaziunal en chaussas fiscalas è il recurs mo admissibel, sch’i sa tracta d’ina dumonda giuridica d’impurtanza fundamentala u sch’i sa tracta per auters motivs d’in cas spezialmain impurtant en il senn da l’artitgel 84 alinea 2.
 
@@ -995,7 +997,7 @@ Il recurs è admissibel cunter autras decisiuns preliminaras ed intermediaras ch
 - a. sch’ellas pon chaschunar in dischavantatg irreparabel; u
 - b. sche l’approvaziun dal recurs purtass immediatamain ina decisiun finala che permettess d’evitar ina procedura da cumprova vasta e chara.
 
-<sup>2</sup> En il sectur da l’assistenza giudiziala internaziunala en chaussas penalas ed en il sectur da l’asil n’èn decisiuns preliminaras ed intermediaras betg contestablas.[^87] Resalvads restan recurs cunter decisiuns davart l’arrest d’extradiziun sco er davart la sequestraziun da valurs da facultad e d’objects da valur, sche las premissas da l’alinea 1 èn ademplidas.
+<sup>2</sup> En il sectur da l’assistenza giudiziala internaziunala en chaussas penalas ed en il sectur da l’asil n’èn decisiuns preliminaras ed intermediaras betg contestablas.[^93] Resalvads restan recurs cunter decisiuns davart l’arrest d’extradiziun sco er davart la sequestraziun da valurs da facultad e d’objects da valur, sche las premissas da l’alinea 1 èn ademplidas.
 
 <sup>3</sup> Sch’il recurs tenor ils alineas 1 e 2 è inadmissibel u n’è betg vegnì inoltrà, pon las decisiuns preliminaras ed intermediaras respectivas vegnir contestadas cun in recurs cunter la decisiun finala, uschenavant ch’ellas influenzeschan il cuntegn da quella.
 
@@ -1026,7 +1028,7 @@ Cun il recurs poi vegnir contestà che:
 
 <sup>1</sup> La constataziun dals fatgs po mo vegnir contestada, sch’ella è evidentamain incorrecta u sa basa sin ina violaziun dal dretg en il senn da l’artitgel 95 e sche la rectificaziun da la mancanza po esser decisiva per il resultat da la procedura.
 
-<sup>2</sup> Sch’il recurs sa drizza cunter ina decisiun davart l’attribuziun u la refusa da prestaziuns finanzialas da l’assicuranza militara u da l’assicuranza cunter accidents, po vegnir contestada mintga constataziun incorrecta u incumpletta dals fatgs giuridicamain relevants.[^88]
+<sup>2</sup> Sch’il recurs sa drizza cunter ina decisiun davart l’attribuziun u la refusa da prestaziuns finanzialas da l’assicuranza militara u da l’assicuranza cunter accidents, po vegnir contestada mintga constataziun incorrecta u incumpletta dals fatgs giuridicamain relevants.[^94]
 
 ###### Art. 98 Limitaziun dals motivs da recurs
 
@@ -1051,9 +1053,9 @@ Cun il recurs cunter decisiuns davart mesiras preventivas po vegnir contestada m
 Il termin da recurs importa 10 dis:
 
 - a. en cas da decisiuns da las autoritads chantunalas da surveglianza en chaussas da scussiun e da concurs;
-- b.[^89] en cas da decisiuns en ils secturs da l’assistenza giudiziala internaziunala en chaussas penalas e da l’agid uffizial internaziunal en chaussas fiscalas;
-- c.[^90] en cas da decisiuns davart la restituziun d’in uffant tenor la Convenziun europeica dals 20 da matg 1980<sup>[^91]</sup> davart la renconuschientscha e l’execuziun da decisiuns areguard il dretg da tgira dals uffants e davart il restabiliment dal dretg da tgira u tenor la Convenziun dals 25 d’october 1980<sup>[^92]</sup> davart ils aspects civils dal rapiment internaziunal d’uffants;
-- d.[^93] en cas da decisiuns dal Tribunal federal da patentas davart la concessiun d’ina licenza tenor l’artitgel 40*d* da la Lescha da patentas dals 25 da zercladur 1954[^94].
+- b.[^95] en cas da decisiuns en ils secturs da l’assistenza giudiziala internaziunala en chaussas penalas e da l’agid uffizial internaziunal en chaussas fiscalas;
+- c.[^96] en cas da decisiuns davart la restituziun d’in uffant tenor la Convenziun europeica dals 20 da matg 1980<sup>[^97]</sup> davart la renconuschientscha e l’execuziun da decisiuns areguard il dretg da tgira dals uffants e davart il restabiliment dal dretg da tgira u tenor la Convenziun dals 25 d’october 1980<sup>[^98]</sup> davart ils aspects civils dal rapiment internaziunal d’uffants;
+- d.[^99] en cas da decisiuns dal Tribunal federal da patentas davart la concessiun d’ina licenza tenor l’artitgel 40*d* da la Lescha da patentas dals 25 da zercladur 1954[^100].
 
 <sup>3</sup>
 
@@ -1066,7 +1068,7 @@ Il termin da recurs importa 5 dis:
 
 <sup>5</sup> En cas da recurs pervia da conflicts da cumpetenza tranter dus chantuns cumenza il termin da recurs il pli tard, cur che tuts dus chantuns han prendì ina decisiun, cunter la quala è admissibel il recurs tar il Tribunal federal.
 
-<sup>6</sup> …[^95]
+<sup>6</sup> …[^101]
 
 <sup>7</sup> Cunter la snegaziun u la retardada nungiustifitgada d’ina decisiun poi vegnir fatg recurs da tut temp.
 
@@ -1095,7 +1097,7 @@ En il rom da las pretensiuns ha il recurs in effect suspensiv:
 - a. en chaussas civilas, sch’el sa drizza cunter ina sentenzia constitutiva;
 - b. en chaussas penalas, sch’el sa drizza cunter ina decisiun che cuntegna in chasti da detenziun nuncundiziunà u ina mesira che privescha da la libertad; l’effect suspensiv na s’extenda betg sin la decisiun davart pretensiuns civilas;
 - c. en proceduras en il sectur da l’assistenza giudiziala internaziunala en chaussas penalas, sch’el sa drizza cunter ina disposiziun finala u cunter mintga autra disposiziun che permetta da transmetter infurmaziuns dal sectur secret u da consegnar objects u valurs da facultad;
-- d.[^96] en proceduras en il sectur da l’assistenza giudiziala internaziunala en chaussas fiscalas.
+- d.[^102] en proceduras en il sectur da l’assistenza giudiziala internaziunala en chaussas fiscalas.
 
 <sup>3</sup> D’uffizi u sin dumonda d’ina partida po il derschader d’instrucziun reglar autramain l’effect suspensiv.
 
@@ -1109,7 +1111,7 @@ D’uffizi u sin dumonda d’ina partida po il derschader d’instrucziun prende
 
 <sup>2</sup> El po rectifitgar u cumplettar d’uffizi la constataziun dals fatgs da l’instanza precedenta, sche quella è evidentamain incorrecta u sa basa sin ina violaziun dal dretg en il senn da l’artitgel 95.
 
-<sup>3</sup> Sch’il recurs sa drizza cunter ina decisiun davart l’attribuziun u la refusa da prestaziuns finanzialas da l’assicuranza militara u da l’assicuranza cunter accidents, n’è il Tribunal federal betg lià vi da la constataziun dals fatgs da l’instanza precedenta.[^97]
+<sup>3</sup> Sch’il recurs sa drizza cunter ina decisiun davart l’attribuziun u la refusa da prestaziuns finanzialas da l’assicuranza militara u da l’assicuranza cunter accidents, n’è il Tribunal federal betg lià vi da la constataziun dals fatgs da l’instanza precedenta.[^103]
 
 ###### Art. 106 Applicaziun dal dretg
 
@@ -1123,9 +1125,9 @@ D’uffizi u sin dumonda d’ina partida po il derschader d’instrucziun prende
 
 <sup>2</sup> Sch’il Tribunal federal approvescha il recurs, decida el sez en chaussa u returna la chaussa a l’instanza precedenta, per che quella prendia ina nova decisiun. El po er returnar la chaussa a l’autoritad che ha decidì sco emprima instanza.
 
-<sup>3</sup> Sch’il Tribunal federal è da l’avis ch’in recurs en il sectur da l’assistenza giudiziala internaziunala en chaussas penalas u da l’agid uffizial internaziunal en chaussas fiscalas saja inadmissibel, prenda el la decisiun da betg entrar en chaussa entaifer 15 dis dapi la conclusiun d’ina eventuala correspundenza. En il sectur da l’assistenza giudiziala internaziunala en chaussas penalas n’è el betg lià vi da quest termin, sche la procedura d’extradiziun pertutga in requirent d’asil, ma sch’i n’è betg anc avant maun ina decisiun finala legalmain valaivla cunter sia dumonda d’asil.[^98]
+<sup>3</sup> Sch’il Tribunal federal è da l’avis ch’in recurs en il sectur da l’assistenza giudiziala internaziunala en chaussas penalas u da l’agid uffizial internaziunal en chaussas fiscalas saja inadmissibel, prenda el la decisiun da betg entrar en chaussa entaifer 15 dis dapi la conclusiun d’ina eventuala correspundenza. En il sectur da l’assistenza giudiziala internaziunala en chaussas penalas n’è el betg lià vi da quest termin, sche la procedura d’extradiziun pertutga in requirent d’asil, ma sch’i n’è betg anc avant maun ina decisiun finala legalmain valaivla cunter sia dumonda d’asil.[^104]
 
-<sup>4</sup> Davart recurs cunter decisiuns dal Tribunal federal da patentas davart la concessiun d’ina licenza tenor l’artitgel 40*d* da la Lescha da patentas dals 25 da zercladur 1954[^99] decida il Tribunal federal entaifer 1 mais suenter l’inoltraziun dal recurs.[^100]
+<sup>4</sup> Davart recurs cunter decisiuns dal Tribunal federal da patentas davart la concessiun d’ina licenza tenor l’artitgel 40*d* da la Lescha da patentas dals 25 da zercladur 1954[^105] decida il Tribunal federal entaifer 1 mais suenter l’inoltraziun dal recurs.[^106]
 
 ## 6. secziun Procedura simplifitgada
 
@@ -1168,7 +1170,7 @@ Sch’ils chantuns ston nominar ina dretgira sco ultima instanza chantunala teno
 
 <sup>2</sup> Las autoritads federalas che han il dretg da far recurs tar il Tribunal federal pon prender ils meds legals dal dretg chantunal e – sch’ellas dumondan quai – sa participar a las proceduras davant mintga instanza chantunala.
 
-<sup>3</sup> L’instanza precedenta directa dal Tribunal federal sto pudair examinar almain las contestaziuns tenor ils artitgels 95–98. …[^101]
+<sup>3</sup> L’instanza precedenta directa dal Tribunal federal sto pudair examinar almain las contestaziuns tenor ils artitgels 95–98. …[^107]
 
 ###### Art. 112 Communicaziun da las decisiuns
 
@@ -1181,7 +1183,7 @@ Las decisiuns ch’èn suttamessas al recurs tar il Tribunal federal ston vegnir
 - c. il dispositiv;
 - d. ina indicaziun dals meds legals e l’indicaziun da la valur en dispita, sche questa lescha prevesa ina valur minimala da la chaussa en dispita.
 
-<sup>2</sup> Sch’il dretg federal u chantunal prevesa quai, communitgescha l’autoritad sia decisiun per regla svelt e senza motivaziun.[^102] En quest cas pon las partidas pretender entaifer 30 dis che la decisiun cumpletta vegnia communitgada. La decisiun n’è betg exequibla, avant che quest termin è scadì senza che la decisiun cumpletta saja vegnida pretendida, ubain avant che la decisiun cumpletta è vegnida communitgada.
+<sup>2</sup> Sch’il dretg federal u chantunal prevesa quai, communitgescha l’autoritad sia decisiun per regla svelt e senza motivaziun.[^108] En quest cas pon las partidas pretender entaifer 30 dis che la decisiun cumpletta vegnia communitgada. La decisiun n’è betg exequibla, avant che quest termin è scadì senza che la decisiun cumpletta saja vegnida pretendida, ubain avant che la decisiun cumpletta è vegnida communitgada.
 
 <sup>3</sup> Sch’ina decisiun na satisfa betg a las pretensiuns da l’alinea 1, po il Tribunal federal la returnar a la l’autoritad chantunala per la laschar curreger ubain l’annullar.
 
@@ -1210,7 +1212,9 @@ Cun il recurs constituziunal po vegnir contestada la violaziun da dretgs constit
 
 ###### Art. 117 Procedura da recurs
 
-Per la procedura dal recurs constituziunal valan ils artitgels 90–94, 99, 100, 102, 103 alineas 1 e 3, 104, 106 alinea 2 sco er 107–112 tenor il senn.
+<sup>1</sup> Per la procedura dal recurs constituziunal valan ils artitgels 90–94, 99, 100, 102, 103 alineas 1 e 3, 104, 106 alinea 2 sco er 107–112 tenor il senn.
+
+<sup>2</sup> Recurs d’organisaziuns tenor l’artitgel 55 da la Lescha dals 7 d’october 1983[^109] davart la protecziun da l’ambient e tenor l’artitgel 12 da la Lescha federala dal 1. da fanadur 1966[^110] davart la protecziun da la natira e da la patria cunter plans d’utilisaziun, decisiuns da permissiun e decisiuns da concessiun concernent ovras idraulicas tenor l’artitgel 9*a* alinea 3 e l’agiunta 2 da la Lescha dals 23 da mars 2007[^111] davart il provediment d’electricitad en la versiun dals 29 da settember 2023[^112] n’han betg in effect suspensiv.[^113]
 
 ###### Art. 118 Fatgs decisivs
 
@@ -1226,11 +1230,11 @@ Per la procedura dal recurs constituziunal valan ils artitgels 90–94, 99, 100,
 
 <sup>3</sup> El examinescha las contestaziuns formuladas tenor las prescripziuns davart il gener da recurs correspundent.
 
-# 5a. chapitel<sup>[^103]</sup> Revisiun da decisiuns da dretgiras da cumpromiss en la giurisdicziun internaziunala da cumpromiss
+# 5a. chapitel<sup>[^114]</sup> Revisiun da decisiuns da dretgiras da cumpromiss en la giurisdicziun internaziunala da cumpromiss
 
 ###### Art. 119a
 
-<sup>1</sup> Il Tribunal federal giuditgescha dumondas da reveder decisiuns da dretgiras da cumpromiss en la giurisdicziun internaziunala da cumpromiss sut las premissas da l'artitgel 190*a* da la Lescha federala dals 18 da december 1987[^104] davart il dretg internaziunal privat.
+<sup>1</sup> Il Tribunal federal giuditgescha dumondas da reveder decisiuns da dretgiras da cumpromiss en la giurisdicziun internaziunala da cumpromiss sut las premissas da l'artitgel 190*a* da la Lescha federala dals 18 da december 1987[^115] davart il dretg internaziunal privat.
 
 <sup>2</sup> Per la procedura da revisiun valan ils artitgels 77 alinea 2bis e 126. Sch'il Tribunal federal è da l'avis che la dumonda da revisiun na saja betg evidentamain inadmissibla u nunmotivada, suttametta el quella a la cuntrapartida ed a la dretgira da cumpromiss per laschar prender posiziun.
 
@@ -1248,11 +1252,11 @@ Sin basa d’in plant giuditgescha il Tribunal federal sco unica instanza:
 
 - a. conflicts da cumpetenza tranter las autoritads federalas e las autoritads chantunalas;
 - b. dispitas da dretg civil e da dretg public tranter la Confederaziun ed ils chantuns u tranter ils chantuns;
-- c.[^105] pretensiuns d’indemnisaziun e da bunificaziun che resultan da l’activitad uffiziala da persunas en il senn da l’artitgel 1 alinea 1 literas a–c<sup>bis</sup> da la Lescha da responsabladad dals 14 da mars 1958[^106].
+- c.[^116] pretensiuns d’indemnisaziun e da bunificaziun che resultan da l’activitad uffiziala da persunas en il senn da l’artitgel 1 alinea 1 literas a–c<sup>bis</sup> da la Lescha da responsabladad dals 14 da mars 1958[^117].
 
 <sup>2</sup> Il plant è inadmissibel, sch’ina autra lescha federala autorisescha in’autoritad da decretar ina disposiziun davart talas dispitas. Cunter la disposiziun è admissibel il recurs tar il Tribunal federal sco ultima instanza.
 
-<sup>3</sup> La procedura da plant sa drizza tenor la PC[^107].
+<sup>3</sup> La procedura da plant sa drizza tenor la PC[^118].
 
 # 7. chapitel Revisiun, interpretaziun e rectificaziun
 
@@ -1269,9 +1273,9 @@ La revisiun d’ina decisiun dal Tribunal federal po vegnir pretendida, sche:
 
 ###### Art. 122 Violaziun da la Convenziun europeica dals dretgs umans
 
-La revisiun pervia d’ina violaziun da la Convenziun dals 4 da november 1950[^108] per la protecziun dals dretgs umans e da las libertads fundamentalas (CEDU) po vegnir pretendida, sche:
+La revisiun pervia d’ina violaziun da la Convenziun dals 4 da november 1950[^119] per la protecziun dals dretgs umans e da las libertads fundamentalas (CEDU) po vegnir pretendida, sche:
 
-- a.[^109] il Tribunal europeic dals dretgs umans ha constatà en ina sentenzia definitiva (art. 44 CEDU) che la CEDU u ils protocols latiers sajan vegnids violads, u ha terminà il cas tras ina cunvegna amicabla (art. 39 CEDU);
+- a.[^120] il Tribunal europeic dals dretgs umans ha constatà en ina sentenzia definitiva (art. 44 CEDU) che la CEDU u ils protocols latiers sajan vegnids violads, u ha terminà il cas tras ina cunvegna amicabla (art. 39 CEDU);
 - b. ina indemnisaziun n’è betg adattada per cumpensar las consequenzas da la violaziun; e
 - c. la revisiun è necessaria per eliminar la violaziun.
 
@@ -1283,9 +1287,9 @@ La revisiun pervia d’ina violaziun da la Convenziun dals 4 da november 1950[^1
 
 Plinavant po la revisiun vegnir dumandada:
 
-- a.[^110] en chaussas civilas ed en chaussas da dretg public, sche la partida petenta scuvra posteriuramain fatgs relevants u chatta meds da cumprova decisivs ch’ella n’ha, malgrà l’attenziun necessaria, betg pudì preschentar en la procedura precedenta; exclus èn fatgs e meds da cumprova ch’èn resultads pir suenter la decisiun;
-- b.[^111] en chaussas penalas, sche las premissas da l’artitgel 410 alinea 1 literas a e b ed alinea 2 CPP[^112] èn ademplidas;
-- c.[^113] en chaussas che pertutgan pretensiuns da reparaziun d’in donn nuclear, per ils motivs numnads en l’artitgel 5 alinea 5 da la Lescha federala dals 13 da zercladur 2008[^114] davart la responsabladad civila per l’energia nucleara.
+- a.[^121] en chaussas civilas ed en chaussas da dretg public, sche la partida petenta scuvra posteriuramain fatgs relevants u chatta meds da cumprova decisivs ch’ella n’ha, malgrà l’attenziun necessaria, betg pudì preschentar en la procedura precedenta; exclus èn fatgs e meds da cumprova ch’èn resultads pir suenter la decisiun;
+- b.[^122] en chaussas penalas, sche las premissas da l’artitgel 410 alinea 1 literas a e b ed alinea 2 CPP[^123] èn ademplidas;
+- c.[^124] en chaussas che pertutgan pretensiuns da reparaziun d’in donn nuclear, per ils motivs numnads en l’artitgel 5 alinea 5 da la Lescha federala dals 13 da zercladur 2008[^125] davart la responsabladad civila per l’energia nucleara.
 
 ###### Art. 124 Termin
 
@@ -1295,7 +1299,7 @@ La dumonda da revisiun sto vegnir inoltrada al Tribunal federal:
 
 - a. pervia d’ina violaziun da las prescripziuns da recusaziun: entaifer 30 dis suenter la scuverta dal motiv da recusaziun;
 - b. pervia d’ina violaziun d’autras prescripziuns da procedura: entaifer 30 dis suenter la communicaziun da la decisiun cumpletta;
-- c. pervia d’ina violaziun da la CEDU[^115]: entaifer 90 dis, suenter che la sentenzia dal Tribunal europeic dals dretgs umans tenor l’artitgel 44 CEDU è daventada definitiva;
+- c. pervia d’ina violaziun da la CEDU[^126]: entaifer 90 dis, suenter che la sentenzia dal Tribunal europeic dals dretgs umans tenor l’artitgel 44 CEDU è daventada definitiva;
 - d. per auters motivs: entaifer 90 dis suenter lur scuverta, il pli baud dentant suenter la communicaziun da la decisiun cumpletta u suenter la terminaziun da la procedura penala.
 
 <sup>2</sup>
@@ -1305,7 +1309,7 @@ Suenter la scadenza da 10 onns dapi che la decisiun è vegnida prendida, na po l
 - a. en chaussas penalas per ils motivs tenor l’artitgel 123 alineas 1 e 2 litera b;
 - b. en ils ulteriurs cas per il motiv tenor l’artitgel 123 alinea 1.
 
-<sup>3</sup> Ils termins spezials tenor l’artitgel 5 alinea 5 da la Lescha federala dals 13 da zercladur 2008[^116] davart la responsabladad civila per l’energia nucleara restan resalvads.[^117]
+<sup>3</sup> Ils termins spezials tenor l’artitgel 5 alinea 5 da la Lescha federala dals 13 da zercladur 2008[^127] davart la responsabladad civila per l’energia nucleara restan resalvads.[^128]
 
 ###### Art. 125 Peremziun
 
@@ -1325,7 +1329,7 @@ Sch’il Tribunal federal n’è betg da l’avis che la dumonda da revisiun saj
 
 <sup>2</sup> Sch’il Tribunal federal annullescha ina decisiun da refusaziun, fixescha el a medem temp tge effect che questa annullaziun ha per ina nova decisiun da l’instanza precedenta, sche quella ha prendì ina tala en il fratemp.
 
-<sup>3</sup> Sch’il Tribunal federal prenda ina nova decisiun en ina chaussa penala, è applitgabel l’artitgel 415 CPP[^118] tenor il senn.[^119]
+<sup>3</sup> Sch’il Tribunal federal prenda ina nova decisiun en ina chaussa penala, è applitgabel l’artitgel 415 CPP[^129] tenor il senn.[^130]
 
 ## 2. secziun Interpretaziun e rectificaziun
 
@@ -1339,7 +1343,7 @@ Sch’il Tribunal federal n’è betg da l’avis che la dumonda da revisiun saj
 
 # 8. chapitel Disposiziuns finalas
 
-###### Art. 130[^120] Disposiziuns executivas chantunalas
+###### Art. 130[^131] Disposiziuns executivas chantunalas
 
 <sup>1</sup> Fin a l’entrada en vigur d’in cudesch da procedura penala svizzer decreteschan ils chantuns disposiziuns executivas davart la cumpetenza, l’organisaziun e la procedura da las instanzas precedentas en chaussas penalas en il senn dals artitgels 80 alinea 2 e 111 alinea 3, inclusiv las disposiziuns ch’èn necessarias per garantir la via giudiziala tenor l’artitgel 29*a* da la Constituziun federala. Sch’in cudesch da procedura penala svizzer n’è betg anc entrà en vigur 6 onns suenter l’entrada en vigur da questa lescha, fixescha il Cussegl federal – suenter avair tadlà ils chantuns – il termin per decretar las disposiziuns executivas.
 
@@ -1351,7 +1355,7 @@ Sch’il Tribunal federal n’è betg da l’avis che la dumonda da revisiun saj
 
 ###### Art. 131 Aboliziun e midada dal dretg vertent
 
-<sup>1</sup> La Lescha federala dals 16 da december 1943[^121] davart l’organisaziun giudiziala vegn abolida.
+<sup>1</sup> La Lescha federala dals 16 da december 1943[^132] davart l’organisaziun giudiziala vegn abolida.
 
 <sup>2</sup> La midada dal dretg vertent vegn reglada en l’agiunta.
 
@@ -1361,15 +1365,19 @@ Sch’il Tribunal federal n’è betg da l’avis che la dumonda da revisiun saj
 
 <sup>1</sup> Questa lescha è applitgabla per las proceduras ch’èn vegnidas introducidas davant il Tribunal federal suenter sia entrada en vigur; per proceduras da recurs è ella dentant mo applitgabla, sch’er la decisiun contestada è vegnida prendida suenter l’entrada en vigur da questa lescha.
 
-<sup>2</sup> …<sup>[^122]</sup>
+<sup>2</sup> …<sup>[^133]</sup>
 
-<sup>3</sup> La perioda d’uffizi dals derschaders federals ordinaris ed accessorics ch’èn vegnids elegids sin basa da la Lescha federala dals 16 da december 1943[^123] davart l’organisaziun giudiziala u dal Conclus federal dals 23 da mars 1984[^124] davart l’augment dal dumber da derschaders accessorics dal Tribunal federal u che vegnan elegids ils onns 2007 e 2008, finescha ils 31 da december 2008.[^125]
+<sup>3</sup> La perioda d’uffizi dals derschaders federals ordinaris ed accessorics ch’èn vegnids elegids sin basa da la Lescha federala dals 16 da december 1943[^134] davart l’organisaziun giudiziala u dal Conclus federal dals 23 da mars 1984[^135] davart l’augment dal dumber da derschaders accessorics dal Tribunal federal u che vegnan elegids ils onns 2007 e 2008, finescha ils 31 da december 2008.[^136]
 
-<sup>4</sup> La limitaziun dal dumber da derschaders federals accessorics tenor l’artitgel 1 alinea 4 vala pir a partir da l’onn 2009.[^126]
+<sup>4</sup> La limitaziun dal dumber da derschaders federals accessorics tenor l’artitgel 1 alinea 4 vala pir a partir da l’onn 2009.[^137]
 
-###### Art. 132a<sup>[^127]</sup> Disposiziun transitorica da la midada dals 20 da zercladur 2014
+###### Art. 132a<sup>[^138]</sup> Disposiziun transitorica da la midada dals 20 da zercladur 2014
 
 La procedura da recurs cunter decisiuns ch’èn vegnidas pronunziadas avant l’entrada en vigur da la midada dals 20 da zercladur 2014 da questa lescha, sa drizza tenor il dretg vertent.
+
+###### Art. 132b[^139] Disposiziun transitorica da la midada dals 26 da settember 2025
+
+L’artitgel 83 litera z<sup>ter</sup> e l’artitgel 117 alinea 2 èn applitgabels directamain per ils recurs d’organisaziuns cun dretg da far recurs, ch’èn pendents tar autoritads u dretgiras il mument da l’entrada en vigur da la midada dals 26 da settember 2025. Ils recurs ch’èn pendents davant il Tribunal federal il mument da l’entrada en vigur da questa midada, vegnan giuditgads tenor il dretg vegl.
 
 ###### Art. 133 Referendum ed entrada en vigur
 
@@ -1377,7 +1385,7 @@ La procedura da recurs cunter decisiuns ch’èn vegnidas pronunziadas avant l�
 
 <sup>2</sup> Il Cussegl federal fixescha l’entrada en vigur.
 
-Data da l’entrada en vigur: 1. da schaner 2007[^128]
+Data da l’entrada en vigur: 1. da schaner 2007[^140]
 
 Agiunta
 
@@ -1387,7 +1395,7 @@ Agiunta
 
 Las leschas federalas qua sutvart vegnan midadas sco suonda:
 
-...[^129]
+...[^141]
 
 [^1]: * Las designaziuns da persunas, da funcziuns e da professiuns en questa lescha valan tant per persunas femininas sco er masculinas.
 [^2]: SR 101
@@ -1474,47 +1482,59 @@ Las leschas federalas qua sutvart vegnan midadas sco suonda:
 [^83]: Integrà tras l’art. 36 al. 2 da la LF dals 18 da zer. 2021 davart l’execuziun da las cunvegnas internaziunalas en il sectur fiscal, en vigur dapi il 1. da schan. 2022 (AS 2021 703; BBl 2020 9219).
 [^84]: Integrà tras la cifra I 2 da la LF dals 16 da zer. 2023 davart l’acceleraziun da las proceduras da permissiun per implants d’energia da vent, en vigur dapi il 1. da favr. 2024 (AS 2023 804; BBl 2023 344, 588).
 [^85]: SR 730.0
-[^86]: Integrà tras la cifra 1 da l’agiunta da la LF dals 28 da sett. 2012 davart l’assistenza administrativa fiscala, en vigur dapi il 1. da fav. 2013 (AS 2013 231; BBl 2011 6193).
-[^87]: Versiun tenor la cifra I 2 da la LF dal 1. d’oct. 2010 davart la coordinaziun tranter la procedura d’asil e la procedura d’extradiziun, en vigur dapi il 1. d’avr. 2011 (AS 2011 925; BBl 2010 1467).
-[^88]: Versiun tenor la cifra IV 1 da la LF dals 16 da dec. 2005, en vigur dapi il 1. da schan. 2007 (AS 2006 2003; BBl 2005 3079).
-[^89]: Versiun tenor la cifra 1 da l’agiunta da la LF dals 28 da sett. 2012 davart l’assistenza administrativa fiscala, en vigur dapi il 1. da fav. 2013 (AS 2013 231; BBl 2011 6193).
-[^90]: Versiun tenor la cifra 1 da l’agiunta da la LF dals 21 da zer. 2013 (tgira genituriala), en vigur dapi il 1. da fan. 2014 (AS 2014 357; BBl 2011 9077).
-[^91]: SR 0.211.230.01
-[^92]: SR 0.211.230.02
-[^93]: Integrà tras la cifra 2 da l’agiunta da la LF dals 20 da mars 2009 davart il TFP, en vigur dapi il 1. da schan. 2012 (AS 2010 513, 2011 2241; BBl 2008 455).
-[^94]: SR 232.14
-[^95]: Abolì tras la cifra II 2 da l’agiunta 1 dal Cudesch da procedura civila dals 19 da dec. 2008, cun effect dapi il 1. da schan. 2011 (AS 2010 1739; BBl 2006 7221).
-[^96]: Integrà tras la cifra II da la LF dals 21 da mars 2014, en vigur dapi il 1. d’avust 2014 (AS 2014 2309; BBl 2013 8369).
-[^97]: Versiun tenor la cifra IV 1 da la LF dals 16 da dec. 2005, en vigur dapi il 1. da schan. 2007 (AS 2006 2003; BBl 2005 3079).
-[^98]: Versiun tenor la cifra 1 da l’agiunta da la LF dals 28 da sett. 2012 davart l’assistenza administrativa fiscala, en vigur dapi il 1. da fav. 2013 (AS 2013 231; BBl 2011 6193).
-[^99]: SR 232.14
-[^100]: Integrà tras la cifra 2 da l’agiunta da la LF dals 20 da mars 2009 davart il TFP, en vigur dapi il 1. da schan. 2012 (AS 2010 513, 2011 2241; BBl 2008 455).
-[^101]: Abolì la segunda frasa tras la cifra II 2 da l’agiunta 1 dal Cudesch da procedura civila dals 19 da dec. 2008, cun effect dapi il 1. da schan. 2011 (AS 2010 1739; BBl 2006 7221).
-[^102]: Versiun tenor la cifra II 1 da la LF dals 17 da mars 2023 (meglieraziun da la praticabilitad e da l’applicaziun dal dretg), en vigur dapi il 1. da schan. 2025 (AS 2023 491; BBl 2020 2697).
-[^103]: Integrà tras la cifra II 5 da l’agiunta da la LF dals 19 da mars 2010 davart l’organisaziun da las autoritads penalas (AS 2010 3267; BBl 2008 8125). Versiun tenor la cifra 1 da l’agiunta da la LF dals 19 da zer. 2020, en vigur dapi il 1. da schan. 2021 (AS 2020 4179; BBl 2018 7163).
-[^104]: SR 291
-[^105]: Versiun tenor la cifra II 5 da l’agiunta da la LF dals 19 da mars 2010 davart l’organisaziun da las autoritads penalas, en vigur dapi il 1. da schan. 2011 (AS 2010 3267; BBl 2008 8125).
-[^106]: SR 170.32
-[^107]: SR 273
-[^108]: SR 0.101
-[^109]: Versiun tenor la cifra I da la LF dal 1. d’oct. 2021, en vigur dapi il 1. da fan. 2022 (AS 2022 289; BBl 2021 300, 889).
-[^110]: Versiun tenor la cifra II 1 da la LF dals 17 da mars 2023 (meglieraziun da la praticabilitad e da l’applicaziun dal dretg), en vigur dapi il 1. da schan. 2025 (AS 2023 491; BBl 2020 2697).
-[^111]: Versiun tenor la cifra II 3 da l’agiunta 1 dal Cudesch da procedura penala dals 5 d’oct. 2007, en vigur dapi il 1. da schan. 2011 (AS 2010 1881; BBl 2006 1085).
-[^112]: SR 312.0
-[^113]: Integrà tras la cifra II 1 da l’agiunta da la LF dals 13 da zer. 2008 davart la responsabladad civila per l’energia nucleara, en vigur dapi il 1. da schan. 2022 (AS 2022 43; BBl 2007 5397).
-[^114]: SR 732.44
-[^115]: SR 0.101
-[^116]: SR 732.44
-[^117]: Integrà tras la cifra II 1 da l’agiunta da la LF dals 13 da zer. 2008 davart la responsabladad civila per l’energia nucleara, en vigur dapi il 1. da schan. 2022 (AS 2022 43; BBl 2007 5397).
-[^118]: SR 312.0
-[^119]: Versiun tenor la cifra II 3 da l’agiunta 1 dal Cudesch da procedura penala dals 5 d’oct. 2007, en vigur dapi il 1. da schan. 2011 (AS 2010 1881; BBl 2006 1085).
-[^120]: Versiun tenor la cifra I 1 da la LF dals 23 da zer. 2006 davart la rectificaziun e l’actualisaziun da la revisiun totala da l’organisaziun giudiziala federala, en vigur dapi il 1. da schan. 2007 (AS 2006 4213; BBl 2006 3067).
-[^121]: [BS 3 531; AS 1948 485 art. 86; 1955 871 art. 118; 1959 902; 1969 737 art. 80 lit. b, 767; 1977 237 cifra II 3, 862 art. 52 cifra 2, 1323 cifra III; 1978 688 art. 88 cifra 3, 1450; 1979 42; 1980 31 cifra IV, 1718 art. 52 cifra 2, 1819 art. 12 al. 1; 1982 1676 agiunta cifra 13; 1983 1886 art. 36 cifra 1; 1986 926 art. 59 cifra 1; 1987 226 cifra II 1, 1665 cifra II; 1988 1776 agiunta cifra II 1; 1989 504 art. 33 lit. a; 1990 938 cifra III al. 5; 1992 288; 1993 274 art. 75 cifra 1, 1945 agiunta cifra 1; 1995 1227 agiunta cifra 3, 4093 agiunta cifra 4; 1996 508 art. 36, 750 art. 17, 1445 agiunta cifra 2, 1498 agiunta cifra 2; 1997 1155 agiunta cifra 6, 2465 agiunta cifra 5; 1998 2847 agiunta cifra 3, 3033 agiunta cifra 2; 1999 1118 agiunta cifra 1, 3071 cifra I 2; 2000 273 agiunta cifra 6, 416 cifra I 2, 505 cifra I 1, 2355 agiunta cifra 1, 2719; 2001 114 cifra I 4, 894 art. 40 cifra 3, 1029 art. 11 al. 2; 2002 863 art. 35, 1904 art. 36 cifra 1, 2767 cifra II, 3988 agiunta cifra 1; 2003 2133 agiunta cifra 7, 3543 agiunta cifra II 4 lit. a, 4557 agiunta cifra II 1; 2004 1985 agiunta cifra II 1, 4719 agiunta cifra II 1; 2005 5685 agiunta cifra 7]
-[^122]: Abolì tras la cifra 1 da l’agiunta da la LF dals 26 da sett. 2014, cun effect dapi il 1. da schan. 2016 (AS 2015 3205; BBl 2013 7185).
-[^123]: [BS 3 531]
-[^124]: [AS 1984 748, 1992 339, 1993 879 agiunta 3 cifra 3]
-[^125]: Integrà tras la cifra I 1 da la LF dals 23 da zer. 2006 davart la rectificaziun e l’actualisaziun da la revisiun totala da l’organisaziun giudiziala federala, en vigur dapi il 1. da schan. 2007 (AS 2006 4213; BBl 2006 3067).
-[^126]: Integrà tras la cifra I 1 da la LF dals 23 da zer. 2006 davart la rectificaziun e l’actualisaziun da la revisiun totala da l’organisaziun giudiziala federala, en vigur dapi il 1. da schan. 2007 (AS 2006 4213; BBl 2006 3067).
-[^127]: Integrà tras la cifra I 1 da la LF dals 20 da zer. 2014 davart la dispensaziun da la taglia, en vigur dapi il 1. da schan. 2016 (AS 2015 9; BBl 2013 8435).
-[^128]: Art. 1 lit. a da l’O dal 1. da mars 2006 (AS 2006 1069).
-[^129]: Las midadas pon vegnir consultadas en la AS 2006 1205.
+[^86]: Integrà tras la cifra 1 da l’agiunta da la LF dals 26 da sett. 2025, en vigur dapi il 1. d’avr. 2026 (AS 2026 99; BBl 2023 1602).
+[^87]: SR 734.7
+[^88]: Integrà tras la cifra 1 da l’agiunta da la LF dals 26 da sett. 2025, en vigur dapi il 1. d’avr. 2026 (AS 2026 99; BBl 2023 1602).
+[^89]: SR 814.01
+[^90]: SR 451
+[^91]: AS 2024 679
+[^92]: Integrà tras la cifra 1 da l’agiunta da la LF dals 28 da sett. 2012 davart l’assistenza administrativa fiscala, en vigur dapi il 1. da fav. 2013 (AS 2013 231; BBl 2011 6193).
+[^93]: Versiun tenor la cifra I 2 da la LF dal 1. d’oct. 2010 davart la coordinaziun tranter la procedura d’asil e la procedura d’extradiziun, en vigur dapi il 1. d’avr. 2011 (AS 2011 925; BBl 2010 1467).
+[^94]: Versiun tenor la cifra IV 1 da la LF dals 16 da dec. 2005, en vigur dapi il 1. da schan. 2007 (AS 2006 2003; BBl 2005 3079).
+[^95]: Versiun tenor la cifra 1 da l’agiunta da la LF dals 28 da sett. 2012 davart l’assistenza administrativa fiscala, en vigur dapi il 1. da fav. 2013 (AS 2013 231; BBl 2011 6193).
+[^96]: Versiun tenor la cifra 1 da l’agiunta da la LF dals 21 da zer. 2013 (tgira genituriala), en vigur dapi il 1. da fan. 2014 (AS 2014 357; BBl 2011 9077).
+[^97]: SR 0.211.230.01
+[^98]: SR 0.211.230.02
+[^99]: Integrà tras la cifra 2 da l’agiunta da la LF dals 20 da mars 2009 davart il TFP, en vigur dapi il 1. da schan. 2012 (AS 2010 513, 2011 2241; BBl 2008 455).
+[^100]: SR 232.14
+[^101]: Abolì tras la cifra II 2 da l’agiunta 1 dal Cudesch da procedura civila dals 19 da dec. 2008, cun effect dapi il 1. da schan. 2011 (AS 2010 1739; BBl 2006 7221).
+[^102]: Integrà tras la cifra II da la LF dals 21 da mars 2014, en vigur dapi il 1. d’avust 2014 (AS 2014 2309; BBl 2013 8369).
+[^103]: Versiun tenor la cifra IV 1 da la LF dals 16 da dec. 2005, en vigur dapi il 1. da schan. 2007 (AS 2006 2003; BBl 2005 3079).
+[^104]: Versiun tenor la cifra 1 da l’agiunta da la LF dals 28 da sett. 2012 davart l’assistenza administrativa fiscala, en vigur dapi il 1. da fav. 2013 (AS 2013 231; BBl 2011 6193).
+[^105]: SR 232.14
+[^106]: Integrà tras la cifra 2 da l’agiunta da la LF dals 20 da mars 2009 davart il TFP, en vigur dapi il 1. da schan. 2012 (AS 2010 513, 2011 2241; BBl 2008 455).
+[^107]: Abolì la segunda frasa tras la cifra II 2 da l’agiunta 1 dal Cudesch da procedura civila dals 19 da dec. 2008, cun effect dapi il 1. da schan. 2011 (AS 2010 1739; BBl 2006 7221).
+[^108]: Versiun tenor la cifra II 1 da la LF dals 17 da mars 2023 (meglieraziun da la praticabilitad e da l’applicaziun dal dretg), en vigur dapi il 1. da schan. 2025 (AS 2023 491; BBl 2020 2697).
+[^109]: SR 814.01
+[^110]: SR 451
+[^111]: SR 734.7
+[^112]: AS 2024 679
+[^113]: Integrà tras la cifra 1 da l’agiunta da la LF dals 26 da sett. 2025, en vigur dapi il 1. d’avr. 2026 (AS 2026 99; BBl 2023 1602).
+[^114]: Integrà tras la cifra II 5 da l’agiunta da la LF dals 19 da mars 2010 davart l’organisaziun da las autoritads penalas (AS 2010 3267; BBl 2008 8125). Versiun tenor la cifra 1 da l’agiunta da la LF dals 19 da zer. 2020, en vigur dapi il 1. da schan. 2021 (AS 2020 4179; BBl 2018 7163).
+[^115]: SR 291
+[^116]: Versiun tenor la cifra II 5 da l’agiunta da la LF dals 19 da mars 2010 davart l’organisaziun da las autoritads penalas, en vigur dapi il 1. da schan. 2011 (AS 2010 3267; BBl 2008 8125).
+[^117]: SR 170.32
+[^118]: SR 273
+[^119]: SR 0.101
+[^120]: Versiun tenor la cifra I da la LF dal 1. d’oct. 2021, en vigur dapi il 1. da fan. 2022 (AS 2022 289; BBl 2021 300, 889).
+[^121]: Versiun tenor la cifra II 1 da la LF dals 17 da mars 2023 (meglieraziun da la praticabilitad e da l’applicaziun dal dretg), en vigur dapi il 1. da schan. 2025 (AS 2023 491; BBl 2020 2697).
+[^122]: Versiun tenor la cifra II 3 da l’agiunta 1 dal Cudesch da procedura penala dals 5 d’oct. 2007, en vigur dapi il 1. da schan. 2011 (AS 2010 1881; BBl 2006 1085).
+[^123]: SR 312.0
+[^124]: Integrà tras la cifra II 1 da l’agiunta da la LF dals 13 da zer. 2008 davart la responsabladad civila per l’energia nucleara, en vigur dapi il 1. da schan. 2022 (AS 2022 43; BBl 2007 5397).
+[^125]: SR 732.44
+[^126]: SR 0.101
+[^127]: SR 732.44
+[^128]: Integrà tras la cifra II 1 da l’agiunta da la LF dals 13 da zer. 2008 davart la responsabladad civila per l’energia nucleara, en vigur dapi il 1. da schan. 2022 (AS 2022 43; BBl 2007 5397).
+[^129]: SR 312.0
+[^130]: Versiun tenor la cifra II 3 da l’agiunta 1 dal Cudesch da procedura penala dals 5 d’oct. 2007, en vigur dapi il 1. da schan. 2011 (AS 2010 1881; BBl 2006 1085).
+[^131]: Versiun tenor la cifra I 1 da la LF dals 23 da zer. 2006 davart la rectificaziun e l’actualisaziun da la revisiun totala da l’organisaziun giudiziala federala, en vigur dapi il 1. da schan. 2007 (AS 2006 4213; BBl 2006 3067).
+[^132]: [BS 3 531; AS 1948 485 art. 86; 1955 871 art. 118; 1959 902; 1969 737 art. 80 lit. b, 767; 1977 237 cifra II 3, 862 art. 52 cifra 2, 1323 cifra III; 1978 688 art. 88 cifra 3, 1450; 1979 42; 1980 31 cifra IV, 1718 art. 52 cifra 2, 1819 art. 12 al. 1; 1982 1676 agiunta cifra 13; 1983 1886 art. 36 cifra 1; 1986 926 art. 59 cifra 1; 1987 226 cifra II 1, 1665 cifra II; 1988 1776 agiunta cifra II 1; 1989 504 art. 33 lit. a; 1990 938 cifra III al. 5; 1992 288; 1993 274 art. 75 cifra 1, 1945 agiunta cifra 1; 1995 1227 agiunta cifra 3, 4093 agiunta cifra 4; 1996 508 art. 36, 750 art. 17, 1445 agiunta cifra 2, 1498 agiunta cifra 2; 1997 1155 agiunta cifra 6, 2465 agiunta cifra 5; 1998 2847 agiunta cifra 3, 3033 agiunta cifra 2; 1999 1118 agiunta cifra 1, 3071 cifra I 2; 2000 273 agiunta cifra 6, 416 cifra I 2, 505 cifra I 1, 2355 agiunta cifra 1, 2719; 2001 114 cifra I 4, 894 art. 40 cifra 3, 1029 art. 11 al. 2; 2002 863 art. 35, 1904 art. 36 cifra 1, 2767 cifra II, 3988 agiunta cifra 1; 2003 2133 agiunta cifra 7, 3543 agiunta cifra II 4 lit. a, 4557 agiunta cifra II 1; 2004 1985 agiunta cifra II 1, 4719 agiunta cifra II 1; 2005 5685 agiunta cifra 7]
+[^133]: Abolì tras la cifra 1 da l’agiunta da la LF dals 26 da sett. 2014, cun effect dapi il 1. da schan. 2016 (AS 2015 3205; BBl 2013 7185).
+[^134]: [BS 3 531]
+[^135]: [AS 1984 748, 1992 339, 1993 879 agiunta 3 cifra 3]
+[^136]: Integrà tras la cifra I 1 da la LF dals 23 da zer. 2006 davart la rectificaziun e l’actualisaziun da la revisiun totala da l’organisaziun giudiziala federala, en vigur dapi il 1. da schan. 2007 (AS 2006 4213; BBl 2006 3067).
+[^137]: Integrà tras la cifra I 1 da la LF dals 23 da zer. 2006 davart la rectificaziun e l’actualisaziun da la revisiun totala da l’organisaziun giudiziala federala, en vigur dapi il 1. da schan. 2007 (AS 2006 4213; BBl 2006 3067).
+[^138]: Integrà tras la cifra I 1 da la LF dals 20 da zer. 2014 davart la dispensaziun da la taglia, en vigur dapi il 1. da schan. 2016 (AS 2015 9; BBl 2013 8435).
+[^139]: Integrà tras la cifra 1 da l’agiunta da la LF dals 26 da sett. 2025, en vigur dapi il 1. d’avr. 2026 (AS 2026 99; BBl 2023 1602).
+[^140]: Art. 1 lit. a da l’O dal 1. da mars 2006 (AS 2006 1069).
+[^141]: Las midadas pon vegnir consultadas en la AS 2006 1205.
