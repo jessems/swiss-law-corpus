@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "861.422"
 title: "Richtlinie betreffend Unterstützungsleistungen für Personen aus dem Asylbereich ohne Aufenthaltsbewilligung"
 lang: "de"
-version: "2025-01-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/861.422/versions/2654/show_as_json"
+version: "2026-04-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/861.422/versions/2993/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/34044"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Richtlinie betreffend Unterstützungsleistungen für Personen aus dem Asylbereic
 
 (Unterstützungsrichtlinie)
 
-Vom 21. September 2022 (Stand 1. Januar 2025)
+Vom 21. September 2022 (Stand 1. April 2026)
 
 Die Direktion des Innern des Kantons Zug,
 
@@ -43,6 +43,14 @@ verfügt:
 <sup>1</sup> Die Anpassung des Grundbedarfs für den Lebensunterhalt an die Teuerung erfolgt im gleichen prozentualen Umfang wie die Teuerungsanpassung der Ergänzungsleistungen zu AHV/IV, spätestens mit einem Jahr Verzögerung. \*
 
 <sup>2</sup> Die Beträge werden für Personengruppen im Asylbereich nach § 1 Abs. 1 dieser Richtlinie auf den nächsten Franken gerundet. \*
+
+###### § 2a \* Bezahlkarte
+
+<sup>1</sup> Pro Unterstützungseinheit wird grundsätzlich eine Bezahlkarte abgegeben. In begründeten Ausnahmefällen kann für dieselbe Unterstützungseinheit eine zusätzliche Bezahlkarte abgegeben werden.
+
+<sup>2</sup> Pro Karte ist ein Bargeldbezug von maximal 150 Franken pro Monat zulässig.
+
+<sup>3</sup> In begründeten Ausnahmefällen kann ganz oder teilweise auf die Ausrichtung der Unterstützungsleistungen über eine Bezahlkarte verzichtet werden.
 
 # 2. Unterstützungsleistungen im Asylbereich
 
@@ -199,6 +207,7 @@ GS 2022/049
 | 17.12.2024 | 01.01.2025 | § 4 Abs. 4, Tabelle, "Ab 10. Monat nach finanzieller Unabhängigkeit" / "Erhöhung" | geändert | GS 2024/076 |
 | 17.12.2024 | 01.01.2025 | § 7 Abs. 1, a) | aufgehoben | GS 2024/076 |
 | 17.12.2024 | 01.01.2025 | § 7 Abs. 1, b) | geändert | GS 2024/076 |
+| 23.03.2026 | 01.04.2026 | § 2a | eingefügt | GS 2026/014 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -208,6 +217,7 @@ GS 2022/049
 | Ingress | 17.12.2024 | 01.01.2025 | geändert | GS 2024/076 |
 | § 2 Abs. 1 | 15.12.2022 | 01.01.2023 | geändert | GS 2022/073 |
 | § 2 Abs. 2 | 15.12.2022 | 01.01.2023 | eingefügt | GS 2022/073 |
+| § 2a | 23.03.2026 | 01.04.2026 | eingefügt | GS 2026/014 |
 | § 3 Abs. 1, Tabelle, "1 Person" / "Grundbedarf pro Monat" | 15.12.2022 | 01.01.2023 | geändert | GS 2022/073 |
 | § 3 Abs. 1, Tabelle, "1 Person" / "Grundbedarf pro Monat" | 17.12.2024 | 01.01.2025 | geändert | GS 2024/076 |
 | § 3 Abs. 1, Tabelle, "2 Personen" / "Grundbedarf pro Monat" | 15.12.2022 | 01.01.2023 | geändert | GS 2022/073 |
