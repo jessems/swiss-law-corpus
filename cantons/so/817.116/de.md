@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "817.116"
 title: "Verordnung über die Spitalliste"
 lang: "de"
-version: "2024-07-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/817.116/versions/5459/show_as_json"
+version: "2026-04-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/817.116/versions/5623/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16445"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung über die Spitalliste
 
 (SpiVO)
 
-Vom 27.09.2011 (Stand 01.07.2024)
+Vom 27.09.2011 (Stand 01.04.2026)
 
 Der Regierungsrat von Solothurn
 
@@ -90,44 +90,11 @@ beschliesst:
 
 <sup>3</sup> Die Beteiligung kann in Form eines eigenen Notfalldienstes oder in Zusammenarbeit mit anderen Spitälern und Geburtshäusern oder weiteren Leistungserbringern erfolgen. Bei Kooperationen sind entsprechende Vereinbarungen dem Departement vorzulegen.\*
 
-###### § 9 Aus- und Weiterbildung sowie Ausgleichszahlung\*
+###### § 9\* …\*
 
-<sup>1</sup> …\*
+###### § 9<sup>bis</sup>\* …
 
-<sup>1<sup>bis</sup></sup> Die Pflicht zur Erbringung von Ausbildungsleistungen:\*
-
-- a) beginnt bei der Aufnahme der Tätigkeit zulasten der obligatorischen Krankenpflegeversicherung in der ersten Jahreshälfte ab dem auf die Tätigkeitsaufnahme folgenden Kalenderjahr und bei der Aufnahme der betreffenden Tätigkeit in der zweiten Jahreshälfte ab dem übernächsten Kalenderjahr;
-- b) endet mit der Aufgabe der Tätigkeit zulasten der obligatorischen Krankenpflegeversicherung.
-
-<sup>2</sup> Die Beteiligung kann in Form eigener Aus- und Weiterbildungsplätze, in einem Ausbildungsverbund, bei welchem sich die Aus- und Weiterbildungsplätze im Kanton Solothurn befinden, oder durch Einkauf bei einem anderen Betrieb im Kanton Solothurn erfolgen.\*
-
-<sup>3</sup> Bei der Festlegung des Bedarfs können die Empfehlungen der Berufsverbände berücksichtigt werden.
-
-<sup>4</sup> Aufwendungen im Zusammenhang mit bundesrechtlich geregelten Ausbildungsverpflichtungen können berücksichtigt werden.\*
-
-<sup>5</sup> Die Höhe der Ausgleichszahlung entspricht dem Betrag, der sich aus der Multiplikation folgender Faktoren ergibt:\*
-
-- a) Normansätze für die festgelegten Aus- und Weiterbildungsleistungen;
-- b) zweifache prozentuale Differenz zwischen festgelegter und im Kalenderjahr erbrachter Aus- und Weiterbildungsleistung.
-
-<sup>6</sup> Die Pflicht zur Leistung einer Ausgleichszahlung entfällt, wenn die Differenz gemäss Absatz 5 einen Toleranzwert von 10 Prozent nicht überschreitet.\*
-
-###### § 9<sup>bis</sup>\* Vollzug und Vollstreckung der Aus- und Weiterbildung
-
-<sup>1</sup> Der Vollzug und die damit verbundene Verfügungskompetenz zur Festlegung und Überprüfung der Aus- und Weiterbildungsverpflichtung werden an die Stiftung OdA Gesundheit und Soziales im Kanton Solothurn (SOdAS) delegiert.
-
-<sup>2</sup> Das Reglement der SOdAS über die Ausbildungsverpflichtung für nicht-universitäre Gesundheitsberufe im Kanton Solothurn wird in der Fassung vom 23. April 2024 für verbindlich erklärt.\*
-
-###### § 9<sup>ter</sup>\* Mitwirkungspflicht und Datenbearbeitung bei der Aus- und Weiterbildung
-
-<sup>1</sup> Die auf der Spitalliste aufgeführten Spitäler mit innerkantonalem Standort sind verpflichtet, der SOdAS die für den Vollzug der Aus- und Weiterbildungsverpflichtung notwendigen Daten unentgeltlich in elektronischer Form zur Verfügung zu stellen. Sie haben insbesondere die Vollzeitäquivalente und die Anzahl geleisteter Ausbildungswochen pro Beruf zu melden.\*
-
-<sup>2</sup> Bei Nichterfüllen der Mitwirkungspflicht trotz Mahnung wird eine Berechnung nach pflichtgemässem Ermessen vorgenommen. In diesem Rahmen können Erfahrungswerte und die Entwicklungen in den Vorjahren berücksichtigt werden.\*
-
-<sup>3</sup> Die SOdAS und das Departement können zur Überprüfung der Angaben der Betriebe insbesondere folgende Daten unentgeltlich in elektronischer Form beziehen:\*
-
-- a)\* von den Spitälern die Stellenpläne inklusive Ausbildungsstellen bzw. -wochen und die anonymisierten Belege über Praktikumszuteilungen von Lernenden bzw. Studierenden ausserkantonaler Bildungsinstitutionen;
-- b)\* von den Berufsbildungszentren pro Betrieb die Anzahl Lernender der Sekundarstufe II und die Anzahl Studierender der Tertiärstufe.
+###### § 9<sup>ter</sup>\* …
 
 ###### § 10 Rechnungslegung und Rechnungskontrolle
 
@@ -258,6 +225,9 @@ GS 2011, 47
 | 18.06.2024 | 01.07.2024 | § 9<sup>ter</sup> Abs. 3 | geändert | GS 2024, 15 |
 | 18.06.2024 | 01.07.2024 | § 9<sup>ter</sup> Abs. 3, a) | geändert | GS 2024, 15 |
 | 18.06.2024 | 01.07.2024 | § 9<sup>ter</sup> Abs. 3, b) | geändert | GS 2024, 15 |
+| 26.01.2026 | 01.04.2026 | § 9 | aufgehoben | GS 2026, 1 |
+| 26.01.2026 | 01.04.2026 | § 9<sup>bis</sup> | aufgehoben | GS 2026, 1 |
+| 26.01.2026 | 01.04.2026 | § 9<sup>ter</sup> | aufgehoben | GS 2026, 1 |
 
 # \* Änderungstabelle - Nach Artikel
 
@@ -294,6 +264,7 @@ GS 2011, 47
 | § 8 Abs. 1 | 30.04.2019 | 01.09.2019 | geändert | GS 2019, 8 |
 | § 8 Abs. 3 | 30.04.2019 | 01.09.2019 | geändert | GS 2019, 8 |
 | § 9 | 18.06.2024 | 01.07.2024 | Sachüberschrift geändert | GS 2024, 15 |
+| § 9 | 26.01.2026 | 01.04.2026 | aufgehoben | GS 2026, 1 |
 | § 9 Abs. 1 | 19.09.2017 | 01.01.2018 | aufgehoben | GS 2017, 43 |
 | § 9 Abs. 1<sup>bis</sup> | 18.06.2024 | 01.07.2024 | eingefügt | GS 2024, 15 |
 | § 9 Abs. 2 | 19.09.2017 | 01.01.2018 | geändert | GS 2017, 43 |
@@ -301,9 +272,11 @@ GS 2011, 47
 | § 9 Abs. 5 | 18.06.2024 | 01.07.2024 | eingefügt | GS 2024, 15 |
 | § 9 Abs. 6 | 18.06.2024 | 01.07.2024 | eingefügt | GS 2024, 15 |
 | § 9<sup>bis</sup> | 19.09.2017 | 01.01.2018 | eingefügt | GS 2017, 43 |
+| § 9<sup>bis</sup> | 26.01.2026 | 01.04.2026 | aufgehoben | GS 2026, 1 |
 | § 9<sup>bis</sup> Abs. 2 | 24.09.2019 | 01.01.2020 | geändert | GS 2019, 36 |
 | § 9<sup>bis</sup> Abs. 2 | 18.06.2024 | 01.07.2024 | geändert | GS 2024, 15 |
 | § 9<sup>ter</sup> | 19.09.2017 | 01.01.2018 | eingefügt | GS 2017, 43 |
+| § 9<sup>ter</sup> | 26.01.2026 | 01.04.2026 | aufgehoben | GS 2026, 1 |
 | § 9<sup>ter</sup> Abs. 1 | 30.04.2019 | 01.09.2019 | geändert | GS 2019, 8 |
 | § 9<sup>ter</sup> Abs. 1 | 18.06.2024 | 01.07.2024 | geändert | GS 2024, 15 |
 | § 9<sup>ter</sup> Abs. 2 | 18.06.2024 | 01.07.2024 | geändert | GS 2024, 15 |
