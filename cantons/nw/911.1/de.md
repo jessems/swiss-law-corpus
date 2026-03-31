@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "911.1"
 title: "Gesetz über das Polizeiwesen"
 lang: "de"
-version: "2025-03-01"
-source: "https://gesetze.nw.ch/api/de/texts_of_law/911.1/versions/1349/show_as_json"
+version: "2026-04-01"
+source: "https://gesetze.nw.ch/api/de/texts_of_law/911.1/versions/1474/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12016"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über das Polizeiwesen
 
 (Polizeigesetz, PolG)
 
-vom 11.06.2014 (Stand 01.03.2025)
+vom 11.06.2014 (Stand 01.04.2026)
 
 Der Landrat von Nidwalden,
 
@@ -666,13 +666,21 @@ beschliesst:
 
 <sup>1</sup> Private Alarmanlagen, mit denen die Polizei direkt alarmiert werden kann, bedürfen einer Bewilligung der Polizei.
 
+# 7a Sprengstoff \*
+
+###### Art. 64a \* Verwendung von Schiesspulver für historische Anlässe
+
+<sup>1</sup> Der Regierungsrat regelt in einer Verordnung die Voraussetzungen für die Verwendung von Schiesspulver für die Feier historischer Anlässe oder ähnlicher Bräuche gemäss Art. 15 Abs. 5 des eidgenössischen Sprengstoffgesetzes[^15]. Er kann insbesondere eine Versicherungspflicht vorschreiben.
+
 # 8 Rechtsschutz
 
 ###### Art. 65 \* Beschwerdeverfahren
 
 <sup>1</sup> Beschwerden gegen Verfügungen oder Entscheide, die in Anwendung dieses Erlasses ergehen, haben keine aufschiebende Wirkung.
 
-<sup>2</sup> Im Übrigen richtet sich das Verfahren nach dem Verwaltungsrechtspflegegesetz[^15].
+<sup>2</sup> Im Übrigen richtet sich das Verfahren nach dem Verwaltungsrechtspflegegesetz[^16].
+
+<sup>3</sup> Vorbehalten bleibt das Rechtsmittelverfahren gemäss Art. 36 des eidgenössischen Sprengstoffgesetzes[^17]. \*
 
 # 9 Vollzugs-, Übergangs- und Schlussbestimmungen
 
@@ -686,41 +694,41 @@ beschliesst:
 
 ###### Art. 68 Änderung bisherigen Rechts 1. Einführungsgesetz zum Zivilgesetzbuch
 
-<sup>1</sup> Das Gesetz vom 24. April 1988 über die Einführung des Schweizerischen Zivilgesetzbuches (Einführungsgesetz zum Zivilgesetzbuch, EG ZGB)[^16] wird wie folgt geändert: …
+<sup>1</sup> Das Gesetz vom 24. April 1988 über die Einführung des Schweizerischen Zivilgesetzbuches (Einführungsgesetz zum Zivilgesetzbuch, EG ZGB)[^18] wird wie folgt geändert: …
 
 ###### Art. 69 2. Gerichtsgesetz
 
-<sup>1</sup> Das Gesetz vom 9. Juni 2010 über die Gerichte und die Justizbehörden (Gerichtsgesetz, GerG)[^17] wird wie folgt geändert: …
+<sup>1</sup> Das Gesetz vom 9. Juni 2010 über die Gerichte und die Justizbehörden (Gerichtsgesetz, GerG)[^19] wird wie folgt geändert: …
 
 ###### Art. 70 3. Verwaltungsrechtspflegeverordnung
 
-<sup>1</sup> Die Verordnung über das Verfahren und die Verwaltungsrechtspflege vom 8. Februar 1985 (Verwaltungsrechtspflegeverordnung)[^18] wird wie folgt geändert: …
+<sup>1</sup> Die Verordnung über das Verfahren und die Verwaltungsrechtspflege vom 8. Februar 1985 (Verwaltungsrechtspflegeverordnung)[^20] wird wie folgt geändert: …
 
 ###### Art. 71 4. Zivilschutzgesetz
 
-<sup>1</sup> Das Einführungsgesetz vom 22. Oktober 2003 zur Bundesgesetzgebung über den Zivilschutz (Zivilschutzgesetz)[^19] wird wie folgt geändert: …
+<sup>1</sup> Das Einführungsgesetz vom 22. Oktober 2003 zur Bundesgesetzgebung über den Zivilschutz (Zivilschutzgesetz)[^21] wird wie folgt geändert: …
 
 ###### Art. 72 5. Kantonales Strassenverkehrsgesetz
 
-<sup>1</sup> Das Einführungsgesetz vom 22. Oktober 2008 zur Bundesgesetzgebung über den Strassenverkehr (Kantonales Strassenverkehrsgesetz)[^20] wird wie folgt geändert: …
+<sup>1</sup> Das Einführungsgesetz vom 22. Oktober 2008 zur Bundesgesetzgebung über den Strassenverkehr (Kantonales Strassenverkehrsgesetz)[^22] wird wie folgt geändert: …
 
 ###### Art. 73 6. Sozialhilfegesetz
 
-<sup>1</sup> Das Gesetz vom 29. Januar 1997 über die Sozialhilfe (Sozialhilfegesetz)[^21] wird wie folgt geändert: …
+<sup>1</sup> Das Gesetz vom 29. Januar 1997 über die Sozialhilfe (Sozialhilfegesetz)[^23] wird wie folgt geändert: …
 
 ###### Art. 74 7. Polizeigesetz
 
-<sup>1</sup> Das Gesetz vom 26. April 1987 über das Polizeiwesen (Polizeigesetz)[^22] wird wie folgt geändert: …
+<sup>1</sup> Das Gesetz vom 26. April 1987 über das Polizeiwesen (Polizeigesetz)[^24] wird wie folgt geändert: …
 
 ###### Art. 75 Aufhebung bisherigen Rechts
 
-<sup>1</sup> Die Vollziehungsverordnung vom 28. Oktober 1987 zum Gesetz über das Polizeiwesen (Polizeiverordnung, PolV)[^23] wird aufgehoben. …
+<sup>1</sup> Die Vollziehungsverordnung vom 28. Oktober 1987 zum Gesetz über das Polizeiwesen (Polizeiverordnung, PolV)[^25] wird aufgehoben. …
 
 ###### Art. 76 Inkrafttreten
 
 <sup>1</sup> Dieses Gesetz untersteht dem fakultativen Referendum.
 
-<sup>2</sup> Der Regierungsrat legt den Zeitpunkt des Inkrafttretens fest[^24].
+<sup>2</sup> Der Regierungsrat legt den Zeitpunkt des Inkrafttretens fest[^26].
 
 A 2014, 1085, 1578
 
@@ -746,6 +754,9 @@ A 2014, 1085, 1578
 | 27.11.2024 | 01.03.2025 | Art. 49 | Titel geändert | 2025-008 |
 | 27.11.2024 | 01.03.2025 | Art. 49 Abs. 1 | geändert | 2025-008 |
 | 27.11.2024 | 01.03.2025 | Art. 57 Abs. 1, 2a. | eingefügt | 2025-008 |
+| 26.11.2025 | 01.04.2026 | Titel 7a | eingefügt | 2026-010 |
+| 26.11.2025 | 01.04.2026 | Art. 64a | eingefügt | 2026-010 |
+| 26.11.2025 | 01.04.2026 | Art. 65 Abs. 3 | eingefügt | 2026-010 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -768,7 +779,10 @@ A 2014, 1085, 1578
 | Art. 49 | 27.11.2024 | 01.03.2025 | Titel geändert | 2025-008 |
 | Art. 49 Abs. 1 | 27.11.2024 | 01.03.2025 | geändert | 2025-008 |
 | Art. 57 Abs. 1, 2a. | 27.11.2024 | 01.03.2025 | eingefügt | 2025-008 |
+| Titel 7a | 26.11.2025 | 01.04.2026 | eingefügt | 2026-010 |
+| Art. 64a | 26.11.2025 | 01.04.2026 | eingefügt | 2026-010 |
 | Art. 65 | 27.05.2015 | 01.01.2016 | totalrevidiert | A 2015, 881, 1338 |
+| Art. 65 Abs. 3 | 26.11.2025 | 01.04.2026 | eingefügt | 2026-010 |
 
 [^1]: SR 312.0
 [^2]: SR 312.1
@@ -784,13 +798,15 @@ A 2014, 1085, 1578
 [^12]: NG 232.1
 [^13]: NG 265.5
 [^14]: NG 161.2
-[^15]: NG 265.1
-[^16]: NG 211.1
-[^17]: NG 261.1
-[^18]: NG 265.1
-[^19]: NG 421.1
-[^20]: NG 651.1
-[^21]: NG 761.1
-[^22]: NG 911.1
-[^23]: NG 911.11
-[^24]: In Kraft seit 1. November 2014
+[^15]: SR 941.41
+[^16]: NG 265.1
+[^17]: SR 941.41
+[^18]: NG 211.1
+[^19]: NG 261.1
+[^20]: NG 265.1
+[^21]: NG 421.1
+[^22]: NG 651.1
+[^23]: NG 761.1
+[^24]: NG 911.1
+[^25]: NG 911.11
+[^26]: In Kraft seit 1. November 2014
