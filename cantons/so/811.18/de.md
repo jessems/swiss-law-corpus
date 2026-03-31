@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "811.18"
 title: "Verordnung zum Einführungsgesetz zum Bundesgesetz über die Förderung der Ausbildung im Bereich der Pflege"
 lang: "de"
-version: "2024-07-01"
-source: "https://www.lexfind.ch/tolv/245360/de"
+version: "2026-04-01"
+source: "https://www.lexfind.ch/tolv/259793/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/34749"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Verordnung zum Einführungsgesetz zum
 Bundesgesetz über die Förderung der
 Ausbildung im Bereich der Pflege (V EG
 Ausbildungsfördergesetz Pflege)
-Vom 18. Juni 2024 (Stand 1. Juli 2024)
+Vom 18. Juni 2024 (Stand 1. April 2026)
 
 Der Regierungsrat des Kantons Solothurn
 gestützt auf §§ 4 Absatz 2, 5 Absatz 4, § 6 Absatz 5, 7 Absatz 4, 10 Absatz
@@ -29,15 +29,15 @@ Zuständige Departemente
 Das Departement des Innern ist das für den Vollzug der Ausbildungsverpflichtung und die Gewährung von Beiträgen für Ausbildungsleistungen
 zuständige Departement.
 2
-Das Departement für Bildung und Kultur:
+Das Departement für Bildung, Kultur und Sport:*
 a)
 ist das für die Förderung einer bedarfsgerechten Erhöhung der Anzahl Ausbildungsabschlüsse in Pflege an der Höheren Fachschule
 Pflege Olten und die Gewährung von Ausbildungsbeiträgen zuständige Departement;
-b)
-bestimmt die für die Einrichtungen des Gesundheitswesens gemäss
-§ 4 Absatz 1 EG Ausbildungsfördergesetz Pflege2) (Einrichtungen)
-geltenden Vorgaben zur Ausbildungsqualität und überprüft deren
-Einhaltung.
+b)* überprüft die von den Einrichtungen des Gesundheitswesens (Einrichtungen) erarbeiteten Ausbildungskonzepte gemäss § 4 Absatz 1
+EG Ausbildungsfördergesetz Pflege2) im Rahmen der Erteilung der
+Ausbildungsbewilligung;
+c)*
+bestimmt die für die Einrichtungen gemäss § 5 Absatz 1 EG Ausbildungsfördergesetz Pflege geltenden Vorgaben zur Ausbildungsqualität und überprüft deren Einhaltung.
 3
 Die Departemente können in ihren jeweiligen Zuständigkeitsbereichen
 Richtlinien erlassen.
@@ -59,10 +59,9 @@ Ausbildungsleistungen
 Ausbildungspflicht
 1
 Die Pflicht zur Erbringung von Ausbildungsleistungen:
-a)
-beginnt bei der Aufnahme der Tätigkeit zulasten der obligatorischen Krankenpflegeversicherung (OKP) in der ersten Jahreshälfte
-ab dem auf die Tätigkeitsaufnahme folgenden Kalenderjahr und bei
-der Aufnahme der betreffenden Tätigkeit in der zweiten Jahreshälfte ab dem übernächsten Kalenderjahr;
+a)*
+beginnt bei Aufnahme der Tätigkeit zulasten der obligatorischen
+Krankenpflegeversicherung (OKP) ab dem überübernächsten Kalenderjahr;
 b)
 endet mit der Aufgabe der Tätigkeit zulasten der OKP.
 2
@@ -95,6 +94,7 @@ der Normverteilung gemäss Anhang 2 berechnet.
 Der Standardwert bei Organisationen, die Pflegefachpersonen beschäftigen, legt fest, wie viele Ausbildungswochen die betreffenden Einrichtungen pro 1'000 Leistungsstunden gemäss Artikel 7a der Verordnung des EDI
 über Leistungen in der obligatorischen Krankenpflegeversicherung (Krankenpflege-Leistungsverordnung, KLV) vom 29. September 19951) erbringen
 müssen.
+
 1)
 
 2
@@ -102,9 +102,9 @@ müssen.
 SR 832.112.31.
 
 811.18
-Der Standard bei Spitälern legt fest, wie viele Ausbildungswochen die
-betreffenden Einrichtungen pro Vollzeitäquivalent (VZÄ) im Bereich der
-Pflege und Betreuung pro Jahr erbringen müssen. In Bezug auf die Berechnung der VZÄ gelten folgende Vorgaben:
+Der Standardwert bei Spitälern legt fest, wie viele Ausbildungswochen
+die betreffenden Einrichtungen pro Vollzeitäquivalent (VZÄ) im Bereich
+der Pflege und Betreuung pro Jahr erbringen müssen. In Bezug auf die Berechnung der VZÄ gelten folgende Vorgaben:*
 a)
 Bei Personen mit mehreren Ausbildungsabschlüssen wird der jeweils
 höchste Ausbildungsabschluss berücksichtigt.
@@ -120,9 +120,10 @@ Bildungsverantwortliche im Rahmen des betreffenden Bildungsauftrags;
 3.
 Forschende ohne Bezug zu Patienten und Patientinnen.
 5
-Der Standard bei Pflegeheimen legt fest, wie viele Ausbildungswochen
-die betreffenden Einrichtungen pro VZÄ gemäss Richtstellenplan pro Jahr
-erbringen müssen. Der Richtstellenwert wird aufgrund der Anzahl erbrachter Pflegetage pro Pflegestufe gemäss dem Bedarfserfassungssystem RAIRUG und basierend auf dem mittleren minimalen Personalbedarf pro Pflegestufe berechnet.
+Der Standardwert bei Pflegeheimen legt fest, wie viele Ausbildungswochen die betreffenden Einrichtungen pro VZÄ gemäss Richtstellenplan pro
+Jahr erbringen müssen. Der Richtstellenwert wird aufgrund der Anzahl erbrachter Pflegetage pro Pflegestufe gemäss dem Bedarfserfassungssystem
+RAI-RUG und basierend auf dem mittleren minimalen Personalbedarf pro
+Pflegestufe berechnet.*
 6
 Als Ausbildungswochen gilt die effektive Anzahl von Arbeitswochen, in
 welchen die auszubildenden Pflegefachpersonen HF und FH pro Kalenderjahr in der Einrichtung arbeiten.
@@ -131,7 +132,7 @@ welchen die auszubildenden Pflegefachpersonen HF und FH pro Kalenderjahr in der 
 § 4
 Gewichtungsfaktor
 1
-Das Departement legt für den Bildungsgang Pflege HF und den Studiengang in Pflege FH jährlich einen versorgungsspezifischen Gewichtungsfaktor von 0.5 bis 1.5 fest. In diesem Rahmen ist Folgendes zu berücksichtigen:
+Das Departement legt für den Bildungsgang Pflege HF und den Studiengang in Pflege FH jährlich einen versorgungsspezifischen Gewichtungsfaktor von 0.17 bis 1.50 fest. In diesem Rahmen ist Folgendes zu berücksichtigen:*
 a)
 Den Einrichtungen, die sich ernsthaft darum bemühen, soll es möglich sein, die festgelegten Ausbildungsleistungen zu erbringen.
 b)
@@ -144,9 +145,19 @@ a)
 für den Bildungsgang Pflege HF 300 Franken;
 b)
 für den Studiengang in Pflege FH 450 Franken.
+1bis
+Das Departement kann den Einrichtungen im Rahmen der Erträge der
+Ausgleichszahlungen auf Gesuch hin pauschale zusätzliche Abgeltungen
+für Massnahmen und Projekte zur Förderung der Innovation und der Qualität in der praktischen Ausbildung gewähren. Vorrangig werden Projekte
+betreffend die Bildung von versorgungsbereichsübergreifenden Ausbildungsverbünden im Rahmen einer Anschubfinanzierung unterstützt. Nicht
+verteilte Erträge sind jeweils zugunsten des Fonds Ausgleichszahlungen
+auf das folgende Jahr zu übertragen.*
 2
 Die Abgeltungen sind von den Einrichtungen für die Verbesserung der
 praktischen Ausbildung zu verwenden. Das Departement kann entsprechende Nachweise verlangen.
+3
+
+811.18
 § 6
 Festlegung der Ausbildungsleistungen (Soll-Wert)
 1
@@ -157,8 +168,6 @@ des vorletzten Kalenderjahres fest.
 2
 Die Ausbildungsleistung ergibt sich aus der Summe der Ausbildungswochen für Pflegefachpersonen HF und FH gemäss Absatz 3.
 3
-
-811.18
 Sie ergibt sich für die von den Einrichtungen erbrachten Ausbildungsleistungen aus der Multiplikation folgender Faktoren:
 a)
 bei Organisationen, die Pflegefachpersonen beschäftigen:
@@ -177,8 +186,8 @@ b)
 bei Spitälern:
 1.
 Anzahl VZÄ im Bereich der Pflege und Betreuung;
-2.
-Standard gemäss § 3 Absatz 4;
+2.*
+Standardwert gemäss § 3 Absatz 4;
 3.
 Gewichtungsfaktor gemäss § 4;
 4.
@@ -188,8 +197,8 @@ c)
 bei Pflegeheimen:
 1.
 Anzahl VZÄ gemäss Richtstellenplan;
-2.
-Standard gemäss § 3 Absatz 5;
+2.*
+Standardwert gemäss § 3 Absatz 5;
 3.
 Gewichtungsfaktor gemäss § 4;
 4.
@@ -202,10 +211,8 @@ Sofern Einrichtungen aufgrund von höherer Gewalt, wie insbesondere
 Naturereignisse, Pandemien oder anderweitige Störungen der öffentlichen
 Ordnung, trotz ernsthafter Bemühungen nicht in der Lage waren, die gemäss Absatz 1 festgelegten Ausbildungsleistungen zu erbringen, kann das
 Departement die Ausbildungsleistungen der betroffenen Einrichtungen
-nachträglich in angemessenem Umfang reduzieren oder die betroffenen
-Einrichtungen von der Ausbildungspflicht befreien.
-3
-
+auf Gesuch hin nachträglich in angemessenem Umfang reduzieren oder
+die betroffenen Einrichtungen von der Ausbildungspflicht befreien.*
 § 7
 Meldung der erbrachten Ausbildungsleistungen (Ist-Wert)
 1
@@ -213,6 +220,14 @@ Die Einrichtungen melden dem Departement jährlich die von ihnen geleisteten Aus
 2
 Das Departement legt aufgrund der von den Einrichtungen geleisteten
 Ausbildungswochen die Höhe der zu gewährenden Abgeltung fest.
+
+1)
+
+4
+
+SR 832.112.31.
+
+811.18
 § 8
 Ausgleichszahlung
 1
@@ -223,19 +238,16 @@ Die Höhe der Ausgleichszahlung entspricht dem Betrag, der sich aus der
 Multiplikation folgender Faktoren ergibt:
 a)
 Abgeltung für die festgelegte Ausbildungsleistung;
-b)
-zweifache prozentuale Differenz zwischen festgelegter und im Kalenderjahr erbrachter Ausbildungsleistung.
-1)
-
+b)* zweifache prozentuale Differenz zwischen festgelegter und im Kalenderjahr erbrachter Ausbildungsleistung abzüglich des Toleranzwerts von 10 Prozent.
+3
+Die von den Einrichtungen geleisteten Ausgleichszahlungen dürfen im
+Rahmen der Festlegung der Tarife und Taxen nicht in den Kostenrechnungen berücksichtigt werden.*
 4
-
-SR 832.112.31.
-
-811.18
+Die Erträge der Ausgleichszahlungen sind zweckgebunden für Abgeltungen gemäss § 5 Absatz 1bis zu verwenden.*
 § 9
 Mitwirkungspflichten
 1
-Die Einrichtungen haben dem Departement jährlich ein Ausbildungskonzept einzureichen.
+…*
 2
 Organisationen, die Pflegefachpersonen beschäftigen, haben dem Departement insbesondere folgende Daten zur Verfügung zu stellen:
 a)
@@ -272,15 +284,6 @@ Ausbildungswochen;
 e)
 die Stellenpläne, die Daten aus den Qualitätsreportings und die anonymisierten Belege über Praktikumszuteilungen von Studierenden
 ausserkantonaler Bildungsinstitutionen.
-5
-Das Departement legt die massgebenden Stichtage und die Termine für
-die Übermittlung der für die Festlegung der Ausbildungsleistung, der Abgeltung und der Ausgleichszahlung sowie der weiteren für den Vollzug
-der Ausbildungsverpflichtung erforderlichen Daten durch die Einrichtungen in einer Richtlinie fest.
-§ 10
-Veröffentlichung von Ausbildungsdaten und -leistungen
-1
-Das Departement veröffentlicht die Daten und Leistungen der Einrichtungen im Zusammenhang mit der Ausbildung von Pflegefachpersonen HF
-und FH in geeigneter Weise.
 
 1)
 
@@ -289,6 +292,17 @@ SR 832.112.31.
 5
 
 811.18
+Das Departement legt die massgebenden Stichtage und die Termine für
+die Übermittlung der für die Festlegung der Ausbildungsleistung, der Abgeltung und der Ausgleichszahlung sowie der weiteren für den Vollzug
+der Ausbildungsverpflichtung erforderlichen Daten durch die Einrichtungen in einer Richtlinie fest.
+5
+
+§ 10
+Veröffentlichung von Ausbildungsdaten und -leistungen
+1
+Das Departement veröffentlicht die Daten und Leistungen der Einrichtungen im Zusammenhang mit der Ausbildung von Pflegefachpersonen HF
+und FH in geeigneter Weise.
+
 3. Ausbildungsbeiträge
 § 11
 Beginn, Unterbruch und Ende der Beitragsberechtigung
@@ -324,6 +338,15 @@ in Pflege FH gemäss § 10 Absatz 1 EG Ausbildungsfördergesetz Pflege2) erhalte
 2
 Personen mit elterlichen Unterhaltspflichten erhalten unabhängig von
 der Anzahl Kinder zusätzlich zum Beitrag gemäss Absatz 1 einen monatlichen Zuschlag von 400 Franken.
+1)
+2)
+
+6
+
+BGS 811.17.
+BGS 811.17.
+
+811.18
 § 14
 Gesuchseinreichung
 1
@@ -335,21 +358,11 @@ Bei verspätet eingereichten Gesuchen werden Beiträge für die Zeit ab
 dem ersten Tag des Folgemonats ausgerichtet.
 3
 Auf Gesuche, die nicht alle verlangten Angaben und Unterlagen enthalten, wird nicht eingetreten.
-1)
-2)
-
-6
-
-BGS 811.17.
-BGS 811.17.
-
-811.18
+4
 Gesuche sind für jedes Ausbildungssemester neu einzureichen.
 5
 Die Daten und die eingereichten Unterlagen sind während 10 Jahren aufzubewahren. Die Aufbewahrungsfrist beginnt im Zeitpunkt des Nachweises der dreijährigen Berufstätigkeit, der Rückerstattung der Beiträge oder
 der Verjährung der Rückerstattungsforderung zu laufen.
-4
-
 § 15
 Beitragsverfügung und Auszahlung
 1
@@ -361,6 +374,10 @@ Die Auszahlung der Beiträge erfolgt monatlich.
 Nachweis der Berufstätigkeit
 1
 Personen, die Beiträge erhalten haben, melden dem Departement umgehend die Aufnahme der Tätigkeit als Pflegefachperson HF oder FH. Sie informieren das Departement erneut nach dreijähriger Berufstätigkeit.
+2
+Die Pflicht, nach Abschluss der Ausbildung drei Jahre in diesem Beruf tätig zu sein, muss spätestens innerhalb von sechs Jahren erfüllt werden.*
+3
+Das Arbeitspensum hat während der dreijährigen Tätigkeit durchschnittlich mindestens 40 Prozent zu betragen.*
 § 17
 Rückerstattung
 1
@@ -381,7 +398,12 @@ In Bezug auf die Höhe des Rückerstattungsbetrags gilt Folgendes:
 a)
 Sofern die Beiträge durch unwahre Angaben oder Verheimlichung
 von erheblichen Tatsachen erwirkt wurden oder bei einem Ausschluss aus disziplinarischen Gründen sind in der Regel sämtliche erhaltenen Beiträge zurückzuerstatten.
+
+7
+
+811.18
 b)
+
 War die Person, die Beiträge erhalten hat, nach Abschluss der Ausbildung zur Pflegefachperson HF oder FH weniger als drei Jahre in
 diesem Beruf tätig, reduziert sich der Rückerstattungsbetrag für jeden im Beruf geleisteten Monat im Verhältnis zur dreijährigen Verweildauer.
 5
@@ -394,10 +416,6 @@ verrechnet.
 Befristung
 1
 Diese Verordnung gilt während der Dauer von acht Jahren.
-
-7
-
-811.18
 § 19
 Übergangsbestimmungen
 1
@@ -414,6 +432,214 @@ Die Einspruchsfrist ist am 19. August 2024 unbenutzt abgelaufen.
 Publiziert im Amtsblatt vom 23. August 2024.
 
 8
+
+811.18
+* Änderungstabelle - Nach Beschluss
+Beschluss
+26.01.2026
+26.01.2026
+26.01.2026
+26.01.2026
+26.01.2026
+26.01.2026
+26.01.2026
+26.01.2026
+26.01.2026
+
+Inkrafttreten
+01.04.2026
+01.04.2026
+01.04.2026
+01.04.2026
+01.04.2026
+01.04.2026
+01.04.2026
+01.04.2026
+01.04.2026
+
+26.01.2026
+26.01.2026
+26.01.2026
+26.01.2026
+26.01.2026
+26.01.2026
+26.01.2026
+26.01.2026
+
+01.04.2026
+01.04.2026
+01.04.2026
+01.04.2026
+01.04.2026
+01.04.2026
+01.04.2026
+01.04.2026
+
+Element
+§ 1 Abs. 2
+§ 1 Abs. 2, b)
+§ 1 Abs. 2, c)
+§ 2 Abs. 1, a)
+§ 3 Abs. 4
+§ 3 Abs. 5
+§ 4 Abs. 1
+§ 5 Abs. 1bis
+§ 6 Abs. 3, b),
+2.
+§ 6 Abs. 3, c), 2.
+§ 6 Abs. 5
+§ 8 Abs. 2, b)
+§ 8 Abs. 3
+§ 8 Abs. 4
+§ 9 Abs. 1
+§ 16 Abs. 2
+§ 16 Abs. 3
+
+Änderung
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+
+GS Fundstelle
+GS 2026, 1
+GS 2026, 1
+GS 2026, 1
+GS 2026, 1
+GS 2026, 1
+GS 2026, 1
+GS 2026, 1
+GS 2026, 1
+GS 2026, 1
+
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+aufgehoben
+eingefügt
+eingefügt
+
+GS 2026, 1
+GS 2026, 1
+GS 2026, 1
+GS 2026, 1
+GS 2026, 1
+GS 2026, 1
+GS 2026, 1
+GS 2026, 1
+
+9
+
+811.18
+* Änderungstabelle - Nach Artikel
+Element
+§ 1 Abs. 2
+§ 1 Abs. 2, b)
+§ 1 Abs. 2, c)
+§ 2 Abs. 1, a)
+§ 3 Abs. 4
+§ 3 Abs. 5
+§ 4 Abs. 1
+§ 5 Abs. 1bis
+§ 6 Abs. 3, b),
+2.
+§ 6 Abs. 3, c), 2.
+§ 6 Abs. 5
+§ 8 Abs. 2, b)
+§ 8 Abs. 3
+§ 8 Abs. 4
+§ 9 Abs. 1
+§ 16 Abs. 2
+§ 16 Abs. 3
+
+10
+
+Beschluss
+26.01.2026
+26.01.2026
+26.01.2026
+26.01.2026
+26.01.2026
+26.01.2026
+26.01.2026
+26.01.2026
+26.01.2026
+
+Inkrafttreten
+01.04.2026
+01.04.2026
+01.04.2026
+01.04.2026
+01.04.2026
+01.04.2026
+01.04.2026
+01.04.2026
+01.04.2026
+
+Änderung
+geändert
+geändert
+eingefügt
+geändert
+geändert
+geändert
+geändert
+eingefügt
+geändert
+
+GS Fundstelle
+GS 2026, 1
+GS 2026, 1
+GS 2026, 1
+GS 2026, 1
+GS 2026, 1
+GS 2026, 1
+GS 2026, 1
+GS 2026, 1
+GS 2026, 1
+
+26.01.2026
+26.01.2026
+26.01.2026
+26.01.2026
+26.01.2026
+26.01.2026
+26.01.2026
+26.01.2026
+
+01.04.2026
+01.04.2026
+01.04.2026
+01.04.2026
+01.04.2026
+01.04.2026
+01.04.2026
+01.04.2026
+
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+aufgehoben
+eingefügt
+eingefügt
+
+GS 2026, 1
+GS 2026, 1
+GS 2026, 1
+GS 2026, 1
+GS 2026, 1
+GS 2026, 1
+GS 2026, 1
+GS 2026, 1
 
 811.18
 Anhang 1: S tandardw erte
