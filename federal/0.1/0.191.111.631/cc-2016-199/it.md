@@ -4,8 +4,8 @@ sr: "0.191.111.631"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/199"
 title: "Accordo del 3 dicembre 2015 fra il Consiglio federale svizzero e il Governo della Repubblica d'Austria sulla collaborazione in affari consolari (con all.)"
 lang: "it"
-version: "2024-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/199/20241001/it/xml/fedlex-data-admin-ch-eli-cc-2016-199-20241001-it-xml-2.xml"
+version: "2026-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/199/20260401/it/xml/fedlex-data-admin-ch-eli-cc-2016-199-20260401-it-xml.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Accordo<br>fra il Consiglio federale svizzero e<br>il Governo della Repubblica d
 
 Concluso il 3 dicembre 2015 <br>Entrato in vigore mediante scambio di note il 1° aprile 2016
 
-(Stato 1° ottobre 2024)
+(Stato 1° aprile 2026)
 
 Il Consiglio federale svizzero,
 
@@ -222,25 +222,25 @@ Le Parti contraenti valutano la possibilità di cooperare nel settore del rileva
 
 Appendice II
 
-# Elenco dei paesi ospitanti in cui è assicurato il trasferimento di funzioni consolari.
+# Elenco dei paesi ospitanti in cui è assicurato il trasferimento di funzioni consolari
 
 ## A) Preso in carica dall’Austria
 
 |  | Rappresentato dall’Ambasciata | Rappresentato da un CO | Rappresentanza ad hoc/<br>Emergenza |
 |---|---|---|---|
-| Europa |  | Creta (Grecia)<br>Parikia (Grecia)<br>Volos (Grecia)<br>Patras (Grecia)<br>Trondheim (Norvegia)<br>Czernowitz (Ucraina) | Chisinau (Moldova) |
-| Africa |  | São Tomé <br>(São Tomé e Príncipe) |  |
-| America |  | Scarborough (Tobago) |  |
+| Europa |  | Creta (Grecia)<br>Parikia (Grecia)<br>Volos (Grecia)<br>Patras (Grecia)<br>Trondheim (Norvegia)<br>Czernowitz (Ucraina)<br>Burgas (Bulgaria)<br>Fort-de-France (Francia) | Chisinau (Moldavia) |
+| Africa |  | São Tomé (São Tomé e Príncipe) |  |
+| America |  | Scarborough (Tobago) | Anchorage (USA) |
 
 ## B) Preso in carica dalla Svizzera
 
 |  | Rappresentato dall’Ambasciata | Rappresentato da un CO | Rappresentanza ad hoc/<br>Emergenza |
 |---|---|---|---|
-| Europa |  |  | Digione (Francia) |
-| Africa |  | Bissau (Guinea Bissau)<br>Monrovia (Liberia)<br>Douala (Camerun) | Praia (Capo Verde) |
+| Europa |  | Nouméa (Francia)<br>Ponta Delgada (Portogallo) | Dijon (Francia) |
+| Africa |  | Marrakesch (Marocco) | Praia (Cabo Verde) |
 | America |  |  | San José (Costa Rica)<br>Port of Spain (Trinidad)<br>Maracaibo (Venezuela)<br>Caracas (Venezuela) |
 | Asia |  |  | Bali (Indonesia) |
-| Oceania |  | Apia (Samoa)<br>Papeete (Tahiti)<br>Suva (Figi) | Wellington <br>(Nuova Zelanda) |
+| Oceania |  | Apia (Samoa)<br>Papeete (Tahiti)<br>Suva (Fidji) | Wellington (Nuova Zelanda) |
 
 [^1]: RS 0.191.02
 [^2]: [RU 1980 593]
