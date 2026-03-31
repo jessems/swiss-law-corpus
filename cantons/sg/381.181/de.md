@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "381.181"
 title: "Beschluss über die Pflegeheimliste"
 lang: "de"
-version: "2026-01-01"
-source: "https://www.lexfind.ch/tolv/258475/de"
+version: "2026-04-01"
+source: "https://www.lexfind.ch/tolv/259888/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32122"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Gesetzessammlung des Kantons St.Gallen
 381.181
 
 Beschluss über die Pflegeheimliste*
-vom 20. Dezember 2011 (Stand 1. Januar 2026)
+vom 20. Dezember 2011 (Stand 1. April 2026)
 
 Die Regierung des Kantons St.Gallen1
 erlässt
@@ -128,10 +128,12 @@ Anhang 1
 Anhang 1
 Anhang 1
 Anhang 1
+Anhang 1
 
 Änderungstyp
 Grunderlass
 geändert
+Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
@@ -192,6 +194,7 @@ nGS-Fundstelle
 2024-053
 2025-035
 2025-074
+2026-011
 
 Erlassdatum
 20.12.2011
@@ -224,6 +227,7 @@ Erlassdatum
 26.11.2024
 01.09.2025
 08.12.2025
+23.02.2026
 
 Vollzugsbeginn
 01.01.2012
@@ -256,10 +260,10 @@ Vollzugsbeginn
 01.01.2025
 01.10.2025
 01.01.2026
+01.04.2026
 
 Änderungstyp
 Grunderlass
-Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
@@ -269,7 +273,6 @@ nGS-Fundstelle
 2015-013
 2015-036
 2015-048
-2016-011
 
 * Änderungstabelle - Nach Erlassdatum
 Erlassdatum
@@ -277,18 +280,15 @@ Erlassdatum
 09.09.2014
 09.12.2014
 27.01.2015
-08.09.2015
 
 Vollzugsbeginn
 01.01.2012
 01.09.2014
 01.02.2015
 01.03.2015
-01.09.2015
 
 Bestimmung
 Erlass
-Anhang 1
 Anhang 1
 Anhang 1
 Anhang 1
@@ -297,6 +297,7 @@ Anhang 1
 
 381.181
 Erlassdatum
+08.09.2015
 05.04.2016
 10.01.2017
 20.06.2017
@@ -322,10 +323,12 @@ Erlassdatum
 01.09.2025
 01.09.2025
 08.12.2025
+23.02.2026
 
 4
 
 Vollzugsbeginn
+01.09.2015
 01.05.2016
 01.02.2017
 01.07.2017
@@ -351,8 +354,10 @@ Vollzugsbeginn
 01.10.2025
 01.10.2025
 01.01.2026
+01.04.2026
 
 Bestimmung
+Anhang 1
 Anhang 1
 Anhang 1
 Anhang 1
@@ -378,8 +383,10 @@ Anhang 1
 Erlasstitel
 Anhang 1
 Anhang 1
+Anhang 1
 
 Änderungstyp
+Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
@@ -405,8 +412,10 @@ Inhalt geändert
 geändert
 Inhalt geändert
 Inhalt geändert
+Inhalt geändert
 
 nGS-Fundstelle
+2016-011
 2016-066
 2017-026
 2017-048
@@ -432,6 +441,7 @@ nGS-Fundstelle
 2025-035
 2025-035
 2025-074
+2026-011
 
 381.181
 Anhang
@@ -451,27 +461,27 @@ Gesundheits- und Seniorenzentrum AG
 Altersheim Abendruh
 1.043
 …
-1.05 2
+1.05 4
 SanaFürstenland AG, Betagtenzentrum
 Schwalbe
 1.06 2
 VitaTertia
-1.07 4
+1.07 5
 Altersheim Rotmonten
-1.08 5
+1.08 6
 Wohnen am Singenberg,
 Haus Singenberg
-1.09 2
+1.09 4
 Wohnen am Singenberg,
 Haus Bürgerspital
 1.10
 Alters- und Pflegeheim Hof Riedern
-1.112
+1.114
 Lindenhof Betreuen Pflegen Wohnen
-1.126
+1.127
 Notkerianum Betreuen Pflegen
 Wohnen
-1.137
+1.138
 Alterswohnheim Raphael
 1.14
 Alterszentrum am Schäflisberg
@@ -479,13 +489,13 @@ Alterszentrum am Schäflisberg
 Betagtenheim Halden
 1.16
 Evang. Pflegeheim Bruggen
-1.178
+1.179
 Evang. Pflegeheim Heiligkreuz
-1.18 9
+1.18 10
 …
-1.19 9
+1.19 10
 …
-1.20 2
+1.20 4
 Tertianum Am Spisertor
 
 1
@@ -497,6 +507,7 @@ Tertianum Am Spisertor
 7
 8
 9
+10
 
 Standort
 
@@ -510,7 +521,7 @@ Gossau
 
 66
 26
-80
+85
 …
 123
 
@@ -518,7 +529,7 @@ Gossau
 St.Gallen
 St.Gallen
 
-77
+86
 60
 93
 
@@ -553,8 +564,9 @@ St.Gallen
 64
 
 Geändert durch XXX. Nachtrag vom 8. Dezember 2025, nGS 2025-074.
-Geändert durch XXIX. Nachtrag vom 1. September 2025, nGS 2025-035.
+Geändert durch XXXI. Nachtrag vom 23. Februar 2026, nGS 2026-011.
 Aufgehoben durch XVII. Nachtrag vom 26. Januar 2021, nGS 2021-024.
+Geändert durch XXIX. Nachtrag vom 1. September 2025, nGS 2025-035.
 Geändert durch XXV. Nachtrag vom 29. November 2023, nGS 2023-073.
 Geändert durch XXVI. Nachtrag vom 5. März 2024, nGS 2024-007.
 Geändert durch XV. Nachtrag vom 29. Oktober 2019, nGS 2019-080.
@@ -637,7 +649,7 @@ Geändert durch XXII. Nachtrag vom 21. März 2023, nGS 2023-021.
 Aufgehoben durch XX. Nachtrag vom 23. August 2022, nGS 2022-050.
 Geändert durch VI. Nachtrag vom 8. September 2015, nGS 2016-011.
 Geändert durch XIX. Nachtrag vom 19. Oktober 2021, nGS 2021-087.
-Eingefügt durch IV. Nachtrag vom 9. Dezember 2014, nGS 2015-036.
+Geändert durch XXXI. Nachtrag vom 23. Februar 2026, nGS 2026-011.
 Eingefügt durch IX. Nachtrag vom 20. Juni 2017, nGS 2017-048.
 Eingefügt durch XI. Nachtrag vom 12. Dezember 2017, nGS 2018-023.
 Eingefügt durch XIII. Nachtrag vom 14. August 2018, nGS 2018-066.
@@ -654,7 +666,7 @@ Plätze
 117
 75
 100
-32
+35
 9
 7
 52
@@ -741,7 +753,7 @@ Thal
 Mörschwil
 Rorschach
 
-56
+64
 31
 49
 42
@@ -753,7 +765,7 @@ Geändert durch XII. Nachtrag vom 6. März 2018, nGS 2018-035.
 Geändert durch XXVII. Nachtrag vom 3. September 2024, nGS 2024-032.
 Geändert durch XXV. Nachtrag vom 29. November 2023, nGS 2023-073.
 Geändert durch XXIX. Nachtrag vom 1. September 2025, nGS 2025-035.
-Geändert durch XIX. Nachtrag vom 19. Oktober 2021, nGS 2021-087.
+Geändert durch XXXI. Nachtrag vom 23. Februar 2026, nGS 2026-011.
 Geändert durch XV. Nachtrag vom 29. Oktober 2019, nGS 2019-080.
 Geändert durch XVI. Nachtrag vom 3. März 2020, nGS 2020-006.
 Geändert durch XXX. Nachtrag vom 8. Dezember 2025, nGS 2025-074.
@@ -792,7 +804,7 @@ Altensteig Pflege und Wohnen
 3.122
 Alters- und Pflegeheim Fahr
 3.138
-Alters- und Pflegezentrum Zehntfeld
+Zentrum Zehntfeld
 3.149
 Verein RHYBOOT
 3.1510
@@ -834,7 +846,7 @@ Geändert durch X. Nachtrag vom 12. September 2017, nGS 2017-065.
 Geändert durch XXV. Nachtrag vom 29. November 2023, nGS 2023-073.
 Geändert durch XXVI. Nachtrag vom 5. März 2024, nGS 2024-007.
 Geändert durch XIII. Nachtrag vom 14. August 2018, nGS 2018-066.
-Geändert durch XXX. Nachtrag vom 8. Dezember 2025, nGS 2025-074.
+Geändert durch XXXI. Nachtrag vom 23. Februar 2026, nGS 2026-011.
 Eingefügt durch XVIII. Nachtrag vom 25. Mai 2021, nGS 2021-044.
 Eingefügt durch XXX. Nachtrag vom 8. Dezember 2025, nGS 2025-074.
 
@@ -1307,6 +1319,8 @@ Wohn- und Pflegeheim Lindenbaum
 Casa Solaris
 8.1610
 Stiftung Heimstätten Wil
+8.1711
+Quartierzentrum City, Thurvita AG
 
 1
 2
@@ -1318,6 +1332,7 @@ Stiftung Heimstätten Wil
 8
 9
 10
+11
 
 Standort
 
@@ -1357,11 +1372,13 @@ Wil
 Züberwangen
 Niederuzwil
 Wil
+Wil
 
 15
 46
 40
 18
+15
 
 Geändert durch XXIX. Nachtrag vom 1. September 2025, nGS 2025-035.
 Geändert durch XV. Nachtrag vom 29. Oktober 2019, nGS 2019-080.
@@ -1373,3 +1390,4 @@ Aufgehoben durch XVII. Nachtrag vom 26. Januar 2021, nGS 2021-024.
 Geändert durch II. Nachtrag vom 4. Februar 2014, nGS 2014-032.
 Eingefügt durch X. Nachtrag vom 12. September 2017, nGS 2017-065.
 Eingefügt durch XXVIII. Nachtrag vom 26. November 2024, nGS 2024-053.
+Eingefügt durch XXXI. Nachtrag vom 23. Februar 2026, nGS 2026-011.
