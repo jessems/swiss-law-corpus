@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "770.1"
 title: "Energiegesetz"
 lang: "de"
-version: "2023-06-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/770.1/versions/7755/show_as_json"
+version: "2026-04-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/770.1/versions/8492/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5912"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Energiegesetz
 
 (EnGe)
 
-vom 09.06.2000 (Fassung in Kraft getreten am 01.06.2023)
+vom 09.06.2000 (Fassung in Kraft getreten am 01.04.2026)
 
 Der Grosse Rat des Kantons Freiburg
 
@@ -145,6 +145,20 @@ beschliesst:
 <sup>2</sup> Zu diesem Zweck kann es die nötigen Auskünfte und Dokumente verlangen.
 
 <sup>3</sup> Die Mitarbeiterinnen und Mitarbeiter des Amtes und die von diesem beauftragten Personen sind verpflichtet, das Amtsgeheimnis zu wahren und die Regeln des Datenschutzes zu beachten; das Fabrikations- und Geschäftsgeheimnis bleibt in jedem Fall gewahrt.
+
+###### Art. 10a Informationen über die thermischen Netze
+
+<sup>1</sup> Die Betreiber von thermischen Netzen auf dem Kantonsgebiet, die mehr als fünf Gebäude versorgen, sind verpflichtet, folgende Informationen ständig nachzuführen:
+
+- a) die Menge der thermischen Endenergie, die über das bestehende oder demnächst fertiggestellte Verbundnetz geliefert wird;
+- b) den Prozentsatz dieser Energie, der aus erneuerbaren Energiequellen, Abwärme und fossilen Energieträgern stammt;
+- c) die verwendeten Energieträger;
+- d) die Produktionsstandorte;
+- e) die Anzahl der Anschlüsse pro Netz.
+
+<sup>2</sup> Sie veröffentlichen die Informationen des Vorjahres bis zum 30. Juni des laufenden Kalenderjahres.
+
+<sup>3</sup> Sie übermitteln diese Informationen kostenlos jeweils zum Zeitpunkt der Rechnungsstellung für jede Endverbrauchsstelle einzeln gemäss den für diese geltenden Vertragsbedingungen.
 
 # 3 Rationelle und sparsame Energienutzung
 
@@ -430,6 +444,7 @@ BL/AGS 2000 f 400 / d 373
 | 10.02.2023 | Art. 15a Abs. 1 | geändert | 01.06.2023 | 2023_015 |
 | 10.02.2023 | Art. 15a Abs. 4 | geändert | 01.06.2023 | 2023_015 |
 | 10.02.2023 | Art. 15a Abs. 6 | eingefügt | 01.06.2023 | 2023_015 |
+| 11.02.2026 | Art. 10a | eingefügt | 01.04.2026 | 2026_012 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -448,6 +463,7 @@ BL/AGS 2000 f 400 / d 373
 | Art. 8 | geändert | 15.05.2013 | 01.08.2013 | 2013_033 |
 | Art. 9 | geändert | 15.05.2013 | 01.08.2013 | 2013_033 |
 | Art. 10 | geändert | 15.11.2000 | 01.07.2001 | AGS 2000 d 674 |
+| Art. 10a | eingefügt | 11.02.2026 | 01.04.2026 | 2026_012 |
 | Art. 11a | eingefügt | 15.05.2013 | 01.08.2013 | 2013_033 |
 | Art. 11b | eingefügt | 27.06.2019 | 01.01.2020 | 2019_059 |
 | Art. 13 | geändert | 15.05.2013 | 01.08.2013 | 2013_033 |
