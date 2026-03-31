@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "182.41"
 title: "Anstellungsordnung der Römisch-katholischen Körperschaft des Kantons Zürich"
 lang: "de"
-version: "2023-10-01"
-source: "https://zh.odat.ch/cc/182.41-123.html"
+version: "2026-04-01"
+source: "https://zh.odat.ch/cc/182.41-132.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23961"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -34,7 +34,7 @@ Die Römisch-katholische Körperschaft des Kantons Zürich, ihre Institutionen, 
 
 ###### § 1 Geltungsbereich
 
-<sup>1</sup> Die Anstellungsordnung regelt verbindlich das Arbeitsverhältnis der voll- und teilzeitlichen Angestellten, (…) eingeschlossen die gemäss dem Reglement über die Neuwahl von Pfarrern[^2] von der Kirchgemeinde gewählten Pfarrer, Diakone mit Gemeindeleitungsfunktion und Pfarreibeauftragten.[^3]
+<sup>1</sup> Die Anstellungsordnung regelt verbindlich das Arbeitsverhältnis der voll- und teilzeitlichen Angestellten, die befristet oder unbefristet im Dienste der Körperschaft, einer Kirchgemeinde oder eines Zweckverbandes stehen, eingeschlossen die gemäss dem Reglement über die Neuwahl von Pfarrern[^2] von der Kirchgemeinde gewählten Pfarrer, Diakone mit Gemeindeleitungsfunktion und Pfarreibeauftragten.[^3]
 
 <sup>2</sup> Weitere kirchliche Institutionen können mit Zustimmung des Synodalrates diese Anstellungsordnung für ihre Angestellten als verbindlich erklären.
 
@@ -52,13 +52,21 @@ Enthalten diese Verordnung und die zugehörigen Vollzugsverordnungen keine auf d
 
 <sup>3</sup> Die abweichenden Regelungen beschränken sich auf folgende Sachgebiete: Anstellung oder Wahl, Aufsicht, Lohn, Arbeitszeit.
 
-###### § 4 Anstellungsinstanz
+###### § 4[^6] Anstellungsinstanz
 
 <sup>1</sup> Anstellungsinstanzen sind der Synodalrat bzw. die Kirchenpflegen. Bei Institutionen und Zweckverbänden erfolgt die Anstellung durch die zuständige Trägerschaft nach deren Reglementen.
 
-<sup>2</sup> Der Synodalrat kann ihre Anstellungsbefugnisse der Generalsekretärin bzw. dem Generalsekretär oder den Kommissionen der Dienststellen übertragen.
+<sup>2</sup> Der Synodalrat kann seine Anstellungsbefugnisse der Generalsekretärin bzw. dem Generalsekretär oder den zuständigen Gremien der Dienststellen übertragen.
 
-<sup>3</sup> Priester und Diakone sowie Angestellte im Verkündigungsdienst werden im Einvernehmen mit der zuständigen kirchlichen Instanz angestellt.
+###### § 4a[^7] Allgemeine Voraussetzungen einer Anstellung im Verkündigungsdienst
+
+<sup>1</sup> Von den Angestellten im Verkündigungsdienst wird eine positive Grundhaltung und Offenheit gegenüber der Botschaft des Evangeliums und die Bereitschaft vorausgesetzt, den christlichen Charakter der Einrichtung zu achten und dazu beizutragen, ihn im eigenen Aufgabenfeld zur Geltung zu bringen.
+
+<sup>2</sup> Für die Anstellung im Verkündigungsdienst bleibt der Kernbereich der privaten Lebensgestaltung unbeachtet. Das Beziehungsleben, die sexuelle Orientierung und Lebensführung, insbesondere die Intimsphäre, bleiben rechtlichen Bewertungen entzogen und bilden kein Anstellungskriterium. Besondere kirchliche Voraussetzungen an Priester und Diakone sowie Ordensangehörige bleiben hiervon unberührt.
+
+<sup>3</sup> Priester und Diakone sowie weitere Angestellte im Verkündigungsdienst werden im Einvernehmen mit der zuständigen kirchlichen Instanz angestellt. Die Verantwortung für die Verkündigung liegt bei der zuständigen kirchlichen Instanz.
+
+<sup>4</sup> Für den Verkündigungsdienst können in der Regel nur Personen angestellt werden, die der römisch-katholischen Kirche angehören (staatskirchenrechtliche Mitgliedschaft).
 
 ###### § 5 Aufsicht
 
@@ -84,7 +92,7 @@ Offene Stellen sind in der Regel öffentlich auszuschreiben.
 
 <sup>3</sup> Arbeitsverhältnisse von privatrechtlichen Arbeitgebern werden durch Vertrag begründet.
 
-###### § 8a[^6] Privatauszug aus dem Strafregister und Sonderprivatauszug
+###### § 8a[^8] Privatauszug aus dem Strafregister und Sonderprivatauszug
 
 <sup>1</sup> Die Anstellung erfolgt unter der Voraussetzung, dass die Bewerberinnen und Bewerber der Anstellungsinstanz einen Privatauszug aus dem Strafregister einreichen.
 
@@ -92,7 +100,7 @@ Offene Stellen sind in der Regel öffentlich auszuschreiben.
 
 <sup>3</sup> Angestellte in seelsorgerlicher, erzieherischer oder betreuender Funktion müssen mindestens alle fünf Jahre einen aktuellen Privatauszug aus dem Strafregister und Sonderprivatauszug einreichen.
 
-###### § 8b[^6] Vorgehen bei Verurteilungen
+###### § 8b[^8] Vorgehen bei Verurteilungen
 
 <sup>1</sup> Erhält die Anstellungsinstanz Kenntnis von einer Verurteilung wegen eines Verbrechens oder eines Vergehens, welche die Vertrauenswürdigkeit der Bewerberin oder des Bewerbers oder der angestellten Person schwer beeinträchtigt, kann die Anstellungsinstanz die Anstellung verweigern oder ein bestehendes Arbeitsverhältnis auflösen.
 
@@ -100,7 +108,7 @@ Offene Stellen sind in der Regel öffentlich auszuschreiben.
 
 <sup>3</sup> Für die Auflösung bestehender Arbeitsverhältnisse bei einer Verurteilung wegen eines Verbrechens oder Vergehens gelten §§ 14 ff. sinngemäss.
 
-###### § 8c[^7] Richtlinien zur strukturellen Prävention von Machtmissbrauch
+###### § 8c[^9] Richtlinien zur strukturellen Prävention von Machtmissbrauch
 
 <sup>1</sup> Die Angestellten sind dem Verhaltenskodex zum Umgang mit Macht im Bistum Chur zur Prävention von spirituellem Missbrauch und sexueller Ausbeutung verpflichtet.
 
@@ -142,19 +150,19 @@ Angestellte können unter Wahrung einer angemessenen Frist an einen anderen Arbe
 
 ###### § 14 Beendigungsgründe
 
-<sup>1</sup> Das Arbeitsverhältnis endet durch:[^8]
+<sup>1</sup> Das Arbeitsverhältnis endet durch:[^10]
 
 - a. Kündigung,
 - b. fristlose Auflösung aus wichtigen Gründen gemäss § 18,
 - c. Beendigung im gegenseitigen Einvernehmen gemäss § 19,
 - d. Beendigung infolge Invalidität gemäss § 20,
-- e. vorzeitiger Altersrücktritt gemäss § 20 a,
+- e. vorzeitigen Altersrücktritt gemäss § 20 a,
 - f. Erreichen der Altersgrenze gemäss § 20 b Abs. 1 und 3,
 - g. Verzicht auf Wiederwahl oder Nichtwiederwahl bei Ablauf der Amtsdauer gemäss § 20 c,
 - h. Ablauf einer befristeten Anstellung gemäss § 21,
 - i. Tod.
 
-<sup>2</sup> Der sachlich begründete Entzug der kirchlichen Ernennung oder der Missio canonica hat, sofern diese für die Anstellung erforderlich sind und vor dem Entzug eine Anhörung durch den Bischof oder seinen Personalverantwortlichen stattfand (rechtliches Gehör), zwingend die Kündigung des Arbeitsverhältnisses zur Folge.
+<sup>2</sup> ...[^11]
 
 ###### § 15 Kündigungsfristen und Kündigungstermine
 
@@ -168,17 +176,41 @@ Angestellte können unter Wahrung einer angemessenen Frist an einen anderen Arbe
 
 <sup>3</sup> Die Kündigungsfrist kann im gegenseitigen Einvernehmen verkürzt oder verlängert werden.
 
-###### § 16 Kündigungsschutz
+###### § 16[^6] Kündigungsvoraussetzungen und -verfahren
 
-<sup>1</sup> Die Kündigung wird durch die Anstellungsinstanz schriftlich und begründet mitgeteilt.
+<sup>1</sup> Die Kündigung durch die Anstellungsinstanz darf nicht missbräuchlich sein und setzt einen sachlich zureichenden Grund voraus. Der Tatbestand der missbräuchlichen Kündigung richtet sich nach den Bestimmungen des Obligationenrechts über die missbräuchliche Kündigung.
 
-<sup>2</sup> Bei der Kündigung von Mitarbeitenden im Verkündigungsdienst ist die schriftliche Stellungnahme der kirchlichen Instanzen einzuholen.
+<sup>2</sup> Erweist sich die Kündigung als missbräuchlich oder sachlich nicht gerechtfertigt und wird die oder der Angestellte nicht wieder eingestellt, bemisst sich die Entschädigung nach den Bestimmungen des Obligationenrechts über die missbräuchliche Kündigung.
 
-<sup>3</sup> Die Kündigung durch die Anstellungsinstanz darf nicht missbräuchlich sein und setzt einen sachlich zureichenden Grund voraus. Der Tatbestand der missbräuchlichen Kündigung richtet sich nach den Bestimmungen des Obligationenrechts[^4].
+<sup>3</sup> Vor dem Erlass einer Kündigung ist die oder der Betroffene anzuhören (rechtliches Gehör).
 
-<sup>4</sup> Erweist sich die Kündigung als missbräuchlich oder sachlich nicht gerechtfertigt und wird der oder die Angestellte nicht wieder eingestellt, so bemisst sich die Entschädigung nach den Bestimmungen des Obligationenrechts[^4] über die missbräuchliche Kündigung.
+<sup>4</sup> Die Kündigung wird durch die Anstellungsinstanz in einer schriftlichen, begründeten und mit einer Rechtsmittelbelehrung versehenen Verfügung mitgeteilt.
 
-<sup>5</sup> Vor dem Erlass einer Kündigung ist der oder die Betroffene anzuhören.
+###### § 16a[^7] Besondere Kündigungsbestimmungen für Angestellte im Verkündigungsdienst
+
+<sup>1</sup> Die Anstellungsinstanz holt vor der Kündigung von Angestellten im Verkündigungsdienst die schriftliche Stellungnahme der zuständigen kirchlichen Instanz ein.
+
+<sup>2</sup> Das rechtliche Gehör wird bei Angestellten im Verkündigungsdienst von der Anstellungsinstanz oder bei gewählten Pfarrern und Pfarreibeauftragten vom Synodalrat zusammen mit der zuständigen kirchlichen Instanz wahrgenommen.
+
+<sup>3</sup> Die zuständige kirchliche Instanz kann der Anstellungsinstanz die Kündigung von Angestellten im Verkündigungsdienst beantragen. Dazu hat sie sachliche Kündigungsgründe gemäss § 16 b schriftlich darzulegen, insbesondere bei Verletzungen theologischer oder kirchenrechtlicher Vorgaben. Bei gewählten Pfarrern und Pfarreibeauftragten sind wichtige Gründe gemäss § 18 Abs. 4 darzulegen.
+
+<sup>4</sup> Wenn die Anstellungsinstanz oder bei gewählten Pfarrern und Pfarreibeauftragten der Synodalrat den Antrag auf Kündigung ablehnt, muss die Ablehnung begründet in einer beschwerdefähigen Verfügung mitgeteilt werden.
+
+<sup>5</sup> Bei Angestellten im Verkündigungsdienst führt der Austritt aus der Kirche (staatskirchenrechtlicher Austritt) in der Regel zur Beendigung des Anstellungsverhältnisses. Von einer Beendigung kann abgesehen werden, wenn Gründe des Einzelfalls dies als unangemessen erscheinen lassen.
+
+###### § 16b[^7] Kündigungsgründe
+
+<sup>1</sup> Sachlich zureichende Kündigungsgründe sind insbesondere:
+
+- a. mangelhalte Leistung oder unbefriedigendes Verhalten,
+- b. organisatorische oder wirtschaftliche Gründe,
+- c. langandauernde Arbeitsunfähigkeit wegen Krankheit oder Unfall.
+
+<sup>2</sup> Bezüglich des unbefriedigenden Verhaltens richten sich die sachlichen Kündigungsgründe in erster Linie auf das Verhalten im Dienst. Ausserdienstliches Verhalten ist rechtlich nur bedeutsam, wenn es öffentlich wahrnehmbar ist, grundlegende Werte der katholischen Kirche verletzt und dadurch deren Glaubwürdigkeit beeinträchtigt.
+
+<sup>3</sup> Für die Kündigung von Angestellten im Verkündigungsdienst bleibt der Kernbereich der privaten Lebensgestaltung unbeachtet. Das Beziehungsleben, die sexuelle Orientierung und Lebensführung, insbesondere die Intimsphäre, bleiben rechtlichen Bewertungen entzogen und bilden kein Kündigungskriterium. Besondere kirchliche Voraussetzungen an Priester und Diakone sowie Ordensangehörige bleiben hiervon unberührt.
+
+<sup>4</sup> Die Treuepflicht (Art. 321 a OR[^4]) gilt nicht nur gegenüber der anstellenden Instanz, sondern auch gegenüber der römisch-katholischen Kirche insgesamt. Verletzungen der Treuepflicht können unter Wahrung des Verhältnismässigkeitsprinzips zu einer Kündigung des Arbeitsverhältnisses führen.
 
 ###### § 17 Kündigung zur Unzeit
 
@@ -200,17 +232,17 @@ Angestellte können unter Wahrung einer angemessenen Frist an einen anderen Arbe
 
 Das Arbeitsverhältnis kann mit schriftlicher Vereinbarung im gegenseitigen Einvernehmen abweichend von den Bestimmungen dieser Anstellungsordnung beendet werden.
 
-###### § 20[^8] Beendigung infolge Invalidität
+###### § 20[^10] Beendigung infolge Invalidität
 
 Der Synodalrat regelt das Verfahren bei Beendigung des Arbeitsverhältnisses infolge Invalidität.
 
-###### § 20a[^9] Vorzeitiger Altersrücktritt
+###### § 20a[^12] Vorzeitiger Altersrücktritt
 
 <sup>1</sup> Angestellte können gemäss den Bestimmungen des Reglements der Pensionskasse einen vorzeitigen Altersrücktritt erklären. Damit verbundene vorsorgerechtliche Leistungen richten sich nach dem Reglement der Vorsorgeeinrichtung.
 
 <sup>2</sup> Der vorzeitige Altersrücktritt ist unter Einhaltung der Kündigungsfristen und der Kündigungstermine zu erklären.
 
-###### § 20b[^9] Erreichen der Altersgrenze
+###### § 20b[^12] Erreichen der Altersgrenze
 
 <sup>1</sup> Das Arbeitsverhältnis endet unter Vorbehalt von Abs. 3 und § 20 c grundsätzlich am Ende des Monats, in dem die Angestellten das 65. Altersjahr vollenden, ohne Kündigung.
 
@@ -218,7 +250,7 @@ Der Synodalrat regelt das Verfahren bei Beendigung des Arbeitsverhältnisses inf
 
 <sup>3</sup> Das Arbeitsverhältnis eines Priesters endet am Ende des Monats, in dem er das 70. Altersjahr vollendet, ohne Kündigung. Wird er weiterbeschäftigt, müssen eine neue, befristete Anstellungsverfügung und ein neues Pflichtenheft erstellt werden.
 
-###### § 20c[^9] Verzicht auf Wiederwahl oder Nichtwiederwahl bei Ablauf der Amtsdauer
+###### § 20c[^12] Verzicht auf Wiederwahl oder Nichtwiederwahl bei Ablauf der Amtsdauer
 
 <sup>1</sup> Das Arbeitsverhältnis der auf Amtsdauer gewählten Pfarrer und Pfarreibeauftragten endet mit dem Tag des Ablaufs der Amtsdauer (30. Juni) ohne Kündigung.
 
@@ -348,7 +380,7 @@ Die Angestellten haben sich rechtmässig zu verhalten, die Anliegen der Menschen
 
 <sup>2</sup> Diese Verpflichtung bleibt nach Beendigung des Arbeitsverhältnisses bestehen.
 
-###### § 40a[^10] Seelsorgegeheimis
+###### § 40a[^13] Seelsorgegeheimis
 
 <sup>1</sup> Das Seelsorgegeheimnis umfasst die Verschwiegenheitspflicht bei Geheimnissen, die Seelsorgerinnen und Seelsorgern und ihren Hilfspersonen aufgrund ihres Berufs anvertraut worden sind. Eine Offenlegung ist nur bei ausdrücklicher Entbindung gestattet.
 
@@ -356,7 +388,7 @@ Die Angestellten haben sich rechtmässig zu verhalten, die Anliegen der Menschen
 
 <sup>3</sup> Das Gremium entbindet die Seelsorgerin oder den Seelsorger auf deren oder dessen Gesuch hin vom Seelsorgegeheimnis, wenn ein überwiegendes Interesse an der Offenlegung besteht. Ein überwiegendes Interesse an der Offenlegung besteht insbesondere, wenn die ernsthafte Gefahr besteht, dass die anvertrauende Person sich selbst oder Dritte gefährdet oder eine Straftat begeht, mit der sie jemanden körperlich, seelisch oder materiell schwer schädigt.
 
-###### § 40b[^11] Geschenkannahmeverbot
+###### § 40b[^14] Geschenkannahmeverbot
 
 <sup>1</sup> Angestellte dürfen keine Geschenke oder andere Vergünstigungen, die im Zusammenhang mit ihrer dienstlichen Stellung stehen oder stehen könnten, für sich oder andere annehmen oder sich versprechen lassen.
 
@@ -406,7 +438,7 @@ Der Synodalrat regelt die Modalitäten der vorgeschriebenen, erwünschten und fr
 
 ###### § 47 Ferien
 
-<sup>1</sup> Den voll- und teilzeitbeschäftigten Angestellten steht im Kalenderjahr folgender Ferienanspruch zu:[^12] bis und mit dem Kalenderjahr, in dem sie das 59. Altersjahr vollenden: 5 Wochen ab dem Kalenderjahr, in dem sie das 60. Altersjahr vollenden: 6 Wochen
+<sup>1</sup> Den voll- und teilzeitbeschäftigten Angestellten steht im Kalenderjahr folgender Ferienanspruch zu:[^15] bis und mit dem Kalenderjahr, in dem sie das 59. Altersjahr vollenden: 5 Wochen ab dem Kalenderjahr, in dem sie das 60. Altersjahr vollenden: 6 Wochen
 
 <sup>2</sup> Der Synodalrat regelt den Vollzug.
 
@@ -448,7 +480,7 @@ Die Angestellten werden im Rahmen der gesetzlichen Bestimmungen auf Kosten der A
 
 ###### § 53 Lohnfortzahlung bei Krankheit und Unfall
 
-<sup>1</sup> Dienstaussetzungen wegen Krankheit und Unfall im Sinne des Bundesgesetzes über die Unfallversicherung[^13] werden hinsichtlich der Lohnzahlung gleich behandelt.
+<sup>1</sup> Dienstaussetzungen wegen Krankheit und Unfall im Sinne des Bundesgesetzes über die Unfallversicherung[^16] werden hinsichtlich der Lohnzahlung gleich behandelt.
 
 <sup>2</sup> Den Angestellten wird im ersten und zweiten Dienstjahr der Lohn unabhängig des Grades der Arbeitsverhinderung wie folgt ausgerichtet:
 
@@ -461,7 +493,7 @@ Die Angestellten werden im Rahmen der gesetzlichen Bestimmungen auf Kosten der A
 
 <sup>4</sup> Der Lohn kann gekürzt werden, wenn der Unfall oder die Krankheit, welche die Arbeitsunfähigkeit verursachten, von der betroffenen Person absichtlich oder grobfahrlässig herbeigeführt worden oder die Folge einer ausserberuflich bewusst eingegangenen, besonderen Gefährdung ist.
 
-###### § 53a[^14] Verhältnis Lohnfortzahlung und Taggeld
+###### § 53a[^17] Verhältnis Lohnfortzahlung und Taggeld
 
 Übersteigt das ausbezahlte Taggeld den Betrag der Lohnfortzahlung gemäss § 53, so ist der oder dem Angestellten mindestens das volle Taggeld auszurichten.
 
@@ -529,7 +561,7 @@ Streitigkeiten aus privatrechtlichen Arbeitsverhältnissen entscheidet das Zivil
 
 ###### § 65[^3] Rechtsmittel
 
-Soweit diese Anstellungsordnung nichts Abweichendes regelt, richtet sich das Verfahren des Weiterzugs von personalrechtlichen Entscheiden durch das Personal nach dem Verwaltungsrechtspflegegesetz[^15].
+Soweit diese Anstellungsordnung nichts Abweichendes regelt, richtet sich das Verfahren des Weiterzugs von personalrechtlichen Entscheiden durch das Personal nach dem Verwaltungsrechtspflegegesetz[^18].
 
 # 8. Übergangs- und Schlussbestimmungen
 
@@ -594,13 +626,16 @@ Diese Anstellungsordnung ersetzt jene vom 23. Mai 1996. Sie tritt am 1. Januar 2
 [^3]: Fassung gemäss B vom 11. April 2019 (OS 74, 454; ABl 2019-05-03). In Kraft seit 1. September 2019.
 [^4]: SR 220.
 [^5]: Fassung gemäss B vom 1. Dezember 2022 (OS 78, 128 ABl 2022-12-16). In Kraft seit 1. August 2023.
-[^6]: Eingefügt durch B vom 7. November 2019 (OS 75, 102; ABl 2019-11-22). In Kraft seit 1. Januar 2020.
-[^7]: Eingefügt durch B vom 22. Juni 2023 (OS 78, 421; ABl 2023-07-14). In Kraft seit 1. Oktober 2023.
-[^8]: Fassung gemäss B vom 1. Dezember 2022 (OS 78, 126; ABl 2022-12-16). In Kraft seit 1. April 2023.
-[^9]: Eingefügt durch B vom 1. Dezember 2022 (OS 78, 126; ABl 2022-12-16). In Kraft seit 1. April 2023.
-[^10]: Eingefügt durch B vom 5. November 2020 (OS 76, 31; ABl 2020-11-20). In Kraft seit 1. März 2021.
-[^11]: Nummerierung gemäss B vom 5. November 2020 (OS 76, 31; ABl 2020-11-20). In Kraft seit 1. März 2021.
-[^12]: Fassung gemäss B vom 7. Dezember 2017 (OS 73, 163; ABl 2018-01-05). In Kraft seit 1. Januar 2019.
-[^13]: SR 832.20.
-[^14]: Eingefügt durch B vom 11. April 2019 (OS 74, 454; ABl 2019-05-03). In Kraft seit 1. September 2019.
-[^15]: LS 175.2.
+[^6]: Fassung gemäss B vom 4. Dezember 2025 (OS 81, 82; ABl 2026-01-09). In Kraft seit 1. April 2026.
+[^7]: Eingefügt durch B vom 4. Dezember 2025 (OS 81, 82; ABl 2026-01-09). In Kraft seit 1. April 2026.
+[^8]: Eingefügt durch B vom 7. November 2019 (OS 75, 102; ABl 2019-11-22). In Kraft seit 1. Januar 2020.
+[^9]: Eingefügt durch B vom 22. Juni 2023 (OS 78, 421; ABl 2023-07-14). In Kraft seit 1. Oktober 2023.
+[^10]: Fassung gemäss B vom 1. Dezember 2022 (OS 78, 126; ABl 2022-12-16). In Kraft seit 1. April 2023.
+[^11]: Aufgehoben durch B vom 4. Dezember 2025 (OS 81, 82; ABl 2026-01-09). In Kraft seit 1. April 2026.
+[^12]: Eingefügt durch B vom 1. Dezember 2022 (OS 78, 126; ABl 2022-12-16). In Kraft seit 1. April 2023.
+[^13]: Eingefügt durch B vom 5. November 2020 (OS 76, 31; ABl 2020-11-20). In Kraft seit 1. März 2021.
+[^14]: Nummerierung gemäss B vom 5. November 2020 (OS 76, 31; ABl 2020-11-20). In Kraft seit 1. März 2021.
+[^15]: Fassung gemäss B vom 7. Dezember 2017 (OS 73, 163; ABl 2018-01-05). In Kraft seit 1. Januar 2019.
+[^16]: SR 832.20.
+[^17]: Eingefügt durch B vom 11. April 2019 (OS 74, 454; ABl 2019-05-03). In Kraft seit 1. September 2019.
+[^18]: LS 175.2.
