@@ -1,174 +1,108 @@
 ---
 jurisdiction: "NE"
 number: "410.105"
-title: "Arrêté concernant le subventionnement des classes dans la scolarité obligatoire"
+title: "Arrêté sur le subventionnement des périodes d’enseignement et le financement des mesures d’appui dispensées par les cercles scolaires de la scolarité obligatoire"
 lang: "fr"
-version: "2025-05-27"
-source: "https://www.lexfind.ch/tolv/254284/fr"
+version: "2026-04-01"
+source: "https://rsn.ne.ch/DATA/program/books/rsne/htm/410.105.htm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11390"
-format: "pdf"
+format: "portal-html"
 ---
 
-410.105
-17
-octobre
-2012
+17 octobre 2012
 
-Arrêté
-concernant le subventionnement des classes dans la
-scolarité obligatoire
+Arrêté sur le subventionnement des périodes d’enseignement et le financement des mesures d’appui dispensées par les cercles scolaires de la scolarité obligatoire[^1]
 
-Etat au
-27 mai 2025
+[^2]
+
+Etat au 1<sup>er</sup> avril 2026
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
-vu la loi sur l'organisation scolaire (LOS), du 28 mars 19841);
-vu la loi concernant les autorités scolaires (LAS), du 18 octobre 19832);
-sur la proposition du conseiller d'Etat, chef du Département de l'éducation, de la
-culture et des sports (ci-après: le département),
+
+vu la loi sur l'organisation scolaire (LOS), du 28 mars 1984[^3];
+
+vu la loi concernant les autorités scolaires (LAS), du 18 octobre 1983[^4];
+
+sur la proposition du conseiller d'Etat, chef du Département de l'éducation, de la culture et des sports (ci-après: le département),
+
 arrête:
 
-But
+###### Article premier But
 
-Article premier Le présent arrêté fixe le subventionnement des classes de
-l'enseignement obligatoire.
+Le présent arrêté fixe le subventionnement des classes de l'enseignement obligatoire.
 
-Principes
+###### Art. 2[^5] Principes
 
-Art. 23) 1Le Département de la formation et des finances (ci-après: le
-département) fixe les modalités de calcul permettant de définir le nombre de
-classes qui sera autorisé et subventionné dans les cycles 1, 2 et 3 de la scolarité
-obligatoire.
-2
+<sup>1</sup> Le département en charge de la formation (ci-après : le département) fixe les modalités de calcul permettant de définir le nombre de classes qui sera autorisé et subventionné dans les cycles 1, 2 et 3 de la scolarité obligatoire.
 
-Les classes de l'enseignement spécialisé des écoles publiques ainsi que les
-classes des établissements spécialisés pour enfants et adolescents font l'objet
-de dispositions d'organisation particulières.
-3
+<sup>2</sup> *Abrogé.*
 
-En règle générale, le département n'accorde pas de subvention pour les
-périodes d'enseignement qui dépassent les normes fixées aux articles 3 et
-suivants.
-Modalités de
-calcul
+<sup>3</sup> En règle générale, le département n'accorde pas de subvention pour les périodes d'enseignement qui dépassent les normes fixées aux articles 3 et suivants.
 
-Art. 3 Le nombre de classes pris en considération pour l'organisation de
-l'année scolaire à venir et le subventionnement des charges qui en résulte sont
-définis, par cercle scolaire, par l'addition d'une enveloppe de base et d'une
-enveloppe complémentaire.
+###### Art. 3 Modalités de – calcul
 
-Enveloppe de
-base
+Le nombre de classes pris en considération pour l'organisation de l'année scolaire à venir et le subventionnement des charges qui en résulte sont définis, par cercle scolaire, par l'addition d'une enveloppe de base et d'une enveloppe complémentaire.
 
-Art. 4
-cycle.
+###### Art. 4
 
-1
+<sup>1</sup> L'enveloppe de base se compose de l'addition des trois enveloppes de cycle.
 
-L'enveloppe de base se compose de l'addition des trois enveloppes de
+*Enveloppe de*
 
-2
+*base*
 
-Une enveloppe de cycle donne le nombre de classes de formation régulière qui
-sera attribué au cycle concerné.
-3
+<sup>2</sup> Une enveloppe de cycle donne le nombre de classes de formation régulière qui sera attribué au cycle concerné.
 
-Les enveloppes de cycle sont calculées en divisant le nombre d'élèves par:
+<sup>3</sup> Les enveloppes de cycle sont calculées en divisant le nombre d'élèves par:
 
-a) 18 pour le cycle 1;
-FO 2012 No 42
-1
-RSN 410.10
-2
-RSN 410.23
-3) La désignation du département a été adaptée en application de l'article 12 de l'A fixant les
-attributions et l'organisation des départements et de la chancellerie d'État, du 26 juillet 2013
-(FO 2013 N° 31) et de l’A portant modification de l’A fixant les attributions et l'organisation des
-départements et de la chancellerie d'État, du 27 mai 2025 (FO 2025 N° 23), avec effet
-immédiat.
+- a) 18 pour le cycle 1;
+- b) 19 pour le cycle 2;
+- c) 20 pour le cycle 3.
 
-1
+<sup>4</sup> Sous réserve de la neutralité des coûts, un transfert de classes d'une enveloppe de cycle à une autre est envisageable d'entente avec le département.
 
-410.105
-b) 19 pour le cycle 2;
-c) 20 pour le cycle 3.
-4
+###### Art. 5[^6] Enveloppe – complémentaire
 
-Sous réserve de la neutralité des coûts, un transfert de classes d'une enveloppe
-de cycle à une autre est envisageable d'entente avec le département.
-Enveloppe
-complémentaire
+<sup>1</sup> L'enveloppe complémentaire comprend:
 
-Art. 5
+- a) les périodes allouées aux mesures ordinaires de soutien (MO) et aux mesures ordinaires de pédagogie spécialisée (MOPS) d’enseignement;
+- b) les périodes d’enseignement pour renforcer l’encadrement des classes à plusieurs ordres ou à effectifs élevés pour les années 1 à 8;
+- c) les mesures d’appui pour renforcer l’encadrement des classes lorsque la composition de celles-ci le justifie;
+- d) les périodes d'activités complémentaires facultatives mises en place pour les années 9 à 11.
 
-1
+<sup>2</sup> Le service en charge de l’enseignement obligatoire (ci-après: le service) détermine:
 
-L'enveloppe complémentaire comprend:
+- a) le nombre de périodes de MO et de MOPS d’enseignement, attribué à chaque centre scolaire, qui est calculé sur la base d’un taux d’encadrement fixé par le département et multiplié par le nombre d’élèves à la rentrée scolaire selon les statistiques éditées au 15 octobre par le service;
+- b) dans le cadre d’une directive, les modalités d’attribution et de mise en œuvre des autres mesures de l’enveloppe complémentaire.
 
-a) les périodes pour les classes d’accueil;
-b) les périodes de soutien langagier;
-c) les périodes de soutien pédagogique;
-d) les périodes de soutien par le mouvement;
-e) l'appui dans les classes à plusieurs ordres pour les années 1 à 8;
-f) les périodes d'options spécifiques de la 11e année;
-g) et les périodes d'activités complémentaires facultatives (ACF) mises en place
-pour les années 9 à 11.
-2
+###### Art. 6[^7] Ressources – supplémentaires
 
-L'appui et les périodes spéciales définies à l'alinéa 1 font l'objet de dispositions
-d'attribution particulières définies par le département.
-Appui
-extraordinaire
+<sup>1</sup> Des périodes ou des montants supplémentaires peuvent être alloués aux centres scolaires régionaux par le service lorsque des prestations pédagogiques extraordinaires, une hausse importante du nombre d’élèves ou des situations particulières d’enseignement le justifient.
 
-Art. 6
+###### Art. 7 Conformité aux – grilles horaires
 
-1
+Les périodes d'enseignement prises en considération pour l'organisation des classes et le subventionnement des traitements du personnel enseignant doivent être conformes aux grilles horaires des cycles 1, 2 et 3 en vigueur. Il en va de même pour les fractionnements de classes qui sont autorisés pour certaines disciplines par le département.
 
-D'entente avec le département:
+###### Art. 8 Dérogation
 
-a) un appui pédagogique est organisé en faveur des classes dont l'effectif et la
-composition le justifient; ou
-b) des prestations pédagogiques extraordinaires sont mises en place,
-notamment dans le cadre de projets pédagogiques.
-2
+Le département peut accorder des dérogations momentanées.
 
-Le département en fixe les modalités d'octroi.
+###### Art. 9 Abrogation
 
-Conformité aux
-grilles horaires
+Le présent arrêté abroge et remplace le règlement d'application de la loi sur l'organisation scolaire pour le premier cycle de la scolarité obligatoire (RoC1), du 18 mai 2011[^8], ainsi que l'arrêté concernant l'organisation des classes et le subventionnement des traitements dans l'enseignement obligatoire, du 16 décembre 2009[^9].
 
-Art. 7 Les périodes d'enseignement prises en considération pour l'organisation
-des classes et le subventionnement des traitements du personnel enseignant
-doivent être conformes aux grilles horaires des cycles 1, 2 et 3 en vigueur. Il en
-va de même pour les fractionnements de classes qui sont autorisés pour
-certaines disciplines par le département.
+###### Art. 10 Entrée en vigueur – et publication
 
-Dérogation
+<sup>1</sup> Le présent arrêté entre en vigueur à la rentrée scolaire 2013. Le département est chargé de son application.
 
-Art. 8 Le département peut accorder des dérogations momentanées.
+<sup>2</sup> Il est publié dans la Feuille officielle et inséré au Recueil de la législation neuchâteloise.
 
-Abrogation
-
-Art. 9 Le présent arrêté abroge et remplace le règlement d'application de la loi
-sur l'organisation scolaire pour le premier cycle de la scolarité obligatoire
-(RoC1), du 18 mai 20114), ainsi que l'arrêté concernant l'organisation des
-classes et le subventionnement des traitements dans l'enseignement
-obligatoire, du 16 décembre 20095).
-
-Entrée en vigueur
-et publication
-
-Art. 10 1Le présent arrêté entre en vigueur à la rentrée scolaire 2013. Le
-département est chargé de son application.
-2
-
-Il est publié dans la Feuille officielle et inséré au Recueil de la législation
-neuchâteloise.
-
-4)
-5)
-
-2
-
-FO 2011 N° 20
-FO 2009 N° 50
+[^1]: Teneur selon A du 4 mars 2026 (FO 2026 N°10) avec effet au 1er avril 2026
+[^2]: FO 2012 No 42
+[^3]: RSN 410.10
+[^4]: RSN 410.23
+[^5]: Teneur selon A du 4 mars 2026 (FO 2026 N°10) avec effet au 1<sup>er</sup> avril 2026
+[^6]: Teneur selon A du 4 mars 2026 (FO 2026 N°10) avec effet au 1<sup>er</sup> avril 2026
+[^7]: Teneur selon A du 4 mars 2026 (FO 2026 N°10) avec effet au 1<sup>er</sup> avril 2026
+[^8]: FO 2011 N° 20
+[^9]: FO 2009 N° 50
