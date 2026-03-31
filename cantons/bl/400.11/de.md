@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "400.11"
 title: "Verordnung zum Raumplanungs- und Baugesetz"
 lang: "de"
-version: "2025-03-01"
-source: "https://www.lexfind.ch/tolv/252769/de"
+version: "2026-04-01"
+source: "https://www.lexfind.ch/tolv/259802/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2497"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Verordnung
 zum Raumplanungs- und Baugesetz (RBV)
-Vom 27. Oktober 1998 (Stand 1. März 2025)
+Vom 27. Oktober 1998 (Stand 1. April 2026)
 Der Regierungsrat des Kantons Basel-Landschaft,
 gestützt auf § 74 Abs. 2 der Kantonsverfassung1),
 beschliesst:
@@ -1514,7 +1514,8 @@ j. *
 bei Rückbauvorhaben von Gebäuden oder Gebäudeteilen, die vor 1990
 erstellt wurden, bei Boden- und Aushubarbeiten, bei denen ein Verdacht
 auf eine Schadstoffbelastung besteht, sowie bei Strassenrückbauten ein
-Bericht über die Schadstoffermittlung.
+Bericht über die Schadstoffermittlung;
+k. * bei Neu- und Ersatzbauten ein Nachweis zur Umgebungsgestaltung (Umgebungsplan), soweit die Zonen- bzw. Quartierplanvorschriften dies vorschreiben.
 4
 Die Baubewilligungsbehörde kann:
 a.
@@ -3523,6 +3524,26 @@ geändert
 
 GS 2025.008
 
+17.03.2026
+
+01.04.2026
+
+§ 87 Abs. 3, Bst. j.
+
+geändert
+
+2026.015
+
+17.03.2026
+
+01.04.2026
+
+§ 87 Abs. 3, Bst. k.
+
+eingefügt
+
+2026.015
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 33.0340
@@ -4496,6 +4517,26 @@ eingefügt
 
 GS 2023.047
 
+§ 87 Abs. 3, Bst. j.
+
+17.03.2026
+
+01.04.2026
+
+geändert
+
+2026.015
+
+§ 87 Abs. 3, Bst. k.
+
+17.03.2026
+
+01.04.2026
+
+eingefügt
+
+2026.015
+
 § 93a
 
 18.12.2012
@@ -4756,6 +4797,23 @@ eingefügt
 
 GS 2014.106
 
+* Änderungstabellen am Schluss des Erlasses
+
+GS 33.0340
+
+400.11
+
+49
+Element
+
+Beschlussdatum
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
+
 § 52g IVHB
 
 02.12.2014
@@ -4775,23 +4833,6 @@ GS 2014.106
 eingefügt
 
 GS 2014.106
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 33.0340
-
-400.11
-
-49
-Element
-
-Beschlussdatum
-
-Inkraft seit
-
-Wirkung
-
-Publiziert mit
 
 § 52i IVHB
 
