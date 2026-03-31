@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "150.1"
 title: "Dekret zum Personalgesetz"
 lang: "de"
-version: "2026-01-01"
-source: "https://www.lexfind.ch/tolv/258595/de"
+version: "2026-04-01"
+source: "https://www.lexfind.ch/tolv/259805/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3057"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Dekret
 zum Personalgesetz (Personaldekret)
-Vom 8. Juni 2000 (Stand 1. Januar 2026)
+Vom 8. Juni 2000 (Stand 1. April 2026)
 Der Landrat des Kantons Basel-Landschaft,
 gestützt auf § 67 Abs. 1 Bst. d der Verfassung des Kantons Basel-Landschaft
 vom
@@ -654,62 +654,62 @@ Urlaub entsprechend § 22 bewilligen. *
 § 33 *
 Monatliche Vergütungen
 1
-Die pauschale monatliche Vergütung wird gemäss folgenden, in Anhang 2
-Ziff. 2 definierten Ansätzen ausgerichtet:
-a.
-Abteilungsvizepräsidentinnen und Abteilungsvizepräsidenten des Kantonsgerichts
-Ansatz C 13.1;
+Die pauschale monatliche Vergütung wird wie folgt ausgerichtet: *
+a. * Abteilungsvizepräsidentinnen und Abteilungsvizepräsidenten des Kantonsgerichts
+CHF 3'500.–;
+*
 b.
 Mitglieder des Kantonsgerichts
-Ansatz C 13.2.
-Sie wird in 12 gleichen Teilen pro Kalenderjahr ausbezahlt.
+CHF 3'200.–.
 
 * Änderungstabellen am Schluss des Erlasses
 
 GS 33.1248
 
-13
-
 150.1
 
-§ 33a * Ausserordentliche jährliche Vergütung
+13
+§ 33bis *
+
+Vergütung für den Bereitschaftsdienst am Zwangsmassnahmengericht
 1
-Vizepräsidentinnen und Vizepräsidenten der erstinstanzlichen Gerichte, die
-eine Aufwandentschädigung (Entschädigung aus Sitzungsgeldern, Aktenstudium, Zuschlag für Sitzungspräsidium und Zuschlag für Referat) von mehr als
-CHF 20'000.– brutto jährlich beziehen, erhalten zusätzlich eine Pauschalvergütung in Höhe von
-a.
-20 % der Bruttoentschädigung ab einer jährlichen Bruttoentschädigung
-von CHF 20'000.–;
-b.
-25 % der Bruttoentschädigung ab einer jährlichen Bruttoentschädigung
-von CHF 40'000.–.
-2
-Entschädigungen für aussergewöhnliche Inanspruchnahme nach § 38 Abs. 4
-dieses Dekrets werden bei der Ermittlung der massgebenden jährlichen Aufwandentschädigung nicht angerechnet.
-3
-Die zusätzliche Pauschalentschädigung wird jeweils im Januar für das Vorjahr ausgerichtet.
+Vizepräsidentinnen und Vizepräsidenten des Zwangsmassnahmengerichts
+erhalten pro Tag, an dem sie sich für einen Einsatz am Zwangsmassnahmengericht bereithalten, eine Entschädigung von CHF 100.–, sofern es an dem
+betreffenden Tag zu keinem Einsatz kommt.
+§ 33a *
+
+…
+
 § 34 *
 Sitzungsgelder
 1
-Die Mitglieder und die Ersatzmitglieder des Kantonsgerichts, mit Ausnahme
-der Präsidentinnen und Präsidenten, erhalten für Sitzungen, Augenscheine
-und amtliche Verrichtungen ein Sitzungsgeld gemäss Anhang 2 Ziff. 2 Ansatz C 6 pro halben Tag (entsprechend 4 Stunden) und gemäss Ansatz C 3 für
-jede weitere Stunde.
+Die Mitglieder und die Ersatzmitglieder des Kantonsgerichts erhalten für Sitzungen, Augenscheine und amtliche Verrichtungen ein Sitzungsgeld von
+CHF 260.– pro halben Tag (entspricht 4 Stunden) und von CHF 65.– für jede
+weitere Stunde. *
 1bis
 Die Einzelrichterinnen und Einzelrichter gemäss § 3 Abs. 2 des kantonalen
 Gesetzes über die Zwangsmassnahmen im Ausländerrecht vom 20. Mai 19963)
-erhalten pro Fall eine pauschale Vergütung gemäss Anhang 2 Ziff. 2 Ansatz C 3. *
+erhalten pro Fall eine pauschale Entschädigung von CHF 50.–. *
 2
-Die Mitglieder und die Ersatzmitglieder der Zivilkreisgerichte, des Strafgerichts, des Jugendgerichts und des Steuer- und Enteignungsgerichts, mit Ausnahme der Präsidentinnen und Präsidenten, erhalten für Sitzungen, Augenscheine und amtliche Verrichtungen ein Sitzungsgeld gemäss Anhang 2 Ziff. 2
-Ansatz C 5.1 pro halben Tag (entsprechend 4 Stunden) und gemäss Ansatz C 2 für jede weitere Stunde. *
+Die Mitglieder und die Ersatzmitglieder der erstinstanzlichen Gerichte (Zivilkreisgerichte, Strafgericht, Jugendgericht, Steuer- und Enteignungsgericht) erhalten für Sitzungen, Augenscheine und amtliche Verrichtungen ein Sitzungsgeld von CHF 240.– pro halben Tag (entspricht 4 Stunden) und von CHF 60.–
+für jede weitere Stunde. *
 § 35 *
 Aktenstudium
 1
-Für das Aktenstudium wird pro Sitzung folgende Vergütung gemäss Anhang 2 Ziff. 2 ausgerichtet:
-a.
-Mitglieder und Ersatzmitglieder des Kantonsgerichts, mit
-Ausnahme der Präsidentinnen und Präsidenten,
-Ansatz C 7;
+Die Mitglieder und Ersatzmitglieder des Kantonsgerichts erhalten pro Fall je
+nach Umfang und Komplexität eine Entschädigung von CHF 50–400.– für das
+Aktenstudium.
+2
+Wenn für die Behandlung eines Falls mehr als eine Sitzung notwendig ist,
+wird pro Sitzung eine Entschädigung für das Aktenstudium ausgerichtet. *
+3
+Die Mitglieder und Ersatzmitglieder des Strafgerichts, des Zwangsmassnahmengerichts und des Jugendgerichts erhalten pro Sitzung (entspricht 4 Stunden) eine Entschädigung von CHF 480.– für das Aktenstudium. *
+4
+Die Mitglieder und Ersatzmitglieder der Zivilkreisgerichte erhalten pro Sitzung
+(entspricht 4 Stunden) eine Entschädigung von CHF 400–960.– für das Aktenstudium. *
+5
+Die Mitglieder und Ersatzmitglieder des Steuer- und Enteignungsgerichts erhalten pro Fall je nach Umfang und Komplexität eine Entschädigung von
+CHF 300–400.– für das Aktenstudium. *
 
 3) SGS 112
 
@@ -721,48 +721,44 @@ GS 33.1248
 
 150.1
 
-b. *
-
-Mitglieder und Ersatzmitglieder der Zivilkreisgerichte, des
-Strafgerichts, des Jugendgerichts und des Steuer- und Enteignungsgerichts, mit Ausnahme der Präsidentinnen und
-Präsidenten,
-Ansatz C 5.2.
+Die Geschäftsleitung der Gerichte erlässt die Kriterien, nach denen die Präsidentinnen und Präsidenten der Abteilungen des Kantonsgerichts, der Zivilkreisgerichte und des Steuer- und Enteignungsgerichts innerhalb der Bandbreite die
+Höhe der Entschädigung für das Aktenstudium festlegen. *
+6
 
 § 36
 Zuschlag für Sitzungspräsidium
 1
-Bei Übernahme des Präsidiums in einer Sitzung hat das betreffende Mitglied
-oder Ersatzmitglied des Gerichts, mit Ausnahme der Präsidentinnen und Präsidenten, Anspruch auf einen Zuschlag von 100 % des Sitzungsgeldes. Präsidiert das betreffende Mitglied oder Ersatzmitglied mehr als einen Fall in einer
-Sitzung, besteht ein Anspruch auf einen Zuschlag von 200 % des Sitzungsgeldes. *
+Ein Mitglied oder Ersatzmitglied des Gerichts, das in einer Sitzung den Vorsitz übernimmt, erhält auf das Sitzungsgeld und die Entschädigung für das Aktenstudium einen Zuschlag von 100 %. Erfordert das Urteil eine schriftliche Begründung, beträgt der Zuschlag 150 %. *
 2
 Teilen sich mehrere Mitglieder in den Vorsitz einer Sitzung, ist der Zuschlag
 durch die Präsidentin bzw. den Präsidenten entsprechend der Inanspruchnahme aufzuteilen.
 § 37 *
-Zuschlag für Referat
+Referat *
 1
-Die Mitglieder und die Ersatzmitglieder des Kantonsgerichts, mit Ausnahme
-der Präsidentinnen und Präsidenten, haben pro Referat Anspruch auf einen
-Zuschlag gemäss Ansatz C 9. *
+Die Mitglieder und die Ersatzmitglieder des Kantonsgerichts erhalten für das
+Referat pro Fall eine Entschädigung in der Höhe von 150 % der Entschädigung
+für das Aktenstudium. *
 2
-Die Mitglieder und die Ersatzmitglieder der Zivilkreisgerichte, des Strafgerichts, des Jugendgerichts sowie des Steuer- und Enteignungsgerichts, mit
-Ausnahme der Präsidentinnen und Präsidenten, haben pro Referat Anspruch
-auf einen Zuschlag von CHF 50–200.–. *
+Die Mitglieder und die Ersatzmitglieder des Strafgerichts und des Jugendgerichts erhalten pro Sitzung (entspricht 4 Stunden) für das Referat CHF 360.–. *
 3
-Die Geschäftsleitung des Kantonsgerichts erlässt die Kriterien, nach denen
-die Präsidentin oder der Präsident des betreffenden Gerichts die Höhe des einzelnen Referatszuschlags festzulegen hat.
-§ 38
-Sonderansätze, Zuständigkeit
-1
-Für im Voraus angesetzte Kurzsitzungen bis 2 Stunden Dauer wird eine Vergütung in der Höhe des halben Sitzungsgeldes ausgerichtet.
-2
-Für Aktenstudium von geringfügigem oder überdurchschnittlichem Umfang
-kann die Vergütung gemäss § 35 durch die Präsidentin bzw. den Präsidenten
-herabgesetzt beziehungsweise erhöht werden.
-3
-Ebenso kann durch die Präsidentin bzw. den Präsidenten die Vergütung gemäss § 37 für das Referat entsprechend der Beanspruchung erhöht beziehungsweise herabgesetzt werden.
+Die Mitglieder und Ersatzmitglieder der Zivilkreisgerichte erhalten für das Referat pro Fall eine Entschädigung von CHF 100–400.–. *
 4
-Bei aussergewöhnlicher Inanspruchnahme eines Mitglieds des Gerichts kann
-die Präsidentin beziehungsweise der Präsident die Ausrichtung einer angemessenen zusätzlichen Pauschalvergütung anordnen.
+Die Mitglieder und Ersatzmitglieder des Steuer- und Enteignungsgerichts erhalten für das Referat pro Fall eine Entschädigung in der Höhe von 150 % der
+Entschädigung für das Aktenstudium. *
+§ 37a * Ausgefallene Sitzungen
+1
+Fällt eine angesetzte Sitzung weg, wird diese wie folgt entschädigt:
+a.
+Müssen eine angesetzte Sitzung, ein angesetzter Augenschein oder eine
+andere angesetzte amtliche Verrichtung innerhalb von weniger als 14 Tagen vor dem Termin abgeboten werden, so wird das Sitzungsgeld wie
+vorgesehen ausgerichtet, höchstens aber für 3 Tage. In den anderen Fällen wird kein Sitzungsgeld ausgerichtet.
+b.
+Das Aktenstudium wird wie angesetzt entschädigt.
+c.
+Das Referat wird entschädigt, falls die Referentin oder der Referent dieses bereits verfasst hat.
+d.
+Für die Übernahme des Präsidiums in einer Sitzung, die abgeboten wird,
+wird keine Entschädigung ausgerichtet.
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -772,6 +768,25 @@ GS 33.1248
 
 15
 
+Findet die neue Verhandlung innerhalb von 3 Monaten seit der Ansetzung der
+verschobenen Sitzung statt, werden ausbezahlte Vergütungen für das Aktenstudium nicht nochmals entschädigt. Die Referatsentschädigung wird einmalig
+ausgerichtet.
+3
+Das Präsidium kann in begründeten Fällen von den Abs. 1 und 2 abweichen.
+2
+
+§ 38
+Sonderansätze, Zuständigkeit
+1
+Für im Voraus angesetzte Kurzsitzungen bis 2 Stunden Dauer wird eine Entschädigung in der Höhe des halben Sitzungsgeldes ausgerichtet. *
+2
+…*
+3
+…*
+4
+Bei aussergewöhnlicher Inanspruchnahme eines Mitglieds des Gerichts kann
+die Präsidentin oder der Präsident des Gerichts im Rahmen der Vorgaben der
+Geschäftsleitung der Gerichte die Ausrichtung einer angemessenen, zusätzlichen Pauschalentschädigung anordnen. *
 § 39 *
 Vergütungen für die Friedensrichterinnen und Friedensrichter
 1
@@ -795,6 +810,15 @@ Die Vergütungen für die Inhaberinnen bzw. Inhaber kantonaler Nebenämter
 werden vom Regierungsrat festgesetzt, soweit sie in diesem Dekret nicht geregelt sind.
 2
 Grundlage bildet das in § 9ff. festgelegte Lohnsystem.
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 33.1248
+
+16
+
+150.1
+
 2.7 Verbindung mehrerer Ämter
 § 42
 Nebenfunktionen
@@ -813,18 +837,9 @@ Abordnungstätigkeit gilt als Arbeitszeit. *
 Beschränkungen und Vergütungen
 1
 Mitarbeiterinnen und Mitarbeiter, die zugleich ein kantonales Nebenamt bekleiden, haben unter Vorbehalt der §§ 42 und 43 Anspruch auf die volle zusätzliche Vergütung.
-* Änderungstabellen am Schluss des Erlasses
-
-GS 33.1248
-
-16
-
-150.1
-
+2
 Soweit die nebenamtliche Tätigkeit während der Arbeitszeit ausgeführt wird,
 ist die Vergütung für das Nebenamt auf die Hälfte zu reduzieren.
-2
-
 2.8 Andere Formen des Lohnes und spezielle Vergütungen *
 § 45
 Naturalleistungen
@@ -842,27 +857,6 @@ Die Anrechnung erfolgt in der Regel als ausgewiesener Teil der Unterrichtsverpfl
 Grundsatz
 1
 Den Mitarbeiterinnen und Mitarbeitern wird erstmals nach 10 Jahren und jeweils nach 5 weiteren Dienstjahren eine Treueprämie ausgerichtet. *
-2
-Lehrjahre, Vorpraktika der Medizinstudentinnen und Medizinstudenten, Volontariate und dergleichen sowie Urlaube von mehr als 12 aufeinanderfolgenden Monaten werden bei der Ermittlung der anrechenbaren Jahre nicht mitgezählt.
-2bis
-Bei der Ermittlung der anrechenbaren Jahre werden alle im Geltungsbereich
-des Personalgesetzes stehenden Arbeitsverhältnisse berücksichtigt. Ein früherer Arbeitgeber kann entsprechend dem Beschäftigungsgrad und der Anstellungsdauer zu einer anteilsmässigen Beteiligung an der Treueprämie verpflichtet werden. *
-3
-Der Regierungsrat regelt die Abgabe von Treueprämien an Inhaberinnen und
-Inhaber eines Nebenamts sowie die Ausrichtung eines Geschenks an Mitarbeiterinnen und Mitarbeiter und Inhaberinnen und Inhaber eines Nebenamts bei
-Beendigung einer langjährigen Amtstätigkeit bzw. eines langjährigen Arbeitsverhältnisses.
-§ 47 *
-Umfang
-1
-Die Treueprämie beträgt bei einer Vollzeitbeschäftigung nach:
-a.
-10 Dienstjahren
-b.
-15 Dienstjahren
-
-CHF 1'500.–,
-CHF 2'000.–,
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 33.1248
@@ -871,6 +865,26 @@ GS 33.1248
 
 150.1
 
+Lehrjahre, Vorpraktika der Medizinstudentinnen und Medizinstudenten, Volontariate und dergleichen sowie Urlaube von mehr als 12 aufeinanderfolgenden Monaten werden bei der Ermittlung der anrechenbaren Jahre nicht mitgezählt.
+2bis
+Bei der Ermittlung der anrechenbaren Jahre werden alle im Geltungsbereich
+des Personalgesetzes stehenden Arbeitsverhältnisse berücksichtigt. Ein früherer Arbeitgeber kann entsprechend dem Beschäftigungsgrad und der Anstellungsdauer zu einer anteilsmässigen Beteiligung an der Treueprämie verpflichtet werden. *
+3
+Der Regierungsrat regelt die Abgabe von Treueprämien an Inhaberinnen und
+Inhaber eines Nebenamts sowie die Ausrichtung eines Geschenks an Mitarbeiterinnen und Mitarbeiter und Inhaberinnen und Inhaber eines Nebenamts bei
+Beendigung einer langjährigen Amtstätigkeit bzw. eines langjährigen Arbeitsverhältnisses.
+2
+
+§ 47 *
+Umfang
+1
+Die Treueprämie beträgt bei einer Vollzeitbeschäftigung nach:
+a.
+10 Dienstjahren
+CHF 1'500.–,
+b.
+15 Dienstjahren
+CHF 2'000.–,
 c.
 20 Dienstjahren
 CHF 3'000.–,
@@ -894,7 +908,16 @@ Mitarbeitende, denen aufgrund von § 19 Abs. 3 Bst. b Personalgesetz gekündigt 
 b.
 Mitarbeitende, deren Arbeitsverhältnis in Folge einer Invalidität aufgelöst
 wird.
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 33.1248
+
+150.1
+
+18
 2.10 Teuerungsausgleich
+
 § 49
 Zuständigkeit und Verfahrensregeln
 1
@@ -912,16 +935,7 @@ Mit dem Beschluss über den Teuerungsausgleich ermächtigt der Landrat den
 Regierungsrat, die Lohntabellen im Anhang 2 des Personaldekrets entsprechend zu ändern und per 1. Januar des folgenden Jahres in Kraft zu setzen.
 4
 Bei den Vergütungen für die Inhaberinnen und Inhaber kantonaler Nebenämter findet kein Teuerungsausgleich statt. Es erfolgt eine periodische Überprüfung. *
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 33.1248
-
-150.1
-
-18
 2.11 Soziale Leistungen und Versicherungswesen
-
 § 50 *
 Berufliche Vorsorge für die Mitarbeiterinnen und Mitarbeiter
 1
@@ -933,6 +947,7 @@ Folgen von Alter, Invalidität und Tod wird im Dekret über die berufliche Vorso
 Spezielle Beiträge des Kantons an Sozialversicherungseinrichtungen
 
 …*
+2
 …*
 3
 …*
@@ -941,7 +956,16 @@ Im Falle einer Kündigung des Arbeitsverhältnisses durch die Anstellungsbehörd
 die im Zeitpunkt der Kündigung das 60. Altersjahr vollendet haben, können auf
 dem Verordnungsweg weitere Kapitalabfindungen festgelegt werden. *
 1
-2
+
+4) SGS 834.1
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 33.1248
+
+19
+
+150.1
 
 § 51
 Berufliche Vorsorge für die Mitglieder des Regierungsrats
@@ -966,16 +990,6 @@ geleisteten Renten und übrigen Beiträge sind zurückzuerstatten.
 4
 Wird eine Abfindungssumme ausbezahlt, so ist der ihr zugrunde liegende
 Rentenbetrag für die Anrechnung massgebend.
-4) SGS 834.1
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 33.1248
-
-150.1
-
-19
-
 § 54
 Rückgriff des Kantons
 1
@@ -995,8 +1009,17 @@ Rückerstattung zu Unrecht bezogener Leistungen
 1
 Zu Unrecht erhaltene Leistungen sind dem Arbeitgeber innert angemessener
 Frist zurückzuerstatten.
-2
+* Änderungstabellen am Schluss des Erlasses
+
+GS 33.1248
+
+150.1
+
+20
+
 In Härtefällen kann der Regierungsrat die Rückerstattung reduzieren oder erlassen.
+2
+
 2.12 Geltendmachung vermögensrechtlicher Ansprüche aus dem
 Arbeitsverhältnis
 § 56
@@ -1014,15 +1037,7 @@ Wird der Rückerstattungsanspruch aus einer strafbaren Handlung hergeleitet,
 für die das Strafrecht eine längere Verjährung vorschreibt, so gilt dies auch für
 diesen.
 
-* Änderungstabellen am Schluss des Erlasses
-
-GS 33.1248
-
-150.1
-
-20
 3 Disziplinarverfahren
-
 § 57
 Untersuchungsorgane
 1
@@ -1044,10 +1059,18 @@ Die Behörden und Amtsstellen leisten dem Untersuchungsorgan Rechtshilfe.
 4
 Die Untersuchung hat sich auch auf unverjährte Verstösse zu erstrecken, die
 nicht Gegenstand des Einleitungsbeschlusses waren.
+* Änderungstabellen am Schluss des Erlasses
+
+GS 33.1248
+
+150.1
+
+21
 § 59
 Verteidigung und Verfahren
 1
 Die bzw. der Beschuldigte hat Anrecht auf Anhörung und Verteidigung.
+
 § 60
 Rechtliches Gehör
 1
@@ -1062,15 +1085,6 @@ Der bzw. dem Beschuldigten können je nach Ausgang des Verfahrens die
 Kosten ihrer bzw. seiner Rechtsvertretung vergütet werden.
 2
 Die Disziplinarbehörde kann der Mitarbeiterin bzw. dem Mitarbeiter die Verfahrenskosten nach Massgabe des Verschuldens ganz oder zum Teil überbinden. Wird das Verfahren eingestellt, so trägt die Mitarbeiterin bzw. der Mitarbeiter die Kosten ganz oder teilweise, wenn sie bzw. er die Untersuchung verschuldet oder in unzulässiger Weise erschwert hat.
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 33.1248
-
-21
-
-150.1
-
 § 62
 Entscheid der Disziplinarbehörde
 1
@@ -1089,6 +1103,15 @@ Die betroffene Mitarbeiterin bzw. der betroffene Mitarbeiter und ihre Vertreteri
 Einsicht zu nehmen. Soweit sie nicht ohnehin dem Amtsgeheimnis unterstehen, kann ihnen verboten werden, bestimmte Aktenstellen Drittpersonen bekanntzugeben.
 3
 Vor dem Abschluss der Untersuchung ist der Mitarbeiterin bzw. dem Mitarbeiter und ihrer Vertreterin bzw. ihrem Vertreter Gelegenheit zu ergänzender Antragsstellung einzuräumen.
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 33.1248
+
+150.1
+
+22
+
 § 64
 Verhältnis der Verantwortlichkeiten zueinander
 1
@@ -1111,13 +1134,7 @@ das Verfahren unter Übernahme der Kosten durch den Kanton ein.
 2
 Auf Verlangen der ausgetretenen Mitarbeiterin oder des ausgetretenen Mitarbeiters kann jedoch die Disziplinarbehörde das Verfahren fortsetzen. Der Entscheid hierüber unterliegt keiner Beschwerde. Die Mitarbeiterin bzw. der Mitarbeiter behält ihre bzw. seine Parteistellung bei. Massnahmen können nicht
 mehr verhängt werden. Für die Kostentragung gilt die Regel von § 61 Abs. 2.
-* Änderungstabellen am Schluss des Erlasses
 
-GS 33.1248
-
-150.1
-
-22
 4 Verschiedene Bestimmungen
 § 66 *
 
@@ -1135,6 +1152,15 @@ Betriebskommissionen
 Die Mitglieder der Betriebskommissionen werden in geheimer Wahl für 4 Jahre bestimmt. Wählbar sind alle Mitarbeiterinnen und Mitarbeiter eines Organisationsbereiches.
 2
 Der Regierungsrat regelt das Verfahren.
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 33.1248
+
+23
+
+150.1
+
 § 68
 Personalverbände
 1
@@ -1160,21 +1186,12 @@ Wahrung des Besitzstands
 1
 Der Besitzstand bezüglich Lohnklasse und Dienstalterszulage (Erfahrungszulage) wird für alle Mitarbeiterinnen und Mitarbeiter, welche gemäss der neuen
 Regelung einen tieferen Lohn erhalten, gewahrt.
-* Änderungstabellen am Schluss des Erlasses
-
-GS 33.1248
-
-23
-
-150.1
-
+2
 Vorbehalten bleibt die richtige Einreihung gemäss den Bestimmungen des
 Dekrets zum Personalgesetz vom 5. Februar 19985) .
 3
 Diese Regelung gilt für alle Folgejahre ab Inkraftsetzung, bis der Jahreslohn
 nach der neuen Regelung mindestens dem Besitzstand entspricht.
-2
-
 § 72
 Aufholerinnen und Aufholer
 1
@@ -1187,11 +1204,22 @@ der Besitzstandsgarantie
 1
 Eine Erhöhung des Beschäftigungsgrades bei einer Besitzstandsgarantie des
 Lohnes führt zu keiner entsprechenden Erhöhung des Besitzstandsbetrags.
-2
+5) GS 33.17
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 33.1248
+
+150.1
+
+24
+
 Eine Herabsetzung des Beschäftigungsgrades bei einer Besitzstandsgarantie
 führt zu einer anteilmässigen Reduzierung des Besitzstandsbetrages. Eine
 Wiedererhöhung des Beschäftigungsgrades führt zu einer entsprechenden Erhöhung des Besitzstandsbetrages, jedoch höchstens bis zum Betrag, der zum
 Zeitpunkt der Inkraftsetzung des Dekrets massgebend war.
+2
+
 § 74
 Mitteilung an die Mitarbeiterinnen und Mitarbeiter
 1
@@ -1210,17 +1238,6 @@ Lohnbandsystematik überführt.
 2
 Für den Stufenanstieg per 1. Januar 2021 gilt das Dekret in der Fassung vom
 12. Dezember 2018.
-
-5) GS 33.17
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 33.1248
-
-150.1
-
-24
-
 § 75b * Verweisende Gemeinden
 1
 Für die Einwohner-, Bürger- und Burgergemeinden, die für ihr Lohnsystem
@@ -1235,6 +1252,14 @@ das bisherige Lohnsystem. Für ihren Verweis auf das am 14. Februar 2019 geände
 § 77 *
 
 …
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 33.1248
+
+25
+
+150.1
 
 5.4 Schlussbestimmungen
 § 78
@@ -1265,21 +1290,13 @@ Regelung der Erbringung der Jahresarbeitszeit durch die Lehrpersonen ersetzt. *
 5
 Erfolgt keine Neuregelung der in § 5 verankerten Bestimmungen, treten die in
 § 78 Abs. 3 angeführten Bestimmungen wieder in Kraft.
+6
+Die Bestimmung von § 54 Bst. b tritt am 1. Juli 2000 in Kraft.
+7
+... *
+
 6) GS 33.17
 7) GS 27.245
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 33.1248
-
-25
-6
-7
-
-150.1
-
-Die Bestimmung von § 54 Bst. b tritt am 1. Juli 2000 in Kraft.
-... *
 
 * Änderungstabellen am Schluss des Erlasses
 
@@ -2061,16 +2078,6 @@ GS 38.43
 
 01.04.2014
 
-§ 35 Abs. 1, Bst. b.
-
-geändert
-
-GS 38.43
-
-22.03.2012
-
-01.04.2014
-
 § 37 Abs. 2
 
 geändert
@@ -2107,6 +2114,16 @@ geändert
 
 GS 38.0060
 
+07.02.2013
+
+01.08.2015
+
+§ 5 Abs. 1, Bst. b.
+
+geändert
+
+GS 38.0060
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 33.1248
@@ -2123,16 +2140,6 @@ Element
 Wirkung
 
 Publiziert mit
-
-07.02.2013
-
-01.08.2015
-
-§ 5 Abs. 1, Bst. b.
-
-geändert
-
-GS 38.0060
 
 07.02.2013
 
@@ -2534,6 +2541,16 @@ geändert
 
 GS 2016.022
 
+16.06.2016
+
+01.01.2017
+
+§ 32 Abs. 1a
+
+eingefügt
+
+GS 2016.022
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 33.1248
@@ -2550,16 +2567,6 @@ Element
 Wirkung
 
 Publiziert mit
-
-16.06.2016
-
-01.01.2017
-
-§ 32 Abs. 1a
-
-eingefügt
-
-GS 2016.022
 
 16.06.2016
 
@@ -2961,6 +2968,16 @@ Name und Inhalt geändert
 
 GS 2019.078
 
+12.12.2019
+
+01.01.2020
+
+Anhang 3
+
+Inhalt geändert
+
+GS 2019.078
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 33.1248
@@ -2977,16 +2994,6 @@ Element
 Wirkung
 
 Publiziert mit
-
-12.12.2019
-
-01.01.2020
-
-Anhang 3
-
-Inhalt geändert
-
-GS 2019.078
 
 16.01.2020
 
@@ -3368,6 +3375,273 @@ Inhalt geändert
 
 GS 2024.065
 
+11.09.2025
+
+01.04.2026
+
+§ 33 Abs. 1
+
+geändert
+
+2026.012
+
+11.09.2025
+
+01.04.2026
+
+§ 33 Abs. 1, Bst. a.
+
+geändert
+
+2026.012
+
+11.09.2025
+
+01.04.2026
+
+§ 33 Abs. 1, Bst. b.
+
+geändert
+
+2026.012
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 33.1248
+
+150.1
+
+31
+Beschlussdatum
+
+Inkraft seit
+
+Element
+
+Wirkung
+
+Publiziert mit
+
+11.09.2025
+
+01.04.2026
+
+§ 33bis
+
+eingefügt
+
+2026.012
+
+11.09.2025
+
+01.04.2026
+
+§ 33a
+
+aufgehoben
+
+2026.012
+
+11.09.2025
+
+01.04.2026
+
+§ 34 Abs. 1
+
+geändert
+
+2026.012
+
+11.09.2025
+
+01.04.2026
+
+§ 34 Abs. 1bis
+
+geändert
+
+2026.012
+
+11.09.2025
+
+01.04.2026
+
+§ 34 Abs. 2
+
+geändert
+
+2026.012
+
+11.09.2025
+
+01.04.2026
+
+§ 35 Abs. 1
+
+totalrevidiert
+
+2026.012
+
+11.09.2025
+
+01.04.2026
+
+§ 35 Abs. 2
+
+eingefügt
+
+2026.012
+
+11.09.2025
+
+01.04.2026
+
+§ 35 Abs. 3
+
+eingefügt
+
+2026.012
+
+11.09.2025
+
+01.04.2026
+
+§ 35 Abs. 4
+
+eingefügt
+
+2026.012
+
+11.09.2025
+
+01.04.2026
+
+§ 35 Abs. 5
+
+eingefügt
+
+2026.012
+
+11.09.2025
+
+01.04.2026
+
+§ 35 Abs. 6
+
+eingefügt
+
+2026.012
+
+11.09.2025
+
+01.04.2026
+
+§ 36 Abs. 1
+
+geändert
+
+2026.012
+
+11.09.2025
+
+01.04.2026
+
+§ 37
+
+Titel geändert
+
+2026.012
+
+11.09.2025
+
+01.04.2026
+
+§ 37 Abs. 1
+
+geändert
+
+2026.012
+
+11.09.2025
+
+01.04.2026
+
+§ 37 Abs. 2
+
+geändert
+
+2026.012
+
+11.09.2025
+
+01.04.2026
+
+§ 37 Abs. 3
+
+geändert
+
+2026.012
+
+11.09.2025
+
+01.04.2026
+
+§ 37 Abs. 4
+
+eingefügt
+
+2026.012
+
+11.09.2025
+
+01.04.2026
+
+§ 37a
+
+eingefügt
+
+2026.012
+
+11.09.2025
+
+01.04.2026
+
+§ 38 Abs. 1
+
+geändert
+
+2026.012
+
+11.09.2025
+
+01.04.2026
+
+§ 38 Abs. 2
+
+aufgehoben
+
+2026.012
+
+11.09.2025
+
+01.04.2026
+
+§ 38 Abs. 3
+
+aufgehoben
+
+2026.012
+
+11.09.2025
+
+01.04.2026
+
+§ 38 Abs. 4
+
+geändert
+
+2026.012
+
 25.09.2025
 
 01.01.2026
@@ -3387,23 +3661,6 @@ GS 2025.054
 geändert
 
 GS 2025.054
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 33.1248
-
-150.1
-
-31
-Beschlussdatum
-
-Inkraft seit
-
-Element
-
-Wirkung
-
-Publiziert mit
 
 25.09.2025
 
@@ -4865,6 +5122,46 @@ totalrevidiert
 
 GS 34.871
 
+§ 33 Abs. 1
+
+11.09.2025
+
+01.04.2026
+
+geändert
+
+2026.012
+
+§ 33 Abs. 1, Bst. a.
+
+11.09.2025
+
+01.04.2026
+
+geändert
+
+2026.012
+
+§ 33 Abs. 1, Bst. b.
+
+11.09.2025
+
+01.04.2026
+
+geändert
+
+2026.012
+
+§ 33bis
+
+11.09.2025
+
+01.04.2026
+
+eingefügt
+
+2026.012
+
 § 33a
 
 15.04.2010
@@ -4875,6 +5172,16 @@ eingefügt
 
 GS 37.57
 
+§ 33a
+
+11.09.2025
+
+01.04.2026
+
+aufgehoben
+
+2026.012
+
 § 34
 
 20.02.2003
@@ -4884,6 +5191,16 @@ GS 37.57
 totalrevidiert
 
 GS 34.871
+
+§ 34 Abs. 1
+
+11.09.2025
+
+01.04.2026
+
+geändert
+
+2026.012
 
 § 34 Abs. 1bis
 
@@ -4905,6 +5222,16 @@ geändert
 
 GS 38.0060
 
+§ 34 Abs. 1bis
+
+11.09.2025
+
+01.04.2026
+
+geändert
+
+2026.012
+
 § 34 Abs. 2
 
 22.03.2012
@@ -4914,6 +5241,16 @@ GS 38.0060
 geändert
 
 GS 38.43
+
+§ 34 Abs. 2
+
+11.09.2025
+
+01.04.2026
+
+geändert
+
+2026.012
 
 § 35
 
@@ -4925,15 +5262,65 @@ totalrevidiert
 
 GS 34.871
 
-§ 35 Abs. 1, Bst. b.
+§ 35 Abs. 1
 
-22.03.2012
+11.09.2025
 
-01.04.2014
+01.04.2026
 
-geändert
+totalrevidiert
 
-GS 38.43
+2026.012
+
+§ 35 Abs. 2
+
+11.09.2025
+
+01.04.2026
+
+eingefügt
+
+2026.012
+
+§ 35 Abs. 3
+
+11.09.2025
+
+01.04.2026
+
+eingefügt
+
+2026.012
+
+§ 35 Abs. 4
+
+11.09.2025
+
+01.04.2026
+
+eingefügt
+
+2026.012
+
+§ 35 Abs. 5
+
+11.09.2025
+
+01.04.2026
+
+eingefügt
+
+2026.012
+
+§ 35 Abs. 6
+
+11.09.2025
+
+01.04.2026
+
+eingefügt
+
+2026.012
 
 § 36 Abs. 1
 
@@ -4945,6 +5332,16 @@ geändert
 
 GS 37.57
 
+§ 36 Abs. 1
+
+11.09.2025
+
+01.04.2026
+
+geändert
+
+2026.012
+
 § 37
 
 20.02.2003
@@ -4954,6 +5351,16 @@ GS 37.57
 totalrevidiert
 
 GS 34.871
+
+§ 37
+
+11.09.2025
+
+01.04.2026
+
+Titel geändert
+
+2026.012
 
 § 37 Abs. 1
 
@@ -4965,6 +5372,16 @@ geändert
 
 GS 37.57
 
+§ 37 Abs. 1
+
+11.09.2025
+
+01.04.2026
+
+geändert
+
+2026.012
+
 § 37 Abs. 2
 
 22.03.2012
@@ -4974,6 +5391,103 @@ GS 37.57
 geändert
 
 GS 38.43
+
+§ 37 Abs. 2
+
+11.09.2025
+
+01.04.2026
+
+geändert
+
+2026.012
+
+§ 37 Abs. 3
+
+11.09.2025
+
+01.04.2026
+
+geändert
+
+2026.012
+
+§ 37 Abs. 4
+
+11.09.2025
+
+01.04.2026
+
+eingefügt
+
+2026.012
+
+§ 37a
+
+11.09.2025
+
+01.04.2026
+
+eingefügt
+
+2026.012
+
+§ 38 Abs. 1
+
+11.09.2025
+
+01.04.2026
+
+geändert
+
+2026.012
+
+§ 38 Abs. 2
+
+11.09.2025
+
+01.04.2026
+
+aufgehoben
+
+2026.012
+
+§ 38 Abs. 3
+
+11.09.2025
+
+01.04.2026
+
+aufgehoben
+
+2026.012
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 33.1248
+
+150.1
+
+36
+Element
+
+Beschlussdatum
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
+
+§ 38 Abs. 4
+
+11.09.2025
+
+01.04.2026
+
+geändert
+
+2026.012
 
 § 39
 
@@ -5205,23 +5719,6 @@ aufgehoben
 
 GS 38.0281
 
-* Änderungstabellen am Schluss des Erlasses
-
-GS 33.1248
-
-150.1
-
-36
-Element
-
-Beschlussdatum
-
-Inkraft seit
-
-Wirkung
-
-Publiziert mit
-
 § 50a Abs. 3
 
 09.02.2012
@@ -5391,6 +5888,23 @@ GS 35.168
 aufgehoben
 
 GS 37.710
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 33.1248
+
+150.1
+
+37
+Element
+
+Beschlussdatum
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
 
 Anhang 2
 
@@ -5631,23 +6145,6 @@ Anhang 3
 Inhalt geändert
 
 GS 2018.090
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 33.1248
-
-150.1
-
-37
-Element
-
-Beschlussdatum
-
-Inkraft seit
-
-Wirkung
-
-Publiziert mit
 
 Anhang 3
 
