@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "614.159.04"
 title: "Steuerverordnung Nr. 4: Organisation des kantonalen Steuerwesens für die Veranlagung der Nebensteuern (Handänderungssteuer, Nachlasstaxe, Erbschafts- und Schenkungssteuer)"
 lang: "de"
-version: "2016-01-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/614.159.04/versions/4433/show_as_json"
+version: "2026-04-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/614.159.04/versions/5635/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15114"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Steuerverordnung Nr. 4: Organisation des kantonalen Steuerwesens für die Veranlagung der Nebensteuern (Handänderungssteuer, Nachlasstaxe, Erbschafts- und Schenkungssteuer)
 
-Vom 23.12.1986 (Stand 01.01.2016)
+Vom 23.12.1986 (Stand 01.04.2026)
 
 Der Regierungsrat des Kantons Solothurn
 
@@ -25,7 +25,7 @@ beschliesst:
 
 <sup>1</sup> Die Amtschreibereien melden nach Anordnung des Kantonalen Steueramtes fortlaufend die ihnen zur Kenntnis gelangten Rechtsgeschäfte, die Nebensteuern begründen.\*
 
-<sup>2</sup> Die Veranlagungsbehörden erstellen entsprechende Meldungen nach Weisung des Kantonalen Steueramtes.\*
+<sup>2</sup> …\*
 
 ###### § 2 2. Veranlagungsverfahren a) Amtschreibereien und Betriebswirtschaftliche Dienste des Finanzdepartements\*
 
@@ -61,6 +61,7 @@ GS 90, 724
 | 31.08.2015 | 01.01.2016 | § 3 | Sachüberschrift geändert | GS 2015, 36 |
 | 31.08.2015 | 01.01.2016 | § 3 Abs. 1 | geändert | GS 2015, 36 |
 | 31.08.2015 | 01.01.2016 | § 3 Abs. 2 | geändert | GS 2015, 36 |
+| 24.02.2026 | 01.04.2026 | § 1 Abs. 2 | aufgehoben | GS 2026, 2 |
 
 # \* Änderungstabelle - Nach Artikel
 
@@ -69,6 +70,7 @@ GS 90, 724
 | Erlass | 23.12.1986 | 01.01.1987 | Erstfassung | GS 90, 724 |
 | § 1 Abs. 1 | 31.08.2015 | 01.01.2016 | geändert | GS 2015, 36 |
 | § 1 Abs. 2 | 31.08.2015 | 01.01.2016 | geändert | GS 2015, 36 |
+| § 1 Abs. 2 | 24.02.2026 | 01.04.2026 | aufgehoben | GS 2026, 2 |
 | § 2 | 31.08.2015 | 01.01.2016 | Sachüberschrift geändert | GS 2015, 36 |
 | § 2 Abs. 2 | 31.08.2015 | 01.01.2016 | geändert | GS 2015, 36 |
 | § 3 | 16.09.1997 | 01.01.1998 | totalrevidiert | - |
