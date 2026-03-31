@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "413.311"
 title: "Verordnung zum EG BBG"
 lang: "de"
-version: "2014-08-18"
-source: "https://zh.odat.ch/cc/413.311-086.html"
+version: "2026-04-01"
+source: "https://zh.odat.ch/cc/413.311-132.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21838"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -255,7 +255,33 @@ Die Lehre beginnt spätestens bei Unterrichtsaufnahme der Berufsfach- und Berufs
 
 Die Schulleitung kann aus wichtigen Gründen Lernende vom Besuch einzelner Lektionen befreien.
 
-### D. Schulbetrieb
+### D. Schulsozialarbeitende[^8]
+
+###### § 27a[^8] Angebot
+
+<sup>1</sup> Die Schulen gewährleisten das Angebot an Schulsozialarbeit durch den Einsatz von Fachpersonen der Sozialen Arbeit. Das Angebot kann durch den Einsatz von Lehrpersonen mit Zusatzausbildung ergänzt werden.
+
+<sup>2</sup> Zur Sicherstellung des Angebots können sich die Schulen zusammenschliessen.
+
+###### § 27b[^8] Freiwilligkeit
+
+<sup>1</sup> Die Nutzung des Angebots an Schulsozialarbeit ist freiwillig.
+
+<sup>2</sup> Die Klassenlehrperson oder die Schulleitung kann Lernende zu einem Informationsgespräch mit der oder dem Schulsozialarbeitenden anmelden.
+
+<sup>3</sup> Die Teilnahme am Angebot gemäss § 14 c Abs. 2 lit. b des Einführungsgesetzes zum Berufsbildungsgesetz vom 14. Januar 2008[^3] ist für die Lernenden obligatorisch, wenn es während der Unterrichtszeiten oder der von der Schulleitung für obligatorisch erklärten Schulanlässe stattfindet.
+
+###### § 27c[^8] Schweigepflicht
+
+<sup>1</sup> Die Schulsozialarbeitenden sind verpflichtet, über vertrauliche Informationen, die ihnen bei der Ausübung ihrer Funktion zur Kenntnis gelangen, Verschwiegenheit zu bewahren.
+
+<sup>2</sup> Minderjährige Lernende können die Schulsozialarbeitenden ohne Zustimmung der Inhaberin oder des Inhabers der elterlichen Sorge oder anderer Erziehungsberechtigter von der Schweigepflicht entbinden.
+
+###### § 27d[^8] Aktenführung
+
+Die Schulsozialarbeitenden führen die Akten elektronisch.
+
+### E.[^9] Schulbetrieb
 
 ###### § 28 Schulort Umteilungen
 
@@ -275,7 +301,7 @@ Die Schulleitung kann aus wichtigen Gründen Lernende vom Besuch einzelner Lekti
 
 <sup>2</sup> In Ausnahmefällen kann das Amt auf Antrag der Schulen branchenspezifische Regelungen treffen.
 
-### E. Fördermassnahmen
+### F.[^9] Fördermassnahmen
 
 ###### § 31 Stütz- und Freikurse
 
@@ -289,7 +315,7 @@ Die Schulleitung kann aus wichtigen Gründen Lernende vom Besuch einzelner Lekti
 
 <sup>2</sup> Die Richtlinien regeln insbesondere die Feststellung der Anspruchsberechtigung, das Leistungsangebot und die Anforderungen an die Begleiterinnen und Begleiter.
 
-### F. Organisation der nicht kantonalen Berufsfachschulen
+### G.[^9] Organisation der nicht kantonalen Berufsfachschulen
 
 ###### § 33 Schulleitung
 
@@ -323,7 +349,7 @@ Die Bestimmungen über die Organisation der kantonalen Berufsfachschulen gelten 
 
 ###### § 37 Berufliche Grundbildung an Mittelschulen
 
-<sup>1</sup> Werden Bildungsgänge, die zum Erwerb des eidgenössischen Fähigkeitszeugnisses und der Berufsmaturität führen, an kantonalen Mittelschulen gemäss § 1 des Mittelschulgesetzes vom 13. Juni 1999[^8] angeboten, ist bei disziplinarischen Verstössen das Disziplinarrecht der Mittelschulen anwendbar.
+<sup>1</sup> Werden Bildungsgänge, die zum Erwerb des eidgenössischen Fähigkeitszeugnisses und der Berufsmaturität führen, an kantonalen Mittelschulen gemäss § 1 des Mittelschulgesetzes vom 13. Juni 1999[^10] angeboten, ist bei disziplinarischen Verstössen das Disziplinarrecht der Mittelschulen anwendbar.
 
 <sup>2</sup> Während der Schulferien der Mittelschulen können die Lernenden zu überbetrieblichen Kursen oder Praktika aufgeboten werden, sofern der Ferienanspruch nach den Bestimmungen des Obligationenrechts gewahrt bleibt.
 
@@ -460,7 +486,7 @@ Für Personen, die weder über ein eidgenössisches Fähigkeitszeugnis oder eidg
 - a. Dispensationen und Prüfungserleichterungen,
 - b. die Leistungsbewertung sowie Massnahmen bei Absenzen und anderen Unregelmässigkeiten.
 
-§§ 52 und 53.[^9]
+§§ 52 und 53.[^11]
 
 # 3.[^2] Teil: Rechtspflege
 
@@ -486,7 +512,7 @@ Für die im Amt stehenden Schulleitungsmitglieder beginnt die für die Amtszeitb
 
 Diese Verordnung tritt auf Beginn des Schuljahres 2009/ 2010 (17. August 2009) in Kraft.
 
-# Anhang[^10]
+# Anhang[^12]
 
 [^1]: OS 64, 390; Begründung siehe ABl 2009, 1263.
 [^2]: Fassung gemäss RRB vom 27. November 2013 (OS 69, 61; ABl 2013-12-06). In Kraft seit 1. März 2014.
@@ -495,6 +521,8 @@ Diese Verordnung tritt auf Beginn des Schuljahres 2009/ 2010 (17. August 2009) i
 [^5]: SR 837.0.
 [^6]: Eingefügt durch RRB vom 30. April 2014 (OS 69, 311; ABl 2014-05-09). In Kraft seit 18. August 2014.
 [^7]: SR 412.101.
-[^8]: LS 413.21.
-[^9]: Aufgehoben durch RRB vom 27. November 2013 (OS 69, 61; ABl 2013-12-06). In Kraft seit 1. März 2014.
-[^10]: Aufgehoben durch RRB vom 24. November 2010 (OS 65, 913; ABl 2010, 2650). In Kraft seit 1. Januar 2011.
+[^8]: Eingefügt durch RRB vom 24. September 2025 (OS 81, 94; ABl 2025-10-10). In Kraft seit 1. April 2026.
+[^9]: Fassung gemäss RRB vom 24. September 2025 (OS 81, 94; ABl 2025-10-10). In Kraft seit 1. April 2026.
+[^10]: LS 413.21.
+[^11]: Aufgehoben durch RRB vom 27. November 2013 (OS 69, 61; ABl 2013-12-06). In Kraft seit 1. März 2014.
+[^12]: Aufgehoben durch RRB vom 24. November 2010 (OS 65, 913; ABl 2010, 2650). In Kraft seit 1. Januar 2011.
