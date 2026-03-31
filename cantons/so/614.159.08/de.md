@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "614.159.08"
 title: "Steuerverordnung Nr. 8: Auskünfte aus dem Steuerregister"
 lang: "de"
-version: "2010-01-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/614.159.08/versions/3412/show_as_json"
+version: "2026-04-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/614.159.08/versions/5637/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15463"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Steuerverordnung Nr. 8: Auskünfte aus dem Steuerregister
 
-Vom 01.07.1986 (Stand 01.01.2010)
+Vom 01.07.1986 (Stand 01.04.2026)
 
 Der Regierungsrat des Kantons Solothurn
 
@@ -47,7 +47,7 @@ beschliesst:
 
 ###### § 4 b) Auskunftsstelle
 
-<sup>1</sup> Auskünfte aus dem Steuerregister werden über natürliche Personen von der Veranlagungsbehörde, über juristische Personen von der kantonalen Steuerverwaltung erteilt. Auskünfte aus dem Steuerregister über natürliche und juristische Personen können auch die im Gemeindesteuerreglement bezeichneten Behörden erteilen.
+<sup>1</sup> Auskünfte aus dem Steuerregister werden über natürliche Personen wie auch über juristische Personen vom Kantonalen Steueramt erteilt. Auskünfte aus dem Steuerregister über natürliche und juristische Personen können auch die im Gemeindesteuerreglement bezeichneten Behörden erteilen.\*
 
 ###### § 5 c) Gebühr
 
@@ -68,6 +68,7 @@ GS 90, 499
 | 01.07.1986 | 01.07.1986 | Erlass | Erstfassung | GS 90, 499 |
 | 22.09.1992 | 01.01.1993 | § 5 Abs. 1 | geändert | - |
 | 24.08.2009 | 01.01.2010 | § 2 Abs. 2 | geändert | - |
+| 24.02.2026 | 01.04.2026 | § 4 Abs. 1 | geändert | GS 2026, 2 |
 
 # \* Änderungstabelle - Nach Artikel
 
@@ -75,6 +76,7 @@ GS 90, 499
 |---|---|---|---|---|
 | Erlass | 01.07.1986 | 01.07.1986 | Erstfassung | GS 90, 499 |
 | § 2 Abs. 2 | 24.08.2009 | 01.01.2010 | geändert | - |
+| § 4 Abs. 1 | 24.02.2026 | 01.04.2026 | geändert | GS 2026, 2 |
 | § 5 Abs. 1 | 22.09.1992 | 01.01.1993 | geändert | - |
 
 [^1]: BGS 614.11.
