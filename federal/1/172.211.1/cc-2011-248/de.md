@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/248"
 title: "Organisationsverordnung vom 20. April 2011 für das Eidgenössische Departement für auswärtige Angelegenheiten (OV-EDA)"
 short: "OV-EDA"
 lang: "de"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/248/20210101/de/xml/fedlex-data-admin-ch-eli-cc-2011-248-20210101-de-xml-8.xml"
+version: "2026-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/248/20260401/de/xml/fedlex-data-admin-ch-eli-cc-2011-248-20260401-de-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Organisationsverordnung <br>für das Eidgenössische Departement <br>für auswä
 
 (OV-EDA)
 
-vom 20. April 2011 (Stand am 1. Januar 2021)
+vom 20. April 2011 (Stand am 1. April 2026)
 
 Der Schweizerische Bundesrat,
 
@@ -57,10 +57,10 @@ Das EDA beachtet bei der Verfolgung seiner Ziele und Tätigkeiten neben den allg
 
 ###### Art. 3 Besondere Zuständigkeiten
 
-Das EDA entscheidet über:
+Die Vorsteherin oder der Vorsteher des EDA entscheidet über:[^5]
 
 - a. die Eröffnung und Schliessung der konsularischen Posten;
-- b. den Übergang der diplomatischen Zuständigkeit für ein Land von einer Mission auf eine andere;
+- b.[^6] den Übergang der diplomatischen oder konsularischen Zuständigkeit für ein Land von einer Mission auf eine andere;
 - c. die Vertretung der Schweiz vor internationalen Gerichten und Streitbeilegungsorganen; die Zuständigkeiten anderer Departemente bleiben vorbehalten.
 
 ###### Art. 4 Ziele und Funktionen der Verwaltungseinheiten
@@ -77,22 +77,27 @@ Die Ziele und Funktionen nach den Artikeln 5–13 dienen den Verwaltungseinheite
 
 Das Generalsekretariat (GS-EDA) übt die Funktionen nach Artikel 42 RVOG aus und nimmt insbesondere folgende Aufgaben wahr:
 
-- a.[^5] Es unterstützt die Vorsteherin oder den Vorsteher des EDA als Mitglied des Bundesrates und als Chef oder Chefin des EDA.
-- a<sup>bis</sup>.[^6] Es vertritt die Vorsteherin oder den Vorsteher des EDA in allen das Generalsekretariat betreffenden Fragen nach innen und nach aussen. In Absprache mit der verantwortlichen Direktion für Ressourcen vertritt es die strategischen Interessen des Departements in Ressourcenfragen.
+- a.[^7] Es unterstützt die Vorsteherin oder den Vorsteher des EDA als Mitglied des Bundesrates und als Chef oder Chefin des EDA.
+- a<sup>bis</sup>.[^8] Es vertritt die Vorsteherin oder den Vorsteher des EDA in allen das Generalsekretariat betreffenden Fragen nach innen und nach aussen. In Absprache mit der verantwortlichen Direktion für Ressourcen vertritt es die strategischen Interessen des Departements in Ressourcenfragen.
 - b. Es plant, koordiniert, kontrolliert und initiiert die Departementsgeschäfte und begleitet insbesondere die wichtigen departementsübergreifenden Geschäfte.
 - c. Es plant, gestaltet und koordiniert die Information und Kommunikation des EDA gegenüber der Öffentlichkeit im In- und Ausland.
-- d.[^7] Es stellt die historischen Folgearbeiten im Nachgang zur Unabhängigen Expertenkommission «Schweiz – zweiter Weltkrieg» sicher, vertritt das EDA in der Kommission für die Veröffentlichung Diplomatischer Dokumente der Schweiz und ist zuständig für die Behandlung aller Gesuche um Einsichtnahme in das Archivgut des EDA, das noch einer Schutzfrist unterliegt.
-- e.[^8] Es erfüllt die Aufgaben, die dem EDA durch die Gesetzgebung über die Landeskommunikation übertragen werden; namentlich informiert es im In‑ und Ausland über die Aussenpolitik der Schweiz und fördert das Ansehen der Schweiz im Ausland. Es koordiniert seine Tätigkeiten mit entsprechenden Tätigkeiten anderer bundesinterner oder -externer Stellen.
-- f.[^9] Es stellt in Zusammenarbeit mit dem Eidgenössischen Departement des Innern die aussenpolitische Koordination im Bereich Kulturpolitik sicher.
-- g.[^10] Es übt die Aufsicht über die Geschäftsführung des EDA aus.
-- h.[^11] Es stellt im EDA die Chancengleichheit in Bezug auf Geschlecht und Sprache sicher.
-- i.[^12] Es führt das Kompetenzzentrum Verträge und Beschaffungen für das gesamte EDA und übt die Aufsicht über die öffentlichen Beschaffungen und das Vertragsmanagement für das EDA aus.
-- j.[^13] Es führt das «Compliance Office» als Anlaufstelle für Meldungen von Unregelmässigkeiten und Missständen, die im Zusammenhang mit EDA-Aufgaben stehen, und ist in Zusammenarbeit mit der Interdepartementalen Arbeitsgruppe zur Korruptionsbekämpfung und mit der Abteilung Sektorielle Aussenpolitiken des EDA für die Korruptions- und Missbrauchsprävention im EDA zuständig.
-- k.[^14] Es nimmt den internen Beschwerdedienst des EDA wahr.
+- c<sup>bis</sup>.[^9] Es unterstützt das Departement bei der operationellen und logistischen Organisation von multilateralen Konferenzen und Grossanlässen.
+- d.[^10] Es behandelt Gesuche um Einsichtnahme in das Archivgut des EDA, das noch einer Schutzfrist unterliegt.
+- e.[^11] Es fördert das Ansehen der Schweiz im Ausland und stärkt ihre Netzwerke nach den Vorgaben der Gesetzgebung über die Landeskommunikation und der Strategie Landeskommunikation des Bundesrates; es koordiniert seine Tätigkeiten mit entsprechenden Tätigkeiten anderer bundesinterner oder -externer Stellen.
+- f.[^12] Es stellt in Zusammenarbeit mit dem Eidgenössischen Departement des Innern die aussenpolitische Koordination im Bereich Kulturpolitik sicher.
+- g.[^13] Es übt die Aufsicht über die Geschäftsführung des EDA aus.
+- h.[^14] Es stellt im EDA die Chancengleichheit in Bezug auf Geschlecht, Sprache und Behinderungen sicher.
+- i.[^15] Es übt die Aufsicht über die öffentlichen Beschaffungen und das Vertragsmanagement des EDA aus.
+- j.[^16] Es ist Anlaufstelle für Meldungen von Unregelmässigkeiten und Missständen, die im Zusammenhang mit Aufgaben des EDA stehen.
+- k.[^17] Es ist in Zusammenarbeit mit anderen Stellen inner- und ausserhalb des EDA für die Korruptions- und Missbrauchsprävention im EDA zuständig.
+- l.[^18] Es gewährleistet die Umsetzung der Vorschriften zur Informationssicherheit, zum Datenschutz und zum Öffentlichkeitsprinzip.
+- m.[^19] Es dient als interner Beschwerdedienst des EDA.
 
-<sup>2</sup> Die dem Generalsekretariat unterstellte Interne Revision EDA (IR EDA) übt ihre Tätigkeit im Rahmen der gesetzlichen Vorschriften und der Geschäftsordnung selbstständig und unabhängig aus und unterstützt damit das Generalsekretariat und die Departementsleitung in der Wahrnehmung ihrer Aufsichtsverantwortung.[^15]
+<sup>2</sup> Die dem Generalsekretariat unterstellte Interne Revision EDA (IR EDA) übt ihre Tätigkeit im Rahmen der gesetzlichen Vorschriften und der Geschäftsordnung selbstständig und unabhängig aus und unterstützt damit das Generalsekretariat und die Departementsleitung in der Wahrnehmung ihrer Aufsichtsverantwortung.[^20]
 
-## 2. Abschnitt:[^16] Staatssekretariat EDA
+<sup>3</sup> Dem GS-EDA unterstellt sind ausserdem die oder der Informationssicherheitsbeauftragte des EDA, die Beraterin oder der Berater des EDA für Datenschutz und die Beraterin oder der Berater des EDA für das Öffentlichkeitsprinzip.[^21]
+
+## 2. Abschnitt:[^22] Staatssekretariat EDA
 
 ###### Art. 6
 
@@ -106,18 +111,20 @@ Die Staatssekretärin oder der Staatssekretär:
 - b. vertritt die Vorsteherin oder den Vorsteher des EDA nach innen und nach aussen, soweit es nicht um Fragen geht, die das Generalsekretariat betreffen;
 - c. hat in Vertretung der Vorsteherin oder des Vorstehers des EDA umfassende Weisungsbefugnisse gegenüber den Direktorinnen und Direktoren.
 
+<sup>2bis</sup> Das Staatssekretariat EDA ist in thematische Abteilungen, geografische Abteilungen und Dienstleistungsbereiche untergliedert.[^23]
+
 <sup>3</sup>
 
 Das Staatssekretariat EDA nimmt im Bereich der thematischen Abteilungen folgende Funktionen wahr:
 
-- a. In Absprache mit den zuständigen Departementen setzt es friedenspolitische Massnahmen und Interventionen zum Schutz der Menschenrechte und der Demokratie um und bearbeitet Fragen der Sanktionenpolitik.
-- b. Es betreut die internationale Sicherheits- und Abrüstungspolitik, trägt zur Rüstungskontrolle bei, unterstützt die Departementsleitung in den sicherheitspolitischen Organen des Bundes und führt einen Dokumentationsdienst.
+- a.[^24] Es setzt in Absprache mit den zuständigen Departementen friedenspolitische Massnahmen und Interventionen zum Schutz der Menschenrechte und der Demokratie um.
+- b.[^25] Es betreut die internationale Sicherheits- und Abrüstungspolitik, trägt zur Rüstungskontrolle bei, unterstützt die Departementsleitung in den sicherheitspolitischen Organen des Bundes und bearbeitet Fragen der Sanktionenpolitik.
 - c. Es erfüllt die Aufsichts- und Vollzugsaufgaben im Bereich der im Ausland erbrachten privaten Sicherheitsdienstleistungen.
-- d. Es ist verantwortlich für die Sicherheit der schweizerischen Auslandsvertretungen und ihres Personals und bewältigt Sicherheitszwischenfälle, die das Personal der schweizerischen Vertretungen betreffen.
+- d. …[^26]
 - e. Es stellt die Kohärenz der schweizerischen Position in internationalen Organisationen und Gremien sicher.
 - f. Es wirkt in internationalen Organisationen und Gremien bei der Bearbeitung politischer, institutioneller, personeller und budgetärer Fragen mit; dies gilt auch dort, wo die Federführung bei anderen Departementen liegt.
 - g. Es fördert die Rolle der Schweiz als Gaststaat internationaler Organisationen sowie die Präsenz von Schweizerinnen und Schweizern in internationalen Organisationen.
-- h. Es stellt die aussenpolitische Koordination in den Bereichen Migrations-, Wirtschafts-, Finanzplatz-, Umwelt-, Gesundheits-, Verkehrs-, Energie-, <br> Digitalisierungs-, Bildungs- und Wissenschaftspolitik sicher.
+- h.[^27] Es stellt die aussenpolitische Koordination in den Bereichen Wirtschafts-, Finanzplatz-, Umwelt-, Gesundheits-, Energie-, Digitalisierungs-, Bildungs- und Wissenschaftspolitik sicher.
 
 <sup>4</sup>
 
@@ -134,17 +141,18 @@ Es nimmt im Bereich der geografischen Abteilungen folgende Funktionen wahr:
 Es nimmt im Dienstleistungsbereich folgende Funktionen wahr:
 
 - a. Es entwickelt aussenpolitische Strategien und Konzepte.
+- a<sup>bis</sup>.[^28] Es dient als Anlaufstelle für historische Fragestellungen, die das Departement betreffen.
 - b. Es berät und unterstützt die Bundespräsidentin oder den Bundespräsidenten bei der Planung, Koordination und Wahrnehmung der aussenpolitischen Kontakte.
 - c. Es koordiniert die aussenpolitischen Tätigkeiten innerhalb des EDA und zwischen den Departementen und nimmt departementsintern die dazugehörigen Aufsichtsaufgaben wahr.
 - d. Es nimmt den Protokolldienst wahr.
-- e. Es ist verantwortlich für die Krisenprävention, die Krisenvorbereitung und das Krisenmanagement des EDA und bewältigt Krisen im Ausland, von denen Schweizer Bürgerinnen und Bürger betroffen sind.
+- [tab] e. und f. …[^29]
 - f. Es führt das Zentrum für Analyse und Prospektion.
 - g. Es stellt den Geschäftsverkehr zwischen den Verwaltungseinheiten und den schweizerischen Vertretungen im Ausland sicher und koordiniert ihn, unter Vorbehalt derjenigen Geschäftsbereiche, in denen die Verwaltungseinheiten aufgrund spezieller Regelungen direkt mit den schweizerischen Vertretungen im Ausland verkehren; es erteilt den schweizerischen Vertretungen im Ausland die entsprechenden Weisungen.
-- h. Es unterstützt das Departement bei der operationellen und logistischen Organisation von multilateralen Konferenzen.
+- h. …[^30]
 
 ## 3. Abschnitt: Ämter
 
-###### Art. 7[^17]
+###### Art. 7[^31]
 
 ###### Art. 8 Direktion für Völkerrecht
 
@@ -165,22 +173,22 @@ Zur Verfolgung dieser Ziele nimmt die Direktion für Völkerrecht namentlich fol
 
 - a. Sie berät den Bundesrat rechtlich bei der Führung seiner Aussenpolitik.
 - b. Sie wirkt bei der Erarbeitung des Völkerrechts mit, namentlich bei Verhandlungen, beim Abschluss und bei der Umsetzung internationaler Verträge.
-- c.[^18] Sie pflegt die nachbarrechtliche und grenzüberschreitende Zusammenarbeit und kümmert sich um die rechtlichen Aspekte der Beziehungen zum Fürstentum Liechtenstein sowie um die Wahrung der Interessen der liechtensteinischen Staatsangehörigen im Ausland.
+- c.[^32] Sie pflegt die nachbarrechtliche und grenzüberschreitende Zusammenarbeit und kümmert sich um die rechtlichen Aspekte der Beziehungen zum Fürstentum Liechtenstein sowie um die Wahrung der Interessen der liechtensteinischen Staatsangehörigen im Ausland.
 - d. Sie betreut das Verfahren zum Abschluss von Staatsverträgen, führt die dazugehörige Dokumentation und nimmt Depositarfunktionen wahr.
-- e.[^19] Sie übt die Aufsichts- und Vollzugsaufgaben in der Seeschifffahrt aus, betreut das Seerecht und das Recht der Antarktis und führt die Delegation bei der Zentralkommission für die Rheinschifffahrt.
-- f. Sie koordiniert die Terrorismusbekämpfung auf aussenpolitischer Ebene.
-- f<sup>bis</sup>.[^20] Sie definiert und vertritt die Haltung des EDA gegenüber schweizerischen Verwaltungs- und Justizorganen bei Rechtsfragen, die das Völkerrecht und die Aussenbeziehungen der Schweiz betreffen.
-- g.[^21]
+- e.[^33] Sie übt die Aufsichts- und Vollzugsaufgaben in der Seeschifffahrt aus, betreut das Seerecht und das Recht der Antarktis und führt die Delegation bei der Zentralkommission für die Rheinschifffahrt.
+- f. …[^34]
+- f<sup>bis</sup>.[^35] Sie definiert und vertritt die Haltung des EDA gegenüber schweizerischen Verwaltungs- und Justizorganen bei Rechtsfragen, die das Völkerrecht und die Aussenbeziehungen der Schweiz betreffen.
+- g.[^36]
   Sie bearbeitet überdies folgende Aufgabenbereiche:
   - 1. Menschenrechte, humanitäres Völkerrecht und internationale Strafjustiz; die Zuständigkeit anderer Departemente bleibt vorbehalten,
   - 2. Rechtsfragen der internationalen Sicherheit und Neutralität,
   - 3. diplomatischer Schutz,
-  - 4. diplomatisches und konsularisches Recht, einschliesslich der Vollzugsaufgaben, die dem EDA in den internationalen Abkommen über das diplomatische und konsularische Recht, insbesondere in den vom Bundesrat abgeschlossenen Abkommen mit institutionellen Begünstigten im Sinne des Gaststaatgesetzes vom 22. Juni 2007[^22] zugewiesen werden,
+  - 4. diplomatisches und konsularisches Recht, einschliesslich der Vollzugsaufgaben, die dem EDA in den internationalen Abkommen über das diplomatische und konsularische Recht, insbesondere in den vom Bundesrat abgeschlossenen Abkommen mit institutionellen Begünstigten im Sinne des Gaststaatgesetzes vom 22. Juni 2007[^37] zugewiesen werden,
   - 5. Koordination der schweizerischen Politik bezüglich unrechtmässig erworbener Vermögenswerte politisch exponierter Personen; die Zuständigkeit anderer Departemente bleibt vorbehalten.
 
 ###### Art. 9 Direktion für Entwicklung und Zusammenarbeit
 
-<sup>1</sup> Die Direktion für Entwicklung und Zusammenarbeit (DEZA) verfolgt die Ziele, die im Bundesgesetz vom 19. März 1976[^23] über die internationale Entwicklungszusammenarbeit und humanitäre Hilfe und im Bundesgesetz vom 24. März 2006[^24] über die Zusammenarbeit mit den Staaten Osteuropas festgelegt sind.
+<sup>1</sup> Die Direktion für Entwicklung und Zusammenarbeit (DEZA) verfolgt die Ziele, die im Bundesgesetz vom 19. März 1976[^38] über die internationale Entwicklungszusammenarbeit und humanitäre Hilfe und im Bundesgesetz vom 24. März 2006[^39] über die Zusammenarbeit mit den Staaten Osteuropas festgelegt sind.
 
 <sup>2</sup>
 
@@ -190,22 +198,22 @@ Sie verfolgt dabei insbesondere folgende strategischen Ziele:
 - b. Zugang zu Ressourcen und Dienstleistungen für alle schaffen;
 - c. nachhaltiges Wirtschaftswachstum fördern;
 - d. Transition zu demokratischen, marktwirtschaftlichen Systemen unterstützen;
-- e. entwicklungsfördernde, umweltschonende und sozialverträgliche Globalisierung mitgestalten.[^25]
+- e. entwicklungsfördernde, umweltschonende und sozialverträgliche Globalisierung mitgestalten.[^40]
 
 <sup>3</sup>
 
 Zur Verfolgung dieser Ziele nimmt sie insbesondere folgende Funktionen wahr:
 
-- a.[^26] Sie erarbeitet zusammen mit dem Staatssekretariat EDA, dem Staatssekretariat für Wirtschaft (SECO) und dem Eidgenössischen Finanzdepartement (EFD) sowie allfällig weiteren Verwaltungsstellen die Gesamtkonzeption der schweizerischen internationalen Zusammenarbeit und legt darüber Rechenschaft ab gegenüber dem Parlament.
+- a.[^41] Sie erarbeitet zusammen mit dem Staatssekretariat EDA, dem Staatssekretariat für Wirtschaft (SECO) und dem Eidgenössischen Finanzdepartement (EFD) sowie allfällig weiteren Verwaltungsstellen die Gesamtkonzeption der schweizerischen internationalen Zusammenarbeit und legt darüber Rechenschaft ab gegenüber dem Parlament.
 - b. Sie setzt die internationale Zusammenarbeit um. Die Umsetzung in Partnerländern erfolgt mit staatlichen und zivilgesellschaftlichen Organisationen sowie in Partnerschaft mit dem Privatsektor. Auf internationaler Ebene arbeitet sie mit Staaten und internationalen Organisationen zusammen.
 - c. Sie vertritt die Schweiz in multilateralen und internationalen Organisationen und Gremien, die sich mit Themen der internationalen Zusammenarbeit beschäftigen.
 - d. Sie ist auf der Ebene des Bundes zuständig für die Gesamtkoordination der internationalen Zusammenarbeit.
 - e. Sie fördert in enger Koordination mit anderen Ämtern die Kohärenz im Bereich der Entwicklungspolitik.
-- f. Sie setzt gemeinsam mit dem SECO den Bundesbeschluss über den Beitrag der Schweiz zur Verringerung der wirtschaftlichen und sozialen Ungleichheiten in der erweiterten Europäischen Union um.[^27]
+- f. Sie setzt gemeinsam mit dem SECO den Bundesbeschluss über den Beitrag der Schweiz zur Verringerung der wirtschaftlichen und sozialen Ungleichheiten in der erweiterten Europäischen Union um.[^42]
 
-<sup>4</sup> …[^28]
+<sup>4</sup> …[^43]
 
-###### Art. 9a[^29]
+###### Art. 9a[^44]
 
 ###### Art. 10 Direktion für Ressourcen
 
@@ -224,26 +232,21 @@ Sie verfolgt dabei folgende Ziele:
 
 Bei der Verfolgung dieser Ziele nimmt sie folgende Funktionen wahr, soweit diese nicht den anderen Direktionen übertragen sind:
 
-- a. Sie bewirtschaftet Personal und Finanzen und erbringt Logistik- und Telematikdienstleistungen.
-- b.[^30] Sie ernennt die Honorarpostenchefinnen und -chefs und die Honorarvizekonsulinnen und -konsuln, die nicht Postenchefs sind.
-- c.[^31] Sie besorgt die Rechtsetzung, Rechtsanwendung und Rechtsberatung für das EDA; vorbehalten bleiben die Zuständigkeiten der Direktion für Völkerrecht sowie des GS-EDA.
+- a.[^45] Sie bewirtschaftet Personal und Finanzen und erbringt Logistik- und Informatikdienstleistungen.
+- b.[^46] Sie ernennt die Honorarpostenchefinnen und -chefs und die Honorarvizekonsulinnen und -konsuln, die nicht Postenchefs sind.
+- c.[^47] Sie besorgt die Rechtsetzung, Rechtsanwendung und Rechtsberatung für das EDA; vorbehalten bleiben die Zuständigkeiten der Direktion für Völkerrecht sowie des GS-EDA.
 
 <sup>4</sup>
 
-Der Direktion für Ressourcen unterstellt sind:
-
-- a.[^32] die oder der Informationssicherheitsbeauftragte, die Beraterin oder der Berater für Datenschutz und die Beraterin oder der Berater für das Öffentlichkeitsprinzip im EDA.
-- b. die Bundesreisezentrale.
-
-<sup>5</sup>
-
-Die Bundesreisezentrale erbringt namentlich folgende Leistungen zugunsten oder im Auftrag des Bundes:
+Der Direktion für Ressourcen unterstellt ist die Bundesreisezentrale. Sie erbringt folgende Leistungen zugunsten oder im Auftrag des Bundes:
 
 - a. weltweite Reisedienstleistungen und Sicherstellung günstiger Reisekonditionen;
 - b. Dienstleistungen im Zusammenhang mit dem Vollzug der Weg- und Ausweisung ausländischer Personen;
-- c. Dienstleistungen im Zusammenhang mit der Organisation von Konferenzen.[^33]
+- c. Dienstleistungen im Zusammenhang mit der Organisation von Konferenzen.[^48]
 
-###### Art. 11[^34] Konsularische Direktion
+<sup>5</sup> …[^49]
+
+###### Art. 11[^50] Konsularische Direktion
 
 <sup>1</sup> Die Konsularische Direktion (KD) sorgt als «Guichet unique» für effiziente und kundenfreundliche konsularische Dienstleistungen weltweit. Sie nimmt innerhalb der Bundesverwaltung die Koordinationsrolle als zentrale Anlaufstelle für Auslandschweizerangelegenheiten wahr.
 
@@ -251,17 +254,19 @@ Die Bundesreisezentrale erbringt namentlich folgende Leistungen zugunsten oder i
 
 Zur Verfolgung dieser Ziele nimmt die Konsularische Direktion insbesondere folgende Funktionen wahr:
 
-- a. Sie schafft die nötigen Grundlagen für die konsularischen Dienstleistungen, die für Auslandschweizerinnen und -schweizer, durchreisende Bürgerinnen und Bürger sowie ausländische Leistungsbezügerinnen und -bezüger weltweit erbracht werden.
-- b. Sie unterstützt die konsularischen Abteilungen im Ausland bei der Erbringung ihrer Dienstleistungen und stellt ihnen zweckdienliche Arbeitsinstrumente zur Verfügung.
+- a.[^51] Sie schafft die nötigen Grundlagen für die konsularischen Dienstleistungen, die für Schweizerinnen und Schweizer im Ausland sowie ausländische Leistungsbezügerinnen und -bezüger weltweit erbracht werden.
+- b.[^52] Sie unterstützt die konsularischen Abteilungen im Ausland bei der Erbringung ihrer Dienstleistungen, stellt den Auslandvertretungen zweckdienliche Arbeitsinstrumente sowie ein konsularisches Aus- und Weiterbildungsangebot zur Verfügung und arbeitet im Rahmen von Kooperationsvereinbarungen mit internationalen und privaten Partnern zusammen.
 - c. Sie dient als Schnittstelle und Informationsdrehscheibe zwischen den Auslandvertretungen und den Ansprechpartnern in der Schweiz und im Ausland.
-- d. Sie koordiniert und optimiert die Zusammenarbeit bei der Erbringung konsularischer Dienstleistungen innerhalb des EDA, mit anderen Bundesstellen und kantonalen Gremien sowie mit ausländischen Aussenministerien und weiteren internationalen Partnern.
-- e. Sie betreibt eine Helpline, die rund um die Uhr Auskünfte über sämtliche konsularischen Dienstleistungen erteilt.
-- f. Sie betreut konsularische Schutzfälle; vorbehalten bleibt die Zuständigkeit des Eidgenössischen Justiz- und Polizeidepartements im Bereich der internationalen Kindsentführungen.
-- g. Sie betreut die Belange der Auslandschweizerinnen und -schweizer sowie von schweizerischen Institutionen im Ausland. Dabei unterstützt und fördert sie insbesondere die politischen, wirtschaftlichen und kulturellen Interessen der Auslandschweizergemeinschaft und stellt die Information zu auslandschweizerspezifischen Fragen sicher.
+- d.[^53] Sie koordiniert und optimiert die Zusammenarbeit bei der Erbringung ihrer Dienstleistungen mit den weiteren Organisationseinheiten des EDA, mit anderen Bundesstellen und kantonalen Gremien sowie mit ausländischen Aussenministerien und weiteren internationalen Partnern.
+- e.[^54] Sie erteilt rund um die Uhr Auskünfte über die konsularischen Dienstleistungen, übernimmt dabei Beratungs- und Unterstützungsaufgaben und erstellt die Reisehinweise des EDA.
+- f.[^55] Sie betreut konsularische Schutzfälle; vorbehalten bleibt die Zuständigkeit des Eidgenössischen Justiz- und Polizeidepartements im Bereich der internationalen Kindsentführungen in Ländern, die dem Übereinkommen vom 25. Oktober 1980[^56] über die zivilrechtlichen Aspekte internationaler Kindesentführungen beigetreten sind.
+- g.[^57] Sie betreut die Belange der Auslandschweizerinnen und -schweizer sowie von schweizerischen Institutionen im Ausland; dabei unterstützt und fördert sie insbesondere die politischen, wirtschaftlichen und kulturellen Interessen der Auslandschweizergemeinschaft und stellt sicher, dass die Schweizerinnen und Schweizer im Ausland die Informationen nach Artikel 10 des Auslandschweizergesetzes vom 26. September 2014[^58] erhalten.
 - h. Sie gewährt Sozialhilfe an bedürftige Auslandschweizerinnen und -schweizer.
-- i. Sie unterhält einen Beratungsdienst. Die Beratung umfasst die Abgabe von allgemeinen Informationen zu Auslandaufenthalt, Aus- und Rückwanderung.
+- i. …[^59]
+- j.[^60] Sie unterstützt die schweizerischen Vertretungen im Ausland bei der Krisenvorbereitung und koordiniert die Bewältigung von Krisen im Ausland, von denen schweizerische Vertretungen oder Schweizer Bürgerinnen und Bürger betroffen sind.
+- k.[^61] Sie ist verantwortlich für die Sicherheit der schweizerischen Vertretungen im Ausland und ihres Personals und behandelt Sicherheitszwischenfälle, die das Personal der schweizerischen Vertretungen betreffen.
 
-## 4. Abschnitt: Schweizerische Vertretungen im Ausland
+## 4. Abschnitt: Schweizerische Vertretungen im Ausland[^62]
 
 ###### Art. 12
 
@@ -273,21 +278,47 @@ Zur Verfolgung dieser Ziele nimmt die Konsularische Direktion insbesondere folge
 
 <sup>4</sup> Sie erbringen im Rahmen ihrer Zuständigkeit die nötigen konsularischen Dienstleistungen.
 
-<sup>5</sup> Sie sind dem Staatssekretariat EDA unterstellt; vorbehalten bleiben die Funktionen anderer zuständiger Direktionen, insbesondere diejenigen der Direktion für Ressourcen nach Artikel 10.[^35]
+<sup>5</sup> Sie sind dem Staatssekretariat EDA unterstellt; vorbehalten bleiben die Funktionen anderer zuständiger Direktionen, insbesondere diejenigen der Direktion für Ressourcen nach Artikel 10.[^63]
 
 ## 5. Abschnitt: …
 
-###### Art. 13[^36]
+###### Art. 13[^64]
 
-# 3. Kapitel: Schlussbestimmungen
+# 3. Kapitel:[^65] Krisenorganisation des EDA
+
+###### Art. 13a Aufgaben
+
+<sup>1</sup> Das EDA verfügt für Krisen, die nicht durch das Mandat anderer Einheiten des EDA abgedeckt sind, über eine Krisenorganisation auf Stufe Departement (Krisenorganisation des EDA).
+
+<sup>2</sup>
+
+Diese hat insbesondere folgende Aufgaben:
+
+- a. Steuerung und Koordination des Krisenmanagements innerhalb des EDA;
+- b. Lageverfolgung und -beurteilung;
+- c. Kommunikation nach innen und aussen.
+
+###### Art. 13b Aktivierung
+
+Die Vorsteherin oder der Vorsteher des EDA entscheidet über die Aktivierung der Krisenorganisation des EDA.
+
+###### Art. 13c Leitung
+
+<sup>1</sup> Die Krisenorganisation des EDA wird von der Generalsekretärin oder vom Generalsekretär des EDA geleitet.
+
+<sup>2</sup> Sie oder er kann für die Bildung der Krisenorganisation auf die personellen und technischen Ressourcen der Organisationseinheiten des Departements zurückgreifen und ist diesen gegenüber weisungsbefugt.
+
+<sup>3</sup> Sie oder er kann die Leitung der Krisenorganisation des EDA an die Staatssekretärin oder den Staatssekretär des EDA oder an eine Direktorin oder einen Direktor des EDA delegieren.
+
+# 4. Kapitel:[^66] Schlussbestimmungen
 
 ###### Art. 14 Aufhebung bisherigen Rechts
 
-Die Organisationsverordnung vom 29. März 2000[^37] für das Eidgenössische Departement für auswärtige Angelegenheiten wird aufgehoben.
+Die Organisationsverordnung vom 29. März 2000[^67] für das Eidgenössische Departement für auswärtige Angelegenheiten wird aufgehoben.
 
 ###### Art. 15 Änderung bisherigen Rechts
 
-…[^38]
+…[^68]
 
 ###### Art. 16 Inkrafttreten
 
@@ -297,37 +328,67 @@ Diese Verordnung tritt am 15. Mai 2011 in Kraft.
 [^2]: SR 172.010.1
 [^3]: Fassung gemäss Ziff. I der V vom 21. Jan. 2015, in Kraft seit 1. März 2015 (AS 2015 357).
 [^4]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) auf den 1. Jan. 2013 angepasst.
-[^5]: Fassung gemäss Ziff. I der V vom 23. Mai 2018, in Kraft seit 1. Juli 2018 (AS 2018 2241).
-[^6]: Eingefügt durch Ziff. I der V vom 23. Mai 2018, in Kraft seit 1. Juli 2018 (AS 2018 2241).
-[^7]: Fassung gemäss Ziff. I der V vom 21. Jan. 2015, in Kraft seit 1. März 2015 (AS 2015 357).
-[^8]: Fassung gemäss Ziff. I der V vom 21. Jan. 2015, in Kraft seit 1. März 2015 (AS 2015 357).
-[^9]: Fassung gemäss Ziff. I der V vom 21. Jan. 2015, in Kraft seit 1. März 2015 (AS 2015 357).
-[^10]: Fassung gemäss Ziff. I der V vom 21. Jan. 2015, in Kraft seit 1. März 2015 (AS 2015 357).
-[^11]: Fassung gemäss Ziff. I der V vom 21. Jan. 2015, in Kraft seit 1. März 2015 (AS 2015 357).
+[^5]: Fassung gemäss Ziff. I der V vom 11. Febr. 2026, in Kraft seit 1. April 2026 (AS 2026 93).
+[^6]: Fassung gemäss Ziff. I der V vom 11. Febr. 2026, in Kraft seit 1. April 2026 (AS 2026 93).
+[^7]: Fassung gemäss Ziff. I der V vom 23. Mai 2018, in Kraft seit 1. Juli 2018 (AS 2018 2241).
+[^8]: Eingefügt durch Ziff. I der V vom 23. Mai 2018, in Kraft seit 1. Juli 2018 (AS 2018 2241).
+[^9]: Eingefügt durch Ziff. I der V vom 11. Febr. 2026, in Kraft seit 1. April 2026 (AS 2026 93).
+[^10]: Fassung gemäss Ziff. I der V vom 11. Febr. 2026, in Kraft seit 1. April 2026 (AS 2026 93).
+[^11]: Fassung gemäss Ziff. I der V vom 11. Febr. 2026, in Kraft seit 1. April 2026 (AS 2026 93).
 [^12]: Fassung gemäss Ziff. I der V vom 21. Jan. 2015, in Kraft seit 1. März 2015 (AS 2015 357).
-[^13]: Eingefügt durch Ziff. I der V vom 21. Jan. 2015, in Kraft seit 1. März 2015 (AS 2015 357).
-[^14]: Eingefügt durch Ziff. I der V vom 21. Jan. 2015, in Kraft seit 1. März 2015 (AS 2015 357).
-[^15]: Fassung gemäss Ziff. I der V vom 21. Jan. 2015, in Kraft seit 1. März 2015 (AS 2015 357).
-[^16]: Fassung gemäss Ziff. I der V vom 11. Dez. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5899).
-[^17]: Aufgehoben durch Ziff. I der V vom 11. Dez. 2020, mit Wirkung seit 1. Jan. 2021 (AS 2020 5899).
-[^18]: Fassung gemäss Ziff. I der V vom 21. Jan. 2015, in Kraft seit 1. März 2015 (AS 2015 357).
-[^19]: Fassung gemäss Ziff. I der V vom 21. Jan. 2015, in Kraft seit 1. März 2015 (AS 2015 357).
-[^20]: Eingefügt durch Ziff. I der V vom 21. Jan. 2015, in Kraft seit 1. März 2015 (AS 2015 357).
-[^21]: Fassung gemäss Ziff. I der V vom 21. Jan. 2015, in Kraft seit 1. März 2015 (AS 2015 357).
-[^22]: SR 192.12
-[^23]: SR 974.0
-[^24]: [AS 2007 2387]. Siehe heute: das BG vom 30. September 2016 (SR 974.1).
-[^25]: Fassung gemäss Ziff. I der V vom 21. Jan. 2015, in Kraft seit 1. März 2015 (AS 2015 357).
-[^26]: Fassung gemäss Ziff. I der V vom 11. Dez. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5899).
-[^27]: Fassung gemäss Ziff. I der V vom 21. Jan. 2015, in Kraft seit 1. März 2015 (AS 2015 357).
-[^28]: Aufgehoben durch Ziff. I der V vom 21. Jan. 2015, mit Wirkung seit 1. März 2015 (AS 2015 357). Berichtigung vom 24. März 2015 (AS 2015 967).
-[^29]: Eingefügt durch Ziff. I 3 der V vom 15. Juni 2012 (Neugliederung der Departemente) (AS 2012 3631). Aufgehoben durch Ziff. I der V vom 11. Dez. 2020, mit Wirkung seit 1. Jan. 2021 (AS 2020 5899).
-[^30]: Fassung gemäss Ziff. I der V vom 21. Jan. 2015, in Kraft seit 1. März 2015 (AS 2015 357).
-[^31]: Fassung gemäss Ziff. I der V vom 21. Jan. 2015, in Kraft seit 1. März 2015 (AS 2015 357).
+[^13]: Fassung gemäss Ziff. I der V vom 21. Jan. 2015, in Kraft seit 1. März 2015 (AS 2015 357).
+[^14]: Fassung gemäss Ziff. I der V vom 11. Febr. 2026, in Kraft seit 1. April 2026 (AS 2026 93).
+[^15]: Fassung gemäss Ziff. I der V vom 11. Febr. 2026, in Kraft seit 1. April 2026 (AS 2026 93).
+[^16]: Eingefügt durch Ziff. I der V vom 21. Jan. 2015 (AS 2015 357). Fassung gemäss Ziff. I der V vom 11. Febr. 2026, in Kraft seit 1. April 2026 (AS 2026 93).
+[^17]: Eingefügt durch Ziff. I der V vom 21. Jan. 2015 (AS 2015 357). Fassung gemäss Ziff. I der V vom 11. Febr. 2026, in Kraft seit 1. April 2026 (AS 2026 93).
+[^18]: Eingefügt durch Ziff. I der V vom 11. Febr. 2026, in Kraft seit 1. April 2026 (AS 2026 93).
+[^19]: Eingefügt durch Ziff. I der V vom 11. Febr. 2026, in Kraft seit 1. April 2026 (AS 2026 93).
+[^20]: Fassung gemäss Ziff. I der V vom 21. Jan. 2015, in Kraft seit 1. März 2015 (AS 2015 357).
+[^21]: Eingefügt durch Ziff. I der V vom 11. Febr. 2026, in Kraft seit 1. April 2026 (AS 2026 93).
+[^22]: Fassung gemäss Ziff. I der V vom 11. Dez. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5899).
+[^23]: Eingefügt durch Ziff. I der V vom 11. Febr. 2026, in Kraft seit 1. April 2026 (AS 2026 93).
+[^24]: Fassung gemäss Ziff. I der V vom 11. Febr. 2026, in Kraft seit 1. April 2026 (AS 2026 93).
+[^25]: Fassung gemäss Ziff. I der V vom 11. Febr. 2026, in Kraft seit 1. April 2026 (AS 2026 93).
+[^26]: Aufgehoben durch Ziff. I der V vom 11. Febr. 2026, mit Wirkung seit 1. April 2026 (AS 2026 93).
+[^27]: Fassung gemäss Ziff. I der V vom 11. Febr. 2026, in Kraft seit 1. April 2026 (AS 2026 93).
+[^28]: Eingefügt durch Ziff. I der V vom 11. Febr. 2026, in Kraft seit 1. April 2026 (AS 2026 93).
+[^29]: Aufgehoben durch Ziff. I der V vom 11. Febr. 2026, mit Wirkung seit 1. April 2026 (AS 2026 93).
+[^30]: Aufgehoben durch Ziff. I der V vom 11. Febr. 2026, mit Wirkung seit 1. April 2026 (AS 2026 93).
+[^31]: Aufgehoben durch Ziff. I der V vom 11. Dez. 2020, mit Wirkung seit 1. Jan. 2021 (AS 2020 5899).
 [^32]: Fassung gemäss Ziff. I der V vom 21. Jan. 2015, in Kraft seit 1. März 2015 (AS 2015 357).
-[^33]: Fassung gemäss Ziff. I 3 der V vom 15. Juni 2012 (Neugliederung der Departemente), in Kraft seit 1. Jan. 2013 (AS 2012 3631).
-[^34]: Fassung gemäss Ziff. I der V vom 21. Jan. 2015, in Kraft seit 1. März 2015 (AS 2015 357).
-[^35]: Fassung gemäss Ziff. I der V vom 11. Dez. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5899).
-[^36]: Aufgehoben durch Ziff. I 3 der V vom 15. Juni 2012 (Neugliederung der Departemente), mit Wirkung seit 1. Jan. 2013 (AS 2012 3631).
-[^37]: [AS 2000 1239, 2002 1155 2056, 2006 2625, 2008 6419 Art. 8 Ziff. 2]
-[^38]: Die Änderung kann unter AS 2011 1631 konsultiert werden.
+[^33]: Fassung gemäss Ziff. I der V vom 21. Jan. 2015, in Kraft seit 1. März 2015 (AS 2015 357).
+[^34]: Aufgehoben durch Ziff. I der V vom 11. Febr. 2026, mit Wirkung seit 1. April 2026 (AS 2026 93).
+[^35]: Eingefügt durch Ziff. I der V vom 21. Jan. 2015, in Kraft seit 1. März 2015 (AS 2015 357).
+[^36]: Fassung gemäss Ziff. I der V vom 21. Jan. 2015, in Kraft seit 1. März 2015 (AS 2015 357).
+[^37]: SR 192.12
+[^38]: SR 974.0
+[^39]: [AS 2007 2387]. Siehe heute: das BG vom 30. September 2016 (SR 974.1).
+[^40]: Fassung gemäss Ziff. I der V vom 21. Jan. 2015, in Kraft seit 1. März 2015 (AS 2015 357).
+[^41]: Fassung gemäss Ziff. I der V vom 11. Dez. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5899).
+[^42]: Fassung gemäss Ziff. I der V vom 21. Jan. 2015, in Kraft seit 1. März 2015 (AS 2015 357).
+[^43]: Aufgehoben durch Ziff. I der V vom 21. Jan. 2015, mit Wirkung seit 1. März 2015 (AS 2015 357). Berichtigung vom 24. März 2015 (AS 2015 967).
+[^44]: Eingefügt durch Ziff. I 3 der V vom 15. Juni 2012 (Neugliederung der Departemente) (AS 2012 3631). Aufgehoben durch Ziff. I der V vom 11. Dez. 2020, mit Wirkung seit 1. Jan. 2021 (AS 2020 5899).
+[^45]: Fassung gemäss Ziff. I der V vom 11. Febr. 2026, in Kraft seit 1. April 2026 (AS 2026 93).
+[^46]: Fassung gemäss Ziff. I der V vom 21. Jan. 2015, in Kraft seit 1. März 2015 (AS 2015 357).
+[^47]: Fassung gemäss Ziff. I der V vom 21. Jan. 2015, in Kraft seit 1. März 2015 (AS 2015 357).
+[^48]: Fassung gemäss Ziff. I der V vom 11. Febr. 2026, in Kraft seit 1. April 2026 (AS 2026 93).
+[^49]: Aufgehoben durch Ziff. I der V vom 11. Febr. 2026, mit Wirkung seit 1. April 2026 (AS 2026 93).
+[^50]: Fassung gemäss Ziff. I der V vom 21. Jan. 2015, in Kraft seit 1. März 2015 (AS 2015 357).
+[^51]: Fassung gemäss Ziff. I der V vom 11. Febr. 2026, in Kraft seit 1. April 2026 (AS 2026 93).
+[^52]: Fassung gemäss Ziff. I der V vom 11. Febr. 2026, in Kraft seit 1. April 2026 (AS 2026 93).
+[^53]: Fassung gemäss Ziff. I der V vom 11. Febr. 2026, in Kraft seit 1. April 2026 (AS 2026 93).
+[^54]: Fassung gemäss Ziff. I der V vom 11. Febr. 2026, in Kraft seit 1. April 2026 (AS 2026 93).
+[^55]: Fassung gemäss Ziff. I der V vom 11. Febr. 2026, in Kraft seit 1. April 2026 (AS 2026 93).
+[^56]: SR 0.211.230.02
+[^57]: Fassung gemäss Ziff. I der V vom 11. Febr. 2026, in Kraft seit 1. April 2026 (AS 2026 93).
+[^58]: SR 195.1
+[^59]: Aufgehoben durch Ziff. I der V vom 11. Febr. 2026, mit Wirkung seit 1. April 2026 (AS 2026 93).
+[^60]: Eingefügt durch Ziff. I der V vom 11. Febr. 2026, in Kraft seit 1. April 2026 (AS 2026 93).
+[^61]: Eingefügt durch Ziff. I der V vom 11. Febr. 2026, in Kraft seit 1. April 2026 (AS 2026 93).
+[^62]: Fassung gemäss Ziff. I der V vom 11. Febr. 2026, in Kraft seit 1. April 2026 (AS 2026 93).
+[^63]: Fassung gemäss Ziff. I der V vom 11. Dez. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 5899).
+[^64]: Aufgehoben durch Ziff. I 3 der V vom 15. Juni 2012 (Neugliederung der Departemente), mit Wirkung seit 1. Jan. 2013 (AS 2012 3631).
+[^65]: Eingefügt durch Ziff. I der V vom 11. Febr. 2026, in Kraft seit 1. April 2026 (AS 2026 93).
+[^66]: Ursprünglich 3. Kap.
+[^67]: [AS 2000 1239, 2002 1155 2056, 2006 2625, 2008 6419 Art. 8 Ziff. 2]
+[^68]: Die Änderung kann unter AS 2011 1631 konsultiert werden.

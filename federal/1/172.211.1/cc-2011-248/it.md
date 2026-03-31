@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/248"
 title: "Ordinanza del 20 aprile 2011 sull'organizzazione del Dipartimento federale degli affari esteri (OOrg-DFAE)"
 short: "OOrg-DFAE"
 lang: "it"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/248/20210101/it/xml/fedlex-data-admin-ch-eli-cc-2011-248-20210101-it-xml-8.xml"
+version: "2026-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/248/20260401/it/xml/fedlex-data-admin-ch-eli-cc-2011-248-20260401-it-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sull’organizzazione del Dipartimento federale<br>degli affari est
 
 (OOrg-DFAE)
 
-del 20 aprile 2011 (Stato 1° gennaio 2021)
+del 20 aprile 2011 (Stato 1° aprile 2026)
 
 Il Consiglio federale svizzero,
 
@@ -57,10 +57,10 @@ Nel realizzare i suoi obiettivi e le sue attività, oltre che dei principi gener
 
 ###### Art. 3 Competenze particolari
 
-Il DFAE decide circa:
+Il capo del DFAE decide circa:[^5]
 
 - a. l’apertura e la chiusura di sedi consolari;
-- b. il trasferimento, da una missione all’altra, della competenza diplomatica per un Paese;
+- b.[^6] il trasferimento, da una missione all’altra, della competenza diplomatica o consolare per un Paese;
 - c. la rappresentanza della Svizzera davanti a tribunali internazionali e organi di risoluzione delle controversie; sono fatte salve le competenze degli altri dipartimenti.
 
 ###### Art. 4 Obiettivi delle unità amministrative
@@ -78,21 +78,26 @@ Gli obiettivi secondo gli articoli 5–13 servono da guida alle unità amministr
 La Segreteria generale (SG-DFAE) svolge le funzioni di cui all’articolo 42 LOGA e adempie segnatamente i seguenti compiti:
 
 - a. sostiene il capo del Dipartimento nella sua funzione di membro del Consiglio federale e di capo del DFAE;
-- a<sup>bis</sup>.[^5] rappresenta il capo del Dipartimento all’interno e all’esterno in tutte le questioni che riguardano la Segreteria generale. D’intesa con la Direzione delle risorse responsabile difende gli interessi strategici del Dipartimento per le questioni che riguardano le risorse;
+- a<sup>bis</sup>.[^7] rappresenta il capo del Dipartimento all’interno e all’esterno in tutte le questioni che riguardano la Segreteria generale. D’intesa con la Direzione delle risorse responsabile difende gli interessi strategici del Dipartimento per le questioni che riguardano le risorse;
 - b. pianifica, coordina, controlla e avvia gli affari del Dipartimento e segue in particolare gli affari interdipartimentali importanti;
 - c. pianifica, sviluppa e coordina l’informazione e la comunicazione del DFAE nei confronti dell’opinione pubblica in Svizzera e all’estero;
-- d.[^6] garantisce il proseguimento della ricerca storica nell’ambito dei lavori della commissione indipendente di esperti «Svizzera – Seconda guerra mondiale», rappresenta il DFAE nella Commissione nazionale per la pubblicazione di documenti diplomatici svizzeri ed è responsabile del trattamento di tutte le richieste di consultazione di archivi del DFAE ancora soggetti a un termine di protezione;
-- e.[^7] svolge gli incarichi conferiti al DFAE ai sensi della legislazione sulla comunicazione dell’immagine nazionale; in particolare, trasmette informazioni all’interno e all’esterno del Paese sulla politica estera della Svizzera e promuove l’immagine nazionale all’estero. Coordina le sue attività con quelle che altri uffici, interni o esterni alla Confederazione, svolgono in questo ambito;
-- f.[^8] assicura, d’intesa con il Dipartimento federale dell’interno, il coordinamento della politica estera in materia di politica culturale;
-- g.[^9] esercita la vigilanza sulla gestione del DFAE;
-- h.[^10] garantisce la parità delle opportunità all’interno del DFAE in relazione al sesso e alla lingua;
-- i.[^11] dirige il Centro di competenza in contratti e acquisti pubblici per tutto il DFAE ed esercita la vigilanza sugli acquisti pubblici e la gestione dei contratti per il DFAE;
-- j.[^12] dirige il «Compliance Office» come interlocutore per le segnalazioni di irregolarità e malfunzionamenti connessi a compiti del DFAE ed è responsabile, in collaborazione con il Gruppo di lavoro interdipartimentale per la lotta contro la corruzione e la Divisione Politiche estere settoriali del DFAE, della prevenzione della corruzione e degli abusi all’interno del DFAE;
-- k.[^13] funge da servizio dei ricorsi interno del DFAE.
+- c<sup>bis</sup>.[^8] sostiene il Dipartimento nell’organizzazione operativa e logistica di conferenze multilaterali ed eventi importanti;
+- d.[^9] tratta le richieste di consultazione di archivi del DFAE ancora soggetti a un termine di protezione;
+- e.[^10] promuove l’immagine nazionale all’estero e consolida le sue reti di contatti ai sensi delle disposizioni della legislazione sulla comunicazione dell’immagine nazionale e della Strategia di comunicazione internazionale del Consiglio federale; coordina le sue attività con quelle che altri uffici, interni o esterni alla Confederazione, svolgono in questo ambito;
+- f.[^11] assicura, d’intesa con il Dipartimento federale dell’interno, il coordinamento della politica estera in materia di politica culturale;
+- g.[^12] esercita la vigilanza sulla gestione del DFAE;
+- h.[^13] garantisce la parità delle opportunità all’interno del DFAE in relazione al sesso, alla lingua e alle disabilità;
+- i.[^14] esercita la vigilanza sugli acquisti pubblici e la gestione dei contratti per il DFAE;
+- j.[^15] è l’interlocutore per le segnalazioni di irregolarità e malfunzionamenti connessi a compiti del DFAE;
+- k.[^16] è responsabile, in collaborazione con altri uffici interni ed esterni al DFAE, della prevenzione della corruzione e degli abusi all’interno del DFAE;
+- l.[^17] garantisce l’attuazione delle disposizioni sulla sicurezza delle informazioni, sulla protezione dei dati e sul principio della trasparenza;
+- m.[^18] funge da servizio dei ricorsi interno del DFAE.
 
-<sup>2</sup> La Revisione interna DFAE (RI DFAE), sottoposta alla SG-DFAE, esercita la sua attività in modo autonomo e indipendente nel rispetto delle disposizioni legali e del suo regolamento e in tal modo sostiene la SG-DFAE e la direzione del DFAE nell’esercizio delle loro funzioni di vigilanza.[^14]
+<sup>2</sup> La Revisione interna DFAE (RI DFAE), sottoposta alla SG-DFAE, esercita la sua attività in modo autonomo e indipendente nel rispetto delle disposizioni legali e del suo regolamento e in tal modo sostiene la SG-DFAE e la direzione del DFAE nell’esercizio delle loro funzioni di vigilanza.[^19]
 
-## Sezione 2:[^15] Segreteria di Stato del DFAE
+<sup>3</sup> Sono subordinati alla SG-DFAE anche l’incaricato della sicurezza delle informazioni presso il DFAE, il consulente per la protezione dei dati presso il DFAE e il consulente per il principio di trasparenza presso il DFAE.[^20]
+
+## Sezione 2:[^21] Segreteria di Stato del DFAE
 
 ###### Art. 6
 
@@ -106,18 +111,20 @@ Il segretario di Stato:
 - b. rappresenta il capo del DFAE sul piano interno ed esterno, a meno che non si tratti di questioni che riguardano la Segreteria generale;
 - c. dispone, come rappresentante del capo del DFAE, di un ampio potere di impartire istruzioni ai direttori.
 
+<sup>2bis</sup> La Segreteria di Stato del DFAE è suddivisa in divisioni tematiche, divisioni geografiche e servizi.[^22]
+
 <sup>3</sup>
 
 La Segreteria di Stato del DFAE svolge le seguenti funzioni nell’ambito delle divisioni tematiche:
 
-- a. attua, d’intesa con i dipartimenti competenti, provvedimenti e interventi di politica di pace al fine di tutelare i diritti dell’uomo e la democrazia e tratta questioni relative alla politica delle sanzioni;
-- b. si occupa della politica internazionale in materia di sicurezza e disarmo, contribuisce al controllo degli armamenti, sostiene la direzione del DFAE negli organi della Confederazione che si occupano di politica della sicurezza e gestisce un centro di documentazione;
+- a.[^23] attua, d’intesa con i dipartimenti competenti, provvedimenti e interventi di politica di pace al fine di tutelare i diritti dell’uomo e la democrazia;
+- b.[^24] si occupa della politica internazionale in materia di sicurezza e disarmo, contribuisce al controllo degli armamenti, sostiene la direzione del DFAE negli organi della Confederazione che si occupano di politica della sicurezza e tratta questioni relative alla politica delle sanzioni;
 - c. adempie i compiti esecutivi e di vigilanza nel campo dei servizi di sicurezza privati forniti all’estero;
-- d. è responsabile della sicurezza delle rappresentanze svizzere all’estero e del loro personale e affronta i problemi di sicurezza che coinvolgono il personale delle rappresentanze svizzere;
+- d.[^25] ...
 - e. garantisce la coerenza della posizione svizzera in organizzazioni e organismi internazionali;
 - f. partecipa, in organizzazioni e organismi internazionali, alla trattazione di questioni politiche, istituzionali, in materia di personale e budgetarie; questo vale anche quando la responsabilità spetta ad altri dipartimenti;
 - g. promuove il ruolo della Svizzera quale Stato ospite di organizzazioni internazionali e la presenza di Svizzeri nelle organizzazioni internazionali;
-- h. assicura il coordinamento in materia di politica estera nei settori della politica delle migrazioni, della politica economica, della politica della piazza finanziaria nonché della politica ambientale, sanitaria, dei trasporti, dell’energia, della digitalizzazione, della formazione e della scienza.
+- h.[^26] assicura il coordinamento in materia di politica estera nei settori della politica economica, della politica della piazza finanziaria nonché della politica ambientale, sanitaria, dell’energia, della trasformazione digitale, della formazione e della politica scientifica.
 
 <sup>4</sup>
 
@@ -131,20 +138,20 @@ La Segreteria di Stato del DFAE svolge le seguenti funzioni nell’ambito delle 
 
 <sup>5</sup>
 
-La Segreteria di Stato del DFAE svolge le seguenti funzioni nell’ambito dei servizi:
+Svolge le seguenti funzioni nell’ambito dei servizi:[^27]
 
 - a. sviluppa strategie e modelli di politica estera;
+- a<sup>bis</sup>.[^28] è l’interlocutore per le questioni storiche che concernono il Dipartimento;
 - b. consiglia e sostiene il presidente della Confederazione nella pianificazione, nel coordinamento e nella gestione dei contatti nell’ambito della politica estera;
 - c. coordina le attività di politica estera all’interno del DFAE e fra i dipartimenti e si assume i relativi compiti di vigilanza all’interno del Dipartimento;
 - d. gestisce il servizio del protocollo;
-- e. è responsabile della prevenzione delle crisi, della preparazione alle crisi e della gestione delle crisi all’interno del DFAE e affronta le crisi all’estero in cui sono coinvolti cittadini svizzeri;
-- f. dirige il Centro di analisi e previsione;
+- e. e f[^29] ...
 - g. assicura la trasmissione degli affari fra le unità amministrative e le rappresentanze svizzere all’estero e la coordina, fatti salvi i settori specifici in cui le unità amministrative, in virtù di disposizioni speciali, trattano direttamente con le rappresentanze svizzere all’estero; impartisce alle rappresentanze svizzere all’estero le istruzioni necessarie;
-- h. sostiene il Dipartimento nell’organizzazione operativa e logistica di conferenze multilaterali.
+- h.[^30] ...
 
 ## Sezione 3: Uffici
 
-###### Art. 7[^16]
+###### Art. 7[^31]
 
 ###### Art. 8 Direzione del diritto internazionale pubblico
 
@@ -165,22 +172,22 @@ Nel perseguire questi obiettivi, la Direzione del diritto internazionale pubblic
 
 - a. fornisce consulenza giuridica al Consiglio federale per la conduzione della sua politica estera;
 - b. collabora nell’elaborazione del diritto internazionale pubblico, segnatamente nell’ambito di negoziati, della conclusione e dell’attuazione di trattati internazionali;
-- c.[^17] si occupa della collaborazione nell’ambito del diritto di vicinato e transfrontaliera e cura gli aspetti giuridici delle relazioni con il Principato del Liechtenstein nonché la tutela degli interessi dei cittadini del Principato del Liechtenstein all’estero;
+- c.[^32] si occupa della collaborazione nell’ambito del diritto di vicinato e transfrontaliera e cura gli aspetti giuridici delle relazioni con il Principato del Liechtenstein nonché la tutela degli interessi dei cittadini del Principato del Liechtenstein all’estero;
 - d. cura la procedura in vista della conclusione di trattati internazionali, tiene la relativa documentazione e svolge le funzioni di depositario;
-- e.[^18] esercita compiti esecutivi e di vigilanza nell’ambito della navigazione marittima, si occupa del diritto marittimo e del diritto dell’Antartide ed è a capo della delegazione svizzera presso la Commissione centrale per la navigazione sul Reno;
-- f. coordina la lotta al terrorismo a livello di politica estera;
-- f<sup>bis</sup>.[^19] definisce e rappresenta la posizione del DFAE nei confronti degli organi amministrativi e di giustizia svizzeri in questioni giuridiche che riguardano il diritto internazionale pubblico e le relazioni estere della Svizzera;
-- g.[^20]
+- e.[^33] esercita compiti esecutivi e di vigilanza nell’ambito della navigazione marittima, si occupa del diritto marittimo e del diritto dell’Antartide ed è a capo della delegazione svizzera presso la Commissione centrale per la navigazione sul Reno;
+- f.[^34] ...
+- f<sup>bis</sup>.[^35] definisce e rappresenta la posizione del DFAE nei confronti degli organi amministrativi e di giustizia svizzeri in questioni giuridiche che riguardano il diritto internazionale pubblico e le relazioni estere della Svizzera;
+- g.[^36]
   si occupa inoltre dei seguenti settori di attività:
   - 1. diritti dell’uomo, diritto internazionale umanitario e giustizia penale internazionale; sono fatte salve le competenze di altri dipartimenti,
   - 2. questioni giuridiche relative alla sicurezza internazionale e alla neutralità,
   - 3. protezione diplomatica,
-  - 4. diritto diplomatico e consolare compresi i compiti esecutivi assegnati al DFAE dalle convenzioni internazionali relative al diritto diplomatico e consolare, in particolare dagli accordi conclusi dal Consiglio federale con beneficiari istituzionali ai sensi della legge del 22 giugno 2007[^21] sullo Stato ospite,
+  - 4. diritto diplomatico e consolare compresi i compiti esecutivi assegnati al DFAE dalle convenzioni internazionali relative al diritto diplomatico e consolare, in particolare dagli accordi conclusi dal Consiglio federale con beneficiari istituzionali ai sensi della legge del 22 giugno 2007[^37] sullo Stato ospite,
   - 5. coordinamento della politica svizzera in materia di valori patrimoniali di provenienza illecita di persone politicamente esposte; sono fatte salve le competenze di altri dipartimenti.
 
 ###### Art. 9 Direzione dello sviluppo e della cooperazione
 
-<sup>1</sup> La Direzione dello sviluppo e della cooperazione (DSC) persegue gli obiettivi fissati nella legge federale del 19 marzo 1976[^22] sulla cooperazione allo sviluppo e l’aiuto umanitario internazionali nonché nella legge federale del 24 marzo 2006[^23] sulla cooperazione con gli Stati dell’Europa dell’Est.
+<sup>1</sup> La Direzione dello sviluppo e della cooperazione (DSC) persegue gli obiettivi fissati nella legge federale del 19 marzo 1976[^38] sulla cooperazione allo sviluppo e l’aiuto umanitario internazionali nonché nella legge federale del 24 marzo 2006[^39] sulla cooperazione con gli Stati dell’Europa dell’Est.
 
 <sup>2</sup>
 
@@ -190,22 +197,22 @@ Persegue in questo contesto segnatamente i seguenti obiettivi strategici:
 - b. garantire a tutti l’accesso alle risorse e ai servizi;
 - c. promuovere una crescita economica sostenibile;
 - d. sostenere la transizione verso sistemi democratici e conformi all’economia di mercato;
-- e. contribuire a realizzare una globalizzazione favorevole allo sviluppo, rispettosa dell’ambiente e socialmente sostenibile.[^24]
+- e. contribuire a realizzare una globalizzazione favorevole allo sviluppo, rispettosa dell’ambiente e socialmente sostenibile.[^40]
 
 <sup>3</sup>
 
 Nel perseguire tali obiettivi svolge segnatamente le seguenti funzioni:
 
-- a.[^25] elabora il programma globale della cooperazione internazionale della Svizzera, d’intesa con la Segreteria di Stato del DFAE, la Segreteria di Stato dell’economia (SECO) e il Dipartimento federale delle finanze (DFF) nonché eventuali altri uffici, e ne rende conto al Parlamento;
+- a.[^41] elabora il programma globale della cooperazione internazionale della Svizzera, d’intesa con la Segreteria di Stato del DFAE, la Segreteria di Stato dell’economia (SECO) e il Dipartimento federale delle finanze (DFF) nonché eventuali altri uffici, e ne rende conto al Parlamento;
 - b. attua la cooperazione internazionale. L’attuazione nei Paesi partner avviene in collaborazione con organizzazioni statali e della società civile e tramite partenariati con il settore privato. Sul piano internazionale collabora con altri Stati e organizzazioni internazionali;
 - c. rappresenta la Svizzera in organizzazioni e organismi multilaterali e internazionali che si occupano di aspetti relativi alla cooperazione internazionale;
 - d. è responsabile a livello federale del coordinamento generale della cooperazione internazionale;
 - e. promuove la coerenza nell’ambito della politica di sviluppo, in stretto coordinamento con altri uffici;
-- f. attua insieme alla SECO il decreto federale sul contributo della Svizzera alla riduzione delle disparità economiche e sociali nell’Unione europea allargata.[^26]
+- f. attua insieme alla SECO il decreto federale sul contributo della Svizzera alla riduzione delle disparità economiche e sociali nell’Unione europea allargata.[^42]
 
-<sup>4</sup> ...[^27]
+<sup>4</sup> ...[^43]
 
-###### Art. 9a[^28]
+###### Art. 9a[^44]
 
 ###### Art. 10 Direzione delle risorse
 
@@ -224,26 +231,21 @@ Persegue in merito i seguenti obiettivi:
 
 Nel perseguire questi obiettivi svolge le seguenti funzioni, sempre che non siano delegate ad altre Direzioni:
 
-- a. gestisce il personale e le finanze e fornisce prestazioni logistiche e telematiche;
-- b.[^29] nomina i capiposto onorari e i viceconsoli onorari che non sono capiposto;
-- c.[^30] provvede alla legislazione, all’applicazione del diritto e alla consulenza giuridica per il DFAE; sono fatte salve le competenze della Direzione del diritto internazionale pubblico e della SG-DFAE.
+- a.[^45] gestisce il personale e le finanze e fornisce prestazioni logistiche e informatiche;
+- b.[^46] nomina i capiposto onorari e i viceconsoli onorari che non sono capiposto;
+- c.[^47] provvede alla legislazione, all’applicazione del diritto e alla consulenza giuridica per il DFAE; sono fatte salve le competenze della Direzione del diritto internazionale pubblico e della SG-DFAE.
 
 <sup>4</sup>
 
-Sono subordinati alla Direzione delle risorse:
-
-- a.[^31] l’incaricato della sicurezza delle informazioni, il consulente per la protezione dei dati e il consulente per il principio di trasparenza nel DFAE;
-- b. la Centrale viaggi della Confederazione.
-
-<sup>5</sup>
-
-La Centrale viaggi della Confederazione fornisce segnatamente le seguenti prestazioni a profitto o su mandato della Confederazione:
+La Centrale viaggi della Confederazione è subordinata alla Direzione delle risorse. Fornisce le seguenti prestazioni a profitto o su mandato della Confederazione:
 
 - a. prestazioni di viaggio a livello mondiale, con garanzia di condizioni economicamente vantaggiose;
 - b. prestazioni di servizi nell’ambito dell’esecuzione dell’allontanamento e dell’espulsione di stranieri;
-- c. prestazioni di servizi nell’ambito dell’organizzazione di conferenze.[^32]
+- c. prestazioni di servizi nell’ambito dell’organizzazione di conferenze.[^48]
 
-###### Art. 11[^33] Direzione consolare
+<sup>5</sup> ...[^49]
+
+###### Art. 11[^50] Direzione consolare
 
 <sup>1</sup> In quanto «sportello unico», la Direzione consolare (DC) provvede affinché le prestazioni consolari siano in tutto il mondo efficienti e rispettose delle esigenze dei clienti. All’interno dell’Amministrazione federale assume un ruolo di coordinamento quale interlocutore centrale per le questioni che riguardano gli Svizzeri all’estero.
 
@@ -251,15 +253,17 @@ La Centrale viaggi della Confederazione fornisce segnatamente le seguenti presta
 
 Nel perseguire questi obiettivi la Direzione consolare svolge segnatamente le seguenti funzioni:
 
-- a. crea le basi necessarie per garantire le prestazioni consolari fornite in tutto il mondo agli Svizzeri all’estero, ai cittadini svizzeri in viaggio nonché a beneficiari di prestazioni stranieri;
-- b. supporta le sezioni consolari all’estero nella fornitura delle loro prestazioni e mette a loro disposizione strumenti di lavoro adatti allo scopo;
+- a.[^51] crea le basi necessarie per garantire le prestazioni consolari fornite in tutto il mondo agli Svizzeri all’estero nonché a beneficiari di prestazioni stranieri;
+- b.[^52] supporta le sezioni consolari all’estero nella fornitura delle loro prestazioni e mette a disposizione delle rappresentanze all’estero strumenti di lavoro adatti allo scopo nonché offerte di formazione e perfezionamento in ambito consolare, e collabora con partner internazionali e privati nel quadro di accordi di cooperazione;
 - c. funge da interfaccia e da piattaforma informativa tra le rappresentanze all’estero e gli interlocutori in Svizzera e all’estero;
-- d. coordina e ottimizza la collaborazione nella fornitura di prestazioni consolari all’interno del DFAE, con altri servizi federali e organismi cantonali nonché con ministeri degli esteri di altri Paesi e altri interlocutori internazionali.
-- e. gestisce una helpline che fornisce 24 ore su 24 informazioni su tutte le prestazioni consolari;
-- f. si occupa dei casi di protezione consolare; sono fatte salve le competenze del Dipartimento federale di giustizia e polizia nell’ambito del rapimento internazionale di minori;
-- g. cura gli interessi degli Svizzeri e delle istituzioni svizzere all’estero. Sostiene e promuove in particolare gli interessi politici, economici e culturali della comunità svizzera all’estero e assicura l’informazione in merito a questioni che riguardano specificamente gli Svizzeri all’estero;
+- d.[^53] coordina e ottimizza la collaborazione nella fornitura di prestazioni consolari con le altre unità organizzative del DFAE, con altri servizi federali e organismi cantonali nonché con ministeri degli esteri di altri Paesi e altri interlocutori internazionali;
+- e.[^54] fornisce, 24 ore su 24, informazioni sulle prestazioni consolari, offre consulenza e assistenza e cura i consigli di viaggio del DFAE;
+- f.[^55] si occupa dei casi di protezione consolare; sono fatte salve le competenze del Dipartimento federale di giustizia e polizia nell’ambito del rapimento internazionale di minori in Paesi che hanno aderito alla Convenzione del 25 ottobre 1980[^56] sugli aspetti civili del rapimento internazionale di minori;
+- g.[^57] cura gli interessi degli Svizzeri e delle istituzioni svizzere all’estero; sostiene e promuove in particolare gli interessi politici, economici e culturali della comunità svizzera all’estero e assicura che gli Svizzeri all’estero ricevano le informazioni conformemente all’articolo 10 della legge del 26 settembre 2014[^58] sugli Svizzeri all’estero;
 - h. concede aiuto sociale agli Svizzeri all’estero che ne hanno bisogno;
-- i. gestisce un servizio di consulenza. La consulenza comprende informazioni generali sul soggiorno all’estero, l’emigrazione e il rientro in Svizzera.
+- i.[^59] ...
+- j.[^60] assiste le rappresentanze svizzere all’estero nella preparazione alle crisi e coordina la gestione delle crisi all’estero in cui sono coinvolti rappresentanze o cittadini svizzeri;
+- k.[^61] è responsabile della sicurezza delle rappresentanze svizzere all’estero e del loro personale, e gestisce i problemi di sicurezza che coinvolgono il personale delle rappresentanze svizzere.
 
 ## Sezione 4: Rappresentanze svizzere all’estero
 
@@ -273,21 +277,47 @@ Nel perseguire questi obiettivi la Direzione consolare svolge segnatamente le se
 
 <sup>4</sup> Nell’ambito della loro competenza, forniscono i necessari servizi consolari.
 
-<sup>5</sup> Sono sottoposte alla Segreteria di Stato del DFAE; sono fatte salve le funzioni di altre direzioni competenti, in particolare quelle della Direzione delle risorse di cui all’articolo 10.[^34]
+<sup>5</sup> Sono sottoposte alla Segreteria di Stato del DFAE; sono fatte salve le funzioni di altre direzioni competenti, in particolare quelle della Direzione delle risorse di cui all’articolo 10.[^62]
 
 ## Sezione 5: ...
 
-###### Art. 13[^35]
+###### Art. 13[^63]
 
-# Capitolo 3: Disposizioni finali
+# Capitolo 3:[^64] Organizzazione di crisi del DFAE
+
+###### Art. 13a Compiti
+
+<sup>1</sup> Il DFAE dispone di un’organizzazione di crisi a livello dipartimentale (organizzazione di crisi del DFAE) per le crisi che non rientrano nel mandato di altre unità del DFAE.
+
+<sup>2</sup>
+
+In particolare, adempie i seguenti compiti:
+
+- a. dirige e coordina la gestione delle crisi in seno al DFAE;
+- b. monitora e valuta la situazione;
+- c. è incaricata della comunicazione interna e verso l’esterno.
+
+###### Art. 13b Attivazione
+
+Il capo del DFAE decide circa l’attivazione dell’organizzazione di crisi del DFAE.
+
+###### Art. 13c Direzione
+
+<sup>1</sup> L’organizzazione di crisi del DFAE è diretta dal segretario generale del DFAE.
+
+<sup>2</sup> Il segretario generale può attingere all’effettivo di personale e alle risorse tecniche delle unità organizzative del dipartimento per formare l’organizzazione di crisi ed è autorizzato a impartire loro istruzioni.
+
+<sup>3</sup> Può delegare la direzione dell’organizzazione di crisi del DFAE al segretario di Stato del DFAE o a un direttore del DFAE.
+
+# Capitolo 4:[^65] Disposizioni finali
 
 ###### Art. 14 Diritto previgente: abrogazione
 
-L’ordinanza del 29 marzo 2000[^36] sull’organizzazione del Dipartimento federale degli affari esteri è abrogata.
+L’ordinanza del 29 marzo 2000[^66] sull’organizzazione del Dipartimento federale degli affari esteri è abrogata.
 
 ###### Art. 15 Modifica del diritto vigente
 
-...[^37]
+...[^67]
 
 ###### Art. 16 Entrata in vigore
 
@@ -297,36 +327,66 @@ La presente ordinanza entra in vigore il 15 maggio 2011.
 [^2]: RS 172.010.1
 [^3]: Nuovo testo giusta la cifra I dell’O del 21 gen. 2015, in vigore dal 1° mar. 2015 (RU 2015 357).
 [^4]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937), con effetto dal 1° gen. 2013.
-[^5]: Introdotta dalla cifra I dell’O del 23 mag. 2018, in vigore dal 1° lug. 2018 (RU 2018 2241).
-[^6]: Nuovo testo giusta la cifra I dell’O del 21 gen. 2015, in vigore dal 1° mar. 2015 (RU 2015 357).
-[^7]: Nuovo testo giusta la cifra I dell’O del 21 gen. 2015, in vigore dal 1° mar. 2015 (RU 2015 357).
-[^8]: Nuovo testo giusta la cifra I dell’O del 21 gen. 2015, in vigore dal 1° mar. 2015 (RU 2015 357).
-[^9]: Nuovo testo giusta la cifra I dell’O del 21 gen. 2015, in vigore dal 1° mar. 2015 (RU 2015 357).
-[^10]: Nuovo testo giusta la cifra I dell’O del 21 gen. 2015, in vigore dal 1° mar. 2015 (RU 2015 357).
+[^5]: Nuovo testo giusta la cifra I dell’O dell’11 feb. 2026, in vigore dal 1° apr. 2026 (RU 2026 93).
+[^6]: Nuovo testo giusta la cifra I dell’O dell’11 feb. 2026, in vigore dal 1° apr. 2026 (RU 2026 93).
+[^7]: Introdotta dalla cifra I dell’O del 23 mag. 2018, in vigore dal 1° lug. 2018 (RU 2018 2241).
+[^8]: Introdotta dalla cifra I dell’O dell’11 feb. 2026, in vigore dal 1° apr. 2026 (RU 2026 93).
+[^9]: Nuovo testo giusta la cifra I dell’O dell’11 feb. 2026, in vigore dal 1° apr. 2026 (RU 2026 93).
+[^10]: Nuovo testo giusta la cifra I dell’O dell’11 feb. 2026, in vigore dal 1° apr. 2026 (RU 2026 93).
 [^11]: Nuovo testo giusta la cifra I dell’O del 21 gen. 2015, in vigore dal 1° mar. 2015 (RU 2015 357).
-[^12]: Introdotta dalla cifra I dell’O del 21 gen. 2015, in vigore dal 1° mar. 2015 (RU 2015 357).
-[^13]: Introdotta dalla cifra I dell’O del 21 gen. 2015, in vigore dal 1° mar. 2015 (RU 2015 357).
-[^14]: Nuovo testo giusta la cifra I dell’O del 21 gen. 2015, in vigore dal 1° mar. 2015 (RU 2015 357).
-[^15]: Nuovo testo giusta la cifra I dell’O dell’11 dic. 2020, in vigore dal 1° gen. 2021 (RU 2020 5899).
-[^16]: Abrogato dalla cifra I dell’O dell’11 dic. 2020, con effetto dal 1° gen. 2021 (RU 2020 5899).
-[^17]: Nuovo testo giusta la cifra I dell’O del 21 gen. 2015, in vigore dal 1° mar. 2015 (RU 2015 357).
-[^18]: Nuovo testo giusta la cifra I dell’O del 21 gen. 2015, in vigore dal 1° mar. 2015 (RU 2015 357).
-[^19]: Introdotta dalla cifra I dell’O del 21 gen. 2015, in vigore dal 1° mar. 2015 (RU 2015 357).
-[^20]: Nuovo testo giusta la cifra I dell’O del 21 gen. 2015, in vigore dal 1° mar. 2015 (RU 2015 357).
-[^21]: RS 192.12
-[^22]: RS 974.0
-[^23]: [RU 2007 2387]. Vedi ora la LF del 30 set. 2016 (RS 974.1).
-[^24]: Nuovo testo giusta la cifra I dell’O del 21 gen. 2015, in vigore dal 1° mar. 2015 (RU 2015 357).
-[^25]: Nuovo testo giusta la cifra I dell’O dell’11 dic. 2020, in vigore dal 1° gen. 2021 (RU 2020 5899).
-[^26]: Nuovo testo giusta la cifra I dell’O del 21 gen. 2015, in vigore dal 1° mar. 2015 (RU 2015 357).
-[^27]: Abrogato dalla cifra I dell’O del 21 gen. 2015, con effetto dal 1° mar. 2015 (RU 2015 357). Correzione del 24 mar. 2015 (RU 2015 967).
-[^28]: Introdotto dalla cifra I n. 3 dell’O del 15 giu. 2012 (Riorganizzazione dei dipartimenti) (RU 2012 3631). Abrogato dalla cifra I dell’O dell’11 dic. 2020, con effetto dal 1° gen. 2021 (RU 2020 5899).
-[^29]: Nuovo testo giusta la cifra I dell’O del 21 gen. 2015, in vigore dal 1° mar. 2015 (RU 2015 357).
-[^30]: Nuovo testo giusta la cifra I dell’O del 21 gen. 2015, in vigore dal 1° mar. 2015 (RU 2015 357).
-[^31]: Nuovo testo giusta la cifra I dell’O del 21 gen. 2015, in vigore dal 1° mar. 2015 (RU 2015 357).
-[^32]: Nuovo testo giusta la cifra I 3 dell’O del 15 giu. 2012 (Riorganizzazione dei dipartimenti), in vigore dal 1° gen. 2013 (RU 2012 3631).
+[^12]: Nuovo testo giusta la cifra I dell’O del 21 gen. 2015, in vigore dal 1° mar. 2015 (RU 2015 357).
+[^13]: Nuovo testo giusta la cifra I dell’O dell’11 feb. 2026, in vigore dal 1° apr. 2026 (RU 2026 93).
+[^14]: Nuovo testo giusta la cifra I dell’O dell’11 feb. 2026, in vigore dal 1° apr. 2026 (RU 2026 93).
+[^15]: Introdotta dalla cifra I dell’O del 21 gen. 2015 (RU 2015 357). Nuovo testo giusta la cifra I dell’O dell’11 feb. 2026, in vigore dal 1° apr. 2026 (RU 2026 93).
+[^16]: Introdotta dalla cifra I dell’O del 21 gen. 2015 (RU 2015 357). Nuovo testo giusta la cifra I dell’O dell’11 feb. 2026, in vigore dal 1° apr. 2026 (RU 2026 93).
+[^17]: Introdotta dalla cifra I dell’O dell’11 feb. 2026, in vigore dal 1° apr. 2026 (RU 2026 93).
+[^18]: Introdotta dalla cifra I dell’O dell’11 feb. 2026, in vigore dal 1° apr. 2026 (RU 2026 93).
+[^19]: Nuovo testo giusta la cifra I dell’O del 21 gen. 2015, in vigore dal 1° mar. 2015 (RU 2015 357).
+[^20]: Introdotto dalla cifra I dell’O dell’11 feb. 2026, in vigore dal 1° apr. 2026 (RU 2026 93).
+[^21]: Nuovo testo giusta la cifra I dell’O dell’11 dic. 2020, in vigore dal 1° gen. 2021 (RU 2020 5899).
+[^22]: Introdotto dalla cifra I dell’O dell’11 feb. 2026, in vigore dal 1° apr. 2026 (RU 2026 93).
+[^23]: Nuovo testo giusta la cifra I dell’O dell’11 feb. 2026, in vigore dal 1° apr. 2026 (RU 2026 93).
+[^24]: Nuovo testo giusta la cifra I dell’O dell’11 feb. 2026, in vigore dal 1° apr. 2026 (RU 2026 93).
+[^25]: Abrogata dalla cifra I dell’O dell’11 feb. 2026, con effetto dal 1° apr. 2026 (RU 2026 93).
+[^26]: Nuovo testo giusta la cifra I dell’O dell’11 feb. 2026, in vigore dal 1° apr. 2026 (RU 2026 93).
+[^27]: Nuovo testo giusta la cifra I dell’O dell’11 feb. 2026, in vigore dal 1° apr. 2026 (RU 2026 93).
+[^28]: Introdotta dalla cifra I dell’O dell’11 feb. 2026, in vigore dal 1° apr. 2026 (RU 2026 93).
+[^29]: Abrogate dalla cifra I dell’O dell’11 feb. 2026, con effetto dal 1° apr. 2026 (RU 2026 93).
+[^30]: Abrogata dalla cifra I dell’O dell’11 feb. 2026, con effetto dal 1° apr. 2026 (RU 2026 93).
+[^31]: Abrogato dalla cifra I dell’O dell’11 dic. 2020, con effetto dal 1° gen. 2021 (RU 2020 5899).
+[^32]: Nuovo testo giusta la cifra I dell’O del 21 gen. 2015, in vigore dal 1° mar. 2015 (RU 2015 357).
 [^33]: Nuovo testo giusta la cifra I dell’O del 21 gen. 2015, in vigore dal 1° mar. 2015 (RU 2015 357).
-[^34]: Nuovo testo giusta la cifra I dell’O dell’11 dic. 2020, in vigore dal 1° gen. 2021 (RU 2020 5899).
-[^35]: Abrogato dalla cifra I n. 3 dell’O del 15 giu. 2012 (Riorganizzazione dei dipartimenti), con effetto dal 1° gen. 2013 (RU 2012 3631).
-[^36]: [RU 2000 1239; 2002 1155, 2055; 2006 2625; 2008 6419 art. 8 n. 2]
-[^37]: La mod. può essere consultata alla RU 2011 1631.
+[^34]: Abrogata dalla cifra I dell’O dell’11 feb. 2026, con effetto dal 1° apr. 2026 (RU 2026 93).
+[^35]: Introdotta dalla cifra I dell’O del 21 gen. 2015, in vigore dal 1° mar. 2015 (RU 2015 357).
+[^36]: Nuovo testo giusta la cifra I dell’O del 21 gen. 2015, in vigore dal 1° mar. 2015 (RU 2015 357).
+[^37]: RS 192.12
+[^38]: RS 974.0
+[^39]: [RU 2007 2387]. Vedi ora la LF del 30 set. 2016 (RS 974.1).
+[^40]: Nuovo testo giusta la cifra I dell’O del 21 gen. 2015, in vigore dal 1° mar. 2015 (RU 2015 357).
+[^41]: Nuovo testo giusta la cifra I dell’O dell’11 dic. 2020, in vigore dal 1° gen. 2021 (RU 2020 5899).
+[^42]: Nuovo testo giusta la cifra I dell’O del 21 gen. 2015, in vigore dal 1° mar. 2015 (RU 2015 357).
+[^43]: Abrogato dalla cifra I dell’O del 21 gen. 2015, con effetto dal 1° mar. 2015 (RU 2015 357). Correzione del 24 mar. 2015 (RU 2015 967).
+[^44]: Introdotto dalla cifra I n. 3 dell’O del 15 giu. 2012 (Riorganizzazione dei dipartimenti) (RU 2012 3631). Abrogato dalla cifra I dell’O dell’11 dic. 2020, con effetto dal 1° gen. 2021 (RU 2020 5899).
+[^45]: Nuovo testo giusta la cifra I dell’O dell’11 feb. 2026, in vigore dal 1° apr. 2026 (RU 2026 93).
+[^46]: Nuovo testo giusta la cifra I dell’O del 21 gen. 2015, in vigore dal 1° mar. 2015 (RU 2015 357).
+[^47]: Nuovo testo giusta la cifra I dell’O del 21 gen. 2015, in vigore dal 1° mar. 2015 (RU 2015 357).
+[^48]: Nuovo testo giusta la cifra I dell’O dell’11 feb. 2026, in vigore dal 1° apr. 2026 (RU 2026 93).
+[^49]: Abrogato dalla cifra I dell’O dell’11 feb. 2026, con effetto dal 1° apr. 2026 (RU 2026 93).
+[^50]: Nuovo testo giusta la cifra I dell’O del 21 gen. 2015, in vigore dal 1° mar. 2015 (RU 2015 357).
+[^51]: Nuovo testo giusta la cifra I dell’O dell’11 feb. 2026, in vigore dal 1° apr. 2026 (RU 2026 93).
+[^52]: Nuovo testo giusta la cifra I dell’O dell’11 feb. 2026, in vigore dal 1° apr. 2026 (RU 2026 93).
+[^53]: Nuovo testo giusta la cifra I dell’O dell’11 feb. 2026, in vigore dal 1° apr. 2026 (RU 2026 93).
+[^54]: Nuovo testo giusta la cifra I dell’O dell’11 feb. 2026, in vigore dal 1° apr. 2026 (RU 2026 93).
+[^55]: Nuovo testo giusta la cifra I dell’O dell’11 feb. 2026, in vigore dal 1° apr. 2026 (RU 2026 93).
+[^56]: RS 0.211.230.02
+[^57]: Nuovo testo giusta la cifra I dell’O dell’11 feb. 2026, in vigore dal 1° apr. 2026 (RU 2026 93).
+[^58]: RS 195.1
+[^59]: Abrogata dalla cifra I dell’O dell’11 feb. 2026, con effetto dal 1° apr. 2026 (RU 2026 93).
+[^60]: Introdotta dalla cifra I dell’O dell’11 feb. 2026, in vigore dal 1° apr. 2026 (RU 2026 93).
+[^61]: Introdotta dalla cifra I dell’O dell’11 feb. 2026, in vigore dal 1° apr. 2026 (RU 2026 93).
+[^62]: Nuovo testo giusta la cifra I dell’O dell’11 dic. 2020, in vigore dal 1° gen. 2021 (RU 2020 5899).
+[^63]: Abrogato dalla cifra I n. 3 dell’O del 15 giu. 2012 (Riorganizzazione dei dipartimenti), con effetto dal 1° gen. 2013 (RU 2012 3631).
+[^64]: Introdotta dalla cifra I dell’O dell’11 feb. 2026, in vigore dal 1° apr. 2026 (RU 2026 93).
+[^65]: Originario Cap. 3.
+[^66]: [RU 2000 1239; 2002 1155, 2055; 2006 2625; 2008 6419 art. 8 n. 2]
+[^67]: La mod. può essere consultata alla RU 2011 1631.
