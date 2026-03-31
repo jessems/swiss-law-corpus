@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "901"
 title: "Gesundheitsgesetz"
 lang: "de"
-version: "2024-09-23"
-source: "https://bl.clex.ch/api/de/texts_of_law/901/versions/4013/show_as_json"
+version: "2026-04-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/901/versions/4455/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3393"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesundheitsgesetz
 
 (GesG)
 
-Vom 21.02.2008 (Stand 23.09.2024)
+Vom 21.02.2008 (Stand 01.04.2026)
 
 Der Landrat des Kantons Basel-Landschaft,
 
@@ -629,6 +629,24 @@ beschliesst:[^2]
 - c. Bereitstellung von niederschwelligen Angeboten der Kinder-, Jugend- und Elternhilfe;
 - d. Koordination und Vernetzung der Aktivitäten im Bereich Gesundheitsförderung und Prävention im Kanton.
 
+###### § 58a \* Krebsregister
+
+<sup>1</sup> Zur Erhöhung der Kenntnisse über Krebserkrankungen in der Bevölkerung führt der Kanton vorbehältlich bundesrechtlicher Bewilligungen ein Krebsregister. Er strebt eine kantonsübergreifende Trägerschaft an. Der Regierungsrat kann entsprechende Verträge mit anderen Kantonen abschliessen.
+
+<sup>2</sup> Das Krebsregister gibt den Früherkennungsprogrammen auf Anfrage folgende für die Qualitätssicherung erforderlichen Daten über die in der Zeitspanne zwischen 2 Screening-Zeitpunkten erkrankten Personen bekannt:
+
+- a. amtlicher Name und Vornamen;
+- b. Versichertennummer nach Art. 50c des Bundesgesetzes über die Alters- und Hinterlassenenversicherung (AHVG) vom 20. Dezember 1946[^13];
+- c. Wohnadresse;
+- d. Geburtsdatum;
+- e. Geschlecht;
+- f. diagnostische Daten zur Krebserkrankung;
+- g. Daten zur Erstbehandlung.
+
+<sup>3</sup> Die Bekanntgabe der Daten gemäss Abs. 2 setzt voraus, dass die betroffene Person am Früherkennungsprogramm teilgenommen und eine Bekanntgabe nicht ausdrücklich verweigert hat.
+
+<sup>4</sup> Die Bekanntgabe der Daten gemäss Abs. 3 setzt voraus, dass die erforderlichen Daten aus dem Krebsregister nur mit Betreibern von Screeningprogrammen geteilt werden dürfen, die nachweislich über ein geprüftes, gesichertes Datenschutzkonzept verfügen.
+
 ###### § 59 Aufgaben der Gemeinden
 
 <sup>1</sup> Die Gemeinden sorgen für Gesundheitsförderung und Prävention in ihrem Zuständigkeitsbereich.
@@ -741,7 +759,7 @@ beschliesst:[^2]
 
 <sup>1</sup> Der Kanton führt periodisch Kurse für die kommunalen Pilzkontrolleurinnen und - Pilzkontrolleure durch.
 
-###### § 75a \* Inkonvenienzentschädigung für Hebammen[^13]
+###### § 75a \* Inkonvenienzentschädigung für Hebammen[^14]
 
 <sup>1</sup> Der Kanton richtet Inkonvenienzentschädigungen an freiberuflich tätige Hebammen für geleistete Bereitschaftsdienste bei Hausgeburten, bei ambulanten Geburten in Einrichtungen der Geburtshilfe und in Geburtshäusern im Kanton sowie bei ambulanten Wochenbettbetreuungen aus. \*
 
@@ -816,32 +834,32 @@ beschliesst:[^2]
 
 ###### § 85a \* Übergangsbestimmung betreffend psychologische Psychotherapie zur Änderung vom 25. April 2013 des Gesundheitsgesetzes
 
-<sup>1</sup> Personen, welche zum Zeitpunkt des Inkrafttretens von § 32 in der Fassung vom 25. April 2013 eine psychotherapeutische Tätigkeit ohne Bewilligung gestützt auf § 7 Abs. 2 Bst. a oder b der Verordnung vom 15. November 1977[^14] über die nichtärztliche Psychotherapie ausüben, haben diese Tätigkeit innert der in der jeweiligen Bestimmung genannten Frist ab Aufnahme der Tätigkeit einzustellen oder dafür eine Bewilligung nach diesem Gesetz zu beantragen, sofern nicht § 32 Abs. 2 anwendbar ist. Eine Bestätigung der Direktion, wonach eine solche Tätigkeit ausgeübt werden darf, gilt nicht als kantonale Berufsausübungsbewilligung, die ihre Gültigkeit gemäss Art. 49 Abs. 3 des Bundesgesetzes über die Psychologieberufe nach dem Inkrafttreten dieses Gesetzes behält.
+<sup>1</sup> Personen, welche zum Zeitpunkt des Inkrafttretens von § 32 in der Fassung vom 25. April 2013 eine psychotherapeutische Tätigkeit ohne Bewilligung gestützt auf § 7 Abs. 2 Bst. a oder b der Verordnung vom 15. November 1977[^15] über die nichtärztliche Psychotherapie ausüben, haben diese Tätigkeit innert der in der jeweiligen Bestimmung genannten Frist ab Aufnahme der Tätigkeit einzustellen oder dafür eine Bewilligung nach diesem Gesetz zu beantragen, sofern nicht § 32 Abs. 2 anwendbar ist. Eine Bestätigung der Direktion, wonach eine solche Tätigkeit ausgeübt werden darf, gilt nicht als kantonale Berufsausübungsbewilligung, die ihre Gültigkeit gemäss Art. 49 Abs. 3 des Bundesgesetzes über die Psychologieberufe nach dem Inkrafttreten dieses Gesetzes behält.
 
 ###### § 86 Änderung des Spitalgesetzes
 
-<sup>1</sup> Das Spitalgesetz vom 24. Juni 1976[^15] wird wie folgt geändert: ...[^16]
+<sup>1</sup> Das Spitalgesetz vom 24. Juni 1976[^16] wird wie folgt geändert: ...[^17]
 
 ###### § 87 Änderung des Umweltschutzgesetzes
 
-<sup>1</sup> Das Umweltschutzgesetz vom 27. Februar 1991[^17] wird wie folgt geändert: ...[^18]
+<sup>1</sup> Das Umweltschutzgesetz vom 27. Februar 1991[^18] wird wie folgt geändert: ...[^19]
 
 ###### § 88 Aufhebung bisherigen Rechts
 
 <sup>1</sup> Aufgehoben werden:
 
-- a. das Gesundheitsgesetz vom 10. Dezember 1973[^19];
-- b. das Epidemiendekret vom 3. Juni 1983[^20].
+- a. das Gesundheitsgesetz vom 10. Dezember 1973[^20];
+- b. das Epidemiendekret vom 3. Juni 1983[^21].
 
 ###### § 89 Inkrafttreten
 
-<sup>1</sup> Der Regierungsrat beschliesst das Inkrafttreten dieses Gesetzes[^21].
+<sup>1</sup> Der Regierungsrat beschliesst das Inkrafttreten dieses Gesetzes[^22].
 
 GS 36.0808
 
 # Anhänge
 
-- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/22560)
+- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/26327)
 
 # Änderungstabelle - Nach Beschlussdatum
 
@@ -975,6 +993,7 @@ GS 36.0808
 | 11.04.2024 | 23.09.2024 | Anhang 1 | Inhalt geändert | GS 2024.056 |
 | 27.06.2024 | 01.07.2024 | § 35c | eingefügt | GS 2024.037 |
 | 27.06.2024 | 01.07.2024 | Anhang 1 | Inhalt geändert | GS 2024.037 |
+| 15.01.2026 | 01.04.2026 | § 58a | eingefügt | 2026.017 |
 
 # Änderungstabelle - Nach Paragraf
 
@@ -1075,6 +1094,7 @@ GS 36.0808
 | § 55a | 03.11.2022 | 01.01.2023 | eingefügt | GS 2023.007 |
 | § 58 Abs. 1, Bst. c. | 03.11.2022 | 01.01.2023 | geändert | GS 2023.007 |
 | § 58 Abs. 1, Bst. d. | 03.11.2022 | 01.01.2023 | eingefügt | GS 2023.007 |
+| § 58a | 15.01.2026 | 01.04.2026 | eingefügt | 2026.017 |
 | § 62 | 08.03.2012 | 01.01.2013 | totalrevidiert | wg. GS 37.893 |
 | § 66 Abs. 1 | 03.11.2022 | 01.01.2023 | geändert | GS 2023.007 |
 | § 66 Abs. 4 | 03.11.2022 | 01.01.2023 | geändert | GS 2023.007 |
@@ -1121,12 +1141,13 @@ GS 36.0808
 [^10]: SR 210
 [^11]: SR 812.21
 [^12]: SR 812.21
-[^13]: Nummerierung gemäss Beschluss Nr. 424 der Geschäftsleitung des Landrates vom 26. Januar 2017 geändert von § 79a auf § 75a, siehe S. 3 von GS 2017.015.
-[^14]: GS 26.597, SGS 917
-[^15]: GS 26.187, SGS 930
-[^16]: GS 36.831
-[^17]: GS 30.787, SGS 780
-[^18]: GS 36.832
-[^19]: GS 25.379, SGS 901
-[^20]: GS 28.499, SGS 961.1
-[^21]: Vom Regierungsrat am 18. November 2008 auf den 1. Januar 2009 in Kraft gesetzt.
+[^13]: SR 831.10
+[^14]: Nummerierung gemäss Beschluss Nr. 424 der Geschäftsleitung des Landrates vom 26. Januar 2017 geändert von § 79a auf § 75a, siehe S. 3 von GS 2017.015.
+[^15]: GS 26.597, SGS 917
+[^16]: GS 26.187, SGS 930
+[^17]: GS 36.831
+[^18]: GS 30.787, SGS 780
+[^19]: GS 36.832
+[^20]: GS 25.379, SGS 901
+[^21]: GS 28.499, SGS 961.1
+[^22]: Vom Regierungsrat am 18. November 2008 auf den 1. Januar 2009 in Kraft gesetzt.
