@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "787"
 title: "Verordnung über die Schifffahrt"
 lang: "de"
-version: "2026-01-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/787/versions/4619/show_as_json"
+version: "2026-04-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/787/versions/4726/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11210"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über die Schifffahrt
 
-vom 18.02.2011 (Stand 01.01.2026)
+vom 18.02.2011 (Stand 01.04.2026)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -104,7 +104,7 @@ beschliesst:
 
 <sup>2</sup> Die übrigen Schiffe sind an den behördlich bewilligten Wasserungsstellen ein- und auszuwassern. \*
 
-<sup>3</sup> Zur Verhinderung der Verbreitung gebietsfremder Pflanzen, Tiere und anderer Organismen müssen Schiffe, die zuvor in einem anderen Gewässer lagen, vor dem Einwassern gereinigt werden. Das Bau-, Umwelt- und Wirtschaftsdepartement erlässt Weisungen über die Reinigung. \*
+<sup>3</sup> … \*
 
 ###### § 10 Kennzeichnung der Schiffe
 
@@ -120,7 +120,7 @@ beschliesst:
 - b. Sempachersee:
 - c. Hallwilersee:
 - d. Zugersee:
-- e. Schiffe auf einem Binnengrundstück:
+- e. \* Schiffe für den Vierwaldstättersee auf einem Binnengrundstück:
 
 ## 1.3 Erteilung und Entzug der Ausweise
 
@@ -445,6 +445,8 @@ G 2011 87
 | § 9 | 12.03.2024 | 01.05.2024 | Titel geändert | G 2024-013 |
 | § 9 Abs. 2 | 12.03.2024 | 01.05.2024 | geändert | G 2024-013 |
 | § 9 Abs. 3 | 12.03.2024 | 01.05.2024 | eingefügt | G 2024-013 |
+| § 9 Abs. 3 | 17.03.2026 | 01.04.2026 | aufgehoben | G 2026-013 |
+| § 11 Abs. 1, e. | 17.03.2026 | 01.04.2026 | geändert | G 2026-013 |
 | § 18 | 12.03.2024 | 01.05.2024 | Titel geändert | G 2024-013 |
 | § 18 Abs. 3 | 12.03.2024 | 01.05.2024 | geändert | G 2024-013 |
 | § 18 Abs. 4 | 12.03.2024 | 01.05.2024 | eingefügt | G 2024-013 |
@@ -517,6 +519,8 @@ G 2011 87
 | 12.03.2024 | 01.05.2024 | § 40 Abs. 2<sup>bis</sup> | eingefügt | G 2024-013 |
 | 09.12.2025 | 01.01.2026 | § 29 Abs. 1 | geändert | G 2025-101 |
 | 09.12.2025 | 01.01.2026 | § 37 Abs. 1 | geändert | G 2025-101 |
+| 17.03.2026 | 01.04.2026 | § 9 Abs. 3 | aufgehoben | G 2026-013 |
+| 17.03.2026 | 01.04.2026 | § 11 Abs. 1, e. | geändert | G 2026-013 |
 
 [^1]: SR 747.201
 [^2]: SR 747.201.1
