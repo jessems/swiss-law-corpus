@@ -3,2675 +3,605 @@ jurisdiction: "AI"
 number: "450.010"
 title: "Verordnung über den Natur- und Heimatschutz"
 lang: "de"
-version: "2017-01-01"
-source: "https://www.lexfind.ch/tolv/244061/de"
+version: "2026-04-01"
+source: "https://ai.clex.ch/api/de/texts_of_law/450.010/versions/2438/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1108"
-format: "pdf"
+format: "lexwork"
 ---
 
-Kanton Appenzell Innerrhoden
-
 450.010
 
-Verordnung über den Natur- und
-Heimatschutz *
+Verordnung über den Natur- und Heimatschutz \*
+
 (VNH)
-vom 13. März 1989 (Stand 1. Januar 2017)
+
+vom 13.03.1989 (Stand 01.04.2026)
+
 Der Grosse Rat des Kantons Appenzell I. Rh.,
-gestützt auf die Bundesgesetzgebung über den Natur- und Heimatschutz
-und Art. 92 des Baugesetzes vom 29. April 2012 (BauG), *
+
+gestützt auf die Bundesgesetzgebung über den Natur- und Heimatschutz und Art. 92 des Baugesetzes vom 29. April 2012 (BauG), \*
+
 beschliesst:
 
-I. Allgemeine Bestimmungen
-Art. 1
+# I. Allgemeine Bestimmungen
 
-Zweck
+###### Art. 1 Zweck
 
-Diese Verordnung bezweckt den Schutz der einheimischen Tier- und Pflanzenwelt und ihrer natürlichen Lebensräume, des überlieferten Landschaftsund Ortsbildes sowie der Natur- und Kulturdenkmäler.
-1
+<sup>1</sup> Diese Verordnung bezweckt den Schutz der einheimischen Tier- und Pflanzenwelt und ihrer natürlichen Lebensräume, des überlieferten Landschafts- und Ortsbildes sowie der Natur- und Kulturdenkmäler.
 
-Art. 2
+###### Art. 2 Schutzmassnahmen
 
-Schutzmassnahmen
+<sup>1</sup> Die Erhaltung von Landschaft, Natur, Ufer und Ortsbild werden in erster Linie durch den Erlass von Schutzzonen, Pflanzen-, Pilz- und Tierarten sowie Einzelobjekten durch den Erlass von Schutzlisten und -registern sichergestellt.
 
-Die Erhaltung von Landschaft, Natur, Ufer und Ortsbild werden in erster Linie durch den Erlass von Schutzzonen, Pflanzen-, Pilz- und Tierarten sowie
-Einzelobjekten durch den Erlass von Schutzlisten und -registern sichergestellt.
-1
+<sup>2</sup> Naturschutzgebiete und Einzelobjekte können auch durch Vereinbarungen mit dem Grundeigentümer oder dem Bewirtschafter geschützt werden. \*
 
-Naturschutzgebiete und Einzelobjekte können auch durch Vereinbarungen
-mit dem Grundeigentümer oder dem Bewirtschafter geschützt werden. *
-2
+<sup>3</sup> Anordnungen sind so zu treffen, dass die Rechte des Eigentümers oder Bewirtschafters nicht mehr als notwendig beschränkt werden.
 
-Anordnungen sind so zu treffen, dass die Rechte des Eigentümers oder
-Bewirtschafters nicht mehr als notwendig beschränkt werden.
-3
+<sup>4</sup> Geschützte Gebiete und Gegenstände werden von der Standeskommission, gegebenenfalls auf Antrag der zuständigen Behörde entsprechend ihrer Schutzwürdigkeit in solche von regionaler oder von lokaler Bedeutung eingeteilt. Bewertungskriterien sind unter anderen: Seltenheit, Gefährdung, Eigenart, wissenschaftlicher oder pädagogischer Wert, Lage und Verteilung.
 
-Geschützte Gebiete und Gegenstände werden von der Standeskommission, gegebenenfalls auf Antrag der zuständigen Behörde entsprechend ihrer
-Schutzwürdigkeit in solche von regionaler oder von lokaler Bedeutung eingeteilt. Bewertungskriterien sind unter anderen: Seltenheit, Gefährdung, Eigenart, wissenschaftlicher oder pädagogischer Wert, Lage und Verteilung.
-4
+###### Art. 3 Aufgaben von Kanton und Bezirken
 
-1
-* vgl. Änderungstabelle am Schluss des Erlasses
+<sup>1</sup> Kanton und Bezirke haben bei der Erfüllung ihrer Aufgaben die Gesichtspunkte des Natur- und Heimatschutzes zu beachten. Die kantonalen Fachstellen und Fachkommissionen übernehmen die Beratung und stellen geeignete Unterlagen zur Verfügung. \*
 
-450.010
-Art. 3
+<sup>2</sup> Der Kanton und die Bezirke arbeiten nach Möglichkeit mit den örtlichen privaten Organisationen des Natur- und Heimatschutzes zusammen.
 
-Kanton Appenzell Innerrhoden
-Aufgaben von Kanton und Bezirken
+<sup>3</sup> Sie können die Wiederherstellung oder Neuschaffung naturnaher und artenreicher Lebensräume unterstützen.
 
-Kanton und Bezirke haben bei der Erfüllung ihrer Aufgaben die Gesichtspunkte des Natur- und Heimatschutzes zu beachten. Die kantonalen Fachstellen und Fachkommissionen übernehmen die Beratung und stellen geeignete Unterlagen zur Verfügung. *
-1
+# II. Landschaftsschutzzonen
 
-Der Kanton und die Bezirke arbeiten nach Möglichkeit mit den örtlichen privaten Organisationen des Natur- und Heimatschutzes zusammen.
-2
+###### Art. 4 \* Grundregelung
 
-Sie können die Wiederherstellung oder Neuschaffung naturnaher und artenreicher Lebensräume unterstützen.
-3
+<sup>1</sup> Der Erlass von Landschaftsschutzzonen richtet sich nach der Baugesetzgebung.
 
-II. Landschaftsschutzzonen
-Art. 4 *
+###### Art. 5 Schutzziel
 
-Grundregelung
+<sup>1</sup> Die Landschaftsschutzzone dient der Erhaltung des Landschaftsbildes und der dieses prägenden Elemente.
 
-Der Erlass von Landschaftsschutzzonen richtet sich nach der Baugesetzgebung.
-1
+###### Art. 6 Rechtswirkung
 
-Art. 5
+<sup>1</sup> Die grundsätzliche Zulässigkeit von Bauten und Anlagen richtet sich nach den Bestimmungen für die jeweilige Grundnutzungszone. \*
 
-Schutzziel
+<sup>2</sup> Nicht zulässig sind Materialentnahmestellen wie Kies- und Sandgruben, Steinbrüche und Kieswaschanlagen, Deponien und dergleichen sowie damit verbundene Terrainveränderungen.
 
-Die Landschaftsschutzzone dient der Erhaltung des Landschaftsbildes und
-der dieses prägenden Elemente.
-1
+<sup>3</sup> Zulässige Bauten, Anlagen und landschaftsverändernde Massnahmen haben erhöhten Anforderungen in Bezug auf Gestaltung, Farbgebung und Einpassung ins Landschaftsbild zu genügen, Verkleidung der Fassaden, die Bedachung, die Fenstereinteilung und die Umgebungsgestaltung sind nach der herkömmlichen Bauart zu richten. Das Landschaftsbild prägende Hecken und Baumgruppen sind zu erhalten.
 
-Art. 6
+# III. Ortsbildschutzzonen
 
-Rechtswirkung
+###### Art. 7 \* Erlass von Ortsbildschutzzonen
 
-Die grundsätzliche Zulässigkeit von Bauten und Anlagen richtet sich nach
-den Bestimmungen für die jeweilige Grundnutzungszone. *
-1
+<sup>1</sup> Der Erlass von Ortsbildschutzzonen richtet sich nach der Baugesetzgebung.
 
-Nicht zulässig sind Materialentnahmestellen wie Kies- und Sandgruben,
-Steinbrüche und Kieswaschanlagen, Deponien und dergleichen sowie damit
-verbundene Terrainveränderungen.
-2
+###### Art. 8 \* Schutzkategorien und -bereiche
 
-Zulässige Bauten, Anlagen und landschaftsverändernde Massnahmen haben erhöhten Anforderungen in Bezug auf Gestaltung, Farbgebung und Einpassung ins Landschaftsbild zu genügen, Verkleidung der Fassaden, die
-Bedachung, die Fenstereinteilung und die Umgebungsgestaltung sind nach
-der herkömmlichen Bauart zu richten. Das Landschaftsbild prägende Hecken und Baumgruppen sind zu erhalten.
-3
+<sup>1</sup> Im Ortsbildschutzplan können verschiedene Kategorien von Schutzobjekten und Schutzbereichen mit abgestuften Schutzbestimmungen festgelegt werden. Hierfür ist ein Reglement zu erlassen.
 
-2
+<sup>2</sup> Einzelverfügungen sind als öffentlich-rechtliche Eigentumsbeschränkung im Grundbuch anzumerken
 
-Kanton Appenzell Innerrhoden
+# IV. Naturschutzzonen
 
-450.010
+###### Art. 9 \* Schutzkategorien und -bereiche
 
-III. Ortsbildschutzzonen
-Art. 7 *
+<sup>1</sup> Lebensräume für seltene oder vom Aussterben bedrohte Pflanzen oder Tiere und naturkundlich wertvolle Gebiete sind durch den Erlass von Naturschutzzonen zu schützen. Solchen Zonen werden insbesondere Hochmoore, Flachmoore, Trockenstandorte und Amphibiengewässer zugeschieden.
 
-Erlass von Ortsbildschutzzonen
+<sup>2</sup> Sofern das Schutzziel dies erfordert, sind ökologisch ausreichende Pufferzonen auszuscheiden.
 
-Der Erlass von Ortsbildschutzzonen richtet sich nach der Baugesetzgebung.
-1
+###### Art. 10 \* Rechtswirkung im Allgemeinen
 
-Art. 8 *
+<sup>1</sup> In Naturschutzzonen sind Nutzungen und Massnahmen, die den Lebensraum der darin vorkommenden Pflanzen und Tiere beeinträchtigen, unzulässig. Insbesondere sind untersagt:
 
-Schutzkategorien und -bereiche
+- a) Terrainveränderungen;
+- b) Materialablagerungen aller Art;
+- c) das Beseitigen von Schilf, Hecken, Feld- und Ufergehölzen;
+- d) das Aufforsten;
+- e) das Ausbringen von Giftstoffen;
+- f) das Umpflügen;
+- g) das Abbrennen von Pflanzenbeständen.
 
-Im Ortsbildschutzplan können verschiedene Kategorien von Schutzobjekten und Schutzbereichen mit abgestuften Schutzbestimmungen festgelegt
-werden. Hierfür ist ein Reglement zu erlassen.
-1
+<sup>2</sup> Bauten und Anlagen können nur bewilligt werden, wenn die land- und forstwirtschaftliche Nutzung der Naturschutzzone dies unbedingt erfordert und die Baute oder Anlage nicht ausserhalb der Schutzzone erstellt werden kann.
 
-Einzelverfügungen sind als öffentlich-rechtliche Eigentumsbeschränkung
-im Grundbuch anzumerken
-2
+###### Art. 11 \* Besondere Bewirtschaftungsauflagen
 
-IV. Naturschutzzonen
-Art. 9 *
+<sup>1</sup> In Naturschutz- und Pufferzonen ist untersagt:
 
-Schutzkategorien und -bereiche
+- a) das Neuanlegen, Erweitern und Ersetzen von Drainagen und Entwässerungen;
+- b) das Ausbringen von natürlichen oder künstlichen Düngemitteln.
 
-Lebensräume für seltene oder vom Aussterben bedrohte Pflanzen oder
-Tiere und naturkundlich wertvolle Gebiete sind durch den Erlass von Naturschutzzonen zu schützen. Solchen Zonen werden insbesondere Hochmoore, Flachmoore, Trockenstandorte und Amphibiengewässer zugeschieden.
-1
+<sup>2</sup> Flächen in den Naturschutzzonen müssen in der Regel einmal pro Jahr bewirtschaftet werden.
 
-Sofern das Schutzziel dies erfordert, sind ökologisch ausreichende Pufferzonen auszuscheiden.
-2
+<sup>3</sup> In Hochmooren ist der Weidegang verboten.
 
-Art. 10 *
+<sup>4</sup> Durch Vereinbarung mit dem Bewirtschafter kann von diesen Vorschriften abgewichen werden, sofern dies dem Schutzziel nicht widerspricht.
 
-Rechtswirkung im Allgemeinen
+###### Art. 12 \* …
 
-In Naturschutzzonen sind Nutzungen und Massnahmen, die den Lebensraum der darin vorkommenden Pflanzen und Tiere beeinträchtigen, unzulässig. Insbesondere sind untersagt:
-1
+###### Art. 13 \* …
 
-a)
-b)
-c)
-d)
-e)
-f)
-g)
+###### Art. 14 \* Vereinbarungen zum Erhalt und zur Förderung
 
-Terrainveränderungen;
-Materialablagerungen aller Art;
-das Beseitigen von Schilf, Hecken, Feld- und Ufergehölzen;
-das Aufforsten;
-das Ausbringen von Giftstoffen;
-das Umpflügen;
-das Abbrennen von Pflanzenbeständen.
-3
+<sup>1</sup> Mit dem Bewirtschafter oder Grundeigentümer können weitere Massnahmen zum Erhalt und zur Förderung von Naturschutzzonen vereinbart werden.
 
-450.010
+# V. Uferschutz
 
-Kanton Appenzell Innerrhoden
+###### Art. 15 \* Schutzziel
 
-Bauten und Anlagen können nur bewilligt werden, wenn die land- und forstwirtschaftliche Nutzung der Naturschutzzone dies unbedingt erfordert und
-die Baute oder Anlage nicht ausserhalb der Schutzzone erstellt werden
-kann.
-2
+<sup>1</sup> Die Ufer aller Wasserflächen und Wasserläufe sind in ihrem natürlichen Bestand zu erhalten und schonend zu bewirtschaften. Vorbehalten bleiben notwendige Vorkehren gemäss der Wasserbaugesetzgebung.
 
-Art. 11 *
-1
+###### Art. 16 \* Bewirtschaftung
 
-Besondere Bewirtschaftungsauflagen
+<sup>1</sup> Die bestehende Ufervegetation (Schilf- und Binsenbestände, Auenvegetationen sowie andere natürliche Pflanzengesellschaften im Uferbereich) ist zu erhalten. Sie darf weder gerodet noch überschüttet noch auf andere Weise zum Absterben gebracht werden.
 
-In Naturschutz- und Pufferzonen ist untersagt:
+# VI. Artenschutz
 
-a)
-b)
+###### Art. 17 \* Umfang
 
-das Neuanlegen, Erweitern und Ersetzen von Drainagen und Entwässerungen;
-das Ausbringen von natürlichen oder künstlichen Düngemitteln.
+<sup>1</sup> Artenschutz umfasst gezielte Massnahmen zur Erhaltung, Förderung oder zur Wiederansiedlung einzelner Tier- und Pflanzenarten.
 
-Flächen in den Naturschutzzonen müssen in der Regel einmal pro Jahr bewirtschaftet werden.
-2
+###### Art. 18 \* …
 
-3
+###### Art. 19 Schutzgebiete
 
-In Hochmooren ist der Weidegang verboten.
+<sup>1</sup> Die Standeskommission kann einzelne Regionen oder Gebiete zu Schutzgebieten erklären, in denen jedes Pflücken und Sammeln von Pflanzen (Pflanzenschutzgebiet) und Pilzen (Pilzschutzgebiet) verboten ist.
 
-Durch Vereinbarung mit dem Bewirtschafter kann von diesen Vorschriften
-abgewichen werden, sofern dies dem Schutzziel nicht widerspricht.
-4
+<sup>2</sup> Die Schutzgebiete sind kenntlich zu machen.
 
-Art. 12 *
+###### Art. 20 \* Wiederansiedlung
 
-…
+<sup>1</sup> Die Wiederansiedlung lokal ausgestorbener Arten kann durch die Standeskommission bewilligt werden, falls sie von Fachleuten durchgeführt wird.
 
-Art. 13 *
+###### Art. 21 \* Geschützte Arten
 
-…
+<sup>1</sup> Neben den durch die Bundesgesetzgebung über den Natur- und Heimatschutz gesamtschweizerisch geschützten Pflanzen und Tiere stehen die im Anhang aufgeführten Arten unter Schutz.
 
-Art. 14 *
+<sup>2</sup> Soweit der Anhang nichts anderes vorsieht, gelten die Schutzvorschriften von Art. 20 der Bundesverordnung über den Natur- und Heimatschutz vom 16. Januar 1991 für die im Anhang aufgeführten Arten sachgemäss.
 
-Vereinbarungen zum Erhalt und zur Förderung
+<sup>3</sup> Die geschützten Arten sind in geeigneter Weise bekanntzumachen.
 
-Mit dem Bewirtschafter oder Grundeigentümer können weitere Massnahmen zum Erhalt und zur Förderung von Naturschutzzonen vereinbart werden.
-1
+###### Art. 22 \* Ausnahmebewilligung
 
-V. Uferschutz
-Art. 15 *
+<sup>1</sup> Zu wissenschaftlichen, zu Schul- oder zu Heilzwecken kann das Sammeln und Ausgraben geschützter Pflanzen bewilligt werden, wenn dadurch deren Fortbestand in der betreffenden Gegend nicht gefährdet wird.
 
-Schutzziel
+<sup>2</sup> Zu wissenschaftlichen oder schulischen Zwecken kann das Fangen und vorübergehende Halten einzelner geschützter Tiere bewilligt werden, wenn dadurch deren Fortbestand in der betreffenden Gegend nicht gefährdet wird.
 
-Die Ufer aller Wasserflächen und Wasserläufe sind in ihrem natürlichen
-Bestand zu erhalten und schonend zu bewirtschaften. Vorbehalten bleiben
-notwendige Vorkehren gemäss der Wasserbaugesetzgebung.
-1
+<sup>3</sup> Die Bewilligung begrenzt Gebiet, Zeit und Menge.
 
-4
+<sup>4</sup> Bewilligungen sind mitzuführen und auf Verlangen zusammen mit dem Sammelgut den Aufsichtsorganen vorzuweisen.
 
-Kanton Appenzell Innerrhoden
-Art. 16 *
+###### Art. 23 \* …
 
-450.010
+###### Art. 24 Pflücken von ungeschützten Pflanzen
 
-Bewirtschaftung
+<sup>1</sup> Ausserhalb von Natur- und Artenschutzgebieten dürfen von ungeschützten Pflanzen in vernünftigem Mass Sträusse gepflückt sowie Früchte oder Pflanzenteile zum Genuss oder zu Heilzwecken gesammelt werden.
 
-Die bestehende Ufervegetation (Schilf- und Binsenbestände, Auenvegetationen sowie andere natürliche Pflanzengesellschaften im Uferbereich) ist zu
-erhalten. Sie darf weder gerodet noch überschüttet noch auf andere Weise
-zum Absterben gebracht werden.
-1
+<sup>2</sup> Das Pflücken von Beeren ist auch in Pflanzenschutzgebieten gestattet.
 
-VI. Artenschutz
-Art. 17 *
+###### Art. 25 \* Spezieller Pilzschutz
 
-Umfang
+<sup>1</sup> Das Sammeln von Pilzen ist bis zu maximal 2 kg pro Person und Tag gestattet.
 
-Artenschutz umfasst gezielte Massnahmen zur Erhaltung, Förderung oder
-zur Wiederansiedlung einzelner Tier- und Pflanzenarten.
-1
+<sup>2</sup> Pilze sind schonend von Hand zu pflücken.
 
-Art. 18 *
+###### Art. 26 Schonzeiten für Pilze
 
-…
+<sup>1</sup> Die Standeskommission kann für das ganze Kantonsgebiet Schonzeiten festlegen, in denen jedes Pflücken und Sammeln von Pilzen untersagt ist.
 
-Art. 19
+<sup>2</sup> Für wissenschaftliche Zwecke ist das Pflücken einzelner Exemplare auch in Schonzeiten gestattet.
 
-Schutzgebiete
+###### Art. 27 \* …
 
-Die Standeskommission kann einzelne Regionen oder Gebiete zu Schutzgebieten erklären, in denen jedes Pflücken und Sammeln von Pflanzen
-(Pflanzenschutzgebiet) und Pilzen (Pilzschutzgebiet) verboten ist.
-1
+###### Art. 28 \* …
 
-2
+# VII. Objektschutz
 
-Die Schutzgebiete sind kenntlich zu machen.
+###### Art. 29 Schutzziele und Begriffe
 
-Art. 20 *
+<sup>1</sup> Schützenswerte Objekte sind insbesondere:
 
-Wiederansiedlung
+- a) Naturobjekte mit besonderem Schönheits- oder Seltenheitswert wie Einzelbäume, Baumgruppen, Hecken, Feldgehölze, Waldränder, Quellen, Wasserfälle, Höhlen, geologische Aufschlüsse und Formationen, erratische Blöcke, Fundstellen von Mineralien, Weiher;
+- b) Kulturobjekte wie Gebäude, Stätten und Einrichtungen, soweit sie von besonderem historischen, kunstgeschichtlichen, architektonischen oder handwerklichen Wert sind.
 
-Die Wiederansiedlung lokal ausgestorbener Arten kann durch die Standeskommission bewilligt werden, falls sie von Fachleuten durchgeführt wird.
-1
+###### Art. 30 Schutzregister
 
-Art. 21 *
+<sup>1</sup> Das Schutzregister enthält für jedes geschützte Objekt mindestens eine knappe Umschreibung und Wertung des Objektes, das Schutzziel und besondere Schutzmassnahmen.
 
-Geschützte Arten
+<sup>2</sup> Die im Schutzregister aufgeführten Einzelobjekte sind im Zonen- oder im Ortsbildschutzplan zu bezeichnen.
 
-Neben den durch die Bundesgesetzgebung über den Natur- und Heimatschutz gesamtschweizerisch geschützten Pflanzen und Tiere stehen die im
-Anhang aufgeführten Arten unter Schutz.
-1
+###### Art. 31 \* Rechtswirkung im Allgemeinen
 
-Soweit der Anhang nichts anderes vorsieht, gelten die Schutzvorschriften
-von Art. 20 der Bundesverordnung über den Natur- und Heimatschutz vom
-16. Januar 1991 für die im Anhang aufgeführten Arten sachgemäss.
-2
+<sup>1</sup> Die registrierten Schutzobjekte sind zu schonen und sollen, soweit nicht übergeordnete öffentliche Interessen entgegenstehen, ungeschmälert erhalten werden.
 
-3
+<sup>2</sup> Die Eigentümer sollen die Schutzobjekte im Sinne der Schutzziele unterhalten. Für den Unterhalt können besondere Anordnungen erlassen werden.
 
-Die geschützten Arten sind in geeigneter Weise bekanntzumachen.
+<sup>3</sup> Ist der Fortbestand eines Schutzobjekts ernsthaft gefährdet oder ist es zerstört, kann der Bezirksrat oder die Feuerschaukommission nach erfolgloser Mahnung die für den Fortbestand oder die Wiederherstellung zwingend nötigen Massnahmen vornehmen lassen. Dem Eigentümer wird höchstens der Mehrwert, unter Verrechnung mit allfälligen Beiträgen, in Rechnung gestellt.
 
-5
+<sup>4</sup> Bauten und Anlagen in der Umgebung von Schutzobjekten sind so zu gestalten, dass diese in ihrer Eigenart und Wirkung nicht beeinträchtigt werden.
 
-450.010
-Art. 22 *
+###### Art. 32 bei Naturobjekten
 
-Kanton Appenzell Innerrhoden
-Ausnahmebewilligung
+<sup>1</sup> Alle Massnahmen, die an registrierten Naturobjekten oder an ihrer unmittelbaren Umgebung tatsächliche Veränderungen bewirken oder diese in ihrer Eigenart oder Wirkung beeinträchtigen, sind bewilligungspflichtig, insbesondere das Entfernen von geschützten Einzelbäumen, Baumgruppen, Hecken, Ufer- und anderen Gehölzen sowie des Waldmantels.
 
-Zu wissenschaftlichen, zu Schul- oder zu Heilzwecken kann das Sammeln
-und Ausgraben geschützter Pflanzen bewilligt werden, wenn dadurch deren
-Fortbestand in der betreffenden Gegend nicht gefährdet wird.
-1
+###### Art. 33 \* bei Kulturobjekten
 
-Zu wissenschaftlichen oder schulischen Zwecken kann das Fangen und
-vorübergehende Halten einzelner geschützter Tiere bewilligt werden, wenn
-dadurch deren Fortbestand in der betreffenden Gegend nicht gefährdet wird.
-2
+<sup>1</sup> An Kulturobjekten sind innere und äussere bauliche Änderungen, umfassende oder teilweise Renovationen (inklusive neue Fenster oder Farbgebung) sowie Zweckänderungen jeder Art bewilligungspflichtig.
 
-3
+# VIII. Zuständigkeit und Verfahren
 
-Die Bewilligung begrenzt Gebiet, Zeit und Menge.
+###### Art. 34 \* Schutzzonen und -register
 
-Bewilligungen sind mitzuführen und auf Verlangen zusammen mit dem
-Sammelgut den Aufsichtsorganen vorzuweisen.
-4
+<sup>1</sup> Natur-, Landschafts- und Ortsbildschutzzonen sowie Objektschutzregister werden im Nutzungsplanverfahren erlassen.
 
-Art. 23 *
+<sup>2</sup> Schutzzonen und -register bedürfen zu ihrer Rechtskraft der Genehmigung durch die Standeskommission.
 
-…
+###### Art. 35 \* Vereinbarungen
 
-Art. 24
+<sup>1</sup> Vereinbarungen über den Natur- und Landschaftsschutz mit Grundeigentümern oder Bewirtschaftern werden nach den Vorgaben der Fachstelle für Natur- und Landschaftsschutz vom Bezirksrat am Ort der gelegenen Sache abgeschlossen.
 
-Pflücken von ungeschützten Pflanzen
+<sup>2</sup> Die Standeskommission kann bei den Schnittperioden und der Beweidung Abweichungen von den vereinbarten Zeiten oder einen Verzicht auf einen Schnitt oder eine Beweidung vorsehen. Die zuständigen Bezirke sind vor der Erteilung der Bewilligung anzuhören.
 
-Ausserhalb von Natur- und Artenschutzgebieten dürfen von ungeschützten
-Pflanzen in vernünftigem Mass Sträusse gepflückt sowie Früchte oder Pflanzenteile zum Genuss oder zu Heilzwecken gesammelt werden.
-1
+<sup>3</sup> Der Bezirksrat kontrolliert die Einhaltung der Vereinbarungen.
 
-2
+###### Art. 36 Baubewilligungen
 
-Das Pflücken von Beeren ist auch in Pflanzenschutzgebieten gestattet.
+<sup>1</sup> Das Baubewilligungsverfahren richtet sich grundsätzlich nach der Baugesetzgebung. \*
 
-Art. 25 *
+<sup>2</sup> Im Feuerschaukreis Appenzell verfügt die Feuerschaukommission Auflagen und Bedingungen, die zu Beitragsleistungen nach dieser Verordnung führen können, nur nach Rücksprache mit der Bezirksbehörde der gelegenen Sache. \*
 
-Spezieller Pilzschutz
+<sup>3</sup> Bei Bauvorhaben in Landschafts- und Ortsbildschutzzonen sowie an Kulturobjekten können die Baubewilligungsbehörden das Anbringen von Bemusterungen verfügen, die in Struktur und Farbe verbindlich sind.
 
-Das Sammeln von Pilzen ist bis zu maximal 2 kg pro Person und Tag gestattet.
-1
+###### Art. 37 \* Fachkommission Heimatschutz
 
-2
+<sup>1</sup> Die Zuständigkeit und die Aufgaben der Fachkommission Heimatschutz richten sich nach der Baugesetzgebung.
 
-Pilze sind schonend von Hand zu pflücken.
+###### Art. 38 \* Fachkommission Denkmalpflege
 
-Art. 26
+<sup>1</sup> Die Standeskommission wählt eine Fachkommission Denkmalpflege mit mindestens drei Mitgliedern und bestimmt deren Aufgabenbereiche.
 
-Schonzeiten für Pilze
+<sup>2</sup> Die Kommission ist dem Erziehungsdepartement angegliedert.
 
-Die Standeskommission kann für das ganze Kantonsgebiet Schonzeiten
-festlegen, in denen jedes Pflücken und Sammeln von Pilzen untersagt ist.
-1
+###### Art. 39 \* Fachstellen
 
-Für wissenschaftliche Zwecke ist das Pflücken einzelner Exemplare auch
-in Schonzeiten gestattet.
-2
+<sup>1</sup> Die kantonale Fachstelle für Natur- und Landschaftsschutz ist dem Land- und Forstwirtschaftsdepartement angegliedert, die Fachstelle Denkmalpflege dem Erziehungsdepartement.
 
-Art. 27 *
+<sup>2</sup> Soweit nicht andere Stellen zuständig sind, vollzieht die Fachstelle für Natur- und Landschaftsschutz die Vorschriften dieses Erlasses über den Natur- und Landschaftsschutz.
 
-…
+###### Art. 39a \* Freiwillige Naturschutzaufseher
 
-Art. 28 *
+<sup>1</sup> Die Standeskommission kann im Einvernehmen mit den Bezirken freiwillige Naturschutzaufseher einsetzen.
 
-…
+###### Art. 39b \* Aufsichtsorgane und polizeiliche Befugnisse
 
-6
+<sup>1</sup> Die Organe der Kantonspolizei, das kantonale Forstpersonal, der Jagd- und Fischereiverwalter, der Leiter der Fachstelle für Natur- und Landschaftsschutz sowie die freiwilligen Naturschutzaufseher zeigen Übertretungen der Vorschriften über den Natur-, Ufer- und Artenschutz an.
 
-Kanton Appenzell Innerrhoden
+<sup>2</sup> Sie können zu Kontrollzwecken eine Person anhalten, sich Ausweise und Ausnahmebewilligungen vorzeigen lassen sowie Fahrzeuge und Behältnisse wie Taschen und Rucksäcke durchsuchen.
 
-450.010
+<sup>3</sup> Sie beschlagnahmen widerrechtlich gesammelte oder feilgebotene Pflanzen und Pilze sowie widerrechtlich gefangene oder feilgebotene Tiere.
 
-VII. Objektschutz
-Art. 29
-1
+<sup>4</sup> Sie weisen sich bei solchen Handlungen als Aufsichtsorgan aus.
 
-Schutzziele und Begriffe
+# IX. Beiträge der öffentlichen Hand
 
-Schützenswerte Objekte sind insbesondere:
+###### Art. 40 \* Grundsatz
 
-a)
+<sup>1</sup> An die Pflege und den Unterhalt von Naturschutz- und Pufferzonen leistet der Kanton angemessene Beiträge.
 
-b)
+<sup>2</sup> An die Renovation von registrierten Kulturobjekten leisten der Kanton und die Bezirke angemessene Beiträge.
 
-Naturobjekte mit besonderem Schönheits- oder Seltenheitswert wie
-Einzelbäume, Baumgruppen, Hecken, Feldgehölze, Waldränder,
-Quellen, Wasserfälle, Höhlen, geologische Aufschlüsse und Formationen, erratische Blöcke, Fundstellen von Mineralien, Weiher;
-Kulturobjekte wie Gebäude, Stätten und Einrichtungen, soweit sie
-von besonderem historischen, kunstgeschichtlichen, architektonischen oder handwerklichen Wert sind.
+<sup>3</sup> Der Kanton und die Bezirke können an weitere, im Rahmen der Zielsetzungen dieser Verordnung liegende Massnahmen Beiträge leisten, sofern diese mit erheblichen Kosten verbunden sind.
 
-Art. 30
+<sup>4</sup> Der Kanton kann einen Fonds einrichten und unterhalten. \*
 
-Schutzregister
+###### Art. 41 \* Naturschutzbeiträge
 
-Das Schutzregister enthält für jedes geschützte Objekt mindestens eine
-knappe Umschreibung und Wertung des Objektes, das Schutzziel und besondere Schutzmassnahmen.
-1
+<sup>1</sup> Beiträge zur Abgeltung von Bewirtschaftungsauflagen und Pflegemassnahmen in Naturschutz- und Pufferzonen werden geleistet, wenn:
 
-Die im Schutzregister aufgeführten Einzelobjekte sind im Zonen- oder im
-Ortsbildschutzplan zu bezeichnen.
-2
+- a) der Bewirtschafter oder Grundeigentümer Leistungen erbringt; für das reine Dulden einer Naturschutz- oder Pufferzone werden keine Beiträge geleistet;
+- b) eine Vereinbarung des Bezirks mit dem Bewirtschafter vorliegt; werden Flächen im Sömmerungsgebiet von mehreren Personen bewirtschaftet, schliesst der Bezirk eine Vereinbarung mit allen Bewirtschaftern gemeinsam ab, wobei die Gemeinschaft der Bewirtschafter entscheidet, wie sie die Beiträge unter sich aufteilt;
+- c) das Land- und Forstwirtschaftsdepartement bestätigt hat, dass ein vom Bewirtschafter zu entrichtender Pachtzins den amtlich berechneten Höchstpachtzins nicht übersteigt; das Schatzungsamt stellt dem Land- und Forstwirtschaftsdepartement für die Überprüfung das Protokoll der amtlichen Schätzung des Pachtobjekts zur Verfügung;
+- d) der Bezirk überprüft und festgestellt hat, dass der Bewirtschafter oder der Grundeigentümer die Vereinbarung erfüllt hat.
 
-Art. 31 *
+<sup>2</sup> Die Standeskommission erlässt Vorschriften über:
 
-Rechtswirkung im Allgemeinen
+- a) die Beitragsansätze;
+- b) die Kürzungen bei Verletzungen einer Vereinbarung;
+- c) die Dauer, Kündigung und Verlängerung einer Vereinbarung.
 
-Die registrierten Schutzobjekte sind zu schonen und sollen, soweit nicht
-übergeordnete öffentliche Interessen entgegenstehen, ungeschmälert erhalten werden.
-1
+<sup>3</sup> Die Beitragsansätze entsprechen:
 
-Die Eigentümer sollen die Schutzobjekte im Sinne der Schutzziele unterhalten. Für den Unterhalt können besondere Anordnungen erlassen werden.
-2
+- a) bei Flächenbeiträgen höchstens den Beitragsansätzen der eidgenössischen Direktzahlungsverordnung bei vergleichbaren Flächen;
+- b) bei der Abgeltung eines Zeitaufwandes höchstens dem Stundenansatz nach dem jeweiligen Tarif der Eidgenössischen Forschungsanstalt Agroscope Reckenholz Tänikon (ART-Tarif).
 
-Ist der Fortbestand eines Schutzobjekts ernsthaft gefährdet oder ist es zerstört, kann der Bezirksrat oder die Feuerschaukommission nach erfolgloser
-Mahnung die für den Fortbestand oder die Wiederherstellung zwingend nötigen Massnahmen vornehmen lassen. Dem Eigentümer wird höchstens der
-Mehrwert, unter Verrechnung mit allfälligen Beiträgen, in Rechnung gestellt.
-3
+###### Art. 41<sup>bis</sup> \* …
 
-Bauten und Anlagen in der Umgebung von Schutzobjekten sind so zu gestalten, dass diese in ihrer Eigenart und Wirkung nicht beeinträchtigt werden.
-4
+###### Art. 42 Beiträge an Kulturobjekte
 
-7
+<sup>1</sup> Der Kanton und der Bezirk der gelegenen Sache übernehmen je zur Hälfte den zur Auslösung von Bundesbeiträgen gemäss dem Bundesgesetz über den Natur- und Heimatschutz vom 1. Juli 1966 (NHG) erforderlichen Kantonsbeitrag. \*
 
-450.010
-Art. 32
+<sup>2</sup> Die Beitragsvoraussetzungen und das Verfahren richten sich nach den einschlägigen Bundesbestimmungen. Beitragsgesuche sind nach Vorliegen des Kostenvoranschlages, spätestens jedoch zum Zeitpunkt der Einreichung des Baugesuches den Bezirksbehörden einzureichen. Diese leiten sie mit einem Antrag versehen der Standeskommission weiter.
 
-Kanton Appenzell Innerrhoden
-bei Naturobjekten
+###### Art. 43 Beiträge an andere Massnahmen
 
-Alle Massnahmen, die an registrierten Naturobjekten oder an ihrer unmittelbaren Umgebung tatsächliche Veränderungen bewirken oder diese in ihrer
-Eigenart oder Wirkung beeinträchtigen, sind bewilligungspflichtig, insbesondere das Entfernen von geschützten Einzelbäumen, Baumgruppen, Hecken,
-Ufer- und anderen Gehölzen sowie des Waldmantels.
-1
+<sup>1</sup> Beiträge im Sinne von Art. 40 Abs. 3 dieser Verordnung können insbesondere an folgende Massnahmen gesprochen werden: \*
 
-Art. 33 *
+- a) besondere gestalterische, freiwillige oder aufgrund behördlicher Auflagen vorgenommene Aufwendungen bei Bauten, die nicht als Kulturobjekte registriert sind;
+- b) Schutz und Pflege von registrierten Naturobjekten.
 
-bei Kulturobjekten
+<sup>2</sup> Die Beiträge betragen
 
-An Kulturobjekten sind innere und äussere bauliche Änderungen, umfassende oder teilweise Renovationen (inklusive neue Fenster oder Farbgebung) sowie Zweckänderungen jeder Art bewilligungspflichtig.
-1
+- a) bis zu 80 Prozent der Mehrkosten im Vergleich zur herkömmlichen Bauweise bei Beiträgen im Sinne von Abs. 1 dieses Artikels;
+- b) bis zu 20 Prozent der Gesamtkosten in den übrigen Fällen.
 
-VIII. Zuständigkeit und Verfahren
-Art. 34 *
+<sup>3</sup> Bei der Beitragsbemessung ist die finanzielle Leistungsfähigkeit des Empfängers zu berücksichtigen. Der Kanton und der Bezirk der gelegenen Sache tragen die Beiträge je zur Hälfte.
 
-Schutzzonen und -register
+<sup>4</sup> Beitragsgesuche sind frühzeitig vor Inangriffnahme der Arbeiten, in Fällen, wo eine Baubewilligung erforderlich ist, spätestens mit der Einreichung des Baugesuches den Bezirksbehörden einzureichen. Diese leiten sie mit einem Antrag versehen der Standeskommission weiter.
 
-Natur-, Landschafts- und Ortsbildschutzzonen sowie Objektschutzregister
-werden im Nutzungsplanverfahren erlassen.
-1
+# X. Schluss- und Übergangsbestimmungen
 
-Schutzzonen und -register bedürfen zu ihrer Rechtskraft der Genehmigung
-durch die Standeskommission.
-2
+###### Art. 44 \* Ausnahmen
 
-Art. 35 *
+<sup>1</sup> Wenn ausserordentliche Verhältnisse vorliegen, und wenn weder öffentliche noch nachbarliche Interessen erheblich beeinträchtigt werden, können die Standeskommission oder das zuständige Departement im Sinne von Art. 77 BauG Ausnahmen von den Bestimmungen dieser Verordnung oder sich darauf abstützender Verfügungen bewilligen. \*
 
-Vereinbarungen
+###### Art. 45 Widerhandlungen und Rechtsmittel
 
-Vereinbarungen über den Natur- und Landschaftsschutz mit Grundeigentümern oder Bewirtschaftern werden nach den Vorgaben der Fachstelle für
-Natur- und Landschaftsschutz vom Bezirksrat am Ort der gelegenen Sache
-abgeschlossen.
-1
+<sup>1</sup> Widerhandlungen gegen diese Verordnung werden im Sinne von Art. 91 BauG mit Busse bestraft. \*
 
-Die Standeskommission kann bei den Schnittperioden und der Beweidung
-Abweichungen von den vereinbarten Zeiten oder einen Verzicht auf einen
-Schnitt oder eine Beweidung vorsehen. Die zuständigen Bezirke sind vor der
-Erteilung der Bewilligung anzuhören.
-2
+<sup>2</sup> Der Bezirk veranlasst bei Beschädigung oder Zerstörung einer geschützten Sache deren Wiederherstellung, soweit dies noch möglich oder sinnvoll ist. Die Kosten trägt der Verursacher. Ist dieser unbekannt, übernimmt die öffentliche Hand die Wiederherstellungskosten.
 
-3
+<sup>3</sup> … \*
 
-Der Bezirksrat kontrolliert die Einhaltung der Vereinbarungen.
+###### Art. 46 Übergangsbestimmungen
 
-Art. 36
+<sup>1</sup> Bis rechtskräftige Naturschutzzonen im Sinne dieser Verordnung vorliegen, bleibt der Standeskommissionsbeschluss betreffend die vorläufige Errichtung von Naturschutzzonen vom 18. Dezember 1984 in Kraft.
 
-Baubewilligungen
+<sup>2</sup> Bis rechtskräftige Schutzmassnahmen im Sinne dieser Verordnung vorliegen oder wenn bestehende überarbeitet werden, können Planungszonen erlassen werden. Zuständigkeit, Rechtswirkung und Verfahren richten sich nach Art. 57 BauG. \*
 
-Das Baubewilligungsverfahren richtet sich grundsätzlich nach der Baugesetzgebung. *
-1
+<sup>3</sup> Die Schutzzonen und die registrierten Einzelobjekte können in einem separaten Schutzzonenplan dargestellt werden.
 
-8
+<sup>4</sup> Vereinbarungen zwischen Grundeigentümern und Bewirtschaftern und den Bezirken über den Schutz von Naturschutzzonen, die gestützt auf das vor dem Inkrafttreten des Grossratsbeschlusses über die Änderung der Verordnung über den Natur- und Heimatschutz vom 5. Dezember 2016 geltenden Recht abgeschlossen wurden, gelten längstens bis zum Inkrafttreten des Grossratsbeschlusses. \*
 
-Kanton Appenzell Innerrhoden
+###### Art. 47 \* …
 
-450.010
+###### Art. 48 Inkrafttreten
 
-Im Feuerschaukreis Appenzell verfügt die Feuerschaukommission Auflagen und Bedingungen, die zu Beitragsleistungen nach dieser Verordnung
-führen können, nur nach Rücksprache mit der Bezirksbehörde der gelegenen Sache. *
-2
+<sup>1</sup> Diese Verordnung tritt nach der Annahme durch den Grossen Rat in Kraft.
 
-Bei Bauvorhaben in Landschafts- und Ortsbildschutzzonen sowie an Kulturobjekten können die Baubewilligungsbehörden das Anbringen von Bemusterungen verfügen, die in Struktur und Farbe verbindlich sind.
-3
+# A1. Anhang 1: Artenschutz (Art. 21 VNH)
 
-Art. 37 *
+###### Art. A1-1 \* Tiere
 
-Fachkommission Heimatschutz
+<sup>1</sup> Wie die durch die Bundesgesetzgebung über den Natur- und Heimatschutz gesamtschweizerisch geschützten Tiere sind geschützt:
 
-Die Zuständigkeit und die Aufgaben der Fachkommission Heimatschutz
-richten sich nach der Baugesetzgebung.
-1
+- a) die in Anhang 4 der Bundesverordnung über den Natur- und Heimatschutz vom 16. Januar 1991 (NHV) aufgeführten Tiere;
+- b) die in Art. 20 der Verordnung zum Jagdgesetz vom 13. Juni 1989 (JaV) aufgeführten Tiere.
 
-Art. 38 *
+###### Art. A1-2 \* Pflanzen
 
-Fachkommission Denkmalpflege
+<sup>1</sup> Vollständig geschützte Pflanzen: Wie die durch die Bundesgesetzgebung über den Natur- und Heimatschutz gesamtschweizerisch geschützten Pflanzen sind geschützt:
 
-Die Standeskommission wählt eine Fachkommission Denkmalpflege mit
-mindestens drei Mitgliedern und bestimmt deren Aufgabenbereiche.
-1
+- a) die in Anhang 4 der Bundesverordnung über den Natur- und Heimatschutz vom 16. Januar 1991 (NHV) aufgeführten Pflanzen;
+- b) die folgenden Pflanzen:
+  -  Akelei, gewöhnliche (Aquilegia vulgaris)
+  -  Alpen-Anemone, Kuhschelle (Pulsatilla alpina)
+  -  Alpen-Aster (Aster alpinus)
+  -  Alpen-Leinkraut (Linaria alpina)
+  -  Aurikel (Flühblümchen) (Primula auricula)
+  -  Berg-Arnika (Arnica montana)
+  -  Bitterklee, Fieberklee (Menyanthes trifoliata)
+  -  Blutauge (Potentilla palustris)
+  -  Edelweiss (Leontopodium alpinum)
+  -  Enziane (Gentiana )
+  -  Faltenlilie (Lloydia serotina)
+  -  Fettblatt, alle Arten (Pinguicula)
+  -  Fingerhut, grosser (gelber) (Digitalis grandiflora)
+  -  Frühlingsanemone, Pelzanemone (Pulsatilla vernalis)
+  -  Hauswurz, spinnwebige (Sempervivum arachnoideum)
+  -  Leberbalsam (Erinus alpinus)
+  -  Leimkraut, stengelloses (Silene acaulis)
+  -  Maiglöcklein (Convallaria majalis)
+  -  Moorenzian (Swertia perennis)
+  -  Pyrenäen-Steinschmückel (Petrocallis pyrenaica)
+  -  Schlüsselblume, ganzblättrige (Primula integrifolia)
+  -  Schwalbenwurz-Enzian (Gentiana asclepiadea)
+  -  Seidelbast (Daphne mezereum)
+  -  Sterndolde, grosse (Astrantia major)
+  -  Strauss-Glockenblume (Campanula thyrsoides)
+  -  Sumpf-Herzblatt (Parnassia palustris)
+  -  Wiesenraute, akeleiblättrige (Thalictrum aquilegifolium)
+  -  Wintergrün, alle Arten (Pyrola)
+  -  Zwergbirke (Betula nana)
 
-2
+<sup>2</sup> Teilweise geschützte Pflanzen: Bei folgenden Pflanzen ist das Pflücken von drei Blühtrieben, Fruchttrieben oder Zweigen gestattet; im Übrigen sind sie geschützt wie die durch die Bundesgesetzgebung über den Natur- und Heimatschutz gesamtschweizerisch geschützten Pflanzen:
 
-Die Kommission ist dem Erziehungsdepartement angegliedert.
+- a) Alpenglöckchen, Soldanelle (Soldanella)
+- b) Alpenrose, beide Arten (Rhododendron)
+- c) Eisenhut, blauer (Aconitum compactum)
+- d) Eisenhut, gelber (Aconitum vulparia)
+- e) Berg-Flockenblume (Centaurea montana)
+- f) Mehlprimel, rosarote (Primula farinosa)
+- g) Stechpalme (llex aquifolium)
+- h) Trollblume, europ. (Trollius europaeus)
+- i) Wollgras, scheidiges (Eriophorum vaginatum)
 
-Art. 39 *
+cGS -
 
-Fachstellen
+# Änderungstabelle – Nach Beschluss
 
-Die kantonale Fachstelle für Natur- und Landschaftsschutz ist dem Landund Forstwirtschaftsdepartement angegliedert, die Fachstelle Denkmalpflege dem Erziehungsdepartement.
-1
+| Beschluss | Inkrafttreten | Element | Änderung | cGS Publikation |
+|---|---|---|---|---|
+| 13.03.1989 | 13.03.1989 | Erlass | Erstfassung | - |
+| 18.06.1990 | 18.06.1990 | Art. 10 | geändert | - |
+| 18.06.1990 | 18.06.1990 | Art. 41 | geändert | - |
+| 11.09.2000 | 11.09.2000 | Art. 39 | geändert | - |
+| 11.09.2000 | 11.09.2000 | Art. 41 | geändert | - |
+| 11.09.2000 | 11.09.2000 | Art. 41<sup>bis</sup> | eingefügt | - |
+| 19.11.2001 | 19.11.2001 | Art. 21 | geändert | - |
+| 19.11.2001 | 19.11.2001 | Art. 25 | geändert | - |
+| 24.11.2003 | 24.11.2003 | Art. 37 | aufgehoben | - |
+| 23.10.2006 | 23.10.2006 | Erlasstitel | geändert | - |
+| 23.10.2006 | 23.10.2006 | Ingress | geändert | - |
+| 23.10.2006 | 23.10.2006 | Art. 8 | geändert | - |
+| 23.10.2006 | 23.10.2006 | Art. 9 | geändert | - |
+| 23.10.2006 | 23.10.2006 | Art. 16 | geändert | - |
+| 23.10.2006 | 23.10.2006 | Art. 20 | geändert | - |
+| 23.10.2006 | 23.10.2006 | Art. 21 | geändert | - |
+| 23.10.2006 | 23.10.2006 | Art. 23 Abs. 2 | geändert | - |
+| 23.10.2006 | 23.10.2006 | Art. 27 Abs. 5 | geändert | - |
+| 23.10.2006 | 23.10.2006 | Art. 34 | geändert | - |
+| 23.10.2006 | 23.10.2006 | Art. 36 Abs. 1 | geändert | - |
+| 23.10.2006 | 23.10.2006 | Art. 36 Abs. 2 | geändert | - |
+| 23.10.2006 | 23.10.2006 | Art. 41 | geändert | - |
+| 23.10.2006 | 23.10.2006 | Art. 41<sup>bis</sup> | geändert | - |
+| 23.10.2006 | 23.10.2006 | Art. 42 Abs. 1 | geändert | - |
+| 23.10.2006 | 23.10.2006 | Art. 44 | geändert | - |
+| 23.10.2006 | 23.10.2006 | Art. 45 Abs. 1 | geändert | - |
+| 23.10.2006 | 23.10.2006 | Art. 45 Abs. 3 | geändert | - |
+| 23.10.2006 | 23.10.2006 | Art. 46 Abs. 2 | geändert | - |
+| 23.10.2006 | 23.10.2006 | Art. 47 | aufgehoben | - |
+| 05.12.2011 | 01.01.2012 | Art. 2 Abs. 2 | geändert | - |
+| 05.12.2011 | 05.12.2011 | Art. 9 | geändert | - |
+| 05.12.2011 | 01.01.2012 | Art. 10 | geändert | - |
+| 05.12.2011 | 01.01.2012 | Art. 11 | geändert | - |
+| 05.12.2011 | 01.01.2012 | Art. 35 | geändert | - |
+| 05.12.2011 | 01.01.2012 | Art. 40 | geändert | - |
+| 05.12.2011 | 01.01.2012 | Art. 41 | geändert | - |
+| 05.12.2011 | 05.12.2011 | Art. 43 Abs. 1 | geändert | - |
+| 22.10.2012 | 01.01.2013 | Ingress | geändert | - |
+| 22.10.2012 | 01.01.2013 | Art. 6 Abs. 1 | geändert | - |
+| 22.10.2012 | 01.01.2013 | Art. 8 | geändert | - |
+| 22.10.2012 | 01.01.2013 | Art. 31 | geändert | - |
+| 22.10.2012 | 01.01.2013 | Art. 33 | geändert | - |
+| 22.10.2012 | 01.01.2013 | Art. 34 | geändert | - |
+| 22.10.2012 | 01.01.2013 | Art. 36 Abs. 1 | geändert | - |
+| 22.10.2012 | 01.01.2013 | Art. 44 | geändert | - |
+| 22.10.2012 | 01.01.2013 | Art. 45 Abs. 1 | geändert | - |
+| 22.10.2012 | 01.01.2013 | Art. 45 Abs. 3 | aufgehoben | - |
+| 22.10.2012 | 01.01.2013 | Art. 46 Abs. 2 | geändert | - |
+| 23.06.2014 | 01.01.2014 | Art. 3 Abs. 1 | geändert | - |
+| 23.06.2014 | 01.01.2014 | Art. 4 | geändert | - |
+| 23.06.2014 | 01.01.2014 | Art. 6 Abs. 1 | geändert | - |
+| 23.06.2014 | 01.01.2014 | Art. 7 | geändert | - |
+| 23.06.2014 | 01.01.2014 | Art. 8 | geändert | - |
+| 23.06.2014 | 01.01.2014 | Art. 37 | eingefügt | - |
+| 23.06.2014 | 01.01.2014 | Art. 38 | geändert | - |
+| 23.06.2014 | 01.01.2014 | Art. 39 | geändert | - |
+| 23.06.2014 | 01.01.2014 | Art. 40 Abs. 4 | eingefügt | - |
+| 23.06.2014 | 01.01.2014 | Art. 41 | geändert | - |
+| 01.12.2014 | 01.12.2014 | Ingress | geändert | - |
+| 05.12.2016 | 01.01.2017 | Art. 2 Abs. 2 | geändert | - |
+| 05.12.2016 | 01.01.2017 | Art. 9 | geändert | - |
+| 05.12.2016 | 01.01.2017 | Art. 10 | geändert | - |
+| 05.12.2016 | 01.01.2017 | Art. 11 | geändert | - |
+| 05.12.2016 | 01.01.2017 | Art. 12 | aufgehoben | - |
+| 05.12.2016 | 01.01.2017 | Art. 13 | aufgehoben | - |
+| 05.12.2016 | 01.01.2017 | Art. 14 | geändert | - |
+| 05.12.2016 | 01.01.2017 | Art. 15 | geändert | - |
+| 05.12.2016 | 01.01.2017 | Art. 16 | geändert | - |
+| 05.12.2016 | 01.01.2017 | Art. 17 | geändert | - |
+| 05.12.2016 | 01.01.2017 | Art. 18 | aufgehoben | - |
+| 05.12.2016 | 01.01.2017 | Art. 21 | geändert | - |
+| 05.12.2016 | 01.01.2017 | Art. 22 | geändert | - |
+| 05.12.2016 | 01.01.2017 | Art. 23 | aufgehoben | - |
+| 05.12.2016 | 01.01.2017 | Art. 25 | geändert | - |
+| 05.12.2016 | 01.01.2017 | Art. 27 | aufgehoben | - |
+| 05.12.2016 | 01.01.2017 | Art. 28 | aufgehoben | - |
+| 05.12.2016 | 01.01.2017 | Art. 34 | geändert | - |
+| 05.12.2016 | 01.01.2017 | Art. 35 | geändert | - |
+| 05.12.2016 | 01.01.2017 | Art. 39 | geändert | - |
+| 05.12.2016 | 01.01.2017 | Art. 39a | eingefügt | - |
+| 05.12.2016 | 01.01.2017 | Art. 39b | eingefügt | - |
+| 05.12.2016 | 01.01.2017 | Art. 41 | geändert | - |
+| 05.12.2016 | 01.01.2017 | Art. 41<sup>bis</sup> | aufgehoben | - |
+| 05.12.2016 | 01.01.2017 | Art. 46 Abs. 4 | eingefügt | - |
+| 05.12.2016 | 01.01.2017 | Art. A1-1 | geändert | - |
+| 05.12.2016 | 01.01.2017 | Art. A1-2 | geändert | - |
+| 30.03.2026 | 01.04.2026 | Art. 44 Abs. 1 | geändert | 2026-11 |
 
-Soweit nicht andere Stellen zuständig sind, vollzieht die Fachstelle für Natur- und Landschaftsschutz die Vorschriften dieses Erlasses über den Naturund Landschaftsschutz.
-2
+# Änderungstabelle – Nach Artikel
 
-Art. 39a * Freiwillige Naturschutzaufseher
-Die Standeskommission kann im Einvernehmen mit den Bezirken freiwillige
-Naturschutzaufseher einsetzen.
-1
-
-Art. 39b * Aufsichtsorgane und polizeiliche Befugnisse
-Die Organe der Kantonspolizei, das kantonale Forstpersonal, der Jagdund Fischereiverwalter, der Leiter der Fachstelle für Natur- und Landschaftsschutz sowie die freiwilligen Naturschutzaufseher zeigen Übertretungen der
-Vorschriften über den Natur-, Ufer- und Artenschutz an.
-1
-
-9
-
-450.010
-
-Kanton Appenzell Innerrhoden
-
-Sie können zu Kontrollzwecken eine Person anhalten, sich Ausweise und
-Ausnahmebewilligungen vorzeigen lassen sowie Fahrzeuge und Behältnisse
-wie Taschen und Rucksäcke durchsuchen.
-2
-
-Sie beschlagnahmen widerrechtlich gesammelte oder feilgebotene Pflanzen und Pilze sowie widerrechtlich gefangene oder feilgebotene Tiere.
-3
-
-4
-
-Sie weisen sich bei solchen Handlungen als Aufsichtsorgan aus.
-
-IX. Beiträge der öffentlichen Hand
-Art. 40 *
-
-Grundsatz
-
-An die Pflege und den Unterhalt von Naturschutz- und Pufferzonen leistet
-der Kanton angemessene Beiträge.
-1
-
-An die Renovation von registrierten Kulturobjekten leisten der Kanton und
-die Bezirke angemessene Beiträge.
-2
-
-Der Kanton und die Bezirke können an weitere, im Rahmen der Zielsetzungen dieser Verordnung liegende Massnahmen Beiträge leisten, sofern diese
-mit erheblichen Kosten verbunden sind.
-3
-
-4
-
-Der Kanton kann einen Fonds einrichten und unterhalten. *
-
-Art. 41 *
-
-Naturschutzbeiträge
-
-Beiträge zur Abgeltung von Bewirtschaftungsauflagen und Pflegemassnahmen in Naturschutz- und Pufferzonen werden geleistet, wenn:
-1
-
-a)
-b)
-
-c)
-
-10
-
-der Bewirtschafter oder Grundeigentümer Leistungen erbringt; für
-das reine Dulden einer Naturschutz- oder Pufferzone werden keine
-Beiträge geleistet;
-eine Vereinbarung des Bezirks mit dem Bewirtschafter vorliegt; werden Flächen im Sömmerungsgebiet von mehreren Personen bewirtschaftet, schliesst der Bezirk eine Vereinbarung mit allen Bewirtschaftern gemeinsam ab, wobei die Gemeinschaft der Bewirtschafter
-entscheidet, wie sie die Beiträge unter sich aufteilt;
-das Land- und Forstwirtschaftsdepartement bestätigt hat, dass ein
-vom Bewirtschafter zu entrichtender Pachtzins den amtlich berechneten Höchstpachtzins nicht übersteigt; das Schatzungsamt stellt dem
-Land- und Forstwirtschaftsdepartement für die Überprüfung das Protokoll der amtlichen Schätzung des Pachtobjekts zur Verfügung;
-
-Kanton Appenzell Innerrhoden
-d)
-2
-
-der Bezirk überprüft und festgestellt hat, dass der Bewirtschafter oder
-der Grundeigentümer die Vereinbarung erfüllt hat.
-
-Die Standeskommission erlässt Vorschriften über:
-
-a)
-b)
-c)
-3
-
-450.010
-
-die Beitragsansätze;
-die Kürzungen bei Verletzungen einer Vereinbarung;
-die Dauer, Kündigung und Verlängerung einer Vereinbarung.
-
-Die Beitragsansätze entsprechen:
-
-a)
-b)
-
-bei Flächenbeiträgen höchstens den Beitragsansätzen der eidgenössischen Direktzahlungsverordnung bei vergleichbaren Flächen;
-bei der Abgeltung eines Zeitaufwandes höchstens dem Stundenansatz nach dem jeweiligen Tarif der Eidgenössischen Forschungsanstalt Agroscope Reckenholz Tänikon (ART-Tarif).
-
-Art. 41bis * …
-Art. 42
-
-Beiträge an Kulturobjekte
-
-Der Kanton und der Bezirk der gelegenen Sache übernehmen je zur Hälfte
-den zur Auslösung von Bundesbeiträgen gemäss dem Bundesgesetz über
-den Natur- und Heimatschutz vom 1. Juli 1966 (NHG) erforderlichen
-Kantonsbeitrag. *
-1
-
-Die Beitragsvoraussetzungen und das Verfahren richten sich nach den
-einschlägigen Bundesbestimmungen. Beitragsgesuche sind nach Vorliegen
-des Kostenvoranschlages, spätestens jedoch zum Zeitpunkt der Einreichung
-des Baugesuches den Bezirksbehörden einzureichen. Diese leiten sie mit einem Antrag versehen der Standeskommission weiter.
-2
-
-Art. 43
-
-Beiträge an andere Massnahmen
-
-Beiträge im Sinne von Art. 40 Abs. 3 dieser Verordnung können insbesondere an folgende Massnahmen gesprochen werden: *
-1
-
-a)
-b)
-
-besondere gestalterische, freiwillige oder aufgrund behördlicher Auflagen vorgenommene Aufwendungen bei Bauten, die nicht als Kulturobjekte registriert sind;
-Schutz und Pflege von registrierten Naturobjekten.
-
-11
-
-450.010
-2
-
-Kanton Appenzell Innerrhoden
-
-Die Beiträge betragen
-
-a)
-b)
-
-bis zu 80 Prozent der Mehrkosten im Vergleich zur herkömmlichen
-Bauweise bei Beiträgen im Sinne von Abs. 1 dieses Artikels;
-bis zu 20 Prozent der Gesamtkosten in den übrigen Fällen.
-
-Bei der Beitragsbemessung ist die finanzielle Leistungsfähigkeit des Empfängers zu berücksichtigen. Der Kanton und der Bezirk der gelegenen Sache tragen die Beiträge je zur Hälfte.
-3
-
-Beitragsgesuche sind frühzeitig vor Inangriffnahme der Arbeiten, in Fällen,
-wo eine Baubewilligung erforderlich ist, spätestens mit der Einreichung des
-Baugesuches den Bezirksbehörden einzureichen. Diese leiten sie mit einem
-Antrag versehen der Standeskommission weiter.
-4
-
-X. Schluss- und Übergangsbestimmungen
-Art. 44 *
-
-Ausnahmen
-
-Wenn ausserordentliche Verhältnisse vorliegen, und wenn weder öffentliche noch nachbarliche Interessen erheblich beeinträchtigt werden, kann die
-Standeskommission im Sinne von Art. 77 BauG Ausnahmen von den Bestimmungen dieser Verordnung oder sich darauf abstützender Verfügungen
-bewilligen.
-1
-
-Art. 45
-
-Widerhandlungen und Rechtsmittel
-
-Widerhandlungen gegen diese Verordnung werden im Sinne von Art. 91
-BauG mit Busse bestraft. *
-1
-
-Der Bezirk veranlasst bei Beschädigung oder Zerstörung einer geschützten
-Sache deren Wiederherstellung, soweit dies noch möglich oder sinnvoll ist.
-Die Kosten trägt der Verursacher. Ist dieser unbekannt, übernimmt die öffentliche Hand die Wiederherstellungskosten.
-2
-
-3
-
-…*
-
-Art. 46
-
-Übergangsbestimmungen
-
-Bis rechtskräftige Naturschutzzonen im Sinne dieser Verordnung vorliegen,
-bleibt der Standeskommissionsbeschluss betreffend die vorläufige Errichtung von Naturschutzzonen vom 18. Dezember 1984 in Kraft.
-1
-
-12
-
-Kanton Appenzell Innerrhoden
-
-450.010
-
-Bis rechtskräftige Schutzmassnahmen im Sinne dieser Verordnung vorliegen oder wenn bestehende überarbeitet werden, können Planungszonen erlassen werden. Zuständigkeit, Rechtswirkung und Verfahren richten sich
-nach Art. 57 BauG. *
-2
-
-Die Schutzzonen und die registrierten Einzelobjekte können in einem separaten Schutzzonenplan dargestellt werden.
-3
-
-Vereinbarungen zwischen Grundeigentümern und Bewirtschaftern und den
-Bezirken über den Schutz von Naturschutzzonen, die gestützt auf das vor
-dem Inkrafttreten des Grossratsbeschlusses über die Änderung der Verordnung über den Natur- und Heimatschutz vom 5. Dezember 2016 geltenden
-Recht abgeschlossen wurden, gelten längstens bis zum Inkrafttreten des
-Grossratsbeschlusses. *
-4
-
-Art. 47 *
-
-…
-
-Art. 48
-
-Inkrafttreten
-
-1
-
-Diese Verordnung tritt nach der Annahme durch den Grossen Rat in Kraft.
-
-A1. Anhang 1: Artenschutz (Art. 21 VNH)
-Art. A1-1 * Tiere
-Wie die durch die Bundesgesetzgebung über den Natur- und Heimatschutz
-gesamtschweizerisch geschützten Tiere sind geschützt:
-1
-
-a)
-b)
-
-die in Anhang 4 der Bundesverordnung über den Natur- und Heimatschutz vom 16. Januar 1991 (NHV) aufgeführten Tiere;
-die in Art. 20 der Verordnung zum Jagdgesetz vom 13. Juni 1989
-(JaV) aufgeführten Tiere.
-
-Art. A1-2 * Pflanzen
-Vollständig geschützte Pflanzen: Wie die durch die Bundesgesetzgebung
-über den Natur- und Heimatschutz gesamtschweizerisch geschützten Pflanzen sind geschützt:
-1
-
-a)
-
-die in Anhang 4 der Bundesverordnung über den Natur- und Heimatschutz vom 16. Januar 1991 (NHV) aufgeführten Pflanzen;
-
-13
-
-450.010
-b)
-
-Kanton Appenzell Innerrhoden
-
-die folgenden Pflanzen:
-1.
-Akelei, gewöhnliche (Aquilegia vulgaris)
-2.
-Alpen-Anemone, Kuhschelle (Pulsatilla alpina)
-3.
-Alpen-Aster (Aster alpinus)
-4.
-Alpen-Leinkraut (Linaria alpina)
-5.
-Aurikel (Flühblümchen) (Primula auricula)
-6.
-Berg-Arnika (Arnica montana)
-7.
-Bitterklee, Fieberklee (Menyanthes trifoliata)
-8.
-Blutauge (Potentilla palustris)
-9.
-Edelweiss (Leontopodium alpinum)
-10.
-Enziane (Gentiana )
-11.
-Faltenlilie (Lloydia serotina)
-12.
-Fettblatt, alle Arten (Pinguicula)
-13.
-Fingerhut, grosser (gelber) (Digitalis grandiflora)
-14.
-Frühlingsanemone, Pelzanemone (Pulsatilla vernalis)
-15.
-Hauswurz, spinnwebige (Sempervivum arachnoideum)
-16.
-Leberbalsam (Erinus alpinus)
-17.
-Leimkraut, stengelloses (Silene acaulis)
-18.
-Maiglöcklein (Convallaria majalis)
-19.
-Moorenzian (Swertia perennis)
-20.
-Pyrenäen-Steinschmückel (Petrocallis pyrenaica)
-21.
-Schlüsselblume, ganzblättrige (Primula integrifolia)
-22.
-Schwalbenwurz-Enzian (Gentiana asclepiadea)
-23.
-Seidelbast (Daphne mezereum)
-24.
-Sterndolde, grosse (Astrantia major)
-25.
-Strauss-Glockenblume (Campanula thyrsoides)
-26.
-Sumpf-Herzblatt (Parnassia palustris)
-27.
-Wiesenraute, akeleiblättrige (Thalictrum aquilegifolium)
-28.
-Wintergrün, alle Arten (Pyrola)
-29.
-Zwergbirke (Betula nana)
-
-Teilweise geschützte Pflanzen: Bei folgenden Pflanzen ist das Pflücken
-von drei Blühtrieben, Fruchttrieben oder Zweigen gestattet; im Übrigen sind
-sie geschützt wie die durch die Bundesgesetzgebung über den Natur- und
-Heimatschutz gesamtschweizerisch geschützten Pflanzen:
-2
-
-a)
-b)
-c)
-14
-
-Alpenglöckchen, Soldanelle (Soldanella)
-Alpenrose, beide Arten (Rhododendron)
-Eisenhut, blauer (Aconitum compactum)
-
-Kanton Appenzell Innerrhoden
-d)
-e)
-f)
-g)
-h)
-i)
-
-450.010
-
-Eisenhut, gelber (Aconitum vulparia)
-Berg-Flockenblume (Centaurea montana)
-Mehlprimel, rosarote (Primula farinosa)
-Stechpalme (llex aquifolium)
-Trollblume, europ. (Trollius europaeus)
-Wollgras, scheidiges (Eriophorum vaginatum)
-
-15
-
-450.010
-
-Kanton Appenzell Innerrhoden
-
-Änderungstabelle – Nach Beschluss
-Beschluss
-
-Inkrafttreten
-
-Element
-
-Änderung
-
-cGS Publikation
-
-13.03.1989
-
-13.03.1989
-
-Erlass
-
-Erstfassung
-
--
-
-18.06.1990
-
-18.06.1990
-
-Art. 10
-
-geändert
-
--
-
-18.06.1990
-
-18.06.1990
-
-Art. 41
-
-geändert
-
--
-
-11.09.2000
-
-11.09.2000
-
-Art. 39
-
-geändert
-
--
-
-11.09.2000
-
-11.09.2000
-
-Art. 41
-
-geändert
-
--
-
-11.09.2000
-
-11.09.2000
-
-Art. 41bis
-
-eingefügt
-
--
-
-19.11.2001
-
-19.11.2001
-
-Art. 21
-
-geändert
-
--
-
-19.11.2001
-
-19.11.2001
-
-Art. 25
-
-geändert
-
--
-
-24.11.2003
-
-24.11.2003
-
-Art. 37
-
-aufgehoben
-
--
-
-23.10.2006
-
-23.10.2006
-
-Erlasstitel
-
-geändert
-
--
-
-23.10.2006
-
-23.10.2006
-
-Ingress
-
-geändert
-
--
-
-23.10.2006
-
-23.10.2006
-
-Art. 8
-
-geändert
-
--
-
-23.10.2006
-
-23.10.2006
-
-Art. 9
-
-geändert
-
--
-
-23.10.2006
-
-23.10.2006
-
-Art. 16
-
-geändert
-
--
-
-23.10.2006
-
-23.10.2006
-
-Art. 20
-
-geändert
-
--
-
-23.10.2006
-
-23.10.2006
-
-Art. 21
-
-geändert
-
--
-
-23.10.2006
-
-23.10.2006
-
-Art. 23 Abs. 2
-
-geändert
-
--
-
-23.10.2006
-
-23.10.2006
-
-Art. 27 Abs. 5
-
-geändert
-
--
-
-23.10.2006
-
-23.10.2006
-
-Art. 34
-
-geändert
-
--
-
-23.10.2006
-
-23.10.2006
-
-Art. 36 Abs. 1
-
-geändert
-
--
-
-23.10.2006
-
-23.10.2006
-
-Art. 36 Abs. 2
-
-geändert
-
--
-
-23.10.2006
-
-23.10.2006
-
-Art. 41
-
-geändert
-
--
-
-23.10.2006
-
-23.10.2006
-
-Art. 41bis
-
-geändert
-
--
-
-23.10.2006
-
-23.10.2006
-
-Art. 42 Abs. 1
-
-geändert
-
--
-
-23.10.2006
-
-23.10.2006
-
-Art. 44
-
-geändert
-
--
-
-23.10.2006
-
-23.10.2006
-
-Art. 45 Abs. 1
-
-geändert
-
--
-
-23.10.2006
-
-23.10.2006
-
-Art. 45 Abs. 3
-
-geändert
-
--
-
-23.10.2006
-
-23.10.2006
-
-Art. 46 Abs. 2
-
-geändert
-
--
-
-23.10.2006
-
-23.10.2006
-
-Art. 47
-
-aufgehoben
-
--
-
-05.12.2011
-
-01.01.2012
-
-Art. 2 Abs. 2
-
-geändert
-
--
-
-05.12.2011
-
-05.12.2011
-
-Art. 9
-
-geändert
-
--
-
-16
-
-450.010
-
-Kanton Appenzell Innerrhoden
-Beschluss
-
-Inkrafttreten
-
-Element
-
-Änderung
-
-cGS Publikation
-
-05.12.2011
-
-01.01.2012
-
-Art. 10
-
-geändert
-
--
-
-05.12.2011
-
-01.01.2012
-
-Art. 11
-
-geändert
-
--
-
-05.12.2011
-
-01.01.2012
-
-Art. 35
-
-geändert
-
--
-
-05.12.2011
-
-01.01.2012
-
-Art. 40
-
-geändert
-
--
-
-05.12.2011
-
-01.01.2012
-
-Art. 41
-
-geändert
-
--
-
-05.12.2011
-
-05.12.2011
-
-Art. 43 Abs. 1
-
-geändert
-
--
-
-22.10.2012
-
-01.01.2013
-
-Ingress
-
-geändert
-
--
-
-22.10.2012
-
-01.01.2013
-
-Art. 6 Abs. 1
-
-geändert
-
--
-
-22.10.2012
-
-01.01.2013
-
-Art. 8
-
-geändert
-
--
-
-22.10.2012
-
-01.01.2013
-
-Art. 31
-
-geändert
-
--
-
-22.10.2012
-
-01.01.2013
-
-Art. 33
-
-geändert
-
--
-
-22.10.2012
-
-01.01.2013
-
-Art. 34
-
-geändert
-
--
-
-22.10.2012
-
-01.01.2013
-
-Art. 36 Abs. 1
-
-geändert
-
--
-
-22.10.2012
-
-01.01.2013
-
-Art. 44
-
-geändert
-
--
-
-22.10.2012
-
-01.01.2013
-
-Art. 45 Abs. 1
-
-geändert
-
--
-
-22.10.2012
-
-01.01.2013
-
-Art. 45 Abs. 3
-
-aufgehoben
-
--
-
-22.10.2012
-
-01.01.2013
-
-Art. 46 Abs. 2
-
-geändert
-
--
-
-23.06.2014
-
-01.01.2014
-
-Art. 3 Abs. 1
-
-geändert
-
--
-
-23.06.2014
-
-01.01.2014
-
-Art. 4
-
-geändert
-
--
-
-23.06.2014
-
-01.01.2014
-
-Art. 6 Abs. 1
-
-geändert
-
--
-
-23.06.2014
-
-01.01.2014
-
-Art. 7
-
-geändert
-
--
-
-23.06.2014
-
-01.01.2014
-
-Art. 8
-
-geändert
-
--
-
-23.06.2014
-
-01.01.2014
-
-Art. 37
-
-eingefügt
-
--
-
-23.06.2014
-
-01.01.2014
-
-Art. 38
-
-geändert
-
--
-
-23.06.2014
-
-01.01.2014
-
-Art. 39
-
-geändert
-
--
-
-23.06.2014
-
-01.01.2014
-
-Art. 40 Abs. 4
-
-eingefügt
-
--
-
-23.06.2014
-
-01.01.2014
-
-Art. 41
-
-geändert
-
--
-
-01.12.2014
-
-01.12.2014
-
-Ingress
-
-geändert
-
--
-
-05.12.2016
-
-01.01.2017
-
-Art. 2 Abs. 2
-
-geändert
-
--
-
-05.12.2016
-
-01.01.2017
-
-Art. 9
-
-geändert
-
--
-
-05.12.2016
-
-01.01.2017
-
-Art. 10
-
-geändert
-
--
-
-05.12.2016
-
-01.01.2017
-
-Art. 11
-
-geändert
-
--
-
-05.12.2016
-
-01.01.2017
-
-Art. 12
-
-aufgehoben
-
--
-
-05.12.2016
-
-01.01.2017
-
-Art. 13
-
-aufgehoben
-
--
-
-17
-
-450.010
-
-Kanton Appenzell Innerrhoden
-
-Beschluss
-
-Inkrafttreten
-
-Element
-
-Änderung
-
-cGS Publikation
-
-05.12.2016
-
-01.01.2017
-
-Art. 14
-
-geändert
-
--
-
-05.12.2016
-
-01.01.2017
-
-Art. 15
-
-geändert
-
--
-
-05.12.2016
-
-01.01.2017
-
-Art. 16
-
-geändert
-
--
-
-05.12.2016
-
-01.01.2017
-
-Art. 17
-
-geändert
-
--
-
-05.12.2016
-
-01.01.2017
-
-Art. 18
-
-aufgehoben
-
--
-
-05.12.2016
-
-01.01.2017
-
-Art. 21
-
-geändert
-
--
-
-05.12.2016
-
-01.01.2017
-
-Art. 22
-
-geändert
-
--
-
-05.12.2016
-
-01.01.2017
-
-Art. 23
-
-aufgehoben
-
--
-
-05.12.2016
-
-01.01.2017
-
-Art. 25
-
-geändert
-
--
-
-05.12.2016
-
-01.01.2017
-
-Art. 27
-
-aufgehoben
-
--
-
-05.12.2016
-
-01.01.2017
-
-Art. 28
-
-aufgehoben
-
--
-
-05.12.2016
-
-01.01.2017
-
-Art. 34
-
-geändert
-
--
-
-05.12.2016
-
-01.01.2017
-
-Art. 35
-
-geändert
-
--
-
-05.12.2016
-
-01.01.2017
-
-Art. 39
-
-geändert
-
--
-
-05.12.2016
-
-01.01.2017
-
-Art. 39a
-
-eingefügt
-
--
-
-05.12.2016
-
-01.01.2017
-
-Art. 39b
-
-eingefügt
-
--
-
-05.12.2016
-
-01.01.2017
-
-Art. 41
-
-geändert
-
--
-
-05.12.2016
-
-01.01.2017
-
-Art. 41bis
-
-aufgehoben
-
--
-
-05.12.2016
-
-01.01.2017
-
-Art. 46 Abs. 4
-
-eingefügt
-
--
-
-05.12.2016
-
-01.01.2017
-
-Art. A1-1
-
-geändert
-
--
-
-05.12.2016
-
-01.01.2017
-
-Art. A1-2
-
-geändert
-
--
-
-18
-
-450.010
-
-Kanton Appenzell Innerrhoden
-
-Änderungstabelle – Nach Artikel
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-cGS Publikation
-
-Erlass
-
-13.03.1989
-
-13.03.1989
-
-Erstfassung
-
--
-
-Erlasstitel
-
-23.10.2006
-
-23.10.2006
-
-geändert
-
--
-
-Ingress
-
-23.10.2006
-
-23.10.2006
-
-geändert
-
--
-
-Ingress
-
-22.10.2012
-
-01.01.2013
-
-geändert
-
--
-
-Ingress
-
-01.12.2014
-
-01.12.2014
-
-geändert
-
--
-
-Art. 2 Abs. 2
-
-05.12.2011
-
-01.01.2012
-
-geändert
-
--
-
-Art. 2 Abs. 2
-
-05.12.2016
-
-01.01.2017
-
-geändert
-
--
-
-Art. 3 Abs. 1
-
-23.06.2014
-
-01.01.2014
-
-geändert
-
--
-
-Art. 4
-
-23.06.2014
-
-01.01.2014
-
-geändert
-
--
-
-Art. 6 Abs. 1
-
-22.10.2012
-
-01.01.2013
-
-geändert
-
--
-
-Art. 6 Abs. 1
-
-23.06.2014
-
-01.01.2014
-
-geändert
-
--
-
-Art. 7
-
-23.06.2014
-
-01.01.2014
-
-geändert
-
--
-
-Art. 8
-
-23.10.2006
-
-23.10.2006
-
-geändert
-
--
-
-Art. 8
-
-22.10.2012
-
-01.01.2013
-
-geändert
-
--
-
-Art. 8
-
-23.06.2014
-
-01.01.2014
-
-geändert
-
--
-
-Art. 9
-
-23.10.2006
-
-23.10.2006
-
-geändert
-
--
-
-Art. 9
-
-05.12.2011
-
-05.12.2011
-
-geändert
-
--
-
-Art. 9
-
-05.12.2016
-
-01.01.2017
-
-geändert
-
--
-
-Art. 10
-
-18.06.1990
-
-18.06.1990
-
-geändert
-
--
-
-Art. 10
-
-05.12.2011
-
-01.01.2012
-
-geändert
-
--
-
-Art. 10
-
-05.12.2016
-
-01.01.2017
-
-geändert
-
--
-
-Art. 11
-
-05.12.2011
-
-01.01.2012
-
-geändert
-
--
-
-Art. 11
-
-05.12.2016
-
-01.01.2017
-
-geändert
-
--
-
-Art. 12
-
-05.12.2016
-
-01.01.2017
-
-aufgehoben
-
--
-
-Art. 13
-
-05.12.2016
-
-01.01.2017
-
-aufgehoben
-
--
-
-Art. 14
-
-05.12.2016
-
-01.01.2017
-
-geändert
-
--
-
-Art. 15
-
-05.12.2016
-
-01.01.2017
-
-geändert
-
--
-
-Art. 16
-
-23.10.2006
-
-23.10.2006
-
-geändert
-
--
-
-Art. 16
-
-05.12.2016
-
-01.01.2017
-
-geändert
-
--
-
-Art. 17
-
-05.12.2016
-
-01.01.2017
-
-geändert
-
--
-
-Art. 18
-
-05.12.2016
-
-01.01.2017
-
-aufgehoben
-
--
-
-19
-
-450.010
-
-Kanton Appenzell Innerrhoden
-
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-cGS Publikation
-
-Art. 20
-
-23.10.2006
-
-23.10.2006
-
-geändert
-
--
-
-Art. 21
-
-19.11.2001
-
-19.11.2001
-
-geändert
-
--
-
-Art. 21
-
-23.10.2006
-
-23.10.2006
-
-geändert
-
--
-
-Art. 21
-
-05.12.2016
-
-01.01.2017
-
-geändert
-
--
-
-Art. 22
-
-05.12.2016
-
-01.01.2017
-
-geändert
-
--
-
-Art. 23
-
-05.12.2016
-
-01.01.2017
-
-aufgehoben
-
--
-
-Art. 23 Abs. 2
-
-23.10.2006
-
-23.10.2006
-
-geändert
-
--
-
-Art. 25
-
-19.11.2001
-
-19.11.2001
-
-geändert
-
--
-
-Art. 25
-
-05.12.2016
-
-01.01.2017
-
-geändert
-
--
-
-Art. 27
-
-05.12.2016
-
-01.01.2017
-
-aufgehoben
-
--
-
-Art. 27 Abs. 5
-
-23.10.2006
-
-23.10.2006
-
-geändert
-
--
-
-Art. 28
-
-05.12.2016
-
-01.01.2017
-
-aufgehoben
-
--
-
-Art. 31
-
-22.10.2012
-
-01.01.2013
-
-geändert
-
--
-
-Art. 33
-
-22.10.2012
-
-01.01.2013
-
-geändert
-
--
-
-Art. 34
-
-23.10.2006
-
-23.10.2006
-
-geändert
-
--
-
-Art. 34
-
-22.10.2012
-
-01.01.2013
-
-geändert
-
--
-
-Art. 34
-
-05.12.2016
-
-01.01.2017
-
-geändert
-
--
-
-Art. 35
-
-05.12.2011
-
-01.01.2012
-
-geändert
-
--
-
-Art. 35
-
-05.12.2016
-
-01.01.2017
-
-geändert
-
--
-
-Art. 36 Abs. 1
-
-23.10.2006
-
-23.10.2006
-
-geändert
-
--
-
-Art. 36 Abs. 1
-
-22.10.2012
-
-01.01.2013
-
-geändert
-
--
-
-Art. 36 Abs. 2
-
-23.10.2006
-
-23.10.2006
-
-geändert
-
--
-
-Art. 37
-
-24.11.2003
-
-24.11.2003
-
-aufgehoben
-
--
-
-Art. 37
-
-23.06.2014
-
-01.01.2014
-
-eingefügt
-
--
-
-Art. 38
-
-23.06.2014
-
-01.01.2014
-
-geändert
-
--
-
-Art. 39
-
-11.09.2000
-
-11.09.2000
-
-geändert
-
--
-
-Art. 39
-
-23.06.2014
-
-01.01.2014
-
-geändert
-
--
-
-Art. 39
-
-05.12.2016
-
-01.01.2017
-
-geändert
-
--
-
-Art. 39a
-
-05.12.2016
-
-01.01.2017
-
-eingefügt
-
--
-
-Art. 39b
-
-05.12.2016
-
-01.01.2017
-
-eingefügt
-
--
-
-Art. 40
-
-05.12.2011
-
-01.01.2012
-
-geändert
-
--
-
-Art. 40 Abs. 4
-
-23.06.2014
-
-01.01.2014
-
-eingefügt
-
--
-
-Art. 41
-
-18.06.1990
-
-18.06.1990
-
-geändert
-
--
-
-Art. 41
-
-11.09.2000
-
-11.09.2000
-
-geändert
-
--
-
-20
-
-450.010
-
-Kanton Appenzell Innerrhoden
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-cGS Publikation
-
-Art. 41
-
-23.10.2006
-
-23.10.2006
-
-geändert
-
--
-
-Art. 41
-
-05.12.2011
-
-01.01.2012
-
-geändert
-
--
-
-Art. 41
-
-23.06.2014
-
-01.01.2014
-
-geändert
-
--
-
-Art. 41
-
-05.12.2016
-
-01.01.2017
-
-geändert
-
--
-
-Art. 41bis
-
-11.09.2000
-
-11.09.2000
-
-eingefügt
-
--
-
-Art. 41bis
-
-23.10.2006
-
-23.10.2006
-
-geändert
-
--
-
-Art. 41bis
-
-05.12.2016
-
-01.01.2017
-
-aufgehoben
-
--
-
-Art. 42 Abs. 1
-
-23.10.2006
-
-23.10.2006
-
-geändert
-
--
-
-Art. 43 Abs. 1
-
-05.12.2011
-
-05.12.2011
-
-geändert
-
--
-
-Art. 44
-
-23.10.2006
-
-23.10.2006
-
-geändert
-
--
-
-Art. 44
-
-22.10.2012
-
-01.01.2013
-
-geändert
-
--
-
-Art. 45 Abs. 1
-
-23.10.2006
-
-23.10.2006
-
-geändert
-
--
-
-Art. 45 Abs. 1
-
-22.10.2012
-
-01.01.2013
-
-geändert
-
--
-
-Art. 45 Abs. 3
-
-23.10.2006
-
-23.10.2006
-
-geändert
-
--
-
-Art. 45 Abs. 3
-
-22.10.2012
-
-01.01.2013
-
-aufgehoben
-
--
-
-Art. 46 Abs. 2
-
-23.10.2006
-
-23.10.2006
-
-geändert
-
--
-
-Art. 46 Abs. 2
-
-22.10.2012
-
-01.01.2013
-
-geändert
-
--
-
-Art. 46 Abs. 4
-
-05.12.2016
-
-01.01.2017
-
-eingefügt
-
--
-
-Art. 47
-
-23.10.2006
-
-23.10.2006
-
-aufgehoben
-
--
-
-Art. A1-1
-
-05.12.2016
-
-01.01.2017
-
-geändert
-
--
-
-Art. A1-2
-
-05.12.2016
-
-01.01.2017
-
-geändert
-
--
-
-21
+| Element | Beschluss | Inkrafttreten | Änderung | cGS Publikation |
+|---|---|---|---|---|
+| Erlass | 13.03.1989 | 13.03.1989 | Erstfassung | - |
+| Erlasstitel | 23.10.2006 | 23.10.2006 | geändert | - |
+| Ingress | 23.10.2006 | 23.10.2006 | geändert | - |
+| Ingress | 22.10.2012 | 01.01.2013 | geändert | - |
+| Ingress | 01.12.2014 | 01.12.2014 | geändert | - |
+| Art. 2 Abs. 2 | 05.12.2011 | 01.01.2012 | geändert | - |
+| Art. 2 Abs. 2 | 05.12.2016 | 01.01.2017 | geändert | - |
+| Art. 3 Abs. 1 | 23.06.2014 | 01.01.2014 | geändert | - |
+| Art. 4 | 23.06.2014 | 01.01.2014 | geändert | - |
+| Art. 6 Abs. 1 | 22.10.2012 | 01.01.2013 | geändert | - |
+| Art. 6 Abs. 1 | 23.06.2014 | 01.01.2014 | geändert | - |
+| Art. 7 | 23.06.2014 | 01.01.2014 | geändert | - |
+| Art. 8 | 23.10.2006 | 23.10.2006 | geändert | - |
+| Art. 8 | 22.10.2012 | 01.01.2013 | geändert | - |
+| Art. 8 | 23.06.2014 | 01.01.2014 | geändert | - |
+| Art. 9 | 23.10.2006 | 23.10.2006 | geändert | - |
+| Art. 9 | 05.12.2011 | 05.12.2011 | geändert | - |
+| Art. 9 | 05.12.2016 | 01.01.2017 | geändert | - |
+| Art. 10 | 18.06.1990 | 18.06.1990 | geändert | - |
+| Art. 10 | 05.12.2011 | 01.01.2012 | geändert | - |
+| Art. 10 | 05.12.2016 | 01.01.2017 | geändert | - |
+| Art. 11 | 05.12.2011 | 01.01.2012 | geändert | - |
+| Art. 11 | 05.12.2016 | 01.01.2017 | geändert | - |
+| Art. 12 | 05.12.2016 | 01.01.2017 | aufgehoben | - |
+| Art. 13 | 05.12.2016 | 01.01.2017 | aufgehoben | - |
+| Art. 14 | 05.12.2016 | 01.01.2017 | geändert | - |
+| Art. 15 | 05.12.2016 | 01.01.2017 | geändert | - |
+| Art. 16 | 23.10.2006 | 23.10.2006 | geändert | - |
+| Art. 16 | 05.12.2016 | 01.01.2017 | geändert | - |
+| Art. 17 | 05.12.2016 | 01.01.2017 | geändert | - |
+| Art. 18 | 05.12.2016 | 01.01.2017 | aufgehoben | - |
+| Art. 20 | 23.10.2006 | 23.10.2006 | geändert | - |
+| Art. 21 | 19.11.2001 | 19.11.2001 | geändert | - |
+| Art. 21 | 23.10.2006 | 23.10.2006 | geändert | - |
+| Art. 21 | 05.12.2016 | 01.01.2017 | geändert | - |
+| Art. 22 | 05.12.2016 | 01.01.2017 | geändert | - |
+| Art. 23 | 05.12.2016 | 01.01.2017 | aufgehoben | - |
+| Art. 23 Abs. 2 | 23.10.2006 | 23.10.2006 | geändert | - |
+| Art. 25 | 19.11.2001 | 19.11.2001 | geändert | - |
+| Art. 25 | 05.12.2016 | 01.01.2017 | geändert | - |
+| Art. 27 | 05.12.2016 | 01.01.2017 | aufgehoben | - |
+| Art. 27 Abs. 5 | 23.10.2006 | 23.10.2006 | geändert | - |
+| Art. 28 | 05.12.2016 | 01.01.2017 | aufgehoben | - |
+| Art. 31 | 22.10.2012 | 01.01.2013 | geändert | - |
+| Art. 33 | 22.10.2012 | 01.01.2013 | geändert | - |
+| Art. 34 | 23.10.2006 | 23.10.2006 | geändert | - |
+| Art. 34 | 22.10.2012 | 01.01.2013 | geändert | - |
+| Art. 34 | 05.12.2016 | 01.01.2017 | geändert | - |
+| Art. 35 | 05.12.2011 | 01.01.2012 | geändert | - |
+| Art. 35 | 05.12.2016 | 01.01.2017 | geändert | - |
+| Art. 36 Abs. 1 | 23.10.2006 | 23.10.2006 | geändert | - |
+| Art. 36 Abs. 1 | 22.10.2012 | 01.01.2013 | geändert | - |
+| Art. 36 Abs. 2 | 23.10.2006 | 23.10.2006 | geändert | - |
+| Art. 37 | 24.11.2003 | 24.11.2003 | aufgehoben | - |
+| Art. 37 | 23.06.2014 | 01.01.2014 | eingefügt | - |
+| Art. 38 | 23.06.2014 | 01.01.2014 | geändert | - |
+| Art. 39 | 11.09.2000 | 11.09.2000 | geändert | - |
+| Art. 39 | 23.06.2014 | 01.01.2014 | geändert | - |
+| Art. 39 | 05.12.2016 | 01.01.2017 | geändert | - |
+| Art. 39a | 05.12.2016 | 01.01.2017 | eingefügt | - |
+| Art. 39b | 05.12.2016 | 01.01.2017 | eingefügt | - |
+| Art. 40 | 05.12.2011 | 01.01.2012 | geändert | - |
+| Art. 40 Abs. 4 | 23.06.2014 | 01.01.2014 | eingefügt | - |
+| Art. 41 | 18.06.1990 | 18.06.1990 | geändert | - |
+| Art. 41 | 11.09.2000 | 11.09.2000 | geändert | - |
+| Art. 41 | 23.10.2006 | 23.10.2006 | geändert | - |
+| Art. 41 | 05.12.2011 | 01.01.2012 | geändert | - |
+| Art. 41 | 23.06.2014 | 01.01.2014 | geändert | - |
+| Art. 41 | 05.12.2016 | 01.01.2017 | geändert | - |
+| Art. 41<sup>bis</sup> | 11.09.2000 | 11.09.2000 | eingefügt | - |
+| Art. 41<sup>bis</sup> | 23.10.2006 | 23.10.2006 | geändert | - |
+| Art. 41<sup>bis</sup> | 05.12.2016 | 01.01.2017 | aufgehoben | - |
+| Art. 42 Abs. 1 | 23.10.2006 | 23.10.2006 | geändert | - |
+| Art. 43 Abs. 1 | 05.12.2011 | 05.12.2011 | geändert | - |
+| Art. 44 | 23.10.2006 | 23.10.2006 | geändert | - |
+| Art. 44 | 22.10.2012 | 01.01.2013 | geändert | - |
+| Art. 44 Abs. 1 | 30.03.2026 | 01.04.2026 | geändert | 2026-11 |
+| Art. 45 Abs. 1 | 23.10.2006 | 23.10.2006 | geändert | - |
+| Art. 45 Abs. 1 | 22.10.2012 | 01.01.2013 | geändert | - |
+| Art. 45 Abs. 3 | 23.10.2006 | 23.10.2006 | geändert | - |
+| Art. 45 Abs. 3 | 22.10.2012 | 01.01.2013 | aufgehoben | - |
+| Art. 46 Abs. 2 | 23.10.2006 | 23.10.2006 | geändert | - |
+| Art. 46 Abs. 2 | 22.10.2012 | 01.01.2013 | geändert | - |
+| Art. 46 Abs. 4 | 05.12.2016 | 01.01.2017 | eingefügt | - |
+| Art. 47 | 23.10.2006 | 23.10.2006 | aufgehoben | - |
+| Art. A1-1 | 05.12.2016 | 01.01.2017 | geändert | - |
+| Art. A1-2 | 05.12.2016 | 01.01.2017 | geändert | - |
