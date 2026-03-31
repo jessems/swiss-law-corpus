@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "614.159.11"
 title: "Steuerverordnung Nr. 11: Zahlungserleichterungen, Erlass und Abschreibungen"
 lang: "de"
-version: "2024-01-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/614.159.11/versions/5386/show_as_json"
+version: "2026-04-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/614.159.11/versions/5638/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16031"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Steuerverordnung Nr. 11: Zahlungserleichterungen, Erlass und Abschreibungen
 
-Vom 13.05.1986 (Stand 01.01.2024)
+Vom 13.05.1986 (Stand 01.04.2026)
 
 Der Regierungsrat des Kantons Solothurn
 
@@ -55,7 +55,7 @@ beschliesst:
 
 <sup>1<sup>bis</sup></sup> Im Rahmen des Einheitsbezugs gewährt das Finanzdepartement Erlass von rechtskräftigen Gemeindesteuern und der Feuerwehrersatzabgabe.\*
 
-<sup>2</sup> Die Veranlagungsbehörden für natürliche Personen entscheiden mit Zustimmung der Einwohnergemeinde im Veranlagungsverfahren über den vollständigen Erlass der direkten Staatssteuer mit Verbindlichkeit für die Gemeindesteuern (§§ 14<sup>bis</sup> und 14<sup>ter</sup>).\*
+<sup>2</sup> Das Kantonale Steueramt entscheidet mit Zustimmung der Einwohnergemeinde im Veranlagungsverfahren über den vollständigen Erlass der direkten Staatssteuer mit Verbindlichkeit für die Gemeindesteuern (§§ 14<sup>bis</sup> und 14<sup>ter</sup>).\*
 
 ###### § 6 2. Gesuch
 
@@ -123,12 +123,12 @@ beschliesst:
 
 ###### § 14<sup>bis</sup>\* 11. Verfahren beim Erlass im Veranlagungsverfahren
 
-<sup>1</sup> Das Gesuch um Erlass ist zusammen mit der vollständig ausgefüllten Steuererklärung und
+<sup>1</sup> Das Gesuch um Erlass ist zusammen mit der vollständig ausgefüllten Steuererklärung und\*
 
 - a) der letzten Verfügung der Ausgleichskasse über den Bezug von Ergänzungsleistungen inkl. Berechnungsblatt oder
 - b) der Bestätigung der Sozialhilfebehörde über die Dauer und den Betrag der öffentlichen Unterstützung
 
-bei der Einwohnergemeinde am Wohnsitz einzureichen.
+beim Kantonalen Steueramt einzureichen.
 
 <sup>2</sup> Die Einwohnergemeinde prüft, ob die Voraussetzungen für den vollständigen Erlass der Steuer erfüllt sind, und leitet die Steuererklärung mit ihrem Antrag an das Kantonale Steueramt weiter.
 
@@ -182,6 +182,8 @@ GS 90, 438
 | 28.09.2010 | 01.01.2011 | § 14<sup>ter</sup> | eingefügt | - |
 | 08.05.2023 | 01.01.2024 | Ingress | geändert | GS 2023, 13 |
 | 08.05.2023 | 01.01.2024 | § 5 Abs. 1<sup>bis</sup> | eingefügt | GS 2023, 13 |
+| 24.02.2026 | 01.04.2026 | § 5 Abs. 2 | geändert | GS 2026, 2 |
+| 24.02.2026 | 01.04.2026 | § 14<sup>bis</sup> Abs. 1 | geändert | GS 2026, 2 |
 
 # \* Änderungstabelle - Nach Artikel
 
@@ -192,6 +194,7 @@ GS 90, 438
 | § 5 Abs. 1 | 28.09.2010 | 01.01.2011 | geändert | - |
 | § 5 Abs. 1<sup>bis</sup> | 08.05.2023 | 01.01.2024 | eingefügt | GS 2023, 13 |
 | § 5 Abs. 2 | 28.09.2010 | 01.01.2011 | geändert | - |
+| § 5 Abs. 2 | 24.02.2026 | 01.04.2026 | geändert | GS 2026, 2 |
 | § 8 Abs. 1 | 26.10.1999 | 01.01.2000 | geändert | - |
 | § 9 Abs. 1 | 26.10.1999 | 01.01.2000 | geändert | - |
 | § 9 Abs. 5 | 26.10.1999 | 01.01.2000 | geändert | - |
@@ -200,6 +203,7 @@ GS 90, 438
 | § 13 Abs. 3 | 26.10.1999 | 01.01.2000 | geändert | - |
 | § 13 Abs. 4 | 26.10.1999 | 01.01.2000 | geändert | - |
 | § 14<sup>bis</sup> | 28.09.2010 | 01.01.2011 | eingefügt | - |
+| § 14<sup>bis</sup> Abs. 1 | 24.02.2026 | 01.04.2026 | geändert | GS 2026, 2 |
 | § 14<sup>ter</sup> | 28.09.2010 | 01.01.2011 | eingefügt | - |
 
 [^1]: BGS 614.11.
