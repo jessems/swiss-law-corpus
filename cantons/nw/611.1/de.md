@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "611.1"
 title: "Gesetz über die Raumplanung und das öffentliche Baurecht"
 lang: "de"
-version: "2026-01-01"
-source: "https://gesetze.nw.ch/api/de/texts_of_law/611.1/versions/1446/show_as_json"
+version: "2026-04-01"
+source: "https://gesetze.nw.ch/api/de/texts_of_law/611.1/versions/1487/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12656"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über die Raumplanung und das öffentliche Baurecht[^1]
 
 (Planungs- und Baugesetz, PBG)
 
-vom 21.05.2014 (Stand 01.01.2026)
+vom 21.05.2014 (Stand 01.04.2026)
 
 Der Landrat von Nidwalden,
 
@@ -1084,9 +1084,20 @@ beschliesst:
 
 <sup>3</sup> Sofern für die Schreibweise der Strassennamen Elemente geografischer Namen der amtlichen Vermessung übernommen werden, entscheidet die Direktion nach den Vorschriften der Geoinformationsgesetzgebung[^28].
 
-###### Art. 97 ►Reklamen◄
+###### Art. 97 Reklamen \*
 
-<sup>1</sup> Die Zulässigkeit, die Bewilligung und die Gestaltung von Reklamen im Freien richtet sich nach der Reklamengesetzgebung[^29].
+<sup>1</sup> Reklamen im Freien oder in Bauten und Anlagen mit Wirkung ins Freie sind grundsätzlich bewilligungspflichtig. Für baubewilligungspflichtige Reklamen ist das Baubewilligungsverfahren massgebend. \*
+
+<sup>2</sup> Der Regierungsrat regelt in einer Verordnung insbesondere: \*
+
+- 1. Ausnahmen von der Bewilligungspflicht;
+- 2. die Zulässigkeit, das Anbringen, die Ausgestaltung, die Abstände und den Unterhalt von Reklamen;
+- 3. das Bewilligungsverfahren;
+- 4. den Vollzug der eidgenössischen Strassenverkehrsgesetzgebung[^29].
+
+<sup>3</sup> Die Verordnung berücksichtigt den Schutz des Orts- und Landschaftsbildes, der Kultur- und Naturdenkmäler sowie der Verkehrssicherheit und den Schutz vor übermässigen Lichtemissionen. \*
+
+<sup>4</sup> Die Gemeinden können in ihrer Nutzungsplanung Reklamemöglichkeiten in Gebieten, denen wegen ihrer Lage, Bedeutung, Umgebungssensivität oder Beschaffenheit eine besondere Schutzwürdigkeit zukommt, generell einschränken. \*
 
 ###### Art. 98 ►Unterhalt von Gebäuden und Grundstücken◄
 
@@ -2179,6 +2190,11 @@ A 2014, 874, 2227, 2228
 | 23.10.2024 | 01.01.2026 | Art. 142 Abs. 2 | geändert | 2025-052 |
 | 23.10.2024 | 01.01.2026 | Art. 172 Abs. 1 | geändert | 2025-052 |
 | 18.12.2024 | 01.04.2025 | Art. 177 Abs. 5 | geändert | 2025-018 |
+| 17.12.2025 | 01.04.2026 | Art. 97 | Titel geändert | 2026-014 |
+| 17.12.2025 | 01.04.2026 | Art. 97 Abs. 1 | geändert | 2026-014 |
+| 17.12.2025 | 01.04.2026 | Art. 97 Abs. 2 | eingefügt | 2026-014 |
+| 17.12.2025 | 01.04.2026 | Art. 97 Abs. 3 | eingefügt | 2026-014 |
+| 17.12.2025 | 01.04.2026 | Art. 97 Abs. 4 | eingefügt | 2026-014 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -2246,6 +2262,11 @@ A 2014, 874, 2227, 2228
 | Art. 94 Abs. 3 | 23.10.2024 | 01.01.2026 | geändert | 2025-052 |
 | Art. 94 Abs. 3, 1. | 23.10.2024 | 01.01.2026 | aufgehoben | 2025-052 |
 | Art. 94 Abs. 3, 2. | 23.10.2024 | 01.01.2026 | aufgehoben | 2025-052 |
+| Art. 97 | 17.12.2025 | 01.04.2026 | Titel geändert | 2026-014 |
+| Art. 97 Abs. 1 | 17.12.2025 | 01.04.2026 | geändert | 2026-014 |
+| Art. 97 Abs. 2 | 17.12.2025 | 01.04.2026 | eingefügt | 2026-014 |
+| Art. 97 Abs. 3 | 17.12.2025 | 01.04.2026 | eingefügt | 2026-014 |
+| Art. 97 Abs. 4 | 17.12.2025 | 01.04.2026 | eingefügt | 2026-014 |
 | Art. 102 Abs. 2, 3. | 13.06.2018 | *keine Angabe* | geändert | A 2018, 1109, 1623 |
 | Art. 102 Abs. 2, 4. | 13.06.2018 | *keine Angabe* | geändert | A 2018, 1109, 1623 |
 | Art. 102 Abs. 3 | 13.06.2018 | *keine Angabe* | geändert | A 2018, 1109, 1623 |
@@ -2334,7 +2355,7 @@ A 2014, 874, 2227, 2228
 [^26]: NG 622.1
 [^27]: SR 510.625
 [^28]: SR 510.62
-[^29]: NG 611.12
+[^29]: SR 741.01
 [^30]: NG 211.1
 [^31]: Abs. 1 Ziff. 3 bereits in Kraft
 [^32]: NG 622.1
