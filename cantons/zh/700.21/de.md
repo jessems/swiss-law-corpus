@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "700.21"
 title: "Besondere Bauverordnung I"
 lang: "de"
-version: "2025-01-01"
-source: "https://zh.odat.ch/cc/700.21-127.html"
+version: "2026-04-01"
+source: "https://zh.odat.ch/cc/700.21-132.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22549"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -807,21 +807,15 @@ Der privaten Kontrolle werden hinsichtlich Projekt und Ausführung unterstellt:
 - a. die Bestimmungen über Beleuchtungsanlagen (§§ 29 Abs. 1 und 45 a sowie Anhang Ziff. 2.33),
 - b. die Bestimmungen über die Eigenstromerzeugung bei Neubauten (§ 47 b sowie § 10 c EnerG);
   - 3.5 [^71] . . .
-  - 3.6 [^72] (im Fachbereich Industrieabwasser und Industrieabfall)
-- a. [^66] die Bestimmungen über Behandlung und Ableitung von Industrieabwasser (Art. 7 und 12 Gewässerschutzgesetz[^73], Art. 6 und 7 Gewässerschutzverordnung[^74] sowie Anhang Ziff. 2.4 BVV),
-- b. die Bestimmungen über Entstehung, Lagerung und Entsorgung von Abfällen (Art. 30 ff. Umweltschutzgesetz[^16] sowie Anhang Ziff. 5.5 BVV);
-- 3.7 [^66] (im Fachbereich Löschwasserrückhaltung und Güterumschlagplätze)
-  - a. die Bestimmungen über die Löschwasserrückhaltung (Art. 16 Gewässerschutzverordnung[^74] sowie Anhang Ziff. 2.4 BVV),
-- b. die Bestimmungen über Absicherung von Güterumschlagplätzen (Art. 16 Gewässerschutzverordnung[^74] sowie Anhang Ziff. 2.4 BVV);
-- 3.8 [^66] (im Fachbereich Lager- und Betriebsanlagen sowie Gebindelager)
-  - a. die Bestimmungen über Lager- und Betriebsanlagen sowie Gebindelager mit wassergefährdenden Flüssigkeiten (Art. 22 ff. Gewässerschutzgesetz[^73] sowie Anhang Ziff. 2.5 BVV);
-- 3.9 [^72] (im Fachbereich Liegenschaftsentwässerung bei Industrie und Gewerbe)
-  - a. die Bestimmungen über Liegenschaftsentwässerung bei Industrie und Gewerbe (Art. 7 Gewässerschutzgesetz[^73] und Anhang Ziff. 2.1 und 2.2 BVV);
-- 3.10 [^69] (Fachbereich Entsorgung beim Bauen auf belasteten Standorten)
-  - a. [^64] die Bestimmungen über die Vermeidung und Entsorgung von Abfällen sowie über die Behandlung und Verwertung bestimmter Abfälle (Art. 30 ff. Bundesgesetz vom 7. Oktober 1983 über den Umweltschutz, USG[^16], Art. 9, Art. 16– 20, Anhang 3 und 5 Verordnung vom 4. Dezember 2015 über die Vermeidung und die Entsorgung von Abfällen[^75], Art. 4 ff. und Anhang 1 Verordnung vom 22. Juni 2005 über den Verkehr mit Abfällen[^76], Art. 15 Abs. 2 und 3 sowie Art. 52 Abs. 1 Freisetzungsverordnung vom 10. September 2008[^77], § 1 Abs. 2 Abfallgesetz vom 25. September 1994),
-- b. die Bestimmungen über Erstellung und Änderungen von Bauten und Anlagen auf belasteten Standorten (Art. 3, 5 und 24 Altlasten-Verordnung vom 26. August 1998[^78], § 236 Abs. 1 PBG[^3] sowie Anhang Ziff. 1.7 Bauverfahrensverordnung vom 3. Dezember 1997[^7]).
-- 3.11 [^79] (Fachbereich Rück- und Umbau von Bauten und Anlagen)
-  - a. die Bestimmungen über die Ermittlung, Vermeidung und Entsorgung von Bauabfällen aus dem Rück- und Umbau von Bauten und Anlagen (Art. 30 ff. USG[^16], Art. 9, Art. 16– 20, Anhang 3 und 5 Verordnung vom 4. Dezember 2015 über die Vermeidung und die Entsorgung von Abfällen[^75], Art. 4 ff. und Anhang 1 Verordnung vom 22. Juni 2005 über den Verkehr mit Abfällen[^76], § 236 Abs. 1 und § 239 Abs. 2 PBG[^3]).
+  - 3.6 [^72]
+  - 3.7 [^72]
+  - 3.8 [^72]
+  - 3.9 [^72]
+  - 3.10 [^69] (Fachbereich Entsorgung beim Bauen auf belasteten Standorten)
+- a. [^64] die Bestimmungen über die Vermeidung und Entsorgung von Abfällen sowie über die Behandlung und Verwertung bestimmter Abfälle (Art. 30 ff. Bundesgesetz vom 7. Oktober 1983 über den Umweltschutz, USG[^16], Art. 9, Art. 16– 20, Anhang 3 und 5 Verordnung vom 4. Dezember 2015 über die Vermeidung und die Entsorgung von Abfällen[^73], Art. 4 ff. und Anhang 1 Verordnung vom 22. Juni 2005 über den Verkehr mit Abfällen[^74], Art. 15 Abs. 2 und 3 sowie Art. 52 Abs. 1 Freisetzungsverordnung vom 10. September 2008[^75], § 1 Abs. 2 Abfallgesetz vom 25. September 1994),
+- b. die Bestimmungen über Erstellung und Änderungen von Bauten und Anlagen auf belasteten Standorten (Art. 3, 5 und 24 Altlasten-Verordnung vom 26. August 1998[^76], § 236 Abs. 1 PBG[^3] sowie Anhang Ziff. 1.7 Bauverfahrensverordnung vom 3. Dezember 1997[^7]).
+- 3.11 [^77] (Fachbereich Rück- und Umbau von Bauten und Anlagen)
+  - a. die Bestimmungen über die Ermittlung, Vermeidung und Entsorgung von Bauabfällen aus dem Rück- und Umbau von Bauten und Anlagen (Art. 30 ff. USG[^16], Art. 9, Art. 16– 20, Anhang 3 und 5 Verordnung vom 4. Dezember 2015 über die Vermeidung und die Entsorgung von Abfällen[^73], Art. 4 ff. und Anhang 1 Verordnung vom 22. Juni 2005 über den Verkehr mit Abfällen[^74], § 236 Abs. 1 und § 239 Abs. 2 PBG[^3]).
 
 [^1]: Fassung gemäss RRB vom 27. Februar 2013 (OS 68, 192; ABl 2013-03-08). In Kraft seit 1. Juni 2013.
 [^2]: OS 48, 184.
@@ -894,19 +888,20 @@ Der privaten Kontrolle werden hinsichtlich Projekt und Ausführung unterstellt:
 [^69]: Eingefügt durch RRB vom 6. September 2011 (OS 66, 806; ABl 2011, 2495). In Kraft seit 1. Dezember 2011.
 [^70]: Fassung gemäss RRB vom 28. Mai 1997 (OS 54, 120). In Kraft seit 1. Oktober 1997.
 [^71]: Aufgehoben durch RRB vom 6. September 2011 (OS 66, 806; ABl 2011, 2495). In Kraft seit 1. Dezember 2011.
-[^72]: Eingefügt durch RRB vom 30. März 2005 (OS 60, 132). In Kraft seit 1. Juli 2005.
-[^73]: SR 814.20.
-[^74]: SR 814.201.
-[^75]: SR 814.600.
-[^76]: SR 814.610.
-[^77]: SR 814.911.
-[^78]: SR 814.680.
-[^79]: Eingefügt durch RRB vom 4. April 2018 (OS 73, 185; ABl 2018-04-20). In Kraft seit 1. Juni 2018.
-[^80]: SR 730.01.
+[^72]: Aufgehoben durch RRB vom 17. Dezember 2025 (OS 81, 103; ABl 2026-01-16). In Kraft seit 1. April 2026.
+[^73]: SR 814.600.
+[^74]: SR 814.610.
+[^75]: SR 814.911.
+[^76]: SR 814.680.
+[^77]: Eingefügt durch RRB vom 4. April 2018 (OS 73, 185; ABl 2018-04-20). In Kraft seit 1. Juni 2018.
+[^78]: SR 730.01.
+[^79]: SR 814.20.
+[^80]: SR 814.201.
 [^81]: Eingefügt durch RRB vom 8. August 1990 (OS 51, 208). In Kraft seit 1. Januar 1991.
 [^82]: Eingefügt durch RRB vom 28. Mai 1997 (OS 54, 120). In Kraft seit 1. Oktober 1997.
 [^83]: Eingefügt durch RRB vom 12. Dezember 2001 (OS 57, 119). In Kraft seit 1. März 2002.
 [^84]: Aufgehoben durch RRB vom 27. März 2002 (OS 57, 159). In Kraft seit 1. Mai 2002.
-[^85]: Fassung gemäss RRB vom 24. Oktober 2007 (OS 62, 450; ABl 2007, 1999). In Kraft seit 1. Januar 2008.
-[^86]: Eingefügt durch RRB vom 27. Februar 2013 (OS 68, 192; ABl 2013-03-08). In Kraft seit 1. Juni 2013.
-[^87]: Fassung gemäss RRB vom 2. September 2020 (OS 75, 463; ABl 2020-09-11). In Kraft seit 1. November 2020.
+[^85]: Eingefügt durch RRB vom 30. März 2005 (OS 60, 132). In Kraft seit 1. Juli 2005.
+[^86]: Fassung gemäss RRB vom 24. Oktober 2007 (OS 62, 450; ABl 2007, 1999). In Kraft seit 1. Januar 2008.
+[^87]: Eingefügt durch RRB vom 27. Februar 2013 (OS 68, 192; ABl 2013-03-08). In Kraft seit 1. Juni 2013.
+[^88]: Fassung gemäss RRB vom 2. September 2020 (OS 75, 463; ABl 2020-09-11). In Kraft seit 1. November 2020.
