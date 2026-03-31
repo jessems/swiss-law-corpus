@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1962/1364_1409_1420"
 title: "Verkehrsregelnverordnung vom 13. November 1962 (VRV)"
 short: "VRV"
 lang: "de"
-version: "2025-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1962/1364_1409_1420/20250701/de/xml/fedlex-data-admin-ch-eli-cc-1962-1364_1409_1420-20250701-de-xml-2.xml"
+version: "2026-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1962/1364_1409_1420/20260401/de/xml/fedlex-data-admin-ch-eli-cc-1962-1364_1409_1420-20260401-de-xml-13.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verkehrsregelnverordnung
 
 (VRV)[^1]
 
-vom 13. November 1962 (Stand am 1. Juli 2025)
+vom 13. November 1962 (Stand am 1. April 2026)
 
 Der Schweizerische Bundesrat,
 
@@ -1069,7 +1069,7 @@ Das Betriebsgewicht von Fahrzeugen und Fahrzeugkombinationen darf höchstens bet
 - g.[^254] 24,00 t bei Anhängern mit drei Achsen, ausgenommen Sattelanhänger, Zentralachsanhänger und Starrdeichselanhänger;
 - h.[^255] 18,00 t bei Anhängern mit zwei Achsen, ausgenommen Sattelanhänger, Zentralachsanhänger und Starrdeichselanhänger.
 
-<sup>1bis</sup> Als unbegleiteter kombinierter Verkehr gilt die Beförderung von Ladebehältern (Container, Wechselaufbau) oder die Überführung eines Sattelanhängers von oder zu einer beliebigen schweizerischen Umladestation der Bahn bzw. von oder zu einem schweizerischen Hafen, ohne dass das Ladegut beim Übergang vom einen zum anderen Verkehrsträger das Transportgefäss wechselt. Das UVEK kann festlegen, welche in Grenznähe liegenden ausländischen Umladestationen den schweizerischen gleichgestellt sind. Der Fahrzeugführer muss im unbegleiteten kombinierten Verkehr ein geeignetes Nachweisdokument (z. B. Frachtbrief der Bahn) mitführen.[^256]
+<sup>1bis</sup> Als unbegleiteter kombinierter Verkehr gilt die Beförderung von Ladebehältern (Container, Wechselaufbau) oder die Überführung eines Sattelanhängers von oder zu einer beliebigen schweizerischen Umladestation der Bahn bzw. von oder zu einem schweizerischen Hafen, ohne dass das Ladegut beim Übergang vom einen zum anderen Verkehrsträger das Transportgefäss wechselt. Das Eidgenössische Departement für Umwelt, Verkehr, Energie und Kommunikation (UVEK) kann festlegen, welche in Grenznähe liegenden ausländischen Umladestationen den schweizerischen gleichgestellt sind. Der Fahrzeugführer muss im unbegleiteten kombinierten Verkehr ein geeignetes Nachweisdokument (z. B. Frachtbrief der Bahn) mitführen.[^256]
 
 <sup>1<sup>ter</sup></sup> Das Betriebsgewicht von Fahrzeugen nach Absatz 1 Buchstaben b–d und e mit alternativem Antrieb (Art. 9*a* Abs. 1 VTS[^257]) darf um das für die alternative Antriebstechnik erforderliche Mehrgewicht, höchstens jedoch 1 t und bei Fahrzeugen mit emissionsfreiem Antrieb (Art. 9*a* Abs. 2 VTS) höchstens 2 t, höher sein.[^258]
 
@@ -1436,10 +1436,10 @@ Die kantonale Behörde kann die gewerbliche Verwendung land- und forstwirtschaft
 
 Unter das Sonntags- und Nachtfahrverbot fallen:
 
-- a. schwere Motorwagen (Art. 10 Abs. 2 VTS[^377]);
+- a. schwere Motorwagen (Art. 10 Abs. 2 VTS [^377]);
 - b. gewerbliche Traktoren und Arbeitsmotorwagen;
-- c. Sattelmotorfahrzeuge mit einem zulässigen Gesamtzugsgewicht (Art. 7 Abs. 6 VTS) von über 5 t;
-- d. Fahrzeuge, die einen Anhänger mit einem zulässigen Gesamtgewicht (Art. 7 Abs. 4 VTS) von mehr als 3,5 t mitführen.
+- c. Sattelmotorfahrzeuge mit einem zulässigen Gesamtzugsgewicht (Art. 7 Abs. 6 VTS ) von über 5 t;
+- d. Fahrzeuge, die einen Anhänger mit einem zulässigen Gesamtgewicht (Art. 7 Abs. 4 VTS ) von mehr als 3,5 t mitführen.
 
 ###### Art. 91a[^378] Ausnahmen vom Verbot
 
@@ -1524,7 +1524,7 @@ Gestattet sind jedoch mit Bewilligung der kantonalen Behörde:
 - b. Geschicklichkeitswettfahrten im Gelände;
 - c. Rennen mit besonderen Fahrzeugen von höchstens 250 cm<sup>3</sup> Zylinderinhalt wie sogenannte Karts;
 - d. Autoslaloms;
-- e. Rennen im Rahmen der Formel-E-Meisterschaft.[^399]
+- e. … [^399]
 
 ###### Art. 95 Bewilligungen
 
@@ -1536,7 +1536,7 @@ Gestattet sind jedoch mit Bewilligung der kantonalen Behörde:
 
 <sup>4</sup> Sind Durchschnittsgeschwindigkeiten vorgesehen, so hat der Veranstalter geheime Kontrollen vorzunehmen und Überschreitungen bei der Bewertung angemessen zu berücksichtigen.
 
-<sup>5</sup> Für Rennen im Rahmen der Formel-E-Meisterschaft legt die kantonale Behörde in der Bewilligung eine für Rennkurs und Fahrzeuge angemessene Höchstgeschwindigkeit fest. Die kantonale Behörde stellt sicher, dass die Höchstgeschwindigkeit kontrolliert und durchgesetzt wird.[^400]
+<sup>5</sup> … [^400]
 
 * Für den Versicherungsnachweis vgl. die Art. 30 und 31 der Verkehrsversicherungsverordnung vom 20. Nov. 1959 (SR **741.31**).
 
@@ -1675,8 +1675,8 @@ Anhang II
 [^40]: Fassung gemäss Ziff. I der V vom 13. Dez. 2024, in Kraft seit 1. Juli 2025 (AS 2025 26).
 [^41]: Fassung gemäss Ziff. I der V vom 13. Dez. 2024, in Kraft seit 1. Juli 2025 (AS 2025 26).
 [^42]: Eingefügt durch Ziff. I der V vom 13. Dez. 2024, in Kraft seit 1. Juli 2025 (AS 2025 26).
-[^43]: SN EN 1077, 2007, Helme für alpine Skiläufer und für Snowboarder. Diese Norm kann gegen Bezahlung bezogen werden bei der Schweizerischen Normen-Vereinigung (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
-[^44]: SN EN 1078, 2013, Helme für Radfahrer und für Benutzer von Skateboards und Rollschuhen. Diese Norm kann gegen Bezahlung bezogen werden bei der Schweizerischen Normen-Vereinigung (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch.
+[^43]: SN EN 1077, 2007, Helme für alpine Skiläufer und für Snowboarder. Diese Norm kann gegen Bezahlung bezogen werden bei der Schweizerischen Normen-Vereinigung (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch .
+[^44]: SN EN 1078, 2013, Helme für Radfahrer und für Benutzer von Skateboards und Rollschuhen. Diese Norm kann gegen Bezahlung bezogen werden bei der Schweizerischen Normen-Vereinigung (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch .
 [^45]: Fassung gemäss Ziff. I der V vom 13. Dez. 2024, in Kraft seit 1. Juli 2025 (AS 2025 26).
 [^46]: Aufgehoben durch Ziff. I der V vom 20. Mai 2020, mit Wirkung seit 1. Jan. 2021 (AS 2020 2139).
 [^47]: Aufgehoben durch Ziff. I der V vom 24. Juni 2015, mit Wirkung seit 1. Jan. 2016 (AS 2015 2451).
@@ -2030,13 +2030,13 @@ Anhang II
 [^395]: Fassung gemäss Anhang 2 Ziff. II 4 der Postverordnung vom 29. Aug. 2012, in Kraft seit 1. Okt. 2012 (AS 2012 5009).
 [^396]: Fassung gemäss Ziff. I der V vom 28. März 2007, in Kraft seit 1. Juli 2007 (AS 2007 2101).
 [^397]: Fassung gemäss Ziff. I der V vom 28. März 2007, in Kraft seit 1. Juli 2007 (AS 2007 2101).
-[^398]: Aufgehoben durch Ziff. II 62 der V vom 8. Nov. 2006 über die Anpassung von Bundesratsverordnungen an die Totalrevision der Bundesrechtspflege, mit Wirkung seit 1. Jan. 2007 (AS 2006 4705).
+[^398]: Aufgehoben durch Ziff. II 62 der V vom 8. Nov. 2006 über die Anpassung von Bun-desratsverordnungen an die Totalrevision der Bundesrechtspflege, mit Wirkung seit 1. Jan. 2007 (AS 2006 4705).
 [^399]: Fassung gemäss Ziff. I der V vom 18. Dez. 2015, in Kraft seit 1. April 2016 (AS 2016 403). Bst. e gilt nur bis zum 31. März 2026 (AS 2020 2139).
 [^400]: Eingefügt durch Ziff. I der V vom 18. Dez. 2015, in Kraft vom 1. April 2016 bis zum 31. März 2026 (AS 2016 403, 2020 2139).
 [^401]: Ausdruck gemäss Ziff. I der V vom 28. März 2007, in Kraft seit 1. Juli 2007 (AS 2007 2101).
 [^402]: Fassung gemäss Ziff. I der V vom 24. Juni 2015, in Kraft seit 1. Jan. 2016 (AS 2015 2451).
 [^403]: Eingefügt durch Ziff. I der V vom 20. Mai 2020, in Kraft seit 1. Jan. 2021 (AS 2020 2139).
-[^404]: Fassung gemäss Ziff. I der V vom 15. Mai 2002, in Kraft seit 1. Aug. 2002 (AS 2002 1931).
+[^404]: Aufgehoben durch Ziff. I der V vom 10. Juli 1972 (AS 1972 1573). Fassung gemäss Ziff. I der V vom 15. Mai 2002, in Kraft seit 1. Aug. 2002 (AS 2002 1931).
 [^405]: SR 741.41
 [^406]: Eingefügt durch Ziff. I der V vom 24. Juni 2015, in Kraft seit 1. Jan. 2016 (AS 2015 2451).
 [^407]: Die Berichtigung vom 15. Sept. 2015 betrifft nur den französischen Text (AS 2015 3145).
