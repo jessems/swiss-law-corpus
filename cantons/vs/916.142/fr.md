@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "916.142"
 title: "Verordnung über den Rebbau und den Wein"
 lang: "fr"
-version: "2022-07-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/916.142/versions/3051/show_as_json"
+version: "2026-04-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/916.142/versions/3580/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19214"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Ordonnance<br>sur la vigne et le vin
 
 (OVV)
 
-du 17.03.2004 (état 01.07.2022)
+du 17.03.2004 (état 01.04.2026)
 
 Le Conseil d'Etat du canton du Valais
 
@@ -64,6 +64,7 @@ ordonne:
 - b) tenir le cadastre viticole;
 - c) tenir le registre des vignes, en collaboration avec les communes;
 - d) décider les mesures phytosanitaires cantonales et appliquer les mesures phytosanitaires fédérales;
+- d<sup>bis</sup> \* établir les constats des vignes abandonnées ou mal entretenues et prononcer les décisions consécutives à ceux-ci;
 - e) appliquer les dispositions relatives aux cépages et aux porte-greffes autorisés;
 - f) assurer la vulgarisation et le contrôle des méthodes de culture respectueuses de l'environnement;
 - g) établir et distribuer les droits de production (acquits);
@@ -181,9 +182,9 @@ ordonne:
 
 ###### Art. 12 Raisin de table
 
-<sup>1</sup> La plantation de vignes destinées à la production commerciale de raisin de table n'est autorisée que sur des parcelles situées en dehors de l'aire vinicole. \*
+<sup>1</sup> … \*
 
-<sup>2</sup> Le service établit la liste des variétés destinées à la production de raisin de table. Celle-ci exclut expressément les cépages à raisin de cuve. \*
+<sup>2</sup> … \*
 
 <sup>3</sup> Le Chasselas ne peut être élaboré en raisin de table que dans les parcelles situées dans l'aire vinicole. Sa plantation est exclue en dehors de ce périmètre.
 
@@ -291,9 +292,11 @@ ordonne:
 
 <sup>3</sup> Il est interdit de multiplier ou de mettre en circulation des porte-greffes ou greffons issus de vignes infectées ou suspectes d'infection, même pour ses propres besoins.
 
-###### Art. 21 \* Vignes mal entretenues ou laissées à l'abandon
+###### Art. 21 \* Vignes abandonnées ou mal entretenues \*
 
-<sup>1</sup> Les vignes mal entretenues ou laissées à l'abandon et qui présentent un risque phytosanitaire pour d'autres vignes doivent être mises en fermage ou arrachées avant le départ de la végétation l'année qui suit la constatation.
+<sup>1</sup> Les vignes non taillées au 30 avril sont considérées comme abandonnées. Le constat fait l’objet d’une décision d’obligation d’arracher dans les 30 jours. Si la vigne est taillée et remise en production avant l'échéance du délai pour l'obligation d'arracher, elle est considérée pendant l'année en cours comme mal entretenue. \*
+
+<sup>2</sup> Les vignes dans lesquelles les principaux travaux (ébourgeonnage, palissage), hormis la taille, n’ont pas été effectués avant le 30 juin sont considérées comme mal entretenues. Le constat fait l’objet d’une notification au propriétaire. \*
 
 ###### Art. 22 Traçabilité du matériel végétal
 
@@ -318,7 +321,7 @@ ordonne:
 <sup>4</sup> Ne donnent pas droit à un acquit: \*
 
 - a) \* les surfaces non conformes aux exigences légales;
-- b) \* les parcelles mal entretenues ou laissées à l'abandon;
+- b) \* les parcelles de vignes abandonnées;
 - c) \* les vignes dont la plantation a été autorisée en vertu de l'article 9 alinéa 4.
 
 <sup>5</sup> Dans les cas de rigueur, le service peut, sur requête dûment justifiée, délivrer un duplicata d'acquit. \*
@@ -486,6 +489,8 @@ ordonne:
 
 <sup>1</sup> L’appellation d’origine contrôlée "AOC Valais" est attribuée uniquement aux vins issus de vendanges valaisannes AOC répondant aux exigences prévues aux articles 41 et 43. \*
 
+<sup>1<sup>bis</sup></sup> L’appellation AOC Valais est exclue pour les vins issus de vendanges provenant de vignes mal entretenues au sens de l’article 21. \*
+
 <sup>2</sup> Elle est attribuée à tous les cépages dont la plantation est autorisée en Valais selon les articles 32 et 33.
 
 <sup>3</sup> Les vins mousseux, pétillants ou perlés, portant l'appellation AOC Valais sont élaborés à partir de vins tranquilles respectant tous les critères de l'AOC Valais. \*
@@ -542,9 +547,9 @@ ordonne:
 
 ###### Art. 44 \* Compétence de l'Interprofession en matière de rendement
 
-<sup>1</sup> Par décision prise au plus tard à la fin juin, l'Interprofession peut modifier les limites quantitatives de production des vins AOC au maximum de 0.2kg/m² de raisins, dans la mesure où les exigences fédérales sont respectées. \*
+<sup>1</sup> Par décision prise au plus tard à la fin juin, l'Interprofession peut modifier les limites quantitatives de production des vins AOC au maximum de 0,4kg/m² de raisins, dans la mesure où les exigences fédérales sont respectées. \*
 
-<sup>2</sup> Pour les VDP avec dénomination traditionnelle, elle peut réduire les limites quantitatives de production au maximum de 0.3kg/m² de raisins. \*
+<sup>2</sup> Pour les VDP avec dénomination traditionnelle, elle peut réduire les limites quantitatives de production au maximum de 0,6kg/m² de raisins. \*
 
 <sup>3</sup> Lorsqu'elle réduit les limites quantitatives de production des vins AOC, l'Interprofession décide de la classe de vin autre que l'AOC dans laquelle seront inscrites les quantités comprises entre la limite abaissée et la limite maximale fixée par la législation. \*
 
@@ -1670,6 +1675,16 @@ RCV BO/Abl. 15/2004
 | 13.07.2022 | 01.07.2022 | Art. 102 al. 5 | introduit | RO/AGS 2022-061 |
 | 13.07.2022 | 01.07.2022 | Art. 113 al. 2 | modifié | RO/AGS 2022-061 |
 | 13.07.2022 | 01.07.2022 | Art. 113 al. 3 | modifié | RO/AGS 2022-061 |
+| 25.02.2026 | 01.04.2026 | Art. 3 al. 1, d<sup>bis</sup> | introduit | RO/AGS 2026-021 |
+| 25.02.2026 | 01.04.2026 | Art. 12 al. 1 | abrogé | RO/AGS 2026-021 |
+| 25.02.2026 | 01.04.2026 | Art. 12 al. 2 | abrogé | RO/AGS 2026-021 |
+| 25.02.2026 | 01.04.2026 | Art. 21 | titre modifié | RO/AGS 2026-021 |
+| 25.02.2026 | 01.04.2026 | Art. 21 al. 1 | modifié | RO/AGS 2026-021 |
+| 25.02.2026 | 01.04.2026 | Art. 21 al. 2 | introduit | RO/AGS 2026-021 |
+| 25.02.2026 | 01.04.2026 | Art. 23 al. 4, b) | modifié | RO/AGS 2026-021 |
+| 25.02.2026 | 01.04.2026 | Art. 37 al. 1<sup>bis</sup> | introduit | RO/AGS 2026-021 |
+| 25.02.2026 | 01.04.2026 | Art. 44 al. 1 | modifié | RO/AGS 2026-021 |
+| 25.02.2026 | 01.04.2026 | Art. 44 al. 2 | modifié | RO/AGS 2026-021 |
 
 # Tableau des modifications par disposition
 
@@ -1679,6 +1694,7 @@ RCV BO/Abl. 15/2004
 | Préambule | 13.07.2022 | 01.07.2022 | modifié | RO/AGS 2022-061 |
 | Art. 1 al. 1, f) | 27.04.2016 | 01.01.2017 | introduit | BO/Abl. 19/2016 |
 | Art. 3 | 18.06.2014 | 01.07.2014 | titre modifié | BO/Abl. 26/2014 |
+| Art. 3 al. 1, d<sup>bis</sup> | 25.02.2026 | 01.04.2026 | introduit | RO/AGS 2026-021 |
 | Art. 3 al. 1, i) | 27.04.2016 | 01.01.2017 | modifié | BO/Abl. 19/2016 |
 | Art. 3 al. 1, i) | 13.07.2022 | 01.07.2022 | modifié | RO/AGS 2022-061 |
 | Art. 3 al. 1, i<sup>bis</sup> | 13.07.2022 | 01.07.2022 | introduit | RO/AGS 2022-061 |
@@ -1718,7 +1734,9 @@ RCV BO/Abl. 15/2004
 | Art. 11 al. 1 | 18.06.2014 | 01.07.2014 | modifié | BO/Abl. 26/2014 |
 | Art. 11 al. 3 | 18.06.2014 | 01.07.2014 | modifié | BO/Abl. 26/2014 |
 | Art. 12 al. 1 | 20.06.2007 | 01.07.2007 | modifié | BO/Abl. 26/2007 |
+| Art. 12 al. 1 | 25.02.2026 | 01.04.2026 | abrogé | RO/AGS 2026-021 |
 | Art. 12 al. 2 | 20.06.2007 | 01.07.2007 | modifié | BO/Abl. 26/2007 |
+| Art. 12 al. 2 | 25.02.2026 | 01.04.2026 | abrogé | RO/AGS 2026-021 |
 | Art. 13 al. 5 | 27.04.2016 | 01.01.2017 | introduit | BO/Abl. 19/2016 |
 | Art. 13 al. 5 | 13.07.2022 | 01.07.2022 | modifié | RO/AGS 2022-061 |
 | Art. 14 al. 1 | 20.06.2007 | 01.07.2007 | modifié | BO/Abl. 26/2007 |
@@ -1740,6 +1758,9 @@ RCV BO/Abl. 15/2004
 | Art. 19 al. 2 | 27.04.2016 | 01.01.2017 | introduit | BO/Abl. 19/2016 |
 | Art. 20 | 27.04.2016 | 01.01.2017 | révisé totalement | BO/Abl. 19/2016 |
 | Art. 21 | 27.04.2016 | 01.01.2017 | révisé totalement | BO/Abl. 19/2016 |
+| Art. 21 | 25.02.2026 | 01.04.2026 | titre modifié | RO/AGS 2026-021 |
+| Art. 21 al. 1 | 25.02.2026 | 01.04.2026 | modifié | RO/AGS 2026-021 |
+| Art. 21 al. 2 | 25.02.2026 | 01.04.2026 | introduit | RO/AGS 2026-021 |
 | Art. 22 al. 3 | 18.06.2014 | 01.07.2014 | modifié | BO/Abl. 26/2014 |
 | Art. 22 al. 3 | 13.07.2022 | 01.07.2022 | modifié | RO/AGS 2022-061 |
 | Art. 23 al. 2 | 27.04.2016 | 01.01.2017 | modifié | BO/Abl. 19/2016 |
@@ -1750,6 +1771,7 @@ RCV BO/Abl. 15/2004
 | Art. 23 al. 4, a) | 18.06.2014 | 01.07.2014 | modifié | BO/Abl. 26/2014 |
 | Art. 23 al. 4, b) | 27.04.2016 | 01.01.2017 | modifié | BO/Abl. 19/2016 |
 | Art. 23 al. 4, b) | 13.07.2022 | 01.07.2022 | modifié | RO/AGS 2022-061 |
+| Art. 23 al. 4, b) | 25.02.2026 | 01.04.2026 | modifié | RO/AGS 2026-021 |
 | Art. 23 al. 4, c) | 18.06.2014 | 01.07.2014 | introduit | BO/Abl. 26/2014 |
 | Art. 23 al. 5 | 27.04.2016 | 01.01.2017 | modifié | BO/Abl. 19/2016 |
 | Art. 24a | 13.07.2022 | 01.07.2022 | introduit | RO/AGS 2022-061 |
@@ -1801,6 +1823,7 @@ RCV BO/Abl. 15/2004
 | Art. 36 al. 1, b) | 23.09.2009 | 01.09.2009 | modifié | BO/Abl. 40/2009 |
 | Art. 36 al. 1, c) | 23.09.2009 | 01.09.2009 | modifié | BO/Abl. 40/2009 |
 | Art. 37 al. 1 | 18.06.2014 | 01.07.2014 | modifié | BO/Abl. 26/2014 |
+| Art. 37 al. 1<sup>bis</sup> | 25.02.2026 | 01.04.2026 | introduit | RO/AGS 2026-021 |
 | Art. 37 al. 3 | 27.04.2016 | 01.01.2017 | introduit | BO/Abl. 19/2016 |
 | Art. 37 al. 3 | 13.07.2022 | 01.07.2022 | modifié | RO/AGS 2022-061 |
 | Art. 38 | 23.09.2009 | 01.09.2009 | révisé totalement | BO/Abl. 40/2009 |
@@ -1831,8 +1854,10 @@ RCV BO/Abl. 15/2004
 | Art. 43 al. 3 | 13.07.2022 | 01.07.2022 | abrogé | RO/AGS 2022-061 |
 | Art. 44 | 27.04.2016 | 01.01.2017 | révisé totalement | BO/Abl. 19/2016 |
 | Art. 44 al. 1 | 20.06.2007 | 01.07.2007 | modifié | BO/Abl. 26/2007 |
+| Art. 44 al. 1 | 25.02.2026 | 01.04.2026 | modifié | RO/AGS 2026-021 |
 | Art. 44 al. 2 | 23.09.2009 | 01.09.2009 | modifié | BO/Abl. 40/2009 |
 | Art. 44 al. 2 | 18.06.2014 | 01.07.2014 | modifié | BO/Abl. 26/2014 |
+| Art. 44 al. 2 | 25.02.2026 | 01.04.2026 | modifié | RO/AGS 2026-021 |
 | Art. 44 al. 3 | 13.07.2022 | 01.07.2022 | modifié | RO/AGS 2022-061 |
 | Art. 45 al. 1 | 13.07.2022 | 01.07.2022 | modifié | RO/AGS 2022-061 |
 | Art. 45 al. 3 | 23.09.2009 | 01.09.2009 | modifié | BO/Abl. 40/2009 |
