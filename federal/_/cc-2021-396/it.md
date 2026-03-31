@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/396"
 title: "Ordinanza del 18 giugno 2021 sui sistemi d’informazione consolare del Dipartimento federale degli affari esteri"
 lang: "it"
-version: "2023-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/396/20230901/it/xml/fedlex-data-admin-ch-eli-cc-2021-396-20230901-it-xml-4.xml"
+version: "2026-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/396/20260401/it/xml/fedlex-data-admin-ch-eli-cc-2021-396-20260401-it-xml.xml"
 format: "akn"
 ---
 
@@ -12,7 +12,7 @@ format: "akn"
 
 Ordinanza<br>sui sistemi d’informazione consolare<br>del Dipartimento federale degli affari esteri
 
-del 18 giugno 2021 (Stato 1° settembre 2023)
+del 18 giugno 2021 (Stato 1° aprile 2026)
 
 Il Consiglio federale svizzero,
 
@@ -91,7 +91,7 @@ I dati sono registrati:
 
 - a. dalla DC;
 - b. dalle rappresentanze diplomatiche e consolari svizzere all’estero;
-- c. dal Centro di gestione delle crisi (KMZ) nel modulo hotline.
+- c.[^5] ...
 
 <sup>3</sup> I dati relativi alle persone registrate nei sistemi d’informazione E-VERA o Travel Admin sono ripresi da questi sistemi con una procedura automatizzata tramite un’interfaccia. L’allegato 2 elenca quali dati possono essere ripresi.
 
@@ -99,15 +99,15 @@ I dati sono registrati:
 
 <sup>1</sup> La DC e le rappresentanze hanno il diritto di trattare tutti i dati in EDAssist+ nel quadro dei loro diritti di accesso.
 
-<sup>2</sup> Per l’adempimento dei suoi compiti, il KMZ ha il diritto di trattare tutti i dati dei moduli hotline, helpline e protezione consolare nel quadro dei suoi diritti di accesso.
+<sup>2</sup> ...[^6]
 
 <sup>3</sup> L’unità Informatica DFAE dispone dei diritti di trattamento necessari per adempiere i propri compiti.
 
 <sup>4</sup> Tutti i diritti di trattamento sono esercitati mediante procedura di richiamo.
 
-###### Art. 11 Comunicazione di dati
+###### Art. 11[^7] Comunicazione di dati
 
-La DC, le rappresentanze e il KMZ possono comunicare ai servizi di soccorso, a rappresentanze estere e alle autorità locali i dati di persone registrate nei moduli hotline, helpline e protezione consolare e coinvolte in una crisi o in una catastrofe se questo è nell’interesse di tali persone.
+La DC e le rappresentanze possono comunicare ai servizi di soccorso, a rappresentanze estere e alle autorità locali i dati di persone registrate nei moduli hotline, helpline e protezione consolare e coinvolte in una crisi o in una catastrofe se questo è nell’interesse di tali persone.
 
 ###### Art. 12 Documenti
 
@@ -143,7 +143,7 @@ Travel Admin contiene dati sulle persone di cui all’articolo 4 capoversi 1 e 2
 
 ###### Art. 18 Diritti di trattamento
 
-<sup>1</sup> La DC, le rappresentanze e il KMZ hanno il diritto di trattare tutti i dati in Travel Admin nel quadro dei loro diritti di accesso.
+<sup>1</sup> La DCe le rappresentanze hanno il diritto di trattare tutti i dati in Travel Admin nel quadro dei loro diritti di accesso.[^8]
 
 <sup>2</sup> I viaggiatori dispongono dei diritti di trattamento completi dei loro dati.
 
@@ -153,7 +153,7 @@ Travel Admin contiene dati sulle persone di cui all’articolo 4 capoversi 1 e 2
 
 ###### Art. 19 Comunicazione di dati
 
-<sup>1</sup> La DC, le rappresentanze e il KMZ possono comunicare ai servizi di soccorso, a rappresentanze estere e alle autorità locali i dati di persone registrate coinvolte in una crisi o in una catastrofe se questo è nell’interesse di tali persone.
+<sup>1</sup> La DC e le rappresentanze possono comunicare ai servizi di soccorso, a rappresentanze estere e alle autorità locali i dati di persone registrate coinvolte in una crisi o in una catastrofe se questo è nell’interesse di tali persone.[^9]
 
 <sup>2</sup> In caso di necessità i dati di cui all’allegato 2 vengono trasmessi a EDAssist+ con una procedura automatizzata tramite un’interfaccia.
 
@@ -197,7 +197,7 @@ La DC emana un regolamento per ciascuno dei due sistemi d’informazione. Il reg
 
 <sup>1</sup> Gli accessi ai sistemi d’informazione e il trattamento dei dati sono costantemente verbalizzati.
 
-<sup>2</sup> I verbali sono conservati per per un anno, separatamente dal sistema in cui sono trattati i dati personali.[^5]
+<sup>2</sup> I verbali sono conservati per per un anno, separatamente dal sistema in cui sono trattati i dati personali.[^10]
 
 # Sezione 6: Disposizioni finali
 
@@ -205,8 +205,8 @@ La DC emana un regolamento per ciascuno dei due sistemi d’informazione. Il reg
 
 Sono abrogati:
 
-- 1. l’ordinanza SAS-DFAE del 5 novembre 2014[^6];
-- 2. l’ordinanza del 9 dicembre 2011[^7] sul sistema d’informazione EDAssist+.
+- 1. l’ordinanza SAS-DFAE del 5 novembre 2014[^11];
+- 2. l’ordinanza del 9 dicembre 2011[^12] sul sistema d’informazione EDAssist+.
 
 ###### Art. 27 Entrata in vigore
 
@@ -356,6 +356,11 @@ Allegato 3
 [^2]: RS 172.010
 [^3]: Nuovo testo giusta l’all. 2 cifra II n. 124 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
 [^4]: RS 195.1
-[^5]: Nuovo testo giusta l’all. 2 cifra II n. 124 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
-[^6]: [RU 2014 3895; 2021 132 all. n. 33]
-[^7]: [RU 2012 337; 2016 2933 art. 17 n. 1; 2021 132 all. n. 13]
+[^5]: Abrogata dalla cifra II n. 4 dell’O dell’11 feb. 2026, con effetto dal 1° apr. 2026 (RU 2026 93).
+[^6]: Abrogato dalla cifra II n. 4 dell’O dell’11 feb. 2026, con effetto dal 1° apr. 2026 (RU 2026 93).
+[^7]: Nuovo testo giusta la cifra II n. 4 dell’O dell’11 feb. 2026, in vigore dal 1° apr. 2026 (RU 2026 93).
+[^8]: Nuovo testo giusta la cifra II n. 4 dell’O dell’11 feb. 2026, in vigore dal 1° apr. 2026 (RU 2026 93).
+[^9]: Nuovo testo giusta la cifra II n. 4 dell’O dell’11 feb. 2026, in vigore dal 1° apr. 2026 (RU 2026 93).
+[^10]: Nuovo testo giusta l’all. 2 cifra II n. 124 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
+[^11]: [RU 2014 3895; 2021 132 all. n. 33]
+[^12]: [RU 2012 337; 2016 2933 art. 17 n. 1; 2021 132 all. n. 13]

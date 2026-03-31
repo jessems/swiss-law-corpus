@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/396"
 title: "Verordnung vom 18. Juni 2021 über die konsularischen Informationssysteme des Eidgenössischen Departements für auswärtige Angelegenheiten"
 lang: "de"
-version: "2023-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/396/20230901/de/xml/fedlex-data-admin-ch-eli-cc-2021-396-20230901-de-xml-4.xml"
+version: "2026-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/396/20260401/de/xml/fedlex-data-admin-ch-eli-cc-2021-396-20260401-de-xml.xml"
 format: "akn"
 ---
 
@@ -12,7 +12,7 @@ format: "akn"
 
 Verordnung<br>über die konsularischen Informationssysteme des Eidgenössischen Departements für auswärtige Angelegenheiten
 
-vom 18. Juni 2021 (Stand am 1. September 2023)
+vom 18. Juni 2021 (Stand am 1. April 2026)
 
 Der Schweizerische Bundesrat,
 
@@ -91,7 +91,7 @@ Die Daten werden erfasst von:
 
 - a. der KD;
 - b. den schweizerischen diplomatischen und konsularischen Vertretungen im Ausland;
-- c. dem Krisenmanagementzentrum des EDA (KMZ) im Modul Hotline.
+- c.[^5] …
 
 <sup>3</sup> Daten, die Personen betreffen, die in den Informationssystemen E-VERA oder Travel Admin eingetragen sind, werden in einem automatisierten Verfahren über eine Schnittstelle aus diesen Systemen übernommen. Welche Daten übernommen werden können, ist in Anhang 2 aufgeführt.
 
@@ -99,15 +99,15 @@ Die Daten werden erfasst von:
 
 <sup>1</sup> Die KD und die Vertretungen haben das Recht, alle Daten im EDAssist+ im Rahmen ihrer Zugriffsrechte zu bearbeiten.
 
-<sup>2</sup> Das KMZ hat zur Erfüllung seiner Aufgaben das Recht, alle Daten der Module Hotline, Helpline und Konsularschutz im Rahmen seiner Zugriffsrechte zu bearbeiten.
+<sup>2</sup> …[^6]
 
 <sup>3</sup> Die Einheit für Informatik des EDA verfügt über diejenigen Bearbeitungsrechte, die zur Erfüllung ihrer Aufgaben notwendig sind.
 
 <sup>4</sup> Alle Bearbeitungsrechte werden im Abrufverfahren ausgeübt.
 
-###### Art. 11 Bekanntgabe von Daten
+###### Art. 11[^7] Bekanntgabe von Daten
 
-Die KD, die Vertretungen und das KMZ können Daten von Personen, die in den Modulen Hotline, Helpline und Konsularschutz erfasst und von einer Krise oder Katastrophe betroffen sind, Rettungskräften, ausländischen Vertretungen und lokalen Behörden bekanntgeben, wenn dies im Interesse der Betroffenen ist.
+Die KD und die Vertretungen können Daten von Personen, die in den Modulen Hotline, Helpline und Konsularschutz erfasst und von einer Krise oder Katastrophe betroffen sind, Rettungskräften, ausländischen Vertretungen und lokalen Behörden bekanntgeben, wenn dies im Interesse der Betroffenen ist.
 
 ###### Art. 12 Dokumente
 
@@ -143,7 +143,7 @@ Das Travel Admin enthält Daten von Personen nach Artikel 4 Absätze 1 und 2 des
 
 ###### Art. 18 Bearbeitungsrechte
 
-<sup>1</sup> Die KD, die Vertretungen und das KMZ haben das Recht, alle Daten im Travel Admin im Rahmen ihrer Zugriffsrechte zu bearbeiten.
+<sup>1</sup> Die KD und die Vertretungen haben das Recht, alle Daten im Travel Admin im Rahmen ihrer Zugriffsrechte zu bearbeiten.[^8]
 
 <sup>2</sup> Die Reisenden verfügen für ihre eigenen Daten über sämtliche Bearbeitungsrechte.
 
@@ -153,7 +153,7 @@ Das Travel Admin enthält Daten von Personen nach Artikel 4 Absätze 1 und 2 des
 
 ###### Art. 19 Bekanntgabe von Daten
 
-<sup>1</sup> Die KD, die Vertretungen und das KMZ können Daten von erfassten Personen, die von einer Krise oder Katastrophe betroffen sind, Rettungskräften, ausländischen Vertretungen und lokalen Behörden bekanntgeben, wenn dies im Interesse der Betroffenen ist.
+<sup>1</sup> Die KD und die Vertretungen können Daten von erfassten Personen, die von einer Krise oder Katastrophe betroffen sind, Rettungskräften, ausländischen Vertretungen und lokalen Behörden bekanntgeben, wenn dies im Interesse der Betroffenen ist.[^9]
 
 <sup>2</sup> Die Daten nach Anhang 2 werden bei Bedarf über eine Schnittstelle in einem automatisierten Verfahren an das EDAssist+ übermittelt.
 
@@ -197,7 +197,7 @@ Die KD erlässt für beide Informationssysteme ein Bearbeitungsreglement. Dieses
 
 <sup>1</sup> Die Zugriffe auf die Informationssysteme und die Bearbeitungen werden laufend protokolliert.
 
-<sup>2</sup> Die Protokolle werden während einem Jahr getrennt vom System, in welchem die Personendaten bearbeitet werden, aufbewahrt.[^5]
+<sup>2</sup> Die Protokolle werden während einem Jahr getrennt vom System, in welchem die Personendaten bearbeitet werden, aufbewahrt.[^10]
 
 # 6. Abschnitt: Schlussbestimmungen
 
@@ -205,8 +205,8 @@ Die KD erlässt für beide Informationssysteme ein Bearbeitungsreglement. Dieses
 
 Die folgenden Erlasse werden aufgehoben:
 
-- 1. SAS-EDA-Verordnung vom 5. November 2014[^6];
-- 2. Verordnung vom 9. Dezember 2011[^7] über das Informationssystem EDAssist+.
+- 1. SAS-EDA-Verordnung vom 5. November 2014[^11];
+- 2. Verordnung vom 9. Dezember 2011[^12] über das Informationssystem EDAssist+.
 
 ###### Art. 27 Inkrafttreten
 
@@ -356,6 +356,11 @@ Anhang 3
 [^2]: SR 172.010
 [^3]: Fassung gemäss Anhang 2 Ziff. II 124 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
 [^4]: SR 195.1
-[^5]: Fassung gemäss Anhang 2 Ziff. II 124 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
-[^6]: [AS 2014 3895; 2021 132 Anhang Ziff. 33]
-[^7]: [AS 2012 337; 2016 2933 Art. 17 Ziff. 1; 2021 132 Anhang Ziff. 13]
+[^5]: Aufgehoben durch Ziff. II 4 der V vom 11. Febr. 2026, mit Wirkung seit 1. April 2026 (AS 2026 93).
+[^6]: Aufgehoben durch Ziff. II 4 der V vom 11. Febr. 2026, mit Wirkung seit 1. April 2026 (AS 2026 93).
+[^7]: Fassung gemäss Ziff. II 4 der V vom 11. Febr. 2026, in Kraft seit 1. April 2026 (AS 2026 93).
+[^8]: Fassung gemäss Ziff. II 4 der V vom 11. Febr. 2026, in Kraft seit 1. April 2026 (AS 2026 93).
+[^9]: Fassung gemäss Ziff. II 4 der V vom 11. Febr. 2026, in Kraft seit 1. April 2026 (AS 2026 93).
+[^10]: Fassung gemäss Anhang 2 Ziff. II 124 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
+[^11]: [AS 2014 3895; 2021 132 Anhang Ziff. 33]
+[^12]: [AS 2012 337; 2016 2933 Art. 17 Ziff. 1; 2021 132 Anhang Ziff. 13]
