@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "861.42"
 title: "Verordnung betreffend Sozialhilfe für Personen aus dem Asylbereich"
 lang: "de"
-version: "2023-10-06"
-source: "https://bgs.zg.ch/api/de/texts_of_law/861.42/versions/2491/show_as_json"
+version: "2026-04-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/861.42/versions/2987/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21210"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>betreffend Sozialhilfe für Personen aus dem Asylbereich
 
-Vom 27. Januar 2009 (Stand 6. Oktober 2023)
+Vom 27. Januar 2009 (Stand 1. April 2026)
 
 Der Regierungsrat des Kantons Zug,
 
@@ -55,6 +55,12 @@ beschliesst:
 <sup>1</sup> Für die Bemessung der Unterstützung von Personen ohne Aufenthaltsbewilligung (B-Ausweis) legt die Direktion des Innern Unterstützungsrichtlinien fest. Die zur Anwendung gelangenden Ansätze sind tiefer als in der ordentlichen Sozialhilfe und berücksichtigen die Entwicklung der Bundesabgeltung.
 
 <sup>2</sup> Paragraph 15<sup>bis</sup> Abs. 3 des Sozialhilfegesetzes vom 16. Dezember 1982[^3] sowie die Richtlinien über die Ausgestaltung und Bemessung von Soziallöhnen im Rahmen von Integrationsprojekten vom 15. Dezember 1998[^4] finden keine Anwendung.
+
+###### § 5a \* Sachleistungen
+
+<sup>1</sup> Die Unterstützungsleistungen für Personen ohne Aufenthaltsbewilligung (B-Ausweis) werden grundsätzlich in Form von Sachleistungen ausgerichtet.
+
+<sup>2</sup> Über Bezahlkarten ausgerichtete Unterstützungsleistungen gelten als Sachleistungen.
 
 ###### § 6 Gesundheitsversorgung
 
@@ -150,12 +156,14 @@ GS 30, 99
 | 03.10.2023 | 06.10.2023 | § 13 | aufgehoben | GS 2023/060 |
 | 03.10.2023 | 06.10.2023 | § 14 | aufgehoben | GS 2023/060 |
 | 03.10.2023 | 06.10.2023 | § 15 | aufgehoben | GS 2023/060 |
+| 17.02.2026 | 01.04.2026 | § 5a | eingefügt | GS 2026/011 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 27.01.2009 | 01.07.2009 | Erstfassung | GS 30, 99 |
+| § 5a | 17.02.2026 | 01.04.2026 | eingefügt | GS 2026/011 |
 | § 7 Abs. 1a | 01.12.2020 | 01.01.2021 | eingefügt | GS 2020/084 |
 | § 8 Abs. 4 | 03.10.2023 | 06.10.2023 | eingefügt | GS 2023/060 |
 | § 8 Abs. 5 | 03.10.2023 | 06.10.2023 | eingefügt | GS 2023/060 |
