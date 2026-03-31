@@ -3,8 +3,8 @@ jurisdiction: "AI"
 number: "923.013"
 title: "Standeskommissionsbeschluss über die Fischerei"
 lang: "de"
-version: "2024-03-15"
-source: "https://www.lexfind.ch/tolv/238694/de"
+version: "2026-04-01"
+source: "https://www.lexfind.ch/tolv/259696/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32237"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ Kanton Appenzell Innerrhoden
 Standeskommissionsbeschluss über die
 Fischerei *
 (StKB Fischerei)
-vom 4. Februar 2020 (Stand 15. März 2024)
+vom 4. Februar 2020 (Stand 1. April 2026)
 Die Standeskommission des Kantons Appenzell I.Rh.,
 gestützt auf Art. 2 Abs. 1 der Fischereiverordnung vom 28. Oktober 1996
 (FischV), *
@@ -46,12 +46,12 @@ Mindestmasse
 
 Die Mindestmasse für Fische betragen:
 
-a)
+a) *
 b) *
 c)
 d)
-e)
-f)
+e) *
+f) *
 
 Fliessgewässer
 Fählensee
@@ -61,12 +61,12 @@ Befischbare Zuflüsse Bergseen
 Abfluss Seealpsee Berggasthaus Seealpsee bis
 Wasserfall Chobel
 
-26cm
+32cm
 28cm
 28cm
 24cm
-24cm
-24cm
+32cm
+32cm
 1
 
 * vgl. Änderungstabelle am Schluss des Erlasses
@@ -437,6 +437,46 @@ Inhalt geändert
 
 2024-3
 
+17.03.2026
+
+01.04.2026
+
+Art. 2 Abs. 1, a)
+
+geändert
+
+2026-6
+
+17.03.2026
+
+01.04.2026
+
+Art. 2 Abs. 1, e)
+
+geändert
+
+2026-6
+
+17.03.2026
+
+01.04.2026
+
+Art. 2 Abs. 1, f)
+
+geändert
+
+2026-6
+
+17.03.2026
+
+01.04.2026
+
+Anhang Anhang
+
+Inhalt geändert
+
+2026-6
+
 4
 
 923.013
@@ -614,6 +654,16 @@ aufgehoben
 
 2024-3
 
+Art. 2 Abs. 1, a)
+
+17.03.2026
+
+01.04.2026
+
+geändert
+
+2026-6
+
 Art. 2 Abs. 1, b)
 
 01.03.2022
@@ -623,6 +673,26 @@ Art. 2 Abs. 1, b)
 geändert
 
 2022-12
+
+Art. 2 Abs. 1, e)
+
+17.03.2026
+
+01.04.2026
+
+geändert
+
+2026-6
+
+Art. 2 Abs. 1, f)
+
+17.03.2026
+
+01.04.2026
+
+geändert
+
+2026-6
 
 Art. 6 Abs. 1, a.
 
@@ -684,6 +754,16 @@ Inhalt geändert
 
 2024-3
 
+Anhang Anhang
+
+17.03.2026
+
+01.04.2026
+
+Inhalt geändert
+
+2026-6
+
 5
 
 Kanton Appenzell Innerrhoden
@@ -691,7 +771,7 @@ Kanton Appenzell Innerrhoden
 923.013-A1
 
 Anhang
-(Stand: 15. März 2024)
+(Stand: 17. März 2026)
 
 1.
 
@@ -699,17 +779,17 @@ Fangzeiten
 
 -
 
-In Fliessgewässern kann vom 13. April bis am 14. September gefischt
+In Fliessgewässern kann vom 11. April bis am 12. September 2026 gefischt werden.
+
+-
+
+In den Bergseen kann vom 11. April bis am 26. September 2026 gefischt
 werden.
 
 -
 
-In den Bergseen kann vom 13. April bis am 28. September gefischt werden.
-
--
-
-Mit Wochen- und Tagespatenten kann vom 1. Mai bis am 14. September
-gefischt werden.
+Mit Wochen- und Tagespatenten kann vom 2. Mai bis am 12. September
+2026 gefischt werden.
 
 2.
 
@@ -729,23 +809,23 @@ Fählensee
 
 4
 
-Schwendebach bis Zufluss Brüelbach
+Schwendebach bis Zufluss Brüelbach (Fliegenstrecke)
 
 5
 
-Zusammenfluss Brüelbach, Schwendebach bis Steinegger Wuhr
+Zusammenfluss Brüelbach, Schwendebach bis Steinegger Wuhr (Fliegenstrecke)
 
 6
 
-Steinegger Wuhr bis Brauereiwuhr
+Steinegger Wuhr bis Brauereiwuhr (Fliegenstrecke)
 
 7
 
-Brauereiwuhr bis Lankerbrücke
+Brauereiwuhr bis ARA
 
 8
 
-Lankerbrücke bis Listbrücke
+ARA bis Listbrücke
 
 9
 
@@ -775,7 +855,14 @@ Schwarz ab Bahnbrücke Neffenmoos, Bolisbach und Kronbach bis Kantonsgrenze
 
 Bäche in Oberegg
 
+1
+
+Kanton Appenzell Innerrhoden
+
 16
 
+2
+
 Übrige Bäche
-1
+
+923.013-A1
