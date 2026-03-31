@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1984/1122_1122_1122"
 title: "Bundesgesetz vom 7. Oktober 1983 über den Umweltschutz (Umweltschutzgesetz, USG)"
 short: "USG"
 lang: "de"
-version: "2025-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1984/1122_1122_1122/20250401/de/xml/fedlex-data-admin-ch-eli-cc-1984-1122_1122_1122-20250401-de-xml-4.xml"
+version: "2026-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1984/1122_1122_1122/20260401/de/xml/fedlex-data-admin-ch-eli-cc-1984-1122_1122_1122-20260401-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz <br>über den Umweltschutz
 
 (Umweltschutzgesetz, USG)
 
-vom 7. Oktober 1983 (Stand am 1. April 2025)
+vom 7. Oktober 1983 (Stand am 1. April 2026)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -287,21 +287,44 @@ Die Eigentümer der lärmigen ortsfesten Anlagen tragen die Kosten für die notw
 
 <sup>2</sup> Der Bundesrat bestimmt durch Verordnung den Mindestschutz.
 
-###### Art. 22 Baubewilligungen in lärmbelasteten Gebieten
+###### Art. 22[^33] Baubewilligungen in lärmbelasteten Gebieten
 
-<sup>1</sup> Baubewilligungen für neue Gebäude, die dem längeren Aufenthalt von Personen dienen, werden unter Vorbehalt von Absatz 2 nur erteilt, wenn die Immissionsgrenzwerte nicht überschritten werden.
+<sup>1</sup> Baubewilligungen für die Erstellung und die wesentliche Änderung von Gebäuden, die dem längeren Aufenthalt von Personen dienen, werden unter Vorbehalt von Absatz 2 nur erteilt, wenn die Immissionsgrenzwerte eingehalten werden können, soweit dies verhältnismässig ist.
 
-<sup>2</sup> Sind die Immissionsgrenzwerte überschritten, so werden Baubewilligungen für Neubauten, die dem längeren Aufenthalt von Personen dienen, nur erteilt, wenn die Räume zweckmässig angeordnet und die allenfalls notwendigen zusätzlichen Schallschutzmassnahmen getroffen werden.[^33]
+<sup>2</sup>
+
+Können die Immissionsgrenzwerte nicht eingehalten werden, so darf die Baubewilligung nur erteilt werden, wenn:
+
+- a.
+  bei jeder Wohneinheit:
+  - 1. zur Be- und Entlüftung der lärmempfindlichen Räume eine kontrollierte Wohnraumlüftung installiert wird, und
+    - – ein Kühlsystem vorhanden ist oder
+    - – mindestens ein lärmempfindlicher Raum über ein Fenster verfügt, bei dem die Immissionsgrenzwerte eingehalten sind,
+  - 2. mindestens die Hälfte der lärmempfindlichen Räume über ein Fenster verfügt, bei dem die Immissionsgrenzwerte eingehalten sind, oder
+  - 3. mindestens ein lärmempfindlicher Raum über ein Fenster verfügt, bei dem die Immissionsgrenzwerte eingehalten sind, sowie ein privat nutzbarer Aussenraum zur Verfügung steht, bei dem die Immissionsgrenzwerte eingehalten sind; und
+- b. der bauliche Mindestschutz nach Artikel 21 gegen Aussen- und Innenlärm angemessen und verhältnismässig verschärft wird.
+
+<sup>3</sup> Bei Fluglärm oder für einen kleinen Anteil an Wohneinheiten bei grossen Wohnüberbauungen können Ausnahmen von den Anforderungen nach Absatz 2 Buchstabe a gewährt werden.
+
+<sup>4</sup> Die Pflicht der Inhaber von Anlagen zur Begrenzung der Emissionen bleibt auch bei Erteilung einer Baubewilligung nach den Absätzen 2 und 3 bestehen.
 
 ###### Art. 23 Planungswerte
 
 Für die Planung neuer Bauzonen und für den Schutz vor neuen lärmigen ortsfesten Anlagen legt der Bundesrat Planungswerte für Lärm fest. Diese Planungswerte liegen unter den Immissionsgrenzwerten.
 
-###### Art. 24 Anforderungen an Bauzonen
+###### Art. 24[^34] Anforderungen an Bauzonen
 
-<sup>1</sup> Neue Bauzonen für Wohngebäude oder andere Gebäude, die dem längeren Aufenthalt von Personen dienen, dürfen nur in Gebieten vorgesehen werden, in denen die Lärmimmissionen die Planungswerte nicht überschreiten oder in denen diese Werte durch planerische, gestalterische oder bauliche Massnahmen eingehalten werden können. Die Umzonung von Bauzonen gilt nicht als Ausscheidung neuer Bauzonen.[^34]
+<sup>1</sup> Bauzonen für Wohngebäude oder andere Gebäude, die dem längeren Aufenthalt von Personen dienen, dürfen nur ausgeschieden werden, wenn die Planungswerte eingehalten werden können.
 
-<sup>2</sup> Werden die Planungswerte in einer bestehenden, aber noch nicht erschlossenen Bauzone für Wohngebäude oder andere Gebäude, die dem längeren Aufenthalt von Personen dienen, überschritten, so sind sie einer weniger lärmempfindlichen Nutzungsart zuzuführen, sofern nicht durch planerische, gestalterische oder bauliche Massnahmen im überwiegenden Teil dieser Zone die Planungswerte eingehalten werden können.
+<sup>2</sup> In Bauzonen dürfen Änderungen von Nutzungsplänen, mit denen zusätzlicher Wohnraum geschaffen werden soll, nur beschlossen werden, wenn die Immissionsgrenzwerte eingehalten werden können.
+
+<sup>3</sup>
+
+In Abweichung der Absätze 1 und 2 können Bauzonen ausgeschieden oder Änderungen von Nutzungsplänen in Bauzonen beschlossen werden, wenn:
+
+- a. daran ein überwiegendes Interesse zur Siedlungsentwicklung nach innen besteht;
+- b. innerhalb der Bauzone oder in deren Nähe ein der Dichte und Nutzungsart der Zone entsprechender und für die betroffene Bevölkerung zugänglicher Freiraum vorhanden ist, welcher der Erholung dient; und
+- c. Massnahmen, insbesondere bei Strassenverkehrsanlagen sowie bei Gebäuden und deren Umfeld, festgelegt werden, die in akustischer Hinsicht zu einer angemessenen Wohnqualität beitragen.
 
 ###### Art. 25 Errichtung ortsfester Anlagen
 
@@ -615,7 +638,7 @@ Die Kantone sorgen dafür, dass die Kosten für die Entsorgung der Siedlungsabf�
 
 <sup>5</sup> Die Einfuhr der gebührenbelasteten Produkte nach Absatz 1 ist von der vereinfachten Warenanmeldung nach der Zollgesetzgebung ausgeschlossen.[^59]
 
-###### Art. 32a<sup>ter</sup>[^60]
+###### Art. 32a<sup>ter</sup> [^60]
 
 ###### Art. 32a<sup>quater</sup>[^61] Sicherstellung der Entrichtung der gesetzlichen Abgaben
 
@@ -926,7 +949,7 @@ Der Bundesrat legt den Abgabesatz im Hinblick auf die Luftreinhalteziele fest un
 
 ###### Art. 35b[^84]
 
-###### Art. 35b<sup>bis</sup>[^85]
+###### Art. 35b<sup>bis</sup> [^85]
 
 ###### Art. 35c Abgabepflicht und Verfahren
 
@@ -1641,8 +1664,8 @@ Datum des Inkrafttretens: 1. Januar 1985[^210]
 [^30]: SR 172.021
 [^31]: Eingefügt durch Ziff. I des BG vom 15. März 2024, in Kraft seit 1. Jan. 2025 (AS 2024 648; BBl 2023 13, 437).
 [^32]: Fassung gemäss Ziff. I 10 des BG vom 17. März 2017 über das Stabilisierungsprogramm 2017–2019, in Kraft seit 1. Jan. 2018 (AS 2017 5205; BBl 2016 4691).
-[^33]: Fassung gemäss Ziff. I des BG vom 21. Dez. 1995, in Kraft seit 1. Juli 1997 (AS 1997 1155; BBl 1993 II 1445).
-[^34]: Satz eingefügt durch Ziff. I des BG vom 21. Dez. 1995, in Kraft seit 1. Juli 1997 (AS 1997 1155; BBl 1993 II 1445).
+[^33]: Fassung gemäss Ziff. I des BG vom 27. Sept. 2024, in Kraft seit 1. April 2026 (AS 2025 178; 2026 113; BBl 2023 239).
+[^34]: Fassung gemäss Ziff. I des BG vom 27. Sept. 2024, in Kraft seit 1. April 2026 (AS 2025 178; 2026 113; BBl 2023 239).
 [^35]: Fassung gemäss Ziff. I des BG vom 21. Dez. 1995, in Kraft seit 1. Juli 1997 (AS 1997 1155; BBl 1993 II 1445).
 [^36]: Fassung gemäss Ziff. I des BG vom 21. Dez. 1995, in Kraft seit 1. Juli 1997 (AS 1997 1155; BBl 1993 II 1445).
 [^37]: Fassung gemäss Ziff. I des BG vom 21. Dez. 1995, in Kraft seit 1. Juli 1997 (AS 1997 1155; BBl 1993 II 1445).

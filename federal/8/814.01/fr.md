@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1984/1122_1122_1122"
 title: "Loi fédérale du 7 octobre 1983 sur la protection de l'environnement (Loi sur la protection de l'environnement, LPE)"
 short: "LPE"
 lang: "fr"
-version: "2025-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1984/1122_1122_1122/20250401/fr/xml/fedlex-data-admin-ch-eli-cc-1984-1122_1122_1122-20250401-fr-xml-4.xml"
+version: "2026-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1984/1122_1122_1122/20260401/fr/xml/fedlex-data-admin-ch-eli-cc-1984-1122_1122_1122-20260401-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Loi fédérale <br>sur la protection de l’environnement
 
 (Loi sur la protection de l’environnement, LPE)
 
-du 7 octobre 1983 (État le 1<sup>er</sup> avril 2025)
+du 7 octobre 1983 (État le 1<sup>er</sup> avril 2026)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -287,27 +287,50 @@ Les propriétaires des installations fixes à l’origine du bruit supportent le
 
 <sup>2</sup> Le Conseil fédéral fixe par voie d’ordonnance la protection minimale à assurer.
 
-###### Art. 22 Permis de construire dans les zones affectées par le bruit
+###### Art. 22[^33] Permis de construire dans les zones affectées par le bruit
 
-<sup>1</sup> Les permis de construire de nouveaux immeubles destinés au séjour prolongé de personnes ne seront délivrés, sous réserve de l’al. 2, que si les valeurs limites d’immissions ne sont pas dépassées.
+<sup>1</sup> Sous réserve de l’al. 2, un permis de construire portant sur l’édification ou sur la modification notable d’un immeuble destiné au séjour prolongé de personnes n’est délivré que s’il est possible, pour autant que cela soit proportionné, de respecter les valeurs limites d’immission.
 
-<sup>2</sup> Si les valeurs limites d’immissions sont dépassées, les permis de construire de nouveaux immeubles destinés au séjour prolongé de personnes ne seront délivrés que si les pièces ont été judicieusement disposées et si les mesures complémentaires de lutte contre le bruit qui pourraient encore être nécessaires ont été prises.[^33]
+<sup>2</sup>
+
+Si les valeurs limites d’immission ne peuvent être respectées, le permis de construire n’est délivré que si:
+
+- a.
+  pour chaque unité d’habitation:
+  - 1. une ventilation contrôlée des pièces d’habitation est installée afin d’aérer et de ventiler les locaux à usage sensible au bruit, et
+    - – un système de refroidissement est disponible, ou
+    - – au moins un local à usage sensible au bruit est équipé d’une fenêtre au niveau de laquelle les valeurs limites d’immission sont respectées,
+  - 2. une part correspondant au moins à la moitié des locaux à usage sensible au bruit dispose d’une fenêtre au niveau de laquelle les valeurs limites d’immission sont respectées, ou
+  - 3. au moins un local à usage sensible au bruit est équipé d’une fenêtre, ainsi que d’un espace extérieur utilisable de manière privée, pour lesquels les valeurs limites d’immission sont respectées, et
+- b. la protection minimale à assurer contre le bruit extérieur et intérieur sur le plan des aménagements au sens de l’art. 21 est renforcée de manière adéquate.
+
+<sup>3</sup> Des dérogations aux exigences visées à l’al. 2, let. a, peuvent être accordées dans le cas du bruit du trafic aérien ou pour une petite part des unités d’habitation de grands lotissements.
+
+<sup>4</sup> L’obligation des détenteurs d’installations de limiter les émissions reste valable même si un permis de construire est délivré conformément aux al. 2 et 3.
 
 ###### Art. 23 Valeurs de planification
 
 Aux fins d’assurer la protection contre le bruit causé par de nouvelles installations fixes et en vue de la planification de nouvelles zones à bâtir, le Conseil fédéral établit des valeurs limites de planification inférieures aux valeurs limites d’immissions.
 
-###### Art. 24 Exigences requises pour les zones à bâtir[^34]
+###### Art. 24[^34] Exigences requises pour les zones à bâtir
 
-<sup>1</sup> Les nouvelles zones à bâtir destinées à la construction de logements ou d’autres immeubles destinés au séjour prolongé de personnes, ne peuvent être prévues qu’en des endroits où les immissions causées par le bruit ne dépassent pas les valeurs de planification, ou en des endroits dans lesquels des mesures de planification, d’aménagement ou de construction permettent de respecter ces valeurs. Le changement d’affectation de zones à bâtir n’est pas réputé délimitation de nouvelles zones à bâtir.[^35]
+<sup>1</sup> Une zone à bâtir vouée à la construction de logements ou d’autres immeubles destinés au séjour prolongé de personnes ne peut être délimitée que s’il est possible de respecter les valeurs de planification.
 
-<sup>2</sup> Les zones à bâtir existantes mais non encore équipées, qui sont destinées à la construction de logements ou d’autres immeubles destinés au séjour prolongé de personnes et dans lesquelles les valeurs de planification sont dépassées, doivent être affectées à une utilisation moins sensible au bruit à moins que des mesures de planification, d’aménagement ou de construction permettent de respecter les valeurs de planification dans la plus grande partie de ces zones.
+<sup>2</sup> Dans une zone à bâtir, la modification du plan d’affectation visant à accroître l’espace habitable n’est autorisée que s’il est possible de respecter les valeurs limites d’immission.
+
+<sup>3</sup>
+
+En dérogation aux al. 1 et 2, une zone à bâtir peut être délimitée ou une modification du plan d’affectation dans une zone à bâtir peut être autorisée si les conditions suivantes sont réunies:
+
+- a. la délimitation ou la modification revêt un intérêt prépondérant à l’égard du développement de l’urbanisation vers l’intérieur du milieu bâti;
+- b. un espace ouvert servant à la détente, correspondant à la densité et au type d’utilisation de la zone et accessible à la population concernée se trouve à l’intérieur ou à proximité de la zone à bâtir;
+- c. des mesures sont prévues, en particulier concernant les infrastructures destinées au trafic routier ainsi que les bâtiments et leurs abords, afin de garantir une qualité de l’habitat appropriée du point de vue sonore.
 
 ###### Art. 25 Construction d’installations fixes
 
 <sup>1</sup> De nouvelles installations fixes ne peuvent être construites que si les immissions causées par le bruit de ces seules installations ne dépassent pas les valeurs de planification dans le voisinage; l’autorité qui délivre l’autorisation peut exiger un pronostic de bruit.
 
-<sup>2</sup> Des allégements peuvent être accordés si l’observation des valeurs de planification constitue une charge disproportionnée pour une installation présentant un intérêt public prépondérant, relevant notamment de l’aménagement du territoire.[^36] Néanmoins, en cette circonstance et sous réserve de l’al. 3, les valeurs limites d’immissions ne doivent pas être dépassées.
+<sup>2</sup> Des allégements peuvent être accordés si l’observation des valeurs de planification constitue une charge disproportionnée pour une installation présentant un intérêt public prépondérant, relevant notamment de l’aménagement du territoire.[^35] Néanmoins, en cette circonstance et sous réserve de l’al. 3, les valeurs limites d’immissions ne doivent pas être dépassées.
 
 <sup>3</sup> Si, lors de la construction de nouvelles routes, d’aéroports, d’installations ferroviaires ou d’autres installations fixes publiques ou concessionnées, l’application de mesures à la source ne permet pas de respecter les valeurs limites d’immissions, les immeubles touchés par le bruit doivent être protégés par des fenêtres antibruit ou par d’autres aménagements similaires, aux frais du propriétaire de l’installation.
 
@@ -315,13 +338,13 @@ Aux fins d’assurer la protection contre le bruit causé par de nouvelles insta
 
 ###### Art. 26 Contrôle autonome
 
-<sup>1</sup> Il est interdit de mettre dans le commerce des substances, lorsqu’elles-mêmes, leurs dérivés ou leurs déchets peuvent, même s’ils sont utilisés conformément aux prescriptions, constituer une menace pour l’environnement ou, indirectement, pour l’homme.[^37]
+<sup>1</sup> Il est interdit de mettre dans le commerce des substances, lorsqu’elles-mêmes, leurs dérivés ou leurs déchets peuvent, même s’ils sont utilisés conformément aux prescriptions, constituer une menace pour l’environnement ou, indirectement, pour l’homme.[^36]
 
 <sup>2</sup> Le fabricant ou l’importateur exerce à cet effet un contrôle autonome.
 
-<sup>3</sup> Le Conseil fédéral peut édicter des prescriptions sur les modalités et l’étendue du contrôle autonome ainsi que sur les modalités de vérification de sa réalisation.[^38]
+<sup>3</sup> Le Conseil fédéral peut édicter des prescriptions sur les modalités et l’étendue du contrôle autonome ainsi que sur les modalités de vérification de sa réalisation.[^37]
 
-###### Art. 27[^39] Information du preneur
+###### Art. 27[^38] Information du preneur
 
 <sup>1</sup>
 
@@ -330,13 +353,13 @@ Quiconque met dans le commerce des substances doit:
 - a. informer le preneur de celles de leurs propriétés qui peuvent avoir un effet sur l’environnement;
 - b. communiquer au preneur les instructions propres à garantir qu’une utilisation conforme aux prescriptions ne puisse constituer une menace pour l’environnement ou, indirectement pour l’homme.
 
-<sup>2</sup> Le Conseil fédéral édicte des dispositions sur la nature, le contenu et l’étendue des informations à fournir au preneur.[^40]
+<sup>2</sup> Le Conseil fédéral édicte des dispositions sur la nature, le contenu et l’étendue des informations à fournir au preneur.[^39]
 
 ###### Art. 28 Utilisation respectueuse de l’environnement
 
-<sup>1</sup> Quiconque utilise des substances, leurs dérivés ou leurs déchets doit procéder de manière à ce que cette utilisation ne puisse constituer une menace pour l’environnement ou, indirectement, pour l’homme.[^41]
+<sup>1</sup> Quiconque utilise des substances, leurs dérivés ou leurs déchets doit procéder de manière à ce que cette utilisation ne puisse constituer une menace pour l’environnement ou, indirectement, pour l’homme.[^40]
 
-<sup>2</sup> Les instructions des fabricants ou des importateurs doivent être observées.[^42]
+<sup>2</sup> Les instructions des fabricants ou des importateurs doivent être observées.[^41]
 
 ###### Art. 29 Prescriptions du Conseil fédéral
 
@@ -349,7 +372,7 @@ Ces prescriptions visent notamment:
 - a. des substances qui, en raison de leur destination, parviennent dans l’environnement, telles que les herbicides et les pesticides, les produits de protection du bois ou des provisions, ainsi que les engrais, les régulateurs de croissance, les sels d’épandage et les gaz propulseurs;
 - b. des substances qui, elles-mêmes ou par leurs dérivés, peuvent s’accumuler dans l’environnement, telles que les combinaisons organiques de chlore ou les métaux lourds.
 
-## Chapitre 3[^43] Utilisation d’organismes
+## Chapitre 3[^42] Utilisation d’organismes
 
 ###### Art. 29a Principes
 
@@ -360,7 +383,7 @@ Quiconque utilise des organismes doit veiller à ce que ces organismes, leurs m�
 - a. ne puissent pas constituer de menace pour l’homme ni pour l’environnement;
 - b. ne portent pas atteinte à la diversité biologique ni à l’utilisation durable de ses éléments.
 
-<sup>2</sup> L’utilisation d’organismes génétiquement modifiés est régie par la loi du 21 mars 2003 sur le génie génétique[^44].
+<sup>2</sup> L’utilisation d’organismes génétiquement modifiés est régie par la loi du 21 mars 2003 sur le génie génétique[^43].
 
 <sup>3</sup> Les prescriptions prévues par d’autres lois fédérales et visant à protéger la santé de l’homme contre les menaces directes constituées par des organismes sont réservées.
 
@@ -396,11 +419,11 @@ Le Conseil fédéral fixe les conditions et la procédure. Il arrête notamment 
 
 <sup>4</sup> Le Conseil fédéral fixe les conditions à remplir pour obtenir l’autorisation et la procédure régissant sa délivrance, ainsi que les modalités relatives à l’information du public. Il peut prévoir une autorisation simplifiée ou une dérogation au régime de l’autorisation pour certains organismes pathogènes si, compte tenu de l’expérience acquise ou des connaissances scientifiques les plus récentes, il est avéré que toute violation des principes définis à l’art. 29*a* est exclue.
 
-###### Art. 29d<sup>bis</sup>[^45] Procédure d’opposition
+###### Art. 29d<sup>bis</sup>[^44] Procédure d’opposition
 
 <sup>1</sup> Les demandes d’autorisation déposées en vertu des art. 29*c*, al. 1, 29*d*, al. 3, et 29*f*, al. 2, let. b, sont publiées dans la Feuille fédérale par l’autorité qui délivre l’autorisation et sont mises à l’enquête publique pendant 30 jours.
 
-<sup>2</sup> Quiconque a qualité de partie en vertu de la loi fédérale du 20 décembre 1968 sur la procédure administrative[^46] peut faire opposition auprès de l’autorité qui délivre l’autorisation pendant le délai de mise à l’enquête. Toute personne qui n’a pas fait opposition est exclue de la suite de la procédure.
+<sup>2</sup> Quiconque a qualité de partie en vertu de la loi fédérale du 20 décembre 1968 sur la procédure administrative[^45] peut faire opposition auprès de l’autorité qui délivre l’autorisation pendant le délai de mise à l’enquête. Toute personne qui n’a pas fait opposition est exclue de la suite de la procédure.
 
 ###### Art. 29e Information du preneur
 
@@ -430,11 +453,11 @@ Il peut notamment:
 
 ###### Art. 29g Commissions consultatives
 
-La Commission fédérale d’experts pour la sécurité biologique et la Commission fédérale d’éthique pour la biotechnologie dans le domaine non humain (art. 22 et 23 de la loi du 21 mars 2003 sur le génie génétique[^47]) conseillent le Conseil fédéral dans l’élaboration de prescriptions et dans l’exécution des dispositions sur les organismes.
+La Commission fédérale d’experts pour la sécurité biologique et la Commission fédérale d’éthique pour la biotechnologie dans le domaine non humain (art. 22 et 23 de la loi du 21 mars 2003 sur le génie génétique[^46]) conseillent le Conseil fédéral dans l’élaboration de prescriptions et dans l’exécution des dispositions sur les organismes.
 
-###### Art. 29h[^48]
+###### Art. 29h[^47]
 
-## Chapitre 4[^49] Déchets
+## Chapitre 4[^48] Déchets
 
 ### Section 1 Limitation et élimination des déchets
 
@@ -476,11 +499,11 @@ Le Conseil fédéral peut pourvoir à la création d’une caisse de compensatio
 
 <sup>1</sup> Les déchets destinés à être stockés définitivement doivent être traités de façon à contenir le moins possible de carbone organique et à être aussi peu solubles dans l’eau que possible.
 
-<sup>2</sup> Il est interdit d’incinérer les déchets ailleurs que dans une installation,[^50] à l’exception des déchets naturels, provenant des forêts, des champs et des jardins, si leur incinération n’entraîne pas d’immissions excessives.
+<sup>2</sup> Il est interdit d’incinérer les déchets ailleurs que dans une installation,[^49] à l’exception des déchets naturels, provenant des forêts, des champs et des jardins, si leur incinération n’entraîne pas d’immissions excessives.
 
 <sup>3</sup> Le Conseil fédéral peut édicter des prescriptions supplémentaires sur le traitement de certains déchets.
 
-###### Art. 30d[^51] Valorisation
+###### Art. 30d[^50] Valorisation
 
 <sup>1</sup> Les déchets doivent faire l’objet d’une réutilisation ou d’une valorisation matière si la technique le permet et si cela est économiquement supportable et plus respectueux de l’environnement que ne le serait un autre mode d’élimination ou la production de produits nouveaux.
 
@@ -525,13 +548,13 @@ Il prescrit notamment que les déchets spéciaux:
 
 <sup>3</sup> Ces autorisations ne sont délivrées que s’il est garanti que les déchets seront éliminés d’une manière respectueuse de l’environnement.
 
-<sup>4</sup> …[^52]
+<sup>4</sup> …[^51]
 
 ###### Art. 30g Mouvements d’autres déchets
 
 <sup>1</sup> Le Conseil fédéral peut édicter des prescriptions au sens de l’art. 30*f*, al. 1 et 2, sur les mouvements d’autres déchets, s’il n’est pas garanti que ces derniers seront éliminés d’une manière respectueuse de l’environnement.
 
-<sup>2</sup> …[^53]
+<sup>2</sup> …[^52]
 
 ###### Art. 30h Installations d’élimination des déchets
 
@@ -563,7 +586,7 @@ S’ils ne parviennent pas à se mettre d’accord, ils proposent des solutions 
 
 <sup>1</sup> Les déchets urbains, les déchets de la voirie et des stations publiques d’épuration des eaux usées ainsi que les déchets dont le détenteur ne peut être identifié ou est insolvable, sont éliminés par les cantons. En ce qui concerne les déchets pour lesquels des prescriptions fédérales particulières prévoient qu’ils doivent être valorisés par le détenteur ou repris par un tiers, leur élimination est régie par l’art. 31*c*.
 
-<sup>2</sup> Les cantons définissent des zones d’apport pour ces déchets et veillent à l’exploitation économique des installations d’élimination des déchets.[^54]
+<sup>2</sup> Les cantons définissent des zones d’apport pour ces déchets et veillent à l’exploitation économique des installations d’élimination des déchets.[^53]
 
 <sup>3</sup> Le détenteur doit disposer ses déchets de telle façon qu’ils puissent être collectés par les services mandatés à cet effet par les cantons ou les remettre aux points de collecte définis par ces derniers.
 
@@ -583,7 +606,7 @@ S’ils ne parviennent pas à se mettre d’accord, ils proposent des solutions 
 
 <sup>2</sup> Si le détenteur ne peut être identifié ou s’il est dans l’incapacité, pour cause d’insolvabilité, de satisfaire aux exigences au sens de l’al. 1, les cantons assument le coût de l’élimination.
 
-###### Art. 32a[^55] Financement de l’élimination des déchets urbains
+###### Art. 32a[^54] Financement de l’élimination des déchets urbains
 
 <sup>1</sup>
 
@@ -601,39 +624,39 @@ Les cantons veillent à ce que les coûts de l’élimination des déchets urbai
 
 <sup>4</sup> Les bases de calcul qui servent à fixer le montant des taxes sont accessibles au public.
 
-###### Art. 32a<sup>bis</sup>[^56] Financement par une organisation mandatée par la Confédération[^57]
+###### Art. 32a<sup>bis</sup>[^55] Financement par une organisation mandatée par la Confédération[^56]
 
-<sup>1</sup> Le Conseil fédéral peut imposer le paiement d’une taxe d’élimination anticipée auprès d’une organisation privée mandatée et surveillée par la Confédération aux producteurs, aux importateurs et aux entreprises étrangères de vente en ligne qui mettent dans le commerce en Suisse des produits qui, après usage, deviennent des déchets qui se répartissent sur un grand nombre de détenteurs et qui doivent être traités séparément ou dont la valorisation est jugée appropriée. Cette taxe est utilisée pour financer l’élimination des déchets, qu’elle soit assumée par des particuliers ou par des corporations de droit public.[^58]
+<sup>1</sup> Le Conseil fédéral peut imposer le paiement d’une taxe d’élimination anticipée auprès d’une organisation privée mandatée et surveillée par la Confédération aux producteurs, aux importateurs et aux entreprises étrangères de vente en ligne qui mettent dans le commerce en Suisse des produits qui, après usage, deviennent des déchets qui se répartissent sur un grand nombre de détenteurs et qui doivent être traités séparément ou dont la valorisation est jugée appropriée. Cette taxe est utilisée pour financer l’élimination des déchets, qu’elle soit assumée par des particuliers ou par des corporations de droit public.[^57]
 
-<sup>1bis</sup> Est considéré comme entreprise étrangère de vente en ligne quiconque, à titre professionnel ou commercial, propose à la vente en ligne des produits qu’il livre ou fait livrer aux consommateurs en Suisse et n’a ni siège social, ni domicile, ni établissement stable en Suisse.[^59]
+<sup>1bis</sup> Est considéré comme entreprise étrangère de vente en ligne quiconque, à titre professionnel ou commercial, propose à la vente en ligne des produits qu’il livre ou fait livrer aux consommateurs en Suisse et n’a ni siège social, ni domicile, ni établissement stable en Suisse.[^58]
 
-<sup>2</sup> Compte tenu du coût de l’élimination, le Conseil fédéral fixe un taux de taxation minimal et un taux de taxation maximal. Le Département fédéral de l’environnement, des transports, de l’énergie et de la communication[^60] fixe le taux de taxation, qui se situe dans cette fourchette.
+<sup>2</sup> Compte tenu du coût de l’élimination, le Conseil fédéral fixe un taux de taxation minimal et un taux de taxation maximal. Le Département fédéral de l’environnement, des transports, de l’énergie et de la communication[^59] fixe le taux de taxation, qui se situe dans cette fourchette.
 
 <sup>3</sup> Le Conseil fédéral définit les modalités de perception et d’affectation de la taxe. Il peut notamment prescrire que quiconque met dans le commerce des produits doit, par des moyens appropriés, informer le consommateur du montant de la taxe.
 
-<sup>4</sup> L’Office fédéral de la douane et de la sécurité des frontières (OFDF) fournit à l’organisation privée les renseignements issus de la déclaration en douane qui sont requis pour la perception de la taxe d’élimination anticipée visée à l’al. 1.[^61]
+<sup>4</sup> L’Office fédéral de la douane et de la sécurité des frontières (OFDF) fournit à l’organisation privée les renseignements issus de la déclaration en douane qui sont requis pour la perception de la taxe d’élimination anticipée visée à l’al. 1.[^60]
 
-<sup>5</sup> L’importation des produits soumis à la taxe visée à l’al. 1 est exclue de la procédure de déclaration simplifiée des marchandises prévue par la législation douanière.[^62]
+<sup>5</sup> L’importation des produits soumis à la taxe visée à l’al. 1 est exclue de la procédure de déclaration simplifiée des marchandises prévue par la législation douanière.[^61]
 
-###### Art. 32a<sup>ter</sup>[^63]
+###### Art. 32a<sup>ter</sup> [^62]
 
-###### Art. 32a<sup>quater</sup>[^64] Garantie du paiement des taxes prévues par la loi
+###### Art. 32a<sup>quater</sup>[^63] Garantie du paiement des taxes prévues par la loi
 
 Le Conseil fédéral prend les mesures nécessaires pour garantir que les entreprises étrangères de vente en ligne se conforment à leur obligation de payer les taxes, en leur imposant notamment l’obligation de désigner un représentant en Suisse. Il tient compte des engagements internationaux pris par la Suisse.
 
-###### Art. 32a<sup>quinquies</sup>[^65] Responsabilité solidaire du représentant
+###### Art. 32a<sup>quinquies</sup>[^64] Responsabilité solidaire du représentant
 
 Si l’obligation de désigner un représentant en Suisse est imposée au titre de mesure au sens de l’art. 32*a*<sup>quater</sup>, ce représentant répond solidairement de la taxe visée à l’art. 32*a*<sup>bis</sup> ou de la contribution visée à l’art. 32*a*<sup>ter</sup>.
 
-###### Art. 32a<sup>sexies</sup>[^66] Exploitants de plateformes numériques
+###### Art. 32a<sup>sexies</sup>[^65] Exploitants de plateformes numériques
 
 <sup>1</sup> Si un exploitant de plateformes numériques rend possible la mise dans le commerce des produits visés aux art. 32*a*<sup>bis</sup> ou 32*a*<sup>ter</sup> en mettant en relation des entreprises étrangères de vente en ligne et des consommateurs au moyen d’une plateforme numérique de telle sorte qu’ils puissent y conclure entre eux des contrats, il est alors responsable de fournir à l’organisation privée ou à l’association de branche privée les renseignements et informations concernant l’assujettissement à la taxe ou à la contribution.
 
 <sup>2</sup> L’exploitant est tenu d’informer les utilisateurs de la plateforme numérique de leur assujettissement à la taxe visée à l’art. 32*a*<sup>bis</sup> ou à la contribution visée à l’art. 32*a*<sup>ter</sup>.
 
-<sup>3</sup> Est réputé exploitant d’une plateforme numérique quiconque exploite une plateforme au sens de l’art. 20*a* de la loi du 12 juin 2009 sur la TVA[^67].
+<sup>3</sup> Est réputé exploitant d’une plateforme numérique quiconque exploite une plateforme au sens de l’art. 20*a* de la loi du 12 juin 2009 sur la TVA[^66].
 
-###### Art. 32a<sup>septies</sup>[^68] Mesures administratives
+###### Art. 32a<sup>septies</sup>[^67] Mesures administratives
 
 <sup>1</sup> L’Office peut ordonner des mesures à l’encontre d’un assujetti à la taxe ou à la contribution si cet assujetti ne s’acquitte pas de ses obligations en vertu des art. 32*a*<sup>bis</sup> à 32*a*<sup>quinquies</sup>.
 
@@ -655,7 +678,7 @@ Il peut ordonner les mesures administratives suivantes:
 
 <sup>6</sup> Les mesures prévues à l’al. 2, let. b et e, sont exécutées par l’OFDF; les mesures prévues à l’al. 2, let. a, c et d, sont exécutées par l’Office. Aux fins de l’exécution des mesures prévues à l’al. 2, let. c et d, l’OFDF remet à l’Office les produits ayant été provisoirement mis en sûreté à la frontière.
 
-###### Art. 32a<sup>octies</sup>[^69] Prise en compte des réglementations des principaux partenaires commerciaux
+###### Art. 32a<sup>octies</sup>[^68] Prise en compte des réglementations des principaux partenaires commerciaux
 
 Le Conseil fédéral tient compte des réglementations des principaux partenaires commerciaux de la Suisse dans la mise en oeuvre des art. 32*a*<sup>bis</sup> à 32*a*<sup>septies</sup>.
 
@@ -674,7 +697,7 @@ Le Conseil fédéral peut édicter des prescriptions sur la garantie. Il peut no
 - a. fixer l’étendue et la durée de cette garantie ou déléguer cette tâche à l’autorité, qui statuera au cas par cas;
 - b. prévoir que la propriété du bien-fonds sur lequel la décharge contrôlée est sise sera transférée au canton après la fermeture de celle-ci, et régler la question de l’indemnisation.
 
-###### Art. 32b<sup>bis</sup>[^70] Financement de l’élimination de matériaux d’excavation de sites pollués
+###### Art. 32b<sup>bis</sup>[^69] Financement de l’élimination de matériaux d’excavation de sites pollués
 
 <sup>1</sup>
 
@@ -688,7 +711,7 @@ Si le détenteur d’un immeuble enlève des matériaux provenant d’un site po
 
 <sup>3</sup> Il est possible de faire valoir les prétentions résultant de l’al. 1 au plus tard jusqu’au 1<sup>er</sup> novembre 2021.
 
-### Section 4[^71] Assainissement de sites pollués par des déchets
+### Section 4[^70] Assainissement de sites pollués par des déchets
 
 ###### Art. 32c Obligation d’assainir
 
@@ -697,14 +720,14 @@ Si le détenteur d’un immeuble enlève des matériaux provenant d’un site po
 Les cantons veillent à ce que les sites suivants soient assainis lorsqu’ils engendrent des atteintes nuisibles ou incommodantes ou qu’il existe un danger concret que de telles atteintes apparaissent:
 
 - a. les décharges et les autres sites pollués par des déchets (sites pollués);
-- b. les places de jeux et les espaces verts publics dont les sols sont pollués par des substances dangereuses pour l’environnement et où des enfants en bas âge jouent régulièrement.[^72]
+- b. les places de jeux et les espaces verts publics dont les sols sont pollués par des substances dangereuses pour l’environnement et où des enfants en bas âge jouent régulièrement.[^71]
 
 <sup>1bis</sup>
 
 Ils peuvent soutenir l’assainissement des places de jeux et des jardins privés au moyen de prestations financières si les conditions suivantes sont réunies:
 
 - a. les sols de ces sites sont pollués par des substances dangereuses pour l’environnement et des enfants en bas âge y jouent régulièrement;
-- b. ces sites engendrent des atteintes nuisibles ou incommodantes ou il existe un danger concret que de telles atteintes apparaissent.[^73]
+- b. ces sites engendrent des atteintes nuisibles ou incommodantes ou il existe un danger concret que de telles atteintes apparaissent.[^72]
 
 <sup>2</sup> Les cantons établissent un cadastre, accessible au public, des sites pollués.
 
@@ -716,7 +739,7 @@ Ils peuvent réaliser eux-mêmes l’investigation, la surveillance et l’assai
 - b. celui qui est tenu d’y procéder n’est pas à même de veiller à l’exécution des mesures, ou
 - c. celui qui est tenu d’y procéder n’agit pas, malgré un avertissement, dans le délai imparti.
 
-<sup>4</sup> Pour les sites visés à l’al. 1, le Conseil fédéral peut édicter des dispositions sur la nécessité de l’assainissement, sur les objectifs et sur l’urgence des assainissements.[^74]
+<sup>4</sup> Pour les sites visés à l’al. 1, le Conseil fédéral peut édicter des dispositions sur la nécessité de l’assainissement, sur les objectifs et sur l’urgence des assainissements.[^73]
 
 ###### Art. 32d Prise en charge des frais
 
@@ -730,7 +753,7 @@ Ils peuvent réaliser eux-mêmes l’investigation, la surveillance et l’assai
 
 <sup>5</sup> Si l’investigation révèle qu’un site inscrit ou susceptible d’être inscrit au cadastre (art. 32*c*, al. 2) n’est pas pollué, la collectivité publique compétente prend à sa charge les frais des mesures d’investigation nécessaires.
 
-###### Art. 32d<sup>bis</sup>[^75] Garantie de la couverture des frais
+###### Art. 32d<sup>bis</sup>[^74] Garantie de la couverture des frais
 
 <sup>1</sup> L’autorité peut exiger d’une personne à l’origine des mesures nécessaires qu’elle garantisse sous une forme adéquate, à hauteur de la part prévue, la couverture des frais d’investigation, de surveillance et d’assainissement d’un site pollué susceptible d’engendrer des atteintes nuisibles ou incommodantes.
 
@@ -755,7 +778,7 @@ Le Conseil fédéral peut:
 - a. obliger le détenteur d’une décharge contrôlée à verser à la Confédération une taxe sur le stockage définitif de déchets;
 - b. obliger l’exportateur de déchets destinés à faire l’objet d’un stockage définitif à verser à la Confédération une taxe sur l’exportation de ces déchets.
 
-<sup>1bis</sup> Pour les décharges destinées exclusivement au stockage définitif de déchets non pollués, une taxe peut être prescrite uniquement si elle s’avère nécessaire à promouvoir la valorisation desdits déchets.[^76]
+<sup>1bis</sup> Pour les décharges destinées exclusivement au stockage définitif de déchets non pollués, une taxe peut être prescrite uniquement si elle s’avère nécessaire à promouvoir la valorisation desdits déchets.[^75]
 
 <sup>2</sup>
 
@@ -768,13 +791,13 @@ Le Conseil fédéral fixe le taux de la taxe, compte tenu notamment des coûts p
 - b.
   pour les déchets stockés définitivement à l’étranger:
   - 1. dans une décharge souterraine: 30 fr./t,
-  - 2. dans une autre décharge: un taux identique à celui qui s’appliquerait si le stockage définitif des déchets avait lieu dans une décharge contrôlée en Suisse.[^77]
+  - 2. dans une autre décharge: un taux identique à celui qui s’appliquerait si le stockage définitif des déchets avait lieu dans une décharge contrôlée en Suisse.[^76]
 
-<sup>2bis</sup> Le Conseil fédéral peut adapter le montant maximal de la taxe visée à l’al. 2 à l’indice national des prix à la consommation.[^78]
+<sup>2bis</sup> Le Conseil fédéral peut adapter le montant maximal de la taxe visée à l’al. 2 à l’indice national des prix à la consommation.[^77]
 
-<sup>3 à <sup>6</sup></sup> …[^79]
+<sup>3 à <sup>6</sup></sup> …[^78]
 
-###### Art. 32e<sup>bis</sup>[^80] Indemnités octroyées par la Confédération
+###### Art. 32e<sup>bis</sup>[^79] Indemnités octroyées par la Confédération
 
 <sup>1</sup> La Confédération affecte le produit des taxes visées à l’art. 32*e* à l’indemnisation des frais d’investigation des sites qui se sont révélés non pollués (art. 32*d*, al. 5) si les investigations sont achevées le 31 décembre 2045.
 
@@ -836,7 +859,7 @@ Elle octroie aux autorités cantonales compétentes des indemnités forfaitaires
 - b. à l’appréciation des mesures d’assainissement pour les sites nécessitant un assainissement visés aux al. 6 et 7, si les mesures de construction liées à l’assainissement sont achevées le 31 décembre 2045, et
 - c. à l’appréciation des mesures d’assainissement pour tous les autres sites nécessitant un assainissement, à l’exclusion des sites visés aux al. 8 et 9, si les mesures de construction liées à l’assainissement sont achevées le 31 décembre 2045.
 
-###### Art. 32e<sup>ter</sup>[^81] Montant des indemnités et perception de la taxe
+###### Art. 32e<sup>ter</sup>[^80] Montant des indemnités et perception de la taxe
 
 <sup>1</sup>
 
@@ -865,11 +888,11 @@ Les indemnités visées à l’art. 32*e*<sup>bis</sup> ne sont octroyées que s
 
 <sup>3</sup> Le droit cantonal peut également prévoir des taxes destinées au financement de l’investigation, de la surveillance et de l’assainissement des sites pollués.
 
-## Chapitre 5[^82] Atteintes portées au sol
+## Chapitre 5[^81] Atteintes portées au sol
 
 ###### Art. 33 Mesures de lutte contre les atteintes aux sols
 
-<sup>1</sup> Les mesures visant à conserver à long terme la fertilité des sols en les protégeant des atteintes chimiques et biologiques sont arrêtées dans les dispositions d’exécution relatives à la loi fédérale du 24 janvier 1991 sur la protection des eaux[^83], à la protection contre les catastrophes, à la protection de l’air, à l’utilisation de substances et d’organismes ainsi qu’aux déchets et aux taxes d’incitation.[^84]
+<sup>1</sup> Les mesures visant à conserver à long terme la fertilité des sols en les protégeant des atteintes chimiques et biologiques sont arrêtées dans les dispositions d’exécution relatives à la loi fédérale du 24 janvier 1991 sur la protection des eaux[^82], à la protection contre les catastrophes, à la protection de l’air, à l’utilisation de substances et d’organismes ainsi qu’aux déchets et aux taxes d’incitation.[^83]
 
 <sup>2</sup> Il n’est permis de porter atteinte physiquement à un sol que dans la mesure où sa fertilité n’en est pas altérée durablement; cette disposition ne concerne pas les terrains destinés à la construction. Le Conseil fédéral peut édicter des prescriptions ou des recommandations sur les mesures destinées à lutter contre les atteintes physiques telles que l’érosion ou le compactage.
 
@@ -879,7 +902,7 @@ Les indemnités visées à l’art. 32*e*<sup>bis</sup> ne sont octroyées que s
 
 <sup>2</sup> Si les atteintes constituent une menace pour l’homme, pour les animaux ou pour les plantes, les cantons restreignent autant que nécessaire l’utilisation du sol.
 
-<sup>3</sup> S’il est prévu d’utiliser le sol à des fins horticoles, agricoles ou forestières[^85] et s’il est impossible de l’exploiter d’une manière conforme à la pratique courante sans menacer l’homme, les animaux ou les plantes, les cantons prennent des mesures propres à réduire les atteintes portées au sol de manière à permettre au moins une exploitation inoffensive.
+<sup>3</sup> S’il est prévu d’utiliser le sol à des fins horticoles, agricoles ou forestières[^84] et s’il est impossible de l’exploiter d’une manière conforme à la pratique courante sans menacer l’homme, les animaux ou les plantes, les cantons prennent des mesures propres à réduire les atteintes portées au sol de manière à permettre au moins une exploitation inoffensive.
 
 ###### Art. 35 Valeurs indicatives et valeurs d’assainissement applicables aux atteintes aux sols
 
@@ -889,7 +912,7 @@ Les indemnités visées à l’art. 32*e*<sup>bis</sup> ne sont octroyées que s
 
 <sup>3</sup> Les valeurs d’assainissement indiquent le niveau de gravité des atteintes au-delà duquel, selon l’état de la science ou l’expérience, certaines exploitations mettent forcément en péril l’homme, les animaux ou les plantes.
 
-## Chapitre 6[^86] Taxes d’incitation
+## Chapitre 6[^85] Taxes d’incitation
 
 ###### Art. 35a Composés organiques volatils
 
@@ -924,25 +947,25 @@ Le Conseil fédéral fixe le taux de taxation d’après les objectifs de protec
 
 <sup>9</sup> Le produit de la taxe, y compris les intérêts et après déduction des frais d’exécution, est réparti de manière égale entre la population. Le Conseil fédéral fixe les modalités de la répartition. Il peut charger les cantons, des corporations de droit public ou des particuliers d’assurer celle-ci.
 
-###### Art. 35b[^87]
+###### Art. 35b[^86]
 
-###### Art. 35b<sup>bis</sup> [^88]
+###### Art. 35b<sup>bis</sup> [^87]
 
 ###### Art. 35c Assujettissement à la taxe et procédure
 
-<sup>1</sup> Sont soumis à la taxe sur les composés organiques volatils ceux qui, selon la loi du 18 mars 2005 sur les douanes[^89], sont assujettis pour les opérations d’importation, ainsi que les fabricants et producteurs sur le territoire suisse.[^90]
+<sup>1</sup> Sont soumis à la taxe sur les composés organiques volatils ceux qui, selon la loi du 18 mars 2005 sur les douanes[^88], sont assujettis pour les opérations d’importation, ainsi que les fabricants et producteurs sur le territoire suisse.[^89]
 
 <sup>2</sup> Si la légitimité d’une exonération de la taxe ne peut être prouvée qu’après que celle-ci a été perçue, la taxe est remboursée. Le Conseil fédéral peut définir les modalités selon lesquelles la preuve doit être faite, et il peut exclure un remboursement si celui-ci doit entraîner des frais ou des difficultés hors de proportion.
 
-<sup>3</sup> Le Conseil fédéral définit les procédures de perception et de remboursement de la taxe sur les composés organiques volatils. En ce qui concerne l’importation et le transit, les dispositions de procédure applicables sont celles de la législation sur les douanes.[^91]
+<sup>3</sup> Le Conseil fédéral définit les procédures de perception et de remboursement de la taxe sur les composés organiques volatils. En ce qui concerne l’importation et le transit, les dispositions de procédure applicables sont celles de la législation sur les douanes.[^90]
 
-<sup>3bis</sup> …[^92]
+<sup>3bis</sup> …[^91]
 
 <sup>4</sup> Quiconque produit en Suisse des substances ou des organismes soumis à la taxe doit les déclarer.
 
-## Chapitre 7[^93] Réduction des nuisances à l’environnement générées par les matières premières et les produits[^94]
+## Chapitre 7[^92] Réduction des nuisances à l’environnement générées par les matières premières et les produits[^93]
 
-### Section 1[^95] Biocarburants et biocombustibles[^96]
+### Section 1[^94] Biocarburants et biocombustibles[^95]
 
 ###### Art. 35d
 
@@ -963,7 +986,7 @@ Il peut prévoir que les critères prévus par le présent article ne s’appliq
 
 <sup>6</sup> Il peut prévoir des dérogations supplémentaires si les conditions du marché le requièrent.
 
-### Section 2[^97] Culture, extraction et production de bois et de produits dérivés du bois ainsi que d’autres matières premières ou produits[^98]
+### Section 2[^96] Culture, extraction et production de bois et de produits dérivés du bois ainsi que d’autres matières premières ou produits[^97]
 
 ###### Art. 35e Exigences relatives à la mise sur le marché
 
@@ -1001,7 +1024,7 @@ Le Conseil fédéral règle:
 
 <sup>2</sup> Les autorités nationales compétentes peuvent communiquer des données personnelles à des autorités étrangères ainsi qu’à des institutions internationales, y compris des données sensibles relatives aux sanctions administratives et pénales, si l’exécution des prescriptions de l’Union européenne concernant la mise sur le marché de bois ou de produits dérivés du bois l’exige.
 
-### Section 3[^99] Conception de produits et d’emballages respectueuse des ressources
+### Section 3[^98] Conception de produits et d’emballages respectueuse des ressources
 
 ###### Art. 35i
 
@@ -1016,7 +1039,7 @@ Selon les nuisances à l’environnement générées par les produits et les emb
 
 <sup>2</sup> Il tient compte des dispositions des principaux partenaires commerciaux de la Suisse dans la mise en œuvre de l’al. 1.
 
-### Section 4[^100] Construction respectueuse des ressources
+### Section 4[^99] Construction respectueuse des ressources
 
 ###### Art. 35j
 
@@ -1041,7 +1064,7 @@ Selon les nuisances à l’environnement générées par des ouvrages et en tena
 
 Sous réserve de l’art. 41, l’exécution de la présente loi incombe aux cantons.
 
-###### Art. 37[^101] Dispositions d’exécution des cantons
+###### Art. 37[^100] Dispositions d’exécution des cantons
 
 Les dispositions d’exécution des cantons régissant la protection contre les catastrophes (art. 10), l’étude de l’impact sur l’environnement (art. 10*a*à 10*d*), l’assainissement (art. 16 à 18), l’isolation acoustique des immeubles (art. 20 et 21) et les déchets (art. 30 à 32, 32*a*<sup>bis</sup> à 32*e*), doivent être approuvées par la Confédération.
 
@@ -1064,22 +1087,22 @@ Les dispositions d’exécution des cantons régissant la protection contre les 
 Ce faisant, il peut déclarer applicables des prescriptions et normes techniques harmonisées sur le plan international et:
 
 - a. habiliter l’office compétent à déclarer applicable toute modification mineure de ces prescriptions et normes;
-- b. prévoir que les prescriptions et normes déclarées applicables fassent l’objet d’un mode de publication particulier et ne soient pas traduites dans les langues officielles.[^102]
+- b. prévoir que les prescriptions et normes déclarées applicables fassent l’objet d’un mode de publication particulier et ne soient pas traduites dans les langues officielles.[^101]
 
 <sup>2</sup>
 
 Il peut conclure des accords internationaux relatifs à:
 
 - a. des prescriptions techniques;
-- a<sup>bis</sup>.[^103] des substances dangereuses pour l’environnement (art. 26 à 29);
-- b.[^104] la limitation et l’élimination des déchets;
+- a<sup>bis</sup>.[^102] des substances dangereuses pour l’environnement (art. 26 à 29);
+- b.[^103] la limitation et l’élimination des déchets;
 - c. la collaboration dans les régions frontalières par l’entremise de commissions internationales à caractère consultatif;
 - d. des banques de données et des enquêtes;
 - e. la recherche et la formation.
 
-<sup>3</sup> …[^105]
+<sup>3</sup> …[^104]
 
-###### Art. 40[^106] Mise sur le marché d’installations fabriquées en série
+###### Art. 40[^105] Mise sur le marché d’installations fabriquées en série
 
 <sup>1</sup> En fonction des atteintes qu’elles portent à l’environnement, le Conseil fédéral peut subordonner la mise sur le marché d’installations fabriquées en série à une évaluation de la conformité, à l’application d’une marque d’épreuve à un enregistrement ou à une homologation.
 
@@ -1087,15 +1110,15 @@ Il peut conclure des accords internationaux relatifs à:
 
 ###### Art. 41 Compétence exécutive de la Confédération
 
-<sup>1</sup> La Confédération exécute les art. 12, al. 1, let. e (prescriptions sur les combustibles et carburants), 26 (contrôle autonome), 27 (information du preneur), 29 (prescriptions sur les substances), 29*a* à 29*h* (utilisation d’organismes), 30*b*, al. 3 (caisse de compensation relative à la consigne), 30*f* et 30*g* (importation et exportation de déchets), 31*a*, al. 2, et 31*c*, al. 3 (mesures de la Confédération relatives à l’élimination des déchets), 32*a*<sup>bis</sup> à 32*a*<sup>septies</sup> (taxe d’élimination anticipée et contribution anticipée de recyclage), 32*e*, al. 1 à 4 (taxe pour le financement des mesures), 35*a* à 35*c* (taxes d’incitation), 35*d* (critères relatifs aux combustibles et aux carburants), 35*e* à 35*h* (bois et produits dérivés du bois et autres matières premières ou produits), 35*i* (conception de produits et d’emballages respectueuse des ressources), 39 (prescriptions d’exécution et accords internationaux), 40 (mise sur le marché d’installations fabriquées en série) et 46, al. 3 (renseignements sur les substances et les organismes); les cantons peuvent être appelés à coopérer à l’exécution de certaines tâches.[^107]
+<sup>1</sup> La Confédération exécute les art. 12, al. 1, let. e (prescriptions sur les combustibles et carburants), 26 (contrôle autonome), 27 (information du preneur), 29 (prescriptions sur les substances), 29*a* à 29*h* (utilisation d’organismes), 30*b*, al. 3 (caisse de compensation relative à la consigne), 30*f* et 30*g* (importation et exportation de déchets), 31*a*, al. 2, et 31*c*, al. 3 (mesures de la Confédération relatives à l’élimination des déchets), 32*a*<sup>bis</sup> à 32*a*<sup>septies</sup> (taxe d’élimination anticipée et contribution anticipée de recyclage), 32*e*, al. 1 à 4 (taxe pour le financement des mesures), 35*a* à 35*c* (taxes d’incitation), 35*d* (critères relatifs aux combustibles et aux carburants), 35*e* à 35*h* (bois et produits dérivés du bois et autres matières premières ou produits), 35*i* (conception de produits et d’emballages respectueuse des ressources), 39 (prescriptions d’exécution et accords internationaux), 40 (mise sur le marché d’installations fabriquées en série) et 46, al. 3 (renseignements sur les substances et les organismes); les cantons peuvent être appelés à coopérer à l’exécution de certaines tâches.[^106]
 
-<sup>2</sup> L’autorité fédérale qui exécute une autre loi fédérale ou un traité international est, dans l’accomplissement de cette tâche, responsable également de l’application de la loi sur la protection de l’environnement. Avant de prendre sa décision, elle consulte les cantons concernés. L’Office et les autres services fédéraux concernés collaborent à l’exécution conformément aux art. 62*a* et 62*b* de la loi fédérale du 21 mars 1997 sur l’organisation du gouvernement et de l’administration[^108].[^109]
+<sup>2</sup> L’autorité fédérale qui exécute une autre loi fédérale ou un traité international est, dans l’accomplissement de cette tâche, responsable également de l’application de la loi sur la protection de l’environnement. Avant de prendre sa décision, elle consulte les cantons concernés. L’Office et les autres services fédéraux concernés collaborent à l’exécution conformément aux art. 62*a* et 62*b* de la loi fédérale du 21 mars 1997 sur l’organisation du gouvernement et de l’administration[^107].[^108]
 
-<sup>3</sup> Si la procédure prévue à l’al. 2 n’est pas adaptée à certaines tâches, le Conseil fédéral réglemente l’exécution de celles-ci par les services fédéraux concernés.[^110]
+<sup>3</sup> Si la procédure prévue à l’al. 2 n’est pas adaptée à certaines tâches, le Conseil fédéral réglemente l’exécution de celles-ci par les services fédéraux concernés.[^109]
 
-<sup>4</sup> Les autorités fédérales chargées de l’exécution tiennent compte des mesures prises par les cantons aux fins de protéger l’environnement.[^111]
+<sup>4</sup> Les autorités fédérales chargées de l’exécution tiennent compte des mesures prises par les cantons aux fins de protéger l’environnement.[^110]
 
-### Section 2a[^112] Collaboration avec l’économie
+### Section 2a[^111] Collaboration avec l’économie
 
 ###### Art. 41a
 
@@ -1105,7 +1128,7 @@ Il peut conclure des accords internationaux relatifs à:
 
 <sup>3</sup> Avant d’édicter des prescriptions d’exécution, ils examinent les mesures que l’économie a prises de son plein gré. Si possible et si nécessaire, ils reprennent, partiellement ou totalement, des accords sectoriels dans le droit d’exécution.
 
-<sup>4</sup> Lorsqu’ils édictent les prescriptions d’exécution, ils tiennent compte des mesures que les entreprises ont déjà prises de leur plein gré, pour autant qu’elles produisent au moins le même effet en matière de protection de l’environnement que le droit d’exécution.[^113]
+<sup>4</sup> Lorsqu’ils édictent les prescriptions d’exécution, ils tiennent compte des mesures que les entreprises ont déjà prises de leur plein gré, pour autant qu’elles produisent au moins le même effet en matière de protection de l’environnement que le droit d’exécution.[^112]
 
 ### Section 3 Dispositions particulières d’exécution
 
@@ -1113,13 +1136,13 @@ Il peut conclure des accords internationaux relatifs à:
 
 <sup>1</sup> Pour assurer l’examen des questions relatives à la protection de l’environnement, les cantons créent un service spécialisé ou désignent à cet effet des offices existants en mesure d’assumer cette tâche.
 
-<sup>2</sup> L’Office est le service spécialisé de la Confédération.[^114]
+<sup>2</sup> L’Office est le service spécialisé de la Confédération.[^113]
 
-###### Art. 43 Délégation de tâches d’exécution[^115]
+###### Art. 43 Délégation de tâches d’exécution[^114]
 
 Les autorités exécutives peuvent confier à des collectivités de droit public ou à des particuliers l’accomplissement de diverses tâches d’exécution, notamment en matière de contrôle et de surveillance.
 
-###### Art. 43a[^116] Label écologique et management environnemental
+###### Art. 43a[^115] Label écologique et management environnemental
 
 <sup>1</sup>
 
@@ -1136,9 +1159,9 @@ Le Conseil fédéral peut édicter des prescriptions sur l’introduction:
 
 <sup>2</sup> Le Conseil fédéral coordonne les enquêtes et les banques de données sur le plan fédéral et cantonal.
 
-<sup>3</sup> Il décide quelles données concernant les substances et les organismes et recueillies en vertu de la législation sur le génie génétique, les denrées alimentaires, les produits thérapeutiques, les produits chimiques et l’agriculture ainsi que sur les épidémies et les épizooties sont communiquées à l’Office.[^117]
+<sup>3</sup> Il décide quelles données concernant les substances et les organismes et recueillies en vertu de la législation sur le génie génétique, les denrées alimentaires, les produits thérapeutiques, les produits chimiques et l’agriculture ainsi que sur les épidémies et les épizooties sont communiquées à l’Office.[^116]
 
-###### Art. 44a[^118] Plans de mesures relatifs aux pollutions atmosphériques
+###### Art. 44a[^117] Plans de mesures relatifs aux pollutions atmosphériques
 
 <sup>1</sup> Lorsque plusieurs sources de pollutions atmosphériques entraînent des atteintes nuisibles ou incommodantes, ou si de telles atteintes sont à prévoir, l’autorité compétente établit dans un délai fixé un plan de mesures à prendre pour réduire ces atteintes ou pour y remédier (plan de mesures).
 
@@ -1146,7 +1169,7 @@ Le Conseil fédéral peut édicter des prescriptions sur l’introduction:
 
 <sup>3</sup> Si le plan prévoit des mesures de la compétence de la Confédération, les cantons présenteront leurs propositions au Conseil fédéral.
 
-###### Art. 45[^119] Contrôles périodiques
+###### Art. 45[^118] Contrôles périodiques
 
 Le Conseil fédéral peut prescrire des contrôles réguliers d’installations telles que chaufferies à mazout, installations d’élimination des déchets ou machines de chantier.
 
@@ -1154,17 +1177,17 @@ Le Conseil fédéral peut prescrire des contrôles réguliers d’installations 
 
 <sup>1</sup> Chacun est tenu de fournir aux autorités les renseignements nécessaires à l’application de la présente loi et, s’il le faut, de procéder à des enquêtes ou de les tolérer.
 
-<sup>2</sup> Le Conseil fédéral ou les cantons peuvent ordonner que des relevés soient établis sur les pollutions atmosphériques, le bruit et les vibrations, sur les déchets et leur élimination ainsi que sur la nature, la quantité et les propriétés des substances et des organismes, que ces relevés soient conservés et qu’ils soient communiqués aux autorités qui le demandent.[^120]
+<sup>2</sup> Le Conseil fédéral ou les cantons peuvent ordonner que des relevés soient établis sur les pollutions atmosphériques, le bruit et les vibrations, sur les déchets et leur élimination ainsi que sur la nature, la quantité et les propriétés des substances et des organismes, que ces relevés soient conservés et qu’ils soient communiqués aux autorités qui le demandent.[^119]
 
-<sup>3</sup> Le Conseil fédéral peut ordonner que des renseignements soient fournis sur des substances ou des organismes qui peuvent constituer une menace pour l’environnement ou qui sont mis dans le commerce pour la première fois.[^121]
+<sup>3</sup> Le Conseil fédéral peut ordonner que des renseignements soient fournis sur des substances ou des organismes qui peuvent constituer une menace pour l’environnement ou qui sont mis dans le commerce pour la première fois.[^120]
 
-###### Art. 47 Secret de fonction[^122]
+###### Art. 47 Secret de fonction[^121]
 
-<sup>1 et <sup>2</sup></sup> …[^123]
+<sup>1 et <sup>2</sup></sup> …[^122]
 
 <sup>3</sup> Toutes les personnes chargées de l’application de la présente loi, de même que les experts ou les membres de commissions et groupes de travail, sont tenus de respecter le secret de fonction.
 
-<sup>4</sup> La communication à une autorité étrangère et à des organisations internationales d’informations confidentielles recueillies dans le cadre de l’exécution de la présente loi n’est autorisée que si elle est prévue par un accord international, par des résolutions d’organisations internationales ou par une loi fédérale.[^124] Le Conseil fédéral règle les compétences et la procédure.[^125]
+<sup>4</sup> La communication à une autorité étrangère et à des organisations internationales d’informations confidentielles recueillies dans le cadre de l’exécution de la présente loi n’est autorisée que si elle est prévue par un accord international, par des résolutions d’organisations internationales ou par une loi fédérale.[^123] Le Conseil fédéral règle les compétences et la procédure.[^124]
 
 ###### Art. 48 Émoluments
 
@@ -1172,7 +1195,7 @@ Le Conseil fédéral peut prescrire des contrôles réguliers d’installations 
 
 <sup>2</sup> Sur le plan fédéral, le montant des émoluments est fixé par le Conseil fédéral et, sur le plan cantonal, par l’autorité compétente selon le droit cantonal.
 
-###### Art. 48a[^126] Projets pilotes
+###### Art. 48a[^125] Projets pilotes
 
 Pour permettre la réalisation de projets pilotes innovants, le Conseil fédéral peut édicter des dispositions dérogatoires à la présente loi pour autant qu’elles soient limitées dans leur portée temporelle, géographique et matérielle et qu’elles soient destinées à acquérir de l’expérience en vue du développement ultérieur de la présente loi et de son exécution.
 
@@ -1180,15 +1203,15 @@ Pour permettre la réalisation de projets pilotes innovants, le Conseil fédéra
 
 ###### Art. 49 Formation et recherche
 
-<sup>1</sup> La Confédération peut encourager la formation et la formation continue des spécialistes qui exercent des activités en lien avec la protection de l’environnement.[^127]
+<sup>1</sup> La Confédération peut encourager la formation et la formation continue des spécialistes qui exercent des activités en lien avec la protection de l’environnement.[^126]
 
-<sup>1bis</sup> En vue d’assurer une offre de cours de qualité élevée, elle peut accorder des subventions à des organisations privées proposant des formations et des formations continues sur l’utilisation des produits phytosanitaires qui contiennent des substances visées à l’art. 29. Le montant des subventions est fonction de l’intérêt que présente pour la Confédération l’accomplissement des tâches concernées ainsi que des moyens financiers dont dispose l’organisation bénéficiaire; il ne peut excéder 50 % des coûts imputables. Les aides financières peuvent aussi être allouées de manière forfaitaire et sont alors fondées sur une estimation des coûts d’une prestation fournie avec efficacité.[^128]
+<sup>1bis</sup> En vue d’assurer une offre de cours de qualité élevée, elle peut accorder des subventions à des organisations privées proposant des formations et des formations continues sur l’utilisation des produits phytosanitaires qui contiennent des substances visées à l’art. 29. Le montant des subventions est fonction de l’intérêt que présente pour la Confédération l’accomplissement des tâches concernées ainsi que des moyens financiers dont dispose l’organisation bénéficiaire; il ne peut excéder 50 % des coûts imputables. Les aides financières peuvent aussi être allouées de manière forfaitaire et sont alors fondées sur une estimation des coûts d’une prestation fournie avec efficacité.[^127]
 
-<sup>2</sup> Elle peut commander et soutenir des travaux de recherche et des évaluations des choix technologiques.[^129]
+<sup>2</sup> Elle peut commander et soutenir des travaux de recherche et des évaluations des choix technologiques.[^128]
 
-<sup>3</sup> Elle peut promouvoir le développement, la certification, la vérification ainsi que l’introduction sur le marché d’installations et de procédés qui permettent de réduire les nuisances à l’environnement dans l’intérêt public. En règle générale, les aides financières ne peuvent excéder 50 % des coûts. Si les résultats des travaux de développement sont utilisés à des fins commerciales, ces aides doivent être remboursées en fonction des bénéfices réalisés. Le Conseil fédéral évalue tous les cinq ans l’effet de ces mesures d’encouragement et présente un rapport aux Chambres fédérales.[^130]
+<sup>3</sup> Elle peut promouvoir le développement, la certification, la vérification ainsi que l’introduction sur le marché d’installations et de procédés qui permettent de réduire les nuisances à l’environnement dans l’intérêt public. En règle générale, les aides financières ne peuvent excéder 50 % des coûts. Si les résultats des travaux de développement sont utilisés à des fins commerciales, ces aides doivent être remboursées en fonction des bénéfices réalisés. Le Conseil fédéral évalue tous les cinq ans l’effet de ces mesures d’encouragement et présente un rapport aux Chambres fédérales.[^129]
 
-###### Art. 49a[^131] Information, conseil et plateformes
+###### Art. 49a[^130] Information, conseil et plateformes
 
 <sup>1</sup>
 
@@ -1199,13 +1222,13 @@ La Confédération peut allouer des aides financières:
 
 <sup>2</sup> Les aides financières ne peuvent excéder 50 % des coûts.
 
-###### Art. 50[^132] Subventions aux mesures de protection le long des routes
+###### Art. 50[^131] Subventions aux mesures de protection le long des routes
 
 <sup>1</sup>
 
 Dans le cadre de l’utilisation du produit net de l’impôt sur les huiles minérales et de la redevance pour l’utilisation des routes nationales, la Confédération participe aux coûts:
 
-- a. des mesures de protection de l’environnement à prendre le long des routes nationales et le long des routes principales qui doivent être aménagées avec l’aide fédérale, conformément aux dispositions de la loi fédérale du 22 mars 1985 concernant l’utilisation de l’impôt sur les huiles minérales à affectation obligatoire (LUMin)[^133]; pour les routes principales, ces subventions font partie intégrante des contributions globales prévues dans la LUMin;
+- a. des mesures de protection de l’environnement à prendre le long des routes nationales et le long des routes principales qui doivent être aménagées avec l’aide fédérale, conformément aux dispositions de la loi fédérale du 22 mars 1985 concernant l’utilisation de l’impôt sur les huiles minérales à affectation obligatoire (LUMin)[^132]; pour les routes principales, ces subventions font partie intégrante des contributions globales prévues dans la LUMin;
 - b. des mesures de protection contre le bruit et d’isolation acoustique à prendre lors de l’assainissement des autres routes, sur la base de conventions-programmes conclues avec les cantons; le montant des subventions est fixé en fonction de l’efficacité des mesures.
 
 <sup>2</sup> Les cantons présentent à la Confédération un rapport sur l’utilisation des subventions versées pour des mesures de protection de l’environnement à prendre le long des routes principales qui doivent être aménagées avec l’aide fédérale et le long des autres routes.
@@ -1214,9 +1237,9 @@ Dans le cadre de l’utilisation du produit net de l’impôt sur les huiles min
 
 La Confédération peut allouer des subventions pour la construction et l’équipement des installations de mesurage, de contrôle et de surveillance qu’exige l’application de la présente loi, lorsque ces installations servent à plusieurs cantons.
 
-###### Art. 52[^134]
+###### Art. 52[^133]
 
-###### Art. 53[^135] Coopération internationale en faveur de la protection de l’environnement
+###### Art. 53[^134] Coopération internationale en faveur de la protection de l’environnement
 
 <sup>1</sup>
 
@@ -1227,13 +1250,13 @@ La Confédération peut accorder des contributions:
 - c. au financement des secrétariats des conventions internationales en faveur de l’environnement dont le siège permanent est en Suisse;
 - d. à des fonds de soutien aux pays en développement et en transition, aux fins de la mise en œuvre de conventions internationales en faveur de l’environnement.
 
-<sup>2</sup> Les contributions mentionnées à l’al. 1, let. d, sont allouées sous forme de crédits d’engagement accordés pour plusieurs années.[^136]
+<sup>2</sup> Les contributions mentionnées à l’al. 1, let. d, sont allouées sous forme de crédits d’engagement accordés pour plusieurs années.[^135]
 
 <sup>3</sup> Le Conseil fédéral veille à l’emploi efficace des ressources allouées en vertu de la présente loi et en rend compte à l’Assemblée fédérale.
 
 ## Chapitre 3 Procédure
 
-### Section 1[^137] Communication électronique dans les procédures administratives
+### Section 1[^136] Communication électronique dans les procédures administratives
 
 ###### Art. 53a
 
@@ -1246,15 +1269,15 @@ Le Conseil fédéral peut prescrire que les parties procèdent, par voie électr
 
 <sup>2</sup> Lorsqu’un écrit dont la signature est prescrite par la loi est déposé par voie électronique, le Conseil fédéral peut reconnaître, en lieu et place de la signature électronique qualifiée, une autre forme de confirmation des données par la partie qui les transmet.
 
-### Section 1a[^138] Voies de droit[^139]
+### Section 1a[^137] Voies de droit[^138]
 
-###### Art. 54[^140] …[^141]
+###### Art. 54[^139] …[^140]
 
 La procédure de recours est régie par les dispositions générales de la procédure fédérale.
 
-### Section 2 Recours des organisations contre les décisions concernant des installations[^142]
+### Section 2 Recours des organisations contre les décisions concernant des installations[^141]
 
-###### Art. 55[^143] Organisations ayant qualité pour recourir
+###### Art. 55[^142] Organisations ayant qualité pour recourir
 
 <sup>1</sup>
 
@@ -1271,15 +1294,15 @@ Une organisation de protection de l’environnement a qualité pour recourir con
 
 <sup>5</sup> Les organisations peuvent habiliter leurs structures cantonales et régionales, lorsqu’elles sont indépendantes sur le plan juridique, à faire opposition de manière générale et à faire recours dans des cas particuliers, pour leur champ d’activité local.
 
-###### Art. 55a[^144] Notification de la décision
+###### Art. 55a[^143] Notification de la décision
 
 <sup>1</sup> L’autorité notifie aux organisations ses décisions au sens de l’art. 55, al. 1, par écrit ou les publie dans la Feuille fédérale ou dans l’organe officiel du canton.
 
 <sup>2</sup> Lorsque le droit fédéral ou cantonal prévoit une procédure d’opposition, la demande doit également être publiée conformément à l’al. 1.
 
-###### Art. 55b[^145] Perte de la qualité pour recourir
+###### Art. 55b[^144] Perte de la qualité pour recourir
 
-<sup>1</sup> Les organisations qui n’ont pas formé de recours ne peuvent intervenir comme parties dans la suite de la procédure que si une modification de la décision leur porte atteinte. En cas d’expropriation, la loi fédérale du 20 juin 1930 sur l’expropriation[^146] est applicable.
+<sup>1</sup> Les organisations qui n’ont pas formé de recours ne peuvent intervenir comme parties dans la suite de la procédure que si une modification de la décision leur porte atteinte. En cas d’expropriation, la loi fédérale du 20 juin 1930 sur l’expropriation[^145] est applicable.
 
 <sup>2</sup> Si une organisation n’a pas participé à une procédure d’opposition prévue par le droit fédéral ou le droit cantonal, elle ne peut plus former de recours.
 
@@ -1287,9 +1310,9 @@ Une organisation de protection de l’environnement a qualité pour recourir con
 
 <sup>4</sup> Les al. 2 et 3 s’appliquent également aux oppositions et recours formés contre des plans d’affectation en vertu du droit cantonal.
 
-###### Art. 55c[^147] Accords entre requérants et organisations
+###### Art. 55c[^146] Accords entre requérants et organisations
 
-<sup>1</sup> Un accord conclu entre un requérant et une organisation concernant des engagements relevant du droit public a uniquement valeur de proposition commune à l’endroit de l’autorité. Celle-ci le prend en considération dans sa décision pour autant qu’aucun vice ne soit constaté au sens de l’art. 49 de la loi fédérale du 20 décembre 1968 sur la procédure administrative[^148].
+<sup>1</sup> Un accord conclu entre un requérant et une organisation concernant des engagements relevant du droit public a uniquement valeur de proposition commune à l’endroit de l’autorité. Celle-ci le prend en considération dans sa décision pour autant qu’aucun vice ne soit constaté au sens de l’art. 49 de la loi fédérale du 20 décembre 1968 sur la procédure administrative[^147].
 
 <sup>2</sup>
 
@@ -1301,15 +1324,15 @@ Les accords entre requérants et organisations qui portent sur des prestations, 
 
 <sup>3</sup> L’autorité de recours n’entre pas en matière sur un recours si celui-ci est abusif ou si l’organisation a émis des prétentions à des prestations illicites au sens de l’al. 2.
 
-###### Art. 55d[^149] Début des travaux avant la fin de la procédure
+###### Art. 55d[^148] Début des travaux avant la fin de la procédure
 
 Les travaux peuvent être entrepris avant la fin de la procédure, pour autant que l’issue de cette dernière ne puisse avoir d’incidence sur ces travaux.
 
-###### Art. 55e[^150] Frais de procédure
+###### Art. 55e[^149] Frais de procédure
 
 L’organisation qui succombe supporte les frais de la procédure de recours auprès des autorités fédérales.
 
-### Section 3[^151] Recours des organisations contre des autorisations concernant des organismes
+### Section 3[^150] Recours des organisations contre des autorisations concernant des organismes
 
 ###### Art. 55f
 
@@ -1324,15 +1347,15 @@ Une organisation de protection de l’environnement a qualité pour recourir con
 
 <sup>3</sup> Les art. 55*a* et 55*b*, al. 1 et 2, sont applicables.
 
-### Section 4 Recours des autorités et des communes, expropriation, frais résultant de mesures de sécurité ou du rétablissement de l’état antérieur[^152]
+### Section 4 Recours des autorités et des communes, expropriation, frais résultant de mesures de sécurité ou du rétablissement de l’état antérieur[^151]
 
 ###### Art. 56 Droit de recours des autorités
 
-<sup>1</sup> L’Office est habilité à user de toutes les voies de recours prévues par le droit fédéral et le droit cantonal contre les décisions rendues par des autorités cantonales en application de la présente loi ou de ses dispositions d’exécution.[^153]
+<sup>1</sup> L’Office est habilité à user de toutes les voies de recours prévues par le droit fédéral et le droit cantonal contre les décisions rendues par des autorités cantonales en application de la présente loi ou de ses dispositions d’exécution.[^152]
 
 <sup>2</sup> Les cantons ont le même droit de recours lorsque des atteintes émanant d’un canton voisin affectent leur territoire.
 
-<sup>3</sup> …[^154]
+<sup>3</sup> …[^153]
 
 ###### Art. 57 Droit de recours des communes
 
@@ -1340,17 +1363,17 @@ Les communes sont habilitées à user des moyens de recours prévus par le droit
 
 ###### Art. 58 Expropriation
 
-<sup>1</sup> Si l’exécution de la présente loi l’exige, la Confédération et les cantons peuvent exercer le droit d’expropriation ou le conférer à des tiers.[^155]
+<sup>1</sup> Si l’exécution de la présente loi l’exige, la Confédération et les cantons peuvent exercer le droit d’expropriation ou le conférer à des tiers.[^154]
 
-<sup>2</sup> Les cantons peuvent, dans leurs dispositions d’exécution, déclarer applicable la loi fédérale du 20 juin 1930 sur l’expropriation[^156]. Ils prévoient que le gouvernement cantonal statue sur les oppositions non réglées.[^157]
+<sup>2</sup> Les cantons peuvent, dans leurs dispositions d’exécution, déclarer applicable la loi fédérale du 20 juin 1930 sur l’expropriation[^155]. Ils prévoient que le gouvernement cantonal statue sur les oppositions non réglées.[^156]
 
-<sup>3</sup> La législation fédérale sur l’expropriation est applicable lorsqu’il s’agit d’ouvrages situés sur le territoire de plusieurs cantons.[^158] Le Département fédéral de l’environnement, des transports, de l’énergie et de la communication statue sur l’expropriation.
+<sup>3</sup> La législation fédérale sur l’expropriation est applicable lorsqu’il s’agit d’ouvrages situés sur le territoire de plusieurs cantons.[^157] Le Département fédéral de l’environnement, des transports, de l’énergie et de la communication statue sur l’expropriation.
 
-###### Art. 58a[^159] Frais résultant de mesures de sécurité ou du rétablissement de l’état antérieur
+###### Art. 58a[^158] Frais résultant de mesures de sécurité ou du rétablissement de l’état antérieur
 
 Les frais provoqués par des mesures que les autorités prennent pour empêcher une atteinte imminente, ainsi que pour en déterminer l’existence et y remédier, sont mis à la charge de celui qui en est la cause.
 
-### Section 5[^160] Systèmes d’information et de documentation
+### Section 5[^159] Systèmes d’information et de documentation
 
 ###### Art. 59
 
@@ -1369,11 +1392,11 @@ L’Office peut accorder aux organes et personnes suivants l’accès aux systè
 
 <sup>4</sup> Les organes et personnes visés à l’al. 3 peuvent consulter et traiter les données personnelles enregistrées dans les systèmes d’information et de documentation pour autant que cela soit nécessaire à l’accomplissement de leurs tâches et au respect des obligations prévues par la présente loi. La consultation et le traitement des données personnelles sensibles concernant des poursuites ou des sanctions pénales et administratives est réservée aux organes et personnes visés à l’al. 3, let. a, b et d.
 
-# Titre 4[^161] Responsabilité civile
+# Titre 4[^160] Responsabilité civile
 
-###### Art. 59a Dispositions générales[^162]
+###### Art. 59a Dispositions générales[^161]
 
-<sup>1</sup> Le détenteur d’une entreprise ou d’une installation qui présente un danger particulier pour l’environnement répond des dommages résultant des atteintes que la réalisation de ce danger entraîne. En cas de dommage dû à l’utilisation d’organismes pathogènes, l’art. 59*a*<sup>bis</sup> est applicable.[^163]
+<sup>1</sup> Le détenteur d’une entreprise ou d’une installation qui présente un danger particulier pour l’environnement répond des dommages résultant des atteintes que la réalisation de ce danger entraîne. En cas de dommage dû à l’utilisation d’organismes pathogènes, l’art. 59*a*<sup>bis</sup> est applicable.[^162]
 
 <sup>2</sup>
 
@@ -1382,17 +1405,17 @@ Présentent en règle générale un danger particulier pour l’environnement, n
 - a. celles que le Conseil fédéral soumet aux prescriptions d’exécution selon l’art. 10 en raison des substances, des organismes ou des déchets qu’elles utilisent;
 - b. celles qui servent à éliminer les déchets;
 - c. celles dans lesquelles sont utilisés des liquides pouvant altérer les eaux;
-- d.[^164] celles qui détiennent des substances dont l’utilisation est soumise à autorisation par le Conseil fédéral, ou pour lesquelles le Conseil fédéral édicte d’autres prescriptions particulières pour protéger l’environnement.
+- d.[^163] celles qui détiennent des substances dont l’utilisation est soumise à autorisation par le Conseil fédéral, ou pour lesquelles le Conseil fédéral édicte d’autres prescriptions particulières pour protéger l’environnement.
 
 <sup>3</sup> Est libéré de cette responsabilité, celui qui prouve que le dommage est dû à la force majeure ou à une faute grave du lésé ou d’un tiers.
 
-<sup>4</sup> Les art. 42 à 47 et 49 à 53 du code des obligations[^165] sont applicables.[^166]
+<sup>4</sup> Les art. 42 à 47 et 49 à 53 du code des obligations[^164] sont applicables.[^165]
 
 <sup>5</sup> La réserve prévue à l’art. 3 est applicable aux dispositions sur la responsabilité civile contenues dans d’autres lois fédérales.
 
 <sup>6</sup> La Confédération, les cantons et les communes sont également responsables aux termes des al. 1 à 5.
 
-###### Art. 59a<sup>bis</sup>[^167] Organismes pathogènes
+###### Art. 59a<sup>bis</sup>[^166] Organismes pathogènes
 
 <sup>1</sup> Toute personne soumise au régime de la notification ou de l’autorisation qui utilise des organismes pathogènes en milieu confiné, qui dissémine de tels organismes dans l’environnement à titre expérimental ou qui les met dans le commerce sans autorisation, répond des dommages résultant de cette utilisation.
 
@@ -1400,7 +1423,7 @@ Présentent en règle générale un danger particulier pour l’environnement, n
 
 Si la mise dans le commerce autorisée d’organismes pathogènes cause un dommage aux exploitants agricoles ou forestiers ou aux consommateurs des produits de ces exploitants, le titulaire de l’autorisation est seul à répondre du dommage si ces organismes:
 
-- a. sont contenus dans des moyens de production[^168] de l’agriculture ou de l’économie forestière[^169];
+- a. sont contenus dans des moyens de production[^167] de l’agriculture ou de l’économie forestière[^168];
 - b. sont issus de ces matières auxiliaires.
 
 <sup>3</sup> En cas de responsabilité au sens de l’al. 2, l’action récursoire contre les personnes ayant utilisé ces organismes de manière inadéquate ou ayant contribué de toute autre manière à la réalisation ou à l’aggravation du dommage est réservée.
@@ -1425,7 +1448,7 @@ Un organisme pathogène est considéré comme défectueux lorsqu’il n’offre 
 
 <sup>10</sup> Celui qui apporte la preuve que le dommage est dû à la force majeure ou à une faute grave du lésé ou d’un tiers est déchargé de sa responsabilité.
 
-<sup>11</sup> Les art. 42 à 47 et 49 à 53 du code des obligations[^170] sont applicables.
+<sup>11</sup> Les art. 42 à 47 et 49 à 53 du code des obligations[^169] sont applicables.
 
 <sup>12</sup> La Confédération, les cantons et les communes sont également responsables aux termes des al. 1 à 12.
 
@@ -1433,15 +1456,15 @@ Un organisme pathogène est considéré comme défectueux lorsqu’il n’offre 
 
 Afin de protéger la partie lésée, le Conseil fédéral peut:
 
-- a.[^171] obliger les détenteurs de certaines entreprises ou installations ainsi que les personnes soumises au régime de la notification ou de l’autorisation qui utilisent des organismes pathogènes à fournir des garanties, sous la forme d’une assurance ou d’une autre manière, pour couvrir leur responsabilité civile;
+- a.[^170] obliger les détenteurs de certaines entreprises ou installations ainsi que les personnes soumises au régime de la notification ou de l’autorisation qui utilisent des organismes pathogènes à fournir des garanties, sous la forme d’une assurance ou d’une autre manière, pour couvrir leur responsabilité civile;
 - b. fixer l’étendue et la durée de cette garantie ou déléguer cette tâche à l’autorité, qui statuera cas par cas;
 - c. obliger le garant à notifier à l’autorité d’exécution l’existence, la suspension et la cessation de la garantie;
 - d. prévoir que la garantie ne sera suspendue ou ne cessera que 60 jours après la réception de la notification;
 - e. prévoir que la propriété du bien-fonds sur lequel la décharge contrôlée est sise sera transférée au canton après la fermeture de celle-ci, et régler la question de l’indemnisation.
 
-###### Art. 59c[^172] Prescription
+###### Art. 59c[^171] Prescription
 
-<sup>1</sup> La prescription des actions en réparation du dommage est régie par l’art. 60 du code des obligations[^173].
+<sup>1</sup> La prescription des actions en réparation du dommage est régie par l’art. 60 du code des obligations[^172].
 
 <sup>2</sup>
 
@@ -1450,39 +1473,39 @@ Si le dommage est dû à l’utilisation d’organismes pathogènes, les actions
 - a. l’événement dommageable s’est produit ou a cessé de se produire dans l’entreprise ou l’installation ou
 - b. les organismes pathogènes ont été mis dans le commerce.
 
-###### Art. 59d[^174] Prescription de l’action récursoire
+###### Art. 59d[^173] Prescription de l’action récursoire
 
 L’action récursoire se prescrit selon l’art. 59*c*. Le délai de trois ans court à partir du jour où la réparation a été complètement exécutée et où l’identité de la personne civilement coresponsable est connue.
 
-# Titre 5[^175] Dispositions pénales[^176]
+# Titre 5[^174] Dispositions pénales[^175]
 
-###### Art. 60 Crimes et délits[^177]
+###### Art. 60 Crimes et délits[^176]
 
 <sup>1</sup>
 
-Sera puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire quiconque, intentionnellement:[^178]
+Sera puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire quiconque, intentionnellement:[^177]
 
 - a. aura omis de prendre les mesures de sécurité arrêtées en vue de la protection contre les catastrophes ou aura recouru à des entreposages ou à des procédés de fabrication interdits (art. 10);
 - b. aura mis dans le commerce des substances pour des utilisations dont il savait ou devait savoir qu’elles pouvaient constituer une menace pour l’environnement ou, indirectement, pour l’homme (art. 26);
 - c. aura mis dans le commerce des substances sans informer le preneur des propriétés qui peuvent avoir un effet sur l’environnement (art. 27, al. 1, let. a) ou sans communiquer au preneur les instructions relatives à leur utilisation (art. 27, al. 1, let. b);
 - d. aura utilisé contrairement aux instructions, des substances de manière telle qu’elles-mêmes, leurs dérivés ou leurs déchets pouvaient constituer une menace pour l’environnement ou, indirectement pour l’homme (art. 28);
-- e.[^179] aura contrevenu aux prescriptions sur les substances et les organismes (art. 29, 29*b*, al. 2, 29*f*, 30*a*, let. b, et 34, al. 1);
-- f.[^180] aura utilisé des organismes d’une manière qui contrevenait aux principes définis à l’art. 29*a*, al. 1;
-- g.[^181] aura omis de prendre toutes les mesures de confinement nécessaires lors de l’utilisation d’organismes pathogènes (art. 29*b*, al. 1);
-- h.[^182] aura, sans autorisation, disséminé à titre expérimental des organismes pathogènes dans l’environnement ou mis de tels organismes dans le commerce en vue d’une utilisation dans l’environnement (art. 29*c*, al. 1, et 29*d*, al. 3 et 4);
-- i.[^183] aura mis dans le commerce des organismes dont il savait ou devait savoir que certaines utilisations contreviendraient aux principes définis à l’art. 29*a*, al. 1 (art. 29*d*, al. 1);
-- j.[^184] aura mis dans le commerce des organismes sans fournir au preneur les informations et instructions nécessaires (art. 29*e*, al. 1);
-- k.[^185] aura utilisé des organismes sans observer les instructions (art. 29*e*, al. 2);
-- l.[^186] …
+- e.[^178] aura contrevenu aux prescriptions sur les substances et les organismes (art. 29, 29*b*, al. 2, 29*f*, 30*a*, let. b, et 34, al. 1);
+- f.[^179] aura utilisé des organismes d’une manière qui contrevenait aux principes définis à l’art. 29*a*, al. 1;
+- g.[^180] aura omis de prendre toutes les mesures de confinement nécessaires lors de l’utilisation d’organismes pathogènes (art. 29*b*, al. 1);
+- h.[^181] aura, sans autorisation, disséminé à titre expérimental des organismes pathogènes dans l’environnement ou mis de tels organismes dans le commerce en vue d’une utilisation dans l’environnement (art. 29*c*, al. 1, et 29*d*, al. 3 et 4);
+- i.[^182] aura mis dans le commerce des organismes dont il savait ou devait savoir que certaines utilisations contreviendraient aux principes définis à l’art. 29*a*, al. 1 (art. 29*d*, al. 1);
+- j.[^183] aura mis dans le commerce des organismes sans fournir au preneur les informations et instructions nécessaires (art. 29*e*, al. 1);
+- k.[^184] aura utilisé des organismes sans observer les instructions (art. 29*e*, al. 2);
+- l.[^185] …
 - m. aura aménagé ou exploité une décharge sans autorisation (art. 30*e*, al. 2);
 - n. n’aura pas désigné comme tels les déchets spéciaux pour la remise (art. 30*f*, al. 2, let. a) ou aura remis de tels déchets à une entreprise non titulaire d’une autorisation (art. 30*f,* al. 2, let. b);
-- o.[^187] aura pris en charge sans autorisation des déchets spéciaux ou fait procéder à l’importation ou à l’exportation sans autorisation de déchets spéciaux (art. 30*f*, al. 2, let. c et d);
+- o.[^186] aura pris en charge sans autorisation des déchets spéciaux ou fait procéder à l’importation ou à l’exportation sans autorisation de déchets spéciaux (art. 30*f*, al. 2, let. c et d);
 - p. aura enfreint les prescriptions sur les mouvements de déchets spéciaux (art. 30*f*, al. 1);
-- q.[^188] aura enfreint les prescriptions sur les déchets (art. 30*a*, let. b);
-- r.[^189] aura enfreint les prescriptions sur la première mise sur le marché de bois ou de produits dérivés du bois ou d’autres matières premières ou produits définis par le Conseil fédéral en vertu de l’art. 35*e*, al. 3 (art. 35*e* et 35*f*, al. 1 et 2, let. a);
-- s.[^190] aura enfreint les prescriptions sur la conception de produits et d’emballages respectueuse des ressources (art. 35*i*, al. 1);
-- t.[^191] aura mis sur le marché des combustibles ou carburants renouvelables qui ne répondent pas aux critères écologiques de l’art. 35*d*, al. 1 ou 4, ou qui aura fourni à ce propos des indications fausses ou incomplètes;
-- u.[^192] aura contrevenu à l’interdiction prévue à l’art. 35*d*, al. 2.
+- q.[^187] aura enfreint les prescriptions sur les déchets (art. 30*a*, let. b);
+- r.[^188] aura enfreint les prescriptions sur la première mise sur le marché de bois ou de produits dérivés du bois ou d’autres matières premières ou produits définis par le Conseil fédéral en vertu de l’art. 35*e*, al. 3 (art. 35*e* et 35*f*, al. 1 et 2, let. a);
+- s.[^189] aura enfreint les prescriptions sur la conception de produits et d’emballages respectueuse des ressources (art. 35*i*, al. 1);
+- t.[^190] aura mis sur le marché des combustibles ou carburants renouvelables qui ne répondent pas aux critères écologiques de l’art. 35*d*, al. 1 ou 4, ou qui aura fourni à ce propos des indications fausses ou incomplètes;
+- u.[^191] aura contrevenu à l’interdiction prévue à l’art. 35*d*, al. 2.
 
 <sup>1bis</sup>
 
@@ -1490,17 +1513,17 @@ En cas de circonstances aggravantes, la peine sera une peine privative de libert
 
 - a. aura provoqué une grave mise en danger de l’homme ou de l’environnement;
 - b. aura été commise par métier, ou
-- c. aura été le fait d’un auteur agissant en qualité d’affilié à une bande formée pour commettre de façon systématique des infractions à la présente loi.[^193]
+- c. aura été le fait d’un auteur agissant en qualité d’affilié à une bande formée pour commettre de façon systématique des infractions à la présente loi.[^192]
 
-<sup>2</sup> Si l’auteur a agi par négligence, la peine sera une peine pécuniaire de 180 jours-amende au plus.[^194]
+<sup>2</sup> Si l’auteur a agi par négligence, la peine sera une peine pécuniaire de 180 jours-amende au plus.[^193]
 
-<sup>3</sup> L’OFDF poursuit et juge les délits visés à l’al. 1, let. t et u.[^195]
+<sup>3</sup> L’OFDF poursuit et juge les délits visés à l’al. 1, let. t et u.[^194]
 
 ###### Art. 61 Contraventions
 
 <sup>1</sup>
 
-Sera puni d’une amende de 20 000 francs au plus quiconque, intentionnellement:[^196]
+Sera puni d’une amende de 20 000 francs au plus quiconque, intentionnellement:[^195]
 
 - a. aura enfreint des limitations d’émissions édictées en vertu de la présente loi (art. 12 et 34, al. 1);
 - b. ne se sera pas conformé aux décisions relatives aux assainissements (art. 16 et 32*c*, al. 1);
@@ -1509,22 +1532,22 @@ Sera puni d’une amende de 20 000 francs au plus quiconque, intentionnellement:
 - e. aura utilisé des substances non accompagnées d’informations ou d’instructions de manière telle que ces substances, leurs dérivés ou leurs déchets pouvaient constituer une menace pour l’environnement ou, indirectement, pour l’homme (art. 28);
 - f. aura incinéré des déchets ailleurs que dans des installations d’élimination (art. 30*c*, al. 2);
 - g. aura stocké définitivement des déchets ailleurs qu’en décharge contrôlée autorisée (art. 30*e*, al. 1);
-- h.[^197] aura contrevenu à l’obligation de communiquer à l’autorité les activités liées aux déchets (art. 32*b*, al. 2 et 3);
-- i.[^198] aura enfreint les prescriptions sur les déchets (art. 30*a*, let. a et c, 30*b*, 30*c*, al. 3, 30*d*, 30*h*, al. 1, 31*b*, al. 3, 32*a*<sup>bis</sup>, 32*b*, al. 4, et 32*e*, al. 1 à 2<sup>bis</sup>);
-- j.[^199] aura enfreint les prescriptions sur la construction respectueuse des ressources (art. 35*j*, al. 1);
+- h.[^196] aura contrevenu à l’obligation de communiquer à l’autorité les activités liées aux déchets (art. 32*b*, al. 2 et 3);
+- i.[^197] aura enfreint les prescriptions sur les déchets (art. 30*a*, let. a et c, 30*b*, 30*c*, al. 3, 30*d*, 30*h*, al. 1, 31*b*, al. 3, 32*a*<sup>bis</sup>, 32*b*, al. 4, et 32*e*, al. 1 à 2<sup>bis</sup>);
+- j.[^198] aura enfreint les prescriptions sur la construction respectueuse des ressources (art. 35*j*, al. 1);
 - k. aura enfreint les prescriptions sur les mouvements d’autres déchets (art. 30*g*, al. 1);
 - l. n’aura pas garanti la couverture des frais résultant de la fermeture et de l’assainissement d’une décharge contrôlée ainsi que des travaux ultérieurs (art. 32*b*, al. 1);
 - m. aura enfreint les prescriptions sur les atteintes physiques et l’utilisation des sols (art. 33, al. 2, et 34, al. 1 et 2) ainsi que sur les mesures visant à réduire les atteintes aux sols (art. 34, al. 3);
-- m<sup>bis</sup>.[^200] aura enfreint les prescriptions sur la traçabilité du bois ou des produits dérivés du bois ou d’autres matières premières ou produits définis par le Conseil fédéral en vertu de l’art. 35*e*, al. 3, pour lesquels une obligation de documenter a été introduite (art. 35*g*, al. 1);
-- n. aura enfreint les prescriptions sur la mise sur le marché d’installations fabriquées en série[^201] (art. 40);
+- m<sup>bis</sup>.[^199] aura enfreint les prescriptions sur la traçabilité du bois ou des produits dérivés du bois ou d’autres matières premières ou produits définis par le Conseil fédéral en vertu de l’art. 35*e*, al. 3, pour lesquels une obligation de documenter a été introduite (art. 35*g*, al. 1);
+- n. aura enfreint les prescriptions sur la mise sur le marché d’installations fabriquées en série[^200] (art. 40);
 - o. aura refusé de donner des renseignements ou fait de fausses déclarations à l’autorité compétente (art. 46);
-- p.[^202] aura enfreint les prescriptions sur la couverture de la responsabilité civile (art. 59*b*).
+- p.[^201] aura enfreint les prescriptions sur la couverture de la responsabilité civile (art. 59*b*).
 
 <sup>2</sup> Si l’auteur a agi par négligence, la peine sera l’amende.
 
 <sup>3</sup> La tentative et la complicité sont punissables.
 
-###### Art. 61a[^203] Soustraction à une taxe d’incitation
+###### Art. 61a[^202] Soustraction à une taxe d’incitation
 
 <sup>1</sup> Est puni d’une amende pouvant atteindre le quintuple de la valeur de l’avantage illicite quiconque, intentionnellement, se procure ou procure à un tiers un avantage fiscal illicite relatif à l’acquittement d’une taxe visée à l’art. 35*a*, notamment en se soustrayant à la taxe ou en obtenant, de manière illicite, une exemption, une bonification ou un remboursement de la taxe.
 
@@ -1536,7 +1559,7 @@ Sera puni d’une amende de 20 000 francs au plus quiconque, intentionnellement:
 
 <sup>5</sup> L’autorité de poursuite et de jugement est l’OFDF.
 
-###### Art. 61b[^204] Mise en péril d’une taxe d’incitation
+###### Art. 61b[^203] Mise en péril d’une taxe d’incitation
 
 <sup>1</sup>
 
@@ -1557,11 +1580,11 @@ Est puni d’une amende de 30 000 francs au plus quiconque, intentionnellement:
 
 ###### Art. 62 Application du droit pénal administratif
 
-<sup>1</sup> Les art. 6 et 7 de la loi fédérale du 22 mars 1974 sur le droit pénal administratif[^205] s’appliquent aux infractions à la présente loi.
+<sup>1</sup> Les art. 6 et 7 de la loi fédérale du 22 mars 1974 sur le droit pénal administratif[^204] s’appliquent aux infractions à la présente loi.
 
-<sup>2</sup> Les autres dispositions de la loi sur le droit pénal administratif s’appliquent en outre aux infractions visées aux art. 61*a* et 61*b*.[^206]
+<sup>2</sup> Les autres dispositions de la loi sur le droit pénal administratif s’appliquent en outre aux infractions visées aux art. 61*a* et 61*b*.[^205]
 
-###### Art. 62a[^207] Assistance administrative
+###### Art. 62a[^206] Assistance administrative
 
 <sup>1</sup>
 
@@ -1579,9 +1602,9 @@ Les autorités suivantes se prêtent mutuellement assistance et se communiquent 
 
 <sup>3</sup> Les dispositions fédérales et cantonales allant au-delà de la présente loi sont réservées.
 
-# Titre 6[^208] Dispositions finales
+# Titre 6[^207] Dispositions finales
 
-###### Art. 63[^209]
+###### Art. 63[^208]
 
 ###### Art. 64 Adaptation d’ordonnances de la Confédération
 
@@ -1591,15 +1614,15 @@ Lorsqu’elles ne sont pas conformes aux dispositions de la présente loi, les p
 
 <sup>1</sup> Tant que le Conseil fédéral n’aura pas fait expressément usage de sa compétence d’édicter des ordonnances, les cantons peuvent, après en avoir référé au Département fédéral de l’environnement, des transports, de l’énergie et de la communication, édicter leurs propres prescriptions dans les limites de la présente loi.
 
-<sup>2</sup> Les cantons ne peuvent fixer de nouvelles valeurs d’immission, d’alarme ou de planification, ni arrêter de nouvelles dispositions sur l’évaluation de la conformité d’installations fabriquées en série et sur l’utilisation de substances ou d’organismes.[^210] Les prescriptions cantonales existantes ont effet jusqu’à l’entrée en vigueur de prescriptions correspondantes du Conseil fédéral.
+<sup>2</sup> Les cantons ne peuvent fixer de nouvelles valeurs d’immission, d’alarme ou de planification, ni arrêter de nouvelles dispositions sur l’évaluation de la conformité d’installations fabriquées en série et sur l’utilisation de substances ou d’organismes.[^209] Les prescriptions cantonales existantes ont effet jusqu’à l’entrée en vigueur de prescriptions correspondantes du Conseil fédéral.
 
-###### Art. 65a[^211] Disposition transitoire de la modification du 27 septembre 2024
+###### Art. 65a[^210] Disposition transitoire de la modification du 27 septembre 2024
 
-Les demandes d’indemnités pour les coûts des mesures prévues à l’art. 32*e*<sup>bis</sup>, al. 3, 4, let. a, 5 et 12, sont, en dérogation à l’art. 36 de la loi du 5 octobre 1990 sur les subventions[^212], évaluées selon le droit en vigueur au moment du dépôt de la demande si les mesures ont commencé à être mises en œuvre ou ont été achevées avant l’entrée en vigueur de la modification du 27 septembre 2024. Elles doivent être déposées auprès de l’Office deux ans au plus tard après l’entrée en vigueur de cette modification.
+Les demandes d’indemnités pour les coûts des mesures prévues à l’art. 32*e*<sup>bis</sup>, al. 3, 4, let. a, 5 et 12, sont, en dérogation à l’art. 36 de la loi du 5 octobre 1990 sur les subventions[^211], évaluées selon le droit en vigueur au moment du dépôt de la demande si les mesures ont commencé à être mises en œuvre ou ont été achevées avant l’entrée en vigueur de la modification du 27 septembre 2024. Elles doivent être déposées auprès de l’Office deux ans au plus tard après l’entrée en vigueur de cette modification.
 
 ###### Art. 66 Modification de lois fédérales
 
-…[^213]
+…[^212]
 
 ###### Art. 67 Délai référendaire et entrée en vigueur
 
@@ -1607,7 +1630,7 @@ Les demandes d’indemnités pour les coûts des mesures prévues à l’art. 32
 
 <sup>2</sup> Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur: 1<sup>er</sup> janvier 1985[^214]
+Date de l’entrée en vigueur: 1<sup>er</sup> janvier 1985[^213]
 
 [^1]: RS 101
 [^2]: Nouvelle teneur selon le ch. II 1 de la LF du 19 mars 2010, en vigueur depuis le 1er août 2010 (RO 2010 3233; FF 2009 4887).
@@ -1641,185 +1664,184 @@ Date de l’entrée en vigueur: 1<sup>er</sup> janvier 1985[^214]
 [^30]: RS 172.021
 [^31]: Introduit par le ch. I de la LF du 15 mars 2024, en vigueur depuis le 1er janv. 2025 (RO 2024 648; FF 2023 13, 437).
 [^32]: Nouvelle teneur selon le ch. I 10 de la LF du 17 mars 2017 sur le programme de stabilisation 2017-2019, en vigueur depuis le 1er janv. 2018 (RO 2017 5205; FF 2016 4519).
-[^33]: Nouvelle teneur selon le ch. I de la LF du 21 déc. 1995, en vigueur depuis le 1er juil. 1997 (RO 1997 1155; FF 1993 II 1337).
-[^34]: Nouvelle teneur selon le ch. I de la LF du 21 déc. 1995, en vigueur depuis le 1er juil. 1997 (RO 1997 1155; FF 1993 II 1337).
-[^35]: Phrase introduite par le ch. I de la LF du 21 déc. 1995, en vigueur depuis le 1er juil. 1997 (RO 1997 1155; FF 1993 II 1337).
+[^33]: Nouvelle teneur selon le ch. I de la LF du 27 sept. 2024, en vigueur depuis le 1er avr. 2026 (RO 2025 178; 2026 113; FF 2023 239).
+[^34]: Nouvelle teneur selon le ch. I de la LF du 27 sept. 2024, en vigueur depuis le 1er avr. 2026 (RO 2025 178; 2026 113; FF 2023 239).
+[^35]: Nouvelle teneur selon le ch. I de la LF du 21 déc. 1995, en vigueur depuis le 1er juil. 1997 (RO 1997 1155; FF 1993 II 1337).
 [^36]: Nouvelle teneur selon le ch. I de la LF du 21 déc. 1995, en vigueur depuis le 1er juil. 1997 (RO 1997 1155; FF 1993 II 1337).
 [^37]: Nouvelle teneur selon le ch. I de la LF du 21 déc. 1995, en vigueur depuis le 1er juil. 1997 (RO 1997 1155; FF 1993 II 1337).
 [^38]: Nouvelle teneur selon le ch. I de la LF du 21 déc. 1995, en vigueur depuis le 1er juil. 1997 (RO 1997 1155; FF 1993 II 1337).
-[^39]: Nouvelle teneur selon le ch. I de la LF du 21 déc. 1995, en vigueur depuis le 1er juil. 1997 (RO 1997 1155; FF 1993 II 1337).
-[^40]: Nouvelle teneur selon l’annexe ch. II 2 de la LF du 15 déc. 2000 sur les produits chimiques, en vigueur depuis le 1er août 2005 (RO 2004 4763, 2005 2293; FF 2000 623).
+[^39]: Nouvelle teneur selon l’annexe ch. II 2 de la LF du 15 déc. 2000 sur les produits chimiques, en vigueur depuis le 1er août 2005 (RO 2004 4763, 2005 2293; FF 2000 623).
+[^40]: Nouvelle teneur selon le ch. I de la LF du 21 déc. 1995, en vigueur depuis le 1er juil. 1997 (RO 1997 1155; FF 1993 II 1337).
 [^41]: Nouvelle teneur selon le ch. I de la LF du 21 déc. 1995, en vigueur depuis le 1er juil. 1997 (RO 1997 1155; FF 1993 II 1337).
-[^42]: Nouvelle teneur selon le ch. I de la LF du 21 déc. 1995, en vigueur depuis le 1er juil. 1997 (RO 1997 1155; FF 1993 II 1337).
-[^43]: Introduit par le ch. I de la LF du 21 déc. 1995 (RO 1997 1155; FF 1993 II 1337). Nouvelle teneur selon l’annexe ch. 4 de la LF du 21 mars 2003 sur le génie génétique, en vigueur depuis le 1er janv. 2004 (RO 2003 4803; FF 2000 2283).
-[^44]: RS 814.91
-[^45]: Introduit par le ch. II 1 de la LF du 19 mars 2010, en vigueur depuis le 1er août 2010 (RO 2010 3233; FF 2009 4887).
-[^46]: RS 172.021
-[^47]: RS 814.91
-[^48]: Abrogé par l’art. 2 ch. 1 de l’AF du 27 sept. 2013 (Conv. d’Aarhus), avec effet au 1er juin 2014 (RO 2014 1021; FF 2012 4027).
-[^49]: Anciennement chap. 3. Nouvelle teneur selon le ch. I de la LF du 21 déc. 1995, en vigueur depuis le 1er juil. 1997 (RO 1997 1155; FF 1993 II 1337).
-[^50]: Rectifié par la CdR rédaction de l’Ass. féd. (art. 33 LREC; RO 1974 1051)
-[^51]: Nouvelle teneur selon le ch. I de la LF du 15 mars 2024, en vigueur depuis le 1er janv. 2025 (RO 2024 648; FF 2023 13, 437).
+[^42]: Introduit par le ch. I de la LF du 21 déc. 1995 (RO 1997 1155; FF 1993 II 1337). Nouvelle teneur selon l’annexe ch. 4 de la LF du 21 mars 2003 sur le génie génétique, en vigueur depuis le 1er janv. 2004 (RO 2003 4803; FF 2000 2283).
+[^43]: RS 814.91
+[^44]: Introduit par le ch. II 1 de la LF du 19 mars 2010, en vigueur depuis le 1er août 2010 (RO 2010 3233; FF 2009 4887).
+[^45]: RS 172.021
+[^46]: RS 814.91
+[^47]: Abrogé par l’art. 2 ch. 1 de l’AF du 27 sept. 2013 (Conv. d’Aarhus), avec effet au 1er juin 2014 (RO 2014 1021; FF 2012 4027).
+[^48]: Anciennement chap. 3. Nouvelle teneur selon le ch. I de la LF du 21 déc. 1995, en vigueur depuis le 1er juil. 1997 (RO 1997 1155; FF 1993 II 1337).
+[^49]: Rectifié par la CdR rédaction de l’Ass. féd. (art. 33 LREC; RO 1974 1051)
+[^50]: Nouvelle teneur selon le ch. I de la LF du 15 mars 2024, en vigueur depuis le 1er janv. 2025 (RO 2024 648; FF 2023 13, 437).
+[^51]: Abrogé par le ch. I 2 de la LF du 21 déc. 2007 sur la suppression et la simplification de procédures d’autorisation, avec effet au ler juin 2008 (RO 2008 2265; FF 2007 311).
 [^52]: Abrogé par le ch. I 2 de la LF du 21 déc. 2007 sur la suppression et la simplification de procédures d’autorisation, avec effet au ler juin 2008 (RO 2008 2265; FF 2007 311).
-[^53]: Abrogé par le ch. I 2 de la LF du 21 déc. 2007 sur la suppression et la simplification de procédures d’autorisation, avec effet au ler juin 2008 (RO 2008 2265; FF 2007 311).
-[^54]: Nouvelle teneur selon le ch. II de la LF du 20 juin 1997, en vigueur depuis le 1er nov. 1997 (RO 1997 2243; FF 1996 IV 1213).
-[^55]: Introduit par le ch. II de la LF du 20 juin 1997, en vigueur depuis le 1er nov. 1997 (RO 1997 2243; FF 1996 IV 1213).
-[^56]: Anciennement art. 32a.
+[^53]: Nouvelle teneur selon le ch. II de la LF du 20 juin 1997, en vigueur depuis le 1er nov. 1997 (RO 1997 2243; FF 1996 IV 1213).
+[^54]: Introduit par le ch. II de la LF du 20 juin 1997, en vigueur depuis le 1er nov. 1997 (RO 1997 2243; FF 1996 IV 1213).
+[^55]: Anciennement art. 32a.
+[^56]: Nouvelle teneur selon le ch. I de la LF du 15 mars 2024, en vigueur depuis le 1er janv. 2025 (RO 2024 648; FF 2023 13, 437).
 [^57]: Nouvelle teneur selon le ch. I de la LF du 15 mars 2024, en vigueur depuis le 1er janv. 2025 (RO 2024 648; FF 2023 13, 437).
-[^58]: Nouvelle teneur selon le ch. I de la LF du 15 mars 2024, en vigueur depuis le 1er janv. 2025 (RO 2024 648; FF 2023 13, 437).
-[^59]: Introduit par le ch. I de la LF du 15 mars 2024, en vigueur depuis le 1er janv. 2025 (RO 2024 648; FF 2023 13, 437).
-[^60]: La désignation de l’unité administrative a été adaptée en application de l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937). Il a été tenu compte de cette mod. dans tout le texte.
+[^58]: Introduit par le ch. I de la LF du 15 mars 2024, en vigueur depuis le 1er janv. 2025 (RO 2024 648; FF 2023 13, 437).
+[^59]: La désignation de l’unité administrative a été adaptée en application de l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937). Il a été tenu compte de cette mod. dans tout le texte.
+[^60]: Introduit par le ch. I de la LF du 15 mars 2024, en vigueur depuis le 1er janv. 2025 (RO 2024 648; FF 2023 13, 437).
 [^61]: Introduit par le ch. I de la LF du 15 mars 2024, en vigueur depuis le 1er janv. 2025 (RO 2024 648; FF 2023 13, 437).
-[^62]: Introduit par le ch. I de la LF du 15 mars 2024, en vigueur depuis le 1er janv. 2025 (RO 2024 648; FF 2023 13, 437).
-[^63]: Entre en vigueur ultérieurement (RO 2024 648).
+[^62]: Entre en vigueur ultérieurement (RO 2024 648).
+[^63]: Introduit par le ch. I de la LF du 15 mars 2024, en vigueur depuis le 1er janv. 2025 (RO 2024 648; FF 2023 13, 437).
 [^64]: Introduit par le ch. I de la LF du 15 mars 2024, en vigueur depuis le 1er janv. 2025 (RO 2024 648; FF 2023 13, 437).
 [^65]: Introduit par le ch. I de la LF du 15 mars 2024, en vigueur depuis le 1er janv. 2025 (RO 2024 648; FF 2023 13, 437).
-[^66]: Introduit par le ch. I de la LF du 15 mars 2024, en vigueur depuis le 1er janv. 2025 (RO 2024 648; FF 2023 13, 437).
-[^67]: RS 641.20
+[^66]: RS 641.20
+[^67]: Introduit par le ch. I de la LF du 15 mars 2024, en vigueur depuis le 1er janv. 2025 (RO 2024 648; FF 2023 13, 437).
 [^68]: Introduit par le ch. I de la LF du 15 mars 2024, en vigueur depuis le 1er janv. 2025 (RO 2024 648; FF 2023 13, 437).
-[^69]: Introduit par le ch. I de la LF du 15 mars 2024, en vigueur depuis le 1er janv. 2025 (RO 2024 648; FF 2023 13, 437).
-[^70]: Introduit par le ch. I de la LF du 16 déc. 2005, en vigueur depuis le 1er nov. 2006 (RO 2006 2677; FF 2003 4527, 4562).
-[^71]: Nouvelle teneur selon le ch. I de la LF du 16 déc. 2005, en vigueur depuis le 1er nov. 2006 (RO 2006 2677; FF 2003 4527, 4562).
-[^72]: Nouvelle teneur selon le ch. I de la LF du 27 sept. 2024, en vigueur depuis le 1er avr. 2025 (RO 2025 178; FF 2023 239).
+[^69]: Introduit par le ch. I de la LF du 16 déc. 2005, en vigueur depuis le 1er nov. 2006 (RO 2006 2677; FF 2003 4527, 4562).
+[^70]: Nouvelle teneur selon le ch. I de la LF du 16 déc. 2005, en vigueur depuis le 1er nov. 2006 (RO 2006 2677; FF 2003 4527, 4562).
+[^71]: Nouvelle teneur selon le ch. I de la LF du 27 sept. 2024, en vigueur depuis le 1er avr. 2025 (RO 2025 178; FF 2023 239).
+[^72]: Introduit par le ch. I de la LF du 27 sept. 2024, en vigueur depuis le 1er avr. 2025 (RO 2025 178; FF 2023 239).
 [^73]: Introduit par le ch. I de la LF du 27 sept. 2024, en vigueur depuis le 1er avr. 2025 (RO 2025 178; FF 2023 239).
-[^74]: Introduit par le ch. I de la LF du 27 sept. 2024, en vigueur depuis le 1er avr. 2025 (RO 2025 178; FF 2023 239).
-[^75]: Introduit par le ch. I de la LF du 22 mars 2013, en vigueur depuis le 1er nov. 2013 pour les al. 1 et 2 et depuis le 1er juil. 2014 pour les al. 3 et 4 (RO 2013 3241; FF 2012 8671, 8683).
-[^76]: Introduit par le ch. I de la LF du 26 sept. 2014, en vigueur depuis le 1er avr. 2015 (RO 2015 865; FF 2014 3505, 3517).
-[^77]: Nouvelle teneur selon le ch. I de la LF du 26 sept. 2014, en vigueur depuis le 1er avr. 2015 (RO 2015 865; FF 2014 3505, 3517).
-[^78]: Introduit par le ch. I de la LF du 26 sept. 2014, en vigueur depuis le 1er avr. 2015 (RO 2015 865; FF 2014 3505, 3517).
-[^79]: Abrogés par le ch. I de la LF du 27 sept. 2024, avec effet au 1er avr. 2025 (RO 2025 178; FF 2023 239).
+[^74]: Introduit par le ch. I de la LF du 22 mars 2013, en vigueur depuis le 1er nov. 2013 pour les al. 1 et 2 et depuis le 1er juil. 2014 pour les al. 3 et 4 (RO 2013 3241; FF 2012 8671, 8683).
+[^75]: Introduit par le ch. I de la LF du 26 sept. 2014, en vigueur depuis le 1er avr. 2015 (RO 2015 865; FF 2014 3505, 3517).
+[^76]: Nouvelle teneur selon le ch. I de la LF du 26 sept. 2014, en vigueur depuis le 1er avr. 2015 (RO 2015 865; FF 2014 3505, 3517).
+[^77]: Introduit par le ch. I de la LF du 26 sept. 2014, en vigueur depuis le 1er avr. 2015 (RO 2015 865; FF 2014 3505, 3517).
+[^78]: Abrogés par le ch. I de la LF du 27 sept. 2024, avec effet au 1er avr. 2025 (RO 2025 178; FF 2023 239).
+[^79]: Introduit par le ch. I de la LF du 27 sept. 2024, en vigueur depuis le 1er avr. 2025 (RO 2025 178; FF 2023 239).
 [^80]: Introduit par le ch. I de la LF du 27 sept. 2024, en vigueur depuis le 1er avr. 2025 (RO 2025 178; FF 2023 239).
-[^81]: Introduit par le ch. I de la LF du 27 sept. 2024, en vigueur depuis le 1er avr. 2025 (RO 2025 178; FF 2023 239).
-[^82]: Anciennement chap. 4. Nouvelle teneur selon le ch. I de la LF du 21 déc. 1995, en vigueur depuis le 1er juil. 1997 (RO 1997 1155; FF 1993 II 1337).
-[^83]: RS 814.20
-[^84]: Nouvelle teneur selon l’annexe ch. 4 de la LF du 21 mars 2003 sur le génie génétique, en vigueur depuis le 1er janv. 2004 (RO 2003 4803; FF 2000 2283).
-[^85]: Nouvelle expression selon le ch. II 1 de la LF du 19 mars 2010, en vigueur depuis le 1er août 2010 (RO 2010 3233; FF 2009 4887). Il a été tenu compte de cette mod. dans tout le texte.
-[^86]: Introduit par le ch. I de la LF du 21 déc. 1995, en vigueur depuis le 1er juil. 1997 (RO 1997 1155; FF 1993 II 1337).
-[^87]: Abrogé par le ch. I de la LF du 27 sept. 2024, avec effet au 1er avr. 2025 (RO 2025 178; FF 2023 239).
-[^88]: Introduit par le ch. I de la LF du 20 juin 2003 (RO 2003 4215; FF 2002 6004). Abrogé par le ch. I de la LF du 27 sept. 2024, avec effet au 1er avr. 2025 (RO 2025 178; FF 2023 239).
-[^89]: RS 631.0
-[^90]: Nouvelle teneur selon le ch. I de la LF du 27 sept. 2024, en vigueur depuis le 1er avr. 2025 (RO 2025 178; FF 2023 239).
-[^91]: Nouvelle teneur selon l’annexe 2 ch. 6 de la LF du 21 juin 1996 sur l’imposition des huiles minérales, en vigueur depuis le 1er janv. 1997 (RO 1996 3371; FF 1995 III 133).
-[^92]: Introduit par l’annexe 2 ch. 6 de la LF du 21 juin 1996 sur l’imposition des huiles minérales (RO 1996 3371; FF 1995 III 133). Abrogé par le ch. I de la LF du 27 sept. 2024, avec effet au 1er avr. 2025 (RO 2025 178; FF 2023 239).
-[^93]: Introduit par l’annexe de la LF du 21 mars 2014, en vigueur depuis le 1er août 2016 (RO 2016 2661; FF 2013 5163 5211).
-[^94]: Nouvelle teneur selon le ch. I de la LF du 15 mars 2024, en vigueur depuis le 1er janv. 2025 (RO 2024 648; FF 2023 13, 437).
-[^95]: Introduite par les ch. I 3 et II de la LF du 20 déc. 2019 sur la reconduction des allégements fiscaux accordés pour le gaz naturel, le gaz liquide et les biocarburants et sur la modification de la loi sur le CO2 (RO 2020 1269; 2022 262; FF 2019 5451, 5575; 2021 2252, 2254). Nouvelle teneur selon l’annexe ch. 4 de la LF du 15 mars 2024, en vigueur depuis le 1er janv. 2025 (RO 2024 376; FF 2022 2651).
-[^96]: Nouvelle teneur selon le ch. I de la LF du 15 mars 2024, en vigueur depuis le 1er janv. 2025 (RO 2024 648; FF 2023 13, 437).
-[^97]: Introduite par le ch. I de la LF du 27 sept. 2019, en vigueur depuis le 1er janv. 2022 (RO 2021 614; FF 2019 1229).
-[^98]: Nouvelle teneur selon le ch. I de la LF du 15 mars 2024, en vigueur depuis le 1er janv. 2025 (RO 2024 648; FF 2023 13, 437).
+[^81]: Anciennement chap. 4. Nouvelle teneur selon le ch. I de la LF du 21 déc. 1995, en vigueur depuis le 1er juil. 1997 (RO 1997 1155; FF 1993 II 1337).
+[^82]: RS 814.20
+[^83]: Nouvelle teneur selon l’annexe ch. 4 de la LF du 21 mars 2003 sur le génie génétique, en vigueur depuis le 1er janv. 2004 (RO 2003 4803; FF 2000 2283).
+[^84]: Nouvelle expression selon le ch. II 1 de la LF du 19 mars 2010, en vigueur depuis le 1er août 2010 (RO 2010 3233; FF 2009 4887). Il a été tenu compte de cette mod. dans tout le texte.
+[^85]: Introduit par le ch. I de la LF du 21 déc. 1995, en vigueur depuis le 1er juil. 1997 (RO 1997 1155; FF 1993 II 1337).
+[^86]: Abrogé par le ch. I de la LF du 27 sept. 2024, avec effet au 1er avr. 2025 (RO 2025 178; FF 2023 239).
+[^87]: Introduit par le ch. I de la LF du 20 juin 2003 (RO 2003 4215; FF 2002 6004). Abrogé par le ch. I de la LF du 27 sept. 2024, avec effet au 1er avr. 2025 (RO 2025 178; FF 2023 239).
+[^88]: RS 631.0
+[^89]: Nouvelle teneur selon le ch. I de la LF du 27 sept. 2024, en vigueur depuis le 1er avr. 2025 (RO 2025 178; FF 2023 239).
+[^90]: Nouvelle teneur selon l’annexe 2 ch. 6 de la LF du 21 juin 1996 sur l’imposition des huiles minérales, en vigueur depuis le 1er janv. 1997 (RO 1996 3371; FF 1995 III 133).
+[^91]: Introduit par l’annexe 2 ch. 6 de la LF du 21 juin 1996 sur l’imposition des huiles minérales (RO 1996 3371; FF 1995 III 133). Abrogé par le ch. I de la LF du 27 sept. 2024, avec effet au 1er avr. 2025 (RO 2025 178; FF 2023 239).
+[^92]: Introduit par l’annexe de la LF du 21 mars 2014, en vigueur depuis le 1er août 2016 (RO 2016 2661; FF 2013 5163 5211).
+[^93]: Nouvelle teneur selon le ch. I de la LF du 15 mars 2024, en vigueur depuis le 1er janv. 2025 (RO 2024 648; FF 2023 13, 437).
+[^94]: Introduite par les ch. I 3 et II de la LF du 20 déc. 2019 sur la reconduction des allégements fiscaux accordés pour le gaz naturel, le gaz liquide et les biocarburants et sur la modification de la loi sur le CO2 (RO 2020 1269; 2022 262; FF 2019 5451, 5575; 2021 2252, 2254). Nouvelle teneur selon l’annexe ch. 4 de la LF du 15 mars 2024, en vigueur depuis le 1er janv. 2025 (RO 2024 376; FF 2022 2651).
+[^95]: Nouvelle teneur selon le ch. I de la LF du 15 mars 2024, en vigueur depuis le 1er janv. 2025 (RO 2024 648; FF 2023 13, 437).
+[^96]: Introduite par le ch. I de la LF du 27 sept. 2019, en vigueur depuis le 1er janv. 2022 (RO 2021 614; FF 2019 1229).
+[^97]: Nouvelle teneur selon le ch. I de la LF du 15 mars 2024, en vigueur depuis le 1er janv. 2025 (RO 2024 648; FF 2023 13, 437).
+[^98]: Introduite par le ch. I de la LF du 15 mars 2024, en vigueur depuis le 1er janv. 2025 (RO 2024 648; FF 2023 13, 437).
 [^99]: Introduite par le ch. I de la LF du 15 mars 2024, en vigueur depuis le 1er janv. 2025 (RO 2024 648; FF 2023 13, 437).
-[^100]: Introduite par le ch. I de la LF du 15 mars 2024, en vigueur depuis le 1er janv. 2025 (RO 2024 648; FF 2023 13, 437).
-[^101]: Nouvelle teneur selon le ch. I de la LF du 20 déc. 2006, en vigueur depuis le 1er juil. 2007 (RO 2007 2701, 2012 2389; FF 2005 5041 5081).
-[^102]: Introduit par l’annexe ch. II 2 de la LF du 15 déc. 2000 sur les produits chimiques, en vigueur depuis le 1er janv. 2005 (RO 2004 4763; FF 2000 623).
-[^103]: Introduite par l’annexe ch. II 2 de la LF du 15 déc. 2000 sur les produits chimiques, en vigueur depuis le 1er août 2005 (RO 2004 4763, 2005 2293; FF 2000 623).
-[^104]: Nouvelle teneur selon le ch. I de la LF du 21 déc. 1995, en vigueur depuis le 1er juil. 1997 (RO 1997 1155; FF 1993 II 1337).
-[^105]: Abrogé par l’art. 12 ch. 2 de la LF du 18 mars 2005 sur la consultation, avec effet au 1er sept. 2005 (RO 2005 4099; FF 2004 485).
-[^106]: Nouvelle teneur selon l’annexe ch. 2 de la LF du 6 oct. 1995 sur les entraves techniques au commerce, en vigueur depuis le 1er juil. 1996 (RO 1996 1725; FF 1995 II 489).
-[^107]: Nouvelle teneur selon le ch. III de la LF du 15 mars 2024, en vigueur depuis le 1er janv. 2025 (RO 2024 648; FF 2023 13, 437).
-[^108]: RS 172.010
+[^100]: Nouvelle teneur selon le ch. I de la LF du 20 déc. 2006, en vigueur depuis le 1er juil. 2007 (RO 2007 2701, 2012 2389; FF 2005 5041 5081).
+[^101]: Introduit par l’annexe ch. II 2 de la LF du 15 déc. 2000 sur les produits chimiques, en vigueur depuis le 1er janv. 2005 (RO 2004 4763; FF 2000 623).
+[^102]: Introduite par l’annexe ch. II 2 de la LF du 15 déc. 2000 sur les produits chimiques, en vigueur depuis le 1er août 2005 (RO 2004 4763, 2005 2293; FF 2000 623).
+[^103]: Nouvelle teneur selon le ch. I de la LF du 21 déc. 1995, en vigueur depuis le 1er juil. 1997 (RO 1997 1155; FF 1993 II 1337).
+[^104]: Abrogé par l’art. 12 ch. 2 de la LF du 18 mars 2005 sur la consultation, avec effet au 1er sept. 2005 (RO 2005 4099; FF 2004 485).
+[^105]: Nouvelle teneur selon l’annexe ch. 2 de la LF du 6 oct. 1995 sur les entraves techniques au commerce, en vigueur depuis le 1er juil. 1996 (RO 1996 1725; FF 1995 II 489).
+[^106]: Nouvelle teneur selon le ch. III de la LF du 15 mars 2024, en vigueur depuis le 1er janv. 2025 (RO 2024 648; FF 2023 13, 437).
+[^107]: RS 172.010
+[^108]: Nouvelle teneur selon le ch. I 14 de la LF du 18 juin 1999 sur la coordination et la simplification des procédures de décision, en vigueur depuis le 1er janv. 2000 (RO 1999 3071; FF 1998 2221).
 [^109]: Nouvelle teneur selon le ch. I 14 de la LF du 18 juin 1999 sur la coordination et la simplification des procédures de décision, en vigueur depuis le 1er janv. 2000 (RO 1999 3071; FF 1998 2221).
-[^110]: Nouvelle teneur selon le ch. I 14 de la LF du 18 juin 1999 sur la coordination et la simplification des procédures de décision, en vigueur depuis le 1er janv. 2000 (RO 1999 3071; FF 1998 2221).
-[^111]: Anciennement al. 3.
-[^112]: Introduite par le ch. I de la LF du 21 déc. 1995, en vigueur depuis le 1er juil. 1997 (RO 1997 1155; FF 1993 II 1337).
-[^113]: Introduit par le ch. I de la LF du 15 mars 2024, en vigueur depuis le 1er janv. 2025 (RO 2024 648; FF 2023 13, 437).
+[^110]: Anciennement al. 3.
+[^111]: Introduite par le ch. I de la LF du 21 déc. 1995, en vigueur depuis le 1er juil. 1997 (RO 1997 1155; FF 1993 II 1337).
+[^112]: Introduit par le ch. I de la LF du 15 mars 2024, en vigueur depuis le 1er janv. 2025 (RO 2024 648; FF 2023 13, 437).
+[^113]: Nouvelle teneur selon le ch. I de la LF du 21 déc. 1995, en vigueur depuis le 1er juil. 1997 (RO 1997 1155; FF 1993 II 1337).
 [^114]: Nouvelle teneur selon le ch. I de la LF du 21 déc. 1995, en vigueur depuis le 1er juil. 1997 (RO 1997 1155; FF 1993 II 1337).
-[^115]: Nouvelle teneur selon le ch. I de la LF du 21 déc. 1995, en vigueur depuis le 1er juil. 1997 (RO 1997 1155; FF 1993 II 1337).
-[^116]: Introduit par le ch. I de la LF du 21 déc. 1995, en vigueur depuis le 1er juil. 1997 (RO 1997 1155; FF 1993 II 1337).
-[^117]: Nouvelle teneur selon l’annexe ch. 4 de la LF du 21 mars 2003 sur le génie génétique, en vigueur depuis le 1er janv. 2004 (RO 2003 4803; FF 2000 2283).
-[^118]: Introduit par le ch. I de la LF du 21 déc. 1995, en vigueur depuis le 1er juil. 1997 (RO 1997 1155; FF 1993 II 1337).
+[^115]: Introduit par le ch. I de la LF du 21 déc. 1995, en vigueur depuis le 1er juil. 1997 (RO 1997 1155; FF 1993 II 1337).
+[^116]: Nouvelle teneur selon l’annexe ch. 4 de la LF du 21 mars 2003 sur le génie génétique, en vigueur depuis le 1er janv. 2004 (RO 2003 4803; FF 2000 2283).
+[^117]: Introduit par le ch. I de la LF du 21 déc. 1995, en vigueur depuis le 1er juil. 1997 (RO 1997 1155; FF 1993 II 1337).
+[^118]: Nouvelle teneur selon le ch. I de la LF du 21 déc. 1995, en vigueur depuis le 1er juil. 1997 (RO 1997 1155; FF 1993 II 1337).
 [^119]: Nouvelle teneur selon le ch. I de la LF du 21 déc. 1995, en vigueur depuis le 1er juil. 1997 (RO 1997 1155; FF 1993 II 1337).
 [^120]: Nouvelle teneur selon le ch. I de la LF du 21 déc. 1995, en vigueur depuis le 1er juil. 1997 (RO 1997 1155; FF 1993 II 1337).
-[^121]: Nouvelle teneur selon le ch. I de la LF du 21 déc. 1995, en vigueur depuis le 1er juil. 1997 (RO 1997 1155; FF 1993 II 1337).
-[^122]: Nouvelle teneur selon l’art. 2 ch. 1 de l’AF du 27 sept. 2013 (Conv. d’Aarhus), en vigueur depuis le 1er juin 2014 (RO 2014 1021; FF 2012 4027).
-[^123]: Abrogés par l’art. 2 ch. 1 de l’AF du 27 sept. 2013 (Conv. d’Aarhus), avec effet au 1er juin 2014 (RO 2014 1021; FF 2012 4027).
-[^124]: Nouvelle teneur selon l’annexe ch. II 2 de la LF du 15 déc. 2000 sur les produits chimiques, en vigueur depuis le 1er août 2005 (RO 2004 4763, 2005 2293; FF 2000 623).
-[^125]: Introduit par le ch. I de la LF du 21 déc. 1995, en vigueur depuis le 1er juil. 1997 (RO 1997 1155; FF 1993 II 1337).
-[^126]: Introduit par le ch. I de la LF du 15 mars 2024, en vigueur depuis le 1er janv. 2025 (RO 2024 648; FF 2023 13, 437).
-[^127]: Nouvelle teneur selon le ch. I de la LF du 15 mars 2024, en vigueur depuis le 1er janv. 2025 (RO 2024 648; FF 2023 13, 437).
-[^128]: Introduit par le ch. I de la LF du 27 sept. 2024, en vigueur depuis le 1er avr. 2025 (RO 2025 178; FF 2023 239).
-[^129]: Nouvelle teneur selon l’annexe ch. 4 de la LF du 21 mars 2003 sur le génie génétique, en vigueur depuis le 1er janv. 2004 (RO 2003 4803; FF 2000 2283).
-[^130]: Introduit par le ch. I de la LF du 21 déc. 1995 (RO 1997 1155; FF 1993 II 1337). Nouvelle teneur selon le ch. I de la LF du 15 mars 2024, en vigueur depuis le 1er janv. 2025 (RO 2024 648; FF 2023 13, 437).
-[^131]: Introduit par le ch. I de la LF du 15 mars 2024, en vigueur depuis le 1er janv. 2025 (RO 2024 648; FF 2023 13, 437).
-[^132]: Nouvelle teneur selon le ch. II 22 de la LF du 6 oct. 2006 (Réforme de la péréquation financière), en vigueur depuis le 1er janv. 2008 (RO 2007 5779; FF 2005 5641).
-[^133]: RS 725.116.2
-[^134]: Abrogé par le ch. I 10 de la LF du 19 mars 2021 sur des allégements administratifs et des mesures destinées à soulager les finances fédérales, avec effet au 1er janv. 2022 (RO 2021 654; FF 2020 6767).
-[^135]: Nouvelle teneur selon le ch. I de la LF du 20 juin 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 4061; FF 2002 7337).
-[^136]: Nouvelle teneur selon le ch. I de la LF du 27 sept. 2024, en vigueur depuis le 1er avr. 2025 (RO 2025 178; FF 2023 239).
-[^137]: Introduite par le ch. I de la LF du 27 sept. 2024, en vigueur depuis le 1er avr. 2025 (RO 2025 178; FF 2023 239).
-[^138]: Anciennement sec. 1.
-[^139]: Introduit par le ch. I de la LF du 20 déc. 2006, en vigueur depuis le 1er juil. 2007 (RO 2007 2701; FF 2005 5041 5081).
-[^140]: Nouvelle teneur selon l’annexe ch. 91 de la LF du 17 juin 2005 sur le TAF, en vigueur depuis le 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
-[^141]: Abrogé par le ch. I de la LF du 20 déc. 2006, avec effet au 1er juil. 2007 (RO 2007 2701; FF 2005 5041 5081).
-[^142]: Introduit par le ch. I de la LF du 20 déc. 2006, en vigueur depuis le 1er juil. 2007 (RO 2007 2701; FF 2005 5041 5081).
-[^143]: Nouvelle teneur selon le ch. I de la LF du 20 déc. 2006, en vigueur depuis le 1er juil. 2007 (RO 2007 2701; FF 2005 5041 5081) et depuis le 1er juil. 2010 pour les activités économiques mentionnées à l’al. 1 let. b (ch. III al. 3 de ladite mod.).
+[^121]: Nouvelle teneur selon l’art. 2 ch. 1 de l’AF du 27 sept. 2013 (Conv. d’Aarhus), en vigueur depuis le 1er juin 2014 (RO 2014 1021; FF 2012 4027).
+[^122]: Abrogés par l’art. 2 ch. 1 de l’AF du 27 sept. 2013 (Conv. d’Aarhus), avec effet au 1er juin 2014 (RO 2014 1021; FF 2012 4027).
+[^123]: Nouvelle teneur selon l’annexe ch. II 2 de la LF du 15 déc. 2000 sur les produits chimiques, en vigueur depuis le 1er août 2005 (RO 2004 4763, 2005 2293; FF 2000 623).
+[^124]: Introduit par le ch. I de la LF du 21 déc. 1995, en vigueur depuis le 1er juil. 1997 (RO 1997 1155; FF 1993 II 1337).
+[^125]: Introduit par le ch. I de la LF du 15 mars 2024, en vigueur depuis le 1er janv. 2025 (RO 2024 648; FF 2023 13, 437).
+[^126]: Nouvelle teneur selon le ch. I de la LF du 15 mars 2024, en vigueur depuis le 1er janv. 2025 (RO 2024 648; FF 2023 13, 437).
+[^127]: Introduit par le ch. I de la LF du 27 sept. 2024, en vigueur depuis le 1er avr. 2025 (RO 2025 178; FF 2023 239).
+[^128]: Nouvelle teneur selon l’annexe ch. 4 de la LF du 21 mars 2003 sur le génie génétique, en vigueur depuis le 1er janv. 2004 (RO 2003 4803; FF 2000 2283).
+[^129]: Introduit par le ch. I de la LF du 21 déc. 1995 (RO 1997 1155; FF 1993 II 1337). Nouvelle teneur selon le ch. I de la LF du 15 mars 2024, en vigueur depuis le 1er janv. 2025 (RO 2024 648; FF 2023 13, 437).
+[^130]: Introduit par le ch. I de la LF du 15 mars 2024, en vigueur depuis le 1er janv. 2025 (RO 2024 648; FF 2023 13, 437).
+[^131]: Nouvelle teneur selon le ch. II 22 de la LF du 6 oct. 2006 (Réforme de la péréquation financière), en vigueur depuis le 1er janv. 2008 (RO 2007 5779; FF 2005 5641).
+[^132]: RS 725.116.2
+[^133]: Abrogé par le ch. I 10 de la LF du 19 mars 2021 sur des allégements administratifs et des mesures destinées à soulager les finances fédérales, avec effet au 1er janv. 2022 (RO 2021 654; FF 2020 6767).
+[^134]: Nouvelle teneur selon le ch. I de la LF du 20 juin 2003, en vigueur depuis le 1er janv. 2004 (RO 2003 4061; FF 2002 7337).
+[^135]: Nouvelle teneur selon le ch. I de la LF du 27 sept. 2024, en vigueur depuis le 1er avr. 2025 (RO 2025 178; FF 2023 239).
+[^136]: Introduite par le ch. I de la LF du 27 sept. 2024, en vigueur depuis le 1er avr. 2025 (RO 2025 178; FF 2023 239).
+[^137]: Anciennement sec. 1.
+[^138]: Introduit par le ch. I de la LF du 20 déc. 2006, en vigueur depuis le 1er juil. 2007 (RO 2007 2701; FF 2005 5041 5081).
+[^139]: Nouvelle teneur selon l’annexe ch. 91 de la LF du 17 juin 2005 sur le TAF, en vigueur depuis le 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
+[^140]: Abrogé par le ch. I de la LF du 20 déc. 2006, avec effet au 1er juil. 2007 (RO 2007 2701; FF 2005 5041 5081).
+[^141]: Introduit par le ch. I de la LF du 20 déc. 2006, en vigueur depuis le 1er juil. 2007 (RO 2007 2701; FF 2005 5041 5081).
+[^142]: Nouvelle teneur selon le ch. I de la LF du 20 déc. 2006, en vigueur depuis le 1er juil. 2007 (RO 2007 2701; FF 2005 5041 5081) et depuis le 1er juil. 2010 pour les activités économiques mentionnées à l’al. 1 let. b (ch. III al. 3 de ladite mod.).
+[^143]: Introduit par le ch. I de la LF du 20 déc. 2006, en vigueur depuis le 1er juil. 2007 (RO 2007 2701; FF 2005 5041 5081).
 [^144]: Introduit par le ch. I de la LF du 20 déc. 2006, en vigueur depuis le 1er juil. 2007 (RO 2007 2701; FF 2005 5041 5081).
-[^145]: Introduit par le ch. I de la LF du 20 déc. 2006, en vigueur depuis le 1er juil. 2007 (RO 2007 2701; FF 2005 5041 5081).
-[^146]: RS 711
-[^147]: Introduit par le ch. I de la LF du 20 déc. 2006, en vigueur depuis le 1er juil. 2007 (RO 2007 2701; FF 2005 5041 5081).
-[^148]: RS 172.021
+[^145]: RS 711
+[^146]: Introduit par le ch. I de la LF du 20 déc. 2006, en vigueur depuis le 1er juil. 2007 (RO 2007 2701; FF 2005 5041 5081).
+[^147]: RS 172.021
+[^148]: Introduit par le ch. I de la LF du 20 déc. 2006, en vigueur depuis le 1er juil. 2007 (RO 2007 2701; FF 2005 5041 5081).
 [^149]: Introduit par le ch. I de la LF du 20 déc. 2006, en vigueur depuis le 1er juil. 2007 (RO 2007 2701; FF 2005 5041 5081).
-[^150]: Introduit par le ch. I de la LF du 20 déc. 2006, en vigueur depuis le 1er juil. 2007 (RO 2007 2701; FF 2005 5041 5081).
-[^151]: Introduite par le ch. I de la LF du 20 déc. 2006, en vigueur depuis le 1er juil. 2007 (RO 2007 2701; FF 2005 5041 5081).
-[^152]: Introduit par le ch. I de la LF du 20 déc. 2006, en vigueur depuis le 1er juil. 2007 (RO 2007 2701; FF 2005 5041 5081).
-[^153]: Nouvelle teneur selon le ch. I 14 de la LF du 18 juin 1999 sur la coordination et la simplification des procédures de décision, en vigueur depuis le 1er janv. 2000 (RO 1999 3071; FF 1998 2221).
-[^154]: Abrogé par l’annexe ch. 91 de la LF du 17 juin 2005 sur le TAF, avec effet au 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
-[^155]: Nouvelle teneur selon le ch. I de la LF du 21 déc. 1995, en vigueur depuis le 1er juil. 1997 (RO 1997 1155; FF 1993 II 1337).
-[^156]: RS 711
-[^157]: Nouvelle teneur selon l’annexe ch. 17 de la LF du 19 juin 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 4085; FF 2018 4817).
-[^158]: Nouvelle teneur selon le ch. I de la LF du 21 déc. 1995, en vigueur depuis le 1er juil. 1997 (RO 1997 1155; FF 1993 II 1337).
-[^159]: Anciennement art. 59. Nouvelle teneur selon le ch. I de la LF du 21 déc. 1995, en vigueur depuis le 1er juil. 1997 (RO 1997 1155; FF 1993 II 1337).
-[^160]: Introduite par le ch. I de la LF du 27 sept. 2024, en vigueur depuis le 1er avr. 2025 (RO 2025 178; FF 2023 239).
-[^161]: Introduit par le ch. I de la LF du 21 déc. 1995, en vigueur depuis le 1er juil. 1997 (RO 1997 1155; FF 1993 II 1337).
-[^162]: Nouvelle teneur selon l’annexe ch. 4 de la LF du 21 mars 2003 sur le génie génétique, en vigueur depuis le 1er janv. 2004 (RO 2003 4803; FF 2000 2283).
-[^163]: Nouvelle teneur de la phrase selon l’annexe ch. 4 de la LF du 21 mars 2003 sur le génie génétique, en vigueur depuis le 1er janv. 2004 (RO 2003 4803; FF 2000 2283).
-[^164]: Nouvelle teneur selon l’annexe ch. 4 de la LF du 21 mars 2003 sur le génie génétique, en vigueur depuis le 1er janv. 2004 (RO 2003 4803; FF 2000 2283).
-[^165]: RS 220
-[^166]: Nouvelle teneur selon l’annexe ch. 4 de la LF du 21 mars 2003 sur le génie génétique, en vigueur depuis le 1er janv. 2004 (RO 2003 4803; FF 2000 2283).
-[^167]: Introduit par l’annexe ch. 4 de la LF du 21 mars 2003 sur le génie génétique, en vigueur depuis le 1er janv. 2004 (RO 2003 4803; FF 2000 2283).
-[^168]: Nouvelle expression selon le ch. II 1 de la LF du 19 mars 2010, en vigueur depuis le 1er août 2010 (RO 2010 3233; FF 2009 4887). Il a été tenu compte de cette mod. dans tout le texte.
-[^169]: Nouvelle expression selon le ch. II 1 de la LF du 19 mars 2010, en vigueur depuis le 1er août 2010 (RO 2010 3233; FF 2009 4887).
-[^170]: RS 220
-[^171]: Nouvelle teneur selon l’annexe ch. 4 de la LF du 21 mars 2003 sur le génie génétique, en vigueur depuis le 1er janv. 2004 (RO 2003 4803; FF 2000 2283).
-[^172]: Introduit par l’annexe ch. 4 de la LF du 21 mars 2003 sur le génie génétique, en vigueur depuis le 1er janv. 2004 (RO 2003 4803; FF 2000 2283).
-[^173]: RS 220
-[^174]: Introduit par l’annexe ch. 4 de la LF du 21 mars 2003 sur le génie génétique, en vigueur depuis le 1er janv. 2004 (RO 2003 4803; FF 2000 2283).
-[^175]: Anciennement tit. quatrième.
-[^176]: À partir du 1er janv. 2007, les peines et les délais de prescription doivent être adaptés selon la clé de conversion de l’art. 333 al. 2 à 6 du code pénal (RS 311.0), dans la teneur de la LF du 13 déc. 2002 (RO 2006 3459; FF 1999 1787).
-[^177]: Nouvelle teneur selon le ch. I de la LF du 27 sept. 2024, en vigueur depuis le 1er avr. 2025 (RO 2025 178; FF 2023 239).
-[^178]: Nouvelle teneur selon le ch. III de la LF du 15 mars 2024, en vigueur depuis le 1er janv. 2025 (RO 2024 648; FF 2023 13, 437).
+[^150]: Introduite par le ch. I de la LF du 20 déc. 2006, en vigueur depuis le 1er juil. 2007 (RO 2007 2701; FF 2005 5041 5081).
+[^151]: Introduit par le ch. I de la LF du 20 déc. 2006, en vigueur depuis le 1er juil. 2007 (RO 2007 2701; FF 2005 5041 5081).
+[^152]: Nouvelle teneur selon le ch. I 14 de la LF du 18 juin 1999 sur la coordination et la simplification des procédures de décision, en vigueur depuis le 1er janv. 2000 (RO 1999 3071; FF 1998 2221).
+[^153]: Abrogé par l’annexe ch. 91 de la LF du 17 juin 2005 sur le TAF, avec effet au 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
+[^154]: Nouvelle teneur selon le ch. I de la LF du 21 déc. 1995, en vigueur depuis le 1er juil. 1997 (RO 1997 1155; FF 1993 II 1337).
+[^155]: RS 711
+[^156]: Nouvelle teneur selon l’annexe ch. 17 de la LF du 19 juin 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 4085; FF 2018 4817).
+[^157]: Nouvelle teneur selon le ch. I de la LF du 21 déc. 1995, en vigueur depuis le 1er juil. 1997 (RO 1997 1155; FF 1993 II 1337).
+[^158]: Anciennement art. 59. Nouvelle teneur selon le ch. I de la LF du 21 déc. 1995, en vigueur depuis le 1er juil. 1997 (RO 1997 1155; FF 1993 II 1337).
+[^159]: Introduite par le ch. I de la LF du 27 sept. 2024, en vigueur depuis le 1er avr. 2025 (RO 2025 178; FF 2023 239).
+[^160]: Introduit par le ch. I de la LF du 21 déc. 1995, en vigueur depuis le 1er juil. 1997 (RO 1997 1155; FF 1993 II 1337).
+[^161]: Nouvelle teneur selon l’annexe ch. 4 de la LF du 21 mars 2003 sur le génie génétique, en vigueur depuis le 1er janv. 2004 (RO 2003 4803; FF 2000 2283).
+[^162]: Nouvelle teneur de la phrase selon l’annexe ch. 4 de la LF du 21 mars 2003 sur le génie génétique, en vigueur depuis le 1er janv. 2004 (RO 2003 4803; FF 2000 2283).
+[^163]: Nouvelle teneur selon l’annexe ch. 4 de la LF du 21 mars 2003 sur le génie génétique, en vigueur depuis le 1er janv. 2004 (RO 2003 4803; FF 2000 2283).
+[^164]: RS 220
+[^165]: Nouvelle teneur selon l’annexe ch. 4 de la LF du 21 mars 2003 sur le génie génétique, en vigueur depuis le 1er janv. 2004 (RO 2003 4803; FF 2000 2283).
+[^166]: Introduit par l’annexe ch. 4 de la LF du 21 mars 2003 sur le génie génétique, en vigueur depuis le 1er janv. 2004 (RO 2003 4803; FF 2000 2283).
+[^167]: Nouvelle expression selon le ch. II 1 de la LF du 19 mars 2010, en vigueur depuis le 1er août 2010 (RO 2010 3233; FF 2009 4887). Il a été tenu compte de cette mod. dans tout le texte.
+[^168]: Nouvelle expression selon le ch. II 1 de la LF du 19 mars 2010, en vigueur depuis le 1er août 2010 (RO 2010 3233; FF 2009 4887).
+[^169]: RS 220
+[^170]: Nouvelle teneur selon l’annexe ch. 4 de la LF du 21 mars 2003 sur le génie génétique, en vigueur depuis le 1er janv. 2004 (RO 2003 4803; FF 2000 2283).
+[^171]: Introduit par l’annexe ch. 4 de la LF du 21 mars 2003 sur le génie génétique, en vigueur depuis le 1er janv. 2004 (RO 2003 4803; FF 2000 2283).
+[^172]: RS 220
+[^173]: Introduit par l’annexe ch. 4 de la LF du 21 mars 2003 sur le génie génétique, en vigueur depuis le 1er janv. 2004 (RO 2003 4803; FF 2000 2283).
+[^174]: Anciennement tit. quatrième.
+[^175]: À partir du 1er janv. 2007, les peines et les délais de prescription doivent être adaptés selon la clé de conversion de l’art. 333 al. 2 à 6 du code pénal (RS 311.0), dans la teneur de la LF du 13 déc. 2002 (RO 2006 3459; FF 1999 1787).
+[^176]: Nouvelle teneur selon le ch. I de la LF du 27 sept. 2024, en vigueur depuis le 1er avr. 2025 (RO 2025 178; FF 2023 239).
+[^177]: Nouvelle teneur selon le ch. III de la LF du 15 mars 2024, en vigueur depuis le 1er janv. 2025 (RO 2024 648; FF 2023 13, 437).
+[^178]: Nouvelle teneur selon l’annexe ch. 4 de la LF du 21 mars 2003 sur le génie génétique, en vigueur depuis le 1er janv. 2004 (RO 2003 4803; FF 2000 2283).
 [^179]: Nouvelle teneur selon l’annexe ch. 4 de la LF du 21 mars 2003 sur le génie génétique, en vigueur depuis le 1er janv. 2004 (RO 2003 4803; FF 2000 2283).
 [^180]: Nouvelle teneur selon l’annexe ch. 4 de la LF du 21 mars 2003 sur le génie génétique, en vigueur depuis le 1er janv. 2004 (RO 2003 4803; FF 2000 2283).
 [^181]: Nouvelle teneur selon l’annexe ch. 4 de la LF du 21 mars 2003 sur le génie génétique, en vigueur depuis le 1er janv. 2004 (RO 2003 4803; FF 2000 2283).
 [^182]: Nouvelle teneur selon l’annexe ch. 4 de la LF du 21 mars 2003 sur le génie génétique, en vigueur depuis le 1er janv. 2004 (RO 2003 4803; FF 2000 2283).
 [^183]: Nouvelle teneur selon l’annexe ch. 4 de la LF du 21 mars 2003 sur le génie génétique, en vigueur depuis le 1er janv. 2004 (RO 2003 4803; FF 2000 2283).
 [^184]: Nouvelle teneur selon l’annexe ch. 4 de la LF du 21 mars 2003 sur le génie génétique, en vigueur depuis le 1er janv. 2004 (RO 2003 4803; FF 2000 2283).
-[^185]: Nouvelle teneur selon l’annexe ch. 4 de la LF du 21 mars 2003 sur le génie génétique, en vigueur depuis le 1er janv. 2004 (RO 2003 4803; FF 2000 2283).
-[^186]: Abrogée par l’annexe ch. 4 de la LF du 21 mars 2003 sur le génie génétique, avec effet au 1er janv. 2004 (RO 2003 4803; FF 2000 2283).
-[^187]: Nouvelle teneur selon le ch. I de la LF du 27 sept. 2024, en vigueur depuis le 1er avr. 2025 (RO 2025 178; FF 2023 239).
-[^188]: Nouvelle teneur selon le ch. II 1 de la LF du 19 mars 2010, en vigueur depuis le 1er août 2010 (RO 2010 3233; FF 2009 4887).
-[^189]: Introduite par le ch. I de la LF du 27 sept. 2019, en vigueur depuis le 1er janv. 2022 (RO 2021 614; FF 2019 1229).
+[^185]: Abrogée par l’annexe ch. 4 de la LF du 21 mars 2003 sur le génie génétique, avec effet au 1er janv. 2004 (RO 2003 4803; FF 2000 2283).
+[^186]: Nouvelle teneur selon le ch. I de la LF du 27 sept. 2024, en vigueur depuis le 1er avr. 2025 (RO 2025 178; FF 2023 239).
+[^187]: Nouvelle teneur selon le ch. II 1 de la LF du 19 mars 2010, en vigueur depuis le 1er août 2010 (RO 2010 3233; FF 2009 4887).
+[^188]: Introduite par le ch. I de la LF du 27 sept. 2019, en vigueur depuis le 1er janv. 2022 (RO 2021 614; FF 2019 1229).
+[^189]: Introduite par l’annexe ch. 4 de la LF du 15 mars 2024 (RO 2024 376; FF 2022 2651). Nouvelle teneur selon le ch. III de la LF du 15 mars 2024, en vigueur depuis le 1er janv. 2025 (RO 2024 648; FF 2023 13, 437).
 [^190]: Introduite par l’annexe ch. 4 de la LF du 15 mars 2024 (RO 2024 376; FF 2022 2651). Nouvelle teneur selon le ch. III de la LF du 15 mars 2024, en vigueur depuis le 1er janv. 2025 (RO 2024 648; FF 2023 13, 437).
-[^191]: Introduite par l’annexe ch. 4 de la LF du 15 mars 2024 (RO 2024 376; FF 2022 2651). Nouvelle teneur selon le ch. III de la LF du 15 mars 2024, en vigueur depuis le 1er janv. 2025 (RO 2024 648; FF 2023 13, 437).
-[^192]: Introduite par le ch. III de la LF du 15 mars 2024, en vigueur depuis le 1er janv. 2025 (RO 2024 648; FF 2023 13, 437).
-[^193]: Introduit par le ch. I de la LF du 27 sept. 2024, en vigueur depuis le 1er avr. 2025 (RO 2025 178; FF 2023 239).
-[^194]: Nouvelle teneur selon le ch. II 1 de la LF du 19 mars 2010, en vigueur depuis le 1er août 2010 (RO 2010 3233; FF 2009 4887).
-[^195]: Introduit par l’annexe ch. 4 de la LF du 15 mars 2024 (RO 2024 376; FF 2022 2651). Nouvelle teneur selon le ch. III de la LF du 15 mars 2024, en vigueur depuis le 1er janv. 2025 (RO 2024 648; FF 2023 13, 437).
-[^196]: Nouvelle teneur selon le ch. I de la LF du 15 mars 2024, en vigueur depuis le 1er janv. 2025 (RO 2024 648; FF 2023 13, 437).
-[^197]: Nouvelle teneur selon le ch. I de la LF du 27 sept. 2024, en vigueur depuis le 1er avr. 2025 (RO 2025 178; FF 2023 239).
-[^198]: Nouvelle teneur selon le ch. III de la LF du 27 sept. 2024, en vigueur depuis le 1er avr. 2025 (RO 2025 178; FF 2023 239).
-[^199]: Introduite par le ch. I de la LF du 15 mars 2024, en vigueur depuis le 1er janv. 2025 (RO 2024 648; FF 2023 13, 437).
-[^200]: Introduite par le ch. I de la LF du 27 sept. 2019, en vigueur depuis le 1er janv. 2022 (RO 2021 614; FF 2019 1229).
-[^201]: Anciennement: expertises des types et marques d’épreuve.
-[^202]: Nouvelle teneur selon le ch. II 1 de la LF du 19 mars 2010, en vigueur depuis le 1er août 2010 (RO 2010 3233; FF 2009 4887).
-[^203]: Introduit par le ch. I de la LF du 21 déc. 1995 (RO 1997 1155; FF 1993 II 1337). Nouvelle teneur selon le ch. I de la LF du 27 sept. 2024, en vigueur depuis le 1er avr. 2025 (RO 2025 178; FF 2023 239).
-[^204]: Introduit par l’annexe ch. 4 de la LF du 15 mars 2024 (RO 2024 376; FF 2022 2651). Nouvelle teneur selon le ch. I de la LF du 27 sept. 2024, en vigueur depuis le 1er avr. 2025 (RO 2025 178; FF 2023 239).
-[^205]: RS 313.0
-[^206]: Introduit par le ch. I de la LF du 21 déc. 1995 (RO 1997 1155; FF 1993 II 1337). Nouvelle teneur selon l’annexe ch. 4 de la LF du 15 mars 2024, en vigueur depuis le 1er janv. 2025 (RO 2024 376; FF 2022 2651).
-[^207]: Introduit par le ch. I de la LF du 27 sept. 2024, en vigueur depuis le 1er avr. 2025 (RO 2025 178; FF 2023 239).
-[^208]: Anciennement tit. cinquième.
-[^209]: Abrogé par le ch. II 32 de la LF du 20 mars 2008 relative à la mise à jour formelle du droit fédéral, avec effet au 1er août 2008 (RO 2008 3437; FF 2007 5789).
-[^210]: Nouvelle teneur selon l’annexe ch. 4 de la LF du 21 mars 2003 sur le génie génétique, en vigueur depuis le 1er janv. 2004 (RO 2003 4803; FF 2000 2283).
-[^211]: Introduit par le ch. I de la LF du 26 sept. 2014 (RO 2015 865; FF 2014 3505, 3517). Nouvelle teneur selon le ch. I de la LF du 27 sept. 2024, en vigueur depuis le 1er avr. 2025 (RO 2025 178; FF 2023 239).
-[^212]: RS 616.1
-[^213]: Les mod. peuvent être consultées au RO 1984 1122.
-[^214]: ACF du 12 sept. 1984
+[^191]: Introduite par le ch. III de la LF du 15 mars 2024, en vigueur depuis le 1er janv. 2025 (RO 2024 648; FF 2023 13, 437).
+[^192]: Introduit par le ch. I de la LF du 27 sept. 2024, en vigueur depuis le 1er avr. 2025 (RO 2025 178; FF 2023 239).
+[^193]: Nouvelle teneur selon le ch. II 1 de la LF du 19 mars 2010, en vigueur depuis le 1er août 2010 (RO 2010 3233; FF 2009 4887).
+[^194]: Introduit par l’annexe ch. 4 de la LF du 15 mars 2024 (RO 2024 376; FF 2022 2651). Nouvelle teneur selon le ch. III de la LF du 15 mars 2024, en vigueur depuis le 1er janv. 2025 (RO 2024 648; FF 2023 13, 437).
+[^195]: Nouvelle teneur selon le ch. I de la LF du 15 mars 2024, en vigueur depuis le 1er janv. 2025 (RO 2024 648; FF 2023 13, 437).
+[^196]: Nouvelle teneur selon le ch. I de la LF du 27 sept. 2024, en vigueur depuis le 1er avr. 2025 (RO 2025 178; FF 2023 239).
+[^197]: Nouvelle teneur selon le ch. III de la LF du 27 sept. 2024, en vigueur depuis le 1er avr. 2025 (RO 2025 178; FF 2023 239).
+[^198]: Introduite par le ch. I de la LF du 15 mars 2024, en vigueur depuis le 1er janv. 2025 (RO 2024 648; FF 2023 13, 437).
+[^199]: Introduite par le ch. I de la LF du 27 sept. 2019, en vigueur depuis le 1er janv. 2022 (RO 2021 614; FF 2019 1229).
+[^200]: Anciennement: expertises des types et marques d’épreuve.
+[^201]: Nouvelle teneur selon le ch. II 1 de la LF du 19 mars 2010, en vigueur depuis le 1er août 2010 (RO 2010 3233; FF 2009 4887).
+[^202]: Introduit par le ch. I de la LF du 21 déc. 1995 (RO 1997 1155; FF 1993 II 1337). Nouvelle teneur selon le ch. I de la LF du 27 sept. 2024, en vigueur depuis le 1er avr. 2025 (RO 2025 178; FF 2023 239).
+[^203]: Introduit par l’annexe ch. 4 de la LF du 15 mars 2024 (RO 2024 376; FF 2022 2651). Nouvelle teneur selon le ch. I de la LF du 27 sept. 2024, en vigueur depuis le 1er avr. 2025 (RO 2025 178; FF 2023 239).
+[^204]: RS 313.0
+[^205]: Introduit par le ch. I de la LF du 21 déc. 1995 (RO 1997 1155; FF 1993 II 1337). Nouvelle teneur selon l’annexe ch. 4 de la LF du 15 mars 2024, en vigueur depuis le 1er janv. 2025 (RO 2024 376; FF 2022 2651).
+[^206]: Introduit par le ch. I de la LF du 27 sept. 2024, en vigueur depuis le 1er avr. 2025 (RO 2025 178; FF 2023 239).
+[^207]: Anciennement tit. cinquième.
+[^208]: Abrogé par le ch. II 32 de la LF du 20 mars 2008 relative à la mise à jour formelle du droit fédéral, avec effet au 1er août 2008 (RO 2008 3437; FF 2007 5789).
+[^209]: Nouvelle teneur selon l’annexe ch. 4 de la LF du 21 mars 2003 sur le génie génétique, en vigueur depuis le 1er janv. 2004 (RO 2003 4803; FF 2000 2283).
+[^210]: Introduit par le ch. I de la LF du 26 sept. 2014 (RO 2015 865; FF 2014 3505, 3517). Nouvelle teneur selon le ch. I de la LF du 27 sept. 2024, en vigueur depuis le 1er avr. 2025 (RO 2025 178; FF 2023 239).
+[^211]: RS 616.1
+[^212]: Les mod. peuvent être consultées au RO 1984 1122.
+[^213]: ACF du 12 sept. 1984
