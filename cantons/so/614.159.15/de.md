@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "614.159.15"
 title: "Steuerverordnung Nr. 15: Bemessung des Mietwertes der eigenen Wohnung"
 lang: "de"
-version: "2021-01-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/614.159.15/versions/5045/show_as_json"
+version: "2026-04-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/614.159.15/versions/5639/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15045"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Steuerverordnung Nr. 15: Bemessung des Mietwertes der eigenen Wohnung
 
-Vom 28.01.1986 (Stand 01.01.2021)
+Vom 28.01.1986 (Stand 01.04.2026)
 
 Der Regierungsrat des Kantons Solothurn
 
@@ -41,9 +41,9 @@ beschliesst:
 
 - a)\* Gruppe I: Solothurn; Feldbrunnen-St.Niklaus, Grenchen (ausser Staad); Olten.
 - b)\* Gruppe II: Bellach, Bettlach, Langendorf; Biberist, Derendingen, Gerlafingen, Zuchwil; Balsthal, Egerkingen, Oensingen; Schönenwerd, Starrkirch-Wil, Wangen bei Olten; Trimbach; Dornach; Breitenbach.
-- c)\* Gruppe III: Grenchen (nur Staad), Lommiswil, Oberdorf, Riedholz, Rüttenen, Selzach (ausser Altreu, Haag, Oberes Moos und Känelmoos); Lüsslingen-Nennigkofen, Lüterkofen-Ichertswil (ausser Ichertswil); Aeschi (ausser Burgäschi und Steinhof), Deitingen, Etziken, Kriegstetten, Lohn-Ammannsegg, Luterbach, Subingen; Härkingen, Kestenholz, Neuendorf, Niederbuchsiten, Oberbuchsiten; Däniken, Dulliken, Gretzenbach (ausser Grod), Gunzgen (ausser Allmend), Hägendorf, Kappel, Rickenbach; Erlinsbach (nur Niedererlinsbach), Lostorf (ausser Mahren), Niedergösgen, Obergösgen, Winznau; Gempen, Hochwald, Hofstetten-Flüh (ausser Flüh); Büsserach, Kleinlützel, Nunningen.
-- d)\* Gruppe IV: Flumenthal, Günsberg, Hubersdorf, Selzach (nur Altreu, Haag, Oberes Moos und Känelmoos); Buchegg (nur Aetingen, Buchegg, Hessigkofen, Küttigkofen, Kyburg und Mühledorf), Lüterkofen-Ichertswil (nur Ichertswil), Lüterswil- Gächliwil (ausser Gächliwil), Messen (ausser Balm, Brunnenthal und Oberramsern), Schnottwil; Halten, Horriwil, Obergerlafingen, Oekingen, Recherswil; Aedermannsdorf, Herbetswil, Holderbank, Laupersdorf (ohne Höngen), Matzendorf, Mümliswil-Ramiswil (ausser Ramiswil), Welschenrohr; Wolfwil; Boningen, Eppenberg- Wöschnau, Fulenbach, Gretzenbach (nur Grod), Gunzgen (nur Allmend), Walterswil; Erlinsbach (nur Obererlinsbach), Lostorf (nur Mahren), Stüsslingen (ausser Rohr), Wisen; Bättwil, Büren, Hofstetten-Flüh (nur Flüh), Metzerlen-Mariastein, Nuglar- St.Pantaleon, Rodersdorf, Seewen, Witterswil; Bärschwil, Erschwil, Fehren, Himmelried, Meltingen, Zullwil.
-- e)\* Gruppe V: Balm bei Günsberg, Kammersrohr; Biezwil, Buchegg (nur Aetigkofen, Bibern, Brittern, Brügglen, Gossliwil und Tscheppach), Lüterswil-Gächliwil (nur Gächliwil), Messen (nur Balm, Brunnenthal und Oberramsern), Unterramsern; Aeschi (nur Burgäschi und Steinhof), Bolken, Drei Höfe, Hüniken; Gänsbrunnen, Laupersdorf (nur Höngen), Mümliswil-Ramiswil (nur Ramiswil); Hauenstein-Ifenthal, Kienberg, Stüsslingen (nur Rohr); Beinwil, Grindel.
+- c)\* Gruppe III: Grenchen (nur Staad), Lommiswil, Oberdorf, Riedholz, Rüttenen, Selzach (ausser Altreu, Haag, Oberes Moos und Känelmoos); Lüsslingen-Nennigkofen, Lüterkofen-Ichertswil (ausser Ichertswil); Aeschi (ausser Burgäschi und Steinhof), Deitingen, Etziken, Kriegstetten (ausser Halten und Oekingen), Lohn-Ammannsegg, Luterbach, Subingen; Härkingen, Kestenholz, Neuendorf, Niederbuchsiten, Oberbuchsiten; Däniken, Dulliken, Gretzenbach (ausser Grod), Gunzgen (ausser Allmend), Hägendorf, Kappel, Rickenbach; Erlinsbach (nur Niedererlinsbach), Lostorf (ausser Mahren), Niedergösgen, Obergösgen, Winznau; Gempen, Hochwald, Hofstetten-Flüh (ausser Flüh); Büsserach, Kleinlützel, Nunningen.
+- d)\* Gruppe IV: Flumenthal, Günsberg, Hubersdorf, Selzach (nur Altreu, Haag, Oberes Moos und Känelmoos); Buchegg (nur Aetingen, Buchegg, Hessigkofen, Küttigkofen, Kyburg, Mühledorf und Lüterswil), Lüterkofen-Ichertswil (nur Ichertswil), Messen (ausser Balm, Brunnenthal und Oberramsern), Schnottwil; Kriegstetten (nur Halten und Oekingen), Horriwil, Obergerlafingen, Recherswil; Aedermannsdorf, Herbetswil, Holderbank, Laupersdorf (ohne Höngen), Matzendorf, Mümliswil-Ramiswil (ausser Ramiswil), Welschenrohr-Gänsbrunnen (nur Welschenrohr); Wolfwil; Boningen, Eppenberg- Wöschnau, Fulenbach, Gretzenbach (nur Grod), Gunzgen (nur Allmend), Walterswil; Erlinsbach (nur Obererlinsbach), Lostorf (nur Mahren), Stüsslingen (ausser Rohr), Wisen; Bättwil, Büren, Hofstetten-Flüh (nur Flüh), Metzerlen-Mariastein, Nuglar- St.Pantaleon, Rodersdorf, Seewen, Witterswil; Bärschwil, Erschwil, Fehren, Himmelried, Meltingen, Zullwil.
+- e)\* Gruppe V: Balm bei Günsberg, Kammersrohr; Biezwil, Buchegg (nur Aetigkofen, Bibern, Brittern, Brügglen, Gossliwil, Tscheppach und Gächliwil), Messen (nur Balm, Brunnenthal und Oberramsern), Unterramsern; Aeschi (nur Burgäschi und Steinhof), Bolken, Drei Höfe, Hüniken; Welschenrohr-Gänsbrunnen (nur Gänsbrunnen), Laupersdorf (nur Höngen), Mümliswil-Ramiswil (nur Ramiswil); Hauenstein-Ifenthal, Kienberg, Stüsslingen (nur Rohr); Beinwil, Grindel.
 
 ###### § 3 3. Zuschläge
 
@@ -113,7 +113,7 @@ beschliesst:
 
 <sup>1</sup> In besonderen Fällen sind die in § 1 und § 8 genannten Pauschalansätze nicht massgebend, so etwa einerseits für alte, primitiv eingerichtete oder sehr schlecht unterhaltene Häuser oder anderseits für Gebäude mit höchstem Komfort.
 
-<sup>1<sup>bis</sup></sup> Beträgt der nach den §§ 1, 5 und 8 ermittelte Mietwert weniger als 60% des Betrages, der für die Miete einer gleichartigen Wohnung aufgewendet werden müsste (Wohnwert), setzt die Veranlagungsbehörde den Mietwert auf 60% des Wohnwertes fest. Beträgt der nach den §§ 1, 5 und 8 ermittelte Mietwert mehr als 90% des Wohnwertes, setzt die Veranlagungsbehörde den Mietwert auf 90% des Wohnwertes fest.\*
+<sup>1<sup>bis</sup></sup> Beträgt der nach den §§ 1, 5 und 8 ermittelte Mietwert weniger als 60% des Betrages, der für die Miete einer gleichartigen Wohnung aufgewendet werden müsste (Wohnwert), setzt das Kantonale Steueramt den Mietwert auf 60% des Wohnwertes fest. Beträgt der nach den §§ 1, 5 und 8 ermittelte Mietwert mehr als 90% des Wohnwertes, setzt das Kantonale Steueramt den Mietwert auf 90% des Wohnwertes fest.\*
 
 <sup>2</sup> …\*
 
@@ -211,6 +211,10 @@ GS 90, 384
 | 27.10.2020 | 01.01.2021 | § 8 Abs. 1, Tabelle, "schlecht" / "Wohnung gross, über 12 RE" | geändert | GS 2020, 65 |
 | 27.10.2020 | 01.01.2021 | § 8 Abs. 3 | geändert | GS 2020, 65 |
 | 27.10.2020 | 01.01.2021 | § 8 Abs. 4 | eingefügt | GS 2020, 65 |
+| 24.02.2026 | 01.04.2026 | § 2 Abs. 1, c) | geändert | GS 2026, 2 |
+| 24.02.2026 | 01.04.2026 | § 2 Abs. 1, d) | geändert | GS 2026, 2 |
+| 24.02.2026 | 01.04.2026 | § 2 Abs. 1, e) | geändert | GS 2026, 2 |
+| 24.02.2026 | 01.04.2026 | § 9 Abs. 1<sup>bis</sup> | geändert | GS 2026, 2 |
 
 # \* Änderungstabelle - Nach Artikel
 
@@ -225,14 +229,17 @@ GS 90, 384
 | § 2 Abs. 1, c) | 26.09.2006 | 01.01.2007 | geändert | - |
 | § 2 Abs. 1, c) | 22.08.2011 | 01.01.2012 | geändert | GS 2011, 38 |
 | § 2 Abs. 1, c) | 26.08.2013 | 01.01.2014 | geändert | GS 2013, 34 |
+| § 2 Abs. 1, c) | 24.02.2026 | 01.04.2026 | geändert | GS 2026, 2 |
 | § 2 Abs. 1, d) | 26.09.2006 | 01.01.2007 | geändert | - |
 | § 2 Abs. 1, d) | 22.08.2011 | 01.01.2012 | geändert | GS 2011, 38 |
 | § 2 Abs. 1, d) | 26.08.2013 | 01.01.2014 | geändert | GS 2013, 34 |
 | § 2 Abs. 1, d) | 27.10.2020 | 01.01.2021 | geändert | GS 2020, 65 |
+| § 2 Abs. 1, d) | 24.02.2026 | 01.04.2026 | geändert | GS 2026, 2 |
 | § 2 Abs. 1, e) | 26.09.2006 | 01.01.2007 | geändert | - |
 | § 2 Abs. 1, e) | 22.08.2011 | 01.01.2012 | geändert | GS 2011, 38 |
 | § 2 Abs. 1, e) | 26.08.2013 | 01.01.2014 | geändert | GS 2013, 34 |
 | § 2 Abs. 1, e) | 27.10.2020 | 01.01.2021 | geändert | GS 2020, 65 |
+| § 2 Abs. 1, e) | 24.02.2026 | 01.04.2026 | geändert | GS 2026, 2 |
 | § 4 | 26.09.2006 | 01.01.2007 | totalrevidiert | - |
 | § 5 | 26.09.2006 | 01.01.2007 | totalrevidiert | - |
 | § 5 Abs. 3 | 27.09.2016 | 01.01.2017 | eingefügt | GS 2016, 31 |
@@ -298,6 +305,7 @@ GS 90, 384
 | § 8 Abs. 4 | 27.10.2020 | 01.01.2021 | eingefügt | GS 2020, 65 |
 | § 9 | 27.09.2016 | 01.01.2017 | Sachüberschrift geändert | GS 2016, 31 |
 | § 9 Abs. 1<sup>bis</sup> | 28.09.1998 | 01.01.1999 | eingefügt | - |
+| § 9 Abs. 1<sup>bis</sup> | 24.02.2026 | 01.04.2026 | geändert | GS 2026, 2 |
 | § 9 Abs. 2 | 27.10.1992 | 01.01.1993 | eingefügt | - |
 | § 9 Abs. 2 | 27.09.2016 | 01.01.2017 | aufgehoben | GS 2016, 31 |
 
