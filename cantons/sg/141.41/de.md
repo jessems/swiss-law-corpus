@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "141.41"
 title: "Delegationsverordnung"
 lang: "de"
-version: "2026-01-01"
-source: "https://www.lexfind.ch/tolv/257370/de"
+version: "2026-04-01"
+source: "https://www.lexfind.ch/tolv/263541/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15975"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Gesetzessammlung des Kantons St.Gallen
 141.41
 
 Delegationsverordnung*
-vom 4. Januar 2011 (Stand 1. Januar 2026)
+vom 4. Januar 2011 (Stand 1. April 2026)
 
 Die Regierung des Kantons St.Gallen
 erlässt
@@ -203,6 +203,7 @@ Art. 6, Abs. 1
 Art. 6a
 Anhang 1
 Anhang 1
+Anhang 1
 Anhang 2
 Anhang 2
 Anhang 2
@@ -217,7 +218,6 @@ Anhang 2
 Anhang 2
 Anhang 2
 Anhang 2
-Anhang 3
 Anhang 3
 Anhang 3
 Anhang 3
@@ -317,6 +317,7 @@ Vollzugsbeginn
 2018-001
 2020-030
 2023-072
+2026-008
 2014-020
 2015-042
 2015-041
@@ -338,12 +339,12 @@ Vollzugsbeginn
 2018-001
 2018-017
 2018-052
-2019-002
 
 05.12.2017
 05.12.2017
 05.05.2020
 21.11.2023
+24.02.2026
 03.12.2013
 09.12.2014
 09.12.2014
@@ -365,12 +366,12 @@ Vollzugsbeginn
 05.12.2017
 05.12.2017
 19.06.2018
-30.10.2018
 
 01.01.2018
 01.01.2018
 01.06.2020
 01.01.2024
+01.04.2026
 01.01.2014
 01.01.2015
 01.01.2015
@@ -392,7 +393,6 @@ Vollzugsbeginn
 01.01.2018
 01.01.2018
 01.07.2018
-01.01.2019
 
 141.41
 Bestimmung
@@ -414,6 +414,7 @@ Anhang 3
 Anhang 3
 Anhang 3
 Anhang 3
+Anhang 3
 Anhang 4
 Anhang 4
 Anhang 4
@@ -437,10 +438,10 @@ Anhang 6
 Anhang 6
 Anhang 6
 Anhang 6
-Anhang 7
 Anhang 7
 
 Änderungstyp
+Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
@@ -483,9 +484,9 @@ Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
-Inhalt geändert
 
 nGS-Fundstelle
+2019-002
 2019-020
 2019-036
 2019-048
@@ -525,6 +526,7 @@ nGS-Fundstelle
 2021-066
 
 Erlassdatum
+30.10.2018
 11.12.2018
 16.04.2019
 18.06.2019
@@ -564,6 +566,7 @@ Erlassdatum
 29.06.2021
 
 Vollzugsbeginn
+01.01.2019
 01.01.2019
 01.06.2019
 01.08.2019
@@ -607,26 +610,24 @@ Vollzugsbeginn
 2025-016
 2025-061
 2013-016
-2016-055
 
 09.11.2021
 21.11.2023
 29.04.2025
 25.11.2025
 08.10.2013
-17.05.2016
 
 01.01.2022
 01.01.2024
 01.06.2025
 01.01.2026
 01.11.2013
-01.06.2016
 
 5
 
 141.41
 Bestimmung
+Anhang 7
 Anhang 7
 Anhang 7
 Anhang 7
@@ -667,8 +668,10 @@ Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
+Inhalt geändert
 
 nGS-Fundstelle
+2016-055
 2017-008
 2018-001
 2019-036
@@ -690,6 +693,7 @@ nGS-Fundstelle
 2025-059
 
 Erlassdatum
+17.05.2016
 22.11.2016
 05.12.2017
 16.04.2019
@@ -711,6 +715,7 @@ Erlassdatum
 18.11.2025
 
 Vollzugsbeginn
+01.06.2016
 01.01.2017
 01.01.2018
 01.06.2019
@@ -751,7 +756,6 @@ Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
-Inhalt geändert
 
 nGS-Fundstelle
 46–2
@@ -772,7 +776,6 @@ nGS-Fundstelle
 2017-023
 2017-023
 2017-033
-2017-046
 2017-046
 
 * Änderungstabelle - Nach Erlassdatum
@@ -795,7 +798,6 @@ Erlassdatum
 14.03.2017
 14.03.2017
 16.05.2017
-27.06.2017
 27.06.2017
 
 6
@@ -820,7 +822,6 @@ Vollzugsbeginn
 01.04.2017
 01.07.2017
 01.10.2017
-01.10.2017
 
 Bestimmung
 Erlass
@@ -842,10 +843,10 @@ Anhang 2
 Anhang 5
 Anhang 6
 Anhang 2
-Anhang 3
 
 141.41
 Erlassdatum
+27.06.2017
 27.06.2017
 05.12.2017
 05.12.2017
@@ -854,12 +855,14 @@ Erlassdatum
 
 Vollzugsbeginn
 01.10.2017
+01.10.2017
 01.01.2018
 01.01.2018
 01.01.2018
 01.01.2018
 
 Bestimmung
+Anhang 3
 Anhang 6
 Art. 1, Abs. 3
 Art. 2, Abs. 1
@@ -911,7 +914,6 @@ Art. 6
 10.11.2020
 08.12.2020
 15.12.2020
-16.02.2021
 
 01.01.2018
 01.01.2018
@@ -946,7 +948,6 @@ Art. 6
 01.01.2021
 01.01.2021
 01.01.2021
-18.02.2021
 
 Art. 6, Abs. 1
 Art. 6a
@@ -981,20 +982,19 @@ Anhang 7
 Anhang 6
 Anhang 3
 Anhang 2
-Anhang 2
 
 Änderungstyp
 Inhalt geändert
-eingefügt
-geändert
-geändert
-Artikeltitel geändert
-geändert
-eingefügt
-Artikeltitel geändert
-geändert
-eingefügt
 Inhalt geändert
+eingefügt
+geändert
+geändert
+Artikeltitel geändert
+geändert
+eingefügt
+Artikeltitel geändert
+geändert
+eingefügt
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
@@ -1028,6 +1028,7 @@ Inhalt geändert
 Inhalt geändert
 
 nGS-Fundstelle
+2017-046
 2017-046
 2018-001
 2018-001
@@ -1069,12 +1070,12 @@ nGS-Fundstelle
 2020-097
 2020-100
 2020-122
-2021-012
 
 7
 
 141.41
 Erlassdatum
+16.02.2021
 11.05.2021
 01.06.2021
 15.06.2021
@@ -1082,6 +1083,7 @@ Erlassdatum
 29.06.2021
 
 Vollzugsbeginn
+18.02.2021
 01.06.2021
 02.06.2021
 01.07.2021
@@ -1089,6 +1091,7 @@ Vollzugsbeginn
 01.10.2021
 
 Bestimmung
+Anhang 2
 Anhang 8
 Anhang 8
 Anhang 2
@@ -1128,6 +1131,7 @@ Anhang 6
 25.11.2025
 25.11.2025
 25.11.2025
+24.02.2026
 
 01.08.2021
 01.10.2021
@@ -1162,6 +1166,7 @@ Anhang 6
 01.01.2026
 01.01.2026
 01.01.2026
+01.04.2026
 
 Anhang 5
 Anhang 8
@@ -1196,10 +1201,12 @@ Anhang 3
 Anhang 4
 Anhang 5
 Anhang 6
+Anhang 1
 
 8
 
 Änderungstyp
+Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
@@ -1238,8 +1245,10 @@ Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
+Inhalt geändert
 
 nGS-Fundstelle
+2021-012
 2021-042
 2021-046
 2021-050
@@ -1278,6 +1287,7 @@ nGS-Fundstelle
 2025-061
 2025-061
 2025-061
+2026-008
 
 141.41
 Anhang
@@ -1350,13 +1360,39 @@ SK.A.033
 
 …
 
+…
+
 SK.A.043
 
 …
 
 …
 
-SK.A.052
+…
+
+1
+sGS 140.1.
+2
+Geändert durch XXIV. Nachtrag vom 21. November 2023, nGS 2023-072.
+3	Aufgehoben durch XIII. Nachtrag vom 5. Mai 2020, nGS 2020-030.
+
+141.41
+Angelegenheit
+
+Ermächtigte
+Mitarbeiterinnen
+und Mitarbeiter
+
+Nr.
+
+Zuständige
+Dienststelle
+
+Umschreibung
+
+Grundlage
+
+SK.A.054
 
 Staatskanzlei
 
@@ -1365,8 +1401,6 @@ Bewilligung für
 die Nutzung von
 Räumen im Regierungsgebäude
 
-…
-…
 Verordnung über
 die Raumnutzung
 im Regierungs­
@@ -1379,34 +1413,17 @@ nutzung, bei
 Verzicht auf
 Erhebung der
 Benützungsgebühr
+oder bei Fotooder Filmaufnahmen, die nicht
+ausschliesslich
+der privaten Verwendung dienen,
 Leiterin oder Leiter
 der Dienststelle
 Infrastruktur und
 zentrale Services
 
-1
-sGS 140.1.
-2
-Geändert durch XXIV. Nachtrag vom 21. November 2023, nGS 2023-072.
-3	Aufgehoben durch XIII. Nachtrag vom 5. Mai 2020, nGS 2020-030.
-
-141.41
-
-Nr.
-
-Zuständige
-Dienststelle
-
-SK.A.06 4
+SK.A.06 5
 
 Staatskanzlei
-
-4
-
-Angelegenheit
-Umschreibung
-
-Grundlage
 
 Erteilung der
 Bewilligung über
@@ -1419,16 +1436,14 @@ Verordnung über
 den Klosterplatz
 in St.Gallen
 
-Ermächtigte
-Mitarbeiterinnen
-und Mitarbeiter
-
 Leiterin oder
 Leiter der
 Dienststelle
 Infrastruktur und
 zentrale Services
 
+4	Geändert durch Abschnitt II des III. Nachtrags zur V über die Raumnutzung im Regierungsgebäude vom 24. Februar 2026, nGS 2026-008.
+5
 Geändert durch XXIV. Nachtrag vom 21. November 2023, nGS 2023-072.
 
 141.41
