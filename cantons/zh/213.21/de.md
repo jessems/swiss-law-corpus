@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "213.21"
 title: "Verordnung über die Organisation der Oberstaatsanwaltschaft und der Staatsanwaltschaften"
 lang: "de"
-version: "2020-04-01"
-source: "https://zh.odat.ch/cc/213.21-108.html"
+version: "2026-04-01"
+source: "https://zh.odat.ch/cc/213.21-132.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22573"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -88,17 +88,18 @@ Die Leitung kann die Leitenden Staatsanwältinnen und Leitenden Staatsanwälte z
 
 <sup>2</sup> Werden Staatsanwältinnen und Staatsanwälte in einem anderen Amtskreis eingesetzt, handeln sie für diesen Amtskreis.
 
-###### § 10[^1] Kantonale Staatsanwaltschaften
+###### § 10[^6] Kantonale Staatsanwaltschaften
 
-<sup>1</sup> Zur Bearbeitung besonderer Geschäfte bestehen drei für das ganze Kantonsgebiet zuständige Staatsanwaltschaften:
+<sup>1</sup> Zur Bearbeitung besonderer Geschäfte bestehen vier für das ganze Kantonsgebiet zuständige Staatsanwaltschaften:
 
 - a. Staatsanwaltschaft I für schwere Gewaltkriminalität,
 - b. Staatsanwaltschaft II für Schwerpunktkriminalität, Cybercrime und Besondere Untersuchungen,
-- c. Staatsanwaltschaft III für qualifizierte Wirtschaftskriminalität und internationale Rechtshilfe.
+- c. Staatsanwaltschaft III für qualifizierte Wirtschaftskriminalität und internationale Rechtshilfe,
+- d. Entlastungsstaatsanwaltschaft zur Entlastung der anderen Staatsanwaltschaften.
 
 <sup>2</sup> Der Amtssitz der Kantonalen Staatsanwaltschaften ist Zürich.
 
-###### § 10a[^6] Zweigstellen
+###### § 10a[^7] Zweigstellen
 
 Die Direktion der Justiz und des Innern kann Zweigstellen einrichten.
 
@@ -130,7 +131,7 @@ Jede Staatsanwaltschaft wird von einer Leitenden Staatsanwältin oder einem Leit
 
 §§ 14–19.[^5]
 
-§§ 20 und 21.[^7]
+§§ 20 und 21.[^8]
 
 §§ 22–26.[^5]
 
@@ -159,7 +160,7 @@ Jede Staatsanwaltschaft wird von einer Leitenden Staatsanwältin oder einem Leit
 
 Die Oberstaatsanwaltschaft erlässt die für den Vollzug dieser Verordnung notwendigen Weisungen.
 
-###### § 29[^7]
+###### § 29[^8]
 
 ###### § 30 Inkrafttreten
 
@@ -176,5 +177,6 @@ Die Verordnung über die Staatsanwaltschaft vom 12. Dezember 1990 und die Verord
 [^3]: LS 211.1.
 [^4]: Fassung gemäss RRB vom 3. November 2010 (OS 65, 770; ABl 2010, 2429). In Kraft seit 1. Januar 2011.
 [^5]: Aufgehoben durch RRB vom 15. Januar 2020 (OS 75, 104; ABl 2020-01-31). In Kraft seit 1. April 2020.
-[^6]: Eingefügt durch RRB vom 3. November 2010 (OS 65, 770; ABl 2010, 2429). In Kraft seit 1. Januar 2011.
-[^7]: Aufgehoben durch RRB vom 3. November 2010 (OS 65, 770; ABl 2010, 2429). In Kraft seit 1. Januar 2011.
+[^6]: Fassung gemäss RRB vom 28. Januar 2026 (OS 81, 87; ABl 2026-02-13). In Kraft seit 1. April 2026.
+[^7]: Eingefügt durch RRB vom 3. November 2010 (OS 65, 770; ABl 2010, 2429). In Kraft seit 1. Januar 2011.
+[^8]: Aufgehoben durch RRB vom 3. November 2010 (OS 65, 770; ABl 2010, 2429). In Kraft seit 1. Januar 2011.
