@@ -4,8 +4,8 @@ sr: "812.214.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2001/443"
 title: "Ordinanza dell'Istituto svizzero per gli agenti terapeutici del 9 novembre 2001 concernente l'emanazione della farmacopea e il riconoscimento di altre farmacopee"
 lang: "it"
-version: "2026-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/443/20260101/it/xml/fedlex-data-admin-ch-eli-cc-2001-443-20260101-it-xml-1.xml"
+version: "2026-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2001/443/20260401/it/xml/fedlex-data-admin-ch-eli-cc-2001-443-20260401-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordinanza<br>dell’Istituto svizzero per gli agenti terapeutici<br>concernente l’emanazione della farmacopea <br>e il riconoscimento di altre farmacopee<sup>[^1]</sup>
 
-del 9 novembre 2001 (Stato 1° gennaio 2026)
+del 9 novembre 2001 (Stato 1° aprile 2026)
 
 Il Consiglio dell’Istituto svizzero per gli agenti terapeutici (Consiglio dell’Istituto),
 
@@ -25,7 +25,7 @@ ordina:
 
 Per farmacopea si intendono:
 
-- a.[^7] Pharmacopoea*Europaea,* 12<sup>a</sup> edizione[^8], numero 12.1 (Ph. Eur. 12.1), del novembre 2024;
+- a.[^7] *Pharmacopoea Europaea,* 12<sup>a</sup> edizione[^8], numero 12.2 (Ph. Eur. 12.2), del marzo 2025;
 - b.[^9] *Pharmacopoea Helvetica*, 12<sup>a</sup> edizione[^10] (Ph. Helv. 12), dell’agosto 2022 e la modifica urgente dei capitoli 20.1.A.2, 20.1.B, 20.2.A.2, 20.2.B, 20.3.A.2, 20.3.B, 21.1.A.2 e 21.1.B della *Pharmacopoea Helvetica* dell’aprile 2025.
 
 ###### Art. 1a[^11] Farmacopee riconosciute
@@ -54,8 +54,8 @@ Sono riconosciute come farmacopee o loro parti specialmente designate:
 [^4]: [RU 2001 3025. RU 2018 3577 all. 6 cifra I n. 3]
 [^5]: Nuovo testo giusta l’all. 7 cifra I dell’O del 22 giu. 2006 sui medicamenti complementari e fitoterapeutici, in vigore dal 1° ott. 2006 (RU 2006 3641).
 [^6]: Nuovo testo giusta la cifra I dell’O del Consiglio dell’Istituto del 14 mar. 2025, in vigore dal 1° lug. 2025 (RU 2025 186).
-[^7]: Nuovo testo giusta la cifra I dell’O del Consiglio dell’Istituto del 26 set. 2025, in vigore dal 1° gen. 2026 (RU 2025 598).
-[^8]: La versione originale della Pharmacopoea Europaea è edita dal Consiglio d’Europa. L’edizione originale francese può essere ottenuta presso l’Ufficio federale delle costruzioni e della logistica (UFCL), Vendita di pubblicazioni federali, 3003 Berna, www.pubblicazionifederali.admin.ch , alle condizioni previste dall’ordinanza del 19 nov. 2014 sugli emolumenti per le pubblicazioni (OEm-Pub; RS 172.041.11). Fino alla pubblicazione della versione tedesca, le bozze di singoli testi in lingua tedesca sono ottenibili presso la divisione della Farmacopea dell’Istituto svizzero per gli agenti terapeutici (Swissmedic).
+[^7]: Nuovo testo giusta la cifra I dell’O del Consiglio dell’Istituto del 21 nov. 2025, in vigore dal 1° apr. 2026 (RU 2025 821).
+[^8]: La versione originale della Pharmacopoea Europaea è edita dal Consiglio d’Europa. Una versione stampata dell’edizione francese può essere ottenuta presso l’Ufficio federale delle costruzioni e della logistica (UFCL), Vendita di pubblicazioni federali, 3003 Berna, www.pubblicazionifederali.admin.ch, alle condizioni previste dall’ordinanza del 19 nov. 2014 sugli emolumenti per le pubblicazioni (OEm-Pub; RS 172.041.11). Fino alla pubblicazione della versione tedesca, le bozze di singoli testi in lingua tedesca sono ottenibili presso la divisione della Farmacopea dell’Istituto svizzero per gli agenti terapeutici (Swissmedic).
 [^9]: Nuovo testo giusta la cifra I dell’O dell’Istituto del 30 apr. 2025, in vigore dal 1° giu. 2025 (RU 2025 301).
 [^10]: La Pharmacopoea Helvetica è edita da Swissmedic. Può essere consultata all’indirizzo Internet www.phhelv.ch o ottenuta presso l’UFCL, Vendita di pubblicazioni federali, 3003 Berna, www.pubblicazionifederali.admin.ch, alle condizioni previste dall’OEm‑Pub.
 [^11]: Introdotto dall’all. 7 cifra I dell’O del 22 giu. 2006 sui medicamenti complementari e fitoterapeutici, in vigore dal 1° ott. 2006 (RU 2006 3641).
