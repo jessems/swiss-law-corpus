@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1984/1122_1122_1122"
 title: "Legge federale del 7 ottobre 1983 sulla protezione dell'ambiente (Legge sulla protezione dell'ambiente, LPAmb)"
 short: "LPAmb"
 lang: "it"
-version: "2025-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1984/1122_1122_1122/20250401/it/xml/fedlex-data-admin-ch-eli-cc-1984-1122_1122_1122-20250401-it-xml-4.xml"
+version: "2026-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1984/1122_1122_1122/20260401/it/xml/fedlex-data-admin-ch-eli-cc-1984-1122_1122_1122-20260401-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Legge federale <br>sulla protezione dell’ambiente
 
 (Legge sulla protezione dell’ambiente, LPAmb[^1])
 
-del 7 ottobre 1983 (Stato 1° aprile 2025)
+del 7 ottobre 1983 (Stato 1° aprile 2026)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -287,21 +287,44 @@ I proprietari degli impianti fissi rumorosi assumono le spese delle necessarie m
 
 <sup>2</sup> Il Consiglio federale stabilisce la protezione minima in via d’ordinanza.
 
-###### Art. 22 Permessi di costruzione in zone esposte al rumore
+###### Art. 22[^35] Permessi di costruzione in zone esposte al rumore
 
-<sup>1</sup> I permessi di costruzione per edifici nuovi, destinati al soggiorno prolungato di persone, sono concessi, con riserva del capoverso 2, soltanto se i valori limite delle immissioni non sono superati.
+<sup>1</sup> I permessi di costruzione di edifici destinati al soggiorno prolungato di persone e quelli concernenti la loro modifica sostanziale sono concessi, fatto salvo il capoverso 2, soltanto se i valori limite delle immissioni possono essere rispettati, sempre che esigerne il rispetto non risulti sproporzionato.
 
-<sup>2</sup> Se i valori limite delle immissioni sono superati, i permessi di costruzione per edifici nuovi, destinati al soggiorno prolungato di persone, sono concessi soltanto qualora i locali siano disposti opportunamente e siano state prese le eventuali misure complementari di protezione acustica ancora necessarie.[^35]
+<sup>2</sup>
+
+Se i valori limite delle immissioni non possono essere rispettati, il permesso di costruzione può essere concesso soltanto se:
+
+- a.
+  in ogni unità abitativa:
+  - 1. per aerare e ventilare i locali sensibili al rumore viene installato un impianto di ventilazione controllata, e
+    - ‒ si dispone di un impianto di raffrescamento, o
+    - ‒ almeno un locale sensibile al rumore dispone di una finestra in corrispondenza della quale i valori limite delle immissioni sono rispettati,
+  - 2. almeno la metà dei locali sensibili al rumore dispone di una finestra in corrispondenza della quale i valori limite delle immissioni sono rispettati, o
+  - 3. almeno un locale sensibile al rumore dispone di una finestra in corrispondenza della quale i valori limite delle immissioni sono rispettati e uno spazio esterno ad uso privato dove i valori limite delle immissioni sono rispettati; e
+- b. la protezione edile minima contro il rumore esterno e interno di cui all’articolo 21 è rafforzata in modo adeguato e proporzionato.
+
+<sup>3</sup> Possono essere concesse deroghe ai requisiti di cui al capoverso 2 lettera a per il rumore prodotto dagli aeromobili o per una percentuale limitata delle unità abitative di grandi complessi residenziali.
+
+<sup>4</sup> I titolari di impianti restano tenuti a limitare le emissioni anche dopo che è stato loro rilasciato un permesso di costruzione conformemente ai capoversi 2 e 3.
 
 ###### Art. 23 Valori di pianificazione
 
 Per la pianificazione di nuove zone edificabili e la protezione contro il rumore prodotto da nuovi impianti fissi, il Consiglio federale stabilisce valori limite di pianificazione inferiori ai valori limite delle immissioni.
 
-###### Art. 24 Requisiti per le zone edificabili
+###### Art. 24[^36] Requisiti per le zone edificabili
 
-<sup>1</sup> Le nuove zone per la costruzione di abitazioni o di altri edifici, destinati al soggiorno prolungato di persone, possono essere previste soltanto nelle regioni in cui le immissioni foniche non superano i valori di pianificazione o nelle quali questi valori possono essere rispettati mediante misure di pianificazione, sistemazione o costruzione. Il cambiamento di destinazione delle zone edificabili non implica una delimitazione di nuove zone edificabili.[^36]
+<sup>1</sup> Le zone per la costruzione di abitazioni o di altri edifici destinati al soggiorno prolungato di persone possono essere delimitate soltanto se i valori di pianificazione possono essere rispettati.
 
-<sup>2</sup> Le zone esistenti, ma non ancora urbanizzate per la costruzione di abitazioni o di altri edifici destinati al soggiorno prolungato di persone, nelle quali i valori di pianificazione sono superati, devono essere riservate per usi meno sensibili al rumore, eccetto che, nella parte preponderante di tali zone, i valori di pianificazione possano venir rispettati mediante misure di pianificazione, sistemazione o costruzione.
+<sup>2</sup> Nelle zone edificabili le modifiche dei piani di utilizzazione destinate ad accrescere lo spazio abitativo possono essere approvate soltanto se i valori limite delle immissioni possono essere rispettati.
+
+<sup>3</sup>
+
+In deroga ai capoversi 1 e 2, le zone edificabili possono essere delimitate o le modifiche dei piani di utilizzazione nelle zone edificabili possono essere approvate se:
+
+- a. sussiste un interesse preponderante allo sviluppo centripeto degli insediamenti;
+- b. all’interno della zona edificabile o nelle sue vicinanze vi è uno spazio libero confacente alla densità e al tipo di utilizzazione della zona, destinato allo svago e al ristoro della popolazione interessata; e
+- c. sono previste misure, in particolare per le infrastrutture per i trasporti stradali nonché per gli edifici e i loro dintorni, che concorrono ad assicurare una qualità abitativa adeguata sotto il profilo acustico.
 
 ###### Art. 25 Costruzione di impianti fissi
 
@@ -615,22 +638,7 @@ I Cantoni provvedono affinché i costi di smaltimento dei rifiuti urbani, per qu
 
 <sup>5</sup> L’importazione dei prodotti soggetti alla tassa di cui al capoverso 1 è esclusa dalla dichiarazione semplificata delle merci secondo la legislazione doganale.[^60]
 
-###### Art. 32b Garanzie finanziarie relative alle discariche
-
-<sup>1</sup> Chi gestisce o intende gestire una discarica deve garantire la copertura dei costi per la chiusura, gli interventi ulteriori e il risanamento, mediante accantonamento, assicurazione o in altro modo.
-
-<sup>2</sup> Il titolare della discarica che si fa garante deve notificare ogni anno all’autorità l’ammontare della garanzia.
-
-<sup>3</sup> Il terzo che si porta garante deve notificare all’autorità l’esistenza, la sospensione o la cessazione della garanzia. Il Consiglio federale può prevedere che la garanzia sia sospesa o cessi soltanto 60 giorni dopo il ricevimento della notifica.
-
-<sup>4</sup>
-
-Il Consiglio federale può emanare prescrizioni sulla garanzia. Può in particolare:
-
-- a. fissarne l’entità e la durata o lasciare che sia l’autorità a decidere di caso in caso;
-- b. prevedere che la chiusura della discarica comporti il trasferimento al Cantone della proprietà del fondo sul quale la discarica è situata e regolare la questione dell’indennizzo.
-
-###### Art. 32a<sup>ter</sup>[^61]
+###### Art. 32a<sup>ter</sup> [^61]
 
 ###### Art. 32a<sup>quater</sup>[^62] Garanzia di pagamento dei tributi di legge
 
@@ -673,6 +681,21 @@ Può disporre i provvedimenti amministrativi seguenti:
 ###### Art. 32a<sup>octies</sup>[^67] Considerazione delle normative dei principali partner commerciali
 
 Nell’attuare gli articoli 32*a*<sup>bis</sup>–32*a*<sup>septies</sup> il Consiglio federale tiene conto delle normative dei principali partner commerciali della Svizzera.
+
+###### Art. 32b Garanzie finanziarie relative alle discariche
+
+<sup>1</sup> Chi gestisce o intende gestire una discarica deve garantire la copertura dei costi per la chiusura, gli interventi ulteriori e il risanamento, mediante accantonamento, assicurazione o in altro modo.
+
+<sup>2</sup> Il titolare della discarica che si fa garante deve notificare ogni anno all’autorità l’ammontare della garanzia.
+
+<sup>3</sup> Il terzo che si porta garante deve notificare all’autorità l’esistenza, la sospensione o la cessazione della garanzia. Il Consiglio federale può prevedere che la garanzia sia sospesa o cessi soltanto 60 giorni dopo il ricevimento della notifica.
+
+<sup>4</sup>
+
+Il Consiglio federale può emanare prescrizioni sulla garanzia. Può in particolare:
+
+- a. fissarne l’entità e la durata o lasciare che sia l’autorità a decidere di caso in caso;
+- b. prevedere che la chiusura della discarica comporti il trasferimento al Cantone della proprietà del fondo sul quale la discarica è situata e regolare la questione dell’indennizzo.
 
 ###### Art. 32b<sup>bis</sup>[^68] Finanziamento dello sgombero di materiale di scavo in siti inquinati
 
@@ -1643,8 +1666,8 @@ Data dell’entrata in vigore: 1° gennaio 1985[^217]
 [^32]: RS 172.021
 [^33]: Introdotto dalla cifra I della LF del 15 mar. 2024, in vigore dal 1° gen. 2025 (RU 2024 648; FF 2023 13, 437).
 [^34]: Nuovo testo giusta la cifra I n. 10 della LF del 17 mar. 2017 sul programma di stabilizzazione 2017–2019, in vigore dal 1° gen. 2018 (RU 2017 5205; FF 2016 4135).
-[^35]: Nuovo testo giusta la cifra I della LF del 21 dic. 1995, in vigore dal 1° lug. 1997 (RU 1997 1155; FF 1993 II 1213).
-[^36]: Per. introdotto dalla cifra I della LF del 21 dic. 1995, in vigore dal 1° lug. 1997 (RU 1997 1155; FF 1993 II 1213).
+[^35]: Nuovo testo giusta la cifra I della LF del 27 set. 2024, in vigore dal 1° apr. 2026 (RU 2025 178; 2026 113; FF 2023 239).
+[^36]: Nuovo testo giusta la cifra I della LF del 27 set. 2024, in vigore dal 1° apr. 2026 (RU 2025 178; 2026 113; FF 2023 239).
 [^37]: Nuovo testo giusta la cifra I della LF del 21 dic. 1995, in vigore dal 1° lug. 1997 (RU 1997 1155; FF 1993 II 1213).
 [^38]: Nuovo testo giusta la cifra I della LF del 21 dic. 1995, in vigore dal 1° lug. 1997 (RU 1997 1155; FF 1993 II 1213).
 [^39]: Nuovo testo giusta la cifra I della LF del 21 dic. 1995, in vigore dal 1° lug. 1997 (RU 1997 1155; FF 1993 II 1213).

@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1984/1122_1122_1122"
 title: "Federal Act of 7 October 1983 on the Protection of the Environment (Environmental Protection Act, EPA)"
 short: "EPA"
 lang: "en"
-version: "2025-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1984/1122_1122_1122/20250401/en/xml/fedlex-data-admin-ch-eli-cc-1984-1122_1122_1122-20250401-en-xml-1.xml"
+version: "2026-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1984/1122_1122_1122/20260401/en/xml/fedlex-data-admin-ch-eli-cc-1984-1122_1122_1122-20260401-en-xml-1.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Federal Act<br>on the Protection of the Environment
 
 (Environmental Protection Act, EPA)
 
-of 7 October 1983 (Status as of 1 April 2025)
+of 7 October 1983 (Last amended on 1 April 2026)
 
 The Federal Assembly of the Swiss Confederation,
 
@@ -289,21 +289,44 @@ The owners of fixed installations emitting noise bear the cost of the required s
 
 <sup>2</sup> The Federal Council determines the minimum protection required by ordinance.
 
-###### Art. 22 Building permits in areas affected by noise
+###### Art. 22[^33] Building permits in areas affected by noise
 
-<sup>1</sup> Building permits for new buildings intended for use as long-stay accommodation are issued, subject to paragraph 2, only if the ambient limit values are not exceeded.
+<sup>1</sup> Subject to paragraph 2, building permits for the construction or substantial alteration of buildings intended for use as long-stay accommodation shall be issued, only if the ambient limit values can be complied with, insofar as this is proportionate.
 
-<sup>2</sup> If the ambient limit values are exceeded, building permits for new buildings intended for use as long-stay accommodation are issued only if the rooms are suitably arranged and any necessary additional soundproofing measures are taken.[^33]
+<sup>2</sup>
+
+If the ambient limit values cannot be met, a building permit may only be issued if:
+
+- a.
+  for each residential unit:
+  - 1. a controlled ventilation system is installed to ventilate and extract air from noise-sensitive rooms, and
+    - – a cooling system is installed, or
+    - – at least one noise-sensitive room has a window that complies with the ambient limit values,
+  - 2. at least half of the noise-sensitive rooms have a window that complies with the ambient limit values, or
+  - 3. at least one noise-sensitive room has a window that complies with the ambient limit values, and there is an outdoor area available for private use in which the ambient limit values are complied with; and
+- b. the minimum soundproofing measures to protect against external and internal noise, as set out in Article 21, are increased appropriately and proportionately.
+
+<sup>3</sup> Exemptions from the requirements set out in paragraph 2 letter a may be granted in the case of aircraft noise or for a small number of residential units in large housing developments.
+
+<sup>4</sup> The obligation on operators of installations to limit emissions remains in force even if a building permit is granted in accordance with paragraphs 2 and 3.
 
 ###### Art. 23 Planning values
 
 The Federal Council lays down maximum planning values for the planning of new building zones and for protection against noise from new fixed installations. These planning values are lower than the ambient limit values.
 
-###### Art. 24 Standards for building zones
+###### Art. 24[^34] Standards for building zones
 
-<sup>1</sup> New building zones intended for residential buildings or for other buildings intended as long-stay accommodation may be planned only in areas where ambient noise levels do not exceed the planning values or in areas where these values can be met by the application of planning, design or structural measures. The rezoning of building zones does not constitute the definition of new building zones.[^34]
+<sup>1</sup> Building zones intended for residential buildings or for other buildings intended as long-stay accommodation may only be designated if the planning values can be met.
 
-<sup>2</sup> If the planning values are exceeded in an existing but as yet undeveloped building zone intended for residential buildings or other buildings intended as long-stay accommodation, it must be reallocated for a use that is less sensitive to noise, unless the planning values can be met in the greater part of the area by the application of planning, design or structural measures.
+<sup>2</sup> In building zones, amendments to land-use plans intended to create additional housing may only be approved if the ambient limit values are complied with.
+
+<sup>3</sup>
+
+Notwithstanding paragraphs 1 and 2, building zones may be designated or amendments made to land-use plans within building zones if:
+
+- a. there is an overriding interest in development within the building zone;
+- b. within the building zone or in its vicinity, there is an open space suitable for recreational use that is accessible to the local population and commensurate with the density and type of use of the zone; and
+- c. measures are planned, particularly in relation to road infrastructure, buildings and their surroundings, to ensure an appropriate quality of life in terms of noise levels.
 
 ###### Art. 25 Construction of fixed installations
 
@@ -1162,7 +1185,7 @@ The Federal Council may require the regular inspection of installations such as 
 
 ###### Art. 47 Information and professional secrecy[^120]
 
-<sup>1</sup> and<sup>2</sup> ...[^121]
+<sup>1 and<sup>2</sup></sup> ...[^121]
 
 <sup>3</sup> All those responsible for enforcing this Act as well as experts and members of commissions and technical committees are bound by official secrecy.
 
@@ -1248,15 +1271,15 @@ The Federal Council may stipulate that parties must file documents with the fede
 
 <sup>2</sup> It may recognise a different method from a qualified electronic signature for a party to confirm information when electronically filing submissions whose signature is required by law.
 
-### Section 1a Appeals[^136]
+### Section 1a[^136] Appeals[^137]
 
-###### Art. 54[^137] ...[^138]
+###### Art. 54[^138] ...[^139]
 
 Appeal proceedings are governed by the general provisions on the administration of federal justice.
 
-### Section 2 Organisations’ Right of Appeal against Rulings on Installations[^139]
+### Section 2 Organisations’ Right of Appeal against Rulings on Installations[^140]
 
-###### Art. 55[^140] Organisations with the right to appeal
+###### Art. 55[^141] Organisations with the right to appeal
 
 <sup>1</sup>
 
@@ -1273,15 +1296,15 @@ Environmental protection organisations have the right of appeal against rulings 
 
 <sup>5</sup> The organisations may authorise their legally independent cantonal and supra-cantonal subsidiary organisations to file objections and on a case-by-case basis to file appeals that relate to their local field of activity.
 
-###### Art. 55a[^141] Notification of the ruling
+###### Art. 55a[^142] Notification of the ruling
 
 <sup>1</sup> The authority notifies the organisations of its ruling under Article 55 paragraph 1 by written notice or by publication in the Official Federal Gazette or in the cantonal organ of publication.
 
 <sup>2</sup> If federal or cantonal law provides for an objection procedure, applications must also be published in accordance with paragraph 1.
 
-###### Art. 55b[^142] Loss of the right to appeal
+###### Art. 55b[^143] Loss of the right to appeal
 
-<sup>1</sup> Organisations that have not sought legal recourse may only participate in subsequent proceedings as a party if they are prejudiced by a change in the ruling. For compulsory purchases, the Federal Act of 20 June 1930[^143] on Compulsory Purchase applies.
+<sup>1</sup> Organisations that have not sought legal recourse may only participate in subsequent proceedings as a party if they are prejudiced by a change in the ruling. For compulsory purchases, the Federal Act of 20 June 1930[^144] on Compulsory Purchase applies.
 
 <sup>2</sup> If an organisation has not participated in objection proceedings under federal or cantonal law, it may no longer file an appeal.
 
@@ -1289,9 +1312,9 @@ Environmental protection organisations have the right of appeal against rulings 
 
 <sup>4</sup> Paragraphs 2 and 3 also apply to objections and appeals under cantonal law against land use plans.
 
-###### Art. 55c[^144] Agreements between applicants and organisations
+###### Art. 55c[^145] Agreements between applicants and organisations
 
-<sup>1</sup> If an applicant and organisation enter into an agreement on obligations that relate to public law matters, these agreements are deemed exclusively to be joint applications to the authority. The authority takes account of the result in its ruling or in its decision. It does not take account of the result if it is defective in terms of Article 49 of the Federal Act of 20 December 1968[^145] on Administrative Procedure.
+<sup>1</sup> If an applicant and organisation enter into an agreement on obligations that relate to public law matters, these agreements are deemed exclusively to be joint applications to the authority. The authority takes account of the result in its ruling or in its decision. It does not take account of the result if it is defective in terms of Article 49 of the Federal Act of 20 December 1968[^146] on Administrative Procedure.
 
 <sup>2</sup>
 
@@ -1303,15 +1326,15 @@ Agreements between applicants and organisations on financial or other benefits a
 
 <sup>3</sup> The appeal authority does not consider an appeal if it constitutes an abuse of the law or if the organisation has demanded unlawful benefits in terms of paragraph 2.
 
-###### Art. 55d[^146] Early start to construction work
+###### Art. 55d[^147] Early start to construction work
 
 Construction work may begin before conclusion of the proceedings provided the outcome of the proceedings cannot have any influence on the work.
 
-###### Art. 55e[^147] Procedural costs
+###### Art. 55e[^148] Procedural costs
 
 If the organisation loses the proceedings, it is liable for the costs of conducting the appeal before the federal authorities.
 
-### Section 3[^148] Organisations’ Right of Appeal against the Authorisation of Organisms
+### Section 3[^149] Organisations’ Right of Appeal against the Authorisation of Organisms
 
 ###### Art. 55f
 
@@ -1326,15 +1349,15 @@ Environmental protection organisations have a right of appeal against any author
 
 <sup>3</sup> The Articles 55*a* and 55*b* paragraphs 1 and 2 apply.
 
-### Section 4 Public Authority Appeals and Appeals by Communal Authorities, Compulsory Purchase, Costs of Safety and Remedial Measures[^149]
+### Section 4 Public Authority Appeals and Appeals by Communal Authorities, Compulsory Purchase, Costs of Safety and Remedial Measures[^150]
 
 ###### Art. 56 Public authority appeal
 
-<sup>1</sup> The Federal Office has the right of appeal under federal and cantonal law against rulings by the cantonal authorities made on the basis of this Act and its implementing provisions.[^150]
+<sup>1</sup> The Federal Office has the right of appeal under federal and cantonal law against rulings by the cantonal authorities made on the basis of this Act and its implementing provisions.[^151]
 
 <sup>2</sup> The cantons also have this right in cases where effects from neighbouring cantons on their territory are a matter of contention.
 
-<sup>3</sup> …[^151]
+<sup>3</sup> …[^152]
 
 ###### Art. 57 Appeal by communal authorities
 
@@ -1342,17 +1365,17 @@ Communes have the right of appeal under federal and cantonal law against rulings
 
 ###### Art. 58 Compulsory purchase
 
-<sup>1</sup> Where enforcement of this law so requires, the Confederation and the cantons have a right of compulsory purchase or may assign this right to third parties.[^152]
+<sup>1</sup> Where enforcement of this law so requires, the Confederation and the cantons have a right of compulsory purchase or may assign this right to third parties.[^153]
 
-<sup>2</sup> The cantons may declare the Federal Act of 20 June 1930[^153] on Compulsory Purchase Act to be applicable in their implementing provisions. They shall provide that the cantonal government decide on objections that remain in dispute.[^154]
+<sup>2</sup> The cantons may declare the Federal Act of 20 June 1930[^154] on Compulsory Purchase Act to be applicable in their implementing provisions. They shall provide that the cantonal government decide on objections that remain in dispute.[^155]
 
-<sup>3</sup> Federal legislation on compulsory purchase applies to projects located on the territory of more than one canton.[^155] The Federal Department of the Environment, Transport, Energy and Communications decides on the compulsory purchase in such cases.
+<sup>3</sup> Federal legislation on compulsory purchase applies to projects located on the territory of more than one canton.[^156] The Federal Department of the Environment, Transport, Energy and Communications decides on the compulsory purchase in such cases.
 
-###### Art. 58a[^156] Cost of safety and remedial measures
+###### Art. 58a[^157] Cost of safety and remedial measures
 
 The cost of measures taken by the authorities to prevent imminent pollution of the environment, to establish its existence, or to remedy it are charged to the person responsible for the pollution.
 
-# Section 5 Information and Documentation Systems<sup>[^157]</sup>
+# Section 5 Information and Documentation Systems<sup>[^158]</sup>
 
 ###### Art. 59
 
@@ -1371,11 +1394,11 @@ The Federal Office may grant the following bodies and persons access to the info
 
 <sup>4</sup> The bodies and persons referred to in paragraph 3 may retrieve personal data from the information and documentation systems and process them insofar as this is necessary for the fulfilment of their tasks and duties under this Act. The retrieval and processing of particularly sensitive personal data relating to administrative and criminal prosecutions or sanctions is reserved for the bodies and persons referred to in paragraph 3 letters a, b and d.
 
-# Title 4[^158] Liability
+# Title 4[^159] Liability
 
-###### Art. 59a General provisions[^159]
+###### Art. 59a General provisions[^160]
 
-<sup>1</sup> The operator of an establishment or an installation that represents a special threat to the environment is liable for the loss or damage arising from effects that occur when this threat becomes reality. In the case of loss or damage that arises from the handling of pathogenic organisms, Article 59*a*<sup>bis</sup> applies.[^160]
+<sup>1</sup> The operator of an establishment or an installation that represents a special threat to the environment is liable for the loss or damage arising from effects that occur when this threat becomes reality. In the case of loss or damage that arises from the handling of pathogenic organisms, Article 59*a*<sup>bis</sup> applies.[^161]
 
 <sup>2</sup>
 
@@ -1384,17 +1407,17 @@ As a rule, the following establishments and installations are regarded as repres
 - a. those that the Federal Council makes subject to the implementing provisions in terms of Article 10 on the basis of the substances or organisms used or the waste produced;
 - b. those that are used for waste disposal;
 - c. those in which liquids which may pollute water are handled;
-- d.[^161] those in which substances are present for which the Federal Council has introduced an authorisation requirement or other special regulations to protect the environment.
+- d.[^162] those in which substances are present for which the Federal Council has introduced an authorisation requirement or other special regulations to protect the environment.
 
 <sup>3</sup> Any person who proves that the loss or damage was caused by force majeure or by gross negligence on the part of the injured party or of a third party is relieved of liability.
 
-<sup>4</sup> Articles 42–47 and 49–53 of the Code of Obligations[^162] apply.[^163]
+<sup>4</sup> Articles 42–47 and 49–53 of the Code of Obligations[^163] apply.[^164]
 
 <sup>5</sup> The reservation in Article 3 applies to liability provisions in other federal acts.
 
 <sup>6</sup> The Confederation, cantons and communes may also be held liable in accordance with paragraphs 1–5.
 
-###### Art. 59a<sup>bis</sup>[^164] Pathogenic organisms
+###### Art. 59a<sup>bis</sup>[^165] Pathogenic organisms
 
 <sup>1</sup> Persons subject to an authorisation or notification requirement who handle pathogenic organisms in a contained system, release such organisms for experimental purposes or put them into circulation without authorisation shall be liable for any loss or damage that arises from such conduct.
 
@@ -1402,7 +1425,7 @@ As a rule, the following establishments and installations are regarded as repres
 
 The person required to obtain authorisation is exclusively liable for any loss or damage occasioned to an agricultural or forestry establishment or customers of products from such establishments by pathogenic organisms that are authorised to be put into circulation if the organisms:
 
-- a. are contained in auxiliary agents used in agriculture or forestry[^165]; or
+- a. are contained in auxiliary agents used in agriculture or forestry[^166]; or
 - b. originate from such auxiliary agents.
 
 <sup>3</sup> In the case of liability under paragraph 2, recourse is reserved against persons who have handled such organisms improperly or have otherwise contributed to causing or aggravating the loss or damage.
@@ -1427,7 +1450,7 @@ Pathogenic organisms are defective if they do not offer the level of safety that
 
 <sup>10</sup> Any person who proves that the loss or damage was caused by force majeure or by gross negligence on the part of the injured party or of a third party is relieved of liability.
 
-<sup>11</sup> Articles 42–47 and 49–53 of the Code of Obligations[^166] apply.
+<sup>11</sup> Articles 42–47 and 49–53 of the Code of Obligations[^167] apply.
 
 <sup>12</sup> The Confederation, cantons and communes may also be held liable in accordance with paragraphs 1–11.
 
@@ -1435,15 +1458,15 @@ Pathogenic organisms are defective if they do not offer the level of safety that
 
 For the protection of injured parties, the Federal Council may:
 
-- a.[^167] require that the operators of certain establishments or installations as well as the persons subject to an authorisation or notification requirement that handle pathogenic organisms to provide a guarantee for their potential liability through insurance or in another manner;
+- a.[^168] require that the operators of certain establishments or installations as well as the persons subject to an authorisation or notification requirement that handle pathogenic organisms to provide a guarantee for their potential liability through insurance or in another manner;
 - b. determine the extent and the duration of this guarantee or leave this to the authority to decide on a case-by-case basis;
 - c. require those providing a guarantee for liability to notify the enforcement authority of the existence, suspension and termination of the guarantee;
 - d. provide that the guarantee must not be suspended or terminated until 60 days after receipt of the notification;
 - e. provide that land on which a waste disposal site is situated becomes the property of the canton when the site is closed, and enact regulations concerning any compensation.
 
-###### Art. 59c[^168] Prescription
+###### Art. 59c[^169] Prescription
 
-<sup>1</sup> The right to damages prescribes in accordance with Article 60 of the Code of Obligations[^169].
+<sup>1</sup> The right to damages prescribes in accordance with Article 60 of the Code of Obligations[^170].
 
 <sup>2</sup>
 
@@ -1452,39 +1475,39 @@ If the loss or damage occurs due to the handling of pathogenic organisms, the ri
 - a. the event that caused the loss or damage occurred in the establishment or in the installation or came to an end; or
 - b. the pathogenic organisms were put into circulation.
 
-###### Art. 59d[^170] Prescription of the right of recourse
+###### Art. 59d[^171] Prescription of the right of recourse
 
 The right of recourse prescribes in accordance with Article 59*c*. The three-year period begins to run as soon as payment of the damages has been made in full and the identity of the person jointly liable is known.
 
-# Title 5[^171] Criminal Provisions
+# Title 5[^172] Criminal Provisions
 
-###### Art. 60 Felonies and misdemeanours[^172]
+###### Art. 60 Felonies and misdemeanours[^173]
 
 <sup>1</sup>
 
-A custodial sentence not exceeding three years or a monetary penalty shall be imposed on any person who wilfully:[^173]
+A custodial sentence not exceeding three years or a monetary penalty shall be imposed on any person who wilfully:[^174]
 
 - a. fails to take the safety measures prescribed for the prevention of disasters or fails to comply with the prohibition of certain production methods or the keeping of certain stocks (Art. 10);
 - b. puts substances into circulation which he knows or must assume may present a danger to the environment or indirectly endanger people when used in a certain manner (Art. 26);
 - c. puts substances into circulation without informing recipients about their environment-related properties (Art. 27 para. 1 let. a) or providing instructions on their required handling (Art. 27 para. 1 let. b);
 - d. handles substances contrary to instructions in such a manner that they, their derivatives or waste may present a danger to the environment or indirectly endanger people (Art. 28);
-- e.[^174] infringes regulations on substances or organisms (Art. 29, 29*b* para. 2, 29*f*, 30*a* let. b and 34 para. 1);
-- f.[^175] handles organisms in such a manner that the principles contained in Article 29*a* paragraph 1 are infringed;
-- g.[^176] fails to take all the containment measures required when handling pathogenic organisms (Art. 29*b* para. 1);
-- h.[^177] without authorisation, releases pathogenic organisms for experimental purposes or puts them into circulation for uses in the environment (Art. 29*c* para. 1 and 29*d* paras. 3 and 4);
-- i.[^178] puts organisms into circulation that he knows or must assume will infringe the principles contained in Article 29*a* paragraph 1 when used in a certain manner (Art. 29*d* para. 1);
-- j.[^179] puts organisms into circulation without providing recipients with the required information and instructions (Art. 29*e* para. 1);
-- k.[^180] handles organisms contrary to the instructions (Art. 29*e* para. 2);
-- l.[^181] ...
+- e.[^175] infringes regulations on substances or organisms (Art. 29, 29*b* para. 2, 29*f*, 30*a* let. b and 34 para. 1);
+- f.[^176] handles organisms in such a manner that the principles contained in Article 29*a* paragraph 1 are infringed;
+- g.[^177] fails to take all the containment measures required when handling pathogenic organisms (Art. 29*b* para. 1);
+- h.[^178] without authorisation, releases pathogenic organisms for experimental purposes or puts them into circulation for uses in the environment (Art. 29*c* para. 1 and 29*d* paras. 3 and 4);
+- i.[^179] puts organisms into circulation that he knows or must assume will infringe the principles contained in Article 29*a* paragraph 1 when used in a certain manner (Art. 29*d* para. 1);
+- j.[^180] puts organisms into circulation without providing recipients with the required information and instructions (Art. 29*e* para. 1);
+- k.[^181] handles organisms contrary to the instructions (Art. 29*e* para. 2);
+- l.[^182] ...
 - m. constructs or operates a landfill without authorisation (Art. 30*e* para. 2);
 - n. fails to mark special waste as such for transfer (Art. 30*f* para. 2 let. a) or hands it over to an undertaking that does not hold the relevant authorisation (Art. 30*f* para. 2 let. b);
-- o.[^182] accepts or arranges for the import or export of special waste without authorisation (Art. 30*f* para. 2 let. c and d);
+- o.[^183] accepts or arranges for the import or export of special waste without authorisation (Art. 30*f* para. 2 let. c and d);
 - p. infringes regulations on the movement of special waste (Art. 30*f* para. 1);
-- q.[^183] infringes regulations on waste (Art. 30*a* let. b);
-- r.<sup>[^184]</sup> infringes regulations on the putting into circulation for the first time of timber and wood products and raw materials and products specified by the Federal Council pursuant to Article 35*e*paragraph 3 (Art. 35*e* and 35*f*para. 1 and 2 let. a);
-- s.[^185] infringes regulations on the resource-conserving design of products and packaging (Art. 35*i* para. 1);
-- t.[^186] puts renewable thermal or motor fuels into circulation that do not fulfil the ecological requirements set out in Article 35*d* paragraph 1 or 4, or provides false or incomplete information in this regard;
-- u.[^187] violates the prohibition set out in Article 35*d* paragraph 2.
+- q.[^184] infringes regulations on waste (Art. 30*a* let. b);
+- r.<sup>[^185]</sup> infringes regulations on the putting into circulation for the first time of timber and wood products and raw materials and products specified by the Federal Council pursuant to Article 35*e*paragraph 3 (Art. 35*e* and 35*f*para. 1 and 2 let. a);
+- s.[^186] infringes regulations on the resource-conserving design of products and packaging (Art. 35*i* para. 1);
+- t.[^187] puts renewable thermal or motor fuels into circulation that do not fulfil the ecological requirements set out in Article 35*d* paragraph 1 or 4, or provides false or incomplete information in this regard;
+- u.[^188] violates the prohibition set out in Article 35*d* paragraph 2.
 
 <sup>1bis</sup>
 
@@ -1492,17 +1515,17 @@ In aggravating circumstances, the penalty is a custodial sentence not exceeding 
 
 - a. the danger to people or the environment caused by the offence is serious;
 - b. the offence is committed on a commercial basis; or
-- c. the offence is committed by the offender as a member of a gang that has been formed for the purpose of repeatedly committing offences against this Act. [^188]
+- c. the offence is committed by the offender as a member of a gang that has been formed for the purpose of repeatedly committing offences against this Act. [^189]
 
-<sup>2</sup> If the offender acts through negligence, he or she shall be liable to a monetary penalty not exceeding 180 daily penalty units.[^189]
+<sup>2</sup> If the offender acts through negligence, he or she shall be liable to a monetary penalty not exceeding 180 daily penalty units.[^190]
 
-<sup>3</sup> The FOCBS shall prosecute and adjudicate offences under paragraph 1 letters t and u.[^190]
+<sup>3</sup> The FOCBS shall prosecute and adjudicate offences under paragraph 1 letters t and u.[^191]
 
 ###### Art. 61 Contraventions
 
 <sup>1</sup>
 
-A fine not exceeding CHF 20,000 shall be imposed on any person who wilfully:[^191]
+A fine not exceeding CHF 20,000 shall be imposed on any person who wilfully:[^192]
 
 - a. fails to comply with the limitations of emissions stipulated in this Act (Art. 12 and 34 para. 1);
 - b. fails to comply with remediation orders (Art. 16 and 32*c* para. 1);
@@ -1511,22 +1534,22 @@ A fine not exceeding CHF 20,000 shall be imposed on any person who wilfully:[^19
 - e. handles substances with no accompanying information or instructions in such a manner that they, their derivatives or waste may present a danger to the environment or indirectly endanger people (Art. 28);
 - f. burns waste illegally outside installations (Art. 30*c* para. 2);
 - g. deposits waste outside authorised landfills (Art. 30*e* para. 1);
-- h.[^192] infringes the notification requirements in connection with waste (Art. 32*b* para. 2 and 3);
-- i.[^193] infringes the regulations on waste (Art. 30*a* let. a and c, 30*b*, 30*c* para. 3, 30*d*, 30*h* para. 1, 31*b* para. 3, 32*a*<sup>bis</sup>, 32*b* para. 4 and 32*e* para. 1–2<sup>bis</sup>);
-- j.[^194] infringes the regulations on resource-conserving construction (Art. 35*j* para. 1);
+- h.[^193] infringes the notification requirements in connection with waste (Art. 32*b* para. 2 and 3);
+- i.[^194] infringes the regulations on waste (Art. 30*a* let. a and c, 30*b*, 30*c* para. 3, 30*d*, 30*h* para. 1, 31*b* para. 3, 32*a*<sup>bis</sup>, 32*b* para. 4 and 32*e* para. 1–2<sup>bis</sup>);
+- j.[^195] infringes the regulations on resource-conserving construction (Art. 35*j* para. 1);
 - k. infringes the regulations on the movement of other forms of waste (Art. 30*g*para. 1);
 - l. fails to guarantee coverage of the costs of closure, after-care and remediation of a landfill (Art. 32*b* para. 1);
 - m. infringes the regulations on physical impacts on and the use of the soil (Art. 33 para. 2 and 34 para. 1 and 2) or on measures to reduce the soil pollution (Art. 34 para. 3);
-- m<sup>bis</sup>.<sup>[^195]</sup> infringes regulations on the traceability of timber and wood products and raw materials and products specified by the Federal Council pursuant to Article 35*e*paragraph 3 and for which a documentation requirement has been imposed (Art. 35*g* para. 1);
-- n. infringes the regulations on placing series-produced installations[^196] on the market (Art. 40);
+- m<sup>bis</sup>.<sup>[^196]</sup> infringes regulations on the traceability of timber and wood products and raw materials and products specified by the Federal Council pursuant to Article 35*e*paragraph 3 and for which a documentation requirement has been imposed (Art. 35*g* para. 1);
+- n. infringes the regulations on placing series-produced installations[^197] on the market (Art. 40);
 - o. refuses to provide information to the competent authority or provides incorrect information (Art. 46);
-- p.[^197] infringes the regulations on providing a guarantee for liability (Art. 59*b*).
+- p.[^198] infringes the regulations on providing a guarantee for liability (Art. 59*b*).
 
 <sup>2</sup> If the offender acts through negligence, the penalty is a fine.
 
 <sup>3</sup> Attempts and complicity are also offences.
 
-###### Art. 61a[^198] Evasion of incentive taxes
+###### Art. 61a[^199] Evasion of incentive taxes
 
 <sup>1</sup> Any person who wilfully obtains an unlawful tax advantage for him- or herself or for another person in relation to the tax laid down in Article 35*a*, in particular by evading the tax or unlawfully obtaining an exemption from, refund or reimbursement of the tax, shall be liable to a fine of up to five times the amount of the unlawful tax advantage.
 
@@ -1538,7 +1561,7 @@ A fine not exceeding CHF 20,000 shall be imposed on any person who wilfully:[^19
 
 <sup>5</sup> The prosecuting and adjudicating authority is the FOCBS.
 
-###### Art. 61b[^199] Obstructing the collection of incentive taxes
+###### Art. 61b[^200] Obstructing the collection of incentive taxes
 
 <sup>1</sup>
 
@@ -1559,11 +1582,11 @@ A fine not exceeding CHF 30,000 shall be imposed on any person who wilfully:
 
 ###### Art. 62 Application of administrative criminal law
 
-<sup>1</sup> Articles 6 and 7 of the Federal Act of 22 March 1974[^200] on Administrative Criminal Law apply to offences under this Act.
+<sup>1</sup> Articles 6 and 7 of the Federal Act of 22 March 1974[^201] on Administrative Criminal Law apply to offences under this Act.
 
-<sup>2</sup> For offences under Articles 61*a* and 61*b*, the other provisions of the Federal Act on Administrative Criminal Law also apply.[^201]
+<sup>2</sup> For offences under Articles 61*a* and 61*b*, the other provisions of the Federal Act on Administrative Criminal Law also apply.[^202]
 
-###### Art. 62a[^202] Administrative assistance
+###### Art. 62a[^203] Administrative assistance
 
 <sup>1</sup>
 
@@ -1581,9 +1604,9 @@ The following authorities shall support each other and provide each other with t
 
 <sup>3</sup> Further-reaching federal and cantonal provisions remain reserved.
 
-# Title 6[^203] Final Provisions
+# Title 6[^204] Final Provisions
 
-###### Art. 63[^204]
+###### Art. 63[^205]
 
 ###### Art. 64 Amendment of federal ordinances
 
@@ -1593,15 +1616,15 @@ If regulations relating to environmental protection enacted under other federal 
 
 <sup>1</sup> Unless and until the Federal Council expressly exercises its power to enact ordinances, the cantons may enact their own regulations in terms of this Act, after consulting the Federal Department of the Environment, Transport, Energy and Communications.
 
-<sup>2</sup> The cantons may not stipulate any new ambient limit values, alarm levels or planning values nor enact any new regulations governing conformity assessments for series-produced installations or for the handling of substances or organisms.[^205] Existing cantonal regulations apply until related Federal Council regulations come into force.
+<sup>2</sup> The cantons may not stipulate any new ambient limit values, alarm levels or planning values nor enact any new regulations governing conformity assessments for series-produced installations or for the handling of substances or organisms.[^206] Existing cantonal regulations apply until related Federal Council regulations come into force.
 
-###### Art. 65a[^206] Transitional provision to the Amendment of 27 September 2024
+###### Art. 65a[^207] Transitional provision to the Amendment of 27 September 2024
 
-Applications for payments towards the costs of measures under Article 32*e*<sup>bis</sup> paragraphs 3, 4 letter a, 5 and 12 shall in derogation from Article 36 of the Subsidies Act of 5 October 1990[^207] be assessed in accordance with the law applicable after the date on which the application is filed if work on the measures began or was already completed before the Amendment of 27 September 2024 comes into force. They must be filed with the Federal Office two years at the latest after the Amendment comes into force.
+Applications for payments towards the costs of measures under Article 32*e*<sup>bis</sup> paragraphs 3, 4 letter a, 5 and 12 shall in derogation from Article 36 of the Subsidies Act of 5 October 1990[^208] be assessed in accordance with the law applicable after the date on which the application is filed if work on the measures began or was already completed before the Amendment of 27 September 2024 comes into force. They must be filed with the Federal Office two years at the latest after the Amendment comes into force.
 
 ###### Art. 66 Amendment of federal legislation
 
-…[^208]
+…[^209]
 
 ###### Art. 67 Referendum and commencement
 
@@ -1609,7 +1632,7 @@ Applications for payments towards the costs of measures under Article 32*e*<sup>
 
 <sup>2</sup> The Federal Council determines the commencement date.
 
-Commencement date: 1 January 1985[^209]
+Commencement date: 1 January 1985[^210]
 
 [^1]: SR 101
 [^2]: Amended by No II 1 of the FA of 19 March 2010, in force since 1 Aug. 2010 (AS 2010 3233; BBl 2009 5435).
@@ -1643,8 +1666,8 @@ Commencement date: 1 January 1985[^209]
 [^30]: SR 172.021
 [^31]: Inserted by No I of the FA of 15 Sept. 2024, in force since 1 Jan. 2025 (AS 2024 648; BBl 2023 13, 437).
 [^32]: Amended by No I 10 of the FA of 17 March 2017 on the Stabilisation Programme 2017–2019, in force since 1 Jan. 2018 (AS 2017 5205; BBl 2016 4691).
-[^33]: Amended by No I of the FA of 21 Dec. 1995, in force since 1 July 1997 (AS 1997 1155; BBl 1993 II 1445).
-[^34]: Sentence inserted by No I of the FA of 21 Dec. 1995, in force since 1 July 1997 (AS 1997 1155; BBl 1993 II 1445).
+[^33]: Amended by No I of the FA of 27 Sept. 2024, in force since 1 April 2026 (AS 2025 178; 2026 113; BBl 2023 239).
+[^34]: Amended by No I of the FA of 27 Sept. 2024, in Force since 1 April 2026 (AS 2025 178; 2026 113; BBl 2023 239).
 [^35]: Amended by No I of the FA of 21 Dec. 1995, in force since 1 July 1997 (AS 1997 1155; BBl 1993 II 1445).
 [^36]: Amended by No I of the FA of 21 Dec. 1995, in force since 1 July 1997 (AS 1997 1155; BBl 1993 II 1445).
 [^37]: Amended by No I of the FA of 21 Dec. 1995, in force since 1 July 1997 (AS 1997 1155; BBl 1993 II 1445).
@@ -1746,77 +1769,78 @@ Commencement date: 1 January 1985[^209]
 [^133]: Amended by No I of the FA of 20 June 2003, in force since 1 Jan. 2004 (AS 2003 4061, 4062; BBl 2002 7911).
 [^134]: Amended by No I of the FA of 27 Sept. 2024, in force since 1 April 2025 (AS 2025 178; BBl 2023 239).
 [^135]: Inserted by No I of the FA of 27 Sept. 2024, in force since 1 April 2025 (AS 2025 178; BBl 2023 239).
-[^136]: Originally Section 1. Inserted by No I of the FA of 20 Dec. 2006, in force since 1 July 2007 (AS 2007 2701; BBl 2005 5351, 5391).
-[^137]: Amended by Annex No 91 of the Administrative Court Act of 17 June 2005, in force since 1 Jan. 2007 (AS 2006 2197; BBl 2001 4202).
-[^138]: Repealed by No I of the FA of 20 Dec. 2006, with effect from 1 July 2007 (AS 2007 2701; BBl 2005 5351, 5391).
-[^139]: Inserted by No I of the FA of 20 Dec. 2006, in force since 1 July 2007 (AS 2007 2701; BBl 2005 5351, 5391).
-[^140]: Amended by No I of the FA of 20 Dec. 2006, in force since 1 July 2007 (AS 2007 2701; BBl 2005 5351, 5391). The provision on economic activity in para. 1 let. b comes into force on 1 July 2010 (see No III para. 3 of the said amendment).
-[^141]: Inserted by No I of the FA of 20 Dec. 2006, in force since 1 July 2007 (AS 2007 2701; BBl 2005 5351, 5391).
+[^136]: Originally Section 1.
+[^137]: Inserted by No I of the FA of 20 Dec. 2006, in force since 1 July 2007 (AS 2007 2701; BBl 2005 5351, 5391).
+[^138]: Amended by Annex No 91 of the Administrative Court Act of 17 June 2005, in force since 1 Jan. 2007 (AS 2006 2197; BBl 2001 4202).
+[^139]: Repealed by No I of the FA of 20 Dec. 2006, with effect from 1 July 2007 (AS 2007 2701; BBl 2005 5351, 5391).
+[^140]: Inserted by No I of the FA of 20 Dec. 2006, in force since 1 July 2007 (AS 2007 2701; BBl 2005 5351, 5391).
+[^141]: Amended by No I of the FA of 20 Dec. 2006, in force since 1 July 2007 (AS 2007 2701; BBl 2005 5351, 5391). The provision on economic activity in para. 1 let. b comes into force on 1 July 2010 (see No III para. 3 of the said amendment).
 [^142]: Inserted by No I of the FA of 20 Dec. 2006, in force since 1 July 2007 (AS 2007 2701; BBl 2005 5351, 5391).
-[^143]: SR 711
-[^144]: Inserted by No I of the FA of 20 Dec. 2006, in force since 1 July 2007 (AS 2007 2701; BBl 2005 5351, 5391).
-[^145]: SR 172.021
-[^146]: Inserted by No I of the FA of 20 Dec. 2006, in force since 1 July 2007 (AS 2007 2701; BBl 2005 5351, 5391).
+[^143]: Inserted by No I of the FA of 20 Dec. 2006, in force since 1 July 2007 (AS 2007 2701; BBl 2005 5351, 5391).
+[^144]: SR 711
+[^145]: Inserted by No I of the FA of 20 Dec. 2006, in force since 1 July 2007 (AS 2007 2701; BBl 2005 5351, 5391).
+[^146]: SR 172.021
 [^147]: Inserted by No I of the FA of 20 Dec. 2006, in force since 1 July 2007 (AS 2007 2701; BBl 2005 5351, 5391).
 [^148]: Inserted by No I of the FA of 20 Dec. 2006, in force since 1 July 2007 (AS 2007 2701; BBl 2005 5351, 5391).
 [^149]: Inserted by No I of the FA of 20 Dec. 2006, in force since 1 July 2007 (AS 2007 2701; BBl 2005 5351, 5391).
-[^150]: Amended by No I 14 of the FA of 18 June 1999 on the Coordination and Simplification of Decision-making Procedures, in force since 1 Jan. 2000 (AS 1999 3071; BBl 1998 2591).
-[^151]: Repealed by Annex No 91 of the Administrative Court Act of 17 June 2005, with effect from 1 Jan. 2007 (AS 2006 2197, 1069; BBl 2001 4202).
-[^152]: Amended by No I of the FA of 21 Dec. 1995, in force since 1 July 1997 (AS 1997 1155; BBl 1993 II 1445).
-[^153]: SR 711
-[^154]: Amended by Annex No 17 of the FA of 19 June 2020, in force since 1 Jan. 2021 (AS 2020 4085; BBl 2018 4713).
-[^155]: Amended by No I of the FA of 21 Dec. 1995, in force since 1 July 1997 (AS 1997 1155; BBl 1993 II 1445).
-[^156]: Originally Art. 59. Amended by No I of the FA of 21 Dec. 1995, in force since 1 July 1997 (AS 1997 1155; BBl 1993 II 1445).
-[^157]: Inserted by No I of the FA of 27 Sept. 2024, in force since 1 April 2025 (AS 2025 178; BBl 2023 239).
-[^158]: Inserted by No I of the FA of 21 Dec. 1995, in force since 1 July 1997 (AS 1997 1155; BBl 1993 II 1445).
-[^159]: Amended by Annex No 4 of the Gene Technology Act of 21 March 2003, in force since 1 Jan. 2004 (AS 2003 4803; BBl 2000 2391).
-[^160]: Wording of the second sentence according to Annex No 4 of the Gene Technology Act of 21 March 2003, in force since 1 Jan. 2004 (AS 2003 4803; BBl 2000 2391).
-[^161]: Amended by Annex No 4 of the Gene Technology Act of 21 March 2003, in force since 1 Jan. 2004 (AS 2003 4803; BBl 2000 2391).
-[^162]: SR 220
-[^163]: Amended by Annex No 4 of the Gene Technology Act of 21 March 2003, in force since 1 Jan. 2004 (AS 2003 4803; BBl 2000 2391).
-[^164]: Inserted by Annex No 4 of the Gene Technology Act of 21 March 2003, in force since 1 Jan. 2004 (AS 2003 4803; BBl 2000 2391).
-[^165]: Expression in German version in accordance with No II 1 of the FA of 19 March 2010, in force since 1 Aug. 2010 (AS 2010 3233; BBl 2009 5435). This amendment has been made throughout the Act.
-[^166]: SR 220
-[^167]: Amended by Annex No 4 of the Gene Technology Act of 21 March 2003, in force since 1 Jan. 2004 (AS 2003 4803; BBl 2000 2391).
-[^168]: Inserted by Annex No 4 of the Gene Technology Act of 21 March 2003, in force since 1 Jan. 2004 (AS 2003 4803; BBl 2000 2391).
-[^169]: SR 220
-[^170]: Inserted by Annex No 4 of the Gene Technology Act of 21 March 2003, in force since 1 Jan. 2004 (AS 2003 4803; BBl 2000 2391).
-[^171]: Originally Title 4.
-[^172]: Amended by No I of the FA of 27 Sept. 2024, in force since 1 April 2025 (AS 2025 178; BBl 2023 239).
-[^173]: Amended by No II 1 of the FA of 19 March 2010, in force since 1 Aug. 2010 (AS 2010 3233; BBl 2009 5435).
-[^174]: Amended by Annex No 4 of the Gene Technology Act of 21 March 2003, in force since 1 Jan. 2004 (AS 2003 4803; BBl 2000 2391).
+[^150]: Inserted by No I of the FA of 20 Dec. 2006, in force since 1 July 2007 (AS 2007 2701; BBl 2005 5351, 5391).
+[^151]: Amended by No I 14 of the FA of 18 June 1999 on the Coordination and Simplification of Decision-making Procedures, in force since 1 Jan. 2000 (AS 1999 3071; BBl 1998 2591).
+[^152]: Repealed by Annex No 91 of the Administrative Court Act of 17 June 2005, with effect from 1 Jan. 2007 (AS 2006 2197, 1069; BBl 2001 4202).
+[^153]: Amended by No I of the FA of 21 Dec. 1995, in force since 1 July 1997 (AS 1997 1155; BBl 1993 II 1445).
+[^154]: SR 711
+[^155]: Amended by Annex No 17 of the FA of 19 June 2020, in force since 1 Jan. 2021 (AS 2020 4085; BBl 2018 4713).
+[^156]: Amended by No I of the FA of 21 Dec. 1995, in force since 1 July 1997 (AS 1997 1155; BBl 1993 II 1445).
+[^157]: Originally Art. 59. Amended by No I of the FA of 21 Dec. 1995, in force since 1 July 1997 (AS 1997 1155; BBl 1993 II 1445).
+[^158]: Inserted by No I of the FA of 27 Sept. 2024, in force since 1 April 2025 (AS 2025 178; BBl 2023 239).
+[^159]: Inserted by No I of the FA of 21 Dec. 1995, in force since 1 July 1997 (AS 1997 1155; BBl 1993 II 1445).
+[^160]: Amended by Annex No 4 of the Gene Technology Act of 21 March 2003, in force since 1 Jan. 2004 (AS 2003 4803; BBl 2000 2391).
+[^161]: Wording of the second sentence according to Annex No 4 of the Gene Technology Act of 21 March 2003, in force since 1 Jan. 2004 (AS 2003 4803; BBl 2000 2391).
+[^162]: Amended by Annex No 4 of the Gene Technology Act of 21 March 2003, in force since 1 Jan. 2004 (AS 2003 4803; BBl 2000 2391).
+[^163]: SR 220
+[^164]: Amended by Annex No 4 of the Gene Technology Act of 21 March 2003, in force since 1 Jan. 2004 (AS 2003 4803; BBl 2000 2391).
+[^165]: Inserted by Annex No 4 of the Gene Technology Act of 21 March 2003, in force since 1 Jan. 2004 (AS 2003 4803; BBl 2000 2391).
+[^166]: Expression in German version in accordance with No II 1 of the FA of 19 March 2010, in force since 1 Aug. 2010 (AS 2010 3233; BBl 2009 5435). This amendment has been made throughout the Act.
+[^167]: SR 220
+[^168]: Amended by Annex No 4 of the Gene Technology Act of 21 March 2003, in force since 1 Jan. 2004 (AS 2003 4803; BBl 2000 2391).
+[^169]: Inserted by Annex No 4 of the Gene Technology Act of 21 March 2003, in force since 1 Jan. 2004 (AS 2003 4803; BBl 2000 2391).
+[^170]: SR 220
+[^171]: Inserted by Annex No 4 of the Gene Technology Act of 21 March 2003, in force since 1 Jan. 2004 (AS 2003 4803; BBl 2000 2391).
+[^172]: Originally Title 4.
+[^173]: Amended by No I of the FA of 27 Sept. 2024, in force since 1 April 2025 (AS 2025 178; BBl 2023 239).
+[^174]: Amended by No II 1 of the FA of 19 March 2010, in force since 1 Aug. 2010 (AS 2010 3233; BBl 2009 5435).
 [^175]: Amended by Annex No 4 of the Gene Technology Act of 21 March 2003, in force since 1 Jan. 2004 (AS 2003 4803; BBl 2000 2391).
 [^176]: Amended by Annex No 4 of the Gene Technology Act of 21 March 2003, in force since 1 Jan. 2004 (AS 2003 4803; BBl 2000 2391).
 [^177]: Amended by Annex No 4 of the Gene Technology Act of 21 March 2003, in force since 1 Jan. 2004 (AS 2003 4803; BBl 2000 2391).
 [^178]: Amended by Annex No 4 of the Gene Technology Act of 21 March 2003, in force since 1 Jan. 2004 (AS 2003 4803; BBl 2000 2391).
 [^179]: Amended by Annex No 4 of the Gene Technology Act of 21 March 2003, in force since 1 Jan. 2004 (AS 2003 4803; BBl 2000 2391).
 [^180]: Amended by Annex No 4 of the Gene Technology Act of 21 March 2003, in force since 1 Jan. 2004 (AS 2003 4803; BBl 2000 2391).
-[^181]: Repealed by Annex No 4 of the Gene Technology Act of 21 March 2003, with effect from 1 Jan. 2004 (AS 2003 4803; BBl 2000 2391).
-[^182]: Amended by No I of the FA of 27 Sept. 2024, in force since 1 April 2025 (AS 2025 178; BBl 2023 239).
-[^183]: Amended by No II 1 of the FA of 19 March 2010, in force since 1 Aug. 2010 (AS 2010 3233; BBl 2009 5435).
-[^184]: Inserted by No I of the FA of 27 Sept. 2019, in force since 1 Jan. 2022 (AS 2021 614; BBl 2019 1251).
-[^185]: Inserted by Annex No 4 of the FA of 15 March 2024 (AS 2024 376; BBl 2022 2651). Amended by No III of the FA of 15 March 2024, in force since 1 Jan. 2025 (AS 2024 648; BBl 2023 13, 437).
+[^181]: Amended by Annex No 4 of the Gene Technology Act of 21 March 2003, in force since 1 Jan. 2004 (AS 2003 4803; BBl 2000 2391).
+[^182]: Repealed by Annex No 4 of the Gene Technology Act of 21 March 2003, with effect from 1 Jan. 2004 (AS 2003 4803; BBl 2000 2391).
+[^183]: Amended by No I of the FA of 27 Sept. 2024, in force since 1 April 2025 (AS 2025 178; BBl 2023 239).
+[^184]: Amended by No II 1 of the FA of 19 March 2010, in force since 1 Aug. 2010 (AS 2010 3233; BBl 2009 5435).
+[^185]: Inserted by No I of the FA of 27 Sept. 2019, in force since 1 Jan. 2022 (AS 2021 614; BBl 2019 1251).
 [^186]: Inserted by Annex No 4 of the FA of 15 March 2024 (AS 2024 376; BBl 2022 2651). Amended by No III of the FA of 15 March 2024, in force since 1 Jan. 2025 (AS 2024 648; BBl 2023 13, 437).
-[^187]: Inserted by Annex No of the FA of 15 March 2024, in force since 1 Jan. 2025 (AS 2024 648; BBl 2023 13, 437).
-[^188]: Inserted by No I of the FA of 27 Sept. 2024, in force since 1 April 2025 (AS 2025 178; BBl 2023 239).
-[^189]: Amended by No II 1 of the FA of 19 March 2010, in force since 1 Aug. 2010 (AS 2010 3233; BBl 2009 5435).
-[^190]: Inserted by Annex No 4 of the FA of 15 March 2024 (AS 2024 376; BBl 2022 2651). Amended by No III of the FA of 15 March 2024, in force since 1 Jan. 2025 (AS 2024 648; BBl 2023 13, 437).
-[^191]: Amended by No II 1 of the FA of 19 March 2010, in force since 1 Aug. 2010 (AS 2010 3233; BBl 2009 5435).
-[^192]: Amended by No I of the FA of 27 Sept. 2024, in force since 1 April 2025 (AS 2025 178; BBl 2023 239).
-[^193]: Amended by No III of the FA of 27 Sept. 2024, in force since 1 April 2025 (AS 2025 178; BBl 2023 239).
-[^194]: Inserted by No I of the FA of 15 Sept. 2024, in force since 1 Jan. 2025 (AS 2024 648; BBl 2023 13, 437).
-[^195]: Inserted by No I of the FA of 27 Sept. 2019, in force since 1 Jan. 2022 (AS 2021 614; BBl 2019 1251).
-[^196]: Previously: type approval testing and labelling
-[^197]: Amended by No II 1 of the FA of 19 March 2010, in force since 1 Aug. 2010 (AS 2010 3233; BBl 2009 5435).
-[^198]: Inserted by No I of the FA of 21 Dec. 1995 (AS 1997 1155; BBl 1993 II 1445). Amended by No I of the FA of 27 Sept. 2024, in force since 1 April 2025 (AS 2025 178; BBl 2023 239).
-[^199]: Inserted by Annex No 4 of the FA of 15 March 2024, in force since 1 Jan. 2025 (AS 2024 376; BBl 2022 2651). Amended by No I of the FA of 27 Sept. 2024, in force since 1 April 2025 (AS 2025 178; BBl 2023 239).
-[^200]: SR 313.0
-[^201]: Inserted by No I of the FA of 21 Dec. 1995 (AS 1997 1155; BBl 1993 II 1445). Amended by Annex No 4 of the FA of 15 March 2024, in force since 1 Jan. 2025 (AS 2024 376; BBl 2022 2651).
-[^202]: Inserted by No I of the FA of 27 Sept. 2024, in force since 1 April 2025 (AS 2025 178; BBl 2023 239).
-[^203]: Originally Title 5.
-[^204]: Repealed by No II 32 of the FA of 20 March 2008 on the Formal Revision of Federal Legislation, with effect from 1 Aug. 2008 (AS 2008 3437; BBl 2007 6121).
-[^205]: Amended by Annex No 4 of the Gene Technology Act of 21 March 2003, in force since 1 Jan. 2004 (AS 2003 4803; BBl 2000 2391).
-[^206]: Inserted by No I of the FA of 26 Sept. 2014 (AS 2015 865; BBl 2014 3673, 3685). Amended by No I of the FA of 27 Sept. 2024, in force since 1 April 2025 (AS 2025 178; BBl 2023 239).
-[^207]: SR 616.1
-[^208]: The amendments may be consulted under AS 1984 1122.
-[^209]: FCD of 12 Sept. 1984
+[^187]: Inserted by Annex No 4 of the FA of 15 March 2024 (AS 2024 376; BBl 2022 2651). Amended by No III of the FA of 15 March 2024, in force since 1 Jan. 2025 (AS 2024 648; BBl 2023 13, 437).
+[^188]: Inserted by Annex No of the FA of 15 March 2024, in force since 1 Jan. 2025 (AS 2024 648; BBl 2023 13, 437).
+[^189]: Inserted by No I of the FA of 27 Sept. 2024, in force since 1 April 2025 (AS 2025 178; BBl 2023 239).
+[^190]: Amended by No II 1 of the FA of 19 March 2010, in force since 1 Aug. 2010 (AS 2010 3233; BBl 2009 5435).
+[^191]: Inserted by Annex No 4 of the FA of 15 March 2024 (AS 2024 376; BBl 2022 2651). Amended by No III of the FA of 15 March 2024, in force since 1 Jan. 2025 (AS 2024 648; BBl 2023 13, 437).
+[^192]: Amended by No II 1 of the FA of 19 March 2010, in force since 1 Aug. 2010 (AS 2010 3233; BBl 2009 5435).
+[^193]: Amended by No I of the FA of 27 Sept. 2024, in force since 1 April 2025 (AS 2025 178; BBl 2023 239).
+[^194]: Amended by No III of the FA of 27 Sept. 2024, in force since 1 April 2025 (AS 2025 178; BBl 2023 239).
+[^195]: Inserted by No I of the FA of 15 Sept. 2024, in force since 1 Jan. 2025 (AS 2024 648; BBl 2023 13, 437).
+[^196]: Inserted by No I of the FA of 27 Sept. 2019, in force since 1 Jan. 2022 (AS 2021 614; BBl 2019 1251).
+[^197]: Previously: type approval testing and labelling
+[^198]: Amended by No II 1 of the FA of 19 March 2010, in force since 1 Aug. 2010 (AS 2010 3233; BBl 2009 5435).
+[^199]: Inserted by No I of the FA of 21 Dec. 1995 (AS 1997 1155; BBl 1993 II 1445). Amended by No I of the FA of 27 Sept. 2024, in force since 1 April 2025 (AS 2025 178; BBl 2023 239).
+[^200]: Inserted by Annex No 4 of the FA of 15 March 2024, in force since 1 Jan. 2025 (AS 2024 376; BBl 2022 2651). Amended by No I of the FA of 27 Sept. 2024, in force since 1 April 2025 (AS 2025 178; BBl 2023 239).
+[^201]: SR 313.0
+[^202]: Inserted by No I of the FA of 21 Dec. 1995 (AS 1997 1155; BBl 1993 II 1445). Amended by Annex No 4 of the FA of 15 March 2024, in force since 1 Jan. 2025 (AS 2024 376; BBl 2022 2651).
+[^203]: Inserted by No I of the FA of 27 Sept. 2024, in force since 1 April 2025 (AS 2025 178; BBl 2023 239).
+[^204]: Originally Title 5.
+[^205]: Repealed by No II 32 of the FA of 20 March 2008 on the Formal Revision of Federal Legislation, with effect from 1 Aug. 2008 (AS 2008 3437; BBl 2007 6121).
+[^206]: Amended by Annex No 4 of the Gene Technology Act of 21 March 2003, in force since 1 Jan. 2004 (AS 2003 4803; BBl 2000 2391).
+[^207]: Inserted by No I of the FA of 26 Sept. 2014 (AS 2015 865; BBl 2014 3673, 3685). Amended by No I of the FA of 27 Sept. 2024, in force since 1 April 2025 (AS 2025 178; BBl 2023 239).
+[^208]: SR 616.1
+[^209]: The amendments may be consulted under AS 1984 1122.
+[^210]: FCD of 12 Sept. 1984
