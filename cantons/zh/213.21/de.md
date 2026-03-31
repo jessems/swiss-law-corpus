@@ -3,205 +3,180 @@ jurisdiction: "ZH"
 number: "213.21"
 title: "Verordnung über die Organisation der Oberstaatsanwaltschaft und der Staatsanwaltschaften"
 lang: "de"
-version: "2020-04-01"
-source: "https://www.lexfind.ch/tolv/185622/de"
+version: "2026-04-01"
+source: "https://zh.odat.ch/cc/213.21-132.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22573"
-format: "pdf"
+format: "odat"
+license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
 ---
 
-Oberstaatsanwaltschaft/Staatsanwaltschaften, Organisation (VOSTA)
+Verordnung über die Organisation der Oberstaatsanwaltschaft und der Staatsanwaltschaften (VOSTA)[^1]
 
-213.21
+(vom 27. Oktober 2004)[^2]
 
-Verordnung
-über die Organisation der Oberstaatsanwaltschaft
-und der Staatsanwaltschaften (VOSTA)6
-(vom 27. Oktober 2004)1
 Der Regierungsrat,
-gestützt auf §§ 86, 93 und 104 GOG2,4
+
+gestützt auf §§ 86, 93 und 104 GOG[^3][^4]
+
 beschliesst:
 
-1. Abschnitt: Oberstaatsanwaltschaft
-a.
-b.
-c.
-d.
-e.
-f.
-g.
-h.
+# 1. Abschnitt: Oberstaatsanwaltschaft
 
-§ 1.6 Die Oberstaatsanwaltschaft besteht aus
-der Leitung der Oberstaatsanwaltschaft,
-zwei Oberstaatsanwältinnen oder Oberstaatsanwälten,
-dem Stabsdienst,
-dem Kommunikations- und Mediendienst,
-dem Büro für amtliche Mandate,
-dem Rechtsdienst,
-dem juristischen und kaufmännischen Sekretariat,
-der Geschäftskontrolle.
+###### § 1[^1] Organisation
 
-Organisation
+Die Oberstaatsanwaltschaft besteht aus
 
-§ 2. Der Regierungsrat kann die Oberstaatsanwältinnen und Ober- Funktionsstaatsanwälte ablösen und sie als Leitende Staatsanwältinnen bzw. Staats- änderung
-anwälte oder als Sonderstaatsanwältinnen bzw. Sonderstaatsanwälte mit
-besonderen Aufgaben bei der Oberstaatsanwaltschaft einsetzen.
-§ 3.6 1 Die Leitung der Oberstaatsanwaltschaft obliegt der Leiten- Leitung
-den Oberstaatsanwältin oder dem Leitenden Oberstaatsanwalt.
-2 Die Leitung ist für die Auftrags- und Aufgabenerfüllung der Oberstaatsanwaltschaft verantwortlich.
-§ 4.6 1 Die Oberstaatsanwaltschaft plant, führt und steuert die Er- Auftrag
-wachsenenstrafverfolgung im Kanton.
-2 Im Rahmen des Konsolidierten Entwicklungs- und Finanzplans
-bestimmt sie hierfür die Ziele, Mittel und Massnahmen und überprüft
-die erzielte Wirkung.
-3 Sie teilt den Staatsanwaltschaften die Staatsanwältinnen und Staatsanwälte sowie das weitere Personal zu und legt den Arbeitsort fest.
-1. 4. 20 - 108
+- a. der Leitung der Oberstaatsanwaltschaft,
+- b. zwei Oberstaatsanwältinnen oder Oberstaatsanwälten,
+- c. dem Stabsdienst,
+- d. dem Kommunikations- und Mediendienst,
+- e. dem Büro für amtliche Mandate,
+- f. dem Rechtsdienst,
+- g. dem juristischen und kaufmännischen Sekretariat,
+- h. der Geschäftskontrolle.
 
-1
+###### § 2 Funktionsänderung
 
-213.21 Oberstaatsanwaltschaft/Staatsanwaltschaften, Organisation (VOSTA)
-4 Sie stellt die Koordination der an der Strafverfolgung beteiligten
-Behörden im Kanton sowie mit anderen Amtsstellen der Kantone und
-des Bundes sicher und sorgt für eine einheitliche Rechtsanwendung.
-5 Sie erlässt allgemeine und einzelfallbezogene Weisungen betreffend
-das Vorverfahren für die Staatsanwaltschaften und die Polizei sowie betreffend das Haupt- und Rechtsmittelverfahren für die Staatsanwaltschaften.
-6 Bei Verfahren von besonderem öffentlichem Interesse informiert
-sie die Direktion der Justiz und des Innern über wesentliche Verfahrensschritte und Medienkontakte.
+Der Regierungsrat kann die Oberstaatsanwältinnen und Oberstaatsanwälte ablösen und sie als Leitende Staatsanwältinnen bzw. Staatsanwälte oder als Sonderstaatsanwältinnen bzw. Sonderstaatsanwälte mit besonderen Aufgaben bei der Oberstaatsanwaltschaft einsetzen.
 
-Schwerpunktbildung
+###### § 3[^1] Leitung
 
-§ 5. Die Oberstaatsanwaltschaft nimmt zur Vorbereitung der strategischen Entscheidungen des Regierungsrates insbesondere folgende
-Aufgaben wahr:
-a.4 Mitwirkung bei der Antragstellung der Direktion der Justiz und des
-Innern im Sinne von § 115 Abs. 2 GOG2,
-b. Mitwirkung bei der Antragstellung der Direktion der Justiz und des
-Innern zu den Legislaturschwerpunkten, soweit sie die Strafverfolgung betreffen.
-§§ 6 und 7.7
+<sup>1</sup> Die Leitung der Oberstaatsanwaltschaft obliegt der Leitenden Oberstaatsanwältin oder dem Leitenden Oberstaatsanwalt.
 
-Delegation
+<sup>2</sup> Die Leitung ist für die Auftrags- und Aufgabenerfüllung der Oberstaatsanwaltschaft verantwortlich.
 
-§ 8. Die Leitung kann die Leitenden Staatsanwältinnen und Leitenden Staatsanwälte zur Erledigung einzelner Aufgaben beiziehen oder
-ihnen diese übertragen.
+###### § 4[^1] Auftrag
 
-2. Abschnitt: Staatsanwaltschaften6
-A. Zuständigkeiten
-Regionale
-Staatsanwaltschaften
+<sup>1</sup> Die Oberstaatsanwaltschaft plant, führt und steuert die Erwachsenenstrafverfolgung im Kanton.
 
-§ 9.6 1 Zur Bearbeitung der Geschäfte, die nicht in die Zuständigkeit der Kantonalen Staatsanwaltschaften fallen, bestehen fünf Regionale Staatsanwaltschaften mit Zuständigkeit in nachstehenden Amtskreisen:
-a. Staatsanwaltschaft Zürich-Limmat mit Amtssitz in Zürich für die
-Stadtkreise 1 (Quartiere Rathaus und Hochschulen), 5, 6, 7, 8, 10,
-11, 12 und den Zürichsee,
-b. Staatsanwaltschaft Zürich-Sihl mit Amtssitz in Zürich für die Stadtkreise 1 (Quartiere Lindenhof und City), 2, 3, 4 und 9,
-c. Staatsanwaltschaft Winterthur/Unterland mit Amtssitz in Winterthur
-für die Bezirke Andelfingen, Bülach, Dielsdorf und Winterthur,
+<sup>2</sup> Im Rahmen des Konsolidierten Entwicklungs- und Finanzplans bestimmt sie hierfür die Ziele, Mittel und Massnahmen und überprüft die erzielte Wirkung.
 
-2
+<sup>3</sup> Sie teilt den Staatsanwaltschaften die Staatsanwältinnen und Staatsanwälte sowie das weitere Personal zu und legt den Arbeitsort fest.
 
-Oberstaatsanwaltschaft/Staatsanwaltschaften, Organisation (VOSTA)
+<sup>4</sup> Sie stellt die Koordination der an der Strafverfolgung beteiligten Behörden im Kanton sowie mit anderen Amtsstellen der Kantone und des Bundes sicher und sorgt für eine einheitliche Rechtsanwendung.
 
-213.21
+<sup>5</sup> Sie erlässt allgemeine und einzelfallbezogene Weisungen betreffend das Vorverfahren für die Staatsanwaltschaften und die Polizei sowie betreffend das Haupt- und Rechtsmittelverfahren für die Staatsanwaltschaften.
 
-d. Staatsanwaltschaft See/Oberland mit Amtssitz in Uster für die Bezirke Hinwil, Meilen, Pfäffikon und Uster,
-e. Staatsanwaltschaft Limmattal/Albis mit Amtssitz in Dietikon für die
-Bezirke Affoltern, Dietikon und Horgen.
-2 Werden Staatsanwältinnen und Staatsanwälte in einem anderen
-Amtskreis eingesetzt, handeln sie für diesen Amtskreis.
-§ 10.6 1 Zur Bearbeitung besonderer Geschäfte bestehen drei für Kantonale
-Staatsanwaltdas ganze Kantonsgebiet zuständige Staatsanwaltschaften:
-schaften
-a. Staatsanwaltschaft I für schwere Gewaltkriminalität,
-b. Staatsanwaltschaft II für Schwerpunktkriminalität, Cybercrime und
-Besondere Untersuchungen,
-c. Staatsanwaltschaft III für qualifizierte Wirtschaftskriminalität und
-internationale Rechtshilfe.
-2 Der Amtssitz der Kantonalen Staatsanwaltschaften ist Zürich.
-§ 10 a.3 Die Direktion der Justiz und des Innern kann Zweigstel- Zweigstellen
-len einrichten.
+<sup>6</sup> Bei Verfahren von besonderem öffentlichem Interesse informiert sie die Direktion der Justiz und des Innern über wesentliche Verfahrensschritte und Medienkontakte.
 
-B. Organisation
-§ 11. Jede Staatsanwaltschaft wird von einer Leitenden Staats- Leitung6
-anwältin oder einem Leitenden Staatsanwalt geleitet.
-§ 12. 1 Die Staatsanwaltschaften sind in Abteilungen gegliedert. Abteilungen
-2 Jede Abteilung wird von einer Staatsanwältin oder einem Staatsanwalt geleitet.
-3 Jeder Abteilung gehören mehrere Staatsanwältinnen und Staatsanwälte an. Es können ihr ziviles oder polizeiliches Kanzleipersonal,
-stellvertretende Staatsanwältinnen und Staatsanwälte, juristisch und
-nicht juristisch ausgebildete Assistenzstaatsanwältinnen und Assistenzstaatsanwälte sowie Auditorinnen und Auditoren angehören.6
-§ 13.6 1 Zu den zentralen Diensten einer Staatsanwaltschaft gehö- Zentrale
-ren das Sekretariat, die Geschäftskontrolle, das Rechnungswesen und Dienste
-das Archiv.
-2 Die zentralen Dienste sind der Leitung der Staatsanwaltschaft
-direkt unterstellt.
-3 Die Oberstaatsanwaltschaft kann
-a. die zentralen Dienste verschiedener Staatsanwaltschaften zusammenlegen,
-b. den zentralen Diensten allgemeine Weisungen erteilen,
-1. 4. 20 - 108
+###### § 5 Schwerpunktbildung
 
-3
+Die Oberstaatsanwaltschaft nimmt zur Vorbereitung der strategischen Entscheidungen des Regierungsrates insbesondere folgende Aufgaben wahr:
 
-213.21 Oberstaatsanwaltschaft/Staatsanwaltschaften, Organisation (VOSTA)
-c. bei Staatsanwaltschaften mit Zweigstellen die dezentrale Führung
-der zentralen Dienste bewilligen.
-§§ 14–19.7
-§§ 20 und 21.5
-§§ 22–26.7
+- a. [^4] Mitwirkung bei der Antragstellung der Direktion der Justiz und des Innern im Sinne von § 115 Abs. 2 GOG[^3],
+- b. Mitwirkung bei der Antragstellung der Direktion der Justiz und des Innern zu den Legislaturschwerpunkten, soweit sie die Strafverfolgung betreffen.
 
-3. Abschnitt: Schluss- und Übergangsbestimmungen
-Ernennungen
+§§ 6 und 7.[^5]
 
-§ 27.6 1 Der Regierungsrat ernennt:
-a. die Leitende Oberstaatsanwältin oder den Leitenden Oberstaatsanwalt,
-b. die Oberstaatsanwältinnen und Oberstaatsanwälte,
-c. die ausserordentlichen Oberstaatsanwältinnen und Oberstaatsanwälte,
-d. die Leitenden Staatsanwältinnen und Staatsanwälte,
-e. die ausserordentlichen Staatsanwältinnen und Staatsanwälte.
-2 Die Direktion der Justiz und des Innern ernennt die Stabschefin
-oder den Stabschef. Sie ernennt aus dem Kreis der Staatsanwältinnen
-und Staatsanwälte:
-a.4 die Leitung des Büros für amtliche Mandate,
-b. die stellvertretenden Leitenden Staatsanwältinnen und Staatsanwälte,
-c. die Abteilungsleiterinnen und Abteilungsleiter,
-d. die Staatsanwältinnen und Staatsanwälte mit Spezialfunktionen.
-3 Die Direktion der Justiz und des Innern hört vor der Antragstellung gemäss Abs. 1 lit. b–e und vor der Entscheidung gemäss Abs. 2 die
-Oberstaatsanwaltschaft an.
+###### § 8 Delegation
 
-Vollzugsregelung
+Die Leitung kann die Leitenden Staatsanwältinnen und Leitenden Staatsanwälte zur Erledigung einzelner Aufgaben beiziehen oder ihnen diese übertragen.
 
-§ 28. Die Oberstaatsanwaltschaft erlässt die für den Vollzug dieser Verordnung notwendigen Weisungen.
-§ 29.5
+# 2. Abschnitt: Staatsanwaltschaften[^1]
 
-Inkrafttreten
+## A. Zuständigkeiten
 
-§ 30. 1 Diese Verordnung tritt auf den 1. Januar 2005 in Kraft.
-2 Die Direktion der Justiz und des Innern kann Ernennungen im
-Sinne von § 27 Abs. 2 bereits vor Inkrafttreten der Verordnung vornehmen. Diese entfalten ihre Wirkung aber erst ab dem 1. Januar 2005.
+###### § 9[^1] Regionale Staatsanwaltschaften
 
-4
+<sup>1</sup> Zur Bearbeitung der Geschäfte, die nicht in die Zuständigkeit der Kantonalen Staatsanwaltschaften fallen, bestehen fünf Regionale Staatsanwaltschaften mit Zuständigkeit in nachstehenden Amtskreisen:
 
-Oberstaatsanwaltschaft/Staatsanwaltschaften, Organisation (VOSTA)
+- a. Staatsanwaltschaft Zürich-Limmat mit Amtssitz in Zürich für die Stadtkreise 1 (Quartiere Rathaus und Hochschulen), 5, 6, 7, 8, 10, 11, 12 und den Zürichsee,
+- b. Staatsanwaltschaft Zürich-Sihl mit Amtssitz in Zürich für die Stadtkreise 1 (Quartiere Lindenhof und City), 2, 3, 4 und 9,
+- c. Staatsanwaltschaft Winterthur/Unterland mit Amtssitz in Winterthur für die Bezirke Andelfingen, Bülach, Dielsdorf und Winterthur,
+- d. Staatsanwaltschaft See/Oberland mit Amtssitz in Uster für die Bezirke Hinwil, Meilen, Pfäffikon und Uster,
+- e. Staatsanwaltschaft Limmattal/Albis mit Amtssitz in Dietikon für die Bezirke Affoltern, Dietikon und Horgen.
 
-213.21
+<sup>2</sup> Werden Staatsanwältinnen und Staatsanwälte in einem anderen Amtskreis eingesetzt, handeln sie für diesen Amtskreis.
 
-§ 31. Die Verordnung über die Staatsanwaltschaft vom 12. De- Aufgehobene
-zember 1990 und die Verordnung über die Bezirksanwaltschaften vom Erlasse
-15. Juni 1994 werden auf den Zeitpunkt des Inkrafttretens aufgehoben.
+###### § 10[^6] Kantonale Staatsanwaltschaften
 
-1
+<sup>1</sup> Zur Bearbeitung besonderer Geschäfte bestehen vier für das ganze Kantonsgebiet zuständige Staatsanwaltschaften:
 
-OS 59, 331.
-LS 211.1.
-3 Eingefügt durch RRB vom 3. November 2010 (OS 65, 770; ABl 2010, 2429).
-In Kraft seit 1. Januar 2011.
-4 Fassung gemäss RRB vom 3. November 2010 (OS 65, 770; ABl 2010, 2429). In
-Kraft seit 1. Januar 2011.
-5 Aufgehoben durch RRB vom 3. November 2010 (OS 65, 770; ABl 2010, 2429).
-In Kraft seit 1. Januar 2011.
-6 Fassung gemäss RRB vom 15. Januar 2020 (OS 75, 104; ABl 2020-01-31). In
-Kraft seit 1. April 2020.
-7 Aufgehoben durch RRB vom 15. Januar 2020 (OS 75, 104; ABl 2020-01-31).
-In Kraft seit 1. April 2020.
-2
+- a. Staatsanwaltschaft I für schwere Gewaltkriminalität,
+- b. Staatsanwaltschaft II für Schwerpunktkriminalität, Cybercrime und Besondere Untersuchungen,
+- c. Staatsanwaltschaft III für qualifizierte Wirtschaftskriminalität und internationale Rechtshilfe,
+- d. Entlastungsstaatsanwaltschaft zur Entlastung der anderen Staatsanwaltschaften.
 
-1. 4. 20 - 108
+<sup>2</sup> Der Amtssitz der Kantonalen Staatsanwaltschaften ist Zürich.
 
-5
+###### § 10a[^7] Zweigstellen
+
+Die Direktion der Justiz und des Innern kann Zweigstellen einrichten.
+
+## B. Organisation
+
+###### § 11 Leitung
+
+Jede Staatsanwaltschaft wird von einer Leitenden Staatsanwältin oder einem Leitenden Staatsanwalt geleitet.
+
+###### § 12 Abteilungen
+
+<sup>1</sup> Die Staatsanwaltschaften sind in Abteilungen gegliedert.
+
+<sup>2</sup> Jede Abteilung wird von einer Staatsanwältin oder einem Staatsanwalt geleitet.
+
+<sup>3</sup> Jeder Abteilung gehören mehrere Staatsanwältinnen und Staatsanwälte an. Es können ihr ziviles oder polizeiliches Kanzleipersonal, stellvertretende Staatsanwältinnen und Staatsanwälte, juristisch und nicht juristisch ausgebildete Assistenzstaatsanwältinnen und Assistenzstaatsanwälte sowie Auditorinnen und Auditoren angehören.[^1]
+
+###### § 13[^1] Zentrale Dienste
+
+<sup>1</sup> Zu den zentralen Diensten einer Staatsanwaltschaft gehören das Sekretariat, die Geschäftskontrolle, das Rechnungswesen und das Archiv.
+
+<sup>2</sup> Die zentralen Dienste sind der Leitung der Staatsanwaltschaft direkt unterstellt.
+
+<sup>3</sup> Die Oberstaatsanwaltschaft kann
+
+- a. die zentralen Dienste verschiedener Staatsanwaltschaften zusammenlegen,
+- b. den zentralen Diensten allgemeine Weisungen erteilen,
+- c. bei Staatsanwaltschaften mit Zweigstellen die dezentrale Führung der zentralen Dienste bewilligen.
+
+§§ 14–19.[^5]
+
+§§ 20 und 21.[^8]
+
+§§ 22–26.[^5]
+
+# 3. Abschnitt: Schluss- und Übergangsbestimmungen
+
+###### § 27[^1] Ernennungen
+
+<sup>1</sup> Der Regierungsrat ernennt:
+
+- a. die Leitende Oberstaatsanwältin oder den Leitenden Oberstaatsanwalt,
+- b. die Oberstaatsanwältinnen und Oberstaatsanwälte,
+- c. die ausserordentlichen Oberstaatsanwältinnen und Oberstaatsanwälte,
+- d. die Leitenden Staatsanwältinnen und Staatsanwälte,
+- e. die ausserordentlichen Staatsanwältinnen und Staatsanwälte.
+
+<sup>2</sup> Die Direktion der Justiz und des Innern ernennt die Stabschefin oder den Stabschef. Sie ernennt aus dem Kreis der Staatsanwältinnen und Staatsanwälte:
+
+- a. [^4] die Leitung des Büros für amtliche Mandate,
+- b. die stellvertretenden Leitenden Staatsanwältinnen und Staatsanwälte,
+- c. die Abteilungsleiterinnen und Abteilungsleiter,
+- d. die Staatsanwältinnen und Staatsanwälte mit Spezialfunktionen.
+
+<sup>3</sup> Die Direktion der Justiz und des Innern hört vor der Antragstellung gemäss Abs. 1 lit. b–e und vor der Entscheidung gemäss Abs. 2 die Oberstaatsanwaltschaft an.
+
+###### § 28 Vollzugsregelung
+
+Die Oberstaatsanwaltschaft erlässt die für den Vollzug dieser Verordnung notwendigen Weisungen.
+
+###### § 29[^8]
+
+###### § 30 Inkrafttreten
+
+<sup>1</sup> Diese Verordnung tritt auf den 1. Januar 2005 in Kraft.
+
+<sup>2</sup> Die Direktion der Justiz und des Innern kann Ernennungen im Sinne von § 27 Abs. 2 bereits vor Inkrafttreten der Verordnung vornehmen. Diese entfalten ihre Wirkung aber erst ab dem 1. Januar 2005.
+
+###### § 31 Aufgehobene Erlasse
+
+Die Verordnung über die Staatsanwaltschaft vom 12. Dezember 1990 und die Verordnung über die Bezirksanwaltschaften vom 15. Juni 1994 werden auf den Zeitpunkt des Inkrafttretens aufgehoben.
+
+[^1]: Fassung gemäss RRB vom 15. Januar 2020 (OS 75, 104; ABl 2020-01-31). In Kraft seit 1. April 2020.
+[^2]: OS 59, 331.
+[^3]: LS 211.1.
+[^4]: Fassung gemäss RRB vom 3. November 2010 (OS 65, 770; ABl 2010, 2429). In Kraft seit 1. Januar 2011.
+[^5]: Aufgehoben durch RRB vom 15. Januar 2020 (OS 75, 104; ABl 2020-01-31). In Kraft seit 1. April 2020.
+[^6]: Fassung gemäss RRB vom 28. Januar 2026 (OS 81, 87; ABl 2026-02-13). In Kraft seit 1. April 2026.
+[^7]: Eingefügt durch RRB vom 3. November 2010 (OS 65, 770; ABl 2010, 2429). In Kraft seit 1. Januar 2011.
+[^8]: Aufgehoben durch RRB vom 3. November 2010 (OS 65, 770; ABl 2010, 2429). In Kraft seit 1. Januar 2011.
