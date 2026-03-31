@@ -3,242 +3,132 @@ jurisdiction: "BL"
 number: "645.71"
 title: "Verordnung über die Schulbibliotheken"
 lang: "de"
-version: "2006-08-01"
-source: "https://www.lexfind.ch/tolv/252304/de"
+version: "2026-04-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/645.71/versions/4449/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1975"
-format: "pdf"
+format: "lexwork"
 ---
 
-1
-
 645.71
 
-Verordnung
-über die Schulbibliotheken
-Vom 27. Juni 2006 (Stand 1. August 2006)
-Der Regierungsrat des Kantons Basel-Landschaft, gestützt auf § 74 Absatz 2
-der Verfassung des Kantons Basel-Landschaft vom 17. Mai 19841), beschliesst:
+Verordnung<br>über die Schulbibliotheken
 
-1 Allgemeines
-§ 1
-Geltungsbereich
-1
-Diese Verordnung gilt für die Schulbibliotheken der Schulen der Sekundarstufe I und der Sekundarstufe II des Kantons.
-§ 2
-Auftrag
-1
-Die Schulbibliotheken:
-a.
-unterstützen den Unterricht der Lehrerinnen und Lehrer;
-b.
-fördern die Lesekompetenz, die Lesefreude und das selbstständige
-Arbeiten der Schülerinnen und Schüler;
-c.
-helfen den Schülerinnen und Schülern sowie den Lehrerinnen und Lehrern, einen bewussten Umgang mit Information und verschiedenen Medien zu finden.
-2
-Die Schulbibliotheken arbeiten nach den Richtlinien für Schulbibliotheken der
-Schweizerischen Arbeitsgemeinschaft der allgemeinen öffentlichen Bibliotheken SAB.
-§ 3
-Rahmenbedingungen
-1
-Jede Schulanlage verfügt über eine Schulbibliothek für ihre Schülerinnen und
-Schüler, ihre Lehrerinnen und Lehrer und für das nichtunterrichtende Schulpersonal.
-2
-Die Schulbibliotheken sind als Freihandbibliotheken organisiert.
-3
-Sie weisen in der Regel die Grösse eines Klassenzimmers auf.
-4
-In Schulanlagen mit drei oder weniger Klassen kann eine Kleinbibliothek geführt werden.
+(Vo SB)
 
-1) GS 29.276, SGS 100
+Vom 10.03.2026 (Stand 01.04.2026)
 
-* Änderungstabellen am Schluss des Erlasses
+Der Regierungsrat des Kantons Basel-Landschaft,
 
-GS 35.0944
+gestützt auf § 74 Abs. 2 der Verfassung des Kantons Basel-Landschaft vom 17. Mai 1984[^1] sowie auf das Bildungsgesetz vom 6. Juni 2002[^2],
 
-2
+beschliesst:
 
-645.71
+# 1 Allgemeines
 
-2 Angebot, Dienstleistungen, Benutzung
-§ 4
-Buch- und Medienangebot
-1
-Die Schulbibliotheken führen unterrichtsbezogene Angebote und bieten Unterhaltungs-, Berufs- und Schulwahlliteratur sowie Zeitschriften und Nachschlagewerke an.
-2
-Das Angebot an Büchern und Nonbooks (audiovisuelle und elektronische Medien) pro Schülerin und Schüler umfasst in der Regel:
-a.
-Sekundarstufe I: 10 Bücher, 2 Nonbooks
-b.
-Sekundarstufe II: 20 Bücher, 4 Nonbooks
-3
-Jährlich sollen 10 Prozent des Buch- und Medienbestandes ausgeschieden
-und durch Neuanschaffungen ersetzt werden.
-§ 5
-Dienstleistungen
-1
-Die Schulbibliotheken erfassen ihre Buch- und Medienbestände in Katalogen,
-welche insbesondere für die Schülerinnen und Schüler zugänglich sind.
-2
-Sie bieten nach Möglichkeit Arbeits- und Leseplätze für eine ganze Schulklasse an. Davon ausgenommen sind Kleinbibliotheken.
-3
-Sie ermöglichen einen Internetzugriff und durch diesen den Zugriff auf
-Angebote anderer Bibliotheken.
-§ 6
-Benutzung
-1
-Die Schulbibliotheken können während der Unterrichtszeit von den Lehrerinnen und Lehrern mit ihren Schulklassen benutzt werden.
-2
-Die Schulbibliotheken der Sekundarstufe I sind täglich während der grossen
-Pause und soweit möglich auch nach Unterrichtsschluss zur Benutzung geöffnet.
-3
-Die Schulbibliotheken der Sekundarstufe II sind sowohl während der Unterrichtszeit als auch über Mittag geöffnet.
-4
-Die Buch- und Medienausleihe ist für Schülerinnen und Schüler, Lehrerinnen
-und Lehrer sowie für das nichtunterrichtende Schulpersonal kostenlos.
-5
-Zur Regelung der Benutzungsbedingungen erlässt die Schulleitung eine Benutzungsordnung.
+###### § 1 Geltungsbereich
 
-3 Aufsicht und Leitung
-§ 7
-Aufsicht
-1
-Die Schulbibliotheken unterstehen in personellen, organisatorischen und
-administrativen Belangen der Schulleitung.
-* Änderungstabellen am Schluss des Erlasses
+<sup>1</sup> Diese Verordnung gilt für die Schulbibliotheken der Schulen der Sekundarstufe I und der Sekundarstufe II des Kantons.
 
-GS 35.0944
+###### § 2 Lesezentren
 
-3
+<sup>1</sup> Die Schulbibliotheken auf der Sekundarstufe I können als Lesezentrum geführt werden.
 
-645.71
+<sup>2</sup> Für Lesezentren auf der Sekundarstufe I erlässt das Amt für Volksschulen Weisungen.
 
-§ 8
-Leitung
-1
-Die Schulbibliotheken der Sekundarstufe I werden von Lehrerinnen und Lehrern geleitet, die den kantonalen Grundkurs für Schulbibliothekarinnen und
-Schulbibliothekare absolviert haben.
-2
-Die Schulbibliothekarinnen und Schulbibliothekare besuchen regelmässig
-Fortbildungskurse.
-3
-Den Schulbibliothekarinnen und Schulbibliothekaren der Sekundarstufe I wird
-gemäss der Verordnung vom 15. März 20052) über Schulvergütungen an den
-Schulen des Kantons Basel-Landschaft eine Vergütung oder eine Entlastung
-gewährt.
-4
-Die Schulbibliotheken der Sekundarstufe II werden von Fachkräften mit
-bibliothekarischer Berufsausbildung geführt.
-§ 9
-Beratung und Unterstützung
-1
-Die Fachstelle Schulbibliotheken der Kantonsbibliothek (kurz: Fachstelle) und
-die Arbeitsgruppe Schulbibliotheken der kantonalen Bibliothekskommission
-bieten Schulleitungen, Schulräten, Gemeindebehörden sowie Leiterinnen und
-Leitern der Schulbibliotheken Beratung und Unterstützung an.
-§ 10
-Statistik
-1
-Die Schulbibliotheken reichen der Fachstelle jährlich eine Bibliotheksstatistik
-ein.
+###### § 3 Auftrag
 
-4 Finanzielles
-§ 11
-Kosten
-1
-Die Kosten für die Buch- und Medienanschaffungen der Schulbibliotheken der
-Sekundarstufe I werden durch Kantonsbeiträge gedeckt, die pro Schülerin und
-Schüler berechnet werden.
-2
-Die Höhe des Beitrags pro Schülerin und Schüler wird durch den Regierungsrat im Rahmen des Budgets festgelegt.
-3
-Zusätzliche Beiträge für die Schulbibliotheken der Sekundarstufe I können bei
-der Fachstelle beantragt werden.
-4
-Die Kosten der Schulbibliotheken der Sekundarstufe II werden aus den
-Schulbudgets gedeckt.
+<sup>1</sup> Die Schulbibliotheken erfüllen folgende Aufgaben:
 
-2) GS 35.478, SGS 156.11
+- a. Sie unterstützen als Lehr- und Lernort den Unterricht der Lehrerinnen und Lehrer.
+- b. Sie fördern die Lese- und Bibliothekskompetenz, die literarische Kompetenz, die Lesemotivation und das selbständige Arbeiten der Schülerinnen und Schüler.
+- c. Sie helfen Schülerinnen und Schülern sowie Lehrerinnen und Lehrern bei Fragen der Medien-, Informations- und Recherchekompetenz.
+- d. Sie dienen als partizipativer Aufenthaltsort.
 
-* Änderungstabellen am Schluss des Erlasses
+<sup>2</sup> Die Schulbibliotheken arbeiten nach den Richtlinien für Schulbibliotheken von Bibliosuisse.
 
-GS 35.0944
+###### § 4 Rahmenbedingungen
 
-4
+<sup>1</sup> Jede Schulanlage verfügt über eine Schulbibliothek für ihre Schülerinnen und Schüler und Mitarbeiterinnen und Mitarbeiter.
 
-645.71
+<sup>2</sup> Bei Schulanlagen mit weniger als 4 Klassen kann auf das Führen einer Schulbibliothek verzichtet werden.
 
-5 Schlussbestimmungen
-§ 12
-Aufhebung bisherigen Rechts
-1
-Die Regierungsverordnung vom 27. März 19843) über die Bibliotheken der
-vom Kanton geführten Schulen wird aufgehoben.
-§ 13
-In-Kraft-Treten
-1
-Diese Verordnung tritt am 1. August 2006 in Kraft.
+<sup>3</sup> Die Schulbibliotheken sind als Freihandbibliotheken organisiert.
 
-3) GS 28.535, SGS 645.71
+<sup>4</sup> Sie weisen in der Regel mindestens die Grösse eines Klassenzimmers auf.
 
-* Änderungstabellen am Schluss des Erlasses
+# 2 Angebot, Dienstleistungen, Benutzung
 
-GS 35.0944
+###### § 5 Medienangebot
 
-645.71
+<sup>1</sup> Die Schulbibliotheken bieten Zugang zu analogen und digitalen unterrichts- und berufswahlbezogenen Angeboten, zielgruppenorientierten Unterhaltungsmedien sowie zu Recherchedatenbanken an.
 
-5
+<sup>2</sup> Der Medienbestand der Schulbibliotheken richtet sich nach den Richtlinien für Schulbibliotheken von Bibliosuisse.
 
-Änderungstabelle - Nach Beschlussdatum
-Beschlussdatum
+<sup>3</sup> Jährlich werden 10 % des analogen Medienbestands ausgeschieden und durch Neuanschaffungen ersetzt.
 
-Inkraft seit
+<sup>4</sup> Die Schulbibliotheken ermöglichen den Zugriff auf digitale Angebote anderer Bibliotheken.
 
-Element
+###### § 6 Weitere Dienstleistungen
 
-Wirkung
+<sup>1</sup> Die Schulbibliotheken erfassen ihre Medienbestände in Katalogen.
 
-Publiziert mit
+<sup>2</sup> Sie bieten nach Möglichkeit Arbeits- und Leseplätze für eine ganze Schulklasse an.
 
-27.06.2006
+<sup>3</sup> Sie bieten bedarfsgerechte Einführungen sowie lehrplanbezogene Vermittlungsangebote an.
 
-01.08.2006
+###### § 7 Benutzung
 
-Erlass
+<sup>1</sup> Die Schulbibliotheken der Sekundarstufe I sind werktags und ausserhalb der Schulferien mindestens während der grossen Pause geöffnet. Zusätzliche Öffnungszeiten, z. B. nach Unterrichtsschluss, sind anzustreben.
 
-Erstfassung
+<sup>2</sup> Die Schulbibliotheken der Sekundarstufe II sind werktags und ausserhalb der Schulferien ganztägig geöffnet.
 
-GS 35.0944
+<sup>3</sup> Die Räume der Schulbibliotheken sind den Nutzerinnen und Nutzern während der Unterrichtszeiten jederzeit zugänglich.
 
-* Änderungstabellen am Schluss des Erlasses
+<sup>4</sup> Die Medienausleihe ist für alle Nutzerinnen und Nutzer kostenlos.
 
-GS 35.0944
+<sup>5</sup> Zur Regelung der weiteren Nutzungsbedingungen erlässt die Schulleitung eine Benutzungsordnung.
 
-645.71
+# 3 Aufsicht und Leitung
 
-6
+###### § 8 Aufsicht
 
-Änderungstabelle - Nach Paragraf
-Element
+<sup>1</sup> Die Schulbibliotheken unterstehen in personellen, organisatorischen und administrativen Belangen der Schulleitung.
 
-Beschlussdatum
+###### § 9 Leitung
 
-Inkraft seit
+<sup>1</sup> Die Schulbibliotheken der Sekundarstufe I, mit Ausnahme der Lesezentren, werden in der Regel von Lehrpersonen der entsprechenden Schule geleitet, die den kantonalen Grundkurs oder eine äquivalente Ausbildung absolviert haben.
 
-Wirkung
+<sup>2</sup> Die Lesezentren der Sekundarstufe I und die Schulbibliotheken der Sekundarstufe II werden von Fachkräften mit einer bibliothekarischen und/oder medienpädagogischen Berufsausbildung geleitet.
 
-Publiziert mit
+<sup>3</sup> Die Schulbibliotheksverantwortlichen und die Leitungen der Lesezentren besuchen regelmässig Fortbildungskurse.
 
-Erlass
+###### § 10 Beratung und Unterstützung
 
-27.06.2006
+<sup>1</sup> Die Fachstelle Schulbibliotheken der Kantonsbibliothek (kurz: Fachstelle) bietet Schulleitungen, Schulräten, Gemeindebehörden sowie Schulbibliotheksverantwortlichen Beratung und Unterstützung an.
 
-01.08.2006
+###### § 11 Statistik
 
-Erstfassung
+<sup>1</sup> Die Schulbibliotheken reichen der Fachstelle jährlich eine Bibliotheksstatistik ein.
 
-GS 35.0944
+# 4 Finanzielles
 
-* Änderungstabellen am Schluss des Erlasses
+###### § 12 Kosten
 
-GS 35.0944
+<sup>1</sup> Die Kosten der Schulbibliotheken werden aus den Schulbudgets gedeckt.
+
+2026.013
+
+# Änderungstabelle - Nach Beschlussdatum
+
+| Beschlussdatum | Inkraft seit | Element | Wirkung | Publiziert mit |
+|---|---|---|---|---|
+| 10.03.2026 | 01.04.2026 | Erlass | Erstfassung | 2026.013 |
+
+# Änderungstabelle - Nach Paragraf
+
+| Element | Beschlussdatum | Inkraft seit | Wirkung | Publiziert mit |
+|---|---|---|---|---|
+| Erlass | 10.03.2026 | 01.04.2026 | Erstfassung | 2026.013 |
+
+[^1]: SGS 100
+[^2]: SGS 640
