@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "281"
 title: "Einführungsgesetz zum Bundesgesetz über Schuldbetreibung und Konkurs"
 lang: "de"
-version: "2025-07-01"
-source: "https://zh.odat.ch/cc/281-129.html"
+version: "2026-04-01"
+source: "https://zh.odat.ch/cc/281-132.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22220"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -268,8 +268,7 @@ Im Bezirk Zürich bildet jeder der zwölf Verwaltungskreise gemäss Art. 3 der G
 
 ## Bezirk Winterthur[^21][^22]
 
-- Dägerlen, Dättlikon, Dinhard, Hettlingen, Neftenbach, Pfungen, Seuzach
-- Altikon, Elgg, Ellikon a. d. Th., Elsau, Hagenbuch, Rickenbach, Schlatt, Wiesendangen
+- Altikon, Dägerlen, Dättlikon, Dinhard, Elgg, Ellikon a. d. Th., Elsau, Hagenbuch, Hettlingen, Neftenbach, Pfungen, Rickenbach, Schlatt, Seuzach und Wiesendangen
 - Stadtkreis Oberwinterthur
 - Stadtkreise Wülflingen und Veltheim
 - Stadtkreise Winterthur-Stadt, Mattenbach, Seen und Töss sowie die Gemeinde Brütten
@@ -331,4 +330,4 @@ Im Bezirk Zürich bildet jeder der zwölf Verwaltungskreise gemäss Art. 3 der G
 [^23]: Die Gemeinden Oberstammheim, Unterstammheim und Waltalingen wurden nach dem Zusammenschluss zur neuen Gemeinde Stammheim auf 1. Januar 2019 aus der Liste entfernt.
 [^24]: Die Gemeinden Humlikon und Adlikon wurden nach dem Zusammenschluss mit der Gemeinde Andelfingen auf 1. Januar 2023 aus der Liste entfernt.
 [^25]: Vom Bund genehmigt am 18. Januar 2008.
-[^26]: Festgelegt durch Beschlüsse des Regierungsrates vom 17. Dezember 2008 (ABl 2009, 35), 25. März 2009 (ABl 2009, 507), 27. Mai 2009 (ABl 2009, 789), 20. Juni 2012 (ABl 2012, 1300) und vom 4. Juni 2025 (ABl 2025-06-13).
+[^26]: Festgelegt durch Beschlüsse des Regierungsrates vom 17. Dezember 2008 (ABl 2009, 35), 25. März 2009 (ABl 2009, 507), 27. Mai 2009 (ABl 2009, 789), 20. Juni 2012 (ABl 2012, 1300), 4. Juni 2025 (ABl 2025-06-13) und vom 25. März 2026 (ABl 2026-04-02).
