@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "182.60"
 title: "Reglement der Römisch-katholischen Körperschaft des Kantons Zürich über die Kirchgemeinden (KGR)"
 lang: "de"
-version: "2024-01-01"
-source: "https://zh.odat.ch/cc/182.60-123.html"
+version: "2026-04-01"
+source: "https://zh.odat.ch/cc/182.60-132.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24065"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -495,17 +495,21 @@ Die Kirchenpflege ist berechtigt, einen von der Kirchgemeindeversammlung zurück
 
 ### A. Wählbarkeit und Amtsdauer
 
-###### § 40[^3] Wählbarkeitsvoraussetzungen und Beendigung der Amtsdauer
+###### § 40[^9] Wählbarkeitsvoraussetzungen und Beendigung der Amtsdauer
 
-<sup>1</sup> Als Behördenmitglied ist wählbar, wer zum Zeitpunkt der Wahl stimm- und wahlberechtigt gemäss § 10 Abs. 2 ist. Es besteht kein Amtszwang.
+<sup>1</sup> Als Behördenmitglied ist wählbar, wer zum Zeitpunkt der Wahl stimm- und wahlberechtigt gemäss § 10 Abs. 2 ist.
 
-<sup>2</sup> Der Pfarrer, die oder der Pfarreibeauftragte und Angestellte der Kirchgemeinde können nicht Mitglied einer Behörde der sie anstellenden Kirchgemeinde sein. Diese Bestimmung gilt auch für Ehegattinnen und Ehegatten und eingetragene Partnerinnen und Partner von Pfarreibeauftragten sowie für Personen, die mit Pfarreibeauftragten in faktischer Lebensgemeinschaft verbunden sind.
+<sup>2</sup> Der Pfarrer, die oder der Pfarreibeauftragte und Angestellte der Kirchgemeinde können nicht Mitglied einer Behörde der sie anstellenden Kirchgemeinde sein. Diese Bestimmung gilt auch für Ehepartnerinnen und Ehepartner sowie eingetragene Partnerinnen und Partner von Pfarreibeauftragten sowie für Personen, die mit Pfarreibeauftragten in faktischer Lebensgemeinschaft verbunden sind.
 
-<sup>3</sup> Für die Wahl in die Rechnungsprüfungskommission kann die Kirchgemeindeordnung anstelle des Wohnsitzes in der Kirchgemeinde den Wohnsitz in einer anderen römisch-katholischen Kirchgemeinde des Kantons Zürich vorsehen.
+<sup>3</sup> Die Kirchgemeindeordnung kann für Mitglieder der Behörden auf den Wohnsitz in der Kirchgemeinde verzichten und stattdessen den Wohnsitz in einer anderen römisch-katholischen Kirchgemeinde des Kantons Zürich vorsehen. Dies gilt nicht für die Präsidentin oder den Präsidenten der Kirchenpflege. Bei Mitgliedern der Kirchenpflege kann der Verzicht auf den Wohnsitz in der Kirchgemeinde auf die Wiederwahl beschränkt werden.
 
-<sup>4</sup> Mit der Aufgabe des für die Wahl erforderlichen Wohnsitzes endet die Amtsdauer. Die Kirchgemeindeordnung kann Behördenmitgliedern gestatten, die Amtsdauer zu beenden, wenn sie infolge Aufgabe des erforderlichen Wohnsitzes die Wählbarkeit verlieren.
+<sup>4</sup> Eine Person kann gleichzeitig nur einer Kirchenpflege und höchstens drei Rechnungsprüfungskommissionen angehören.
 
-<sup>5</sup> Behördenmitglieder, die zwischenzeitlich den erforderlichen Wohnsitz gemäss Kirchgemeindeordnung aufgegeben haben, können wiedergewählt werden, wenn dies die Kirchgemeindeordnung vorsieht und sie weiterhin Wohnsitz in einer anderen römisch-katholischen Kirchgemeinde des Kantons Zürich haben. Dies gilt nicht für die Präsidentin oder den Präsidenten der Behörde.
+<sup>5</sup> Mit der Aufgabe des für die Wahl erforderlichen Wohnsitzes endet die Amtsdauer. Die Kirchgemeindeordnung kann Behördenmitgliedern gestatten, die Amtsdauer zu beenden, wenn sie infolge Aufgabe des erforderlichen Wohnsitzes die Wählbarkeit verlieren.
+
+###### § 40a[^10] Amtszwang
+
+Für die Mitglieder von Behörden der Kirchgemeinden besteht kein Amtszwang.
 
 ###### § 41 Unvereinbarkeit
 
@@ -561,21 +565,29 @@ Eine Wahl gilt als angenommen, wenn die gewählte Person gegenüber der wahlleit
 
 ### B. Einberufung und Beschlussfassung
 
-###### § 47 Sitzungen
+###### § 47[^9] Einberufung und Teilnahme an Sitzungen
 
 <sup>1</sup> Behörden versammeln sich auf Einladung der Präsidentin oder des Präsidenten sowie auf Verlangen von mindestens einem Drittel ihrer Mitglieder.
 
-<sup>2</sup> Der Pfarrer und die oder der Pfarreibeauftragte nehmen an den Sitzungen der Kirchenpflege mit beratender Stimme teil. Stellvertretung ist nur bei längeren Abwesenheiten mit Einverständnis der Präsidentin oder des Präsidenten gestattet. Für einzelne Verhandlungsgegenstände können Gäste und Sachverständige zur Sitzung eingeladen werden.[^3]
+<sup>2</sup> Die Mitglieder sind zur Teilnahme an den Sitzungen verpflichtet.
 
-<sup>3</sup> Die Kirchgemeindeordnung kann die Teilnahme von weiteren Angestellten der Kirchgemeinde vorsehen.
+<sup>3</sup> Die Sitzungen können physisch an einem Ort oder mit elektronischen Mitteln stattfinden. Der Synodalrat erlässt Richtlinien für die Durchführung von Sitzungen mit elektronischen Mitteln.
 
-<sup>4</sup> Die Verhandlungsgegenstände werden den Mitgliedern vor der Sitzung bekannt gegeben.
+<sup>4</sup> Der Pfarrer und die oder der Pfarreibeauftragte nehmen an den Sitzungen der Kirchenpflege mit beratender Stimme teil. Stellvertretung ist nur bei längeren Abwesenheiten mit Einverständnis der Präsidentin oder des Präsidenten gestattet. Für einzelne Verhandlungsgegenstände können Gäste und Sachverständige zur Sitzung eingeladen werden.[^3]
 
-<sup>5</sup> Die Mitglieder sind zur Teilnahme an den Sitzungen verpflichtet. Gegen Mitglieder, die im Besuch der Sitzungen nachlässig sind, erlässt die Präsidentin oder der Präsident die nötigen Mahnungen. Bleiben diese fruchtlos, wird die Aufsichtskommission über Kirchgemeinden und Zweckverbände über diesen Sachverhalt in Kenntnis gesetzt.
+<sup>5</sup> Die Kirchgemeindeordnung kann die Teilnahme von weiteren Angestellten der Kirchgemeinde vorsehen.
 
-###### § 48 Beschlussfassung
+<sup>6</sup> Die Verhandlungsgegenstände werden den Mitgliedern vor der Sitzung bekannt gegeben.
 
-Eine Behörde kann beschliessen, wenn die Mehrheit ihrer Mitglieder anwesend ist.
+<sup>7</sup> Gegen Mitglieder, die in der Teilnahme an Sitzungen nachlässig sind, erlässt die Präsidentin oder der Präsident die nötigen Mahnungen. Bleiben diese fruchtlos, wird die Aufsichtskommission über Kirchgemeinden und Zweckverbände über diesen Sachverhalt in Kenntnis gesetzt.
+
+###### § 48[^9] Beschlussfassung
+
+<sup>1</sup> Eine Behörde kann beschliessen, wenn die Mehrheit ihrer Mitglieder an der Sitzung teilnimmt.
+
+<sup>2</sup> Sie trifft ihre Entscheidung nach gemeinsamer Beratung als Kollegium.
+
+<sup>3</sup> Die Mitglieder der Behörde vertreten die Entscheide des Kollegiums.
 
 ###### § 49 Abstimmungen und Wahlen
 
@@ -659,7 +671,7 @@ Die Kirchenpflege bestellt aus ihrer Mitte die Verantwortlichen für die einzeln
 
 <sup>1</sup> Die Rechnungsprüfungskommission ist zuständig für die Kontrolle des Finanzhaushaltes der Kirchgemeinde. Sie hat die Prüfung des Finanzhaushaltes und des Rechnungswesens nach finanzpolitischen und finanztechnischen Gesichtspunkten sowie der finanziellen Angemessenheit vorzunehmen.
 
-<sup>2</sup> Sie prüft das Budget und die Jahresrechnung. Zudem prüft sie alle Geschäfte von finanzieller Tragweite, über welche die Stimmberechtigten oder das Kirchgemeindeparlament entscheiden.[^3]
+<sup>2</sup> Sie prüft das Budget und die Jahresrechnung. Zudem prüft sie alle Geschäfte von finanzieller Tragweite, über welche die Stimmberechtigten oder das Kirchgemeindeparlament entscheiden.13
 
 ###### § 60a[^5] Geschäftsprüfungskommission – a. Bestand
 
@@ -685,7 +697,7 @@ Die Kirchenpflege schränkt die Herausgabe von Unterlagen und die Erteilung von 
 
 <sup>1</sup> Die finanztechnische Prüfung des Kirchgemeindehaushaltes muss durch eine Person geleitet werden, die über die notwendige Fachkunde verfügt. In Kirchgemeinden mit Kirchgemeindeparlament muss hierfür eine externe Prüfstelle gemäss Abs. 2 eingesetzt werden.
 
-<sup>2</sup> Erfüllt in Kirchgemeinden ohne Kirchgemeindeparlament kein Mitglied der Rechnungsprüfungskommission die Anforderung gemäss Abs. 1 Satz 1, ist eine externe Prüfstelle nach den Vorschriften des Finanzreglements der Kirchgemeinden[^9] einzusetzen.
+<sup>2</sup> Erfüllt in Kirchgemeinden ohne Kirchgemeindeparlament kein Mitglied der Rechnungsprüfungskommission die Anforderung gemäss Abs. 1 Satz 1, ist eine externe Prüfstelle nach den Vorschriften des Finanzreglements der Kirchgemeinden[^11] einzusetzen.
 
 <sup>3</sup> Die Kirchenpflege und die Rechnungsprüfungskommission bestimmen mit übereinstimmenden Beschlüssen die Prüfstelle. Bei Uneinigkeit entscheidet der Synodalrat.
 
@@ -825,7 +837,7 @@ Die Kirchenpflege schränkt die Herausgabe von Unterlagen und die Erteilung von 
 
 ###### § 67 Aufsicht über die Kirchgemeinden und Zweckverbände
 
-<sup>1</sup> Die Kirchgemeinden und Zweckverbände unterstehen der allgemeinen Aufsicht der Aufsichtskommission gemäss Art. 42 b KO und der Oberaufsicht des Synodalrates. Vorbehalten bleibt die Aufsicht des Bezirksrates nach § 12 Abs. 2 des Kirchengesetzes[^10] bei der unmittelbaren Anwendung staatlichen Rechts.[^3]
+<sup>1</sup> Die Kirchgemeinden und Zweckverbände unterstehen der allgemeinen Aufsicht der Aufsichtskommission gemäss Art. 42 b KO und der Oberaufsicht des Synodalrates. Vorbehalten bleibt die Aufsicht des Bezirksrates nach § 12 Abs. 2 des Kirchengesetzes[^12] bei der unmittelbaren Anwendung staatlichen Rechts.[^3]
 
 <sup>2</sup> Die Aufsichtskommission über Kirchgemeinden und Zweckverbände wacht insbesondere darüber, dass die Kirchgemeindebehörden und ihre Angestellten sowie die Organe der Zweckverbände ihre Pflichten gemäss den gesetzlichen Vorschriften und im Sinne der Einvernehmlichkeit erfüllen.
 
@@ -900,7 +912,7 @@ Gestützt auf dieses Reglement ergangene Akte können nach Massgabe von Art. 47 
 <sup>2</sup> Kirchgemeinden und Zweckverbände sind rekursberechtigt, wenn sie
 
 - a. durch die Anordnung wie eine Privatperson berührt sind und ein schutzwürdiges Interesse an deren Aufhebung oder Änderung haben,
-- b. die Verletzung von Garantien rügen, die ihnen die Kantons-[^11] oder Bundesverfassung[^12] gewährt,
+- b. die Verletzung von Garantien rügen, die ihnen die Kantons-[^13] oder Bundesverfassung[^14] gewährt,
 - c. bei der Erfüllung von gesetzlichen Aufgaben in ihren schutzwürdigen Interessen anderweitig verletzt sind, insbesondere bei einem wesentlichen Eingriff in ihr Finanz- oder Verwaltungsvermögen.
 
 <sup>3</sup> In Stimmrechtssachen steht der Rekurs jeder Person zu, die in der betreffenden Angelegenheit stimmberechtigt ist. Wird beanstandet, im Rahmen einer Kirchgemeindeversammlung seien Vorschriften über die politischen Rechte verletzt worden, so kann nur eine Person, die an der Versammlung teilgenommen hat und dort die Verletzung gerügt hat, Rekurs erheben.
@@ -944,9 +956,11 @@ Dieses Reglement tritt nach Ablauf der Referendumsfrist durch Beschluss des Syno
 [^6]: LS 182.10.
 [^7]: LS 182.22.
 [^8]: LS 161.
-[^9]: LS 182.63.
-[^10]: LS 180.1.
-[^11]: LS 101.
-[^12]: SR 101.
-[^13]: LS 161.1.
-[^14]: Aufgehoben durch B vom 1. Dezember 2022 (OS 78, 442; ABl 2022-12-16). In Kraft seit 1. Januar 2024.
+[^9]: Fassung gemäss B vom 6. November 2025 (OS 81, 85; ABl 2025-11-28). In Kraft seit 1. April 2026.
+[^10]: Eingefügt durch B vom 6. November 2025 (OS 81, 85; ABl 2025-11-28). In Kraft seit 1. April 2026.
+[^11]: LS 182.63.
+[^12]: LS 180.1.
+[^13]: LS 101.
+[^14]: SR 101.
+[^15]: LS 161.1.
+[^16]: Aufgehoben durch B vom 1. Dezember 2022 (OS 78, 442; ABl 2022-12-16). In Kraft seit 1. Januar 2024.
