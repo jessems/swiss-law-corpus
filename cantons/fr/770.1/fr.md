@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "770.1"
 title: "Energiegesetz"
 lang: "fr"
-version: "2023-06-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/770.1/versions/7755/show_as_json"
+version: "2026-04-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/770.1/versions/8492/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5912"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Loi sur l'énergie
 
 (LEn)
 
-du 09.06.2000 (version entrée en vigueur le 01.06.2023)
+du 09.06.2000 (version entrée en vigueur le 01.04.2026)
 
 Le Grand Conseil du canton de Fribourg
 
@@ -145,6 +145,20 @@ Décrète:
 <sup>2</sup> A cet effet, il est habilité à demander les renseignements et documents nécessaires.
 
 <sup>3</sup> Les collaborateurs du Service et les personnes mandatées par lui sont tenus d'observer les règles découlant du secret de fonction et de la protection des données; le secret de fabrication et le secret d'affaires sont garantis dans tous les cas.
+
+###### Art. 10a Informations sur les réseaux thermiques
+
+<sup>1</sup> Les gestionnaires des réseaux thermiques, sis sur le territoire cantonal et alimentant plus de cinq bâtiments, ont l'obligation de tenir à jour les informations suivantes:
+
+- a) la quantité d'énergie thermique finale fournie au réseau interconnecté ou en passe de l'être;
+- b) le pourcentage de cette énergie alimenté par des énergies renouvelables, des rejets de chaleur ou des énergies fossiles;
+- c) les agents énergétiques utilisés;
+- d) les lieux de production;
+- e) le nombre de raccordements par réseau.
+
+<sup>2</sup> Ils rendent publiques ces informations de l'année précédente, au plus tard le 30 juin de l'année civile en cours.
+
+<sup>3</sup> Ils fournissent sans frais ces informations, propres aux consommateurs finaux et tenant compte des termes contractuels respectifs, au moment de la facturation.
 
 # 3 Utilisation rationnelle et économe de l'énergie
 
@@ -430,6 +444,7 @@ BL/AGS 2000 f 400 / d 373
 | 10.02.2023 | Art. 15a al. 1 | modifié | 01.06.2023 | 2023_015 |
 | 10.02.2023 | Art. 15a al. 4 | modifié | 01.06.2023 | 2023_015 |
 | 10.02.2023 | Art. 15a al. 6 | introduit | 01.06.2023 | 2023_015 |
+| 11.02.2026 | Art. 10a | introduit | 01.04.2026 | 2026_012 |
 
 # Tableau des modifications – Par article
 
@@ -448,6 +463,7 @@ BL/AGS 2000 f 400 / d 373
 | Art. 8 | modifié | 15.05.2013 | 01.08.2013 | 2013_033 |
 | Art. 9 | modifié | 15.05.2013 | 01.08.2013 | 2013_033 |
 | Art. 10 | modifié | 15.11.2000 | 01.07.2001 | AGS 2000 d 674 |
+| Art. 10a | introduit | 11.02.2026 | 01.04.2026 | 2026_012 |
 | Art. 11a | introduit | 15.05.2013 | 01.08.2013 | 2013_033 |
 | Art. 11b | introduit | 27.06.2019 | 01.01.2020 | 2019_059 |
 | Art. 13 | modifié | 15.05.2013 | 01.08.2013 | 2013_033 |
