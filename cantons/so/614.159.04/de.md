@@ -3,194 +3,80 @@ jurisdiction: "SO"
 number: "614.159.04"
 title: "Steuerverordnung Nr. 4: Organisation des kantonalen Steuerwesens für die Veranlagung der Nebensteuern (Handänderungssteuer, Nachlasstaxe, Erbschafts- und Schenkungssteuer)"
 lang: "de"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/75797/de"
+version: "2026-04-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/614.159.04/versions/5635/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15114"
-format: "pdf"
+format: "lexwork"
 ---
 
 614.159.04
-Steuerverordnung Nr. 4: Organisation
-des kantonalen Steuerwesens für die
-Veranlagung der Nebensteuern
-(Handänderungssteuer, Nachlasstaxe,
-Erbschafts- und Schenkungssteuer)
-Vom 23. Dezember 1986 (Stand 1. Januar 2016)
+
+Steuerverordnung Nr. 4: Organisation des kantonalen Steuerwesens für die Veranlagung der Nebensteuern (Handänderungssteuer, Nachlasstaxe, Erbschafts- und Schenkungssteuer)
+
+Vom 23.12.1986 (Stand 01.04.2026)
 
 Der Regierungsrat des Kantons Solothurn
-gestützt auf §§ 118 Absatz 2, 119 Absatz 2, 213 Absatz 1, 241 Absätze 1
-und 3 und 264 Absatz 2 des Gesetzes über die Staats- und Gemeindesteuern vom 1. Dezember 19851)
+
+gestützt auf §§ 118 Absatz 2, 119 Absatz 2, 213 Absatz 1, 241 Absätze 1 und 3 und 264 Absatz 2 des Gesetzes über die Staats- und Gemeindesteuern vom 1. Dezember 1985[^1]
+
 beschliesst:
-§ 1
-1. Meldungen
-1
-Die Amtschreibereien melden nach Anordnung des Kantonalen Steueramtes fortlaufend die ihnen zur Kenntnis gelangten Rechtsgeschäfte, die
-Nebensteuern begründen.*
-2
-Die Veranlagungsbehörden erstellen entsprechende Meldungen nach
-Weisung des Kantonalen Steueramtes.*
-§ 2
 
-2. Veranlagungsverfahren
-a) Amtschreibereien und Betriebswirtschaftliche Dienste des Finanzdepartements*
-1
-Die Amtschreibereien bereiten die Veranlagungen der Handänderungssteuer, der Nachlasstaxe und der Erbschaftssteuer vor. Sie wirken bei der
-Vorbereitung der Veranlagungen der Schenkungssteuer mit.
-2
-Die Betriebswirtschaftlichen Dienste des Finanzdepartements eröffnen
-die Veranlagungen der Nebensteuern, mit Ausnahme der Schenkungssteuer.*
-§ 3*
-b) Kantonales Steueramt*
-1
-Das Kantonale Steueramt veranlagt die Nebensteuern und eröffnet die
-Veranlagungen der Schenkungssteuer.*
-2
-Es entscheidet über Einsprachen, veranlagt die Nachsteuern und setzt die
-Bussen fest.*
-§ 4*
+###### § 1 1. Meldungen
 
-…
+<sup>1</sup> Die Amtschreibereien melden nach Anordnung des Kantonalen Steueramtes fortlaufend die ihnen zur Kenntnis gelangten Rechtsgeschäfte, die Nebensteuern begründen.\*
 
-§ 5
-Inkrafttreten
-1
-Diese Verordnung tritt am 1. Januar 1987 in Kraft.
+<sup>2</sup> …\*
 
-1)
+###### § 2 2. Veranlagungsverfahren a) Amtschreibereien und Betriebswirtschaftliche Dienste des Finanzdepartements\*
 
-BGS 614.11.
+<sup>1</sup> Die Amtschreibereien bereiten die Veranlagungen der Handänderungssteuer, der Nachlasstaxe und der Erbschaftssteuer vor. Sie wirken bei der Vorbereitung der Veranlagungen der Schenkungssteuer mit.
+
+<sup>2</sup> Die Betriebswirtschaftlichen Dienste des Finanzdepartements eröffnen die Veranlagungen der Nebensteuern, mit Ausnahme der Schenkungssteuer.\*
+
+###### § 3\* b) Kantonales Steueramt\*
+
+<sup>1</sup> Das Kantonale Steueramt veranlagt die Nebensteuern und eröffnet die Veranlagungen der Schenkungssteuer.\*
+
+<sup>2</sup> Es entscheidet über Einsprachen, veranlagt die Nachsteuern und setzt die Bussen fest.\*
+
+###### § 4\* …
+
+###### § 5 Inkrafttreten
+
+<sup>1</sup> Diese Verordnung tritt am 1. Januar 1987 in Kraft.
 
 GS 90, 724
 
-1
+# \* Änderungstabelle - Nach Beschluss
 
-614.159.04
-* Änderungstabelle - Nach Beschluss
-Beschluss
-16.09.1997
-16.09.1997
-31.08.2015
-31.08.2015
-31.08.2015
+| Beschluss | Inkrafttreten | Element | Änderung | GS Fundstelle |
+|---|---|---|---|---|
+| 23.12.1986 | 01.01.1987 | Erlass | Erstfassung | GS 90, 724 |
+| 16.09.1997 | 01.01.1998 | § 3 | totalrevidiert | - |
+| 16.09.1997 | 01.01.1998 | § 4 | aufgehoben | - |
+| 31.08.2015 | 01.01.2016 | § 1 Abs. 1 | geändert | GS 2015, 36 |
+| 31.08.2015 | 01.01.2016 | § 1 Abs. 2 | geändert | GS 2015, 36 |
+| 31.08.2015 | 01.01.2016 | § 2 | Sachüberschrift geändert | GS 2015, 36 |
+| 31.08.2015 | 01.01.2016 | § 2 Abs. 2 | geändert | GS 2015, 36 |
+| 31.08.2015 | 01.01.2016 | § 3 | Sachüberschrift geändert | GS 2015, 36 |
+| 31.08.2015 | 01.01.2016 | § 3 Abs. 1 | geändert | GS 2015, 36 |
+| 31.08.2015 | 01.01.2016 | § 3 Abs. 2 | geändert | GS 2015, 36 |
+| 24.02.2026 | 01.04.2026 | § 1 Abs. 2 | aufgehoben | GS 2026, 2 |
 
-Inkrafttreten
-01.01.1998
-01.01.1998
-01.01.2016
-01.01.2016
-01.01.2016
+# \* Änderungstabelle - Nach Artikel
 
-Element
-§3
-§4
-§ 1 Abs. 1
-§ 1 Abs. 2
-§2
+| Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
+|---|---|---|---|---|
+| Erlass | 23.12.1986 | 01.01.1987 | Erstfassung | GS 90, 724 |
+| § 1 Abs. 1 | 31.08.2015 | 01.01.2016 | geändert | GS 2015, 36 |
+| § 1 Abs. 2 | 31.08.2015 | 01.01.2016 | geändert | GS 2015, 36 |
+| § 1 Abs. 2 | 24.02.2026 | 01.04.2026 | aufgehoben | GS 2026, 2 |
+| § 2 | 31.08.2015 | 01.01.2016 | Sachüberschrift geändert | GS 2015, 36 |
+| § 2 Abs. 2 | 31.08.2015 | 01.01.2016 | geändert | GS 2015, 36 |
+| § 3 | 16.09.1997 | 01.01.1998 | totalrevidiert | - |
+| § 3 | 31.08.2015 | 01.01.2016 | Sachüberschrift geändert | GS 2015, 36 |
+| § 3 Abs. 1 | 31.08.2015 | 01.01.2016 | geändert | GS 2015, 36 |
+| § 3 Abs. 2 | 31.08.2015 | 01.01.2016 | geändert | GS 2015, 36 |
+| § 4 | 16.09.1997 | 01.01.1998 | aufgehoben | - |
 
-31.08.2015
-31.08.2015
-
-01.01.2016
-01.01.2016
-
-§ 2 Abs. 2
-§3
-
-31.08.2015
-31.08.2015
-
-01.01.2016
-01.01.2016
-
-§ 3 Abs. 1
-§ 3 Abs. 2
-
-2
-
-Änderung
-totalrevidiert
-aufgehoben
-geändert
-geändert
-Sachüberschrift
-geändert
-geändert
-Sachüberschrift
-geändert
-geändert
-geändert
-
-GS Fundstelle
-GS 2015, 36
-GS 2015, 36
-GS 2015, 36
-GS 2015, 36
-GS 2015, 36
-GS 2015, 36
-GS 2015, 36
-
-614.159.04
-* Änderungstabelle - Nach Artikel
-Element
-§ 1 Abs. 1
-§ 1 Abs. 2
-§2
-
-Beschluss
-31.08.2015
-31.08.2015
-31.08.2015
-
-Inkrafttreten
-01.01.2016
-01.01.2016
-01.01.2016
-
-§ 2 Abs. 2
-§3
-§3
-
-31.08.2015
-16.09.1997
-31.08.2015
-
-01.01.2016
-01.01.1998
-01.01.2016
-
-§ 3 Abs. 1
-§ 3 Abs. 2
-§4
-
-31.08.2015
-31.08.2015
-16.09.1997
-
-01.01.2016
-01.01.2016
-01.01.1998
-
-Änderung
-geändert
-geändert
-Sachüberschrift
-geändert
-geändert
-totalrevidiert
-Sachüberschrift
-geändert
-geändert
-geändert
-aufgehoben
-
-GS Fundstelle
-GS 2015, 36
-GS 2015, 36
-GS 2015, 36
-GS 2015, 36
-GS 2015, 36
-GS 2015, 36
-GS 2015, 36
--
-
-3
+[^1]: BGS 614.11.
