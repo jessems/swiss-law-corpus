@@ -4,8 +4,8 @@ sr: "235.26"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/747"
 title: "Verordnung vom 25. September 2020 über das Informationssystem Plato (Plato-Verordnung)"
 lang: "de"
-version: "2023-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/747/20230901/de/xml/fedlex-data-admin-ch-eli-cc-2020-747-20230901-de-xml-5.xml"
+version: "2026-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/747/20260401/de/xml/fedlex-data-admin-ch-eli-cc-2020-747-20260401-de-xml.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Verordnung<br>über das Informationssystem Plato
 
 (Plato-Verordnung)
 
-vom 25. September 2020 (Stand am 1. September 2023)
+vom 25. September 2020 (Stand am 1. April 2026)
 
 Der Schweizerische Bundesrat,
 
@@ -70,9 +70,9 @@ Das Plato besteht aus einer Anwendungsoberfläche sowie den folgenden, voneinand
 
 <sup>4</sup> Alle Bearbeitungsrechte werden im Abrufverfahren ausgeübt.
 
-###### Art. 7 Bekanntgabe von Daten
+###### Art. 7[^6] Bekanntgabe von Daten
 
-Dem Krisenmanagementzentrum des EDA und der Konsularischen Direktion können zur Erfüllung ihrer Aufgaben im Rahmen der Bewältigung von Krisen und Sicherheitsvorfällen sowie der Krisenvorsorge Daten über im Einsatz stehende Expertinnen und Experten übermittelt werden.
+Der Konsularischen Direktion können zur Erfüllung ihrer Aufgaben im Rahmen der Bewältigung von Krisen und Sicherheitsvorfällen sowie der Krisenvorsorge Daten über im Einsatz stehende Expertinnen und Experten übermittelt werden.
 
 ###### Art. 8 Vernichtung von Datensätzen
 
@@ -118,7 +118,7 @@ Die AMS und der Direktionsbereich HH/SKH erlassen ein Bearbeitungsreglement. Die
 
 <sup>1</sup> Die Zugriffe auf das Plato und die Bearbeitungen werden laufend protokolliert.
 
-<sup>2</sup> Die Protokolle werden während einem Jahr getrennt vom System, in welchem die Personendaten bearbeitet werden, aufbewahrt.[^6]
+<sup>2</sup> Die Protokolle werden während einem Jahr getrennt vom System, in welchem die Personendaten bearbeitet werden, aufbewahrt.[^7]
 
 # 5. Abschnitt: Inkrafttreten
 
@@ -154,7 +154,7 @@ Anhang
 - 18. Korrespondenzsprache
 - 19. Sprachkenntnisse
 - 20. Sprachdiplome und -zertifikate
-- 21. AHV-Nummer nach Artikel 50*c* des Bundesgesetzes vom 20. Dezember 1946[^7] über die Alters- und Hinterlassenenversicherung
+- 21. AHV-Nummer nach Artikel 50*c* des Bundesgesetzes vom 20. Dezember 1946[^8] über die Alters- und Hinterlassenenversicherung
 - 22. Personalnummer
 - 23. Angaben zu Schriften (Datum und Ort des Depots)
 - 24. Beruf und Ausbildung
@@ -265,5 +265,6 @@ Anhang
 [^3]: Fassung gemäss Anhang 2 Ziff. II 34 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
 [^4]: SR 193.9
 [^5]: SR 172.211.31
-[^6]: Fassung gemäss Anhang 2 Ziff. II 34 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
-[^7]: SR 831.10
+[^6]: Fassung gemäss Ziff. II 3 der V vom 11. Febr. 2026, in Kraft seit 1. April 2026 (AS 2026 93).
+[^7]: Fassung gemäss Anhang 2 Ziff. II 34 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
+[^8]: SR 831.10
