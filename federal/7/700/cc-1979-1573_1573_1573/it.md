@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1979/1573_1573_1573"
 title: "Legge federale del 22 giugno 1979 sulla pianificazione del territorio (Legge sulla pianificazione del territorio, LPT)"
 short: "LPT"
 lang: "it"
-version: "2026-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1979/1573_1573_1573/20260101/it/xml/fedlex-data-admin-ch-eli-cc-1979-1573_1573_1573-20260101-it-xml-5.xml"
+version: "2026-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1979/1573_1573_1573/20260401/it/xml/fedlex-data-admin-ch-eli-cc-1979-1573_1573_1573-20260401-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Legge federale <br>sulla pianificazione del territorio
 
 (Legge sulla pianificazione del territorio, LPT)[^1]
 
-del 22 giugno 1979 (Stato 1° gennaio 2026)
+del 22 giugno 1979 (Stato 1° aprile 2026)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -164,9 +164,11 @@ Ogni Cantone elabora un piano direttore, nel quale definisce almeno:
 - b. le modalità di coordinamento delle attività d’incidenza territoriale in vista dello sviluppo che intende perseguire;
 - c. i tempi e i mezzi previsti per l’attuazione.
 
-<sup>2</sup> I progetti con ripercussioni considerevoli sul territorio e sull’ambiente necessitano di una base nel piano direttore.
+<sup>2</sup> I progetti con ripercussioni considerevoli sul territorio e sull’ambiente necessitano di una base nel piano direttore. Non necessitano di una base nel piano direttore in particolare i progetti per l’impiego delle energie rinnovabili senza ripercussioni considerevoli sul territorio e sull’ambiente, anche se concernono impianti di interesse nazionale secondo gli articoli 12 capoverso 2 e 13 capoverso 1 della legge federale del 30 settembre 2016[^30] sull’energia (LEne).[^31]
 
-###### Art. 8a[^30] Contenuto del piano direttore nell’ambito degli insediamenti
+<sup>3</sup> I progetti per l’impiego delle energie rinnovabili possono essere pianificati e autorizzati a prescindere dalla delimitazione di un territorio o di una sezione di corso d’acqua secondo l’articolo 8b della presente legge e l’articolo 10 capoverso 1 LEne.[^32]
+
+###### Art. 8a[^33] Contenuto del piano direttore nell’ambito degli insediamenti
 
 <sup>1</sup>
 
@@ -178,9 +180,9 @@ Nell’ambito degli insediamenti, il piano direttore indica in particolare:
 - d. le misure volte ad assicurare la conformità delle zone edificabili alle condizioni di cui all’articolo 15; e
 - e. le misure volte a rafforzare il rinnovamento degli insediamenti.
 
-<sup>2 e<sup>3</sup></sup> …[^31]
+<sup>2 e<sup>3</sup></sup> …[^34]
 
-###### Art. 8b[^32] Contenuto del piano direttore nel settore dell’energia
+###### Art. 8b[^35] Contenuto del piano direttore nel settore dell’energia
 
 Il piano direttore specifica i territori e le sezioni di corsi d’acqua adeguati per l’impiego delle energie rinnovabili.
 
@@ -196,7 +198,7 @@ Il piano direttore specifica i territori e le sezioni di corsi d’acqua adeguat
 
 <sup>1</sup> I Cantoni disciplinano competenza e procedura.
 
-<sup>2</sup> Essi regolano, per l’elaborazione dei piani direttori, il modo di collaborazione dei Comuni, degli altri enti ai quali incombono compiti d’incidenza territoriale, nonché delle organizzazioni di protezione dell’ambiente, della natura e del paesaggio legittimate a ricorrere conformemente all’articolo 55 della legge del 7 ottobre 1983[^33] sulla protezione dell’ambiente e all’articolo 12 della legge federale del 1° luglio 1966[^34] sulla protezione della natura e del paesaggio.[^35]
+<sup>2</sup> Essi regolano, per l’elaborazione dei piani direttori, il modo di collaborazione dei Comuni, degli altri enti ai quali incombono compiti d’incidenza territoriale, nonché delle organizzazioni di protezione dell’ambiente, della natura e del paesaggio legittimate a ricorrere conformemente all’articolo 55 della legge del 7 ottobre 1983[^36] sulla protezione dell’ambiente e all’articolo 12 della legge federale del 1° luglio 1966[^37] sulla protezione della natura e del paesaggio.[^38]
 
 ###### Art. 11 Approvazione del Consiglio federale
 
@@ -230,7 +232,7 @@ Il piano direttore specifica i territori e le sezioni di corsi d’acqua adeguat
 
 <sup>2</sup> Essi delimitano in particolare le zone edificabili, agricole e protette.
 
-###### Art. 15[^36] Zone edificabili
+###### Art. 15[^39] Zone edificabili
 
 <sup>1</sup> Le zone edificabili vanno definite in modo da soddisfare il fabbisogno prevedibile per 15 anni.
 
@@ -248,17 +250,17 @@ Un terreno può essere assegnato a una zona edificabile se:
 - d. la sua disponibilità è garantita sul piano giuridico; e
 - e. l’assegnazione consente di attuare quanto disposto nel piano direttore.
 
-<sup>4bis</sup> Nel caso di azzonamenti o di cambiamenti di destinazione della zona, i Cantoni possono designare nelle zone edificabili comprensori nei quali in materia di odori continuano ad applicarsi le disposizioni previste per l’utilizzazione iniziale, così da poter preservare e rinnovare le aziende agricole e artigianali esistenti, ma anche modificarle per accrescere il benessere degli animali.[^37]
+<sup>4bis</sup> Nel caso di azzonamenti o di cambiamenti di destinazione della zona, i Cantoni possono designare nelle zone edificabili comprensori nei quali in materia di odori continuano ad applicarsi le disposizioni previste per l’utilizzazione iniziale, così da poter preservare e rinnovare le aziende agricole e artigianali esistenti, ma anche modificarle per accrescere il benessere degli animali.[^40]
 
 <sup>5</sup> La Confederazione e i Cantoni elaborano congiuntamente direttive tecniche per l’assegnazione di terreni alle zone edificabili, segnatamente per il calcolo del fabbisogno di tali zone.
 
-###### Art. 15a[^38] Promozione della disponibilità di zone edificabili
+###### Art. 15a[^41] Promozione della disponibilità di zone edificabili
 
 <sup>1</sup> I Cantoni adottano in collaborazione con i Comuni le misure necessarie affinché le zone edificabili siano utilizzate conformemente alla loro destinazione, in particolare ordinano misure di diritto fondiario quali la ricomposizione particellare (art. 20).
 
 <sup>2</sup> Il diritto cantonale prevede che, qualora l’interesse pubblico lo giustifichi, l’autorità competente possa impartire un termine per l’edificazione di un terreno e, in caso di inadempimento, ordinare determinate misure.
 
-###### Art. 16[^39] Zone agricole
+###### Art. 16[^42] Zone agricole
 
 <sup>1</sup>
 
@@ -271,11 +273,11 @@ Le zone agricole servono a garantire a lungo termine la base dell’approvvigion
 
 <sup>3</sup> Nelle loro pianificazioni, i Cantoni tengono conto in maniera adeguata delle diverse funzioni della zona agricola.
 
-<sup>4</sup> Nelle zone agricole l’agricoltura e i suoi bisogni hanno la priorità rispetto alle utilizzazioni non agricole.[^40]
+<sup>4</sup> Nelle zone agricole l’agricoltura e i suoi bisogni hanno la priorità rispetto alle utilizzazioni non agricole.[^43]
 
-<sup>5</sup> Il Consiglio federale stabilisce in quali casi fuori delle zone edificabili è ammesso in ambito agricolo derogare alle disposizioni in materia di immissioni foniche e di odori della legge del 7 ottobre 1983[^41] sulla protezione dell’ambiente per assicurare la priorità dell’agricoltura.[^42]
+<sup>5</sup> Il Consiglio federale stabilisce in quali casi fuori delle zone edificabili è ammesso in ambito agricolo derogare alle disposizioni in materia di immissioni foniche e di odori della legge del 7 ottobre 1983[^44] sulla protezione dell’ambiente per assicurare la priorità dell’agricoltura.[^45]
 
-###### Art. 16a[^43] Edifici e impianti conformi alla zona agricola
+###### Art. 16a[^46] Edifici e impianti conformi alla zona agricola
 
 <sup>1</sup> Sono conformi alla zona agricola gli edifici e gli impianti che sono necessari alla coltivazione agricola o all’orticoltura. È fatta salva una descrizione più restrittiva della conformità alla zona ai sensi dell’articolo 16 capoverso 3.
 
@@ -285,15 +287,15 @@ Edifici e impianti necessari alla produzione e al trasporto di energia generata 
 
 - a. la biomassa trattata è in stretto rapporto con l’agricoltura o la silvicoltura praticata dall’azienda medesima o da aziende circostanti;
 - b. la quantità di substrato utilizzata non eccede le 45 000 t all’anno; e
-- c. tali edifici e impianti sono usati soltanto per lo scopo autorizzato.[^44]
+- c. tali edifici e impianti sono usati soltanto per lo scopo autorizzato.[^47]
 
-<sup>2</sup> Edifici e impianti che servono all’ampliamento interno di un’azienda agricola od orticola produttiva sono conformi alla zona. Nell’ambito della tenuta di animali, le dimensioni entro le quali un ampliamento interno può essere autorizzato sono determinate in base al contributo di copertura o al potenziale di sostanza secca.[^45] Il Consiglio federale disciplina i dettagli.[^46]
+<sup>2</sup> Edifici e impianti che servono all’ampliamento interno di un’azienda agricola od orticola produttiva sono conformi alla zona. Nell’ambito della tenuta di animali, le dimensioni entro le quali un ampliamento interno può essere autorizzato sono determinate in base al contributo di copertura o al potenziale di sostanza secca.[^48] Il Consiglio federale disciplina i dettagli.[^49]
 
 <sup>3</sup> Edifici e impianti che vanno al di là di un ampliamento interno dell’azienda possono essere ammessi in quanto conformi alla zona se sono situati in un territorio che il Cantone ha destinato a tal fine nella zona agricola mediante una procedura di pianificazione.
 
-###### Art. 16a<sup>bis</sup>[^47] Edifici e impianti per la tenuta e l’utilizzazione di cavalli
+###### Art. 16a<sup>bis</sup>[^50] Edifici e impianti per la tenuta e l’utilizzazione di cavalli
 
-<sup>1</sup> Edifici e impianti necessari alla tenuta di cavalli sono autorizzati in quanto conformi alla zona di destinazione in un’azienda agricola esistente ai sensi della legge federale del 4 ottobre 1991[^48] sul diritto fondiario rurale, se l’azienda dispone di una base foraggera prevalentemente propria e di pascoli per la tenuta di cavalli.
+<sup>1</sup> Edifici e impianti necessari alla tenuta di cavalli sono autorizzati in quanto conformi alla zona di destinazione in un’azienda agricola esistente ai sensi della legge federale del 4 ottobre 1991[^51] sul diritto fondiario rurale, se l’azienda dispone di una base foraggera prevalentemente propria e di pascoli per la tenuta di cavalli.
 
 <sup>2</sup> Per l’utilizzazione dei cavalli tenuti nell’azienda possono essere ammessi spiazzi con suolo compatto.
 
@@ -301,11 +303,11 @@ Edifici e impianti necessari alla produzione e al trasporto di energia generata 
 
 <sup>4</sup> Il Consiglio federale disciplina i particolari.
 
-###### Art. 16b[^49] Divieto d’utilizzazione e demolizione[^50]
+###### Art. 16b[^52] Divieto d’utilizzazione e demolizione[^53]
 
-<sup>1</sup> Edifici e impianti che non sono più utilizzati in conformità alla zona di destinazione e non possono essere destinati ad altro uso secondo gli articoli 24–24*e* non possono più essere utilizzati.[^51] Il divieto d’utilizzazione decade non appena essi possono essere utilizzati in modo conforme alla zona.
+<sup>1</sup> Edifici e impianti che non sono più utilizzati in conformità alla zona di destinazione e non possono essere destinati ad altro uso secondo gli articoli 24–24*e* non possono più essere utilizzati.[^54] Il divieto d’utilizzazione decade non appena essi possono essere utilizzati in modo conforme alla zona.
 
-<sup>2</sup> Se l’autorizzazione è stata limitata nel tempo o vincolata a una condizione risolutiva, al decadere dell’autorizzazione gli edifici e gli impianti devono essere demoliti e deve essere ripristinato lo stato anteriore.[^52]
+<sup>2</sup> Se l’autorizzazione è stata limitata nel tempo o vincolata a una condizione risolutiva, al decadere dell’autorizzazione gli edifici e gli impianti devono essere demoliti e deve essere ripristinato lo stato anteriore.[^55]
 
 ###### Art. 17 Zone protette
 
@@ -328,36 +330,42 @@ Le zone protette comprendono:
 
 <sup>3</sup> L’area boschiva è definita e protetta dalla legislazione forestale.
 
-###### Art 18a[^53] Impianti solari e risanamenti energetici [^54]
+###### Art 18a[^56] Impianti solari e risanamenti energetici [^57]
 
-<sup>1</sup> Nelle zone edificabili e nelle zone agricole gli impianti solari sufficientemente adattati ai tetti o alle facciate non necessitano dell’autorizzazione di cui all’articolo 22 capoverso 1.[^55] Simili progetti devono essere unicamente annunciati all’autorità competente.
+<sup>1</sup> Nelle zone edificabili e nelle zone agricole gli impianti solari sufficientemente adattati ai tetti o alle facciate non necessitano dell’autorizzazione di cui all’articolo 22 capoverso 1.[^58] Simili progetti devono essere unicamente annunciati all’autorità competente.
 
 <sup>2</sup>
 
 Il diritto cantonale può:
 
-- a.[^56] designare determinati tipi di zone edificabili dove l’aspetto estetico è meno importante, nelle quali anche altri impianti solari e risanamenti energetici possono essere esentati dall’autorizzazione;
+- a.[^59] designare determinati tipi di zone edificabili dove l’aspetto estetico è meno importante, nelle quali anche altri impianti solari e risanamenti energetici possono essere esentati dall’autorizzazione;
 - b. prevedere l’obbligo dell’autorizzazione in tipi chiaramente definiti di zone protette.
 
-<sup>2bis</sup> Nelle zone edificabili, le strutture a copertura o a margine dei parcheggi con 15 o più posti che permettono la produzione di energia solare sono in linea di principio conformi alla zona. Nelle rispettive pianificazioni territoriali, i Comuni possono designare parcheggi per i quali siffatte strutture non sono ammesse o lo sono soltanto condizionatamente. Possono dichiarare in linea di principio conformi alla zona siffatte strutture anche in relazione a tutti o a una parte dei parcheggi con meno di 15 posti.[^57]
+<sup>2bis</sup> Nelle zone edificabili, le strutture a copertura o a margine dei parcheggi con 15 o più posti che permettono la produzione di energia solare sono in linea di principio conformi alla zona. Nelle rispettive pianificazioni territoriali, i Comuni possono designare parcheggi per i quali siffatte strutture non sono ammesse o lo sono soltanto condizionatamente. Possono dichiarare in linea di principio conformi alla zona siffatte strutture anche in relazione a tutti o a una parte dei parcheggi con meno di 15 posti.[^60]
 
 <sup>3</sup> Gli impianti solari nell’ambito di monumenti culturali o naturali d’importanza cantonale o nazionale sottostanno sempre all’obbligo dell’autorizzazione. Non devono pregiudicare in modo sostanziale tali monumenti.
 
 <sup>4</sup> Per il rimanente, l’interesse a utilizzare l’energia solare negli edifici esistenti o nuovi prevale in linea di principio sugli aspetti estetici.
 
+###### Art 18b[^61] Centrali idroelettriche
+
+<sup>1</sup> Le centrali idroelettriche la cui potenza installata non eccede 10 MW non necessitano di una base nel piano direttore secondo l’articolo 8 capoverso 2.
+
+<sup>2</sup> Le centrali idroelettriche e i loro impianti di raccordo non necessitano di una base in un piano di utilizzazione.
+
 ###### Art. 19 Urbanizzazione
 
 <sup>1</sup> Un fondo è urbanizzato se, ai fini della prevista utilizzazione, vi è accesso sufficiente e le necessarie condotte d’acqua, d’energia e d’evacuazione dei liquami arrivano così vicine da rendere possibile un raccordo senza dispendio rilevante.
 
-<sup>2</sup> L’ente pubblico urbanizza le zone edificabili entro i termini previsti dal programma di urbanizzazione; se necessario, può scaglionare l’urbanizzazione. Il diritto cantonale disciplina i contributi dei proprietari fondiari.[^58]
+<sup>2</sup> L’ente pubblico urbanizza le zone edificabili entro i termini previsti dal programma di urbanizzazione; se necessario, può scaglionare l’urbanizzazione. Il diritto cantonale disciplina i contributi dei proprietari fondiari.[^62]
 
-<sup>3</sup> Se l’ente pubblico non urbanizza le zone edificabili nei termini previsti, deve permettere ai proprietari fondiari di provvedere da sé all’urbanizzazione dei fondi secondo i piani approvati dall’ente pubblico oppure di anticipare le spese d’urbanizzazione giusta il diritto cantonale.[^59]
+<sup>3</sup> Se l’ente pubblico non urbanizza le zone edificabili nei termini previsti, deve permettere ai proprietari fondiari di provvedere da sé all’urbanizzazione dei fondi secondo i piani approvati dall’ente pubblico oppure di anticipare le spese d’urbanizzazione giusta il diritto cantonale.[^63]
 
 ###### Art. 20 Ricomposizione particellare
 
 La ricomposizione particellare può essere ordinata d’ufficio ed anche eseguita, se i piani d’utilizzazione lo esigono.
 
-### Sezione 2: Effetti generali [^60]
+### Sezione 2: Effetti generali [^64]
 
 ###### Art. 21 Obbligatorietà e adattamento
 
@@ -382,9 +390,9 @@ L’autorizzazione è rilasciata solo se:
 
 Il diritto cantonale disciplina le eccezioni nelle zone edificabili.
 
-### Sezione 2a: Autorizzazioni eccezionali fuori delle zone edificabili[^61]
+### Sezione 2a: Autorizzazioni eccezionali fuori delle zone edificabili[^65]
 
-###### Art. 24[^62] Edifici e impianti a ubicazione vincolata[^63]
+###### Art. 24[^66] Edifici e impianti a ubicazione vincolata[^67]
 
 <sup>1</sup>
 
@@ -393,9 +401,9 @@ In deroga all’articolo 22 capoverso 2 lettera a, possono essere rilasciate aut
 - a. la loro destinazione esige un’ubicazione fuori della zona edificabile; e
 - b. non vi si oppongono interessi preponderanti.
 
-<sup>2</sup> Il Consiglio federale può autorizzare risanamenti energetici che non sono disciplinati in un’altra base legale.[^64]
+<sup>2</sup> Il Consiglio federale può autorizzare risanamenti energetici che non sono disciplinati in un’altra base legale.[^68]
 
-###### Art. 24<sup>bis</sup>[^65] Raggruppamento di impianti infrastrutturali e impianti di telefonia mobile
+###### Art. 24<sup>bis</sup>[^69] Raggruppamento di impianti infrastrutturali e impianti di telefonia mobile
 
 <sup>1</sup> Nella misura del possibile, gli impianti infrastrutturali vanno raggruppati. Il Consiglio federale stabilisce le condizioni alle quali, fatto salvo l’articolo 24 capoverso 1 lettera b, impianti di telefonia mobile realizzati su impianti infrastrutturali nuovi o esistenti sono considerati a ubicazione vincolata.
 
@@ -403,7 +411,7 @@ In deroga all’articolo 22 capoverso 2 lettera a, possono essere rilasciate aut
 
 <sup>3</sup> Le modifiche, il rinnovo e l’ampliamento degli impianti di telefonia mobile esistenti fuori della zona edificabile sono considerati a ubicazione vincolata.
 
-###### Art. 24<sup>ter</sup>[^66] Impianti solari che non sono di interesse nazionale
+###### Art. 24<sup>ter</sup>[^70] Impianti solari che non sono di interesse nazionale
 
 <sup>1</sup>
 
@@ -421,9 +429,9 @@ Gli impianti solari siti in superfici agricole utili sono considerati vincolati 
 
 <sup>3</sup> In occasione della cessazione definitiva dell’esercizio, gli impianti devono essere smantellati e lo stato anteriore ripristinato.
 
-<sup>4</sup> Il Consiglio federale disciplina i dettagli tenendo conto degli obiettivi di sviluppo di cui all’articolo 2 della legge federale del 30 settembre 2016[^67] sull’energia; disciplina in particolare le garanzie finanziarie relative alle misure previste al capoverso 3 del presente articolo.
+<sup>4</sup> Il Consiglio federale disciplina i dettagli tenendo conto degli obiettivi di sviluppo di cui all’articolo 2 della legge federale del 30 settembre 2016[^71] sull’energia; disciplina in particolare le garanzie finanziarie relative alle misure previste al capoverso 3 del presente articolo.
 
-###### Art. 24<sup>quater</sup>[^68] Altri edifici e impianti per lo sfruttamento delle energie rinnovabili
+###### Art. 24<sup>quater</sup>[^72] Altri edifici e impianti per lo sfruttamento delle energie rinnovabili
 
 <sup>1</sup> Gli impianti necessari allo sfruttamento di energia a partire dalla biomassa e gli impianti per la trasformazione di energie rinnovabili in idrogeno, metano o altri idrocarburi sintetici sono ammessi anche al di fuori delle zone edificabili se opportuno per assicurare l’approvvigionamento sicuro con energie rinnovabili.
 
@@ -436,11 +444,11 @@ Il Consiglio federale stabilisce le condizioni alle quali simili impianti situat
 
 <sup>3</sup> Il Consiglio federale può stabilire la grandezza e l’importanza a partire dalle quali vige l’obbligo di pianificazione per gli edifici e gli impianti.
 
-###### Art. 24<sup>quinquies</sup>[^69] Edifici e impianti per reti termiche
+###### Art. 24<sup>quinquies</sup>[^73] Edifici e impianti per reti termiche
 
 Se necessario, le reti termiche che contribuiscono alla riduzione del consumo di energie non rinnovabili possono essere autorizzate fuori delle zone edificabili. Il Consiglio federale disciplina i dettagli.
 
-###### Art. 24a[^70] Cambiamenti di destinazione senza lavori di trasformazione fuori delle zone edificabili
+###### Art. 24a[^74] Cambiamenti di destinazione senza lavori di trasformazione fuori delle zone edificabili
 
 <sup>1</sup>
 
@@ -451,37 +459,37 @@ Quando il cambiamento di destinazione di un edificio o di un impianto fuori dell
 
 <sup>2</sup> L’autorizzazione eccezionale è rilasciata con la riserva di una nuova decisione, presa d’ufficio, in caso di mutate condizioni.
 
-###### Art. 24b[^71] Aziende accessorie non agricole fuori delle zone edificabili
+###### Art. 24b[^75] Aziende accessorie non agricole fuori delle zone edificabili
 
-<sup>1</sup> Se un’azienda agricola ai sensi della legge federale del 4 ottobre 1991[^72] sul diritto fondiario rurale non può sussistere senza un reddito supplementare, è possibile autorizzare lavori di trasformazione degli edifici e degli impianti esistenti per installare un’azienda accessoria affine non agricola.[^73] Il requisito giusta l’articolo 24 lettera a non dev’essere soddisfatto.
+<sup>1</sup> Se un’azienda agricola ai sensi della legge federale del 4 ottobre 1991[^76] sul diritto fondiario rurale non può sussistere senza un reddito supplementare, è possibile autorizzare lavori di trasformazione degli edifici e degli impianti esistenti per installare un’azienda accessoria affine non agricola.[^77] Il requisito giusta l’articolo 24 lettera a non dev’essere soddisfatto.
 
-<sup>1bis</sup> Indipendentemente dalla necessità di un reddito supplementare possono essere autorizzate aziende accessorie con uno stretto legame materiale con l’azienda agricola; in tal caso possono essere ammessi ampliamenti di modeste dimensioni, purché negli edifici e impianti esistenti non vi sia sufficiente spazio a disposizione.[^74]
+<sup>1bis</sup> Indipendentemente dalla necessità di un reddito supplementare possono essere autorizzate aziende accessorie con uno stretto legame materiale con l’azienda agricola; in tal caso possono essere ammessi ampliamenti di modeste dimensioni, purché negli edifici e impianti esistenti non vi sia sufficiente spazio a disposizione.[^78]
 
-<sup>1ter</sup> Nei centri dell’azienda a uso temporaneo, i provvedimenti edilizi possono essere autorizzati soltanto negli edifici e impianti esistenti e soltanto per aziende agroturistiche accessorie.[^75]
+<sup>1ter</sup> Nei centri dell’azienda a uso temporaneo, i provvedimenti edilizi possono essere autorizzati soltanto negli edifici e impianti esistenti e soltanto per aziende agroturistiche accessorie.[^79]
 
-<sup>1quater</sup> Per evitare distorsioni della concorrenza, le aziende accessorie non agricole devono soddisfare i requisiti legali e le condizioni quadro previsti per le aziende commerciali che si trovano in situazioni paragonabili nelle zone edificabili.[^76]
+<sup>1quater</sup> Per evitare distorsioni della concorrenza, le aziende accessorie non agricole devono soddisfare i requisiti legali e le condizioni quadro previsti per le aziende commerciali che si trovano in situazioni paragonabili nelle zone edificabili.[^80]
 
-<sup>2</sup> L’azienda accessoria può essere diretta soltanto dal gestore dell’azienda agricola oppure dal suo coniuge o partner convivente. L’assunzione di personale impiegato principalmente o esclusivamente nell’azienda accessoria è permessa soltanto per le aziende accessorie di cui al capoverso 1<sup>bis</sup>. In ogni caso, il lavoro prestato in questo settore dell’azienda deve essere svolto principalmente dalla famiglia del gestore.[^77]
+<sup>2</sup> L’azienda accessoria può essere diretta soltanto dal gestore dell’azienda agricola oppure dal suo coniuge o partner convivente. L’assunzione di personale impiegato principalmente o esclusivamente nell’azienda accessoria è permessa soltanto per le aziende accessorie di cui al capoverso 1<sup>bis</sup>. In ogni caso, il lavoro prestato in questo settore dell’azienda deve essere svolto principalmente dalla famiglia del gestore.[^81]
 
 <sup>3</sup> L’esistenza dell’azienda accessoria è menzionata nel registro fondiario.
 
-<sup>4</sup> Le aziende accessorie non agricole costituiscono parte integrante dell’azienda agricola e soggiacciono al divieto di divisione materiale e di frazionamento a tenore degli articoli 58–60 della legge federale del 4 ottobre 1991[^78] sul diritto fondiario rurale.
+<sup>4</sup> Le aziende accessorie non agricole costituiscono parte integrante dell’azienda agricola e soggiacciono al divieto di divisione materiale e di frazionamento a tenore degli articoli 58–60 della legge federale del 4 ottobre 1991[^82] sul diritto fondiario rurale.
 
 <sup>5</sup> Le disposizioni della legge federale sul diritto fondiario rurale concernenti le aziende accessorie non agricole non sono applicabili alle aziende accessorie di cui al presente articolo.
 
-###### Art. 24c[^79] Edifici e impianti eretti secondo il diritto anteriore[^80]
+###### Art. 24c[^83] Edifici e impianti eretti secondo il diritto anteriore[^84]
 
 <sup>1</sup> Fuori delle zone edificabili, gli edifici e impianti utilizzabili in base alla loro destinazione ma non più conformi alla destinazione della zona, sono per principio protetti nella propria situazione di fatto.
 
-<sup>2</sup> Con l’autorizzazione dell’autorità competente, tali edifici e impianti possono essere rinnovati, trasformati parzialmente, ampliati con moderazione o ricostruiti, purché siano stati eretti o modificati legalmente.[^81]
+<sup>2</sup> Con l’autorizzazione dell’autorità competente, tali edifici e impianti possono essere rinnovati, trasformati parzialmente, ampliati con moderazione o ricostruiti, purché siano stati eretti o modificati legalmente.[^85]
 
-<sup>3</sup> Lo stesso vale per gli edifici abitativi agricoli e gli edifici annessi utilizzati a scopo di sfruttamento agricolo, eretti o trasformati legalmente prima che il fondo in questione diventasse parte della zona non edificabile ai sensi del diritto federale. Il Consiglio federale emana disposizioni al fine di evitare ripercussioni negative per l’agricoltura.[^82]
+<sup>3</sup> Lo stesso vale per gli edifici abitativi agricoli e gli edifici annessi utilizzati a scopo di sfruttamento agricolo, eretti o trasformati legalmente prima che il fondo in questione diventasse parte della zona non edificabile ai sensi del diritto federale. Il Consiglio federale emana disposizioni al fine di evitare ripercussioni negative per l’agricoltura.[^86]
 
-<sup>4</sup> L’aspetto esterno di un edificio può essere modificato soltanto se ciò è necessario per un’utilizzazione a scopo abitativo conforme agli standard attuali o per un risanamento energetico, oppure per migliorare l’integrazione dell’edificio nel paesaggio.[^83]
+<sup>4</sup> L’aspetto esterno di un edificio può essere modificato soltanto se ciò è necessario per un’utilizzazione a scopo abitativo conforme agli standard attuali o per un risanamento energetico, oppure per migliorare l’integrazione dell’edificio nel paesaggio.[^87]
 
-<sup>5</sup> In ogni caso è fatta salva la compatibilità con le importanti esigenze della pianificazione territoriale.[^84]
+<sup>5</sup> In ogni caso è fatta salva la compatibilità con le importanti esigenze della pianificazione territoriale.[^88]
 
-###### Art. 24c<sup>bis</sup>[^85] Edifici in comprensori con insediamenti sparsi
+###### Art. 24c<sup>bis</sup>[^89] Edifici in comprensori con insediamenti sparsi
 
 <sup>1</sup>
 
@@ -503,30 +511,30 @@ Le autorizzazioni secondo il presente articolo possono essere rilasciate soltant
 
 <sup>3</sup> Per gli edifici che il 1° gennaio 1980 erano abitati tutto l’anno e che in virtù dell’articolo 24*c* sono protetti nella propria situazione di fatto può essere autorizzato un accesso, nei comprensori con insediamenti sparsi secondo il capoverso 1, a condizione che siano abitati tutto l’anno. I provvedimenti edili per realizzare l’accesso devono limitarsi al minimo indispensabile e non condurre all’impermeabilizzazione del suolo. Per ragioni di sicurezza, in caso di forte declività può essere autorizzato un rivestimento che impermeabilizza tutto o parte del terreno.
 
-###### Art. 24d[^86] Utilizzazione a scopi abitativi extra-agricoli, edifici e impianti degni di protezione [^87]
+###### Art. 24d[^90] Utilizzazione a scopi abitativi extra-agricoli, edifici e impianti degni di protezione [^91]
 
-<sup>1</sup> In edifici abitativi agricoli, conservati nella loro sostanza, può essere autorizzata un’utilizzazione a scopi abitativi extra-agricoli.[^88]
+<sup>1</sup> In edifici abitativi agricoli, conservati nella loro sostanza, può essere autorizzata un’utilizzazione a scopi abitativi extra-agricoli.[^92]
 
-<sup>1bis</sup> …[^89]
+<sup>1bis</sup> …[^93]
 
 <sup>2</sup>
 
-Il cambiamento totale di destinazione di edifici e impianti degni di protezione può essere autorizzato se:[^90]
+Il cambiamento totale di destinazione di edifici e impianti degni di protezione può essere autorizzato se:[^94]
 
 - a. sono stati sottoposti a protezione dall’autorità competente; e
 - b. la loro conservazione a lungo termine non può essere assicurata in altro modo.
 
 <sup>3</sup>
 
-Le autorizzazioni secondo il presente articolo possono essere rilasciate soltanto se:[^91]
+Le autorizzazioni secondo il presente articolo possono essere rilasciate soltanto se:[^95]
 
 - a. l’edificio o l’impianto non è più necessario all’utilizzazione anteriore, si presta all’utilizzazione prevista e non comporta un edificio sostitutivo che non sia necessario;
-- b.[^92] le caratteristiche essenziali dell’aspetto esterno, della struttura edilizia basilare e dei dintorni sono conservate;
+- b.[^96] le caratteristiche essenziali dell’aspetto esterno, della struttura edilizia basilare e dei dintorni sono conservate;
 - c. è necessaria tutt’al più una leggera estensione dell’urbanizzazione esistente e il finanziamento di tutti i costi d’infrastruttura, causati dal cambiamento completo di destinazione dell’edificio o dell’impianto, sono ribaltati sul proprietario;
 - d. la coltivazione agricola dei terreni circostanti non è minacciata;
 - e. non vi si oppongono interessi preponderanti.
 
-###### Art. 24e[^93] Tenuta di animali a scopo di hobby
+###### Art. 24e[^97] Tenuta di animali a scopo di hobby
 
 <sup>1</sup> Negli edifici non abitati o nelle parti non abitate di edifici, conservati nella loro sostanza, sono autorizzati provvedimenti edilizi se servono per la tenuta di animali a scopo di hobby agli abitanti di un edificio situato nelle vicinanze e garantiscono una tenuta rispettosa degli animali.
 
@@ -538,7 +546,7 @@ Le autorizzazioni secondo il presente articolo possono essere rilasciate soltant
 
 <sup>5</sup> Le autorizzazioni secondo il presente articolo possono essere rilasciate soltanto se sono adempite le condizioni di cui all’articolo 24*d* capoverso 3.
 
-<sup>6</sup> Il Consiglio federale disciplina i dettagli. Definisce segnatamente il rapporto tra le possibilità di modifica secondo il presente articolo e quelle secondo l’articolo 24*c*. Può prevedere che la tenuta di animali a scopo di hobby non sia considerata un ampliamento dell’utilizzazione a scopo abitativo e che piccoli edifici annessi distrutti per cause di forza maggiore possano essere ricostruiti.[^94]
+<sup>6</sup> Il Consiglio federale disciplina i dettagli. Definisce segnatamente il rapporto tra le possibilità di modifica secondo il presente articolo e quelle secondo l’articolo 24*c*. Può prevedere che la tenuta di animali a scopo di hobby non sia considerata un ampliamento dell’utilizzazione a scopo abitativo e che piccoli edifici annessi distrutti per cause di forza maggiore possano essere ricostruiti.[^98]
 
 ### Sezione 3: Competenza e procedura
 
@@ -546,15 +554,15 @@ Le autorizzazioni secondo il presente articolo possono essere rilasciate soltant
 
 <sup>1</sup> I Cantoni disciplinano competenza e procedura.
 
-<sup>1bis</sup> Essi stabiliscono i termini per le procedure necessarie a erigere, trasformare, mutare di destinazione edifici e impianti e ne disciplinano gli effetti.[^95]
+<sup>1bis</sup> Essi stabiliscono i termini per le procedure necessarie a erigere, trasformare, mutare di destinazione edifici e impianti e ne disciplinano gli effetti.[^99]
 
-<sup>2</sup> Per tutti i progetti edilizi fuori delle zone edificabili, l’autorità cantonale competente decide se siano conformi alla zona o se un’eccezione possa essere autorizzata.[^96]
+<sup>2</sup> Per tutti i progetti edilizi fuori delle zone edificabili, l’autorità cantonale competente decide se siano conformi alla zona o se un’eccezione possa essere autorizzata.[^100]
 
-<sup>3 e <sup>4</sup></sup> ...[^97]
+<sup>3 e <sup>4</sup></sup> ...[^101]
 
-<sup>5</sup> La pretesa al ripristino dello stato legale si prescrive in 30 anni. Il termine è osservato se il primo intervento dell’autorità competente è anteriore allo scadere di detto termine. La pretesa è imprescrittibile se sono minacciati beni di polizia, in particolare l’ordine, la quiete, la sicurezza o la salute pubblici.[^98]
+<sup>5</sup> La pretesa al ripristino dello stato legale si prescrive in 30 anni. Il termine è osservato se il primo intervento dell’autorità competente è anteriore allo scadere di detto termine. La pretesa è imprescrittibile se sono minacciati beni di polizia, in particolare l’ordine, la quiete, la sicurezza o la salute pubblici.[^102]
 
-###### Art. 25a[^99] Principi della coordinazione
+###### Art. 25a[^103] Principi della coordinazione
 
 <sup>1</sup> Qualora la costruzione o la trasformazione di un edificio o di un impianto necessiti decisioni di più autorità, occorre designare un’autorità responsabile di garantire una coordinazione sufficiente.
 
@@ -585,19 +593,19 @@ L’autorità responsabile della coordinazione:
 
 <sup>2</sup> Le zone di pianificazione possono essere stabilite per cinque anni al massimo; il diritto cantonale può prevedere una proroga.
 
-###### Art. 27a[^100] Restrizioni dei Cantoni per costruzioni fuori delle zone edificabili
+###### Art. 27a[^104] Restrizioni dei Cantoni per costruzioni fuori delle zone edificabili
 
 Il diritto cantonale può prevedere restrizioni alle disposizioni degli articoli 16*a* capoverso 2, 24*b*, 24*c*, 24*d* e 24*e*.
 
 # Titolo terzo: Sussidi federali
 
-###### Art. 28[^101]
+###### Art. 28[^105]
 
 ###### Art. 29 Sussidi per le indennità conseguenti a misure di protezione
 
 La Confederazione può sussidiare le indennità conseguenti a misure di protezione particolarmente importanti giusta l’articolo 17.
 
-###### Art. 29a[^102] Sussidi per i progetti
+###### Art. 29a[^106] Sussidi per i progetti
 
 <sup>1</sup> In collaborazione con i Cantoni, le città e i Comuni, la Confederazione può promuovere progetti volti a migliorare, nell’interesse di uno sviluppo sostenibile, la qualità abitativa e la coesione sociale nei luoghi destinati all’abitazione.
 
@@ -613,7 +621,7 @@ I sussidi della Confederazione, previsti da altre leggi federali, per provvedime
 
 I Cantoni istituiscono un ufficio per la pianificazione del territorio.
 
-###### Art. 32 Ufficio federale dello sviluppo territoriale[^103]
+###### Art. 32 Ufficio federale dello sviluppo territoriale[^107]
 
 L’Ufficio federale dello sviluppo territoriale è il servizio competente della Confederazione.
 
@@ -629,12 +637,12 @@ L’Ufficio federale dello sviluppo territoriale è il servizio competente della
 
 Il diritto cantonale garantisce:
 
-- a.[^104] la legittimazione a ricorrere, per lo meno nella stessa misura di quella prevista per il ricorso al Tribunale federale in materia di diritto pubblico;
+- a.[^108] la legittimazione a ricorrere, per lo meno nella stessa misura di quella prevista per il ricorso al Tribunale federale in materia di diritto pubblico;
 - b. il riesame completo da parte di almeno una istanza.
 
-<sup>4</sup> Per l’impugnazione di decisioni pronunciate da autorità cantonali e alle quali è applicabile l’articolo 25*a*capoverso 1, occorre prevedere autorità di ricorso uniche.[^105]
+<sup>4</sup> Per l’impugnazione di decisioni pronunciate da autorità cantonali e alle quali è applicabile l’articolo 25*a*capoverso 1, occorre prevedere autorità di ricorso uniche.[^109]
 
-###### Art. 34[^106] Diritto federale
+###### Art. 34[^110] Diritto federale
 
 <sup>1</sup> I rimedi giuridici proponibili dinanzi alle autorità federali sono retti dalle disposizioni generali sull’amministrazione della giustizia federale.
 
@@ -644,30 +652,30 @@ I Cantoni e i Comuni sono legittimati a ricorrere contro le decisioni cantonali 
 
 - a. le indennità per restrizioni della proprietà (art. 5);
 - b. la conformità alla destinazione della zona di edifici o impianti fuori della zona edificabile;
-- c. le autorizzazioni ai sensi degli articoli 24–24*d*[^107] e 37*a*.[^108]
+- c. le autorizzazioni ai sensi degli articoli 24–24*d*[^111] e 37*a*.[^112]
 
-<sup>3</sup> L’Ufficio federale dell’agricoltura è legittimato a ricorrere contro le decisioni riguardanti progetti che richiedono superfici per l’avvicendamento delle colture.[^109]
+<sup>3</sup> L’Ufficio federale dell’agricoltura è legittimato a ricorrere contro le decisioni riguardanti progetti che richiedono superfici per l’avvicendamento delle colture.[^113]
 
 # Titolo sesto: Disposizioni finali
 
-###### Art. 35 Termini per i piani d’utilizzazione[^110]
+###### Art. 35 Termini per i piani d’utilizzazione[^114]
 
 <sup>1</sup>
 
 I Cantoni provvedono affinché:
 
-- a.[^111] …
+- a.[^115] …
 - b. i piani d’utilizzazione siano elaborati in tempo utile, o comunque presenti otto anni dopo l’entrata in vigore della legge.
 
-<sup>2</sup> …[^112]
+<sup>2</sup> …[^116]
 
-<sup>3</sup> I piani d’utilizzazione vigenti al momento dell’entrata in vigore della presente legge rimangono validi secondo il diritto cantonale fintanto che non saranno approvati dall’autorità competente.[^113]
+<sup>3</sup> I piani d’utilizzazione vigenti al momento dell’entrata in vigore della presente legge rimangono validi secondo il diritto cantonale fintanto che non saranno approvati dall’autorità competente.[^117]
 
 ###### Art. 36 Misure introduttive dei Cantoni
 
 <sup>1</sup> I Cantoni emanano le disposizioni necessarie all’applicazione della legge.
 
-<sup>2</sup> Fintanto che il diritto cantonale non avrà designato altre autorità, i governi cantonali sono autorizzati ad emanare ordinamenti provvisori, in particolare a stabilire zone di pianificazione (art. 27) e ad emanare disposizioni restrittive per costruzioni fuori delle zone edificabili (art. 27*a*).[^114]
+<sup>2</sup> Fintanto che il diritto cantonale non avrà designato altre autorità, i governi cantonali sono autorizzati ad emanare ordinamenti provvisori, in particolare a stabilire zone di pianificazione (art. 27) e ad emanare disposizioni restrittive per costruzioni fuori delle zone edificabili (art. 27*a*).[^118]
 
 <sup>3</sup> In assenza di zone edificabili e salvo diversa disposizione del diritto cantonale, il comprensorio già largamente edificato vale quale zona edificabile provvisoria.
 
@@ -677,17 +685,17 @@ I Cantoni provvedono affinché:
 
 <sup>2</sup> Appena i piani d’utilizzazione sono presenti, il Consiglio federale abroga le zone di utilizzazione transitorie.
 
-###### Art. 37a[^115] Edifici e impianti utilizzati a scopi commerciali, esterni alla zona edificabile e non conformi alla destinazione della zona
+###### Art. 37a[^119] Edifici e impianti utilizzati a scopi commerciali, esterni alla zona edificabile e non conformi alla destinazione della zona
 
 Il Consiglio federale stabilisce a quali condizioni sono autorizzati i cambiamenti di destinazione degli edifici e impianti utilizzati a scopi commerciali eretti prima del 1° gennaio 1980 o non più conformi alla destinazione della zona in seguito a modifica dei piani d’utilizzazione.
 
-###### Art. 38[^116] Disposizioni transitorie della modifica del 17 dicembre 2010
+###### Art. 38[^120] Disposizioni transitorie della modifica del 17 dicembre 2010
 
 <sup>1</sup> I Cantoni interessati adeguano i propri piani direttori alle esigenze della presente modifica entro un termine di tre anni dall’entrata in vigore della stessa e provvedono affinché i Comuni interessati adottino, entro lo stesso termine, misure adeguate, quali in particolare la determinazione di contingenti annuali o di quote di abitazioni primarie, la delimitazione di zone d’utilizzazione speciali o la riscossione di tasse d’incentivazione.
 
 <sup>2</sup> Scaduto questo termine non saranno autorizzate abitazioni secondarie fino a quando i Cantoni e i Comuni non avranno adottato i necessari provvedimenti.
 
-###### Art. 38a[^117] Disposizioni transitorie della modifica del 15 giugno 2012
+###### Art. 38a[^121] Disposizioni transitorie della modifica del 15 giugno 2012
 
 <sup>1</sup> I Cantoni adattano i propri piani direttori ai requisiti di cui agli articoli 8 e 8*a* capoverso 1 entro cinque anni dall’entrata in vigore della modifica del 15 giugno 2012.
 
@@ -705,7 +713,7 @@ Il Consiglio federale stabilisce a quali condizioni sono autorizzati i cambiamen
 
 <sup>2</sup> Il Consiglio federale ne determina l’entrata in vigore.
 
-Data dell’entrata in vigore: 1° gennaio 1980[^118]
+Data dell’entrata in vigore: 1° gennaio 1980[^122]
 
 [^1]: Nuovo testo giusta la cifra I della LF del 6 ott. 1995, in vigore dal 1° gen. 1997 (RU 1996 965; FF 1994 III 971).
 [^2]: [CS 1 3; RU 1969 1265, 1972 1509]. A dette disp. corrispondono ora gli art. 41, 75, 108 e 147 della Cost. del 18 apr. 1999 (RS 101).
@@ -736,92 +744,96 @@ Data dell’entrata in vigore: 1° gennaio 1980[^118]
 [^27]: Introdotta dalla cifra II n. 5 dell’all. alla LF del 30 set. 2016 sull’energia, in vigore dal 1° gen. 2018 (RU 2017 6839; FF 2013 6489).
 [^28]: Introdotta dalla cifra I della LF del 15 giu. 2012, in vigore dal 1° mag. 2014 (RU 2014 899; FF 2010 931).
 [^29]: Nuovo testo giusta la cifra I della LF del 15 giu. 2012, in vigore dal 1° mag. 2014 (RU 2014 899; FF 2010 931).
-[^30]: Introdotto dalla cifra I della LF del 15 giu. 2012, in vigore dal 1° mag. 2014 (RU 2014 899; FF 2010 931).
-[^31]: Originari art. 8 cpv. 2 e 3. Introdotti dalla cifra I della LF del 17 dic. 2010 (RU 2011 2913; FF 2007 5293). Abrogati dall’art. 24 n. 2 della LF del 20 mar. 2015 sulle abitazioni secondarie, con effetto dal 1° gen 2016 (RU 2015 5657; FF 2014 2065).
-[^32]: Introdotto dalla cifra II n. 5 dell’all. alla LF del 30 set. 2016 sull’energia, in vigore dal 1° gen. 2018 (RU 2017 6839; FF 2013 6489).
-[^33]: RS 814.01
-[^34]: RS 451
-[^35]: Nuovo testo giusta la cifra II n. 2 della LF del 20 dic. 2006, in vigore dal 1° lug. 2007 (RU 2007 2701; FF 2005 4777 4817).
-[^36]: Nuovo testo giusta la cifra I della LF del 15 giu. 2012, in vigore dal 1° mag. 2014 (RU 2014 899; FF 2010 931).
-[^37]: Introdotto dalla cifra I della LF del 29 set. 2023, in vigore dal 1° gen. 2026 (RU 2025 640; FF 2018 6267).
-[^38]: Introdotto dalla cifra I della LF del 15 giu. 2012, in vigore dal 1° mag. 2014 (RU 2014 899; FF 2010 931).
-[^39]: Nuovo testo giusta la cifra I della LF del 20 mar. 1998, in vigore dal 1° set. 2000 (RU 2000 2042; FF 1996 III 457).
+[^30]: RS 730.0
+[^31]: Secondo per. introdotto dall’all. n. 2 della LF del 26 set. 2025, in vigore dal 1° apr. 2026 (RU 2026 99; FF 2023 1602).
+[^32]: Introdotto dall’all. n. 2 della LF del 26 set. 2025, in vigore dal 1° apr. 2026 (RU 2026 99; FF 2023 1602).
+[^33]: Introdotto dalla cifra I della LF del 15 giu. 2012, in vigore dal 1° mag. 2014 (RU 2014 899; FF 2010 931).
+[^34]: Originari art. 8 cpv. 2 e 3. Introdotti dalla cifra I della LF del 17 dic. 2010 (RU 2011 2913; FF 2007 5293). Abrogati dall’art. 24 n. 2 della LF del 20 mar. 2015 sulle abitazioni secondarie, con effetto dal 1° gen 2016 (RU 2015 5657; FF 2014 2065).
+[^35]: Introdotto dalla cifra II n. 5 dell’all. alla LF del 30 set. 2016 sull’energia, in vigore dal 1° gen. 2018 (RU 2017 6839; FF 2013 6489).
+[^36]: RS 814.01
+[^37]: RS 451
+[^38]: Nuovo testo giusta la cifra II n. 2 della LF del 20 dic. 2006, in vigore dal 1° lug. 2007 (RU 2007 2701; FF 2005 4777 4817).
+[^39]: Nuovo testo giusta la cifra I della LF del 15 giu. 2012, in vigore dal 1° mag. 2014 (RU 2014 899; FF 2010 931).
 [^40]: Introdotto dalla cifra I della LF del 29 set. 2023, in vigore dal 1° gen. 2026 (RU 2025 640; FF 2018 6267).
-[^41]: RS 814.01
-[^42]: Introdotto dalla cifra I della LF del 29 set. 2023, in vigore dal 1° gen. 2026 (RU 2025 640; FF 2018 6267).
-[^43]: Introdotto dalla cifra I della LF del 20 mar. 1998, in vigore dal 1° set. 2000 (RU 2000 2042; FF 1996 III 457).
-[^44]: Introdotto dalla cifra I della LF de 23 mar. 2007 (RU 2007 3637; FF 2005 6303). Nouvo testo giusta la cifra III della LF del 29 set. 2023 su un approvvigionamento elettrico sicuro con le energie rinnovabili, in vigore dal 1° gen. 2026 (RU 2024 679; 2025 636; FF 2021 1666).
-[^45]: Secondo per. introdotto dalla cifra I della LF del 29 set. 2023, in vigore dal 1° gen. 2026 (RU 2025 640; FF 2018 6267).
-[^46]: Nuovo testo giusta la cifra I della LF del 23 mar. 2007, in vigore dal 1° set. 2007 (RU 2007 3637; FF 2005 6303).
-[^47]: Introdotto dalla cifra I della LF del 22 mar. 2013, in vigore dal 1° mag. 2014 (RU 2014 905; FF 2012 5875 5893).
-[^48]: RS 211.412.11
-[^49]: Introdotto dalla cifra I della LF del 20 mar. 1998, in vigore dal 1° set. 2000 (RU 2000 2042; FF 1996 III 457).
-[^50]: Nuovo testo giusta la cifra I della LF del 23 mar. 2007, in vigore dal 1° set. 2007 (RU 2007 3637; FF 2005 6303).
-[^51]: Nuovo testo giusta la cifra I della LF del 22 mar. 2013, in vigore dal 1° mag. 2014 (RU 2014 905; FF 2012 5875 5893).
-[^52]: Introdotto dalla cifra I della LF del 23 mar. 2007, in vigore dal 1° set. 2007 (RU 2007 3637; FF 2005 6303).
-[^53]: Introdotto dalla cifra II della LF del 22 giu. 2007 (RU 2007 6095; FF 2006 5815). Nuovo testo giusta la cifra I della LF del 15 giu. 2012, in vigore dal 1° mag. 2014 (RU 2014 899; FF 2010 931).
-[^54]: Nuovo testo giusta la cifra I della LF del 29 set. 2023, in vigore dal 1° gen. 2026 (RU 2025 640; FF 2018 6267).
-[^55]: Nouvo testo giusta la cifra III della LF del 29 set. 2023 su un approvvigionamento elettrico sicuro con le energie rinnovabili, in vigore dal 1° gen. 2026 (RU 2024 679; 2025 636; FF 2021 1666).
-[^56]: Nuovo testo giusta la cifra I della LF del 29 set. 2023, in vigore dal 1° gen. 2026 (RU 2025 640; FF 2018 6267).
-[^57]: Introdotto dalla cifra III della LF del 29 set. 2023 su un approvvigionamento elettrico sicuro con le energie rinnovabili, in vigore dal 1° gen. 2026 (RU 2024 679; 2025 636; FF 2021 1666).
-[^58]: Nuovo testo giusta la cifra I della LF del 15 giu. 2012, in vigore dal 1° mag. 2014 (RU 2014 899; FF 2010 931).
-[^59]: Nuovo testo giusta la cifra I della LF del 6 ott. 1995, in vigore dal 1° apr. 1996 (RU 1996 965; FF 1994 III 971).
-[^60]: Nuovo testo giusta la cifra I della LF del 29 set. 2023, in vigore dal 1° gen. 2026 (RU 2025 640; FF 2018 6267).
-[^61]: Introdotto dalla cifra I della LF del 29 set. 2023, in vigore dal 1° gen. 2026 (RU 2025 640; FF 2018 6267).
-[^62]: Nuovo testo giusta la cifra I della LF del 20 mar. 1998, in vigore dal 1° set. 2000 (RU 2000 2042; FF 1996 III 457).
-[^63]: Nuovo testo giusta la cifra I della LF del 29 set. 2023, in vigore dal 1° gen. 2026 (RU 2025 640; FF 2018 6267).
-[^64]: Introdotto dalla cifra I della LF del 29 set. 2023, in vigore dal 1° gen. 2026 (RU 2025 640; FF 2018 6267).
+[^41]: Introdotto dalla cifra I della LF del 15 giu. 2012, in vigore dal 1° mag. 2014 (RU 2014 899; FF 2010 931).
+[^42]: Nuovo testo giusta la cifra I della LF del 20 mar. 1998, in vigore dal 1° set. 2000 (RU 2000 2042; FF 1996 III 457).
+[^43]: Introdotto dalla cifra I della LF del 29 set. 2023, in vigore dal 1° gen. 2026 (RU 2025 640; FF 2018 6267).
+[^44]: RS 814.01
+[^45]: Introdotto dalla cifra I della LF del 29 set. 2023, in vigore dal 1° gen. 2026 (RU 2025 640; FF 2018 6267).
+[^46]: Introdotto dalla cifra I della LF del 20 mar. 1998, in vigore dal 1° set. 2000 (RU 2000 2042; FF 1996 III 457).
+[^47]: Introdotto dalla cifra I della LF de 23 mar. 2007 (RU 2007 3637; FF 2005 6303). Nouvo testo giusta la cifra III della LF del 29 set. 2023 su un approvvigionamento elettrico sicuro con le energie rinnovabili, in vigore dal 1° gen. 2026 (RU 2024 679; 2025 636; FF 2021 1666).
+[^48]: Secondo per. introdotto dalla cifra I della LF del 29 set. 2023, in vigore dal 1° gen. 2026 (RU 2025 640; FF 2018 6267).
+[^49]: Nuovo testo giusta la cifra I della LF del 23 mar. 2007, in vigore dal 1° set. 2007 (RU 2007 3637; FF 2005 6303).
+[^50]: Introdotto dalla cifra I della LF del 22 mar. 2013, in vigore dal 1° mag. 2014 (RU 2014 905; FF 2012 5875 5893).
+[^51]: RS 211.412.11
+[^52]: Introdotto dalla cifra I della LF del 20 mar. 1998, in vigore dal 1° set. 2000 (RU 2000 2042; FF 1996 III 457).
+[^53]: Nuovo testo giusta la cifra I della LF del 23 mar. 2007, in vigore dal 1° set. 2007 (RU 2007 3637; FF 2005 6303).
+[^54]: Nuovo testo giusta la cifra I della LF del 22 mar. 2013, in vigore dal 1° mag. 2014 (RU 2014 905; FF 2012 5875 5893).
+[^55]: Introdotto dalla cifra I della LF del 23 mar. 2007, in vigore dal 1° set. 2007 (RU 2007 3637; FF 2005 6303).
+[^56]: Introdotto dalla cifra II della LF del 22 giu. 2007 (RU 2007 6095; FF 2006 5815). Nuovo testo giusta la cifra I della LF del 15 giu. 2012, in vigore dal 1° mag. 2014 (RU 2014 899; FF 2010 931).
+[^57]: Nuovo testo giusta la cifra I della LF del 29 set. 2023, in vigore dal 1° gen. 2026 (RU 2025 640; FF 2018 6267).
+[^58]: Nouvo testo giusta la cifra III della LF del 29 set. 2023 su un approvvigionamento elettrico sicuro con le energie rinnovabili, in vigore dal 1° gen. 2026 (RU 2024 679; 2025 636; FF 2021 1666).
+[^59]: Nuovo testo giusta la cifra I della LF del 29 set. 2023, in vigore dal 1° gen. 2026 (RU 2025 640; FF 2018 6267).
+[^60]: Introdotto dalla cifra III della LF del 29 set. 2023 su un approvvigionamento elettrico sicuro con le energie rinnovabili, in vigore dal 1° gen. 2026 (RU 2024 679; 2025 636; FF 2021 1666).
+[^61]: Introdotto dall’all. n. 2 della LF del 26 set. 2025, in vigore dal 1° apr. 2026 (RU 2026 99; FF 2023 1602).
+[^62]: Nuovo testo giusta la cifra I della LF del 15 giu. 2012, in vigore dal 1° mag. 2014 (RU 2014 899; FF 2010 931).
+[^63]: Nuovo testo giusta la cifra I della LF del 6 ott. 1995, in vigore dal 1° apr. 1996 (RU 1996 965; FF 1994 III 971).
+[^64]: Nuovo testo giusta la cifra I della LF del 29 set. 2023, in vigore dal 1° gen. 2026 (RU 2025 640; FF 2018 6267).
 [^65]: Introdotto dalla cifra I della LF del 29 set. 2023, in vigore dal 1° gen. 2026 (RU 2025 640; FF 2018 6267).
-[^66]: Originario art. 24bis. Introdotto dalla cifra III della LF del 29 set. 2023 su un approvvigionamento elettrico sicuro con le energie rinnovabili, in vigore dal 1° gen. 2026 (RU 2024 679; 2025 636; FF 2021 1666).
-[^67]: RS 730.0
-[^68]: Originario art. 24ter. Introdotto dalla cifra III della LF del 29 set. 2023 su un approvvigionamento elettrico sicuro con le energie rinnovabili, in vigore dal 1° gen. 2026 (RU 2024 679; 2025 636; FF 2021 1666).
-[^69]: Introdotto dalle cifra I e II della LF del 29 set. 2023, in vigore dal 1° gen. 2026 (RU 2025 640; FF 2018 6267).
-[^70]: Introdotto dalla cifra I della LF del 20 mar. 1998, in vigore dal 1° set. 2000 (RU 2000 2042; FF 1996 III 457).
-[^71]: Introdotto dalla cifra I della LF del 20 mar. 1998, in vigore dal 1° set. 2000 (RU 2000 2042; FF 1996 III 457).
-[^72]: RS 211.412.11
-[^73]: Nuovo testo giusta la cifra I della LF del 23 mar. 2007, in vigore dal 1° set. 2007 (RU 2007 3637; FF 2005 6303).
-[^74]: Introdotto dalla cifra I della LF del 23 mar. 2007, in vigore dal 1° set. 2007 (RU 2007 3637; FF 2005 6303).
-[^75]: Introdotto dalla cifra I della LF del 23 mar. 2007, in vigore dal 1° set. 2007 (RU 2007 3637; FF 2005 6303).
-[^76]: Introdotto dalla cifra I della LF del 23 mar. 2007, in vigore dal 1° set. 2007 (RU 2007 3637; FF 2005 6303).
+[^66]: Nuovo testo giusta la cifra I della LF del 20 mar. 1998, in vigore dal 1° set. 2000 (RU 2000 2042; FF 1996 III 457).
+[^67]: Nuovo testo giusta la cifra I della LF del 29 set. 2023, in vigore dal 1° gen. 2026 (RU 2025 640; FF 2018 6267).
+[^68]: Introdotto dalla cifra I della LF del 29 set. 2023, in vigore dal 1° gen. 2026 (RU 2025 640; FF 2018 6267).
+[^69]: Introdotto dalla cifra I della LF del 29 set. 2023, in vigore dal 1° gen. 2026 (RU 2025 640; FF 2018 6267).
+[^70]: Originario art. 24bis. Introdotto dalla cifra III della LF del 29 set. 2023 su un approvvigionamento elettrico sicuro con le energie rinnovabili, in vigore dal 1° gen. 2026 (RU 2024 679; 2025 636; FF 2021 1666).
+[^71]: RS 730.0
+[^72]: Originario art. 24ter. Introdotto dalla cifra III della LF del 29 set. 2023 su un approvvigionamento elettrico sicuro con le energie rinnovabili, in vigore dal 1° gen. 2026 (RU 2024 679; 2025 636; FF 2021 1666).
+[^73]: Introdotto dalle cifra I e II della LF del 29 set. 2023, in vigore dal 1° gen. 2026 (RU 2025 640; FF 2018 6267).
+[^74]: Introdotto dalla cifra I della LF del 20 mar. 1998, in vigore dal 1° set. 2000 (RU 2000 2042; FF 1996 III 457).
+[^75]: Introdotto dalla cifra I della LF del 20 mar. 1998, in vigore dal 1° set. 2000 (RU 2000 2042; FF 1996 III 457).
+[^76]: RS 211.412.11
 [^77]: Nuovo testo giusta la cifra I della LF del 23 mar. 2007, in vigore dal 1° set. 2007 (RU 2007 3637; FF 2005 6303).
-[^78]: RS 211.412.11
-[^79]: Introdotto dalla cifra I della LF del 20 mar. 1998, in vigore dal 1° set. 2000 (RU 2000 2042; FF 1996 III 457).
-[^80]: Nuovo testo giusta la cifra I della LF del 29 set. 2023, in vigore dal 1° gen. 2026 (RU 2025 640; FF 2018 6267).
-[^81]: Nuovo testo giusta la cifra I della LF del 23 dic. 2011, in vigore dal 1° nov. 2012 (RU 2012 5535; FF 2011 6315 6329).
-[^82]: Introdotto dalla cifra I della LF del 23 dic. 2011, in vigore dal 1° nov. 2012 (RU 2012 5535; FF 2011 6315 6329).
-[^83]: Introdotto dalla cifra I della LF del 23 dic. 2011, in vigore dal 1° nov. 2012 (RU 2012 5535; FF 2011 6315 6329).
-[^84]: Introdotto dalla cifra I della LF del 23 dic. 2011, in vigore dal 1° nov. 2012 (RU 2012 5535; FF 2011 6315 6329).
-[^85]: Introdotto dalla cifra I della LF del 29 set. 2023, in vigore dal 1° gen. 2026 (RU 2025 640; FF 2018 6267).
-[^86]: Introdotto dalla cifra I della LF del 20 mar. 1998, in vigore dal 1° set. 2000 (RU 2000 2042; FF 1996 III 457).
-[^87]: Nuovo testo giusta la cifra I della LF del 22 mar. 2013, in vigore dal 1° mag. 2014 (RU 2014 905; FF 2012 5875 5893).
-[^88]: Nuovo testo giusta la cifra I della LF del 23 mar. 2007, in vigore dal 1° set. 2007 (RU 2007 3637; FF 2005 6303).
-[^89]: Introdotto dalla cifra I della LF del 23 mar. 2007 (RU 2007 3637; FF 2005 6303). Abrogato dalla cifra I della LF del 22 mar. 2013, con effetto dal 1° mag. 2014 (RU 2014 905; FF 2012 5875 5893).
-[^90]: Nuovo testo giusta la cifra I della LF del 23 mar. 2007, in vigore dal 1° set. 2007 (RU 2007 3637; FF 2005 6303).
-[^91]: Nuovo testo giusta la cifra I della LF del 23 mar. 2007, in vigore dal 1° set. 2007 (RU 2007 3637; FF 2005 6303).
-[^92]: Nuovo testo giusta la cifra I della LF del 29 set. 2023, in vigore dal 1° gen. 2026 (RU 2025 640; FF 2018 6267).
-[^93]: Introdotto dalla cifra I della LF del 22 mar. 2013, in vigore dal 1° mag. 2014 (RU 2014 905; FF 2012 5875 5893).
-[^94]: Introdotto dalla cifra I della LF del 29 set. 2023, in vigore dal 1° gen. 2026 (RU 2025 640; FF 2018 6267).
-[^95]: Introdotto dalla cifra I della LF del 6 ott. 1995 (RU 1996 965; FF 1994 III 971). Nuovo testo giusta la cifra I della LF del 20 mar. 1998, in vigore dal 1° set. 2000 (RU 2000 2042; FF 1996 III 457).
-[^96]: Nuovo testo giusta la cifra I della LF del 20 mar. 1998, in vigore dal 1° set. 2000 (RU 2000 2042; FF 1996 III 457).
-[^97]: Entrano in vigore il 1° lug. 2026 (RU 2025 640; FF 2018 6267).
+[^78]: Introdotto dalla cifra I della LF del 23 mar. 2007, in vigore dal 1° set. 2007 (RU 2007 3637; FF 2005 6303).
+[^79]: Introdotto dalla cifra I della LF del 23 mar. 2007, in vigore dal 1° set. 2007 (RU 2007 3637; FF 2005 6303).
+[^80]: Introdotto dalla cifra I della LF del 23 mar. 2007, in vigore dal 1° set. 2007 (RU 2007 3637; FF 2005 6303).
+[^81]: Nuovo testo giusta la cifra I della LF del 23 mar. 2007, in vigore dal 1° set. 2007 (RU 2007 3637; FF 2005 6303).
+[^82]: RS 211.412.11
+[^83]: Introdotto dalla cifra I della LF del 20 mar. 1998, in vigore dal 1° set. 2000 (RU 2000 2042; FF 1996 III 457).
+[^84]: Nuovo testo giusta la cifra I della LF del 29 set. 2023, in vigore dal 1° gen. 2026 (RU 2025 640; FF 2018 6267).
+[^85]: Nuovo testo giusta la cifra I della LF del 23 dic. 2011, in vigore dal 1° nov. 2012 (RU 2012 5535; FF 2011 6315 6329).
+[^86]: Introdotto dalla cifra I della LF del 23 dic. 2011, in vigore dal 1° nov. 2012 (RU 2012 5535; FF 2011 6315 6329).
+[^87]: Introdotto dalla cifra I della LF del 23 dic. 2011, in vigore dal 1° nov. 2012 (RU 2012 5535; FF 2011 6315 6329).
+[^88]: Introdotto dalla cifra I della LF del 23 dic. 2011, in vigore dal 1° nov. 2012 (RU 2012 5535; FF 2011 6315 6329).
+[^89]: Introdotto dalla cifra I della LF del 29 set. 2023, in vigore dal 1° gen. 2026 (RU 2025 640; FF 2018 6267).
+[^90]: Introdotto dalla cifra I della LF del 20 mar. 1998, in vigore dal 1° set. 2000 (RU 2000 2042; FF 1996 III 457).
+[^91]: Nuovo testo giusta la cifra I della LF del 22 mar. 2013, in vigore dal 1° mag. 2014 (RU 2014 905; FF 2012 5875 5893).
+[^92]: Nuovo testo giusta la cifra I della LF del 23 mar. 2007, in vigore dal 1° set. 2007 (RU 2007 3637; FF 2005 6303).
+[^93]: Introdotto dalla cifra I della LF del 23 mar. 2007 (RU 2007 3637; FF 2005 6303). Abrogato dalla cifra I della LF del 22 mar. 2013, con effetto dal 1° mag. 2014 (RU 2014 905; FF 2012 5875 5893).
+[^94]: Nuovo testo giusta la cifra I della LF del 23 mar. 2007, in vigore dal 1° set. 2007 (RU 2007 3637; FF 2005 6303).
+[^95]: Nuovo testo giusta la cifra I della LF del 23 mar. 2007, in vigore dal 1° set. 2007 (RU 2007 3637; FF 2005 6303).
+[^96]: Nuovo testo giusta la cifra I della LF del 29 set. 2023, in vigore dal 1° gen. 2026 (RU 2025 640; FF 2018 6267).
+[^97]: Introdotto dalla cifra I della LF del 22 mar. 2013, in vigore dal 1° mag. 2014 (RU 2014 905; FF 2012 5875 5893).
 [^98]: Introdotto dalla cifra I della LF del 29 set. 2023, in vigore dal 1° gen. 2026 (RU 2025 640; FF 2018 6267).
-[^99]: Introdotto dalla cifra I della LF del 6 ott. 1995, in vigore dal 1° gen. 1997 (RU 1996 965; FF 1994 III 971).
-[^100]: Introdotto dalla cifra I della LF del 23 mar. 2007 (RU 2007 3637; FF 2005 6303). Nuovo testo giusta la cifra I della LF del 29 set. 2023, in vigore dal 1° gen. 2026 (RU 2025 640; FF 2018 6267).
-[^101]: Abrogato dalla cifra I della LF del 13 dic. 2002, con effetto dal 1° giu. 2003 (RU 2003 1021; FF 2002 6208).
-[^102]: Introdotto dal n. 3 dell’all. alla LF del 16 dic. 2016 (Integrazione), in vigore dal 1° gen. 2019 (RU 2017 6521, 2018 3171; FF 2013 2045, 2016 2471).
-[^103]: Nuova denominazione giusta il DCF non pubblicato del 17 mag. 2000. Di detta mod. è tenuto conto in tutto il presente testo.
-[^104]: Nuovo testo giusta il n. 64 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale, in vigore dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001 3764).
-[^105]: Introdotto dalla cifra I della LF del 6 ott. 1995, in vigore dal 1° gen. 1997 (RU 1996 965; FF 1994 III 971).
-[^106]: Nuovo testo giusta il n. 64 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale, in vigore dal 1° gen. 2007 (RU 2006 2197; FF 2001 3764).
-[^107]: Ora: art. 24–24e.
-[^108]: Nuovo testo giusta la cifra I della LF del 23 mar. 2007, in vigore dal 1° set. 2007 (RU 2007 3637; FF 2005 6303).
-[^109]: Introdotto dal n. 5 dell’all. alla LF del 22 mar. 2013, in vigore dal 1° gen. 2014 (RU 2013 3463 3863; FF 2012 1757).
-[^110]: Nuovo testo giusta la cifra II n. 27 della LF del 20 mar. 2008 concernente l’aggiornamento formale del diritto federale, in vigore dal 1° ago. 2008 (RU 2008 3437; FF 2007 5575).
-[^111]: Abrogata dalla cifra II n. 27 della LF del 20 mar. 2008 concernente l’aggiornamento formale del diritto federale, con effetto dal 1° ago. 2008 (RU 2008 3437; FF 2007 5575).
-[^112]: Abrogato dalla cifra II n. 27 della LF del 20 mar. 2008 concernente l’aggiornamento formale del diritto federale, con effetto dal 1° ago. 2008 (RU 2008 3437; FF 2007 5575).
-[^113]: Nuovo testo giusta la cifra II n. 27 della LF del 20 mar. 2008 concernente l’aggiornamento formale del diritto federale, in vigore dal 1° ago. 2008 (RU 2008 3437; FF 2007 5575).
-[^114]: Nuovo testo giusta la cifra I della LF del 23 mar. 2007, in vigore dal 1° set. 2007 (RU 2007 3637; FF 2005 6303).
-[^115]: Introdotto dalla cifra I della LF del 20 mar. 1998, in vigore dal 1° set. 2000 (RU 2000 2042; FF 1996 III 457).
-[^116]: RU 2011 2913; FF 2007 5293. Nuovo testo giusta la cifra I della LF del 15 giu. 2012, in vigore dal 1° mag. 2014 (RU 2014 899; FF 2010 931).
-[^117]: Introdotto dalla cifra I della LF del 15 giu. 2012, in vigore dal 1° mag. 2014 (RU 2014 899; FF 2010 931).
-[^118]: DCF del 14 nov. 1979.
+[^99]: Introdotto dalla cifra I della LF del 6 ott. 1995 (RU 1996 965; FF 1994 III 971). Nuovo testo giusta la cifra I della LF del 20 mar. 1998, in vigore dal 1° set. 2000 (RU 2000 2042; FF 1996 III 457).
+[^100]: Nuovo testo giusta la cifra I della LF del 20 mar. 1998, in vigore dal 1° set. 2000 (RU 2000 2042; FF 1996 III 457).
+[^101]: Entrano in vigore il 1° lug. 2026 (RU 2025 640; FF 2018 6267).
+[^102]: Introdotto dalla cifra I della LF del 29 set. 2023, in vigore dal 1° gen. 2026 (RU 2025 640; FF 2018 6267).
+[^103]: Introdotto dalla cifra I della LF del 6 ott. 1995, in vigore dal 1° gen. 1997 (RU 1996 965; FF 1994 III 971).
+[^104]: Introdotto dalla cifra I della LF del 23 mar. 2007 (RU 2007 3637; FF 2005 6303). Nuovo testo giusta la cifra I della LF del 29 set. 2023, in vigore dal 1° gen. 2026 (RU 2025 640; FF 2018 6267).
+[^105]: Abrogato dalla cifra I della LF del 13 dic. 2002, con effetto dal 1° giu. 2003 (RU 2003 1021; FF 2002 6208).
+[^106]: Introdotto dal n. 3 dell’all. alla LF del 16 dic. 2016 (Integrazione), in vigore dal 1° gen. 2019 (RU 2017 6521, 2018 3171; FF 2013 2045, 2016 2471).
+[^107]: Nuova denominazione giusta il DCF non pubblicato del 17 mag. 2000. Di detta mod. è tenuto conto in tutto il presente testo.
+[^108]: Nuovo testo giusta il n. 64 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale, in vigore dal 1° gen. 2007 (RU 2006 2197 1069; FF 2001 3764).
+[^109]: Introdotto dalla cifra I della LF del 6 ott. 1995, in vigore dal 1° gen. 1997 (RU 1996 965; FF 1994 III 971).
+[^110]: Nuovo testo giusta il n. 64 dell’all. alla L del 17 giu. 2005 sul Tribunale amministrativo federale, in vigore dal 1° gen. 2007 (RU 2006 2197; FF 2001 3764).
+[^111]: Ora: art. 24–24e.
+[^112]: Nuovo testo giusta la cifra I della LF del 23 mar. 2007, in vigore dal 1° set. 2007 (RU 2007 3637; FF 2005 6303).
+[^113]: Introdotto dal n. 5 dell’all. alla LF del 22 mar. 2013, in vigore dal 1° gen. 2014 (RU 2013 3463 3863; FF 2012 1757).
+[^114]: Nuovo testo giusta la cifra II n. 27 della LF del 20 mar. 2008 concernente l’aggiornamento formale del diritto federale, in vigore dal 1° ago. 2008 (RU 2008 3437; FF 2007 5575).
+[^115]: Abrogata dalla cifra II n. 27 della LF del 20 mar. 2008 concernente l’aggiornamento formale del diritto federale, con effetto dal 1° ago. 2008 (RU 2008 3437; FF 2007 5575).
+[^116]: Abrogato dalla cifra II n. 27 della LF del 20 mar. 2008 concernente l’aggiornamento formale del diritto federale, con effetto dal 1° ago. 2008 (RU 2008 3437; FF 2007 5575).
+[^117]: Nuovo testo giusta la cifra II n. 27 della LF del 20 mar. 2008 concernente l’aggiornamento formale del diritto federale, in vigore dal 1° ago. 2008 (RU 2008 3437; FF 2007 5575).
+[^118]: Nuovo testo giusta la cifra I della LF del 23 mar. 2007, in vigore dal 1° set. 2007 (RU 2007 3637; FF 2005 6303).
+[^119]: Introdotto dalla cifra I della LF del 20 mar. 1998, in vigore dal 1° set. 2000 (RU 2000 2042; FF 1996 III 457).
+[^120]: RU 2011 2913; FF 2007 5293. Nuovo testo giusta la cifra I della LF del 15 giu. 2012, in vigore dal 1° mag. 2014 (RU 2014 899; FF 2010 931).
+[^121]: Introdotto dalla cifra I della LF del 15 giu. 2012, in vigore dal 1° mag. 2014 (RU 2014 899; FF 2010 931).
+[^122]: DCF del 14 nov. 1979.
