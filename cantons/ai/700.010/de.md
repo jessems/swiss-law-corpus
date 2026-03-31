@@ -3,8 +3,8 @@ jurisdiction: "AI"
 number: "700.010"
 title: "Verordnung zum Baugesetz"
 lang: "de"
-version: "2021-11-01"
-source: "https://www.lexfind.ch/tolv/244141/de"
+version: "2026-04-01"
+source: "https://www.lexfind.ch/tolv/259769/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1220"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Kanton Appenzell Innerrhoden
 
 Verordnung zum Baugesetz
 (BauV)
-vom 22. Oktober 2012 (Stand 1. November 2021)
+vom 22. Oktober 2012 (Stand 1. April 2026)
 Der Grosse Rat des Kantons Appenzell I. Rh.,
 gestützt auf Art. 92 des Baugesetzes vom 29. April 2012 (BauG), *
 beschliesst:
@@ -1183,6 +1183,10 @@ gegenüber anderen Zonen einen Drittel der traufseitigen Fassadenhöhe,
 mindestens aber 5 m Grenzabstand einzuhalten.
 2
 
+Für Erdsonden ist ein Grenzabstand von mindestens 3 m einzuhalten,
+der mit schriftlicher Zustimmung des Nachbarn unterschritten werden kann. *
+2bis
+
 Die Bezirke können in Reglementen die Grenzabstandsvorschriften erhöhen oder mit Quartierplänen verringern, sofern dadurch die öffentlichen Interessen an einer gesunden, zweckmässigen Bauweise trotzdem gewahrt
 werden können.
 3
@@ -1348,18 +1352,22 @@ Wird die Konstruktionsstärke der Aussenwand und des Dachs aufgrund der
 Wärmedämmung grösser als 35 cm, ist sie für die Berechnung der Nutzungsziffern nur mit 35 cm zu berücksichtigen.
 1
 
+An bestehenden Gebäuden dürfen unbesehen rechtlicher Abstandsvorschriften, Längenmassen und Nutzungsziffern zusätzliche Aussenwärmedämmungen bis zu 35cm Stärke, inklusive Aufbau und Fassade, angebracht
+werden. Entgegenstehende überwiegende öffentliche Interessen bleiben
+vorbehalten. *
+2
+
+24
+
+Kanton Appenzell Innerrhoden
 Art. 72 *
+
+700.010
 
 Einzelne Vorschriften
 
 Das zulässige Mass der Bebauung und Nutzung gilt als erfüllt, wenn entweder die Geschossflächenziffer oder die Ausnützungsziffer eingehalten ist.
 1
-
-24
-
-Kanton Appenzell Innerrhoden
-
-700.010
 
 Sofern die Bezirke in ihren Reglementen oder in Quartierplänen nichts
 anderes festlegen, beträgt die Geschossflächenziffer:
@@ -1411,15 +1419,17 @@ Streubauweise gilt die Änderung der Nutzung von Gebäuden, die Wohnungen enthal
 ganzjährig bewohnt werden.
 1
 
-Das zulässige Mass der Änderung richtet sich nach den Art. 74 und 75 dieser Verordnung. Bei der Berechnung des zulässigen Masses werden Bewilligungen für zonenfremde Änderungen, die nach dem 1. Juli 1972 erteilt worden sind, angerechnet.
-2
-
 25
 
 700.010
-Art. 74
 
 Kanton Appenzell Innerrhoden
+
+Das zulässige Mass der Änderung richtet sich nach den Art. 74 und 75 dieser Verordnung. Bei der Berechnung des zulässigen Masses werden Bewilligungen für zonenfremde Änderungen, die nach dem 1. Juli 1972 erteilt worden sind, angerechnet.
+2
+
+Art. 74
+
 b) Bauernhäuser mit angebautem Ökonomietrakt
 
 Bei Bauernhäusern mit angebautem Ökonomietrakt kann die bestehende
@@ -1447,9 +1457,10 @@ Voraussetzungen von Art. 39 der Raumplanungsverordnung vom 28. Juni
 2000 (RPV).
 1
 
-Die äussere Erscheinung im Sinne von Art. 39 Abs. 3 lit. c RPV gilt dann
-als im Wesentlichen gewahrt, wenn die geänderte Baute die prägenden gestalterischen Elemente und die Proportionen der herkömmlichen Bauweise
-im Streusiedlungsgebiet übernimmt. Ausnahmen können nur bewilligt werden, wenn gestalterische Verbesserungen erzielt werden.
+Die äussere Erscheinung im Sinne von Art. 39 Abs. 3 RPV gilt dann als im
+Wesentlichen unverändert, wenn die geänderte Baute die prägenden gestalterischen Elemente und die Proportionen der herkömmlichen Bauweise im
+Streusiedlungsgebiet übernimmt. Ausnahmen können nur bewilligt werden,
+wenn gestalterische Verbesserungen erzielt werden. *
 2
 
 Die für alle alten und neuen Nutzungen objektiv erforderlichen Wohn- und
@@ -1459,16 +1470,17 @@ wenn das bestehende Gebäudevolumen zur Aufnahme der Wohn- und
 Nebenräume objektiv nicht ausreicht und eine gute gestalterische Lösung sichergestellt ist.
 3
 
+26
+
+Kanton Appenzell Innerrhoden
+
+700.010
+
 Die Erteilung einer Baubewilligung für zonenkonforme Bauvorhaben im
 Sömmerungsgebiet ist mit der Auflage eines Nutzungsverbotes für zonenfremde Nutzungen während der Sömmerungszeit zu verbinden. Vorübergehende zonenfremde Wohnnutzungen können bewilligt werden. *
 4
 
-26
-
-Kanton Appenzell Innerrhoden
 Art. 77
-
-700.010
 
 Abbruch und Wiederaufbau
 
@@ -1536,6 +1548,7 @@ Das Baugesuch hat die für die baupolizeiliche Prüfung notwendigen Unterlagen w
 (mit massgebendem Terrain) und Erschliessungspläne (insbesondere
 Strassen und Kanäle) zu enthalten. In den Plänen sind Bauwerk (Neubau,
 Abbruch und bestehende Bauteile) und Umgebungsgestaltung darzustellen.
+Es ist von der Bauherrschaft und vom Grundeigentümer, bzw. vom Baurechtsnehmer zu unterzeichnen. *
 1
 
 Die Baubewilligungsbehörde kann weitere Unterlagen verlangen soweit sie
@@ -1552,15 +1565,24 @@ Die Baubewilligungsbehörde prüft die Unterlagen auf Vollständigkeit. Sie
 weist unvollständige Gesuche zurück bzw. fordert fehlende Unterlagen an.
 4
 
-Die Baubewilligungsbehörde leitet die vollständigen Unterlagen unverzüglich an das Departement weiter; dem Nachführungsgeometer ist eine Bauanzeige zuzustellen.
-5
-
 28
 
 Kanton Appenzell Innerrhoden
-Art. 81
 
 700.010
+
+Die Baubewilligungsbehörde leitet die vollständigen Unterlagen unverzüglich an das Departement weiter; dem Nachführungsgeometer ist eine Bauanzeige zuzustellen.
+5
+
+Die Baubewilligungsbehörde kann für die öffentliche Auflage einzelne persönlichkeitsbezogene Angaben in den Unterlagen abdecken, welche nur bei
+Vorliegen eines berechtigten Interesses offengelegt werden dürfen. *
+6
+
+Für die öffentliche Auflage im Internet hat die Baubewilligungsbehörde geeignete technische Vorkehren zu treffen, welche das automatische Sammeln
+von Daten aus Baugesuchen verhindern. *
+7
+
+Art. 81
 
 Stellungnahmen der Fachkommission
 
@@ -1600,6 +1622,12 @@ Höhe von einem Meter überschreiten.
 Auf Verlangen der Baubewilligungsbehörde haben die Visiere das Gebäude mit allen Hauptquerschnitten und dem Dachfirst in voller Höhe, mit markierter Dachneigung und mit den 2 m überschreitenden Ausladungen kenntlich zu machen.
 4
 
+29
+
+700.010
+
+Kanton Appenzell Innerrhoden
+
 Nach Abschluss des Rechtsmittelverfahrens sind die Visiere innert Monatsfrist zu entfernen. Die Baubewilligungsbehörde kann eine vorzeitige Entfernung verfügen.
 5
 
@@ -1613,12 +1641,6 @@ Erfordert die Errichtung oder Änderung von Bauten und Anlagen Verfügungen auch
 Das Departement leitet die Gesuchsunterlagen an die betroffenen Stellen
 weiter und setzt diesen eine Frist zur Behandlung der Gesuche.
 2
-
-29
-
-700.010
-
-Kanton Appenzell Innerrhoden
 
 Liegen die Entscheide der betroffenen Stellen vor, prüft das Departement,
 ob sie widerspruchsfrei sind. Ist dies nicht der Fall, versucht das Departement zusammen mit den betroffenen Stellen, die Widersprüche zu beheben.
@@ -1649,6 +1671,12 @@ ist, beträgt die Frist maximal fünf Monate.
 Bei einfachen Vorhaben setzt das Departement Fristen, welche die Maximalfristen nach Abs. 1 dieses Artikels angemessen unterschreiten.
 3
 
+30
+
+Kanton Appenzell Innerrhoden
+
+700.010
+
 Der Fristenlauf beginnt, sobald der Baubewilligungsbehörde die vollständigen Gesuchsunterlagen vorliegen. Sind Bewilligungen kantonaler Behörden
 einzuholen, beginnt der Fristenlauf mit Eintreffen der vollständigen Gesuchsunterlagen beim Departement. Ist eine Umweltverträglichkeitsprüfung durchzuführen, beginnt der Fristenlauf, sobald der zuständigen Behörde der vollständige Bericht über die Umweltverträglichkeit vorliegt.
 4
@@ -1662,8 +1690,6 @@ b)
 c)
 d)
 
-30
-
 der Zeit zwischen dem Anfordern und dem Eintreffen zusätzlicher, für
 die Gesuchsbehandlung unabdingbarer Unterlagen;
 einer allfälligen schriftlichen Anhörung des Gesuchstellers zu Einsprachen oder zum Entwurf von Verfügungen;
@@ -1671,10 +1697,7 @@ der Dauer von Einigungsverhandlungen;
 der Hauptferienzeit im Sommer jeweils vom 15. Juli bis und mit 15.
 August.
 
-Kanton Appenzell Innerrhoden
 Art. 85
-
-700.010
 
 Fristen im Genehmigungsverfahren für Nutzungs- und Quartierpläne
 
@@ -1705,35 +1728,40 @@ Art. 86 *
 
 Baukontrollen
 
-Kontrollpflichtige Baustadien sind:
+Meldepflichtige Baustadien sind: *
 
-a)
-b)
-c)
-d)
-e)
+a) *
 
-Erstellung des Schnurgerüstes;
-Vollendung des Rohbaues;
-Vollendung der Feuerungsanlagen;
+Baubeginn;
+
+31
+
+700.010
+b) *
+c) *
+d) *
+e) *
+f) *
+
+Kanton Appenzell Innerrhoden
+
+Erstellung des Schnurgerüsts bzw. Festlegen der Lage und Geometrie des Fundamentes;
+Vollendung des Rohbaus;
+Vollendung von Heizungsanlagen;
 Anschluss an die Kanalisation vor Eindeckung des Grabens;
 Vollendung des Baues vor dem Bezug.
 
 In der Baubewilligung wird festgelegt, welche Baustadien von der Bauherrschaft bzw. von der verantwortlichen Bauleitung zu melden sind.
-Die Behörde hat die Bauten und Anlagen in der Regel innert drei Tagen
-nach dem Zugang der Anzeige auf ihre Übereinstimmung mit den genehmigten Plänen zu überprüfen bzw. überprüfen zu lassen.
+Die Behörde hat die meldepflichtigen Baustadien in geeigneter Weise auf
+ihre Übereinstimmung mit den genehmigten Plänen zu überprüfen bzw.
+überprüfen zu lassen, wobei die Baubewilligungsbehörde die Bauherrschaft
+zu eine entsprechenden Selbstdeklaration verpflichten kann. *
 2
 
 Mängel sind unverzüglich zu beheben. Behebt die Bauherrschaft die Mängel nicht freiwillig, verfügt die Baubewilligungsbehörde die Einstellung der
 Bauarbeiten, sofern durch deren Fortsetzung die Beseitigung der Mängel
 erschwert würde und ordnet die notwendigen Massnahmen an.
 3
-
-31
-
-700.010
-
-Kanton Appenzell Innerrhoden
 
 IVbis. Mehrwertabgabe *
 Art. 87 *
@@ -1751,6 +1779,12 @@ Grundbuch zuständigen Stelle, dem Steueramt und dem Bezirk der gelegenen Sache 
 Art. 87a * Grundstücksveräusserung
 Als Veräusserung eines Grundstückes gelten Eigentumswechsel, Übertragung der wirtschaftlichen Verfügungsgewalt oder Einräumung von Baurechten.
 1
+
+32
+
+Kanton Appenzell Innerrhoden
+
+700.010
 
 Nicht als Veräusserung gelten der Eintritt in die Eigentümerstellung durch
 eine Erbengemeinschaft und der Eigentumsübergang am Grundstück an
@@ -1776,12 +1810,6 @@ dem Bezirk die Übertragung der wirtschaftlichen Verfügungsgewalt für solche G
 Grundstücke. *
 1
 
-32
-
-Kanton Appenzell Innerrhoden
-
-700.010
-
 Art. 87d * Erhebung der Abgabe
 1
 
@@ -1798,6 +1826,12 @@ erhoben.
 In Härtefällen können Ratenzahlungen gewährt und Abgaben gestundet
 werden. Die Stundungsdauer darf in der Regel fünf Jahre nicht überschreiten.
 4
+
+33
+
+700.010
+
+Kanton Appenzell Innerrhoden
 
 V. Schlussbestimmung
 Art. 88
@@ -1824,6 +1858,9 @@ Unter bisherigem Recht bewilligte Bauten bleiben in ihrem Bestand
 gewährleistet.
 5
 
+Unter bisherigem Recht verfügte Mehrwertabgaben werden nach bisherigem Recht fällig. *
+6
+
 Art. 89
 
 Inkrafttreten
@@ -1834,8 +1871,9 @@ auf den 1. Januar 2013 in Kraft.
 
 Art. 90 *
 
+34
+
 …
-33
 
 700.010
 
@@ -2052,7 +2090,183 @@ geändert
 
 2021-35
 
-34
+30.03.2026
+
+01.04.2026
+
+Art. 62 Abs. 2bis
+
+eingefügt
+
+2026-11
+
+30.03.2026
+
+01.04.2026
+
+Art. 71 Abs. 2
+
+eingefügt
+
+2026-11
+
+30.03.2026
+
+01.04.2026
+
+Art. 76 Abs. 2
+
+geändert
+
+2026-11
+
+30.03.2026
+
+01.04.2026
+
+Art. 80 Abs. 1
+
+geändert
+
+2026-11
+
+30.03.2026
+
+01.04.2026
+
+Art. 80 Abs. 6
+
+eingefügt
+
+2026-11
+
+30.03.2026
+
+01.04.2026
+
+Art. 80 Abs. 7
+
+eingefügt
+
+2026-11
+
+30.03.2026
+
+01.04.2026
+
+Art. 86 Abs. 1
+
+geändert
+
+2026-11
+
+30.03.2026
+
+01.04.2026
+
+Art. 86 Abs. 1, a)
+
+geändert
+
+2026-11
+
+30.03.2026
+
+01.04.2026
+
+Art. 86 Abs. 1, b)
+
+geändert
+
+2026-11
+
+30.03.2026
+
+01.04.2026
+
+Art. 86 Abs. 1, c)
+
+geändert
+
+2026-11
+
+30.03.2026
+
+01.04.2026
+
+Art. 86 Abs. 1, d)
+
+geändert
+
+2026-11
+
+35
+
+700.010
+
+Kanton Appenzell Innerrhoden
+
+Beschluss
+
+Inkrafttreten
+
+Element
+
+Änderung
+
+cGS Publikation
+
+30.03.2026
+
+01.04.2026
+
+Art. 86 Abs. 1, e)
+
+geändert
+
+2026-11
+
+30.03.2026
+
+01.04.2026
+
+Art. 86 Abs. 1, f)
+
+eingefügt
+
+2026-11
+
+30.03.2026
+
+01.04.2026
+
+Art. 86 Abs. 2
+
+geändert
+
+2026-11
+
+30.03.2026
+
+01.04.2026
+
+Art. 88 Abs. 6
+
+eingefügt
+
+2026-11
+
+30.03.2026
+
+01.04.2026
+
+Anhang 1
+
+Inhalt geändert
+
+2026-11
+
+36
 
 700.010
 
@@ -2109,6 +2323,16 @@ geändert
 
 -
 
+Art. 62 Abs. 2bis
+
+30.03.2026
+
+01.04.2026
+
+eingefügt
+
+2026-11
+
 Art. 63
 
 23.10.2017
@@ -2139,6 +2363,16 @@ eingefügt
 
 -
 
+Art. 71 Abs. 2
+
+30.03.2026
+
+01.04.2026
+
+eingefügt
+
+2026-11
+
 Art. 72
 
 23.10.2017
@@ -2149,6 +2383,16 @@ geändert
 
 -
 
+Art. 76 Abs. 2
+
+30.03.2026
+
+01.04.2026
+
+geändert
+
+2026-11
+
 Art. 76 Abs. 4
 
 23.10.2017
@@ -2158,6 +2402,36 @@ Art. 76 Abs. 4
 eingefügt
 
 -
+
+Art. 80 Abs. 1
+
+30.03.2026
+
+01.04.2026
+
+geändert
+
+2026-11
+
+Art. 80 Abs. 6
+
+30.03.2026
+
+01.04.2026
+
+eingefügt
+
+2026-11
+
+Art. 80 Abs. 7
+
+30.03.2026
+
+01.04.2026
+
+eingefügt
+
+2026-11
 
 Art. 85a
 
@@ -2178,6 +2452,86 @@ Art. 86
 geändert
 
 -
+
+Art. 86 Abs. 1
+
+30.03.2026
+
+01.04.2026
+
+geändert
+
+2026-11
+
+Art. 86 Abs. 1, a)
+
+30.03.2026
+
+01.04.2026
+
+geändert
+
+2026-11
+
+Art. 86 Abs. 1, b)
+
+30.03.2026
+
+01.04.2026
+
+geändert
+
+2026-11
+
+Art. 86 Abs. 1, c)
+
+30.03.2026
+
+01.04.2026
+
+geändert
+
+2026-11
+
+Art. 86 Abs. 1, d)
+
+30.03.2026
+
+01.04.2026
+
+geändert
+
+2026-11
+
+Art. 86 Abs. 1, e)
+
+30.03.2026
+
+01.04.2026
+
+geändert
+
+2026-11
+
+Art. 86 Abs. 1, f)
+
+30.03.2026
+
+01.04.2026
+
+eingefügt
+
+2026-11
+
+Art. 86 Abs. 2
+
+30.03.2026
+
+01.04.2026
+
+geändert
+
+2026-11
 
 Titel IVbis.
 
@@ -2239,6 +2593,22 @@ eingefügt
 
 -
 
+37
+
+700.010
+
+Kanton Appenzell Innerrhoden
+
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+cGS Publikation
+
 Art. 87c Abs. 1
 
 25.10.2021
@@ -2259,6 +2629,16 @@ eingefügt
 
 -
 
+Art. 88 Abs. 6
+
+30.03.2026
+
+01.04.2026
+
+eingefügt
+
+2026-11
+
 Art. 90
 
 11.03.2014
@@ -2269,14 +2649,24 @@ aufgehoben
 
 -
 
-35
+Anhang 1
+
+30.03.2026
+
+01.04.2026
+
+Inhalt geändert
+
+2026-11
+
+38
 
 700.010-A1
 
 Kanton Appenzell Innerrhoden
 
 Anhang 1: Zeichnerische Erläuterungen
-(Stand 23. Oktober 2017)
+(Stand 12. Juni 2025)
 
 Einfriedungen zwischen privaten Grundstücken
 
@@ -2287,23 +2677,6 @@ Ohne Zustimmung des Nachbarn
 Grenzeinfriedung
 
 Grünhecke (Lebhag)
-
-Grundstücksgrenze
-
-Grundstücksgrenze
-
-Nachbar
-
-Nachbar
-
-max.
-1,5 m
-
-max.
-2m
-
-massgebendes
-Terrain
 
 1
 
@@ -2316,19 +2689,6 @@ Mit Zustimmung des Nachbarn
 Grenzeinfriedung
 
 Grünhecke (Lebhag)
-Grundstücksgrenze
-
-Grundstücksgrenze
-
-max. Höhe in
-Absprache
-der Nachbarn
-
-max.
-1,5 m
-
-massgebendes
-Terrain
 
 Gebäude
 
@@ -2450,11 +2810,6 @@ Fassadenhöhe
 700.010-A1
 Art. 52
 
-traufseitige
-Fassadenhöhe Fh
-
-massgebendes Terrain
-
 9
 
 700.010-A1
@@ -2544,7 +2899,7 @@ und mit einer entsprechenden Nutzungsziffer belegt sind.
 Kanton Appenzell Innerrhoden
 Geschossflächenziffer
 
-Geschossflächenziffer =
+Geschossflächenziffer
 
 Art. 67
 
