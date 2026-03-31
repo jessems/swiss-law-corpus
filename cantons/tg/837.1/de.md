@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "837.1"
 title: "Gesetz über Massnahmen gegen die Arbeitslosigkeit und zur Standortförderung"
 lang: "de"
-version: "2008-01-01"
-source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/837.1/versions/2289/show_as_json"
+version: "2026-04-01"
+source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/837.1/versions/3036/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18446"
 format: "lexwork"
 ---
@@ -13,7 +13,9 @@ format: "lexwork"
 
 Gesetz über Massnahmen gegen die Arbeitslosigkeit und zur Standortförderung \*
 
-vom 28.11.1988 (Stand 01.01.2008)
+(MASG)
+
+vom 28.11.1988 (Stand 01.04.2026)
 
 # 1. Allgemeines
 
@@ -21,13 +23,13 @@ vom 28.11.1988 (Stand 01.01.2008)
 
 <sup>1</sup> Dieses Gesetz enthält Bestimmungen über:
 
-- 1. den Vollzug des Bundesgesetzes über die obligatorische Arbeitslosenversicherung und die Insolvenzentschädigung (Arbeitslosenversicherungsgesetz)[^1];
-- 2. \* den Vollzug des Bundesgesetzes über die Arbeitsvermittlung und den Personalverleih (Arbeitsvermittlungsgesetz)[^2];
-- 3. die Arbeitsplatzförderung;
-- 3a. \* die Standortförderung;
-- 4. Massnahmen zur Verhütung und Bekämpfung der Arbeitslosigkeit;
+- 1. den Vollzug des Bundesgesetzes über die obligatorische Arbeitslosenversicherung und die Insolvenzentschädigung (Arbeitslosenversicherungsgesetz)[^1]
+- 2. \* den Vollzug des Bundesgesetzes über die Arbeitsvermittlung und den Personalverleih (Arbeitsvermittlungsgesetz)[^2]
+- 3. die Arbeitsplatzförderung
+- 3a. \* die Standortförderung
+- 4. Massnahmen zur Verhütung und Bekämpfung der Arbeitslosigkeit
 - 5. \* …
-- 6. den Arbeitsmarktfonds.
+- 6. \* den Arbeitsmarkt- und Innovationsfonds
 
 ###### § 2 Koordination
 
@@ -91,13 +93,16 @@ vom 28.11.1988 (Stand 01.01.2008)
 
 <sup>2</sup> Solche Unterstützungsmassnahmen bestehen in:
 
-- 1. Information, Vermittlung oder Beratung;
-- 2. Bürgschaften;
-- 3. Zinskostenbeiträgen.
+- 1. Information, Vermittlung oder Beratung
+- 2.–3. \* …
 
-###### § 11 Technologietransfer, Innovationsberatung
+###### § 11 Technologietransfer, Innovationsförderung \*
 
-<sup>1</sup> Der Kanton kann den Technologietransfer und die Innovationsberatung fördern.
+<sup>1</sup> Der Kanton kann den Technologietransfer und die Innovation fördern und in diesen Bereichen insbesondere Veranstaltungen, Betreuungen und Beratungen, Machbarkeitsstudien sowie Forschungs- und Entwicklungsprojekte von im Kanton Thurgau steuerpflichtigen Unternehmen mit Beiträgen unterstützen. \*
+
+<sup>2</sup> Förderbeiträge für Machbarkeitsstudien sowie Forschungs- und Entwicklungsprojekte können nur an anerkannte Hochschul- und Forschungspartner geleistet werden und stehen unter der Voraussetzung, dass sich das Unternehmen an den Kosten der Studien und der Projekte beteiligt. \*
+
+<sup>3</sup> Der Regierungsrat bestimmt oder errichtet eine verwaltungsexterne Stelle, die für die Tätigkeiten nach Abs. 1 zuständig ist. \*
 
 # 4. Arbeitsmarktliche Massnahmen \*
 
@@ -117,25 +122,25 @@ vom 28.11.1988 (Stand 01.01.2008)
 
 ###### § 15 Finanzierungshilfen
 
-<sup>1</sup> Der Regierungsrat kann zur Erhaltung von Arbeitsplätzen die Gewährung von Bürgschaften, Zinskostenbeiträgen oder Darlehen an Unternehmungen von arbeitsmarktlicher Bedeutung beschliessen, sofern diese danach längerfristig selbständig lebensfähig sind und ohne staatliche Finanzierungshilfen ihren Betrieb einstellen oder stark einschränken müssten.
+<sup>1</sup> Der Regierungsrat kann zur Erhaltung von Arbeitsplätzen die Gewährung von Darlehen an Unternehmungen von arbeitsmarktlicher Bedeutung beschliessen, sofern diese danach längerfristig selbständig lebensfähig sind und ohne staatliche Finanzierungshilfen ihren Betrieb einstellen oder stark einschränken müssten. \*
 
 ###### § 16–18 \* …
 
-# 5. Arbeitsmarktfonds
+# 5. Arbeitsmarkt- und Innovationsfonds \*
 
 ###### § 19 \* Errichtung, Zweck
 
-<sup>1</sup> Der Kanton errichtet einen Arbeitsmarktfonds.
+<sup>1</sup> Der Kanton errichtet einen Arbeitsmarkt- und Innovationsfonds. \*
 
 <sup>2</sup> Dieser dient zur Finanzierung der Leistungen des Kantons aus den Verpflichtungen gemäss dem Arbeitslosenversicherungsgesetz und den Massnahmen nach § 6, § 7, § 9, § 9a, § 10 bis § 12 sowie § 14 und § 15. \*
 
 ###### § 20 Finanzierung
 
-<sup>1</sup> Der Arbeitsmarktfonds wird geäufnet durch:
+<sup>1</sup> Der Arbeitsmarkt- und Innovationsfonds wird geäufnet durch: \*
 
-- 1. das Vermögen des bisherigen Krisenfonds;
-- 2. Fonds- und Darlehenszinsen;
-- 3. allgemeine Staatsmittel.
+- 1. das Vermögen des bisherigen Krisenfonds
+- 2. Fonds- und Darlehenszinsen
+- 3. allgemeine Staatsmittel
 
 ###### § 21 Darlehen
 
@@ -149,7 +154,7 @@ vom 28.11.1988 (Stand 01.01.2008)
 
 ###### § 23 \* Kantonsbeiträge
 
-<sup>1</sup> Der Arbeitsmarktfonds wird bis zu einem Bestand von 20 Millionen Franken durch jährliche Beiträge aus den allgemeinen Staatsmitteln von einem halben Prozent des jeweiligen Staatssteuerertrages gespiesen. Darlehen gemäss § 15 gehören zum Fondsbestand.
+<sup>1</sup> Der Arbeitsmarkt- und Innovationsfonds wird bis zu einem Bestand von 20 Millionen Franken durch jährliche Beiträge aus den allgemeinen Staatsmitteln von einem halben Prozent des jeweiligen Staatssteuerertrages gespiesen. Darlehen gemäss § 15 gehören zum Fondsbestand. \*
 
 <sup>2</sup> Der Grosse Rat kann diesen Ansatz erhöhen, wenn der Fondsbestand 10 Millionen Franken unterschreitet oder zu erwartende Belastungen eine Erhöhung erfordern.
 
@@ -163,11 +168,7 @@ vom 28.11.1988 (Stand 01.01.2008)
 
 <sup>2</sup> Er kann zusätzlich Mitglieder mit beratender Stimme bezeichnen.
 
-###### § 26 ...[^5]
-
-###### § 27 Inkrafttreten
-
-<sup>1</sup> Dieses Gesetz tritt nach Annahme durch das Volk auf einen vom Regierungsrat festzusetzenden Zeitpunkt in Kraft[^6].
+###### § 26–27 \* …
 
 3/1989
 
@@ -177,9 +178,11 @@ vom 28.11.1988 (Stand 01.01.2008)
 |---|---|---|---|---|
 | Erlass | 28.11.1988 | 01.07.1990 | Erstfassung | 3/1989 |
 | Erlasstitel | 14.09.2005 | 01.01.2006 | geändert | 38/2005 |
+| Erlasstitel | 07.05.2025 | 01.04.2026 | geändert | 20/2025 |
 | § 1 Abs. 1, 2. | 30.09.1996 | 01.01.1997 | geändert | 40/1996 |
 | § 1 Abs. 1, 3a. | 14.09.2005 | 01.01.2006 | eingefügt | 38/2005 |
 | § 1 Abs. 1, 5. | 30.09.1996 | 01.01.1997 | aufgehoben | 40/1996 |
+| § 1 Abs. 1, 6. | 07.05.2025 | 01.04.2026 | geändert | 20/2025 |
 | § 2 Abs. 1 | 30.09.1996 | 01.01.1997 | geändert | 40/1996 |
 | § 3 | 30.09.1996 | 01.01.1997 | geändert | 40/1996 |
 | § 4 Abs. 1 | 19.11.2003 | 01.07.2004 | geändert | 47/2003 |
@@ -194,26 +197,37 @@ vom 28.11.1988 (Stand 01.01.2008)
 | § 9b | 14.09.2005 | 01.01.2006 | eingefügt | 38/2005 |
 | § 9c | 14.09.2005 | 01.01.2006 | eingefügt | 38/2005 |
 | § 10 | 14.09.2005 | 01.01.2006 | geändert | 38/2005 |
+| § 10 Abs. 2, 2. | 07.05.2025 | 01.04.2026 | aufgehoben | 20/2025 |
+| § 10 Abs. 2, 3. | 07.05.2025 | 01.04.2026 | aufgehoben | 20/2025 |
+| § 11 | 07.05.2025 | 01.04.2026 | Titel geändert | 20/2025 |
+| § 11 Abs. 1 | 07.05.2025 | 01.04.2026 | geändert | 20/2025 |
+| § 11 Abs. 2 | 07.05.2025 | 01.04.2026 | eingefügt | 20/2025 |
+| § 11 Abs. 3 | 07.05.2025 | 01.04.2026 | eingefügt | 20/2025 |
 | Titel 4. | 30.09.1996 | 01.01.1997 | geändert | 40/1996 |
 | § 12 | 30.09.1996 | 01.01.1997 | geändert | 40/1996 |
 | § 12 | 19.11.2003 | 01.07.2004 | geändert | 47/2003 |
 | § 13 | 30.09.1996 | 01.01.1997 | aufgehoben | 40/1996 |
 | § 14 | 19.11.2003 | 01.07.2004 | geändert | 47/2003 |
+| § 15 Abs. 1 | 07.05.2025 | 01.04.2026 | geändert | 20/2025 |
 | § 16 | 30.09.1996 | 01.01.1997 | aufgehoben | 40/1996 |
 | § 17 | 30.09.1996 | 01.01.1997 | aufgehoben | 40/1996 |
 | § 18 | 30.09.1996 | 01.01.1997 | geändert | 40/1996 |
 | § 18 | 19.11.2003 | 01.07.2004 | aufgehoben | 47/2003 |
+| Titel 5. | 07.05.2025 | 01.04.2026 | geändert | 20/2025 |
 | § 19 | 14.09.2005 | 01.01.2006 | geändert | 38/2005 |
+| § 19 Abs. 1 | 07.05.2025 | 01.04.2026 | geändert | 20/2025 |
 | § 19 Abs. 2 | 30.09.1996 | 01.01.1997 | geändert | 40/1996 |
+| § 20 Abs. 1 | 07.05.2025 | 01.04.2026 | geändert | 20/2025 |
 | § 23 | 24.04.1996 | 01.01.1997 | geändert | 18/1996 |
+| § 23 Abs. 1 | 07.05.2025 | 01.04.2026 | geändert | 20/2025 |
 | § 24 | 21.03.2007 | 01.01.2008 | geändert | 13/2007 |
 | § 24 Abs. 1 | 20.11.1996 | 01.04.1997 | geändert | 48/1996 |
 | § 25 | 30.09.1996 | 01.01.1997 | geändert | 40/1996 |
 | § 25 Abs. 1 | 19.11.2003 | 01.07.2004 | geändert | 47/2003 |
+| § 26 | 07.05.2025 | 01.04.2026 | aufgehoben | 20/2025 |
+| § 27 | 07.05.2025 | 01.04.2026 | aufgehoben | 20/2025 |
 
 [^1]: SR 837.0
 [^2]: SR 823.11
 [^3]: SR 837.0
 [^4]: SR 837.0
-[^5]: Aufhebung bisherigen Rechtes, ABl. 1989, Seite 93.
-[^6]: In Kraft gesetzt auf den 1. Juli 1990.
