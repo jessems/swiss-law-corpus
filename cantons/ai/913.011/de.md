@@ -1,478 +1,171 @@
 ---
 jurisdiction: "AI"
 number: "913.011"
-title: "Standeskommissionsbeschluss über den Fonds für Bodenverbesserungen"
+title: "Standeskommissionsbeschluss über den Fonds für finanzielle Unterstützung der Landwirtschaft"
 lang: "de"
-version: "2009-09-01"
-source: "https://www.lexfind.ch/tolv/3985/de"
+version: "2026-04-01"
+source: "https://ai.clex.ch/api/de/texts_of_law/913.011/versions/2434/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1160"
-format: "pdf"
+format: "lexwork"
 ---
 
-Kanton Appenzell Innerrhoden
-
 913.011
 
-Standeskommissionsbeschluss über den
-Fonds für Strukturverbesserungen *
-vom 9. November 1999 (Stand 1. September 2009)
+Standeskommissionsbeschluss über den Fonds für finanzielle Unterstützung der Landwirtschaft \*
+
+vom 09.11.1999 (Stand 01.04.2026)
+
 Die Standeskommission des Kantons Appenzell I. Rh.,
-gestützt auf Art. 30 Abs. 5 der Kantonsverfassung vom 24. Wintermonat
-1872,
+
+gestützt auf Art. 30 Abs. 5 der Kantonsverfassung vom 24. Wintermonat 1872,
+
 beschliesst:
-Art. 1 *
 
-Name und Trägerschaft
+###### Art. 1 \* Name und Trägerschaft
 
-Der Fonds für Strukturverbesserungen (nachfolgend Fonds genannt) ist ein
-zweckgebundenes Vermögen des Kantons Appenzell I.Rh., das gemäss den
-Bestimmungen dieses Beschlusses zu verwalten und zu verwenden ist.
-1
+<sup>1</sup> Der Fonds für Strukturverbesserungen (nachfolgend Fonds genannt) ist ein zweckgebundenes Vermögen des Kantons Appenzell I.Rh., das gemäss den Bestimmungen dieses Beschlusses zu verwalten und zu verwenden ist.
 
-Art. 2 *
-1
+###### Art. 2 \* Zweck
 
-Der Fonds bezweckt:
+<sup>1</sup> Der Fonds bezweckt:
 
-a)
-b)
-c)
-d)
+- a) eine Kürzung oder Verweigerung von landwirtschaftlichen Investitionskrediten durch zinslose Fondsdarlehen auszugleichen;
+- b) eine Kürzung oder Verweigerung von Bundesbeiträgen durch Fondsbeiträge teilweise auszugleichen;
+- c) in Härtefällen zusätzliche zinslose Darlehen und Fondsbeiträge auszurichten.
+- d) für die Betriebshilfe gemäss Art. 16 der Bundesverordnung über die sozialen Begleitmassnahmen in der Landwirtschaft (SBMV) Mittel zur Verfügung zu haben.
+- e) \* Landwirtschaftsbetriebe im Umgang mit Kontaminationen und Rückständen von Per- und polyfluorierten Alkylsubstanzen (PFAS) in der Primärproduktion zu unterstützen.
 
-Art. 3
-1
+###### Art. 3 Fondsvermögen
 
-Zweck
+<sup>1</sup> Der Fonds besteht aus dem bisherigen Vermögen. Er wird geäufnet durch:
 
-eine Kürzung oder Verweigerung von landwirtschaftlichen Investitionskrediten durch zinslose Fondsdarlehen auszugleichen;
-eine Kürzung oder Verweigerung von Bundesbeiträgen durch Fondsbeiträge teilweise auszugleichen;
-in Härtefällen zusätzliche zinslose Darlehen und Fondsbeiträge auszurichten.
-für die Betriebshilfe gemäss Art. 16 der Bundesverordnung über die
-sozialen Begleitmassnahmen in der Landwirtschaft (SBMV) Mittel zur
-Verfügung zu haben.
-Fondsvermögen
+- a) den Vermögensertrag;
+- b) zweckbestimmte Zuwendungen;
+- c) \* Beiträge aus dem allgemeinen Staatshaushalt.
 
-Der Fonds besteht aus dem bisherigen Vermögen. Er wird geäufnet durch:
+###### Art. 4 Organe
 
-a)
-b)
-c)
+<sup>1</sup> Organe des Fonds sind:
 
-den Vermögensertrag;
-zweckbestimmte Zuwendungen;
-Beiträge aus der Grundstückgewinnsteuer.
+- a) die Standeskommission;
+- b) \* das Land- und Forstwirtschaftsdepartement;
+- c) \* das Meliorations- und das Landwirtschaftsamt;
+- d) die Landesbuchhaltung.
 
-1
-* vgl. Änderungstabelle am Schluss des Erlasses
+###### Art. 5 \* Zuständigkeiten
 
-913.011
-Art. 4
-1
+<sup>1</sup> Die Standeskommission übt die Oberaufsicht über den Fonds aus und entscheidet über:
 
-Kanton Appenzell Innerrhoden
-Organe
+- a) die Ausrichtung von zinslosen Fondsdarlehen;
+- b) die Gewährung von Fondsbeiträgen;
+- c) die Gewährung von Fondsbeiträgen und Fondsdarlehen in Härtefällen;
+- d) Leistungen des Kantons in den Fonds.
+- e) \* die Höhe der Fondsmittel für die Betriebshilfe.
 
-Organe des Fonds sind:
+<sup>2</sup> Das Land- und Forstwirtschaftsdepartement: \*
 
-a)
-b) *
-c)
-d)
+- a) \* stellt Antrag über den Einsatz von Fondsmitteln bei Strukturhilfen;
+- b) \* veranlasst die Auszahlung sowie die Grundpfandsicherung von Fondsdarlehen;
+- c) \* entscheidet über die Ausrichtung von Beiträgen an Landwirtschaftsbetriebe im Umgang mit PFAS in der Primärproduktion.
 
-die Standeskommission;
-das Land- und Forstwirtschaftsdepartement;
-das Meliorationsamt;
-die Landesbuchhaltung.
+<sup>3</sup> Das Meliorationsamt behandelt die eingereichten Gesuche und erarbeitet die Entscheidungsgrundlagen.
 
-Art. 5 *
+<sup>4</sup> Die Landesbuchhaltung verwaltet das Fondsvermögen, legt die Mittel Zins bringend an und besorgt die Auszahlungen sowie den Einzug der Rückzahlung von Fondsdarlehen.
 
-Zuständigkeiten
+###### Art. 6 \* Unterstützungen Strukturhilfen \*
 
-Die Standeskommission übt die Oberaufsicht über den Fonds aus und entscheidet über:
-1
+<sup>1</sup> Aus Fondsmitteln können folgende Unterstützungen gewährt werden:
 
-a)
-b)
-c)
-d)
-e) *
+- a) maximal der vom Bundesamt für Landwirtschaft gekürzte oder verweigerte landwirtschaftliche Investitionskredit als zinsloses Fondsdarlehen;
+- b) maximal 25% der gekürzten oder verweigerten Bundesbeiträge als Fondsbeiträge;
+- c) zur Finanzierung von Härtefällen maximal 50% der gekürzten oder verweigerten Bundesbeiträge als Fondsbeiträge;
+- d) zinslose Fondsdarlehen zur Finanzierung von Härtefällen.
 
-die Ausrichtung von zinslosen Fondsdarlehen;
-die Gewährung von Fondsbeiträgen;
-die Gewährung von Fondsbeiträgen und Fondsdarlehen in Härtefällen;
-Leistungen des Kantons in den Fonds.
-die Höhe der Fondsmittel für die Betriebshilfe.
+<sup>2</sup> Die Restbelastung für den Gesuchsteller muss mindestens 20% der Gesamtkosten betragen.
 
-Das Land- und Forstwirtschaftsdepartement stellt Antrag über den Einsatz
-von Fondsmitteln und veranlasst die Auszahlung sowie die Grundpfandsicherung von Fondsdarlehen.
-2
+<sup>3</sup> Wenn es die Finanzierbarkeit und die Tragbarkeit erfordern, können Fondsdarlehen und Fondsbeiträge gleichzeitig gewährt werden.
 
-Das Meliorationsamt behandelt die eingereichten Gesuche und erarbeitet
-die Entscheidungsgrundlagen.
-3
+<sup>4</sup> Sinkt das Fondsvermögen unter Fr. 300'000.--, ist dieser Beschluss zu überprüfen.
 
-Die Landesbuchhaltung verwaltet das Fondsvermögen, legt die Mittel Zins
-bringend an und besorgt die Auszahlungen sowie den Einzug der Rückzahlung von Fondsdarlehen.
-4
+###### Art. 6a \* Betriebshilfe
 
-Art. 6 *
-1
+<sup>1</sup> Für die Betriebshilfe darf höchstens die Hälfte der freien Fondsmittel eingesetzt werden.
 
-Aus Fondsmitteln können folgende Unterstützungen gewährt werden:
+<sup>2</sup> Die aus dem Fonds stammenden Betriebshilfemittel und deren Zinsen sind in den Jahresrechnungen separat auszuweisen.
 
-a)
-b)
-c)
-d)
-2
+<sup>3</sup> Bei einer teilweisen oder gänzlichen Rückforderung der Bundesmittel aus der Betriebshilfe muss gleichzeitig der gleiche Betrag in den Fonds zurückfliessen, höchstens aber bis zu den zugunsten der Betriebshilfe gewährten Fondsmittel zuzüglich Zins.
 
-Unterstützungen
+###### Art. 6b \* Unterstützungen an Betriebe bei Kontaminationen und Rückständen von PFAS
 
-maximal der vom Bundesamt für Landwirtschaft gekürzte oder verweigerte landwirtschaftliche Investitionskredit als zinsloses Fondsdarlehen;
-maximal 25% der gekürzten oder verweigerten Bundesbeiträge als
-Fondsbeiträge;
-zur Finanzierung von Härtefällen maximal 50% der gekürzten oder
-verweigerten Bundesbeiträge als Fondsbeiträge;
-zinslose Fondsdarlehen zur Finanzierung von Härtefällen.
+<sup>1</sup> Aus Fondsmitteln können bei Kontaminationen mit und Rückständen von PFAS folgende Unterstützungen an Landwirtschaftsbetriebe gewährt werden:
 
-Kanton Appenzell Innerrhoden
+- a) Beratungstätigkeiten in Form von Drittmandaten oder Personaleinsätzen auf Stundenbasis;
+- b) Testungen und technische Abklärungen;
+- c) Aufwände für Untersuchungen, Forschungsprojekte und Analysen;
+- d) Weitere Massnahmen auf den betroffenen Landwirtschaftsbetrieben.
 
-913.011
+###### Art. 7 Unrechtmässiger Bezug
 
-Die Restbelastung für den Gesuchsteller muss mindestens 20% der Gesamtkosten betragen.
-2
+<sup>1</sup> Unrechtmässig bezogene oder auf falschen Grundlagen berechnete Beiträge sind vollständig in den Fonds zurückzuerstatten.
 
-Wenn es die Finanzierbarkeit und die Tragbarkeit erfordern, können
-Fondsdarlehen und Fondsbeiträge gleichzeitig gewährt werden.
-3
+###### Art. 8 Inkrafttreten
 
-Sinkt das Fondsvermögen unter Fr. 300'000.--, ist dieser Beschluss zu
-überprüfen.
-4
+<sup>1</sup> Dieser Beschluss tritt nach Annahme durch die Standeskommission auf den 1. Januar 2000 in Kraft. Er gilt nur für Projekte, über deren Unterstützung nach diesem Datum entschieden wird.
 
-Art. 6a *
+cGS -
 
-Betriebshilfe
+# Änderungstabelle – Nach Beschluss
 
-Für die Betriebshilfe darf höchstens die Hälfte der freien Fondsmittel eingesetzt werden.
-1
-
-Die aus dem Fonds stammenden Betriebshilfemittel und deren Zinsen sind
-in den Jahresrechnungen separat auszuweisen.
-2
-
-Bei einer teilweisen oder gänzlichen Rückforderung der Bundesmittel aus
-der Betriebshilfe muss gleichzeitig der gleiche Betrag in den Fonds zurückfliessen, höchstens aber bis zu den zugunsten der Betriebshilfe gewährten
-Fondsmittel zuzüglich Zins.
-3
-
-Art. 7
-
-Unrechtmässiger Bezug
-
-Unrechtmässig bezogene oder auf falschen Grundlagen berechnete Beiträge sind vollständig in den Fonds zurückzuerstatten.
-1
-
-Art. 8
-
-Inkrafttreten
-
-Dieser Beschluss tritt nach Annahme durch die Standeskommission auf
-den 1. Januar 2000 in Kraft. Er gilt nur für Projekte, über deren Unterstützung nach diesem Datum entschieden wird.
-1
-
-3
-
-913.011
-
-Kanton Appenzell Innerrhoden
-
-Änderungstabelle – Nach Beschluss
-Beschluss
-
-Inkrafttreten
-
-Element
-
-Änderung
-
-cGS Publikation
-
-09.11.1999
-
-01.01.2000
-
-Erlass
-
-Erstfassung
-
--
-
-30.08.2005
-
-30.08.2005
-
-Erlasstitel
-
-geändert
-
--
-
-30.08.2005
-
-30.08.2005
-
-Art. 1
-
-geändert
-
--
-
-30.08.2005
-
-30.08.2005
-
-Art. 4 Abs. 1, b)
-
-geändert
-
--
-
-30.08.2005
-
-30.08.2005
-
-Art. 5
-
-geändert
-
--
-
-30.08.2005
-
-30.08.2005
-
-Art. 6
-
-geändert
-
--
-
-20.03.2007
-
-20.03.2007
-
-Erlasstitel
-
-geändert
-
--
-
-20.03.2007
-
-20.03.2007
-
-Art. 1
-
-geändert
-
--
-
-20.03.2007
-
-20.03.2007
-
-Art. 2
-
-geändert
-
--
-
-20.03.2007
-
-20.03.2007
-
-Art. 5
-
-geändert
-
--
-
-20.03.2007
-
-20.03.2007
-
-Art. 6
-
-geändert
-
--
-
-15.09.2009
-
-01.09.2009
-
-Art. 5 Abs. 1, e)
-
-eingefügt
-
--
-
-15.09.2009
-
-01.09.2009
-
-Art. 6a
-
-eingefügt
-
--
-
-4
-
-913.011
-
-Kanton Appenzell Innerrhoden
-
-Änderungstabelle – Nach Artikel
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-cGS Publikation
-
-Erlass
-
-09.11.1999
-
-01.01.2000
-
-Erstfassung
-
--
-
-Erlasstitel
-
-30.08.2005
-
-30.08.2005
-
-geändert
-
--
-
-Erlasstitel
-
-20.03.2007
-
-20.03.2007
-
-geändert
-
--
-
-Art. 1
-
-30.08.2005
-
-30.08.2005
-
-geändert
-
--
-
-Art. 1
-
-20.03.2007
-
-20.03.2007
-
-geändert
-
--
-
-Art. 2
-
-20.03.2007
-
-20.03.2007
-
-geändert
-
--
-
-Art. 4 Abs. 1, b)
-
-30.08.2005
-
-30.08.2005
-
-geändert
-
--
-
-Art. 5
-
-30.08.2005
-
-30.08.2005
-
-geändert
-
--
-
-Art. 5
-
-20.03.2007
-
-20.03.2007
-
-geändert
-
--
-
-Art. 5 Abs. 1, e)
-
-15.09.2009
-
-01.09.2009
-
-eingefügt
-
--
-
-Art. 6
-
-30.08.2005
-
-30.08.2005
-
-geändert
-
--
-
-Art. 6
-
-20.03.2007
-
-20.03.2007
-
-geändert
-
--
-
-Art. 6a
-
-15.09.2009
-
-01.09.2009
-
-eingefügt
-
--
-
-5
+| Beschluss | Inkrafttreten | Element | Änderung | cGS Publikation |
+|---|---|---|---|---|
+| 09.11.1999 | 01.01.2000 | Erlass | Erstfassung | - |
+| 30.08.2005 | 30.08.2005 | Erlasstitel | geändert | - |
+| 30.08.2005 | 30.08.2005 | Art. 1 | geändert | - |
+| 30.08.2005 | 30.08.2005 | Art. 4 Abs. 1, b) | geändert | - |
+| 30.08.2005 | 30.08.2005 | Art. 5 | geändert | - |
+| 30.08.2005 | 30.08.2005 | Art. 6 | geändert | - |
+| 20.03.2007 | 20.03.2007 | Erlasstitel | geändert | - |
+| 20.03.2007 | 20.03.2007 | Art. 1 | geändert | - |
+| 20.03.2007 | 20.03.2007 | Art. 2 | geändert | - |
+| 20.03.2007 | 20.03.2007 | Art. 5 | geändert | - |
+| 20.03.2007 | 20.03.2007 | Art. 6 | geändert | - |
+| 15.09.2009 | 01.09.2009 | Art. 5 Abs. 1, e) | eingefügt | - |
+| 15.09.2009 | 01.09.2009 | Art. 6a | eingefügt | - |
+| 17.03.2026 | 01.04.2026 | Erlasstitel | geändert | 2026-7 |
+| 17.03.2026 | 01.04.2026 | Art. 2 Abs. 1, e) | eingefügt | 2026-7 |
+| 17.03.2026 | 01.04.2026 | Art. 3 Abs. 1, c) | geändert | 2026-7 |
+| 17.03.2026 | 01.04.2026 | Art. 4 Abs. 1, c) | geändert | 2026-7 |
+| 17.03.2026 | 01.04.2026 | Art. 5 Abs. 2 | geändert | 2026-7 |
+| 17.03.2026 | 01.04.2026 | Art. 5 Abs. 2, a) | eingefügt | 2026-7 |
+| 17.03.2026 | 01.04.2026 | Art. 5 Abs. 2, b) | eingefügt | 2026-7 |
+| 17.03.2026 | 01.04.2026 | Art. 5 Abs. 2, c) | eingefügt | 2026-7 |
+| 17.03.2026 | 01.04.2026 | Art. 6 | Titel geändert | 2026-7 |
+| 17.03.2026 | 01.04.2026 | Art. 6b | eingefügt | 2026-7 |
+
+# Änderungstabelle – Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | cGS Publikation |
+|---|---|---|---|---|
+| Erlass | 09.11.1999 | 01.01.2000 | Erstfassung | - |
+| Erlasstitel | 30.08.2005 | 30.08.2005 | geändert | - |
+| Erlasstitel | 20.03.2007 | 20.03.2007 | geändert | - |
+| Erlasstitel | 17.03.2026 | 01.04.2026 | geändert | 2026-7 |
+| Art. 1 | 30.08.2005 | 30.08.2005 | geändert | - |
+| Art. 1 | 20.03.2007 | 20.03.2007 | geändert | - |
+| Art. 2 | 20.03.2007 | 20.03.2007 | geändert | - |
+| Art. 2 Abs. 1, e) | 17.03.2026 | 01.04.2026 | eingefügt | 2026-7 |
+| Art. 3 Abs. 1, c) | 17.03.2026 | 01.04.2026 | geändert | 2026-7 |
+| Art. 4 Abs. 1, b) | 30.08.2005 | 30.08.2005 | geändert | - |
+| Art. 4 Abs. 1, c) | 17.03.2026 | 01.04.2026 | geändert | 2026-7 |
+| Art. 5 | 30.08.2005 | 30.08.2005 | geändert | - |
+| Art. 5 | 20.03.2007 | 20.03.2007 | geändert | - |
+| Art. 5 Abs. 1, e) | 15.09.2009 | 01.09.2009 | eingefügt | - |
+| Art. 5 Abs. 2 | 17.03.2026 | 01.04.2026 | geändert | 2026-7 |
+| Art. 5 Abs. 2, a) | 17.03.2026 | 01.04.2026 | eingefügt | 2026-7 |
+| Art. 5 Abs. 2, b) | 17.03.2026 | 01.04.2026 | eingefügt | 2026-7 |
+| Art. 5 Abs. 2, c) | 17.03.2026 | 01.04.2026 | eingefügt | 2026-7 |
+| Art. 6 | 30.08.2005 | 30.08.2005 | geändert | - |
+| Art. 6 | 20.03.2007 | 20.03.2007 | geändert | - |
+| Art. 6 | 17.03.2026 | 01.04.2026 | Titel geändert | 2026-7 |
+| Art. 6a | 15.09.2009 | 01.09.2009 | eingefügt | - |
+| Art. 6b | 17.03.2026 | 01.04.2026 | eingefügt | 2026-7 |
