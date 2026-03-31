@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "481.13"
 title: "Verordnung über den Online-Zugriff auf die Fahrzeugzulassungsdaten der Motorfahrzeugkontrolle"
 lang: "de"
-version: "2020-06-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/481.13/versions/2666/show_as_json"
+version: "2026-04-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/481.13/versions/4450/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3900"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über den Online-Zugriff auf die Fahrzeugzulassungsdaten der Motorfahrzeugkontrolle
 
-Vom 11.02.2014 (Stand 01.06.2020)
+Vom 11.02.2014 (Stand 01.04.2026)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 
@@ -25,22 +25,25 @@ beschliesst:
 
 <sup>1</sup> Der Online-Zugriff auf die Fahrzeugzulassungsdaten der Motorfahrzeugkontrolle Basel-Landschaft umfasst die folgenden Angaben:
 
-- a. Personendaten von natürlichen Personen (Anrede, Vorname, Name, Adresse, Postzustelladresse, Geburtsdatum, Todesdatum, Nationalität, Versicherungsgesellschaft);
-- b. Personendaten von juristischen Personen (Firmenbezeichnung gemäss Handelsregistereintrag, Adresse, Postzustelladresse, Versicherungsgesellschaft);
-- c. Fahrzeugdaten (Kontrollschilder einschliesslich Deponierungsangaben, Stammnummer, Fahrgestellnummer, Typenschein, Datum der letzten amtlichen Prüfung, fahrzeugbezogene Verfügungen der Behörden).
+- a. \* Personendaten von natürlichen Personen (Anrede, Vornamen, Rufname, amtlicher Name, Wohnadresse, Zustelladresse, Geburtsdatum, Todesdatum, Nationalität, Telefonnummer, E-Mail-Adresse, Internetseite, Versicherungsgesellschaft);
+- b. \* Personendaten von juristischen Personen (Firmenbezeichnung gemäss Handelsregistereintrag, Adresse, Postzustelladresse, Telefonnummer, E-Mail-Adresse, Internetseite, Versicherungsgesellschaft);
+- c. \* Fahrzeugdaten (Kontrollschilder einschliesslich Deponierungsangaben, Stammnummer, Fahrgestellnummer, Typenschein, Datum der letzten amtlichen Prüfung, fahrzeugbezogene Verfügungen der Behörden);
+- d. \* Bankverbindungsdaten natürlicher und juristischer Personen.
 
 ###### § 2 Zugriffsberechtigung für Amtsstellen
 
-<sup>1</sup> Zur Erfüllung ihrer gesetzlichen Aufgaben erhalten folgende Amtsstellen auf Antrag (§ 3 Abs. 1 und 2) den Online-Zugriff auf die Daten der Fahrzeugzulassung der Motorfahrzeugkontrolle Basel-Landschaft gemäss § 1:
+<sup>1</sup> Zur Erfüllung ihrer gesetzlichen Aufgaben erhalten folgende Amtsstellen auf Antrag (§ 3 Abs. 1 und 2) den Online-Zugriff auf die Daten der Fahrzeugzulassung der Motorfahrzeugkontrolle Basel-Landschaft gemäss § 1 Abs. 1 Bst. a–c: \*
 
 - a. die Polizei Basel-Landschaft;
 - b. die Motorfahrzeugprüfstation beider Basel;
 - c. die Motorfahrzeugkontrolle Basel-Stadt;
 - d. \* die Steuerverwaltung Basel-Landschaft;
-- e. die Hauptabteilung Betreibungs- und Konkursamt und die Abteilung Erbschaftsamt der Zivilrechtsverwaltung Basel-Landschaft;
+- e. \* die Abteilung Erbschaftsamt der Zivilrechtsverwaltung Basel-Landschaft;
 - f. \* die kommunalen Sozialhilfebehörden des Kantons Basel-Landschaft;
 - g. \* die Gemeindepolizeien des Kantons Basel-Landschaft;
 - h. \* die Vollzugsstelle ARV des KIGA Basel-Landschaft.
+
+<sup>1<sup>bis</sup></sup> Zur Erfüllung ihrer gesetzlichen Aufgaben erhält die Hauptabteilung Betreibungs- und Konkursamt der Zivilrechtsverwaltung Basel-Landschaft auf Antrag (§ 3 Abs. 1 und 2) den Online-Zugriff auf die Daten der Fahrzeugzulassung der Motorfahrzeugkontrolle Basel-Landschaft gemäss § 1 Abs. 1 Bst. a–d: \*
 
 <sup>2</sup> Die Suche erfolgt:
 
@@ -89,17 +92,31 @@ GS 2014.014
 | 19.05.2020 | 01.06.2020 | § 2 Abs. 1, Bst. g. | geändert | GS 2020.047 |
 | 19.05.2020 | 01.06.2020 | § 2 Abs. 1, Bst. h. | eingefügt | GS 2020.047 |
 | 19.05.2020 | 01.06.2020 | § 2 Abs. 2, Bst. a. | geändert | GS 2020.047 |
+| 10.03.2026 | 01.04.2026 | § 1 Abs. 1, Bst. a. | geändert | 2026.014 |
+| 10.03.2026 | 01.04.2026 | § 1 Abs. 1, Bst. b. | geändert | 2026.014 |
+| 10.03.2026 | 01.04.2026 | § 1 Abs. 1, Bst. c. | geändert | 2026.014 |
+| 10.03.2026 | 01.04.2026 | § 1 Abs. 1, Bst. d. | eingefügt | 2026.014 |
+| 10.03.2026 | 01.04.2026 | § 2 Abs. 1 | geändert | 2026.014 |
+| 10.03.2026 | 01.04.2026 | § 2 Abs. 1, Bst. e. | geändert | 2026.014 |
+| 10.03.2026 | 01.04.2026 | § 2 Abs. 1<sup>bis</sup> | eingefügt | 2026.014 |
 
 # Änderungstabelle - Nach Paragraf
 
 | Element | Beschlussdatum | Inkraft seit | Wirkung | Publiziert mit |
 |---|---|---|---|---|
 | Erlass | 11.02.2014 | 01.03.2014 | Erstfassung | GS 2014.014 |
+| § 1 Abs. 1, Bst. a. | 10.03.2026 | 01.04.2026 | geändert | 2026.014 |
+| § 1 Abs. 1, Bst. b. | 10.03.2026 | 01.04.2026 | geändert | 2026.014 |
+| § 1 Abs. 1, Bst. c. | 10.03.2026 | 01.04.2026 | geändert | 2026.014 |
+| § 1 Abs. 1, Bst. d. | 10.03.2026 | 01.04.2026 | eingefügt | 2026.014 |
+| § 2 Abs. 1 | 10.03.2026 | 01.04.2026 | geändert | 2026.014 |
 | § 2 Abs. 1, Bst. d. | 19.05.2020 | 01.06.2020 | geändert | GS 2020.047 |
+| § 2 Abs. 1, Bst. e. | 10.03.2026 | 01.04.2026 | geändert | 2026.014 |
 | § 2 Abs. 1, Bst. f. | 05.06.2018 | 01.07.2018 | geändert | GS 2018.039 |
 | § 2 Abs. 1, Bst. g. | 05.06.2018 | 01.07.2018 | eingefügt | GS 2018.039 |
 | § 2 Abs. 1, Bst. g. | 19.05.2020 | 01.06.2020 | geändert | GS 2020.047 |
 | § 2 Abs. 1, Bst. h. | 19.05.2020 | 01.06.2020 | eingefügt | GS 2020.047 |
+| § 2 Abs. 1<sup>bis</sup> | 10.03.2026 | 01.04.2026 | eingefügt | 2026.014 |
 | § 2 Abs. 2, Bst. a. | 05.06.2018 | 01.07.2018 | geändert | GS 2018.039 |
 | § 2 Abs. 2, Bst. a. | 19.05.2020 | 01.06.2020 | geändert | GS 2020.047 |
 
