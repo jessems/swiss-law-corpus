@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "150.11"
 title: "Verordnung zum Personalgesetz"
 lang: "de"
-version: "2026-01-01"
-source: "https://www.lexfind.ch/tolv/257080/de"
+version: "2026-04-01"
+source: "https://www.lexfind.ch/tolv/259804/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3049"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Verordnung
 zum Personalgesetz * (Personalverordnung)
-Vom 19. Dezember 2000 (Stand 1. Januar 2026)
+Vom 19. Dezember 2000 (Stand 1. April 2026)
 Der Regierungsrat des Kantons Basel-Landschaft,
 gestützt auf § 5, § 6 Bst. b, c und e, § 13 Abs. 2, § 16 Abs. 2, § 19 Abs. 4,
 § 41 Abs. 4 und § 42 Abs. 3 des Gesetzes vom 25. September 19971) über die
@@ -59,8 +59,7 @@ Die Anstellungsbehörde juristischer Volontärinnen und Volontäre ist bei den
 Gerichten die Geschäftsleitung, bei der Staatsanwaltschaft die Staatsanwaltschaft, bei den besonderen Behörden deren Vorsteherin bzw. Vorsteher, bei
 den übrigen kantonalen Stellen die Sicherheitsdirektion.
 3
-Die Anstellungsbehörde der Mitarbeitenden an integrativen Arbeitsplätzen ist
-das Personalamt.
+…*
 4
 Die Anstellungsbehörde aller übrigen Mitarbeitenden sind die Direktionen und
 die besonderen Behörden gemäss ihren Weisungen, soweit nicht in anderen
@@ -100,9 +99,9 @@ a.
 für Anstellungen, die aufgrund ihrer Aufgabenstellung befristet sind;
 b.
 für den befristeten Einsatz in einer Stellvertretungsfunktion;
-c.
-für Anstellungen von Lehrpersonen, wenn die Ausbildung unvollständig
-ist.
+c. * für Anstellungen von Lehrpersonen, wenn die Ausbildung unvollständig
+ist;
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 33.1471
@@ -110,9 +109,13 @@ GS 33.1471
 150.11
 
 3
+d. *
 
+für den erstmaligen Abschluss eines Arbeitsvertrags auf einem inklusiven
+Arbeitsplatz.
+2
 Die Gesamtdauer aller befristeten Verträge beträgt in der Regel nicht mehr
-als 48 Monate. *
+als 48 Monate. Vorbehalten bleibt § 15c Abs. 1. *
 3
 Bei temporären Arbeitsüberlastungen können für die Dauer von 6 Monaten
 befristete Arbeitsverträge abgeschlossenen werden.
@@ -122,8 +125,6 @@ Soll das befristete Arbeitsverhältnis nach dessen Ablauf weitergeführt werden,
 Befristete Arbeitsverträge können von der Anstellungsbehörde für die gleiche
 Funktion und mit der- oder demselben Mitarbeitenden in der Regel nicht mehr
 als 3-mal hintereinander abgeschlossen werden.
-2
-
 § 6bis *
 
 …
@@ -281,11 +282,71 @@ Die Verbesserung der Mängel oder des Fehlverhaltens hat auch über die
 angesetzte Frist hinaus anzudauern. *
 3
 Eine Verwarnung ist nicht anfechtbar.
+1.3a Krankheit und Unfall *
+§ 15a * Case Management
+1
+Bei krankheits- oder unfallbedingter Arbeitsunfähigkeit einer Mitarbeiterin
+oder eines Mitarbeiters, die mindestens 30 Kalendertage dauert, kann die Anstellungsbehörde die Wiedereingliederung in den Arbeitsprozess im Rahmen
+eines Case Managements mit geeigneten Massnahmen unterstützen.
+2
+Für das Case Management kann die Anstellungsbehörde externe Fachstellen
+beiziehen.
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 33.1471
+
+7
+
+150.11
+
+§ 15b * Inklusive Arbeitsplätze
+1
+Wenn die Wiedereingliederung in die gemäss Stellenbeschrieb vorgesehene
+Funktion nicht erfolgreich war und der betroffenen Mitarbeiterin bzw. dem
+betroffenen Mitarbeiter keine Beschäftigung entsprechend ihrer bzw. seiner Fähigkeiten mit verhältnismässigem Aufwand bei der gleichen Organisationseinheit angeboten werden kann, bei welcher sie bzw. er die bisherige Tätigkeit
+wahrgenommen hat, kann die Anstellungsbehörde mittels Faktenblatt zur Weiterbeschäftigung einen Übertritt auf einen inklusiven Arbeitsplatz beantragen.
+2
+Der Aufwand, mit welchem einer Mitarbeiterin bzw. einem Mitarbeiter ein passender Arbeitsplatz bei der gleichen Organisationseinheit angeboten werden
+kann, gilt insbesondere als unverhältnismässig, wenn:
+a.
+die für die Umgestaltung des Arbeitsplatzes erforderlichen baulichen,
+technischen oder organisatorischen Massnahmen unverhältnismässig
+gross sind;
+b.
+die finanziellen Mittel, die für die Umgestaltung des Arbeitsplatzes eingesetzt werden müssen, sowie die zur Verfügung stehenden Stellenkontingente gegenüber dem Nutzen des Arbeitsplatzes unverhältnismässig
+sind.
+3
+Der Übertritt auf einen inklusiven Arbeitsplatz erfordert eine Funktionsänderung.
+4
+Die Finanzierung des inklusiven Arbeitsplatzes erfolgt zulasten des Budgets
+derjenigen Anstellungsbehörde, welche den Arbeitsplatz zur Verfügung stellt.
+5
+Inklusive Arbeitsplätze können auch für die Anstellung von neuen Mitarbeitenden mit Behinderungen beantragt werden.
+§ 15c * Dauer des Arbeitsvertrags für einen inklusiven Arbeitsplatz
+1
+Der erstmalige Arbeitsvertrag für einen inklusiven Arbeitsplatz erfolgt befristet
+auf maximal 24 Monate.
+2
+Nach Ablauf der Befristung entscheidet die Anstellungsbehörde, bei der der
+Arbeitsplatz angesiedelt ist, ob das Arbeitsverhältnis durch einen unbefristeten
+Arbeitsvertrag weitergeführt oder beendet wird. In begründeten Fällen kann die
+Befristung um weitere maximal 24 Monate verlängert werden.
+3
+Die Weiterführung des Arbeitsverhältnisses erfolgt in der Regel auf einem inklusiven Arbeitsplatz. Die Anstellung auf einer regulären Planstelle kann jederzeit erfolgen.
 1.4 Beendigung
 § 16
 Kündigung
 1
 Die von der Anstellungsbehörde in Form einer Verfügung ergehende Kündigung ist mit eingeschriebenem Brief zuzustellen oder gegen schriftliche Erhaltsbestätigung zu übergeben.
+* Änderungstabellen am Schluss des Erlasses
+
+GS 33.1471
+
+150.11
+
+8
+
 § 17 *
 Fristlose Kündigung
 1
@@ -298,14 +359,6 @@ Das Personalamt ist vor der fristlosen Kündigung anzuhören.
 Beendigung im gegenseitigen Einvernehmen
 1
 Die Beendigung im gegenseitigen Einvernehmen erfolgt in schriftlicher Form.
-* Änderungstabellen am Schluss des Erlasses
-
-GS 33.1471
-
-150.11
-
-7
-
 § 19
 Arbeitsunfähigkeit infolge Invalidität
 1
@@ -317,7 +370,7 @@ der Anstellungsbehörde durch die Bildungs-, Kultur- und Sportdirektion. *
 3
 ... *
 4
-Das Personalamt ist von der Einleitung der Invalidisierung zu unterrichten.
+…*
 § 20
 Befristeter Arbeitsvertrag
 1
@@ -345,19 +398,19 @@ der Stelleninhalt. Die Richtlinien des Personalamtes für die Berechnung des
 beruflichen und ausserberuflichen Erfahrungsanteils sind verbindlich.
 3
 Das Lohnband ermittelt sich aus der für die Stelle zutreffenden Modellumschreibung bzw. Richtposition. *
-4
-Die Modellumschreibung bzw. Richtposition ist dann zutreffend, wenn die
-Stellenanforderungen die Anforderungen aller tiefer eingereihten Modellumschreibungen niveaumässig überschreiten und mit den Anforderungen der entsprechenden Modellumschreibungen übereinstimmen. *
-5
-Für die Ermittlung der Anforderungen aus dem Stelleninhalt wird auf die tatsächlich wahrgenommenen Aufgaben abgestellt, die zum langfristigen Stellenauftrag zählen und einen massgeblichen Anteil an der Gesamtaufgabe ausmachen. *
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 33.1471
 
 150.11
 
-8
+9
+
+Die Modellumschreibung bzw. Richtposition ist dann zutreffend, wenn die
+Stellenanforderungen die Anforderungen aller tiefer eingereihten Modellumschreibungen niveaumässig überschreiten und mit den Anforderungen der entsprechenden Modellumschreibungen übereinstimmen. *
+5
+Für die Ermittlung der Anforderungen aus dem Stelleninhalt wird auf die tatsächlich wahrgenommenen Aufgaben abgestellt, die zum langfristigen Stellenauftrag zählen und einen massgeblichen Anteil an der Gesamtaufgabe ausmachen. *
+4
 
 § 23
 Funktionsbezogene Zulagen
@@ -389,14 +442,6 @@ a.
 Dem Elternteil mit dem höheren, vertraglichen Arbeitspensum wird die Erziehungszulage anhand seines Pensums und Lohnansatzes ausbezahlt;
 b.
 die allfällige Differenz zu einem 100-%-Pensum wird dem 2. Elternteil anhand dessen Pensums und Lohnansatzes ausbezahlt.
-§ 26
-Einreihung in ein anderes Lohnband *
-1
-Für eine Einreihung in ein anderes Lohnband infolge einer Änderung der
-Funktion ist die Anstellungsbehörde, für Mitarbeitende der öffentlichen Schulen
-des Kantons und der Gemeinden gemäss § 1 Abs. 1 Bst. b die Bildungs-, Kultur- und Sportdirektion zuständig. *
-2
-Eine Einreihung in ein anderes Lohnband innerhalb der Probezeit ist nicht zulässig. *
 
 2) SGS 150.1
 
@@ -406,8 +451,16 @@ GS 33.1471
 
 150.11
 
-9
+10
 
+§ 26
+Einreihung in ein anderes Lohnband *
+1
+Für eine Einreihung in ein anderes Lohnband infolge einer Änderung der
+Funktion ist die Anstellungsbehörde, für Mitarbeitende der öffentlichen Schulen
+des Kantons und der Gemeinden gemäss § 1 Abs. 1 Bst. b die Bildungs-, Kultur- und Sportdirektion zuständig. *
+2
+Eine Einreihung in ein anderes Lohnband innerhalb der Probezeit ist nicht zulässig. *
 § 26a * Generelle Lohnentwicklung
 1
 Wird ein Teuerungsausgleich durch den Landrat gewährt, werden neben der
@@ -443,6 +496,14 @@ Das Nähere regelt die Richtlinie des Personalamts. *
 
 …
 
+* Änderungstabellen am Schluss des Erlasses
+
+GS 33.1471
+
+11
+
+150.11
+
 § 27b * Lohnsteuerungsmatrizen
 1
 Der Regierungsrat beschliesst auf Antrag des Personalamts jährlich je eine
@@ -457,14 +518,6 @@ d.
 Sicherheitsdirektion;
 e.
 Bildungs-, Kultur- und Sportdirektion;
-* Änderungstabellen am Schluss des Erlasses
-
-GS 33.1471
-
-10
-
-150.11
-
 f.
 Kindergarten- und Primarschulen;
 g.
@@ -508,33 +561,34 @@ Für neue Funktionen oder Funktionen, die eine massgebliche Veränderung
 erfahren haben, überprüft die Anstellungsbehörde, bei Mitarbeitenden der öffentlichen Schulen des Kantons und der Gemeinden gemäss § 1 Abs. 1 Bst. b
 auf Antrag der Anstellungsbehörde die Bildungs-, Kultur- und Sportdirektion,
 die Einreihung. Sie berichtet dem Personalamt über Einreihungen in ein anderes Lohnband. *
-2
-Auf Antrag der Anstellungsbehörde überprüft das Personalamt die Einreihung
-einer neuen oder geänderten Funktion und erstellt einen schriftlichen Bericht.
-Grundlage hierzu sind mindestens der Einreihungsplan, die Modellumschreibungen und der Fragebogen zur Stellenanalyse. *
-3
-Der Bericht des Personalamtes hat einen begründeten Einreihungsentscheid
-zu enthalten.
-§ 29
 
-Übernahme einer neuen Funktion oder Änderung der Anstellungsbehörde
-1
-Die Übernahme einer anderen Funktion oder der Wechsel der Anstellungsbehörde bedingt in der Regel den Abschluss eines neuen Arbeitsvertrags. *
 * Änderungstabellen am Schluss des Erlasses
 
 GS 33.1471
 
 150.11
 
-11
+12
 
+Auf Antrag der Anstellungsbehörde überprüft das Personalamt die Einreihung
+einer neuen oder geänderten Funktion und erstellt einen schriftlichen Bericht.
+Grundlage hierzu sind mindestens der Einreihungsplan, die Modellumschreibungen und der Fragebogen zur Stellenanalyse. *
+3
+Der Bericht des Personalamtes hat einen begründeten Einreihungsentscheid
+zu enthalten.
+2
+
+§ 29
+
+Übernahme einer neuen Funktion oder Änderung der Anstellungsbehörde
+1
+Die Übernahme einer anderen Funktion oder der Wechsel der Anstellungsbehörde bedingt in der Regel den Abschluss eines neuen Arbeitsvertrags. *
+2
 Mit Inkrafttreten der neuen Führungsstrukturen an den öffentlichen Schulen
 des Kantons und der Gemeinden werden die Arbeitsverhältnisse mit vom
 Schulrat angestellten Mitarbeitenden vorbehältlich von regulären Austritten von
 der neuen Anstellungsbehörde weitergeführt (§§ 111a Abs. 1 und 111b Abs. 6
 Bildungsgesetz3) gemäss Änderungen des Bildungsgesetzes vom 15. September 2022). *
-2
-
 § 30 *
 Statistische Aufbereitung und Controlling
 1
@@ -558,26 +612,25 @@ Kompetenzen
 Das Personalamt verkehrt mit den Anstellungsbehörden direkt.
 2
 Das Personalamt kann gegenüber den dezentralen Personalstellen Richtlinien zur Handhabung des Personalrechts erlassen.
-3
-Für die Besetzung von offenen Stellen durch Mitarbeitende, denen aufgrund
-von § 19 Abs. 3 Bst. b des Gesetzes4) gekündigt worden ist oder werden müsste, steht dem Personalamt ein Mitspracherecht zu.
-1.8 Meldung von Missständen *
-§ 32a * Definition
-1
-Ein Missstand liegt vor, wenn gegen rechtliche Bestimmungen oder gegen
-das öffentliche Interesse verstossen wird.
-
 3) SGS 640
-4) SGS 150
 
 * Änderungstabellen am Schluss des Erlasses
 
 GS 33.1471
 
-12
+13
 
 150.11
 
+Für die Besetzung von offenen Stellen durch Mitarbeitende, denen aufgrund
+von § 19 Abs. 3 Bst. b des Gesetzes4) gekündigt worden ist oder werden müsste, steht dem Personalamt ein Mitspracherecht zu.
+3
+
+1.8 Meldung von Missständen *
+§ 32a * Definition
+1
+Ein Missstand liegt vor, wenn gegen rechtliche Bestimmungen oder gegen
+das öffentliche Interesse verstossen wird.
 § 32b * Verfahren
 1
 Das Verfahren richtet sich nach den Bestimmungen der §§ 8–11 des Gesetzes vom 23. Juni 19885) über den Ombudsman.
@@ -602,27 +655,31 @@ Wer aufgrund einer zulässigen Meldung von einer Benachteiligung betroffen
 ist, kann an den Ombudsman gelangen oder direkt bei der Anstellungsbehörde
 beantragen, diese zu beseitigen.
 
-2 Ausbildung; Personalentwicklung
-2.1 Ausbildung
-§ 33 *
-Zuständigkeit
-1
-Das Personalamt koordiniert die Ausbildung bei den handwerklich-technischen und den kaufmännischen Berufen. Das Kantonsgericht und die besonderen Behörden wirken je in ihrem Bereich mit.
-2.2 Personalentwicklung
-§ 34
-Grundsatz
-1
-Der Kanton unterstützt und fördert die Personalentwicklung seiner Mitarbeiterinnen und Mitarbeiter im Rahmen seiner Bedürfnisse. *
+4) SGS 150
 5) SGS 160
 
 * Änderungstabellen am Schluss des Erlasses
 
 GS 33.1471
 
-13
+14
 
 150.11
 
+2 Ausbildung; Personalentwicklung
+2.1 Ausbildung
+§ 33 *
+Zuständigkeit
+1
+Das Personalamt koordiniert die Ausbildung bei den handwerklich-technischen und den kaufmännischen Berufen. Das Kantonsgericht und die besonderen Behörden wirken je in ihrem Bereich mit.
+2
+Für die Ausbildung von Menschen mit Behinderungen kann mit anderen Institutionen zusammengearbeitet werden. *
+2.2 Personalentwicklung
+§ 34
+Grundsatz
+1
+Der Kanton unterstützt und fördert die Personalentwicklung seiner Mitarbeiterinnen und Mitarbeiter im Rahmen seiner Bedürfnisse. *
+2
 Er sorgt dafür, dass die Mitarbeiterinnen und Mitarbeiter in ihren bisherigen
 oder zukünftigen Tätigkeitsbereichen unabhängig vom Beschäftigungsgrad
 über das zur Ausübung ihrer Funktion erforderliche Wissen sowie über die zur
@@ -637,8 +694,6 @@ und Führungskräfte sowie individuelle Coachings an. *
 Spezielle Regelungen für die Mitarbeitenden der öffentlichen Schulen des
 Kantons und der Gemeinden gemäss § 1 Abs. 1 Bst. b, die Gerichte, die
 Staatsanwaltschaft, die Jugendanwaltschaft und die Polizei bleiben vorbehalten. *
-2
-
 § 35
 Definitionen
 1
@@ -648,6 +703,15 @@ notwendig sind. *
 …*
 3
 …*
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 33.1471
+
+15
+
+150.11
+
 § 36
 Personalentwicklungsmassnahmen *
 1
@@ -660,22 +724,12 @@ e. * externe Stages;
 f. * Projektarbeit;
 g. * Erweiterung des Tätigkeitsfelds durch Job Enrichment, Job Enlargement
 oder Job Rotation;
-*
-h.
-interne Stages;
+h. * interne Stages;
 i. * E-Learning und Blended Learning.
 2
 Personalentwicklungsmassnahmen können angeordnet oder nicht angeordnet sein. *
 3
 …*
-* Änderungstabellen am Schluss des Erlasses
-
-GS 33.1471
-
-150.11
-
-14
-
 § 37
 Personalentwicklungsmassnahmen des Personalamts *
 1
@@ -695,7 +749,15 @@ Das Personalamt verwaltet das Budget der von ihr bereitgestellten Personalentwic
 1
 Die Anstellungsbehörden können weitere bedarfsgerechte Personalentwicklungsmassnahmen bereitstellen, welche Führungskräfte und Mitarbeitende in
 ihrer beruflichen oder persönlichen Entwicklung fördern.
-2
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 33.1471
+
+150.11
+
+16
+
 Die Personalentwicklungsmassnahmen der Anstellungsbehörden umfassen
 insbesondere:
 a.
@@ -718,19 +780,13 @@ den Anstellungsbehörden vorgenommen.
 Die Anstellungsbehörden, für Mitarbeitende der öffentlichen Schulen des
 Kantons die Bildungs-, Kultur- und Sportdirektion, budgetieren die Kosten der
 von ihnen bereitgestellten Personalentwicklungsmassnahmen. Für Lehrpersonen der öffentlichen Schulen der Gemeinden budgetiert die Bildungs-, Kulturund Sportdirektion die von ihr angeordneten Personalentwicklungsmassnahmen. *
+2
+
 § 38
 1
 …*
 
 Pflicht zur Fortbildung
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 33.1471
-
-15
-
-150.11
 
 § 39
 Angeordnete Personalentwicklungsmassnahmen *
@@ -749,6 +805,15 @@ Die Verpflichtung der Lehrpersonen aller Schulstufen zur Personalentwicklung wä
 5
 Der Kanton trägt die Kosten für die von ihm angeordneten Personalentwicklungsmassnahmen der Mitarbeitenden sowie der Inhaberinnen und Inhaber
 kantonaler Nebenämter. *
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 33.1471
+
+17
+
+150.11
+
 § 40
 Nicht angeordnete Personalentwicklungsmassnahmen *
 1
@@ -771,19 +836,11 @@ Inhaberinnen und Inhaber kantonaler Nebenämter
 Entsteht den Inhaberinnen und Inhabern von kantonalen Nebenämtern durch
 den Besuch von angeordneten Personalentwicklungsmassnahmen ein Verdienstausfall, so haben sie Anspruch auf ein Taggeld in der Höhe der für das
 Nebenamt entrichteten Vergütung. *
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 33.1471
-
-16
-
-150.11
-
 § 42
 Pflichten
 1
-…*
+*
+…
 1bis
 Die Mitarbeitenden sind verpflichtet, an Personalentwicklungsmassnahmen
 teilzunehmen, wenn diese angeordnet sind oder wenn diese nicht angeordnet
@@ -800,6 +857,15 @@ Mitarbeiterinnen und Mitarbeiter, die eine nicht angeordnete, vom Arbeitgeber
 mit weniger als CHF 7‘000.– unterstützte Personalentwicklungsmassnahme
 ohne sachlichen Grund definitiv nicht bestehen, haben einen angemessenen
 Anteil der entstandenen Kosten zurückzuerstatten. *
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 33.1471
+
+18
+
+150.11
+
 § 43 *
 Erfolgskontrolle
 1
@@ -827,14 +893,7 @@ CHF 7‘000.– oder mehr, ist eine Arbeits- und Rückzahlungsverpflichtung abzu
 1
 Mit der Arbeitsverpflichtung bindet sich die Mitarbeiterin oder der Mitarbeiter
 während maximal 3 Jahren nach Beendigung der Weiterbildung im Arbeitsverhältnis mit dem Kanton zu verbleiben.
-* Änderungstabellen am Schluss des Erlasses
-
-GS 33.1471
-
-17
-
-150.11
-
+2
 Die Arbeitsverpflichtung berechnet sich entsprechend der Höhe der Unterstützung wie folgt:
 a.
 ab CHF 7'000.–
@@ -851,20 +910,29 @@ h. ab der letzten Prüfung oder bei fehlender Prüfung ab dem letzten Kurstag
 der Weiterbildung.
 4
 Weiterbildungen, die aus mehreren Modulen bestehen, gelten als 1 Weiterbildung.
-2
-
 § 44b * Rückzahlungsverpflichtung
 1
 Vorzeitige Kündigung durch die Mitarbeiterin oder den Mitarbeiter sowie die
 Auflösung des Arbeitsverhältnisses durch die Anstellungsbehörde aus Gründen, die bei der Mitarbeiterin oder dem Mitarbeiter liegen, wie insbesondere
 gemäss § 19 Abs. 3 Bst. c, d und e oder § 20 des Personalgesetzes6) bewirken
 eine Rückzahlungspflicht, wenn es sich nicht um einen direkten kantonsinternen Wechsel handelt.
-2
+6) SGS 150
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 33.1471
+
+19
+
+150.11
+
 Der rückzahlbare Betrag ermittelt sich aus dem gesamten Unterstützungsbetrag, welcher für die Weiterbildung zur Verfügung gestellt worden ist, abzüglich
 eines allfälligen pro-rata-Anteils für jeden abgeschlossenen Monat der Verpflichtungszeit.
 3
 In Härtefällen kann die Anstellungsbehörde, bei Lehrpersonen und Mitarbeitenden im pädagogischen Bereich die Bildungs-, Kultur- und Sportdirektion für
 die von ihr getragenen Personalentwicklungsmassnahmen, auf eine Rückforderung ganz oder teilweise verzichten. *
+2
+
 § 44c * Weiterbildungsvereinbarung
 1
 Die Arbeits- und Rückzahlungsverpflichtung ist mittels einer vom Personalamt
@@ -878,17 +946,6 @@ a.
 finanzielle Beiträge und/oder
 b.
 zur Verfügung gestellte Arbeitszeit, zum Lohnansatz im Zeitpunkt des Abschlusses der Weiterbildungsvereinbarung.
-
-6) SGS 150
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 33.1471
-
-18
-
-150.11
-
 § 45 *
 Statistische Aufbereitung
 1
@@ -908,7 +965,15 @@ Mindestens 10 Arbeitstage der jährlich zustehenden Ferien sind zusammenhängend
 Ferien sind im laufenden Kalenderjahr zu beziehen. Ein allfälliger Restferienanspruch ist in der Regel innerhalb des 1. Quartals des Folgejahres zu beziehen. Über Ausnahmen entscheidet die Anstellungsbehörde.
 3
 Die Ferientage sind vor Beendigung des Arbeitsverhältnisses zu beziehen.
-4
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 33.1471
+
+20
+
+150.11
+
 Ist der Ferienbezug aus betrieblichen oder anderen wichtigen Gründen nicht
 vor Beendigung des Arbeitsverhältnisses möglich, so kann die Anstellungsbehörde eine Entschädigung für nicht bezogene Ferientage gewähren. Berechnungsgrundlage für die Auszahlung ist das Jahresgehalt exklusive aller Zulagen.
 5
@@ -916,6 +981,7 @@ Haben Mitarbeiterinnen und Mitarbeiter mehr Ferien bezogen, als ihnen zustehen, 
 Kürzung des Ferienanspruchs im folgenden Kalenderjahr.
 6
 Die Anstellungsbehörde kontrolliert den Ferienbezug.
+4
 
 4 Bezahlter und unbezahlter Urlaub
 4.1 Allgemeines
@@ -925,15 +991,6 @@ Grundsatz
 Jeder Urlaub bedarf einer Bewilligung.
 2
 Auf die Bedürfnisse des Betriebs oder der Schule ist Rücksicht zu nehmen.
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 33.1471
-
-19
-
-150.11
-
 4.2 Bezahlter Kurzurlaub
 § 48
 Anspruch
@@ -946,9 +1003,7 @@ Hochzeit:
 eigene Hochzeit (inkl. Wohnungsbezug): 3 Arbeitstage;
 2.
 Hochzeiten in eigener Familie: 1 Arbeitstag;
-bis *
-a.
-Eintragung der Partnerschaft:
+a.bis * Eintragung der Partnerschaft:
 1.
 Eintragung der eigenen Partnerschaft (inkl. Wohnungsbezug): 3
 Arbeitstage;
@@ -959,9 +1014,21 @@ c. * private Absenzen:
 1. * für die notwendige Betreuung von Familienangehörigen oder von im
 gleichen Haushalt lebenden Personen: maximal 5 Arbeitstage pro
 Fall, maximal aber 10 Arbeitstage pro Kalenderjahr;
-2. * für die notwendige Begleitung von Familienangehörigen oder von im
+*
+2.
+für die notwendige Begleitung von Familienangehörigen oder von im
 gleichen Haushalt lebenden Personen zur Ärztin bzw. zum Arzt: effektiv benötigte Zeit, maximal aber ein halber Arbeitstag pro Besuch;
-3. * für die Begleitung der eigenen Kinder am 1. Tag des Kindergartens
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 33.1471
+
+150.11
+
+21
+3. *
+
+für die Begleitung der eigenen Kinder am 1. Tag des Kindergartens
 und am 1. Schultag der Primarschule: effektiv benötigte Zeit, maximal aber ein halber Arbeitstag.
 d.
 Todesfall / Beerdigung: Todesfall in der eigenen Familie oder Tod einer
@@ -979,20 +1046,13 @@ Untersuchung, Inspektion, Entlassung aus der Dienstpflicht: 1 Arbeitstag;
 h.
 kulturelle und sportliche Anlässe: Teilnahme an Anlässen von gesamtschweizerischer Bedeutung als Aktive oder Chargierte: insgesamt 2
 Arbeitstage jährlich;
-i. * ...
+*
+i.
+...
 k.
 Dienstjubiläum: ab dem 25-jährigen Dienstjubiläum im Sinne von § 46
 des Personaldekrets vom 8. Juni 20007): 1 Arbeitstag.
-7) SGS 150.1
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 33.1471
-
-20
-
-150.11
-
+2
 Soweit das Ereignis gemäss Abs. 1 Bst. a–i in die Ferien, auf Frei- oder Feiertage fällt, besteht kein Anspruch auf Nachholung des Urlaubs. Der Kurzurlaub gemäss Bst. k ist innerhalb 1 Jahres nachholbar.
 3
 Für Bewilligungen dieser Kurzurlaube sind die direkten Vorgesetzten zuständig. *
@@ -1002,8 +1062,6 @@ Ehegattin bzw. der Ehegatte, die eingetragene Partnerin bzw. der eingetragene
 Partner, die Person, mit welcher eine Lebensgemeinschaft geführt wird, die Eltern, die Schwiegereltern, die Grosseltern, die Geschwister sowie die Kinder
 der Ehegattin bzw. des Ehegatten, der eingetragenen Partnerin bzw. des eingetragenen Partners und der Person, mit welcher eine Lebensgemeinschaft
 geführt wird. *
-2
-
 § 49
 Weiterer bezahlter Kurzurlaub
 1
@@ -1014,6 +1072,17 @@ Regel bis zu 15 Arbeitstage pro Kalenderjahr nicht überschritten werden
 sollten;
 b.
 Teilnahme an Berufs- und höheren Fachprüfungen als Expertin oder Experte: bis zu 5 Arbeitstage pro Kalenderjahr.
+
+7) SGS 150.1
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 33.1471
+
+22
+
+150.11
+
 4.3 Bezahlter Urlaub
 § 50
 
@@ -1032,22 +1101,15 @@ Kalenderjahres;
 b.
 der Regierungsrat, die Vorsteherinnen bzw. die Vorsteher der besonderen Behörden, und die Geschäftsleitung des Kantonsgerichts für Urlaub
 von mehr als 1 Monat;
-c. * bei Mitarbeitenden der kommunalen Schulen gemäss § 1 Abs. 1 Bst. b
+*
+c.
+bei Mitarbeitenden der kommunalen Schulen gemäss § 1 Abs. 1 Bst. b
 auf Antrag der Anstellungsbehörde der Gemeinderat;
-* Änderungstabellen am Schluss des Erlasses
-
-GS 33.1471
-
-21
-
-150.11
-
-d. *
-
+*
+d.
 bei Mitarbeitenden der kantonalen Schulen gemäss § 1 Abs. 1 Bst. b auf
 Antrag der Anstellungsbehörde die zuständige Dienststelle der Bildungs-,
 Kultur- und Sportdirektion im Rahmen des budgetierten Urlaubskontingents.
-
 § 50a * Bezahlter Betreuungsurlaub
 1
 Mitarbeitende, die Anspruch auf eine Betreuungsentschädigung nach den
@@ -1063,8 +1125,19 @@ Sind beide Eltern erwerbstätig, so hat jeder Elternteil Anspruch auf Betreuungs
 4
 Die Mitarbeitenden informieren ihre Vorgesetzten unverzüglich über die Modalitäten des Urlaubsbezugs sowie über Änderungen. Der Urlaub kann am
 Stück oder tageweise bezogen werden.
-5
+8) SR 834.1
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 33.1471
+
+23
+
+150.11
+
 Während der Dauer der Lohnfortzahlung fällt die Erwerbsausfallentschädigung des Bundes an den Arbeitgeber.
+5
+
 § 51 *
 Arbeits- und Rückzahlungsverpflichtung bei bezahltem Urlaub *
 1
@@ -1084,18 +1157,7 @@ Rückerstattungspflicht.
 4
 Der rückzahlbare Betrag ermittelt sich aus dem Nettolohn für die bezahlte
 Arbeitszeit abzüglich CHF 3'000.–.
-
-8) SR 834.1
-9) SGS 150
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 33.1471
-
-22
-
-150.11
-
+5
 Die Rückzahlung des CHF 3'000.– übersteigenden Teils der gesamten vom
 Kanton übernommenen Kosten beträgt bei Auflösung des Arbeitsverhältnisses
 je nach Nutzen, den der Arbeitgeber aus dem bezahlten Urlaub ziehen kann:
@@ -1114,15 +1176,23 @@ Der konkrete Umfang der Arbeitsverpflichtung ist zwischen der Anstellungsbehörd
 In Härtefällen kann die Anstellungsbehörde, bei Mitarbeitenden der kommunalen Schulen gemäss § 1 Abs. 1 Bst. b auf Antrag der Anstellungsbehörde
 der Gemeinderat und bei Mitarbeitenden der kantonalen Schulen gemäss
 § 1 Abs. 1 Bst. b auf Antrag der Anstellungsbehörde die zuständige Dienststelle der Bildungs-, Kultur- und Sportdirektion, ganz oder teilweise auf eine Rückforderung verzichten. *
-5
-
 4.4 Unbezahlter Urlaub
 § 52
 Unbezahlter Urlaub
 1
 Die Anstellungsbehörde kann Mitarbeiterinnen und Mitarbeitern sowie Inhaberinnen und Inhabern kantonaler Nebenämter unbezahlten Urlaub bis zu
 2 Jahren bewilligen.
-2
+
+9) SGS 150
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 33.1471
+
+24
+
+150.11
+
 Zuständig für die Bewilligung unbezahlten Urlaubs ist die Anstellungsbehörde. *
 3
 Die Leistung von Prämien für die Versicherungen im Zusammenhang mit der
@@ -1132,6 +1202,7 @@ Abs. 4. *
 Bei unbezahltem Urlaub bis zu 1 Monat beteiligt sich der Arbeitgeber im bisherigen Umfang an den Beiträgen an die Basellandschaftliche Pensionskasse.
 Bei längerem unbezahltem Urlaub gilt für die ganze Urlaubsdauer
 Abs. 3 Satz 1. *
+2
 
 5 Nebenbeschäftigungen
 § 53
@@ -1141,15 +1212,6 @@ Entgeltliche Nebenbeschäftigungen sind Tätigkeiten, die nicht zum Arbeitsverh�
 2
 Der Begriff Entgelt umfasst alle geldwerten Leistungen, welche die Auslagen
 überschreiten und nicht von geringem Wert sind.
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 33.1471
-
-23
-
-150.11
-
 § 54
 Erteilung der Bewilligung
 1
@@ -1169,13 +1231,22 @@ Erteilung der Bewilligung
 1
 Mitarbeitende haben Gesuche um Ausübung eines öffentlichen Amtes vor der
 Übernahme bei der Anstellungsbehörde einzureichen. Findet ein Nominationsverfahren statt, ist das grundsätzliche Einverständnis nach Möglichkeit vorgängig einzuholen.
-2
+* Änderungstabellen am Schluss des Erlasses
+
+GS 33.1471
+
+25
+
+150.11
+
 Führt die Ausübung eines öffentlichen Amtes dazu, dass die Mitarbeitenden
 den betrieblichen Erfordernissen nicht mehr im geforderten Mass nachkommen, ist die Bewilligung, nachdem sich die Leistung oder das Verhalten nach
 Ansetzung einer schriftlichen Verwarnung nicht verbessert hat, zu widerrufen
 oder zu beschränken.
 3
 Werden zur Ausübung des öffentlichen Amtes Einrichtungen der Anstellungsbehörde in Anspruch genommen, kann diese hierfür eine kostendeckende Entschädigung verlangen.
+2
+
 § 55a * Unvereinbarkeit mit Gemeindeämtern
 1
 Mitarbeiterinnen und Mitarbeiter des Kantons können nicht in Gemeindebehörden oder Kontrollorganen Einsitz nehmen, wenn deren Aufgaben mit den
@@ -1184,38 +1255,26 @@ a.
 Gemeinderat:
 1.
 die Generalsekretärin oder der Generalsekretär der Finanz- und Kirchendirektion,
-*
-2.
-die Leiterin oder der Leiter des Fachbereichs Gemeinden der Finanz- und Kirchendirektion;
-*
-3.
-…
+2. * die Leiterin oder der Leiter des Fachbereichs Gemeinden der Finanz- und Kirchendirektion;
+3. * …
 4. * …
-* Änderungstabellen am Schluss des Erlasses
-
-GS 33.1471
-
-24
-
-150.11
-
-b. *
-
+*
+b.
 Schulräte der kommunalen Schulen:
 1.
 die Generalsekretärin oder der Generalsekretär der Bildungs-, Kultur- und Sportdirektion,
 2. * die Mitglieder der Dienststellenleitung und der Hauptabteilungsleitungen des Amts für Volksschulen;
+c.
 Sozialhilfebehörde:
 1.
 die Vorsteherin oder der Vorsteher des Kantonalen Sozialamts,
-*
-2.
-die Leiterin oder der Leiter der Abteilung Sozialhilfe und Asyl;
-Kindes- und Erwachsenenschutzbehörde:
+2. * die Leiterin oder der Leiter der Abteilung Sozialhilfe und Asyl;
+d. * Kindes- und Erwachsenenschutzbehörde:
 1.
 die Generalsekretärin oder der Generalsekretär der Sicherheitsdirektion,
 2.
 die Leiterin oder der Leiter des Bereichs Zivilrecht der Sicherheitsdirektion;
+e.
 Baubewilligungsbehörde:
 1.
 die Generalsekretärin oder der Generalsekretär der Bau- und Umweltschutzdirektion,
@@ -1223,6 +1282,17 @@ die Generalsekretärin oder der Generalsekretär der Bau- und Umweltschutzdirekt
 die Vorsteherin oder der Vorsteher des Bauinspektorats,
 3.
 die Leiterinnen und Leiter der Bauabteilungen;
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 33.1471
+
+26
+
+150.11
+
+f.
+
 Rechnungsprüfungskommission:
 1. * die Generalsekretärin oder der Generalsekretär der Finanz- und Kirchendirektion;
 2. * …
@@ -1232,40 +1302,16 @@ Geschäftsprüfungskommission:
 die Generalsekretärin oder der Generalsekretär der Finanz- und Kirchendirektion,
 2. * die Leiterin oder der Leiter des Fachbereichs Gemeinden der Finanz- und Kirchendirektion.
 
-c.
-
-d. *
-
-e.
-
-f.
-
 g.
 
-7 Geschützte Arbeitsplätze
+7…*
 § 56 *
-Integrative Arbeitsplätze
-1
-Der Kanton stellt eine bestimmte Anzahl Arbeitsplätze für Personen zur Verfügung, die aus gesundheitlichen Gründen in ihrer Leistungsfähigkeit eingeschränkt sind.
-2
-Die Finanzierung erfolgt über das Budget des Personalamtes. Das Personalamt kann einen der Leistungsfähigkeit des oder der Mitarbeitenden entsprechenden Betrag dem sie oder ihn beschäftigenden Betrieb belasten.
-* Änderungstabellen am Schluss des Erlasses
 
-GS 33.1471
-
-25
-
-150.11
-
-Die Anstellung erfolgt befristet auf maximal 2 Jahre. Im Anschluss daran entscheidet das Personalamt unter Berücksichtigung aller Umstände über den Abschluss eines neuen Arbeitsvertrags.
-3
+…
 
 § 57 *
-Folgen der Teilinvalidisierung bei Mitarbeitenden
-1
-Wird eine Mitarbeiterin oder ein Mitarbeiter teilinvalid und ist sie oder er deswegen in der Leistungsfähigkeit eingeschränkt, kann auf Antrag der Anstellungsbehörde ein Übertritt in einen integrativen Arbeitsplatz erfolgen.
-2
-Der Übertritt in einen integrativen Arbeitsplatz erfordert eine Funktionsänderung.
+
+…
 
 8 Übergangs- und Schlussbestimmungen
 § 57a * Übergangsbestimmung zur Änderung vom 20. März 2018
@@ -1285,27 +1331,26 @@ Zusammensetzung
 1
 Die Kommission setzt sich aus 4 vom Regierungsrat und 4 von der Arbeitsgemeinschaft Basellandschaftlicher Personalverbände bestimmten Mitgliedern
 zusammen.
-2
-Das Präsidium der Kommission wird vom Regierungsrat aus der Mitte der
-Kommissionsmitglieder bestimmt. Im Übrigen konstituiert sich die Kommission
-selbst.
-§ 59
-Aufgabe der Kommission
-1
-Die Kommission prüft Beschwerden, die dem Regierungsrat infolge der Überführung vom alten ins neue Lohnsystem vorliegen.
-
 * Änderungstabellen am Schluss des Erlasses
 
 GS 33.1471
 
-26
+27
 
 150.11
 
-Die Kommission stellt dem Regierungsrat Antrag, die Beschwerde ganz oder
-teilweise gutzuheissen oder sie abzulehnen. Die Mitarbeiterin oder der Mitarbeiter wird über den Antrag der Kommission schriftlich informiert.
+Das Präsidium der Kommission wird vom Regierungsrat aus der Mitte der
+Kommissionsmitglieder bestimmt. Im Übrigen konstituiert sich die Kommission
+selbst.
 2
 
+§ 59
+Aufgabe der Kommission
+1
+Die Kommission prüft Beschwerden, die dem Regierungsrat infolge der Überführung vom alten ins neue Lohnsystem vorliegen.
+2
+Die Kommission stellt dem Regierungsrat Antrag, die Beschwerde ganz oder
+teilweise gutzuheissen oder sie abzulehnen. Die Mitarbeiterin oder der Mitarbeiter wird über den Antrag der Kommission schriftlich informiert.
 § 60
 Verfahren
 1
@@ -1337,15 +1382,33 @@ Aufhebung bisherigen Rechts
 Es werden aufgehoben:
 a.
 Die Verordnung vom 17. März 1998 10) zum Gesetz über die Arbeitsverhältnisse der Mitarbeiterinnen und Mitarbeiter des Kantons (Personalverordnung);
+
+10) GS 33.56
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 33.1471
+
+28
+
+150.11
+
 b.
+
 Reglement vom 22. Januar 197411) über die Vergütung für die gleichzeitige Verwendung in verschiedenen Stellen und für die Stellvertretung;
-c.
 Regierungsratsverordnung vom 7. Februar 197812) über die Lohnzahlung
 bei Teilinvalidität;
-d.
 Regierungsratsbeschluss vom 17. November 196413) betreffend die Abgabe einer Wappenscheibe an Beamte und Lehrer für langjährig geleistete
 Dienste.
-10) GS 33.56
+
+c.
+d.
+
+§ 64
+Inkrafttreten
+1
+Diese Verordnung tritt am 1. Januar 2001 in Kraft.
+
 11) GS 25.357
 12) GS 26.693
 13) GS 22.727
@@ -1354,22 +1417,9 @@ Dienste.
 
 GS 33.1471
 
-27
-
 150.11
 
-§ 64
-Inkrafttreten
-1
-Diese Verordnung tritt am 1. Januar 2001 in Kraft.
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 33.1471
-
-150.11
-
-28
+29
 
 Änderungstabelle - Nach Beschlussdatum
 Beschlussdatum
@@ -1768,7 +1818,7 @@ GS 33.1471
 
 150.11
 
-29
+30
 Beschlussdatum
 
 Inkraft seit
@@ -2195,7 +2245,7 @@ GS 33.1471
 
 150.11
 
-30
+31
 Beschlussdatum
 
 Inkraft seit
@@ -2622,7 +2672,7 @@ GS 33.1471
 
 150.11
 
-31
+32
 Beschlussdatum
 
 Inkraft seit
@@ -3049,7 +3099,7 @@ GS 33.1471
 
 150.11
 
-32
+33
 Beschlussdatum
 
 Inkraft seit
@@ -3476,7 +3526,7 @@ GS 33.1471
 
 150.11
 
-33
+34
 Beschlussdatum
 
 Inkraft seit
@@ -3903,7 +3953,7 @@ GS 33.1471
 
 150.11
 
-34
+35
 Beschlussdatum
 
 Inkraft seit
@@ -4104,13 +4154,143 @@ Inhalt geändert
 
 GS 2025.070
 
+24.03.2026
+
+01.04.2026
+
+§ 2 Abs. 3
+
+aufgehoben
+
+2026.016
+
+24.03.2026
+
+01.04.2026
+
+§ 6 Abs. 1, Bst. c.
+
+geändert
+
+2026.016
+
+24.03.2026
+
+01.04.2026
+
+§ 6 Abs. 1, Bst. d.
+
+eingefügt
+
+2026.016
+
+24.03.2026
+
+01.04.2026
+
+§ 6 Abs. 2
+
+geändert
+
+2026.016
+
+24.03.2026
+
+01.04.2026
+
+Titel 1.3a
+
+eingefügt
+
+2026.016
+
+24.03.2026
+
+01.04.2026
+
+§ 15a
+
+eingefügt
+
+2026.016
+
+24.03.2026
+
+01.04.2026
+
+§ 15b
+
+eingefügt
+
+2026.016
+
+24.03.2026
+
+01.04.2026
+
+§ 15c
+
+eingefügt
+
+2026.016
+
+24.03.2026
+
+01.04.2026
+
+§ 19 Abs. 4
+
+aufgehoben
+
+2026.016
+
+24.03.2026
+
+01.04.2026
+
+§ 33 Abs. 2
+
+eingefügt
+
+2026.016
+
+24.03.2026
+
+01.04.2026
+
+Titel 7
+
+aufgehoben
+
+2026.016
+
+24.03.2026
+
+01.04.2026
+
+§ 56
+
+aufgehoben
+
+2026.016
+
+24.03.2026
+
+01.04.2026
+
+§ 57
+
+aufgehoben
+
+2026.016
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 33.1471
 
 150.11
 
-35
+36
 
 Änderungstabelle - Nach Paragraf
 Element
@@ -4193,6 +4373,16 @@ geändert
 
 GS 2017.086
 
+§ 2 Abs. 3
+
+24.03.2026
+
+01.04.2026
+
+aufgehoben
+
+2026.016
+
 §3
 
 11.12.2012
@@ -4233,6 +4423,26 @@ geändert
 
 GS 2020.084
 
+§ 6 Abs. 1, Bst. c.
+
+24.03.2026
+
+01.04.2026
+
+geändert
+
+2026.016
+
+§ 6 Abs. 1, Bst. d.
+
+24.03.2026
+
+01.04.2026
+
+eingefügt
+
+2026.016
+
 § 6 Abs. 2
 
 11.12.2012
@@ -4242,6 +4452,16 @@ GS 2020.084
 geändert
 
 GS 37.1213
+
+§ 6 Abs. 2
+
+24.03.2026
+
+01.04.2026
+
+geändert
+
+2026.016
 
 § 6bis
 
@@ -4463,6 +4683,23 @@ geändert
 
 GS 2020.087
 
+* Änderungstabellen am Schluss des Erlasses
+
+GS 33.1471
+
+150.11
+
+37
+Element
+
+Beschlussdatum
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
+
 § 10 Abs. 1, Bst. a.
 
 10.11.2020
@@ -4502,23 +4739,6 @@ GS 2020.087
 geändert
 
 GS 2024.004
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 33.1471
-
-150.11
-
-36
-Element
-
-Beschlussdatum
-
-Inkraft seit
-
-Wirkung
-
-Publiziert mit
 
 § 10 Abs. 1ter
 
@@ -4730,6 +4950,46 @@ geändert
 
 GS 2017.076
 
+Titel 1.3a
+
+24.03.2026
+
+01.04.2026
+
+eingefügt
+
+2026.016
+
+§ 15a
+
+24.03.2026
+
+01.04.2026
+
+eingefügt
+
+2026.016
+
+§ 15b
+
+24.03.2026
+
+01.04.2026
+
+eingefügt
+
+2026.016
+
+§ 15c
+
+24.03.2026
+
+01.04.2026
+
+eingefügt
+
+2026.016
+
 § 17
 
 11.12.2012
@@ -4779,6 +5039,16 @@ GS 2024.004
 aufgehoben
 
 GS 37.1213
+
+§ 19 Abs. 4
+
+24.03.2026
+
+01.04.2026
+
+aufgehoben
+
+2026.016
 
 § 21
 
@@ -4839,6 +5109,23 @@ GS 2024.004
 geändert
 
 GS 37.1213
+
+* Änderungstabellen am Schluss des Erlasses
+
+GS 33.1471
+
+150.11
+
+38
+Element
+
+Beschlussdatum
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
 
 § 22 Abs. 3
 
@@ -4929,23 +5216,6 @@ GS 37.1213
 geändert
 
 GS 2024.004
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 33.1471
-
-150.11
-
-37
-Element
-
-Beschlussdatum
-
-Inkraft seit
-
-Wirkung
-
-Publiziert mit
 
 § 25a
 
@@ -5267,6 +5537,23 @@ geändert
 
 GS 2024.004
 
+* Änderungstabellen am Schluss des Erlasses
+
+GS 33.1471
+
+150.11
+
+39
+Element
+
+Beschlussdatum
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
+
 § 29 Abs. 2
 
 19.12.2023
@@ -5357,23 +5644,6 @@ eingefügt
 
 GS 2017.076
 
-* Änderungstabellen am Schluss des Erlasses
-
-GS 33.1471
-
-150.11
-
-38
-Element
-
-Beschlussdatum
-
-Inkraft seit
-
-Wirkung
-
-Publiziert mit
-
 § 32d
 
 12.12.2017
@@ -5393,6 +5663,16 @@ GS 2017.076
 totalrevidiert
 
 GS 37.1213
+
+§ 33 Abs. 2
+
+24.03.2026
+
+01.04.2026
+
+eingefügt
+
+2026.016
 
 § 34 Abs. 1
 
@@ -5684,6 +5964,23 @@ eingefügt
 
 GS 2017.076
 
+* Änderungstabellen am Schluss des Erlasses
+
+GS 33.1471
+
+150.11
+
+40
+Element
+
+Beschlussdatum
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
+
 § 37 Abs. 3
 
 12.12.2017
@@ -5783,23 +6080,6 @@ GS 2017.076
 geändert
 
 GS 2017.076
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 33.1471
-
-150.11
-
-39
-Element
-
-Beschlussdatum
-
-Inkraft seit
-
-Wirkung
-
-Publiziert mit
 
 § 39 Abs. 2
 
@@ -6111,6 +6391,23 @@ aufgehoben
 
 GS 2017.076
 
+* Änderungstabellen am Schluss des Erlasses
+
+GS 33.1471
+
+150.11
+
+41
+Element
+
+Beschlussdatum
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
+
 § 44 Abs. 4
 
 12.12.2017
@@ -6210,23 +6507,6 @@ GS 2017.076
 totalrevidiert
 
 GS 37.1213
-
-* Änderungstabellen am Schluss des Erlasses
-
-GS 33.1471
-
-150.11
-
-40
-Element
-
-Beschlussdatum
-
-Inkraft seit
-
-Wirkung
-
-Publiziert mit
 
 § 45 Abs. 1
 
@@ -6538,6 +6818,23 @@ totalrevidiert
 
 GS 37.1213
 
+* Änderungstabellen am Schluss des Erlasses
+
+GS 33.1471
+
+150.11
+
+42
+Element
+
+Beschlussdatum
+
+Inkraft seit
+
+Wirkung
+
+Publiziert mit
+
 § 55a
 
 04.12.2001
@@ -6638,23 +6935,6 @@ geändert
 
 GS 2024.060
 
-* Änderungstabellen am Schluss des Erlasses
-
-GS 33.1471
-
-150.11
-
-41
-Element
-
-Beschlussdatum
-
-Inkraft seit
-
-Wirkung
-
-Publiziert mit
-
 § 55a Abs. 1, Bst. d.
 
 04.12.2012
@@ -6705,7 +6985,37 @@ geändert
 
 GS 2024.060
 
+Titel 7
+
+24.03.2026
+
+01.04.2026
+
+aufgehoben
+
+2026.016
+
 § 56
+
+11.12.2012
+
+01.01.2013
+
+totalrevidiert
+
+GS 37.1213
+
+§ 56
+
+24.03.2026
+
+01.04.2026
+
+aufgehoben
+
+2026.016
+
+§ 57
 
 11.12.2012
 
@@ -6717,13 +7027,13 @@ GS 37.1213
 
 § 57
 
-11.12.2012
+24.03.2026
 
-01.01.2013
+01.04.2026
 
-totalrevidiert
+aufgehoben
 
-GS 37.1213
+2026.016
 
 § 57a
 
