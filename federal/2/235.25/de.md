@@ -2,40 +2,40 @@
 jurisdiction: "CH"
 sr: "235.25"
 eli: "https://fedlex.data.admin.ch/eli/cc/2018/650"
-title: "Verordnung vom 17. Oktober 2018 über das Datenbearbeitungssystem «e-vent» des Konferenzdienstes EDA (Verordnung «e-vent»)"
+title: "Verordnung vom 17. Oktober 2018 über das Datenbearbeitungssystem «e-vent» der Kommunikation EDA (Verordnung «e-vent»)"
 lang: "de"
-version: "2023-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/650/20230901/de/xml/fedlex-data-admin-ch-eli-cc-2018-650-20230901-de-xml-5.xml"
+version: "2026-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/650/20260401/de/xml/fedlex-data-admin-ch-eli-cc-2018-650-20260401-de-xml.xml"
 format: "akn"
 ---
 
 235.25
 
-Verordnung<br>über das Datenbearbeitungssystem «e-vent» <br>des Konferenzdienstes EDA
+Verordnung<br>über das Datenbearbeitungssystem «e-vent» <br>der Kommunikation EDA[^1]
 
 (Verordnung «e-vent»)
 
-vom 17. Oktober 2018 (Stand am 1. September 2023)
+vom 17. Oktober 2018 (Stand am 1. April 2026)
 
 Der Schweizerische Bundesrat,
 
-gestützt auf Artikel 57*h*<sup>ter</sup> des Regierungs- und Verwaltungsorganisationsgesetzes vom 21. März 1997[^1] (RVOG),[^2]
+gestützt auf Artikel 57*h*<sup>ter</sup> des Regierungs- und Verwaltungsorganisationsgesetzes vom 21. März 1997[^2] (RVOG),[^3]
 
 verordnet:
 
 # 1. Abschnitt: Allgemeine Bestimmungen
 
-###### Art. 1 Gegenstand
+###### Art. 1[^4] Gegenstand
 
-Diese Verordnung regelt den Betrieb und die Benützung des Datenbearbeitungssystems «e-vent» (System) des Konferenzdienstes des Eidgenössischen Departements für auswärtige Angelegenheiten (Konferenzdienst EDA) im Staatssekretariat des EDA.
+Diese Verordnung regelt den Betrieb und die Benützung des Datenbearbeitungssystems «e-vent» (System) der Kommunikation des Eidgenössischen Departements für auswärtige Angelegenheiten (Kommunikation EDA) im Generalsekretariat des EDA.
 
 ###### Art. 2 Zweck
 
-Das System dient dem Konferenzdienst EDA zur Wahrnehmung seiner Aufgaben im Rahmen der Planung, Organisation und Durchführung von Konferenzen und Veranstaltungen.
+Das System dient der Kommunikation EDA[^5] zur Wahrnehmung ihrer Aufgaben im Rahmen der Planung, Organisation und Durchführung von Konferenzen und Veranstaltungen.
 
 ###### Art. 3 Verantwortliche Behörde
 
-Der Konferenzdienst EDA trägt die Verantwortung für das System.
+Die Kommunikation EDA trägt die Verantwortung für das System.
 
 ###### Art. 4 Struktur
 
@@ -51,11 +51,11 @@ Das System besteht aus einer Datenbank und je einem Online-Portal für den Zugri
 
 ###### Art. 6 Herkunft der Daten und Bearbeitungsrechte
 
-<sup>1</sup> Die Daten werden von den Teilnehmerinnen und Teilnehmern oder vom Konferenzdienst EDA erfasst.
+<sup>1</sup> Die Daten werden von den Teilnehmerinnen und Teilnehmern oder von der Kommunikation EDA erfasst.
 
 <sup>2</sup> Die Teilnehmerinnen und Teilnehmer verfügen für die eigenen Daten im System über vollständige Bearbeitungsrechte.
 
-<sup>3</sup> Der Konferenzdienst EDA verfügt für alle Daten im System über vollständige Bearbeitungsrechte.
+<sup>3</sup> Die Kommunikation EDA verfügt für alle Daten im System über vollständige Bearbeitungsrechte.
 
 <sup>4</sup> Die Einheit für Informatik des EDA verfügt über diejenigen Zugriffsrechte, die zur Erfüllung ihrer Aufgaben notwendig sind.
 
@@ -81,31 +81,31 @@ Im System können alle Dokumente zu Konferenzen, Veranstaltungen und den daran t
 
 <sup>2</sup> Die Systemadministratorin oder der Systemadministrator gehört der Einheit für Informatik des EDA an. Sie oder er verwaltet das Computersystem, die Datenbank und die Anwendungen.
 
-<sup>3</sup> Die oder der Anwendungsverantwortliche gehört dem Konferenzdienst EDA an. Sie oder er bildet die Schnittstelle zwischen der Systemadministratorin oder dem Systemadministrator und den Benutzerinnen und Benutzern.
+<sup>3</sup> Die oder der Anwendungsverantwortliche gehört der Kommunikation EDA an. Sie oder er bildet die Schnittstelle zwischen der Systemadministratorin oder dem Systemadministrator und den Benutzerinnen und Benutzern.
 
 ###### Art. 10 Erteilung der Zugriffsberechtigung
 
 <sup>1</sup> Die oder der Anwendungsverantwortliche erteilt den Benutzerinnen und Benutzern des Systems die individuellen Zugriffsrechte.
 
-<sup>2</sup> Der Konferenzdienst EDA überprüft jährlich, ob die Voraussetzungen für die Zugriffsberechtigungen weiterhin bestehen.
+<sup>2</sup> Die Kommunikation EDA überprüft jährlich, ob die Voraussetzungen für die Zugriffsberechtigungen weiterhin bestehen.
 
 # 4. Abschnitt: Datensicherheit
 
 ###### Art. 11 Sorgfaltspflichten
 
-<sup>1</sup> Der Konferenzdienst EDA sorgt dafür, dass die Daten im System vorschriftsgemäss bearbeitet werden.
+<sup>1</sup> Die Kommunikation EDA sorgt dafür, dass die Daten im System vorschriftsgemäss bearbeitet werden.
 
-<sup>2</sup> Er stellt sicher, dass die Personendaten richtig, vollständig und nachgeführt sind.
+<sup>2</sup> Sie stellt sicher, dass die Personendaten richtig, vollständig und nachgeführt sind.
 
 ###### Art. 12 Bearbeitungsreglement
 
-Der Konferenzdienst EDA erlässt ein Bearbeitungsreglement. Dieses enthält die organisatorischen und technischen Massnahmen zur Gewährleistung der Datensicherheit sowie zur Kontrolle der Datenbearbeitung.
+Die Kommunikation EDA erlässt ein Bearbeitungsreglement. Dieses enthält die organisatorischen und technischen Massnahmen zur Gewährleistung der Datensicherheit sowie zur Kontrolle der Datenbearbeitung.
 
 ###### Art. 13 Protokollierung
 
 <sup>1</sup> Die Zugriffe auf das System und die Bearbeitungen werden laufend protokolliert.
 
-<sup>2</sup> Die Protokolle werden während einem Jahr getrennt vom System, in welchem die Personendaten bearbeitet werden, aufbewahrt.[^3]
+<sup>2</sup> Die Protokolle werden während einem Jahr getrennt vom System, in welchem die Personendaten bearbeitet werden, aufbewahrt.[^6]
 
 # 5. Abschnitt: Inkrafttreten
 
@@ -163,6 +163,9 @@ Anhang
 - 42. Spezielle Bedürfnisse aufgrund von körperlichen Beeinträchtigungen
 - 43. Teilnahme an früheren Konferenzen
 
-[^1]: SR 172.010
-[^2]: Fassung gemäss Anhang 2 Ziff. II 33 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
+[^1]: Fassung gemäss Ziff. II 2 der V vom 11. Febr. 2026, in Kraft seit 1. April 2026 (AS 2026 93).
+[^2]: SR 172.010
 [^3]: Fassung gemäss Anhang 2 Ziff. II 33 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
+[^4]: Fassung gemäss Ziff. II 2 der V vom 11. Febr. 2026, in Kraft seit 1. April 2026 (AS 2026 93).
+[^5]: Ausdruck gemäss Ziff. II 2 der V vom 11. Febr. 2026, in Kraft seit 1. April 2026 (AS 2026 93). Diese Änd. wurde im ganzen Erlass berücksichtigt.
+[^6]: Fassung gemäss Anhang 2 Ziff. II 33 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).

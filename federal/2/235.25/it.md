@@ -2,40 +2,40 @@
 jurisdiction: "CH"
 sr: "235.25"
 eli: "https://fedlex.data.admin.ch/eli/cc/2018/650"
-title: "Ordinanza del 17 ottobre 2018 concernente il trattamento dei dati nel sistema «e-vent» del Servizio delle conferenze DFAE (Ordinanza «e-vent»)"
+title: "Ordinanza del 17 ottobre 2018 concernente il trattamento dei dati nel sistema «e-vent» di Comunicazione DFAE (Ordinanza «e-vent»)"
 lang: "it"
-version: "2023-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/650/20230901/it/xml/fedlex-data-admin-ch-eli-cc-2018-650-20230901-it-xml-5.xml"
+version: "2026-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/650/20260401/it/xml/fedlex-data-admin-ch-eli-cc-2018-650-20260401-it-xml.xml"
 format: "akn"
 ---
 
 235.25
 
-Ordinanza<br>concernente il trattamento dei dati nel sistema «e-vent»<br>del Servizio delle conferenze DFAE
+Ordinanza<br>concernente il trattamento dei dati nel sistema «e-vent» <br>di Comunicazione DFAE[^1]
 
 (Ordinanza «e-vent»)
 
-del 17 ottobre 2018 (Stato 1° settembre 2023)
+del 17 ottobre 2018 (Stato 1° aprile 2026)
 
 Il Consiglio federale svizzero,
 
-visto l’articolo 57*h*<sup>ter</sup> della legge del 21 marzo 1997[^1] sull’organizzazione del Governo e dell’Amministrazione (LOGA),[^2]
+visto l’articolo 57*h*<sup>ter</sup> della legge del 21 marzo 1997[^2] sull’organizzazione del Governo e dell’Amministrazione (LOGA),[^3]
 
 ordina:
 
 # Sezione 1: Disposizioni generali
 
-###### Art. 1 Oggetto
+###### Art. 1[^4] Oggetto
 
-La presente ordinanza disciplina il trattamento dei dati nel sistema «e-vent» (sistema) del Servizio delle conferenze del Dipartimento federale degli affari esteri (Servizio delle conferenze DFAE) in seno alla Segreteria di Stato del DFAE.
+La presente ordinanza disciplina il trattamento dei dati nel sistema «e-vent» (sistema) di Comunicazione del Dipartimento federale degli affari esteri (Comunicazione DFAE) in seno alla Segreteria generale del DFAE.
 
 ###### Art. 2 Scopo
 
-Il sistema consente al Servizio delle conferenze DFAE di svolgere i suoi compiti nell’ambito della pianificazione, dell’organizzazione e dello svolgimento di conferenze e manifestazioni.
+Il sistema consente alla Comunicazione DFAE[^5] di svolgere i suoi compiti nell’ambito della pianificazione, dell’organizzazione e dello svolgimento di conferenze e manifestazioni.
 
 ###### Art. 3 Autorità responsabile
 
-Il Servizio delle conferenze DFAE è responsabile del sistema.
+La Comunicazione DFAE è responsabile del sistema.
 
 ###### Art. 4 Struttura
 
@@ -51,11 +51,11 @@ Il sistema consiste in una banca dati e in un portale online per l’accesso dal
 
 ###### Art. 6 Provenienza dei dati e diritti di trattamento
 
-<sup>1</sup> I dati sono registrati dai partecipanti o dal Servizio delle conferenze DFAE.
+<sup>1</sup> I dati sono registrati dai partecipanti o dalla Comunicazione DFAE.
 
 <sup>2</sup> I partecipanti dispongono di diritti di trattamento completi dei loro dati registrati nel sistema.
 
-<sup>3</sup> Il Servizio delle conferenze DFAE dispone di diritti di trattamento completi di tutti i dati registrati nel sistema.
+<sup>3</sup> La Comunicazione DFAE dispone di diritti di trattamento completi di tutti i dati registrati nel sistema.
 
 <sup>4</sup> L’unità Informatica DFAE dispone dei diritti di accesso necessari per adempiere i propri compiti.
 
@@ -81,31 +81,31 @@ Nel sistema possono essere registrati tutti i documenti relativi a conferenze, m
 
 <sup>2</sup> L’amministratore di sistema fa parte dell’unità Informatica DFAE. Gestisce il sistema informatico, la banca dati e le applicazioni.
 
-<sup>3</sup> Il responsabile delle applicazioni fa parte del Servizio delle conferenze DFAE. È l’intermediario tra l’amministratore di sistema e gli utenti.
+<sup>3</sup> Il responsabile delle applicazioni fa parte della Comunicazione DFAE. È l’intermediario tra l’amministratore di sistema e gli utenti.
 
 ###### Art. 10 Concessione del diritto di accesso
 
 <sup>1</sup> Il responsabile delle applicazioni concede agli utenti del sistema i diritti di accesso individuali.
 
-<sup>2</sup> Il Servizio delle conferenze DFAE verifica una volta all’anno se le condizioni per la concessione dei diritti di accesso continuano a essere adempiute.
+<sup>2</sup> La Comunicazione DFAE verifica una volta all’anno se le condizioni per la concessione dei diritti di accesso continuano a essere adempiute.
 
 # Sezione 4: Sicurezza dei dati
 
 ###### Art. 11 Obblighi di diligenza
 
-<sup>1</sup> Il Servizio delle conferenze DFAE provvede affinché il trattamento dei dati nel sistema sia conforme alle prescrizioni.
+<sup>1</sup> La Comunicazione DFAE provvede affinché il trattamento dei dati nel sistema sia conforme alle prescrizioni.
 
 <sup>2</sup> Si assicura che i dati personali siano esatti, completi e aggiornati.
 
 ###### Art. 12 Regolamento sul trattamento dei dati
 
-Il Servizio delle conferenze DFAE emana un regolamento sul trattamento dei dati. Questo documento contiene le misure organizzative e tecniche volte a garantire la sicurezza dei dati e il controllo del trattamento dei dati.
+La Comunicazione DFAE emana un regolamento sul trattamento dei dati. Questo documento contiene le misure organizzative e tecniche volte a garantire la sicurezza dei dati e il controllo del trattamento dei dati.
 
 ###### Art. 13 Verbale
 
 <sup>1</sup> Gli accessi al sistema e il trattamento dei dati sono costantemente verbalizzati.
 
-<sup>2</sup> I verbali sono conservati per un anno separatamente dal sistema in cui sono trattati i dati personali.[^3]
+<sup>2</sup> I verbali sono conservati per un anno separatamente dal sistema in cui sono trattati i dati personali.[^6]
 
 # Sezione 5: Entrata in vigore
 
@@ -163,6 +163,9 @@ Allegato
 - 42. Esigenze specifiche dovute a limitazioni fisiche
 - 43. Partecipazione a conferenze precedenti
 
-[^1]: RS 172.010
-[^2]: Nuovo testo giusta l’all. 2 cifra II n. 33 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
+[^1]: Nuovo testo giusta la cifra II n. 2 dell’O dell’11 feb. 2026, in vigore dal 1° apr. 2026 (RU 2026 93).
+[^2]: RS 172.010
 [^3]: Nuovo testo giusta l’all. 2 cifra II n. 33 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
+[^4]: Nuovo testo giusta la cifra II n. 2 dell’O dell’11 feb. 2026, in vigore dal 1° apr. 2026 (RU 2026 93).
+[^5]: Nuova espr. giusta la cifra II n. 2 dell’O dell’11 feb. 2026, in vigore dal 1° apr. 2026 (RU 2026 93). Di detta mod. é tenuto conto in tutto il presente testo.
+[^6]: Nuovo testo giusta l’all. 2 cifra II n. 33 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
