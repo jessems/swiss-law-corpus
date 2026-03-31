@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "611.1"
 title: "Gesetz über die Raumplanung und das öffentliche Baurecht"
 lang: "de"
-version: "2026-01-01"
-source: "https://www.lexfind.ch/tolv/257326/de"
+version: "2026-04-01"
+source: "https://www.lexfind.ch/tolv/259706/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12656"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ format: "pdf"
 Gesetz
 über die Raumplanung und das öffentliche Baurecht 1)
 (Planungs- und Baugesetz, PBG)
-vom 21. Mai 2014 (Stand 1. Januar 2026)
+vom 21. Mai 2014 (Stand 1. April 2026)
 
 Der Landrat von Nidwalden,
 gestützt auf Art. 21, 22, 60 der Kantonsverfassung, in Ausführung des
@@ -2199,24 +2199,43 @@ Sofern für die Schreibweise der Strassennamen Elemente geografischer Namen der 
 
 Art. 97
 
-►Reklamen◄
+Reklamen *
 
-Die Zulässigkeit, die Bewilligung und die Gestaltung von Reklamen im
-Freien richtet sich nach der Reklamengesetzgebung29).
+Reklamen im Freien oder in Bauten und Anlagen mit Wirkung ins Freie
+sind grundsätzlich bewilligungspflichtig. Für baubewilligungspflichtige
+Reklamen ist das Baubewilligungsverfahren massgebend. *
 1
 
 NG 622.1
 SR 510.625
 28)
 SR 510.62
-29)
-NG 611.12
 26)
 27)
 
 37
 
 611.1
+Der Regierungsrat regelt in einer Verordnung insbesondere: *
+1.
+Ausnahmen von der Bewilligungspflicht;
+2.
+die Zulässigkeit, das Anbringen, die Ausgestaltung, die Abstände
+und den Unterhalt von Reklamen;
+3.
+das Bewilligungsverfahren;
+4.
+den Vollzug der eidgenössischen Strassenverkehrsgesetzgebung29).
+2
+
+Die Verordnung berücksichtigt den Schutz des Orts- und Landschaftsbildes, der Kultur- und Naturdenkmäler sowie der Verkehrssicherheit
+und den Schutz vor übermässigen Lichtemissionen. *
+3
+
+Die Gemeinden können in ihrer Nutzungsplanung Reklamemöglichkeiten in Gebieten, denen wegen ihrer Lage, Bedeutung, Umgebungssensivität oder Beschaffenheit eine besondere Schutzwürdigkeit zukommt,
+generell einschränken. *
+4
+
 Art. 98
 
 ►Unterhalt von Gebäuden und Grundstücken◄
@@ -2252,6 +2271,13 @@ wenn die Einhaltung gesetzlicher Bestimmungen im Einzelfall zu
 einer offensichtlich unzweckmässigen Lösung führen würde.
 1
 
+29)
+
+SR 741.01
+
+38
+
+611.1
 Ausnahmen dürfen die öffentlichen Interessen nicht wesentlich verletzen und dem Sinn und Zweck des Bau- und Zonenreglements nicht zuwiderlaufen.
 2
 
@@ -2268,9 +2294,6 @@ Sanität ist jederzeit über einen Zufahrtsweg oder eine tragfähige Fahrspur zu
 der Notfalleinsatz anderweitig gewährleistet ist.
 1
 
-38
-
-611.1
 Der Gemeinderat kann die Sicherstellung der Zufahrt für Hinterliegende verlangen.
 2
 
@@ -2307,11 +2330,18 @@ berücksichtigen ist.
 Ausnahme von:
 1.
 Kaminen um höchstens 2 m;
-2.
-technisch bedingten Dachaufbauten um höchstens 1 m;
-3. * nicht begehbaren Dachvorsprüngen mit einer horizontalen Ausladung um höchstens 1.3 m;
-4. * vorspringenden Gebäudeteilen.
 2
+
+39
+
+611.1
+2.
+3. *
+4. *
+
+technisch bedingten Dachaufbauten um höchstens 1 m;
+nicht begehbaren Dachvorsprüngen mit einer horizontalen Ausladung um höchstens 1.3 m;
+vorspringenden Gebäudeteilen.
 
 Abgrabungen sind bis 3 m beziehungsweise für Hauseingänge und
 Garageneinfahrten einschliesslich der dazugehörigen Rampen bis 4 m
@@ -2323,9 +2353,6 @@ Das massgebende Terrain kann aus planerischen oder erschliessungstechnischen Gr�
 Direktion. *
 4
 
-39
-
-611.1
 Art. 103
 
 ►2. bei Giebelbauten◄
@@ -2367,10 +2394,15 @@ mit einer Fassadenflucht von mehr als 25 m vorsehen;
 eine Grünflächenziffer vorsehen;
 5.
 das zulässige Mass bei Abgrabungen zusätzlich begrenzen; oder
+2
+
+40
+
+611.1
 6.
+
 die höhenmässige Bebaubarkeit in steilen Hanglagen zusätzlich
 begrenzen.
-2
 
 Die Gemeinden können im Bau- und Zonenreglement bei bestimmten
 Zonen auf die Festlegung kommunaler Bebauungsvorschriften verzichten. Ein Verzicht ist zulässig bei:
@@ -2383,9 +2415,6 @@ Zonen, in denen grundsätzlich keine Bauten über das massgebende Terrain hinaus
 allen Zonen, in denen eine Pflicht zur Erstellung eines Bebauungsplans besteht.
 3
 
-40
-
-611.1
 Art. 104a * ►4. Unterteilung der Überbauungsziffer◄
 Die Bebaubarkeit wird durch folgende zwei Prozentsätze eingeschränkt:
 1.
@@ -2420,16 +2449,20 @@ liegen;
 das belastete und das begünstigte Grundstück der gleichen Bauzonenart angehören;
 3.
 die Überbauungsziffer beim begünstigten Grundstück um höchstens einen Fünftel erhöht wird;
-4.
-die Grünflächenziffer beim begünstigten Grundstück um höchstens einen Fünftel gesenkt wird;
-5.
-die Bauten und Anlagen auf dem belasteten Grundstück durch
-die Nutzungsübertragung nicht baurechtswidrig werden; und
-6.
-die übrigen Bauvorschriften einer Nutzungsübertragung nicht entgegenstehen.
 1
 
+41
+
+611.1
+4.
+5.
+6.
 2
+
+die Grünflächenziffer beim begünstigten Grundstück um höchstens einen Fünftel gesenkt wird;
+die Bauten und Anlagen auf dem belasteten Grundstück durch
+die Nutzungsübertragung nicht baurechtswidrig werden; und
+die übrigen Bauvorschriften einer Nutzungsübertragung nicht entgegenstehen.
 
 Kettenübertragungen sind nicht zulässig.
 
@@ -2444,9 +2477,6 @@ In Sondernutzungsplangebieten sind Abweichungen von Art. 105
 Abs. 1 Ziff. 1–5 zulässig.
 1
 
-41
-
-611.1
 Art. 107
 
 ►3. Form, Anmerkung im Grundbuch◄
@@ -2478,6 +2508,9 @@ anwendbar.
 Die Nutzungsübertragung ist gemäss Art. 107 im Grundbuch anzumerken.
 3
 
+42
+
+611.1
 6.4 Abstände
 6.4.1 Grundsatz
 Art. 109
@@ -2496,9 +2529,6 @@ Der Grenzabstand setzt sich zusammen aus dem Grundabstand und
 dem Mehrlängenzuschlag; vorbehalten bleiben Baulinien und die speziellen Grenzabstände gemäss Art. 111 ff.
 1
 
-42
-
-611.1
 Der Grundabstand beträgt einen Drittel der zonengemässen Gesamthöhe, mindestens jedoch 3 m und höchstens 10 m.
 2
 
@@ -2527,6 +2557,9 @@ für weitere Gebäude und Gebäudeteile, die höchstens 4.5 m über
 das massgebende Terrain hinausragen, 3 m.
 1
 
+43
+
+611.1
 Art. 112
 
 ►2. Einfriedungen◄
@@ -2551,20 +2584,11 @@ Art. 113
 Terrainveränderungen aller Art haben einen Grenzabstand von mindestens 60 cm einzuhalten; daran anschliessend dürfen:
 1.
 Abgrabungen senkrecht erfolgen;
-1
-
-30)
-
-NG 211.1
-
-43
-
-611.1
 2.
-
 Aufschüttungen im Bereich des Grenzabstandes gemäss Art. 110
 f. mit keinem Teil des Böschungsabschlusses über eine ideelle
 Böschungslinie mit einem Winkel von 45° hinausragen.
+1
 
 Art. 114
 
@@ -2592,6 +2616,13 @@ Kleinbauten haben gegenüber Bauten auf dem gleichen Grundstück
 einen Gebäudeabstand von 1 m einzuhalten, sofern damit keine Gefahrenerhöhung verbunden ist.
 3
 
+30)
+
+NG 211.1
+
+44
+
+611.1
 6.4.4 Ausnahmen bei Grenz- und Gebäudeabständen
 Art. 116
 
@@ -2619,9 +2650,6 @@ bei Bauten auf dem gleichen Grundstück; oder
 10. in ausserordentlichen Fällen, wenn die Einhaltung der ordentlichen Abstände eine besondere Härte darstellen würde.
 1
 
-44
-
-611.1
 Diese Ausnahmebewilligung ist zu erteilen, wenn:
 1.
 private und schutzwürdige öffentliche Interessen nicht wesentlich
@@ -2652,6 +2680,9 @@ die Grenzabstände reduziert oder aufgehoben werden;
 die Gebäudeabstände reduziert oder aufgehoben werden.
 1
 
+45
+
+611.1
 Diese Vereinbarung bedarf der Genehmigung des Gemeinderates.
 Diese ist zu erteilen, wenn die Voraussetzungen gemäss Art. 116 Abs. 2
 eingehalten sind.
@@ -2670,23 +2701,13 @@ Grenzabstand massgebenden Gebäude- beziehungsweise Anlageteils
 und:
 1.
 dem Fahrbahnrand einschliesslich Radstreifen beim Strassenabstand;
-1
-
-31)
-
-Abs. 1 Ziff. 3 bereits in Kraft
-
-45
-
-611.1
 2.
-3. *
-4.
-
 der Stockgrenze beim Waldabstand;
-…
+3. * …
+4.
 der näher gelegenen Bahnschiene beim Bauabstand gegenüber
 Bahnlinien.
+1
 
 Art. 119
 
@@ -2720,13 +2741,26 @@ Der Waldabstand beträgt:
 1.
 für Hochbauten, Unterniveaubauten und Kleinbauten
 gemäss Art. 3 Abs. 1 Ziff. 2:
-2.
-für unterirdische Bauten und unterirdische Gebäudeteile:
-3.
-für Kleinbauten gemäss Art. 3 Abs. 1 Ziff. 1:
 1.
 
+Abs. 1 Ziff. 3 bereits in Kraft
+NG 622.1
+33)
+NG 622.1
+31)
+32)
+
+46
+
 15 m
+
+611.1
+2.
+3.
+
+für unterirdische Bauten und unterirdische Gebäudeteile:
+für Kleinbauten gemäss Art. 3 Abs. 1 Ziff. 1:
+
 7m
 6m
 
@@ -2747,15 +2781,6 @@ Holzerei getroffen hat; die Vereinbarung ist im Grundbuch anzumerken.
 3
 
 Art. 121–122 * …
-32)
-33)
-
-NG 622.1
-NG 622.1
-
-46
-
-611.1
 Art. 122a * Gewässerabstand
 Ist weder ein Gewässerraum noch ein Abflussweg beziehungsweise
 eine entsprechende Zone festgelegt, gilt ein Gewässerabstand von 7 m
@@ -2787,6 +2812,9 @@ Art. 126 Abstellplätze für Fahrzeuge zu erstellen.
 Bei der Änderung von Bauten und Anlagen sind zusätzliche Abstellplätze zu erstellen, wenn mehr Abstellplätze als bisher erforderlich sind.
 2
 
+47
+
+611.1
 Der Gemeinderat kann bei bestehenden Bauten und Anlagen unabhängig von baulichen Massnahmen die Aufhebung von Abstellplätzen
 für Fahrzeuge anordnen, wenn:
 1.
@@ -2812,9 +2840,6 @@ Der Regierungsrat legt die Mindestanzahl an Abstellplätzen und deren
 Lage in einer Verordnung fest.
 3
 
-47
-
-611.1
 Art. 126
 
 ►Reduktion des Pflichtabstellplatzbedarfs◄
@@ -2842,6 +2867,9 @@ Die Änderung oder Löschung des Eintrags bedarf der Genehmigung
 des Gemeinderates.
 3
 
+48
+
+611.1
 Art. 128
 
 ►Gemeinschaftsanlagen, Erstellungspflicht◄
@@ -2874,9 +2902,6 @@ eine herabgesetzte Zahl eigener Abstellplätze schaffen müssen, der
 Gemeinde eine angemessene Ersatzabgabe zu leisten.
 1
 
-48
-
-611.1
 Diese entfällt, soweit das Fehlen von Abstellplätzen auf die gemeinderätliche Aufhebung privater Abstellplätze zurückzuführen ist.
 2
 
@@ -2899,6 +2924,9 @@ nach den durchschnittlichen Kosten privater Abstellplätze im entsprechenden Geb
 danach, ob diese nach den Umständen offen, gedeckt oder unterirdisch angelegt werden könnten beziehungsweise müssten.
 1
 
+49
+
+611.1
 Zu berücksichtigen sind ferner:
 1.
 Wertverluste, die für das pflichtige Grundstück ohne angemessene Abstellmöglichkeiten entstehen;
@@ -2924,9 +2952,6 @@ oder Farbe erheblich beeinträchtigen.
 Wo es nach den örtlichen Verhältnissen zweckmässig ist, sind Zwischenbereiche von Bauten und Anlagen zu begrünen.
 3
 
-49
-
-611.1
 6.7 Sicherheit, Gesundheit
 Art. 132
 
@@ -2953,6 +2978,9 @@ Eine Beschwerde gegen diese Verfügung hat keine aufschiebende
 Wirkung.
 3
 
+50
+
+611.1
 Art. 133
 
 ►Schutzmassnahmen während Bau-, Unterhalts- und
@@ -2982,9 +3010,6 @@ genügend belichtet und belüftbar; und
 ihrer Zweckbestimmung entsprechend genügend gross sein.
 1
 
-50
-
-611.1
 Für Bewohnerinnen und Bewohner sind genügend Nebenräume bereitzustellen.
 2
 
@@ -3004,6 +3029,9 @@ bei Neubauten, sofern der Schutz des Orts- und Landschaftsbildes dies erfordert;
 wenn diese aus denkmalpflegerischen Gründen nötig sind.
 4
 
+51
+
+611.1
 Art. 135
 
 ►Behindertengerechtes Bauen◄
@@ -3036,15 +3064,6 @@ Der Regierungsrat legt in der Verordnung die Detailvorschriften über
 das behindertengerechte Bauen fest.
 2
 
-34)
-35)
-
-SR 151.3
-SR 151.3
-
-51
-
-611.1
 6.8 Campingplätze
 Art. 137
 
@@ -3063,6 +3082,15 @@ Campingplätze haben den öffentlichen Anforderungen betreffend Sicherheit, Gesu
 Orts- und Landschaftsbildes zu entsprechen.
 3
 
+34)
+35)
+
+SR 151.3
+SR 151.3
+
+52
+
+611.1
 6.9 Bauten und Anlagen ausserhalb der Bauzonen
 Art. 138
 
@@ -3099,15 +3127,10 @@ sie im Zeitpunkt der Zerstörung nutzbar waren und an ihrer Nutzung ein ununterb
 4.
 dem Wiederaufbau kein überwiegendes öffentliches oder privates
 Interesse entgegensteht; und
-3
-
-52
-
-611.1
 5.
-
 das Baugesuch für den Wiederaufbau binnen dreier Jahre seit
 der Zerstörung eingereicht wird.
+3
 
 Art. 140
 
@@ -3116,6 +3139,13 @@ Art. 140
 Die Besitzstandsgarantie für bestehende Bauten und Anlagen ausserhalb der Bauzonen richtet sich nach der Raumplanungsgesetzgebung36).
 1
 
+36)
+
+SR 700
+
+53
+
+611.1
 7 Baubewilligung und Baukontrolle
 7.1 Bewilligungspflicht
 Art. 141
@@ -3155,13 +3185,6 @@ Der Regierungsrat regelt in der Verordnung die Anforderungen an das
 Baugesuch.
 1
 
-36)
-
-SR 700
-
-53
-
-611.1
 Er kann in einer Verordnung Regelungen zur elektronischen Einreichung des Baugesuchs und zur Publikation der Baugesuchsunterlagen
 während der öffentlichen Auflage auf einer Online-Plattform erlassen. *
 2
@@ -3177,6 +3200,9 @@ Der Gemeinderat überprüft das Baugesuch mit den Beilagen auf Vollständigkeit 
 Er nimmt eine summarische Prüfung des Gesuches auf die Übereinstimmung mit den gesetzlichen Vorschriften vor.
 2
 
+54
+
+611.1
 Art. 145
 
 2. formelle Mängel
@@ -3215,9 +3241,6 @@ veröffentlichen und zusammen mit den Beilagen während 20 Tagen zur
 Während der Auflagefrist kann beim Gemeinderat schriftlich, begründet und mit Anträgen Einwendung erhoben werden.
 2
 
-54
-
-611.1
 Art. 148
 
 Baugespann
@@ -3244,6 +3267,9 @@ Das Baugespann darf bis zur rechtskräftigen Erledigung des Verfahrens nicht bes
 Gesuchsteller fachgemäss zu unterhalten.
 1
 
+55
+
+611.1
 Die Rechtsmittelinstanz, bei der das Verfahren hängig ist, oder deren
 Vorsitzende oder Vorsitzender, kann die Beseitigung des Baugespanns
 vor Eintritt der Rechtskraft des Verfahrens bewilligen, wenn das Baugespann für die Beurteilung des Baugesuches offensichtlich nicht mehr
@@ -3276,9 +3302,6 @@ Die Direktion holt bei den eidgenössischen und kantonalen Instanzen
 die erforderlichen Bewilligungen und Vernehmlassungen ein.
 2
 
-55
-
-611.1
 Art. 151
 
 2. kantonale Gesamtstellungnahme, kantonale Gesamtbewilligung
@@ -3303,6 +3326,9 @@ Die eidgenössischen Bewilligungen und Vernehmlassungen sind unverändert in den
 kantonalen Gesamtstellungnahme aufzunehmen.
 4
 
+56
+
+611.1
 Art. 152
 
 Kommunale Baubewilligung
@@ -3336,9 +3362,6 @@ nicht über Einwendungen zu entscheiden ist; und
 keine besonderen Auflagen und Bedingungen festgelegt werden.
 1
 
-56
-
-611.1
 Soweit Ausnahmebewilligungen erteilt werden, sind sie in der Baubewilligung samt Auflagen und Bedingungen ausdrücklich festzuhalten
 und zu begründen.
 2
@@ -3359,6 +3382,9 @@ betroffenen Grundeigentümerinnen und Grundeigentümer dem
 Baugesuch im Voraus unterschriftlich zugestimmt haben.
 1
 
+57
+
+611.1
 Das einfache Baubewilligungsverfahren ist dadurch gekennzeichnet,
 dass:
 1.
@@ -3390,9 +3416,6 @@ Art. 156
 Für wesentliche Planänderungen ist das gesamte Baubewilligungsverfahren erneut durchzuführen; als wesentliche Änderungen gelten Abweichungen, die als solche der Bewilligungspflicht unterstehen.
 1
 
-57
-
-611.1
 Der Gemeinderat entscheidet, ob das Baubewilligungsverfahren zu
 wiederholen ist. Der Entscheid ist den Parteien, insbesondere den
 einwendenden Personen, zu eröffnen.
@@ -3416,6 +3439,9 @@ die Einhaltung von Bedingungen, die vor Baubeginn zu erfüllen
 sind, nachgewiesen ist.
 1
 
+58
+
+611.1
 Der Gemeinderat kann in begründeten Fällen auf Risiko der Gesuchstellerin oder des Gesuchstellers die Ausführung von Aushubarbeiten
 bereits vorher bewilligen.
 2
@@ -3448,9 +3474,6 @@ Gemeinderat mittels Verfügung festzusetzenden Frist nicht
 vollendet werden.
 1
 
-58
-
-611.1
 Der Gemeinderat kann die Gültigkeit einer Baubewilligung höchstens
 zweimal um höchstens je ein Jahr erstrecken; der Regierungsrat regelt
 in einer Verordnung die Voraussetzungen für die Verlängerung der Geltungsdauer.
@@ -3474,6 +3497,9 @@ die Vollendung des Rohbaus und der Wärmedämmung (vor Beginn der Verputzarbeite
 die Vollendung der Bauten und Anlagen vor dem Bezug.
 1
 
+59
+
+611.1
 Der Gemeinderat kann anordnen, dass die Erfüllung von Auflagen und
 Bedingungen zu melden ist.
 2
@@ -3510,14 +3536,9 @@ Lassen es besondere Umstände angezeigt erscheinen, kann die Gesuchstellerin ode
 Diese darf nicht höher angesetzt werden, als:
 1.
 die Kosten, welche die Ersatzvornahme ausmachen würden; oder
-2
-
-59
-
-611.1
 2.
-
 das massgebende Interesse schätzungsweise wert ist.
+2
 
 8 Aufsicht
 Art. 164
@@ -3540,12 +3561,17 @@ Der Gemeinderat ordnet die Einstellung der Bauarbeiten an, wenn:
 1.
 mit diesen an bewilligungspflichtigen Bauten ohne Baubewilligung
 begonnen worden ist;
+1
+
+60
+
+611.1
 2.
-mit diesen begonnen worden ist, obwohl den in der Baubewilligung festgelegten, bis zum Baubeginn zu erfüllenden Bedingungen, nicht nachgekommen worden ist; oder
 3.
+
+mit diesen begonnen worden ist, obwohl den in der Baubewilligung festgelegten, bis zum Baubeginn zu erfüllenden Bedingungen, nicht nachgekommen worden ist; oder
 die Ausführung der Bauten und Anlagen nicht der Baubewilligung
 oder den genehmigten Plänen entspricht.
-1
 
 Mit dem Erlass der Verfügung sind die Straffolgen gemäss Art. 292
 des Schweizerischen Strafgesetzbuches37) anzudrohen.
@@ -3568,16 +3594,6 @@ Fällt die Eigentumsbeschränkung dahin, veranlasst die Behörde oder
 Amtsstelle die Löschung der Anmerkung.
 2
 
-SR 311.0
-SR 700
-39)
-NG 214.1
-37)
-38)
-
-60
-
-611.1
 Art. 167
 
 Wiederherstellung des gesetzmässigen Zustandes
@@ -3592,6 +3608,20 @@ Der Gemeinderat hat nach den Bestimmungen der Verwaltungsrechtspflegegesetzgebun
 Zustandes zu sorgen.
 2
 
+SR 311.0
+SR 700
+39)
+NG 214.1
+40)
+SR 700
+41)
+NG 265.1
+37)
+38)
+
+61
+
+611.1
 Für die entstehenden Kosten steht der Gemeinde an der Liegenschaft
 ein gesetzliches, allen eingetragenen Belastungen vorgehendes Pfandrecht ohne Eintrag im Grundbuch im Sinne von Art. 117 des Einführungsgesetzes zum Zivilgesetzbuch42) zu, welches fünf Jahre nach der
 rechtskräftigen Festsetzung erlischt.
@@ -3625,16 +3655,6 @@ gemäss Art. 28 Abs. 3 kann binnen 20 Tagen nach erfolgter Zustellung
 bei der Direktion Beschwerde erhoben werden.
 1
 
-SR 700
-NG 265.1
-42)
-NG 211.1
-40)
-41)
-
-61
-
-611.1
 Gegen alle übrigen Verfügungen des Gemeinderates sowie Verfügungen einer anderen kommunalen Baubewilligungsbehörde, der Stimmberechtigten der Gemeinde und der Direktion kann binnen 20 Tagen nach
 erfolgter Zustellung beim Regierungsrat Beschwerde erhoben werden. *
 2
@@ -3644,6 +3664,16 @@ Rechtsmittelbestimmungen gilt das Verwaltungsrechtspflegegesetz43). *
 3
 
 Art. 169a * …
+
+42)
+43)
+
+NG 211.1
+NG 265.1
+
+62
+
+611.1
 Art. 170
 
 Legitimation, Behördenbeschwerde
@@ -3689,15 +3719,6 @@ oder
 die Meldepflichten gemäss Art. 160 verletzt.
 3
 
-43)
-44)
-
-NG 265.1
-NG 265.1
-
-62
-
-611.1
 Anstelle einer juristischen Person, einer Kollektiv- oder Kommanditgesellschaft sind die natürlichen Personen strafbar, die für sie gehandelt
 haben oder hätten handeln sollen. Können diese nicht festgestellt werden, wird die juristische Person oder die Gesellschaft zur Bezahlung der
 Busse verurteilt.
@@ -3708,6 +3729,13 @@ der Tat, spätestens aber nach fünf Jahren seit der letzten strafbaren
 Handlung.
 5
 
+44)
+
+NG 265.1
+
+63
+
+611.1
 Art. 172
 
 Anzeigepflicht
@@ -3745,9 +3773,6 @@ im Rahmen der nächsten, ordentlichen Revision der Zonenplanung einer Nichtbauzo
 Diese Frist steht still, wenn sich der Baubeginn aus Gründen verzögert, welche die Bauherrschaft nicht zu vertreten hat, insbesondere wegen Rechtsmittelverfahren in Sondernutzungsplan- oder Baubewilligungsverfahren.
 2
 
-63
-
-611.1
 Eine Auszonung kann unterbleiben, wenn:
 1.
 die Bauzonenkapazitäten den bundesrechtlichen Planungshorizont nicht übersteigen;
@@ -3758,6 +3783,9 @@ Baugebiete in teilweise überbauten Sondernutzungsplangebieten
 betroffen sind.
 3
 
+64
+
+611.1
 Art. 176
 
 ►3. bestehende Ausnützungsübertragungen◄
@@ -3794,9 +3822,6 @@ für Baugesuche, die vor dem Inkrafttreten der Änderung vom 18. Dezember 2024 b
 öffentlich aufgelegt wurden. *
 5
 
-64
-
-611.1
 Art. 177a * ►5. bestehende Sondernutzungspläne◄
 Vor der Erteilung einer Baubewilligung in Gebieten mit einem Sondernutzungsplan ist dieser an das neue Recht anzupassen, wenn dessen
 verbindlicher Inhalt durch das Bauvorhaben beeinträchtigt wird.
@@ -3807,6 +3832,9 @@ Anpassung eines Gestaltungsplanes nicht verständigen, sind Art. 41
 Abs. 1 und 2 anwendbar.
 2
 
+65
+
+611.1
 Bauvorhaben in Gebieten mit einem Sondernutzungsplan können nach
 bisherigem Recht bewilligt werden, wenn:
 1.
@@ -3840,16 +3868,16 @@ Art. 207 Abs. 2 PBG45) im Zonenplan einer Bauzone zugewiesen sind
 und seeseitig der Uferlinie liegen, gelten von Gesetzes wegen als Nichtbauzonen.
 1
 
+Die Gemeinde hat den Zonenplan im Rahmen der nächsten ordentlichen Nutzungsplanungsrevision an die tatsächlichen Verhältnisse anzupassen.
+2
+
 45)
 
 NG 611.1
 
-65
+66
 
 611.1
-Die Gemeinde hat den Zonenplan im Rahmen der nächsten ordentlichen Nutzungsplanungsrevision an die tatsächlichen Verhältnisse anzupassen.
-2
-
 Art. 177d * Übergangsbestimmung zur Änderung vom 29. Mai
 2024
 1. Grundsatz
@@ -3889,24 +3917,24 @@ Art. 207 Abs. 2 werden für die entsprechende Gemeinde jeweils aufgehoben:
 1.
 das Gesetz vom 24. April 1988 über die Raumplanung und das
 öffentliche Baurecht (Baugesetz; BauG)48);
+2.
+die Vollziehungsverordnung vom 3. Juli 1996 zum Gesetz über
+die Raumplanung und das öffentliche Baurecht (Bauverordnung;
+BauV)49).
 1
 
 SR 841.20
 SR 814.201
 48)
 A 1988, 909
+49)
+A 1996, 1395, 1930
 46)
 47)
 
-66
+67
 
 611.1
-2.
-
-die Vollziehungsverordnung vom 3. Juli 1996 zum Gesetz über
-die Raumplanung und das öffentliche Baurecht (Bauverordnung;
-BauV)49).
-
 Art. 179
 
 Änderung bisherigen Rechts
@@ -3955,9 +3983,7 @@ Das Gesetz vom 24. April 1988 über die Einführung des Schweizerischen Zivilges
 ZGB)55) wird wie folgt geändert: …
 1
 
-A 1996, 1395, 1930
 NG 121.1
-51)
 NG 121.11
 52)
 NG 132.1
@@ -3967,10 +3993,10 @@ NG 132.2
 NG 171.1
 55)
 NG 211.1
-49)
 50)
+51)
 
-67
+68
 
 611.1
 Art. 185
@@ -4042,7 +4068,7 @@ NG 331.1
 56)
 57)
 
-68
+69
 
 611.1
 Art. 192
@@ -4119,7 +4145,7 @@ NG 631.11
 63)
 64)
 
-69
+70
 
 611.1
 Art. 199
@@ -4194,7 +4220,7 @@ NG 854.11
 70)
 71)
 
-70
+71
 
 611.1
 Art. 206
@@ -4229,7 +4255,7 @@ und 151 sowie die Art. 179–206 fest; er kann bei Bedarf weitere Bestimmungen v
 NG 863.1
 NG 331.1
 
-71
+72
 
 611.1
 
@@ -4594,7 +4620,7 @@ geändert
 
 A 2018, 1109, 1623
 
-72
+73
 
 611.1
 Beschluss
@@ -4987,7 +5013,7 @@ geändert
 
 A 2018, 1109, 1623
 
-73
+74
 
 611.1
 Beschluss
@@ -5380,7 +5406,7 @@ eingefügt
 
 2024-023
 
-74
+75
 
 611.1
 Beschluss
@@ -5493,7 +5519,57 @@ geändert
 
 2025-018
 
-75
+17.12.2025
+
+01.04.2026
+
+Art. 97
+
+Titel geändert
+
+2026-014
+
+17.12.2025
+
+01.04.2026
+
+Art. 97 Abs. 1
+
+geändert
+
+2026-014
+
+17.12.2025
+
+01.04.2026
+
+Art. 97 Abs. 2
+
+eingefügt
+
+2026-014
+
+17.12.2025
+
+01.04.2026
+
+Art. 97 Abs. 3
+
+eingefügt
+
+2026-014
+
+17.12.2025
+
+01.04.2026
+
+Art. 97 Abs. 4
+
+eingefügt
+
+2026-014
+
+76
 
 611.1
 
@@ -5858,7 +5934,7 @@ eingefügt
 
 A 2017, 580, 1263
 
-76
+77
 
 611.1
 Element
@@ -6141,6 +6217,56 @@ aufgehoben
 
 2025-052
 
+Art. 97
+
+17.12.2025
+
+01.04.2026
+
+Titel geändert
+
+2026-014
+
+Art. 97 Abs. 1
+
+17.12.2025
+
+01.04.2026
+
+geändert
+
+2026-014
+
+Art. 97 Abs. 2
+
+17.12.2025
+
+01.04.2026
+
+eingefügt
+
+2026-014
+
+Art. 97 Abs. 3
+
+17.12.2025
+
+01.04.2026
+
+eingefügt
+
+2026-014
+
+Art. 97 Abs. 4
+
+17.12.2025
+
+01.04.2026
+
+eingefügt
+
+2026-014
+
 Art. 102 Abs. 2, 3.
 
 13.06.2018
@@ -6201,6 +6327,19 @@ totalrevidiert
 
 A 2018, 1109, 1623
 
+78
+
+611.1
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+Fundstelle
+
 Art. 104a
 
 13.06.2018
@@ -6250,19 +6389,6 @@ Art. 118 Abs. 1, 3.
 aufgehoben
 
 2024-023
-
-77
-
-611.1
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-Fundstelle
 
 Art. 121
 
@@ -6594,6 +6720,19 @@ eingefügt
 
 A 2014, 874, 2227, 2228
 
+79
+
+611.1
+Element
+
+Beschluss
+
+Inkrafttreten
+
+Änderung
+
+Fundstelle
+
 Art. 177
 
 13.06.2018
@@ -6643,19 +6782,6 @@ Art. 177 Abs. 4
 eingefügt
 
 2022-030
-
-78
-
-611.1
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-Fundstelle
 
 Art. 177 Abs. 5
 
@@ -6757,4 +6883,4 @@ geändert
 
 A 2018, 1109, 1623
 
-79
+80
