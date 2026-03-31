@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1987/338_338_338"
 title: "Lärmschutz-Verordnung vom 15. Dezember 1986 (LSV)"
 short: "LSV"
 lang: "de"
-version: "2025-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/338_338_338/20250101/de/xml/fedlex-data-admin-ch-eli-cc-1987-338_338_338-20250101-de-xml-5.xml"
+version: "2026-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/338_338_338/20260401/de/xml/fedlex-data-admin-ch-eli-cc-1987-338_338_338-20260401-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Lärmschutz-Verordnung
 
 (LSV)
 
-vom 15. Dezember 1986 (Stand am 1. Januar 2025)
+vom 15. Dezember 1986 (Stand am 1. April 2026)
 
 Der Schweizerische Bundesrat,
 
@@ -35,7 +35,7 @@ verordnet:
 Sie regelt:
 
 - a. die Begrenzung von Aussenlärmemissionen, die beim Betrieb neuer und bestehender Anlagen nach Artikel 7 des Gesetzes erzeugt werden;
-- b. die Ausscheidung und Erschliessung von Bauzonen in lärmbelasteten Gebieten;
+- b.[^2] die Ausscheidung von Bauzonen und die Änderung von Nutzungsplänen in lärmbelasteten Gebieten;
 - c. die Erteilung von Baubewilligungen für Gebäude, die lärmempfindliche Räume enthalten und in lärmbelasteten Gebieten liegen;
 - d. den Schallschutz gegen Aussen- und Innenlärm an neuen Gebäuden mit lärmempfindlichen Räumen;
 - e. den Schallschutz gegen Aussenlärm an bestehenden Gebäuden mit lärmempfindlichen Räumen;
@@ -48,7 +48,7 @@ Sie regelt nicht:
 - a. den Schutz gegen Lärm, der in einem Betriebsareal erzeugt wird, soweit er auf Betriebsgebäude und zugehörige Wohnungen innerhalb dieses Areals einwirkt;
 - b. den Schutz gegen Infra- und Ultraschall.
 
-<sup>4</sup> …[^2]
+<sup>4</sup> …[^3]
 
 ###### Art. 2 Begriffe
 
@@ -98,13 +98,13 @@ Die Aussenlärmemissionen beweglicher Geräte und Maschinen müssen so weit begr
 
 <sup>4</sup> Die Emissionen von Geräten und Maschinen, die dem Betrieb einer ortsfesten Anlage dienen, werden nach den Vorschriften über ortsfeste Anlagen begrenzt.
 
-###### Art. 5[^3] Konformitätsbewertung und Kennzeichnung von Geräten <br>und Maschinen
+###### Art. 5[^4] Konformitätsbewertung und Kennzeichnung von Geräten <br>und Maschinen
 
 <sup>1</sup> Geräte und Maschinen, die zur Verwendung im Freien vorgesehen sind, dürfen nur nach einer Konformitätsbewertung und Kennzeichnung in Verkehr gebracht werden.
 
 <sup>2</sup>
 
-Das Eidgenössische Departement für Umwelt, Verkehr, Energie und Kommunikation (UVEK) legt fest:[^4]
+Das Eidgenössische Departement für Umwelt, Verkehr, Energie und Kommunikation (UVEK) legt fest:[^5]
 
 - a. die Arten von Geräten und Maschinen, die der Konformitätsbewertung und Kennzeichnung unterliegen;
 - b. die Anforderungen an die vorsorgliche Emissionsbegrenzung und an die Kennzeichnung unter Berücksichtigung international anerkannter Normen;
@@ -113,7 +113,7 @@ Das Eidgenössische Departement für Umwelt, Verkehr, Energie und Kommunikation 
 - e. die nachträgliche Kontrolle;
 - f. die Anerkennung ausländischer Prüfergebnisse und Kennzeichnungen.
 
-###### Art. 6[^5] Baulärm-Richtlinien
+###### Art. 6[^6] Baulärm-Richtlinien
 
 Das Bundesamt für Umwelt (BAFU) erlässt Richtlinien über bauliche und betriebliche Massnahmen zur Begrenzung des Baulärms.
 
@@ -128,19 +128,19 @@ Die Lärmemissionen einer neuen ortsfesten Anlage müssen nach den Anordnungen d
 - a. als dies technisch und betrieblich möglich sowie wirtschaftlich tragbar ist und
 - b. dass die von der Anlage allein erzeugten Lärmimmissionen die Planungswerte nicht überschreiten.
 
-<sup>2</sup> Die Vollzugsbehörde gewährt Erleichterungen, soweit die Einhaltung der Planungswerte zu einer unverhältnismässigen Belastung für die Anlage führen würde und ein überwiegendes öffentliches, namentlich auch raumplanerisches Interesse an der Anlage besteht. Die Immissionsgrenzwerte dürfen jedoch nicht überschritten werden.[^6]
+<sup>2</sup> Die Vollzugsbehörde gewährt Erleichterungen, soweit die Einhaltung der Planungswerte zu einer unverhältnismässigen Belastung für die Anlage führen würde und ein überwiegendes öffentliches, namentlich auch raumplanerisches Interesse an der Anlage besteht. Die Immissionsgrenzwerte dürfen jedoch nicht überschritten werden.[^7]
 
-<sup>3</sup> Bei neuen Luft/Wasser-Wärmepumpen, die überwiegend der Raumheizung oder der Erwärmung von Trinkwasser dienen und deren Lärmimmissionen die Planungswerte nicht überschreiten, sind weitergehende Emissionsbegrenzungen nach Absatz 1 Buchstabe a nur zu treffen, wenn mit höchstens einem Prozent der Investitionskosten der Anlage eine Begrenzung der Emissionen von mindestens 3 dB erzielt werden kann.[^7]
+<sup>3</sup> Bei neuen Luft/Wasser-Wärmepumpen, die überwiegend der Raumheizung oder der Erwärmung von Trinkwasser dienen und deren Lärmimmissionen die Planungswerte nicht überschreiten, sind weitergehende Emissionsbegrenzungen nach Absatz 1 Buchstabe a nur zu treffen, wenn mit höchstens einem Prozent der Investitionskosten der Anlage eine Begrenzung der Emissionen von mindestens 3 dB erzielt werden kann.[^8]
 
 ###### Art. 8 Emissionsbegrenzungen bei geänderten ortsfesten Anlagen
 
-<sup>1</sup> Wird eine bestehende ortsfeste Anlage geändert, so müssen die Lärmemissionen der neuen oder geänderten Anlageteile nach den Anordnungen der Vollzugsbehörde so weit begrenzt werden, als dies technisch und betrieblich möglich sowie wirtschaftlich tragbar ist.[^8]
+<sup>1</sup> Wird eine bestehende ortsfeste Anlage geändert, so müssen die Lärmemissionen der neuen oder geänderten Anlageteile nach den Anordnungen der Vollzugsbehörde so weit begrenzt werden, als dies technisch und betrieblich möglich sowie wirtschaftlich tragbar ist.[^9]
 
 <sup>2</sup> Wird die Anlage wesentlich geändert, so müssen die Lärmemissionen der gesamten Anlage mindestens so weit begrenzt werden, dass die Immissionsgrenzwerte nicht überschritten werden.
 
 <sup>3</sup> Als wesentliche Änderungen ortsfester Anlagen gelten Umbauten, Erweiterungen und vom Inhaber der Anlage verursachte Änderungen des Betriebs, wenn zu erwarten ist, dass die Anlage selbst oder die Mehrbeanspruchung bestehender Verkehrsanlagen wahrnehmbar stärkere Lärmimmissionen erzeugen. Der Wiederaufbau von Anlagen gilt in jedem Fall als wesentliche Änderung.
 
-<sup>4</sup> Wird eine neue ortsfeste Anlage geändert, so gilt Artikel 7.[^9]
+<sup>4</sup> Wird eine neue ortsfeste Anlage geändert, so gilt Artikel 7.[^10]
 
 ###### Art. 9 Mehrbeanspruchung von Verkehrsanlagen
 
@@ -264,9 +264,9 @@ Für die Beurteilung der Dringlichkeit sind massgebend:
 Für die Durchführung von Sanierungen und Schallschutzmassnahmen bei Strassen wird die Frist (Abs. 3) verlängert:
 
 - a. bei Nationalstrassen bis zum 31. März 2015;
-- b. bei Hauptstrassen nach Artikel 12 des Bundesgesetzes vom 22. März 1985[^10] über die Verwendung der zweckgebundenen Mineralölsteuer (MinVG) und für übrige Strassen bis zum 31. März 2018.[^11]
+- b. bei Hauptstrassen nach Artikel 12 des Bundesgesetzes vom 22. März 1985[^11] über die Verwendung der zweckgebundenen Mineralölsteuer (MinVG) und für übrige Strassen bis zum 31. März 2018.[^12]
 
-<sup>5</sup> Für die Durchführung von Sanierungen und Schallschutzmassnahmen bei Eisenbahnanlagen gelten die Fristen des Bundesgesetzes vom 24. März 2000[^12] über die Lärmsanierung der Eisenbahnen.[^13]
+<sup>5</sup> Für die Durchführung von Sanierungen und Schallschutzmassnahmen bei Eisenbahnanlagen gelten die Fristen des Bundesgesetzes vom 24. März 2000[^13] über die Lärmsanierung der Eisenbahnen.[^14]
 
 <sup>6</sup>
 
@@ -274,18 +274,18 @@ Die Sanierungen und Schallschutzmassnahmen müssen durchgeführt sein:
 
 - a. bei Militärflugplätzen: am 31. Juli 2020;
 - b. bei zivilen Flugplätzen, auf denen Grossflugzeuge verkehren: am 31. Mai 2016;
-- c. bei zivilen Schiessanlagen, die aufgrund der Änderung vom 23. August 2006[^14] von Anhang 7 sanierungspflichtig wurden: am 1. November 2016;
-- d. bei militärischen Waffen-, Schiess- und Übungsplätzen: am 31. Juli 2025.[^15]
+- c. bei zivilen Schiessanlagen, die aufgrund der Änderung vom 23. August 2006[^15] von Anhang 7 sanierungspflichtig wurden: am 1. November 2016;
+- d. bei militärischen Waffen-, Schiess- und Übungsplätzen: am 31. Juli 2025.[^16]
 
 ###### Art. 18 Kontrollen
 
 Die Vollzugsbehörde kontrolliert spätestens ein Jahr nach der Durchführung der Sanierungen und Schallschutzmassnahmen, ob diese den angeordneten Massnahmen entsprechen. In Zweifelsfällen prüft sie die Wirksamkeit der Massnahmen.
 
-###### Art. 19[^16]
+###### Art. 19[^17]
 
-###### Art. 20[^17] Periodische Erhebungen
+###### Art. 20[^18] Periodische Erhebungen
 
-<sup>1</sup> Das BAFU[^18] führt bei den Vollzugsbehörden periodisch Erhebungen über den Stand der Sanierungen und Schallschutzmassnahmen durch, namentlich bei Strassen, Eisenbahnanlagen, Flugplätzen, Schiessanlagen sowie militärischen Schiess- und Übungsplätzen.
+<sup>1</sup> Das BAFU[^19] führt bei den Vollzugsbehörden periodisch Erhebungen über den Stand der Sanierungen und Schallschutzmassnahmen durch, namentlich bei Strassen, Eisenbahnanlagen, Flugplätzen, Schiessanlagen sowie militärischen Schiess- und Übungsplätzen.
 
 <sup>2</sup>
 
@@ -306,20 +306,20 @@ Für Strassen verlangt es von den Vollzugsbehörden jährlich insbesondere die f
 
 <sup>4</sup> Das BAFU beurteilt die Angaben insbesondere in Bezug auf den Sanierungsfortschritt sowie auf Kosten und Wirksamkeit der Massnahmen. Es teilt den Vollzugsbehörden die Ergebnisse mit und veröffentlicht sie.
 
-## 2. Abschnitt:[^19] Bundesbeiträge für Sanierungen und Schallschutzmassnahmen <br>bei bestehenden Hauptstrassen und übrigen Strassen
+## 2. Abschnitt:[^20] Bundesbeiträge für Sanierungen und Schallschutzmassnahmen <br>bei bestehenden Hauptstrassen und übrigen Strassen
 
 ###### Art. 21 Beitragsberechtigung
 
 <sup>1</sup>
 
-Der Bund gewährt Beiträge für Sanierungen und Schallschutzmassnahmen an bestehenden Gebäuden bei:[^20]
+Der Bund gewährt Beiträge für Sanierungen und Schallschutzmassnahmen an bestehenden Gebäuden bei:[^21]
 
-- a. Hauptstrassen nach Artikel 12 MinVG[^21];
+- a. Hauptstrassen nach Artikel 12 MinVG[^22];
 - b. übrigen Strassen.
 
-<sup>2</sup> Die Beiträge nach Absatz 1 Buchstabe a sind Bestandteil der Globalbeiträge gemäss Artikel 13 MinVG. Die Beiträge nach Absatz 1 Buchstabe b werden global im Rahmen von Programmvereinbarungen mit den Kantonen gewährt.[^22]
+<sup>2</sup> Die Beiträge nach Absatz 1 Buchstabe a sind Bestandteil der Globalbeiträge gemäss Artikel 13 MinVG. Die Beiträge nach Absatz 1 Buchstabe b werden global im Rahmen von Programmvereinbarungen mit den Kantonen gewährt.[^23]
 
-<sup>3</sup> …[^23]
+<sup>3</sup> …[^24]
 
 ###### Art. 22 Gesuch
 
@@ -329,9 +329,9 @@ Der Bund gewährt Beiträge für Sanierungen und Schallschutzmassnahmen an beste
 
 Das Gesuch muss insbesondere Angaben enthalten über:
 
-- a.[^24] …
+- a.[^25] …
 - b. die vorgesehenen Sanierungs- und Schallschutzmassnahmen und deren Kosten;
-- c.[^25] die zu erzielende Wirksamkeit der Sanierungsmassnahmen.
+- c.[^26] die zu erzielende Wirksamkeit der Sanierungsmassnahmen.
 
 ###### Art. 23 Programmvereinbarung
 
@@ -341,12 +341,12 @@ Das Gesuch muss insbesondere Angaben enthalten über:
 
 Gegenstand der Programmvereinbarung sind insbesondere:
 
-- a.[^26] die Wirksamkeit der Sanierungsmassnahmen;
-- a<sup>bis</sup>.[^27] die Schallschutzmassnahmen an bestehenden Gebäuden;
+- a.[^27] die Wirksamkeit der Sanierungsmassnahmen;
+- a<sup>bis</sup>.[^28] die Schallschutzmassnahmen an bestehenden Gebäuden;
 - b. die Beitragsleistung des Bundes;
 - c. das Controlling.
 
-<sup>3</sup> Die Dauer der Programmvereinbarung beträgt vier Jahre; in begründeten Fällen kann eine längere oder kürzere Dauer vereinbart werden.[^28]
+<sup>3</sup> Die Dauer der Programmvereinbarung beträgt vier Jahre; in begründeten Fällen kann eine längere oder kürzere Dauer vereinbart werden.[^29]
 
 <sup>4</sup> Das BAFU erlässt Richtlinien über das Vorgehen bei Programmvereinbarungen sowie über die Angaben und Unterlagen zu den Gegenständen der Programmvereinbarung.
 
@@ -357,9 +357,9 @@ Gegenstand der Programmvereinbarung sind insbesondere:
 Die Höhe der Beiträge für Sanierungen richtet sich nach der Wirksamkeit der Sanierungsmassnahmen. Massgebend dafür sind:
 
 - a. die Anzahl Personen, die durch die Sanierungsmassnahmen vor schädlichen oder lästigen Lärmimmissionen geschützt werden; und
-- b. die Anzahl Personen, bei denen die Lärmbelastung durch diese Massnahmen wahrnehmbar gesenkt wird.[^29]
+- b. die Anzahl Personen, bei denen die Lärmbelastung durch diese Massnahmen wahrnehmbar gesenkt wird.[^30]
 
-<sup>2</sup> Für Schallschutzmassnahmen an bestehenden Gebäuden werden 200 Franken pro Schallschutzfenster oder andere bauliche, in ihrer Wirkung gleichwertige Schallschutzmassnahme gewährt.[^30]
+<sup>2</sup> Für Schallschutzmassnahmen an bestehenden Gebäuden werden 200 Franken pro Schallschutzfenster oder andere bauliche, in ihrer Wirkung gleichwertige Schallschutzmassnahme gewährt.[^31]
 
 <sup>3</sup> Die Höhe der Beiträge wird zwischen Bund und Kanton ausgehandelt.
 
@@ -395,7 +395,7 @@ Das BAFU hält die Tranchenzahlungen während der Programmdauer ganz oder teilwe
 
 <sup>3</sup> Werden Anlagen, an die Beiträge geleistet wurden, ihrem Zweck entfremdet, so kann das BAFU vom Kanton verlangen, dass er innerhalb einer angemessenen Frist die Unterlassung oder Rückgängigmachung der Zweckentfremdung erwirkt.
 
-<sup>4</sup> Werden die Mängel nicht behoben oder wird die Zweckentfremdung nicht unterlassen oder nicht rückgängig gemacht, so richtet sich die Rückforderung nach den Artikeln 28 und 29 des Subventionsgesetzes vom 5. Oktober 1990[^31].
+<sup>4</sup> Werden die Mängel nicht behoben oder wird die Zweckentfremdung nicht unterlassen oder nicht rückgängig gemacht, so richtet sich die Rückforderung nach den Artikeln 28 und 29 des Subventionsgesetzes vom 5. Oktober 1990[^32].
 
 ###### Art. 28
 
@@ -403,15 +403,15 @@ Aufgehoben
 
 # 5. Kapitel: Anforderungen an Bauzonen und Baubewilligungen <br>in lärmbelasteten Gebieten
 
-###### Art. 29 Ausscheidung neuer Bauzonen und neuer Zonen mit erhöhtem <br>Lärmschutzbedürfnis
+###### Art. 29[^33] Ausscheidung von Bauzonen und Änderung von Nutzungsplänen in lärmbelasteten Gebieten
 
-<sup>1</sup> Neue Bauzonen für Gebäude mit lärmempfindlichen Räumen und neue nicht überbaubare Zonen mit erhöhtem Lärmschutzbedürfnis dürfen nur in Gebieten ausgeschieden werden, in denen die Lärmimmissionen die Planungswerte nicht überschreiten oder in denen diese Werte durch planerische, gestalterische oder bauliche Massnahmen eingehalten werden können.
+<sup>1</sup> Die massgebenden Belastungsgrenzwerte können durch planerische, gestalterische oder bauliche Massnahmen eingehalten werden.
 
-<sup>2</sup> …[^32]
+<sup>2</sup> Freiräume nach Artikel 24 Absatz 3 Buchstabe b des Gesetzes müssen eine angemessene Grösse aufweisen sowie zu Fuss und hindernisfrei erreichbar sein. Sie weisen eine auf die Erholung ausgerichtete Gestaltung und Infrastruktur auf.
 
-###### Art. 30[^33] Erschliessung von Bauzonen
+<sup>3</sup> Die Massnahmen nach Artikel 24 Absatz 3 Buchstabe c des Gesetzes müssen stufengerecht festgelegt werden. Sie tragen in akustischer Hinsicht zu einer angemessenen Wohnqualität bei, wenn sie die Lärmemissionen begrenzen oder die Störung des Wohlbefindens auf andere Weise mindern.
 
-Die Bauzonen für Gebäude mit lärmempfindlichen Räumen, die bei Inkrafttreten des Gesetzes noch nicht erschlossen waren, dürfen nur so weit erschlossen werden, als die Planungswerte eingehalten sind oder durch eine Änderung der Nutzungsart oder durch planerische, gestalterische oder bauliche Massnahmen eingehalten werden können. Die Vollzugsbehörde kann für kleine Teile von Bauzonen Ausnahmen gestatten.
+###### Art. 30[^34]
 
 ###### Art. 31 Baubewilligungen in lärmbelasteten Gebieten
 
@@ -420,36 +420,23 @@ Die Bauzonen für Gebäude mit lärmempfindlichen Räumen, die bei Inkrafttreten
 Sind die Immissionsgrenzwerte überschritten, so dürfen Neubauten und wesentliche Änderungen von Gebäuden mit lärmempfindlichen Räumen nur bewilligt werden, wenn diese Werte eingehalten werden können:
 
 - a. durch die Anordnung der lärmempfindlichen Räume auf der dem Lärm abgewandten Seite des Gebäudes; oder
-- b. durch bauliche oder gestalterische Massnahmen, die das Gebäude gegen Lärm abschirmen.[^34]
+- b. durch bauliche oder gestalterische Massnahmen, die das Gebäude gegen Lärm abschirmen.[^35]
 
-<sup>2</sup> Können die Immissionsgrenzwerte durch Massnahmen nach Absatz 1 nicht eingehalten werden, so darf die Baubewilligung nur erteilt werden, wenn an der Errichtung des Gebäudes ein überwiegendes Interesse besteht und die kantonale Behörde zustimmt.
+<sup>1bis</sup> Kontrollierte Wohnraumlüftungen und Kühlsysteme müssen dem Stand der Technik entsprechen.[^36]
+
+<sup>2</sup> Können die Anforderungen nach Artikel 22 Absatz 2 Buchstabe a des Gesetzes bei Fluglärm oder bei höchstens zehn Prozent der Wohneinheiten von grossen Wohnüberbauungen nicht eingehalten werden, so darf die Baubewilligung ausnahmsweise erteilt werden, wenn an der Errichtung des Gebäudes ein überwiegendes Interesse besteht und die kantonale Behörde zustimmt.[^37]
 
 <sup>3</sup> Die Grundeigentümer tragen die Kosten für die Massnahmen.
 
-###### Art. 31a[^35] Besondere Bestimmungen bei Flughäfen mit Verkehr <br>von Grossflugzeugen
-
-<sup>1</sup>
-
-Bei Flughäfen, auf denen Grossflugzeuge verkehren, gelten die Planungs- und Immissionsgrenzwerte nach Anhang 5 Ziffer 222 für die Nachtstunden als eingehalten, wenn:
-
-- a. zwischen 24 und 06 Uhr kein Flugbetrieb vorgesehen ist;
-- b. die lärmempfindlichen Räume mindestens gemäss den erhöhten Anforderungen an den Schallschutz nach der SIA-Norm 181 vom 1. Juni 2006[^36] des Schweizerischen Ingenieur- und Architekten-Vereins gegen Aussen- und Innenlärm geschützt sind; und
-- c.
-  die Schlafräume:
-  - 1. über ein Fenster verfügen, das sich in der Zeit von 22–24 Uhr automatisch schliesst und in den übrigen Zeiten automatisch öffnen lässt, und
-  - 2. so erstellt werden, dass ein angemessenes Raumklima gewährleistet wird.
-
-<sup>2</sup> Bei der Ausscheidung oder Erschliessung von Bauzonen sorgt die zuständige Behörde dafür, dass die Anforderungen gemäss Absatz 1 Buchstaben b und c grundeigentümerverbindlich festgehalten werden.
-
-<sup>3</sup> Das BAFU kann Empfehlungen zum Vollzug von Absatz 1 Buchstabe c erlassen. Es berücksichtigt dabei die massgebenden technischen Normen.
+###### Art. 31a[^38]
 
 # 6. Kapitel: Schallschutz an neuen Gebäuden
 
 ###### Art. 32 Anforderungen
 
-<sup>1</sup> Der Bauherr eines neuen Gebäudes sorgt dafür, dass der Schallschutz bei Aussenbauteilen und Trennbauteilen lärmempfindlicher Räume sowie bei Treppen und haustechnischen Anlagen den anerkannten Regeln der Baukunde entspricht. Als solche gelten beim Lärm der zivilen Flugplätze mit Verkehr von Grossflugzeugen insbesondere die erhöhten Anforderungen und beim Lärm der übrigen ortsfesten Anlagen insbesondere die Mindestanforderungen nach der SIA-Norm 181 des Schweizerischen Ingenieur- und Architekten-Vereins.[^37]
+<sup>1</sup> Der Bauherr eines neuen Gebäudes sorgt dafür, dass der Schallschutz bei Aussenbauteilen und Trennbauteilen lärmempfindlicher Räume sowie bei Treppen und haustechnischen Anlagen den anerkannten Regeln der Baukunde entspricht. Als solche gelten beim Lärm der zivilen Flugplätze mit Verkehr von Grossflugzeugen insbesondere die erhöhten Anforderungen und beim Lärm der übrigen ortsfesten Anlagen insbesondere die Mindestanforderungen nach der SIA-Norm 181 des Schweizerischen Ingenieur- und Architekten-Vereins.[^39]
 
-<sup>2</sup> Sind zwar die Immissionsgrenzwerte überschritten, jedoch die Voraussetzungen nach Artikel 31 Absatz 2 für die Erteilung der Baubewilligung erfüllt, so verschärft die Vollzugsbehörde die Anforderungen an die Schalldämmung der Aussenbauteile angemessen.
+<sup>2</sup> Sind zwar die Immissionsgrenzwerte überschritten, jedoch die Voraussetzungen nach Artikel 22 des Gesetzes für die Erteilung der Baubewilligung erfüllt, so verschärft die Vollzugsbehörde die Anforderungen an die Schalldämmung der Aussenbauteile angemessen. Die Kosten für diese Verschärfung gelten in der Regel als angemessen, wenn sie höchstens ein Prozent der Gebäudekosten betragen.[^40]
 
 <sup>3</sup> Die Anforderungen gelten auch für Aussenbauteile, Trennbauteile, Treppen und haustechnische Anlagen, die umgebaut, ersetzt oder neu eingebaut werden. Die Vollzugsbehörde gewährt auf Gesuch hin Erleichterungen, wenn die Einhaltung der Anforderungen unverhältnismässig ist.
 
@@ -467,7 +454,7 @@ Bei Flughäfen, auf denen Grossflugzeuge verkehren, gelten die Planungs- und Imm
 
 Der Bauherr muss im Baugesuch angeben:
 
-- a. die Aussenlärmbelastung, sofern die Immissionsgrenzwerte überschritten sind;
+- a.[^41] die Aussenlärmbelastung und die nach Artikel 31 Absatz 1 geprüften Massnahmen, sofern die Immissionsgrenzwerte überschritten sind;
 - b. die Nutzung der Räume;
 - c. die Aussenbauteile und Trennbauteile lärmempfindlicher Räume.
 
@@ -477,11 +464,11 @@ Der Bauherr muss im Baugesuch angeben:
 
 Nach Abschluss der Bauarbeiten prüft die Vollzugsbehörde durch Stichproben, ob die Schallschutzmassnahmen die Anforderungen erfüllen. In Zweifelsfällen muss sie die Prüfung vornehmen.
 
-# 7. Kapitel: Ermittlung, Beurteilung und Kontrolle der Aussenlärmimmissionen <br>ortsfester Anlagen[^38]
+# 7. Kapitel: Ermittlung, Beurteilung und Kontrolle der Aussenlärmimmissionen <br>ortsfester Anlagen[^42]
 
 ## 1. Abschnitt: Ermittlung
 
-###### Art. 36[^39] Ermittlungspflicht
+###### Art. 36[^43] Ermittlungspflicht
 
 <sup>1</sup> Die Vollzugsbehörde ermittelt die Aussenlärmimmissionen ortsfester Anlagen oder ordnet deren Ermittlung an, wenn sie Grund zur Annahme hat, dass die massgebenden Belastungsgrenzwerte überschritten sind oder ihre Überschreitung zu erwarten ist.
 
@@ -492,11 +479,11 @@ Sie berücksichtigt dabei die Zu- oder Abnahme der Lärmimmissionen, die zu erwa
 - a. der Errichtung, Änderung oder Sanierung ortsfester Anlagen, insbesondere wenn entsprechende Projekte im Zeitpunkt der Ermittlung bereits bewilligt oder öffentlich aufgelegt worden sind; und
 - b. der Errichtung, der Änderung oder dem Abbruch anderer Bauten, wenn die Projekte im Zeitpunkt der Ermittlung bereits öffentlich aufgelegt sind.
 
-<sup>3</sup> …[^40]
+<sup>3</sup> …[^44]
 
-###### Art. 37[^41] Lärmbelastungskataster
+###### Art. 37[^45] Lärmbelastungskataster
 
-<sup>1</sup> Bei Strassen, Eisenbahnanlagen, Flugplätzen und militärischen Waffen-, Schiess- und Übungsplätzen hält die Vollzugsbehörde die nach Artikel 36 ermittelten Lärmimmissionen in je einem Kataster fest (Lärmbelastungskataster).[^42]
+<sup>1</sup> Bei Strassen, Eisenbahnanlagen, Flugplätzen und militärischen Waffen-, Schiess- und Übungsplätzen hält die Vollzugsbehörde die nach Artikel 36 ermittelten Lärmimmissionen in je einem Kataster fest (Lärmbelastungskataster).[^46]
 
 <sup>2</sup>
 
@@ -518,7 +505,7 @@ Die Lärmbelastungskataster geben an:
 
 <sup>6</sup> Jede Person kann die Lärmbelastungskataster so weit einsehen, als nicht das Fabrikations- und Geschäftsgeheimnis und keine anderen überwiegenden Interessen entgegenstehen.
 
-###### Art. 37a[^43] Festlegen der Lärmimmissionen und Kontrolle
+###### Art. 37a[^47] Festlegen der Lärmimmissionen und Kontrolle
 
 <sup>1</sup> Die Vollzugsbehörde hält in ihrem Entscheid über die Erstellung, Änderung oder Sanierung einer Anlage die zulässigen Lärmimmissionen fest.
 
@@ -528,19 +515,21 @@ Die Lärmbelastungskataster geben an:
 
 ###### Art. 38 Art der Ermittlung
 
-<sup>1</sup> Die Lärmimmissionen werden als Beurteilungspegel Lr oder als Maximalpegel Lmax anhand von Berechnungen oder Messungen ermittelt.[^44]
+<sup>1</sup> Die Lärmimmissionen werden als Beurteilungspegel Lr oder als Maximalpegel Lmax anhand von Berechnungen oder Messungen ermittelt.[^48]
 
-<sup>2</sup> Fluglärmimmissionen werden grundsätzlich durch Berechnungen ermittelt. Die Berechnungen sind nach dem anerkannten Stand der Technik durchzuführen. Das BAFU empfiehlt geeignete Berechnungsverfahren.[^45]
+<sup>2</sup> Fluglärmimmissionen werden grundsätzlich durch Berechnungen ermittelt. Die Berechnungen sind nach dem anerkannten Stand der Technik durchzuführen. Das BAFU empfiehlt geeignete Berechnungsverfahren.[^49]
 
-<sup>3</sup> Die Anforderungen an die Berechnungsverfahren und Messgeräte richten sich nach Anhang 2.[^46]
+<sup>3</sup> Die Anforderungen an die Berechnungsverfahren und Messgeräte richten sich nach Anhang 2.[^50]
 
 ###### Art. 39 Ort der Ermittlung
 
-<sup>1</sup> Bei Gebäuden werden die Lärmimmissionen in der Mitte der offenen Fenster lärmempfindlicher Räume ermittelt. Fluglärmimmissionen können auch in der Nähe der Gebäude ermittelt werden.[^47]
+<sup>1</sup> Bei Gebäuden werden die Lärmimmissionen in der Mitte der offenen Fenster lärmempfindlicher Räume ermittelt. Fluglärmimmissionen können auch in der Nähe der Gebäude ermittelt werden.[^51]
 
 <sup>2</sup> Im nicht überbauten Gebiet von Zonen mit erhöhtem Lärmschutzbedürfnis werden die Lärmimmissionen 1,5 m über dem Boden ermittelt.
 
 <sup>3</sup> In noch nicht überbauten Bauzonen werden die Lärmimmissionen dort ermittelt, wo nach dem Bau- und Planungsrecht Gebäude mit lärmempfindlichen Räumen erstellt werden dürfen.
+
+<sup>4</sup> Bei privat nutzbaren Aussenräumen werden die Lärmimmissionen 1,5 m über dem Boden des Aussenraums ermittelt.[^52]
 
 ## 2. Abschnitt: Beurteilung
 
@@ -563,6 +552,8 @@ Sie gelten ausserdem:
 - a. in noch nicht überbauten Bauzonen dort, wo nach dem Bau- und Planungsrecht Gebäude mit lärmempfindlichen Räumen erstellt werden dürfen;
 - b. im nicht überbauten Gebiet von Zonen mit erhöhtem Lärmschutzbedürfnis.
 
+<sup>2bis</sup> Die Immissionsgrenzwerte gelten zusätzlich bei der Erteilung der Baubewilligung auf der gesamten Fläche des privat nutzbaren Aussenraums nach Artikel 22 Absatz 2 Buchstabe a Ziffer 3 des Gesetzes.[^53]
+
 <sup>3</sup> Für Gebiete und Gebäude, in denen sich Personen in der Regel nur am Tag oder in der Nacht aufhalten, gelten für die Nacht bzw. den Tag keine Belastungsgrenzwerte.
 
 ###### Art. 42 Besondere Belastungsgrenzwerte bei Betriebsräumen
@@ -575,7 +566,7 @@ Sie gelten ausserdem:
 
 <sup>1</sup>
 
-In Nutzungszonen nach Artikel 14 ff. des Raumplanungsgesetzes vom 22. Juni 1979[^48] gelten folgende Empfindlichkeitsstufen:
+In Nutzungszonen nach Artikel 14 ff. des Raumplanungsgesetzes vom 22. Juni 1979[^54] gelten folgende Empfindlichkeitsstufen:
 
 - a. die Empfindlichkeitsstufe I in Zonen mit einem erhöhten Lärmschutzbedürfnis, namentlich in Erholungszonen;
 - b. die Empfindlichkeitsstufe II in Zonen, in denen keine störenden Betriebe zugelassen sind, namentlich in Wohnzonen sowie Zonen für öffentliche Bauten und Anlagen;
@@ -588,17 +579,17 @@ In Nutzungszonen nach Artikel 14 ff. des Raumplanungsgesetzes vom 22. Juni 1979[
 
 <sup>1</sup> Die Kantone sorgen dafür, dass die Empfindlichkeitsstufen den Nutzungszonen in den Baureglementen oder Nutzungsplänen der Gemeinden zugeordnet werden.
 
-<sup>2</sup> Die Empfindlichkeitsstufen werden bei der Ausscheidung oder Änderung der Nutzungszonen oder bei der Änderung der Baureglemente zugeordnet.[^49]
+<sup>2</sup> Die Empfindlichkeitsstufen werden bei der Ausscheidung oder Änderung der Nutzungszonen oder bei der Änderung der Baureglemente zugeordnet.[^55]
 
 <sup>3</sup> Bis zur Zuordnung bestimmen die Kantone die Empfindlichkeitsstufen im Einzelfall nach Artikel 43.
 
-<sup>4</sup> …[^50]
+<sup>4</sup> …[^56]
 
 # 8. Kapitel: Schlussbestimmungen
 
 ## 1. Abschnitt: Vollzug
 
-###### Art. 45[^51] Zuständigkeiten von Bund und Kantonen[^52]
+###### Art. 45[^57] Zuständigkeiten von Bund und Kantonen[^58]
 
 <sup>1</sup> Die Kantone vollziehen diese Verordnung, soweit diese den Vollzug nicht dem Bund überträgt.
 
@@ -610,11 +601,11 @@ Für den Vollzug der Vorschriften über Emissionsbegrenzungen (Art. 4, 7–9 und
 
 - a.
   bei Eisenbahnanlagen:
-  - 1. das UVEK, soweit die Vorschriften Eisenbahngrossprojekte nach dem Anhang zum Eisenbahngesetz vom 20. Dezember 1957[^53] betreffen und im Rahmen eines Plangenehmigungsverfahrens vollzogen werden,
+  - 1. das UVEK, soweit die Vorschriften Eisenbahngrossprojekte nach dem Anhang zum Eisenbahngesetz vom 20. Dezember 1957[^59] betreffen und im Rahmen eines Plangenehmigungsverfahrens vollzogen werden,
   - 2. in den anderen Fällen das Bundesamt für Verkehr;
 - b.
   bei zivilen Flugplätzen:
-  - 1. das UVEK, soweit die Vorschriften Bauten und Anlagen nach Artikel 37 des Luftfahrtgesetzes vom 21. Dezember 1948[^54] betreffen, die dem Betrieb eines Flughafens dienen und im Rahmen eines Plangenehmigungsverfahrens vollzogen werden,
+  - 1. das UVEK, soweit die Vorschriften Bauten und Anlagen nach Artikel 37 des Luftfahrtgesetzes vom 21. Dezember 1948[^60] betreffen, die dem Betrieb eines Flughafens dienen und im Rahmen eines Plangenehmigungsverfahrens vollzogen werden,
   - 2. in den anderen Fällen das Bundesamt für Zivilluftfahrt;
 - c.
   bei Nationalstrassen:
@@ -623,25 +614,25 @@ Für den Vollzug der Vorschriften über Emissionsbegrenzungen (Art. 4, 7–9 und
 - d. bei Anlagen der Landesverteidigung: das Eidgenössische Departement für Verteidigung, Bevölkerungsschutz und Sport;
 - e.
   bei elektrischen Anlagen:
-  - 1. das Bundesamt für Energie in den Fällen, in denen das Eidgenössische Starkstrominspektorat (ESTI) nach Artikel 16 Absatz 2 Buchstabe b des Elektrizitätsgesetzes vom 24. Juni 1902[^55] Einsprachen nicht erledigen oder Differenzen mit den beteiligten Bundesbehörden nicht ausräumen konnte,
-  - 2. in den anderen Fällen das ESTI;
-- f. bei Seilbahnanlagen nach Artikel 2 des Seilbahngesetzes vom 23. Juni 2006[^56]: das Bundesamt für Verkehr.[^57]
+  - 1. das Bundesamt für Energie in den Fällen, in denen das Eidgenössische Starkstrominspektorat ( ESTI ) nach Artikel 16 Absatz 2 Buchstabe b des Elektrizitätsgesetzes vom 24. Juni 1902[^61] Einsprachen nicht erledigen oder Differenzen mit den beteiligten Bundesbehörden nicht ausräumen konnte,
+  - 2. in den anderen Fällen das ESTI ;
+- f. bei Seilbahnanlagen nach Artikel 2 des Seilbahngesetzes vom 23. Juni 2006[^62]: das Bundesamt für Verkehr.[^63]
 
 <sup>4</sup> Sind für das Anordnen von Emissionsbegrenzungen und Sanierungen Bundesbehörden, für das Anordnen von Schallschutzmassnahmen jedoch kantonale Behörden zuständig, so stimmen beide Behörden die Massnahmen aufeinander ab.
 
-<sup>5</sup> Bei Nationalstrassen sorgt das UVEK auch für den Vollzug der Vorschriften über Schallschutzmassnahmen (Art. 10 und 15). Dabei koordiniert es den Vollzug der Vorschriften mit den Schallschutzmassnahmen, die von den Kantonen angeordnet werden.[^58]
+<sup>5</sup> Bei Nationalstrassen sorgt das UVEK auch für den Vollzug der Vorschriften über Schallschutzmassnahmen (Art. 10 und 15). Dabei koordiniert es den Vollzug der Vorschriften mit den Schallschutzmassnahmen, die von den Kantonen angeordnet werden.[^64]
 
-###### Art. 45a[^59] Nationale Übersicht über die Lärmbelastung
+###### Art. 45a[^65] Nationale Übersicht über die Lärmbelastung
 
 Das BAFU führt eine nationale Übersicht über die Lärmbelastung. Es veröffentlicht eine georeferenzierte Darstellung der Lärmbelastung insbesondere für Strassen-, Eisenbahn- und Fluglärm sowie für den Lärm von militärischen Waffen-, Schiess- und Übungsplätzen. Es aktualisiert diese Darstellung mindestens alle fünf Jahre.
 
-###### Art. 46[^60] Geoinformation
+###### Art. 46[^66] Geoinformation
 
-Das BAFU gibt die minimalen Geodatenmodelle und Darstellungsmodelle für Geobasisdaten nach dieser Verordnung vor, für die es im Anhang 1 der Geoinformationsverordnung vom 21. Mai 2008[^61] als Fachstelle des Bundes bezeichnet ist.
+Das BAFU gibt die minimalen Geodatenmodelle und Darstellungsmodelle für Geobasisdaten nach dieser Verordnung vor, für die es im Anhang 1 der Geoinformationsverordnung vom 21. Mai 2008[^67] als Fachstelle des Bundes bezeichnet ist.
 
 ## 2. Abschnitt: Übergangsbestimmungen
 
-###### Art. 47[^62] Ortsfeste Anlagen und Gebäude
+###### Art. 47[^68] Ortsfeste Anlagen und Gebäude
 
 <sup>1</sup> Ortsfeste Anlagen gelten als neue ortsfeste Anlagen, wenn der Entscheid, der den Beginn der Bauarbeiten gestattet, bei Inkrafttreten des Gesetzes noch nicht rechtskräftig ist.
 
@@ -651,11 +642,11 @@ Das BAFU gibt die minimalen Geodatenmodelle und Darstellungsmodelle für Geobasi
 
 <sup>4</sup> Für Gebäude, die geändert werden sollen, gelten die Artikel 31 und 32 Absatz 3 nur, wenn die Baubewilligung bei Inkrafttreten des Gesetzes noch nicht rechtskräftig ist.
 
-###### Art. 48[^63]
+###### Art. 48[^69]
 
-###### Art. 48a[^64]
+###### Art. 48a[^70]
 
-###### Art. 49[^65]
+###### Art. 49[^71]
 
 ## 3. Abschnitt: Inkrafttreten
 
@@ -706,7 +697,7 @@ Anhang 2
 
 ## 2 Messgeräte
 
-Für die Messgeräte, die zur Messung der Lärmimmissionen verwendet werden, gelten die Anforderungen der Messmittelverordnung vom 15. Februar 2006[^66] und der entsprechenden Ausführungsvorschriften des Eidgenössischen Justiz- und Polizeidepartements.
+Für die Messgeräte, die zur Messung der Lärmimmissionen verwendet werden, gelten die Anforderungen der Messmittelverordnung vom 15. Februar 2006[^72] und der entsprechenden Ausführungsvorschriften des Eidgenössischen Justiz- und Polizeidepartements.
 
 Anhang 3
 
@@ -1118,7 +1109,7 @@ Anhang 7
 - f. Schrotflinten;
 - g. weitere Feuerwaffen.
 
-<sup>3</sup> Die zivilen Schiessanlagen gelten als öffentlich, soweit auf diesen Schiessübungen nach den Artikeln 62 und 63 des Militärgesetzes vom 3. Februar 1995[^67] durchgeführt werden.
+<sup>3</sup> Die zivilen Schiessanlagen gelten als öffentlich, soweit auf diesen Schiessübungen nach den Artikeln 62 und 63 des Militärgesetzes vom 3. Februar 1995[^73] durchgeführt werden.
 
 ## 2 Belastungsgrenzwerte
 
@@ -1130,7 +1121,7 @@ Anhang 7
 | III | 60 | 65 | 75 |
 | IV | 65 | 70 | 80 |
 
-Für Lärm von öffentlichen Anlagen nach Ziffer 1 Absatz 3[^68], bei welchen die Waffenkategorien a oder b eine Pegelkorrektur Ki < –15 aufweisen, gelten keine Alarmwerte. Für solche Anlagen entfallen Schallschutzmassnahmen nach Artikel 15. Die ermittelte Pegelkorrektur Ki berechnet sich nach Ziffer 321.
+Für Lärm von öffentlichen Anlagen nach Ziffer 1 Absatz 3[^74], bei welchen die Waffenkategorien a oder b eine Pegelkorrektur Ki < –15 aufweisen, gelten keine Alarmwerte. Für solche Anlagen entfallen Schallschutzmassnahmen nach Artikel 15. Die ermittelte Pegelkorrektur Ki berechnet sich nach Ziffer 321.
 
 ## 3 Ermittlung des Beurteilungspegels
 
@@ -1317,70 +1308,76 @@ Dabei bedeutet:
 <sup>2</sup> Fehlen bei bestehenden militärischen Waffen-, Schiess- und Übungsplätzen Angaben über Schusszahlen oder werden solche Anlagen neu erstellt oder geändert, so wird die Schusszahl anhand von Prognosen über die künftige Nutzung bestimmt.
 
 [^1]: SR 814.01
-[^2]: Aufgehoben durch Ziff. I der V vom 12. April 2000, mit Wirkung seit 1. Mai 2000 (AS 2000 1388).
-[^3]: Fassung gemäss Ziff. I der V vom 23. Aug. 2006, in Kraft seit 1. Nov. 2006 (AS 2006 3693).
-[^4]: Fassung gemäss Ziff. I der V vom 30. Juni 2010, in Kraft seit 1. Aug. 2010 (AS 2010 3223).
-[^5]: Fassung gemäss Ziff. I der V vom 29. Sept. 2023, in Kraft seit 1. Nov. 2023 (AS 2023 582).
-[^6]: Fassung gemäss Ziff. I der V vom 16. Juni 1997, in Kraft seit 1. Aug. 1997 (AS 1997 1588).
-[^7]: Eingefügt durch Ziff. I der V vom 29. Sept. 2023, in Kraft seit 1. Nov. 2023 (AS 2023 582).
-[^8]: Fassung gemäss Ziff. I der V vom 30. Juni 2010, in Kraft seit 1. Aug. 2010 (AS 2010 3223).
-[^9]: Fassung gemäss Ziff. I der V vom 16. Juni 1997, in Kraft seit 1. Aug. 1997 (AS 1997 1588).
-[^10]: SR 725.116.2
-[^11]: Eingefügt durch Ziff. I der V vom 1. Sept. 2004, in Kraft seit 1. Okt. 2004 (AS 2004 4167).
-[^12]: SR 742.144
-[^13]: Eingefügt durch Ziff. I der V vom 1. Sept. 2004, in Kraft seit 1. Okt. 2004 (AS 2004 4167).
-[^14]: AS 2006 3693
-[^15]: Eingefügt durch Ziff. I der V vom 23. Aug. 2006 (AS 2006 3693). Fassung gemäss Ziff. I der V vom 30. Juni 2010, in Kraft seit 1. Aug. 2010 (AS 2010 3223).
-[^16]: Aufgehoben durch Ziff. I der V vom 1. Sept. 2004, mit Wirkung seit 1. Okt. 2004 (AS 2004 4167).
-[^17]: Fassung gemäss Ziff. I 14 der V vom 7. Nov. 2007 über die Neugestaltung des Finanzausgleichs und die Aufgabenteilung zwischen Bund und Kantonen, in Kraft seit 1. Jan. 2008 (AS 2007 5823).
-[^18]: Ausdruck gemäss Ziff. I der V vom 29. Sept. 2023, in Kraft seit 1. Nov. 2023 (AS 2023 582). Diese Änd. wurde im ganzen Erlass berücksichtigt.
-[^19]: Fassung gemäss Ziff. I 14 der V vom 7. Nov. 2007 über die Neugestaltung des Finanzausgleichs und die Aufgabenteilung zwischen Bund und Kantonen, in Kraft seit 1. Jan. 2008 (AS 2007 5823).
-[^20]: Fassung gemäss Ziff. I der V vom 21. Febr. 2018, in Kraft seit 1. April 2018 (AS 2018 965).
-[^21]: SR 725.116.2
-[^22]: Fassung des zweiten Satzes gemäss Ziff. I der V vom 12. Mai 2021, in Kraft seit 1. Jan. 2025 (AS 2021 293).
-[^23]: Eingefügt durch Ziff. I der V vom 21. Febr. 2018 (AS 2018 965). Aufgehoben durch Ziff. I der V vom 12. Mai 2021, mit Wirkung seit 1. Juli 2021 (AS 2021 293).
-[^24]: Aufgehoben durch Ziff. I der V vom 12. Mai 2021, mit Wirkung seit 1. Jan. 2025 (AS 2021 293).
-[^25]: Fassung gemäss Ziff. I der V vom 12. Mai 2021, in Kraft seit 1. Jan. 2025 (AS 2021 293).
+[^2]: Fassung gemäss Ziff. I der V vom 25. Febr. 2026, in Kraft seit 1. April 2026 (AS 2026 114).
+[^3]: Aufgehoben durch Ziff. I der V vom 12. April 2000, mit Wirkung seit 1. Mai 2000 (AS 2000 1388).
+[^4]: Fassung gemäss Ziff. I der V vom 23. Aug. 2006, in Kraft seit 1. Nov. 2006 (AS 2006 3693).
+[^5]: Fassung gemäss Ziff. I der V vom 30. Juni 2010, in Kraft seit 1. Aug. 2010 (AS 2010 3223).
+[^6]: Fassung gemäss Ziff. I der V vom 29. Sept. 2023, in Kraft seit 1. Nov. 2023 (AS 2023 582).
+[^7]: Fassung gemäss Ziff. I der V vom 16. Juni 1997, in Kraft seit 1. Aug. 1997 (AS 1997 1588).
+[^8]: Eingefügt durch Ziff. I der V vom 29. Sept. 2023, in Kraft seit 1. Nov. 2023 (AS 2023 582).
+[^9]: Fassung gemäss Ziff. I der V vom 30. Juni 2010, in Kraft seit 1. Aug. 2010 (AS 2010 3223).
+[^10]: Fassung gemäss Ziff. I der V vom 16. Juni 1997, in Kraft seit 1. Aug. 1997 (AS 1997 1588).
+[^11]: SR 725.116.2
+[^12]: Eingefügt durch Ziff. I der V vom 1. Sept. 2004, in Kraft seit 1. Okt. 2004 (AS 2004 4167).
+[^13]: SR 742.144
+[^14]: Eingefügt durch Ziff. I der V vom 1. Sept. 2004, in Kraft seit 1. Okt. 2004 (AS 2004 4167).
+[^15]: AS 2006 3693
+[^16]: Eingefügt durch Ziff. I der V vom 23. Aug. 2006 (AS 2006 3693). Fassung gemäss Ziff. I der V vom 30. Juni 2010, in Kraft seit 1. Aug. 2010 (AS 2010 3223).
+[^17]: Aufgehoben durch Ziff. I der V vom 1. Sept. 2004, mit Wirkung seit 1. Okt. 2004 (AS 2004 4167).
+[^18]: Fassung gemäss Ziff. I 14 der V vom 7. Nov. 2007 über die Neugestaltung des Finanzausgleichs und die Aufgabenteilung zwischen Bund und Kantonen, in Kraft seit 1. Jan. 2008 (AS 2007 5823).
+[^19]: Ausdruck gemäss Ziff. I der V vom 29. Sept. 2023, in Kraft seit 1. Nov. 2023 (AS 2023 582). Diese Änd. wurde im ganzen Erlass berücksichtigt.
+[^20]: Fassung gemäss Ziff. I 14 der V vom 7. Nov. 2007 über die Neugestaltung des Finanzausgleichs und die Aufgabenteilung zwischen Bund und Kantonen, in Kraft seit 1. Jan. 2008 (AS 2007 5823).
+[^21]: Fassung gemäss Ziff. I der V vom 21. Febr. 2018, in Kraft seit 1. April 2018 (AS 2018 965).
+[^22]: SR 725.116.2
+[^23]: Fassung des zweiten Satzes gemäss Ziff. I der V vom 12. Mai 2021, in Kraft seit 1. Jan. 2025 (AS 2021 293).
+[^24]: Eingefügt durch Ziff. I der V vom 21. Febr. 2018 (AS 2018 965). Aufgehoben durch Ziff. I der V vom 12. Mai 2021, mit Wirkung seit 1. Juli 2021 (AS 2021 293).
+[^25]: Aufgehoben durch Ziff. I der V vom 12. Mai 2021, mit Wirkung seit 1. Jan. 2025 (AS 2021 293).
 [^26]: Fassung gemäss Ziff. I der V vom 12. Mai 2021, in Kraft seit 1. Jan. 2025 (AS 2021 293).
-[^27]: Eingefügt durch Ziff. I der V vom 12. Mai 2021, in Kraft seit 1. Jan. 2025 (AS 2021 293).
-[^28]: Fassung gemäss Ziff. I der V vom 21. Febr. 2018, in Kraft seit 1. April 2018 (AS 2018 965).
-[^29]: Fassung gemäss Ziff. I der V vom 12. Mai 2021, in Kraft seit 1. Jan. 2025 (AS 2021 293).
+[^27]: Fassung gemäss Ziff. I der V vom 12. Mai 2021, in Kraft seit 1. Jan. 2025 (AS 2021 293).
+[^28]: Eingefügt durch Ziff. I der V vom 12. Mai 2021, in Kraft seit 1. Jan. 2025 (AS 2021 293).
+[^29]: Fassung gemäss Ziff. I der V vom 21. Febr. 2018, in Kraft seit 1. April 2018 (AS 2018 965).
 [^30]: Fassung gemäss Ziff. I der V vom 12. Mai 2021, in Kraft seit 1. Jan. 2025 (AS 2021 293).
-[^31]: SR 616.1
-[^32]: Aufgehoben durch Ziff. I der V vom 16. Juni 1997, mit Wirkung seit 1. Aug. 1997 (AS 1997 1588).
-[^33]: Fassung gemäss Ziff. I der V vom 30. Juni 2010, in Kraft seit 1. Aug. 2010 (AS 2010 3223).
-[^34]: Fassung gemäss Ziff. I der V vom 16. Juni 1997, in Kraft seit 1. Aug. 1997 (AS 1997 1588).
-[^35]: Eingefügt durch Ziff. I der V vom 28. Nov. 2014, in Kraft seit 2. Febr. 2015 (AS 2014 4501).
-[^36]: Die aufgeführte Norm kann beim Schweizerischen Ingenieur- und Architekten-Verein (SIA), Selnaustrasse 16, 8027 Zürich, kostenlos eingesehen oder unter www.sia.ch gegen Bezahlung bezogen werden.
-[^37]: Fassung des zweiten Satzes gemäss Ziff. I der V vom 12. April 2000, in Kraft seit 1. Mai 2000 (AS 2000 1388).
-[^38]: Fassung gemäss Ziff. I der V vom 1. Sept. 2004, in Kraft seit 1. Okt. 2004 (AS 2004 4167).
-[^39]: Fassung gemäss Ziff. I der V vom 1. Sept. 2004, in Kraft seit 1. Okt. 2004 (AS 2004 4167).
-[^40]: Aufgehoben durch Art. 15 der V vom 4. Dez. 2015 über die Lärmsanierung der Eisenbahnen, mit Wirkung seit 1. Jan. 2016 (AS 2015 5691).
-[^41]: Fassung gemäss Ziff. I der V vom 1. Sept. 2004, in Kraft seit 1. Okt. 2004 (AS 2004 4167).
-[^42]: Fassung gemäss Ziff. I der V vom 30. Juni 2010, in Kraft seit 1. Aug. 2010 (AS 2010 3223).
-[^43]: Eingefügt durch Ziff. I der V vom 12. April 2000 (AS 2000 1388). Fassung gemäss Ziff. I der V vom 1. Sept. 2004, in Kraft seit 1. Okt. 2004 (AS 2004 4167).
-[^44]: Fassung gemäss Ziff. I der V vom 1. Sept. 2004, in Kraft seit 1. Okt. 2004 (AS 2004 4167 4313).
-[^45]: Eingefügt durch Ziff. I der V vom 12. April 2000, in Kraft seit 1. Mai 2000 (AS 2000 1388).
-[^46]: Ursprünglich Abs. 2.
-[^47]: Die Berichtigung vom 7. Mai 2019 betrifft nur den französischen Text (AS 2019 1337).
-[^48]: SR 700
-[^49]: Fassung gemäss Ziff. IV 31 der V vom 22. Aug. 2007 zur formellen Bereinigung des Bundesrechts, in Kraft seit 1. Jan. 2008 (AS 2007 4477).
-[^50]: Aufgehoben durch Ziff. 1 der V vom 27. Juni 1995, mit Wirkung seit 1. Aug. 1995 (AS 1995 3694).
-[^51]: Fassung gemäss Ziff. II 14 der V vom 2. Febr. 2000 zum BG über die Koordination und Vereinfachung von Entscheidverfahren, in Kraft seit 1. März 2000 (AS 2000 703).
-[^52]: Eingefügt gemäss Anhang 2 Ziff. 9 der V vom 21. Mai 2008 über Geoinformation, in Kraft seit 1. Juli 2008 (AS 2008 2809).
-[^53]: SR 742.101
-[^54]: SR 748.0
-[^55]: SR 734.0
-[^56]: SR 743.01
-[^57]: Fassung gemäss Ziff. I der V vom 30. Juni 2010, in Kraft seit 1. Aug. 2010 (AS 2010 3223).
-[^58]: Eingefügt durch Ziff. I der V vom 30. Juni 2010, in Kraft seit 1. Aug. 2010 (AS 2010 3223).
-[^59]: Eingefügt durch Ziff. I der V vom 30. Juni 2010, in Kraft seit 1. Aug. 2010 (AS 2010 3223).
-[^60]: Fassung gemäss Anhang 2 Ziff. 9 der V vom 21. Mai 2008 über Geoinformation, in Kraft seit 1. Juli 2008 (AS 2008 2809).
-[^61]: SR 510.620
-[^62]: Fassung gemäss Ziff. I der V vom 23. Aug. 2006, in Kraft seit 1. Nov. 2006 (AS 2006 3693).
-[^63]: Aufgehoben durch Ziff. I der V vom 30. Juni 2010, mit Wirkung seit 1. Aug. 2010 (AS 2010 3223).
-[^64]: Eingefügt durch Ziff. I der V vom 1. Sept. 2004 (AS 2004 4167). Aufgehoben durch Ziff. I der V vom 21. Febr. 2018, mit Wirkung seit 1. April 2018 (AS 2018 965).
-[^65]: Aufgehoben durch Ziff. IV 31 der V vom 22. Aug. 2007 zur formellen Bereinigung des Bundesrechts, mit Wirkung seit 1. Jan. 2008 (AS 2007 4477).
-[^66]: SR 941.210
-[^67]: SR 510.10
-[^68]: Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. Aug. 2010 angepasst.
+[^31]: Fassung gemäss Ziff. I der V vom 12. Mai 2021, in Kraft seit 1. Jan. 2025 (AS 2021 293).
+[^32]: SR 616.1
+[^33]: Fassung gemäss Ziff. I der V vom 25. Febr. 2026, in Kraft seit 1. April 2026 (AS 2026 114).
+[^34]: Aufgehoben durch Ziff. I der V vom 25. Febr. 2026, mit Wirkung seit 1. April 2026 (AS 2026 114).
+[^35]: Fassung gemäss Ziff. I der V vom 16. Juni 1997, in Kraft seit 1. Aug. 1997 (AS 1997 1588).
+[^36]: Eingefügt durch Ziff. I der V vom 25. Febr. 2026, in Kraft seit 1. April 2026 (AS 2026 114).
+[^37]: Fassung gemäss Ziff. I der V vom 25. Febr. 2026, in Kraft seit 1. April 2026 (AS 2026 114).
+[^38]: Eingefügt durch Ziff. I der V vom 28. Nov. 2014 (AS 2014 4501). Aufgehoben durch Ziff. I der V vom 25. Febr. 2026, mit Wirkung seit 1. April 2026 (AS 2026 114).
+[^39]: Fassung des zweiten Satzes gemäss Ziff. I der V vom 12. April 2000, in Kraft seit 1. Mai 2000 (AS 2000 1388).
+[^40]: Fassung gemäss Ziff. I der V vom 25. Febr. 2026, in Kraft seit 1. April 2026 (AS 2026 114).
+[^41]: Fassung gemäss Ziff. I der V vom 25. Febr. 2026, in Kraft seit 1. April 2026 (AS 2026 114).
+[^42]: Fassung gemäss Ziff. I der V vom 1. Sept. 2004, in Kraft seit 1. Okt. 2004 (AS 2004 4167).
+[^43]: Fassung gemäss Ziff. I der V vom 1. Sept. 2004, in Kraft seit 1. Okt. 2004 (AS 2004 4167).
+[^44]: Aufgehoben durch Art. 15 der V vom 4. Dez. 2015 über die Lärmsanierung der Eisenbahnen, mit Wirkung seit 1. Jan. 2016 (AS 2015 5691).
+[^45]: Fassung gemäss Ziff. I der V vom 1. Sept. 2004, in Kraft seit 1. Okt. 2004 (AS 2004 4167).
+[^46]: Fassung gemäss Ziff. I der V vom 30. Juni 2010, in Kraft seit 1. Aug. 2010 (AS 2010 3223).
+[^47]: Eingefügt durch Ziff. I der V vom 12. April 2000 (AS 2000 1388). Fassung gemäss Ziff. I der V vom 1. Sept. 2004, in Kraft seit 1. Okt. 2004 (AS 2004 4167).
+[^48]: Fassung gemäss Ziff. I der V vom 1. Sept. 2004, in Kraft seit 1. Okt. 2004 (AS 2004 4167 4313).
+[^49]: Eingefügt durch Ziff. I der V vom 12. April 2000, in Kraft seit 1. Mai 2000 (AS 2000 1388).
+[^50]: Ursprünglich Abs. 2.
+[^51]: Die Berichtigung vom 7. Mai 2019 betrifft nur den französischen Text (AS 2019 1337).
+[^52]: Eingefügt durch Ziff. I der V vom 25. Febr. 2026, in Kraft seit 1. April 2026 (AS 2026 114).
+[^53]: Eingefügt durch Ziff. I der V vom 25. Febr. 2026, in Kraft seit 1. April 2026 (AS 2026 114).
+[^54]: SR 700
+[^55]: Fassung gemäss Ziff. IV 31 der V vom 22. Aug. 2007 zur formellen Bereinigung des Bundesrechts, in Kraft seit 1. Jan. 2008 (AS 2007 4477).
+[^56]: Aufgehoben durch Ziff. 1 der V vom 27. Juni 1995, mit Wirkung seit 1. Aug. 1995 (AS 1995 3694).
+[^57]: Fassung gemäss Ziff. II 14 der V vom 2. Febr. 2000 zum BG über die Koordination und Vereinfachung von Entscheidverfahren, in Kraft seit 1. März 2000 (AS 2000 703).
+[^58]: Eingefügt gemäss Anhang 2 Ziff. 9 der V vom 21. Mai 2008 über Geoinformation, in Kraft seit 1. Juli 2008 (AS 2008 2809).
+[^59]: SR 742.101
+[^60]: SR 748.0
+[^61]: SR 734.0
+[^62]: SR 743.01
+[^63]: Fassung gemäss Ziff. I der V vom 30. Juni 2010, in Kraft seit 1. Aug. 2010 (AS 2010 3223).
+[^64]: Eingefügt durch Ziff. I der V vom 30. Juni 2010, in Kraft seit 1. Aug. 2010 (AS 2010 3223).
+[^65]: Eingefügt durch Ziff. I der V vom 30. Juni 2010, in Kraft seit 1. Aug. 2010 (AS 2010 3223).
+[^66]: Fassung gemäss Anhang 2 Ziff. 9 der V vom 21. Mai 2008 über Geoinformation, in Kraft seit 1. Juli 2008 (AS 2008 2809).
+[^67]: SR 510.620
+[^68]: Fassung gemäss Ziff. I der V vom 23. Aug. 2006, in Kraft seit 1. Nov. 2006 (AS 2006 3693).
+[^69]: Aufgehoben durch Ziff. I der V vom 30. Juni 2010, mit Wirkung seit 1. Aug. 2010 (AS 2010 3223).
+[^70]: Eingefügt durch Ziff. I der V vom 1. Sept. 2004 (AS 2004 4167). Aufgehoben durch Ziff. I der V vom 21. Febr. 2018, mit Wirkung seit 1. April 2018 (AS 2018 965).
+[^71]: Aufgehoben durch Ziff. IV 31 der V vom 22. Aug. 2007 zur formellen Bereinigung des Bundesrechts, mit Wirkung seit 1. Jan. 2008 (AS 2007 4477).
+[^72]: SR 941.210
+[^73]: SR 510.10
+[^74]: Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. Aug. 2010 angepasst.
