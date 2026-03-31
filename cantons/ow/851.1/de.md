@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "851.1"
 title: "Einführungsgesetz zum Krankenversicherungsgesetz"
 lang: "de"
-version: "2022-01-01"
-source: "https://gdb.ow.ch/api/de/texts_of_law/851.1/versions/1694/show_as_json"
+version: "2026-04-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/851.1/versions/1965/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12621"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Einführungsgesetz<br>zum Krankenversicherungsgesetz
 
 (EG KVG)
 
-vom 28.01.1999 (Stand 01.01.2022)
+vom 28.01.1999 (Stand 01.04.2026)
 
 Der Kantonsrat des Kantons Obwalden,
 
@@ -39,11 +39,11 @@ beschliesst:
 
 <sup>1</sup> Ein Anspruch auf Prämienverbilligung besteht, soweit die kantonalen Richtprämien der obligatorischen Krankenpflegegrundversicherung den Selbstbehalt gemäss Absatz 2 übersteigen und die Voraussetzungen gemäss Art. 7 der Verordnung zum Einführungsgesetz zum Krankenversicherungsgesetz (V zum EG KVG)[^3] erfüllt sind. \*
 
-<sup>2</sup> Der Selbstbehalt entspricht einem bestimmten Prozentsatz des anrechenbaren Einkommens. Der Prozentsatz verläuft linear und steigt ab einer bestimmten Grenze des anrechenbaren Einkommens an (linear-progressives System). Er wird vom Kantonsrat jährlich durch Kantonsratsbeschluss abschliessend festgelegt. \*
+<sup>2</sup> Der Selbstbehalt entspricht einem bestimmten Prozentsatz des anrechenbaren Einkommens und beträgt zwischen 9,0 und 12,0 Prozent. Der Prozentsatz verläuft linear und steigt ab einer bestimmten Grenze des anrechenbaren Einkommens an (linear-progressives System). Er wird vom Regierungsrat jeweils im Vorjahr festgelegt. \*
 
 <sup>3</sup> Für untere und mittlere Einkommen werden die kantonalen Richtprämien von Kindern um mindestens 80 Prozent und von jungen Erwachsenen in Ausbildung um mindestens 50 Prozent gemäss Art. 7 Abs. 3 und 4 V zum EG KVG verbilligt (Mindestanspruch). \*
 
-<sup>4</sup> Der in das Budget aufzunehmende Kantonsbeitrag entspricht mindestens 8,5 Prozent der Prämienkosten der obligatorischen Krankenpflegeversicherung des Kantons Obwalden. \*
+<sup>4</sup> … \*
 
 <sup>5</sup> Die Prämienverbilligung darf, vorbehältlich bundesrechtlicher Vorgaben, die im Anspruchsjahr geschuldeten Prämien für die obligatorische Krankenpflegeversicherung nicht übersteigen. \*
 
@@ -92,6 +92,10 @@ beschliesst:
 
 <sup>1</sup> Der Kantonsrat erlässt die zum Vollzug dieses Gesetzes notwendigen Vorschriften durch Verordnung. Insbesondere regelt er Anspruchsberechtigung, Verfahren und Zuständigkeiten der Prämienverbilligung in der Krankenversicherung.
 
+###### Art. 7a \* Evaluation
+
+<sup>1</sup> Der Regierungsrat legt dem Kantonsrat nach Ablauf von vier Jahren seit Aufhebung von Art. 2 Abs. 4 dieses Gesetzes einen Evaluationsbericht vor und beantragt allfällige Massnahmen.
+
 ###### Art. 8 Inkrafttreten
 
 <sup>1</sup> Der Regierungsrat bestimmt, wann dieses Gesetz in Kraft tritt.[^7] Es unterliegt dem fakultativen Referendum.
@@ -116,7 +120,8 @@ geändert durch
 - Nachtrag vom 27. Januar 2011, in Kraft rückwirkend seit 1. Januar 2011(OGS 2011, 10 und 17)
 - Nachtrag vom 25. April 2013, in Kraft seit 1. Januar 2014 (OGS 2013, 27 und 32),
 - Nachtrag vom 28. Juni 2019 (OGS 2019, 28), Botschaft und Vorlage des Regierungsrats vom 2. April 2019, Kantonsratssitzungen vom 23. Mai und 28. Juni 2019 (22.19.02), in Kraft seit 1. Januar 2020 (OGS 2019, 39),
-- Nachtrag zum Gesundheitsgesetz vom 25. Juni 2021 (OGS 2021, 23), Botschaft und Vorlage des Regierungsrats vom 9. März 2021), Kantonsratssitzungen vom 27. Mai und 25. Juni 2021 (22.21.01), Volksabstimmung vom 28. November 2021 (ABl 2021, 1747), in Kraft seit 1. Januar 2022 (OGS 2021, 41)
+- Nachtrag zum Gesundheitsgesetz vom 25. Juni 2021 (OGS 2021, 23), Botschaft und Vorlage des Regierungsrats vom 9. März 2021), Kantonsratssitzungen vom 27. Mai und 25. Juni 2021 (22.21.01), Volksabstimmung vom 28. November 2021 (ABl 2021, 1747), in Kraft seit 1. Januar 2022 (OGS 2021, 41),
+- Nachtrag vom 22. Mai 2025 (OGS 2025, 8), Abstimmungserläuterungen vom 30. November 2025 (OGS 2025, 21a), Volksabstimmung vom 30. November 2025 (ABl 2025, 1683), in Kraft seit 1. April 2026 (OGS 2023, 33)
 
 Der Nachtrag vom 28. Januar 2016 (OGS 2016, 9 und OGS 2016, 18 und 26) wurde an der Volksabstimmung vom 25. September 2016 (OGS 2016, 15, 52, 53 und 54) abgelehnt.
 
@@ -147,6 +152,9 @@ OGS 1999, 64
 | 28.06.2019 | 01.01.2020 | Art. 2 Abs. 5 | eingefügt | OGS 2019, 28 |
 | 25.06.2021 | 01.01.2022 | Titel 2a. | eingefügt | OGS 2021, 23 |
 | 25.06.2021 | 01.01.2022 | Art. 4a | eingefügt | OGS 2021, 23 |
+| 22.05.2025 | 01.04.2026 | Art. 2 Abs. 2 | geändert | OGS 2025, 8 |
+| 22.05.2025 | 01.04.2026 | Art. 2 Abs. 4 | aufgehoben | OGS 2025, 8 |
+| 22.05.2025 | 01.04.2026 | Art. 7a | eingefügt | OGS 2025, 8 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -164,15 +172,18 @@ OGS 1999, 64
 | Art. 2 Abs. 1 | 25.04.2013 | 01.01.2014 | geändert | OGS 2013, 27 |
 | Art. 2 Abs. 2 | 20.09.2001 | 01.01.2002 | geändert | OGS 2001, 83 |
 | Art. 2 Abs. 2 | 04.12.2008 | 01.01.2009 | geändert | OGS 2008, 108 |
+| Art. 2 Abs. 2 | 22.05.2025 | 01.04.2026 | geändert | OGS 2025, 8 |
 | Art. 2 Abs. 3 | 25.04.2013 | 01.01.2014 | geändert | OGS 2013, 27 |
 | Art. 2 Abs. 3 | 28.06.2019 | 01.01.2020 | geändert | OGS 2019, 28 |
 | Art. 2 Abs. 4 | 27.01.2011 | 01.01.2011 | geändert | OGS 2011, 10 |
+| Art. 2 Abs. 4 | 22.05.2025 | 01.04.2026 | aufgehoben | OGS 2025, 8 |
 | Art. 2 Abs. 5 | 28.06.2019 | 01.01.2020 | eingefügt | OGS 2019, 28 |
 | Titel 2a. | 25.06.2021 | 01.01.2022 | eingefügt | OGS 2021, 23 |
 | Art. 4a | 25.06.2021 | 01.01.2022 | eingefügt | OGS 2021, 23 |
 | Art. 5 Abs. 2 | 21.05.2010 | 01.01.2011 | geändert | OGS 2010, 33 |
 | Art. 5 Abs. 3 | 21.05.2010 | 01.01.2011 | geändert | OGS 2010, 33 |
 | Art. 6 Abs. 1 | 14.10.2005 | 01.01.2007 | geändert | OGS 2005, 61 |
+| Art. 7a | 22.05.2025 | 01.04.2026 | eingefügt | OGS 2025, 8 |
 
 [^1]: SR 832.10
 [^2]: GDB 101.0
