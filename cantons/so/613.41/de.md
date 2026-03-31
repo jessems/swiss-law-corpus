@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "613.41"
 title: "Vollzugsverordnung zum Bundesgesetz über die Verrechnungssteuer"
 lang: "de"
-version: "2006-01-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/613.41/versions/3398/show_as_json"
+version: "2026-04-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/613.41/versions/5631/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15599"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Vollzugsverordnung zum Bundesgesetz über die Verrechnungssteuer
 
-Vom 12.05.1967 (Stand 01.01.2006)
+Vom 12.05.1967 (Stand 01.04.2026)
 
 Der Regierungsrat des Kantons Solothurn
 
@@ -30,7 +30,7 @@ beschliesst:
 - a) dem Finanzdepartement;
 - b)\* dem Kantonalen Steueramt;
 - c)\* …
-- d)\* den Veranlagungsbehörden für natürliche Personen;
+- d)\*
 - e)\* …
 
 ###### § 2 Finanzdepartement
@@ -47,15 +47,13 @@ beschliesst:
 
 <sup>2</sup> Ihm obliegen insbesondere:\*
 
-- a)\* die Leitung und Überwachung des Rückerstattungswesens bei den Veranlagungsbehörden für natürliche Personen;
+- a)\*
 - b) die Prüfung und der Entscheid über Anträge auf vorzeitige Rückerstattung;
 - c) der Verkehr mit der Eidgenössischen Steuerverwaltung in Rückerstattungsfragen;
 - d) die Rechnungsstellung an die Eidgenössische Steuerverwaltung über die bewilligten Rückerstattungen;
 - e) die Geltendmachung der Rückleistungsansprüche und die Erhebung der verwaltungsrechtlichen Klage nach Artikel 58 Absätze 1 und 4 des Verrechnungssteuergesetzes (VStG).
 
-###### § 5 Veranlagungsbehörden für natürliche Personen
-
-<sup>1</sup> Die Veranlagungsbehörden für natürliche Personen prüfen und entscheiden über die Anträge auf ordentliche Rückerstattung.\*
+###### § 5\* …
 
 ###### § 6\* …
 
@@ -101,7 +99,7 @@ beschliesst:
 
 ###### § 15 Ergänzung
 
-<sup>1</sup> Die Veranlagungsbehörde für natürliche Personen überprüft die Rückerstattungsanträge auf Vollständigkeit und formelle Richtigkeit.\*
+<sup>1</sup> Das Kantonale Steueramt überprüft die Rückerstattungsanträge auf Vollständigkeit und formelle Richtigkeit.\*
 
 <sup>2</sup> Ungenügende Anträge sind zur Ergänzung innert 8 Tagen zurückzusenden.
 
@@ -109,7 +107,7 @@ beschliesst:
 
 ###### § 16 Prüfung und Entscheid
 
-<sup>1</sup> Nach ihrer Vervollständigung prüft die zuständige Veranlagungsbehörde für natürliche Personen die Anträge und fällt nach Abschluss der Untersuchung einen Entscheid nach Artikel 52 VStG.\*
+<sup>1</sup> Nach ihrer Vervollständigung prüft das Kantonale Steueramt die Anträge und fällt nach Abschluss der Untersuchung einen Entscheid nach Artikel 52 VStG.\*
 
 <sup>2</sup> Der Entscheid über den Rückerstattungsantrag wird, sofern eine Veranlagungsverfügung nach § 148 StG ergeht, mit dieser verbunden und eröffnet.\*
 
@@ -117,11 +115,11 @@ beschliesst:
 
 ###### § 17 Einsprache
 
-<sup>1</sup> Gegen den Entscheid kann innert 30 Tagen nach der Eröffnung bei der zuständigen Veranlagungsbehörde für natürliche Personen schriftlich Einsprache eingereicht werden.\*
+<sup>1</sup> Gegen den Entscheid kann innert 30 Tagen nach der Eröffnung beim Kantonalen Steueramt schriftlich Einsprache eingereicht werden.\*
 
 <sup>2</sup> Das Einspracheverfahren richtet sich nach §§ 149 ff. StG. Ist jedoch der Entscheid über den Rückerstattungsanspruch nicht mit einer Veranlagungsverfügung verbunden worden, so finden auf das Verfahren die Artikel 42 und 44 VStG sinngemäss Anwendung.\*
 
-<sup>3</sup> Die Veranlagungsbehörde für natürliche Personen überprüft die Einsprache und trifft einen Entscheid, der dem Einsprecher unter Hinweis auf das Beschwerderecht, gegebenenfalls mit dem Einspracheentscheid in Staatssteuersachen, eröffnet wird.\*
+<sup>3</sup> Das Kantonale Steueramt überprüft die Einsprache und trifft einen Entscheid, der dem Einsprecher unter Hinweis auf das Beschwerderecht, gegebenenfalls mit dem Einspracheentscheid in Staatssteuersachen, eröffnet wird.\*
 
 ###### § 18 Rekurs
 
@@ -256,6 +254,13 @@ GS 84, 38
 | 11.01.2005 | 01.01.2006 | § 15 Abs. 1 | geändert | - |
 | 11.01.2005 | 01.01.2006 | § 16 Abs. 1 | geändert | - |
 | 11.01.2005 | 01.01.2006 | § 16 Abs. 2 | geändert | - |
+| 24.02.2026 | 01.04.2026 | § 1 Abs. 1, d) | geändert | GS 2026, 2 |
+| 24.02.2026 | 01.04.2026 | § 4 Abs. 2, a) | geändert | GS 2026, 2 |
+| 24.02.2026 | 01.04.2026 | § 5 | aufgehoben | GS 2026, 2 |
+| 24.02.2026 | 01.04.2026 | § 15 Abs. 1 | geändert | GS 2026, 2 |
+| 24.02.2026 | 01.04.2026 | § 16 Abs. 1 | geändert | GS 2026, 2 |
+| 24.02.2026 | 01.04.2026 | § 17 Abs. 1 | geändert | GS 2026, 2 |
+| 24.02.2026 | 01.04.2026 | § 17 Abs. 3 | geändert | GS 2026, 2 |
 
 # \* Änderungstabelle - Nach Artikel
 
@@ -265,12 +270,15 @@ GS 84, 38
 | § 1 Abs. 1, b) | 04.07.2000 | 01.01.2000 | geändert | - |
 | § 1 Abs. 1, c) | 04.07.2000 | 01.01.2001 | aufgehoben | - |
 | § 1 Abs. 1, d) | 28.01.1986 | 01.01.1986 | geändert | - |
+| § 1 Abs. 1, d) | 24.02.2026 | 01.04.2026 | geändert | GS 2026, 2 |
 | § 1 Abs. 1, e) | 11.01.2005 | 01.01.2006 | aufgehoben | - |
 | § 3 | 04.07.2000 | 01.01.2001 | totalrevidiert | - |
 | § 4 | 04.07.2000 | 01.01.2001 | Sachüberschrift geändert | - |
 | § 4 Abs. 1 | 04.07.2000 | 01.01.2001 | geändert | - |
 | § 4 Abs. 2 | 04.07.2000 | 01.01.2001 | geändert | - |
 | § 4 Abs. 2, a) | 28.01.1986 | 01.01.1986 | geändert | - |
+| § 4 Abs. 2, a) | 24.02.2026 | 01.04.2026 | geändert | GS 2026, 2 |
+| § 5 | 24.02.2026 | 01.04.2026 | aufgehoben | GS 2026, 2 |
 | § 5 Abs. 1 | 28.01.1986 | 01.01.1986 | geändert | - |
 | § 6 | 11.01.2005 | 01.01.2006 | aufgehoben | - |
 | § 8 Abs. 1 | 04.07.2000 | 01.01.2001 | geändert | - |
@@ -280,12 +288,16 @@ GS 84, 38
 | § 13 Abs. 1 | 28.01.1986 | 01.01.1986 | geändert | - |
 | § 14 | 04.07.2000 | 01.01.2001 | aufgehoben | - |
 | § 15 Abs. 1 | 11.01.2005 | 01.01.2006 | geändert | - |
+| § 15 Abs. 1 | 24.02.2026 | 01.04.2026 | geändert | GS 2026, 2 |
 | § 15 Abs. 3 | 04.07.2000 | 01.01.2001 | geändert | - |
 | § 16 Abs. 1 | 11.01.2005 | 01.01.2006 | geändert | - |
+| § 16 Abs. 1 | 24.02.2026 | 01.04.2026 | geändert | GS 2026, 2 |
 | § 16 Abs. 2 | 11.01.2005 | 01.01.2006 | geändert | - |
 | § 17 Abs. 1 | 28.01.1986 | 01.01.1986 | geändert | - |
+| § 17 Abs. 1 | 24.02.2026 | 01.04.2026 | geändert | GS 2026, 2 |
 | § 17 Abs. 2 | 28.01.1986 | 01.01.1986 | geändert | - |
 | § 17 Abs. 3 | 04.07.2000 | 01.01.2001 | geändert | - |
+| § 17 Abs. 3 | 24.02.2026 | 01.04.2026 | geändert | GS 2026, 2 |
 | § 18 Abs. 1 | 28.01.1986 | 01.01.1986 | geändert | - |
 | § 18 Abs. 2 | 28.01.1986 | 01.01.1986 | geändert | - |
 | § 19 Abs. 1 | 28.01.1986 | 01.01.1986 | geändert | - |
