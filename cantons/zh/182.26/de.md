@@ -1,264 +1,207 @@
 ---
 jurisdiction: "ZH"
 number: "182.26"
-title: "Reglement der römisch-katholischen Körperschaft des Kantons Zürich über Baukostenbeiträge an die römisch-katholischen Kirchgemeinden des Kantons Zürich"
+title: "Reglement der Römisch-katholischen Körperschaft des Kantons Zürich über Baukostenbeiträge an die römisch-katholischen Kirchgemeinden des Kantons Zürich"
 lang: "de"
-version: "2019-01-01"
-source: "https://www.lexfind.ch/tolv/131387/de"
+version: "2026-04-01"
+source: "https://zh.odat.ch/cc/182.26-132.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23372"
-format: "pdf"
+format: "odat"
+license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
 ---
 
-Baubeitragsreglement
+Reglement der Römisch-katholischen Körperschaft des Kantons Zürich über Baukostenbeiträge an die römisch-katholischen Kirchgemeinden des Kantons Zürich (Baubeitragsreglement)
 
-182.26
+(vom 29. Juni 2006)[^1]
 
-Reglement
-der römisch-katholischen Körperschaft des Kantons
-Zürich über Baukostenbeiträge an die römischkatholischen Kirchgemeinden des Kantons Zürich
-(Baubeitragsreglement)
-(vom 29. Juni 2006)1
 Die Synode der römisch-katholischen Körperschaft des Kantons Zürich,
-nach Einsichtnahme in den Antrag der Zentralkommission vom 6. März
-2006,
+
+nach Einsichtnahme in den Antrag der Zentralkommission vom 6. März 2006,
+
 beschliesst:
 
-1. Abschnitt: Allgemeine Bestimmungen
-§ 1. Gestützt auf Art. 40 der Kirchenordnung2 erlässt die Synode Grundlage
-nachstehendes Reglement über Baukostenbeiträge an die römischkatholischen Kirchgemeinden des Kantons Zürich.
-§ 2. 1 Dieses Reglement regelt das Verfahren zur Ausrichtung von Gegenstand
-Baukostenbeiträgen und von Beiträgen an den Erwerb von Gebäuden
-und Grundstücken aus der Zentralkasse.
-2 Treten Kirchenstiftungen oder Kirchenbauvereine als Bauherrschaft auf, hat dieses Reglement ebenfalls Gültigkeit, sofern die Benützung der Gebäude durch Kirchgemeindeversammlungsbeschluss
-vertraglich geregelt ist und die Folgekosten durch die Kirchgemeinde
-übernommen werden.
-§ 3. Zweckverbände von Kirchgemeinden mit einheitlichem SteuerSteuerfuss und zentralem Steuerbezug gelten als Kirchgemeinden im zweckverbände
-Sinne dieses Reglementes.
+# 1. Abschnitt: Allgemeine Bestimmungen
 
-2. Abschnitt: Beiträge an Neubauten, Umbauten und Renovationen
-§ 4. 1 Die Körperschaft richtet Beiträge aus an die Kosten von BeitragsberechNeubauten, Erweiterungsbauten, Umbauten und grösseren Renova- tigte Objekte
-tionen von Kirchen und Pfarreizentren, Letztere ohne Mobiliar, sofern
-die Kosten ganz oder teilweise durch Steuererträge finanziert werden.
+###### § 1[^2] Grundlage
 
-1. 1. 19 - 103
+Gestützt auf Art. 68 der Kirchenordnung[^3] erlässt die Synode nachstehendes Reglement über Baukostenbeiträge an die römisch-katholischen Kirchgemeinden des Kantons Zürich.
 
-1
+###### § 2[^2] Gegenstand
 
-182.26
+<sup>1</sup> An Bauten, die zur Entfaltung des kirchlichen Lebens nötig sind, werden den Kirchgemeinden Beiträge ausgerichtet.
 
-Baubeitragsreglement
+<sup>2</sup> Dieses Reglement regelt die Ausgestaltung der Beiträge, die sich insbesondere an den Kriterien der Nachhaltigkeit und der Ökologie orientieren, und das Verfahren.
 
-2 Nicht beitragsberechtigt sind Kosten für Wohnungen jeder Zweckbestimmung, eingeschlossen Wohnungen in Pfarrhäusern, Alters- und
-Pflegeheimen.
-3 Für Reparaturen, die zum laufenden Gebäudeunterhalt gehören,
-sowie für Zusammenzüge von Reparaturen verschiedener Jahre werden keine Beiträge ausgerichtet.
-4 Beitragsberechtigt sind Bauvorhaben, deren Kosten den Betrag
-von Fr. 200 000 oder den Ertrag von 20% der einfachen Staatssteuer
-übersteigen.
+<sup>3</sup> Bauvorhaben von Kirchenstiftungen und Kirchenbauvereinen sind beitragsberechtigt, sofern die Benützung der Gebäude durch Beschluss der Kirchgemeindeversammlung oder des Kirchgemeindeparlaments vertraglich geregelt ist und die Folgekosten durch die Kirchgemeinde übernommen werden.
 
-Zustimmung des
-Generalvikars
+###### § 3[^2] Steuerzweckverbände
 
-§ 5. Für Bauvorhaben hat die Kirchgemeinde, soweit nach innerkirchlichem Recht (Codex Iuris Canonici) erforderlich, vorgängig die
-Zustimmung des Generalvikars einzuholen.
+Zweckverbände von Kirchgemeinden mit einheitlichem Steuerfuss und zentralem Steuerbezug gelten als Kirchgemeinden im Sinne dieses Reglements.
 
-Beitragsgesuch
+# 2. Abschnitt: Beiträge an Neubauten, Umbauten und Renovationen
 
-§ 6. 1 Kirchgemeinden, die Baukostenbeiträge beanspruchen wollen, haben vor der Beschlussfassung durch die Kirchgemeindeversammlung ein Beitragsgesuch an die Zentralkommission zu richten.
-2 Das Beitragsgesuch muss enthalten:
-a. Nachweis von Bedürfnis, Zweckmässigkeit und Angemessenheit des
-Bauvorhabens,
-b. Projektbeschrieb und Pläne,
-c. Kostenvoranschlag, gegliedert nach Baukostenplan (BKP),
-d. Finanzierungsplan,
-e. Nachweis der Einhaltung der kantonalen Submissionsverordnung5.
+###### § 4[^2] Beitragsberechtigte Objekte
 
-Prüfung durch
-Zentralkommission7
+<sup>1</sup> Die Körperschaft richtet Beiträge aus an die Kosten von Neubauten, Erweiterungsbauten, Umbauten und grösseren Renovationen von Kirchen und Pfarreizentren, Letztere ohne Mobiliar, sofern das Vorhaben ganz oder teilweise durch Steuererträge finanziert wird.
 
-§ 7. 1 Die Zentralkommission prüft das Bauvorhaben und entscheidet grundsätzlich über die Beitragsberechtigung.
-2 Sie kann verspätet eingereichte Gesuche durch Nichteintreten
-erledigen.
-3 Sie kann das Bauvorhaben begutachten lassen.
-4 Die nicht beitragsberechtigten Kosten werden – soweit bereits bei
-der Gesuchstellung bekannt – ausgeschieden.
-5 Der Entscheid wird der Kirchgemeinde unter Angabe der anrechenbaren Baukosten und des approximativen Baukostenbeitrages
-sowie allfälliger gemäss § 100 der Finanzordnung4 für die Ermittlung
-des Normaufwandes nicht anrechenbarer Baukosten mitgeteilt.7
+<sup>2</sup> Beitragsberechtigt sind Bauvorhaben, deren Kosten den Betrag von Fr. 200 000 oder den Ertrag von 20% der einfachen Staatssteuer übersteigen.
 
-Ablehnung
-des Beitragsgesuches
+<sup>3</sup> Nicht beitragsberechtigt sind Kosten für Wohnungen jeder Zweckbestimmung, eingeschlossen Wohnungen in Pfarrhäusern, Alters- und Pflegeheimen sowie Aufwendungen für den laufenden Gebäudeunterhalt.
 
-§ 8. Besteht für ein Bauvorhaben kein ausreichendes Bedürfnis
-oder sind die Kosten unverhältnismässig hoch, lehnt die Zentralkommission das Beitragsgesuch ab.
+###### § 5 Zustimmung des Generalvikars
 
-2
+Für Bauvorhaben hat die Kirchgemeinde, soweit nach innerkirchlichem Recht (Codex Iuris Canonici) erforderlich, vorgängig die Zustimmung des Generalvikars einzuholen.
 
-Baubeitragsreglement
+###### § 6[^2] Beitragsgesuch
 
-182.26
+Das Beitragsgesuch ist an den Synodalrat zu richten. Es muss enthalten:
 
-§ 9. 1 Lehnt die Zentralkommission ein Beitragsgesuch ab, kann Folgen
-die Kirchgemeinde das Bauvorhaben dennoch ausführen, hat es jedoch der Ablehnung
-aus eigenen Mitteln zu finanzieren.
-2 Die Bau- und Kapitalkosten sind in diesem Fall für die Ermittlung des Normaufwandes der Kirchgemeinde gemäss § 100 der Finanzordnung4 nicht anrechenbar.7
-§ 10. 1 Nachträgliche Änderungen oder Erweiterungen eines Bau- Änderungen
-vorhabens sind unverzüglich der Zentralkommission mitzuteilen. Sie und Kostenüberschreitunwerden wie das ursprüngliche Vorhaben behandelt.
-gen
-2 Überschreitungen des Kostenvoranschlages um mehr als 10%
-oder um mehr als Fr. 100 000 sind so früh als möglich der Zentralkommission zu melden und zu begründen.
-3 Sind die Mehrkosten nicht gerechtfertigt oder Kostenüberschreitungen nicht ausreichend begründet, werden sie bei der Berechnung
-des Beitrages nicht berücksichtigt.
-§ 11. Die Baukostenbeiträge an Steuerzweckverbände können Möglichkeit der
-durch eine jährliche Pauschale abgegolten werden, welche die Synode Pauschalierung
-im Rahmen des Voranschlages festlegt.
-§ 12. 1 Nach Vollendung des Baues ist die nach Baukostenplan Bauabrechnung
-CRB (Schweizerische Zentralstelle für Baurationalisierung) erstellte
-Bauabrechnung der Zentralkommission einzureichen.
-2 Die Bauabrechnung muss vor Einreichung von der für die Kirchgemeinde zuständigen Rechnungsprüfungskommission geprüft und abgenommen sein. Der Abschied der Rechnungsprüfungskommission ist
-der Bauabrechnung beizulegen.
-3 Die Zentralkommission prüft die Bauabrechnung und scheidet
-die nicht beitragsberechtigten Kosten aus.
-4 Die Zentralkommission kann weitere Unterlagen verlangen.
-§ 13. Gestützt auf die Bauabrechnung setzt die Zentralkommis- Definitiver
-sion den definitiven Baukostenbeitrag fest und teilt ihn der Kirch- Beitrag
-gemeinde mit.
-§ 14. 1 Reicht der von der Synode für Baukostenbeiträge veran- Auszahlung
-schlagte Betrag nicht aus, kann die Zentralkommission die Auszahlung
-des Beitrages ohne Zinsfolgen verschieben. Es werden zuerst Beiträge
-an Kirchgemeinden ausgerichtet, die Finanzausgleichsbeiträge beziehen.
-2 Sofern eine Kirchenstiftung oder ein Kirchenbauverein als Bauherrschaft auftritt, erfolgt die Auszahlung an die Kirchgemeinde zur
-Weiterleitung an die Bauherrschaft.
+- a. Antrag an die Kirchgemeindeversammlung oder an das Kirchgemeindeparlament,
+- b. Nachweis von Bedürfnis, Zweckmässigkeit und Angemessenheit des Bauvorhabens,
+- c. Projektbeschrieb und Pläne,
+- d. Kostenvoranschlag (±10%), gegliedert nach Baukostenplan (BKP),
+- e. Finanzierungsplan,
+- f. Nachweis der Einhaltung der Vorschriften über das öffentliche Vergaberecht,
+- g. bei Gesamtsanierungen: Nachweis der Prüfung von Massnahmen, die ökologischen und energetischen Zwecken dienen.
 
-1. 1. 19 - 103
+###### § 7[^2] Prüfung des Beitragsgesuchs
 
-3
+<sup>1</sup> Der Synodalrat prüft das Bauvorhaben aufgrund der vollständig eingereichten Unterlagen und entscheidet über die Beitragsberechtigung.
 
-182.26
+<sup>2</sup> Er kann weitere Unterlagen verlangen und unvollständige Gesuche nach Ansetzung einer Frist durch Nichteintreten erledigen.
 
-Baubeitragsreglement
+<sup>3</sup> Er kann das Bauvorhaben begutachten lassen.
 
-Akontozahlungen
+<sup>4</sup> Die nicht beitragsberechtigten Kosten werden – soweit bereits bei der Gesuchstellung bekannt – ausgeschieden.
 
-§ 15. Die Zentralkommission kann auf Gesuch hin und nach Massgabe der entstandenen Kosten Akontozahlungen ausrichten, die in der
-Regel zwei Drittel des mutmasslichen Beitrages nicht übersteigen sollen.
+<sup>5</sup> Der Entscheid wird der Kirchgemeinde unter Angabe der anrechenbaren Baukosten und des voraussichtlichen Baukostenbeitrags mitgeteilt.
 
-Nicht beitragsberechtigte
-Kosten
+###### § 8[^2] Ablehnung des Beitragsgesuchs
 
-§ 16. Für die Berechnung des Beitrages fallen ausser Betracht:
-a. Erwerb von Land, soweit es nicht für beitragsberechtigte Bauten
-benützt wird,
-b. Räumlichkeiten, die nicht für Zwecke der betreffenden Kirchgemeinde bestimmt sind und anteilmässig Land-, Erschliessungsund Installationskosten,
-c. Räumlichkeiten, Einrichtungen und Ausstattungen, die keinem
-dringlichen Bedürfnis entsprechen, sowie künstlerische Ausschmückungen, Bepflanzungen und Aussenanlagen, die über das
-übliche Mass hinausgehen,
-d. Land- und Bauzinsen,
-e. Sitzungsgelder und Reisespesen, Ausgaben für Grundsteinlegung,
-Aufrichte und Einweihung, Anwalts- und Prozesskosten, Inserate
-und Abstimmungsweisungen,
-f. Nicht im Verhältnis zum Kirchenbau stehende Orgelbauten und
-Glockengeläute.
+Besteht für ein Bauvorhaben kein ausreichendes Bedürfnis oder sind die Kosten unverhältnismässig hoch, lehnt der Synodalrat das Beitragsgesuch ab.
 
-Abzüge
+###### § 9[^2] Folgen der Ablehnung
 
-§ 17. Beiträge aus anderen öffentlichen Gütern, wie politischen
-Gemeinden, Denkmalpflege usw., werden von den beitragsberechtigten Kosten abgezogen.
+Lehnt der Synodalrat ein Beitragsgesuch ab, kann die Kirchgemeinde das Bauvorhaben dennoch ausführen, hat es jedoch aus eigenen Mitteln zu finanzieren.
 
-Beitragshöhe
+###### § 10[^2] Änderungen und Kostenabweichungen
 
-§ 18. 1 Die Berechnung des Beitrages richtet sich nach der Höhe
-der Kirchensteuer der Kirchgemeinde im Durchschnitt der letzten fünf
-Jahre vor dem Bezug des Bauwerks. Das Jahr des Bezugs wird bei den
-fünf Jahren mitgezählt.
-2 Die Beiträge werden nach folgender Skala berechnet:
-Massgebender Steuerfuss
+<sup>1</sup> Nachträgliche Änderungen, Erweiterungen oder grössere finanzielle Abweichungen eines Bauvorhabens sind unverzüglich dem Synodalrat mitzuteilen. Sie werden im Rahmen des ursprünglichen Vorhabens behandelt.
 
-Beitragssatz
+<sup>2</sup> Sind die Mehrkosten nicht gerechtfertigt oder Kostenüberschreitungen nicht ausreichend begründet, werden sie bei der Berechnung des Beitrages nicht berücksichtigt.
 
-unter dem gewogenen kantonalen Mittel
-gewogenes Mittel plus 0–0,99%
-gewogenes Mittel plus 1–1,49%
-gewogenes Mittel plus 1,5–1,99%
-gewogenes Mittel plus 2–2,49%
-gewogenes Mittel plus 2,5–2,99%
-gewogenes Mittel plus 3% und mehr
+###### § 11[^2] Möglichkeit der Pauschalisierung
 
-3%
-5%
-8%
-11%
-14%
-17%
-20%
+Die Baukostenbeiträge an Steuerzweckverbände können durch eine von der Körperschaft festgelegte jährliche Pauschale abgegolten werden, welche die Synode im Rahmen des Budgets genehmigt.
 
-4
+###### § 12[^2] Bauabrechnung
 
-Baubeitragsreglement
+<sup>1</sup> Nach Vollendung des Baus ist die nach Baukostenplan CRB (Schweizerische Zentralstelle für Baurationalisierung) erstellte Bauabrechnung dem Synodalrat einzureichen.
 
-182.26
+<sup>2</sup> Die Bauabrechnung muss vor Einreichung von der für die Kirchgemeinde zuständigen Rechnungsprüfungskommission geprüft und abgenommen sein. Der Abschied der Rechnungsprüfungskommission ist der Bauabrechnung beizulegen.
 
-§ 19. 1 Bei Verkauf von Bauten, für die Baubeiträge ausgerichtet Rückerstattung
-wurden, oder bei deren Verwendung für nicht beitragsberechtigte
-Zwecke sind die Beiträge, die innerhalb der letzten 20 Jahre vor dem
-Verkauf oder der Zweckentfremdung ausgerichtet worden sind, der
-Körperschaft zurückzuerstatten.
-2 Wird für eine verkaufte oder zweckentfremdete Baute sofort ein
-Ersatz beschafft, der dem ursprünglichen Zweck der beitragsberechtigten Baute entspricht, ist der Beitrag nur insofern und in jenem
-Umfang zurückzuerstatten, als der Ersatz billiger zu stehen kommt.
+<sup>3</sup> Der Synodalrat prüft die Bauabrechnung und scheidet die nicht beitragsberechtigten Kosten aus.
 
-3. Abschnitt: Beiträge an den Erwerb von Gebäuden und Grundstücken
-§ 20. Die Kosten für den Kauf von Gebäuden zur Verwendung im BeitragsSinne von § 4 dieses Reglementes sowie für den Erwerb von Grund- berechtigung
-stücken zur Erstellung einer Kirche oder eines Pfarreizentrums gelten
-als beitragsberechtigt.
-§ 21. Beim Abtausch von Gebäuden und Grundstücken bemes- Abtausch von
-sen sich die Beiträge nach der sich daraus ergebenden Belastung der Gebäuden und
-Kirchgemeinde. Für Übertragungen von Objekten aus dem Finanz- Grundstücken
-vermögen in das Verwaltungsvermögen werden keine Beiträge ausgerichtet.
-§ 22. Kirchgemeinden, welche Beiträge beanspruchen wollen, Beitragsgesuch
-haben vor der Beschlussfassung durch die Kirchgemeindeversammlung bei der Zentralkommission ein Gesuch mit folgenden Angaben
-und Unterlagen einzureichen:
-a. Lage, Grösse und Kaufpreis des Objektes
-b. Begründung der Notwendigkeit und Zweckbestimmung
-c. Finanzierungsplan
-d. Situationsplan (Katasterplan)
-e. Grundbuchauszug
-§ 23. Beitragsberechtigt ist der notariell beurkundete Kaufpreis Beitragsberechzuzüglich allfälliger vom Käufer übernommene Grundstückgewinn- tigte Summe
-steuern.
-§ 24. Im Übrigen sind die Beiträge an den Erwerb oder den Weitere
-Abtausch von Gebäuden und Grundstücken wie Baukostenbeiträge Bestimmungen
-zu behandeln. Die entsprechenden Bestimmungen sind sinngemäss
-anzuwenden.
+<sup>4</sup> Er kann weitere Unterlagen verlangen.
 
-1. 1. 19 - 103
+###### § 13[^2] Definitiver Beitrag
 
-5
+Gestützt auf die Bauabrechnung setzt der Synodalrat den definitiven Baukostenbeitrag fest und teilt ihn der Kirchgemeinde mit.
 
-182.26
+###### § 14[^2] Auszahlung
 
-Baubeitragsreglement
+Auszahlungen an Bauvorhaben von Kirchenstiftungen oder Kirchenbauvereinen als Bauherrschaften erfolgen an die Kirchgemeinde zur Weiterleitung.
 
-4. Abschnitt: Schlussbestimmungen
-Änderung bisherigen Rechts
+###### § 15[^2] Akontozahlungen
 
-§ 25. Mit dem Inkrafttreten dieses Reglements werden die §§ 13–
-35 des Reglements über den Finanzausgleich der römisch-katholischen
-Körperschaft des Kantons Zürich vom 25. September 19863 aufgehoben.
+Der Synodalrat kann auf Gesuch hin und nach Massgabe der entstandenen Kosten Akontozahlungen ausrichten, die in der Regel zwei Drittel des voraussichtlichen Beitrags nicht übersteigen.
 
-Inkrafttreten
+###### § 16[^2] Nicht beitragsberechtigte Kosten
 
-§ 26. Die Zentralkommission bestimmt den Zeitpunkt des Inkrafttretens6.
+Für die Berechnung des Beitrags werden nicht berücksichtigt:
 
-1
+- a. Erwerb von Land, soweit es nicht für beitragsberechtigte Bauten genutzt wird,
+- b. Räumlichkeiten, die nicht für Zwecke der betreffenden Kirchgemeinde bestimmt sind und anteilmässig Land-, Erschliessungs- und Installationskosten,
+- c. Räumlichkeiten, Einrichtungen und Ausstattungen, die keinem dringlichen Bedürfnis entsprechen, sowie künstlerische Ausschmückungen, Bepflanzungen und Aussenanlagen, die über das übliche Mass hinausgehen,
+- d. Finanzierungskosten,
+- e. Sitzungsgelder und Reisespesen, Ausgaben für Grundsteinlegung, Aufrichte und Einweihung, Anwalts- und Prozesskosten, Inserate, Abstimmungsweisungen sowie weitere nicht direkt dem Bauvorhaben zurechenbare Kosten.
 
-OS 61, 517.
-LS 182.12.
-3 LS 182.21.
-4 LS 182.25.
-5 LS 720.11.
-6 In Kraft seit 1. Januar 2007.
-7 Fassung gemäss B vom 12. April 2018 (OS 73, 429; ABl 2018-06-08). In Kraft
-seit 1. Januar 2019.
-2
+###### § 17[^2] Abzüge
 
-6
+Beiträge der öffentlichen Hand werden von den beitragsberechtigten Kosten abgezogen, soweit sie nicht der Förderung ökologischer Zwecke dienen.
+
+###### § 17a[^4] Ökologische Fördermassnahmen
+
+Beiträge der öffentlichen Hand, die der Förderung ökologischer Zwecke dienen, werden zusätzlich mit dem Faktor drei multipliziert und zu den beitragsberechtigten Kosten hinzugerechnet.
+
+###### § 18 Beitragshöhe
+
+<sup>1</sup> Die Berechnung des Beitrags richtet sich nach der Höhe der Kirchensteuer der Kirchgemeinde im Durchschnitt der letzten fünf Jahre vor Nutzungsbeginn. Das Jahr des Nutzungsbeginns wird bei den fünf Jahren mitgezählt.[^2]
+
+<sup>2</sup> Die Beiträge werden nach folgender Skala berechnet:
+
+| Massgebender Steuerfuss | Beitragssatz |
+|---|---|
+| unter dem gewogenen kantonalen Mittel | 3% |
+| gewogenes Mittel plus 0–0,99% | 5% |
+| gewogenes Mittel plus 1–1,49% | 8% |
+| gewogenes Mittel plus 1,5–1,99% | 11% |
+| gewogenes Mittel plus 2–2,49% | 14% |
+| gewogenes Mittel plus 2,5–2,99% | 17% |
+| gewogenes Mittel plus 3% und mehr | 20% |
+
+###### § 19 Rückerstattung
+
+<sup>1</sup> Bei Verkauf von Bauten, für die Baubeiträge ausgerichtet wurden, oder bei deren Verwendung für nicht beitragsberechtigte Zwecke sind die Beiträge, die innerhalb der letzten 20 Jahre vor dem Verkauf oder der Zweckentfremdung ausgerichtet worden sind, der Körperschaft zurückzuerstatten.
+
+<sup>2</sup> Wird für eine verkaufte oder zweckentfremdete Baute sofort ein Ersatz beschafft, der dem ursprünglichen Zweck der beitragsberechtigten Baute entspricht, ist der Beitrag nur insofern und in jenem Umfang zurückzuerstatten, als der Ersatz kostengünstiger zu stehen kommt.[^2]
+
+# 3. Abschnitt: Beiträge an den Erwerb von Gebäuden und Grundstücken
+
+###### § 20[^2] Beitragsberechtigung
+
+Die Kosten für den Kauf von Gebäuden zur Verwendung im Sinne von § 4 sowie für den Erwerb von Grundstücken zur Erstellung einer Kirche oder eines Pfarreizentrums sind beitragsberechtigt.
+
+###### § 21[^2] Abtausch und Übertragung von Gebäuden und Grundstücken
+
+<sup>1</sup> Beim Abtausch von Gebäuden und Grundstücken bemessen sich die Beiträge nach der sich daraus ergebenden Belastung der Kirchgemeinde.
+
+<sup>2</sup> Für Übertragungen von Objekten aus dem Finanzvermögen in das Verwaltungsvermögen werden keine Beiträge ausgerichtet.
+
+###### § 22[^2] Beitragsgesuch
+
+Das Beitragsgesuch ist vor der Beschlussfassung durch die Kirchgemeindeversammlung oder das Kirchgemeindeparlament an den Synodalrat einzureichen. Es muss enthalten:
+
+- a. Lage, Grösse und Kaufpreis des Objektes,
+- b. Begründung der Notwendigkeit und Zweckbestimmung,
+- c. Finanzierungsplan,
+- d. Situationsplan (Katasterplan),
+- e. Grundbuchauszug.
+
+###### § 23[^2] Beitragsberechtigte Summe
+
+Beitragsberechtigt ist der notariell beurkundete Kaufpreis zuzüglich allfälliger vom Käufer übernommener Grundstückgewinnsteuern.
+
+###### § 24 Weitere Bestimmungen
+
+Im Übrigen sind die Beiträge an den Erwerb oder den Abtausch von Gebäuden und Grundstücken wie Baukostenbeiträge zu behandeln. Die entsprechenden Bestimmungen sind sinngemäss anzuwenden.
+
+# 4. Abschnitt: Übergangs- und Schlussbestimmungen9
+
+###### § 25[^2] Übergangsbestimmung
+
+Beitragsgesuche, die im Zeitpunkt des Inkrafttretens dieses Reglements noch hängig sind, werden nach neuem Recht behandelt.
+
+###### § 26[^2] Inkrafttreten
+
+Der Synodalrat bestimmt den Zeitpunkt des Inkrafttretens.
+
+[^1]: OS 61, 517.
+[^2]: Fassung gemäss B vom 6. November 2025 (OS 81, 77; ABl 2025-11-28). In Kraft seit 1. April 2026.
+[^3]: LS 182.10.
+[^4]: Eingefügt durch B vom 6. November 2025 (OS 81, 77; ABl 2025-11-28). In Kraft seit 1. April 2026.
+[^5]: LS 182.21.
+[^6]: LS 182.25.
+[^7]: LS 720.11.
+[^8]: In Kraft seit 1. Januar 2007.
+[^9]: Fassung gemäss B vom 12. April 2018 (OS 73, 429; ABl 2018-06-08). In Kraft seit 1. Januar 2019.
