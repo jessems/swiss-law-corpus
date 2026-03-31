@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "651.1"
 title: "Einführungsgesetz zur Bundesgesetzgebung über den Strassenverkehr"
 lang: "de"
-version: "2025-01-01"
-source: "https://gesetze.nw.ch/api/de/texts_of_law/651.1/versions/1332/show_as_json"
+version: "2026-04-01"
+source: "https://gesetze.nw.ch/api/de/texts_of_law/651.1/versions/1489/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12530"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Einführungsgesetz<br>zur Bundesgesetzgebung über den Strassenverkehr \*
 
 (Kantonales Strassenverkehrsgesetz, kSVG)
 
-vom 22.10.2008 (Stand 01.01.2025)
+vom 22.10.2008 (Stand 01.04.2026)
 
 Der Landrat von Nidwalden,
 
@@ -96,7 +96,8 @@ beschliesst:
 - 8. erstattet dem Bund die Meldung der Strassenverkehrsunfälle (Unfallstatistik)[^29];
 - 9. entfernt vorschriftswidrig aufgestellte Fahrzeuge, die den Verkehr behindern oder gefährden, auf Kosten und Gefahr der Fahrzeughalterin oder des ‑halters, sofern diese oder dieser nicht erreichbar ist oder sich weigert, das Fahrzeug selber wegzustellen;
 - 10. zieht herumstehende Fahrzeuge und Anhänger ein, die Anlass zur polizeilichen Überprüfung geben, und führt sie der Fahrzeugfahndung zu;
-- 11. lässt Fahrzeuge, die den Verkehrsvorschriften nicht entsprechen, einer polizeilichen Nachkontrolle oder einer Kontrolle durch das VSZ zuführen.
+- 11. \* lässt Fahrzeuge, die den Verkehrsvorschriften nicht entsprechen, einer polizeilichen Nachkontrolle oder einer Kontrolle durch das VSZ zuführen;
+- 12. \* entfernt vorschriftswidrige Strassenreklamen nach vorgängiger Androhung auf Kosten der Verantwortlichen. Auf die Androhung und Einräumung einer angemessenen Frist, die vorschriftswidrige Strassenreklamen zu entfernen, kann verzichtet werden, wenn Gefahr in Verzug ist.
 
 ###### Art. 8 Gemeinden
 
@@ -257,6 +258,8 @@ A 2008, 2093, A 2009, 2
 | 25.09.2024 | 01.01.2025 | Art. 20 Abs. 1a | eingefügt | 2024-048 |
 | 25.09.2024 | 01.01.2025 | Art. 20 Abs. 1b | eingefügt | 2024-048 |
 | 25.09.2024 | 01.01.2025 | Art. 22 Abs. 1 | geändert | 2024-048 |
+| 17.12.2025 | 01.04.2026 | Art. 7 Abs. 1, 11. | geändert | 2026-014 |
+| 17.12.2025 | 01.04.2026 | Art. 7 Abs. 1, 12. | eingefügt | 2026-014 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -270,6 +273,8 @@ A 2008, 2093, A 2009, 2
 | Art. 4 Abs. 2, 2. | 25.09.2024 | 01.01.2025 | geändert | 2024-048 |
 | Art. 5 Abs. 1, 1. | 25.09.2024 | 01.01.2025 | geändert | 2024-048 |
 | Art. 6 Abs. 1, 8. | 25.09.2024 | 01.01.2025 | geändert | 2024-048 |
+| Art. 7 Abs. 1, 11. | 17.12.2025 | 01.04.2026 | geändert | 2026-014 |
+| Art. 7 Abs. 1, 12. | 17.12.2025 | 01.04.2026 | eingefügt | 2026-014 |
 | Art. 8 Abs. 1, 1. | 25.09.2024 | 01.01.2025 | geändert | 2024-048 |
 | Art. 8 Abs. 1, 2. | 25.09.2024 | 01.01.2025 | geändert | 2024-048 |
 | Art. 8 Abs. 1, 2a. | 25.09.2024 | 01.01.2025 | eingefügt | 2024-048 |
