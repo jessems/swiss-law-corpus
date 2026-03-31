@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "170.1"
 title: "Dekret zum Gesetz über die Organisation der Gerichte"
 lang: "de"
-version: "2022-06-16"
-source: "https://bl.clex.ch/api/de/texts_of_law/170.1/versions/3350/show_as_json"
+version: "2026-04-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/170.1/versions/4296/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2992"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Dekret<br>zum Gesetz über die Organisation der Gerichte \*
 
 (Gerichtsorganisationsdekret, GOD)
 
-Vom 22.02.2001 (Stand 16.06.2022)
+Vom 22.02.2001 (Stand 01.04.2026)
 
 Der Landrat des Kantons Basel-Landschaft,
 
@@ -56,9 +56,9 @@ beschliesst:
 
 <sup>2<sup>bis</sup></sup> Die Abteilung Strafrecht besteht aus 2 Präsidien mit einem Gesamtpensum von 200 % und insgesamt 6 Richterinnen und Richtern. \*
 
-<sup>3</sup> Die Abteilung Sozialversicherungsrecht besteht aus 2 Präsidien mit einem Gesamtpensum von 130 % und 6 Richterinnen und Richtern. \*
+<sup>3</sup> Die Abteilung Sozialversicherungsrecht besteht aus 2 Präsidien mit einem Gesamtpensum von 130 % und 7 Richterinnen und Richtern. \*
 
-<sup>4</sup> Aus der Mitte der Abteilungspräsidien wird 1 Kantonsgerichtspräsidium mit einem zusätzlichen Pensum von 30 % bestellt. \*
+<sup>4</sup> Aus der Mitte der Abteilungspräsidien wird 1 Kantonsgerichtspräsidium mit einem zusätzlichen Pensum von 40 % bestellt. \*
 
 <sup>5</sup> ... \*
 
@@ -66,15 +66,15 @@ beschliesst:
 
 ###### § 3 \* Zivilkreisgerichte
 
-<sup>1</sup> Das Zivilkreisgericht Basel-Landschaft Ost mit Sitz in Sissach verfügt über 4 Präsidien mit einem Gesamtpensum von 280 %, aufgeteilt in 3 Pensen von je 80 % und 1 Pensum von 40 %, sowie über 8 Richterinnen und Richter.
+<sup>1</sup> Das Zivilkreisgericht Basel-Landschaft Ost mit Sitz in Sissach verfügt über 4 Präsidien mit einem Gesamtpensum von 340 % sowie über 8 Richterinnen und Richter. \*
 
-<sup>2</sup> Das Zivilkreisgericht Basel-Landschaft West mit Sitz in Arlesheim verfügt über 5 Präsidien mit einem Gesamtpensum von 470 %, aufgeteilt in 4 Pensen von je 100 % und 1 Pensum von 70 %, sowie über 12 Richterinnen und Richter.
+<sup>2</sup> Das Zivilkreisgericht Basel-Landschaft West mit Sitz in Arlesheim verfügt über 6 Präsidien mit einem Gesamtpensum von 540 % sowie über 12 Richterinnen und Richter. \*
 
 <sup>3</sup> ... \*
 
 ###### § 4 \* Strafgericht
 
-<sup>1</sup> Das Strafgericht besteht aus 5 vollamtlichen und 2 teilamtlichen Präsidien, letztere je mit einem 50-%-Pensum, und insgesamt 20 Richterinnen und Richtern. \*
+<sup>1</sup> Das Strafgericht verfügt über 8 Präsidien mit einem Gesamtpensum von 700 % und insgesamt 20 Richterinnen und Richtern. \*
 
 <sup>2</sup> Das Strafgericht ergänzt sich aus den Richterinnen und Richtern des Jugendgerichts. \*
 
@@ -96,7 +96,7 @@ beschliesst:
 
 ###### § 7a \* Pensenänderung
 
-<sup>1</sup> Sind in einer Abteilung des Kantonsgerichts oder in einem andern Gericht mehrere Präsidien tätig, ohne dass das Gesamtpensum eine vollamtliche Tätigkeit aller Präsidien verlangt, so können die Präsidien ihr Pensum in gegenseitigem Einvernehmen und im Rahmen des Gesamtpensums verändern, wobei das Pensum mindestens 30 % betragen muss. Eine Pensenverschiebung von mehr als 30 % bedarf der Zustimmung des Landrats.
+<sup>1</sup> Sind in einer Abteilung des Kantonsgerichts oder in einem anderen Gericht mehrere Präsidien tätig, ohne dass das Gesamtpensum eine vollamtliche Tätigkeit aller Präsidien verlangt, so können die Präsidien ihr Pensum in gegenseitigem Einvernehmen und im Rahmen des Gesamtpensums verändern, wobei das Pensum mindestens 40 % betragen muss. Eine Pensenverschiebung von mehr als 30 % bedarf der Zustimmung des Landrats. \*
 
 <sup>2</sup> Das Kantonsgericht informiert den Landrat und den Regierungsrat über die Änderung.
 
@@ -128,7 +128,7 @@ GS 34.0216
 
 # Anhänge
 
-- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/13208)
+- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/24218)
 
 # Änderungstabelle - Nach Beschlussdatum
 
@@ -179,6 +179,13 @@ GS 34.0216
 | 16.06.2022 | 16.06.2022 | § 4 Abs. 1 | geändert | GS 2022.061 |
 | 16.06.2022 | 16.06.2022 | § 7b Abs. 3 | geändert | GS 2022.061 |
 | 16.06.2022 | 16.06.2022 | Anhang 1 | Inhalt geändert | GS 2022.061 |
+| 12.06.2025 | 01.04.2026 | § 2 Abs. 3 | geändert | GS 2025.030 |
+| 12.06.2025 | 01.04.2026 | § 2 Abs. 4 | geändert | GS 2025.030 |
+| 12.06.2025 | 01.04.2026 | § 3 Abs. 1 | geändert | GS 2025.030 |
+| 12.06.2025 | 01.04.2026 | § 3 Abs. 2 | geändert | GS 2025.030 |
+| 12.06.2025 | 01.04.2026 | § 4 Abs. 1 | geändert | GS 2025.030 |
+| 12.06.2025 | 01.04.2026 | § 7a Abs. 1 | geändert | GS 2025.030 |
+| 12.06.2025 | 01.04.2026 | Anhang 1 | Inhalt geändert | GS 2025.030 |
 
 # Änderungstabelle - Nach Paragraf
 
@@ -199,17 +206,22 @@ GS 34.0216
 | § 2 Abs. 2<sup>bis</sup> | 17.10.2013 | 01.04.2014 | geändert | GS 38.267 |
 | § 2 Abs. 2<sup>bis</sup> | 11.03.2021 | 01.01.2021 | geändert | GS 2021.026 |
 | § 2 Abs. 3 | 12.11.2009 | 01.04.2010 | geändert | GS 36.1233 |
+| § 2 Abs. 3 | 12.06.2025 | 01.04.2026 | geändert | GS 2025.030 |
 | § 2 Abs. 4 | 08.05.2008 | 01.01.2009 | geändert | GS 36.654 |
 | § 2 Abs. 4 | 04.09.2014 | 01.01.2015 | geändert | GS 2014.090 |
+| § 2 Abs. 4 | 12.06.2025 | 01.04.2026 | geändert | GS 2025.030 |
 | § 2 Abs. 5 | 21.06.2012 | 01.01.2013 | geändert | GS 37.1054a |
 | § 2 Abs. 5 | 17.10.2013 | 01.04.2014 | aufgehoben | GS 38.267 |
 | § 2 Abs. 6 | 21.06.2012 | 01.01.2013 | geändert | GS 37.1054a |
 | § 2 Abs. 6 | 17.10.2013 | 01.04.2014 | geändert | GS 38.267 |
 | § 3 | 22.03.2012 | 01.04.2014 | totalrevidiert | GS 38.42 |
+| § 3 Abs. 1 | 12.06.2025 | 01.04.2026 | geändert | GS 2025.030 |
+| § 3 Abs. 2 | 12.06.2025 | 01.04.2026 | geändert | GS 2025.030 |
 | § 3 Abs. 3 | 17.10.2013 | 01.04.2014 | aufgehoben | GS 38.267 |
 | § 4 | 12.03.2009 | 12.03.2009 | totalrevidiert | GS 36.1043 |
 | § 4 Abs. 1 | 12.11.2009 | 01.01.2011 | geändert | GS 36.1233 |
 | § 4 Abs. 1 | 16.06.2022 | 16.06.2022 | geändert | GS 2022.061 |
+| § 4 Abs. 1 | 12.06.2025 | 01.04.2026 | geändert | GS 2025.030 |
 | § 4 Abs. 2 | 12.11.2009 | 01.04.2010 | eingefügt | GS 36.1233 |
 | § 5 | 12.03.2009 | 01.01.2011 | aufgehoben | GS 37.102 |
 | § 6 | 12.03.2009 | 01.01.2011 | aufgehoben | GS 37.102 |
@@ -220,6 +232,7 @@ GS 34.0216
 | § 7 Abs. 2 | 21.06.2012 | 01.01.2013 | geändert | GS 37.1054a |
 | § 7 Abs. 2 | 17.05.2018 | 01.01.2019 | geändert | GS 2018.069 |
 | § 7a | 17.10.2013 | 01.04.2014 | eingefügt | GS 38.267 |
+| § 7a Abs. 1 | 12.06.2025 | 01.04.2026 | geändert | GS 2025.030 |
 | Titel 2a | 17.05.2018 | 01.01.2019 | eingefügt | GS 2018.069 |
 | § 7b | 17.05.2018 | 01.01.2019 | eingefügt | GS 2018.069 |
 | § 7b Abs. 3 | 16.06.2022 | 16.06.2022 | geändert | GS 2022.061 |
@@ -229,6 +242,7 @@ GS 34.0216
 | Anhang 1 | 17.05.2018 | 01.01.2019 | Inhalt geändert | GS 2018.069 |
 | Anhang 1 | 11.03.2021 | 01.01.2021 | Inhalt geändert | GS 2021.026 |
 | Anhang 1 | 16.06.2022 | 16.06.2022 | Inhalt geändert | GS 2022.061 |
+| Anhang 1 | 12.06.2025 | 01.04.2026 | Inhalt geändert | GS 2025.030 |
 
 [^1]: SGS 170
 [^2]: GS 32.820, SGS 170.5
