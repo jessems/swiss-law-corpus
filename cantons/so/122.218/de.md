@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "122.218"
 title: "Verordnung über die Delegation der Unterschriftsberechtigung in den Departementen"
 lang: "de"
-version: "2025-03-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/122.218/versions/5528/show_as_json"
+version: "2026-04-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/122.218/versions/5619/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15438"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung über die Delegation der Unterschriftsberechtigung in den Departementen
 
-Vom 25.05.2004 (Stand 01.03.2025)
+Vom 25.05.2004 (Stand 01.04.2026)
 
 Der Regierungsrat des Kantons Solothurn
 
@@ -85,7 +85,7 @@ beschliesst:
 
 - a) vom Chef oder von der Chefin des Gesundheitsamtes:
   -  …
-  -  Massnahmen im Zusammenhang mit Bewilligungsentzugs- und Disziplinarverfahren gemäss der Gesundheitsgesetzgebung;
+  -  Massnahmen im Zusammenhang mit Administrativ- und Disziplinarverfahren gemäss der Gesundheitsgesetzgebung;
   -  Verfügungen über Zulassungsentzugs- und Disziplinarverfahren gemäss der Krankenversicherungsgesetzgebung;
   -  …
   -  die dem Departementssekretär oder der Departementssekretärin im Amtsbereich zugewiesenen Verrichtungen;
@@ -95,7 +95,8 @@ beschliesst:
 - b<sup>bis</sup>)\* vom Leiter oder von der Leiterin der Abteilung Gesundheitsversorgung:
   -  Betriebs- und Berufsausübungsbewilligungen sowie Bewilligungen von Zweigpraxen;
   -  Verfügungen gemäss der Heilmittel- und Betäubungsmittelgesetzgebung;
-  -  Verfügungen über die Zulassung bzw. Nichtzulassung von Leistungserbringern zur Tätigkeit zulasten der obligatorischen Krankenpflegeversicherung.
+  -  Verfügungen über die Zulassung bzw. Nichtzulassung von Leistungserbringern zur Tätigkeit zulasten der obligatorischen Krankenpflegeversicherung;
+  -  ausserhalb von Administrativ- und Disziplinarverfahren angeordnete Aufsichts- und Verwaltungsmassnahmen gemäss der Gesundheitsgesetzgebung.
   -  …
   -  …
   -  …
@@ -104,7 +105,9 @@ beschliesst:
   -  Verfügungen und Anordnungen im Bereich der ambulanten Pflege (Spitex) und der Langzeitpflege (Alters- und Pflegeheime), wie insbesondere Betriebsbewilligungen, sowie in den übrigen Belangen im Zusammenhang mit dem Alter;
   -  Verfügungen und Anordnungen im Zusammenhang mit Einzelfallanerkennungen für Solothurner und Solothurnerinnen mit ausserkantonalem Heimaufenthalt;
   -  Verfügungen und Anordnungen im Suchtbereich;
-  -  Verfügungen und Anordnungen im Zusammenhang mit dem Vollzug der Ausbildungsverpflichtung und der Gewährung von Beiträgen für Ausbildungsleistungen gemäss dem Einführungsgesetz zum Bundesgesetz über die Förderung der Ausbildung im Bereich der Pflege (EG Ausbildungsfördergesetz Pflege) vom 15. Mai 2024[^6].
+  -  Verfügungen und Anordnungen im Zusammenhang mit dem Vollzug der Aus- und Weiterbildungsverpflichtung gemäss der Sozial- und Spitalgesetzgebung;
+  -  Verfügungen und Anordnungen im Zusammenhang mit dem Vollzug der Ausbildungsverpflichtung und der Gewährung von Beiträgen für Ausbildungsleistungen gemäss dem Einführungsgesetz zum Bundesgesetz über die Förderung der Ausbildung im Bereich der Pflege (EG Ausbildungsfördergesetz Pflege) vom 15. Mai 2024[^6];
+  -  ausserhalb von Administrativ- und Disziplinarverfahren angeordnete Aufsichts- und Verwaltungsmassnahmen gemäss der Gesundheitsgesetzgebung.
 - c) vom Leiter oder von der Leiterin der Abteilung Kantonsärztlicher Dienst:
   -  Verfügungen im Bereich der Spitalaufenthalte nach der Gesetzgebung über die Krankenversicherung;
   -  Verfügungen betreffend den ärztlichen Nachweis für eine einwandfreie Berufsausübung von Gesundheitsfachpersonen mit vollendetem 75. Altersjahr;
@@ -128,13 +131,13 @@ beschliesst:
   -  Verfügungen und Anordnungen im Zusammenhang mit der Tätigkeit als Clearingstelle der Pflegefinanzierung.
 - d)\* vom Leiter oder von der Leiterin Rechtsdienst oder von den durch ihn oder sie bezeichneten juristischen Mitarbeitenden:
   -  Entbindungen von der ärztlichen Schweigepflicht;
-  -  Massnahmen im Zusammenhang mit Bewilligungsentzugs- und Disziplinarverfahren gemäss der Gesundheitsgesetzgebung;
+  -  Massnahmen im Zusammenhang mit Administrativ- und Disziplinarverfahren gemäss der Gesundheitsgesetzgebung;
   -  Verfügungen über Zulassungsentzugs- und Disziplinarverfahren gemäss der Krankenversicherungsgesetzgebung;
   -  Genehmigungsentscheide betreffend kommunale Reglemente in den Bereichen schulärztlicher Dienst und Schulzahnpflege;
   -  Verfügungen und Anordnungen im Zusammenhang mit Aufsichtsbeschwerden und Ausstandsbegehren im Bereich des Kindes- und Erwachsenenschutzes;
   -  Beschwerdeentscheide im Bereich des Notfalldienstes;
   -  Beschwerdeentscheide in den Bereichen schulärztlicher Dienst und Schulzahnpflege;
-  -  Beschwerdeentscheide im Bereich der Ausbildungsverpflichtung in Spitälern, Heimen und bei der Spitex;
+  -  …
   -  Beschwerdeentscheide im Bereich der Hundehaltung, für welche das Departement zuständig ist;
   -  …
   -  Beschwerdeentscheide nach der Lebensmittelgesetzgebung;
@@ -643,6 +646,14 @@ GS 99, 156
 | 09.12.2024 | 01.03.2025 | § 4 Abs. 1, b<sup>bis</sup>), 6. | aufgehoben | GS 2024, 46 |
 | 09.12.2024 | 01.03.2025 | § 4 Abs. 1, b<sup>bis</sup>), 7. | aufgehoben | GS 2024, 46 |
 | 09.12.2024 | 01.03.2025 | § 4 Abs. 1, b<sup>ter</sup>) | eingefügt | GS 2024, 46 |
+| 26.01.2026 | 01.04.2026 | § 4 Abs. 1, a), 1<sup>bis</sup>. | geändert | GS 2026, 1 |
+| 26.01.2026 | 01.04.2026 | § 4 Abs. 1, b<sup>bis</sup>), 3. | geändert | GS 2026, 1 |
+| 26.01.2026 | 01.04.2026 | § 4 Abs. 1, b<sup>bis</sup>), 3<sup>bis</sup>. | eingefügt | GS 2026, 1 |
+| 26.01.2026 | 01.04.2026 | § 4 Abs. 1, b<sup>ter</sup>), 3<sup>bis</sup>. | eingefügt | GS 2026, 1 |
+| 26.01.2026 | 01.04.2026 | § 4 Abs. 1, b<sup>ter</sup>), 4. | geändert | GS 2026, 1 |
+| 26.01.2026 | 01.04.2026 | § 4 Abs. 1, b<sup>ter</sup>), 5. | eingefügt | GS 2026, 1 |
+| 26.01.2026 | 01.04.2026 | § 4 Abs. 1, d), 1<sup>bis</sup>. | geändert | GS 2026, 1 |
+| 26.01.2026 | 01.04.2026 | § 4 Abs. 1, d), 1<sup>octies</sup>. | aufgehoben | GS 2026, 1 |
 
 # \* Änderungstabelle - Nach Artikel
 
@@ -666,6 +677,7 @@ GS 99, 156
 | § 4 Abs. 1, a), 1. | 25.10.2021 | 01.01.2022 | aufgehoben | GS 2021, 47 |
 | § 4 Abs. 1, a), 1<sup>bis</sup>. | 17.01.2012 | 01.04.2012 | eingefügt | GS 2012, 1 |
 | § 4 Abs. 1, a), 1<sup>bis</sup>. | 19.12.2017 | 01.03.2018 | geändert | GS 2017, 60 |
+| § 4 Abs. 1, a), 1<sup>bis</sup>. | 26.01.2026 | 01.04.2026 | geändert | GS 2026, 1 |
 | § 4 Abs. 1, a), 2. | 25.10.2021 | 01.01.2022 | geändert | GS 2021, 47 |
 | § 4 Abs. 1, a), 3. | 19.12.2017 | 01.03.2018 | aufgehoben | GS 2017, 60 |
 | § 4 Abs. 1, a), 6. | 21.09.2010 | 01.01.2011 | eingefügt | - |
@@ -673,6 +685,8 @@ GS 99, 156
 | § 4 Abs. 1, b) | 25.10.2021 | 01.01.2022 | aufgehoben | GS 2021, 47 |
 | § 4 Abs. 1, b<sup>bis</sup>) | 25.10.2021 | 01.01.2022 | eingefügt | GS 2021, 47 |
 | § 4 Abs. 1, b<sup>bis</sup>), 3. | 09.12.2024 | 01.03.2025 | geändert | GS 2024, 46 |
+| § 4 Abs. 1, b<sup>bis</sup>), 3. | 26.01.2026 | 01.04.2026 | geändert | GS 2026, 1 |
+| § 4 Abs. 1, b<sup>bis</sup>), 3<sup>bis</sup>. | 26.01.2026 | 01.04.2026 | eingefügt | GS 2026, 1 |
 | § 4 Abs. 1, b<sup>bis</sup>), 4. | 09.12.2024 | 01.03.2025 | aufgehoben | GS 2024, 46 |
 | § 4 Abs. 1, b<sup>bis</sup>), 5. | 06.06.2023 | 01.10.2023 | geändert | GS 2023, 20 |
 | § 4 Abs. 1, b<sup>bis</sup>), 5. | 09.12.2024 | 01.03.2025 | aufgehoben | GS 2024, 46 |
@@ -682,6 +696,9 @@ GS 99, 156
 | § 4 Abs. 1, b<sup>bis</sup>), 7. | 18.06.2024 | 01.07.2024 | eingefügt | GS 2024, 15 |
 | § 4 Abs. 1, b<sup>bis</sup>), 7. | 09.12.2024 | 01.03.2025 | aufgehoben | GS 2024, 46 |
 | § 4 Abs. 1, b<sup>ter</sup>) | 09.12.2024 | 01.03.2025 | eingefügt | GS 2024, 46 |
+| § 4 Abs. 1, b<sup>ter</sup>), 3<sup>bis</sup>. | 26.01.2026 | 01.04.2026 | eingefügt | GS 2026, 1 |
+| § 4 Abs. 1, b<sup>ter</sup>), 4. | 26.01.2026 | 01.04.2026 | geändert | GS 2026, 1 |
+| § 4 Abs. 1, b<sup>ter</sup>), 5. | 26.01.2026 | 01.04.2026 | eingefügt | GS 2026, 1 |
 | § 4 Abs. 1, c), 1. | 22.12.2015 | 01.03.2016 | geändert | GS 2015, 61 |
 | § 4 Abs. 1, c), 1<sup>bis</sup>. | 30.04.2019 | 01.09.2019 | eingefügt | GS 2019, 8 |
 | § 4 Abs. 1, c), 1<sup>ter</sup>. | 30.04.2019 | 01.09.2019 | eingefügt | GS 2019, 8 |
@@ -699,6 +716,7 @@ GS 99, 156
 | § 4 Abs. 1, c<sup>quinquies</sup>) | 25.10.2021 | 01.01.2022 | eingefügt | GS 2021, 47 |
 | § 4 Abs. 1, d) | 25.10.2021 | 01.01.2022 | geändert | GS 2021, 47 |
 | § 4 Abs. 1, d), 1<sup>bis</sup>. | 25.10.2021 | 01.01.2022 | eingefügt | GS 2021, 47 |
+| § 4 Abs. 1, d), 1<sup>bis</sup>. | 26.01.2026 | 01.04.2026 | geändert | GS 2026, 1 |
 | § 4 Abs. 1, d), 1<sup>ter</sup>. | 25.10.2021 | 01.01.2022 | eingefügt | GS 2021, 47 |
 | § 4 Abs. 1, d), 1<sup>quater</sup>. | 25.10.2021 | 01.01.2022 | eingefügt | GS 2021, 47 |
 | § 4 Abs. 1, d), 1<sup>quinquies</sup>. | 25.10.2021 | 01.01.2022 | eingefügt | GS 2021, 47 |
@@ -706,6 +724,7 @@ GS 99, 156
 | § 4 Abs. 1, d), 1<sup>sexies</sup>. | 25.10.2021 | 01.01.2022 | eingefügt | GS 2021, 47 |
 | § 4 Abs. 1, d), 1<sup>septies</sup>. | 25.10.2021 | 01.01.2022 | eingefügt | GS 2021, 47 |
 | § 4 Abs. 1, d), 1<sup>octies</sup>. | 25.10.2021 | 01.01.2022 | eingefügt | GS 2021, 47 |
+| § 4 Abs. 1, d), 1<sup>octies</sup>. | 26.01.2026 | 01.04.2026 | aufgehoben | GS 2026, 1 |
 | § 4 Abs. 1, d), 1<sup>novies</sup>. | 25.10.2021 | 01.01.2022 | eingefügt | GS 2021, 47 |
 | § 4 Abs. 1, d), 2. | 17.01.2012 | 01.04.2012 | eingefügt | GS 2012, 1 |
 | § 4 Abs. 1, d), 2. | 22.12.2015 | 01.03.2016 | aufgehoben | GS 2015, 61 |
