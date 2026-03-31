@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "916.142"
 title: "Verordnung über den Rebbau und den Wein"
 lang: "de"
-version: "2022-07-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/916.142/versions/3051/show_as_json"
+version: "2026-04-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/916.142/versions/3580/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19214"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über den Rebbau und den Wein
 
 (VRW)
 
-vom 17.03.2004 (Stand 01.07.2022)
+vom 17.03.2004 (Stand 01.04.2026)
 
 Der Staatsrat des Kantons Wallis
 
@@ -64,6 +64,7 @@ verordnet:
 - b) die Führung des Rebbaukatasters;
 - c) die Führung des Rebbergregisters in Zusammenarbeit mit den Gemeinden;
 - d) den Entscheid über phytosanitäre Massnahmen des Kantons und die Anwendung der phytosanitären Massnahmen des Bundes;
+- d<sup>bis</sup> \* die Bestandsaufnahme der aufgegebenen oder schlecht gepflegten Reben und die daraus resultierenden Entscheidungen bekannt zu geben;
 - e) die Anwendung der Bestimmungen über die Rebsorten und die Unterlagenhölzer;
 - f) die Sicherstellung der Beratung und der Kontrolle der umweltverträglichen Bewirtschaftungsmethoden;
 - g) die Erstellung und die Verteilung der Produktionsrechte (Bescheinungen);
@@ -181,9 +182,9 @@ verordnet:
 
 ###### Art. 12 Tafeltrauben
 
-<sup>1</sup> Die Anpflanzung von Reben zur kommerziellen Produktion von Tafeltrauben wird nur auf Parzellen bewilligt, die ausserhalb der Rebbauzone liegen. \*
+<sup>1</sup> … \*
 
-<sup>2</sup> Die Dienststelle erstellt die Liste der Rebsorten für die Produktion von Tafeltrauben. Von dieser Liste sind Sorten, die für die Weinbereitung genehmigt sind, ausgeschlossen. \*
+<sup>2</sup> … \*
 
 <sup>3</sup> Der Chasselas (Gutedel) kann als Tafeltraube nur im Rebbaugebiet angepflanzt werden. Seine Anpflanzung ausserhalb dieser Zone ist verboten.
 
@@ -291,9 +292,11 @@ verordnet:
 
 <sup>3</sup> Es ist verboten, Unterlagen oder Edelreiser aus infektiösen oder verdächtigen Reben in Umlauf zu bringen oder zu vermehren, sogar für den Eigengebrauch.
 
-###### Art. 21 \* Vernachlässigte oder aufgegebene Reben
+###### Art. 21 \* Aufgegebene oder schlecht gepflegte Reben \*
 
-<sup>1</sup> Vernachlässigte oder aufgegebene Reben, die ein Pflanzenschutzrisiko für andere Reben darstellen, müssen im darauf folgenden Jahr vor dem Vegetationsbeginn verpachtet oder ausgerissen werden.
+<sup>1</sup> Reben, die am 30. April nicht geschnitten sind, gelten als aufgegeben. Die Feststellung ist Gegenstand eines Entscheids mit Verpflichtung zur Rodung innerhalb von 30 Tagen. Werden die Reben vor Ablauf der Frist für die Rodungspflicht geschnitten und wieder in Produktion genommen, so gelten sie im laufenden Jahr als schlecht gepflegt. \*
+
+<sup>2</sup> Reben, in denen die Hauptarbeiten (Foltern, Aufbinden), mit Ausnahme des Schneidens, nicht bis zum 30. Juni durchgeführt wurden, gelten als schlecht gepflegt. Die Feststellung ist Gegenstand einer Mitteilung an den Eigentümer. \*
 
 ###### Art. 22 Identitätsnachweis des Pflanzenmaterials
 
@@ -318,7 +321,7 @@ verordnet:
 <sup>4</sup> Geben kein Anrecht auf eine Bescheinigung: \*
 
 - a) \* die den gesetzlichen Anforderungen nicht entsprechenden Rebflächen;
-- b) \* die vernachlässigten oder derelinquierten Parzellen;
+- b) \* aufgegebene Rebenparzellen;
 - c) \* Rebberge, deren Anpflanzung gemäss Artikel 9 Absatz 4 bewilligt wurde.
 
 <sup>5</sup> In speziellen Fällen kann die Dienststelle für ein begründetes Gesuch ein Doppel der Bescheinigung ausstellen. \*
@@ -486,6 +489,8 @@ verordnet:
 
 <sup>1</sup> Die kontrollierte Ursprungsbezeichnung "AOC Wallis" wird nur Weinen zugeteilt, die aus Walliser AOC-Weinernten stammen und den Anforderungen, die in den Artikeln 41 und 43 vorgesehen sind, entsprechen. \*
 
+<sup>1<sup>bis</sup></sup> Die Bezeichnung AOC Wallis ist ausgeschlossen für Weine, die von Lesegut aus schlecht gepflegten Reben im Sinne von Artikel 21 stammen. \*
+
 <sup>2</sup> Sie wird für alle Rebsorten bei denen die Anpflanzung in den Artikeln 32 und 33 erlaubt ist, erteilt.
 
 <sup>3</sup> Schaum- und Perlweine mit der kontrollierten Ursprungsbezeichnung AOC Wallis sind das Erzeugnis aus Stillweinen, die alle Bestimmungen der Walliser AOC erfüllen. \*
@@ -542,9 +547,9 @@ verordnet:
 
 ###### Art. 44 \* Zuständigkeit der Branchenorganisation in Bezug auf den Ertrag
 
-<sup>1</sup> Durch einen spätestens bis Ende Juni gefällten Entscheid kann die Branchenorganisation die Ertragsgrenzen bei der Kategorie AOC-Weine maximal um 0.2kg/m² Trauben anpassen, sofern die eidgenössischen Anforderungen eingehalten sind. \*
+<sup>1</sup> Durch einen spätestens bis Ende Juni gefällten Entscheid kann die Branchenorganisation die Ertragsgrenzen bei der Kategorie AOC-Weine maximal um 0,4kg/m² Trauben anpassen, sofern die eidgenössischen Anforderungen eingehalten sind. \*
 
-<sup>2</sup> Bei der Kategorie Landweine mit traditioneller Bezeichnung kann sie maximal um 0.3kg/m² Trauben herabsetzen. \*
+<sup>2</sup> Bei der Kategorie LW mit traditioneller Bezeichnung kann sie maximal um 0,6kg/m² Trauben herabsetzen. \*
 
 <sup>3</sup> Wenn sie die quantitative Ertragsgrenze der AOC-Weine herabsetzt, entscheidet die Branchenorganisation, in welcher anderen Weinklasse als AOC die Mengen zwischen der herabgesetzten und der gesetzlich festgelegten maximalen Ertragsgrenze klassiert werden. \*
 
@@ -1670,6 +1675,16 @@ CSW BO/Abl. 15/2004
 | 13.07.2022 | 01.07.2022 | Art. 102 Abs. 5 | eingefügt | RO/AGS 2022-061 |
 | 13.07.2022 | 01.07.2022 | Art. 113 Abs. 2 | geändert | RO/AGS 2022-061 |
 | 13.07.2022 | 01.07.2022 | Art. 113 Abs. 3 | geändert | RO/AGS 2022-061 |
+| 25.02.2026 | 01.04.2026 | Art. 3 Abs. 1, d<sup>bis</sup> | eingefügt | RO/AGS 2026-021 |
+| 25.02.2026 | 01.04.2026 | Art. 12 Abs. 1 | aufgehoben | RO/AGS 2026-021 |
+| 25.02.2026 | 01.04.2026 | Art. 12 Abs. 2 | aufgehoben | RO/AGS 2026-021 |
+| 25.02.2026 | 01.04.2026 | Art. 21 | Titel geändert | RO/AGS 2026-021 |
+| 25.02.2026 | 01.04.2026 | Art. 21 Abs. 1 | geändert | RO/AGS 2026-021 |
+| 25.02.2026 | 01.04.2026 | Art. 21 Abs. 2 | eingefügt | RO/AGS 2026-021 |
+| 25.02.2026 | 01.04.2026 | Art. 23 Abs. 4, b) | geändert | RO/AGS 2026-021 |
+| 25.02.2026 | 01.04.2026 | Art. 37 Abs. 1<sup>bis</sup> | eingefügt | RO/AGS 2026-021 |
+| 25.02.2026 | 01.04.2026 | Art. 44 Abs. 1 | geändert | RO/AGS 2026-021 |
+| 25.02.2026 | 01.04.2026 | Art. 44 Abs. 2 | geändert | RO/AGS 2026-021 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -1679,6 +1694,7 @@ CSW BO/Abl. 15/2004
 | Ingress | 13.07.2022 | 01.07.2022 | geändert | RO/AGS 2022-061 |
 | Art. 1 Abs. 1, f) | 27.04.2016 | 01.01.2017 | eingefügt | BO/Abl. 19/2016 |
 | Art. 3 | 18.06.2014 | 01.07.2014 | Titel geändert | BO/Abl. 26/2014 |
+| Art. 3 Abs. 1, d<sup>bis</sup> | 25.02.2026 | 01.04.2026 | eingefügt | RO/AGS 2026-021 |
 | Art. 3 Abs. 1, i) | 27.04.2016 | 01.01.2017 | geändert | BO/Abl. 19/2016 |
 | Art. 3 Abs. 1, i) | 13.07.2022 | 01.07.2022 | geändert | RO/AGS 2022-061 |
 | Art. 3 Abs. 1, i<sup>bis</sup> | 13.07.2022 | 01.07.2022 | eingefügt | RO/AGS 2022-061 |
@@ -1718,7 +1734,9 @@ CSW BO/Abl. 15/2004
 | Art. 11 Abs. 1 | 18.06.2014 | 01.07.2014 | geändert | BO/Abl. 26/2014 |
 | Art. 11 Abs. 3 | 18.06.2014 | 01.07.2014 | geändert | BO/Abl. 26/2014 |
 | Art. 12 Abs. 1 | 20.06.2007 | 01.07.2007 | geändert | BO/Abl. 26/2007 |
+| Art. 12 Abs. 1 | 25.02.2026 | 01.04.2026 | aufgehoben | RO/AGS 2026-021 |
 | Art. 12 Abs. 2 | 20.06.2007 | 01.07.2007 | geändert | BO/Abl. 26/2007 |
+| Art. 12 Abs. 2 | 25.02.2026 | 01.04.2026 | aufgehoben | RO/AGS 2026-021 |
 | Art. 13 Abs. 5 | 27.04.2016 | 01.01.2017 | eingefügt | BO/Abl. 19/2016 |
 | Art. 13 Abs. 5 | 13.07.2022 | 01.07.2022 | geändert | RO/AGS 2022-061 |
 | Art. 14 Abs. 1 | 20.06.2007 | 01.07.2007 | geändert | BO/Abl. 26/2007 |
@@ -1740,6 +1758,9 @@ CSW BO/Abl. 15/2004
 | Art. 19 Abs. 2 | 27.04.2016 | 01.01.2017 | eingefügt | BO/Abl. 19/2016 |
 | Art. 20 | 27.04.2016 | 01.01.2017 | totalrevidiert | BO/Abl. 19/2016 |
 | Art. 21 | 27.04.2016 | 01.01.2017 | totalrevidiert | BO/Abl. 19/2016 |
+| Art. 21 | 25.02.2026 | 01.04.2026 | Titel geändert | RO/AGS 2026-021 |
+| Art. 21 Abs. 1 | 25.02.2026 | 01.04.2026 | geändert | RO/AGS 2026-021 |
+| Art. 21 Abs. 2 | 25.02.2026 | 01.04.2026 | eingefügt | RO/AGS 2026-021 |
 | Art. 22 Abs. 3 | 18.06.2014 | 01.07.2014 | geändert | BO/Abl. 26/2014 |
 | Art. 22 Abs. 3 | 13.07.2022 | 01.07.2022 | geändert | RO/AGS 2022-061 |
 | Art. 23 Abs. 2 | 27.04.2016 | 01.01.2017 | geändert | BO/Abl. 19/2016 |
@@ -1750,6 +1771,7 @@ CSW BO/Abl. 15/2004
 | Art. 23 Abs. 4, a) | 18.06.2014 | 01.07.2014 | geändert | BO/Abl. 26/2014 |
 | Art. 23 Abs. 4, b) | 27.04.2016 | 01.01.2017 | geändert | BO/Abl. 19/2016 |
 | Art. 23 Abs. 4, b) | 13.07.2022 | 01.07.2022 | geändert | RO/AGS 2022-061 |
+| Art. 23 Abs. 4, b) | 25.02.2026 | 01.04.2026 | geändert | RO/AGS 2026-021 |
 | Art. 23 Abs. 4, c) | 18.06.2014 | 01.07.2014 | eingefügt | BO/Abl. 26/2014 |
 | Art. 23 Abs. 5 | 27.04.2016 | 01.01.2017 | geändert | BO/Abl. 19/2016 |
 | Art. 24a | 13.07.2022 | 01.07.2022 | eingefügt | RO/AGS 2022-061 |
@@ -1801,6 +1823,7 @@ CSW BO/Abl. 15/2004
 | Art. 36 Abs. 1, b) | 23.09.2009 | 01.09.2009 | geändert | BO/Abl. 40/2009 |
 | Art. 36 Abs. 1, c) | 23.09.2009 | 01.09.2009 | geändert | BO/Abl. 40/2009 |
 | Art. 37 Abs. 1 | 18.06.2014 | 01.07.2014 | geändert | BO/Abl. 26/2014 |
+| Art. 37 Abs. 1<sup>bis</sup> | 25.02.2026 | 01.04.2026 | eingefügt | RO/AGS 2026-021 |
 | Art. 37 Abs. 3 | 27.04.2016 | 01.01.2017 | eingefügt | BO/Abl. 19/2016 |
 | Art. 37 Abs. 3 | 13.07.2022 | 01.07.2022 | geändert | RO/AGS 2022-061 |
 | Art. 38 | 23.09.2009 | 01.09.2009 | totalrevidiert | BO/Abl. 40/2009 |
@@ -1831,8 +1854,10 @@ CSW BO/Abl. 15/2004
 | Art. 43 Abs. 3 | 13.07.2022 | 01.07.2022 | aufgehoben | RO/AGS 2022-061 |
 | Art. 44 | 27.04.2016 | 01.01.2017 | totalrevidiert | BO/Abl. 19/2016 |
 | Art. 44 Abs. 1 | 20.06.2007 | 01.07.2007 | geändert | BO/Abl. 26/2007 |
+| Art. 44 Abs. 1 | 25.02.2026 | 01.04.2026 | geändert | RO/AGS 2026-021 |
 | Art. 44 Abs. 2 | 23.09.2009 | 01.09.2009 | geändert | BO/Abl. 40/2009 |
 | Art. 44 Abs. 2 | 18.06.2014 | 01.07.2014 | geändert | BO/Abl. 26/2014 |
+| Art. 44 Abs. 2 | 25.02.2026 | 01.04.2026 | geändert | RO/AGS 2026-021 |
 | Art. 44 Abs. 3 | 13.07.2022 | 01.07.2022 | geändert | RO/AGS 2022-061 |
 | Art. 45 Abs. 1 | 13.07.2022 | 01.07.2022 | geändert | RO/AGS 2022-061 |
 | Art. 45 Abs. 3 | 23.09.2009 | 01.09.2009 | geändert | BO/Abl. 40/2009 |
