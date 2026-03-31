@@ -4,8 +4,8 @@ sr: "235.22"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/487"
 title: "Ordinanza del 17 agosto 2016 concernente il sistema d'informazione E-VERA (Ordinanza E-VERA)"
 lang: "it"
-version: "2025-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/487/20250601/it/xml/fedlex-data-admin-ch-eli-cc-2016-487-20250601-it-xml.xml"
+version: "2026-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/487/20260401/it/xml/fedlex-data-admin-ch-eli-cc-2016-487-20260401-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza<br>concernente il sistema d’informazione E-VERA
 
 (Ordinanza E-VERA)
 
-del 17 agosto 2016 (Stato 1° giugno 2025)
+del 17 agosto 2016 (Stato 1° aprile 2026)
 
 Il Consiglio federale svizzero,
 
@@ -86,16 +86,16 @@ In E-VERA sono trattati i dati delle persone seguenti:
 
 I seguenti servizi possono consultare mediante procedura di richiamo tutti i dati di cui all’allegato 1 per gli scopi indicati di seguito:
 
-- a. l’Organo per la protezione dei dati, trasparenza e sicurezza dell’informazione DFAE: per fornire informazioni su richiesta nel proprio ambito di competenza;
+- a.[^12] la Divisione Protezione dei dati, sicurezza delle informazioni e accesso alle informazioni DFAE: per fornire informazioni su richiesta nel proprio ambito di competenza;
 - b. la Revisione interna DFAE: per preparare e svolgere audit presso rappresentanze all’estero;
-- c. il Centro di gestione delle crisi DFAE: per localizzare rapidamente i cittadini svizzeri nelle situazioni di crisi;
+- c.[^13] …
 - d. l’Ufficio passaporti DFAE: per rintracciare i titolari di passaporti diplomatici o di servizio all’estero;
 - e. la CSC: per adempiere i compiti previsti dalla legge nell’ambito dell’assicurazione per la vecchiaia e per i superstiti e dell’assicurazione per l’invalidità;
-- f. l’UCC: per assegnare il numero AVS[^12].
+- f. l’UCC: per assegnare il numero AVS[^14].
 
 <sup>4</sup> L’unità Informatica DFAE dispone dei diritti di accesso necessari per adempiere i propri compiti.
 
-<sup>5</sup> Le autorità competenti per il catalogo elettorale dispongono, per lo sportello online, dei diritti di accesso necessari a ricevere le notifiche concernenti cambiamenti relativi al diritto di voto.[^13]
+<sup>5</sup> Le autorità competenti per il catalogo elettorale dispongono, per lo sportello online, dei diritti di accesso necessari a ricevere le notifiche concernenti cambiamenti relativi al diritto di voto.[^15]
 
 ###### Art. 8 Comunicazione di dati
 
@@ -105,23 +105,23 @@ I seguenti servizi possono consultare mediante procedura di richiamo tutti i dat
 
 I dati di cui all’allegato 1 vengono trasmessi automaticamente e in forma cifrata ai seguenti servizi:
 
-- a.[^14] all’Ufficio federale di statistica: nell’ambito dell’ordinanza del 30 aprile[^15] sulla statistica federale e dell’ordinanza del 21 novembre 2007[^16] sull’armonizzazione dei registri;
+- a.[^16] all’Ufficio federale di statistica: nell’ambito dell’ordinanza del 30 aprile[^17] sulla statistica federale e dell’ordinanza del 21 novembre 2007[^18] sull’armonizzazione dei registri;
 - b. alla CSC: per l’esecuzione delle mutazioni notificate alle rappresentanze che riguardano dossier gestiti dalla CSC;
 - c. all’UCC: per la verifica e l’assegnazione del numero AVS.
 
 <sup>3</sup> Se altre autorità hanno bisogno dei dati registrati in E-VERA per l’adempimento dei loro compiti, le rappresentanze e la DC possono comunicarglieli.
 
-<sup>4</sup> Le notifiche concernenti cambiamenti relativi al diritto di voto vengono trasmesse alle autorità competenti per il catalogo elettorale automaticamente e in forma cifrata oppure mediante lo sportello online.[^17]
+<sup>4</sup> Le notifiche concernenti cambiamenti relativi al diritto di voto vengono trasmesse alle autorità competenti per il catalogo elettorale automaticamente e in forma cifrata oppure mediante lo sportello online.[^19]
 
-###### Art. 8a[^18] Elaborazione di documenti
+###### Art. 8a[^20] Elaborazione di documenti
 
 I documenti elaborati in E-VERA sono archiviati nel pertinente sistema di gestione degli affari. In E-VERA sono eliminati dopo l’elaborazione.
 
-###### Art. 9 Distruzione di dati[^19]
+###### Art. 9 Distruzione di dati[^21]
 
 <sup>1</sup>
 
-I dati relativi a una persona vengono distrutti dopo cinque anni dalla registrazione di una delle informazioni elencate di seguito, o al più tardi al compimento del 115° anno di età:[^20]
+I dati relativi a una persona vengono distrutti dopo cinque anni dalla registrazione di una delle informazioni elencate di seguito, o al più tardi al compimento del 115° anno di età:[^22]
 
 - a. partito;
 - b. deceduto;
@@ -147,13 +147,13 @@ I dati relativi a una persona vengono distrutti dopo cinque anni dalla registraz
 
 <sup>3</sup> Il responsabile delle applicazioni funge da interfaccia tra l’amministratore di sistema e gli utenti. Fa parte della DC.
 
-###### Art. 12[^21] Interfacce
+###### Art. 12[^23] Interfacce
 
 <sup>1</sup> E-VERA dispone di un’interfaccia con il sistema d’informazione EDAssist+.
 
 <sup>2</sup> L’allegato 2 contiene le informazioni sui dati che sono trasmessi da E‑VERA a EDAssist+ e definisce la periodicità della trasmissione.
 
-<sup>3</sup> I documenti di cui all’articolo 7 capoverso 2 sono trasmessi a EDAssist+ mediante un’interfaccia nella misura in cui sono necessari all’adempimento dei compiti di cui all’articolo 3 dell’ordinanza del 18 giugno 2021[^22] sui sistemi d’informazione consolare del Dipartimento federale degli affari esteri.
+<sup>3</sup> I documenti di cui all’articolo 7 capoverso 2 sono trasmessi a EDAssist+ mediante un’interfaccia nella misura in cui sono necessari all’adempimento dei compiti di cui all’articolo 3 dell’ordinanza del 18 giugno 2021[^24] sui sistemi d’informazione consolare del Dipartimento federale degli affari esteri.
 
 <sup>4</sup> I dati necessari per creare dossier personali elettronici nel sistema di gestione degli affari standardizzato GEVER sono trasmessi a GEVER mediante un’interfaccia.
 
@@ -169,11 +169,11 @@ I dati relativi a una persona vengono distrutti dopo cinque anni dalla registraz
 
 <sup>1</sup>
 
-La sicurezza dei dati e delle informazioni è retta:[^23]
+La sicurezza dei dati e delle informazioni è retta:[^25]
 
-- a.[^24] dall’ordinanza del 31 agosto 2022<sup>[^25]</sup> sulla protezione dei dati;
-- b.[^26] dall’ordinanza dell’8 novembre 2023[^27] sulla sicurezza delle informazioni;
-- c.[^28] ...
+- a.[^26] dall’ordinanza del 31 agosto 2022<sup>[^27]</sup> sulla protezione dei dati;
+- b.[^28] dall’ordinanza dell’8 novembre 2023[^29] sulla sicurezza delle informazioni;
+- c.[^30] ...
 
 <sup>2</sup> La DC emana un regolamento per il trattamento dei dati. Il regolamento contiene le misure organizzative e tecniche volte a garantire la sicurezza dei dati e il controllo del trattamento dei dati.
 
@@ -181,19 +181,19 @@ La sicurezza dei dati e delle informazioni è retta:[^23]
 
 <sup>1</sup> Gli accessi a E-VERA e il trattamento dei dati in E-VERA sono costantemente verbalizzati.
 
-<sup>2</sup> I verbali sono conservati per un anno separatamente dal sistema in cui sono trattati i dati personali.[^29]
+<sup>2</sup> I verbali sono conservati per un anno separatamente dal sistema in cui sono trattati i dati personali.[^31]
 
 # Sezione 5: Disposizioni finali
 
 ###### Art. 16 Abrogazione di un altro atto normativo
 
-L’ordinanza VERA del 7 giugno 2004[^30] è abrogata.
+L’ordinanza VERA del 7 giugno 2004[^32] è abrogata.
 
 ###### Art. 17 Modifica di altri atti normativi
 
 Gli atti normativi qui appresso sono modificati come segue:
 
-...[^31]
+...[^33]
 
 ###### Art. 18 Entrata in vigore
 
@@ -203,22 +203,29 @@ Allegato 1
 
 (art. 5 cpv. 2)
 
+| Servizi con diritti di accesso / che ricevono i dati |  |
+|---|---|
+| Rappresentanze | Rappresentanze svizzere all’estero |
+| DC | Direzione consolare |
+| PSA | Divisione Protezione dei dati, sicurezza delle informazioni e accesso alle informazioni DFAE |
+| RI | Revisione interna DFAE |
+| KMZ | Centro di gestione delle crisi |
+| CSC | Cassa svizzera di compensazione |
+| UCC | Ufficio centrale di compensazione |
+| UST | Ufficio federale di statistica |
+
 # Diritti di trattamento
 
 Legenda:
 
-| Servizi con diritti di accesso / che ricevono i dati |  | Diritti di trattamento |  |
-|---|---|---|---|
-| Rappresentanze | Rappresentanze svizzere all’estero | A | Diritti di trattamento completi |
-| DC | Direzione consolare | B | Diritto di lettura |
-| Organo | Organo per la protezione dei dati, trasparenza e sicurezza dell’informazione DFAE | C | Diritto di lettura e di richiesta |
-| RI | Revisione interna DFAE | D | Trasmissione cifrata dei dati |
-| KMZ | Centro di gestione delle crisi |  |  |
-| CSC | Cassa svizzera di compensazione |  |  |
-| UCC | Ufficio centrale di compensazione |  |  |
-| UST | Ufficio federale di statistica |  |  |
+| Diritti di trattamento |  |
+|---|---|
+| A | Diritti di trattamento completi |
+| B | Diritto di lettura |
+| C | Diritto di lettura e di richiesta |
+| D | Trasmissione cifrata dei dati |
 
-| Dati | Rappresentanze | DC | Organo | RI | KMZ | Ufficio passaporti DFAE | CSC | UCC | UST | Persone interessate (art. 5) |
+| Dati | Rappresentanze | DC | PSA | RI | KMZ | Ufficio passaporti DFAE | CSC | UCC | UST | Persone interessate (art. 5) |
 |---|---|---|---|---|---|---|---|---|---|---|
 | Cognomi | A | A | B | B | B | B | B/D | B/D | D | C |
 | Nomi | A | A | B | B | B | B | B/D | B/D | D | C |
@@ -281,23 +288,25 @@ Allegato 2
 [^9]: RS 831.101
 [^10]: Nuovo testo giusta l’all. cifra II n. 11 dell’O del 17 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 800).
 [^11]: Nuovo testo giusta la cifra I dell’O del 25 ott. 2023, in vigore dal 1° dic. 2023 (RU 2023 636).
-[^12]: Nuova espr. giusta l’all. cifra II n. 11 dell’O del 17 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 800). Di detta mod. é tenuto conto unicamente nelle disp. menzionate nella RU.
-[^13]: Introdotto dalla cifra I dell’O del 25 ott. 2023, in vigore dal 1° dic. 2023 (RU 2023 636).
-[^14]: Nuovo testo giusta l’all. 3 n. 4 dell’O del 30 apr. 2025 sulla statistica federale, in vigore dal 1° giu. 2025 (RU 2025 318).
-[^15]: RS 431.011
-[^16]: RS 431.021
-[^17]: Introdotto dalla cifra I dell’O del 25 ott. 2023, in vigore dal 1° dic. 2023 (RU 2023 636).
-[^18]: Introdotto dalla cifra I dell’O del 25 ott. 2023, in vigore dal 1° dic. 2023 (RU 2023 636).
-[^19]: Nuovo testo giusta l’all. 2 cifra II n. 31 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
-[^20]: Nuovo testo giusta l’all. 2 cifra II n. 31 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
-[^21]: Nuovo testo giusta la cifra I dell’O del 25 ott. 2023, in vigore dal 1° dic. 2023 (RU 2023 636).
-[^22]: RS 852.12
-[^23]: Nuovo testo giusta l’all. 2 cifra II n. 12 dell’O dell’8 nov. 2023 sulla sicurezza delle informazioni, in vigore dal 1° gen. 2024 (RU 2023 735).
-[^24]: Nuovo testo giusta l’all. 2 cifra II n. 31 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
-[^25]: RS 235.11
-[^26]: Nuovo testo giusta l’all. 2 cifra II n. 12 dell’O dell’8 nov. 2023 sulla sicurezza delle informazioni, in vigore dal 1° gen. 2024 (RU 2023 735).
-[^27]: RS 128.1
-[^28]: Abrogata dall’all. n. 12 dell’O del 24 feb. 2021, con effetto dal 1° apr. 2021 (RU 2021 132).
-[^29]: Nuovo testo giusta l’all. 2 cifra II n. 31 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
-[^30]: [RU 2004 2997, 2007 6719 all. n. 4,2012 337 art. 19]
-[^31]: Le mod. possono essere consultate alla RU 2016 2933.
+[^12]: Nuovo testo giusta la cifra II n. 1 dell’O dell’11 feb. 2026, in vigore dal 1° apr. 2026 (RU 2026 93).
+[^13]: Abrogata dalla cifra II n. 1 dell’O dell’11 feb. 2026, con effetto dal 1° apr. 2026 (RU 2026 93).
+[^14]: Nuova espr. giusta l’all. cifra II n. 11 dell’O del 17 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 800). Di detta mod. é tenuto conto unicamente nelle disp. menzionate nella RU.
+[^15]: Introdotto dalla cifra I dell’O del 25 ott. 2023, in vigore dal 1° dic. 2023 (RU 2023 636).
+[^16]: Nuovo testo giusta l’all. 3 n. 4 dell’O del 30 apr. 2025 sulla statistica federale, in vigore dal 1° giu. 2025 (RU 2025 318).
+[^17]: RS 431.011
+[^18]: RS 431.021
+[^19]: Introdotto dalla cifra I dell’O del 25 ott. 2023, in vigore dal 1° dic. 2023 (RU 2023 636).
+[^20]: Introdotto dalla cifra I dell’O del 25 ott. 2023, in vigore dal 1° dic. 2023 (RU 2023 636).
+[^21]: Nuovo testo giusta l’all. 2 cifra II n. 31 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
+[^22]: Nuovo testo giusta l’all. 2 cifra II n. 31 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
+[^23]: Nuovo testo giusta la cifra I dell’O del 25 ott. 2023, in vigore dal 1° dic. 2023 (RU 2023 636).
+[^24]: RS 852.12
+[^25]: Nuovo testo giusta l’all. 2 cifra II n. 12 dell’O dell’8 nov. 2023 sulla sicurezza delle informazioni, in vigore dal 1° gen. 2024 (RU 2023 735).
+[^26]: Nuovo testo giusta l’all. 2 cifra II n. 31 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
+[^27]: RS 235.11
+[^28]: Nuovo testo giusta l’all. 2 cifra II n. 12 dell’O dell’8 nov. 2023 sulla sicurezza delle informazioni, in vigore dal 1° gen. 2024 (RU 2023 735).
+[^29]: RS 128.1
+[^30]: Abrogata dall’all. n. 12 dell’O del 24 feb. 2021, con effetto dal 1° apr. 2021 (RU 2021 132).
+[^31]: Nuovo testo giusta l’all. 2 cifra II n. 31 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
+[^32]: [RU 2004 2997, 2007 6719 all. n. 4,2012 337 art. 19]
+[^33]: Le mod. possono essere consultate alla RU 2016 2933.
