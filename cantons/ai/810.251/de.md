@@ -3,8 +3,8 @@ jurisdiction: "AI"
 number: "810.251"
 title: "Standeskommissionsbeschluss betreffend Einrichtungen der Gesundheitsversorgung"
 lang: "de"
-version: "2022-09-03"
-source: "https://ai.clex.ch/api/de/texts_of_law/810.251/versions/2115/show_as_json"
+version: "2026-04-01"
+source: "https://ai.clex.ch/api/de/texts_of_law/810.251/versions/2435/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1474"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Standeskommissionsbeschluss betreffend Einrichtungen der Gesundheitsversorgung
 
 (StKB Gesundheitsversorgung)
 
-vom 17.12.2019 (Stand 03.09.2022)
+vom 17.12.2019 (Stand 01.04.2026)
 
 Die Standeskommission des Kantons Appenzell I.Rh.,
 
@@ -58,6 +58,25 @@ beschliesst:
 - e) über geeignete Räumlichkeiten und die erforderliche Ausrüstung verfügt;
 - f) den Anforderungen der Qualitätssicherungs-Richtlinien der anerkannten Fachorganisationen sowie an Hygiene und Sicherheit der Patientinnen und Patienten genügt;
 - g) über eine Haftpflichtversicherung mit angemessener Deckung verfügt.
+
+###### Art. 3a \* Pflegende Angehörige
+
+<sup>1</sup> Als pflegende Angehörige gelten:
+
+- a) Personen, die mit der pflegebedürftigen Person verwandt oder verheiratet sind oder mit ihr in eingetragener Partnerschaft leben;
+- b) Personen aus dem engen Umfeld der pflegebedürftigen Person, die ihr regelmässige und substanzielle Unterstützung leisten und die Verantwortung und Verbindlichkeit dafür übernehmen, selbst wenn die Unterstützung nicht entschädigt wird.
+
+<sup>2</sup> Stellt eine Einrichtung pflegende Angehörige an, hat sie sicherzustellen, dass die fallverantwortliche Pflegefachperson die pflegenden Angehörigen:
+
+- a) umfassend instruiert und kontinuierlich fachlich begleitet;
+- b) in der Erbringung sowie Dokumentation der Pflegeleistung anleitet;
+- c) in regelmässigen Abständen beaufsichtigt und bei Bedarf ergänzend anleitet. Mindestens alle zwei Wochen muss ein telefonischer Kontakt stattfinden und mindestens einmal monatlich ein Besuch vor Ort erfolgen.
+
+<sup>3</sup> Die pflegenden Angehörigen melden der fallverantwortlichen Pflegefachperson unverzüglich alle wesentlichen Veränderungen der Pflegesituation.
+
+<sup>4</sup> Eine fallverantwortliche Pflegefachperson darf bei einem Pensum von 100 Prozent höchstens 24 pflegende Angehörige begleiten und überwachen. Bei einem niedrigeren Pensum reduziert sich die Zahl der beaufsichtigten pflegenden Angehörigen entsprechend.
+
+<sup>5</sup> Stellt eine Einrichtung pflegende Angehörige an, hat sie zudem sicherzustellen, dass die pflegenden Angehörigen spätestens ein Jahr nach Stellenantritt erfolgreich einen Kurs in Pflegehilfe oder eine gleichwertige Ausbildung absolviert haben.
 
 ###### Art. 4 Befristung
 
@@ -140,6 +159,10 @@ Die Ausnahmebewilligung kann mit Auflagen und Bedingungen verbunden werden.
 
 <sup>2</sup> Für neu der Bewilligungspflicht unterstellte Einrichtungen ist innerhalb von zwei Jahren seit Inkrafttreten dieses Standeskommissionsbeschlusses ein Bewilligungsgesuch einzureichen. Wird kein Bewilligungsgesuch eingereicht oder wird ihm nicht entsprochen, ist die weitere Ausübung der Tätigkeit untersagt.
 
+###### Art. 12a \* Übergangsbestimmung zur Änderung vom 17. März 2026
+
+<sup>1</sup> Wer beim Inkrafttreten der Änderung dieses Erlasses vom 17. März 2026 über eine Betriebsbewilligung verfügte, hat die mit der Änderung eingeführten Vorgaben bis spätestens ein Jahr nach dem Inkrafttreten zu erfüllen.
+
 ###### Art. 13 Aufhebung bisherigen Rechts
 
 <sup>1</sup> Der Standeskommissionsbeschluss betreffend Einrichtungen der Gesundheitsversorgung vom 17. April 2007 wird aufgehoben.
@@ -156,10 +179,14 @@ cGS 2019-56
 |---|---|---|---|---|
 | 17.12.2019 | 01.01.2020 | Erlass | Erstfassung | 2019-56 |
 | 30.08.2022 | 03.09.2022 | Art. 7 Abs. 3 | eingefügt | 2022-33 |
+| 17.03.2026 | 01.04.2026 | Art. 3a | eingefügt | 2026-8 |
+| 17.03.2026 | 01.04.2026 | Art. 12a | eingefügt | 2026-8 |
 
 # Änderungstabelle – Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | cGS Publikation |
 |---|---|---|---|---|
 | Erlass | 17.12.2019 | 01.01.2020 | Erstfassung | 2019-56 |
+| Art. 3a | 17.03.2026 | 01.04.2026 | eingefügt | 2026-8 |
 | Art. 7 Abs. 3 | 30.08.2022 | 03.09.2022 | eingefügt | 2022-33 |
+| Art. 12a | 17.03.2026 | 01.04.2026 | eingefügt | 2026-8 |
