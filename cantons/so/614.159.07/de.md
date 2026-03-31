@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "614.159.07"
 title: "Steuerverordnung Nr. 7: Auskünfte aus Steuerakten und Herausgabe von Steuerakten an Verwaltungsbehörden und Gerichte"
 lang: "de"
-version: "2025-05-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/614.159.07/versions/5546/show_as_json"
+version: "2026-04-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/614.159.07/versions/5636/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15762"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Steuerverordnung Nr. 7: Auskünfte aus Steuerakten und Herausgabe von Steuerakten an Verwaltungsbehörden und Gerichte
 
-Vom 01.07.1986 (Stand 01.05.2025)
+Vom 01.07.1986 (Stand 01.04.2026)
 
 Der Regierungsrat des Kantons Solothurn
 
@@ -49,7 +49,7 @@ beschliesst:
 
 <sup>1</sup> Anderen schweizerischen Verwaltungsbehörden können Auskünfte aus Steuerakten erteilt werden, soweit sich der Steuerpflichtige oder sein mit ihm in ungetrennter Ehe lebender Ehegatte schriftlich damit einverstanden erklärt hat. Unter der gleichen Bedingung kann solchen Behörden auch Einsicht in Steuerakten gewährt werden, und es dürfen ihnen Steuerakten herausgegeben werden. Vorbehalten ist § 5.
 
-<sup>2</sup> Originalakten dürfen nur mit Bewilligung des Finanzdepartementes[^3] herausgegeben werden; in der Regel sind Kopien zu erstellen. Auf Antrag bestätigt die Veranlagungsbehörde, dass die Kopie mit dem Original übereinstimmt.\*
+<sup>2</sup> Originalakten dürfen nur mit Bewilligung des Finanzdepartementes[^3] herausgegeben werden; in der Regel sind Kopien zu erstellen. Auf Antrag bestätigt das Kantonale Steueramt, dass die Kopie mit dem Original übereinstimmt.\*
 
 ###### § 5 b) Besondere Fälle
 
@@ -220,6 +220,7 @@ GS 90, 494
 | 22.04.2025 | 01.05.2025 | § 9<sup>bis</sup> Abs. 1, b) | geändert | GS 2025, 13 |
 | 22.04.2025 | 01.05.2025 | § 9<sup>bis</sup> Abs. 1, l) | geändert | GS 2025, 13 |
 | 22.04.2025 | 01.05.2025 | § 9<sup>bis</sup> Abs. 1, m) | eingefügt | GS 2025, 13 |
+| 24.02.2026 | 01.04.2026 | § 4 Abs. 2 | geändert | GS 2026, 2 |
 
 # \* Änderungstabelle - Nach Artikel
 
@@ -228,6 +229,7 @@ GS 90, 494
 | Erlass | 01.07.1986 | 01.01.1986 | Erstfassung | GS 90, 494 |
 | § 2 Abs. 2 | 31.08.2015 | 01.01.2016 | geändert | GS 2015, 38 |
 | § 4 Abs. 2 | 21.04.1998 | 01.07.1998 | geändert | - |
+| § 4 Abs. 2 | 24.02.2026 | 01.04.2026 | geändert | GS 2026, 2 |
 | § 5 Abs. 1, b) | 03.09.1996 | 01.01.1997 | geändert | - |
 | § 5 Abs. 1, c) | 03.09.2012 | 01.01.2013 | aufgehoben | GS 2012, 55 |
 | § 5 Abs. 1, d) | 28.03.1995 | 01.01.1995 | geändert | - |
