@@ -4,8 +4,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2022/461"
 title: "Ordinanza del 29 giugno 2022 sulla cooperazione internazionale per la sicurezza dei confini (OCISC)"
 short: "OCISC"
 lang: "it"
-version: "2022-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/461/20220901/it/xml/fedlex-data-admin-ch-eli-cc-2022-461-20220901-it-xml-3.xml"
+version: "2026-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/461/20260401/it/xml/fedlex-data-admin-ch-eli-cc-2022-461-20260401-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza<br>sulla cooperazione internazionale per la sicurezza <br>dei confini
 
 (OCISC)
 
-del 29 giugno 2022 (Stato 1° settembre 2022)
+del 29 giugno 2022 (Stato 1° aprile 2026)
 
 Il Consiglio federale svizzero,
 
@@ -34,20 +34,22 @@ La presente ordinanza disciplina:
 - a. le modalità della cooperazione operativa tra l’Ufficio federale della dogana e della sicurezza dei confini (UDSC) e l’Agenzia europea della guardia di frontiera e costiera (Agenzia) nonché gli altri Stati Schengen ai sensi del regolamento (UE) 2019/1896[^4];
 - b. l’impiego di collaboratori dell’UDSC all’estero nel quadro della cooperazione con l’Agenzia;
 - c. l’impiego di personale estero in Svizzera nel quadro della cooperazione con l’Agenzia;
-- d. l’impiego di consulenti in materia di documenti.
+- d.[^5] l’impiego all’estero di consulenti in materia di documenti.
 
-<sup>2</sup> Per quanto attiene ai collaboratori dell’UDSC di cui al capoverso 1 lettera b, essa disciplina le modalità dell’impiego all’estero nella misura in cui la competenza in materia non spetti allo Stato ospitante o all’Agenzia, nonché le particolarità del rapporto di lavoro in deroga all’ordinanza del 3 luglio 2001[^5] sul personale federale (OPers).
+<sup>2</sup> Per quanto attiene ai collaboratori dell’UDSC di cui al capoverso 1 lettera b, essa disciplina le modalità dell’impiego all’estero nella misura in cui la competenza in materia non spetti allo Stato ospitante o all’Agenzia, nonché le particolarità del rapporto di lavoro in deroga all’ordinanza del 3 luglio 2001[^6] sul personale federale (OPers).
 
 <sup>3</sup> Per quanto attiene al personale estero di cui al capoverso 1 lettera c, la presente ordinanza disciplina gli impieghi in Svizzera.
 
-<sup>4</sup> La collaborazione nel quadro di interventi internazionali di rimpatrio è retta dagli articoli 15*b*–15*e*<sup>quinquies</sup> dell’ordinanza dell’11 agosto 1999[^6] concernente l’esecuzione dell’allontanamento e dell’espulsione di stranieri.
+<sup>4</sup> La collaborazione nel quadro di interventi internazionali di rimpatrio è retta dagli articoli 15*b*–15*e*<sup>quinquies</sup> dell’ordinanza dell’11 agosto 1999[^7] concernente l’esecuzione dell’allontanamento e dell’espulsione di stranieri.
 
 ###### Art. 2 Definizioni
 
 Nella presente ordinanza s’intende per:
 
 - a. *personale estero:* i collaboratori delle autorità estere che partecipano in Svizzera, unitamente al personale svizzero, a impieghi alle frontiere esterne dello spazio Schengen, così come il personale dell’Agenzia;
-- b. *consulenti in materia di documenti:* i collaboratori dell’UDSC che assistono in particolare le autorità estere competenti per il controllo al confine, le imprese di trasporto aereo e le rappresentanze all’estero nel controllo dei documenti.
+- b. *consulenti in materia di documenti:* i collaboratori dell’UDSC che assistono in particolare le autorità estere competenti per il controllo al confine, le imprese di trasporto aereo e le rappresentanze all’estero nel controllo dei documenti;
+- c.[^8] *impieghi a favore dell’Agenzia:* le attività nel quadro delle quali i collaboratori dell’UDSC svolgono compiti operativi o amministrativi direttamente per l’Agenzia all’estero;
+- d.[^9] *giorni d’impiego:* i giorni che i collaboratori dell’UDSC impiegati passano effettivamente in loco all’estero, compresi il viaggio di andata e di ritorno; i giorni di vacanza non sono considerati giorni d’impiego.
 
 # Sezione 2: Compiti dell’UDSC e scambio di dati
 
@@ -64,7 +66,7 @@ Nella presente ordinanza s’intende per:
 Collabora con l’Agenzia e gli altri Stati Schengen in particolare nei seguenti ambiti:
 
 - a. valutazione delle vulnerabilità;
-- b. analisi dei rischi e conoscenza situazionale, compresa la rete EUROSUR secondo le sezioni 3 e 4 del regolamento (UE) 2019/1896[^7];
+- b. analisi dei rischi e conoscenza situazionale, compresa la rete EUROSUR secondo le sezioni 3 e 4 del regolamento (UE) 2019/1896[^10];
 - c. rispetto dei diritti fondamentali;
 - d. attrezzatura tecnica;
 - e. denunce avviate dall’Agenzia nei confronti di collaboratori dell’UDSC;
@@ -77,7 +79,7 @@ Collabora con l’Agenzia e gli altri Stati Schengen in particolare nei seguenti
 
 ###### Art. 4 Impieghi di collaboratori dell’UDSC all’estero
 
-<sup>1</sup> L’UDSC mette a disposizione personale secondo gli allegati II–IV del regolamento (UE) 2019/1896[^8].
+<sup>1</sup> L’UDSC mette a disposizione personale secondo gli allegati II–IV del regolamento (UE) 2019/1896[^11].
 
 <sup>2</sup> A fronte di una situazione eccezionale in Svizzera che incide in maniera sostanziale sull’adempimento dei compiti nazionali, l’UDSC può rigettare le richieste di messa a disposizione di personale supplementare dalla riserva di reazione rapida secondo l’allegato IV del regolamento (UE) 2019/1896.
 
@@ -99,7 +101,7 @@ L’UDSC provvede al distaccamento all’estero di idonei collaboratori come con
 
 Su richiesta o d’ufficio l’UDSC fornisce all’Agenzia, nella misura necessaria all’adempimento dei compiti di quest’ultima, i seguenti dati:
 
-- a. dati personali secondo gli articoli 88 paragrafo 1, 89 paragrafo 2 e 90 paragrafo 1 del regolamento (UE) 2019/1896[^9];
+- a. dati personali secondo gli articoli 88 paragrafo 1, 89 paragrafo 2 e 90 paragrafo 1 del regolamento (UE) 2019/1896[^12];
 - b. dati personali relativi a persone che hanno attraversato le frontiere esterne senza autorizzazione;
 - c. numeri di targa, numeri di identificazione dei veicoli;
 - d. numeri di identificazione delle navi e degli aerei.
@@ -123,7 +125,7 @@ I dati vengono comunicati soltanto se l’Agenzia ne ha la necessità per uno de
 
 ###### Art. 8 Aspetti generali
 
-<sup>1</sup> Per l’impiego di personale all’estero, l’UDSC si fonda sull’OPers[^10], sull’ordinanza del DFF del 6 dicembre 2001[^11] concernente l’ordinanza sul personale federale (O-OPers) e, per analogia, sull’ordinanza del DFAE del 20 settembre 2002[^12] concernente l’ordinanza sul personale federale (O-OPers–DFAE), fatte salve le deroghe previste dal capoverso 3.
+<sup>1</sup> Per l’impiego di personale all’estero, l’UDSC si fonda sull’OPers[^13], sull’ordinanza del DFF del 6 dicembre 2001[^14] concernente l’ordinanza sul personale federale (O-OPers) e, per analogia, sull’ordinanza del DFAE del 20 settembre 2002[^15] concernente l’ordinanza sul personale federale (O-OPers–DFAE), fatte salve le deroghe previste dal capoverso 3.
 
 <sup>2</sup>
 
@@ -136,13 +138,13 @@ Per quanto riguarda le disposizioni operative d’impiego e di servizio, l’UDS
 
 ###### Art. 9 Responsabilità
 
-<sup>1</sup> I collaboratori dell’UDSC che fanno parte del Corpo delle guardie di confine (CGCF) e che commettono un reato durante un impiego all’estero sottostanno al diritto dello Stato ospitante. Se quest’ultimo rinuncia al perseguimento penale, è applicabile il Codice penale militare del 13 giugno 1927[^13].
+<sup>1</sup> I collaboratori dell’UDSC che fanno parte del Corpo delle guardie di confine (CGCF) e che commettono un reato durante un impiego all’estero sottostanno al diritto dello Stato ospitante. Se quest’ultimo rinuncia al perseguimento penale, è applicabile il Codice penale militare del 13 giugno 1927[^16].
 
-<sup>2</sup> I collaboratori dell’UDSC non compresi nel capoverso 1 che commettono un reato durante un impiego all’estero sottostanno al diritto dello Stato ospitante. Se quest’ultimo rinuncia al perseguimento penale, è applicabile il Codice penale[^14].
+<sup>2</sup> I collaboratori dell’UDSC non compresi nel capoverso 1 che commettono un reato durante un impiego all’estero sottostanno al diritto dello Stato ospitante. Se quest’ultimo rinuncia al perseguimento penale, è applicabile il Codice penale[^17].
 
-<sup>3</sup> Lo Stato ospitante risponde per i danni causati dai collaboratori dell’UDSC all’estero. Se lo Stato ospitante esige dalla Svizzera il risarcimento degli importi versati, la legge del 14 marzo 1958<sup>[^15]</sup> sulla responsabilità (LResp) si applica soltanto nel caso in cui i danni siano stati causati intenzionalmente o per negligenza grave.
+<sup>3</sup> Lo Stato ospitante risponde per i danni causati dai collaboratori dell’UDSC all’estero. Se lo Stato ospitante esige dalla Svizzera il risarcimento degli importi versati, la legge del 14 marzo 1958<sup>[^18]</sup> sulla responsabilità (LResp) si applica soltanto nel caso in cui i danni siano stati causati intenzionalmente o per negligenza grave.
 
-<sup>4</sup> Contro gli atti ufficiali dei collaboratori dell’UDSC possono essere avviate le procedure di cui agli articoli 25*a* e 71 della legge federale del 20 dicembre 1968[^16] sulla procedura amministrativa (PA). L’UDSC pronuncia mediante decisione formale.
+<sup>4</sup> Contro gli atti ufficiali dei collaboratori dell’UDSC possono essere avviate le procedure di cui agli articoli 25*a* e 71 della legge federale del 20 dicembre 1968[^19] sulla procedura amministrativa (PA). L’UDSC pronuncia mediante decisione formale.
 
 <sup>5</sup> I collaboratori dell’UDSC che durante un impiego all’estero sono testimoni di eventuali violazioni dei diritti fondamentali sono tenuti a segnalarle prontamente al servizio dell’UDSC responsabile del distaccamento.
 
@@ -152,17 +154,17 @@ Per quanto riguarda le disposizioni operative d’impiego e di servizio, l’UDS
 
 <sup>1</sup> L’UDSC stabilisce l’equipaggiamento del personale e se ne assume i costi.
 
-<sup>2</sup> Il personale dell’UDSC è autorizzato a portare con sé all’estero armi ed equipaggiamento ai sensi dell’articolo 106 LD in combinato disposto con gli articoli 227 e 228 lettere a e b dell’ordinanza del 1° novembre 2006[^17] sulle dogane (OD). Sono fatte salve eventuali prescrizioni limitative dello Stato ospitante.
+<sup>2</sup> Il personale dell’UDSC è autorizzato a portare con sé all’estero armi ed equipaggiamento ai sensi dell’articolo 106 LD in combinato disposto con gli articoli 227 e 228 lettere a e b dell’ordinanza del 1° novembre 2006[^20] sulle dogane (OD). Sono fatte salve eventuali prescrizioni limitative dello Stato ospitante.
 
 <sup>3</sup> L’impiego di armi all’estero è retto dal diritto dello Stato ospitante, nella misura in cui non preveda un impiego più ampio di quello previsto agli articoli 229–232 OD.
 
-###### Art. 11 Tempo di lavoro, tempo d’impiego, vacanze e giorni di libero
+###### Art. 11 Tempo di lavoro, vacanze e giorni di libero[^21]
 
 <sup>1</sup> Il tempo di lavoro dipende dai requisiti posti dall’impiego e dalle direttive dell’Agenzia.
 
-<sup>2</sup> È considerato tempo d’impiego il tempo durante il quale i collaboratori non svolgono il regolare servizio presso l’UDSC. Ne fanno parte il tempo per il viaggio, la durata effettiva dell’impiego, i giorni di briefing, i giorni per preparare i bagagli nonché i giorni di libero supplementari secondo il capoverso 3.
+<sup>2</sup> *...*[^22]
 
-<sup>3</sup> Ogni impiego della durata di quattro settimane dà diritto a un giorno di libero. In tal modo si considerano compensati i giorni festivi del luogo d’impiego. Per i giorni festivi riconosciuti in tutta la Svizzera che cadono in un giorno feriale sono accordati giorni di libero supplementari. Sono fatte salve le direttive dell’Agenzia, così come disposizioni derogatorie per distaccamenti a lungo termine fino a due anni.
+<sup>3</sup> Ogni impiego della durata di quattro settimane a favore dell’Agenzia dà diritto a un giorno di libero. In tal modo si considerano compensati i giorni festivi del luogo d’impiego. Per i giorni festivi riconosciuti in tutta la Svizzera che cadono in un giorno feriale sono accordati giorni di libero supplementari. Sono fatte salve le direttive dell’Agenzia, così come disposizioni derogatorie per distaccamenti a lungo termine fino a due anni.[^23]
 
 <sup>4</sup> I giorni di libero che rientrano nel periodo d’impiego devono essere compensati e presi nel corso di tale periodo. I saldi dei giorni non compensati o non presi decadono alla fine dell’impiego e non vengono compensati con prestazioni in denaro o altre agevolazioni. In casi motivati l’UDSC può autorizzare deroghe.
 
@@ -172,7 +174,7 @@ Per quanto riguarda le disposizioni operative d’impiego e di servizio, l’UDS
 
 <sup>7</sup> Terminato l’impiego, non sussiste alcun diritto di compensazione del tempo di lavoro o a indennità per lavoro aggiuntivo, lavoro straordinario o lavoro domenicale e notturno.
 
-<sup>8</sup> Dalla limitazione dell’indennità sono escluse l’indennità di residenza secondo l’articolo 43 OPers[^18], l’indennità in funzione del mercato del lavoro secondo l’articolo 50 OPers e l’indennità di funzione secondo l’articolo 46 OPers.
+<sup>8</sup> Dalla limitazione dell’indennità sono escluse l’indennità di residenza secondo l’articolo 43 OPers[^24], l’indennità in funzione del mercato del lavoro secondo l’articolo 50 OPers e l’indennità di funzione secondo l’articolo 46 OPers.
 
 ###### Art. 12 Viaggi di vacanza e costi di viaggio
 
@@ -180,21 +182,23 @@ Per quanto riguarda le disposizioni operative d’impiego e di servizio, l’UDS
 
 <sup>2</sup> Il diritto ai viaggi di vacanza si estingue con l’inizio di un nuovo impiego per il quale sorge un nuovo diritto o con la conclusione dell’impiego.
 
-<sup>3</sup> L’UDSC si assume i costi del viaggio diretto di andata e ritorno, nella misura in cui questi non vengano coperti dall’Agenzia. I costi del viaggio sono calcolati conformemente agli articoli 45, 46 e 47 capoverso 1 O-OPers[^19].
+<sup>3</sup> L’UDSC si assume i costi del viaggio diretto di andata e ritorno, nella misura in cui questi non vengano coperti dall’Agenzia. I costi del viaggio sono calcolati conformemente agli articoli 45, 46 e 47 capoverso 1 O-OPers[^25].
 
 <sup>4</sup> I costi di viaggio non sono rimborsati quando è data la possibilità di viaggiare gratuitamente o se i costi sono assunti da terzi.
 
 ###### Art. 13 Congedo e viaggi di congedo
 
-<sup>1</sup> In caso di matrimonio, nascita e decesso nonché in caso di malattia e infortunio ai sensi dell’articolo 40 capoverso 3 O-OPers[^20], il congedo può essere prorogato per la durata del viaggio, tuttavia al massimo di quattro giorni.
+<sup>1</sup> In caso di matrimonio, nascita e decesso nonché in caso di malattia e infortunio ai sensi dell’articolo 40 capoverso 3 O-OPers[^26], il congedo può essere prorogato per la durata del viaggio, tuttavia al massimo di quattro giorni.
 
 <sup>2</sup> L’UDSC può assumersi i costi di viaggio nei casi di cui all’articolo 40 capoverso 3 lettere a–e nonché g O-OPers. L’articolo 12 capoverso 3 della presente ordinanza si applica per analogia.
 
 ###### Art. 14 Indennità d’impiego
 
-<sup>1</sup> Per ogni impiego è corrisposta un’indennità d’impiego di 60 franchi al giorno, sempre che gli inconvenienti legati all’impiego non siano indennizzati in altro modo. Essa costituisce un indennizzo per le particolari condizioni d’impiego, come disponibilità permanente, privazioni ed elevati rischi, nonché una compensazione materiale per i costi supplementari direttamente connessi con l’impiego.
+<sup>1</sup> Per ogni giorno d’impiego effettuato è corrisposta un’indennità d’impiego di 60 franchi, sempre che gli inconvenienti legati all’impiego non siano indennizzati in altro modo. L’UDSC stabilisce quali spese sono coperte dall’indennità.[^27]
 
-<sup>2</sup> Con l’indennità d’impiego si considerano compensati i diritti derivanti, nell’ambito del regolare servizio dell’UDSC, dal lavoro domenicale, notturno, a squadre e dal servizio di picchetto. Non sussiste alcun diritto supplementare a compensazioni orarie.
+<sup>2</sup> L’indennità d’impiego costituisce un indennizzo per le particolari condizioni d’impiego, come disponibilità permanente, privazioni ed elevati rischi in loco, nonché una compensazione materiale per i costi supplementari direttamente connessi con l’impiego, come materiale di consumo necessario all’impiego, spese di trasporto private in loco o fabbisogno domestico.[^28]
+
+<sup>2bis</sup> Con l’indennità d’impiego si considerano compensati i diritti derivanti, nell’ambito del regolare servizio dell’UDSC, dal lavoro domenicale, notturno, a squadre e dal servizio di picchetto. Non sussiste alcun diritto supplementare a compensazioni orarie.[^29]
 
 <sup>3</sup> Il diritto all’indennità d’impiego sussiste per l’intera durata dell’impiego.
 
@@ -202,9 +206,11 @@ Per quanto riguarda le disposizioni operative d’impiego e di servizio, l’UDS
 
 ###### Art. 15 Costi per pasti e pernottamenti
 
-<sup>1</sup> Il rimborso dei pasti e dei pernottamenti si fonda, per analogia, sui rimborsi fissati all’articolo 67 O-OPers–DFAE[^21].
+<sup>1</sup> Il rimborso dei pasti e dei pernottamenti si fonda, per analogia, sui rimborsi fissati all’articolo 67 O-OPers–DFAE[^30].
 
-<sup>2</sup> L’UDSC può versare un’indennità giornaliera per i pasti corrispondente ai costi abituali locali. Se differisce dai costi effettivi, tale indennità può essere adeguata dopo 60 giorni d’impiego.
+<sup>2</sup> L’UDSC può versare, durante quattro mesi, un’indennità giornaliera per i pasti corrispondente ai costi abituali locali. In casi eccezionali motivati, la durata può essere prolungata.[^31]
+
+<sup>2bis</sup> In caso di distaccamenti a lungo termine a favore dell’Agenzia, l’importo forfetario per i pasti è pagato direttamente da quest’ultima.[^32]
 
 <sup>3</sup> L’UDSC può rimborsare i costi effettivi di un alloggio appropriato se corrispondono ai costi abituali locali.
 
@@ -236,7 +242,7 @@ L’UDSC adotta le misure necessarie a salvaguardare e migliorare la tutela dell
 
 ###### Art. 20 Assistenza nell’ambito di procedimenti
 
-In casi eccezionali, l’UDSC può offrire assistenza giuridica e finanziaria ai propri collaboratori implicati in un procedimento civile, amministrativo o penale nell’esercizio delle loro funzioni all’estero. L’UDSC assiste il personale interessato in particolare nella ricerca di un patrocinatore legale all’estero. L’indennizzo delle spese di procedura e ripetibili è retto dall’articolo 77 OPers[^22].
+In casi eccezionali, l’UDSC può offrire assistenza giuridica e finanziaria ai propri collaboratori implicati in un procedimento civile, amministrativo o penale nell’esercizio delle loro funzioni all’estero. L’UDSC assiste il personale interessato in particolare nella ricerca di un patrocinatore legale all’estero. L’indennizzo delle spese di procedura e ripetibili è retto dall’articolo 77 OPers[^33].
 
 # Sezione 4: Impiego di personale estero in Svizzera
 
@@ -258,7 +264,7 @@ Per quanto attiene al rapporto di lavoro e alle norme disciplinari, il personale
 
 ###### Art. 23 Equipaggiamento e armamento
 
-<sup>1</sup> Il personale estero può portare con sé armi e altri mezzi di autodifesa e coattivi ai sensi dell’articolo 227 OD[^23].
+<sup>1</sup> Il personale estero può portare con sé armi e altri mezzi di autodifesa e coattivi ai sensi dell’articolo 227 OD[^34].
 
 <sup>2</sup> L’impiego di armi e di mezzi di autodifesa e coattivi è retto dagli articoli 229–232 OD. L’UDSC può ordinare restrizioni in singoli casi.
 
@@ -272,13 +278,13 @@ Per quanto attiene al rapporto di lavoro e alle norme disciplinari, il personale
 
 ###### Art. 25 Responsabilità
 
-<sup>1</sup> Al personale estero che durante un impiego in Svizzera sotto la direzione del CGCF commette un reato oppure ne è vittima è applicabile per analogia il Codice penale militare del 13 giugno 1927[^24].
+<sup>1</sup> Al personale estero che durante un impiego in Svizzera sotto la direzione del CGCF commette un reato oppure ne è vittima è applicabile per analogia il Codice penale militare del 13 giugno 1927[^35].
 
-<sup>2</sup> Al personale estero che durante un impiego in Svizzera sotto la direzione dell’UDSC commette un reato oppure ne è vittima è applicabile il Codice penale[^25].
+<sup>2</sup> Al personale estero che durante un impiego in Svizzera sotto la direzione dell’UDSC commette un reato oppure ne è vittima è applicabile il Codice penale[^36].
 
-<sup>3</sup> La Confederazione risponde per i danni causati dal personale estero in Svizzera, conformemente alla LResp[^26]. Se la Confederazione esige dallo Stato d’origine o dall’Agenzia il risarcimento degli importi versati, la LResp è applicabile soltanto se i danni sono stati causati intenzionalmente o per negligenza grave.
+<sup>3</sup> La Confederazione risponde per i danni causati dal personale estero in Svizzera, conformemente alla LResp[^37]. Se la Confederazione esige dallo Stato d’origine o dall’Agenzia il risarcimento degli importi versati, la LResp è applicabile soltanto se i danni sono stati causati intenzionalmente o per negligenza grave.
 
-<sup>4</sup> Contro gli atti ufficiali del personale estero possono essere avviate le procedure di cui agli articoli 25*a* e 71 PA[^27], sempre che tale personale svolga compiti connessi all’impiego. L’UDSC pronuncia mediante decisione formale.
+<sup>4</sup> Contro gli atti ufficiali del personale estero possono essere avviate le procedure di cui agli articoli 25*a* e 71 PA[^38], sempre che tale personale svolga compiti connessi all’impiego. L’UDSC pronuncia mediante decisione formale.
 
 <sup>5</sup> In caso di violazioni delle regole d’impiego da parte del personale estero nel quadro dell’impiego di quest’ultimo, l’UDSC presenta un rapporto all’Agenzia. Se si riscontrano violazioni dei diritti fondamentali da parte del personale estero, l’UDSC interrompe immediatamente l’impiego e avvia una procedura.
 
@@ -296,43 +302,59 @@ Per quanto attiene al rapporto di lavoro e alle norme disciplinari, il personale
 
 ###### Art. 27 Abrogazione di un altro atto normativo
 
-L’ordinanza del 26 agosto 2009[^28] sulla cooperazione operativa con gli altri Stati Schengen in materia di protezione delle frontiere esterne dello spazio Schengen (OCOFE) è abrogata.
+L’ordinanza del 26 agosto 2009[^39] sulla cooperazione operativa con gli altri Stati Schengen in materia di protezione delle frontiere esterne dello spazio Schengen (OCOFE) è abrogata.
 
-###### Art. 28 Disposizione transitoria
+###### Art. 28[^40] Disposizione transitoria
 
-Agli impieghi iniziati prima dell’entrata in vigore conformemente all’articolo 29 rimane applicabile l’OCOFE nella versione del 15 agosto 2018[^29].
+L’OCISC nella versione del 29 giugno 2022[^41] rimane applicabile:
+
+- a. agli impieghi iniziati prima dell’entrata in vigore dell’OCISC;
+- b. alle proroghe degli impieghi autorizzate prima dell’entrata in vigore della modifica del 25 febbraio 2026[^42].
 
 ###### Art. 29 Entrata in vigore
 
-La presente ordinanza entra in vigore simultaneamente alle modifiche del 1° ottobre 2021[^30] della legge federale del 16 dicembre 2005 sugli stranieri e la loro integrazione, della legge del 18 marzo 2005 sulle dogane e del decreto federale del 17 dicembre 2004 che approva e traspone nel diritto svizzero gli accordi bilaterali con l’UE per l’associazione della Svizzera alla normativa di Schengen e Dublino.
+La presente ordinanza entra in vigore simultaneamente alle modifiche del 1° ottobre 2021[^43] della legge federale del 16 dicembre 2005 sugli stranieri e la loro integrazione, della legge del 18 marzo 2005 sulle dogane e del decreto federale del 17 dicembre 2004 che approva e traspone nel diritto svizzero gli accordi bilaterali con l’UE per l’associazione della Svizzera alla normativa di Schengen e Dublino.
 
 [^1]: RS 631.0
 [^2]: RS 142.20
 [^3]: RS 172.220.1
 [^4]: Regolamento (UE) 2019/1896 del Parlamento europeo e del Consiglio, del 13 novembre 2019, relativo alla guardia di frontiera e costiera europea e che abroga i regolamenti (UE) n. 1052/2013 e (UE) 2016/1624, versione della GU L 295 del 14.11.2019, pag. 1.
-[^5]: RS 172.220.111.3
-[^6]: RS 142.281
-[^7]: Cfr. nota a piè di pagina relativa all’art. 1 cpv. 1 lett. a.
-[^8]: Cfr. nota a piè di pagina relativa all’art. 1 cpv. 1 lett. a.
-[^9]: Cfr. nota a piè di pagina relativa all’art. 1 cpv. 1 lett. a.
-[^10]: RS 172.220.111.3
-[^11]: RS 172.220.111.31
-[^12]: RS 172.220.111.343.3
-[^13]: RS 321.0
-[^14]: RS 311.0
-[^15]: RS 170.32
-[^16]: RS 172.021
-[^17]: RS 631.01
-[^18]: RS 172.220.111.3
-[^19]: RS 172.220.111.31
-[^20]: RS 172.220.111.31
-[^21]: RS 172.220.111.343.3
-[^22]: RS 172.220.111.3
-[^23]: RS 631.01
-[^24]: RS 321.0
-[^25]: RS 311.0
-[^26]: RS 170.32
-[^27]: RS 172.021
-[^28]: [RU 2009 4553; 2014 4521 all. 6 n. II 2; 2015 2749; 2018 3119 all.; 2021 589]
-[^29]: RU 2018 3119
-[^30]: RU 2022 462
+[^5]: Nuovo testo giusta la cifra I dell’O del 25 feb. 2026, in vigore dal 1° apr. 2026 (RU 2026 118).
+[^6]: RS 172.220.111.3
+[^7]: RS 142.281
+[^8]: Introdotta dalla cifra I dell’O del 25 feb. 2026, in vigore dal 1° apr. 2026 (RU 2026 118).
+[^9]: Introdotta dalla cifra I dell’O del 25 feb. 2026, in vigore dal 1° apr. 2026 (RU 2026 118).
+[^10]: Cfr. nota a piè di pagina relativa all’art. 1 cpv. 1 lett. a.
+[^11]: Cfr. nota a piè di pagina relativa all’art. 1 cpv. 1 lett. a.
+[^12]: Cfr. nota a piè di pagina relativa all’art. 1 cpv. 1 lett. a.
+[^13]: RS 172.220.111.3
+[^14]: RS 172.220.111.31
+[^15]: RS 172.220.111.343.3
+[^16]: RS 321.0
+[^17]: RS 311.0
+[^18]: RS 170.32
+[^19]: RS 172.021
+[^20]: RS 631.01
+[^21]: Nuovo testo giusta la cifra I dell’O del 25 feb. 2026, in vigore dal 1° apr. 2026 (RU 2026 118).
+[^22]: Abrogato dalla cifra I dell’O del 25 feb. 2026, con effetto dal 1° apr. 2026 (RU 2026 118).
+[^23]: Nuovo testo giusta la cifra I dell’O del 25 feb. 2026, in vigore dal 1° apr. 2026 (RU 2026 118).
+[^24]: RS 172.220.111.3
+[^25]: RS 172.220.111.31
+[^26]: RS 172.220.111.31
+[^27]: Nuovo testo giusta la cifra I dell’O del 25 feb. 2026, in vigore dal 1° apr. 2026 (RU 2026 118).
+[^28]: Introdotto dalla cifra I dell’O del 25 feb. 2026, in vigore dal 1° apr. 2026 (RU 2026 118).
+[^29]: Originario cpv. 2.
+[^30]: RS 172.220.111.343.3
+[^31]: Nuovo testo giusta la cifra I dell’O del 25 feb. 2026, in vigore dal 1° apr. 2026 (RU 2026 118).
+[^32]: Introdotto dalla cifra I dell’O del 25 feb. 2026, in vigore dal 1° apr. 2026 (RU 2026 118).
+[^33]: RS 172.220.111.3
+[^34]: RS 631.01
+[^35]: RS 321.0
+[^36]: RS 311.0
+[^37]: RS 170.32
+[^38]: RS 172.021
+[^39]: [RU 2009 4553; 2014 4521 all. 6 n. II 2; 2015 2749; 2018 3119 all.; 2021 589]
+[^40]: Nuovo testo giusta la cifra I dell’O del 25 feb. 2026, in vigore dal 1° apr. 2026 (RU 2026 118).
+[^41]: RU 2022 461
+[^42]: RU 2026 118
+[^43]: RU 2022 462

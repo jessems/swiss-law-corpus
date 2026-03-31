@@ -4,8 +4,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2022/461"
 title: "Verordnung vom 29. Juni 2022 über die internationale Zusammenarbeit zur Grenzsicherheit (ViZG)"
 short: "ViZG"
 lang: "de"
-version: "2022-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/461/20220901/de/xml/fedlex-data-admin-ch-eli-cc-2022-461-20220901-de-xml-3.xml"
+version: "2026-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/461/20260401/de/xml/fedlex-data-admin-ch-eli-cc-2022-461-20260401-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Verordnung<br>über die internationale Zusammenarbeit<br>zur Grenzsicherheit
 
 (ViZG)
 
-vom 29. Juni 2022 (Stand am 1. September 2022)
+vom 29. Juni 2022 (Stand am 1. April 2026)
 
 Der Schweizerische Bundesrat,
 
@@ -34,20 +34,22 @@ Diese Verordnung regelt:
 - a. die Modalitäten der operativen Zusammenarbeit zwischen dem Bundesamt für Zoll und Grenzsicherheit (BAZG) und der Europäischen Agentur für die Grenz- und Küstenwache (Agentur) sowie den anderen Schengen-Staaten im Sinne der Verordnung (EU) 2019/1896[^4];
 - b. den Einsatz von Mitarbeiterinnen und Mitarbeitern des BAZG im Ausland im Rahmen der Zusammenarbeit mit der Agentur;
 - c. den Einsatz ausländischen Personals in der Schweiz im Rahmen der Zusammenarbeit mit der Agentur;
-- d. den Einsatz von Dokumentenberaterinnen und -beratern.
+- d.[^5] den Einsatz von Dokumentenberaterinnen und -beratern im Ausland.
 
-<sup>2</sup> Sie regelt für die Mitarbeiterinnen und Mitarbeiter des BAZG nach Absatz 1 Buchstabe b die Modalitäten des Einsatzes im Ausland soweit dafür nicht ihr Einsatzstaat beziehungsweise die Agentur zuständig ist, sowie die Besonderheiten des Arbeitsverhältnisses in Abweichung von der Bundespersonalverordnung vom 3. Juli 2001[^5] (BPV).
+<sup>2</sup> Sie regelt für die Mitarbeiterinnen und Mitarbeiter des BAZG nach Absatz 1 Buchstabe b die Modalitäten des Einsatzes im Ausland, soweit dafür nicht der Einsatzstaat beziehungsweise die Agentur zuständig ist, sowie die Besonderheiten des Arbeitsverhältnisses in Abweichung von der Bundespersonalverordnung vom 3. Juli 2001[^6] (BPV).[^7]
 
 <sup>3</sup> Für das ausländische Personal nach Absatz 1 Buchstabe c regelt sie die Einsätze in der Schweiz.
 
-<sup>4</sup> Für die Zusammenarbeit bei internationalen Rückführungseinsätzen gelten die Artikel 15*b*–15*e*<sup>quinquies</sup> der Verordnung vom 11. August 1999[^6] über den Vollzug der Weg- und Ausweisung sowie der Landesverweisung von ausländischen Personen.
+<sup>4</sup> Für die Zusammenarbeit bei internationalen Rückführungseinsätzen gelten die Artikel 15*b*–15*e*<sup>quinquies</sup> der Verordnung vom 11. August 1999[^8] über den Vollzug der Weg- und Ausweisung sowie der Landesverweisung von ausländischen Personen.
 
 ###### Art. 2 Begriffe
 
 Im Sinne dieser Verordnung gelten als:
 
 - a. *ausländisches Personal:* Mitarbeiterinnen und Mitarbeiter ausländischer Behörden, die zusammen mit schweizerischem Personal bei Einsätzen an den Aussengrenzen des Schengen-Raums in der Schweiz mitwirken, sowie das Personal der Agentur;
-- b. *Dokumentenberaterinnen und -berater:* Mitarbeiterinnen und Mitarbeiter des BAZG, die insbesondere die für die Grenzkontrolle zuständigen ausländischen Behörden, die Luftverkehrsunternehmen und die Auslandvertretungen bei der Dokumentenkontrolle unterstützen.
+- b. *Dokumentenberaterinnen und -berater:* Mitarbeiterinnen und Mitarbeiter des BAZG, die insbesondere die für die Grenzkontrolle zuständigen ausländischen Behörden, die Luftverkehrsunternehmen und die Auslandvertretungen bei der Dokumentenkontrolle unterstützen;
+- c.[^9] *Einsätze zugunsten der Agentur:* Tätigkeiten, bei denen Mitarbeiterinnen und Mitarbeiter des BAZG operative oder administrative Aufgaben direkt für die Agentur im Ausland wahrnehmen;
+- d.[^10] *Einsatztage:* Tage, welche die eingesetzten Mitarbeiterinnen und Mitarbeiter des BAZG tatsächlich vor Ort im Ausland verbringen, einschliesslich der Hin- und Rückreise; Ferientage gelten nicht als Einsatztage.
 
 # 2. Abschnitt: Aufgaben des BAZG und Datenaustausch
 
@@ -64,7 +66,7 @@ Im Sinne dieser Verordnung gelten als:
 Es arbeitet namentlich in den folgenden Bereichen mit der Agentur und den anderen Schengen-Staaten zusammen:
 
 - a. Schwachstellenbeurteilung;
-- b. Risikoanalyse und Lagebewusstsein, inklusive des EUROSUR-Netzwerks gemäss dem dritten und vierten Abschnitt der Verordnung (EU) 2019/1896[^7];
+- b. Risikoanalyse und Lagebewusstsein, inklusive des EUROSUR-Netzwerks gemäss dem dritten und vierten Abschnitt der Verordnung (EU) 2019/1896[^11];
 - c. Wahrung der Grundrechte;
 - d. technische Ausrüstung;
 - e. Beschwerdeverfahren, die von der Agentur gegen die Mitarbeiterinnen und den Mitarbeitern des BAZG eingeleitet wurden;
@@ -75,9 +77,9 @@ Es arbeitet namentlich in den folgenden Bereichen mit der Agentur und den andere
 
 <sup>5</sup> Bei der Erfüllung seiner Aufgaben bezieht es die betroffenen Behörden von Bund und Kantonen ein.
 
-###### Art. 4 Einsätze von Mitarbeiterinnen und Mitarbeiter des BAZG im Ausland
+###### Art. 4 Einsätze von Mitarbeiterinnen und Mitarbeitern des BAZG im Ausland[^12]
 
-<sup>1</sup> Das BAZG stellt Personal nach den Anhängen II bis IV der Verordnung (EU) 2019/1896[^8] bereit.
+<sup>1</sup> Das BAZG stellt Personal nach den Anhängen II bis IV der Verordnung (EU) 2019/1896[^13] bereit.
 
 <sup>2</sup> Es kann Gesuche um Bereitstellung von zusätzlichem Personal gemäss Anhang IV der Verordnung (EU) 2019/1896 aus der Reserve für Soforteinsätze ablehnen, wenn eine Ausnahmesituation in der Schweiz besteht, die die Erledigung nationaler Aufgaben erheblich beeinträchtigt.
 
@@ -99,7 +101,7 @@ Das BAZG entsendet geeignetes Personal als Dokumentenberaterinnen und -berater g
 
 Das BAZG gibt der Agentur auf Ersuchen oder von Amtes wegen die folgenden zur Erfüllung ihrer Aufgaben notwendigen Daten bekannt:
 
-- a. Personendaten nach den Artikeln 88 Absatz 1, 89 Absatz 2 und 90 Absatz 1 der Verordnung (EU) 2019/1896[^9];
+- a. Personendaten nach den Artikeln 88 Absatz 1, 89 Absatz 2 und 90 Absatz 1 der Verordnung (EU) 2019/1896[^14];
 - b. Daten von Personen, die die Aussengrenzen unbefugt überschritten haben;
 - c. Fahrzeugkennzeichen und Fahrzeugidentifizierungsnummern;
 - d. Schiffs- und Luftfahrzeugkennungen.
@@ -123,7 +125,7 @@ Es gibt die Daten nur bekannt, wenn die Agentur die Daten zu einem der folgenden
 
 ###### Art. 8 Allgemeines
 
-<sup>1</sup> Das BAZG richtet sich beim Einsatz von Personal im Ausland nach der BPV[^10], der Verordnung des EFD zur Bundespersonalverordnung vom 6. Dezember 2001[^11] (VBPV) und sinngemäss nach der Verordnung des EDA zur Bundespersonalverordnung vom 20. September 2002[^12] (VBPV-EDA), soweit in Absatz 3 keine abweichenden Regelungen getroffen werden.
+<sup>1</sup> Das BAZG richtet sich beim Einsatz von Personal im Ausland nach der BPV[^15], der Verordnung des EFD zur Bundespersonalverordnung vom 6. Dezember 2001[^16] (VBPV) und sinngemäss nach der Verordnung des EDA zur Bundespersonalverordnung vom 20. September 2002[^17] (VBPV-EDA), soweit in Absatz 3 keine abweichenden Regelungen getroffen werden.
 
 <sup>2</sup>
 
@@ -136,13 +138,13 @@ Das BAZG kann operative Einsatz- und dienstliche Regelungen:
 
 ###### Art. 9 Verantwortlichkeit
 
-<sup>1</sup> Mitarbeiterinnen und Mitarbeiter des BAZG, die dem Grenzwachtkorps (GWK) angehören und die bei einem Einsatz im Ausland eine Straftat begehen, unterstehen dem Recht des Einsatzstaats. Verzichtet dieser auf die Strafverfolgung, so ist das Militärstrafgesetz vom 13. Juni 1927[^13] anwendbar.
+<sup>1</sup> Mitarbeiterinnen und Mitarbeiter des BAZG, die dem Grenzwachtkorps (GWK) angehören und die bei einem Einsatz im Ausland eine Straftat begehen, unterstehen dem Recht des Einsatzstaats. Verzichtet dieser auf die Strafverfolgung, so ist das Militärstrafgesetz vom 13. Juni 1927[^18] anwendbar.
 
-<sup>2</sup> Mitarbeiterinnen und Mitarbeiter des BAZG, die nicht unter Absatz 1 fallen und die bei einem Einsatz im Ausland eine Straftat begehen, unterstehen dem Recht des Einsatzstaats. Verzichtet dieser auf die Strafverfolgung, so ist das Strafgesetzbuch[^14] anwendbar.
+<sup>2</sup> Mitarbeiterinnen und Mitarbeiter des BAZG, die nicht unter Absatz 1 fallen und die bei einem Einsatz im Ausland eine Straftat begehen, unterstehen dem Recht des Einsatzstaats. Verzichtet dieser auf die Strafverfolgung, so ist das Strafgesetzbuch[^19] anwendbar.
 
-<sup>3</sup> Für Schäden, die von Mitarbeiterinnen und Mitarbeitern des BAZG im Ausland verursacht werden, haftet der Einsatzstaat. Verlangt der Einsatzstaat von der Schweiz die Rückerstattung entrichteter Beträge, so ist das Verantwortlichkeitsgesetz vom 14. März 1958[^15] (VG) nur dann anwendbar, wenn die Schäden grobfahrlässig oder vorsätzlich verursacht worden sind.
+<sup>3</sup> Für Schäden, die von Mitarbeiterinnen und Mitarbeitern des BAZG im Ausland verursacht werden, haftet der Einsatzstaat. Verlangt der Einsatzstaat von der Schweiz die Rückerstattung entrichteter Beträge, so ist das Verantwortlichkeitsgesetz vom 14. März 1958[^20] (VG) nur dann anwendbar, wenn die Schäden grobfahrlässig oder vorsätzlich verursacht worden sind.
 
-<sup>4</sup> Gegen Amtshandlungen der Mitarbeiterinnen und Mitarbeiter des BAZG stehen die Verfahren nach Artikel 25*a* sowie Artikel 71 des Verwaltungsverfahrensgesetzes vom 20. Dezember 1968[^16] (VwVG) offen. Das BAZG entscheidet durch Verfügung.
+<sup>4</sup> Gegen Amtshandlungen der Mitarbeiterinnen und Mitarbeiter des BAZG stehen die Verfahren nach Artikel 25*a* sowie Artikel 71 des Verwaltungsverfahrensgesetzes vom 20. Dezember 1968[^21] (VwVG) offen. Das BAZG entscheidet durch Verfügung.
 
 <sup>5</sup> Mitarbeiterinnen und Mitarbeiter des BAZG, die bei einem Einsatz im Ausland allfällige Grundrechtsverletzungen beobachten, sind verpflichtet, diese unverzüglich der für die Entsendung zuständigen Stelle des BAZG zu melden.
 
@@ -152,17 +154,17 @@ Das BAZG kann operative Einsatz- und dienstliche Regelungen:
 
 <sup>1</sup> Das BAZG bestimmt die Ausrüstung des Personals und trägt die Kosten.
 
-<sup>2</sup> Das Personal des BAZG darf im Ausland Waffen und Ausrüstung nach Artikel 106 des ZG in Verbindung mit Artikel 227 und 228 Buchstaben a und b der Zollverordnung vom 1. November 2006[^17] (ZV) mitführen. Einschränkendere Vorschriften des Einsatzstaats bleiben vorbehalten.
+<sup>2</sup> Das Personal des BAZG darf im Ausland Waffen und Ausrüstung nach Artikel 106 des ZG in Verbindung mit Artikel 227 und 228 Buchstaben a und b der Zollverordnung vom 1. November 2006[^22] (ZV) mitführen. Einschränkendere Vorschriften des Einsatzstaats bleiben vorbehalten.
 
 <sup>3</sup> Der Waffeneinsatz im Ausland richtet sich nach dem Recht des Einsatzstaats, sofern die Befugnisse für den Waffeneinsatz nicht umfassender sind als diejenigen nach den Artikeln 229–232 ZV.
 
-###### Art. 11 Arbeitszeit, Einsatzzeit, Ferien und freie Tage
+###### Art. 11 Arbeitszeit, Ferien und freie Tage[^23]
 
 <sup>1</sup> Die Arbeitszeit richtet sich nach den Anforderungen, die der Einsatz stellt und den Vorgaben der Agentur.
 
-<sup>2</sup> Als Einsatzzeit gilt die Zeit, während derer sich die Mitarbeiterinnen und Mitarbeiter nicht im regulären Betrieb im BAZG befinden. Dazu gehören die Reisezeit, die eigentliche Einsatzzeit, die Briefingtage, die Packtage sowie die zusätzlichen freien Tage nach Absatz 3.
+<sup>2</sup> …[^24]
 
-<sup>3</sup> Für jeden vierwöchigen Einsatz besteht Anspruch auf einen freien Tag. Damit sind die Feiertage am Einsatzort abgegolten. Für gesamtschweizerische Feiertage, die auf einen Werktag fallen, werden zusätzliche freie Tage gewährt. Vorgaben der Agentur sowie abweichende Regelungen für längerfristige Einsätze von bis zu zwei Jahren bleiben vorbehalten.
+<sup>3</sup> Pro vier Wochen Einsatz zugunsten der Agentur besteht Anspruch auf einen freien Tag. Damit sind die Feiertage am Einsatzort abgegolten. Für gesamtschweizerische Feiertage, die auf einen Werktag fallen, werden zusätzliche freie Tage gewährt. Vorgaben der Agentur sowie abweichende Regelungen für längerfristige Einsätze von bis zu zwei Jahren bleiben vorbehalten.[^25]
 
 <sup>4</sup> Freie Tage, die während der Dauer des Einsatzes anfallen, sind während dessen Dauer zu kompensieren und zu beziehen. Nicht kompensierte oder bezogene Guthaben gelten mit dem Ende des Einsatzes als verfallen und werden nicht durch Geldleistungen oder andere Vergünstigungen abgegolten. Das BAZG kann in begründeten Fällen Ausnahmen bewilligen.
 
@@ -172,7 +174,7 @@ Das BAZG kann operative Einsatz- und dienstliche Regelungen:
 
 <sup>7</sup> Für Mehrarbeit, Überzeit oder Sonntags- und Nachtarbeit besteht nach dem Ende des Einsatzes kein Anspruch auf Zeitkompensation oder Vergütung.
 
-<sup>8</sup> Von der Vergütungsbeschränkung ausgenommen sind der Ortszuschlag nach Artikel 43 der BPV[^18], die Arbeitsmarktzulage nach Artikel 50 BPV und die Funktionszulage nach Artikel 46 BPV.
+<sup>8</sup> Von der Vergütungsbeschränkung ausgenommen sind der Ortszuschlag nach Artikel 43 der BPV[^26], die Arbeitsmarktzulage nach Artikel 50 BPV und die Funktionszulage nach Artikel 46 BPV.
 
 ###### Art. 12 Ferienreisen und Reisekosten
 
@@ -180,21 +182,23 @@ Das BAZG kann operative Einsatz- und dienstliche Regelungen:
 
 <sup>2</sup> Nicht bezogene Ferienreisen verfallen mit dem Beginn eines neuen Einsatzes, bei dem ein neues Anrecht entsteht, oder mit dem Ende des Einsatzes.
 
-<sup>3</sup> Das BAZG übernimmt die Reisekosten für den direkten Hin- und Rückweg, sofern diese nicht von der Agentur übernommen werden. Die Reisekosten werden nach den Artikeln 45, 46 und 47 Absatz 1 VBPV[^19] berechnet.
+<sup>3</sup> Das BAZG übernimmt die Reisekosten für den direkten Hin- und Rückweg, sofern diese nicht von der Agentur übernommen werden. Die Reisekosten werden nach den Artikeln 45, 46 und 47 Absatz 1 VBPV[^27] berechnet.
 
 <sup>4</sup> Die Reisekosten werden nicht übernommen, wenn eine kostenlose Transportmöglichkeit zur Verfügung steht oder die Kosten von Dritten übernommen werden.
 
 ###### Art. 13 Urlaub und Urlaubsreisen
 
-<sup>1</sup> Bei Hochzeiten, Geburten und Todesfällen sowie bei Erkrankung und Unfall nach Artikel 40 Absatz 3 VBPV[^20] kann der Urlaub für die Dauer der Reise, jedoch um höchstens vier Tage, verlängert werden.
+<sup>1</sup> Bei Hochzeiten, Geburten und Todesfällen sowie bei Erkrankung und Unfall nach Artikel 40 Absatz 3 VBPV[^28] kann der Urlaub für die Dauer der Reise, jedoch um höchstens vier Tage, verlängert werden.
 
 <sup>2</sup> Das BAZG kann die Reisekosten in den Fällen nach Artikel 40 Absatz 3 Buchstaben a–e und g VBPV übernehmen. Artikel 12 Absatz 3 gilt sinngemäss.
 
 ###### Art. 14 Einsatzzulage
 
-<sup>1</sup> Für jeden Einsatz wird eine Einsatzzulage von 60 Franken pro Tag gewährt, sofern die Inkonvenienzen des Einsatzes nicht anderweitig vergütet werden. Sie dient der Abgeltung besonderer Einsatzbedingungen wie permanenter Verfügbarkeit, Entbehrungen und erhöhter Risiken sowie dem materiellen Ausgleich für die mit dem Einsatz direkt verbundenen Mehrkosten.
+<sup>1</sup> Für jeden geleisteten Einsatztag wird eine Einsatzzulage von 60 Franken gewährt, sofern die Inkonvenienzen des Einsatzes nicht anderweitig vergütet werden. Das BAZG legt fest, welche Ausgaben mit der Zulage abgedeckt sind.[^29]
 
-<sup>2</sup> Mit der Einsatzzulage gelten die im regulären Betrieb des BAZG entstehenden Ansprüche aus Sonntags-, Nacht- und Schichtarbeit sowie dem Pikettdienst als abgegolten. Es besteht kein zusätzlicher Anspruch auf Zeitgutschrift.
+<sup>2</sup> Die Einsatzzulage gilt der Abgeltung besonderer Einsatzbedingungen wie permanenter Verfügbarkeit, Entbehrungen und erhöhte Risiken vor Ort sowie dem materiellen Ausgleich für die mit dem Einsatz direkt verbundenen Mehrkosten wie Ausgaben für Kleinmaterial für den Einsatz, private Transportkosten vor Ort oder Haushaltsbedarf.[^30]
+
+<sup>2<sup>bis</sup></sup> Mit der Einsatzzulage gelten die im regulären Betrieb des BAZG entstehenden Ansprüche aus Sonntags-, Nacht- und Schichtarbeit sowie dem Pikettdienst als abgegolten. Es besteht kein zusätzlicher Anspruch auf Zeitgutschrift.[^31]
 
 <sup>3</sup> Der Anspruch auf die Einsatzzulage besteht für die gesamte Dauer des Einsatzes.
 
@@ -202,9 +206,11 @@ Das BAZG kann operative Einsatz- und dienstliche Regelungen:
 
 ###### Art. 15 Kosten für Mahlzeiten und Übernachtungen
 
-<sup>1</sup> Die Vergütung für Mahlzeiten und Übernachtungen richtet sich sinngemäss nach den vom EDA gestützt auf Artikel 67 der VBPV-EDA[^21] zur Bundespersonalverordnung festgesetzten Vergütungen.
+<sup>1</sup> Die Vergütung für Mahlzeiten und Übernachtungen richtet sich sinngemäss nach den vom EDA gestützt auf Artikel 67 der VBPV-EDA[^32] zur Bundespersonalverordnung festgesetzten Vergütungen.
 
-<sup>2</sup> Das BAZG kann für die Mahlzeiten ein Taggeld ausrichten, das den ortsüblichen Kosten entspricht. Weicht es von den tatsächlichen Kosten ab, kann es nach 60 Tagen Einsatz angepasst werden.
+<sup>2</sup> Das BAZG kann für die Mahlzeiten während vier Monaten ein Taggeld ausrichten, das den ortsüblichen Kosten entspricht. In begründeten Ausnahmefällen kann die Dauer verlängert werden.[^33]
+
+<sup>2bis</sup> Bei längerfristigen Einsätzen für die Agentur wird die Mahlzeitpauschale direkt durch die Agentur bezahlt.[^34]
 
 <sup>3</sup> Es kann die tatsächlichen Kosten für eine zweckmässige Unterkunft vergüten, wenn sie den ortsüblichen Kosten entsprechen.
 
@@ -236,7 +242,7 @@ Das BAZG trifft die Massnahmen, die notwendig sind, um den Gesundheitsschutz der
 
 ###### Art. 20 Unterstützung in Verfahren
 
-Werden Mitarbeiterinnen und Mitarbeiter des BAZG in Ausübung ihrer dienstlichen Tätigkeit im Ausland in ein Zivil-, Verwaltungs- oder Strafverfahren verwickelt, so kann das BAZG in Ausnahmefällen rechtliche und finanzielle Unterstützung leisten. Es unterstützt das betroffene Personal namentlich bei der Vermittlung einer anwaltlichen Vertretung im Ausland. Die Entschädigung von Verfahrens- und Parteikosten richtet sich nach Artikel 77 der BPV[^22].
+Werden Mitarbeiterinnen und Mitarbeiter des BAZG in Ausübung ihrer dienstlichen Tätigkeit im Ausland in ein Zivil-, Verwaltungs- oder Strafverfahren verwickelt, so kann das BAZG in Ausnahmefällen rechtliche und finanzielle Unterstützung leisten. Es unterstützt das betroffene Personal namentlich bei der Vermittlung einer anwaltlichen Vertretung im Ausland. Die Entschädigung von Verfahrens- und Parteikosten richtet sich nach Artikel 77 der BPV[^35].
 
 # 4. Abschnitt: Einsatz von ausländischem Personal in der Schweiz
 
@@ -258,7 +264,7 @@ Das ausländische Personal untersteht in Bezug auf das Arbeitsverhältnis sowie 
 
 ###### Art. 23 Ausrüstung und Bewaffnung
 
-<sup>1</sup> Das ausländische Personal darf Waffen und andere Selbstverteidigungs- und Zwangsmittel nach Artikel 227 ZV[^23] mitführen.
+<sup>1</sup> Das ausländische Personal darf Waffen und andere Selbstverteidigungs- und Zwangsmittel nach Artikel 227 ZV[^36] mitführen.
 
 <sup>2</sup> Der Einsatz von Waffen, Selbstverteidigungs- und Zwangsmitteln richtet sich nach den Artikeln 229–232 ZV. Das BAZG kann im Einzelfall Einschränkungen anordnen.
 
@@ -272,13 +278,13 @@ Das ausländische Personal untersteht in Bezug auf das Arbeitsverhältnis sowie 
 
 ###### Art. 25 Verantwortlichkeit
 
-<sup>1</sup> Auf ausländisches Personal, das während eines Einsatzes in der Schweiz und unter der Leitung des GWK eine Straftat begeht oder gegen welches eine Straftat begangen wird, ist das Militärstrafgesetz vom 13. Juni 1927[^24] sinngemäss anwendbar.
+<sup>1</sup> Auf ausländisches Personal, das während eines Einsatzes in der Schweiz und unter der Leitung des GWK eine Straftat begeht oder gegen welches eine Straftat begangen wird, ist das Militärstrafgesetz vom 13. Juni 1927[^37] sinngemäss anwendbar.
 
-<sup>2</sup> Auf ausländisches Personal, das während eines Einsatzes in der Schweiz und unter der Leitung des BAZG eine Straftat begeht oder gegen welches eine Straftat begangen wird, ist das Strafgesetzbuch[^25] anwendbar.
+<sup>2</sup> Auf ausländisches Personal, das während eines Einsatzes in der Schweiz und unter der Leitung des BAZG eine Straftat begeht oder gegen welches eine Straftat begangen wird, ist das Strafgesetzbuch[^38] anwendbar.
 
-<sup>3</sup> Für Schäden, die von ausländischem Personal in der Schweiz verursacht werden, haftet der Bund nach dem VG[^26]. Verlangt der Bund vom Herkunftsstaat oder von der Agentur die Rückerstattung der entrichteten Beträge, so ist das VG nur dann anwendbar, wenn die Schäden grobfahrlässig oder vorsätzlich verursacht wurden.
+<sup>3</sup> Für Schäden, die von ausländischem Personal in der Schweiz verursacht werden, haftet der Bund nach dem VG[^39]. Verlangt der Bund vom Herkunftsstaat oder von der Agentur die Rückerstattung der entrichteten Beträge, so ist das VG nur dann anwendbar, wenn die Schäden grobfahrlässig oder vorsätzlich verursacht wurden.
 
-<sup>4</sup> Gegen Amtshandlungen von ausländischem Personal stehen die Verfahren nach Artikel 25*a* sowie Artikel 71 des VwVG[^27] offen, soweit das ausländische Personal einsatzbezogene Aufgaben wahrnimmt. Das BAZG entscheidet durch Verfügung.
+<sup>4</sup> Gegen Amtshandlungen von ausländischem Personal stehen die Verfahren nach Artikel 25*a* sowie Artikel 71 des VwVG[^40] offen, soweit das ausländische Personal einsatzbezogene Aufgaben wahrnimmt. Das BAZG entscheidet durch Verfügung.
 
 <sup>5</sup> Das BAZG erstattet der Agentur bei Verstössen gegen die Einsatzregeln durch das ausländische Personal in Zusammenhang mit dessen Einsatz Bericht. Wird festgestellt, dass ausländisches Person Grundrechte verletzt hat, so bricht das BAZG den Einsatz umgehend ab und leitet ein Verfahren ein.
 
@@ -296,43 +302,61 @@ Das ausländische Personal untersteht in Bezug auf das Arbeitsverhältnis sowie 
 
 ###### Art. 27 Aufhebung eines anderen Erlasses
 
-Die Verordnung vom 26. August 2009[^28] über die operative Zusammenarbeit mit den anderen Schengen-Staaten zum Schutz der Aussengrenzen des Schengen-Raums (VZAG) wird aufgehoben.
+Die Verordnung vom 26. August 2009[^41] über die operative Zusammenarbeit mit den anderen Schengen-Staaten zum Schutz der Aussengrenzen des Schengen-Raums (VZAG) wird aufgehoben.
 
-###### Art. 28 Übergangsbestimmung
+###### Art. 28[^42] Übergangsbestimmungen
 
-Für Einsätze die vor dem Inkrafttreten nach Artikel 29 begonnen haben, bleibt die VZAG in der Fassung vom 15. August 2018[^29] anwendbar.
+Die ViZG in der Fassung vom 29. Juni 2022[^43] bleibt anwendbar für:
+
+- a. Einsätze, die vor dem Inkrafttreten der ViZG begonnen haben;
+- b. Verlängerungen von Einsätzen, die vor dem Inkrafttreten der Änderung vom 25. Februar 2026[^44] bewilligt worden sind.
 
 ###### Art. 29 Inkrafttreten
 
-Diese Verordnung tritt gleichzeitig mit den Änderungen vom 1. Oktober 2021[^30] des Ausländer- und lntegrationsgesetzes, des Zollgesetzes und des Bundesbeschlusses über die Genehmigung und die Umsetzung der bilateralen Abkommen zwischen der Schweiz und der EU über die Assoziierung an Schengen und an Dublin in Kraft.
+Diese Verordnung tritt gleichzeitig mit den Änderungen vom 1. Oktober 2021[^45] des Ausländer- und lntegrationsgesetzes, des Zollgesetzes und des Bundesbeschlusses über die Genehmigung und die Umsetzung der bilateralen Abkommen zwischen der Schweiz und der EU über die Assoziierung an Schengen und an Dublin in Kraft.
 
 [^1]: SR 631.0
 [^2]: SR 142.20
 [^3]: SR 172.220.1
 [^4]: Verordnung (EU) 2019/1896 des Europäischen Parlaments und des Rates vom 13. November 2019 über die Europäische Grenz- und Küstenwache und zur Aufhebung der Verordnungen (EU) Nr. 1052/2013 und (EU) 2016/1624, Fassung gemäss ABl. L 295 vom 14.11.2019, S.1.
-[^5]: SR 172.220.111.3
-[^6]: SR 142.281
-[^7]: Siehe Fussnote zu Art. 1 Abs. 1 Bst. a.
-[^8]: Siehe Fussnote zu Art. 1 Abs. 1 Bst. a.
-[^9]: Siehe Fussnote zu Art. 1 Abs. 1 Bst. a.
-[^10]: SR 172.220.111.3
-[^11]: SR 172.220.111.31
-[^12]: SR 172.220.111.343.3
-[^13]: SR 321.0
-[^14]: SR 311.0
-[^15]: SR 170.32
-[^16]: SR 172.021
-[^17]: SR 631.01
-[^18]: SR 172.220.111.3
-[^19]: SR 172.220.111.31
-[^20]: SR 172.220.111.31
-[^21]: SR 172.220.111.343.3
-[^22]: SR 172.220.111.3
-[^23]: SR 631.01
-[^24]: SR 321.0
-[^25]: SR 311.0
-[^26]: SR 170.32
-[^27]: SR 172.021
-[^28]: [AS 2009 4553; 2014 4521 Anhang 6 Ziff. II 2; 2015 2749; 2018 3119 Anhang; 2021 589]
-[^29]: AS 2018 3119
-[^30]: AS 2022 462
+[^5]: Fassung gemäss Ziff. I der V vom 25. Febr. 2026, in Kraft seit 1. April 2026 (AS 2026 118).
+[^6]: SR 172.220.111.3
+[^7]: Fassung gemäss Ziff. I der V vom 25. Febr. 2026, in Kraft seit 1. April 2026 (AS 2026 118).
+[^8]: SR 142.281
+[^9]: Eingefügt durch Ziff. I der V vom 25. Febr. 2026, in Kraft seit 1. April 2026 (AS 2026 118).
+[^10]: Eingefügt durch Ziff. I der V vom 25. Febr. 2026, in Kraft seit 1. April 2026 (AS 2026 118).
+[^11]: Siehe Fussnote zu Art. 1 Abs. 1 Bst. a.
+[^12]: Fassung gemäss Ziff. I der V vom 25. Febr. 2026, in Kraft seit 1. April 2026 (AS 2026 118).
+[^13]: Siehe Fussnote zu Art. 1 Abs. 1 Bst. a.
+[^14]: Siehe Fussnote zu Art. 1 Abs. 1 Bst. a.
+[^15]: SR 172.220.111.3
+[^16]: SR 172.220.111.31
+[^17]: SR 172.220.111.343.3
+[^18]: SR 321.0
+[^19]: SR 311.0
+[^20]: SR 170.32
+[^21]: SR 172.021
+[^22]: SR 631.01
+[^23]: Fassung gemäss Ziff. I der V vom 25. Febr. 2026, in Kraft seit 1. April 2026 (AS 2026 118).
+[^24]: Aufgehoben durch Ziff. I der V vom 25. Febr. 2026, mit Wirkung seit 1. April 2026 (AS 2026 118).
+[^25]: Fassung gemäss Ziff. I der V vom 25. Febr. 2026, in Kraft seit 1. April 2026 (AS 2026 118).
+[^26]: SR 172.220.111.3
+[^27]: SR 172.220.111.31
+[^28]: SR 172.220.111.31
+[^29]: Fassung gemäss Ziff. I der V vom 25. Febr. 2026, in Kraft seit 1. April 2026 (AS 2026 118).
+[^30]: Eingefügt durch Ziff. I der V vom 25. Febr. 2026, in Kraft seit 1. April 2026 (AS 2026 118).
+[^31]: Ursprünglich: Abs. 2.
+[^32]: SR 172.220.111.343.3
+[^33]: Fassung gemäss Ziff. I der V vom 25. Febr. 2026, in Kraft seit 1. April 2026 (AS 2026 118).
+[^34]: Eingefügt durch Ziff. I der V vom 25. Febr. 2026, in Kraft seit 1. April 2026 (AS 2026 118).
+[^35]: SR 172.220.111.3
+[^36]: SR 631.01
+[^37]: SR 321.0
+[^38]: SR 311.0
+[^39]: SR 170.32
+[^40]: SR 172.021
+[^41]: [AS 2009 4553; 2014 4521 Anhang 6 Ziff. II 2; 2015 2749; 2018 3119 Anhang; 2021 589]
+[^42]: Fassung gemäss Ziff. I der V vom 25. Febr. 2026, in Kraft seit 1. April 2026 (AS 2026 118).
+[^43]: AS 2022 461
+[^44]: AS 2026 118
+[^45]: AS 2022 462
