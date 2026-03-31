@@ -3,476 +3,196 @@ jurisdiction: "AI"
 number: "811.002"
 title: "Standeskommissionsbeschluss über die Ausübung der anderen Berufe des Gesundheitswesens"
 lang: "de"
-version: "2019-01-01"
-source: "https://www.lexfind.ch/tolv/244206/de"
+version: "2026-04-01"
+source: "https://ai.clex.ch/api/de/texts_of_law/811.002/versions/2437/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1382"
-format: "pdf"
+format: "lexwork"
 ---
 
-Kanton Appenzell Innerrhoden
-
 811.002
 
-Standeskommissionsbeschluss über die
-Ausübung der anderen Berufe des
-Gesundheitswesens *
+Standeskommissionsbeschluss über die Ausübung der anderen Berufe des Gesundheitswesens \*
+
 (StKB andere Gesundheitsberufe)
-vom 4. Dezember 2018 (Stand 1. Januar 2019)
+
+vom 04.12.2018 (Stand 01.04.2026)
+
 Die Standeskommission des Kantons Appenzell I.Rh.,
-gestützt auf Art. 8 sowie Art. 14 Abs. 1 und 2 des Gesundheitsgesetzes vom
-26. April 1998,
+
+gestützt auf Art. 8 sowie Art. 14 Abs. 1 und 2 des Gesundheitsgesetzes vom 26. April 1998,
+
 beschliesst:
 
-I. Allgemeine Bestimmungen
-Art. 1
-1
-
-Geltungsbereich
-
-Dieser Beschluss regelt:
-
-a)
-b)
-c)
-d)
-Art. 2
-
-die bewilligungspflichtigen Tätigkeiten und Berufe des Gesundheitswesens mit Ausnahme der medizinischen Berufe gemäss Gesundheitsgesetz;
-die Voraussetzungen für die Erteilung der Berufsausübungsbewilligung;
-den zulässigen Tätigkeitsbereich;
-die Berufspflichten.
-Bewilligungspflichtige Tätigkeiten
-
-Der Bewilligungspflicht unterstehen Tätigkeiten, die folgenden Berufen zuzuordnen sind:
-1
-
-a)
-b)
-c)
-d)
-e)
-f)
+# I. Allgemeine Bestimmungen
 
-Dentalhygienikerin oder Dentalhygieniker
-Drogistin oder Drogist
-Hebamme oder Entbindungspfleger
-Ergotherapeutin oder Ergotherapeut
-Ernährungsberaterin oder Ernährungsberater
-Logopädin oder Logopäde
-1
+###### Art. 1 Geltungsbereich
 
-* vgl. Änderungstabelle am Schluss des Erlasses
+<sup>1</sup> Dieser Beschluss regelt:
 
-811.002
-g)
-h)
-i)
-j)
-k)
-l)
-m)
-n)
-o)
-p)
-Art. 3
+- a) die bewilligungspflichtigen Tätigkeiten und Berufe des Gesundheitswesens mit Ausnahme der medizinischen Berufe gemäss Gesundheitsgesetz;
+- b) die Voraussetzungen für die Erteilung der Berufsausübungsbewilligung;
+- c) den zulässigen Tätigkeitsbereich;
+- d) die Berufspflichten.
 
-Kanton Appenzell Innerrhoden
+###### Art. 2 Bewilligungspflichtige Tätigkeiten
 
-medizinische Masseurin oder medizinischer Masseur
-Naturheilpraktikerin oder Naturheilpraktiker
-Osteopathin oder Osteopath
-Optometristin oder Optometrist
-Pflegefachfrau oder Pflegefachmann
-Physiotherapeutin oder Physiotherapeut
-Podologin oder Podologe
-Psychotherapeutin oder Psychotherapeut
-Rettungssanitäterin oder Rettungssanitäter
-Tierphysiotherapeutin oder Tierphysiotherapeut
-Bewilligungsfreie Tätigkeiten
+<sup>1</sup> Der Bewilligungspflicht unterstehen Tätigkeiten, die folgenden Berufen zuzuordnen sind:
 
-Die Atlaslogie und die Craniosacraltherapie gelten nicht als Manipulationen
-an der Wirbelsäule im Sinne von Art. 11 Abs. 1 lit. g des Gesundheitsgeset zes und sind ohne Bewilligung zulässig.
-1
+- a) Dentalhygienikerin oder Dentalhygieniker
+- b) Drogistin oder Drogist
+- c) Hebamme oder Entbindungspfleger
+- d) Ergotherapeutin oder Ergotherapeut
+- e) Ernährungsberaterin oder Ernährungsberater
+- f) Logopädin oder Logopäde
+- g) medizinische Masseurin oder medizinischer Masseur
+- h) Naturheilpraktikerin oder Naturheilpraktiker
+- i) Osteopathin oder Osteopath
+- j) Optometristin oder Optometrist
+- k) Pflegefachfrau oder Pflegefachmann
+- l) Physiotherapeutin oder Physiotherapeut
+- m) Podologin oder Podologe
+- n) Psychotherapeutin oder Psychotherapeut
+- o) Rettungssanitäterin oder Rettungssanitäter
+- p) Tierphysiotherapeutin oder Tierphysiotherapeut
 
-Medizinische Praxisassistentinnen oder medizinische Praxisassistenten
-dürfen entgegen Art. 11 Abs. 1 lit. d des Gesundheitsgesetzes Blutentnahmen bewilligungsfrei vornehmen, sofern sie hierfür über die nötige Aus- und
-Weiterbildung verfügen.
-2
+###### Art. 3 Bewilligungsfreie Tätigkeiten
 
-Art. 4
+<sup>1</sup> Die Atlaslogie und die Craniosacraltherapie gelten nicht als Manipulationen an der Wirbelsäule im Sinne von Art. 11 Abs. 1 lit. g des Gesundheitsgesetzes und sind ohne Bewilligung zulässig.
 
-Berufsausübung in eigener fachlicher Verantwortung
+<sup>2</sup> Medizinische Praxisassistentinnen oder medizinische Praxisassistenten dürfen entgegen Art. 11 Abs. 1 lit. d des Gesundheitsgesetzes Blutentnahmen bewilligungsfrei vornehmen, sofern sie hierfür über die nötige Aus- und Weiterbildung verfügen.
 
-Als Gesundheitsfachperson in eigener fachlicher Verantwortung tätig sein
-darf, wer die Berufsausübungsbewilligung des Kantons besitzt.
-1
+###### Art. 4 Berufsausübung in eigener fachlicher Verantwortung
 
-Art. 5
+<sup>1</sup> Als Gesundheitsfachperson in eigener fachlicher Verantwortung tätig sein darf, wer die Berufsausübungsbewilligung des Kantons besitzt.
 
-Bewilligungsvoraussetzungen
+###### Art. 5 Bewilligungsvoraussetzungen
 
-Die Berufsausübungsbewilligung wird der gesuchstellenden Person erteilt,
-wenn sie:
-1
+<sup>1</sup> Die Berufsausübungsbewilligung wird der gesuchstellenden Person erteilt, wenn sie:
 
-a)
-b)
+- a) die Voraussetzungen von Art. 10 des Gesundheitsgesetzes erfüllt;
+- b) über ein eidgenössisches oder gesamtschweizerisch anerkanntes Diplom, einen eidgenössisch anerkannten ausländischen Bildungsabschluss, ein eidgenössisches Fähigkeitszeugnis, einen gesamtschweizerisch anerkannten Fähigkeitsausweis oder einen eidgenössischen Fachausweis verfügt;
+- c) einen Nachweis der für die Ausübung des Berufes notwendigen Infrastruktur, wie Räumlichkeiten, Einrichtungen und Apparate, gemäss Richtlinien der anerkannten Berufsverbände erbringt.
 
-c)
+<sup>2</sup> Für die Bewilligungserteilung der in der Bundesgesetzgebung über die Psychologieberufe und die Gesundheitsberufe geregelten Berufe sind die Bewilligungsvoraussetzungen dieser Erlasse massgebend.
 
-2
+###### Art. 6 Sprachkenntnisse
 
-die Voraussetzungen von Art. 10 des Gesundheitsgesetzes erfüllt;
-über ein eidgenössisches oder gesamtschweizerisch anerkanntes Diplom, einen eidgenössisch anerkannten ausländischen Bildungsabschluss, ein eidgenössisches Fähigkeitszeugnis, einen gesamtschweizerisch anerkannten Fähigkeitsausweis oder einen eidgenössischen Fachausweis verfügt;
-einen Nachweis der für die Ausübung des Berufes notwendigen Infrastruktur, wie Räumlichkeiten, Einrichtungen und Apparate, gemäss
-Richtlinien der anerkannten Berufsverbände erbringt.
+<sup>1</sup> Die gesuchstellende Person hat, sofern die Aus- und Weiterbildung nicht mehrheitlich in der deutschen Sprache erfolgt sind, ein international anerkanntes Sprachdiplom in Deutsch der Niveaustufe B2 gemäss dem gemeinsamen europäischen Referenzrahmen für Sprachen nachzuweisen.
 
-Kanton Appenzell Innerrhoden
+###### Art. 7 Zulässiger Tätigkeitsbereich
 
-811.002
+<sup>1</sup> Gesundheitsfachpersonen dürfen nur jene bewilligungspflichtigen Tätigkeiten ausüben, für die sie eine Berufsausübungsbewilligung haben. Sie haben sich dabei an die Grenzen ihrer fachlichen Kompetenzen zu halten.
 
-Für die Bewilligungserteilung der in der Bundesgesetzgebung über die
-Psychologieberufe und die Gesundheitsberufe geregelten Berufe sind die
-Bewilligungsvoraussetzungen dieser Erlasse massgebend.
-2
+<sup>2</sup> Sie sind verpflichtet, Personen oder Tiere, deren Zustand (tier-)ärztlicher Abklärung oder Behandlung erfordert, an einen entsprechenden Arzt oder eine Ärztin zu verweisen.
 
-Art. 6
+###### Art. 8 Anstellung von Mitarbeitenden
 
-Sprachkenntnisse
+<sup>1</sup> Bewilligungsinhaberinnen und Bewilligungsinhaber dürfen keine Gesundheitsfachpersonen, die eine der Bewilligungspflicht unterstellte Tätigkeit ausüben, anstellen:
 
-Die gesuchstellende Person hat, sofern die Aus- und Weiterbildung nicht
-mehrheitlich in der deutschen Sprache erfolgt sind, ein international anerkanntes Sprachdiplom in Deutsch der Niveaustufe B2 gemäss dem gemeinsamen europäischen Referenzrahmen für Sprachen nachzuweisen.
-1
+- a) welche die bundesrechtlichen und kantonalen Bewilligungsvoraussetzungen zur Berufsausübung in eigener fachlicher Verantwortung nicht erfüllen;
+- b) denen die Berufsausübungsbewilligung in einem Kanton oder in einem anderen Land entzogen wurde;
+- c) denen gegenüber ein Berufsausübungsverbot ausgesprochen wurde.
 
-Art. 7
+<sup>2</sup> Ausgenommen sind Anstellungen für die Dauer der Erlangung eines eidgenössischen oder gesamtschweizerisch anerkannten Diploms, eines eidgenössischen Weiterbildungstitels oder der eidgenössischen Anerkennung des ausländischen Diploms oder Weiterbildungstitels.
 
-Zulässiger Tätigkeitsbereich
+###### Art. 9 Berufsausübung unter fachlicher Verantwortung
 
-Gesundheitsfachpersonen dürfen nur jene bewilligungspflichtigen Tätigkeiten ausüben, für die sie eine Berufsausübungsbewilligung haben. Sie haben
-sich dabei an die Grenzen ihrer fachlichen Kompetenzen zu halten.
-1
+<sup>1</sup> Gesundheitsfachpersonen ohne Berufsausübungsbewilligung dürfen bewilligungspflichtige Tätigkeiten ausüben, wenn die Verantwortung über ihre Tätigkeit von einer Person des gleichen Berufs wahrgenommen wird. Die Verantwortungsübernahme muss vor Tätigkeitsbeginn schriftlich festgehalten werden.
 
-Sie sind verpflichtet, Personen oder Tiere, deren Zustand (tier-)ärztlicher
-Abklärung oder Behandlung erfordert, an einen entsprechenden Arzt oder
-eine Ärztin zu verweisen.
-2
+<sup>2</sup> Die die Verantwortung wahrnehmende Person muss über die Berufsausübungsbewilligung des Kantons verfügen.
 
-Art. 8
+<sup>3</sup> Art. 8 dieses Erlasses ist sinngemäss anwendbar, auch wenn kein Arbeitsverhältnis zwischen der unterstellten Person und der die Verantwortung wahrnehmenden Person besteht. Die Verantwortung wahrnehmende Person ist für die Einhaltung dieser Voraussetzungen verantwortlich.
 
-Anstellung von Mitarbeitenden
+###### Art. 10 Besondere Berufspflicht fachverantwortlicher Personen
 
-Bewilligungsinhaberinnen und Bewilligungsinhaber dürfen keine Gesundheitsfachpersonen, die eine der Bewilligungspflicht unterstellte Tätigkeit ausüben, anstellen:
-1
+<sup>1</sup> Wer die Verantwortung für die Tätigkeit von anderen Personen übernimmt, hat dafür zu sorgen, dass die unterstellten Personen ihren Beruf sorgfältig und gewissenhaft ausüben, sich an die Grenzen ihrer Kompetenzen halten, die ihnen übertragenen Tätigkeiten beherrschen und die beruflichen Kenntnisse, Fähigkeiten und Fertigkeiten durch ihrem Tätigkeitsgebiet entsprechende Fortbildung vertiefen, erweitern und verbessern.
 
-a)
-b)
-c)
+<sup>2</sup> Es dürfen nur Verrichtungen übertragen werden, zu deren Beaufsichtigung die übertragende Person befähigt ist und die nicht durch sie persönlich verrichtet werden müssen.
 
-welche die bundesrechtlichen und kantonalen Bewilligungsvoraussetzungen zur Berufsausübung in eigener fachlicher Verantwortung
-nicht erfüllen;
-denen die Berufsausübungsbewilligung in einem Kanton oder in einem anderen Land entzogen wurde;
-denen gegenüber ein Berufsausübungsverbot ausgesprochen wurde.
+<sup>3</sup> Die verantwortliche Gesundheitsfachperson oder die Stellvertretung hat in der Regel während der Öffnungszeiten des Betriebes oder der Praxis anwesend zu sein und muss auch bei ihrer Abwesenheit eine genügende Aufsicht sicherstellen.
 
-Ausgenommen sind Anstellungen für die Dauer der Erlangung eines eidgenössischen oder gesamtschweizerisch anerkannten Diploms, eines eidgenössischen Weiterbildungstitels oder der eidgenössischen Anerkennung des
-ausländischen Diploms oder Weiterbildungstitels.
-2
+###### Art. 11 Ankündigung
 
-3
+<sup>1</sup> Bei der Ankündigung der Leistungserbringung durch Gesundheitsfachpersonen dürfen keine Heilversprechen abgegeben werden.
 
-811.002
-Art. 9
+<sup>2</sup> Es dürfen nur die vom Bundesrecht anerkannten Berufsbezeichnungen und Titel verwendet werden.
 
-Kanton Appenzell Innerrhoden
-Berufsausübung unter fachlicher Verantwortung
+###### Art. 12 Patientendokumentation
 
-Gesundheitsfachpersonen ohne Berufsausübungsbewilligung dürfen bewilligungspflichtige Tätigkeiten ausüben, wenn die Verantwortung über ihre Tätigkeit von einer Person des gleichen Berufs wahrgenommen wird. Die Verantwortungsübernahme muss vor Tätigkeitsbeginn schriftlich festgehalten
-werden.
-1
+<sup>1</sup> Von jeder Patientin und jedem Patienten ist eine laufend nachzuführende Dokumentation anzulegen. Daraus muss unmittelbar ersichtlich sein, welche Person einen Eintrag vorgenommen oder veranlasst hat.
 
-Die die Verantwortung wahrnehmende Person muss über die Berufsausübungsbewilligung des Kantons verfügen.
-2
+<sup>2</sup> Die Patientendokumentation kann schriftlich oder elektronisch geführt werden. Sie gibt insbesondere Auskunft über Untersuchungen, Diagnose, Therapie, Pflege und Behandlungsmassnahmen.
 
-Art. 8 dieses Erlasses ist sinngemäss anwendbar, auch wenn kein Arbeitsverhältnis zwischen der unterstellten Person und der die Verantwortung
-wahrnehmenden Person besteht. Die Verantwortung wahrnehmende Person
-ist für die Einhaltung dieser Voraussetzungen verantwortlich.
-3
+<sup>3</sup> Die Dokumentation ist während mindestens 10 Jahren nach Abschluss der letzten Behandlung aufzubewahren.
 
-Art. 10
+<sup>4</sup> Die Bewilligungsinhaberin oder der Bewilligungsinhaber sorgt dafür, dass die Dokumentation auch nach ihrem oder seinem Tod oder nach der Aufgabe des Berufs oder Betriebs für die Patientinnen und Patienten unter Wahrung des Berufsgeheimnisses zugänglich bleibt.
 
-Besondere Berufspflicht fachverantwortlicher Personen
+<sup>5</sup> Stirbt eine Bewilligungsinhaberin oder ein Bewilligungsinhaber oder wird ein Betrieb geschlossen, kann die Dokumentation dem Gesundheits- und Sozialdepartment gegen eine Gebühr zur Aufbewahrung übergeben werden. Die Gebühr ist vom Nachlass der verstorbenen Person oder vom Betrieb zu tragen.
 
-Wer die Verantwortung für die Tätigkeit von anderen Personen übernimmt,
-hat dafür zu sorgen, dass die unterstellten Personen ihren Beruf sorgfältig
-und gewissenhaft ausüben, sich an die Grenzen ihrer Kompetenzen halten,
-die ihnen übertragenen Tätigkeiten beherrschen und die beruflichen Kenntnisse, Fähigkeiten und Fertigkeiten durch ihrem Tätigkeitsgebiet entsprechende Fortbildung vertiefen, erweitern und verbessern.
-1
+###### Art. 13 Schweigepflicht
 
-Es dürfen nur Verrichtungen übertragen werden, zu deren Beaufsichtigung
-die übertragende Person befähigt ist und die nicht durch sie persönlich verrichtet werden müssen.
-2
+<sup>1</sup> Gesundheitsfachpersonen und ihre Hilfspersonen bewahren Stillschweigen über Wahrnehmungen, die ihnen in Folge ihres Berufes anvertraut worden sind.
 
-Die verantwortliche Gesundheitsfachperson oder die Stellvertretung hat in
-der Regel während der Öffnungszeiten des Betriebes oder der Praxis anwesend zu sein und muss auch bei ihrer Abwesenheit eine genügende Aufsicht
-sicherstellen.
-3
+###### Art. 14 Pflichten gegenüber der Aufsichtsbehörde
 
-Art. 11
+<sup>1</sup> Bewilligungsinhaberinnen und Bewilligungsinhaber sowie ihre Hilfspersonen haben dem Departement und den von ihm beauftragten Dritten jederzeit zwecks Durchführung von Kontrollen den Zugang zu den Räumlichkeiten, Einrichtungen und Aufzeichnungen zu gewähren sowie die notwendigen Auskünfte zu erteilen.
 
-Ankündigung
+###### Art. 15 Mitteilungspflicht
 
-Bei der Ankündigung der Leistungserbringung durch Gesundheitsfachpersonen dürfen keine Heilversprechen abgegeben werden.
-1
+<sup>1</sup> Die Inhaberin oder der Inhaber einer Berufsausübungsbewilligung meldet dem Departement umgehend:
 
-Es dürfen nur die vom Bundesrecht anerkannten Berufsbezeichnungen
-und Titel verwendet werden.
-2
+- a) jede Änderung einer für die Erteilung der Bewilligung massgebenden Tatsache;
+- b) wesentliche Änderungen der betrieblichen Einrichtungen;
+- c) die Eröffnung, Verlegung und Aufgabe der Praxis oder des Betriebs.
 
-4
+# II. Besondere Bestimmungen für einzelne Berufe oder Tätigkeitsbereiche
 
-Kanton Appenzell Innerrhoden
-Art. 12
+###### Art. 16 Naturheilpraktikerin oder Naturheilpraktiker
 
-811.002
+<sup>1</sup> Inhaber und Inhaberinnen des von der Organisation der Arbeitswelt Alternativmedizin (OdA AM) ausgestellten Zertifikats OdA AM erhalten eine auf maximal fünf Jahre befristete Berufsausübungsbewilligung für eine supervidierte Tätigkeit. Die Supervision ist durch die Organisation der Arbeitswelt sicherzustellen.
 
-Patientendokumentation
+###### Art. 17 \* …
 
-Von jeder Patientin und jedem Patienten ist eine laufend nachzuführende
-Dokumentation anzulegen. Daraus muss unmittelbar ersichtlich sein, welche
-Person einen Eintrag vorgenommen oder veranlasst hat.
-1
+###### Art. 18 Drogistin oder Drogist
 
-Die Patientendokumentation kann schriftlich oder elektronisch geführt werden. Sie gibt insbesondere Auskunft über Untersuchungen, Diagnose,
-Therapie, Pflege und Behandlungsmassnahmen.
-2
+<sup>1</sup> Für die fachverantwortliche Leitung einer Drogerie ist das Diplom der eidgenössischen höheren Fachprüfung als Drogistin oder Drogist erforderlich.
 
-Die Dokumentation ist während mindestens 10 Jahren nach Abschluss der
-letzten Behandlung aufzubewahren.
-3
+# III. Übergangs- und Schlussbestimmungen
 
-Die Bewilligungsinhaberin oder der Bewilligungsinhaber sorgt dafür, dass
-die Dokumentation auch nach ihrem oder seinem Tod oder nach der Aufgabe des Berufs oder Betriebs für die Patientinnen und Patienten unter Wahrung des Berufsgeheimnisses zugänglich bleibt.
-4
+###### Art. 19 Übergangsbestimmungen
 
-Stirbt eine Bewilligungsinhaberin oder ein Bewilligungsinhaber oder wird
-ein Betrieb geschlossen, kann die Dokumentation dem Gesundheits- und
-Sozialdepartment gegen eine Gebühr zur Aufbewahrung übergeben werden.
-Die Gebühr ist vom Nachlass der verstorbenen Person oder vom Betrieb zu
-tragen.
-5
+<sup>1</sup> Berufsausübungsbewilligungen, die vor dem Inkrafttreten dieses Erlasses erteilt wurden, bleiben in Kraft. Ihr Inhalt richtet sich nach dem neuen Recht.
 
-Art. 13
+<sup>2</sup> Für neu der Bewilligungspflicht unterstellte Tätigkeiten ist innerhalb von einem Jahr seit Inkrafttreten dieses Standeskommissionsbeschlusses ein Bewilligungsgesuch einzureichen. Wird kein Bewilligungsgesuch eingereicht oder wird ihm nicht entsprochen, ist die weitere Ausübung der Tätigkeit untersagt.
 
-Schweigepflicht
+<sup>3</sup> Das Departement kann Personen, die vor Inkrafttreten dieses Standeskommissionsbeschlusses während mindestens drei Jahren einen der Bewilligungspflicht unterstellten Beruf in eigener Verantwortung ausgeübt haben, bei genügender Qualifikation die Berufsausübungsbewilligung für höchstens fünf Jahre erteilen, auch wenn die gesetzlich geforderten Voraussetzungen nicht erfüllt sind.
 
-Gesundheitsfachpersonen und ihre Hilfspersonen bewahren Stillschweigen
-über Wahrnehmungen, die ihnen in Folge ihres Berufes anvertraut worden
-sind.
-1
+<sup>4</sup> Das Departement kann Naturheilpraktikerinnen und -praktikern mit einer kantonalen Approbation des Kantons Appenzell A.Rh. innert fünf Jahren seit Inkrafttretens dieses Erlasses eine Berufsausübungsbewilligung erteilen. Für die Weitergeltung der Bewilligung nach Ablauf der Übergangsfrist gilt Abs. 1 sinngemäss. \*
 
-Art. 14
+###### Art. 20 Aufhebung bisherigen Rechts
 
-Pflichten gegenüber der Aufsichtsbehörde
+<sup>1</sup> Der Standeskommissionsbeschluss über die Ausübung der anderen Berufe des Gesundheitswesens vom 27. Juni 2000 wird aufgehoben.
 
-Bewilligungsinhaberinnen und Bewilligungsinhaber sowie ihre Hilfspersonen haben dem Departement und den von ihm beauftragten Dritten jederzeit
-zwecks Durchführung von Kontrollen den Zugang zu den Räumlichkeiten,
-Einrichtungen und Aufzeichnungen zu gewähren sowie die notwendigen
-Auskünfte zu erteilen.
-1
+###### Art. 21 Inkrafttreten
 
-Art. 15
+<sup>1</sup> Dieser Beschluss tritt am 1. Januar 2019 in Kraft.
 
-Mitteilungspflicht
+cGS ----
 
-Die Inhaberin oder der Inhaber einer Berufsausübungsbewilligung meldet
-dem Departement umgehend:
-1
+# Änderungstabelle – Nach Beschluss
 
-a)
+| Beschluss | Inkrafttreten | Element | Änderung | cGS Publikation |
+|---|---|---|---|---|
+| 04.12.2018 | 01.01.2019 | Erlass | Erstfassung | ---- |
+| 14.09.2021 | 01.01.2019 | Erlasstitel | geändert | 2021-28 |
+| 14.09.2021 | 01.01.2019 | Art. 19 Abs. 4 | eingefügt | 2021-28 |
+| 17.03.2026 | 01.04.2026 | Art. 17 | aufgehoben | 2026-10 |
 
-jede Änderung einer für die Erteilung der Bewilligung massgebenden
-Tatsache;
-5
+# Änderungstabelle – Nach Artikel
 
-811.002
-b)
-c)
-
-Kanton Appenzell Innerrhoden
-
-wesentliche Änderungen der betrieblichen Einrichtungen;
-die Eröffnung, Verlegung und Aufgabe der Praxis oder des Betriebs.
-
-II. Besondere Bestimmungen für einzelne Berufe oder
-Tätigkeitsbereiche
-Art. 16
-
-Naturheilpraktikerin oder Naturheilpraktiker
-
-Inhaber und Inhaberinnen des von der Organisation der Arbeitswelt Alternativmedizin (OdA AM) ausgestellten Zertifikats OdA AM erhalten eine auf
-maximal fünf Jahre befristete Berufsausübungsbewilligung für eine supervidierte Tätigkeit. Die Supervision ist durch die Organisation der Arbeitswelt sicherzustellen.
-1
-
-Art. 17
-1
-
-Pflege
-
-Nicht bewilligungspflichtig sind
-
-a)
-b)
-
-die Pflege von Familienangehörigen und von nahestehenden Personen; die pflegebedürftige Person entscheidet eigenverantwortlich, ob
-ihr eine Person nahesteht;
-die häusliche Betreuung, bei der nicht die Pflege von Kranken im
-Vordergrund steht.
-
-Art. 18
-
-Drogistin oder Drogist
-
-Für die fachverantwortliche Leitung einer Drogerie ist das Diplom der eidgenössischen höheren Fachprüfung als Drogistin oder Drogist erforderlich.
-1
-
-III. Übergangs- und Schlussbestimmungen
-Art. 19
-
-Übergangsbestimmungen
-
-Berufsausübungsbewilligungen, die vor dem Inkrafttreten dieses Erlasses
-erteilt wurden, bleiben in Kraft. Ihr Inhalt richtet sich nach dem neuen Recht.
-1
-
-6
-
-Kanton Appenzell Innerrhoden
-
-811.002
-
-Für neu der Bewilligungspflicht unterstellte Tätigkeiten ist innerhalb von einem Jahr seit Inkrafttreten dieses Standeskommissionsbeschlusses ein Bewilligungsgesuch einzureichen. Wird kein Bewilligungsgesuch eingereicht
-oder wird ihm nicht entsprochen, ist die weitere Ausübung der Tätigkeit untersagt.
-2
-
-Das Departement kann Personen, die vor Inkrafttreten dieses Standeskommissionsbeschlusses während mindestens drei Jahren einen der Bewilligungspflicht unterstellten Beruf in eigener Verantwortung ausgeübt haben,
-bei genügender Qualifikation die Berufsausübungsbewilligung für höchstens
-fünf Jahre erteilen, auch wenn die gesetzlich geforderten Voraussetzungen
-nicht erfüllt sind.
-3
-
-Das Departement kann Naturheilpraktikerinnen und -praktikern mit einer
-kantonalen Approbation des Kantons Appenzell A.Rh. innert fünf Jahren seit
-Inkrafttretens dieses Erlasses eine Berufsausübungsbewilligung erteilen. Für
-die Weitergeltung der Bewilligung nach Ablauf der Übergangsfrist gilt Abs. 1
-sinngemäss. *
-4
-
-Art. 20
-
-Aufhebung bisherigen Rechts
-
-Der Standeskommissionsbeschluss über die Ausübung der anderen Berufe
-des Gesundheitswesens vom 27. Juni 2000 wird aufgehoben.
-1
-
-Art. 21
-1
-
-Inkrafttreten
-
-Dieser Beschluss tritt am 1. Januar 2019 in Kraft.
-
-7
-
-811.002
-
-Kanton Appenzell Innerrhoden
-
-Änderungstabelle – Nach Beschluss
-Beschluss
-
-Inkrafttreten
-
-Element
-
-Änderung
-
-cGS Publikation
-
-04.12.2018
-
-01.01.2019
-
-Erlass
-
-Erstfassung
-
-----
-
-14.09.2021
-
-01.01.2019
-
-Erlasstitel
-
-geändert
-
-2021-28
-
-14.09.2021
-
-01.01.2019
-
-Art. 19 Abs. 4
-
-eingefügt
-
-2021-28
-
-8
-
-811.002
-
-Kanton Appenzell Innerrhoden
-
-Änderungstabelle – Nach Artikel
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-cGS Publikation
-
-Erlass
-
-04.12.2018
-
-01.01.2019
-
-Erstfassung
-
-----
-
-Erlasstitel
-
-14.09.2021
-
-01.01.2019
-
-geändert
-
-2021-28
-
-Art. 19 Abs. 4
-
-14.09.2021
-
-01.01.2019
-
-eingefügt
-
-2021-28
-
-9
+| Element | Beschluss | Inkrafttreten | Änderung | cGS Publikation |
+|---|---|---|---|---|
+| Erlass | 04.12.2018 | 01.01.2019 | Erstfassung | ---- |
+| Erlasstitel | 14.09.2021 | 01.01.2019 | geändert | 2021-28 |
+| Art. 17 | 17.03.2026 | 01.04.2026 | aufgehoben | 2026-10 |
+| Art. 19 Abs. 4 | 14.09.2021 | 01.01.2019 | eingefügt | 2021-28 |
