@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2012/586"
 title: "Postverordnung vom 29. August 2012 (VPG)"
 short: "VPG"
 lang: "de"
-version: "2021-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/586/20211201/de/xml/fedlex-data-admin-ch-eli-cc-2012-586-20211201-de-xml-10.xml"
+version: "2026-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/586/20260401/de/xml/fedlex-data-admin-ch-eli-cc-2012-586-20260401-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Postverordnung
 
 (VPG)
 
-vom 29. August 2012 (Stand am 1. Dezember 2021)
+vom 29. August 2012 (Stand am 1. April 2026)
 
 Der Schweizerische Bundesrat,
 
@@ -37,7 +37,14 @@ In dieser Verordnung bedeuten:
 - e. *Postkonzerngesellschaft:* die PostFinance und die von der Post direkt oder indirekt kontrollierten Unternehmen, insbesondere Kapitalgesellschaften;
 - f. *Postfachanlage:* Einrichtung einer Anbieterin für die Zustellung von Postsendungen, zu der nur die Betreiberin der Einrichtung und die Inhaberin oder der Inhaber des jeweiligen Postfachs Zugang haben;
 - g. *inkrementelle Kosten:* Grenzkosten einer Dienstleistung und dienstleistungsspezifische Fixkosten;
-- h. *Stand-alone-Kosten:* Kosten einer Dienstleistung, wenn nur diese angeboten würde.
+- h. *Stand-alone-Kosten:* Kosten einer Dienstleistung, wenn nur diese angeboten würde;
+- i.[^3] *elektronische Sendung:* von einer Absenderin oder einem Absender elektronisch an das hybride Zustellsystem übermittelte Inhalte oder Daten, die in der endgültigen Form den Empfängerinnen oder Empfängern als adressierte Sendung sowohl über den elektronischen als auch über den hybriden Kanal zugestellt werden können; als elektronische Sendungen gelten auch Sendungen des elektronischen Rechtsverkehrs, die nur über den elektronischen Kanal zugestellt werden können;
+- j.[^4] *hybrides Zustellsystem:*System der Post, mit dem eine Absenderin oder ein Absender elektronische Sendungen aufgeben und über den elektronischen oder den hybriden Kanal einer Empfängerin oder einem Empfänger zustellen lassen kann;
+- k.[^5] *elektronischer Kanal:* Kanal, über den eine elektronische Sendung der Empfängerin oder dem Empfänger elektronisch zugestellt wird;
+- l.[^6] *hybrider Kanal:* Kanal, über den eine elektronische Sendung der Empfängerin oder dem Empfänger als Brief (Art. 2 Bst. c PG) oder Paket (Art. 2 Bst. d PG) zugestellt wird;
+- m.[^7] *elektronische Einzelsendung:* elektronische Sendung, welche die Absenderin oder der Absender der Post zu allgemeinen Geschäftsbedingungen zur Beförderung übergibt;
+- n.[^8] *elektronische Massensendung:* elektronische Sendung, welche die Absenderin oder der Absender der Post zu individuellen Vertragsbedingungen zur Beförderung übergibt;
+- o.[^9] *Sortieren elektronischer Sendungen:* Prozess, der die Zustellung elektronischer Sendungen über den elektronischen oder den hybriden Kanal gemäss den Vorgaben der Empfängerin oder des Empfängers sicherstellt.
 
 ###### Art. 2 Erfüllung der Verpflichtung zur Grundversorgung
 
@@ -55,7 +62,7 @@ In dieser Verordnung bedeuten:
 
 ###### Art. 3 Ordentliche Meldepflicht
 
-<sup>1</sup> Anbieterinnen, die mit Postdiensten einen jährlichen Umsatzerlös im eigenen Namen von mindestens 500 000 Franken erzielen, haben der Postkommission (PostCom) ihre Betriebsaufnahme innerhalb von zwei Monaten zu melden und ihr die Angaben und Nachweise nach den Artikeln 4 und 5 einzureichen.[^3]
+<sup>1</sup> Anbieterinnen, die mit Postdiensten einen jährlichen Umsatzerlös im eigenen Namen von mindestens 500 000 Franken erzielen, haben der Postkommission (PostCom) ihre Betriebsaufnahme innerhalb von zwei Monaten zu melden und ihr die Angaben und Nachweise nach den Artikeln 4 und 5 einzureichen.[^10]
 
 <sup>2</sup> Die PostCom regelt die administrativen Einzelheiten.
 
@@ -106,13 +113,13 @@ Anbieterinnen, die mit Postdiensten einen jährlichen Umsatzerlös im eigenen Na
 
 - a. Name, Firma und Adresse;
 - b. Beschreibung der Dienstleistungen;
-- c. Angaben zum jährlichen Umsatzerlös mit Postdiensten im eigenen Namen.[^4]
+- c. Angaben zum jährlichen Umsatzerlös mit Postdiensten im eigenen Namen.[^11]
 
 <sup>2</sup> Die PostCom regelt die administrativen Einzelheiten.
 
 ###### Art. 9 Nicht anwendbare Bestimmungen
 
-Die Anbieterin ist von folgenden Pflichten befreit:[^5]
+Die Anbieterin ist von folgenden Pflichten befreit:[^12]
 
 - a. den Angaben und Nachweisen nach den Artikeln 4–7;
 - b. den Informationspflichten nach den Artikeln 11–16;
@@ -175,7 +182,7 @@ Die Anbieterin hat Informationen nach Artikel 9 Absatz 2 PG, insbesondere über 
 Die Betreiberin einer Postfachanlage hat den Anbieterinnen mit Hauszustellung Zugang mindestens zu folgenden Leistungen zu gewähren:
 
 - a. das Entgegennehmen und Einfächern von Postsendungen nach Artikel 2 Buchstaben b–e PG;
-- b.[^6] das Entgegennehmen, Hinterlegen und Übergeben von Postsendungen mit Empfangsbestätigung nach Artikel 2 Buchstaben b–d PG, einschliesslich des Benachrichtigens der Empfängerin oder des Empfängers;
+- b.[^13] das Entgegennehmen, Hinterlegen und Übergeben von Postsendungen mit Empfangsbestätigung nach Artikel 2 Buchstaben b–d PG, einschliesslich des Benachrichtigens der Empfängerin oder des Empfängers;
 - c. das Entgegennehmen, Hinterlegen und Übergeben von Postsendungen nach Artikel 2 Buchstaben b–e PG, die wegen ihrer Grösse oder Beschaffenheit für das Einfächern nicht geeignet sind, einschliesslich des Benachrichtigens der Empfängerin oder des Empfängers.
 
 <sup>2</sup> Sie legt fest, wo und in welchem Zeitraum die Anbieterinnen mit Hauszustellung die Postsendungen übergeben können. Sie berücksichtigt dabei die bestehenden Prozesse und die Bedürfnisse der Zugangsberechtigten.
@@ -214,7 +221,7 @@ Verfügt die PostCom den Abschluss einer Zugangsvereinbarung, so setzt sich das 
 
 ###### Art. 22 Anspruch auf Austausch von Datensätzen
 
-<sup>1</sup> Anbieterinnen mit Hauszustellung haben Anspruch auf Austausch von Adressdaten aus Kundenaufträgen (Datensätze).[^7]
+<sup>1</sup> Anbieterinnen mit Hauszustellung haben Anspruch auf Austausch von Adressdaten aus Kundenaufträgen (Datensätze).[^14]
 
 <sup>2</sup>
 
@@ -310,35 +317,36 @@ Die Grundversorgung im inländischen Postverkehr umfasst mindestens ein Angebot 
   - 2. bis am dritten dem Aufgabetag folgenden Werktag;
 - b. Briefe bis 1 kg und Pakete bis 20 kg als Massensendung;
 - c. abonnierte Zeitungen und Zeitschriften in der Tageszustellung;
-- d.[^8] Gerichts- und Betreibungsurkunden mit Empfangsbestätigung und anschliessender Übermittlung der Empfangsbestätigung an die Absenderin oder den Absender.
+- d.[^15] Gerichts- und Betreibungsurkunden mit Empfangsbestätigung und anschliessender Übermittlung der Empfangsbestätigung an die Absenderin oder den Absender;
+- e.[^16] elektronische Sendungen.
 
 <sup>2</sup>
 
 Die Grundversorgung im grenzüberschreitenden Postverkehr umfasst mindestens ein Angebot für die Beförderung folgender adressierter Postsendungen ins Ausland:
 
 - a. Briefe bis 2 kg und Pakete bis 20 kg als Einzelsendung;
-- b. Briefe bis 2 kg und Pakete bis 20 kg als Massensendung.[^9]
+- b. Briefe bis 2 kg und Pakete bis 20 kg als Massensendung.[^17]
 
-<sup>2bis</sup> Bei Briefen nach Absatz 2 dürfen Länge, Breite und Höhe zusammen höchstens 90 cm betragen und keine Seite darf länger als 60 cm sein.[^10]
+<sup>2bis</sup> Bei Briefen nach Absatz 2 dürfen Länge, Breite und Höhe zusammen höchstens 90 cm betragen und keine Seite darf länger als 60 cm sein.[^18]
 
 <sup>3</sup>
 
 Die Post bietet Absenderinnen und Absendern folgende Dienste an:
 
-- a.[^11] Empfangsbestätigung;
+- a.[^19] Empfangsbestätigung;
 - b. Rücksendung.
 
-<sup>3bis</sup> Postsendungen, für die die Absenderin oder der Absender eine Empfangsbestätigung verlangt, gelten im Sinne des Beförderungsvertrags als empfangen, wenn die Empfängerin oder der Empfänger oder eine andere in den allgemeinen Geschäftsbedingungen der Post als empfangsberechtigt bezeichnete Person auf Papier oder einem elektronischen Erfassungsgerät bestätigt, dass ihr oder ihm eine bestimmte Sendung ausgehändigt wurde. Die Absenderin oder der Absender muss die Möglichkeit haben, die Aushändigung an Personen unter 16 Jahren ohne Aufpreis sperren zu lassen. Bei der elektronischen Form muss durch geeignete technische und organisatorische Massnahmen sichergestellt sein, dass der Schutz vor Fälschung oder Verfälschung der Empfangsbestätigung gleich hoch ist wie bei der Papierform.[^12]
+<sup>3bis</sup> Postsendungen, für die die Absenderin oder der Absender eine Empfangsbestätigung verlangt, gelten im Sinne des Beförderungsvertrags als empfangen, wenn die Empfängerin oder der Empfänger oder eine andere in den allgemeinen Geschäftsbedingungen der Post als empfangsberechtigt bezeichnete Person auf Papier oder einem elektronischen Erfassungsgerät bestätigt, dass ihr oder ihm eine bestimmte Sendung ausgehändigt wurde. Die Absenderin oder der Absender muss die Möglichkeit haben, die Aushändigung an Personen unter 16 Jahren ohne Aufpreis sperren zu lassen. Bei der elektronischen Form muss durch geeignete technische und organisatorische Massnahmen sichergestellt sein, dass der Schutz vor Fälschung oder Verfälschung der Empfangsbestätigung gleich hoch ist wie bei der Papierform.[^20]
 
 <sup>4</sup>
 
-Die Post bietet Empfängerinnen und Empfängern folgende Dienste an:[^13]
+Die Post bietet Empfängerinnen und Empfängern folgende Dienste an:[^21]
 
 - a. Nachsendung;
 - b. Umleitung;
 - c. Rückbehalt.
 
-<sup>4bis</sup> Sie kann ein Angebot vorsehen, das darin besteht, dass die Empfängerinnen und Empfänger die Post auf elektronischem Weg ermächtigen können, eine genau bezeichnete Postsendung, für die die Absenderin oder der Absender eine Empfangsbestätigung verlangt, direkt in den Briefkasten oder das Postfach zuzustellen. Handelt die Absenderin oder der Absender in Erfüllung öffentlich-rechtlicher Aufgaben, so muss sie oder er die Möglichkeit haben, das Angebot für den Versand der eigenen Sendungen ohne Aufpreis sperren zu lassen. Die elektronische Ermächtigung gilt im Sinne des Beförderungsvertrags als Empfangsbestätigung nach Absatz 3 Buchstabe a.[^14]
+<sup>4bis</sup> Sie kann ein Angebot vorsehen, das darin besteht, dass die Empfängerinnen und Empfänger die Post auf elektronischem Weg ermächtigen können, eine genau bezeichnete Postsendung, für die die Absenderin oder der Absender eine Empfangsbestätigung verlangt, direkt in den Briefkasten oder das Postfach zuzustellen. Handelt die Absenderin oder der Absender in Erfüllung öffentlich-rechtlicher Aufgaben, so muss sie oder er die Möglichkeit haben, das Angebot für den Versand der eigenen Sendungen ohne Aufpreis sperren zu lassen. Die elektronische Ermächtigung gilt im Sinne des Beförderungsvertrags als Empfangsbestätigung nach Absatz 3 Buchstabe a.[^22]
 
 <sup>5</sup> Als Einzelsendung gelten Postsendungen, welche die Absenderin oder der Absender der Post zu allgemeinen Geschäftsbedingungen zur Beförderung übergibt.
 
@@ -352,27 +360,27 @@ Die Post bietet Empfängerinnen und Empfängern folgende Dienste an:[^13]
 
 <sup>1</sup> Die Post nimmt Briefe und Pakete nach Artikel 29 Absatz 1 Buchstabe a und Absatz 2 Buchstabe a in Poststellen und Postagenturen entgegen.
 
-<sup>2</sup> Sie nimmt vorfrankierte Briefe ins In- und Ausland ohne Empfangsbestätigung an öffentlichen Briefeinwürfen entgegen.[^15]
+<sup>2</sup> Sie nimmt vorfrankierte Briefe ins In- und Ausland ohne Empfangsbestätigung an öffentlichen Briefeinwürfen entgegen.[^23]
 
 <sup>3</sup> Sie stellt für Postsendungen nach Artikel 29 Absatz 1 Buchstaben b−d und Absatz 2 Buchstabe b geeignete Annahmestellen bereit.
 
 ###### Art. 31 Hauszustellung
 
-<sup>1</sup> Die Post ist zur Hauszustellung von Postsendungen in alle ganzjährig bewohnten Häuser verpflichtet.[^16]
+<sup>1</sup> Die Post ist zur Hauszustellung von Postsendungen in alle ganzjährig bewohnten Häuser verpflichtet.[^24]
 
 <sup>2</sup>
 
 Sie ist nicht zur Hauszustellung von Postsendungen nach Absatz 1 verpflichtet, wenn:
 
-- a.[^17] unverhältnismässige Schwierigkeiten wie schlechte Strassenverhältnisse oder die Gefährdung des Zustellpersonals oder Dritter in Kauf zu nehmen wären;
+- a.[^25] unverhältnismässige Schwierigkeiten wie schlechte Strassenverhältnisse oder die Gefährdung des Zustellpersonals oder Dritter in Kauf zu nehmen wären;
 - b. zwischen der Empfängerin oder dem Empfänger und der Post ein anderer Zustellort oder eine andere Zustellform vereinbart wurde; oder
 - c. die Vorgaben für die Briefkästen und Briefkastenanlagen nach den Artikeln 73−75 nicht eingehalten sind.
 
-<sup>2bis</sup> War die Post in Anwendung von Artikel 31 Absatz 1 in der Fassung vom 29. August 2012[^18] nicht zur Hauszustellung verpflichtet, ist sie nach Absatz 1 in Verbindung mit Absatz 2 und mit Artikel 83*a* aber dazu verpflichtet, so muss sie der Pflicht nicht nachkommen, wenn dies mit unverhältnismässigen Kosten oder mit unverhältnismässigem Aufwand verbunden wäre.[^19]
+<sup>2bis</sup> War die Post in Anwendung von Artikel 31 Absatz 1 in der Fassung vom 29. August 2012[^26] nicht zur Hauszustellung verpflichtet, ist sie nach Absatz 1 in Verbindung mit Absatz 2 und mit Artikel 83*a* aber dazu verpflichtet, so muss sie der Pflicht nicht nachkommen, wenn dies mit unverhältnismässigen Kosten oder mit unverhältnismässigem Aufwand verbunden wäre.[^27]
 
 <sup>3</sup> Besteht keine Verpflichtung zur Hauszustellung, so hat die Post der Empfängerin oder dem Empfänger eine Ersatzlösung anzubieten. Sie kann die Frequenz der Zustellung reduzieren oder einen anderen Zustellpunkt bezeichnen. Die Empfängerin oder der Empfänger ist vorgängig anzuhören.
 
-###### Art. 31a[^20] Zustellung von abonnierten Tageszeitungen
+###### Art. 31a[^28] Zustellung von abonnierten Tageszeitungen
 
 <sup>1</sup> Die Post ist verpflichtet, in Gebieten ohne Frühzustellung abonnierte Tageszeitungen bis spätestens 12.30 Uhr zuzustellen.
 
@@ -380,7 +388,7 @@ Sie ist nicht zur Hauszustellung von Postsendungen nach Absatz 1 verpflichtet, w
 
 Sie ist nicht zur fristgerechten Zustellung verpflichtet, wenn:
 
-- a.[^21] ihr die Zeitungen später übergeben werden, als mit der Herausgeberin oder dem Herausgeber vereinbart ist; oder
+- a.[^29] ihr die Zeitungen später übergeben werden, als mit der Herausgeberin oder dem Herausgeber vereinbart ist; oder
 - b. Ereignisse dies verhindern, für welche weder die Post noch die Herausgeberin oder der Herausgeber verantwortlich sind.
 
 <sup>3</sup> Sie hat die Zustellzeit nach Absatz 1 zu 95 Prozent einzuhalten. Dieser Prozentwert ist jährlich schweizweit einzuhalten.
@@ -391,12 +399,7 @@ Sie ist nicht zur fristgerechten Zustellung verpflichtet, wenn:
 
 ###### Art. 32 Laufzeiten im inländischen Postverkehr
 
-<sup>1</sup>
-
-Die Post hat die Laufzeiten der Postsendungen nach Artikel 29 Absatz 1 Buchstabe a wie folgt einzuhalten:
-
-- a. bei Briefen zu 97 Prozent;
-- b. bei Paketen zu 95 Prozent.
+<sup>1</sup> Die Post hat die Laufzeiten der Postsendungen nach Artikel 29 Absatz 1 Buchstabe a bei Briefen und Paketen zu 90 Prozent einzuhalten.[^30]
 
 <sup>2</sup> Die Methoden zur Messung der Laufzeiten müssen wissenschaftlich anerkannt und von einer unabhängigen Fachstelle zertifiziert sein. Sie beruhen auf internationalen Qualitätsstandards und berücksichtigen den Stand der Technik.
 
@@ -410,36 +413,36 @@ Die Post hat die Laufzeiten der Postsendungen nach Artikel 29 Absatz 1 Buchstabe
 
 <sup>3</sup> Bei der Festlegung der Öffnungszeiten orientiert sich die Post an den ortsspezifischen Nutzungsbedürfnissen der Bevölkerung und der Wirtschaft.
 
-<sup>4</sup> Das Poststellen- und Postagenturennetz muss gewährleisten, dass 90 Prozent der ständigen Wohnbevölkerung eines Kantons zu Fuss oder mit öffentlichen Verkehrsmitteln eine Poststelle oder Postagentur innerhalb von 20 Minuten erreichen können. Bietet die Post einen Hausservice an, so gelten für die betroffenen Haushalte 30 Minuten.[^22]
+<sup>4</sup> Das Poststellen- und Postagenturennetz muss gewährleisten, dass 90 Prozent der ständigen Wohnbevölkerung eines Kantons zu Fuss oder mit öffentlichen Verkehrsmitteln eine Poststelle oder Postagentur innerhalb von 20 Minuten erreichen können. Bietet die Post einen Hausservice an, so gelten für die betroffenen Haushalte 30 Minuten.[^31]
 
 <sup>5</sup> Als Hausservice gilt die Annahme von Postsendungen nach Artikel 29 Absatz 1 Buchstabe a und Absatz 2 Buchstabe a bei der Absenderin oder beim Absender.
 
-<sup>5bis</sup> In städtischen Gebieten und Agglomerationen gemäss Bundesstatistik muss mindestens ein bedienter Zugangspunkt gewährleistet sein. Wird die Schwelle von jeweils 15 000 Einwohnerinnen und Einwohnern oder Beschäftigten überschritten, so ist ein weiterer bedienter Zugangspunkt zu betreiben.[^23]
+<sup>5bis</sup> In städtischen Gebieten und Agglomerationen gemäss Bundesstatistik muss mindestens ein bedienter Zugangspunkt gewährleistet sein. Wird die Schwelle von jeweils 15 000 Einwohnerinnen und Einwohnern oder Beschäftigten überschritten, so ist ein weiterer bedienter Zugangspunkt zu betreiben.[^32]
 
 <sup>6</sup> Die Methode zur Messung der Erreichbarkeit muss wissenschaftlich anerkannt und von einer unabhängigen Fachstelle zertifiziert sein. Sie berücksichtigt den Stand der Technik.
 
 <sup>7</sup> Die PostCom genehmigt die Methode und die Messinstrumente.
 
-<sup>8</sup> Die Post und die Kantone stehen zur Planung und Koordination des Poststellen- und Postagenturennetzes in ihrem Gebiet regelmässig im Dialog. Die Kantone stellen die Kommunikation mit ihren Gemeinden sicher.[^24]
+<sup>8</sup> Die Post und die Kantone stehen zur Planung und Koordination des Poststellen- und Postagenturennetzes in ihrem Gebiet regelmässig im Dialog. Die Kantone stellen die Kommunikation mit ihren Gemeinden sicher.[^33]
 
-<sup>9</sup> Die Post stellt im Internet ein interaktives System mit Suchfunktion und Karte zur Verfügung, das über die Standorte der Zugangspunkte Auskunft gibt.[^25]
+<sup>9</sup> Die Post stellt im Internet ein interaktives System mit Suchfunktion und Karte zur Verfügung, das über die Standorte der Zugangspunkte Auskunft gibt.[^34]
 
 ###### Art. 34 Verfahren bei einer Schliessung oder Verlegung einer Poststelle oder Postagentur
 
-<sup>1</sup> Mindestens sechs Monate vor der Schliessung oder Verlegung einer Poststelle oder Postagentur hört die Post die Behörden der betroffenen Gemeinden an. Sie strebt eine einvernehmliche Lösung an.[^26]
+<sup>1</sup> Mindestens sechs Monate vor der Schliessung oder Verlegung einer Poststelle oder Postagentur hört die Post die Behörden der betroffenen Gemeinden an. Sie strebt eine einvernehmliche Lösung an.[^35]
 
 <sup>2</sup> Die Post informiert die zuständige kantonale Stelle über die Gesprächsaufnahme und das Ergebnis.
 
 <sup>3</sup> Kommt keine einvernehmliche Lösung zustande, so können die Behörden der betroffenen Gemeinden innerhalb von 30 Tagen nach Bekanntgabe des Entscheids der Post die PostCom anrufen.
 
-<sup>4</sup> Die PostCom führt ein Schlichtungsverfahren zwischen der Post und den Behörden der beteiligten Gemeinden durch. Sie kann die betroffenen Stellen zu einer Verhandlung einladen und den betroffenen Kantonen Gelegenheit zur Stellungnahme geben.[^27]
+<sup>4</sup> Die PostCom führt ein Schlichtungsverfahren zwischen der Post und den Behörden der beteiligten Gemeinden durch. Sie kann die betroffenen Stellen zu einer Verhandlung einladen und den betroffenen Kantonen Gelegenheit zur Stellungnahme geben.[^36]
 
 <sup>5</sup>
 
 Nach der Anrufung gibt die PostCom innerhalb von sechs Monaten eine Empfehlung zuhanden der Post ab. Dabei prüft sie, ob:
 
 - a. die Post die Vorgaben nach Absatz 1 eingehalten hat;
-- b.[^28] die Vorgaben zur Erreichbarkeit nach den Artikeln 33 und 44 eingehalten bleiben; und
+- b.[^37] die Vorgaben zur Erreichbarkeit nach den Artikeln 33 und 44 eingehalten bleiben; und
 - c. der Entscheid der Post die regionalen Gegebenheiten berücksichtigt.
 
 <sup>6</sup> Das Verfahren ist unentgeltlich.
@@ -459,6 +462,138 @@ Die Post kann Postsendungen nach Artikel 29 von der Beförderung ausschliessen, 
 - c. Waren enthalten, die Personen verletzen oder Sachschaden verursachen könnten.
 
 <sup>2</sup> Sie bezeichnet in ihren allgemeinen Geschäftsbedingungen, welche Postsendungen von der Beförderung ausgeschlossen werden.
+
+## 1a. Abschnitt:[^38] Hybrides Zustellsystem
+
+###### Art. 35a Leistungen
+
+Die Post gewährleistet die Grundversorgung mit einem hybriden Zustellsystem und erbringt für natürliche und juristische Personen mit Wohnsitz, Sitz oder Niederlassung in der Schweiz folgende Leistungen:
+
+- a. das Betreiben einer Plattform für das Annehmen, Sortieren, Zustellen und Zwischenspeichern elektronischer Sendungen;
+- b. das Bereitstellen einer Benutzeroberfläche und von Schnittstellen, die den Nutzerinnen und Nutzern das Versenden sowie das Abrufen empfangener und versendeter elektronischer Sendungen ermöglicht;
+- c. das Zustellen elektronischer Sendungen über den elektronischen oder den hybriden Kanal;
+- d. das Ausdrucken, Kuvertieren oder Verpacken, Frankieren und Aufgeben des Inhalts einer elektronischen Sendung als Brief oder Paket;
+- e. das Verständigen der Empfängerin oder des Empfängers unmittelbar nach der Zustellung einer an sie oder ihn adressierten elektronischen Sendung über den elektronischen Kanal;
+- f. das Übermitteln elektronischer Sendungen an eine anerkannte Plattform nach der Verordnung vom 18. Juni 2010[^39] über die elektronische Übermittlung im Rahmen von Zivil- und Strafprozessen sowie von Schuldbetreibungs- und Konkursverfahren;
+- g. die Identifikation und Authentifikation der Nutzerinnen und Nutzer.
+
+###### Art. 35b Zustellung über den elektronischen Kanal
+
+<sup>1</sup> Für die Zustellung elektronischer Sendungen über den elektronischen Kanal ist die ausdrückliche Einwilligung der Empfängerin oder des Empfängers erforderlich. Die Empfängerin oder der Empfänger kann die Einwilligung jederzeit ohne Angabe von Gründen widerrufen.
+
+<sup>2</sup> Die Post ermöglicht den Empfängerinnen und Empfängern, die elektronischen Sendungen abzurufen, unmittelbar nachdem sie diese angenommen hat.
+
+<sup>3</sup> Sie versieht alle elektronischen Sendungen nach der Annahme mit einem geregelten elektronischen Siegel und einem qualifizierten elektronischen Zeitstempel nach dem Bundesgesetz vom 18. März 2016[^40] über die elektronische Signatur.
+
+<sup>4</sup>
+
+Die Post stellt der Absenderin oder dem Absender unmittelbar nach der Zustellung einer elektronischen Sendung eine Eingangsbestätigung aus. Sie stellt ihr oder ihm auf Wunsch überdies folgende Bestätigungen aus:
+
+- a. eine Abrufbestätigung: für jede Empfängerin und jeden Empfänger, sobald sie oder er die elektronische Sendung erstmals abgerufen hat;
+- b. eine Nichtabrufbestätigung: wenn eine Empfängerin oder ein Empfänger eine elektronische Sendung bis zum Ende des siebten Tags nach der Zustellung nicht abgerufen hat.
+
+<sup>5</sup> Die elektronischen Sendungen und Bestätigungen werden, sofern sie nicht dezentral auf Datenträgern der Nutzerinnen und Nutzer gespeichert sind, 90 Tage nach der Zustellung gelöscht. Vorbehalten bleiben Herausgabe- oder Aufbewahrungspflichten namentlich gegenüber Strafverfolgungsbehörden.
+
+<sup>6</sup> Die Post setzt die Absenderin oder den Absender unverzüglich in Kenntnis, wenn sie eine von ihr angenommene elektronische Sendung aus technischen oder anderen Gründen nicht oder nur mit einer Verzögerung über den elektronischen Kanal zustellen kann.
+
+<sup>7</sup>
+
+Sie ermöglicht der Empfängerin oder dem Empfänger einer elektronischen Sendung auf einfache Art und Weise:
+
+- a. Absenderinnen und Absender zu blockieren, sodass diese ihr oder ihm keine weiteren elektronischen Sendungen über den elektronischen Kanal zustellen können;
+- b. Absenderinnen und Absendern mitzuteilen, dass sie keine weiteren elektronischen Sendungen mit ähnlichem Inhalt erhalten möchte.
+
+<sup>8</sup> Die Absenderinnen und Absender elektronischer Sendungen im Zusammenhang mit dem elektronischen Rechtsverkehr nach Artikel 35*a* Buchstabe f können nicht nach Absatz 7 blockiert werden.
+
+###### Art. 35c Zustellung über den hybriden Kanal
+
+<sup>1</sup> Die Post stellt Empfängerinnen oder Empfängern, die keine Einwilligung zur elektronischen Zustellung gegeben, diese widerrufen oder die Absenderin oder den Absender nach Artikel 35*b* Absatz 7 Buchstabe a blockiert haben, elektronische Sendungen über den hybriden Kanal zu.
+
+<sup>2</sup> Sie unternimmt dazu die Arbeitsschritte nach Artikel 35*a* Buchstabe d.
+
+<sup>3</sup> Die Post ist im Zusammenhang mit dem elektronischen Rechtsverkehr nach Artikel 35*a* Buchstabe f nicht zur Zustellung elektronischer Sendungen über den hybriden Kanal verpflichtet.
+
+<sup>4</sup>
+
+Für die Zustellung elektronischer Einzelsendungen über den hybriden Kanal gelten folgende Fristen:
+
+- a. Wird die elektronische Sendung an einem Werktag aufgegeben, so produziert die Post am selben Tag den Brief oder das Paket und gibt diesen beziehungsweise dieses in der gewählten Portoklasse zur Beförderung auf.
+- b. Wird die elektronische Sendung an einem Samstag, einem Sonntag oder einem allgemeinen Feiertag aufgegeben, so produziert die Post den Brief oder das Paket am ersten Werktag nach dem Tag der Aufgabe der elektronischen Sendung und gibt diesen beziehungsweise dieses in der gewählten Portoklasse zur Beförderung auf.
+
+###### Art. 35d Benutzeroberfläche
+
+Die Benutzeroberfläche des hybriden Zustellsystems muss über gängige Technologien erreicht und benutzt werden können.
+
+###### Art. 35e Identifikation und Authentifikation
+
+<sup>1</sup> Die Nutzerinnen und Nutzer des hybriden Zustellsystems müssen sich gegenüber der Post identifizieren und authentifizieren.
+
+<sup>2</sup>
+
+Zur Identifikation können folgende Verfahren verwendet werden:
+
+- a. die briefliche Validierung der Adresse einer natürlichen Person;
+- b. das Vorzeigen eines Dokuments nach Artikel 20*a* Absatz 1 oder das Überprüfen der Angaben nach Artikel 20*b* Absatz 1 der Verordnung vom 15. November 2017[^41] über die Überwachung des Post- und Fernmeldeverkehrs; oder
+- c. das Vorweisen eines elektronischen Identitätsnachweises.
+
+<sup>3</sup> Die PostCom bestimmt, welche elektronischen Identitätsnachweise eingesetzt werden können.
+
+<sup>4</sup> Die Nutzerinnen und Nutzer der Benutzeroberfläche müssen über ein Benutzerkonto der Post verfügen.
+
+<sup>5</sup> Das Authentifizierungsverfahren für den Zugang zur Benutzeroberfläche muss dem aktuellen Stand der Technik entsprechen.
+
+<sup>6</sup> Die Post muss den Zugang zum hybriden Zustellsystem für Personen sperren, wenn sie die Identität einer Person verwendet haben, die nicht existiert oder die der Nutzung des hybriden Zustellsystems nicht vorgängig zugestimmt hat.
+
+###### Art. 35f Datenschutz und Datensicherheit
+
+<sup>1</sup> Die Daten sind nach schweizerischem Recht in der Schweiz zu bearbeiten.
+
+<sup>2</sup> Die Post darf Personendaten und Daten juristischer Personen bearbeiten, soweit dies für die Erbringung der Dienstleistungen nach diesem Abschnitt nötig ist und die Daten nicht an unbefugte Dritte bekanntgegeben werden.
+
+<sup>3</sup>
+
+Sie stellt sicher, dass:
+
+- a. die Inhalts- und Randdaten des hybriden Zustellsystems logisch getrennt von anderen Datenbeständen gespeichert und bearbeitet werden;
+- b. für die Speicherung und Übermittlung der Daten Verschlüsselungsverfahren nach dem aktuellen Stand der Technik verwendet werden;
+- c. die Datenübermittlung nach den technischen Standards der Bundesverwaltung bezüglich der sicheren Übermittlung gewährleistet ist;
+- d. nach der Auflösung eines Benutzerkontos sämtliche Daten, die nicht zur Erbringung von Postdiensten ausserhalb des hybriden Zustellsystems benötigt werden, unter Einhaltung der gesetzlichen Fristen vernichtet werden;
+- e. das Benutzerkonto einer Nutzerin oder eines Nutzers aufgelöst wird, wenn diese oder dieser sich mehr als zwei Jahre lang nicht mehr angemeldet hat; die Auflösung muss angekündigt werden.
+
+<sup>4</sup> Die PostCom kann die technischen und organisatorischen Anforderungen an den Datenschutz und die Datensicherheit festlegen. Sie überprüft regelmässig deren Einhaltung.
+
+<sup>5</sup> Die Post legt die organisatorischen und technischen Massnahmen gegen die unbefugte Bearbeitung der Daten schriftlich fest und protokolliert die Bearbeitung der Daten automatisch.
+
+<sup>6</sup> Sie betreibt ein risikogerechtes System zur Erkennung von Sicherheitsvorfällen und zum Umgang mit diesen. Sie meldet in Bezug auf den Datenschutz und die Datensicherheit als sicherheitsrelevant eingestufte Vorfälle der PostCom.
+
+###### Art. 35g Nichtdiskriminierender Zugang
+
+<sup>1</sup> Die Post gewährt Dritten den diskriminierungsfreien und transparenten Zugang zu den elektronischen Einrichtungen und Dienstleistungen des hybriden Zustellsystems.
+
+<sup>2</sup>
+
+Sie stellt Dritten sichere Schnittstellen zum hybriden Zustellsystem zur Verfügung. Sie ermöglicht namentlich, dass elektronische Sendungen:
+
+- a. mittels direkter Datenübermittlung zwischen Fachapplikationen Dritter und dem hybriden Zustellsystem aufgegeben werden können;
+- b. mittels sicherer Datenübermittlung zwischen Fachapplikationen Dritter und dem hybriden Zustellsystem angenommen und abgerufen werden können.
+
+<sup>3</sup> Die PostCom erlässt bei Streitigkeiten zwischen der Post und Dritten betreffend den nichtdiskriminierenden Zugang eine Verfügung.
+
+###### Art. 35h Bündelung mit Dienstleistungen ausserhalb der Grundversorgungsaufträge
+
+Die Post kann die Dienstleistungen des hybriden Zustellsystems mit Dienstleistungen ausserhalb der Grundversorgungsaufträge bündeln, sofern:
+
+- a. sie auch ein ausschliesslich aus den Dienstleistungen der Grundversorgung bestehendes Bündel anbietet;
+- b. sie die zur Bündelung verwendeten Schnittstellen nach Artikel 35*g* Absatz 2 auch Dritten zur Verfügung stellt; und
+- c. sich die Bündelung nicht nachteilig auf die Datensicherheit und den Datenschutz in der Grundversorgung auswirkt.
+
+###### Art. 35i Gebühren und Aufsichtsabgabe
+
+<sup>1</sup> Die PostCom erhebt Gebühren für Dienstleistungen und Verfügungen im Zusammenhang mit dem nichtdiskriminierenden Zugang zum hybriden Zustellsystem.
+
+<sup>2</sup> Sie erhebt zur Deckung der Kosten für die Aufsicht über das hybride Zustellsystem, die nicht durch Gebühreneinnahmen gedeckt sind, bei der Post eine jährliche Aufsichtsabgabe.
+
+<sup>3</sup> Bemessung, Fälligkeit, Stundung und Verjährung richten sich nach den Bestimmungen der Allgemeinen Gebührenverordnung vom 8. September 2004[^42].
 
 ## 2. Abschnitt: Förderung der Regional- und Lokalpresse sowie der Mitgliedschafts- und Stiftungspresse
 
@@ -513,13 +648,13 @@ Zur Erhaltung einer vielfältigen Mitgliedschafts- und Stiftungspresse werden Zu
 
 <sup>2</sup> Heisst das BAKOM das Gesuch gut, so hat die Gesuchstellerin oder der Gesuchsteller ab dem ersten Tag des Monats, nach dem das Gesuch eingereicht wurde, Anspruch auf Zustellermässigung.
 
-<sup>3</sup> Die Anspruchsberechtigten haben dem BAKOM periodisch eine Selbstdeklaration einzureichen. Wird die Selbstdeklaration trotz Mahnung nicht oder unvollständig eingereicht, so kann die Zustellermässigung ausgesetzt werden.[^29]
+<sup>3</sup> Die Anspruchsberechtigten haben dem BAKOM periodisch eine Selbstdeklaration einzureichen. Wird die Selbstdeklaration trotz Mahnung nicht oder unvollständig eingereicht, so kann die Zustellermässigung ausgesetzt werden.[^43]
 
-<sup>4</sup> Das BAKOM kann die Anspruchsberechtigung jederzeit in Form von Stichproben überprüfen.[^30]
+<sup>4</sup> Das BAKOM kann die Anspruchsberechtigung jederzeit in Form von Stichproben überprüfen.[^44]
 
 <sup>5</sup> Anspruchsberechtigte, welche die Bedingungen zum Bezug von Zustellermässigungen nicht länger erfüllen, haben dies dem BAKOM innerhalb von 30 Tagen schriftlich zu melden. Die Anspruchsberechtigung endet am letzten Tag des Monats, in dem die Bedingungen nicht mehr erfüllt werden.
 
-<sup>6</sup> Im Übrigen gelten die Bestimmungen des Subventionsgesetzes vom 5. Oktober 1990[^31].
+<sup>6</sup> Im Übrigen gelten die Bestimmungen des Subventionsgesetzes vom 5. Oktober 1990[^45].
 
 ## 3. Abschnitt: Sondermarken mit und ohne Zuschlag auf den Verkaufspreis
 
@@ -571,23 +706,25 @@ Die Grundversorgung umfasst mindestens ein Angebot für folgende inländische Di
 - d. die Bareinzahlung auf das eigene Zahlungsverkehrskonto;
 - e. den Bargeldbezug vom eigenen Zahlungsverkehrskonto, unter Vorbehalt der Verfügbarkeit von Bargeld am jeweiligen Bezugspunkt.
 
-<sup>1bis</sup> Sie umfasst nicht den grenzüberschreitenden Zahlungsverkehr mit Überweisungen in Schweizer Franken oder in einer Fremdwährung.[^32]
+<sup>1bis</sup> Sie umfasst nicht den grenzüberschreitenden Zahlungsverkehr mit Überweisungen in Schweizer Franken oder in einer Fremdwährung.[^46]
 
 <sup>2</sup> Für die Dienstleistungen nach Absatz 1 Buchstaben b–e stellt die PostFinance auf Verlangen einen elektronischen Beleg oder einen Beleg in Papierform aus.
 
 ###### Art. 44 Zugang zu den Dienstleistungen des Zahlungsverkehrs
 
-<sup>1</sup> Der Zugang zu den Dienstleistungen des Zahlungsverkehrs ist angemessen, wenn für 90 Prozent der ständigen Wohnbevölkerung eines Kantons die Dienstleistungen nach Artikel 43 Absatz 1 Buchstaben c–e zu Fuss oder mit öffentlichen Verkehrsmitteln innerhalb von 20 Minuten zugänglich sind.[^33]
+<sup>1</sup> Der Zugang zu den Dienstleistungen des Zahlungsverkehrs ist angemessen, wenn für 90 Prozent der ständigen Wohnbevölkerung eines Kantons die Dienstleistungen nach Artikel 43 Absatz 1 Buchstaben c–e zu Fuss oder mit öffentlichen Verkehrsmitteln innerhalb von 20 Minuten zugänglich sind.[^47]
 
-<sup>1bis</sup> In Gebieten, in denen nur eine Postagentur vorhanden ist, bietet die Post die Bareinzahlung an der Wohnadresse der Kundin oder des Kunden oder in anderer geeigneter Weise an.[^34]
+<sup>1bis</sup> In Gebieten, in denen nur eine Postagentur vorhanden ist, bietet die Post die Bareinzahlung an der Wohnadresse der Kundin oder des Kunden oder in anderer geeigneter Weise an.[^48]
+
+<sup>1ter</sup> Erfüllt die Post die Dienstleistung nach Artikel 43 Absatz 1 Buchstabe b mit einem über das Poststellen- und Agenturnetz abzuwickelnden Angebot, so gelten für die Erreichbarkeit die Vorgaben nach Absatz 1. In Gebieten mit Hausservice bietet die Post eine Ersatzlösung an der Wohnadresse der Kundin oder des Kunden an.[^49]
 
 <sup>2</sup> Die Methode zur Messung des Zugangs muss wissenschaftlich anerkannt und von einer unabhängigen Fachstelle zertifiziert sein. Sie berücksichtigt den Stand der Technik.
 
 <sup>3</sup> Das BAKOM genehmigt die Methode und die Messinstrumente.
 
-<sup>4</sup> Die Post und die Kantone stehen zur Planung und Koordination des Poststellen- und Postagenturennetzes in ihrem Gebiet regelmässig im Dialog. Die Kantone stellen die Kommunikation mit ihren Gemeinden sicher.[^35]
+<sup>4</sup> Die Post und die Kantone stehen zur Planung und Koordination des Poststellen- und Postagenturennetzes in ihrem Gebiet regelmässig im Dialog. Die Kantone stellen die Kommunikation mit ihren Gemeinden sicher.[^50]
 
-<sup>5</sup> Die Post stellt im Internet ein interaktives System mit Suchfunktion und Karte zur Verfügung, das über die Standorte der Zugangspunkte Auskunft gibt.[^36]
+<sup>5</sup> Die Post stellt im Internet ein interaktives System mit Suchfunktion und Karte zur Verfügung, das über die Standorte der Zugangspunkte Auskunft gibt.[^51]
 
 ###### Art. 45 Ausnahmen
 
@@ -595,7 +732,7 @@ Die Grundversorgung umfasst mindestens ein Angebot für folgende inländische Di
 
 Die PostFinance kann Kundinnen und Kunden von der Benützung der Dienstleistungen des Zahlungsverkehrs nach Artikel 43 ausschliessen, wenn:
 
-- a.[^37] nationale oder internationale Bestimmungen im Bereich der Finanzmarkt-, Geldwäscherei- oder Embargogesetzgebung der Erbringung der Dienstleistung widersprechen oder die Einhaltung dieser Gesetzgebung der Post einen unverhältnismässig hohen Aufwand verursacht; oder
+- a.[^52] nationale oder internationale Bestimmungen im Bereich der Finanzmarkt-, Geldwäscherei- oder Embargogesetzgebung der Erbringung der Dienstleistung widersprechen oder die Einhaltung dieser Gesetzgebung der Post einen unverhältnismässig hohen Aufwand verursacht; oder
 - b. schwerwiegende Rechts- und Reputationsschäden drohen.
 
 <sup>2</sup> Sie bezeichnet in ihren allgemeinen Geschäftsbedingungen die Fälle, die zum Ausschluss von der Benützung führen.
@@ -610,7 +747,7 @@ Die Grundversorgung wird mit den Umsatzerlösen der Post und der Postkonzerngese
 
 <sup>1</sup> Die Post und die Postkonzerngesellschaften legen die Preise ihrer Dienstleistungen nach wirtschaftlichen Grundsätzen unter Berücksichtigung der Finanzierung der Grundversorgung fest.
 
-<sup>2</sup> Die Post legt die Preise für Postsendungen nach Artikel 29 Absatz 1 Buchstabe a distanzunabhängig sowie nach einheitlichen Grundsätzen fest. Die PostCom kontrolliert periodisch, ob die Preise distanzunabhängig festgelegt sind.
+<sup>2</sup> Die Post legt die Preise für Postsendungen nach Artikel 29 Absatz 1 Buchstabe a und elektronische Einzelsendungen distanzunabhängig sowie nach einheitlichen Grundsätzen fest. Die PostCom kontrolliert periodisch, ob die Preise distanzunabhängig festgelegt sind.[^53]
 
 <sup>3</sup> Die Post legt die Preise für die Zustellung von Zeitungen und Zeitschriften nach Artikel 29 Absatz 1 Buchstabe c distanzunabhängig fest. Das BAKOM kontrolliert periodisch, ob die Preise distanzunabhängig festgelegt sind.
 
@@ -626,6 +763,13 @@ Unverschlossene Postsendungen nach Artikel 29 Absatz 1 Buchstabe a mit der Kennz
 
 - a. von sehbehinderten oder blinden Personen oder ihren Organisationen aufgegeben werden oder an diese adressiert sind; und
 - b. Dokumente in Blindenschrift oder Tonaufnahmen enthalten, die nicht zur kommerziellen Kommunikation dienen.
+
+<sup>8</sup>
+
+Elektronische Sendungen mit der Kennzeichnung «Blindensendung» sind unentgeltlich zu befördern, sofern sie:
+
+- a. von sehbehinderten oder blinden Personen oder ihren Organisationen aufgegeben werden oder an diese adressiert sind; und
+- b. der Inhalt nicht zur kommerziellen Kommunikation dient.[^54]
 
 ###### Art. 48 Quersubventionierungsverbot
 
@@ -676,7 +820,7 @@ Sie legt einen allfälligen Nettokostenausgleich so fest, dass die folgenden Vor
 
 <sup>3</sup> Der Umsatzerlös entspricht dem Betriebsertrag gemäss dem finanziellen Rechnungswesen ohne den betriebsfremden Ertrag und unter der Berücksichtigung eines allfälligen Nettokostenausgleichs.
 
-<sup>4</sup> Die Kosten entsprechen dem Betriebsaufwand gemäss dem finanziellen Rechnungswesen ohne den betriebsfremden Aufwand und unter Berücksichtigung der kalkulatorischen Abschreibungs- und Kapitalkosten sowie eines allfälligen Nettokostenausgleichs. Die Kapitalkosten berechnen sich mit Hilfe des gewichteten durchschnittlichen Kapitalkostensatzes (WACC[^38]-Methode) auf der Basis der Kapitalstruktur vergleichbarer Unternehmen und risikogerechter Zinsen.
+<sup>4</sup> Die Kosten entsprechen dem Betriebsaufwand gemäss dem finanziellen Rechnungswesen ohne den betriebsfremden Aufwand und unter Berücksichtigung der kalkulatorischen Abschreibungs- und Kapitalkosten sowie eines allfälligen Nettokostenausgleichs. Die Kapitalkosten berechnen sich mit Hilfe des gewichteten durchschnittlichen Kapitalkostensatzes (WACC[^55]-Methode) auf der Basis der Kapitalstruktur vergleichbarer Unternehmen und risikogerechter Zinsen.
 
 <sup>5</sup> Grundlage für die Berechnung der Nettokosten nach den Artikeln 49 und 50 sind die Kosten und Umsatzerlöse des betrieblichen Rechnungswesens nach den Absätzen 2−4 vor dem Nettokostenausgleich nach Artikel 51. Für die Einhaltung des Quersubventionierungsverbots nach Artikel 48 sind die Kosten und Umsatzerlöse nach dem Nettokostenausgleich massgebend.
 
@@ -686,7 +830,7 @@ Sie legt einen allfälligen Nettokostenausgleich so fest, dass die folgenden Vor
 
 ###### Art. 53 Überprüfung der Qualitätsvorgaben für die Postdienste
 
-<sup>1</sup> Die Post beauftragt eine unabhängige Fachstelle mit der jährlichen Messung der Vorgabe nach Artikel 31*a*, der Laufzeiten nach Artikel 32 und der Erreichbarkeit nach Artikel 33.[^39]
+<sup>1</sup> Die Post beauftragt eine unabhängige Fachstelle mit der jährlichen Messung der Vorgabe nach Artikel 31*a*, der Laufzeiten nach Artikel 32 und der Erreichbarkeit nach Artikel 33.[^56]
 
 <sup>2</sup> Sie erstattet der PostCom jährlich bis 31. März Bericht.
 
@@ -720,7 +864,7 @@ Sie legt einen allfälligen Nettokostenausgleich so fest, dass die folgenden Vor
 
 ###### Art. 57 Unabhängige Prüfung
 
-Die Post beauftragt ein staatlich beaufsichtigtes Revisionsunternehmen nach Artikel 7 des Revisionsaufsichtsgesetzes vom 16. Dezember 2005[^40], das zuhanden der PostCom prüft:
+Die Post beauftragt ein staatlich beaufsichtigtes Revisionsunternehmen nach Artikel 7 des Revisionsaufsichtsgesetzes vom 16. Dezember 2005[^57], das zuhanden der PostCom prüft:
 
 - a. die Berechnung der Nettokosten nach den Artikeln 49 und 50 und die Einhaltung der Vorgaben zum Nettokostenausgleich nach Artikel 51;
 - b. die Einhaltung der Vorgaben zum Rechnungswesen nach Artikel 52;
@@ -759,9 +903,10 @@ Die Post reicht der PostCom jährlich bis 31. März einen Bericht über die Einh
 - a. die Gebiete mit Hausservice zu bezeichnen;
 - b. die Entwicklung der Grundversorgung mit Postdiensten zu beschreiben;
 - c. Verluste von Postsendungen und Reklamationen zur Grundversorgung mit Postdiensten anzugeben;
-- d.[^41] die Gesamtzahl Häuser nach den Artikeln 31 Absätze 2 und 2<sup>bis</sup> und 83*a* ohne Hauszustellung anzugeben.
+- d.[^58] die Gesamtzahl Häuser nach den Artikeln 31 Absätze 2 und 2<sup>bis</sup> und 83*a* ohne Hauszustellung anzugeben;
+- e.[^59] über Vorfälle betreffend die Datensicherheit und den Datenschutz zu informieren.
 
-<sup>2</sup> Sie reicht der PostCom jährlich bis 31. März einen Bericht über die Einhaltung er Vorgaben zur Zustellung von abonnierten Tageszeitungen nach Artikel 31*a* ein. Die PostCom bestimmt anlässlich der Genehmigung der Messmethode nach Artikel 31*a* Absatz 5 die in der Berichterstattung auszuweisenden Angaben. Die Post hat den Bericht erstmals für das Berichtsjahr 2022 einzureichen.[^42]
+<sup>2</sup> Sie reicht der PostCom jährlich bis 31. März einen Bericht über die Einhaltung er Vorgaben zur Zustellung von abonnierten Tageszeitungen nach Artikel 31*a* ein. Die PostCom bestimmt anlässlich der Genehmigung der Messmethode nach Artikel 31*a* Absatz 5 die in der Berichterstattung auszuweisenden Angaben. Die Post hat den Bericht erstmals für das Berichtsjahr 2022 einzureichen.[^60]
 
 ###### Art. 61 Ermittlung der branchenüblichen Arbeitsbedingungen und Festlegung von Mindeststandards
 
@@ -809,7 +954,7 @@ Die Post reicht dem BAKOM jährlich bis 31. März einen Bericht über die Einhal
 
 ###### Art. 65 Ernennung
 
-<sup>1</sup> Die PostCom ernennt die Schlichtungsstelle für eine bestimmte Dauer. Sie kann eine öffentliche Ausschreibung durchführen. Diese untersteht nicht den Artikeln 32−39 der Verordnung vom 11. Dezember 1995[^43] über das öffentliche Beschaffungswesen.
+<sup>1</sup> Die PostCom ernennt die Schlichtungsstelle für eine bestimmte Dauer. Sie kann eine öffentliche Ausschreibung durchführen. Diese untersteht nicht den Artikeln 32−39 der Verordnung vom 11. Dezember 1995[^61] über das öffentliche Beschaffungswesen.
 
 <sup>2</sup> Sie muss die Ernennung der für die Schlichtungsstelle verantwortlichen natürlichen Personen genehmigen.
 
@@ -865,7 +1010,7 @@ Ein Schlichtungsbegehren ist nur zulässig, wenn:
 
 <sup>1</sup> Die Schlichtungsstelle kann die persönlichen Daten von Streitparteien bearbeiten, soweit dies für die Erfüllung ihrer Aufgabe nötig ist. Sie bewahrt diese Daten nach Abschluss des Schlichtungsverfahrens höchstens fünf Jahre lang auf.
 
-<sup>2</sup> Personen, die für die Schlichtungsstelle eine Aufgabe erfüllen, sind an das Amtsgeheimnis nach Artikel 320 des Strafgesetzbuches[^44] gebunden. Die PostCom kann die betreffende Person vom Amtsgeheimnis entbinden, soweit dies zur Streitschlichtung erforderlich ist.
+<sup>2</sup> Personen, die für die Schlichtungsstelle eine Aufgabe erfüllen, sind an das Amtsgeheimnis nach Artikel 320 des Strafgesetzbuches[^62] gebunden. Die PostCom kann die betreffende Person vom Amtsgeheimnis entbinden, soweit dies zur Streitschlichtung erforderlich ist.
 
 <sup>3</sup> Die Schlichtungsstelle kann ihre Schlichtungsvorschläge in anonymisierter Form veröffentlichen.
 
@@ -950,7 +1095,7 @@ Die PostCom erhebt für ihre Tätigkeit Gebühren, insbesondere für:
 
 <sup>3</sup> Die PostCom erlässt unter Vorbehalt der Genehmigung durch das UVEK ein Gebührenreglement. Darin regelt sie auch die Behandlungs- und Verfahrensgebühren nach Artikel 71.
 
-<sup>4</sup> Im Übrigen gelten die Bestimmungen der Allgemeinen Gebührenverordnung vom 8. September 2004[^45].
+<sup>4</sup> Im Übrigen gelten die Bestimmungen der Allgemeinen Gebührenverordnung vom 8. September 2004[^63].
 
 ###### Art. 78 Aufsichtsabgaben
 
@@ -970,7 +1115,7 @@ Die PostCom erhebt für ihre Tätigkeit Gebühren, insbesondere für:
 
 <sup>2</sup> Sind die Anbieterinnen mit der Schlussrechnung nicht einverstanden, so erlässt die PostCom eine Verfügung.
 
-<sup>3</sup> Fälligkeit, Stundung und Verjährung richten sich nach den Bestimmungen der Allgemeinen Gebührenverordnung vom 8. September 2004[^46].
+<sup>3</sup> Fälligkeit, Stundung und Verjährung richten sich nach den Bestimmungen der Allgemeinen Gebührenverordnung vom 8. September 2004[^64].
 
 # 9. Kapitel: Internationales
 
@@ -990,11 +1135,11 @@ Die Aufhebung und die Änderung bisherigen Rechts werden in Anhang 2 geregelt.
 
 ###### Art. 83 Übergangsbestimmungen
 
-<sup>1</sup> Bis zum Zeitpunkt der Umwandlung nach Artikel 13 Absatz 2 POG gelten die Vorschriften dieser Verordnung für die Schweizerische Post nach dem Postorganisationsgesetz vom 30. April 1997[^47].
+<sup>1</sup> Bis zum Zeitpunkt der Umwandlung nach Artikel 13 Absatz 2 POG gelten die Vorschriften dieser Verordnung für die Schweizerische Post nach dem Postorganisationsgesetz vom 30. April 1997[^65].
 
 <sup>2</sup> Anbieterinnen nach Artikel 3 Absatz 1 und 8 Absatz 1 dieser Verordnung haben sich innerhalb von zwei Monaten nach Inkrafttreten dieser Verordnung bei der PostCom zu melden. Dies gilt auch für Anbieterinnen, die über eine Konzession nach bisherigem Recht verfügen oder nach bisherigem Recht gemeldet sind.
 
-<sup>3</sup> Ein Gesuch um Aufhebung einer gestützt auf Artikel 5 des Postgesetzes vom 30. April 1997[^48] erteilten Konzession ist innerhalb von sechs Monaten nach Inkrafttreten dieser Verordnung beim UVEK einzureichen. Das Gesuch wird kostenlos behandelt.
+<sup>3</sup> Ein Gesuch um Aufhebung einer gestützt auf Artikel 5 des Postgesetzes vom 30. April 1997[^66] erteilten Konzession ist innerhalb von sechs Monaten nach Inkrafttreten dieser Verordnung beim UVEK einzureichen. Das Gesuch wird kostenlos behandelt.
 
 <sup>4</sup> Gesuche um Gewährung einer Ermässigung für die Zustellung von Zeitungen und Zeitschriften nach Artikel 36 werden für das Jahr 2012 auf der Grundlage des bisherigen Rechts und der bisherigen Preise beurteilt.
 
@@ -1002,11 +1147,11 @@ Die Aufhebung und die Änderung bisherigen Rechts werden in Anhang 2 geregelt.
 
 <sup>6</sup> Die PostCom richtet innerhalb von 15 Monaten nach Inkrafttreten dieser Verordnung eine Schlichtungsstelle ein oder beauftragt Dritte damit.
 
-###### Art. 83a[^49] Übergangsbestimmung zur Änderung vom 18. September 2020
+###### Art. 83a[^67] Übergangsbestimmung zur Änderung vom 18. September 2020
 
-Für Ersatzlösungen nach Artikel 31 Absatz 3, die vor Inkrafttreten der Änderung vom 18. September 2020 dieser Verordnung in Anwendung von Artikel 31 in der Fassung vom 29. August 2012[^50] getroffen wurden, gilt in Bezug auf die Pflicht der Post zur Hauszustellung das bisherige Recht.
+Für Ersatzlösungen nach Artikel 31 Absatz 3, die vor Inkrafttreten der Änderung vom 18. September 2020 dieser Verordnung in Anwendung von Artikel 31 in der Fassung vom 29. August 2012[^68] getroffen wurden, gilt in Bezug auf die Pflicht der Post zur Hauszustellung das bisherige Recht.
 
-###### Art. 83b[^51] Übergangsbestimmung zur Änderung vom 13. Oktober 2021
+###### Art. 83b[^69] Übergangsbestimmung zur Änderung vom 13. Oktober 2021
 
 Für das Jahr 2020 ist von den Anspruchsberechtigten keine Selbstdeklaration nach Artikel 37 Absatz 3 einzureichen.
 
@@ -1042,66 +1187,84 @@ I
 
 Folgende Verordnungen werden aufgehoben:
 
-- 1. Postverordnung vom 26. November 2003[^52]
-- 2. Verordnung des UVEK vom 18. März 1998[^53] zur Postverordnung
+- 1. Postverordnung vom 26. November 2003[^70]
+- 2. Verordnung des UVEK vom 18. März 1998[^71] zur Postverordnung
 
 II
 
 Die nachstehenden Verordnungen werden wie folgt geändert:
 
-…[^54]
+…[^72]
 
 [^1]: SR 783.0
 [^2]: SR 783.1
-[^3]: Die Berichtigung vom 28. Juli 2015 betrifft nur den französischen Text (AS 2015 2521).
-[^4]: Die Berichtigung vom 28. Juli 2015 betrifft nur den französischen Text (AS 2015 2521).
-[^5]: Die Berichtigung vom 28. Juli 2015 betrifft nur den französischen Text (AS 2015 2521).
-[^6]: Fassung gemäss Ziff. I der V vom 18. Sept. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 4125).
-[^7]: Die Berichtigung vom 28. Juli 2015 betrifft nur den französischen Text (AS 2015 2521).
-[^8]: Fassung gemäss Ziff. I der V vom 18. Sept. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 4125).
-[^9]: Fassung gemäss Ziff. I der V vom 18. Sept. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 4125).
-[^10]: Eingefügt durch Ziff. I der V vom 18. Sept. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 4125).
-[^11]: Fassung gemäss Ziff. I der V vom 18. Sept. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 4125).
-[^12]: Eingefügt durch Ziff. I der V vom 18. Sept. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 4125).
+[^3]: Eingefügt durch Ziff. I der V vom 19. Dez. 2025, in Kraft seit 1. April 2026 (AS 2026 3).
+[^4]: Eingefügt durch Ziff. I der V vom 19. Dez. 2025, in Kraft seit 1. April 2026 (AS 2026 3).
+[^5]: Eingefügt durch Ziff. I der V vom 19. Dez. 2025, in Kraft seit 1. April 2026 (AS 2026 3).
+[^6]: Eingefügt durch Ziff. I der V vom 19. Dez. 2025, in Kraft seit 1. April 2026 (AS 2026 3).
+[^7]: Eingefügt durch Ziff. I der V vom 19. Dez. 2025, in Kraft seit 1. April 2026 (AS 2026 3).
+[^8]: Eingefügt durch Ziff. I der V vom 19. Dez. 2025, in Kraft seit 1. April 2026 (AS 2026 3).
+[^9]: Eingefügt durch Ziff. I der V vom 19. Dez. 2025, in Kraft seit 1. April 2026 (AS 2026 3).
+[^10]: Die Berichtigung vom 28. Juli 2015 betrifft nur den französischen Text (AS 2015 2521).
+[^11]: Die Berichtigung vom 28. Juli 2015 betrifft nur den französischen Text (AS 2015 2521).
+[^12]: Die Berichtigung vom 28. Juli 2015 betrifft nur den französischen Text (AS 2015 2521).
 [^13]: Fassung gemäss Ziff. I der V vom 18. Sept. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 4125).
-[^14]: Eingefügt durch Ziff. I der V vom 18. Sept. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 4125).
+[^14]: Die Berichtigung vom 28. Juli 2015 betrifft nur den französischen Text (AS 2015 2521).
 [^15]: Fassung gemäss Ziff. I der V vom 18. Sept. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 4125).
-[^16]: Fassung gemäss Ziff. I der V vom 18. Sept. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 4125).
+[^16]: Eingefügt durch Ziff. I der V vom 19. Dez. 2025, in Kraft seit 1. April 2026 (AS 2026 3).
 [^17]: Fassung gemäss Ziff. I der V vom 18. Sept. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 4125).
-[^18]: AS 2012 5009
-[^19]: Eingefügt durch Ziff. I der V vom 18. Sept. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 4125).
+[^18]: Eingefügt durch Ziff. I der V vom 18. Sept. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 4125).
+[^19]: Fassung gemäss Ziff. I der V vom 18. Sept. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 4125).
 [^20]: Eingefügt durch Ziff. I der V vom 18. Sept. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 4125).
-[^21]: Fassung gemäss Ziff. I der V vom 13. Okt. 2021, in Kraft seit 1. Dez. 2021 (AS 2021 620).
-[^22]: Fassung gemäss Ziff. I der V vom 30. Nov. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 4675).
-[^23]: Eingefügt durch Ziff. I der V vom 30. Nov. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 4675).
-[^24]: Eingefügt durch Ziff. I der V vom 30. Nov. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 4675).
-[^25]: Eingefügt durch Ziff. I der V vom 30. Nov. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 4675).
-[^26]: Fassung gemäss Ziff. I der V vom 30. Nov. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 4675).
-[^27]: Fassung gemäss Ziff. I der V vom 30. Nov. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 4675).
-[^28]: Fassung gemäss Ziff. I der V vom 30. Nov. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 4675).
+[^21]: Fassung gemäss Ziff. I der V vom 18. Sept. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 4125).
+[^22]: Eingefügt durch Ziff. I der V vom 18. Sept. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 4125).
+[^23]: Fassung gemäss Ziff. I der V vom 18. Sept. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 4125).
+[^24]: Fassung gemäss Ziff. I der V vom 18. Sept. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 4125).
+[^25]: Fassung gemäss Ziff. I der V vom 18. Sept. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 4125).
+[^26]: AS 2012 5009
+[^27]: Eingefügt durch Ziff. I der V vom 18. Sept. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 4125).
+[^28]: Eingefügt durch Ziff. I der V vom 18. Sept. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 4125).
 [^29]: Fassung gemäss Ziff. I der V vom 13. Okt. 2021, in Kraft seit 1. Dez. 2021 (AS 2021 620).
-[^30]: Fassung gemäss Ziff. I der V vom 13. Okt. 2021, in Kraft seit 1. Dez. 2021 (AS 2021 620).
-[^31]: SR 616.1
-[^32]: Eingefügt durch Ziff. I der V vom 18. Sept. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 4125).
-[^33]: Fassung gemäss Ziff. I der V vom 30. Nov. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 4675).
+[^30]: Fassung gemäss Ziff. I der V vom 19. Dez. 2025, in Kraft seit 1. April 2026 (AS 2026 3).
+[^31]: Fassung gemäss Ziff. I der V vom 30. Nov. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 4675).
+[^32]: Eingefügt durch Ziff. I der V vom 30. Nov. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 4675).
+[^33]: Eingefügt durch Ziff. I der V vom 30. Nov. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 4675).
 [^34]: Eingefügt durch Ziff. I der V vom 30. Nov. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 4675).
-[^35]: Eingefügt durch Ziff. I der V vom 30. Nov. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 4675).
-[^36]: Eingefügt durch Ziff. I der V vom 30. Nov. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 4675).
-[^37]: Fassung gemäss Ziff. I der V vom 18. Sept. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 4125).
-[^38]: Weighted Average Cost of Capital
-[^39]: Fassung gemäss Ziff. I der V vom 18. Sept. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 4125).
-[^40]: SR 221.302
-[^41]: Fassung gemäss Ziff. I der V vom 18. Sept. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 4125).
-[^42]: Eingefügt durch Ziff. I der V vom 18. Sept. 2020 (AS 2020 4125). Fassung gemäss Ziff. I der V vom 13. Okt. 2021, in Kraft seit 1. Dez. 2021 (AS 2021 620).
-[^43]: SR 172.056.11
-[^44]: SR 311.0
-[^45]: SR 172.041.1
-[^46]: SR 172.041.1
-[^47]: [AS 1997 2465, 2000 2355 Anhang Ziff. 22, 2001 707 Art. 31 Ziff. 3, 2003 3385, 2007 4703. AS 2012 5043 Anhang Ziff. I]
-[^48]: [AS 1997 2452, 2003 4297]
-[^49]: Eingefügt durch Ziff. I der V vom 18. Sept. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 4125).
-[^50]: AS 2012 5009
-[^51]: Eingefügt durch Ziff. I der V vom 13. Okt. 2021, in Kraft seit 1. Dez. 2021 (AS 2021 620).
-[^52]: [AS 2003 4753; 2006 3, 4705 Ziff. II 78; 2007 5649; 2009 1665; 2011 5227 Ziff. I 7.1]
-[^53]: [AS 1998 1609]
-[^54]: Die Änderungen können unter AS 2012 5009 konsultiert werden.
+[^35]: Fassung gemäss Ziff. I der V vom 30. Nov. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 4675).
+[^36]: Fassung gemäss Ziff. I der V vom 30. Nov. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 4675).
+[^37]: Fassung gemäss Ziff. I der V vom 30. Nov. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 4675).
+[^38]: Eingefügt durch Ziff. I der V vom 19. Dez. 2025, in Kraft seit 1. April 2026 (AS 2026 3).
+[^39]: SR 272.1
+[^40]: SR 943.03
+[^41]: SR 780.11
+[^42]: SR 172.041.1
+[^43]: Fassung gemäss Ziff. I der V vom 13. Okt. 2021, in Kraft seit 1. Dez. 2021 (AS 2021 620).
+[^44]: Fassung gemäss Ziff. I der V vom 13. Okt. 2021, in Kraft seit 1. Dez. 2021 (AS 2021 620).
+[^45]: SR 616.1
+[^46]: Eingefügt durch Ziff. I der V vom 18. Sept. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 4125).
+[^47]: Fassung gemäss Ziff. I der V vom 30. Nov. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 4675).
+[^48]: Eingefügt durch Ziff. I der V vom 30. Nov. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 4675).
+[^49]: Eingefügt durch Ziff. I der V vom 19. Dez. 2025, in Kraft seit 1. April 2026 (AS 2026 3).
+[^50]: Eingefügt durch Ziff. I der V vom 30. Nov. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 4675).
+[^51]: Eingefügt durch Ziff. I der V vom 30. Nov. 2018, in Kraft seit 1. Jan. 2019 (AS 2018 4675).
+[^52]: Fassung gemäss Ziff. I der V vom 18. Sept. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 4125).
+[^53]: Fassung gemäss Ziff. I der V vom 19. Dez. 2025, in Kraft seit 1. April 2026 (AS 2026 3).
+[^54]: Eingefügt durch Ziff. I der V vom 19. Dez. 2025, in Kraft seit 1. April 2026 (AS 2026 3).
+[^55]: Weighted Average Cost of Capital
+[^56]: Fassung gemäss Ziff. I der V vom 18. Sept. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 4125).
+[^57]: SR 221.302
+[^58]: Fassung gemäss Ziff. I der V vom 18. Sept. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 4125).
+[^59]: Eingefügt durch Ziff. I der V vom 19. Dez. 2025, in Kraft seit 1. April 2026 (AS 2026 3).
+[^60]: Eingefügt durch Ziff. I der V vom 18. Sept. 2020 (AS 2020 4125). Fassung gemäss Ziff. I der V vom 13. Okt. 2021, in Kraft seit 1. Dez. 2021 (AS 2021 620).
+[^61]: SR 172.056.11
+[^62]: SR 311.0
+[^63]: SR 172.041.1
+[^64]: SR 172.041.1
+[^65]: [AS 1997 2465; 2000 2355 Anhang Ziff. 22; 2001 707 Art. 31 Ziff. 3; 2003 3385; 2007 4703. AS 2012 5043 Anhang Ziff. I]
+[^66]: [AS 1997 2452; 2003 4297]
+[^67]: Eingefügt durch Ziff. I der V vom 18. Sept. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 4125).
+[^68]: AS 2012 5009
+[^69]: Eingefügt durch Ziff. I der V vom 13. Okt. 2021, in Kraft seit 1. Dez. 2021 (AS 2021 620).
+[^70]: [AS 2003 4753; 2006 3, 4705 Ziff. II 78; 2007 5649; 2009 1665; 2011 5227 Ziff. I 7.1]
+[^71]: [AS 1998 1609]
+[^72]: Die Änderungen können unter AS 2012 5009 konsultiert werden.
