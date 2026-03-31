@@ -3,8 +3,8 @@ jurisdiction: "UR"
 number: "60.1111"
 title: "Kantonale Landwirtschaftsverordnung"
 lang: "de"
-version: "2019-01-01"
-source: "https://rechtsbuch.ur.ch/api/de/texts_of_law/60.1111/versions/751/show_as_json"
+version: "2026-04-01"
+source: "https://rechtsbuch.ur.ch/api/de/texts_of_law/60.1111/versions/1139/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18059"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Kantonale Landwirtschaftsverordnung
 
 (KLWV)
 
-Vom 24.05.2000 (Stand 01.01.2019)
+Vom 24.05.2000 (Stand 01.04.2026)
 
 Der Landrat des Kantons Uri,
 
@@ -35,17 +35,19 @@ beschliesst:
 
 <sup>1</sup> Diese Verordnung bezweckt, die Land- und Alpwirtschaft als Teil der urnerischen Volkswirtschaft zu stärken, günstige Rahmenbedingungen für ihre nachhaltige Entwicklung sicherzustellen und eine leistungsfähige, markt- und umweltgerechte Bewirtschaftung, insbesondere durch eigenständige Familienbetriebe, zu fördern.
 
-<sup>2</sup> Der Kanton trägt beim Vollzug dieser Verordnung den Anforderungen der Raumplanung, des Umwelt-, Natur- und Landschaftsschutzes sowie des Tierschutzes Rechnung. Die Massnahmen sind mit den Instrumenten der Regionalpolitik abzustimmen.
+<sup>2</sup> Der Kanton trägt beim Vollzug dieser Verordnung den Anforderungen der Raumplanung, des Umwelt- und Klimaschutzes, des Natur- und Landschaftsschutzes sowie des Tierschutzes Rechnung. Die Massnahmen sind mit den Instrumenten der Regionalpolitik abzustimmen. \*
 
 ###### Artikel 3 Aufgaben der Landwirtschaft
 
-<sup>1</sup> Die Landwirtschaft hat neben der Produktion von gesunden Nahrungsmitteln einen Beitrag zur dezentralen Besiedlung, zur Erhaltung der natürlichen Lebensgrundlagen und zur Pflege der Kulturlandschaft zu leisten.
+<sup>1</sup> Die Landwirtschaft hat durch eine nachhaltige und auf den Markt ausgerichtete Produktion einen wesentlichen Beitrag zu leisten, zur sicheren Versorgung der Bevölkerung mit gesunden Nahrungsmitteln (Produktionsauftrag), zur Erhaltung der natürlichen Lebensgrundlagen (Boden, Wasser, Luft, Biodiversität), zur Pflege der Kulturlandschaft (Pflegeauftrag), zur dezentralen Besiedlung (Besiedlungsauftrag) und zur Gewährleistung des Tierwohls. \*
 
 ###### Artikel 4 Art der Förderung
 
 <sup>1</sup> Die Förderung der Landwirtschaft geschieht dadurch, dass der Kanton Finanzhilfen und Abgeltungen gewährt, aber auch, indem er Projekte anregt und begleitet, Beratungen gewährt, auf eine Zusammenarbeit mit verwandten Wirtschaftsbereichen hinwirkt oder in anderer Weise im Interesse der Landwirtschaft wirkt.
 
-<sup>2</sup> Die Massnahmen des Kantons setzen eine zumutbare Selbsthilfe sowie Eigeninitiative und Eigenverantwortung voraus.
+<sup>2</sup> Die Förderung des Kantons erfolgt eigenständig oder im Rahmen der gemeinsam mit dem Bund finanzierten Direktzahlungsprogramme und Strukturverbesserungen. \*
+
+<sup>3</sup> Die eigenständige Förderung des Kantons setzt eine zumutbare Selbsthilfe sowie Eigeninitiative und Eigenverantwortung voraus. Die gemeinsam mit dem Bund finanzierte Förderung richtet sich nach den Vorgaben des Bundes. \*
 
 # 2 Organisation und Zuständigkeiten
 
@@ -84,7 +86,7 @@ beschliesst:
 
 <sup>2</sup> … \*
 
-<sup>3</sup> Sie berät den Regierungsrat in Landwirtschaftsfragen, insbesondere im Zusammenhang mit dem Strukturleitbild.
+<sup>3</sup> Sie berät den Regierungsrat in Landwirtschaftsfragen, insbesondere in Zusammenhang mit dem Strukturleitbild und dem Vollzug der Strukturverbesserungen und der Betriebshilfe. \*
 
 ###### Artikel 10 Mitwirkung der Korporationen, Dritter und anderer Kantone
 
@@ -94,9 +96,9 @@ beschliesst:
 
 # 3 Produktion, Qualität und Absatz
 
-###### Artikel 11 Beiträge an innovative Projekte
+###### Artikel 11 Beiträge an Projekte \*
 
-<sup>1</sup> Der Regierungsrat kann im Rahmen der bewilligten Kredite an innovative Projekte befristete Beiträge leisten. Namentlich können nachhaltige Vorhaben für Anbau, Herstellung und Vermarktung innovativer Produkte sowie besonders umwelt- und tiergerechte Bewirtschaftungsmethoden gefördert werden. Er kann Erwerbskombinationen sowie Projekte mit der Zielsetzung, neue Wege einer multifunktionalen Landwirtschaft zu finden, fördern.
+<sup>1</sup> Der Kanton kann im Rahmen der bewilligten Kredite an Projekte befristete Beiträge leisten. Namentlich können nachhaltige Vorhaben für Anbau, Herstellung und Vermarktung von Produkten mit hoher Wertschöpfung sowie besonders umwelt- und tiergerechte Bewirtschaftungsmethoden gefördert werden. Er kann Erwerbskombinationen sowie Projekte mit der Zielsetzung, neue Wege einer multifunktionalen Landwirtschaft zu finden, fördern. \*
 
 ###### Artikel 12 Tierzucht
 
@@ -113,6 +115,12 @@ beschliesst:
 <sup>2</sup> Der Kanton kann Hilfsaktionen unterstützen oder durchführen, sofern die stark betroffenen Landwirtschaftsbetriebe als Folge von Trockenheit, Schädlingsbefall oder anderer natürlicher Einflüsse oder Ereignisse unter ausserordentlichem Futtermangel leiden; ausgenommen sind versicherbare Schäden.
 
 <sup>3</sup> Der Kanton unterhält eine Fachstelle für Pflanzenschutz.
+
+###### Artikel 13a \* Herdenschutz
+
+<sup>1</sup> Der Kanton unterstützt Massnahmen im Herdenschutz und im Herdenschutzhundewesen.
+
+<sup>2</sup> Die Unterstützung erfolgt durch Beiträge im Rahmen der Jagdverordnung oder darüber hinaus im Rahmen der bewilligten Kredite.
 
 ###### Artikel 14 Duldungspflicht
 
@@ -132,13 +140,19 @@ beschliesst:
 
 <sup>2</sup> Der Kanton kann weitere Massnahmen zur Absatzförderung unterstützen.
 
-# 3a Erhalt und Förderung der Biodiversität und der Landschaftsqualität \*
+# 3a Biodiversität, Landschaftsqualität, Natürliche Ressourcen und Klima \*
 
-###### Artikel 16a \* Biodiversität und Landschaftsqualität
+###### Artikel 16a \* Unterstützung von Massnahmen und Projekten \*
 
-<sup>1</sup> Der Kanton unterstützt Massnahmen zum Erhalt und zur Förderung der Biodiversität und der Landschaftsqualität. Dazu beteiligt er sich insbesondere mit Beiträgen im Rahmen der Direktzahlungsverordnung (DZV, SR 910.13).
+<sup>1</sup> Der Kanton unterstützt Massnahmen und Projekte in folgenden Bereichen: \*
 
-<sup>2</sup> Der Regierungsrat bestimmt die Einzelheiten in einem Reglement.
+- a) \* Erhalt und Förderung der regionalen Biodiversität und der Landschaftsqualität
+- b) \* nachhaltige Nutzung der natürlichen Ressourcen und Steigerung der Ressourceneffizienz
+- c) \* Reduktion der Klimawirkung der Landwirtschaft und Anpassung der Landwirtschaft an den Klimawandel
+
+<sup>2</sup> Die Unterstützung erfolgt durch Beiträge im Rahmen der Direktzahlungsverordnung oder darüber hinaus im Rahmen der bewilligten Kredite. \*
+
+<sup>3</sup> Der Regierungsrat bestimmt die Einzelheiten in einem Reglement. \*
 
 # 4 Investitionshilfe (Strukturverbesserungsmassnahmen)
 
@@ -150,16 +164,30 @@ beschliesst:
 
 ###### Artikel 18 Gegenstand und Art der Investitionshilfe
 
-<sup>1</sup> Gegenstand der Investitionshilfe sind Massnahmen, die zur Verbesserung der landwirtschaftlichen Strukturen beitragen, namentlich bei:
-
-- a) Ökonomiegebäuden
-- b) Alpgebäuden
-- c) Erschliessungsanlagen, wie Wege und Seilbahnen
-- d) Wasserversorgungen
-- e) Gesamtmeliorationen und Landumlegungen
-- f) Wohnbauten
+<sup>1</sup> Gegenstand der Investitionshilfe sind Massnahmen, die zur Verbesserung der landwirtschaftlichen Strukturen beitragen. Die Investitionshilfen werden in Form von nicht rückzahlbaren Beiträgen und von Investitionskrediten ausgerichtet. \*
 
 <sup>2</sup> … \*
+
+<sup>3</sup> Investitionshilfen werden gewährt für folgende Strukturverbesserungen im Tiefbau: \*
+
+- a) Meliorationen
+- b) der Landwirtschaft dienende Transport- und Erschliessungsinfrastrukturen
+- c) Anlagen und Massnahmen im Bereich des Bodens und des Wasserhaushalts
+- d) Basisinfrastrukturen im ländlichen Raum
+
+<sup>4</sup> Investitionshilfen werden gewährt für folgende Strukturverbesserungen im Hochbau: \*
+
+- a) Bauten und Anlagen für die Verarbeitung, Lagerung oder Vermarktung regionaler landwirtschaftlicher Produkte
+- b) landwirtschaftliche Ökonomie- und Wohngebäude und Anlagen
+- c) Diversifizierung der Tätigkeit im landwirtschaftsnahen Bereich
+
+<sup>5</sup> Investitionshilfen werden gewährt für folgende zusätzliche Strukturverbesserungsmassnahmen: \*
+
+- a) Massnahmen zur Förderung der Tiergesundheit und einer besonders umwelt- und tierfreundlichen Produktion
+- b) Massnahmen zur Förderung der überbetrieblichen Zusammenarbeit
+- c) Massnahmen zur Förderung des Erwerbs landwirtschaftlicher Betriebe und Grundstücke
+
+<sup>6</sup> Investitionshilfen werden gewährt für Projekte zur regionalen Entwicklung (PRE). \*
 
 ###### Artikel 19 Investitionshilfe mit Bundesbeteiligung
 
@@ -172,11 +200,11 @@ beschliesst:
 <sup>1</sup> Der Kanton kann Investitionshilfen auch ohne Bundesbeteiligung leisten, sofern:
 
 - a) das zu unterstützende Projekt dem Strukturleitbild entspricht und wirtschaftlich konzipiert ist
-- b) die Massnahme notwendig ist, um einen oder mehrere gut strukturierte Land- oder Alpwirtschaftsbetriebe zu erhalten
+- b) \* die Massnahme notwendig ist, um einen oder mehrere gut strukturierte Land- oder Alpwirtschaftsbetriebe zu erhalten oder um die Umwelt- und Klimawirkung der Land- und Alpwirtschaft zu reduzieren
 - c) die Bauherrschaft durch die Massnahme ausserordentlich belastet wird
 - d) die Bauherrschaft sich angemessen an den Kosten beteiligt
 
-<sup>2</sup> Die entscheidende Instanz kann geeignete Bedingungen und Auflagen verfügen. \*
+<sup>2</sup> Die zuständige Instanz kann geeignete Bedingungen und Auflagen verfügen. \*
 
 ###### Artikel 21 Bodenverbesserungsgenossenschaften und Güterzusammenlegungen
 
@@ -192,11 +220,11 @@ beschliesst:
 
 ###### Artikel 22a \* Form und Höhe
 
-<sup>1</sup> Der Regierungsrat schliesst mit dem Bund Programmvereinbarungen ab.
+<sup>1</sup> Der Regierungsrat kann mit dem Bund Programmvereinbarungen abschliessen. \*
 
 <sup>2</sup> Der Kanton unterstützt Strukturverbesserungs- und Betriebshilfemassnahmen, indem er betroffenen Gemeinden oder Personen Beiträge oder Darlehen gewährt.
 
-<sup>3</sup> Die Höhe der Finanzhilfe richtet sich bei Investitionshilfen nach der Wirksamkeit der Massnahmen im Interesse der Strukturverbesserung und nach der wirtschaftlichen Situation der Bauherrschaft. Bei Betriebshilfen sind die Verhältnisse im Einzelfall und das öffentliche Interesse an der Massnahme entscheidend.
+<sup>3</sup> Die Höhe der Finanzhilfen richtet sich nach der Wirksamkeit der Massnahmen im Interesse der Strukturverbesserung und nach der wirtschaftlichen Situation der Bauherrschaft. Bei Betriebshilfen sind die Verhältnisse im Einzelfall und das öffentliche Interesse an der Massnahme entscheidend. \*
 
 ###### Artikel 22b \* Zuständigkeit
 
@@ -208,7 +236,7 @@ beschliesst:
 
 ###### Artikel 23 Berufsbildung
 
-<sup>1</sup> Die Berufsbildung richtet sich nach der Verordnung über die landwirtschaftliche Ausbildung (RB 60.1121).
+<sup>1</sup> Die Berufsbildung richtet sich nach dem Bundesrecht. \*
 
 ###### Artikel 24 Beratung und Weiterbildung
 
@@ -313,23 +341,87 @@ AB 02.06.2000
 | 19.11.2014 | 01.01.2014 | Titel 3a | geändert | AB 28.11.2014 |
 | 19.11.2014 | 01.01.2014 | Artikel 16a | totalrevidiert | AB 28.11.2014 |
 | 14.11.2018 | 01.01.2019 | Artikel 25a | eingefügt | AB 23.11.2018 |
+| 12.11.2025 | 01.04.2026 | Artikel 2 Abs. 2 | geändert | 2026-06 |
+| 12.11.2025 | 01.04.2026 | Artikel 3 Abs. 1 | geändert | 2026-06 |
+| 12.11.2025 | 01.04.2026 | Artikel 4 Abs. 2 | geändert | 2026-06 |
+| 12.11.2025 | 01.04.2026 | Artikel 4 Abs. 3 | eingefügt | 2026-06 |
+| 12.11.2025 | 01.04.2026 | Artikel 9 Abs. 3 | geändert | 2026-06 |
+| 12.11.2025 | 01.04.2026 | Artikel 11 | Titel geändert | 2026-06 |
+| 12.11.2025 | 01.04.2026 | Artikel 11 Abs. 1 | geändert | 2026-06 |
+| 12.11.2025 | 01.04.2026 | Artikel 13a | eingefügt | 2026-06 |
+| 12.11.2025 | 01.04.2026 | Titel 3a | geändert | 2026-06 |
+| 12.11.2025 | 01.04.2026 | Artikel 16a | Titel geändert | 2026-06 |
+| 12.11.2025 | 01.04.2026 | Artikel 16a Abs. 1 | geändert | 2026-06 |
+| 12.11.2025 | 01.04.2026 | Artikel 16a Abs. 1, a) | eingefügt | 2026-06 |
+| 12.11.2025 | 01.04.2026 | Artikel 16a Abs. 1, b) | eingefügt | 2026-06 |
+| 12.11.2025 | 01.04.2026 | Artikel 16a Abs. 1, c) | eingefügt | 2026-06 |
+| 12.11.2025 | 01.04.2026 | Artikel 16a Abs. 2 | geändert | 2026-06 |
+| 12.11.2025 | 01.04.2026 | Artikel 16a Abs. 3 | eingefügt | 2026-06 |
+| 12.11.2025 | 01.04.2026 | Artikel 18 Abs. 1 | geändert | 2026-06 |
+| 12.11.2025 | 01.04.2026 | Artikel 18 Abs. 1, a) | aufgehoben | 2026-06 |
+| 12.11.2025 | 01.04.2026 | Artikel 18 Abs. 1, b) | aufgehoben | 2026-06 |
+| 12.11.2025 | 01.04.2026 | Artikel 18 Abs. 1, c) | aufgehoben | 2026-06 |
+| 12.11.2025 | 01.04.2026 | Artikel 18 Abs. 1, d) | aufgehoben | 2026-06 |
+| 12.11.2025 | 01.04.2026 | Artikel 18 Abs. 1, e) | aufgehoben | 2026-06 |
+| 12.11.2025 | 01.04.2026 | Artikel 18 Abs. 1, f) | aufgehoben | 2026-06 |
+| 12.11.2025 | 01.04.2026 | Artikel 18 Abs. 3 | eingefügt | 2026-06 |
+| 12.11.2025 | 01.04.2026 | Artikel 18 Abs. 4 | eingefügt | 2026-06 |
+| 12.11.2025 | 01.04.2026 | Artikel 18 Abs. 5 | eingefügt | 2026-06 |
+| 12.11.2025 | 01.04.2026 | Artikel 18 Abs. 6 | eingefügt | 2026-06 |
+| 12.11.2025 | 01.04.2026 | Artikel 20 Abs. 1, b) | geändert | 2026-06 |
+| 12.11.2025 | 01.04.2026 | Artikel 20 Abs. 2 | geändert | 2026-06 |
+| 12.11.2025 | 01.04.2026 | Artikel 22a Abs. 1 | geändert | 2026-06 |
+| 12.11.2025 | 01.04.2026 | Artikel 22a Abs. 3 | geändert | 2026-06 |
+| 12.11.2025 | 01.04.2026 | Artikel 23 Abs. 1 | geändert | 2026-06 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | CRS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 24.05.2000 | 01.10.2000 | Erstfassung | AB 02.06.2000 |
+| Artikel 2 Abs. 2 | 12.11.2025 | 01.04.2026 | geändert | 2026-06 |
+| Artikel 3 Abs. 1 | 12.11.2025 | 01.04.2026 | geändert | 2026-06 |
+| Artikel 4 Abs. 2 | 12.11.2025 | 01.04.2026 | geändert | 2026-06 |
+| Artikel 4 Abs. 3 | 12.11.2025 | 01.04.2026 | eingefügt | 2026-06 |
 | Artikel 6 Abs. 3 | 19.11.2014 | 01.01.2014 | eingefügt | AB 28.11.2014 |
 | Artikel 9 Abs. 2 | 24.09.2007 | 01.01.2008 | aufgehoben | AB 05.10.2007 |
+| Artikel 9 Abs. 3 | 12.11.2025 | 01.04.2026 | geändert | 2026-06 |
+| Artikel 11 | 12.11.2025 | 01.04.2026 | Titel geändert | 2026-06 |
+| Artikel 11 Abs. 1 | 12.11.2025 | 01.04.2026 | geändert | 2026-06 |
 | Artikel 12 Abs. 1 | 24.09.2007 | 01.01.2008 | aufgehoben | AB 05.10.2007 |
+| Artikel 13a | 12.11.2025 | 01.04.2026 | eingefügt | 2026-06 |
 | Titel 3a | 19.11.2014 | 01.01.2014 | geändert | AB 28.11.2014 |
+| Titel 3a | 12.11.2025 | 01.04.2026 | geändert | 2026-06 |
 | Artikel 16a | 19.11.2014 | 01.01.2014 | totalrevidiert | AB 28.11.2014 |
+| Artikel 16a | 12.11.2025 | 01.04.2026 | Titel geändert | 2026-06 |
+| Artikel 16a Abs. 1 | 12.11.2025 | 01.04.2026 | geändert | 2026-06 |
+| Artikel 16a Abs. 1, a) | 12.11.2025 | 01.04.2026 | eingefügt | 2026-06 |
+| Artikel 16a Abs. 1, b) | 12.11.2025 | 01.04.2026 | eingefügt | 2026-06 |
+| Artikel 16a Abs. 1, c) | 12.11.2025 | 01.04.2026 | eingefügt | 2026-06 |
+| Artikel 16a Abs. 2 | 12.11.2025 | 01.04.2026 | geändert | 2026-06 |
+| Artikel 16a Abs. 3 | 12.11.2025 | 01.04.2026 | eingefügt | 2026-06 |
+| Artikel 18 Abs. 1 | 12.11.2025 | 01.04.2026 | geändert | 2026-06 |
+| Artikel 18 Abs. 1, a) | 12.11.2025 | 01.04.2026 | aufgehoben | 2026-06 |
+| Artikel 18 Abs. 1, b) | 12.11.2025 | 01.04.2026 | aufgehoben | 2026-06 |
+| Artikel 18 Abs. 1, c) | 12.11.2025 | 01.04.2026 | aufgehoben | 2026-06 |
+| Artikel 18 Abs. 1, d) | 12.11.2025 | 01.04.2026 | aufgehoben | 2026-06 |
+| Artikel 18 Abs. 1, e) | 12.11.2025 | 01.04.2026 | aufgehoben | 2026-06 |
+| Artikel 18 Abs. 1, f) | 12.11.2025 | 01.04.2026 | aufgehoben | 2026-06 |
 | Artikel 18 Abs. 2 | 24.09.2007 | 01.01.2008 | aufgehoben | AB 05.10.2007 |
+| Artikel 18 Abs. 3 | 12.11.2025 | 01.04.2026 | eingefügt | 2026-06 |
+| Artikel 18 Abs. 4 | 12.11.2025 | 01.04.2026 | eingefügt | 2026-06 |
+| Artikel 18 Abs. 5 | 12.11.2025 | 01.04.2026 | eingefügt | 2026-06 |
+| Artikel 18 Abs. 6 | 12.11.2025 | 01.04.2026 | eingefügt | 2026-06 |
 | Artikel 19 Abs. 1 | 24.09.2007 | 01.01.2008 | geändert | AB 05.10.2007 |
+| Artikel 20 Abs. 1, b) | 12.11.2025 | 01.04.2026 | geändert | 2026-06 |
 | Artikel 20 Abs. 2 | 24.09.2007 | 01.01.2008 | geändert | AB 05.10.2007 |
+| Artikel 20 Abs. 2 | 12.11.2025 | 01.04.2026 | geändert | 2026-06 |
 | Titel 5a | 24.09.2007 | 01.01.2008 | eingefügt | AB 05.10.2007 |
 | Artikel 22a | 24.09.2007 | 01.01.2008 | eingefügt | AB 05.10.2007 |
+| Artikel 22a Abs. 1 | 12.11.2025 | 01.04.2026 | geändert | 2026-06 |
+| Artikel 22a Abs. 3 | 12.11.2025 | 01.04.2026 | geändert | 2026-06 |
 | Artikel 22b | 24.09.2007 | 01.01.2008 | eingefügt | AB 05.10.2007 |
+| Artikel 23 Abs. 1 | 12.11.2025 | 01.04.2026 | geändert | 2026-06 |
 | Artikel 25a | 14.11.2018 | 01.01.2019 | eingefügt | AB 23.11.2018 |
 
 [^1]: Volkswirtschaftsdirektion; siehe Organisationsreglement (RB 2.3322).
