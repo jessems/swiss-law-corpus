@@ -3,8 +3,8 @@ jurisdiction: "AI"
 number: "800.011"
 title: "Standeskommissionsbeschluss über die Pflegefinanzierung"
 lang: "de"
-version: "2024-07-01"
-source: "https://www.lexfind.ch/tolv/245199/de"
+version: "2026-04-01"
+source: "https://www.lexfind.ch/tolv/259695/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1520"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ Kanton Appenzell Innerrhoden
 Standeskommissionsbeschluss über die
 Pflegefinanzierung *
 (StKB Pflegefinanzierung)
-vom 30. November 2010 (Stand 1. Juli 2024)
+vom 30. November 2010 (Stand 1. April 2026)
 Die Standeskommission des Kantons Appenzell I. Rh.,
 gestützt auf Art. 38b Abs. 1 des Gesundheitsgesetzes vom 26. April 1998
 sowie Art. 12b bis e der Verordnung zum Gesundheitsgesetz vom 27. März
@@ -125,10 +125,12 @@ Kosten für Pflegeleistungen und Leistungen der Akut- und Übergangspflege;
 
 Kanton Appenzell Innerrhoden
 b)
+c) *
 
 800.011
 
 Kosten für nicht-pflegerische Spitex-Leistungen.
+Kosten für Pflegeleistungen, die von pflegenden Angehörigen erbracht werden.
 
 Art. 6
 
@@ -158,24 +160,39 @@ Leistungserbringer der Pflege und Hilfe zu Hause sind Spitex-Organisationen und 
 Krankenpflegeversicherung zugelassen sind.
 1
 
-Für Leistungserbringer, die dem Gesundheitsamt jährlich eine anerkannte
-standardisierte Kostenrechnung nach den Richtlinien des Spitex-Verbands
-Schweiz ("Spitex-Finanzmanual, Handbuch zum standardisierten Rechnungswesen für Spitex-Organisationen") einreichen, richten sich die Restkostenfinanzierung nach Anhang A-1a, für die übrigen nach Anhang A-1b.
 2
+
+Die Restkostenfinanzierung richtet sich: *
+
+a) *
+
+b) *
+
+nach Anhang A-1a für Leistungen der Leistungserbringer, die dem
+Gesundheitsamt jährlich eine anerkannte standardisierte Kostenrechnung nach den Richtlinien des Spitex-Verbands Schweiz ("SpitexFinanzmanual, Handbuch zum standardisierten Rechnungswesen für
+Spitex-Organisationen") einreichen, soweit die Leistungen nicht durch
+pflegende Angehörige erbracht werden;
+nach Anhang A-1b für die übrigen Leistungen.
 
 Die Kostenrechnung ist dem Gesundheitsamt bis spätestens am 30. April
 des Folgejahres einzureichen.
 3
 
+3
+
+800.011
+
+Kanton Appenzell Innerrhoden
+
 IV. Schlussbestimmung
 Art. 7
 1
 
+4
+
 Inkrafttreten
 
 Dieser Beschluss tritt am 1. Januar 2011 in Kraft.
-
-3
 
 800.011
 
@@ -392,7 +409,47 @@ Inhalt geändert
 
 2024-14
 
-4
+17.03.2026
+
+01.04.2026
+
+Art. 5 Abs. 2, c)
+
+eingefügt
+
+2026-9
+
+17.03.2026
+
+01.04.2026
+
+Art. 6a Abs. 2
+
+geändert
+
+2026-9
+
+17.03.2026
+
+01.04.2026
+
+Art. 6a Abs. 2, a)
+
+eingefügt
+
+2026-9
+
+17.03.2026
+
+01.04.2026
+
+Art. 6a Abs. 2, b)
+
+eingefügt
+
+2026-9
+
+5
 
 800.011
 
@@ -539,6 +596,16 @@ aufgehoben
 
 2019-48
 
+Art. 5 Abs. 2, c)
+
+17.03.2026
+
+01.04.2026
+
+eingefügt
+
+2026-9
+
 Art. 6a
 
 18.06.2024
@@ -548,6 +615,36 @@ Art. 6a
 eingefügt
 
 2024-14
+
+Art. 6a Abs. 2
+
+17.03.2026
+
+01.04.2026
+
+geändert
+
+2026-9
+
+Art. 6a Abs. 2, a)
+
+17.03.2026
+
+01.04.2026
+
+eingefügt
+
+2026-9
+
+Art. 6a Abs. 2, b)
+
+17.03.2026
+
+01.04.2026
+
+eingefügt
+
+2026-9
 
 Anhang 1
 
@@ -609,7 +706,7 @@ Inhalt geändert
 
 2024-14
 
-5
+6
 
 800.011-A1
 
