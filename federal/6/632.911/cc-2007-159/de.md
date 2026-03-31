@@ -4,8 +4,8 @@ sr: "632.911"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/159"
 title: "Verordnung vom 16. März 2007 über die Präferenz-Zollansätze zugunsten der Entwicklungsländer (Zollpräferenzenverordnung)"
 lang: "de"
-version: "2025-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/159/20251001/de/xml/fedlex-data-admin-ch-eli-cc-2007-159-20251001-de-xml-1.xml"
+version: "2026-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/159/20260401/de/xml/fedlex-data-admin-ch-eli-cc-2007-159-20260401-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Verordnung <br>über die Präferenz-Zollansätze <br>zugunsten der Entwicklungsl
 
 (Zollpräferenzenverordnung)
 
-vom 16. März 2007 (Stand am 1. Oktober 2025)
+vom 16. März 2007 (Stand am 1. April 2026)
 
 Der Schweizerische Bundesrat,
 
@@ -29,21 +29,23 @@ Diese Verordnung regelt die allgemeinen Präferenzen auf den Zollansätzen des Z
 
 ###### Art. 2 Geltungsbereich
 
-Als Entwicklungsländer im Sinne dieser Verordnung gelten die in Anhang 1 aufgeführten Länder und Gebiete.
+<sup>1</sup> Als Entwicklungsländer im Sinne dieser Verordnung gelten die in Anhang 1 aufgeführten Länder und Gebiete.
+
+<sup>2</sup> Der Bundesrat prüft im Anschluss an die alle drei Jahre stattfindende Überprüfung der Liste des Entwicklungsausschusses der Organisation für wirtschaftliche Zusammenarbeit und Entwicklung (DAC-Liste der OECD), ob Anhang 1 angepasst werden muss; er stützt sich dabei auf diese Liste.[^3]
 
 ###### Art. 3 Allgemeine Zollpräferenzen
 
 <sup>1</sup> Für Ursprungserzeugnisse aus Entwicklungsländern gelten die Präferenzzollansätze nach Anhang 2.
 
-<sup>2</sup> Die Präferenzzollansätze werden nur gewährt, wenn für die betreffenden Erzeugnisse ein Ursprungsnachweis nach den Bestimmungen der Ursprungsregelnverordnung vom 30. März 2011[^3] vorliegt.
+<sup>2</sup> Die Präferenzzollansätze werden nur gewährt, wenn für die betreffenden Erzeugnisse ein Ursprungsnachweis nach den Bestimmungen der Ursprungsregelnverordnung vom 30. März 2011[^4] vorliegt.
 
-<sup>3</sup> …[^4]
+<sup>3</sup> …[^5]
 
-###### Art. 4[^5] Zollkontingente
+###### Art. 4[^6] Zollkontingente
 
-<sup>1</sup> Waren, deren jährliche präferenzielle Einfuhrmenge beschränkt ist (Zollkontingente), sind in Anhang 2 aufgeführt.[^6]
+<sup>1</sup> Waren, deren jährliche präferenzielle Einfuhrmenge beschränkt ist (Zollkontingente), sind in Anhang 2 aufgeführt.[^7]
 
-<sup>2</sup> Das Eidgenössische Departement für Wirtschaft, Bildung und Forschung (WBF)[^7] kann das Zollkontingent für Waren der Zolltarifnummern 1701.1300/1400[^8] bei ungenügender Versorgung des inländischen Marktes nach Anhörung der interessierten Kreise vorübergehend erhöhen.
+<sup>2</sup> Das Eidgenössische Departement für Wirtschaft, Bildung und Forschung (WBF)[^8] kann das Zollkontingent für Waren der Zolltarifnummern 1701.1300/1400[^9] bei ungenügender Versorgung des inländischen Marktes nach Anhörung der interessierten Kreise vorübergehend erhöhen.
 
 <sup>3</sup> Das WBF kann das Zollkontingent für Waren der Zolltarifnummer 1701.9999 nach Anhörung der interessierten Kreise erhöhen oder herabsetzen, wenn die Inlandpreise nicht den Marktpreisen in der Europäischen Union entsprechen.
 
@@ -53,13 +55,13 @@ Als Entwicklungsländer im Sinne dieser Verordnung gelten die in Anhang 1 aufgef
 
 <sup>6</sup> Am Tag der Ausschöpfung des jeweiligen Zollkontingents wird die Restmenge proportional auf die an diesem Tag eingegangenen Gesuche verteilt.
 
-<sup>7</sup> Das Bundesamt für Zoll und Grenzsicherheit[^9] veröffentlicht den Stand der Ausschöpfung der Zollkontingente periodisch auf elektronischem Weg.
+<sup>7</sup> Das Bundesamt für Zoll und Grenzsicherheit[^10] veröffentlicht den Stand der Ausschöpfung der Zollkontingente periodisch auf elektronischem Weg.
 
 ###### Art. 5 Ausnahme international wettbewerbsfähiger Waren
 
 <sup>1</sup> Für fortgeschrittenere Entwicklungsländer können die Zollpräferenzen für Waren ausgesetzt werden, wenn ein Gewähren von Zollpräferenzen für Waren aus diesen Ländern zu einer Verdrängung von Waren aus anderen Entwicklungsländern führt oder zu führen droht.
 
-<sup>2</sup> Voraussetzung für die Aussetzung von Zollpräferenzen ist, dass das betreffende Land in einem Abschnitt der Nomenklatur im Anhang zum Internationalen Übereinkommen vom 14. Juni 1983[^10] über das Harmonisierte System zur Bezeichnung und Codierung der Waren (HS) (Nomenklatur) im internationalen Handel wettbewerbsfähig ist. Als wettbewerbsfähig im internationalen Handel gilt ein Land, wenn sein Anteil an den weltweiten Ausfuhren im entsprechenden Abschnitt 3,25 Prozent übersteigt; massgebend ist der mittlere Ausfuhrwert der letzten drei Jahre.
+<sup>2</sup> Voraussetzung für die Aussetzung von Zollpräferenzen ist, dass das betreffende Land in einem Abschnitt der Nomenklatur im Anhang zum Internationalen Übereinkommen vom 14. Juni 1983[^11] über das Harmonisierte System zur Bezeichnung und Codierung der Waren (HS) (Nomenklatur) im internationalen Handel wettbewerbsfähig ist. Als wettbewerbsfähig im internationalen Handel gilt ein Land, wenn sein Anteil an den weltweiten Ausfuhren im entsprechenden Abschnitt 3,25 Prozent übersteigt; massgebend ist der mittlere Ausfuhrwert der letzten drei Jahre.
 
 <sup>3</sup> Gegenüber dem gleichen Land können die Zollpräferenzen für Waren mehrerer HS-Abschnitte ausgesetzt werden.
 
@@ -69,11 +71,11 @@ Als Entwicklungsländer im Sinne dieser Verordnung gelten die in Anhang 1 aufgef
 
 <sup>1</sup> Die Einfuhr von Ursprungserzeugnissen aus den in der Entwicklung am wenigsten fortgeschrittenen Ländern (LDC, Least Developed Countries) (Anhang 1 Spalte C) ist zollfrei.
 
-<sup>2</sup> Den in der Entwicklung am wenigsten fortgeschrittenen Ländern gleichgestellt sind Länder, die sich einer internationalen, von der Schweiz mitgetragenen Entschuldungsinitiative angeschlossen haben und bisher noch nicht entschuldet (Anhang 1 Spalte D) sind. Diese temporäre Gleichstellung endet nach der Entschuldung.
+<sup>2</sup> …[^12]
 
 ###### Art. 7 Verwaltungszusammenarbeit
 
-<sup>1</sup> Die Amtshilfe und die Verwaltungszusammenarbeit richten sich nach den Artikeln 38–45 der Ursprungsregelnverordnung vom 30. März 2011[^11].
+<sup>1</sup> Die Amtshilfe und die Verwaltungszusammenarbeit richten sich nach den Artikeln 38–45 der Ursprungsregelnverordnung vom 30. März 2011[^13].
 
 <sup>2</sup> Das WBF kann für ein begünstigtes Land, welches die Verwaltungszusammenarbeit bei der Kontrolle der Ursprungsnachweise oder bei der Bekämpfung betrügerischer Praktiken nicht gewährt, sämtliche Zollpräferenzen aussetzen.
 
@@ -85,13 +87,13 @@ Als Entwicklungsländer im Sinne dieser Verordnung gelten die in Anhang 1 aufgef
 
 <sup>3</sup> Werden die Zollpräferenzen nach Absatz 1 ausgesetzt, so gelten für die Dauer der Aussetzung in den betreffenden Tariflinien für alle Länder, denen nach Artikel 6 besondere Präferenzen gewährt werden, die Zollansätze nach Anhang 2.
 
-<sup>4</sup> Der Bundesrat erstattet der Bundesversammlung über die nach Absatz 1 getroffenen Massnahmen Bericht gemäss Artikel 10 Absatz 4 des Bundesgesetzes vom 25. Juni 1982[^12] über aussenwirtschaftliche Massnahmen.
+<sup>4</sup> Der Bundesrat erstattet der Bundesversammlung über die nach Absatz 1 getroffenen Massnahmen Bericht gemäss Artikel 10 Absatz 4 des Bundesgesetzes vom 25. Juni 1982[^14] über aussenwirtschaftliche Massnahmen.
 
 ###### Art. 9 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 29. Januar 1997[^13] über die Präferenz-Zollansätze zugunsten der Entwicklungsländer wird aufgehoben.
+Die Verordnung vom 29. Januar 1997[^15] über die Präferenz-Zollansätze zugunsten der Entwicklungsländer wird aufgehoben.
 
-###### Art. 10[^14]
+###### Art. 10[^16]
 
 ###### Art. 11 Inkrafttreten
 
@@ -99,7 +101,7 @@ Diese Verordnung tritt am 1. April 2007 in Kraft.
 
 Anhang 1
 
-(Art. 2, 5 Abs. 4, 6 Abs. 1 und 2)
+(Art. 2, 5 Abs. 4 und Art. 6)
 
 # Liste der Entwicklungsländer und ‑gebiete
 
@@ -109,149 +111,132 @@ Spalte A: ISO-Ländercode
 
 Spalte B: Ländername
 
-Spalte C: Länder, die als am wenigsten entwickelte Länder gelten
+Spalte C: In der Entwicklung am wenigsten fortgeschrittene Länder <br>(Art. 6)
 
-(Art. 6 Abs. 1)
+Spalte D: Aussetzungen von Zollpräferenzen <br>(Art. 5 Abs. 4; Art. 2 Abs. 1 Zollpräferenzengesetz vom 9. Okt. 1981)
 
-Spalte D: Länder, die sich einer internationalen Entschuldungsinitiative
-
-angeschlossen haben und noch nicht entschuldet worden sind
-
-(Art. 6 Abs. 2)
-
-Spalte E: Aussetzungen von Zollpräferenzen
-
-(Art. 5 Abs. 4; Art. 2 Abs. 1 Zollpräferenzengesetz vom
-
-9. Oktober 1981)
-
-| A | B | C | D | E |
-|---|---|---|---|---|
-| AF | Afghanistan | X |  |  |
-| AG | Antigua und Barbuda |  |  |  |
-| AI | Anguilla |  |  |  |
-| AM | Armenien |  |  |  |
-| AO | Angola | X |  |  |
-| AR | Argentinien |  |  |  |
-| AZ | Aserbaidschan |  |  |  |
-| BD | Bangladesch | X |  |  |
-| BF | Burkina Faso | X |  |  |
-| BI | Burundi | X |  |  |
-| BJ | Benin | X |  |  |
-| BO | Bolivien |  |  |  |
-| BR | Brasilien |  |  | Die Präferenzansätze der Nrn. 0901.1200/2200 (Kaffee) und der Nr. 1701 (Rohr- und Rübenzucker sowie chemisch reine Saccharose, fest) des schweizerischen Zolltarifs sind auf Waren mit Ursprung in diesem Land nicht anwendbar. |
-| BT | Bhutan | X |  |  |
-| BY | Belarus |  |  |  |
-| BZ | Belize |  |  |  |
-| CD | Demokratische Republik Kongo | X |  |  |
-| CF | Zentralafrikanische <br>Republik | X |  |  |
-| CG | Republik Kongo |  |  |  |
-| CI | Côte d’Ivoire |  | X |  |
-| CK | Cookinseln |  |  |  |
-| CM | Kamerun |  |  |  |
-| CU | Kuba |  |  |  |
-| CV | Kap Verde |  |  |  |
-| DJ | Dschibuti | X |  |  |
-| DM | Dominica |  |  |  |
-| DO | Dominikanische Republik |  |  |  |
-| DZ | Algerien |  |  |  |
-| ER | Eritrea | X | X |  |
-| ET | Äthiopien | X |  |  |
-| FJ | Fidschi |  |  |  |
-| FM | Mikronesien |  |  |  |
-| GA | Gabun |  |  |  |
-| GD | Grenada |  |  |  |
-| GH | Ghana |  |  |  |
-| GM | Gambia | X |  |  |
-| GN | Guinea | X | X |  |
-| GQ | Äquatorialguinea | X |  |  |
-| GT | Guatemala |  |  |  |
-| GW | Guinea-Bissau | X |  |  |
-| GY | Guyana |  |  |  |
-| HN | Honduras |  |  |  |
-| HT | Haiti | X |  |  |
-| IQ | Irak |  |  |  |
-| IR | Iran |  |  |  |
-| JM | Jamaika |  |  |  |
-| KE | Kenia |  |  |  |
-| KG | Kirgisistan |  |  |  |
-| KH | Kambodscha | X |  |  |
-| KI | Kiribati | X |  |  |
-| KM | Komoren | X | X |  |
-| KN | St. Kitts und Nevis |  |  |  |
-| KP | Demokratische Volksrepublik Korea |  |  |  |
-| KZ | Kasachstan |  |  |  |
-| LA | Laos | X |  |  |
-| LC | St. Lucia |  |  |  |
-| LK | Sri Lanka |  |  |  |
-| LR | Liberia | X |  |  |
-| LY | Libyen |  |  |  |
-| MG | Madagaskar | X |  |  |
-| MH | Marshallinseln |  |  |  |
-| ML | Mali | X |  |  |
-| MM | Myanmar | X |  |  |
-| MN | Mongolei |  |  |  |
-| MR | Mauretanien | X |  |  |
-| MS | Montserrat |  |  |  |
-| MU | Mauritius |  |  |  |
-| MV | Malediven |  |  |  |
-| MW | Malawi | X |  |  |
-| MY | Malaysia |  |  |  |
-| MZ | Mosambik | X |  |  |
-| NE | Niger | X |  |  |
-| NG | Nigeria |  |  |  |
-| NI | Nicaragua |  |  |  |
-| NP | Nepal | X |  |  |
-| NR | Nauru |  |  |  |
-| NU | Niue |  |  |  |
-| PG | Papua-Neuguinea |  |  |  |
-| PK | Pakistan |  |  |  |
-| PW | Palau |  |  |  |
-| PY | Paraguay |  |  |  |
-| RW | Ruanda | X |  |  |
-| SB | Salomoninseln | X |  |  |
-| SC | Seychellen |  |  |  |
-| SD | Sudan | X | X |  |
-| SH | St. Helena |  |  |  |
-| SL | Sierra Leone | X |  |  |
-| SN | Senegal | X |  |  |
-| SO | Somalia | X | X |  |
-| SR | Suriname |  |  |  |
-| SS | Südsudan |  |  |  |
-| ST | São Tomé und Príncipe | X |  |  |
-| SV | El Salvador |  |  |  |
-| SY | Syrien |  |  |  |
-| TD | Tschad | X | X |  |
-| TG | Togo | X |  |  |
-| TH | Thailand |  |  |  |
-| TJ | Tadschikistan |  |  |  |
-| TK | Tokelau |  |  |  |
-| TL | Timor-Leste | X |  |  |
-| TM | Turkmenistan |  |  |  |
-| TO | Tonga |  |  |  |
-| TV | Tuvalu | X |  |  |
-| TZ | Tansania | X |  |  |
-| UG | Uganda | X |  |  |
-| UY | Uruguay |  |  |  |
-| UZ | Usbekistan |  |  |  |
-| VC | St. Vincent und die <br>Grenadinen |  |  |  |
-| VE | Venezuela |  |  |  |
-| VN | Vietnam |  |  |  |
-| VU | Vanuatu | X |  |  |
-| WF | Wallis und Futuna |  |  |  |
-| WS | Samoa | X |  |  |
-| XK | Kosovo |  |  |  |
-| YE | Jemen | X |  |  |
-| ZM | Sambia | X |  |  |
-| ZW | Simbabwe |  |  |  |
+| A | B | C | D |
+|---|---|---|---|
+| AF | Afghanistan | X |  |
+| AM | Armenien |  |  |
+| AO | Angola | X |  |
+| AR | Argentinien |  |  |
+| AZ | Aserbaidschan |  |  |
+| BD | Bangladesch | X |  |
+| BF | Burkina Faso | X |  |
+| BI | Burundi | X |  |
+| BJ | Benin | X |  |
+| BO | Bolivien |  |  |
+| BR | Brasilien |  | Die Präferenzansätze der Nrn. 0901.1200/2200 (Kaffee) und der Nr. 1701 (Rohr- und Rübenzucker sowie chemisch reine Saccharose, fest) des schweizerischen Zolltarifs sind auf Waren mit Ursprung in diesem Land nicht anwendbar. |
+| BT | Bhutan | X |  |
+| BY | Belarus |  |  |
+| BZ | Belize |  |  |
+| CD | Demokratische Republik Kongo | X |  |
+| CF | Zentralafrikanische Republik | X |  |
+| CG | Republik Kongo |  |  |
+| CI | Côte d’Ivoire |  |  |
+| CM | Kamerun |  |  |
+| CU | Kuba |  |  |
+| CV | Cabo Verde |  |  |
+| DJ | Dschibuti | X |  |
+| DM | Dominica |  |  |
+| DO | Dominikanische Republik |  |  |
+| DZ | Algerien |  |  |
+| ER | Eritrea | X |  |
+| ET | Äthiopien | X |  |
+| FJ | Fidschi |  |  |
+| FM | Mikronesien |  |  |
+| GA | Gabun |  |  |
+| GD | Grenada |  |  |
+| GH | Ghana |  |  |
+| GM | Gambia | X |  |
+| GN | Guinea | X |  |
+| GQ | Äquatorialguinea |  |  |
+| GT | Guatemala |  |  |
+| GW | Guinea-Bissau | X |  |
+| GY | Guyana |  |  |
+| HN | Honduras |  |  |
+| HT | Haiti | X |  |
+| IQ | Irak |  |  |
+| IR | Iran |  |  |
+| JM | Jamaika |  |  |
+| KE | Kenia |  |  |
+| KG | Kirgisistan |  |  |
+| KH | Kambodscha | X |  |
+| KI | Kiribati | X |  |
+| KM | Komoren | X |  |
+| KP | Demokratische Volksrepublik Korea |  |  |
+| KZ | Kasachstan |  |  |
+| LA | Laos | X |  |
+| LC | St. Lucia |  |  |
+| LK | Sri Lanka |  |  |
+| LR | Liberia | X |  |
+| LY | Libyen |  |  |
+| MG | Madagaskar | X |  |
+| MH | Marshallinseln |  |  |
+| ML | Mali | X |  |
+| MM | Myanmar | X |  |
+| MN | Mongolei |  |  |
+| MR | Mauretanien | X |  |
+| MS | Montserrat |  |  |
+| MU | Mauritius |  |  |
+| MV | Malediven |  |  |
+| MW | Malawi | X |  |
+| MY | Malaysia |  |  |
+| MZ | Mosambik | X |  |
+| NE | Niger | X |  |
+| NG | Nigeria |  |  |
+| NI | Nicaragua |  |  |
+| NP | Nepal | X |  |
+| NR | Nauru |  |  |
+| NU | Niue |  |  |
+| PG | Papua-Neuguinea |  |  |
+| PK | Pakistan |  |  |
+| PW | Palau |  |  |
+| PY | Paraguay |  |  |
+| RW | Ruanda | X |  |
+| SB | Salomoninseln | X |  |
+| SD | Sudan | X |  |
+| SH | St. Helena |  |  |
+| SL | Sierra Leone | X |  |
+| SN | Senegal | X |  |
+| SO | Somalia | X |  |
+| SR | Suriname |  |  |
+| SS | Südsudan | X |  |
+| ST | São Tomé und Príncipe | X |  |
+| SV | El Salvador |  |  |
+| SY | Syrien |  |  |
+| TD | Tschad | X |  |
+| TG | Togo | X |  |
+| TH | Thailand |  |  |
+| TJ | Tadschikistan |  |  |
+| TK | Tokelau |  |  |
+| TL | Timor-Leste | X |  |
+| TM | Turkmenistan |  |  |
+| TO | Tonga |  |  |
+| TV | Tuvalu | X |  |
+| TZ | Tansania | X |  |
+| UG | Uganda | X |  |
+| UY | Uruguay |  |  |
+| UZ | Usbekistan |  |  |
+| VC | St. Vincent und die Grenadinen |  |  |
+| VE | Venezuela |  |  |
+| VN | Vietnam |  |  |
+| VU | Vanuatu |  |  |
+| WF | Wallis und Futuna |  |  |
+| WS | Samoa |  |  |
+| XK | Kosovo |  |  |
+| YE | Jemen | X |  |
+| ZM | Sambia | X |  |
+| ZW | Simbabwe |  |  |
 
 Anhang 2
 
-(Art. 3 und 4)
+(Art. 3 Abs. 1, 4 Abs. 1 und 8 Abs. 3)
 
 # Liste der Zollpräferenzen
 
-| Tarif-Nr.[^15] | Präferenz-Zollansatz | Zollkontingente; besondere Bestimmungen |  |
+| Tarif-Nr.[^17] | Präferenz-Zollansatz | Zollkontingente; besondere Bestimmungen |  |
 |---|---|---|---|
 |  | anwendbar | Normalansatz minus |  |
 |  | Fr./Stück | Fr./Stück |  |
@@ -329,7 +314,8 @@ Anhang 2
 | 60 11 |  | 6.— |  |  |
 | 60 21 |  | 15.— |  |  |
 | 60 91 |  | 30.— |  |  |
-| 0208. 10 00/90 90 |  | 15.— |  |  |
+| 0208. 10 00 |  | 15.— |  |  |
+| 0208. 30 00/90 90 | frei |  |  |  |
 | 0210. 11 10 | frei |  |  |  |
 | 11 91 |  | 75.— |  |  |
 | 19 10 | frei |  |  |  |
@@ -357,7 +343,7 @@ Anhang 2
 | 69 20 | frei |  |  |  |
 | 0402. 21 11 |  | 25.— |  |  |
 | 91 10 |  | 5.— |  |  |
-| 0403. 20 91/20 99 | bT[^16] |  |  |  |
+| 0403. 20 91/20 99 | bT[^18] |  |  |  |
 | 90 31, 90 41 | bT |  |  |  |
 | 90 49, 90 61 | bT |  |  |  |
 | 90 72/90 79 | bT |  |  |  |
@@ -800,17 +786,19 @@ Tarif-Nrn. 1701.1100/9999 (Rohrzucker oder Rübenzucker und chemisch reine Sacch
 
 [^1]: SR 632.91
 [^2]: SR 632.10
-[^3]: SR 946.39. Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) angepasst.
-[^4]: Eingefügt durch Anhang 2 Ziff. 1 der V vom 18. Nov. 2015 über die vorübergehende Reduktion von Zollansätzen für Textilien (AS 2015 4935). Aufgehoben durch Anhang 2 Ziff. II 6 der V vom 15. Febr. 2023 über die Änderung des Zolltarifs, mit Wirkung seit 1. Jan. 2024 (AS 2023 86).
-[^5]: Fassung gemäss Ziff. I der V vom 7. Dez. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 7053).
-[^6]: Fassung gemäss Ziff. I der V vom 25. März 2009, in Kraft seit 1. April 2009 (AS 2009 1149).
-[^7]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) auf den 1. Jan. 2013 angepasst. Die Anpassung wurde im ganzen Text vorgenommen.
-[^8]: Nummern gemäss Anhang 3 Ziff. 11 der V vom 22. Juni 2011 über die Änderung des Zolltarifs, in Kraft seit 1. Jan. 2012 (AS 2011 3331).
-[^9]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 20 Abs. 2 der Publikationsverordnung vom 7. Okt. 2015 (SR 170.512.1) auf den 1. Jan. 2022 angepasst (AS 2021 589).
-[^10]: SR 0.632.11
-[^11]: SR 946.39. Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) angepasst.
-[^12]: SR 946.201
-[^13]: [AS 1997 466; 1998 2679; 1999 1694, 3584; 2001 720, 2387, 3380; 2002 740 Ziff. III 2; 2004 1427, 4707; 2005 581, 2291; 2006 797, 867 Anhang Ziff. 4, 2995 Anhang 4 Ziff. II 9, 5751]
-[^14]: Aufgehoben durch Anhang 3 Ziff. 11 der V vom 22. Juni 2011 über die Änderung des Zolltarifs, mit Wirkung seit 1. Jan. 2012 (AS 2011 3331).
-[^15]: SR 632.10 Anhang
-[^16]: beweglicher Teilbetrag
+[^3]: Eingefügt durch Ziff. I der V vom 29. Jan. 2025, in Kraft seit 1. April 2026 (AS 2025 93, 251 Ziff. I).
+[^4]: SR 946.39. Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) angepasst.
+[^5]: Eingefügt durch Anhang 2 Ziff. 1 der V vom 18. Nov. 2015 über die vorübergehende Reduktion von Zollansätzen für Textilien (AS 2015 4935). Aufgehoben durch Anhang 2 Ziff. II 6 der V vom 15. Febr. 2023 über die Änderung des Zolltarifs, mit Wirkung seit 1. Jan. 2024 (AS 2023 86).
+[^6]: Fassung gemäss Ziff. I der V vom 7. Dez. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 7053).
+[^7]: Fassung gemäss Ziff. I der V vom 25. März 2009, in Kraft seit 1. April 2009 (AS 2009 1149).
+[^8]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) auf den 1. Jan. 2013 angepasst. Die Anpassung wurde im ganzen Text vorgenommen.
+[^9]: Nummern gemäss Anhang 3 Ziff. 11 der V vom 22. Juni 2011 über die Änderung des Zolltarifs, in Kraft seit 1. Jan. 2012 (AS 2011 3331).
+[^10]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 20 Abs. 2 der Publikationsverordnung vom 7. Okt. 2015 (SR 170.512.1) auf den 1. Jan. 2022 angepasst (AS 2021 589).
+[^11]: SR 0.632.11
+[^12]: Aufgehoben durch Ziff. I der V vom 29. Jan. 2025, mit Wirkung seit 1. April 2026 (AS 2025 93, 251 Ziff. I).
+[^13]: SR 946.39. Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) angepasst.
+[^14]: SR 946.201
+[^15]: [AS 1997 466; 1998 2679; 1999 1694, 3584; 2001 720, 2387, 3380; 2002 740 Ziff. III 2; 2004 1427, 4707; 2005 581, 2291; 2006 797, 867 Anhang Ziff. 4, 2995 Anhang 4 Ziff. II 9, 5751]
+[^16]: Aufgehoben durch Anhang 3 Ziff. 11 der V vom 22. Juni 2011 über die Änderung des Zolltarifs, mit Wirkung seit 1. Jan. 2012 (AS 2011 3331).
+[^17]: SR 632.10 Anhang
+[^18]: beweglicher Teilbetrag

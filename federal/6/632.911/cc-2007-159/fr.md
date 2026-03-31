@@ -4,8 +4,8 @@ sr: "632.911"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/159"
 title: "Ordonnance du 16 mars 2007 fixant les droits de douane préférentiels en faveur des pays en développement (Ordonnance sur les préférences tarifaires)"
 lang: "fr"
-version: "2025-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/159/20251001/fr/xml/fedlex-data-admin-ch-eli-cc-2007-159-20251001-fr-xml-1.xml"
+version: "2026-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/159/20260401/fr/xml/fedlex-data-admin-ch-eli-cc-2007-159-20260401-fr-xml-3.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordonnance<br>fixant les droits de douane préférentiels<br>en faveur des pays 
 
 (Ordonnance sur les préférences tarifaires)
 
-du 16 mars 2007 (État le 1<sup>er</sup> octobre 2025)
+du 16 mars 2007 (État le 1<sup>er</sup> avril 2026)
 
 Le Conseil fédéral suisse,
 
@@ -29,21 +29,23 @@ La présente ordonnance régit les préférences tarifaires généralisées en f
 
 ###### Art. 2 Champ d’application
 
-Sont réputés pays en développement au sens de la présente ordonnance les pays et les territoires mentionnés à l’annexe 1.
+<sup>1</sup> Sont réputés pays en développement au sens de la présente ordonnance les pays et les territoires mentionnés à l’annexe 1.
+
+<sup>2</sup> Le Conseil fédéral examine la pertinence d’une modification de l’annexe 1 après chaque examen triennal de la liste du Comité d’aide au développement de l’Organisation de coopération et de développement économiques, en se fondant sur cette liste.[^3]
 
 ###### Art. 3 Préférences tarifaires généralisées
 
 <sup>1</sup> Les droits de douane préférentiels mentionnés à l’annexe 2 s’appliquent aux produits originaires de pays en développement.
 
-<sup>2</sup> Ils ne sont octroyés que sur présentation des preuves de l’origine conformément aux dispositions de l’ordonnance du 30 mars 2011 relative aux règles d’origine[^3].
+<sup>2</sup> Ils ne sont octroyés que sur présentation des preuves de l’origine conformément aux dispositions de l’ordonnance du 30 mars 2011 relative aux règles d’origine[^4].
 
-<sup>3</sup> …[^4]
+<sup>3</sup> …[^5]
 
-###### Art. 4[^5] Contingents tarifaires
+###### Art. 4[^6] Contingents tarifaires
 
-<sup>1</sup> Les marchandises dont le volume d’importation annuel à des conditions préférentielles est limité (contingents tarifaires) sont indiquées à l’annexe 2.[^6]
+<sup>1</sup> Les marchandises dont le volume d’importation annuel à des conditions préférentielles est limité (contingents tarifaires) sont indiquées à l’annexe 2.[^7]
 
-<sup>2</sup> En cas de pénurie sur le marché intérieur, le Département fédéral de l’économie, de la formation et de la recherche (DEFR)[^7] peut relever temporairement le contingent tarifaire pour les produits des numéros 1701.1300/1400 du tarif[^8], après avoir consulté les milieux concernés.
+<sup>2</sup> En cas de pénurie sur le marché intérieur, le Département fédéral de l’économie, de la formation et de la recherche (DEFR)[^8] peut relever temporairement le contingent tarifaire pour les produits des numéros 1701.1300/1400 du tarif[^9], après avoir consulté les milieux concernés.
 
 <sup>3</sup> Le DEFR peut baisser et relever le contingent tarifaire pour les produits du numéro du tarif 1701.9999, après avoir consulté les milieux concernés, si les prix intérieurs du sucre ne correspondent pas aux prix de marché pratiqués dans l’Union européenne.
 
@@ -53,13 +55,13 @@ Sont réputés pays en développement au sens de la présente ordonnance les pay
 
 <sup>6</sup> Le jour où le contingent tarifaire respectif arrive à épuisement, le solde est réparti proportionnellement entre les requérants dont les demandes sont arrivées le jour en question.
 
-<sup>7</sup> L’Office fédéral de la douane et de la sécurité des frontières[^9] publie périodiquement, par voie électronique, l’état d’épuisement des contingents tarifaires.
+<sup>7</sup> L’Office fédéral de la douane et de la sécurité des frontières[^10] publie périodiquement, par voie électronique, l’état d’épuisement des contingents tarifaires.
 
 ###### Art. 5 Exception des produits compétitifs à l’échelle internationale
 
 <sup>1</sup> Les préférences tarifaires peuvent être suspendues pour les marchandises des pays en développement plus avancés si leur octroi conduit ou risque de conduire à la mise à l’écart de marchandises provenant d’autres pays en développement.
 
-<sup>2</sup> La suspension des préférences tarifaires suppose que le pays visé soit compétitif dans le commerce international dans une section de la nomenclature figurant en annexe de la Convention internationale du 14 juin 1983 sur le Système harmonisé de désignation et de codification des marchandises (SH)[^10] (nomenclature). Un pays est réputé compétitif dans le commerce international lorsque sa part aux exportations mondiales dans la section concernée dépasse 3,25 pour cent; la valeur moyenne des exportations pendant les trois dernières années est déterminante.
+<sup>2</sup> La suspension des préférences tarifaires suppose que le pays visé soit compétitif dans le commerce international dans une section de la nomenclature figurant en annexe de la Convention internationale du 14 juin 1983 sur le Système harmonisé de désignation et de codification des marchandises (SH)[^11] (nomenclature). Un pays est réputé compétitif dans le commerce international lorsque sa part aux exportations mondiales dans la section concernée dépasse 3,25 pour cent; la valeur moyenne des exportations pendant les trois dernières années est déterminante.
 
 <sup>3</sup> Pour un même pays, les préférences tarifaires peuvent être suspendues pour les marchandises de plusieurs sections du SH.
 
@@ -69,11 +71,11 @@ Sont réputés pays en développement au sens de la présente ordonnance les pay
 
 <sup>1</sup> L’importation de produits originaires des pays les moins avancés (PMA) (annexe 1, colonne C) est exempte de droits de douane.
 
-<sup>2</sup> Sont assimilés aux PMA des pays qui ont adhéré à une initiative internationale de désendettement à laquelle la Suisse participe et qui ne sont pas encore désendettés (annexe 1, colonne D). Cette assimilation temporaire est levée au terme du désendettement.
+<sup>2</sup> …[^12]
 
 ###### Art. 7 Coopération administrative
 
-<sup>1</sup> L’entraide administrative et la coopération administrative sont régies par les art. 38 à 45 de l’ordonnance du 30 mars 2011 relative aux règles d’origine[^11].
+<sup>1</sup> L’entraide administrative et la coopération administrative sont régies par les art. 38 à 45 de l’ordonnance du 30 mars 2011 relative aux règles d’origine[^13].
 
 <sup>2</sup> Le DEFR peut suspendre toutes les préférences tarifaires octroyées à un pays bénéficiaire si celui-ci n’accorde pas sa coopération administrative en matière de contrôle des preuves de l’origine et de lutte contre les pratiques frauduleuses.
 
@@ -85,13 +87,13 @@ Sont réputés pays en développement au sens de la présente ordonnance les pay
 
 <sup>3</sup> Si les préférences tarifaires sont suspendues en vertu de l’al. 1, les taux mentionnés à l’annexe 2 sont applicables, pendant la durée de la suspension, dans les lignes tarifaires concernées, à tous les pays auxquels des préférences particulières sont octroyées aux termes de l’art. 6.
 
-<sup>4</sup> Le Conseil fédéral présente un rapport à l’Assemblée fédérale sur les mesures prises au titre de l’al. 1. conformément à l’art. 10, al. 4, de la loi fédérale du 25 juin 1982 sur les mesures économiques extérieures[^12].
+<sup>4</sup> Le Conseil fédéral présente un rapport à l’Assemblée fédérale sur les mesures prises au titre de l’al. 1. conformément à l’art. 10, al. 4, de la loi fédérale du 25 juin 1982 sur les mesures économiques extérieures[^14].
 
 ###### Art. 9 Abrogation du droit en vigueur
 
-L’ordonnance du 29 janvier 1997 fixant les droits de douane préférentiels en faveur des pays en développement[^13] est abrogée.
+L’ordonnance du 29 janvier 1997 fixant les droits de douane préférentiels en faveur des pays en développement[^15] est abrogée.
 
-###### Art. 10[^14]
+###### Art. 10[^16]
 
 ###### Art. 11 Entrée en vigueur
 
@@ -99,147 +101,142 @@ La présente ordonnance entre en vigueur le 1<sup>er</sup> avril 2007.
 
 Annexe 1
 
-(art. 2, 5, al. 4, 6, al. 1 et 2)
+(art. 2, 5, al. 4, et 6)
 
 # Liste des pays et des territoires en développement
 
-Colonne A: Code ISO du pays
+Légende
 
-Colonne B: Nom du pays
+Colonne A: code ISO du pays
 
-Colonne C: Pays relevant du régime spécial en faveur des pays les moins avancés (art. 6, al. 1)
+Colonne B: nom du pays
 
-Colonne D: Pays qui ont adhéré à une initiative internationale de désendettement et qui ne sont pas encore désendettés (art. 6, al. 2)
+Colonne C: pays considérés comme les moins avancés <br>(art. 6)
 
-Colonne E: Suspension de préférences tarifaires (art. 5, al. 4; art. 2, al. 1 de la loi du 9 oct. 1981 sur les préférences tarifaires)
+Colonne D: suspension des préférences tarifaires <br>(art. 5, al. 4; art. 2, al. 1, de la loi du 9 octobre 1981 sur les préférences tarifaires)
 
-| A | B | C | D | E |
-|---|---|---|---|---|
-| AF | Afghanistan | X |  |  |
-| AG | Antigua-et-Barbuda |  |  |  |
-| AI | Anguilla |  |  |  |
-| AM | Arménie |  |  |  |
-| AO | Angola | X |  |  |
-| AR | Argentine |  |  |  |
-| AZ | Azerbaïdjan |  |  |  |
-| BD | Bangladesh | X |  |  |
-| BF | Burkina Faso | X |  |  |
-| BI | Burundi | X |  |  |
-| BJ | Bénin | X |  |  |
-| BO | Bolivie |  |  |  |
-| BR | Brésil |  |  | Les droits de douane préférentiels des numéros 0901.1200/2200 (café) et 1701 (sucres de canne ou de betterave et saccharose chimiquement pur, à l’état solide) du tarif des douanes suisses ne sont pas applicables aux marchandises originaires de ce pays. |
-| BT | Bhoutan | X |  |  |
-| BY | Bélarus |  |  |  |
-| BZ | Belize |  |  |  |
-| CD | République démocratique du Congo | X |  |  |
-| CF | République centrafricaine | X |  |  |
-| CG | République du Congo |  |  |  |
-| CI | Côte d’Ivoire |  | X |  |
-| CK | Iles Cook |  |  |  |
-| CM | Cameroun |  |  |  |
-| CU | Cuba |  |  |  |
-| CV | Cap-Vert |  |  |  |
-| DJ | Djibouti | X |  |  |
-| DM | Dominique |  |  |  |
-| DO | République dominicaine |  |  |  |
-| DZ | Algérie |  |  |  |
-| ER | Erythrée | X | X |  |
-| ET | Ethiopie | X |  |  |
-| FJ | Fidji |  |  |  |
-| FM | Micronésie |  |  |  |
-| GA | Gabon |  |  |  |
-| GD | Grenade |  |  |  |
-| GH | Ghana |  |  |  |
-| GM | Gambie | X |  |  |
-| GN | Guinée | X | X |  |
-| GQ | Guinée équatoriale | X |  |  |
-| GT | Guatemala |  |  |  |
-| GW | Guinée-Bissau | X |  |  |
-| GY | Guyana |  |  |  |
-| HN | Honduras |  |  |  |
-| HT | Haïti | X |  |  |
-| IQ | Irak |  |  |  |
-| IR | Iran |  |  |  |
-| JM | Jamaïque |  |  |  |
-| KE | Kenya |  |  |  |
-| KG | Kirghizistan |  |  |  |
-| KH | Cambodge | X |  |  |
-| KI | Kiribati | X |  |  |
-| KM | Comores | X | X |  |
-| KN | Saint-Kitts-et-Nevis |  |  |  |
-| KP | République populaire démocratique de Corée |  |  |  |
-| KZ | Kazakhstan |  |  |  |
-| LA | Laos | X |  |  |
-| LC | Sainte-Lucie |  |  |  |
-| LK | Sri Lanka |  |  |  |
-| LR | Libéria | X |  |  |
-| LY | Libye |  |  |  |
-| MG | Madagascar | X |  |  |
-| MH | Iles Marshall |  |  |  |
-| ML | Mali | X |  |  |
-| MM | Myanmar | X |  |  |
-| MN | Mongolie |  |  |  |
-| MR | Mauritanie | X |  |  |
-| MS | Montserrat |  |  |  |
-| MU | Maurice |  |  |  |
-| MV | Maldives |  |  |  |
-| MW | Malawi | X |  |  |
-| MY | Malaisie |  |  |  |
-| MZ | Mozambique | X |  |  |
-| NE | Niger | X |  |  |
-| NG | Nigéria |  |  |  |
-| NI | Nicaragua |  |  |  |
-| NP | Népal | X |  |  |
-| NR | Nauru |  |  |  |
-| NU | Nioué |  |  |  |
-| PG | Papouasie-Nouvelle-Guinée |  |  |  |
-| PK | Pakistan |  |  |  |
-| PW | Palaos |  |  |  |
-| PY | Paraguay |  |  |  |
-| RW | Rwanda | X |  |  |
-| SB | Îles Salomon | X |  |  |
-| SC | Seychelles |  |  |  |
-| SD | Soudan | X | X |  |
-| SH | Sainte-Hélène |  |  |  |
-| SL | Sierra Leone | X |  |  |
-| SN | Sénégal | X |  |  |
-| SO | Somalie | X | X |  |
-| SR | Suriname |  |  |  |
-| SS | Soudan du Sud |  |  |  |
-| ST | Sao Tomé-et-Principe | X |  |  |
-| SV | El Salvador |  |  |  |
-| SY | Syrie |  |  |  |
-| TD | Tchad | X | X |  |
-| TG | Togo | X |  |  |
-| TH | Thaïlande |  |  |  |
-| TJ | Tadjikistan |  |  |  |
-| TK | Tokelau |  |  |  |
-| TL | Timor-Leste | X |  |  |
-| TM | Turkménistan |  |  |  |
-| TO | Tonga |  |  |  |
-| TV | Tuvalu | X |  |  |
-| TZ | Tanzanie | X |  |  |
-| UG | Ouganda | X |  |  |
-| UY | Uruguay |  |  |  |
-| UZ | Ouzbékistan |  |  |  |
-| VC | Saint-Vincent-et-les-Grenadines |  |  |  |
-| VE | Venezuela |  |  |  |
-| VN | Vietnam |  |  |  |
-| VU | Vanuatu | X |  |  |
-| WF | Wallis-et-Futuna |  |  |  |
-| WS | Samoa | X |  |  |
-| XK | Kosovo |  |  |  |
-| YE | Yémen | X |  |  |
-| ZM | Zambie | X |  |  |
-| ZW | Zimbabwe |  |  |  |
+| A | B | C | D |
+|---|---|---|---|
+| AF | Afghanistan | X |  |
+| AM | Arménie |  |  |
+| AO | Angola | X |  |
+| AR | Argentine |  |  |
+| AZ | Azerbaïdjan |  |  |
+| BD | Bangladesh | X |  |
+| BF | Burkina Faso | X |  |
+| BI | Burundi | X |  |
+| BJ | Bénin | X |  |
+| BO | Bolivie |  |  |
+| BR | Brésil |  | Les droits de douane préférentiels des numéros 0901.1200/2200 (café) et 1701 (sucres de canne ou de betterave et saccharose chimiquement pur, à l’état solide) du tarif des douanes suisses ne sont pas applicables aux marchandises originaires de ce pays. |
+| BT | Bhoutan | X |  |
+| BY | Bélarus |  |  |
+| BZ | Belize |  |  |
+| CD | République démocratique du Congo | X |  |
+| CF | République centrafricaine | X |  |
+| CG | République du Congo |  |  |
+| CI | Côte d’Ivoire |  |  |
+| CM | Cameroun |  |  |
+| CU | Cuba |  |  |
+| CV | Cap-Vert |  |  |
+| DJ | Djibouti | X |  |
+| DM | Dominique |  |  |
+| DO | République dominicaine |  |  |
+| DZ | Algérie |  |  |
+| ER | Érythrée | X |  |
+| ET | Éthiopie | X |  |
+| FJ | Fidji |  |  |
+| FM | Micronésie |  |  |
+| GA | Gabon |  |  |
+| GD | Grenade |  |  |
+| GH | Ghana |  |  |
+| GM | Gambie | X |  |
+| GN | Guinée | X |  |
+| GQ | Guinée équatoriale |  |  |
+| GT | Guatemala |  |  |
+| GW | Guinée-Bissau | X |  |
+| GY | Guyana |  |  |
+| HN | Honduras |  |  |
+| HT | Haïti | X |  |
+| IQ | Irak |  |  |
+| IR | Iran |  |  |
+| JM | Jamaïque |  |  |
+| KE | Kenya |  |  |
+| KG | Kirghizistan |  |  |
+| KH | Cambodge | X |  |
+| KI | Kiribati | X |  |
+| KM | Comores | X |  |
+| KP | République populaire démocratique de Corée |  |  |
+| KZ | Kazakhstan |  |  |
+| LA | Laos | X |  |
+| LC | Sainte-Lucie |  |  |
+| LK | Sri Lanka |  |  |
+| LR | Libéria | X |  |
+| LY | Libye |  |  |
+| MG | Madagascar | X |  |
+| MH | Iles Marshall |  |  |
+| ML | Mali | X |  |
+| MM | Myanmar | X |  |
+| MN | Mongolie |  |  |
+| MR | Mauritanie | X |  |
+| MS | Montserrat |  |  |
+| MU | Maurice |  |  |
+| MV | Maldives |  |  |
+| MW | Malawi | X |  |
+| MY | Malaisie |  |  |
+| MZ | Mozambique | X |  |
+| NE | Niger | X |  |
+| NG | Nigéria |  |  |
+| NI | Nicaragua |  |  |
+| NP | Népal | X |  |
+| NR | Nauru |  |  |
+| NU | Nioué |  |  |
+| PG | Papouasie-Nouvelle-Guinée |  |  |
+| PK | Pakistan |  |  |
+| PW | Palaos |  |  |
+| PY | Paraguay |  |  |
+| RW | Rwanda | X |  |
+| SB | Îles Salomon | X |  |
+| SD | Soudan | X |  |
+| SH | Sainte-Hélène |  |  |
+| SL | Sierra Leone | X |  |
+| SN | Sénégal | X |  |
+| SO | Somalie | X |  |
+| SR | Suriname |  |  |
+| SS | Soudan du Sud | X |  |
+| ST | Sao Tomé-et-Principe | X |  |
+| SV | El Salvador |  |  |
+| SY | Syrie |  |  |
+| TD | Tchad | X |  |
+| TG | Togo | X |  |
+| TH | Thaïlande |  |  |
+| TJ | Tadjikistan |  |  |
+| TK | Tokelau |  |  |
+| TL | Timor-Leste | X |  |
+| TM | Turkménistan |  |  |
+| TO | Tonga |  |  |
+| TV | Tuvalu | X |  |
+| TZ | Tanzanie | X |  |
+| UG | Ouganda | X |  |
+| UY | Uruguay |  |  |
+| UZ | Ouzbékistan |  |  |
+| VC | Saint-Vincent-et-les-Grenadines |  |  |
+| VE | Venezuela |  |  |
+| VN | Vietnam |  |  |
+| VU | Vanuatu |  |  |
+| WF | Wallis-et-Futuna |  |  |
+| WS | Samoa |  |  |
+| XK | Kosovo |  |  |
+| YE | Yémen | X |  |
+| ZM | Zambie | X |  |
+| ZW | Zimbabwe |  |  |
 
 Annexe 2
 
-(art. 3 et 4)
+(art. 3, al. 1, 4, al. 1, et 8, al. 3)
 
 # Liste des préférences tarifaires
 
-| N° du tarif<sup>[^15]</sup> |  | Taux préférentiel |  | Contingents tarifaires; dispositions particulières |
+| N° du tarif<sup>[^17]</sup> |  | Taux préférentiel |  | Contingents tarifaires; dispositions particulières |
 |---|---|---|---|---|
 |  | applicable | taux normal moins |  |  |
 |  | Fr./pièce | Fr./pièce |  |  |
@@ -274,12 +271,12 @@ Annexe 2
 | 21 91 |  | 13.— |  |  |
 | 22 10 | exempt |  |  |  |
 | 22 91 |  | 10.— |  |  |
-| 29 10 | exempt |  |  |  |
-| 29 81 |  | 10.— |  |  |
 
 | N° du tarif |  | Taux préférentiel |  | Contingents tarifaires; dispositions particulières |
 |---|---|---|---|---|
 |  | applicable | taux normal moins |  |  |
+| 29 10 | exempt |  |  |  |
+| 29 81 |  | 10.— |  |  |
 | 0204.10 10, 21 10 |  | 10.— |  |  |
 | 22 10, 23 10 |  | 10.— |  |  |
 | 30 10, 41 10 |  | 10.— |  |  |
@@ -317,7 +314,8 @@ Annexe 2
 | 60 11 |  | 6.— |  |  |
 | 60 21 |  | 15.— |  |  |
 | 60 91 |  | 30.— |  |  |
-| 0208.10 00/90 90 |  | 15.— |  |  |
+| 0208.10 00 |  | 15.— |  |  |
+| 0208.30 00/90 90 | exempt |  |  |  |
 | 0210.11 10 | exempt |  |  |  |
 | 11 91 |  | 75.— |  |  |
 | 19 10 | exempt |  |  |  |
@@ -345,7 +343,7 @@ Annexe 2
 | 69 20 | exempt |  |  |  |
 | 0402.21 11 |  | 25.— |  |  |
 | 91 10 |  | 5.— |  |  |
-| 0403.20 91/20 99 | em[^16] |  |  |  |
+| 0403.20 91/20 99 | em[^18] |  |  |  |
 | 90 31, 90 41 | em |  |  |  |
 | 90 49, 90 61 | em |  |  |  |
 | 90 72/90 79 | em |  |  |  |
@@ -787,17 +785,19 @@ numéros de tarif 1701.1100/9999 (sucres de canne ou de betterave et saccharose 
 
 [^1]: RS 632.91
 [^2]: RS 632.10
-[^3]: RS 946.39. Le renvoi a été adapté en application de l’art. 12 al. 2 de la L du 18 juin 2004 sur les publications officielles (RS 170.512).
-[^4]: Introduit par l’annexe 2 ch. 1 de l’O du 18 nov. 2015 sur la réduction temporaire des droits de douane sur les textiles (RO 2015 4935). Abrogé par l’annexe 2 ch. II 6 de l’O du 15 fév. 2023 modifiant le tarif des douanes, avec effet au 1er janv. 2024 (RO 2023 86).
-[^5]: Nouvelle teneur selon le ch. I de l’O du 7 déc. 2007, en vigueur depuis le 1er janv. 2008 (RO 2007 7053).
-[^6]: Nouvelle teneur selon le ch. I de l’O du 25 mars 2009, en vigueur depuis le 1er avr. 2009 (RO 2009 1149).
-[^7]: La désignation de l’unité administrative a été adaptée au 1er janv. 2013 en application de l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937). Il a été tenu compte de cette mod. dans tout le texte.
-[^8]: Nouveaux numéros selon l’annexe 3 ch. 11 de l’O du 22 juin 2011 modifiant le tarif des douanes, en vigueur depuis le 1er janv. 2012 (RO 2011 3331).
-[^9]: La désignation de l’unité administrative a été adaptée en application de l’art. 20 al. 2 de l’O du 7 oct. 2015 sur les publications officielles (RO 2015 3989), avec effet au 1er janv. 2022.
-[^10]: RS 0.632.11
-[^11]: RS 946.39. Le renvoi a été adapté en application de l’art. 12 al. 2 de la L du 18 juin 2004 sur les publications officielles (RS 170.512).
-[^12]: RS 946.201
-[^13]: [RO 1997 466, 1998 2679, 1999 1694 3584, 2001 720 2387 3380, 2002 740 ch. III 2, 2004 1427 4707, 2005 581 2291, 2006 797 867 annexe ch. 4 2995 annexe 4 ch. II 9 5751]
-[^14]: Abrogé par l’annexe 3 ch. 11 de l’O du 22 juin 2011 modifiant le tarif des douanes, avec effet au 1er janv. 2012 (RO 2011 3331).
-[^15]: RS 632.10 annexe
-[^16]: élément mobile
+[^3]: Introduit par le ch. I de l’O du 29 janv. 2025, en vigueur depuis le 1er avr. 2026 (RO 2025 93, 251 ch. I).
+[^4]: RS 946.39. Le renvoi a été adapté en application de l’art. 12 al. 2 de la L du 18 juin 2004 sur les publications officielles (RS 170.512).
+[^5]: Introduit par l’annexe 2 ch. 1 de l’O du 18 nov. 2015 sur la réduction temporaire des droits de douane sur les textiles (RO 2015 4935). Abrogé par l’annexe 2 ch. II 6 de l’O du 15 fév. 2023 modifiant le tarif des douanes, avec effet au 1er janv. 2024 (RO 2023 86).
+[^6]: Nouvelle teneur selon le ch. I de l’O du 7 déc. 2007, en vigueur depuis le 1er janv. 2008 (RO 2007 7053).
+[^7]: Nouvelle teneur selon le ch. I de l’O du 25 mars 2009, en vigueur depuis le 1er avr. 2009 (RO 2009 1149).
+[^8]: La désignation de l’unité administrative a été adaptée au 1er janv. 2013 en application de l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937). Il a été tenu compte de cette mod. dans tout le texte.
+[^9]: Nouveaux numéros selon le ch. 11 de l’annexe 3 à l’O du 22 juin 2011 modifiant le tarif des douanes, en vigueur depuis le 1er janv. 2012 (RO 2011 3331).
+[^10]: La désignation de l’unité administrative a été adaptée en application de l’art. 20 al. 2 de l’O du 7 oct. 2015 sur les publications officielles (RO 2015 3989), avec effet au 1er janv. 2022.
+[^11]: RS 0.632.11
+[^12]: Abrogé par le ch. I de l’O du 29 janv. 2025, avec effet au 1er avr. 2026 (RO 2025 93, 251 ch. I).
+[^13]: RS 946.39. Le renvoi a été adapté en application de l’art. 12 al. 2 de la L du 18 juin 2004 sur les publications officielles (RS 170.512).
+[^14]: RS 946.201
+[^15]: [RO 1997 466, 1998 2679, 1999 1694 3584, 2001 720 2387 3380, 2002 740 ch. III 2, 2004 1427 4707, 2005 581 2291, 2006 797 867 annexe ch. 4 2995 annexe 4 ch. II 9 5751]
+[^16]: Abrogé par le ch. 11 de l’annexe 3 à l’O du 22 juin 2011 modifiant le tarif des douanes, avec effet au 1er janv. 2012 (RO 2011 3331).
+[^17]: RS 632.10 annexe
+[^18]: élément mobile

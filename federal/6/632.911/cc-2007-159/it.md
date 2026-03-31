@@ -4,8 +4,8 @@ sr: "632.911"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/159"
 title: "Ordinanza del 16 marzo 2007 concernente le aliquote di dazio preferenziali a favore dei Paesi in sviluppo (Ordinanza sulle preferenze tariffali)"
 lang: "it"
-version: "2025-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/159/20251001/it/xml/fedlex-data-admin-ch-eli-cc-2007-159-20251001-it-xml-1.xml"
+version: "2026-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/159/20260401/it/xml/fedlex-data-admin-ch-eli-cc-2007-159-20260401-it-xml-3.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza<br>concernente le aliquote di dazio preferenziali<br>a favore dei Paes
 
 (Ordinanza sulle preferenze tariffali)
 
-del 16 marzo 2007 (Stato 1° ottobre 2025)
+del 16 marzo 2007 (Stato 1° aprile 2026)
 
 Il Consiglio federale svizzero,
 
@@ -29,21 +29,23 @@ La presente ordinanza disciplina le preferenze tariffali generalizzate a favore 
 
 ###### Art. 2 Campo di applicazione
 
-Ai sensi della presente ordinanza sono considerati Paesi in sviluppo i Paesi e territori di cui all’allegato 1.
+<sup>1</sup> Ai sensi della presente ordinanza sono considerati Paesi in sviluppo i Paesi e territori di cui all’allegato 1.
+
+<sup>2</sup> Il Consiglio federale esamina la pertinenza di una modifica dell’allegato 1 dopo ogni esame triennale dell’elenco del Comitato di aiuto allo sviluppo dell’Organizzazione per la cooperazione e lo sviluppo economico basandosi su questo elenco.[^3]
 
 ###### Art. 3 Preferenze tariffali generalizzate
 
 <sup>1</sup> Ai prodotti originari provenienti da Paesi in sviluppo si applicano le aliquote di dazio preferenziali di cui all’allegato 2.
 
-<sup>2</sup> Le aliquote di dazio preferenziali sono concesse soltanto se per i prodotti in questione viene prodotta una prova dell’origine secondo le disposizioni dell’ordinanza del 30 marzo 2011[^3] sulle regole d’origine.
+<sup>2</sup> Le aliquote di dazio preferenziali sono concesse soltanto se per i prodotti in questione viene prodotta una prova dell’origine secondo le disposizioni dell’ordinanza del 30 marzo 2011[^4] sulle regole d’origine.
 
-<sup>3</sup> ...[^4]
+<sup>3</sup> ...[^5]
 
-###### Art. 4[^5] Contingenti doganali
+###### Art. 4[^6] Contingenti doganali
 
-<sup>1</sup> Le merci il cui quantitativo annuo importato con trattamento preferenziale è limitato (contingenti doganali) sono indicate nell’allegato 2.[^6]
+<sup>1</sup> Le merci il cui quantitativo annuo importato con trattamento preferenziale è limitato (contingenti doganali) sono indicate nell’allegato 2.[^7]
 
-<sup>2</sup> In caso di approvvigionamento insufficiente del mercato nazionale, il Dipartimento federale dell’economia, della formazione e della ricerca (DEFR)[^7] può aumentare temporaneamente i contingenti per le merci delle voci di tariffa 1701.1300/1400[^8] dopo aver sentito gli ambienti interessati.
+<sup>2</sup> In caso di approvvigionamento insufficiente del mercato nazionale, il Dipartimento federale dell’economia, della formazione e della ricerca (DEFR)[^8] può aumentare temporaneamente i contingenti per le merci delle voci di tariffa 1701.1300/1400[^9] dopo aver sentito gli ambienti interessati.
 
 <sup>3</sup> Dopo aver sentito gli ambienti interessati, il DEFR può aumentare o ridurre i contingenti doganali per le merci della voce di tariffa 1701.9999 se i prezzi interni non corrispondono ai prezzi di mercato nell’Unione europea.
 
@@ -53,13 +55,13 @@ Ai sensi della presente ordinanza sono considerati Paesi in sviluppo i Paesi e t
 
 <sup>6</sup> Il giorno in cui il rispettivo contingente doganale è esaurito, il quantitativo rimanente viene attribuito proporzionalmente ai richiedenti le cui domande sono pervenute quello stesso giorno.
 
-<sup>7</sup> L’Ufficio federale della dogana e della sicurezza dei confini[^9] pubblica periodicamente, per via elettronica, lo stato d’utilizzazione dei contingenti doganali.
+<sup>7</sup> L’Ufficio federale della dogana e della sicurezza dei confini[^10] pubblica periodicamente, per via elettronica, lo stato d’utilizzazione dei contingenti doganali.
 
 ###### Art. 5 Deroga per le merci competitive a livello internazionale
 
 <sup>1</sup> Per le merci dei Paesi in sviluppo più progrediti le preferenze tariffali possono essere sospese, se una concessione di preferenze tariffali per le merci provenienti da questi Paesi comporta, o rischia di comportare, che dette merci soppiantino le merci provenienti da altri Paesi in sviluppo.
 
-<sup>2</sup> Condizione per la sospensione di preferenze tariffali è la competitività sul mercato internazionale del Paese in questione in una sezione della nomenclatura dell’allegato alla convenzione internazionale del 14 giugno 1983[^10] sul Sistema armonizzato di designazione e di codificazione delle merci (SA) (nomenclatura). Un Paese è considerato competitivo sul mercato internazionale quando la sua quota delle esportazioni mondiali nella sezione corrispondente supera il 3,25 per cento; è determinante il valore medio delle esportazioni negli ultimi tre anni.
+<sup>2</sup> Condizione per la sospensione di preferenze tariffali è la competitività sul mercato internazionale del Paese in questione in una sezione della nomenclatura dell’allegato alla convenzione internazionale del 14 giugno 1983[^11] sul Sistema armonizzato di designazione e di codificazione delle merci (SA) (nomenclatura). Un Paese è considerato competitivo sul mercato internazionale quando la sua quota delle esportazioni mondiali nella sezione corrispondente supera il 3,25 per cento; è determinante il valore medio delle esportazioni negli ultimi tre anni.
 
 <sup>3</sup> Nei confronti del medesimo Paese, le preferenze tariffali possono essere sospese per merci di diverse sezioni del SA.
 
@@ -69,11 +71,11 @@ Ai sensi della presente ordinanza sono considerati Paesi in sviluppo i Paesi e t
 
 <sup>1</sup> L’importazione di prodotti originari dai Paesi in sviluppo meno progrediti (LDC, *Least Developed Countries*) (allegato 1 colonna C) è esente da dazio.
 
-<sup>2</sup> I Paesi che hanno aderito ad un’iniziativa internazionale per la riduzione del debito, condivisa dalla Svizzera, e che non sono ancora sdebitati (allegato 1 colonna D), sono equiparati ai Paesi in sviluppo meno progrediti. Questa equiparazione temporanea termina dopo lo sdebitamento.
+<sup>2</sup> ...[^12]
 
 ###### Art. 7 Cooperazione amministrativa
 
-<sup>1</sup> L’assistenza amministrativa e la cooperazione amministrativa sono rette dagli articoli 38–45 dell’ordinanza del 30 marzo 2011[^11] sulle regole d’origine.
+<sup>1</sup> L’assistenza amministrativa e la cooperazione amministrativa sono rette dagli articoli 38–45 dell’ordinanza del 30 marzo 2011[^13] sulle regole d’origine.
 
 <sup>2</sup> Il DEFR può sospendere tutte le preferenze tariffali concesse a un Paese beneficiario se tale Paese non fornisce la collaborazione amministrativa in materia di controllo delle prove dell’origine o di lotta contro le pratiche fraudolente.
 
@@ -85,13 +87,13 @@ Ai sensi della presente ordinanza sono considerati Paesi in sviluppo i Paesi e t
 
 <sup>3</sup> Se le preferenze tariffali sono sospese in virtù del capoverso 1, le aliquote di dazio di cui all’allegato 2 sono applicabili per la durata della sospensione, per quanto concerne le linee tariffali interessate, a tutti i Paesi beneficiari di preferenze speciali ai sensi dell’articolo 6.
 
-<sup>4</sup> Conformemente all’articolo 10 capoverso 4 della legge federale del 25 giugno 1982[^12] sulle misure economiche esterne, il Consiglio federale presenta un rapporto all’Assemblea federale sulle misure adottate secondo il capoverso 1.
+<sup>4</sup> Conformemente all’articolo 10 capoverso 4 della legge federale del 25 giugno 1982[^14] sulle misure economiche esterne, il Consiglio federale presenta un rapporto all’Assemblea federale sulle misure adottate secondo il capoverso 1.
 
 ###### Art. 9 Diritto previgente: abrogazione
 
-L’ordinanza del 29 gennaio 1997[^13] concernente le aliquote di dazio preferenziali a favore dei Paesi in sviluppo è abrogata.
+L’ordinanza del 29 gennaio 1997[^15] concernente le aliquote di dazio preferenziali a favore dei Paesi in sviluppo è abrogata.
 
-###### Art. 10[^14]
+###### Art. 10[^16]
 
 ###### Art. 11 Entrata in vigore
 
@@ -99,147 +101,142 @@ La presente ordinanza entra in vigore il 1° aprile 2007.
 
 Allegato 1
 
-(art. 2, 5 cpv. 4, 6 cpv. 1 e 2)
+(art. 2, 5 cpv. 4 e art. 6)
 
 # Elenco dei Paesi e territori in sviluppo
+
+Legenda
 
 Colonna A: Codice ISO del Paese
 
 Colonna B: Nome del Paese
 
-Colonna C: Paesi che sono considerati Paesi in sviluppo meno progrediti <br>(art. 6 cpv. 1)
+Colonna C: Paesi che sono considerati Paesi in sviluppo meno progrediti <br>(art. 6)
 
-Colonna D: Paesi che hanno aderito ad un’iniziativa internazionale per la riduzione del debito e che non sono ancora sdebitati (art. 6 cpv. 2)
+Colonna D: Sospensioni delle preferenze tariffali <br>(art. 5 cpv. 4; art. 2 cpv. 1 della legge del 9 ottobre 1981 sulle preferenze tariffali)
 
-Colonna E: Sospensioni delle preferenze tariffali (art. 5 cpv. 4; art. 2 cpv. 1 della L del 9 ott. 1981 sulle preferenze tariffali)
-
-| A | B | C | D | E |
-|---|---|---|---|---|
-| AF | Afghanistan | X |  |  |
-| AG | Antigua e Barbuda |  |  |  |
-| AI | Anguilla |  |  |  |
-| AM | Armenia |  |  |  |
-| AO | Angola | X |  |  |
-| AR | Argentina |  |  |  |
-| AZ | Azerbaigian |  |  |  |
-| BD | Bangladesh | X |  |  |
-| BF | Burkina Faso | X |  |  |
-| BI | Burundi | X |  |  |
-| BJ | Benin | X |  |  |
-| BO | Bolivia |  |  |  |
-| BR | Brasile |  |  | Le aliquote di dazio preferenziali delle voci di tariffa 0901.1200/2200 (caffè) e 1701 (zuccheri di canna o di barbabietola e saccarosio chimicamente puro, allo stato solido) della tariffa doganale svizzera non sono applicabili alle merci originarie di questo Paese. |
-| BT | Bhutan | X |  |  |
-| BY | Bielorussia |  |  |  |
-| BZ | Belize |  |  |  |
-| CD | Repubblica Democratica del Congo | X |  |  |
-| CF | Repubblica centrafricana | X |  |  |
-| CG | Repubblica del Congo |  |  |  |
-| CI | Costa d’Avorio |  | X |  |
-| CK | Isole Cook |  |  |  |
-| CM | Camerun |  |  |  |
-| CU | Cuba |  |  |  |
-| CV | Capo Verde |  |  |  |
-| DJ | Gibuti | X |  |  |
-| DM | Dominica |  |  |  |
-| DO | Repubblica dominicana |  |  |  |
-| DZ | Algeria |  |  |  |
-| ER | Eritrea | X | X |  |
-| ET | Etiopia | X |  |  |
-| FJ | Figi |  |  |  |
-| FM | Micronesia |  |  |  |
-| GA | Gabon |  |  |  |
-| GD | Grenada |  |  |  |
-| GH | Ghana |  |  |  |
-| GM | Gambia | X |  |  |
-| GN | Guinea | X | X |  |
-| GQ | Guinea equatoriale | X |  |  |
-| GT | Guatemala |  |  |  |
-| GW | Guinea-Bissau | X |  |  |
-| GY | Guyana |  |  |  |
-| HN | Honduras |  |  |  |
-| HT | Haiti | X |  |  |
-| IQ | Iraq |  |  |  |
-| IR | Iran |  |  |  |
-| JM | Giamaica |  |  |  |
-| KE | Kenia |  |  |  |
-| KG | Kirghizistan |  |  |  |
-| KH | Cambogia | X |  |  |
-| KI | Kiribati | X |  |  |
-| KM | Comore | X | X |  |
-| KN | Saint Kitts e Nevis |  |  |  |
-| KP | Repubblica popolare democratica di Corea |  |  |  |
-| KZ | Kazakistan |  |  |  |
-| LA | Laos | X |  |  |
-| LC | Saint Lucia |  |  |  |
-| LK | Sri Lanka |  |  |  |
-| LR | Liberia | X |  |  |
-| LY | Libia |  |  |  |
-| MG | Madagascar | X |  |  |
-| MH | Isole Marshall |  |  |  |
-| ML | Mali | X |  |  |
-| MM | Myanmar | X |  |  |
-| MN | Mongolia |  |  |  |
-| MR | Mauritania | X |  |  |
-| MS | Montserrat |  |  |  |
-| MU | Maurizio |  |  |  |
-| MV | Maldive |  |  |  |
-| MW | Malawi | X |  |  |
-| MY | Malaysia |  |  |  |
-| MZ | Mozambico | X |  |  |
-| NE | Niger | X |  |  |
-| NG | Nigeria |  |  |  |
-| NI | Nicaragua |  |  |  |
-| NP | Nepal | X |  |  |
-| NR | Nauru |  |  |  |
-| NU | Niue |  |  |  |
-| PG | Papua Nuova Guinea |  |  |  |
-| PK | Pakistan |  |  |  |
-| PW | Palau |  |  |  |
-| PY | Paraguay |  |  |  |
-| RW | Ruanda | X |  |  |
-| SB | Isole Salomone | X |  |  |
-| SC | Seicelle |  |  |  |
-| SD | Sudan | X | X |  |
-| SH | Sant’Elena |  |  |  |
-| SL | Sierra Leone | X |  |  |
-| SN | Senegal | X |  |  |
-| SO | Somalia | X | X |  |
-| SR | Suriname |  |  |  |
-| SS | Sudan del Sud |  |  |  |
-| ST | São Tomé e Príncipe | X |  |  |
-| SV | El Salvador |  |  |  |
-| SY | Siria |  |  |  |
-| TD | Ciad | X | X |  |
-| TG | Togo | X |  |  |
-| TH | Thailandia |  |  |  |
-| TJ | Tagikistan |  |  |  |
-| TK | Tokelau |  |  |  |
-| TL | Timor-Leste | X |  |  |
-| TM | Turkmenistan |  |  |  |
-| TO | Tonga |  |  |  |
-| TV | Tuvalu | X |  |  |
-| TZ | Tanzania | X |  |  |
-| UG | Uganda | X |  |  |
-| UY | Uruguay |  |  |  |
-| UZ | Uzbekistan |  |  |  |
-| VC | Saint Vincent e Grenadine |  |  |  |
-| VE | Venezuela |  |  |  |
-| VN | Vietnam |  |  |  |
-| VU | Vanuatu | X |  |  |
-| WF | Wallis e Futuna |  |  |  |
-| WS | Samoa | X |  |  |
-| XK | Kosovo |  |  |  |
-| YE | Yemen | X |  |  |
-| ZM | Zambia | X |  |  |
-| ZW | Zimbabwe |  |  |  |
+| A | B | C | D |
+|---|---|---|---|
+| AF | Afghanistan | X |  |
+| AM | Armenia |  |  |
+| AO | Angola | X |  |
+| AR | Argentina |  |  |
+| AZ | Azerbaigian |  |  |
+| BD | Bangladesh | X |  |
+| BF | Burkina Faso | X |  |
+| BI | Burundi | X |  |
+| BJ | Benin | X |  |
+| BO | Bolivia |  |  |
+| BR | Brasile |  | Le aliquote di dazio preferenziali delle voci di tariffa 0901.1200/2200 (caffè) e 1701 (zuccheri di canna o di barbabietola e saccarosio chimicamente puro, allo stato solido) della tariffa doganale svizzera non sono applicabili alle merci originarie di questo Paese. |
+| BT | Bhutan | X |  |
+| BY | Bielorussia |  |  |
+| BZ | Belize |  |  |
+| CD | Repubblica Democratica del Congo | X |  |
+| CF | Repubblica centrafricana | X |  |
+| CG | Repubblica del Congo |  |  |
+| CI | Costa d’Avorio |  |  |
+| CM | Camerun |  |  |
+| CU | Cuba |  |  |
+| CV | Capo Verde |  |  |
+| DJ | Gibuti | X |  |
+| DM | Dominica |  |  |
+| DO | Repubblica dominicana |  |  |
+| DZ | Algeria |  |  |
+| ER | Eritrea | X |  |
+| ET | Etiopia | X |  |
+| FJ | Figi |  |  |
+| FM | Micronesia |  |  |
+| GA | Gabon |  |  |
+| GD | Grenada |  |  |
+| GH | Ghana |  |  |
+| GM | Gambia | X |  |
+| GN | Guinea | X |  |
+| GQ | Guinea equatoriale |  |  |
+| GT | Guatemala |  |  |
+| GW | Guinea-Bissau | X |  |
+| GY | Guyana |  |  |
+| HN | Honduras |  |  |
+| HT | Haiti | X |  |
+| IQ | Iraq |  |  |
+| IR | Iran |  |  |
+| JM | Giamaica |  |  |
+| KE | Kenia |  |  |
+| KG | Kirghizistan |  |  |
+| KH | Cambogia | X |  |
+| KI | Kiribati | X |  |
+| KM | Comore | X |  |
+| KP | Repubblica popolare democratica di Corea |  |  |
+| KZ | Kazakistan |  |  |
+| LA | Laos | X |  |
+| LC | Saint Lucia |  |  |
+| LK | Sri Lanka |  |  |
+| LR | Liberia | X |  |
+| LY | Libia |  |  |
+| MG | Madagascar | X |  |
+| MH | Isole Marshall |  |  |
+| ML | Mali | X |  |
+| MM | Myanmar | X |  |
+| MN | Mongolia |  |  |
+| MR | Mauritania | X |  |
+| MS | Montserrat |  |  |
+| MU | Maurizio |  |  |
+| MV | Maldive |  |  |
+| MW | Malawi | X |  |
+| MY | Malaysia |  |  |
+| MZ | Mozambico | X |  |
+| NE | Niger | X |  |
+| NG | Nigeria |  |  |
+| NI | Nicaragua |  |  |
+| NP | Nepal | X |  |
+| NR | Nauru |  |  |
+| NU | Niue |  |  |
+| PG | Papua Nuova Guinea |  |  |
+| PK | Pakistan |  |  |
+| PW | Palau |  |  |
+| PY | Paraguay |  |  |
+| RW | Ruanda | X |  |
+| SB | Isole Salomone | X |  |
+| SD | Sudan | X |  |
+| SH | Sant’Elena |  |  |
+| SL | Sierra Leone | X |  |
+| SN | Senegal | X |  |
+| SO | Somalia | X |  |
+| SR | Suriname |  |  |
+| SS | Sudan del Sud | X |  |
+| ST | São Tomé e Príncipe | X |  |
+| SV | El Salvador |  |  |
+| SY | Siria |  |  |
+| TD | Ciad | X |  |
+| TG | Togo | X |  |
+| TH | Thailandia |  |  |
+| TJ | Tagikistan |  |  |
+| TK | Tokelau |  |  |
+| TL | Timor-Leste | X |  |
+| TM | Turkmenistan |  |  |
+| TO | Tonga |  |  |
+| TV | Tuvalu | X |  |
+| TZ | Tanzania | X |  |
+| UG | Uganda | X |  |
+| UY | Uruguay |  |  |
+| UZ | Uzbekistan |  |  |
+| VC | Saint Vincent e Grenadine |  |  |
+| VE | Venezuela |  |  |
+| VN | Vietnam |  |  |
+| VU | Vanuatu |  |  |
+| WF | Wallis e Futuna |  |  |
+| WS | Samoa |  |  |
+| XK | Kosovo |  |  |
+| YE | Yemen | X |  |
+| ZM | Zambia | X |  |
+| ZW | Zimbabwe |  |  |
 
 Allegato 2
 
-(art. 3 e 4)
+(art. 3 cpv. 1, 4 cpv. 1 e 8 cpv. 3)
 
 # Elenco delle preferenze
 
-| Voce di tariffa<sup>[^15]</sup> | Aliquota di dazio preferenziale |  | Contingenti doganali; disposizioni particolari |  |  |
+| Voce di tariffa<sup>[^17]</sup> | Aliquota di dazio preferenziale |  | Contingenti doganali; disposizioni particolari |  |  |
 |---|---|---|---|---|---|
 |  | applicabile | Aliquota normale meno |  |  |  |
 |  |  | Fr./pezzo | Fr./pezzo |  |  |
@@ -318,7 +315,8 @@ Allegato 2
 |  | 60 11 |  | 6.— |  |  |
 |  | 60 21 |  | 15.— |  |  |
 |  | 60 91 |  | 30.— |  |  |
-| 0208. | 10 00/90 90 |  | 15.— |  |  |
+| 0208. | 10 00 |  | 15.— |  |  |
+| 0208. | 30 00/90 90 | esente |  |  |  |
 | 0210. | 11 10 | esente |  |  |  |
 |  | 11 91 |  | 75.— |  |  |
 |  | 19 10 | esente |  |  |  |
@@ -346,7 +344,7 @@ Allegato 2
 | 69 20 | esente |  |  |  |  |
 | 0402. | 21 11 |  | 25.— |  |  |
 |  | 91 10 |  | 5.— |  |  |
-| 0403. | 20 91/20 99 | em[^16] |  |  |  |
+| 0403. | 20 91/20 99 | em[^18] |  |  |  |
 |  | 90 31, 90 41 | em |  |  |  |
 |  | 90 49, 90 61 | em |  |  |  |
 |  | 90 72/90 79 | em |  |  |  |
@@ -789,17 +787,19 @@ Voci di tariffa 1701.1100/9999 (zuccheri di canna o di barbabietola e saccarosio
 
 [^1]: RS 632.91
 [^2]: RS 632.10
-[^3]: RS 946.39. Il rimando è stato adattato in applicazione dell’art. 12 cpv. 2 della L del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512).
-[^4]: Introdotto dall’all. 2 n. 1 dell’O del 18 nov. 2015 sulla riduzione temporanea delle aliquote di dazio per tessili (RU 2015 4935). Abrogato dall’all. 2 cifra II n. 6 dell’O del 15 feb. 2023 concernente la modifica della tariffa doganale, con effetto dal 1° gen. 2024 (RU 2023 86).
-[^5]: Nuovo testo giusta la cifra I dell’O del 7 dic. 2007, in vigore dal 1° gen. 2008 (RU 2007 7053).
-[^6]: Nuovo testo giusta la cifra I dell’O del 25 mar. 2009, in vigore dal 1° apr. 2009 (RU 2009 1149).
-[^7]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937), con effetto dal 1° gen. 2013. Di detta mod. è tenuto conto in tutto il presente testo.
-[^8]: Nuove voci di tariffa giusta l’all. 3 n. 11 dell’O del 22 giu. 2011 concernente la modifica della tariffa doganale, in vigore dal 1° gen. 2012 (RU 2011 3331).
-[^9]: La designazione dell’unità amministrativa è adattata in applicazione dell’art. 20 cpv. 2 dell’O del 7 ott. 2015 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal 1° gen. 2022 (RU 2021 589).
-[^10]: RS 0.632.11
-[^11]: RS 946.39. Il rimando è stato adattato in applicazione dell’art. 12 cpv. 2 della L del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512).
-[^12]: RS 946.201
-[^13]: [RU 1997 466, 1998 2679, 1999 1694 3584, 2001 720 2387 3380, 2002 740 cifra III n. 2, 2004 1427 4707, 2005 581 2291, 2006 797 867 all. n. 4 2995 all. 4 cifra II n. 9 5751]
-[^14]: Abrogato dall’all. 3 n. 11 dell’O del 22 giu. 2011 concernente la modifica della tariffa doganale, con effetto dal 1° gen. 2012 (RU 2011 3331).
-[^15]: RS 632.10, allegato
-[^16]: elemento mobile
+[^3]: Introdotto dalla cifra I dell’O del 29 gen. 2025, in vigore dal 1° apr. 2026 (RU 2025 93, 251 cifra I).
+[^4]: RS 946.39. Il rimando è stato adattato in applicazione dell’art. 12 cpv. 2 della L del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512).
+[^5]: Introdotto dall’all. 2 n. 1 dell’O del 18 nov. 2015 sulla riduzione temporanea delle aliquote di dazio per tessili (RU 2015 4935). Abrogato dall’all. 2 cifra II n. 6 dell’O del 15 feb. 2023 concernente la modifica della tariffa doganale, con effetto dal 1° gen. 2024 (RU 2023 86).
+[^6]: Nuovo testo giusta la cifra I dell’O del 7 dic. 2007, in vigore dal 1° gen. 2008 (RU 2007 7053).
+[^7]: Nuovo testo giusta la cifra I dell’O del 25 mar. 2009, in vigore dal 1° apr. 2009 (RU 2009 1149).
+[^8]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937), con effetto dal 1° gen. 2013. Di detta mod. è tenuto conto in tutto il presente testo.
+[^9]: Nuove voci di tariffa giusta l’all. 3 n. 11 dell’O del 22 giu. 2011 concernente la modifica della tariffa doganale, in vigore dal 1° gen. 2012 (RU 2011 3331).
+[^10]: La designazione dell’unità amministrativa è adattata in applicazione dell’art. 20 cpv. 2 dell’O del 7 ott. 2015 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal 1° gen. 2022 (RU 2021 589).
+[^11]: RS 0.632.11
+[^12]: Abrogato dalla cifra I dell’O del 29 gen. 2025, con effetto dal 1° avr. 2026 (RU 2025 93, 251 cifra I ).
+[^13]: RS 946.39. Il rimando è stato adattato in applicazione dell’art. 12 cpv. 2 della L del 17 nov. 2004 sulle pubblicazioni ufficiali (RS 170.512).
+[^14]: RS 946.201
+[^15]: [RU 1997 466; 1998 2679; 1999 1694, 3584; 2001 720, 2387, 3380; 2002 740 cifra III n. 2; 2004 1427, 4707; 2005 581, 2291; 2006 797, 867 all. n. 4, 2995 all. 4 cifra II n. 9, 5751]
+[^16]: Abrogato dall’all. 3 n. 11 dell’O del 22 giu. 2011 concernente la modifica della tariffa doganale, con effetto dal 1° gen. 2012 (RU 2011 3331).
+[^17]: RS 632.10, allegato
+[^18]: elemento mobile
