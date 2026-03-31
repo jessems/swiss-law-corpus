@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1962/1364_1409_1420"
 title: "Ordonnance du 13 novembre 1962 sur les règles de la circulation routière (OCR)"
 short: "OCR"
 lang: "fr"
-version: "2025-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1962/1364_1409_1420/20250701/fr/xml/fedlex-data-admin-ch-eli-cc-1962-1364_1409_1420-20250701-fr-xml-2.xml"
+version: "2026-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1962/1364_1409_1420/20260401/fr/xml/fedlex-data-admin-ch-eli-cc-1962-1364_1409_1420-20260401-fr-xml-13.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur les règles de la circulation routière
 
 (OCR)[^1]
 
-du 13 novembre 1962 (État le 1<sup>er</sup> juillet 2025)
+du 13 novembre 1962 (État le 1<sup>er</sup> avril 2026)
 
 Le Conseil fédéral suisse,
 
@@ -1512,7 +1512,7 @@ Sont admises toutefois, avec l’autorisation des cantons:
 - b. les courses mettant en jeu l’habileté des concurrents à circuler sur un terrain difficile;
 - c. les courses de véhicules spéciaux dont la cylindrée n’excède pas 250 cm<sup>3</sup>, telles que les courses dites de karts;
 - d. les slaloms pour automobiles;
-- e. les courses effectuées dans le cadre du championnat de Formule E.[^406]
+- e. …[^406]
 
 ###### Art. 95 Autorisation
 
@@ -1524,7 +1524,7 @@ Sont admises toutefois, avec l’autorisation des cantons:
 
 <sup>4</sup> Si le règlement de la course prévoit une vitesse moyenne, l’organisateur de la manifestation effectuera des contrôles secrets et les dépassements de la vitesse seront pris en considération lors du classement.
 
-<sup>5</sup> En ce qui concerne les courses effectuées dans le cadre du championnat de Formule E, l’autorité cantonale fixe une vitesse maximale adaptée au circuit et aux véhicules dans l’autorisation qu’elle délivre. Elle s’assure que la vitesse maximale autorisée est contrôlée et respectée.[^407]
+<sup>5</sup> …[^407]
 
 * En ce qui concerne l’attestation d’assurance, voir les art. 30 et 31 de l’O du 20 nov. 1959 sur l’assurance des véhicules[^408].
 
