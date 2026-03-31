@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "613.31"
 title: "Vollzugsverordnung zum Bundesgesetz über die direkte Bundessteuer"
 lang: "de"
-version: "2016-01-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/613.31/versions/4438/show_as_json"
+version: "2026-04-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/613.31/versions/5630/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15970"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Vollzugsverordnung zum Bundesgesetz über die direkte Bundessteuer
 
-Vom 18.10.1994 (Stand 01.01.2016)
+Vom 18.10.1994 (Stand 01.04.2026)
 
 Der Regierungsrat des Kantons Solothurn
 
@@ -35,7 +35,7 @@ beschliesst:
 
 ###### § 2 Veranlagungsbehörden; Art. 104 DBG
 
-<sup>1</sup> Die Veranlagungsbehörden nach § 121 des Gesetzes über die Staats- und Gemeindesteuern vom 1. Dezember 1985[^4] veranlagen die natürlichen Personen.\*
+<sup>1</sup> Die natürlichen Personen werden durch das Kantonale Steueramt veranlagt.\*
 
 <sup>2</sup> Die juristischen Personen werden durch das Kantonale Steueramt veranlagt.
 
@@ -43,7 +43,7 @@ beschliesst:
 
 ###### § 3 Hilfsorgane; Art. 122 DBG
 
-<sup>1</sup> Die nach § 124 des Gesetzes über die Staats- und Gemeindesteuern gewählten Staatssteuerregisterführer und -führerinnen bereiten nach Weisung des Kantonalen Steueramtes und des Leiters oder der Leiterin der Veranlagungsbehörde die Veranlagung vor.\*
+<sup>1</sup> Die nach § 124 Gesetzes über die Staats- und Gemeindesteuern vom 1. Dezember 1985[^4] gewählten Staatssteuerregisterführerinnen und -führer bereiten nach Weisung des Kantonalen Steueramtes die Veranlagung vor.\*
 
 ###### § 4 Kantonale Steuerrekurskommission; Art. 104 Abs. 3 DBG
 
@@ -51,7 +51,7 @@ beschliesst:
 
 ###### § 5 Ausstand; Art. 109 DBG
 
-<sup>1</sup> Über Ausstand und Ablehnung von Mitgliedern des Kantonalen Steuergerichts entscheidet das Gericht nach den §§ 94-100 des Gesetzes über die Gerichtsorganisation, über den Ausstand von Beamten und Angestellten des Kantonalen Steueramtes und der Veranlagungsbehörden das Finanzdepartement.
+<sup>1</sup> Über Ausstand und Ablehnung von Mitgliedern des Kantonalen Steuergerichts entscheidet das Gericht nach den §§ 94-100 des Gesetzes über die Gerichtsorganisation[^6], über den Ausstand von Beamten und Angestellten des Kantonalen Steueramtes das Finanzdepartement.\*
 
 ###### § 6 Organisation und Verfahren
 
@@ -59,9 +59,9 @@ beschliesst:
 
 # 2. Veranlagung und Rechtsmittelverfahren
 
-###### § 7 Veranlagungskreise
+###### § 7 Veranlagungskreis\*
 
-<sup>1</sup> Die Veranlagungskreise für die natürlichen Personen sind die vom Regierungsrat für die Veranlagung der Staats- und Gemeindesteuern bezeichneten Veranlagungskreise.
+<sup>1</sup> Veranlagungskreis für die natürlichen Personen ist der Kanton Solothurn.\*
 
 <sup>2</sup> Veranlagungskreis für die juristischen Personen ist der Kanton.
 
@@ -73,11 +73,11 @@ beschliesst:
 
 <sup>1</sup> Wenn der streitige Quellensteuerabzug sowohl die Staats- und Gemeindesteuern als auch die direkte Bundessteuer betrifft, gelten die Einsprache und der Rekurs nach kantonalem Recht auch als Einsprache und Beschwerde gegen die entsprechenden Verfügungen über die direkte Bundessteuer.
 
-<sup>2</sup> Das Verfahren richtet sich nach den §§ 149-151, 155 und 160-164 des Gesetzes über die Staats- und Gemeindesteuern vom 1. Dezember 1985[^6].
+<sup>2</sup> Das Verfahren richtet sich nach den §§ 149-151, 155 und 160-164 des Gesetzes über die Staats- und Gemeindesteuern vom 1. Dezember 1985[^7].
 
 ###### § 10 Verfahrenskosten; Art. 123 Abs. 2, 135 Abs. 3, 144 Abs. 5, 167 Abs. 4 und 183 Abs. 4 DBG
 
-<sup>1</sup> Die Kosten von Untersuchungsmassnahmen im Veranlagungs-, Einsprache- und Hinterziehungsverfahren sowie die Kosten des Beschwerdeverfahrens vor dem Kantonalen Steuergericht und jene des Erlassverfahrens werden nach dem Gebührentarif vom 24. Oktober 1979[^7] bestimmt.
+<sup>1</sup> Die Kosten von Untersuchungsmassnahmen im Veranlagungs-, Einsprache- und Hinterziehungsverfahren sowie die Kosten des Beschwerdeverfahrens vor dem Kantonalen Steuergericht und jene des Erlassverfahrens werden nach dem Gebührentarif vom 24. Oktober 1979[^8] bestimmt.
 
 ###### § 10<sup>bis</sup>\* …
 
@@ -89,7 +89,7 @@ beschliesst:
 
 <sup>1</sup> Für die Errichtung des Inventars nach den Artikeln 154-159 DBG sind die Amtschreibereien und die Inventurbeamten der Einwohnergemeinden zuständig.
 
-<sup>2</sup> Das Verfahren richtet sich, soweit das Bundesrecht nicht eine weitergehende Regelung enthält, nach den §§ 171-193 des Gesetzes über die Einführung des Schweizerischen Zivilgesetzbuches (EG ZGB) vom 4. April 1954[^8].
+<sup>2</sup> Das Verfahren richtet sich, soweit das Bundesrecht nicht eine weitergehende Regelung enthält, nach den §§ 171-193 des Gesetzes über die Einführung des Schweizerischen Zivilgesetzbuches (EG ZGB) vom 4. April 1954[^9].
 
 # 4. Bezug und Sicherung der Steuer
 
@@ -123,7 +123,7 @@ beschliesst:
 
 ###### § 16 Eintrag im Grundbuch; Art. 172 DBG
 
-<sup>1</sup> Die Zustimmung zur Eintragung des Erwerbers oder der Erwerberin als neuer Eigentümer oder neue Eigentümerin im Grundbuch, wenn der Veräusserer oder die Veräussererin ausschliesslich aufgrund von Grundbesitz steuerpflichtig ist, erteilt oder verweigert die zuständige Veranlagungsbehörde.
+<sup>1</sup> Die Zustimmung zur Eintragung des Erwerbers oder der Erwerberin als neuer Eigentümer oder neue Eigentümerin im Grundbuch, wenn die Veräusserin oder der Veräusserer ausschliesslich aufgrund von Grundbesitz steuerpflichtig ist, erteilt oder verweigert das Kantonale Steueramt.\*
 
 ###### § 17 Abschreibung uneinbringlicher Beträge
 
@@ -137,7 +137,7 @@ beschliesst:
 
 ###### § 19 Steuervergehen; Art. 188 Abs. 1 DBG
 
-<sup>1</sup> Die Steuervergehen nach Artikel 188 und 189 DBG werden durch die Gerichte beurteilt. Das Verfahren richtet sich nach der Schweizerischen Strafprozessordnung vom 5. Oktober 2007[^9].\*
+<sup>1</sup> Die Steuervergehen nach Artikel 188 und 189 DBG werden durch die Gerichte beurteilt. Das Verfahren richtet sich nach der Schweizerischen Strafprozessordnung vom 5. Oktober 2007[^10].\*
 
 # 6. Schlussbestimmungen
 
@@ -145,8 +145,8 @@ beschliesst:
 
 <sup>1</sup> Mit dem Inkrafttreten dieser Vollzugsverordnung sind alle ihr widersprechenden Bestimmungen aufgehoben, insbesondere
 
-- a) die Vollzugsverordnung zum Bundesratsbeschluss über die Erhebung einer Wehrsteuer vom 25. Juni 1941[^10];
-- b) die Ausführungsbestimmung zur Verordnung des Bundesrates über besondere Steuerkontrollorgane vom 20. Dezember 1977[^11].
+- a) die Vollzugsverordnung zum Bundesratsbeschluss über die Erhebung einer Wehrsteuer vom 25. Juni 1941[^11];
+- b) die Ausführungsbestimmung zur Verordnung des Bundesrates über besondere Steuerkontrollorgane vom 20. Dezember 1977[^12].
 
 ###### § 21 Inkrafttreten
 
@@ -172,6 +172,12 @@ GS 93, 286
 | 31.08.2015 | 01.01.2016 | § 10<sup>ter</sup> | aufgehoben | GS 2015, 41 |
 | 31.08.2015 | 01.01.2016 | § 14 Abs. 1 | geändert | GS 2015, 41 |
 | 31.08.2015 | 01.01.2016 | § 14 Abs. 3 | aufgehoben | GS 2015, 41 |
+| 24.02.2026 | 01.04.2026 | § 2 Abs. 1 | geändert | GS 2026, 2 |
+| 24.02.2026 | 01.04.2026 | § 3 Abs. 1 | geändert | GS 2026, 2 |
+| 24.02.2026 | 01.04.2026 | § 5 Abs. 1 | geändert | GS 2026, 2 |
+| 24.02.2026 | 01.04.2026 | § 7 | Sachüberschrift geändert | GS 2026, 2 |
+| 24.02.2026 | 01.04.2026 | § 7 Abs. 1 | geändert | GS 2026, 2 |
+| 24.02.2026 | 01.04.2026 | § 16 Abs. 1 | geändert | GS 2026, 2 |
 
 # \* Änderungstabelle - Nach Artikel
 
@@ -180,7 +186,12 @@ GS 93, 286
 | Erlass | 18.10.1994 | 01.01.1995 | Erstfassung | GS 93, 286 |
 | § 1 Abs. 2, c) | 29.10.2007 | 01.01.2008 | geändert | - |
 | § 2 Abs. 1 | 31.08.2015 | 01.01.2016 | geändert | GS 2015, 41 |
+| § 2 Abs. 1 | 24.02.2026 | 01.04.2026 | geändert | GS 2026, 2 |
 | § 3 Abs. 1 | 31.08.2015 | 01.01.2016 | geändert | GS 2015, 41 |
+| § 3 Abs. 1 | 24.02.2026 | 01.04.2026 | geändert | GS 2026, 2 |
+| § 5 Abs. 1 | 24.02.2026 | 01.04.2026 | geändert | GS 2026, 2 |
+| § 7 | 24.02.2026 | 01.04.2026 | Sachüberschrift geändert | GS 2026, 2 |
+| § 7 Abs. 1 | 24.02.2026 | 01.04.2026 | geändert | GS 2026, 2 |
 | § 10<sup>bis</sup> | 22.08.2000 | 01.01.2001 | eingefügt | - |
 | § 10<sup>bis</sup> | 31.08.2015 | 01.01.2016 | aufgehoben | GS 2015, 41 |
 | § 10<sup>ter</sup> | 22.08.2000 | 01.01.2001 | eingefügt | - |
@@ -190,6 +201,7 @@ GS 93, 286
 | § 14 Abs. 1 | 31.08.2015 | 01.01.2016 | geändert | GS 2015, 41 |
 | § 14 Abs. 3 | 31.08.2015 | 01.01.2016 | aufgehoben | GS 2015, 41 |
 | § 14 Abs. 4 | 29.10.2007 | 01.01.2008 | eingefügt | - |
+| § 16 Abs. 1 | 24.02.2026 | 01.04.2026 | geändert | GS 2026, 2 |
 | § 19 Abs. 1 | 09.11.2010 | 01.02.2011 | geändert | - |
 
 [^1]: SR 642.11.
@@ -197,9 +209,10 @@ GS 93, 286
 [^3]: Im ganzen Erlass neue Bezeichnung vom 22. August 2000
 [^4]: BGS 614.11.
 [^5]: BGS 125.12.
-[^6]: BGS 614.11.
-[^7]: BGS 615.11.
-[^8]: BGS 211.1.
-[^9]: SR 312.0.
-[^10]: GS 75, 237 (BGS 613.31).
-[^11]: GS 87, 389 (BGS 613.313).
+[^6]: BGS 125.12.
+[^7]: BGS 614.11.
+[^8]: BGS 615.11.
+[^9]: BGS 211.1.
+[^10]: SR 312.0.
+[^11]: GS 75, 237 (BGS 613.31).
+[^12]: GS 87, 389 (BGS 613.313).
