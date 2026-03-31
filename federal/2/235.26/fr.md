@@ -4,8 +4,8 @@ sr: "235.26"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/747"
 title: "Ordonnance du 25 septembre 2020 sur le système d'information Plato (Ordonnance Plato)"
 lang: "fr"
-version: "2023-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/747/20230901/fr/xml/fedlex-data-admin-ch-eli-cc-2020-747-20230901-fr-xml-5.xml"
+version: "2026-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/747/20260401/fr/xml/fedlex-data-admin-ch-eli-cc-2020-747-20260401-fr-xml.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordonnance<br>sur le système d’information Plato
 
 (Ordonnance Plato)
 
-du 25 septembre 2020 (État le 1<sup>er</sup> septembre 2023)
+du 25 septembre 2020 (État le 1<sup>er</sup> avril 2026)
 
 Le Conseil fédéral suisse,
 
@@ -70,9 +70,9 @@ Plato est constitué d’une interface utilisateur et des bases de données ind�
 
 <sup>4</sup> Tous les droits de traitement s’exercent par le biais d’une procédure d’accès en ligne.
 
-###### Art. 7 Communication de données
+###### Art. 7[^6] Communication de données
 
-Des données relatives à des experts déployés en mission peuvent être communiquées au Centre de gestion des crises du DFAE et à la Direction consulaire afin de permettre à ces unités de s’acquitter de leurs missions dans le cadre de la gestion de crises et d’incidents de sécurité ainsi que de la préparation aux crises.
+Des données relatives à des experts déployés en mission peuvent être communiquées à la Direction consulaire afin de lui permettre de s’acquitter de ses missions dans le cadre de la gestion de crises et d’incidents de sécurité ainsi que de la préparation aux crises.
 
 ###### Art. 8 Destruction de données
 
@@ -118,7 +118,7 @@ La DSH et le Domaine AH/CSA édictent un règlement relatif au traitement des do
 
 <sup>1</sup> Les accès à Plato et les modifications qui y sont effectuées sont journalisés en permanence.
 
-<sup>2</sup> Les procès-verbaux de journalisation sont conservés pendant un an, séparément du système dans lequel les données personnelles sont traitées.[^6]
+<sup>2</sup> Les procès-verbaux de journalisation sont conservés pendant un an, séparément du système dans lequel les données personnelles sont traitées.[^7]
 
 # Section 5 Entrée en vigueur
 
@@ -154,7 +154,7 @@ Annexe
 - 18. Langue de correspondance
 - 19. Compétences linguistiques
 - 20. Diplômes et certificats de langues
-- 21. Numéro AVS au sens de l’art. 50*c* de la loi fédérale du 20 décembre 1946 sur l’assurance-vieillesse et survivants[^7]
+- 21. Numéro AVS au sens de l’art. 50*c* de la loi fédérale du 20 décembre 1946 sur l’assurance-vieillesse et survivants[^8]
 - 22. Numéro personnel
 - 23. Indications relatives aux documents officiels (date et lieu de dépôt)
 - 24. Profession et formation
@@ -265,5 +265,6 @@ Annexe
 [^3]: Nouvelle teneur selon l’annexe 2 ch. II 34 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
 [^4]: RS 193.9
 [^5]: RS 172.211.31
-[^6]: Nouvelle teneur selon l’annexe 2 ch. II 34 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
-[^7]: RS 831.10
+[^6]: Nouvelle teneur selon le ch. II 3 de l’O du 11 fév. 2026, en vigueur depuis le 1er avr. 2026 (RO 2026 93).
+[^7]: Nouvelle teneur selon l’annexe 2 ch. II 34 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
+[^8]: RS 831.10
