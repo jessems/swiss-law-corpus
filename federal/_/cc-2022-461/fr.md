@@ -4,8 +4,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2022/461"
 title: "Ordonnance du 29 juin 2022 relative à la coopération internationale en matière de sécurité des frontières (OCISF)"
 short: "OCISF"
 lang: "fr"
-version: "2022-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/461/20220901/fr/xml/fedlex-data-admin-ch-eli-cc-2022-461-20220901-fr-xml-3.xml"
+version: "2026-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/461/20260401/fr/xml/fedlex-data-admin-ch-eli-cc-2022-461-20260401-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordonnance<br>relative à la coopération internationale<br>en matière de sécu
 
 (OCISF)
 
-du 29 juin 2022 (État le 1<sup>er</sup> septembre 2022)
+du 29 juin 2022 (État le 1<sup>er</sup> avril 2026)
 
 Le Conseil fédéral suisse,
 
@@ -34,20 +34,22 @@ La présente ordonnance règle:
 - a. les modalités de la coopération opérationnelle entre l’Office fédéral de la douane et de la sécurité des frontières (OFDF), l’Agence européenne de garde-frontières et de garde-côtes (Agence) et les autres États Schengen au sens du règlement (UE) 2019/1896[^4];
 - b. l’engagement de collaborateurs de l’OFDF à l’étranger dans le cadre de la coopération avec l’Agence;
 - c. l’engagement de personnel étranger en Suisse dans le cadre de la coopération avec l’Agence;
-- d. l’engagement de conseillers en matière de documents.
+- d.[^5] l’engagement à l’étranger de conseillers en matière de documents.
 
-<sup>2</sup> Elle règle les modalités de l’engagement à l’étranger des collaborateurs de l’OFDF visés à l’al. 1, let. b, dans la mesure où l’Agence ou leur État d’affectation n’est pas compétent en la matière, ainsi que les particularités des rapports de travail en dérogation à l’ordonnance du 3 juillet 2001 sur le personnel de la Confédération (OPers)[^5].
+<sup>2</sup> Elle règle les modalités de l’engagement à l’étranger des collaborateurs de l’OFDF visés à l’al. 1, let. b, dans la mesure où l’Agence ou l’État d’affectation n’est pas compétent en la matière, ainsi que les particularités des rapports de travail en dérogation à l’ordonnance du 3 juillet 2001 sur le personnel de la Confédération (OPers)[^6].[^7]
 
 <sup>3</sup> Elle règle les engagements en Suisse du personnel étranger visé à l’al. 1, let. c.
 
-<sup>4</sup> La coopération dans le cadre d’interventions internationales en matière de retour est régie par les art. 15*b* à 15*e*<sup>quinquies</sup> de l’ordonnance du 11 août 1999 sur l’exécution du renvoi et de l’expulsion d’étrangers[^6].
+<sup>4</sup> La coopération dans le cadre d’interventions internationales en matière de retour est régie par les art. 15*b* à 15*e*<sup>quinquies</sup> de l’ordonnance du 11 août 1999 sur l’exécution du renvoi et de l’expulsion d’étrangers[^8].
 
 ###### Art. 2 Définitions
 
 On entend par:
 
 - a. *personnel étranger:* les collaborateurs d’autorités étrangères qui participent en Suisse, en compagnie de personnel suisse, à des engagements aux frontières extérieures de l’espace Schengen ainsi que le personnel de l’Agence;
-- b. *conseillers en matière de documents:* les collaborateurs de l’OFDF qui assistent notamment les autorités étrangères compétentes en matière de contrôle des frontières, les entreprises de transport aérien et les représentations à l’étranger dans le contrôle des documents.
+- b. *conseillers en matière de documents:* les collaborateurs de l’OFDF qui assistent notamment les autorités étrangères compétentes en matière de contrôle des frontières, les entreprises de transport aérien et les représentations à l’étranger dans le contrôle des documents;
+- c.[^9] *engagements au profit de l’Agence:* les activités dans le cadre desquelles les collaborateurs de l’OFDF accomplissent des tâches opérationnelles ou administratives à l’étranger directement pour l’Agence;
+- d.[^10] *jours d’engagement:* les jours que les collaborateurs de l’OFDF engagés passent effectivement sur place à l’étranger, y compris les trajets d’aller et de retour; les jours de vacances ne sont pas considérés comme des jours d’engagement.
 
 # Section 2 Tâches de l’OFDF et échange de données
 
@@ -64,7 +66,7 @@ On entend par:
 Il coopère avec l’Agence et les autres États Schengen notamment dans les domaines suivants:
 
 - a. l’évaluation de la vulnérabilité;
-- b. l’analyse des risques et la connaissance de la situation, y compris le réseau EUROSUR, conformément aux sections 3 et 4 du règlement (UE) 2019/1896[^7];
+- b. l’analyse des risques et la connaissance de la situation, y compris le réseau EUROSUR, conformément aux sections 3 et 4 du règlement (UE) 2019/1896[^11];
 - c. le respect des droits fondamentaux;
 - d. les équipements techniques;
 - e. les procédures de recours introduites par l’Agence à l’encontre de collaborateurs de l’OFDF;
@@ -77,7 +79,7 @@ Il coopère avec l’Agence et les autres États Schengen notamment dans les dom
 
 ###### Art. 4 Engagements de collaborateurs de l’OFDF à l’étranger
 
-<sup>1</sup> L’OFDF met à disposition du personnel selon les annexes II à IV du règlement (UE) 2019/1896[^8].
+<sup>1</sup> L’OFDF met à disposition du personnel selon les annexes II à IV du règlement (UE) 2019/1896[^12].
 
 <sup>2</sup> Si une situation exceptionnelle, en Suisse, affecte sérieusement l’exécution de tâches nationales, il peut rejeter des demandes de mise à disposition de personnel supplémentaire issu de la réserve de réaction rapide au sens de l’annexe IV du règlement (UE) 2019/1896.
 
@@ -99,7 +101,7 @@ L’OFDF détache à l’étranger, en vue de lutter contre la migration illéga
 
 Afin que l’Agence puisse accomplir ses tâches, l’OFDF lui communique, d’office ou sur demande, les données suivantes:
 
-- a. les données personnelles visées aux art. 88, al. 2, 89, al. 2, et 90, al. 1, du règlement (UE) 2019/1896[^9];
+- a. les données personnelles visées aux art. 88, al. 2, 89, al. 2, et 90, al. 1, du règlement (UE) 2019/1896[^13];
 - b. les données concernant des personnes qui ont franchi les frontières extérieures sans autorisation;
 - c. les numéros de plaques d’immatriculation et numéros d’identification de véhicules;
 - d. les numéros d’identification de navires et d’aéronefs.
@@ -123,7 +125,7 @@ Il communique les données uniquement si l’Agence en a besoin dans l’un des 
 
 ###### Art. 8 Généralités
 
-<sup>1</sup> Pour l’engagement de personnel à l’étranger, l’OFDF se fonde sur l’OPers[^10], l’ordonnance du DFF du 6 décembre 2001 concernant l’ordonnance sur le personnel de la Confédération (O-OPers)[^11] et, par analogie, sur l’ordonnance du DFAE du 20 septembre 2002 concernant l’ordonnance sur le personnel de la Confédération (O-OPers-DFAE)[^12], sous réserve des dérogations prévues à l’al. 3.
+<sup>1</sup> Pour l’engagement de personnel à l’étranger, l’OFDF se fonde sur l’OPers[^14], l’ordonnance du DFF du 6 décembre 2001 concernant l’ordonnance sur le personnel de la Confédération (O-OPers)[^15] et, par analogie, sur l’ordonnance du DFAE du 20 septembre 2002 concernant l’ordonnance sur le personnel de la Confédération (O-OPers-DFAE)[^16], sous réserve des dérogations prévues à l’al. 3.
 
 <sup>2</sup>
 
@@ -136,13 +138,13 @@ Il peut fixer des règles d’engagement et de service opérationnelles:
 
 ###### Art. 9 Responsabilité
 
-<sup>1</sup> Les collaborateurs de l’OFDF qui font partie du Corps des gardes-frontière (Cgfr) et qui commettent une infraction pénale lors d’un engagement à l’étranger sont soumis au droit de leur État d’affectation. Si celui-ci renonce à la poursuite pénale, le code pénal militaire du 13 juin 1927[^13] est applicable.
+<sup>1</sup> Les collaborateurs de l’OFDF qui font partie du Corps des gardes-frontière (Cgfr) et qui commettent une infraction pénale lors d’un engagement à l’étranger sont soumis au droit de leur État d’affectation. Si celui-ci renonce à la poursuite pénale, le code pénal militaire du 13 juin 1927[^17] est applicable.
 
-<sup>2</sup> Les collaborateurs de l’OFDF qui n’entrent pas dans le champ d’application de l’al. 1 et qui commettent une infraction pénale lors d’un engagement à l’étranger sont soumis au droit de leur État d’affectation. Si celui-ci renonce à la poursuite pénale, le code pénal[^14] est applicable.
+<sup>2</sup> Les collaborateurs de l’OFDF qui n’entrent pas dans le champ d’application de l’al. 1 et qui commettent une infraction pénale lors d’un engagement à l’étranger sont soumis au droit de leur État d’affectation. Si celui-ci renonce à la poursuite pénale, le code pénal[^18] est applicable.
 
-<sup>3</sup> La responsabilité des dommages causés par des collaborateurs de l’OFDF à l’étranger est assumée par leur État d’affectation. Si celui-ci exige de la Suisse le remboursement des montants payés, la loi du 14 mars 1958 sur la responsabilité (LRCF)[^15] n’est applicable que lorsque les dommages ont été causés par négligence grave ou intentionnellement.
+<sup>3</sup> La responsabilité des dommages causés par des collaborateurs de l’OFDF à l’étranger est assumée par leur État d’affectation. Si celui-ci exige de la Suisse le remboursement des montants payés, la loi du 14 mars 1958 sur la responsabilité (LRCF)[^19] n’est applicable que lorsque les dommages ont été causés par négligence grave ou intentionnellement.
 
-<sup>4</sup> Les actes officiels des collaborateurs de l’OFDF peuvent faire l’objet des procédures visées aux art. 25*a* et 71 de la loi fédérale du 20 décembre 1968 sur la procédure administrative (PA)[^16]. L’OFDF statue par décision.
+<sup>4</sup> Les actes officiels des collaborateurs de l’OFDF peuvent faire l’objet des procédures visées aux art. 25*a* et 71 de la loi fédérale du 20 décembre 1968 sur la procédure administrative (PA)[^20]. L’OFDF statue par décision.
 
 <sup>5</sup> Les collaborateurs de l’OFDF sont tenus de communiquer sans délai les violations des droits fondamentaux qu’ils observent lors d’un engagement à l’étranger au service de l’OFDF responsable du détachement.
 
@@ -152,17 +154,17 @@ Il peut fixer des règles d’engagement et de service opérationnelles:
 
 <sup>1</sup> L’OFDF détermine l’équipement du personnel et en assume les coûts.
 
-<sup>2</sup> Le personnel de l’OFDF peut emporter à l’étranger les armes et l’équipement visés à l’art. 106 LD en relation avec les art. 227 et 228, let. a et b, de l’ordonnance du 1<sup>er</sup> novembre 2006 sur les douanes (OD)[^17]. Toute disposition plus restrictive de l’État d’affectation est réservée.
+<sup>2</sup> Le personnel de l’OFDF peut emporter à l’étranger les armes et l’équipement visés à l’art. 106 LD en relation avec les art. 227 et 228, let. a et b, de l’ordonnance du 1<sup>er</sup> novembre 2006 sur les douanes (OD)[^21]. Toute disposition plus restrictive de l’État d’affectation est réservée.
 
 <sup>3</sup> À l’étranger, l’usage de l’arme est régi par le droit de l’État d’affectation, pour autant que les compétences en matière d’usage de l’arme ne soient pas plus étendues que celles exposées dans les art. 229 à 232 OD.
 
-###### Art. 11 Temps de travail, temps d’engagement, vacances et jours de congé
+###### Art. 11 Temps de travail, vacances et jours de congé[^22]
 
 <sup>1</sup> Le temps de travail est fixé en fonction des exigences de l’engagement et selon les prescriptions de l’Agence.
 
-<sup>2</sup> Est réputé temps d’engagement le temps pendant lequel les collaborateurs ne participent pas à l’activité régulière de l’OFDF. En font partie le temps de voyage, le temps d’engagement à proprement parler, les jours de breffage, les jours consacrés à faire et défaire les bagages et les jours de congé supplémentaires visés à l’al. 3.
+<sup>2</sup> …[^23]
 
-<sup>3</sup> Chaque période de quatre semaines d’engagement donne droit à un jour de congé. Les jours fériés locaux sont ainsi compensés. Des jours de congé supplémentaires sont accordés pour les jours fériés à l’échelle suisse qui tombent sur un jour ouvrable. Les prescriptions de l’Agence ainsi que les dérogations applicables aux engagements d’une durée de deux ans au plus sont réservées.
+<sup>3</sup> Chaque période de quatre semaines d’engagement au profit de l’Agence donne droit à un jour de congé. Les jours fériés locaux sont ainsi compensés. Des jours de congé supplémentaires sont accordés pour les jours fériés à l’échelle suisse qui tombent sur un jour ouvrable. Les prescriptions de l’Agence ainsi que les dérogations applicables aux engagements d’une durée de deux ans au plus sont réservées.[^24]
 
 <sup>4</sup> Les jours de congé dus pour la période d’engagement doivent être compensés et pris pendant celui-ci. Les avoirs non compensés ou pris sont réputés perdus à la fin de l’engagement et ne peuvent pas être échangés contre une prestation en argent ni contre d’autres avantages. L’OFDF peut autoriser des exceptions dans des cas motivés.
 
@@ -172,7 +174,7 @@ Il peut fixer des règles d’engagement et de service opérationnelles:
 
 <sup>7</sup> Une fois l’engagement terminé, il n’existe aucun droit à des compensations en temps ou à des indemnités pour les heures d’appoint, les heures supplémentaires, le travail dominical ou le travail de nuit.
 
-<sup>8</sup> Font exception à la restriction concernant les indemnités l’allocation de résidence au sens de l’art. 43 OPers[^18], l’allocation liée au marché de l’emploi au sens de l’art. 50 OPers et la prime de fonction au sens de l’art. 46 OPers.
+<sup>8</sup> Font exception à la restriction concernant les indemnités l’allocation de résidence au sens de l’art. 43 OPers[^25], l’allocation liée au marché de l’emploi au sens de l’art. 50 OPers et la prime de fonction au sens de l’art. 46 OPers.
 
 ###### Art. 12 Voyages de vacances et frais de voyage
 
@@ -180,21 +182,23 @@ Il peut fixer des règles d’engagement et de service opérationnelles:
 
 <sup>2</sup> Les voyages de vacances qui n’ont pas été effectués sont perdus lorsque débute un nouvel engagement donnant lieu à un nouveau droit ou lorsque l’engagement se termine.
 
-<sup>3</sup> L’OFDF prend en charge les frais de voyage pour un aller-retour direct pour autant qu’ils ne soient pas pris en charge par l’Agence. Les frais se calculent selon les art. 45, 46 et 47, al. 1, O-OPers[^19].
+<sup>3</sup> L’OFDF prend en charge les frais de voyage pour un aller-retour direct pour autant qu’ils ne soient pas pris en charge par l’Agence. Les frais se calculent selon les art. 45, 46 et 47, al. 1, O-OPers[^26].
 
 <sup>4</sup> Les frais de voyage ne sont pas pris en charge s’il existe une possibilité de transport gratuit ou s’ils sont pris en charge par des tiers.
 
 ###### Art. 13 Congés et voyages de congé
 
-<sup>1</sup> En cas de mariage, de naissance et de décès, ainsi qu’en cas de maladie et d’accident au sens de l’art. 40, al. 3, O-OPers[^20], le congé peut être prolongé pour la durée du voyage, mais de quatre jours au maximum.
+<sup>1</sup> En cas de mariage, de naissance et de décès, ainsi qu’en cas de maladie et d’accident au sens de l’art. 40, al. 3, O-OPers[^27], le congé peut être prolongé pour la durée du voyage, mais de quatre jours au maximum.
 
 <sup>2</sup> Dans les cas visés à l’art. 40, al. 3, let. a à e et g, O-OPers, l’OFDF peut prendre en charge les frais de voyage. L’art. 12, al. 3, est applicable par analogie.
 
 ###### Art. 14 Indemnité d’engagement
 
-<sup>1</sup> Une indemnité d’engagement de 60 francs par jour est accordée pour chaque engagement pour autant que les inconvénients ne soient pas indemnisés d’une autre manière. Elle sert à dédommager la personne de conditions d’engagement particulières telles que la disponibilité permanente, les privations et les risques accrus et à compenser les coûts supplémentaires directement liés au séjour à l’étranger.
+<sup>1</sup> Une indemnité d’engagement de 60 francs est accordée pour chaque jour d’engagement effectué, pour autant que les inconvénients ne soient pas indemnisés d’une autre manière. L’OFDF fixe les dépenses couvertes par l’indemnité.[^28]
 
-<sup>2</sup> L’indemnité d’engagement compense les droits liés au travail dominical, au travail de nuit et au travail par équipes ainsi qu’au service de permanence liés à l’activité régulière au sein de l’OFDF. Il n’existe pas de droit supplémentaire à une compensation en temps.
+<sup>2</sup> L’indemnité d’engagement sert à dédommager la personne concernée de conditions d’engagement particulières telles que la disponibilité permanente, les privations et les risques accrus sur place et à compenser les coûts supplémentaires directement liés au séjour à l’étranger tels que les dépenses pour le petit matériel nécessaire à l’engagement, les frais de transport privé sur place et les besoins du ménage.[^29]
+
+<sup>2bis</sup> L’indemnité d’engagement compense les droits liés au travail dominical, au travail de nuit et au travail par équipes ainsi qu’au service de permanence liés à l’activité régulière au sein de l’OFDF. Il n’existe pas de droit supplémentaire à une compensation en temps.[^30]
 
 <sup>3</sup> Le droit à l’indemnité d’engagement existe pendant toute la durée de l’engagement.
 
@@ -202,9 +206,11 @@ Il peut fixer des règles d’engagement et de service opérationnelles:
 
 ###### Art. 15 Frais de repas et d’hébergement
 
-<sup>1</sup> Le remboursement des frais de repas et d’hébergement est traité par analogie comme les indemnités fixées par le DFAE sur la base de l’art. 67 O-OPers-DFAE[^21].
+<sup>1</sup> Le remboursement des frais de repas et d’hébergement est traité par analogie comme les indemnités fixées par le DFAE sur la base de l’art. 67 O-OPers-DFAE[^31].
 
-<sup>2</sup> L’OFDF peut verser pour les repas une indemnité journalière correspondant aux prix usuels pour l’endroit. Si elle diffère des coûts effectifs, elle peut être ajustée après 60 jours d’engagement.
+<sup>2</sup> L’OFDF peut verser pour les repas, pendant quatre mois, une indemnité journalière correspondant aux prix usuels pour l’endroit. Dans des cas exceptionnels justifiés, cette durée peut être prolongée.[^32]
+
+<sup>2bis</sup> Le forfait pour les repas est directement pris en charge par l’Agence pour les engagements de longue durée en sa faveur.[^33]
 
 <sup>3</sup> L’OFDF peut rembourser les frais effectifs d’un hébergement adapté aux besoins de la personne pour l’engagement s’ils correspondent aux prix usuels pour l’endroit.
 
@@ -236,7 +242,7 @@ L’OFDF prend les mesures nécessaires pour assurer et améliorer la protection
 
 ###### Art. 20 Soutien lors des procédures
 
-Si des collaborateurs de l’OFDF se trouvent impliqués dans une procédure civile, administrative ou pénale dans l’exercice de leur activité professionnelle à l’étranger, l’OFDF peut fournir un appui juridique et financier dans des cas exceptionnels. Il les soutient notamment dans la recherche d’un représentant légal à l’étranger. L’indemnisation des frais de procédure et des dépens est régie par l’art. 77 OPers[^22].
+Si des collaborateurs de l’OFDF se trouvent impliqués dans une procédure civile, administrative ou pénale dans l’exercice de leur activité professionnelle à l’étranger, l’OFDF peut fournir un appui juridique et financier dans des cas exceptionnels. Il les soutient notamment dans la recherche d’un représentant légal à l’étranger. L’indemnisation des frais de procédure et des dépens est régie par l’art. 77 OPers[^34].
 
 # Section 4 Engagement de personnel étranger en Suisse
 
@@ -258,7 +264,7 @@ En ce qui concerne les rapports de travail et le régime disciplinaire, le perso
 
 ###### Art. 23 Équipement et armement
 
-<sup>1</sup> Le personnel étranger peut emporter des armes et d’autres moyens d’autodéfense et de contrainte prévus à l’art. 227 OD[^23].
+<sup>1</sup> Le personnel étranger peut emporter des armes et d’autres moyens d’autodéfense et de contrainte prévus à l’art. 227 OD[^35].
 
 <sup>2</sup> L’usage d’armes et d’autres moyens d’autodéfense ou de contrainte est régi par les art. 229 à 232 OD. L’OFDF peut ordonner des restrictions au cas par cas.
 
@@ -272,13 +278,13 @@ En ce qui concerne les rapports de travail et le régime disciplinaire, le perso
 
 ###### Art. 25 Responsabilité
 
-<sup>1</sup> Le code pénal militaire du 13 juin 1927[^24] est applicable par analogie au personnel étranger qui commet une infraction ou est victime d’une infraction pendant un engagement en Suisse sous la direction du Cgfr.
+<sup>1</sup> Le code pénal militaire du 13 juin 1927[^36] est applicable par analogie au personnel étranger qui commet une infraction ou est victime d’une infraction pendant un engagement en Suisse sous la direction du Cgfr.
 
-<sup>2</sup> Le code pénal[^25] est applicable au personnel étranger qui commet une infraction ou est victime d’une infraction pendant un engagement en Suisse sous la direction de l’OFDF.
+<sup>2</sup> Le code pénal[^37] est applicable au personnel étranger qui commet une infraction ou est victime d’une infraction pendant un engagement en Suisse sous la direction de l’OFDF.
 
-<sup>3</sup> La Confédération répond des dommages causés en Suisse par le personnel étranger conformément à la LRCF[^26]. Si la Confédération exige de l’État d’origine ou de l’Agence le remboursement des montants payés, la LRCF n’est applicable que lorsque les dommages ont été causés par négligence grave ou intentionnellement.
+<sup>3</sup> La Confédération répond des dommages causés en Suisse par le personnel étranger conformément à la LRCF[^38]. Si la Confédération exige de l’État d’origine ou de l’Agence le remboursement des montants payés, la LRCF n’est applicable que lorsque les dommages ont été causés par négligence grave ou intentionnellement.
 
-<sup>4</sup> Les actes officiels que le personnel étranger accomplit dans l’exécution des tâches liées à son engagement peuvent faire l’objet des procédures visées aux art. 25*a* et 71 PA[^27]. L’OFDF statue par décision.
+<sup>4</sup> Les actes officiels que le personnel étranger accomplit dans l’exécution des tâches liées à son engagement peuvent faire l’objet des procédures visées aux art. 25*a* et 71 PA[^39]. L’OFDF statue par décision.
 
 <sup>5</sup> L’OFDF notifie à l’Agence les violations des règles d’engagement commises par le personnel étranger en relation avec son engagement. S’il est constaté que des violations des droits fondamentaux ont été commises par du personnel étranger, l’OFDF interrompt immédiatement l’engagement et ouvre une procédure.
 
@@ -296,43 +302,60 @@ En ce qui concerne les rapports de travail et le régime disciplinaire, le perso
 
 ###### Art. 27 Abrogation d’un autre acte
 
-L’ordonnance du 26 août 2009 sur la coopération opérationnelle avec les autres États Schengen en vue de la protection des frontières extérieures de l’espace Schengen (OCOFE)[^28] est abrogée.
+L’ordonnance du 26 août 2009 sur la coopération opérationnelle avec les autres États Schengen en vue de la protection des frontières extérieures de l’espace Schengen (OCOFE)[^40] est abrogée.
 
-###### Art. 28 Disposition transitoire
+###### Art. 28[^41] Disposition transitoire
 
-L’OCOFE dans sa teneur au 15 août 2018[^29] demeure applicable pour les engagements qui ont commencé avant l’entrée en vigueur en vertu de l’art. 29.
+L’OCISF dans sa version du 29 juin 2022[^42] demeure applicable pour:
+
+- a. les engagements ayant commencé avant l’entrée en vigueur de l’OCISF;
+- b. les engagements dont la prolongation a été autorisée avant l’entrée en vigueur de la modification du 25 février 2026[^43].
 
 ###### Art. 29 Entrée en vigueur
 
-La présente ordonnance entre en vigueur en même temps que la modification du 1<sup>er</sup> octobre 2021[^30] de la loi sur les étrangers et l’intégration, de la loi sur les douanes et de l’arrêté fédéral portant approbation et mise en œuvre des accords bilatéraux d’association à l’Espace Schengen et à l’Espace Dublin.
+La présente ordonnance entre en vigueur en même temps que la modification du 1<sup>er</sup> octobre 2021[^44] de la loi sur les étrangers et l’intégration, de la loi sur les douanes et de l’arrêté fédéral portant approbation et mise en œuvre des accords bilatéraux d’association à l’Espace Schengen et à l’Espace Dublin.
 
 [^1]: RS 631.0
 [^2]: RS 142.20
 [^3]: RS 172.220.1
 [^4]: Règlement (UE) 2019/1896 du Parlement européen et du Conseil du 13 novembre 2019 relatif au corps européen de garde-frontières et de garde-côtes et abrogeant les règlements (UE) no 1052/2013 et (UE) 2016/1624, version selon JO L 295 du 14.11.2019, p. 1
-[^5]: RS 172.220.111.3
-[^6]: RS 142.281
-[^7]: Cf. note de bas de page relative à l’art. 1, al. 1, let. a.
-[^8]: Cf. note de bas de page relative à l’art. 1, al. 1, let. a.
-[^9]: Cf. note de bas de page relative à l’art. 1, al. 1, let. a.
-[^10]: RS 172.220.111.3
-[^11]: RS 172.220.111.31
-[^12]: RS 172.220.111.343.3
-[^13]: RS 321.0
-[^14]: RS 311.0
-[^15]: RS 170.32
-[^16]: RS 172.021
-[^17]: RS 631.01
-[^18]: RS 172.220.111.3
-[^19]: RS 172.220.111.31
-[^20]: RS 172.220.111.31
-[^21]: RS 172.220.111.343.3
-[^22]: RS 172.220.111.3
-[^23]: RS 631.01
-[^24]: RS 321.0
-[^25]: RS 311.0
-[^26]: RS 170.32
-[^27]: RS 172.021
-[^28]: [RO 2009 4553; 2014 4521 annexe 6 ch. II 2; 2015 2749; 2018 3119 annexe; 2021 589]
-[^29]: RO 2018 3119
-[^30]: RO 2022 462
+[^5]: Nouvelle teneur selon le ch. I de l’O du 25 fév. 2026, en vigueur depuis le 1er avr. 2026 (RO 2026 118).
+[^6]: RS 172.220.111.3
+[^7]: Nouvelle teneur selon le ch. I de l’O du 25 fév. 2026, en vigueur depuis le 1er avr. 2026 (RO 2026 118).
+[^8]: RS 142.281
+[^9]: Introduite par le ch. I de l’O du 25 fév. 2026, en vigueur depuis le 1er avr. 2026 (RO 2026 118).
+[^10]: Introduite par le ch. I de l’O du 25 fév. 2026, en vigueur depuis le 1er avr. 2026 (RO 2026 118).
+[^11]: Cf. note de bas de page relative à l’art. 1, al. 1, let. a.
+[^12]: Cf. note de bas de page relative à l’art. 1, al. 1, let. a.
+[^13]: Cf. note de bas de page relative à l’art. 1, al. 1, let. a.
+[^14]: RS 172.220.111.3
+[^15]: RS 172.220.111.31
+[^16]: RS 172.220.111.343.3
+[^17]: RS 321.0
+[^18]: RS 311.0
+[^19]: RS 170.32
+[^20]: RS 172.021
+[^21]: RS 631.01
+[^22]: Nouvelle teneur selon le ch. I de l’O du 25 fév. 2026, en vigueur depuis le 1er avr. 2026 (RO 2026 118).
+[^23]: Abrogé par le ch. I de l’O du 25 fév. 2026, avec effet au 1er avr. 2026 (RO 2026 118).
+[^24]: Nouvelle teneur selon le ch. I de l’O du 25 fév. 2026, en vigueur depuis le 1er avr. 2026 (RO 2026 118).
+[^25]: RS 172.220.111.3
+[^26]: RS 172.220.111.31
+[^27]: RS 172.220.111.31
+[^28]: Nouvelle teneur selon le ch. I de l’O du 25 fév. 2026, en vigueur depuis le 1er avr. 2026 (RO 2026 118).
+[^29]: Introduit par le ch. I de l’O du 25 fév. 2026, en vigueur depuis le 1er avr. 2026 (RO 2026 118).
+[^30]: Anciennement al. 2
+[^31]: RS 172.220.111.343.3
+[^32]: Nouvelle teneur selon le ch. I de l’O du 25 fév. 2026, en vigueur depuis le 1er avr. 2026 (RO 2026 118).
+[^33]: Introduit par le ch. I de l’O du 25 fév. 2026, en vigueur depuis le 1er avr. 2026 (RO 2026 118).
+[^34]: RS 172.220.111.3
+[^35]: RS 631.01
+[^36]: RS 321.0
+[^37]: RS 311.0
+[^38]: RS 170.32
+[^39]: RS 172.021
+[^40]: [RO 2009 4553; 2014 4521 annexe 6 ch. II 2; 2015 2749; 2018 3119 annexe; 2021 589]
+[^41]: Nouvelle teneur selon le ch. I de l’O du 25 fév. 2026, en vigueur depuis le 1er avr. 2026 (RO 2026 118).
+[^42]: RO 2022 461
+[^43]: RO 2026 118
+[^44]: RO 2022 462
