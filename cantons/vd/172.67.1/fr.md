@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "172.67.1"
 title: "RÈGLEMENT d'application de la loi du 6 novembre 2018 sur les moyens d'identification électronique et le portail sécurisé des prestations en ligne de l'Etat"
 lang: "fr"
-version: "2020-12-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/2008926/html"
+version: "2026-04-01"
+source: "https://prestations.vd.ch/pub/blv-publication/actes/consolide/172.67.1?id=ea555a48-8342-4036-9f8a-4e25267057b3"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33066"
 format: "portal-html"
 ---
@@ -33,42 +33,50 @@ arrête
 
 <sup>1</sup> Le département en charge des systèmes d'information (ci-après : le département)[^3] exécute le présent règlement. Il peut déléguer ses compétences et ses tâches au service en charge des systèmes d'information (ci-après : le service)[^3].
 
-<sup>2</sup> Les préfectures ainsi que toute entité désignée par décision du Conseil d'Etat concourent à la réalisation de la procédure de délivrance du moyen d'identification électronique délivré par l'Etat (ci-après : MIE) et d'accès au portail sécurisé.
+<sup>2</sup> Toute entité publique ou concessionnée désignée par décision du Conseil d'Etat concourt à la réalisation de la procédure de délivrance du moyen d'identification électronique délivré par l'Etat (ci-après : MIE) et d'accès au portail sécurisé.
 
 <sup>3</sup> Le département établit des directives concernant les exigences minimales de sécurité, de formation et de protection de données personnelles applicables à la procédure de délivrance d'un MIE et d'accès au portail sécurisé.
 
+###### Art. 2a Reconnaissance de fournisseurs publics ou concessionnés (art. 8 LCyber)[^4]
+
+<sup>1</sup> Le Conseil d'Etat reconnaît par décision les moyens d'identification électronique délivrés par d'autres fournisseurs publics ou concessionnés.
+
+<sup>2</sup> Cette décision liste les fournisseurs publics ou concessionnés de moyens d'identification électronique reconnus.
+
 # Chapitre II Conditions et procédure d'obtention d'un MIE
 
-###### Art. 3 Conditions personnelles (art. 8 LCyber)[^4]
+###### Art. 3 Conditions personnelles (art. 8 LCyber)[^5]
 
 <sup>1</sup> Toute personne âgée de 15 ans au moins peut obtenir un MIE si elle :
 
 - a. est détentrice d'un numéro AVS ;
 - b. dispose d'une adresse de courrier électronique personnelle, et ;
-- c. dispose d'un numéro de téléphone portable personnel.
+- c. dispose d'un moyen d'identification au sens de l'art. 2a ou d'un numéro de téléphone portable personnel.
 
-###### Art. 4 Demande en ligne (art. 8 et 11 LCyber)[^5]
+###### Art. 4 Demande en ligne (art. 8 et 11 LCyber)[^6]
 
-<sup>1</sup> La demande d'un MIE est déposée au moyen d'un formulaire électronique.
+<sup>1</sup> La demande d'un MIE est initiée auprès du service à la première connexion au portail sécurisé via un moyen d'identification au sens de l'art. 2a ou d'un formulaire électronique.
 
-<sup>2</sup> Le demandeur y indique son numéro AVS, sa date de naissance, son adresse de courrier électronique personnelle et son numéro de téléphone portable personnel.
+<sup>2</sup> Une fois la demande initiée, le demandeur reçoit une requête de validation de sa demande du service. Lors de cette validation, le demandeur indique, en fonction des données requises pour le moyen d'identification utilisé, son numéro AVS, sa date de naissance, son adresse de courrier électronique personnelle et son numéro de téléphone portable personnel.
 
-<sup>3</sup> A réception de la demande, le département délivre un code personnel et secret à l'adresse de courrier électronique indiquée par le demandeur, valable 90 jours.
+<sup>3</sup> A réception de la demande au moyen d'un formulaire électronique, le département délivre un code personnel et secret à l'adresse de courrier électronique indiquée par le demandeur, valable 90 jours.
 
 <sup>4</sup> La demande vaut en outre demande d'accès au portail sécurisé à titre personnel.
 
-###### Art. 5 Identification (art. 8 LCyber)[^6]
+###### Art. 5 Identification (art. 8 LCyber)[^7]
 
 <sup>1</sup> Une fois le code personnel et secret obtenu, le demandeur se rend personnellement auprès d'une autorité désignée à l'article 2, alinéa 2 ou du département pour être identifié. Le département peut également offrir la possibilité de s'identifier par vidéo, sans déplacement en personne.
 
 <sup>2</sup> Le demandeur se munit de son code personnel et secret et,
 
 - a. pour les ressortissants suisses, d'un document d'identité suisse valable au sens de la loi fédérale du 22 juin 2001 sur les documents d'identités des ressortissants suisses (LDI ; RS 143.1); ou
-- b. pour les personnes de nationalité étrangère, d'une pièce de légitimation valable et reconnue au sens de l'article 13 alinéa 1, de la loi fédérale du 16 décembre 2005 sur les étrangers et l'intégration (LEI; RS 142.20)[^7] ou d'un titre de séjour valable délivré par une autorité suisse de police des étrangers.
+- b. pour les personnes de nationalité étrangère, d'une pièce de légitimation valable et reconnue au sens de l'article 13 alinéa 1, de la loi fédérale du 16 décembre 2005 sur les étrangers et l'intégration (LEI; RS 142.20)[^8] ou d'un titre de séjour valable délivré par une autorité suisse de police des étrangers.
 
 <sup>3</sup> Si l'identification est établie, le département délivre un MIE.
 
 <sup>4</sup> L'accord du représentant légal est nécessaire pour les personnes qui n'ont pas l'exercice des droits civils.
+
+<sup>5</sup> Le service règle les modalités de vérification de l'accord du représentant légal dans les conditions d'utilisation.
 
 ###### Art. 6 Renouvellement de l'identification (art. 8 LCyber)
 
@@ -94,7 +102,7 @@ arrête
 
 <sup>1</sup> Le titulaire d'un MIE accède au portail sécurisé dès la délivrance de ce MIE, sans demande supplémentaire.
 
-<sup>2</sup> L'entité disposant d'un numéro d'identification des entreprises (ci-après : IDE) au sens de la loi fédérale du 18 juin 2010 sur le numéro d'identification des entreprises (LIDE ; RS 431.03)[^8] qui souhaite accéder au portail sécurisé adresse une demande électronique au moyen d'un formulaire électronique. Elle agit par l'intermédiaire d'une personne physique titulaire d'un MIE et disposant de pouvoirs de représentation pour demander un accès au portail sécurisé et gérer cet accès (ci-après le référent).
+<sup>2</sup> L'entité disposant d'un numéro d'identification des entreprises (ci-après : IDE) au sens de la loi fédérale du 18 juin 2010 sur le numéro d'identification des entreprises (LIDE ; RS 431.03)[^9] qui souhaite accéder au portail sécurisé adresse une demande électronique au moyen d'un formulaire électronique. Elle agit par l'intermédiaire d'une personne physique titulaire d'un MIE et disposant de pouvoirs de représentation pour demander un accès au portail sécurisé et gérer cet accès (ci-après le référent).
 
 ###### Art. 9 Demande d'accès pour l'entité disposant d'un IDE (art. 11 LCyber)
 
@@ -114,11 +122,13 @@ arrête
 
 # Chapitre IV Utilisation du portail sécurisé
 
-###### Art. 11 Compte usager (art. 11 LCyber)[^9]
+###### Art. 11 Compte usager (art. 11 LCyber)[^10]
 
 <sup>1</sup> Toute personne physique titulaire d'un MIE et toute entité disposant d'un IDE qui bénéficie d'un accès au portail sécurisé dispose d'un compte usager.
 
 <sup>2</sup> Si le titulaire du MIE dispose d'un accès à plusieurs comptes usager, il indique à chaque connexion à quel compte il souhaite accéder. L'authentification effectuée lors d'une connexion au portail sécurisé permet d'accéder à un seul compte à la fois.
+
+<sup>3</sup> Après 30 mois sans connexion au portail sécurisé, l'usager est avisé que son compte sera désactivé dans un délai de 6 mois. En l'absence de nouvelle connexion du titulaire dans ce délai, le compte est désactivé.
 
 ###### Art. 12 Conditions d'utilisation du portail sécurisé (art. 11 LCyber)
 
@@ -140,11 +150,13 @@ arrête
 
 <sup>4</sup> La création des rôles sur le portail sécurisé n'équivaut pas à une confirmation de la validité des rapports de représentation concernés.
 
-###### Art. 14 Changement de référent (art. 11 LCyber)[^10]
+###### Art. 14 Changement de référent (art. 11 LCyber)[^11]
 
 <sup>1</sup> L'entité disposant d'un IDE peut en tout temps demander un changement de référent. Elle adresse sa demande au département, par voie électronique. Le département définit les documents permettant d'attester des pouvoirs de représentation du référent.
 
-<sup>2</sup> Le département procède au changement de référent une fois les pouvoirs de représentation validés par les autorités compétentes au sens de l'article 2.
+<sup>2</sup> L'entité disposant d'un IDE précise dans sa demande si le référent inscrit précédemment doit conserver ou non son accès au compte de l'entité IDE.
+
+<sup>3</sup> Le département procède au changement de référent une fois les pouvoirs de représentation validés par les autorités compétentes au sens de l'article 2.
 
 ###### Art. 15 Représentation en ligne (art. 11 LCyber)
 
@@ -221,12 +233,13 @@ arrête
 <sup>1</sup> Le département est chargé de l'exécution du présent règlement qui entre en vigueur le au 1er décembre 2020.
 
 [^1]: Loi du 6 novembre 2018 sur les moyens d'identification électronique et le portail sécurisé des prestations en ligne de l'Etat (BLV 172.67)
-[^2]: Historique: Modif. 1 du 25.03.2026 (Modification Al. 2; entrée en vigueur au 01.04.2026; Introduction Art. 2a; entrée en vigueur au 01.04.2026; Introduction Art. 5, Al. 5; entrée en vigueur au 01.04.2026; Introduction Art. 11, Al. 3; entrée en vigueur au 01.04.2026; Introduction Art. 14, Al. 3; entrée en vigueur au 01.04.2026)
+[^2]: Historique: Modif. 1 du 25.03.2026 (Modification Al. 2; entrée en vigueur au 01.04.2026)
 [^3]: Voir l'organigramme de l'Etat de Vaud
-[^4]: Historique: Modif. 1 du 25.03.2026 (Introduction Art. 2a; entrée en vigueur au 01.04.2026; Modification Al. 1, c; entrée en vigueur au 01.04.2026; Introduction Art. 5, Al. 5; entrée en vigueur au 01.04.2026; Introduction Art. 11, Al. 3; entrée en vigueur au 01.04.2026; Introduction Art. 14, Al. 3; entrée en vigueur au 01.04.2026)
-[^5]: Historique: Modif. 1 du 25.03.2026 (Introduction Art. 2a; entrée en vigueur au 01.04.2026; Modification Al. 1-3; entrée en vigueur au 01.04.2026; Introduction Art. 5, Al. 5; entrée en vigueur au 01.04.2026; Introduction Art. 11, Al. 3; entrée en vigueur au 01.04.2026; Introduction Art. 14, Al. 3; entrée en vigueur au 01.04.2026)
-[^6]: Historique: Modif. 1 du 25.03.2026 (Introduction Art. 2a; entrée en vigueur au 01.04.2026; Introduction Al. 5; entrée en vigueur au 01.04.2026; Introduction Art. 11, Al. 3; entrée en vigueur au 01.04.2026; Introduction Art. 14, Al. 3; entrée en vigueur au 01.04.2026)
-[^7]: Loi fédérale du 16.12.2005 sur les étrangers et l'intégration (RS 142.20)
-[^8]: Loi fédérale du 18.06.2010 sur le numéro d'identification des entreprises (RS 431.03)
-[^9]: Historique: Modif. 1 du 25.03.2026 (Introduction Art. 2a; entrée en vigueur au 01.04.2026; Introduction Art. 5, Al. 5; entrée en vigueur au 01.04.2026; Introduction Al. 3; entrée en vigueur au 01.04.2026; Introduction Art. 14, Al. 3; entrée en vigueur au 01.04.2026)
-[^10]: Historique: Modif. 1 du 25.03.2026 (Introduction Art. 2a; entrée en vigueur au 01.04.2026; Introduction Art. 5, Al. 5; entrée en vigueur au 01.04.2026; Introduction Art. 11, Al. 3; entrée en vigueur au 01.04.2026; Modification Al. 2; entrée en vigueur au 01.04.2026; Introduction Al. 3; entrée en vigueur au 01.04.2026)
+[^4]: Historique: Modif. 1 du 25.03.2026 (Introduction Art. 2a; entrée en vigueur au 01.04.2026)
+[^5]: Historique: Modif. 1 du 25.03.2026 (Modification Al. 1, c; entrée en vigueur au 01.04.2026)
+[^6]: Historique: Modif. 1 du 25.03.2026 (Modification Al. 1-3; entrée en vigueur au 01.04.2026)
+[^7]: Historique: Modif. 1 du 25.03.2026 (Introduction Al. 5; entrée en vigueur au 01.04.2026)
+[^8]: Loi fédérale du 16.12.2005 sur les étrangers et l'intégration (RS 142.20)
+[^9]: Loi fédérale du 18.06.2010 sur le numéro d'identification des entreprises (RS 431.03)
+[^10]: Historique: Modif. 1 du 25.03.2026 (Introduction Al. 3; entrée en vigueur au 01.04.2026)
+[^11]: Historique: Modif. 1 du 25.03.2026 (Modification Al. 2; entrée en vigueur au 01.04.2026; Introduction Al. 3; entrée en vigueur au 01.04.2026)
