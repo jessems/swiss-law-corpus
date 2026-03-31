@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2025/471"
 title: "Ordonnance de l’OSAV du 17 juillet 2025 instituant des mesures contre la dermatose nodulaire contagieuse (lumpy skin disease)"
 lang: "fr"
-version: "2026-03-13"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2025/471/20260313/fr/xml/fedlex-data-admin-ch-eli-cc-2025-471-20260313-fr-xml.xml"
+version: "2026-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2025/471/20260401/fr/xml/fedlex-data-admin-ch-eli-cc-2025-471-20260401-fr-xml.xml"
 format: "akn"
 ---
 
@@ -12,7 +12,7 @@ format: "akn"
 
 Ordonnance de l’OSAV <br>instituant des mesures contre la dermatose nodulaire contagieuse (lumpy skin disease)
 
-du 17 juillet 2025 (État le 13 mars 2026)
+du 17 juillet 2025 (État le 1<sup>er</sup> avril 2026)
 
 L’Office fédéral de la sécurité alimentaire et des affaires vétérinaires (OSAV),
 
@@ -39,6 +39,10 @@ L’importation d’animaux des espèces réceptives ainsi que de viande, de lai
 ###### Art. 3a Interdiction d’estivage et de pacage frontalier en France
 
 L’estivage et le pacage frontalier, en France, d’animaux des espèces réceptives sont interdits.
+
+###### Art. 3b Interdiction d’importation depuis les zones franches du Pays de Gex et de la Haute‑Savoie
+
+Il est interdit d’importer en Suisse des animaux des espèces réceptives destinés à l’abattage en provenance des zones franches du Pays de Gex et de la Haute-Savoie visées dans le règlement du 1<sup>er</sup> décembre 1933 concernant les importations en Suisse des produits des zones franches[^7].
 
 # Section 2 Mesures dans les zones de protection
 
@@ -83,7 +87,7 @@ Les sous-produits animaux issus d’animaux des espèces réceptives provenant d
 - a. être transportés hors des territoires ou des exploitations situés dans les zones de surveillance;
 - b. être utilisés comme aliments pour animaux ou comme composants dans la fabrication d’engrais ou de produits techniques.
 
-<sup>2</sup> Les art. 43 et 44 de l’ordonnance du 25 mai 2011 concernant les sous-produits animaux (OSPA)[^7] sont réservés.
+<sup>2</sup> Les art. 43 et 44 de l’ordonnance du 25 mai 2011 concernant les sous-produits animaux (OSPA)[^8] sont réservés.
 
 ###### Art. 9 Lait cru destiné à l’alimentation animale
 
@@ -93,7 +97,7 @@ Les sous-produits animaux issus d’animaux des espèces réceptives provenant d
 
 # Section 4 Mesures de vaccination
 
-###### Art. 10[^8] Zones de vaccination et obligation de vacciner
+###### Art. 10[^9] Zones de vaccination et obligation de vacciner
 
 <sup>1</sup> Les animaux des espèces réceptives détenus dans une zone de vaccination doivent être vaccinés contre la DNC.
 
@@ -101,17 +105,17 @@ Les sous-produits animaux issus d’animaux des espèces réceptives provenant d
 
 ###### Art. 11 Vaccins et administration
 
-<sup>1</sup> La préparation Bovilis Lumpyvax-E du fabricant Intervet International B.V. – MSD Animal Health est utilisée pour la vaccination.[^9]
+<sup>1</sup> La préparation Bovilis Lumpyvax-E du fabricant Intervet International B.V. – MSD Animal Health est utilisée pour la vaccination.[^10]
 
 <sup>2</sup> Les animaux en bonne santé sont vaccinés avec une dose standard.
 
-<sup>3</sup> Le vaccin est administré conformément aux indications figurant dans la notice d’emballage.[^10]
+<sup>3</sup> Le vaccin est administré conformément aux indications figurant dans la notice d’emballage.[^11]
 
-###### Art. 12[^11] Délais d’attente
+###### Art. 12[^12] Délais d’attente
 
 Les délais d’attente applicables sont indiqués dans la notice d’emballage du vaccin.
 
-###### Art. 13[^12] Protection vaccinale
+###### Art. 13[^13] Protection vaccinale
 
 L’immunité de base est acquise conformément aux indications figurant dans la notice d’emballage du vaccin.
 
@@ -127,7 +131,7 @@ L’immunité de base est acquise conformément aux indications figurant dans la
 
 <sup>2</sup> Les vétérinaires cantonaux sont responsables de l’organisation de la vaccination. Ils mandatent notamment les vétérinaires chargés de l’administration du vaccin.
 
-<sup>3</sup> Le distributeur du vaccin veille à stocker les doses de manière appropriée et à les livrer dans les délais fixés aux adresses fournies par les vétérinaires cantonaux. Les règles des bonnes pratiques de distribution énoncées à l’annexe 4 de l’ordonnance du 14 novembre 2018 sur les autorisations dans le domaine des médicaments[^13] sont applicables.
+<sup>3</sup> Le distributeur du vaccin veille à stocker les doses de manière appropriée et à les livrer dans les délais fixés aux adresses fournies par les vétérinaires cantonaux. Les règles des bonnes pratiques de distribution énoncées à l’annexe 4 de l’ordonnance du 14 novembre 2018 sur les autorisations dans le domaine des médicaments[^14] sont applicables.
 
 <sup>4</sup> Les vétérinaires sont responsables de l’administration correcte des vaccins.
 
@@ -154,11 +158,11 @@ Les données sont enregistrées dans le système ASAN. Elles peuvent être saisi
 
 Les animaux vivants des espèces réceptives peuvent être déplacés hors de la zone de vaccination:
 
-- a.[^14] s’ils sont vaccinés depuis au moins 28 jours;
-- b.[^15] si tous les autres animaux du même troupeau sont vaccinés depuis au moins 28 jours;
+- a.[^15] s’ils sont vaccinés depuis au moins 28 jours;
+- b.[^16] si tous les autres animaux du même troupeau sont vaccinés depuis au moins 28 jours;
 - c. si tous les autres animaux du même troupeau ont été soumis à un examen clinique et, le cas échéant, à un examen de laboratoire dont le résultat est négatif;
-- d.[^16] si les animaux ont été détenus dans leur exploitation d’origine depuis leur naissance ou pendant une période ininterrompue d’au moins 28 jours avant la date du déplacement, et
-- e.[^17] si tous les animaux des espèces réceptives présents dans un rayon de 50 km autour de l’exploitation d’origine à partir de laquelle ont lieu les déplacements ont reçu un vaccin ou une dose de rappel 60 jours au moins avant la date du déplacement.
+- d.[^17] si les animaux ont été détenus dans leur exploitation d’origine depuis leur naissance ou pendant une période ininterrompue d’au moins 28 jours avant la date du déplacement, et
+- e.[^18] si tous les animaux des espèces réceptives présents dans un rayon de 50 km autour de l’exploitation d’origine à partir de laquelle ont lieu les déplacements ont reçu un vaccin ou une dose de rappel 60 jours au moins avant la date du déplacement.
 
 <sup>2</sup> Ne sont pas concernés par l’al. 1 les animaux directement menés à l’abattage sur autorisation du vétérinaire cantonal.
 
@@ -166,8 +170,8 @@ Les animaux vivants des espèces réceptives peuvent être déplacés hors de la
 
 Les animaux vivants des espèces réceptives peuvent être déplacés à l’intérieur ou entre des zones de vaccination:
 
-- a.[^18] s’ils sont vaccinés depuis au moins 28 jours, et
-- b.[^19] si tous les autres animaux du même troupeau sont vaccinés depuis au moins 28 jours.
+- a.[^19] s’ils sont vaccinés depuis au moins 28 jours, et
+- b.[^20] si tous les autres animaux du même troupeau sont vaccinés depuis au moins 28 jours.
 
 ###### Art. 19 Expédition de sperme, d’ovules et d’embryons
 
@@ -177,21 +181,21 @@ Les animaux vivants des espèces réceptives peuvent être déplacés à l’int
 
 ###### Art. 20 Expédition de sous-produits animaux, de colostrum, de lait et de produits laitiers
 
-<sup>1</sup> Les sous-produits animaux non transformés peuvent être expédiés en Suisse à destination des établissements désignés par le vétérinaire cantonal, pour autant qu’ils le soient sous la surveillance officielle des autorités compétentes et en vue de leur transformation ou de leur élimination dans une installation soumise à autorisation visée à l’annexe 1*b* OSPA[^20]. Sont exceptées les peaux non transformées.
+<sup>1</sup> Les sous-produits animaux non transformés peuvent être expédiés en Suisse à destination des établissements désignés par le vétérinaire cantonal, pour autant qu’ils le soient sous la surveillance officielle des autorités compétentes et en vue de leur transformation ou de leur élimination dans une installation soumise à autorisation visée à l’annexe 1*b* OSPA[^21]. Sont exceptées les peaux non transformées.
 
 <sup>2</sup> Les peaux non transformées peuvent être transportées uniquement vers un établissement situé dans la zone de vaccination, pour autant qu’elles soient expédiées sous la surveillance officielle des autorités compétentes et en vue de leur transformation ou de leur élimination dans une installation soumise à autorisation visée à l’annexe 1*b*OSPA.
 
 <sup>3</sup> Le colostrum, le lait et les produits laitiers utilisés comme sous-produits animaux peuvent être transportés hors de la zone de vaccination après avoir été pasteurisés.
 
-<sup>4</sup> Les restrictions visées aux al. 1 à 3 ne s’appliquent pas aux sous-produits animaux issus d’un animal respectant les exigences de l’art. 17, al. 1.[^21]
+<sup>4</sup> Les restrictions visées aux al. 1 à 3 ne s’appliquent pas aux sous-produits animaux issus d’un animal respectant les exigences de l’art. 17, al. 1.[^22]
 
 ###### Art. 21 Exigences applicables aux véhicules
 
 <sup>1</sup> Les véhicules utilisés pour le transport d’animaux des espèces réceptives ou de sous-produits animaux qui en sont issus doivent être étanches, et nettoyés, désinfectés et traités avec un insecticide avant et après chaque trajet.
 
-<sup>2</sup> Un nettoyage suffit après un transport d’animaux des espèces réceptives directement vers un abattoir ou après tout transport de sous-produits animaux issus de ces espèces.[^22]
+<sup>2</sup> Un nettoyage suffit après un transport d’animaux des espèces réceptives directement vers un abattoir ou après tout transport de sous-produits animaux issus de ces espèces.[^23]
 
-###### Art. 21a[^23] Mesures de surveillance
+###### Art. 21a[^24] Mesures de surveillance
 
 Dans les zones de vaccination, le vétérinaire cantonal ordonne les examens nécessaires à la surveillance des troupeaux d’animaux des espèces réceptives.
 
@@ -203,9 +207,9 @@ Dans les zones de vaccination, le vétérinaire cantonal ordonne les examens né
 
 <sup>2</sup> Elle a effet jusqu’au 31 décembre 2025.
 
-<sup>3</sup> La présente ordonnance est prorogée jusqu’au 16 mai 2026.[^24]
+<sup>3</sup> La présente ordonnance est prorogée jusqu’au 16 mai 2026.[^25]
 
-<sup>4</sup> Elle est prorogée jusqu’au 28 février 2027.[^25]
+<sup>4</sup> Elle est prorogée jusqu’au 28 février 2027.[^26]
 
 Annexe 1
 
@@ -243,23 +247,24 @@ Sont des zones de vaccination:
 [^3]: RS 916.443.10
 [^4]: RS 916.443.11
 [^5]: RS 916.443.111
-[^6]: Introduite par le ch. I de l’O de l’OSAV du 11 mars 2026, en vigueur depuis le 13 mars 2026 (RO 2026 116).
-[^7]: RS 916.441.22
-[^8]: Nouvelle teneur selon le ch. I de l’O de l’OSAV du 22 oct. 2025, en vigueur depuis le 24 oct. 2025 (RO 2025 637).
-[^9]: Nouvelle teneur selon le ch. I de l’O de l’OSAV du 11 mars 2026, en vigueur depuis le 13 mars 2026 (RO 2026 116).
+[^6]: Introduite par le ch. I de l’O de l’OSAV du 11 mars 2026, en vigueur depuis le 13 mars 2026, l’art. 3b en vigueur du 1er avr. au 30 nov. 2026 (RO 2026 116).
+[^7]: RS 0.631.256.934.953
+[^8]: RS 916.441.22
+[^9]: Nouvelle teneur selon le ch. I de l’O de l’OSAV du 22 oct. 2025, en vigueur depuis le 24 oct. 2025 (RO 2025 637).
 [^10]: Nouvelle teneur selon le ch. I de l’O de l’OSAV du 11 mars 2026, en vigueur depuis le 13 mars 2026 (RO 2026 116).
 [^11]: Nouvelle teneur selon le ch. I de l’O de l’OSAV du 11 mars 2026, en vigueur depuis le 13 mars 2026 (RO 2026 116).
 [^12]: Nouvelle teneur selon le ch. I de l’O de l’OSAV du 11 mars 2026, en vigueur depuis le 13 mars 2026 (RO 2026 116).
-[^13]: RS 812.212.1
-[^14]: Erratum du 18 août 2025 (RO 2025 512).
+[^13]: Nouvelle teneur selon le ch. I de l’O de l’OSAV du 11 mars 2026, en vigueur depuis le 13 mars 2026 (RO 2026 116).
+[^14]: RS 812.212.1
 [^15]: Erratum du 18 août 2025 (RO 2025 512).
-[^16]: Nouvelle teneur selon le ch. I de l’O de l’OSAV du 22 oct. 2025, en vigueur depuis le 24 oct. 2025 (RO 2025 637).
+[^16]: Erratum du 18 août 2025 (RO 2025 512).
 [^17]: Nouvelle teneur selon le ch. I de l’O de l’OSAV du 22 oct. 2025, en vigueur depuis le 24 oct. 2025 (RO 2025 637).
-[^18]: Erratum du 18 août 2025 (RO 2025 512).
+[^18]: Nouvelle teneur selon le ch. I de l’O de l’OSAV du 22 oct. 2025, en vigueur depuis le 24 oct. 2025 (RO 2025 637).
 [^19]: Erratum du 18 août 2025 (RO 2025 512).
-[^20]: RS 916.441.22
-[^21]: Introduit par le ch. I de l’O de l’OSAV du 22 oct. 2025, en vigueur depuis le 24 oct. 2025 (RO 2025 637).
+[^20]: Erratum du 18 août 2025 (RO 2025 512).
+[^21]: RS 916.441.22
 [^22]: Introduit par le ch. I de l’O de l’OSAV du 22 oct. 2025, en vigueur depuis le 24 oct. 2025 (RO 2025 637).
 [^23]: Introduit par le ch. I de l’O de l’OSAV du 22 oct. 2025, en vigueur depuis le 24 oct. 2025 (RO 2025 637).
 [^24]: Introduit par le ch. I de l’O de l’OSAV du 22 oct. 2025, en vigueur depuis le 24 oct. 2025 (RO 2025 637).
-[^25]: Introduit par le ch. I de l’O de l’OSAV du 11 mars 2026, en vigueur depuis le 13 mars 2026 (RO 2026 116).
+[^25]: Introduit par le ch. I de l’O de l’OSAV du 22 oct. 2025, en vigueur depuis le 24 oct. 2025 (RO 2025 637).
+[^26]: Introduit par le ch. I de l’O de l’OSAV du 11 mars 2026, en vigueur depuis le 13 mars 2026 (RO 2026 116).
