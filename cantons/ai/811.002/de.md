@@ -3,8 +3,8 @@ jurisdiction: "AI"
 number: "811.002"
 title: "Standeskommissionsbeschluss über die Ausübung der anderen Berufe des Gesundheitswesens"
 lang: "de"
-version: "2019-01-01"
-source: "https://ai.clex.ch/api/de/texts_of_law/811.002/versions/1943/show_as_json"
+version: "2026-04-01"
+source: "https://ai.clex.ch/api/de/texts_of_law/811.002/versions/2437/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1382"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Standeskommissionsbeschluss über die Ausübung der anderen Berufe des Gesundhei
 
 (StKB andere Gesundheitsberufe)
 
-vom 04.12.2018 (Stand 01.01.2019)
+vom 04.12.2018 (Stand 01.04.2026)
 
 Die Standeskommission des Kantons Appenzell I.Rh.,
 
@@ -151,12 +151,7 @@ beschliesst:
 
 <sup>1</sup> Inhaber und Inhaberinnen des von der Organisation der Arbeitswelt Alternativmedizin (OdA AM) ausgestellten Zertifikats OdA AM erhalten eine auf maximal fünf Jahre befristete Berufsausübungsbewilligung für eine supervidierte Tätigkeit. Die Supervision ist durch die Organisation der Arbeitswelt sicherzustellen.
 
-###### Art. 17 Pflege
-
-<sup>1</sup> Nicht bewilligungspflichtig sind
-
-- a) die Pflege von Familienangehörigen und von nahestehenden Personen; die pflegebedürftige Person entscheidet eigenverantwortlich, ob ihr eine Person nahesteht;
-- b) die häusliche Betreuung, bei der nicht die Pflege von Kranken im Vordergrund steht.
+###### Art. 17 \* …
 
 ###### Art. 18 Drogistin oder Drogist
 
@@ -191,6 +186,7 @@ cGS ----
 | 04.12.2018 | 01.01.2019 | Erlass | Erstfassung | ---- |
 | 14.09.2021 | 01.01.2019 | Erlasstitel | geändert | 2021-28 |
 | 14.09.2021 | 01.01.2019 | Art. 19 Abs. 4 | eingefügt | 2021-28 |
+| 17.03.2026 | 01.04.2026 | Art. 17 | aufgehoben | 2026-10 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -198,4 +194,5 @@ cGS ----
 |---|---|---|---|---|
 | Erlass | 04.12.2018 | 01.01.2019 | Erstfassung | ---- |
 | Erlasstitel | 14.09.2021 | 01.01.2019 | geändert | 2021-28 |
+| Art. 17 | 17.03.2026 | 01.04.2026 | aufgehoben | 2026-10 |
 | Art. 19 Abs. 4 | 14.09.2021 | 01.01.2019 | eingefügt | 2021-28 |
