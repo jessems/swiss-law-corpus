@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "811.12"
 title: "Vollzugsverordnung zum Gesundheitsgesetz"
 lang: "de"
-version: "2024-07-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/811.12/versions/5457/show_as_json"
+version: "2026-04-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/811.12/versions/5620/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16333"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Vollzugsverordnung zum Gesundheitsgesetz
 
 (GesV)
 
-Vom 30.04.2019 (Stand 01.07.2024)
+Vom 30.04.2019 (Stand 01.04.2026)
 
 der Regierungsrat des Kantons Solothurn
 
@@ -382,7 +382,7 @@ beschliesst:
 
 ###### § 29\* Übergangsbestimmung zur Änderung vom 18. Juni 2024
 
-<sup>1</sup> Spitex-Organisationen und Pflegeheime, welchen bereits vor Inkrafttreten von § 24<sup>bis</sup> eine Betriebsbewilligung erteilt worden ist, müssen die Vorgaben zum Stellenplan und zu den beruflichen Kompetenzen innert einem Jahr ab Publikation der betreffenden Richtlinien erfüllen.
+<sup>1</sup> Spitex-Organisationen und Pflegeheime, welchen bereits vor der Publikation der Richtlinien zum Stellenplan und zu den beruflichen Kompetenzen gemäss § 24<sup>bis</sup> Absatz 1 eine Betriebsbewilligung erteilt worden ist, müssen die betreffenden Vorgaben spätestens innert zweier Jahre ab Publikation der Richtlinien erfüllen.\*
 
 RRB Nr. 2019/720 vom 30. April 2019.
 
@@ -427,6 +427,7 @@ GS 2019, 8
 | 06.06.2023 | 01.10.2023 | § 24 Abs. 1<sup>bis</sup> | eingefügt | GS 2023, 20 |
 | 18.06.2024 | 01.07.2024 | § 24<sup>bis</sup> | eingefügt | GS 2024, 15 |
 | 18.06.2024 | 01.07.2024 | § 29 | eingefügt | GS 2024, 15 |
+| 26.01.2026 | 01.04.2026 | § 29 Abs. 1 | geändert | GS 2026, 1 |
 
 # \* Änderungstabelle - Nach Artikel
 
@@ -461,6 +462,7 @@ GS 2019, 8
 | § 24 Abs. 1<sup>bis</sup> | 06.06.2023 | 01.10.2023 | eingefügt | GS 2023, 20 |
 | § 24<sup>bis</sup> | 18.06.2024 | 01.07.2024 | eingefügt | GS 2024, 15 |
 | § 29 | 18.06.2024 | 01.07.2024 | eingefügt | GS 2024, 15 |
+| § 29 Abs. 1 | 26.01.2026 | 01.04.2026 | geändert | GS 2026, 1 |
 
 [^1]: BGS 811.11.
 [^2]: BGS 811.11.
