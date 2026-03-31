@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "413.21"
 title: "Mittelschulgesetz"
 lang: "de"
-version: "2022-08-01"
-source: "https://zh.odat.ch/cc/413.21-117.html"
+version: "2026-04-01"
+source: "https://zh.odat.ch/cc/413.21-132.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21983"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -31,24 +31,24 @@ Mittelschulgesetz (MSG)[^1]
 Die kantonalen Mittelschulen
 
 - 1. bilden die Schülerinnen und Schüler gemäss den eidgenössischen und kantonalen Vorschriften für Maturität und Diplome aus, um deren Bildungsziele zu erreichen,
-- 2. fördern die Schulkultur durch persönlichkeits- und gemeinschaftsbildende Massnahmen,
+- 2. [^3] fördern die körperliche, geistige, emotionale und soziale Entwicklung der Schülerinnen und Schüler und sorgen für eine Schulkultur des gegenseitigen Respekts,
 - 3. treffen Massnahmen zur Qualitätssicherung.
 
 ###### § 3 Schultypen
 
 <sup>1</sup> Der Regierungsrat beschliesst über die Einführung neuer oder die Aufhebung bestehender Schultypen. Bei neuen Schultypen ist eine schweizerische Anerkennung der Abschlüsse anzustreben.
 
-<sup>2</sup> Der Regierungsrat kann im Rahmen bestehender Schultypen für spezielle Ausbildungsgänge besondere Schulformen beschliessen. Er legt die Zulassungsbedingungen und -beschränkungen fest.[^3]
+<sup>2</sup> Der Regierungsrat kann im Rahmen bestehender Schultypen für spezielle Ausbildungsgänge besondere Schulformen beschliessen. Er legt die Zulassungsbedingungen und -beschränkungen fest.[^4]
 
 ###### § 4 Bildungsrat
 
 Der Bildungsrat ist abschliessend zuständig für:
 
-- 1. [^4] Erlass der Lehrpläne sowie der für den Schulbetrieb erforderlichen Rahmenbestimmungen, insbesondere für Promotion und Abschlussprüfungen,
+- 1. [^5] Erlass der Lehrpläne sowie der für den Schulbetrieb erforderlichen Rahmenbestimmungen, insbesondere für Promotion und Abschlussprüfungen,
 - 2. Erlass einer Rahmenschulordnung,
-- 3. Zuteilung der Schultypen und Maturitätsprofile an die Schulen. 4.–6.[^5]
+- 3. Zuteilung der Schultypen und Maturitätsprofile an die Schulen. 4.–6.[^6]
 
-###### § 4a[^6] Bearbeitung von Personendaten – a. im Allgemeinen
+###### § 4a[^7] Bearbeitung von Personendaten – a. im Allgemeinen
 
 <sup>1</sup> Die zuständigen öffentlichen Organe bearbeiten für die Erfüllung ihrer Aufgaben nach diesem Gesetz Daten, einschliesslich Personendaten und besonderer Personendaten von Schülerinnen und Schülern.
 
@@ -56,26 +56,27 @@ Der Bildungsrat ist abschliessend zuständig für:
 
 - a. Leistungsbeurteilungen,
 - b. Gesundheit,
-- c. Disziplinarmassnahmen.
+- c. [^8] persönliche und soziale Verhältnisse und Lebensumstände,
+- d. Disziplinarmassnahmen.
 
-###### § 4b[^6] b. Meldepflicht bei Nichterfüllung der Schulpflicht
+###### § 4b[^7] b. Meldepflicht bei Nichterfüllung der Schulpflicht
 
-Die für das Bildungswesen zuständige Direktion teilt der Schulgemeinde am Wohnsitz der Schülerinnen und Schüler mit, wenn diese die Aufnahmeprüfung nicht bestanden haben oder aus der Mittelschule austreten, sofern die Schulpflicht gemäss § 3 des Volksschulgesetzes vom 7. Februar 2005[^7] noch nicht erfüllt ist.
+Die für das Bildungswesen zuständige Direktion teilt der Schulgemeinde am Wohnsitz der Schülerinnen und Schüler mit, wenn diese die Aufnahmeprüfung nicht bestanden haben oder aus der Mittelschule austreten, sofern die Schulpflicht gemäss § 3 des Volksschulgesetzes vom 7. Februar 2005[^9] noch nicht erfüllt ist.
 
-###### § 4c[^6] Aufbewahrungsfristen
+###### § 4c[^7] Aufbewahrungsfristen
 
-Die für das Bildungswesen zuständige Direktion kann von § 5 Abs. 2 des Gesetzes über die Information und den Datenschutz vom 12. Februar 2007[^8] abweichende Aufbewahrungsfristen festlegen für Personendaten und besondere Personendaten in
+Die für das Bildungswesen zuständige Direktion kann von § 5 Abs. 2 des Gesetzes über die Information und den Datenschutz vom 12. Februar 2007[^10] abweichende Aufbewahrungsfristen festlegen für Personendaten und besondere Personendaten in
 
 - a. Aus- und Weiterbildungsausweisen,
 - b. Abschlussarbeiten.
 
-###### § 4d[^9] Mitteilungspflichten der Strafbehörden – a. kantonale Mittelschulen
+###### § 4d[^11] Mitteilungspflichten der Strafbehörden – a. kantonale Mittelschulen
 
-<sup>1</sup> Die Mitteilung gemäss § 55 b des Personalgesetzes vom 27. September 1998[^8] machen die Strafverfolgungsbehörden und Gerichte zusätzlich gegenüber der für das Bildungswesen zuständigen Direktion.
+<sup>1</sup> Die Mitteilung gemäss § 55 b des Personalgesetzes vom 27. September 1998[^10] machen die Strafverfolgungsbehörden und Gerichte zusätzlich gegenüber der für das Bildungswesen zuständigen Direktion.
 
 <sup>2</sup> Sie teilen der Direktion die Anordnung von Untersuchungshaft mit.
 
-###### § 4e[^9] b. nichtstaatliche Mittelschulen
+###### § 4e[^11] b. nichtstaatliche Mittelschulen
 
 Wird Lehrpersonen an nichtstaatlichen Mittelschulen, die über eine Bewilligung gemäss § 35 verfügen oder deren Ausbildungsabschlüsse gemäss § 36 anerkannt wurden, ein Verbrechen oder Vergehen vorgeworfen, durch das eine Auswirkung auf die Schule, insbesondere auch auf die Vertrauenswürdigkeit der Lehrpersonen, der Schulleiterin oder des Schulleiters, nicht ausgeschlossen werden kann, bestehen folgende Mitteilungspflichten gegenüber der für das Bildungswesen zuständigen Direktion:
 
@@ -83,23 +84,21 @@ Wird Lehrpersonen an nichtstaatlichen Mittelschulen, die über eine Bewilligung 
 - b. Die Strafverfolgungsbehörden teilen die Eröffnung und den Abschluss von Strafuntersuchungen mit.
 - c. Die Gerichte teilen die Anordnung von Untersuchungshaft und die rechtskräftigen Strafurteile mit.
 
-###### § 4f[^9] Pflichten der Direktion bei Strafverfahren gegen Lehrpersonen
+###### § 4f[^11] Pflichten der Direktion bei Strafverfahren gegen Lehrpersonen
 
 Die für das Bildungswesen zuständige Direktion prüft nach einer Mitteilung gemäss §§ 4 d oder 4 e die Notwendigkeit der Anordnung personalrechtlicher Massnahmen und teilt das Ergebnis ihrer Prüfung der Schule mit.
 
-# 2. Teil: Kantonale Mittelschulen
+# 2. Teil: Kantonale Mittelschulen A. Organe der Schule
 
-## A. Organe der Schule
-
-### 1. Schulkommission
+## 1. Schulkommission
 
 ###### § 5 Stellung
 
-<sup>1</sup> Die Schulkommission ist das oberste Organ der Schule. Die Verordnung[^10] regelt Zusammensetzung und Verfahrensfragen.
+<sup>1</sup> Die Schulkommission ist das oberste Organ der Schule. Die Verordnung[^12] regelt Zusammensetzung und Verfahrensfragen.
 
-<sup>2</sup> Die für das Bildungswesen zuständige Direktion wählt die Mitglieder. Die Amtsdauer beträgt vier Jahre; Wiederwahl ist zweimal möglich.[^4]
+<sup>2</sup> Die für das Bildungswesen zuständige Direktion wählt die Mitglieder. Die Amtsdauer beträgt vier Jahre; Wiederwahl ist zweimal möglich.[^5]
 
-<sup>3</sup> Die Amtsdauer der Präsidentin oder des Präsidenten der Schulkommission beträgt vier Jahre. Wiederwahl ist zweimal möglich. In Ausnahmefällen kann die Amtszeit verlängert werden.[^11]
+<sup>3</sup> Die Amtsdauer der Präsidentin oder des Präsidenten der Schulkommission beträgt vier Jahre. Wiederwahl ist zweimal möglich. In Ausnahmefällen kann die Amtszeit verlängert werden.[^13]
 
 <sup>4</sup> Die Schulleitung und die Vertreterin oder der Vertreter der Lehrerschaft nehmen mit beratender Stimme an den Sitzungen der Schulkommission teil.
 
@@ -108,17 +107,17 @@ Die für das Bildungswesen zuständige Direktion prüft nach einer Mitteilung ge
 <sup>1</sup> Die Schulkommission übt die unmittelbare Aufsicht über die Schule aus und nimmt folgende Aufgaben wahr:
 
 - 1. Stellungnahme zu Erlassen für die Mittelschulen zuhanden des Bildungsrates,
-- 2. [^4] Antrag auf Ernennung und Entlassung der Mitglieder der Schulleitung zuhanden des Regierungsrates,
+- 2. [^5] Antrag auf Ernennung und Entlassung der Mitglieder der Schulleitung zuhanden des Regierungsrates,
 - 3. Ernennung und Entlassung der Lehrpersonen mit unbefristeter Anstellung,
 - 4. Leistungsbeurteilung der Lehrpersonen in Zusammenarbeit mit der Schulleitung,
 - 5. Genehmigung des Leitbildes,
 - 6. Erwahrung der Ergebnisse der Abschlussprüfungen,
 - 7. Ausschluss einer Schülerin oder eines Schülers aus disziplinarischen Gründen.
-- 8. [^5]
+- 8. [^6]
 
 <sup>2</sup> Die Schulkommission kann für besondere Aufgaben Kommissionen einsetzen oder Fachleute beiziehen.
 
-### 2. Schulleitung
+## 2. Schulleitung
 
 ###### § 7 Stellung und Aufgaben
 
@@ -138,13 +137,13 @@ Die für das Bildungswesen zuständige Direktion prüft nach einer Mitteilung ge
 
 <sup>1</sup> Die Rektorin oder der Rektor und mindestens eine Prorektorin oder ein Prorektor als Stellvertretung bilden die Schulleitung. Sie erhalten eine angemessene Stundenentlastung für ihre Tätigkeit in der Schulleitung.
 
-<sup>2</sup> Der Regierungsrat wählt die Rektorin oder den Rektor sowie die Prorektorinnen und Prorektoren auf eine Amtszeit von vier Jahren. Wiederwahl ist zweimal möglich. In Ausnahmefällen kann die Amtszeit verlängert werden.[^4]
+<sup>2</sup> Der Regierungsrat wählt die Rektorin oder den Rektor sowie die Prorektorinnen und Prorektoren auf eine Amtszeit von vier Jahren. Wiederwahl ist zweimal möglich. In Ausnahmefällen kann die Amtszeit verlängert werden.[^5]
 
-### 3. Konvente der Lehrerschaft
+## 3. Konvente der Lehrerschaft
 
 ###### § 9 Konvente
 
-<sup>1</sup> Die Lehrerschaft übt ihre Mitwirkungsrechte im Gesamtkonvent und in Klassenkonventen aus. Die Verordnung[^10] regelt die Zugehörigkeit zu den Konventen, die Beschlussfähigkeit sowie die Aufgaben und Kompetenzen.
+<sup>1</sup> Die Lehrerschaft übt ihre Mitwirkungsrechte im Gesamtkonvent und in Klassenkonventen aus. Die Verordnung[^12] regelt die Zugehörigkeit zu den Konventen, die Beschlussfähigkeit sowie die Aufgaben und Kompetenzen.
 
 <sup>2</sup> Die Vertretung der Schülerschaft im Gesamtkonvent ist stimmberechtigt.
 
@@ -168,7 +167,7 @@ Die für das Bildungswesen zuständige Direktion prüft nach einer Mitteilung ge
 
 <sup>2</sup> Die Lehrperson kann bei Bedarf zur Mithilfe bei der Ausbildung von Mittelschullehrkräften beigezogen werden.
 
-###### § 11a[^12] Entzug des Lehrdiploms
+###### § 11a[^14] Entzug des Lehrdiploms
 
 <sup>1</sup> Die für das Bildungswesen zuständige Direktion kann ein im Kanton Zürich verliehenes Lehrdiplom entziehen, wenn eine Lehrperson ihre Berufspflichten wiederholt oder schwer verletzt hat oder wenn ihre Vertrauenswürdigkeit in anderer Weise schwer beeinträchtigt erscheint, insbesondere wegen Verurteilung zu einer Freiheits- oder Geldstrafe infolge eines Verbrechens oder Vergehens.
 
@@ -180,7 +179,7 @@ Die für das Bildungswesen zuständige Direktion prüft nach einer Mitteilung ge
 
 <sup>5</sup> Die Direktion meldet die Verweigerung oder den Entzug der Unterrichtsberechtigung der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren und jener Instanz, die das Lehrdiplom ausstellte. Den Entzug des Lehrdiploms meldet sie der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren.
 
-###### § 11b[^9] Vorsorgliche Massnahmen der Direktion
+###### § 11b[^11] Vorsorgliche Massnahmen der Direktion
 
 Wird eine Administrativuntersuchung durchgeführt, kann die für das Bildungswesen zuständige Direktion vorsorgliche Massnahmen anordnen.
 
@@ -194,13 +193,28 @@ Wird eine Administrativuntersuchung durchgeführt, kann die für das Bildungswes
 
 Die Lehrperson hat das Recht, im Rahmen des Lehrplans, der Konventsbeschlüsse, behördlicher Anordnungen und schulinterner Richtlinien den Unterricht frei zu gestalten und die Lehrmittel selbst zu bestimmen.
 
-## C. Schülerinnen und Schüler
+## C. Schulsozialarbeitende[^8]
 
-###### § 14[^13] Aufnahme
+###### § 13a[^8]
+
+<sup>1</sup> Die Schulen sorgen für ein Angebot an Schulsozialarbeit. Davon ausgenommen ist die Kantonale Maturitätsschule für Erwachsene.
+
+<sup>2</sup> Die Schulsozialarbeitenden erfüllen insbesondere folgende Aufgaben:
+
+- a. Unterstützung und Beratung von einzelnen Schülerinnen und Schülern,
+- b. Unterstützung und Beratung von Gruppen von Schülerinnen und Schülern, von Klassen oder von der Schulgemeinschaft,
+- c. Unterstützung und Beratung der Schulleitung und der Lehrpersonen namentlich bei der Förderung einer Schulkultur des gegenseitigen Respekts,
+- d. Stärkung der interdisziplinären Zusammenarbeit durch inner- und ausserschulische Vernetzung.
+
+<sup>3</sup> Die Verordnung regelt die Einzelheiten.
+
+## D.[^3] Schülerinnen und Schüler
+
+###### § 14[^15] Aufnahme
 
 Der Regierungsrat legt die Bedingungen für die Aufnahme in die Mittelschulen fest. Die Vorleistungen der Schülerinnen und Schüler werden dabei angemessen berücksichtigt. Die definitive Aufnahme ist vom Bestehen einer Prüfung und einer Probezeit abhängig.
 
-###### § 15[^4] Promotion
+###### § 15[^5] Promotion
 
 Die Leistungen der Schülerinnen und Schüler werden in Zeugnissen mit Noten bewertet. Der Bildungsrat legt die Promotionsbedingungen fest.
 
@@ -214,7 +228,7 @@ Die Leistungen der Schülerinnen und Schüler werden in Zeugnissen mit Noten bew
 
 <sup>1</sup> Die Schülerinnen und Schüler sind verpflichtet, am Unterricht in den obligatorischen und den von ihnen gewählten Fächern sowie an den übrigen obligatorischen Schulveranstaltungen teilzunehmen.
 
-<sup>2</sup> Die Verordnung regelt das Absenzenwesen, die Gewährung von Jokertagen und die Dispensation vom Unterricht.[^14]
+<sup>2</sup> Die Verordnung regelt das Absenzenwesen, die Gewährung von Jokertagen und die Dispensation vom Unterricht.[^16]
 
 ###### § 18 Schulgemeinschaft
 
@@ -236,7 +250,7 @@ Die Schülerinnen und Schüler haben auf die Schulgemeinschaft Rücksicht zu neh
 
 Die Schülerinnen und Schüler haben das Recht, bei der Schulleitung schriftlich oder mündlich Vorschläge und Beschwerden vorzubringen.
 
-## D. Eltern
+## E.[^3] Eltern
 
 ###### § 22 Zusammenarbeit
 
@@ -244,13 +258,13 @@ Die Schülerinnen und Schüler haben das Recht, bei der Schulleitung schriftlich
 
 <sup>2</sup> Die Eltern oder andere Erziehungsberechtigte können sich mit Anliegen, welche die Schule betreffen, an die Schulleitung oder an die Lehrpersonen wenden.
 
-## E. Schulbetrieb
+## F.[^3] Schulbetrieb
 
-###### § 23[^4] Schuljahr
+###### § 23[^5] Schuljahr
 
 Das Schuljahr gliedert sich in zwei Semester. Die Ferien dauern 13 Wochen im Jahr; die für das Bildungswesen zuständige Direktion regelt die Verteilung.
 
-###### § 24[^4] Schulwoche
+###### § 24[^5] Schulwoche
 
 Die Schulen können mit Genehmigung der für das Bildungswesen zuständigen Direktion den Unterricht auf sechs Wochentage oder fünf Wochentage mit schulfreiem Samstag verteilen.
 
@@ -264,7 +278,7 @@ Die Schülerinnen und Schüler können grundsätzlich nach freier Wahl an eine S
 
 <sup>2</sup> Der Unterricht besteht aus obligatorischen und fakultativen Fächern. Er umfasst zudem besondere Unterrichtsformen und Veranstaltungen wie Fachwochen, Studientage, Exkursionen und Schulreisen.
 
-###### § 26a[^15] Spitalschulen
+###### § 26a[^17] Spitalschulen
 
 <sup>1</sup> Die von der für das Bildungswesen zuständigen Direktion bezeichneten Spitäler und Kliniken im Sinne der Gesundheitsgesetzgebung können für Mittelschülerinnen und Mittelschüler Unterricht anbieten.
 
@@ -274,11 +288,11 @@ Die Schülerinnen und Schüler können grundsätzlich nach freier Wahl an eine S
 
 <sup>1</sup> Der Bildungsrat erlässt auf Antrag der Schulkommission den Lehrplan, welcher die Ziele und die Stundentafel der obligatorischen Fächer festlegt.
 
-<sup>2</sup> Für Schülerinnen und Schüler, die im Anschluss an die Primarschule in eine kantonale Mittelschule aufgenommen wurden, findet in der 1. oder 2. Klasse eine Grundausbildung in Ernährungs- und Gesundheitslehre, Kochen, Haushaltsführung, Werken und Nähen in der Form eines dreiwöchigen Internatskurses statt.[^16]
+<sup>2</sup> Für Schülerinnen und Schüler, die im Anschluss an die Primarschule in eine kantonale Mittelschule aufgenommen wurden, findet in der 1. oder 2. Klasse eine Grundausbildung in Ernährungs- und Gesundheitslehre, Kochen, Haushaltsführung, Werken und Nähen in der Form eines dreiwöchigen Internatskurses statt.[^18]
 
 <sup>3</sup> Das Freifachangebot wird von der Schulleitung bestimmt.
 
-###### § 28[^5]
+###### § 28[^6]
 
 ###### § 29 Zusammenarbeit von Schulen
 
@@ -290,7 +304,7 @@ Einzelne Aufgaben erledigen die Schulen gemeinsam, wenn dadurch die Qualität de
 
 <sup>2</sup> Die Schulleiterkonferenz fördert die Zusammenarbeit zwischen den Mittelschulen und übernimmt Koordinationsaufgaben.
 
-###### § 30a[^17] Mitwirkung der Lehrerschaft
+###### § 30a[^19] Mitwirkung der Lehrerschaft
 
 <sup>1</sup> Die an einer Mittelschule unterrichtenden Lehrpersonen bilden die Lehrpersonenkonferenz der Mittelschulen. Diese führt höchstens zwei Versammlungen jährlich während der Unterrichtszeit durch.
 
@@ -301,9 +315,9 @@ Einzelne Aufgaben erledigen die Schulen gemeinsam, wenn dadurch die Qualität de
 - 1. zu Änderungen wesentlicher gesetzlicher Grundlagen,
 - 2. zu neuen Schulkonzepten.
 
-## F. Ausgleich behinderungsbedingter Erschwernisse[^18]
+## G.[^3] Ausgleich behinderungsbedingter Erschwernisse[^20]
 
-###### § 30b[^18]
+###### § 30b[^20]
 
 <sup>1</sup> Der Kanton trägt die Kosten zum Ausgleich behinderungsbedingter Erschwernisse für Schülerinnen und Schüler kantonaler Mittelschulen mit Wohnsitz im Kanton Zürich für:
 
@@ -315,17 +329,17 @@ Einzelne Aufgaben erledigen die Schulen gemeinsam, wenn dadurch die Qualität de
 
 <sup>3</sup> Über die Finanzierung von Massnahmen mit Kostenfolge entscheidet die für das Bildungswesen zuständige Direktion. Über Massnahmen ohne Kostenfolge und über die Verwendung von Hilfsmitteln entscheidet die Schulleitung.
 
-## G.[^19] Finanzen
+## H.[^3] Finanzen
 
 ###### § 31 Finanzierung
 
 <sup>1</sup> Der Betrieb der kantonalen Mittelschulen wird leistungsbezogen finanziert. Die Aufwendungen für Neu-, Um- und Erweiterungsbauten sowie für den Erneuerungsunterhalt werden gesondert finanziert.
 
-<sup>2</sup> Für im Kanton Zürich wohnhafte Schülerinnen und Schüler, welche die 1. und 2. Klasse einer kantonalen Mittelschule im Anschluss an die 6. Klasse der Primarschule absolvieren, leisten die Gemeinden einen Beitrag an die Ausbildungskosten. Der Beitrag ist für die Schülerinnen und Schüler geschuldet, deren Zahl 5 Prozent der Gesamtzahl der in einer Gemeinde wohnhaften Schülerinnen und Schüler des 7. und 8. Schuljahres übersteigt.[^20]
+<sup>2</sup> Für im Kanton Zürich wohnhafte Schülerinnen und Schüler, welche die 1. und 2. Klasse einer kantonalen Mittelschule im Anschluss an die 6. Klasse der Primarschule absolvieren, leisten die Gemeinden einen Beitrag an die Ausbildungskosten. Der Beitrag ist für die Schülerinnen und Schüler geschuldet, deren Zahl 5 Prozent der Gesamtzahl der in einer Gemeinde wohnhaften Schülerinnen und Schüler des 7. und 8. Schuljahres übersteigt.[^21]
 
-<sup>3</sup> Die Beiträge sollen mittelfristig die Hälfte der Kosten für die Schülerinnen und Schüler der 1. und 2. Klasse der kantonalen Mittelschulen decken.[^20]
+<sup>3</sup> Die Beiträge sollen mittelfristig die Hälfte der Kosten für die Schülerinnen und Schüler der 1. und 2. Klasse der kantonalen Mittelschulen decken.[^21]
 
-###### § 31a[^15] Spitalschulen
+###### § 31a[^17] Spitalschulen
 
 <sup>1</sup> Der Kanton trägt die Unterrichtskosten für die Spitalschulen gemäss § 26 a für Schülerinnen und Schüler mit Wohnsitz im Kanton Zürich, die
 
@@ -356,7 +370,7 @@ Einzelne Aufgaben erledigen die Schulen gemeinsam, wenn dadurch die Qualität de
 
 <sup>2</sup> Von Schülerinnen und Schülern, die im Kanton Zürich keinen Wohnsitz haben, wird ein Schulgeld erhoben. Der Regierungsrat setzt die Höhe fest. Er kann den Begriff des Wohnsitzes näher bestimmen und weitere Vollziehungsbestimmungen erlassen.
 
-<sup>3</sup> Für besondere Schulformen kann der Regierungsrat eine Beteiligung an den Mehrkosten verlangen.[^3]
+<sup>3</sup> Für besondere Schulformen kann der Regierungsrat eine Beteiligung an den Mehrkosten verlangen.[^4]
 
 <sup>4</sup> Für besondere Veranstaltungen wie Fachwochen, Exkursionen und Schulreisen sowie für besondere Aufwendungen im Zusammenhang mit dem fakultativen Unterricht kann eine angemessene Beteiligung an den Kosten verlangt werden.
 
@@ -368,39 +382,39 @@ Der Regierungsrat kann mit anderen Kantonen Vereinbarungen über Schulbeiträge 
 
 # 3. Teil: Nichtstaatliche Mittelschulen
 
-###### § 35[^4] Bewilligung
+###### § 35[^5] Bewilligung
 
 Die Errichtung und Führung nichtstaatlicher Mittelschulen bedarf der Bewilligung der für das Bildungswesen zuständigen Direktion, sofern die Ausbildung innerhalb der Schulpflicht beginnt und der Unterricht an die Stelle des obligatorischen öffentlichen Unterrichts tritt.
 
 ###### § 36 Anerkennung von Ausbildungsabschlüssen
 
-<sup>1</sup> Die für das Bildungswesen zuständige Direktion entscheidet über die kantonale Anerkennung von Bildungsabschlüssen. Sie erlässt Bestimmungen über die Anerkennung und das Anerkennungsverfahren.[^4]
+<sup>1</sup> Die für das Bildungswesen zuständige Direktion entscheidet über die kantonale Anerkennung von Bildungsabschlüssen. Sie erlässt Bestimmungen über die Anerkennung und das Anerkennungsverfahren.[^5]
 
 <sup>2</sup> Die Ausbildungsabschlüsse nichtstaatlicher Mittelschulen werden kantonal anerkannt, wenn die Ausbildungsmöglichkeiten im öffentlichen Interesse liegen, die Bildungsziele erreicht werden und Gewähr für einen Unterricht besteht, der den Anforderungen der staatlichen Schulen des gleichen Schultypus entspricht.
 
 <sup>3</sup> Die Anerkennung kann mit Bedingungen und Auflagen verbunden werden. Sie kann befristet und geänderten Gegebenheiten angepasst oder entzogen werden, sofern die Voraussetzungen nicht mehr erfüllt sind.
 
-###### § 37[^21] Finanzielle Leistungen
+###### § 37[^22] Finanzielle Leistungen
 
 <sup>1</sup> Der Kanton kann an nichtstaatliche Mittelschulen mit schweizerisch anerkannten Abschlüssen für Schülerinnen und Schüler mit Wohnsitz im Kanton Zürich pauschale Subventionen bis höchstens zu einem Drittel der Kosten für Schülerinnen und Schüler an staatlichen Schulen ausrichten. Voraussetzung ist, dass sie die Vorgaben für die staatlichen Mittelschulen einhalten und dass ihr Angebot im Interesse des Kantons liegt.
 
-<sup>2</sup> Die Verordnung[^10] regelt die Einzelheiten.
+<sup>2</sup> Die Verordnung[^12] regelt die Einzelheiten.
 
 <sup>3</sup> Die für das Bildungswesen zuständige Direktion verfügt die Höhe der Subvention und legt die Auflagen fest. Sie erhält Einblick in die Rechnungsführung dieser Schulen und kann Richtlinien über die Kostenrechnung erlassen.
 
-###### § 38[^21] Aufsicht
+###### § 38[^22] Aufsicht
 
 Nichtstaatliche Mittelschulen, die kantonal anerkannte Ausbildungsabschlüsse anbieten, unterstehen der Aufsicht des Kantons.
 
-###### § 38a[^12] Entzug des Lehrdiploms
+###### § 38a[^14] Entzug des Lehrdiploms
 
 <sup>1</sup> Die Regelung gemäss § 11 a über den Entzug des Lehrdiploms und die Unterrichtsberechtigung gilt auch für Lehrpersonen an nichtstaatlichen Mittelschulen, die über eine Bewilligung gemäss § 35 verfügen oder deren Ausbildungsabschlüsse gemäss § 36 anerkannt werden.
 
-<sup>2</sup> Wird eine Administrativuntersuchung durchgeführt, sind die entsprechenden kantonalen Vorschriften sinngemäss anwendbar.[^9]
+<sup>2</sup> Wird eine Administrativuntersuchung durchgeführt, sind die entsprechenden kantonalen Vorschriften sinngemäss anwendbar.[^11]
 
 # 4. Teil: Rechtspflege
 
-###### § 39[^22] Rechtspflege
+###### § 39[^23] Rechtspflege
 
 <sup>1</sup> Entscheide der Schulorgane kantonaler Mittelschulen unterliegen nach Massgabe des Verwaltungsrechtspflegegesetzes dem Rekurs an die für das Bildungswesen zuständige Direktion.
 
@@ -410,7 +424,7 @@ Nichtstaatliche Mittelschulen, die kantonal anerkannte Ausbildungsabschlüsse an
 
 ###### § 40 Verordnung
 
-<sup>1</sup> Der Regierungsrat erlässt die Verordnung[^10].
+<sup>1</sup> Der Regierungsrat erlässt die Verordnung[^12].
 
 <sup>2</sup> Die Ausführungsbestimmungen von § 37 bedürfen der Genehmigung des Kantonsrates.
 
@@ -427,34 +441,36 @@ Mit Inkrafttreten dieses Gesetzes werden folgende Gesetze aufgehoben:
 
 Die nachfolgenden Gesetze werden wie folgt geändert:
 
-- a. Das Verwaltungsrechtspflegegesetz vom 24. Mai 1959: . . .[^23]
-- b. Das Unterrichtsgesetz vom 23. Dezember 1859: . . .[^23]
+- a. Das Verwaltungsrechtspflegegesetz vom 24. Mai 1959: . . .[^24]
+- b. Das Unterrichtsgesetz vom 23. Dezember 1859: . . .[^24]
 
-###### § 43[^20] Übergangsbestimmung
+###### § 43[^21] Übergangsbestimmung
 
 Die Beiträge gemäss § 31 Abs. 3 werden bis Ende 2004 zur Hälfte erhoben.
 
 [^1]: Fassung gemäss G über die Anpassung der Gesetzgebung im Bereich der Bildungsdirektion an das Gesetz über die Information und den Datenschutz vom 24. August 2015 (OS 71, 9; ABl 2014-11-14). In Kraft seit 1. Januar 2017 (OS 71, 463; ABl 2016-10-14).
 [^2]: OS 55, 424. In Kraft seit Beginn des Frühlingssemesters 2000 (OS 56, 54).
-[^3]: In Kraft seit 1. November 1999 (OS 55, 501).
-[^4]: Fassung gemäss Bildungsgesetz vom 1. Juli 2002 (OS 58, 3; ABl 2001, 885). In Kraft seit 1. Juli 2003 (OS 58, 153).
-[^5]: Aufgehoben durch Bildungsgesetz vom 1. Juli 2002 (OS 58, 3; ABl 2001, 885). In Kraft seit 1. Juli 2003 (OS 58, 153).
-[^6]: Eingefügt durch G über die Anpassung der Gesetzgebung im Bereich der Bildungsdirektion an das Gesetz über die Information und den Datenschutz vom 24. August 2015 (OS 71, 9; ABl 2014-11-14). In Kraft seit 1. Januar 2017 (OS 71, 463; ABl 2016-10-14).
-[^7]: LS 412.100.
-[^8]: LS 170.4.
-[^9]: Eingefügt durch G über die Administrativuntersuchung vom 22. Februar 2021 (OS 76, 447; ABl 2018-07-20). In Kraft seit 1. Januar 2022.
-[^10]: LS 413.211.
-[^11]: Eingefügt durch G vom 3. Februar 2014 (OS 69, 309; ABl 2013-07-05). In Kraft seit 1. August 2014.
-[^12]: Eingefügt durch G über die Administrativmassnahmen bei Lehrpersonen an der Volksschule und an den Mittel- und Berufsfachschulen vom 16. Mai 2011 (OS 66, 586; ABl 2010, 2980). In Kraft seit 1. Januar 2012.
-[^13]: Fassung gemäss G vom 27. April 2015 (OS 74, 350; ABl 2014-10-10). In Kraft seit 1. August 2022 (OS 76, 265).
-[^14]: Eingefügt durch G vom 16. April 2018 (OS 75, 348; ABl 2017-05-26). In Kraft seit 1. August 2020.
-[^15]: Eingefügt durch G über die Spitalschulen auf der Sekundarstufe II vom 2. September 2019 (OS 76, 564; ABl 2018-07-13). In Kraft seit 1. Januar 2022.
-[^16]: Fassung gemäss G vom 27. August 2012 (OS 71, 170; ABl 2011, 1302). In Kraft seit 1. August 2016.
-[^17]: Fassung gemäss Volksschulgesetz vom 7. Februar 2005 (OS 61, 194; ABl 2005, 412). In Kraft seit 21. August 2006 (OS 61, 219).
-[^18]: Eingefügt durch G vom 4. Juni 2018 (OS 74, 17; ABl 2017-11-03). In Kraft seit 25. Februar 2019.
-[^19]: Fassung gemäss G vom 4. Juni 2018 (OS 74, 17; ABl 2017-11-03). In Kraft seit 25. Februar 2019.
-[^20]: Eingefügt durch G vom 24. März 2003 (OS 58, 155; ABl 2002, 1095). In Kraft seit 1. Januar 2004 (OS 58, 373).
-[^21]: In Kraft seit 1. Januar 2004 (OS 58, 373).
-[^22]: Fassung gemäss Bildungsgesetz vom 1. Juli 2002 (OS 58, 3; ABl 2001, 885). In Kraft seit 1. Januar 2004 (OS 58, 271).
-[^23]: Text siehe OS 55, 432.
-[^24]: LS 177.10.
+[^3]: Fassung gemäss G vom 27. Januar 2025 (OS 81, 88; ABl 2023-10-06). In Kraft seit 1. April 2026.
+[^4]: In Kraft seit 1. November 1999 (OS 55, 501).
+[^5]: Fassung gemäss Bildungsgesetz vom 1. Juli 2002 (OS 58, 3; ABl 2001, 885). In Kraft seit 1. Juli 2003 (OS 58, 153).
+[^6]: Aufgehoben durch Bildungsgesetz vom 1. Juli 2002 (OS 58, 3; ABl 2001, 885). In Kraft seit 1. Juli 2003 (OS 58, 153).
+[^7]: Eingefügt durch G über die Anpassung der Gesetzgebung im Bereich der Bildungsdirektion an das Gesetz über die Information und den Datenschutz vom 24. August 2015 (OS 71, 9; ABl 2014-11-14). In Kraft seit 1. Januar 2017 (OS 71, 463; ABl 2016-10-14).
+[^8]: Eingefügt durch G vom 27. Januar 2025 (OS 81, 88; ABl 2023-10-06). In Kraft seit 1. April 2026.
+[^9]: LS 412.100.
+[^10]: LS 170.4.
+[^11]: Eingefügt durch G über die Administrativuntersuchung vom 22. Februar 2021 (OS 76, 447; ABl 2018-07-20). In Kraft seit 1. Januar 2022.
+[^12]: LS 413.211.
+[^13]: Eingefügt durch G vom 3. Februar 2014 (OS 69, 309; ABl 2013-07-05). In Kraft seit 1. August 2014.
+[^14]: Eingefügt durch G über die Administrativmassnahmen bei Lehrpersonen an der Volksschule und an den Mittel- und Berufsfachschulen vom 16. Mai 2011 (OS 66, 586; ABl 2010, 2980). In Kraft seit 1. Januar 2012.
+[^15]: Fassung gemäss G vom 27. April 2015 (OS 74, 350; ABl 2014-10-10). In Kraft seit 1. August 2022 (OS 76, 265).
+[^16]: Eingefügt durch G vom 16. April 2018 (OS 75, 348; ABl 2017-05-26). In Kraft seit 1. August 2020.
+[^17]: Eingefügt durch G über die Spitalschulen auf der Sekundarstufe II vom 2. September 2019 (OS 76, 564; ABl 2018-07-13). In Kraft seit 1. Januar 2022.
+[^18]: Fassung gemäss G vom 27. August 2012 (OS 71, 170; ABl 2011, 1302). In Kraft seit 1. August 2016.
+[^19]: Fassung gemäss Volksschulgesetz vom 7. Februar 2005 (OS 61, 194; ABl 2005, 412). In Kraft seit 21. August 2006 (OS 61, 219).
+[^20]: Eingefügt durch G vom 4. Juni 2018 (OS 74, 17; ABl 2017-11-03). In Kraft seit 25. Februar 2019.
+[^21]: Eingefügt durch G vom 24. März 2003 (OS 58, 155; ABl 2002, 1095). In Kraft seit 1. Januar 2004 (OS 58, 373).
+[^22]: In Kraft seit 1. Januar 2004 (OS 58, 373).
+[^23]: Fassung gemäss Bildungsgesetz vom 1. Juli 2002 (OS 58, 3; ABl 2001, 885). In Kraft seit 1. Januar 2004 (OS 58, 271).
+[^24]: Text siehe OS 55, 432.
+[^25]: LS 177.10.
+[^26]: Fassung gemäss G vom 4. Juni 2018 (OS 74, 17; ABl 2017-11-03). In Kraft seit 25. Februar 2019.
