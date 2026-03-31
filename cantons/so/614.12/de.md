@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "614.12"
 title: "Vollzugsverordnung zum Gesetz über die Staats- und Gemeindesteuern"
 lang: "de"
-version: "2026-01-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/614.12/versions/5576/show_as_json"
+version: "2026-04-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/614.12/versions/5632/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16290"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Vollzugsverordnung zum Gesetz über die Staats- und Gemeindesteuern[^1]
 
-Vom 28.01.1986 (Stand 01.01.2026)
+Vom 28.01.1986 (Stand 01.04.2026)
 
 Der Regierungsrat des Kantons Solothurn
 
@@ -299,7 +299,7 @@ beschliesst:[^3]
 
 <sup>1</sup> Für die Steuerberechnung pro rata temporis und für die Berechnung von Vergütungs-, Verzugs- und Rückerstattungszins werden der Monat zu 30 Tagen und das Jahr zu 360 Tagen gerechnet.\*
 
-<sup>2</sup> Der Entscheid über die Steuerberechnung pro rata temporis wird von der Veranlagungsbehörde im Verfahren nach §§ 140ff. des Gesetzes getroffen.
+<sup>2</sup> Der Entscheid über die Steuerberechnung pro rata temporis wird vom Kantonalen Steueramt im Verfahren nach §§ 140ff. des Gesetzes getroffen.\*
 
 ###### § 39 Bemessung des Einkommens im Allgemeinen § 75\*
 
@@ -596,7 +596,7 @@ beschliesst:[^3]
 
 <sup>1</sup> …\*
 
-<sup>2</sup> Steuerausscheidungen, die nach § 251 Absatz 2 des Gesetzes für eine Steuerperiode rechtzeitig geltend gemacht worden sind, werden für die folgenden Steuerperioden von den Veranlagungsbehörden von Amtes wegen vorgenommen.\*
+<sup>2</sup> Steuerausscheidungen, die nach § 251 Absatz 2 des Gesetzes für eine Steuerperiode rechtzeitig geltend gemacht worden sind, werden für die folgenden Steuerperioden vom Kantonalen Steueramt von Amtes wegen vorgenommen.\*
 
 <sup>3</sup> Die Ausscheidung ist den beteiligten Gemeinden und den Steuerpflichtigen auf besonderem Formular und unter Angabe der Rechtsmittel zu eröffnen.
 
@@ -824,6 +824,8 @@ GS 90, 355
 | 16.09.2025 | 01.01.2026 | § 25 Abs. 1 | geändert | GS 2025, 40 |
 | 16.09.2025 | 01.01.2026 | § 25 Abs. 2 | geändert | GS 2025, 40 |
 | 16.09.2025 | 01.01.2026 | § 36 Abs. 1 | geändert | GS 2025, 40 |
+| 24.02.2026 | 01.04.2026 | § 38 Abs. 2 | geändert | GS 2026, 2 |
+| 24.02.2026 | 01.04.2026 | § 72 Abs. 2 | geändert | GS 2026, 2 |
 
 # \* Änderungstabelle - Nach Artikel
 
@@ -917,6 +919,7 @@ GS 90, 355
 | § 37 Abs. 2<sup>bis</sup> | 28.09.2010 | 01.01.2011 | eingefügt | - |
 | § 38 | 22.08.2000 | 01.01.2001 | Sachüberschrift geändert | - |
 | § 38 Abs. 1 | 10.01.1995 | 01.01.1995 | geändert | - |
+| § 38 Abs. 2 | 24.02.2026 | 01.04.2026 | geändert | GS 2026, 2 |
 | § 39 | 19.05.2020 | 01.01.2020 | Sachüberschrift geändert | GS 2020, 26 |
 | § 39 Abs. 2 | 22.08.2000 | 01.01.2001 | aufgehoben | - |
 | § 40 | 22.08.2000 | 01.01.2001 | totalrevidiert | - |
@@ -991,6 +994,7 @@ GS 90, 355
 | § 72 | 22.08.2000 | 01.01.2001 | Sachüberschrift geändert | - |
 | § 72 Abs. 1 | 22.08.2000 | 01.01.2001 | aufgehoben | - |
 | § 72 Abs. 2 | 22.08.2000 | 01.01.2001 | geändert | - |
+| § 72 Abs. 2 | 24.02.2026 | 01.04.2026 | geändert | GS 2026, 2 |
 
 [^1]: Zu einzelnen Bestimmungen des Gesetzes erlässt der Regierungsrat besondere Verordnungen.
 [^2]: BGS 614.11.
