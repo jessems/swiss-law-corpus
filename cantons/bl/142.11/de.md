@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "142.11"
 title: "Dienstordnung der Finanz- und Kirchendirektion"
 lang: "de"
-version: "2025-01-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/142.11/versions/4052/show_as_json"
+version: "2026-04-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/142.11/versions/4452/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3172"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Dienstordnung<br>der Finanz- und Kirchendirektion
 
 (Do FKD)
 
-Vom 10.05.2022 (Stand 01.01.2025)
+Vom 10.05.2022 (Stand 01.04.2026)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 
@@ -91,7 +91,7 @@ Die Direktionsvorsteherin oder der Direktionsvorsteher übt die Aufgaben der Ans
 
 <sup>2</sup> Für juristische Volontärinnen und Volontäre gilt § 2 Abs. 2 der Personalverordnung.
 
-<sup>3</sup> Anstellungsbehörde für die Mitarbeitenden an integrativen Arbeitsplätzen ist gemäss § 2 Abs. 3 Personalverordnung die Dienstellenleiterin oder der Dienststellenleiter des Personalamts mit der Leiterin oder dem Leiter des Aufgabenbereichs integrative Arbeitsplätze.
+<sup>3</sup> … \*
 
 <sup>4</sup> Anstellungsbehörden gemäss § 2 Abs. 4 Personalverordnung sind:
 
@@ -445,6 +445,7 @@ GS 2022.051
 | 03.12.2024 | 01.01.2025 | § 19 Abs. 1, Bst. f. | aufgehoben | GS 2024.060 |
 | 03.12.2024 | 01.01.2025 | § 19 Abs. 1, Bst. g. | aufgehoben | GS 2024.060 |
 | 03.12.2024 | 01.01.2025 | § 19 Abs. 1, Bst. h. | aufgehoben | GS 2024.060 |
+| 24.03.2026 | 01.04.2026 | § 7 Abs. 3 | aufgehoben | 2026.016 |
 
 # Änderungstabelle - Nach Paragraf
 
@@ -462,6 +463,7 @@ GS 2022.051
 | § 7 Abs. 1, Bst. a. | 11.06.2024 | 01.07.2024 | eingefügt | GS 2024.026 |
 | § 7 Abs. 1, Bst. b. | 11.06.2024 | 01.07.2024 | eingefügt | GS 2024.026 |
 | § 7 Abs. 1, Bst. c. | 11.06.2024 | 01.07.2024 | eingefügt | GS 2024.026 |
+| § 7 Abs. 3 | 24.03.2026 | 01.04.2026 | aufgehoben | 2026.016 |
 | Titel 2.1 | 23.01.2024 | 01.02.2024 | geändert | GS 2024.006 |
 | § 8 Abs. 1 | 03.12.2024 | 01.01.2025 | totalrevidiert | GS 2024.060 |
 | § 8 Abs. 2 | 03.12.2024 | 01.01.2025 | eingefügt | GS 2024.060 |
