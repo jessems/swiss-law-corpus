@@ -4,8 +4,8 @@ sr: "0.191.111.631"
 eli: "https://fedlex.data.admin.ch/eli/cc/2016/199"
 title: "Abkommen vom 3. Dezember 2015 zwischen dem Schweizerischen Bundesrat und der Regierung der Republik Österreich über die Zusammenarbeit in konsularischen Angelegenheiten (mit Anhängen)"
 lang: "de"
-version: "2024-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/199/20241001/de/xml/fedlex-data-admin-ch-eli-cc-2016-199-20241001-de-xml-2.xml"
+version: "2026-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2016/199/20260401/de/xml/fedlex-data-admin-ch-eli-cc-2016-199-20260401-de-xml.xml"
 format: "akn"
 ---
 
@@ -21,7 +21,7 @@ Abgeschlossen am 3. Dezember 2015
 
 In Kraft getreten durch Notenaustausch am 1. April 2016
 
-(Stand am 1. Oktober 2024)
+(Stand am 1. April 2026)
 
 Der Schweizerische Bundesrat, <br>vertreten durch den Vorsteher des Eidgenössischen Departements für auswärtige Angelegenheiten, <br>und <br>die Regierung der Republik Österreich, <br>vertreten durch den Bundesminister für Europa, Integration und Äusseres,
 
@@ -222,16 +222,16 @@ Anhang II
 
 |  | Vertretung durch Botschaft | Vertretung durch HK | Ad-hoc/Notfall Vertretung |
 |---|---|---|---|
-| Europa |  | Kreta (Griechenland)<br>Parikia (Griechenland)<br>Volos (Griechenland)<br>Patras (Griechenland)<br>Trondheim (Norwegen)<br>Czernowitz (Ukraine) | Kischinau (Moldau) |
+| Europa |  | Kreta (Griechenland)<br>Parikia (Griechenland)<br>Volos (Griechenland)<br>Patras (Griechenland)<br>Trondheim (Norwegen)<br>Czernowitz (Ukraine)<br>Burgas (Bulgarien)<br>Fort-de-France (Frankreich) | Kischinau (Moldau) |
 | Afrika |  | São Tomé <br>(São Tomé und Príncipe) |  |
-| Amerika |  | Scarborough (Tobago) |  |
+| Amerika |  | Scarborough (Tobago) | Anchorage (USA) |
 
 ## B) Übernahme durch die Schweiz
 
 |  | Vertretung durch Botschaft | Vertretung durch HK | Ad-hoc/Notfall Vertretung |
 |---|---|---|---|
-| Europa |  |  | Dijon (Frankreich) |
-| Afrika |  | Bissau (Guinea-Bissau)<br>Monrovia (Liberia)<br>Douala (Kamerun) | Praia (Kapverden) |
+| Europa |  | Nouméa (Frankreich)<br>Ponta Delgada (Portugal) | Dijon (Frankreich) |
+| Afrika |  | Marrakesch (Marokko) | Praia (Kapverden) |
 | Amerika |  |  | San José (Costa Rica)<br>Port of Spain (Trinidad)<br>Maracaibo (Venezuela)<br>Caracas (Venezuela) |
 | Asien |  |  | Bali (Indonesien) |
 | Ozeanien |  | Apia (Samoa)<br>Papeete (Tahiti)<br>Suva (Fidschi) | Wellington (Neuseeland) |
