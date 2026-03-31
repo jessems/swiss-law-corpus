@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "854.11"
 title: "Fischereiverordnung"
 lang: "de"
-version: "2018-02-01"
-source: "https://www.lexfind.ch/tolv/238140/de"
+version: "2026-04-01"
+source: "https://www.lexfind.ch/tolv/259711/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16057"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Gesetzessammlung des Kantons St.Gallen
 854.11
 
 Fischereiverordnung
-vom 2. Dezember 2008 (Stand 1. Februar 2018)
+vom 2. Dezember 2008 (Stand 1. April 2026)
 
 Die Regierung des Kantons St.Gallen
 erlässt
@@ -492,6 +492,8 @@ Art. 13
 Art. 26, Abs. 1
 Art. 26, Abs. 3
 Anhang 1
+Anhang 1
+Anhang 2
 Anhang 2
 
 Änderungstyp
@@ -518,7 +520,9 @@ nGS-Fundstelle
 2018-027
 2018-027
 2018-027
-2018-027
+N-Dummy-0022026
+Inhalt geändert 2018-027
+Inhalt geändert 2026-009
 
 Erlassdatum
 02.12.2008
@@ -531,7 +535,7 @@ Erlassdatum
 23.01.2018
 23.01.2018
 23.01.2018
-23.01.2018
+24.02.2026
 
 Vollzugsbeginn
 01.01.2009
@@ -544,33 +548,13 @@ keine Angabe
 01.02.2018
 01.02.2018
 01.02.2018
+01.04.2026
+
+23.01.2018
+24.02.2026
+
 01.02.2018
-
-Änderungstyp
-Grunderlass
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-geändert
-Inhalt geändert
-Inhalt geändert
-
-nGS-Fundstelle
-44–32
-47–28
-2018-027
-2018-027
-2018-027
-2018-027
-2018-027
-2018-027
-2018-027
-2018-027
-2018-027
+01.04.2026
 
 * Änderungstabelle - Nach Erlassdatum
 Erlassdatum
@@ -585,8 +569,7 @@ Erlassdatum
 23.01.2018
 23.01.2018
 23.01.2018
-
-8
+24.02.2026
 
 Vollzugsbeginn
 01.01.2009
@@ -600,6 +583,7 @@ keine Angabe
 01.02.2018
 01.02.2018
 01.02.2018
+01.04.2026
 
 Bestimmung
 Erlass
@@ -613,6 +597,44 @@ Art. 26, Abs. 1
 Art. 26, Abs. 3
 Anhang 1
 Anhang 2
+Anhang 1
+
+24.02.2026
+
+01.04.2026
+
+Anhang 2
+
+8
+
+Änderungstyp
+Grunderlass
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+
+nGS-Fundstelle
+44–32
+47–28
+2018-027
+2018-027
+2018-027
+2018-027
+2018-027
+2018-027
+2018-027
+2018-027
+2018-027
+N-Dummy-0022026
+Inhalt geändert 2026-009
 
 854.11
 Anhang 1: Schonzeiten1
@@ -645,8 +667,8 @@ Seesaibling
 Felchen
 Hecht
 
-1. Oktober bis 31. Januar2
-1. Oktober bis 31. Januar2
+1. Oktober bis 31. Januar 2
+1. Oktober bis 31. Januar 2
 1. Oktober bis 31. Januar
 1. Oktober bis 31. Januar
 1. Februar bis 30. April
@@ -655,7 +677,7 @@ keine Schonzeit
 
 1
 Fassung gemäss II. Nachtrag vom 23. Januar 2018, nGS 2018-027.
-2	Für Bach- und Seeforellen ab 50 cm gilt im Alpenrhein zusätzlich auch der Zeitraum vom
+2	Für Bach- und Seeforellen ab 60 cm gilt im Alpenrhein zusätzlich auch der Zeitraum vom
 15. Juli bis 30. September als Schonzeit.
 
 854.11
@@ -673,9 +695,10 @@ Aal
 Edelkrebs
 
 1
+2
 
 25 cm
-50 cm
+60 cm2
 25 cm
 22 cm
 35 cm
@@ -686,3 +709,4 @@ Edelkrebs
 12 cm
 
 Fassung gemäss II. Nachtrag vom 23. Januar 2018, nGS 2018-027.
+Geändert gemäss III. Nachtrag vom 24. Februar 2026, nGS 2026-009.
