@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "611.01"
 title: "Gesetz über die Raumplanung und das öffentliche Baurecht"
 lang: "de"
-version: "2026-01-01"
-source: "https://gesetze.nw.ch/api/de/texts_of_law/611.01/versions/1444/show_as_json"
+version: "2026-04-01"
+source: "https://gesetze.nw.ch/api/de/texts_of_law/611.01/versions/1486/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13618"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über die Raumplanung und das öffentliche Baurecht \*
 
 (Baugesetz, BauG)
 
-vom 24.04.1988 (Stand 01.01.2026)
+vom 24.04.1988 (Stand 01.04.2026)
 
 Die Landsgemeinde,
 
@@ -533,15 +533,7 @@ beschliesst:
 
 <sup>3</sup> Sofern für die Schreibweise der Strassennamen Elemente geografischer Namen der amtlichen Vermessung übernommen werden, entscheidet die Direktion nach den Vorschriften der Geoinformationsgesetzgebung[^9],[^10].
 
-###### Art. 133 Reklameverordnung
-
-<sup>1</sup> Der Landrat erlässt für das ganze Kantonsgebiet eine Reklameverordnung. Sie regelt das Anbringen und Entfernen sowie die Gestaltung von Reklamen im Freien.
-
-<sup>2</sup> Die Reklameverordnung dient der Verkehrssicherheit sowie dem Schutz des Orts- und Landschaftsbildes, der Kultur- und Naturdenkmäler und der Aussichtspunkte.
-
-<sup>3</sup> Sie umschreibt die Bewilligungspflicht und das Bewilligungsverfahren.
-
-<sup>4</sup> Für die Bewilligung kann eine angemessene Gebühr erhoben werden, bei deren Bemessung insbesondere der Standort und die Grösse sowie die Dauer der Aufstellung der Reklame zu berücksichtigen sind. Der Gebührentarif ist in der Reklameverordnung festzusetzen.
+###### Art. 133 \* …
 
 ## 5.2 Erschliessung
 
@@ -1411,6 +1403,7 @@ A 1988, 909
 | 23.10.2024 | 01.01.2026 | Art. 180 Abs. 1 | geändert | 2025-052 |
 | 23.10.2024 | 01.01.2026 | Art. 181 Abs. 2 | geändert | 2025-052 |
 | 23.10.2024 | 01.01.2026 | Art. 181 Abs. 3 | geändert | 2025-052 |
+| 17.12.2025 | 01.04.2026 | Art. 133 | aufgehoben | 2026-014 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -1570,6 +1563,7 @@ A 1988, 909
 | Art. 130 | 28.04.1996 | 01.10.1996 | totalrevidiert | A 1996, 569 |
 | Art. 131 | 28.04.1996 | 01.10.1996 | totalrevidiert | A 1996, 569 |
 | Art. 132 | 14.12.2011 | 01.05.2012 | totalrevidiert | A 2011, 1727, A 2012, 558 |
+| Art. 133 | 17.12.2025 | 01.04.2026 | aufgehoben | 2026-014 |
 | Art. 135 | 28.04.1996 | 01.10.1996 | Titel geändert | A 1996, 569 |
 | Art. 135 Abs. 1 | 23.10.2024 | 01.01.2026 | geändert | 2025-052 |
 | Art. 135 Abs. 3 | 28.04.1996 | 01.10.1996 | geändert | A 1996, 569 |
