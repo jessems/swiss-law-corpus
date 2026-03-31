@@ -3,381 +3,190 @@ jurisdiction: "AI"
 number: "810.251"
 title: "Standeskommissionsbeschluss betreffend Einrichtungen der Gesundheitsversorgung"
 lang: "de"
-version: "2022-09-03"
-source: "https://www.lexfind.ch/tolv/244199/de"
+version: "2026-04-01"
+source: "https://ai.clex.ch/api/de/texts_of_law/810.251/versions/2435/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1474"
-format: "pdf"
+format: "lexwork"
 ---
 
-Kanton Appenzell Innerrhoden
-
 810.251
 
-Standeskommissionsbeschluss betreffend
-Einrichtungen der Gesundheitsversorgung
+Standeskommissionsbeschluss betreffend Einrichtungen der Gesundheitsversorgung
+
 (StKB Gesundheitsversorgung)
-vom 17. Dezember 2019 (Stand 3. September 2022)
+
+vom 17.12.2019 (Stand 01.04.2026)
+
 Die Standeskommission des Kantons Appenzell I.Rh.,
-gestützt auf Art. 26 Abs. 2 des Gesundheitsgesetzes vom 26. April 1998 und
-Art. 11 Abs. 2 sowie Art. 12 Abs. 3 der Verordnung zum Gesundheitsgesetz
-vom 27. März 2000,
+
+gestützt auf Art. 26 Abs. 2 des Gesundheitsgesetzes vom 26. April 1998 und Art. 11 Abs. 2 sowie Art. 12 Abs. 3 der Verordnung zum Gesundheitsgesetz vom 27. März 2000,
+
 beschliesst:
-Art. 1
 
-Geltungsbereich
+###### Art. 1 Geltungsbereich
 
-Dieser Beschluss regelt die Erteilung und den Entzug von Bewilligungen
-für den Betrieb von stationären, teilstationären und ambulanten Einrichtungen der Gesundheitsversorgung sowie die Rechte und Pflichten dieser Einrichtungen.
-1
+<sup>1</sup> Dieser Beschluss regelt die Erteilung und den Entzug von Bewilligungen für den Betrieb von stationären, teilstationären und ambulanten Einrichtungen der Gesundheitsversorgung sowie die Rechte und Pflichten dieser Einrichtungen.
 
-Art. 2
+###### Art. 2 Bewilligungspflicht
 
-Bewilligungspflicht
+<sup>1</sup> Der Betrieb von stationären, teilstationären und ambulanten Einrichtungen der Gesundheitsversorgung ist bewilligungspflichtig.
 
-Der Betrieb von stationären, teilstationären und ambulanten Einrichtungen
-der Gesundheitsversorgung ist bewilligungspflichtig.
-1
+<sup>2</sup> Als Einrichtung gelten juristische Personen sowie Personengesellschaften und Einzelfirmen, bei denen die bewilligungspflichtigen Leistungen mehrheitlich durch angestelltes Personal erbracht werden.
 
-Als Einrichtung gelten juristische Personen sowie Personengesellschaften
-und Einzelfirmen, bei denen die bewilligungspflichtigen Leistungen mehrheitlich durch angestelltes Personal erbracht werden.
-2
+<sup>3</sup> Der Bewilligungspflicht unterstehen insbesondere:
 
-3
+- a) Spitäler, Kliniken und Pflegeheime;
+- b) Medizinische Rehabilitationseinrichtungen;
+- c) Einrichtungen der spitalexternen Kranken- und Gesundheitspflege;
+- d) Ambulante Tagesstätten;
+- e) Einrichtungen für die Bekämpfung der Suchtmittelabhängigkeit;
+- f) Medizinische Laboratorien;
+- g) Rettungs- und Transportdienste;
+- h) Ambulante ärztliche Institutionen;
+- i) Öffentliche Apotheken;
+- j) Drogerien;
+- k) Einrichtungen, die hauptsächlich Tätigkeiten anbieten, welche den im Kanton bewilligungspflichtigen Gesundheitsberufen zuzuordnen sind.
 
-Der Bewilligungspflicht unterstehen insbesondere:
+###### Art. 3 Bewilligungsvoraussetzungen
 
-a)
-b)
-c)
-d)
-e)
-f)
-g)
-h)
-i)
+<sup>1</sup> Die Bewilligung wird erteilt, wenn die Einrichtung
 
-Spitäler, Kliniken und Pflegeheime;
-Medizinische Rehabilitationseinrichtungen;
-Einrichtungen der spitalexternen Kranken- und Gesundheitspflege;
-Ambulante Tagesstätten;
-Einrichtungen für die Bekämpfung der Suchtmittelabhängigkeit;
-Medizinische Laboratorien;
-Rettungs- und Transportdienste;
-Ambulante ärztliche Institutionen;
-Öffentliche Apotheken;
-1
+- a) eine den Betrieb leitende Person bezeichnet, welche handlungsfähig sowie vertrauenswürdig ist;
+- b) pro Fachrichtung die medizinisch oder pflegerisch verantwortlichen Personen bezeichnet und diese Personen über eine entsprechende Berufsausübungsbewilligung des Kantons verfügen;
+- c) über ausreichend Personal mit den notwendigen fachlichen Fähigkeiten verfügt;
+- d) zweckmässig organisiert ist;
+- e) über geeignete Räumlichkeiten und die erforderliche Ausrüstung verfügt;
+- f) den Anforderungen der Qualitätssicherungs-Richtlinien der anerkannten Fachorganisationen sowie an Hygiene und Sicherheit der Patientinnen und Patienten genügt;
+- g) über eine Haftpflichtversicherung mit angemessener Deckung verfügt.
 
-* vgl. Änderungstabelle am Schluss des Erlasses
+###### Art. 3a \* Pflegende Angehörige
 
-810.251
-j)
-k)
+<sup>1</sup> Als pflegende Angehörige gelten:
 
-Art. 3
-1
+- a) Personen, die mit der pflegebedürftigen Person verwandt oder verheiratet sind oder mit ihr in eingetragener Partnerschaft leben;
+- b) Personen aus dem engen Umfeld der pflegebedürftigen Person, die ihr regelmässige und substanzielle Unterstützung leisten und die Verantwortung und Verbindlichkeit dafür übernehmen, selbst wenn die Unterstützung nicht entschädigt wird.
 
-Drogerien;
-Einrichtungen, die hauptsächlich Tätigkeiten anbieten, welche den im
-Kanton bewilligungspflichtigen Gesundheitsberufen zuzuordnen sind.
-Bewilligungsvoraussetzungen
+<sup>2</sup> Stellt eine Einrichtung pflegende Angehörige an, hat sie sicherzustellen, dass die fallverantwortliche Pflegefachperson die pflegenden Angehörigen:
 
-Die Bewilligung wird erteilt, wenn die Einrichtung
+- a) umfassend instruiert und kontinuierlich fachlich begleitet;
+- b) in der Erbringung sowie Dokumentation der Pflegeleistung anleitet;
+- c) in regelmässigen Abständen beaufsichtigt und bei Bedarf ergänzend anleitet. Mindestens alle zwei Wochen muss ein telefonischer Kontakt stattfinden und mindestens einmal monatlich ein Besuch vor Ort erfolgen.
 
-a)
-b)
-c)
-d)
-e)
-f)
-g)
+<sup>3</sup> Die pflegenden Angehörigen melden der fallverantwortlichen Pflegefachperson unverzüglich alle wesentlichen Veränderungen der Pflegesituation.
 
-Art. 4
-1
+<sup>4</sup> Eine fallverantwortliche Pflegefachperson darf bei einem Pensum von 100 Prozent höchstens 24 pflegende Angehörige begleiten und überwachen. Bei einem niedrigeren Pensum reduziert sich die Zahl der beaufsichtigten pflegenden Angehörigen entsprechend.
 
-Kanton Appenzell Innerrhoden
+<sup>5</sup> Stellt eine Einrichtung pflegende Angehörige an, hat sie zudem sicherzustellen, dass die pflegenden Angehörigen spätestens ein Jahr nach Stellenantritt erfolgreich einen Kurs in Pflegehilfe oder eine gleichwertige Ausbildung absolviert haben.
 
-eine den Betrieb leitende Person bezeichnet, welche handlungsfähig
-sowie vertrauenswürdig ist;
-pro Fachrichtung die medizinisch oder pflegerisch verantwortlichen
-Personen bezeichnet und diese Personen über eine entsprechende
-Berufsausübungsbewilligung des Kantons verfügen;
-über ausreichend Personal mit den notwendigen fachlichen Fähigkeiten verfügt;
-zweckmässig organisiert ist;
-über geeignete Räumlichkeiten und die erforderliche Ausrüstung verfügt;
-den Anforderungen der Qualitätssicherungs-Richtlinien der anerkannten Fachorganisationen sowie an Hygiene und Sicherheit der Patientinnen und Patienten genügt;
-über eine Haftpflichtversicherung mit angemessener Deckung verfügt.
-Befristung
+###### Art. 4 Befristung
 
-Die Betriebsbewilligung wird erstmals längstens für fünf Jahre erteilt.
+<sup>1</sup> Die Betriebsbewilligung wird erstmals längstens für fünf Jahre erteilt.
 
-Art. 5
+###### Art. 5 Einschränkungen
 
-Einschränkungen
+<sup>1</sup> Bewilligungen können mit Einschränkungen in fachlicher, zeitlicher und räumlicher Art oder mit Auflagen verbunden werden, soweit dies zur Sicherstellung einer qualitativ hochstehenden und zuverlässigen Gesundheitsversorgung des Kantons erforderlich ist.
 
-Bewilligungen können mit Einschränkungen in fachlicher, zeitlicher und
-räumlicher Art oder mit Auflagen verbunden werden, soweit dies zur Sicherstellung einer qualitativ hochstehenden und zuverlässigen Gesundheitsversorgung des Kantons erforderlich ist.
-1
+###### Art. 6 Verfahren
 
-Art. 6
+<sup>1</sup> Die Bewilligung wird auf schriftliches Gesuch hin vom Gesundheits- und Sozialdepartement erteilt.
 
-Verfahren
+<sup>2</sup> Dem Gesuch sind beizulegen:
 
-Die Bewilligung wird auf schriftliches Gesuch hin vom Gesundheits- und
-Sozialdepartement erteilt.
-1
+- a) Angaben über Zahl, Qualifikation und Aufgaben der Mitarbeitenden;
+- b) Kantonale Berufsausübungsbewilligung aller fachlich verantwortlichen Personen oder falls nicht bereits vorhanden, vollständig ausgefüllte Gesuchsformulare für Berufsausübungsbewilligungen inklusive Beilagen;
+- c) Unterlagen, aus denen Art, Zweck und Organisation des Betriebs ersichtlich sind;
+- d) Pläne und Beschriebe über Räumlichkeiten und Betriebseinrichtungen;
+- e) Dokumentation über Betriebs- und Leistungskonzepte, das Qualitätsmanagement, sowie Hygiene- und Sicherheitskonzepte;
+- f) Nachweis einer Betriebshaftpflichtversicherung.
 
-2
+<sup>3</sup> Das Departement kann weitere Unterlagen verlangen.
 
-Kanton Appenzell Innerrhoden
-2
+###### Art. 7 Anstellung von Mitarbeitenden
 
-Dem Gesuch sind beizulegen:
+<sup>1</sup> Einrichtungen des Gesundheitswesens dürfen keine Gesundheitsfachpersonen, die eine der Bewilligungspflicht unterstellte Tätigkeit ausüben, anstellen,
 
-a)
-b)
+- a) welche die bundesrechtlichen und kantonalen Bewilligungsvoraussetzungen zur Berufsausübung in eigener fachlicher Verantwortung nicht erfüllen;
+- b) denen die Berufsausübungsbewilligung in einem Kanton oder in einem anderen Land entzogen wurde;
+- c) denen gegenüber ein Berufsausübungsverbot ausgesprochen wurde.
 
-c)
-d)
-e)
-f)
-3
+<sup>2</sup> Ausgenommen sind Anstellungen für die Dauer der Erlangung eines eidgenössischen oder gesamtschweizerisch anerkannten Diploms, eines eidgenössischen Weiterbildungstitels oder der eidgenössischen Anerkennung des ausländischen Diploms oder Weiterbildungstitels.
 
-810.251
+<sup>3</sup> Das Departement kann für Ärztinnen oder Ärzte der Humanmedizin, die unter fachlicher Verantwortung im stationären Bereich arbeiten, aber die mit Abs. 1 lit. a erwähnten Voraussetzungen nicht erfüllen, ausnahmsweise eine Anstellung bewilligen, wenn andernfalls eine relevante Gesundheitsleistung im Kanton nicht angeboten würde und die Person unter Berücksichtigung der Arbeitssituation Gewähr bietet für eine qualitativ gute Leistungserbringung. Die Person muss namentlich \*
 
-Angaben über Zahl, Qualifikation und Aufgaben der Mitarbeitenden;
-Kantonale Berufsausübungsbewilligung aller fachlich verantwortlichen Personen oder falls nicht bereits vorhanden, vollständig ausgefüllte Gesuchsformulare für Berufsausübungsbewilligungen inklusive
-Beilagen;
-Unterlagen, aus denen Art, Zweck und Organisation des Betriebs ersichtlich sind;
-Pläne und Beschriebe über Räumlichkeiten und Betriebseinrichtungen;
-Dokumentation über Betriebs- und Leistungskonzepte, das Qualitätsmanagement, sowie Hygiene- und Sicherheitskonzepte;
-Nachweis einer Betriebshaftpflichtversicherung.
+- a) über eine grosse ärztliche Erfahrung im betreffenden Fachbereich verfügen,
+- b) fachlich auf einem guten Stand sein und
+- c) sehr gute Kenntnisse des schweizerischen Gesundheitswesens und der deutschen Sprache haben.
 
-Das Departement kann weitere Unterlagen verlangen.
+Die Ausnahmebewilligung kann mit Auflagen und Bedingungen verbunden werden.
 
-Art. 7
+###### Art. 8 Bewilligungseinschränkung und -entzug
 
-Anstellung von Mitarbeitenden
+<sup>1</sup> Die Bewilligung wird eingeschränkt oder entzogen,
 
-Einrichtungen des Gesundheitswesens dürfen keine Gesundheitsfachpersonen, die eine der Bewilligungspflicht unterstellte Tätigkeit ausüben, anstellen,
-1
+- a) wenn nicht mehr alle Voraussetzungen für die Erteilung erfüllt sind;
+- b) bei schwerwiegenden oder trotz Verwarnung wiederholten Verstössen gegen gesundheitsrechtliche Pflichten oder Berufspflichten;
+- c) wegen wiederholter missbräuchlicher Rechnungsstellung gegenüber Patientinnen und Patienten oder deren Kostenträgerinnen und Kostenträgern;
+- d) bei schwerwiegenden Mängeln in der Organisation oder der angebotenen Leistungen;
+- e) bei Missachtung von Auflagen oder Bedingungen, die im Zusammenhang mit der Bewilligung verfügt wurden.
 
-a)
-b)
-c)
+###### Art. 9 Patientendokumentation
 
-welche die bundesrechtlichen und kantonalen Bewilligungsvoraussetzungen zur Berufsausübung in eigener fachlicher Verantwortung
-nicht erfüllen;
-denen die Berufsausübungsbewilligung in einem Kanton oder in einem anderen Land entzogen wurde;
-denen gegenüber ein Berufsausübungsverbot ausgesprochen wurde.
+<sup>1</sup> Von jeder Patientin und jedem Patienten ist eine laufend nachzuführende Dokumentation anzulegen. Daraus muss unmittelbar ersichtlich sein, welche Person einen Eintrag vorgenommen oder veranlasst hat.
 
-Ausgenommen sind Anstellungen für die Dauer der Erlangung eines eidgenössischen oder gesamtschweizerisch anerkannten Diploms, eines eidgenössischen Weiterbildungstitels oder der eidgenössischen Anerkennung des
-ausländischen Diploms oder Weiterbildungstitels.
-2
+<sup>2</sup> Die Patientendokumentation kann schriftlich oder elektronisch geführt werden. Sie gibt insbesondere Auskunft über Untersuchungen, Diagnose, Therapie, Pflege und Behandlungsmassnahmen.
 
-Das Departement kann für Ärztinnen oder Ärzte der Humanmedizin, die
-unter fachlicher Verantwortung im stationären Bereich arbeiten, aber die mit
-Abs. 1 lit. a erwähnten Voraussetzungen nicht erfüllen, ausnahmsweise eine
-Anstellung bewilligen, wenn andernfalls eine relevante Gesundheitsleistung
-im Kanton nicht angeboten würde und die Person unter Berücksichtigung
-der Arbeitssituation Gewähr bietet für eine qualitativ gute Leistungserbringung. Die Person muss namentlich *
-3
+<sup>3</sup> Die Dokumentation ist während mindestens 10 Jahren nach Abschluss der letzten Behandlung aufzubewahren.
 
-a)
+<sup>4</sup> Die Bewilligungsinhaberin oder der Bewilligungsinhaber sorgt dafür, dass die Dokumentation auch nach ihrem oder seinem Tod oder nach der Aufgabe des Berufs oder Betriebs für die Patientinnen und Patienten unter Wahrung des Berufsgeheimnisses zugänglich bleibt.
 
-über eine grosse ärztliche Erfahrung im betreffenden Fachbereich
-verfügen,
-3
+<sup>5</sup> Stirbt eine Bewilligungsinhaberin oder ein Bewilligungsinhaber oder wird ein Betrieb geschlossen, kann die Dokumentation dem Gesundheits- und Sozialdepartement gegen eine Gebühr zur Aufbewahrung übergeben werden. Die Gebühr ist vom Nachlass der verstorbenen Person oder vom Betrieb zu tragen.
 
-810.251
-b)
-c)
+###### Art. 10 Pflichten gegenüber der Aufsichtsbehörde
 
-Kanton Appenzell Innerrhoden
+<sup>1</sup> Bewilligungsinhaberinnen und Bewilligungsinhaber sowie ihre Hilfspersonen haben dem Departement und den von ihm beauftragten Dritten jederzeit zwecks Durchführung von Kontrollen den Zugang zu den Räumlichkeiten, Einrichtungen und Aufzeichnungen zu gewähren sowie die notwendigen Auskünfte zu erteilen.
 
-fachlich auf einem guten Stand sein und
-sehr gute Kenntnisse des schweizerischen Gesundheitswesens und
-der deutschen Sprache haben.
+###### Art. 11 Mitteilungspflicht
 
-Die Ausnahmebewilligung kann mit Auflagen und Bedingungen verbunden
-werden.
-Art. 8
-1
+<sup>1</sup> Einrichtungen der Gesundheitsversorgung melden dem Departement:
 
-Bewilligungseinschränkung und -entzug
+- a) jede Änderung einer für die Erteilung der Bewilligung massgebenden Tatsache, insbesondere ein Wechsel der verantwortlichen Personen;
+- b) wesentliche Änderungen der betrieblichen Einrichtungen;
+- c) die Eröffnung, Verlegung und Aufgabe des Betriebs.
 
-Die Bewilligung wird eingeschränkt oder entzogen,
+###### Art. 12 Übergangsbestimmungen
 
-a)
-b)
-c)
-d)
-e)
+<sup>1</sup> Betriebsbewilligungen, die vor Inkrafttreten dieses Erlasses erteilt wurden, bleiben bis zu ihrem Ablauf gültig.
 
-Art. 9
+<sup>2</sup> Für neu der Bewilligungspflicht unterstellte Einrichtungen ist innerhalb von zwei Jahren seit Inkrafttreten dieses Standeskommissionsbeschlusses ein Bewilligungsgesuch einzureichen. Wird kein Bewilligungsgesuch eingereicht oder wird ihm nicht entsprochen, ist die weitere Ausübung der Tätigkeit untersagt.
 
-wenn nicht mehr alle Voraussetzungen für die Erteilung erfüllt sind;
-bei schwerwiegenden oder trotz Verwarnung wiederholten Verstössen gegen gesundheitsrechtliche Pflichten oder Berufspflichten;
-wegen wiederholter missbräuchlicher Rechnungsstellung gegenüber
-Patientinnen und Patienten oder deren Kostenträgerinnen und
-Kostenträgern;
-bei schwerwiegenden Mängeln in der Organisation oder der angebotenen Leistungen;
-bei Missachtung von Auflagen oder Bedingungen, die im Zusammenhang mit der Bewilligung verfügt wurden.
-Patientendokumentation
+###### Art. 12a \* Übergangsbestimmung zur Änderung vom 17. März 2026
 
-Von jeder Patientin und jedem Patienten ist eine laufend nachzuführende
-Dokumentation anzulegen. Daraus muss unmittelbar ersichtlich sein, welche
-Person einen Eintrag vorgenommen oder veranlasst hat.
-1
+<sup>1</sup> Wer beim Inkrafttreten der Änderung dieses Erlasses vom 17. März 2026 über eine Betriebsbewilligung verfügte, hat die mit der Änderung eingeführten Vorgaben bis spätestens ein Jahr nach dem Inkrafttreten zu erfüllen.
 
-Die Patientendokumentation kann schriftlich oder elektronisch geführt werden. Sie gibt insbesondere Auskunft über Untersuchungen, Diagnose,
-Therapie, Pflege und Behandlungsmassnahmen.
-2
+###### Art. 13 Aufhebung bisherigen Rechts
 
-Die Dokumentation ist während mindestens 10 Jahren nach Abschluss der
-letzten Behandlung aufzubewahren.
-3
+<sup>1</sup> Der Standeskommissionsbeschluss betreffend Einrichtungen der Gesundheitsversorgung vom 17. April 2007 wird aufgehoben.
 
-Die Bewilligungsinhaberin oder der Bewilligungsinhaber sorgt dafür, dass
-die Dokumentation auch nach ihrem oder seinem Tod oder nach der Aufgabe des Berufs oder Betriebs für die Patientinnen und Patienten unter Wahrung des Berufsgeheimnisses zugänglich bleibt.
-4
+###### Art. 14 Inkrafttreten
 
-Stirbt eine Bewilligungsinhaberin oder ein Bewilligungsinhaber oder wird
-ein Betrieb geschlossen, kann die Dokumentation dem Gesundheits- und
-Sozialdepartement gegen eine Gebühr zur Aufbewahrung übergeben werden. Die Gebühr ist vom Nachlass der verstorbenen Person oder vom
-Betrieb zu tragen.
-5
+<sup>1</sup> Dieser Beschluss tritt am 1. Januar 2020 in Kraft.
 
-4
+cGS 2019-56
 
-Kanton Appenzell Innerrhoden
-Art. 10
+# Änderungstabelle – Nach Beschluss
 
-810.251
+| Beschluss | Inkrafttreten | Element | Änderung | cGS Publikation |
+|---|---|---|---|---|
+| 17.12.2019 | 01.01.2020 | Erlass | Erstfassung | 2019-56 |
+| 30.08.2022 | 03.09.2022 | Art. 7 Abs. 3 | eingefügt | 2022-33 |
+| 17.03.2026 | 01.04.2026 | Art. 3a | eingefügt | 2026-8 |
+| 17.03.2026 | 01.04.2026 | Art. 12a | eingefügt | 2026-8 |
 
-Pflichten gegenüber der Aufsichtsbehörde
+# Änderungstabelle – Nach Artikel
 
-Bewilligungsinhaberinnen und Bewilligungsinhaber sowie ihre Hilfspersonen haben dem Departement und den von ihm beauftragten Dritten jederzeit
-zwecks Durchführung von Kontrollen den Zugang zu den Räumlichkeiten,
-Einrichtungen und Aufzeichnungen zu gewähren sowie die notwendigen
-Auskünfte zu erteilen.
-1
-
-Art. 11
-1
-
-Mitteilungspflicht
-
-Einrichtungen der Gesundheitsversorgung melden dem Departement:
-
-a)
-b)
-c)
-
-jede Änderung einer für die Erteilung der Bewilligung massgebenden
-Tatsache, insbesondere ein Wechsel der verantwortlichen Personen;
-wesentliche Änderungen der betrieblichen Einrichtungen;
-die Eröffnung, Verlegung und Aufgabe des Betriebs.
-
-Art. 12
-
-Übergangsbestimmungen
-
-Betriebsbewilligungen, die vor Inkrafttreten dieses Erlasses erteilt wurden,
-bleiben bis zu ihrem Ablauf gültig.
-1
-
-Für neu der Bewilligungspflicht unterstellte Einrichtungen ist innerhalb von
-zwei Jahren seit Inkrafttreten dieses Standeskommissionsbeschlusses ein
-Bewilligungsgesuch einzureichen. Wird kein Bewilligungsgesuch eingereicht
-oder wird ihm nicht entsprochen, ist die weitere Ausübung der Tätigkeit untersagt.
-2
-
-Art. 13
-
-Aufhebung bisherigen Rechts
-
-Der Standeskommissionsbeschluss betreffend Einrichtungen der Gesundheitsversorgung vom 17. April 2007 wird aufgehoben.
-1
-
-Art. 14
-1
-
-Inkrafttreten
-
-Dieser Beschluss tritt am 1. Januar 2020 in Kraft.
-
-5
-
-810.251
-
-Kanton Appenzell Innerrhoden
-
-Änderungstabelle – Nach Beschluss
-Beschluss
-
-Inkrafttreten
-
-Element
-
-Änderung
-
-cGS Publikation
-
-17.12.2019
-
-01.01.2020
-
-Erlass
-
-Erstfassung
-
-2019-56
-
-30.08.2022
-
-03.09.2022
-
-Art. 7 Abs. 3
-
-eingefügt
-
-2022-33
-
-6
-
-810.251
-
-Kanton Appenzell Innerrhoden
-
-Änderungstabelle – Nach Artikel
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-cGS Publikation
-
-Erlass
-
-17.12.2019
-
-01.01.2020
-
-Erstfassung
-
-2019-56
-
-Art. 7 Abs. 3
-
-30.08.2022
-
-03.09.2022
-
-eingefügt
-
-2022-33
-
-7
+| Element | Beschluss | Inkrafttreten | Änderung | cGS Publikation |
+|---|---|---|---|---|
+| Erlass | 17.12.2019 | 01.01.2020 | Erstfassung | 2019-56 |
+| Art. 3a | 17.03.2026 | 01.04.2026 | eingefügt | 2026-8 |
+| Art. 7 Abs. 3 | 30.08.2022 | 03.09.2022 | eingefügt | 2022-33 |
+| Art. 12a | 17.03.2026 | 01.04.2026 | eingefügt | 2026-8 |
