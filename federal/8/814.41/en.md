@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1987/338_338_338"
 title: "Noise Abatement Ordinance of 15 December 1986 (NAO)"
 short: "NAO"
 lang: "en"
-version: "2025-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/338_338_338/20250101/en/xml/fedlex-data-admin-ch-eli-cc-1987-338_338_338-20250101-en-xml-1.xml"
+version: "2026-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/338_338_338/20260401/en/xml/fedlex-data-admin-ch-eli-cc-1987-338_338_338-20260401-en-xml.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Noise Abatement Ordinance
 
 (NAO)
 
-of 15 December 1986 (Status as of 1 January 2025)
+of 15 December 1986 (Last amended on 1 April 2026)
 
 The Swiss Federal Council,
 
@@ -37,7 +37,7 @@ ordains:
 It regulates:
 
 - a. the limitation of exterior noise emissions caused by the operation of new and existing installations in accordance with Article 7 of the Act;
-- b. the designation and development of building zones in areas exposed to noise;
+- b.[^2] the designation of building zones and the amendment of land-use plans in areas exposed to noise;
 - c. the issuing of planning permission for buildings with rooms sensitive to noise and lying in areas exposed to noise;
 - d. the soundproofing against exterior and interior noise of new buildings with rooms sensitive to noise;
 - e. the soundproofing against exterior noise of existing buildings with rooms sensitive to noise;
@@ -50,7 +50,7 @@ It does not regulate:
 - a. protection against noise originating from an industrial site as long as this only affects industrial buildings and dwellings within the site;
 - b. protection against infra- and ultrasound.
 
-<sup>4</sup> …[^2]
+<sup>4</sup> …[^3]
 
 ###### Art. 2 Definitions
 
@@ -100,13 +100,13 @@ The emissions of exterior noise from mobile appliances and machines must be redu
 
 <sup>4</sup> The emissions of appliances and machines that are used to operate a stationary installation are limited according to the provisions on stationary installations.
 
-###### Art. 5[^3] Conformity assessment and marking of equipment and machines
+###### Art. 5[^4] Conformity assessment and marking of equipment and machines
 
 <sup>1</sup> Equipment and machines may be placed on the market only following a conformity assessment and the appropriate marking.
 
 <sup>2</sup>
 
-The Federal Department of the Environment, Transport, Energy and Communications (DETEC) shall specify:[^4]
+The Federal Department of the Environment, Transport, Energy and Communications (DETEC) shall specify:[^5]
 
 - a. the types of equipment and machines subject to the conformity assessment and marking;
 - b. the requirements for preventive emission limitation measures and marking, taking into account internationally recognised standards;
@@ -115,7 +115,7 @@ The Federal Department of the Environment, Transport, Energy and Communications 
 - e. the subsequent controls;
 - f. the recognition of foreign test results and labelling.
 
-###### Art. 6[^5] Regulationson noise from building sites
+###### Art. 6[^6] Regulationson noise from building sites
 
 The Federal Office for the Environment (FOEN) shall issue regulations covering structural and operational measures to control noise from building sites.
 
@@ -130,19 +130,19 @@ Noise emissions from new stationary installations shall be limited as directed b
 - a. this is technically and operationally feasible and economically acceptable; and
 - b. the noise exposure level resulting from the installation alone does not exceed the planning values.
 
-<sup>2</sup> The enforcement authorities shall relax the requirements in cases where compliance with the planning values would place a disproportionate burden on the installation and there is an overriding public interest, particularly regarding questions of spatial planning. The impact thresholds must not, however, be exceeded.[^6]
+<sup>2</sup> The enforcement authorities shall relax the requirements in cases where compliance with the planning values would place a disproportionate burden on the installation and there is an overriding public interest, particularly regarding questions of spatial planning. The impact thresholds must not, however, be exceeded.[^7]
 
-<sup>3</sup> In the case of new air-to-water heat pumps that are primarily used for space heating or for heating drinking water and whose noise emissions do not exceed the planning values, further emission limitation measures in accordance with paragraph 1 letter a shall only be taken if a limitation of emissions of at least 3 dB can be achieved with no more than one per cent of the investment costs of the system.[^7]
+<sup>3</sup> In the case of new air-to-water heat pumps that are primarily used for space heating or for heating drinking water and whose noise emissions do not exceed the planning values, further emission limitation measures in accordance with paragraph 1 letter a shall only be taken if a limitation of emissions of at least 3 dB can be achieved with no more than one per cent of the investment costs of the system.[^8]
 
 ###### Art. 8 Emission limitation measures for modified stationary installations
 
-<sup>1</sup> Where a stationary installation that already exists when this Ordinance comes into force is modified, the noise emissions from the new or modified parts of the installation must be limited as directed by the enforcement authorities as far as this is technically and operationally feasible and economically acceptable.[^8]
+<sup>1</sup> Where a stationary installation that already exists when this Ordinance comes into force is modified, the noise emissions from the new or modified parts of the installation must be limited as directed by the enforcement authorities as far as this is technically and operationally feasible and economically acceptable.[^9]
 
 <sup>2</sup> If the installation is significantly modified, the noise emissions from the installation as a whole must be limited at least to the extent that the impact thresholds are not exceeded.
 
 <sup>3</sup> Conversions, extensions and operational changes carried out by the person responsible for the installation constitute significant modifications to stationary installations if it is anticipated that the noise exposure level will rise perceptibly as a result either of the installation itself or of the increased demand on existing transport facilities. The rebuilding of an installation constitutes a significant modification irrespective of the circumstances.
 
-<sup>4</sup> If a new stationary installation is modified, Article 7 applies.[^9]
+<sup>4</sup> If a new stationary installation is modified, Article 7 applies.[^10]
 
 ###### Art. 9 Increased demand on transport facilities
 
@@ -265,35 +265,35 @@ In assessing urgency, the following factors are decisive:
 
 The time limit (para. 3) for improvements and soundproofing measures on roads are extended:
 
-- a. for national roads until 31 March 2015;
-- b. for trunk roads according to Article 12 of the Federal Act of 22 March 1985<sup>[^10]</sup> on the Application of the Earmarked Mineral Oil Tax (MinOA), and for other roads until 31 March 2018<sup>[^11]</sup>.
+- for national roads until 31 March 2015;
+- for trunk roads according to Article 12 of the Federal Act of 22 March 1985<sup>[^11]</sup> on the Application of the Earmarked Mineral Oil Tax (MinOA), and for other roads until 31 March 2018<sup>[^12]</sup>.
 
-<sup>5</sup> The time limits specified in the Federal Act of 24 March 2000[^12] on Railways Noise Abatement apply to the completion of improvements and soundproofing measures on railway installations.[^13]
+<sup>5</sup> The time limits specified in the Federal Act of 24 March 2000[^13] on Railways Noise Abatement apply to the completion of improvements and soundproofing measures on railway installations.[^14]
 
 <sup>6</sup>
 
 The improvements and soundproofing measures must be completed:
 
-- a. at military aerodromes by 31 July 2020;
-- b. at civil aerodromes that are used by heavy aircraft by 31 May 2016;
-- c. at civil shooting ranges that require compulsory improvements as a result of the Amendment of 23 August 2006<sup>[^14]</sup> of Annex 7: by 1 November 2016;
-- d. at military firing ranges and training grounds: by 31 July 2025.[^15]
+- at military aerodromes by 31 July 2020;
+- at civil aerodromes that are used by heavy aircraft by 31 May 2016;
+- at civil shooting ranges that require compulsory improvements as a result of the Amendment of 23 August 2006<sup>[^15]</sup> of Annex 7: by 1 November 2016;
+- at military firing ranges and training grounds: by 31 July 2025.[^16]
 
 ###### Art. 18 Inspection
 
 Within one year of completion, the enforcement authorities shall inspect the improvements and soundproofing measures to check compliance with the measures ordered. In case of doubt, they carry out tests to assess the effectiveness of the measures.
 
-###### Art. 19[^16]
+###### Art. 19[^17]
 
-###### Art. 20[^17] Periodical surveys
+###### Art. 20[^18] Periodical surveys
 
-<sup>1</sup> The FOEN[^18] shall enquire regularly of the enforcement authorities as to the status of the improvements and the noise protection measures, in particular concerning roads, railway installations, aerodromes, shooting ranges and military shooting ranges and training areas.
+<sup>1</sup> The FOEN[^19] shall enquire regularly of the enforcement authorities as to the status of the improvements and the noise protection measures, in particular concerning roads, railway installations, aerodromes, shooting ranges and military shooting ranges and training areas.
 
 <sup>2</sup>
 
 For roads, the enforcement authorities must provide the following documents in particular by 31 March each year:
 
-- a.
+-
   a summary of:
   - 1. the roads or sections of road requiring improvements,
   - 2. the time frame within which these roads and sections of road will be improved,
@@ -308,20 +308,20 @@ For roads, the enforcement authorities must provide the following documents in p
 
 <sup>4</sup> The FOEN shall assess the information in particular in relation to the progress made with improvements and the costs and effectiveness of the measures. It shall inform the enforcement authorities of the results and publishes them.
 
-## Section 2[^19] Federal Subsidies for Improvements and Soundproofing Measures on Existing Trunk Roads and Other Roads
+## Section 2[^20] Federal Subsidies for Improvements and Soundproofing Measures on Existing Trunk Roads and Other Roads
 
 ###### Art. 21 Eligibility for subsidies
 
 <sup>1</sup>
 
-The Confederation shall grant subsidies for improvements and soundproofing measures on existing infrastructure for:[^20]
+The Confederation shall grant subsidies for improvements and soundproofing measures on existing infrastructure for:[^21]
 
-- a. trunk roads according to Article 12 MinOA[^21];
-- b. other roads.
+- trunk roads according to Article 12 MinOA[^22];
+- other roads.
 
-<sup>2</sup> The subsidies granted under paragraph 1 letter a form part of the global payments according to Article 13 MinOA. The payments under paragraph 1 letter b are granted globally in terms of programme agreements with the cantons.[^22]
+<sup>2</sup> The subsidies granted under paragraph 1 letter a form part of the global payments according to Article 13 MinOA. The payments under paragraph 1 letter b are granted globally in terms of programme agreements with the cantons.[^23]
 
-<sup>3</sup> ...[^23]
+<sup>3</sup> ...[^24]
 
 ###### Art. 22 Application
 
@@ -331,9 +331,9 @@ The Confederation shall grant subsidies for improvements and soundproofing measu
 
 The application must in particular contain information on:
 
-- a.[^24] …
+- a.[^25] …
 - b. the improvements and soundproofing measures planned and their cost;
-- c.[^25] the effectiveness to be achieved by the improvements.
+- c.[^26] the effectiveness to be achieved by the improvements.
 
 ###### Art. 23 Programme agreement
 
@@ -343,12 +343,12 @@ The application must in particular contain information on:
 
 The programme agreement covers in particular:
 
-- a.[^26] the effectiveness of the improvements;
-- a<sup>bis</sup>.[^27] the soundproofing measures on existing buildings;
+- a.[^27] the effectiveness of the improvements;
+- a<sup>bis</sup>.[^28] the soundproofing measures on existing buildings;
 - b. the amount paid by the Confederation;
 - c. the control procedures.
 
-<sup>3</sup> The programme agreement applies for four years; in justified cases a longer or shorter period may be agreed.[^28]
+<sup>3</sup> The programme agreement applies for four years; in justified cases a longer or shorter period may be agreed.[^29]
 
 <sup>4</sup> The FOEN issues directives on the procedure followed for programme agreements and on the information and documentation relating to the subjects of the programme agreement.
 
@@ -359,9 +359,9 @@ The programme agreement covers in particular:
 The amount of the subsidy for improvements is determined by the effectiveness of the improvements. The determining factors are as follows:
 
 - a. the number of people who are protected by the improvements against harmful or nuisance noise exposure; and
-- b. the number of people whose exposure to noise pollution is perceptibly reduced by the measures.[^29]
+- b. the number of people whose exposure to noise pollution is perceptibly reduced by the measures.[^30]
 
-<sup>2</sup> For soundproofing measures on existing buildings, CHF 200 is allocated per soundproof window or other equally effective structural noise protection measure.[^30]
+<sup>2</sup> For soundproofing measures on existing buildings, CHF 200 is allocated per soundproof window or other equally effective structural noise protection measure.[^31]
 
 <sup>3</sup> The amount of the subsidy is negotiated between the Confederation and the canton.
 
@@ -381,8 +381,8 @@ Global subsidies are paid out in instalments.
 
 The FOEN shall verify by random sample:
 
-- a. implementation of individual measures in accordance with the programme goals;
-- b. use of the payments made.
+- implementation of individual measures in accordance with the programme goals;
+- use of the payments made.
 
 ###### Art. 27 Inadequate fulfilment and misuse of subsidies
 
@@ -390,14 +390,14 @@ The FOEN shall verify by random sample:
 
 The FOEN shall withhold all or part of the instalment payments during the programme if the canton:
 
-- a. fails to fulfil its reporting duty (Art. 26 para. 1);
-- b. fails to meet its obligations to a substantial extent through its own fault.
+- fails to fulfil its reporting duty (Art. 26 para. 1);
+- fails to meet its obligations to a substantial extent through its own fault.
 
 <sup>2</sup> If on conclusion of the programme it emerges that the canton has failed to meet its obligations, the competent Federal Office shall require the canton to rectify the situation; it shall set the Canton an appropriate deadline for doing so.
 
 <sup>3</sup> If installations for which subsidies have been made are used for a purpose other than that intended, the FOEN may require the canton to cease or make good the misuse within a reasonable period.
 
-<sup>4</sup> If the defects are not rectified or the misuse does not stop or is not remedied, the subsidies may be reclaimed in accordance with Articles 28 and 29 of the Subsidies Act of 5 October 1990[^31].
+<sup>4</sup> If the defects are not rectified or the misuse does not stop or is not remedied, the subsidies may be reclaimed in accordance with Articles 28 and 29 of the Subsidies Act of 5 October 1990[^32].
 
 ###### Art. 28
 
@@ -405,15 +405,15 @@ Repealed
 
 # Chapter 5 Requirements for Building Zones and Planning Permission in Areas exposed to Noise
 
-###### Art. 29 Designation of new building zones and new zones with higher noise abatement requirements
+###### Art. 29[^33] Designation of building zones and amendments to land-use plans in areas exposed to noise
 
-<sup>1</sup> New building zones for buildings with rooms sensitive to noise and new no-build zones with higher noise abatement requirements shall be designated only in areas in which noise exposure does not exceed the planning values or in which these values can be complied with by planning, design or structural measures.
+<sup>1</sup> The relevant exposure limit values can be met through planning, design or construction measures.
 
-<sup>2</sup> …[^32]
+<sup>2</sup> Open spaces referred to in Article 24 paragraph 3 letter b of the Act must be of a reasonable size and accessible on foot without any obstacles. They shall feature a design and infrastructure geared towards recreation.
 
-###### Art. 30[^33] Development of building zones
+<sup>3</sup> The measures referred to in Article 24 paragraph 3 letter c of the Act must be determined according to the relevant level. From an acoustic point of view, they shall contribute to an appropriate quality of life by limiting noise emissions or otherwise reducing any impairment of well-being.
 
-Building zones for buildings with rooms sensitive to noise that have not yet been developed when the Act comes into force may only be developed to the extent that the planning values are complied with or can be complied with by a change in the type of use, or by planning, design or structural measures. The enforcement authorities may grant exceptions for small sections of building zones.
+###### Art. 30[^34]
 
 ###### Art. 31 Planning permission in areas subject to noise
 
@@ -421,37 +421,24 @@ Building zones for buildings with rooms sensitive to noise that have not yet bee
 
 If the impact thresholds are exceeded, new buildings and significant modifications to buildings with rooms sensitive to noise may only be authorised if the values can be complied with:
 
-- a. by locating the rooms sensitive to noise on the side of the building away from the source of the noise; or
-- b. by structural or design measures which shield the building against noise.[^34]
+- by locating the rooms sensitive to noise on the side of the building away from the source of the noise; or
+- by structural or design measures which shield the building against noise.[^35]
 
-<sup>2</sup> If the impact thresholds cannot be complied with by measures under paragraph 1, planning permission may be granted only if there is an overriding interest in constructing the building and the cantonal authorities agree.
+<sup>1bis</sup> Controlled domestic ventilation and cooling systems must be state of the art.[^36]
+
+<sup>2</sup> If the requirements of Article 22 paragraph 2 letter a of the Act cannot be met in relation to aircraft noise or where no more than ten per cent of the residential units in large housing developments are affected, a building permit may be granted by way of exception if there is an overriding interest in the construction of the building and the cantonal authority gives its consent.[^37]
 
 <sup>3</sup> The landowners bear the costs of the measures.
 
-###### Art. 31a[^35] Special provisions for airports used by large aircraft
-
-<sup>1</sup>
-
-In the case of airports that are used by large aircraft, the planning values and impact thresholds under Annex 5 number 222 are complied with at night if:
-
-- a. no flight operations are planned between 24 and 06 hours;
-- b. rooms sensitive to noise are protected against exterior and interior noise as a minimum in accordance with the increased requirements for soundproofing under SIA Standard 181 of 1 June 2006[^36] of the Swiss Society of Engineers and Architects; and
-- c.
-  the bedrooms:
-  - 1. have a window that closes automatically between 22 and 24 hours and can be opened automatically at other times, and
-  - 2. are designed to guarantee an appropriate indoor climate.
-
-<sup>2</sup> When designating or developing building zones, the competent authority shall ensure that the requirements set out in paragraph 1 letters b and c are made binding on property owners.
-
-<sup>3</sup> The FOEN may issue recommendations on the enforcement of paragraph 1 letter c. In doing so, it shall take account of the relevant technical standards.
+###### Art. 31a[^38]
 
 # Chapter 6 Soundproofing of New Buildings
 
 ###### Art. 32 Requirements
 
-<sup>1</sup> The project owner of a new building shall ensure that the soundproofing of the external building elements and partitions of rooms sensitive to noise, and of the stairs and building facilities complies with recognised codes of building practice. These are in particular, for noise from civil aerodromes that are used by heavy aircraft, the stricter requirements, and for noise from other stationary installations, the minimum requirements, of SIA Standard No 181 of the Swiss Society of Engineers and Architects.[^37]
+<sup>1</sup> The project owner of a new building shall ensure that the soundproofing of the external building elements and partitions of rooms sensitive to noise, and of the stairs and building facilities complies with recognised codes of building practice. These are in particular, for noise from civil aerodromes that are used by heavy aircraft, the stricter requirements, and for noise from other stationary installations, the minimum requirements, of SIA Standard No 181 of the Swiss Society of Engineers and Architects.[^39]
 
-<sup>2</sup> If the impact thresholds are exceeded but the requirements of Article 31 paragraph 2 for granting planning permission are fulfilled, the enforcement authorities shall impose stricter requirements for the soundproofing of the external building elements appropriately.
+<sup>2</sup> If the ambient limit values are exceeded but the requirements of Article paragraph 22 for granting a building permit are met, the enforcement authorities shall impose stricter requirements for the soundproofing of the external building elements appropriately. The costs associated with these stricter requirements shall generally be considered reasonable if they do not exceed one per cent of the building costs.[^40]
 
 <sup>3</sup> The requirements also apply to the external building elements, partitions, stairways and building facilities that are converted, replaced or newly installed. On request, the enforcement authorities grant relief if compliance with the requirements would involve unreasonable cost.
 
@@ -469,7 +456,7 @@ In the case of airports that are used by large aircraft, the planning values and
 
 The project owner must specify in the application:
 
-- a. the exterior noise pollution in the event that the impact thresholds are exceeded;
+- a.[^41] the exterior noise pollution and the measures assessed in accordance with Article 31 paragraph 1 in the event that the ambient limit values have been exceeded;
 - b. the use to which the rooms are put;
 - c. the external building elements and partitions of rooms sensitive to noise.
 
@@ -479,11 +466,11 @@ The project owner must specify in the application:
 
 After building works are completed, the enforcement authorities shall make random checks to verify whether the soundproofing measures comply with the requirements. In the event of any doubt, they must carry out a more detailed inspection.
 
-# Chapter 7 Investigation, Assessment and Control of Exposure to Exterior Noise due to Stationary Installations[^38]
+# Chapter 7 Investigation, Assessment and Control of Exposure to Exterior Noise due to Stationary Installations[^42]
 
 ## Section 1 Investigation
 
-###### Art. 36[^39] Obligation to investigate
+###### Art. 36[^43] Obligation to investigate
 
 <sup>1</sup> The enforcement authorities shall investigate the exposure to exterior noise due to stationary installations, or order its investigation if they have grounds to believe that the relevant exposure limit values are being exceeded or that this is to be expected.
 
@@ -491,26 +478,26 @@ After building works are completed, the enforcement authorities shall make rando
 
 They shall take account of increases and reductions in noise exposure levels that are to be expected due to:
 
-- a. the construction, alteration or improvement of stationary installations, in particular if the projects in question have already been approved or made available for public inspection at the time of the investigation; and
-- b. the construction, alteration or demolition of other structures if the projects have been made available for public inspection at the time of the investigation.
+- the construction, alteration or improvement of stationary installations, in particular if the projects in question have already been approved or made available for public inspection at the time of the investigation; and
+- the construction, alteration or demolition of other structures if the projects have been made available for public inspection at the time of the investigation.
 
-<sup>3</sup> …[^40]
+<sup>3</sup> …[^44]
 
-###### Art. 37[^41] Noise pollution register
+###### Art. 37[^45] Noise pollution register
 
-<sup>1</sup> In the case of roads, railway installations, aerodromes and military firing ranges and training grounds, the enforcement authorities shall record in specific registers (noise pollution registers) the noise exposure levels measured in accordance with Article 36.[^42]
+<sup>1</sup> In the case of roads, railway installations, aerodromes and military firing ranges and training grounds, the enforcement authorities shall record in specific registers (noise pollution registers) the noise exposure levels measured in accordance with Article 36.[^46]
 
 <sup>2</sup>
 
 The noise pollution registers specify:
 
-- a. the noise pollution measured;
-- b. the calculation procedure used;
-- c. the input data for the calculation;
-- d. the classification of the areas exposed to noise in the land use plan;
-- e. the sensitivity levels applicable;
-- f. the installations and their owners;
-- g. the number of persons who are affected by noise exposure levels above the applicable exposure limit values.
+- the noise pollution measured;
+- the calculation procedure used;
+- the input data for the calculation;
+- the classification of the areas exposed to noise in the land use plan;
+- the sensitivity levels applicable;
+- the installations and their owners;
+- the number of persons who are affected by noise exposure levels above the applicable exposure limit values.
 
 <sup>3</sup> The enforcement authorities are responsible for the supervision and revision of the registers.
 
@@ -520,7 +507,7 @@ The noise pollution registers specify:
 
 <sup>6</sup> Any person may have access to the noise pollution register provided that confidentiality with respect to manufacturing and business secrets is ensured, and no conflict with other interests that override exists.
 
-###### Art. 37a[^43] Determination and control of noise exposure levels
+###### Art. 37a[^47] Determination and control of noise exposure levels
 
 <sup>1</sup> The enforcement authorities state the permitted noise exposure level in their decision on the construction, alteration or improvement of an installation.
 
@@ -530,19 +517,21 @@ The noise pollution registers specify:
 
 ###### Art. 38 Method of determination
 
-<sup>1</sup> Noise exposure levels are determined in the form of a rating sound level, Lr, or a maximum sound level, Lmax, on the basis of calculations or measurements.[^44]
+<sup>1</sup> Noise exposure levels are determined in the form of a rating sound level, Lr, or a maximum sound level, Lmax, on the basis of calculations or measurements.[^48]
 
-<sup>2</sup> Noise exposure levels due to aircraft shall principally be determined by calculation. The calculations are carried out using recognised state-of-the-art methods. The FOEN shall recommend suitable calculation procedures.[^45]
+<sup>2</sup> Noise exposure levels due to aircraft shall principally be determined by calculation. The calculations are carried out using recognised state-of-the-art methods. The FOEN shall recommend suitable calculation procedures.[^49]
 
-<sup>3</sup> The requirements for calculation procedures and measuring instruments are given in Annex 2.[^46]
+<sup>3</sup> The requirements for calculation procedures and measuring instruments are given in Annex 2.[^50]
 
 ###### Art. 39 Point of determination
 
-<sup>1</sup> For buildings, noise exposure levels shall be determined at the centre of open windows in rooms sensitive to noise. Noise exposure levels due to aircraft may also be determined in the vicinity of the building.[^47]
+<sup>1</sup> For buildings, noise exposure levels shall be determined at the centre of open windows in rooms sensitive to noise. Noise exposure levels due to aircraft may also be determined in the vicinity of the building.[^51]
 
 <sup>2</sup> In the non-developed sector of zones with higher noise abatement requirements, noise exposure levels shall be measured 1.5 m above the ground.
 
 <sup>3</sup> In building zones that have not yet been developed, noise exposure levels shall be measured at points where the building and planning legislation allows the building of rooms sensitive to noise.
+
+<sup>4</sup> For outdoor areas intended for private use, noise levels are measured 1.5 metres above the ground in the outdoor area.[^52]
 
 ## Section 2 Rating
 
@@ -562,8 +551,10 @@ The noise pollution registers specify:
 
 They also apply:
 
-- a. in yet undeveloped building zones in areas where the construction of buildings with rooms sensitive to noise is allowed under the building and planning legislation;
-- b. in the non-developed areas of zones with higher noise abatement requirements.
+- in yet undeveloped building zones in areas where the construction of buildings with rooms sensitive to noise is allowed under the building and planning legislation;
+- in the non-developed areas of zones with higher noise abatement requirements.
+
+<sup>2bis</sup> The ambient limit values also apply if a building permit is granted to the entire area of the privately used outdoor space specified in Article 22 paragraph 2 letter a number 3 of the Act.[^53]
 
 <sup>3</sup> For areas and buildings in which, as a rule, people are present either only during the day or only at night, no exposure limit values apply at night or during the day.
 
@@ -577,12 +568,12 @@ They also apply:
 
 <sup>1</sup>
 
-In land use zones according to Articles 14 ff. of the Spatial Planning Act of 22 June 1979[^48], the following sensitivity levels apply:
+In land use zones according to Articles 14 ff. of the Spatial Planning Act of 22 June 1979[^54], the following sensitivity levels apply:
 
-- a. sensitivity level I in zones with higher noise abatement requirements, notably in leisure zones;
-- b. sensitivity level II in zones in which operations that emit noise are not permitted, notably in residential zones and zones for public buildings and installations;
-- c. sensitivity level III in zones in which operations emitting a certain level of noise are permitted, notably in residential and industrial zones (mixed zones) and agricultural zones;
-- d. sensitivity level IV in zones in which operations emitting a high level of noise are permitted, notably in industrial zones.
+- sensitivity level I in zones with higher noise abatement requirements, notably in leisure zones;
+- sensitivity level II in zones in which operations that emit noise are not permitted, notably in residential zones and zones for public buildings and installations;
+- sensitivity level III in zones in which operations emitting a certain level of noise are permitted, notably in residential and industrial zones (mixed zones) and agricultural zones;
+- sensitivity level IV in zones in which operations emitting a high level of noise are permitted, notably in industrial zones.
 
 <sup>2</sup> Parts of land use zones rated as sensitivity levels I or II may be assigned the next higher level if they are already exposed to noise.
 
@@ -590,17 +581,17 @@ In land use zones according to Articles 14 ff. of the Spatial Planning Act of 22
 
 <sup>1</sup> The cantons shall ensure that sensitivity levels are assigned to the land use zones in the building regulations or land use plans of the communes.
 
-<sup>2</sup> The sensitivity levels are assigned at the time of designation or modification of the land use zones, or at the time of modification of the building regulations.[^49]
+<sup>2</sup> The sensitivity levels are assigned at the time of designation or modification of the land use zones, or at the time of modification of the building regulations.[^55]
 
 <sup>3</sup> Prior to assignment, the cantons shall determine the sensitivity levels on a case by case basis in accordance with Article 43.
 
-<sup>4</sup> …[^50]
+<sup>4</sup> …[^56]
 
 # Chapter 8 Final Provisions
 
 ## Section 1 Enforcement
 
-###### Art. 45[^51] Responsibilities of the Confederation and the cantons[^52]
+###### Art. 45[^57] Responsibilities of the Confederation and the cantons[^58]
 
 <sup>1</sup> The cantons shall enforce this Ordinance unless it delegates enforcement to the Confederation.
 
@@ -610,40 +601,40 @@ In land use zones according to Articles 14 ff. of the Spatial Planning Act of 22
 
 The following authorities are responsible for enforcing the provisions governing emission limitation measures (Art. 4, 7–9 and 12), improvements (Art. 13, 14, 16–18 and 20) and the determination and control of noise exposure levels (Art. 36, 37, 37a and 40):
 
-- a.
+-
   for railway installations:
-  - 1. DETEC, where the provisions relate to major railway projects under the Annex to the Railways Act of 20 December 1957[^53] and are implemented by means of a planning approval procedure,
-  - 2. in other cases, the Federal Office of Transport;
-- b.
+  - DETEC, where the provisions relate to major railway projects under the Annex to the Railways Act of 20 December 1957[^59] and are implemented by means of a planning approval procedure,
+  - in other cases, the Federal Office of Transport;
+-
   for civil aerodromes:
-  - 1. DETEC, where the provisions relate to buildings and installations under Article 37 of the Air Navigation Act of 21 December 1948[^54] that are used for operation of an aerodrome and are implemented by means of a planning approval procedure,
-  - 2. in other cases, the Federal Office of Civil Aviation;
-- c.
+  - DETEC, where the provisions relate to buildings and installations under Article 37 of the Air Navigation Act of 21 December 1948[^60] that are used for operation of an aerodrome and are implemented by means of a planning approval procedure,
+  - in other cases, the Federal Office of Civil Aviation;
+-
   for national roads:
-  - 1. DETEC, where the provisions are implemented by means of a planning approval procedure,
-  - 2. in other cases the Federal Roads Office;
-- d. for national defence installations: the Federal Department of Defence, Civil Protection and Sport;
-- e.
+  - DETEC, where the provisions are implemented by means of a planning approval procedure,
+  - in other cases the Federal Roads Office;
+- for national defence installations: the Federal Department of Defence, Civil Protection and Sport;
+-
   for electrical installations:
-  - 1. the Swiss Federal Office of Energy in cases where the Federal Inspectorate for Heavy Current Installations (ESTI) has been unable to deal with objections from or resolve disputes with the Federal authorities concerned, in accordance with Article 16 paragraph 2 letter b of the Electricity Act of 24 June 1902[^55],
-  - 2. in other cases the ESTI;
-- f. for cable railway installations according to Article 2 of the Cable Railways Act of 23 June 2006[^56]: the Federal Office of Transport[^57].
+  - the Swiss Federal Office of Energy in cases where the Federal Inspectorate for Heavy Current Installations (ESTI) has been unable to deal with objections from or resolve disputes with the Federal authorities concerned, in accordance with Article 16 paragraph 2 letter b of the Electricity Act of 24 June 1902[^61],
+  - in other cases the ESTI;
+- for cable railway installations according to Article 2 of the Cable Railways Act of 23 June 2006[^62]: the Federal Office of Transport[^63].
 
 <sup>4</sup> In cases where the responsibility for ordering emission limitation measures and improvements lies with the federal authorities, but that for noise protection lies with the cantonal authorities, the two authorities shall coordinate the necessary measures.
 
-<sup>5</sup> For national roads, DETEC is also responsible for enforcing the provisions governing soundproofing measures (Art. 10 and 15). It coordinates the enforcement of these provisions with the soundproofing measures that are arranged by the cantons.[^58]
+<sup>5</sup> For national roads, DETEC is also responsible for enforcing the provisions governing soundproofing measures (Art. 10 and 15). It coordinates the enforcement of these provisions with the soundproofing measures that are arranged by the cantons.[^64]
 
-###### Art. 45a[^59] National noise pollution survey
+###### Art. 45a[^65] National noise pollution survey
 
 The FOEN shall conduct a national survey of noise pollution. It shall publish a geo-referenced presentation of the noise pollution in particular for road, railway and aircraft noise and for noise from military firing ranges and training grounds. It shall updates this presentation at least every five years.
 
-###### Art. 46[^60] Geoinformation
+###### Art. 46[^66] Geoinformation
 
-The FOEN shall provide specifications for the minimal geodata models and presentation models for official geodata under this Ordinance, for which it is designated as the federal specialist authority in Annex 1 to the Geoinformation Ordinance of 21 May 2008<sup>[^61]</sup>.
+The FOEN shall provide specifications for the minimal geodata models and presentation models for official geodata under this Ordinance, for which it is designated as the federal specialist authority in Annex 1 to the Geoinformation Ordinance of 21 May 2008<sup>[^67]</sup>.
 
 ## Section 2 Transitional Provisions
 
-###### Art. 47[^62] Stationary installations and buildings
+###### Art. 47[^68] Stationary installations and buildings
 
 <sup>1</sup> Stationary installations are deemed to be new stationary installations if the decision authorising the start of building work has not yet taken full legal effect when this Ordinance comes into force.
 
@@ -653,11 +644,11 @@ The FOEN shall provide specifications for the minimal geodata models and present
 
 <sup>4</sup> For buildings that must be modified, Articles 31 and 32 paragraph 3 apply only if planning permission has not yet taken full legal effect when this Ordinance comes into force.
 
-###### Art. 48[^63]
+###### Art. 48[^69]
 
-###### Art. 48a[^64]
+###### Art. 48a[^70]
 
-###### Art. 49[^65]
+###### Art. 49[^71]
 
 ## Section 3 Commencement
 
@@ -699,16 +690,16 @@ Annex 2
 
 <sup>1</sup> The procedures used to calculate noise exposure levels must take account of:
 
-- a. the emissions from the noise source of the installation;
-- b. the distance between the exposure point and the noise source of the installation or the flight paths (attenuation due to propagation and dissipation);
-- c. the influence of the ground on the propagation of the noise (ground effects);
-- d. the influence of buildings and natural obstacles on the propagation of the noise (attenuation due to obstacles and reflection).
+- the emissions from the noise source of the installation;
+- the distance between the exposure point and the noise source of the installation or the flight paths (attenuation due to propagation and dissipation);
+- the influence of the ground on the propagation of the noise (ground effects);
+- the influence of buildings and natural obstacles on the propagation of the noise (attenuation due to obstacles and reflection).
 
 <sup>2</sup> The FOEN (FOEN) recommends suitable state-of-the-art calculation procedures to the enforcement authorities.
 
 ## 2 Measuring Instruments
 
-The requirements of the Measuring Instruments Ordinance of 15 February 2006[^66] and the corresponding implementing provisions of the Federal Justice and Police Department apply to the instruments used to measure noise exposure levels.
+The requirements of the Measuring Instruments Ordinance of 15 February 2006[^72] and the corresponding implementing provisions of the Federal Justice and Police Department apply to the instruments used to measure noise exposure levels.
 
 Annex 3
 
@@ -764,8 +755,8 @@ Lr2 = Leq,b + K2
 
 <sup>1</sup> The average day and night traffic (Nt, Nn) and the partial traffic flows (Nt1, Nt2, Nn1, Nn2) are determined:
 
-- a. from traffic surveys for existing roads;
-- b. from forecasts of traffic volume for roads which are to be built or modified.
+- from traffic surveys for existing roads;
+- from forecasts of traffic volume for roads which are to be built or modified.
 
 <sup>2</sup> Where insufficient data is available from traffic surveys, or no detailed forecasts exist, the traffic flows Nt, Nn, Nt1, Nt2, Nn1 and Nn2 are calculated from the average daily traffic (ADT; vehicles per 24 h) as follows:
 
@@ -781,8 +772,8 @@ Nt2 = 0.10 ⋅ Nt Nn2 = 0.05 ⋅ Nn
 
 The average day and night traffic for railways is determined:
 
-- a. from the timetable and traffic data for existing railway installations;
-- b. from traffic volume forecasts for railway installations which are to be built or modified.
+- from the timetable and traffic data for existing railway installations;
+- from traffic volume forecasts for railway installations which are to be built or modified.
 
 ### 35 Level Corrections
 
@@ -828,7 +819,7 @@ Annex 4
 
 <sup>1</sup> The rating sound level Lr for railway noise is determined from the partial rating sound levels for vehicle noise (Lr1) and shunting noise (Lr2) as follows:
 
-Lr = 10 ⋅ log (10<sup>01,</sup> <sup>⋅</sup> <sup>Lr1</sup> + 10<sup>01,</sup> <sup>⋅</sup> <sup>Lr2</sup>)
+Lr = 10 ⋅ log (10<sup>01,</sup> ⋅ <sup>Lr1</sup> + 10<sup>01,</sup> ⋅ <sup>Lr2</sup>)
 
 <sup>2</sup> The partial rating sound level Lr1 is the sum of the equivalent continuous A‑weighted sound level Leq,f resulting from vehicle operation, and the level correction K1:
 
@@ -957,9 +948,9 @@ Lr<sub>k</sub> = Leq<sub>k</sub> + K
 
 For existing civil aerodromes, the number of aircraft movements n is determined as follows:
 
-- a. the six months with the greatest amount of traffic during the operating year are identified;
-- b. for these six months, the average daily number of flight movements is determined separately for each of the seven days of the week. The average daily values for the two days of the week with the most traffic are designated as N1 and N2;
-- c. n is determined by averaging N1 and N2 over the twelve daytime hours as follows:
+- the six months with the greatest amount of traffic during the operating year are identified;
+- for these six months, the average daily number of flight movements is determined separately for each of the seven days of the week. The average daily values for the two days of the week with the most traffic are designated as N1 and N2;
+- n is determined by averaging N1 and N2 over the twelve daytime hours as follows:
 - n = (N1 + N2)/24
 
 ### 33 Number of Aircraft Movements n for new Civil Aerodromes
@@ -1020,11 +1011,11 @@ Annex 6
 
 <sup>1</sup> The exposure limit values specified in Number 2 apply to noise:
 
-- a. from industrial, commercial and agricultural installations;
-- b. from goods handling in industrial, commercial and agricultural installations and at railway stations, aerodromes, etc.;
-- c. from traffic within the perimeter of industrial and commercial installations and farmyards;
-- d. from multi-storey car parks and from larger off-road car parks;
-- e. from heating, ventilation and air-conditioning installations.
+- from industrial, commercial and agricultural installations;
+- from goods handling in industrial, commercial and agricultural installations and at railway stations, aerodromes, etc.;
+- from traffic within the perimeter of industrial and commercial installations and farmyards;
+- from multi-storey car parks and from larger off-road car parks;
+- from heating, ventilation and air-conditioning installations.
 
 <sup>2</sup> Energy, waste processing and transport installations, aerial cableways and cable railways, ski lifts and racing tracks that are used regularly for sustained periods of time are considered equivalent to industrial and commercial installations.
 
@@ -1116,15 +1107,15 @@ Annex 7
 
 <sup>2</sup> The hand guns or small arms used at the firing range installations are allocated to the following weapons categories:
 
-- a. assault rifles and portable firearms of comparable calibre;
-- b. small arms with centre fire cartridges, in particular ordnance pistols;
-- c. small arms with rim fire cartridges;
-- d. portable firearms with rim fire cartridges;
-- e. sporting guns with ball cartridges;
-- f. shotguns;
-- g. other firearms.
+- assault rifles and portable firearms of comparable calibre;
+- small arms with centre fire cartridges, in particular ordnance pistols;
+- small arms with rim fire cartridges;
+- portable firearms with rim fire cartridges;
+- sporting guns with ball cartridges;
+- shotguns;
+- other firearms.
 
-<sup>3</sup> Firing range installations are public if they are used for shooting practice in accordance with Articles 62 and 63 of the Armed Forces Act of 3 February 1995[^67].
+<sup>3</sup> Firing range installations are public if they are used for shooting practice in accordance with Articles 62 and 63 of the Armed Forces Act of 3 February 1995[^73].
 
 ## 2 Exposure Limit Values
 
@@ -1136,7 +1127,7 @@ Annex 7
 | III | 60 | 65 | 75 |
 | IV | 65 | 70 | 80 |
 
-For noise from public installations according to Number 1 paragraph 3[^68], at which, for weapons in categories a or b, the level correction Ki < –15, no alarm values apply. For such installations, no soundproofing measures under Article 15 are required. The level correction Ki is calculated as specified in Number 321.
+For noise from public installations according to Number 1 paragraph 3[^74], at which, for weapons in categories a or b, the level correction Ki < –15, no alarm values apply. For such installations, no soundproofing measures under Article 15 are required. The level correction Ki is calculated as specified in Number 321.
 
 ## 3 Determination of rating sound level
 
@@ -1323,70 +1314,76 @@ Where:
 <sup>2</sup> If, for existing military firing ranges and training grounds, no data on the number of shots is available or if the installations are new or have been modified, the number of shots is determined from forecasts of future use.
 
 [^1]: SR 814.01
-[^2]: Repealed by No I of the O of 12 April 2000, with effect from 1 May 2000 (AS 2000 1388).
-[^3]: Amended by No I of the O of 23 Aug. 2006, in force since 1 Nov. 2006 (AS 2006 3693).
-[^4]: Amended by No I of the O of 30 June 2010, in force since 1 Aug. 2010 (AS 2010 3223).
-[^5]: Amended by No I of the O of 29 Sept. 2023, in force since 1 Nov. 2023 (AS 2023 582).
-[^6]: Amended by No I of the O of 16 June 1997, in force since 1 Aug. 1997 (AS 1997 1588).
-[^7]: Inserted by No I of the O of 29 Sept. 2023, in force since 1 Nov. 2023 (AS 2023 582).
-[^8]: Amended by No I of the O of 30 June 2010, in force since 1 Aug. 2010 (AS 2010 3223).
-[^9]: Amended by No I of the O of 16 June 1997, in force since 1 Aug. 1997 (AS 1997 1588).
-[^10]: SR 725.116.2
-[^11]: Inserted by No I of the O of 1 Sept. 2004, in force since 1 Oct. 2004 (AS 2004 4167).
-[^12]: SR 742.144
-[^13]: Inserted by No I of the O of 1 Sept. 2004, in force since 1 Oct. 2004 (AS 2004 4167).
-[^14]: AS 2006 3693
-[^15]: Inserted by No I of the O of 23 Aug. 2006 (AS 2006 3693). Amended by No I of the O of 30 June 2010, in force since 1 Aug. 2010 (AS 2010 3223).
-[^16]: Repealed by No I of the O of 1 Sept. 2004, with effect from 1 Oct. 2004 (AS 2004 4167).
-[^17]: Amended by No I 14 of the O of 7 Nov. 2007 on the New System of Fiscal Equalisation and Division of Tasks between the Confederation and the Cantons, in force since 1 Jan. 2008 (AS 2007 5823).
-[^18]: Name in accordance with No I of the O of 29 Sept. 2023, in force since 1 Nov. 2023 (AS 2023 582). This amendment has been made throughout the text.
-[^19]: Amended by No I 14 of the O of 7 Nov. 2007 on the New System of Fiscal Equalisation and Division of Tasks between the Confederation and the Cantons, in force since 1 Jan. 2008 (AS 2007 5823).
-[^20]: Amended by No I of the O of 21 Feb. 2018, in force since 1 April 2018 (AS 2018 965).
-[^21]: SR 725.116.2
-[^22]: Sentence amended by No I of the O of 12 May 2021, in force since 1 Jan. 2025 (AS 2021 293).
-[^23]: Inserted by No I of the O of 21 Feb. 2018 (AS 2018 965). Repealed by No I of the O of 12 May 2021, with effect from 1 July 2021 (AS 2021 293).
-[^24]: Repealed by No I of the O of 12 May 2021, with effect from 1 Jan. 2025 (AS 2021 293).
-[^25]: Amended by No I of the O of 12 May 2021, in force since 1 Jan. 2025 (AS 2021 293).
+[^2]: Amended by No I of the O of 25 Feb. 2026, in force since 1 April 2026 (AS 2026 114).
+[^3]: Repealed by No I of the O of 12 April 2000, with effect from 1 May 2000 (AS 2000 1388).
+[^4]: Amended by No I of the O of 23 Aug. 2006, in force since 1 Nov. 2006 (AS 2006 3693).
+[^5]: Amended by No I of the O of 30 June 2010, in force since 1 Aug. 2010 (AS 2010 3223).
+[^6]: Amended by No I of the O of 29 Sept. 2023, in force since 1 Nov. 2023 (AS 2023 582).
+[^7]: Amended by No I of the O of 16 June 1997, in force since 1 Aug. 1997 (AS 1997 1588).
+[^8]: Inserted by No I of the O of 29 Sept. 2023, in force since 1 Nov. 2023 (AS 2023 582).
+[^9]: Amended by No I of the O of 30 June 2010, in force since 1 Aug. 2010 (AS 2010 3223).
+[^10]: Amended by No I of the O of 16 June 1997, in force since 1 Aug. 1997 (AS 1997 1588).
+[^11]: SR 725.116.2
+[^12]: Inserted by No I of the O of 1 Sept. 2004, in force since 1 Oct. 2004 (AS 2004 4167).
+[^13]: SR 742.144
+[^14]: Inserted by No I of the O of 1 Sept. 2004, in force since 1 Oct. 2004 (AS 2004 4167).
+[^15]: AS 2006 3693
+[^16]: Inserted by No I of the O of 23 Aug. 2006 (AS 2006 3693). Amended by No I of the O of 30 June 2010, in force since 1 Aug. 2010 (AS 2010 3223).
+[^17]: Repealed by No I of the O of 1 Sept. 2004, with effect from 1 Oct. 2004 (AS 2004 4167).
+[^18]: Amended by No I 14 of the O of 7 Nov. 2007 on the New System of Fiscal Equalisation and Division of Tasks between the Confederation and the Cantons, in force since 1 Jan. 2008 (AS 2007 5823).
+[^19]: Name in accordance with No I of the O of 29 Sept. 2023, in force since 1 Nov. 2023 (AS 2023 582). This amendment has been made throughout the text.
+[^20]: Amended by No I 14 of the O of 7 Nov. 2007 on the New System of Fiscal Equalisation and Division of Tasks between the Confederation and the Cantons, in force since 1 Jan. 2008 (AS 2007 5823).
+[^21]: Amended by No I of the O of 21 Feb. 2018, in force since 1 April 2018 (AS 2018 965).
+[^22]: SR 725.116.2
+[^23]: Sentence amended by No I of the O of 12 May 2021, in force since 1 Jan. 2025 (AS 2021 293).
+[^24]: Inserted by No I of the O of 21 Feb. 2018 (AS 2018 965). Repealed by No I of the O of 12 May 2021, with effect from 1 July 2021 (AS 2021 293).
+[^25]: Repealed by No I of the O of 12 May 2021, with effect from 1 Jan. 2025 (AS 2021 293).
 [^26]: Amended by No I of the O of 12 May 2021, in force since 1 Jan. 2025 (AS 2021 293).
-[^27]: Inserted by No I of the O of 12 May 2021, in force since 1 Jan. 2025 (AS 2021 293).
-[^28]: Amended by No I of the O of 21 Feb. 2018, in force since 1 April 2018 (AS 2018 965).
-[^29]: Amended by No I of the O of 12 May 2021, in force since 1 Jan. 2025 (AS 2021 293).
+[^27]: Amended by No I of the O of 12 May 2021, in force since 1 Jan. 2025 (AS 2021 293).
+[^28]: Inserted by No I of the O of 12 May 2021, in force since 1 Jan. 2025 (AS 2021 293).
+[^29]: Amended by No I of the O of 21 Feb. 2018, in force since 1 April 2018 (AS 2018 965).
 [^30]: Amended by No I of the O of 12 May 2021, in force since 1 Jan. 2025 (AS 2021 293).
-[^31]: SR 616.1
-[^32]: Repealed by No I of the O of 16 June 1997, with effect from 1 Aug. 1997 (AS 1997 1588).
-[^33]: Amended by No I of the O of 30 June 2010, in force since 1 Aug. 2010 (AS 2010 3223).
-[^34]: Amended by No I of the O of 16 June 1997, in force since 1 Aug. 1997 (AS 1997 1588).
-[^35]: Inserted by No I of the O of 28 Nov. 2014, in force since 2 Feb. 2015 (AS 2014 4501).
-[^36]: The said standard may be inspected free of charge at the Swiss Society of Engineers and Architects (SIA), Selnaustrasse 16, 8027 Zurich, or obtained for a free from www.sia.ch.
-[^37]: Sentence amended by No I of the O of 12 April 2000, in force since 1 May 2000 (AS 2000 1388).
-[^38]: Amended by No I of the O of 1 Sept. 2004, in force since 1 Oct. 2004 (AS 2004 4167).
-[^39]: Amended by No I of the O of 1 Sept. 2004, in force since 1 Oct. 2004 (AS 2004 4167).
-[^40]: Repealed by Art. 15 of the O of 4 Dec. 2015 on Railway Noise Abatement Measures, with effect from 1 Jan. 2016 (AS 2015 5691).
-[^41]: Amended by No I of the O of 1 Sept. 2004, in force since 1 Oct. 2004 (AS 2004 4167).
-[^42]: Amended by No I of the O of 30 June 2010, in force since 1 Aug. 2010 (AS 2010 3223).
-[^43]: Inserted by No I of the O of 12 April 2000 (AS 2000 1388). Amended by No I of the O of 1 Sept. 2004, in force since 1 Oct. 2004 (AS 2004 4167).
-[^44]: Amended by No I of the O of 1 Sept. 2004, in force since 1 Oct. 2004 (AS 2004 4167 4313).
-[^45]: Inserted by No I of the O of 12 April 2000, in force since 1 May 2000 (AS 2000 1388).
-[^46]: Originally para. 2.
-[^47]: The correction of 7 May 2019 concerns the French text only (AS 2019 1337).
-[^48]: SR 700
-[^49]: Amended by No IV 31 of the O of 22 Aug. 2007 on the Formal Revision of Federal Legislation, in force since 1 Jan. 2008 (AS 2007 4477).
-[^50]: Repealed by No 1 of the O of 27 June 1995, with effect from 1 Aug. 1995 (AS 1995 3694).
-[^51]: Amended by No II 14 of the O of 2 Feb. 2000 to the Federal Act on the Coordination and Simplification of Decision-making Procedures, in force since 1 March 2000 (AS 2000 703).
-[^52]: Inserted by Annex 2 No 9 of the O of 21 May 2008 on Geoinformation, in force since 1 July 2008 (AS 2008 2809).
-[^53]: SR 742.101
-[^54]: SR 748.0
-[^55]: SR 734.0
-[^56]: SR 743.01
-[^57]: Amended by No I of the O of 30 June 2010, in force since 1 Aug. 2010 (AS 2010 3223).
-[^58]: Inserted by No I of the O of 30 June 2010, in force since 1 Aug. 2010 (AS 2010 3223).
-[^59]: Inserted by No I of the O of 30 June 2010, in force since 1 Aug. 2010 (AS 2010 3223).
-[^60]: Amended by Annex 2 No 9 of the O of 21 May 2008 on Geoinformation, in force since 1 July 2008 (AS 2008 2809).
-[^61]: SR 510.620
-[^62]: Amended by No I of the O of 23 Aug. 2006, in force since 1 Nov. 2006 (AS 2006 3693).
-[^63]: Repealed by No I of the O of 30 June 2010, with effect from 1 Aug. 2010 (AS 2010 3223).
-[^64]: Inserted by No I of the O of 1 Sept. 2004 (AS 2004 4167). Repealed by No I of the O of 21 Feb. 2018, with effect from 1 April 2018 (AS 2018 965).
-[^65]: Repealed by No IV 31 of the O of 22 August 2007 on the Formal Revision of Federal Legislation, with effect from 1 Jan. 2008 (AS 2007 4477).
-[^66]: SR 941.210
-[^67]: SR 510.10
-[^68]: The reference was amended on 1 Aug. 2010 pursuant to Art. 12 para. 2 of the Publications Act of 18 June 2004 (SR 170.512).
+[^31]: Amended by No I of the O of 12 May 2021, in force since 1 Jan. 2025 (AS 2021 293).
+[^32]: SR 616.1
+[^33]: Amended by No I of the O of 25 Feb. 2026, with effect from 1 April 2026 (AS 2026 114).
+[^34]: Repealed by No I of the O of 25 Feb. 2026, with effect from 1 April 2026 (AS 2026 114).
+[^35]: Amended by No I of the O of 16 June 1997, in force since 1 Aug. 1997 (AS 1997 1588).
+[^36]: Inserted by No I of the O of 25 Feb. 2026, in force since 1 April 2026 (AS 2026 114).
+[^37]: Amended by No I of the O of 25 Feb. 2026, in force since 1 April 2026 (AS 2026 114).
+[^38]: Inserted by No I of the O of 28 Nov. 2014 (AS 2014 4501). Repealed by No I of the O of 25 Feb. 2026, with effect from 1 April 2026 (AS 2026 114).
+[^39]: Sentence amended by No I of the O of 12 April 2000, in force since 1 May 2000 (AS 2000 1388).
+[^40]: Amended by No I of the O of 25 Feb. 2026, in force since 1 April 2026 (AS 2026 114).
+[^41]: Amended by No I of the O of 25 Feb. 2026, in force since 1 April 2026 (AS 2026 114).
+[^42]: Amended by No I of the O of 1 Sept. 2004, in force since 1 Oct. 2004 (AS 2004 4167).
+[^43]: Amended by No I of the O of 1 Sept. 2004, in force since 1 Oct. 2004 (AS 2004 4167).
+[^44]: Repealed by Art. 15 of the O of 4 Dec. 2015 on Railway Noise Abatement Measures, with effect from 1 Jan. 2016 (AS 2015 5691).
+[^45]: Amended by No I of the O of 1 Sept. 2004, in force since 1 Oct. 2004 (AS 2004 4167).
+[^46]: Amended by No I of the O of 30 June 2010, in force since 1 Aug. 2010 (AS 2010 3223).
+[^47]: Inserted by No I of the O of 12 April 2000 (AS 2000 1388). Amended by No I of the O of 1 Sept. 2004, in force since 1 Oct. 2004 (AS 2004 4167).
+[^48]: Amended by No I of the O of 1 Sept. 2004, in force since 1 Oct. 2004 (AS 2004 4167 4313).
+[^49]: Inserted by No I of the O of 12 April 2000, in force since 1 May 2000 (AS 2000 1388).
+[^50]: Originally para. 2.
+[^51]: The correction of 7 May 2019 concerns the French text only (AS 2019 1337).
+[^52]: Inserted by No I of the O of 25 Feb. 2026, in force since 1 April 2026 (AS 2026 114).
+[^53]: Inserted by No I of the O of 25 Feb. 2026, in force since 1 April 2026 (AS 2026 114).
+[^54]: SR 700
+[^55]: Amended by No IV 31 of the O of 22 Aug. 2007 on the Formal Revision of Federal Legislation, in force since 1 Jan. 2008 (AS 2007 4477).
+[^56]: Repealed by No 1 of the O of 27 June 1995, with effect from 1 Aug. 1995 (AS 1995 3694).
+[^57]: Amended by No II 14 of the O of 2 Feb. 2000 to the Federal Act on the Coordination and Simplification of Decision-making Procedures, in force since 1 March 2000 (AS 2000 703).
+[^58]: Inserted by Annex 2 No 9 of the O of 21 May 2008 on Geoinformation, in force since 1 July 2008 (AS 2008 2809).
+[^59]: SR 742.101
+[^60]: SR 748.0
+[^61]: SR 734.0
+[^62]: SR 743.01
+[^63]: Amended by No I of the O of 30 June 2010, in force since 1 Aug. 2010 (AS 2010 3223).
+[^64]: Inserted by No I of the O of 30 June 2010, in force since 1 Aug. 2010 (AS 2010 3223).
+[^65]: Inserted by No I of the O of 30 June 2010, in force since 1 Aug. 2010 (AS 2010 3223).
+[^66]: Amended by Annex 2 No 9 of the O of 21 May 2008 on Geoinformation, in force since 1 July 2008 (AS 2008 2809).
+[^67]: SR 510.620
+[^68]: Amended by No I of the O of 23 Aug. 2006, in force since 1 Nov. 2006 (AS 2006 3693).
+[^69]: Repealed by No I of the O of 30 June 2010, with effect from 1 Aug. 2010 (AS 2010 3223).
+[^70]: Inserted by No I of the O of 1 Sept. 2004 (AS 2004 4167). Repealed by No I of the O of 21 Feb. 2018, with effect from 1 April 2018 (AS 2018 965).
+[^71]: Repealed by No IV 31 of the O of 22 August 2007 on the Formal Revision of Federal Legislation, with effect from 1 Jan. 2008 (AS 2007 4477).
+[^72]: SR 941.210
+[^73]: SR 510.10
+[^74]: The reference was amended on 1 Aug. 2010 pursuant to Art. 12 para. 2 of the Publications Act of 18 June 2004 (SR 170.512).
