@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "281"
 title: "Einführungsgesetz zum Bundesgesetz über Schuldbetreibung und Konkurs"
 lang: "de"
-version: "2025-07-01"
-source: "https://www.lexfind.ch/tolv/254100/de"
+version: "2026-04-01"
+source: "https://www.lexfind.ch/tolv/259813/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22220"
 format: "pdf"
 ---
@@ -42,7 +42,7 @@ Gemeinde oder einem Gemeindeorgan zukommen.
 2 Zuständig für den Vertragsabschluss sind die Gemeindevorstände19.
 Vorbehalten bleiben § 7 Abs. 2 und 3. Der Vertrag bedarf der Genehmigung des Regierungsrates.
 
-1. 7. 25 - 129
+1. 4. 26 - 132
 
 1
 
@@ -140,7 +140,7 @@ b. über eine berufsspezifische Vorbildung verfügt und
 c. während mehrerer Jahre auf einem Betreibungsamt praktisch tätig
 war.
 
-1. 7. 25 - 129
+1. 4. 26 - 132
 
 3
 
@@ -227,7 +227,7 @@ a. die näheren Voraussetzungen zur Erlangung des Wahlfähigkeitsausweises für 
 insbesondere hinsichtlich Ausbildung, Zulassung, Durchführung
 und Erlass der Fähigkeitsprüfung sowie der Gebühren, und für
 den Entzug des Wahlfähigkeitsausweises,
-1. 7. 25 - 129
+1. 4. 26 - 132
 
 5
 
@@ -312,7 +312,7 @@ mit der Gemeinde Wädenswil auf 1. Januar 2019 aus der Liste entfernt.
 Kraft seit 1. April 2020.
 25 Die Gemeinden Humlikon und Adlikon wurden nach dem Zusammenschluss
 mit der Gemeinde Andelfingen auf 1. Januar 2023 aus der Liste entfernt.
-1. 7. 25 - 129
+1. 4. 26 - 132
 
 7
 
@@ -365,10 +365,9 @@ Bezirk Pfäffikon17, 18
 – Illnau-Effretikon, Lindau
 – Bauma, Wila, Wildberg
 Bezirk Winterthur16, 20
-– Dägerlen, Dättlikon, Dinhard, Hettlingen, Neftenbach, Pfungen,
-Seuzach
-– Altikon, Elgg, Ellikon a. d. Th., Elsau, Hagenbuch, Rickenbach,
-Schlatt, Wiesendangen
+– Altikon, Dägerlen, Dättlikon, Dinhard, Elgg, Ellikon a. d. Th., Elsau,
+Hagenbuch, Hettlingen, Neftenbach, Pfungen, Rickenbach, Schlatt,
+Seuzach und Wiesendangen
 – Stadtkreis Oberwinterthur
 – Stadtkreise Wülflingen und Veltheim
 – Stadtkreise Winterthur-Stadt, Mattenbach, Seen und Töss sowie
@@ -388,7 +387,7 @@ Bezirk Bülach
 – Kloten
 – Opfikon
 
-1. 7. 25 - 129
+1. 4. 26 - 132
 
 9
 
@@ -417,4 +416,5 @@ Bezirk Dietikon
 
 Festgelegt durch Beschlüsse des Regierungsrates vom 17. Dezember 2008
 (ABl 2009, 35), 25. März 2009 (ABl 2009, 507), 27. Mai 2009 (ABl 2009, 789),
-20. Juni 2012 (ABl 2012, 1300) und vom 4. Juni 2025 (ABl 2025-06-13).
+20. Juni 2012 (ABl 2012, 1300), 4. Juni 2025 (ABl 2025-06-13) und vom 25. März
+2026 (ABl 2026-04-02).
