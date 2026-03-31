@@ -3,8 +3,8 @@ jurisdiction: "AI"
 number: "450.010"
 title: "Verordnung über den Natur- und Heimatschutz"
 lang: "de"
-version: "2017-01-01"
-source: "https://ai.clex.ch/api/de/texts_of_law/450.010/versions/1551/show_as_json"
+version: "2026-04-01"
+source: "https://ai.clex.ch/api/de/texts_of_law/450.010/versions/2438/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1108"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung über den Natur- und Heimatschutz \*
 
 (VNH)
 
-vom 13.03.1989 (Stand 01.01.2017)
+vom 13.03.1989 (Stand 01.04.2026)
 
 Der Grosse Rat des Kantons Appenzell I. Rh.,
 
@@ -337,7 +337,7 @@ beschliesst:
 
 ###### Art. 44 \* Ausnahmen
 
-<sup>1</sup> Wenn ausserordentliche Verhältnisse vorliegen, und wenn weder öffentliche noch nachbarliche Interessen erheblich beeinträchtigt werden, kann die Standeskommission im Sinne von Art. 77 BauG Ausnahmen von den Bestimmungen dieser Verordnung oder sich darauf abstützender Verfügungen bewilligen.
+<sup>1</sup> Wenn ausserordentliche Verhältnisse vorliegen, und wenn weder öffentliche noch nachbarliche Interessen erheblich beeinträchtigt werden, können die Standeskommission oder das zuständige Departement im Sinne von Art. 77 BauG Ausnahmen von den Bestimmungen dieser Verordnung oder sich darauf abstützender Verfügungen bewilligen. \*
 
 ###### Art. 45 Widerhandlungen und Rechtsmittel
 
@@ -512,6 +512,7 @@ cGS -
 | 05.12.2016 | 01.01.2017 | Art. 46 Abs. 4 | eingefügt | - |
 | 05.12.2016 | 01.01.2017 | Art. A1-1 | geändert | - |
 | 05.12.2016 | 01.01.2017 | Art. A1-2 | geändert | - |
+| 30.03.2026 | 01.04.2026 | Art. 44 Abs. 1 | geändert | 2026-11 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -593,6 +594,7 @@ cGS -
 | Art. 43 Abs. 1 | 05.12.2011 | 05.12.2011 | geändert | - |
 | Art. 44 | 23.10.2006 | 23.10.2006 | geändert | - |
 | Art. 44 | 22.10.2012 | 01.01.2013 | geändert | - |
+| Art. 44 Abs. 1 | 30.03.2026 | 01.04.2026 | geändert | 2026-11 |
 | Art. 45 Abs. 1 | 23.10.2006 | 23.10.2006 | geändert | - |
 | Art. 45 Abs. 1 | 22.10.2012 | 01.01.2013 | geändert | - |
 | Art. 45 Abs. 3 | 23.10.2006 | 23.10.2006 | geändert | - |
