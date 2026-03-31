@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "926.712.1"
 title: "Verordnung über die Festsetzung der Tierhalterbeiträge für die kantonale Tierseuchenkasse"
 lang: "de"
-version: "2010-01-01"
-source: "https://bgs.so.ch/api/de/texts_of_law/926.712.1/versions/3317/show_as_json"
+version: "2026-04-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/926.712.1/versions/5618/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16319"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung über die Festsetzung der Tierhalterbeiträge für die kantonale Tierseuchenkasse
 
-Vom 16.11.2004 (Stand 01.01.2010)
+Vom 16.11.2004 (Stand 01.04.2026)
 
 Der Regierungsrat des Kantons Solothurn
 
@@ -25,7 +25,7 @@ beschliesst:
 
 <sup>1</sup> Die jährlich zu leistenden Tierhalterbeiträge an die Tierseuchenkasse werden wie folgt festgesetzt:
 
-- a)\* Für Haustiere der Pferde-, Rinder-, Schweine-, Schaf- und Ziegengattung einschliesslich Büffel und Neuweltkameliden (Lamas, Alpakas) sowie in Gehegen gehaltenes Wild der Ordnung Paarhufer 10 Franken je Grossvieheinheit GVE, jedoch mindestens 40 Franken.
+- a)\* Für Haustiere der Pferde-, Rinder-, Schweine-, Schaf- und Ziegengattung einschliesslich Büffel und Neuweltkameliden (Lamas, Alpakas) sowie in Gehegen gehaltenes Wild der Ordnung Paarhufer 12 Franken je Grossvieheinheit GVE, jedoch mindestens 40 Franken.
 - b) Für Bienen 1 Franken je Volk.
 
 ###### § 2 Verfahren
@@ -52,6 +52,7 @@ GS 99, 278
 |---|---|---|---|---|
 | 16.11.2004 | 01.01.2005 | Erlass | Erstfassung | GS 99, 278 |
 | 26.10.2009 | 01.01.2010 | § 1 Abs. 1, a) | geändert | - |
+| 23.12.2025 | 01.04.2026 | § 1 Abs. 1, a) | geändert | GS 2025, 61 |
 
 # \* Änderungstabelle - Nach Artikel
 
@@ -59,6 +60,7 @@ GS 99, 278
 |---|---|---|---|---|
 | Erlass | 16.11.2004 | 01.01.2005 | Erstfassung | GS 99, 278 |
 | § 1 Abs. 1, a) | 26.10.2009 | 01.01.2010 | geändert | - |
+| § 1 Abs. 1, a) | 23.12.2025 | 01.04.2026 | geändert | GS 2025, 61 |
 
 [^1]: BGS 921.11.
 [^2]: SR 910.91.
