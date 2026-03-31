@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "520b"
 title: "Statut der Hochschule Luzern, FH Zentralschweiz"
 lang: "de"
-version: "2026-01-01"
-source: "https://www.lexfind.ch/tolv/257276/de"
+version: "2026-04-01"
+source: "https://www.lexfind.ch/tolv/259879/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9955"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ Nr. 520b
 Statut
 der Hochschule Luzern, FH Zentralschweiz
 (FHZ-Statut)
-vom 26. August 2021 (Stand 1. Januar 2026)
+vom 26. August 2021 (Stand 1. April 2026)
 
 Der Fachhochschulrat,
 gestützt auf die Artikel 11 Absatz 3, 14 Absatz 1, 22 Unterabsätze c und k und 23 Absatz 2 der Zentralschweizer Fachhochschul-Vereinbarung vom 15. September 20111,
@@ -598,6 +598,16 @@ oder deren Angehörige betreffen.
 
 Der Fachhochschulrat regelt die Einzelheiten zu den Zuständigkeiten und zum Verfahren.
 
+Art. 28c *
+
+Assoziierte Institute
+Die Hochschule Luzern kann ein in einem bestimmten Wissenschaftsbereich tätiges Institut einer hochschulexternen Trägerschaft als «assoziiertes Institut» anerkennen.
+1
+
+2
+
+Der Fachhochschulrat regelt die Anforderungen an assoziierte Institute in einem Reglement.
+
 3 Angehörige der Hochschule Luzern
 3.1 Allgemeines
 Art. 29
@@ -856,10 +866,10 @@ Art. 25 Abs. 1
 Titel 2.8
 Art. 28a
 Art. 28b
+Art. 28c
 Art. 34 Abs. 1
 Art. 34 Abs. 1
 Art. 34 Abs. 2
-Art. 35 Abs. 1, a.
 
 Beschlussdatum
 26.08.2021
@@ -918,10 +928,10 @@ Beschlussdatum
 27.08.2024
 27.08.2024
 27.08.2024
+31.03.2026
 27.08.2024
 01.04.2025
 01.04.2025
-13.06.2023
 
 Inkrafttreten
 01.09.2021
@@ -980,10 +990,10 @@ Inkrafttreten
 01.09.2024
 01.09.2024
 01.09.2024
+01.04.2026
 01.09.2024
 01.01.2026
 01.01.2026
-31.12.2022
 
 Änderung
 Erstfassung
@@ -1042,7 +1052,7 @@ geändert
 eingefügt
 eingefügt
 eingefügt
-geändert
+eingefügt
 geändert
 geändert
 geändert
@@ -1104,13 +1114,14 @@ G 2025-043
 G 2024-058
 G 2024-058
 G 2024-058
+G 2026-017
 G 2024-058
 G 2025-043
 G 2025-043
-G 2023-074
 
 Nr. 520b
 Element
+Art. 35 Abs. 1, a.
 Art. 35 Abs. 1, c.
 Art. 35 Abs. 1, d.
 Art. 41 Abs. 1
@@ -1125,6 +1136,7 @@ Beschlussdatum
 13.06.2023
 13.06.2023
 13.06.2023
+13.06.2023
 27.08.2024
 27.08.2024
 01.04.2025
@@ -1132,6 +1144,7 @@ Beschlussdatum
 01.04.2025
 
 Inkrafttreten
+31.12.2022
 31.12.2022
 31.12.2022
 01.01.2024
@@ -1143,6 +1156,7 @@ Inkrafttreten
 
 Änderung
 geändert
+geändert
 eingefügt
 geändert
 geändert
@@ -1152,6 +1166,7 @@ Inhalt geändert
 Inhalt geändert
 
 Fundstelle G
+G 2023-074
 G 2023-074
 G 2023-074
 G 2023-074
@@ -1486,6 +1501,7 @@ Beschlussdatum
 01.04.2025
 01.04.2025
 01.04.2025
+31.03.2026
 
 19
 Inkrafttreten
@@ -1497,6 +1513,7 @@ Inkrafttreten
 01.01.2026
 01.01.2026
 01.01.2026
+01.04.2026
 
 Element
 Art. 24 Abs. 1, c.
@@ -1507,6 +1524,7 @@ Art. 34 Abs. 1
 Art. 34 Abs. 2
 Anhang 1
 Anhang 2
+Art. 28c
 
 Änderung
 geändert
@@ -1517,6 +1535,7 @@ geändert
 geändert
 Inhalt geändert
 Inhalt geändert
+eingefügt
 
 Fundstelle G
 G 2025-043
@@ -1527,6 +1546,7 @@ G 2025-043
 G 2025-043
 G 2025-043
 G 2025-043
+G 2026-017
 
 Anhang 1
 (Stand 01.01.2026)
