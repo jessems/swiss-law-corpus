@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2012/586"
 title: "Ordonnance du 29 août 2012 sur la poste (OPO)"
 short: "OPO"
 lang: "fr"
-version: "2021-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/586/20211201/fr/xml/fedlex-data-admin-ch-eli-cc-2012-586-20211201-fr-xml-10.xml"
+version: "2026-04-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/586/20260401/fr/xml/fedlex-data-admin-ch-eli-cc-2012-586-20260401-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance <br>sur la poste
 
 (OPO)
 
-du 29 août 2012 (État le 1<sup>er</sup> décembre 2021)
+du 29 août 2012 (État le 1<sup>er</sup> avril 2026)
 
 Le Conseil fédéral suisse,
 
@@ -37,7 +37,14 @@ Au sens de la présente ordonnance, on entend par:
 - e. *société du groupe Poste:* PostFinance et les entreprises contrôlées directement ou indirectement par la Poste, notamment les sociétés de capitaux;
 - f. *installation de cases postales:* installation d’un prestataire destinée à la distribution d’envois postaux, accessible uniquement à son exploitant et aux titulaires des cases postales;
 - g. *coûts incrémentaux:* coûts marginaux d’une prestation et coûts fixes spécifiques à la prestation;
-- h. *coûts de fourniture isolée* (stand-alone costs)*:* coûts d’une prestation pour autant qu’elle soit seule à être proposée.
+- h. *coûts de fourniture isolée* (stand-alone costs)*:* coûts d’une prestation pour autant qu’elle soit seule à être proposée;
+- i.[^3] *envoi électronique:* données ou contenus transmis par un expéditeur par voie électronique au système de distribution hybride, pouvant être distribués aux destinataires dans la forme définitive comme envoi adressé, aussi bien par le canal électronique que par le canal hybride; la communication électronique des écrits aux autorités qui peut être distribuée uniquement via le canal électronique est aussi considérée comme envoi électronique;
+- j.[^4] *système de distribution hybride:*système de la Poste au moyen duquel un expéditeur peut faire distribuer des envois électroniques à un destinataire via le canal électronique ou hybride;
+- k.[^5] *canal électronique:* canal par lequel un envoi électronique est distribué par voie électronique au destinataire;
+- l.[^6] *canal hybride:* canal par lequel un envoi électronique est distribué au destinataire sous forme de lettre (art. 2, let. c, LPO) ou de colis (art. 2, let. d, LPO);
+- m.[^7] *envoi électronique isolé:* envoi électronique confié par l’expéditeur à la Poste pour être acheminé aux conditions générales;
+- n.[^8] *envoi électronique en nombre:*envoi électronique confié par l’expéditeur à la Poste pour être acheminé aux conditions particulières définies par contrat;
+- o.[^9] *tri des envois électroniques:* processus qui garantit la distribution d’envois électroniques via le canal électronique ou le canal hybride suivant les consignes données par le destinataire.
 
 ###### Art. 2 Exécution de l’obligation de fournir le service universel
 
@@ -55,7 +62,7 @@ Au sens de la présente ordonnance, on entend par:
 
 ###### Art. 3 Obligation d’annonce ordinaire
 
-<sup>1</sup> Les prestataires qui réalisent en leur nom propre un chiffre d’affaires annuel de 500 000 francs au moins par la fourniture de services postaux sont tenus d’annoncer le début de leur activité à la Commission de la poste (PostCom) dans les deux mois et de lui fournir les informations et justificatifs mentionnés aux art. 4 et 5.[^3]
+<sup>1</sup> Les prestataires qui réalisent en leur nom propre un chiffre d’affaires annuel de 500 000 francs au moins par la fourniture de services postaux sont tenus d’annoncer le début de leur activité à la Commission de la poste (PostCom) dans les deux mois et de lui fournir les informations et justificatifs mentionnés aux art. 4 et 5.[^10]
 
 <sup>2</sup> La PostCom règle les modalités administratives.
 
@@ -106,13 +113,13 @@ Les prestataires qui réalisent en leur nom propre un chiffre d’affaires annue
 
 - a. le nom, la raison sociale et l’adresse;
 - b. la description des prestations;
-- c. le chiffre d’affaires annuel réalisé en leur nom propre par la fourniture de services postaux.[^4]
+- c. le chiffre d’affaires annuel réalisé en leur nom propre par la fourniture de services postaux.[^11]
 
 <sup>2</sup> La PostCom règle les modalités administratives.
 
 ###### Art. 9 Dispositions non applicables
 
-Les prestataires sont libérés des obligations suivantes:[^5]
+Les prestataires sont libérés des obligations suivantes:[^12]
 
 - a. fournir les informations et justificatifs mentionnés aux art. 4 à 7;
 - b. fournir les informations exigées aux art. 11 à 16;
@@ -175,7 +182,7 @@ Le prestataire publie les informations visées à l’art. 9, al. 2, LPO, notamm
 L’exploitant d’une installation de cases postales doit accorder aux prestataires assurant la distribution à domicile au moins l’accès aux prestations suivantes:
 
 - a. la réception et la mise en case des envois postaux visés à l’art. 2, let. b à e, LPO;
-- b.[^6] la réception, le dépôt et la remise des envois postaux avec accusé de réception visés à l’art. 2, let. b à d, LPO, y compris l’information du destinataire;
+- b.[^13] la réception, le dépôt et la remise des envois postaux avec accusé de réception visés à l’art. 2, let. b à d, LPO, y compris l’information du destinataire;
 - c. la réception, le dépôt et la remise des envois postaux visés à l’art. 2, let. b à e, LPO qui, en raison de leurs dimensions ou de leurs caractéristiques, ne se prêtent pas à la mise en case, y compris l’information du destinataire.
 
 <sup>2</sup> Il désigne le lieu et les heures où les prestataires assurant la distribution à domicile peuvent remettre les envois postaux. Ce faisant, il tient compte des processus existants et des besoins des ayants droit.
@@ -214,7 +221,7 @@ Si la PostCom décide la conclusion d’un accord sur les conditions d’accès,
 
 ###### Art. 22 Droit d’échanger des séquences de données
 
-<sup>1</sup> Les prestataires assurant la distribution à domicile ont le droit d’échanger des données d’adresses contenues dans les ordres des clients (séquences de données).[^7]
+<sup>1</sup> Les prestataires assurant la distribution à domicile ont le droit d’échanger des données d’adresses contenues dans les ordres des clients (séquences de données).[^14]
 
 <sup>2</sup>
 
@@ -310,35 +317,36 @@ Dans le trafic postal national, le service universel comprend au moins une offre
   - 2. le troisième jour ouvrable suivant leur dépôt;
 - b. les lettres jusqu’à 1 kg et les colis jusqu’à 20 kg envoyés en nombre;
 - c. les journaux et périodiques en abonnement en distribution régulière;
-- d.[^8] les actes judiciaires ou de poursuite avec accusé de réception et transmission ultérieure de l’accusé de réception à l’expéditeur.
+- d.[^15] les actes judiciaires ou de poursuite avec accusé de réception et transmission ultérieure de l’accusé de réception à l’expéditeur;
+- e.[^16] les envois électroniques.
 
 <sup>2</sup>
 
 Dans le trafic postal international, le service universel comprend au moins une offre de transport des envois postaux adressés suivants à destination de l’étranger:
 
 - a. les envois isolés de lettres jusqu’à 2 kg et de colis jusqu’à 20 kg;
-- b. les lettres jusqu’à 2 kg et les colis jusqu’à 20 kg envoyés en nombre.[^9]
+- b. les lettres jusqu’à 2 kg et les colis jusqu’à 20 kg envoyés en nombre.[^17]
 
-<sup>2bis</sup> La longueur, la largeur et la hauteur des lettres visées à l’al. 2 ne peuvent pas dépasser ensemble 90 cm, et aucun côté ne peut dépasser 60 cm.[^10]
+<sup>2bis</sup> La longueur, la largeur et la hauteur des lettres visées à l’al. 2 ne peuvent pas dépasser ensemble 90 cm, et aucun côté ne peut dépasser 60 cm.[^18]
 
 <sup>3</sup>
 
 La Poste propose aux expéditeurs les prestations suivantes:
 
-- a.[^11] l’accusé de réception;
+- a.[^19] l’accusé de réception;
 - b. le renvoi.
 
-<sup>3bis</sup> Les envois postaux pour lesquels l’expéditeur demande un accusé de réception sont réputés avoir été réceptionnés au sens du contrat de transport si le destinataire ou une autre personne désignée dans les conditions générales de la Poste comme étant habilitée à réceptionner l’envoi confirme sur papier ou sur un appareil électronique de saisie que l’envoi en question lui a été remis. L’expéditeur doit avoir la possibilité de faire bloquer la remise aux personnes de moins de 16 ans sans supplément de prix. Pour les accusés de réception électroniques, il convient de prendre les mesures techniques et organisationnelles propres à garantir une protection contre la falsification des accusés de réception et la création de faux aussi élevée que pour les accusés de réception imprimés.[^12]
+<sup>3bis</sup> Les envois postaux pour lesquels l’expéditeur demande un accusé de réception sont réputés avoir été réceptionnés au sens du contrat de transport si le destinataire ou une autre personne désignée dans les conditions générales de la Poste comme étant habilitée à réceptionner l’envoi confirme sur papier ou sur un appareil électronique de saisie que l’envoi en question lui a été remis. L’expéditeur doit avoir la possibilité de faire bloquer la remise aux personnes de moins de 16 ans sans supplément de prix. Pour les accusés de réception électroniques, il convient de prendre les mesures techniques et organisationnelles propres à garantir une protection contre la falsification des accusés de réception et la création de faux aussi élevée que pour les accusés de réception imprimés.[^20]
 
 <sup>4</sup>
 
-La Poste propose aux destinataires les prestations suivantes:[^13]
+La Poste propose aux destinataires les prestations suivantes:[^21]
 
 - a. la réexpédition;
 - b. la déviation;
 - c. la garde.
 
-<sup>4bis</sup> Elle peut prévoir une offre consistant à ce que les destinataires puissent autoriser par voie électronique la Poste à distribuer directement dans leur boîte aux lettres ou dans leur case postale un envoi postal clairement défini pour lequel l’expéditeur demande un accusé de réception. Si l’expéditeur agit dans l’exercice de tâches de droit public, il doit avoir la possibilité, sans supplément de prix, de faire bloquer l’offre pour la distribution de ses propres envois. L’autorisation électronique est considérée comme un accusé de réception au sens du contrat de transport, conformément à l’al. 3, let. a.[^14]
+<sup>4bis</sup> Elle peut prévoir une offre consistant à ce que les destinataires puissent autoriser par voie électronique la Poste à distribuer directement dans leur boîte aux lettres ou dans leur case postale un envoi postal clairement défini pour lequel l’expéditeur demande un accusé de réception. Si l’expéditeur agit dans l’exercice de tâches de droit public, il doit avoir la possibilité, sans supplément de prix, de faire bloquer l’offre pour la distribution de ses propres envois. L’autorisation électronique est considérée comme un accusé de réception au sens du contrat de transport, conformément à l’al. 3, let. a.[^22]
 
 <sup>5</sup> Par envois isolés, on entend les envois postaux confiés par l’expéditeur à la Poste afin que celle-ci les transporte aux conditions générales.
 
@@ -352,27 +360,27 @@ La Poste propose aux destinataires les prestations suivantes:[^13]
 
 <sup>1</sup> La Poste réceptionne les lettres et les colis mentionnés à l’art. 29, al. 1, let. a, et 2, let. a, dans les offices de poste et les agences postales.
 
-<sup>2</sup> Elle réceptionne les lettres préaffranchies à destination de la Suisse et de l’étranger sans accusé de réception dans des boîtes aux lettres publiques.[^15]
+<sup>2</sup> Elle réceptionne les lettres préaffranchies à destination de la Suisse et de l’étranger sans accusé de réception dans des boîtes aux lettres publiques.[^23]
 
 <sup>3</sup> Elle met à disposition des points de dépôt appropriés pour les envois postaux mentionnés à l’art. 29, al. 1, let. b à d, et 2, let. b.
 
 ###### Art. 31 Distribution à domicile
 
-<sup>1</sup> La Poste est tenue de distribuer les envois postaux à domicile dans toutes les maisons habitées à l’année.[^16]
+<sup>1</sup> La Poste est tenue de distribuer les envois postaux à domicile dans toutes les maisons habitées à l’année.[^24]
 
 <sup>2</sup>
 
 Elle n’est pas tenue de distribuer les envois postaux à domicile conformément à l’al. 1:
 
-- a.[^17] si des difficultés démesurées telles que des mauvaises conditions de circulation ou la mise en danger du personnel de distribution ou de tiers l’en empêchent;
+- a.[^25] si des difficultés démesurées telles que des mauvaises conditions de circulation ou la mise en danger du personnel de distribution ou de tiers l’en empêchent;
 - b. si le destinataire et la Poste ont convenu d’un autre lieu ou d’une autre forme de distribution, ou
 - c. si les prescriptions régissant les boîtes aux lettres et les batteries de boîtes aux lettres selon les art. 73 à 75 ne sont pas respectées.
 
-<sup>2bis</sup> Lorsque, en vertu de l’art. 31, al. 1, de la version du 29 août 2012[^18], la Poste n’était pas tenue de distribuer les envois postaux à domicile, mais qu’elle doit le faire en vertu de l’al. 1, en relation avec l’al. 2 et l’art. 83*a*, elle n’est pas tenue de remplir cette obligation si cela devait entraîner des coûts ou des charges disproportionnés.[^19]
+<sup>2bis</sup> Lorsque, en vertu de l’art. 31, al. 1, de la version du 29 août 2012[^26], la Poste n’était pas tenue de distribuer les envois postaux à domicile, mais qu’elle doit le faire en vertu de l’al. 1, en relation avec l’al. 2 et l’art. 83*a*, elle n’est pas tenue de remplir cette obligation si cela devait entraîner des coûts ou des charges disproportionnés.[^27]
 
 <sup>3</sup> La Poste propose une solution de remplacement au destinataire si elle n’a pas l’obligation d’assurer la distribution à domicile. Elle peut réduire la fréquence de distribution ou désigner un autre point de distribution. Le destinataire doit être consulté au préalable.
 
-###### Art. 31a[^20] Distribution des quotidiens en abonnement
+###### Art. 31a[^28] Distribution des quotidiens en abonnement
 
 <sup>1</sup> La Poste est tenue, dans les régions sans distribution matinale, de distribuer les quotidiens en abonnement d’ici à 12 h 30 au plus tard.
 
@@ -380,7 +388,7 @@ Elle n’est pas tenue de distribuer les envois postaux à domicile conformémen
 
 Elle n’est pas tenue de respecter les délais de distribution:
 
-- a.[^21] si les journaux lui ont été livrés plus tard que convenu avec l’éditeur, ou
+- a.[^29] si les journaux lui ont été livrés plus tard que convenu avec l’éditeur, ou
 - b. si des événements pour lesquels ni la Poste, ni les éditeurs ne sont responsables empêchent la distribution.
 
 <sup>3</sup> Elle est tenue de respecter à 95 % le délai de livraison fixé à l’al. 1. Ce pourcentage doit être respecté chaque année à l’échelle de la Suisse.
@@ -391,12 +399,7 @@ Elle n’est pas tenue de respecter les délais de distribution:
 
 ###### Art. 32 Délais d’acheminement en trafic postal national
 
-<sup>1</sup>
-
-La Poste est tenue de respecter les délais d’acheminement des envois postaux visés à l’art. 29, al. 1, let. a:
-
-- a. pour 97 % des lettres;
-- b. pour 95 % des colis.
+<sup>1</sup> La Poste est tenue de respecter à 90 % les délais d’acheminement des envois postaux visés à l’art. 29, al. 1, let. a, pour les lettres et les colis.[^30]
 
 <sup>2</sup> Les méthodes de mesure des délais d’acheminement doivent être reconnues scientifiquement et certifiées par un organe indépendant. Elles doivent reposer sur des normes de qualité internationales et tenir compte de l’état de la technique.
 
@@ -410,36 +413,36 @@ La Poste est tenue de respecter les délais d’acheminement des envois postaux 
 
 <sup>3</sup> La Poste fixe les heures d’ouverture en fonction des besoins d’utilisation locaux spécifiques de la population et de l’économie.
 
-<sup>4</sup> Le réseau d’offices de poste et d’agences postales doit être conçu de telle sorte que 90 % de la population résidante permanente d’un canton puisse accéder à un office de poste ou à une agence postale, à pied ou par les transports publics, en 20 minutes. Si la Poste propose un service à domicile, l’accessibilité doit être assurée en 30 minutes pour les ménages concernés.[^22]
+<sup>4</sup> Le réseau d’offices de poste et d’agences postales doit être conçu de telle sorte que 90 % de la population résidante permanente d’un canton puisse accéder à un office de poste ou à une agence postale, à pied ou par les transports publics, en 20 minutes. Si la Poste propose un service à domicile, l’accessibilité doit être assurée en 30 minutes pour les ménages concernés.[^31]
 
 <sup>5</sup> Par service à domicile, on entend la réception d’envois postaux au sens de l’art. 29, al. 1, let. a, et 2, let. a, chez l’expéditeur.
 
-<sup>5bis</sup> Au moins un point d’accès desservi doit être garanti dans les régions urbaines et les agglomérations définies selon la statistique fédérale. Si le seuil de 15 000 habitants ou emplois est dépassé, un autre point d’accès desservi doit être exploité.[^23]
+<sup>5bis</sup> Au moins un point d’accès desservi doit être garanti dans les régions urbaines et les agglomérations définies selon la statistique fédérale. Si le seuil de 15 000 habitants ou emplois est dépassé, un autre point d’accès desservi doit être exploité.[^32]
 
 <sup>6</sup> La méthode de mesure de l’accessibilité doit être reconnue scientifiquement et certifiée par un organe indépendant. Elle doit tenir compte de l’état de la technique.
 
 <sup>7</sup> La PostCom approuve la méthode et les instruments de mesure.
 
-<sup>8</sup> La Poste et les cantons mènent un dialogue régulier sur la planification et la coordination du réseau d’offices de poste et d’agences postales sur le territoire cantonal. Les cantons assurent la communication avec leurs communes.[^24]
+<sup>8</sup> La Poste et les cantons mènent un dialogue régulier sur la planification et la coordination du réseau d’offices de poste et d’agences postales sur le territoire cantonal. Les cantons assurent la communication avec leurs communes.[^33]
 
-<sup>9</sup> La Poste met à disposition sur l’internet un système interactif doté d’une fonction de recherche et d’une carte, lequel renseigne sur les emplacements des points d’accès.[^25]
+<sup>9</sup> La Poste met à disposition sur l’internet un système interactif doté d’une fonction de recherche et d’une carte, lequel renseigne sur les emplacements des points d’accès.[^34]
 
 ###### Art. 34 Procédure en cas de fermeture ou de transfert d’un office de poste ou d’une agence postale
 
-<sup>1</sup> La Poste consulte les autorités des communes concernées au moins six mois avant de fermer ou de transférer un office de poste ou une agence postale. Elle s’efforce de parvenir à un accord avec celles-ci.[^26]
+<sup>1</sup> La Poste consulte les autorités des communes concernées au moins six mois avant de fermer ou de transférer un office de poste ou une agence postale. Elle s’efforce de parvenir à un accord avec celles-ci.[^35]
 
 <sup>2</sup> La Poste informe le service cantonal compétent du début des entretiens et de leur résultat.
 
 <sup>3</sup> Si aucun accord n’est trouvé, les autorités des communes concernées peuvent saisir la PostCom dans les 30 jours suivant la communication de la décision de la Poste.
 
-<sup>4</sup> La PostCom organise une procédure de conciliation entre la Poste et les autorités des communes concernées. Elle peut inviter les services concernés à une séance de négociation et donner aux cantons concernés la possibilité de se prononcer.[^27]
+<sup>4</sup> La PostCom organise une procédure de conciliation entre la Poste et les autorités des communes concernées. Elle peut inviter les services concernés à une séance de négociation et donner aux cantons concernés la possibilité de se prononcer.[^36]
 
 <sup>5</sup>
 
 Après avoir été saisie, la PostCom émet une recommandation à l’attention de la Poste dans un délai de six mois. Ce faisant, elle examine:
 
 - a. si la Poste a respecté les critères fixés à l’al. 1;
-- b.[^28] si les prescriptions des art. 33 et 44 relatives à l’accessibilité sont respectées;
+- b.[^37] si les prescriptions des art. 33 et 44 relatives à l’accessibilité sont respectées;
 - c. si la décision de la Poste tient compte des spécificités régionales.
 
 <sup>6</sup> La procédure est gratuite.
@@ -459,6 +462,138 @@ La Poste peut exclure du transport les envois postaux visés à l’art. 29 s’
 - c. des marchandises susceptibles de blesser des personnes ou de provoquer des dommages matériels.
 
 <sup>2</sup> Elle désigne dans ses conditions générales les envois postaux exclus du transport.
+
+## Section 1a[^38] Système de distribution hybride
+
+###### Art. 35a Prestations
+
+La Poste garantit le service universel au moyen d’un système de distribution hybride et fournit aux personnes physiques et morales ayant leur domicile, leur siège ou leur établissement en Suisse:
+
+- a. l’exploitation d’une plateforme pour la réception, le tri, la distribution et la sauvegarde temporaire d’envois électroniques;
+- b. la mise à disposition d’une interface utilisateur et d’autres interfaces qui permettent aux utilisateurs d’expédier et de consulter les envois électroniques reçus ou envoyés;
+- c. la distribution d’envois électroniques via le canal électronique ou le canal hybride;
+- d. l’impression, la mise sous pli ou l’empaquetage, l’affranchissement et le dépôt d’un envoi électronique sous forme de lettre ou de colis;
+- e. la notification au destinataire immédiatement après la distribution d’un envoi électronique qui lui est adressé via le canal électronique;
+- f. la transmission d’envois électroniques à une plateforme reconnue conformément à l’ordonnance du 18 juin 2010 sur la communication électronique dans le cadre de procédures civiles et pénales et de procédures en matière de poursuite pour dettes et de faillite[^39];
+- g. l’identification et l’authentification des utilisateurs.
+
+###### Art. 35b Distribution via le canal électronique
+
+<sup>1</sup> La distribution d’envois électroniques via le canal électronique requiert le consentement explicite du destinataire. Celui-ci peut révoquer son consentement à tout moment et sans motif.
+
+<sup>2</sup> La Poste permet aux destinataires de consulter les envois électroniques immédiatement après qu’elle a réceptionné ces envois.
+
+<sup>3</sup> Après les avoir réceptionnés, la Poste appose sur tous les envois électroniques un cachet électronique réglementé et un horodatage électronique qualifié au sens de la loi du 18 mars 2016 sur la signature électronique[^40].
+
+<sup>4</sup>
+
+La Poste délivre à l’expéditeur une confirmation de réception immédiatement après la distribution d’un envoi électronique. Elle lui délivre également, sur demande:
+
+- a. une confirmation de consultation, dès qu’un destinataire consulte l’envoi électronique la première fois;
+- b. une confirmation de non-consultation, si un destinataire n’a pas consulté un envoi électronique au terme du septième jour suivant la distribution.
+
+<sup>5</sup> Pour autant qu’ils ne soient pas stockés de manière décentralisée sur des supports de données des utilisateurs, les envois et les confirmations électroniques sont effacés 90 jours après la distribution de l’envoi. Les obligations de remise ou de conservation, notamment vis-à-vis des autorités de poursuite pénale, sont réservées.
+
+<sup>6</sup> La Poste informe immédiatement l’expéditeur si, pour des raisons techniques ou autres, elle ne peut pas distribuer via le canal électronique, ou uniquement avec un certain retard, un envoi électronique qu’il a déposé.
+
+<sup>7</sup>
+
+Elle offre au destinataire d’un envoi électronique une possibilité simple:
+
+- a. de bloquer l’expéditeur afin que celui-ci n’ait plus la possibilité de lui distribuer d’autres envois électroniques via le canal électronique;
+- b. d’informer l’expéditeur qu’il ne souhaite pas recevoir d’autres envois électroniques au contenu similaire.
+
+<sup>8</sup> Les expéditeurs d’envois électroniques en lien avec la communication électronique des écrits aux autorités visée à l’art. 35*a*, let. f, ne peuvent pas être bloqués conformément à l’al. 7.
+
+###### Art. 35c Distribution via le canal hybride
+
+<sup>1</sup> La Poste distribue des envois électroniques via le canal hybride aux destinataires qui n’ont pas donné leur consentement à une distribution électronique, qui l’ont révoqué ou qui ont bloqué l’expéditeur en vertu de l’art. 35*b*, al. 7, let. a.
+
+<sup>2</sup> Elle effectue les étapes de traitement mentionnées à l’art 35*a*, let. d.
+
+<sup>3</sup> La Poste n’est pas tenue de distribuer par le canal hybride les envois électroniques en lien avec la communication électronique des écrits aux autorités visée à l’art. 35*a*, let. f.
+
+<sup>4</sup>
+
+La distribution d’envois électroniques isolés via le canal hydride est soumise aux délais suivants:
+
+- a. si l’envoi électronique est déposé un jour ouvrable, la Poste produit la lettre ou le colis le même jour et le dépose pour le transport dans la catégorie de port sélectionnée;
+- b. si l’envoi électronique est déposé un samedi, un dimanche ou un jour férié général, la Poste produit la lettre ou le colis le premier jour ouvrable suivant le jour du dépôt de l’envoi électronique et le dépose pour le transport dans la catégorie de port sélectionnée.
+
+###### Art. 35d Interface utilisateur
+
+L’interface utilisateur du système de distribution hybride doit être accessible et utilisable au moyen des technologies usuelles.
+
+###### Art. 35e Identification et authentification
+
+<sup>1</sup> Les utilisateurs du système de distribution hybride doivent s’identifier et s’authentifier auprès de la Poste.
+
+<sup>2</sup>
+
+L’identification peut se faire au moyen des procédures suivantes:
+
+- a. la validation de l’adresse d’une personne physique par courrier;
+- b. la présentation d’un document défini à l’art. 20*a*, al. 1, ou la vérification des indications exigées à l’art. 20*b*, al. 1, de l’ordonnance du 15 novembre 2017 sur la surveillance de la correspondance par poste et télécommunication[^41], ou
+- c. la présentation d’un moyen d’identification électronique.
+
+<sup>3</sup> La PostCom détermine quels moyens d’identification électroniques peuvent être employés.
+
+<sup>4</sup> Les utilisateurs de l’interface doivent disposer d’un compte d’utilisateur de la Poste.
+
+<sup>5</sup> La procédure d’authentification donnant accès à l’interface utilisateur doit correspondre à l’état actuel de la technique.
+
+<sup>6</sup> Si des personnes ont utilisé l’identité d’une personne qui n’existe pas ou qui n’a pas donné son consentement préalable à l’utilisation du système de distribution hybride, la Poste bloque leur accès au système.
+
+###### Art. 35f Protection et sécurité des données
+
+<sup>1</sup> Les données doivent être traitées en Suisse conformément au droit suisse.
+
+<sup>2</sup> La Poste peut traiter des données personnelles et des données de personnes morales pour autant que ce traitement s’avère nécessaire à la fourniture des prestations visées dans la présente section, et que les données ne soient pas divulguées à des tiers non autorisés.
+
+<sup>3</sup>
+
+Elle veille à ce que:
+
+- a. les données de contenu et les données secondaires du système de distribution hybride soient sauvegardées et traitées séparément des autres données;
+- b. les procédés de chiffrement utilisés pour le stockage et la transmission des données correspondent à l’état actuel de la technique;
+- c. la transmission de données respecte les normes techniques de l’administration fédérale en matière de transmission sécurisée des données;
+- d. toutes les données qui ne sont pas nécessaires à la fourniture de services postaux en dehors du système de distribution hybride soient effacées dans le respect des délais légaux après la suppression du compte d’utilisateur;
+- e. le compte d’utilisateur soit supprimé si l’utilisateur ne s’est plus connecté à ce compte depuis plus de deux ans; la suppression doit être notifiée.
+
+<sup>4</sup> La PostCom peut fixer les prescriptions techniques et organisationnelles applicables à la protection et à la sécurité des données. Elle vérifie régulièrement qu’elles sont respectées.
+
+<sup>5</sup> La Poste établit par écrit les mesures techniques et organisationnelles à prendre pour empêcher le traitement non autorisé des données, et enregistre automatiquement le traitement des données.
+
+<sup>6</sup> Elle exploite un système de détection et de gestion des incidents de sécurité adapté aux risques. Elle signale à la PostCom les incidents concernant la protection et la sécurité des données qui sont classés comme pertinents pour la sécurité.
+
+###### Art. 35g Accès non discriminatoire
+
+<sup>1</sup> La Poste garantit à des tiers l’accès transparent et non discriminatoire aux installations électroniques et aux prestations du système de distribution hybride.
+
+<sup>2</sup>
+
+Elle met à la disposition de tiers les interfaces sécurisées avec le système de distribution hybride. Elle permet notamment:
+
+- a. le dépôt d’envois électroniques par transmission directe de données entre des applications de tiers et le système de distribution hybride;
+- b. la réception et la consultation d’envois électroniques par transmission sécurisée de données entre des applications de tiers et le système de distribution hybride.
+
+<sup>3</sup> La PostCom rend une décision en cas de litige entre la Poste et des tiers concernant l’accès non discriminatoire.
+
+###### Art. 35h Groupage avec des prestations ne relevant pas des mandats de service universel
+
+La Poste peut grouper les prestations du système de distribution hybride avec des prestations ne relevant pas des mandats de service universel à condition:
+
+- a. qu’elle offre aussi un groupage composé exclusivement de prestations relevant du service universel;
+- b. qu’elle mette aussi à la disposition de tiers les interfaces visées à l’art. 35g, al. 2, utilisées pour le groupage de prestations, et
+- c. que le groupage n’ait pas d’effet négatif sur la sécurité et la protection des données dans le service universel.
+
+###### Art. 35i Émoluments et taxe de surveillance
+
+<sup>1</sup> La PostCom perçoit des émoluments pour les prestations et décisions liées à l’accès non discriminatoire au système de distribution hybride.
+
+<sup>2</sup> Elle prélève une taxe annuelle de surveillance auprès de la Poste pour couvrir les coûts engendrés par la surveillance du système de distribution hybride qui ne sont pas couverts par des émoluments.
+
+<sup>3</sup> Le calcul, l’échéance, le sursis et la prescription sont régis par les dispositions de l’ordonnance générale du 8 septembre 2004 sur les émoluments[^42].
 
 ## Section 2 Aide à la presse régionale et locale ainsi qu’à la presse associative et à la presse des fondations
 
@@ -513,13 +648,13 @@ Afin de maintenir une presse associative et une presse des fondations diversifi�
 
 <sup>2</sup> Si l’OFCOM accepte la demande, le requérant a droit au rabais à compter du premier jour du mois suivant le dépôt de la demande.
 
-<sup>3</sup> L’ayant droit remet périodiquement une déclaration à l’OFCOM. Si, en dépit de tout rappel, il omet de remettre sa déclaration ou si celle-ci est lacunaire, l’octroi du rabais peut être suspendu.[^29]
+<sup>3</sup> L’ayant droit remet périodiquement une déclaration à l’OFCOM. Si, en dépit de tout rappel, il omet de remettre sa déclaration ou si celle-ci est lacunaire, l’octroi du rabais peut être suspendu.[^43]
 
-<sup>4</sup> L’OFCOM peut contrôler le droit au rabais en tout temps par sondage.[^30]
+<sup>4</sup> L’OFCOM peut contrôler le droit au rabais en tout temps par sondage.[^44]
 
 <sup>5</sup> L’ayant droit qui ne remplit plus les conditions d’octroi du rabais sur la distribution en avise l’OFCOM par écrit dans les 30 jours. Le droit au rabais prend fin le dernier jour du mois durant lequel les conditions n’ont plus été remplies.
 
-<sup>6</sup> Les dispositions de la loi du 5 octobre 1990 sur les subventions[^31] sont applicables au demeurant.
+<sup>6</sup> Les dispositions de la loi du 5 octobre 1990 sur les subventions[^45] sont applicables au demeurant.
 
 ## Section 3 Timbres-poste spéciaux avec ou sans supplément sur le prix de vente
 
@@ -571,23 +706,25 @@ Le service universel comprend, pour les personnes physiques ou morales ayant leu
 - d. le versement en espèces sur le propre compte pour le trafic des paiements;
 - e. le retrait d’espèces du propre compte pour le trafic des paiements, à condition que le montant soit disponible au point de retrait.
 
-<sup>1bis</sup> Il ne comprend pas le trafic des paiements transfrontalier avec des virements en francs suisses ou dans une monnaie étrangère.[^32]
+<sup>1bis</sup> Il ne comprend pas le trafic des paiements transfrontalier avec des virements en francs suisses ou dans une monnaie étrangère.[^46]
 
 <sup>2</sup> Sur demande, PostFinance fournit un justificatif imprimé ou électronique pour les services mentionnés à l’al. 1, let. b à e.
 
 ###### Art. 44 Accès aux services de paiement
 
-<sup>1</sup> L’accès aux services de paiement est approprié lorsque 90 % de la population résidante permanente d’un canton peut accéder en 20 minutes, à pied ou par les transports publics, aux services mentionnés à l’art. 43, al. 1, let. c à e.[^33]
+<sup>1</sup> L’accès aux services de paiement est approprié lorsque 90 % de la population résidante permanente d’un canton peut accéder en 20 minutes, à pied ou par les transports publics, aux services mentionnés à l’art. 43, al. 1, let. c à e.[^47]
 
-<sup>1bis</sup> Dans les régions ne disposant que d’une agence postale, la Poste est tenue de proposer le service de paiement en espèces au domicile du client, ou d’une autre manière appropriée.[^34]
+<sup>1bis</sup> Dans les régions ne disposant que d’une agence postale, la Poste est tenue de proposer le service de paiement en espèces au domicile du client, ou d’une autre manière appropriée.[^48]
+
+<sup>1ter</sup> Si la Poste fournit la prestation visée à l’art. 43, al. 1, let. b, par le biais d’une offre devant être effectuée via le réseau d’offices de poste et d’agences postales, les exigences en matière d’accessibilité visées à l’al. 1 s’appliquent. Dans les régions où elle propose un service à domicile, la Poste offre une solution de remplacement à l’adresse du client.[^49]
 
 <sup>2</sup> La méthode de mesure de l’accès doit être reconnue scientifiquement et certifiée par un organe indépendant. Elle doit tenir compte de l’état de la technique.
 
 <sup>3</sup> L’OFCOM approuve la méthode et les instruments de mesure.
 
-<sup>4</sup> La Poste et les cantons mènent un dialogue régulier sur la planification et la coordination du réseau d’offices de poste et d’agences postales sur le territoire cantonal. Les cantons assurent la communication avec leurs communes.[^35]
+<sup>4</sup> La Poste et les cantons mènent un dialogue régulier sur la planification et la coordination du réseau d’offices de poste et d’agences postales sur le territoire cantonal. Les cantons assurent la communication avec leurs communes.[^50]
 
-<sup>5</sup> La Poste met à disposition sur l’internet un système interactif doté d’une fonction de recherche et d’une carte, lequel renseigne sur les emplacements des points d’accès.[^36]
+<sup>5</sup> La Poste met à disposition sur l’internet un système interactif doté d’une fonction de recherche et d’une carte, lequel renseigne sur les emplacements des points d’accès.[^51]
 
 ###### Art. 45 Exceptions
 
@@ -595,7 +732,7 @@ Le service universel comprend, pour les personnes physiques ou morales ayant leu
 
 PostFinance peut refuser à ses clients l’utilisation des services de paiement mentionnés à l’art. 43:
 
-- a.[^37] si la fourniture de ces services est en contradiction avec des dispositions nationales ou internationales des législations sur les marchés financiers, sur le blanchiment d’argent ou sur les embargos, ou si le respect de la présente législation entraîne des charges disproportionnellement élevées pour la Poste, ou
+- a.[^52] si la fourniture de ces services est en contradiction avec des dispositions nationales ou internationales des législations sur les marchés financiers, sur le blanchiment d’argent ou sur les embargos, ou si le respect de la présente législation entraîne des charges disproportionnellement élevées pour la Poste, ou
 - b. s’il y a un risque d’atteintes graves au droit et à la réputation.
 
 <sup>2</sup> Elle désigne dans ses conditions générales les cas justifiant le refus de l’utilisation des services.
@@ -610,7 +747,7 @@ Le service universel est financé par les recettes de la Poste et des sociétés
 
 <sup>1</sup> La Poste et les sociétés du groupe Poste fixent les tarifs de leurs prestations selon des principes économiques, en fonction du financement du service universel.
 
-<sup>2</sup> La Poste fixe les tarifs pour les envois postaux mentionnés à l’art. 29, al. 1, let. a, indépendamment de la distance et selon des principes uniformes. La PostCom contrôle périodiquement si les tarifs sont fixés indépendamment de la distance.
+<sup>2</sup> La Poste fixe les tarifs pour les envois postaux visés à l’art. 29, al. 1, let. a, et les envois électroniques isolés indépendamment de la distance et selon des principes uniformes. La PostCom contrôle périodiquement si les tarifs sont fixés indépendamment de la distance.[^53]
 
 <sup>3</sup> La Poste fixe les tarifs de la distribution des journaux et périodiques mentionnés à l’art. 29, al. 1, let. c, indépendamment de la distance. L’OFCOM contrôle périodiquement si les tarifs sont fixés indépendamment de la distance.
 
@@ -626,6 +763,13 @@ Les envois postaux non fermés visés à l’art. 29, al. 1, let. a, avec mentio
 
 - a. d’être adressés à des personnes malvoyantes ou aveugles ou à leurs organisations, ou expédiés par celles-ci; et
 - b. de contenir des documents en braille ou des enregistrements sonores qui ne sont pas utilisés à des fins de communication commerciale.
+
+<sup>8</sup>
+
+Les envois électroniques portant la mention «Cécogramme» sont transportés gratuitement à condition:
+
+- a. d’être adressés à des personnes malvoyantes ou aveugles ou à leurs organisations, ou expédiés par celles-ci, et
+- b. de ne pas contenir de communication commerciale.[^54]
 
 ###### Art. 48 Interdiction des subventions croisées
 
@@ -676,7 +820,7 @@ Elle définit une éventuelle compensation des coûts nets de telle sorte que le
 
 <sup>3</sup> Les recettes correspondent au produit d’exploitation apparaissant dans la comptabilité financière, déduction faite du produit étranger à l’exploitation et compte tenu d’une éventuelle compensation des coûts nets.
 
-<sup>4</sup> Les coûts correspondent aux charges d’exploitation apparaissant dans la comptabilité financière, déduction faite des charges étrangères à l’exploitation et compte tenu des coûts d’amortissement et des coûts du capital calculés ainsi que d’une éventuelle compensation des coûts nets. Les coûts du capital sont déterminés à l’aide de la méthode de calcul du coût moyen pondéré du capital (méthode WACC[^38]) sur la base de la structure du capital d’entreprises similaires et d’intérêts conformes au risque.
+<sup>4</sup> Les coûts correspondent aux charges d’exploitation apparaissant dans la comptabilité financière, déduction faite des charges étrangères à l’exploitation et compte tenu des coûts d’amortissement et des coûts du capital calculés ainsi que d’une éventuelle compensation des coûts nets. Les coûts du capital sont déterminés à l’aide de la méthode de calcul du coût moyen pondéré du capital (méthode WACC[^55]) sur la base de la structure du capital d’entreprises similaires et d’intérêts conformes au risque.
 
 <sup>5</sup> Le calcul des coûts nets au sens des art. 49 et 50 se base sur les coûts et les recettes de la comptabilité d’entreprise mentionnée aux al. 2 à 4 avant compensation des coûts nets selon l’art. 51. Les coûts et recettes après compensation des coûts nets sont déterminants pour le respect de l’interdiction des subventions croisées au sens de l’art. 48.
 
@@ -686,7 +830,7 @@ Elle définit une éventuelle compensation des coûts nets de telle sorte que le
 
 ###### Art. 53 Contrôle des exigences de qualité posées aux services postaux
 
-<sup>1</sup> La Poste charge un organe spécialisé indépendant de mesurer chaque année l’exigence visée à l’art. 31*a*, les délais d’acheminement visés à l’art. 32 et l’accessibilité visée à l’art. 33.[^39]
+<sup>1</sup> La Poste charge un organe spécialisé indépendant de mesurer chaque année l’exigence visée à l’art. 31*a*, les délais d’acheminement visés à l’art. 32 et l’accessibilité visée à l’art. 33.[^56]
 
 <sup>2</sup> Elle présente un rapport à la PostCom le 31 mars de chaque année au plus tard.
 
@@ -720,7 +864,7 @@ Elle définit une éventuelle compensation des coûts nets de telle sorte que le
 
 ###### Art. 57 Contrôle indépendant
 
-La Poste charge une entreprise de révision soumise à la surveillance de l’Etat selon l’art. 7 de la loi du 16 décembre 2005 sur la surveillance de la révision[^40] de contrôler pour le compte de la PostCom:
+La Poste charge une entreprise de révision soumise à la surveillance de l’Etat selon l’art. 7 de la loi du 16 décembre 2005 sur la surveillance de la révision[^57] de contrôler pour le compte de la PostCom:
 
 - a le calcul des coûts nets selon les art. 49 et 50 et le respect des prescriptions relatives à la compensation des coûts nets selon l’art. 51;
 - b. le respect des prescriptions comptables selon l’art. 52;
@@ -759,9 +903,10 @@ Le 31 mars de chaque année au plus tard, la Poste fournit à la PostCom un rapp
 - a. les zones desservies par un service à domicile;
 - b. l’évolution des services postaux relevant du service universel;
 - c. les envois postaux perdus et les réclamations concernant les services postaux relevant du service universel;
-- d.[^41] le nombre total de maisons visées aux art. 31, al. 2 et 2<sup>bis</sup>, et 83*a* qui ne bénéficient pas de la distribution à domicile.
+- d.[^58] le nombre total de maisons visées aux art. 31, al. 2 et 2<sup>bis</sup>, et 83*a* qui ne bénéficient pas de la distribution à domicile;
+- e.[^59] des indications sur les incidents concernant la sécurité et la protection des données.
 
-<sup>2</sup> Le 31 mars de chaque année au plus tard, la Poste fournit à la PostCom un rapport sur le respect des prescriptions relatives à la distribution des quotidiens en abonnement formulées à l’art. 31*a*. Lors de l’approbation de la méthode de mesure visée à l’art. 31*a*, al. 5, la PostCom détermine les informations qui doivent figurer dans le rapport. La Poste doit présenter le rapport pour la première fois pour l’année 2022.[^42]
+<sup>2</sup> Le 31 mars de chaque année au plus tard, la Poste fournit à la PostCom un rapport sur le respect des prescriptions relatives à la distribution des quotidiens en abonnement formulées à l’art. 31*a*. Lors de l’approbation de la méthode de mesure visée à l’art. 31*a*, al. 5, la PostCom détermine les informations qui doivent figurer dans le rapport. La Poste doit présenter le rapport pour la première fois pour l’année 2022.[^60]
 
 ###### Art. 61 Analyse des conditions de travail usuelles dans la branche et définition d’exigences minimales
 
@@ -809,7 +954,7 @@ Le 31 mars de chaque année au plus tard, la Poste fournit à l’OFCOM un rappo
 
 ###### Art. 65 Nomination
 
-<sup>1</sup> La PostCom nomme l’organe de conciliation pour une durée déterminée. Elle peut le faire en lançant un appel d’offres public. Celui-ci n’est pas soumis aux art. 32 à 39 de l’ordonnance du 11 décembre 1995 sur les marchés publics[^43].
+<sup>1</sup> La PostCom nomme l’organe de conciliation pour une durée déterminée. Elle peut le faire en lançant un appel d’offres public. Celui-ci n’est pas soumis aux art. 32 à 39 de l’ordonnance du 11 décembre 1995 sur les marchés publics[^61].
 
 <sup>2</sup> Elle approuve la nomination des personnes physiques responsables de l’organe de conciliation.
 
@@ -865,7 +1010,7 @@ Une requête en conciliation est recevable uniquement:
 
 <sup>1</sup> L’organe de conciliation peut traiter les données personnelles concernant les parties à un litige si cela est nécessaire à l’accomplissement de sa tâche. Il conserve ces données au maximum pendant cinq ans après la fin de la procédure de conciliation.
 
-<sup>2</sup> Les personnes chargées d’accomplir une tâche pour l’organe de conciliation sont tenues au secret de fonction au sens de l’art. 320 du code pénal[^44]. La PostCom est habilitée à délier la personne concernée du secret de fonction pour autant que le règlement du litige le requière.
+<sup>2</sup> Les personnes chargées d’accomplir une tâche pour l’organe de conciliation sont tenues au secret de fonction au sens de l’art. 320 du code pénal[^62]. La PostCom est habilitée à délier la personne concernée du secret de fonction pour autant que le règlement du litige le requière.
 
 <sup>3</sup> L’organe de conciliation peut publier ses propositions de conciliation de manière anonyme.
 
@@ -950,7 +1095,7 @@ La PostCom perçoit des émoluments pour son activité, notamment pour:
 
 <sup>3</sup> La PostCom édicte un règlement des émoluments sous réserve de l’approbation du DETEC. Les émoluments de traitement et de procédure visés à l’art. 71 y sont réglés.
 
-<sup>4</sup> L’ordonnance générale du 8 septembre 2004 sur les émoluments[^45] s’applique au demeurant.
+<sup>4</sup> L’ordonnance générale du 8 septembre 2004 sur les émoluments[^63] s’applique au demeurant.
 
 ###### Art. 78 Taxes de surveillance
 
@@ -970,7 +1115,7 @@ La PostCom perçoit des émoluments pour son activité, notamment pour:
 
 <sup>2</sup> En cas de contestation de la facture finale par les prestataires, la PostCom rend une décision.
 
-<sup>3</sup> L’échéance, le sursis et la prescription sont régis par les dispositions de l’ordonnance générale du 8 septembre 2004 sur les émoluments[^46].
+<sup>3</sup> L’échéance, le sursis et la prescription sont régis par les dispositions de l’ordonnance générale du 8 septembre 2004 sur les émoluments[^64].
 
 # Chapitre 9 Droit international
 
@@ -990,11 +1135,11 @@ L’abrogation et la modification du droit en vigueur sont réglées à l’anne
 
 ###### Art. 83 Dispositions transitoires
 
-<sup>1</sup> Les dispositions de la présente ordonnance s’appliquent à La Poste Suisse au sens de la loi du 30 avril 1997 sur l’organisation de la Poste[^47] jusqu’à la date du passage à la nouvelle forme juridique au sens de l’art. 13, al. 2, LOP.
+<sup>1</sup> Les dispositions de la présente ordonnance s’appliquent à La Poste Suisse au sens de la loi du 30 avril 1997 sur l’organisation de la Poste[^65] jusqu’à la date du passage à la nouvelle forme juridique au sens de l’art. 13, al. 2, LOP.
 
 <sup>2</sup> Les prestataires visés à l’art. 3, al. 1, ou 8, al. 1, de la présente ordonnance doivent s’annoncer auprès de la PostCom dans les deux mois suivant l’entrée en vigueur de la présente ordonnance. Il en va de même des prestataires qui sont titulaires d’une concession octroyée sous l’ancien droit ou qui se sont annoncés selon l’ancien droit.
 
-<sup>3</sup> Une demande d’annulation de la concession octroyée sur la base de l’art. 5 de la loi fédérale du 30 avril 1997 sur la poste[^48] doit être déposée auprès du DETEC dans les six mois suivant l’entrée en vigueur de la présente ordonnance. Le traitement de la demande est gratuit.
+<sup>3</sup> Une demande d’annulation de la concession octroyée sur la base de l’art. 5 de la loi fédérale du 30 avril 1997 sur la poste[^66] doit être déposée auprès du DETEC dans les six mois suivant l’entrée en vigueur de la présente ordonnance. Le traitement de la demande est gratuit.
 
 <sup>4</sup> Pour 2012, les demandes d’octroi d’un rabais sur la distribution des journaux et périodiques au sens de l’art. 36 sont examinées sur la base de l’ancien droit et des tarifs alors en vigueur.
 
@@ -1002,11 +1147,11 @@ L’abrogation et la modification du droit en vigueur sont réglées à l’anne
 
 <sup>6</sup> Dans les quinze mois suivant l’entrée en vigueur de la présente ordonnance, la PostCom institue un organe de conciliation ou délègue cette tâche à un tiers.
 
-###### Art. 83a[^49] Disposition transitoire relative à la modification du 18 septembre 2020
+###### Art. 83a[^67] Disposition transitoire relative à la modification du 18 septembre 2020
 
-Les solutions de remplacement visées à l’art. 31, al. 3, qui ont été adoptées en application de l’art. 31 de la version du 29 août 2012[^50] avant l’entrée en vigueur de la modification du 18 septembre 2020 de la présente ordonnance sont soumises à l’ancien droit en ce qui concerne l’obligation pour la Poste d’assurer la distribution à domicile.
+Les solutions de remplacement visées à l’art. 31, al. 3, qui ont été adoptées en application de l’art. 31 de la version du 29 août 2012[^68] avant l’entrée en vigueur de la modification du 18 septembre 2020 de la présente ordonnance sont soumises à l’ancien droit en ce qui concerne l’obligation pour la Poste d’assurer la distribution à domicile.
 
-###### Art. 83b[^51] Disposition transitoire relative à la modification du 13 octobre 2021
+###### Art. 83b[^69] Disposition transitoire relative à la modification du 13 octobre 2021
 
 Pour l’année 2020, aucun ayant droit ne doit remettre de déclaration au sens de l’art. 37, al. 3.
 
@@ -1042,66 +1187,84 @@ I
 
 Sont abrogées:
 
-- 1. l’ordonnance du 26 novembre 2003 sur la poste[^52];
-- 2. l’ordonnance du DETEC du 18 mars 1998 relative à l’ordonnance sur la poste[^53].
+- 1. l’ordonnance du 26 novembre 2003 sur la poste[^70];
+- 2. l’ordonnance du DETEC du 18 mars 1998 relative à l’ordonnance sur la poste[^71].
 
 II
 
 Les ordonnances mentionnées ci-après sont modifiées comme suit:
 
-…[^54]
+…[^72]
 
 [^1]: RS 783.0
 [^2]: RS 783.1
-[^3]: Erratum du 28 juil. 2015 (RO 2015 2521).
-[^4]: Erratum du 28 juil. 2015 (RO 2015 2521).
-[^5]: Erratum du 28 juil. 2015 (RO 2015 2521).
-[^6]: Nouvelle teneur selon le ch. I de l’O du 18 sept. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 4125).
-[^7]: Erratum du 28 juil. 2015 (RO 2015 2521).
-[^8]: Nouvelle teneur selon le ch. I de l’O du 18 sept. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 4125).
-[^9]: Nouvelle teneur selon le ch. I de l’O du 18 sept. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 4125).
-[^10]: Introduit par le ch. I de l’O du 18 sept. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 4125).
-[^11]: Nouvelle teneur selon le ch. I de l’O du 18 sept. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 4125).
-[^12]: Introduit par le ch. I de l’O du 18 sept. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 4125).
+[^3]: Introduite par le ch. I de l’O du 19 déc. 2025, en vigueur depuis le 1er avr. 2026 (RO 2026 3).
+[^4]: Introduite par le ch. I de l’O du 19 déc. 2025, en vigueur depuis le 1er avr. 2026 (RO 2026 3).
+[^5]: Introduite par le ch. I de l’O du 19 déc. 2025, en vigueur depuis le 1er avr. 2026 (RO 2026 3).
+[^6]: Introduite par le ch. I de l’O du 19 déc. 2025, en vigueur depuis le 1er avr. 2026 (RO 2026 3).
+[^7]: Introduite par le ch. I de l’O du 19 déc. 2025, en vigueur depuis le 1er avr. 2026 (RO 2026 3).
+[^8]: Introduite par le ch. I de l’O du 19 déc. 2025, en vigueur depuis le 1er avr. 2026 (RO 2026 3).
+[^9]: Introduite par le ch. I de l’O du 19 déc. 2025, en vigueur depuis le 1er avr. 2026 (RO 2026 3).
+[^10]: Erratum du 28 juil. 2015 (RO 2015 2521).
+[^11]: Erratum du 28 juil. 2015 (RO 2015 2521).
+[^12]: Erratum du 28 juil. 2015 (RO 2015 2521).
 [^13]: Nouvelle teneur selon le ch. I de l’O du 18 sept. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 4125).
-[^14]: Introduit par le ch. I de l’O du 18 sept. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 4125).
+[^14]: Erratum du 28 juil. 2015 (RO 2015 2521).
 [^15]: Nouvelle teneur selon le ch. I de l’O du 18 sept. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 4125).
-[^16]: Nouvelle teneur selon le ch. I de l’O du 18 sept. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 4125).
+[^16]: Introduite par le ch. I de l’O du 19 déc. 2025, en vigueur depuis le 1er avr. 2026 (RO 2026 3).
 [^17]: Nouvelle teneur selon le ch. I de l’O du 18 sept. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 4125).
-[^18]: RO 2012 5009
-[^19]: Introduit par le ch. I de l’O du 18 sept. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 4125).
+[^18]: Introduit par le ch. I de l’O du 18 sept. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 4125).
+[^19]: Nouvelle teneur selon le ch. I de l’O du 18 sept. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 4125).
 [^20]: Introduit par le ch. I de l’O du 18 sept. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 4125).
-[^21]: Nouvelle teneur selon le ch. I de l’O du 13 oct. 2021, en vigueur depuis le 1er déc. 2021 (RO 2021 620).
-[^22]: Nouvelle teneur selon le ch. I de l’O du 30 nov. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 4675).
-[^23]: Introduit par le ch. I de l’O du 30 nov. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 4675).
-[^24]: Introduit par le ch. I de l’O du 30 nov. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 4675).
-[^25]: Introduit par le ch. I de l’O du 30 nov. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 4675).
-[^26]: Nouvelle teneur selon le ch. I de l’O du 30 nov. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 4675).
-[^27]: Nouvelle teneur selon le ch. I de l’O du 30 nov. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 4675).
-[^28]: Nouvelle teneur selon le ch. I de l’O du 30 nov. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 4675).
+[^21]: Nouvelle teneur selon le ch. I de l’O du 18 sept. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 4125).
+[^22]: Introduit par le ch. I de l’O du 18 sept. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 4125).
+[^23]: Nouvelle teneur selon le ch. I de l’O du 18 sept. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 4125).
+[^24]: Nouvelle teneur selon le ch. I de l’O du 18 sept. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 4125).
+[^25]: Nouvelle teneur selon le ch. I de l’O du 18 sept. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 4125).
+[^26]: RO 2012 5009
+[^27]: Introduit par le ch. I de l’O du 18 sept. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 4125).
+[^28]: Introduit par le ch. I de l’O du 18 sept. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 4125).
 [^29]: Nouvelle teneur selon le ch. I de l’O du 13 oct. 2021, en vigueur depuis le 1er déc. 2021 (RO 2021 620).
-[^30]: Nouvelle teneur selon le ch. I de l’O du 13 oct. 2021, en vigueur depuis le 1er déc. 2021 (RO 2021 620).
-[^31]: RS 616.1
-[^32]: Introduit par le ch. I de l’O du 18 sept. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 4125).
-[^33]: Nouvelle teneur selon le ch. I de l’O du 30 nov. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 4675).
+[^30]: Nouvelle teneur selon le ch. I de l’O du 19 déc. 2025, en vigueur depuis le 1er avr. 2026 (RO 2026 3).
+[^31]: Nouvelle teneur selon le ch. I de l’O du 30 nov. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 4675).
+[^32]: Introduit par le ch. I de l’O du 30 nov. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 4675).
+[^33]: Introduit par le ch. I de l’O du 30 nov. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 4675).
 [^34]: Introduit par le ch. I de l’O du 30 nov. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 4675).
-[^35]: Introduit par le ch. I de l’O du 30 nov. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 4675).
-[^36]: Introduit par le ch. I de l’O du 30 nov. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 4675).
-[^37]: Nouvelle teneur selon le ch. I de l’O du 18 sept. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 4125).
-[^38]: Weighted Average Cost of Capital
-[^39]: Nouvelle teneur selon le ch. I de l’O du 18 sept. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 4125).
-[^40]: RS 221.302
-[^41]: Nouvelle teneur selon le ch. I de l’O du 18 sept. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 4125).
-[^42]: Introduit par le ch. I de l’O du 18 sept. 2020 (RO 2020 4125). Nouvelle teneur selon le ch. I de l’O du 13 oct. 2021, en vigueur depuis le 1er déc. 2021 (RO 2021 620).
-[^43]: RS 172.056.11
-[^44]: RS 311.0
-[^45]: RS 172.041.1
-[^46]: RS 172.041.1
-[^47]: [RO 1997 2465, 2000 2355 annexe ch. 22, 2001 707 art. 31 ch. 3, 2003 3385, 2007 4703]. RO 2012 5043 annexe ch. I.
-[^48]: [RO 1997 2452, 2003 4297]
-[^49]: Introduit par le ch. I de l’O du 18 sept. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 4125).
-[^50]: RO 2012 5009
-[^51]: Introduit par le ch. I de l’O du 13 oct. 2021, en vigueur depuis le 1er déc. 2021 (RO 2021 620).
-[^52]: [RO 2003 4753, 2006 3 4705 ch. II 78, 2007 5649, 2009 1665, 2011 5227 ch. I 7.1]
-[^53]: [RO 1998 1609]
-[^54]: Les mod. peuvent être consultées au RO 2012 5009
+[^35]: Nouvelle teneur selon le ch. I de l’O du 30 nov. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 4675).
+[^36]: Nouvelle teneur selon le ch. I de l’O du 30 nov. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 4675).
+[^37]: Nouvelle teneur selon le ch. I de l’O du 30 nov. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 4675).
+[^38]: Introduite par le ch. I de l’O du 19 déc. 2025, en vigueur depuis le 1er avr. 2026 (RO 2026 3).
+[^39]: RS 272.1
+[^40]: RS 943.03
+[^41]: RS 780.11
+[^42]: RS 172.041.1
+[^43]: Nouvelle teneur selon le ch. I de l’O du 13 oct. 2021, en vigueur depuis le 1er déc. 2021 (RO 2021 620).
+[^44]: Nouvelle teneur selon le ch. I de l’O du 13 oct. 2021, en vigueur depuis le 1er déc. 2021 (RO 2021 620).
+[^45]: RS 616.1
+[^46]: Introduit par le ch. I de l’O du 18 sept. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 4125).
+[^47]: Nouvelle teneur selon le ch. I de l’O du 30 nov. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 4675).
+[^48]: Introduit par le ch. I de l’O du 30 nov. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 4675).
+[^49]: Introduit par le ch. I de l’O du 19 déc. 2025, en vigueur depuis le 1er avr. 2026 (RO 2026 3).
+[^50]: Introduit par le ch. I de l’O du 30 nov. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 4675).
+[^51]: Introduit par le ch. I de l’O du 30 nov. 2018, en vigueur depuis le 1er janv. 2019 (RO 2018 4675).
+[^52]: Nouvelle teneur selon le ch. I de l’O du 18 sept. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 4125).
+[^53]: Nouvelle teneur selon le ch. I de l’O du 19 déc. 2025, en vigueur depuis le 1er avr. 2026 (RO 2026 3).
+[^54]: Introduit par le ch. I de l’O du 19 déc. 2025, en vigueur depuis le 1er avr. 2026 (RO 2026 3).
+[^55]: Weighted Average Cost of Capital
+[^56]: Nouvelle teneur selon le ch. I de l’O du 18 sept. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 4125).
+[^57]: RS 221.302
+[^58]: Nouvelle teneur selon le ch. I de l’O du 18 sept. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 4125).
+[^59]: Introduite par le ch. I de l’O du 19 déc. 2025, en vigueur depuis le 1er avr. 2026 (RO 2026 3).
+[^60]: Introduit par le ch. I de l’O du 18 sept. 2020 (RO 2020 4125). Nouvelle teneur selon le ch. I de l’O du 13 oct. 2021, en vigueur depuis le 1er déc. 2021 (RO 2021 620).
+[^61]: RS 172.056.11
+[^62]: RS 311.0
+[^63]: RS 172.041.1
+[^64]: RS 172.041.1
+[^65]: [RO 1997 2465, 2000 2355 annexe ch. 22, 2001 707 art. 31 ch. 3, 2003 3385, 2007 4703]. RO 2012 5043 annexe ch. I.
+[^66]: [RO 1997 2452, 2003 4297]
+[^67]: Introduit par le ch. I de l’O du 18 sept. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 4125).
+[^68]: RO 2012 5009
+[^69]: Introduit par le ch. I de l’O du 13 oct. 2021, en vigueur depuis le 1er déc. 2021 (RO 2021 620).
+[^70]: [RO 2003 4753, 2006 3 4705 ch. II 78, 2007 5649, 2009 1665, 2011 5227 ch. I 7.1]
+[^71]: [RO 1998 1609]
+[^72]: Les mod. peuvent être consultées au RO 2012 5009
