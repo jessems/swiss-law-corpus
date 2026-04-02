@@ -4,8 +4,8 @@ sr: "0.142.113.602"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/73"
 title: "Abkommen vom 13. September 2013 zwischen der Schweiz und Georgien über die Erleichterung der Visaerteilung"
 lang: "de"
-version: "2014-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/73/20140101/de/xml/fedlex-data-admin-ch-eli-cc-2014-73-20140101-de-xml-2.xml"
+version: "2026-04-03"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/73/20260403/de/xml/fedlex-data-admin-ch-eli-cc-2014-73-20260403-de-xml.xml"
 format: "akn"
 ---
 
@@ -17,11 +17,11 @@ Originaltext
 
 Abkommen<br>zwischen der Schweiz und Georgien über die Erleichterung der Visaerteilung
 
-Abgeschlossen am 13. September 2013<br>In Kraft getreten durch Notenaustausch am 1. Januar 2014
+Abgeschlossen am 13. September 2013 <br>In Kraft getreten durch Notenaustausch am 1. Januar 2014
 
-(Stand am 1. Januar 2014)
+(Stand am 3. April 2026)
 
-Die Schweiz,<br>und<br>Georgien
+Die Schweiz, <br>und <br>Georgien
 
 nachstehend «Parteien» genannt,
 
@@ -37,7 +37,7 @@ in der Erkenntnis, dass Visaerleichterungen nicht zu illegaler Migration führen
 
 unter Berücksichtigung des Abkommens zwischen der Europäischen Union, der Europäischen Gemeinschaft und der Schweizerischen Eidgenossenschaft über die Assoziierung der Schweizerischen Eidgenossenschaft bei der Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstands, unterzeichnet am 26. Oktober 2004[^1],
 
-unter Berücksichtigung des Abkommens zwischen Georgien und der Europäischen Union über die Erleichterung der Visaerteilung, das am 17. Juni 2010 unterzeichnet <br>
+unter Berücksichtigung des Abkommens zwischen Georgien und der Europäischen Union über die Erleichterung der Visaerteilung, das am 17. Juni 2010 unterzeichnet,
 
 und am 1. März 2011 in Kraft getreten ist, sowie der gemeinsamen Erklärung zu der Schweiz, Island, Liechtenstein und Norwegen im Anhang zu diesem Abkommen,
 
@@ -75,7 +75,7 @@ Für folgende Kategorien von Staatsangehörigen Georgiens genügen die nachstehe
 - (a)
   für Nahe Verwandte – Ehepartner, Kinder (auch Adoptivkinder), Eltern (auch Vormunde), Grosseltern und Enkelkinder –, die Staatsangehörige Georgiens besuchen, die sich rechtmässig im Hoheitsgebiet der Schweiz aufhalten:
   - – eine schriftliche Einladung der Gastgeberin bzw. des Gastgebers;
-- (b)
+- (b)[^2]
   für Mitglieder offizieller Delegationen, die aufgrund einer an Georgien gerichteten offiziellen Einladung an Treffen, Beratungen, Verhandlungen oder Austauschprogrammen sowie an Veranstaltungen, die von zwischenstaatlichen Organisationen im Hoheitsgebiet der Schweiz durchgeführt werden, teilnehmen:
   - – ein von einer georgischen Behörde ausgefertigtes Schreiben, das bestätigt, dass die antragstellende Person Mitglied ihrer Delegation ist, die zur Teilnahme an einer oben genannten Veranstaltung in die Schweiz reist, mit einer Kopie der offiziellen Einladung;
 - (c)
@@ -132,14 +132,14 @@ Die in Absatz 1 des vorliegenden Artikels genannten schriftlichen Einladungen m�
 Die diplomatischen Missionen und die konsularischen Vertretungen der Schweiz stellen den folgenden Kategorien von Staatsangehörigen Georgiens Mehrfachvisa mit einer Gültigkeitsdauer von bis zu fünf Jahren aus:
 
 - (a) Ehepartnern, Kindern (auch Adoptivkindern) unter 21 Jahren oder mit Unterhaltsanspruch und Eltern, die Staatsangehörige Georgiens besuchen, die sich rechtmässig im Hoheitsgebiet der Schweizerischen Eidgenossenschaft aufhalten, mit einer Gültigkeit, die auf die Gültigkeitsdauer der Aufenthaltsbewilligung dieser Staatsangehörigen begrenzt ist;
-- (b) Mitgliedern von nationalen und regionalen Regierungen, von Verfassungsgerichten und obersten Gerichten zur Ausübung ihrer Amtsaufgaben und mit einer auf ihre Amtszeit begrenzten Gültigkeit, wenn die Amtszeit weniger als fünf Jahre dauert;
-- (c) ständigen Mitgliedern offizieller Delegationen, die aufgrund von an Georgien gerichteten offiziellen Einladungen regelmässig an Treffen, Beratungen, Verhandlungen oder Austauschprogrammen sowie an Veranstaltungen, die von zwischenstaatlichen Organisationen im Hoheitsgebiet der Schweiz durchgeführt werden, teilnehmen.
+- (b)[^3] Mitgliedern von nationalen und regionalen Regierungen, von Verfassungsgerichten und obersten Gerichten zur Ausübung ihrer Amtsaufgaben und mit einer auf ihre Amtszeit begrenzten Gültigkeit, wenn die Amtszeit weniger als fünf Jahre dauert;
+- (c)[^4] ständigen Mitgliedern offizieller Delegationen, die aufgrund von an Georgien gerichteten offiziellen Einladungen regelmässig an Treffen, Beratungen, Verhandlungen oder Austauschprogrammen sowie an Veranstaltungen, die von zwischenstaatlichen Organisationen im Hoheitsgebiet der Schweiz durchgeführt werden, teilnehmen.
 
 <sup>2.</sup>
 
 Die diplomatischen Missionen und die konsularischen Vertretungen der Schweiz stellen den folgenden Kategorien von Staatsangehörigen Georgiens Mehrfachvisa mit einer Gültigkeitsdauer von bis zu einem Jahr aus, wenn diese im vorangehenden Jahr mindestens ein Visum erhalten und dieses gemäss den in der Schweiz oder in einem der Schengen-Mitgliedstaaten geltenden nationalen Einreise- und Aufenthaltsbestimmungen verwendet haben und wenn Gründe für die Beantragung eines Mehrfachvisums vorliegen:
 
-- (a) Mitgliedern offizieller Delegationen, die aufgrund von offiziellen Einladungen regelmässig an Treffen, Beratungen, Verhandlungen oder Austauschprogrammen sowie an Veranstaltungen, die von zwischenstaatlichen Organisationen im Hoheitsgebiet der Schweiz durchgeführt werden, teilnehmen;
+- (a)[^5] Mitgliedern offizieller Delegationen, die aufgrund von offiziellen Einladungen regelmässig an Treffen, Beratungen, Verhandlungen oder Austauschprogrammen sowie an Veranstaltungen, die von zwischenstaatlichen Organisationen im Hoheitsgebiet der Schweiz durchgeführt werden, teilnehmen;
 - (b) Vertretern zivilgesellschaftlicher Organisationen, die regelmässig zu Kursen, Seminaren oder Konferenzen in die Schweiz reisen, auch im Rahmen von Austauschprogrammen;
 - (c) Angehörigen der freien Berufe, die an internationalen Ausstellungen, Konferenzen, Symposien, Seminaren oder ähnlichen Veranstaltungen teilnehmen und regelmässig in die Schweiz reisen;
 - (d) Personen, die an wissenschaftlichen, kulturellen und künstlerischen Aktivitäten, inklusive Hochschul- und anderen Austauschprogrammen, teilnehmen und regelmässig in die Schweiz reisen;
@@ -200,7 +200,7 @@ Staatsangehörige der Schweiz und Georgiens, die ihre Identitätsausweise verlor
 
 Die Gültigkeitsdauer eines einem Staatsangehörigen Georgiens erteilten Visums und/oder die Aufenthaltsdauer wird verlängert, wenn die zuständige Behörde der Schweiz der Ansicht ist, dass ein Visuminhaber das Vorliegen höherer Gewalt oder humanitärer Gründe belegt hat, aufgrund deren er daran gehindert ist, das Hoheitsgebiet der Schweiz vor Ablauf der Gültigkeitsdauer des Visums bzw. vor Ablauf der zulässigen Aufenthaltsdauer zu verlassen. Diese Verlängerungen erfolgen unentgeltlich.
 
-###### Art. 10 Diplomatenpässe
+###### Art. 10[^6] Diplomatenpässe
 
 <sup>1.</sup> Staatsangehörige Georgiens, die im Besitz eines gültigen Diplomatenpasses sind, können ohne Visum in das Hoheitsgebiet der Schweiz einreisen, aus diesem ausreisen und durch dieses durchreisen.
 
@@ -236,8 +236,12 @@ Dieses Abkommen hat ab seinem Inkrafttreten Vorrang vor den Bestimmungen bilater
 
 Geschehen zu Neuenburg am 13. September 2013 in je zwei Urschriften in deutscher, georgischer und englischer Sprache, wobei alle Texte gleichermassen authentisch sind. Für die Auslegung dieses Abkommens wird der englische Text verwendet.
 
-| Für die Schweiz: | Für Georgien: |
+| Für die Schweiz: Didier Burkhalter | Für Georgien: Maïa Panjikidze |
 |---|---|
-| Didier Burkhalter | Maïa Panjikidze |
 
 [^1]: SR 0.362.31
+[^2]: Suspendiert durch diplomatische Note des BR vom 1. April 2026, in Kraft seit 3. April 2026 um 12.00 Uhr (AS 2026 140).
+[^3]: Suspendiert durch diplomatische Note des BR vom 1. April 2026, in Kraft seit 3. April 2026 um 12.00 Uhr (AS 2026 140).
+[^4]: Suspendiert durch diplomatische Note des BR vom 1. April 2026, in Kraft seit 3. April 2026 um 12.00 Uhr (AS 2026 140).
+[^5]: Suspendiert durch diplomatische Note des BR vom 1. April 2026, in Kraft seit 3. April 2026 um 12.00 Uhr (AS 2026 140).
+[^6]: Suspendiert durch diplomatische Note des BR vom 1. April 2026, in Kraft seit 3. April 2026 um 12.00 Uhr (AS 2026 140).

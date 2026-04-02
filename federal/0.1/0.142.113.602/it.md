@@ -4,16 +4,16 @@ sr: "0.142.113.602"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/73"
 title: "Accordo del 13 settembre 2013 tra la Svizzera e la Georgia di facilitazione del rilascio dei visti"
 lang: "it"
-version: "2014-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/73/20140101/it/xml/fedlex-data-admin-ch-eli-cc-2014-73-20140101-it-xml-2.xml"
+version: "2026-04-03"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/73/20260403/it/xml/fedlex-data-admin-ch-eli-cc-2014-73-20260403-it-xml.xml"
 format: "akn"
 ---
 
 0.142.113.602
 
-RU **2014**439
+<sup></sup>RU **2014**439
 
-Traduzione*[^1]*
+Traduzione
 
 Accordo<br>tra la Svizzera e la Georgia di facilitazione <br>del rilascio dei visti
 
@@ -21,7 +21,7 @@ Concluso il 13 settembre 2013
 
 Entrato in vigore mediante scambio di note il 1° gennaio 2014
 
-(Stato 1° gennaio 2014)
+(Stato 3 aprile 2026)
 
 La Svizzera<br>e<br>la Georgia,
 
@@ -37,7 +37,7 @@ riconoscendo che se la Georgia reintroduce l’obbligo del visto per i cittadini
 
 riconoscendo che la facilitazione in materia di visti non deve agevolare la migrazione clandestina e prestando particolare attenzione alla sicurezza e alla riammissione;
 
-tenendo conto dell’Accordo del 26 ottobre 2004[^2] tra la Confederazione Svizzera, l’Unione europea e la Comunità europea, riguardante l’associazione della Svizzera all’attuazione, all’applicazione e allo sviluppo dell’acquis di Schengen;
+tenendo conto dell’Accordo del 26 ottobre 2004[^1] tra la Confederazione Svizzera, l’Unione europea e la Comunità europea, riguardante l’associazione della Svizzera all’attuazione, all’applicazione e allo sviluppo dell’acquis di Schengen;
 
 tenendo conto dell’Accordo del 17 giugno 2010 tra l’Unione europea e la Georgia di facilitazione del rilascio dei visti, entrato in vigore il 1° marzo 2011, e della Dichiarazione comune relativa alla Svizzera, all’Islanda, al Liechtenstein e alla Norvegia allegata al predetto Accordo,
 
@@ -75,7 +75,7 @@ Per le seguenti categorie di cittadini georgiani, i documenti di seguito indicat
 - (a)
   parenti stretti – coniugi, figli (anche adottivi), genitori (anche tutori), nonni e nipoti – in visita a cittadini della Georgia regolarmente soggiornanti nel territorio della Svizzera:
   - – una richiesta scritta della persona ospitante;
-- (b)
+- (b)[^2]
   membri di delegazioni ufficiali che, su invito ufficiale alla Georgia, partecipano a riunioni, consultazioni, negoziati o programmi di scambio, o a eventi organizzati nel territorio della Svizzera da organizzazioni intergovernative:
   - – una lettera rilasciata da un’autorità georgiana attestante che il richiedente è membro di una sua delegazione in viaggio nel territorio della Svizzera per partecipare ai suddetti eventi, corredata di una copia dell’invito ufficiale;
 - (c)
@@ -132,14 +132,14 @@ La richiesta scritta di cui al paragrafo 1 di questo articolo deve indicare:
 Le missioni diplomatiche e le rappresentanze consolari della Svizzera rilasciano visti per più entrate validi fino a cinque anni alle seguenti categorie di cittadini georgiani:
 
 - (a) coniugi, figli (anche adottivi) di età inferiore a 21 anni o a carico e genitori in visita a cittadini della Georgia regolarmente soggiornanti nel territorio della Svizzera, con validità limitata alla validità dell’autorizzazione di soggiorno regolare di tali cittadini;
-- (b) membri dei Governi nazionali e regionali, delle Corti costituzionali e delle Corti supreme nell’esercizio delle loro funzioni, con validità limitata alla durata dell’incarico, se inferiore a cinque anni;
-- (c) membri permanenti di delegazioni ufficiali che, su invito ufficiale rivolto alla Georgia, devono partecipare periodicamente a riunioni, consultazioni, negoziati o programmi di scambio ovvero a eventi organizzati nel territorio della Svizzera da organizzazioni intergovernative.
+- (b)[^3] membri dei Governi nazionali e regionali, delle Corti costituzionali e delle Corti supreme nell’esercizio delle loro funzioni, con validità limitata alla durata dell’incarico, se inferiore a cinque anni;
+- (c)[^4] membri permanenti di delegazioni ufficiali che, su invito ufficiale rivolto alla Georgia, devono partecipare periodicamente a riunioni, consultazioni, negoziati o programmi di scambio ovvero a eventi organizzati nel territorio della Svizzera da organizzazioni intergovernative.
 
 <sup>2.</sup>
 
 Le missioni diplomatiche e le rappresentanze consolari della Svizzera rilasciano visti per più entrate validi fino a un anno alle seguenti categorie di cittadini georgiani, a condizione che nell’anno precedente tali persone abbiano ottenuto almeno un visto e l’abbiano usato conformemente alle disposizioni nazionali in materia d’entrata e di soggiorno vigenti in Svizzera o in un altro Stato Schengen, e che sussistano motivi per richiedere un visto per più entrate:
 
-- (a) membri di delegazioni ufficiali che, su invito ufficiale, partecipano periodicamente a riunioni, consultazioni, negoziati o programmi di scambio ovvero a eventi organizzati nel territorio della Svizzera da organizzazioni intergovernative;
+- (a)[^5] membri di delegazioni ufficiali che, su invito ufficiale, partecipano periodicamente a riunioni, consultazioni, negoziati o programmi di scambio ovvero a eventi organizzati nel territorio della Svizzera da organizzazioni intergovernative;
 - (b) rappresentanti di organizzazioni della società civile che si recano periodicamente in Svizzera per partecipare a corsi, seminari, conferenze, anche nel quadro di programmi di scambio;
 - (c) liberi professionisti partecipanti a fiere, conferenze, convegni, seminari internazionali o altri eventi analoghi, che si recano periodicamente in Svizzera;
 - (d) persone partecipanti ad attività scientifiche, culturali e artistiche, inclusi i programmi di scambio universitario o di altro tipo, le quali si recano regolarmente in Svizzera;
@@ -200,7 +200,7 @@ I cittadini della Svizzera e della Georgia che abbiano smarrito o a cui siano st
 
 Il periodo di validità e/o la durata del soggiorno previsti da un visto rilasciato a un cittadino della Georgia sono prorogati qualora l’autorità competente svizzera ritenga che il titolare del visto abbia dimostrato l’esistenza di motivi di forza maggiore o di natura umanitaria che gli impediscono di lasciare il territorio della Svizzera prima della scadenza del periodo di validità del visto o della durata del soggiorno da esso autorizzato. Tale proroga è concessa a titolo gratuito.
 
-###### Art. 10 Passaporti diplomatici
+###### Art. 10[^6] Passaporti diplomatici
 
 <sup>1.</sup> I cittadini della Georgia titolari di un passaporto diplomatico valido possono entrare nel territorio della Svizzera, uscirne e transitarvi senza visto.
 
@@ -236,9 +236,12 @@ Sin dall’entrata in vigore del presente Accordo, le disposizioni ivi contenute
 
 Fatto a Neuchâtel il 13 settembre 2013 in duplice esemplare in lingua tedesca, georgiana e inglese, ciascun testo facente ugualmente fede. Per l’interpretazione del presente Accordo è utilizzato il testo inglese.
 
-| Per la Svizzera: | Per la Georgia: |
+| Per la Svizzera: Didier Burkhalter | Per la Georgia: Maïa Panjikidze |
 |---|---|
-| Didier Burkhalter | Maïa Panjikidze |
 
-[^1]: Il testo originale tedesco è pubblicato sotto lo stesso numero nell’ediz. ted. della presente Raccolta.
-[^2]: RS 0.362.31
+[^1]: RS 0.362.31
+[^2]: Sospesa dalla nota diplomatica del CF del 1° apr. 2026, in vigore dal 3 apr. 2026 alle ore 12.00 (RU 2026 140).
+[^3]: Sospesa dalla nota diplomatica del CF del 1° apr. 2026, in vigore dal 3 apr. 2026 alle ore 12.00 (RU 2026 140).
+[^4]: Sospesa dalla nota diplomatica del CF del 1° apr. 2026, in vigore dal 3 apr. 2026 alle ore 12.00 (RU 2026 140).
+[^5]: Sospesa dalla nota diplomatica del CF del 1° apr. 2026, in vigore dal 3 apr. 2026 alle ore 12.00 (RU 2026 140).
+[^6]: Sospeso dalla nota diplomatica del CF del 1° apr. 2026, in vigore dal 3 apr. 2026 alle ore 12.00 (RU 2026 140).
