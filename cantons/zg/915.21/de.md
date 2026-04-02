@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "915.21"
 title: "Vollziehungsverordnung zum Gesetz über Standortentwicklung"
 lang: "de"
-version: "2026-02-27"
-source: "https://bgs.zg.ch/api/de/texts_of_law/915.21/versions/2988/show_as_json"
+version: "2026-04-03"
+source: "https://bgs.zg.ch/api/de/texts_of_law/915.21/versions/2994/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/35294"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Vollziehungsverordnung zum Gesetz über Standortentwicklung
 
 (Standortentwicklungsverordnung; SEVO)
 
-Vom 9. Dezember 2025 (Stand 27. Februar 2026)
+Vom 9. Dezember 2025 (Stand 3. April 2026)
 
 Der Regierungsrat des Kantons Zug,
 
@@ -35,7 +35,10 @@ beschliesst:
 
 ###### § 2 Förderungsberechtigte Unternehmen
 
-<sup>1</sup> Förderberechtigt sind persönlich und wirtschaftlich zugehörige juristische Personen nach §§ 51 und 52 Steuergesetz[^2], sofern die Voraussetzungen der beantragten Förderinstrumente nach §§ 3 ff. erfüllt sind.
+<sup>1</sup> Förderberechtigt sind, sofern die Voraussetzungen der beantragten Förderinstrumente nach §§ 3 ff. erfüllt sind: \*
+
+- a) \* juristische Personen, die dem Kanton Zug nach § 51 und § 52 Steuergesetz[^2] persönlich oder wirtschaftlich zugehörig sind;
+- b) \* natürliche Personen, die eine selbstständige Erwerbstätigkeit nach § 17 Steuergesetz[^3] ausüben und dem Kanton Zug nach § 3 und § 4 Steuergesetz[^4] persönlich oder wirtschaftlich zugehörig sind.
 
 <sup>2</sup> Gesuche von Unternehmen in Liquidation oder mit substanziellen Zahlungsausständen können abgelehnt werden. \*
 
@@ -43,7 +46,7 @@ beschliesst:
 
 ###### § 3 Geförderte Tätigkeiten
 
-<sup>1</sup> In den Jahren 2026 bis 2028 werden Unternehmen gefördert, welche die Intensität der vorgelagerten Treibhausgasemissionen (Scope 3 Kategorie 1 «Gekaufte Waren und Dienstleistungen» gemäss GHG-Protokoll[^3] oder ISO 14064) reduzieren. \*
+<sup>1</sup> In den Jahren 2026 bis 2028 werden Unternehmen gefördert, welche die Intensität der vorgelagerten Treibhausgasemissionen (Scope 3 Kategorie 1 «Gekaufte Waren und Dienstleistungen» gemäss GHG-Protokoll[^5] oder ISO 14064) reduzieren. \*
 
 <sup>2</sup> Die Förderung erfolgt durch wirkungsorientierte Beiträge, um überobligatorische Nachhaltigkeitsziele zu erreichen.
 
@@ -56,7 +59,7 @@ beschliesst:
 - c) \* dafür keine Offsets oder ähnliche Instrumente eingesetzt worden sind; und
 - d) \* das Unternehmen im Geschäftsjahr im Kanton Zug einen Personalaufwand von mindestens 1,5 Millionen Franken hatte.
 
-<sup>2</sup> Der Nachweis gemäss Abs. 1 erfolgt anhand von branchenüblichen Wirkungskennzahlen auf der Basis der geprüften nichtfinanziellen Berichterstattung oder eines geprüften Treibhausgasinventars. Die branchenüblichen Wirkungskennzahlen müssen zudem von einem staatlich beaufsichtigten Revisionsunternehmen[^4] geprüft worden sein. \*
+<sup>2</sup> Der Nachweis gemäss Abs. 1 erfolgt anhand von branchenüblichen Wirkungskennzahlen auf der Basis der geprüften nichtfinanziellen Berichterstattung oder eines geprüften Treibhausgasinventars. Die branchenüblichen Wirkungskennzahlen müssen zudem von einem staatlich beaufsichtigten Revisionsunternehmen[^6] geprüft worden sein. \*
 
 ###### § 5 Berechnung des wirkungsorientierten Förderbeitrags
 
@@ -106,11 +109,11 @@ beschliesst:
 
 ###### § 10 Maximalfördergrenze
 
-<sup>1</sup> Soweit die Summe der von der Vollzugsstelle ermittelten individuellen jährlichen Förderbeiträge die zur Verfügung stehenden finanziellen Mittel gemäss § 2 Abs. 1 und 2 GSE[^5] übersteigt, erfolgt eine anteilige Kürzung aller Förderbeiträge.
+<sup>1</sup> Soweit die Summe der von der Vollzugsstelle ermittelten individuellen jährlichen Förderbeiträge die zur Verfügung stehenden finanziellen Mittel gemäss § 2 Abs. 1 und 2 GSE[^7] übersteigt, erfolgt eine anteilige Kürzung aller Förderbeiträge.
 
 <sup>2</sup> Sinkt der individuelle jährliche Förderbeitrag aufgrund der anteiligen Kürzung gemäss Abs. 1 unter die in § 9 Abs. 1 vorgesehene Mindestgrenze, wird der Förderbeitrag im gekürzten Umfang trotzdem gewährt.
 
-<sup>3</sup> Der Regierungsrat legt den allgemein gültigen Höchstbetrag des jährlichen Förderbeitrags pro gesuchstellendes Unternehmen oder pro gesuchstellende Unternehmensgruppe unter Berücksichtigung der verfügbaren Mittel gemäss § 2 Abs. 1 und 2 GSE[^6], der Gesuchslage und der internationalen Entwicklungen auf Antrag der Finanzdirektion fest.
+<sup>3</sup> Der Regierungsrat legt den allgemein gültigen Höchstbetrag des jährlichen Förderbeitrags pro gesuchstellendes Unternehmen oder pro gesuchstellende Unternehmensgruppe unter Berücksichtigung der verfügbaren Mittel gemäss § 2 Abs. 1 und 2 GSE[^8], der Gesuchslage und der internationalen Entwicklungen auf Antrag der Finanzdirektion fest.
 
 # 5. Verfahren und Auszahlung
 
@@ -132,7 +135,7 @@ beschliesst:
 
 <sup>4</sup> Zum Zeitpunkt der Einreichung des Fördergesuchs muss das gesuchstellende Unternehmen die Voraussetzung der Zugehörigkeit gemäss § 2 Abs. 1 erfüllen.
 
-<sup>5</sup> Den Gesuchen ist die ordentlich geprüfte Jahresrechnung inklusive dazugehörigem Bericht der Revisionsstelle beizulegen. \*
+<sup>5</sup> Den Gesuchen ist die ordentlich geprüfte Jahresrechnung inklusive dazugehörigem Bericht der Revisionsstelle beizulegen. Bei natürlichen Personen und Personengesellschaften tritt an die Stelle der ordentlich geprüften Jahresrechnung eine Abschlussprüfung gemäss Prüfungsstandard ISA-CH 700 durch einen bei der Eidgenössischen Revisionsaufsichtsbehörde (RAB) zugelassenen Revisionsexperten. \*
 
 <sup>6</sup> Entscheide können elektronisch über die elektronische Plattform oder schriftlich per Post zugestellt werden.
 
@@ -158,12 +161,19 @@ GS 2025/061
 | 24.02.2026 | 27.02.2026 | § 5 Abs. 1 | geändert | GS 2026/012 |
 | 24.02.2026 | 27.02.2026 | § 11 Abs. 3 | geändert | GS 2026/012 |
 | 24.02.2026 | 27.02.2026 | § 11 Abs. 5 | geändert | GS 2026/012 |
+| 31.03.2026 | 03.04.2026 | § 2 Abs. 1 | geändert | GS 2026/016 |
+| 31.03.2026 | 03.04.2026 | § 2 Abs. 1, a) | eingefügt | GS 2026/016 |
+| 31.03.2026 | 03.04.2026 | § 2 Abs. 1, b) | eingefügt | GS 2026/016 |
+| 31.03.2026 | 03.04.2026 | § 11 Abs. 5 | geändert | GS 2026/016 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 09.12.2025 | 01.01.2026 | Erstfassung | GS 2025/061 |
+| § 2 Abs. 1 | 31.03.2026 | 03.04.2026 | geändert | GS 2026/016 |
+| § 2 Abs. 1, a) | 31.03.2026 | 03.04.2026 | eingefügt | GS 2026/016 |
+| § 2 Abs. 1, b) | 31.03.2026 | 03.04.2026 | eingefügt | GS 2026/016 |
 | § 2 Abs. 2 | 24.02.2026 | 27.02.2026 | eingefügt | GS 2026/012 |
 | § 3 Abs. 1 | 24.02.2026 | 27.02.2026 | geändert | GS 2026/012 |
 | § 4 Abs. 1, b) | 24.02.2026 | 27.02.2026 | geändert | GS 2026/012 |
@@ -173,10 +183,13 @@ GS 2025/061
 | § 5 Abs. 1 | 24.02.2026 | 27.02.2026 | geändert | GS 2026/012 |
 | § 11 Abs. 3 | 24.02.2026 | 27.02.2026 | geändert | GS 2026/012 |
 | § 11 Abs. 5 | 24.02.2026 | 27.02.2026 | geändert | GS 2026/012 |
+| § 11 Abs. 5 | 31.03.2026 | 03.04.2026 | geändert | GS 2026/016 |
 
 [^1]: BGS 915.2
 [^2]: BGS 632.1
-[^3]: Greenhouse Gas Protokoll; https://ghgprotocol.org/
-[^4]: Eidgenössische Revisionsaufsichtsbehörde (RAB); https://www.rab-asr.ch/#/publicregister/
-[^5]: BGS 915.2
-[^6]: BGS 915.2
+[^3]: BGS 632.1
+[^4]: BGS 632.1
+[^5]: Greenhouse Gas Protokoll; https://ghgprotocol.org/
+[^6]: Eidgenössische Revisionsaufsichtsbehörde (RAB); https://www.rab-asr.ch/#/publicregister/
+[^7]: BGS 915.2
+[^8]: BGS 915.2
