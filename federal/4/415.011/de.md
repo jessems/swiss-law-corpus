@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2012/462"
 title: "Verordnung des VBS vom 25. Mai 2012 über Sportförderungsprogramme und -projekte (VSpoFöP)"
 short: "VSpoFöP"
 lang: "de"
-version: "2026-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/462/20260101/de/xml/fedlex-data-admin-ch-eli-cc-2012-462-20260101-de-xml.xml"
+version: "2026-04-07"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/462/20260407/de/xml/fedlex-data-admin-ch-eli-cc-2012-462-20260407-de-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung des VBS<br>über Sportförderungsprogramme und -projekte
 
 (VSpoFöP)
 
-vom 25. Mai 2012 (Stand am 1. Januar 2026)
+vom 25. Mai 2012 (Stand am 7. April 2026)
 
 Das Eidgenössische Departement für Verteidigung, Bevölkerungsschutz und Sport (VBS),
 
@@ -800,7 +800,7 @@ Anhang 2
 
 ## B. Spezielle Bestimmungen für die Nutzergruppe 5
 
-- 1. In allen Aktivitäten von Sportarten nach Buchstabe A Ziffer 1 und 2 darf die Gruppengrösse von 24 Teilnehmerinnen und Teilnehmern pro Leiterin oder Leiter nicht überschritten werden. Ab 25 Teilnehmerinnen und Teilnehmern muss jeweils für 12 weitere Teilnehmerinnen und Teilnehmer eine zusätzliche zur Leitung berechtigte Person eingesetzt werden.
+- 1. In allen Aktivitäten von Sportarten nach Buchstabe A Ziffer 1 und 2 darf die Gruppengrösse von 24 Teilnehmerinnen und Teilnehmern pro Leiterin oder Leiter nicht überschritten werden. Ab 25 Teilnehmerinnen und Teilnehmern muss jeweils für 24 weitere Teilnehmerinnen und Teilnehmer eine zusätzliche zur Leitung berechtigte Person eingesetzt werden.
 - 2. In allen Aktivitäten von Sportarten nach Buchstabe A Ziffer 3 sowie für Armbrust, Artistic Swimming, Bogenschiessen, Gewehr, Pistole, Rettungsschwimmen, Schwimmen, Triathlon, Wasserball und Wasserspringen gelten die jeweiligen Bestimmungen der einzelnen Sportarten.
 
 ## C. Spezielle Bestimmungen für Konditions- und Mentaltrainings
