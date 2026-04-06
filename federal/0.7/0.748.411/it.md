@@ -4,8 +4,8 @@ sr: "0.748.411"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/566"
 title: "Convenzione del 28 maggio 1999 per l'unificazione di alcune norme sul trasporto aereo internazionale"
 lang: "it"
-version: "2024-12-28"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/566/20241228/it/xml/fedlex-data-admin-ch-eli-cc-2005-566-20241228-it-xml.xml"
+version: "2026-04-07"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/566/20260407/it/xml/fedlex-data-admin-ch-eli-cc-2005-566-20260407-it-xml.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Convenzione<br>per l’unificazione di alcune norme sul trasporto <br>aereo inte
 
 Conclusa a Montreal il 28 maggio 1999<br>Approvata dall’Assemblea federale il 17 dicembre 2004[^1]<br>Ratificata tramite strumenti depositati dalla Svizzera il 7 luglio 2005<br>Entrata in vigore per la Svizzera il 5 settembre 2005
 
-(Stato 28 dicembre 2024)
+(Stato 7 aprile 2026)
 
 Gli Stati parte alla presente Convenzione,
 
@@ -467,11 +467,12 @@ Fatto a Montreal il ventottesimo giorno del mese di maggio dell’anno millenove
 
 (Seguono le firme)
 
-Campo d’applicazione il 13 agosto 2024[^12]
+Campo d’applicazione il 7 aprile 2026
 
 | Stati partecipanti | Ratifica <br>Adesione (A) |  | Entrata in vigore |  |
 |---|---|---|---|---|
 | Albania | 20 ottobre | 2004 A | 19 dicembre | 2004 |
+| Angola | 23 settembre | 2025 A | 22 novembre | 2025 |
 | Arabia Saudita | 15 ottobre | 2003 | 14 dicembre | 2003 |
 | Argentina* | 16 dicembre | 2009 A | 14 febbraio | 2010 |
 | Armenia | 16 aprile | 2010 | 15 giugno | 2010 |
@@ -491,6 +492,7 @@ Campo d’applicazione il 13 agosto 2024[^12]
 | Brunei* | 18 marzo | 2020 A | 17 maggio | 2020 |
 | Bulgaria | 10 novembre | 2003 A | 9 gennaio | 2004 |
 | Burkina Faso | 25 giugno | 2013 | 24 agosto | 2013 |
+| Cambogia | 31 gennaio | 2025 | 1° aprile | 2025 |
 | Camerun | 5 settembre | 2003 | 4 novembre | 2003 |
 | Canada* | 19 novembre | 2002 | 4 novembre | 2003 |
 | Capo Verde | 23 agosto | 2004 A | 22 ottobre | 2004 |
@@ -584,6 +586,7 @@ Campo d’applicazione il 13 agosto 2024[^12]
 | Romania | 20 marzo | 2001 | 4 novembre | 2003 |
 | Ruanda | 20 ottobre | 2015 A | 19 dicembre | 2015 |
 | Russia<sup>*</sup> | 22 giugno | 2017 A | 21 agosto | 2017 |
+| Saint Lucia | 24 settembre | 2025 A | 23 novembre | 2025 |
 | Saint Vincent e Grenadine | 29 marzo | 2004 A | 28 maggio | 2004 |
 | Seicelle | 13 settembre | 2010 A | 12 novembre | 2010 |
 | Senegal | 7 settembre | 2016 | 6 novembre | 2016 |
@@ -606,6 +609,7 @@ Campo d’applicazione il 13 agosto 2024[^12]
 | Tonga | 20 novembre | 2003 A | 19 gennaio | 2004 |
 | Tunisia | 21 settembre | 2018 A | 20 novembre | 2018 |
 | Turchia* | 25 gennaio | 2011 | 26 marzo | 2011 |
+| Turkmenistan | 18 marzo | 2026 A | 17 maggio | 2026 |
 | Ucraina | 6 marzo | 2009 A | 5 maggio | 2009 |
 | Uganda | 28 novembre | 2017 A | 27 gennaio | 2018 |
 | Ungheria | 8 novembre | 2004 A | 7 gennaio | 2005 |
@@ -613,6 +617,7 @@ Campo d’applicazione il 13 agosto 2024[^12]
 | Uruguay | 4 febbraio | 2008 | 4 aprile | 2008 |
 | Vanuatu | 9 novembre | 2005 A | 8 gennaio | 2006 |
 | Vietnam | 27 settembre | 2018 A | 26 novembre | 2018 |
+| Zimbabwe | 29 agosto | 2024 A | 28 ottobre | 2024 |
 | * Riserve e dichiarazioni.Le riserve e le dichiarazioni non sono pubblicate nella RU. I testi, francese ed inglese, possono essere consultati sul sito Internet dell’ Organizzazione dell’aviazione civile internazionale (OACI): www.icao.int > Français > Au sujet de l'OACI > Direction des affaires juridiques et des relations extérieures > Recueil des traités > Liste actualisée des parties aux traités de droit aérien oppure ottenuti presso la Direzione del diritto internazionale pubblico (DDIP), Sezione trattati internazionali, 3003 Berna. |  |  |  |  |
 | <sup>a</sup> La Conv. non vale per la Regione amministrativa speciale (RAS) Hong Kong. |  |  |  |  |
 | <sup>b</sup> La Conv. non vale per le Isole Féroé. |  |  |  |  |
@@ -628,4 +633,3 @@ Campo d’applicazione il 13 agosto 2024[^12]
 [^9]: RS 0.748.410.1
 [^10]: RS 0.748.410.2
 [^11]: RS 0.748.410.3,0.748.410.4, 0.748.410.6
-[^12]: RU 2005 4395; 2006 3357; 2007 5431; 2008 1649; 2009 3717; 2010 63; 2011 4321; 2014 2389; 2015 5993; 2017 507, 6009; 2018 5399; 2023 322; 2024 417. Una versione aggiornata del campo d’applicazione è pubblicata sulla piattaforma di pubblicazione del diritto federale «Fedlex» all’indirizzo seguente: www.fedlex.admin.ch/it/treaty .

@@ -4,8 +4,8 @@ sr: "0.748.411"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/566"
 title: "Übereinkommen vom 28. Mai 1999 zur Vereinheitlichung bestimmter Vorschriften über die Beförderung im internationalen Luftverkehr"
 lang: "de"
-version: "2024-12-28"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/566/20241228/de/xml/fedlex-data-admin-ch-eli-cc-2005-566-20241228-de-xml.xml"
+version: "2026-04-07"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/566/20260407/de/xml/fedlex-data-admin-ch-eli-cc-2005-566-20260407-de-xml.xml"
 format: "akn"
 ---
 
@@ -25,7 +25,7 @@ Schweizerische Ratifikationsurkunde hinterlegt am 7. Juli 2005
 
 Inkrafttreten für die Schweiz am 5. September 2005
 
-(Stand am 28. Dezember 2024)
+(Stand am 7. April 2026)
 
 Die Vertragsstaaten dieses Übereinkommens,
 
@@ -473,12 +473,13 @@ Geschehen zu Montreal am 28. Mai 1999 in arabischer, chinesischer, englischer, f
 
 (Es folgen die Unterschriften)
 
-Geltungsbereich am 13. August 2024
+Geltungsbereich am 7. April 2026
 
-| Vertragsstaaten | Ratifikation<br>Beitritt (B) |  | Inkrafttreten |  |
+| Vertragsstaaten | Ratifikation <br>Beitritt (B) |  | Inkrafttreten |  |
 |---|---|---|---|---|
 | Ägypten | 24. Februar | 2005 B | 25. April | 2005 |
 | Albanien | 20. Oktober | 2004 B | 19. Dezember | 2004 |
+| Angola | 23. September | 2025 B | 22. November | 2025 |
 | Äquatorialguinea | 18. September | 2015 | 17. November | 2015 |
 | Argentinien* | 16. Dezember | 2009 B | 14. Februar | 2010 |
 | Armenien | 16. April | 2010 | 15. Juni | 2010 |
@@ -531,6 +532,7 @@ Geltungsbereich am 13. August 2024
 | Jamaika | 7. Juli | 2009 | 5. September | 2009 |
 | Japan* | 20. Juni | 2000 B | 4. November | 2003 |
 | Jordanien | 12. April | 2002 | 4. November | 2003 |
+| Kambodscha | 31. Januar | 2025 | 1. April | 2025 |
 | Kamerun | 5. September | 2003 | 4. November | 2003 |
 | Kanada* | 19. November | 2002 | 4. November | 2003 |
 | Kap Verde | 23. August | 2004 B | 22. Oktober | 2004 |
@@ -592,11 +594,13 @@ Geltungsbereich am 13. August 2024
 | Serbien | 3. Februar | 2010 B | 4. April | 2010 |
 | Seychellen | 13. September | 2010 B | 12. November | 2010 |
 | Sierra Leone | 24. November | 2015 | 23. Januar | 2016 |
+| Simbabwe | 29. August | 2024 B | 28. Oktober | 2024 |
 | Singapur* | 17. September | 2007 B | 16. November | 2007 |
 | Slowakei | 11. Oktober | 2000 | 4. November | 2003 |
 | Slowenien | 27. März | 2002 | 4. November | 2003 |
 | Spanien* | 29. April | 2004 | 28. Juni | 2004 |
 | Sri Lanka | 19. November | 2018 B | 18. Januar | 2019 |
+| St. Lucia | 24. September | 2025 B | 23. November | 2025 |
 | St. Vincent und die Grenadinen | 29. März | 2004 B | 28. Mai | 2004 |
 | Südafrika | 22. November | 2006 | 21. Januar | 2007 |
 | Sudan | 18. August | 2017 | 17. Oktober | 2017 |
@@ -609,6 +613,7 @@ Geltungsbereich am 13. August 2024
 | Tschechische Republik* | 16. November | 2000 | 4. November | 2003 |
 | Tunesien | 21. September | 2018 B | 20. November | 2018 |
 | Türkei* | 25. Januar | 2011 | 26. März | 2011 |
+| Turkmenistan | 18. März | 2026 B | 17. Mai | 2026 |
 | Uganda | 28. November | 2017 B | 27. Januar | 2018 |
 | Ukraine | 6. März | 2009 B | 5. Mai | 2009 |
 | Ungarn | 8. November | 2004 B | 7. Januar | 2005 |

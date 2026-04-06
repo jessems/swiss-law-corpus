@@ -4,8 +4,8 @@ sr: "0.748.411"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/566"
 title: "Convention du 28 mai 1999 pour l'unification de certaines règles relatives au transport aérien international"
 lang: "fr"
-version: "2024-12-28"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/566/20241228/fr/xml/fedlex-data-admin-ch-eli-cc-2005-566-20241228-fr-xml.xml"
+version: "2026-04-07"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/566/20260407/fr/xml/fedlex-data-admin-ch-eli-cc-2005-566-20260407-fr-xml.xml"
 format: "akn"
 ---
 
@@ -25,7 +25,7 @@ Instrument de ratification déposé par la Suisse le 7 juillet 2005
 
 Entrée en vigueur pour la Suisse le 5 septembre 2005
 
-(État le 28 décembre 2024)
+(État le 7 avril 2026)
 
 Les États parties à la présente Convention,
 
@@ -473,7 +473,7 @@ Fait à Montréal le 28<sup>e</sup> jour du mois de mai de l’an mil neuf cent 
 
 (Suivent les signatures)
 
-Champ d’application le 13 août 2024
+Champ d’application le 7 avril 2026
 
 | États parties | Ratification<br>Adhésion (A) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
@@ -481,6 +481,7 @@ Champ d’application le 13 août 2024
 | Albanie | 20 octobre | 2004 A | 19 décembre | 2004 |
 | Allemagne* | 29 avril | 2004 | 28 juin | 2004 |
 | Arabie Saoudite | 15 octobre | 2003 | 14 décembre | 2003 |
+| Angola | 23 septembre | 2025 A | 22 novembre | 2025 |
 | Argentine* | 16 décembre | 2009 A | 14 février | 2010 |
 | Arménie | 16 avril | 2010 | 15 juin | 2010 |
 | Australie | 25 novembre | 2008 | 24 janvier | 2009 |
@@ -499,12 +500,13 @@ Champ d’application le 13 août 2024
 | Brunéi* | 18 mars | 2020 A | 17 mai | 2020 |
 | Bulgarie | 10 novembre | 2003 A | 9 janvier | 2004 |
 | Burkina Faso | 25 juin | 2013 | 24 août | 2013 |
+| Cambodge | 31 janvier | 2025 | 1<sup>er</sup> avril | 2025 |
 | Cameroun | 5 septembre | 2003 | 4 novembre | 2003 |
 | Canada* | 19 novembre | 2002 | 4 novembre | 2003 |
 | Cap-Vert | 23 août | 2004 A | 22 octobre | 2004 |
 | Chili* | 19 mars | 2009 | 18 mai | 2009 |
 | Chine <sup>a</sup> | 1<sup>er</sup> juin | 2005 | 31 juillet | 2005 |
-| [tab] Macao | 1<sup>er</sup> juin | 2005 | 31 juillet | 2005 |
+| Macao | 1<sup>er</sup> juin | 2005 | 31 juillet | 2005 |
 | Chypre | 20 novembre | 2002 A | 4 novembre | 2003 |
 | Colombie | 28 mars | 2003 | 4 novembre | 2003 |
 | Congo (Brazzaville) | 19 décembre | 2011 A | 17 février | 2012 |
@@ -575,14 +577,14 @@ Champ d’application le 13 août 2024
 | Norvège | 29 avril | 2004 A | 28 juin | 2004 |
 | Nouvelle-Zélande | 18 novembre | 2002 | 4 novembre | 2003 |
 | Îles Cook | 22 mai | 2007 A | 21 juillet | 2007 |
-| [tab] Tokelau | 18 novembre | 2002 | 4 novembre | 2003 |
+| Tokelau | 18 novembre | 2002 | 4 novembre | 2003 |
 | Oman | 28 mai | 2007 A | 27 juillet | 2007 |
 | Ouganda | 28 novembre | 2017 A | 27 janvier | 2018 |
 | Pakistan | 19 décembre | 2006 | 17 février | 2007 |
 | Panama | 13 septembre | 2002 | 4 novembre | 2003 |
 | Paraguay | 29 mars | 2001 | 4 novembre | 2003 |
 | Pays-Bas* | 29 avril | 2004 | 28 juin | 2004 |
-| Partie caraïbe (Bonaire, Sint Eustachius, Saba) | 28 septembre | 2016 | 1<sup>er</sup> octobre | 2016 |
+| Partie caraïbe (Bonaire,<br> Sint Eustachius, Saba) | 28 septembre | 2016 | 1<sup>er</sup> octobre | 2016 |
 | Pérou | 11 avril | 2002 | 4 novembre | 2003 |
 | Philippines* | 19 octobre | 2015 A | 18 décembre | 2015 |
 | Pologne | 17 janvier | 2006 | 18 mars | 2006 |
@@ -595,6 +597,7 @@ Champ d’application le 13 août 2024
 | Russie* | 22 juin | 2017 A | 21 août | 2017 |
 | Rwanda | 20 octobre | 2015 A | 19 décembre | 2015 |
 | Saint-Vincent-et-les Grenadines | 29 mars | 2004 A | 28 mai | 2004 |
+| Sainte-Lucie | 24 septembre | 2025 A | 23 novembre | 2025 |
 | Sénégal | 7 septembre | 2016 | 6 novembre | 2016 |
 | Serbie | 3 février | 2010 A | 4 avril | 2010 |
 | Seychelles | 13 septembre | 2010 A | 12 novembre | 2010 |
@@ -613,12 +616,14 @@ Champ d’application le 13 août 2024
 | Togo* | 27 septembre | 2016 | 26 novembre | 2016 |
 | Tonga | 20 novembre | 2003 A | 19 janvier | 2004 |
 | Tunisie | 21 septembre | 2018 A | 20 novembre | 2018 |
+| Turkménistan | 18 mars | 2026 A | 17 mai | 2026 |
 | Turquie* | 25 janvier | 2011 | 26 mars | 2011 |
 | Ukraine | 6 mars | 2009 A | 5 mai | 2009 |
 | Union européenne* | 29 avril | 2004 | 28 juin | 2004 |
 | Uruguay | 4 février | 2008 | 4 avril | 2008 |
 | Vanuatu | 9 novembre | 2005 A | 8 janvier | 2006 |
 | Vietnam | 27 septembre | 2018 A | 26 novembre | 2018 |
+| Zimbabwe | 29 août | 2024 A | 28 octobre | 2024 |
 | * [tab]Réserves et déclarations.Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet de l’Organisation Internationale de l’Aviation Civile (OACI): www.icao.int > Français > Au sujet de l’OACI > Direction des affaires juridiques et des relations extérieures > Recueil des traités > Listes actualisées des parties aux traités de droit aérien ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.<sup>a</sup> La Convention ne s’applique pas à la Région administrative spéciale (RAS) Hong Kong.<sup>b</sup> La Convention ne s’applique pas aux Îles Féroé. |  |  |  |  |
 
 [^1]: RO 2005 4393
