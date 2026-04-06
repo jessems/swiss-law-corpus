@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2012/462"
 title: "Ordinanza del DDPS del 25 maggio 2012 su programmi e progetti per la promozione dello sport (OPPSpo)"
 short: "OPPSpo"
 lang: "it"
-version: "2026-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/462/20260101/it/xml/fedlex-data-admin-ch-eli-cc-2012-462-20260101-it-xml.xml"
+version: "2026-04-07"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/462/20260407/it/xml/fedlex-data-admin-ch-eli-cc-2012-462-20260407-it-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza del DDPS<br>su programmi e progetti per la promozione dello sport
 
 (OPPSpo)
 
-del 25 maggio 2012 (Stato 1° gennaio 2026)
+del 25 maggio 2012 (Stato 7 aprile 2026)
 
 Il Dipartimento federale della difesa, della protezione della popolazione e <br>dello sport (DDPS),
 
@@ -802,7 +802,7 @@ Allegato 2
 
 ## B. Disposizioni speciali per il gruppo di utenti 5
 
-- 1. In tutte le attività delle discipline sportive di cui alla lettera A numeri 1 e 2 i gruppi non possono essere formati da più di 24 partecipanti per monitore. A partire da 25 partecipanti, un’ulteriore persona autorizzata a dirigere l’attività è impiegata per ciascun gruppo supplementare di 12 partecipanti.
+- 1. In tutte le attività delle discipline sportive di cui alla lettera A numeri 1 e 2 i gruppi non possono essere formati da più di 24 partecipanti per monitore. A partire da 25 partecipanti, un’ulteriore persona autorizzata a dirigere l’attività è impiegata per ciascun gruppo supplementare di 24 partecipanti.
 - 2. In tutte le attività delle discipline sportive di cui alla lettera A numero 3 nonché per l’artistic swimming, la balestra, la carabina, la pallanuoto, la pistola, il nuoto, il nuoto di salvataggio, il tiro con l’arco, il triathlon e i tuffi si applicano le disposizioni di sicurezza delle singole discipline.
 
 ## C. Disposizioni particolari per l’allenamento della condizione fisica e mentale
@@ -859,7 +859,7 @@ Allegato 4
 
 Allegato 5
 
-art. 48)
+(art. 48)
 
 # Contributi supplementari per le guide alpine con attestato professionale federale e riconoscimento G+S
 
@@ -981,7 +981,7 @@ Allegato 8
 [^52]: Nuovo testo giusta la cifra I dell’O del DDPS del 29 ott. 2025, in vigore dal 1° gen. 2026 (RU 2025 674).
 [^53]: Introdotto dalla cifra I dell’O del DDPS dell’8 apr. 2020, in vigore dal 1° lug. 2020 (RU 2020 1521).
 [^54]: Introdotto dalla cifra I dell’O del DDPS dell’8 apr. 2020, in vigore dal 1° lug. 2020 (RU 2020 1521).
-[^55]: Concezione degli impianti sportivi di importanza nazionale
+[^55]: Concezione degli impianti sportivi di importanza nazionale.
 [^56]: [RU 1992 494]
 [^57]: [RU 2001 3319; 2002 4033; 2003 4279; 2005 259; 2007 6711]
 [^58]: [RU 2002 4040; 2004 4667; 2011 5627]

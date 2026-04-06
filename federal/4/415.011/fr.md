@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2012/462"
 title: "Ordonnance du DDPS du 25 mai 2012 sur les programmes et les projets d'encouragement du sport (OPESp)"
 short: "OPESp"
 lang: "fr"
-version: "2026-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/462/20260101/fr/xml/fedlex-data-admin-ch-eli-cc-2012-462-20260101-fr-xml.xml"
+version: "2026-04-07"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/462/20260407/fr/xml/fedlex-data-admin-ch-eli-cc-2012-462-20260407-fr-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance du DDPS<br>sur les programmes et les projets d’encouragement du spo
 
 (OPESp)
 
-du 25 mai 2012 (État le 1<sup>er</sup> janvier 2026)
+du 25 mai 2012 (État le 7 avril 2026)
 
 Le Département fédéral de la défense, de la protection de la population et des sports (DDPS),
 
@@ -800,7 +800,7 @@ Annexe 2
 
 ## B. Dispositions particulières pour le groupe d’utilisateurs 5
 
-- 1. Dans toutes les activités des sports visés à la lettre A, ch. 1 et 2, la taille des groupes ne doit pas dépasser 24 participants par moniteur. Pour les groupes de 25 participants ou plus, une personne habilitée à diriger doit être engagée en plus par tranche de douze participants supplémentaires.
+- 1. Dans toutes les activités des sports visés à la lettre A, ch. 1 et 2, la taille des groupes ne doit pas dépasser 24 participants par moniteur. Pour les groupes de 25 participants ou plus, une personne habilitée à diriger doit être engagée en plus par tranche de vingt-quatre participants supplémentaires.
 - 2. Toutes les activités des sports visés à la lettre A, ch. 3 ainsi que pour l’arbalète, la carabine, la natation, la natation artistique, la natation de sauvetage, le pistolet, le plongeon, le tir à l’arc, le triathlon et le waterpolo sont soumises aux dispositions particulières régissant les sports concernés.
 
 ## C. Dispositions particulières pour les entraînements de condition physique et les entraînements mentaux
