@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2018/493"
 title: "Ordonnance du 15 août 2018 sur l'entrée et l'octroi de visas (OEV)"
 short: "OEV"
 lang: "fr"
-version: "2026-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/493/20260201/fr/xml/fedlex-data-admin-ch-eli-cc-2018-493-20260201-fr-xml.xml"
+version: "2026-04-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/493/20260408/fr/xml/fedlex-data-admin-ch-eli-cc-2018-493-20260408-fr-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur l’entrée et l’octroi de visas
 
 (OEV)
 
-du 15 août 2018 (État le 1<sup>er</sup> février 2026)
+du 15 août 2018 (État le 8 avril 2026)
 
 Le Conseil fédéral suisse,
 
@@ -1037,9 +1037,9 @@ Annexe 5
 
 (art. 8, al. 3)
 
-# Actes d’exécution et actes délégués de la Commission européenne portant suspension temporaire de l’exemption de visa pour les séjours de courte durée fondés sur le règlement (UE) 2018/1806
+# Actes d’exécution et actes délégués de la Commission européenne portant suspension temporaire de l’exemption de visa pour les séjours de courte durée
 
-Actuellement, cette liste ne contient aucune entrée.
+Règlement d’exécution (UE) 2026/496 de la Commission du 6 mars 2026 relatif à la suspension temporaire de l’exemption de l’obligation de visa à l’égard des ressortissants géorgiens titulaires d’un passeport diplomatique ou de service/officiel, JO L, 2026/496, 6.3.2026.
 
 [^1]: RS 142.20.Le titre a été adapté au 1er janv. 2019 en application de l’art. 12 al. 2 de la LF du 18 juin 2004 sur les publications officielles (RS 170.512). Il a été tenu compte de cette mod. dans tout le texte.
 [^2]: Nouvelle teneur selon le ch. I de l’O du 15 sept. 2023, en vigueur depuis le 15 oct. 2023 (RO 2023 549).
