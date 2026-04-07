@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2018/493"
 title: "Ordinanza del 15 agosto 2018 concernente l'entrata e il rilascio del visto (OEV)"
 short: "OEV"
 lang: "it"
-version: "2026-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/493/20260201/it/xml/fedlex-data-admin-ch-eli-cc-2018-493-20260201-it-xml.xml"
+version: "2026-04-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/493/20260408/it/xml/fedlex-data-admin-ch-eli-cc-2018-493-20260408-it-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>concernente l’entrata e il rilascio del visto
 
 (OEV)
 
-del 15 agosto 2018 (Stato 1° febbraio 2026)
+del 15 agosto 2018 (Stato 8 aprile 2026)
 
 Il Consiglio federale svizzero,
 
@@ -1037,9 +1037,9 @@ Allegato 5
 
 (art. 8 cpv. 3)
 
-# Atti di esecuzione e atti delegati della Commissione europea per sospendere in via temporanea l’esenzione dall’obbligo del visto per soggiorni di breve durata, emanati in virtù del regolamento (UE) 2018/1806
+# Atti di esecuzione e atti delegati della Commissione europea per sospendere in via temporanea l’esenzione dall’obbligo del visto per soggiorni di breve durata
 
-*Attualmente la lista non contiene alcuna voce.*
+Regolamento di esecuzione (UE) 2026/496 della Commissione, del 6 marzo 2026, sulla sospensione temporanea dell’esenzione dall’obbligo del visto per i cittadini della Georgia titolari di passaporti diplomatici, di servizio e ufficiali, GU L, 2026/496, 06.03.2026.
 
 [^1]: RS 142.20
 [^2]: Il titolo è stato adattato in applicazione dell’art. 12 cpv. 2 della LF del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° gen. 2019. Di detta mod. è tenuto conto in tutto il presente testo.

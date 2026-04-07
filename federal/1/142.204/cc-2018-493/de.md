@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2018/493"
 title: "Verordnung vom 15. August 2018 über die Einreise und die Visumerteilung (VEV)"
 short: "VEV"
 lang: "de"
-version: "2026-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/493/20260201/de/xml/fedlex-data-admin-ch-eli-cc-2018-493-20260201-de-xml.xml"
+version: "2026-04-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/493/20260408/de/xml/fedlex-data-admin-ch-eli-cc-2018-493-20260408-de-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung <br>über die Einreise und die Visumerteilung
 
 (VEV)
 
-vom 15. August 2018 (Stand am 1. Februar 2026)
+vom 15. August 2018 (Stand am 8. April 2026)
 
 Der Schweizerische Bundesrat,
 
@@ -1037,9 +1037,9 @@ Anhang 5
 
 (Art. 8 Abs. 3)
 
-# Durchführungsrechtsakte und delegierte Rechtsakte der Europäischen Kommission zur vorübergehenden Aussetzung der Befreiung von der Visumpflicht für den kurzfristigen Aufenthalt, die gestützt auf die Verordnung (EU) 2018/1806 erlassen wurden
+# Durchführungs- und delegierte Rechtsakte der Europäischen Kommission zur vorübergehenden Aussetzung der Befreiung von der Visumpflicht für den kurzfristigen Aufenthalt
 
-Diese Liste enthält zurzeit keine Einträge.
+Durchführungsverordnung (EU) 2026/496 der Kommission vom 6. März 2026 über die vorübergehende Aussetzung der Befreiung von der Visumpflicht für Staatsangehörige Georgiens, die Inhaber von Diplomaten-, Dienst- oder Amtspässen sind, Fassung gemäss ABl. L, 2026/496, 6.3.2026.
 
 [^1]: SR 142.20
 [^2]: Der Titel wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. Jan. 2019 angepasst. Diese Anpassung wurde im ganzen Text vorgenommen.
