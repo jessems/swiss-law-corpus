@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 4 05.10"
 title: "Règlement sur l’organisation de l’administration cantonale"
 lang: "fr"
-version: "2026-01-21"
-source: "https://www.lexfind.ch/tolv/258470/fr"
+version: "2026-04-08"
+source: "https://www.lexfind.ch/tolv/259859/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30883"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE B 4 05.10: Règlement sur l'organisation de l'administration cantonale (ROA
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 21 janvier 2026
+Dernières modifications au 8 avril 2026
 
 Règlement sur l'organisation de
 l'administration cantonale
@@ -109,7 +109,7 @@ g) la direction générale des poursuites et des faillites, qui comprend :
 – la direction administrative et financière,
 – la direction juridique et de la formation, (1)
 2° l'office cantonal des faillites;
-h) la direction des affaires internationales.(11)
+h) la direction des affaires internationales. (11)
 2 Les organismes suivants sont rattachés administrativement au département :
 a) le service d'audit interne de l'Etat de Genève;
 b) le bureau de l’Amiable compositeur.
@@ -317,12 +317,13 @@ i) l'office cantonal de l'agriculture et de la nature, qui comprend :
 3° la direction des arbres et de la renaturation urbaine,
 4° la direction administrative et financière;(10)
 j) l’office cantonal des bâtiments, qui comprend :
-1° la direction des constructions,
-2° la direction des rénovations et transformations,
-3° la direction de l’ingénierie et énergie,
-4° la direction de la gestion et valorisation,
-5° la direction administrative et finance,
-6° la direction transversale et support.(10)
+1° la direction du programme de la transition écologique,(12)
+2° la direction des constructions,(12)
+3° la direction des rénovations et transformations,(12)
+4° la direction de l’ingénierie et énergie,(12)
+5° la direction de la gestion et valorisation,(12)
+6° la direction administrative et finance,(12)
+7° la direction transversale et support.(12)
 2 Les organismes suivants sont placés sous la surveillance du département :
 a) la Fondation HBM Camille Martin;
 b) la Fondation HBM Emma Kammacher;
@@ -331,10 +332,10 @@ d) la Fondation HBM Emile Dupont;
 e) la Fondation René et Kate Block;
 f) la Fondation pour la promotion du logement bon marché et de l'habitat coopératif (FPLC);
 g) l’Office de promotion des produits agricoles de Genève (OPAGE);(10)
-h) la Fondation pour les zones agricoles spéciales (FZAS);(10)
 Source SILGENEVE PUBLIC, 5
 
 rsGE B 4 05.10: Règlement sur l'organisation de l'administration cantonale (ROAC)
+h) la Fondation pour les zones agricoles spéciales (FZAS);(10)
 i) la Fondation Praille-Acacias-Vernets (FPAV).(10)
 Art. 7
 Santé et mobilités (DSM)
@@ -343,8 +344,7 @@ a) le secrétariat général, qui comprend :
 1° la direction des finances,
 2° la direction des ressources humaines,
 3° la direction de la gestion des risques et de la qualité,
-4° la direction de la logistique,
-5° la direction de l’organisation et de la sécurité de l’information; (1)
+4° la direction de l’organisation et de la sécurité de l’information;(12)
 b) l’office cantonal de la santé, qui comprend : (1)
 1° le service de la consommation et des affaires vétérinaires,
 2° le service du pharmacien cantonal, qui comprend :
@@ -493,6 +493,8 @@ n.t. : 1/1f, 8 (note), 8/1 phr. 1, 8/1b 1°;
 a. : 6/1h (d. : 6/1i-k >> 6/1h-j), 6/2g
 (d. : 6/2h-j >> 6/2g-i)
 11. n.t. : 3/1h, 9/1a
+12. n : (d. : 6/1j 1°-6° >> 6/1j 2°-7°) 6/1j 1°;
+a. : 7/1a 4° (d. : 7/1a 5° >> 7/1a 4°)
 
 Date
 d'adoption
@@ -533,7 +535,9 @@ vigueur
 31.10.2025
 
 14.01.2026
+01.04.2026
 
 21.01.2026
+08.04.2026
 
 Source SILGENEVE PUBLIC, 8
