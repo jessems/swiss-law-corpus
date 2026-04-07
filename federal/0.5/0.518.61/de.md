@@ -4,8 +4,8 @@ sr: "0.518.61"
 eli: "https://fedlex.data.admin.ch/eli/cc/2015/93"
 title: "Vertrag vom 2. April 2013 über den Waffenhandel"
 lang: "de"
-version: "2023-06-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/93/20230620/de/xml/fedlex-data-admin-ch-eli-cc-2015-93-20230620-de-xml-3.xml"
+version: "2026-04-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/93/20260408/de/xml/fedlex-data-admin-ch-eli-cc-2015-93-20260408-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Vertrag über den Waffenhandel
 
 Abgeschlossen in New York am 2. April 2013 <br>Von der Bundesversammlung genehmigt am 26. September 2014[^1] <br>Schweizerische Ratifikationsurkunde hinterlegt am 30. Januar 2015 <br>Vorläufige Anwendung von Artikel 6 und 7 durch die Schweiz ab dem 30. Januar 2015 <br>In Kraft getreten für die Schweiz am 30. April 2015
 
-(Stand am 20. Juni 2023)
+(Stand am 8. April 2026)
 
 *Präambel*
 
@@ -344,9 +344,9 @@ Geschehen zu New York am 2. April 2013.
 
 (Es folgen die Unterschriften)
 
-Geltungsbereich am 20. Juni 2023
+Geltungsbereich am 8. April 2026
 
-| Vertragsstaaten | Ratifikation Beitritt (B) |  | Inkrafttreten |  |
+| Vertragsstaaten | Ratifikation<br>Beitritt (B) |  | Inkrafttreten |  |
 |---|---|---|---|---|
 | Afghanistan | 29. Juli | 2020 B | 27. Oktober | 2020 |
 | Albanien | 19. März | 2014 | 24. Dezember | 2014 |
@@ -374,11 +374,13 @@ Geltungsbereich am 20. Juni 2023
 | Deutschland | 2. April | 2014 | 24. Dezember | 2014 |
 | Dominica | 21. Mai | 2015 | 19. August | 2015 |
 | Dominikanische Republik | 7. August | 2014 | 24. Dezember | 2014 |
+| Ecuador | 25. Februar | 2026 B | 26. Mai | 2026 |
 | El Salvador | 2. April | 2014 | 24. Dezember | 2014 |
 | Estland | 2. April | 2014 | 24. Dezember | 2014 |
 | Finnland | 2. April | 2014 | 2. April | 2014 |
 | Frankreich | 2. April | 2014 | 24. Dezember | 2014 |
 | Gabun | 21. September | 2022 | 20. Dezember | 2022 |
+| Gambia | 13. Juni | 2024 B | 11. September | 2024 |
 | Georgien | 23. Mai | 2016 | 21. August | 2016 |
 | Ghana | 22. Dezember | 2015 | 21. März | 2016 |
 | Grenada | 21. Oktober | 2013 | 24. Dezember | 2014 |
@@ -397,6 +399,7 @@ Geltungsbereich am 20. Juni 2023
 | Kanada | 19. Juni | 2019 B | 17. September | 2019 |
 | Kap Verde | 23. September | 2016 | 22. Dezember | 2016 |
 | Kasachstan<sup>*</sup> | 8. Dezember | 2017 B | 8. März | 2018 |
+| Kolumbien | 15. Oktober | 2024 | 13. Januar | 2025 |
 | Korea (Süd-) | 28. November | 2016 | 26. Februar | 2017 |
 | Kroatien | 2. April | 2014 | 24. Dezember | 2014 |
 | Lesotho | 25. Januar | 2016 | 24. April | 2016 |
@@ -407,6 +410,7 @@ Geltungsbereich am 20. Juni 2023
 | Litauen | 18. Dezember | 2014 | 24. Dezember | 2014 |
 | Luxemburg | 3. Juni | 2014 | 24. Dezember | 2014 |
 | Madagaskar | 22. September | 2016 | 21. Dezember | 2016 |
+| Malawi | 11. Juli | 2024 | 9. Oktober | 2024 |
 | Malediven | 27. September | 2019 B | 26. Dezember | 2019 |
 | Mali | 3. Dezember | 2013 | 24. Dezember | 2014 |
 | Malta | 2. April | 2014 | 24. Dezember | 2014 |
@@ -461,36 +465,37 @@ Geltungsbereich am 20. Juni 2023
 | Tuvalu | 4. September | 2015 | 3. Dezember | 2015 |
 | Ungarn | 2. April | 2014 | 24. Dezember | 2014 |
 | Uruguay | 25. September | 2014 | 24. Dezember | 2014 |
+| Vanuatu | 5. September | 2025 | 4. Dezember | 2025 |
 | Vereinigtes Königreich | 2. April | 2014 | 24. Dezember | 2014 |
 | Zentralafrikanische Republik | 7. Oktober | 2015 B | 5. Januar | 2016 |
 | Zypern | 10. Mai | 2016 | 18. August | 2016 |
-| * Vorbehalte und Erklärungen. <br>Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme jener der Schweiz. Die französischen und englischen Texte können auf der Internetseite der Vereinten Nationen: http://treaties.un.org/ > Enregistrement et Publication > Recueil des Traités des Nations Unies eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern bezogen werden.<sup>a</sup> Der Vertrag gilt nicht für die Färöer und Grönland.<sup>b</sup> Der Vertrag gilt nicht für Tokelau. |  |  |  |  |
+| * Vorbehalte und Erklärungen. <br>Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme jener der Schweiz. Die französischen und englischen Texte können auf der Internetseite der Vereinten Nationen: http://treaties.un.org eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern bezogen werden.<sup>a</sup> Der Vertrag gilt nicht für die Färöer und Grönland.<sup>b</sup> Der Vertrag gilt nicht für Tokelau. |  |  |  |  |
 
 Erklärungen der Schweiz
 
 Die Schweiz hat am 30. Januar 2015 beim Generalsekretär der Vereinten Nationen die folgenden Erklärungen hinterlegt:
 
-Erklärung zu Art. 23
+# Erklärung zu Art. 23
 
 Die Schweiz erklärt, dass sie gemäss Artikel 23 die Bestimmungen in Artikel 6 und 7 ab dem 30. Januar 2015 vorläufig, bis zum Inkrafttreten des Vertrags über den Waffenhandel, anwenden wird.
 
-Erklärung zu Art. 2 Abs. 2
+# Erklärung zu Art. 2 Abs. 2
 
 Gemäss der Auslegung der Schweiz umfassen die Begriffe «Ausfuhr», «Einfuhr», «Durchfuhr», «Umladung» und «Vermittlungstätigkeit» in Artikel 2 Absatz 2 im Lichte von Ziel und Zweck dieses Vertrags und in Übereinstimmung mit der ihnen gewöhnlich zukommenden Bedeutung, entgeltliche oder unentgeltliche Transaktionen, wie Schenkung, Leihe oder Miete, weshalb diese Tätigkeiten in den Geltungsbereich des Vertrags fallen.
 
-Erklärung zu Art. 6 Abs. 3
+# Erklärung zu Art. 6 Abs. 3
 
 Gemäss der Auslegung der Schweiz schliesst die Formulierung «von schweren Verletzungen der Genfer Abkommen von 1949, Angriffen auf zivile Objekte oder Zivilpersonen, die als solche geschützt werden, oder anderen Kriegsverbrechen im Sinne völkerrechtlicher Übereinkünfte, deren Vertragspartei er ist» in Artikel 6 Absatz 3 Handlungen mit ein, die im Rahmen internationaler oder nicht internationaler bewaffneter Konflikte begangen werden. Die Formulierung umfasst insbesondere schwere Verstösse gegen den gemeinsamen Artikel 3 der Genfer Abkommen von 1949 sowie für die Vertragsstaaten der einschlägigen Abkommen Kriegsverbrechen, wie sie im IV. Haager Abkommen von 1907[^14] sowie in dessen beigefügten Ordnung, in den Zusatzprotokollen von 1977[^15] zu den Genfer Abkommen und im Römer Statut des Internationalen Strafgerichtshofs von 1998[^16] beschrieben sind.
 
-Erklärung zu Art. 6 Abs. 3
+# Erklärung zu Art. 6 Abs. 3
 
 Gemäss der Auslegung der Schweiz bedeutet der Begriff «Kenntnis» in Artikel 6 Absatz 3 im Lichte von Ziel und Zweck dieses Vertrags und in Übereinstimmung mit der ihm gewöhnlich zukommenden Bedeutung, dass der betroffene Vertragsstaat den Transfer nicht genehmigt, wenn er über zuverlässige Informationen verfügt, die wesentlichen Grund zur Annahme geben, dass die Waffen oder Güter zur Begehung der aufgeführten Verbrechen verwendet würden.
 
-Erklärung zu Art. 7 Abs. 3
+# Erklärung zu Art. 7 Abs. 3
 
 Gemäss der Auslegung der Schweiz beinhaltet der Begriff «überwiegendes Risiko» in Artikel 7 Absatz 3 im Lichte von Ziel und Zweck dieses Vertrags und in Übereinstimmung mit der diesem Begriff in diesem Vertrag in allen gleichermassen verbindlichen Sprachversionen gewöhnlich zukommenden Bedeutung die Verpflichtung für den betroffenen Vertragsstaat, die Ausfuhr nicht zu genehmigen, sofern er feststellt, dass die Wahrscheinlichkeit des Eintretens einer der in Absatz 1 genannten negativen Folgen selbst nach der Prüfung der durch die Massnahmen zur Risikominderung erwarteten Auswirkungen grösser ist als die Wahrscheinlichkeit ihres Nichteintretens
 
-Erklärung zu Art. 26 Abs. 2
+# Erklärung zu Art. 26 Abs. 2
 
 Gemäss der Auslegung der Schweiz soll Artikel 26 Absatz 2 gewährleisten, dass dieser Vertrag im Rahmen einer privatrechtlichen Streitigkeit nicht als Begründung herangezogen werden kann, um bestehende oder zukünftige Übereinkünfte über Verteidigungszusammenarbeit zwischen Vertragsstaaten für ungültig zu erklären. Folglich bleibt dieser Vertrag ungeachtet der Verpflichtungen aus einer Übereinkunft über Verteidigungszusammenarbeit im Einklang mit dem Wiener Übereinkommen von 1969[^17] über das Recht der Verträge für alle Vertragsstaaten anwendbar.
 

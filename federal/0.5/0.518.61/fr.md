@@ -4,8 +4,8 @@ sr: "0.518.61"
 eli: "https://fedlex.data.admin.ch/eli/cc/2015/93"
 title: "Traité du 2 avril 2013 sur le commerce des armes"
 lang: "fr"
-version: "2023-06-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/93/20230620/fr/xml/fedlex-data-admin-ch-eli-cc-2015-93-20230620-fr-xml-3.xml"
+version: "2026-04-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/93/20260408/fr/xml/fedlex-data-admin-ch-eli-cc-2015-93-20260408-fr-xml-3.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Traité sur le commerce des armes
 
 Conclu à New York le 2 avril 2013<br>Approuvé par l’Assemblée fédérale le 26 septembre 2014[^1]<br>Instrument de ratification déposé par la Suisse le 30 janvier 2015<br>Application provisoire des art. 6 et 7 par la Suisse à partir du 30 janvier 2015<br>Entré en vigueur pour la Suisse le 30 avril 2015
 
-(État le 20 juin 2023)
+(État le 8 avril 2026)
 
 *Préambule*
 
@@ -344,9 +344,9 @@ Fait à New York, le deux avril deux mille treize.
 
 (Suivent les signatures)
 
-Champ d’application le 20 juin 2023
+Champ d’application le 8 avril 2026
 
-| États parties | Ratification Adhésion (A) |  | Entrée en vigueur |  |
+| États parties | Ratification<br>Adhésion (A) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
 | Afghanistan | 29 juillet | 2020 A | 27 octobre | 2020 |
 | Afrique du Sud | 22 décembre | 2014 | 24 décembre | 2014 |
@@ -359,7 +359,7 @@ Champ d’application le 20 juin 2023
 | Autriche | 3 juin | 2014 | 24 décembre | 2014 |
 | Bahamas | 25 septembre | 2014 | 24 décembre | 2014 |
 | Barbade | 20 mai | 2015 | 18 août | 2015 |
-| Belgique<sup>*</sup> | 3 juin | 2014 | 24 décembre | 2014 |
+| Belgique* | 3 juin | 2014 | 24 décembre | 2014 |
 | Belize | 19 mars | 2015 | 17 juin | 2015 |
 | Bénin | 7 novembre | 2016 | 5 février | 2017 |
 | Bosnie et Herzégovine | 25 septembre | 2014 | 24 décembre | 2014 |
@@ -375,6 +375,7 @@ Champ d’application le 20 juin 2023
 | Hong Kong | 6 juillet | 2020 | 4 octobre | 2020 |
 | Macao | 6 juillet | 2020 | 4 octobre | 2020 |
 | Chypre | 10 mai | 2016 | 18 août | 2016 |
+| Colombie | 15 octobre | 2024 | 13 janvier | 2025 |
 | Corée (Sud) | 28 novembre | 2016 | 26 février | 2017 |
 | Costa Rica | 25 septembre | 2013 | 24 décembre | 2014 |
 | Côte d’Ivoire | 26 février | 2015 | 27 mai | 2015 |
@@ -382,11 +383,13 @@ Champ d’application le 20 juin 2023
 | Danemark <sup>a</sup> | 2 avril | 2014 | 24 décembre | 2014 |
 | Dominique | 21 mai | 2015 | 19 août | 2015 |
 | El Salvador | 2 avril | 2014 | 24 décembre | 2014 |
+| Équateur | 25 février | 2026 A | 26 mai | 2026 |
 | Espagne | 2 avril | 2014 | 24 décembre | 2014 |
 | Estonie | 2 avril | 2014 | 24 décembre | 2014 |
 | Finlande | 2 avril | 2014 | 2 avril | 2014 |
 | France | 2 avril | 2014 | 24 décembre | 2014 |
 | Gabon | 21 septembre | 2022 | 20 décembre | 2022 |
+| Gambie | 13 juin | 2024 A | 11 septembre | 2024 |
 | Géorgie | 23 mai | 2016 | 21 août | 2016 |
 | Ghana | 22 décembre | 2015 | 21 mars | 2016 |
 | Grèce | 29 février | 2016 | 29 mai | 2016 |
@@ -412,6 +415,7 @@ Champ d’application le 20 juin 2023
 | Luxembourg | 3 juin | 2014 | 24 décembre | 2014 |
 | Macédoine du Nord | 6 mars | 2014 | 24 décembre | 2014 |
 | Madagascar | 22 septembre | 2016 | 21 décembre | 2016 |
+| Malawi | 11 juillet | 2024 | 9 octobre | 2024 |
 | Maldives | 27 septembre | 2019 A | 26 décembre | 2019 |
 | Mali | 3 décembre | 2013 | 24 décembre | 2014 |
 | Malte | 2 avril | 2014 | 24 décembre | 2014 |
@@ -463,8 +467,9 @@ Champ d’application le 20 juin 2023
 | Trinité-et-Tobago | 25 septembre | 2013 | 24 décembre | 2014 |
 | Tuvalu | 4 septembre | 2015 | 3 décembre | 2015 |
 | Uruguay | 25 septembre | 2014 | 24 décembre | 2014 |
+| Vanuatu | 5 septembre | 2025 | 4 décembre | 2025 |
 | Zambie | 20 mai | 2016 | 18 août | 2016 |
-| <sup>*</sup> Réserves et déclarations.Les réserves et déclarations ne sont pas publiées au RO, à l’exception de celles de la Suisse. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet des Nations Unies: http://treaties.un.org/ > Enregistrement et Publication > Recueil des Traités des Nations Unies, ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.<sup>a</sup> Le Traité ne s’applique pas aux îles Féroé et au Groenland.<sup>b</sup> Le Traité ne s’applique pas au Tokélaou. |  |  |  |  |
+| * Réserves et déclarations.Les réserves et déclarations ne sont pas publiées au RO, à l’exception de celles de la Suisse. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet des Nations Unies: http://treaties.un.org ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.<sup>a</sup> Le Traité ne s’applique pas aux îles Féroé et au Groenland.<sup>b</sup> Le Traité ne s’applique pas au Tokélaou. |  |  |  |  |
 
 Déclarations de la Suisse
 
