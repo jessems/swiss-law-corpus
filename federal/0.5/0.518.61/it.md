@@ -4,8 +4,8 @@ sr: "0.518.61"
 eli: "https://fedlex.data.admin.ch/eli/cc/2015/93"
 title: "Trattato del 2 aprile 2013 sul commercio delle armi"
 lang: "it"
-version: "2023-06-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/93/20230620/it/xml/fedlex-data-admin-ch-eli-cc-2015-93-20230620-it-xml-3.xml"
+version: "2026-04-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/93/20260408/it/xml/fedlex-data-admin-ch-eli-cc-2015-93-20260408-it-xml-3.xml"
 format: "akn"
 ---
 
@@ -21,7 +21,7 @@ Concluso a New York il 2 aprile 2013<br>Approvato dall’Assemblea federale il 2
 
 Strumento di ratifica depositato dalla Svizzera il 30 gennaio 2015<br>Applicazione provvisoria degli articoli 6 e 7 da parte della Svizzera a partire dal 30 gennaio 2015<br>Entrato in vigore per la Svizzera il 30 aprile 2015
 
-(Stato 20 giugno 2023)
+(Stato 8 aprile 2026)
 
 *Preambolo*
 
@@ -346,7 +346,7 @@ Fatto a New York, il 2 aprile 2013.
 
 (Seguono le firme)
 
-Campo d’applicazione il 20 giugno 2023
+Campo d’applicazione l’8 aprile 2026
 
 | Stati partecipanti | Ratifica <br>Adesione (A) |  | Entrata in vigore |  |
 |---|---|---|---|---|
@@ -378,6 +378,7 @@ Campo d’applicazione il 20 giugno 2023
 | Cina | 6 luglio | 2020 A | 4 ottobre | 2020 |
 | Hong Kong | 6 luglio | 2020 | 4 ottobre | 2020 |
 | Macao | 6 luglio | 2020 | 4 ottobre | 2020 |
+| Colombia | 15 ottobre | 2024 | 13 gennaio | 2025 |
 | Corea del Sud | 28 novembre | 2016 | 26 febbraio | 2017 |
 | Costa d’Avorio | 26 febbraio | 2015 | 27 maggio | 2015 |
 | Costa Rica | 25 settembre | 2013 | 24 dicembre | 2014 |
@@ -385,12 +386,14 @@ Campo d’applicazione il 20 giugno 2023
 | Danimarca <sup>a</sup> | 2 aprile | 2014 | 24 dicembre | 2014 |
 | Dominica | 21 maggio | 2015 | 19 agosto | 2015 |
 | Dominicana, Repubblica | 7 agosto | 2014 | 24 dicembre | 2014 |
+| Ecuador | 25 febbraio | 2026 A | 26 maggio | 2026 |
 | El Salvador | 2 aprile | 2014 | 24 dicembre | 2014 |
 | Estonia | 2 aprile | 2014 | 24 dicembre | 2014 |
 | Filippine | 24 marzo | 2022 | 22 giugno | 2022 |
 | Finlandia | 2 aprile | 2014 | 2 aprile | 2014 |
 | Francia | 2 aprile | 2014 | 24 dicembre | 2014 |
 | Gabon | 21 settembre | 2022 | 20 dicembre | 2022 |
+| Gambia | 13 giugno | 2024 A | 11 settembre | 2024 |
 | Georgia | 23 maggio | 2016 | 21 agosto | 2016 |
 | Germania | 2 aprile | 2014 | 24 dicembre | 2014 |
 | Ghana | 22 dicembre | 2015 | 21 marzo | 2016 |
@@ -416,6 +419,7 @@ Campo d’applicazione il 20 giugno 2023
 | Lussemburgo | 3 giugno | 2014 | 24 dicembre | 2014 |
 | Macedonia del Nord | 6 marzo | 2014 | 24 dicembre | 2014 |
 | Madagascar | 22 settembre | 2016 | 21 dicembre | 2016 |
+| Malawi | 11 luglio | 2024 | 9 ottobre | 2024 |
 | Maldive | 27 settembre | 2019 A | 26 dicembre | 2019 |
 | Mali | 3 dicembre | 2013 | 24 dicembre | 2014 |
 | Malta | 2 aprile | 2014 | 24 dicembre | 2014 |
@@ -465,10 +469,9 @@ Campo d’applicazione il 20 giugno 2023
 | Tuvalu | 4 settembre | 2015 | 3 dicembre | 2015 |
 | Ungheria | 2 aprile | 2014 | 24 dicembre | 2014 |
 | Uruguay | 25 settembre | 2014 | 24 dicembre | 2014 |
+| Vanuatu | 5 settembre | 2025 | 4 dicembre | 2025 |
 | Zambia | 20 maggio | 2016 | 18 agosto | 2016 |
-| <sup>*</sup> Riserve e dichiarazioni.Le riserve e le dichiarazioni non sono pubblicate nella RU, eccetto quelle della Svizzera. Il testo, francese ed inglese, può essere consultato sul sito Internet dell’Organizzazione delle Nazioni Unite: http://treaties.un.org/ > Enregistrement et Publication > Recueil des Traités des Nations Unies, oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna. |  |  |  |  |
-| <sup>a</sup> Il Trattato non si applica alle Isole Färöer e alla Groenlandia. |  |  |  |  |
-| <sup>b</sup> Il Trattato non si applica al Tokélau. |  |  |  |  |
+| <sup>*</sup> Riserve e dichiarazioni.Le riserve e le dichiarazioni non sono pubblicate nella RU, eccetto quelle della Svizzera. Il testo, francese ed inglese, può essere consultato sul sito Internet dell’Organizzazione delle Nazioni Unite: http://treaties.un.org oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.<sup>a</sup> Il Trattato non si applica alle Isole Färöer e alla Groenlandia.<sup>b</sup> Il Trattato non si applica al Tokélau. |  |  |  |  |
 
 Dichiarazioni della Svizzera
 
