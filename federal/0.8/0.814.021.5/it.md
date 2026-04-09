@@ -4,8 +4,8 @@ sr: "0.814.021.5"
 eli: "https://fedlex.data.admin.ch/eli/cc/2018/820"
 title: "Emendamento al Protocollo di Montreal sulle sostanze che impoveriscono lo strato di ozono, del 15 ottobre 2016"
 lang: "it"
-version: "2025-10-02"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/820/20251002/it/xml/fedlex-data-admin-ch-eli-cc-2018-820-20251002-it-xml.xml"
+version: "2026-04-10"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/820/20260410/it/xml/fedlex-data-admin-ch-eli-cc-2018-820-20260410-it-xml.xml"
 format: "akn"
 ---
 
@@ -17,7 +17,7 @@ Emendamento al Protocollo di Montreal<br>sulle sostanze che impoveriscono lo str
 
 Adottato dalla 28<sup>a</sup> riunione delle Parti a Kigali il 15 ottobre 2016<br>Ratificato con strumento depositato dalla Svizzera il 7 novembre 2018<br>Entrato in vigore per la Svizzera il 1° gennaio 2019
 
-(Stato 2 ottobre 2025)
+(Stato 10 aprile 2026)
 
 Traduzione
 
@@ -316,7 +316,7 @@ Ogni Parte può, in qualsiasi momento prima che il presente emendamento entri in
 
 (Seguono le firme)
 
-Campo d’applicazione il 2 ottobre 2025
+Campo d’applicazione il 10 aprile 2026
 
 | Stati partecipanti | Ratifica<br>Adesione (A) |  | Entrata in vigore |  |
 |---|---|---|---|---|
@@ -328,6 +328,7 @@ Campo d’applicazione il 2 ottobre 2025
 | Armenia | 2 maggio | 2019 | 31 luglio | 2019 |
 | Australia | 27 ottobre | 2017 | 1° gennaio | 2019 |
 | Austria | 27 settembre | 2018 | 1° gennaio | 2019 |
+| Azerbaigian | 24 novembre | 2025 | 22 febbraio | 2026 |
 | Bahamas | 30 maggio | 2023 | 28 agosto | 2023 |
 | Bahrein | 1° luglio | 2024 | 29 settembre | 2024 |
 | Bangladesh | 8 giugno | 2020 | 6 settembre | 2020 |
@@ -390,6 +391,7 @@ Campo d’applicazione il 2 ottobre 2025
 | Guatemala | 11 gennaio | 2024 | 10 aprile | 2024 |
 | Guinea | 5 dicembre | 2019 | 4 marzo | 2020 |
 | Guinea-Bissau | 22 ottobre | 2018 | 1° gennaio | 2019 |
+| Haiti | 8 aprile | 2026 | 7 luglio | 2026 |
 | Honduras | 28 gennaio | 2019 | 28 aprile | 2019 |
 | India | 27 settembre | 2021 | 26 dicembre | 2021 |
 | Indonesia | 14 dicembre | 2022 | 14 marzo | 2023 |
@@ -415,7 +417,9 @@ Campo d’applicazione il 2 ottobre 2025
 | Malaysia | 21 ottobre | 2020 | 19 gennaio | 2021 |
 | Maldive | 13 novembre | 2017 | 1° gennaio | 2019 |
 | Mali | 31 marzo | 2017 | 1° gennaio | 2019 |
+| Malta | 19 dicembre | 2025 | 19 marzo | 2026 |
 | Marocco | 22 aprile | 2022 | 21 luglio | 2022 |
+| Mauritania | 11 novembre | 2025 | 9 febbraio | 2026 |
 | Maurizio | 1° ottobre | 2019 | 30 dicembre | 2019 |
 | Messico | 25 settembre | 2018 | 1° gennaio | 2019 |
 | Micronesia | 12 maggio | 2017 | 1° gennaio | 2019 |
@@ -435,6 +439,7 @@ Campo d’applicazione il 2 ottobre 2025
 | Niue | 24 aprile | 2018 | 1° gennaio | 2019 |
 | Oman | 8 novembre | 2024 | 6 febbraio | 2025 |
 | Paesi Bassi | 8 febbraio | 2018 | 1° gennaio | 2019 |
+| Pakistan | 22 ottobre | 2025 | 20 gennaio | 2026 |
 | Palau | 29 agosto | 2017 | 1° gennaio | 2019 |
 | Panama | 28 settembre | 2018 | 1° gennaio | 2019 |
 | Papua Nuova Guinea | 12 novembre | 2024 | 10 febbraio | 2025 |
@@ -445,6 +450,7 @@ Campo d’applicazione il 2 ottobre 2025
 | Regno Unito | 14 novembre | 2017 | 1° gennaio | 2019 |
 | Gibilterra | 18 ottobre | 2019 | 18 ottobre | 2019 |
 | Isola di Man | 25 febbraio | 2021 | 25 febbraio | 2021 |
+| Repubblica Centrafricana | 15 ottobre | 2025 | 13 gennaio | 2026 |
 | Repubblica Dominicana | 14 aprile | 2021 | 13 luglio | 2021 |
 | Romania | 1° luglio | 2020 | 29 settembre | 2020 |
 | Ruanda | 23 maggio | 2017 | 1° gennaio | 2019 |
