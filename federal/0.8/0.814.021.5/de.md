@@ -4,8 +4,8 @@ sr: "0.814.021.5"
 eli: "https://fedlex.data.admin.ch/eli/cc/2018/820"
 title: "Änderung des Montrealer Protokolls über Stoffe, die zu einem Abbau der Ozonschicht führen, vom 15. Oktober 2016"
 lang: "de"
-version: "2025-10-02"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/820/20251002/de/xml/fedlex-data-admin-ch-eli-cc-2018-820-20251002-de-xml.xml"
+version: "2026-04-10"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/820/20260410/de/xml/fedlex-data-admin-ch-eli-cc-2018-820-20260410-de-xml.xml"
 format: "akn"
 ---
 
@@ -21,7 +21,7 @@ Ratifikationsurkunde von der Schweiz hinterlegt am 7. November 2018
 
 In Kraft getreten für die Schweiz am 1. Januar 2019
 
-(Stand am 2. Oktober 2025)
+(Stand am 10. April 2026)
 
 Übersetzung
 
@@ -318,16 +318,17 @@ Jede Vertragspartei kann jederzeit vor Inkrafttreten dieser Änderung für sie e
 
 (Es folgen die Unterschriften)
 
-Geltungsbereich am 2. Oktober 2025
+Geltungsbereich am 10. April 2026
 
 | Vertragsstaaten | Ratifikation Beitritt (B) |  | Inkrafttreten <br> |  |
 |---|---|---|---|---|
 | Albanien* | 18. Januar | 2019 | 18. April | 2019 |
+| Ägypten | 22. August | 2023 | 20. November | 2023 |
 | Andorra | 23. Januar | 2019 | 23. April | 2019 |
 | Angola | 16. November | 2020 | 14. Februar | 2021 |
 | Argentinien | 22. November | 2019 | 20. Februar | 2020 |
 | Armenien | 2. Mai | 2019 | 31. Juli | 2019 |
-| Ägypten | 22. August | 2023 | 20. November | 2023 |
+| Aserbaidschan | 24. November | 2025 | 22. Februar | 2026 |
 | Äthiopien | 5. Juli | 2019 | 3. Oktober | 2019 |
 | Australien | 27. Oktober | 2017 | 1. Januar | 2019 |
 | Bahamas | 30. Mai | 2023 | 28. August | 2023 |
@@ -374,6 +375,7 @@ Geltungsbereich am 2. Oktober 2025
 | Guatemala | 11. Januar | 2024 | 10. April | 2024 |
 | Guinea | 5. Dezember | 2019 | 4. März | 2020 |
 | Guinea-Bissau | 22. Oktober | 2018 | 1. Januar | 2019 |
+| Haiti | 8. April | 2026 | 7. Juli | 2026 |
 | Heiliger Stuhl* | 17. Juni | 2020 B | 15. September | 2020 |
 | Honduras | 28. Januar | 2019 | 28. April | 2019 |
 | Indien | 27. September | 2021 | 26. Dezember | 2021 |
@@ -410,8 +412,10 @@ Geltungsbereich am 2. Oktober 2025
 | Malaysia | 21. Oktober | 2020 | 19. Januar | 2021 |
 | Malediven | 13. November | 2017 | 1. Januar | 2019 |
 | Mali | 31. März | 2017 | 1. Januar | 2019 |
+| Malta | 19. Dezember | 2025 | 19. März | 2026 |
 | Marokko | 22. April | 2022 | 21. Juli | 2022 |
 | Marshallinseln | 15. Mai | 2017 | 1. Januar | 2019 |
+| Mauretanien | 11. November | 2025 | 9. Februar | 2026 |
 | Mauritius | 1. Oktober | 2019 | 30. Dezember | 2019 |
 | Mexiko | 25. September | 2018 | 1. Januar | 2019 |
 | Mikronesien | 12. Mai | 2017 | 1. Januar | 2019 |
@@ -433,6 +437,7 @@ Geltungsbereich am 2. Oktober 2025
 | Norwegen | 6. September | 2017 | 1. Januar | 2019 |
 | Oman | 8. November | 2024 | 6. Februar | 2025 |
 | Österreich | 27. September | 2018 | 1. Januar | 2019 |
+| Pakistan | 22. Oktober | 2025 | 20. Januar | 2026 |
 | Palau | 29. August | 2017 | 1. Januar | 2019 |
 | Panama | 28. September | 2018 | 1. Januar | 2019 |
 | Papua-Neuguinea | 12. November | 2024 | 10. Februar | 2025 |
@@ -491,6 +496,7 @@ Geltungsbereich am 2. Oktober 2025
 | Insel Man | 25. Februar | 2021 | 25. Februar | 2021 |
 | Vereinigte Staaten | 31. Oktober | 2022 | 29. Januar | 2023 |
 | Vietnam | 27. September | 2019 | 26. Dezember | 2019 |
+| Zentralafrikanische Republik | 15. Oktober | 2025 | 13. Januar | 2026 |
 | Zypern** | 22. Juli | 2019 | 20. Oktober | 2019 |
 | * Vorbehalte und Erklärungen.** Einwendungen.Die Vorbehalte, Erklärungen und Einwendungen werden in der AS nicht veröffentlicht. <br>Die französischen und englischen Texte können auf der Internetseite der Organisation <br>der Vereinten Nationen (UNO): http://treaties.un.org eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.<sup>a</sup> Die Änderung des Montrealer Protokolls gilt nicht für Grönland.<sup>b</sup> Die Änderung des Montrealer Protokolls gilt nicht für Tokelau. |  |  |  |  |
 
