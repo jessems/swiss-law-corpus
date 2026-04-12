@@ -4,8 +4,8 @@ sr: "0.105.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2009/664"
 title: "Fakultativprotokoll vom 18. Dezember 2002 zum Übereinkommen gegen Folter und andere grausame, unmenschliche oder erniedrigende Behandlung oder Strafe"
 lang: "de"
-version: "2022-01-25"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/664/20220125/de/xml/fedlex-data-admin-ch-eli-cc-2009-664-20220125-de-xml-5.xml"
+version: "2026-04-13"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/664/20260413/de/xml/fedlex-data-admin-ch-eli-cc-2009-664-20260413-de-xml-5.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Fakultativprotokoll <br>zum Übereinkommen gegen Folter und andere grausame, unm
 
 Abgeschlossen in New York am 18. Dezember 2002 <br>Von der Bundesversammlung genehmigt am 20. März 2009[^1] <br>Schweizerische Ratifikationsurkunde hinterlegt am 24. September 2009 <br>In Kraft getreten für die Schweiz am 24. Oktober 2009
 
-(Stand am 25. Januar 2022)
+(Stand am 13. April 2026)
 
 *Präambel*
 
@@ -339,7 +339,7 @@ Besuchen die Mitglieder des Unterausschusses für Prävention einen Vertragsstaa
 
 (Es folgen die Unterschriften)
 
-Geltungsbereich am 25. Januar 2022
+Geltungsbereich am 13. April 2026
 
 | Vertragsstaaten | Ratifikation Beitritt (B) |  | Inkrafttreten |  |
 |---|---|---|---|---|
@@ -349,6 +349,7 @@ Geltungsbereich am 25. Januar 2022
 | Armenien | 14. September | 2006 B | 14. Oktober | 2006 |
 | Aserbaidschan* | 28. Januar | 2009 | 27. Februar | 2009 |
 | Australien<sup>*</sup> | 21. Dezember | 2017 | 20. Januar | 2018 |
+| Bangladesch | 17. Juli | 2025 B | 16. August | 2025 |
 | Belize | 4. September | 2015 B | 4. Oktober | 2015 |
 | Benin | 20. September | 2006 | 20. Oktober | 2006 |
 | Bolivien | 23. Mai | 2006 | 22. Juni | 2006 |
@@ -359,6 +360,7 @@ Geltungsbereich am 25. Januar 2022
 | Burundi | 18. Oktober | 2013 B | 17. November | 2013 |
 | Chile | 12. Dezember | 2008 | 11. Januar | 2009 |
 | Costa Rica | 1. Dezember | 2005 | 22. Juni | 2006 |
+| Côte d’Ivoire | 1. März | 2023 B | 31. März | 2023 |
 | Dänemark | 25. Juni | 2004 | 22. Juni | 2006 |
 | Deutschland* | 4. Dezember | 2008 | 3. Januar | 2009 |
 | Ecuador | 20. Juli | 2010 | 19. August | 2010 |
@@ -377,6 +379,8 @@ Geltungsbereich am 25. Januar 2022
 | Kap Verde | 1. April | 2016 | 1. Mai | 2016 |
 | Kasachstan* | 22. Oktober | 2008 | 21. November | 2008 |
 | Kirgisistan | 29. Dezember | 2008 B | 28. Januar | 2009 |
+| Kolumbien | 10. November | 2025 B | 10. Dezember | 2025 |
+| Kongo (Brazzaville) | 26. April | 2024 | 26. Mai | 2024 |
 | Kongo (Kinshasa) | 23. September | 2010 B | 23. Oktober | 2010 |
 | Kroatien | 25. April | 2005 | 22. Juni | 2006 |
 | Lettland | 10. Dezember | 2021 B | 9. Januar | 2022 |
@@ -420,6 +424,7 @@ Geltungsbereich am 25. Januar 2022
 | Schweiz | 24. September | 2009 | 24. Oktober | 2009 |
 | Senegal | 18. Oktober | 2006 | 17. November | 2006 |
 | Serbien | 26. September | 2006 | 26. Oktober | 2006 |
+| Slowakei | 19. September | 2023 | 19. Oktober | 2023 |
 | Slowenien | 23. Januar | 2007 B | 22. Februar | 2007 |
 | Spanien | 4. April | 2006 | 22. Juni | 2006 |
 | Sri Lanka | 5. Dezember | 2017 B | 4. Januar | 2018 |
@@ -437,7 +442,7 @@ Geltungsbereich am 25. Januar 2022
 | Zentralafrikanische Republik | 11. Oktober | 2016 B | 10. November | 2016 |
 | Zypern | 29. April | 2009 | 29. Mai | 2009 |
 
-| <sup>*</sup> Vorbehalte und Erklärungen.Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme jener der Schweiz. Die französischen und englischen Texte können auf der Internetseite der Vereinten Nationen: http://treaties.un.org/ > Enregistrement et Publication > Recueil des Traités des Nations Unies eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.<sup>a</sup> Das Protokoll gilt nicht für Tokelau.<sup>b</sup> Für das Königreich in Europa. |
+| <sup>*</sup> Vorbehalte und Erklärungen.Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme jener der Schweiz. Die französischen und englischen Texte können auf der Internetseite der Vereinten Nationen: http://treaties.un.org eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.<sup>a</sup> Das Protokoll gilt nicht für Tokelau.<sup>b</sup> Für das Königreich in Europa. |
 |---|
 
 [^1]: Art. 1 Abs. 1 des BB vom 20. März 2009 (AS 2009 5443).

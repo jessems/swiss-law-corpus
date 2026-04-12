@@ -4,8 +4,8 @@ sr: "0.105.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2009/664"
 title: "Protocole facultatif du 18 décembre 2002 se rapportant à la Convention contre la torture et autres peines ou traitements cruels, inhumains ou dégradants"
 lang: "fr"
-version: "2022-01-25"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/664/20220125/fr/xml/fedlex-data-admin-ch-eli-cc-2009-664-20220125-fr-xml-5.xml"
+version: "2026-04-13"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/664/20260413/fr/xml/fedlex-data-admin-ch-eli-cc-2009-664-20260413-fr-xml-5.xml"
 format: "akn"
 ---
 
@@ -25,7 +25,7 @@ Instrument de ratification suisse déposé le 24 septembre 2009
 
 Entré en vigueur pour la Suisse le 24 octobre 2009
 
-(État le 25 janvier 2022)
+(État le 13 avril 2026)
 
 *Préambule*
 
@@ -211,7 +211,7 @@ Chaque État partie administre, désigne ou met en place au plus tard un an apr�
 
 ###### Art. 18
 
-<sup>1.</sup> Les États parties garantissent l’indépendance des mécanismes nationaux de prévention dans l'exercice de leurs fonctions et l’indépendance de leur personnel.
+<sup>1.</sup> Les États parties garantissent l’indépendance des mécanismes nationaux de prévention dans l’exercice de leurs fonctions et l’indépendance de leur personnel.
 
 <sup>2.</sup> Les États parties prennent les mesures nécessaires pour veiller à ce que les experts du mécanisme national de prévention possèdent les compétences et les connaissances professionnelles requises. Ils s’efforcent d’assurer l’équilibre entre les sexes et une représentation adéquate des groupes ethniques et minoritaires du pays.
 
@@ -314,7 +314,7 @@ Les dispositions du présent Protocole sont sans effet sur les obligations qui i
 
 <sup>1.</sup> Tout État partie peut dénoncer le présent Protocole à tout moment, par notification écrite adressée au Secrétaire général de l’Organisation des Nations Unies, qui en informe alors les autres États parties au Protocole et à la Convention. La dénonciation prend effet un an après la date à laquelle la notification est reçue par le Secrétaire général.
 
-<sup>2.</sup> Une telle dénonciation ne libère pas l’État partie des obligations qui lui incombent en vertu du présent Protocole en ce qui concerne tout acte ou toute situation qui se sera produit avant la date à laquelle la dénonciation prendra effet, ou toute mesure que le Sous-Comité de la prévention aura décidé ou pourra décider d’adopter à l’égard de l’État partie concerné<sub></sub>; elle ne fera nullement obstacle à la poursuite de l’examen de questions dont le Sous-Comité de la prévention était déjà saisi avant la date à laquelle la dénonciation a pris effet.
+<sup>2.</sup> Une telle dénonciation ne libère pas l’État partie des obligations qui lui incombent en vertu du présent Protocole en ce qui concerne tout acte ou toute situation qui se sera produit avant la date à laquelle la dénonciation prendra effet, ou toute mesure que le Sous-Comité de la prévention aura décidé ou pourra décider d’adopter à l’égard de l’État partie concerné<sub>;</sub> elle ne fera nullement obstacle à la poursuite de l’examen de questions dont le Sous-Comité de la prévention était déjà saisi avant la date à laquelle la dénonciation a pris effet.
 
 <sup>3.</sup> Après la date à laquelle la dénonciation par un État partie prend effet, le Sous-Comité de la prévention n’entreprend l’examen d’aucune question nouvelle concernant cet État.
 
@@ -345,7 +345,7 @@ Lorsqu’ils se rendent dans un État partie, les membres du Sous-Comité de la 
 
 (Suivent les signatures)
 
-Champ d’application le 25 janvier 2022
+Champ d’application le 13 avril 2026
 
 | États parties | Ratification Adhésion (A) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
@@ -355,9 +355,10 @@ Champ d’application le 25 janvier 2022
 | Allemagne* | 4 décembre | 2008 | 3 janvier | 2009 |
 | Argentine | 15 novembre | 2004 | 22 juin | 2006 |
 | Arménie | 14 septembre | 2006 A | 14 octobre | 2006 |
-| Australie<sup>*</sup> | 21 décembre | 2017 | 20 janvier | 2018 |
+| Australie* | 21 décembre | 2017 | 20 janvier | 2018 |
 | Autriche | 4 décembre | 2012 | 3 janvier | 2013 |
 | Azerbaïdjan* | 28 janvier | 2009 | 27 février | 2009 |
+| Bangladesh | 17 juillet | 2025 A | 16 août | 2025 |
 | Belize | 4 septembre | 2015 A | 4 octobre | 2015 |
 | Bénin | 20 septembre | 2006 | 20 octobre | 2006 |
 | Bolivie | 23 mai | 2006 | 22 juin | 2006 |
@@ -370,8 +371,11 @@ Champ d’application le 25 janvier 2022
 | Cap-Vert | 1<sup>er</sup> avril | 2016 | 1<sup>er</sup> mai | 2016 |
 | Chili | 12 décembre | 2008 | 11 janvier | 2009 |
 | Chypre | 29 avril | 2009 | 29 mai | 2009 |
+| Colombie | 10 novembre | 2025 A | 10 décembre | 2025 |
+| Congo (Brazzaville) | 26 avril | 2024 | 26 mai | 2024 |
 | Congo (Kinshasa) | 23 septembre | 2010 A | 23 octobre | 2010 |
 | Costa Rica | 1<sup>er</sup> décembre | 2005 | 22 juin | 2006 |
+| Côte d’Ivoire | 1<sup>er</sup> mars | 2023 A | 31 mars | 2023 |
 | Croatie | 25 avril | 2005 | 22 juin | 2006 |
 | Danemark | 25 juin | 2004 | 22 juin | 2006 |
 | Équateur | 20 juillet | 2010 | 19 août | 2010 |
@@ -428,10 +432,11 @@ Champ d’application le 25 janvier 2022
 | République tchèque | 10 juillet | 2006 | 9 août | 2006 |
 | Roumanie* | 2 juillet | 2009 | 1<sup>er</sup> août | 2009 |
 | Royaume-Uni | 10 décembre | 2003 | 22 juin | 2006 |
-| [tab]Île de Man | 24 février | 2014 | 24 février | 2014 |
+| Île de Man | 24 février | 2014 | 24 février | 2014 |
 | Rwanda | 30 juin | 2015 A | 30 juillet | 2015 |
 | Sénégal | 18 octobre | 2006 | 17 novembre | 2006 |
 | Serbie | 26 septembre | 2006 | 26 octobre | 2006 |
+| Slovaquie | 19 septembre | 2023 | 19 octobre | 2023 |
 | Slovénie | 23 janvier | 2007 A | 22 février | 2007 |
 | Soudan du Sud | 30 avril | 2015 A | 30 mai | 2015 |
 | Sri Lanka | 5 décembre | 2017 A | 4 janvier | 2018 |
@@ -442,7 +447,7 @@ Champ d’application le 25 janvier 2022
 | Turquie | 27 septembre | 2011 | 27 octobre | 2011 |
 | Ukraine | 19 septembre | 2006 | 19 octobre | 2006 |
 | Uruguay | 8 décembre | 2005 | 22 juin | 2006 |
-| * Réserves et déclarationsLes réserves et déclarations ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet des Nations Unies: http://treaties.un.org/ > Enregistrement et Publication > Recueil des Traités des Nations Unies, ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.<sup>a</sup> Le protocole ne s’applique pas à Tokélaou.<sup>b</sup> Pour le Royaume en Europe. |  |  |  |  |
+| * Réserves et déclarationsLes réserves et déclarations ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet des Nations Unies: http://treaties.un.org ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.<sup>a</sup> Le protocole ne s’applique pas à Tokélaou.<sup>b</sup> Pour le Royaume en Europe. |  |  |  |  |
 
 [^1]: Art. 1 al. 1 de l’AF du 20 mars 2009 (RO 2009 5443).
 [^2]: RS 0.105

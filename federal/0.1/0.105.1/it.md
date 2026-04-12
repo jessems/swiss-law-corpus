@@ -4,8 +4,8 @@ sr: "0.105.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2009/664"
 title: "Protocollo facoltativo del 18 dicembre 2002 alla Convenzione contro la tortura ed altre pene o trattamenti crudeli, inumani o degradanti"
 lang: "it"
-version: "2022-01-25"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/664/20220125/it/xml/fedlex-data-admin-ch-eli-cc-2009-664-20220125-it-xml-5.xml"
+version: "2026-04-13"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/664/20260413/it/xml/fedlex-data-admin-ch-eli-cc-2009-664-20260413-it-xml-5.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Protocollo facoltativo <br>alla Convenzione contro la tortura ed altre pene <br>
 
 Concluso a New York il 18 dicembre 2002 <br>Approvato dall'Assemblea federale il 20 marzo 2009[^1] <br>Strumento di ratificazione depositato dalla Svizzera il 24 settembre 2009 <br>Entrato in vigore per la Svizzera il 24 ottobre 2009
 
-(Stato 25 gennaio 2022)
+(Stato 13 aprile 2026)
 
 *Preambolo*
 
@@ -339,9 +339,9 @@ Quando si recano in uno Stato Parte, i membri del Sottocomitato per la prevenzio
 
 *(Seguono le firme)*
 
-Campo d’applicazione il 25 gennaio 2022
+Campo d’applicazione il 13 aprile 2026
 
-| Stati partecipanti | Ratifica Adesione (A) |  | Entrata in vigore |  |
+| Stati partecipanti | Ratifica<br>Adesione (A) |  | Entrata in vigore |  |
 |---|---|---|---|---|
 | Afghanistan | 17 aprile | 2018 A | 17 maggio | 2018 |
 | Albania | 1° ottobre | 2003 A | 22 giugno | 2006 |
@@ -350,6 +350,7 @@ Campo d’applicazione il 25 gennaio 2022
 | Australia* | 21 dicembre | 2017 | 20 gennaio | 2018 |
 | Austria | 4 dicembre | 2012 | 3 gennaio | 2013 |
 | Azerbaigian* | 28 gennaio | 2009 | 27 febbraio | 2009 |
+| Bangladesh | 17 luglio | 2025 A | 16 agosto | 2025 |
 | Belize | 4 settembre | 2015 A | 4 ottobre | 2015 |
 | Benin | 20 settembre | 2006 | 20 ottobre | 2006 |
 | Bolivia | 23 maggio | 2006 | 22 giugno | 2006 |
@@ -364,7 +365,10 @@ Campo d’applicazione il 25 gennaio 2022
 | Centrafricana, Repubblica | 11 ottobre | 2016 A | 10 novembre | 2016 |
 | Cile | 12 dicembre | 2008 | 11 gennaio | 2009 |
 | Cipro | 29 aprile | 2009 | 29 maggio | 2009 |
+| Colombia | 10 novembre | 2025 A | 10 dicembre | 2025 |
+| Congo (Brazzaville) | 26 aprile | 2024 | 26 maggio | 2024 |
 | Congo (Kinshasa) | 23 settembre | 2010 A | 23 ottobre | 2010 |
+| Costa d’Avorio | 1° marzo | 2023 A | 31 marzo | 2023 |
 | Costa Rica | 1° dicembre | 2005 | 22 giugno | 2006 |
 | Croazia | 25 aprile | 2005 | 22 giugno | 2006 |
 | Danimarca | 25 giugno | 2004 | 22 giugno | 2006 |
@@ -423,6 +427,7 @@ Campo d’applicazione il 25 gennaio 2022
 | Ruanda | 30 giugno | 2015 A | 30 luglio | 2015 |
 | Senegal | 18 ottobre | 2006 | 17 novembre | 2006 |
 | Serbia | 26 settembre | 2006 | 26 ottobre | 2006 |
+| Slovacchia | 19 settembre | 2023 | 19 ottobre | 2023 |
 | Slovenia | 23 gennaio | 2007 A | 22 febbraio | 2007 |
 | Spagna | 4 aprile | 2006 | 22 giugno | 2006 |
 | Sri Lanka | 5 dicembre | 2017 A | 4 gennaio | 2018 |
@@ -436,9 +441,7 @@ Campo d’applicazione il 25 gennaio 2022
 | Ucraina | 19 settembre | 2006 | 19 ottobre | 2006 |
 | Ungheria* | 12 gennaio | 2012 A | 11 febbraio | 2012 |
 | Uruguay | 8 dicembre | 2005 | 22 giugno | 2006 |
-| * Riserve e dichiarazioni.Le riserve e dichiarazioni non sono pubblicate nella RU. Il testo, in francese e inglese, può essere consultato sul sito Internet dell’Organizzazione delle Nazioni Unite: http://treaties.un.org/ > Enregistrement et Publication > Recueil des Traités des Nations Unies oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna. |  |  |  |  |
-| <sup>a</sup> Il Prot. non vale per Tokelau. |  |  |  |  |
-| <sup>b</sup> Il Prot. si applica al Regno in Europa. |  |  |  |  |
+| * Riserve e dichiarazioni.Le riserve e dichiarazioni non sono pubblicate nella RU. Il testo, in francese e inglese, può essere consultato sul sito Internet dell’Organizzazione delle Nazioni Unite: http://treaties.un.org oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.<sup>a</sup> Il Prot. non vale per Tokelau.<sup>b</sup> Il Prot. si applica al Regno in Europa. |  |  |  |  |
 
 [^1]: Art. 1 cpv. 1 del DF del 20 mar. 2009 (RU 2009 5443).
 [^2]: RS 0.105
