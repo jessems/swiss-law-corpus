@@ -4,8 +4,8 @@ sr: "0.515.092"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/431"
 title: "Übereinkommen vom 18. September 1997 über das Verbot des Einsatzes, der Lagerung, der Herstellung und der Weitergabe von Anti-Personenminen und über deren Vernichtung"
 lang: "de"
-version: "2020-07-09"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/431/20200709/de/xml/fedlex-data-admin-ch-eli-cc-2003-431-20200709-de-xml-2.xml"
+version: "2026-04-14"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/431/20260414/de/xml/fedlex-data-admin-ch-eli-cc-2003-431-20260414-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -25,7 +25,7 @@ Ratifikationsurkunde von der Schweiz hinterlegt am 24. März 1998
 
 In Kraft getreten für die Schweiz am 1. März 1999
 
-(Stand am 9. Juli 2020)
+(Stand am 14. April 2026)
 
 *Präambel*
 
@@ -311,9 +311,9 @@ Geschehen in Oslo am 18. September 1997.
 
 (Es folgen die Unterschriften)
 
-Geltungsbereich am 9. Juli 2020
+Geltungsbereich am 14. April 2026
 
-| Vertragsstaaten | Ratifikation Beitritt (B) Nachfolgeerklärung (N) |  | Inkrafttreten |  |
+| Vertragsstaaten | Ratifikation <br>Beitritt (B) <br>Nachfolgeerklärung (N) |  | Inkrafttreten |  |
 |---|---|---|---|---|
 | Afghanistan | 11. September | 2002 B | 1. März | 2003 |
 | Albanien | 29. Februar | 2000 | 1. August | 2000 |
@@ -353,10 +353,8 @@ Geltungsbereich am 9. Juli 2020
 | Ecuador | 29. April | 1999 | 1. Oktober | 1999 |
 | El Salvador | 27. Januar | 1999 | 1. Juli | 1999 |
 | Eritrea | 27. August | 2001 B | 1. Februar | 2002 |
-| Estland | 12. Mai | 2004 B | 1. November | 2004 |
 | Eswatini | 22. Dezember | 1998 | 1. Juni | 1999 |
 | Fidschi | 10. Juni | 1998 | 1. März | 1999 |
-| Finnland | 9. Januar | 2012 B | 1. Juli | 2012 |
 | Frankreich | 23. Juli | 1998 | 1. März | 1999 |
 | Gabun | 8. September | 2000 | 1. März | 2001 |
 | Gambia | 23. September | 2002 | 1. März | 2003 |
@@ -393,10 +391,8 @@ Geltungsbereich am 9. Juli 2020
 | Kroatien | 20. Mai | 1998 | 1. März | 1999 |
 | Kuwait | 30. Juli | 2007 B | 1. Januar | 2008 |
 | Lesotho | 2. Dezember | 1998 | 1. Juni | 1999 |
-| Lettland | 1. Juli | 2005 B | 1. Januar | 2006 |
 | Liberia | 23. Dezember | 1999 B | 1. Juni | 2000 |
 | Liechtenstein | 5. Oktober | 1999 | 1. April | 2000 |
-| Litauen* | 12. Mai | 2003 | 1. November | 2003 |
 | Luxemburg | 14. Juni | 1999 | 1. Dezember | 1999 |
 | Madagaskar | 16. September | 1999 | 1. März | 2000 |
 | Malawi | 13. August | 1998 | 1. März | 1999 |
@@ -404,6 +400,7 @@ Geltungsbereich am 9. Juli 2020
 | Malediven | 7. September | 2000 | 1. März | 2001 |
 | Mali | 2. Juni | 1998 | 1. März | 1999 |
 | Malta | 7. Mai | 2001 | 1. November | 2001 |
+| Marshallinseln | 12. März | 2025 | 1. September | 2025 |
 | Mauretanien | 21. Juli | 2000 | 1. Januar | 2001 |
 | Mauritius* | 3. Dezember | 1997 | 1. März | 1999 |
 | Mexiko | 9. Juni | 1998 | 1. März | 1999 |
@@ -431,7 +428,6 @@ Geltungsbereich am 9. Juli 2020
 | Paraguay | 13. November | 1998 | 1. Mai | 1999 |
 | Peru | 17. Juni | 1998 | 1. März | 1999 |
 | Philippinen | 15. Februar | 2000 | 1. August | 2000 |
-| Polen* | 27. Dezember | 2012 | 1. Juni | 2013 |
 | Portugal | 19. Februar | 1999 | 1. August | 1999 |
 | Ruanda | 8. Juni | 2000 | 1. Dezember | 2000 |
 | Rumänien | 30. November | 2000 | 1. Mai | 2001 |
@@ -464,6 +460,7 @@ Geltungsbereich am 9. Juli 2020
 | Thailand | 27. November | 1998 | 1. Mai | 1999 |
 | Timor-Leste | 7. Mai | 2003 B | 1. November | 2003 |
 | Togo | 9. März | 2000 | 1. September | 2000 |
+| Tonga | 25. Juni | 2025 B | 1. Dezember | 2025 |
 | Trinidad und Tobago | 27. April | 1998 | 1. März | 1999 |
 | Tschad | 6. Mai | 1999 | 1. November | 1999 |
 | Tschechische Republik* | 26. Oktober | 1999 | 1. April | 2000 |
@@ -495,8 +492,7 @@ Geltungsbereich am 9. Juli 2020
 | Turks- und Caicosinseln | 4. Dezember | 2001 | 4. Dezember | 2001 |
 | Zentralafrikanische Republik | 8. November | 2002 B | 1. Mai | 2003 |
 | Zypern | 17. Januar | 2003 | 1. Juli | 2003 |
-| <sup>*</sup> Vorbehalte und Erklärungen.Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme jener der Schweiz. Die französischen und englischen Texte können auf der Internetseite der Vereinten Nationen: http://treaties.un.org/ > Enregistrement et Publication > Recueil des Traités des Nations Unies eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden. |  |  |  |  |
-| <sup>a</sup> Für das Königreich in Europa. |  |  |  |  |
+| <sup>*</sup> Vorbehalte und ErklärungenDie Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme jener der Schweiz. Die französischen und englischen Texte können auf der Internetseite der Vereinten Nationen: http://treaties.un.org eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.<sup>a</sup> Für das Königreich in Europa. |  |  |  |  |
 
 Erklärung der Schweiz
 
