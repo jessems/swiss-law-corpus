@@ -4,8 +4,8 @@ sr: "0.747.363.33"
 eli: "https://fedlex.data.admin.ch/eli/cc/1982/128_128_128"
 title: "Internationales Übereinkommen vom 1. November 1974 zum Schutz des menschlichen Lebens auf See"
 lang: "de"
-version: "2026-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1982/128_128_128/20260101/de/xml/fedlex-data-admin-ch-eli-cc-1982-128_128_128-20260101-de-xml.xml"
+version: "2026-04-14"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1982/128_128_128/20260414/de/xml/fedlex-data-admin-ch-eli-cc-1982-128_128_128-20260414-de-xml.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Internationales Übereinkommen von 1974 <br>zum Schutz des menschlichen Lebens a
 
 Abgeschlossen in London am 1. November 1974 <br>Von der Bundesversammlung genehmigt am 9. Juni 1981[^1] <br>Schweizerische Ratifikationsurkunde hinterlegt am 1. Oktober 1981 <br>In Kraft getreten für die Schweiz am 1. Januar 1982
 
-(Stand am 1. Januar 2026)
+(Stand am 14. April 2026)
 
 Die Vertragsregierungen
 
@@ -155,7 +155,7 @@ Geschehen zu London am 1. November 1974
 
 (Es folgen die Unterschriften)
 
-Geltungsbereich am 7. September 2021
+Geltungsbereich am 14. April 2026
 
 | Vertragsstaaten | Ratifikation Beitritt (B) Nachfolgeerklärung (N) Unterzeichnet ohne Ratifikationsvorbehalt (U) |  | Inkrafttreten |  |
 |---|---|---|---|---|
@@ -312,6 +312,7 @@ Geltungsbereich am 7. September 2021
 | Syrien | 20. Juli | 2001 B | 20. Oktober | 2001 |
 | Tansania | 28. März | 2001 B | 28. Juni | 2001 |
 | Thailand | 18. Dezember | 1984 B | 18. März | 1985 |
+| Timor-Leste | 12. Oktober | 2022 B | 12. Januar | 2023 |
 | Togo | 19. Juli | 1989 B | 19. Oktober | 1989 |
 | Tonga | 12. April | 1977 B | 25. Mai | 1980 |
 | Trinidad und Tobago | 15. Februar | 1979 B | 25. Mai | 1980 |

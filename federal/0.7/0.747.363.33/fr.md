@@ -4,8 +4,8 @@ sr: "0.747.363.33"
 eli: "https://fedlex.data.admin.ch/eli/cc/1982/128_128_128"
 title: "Convention internationale du 1<sup>er</sup> novembre 1974 pour la sauvegarde de la vie humaine en mer"
 lang: "fr"
-version: "2026-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1982/128_128_128/20260101/fr/xml/fedlex-data-admin-ch-eli-cc-1982-128_128_128-20260101-fr-xml.xml"
+version: "2026-04-14"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1982/128_128_128/20260414/fr/xml/fedlex-data-admin-ch-eli-cc-1982-128_128_128-20260414-fr-xml.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Convention internationale de 1974<br>pour la sauvegarde de la vie humaine en mer
 
 Conclue à Londres le 1<sup>er</sup> novembre 1974<br>Approuvée par l’Assemblée fédérale le 9 juin 1981[^1]<br>Instrument de ratification déposé par la Suisse le 1<sup>er</sup> octobre 1981<br>Entrée en vigueur pour la Suisse le 1<sup>er</sup> janvier 1982
 
-(État le 1<sup>er</sup> janvier 2026)
+(État le 14 avril 2026)
 
 Les Gouvernements contractants,
 
@@ -156,7 +156,7 @@ Fait à Londres ce premier novembre mil neuf cent soixante-quatorze.
 
 (Suivent les signatures)
 
-Champ d’application de la convention le 7 septembre 2021
+Champ d’application de la convention le 14 avril 2026
 
 | États parties | Ratification<br>Adhésion (A)<br>Déclaration de <br>succession (S)<br>Signature sans réserve de ratification<br>(Si) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
@@ -282,7 +282,7 @@ Champ d’application de la convention le 7 septembre 2021
 | Panama | 9 mars | 1978 A | 25 mai | 1980 |
 | Papouasie-Nouvelle-Guinée | 12 novembre | 1980 A | 12 février | 1981 |
 | Paraguay | 15 juin | 2004 A | 15 septembre | 2004 |
-| Pays-Bas<sup>d</sup> | 10 juillet | 1978 A | 25 mai | 1980 |
+| Pays-Bas <sup>d</sup> | 10 juillet | 1978 A | 25 mai | 1980 |
 | Aruba | 24 décembre | 1995 | 1<sup>er</sup> janvier | 1986 |
 | Curaçao | 10 juillet | 1978 | 25 mai | 1980 |
 | Partie caraïbe (Bonaire, <br> Sint Eustatius et Saba) | 10 juillet | 1978 | 25 mai | 1980 |
@@ -332,6 +332,7 @@ Champ d’application de la convention le 7 septembre 2021
 | Syrie | 20 juillet | 2001 A | 20 octobre | 2001 |
 | Tanzanie | 28 mars | 2001 A | 28 juin | 2001 |
 | Thaïlande | 18 décembre | 1984 A | 18 mars | 1985 |
+| Timor-Leste | 12 octobre | 2022 A | 12 janvier | 2023 |
 | Togo | 19 juillet | 1989 A | 19 octobre | 1989 |
 | Tonga | 12 avril | 1977 A | 25 mai | 1980 |
 | Trinité-et-Tobago | 15 février | 1979 A | 25 mai | 1980 |
