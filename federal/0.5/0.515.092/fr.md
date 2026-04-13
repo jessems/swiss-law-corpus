@@ -4,8 +4,8 @@ sr: "0.515.092"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/431"
 title: "Convention du 18 septembre 1997 sur l'interdiction de l'emploi, du stockage, de la production et du transfert des mines antipersonnel et sur leur destruction"
 lang: "fr"
-version: "2020-07-09"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/431/20200709/fr/xml/fedlex-data-admin-ch-eli-cc-2003-431-20200709-fr-xml-2.xml"
+version: "2026-04-14"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/431/20260414/fr/xml/fedlex-data-admin-ch-eli-cc-2003-431-20260414-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Convention <br>sur l’interdiction de l’emploi, du stockage, <br>de la produc
 
 Conclue à Oslo le 18 septembre 1997<br>Approuvée par l’Assemblée fédérale le 4 mars 1998[^1]<br>Instrument de ratification déposé par la Suisse le 24 mars 1998<br>Entrée en vigueur pour la Suisse le 1<sup>er</sup> mars 1999
 
-(Etat le 9 juillet 2020)
+(État le 14 avril 2026)
 
 *Préambule*
 
@@ -317,7 +317,7 @@ Fait à Oslo le 18 septembre 1997.
 
 (Suivent les signatures)
 
-Champ d’application le 9 juillet 2020
+Champ d’application le 14 avril 2026
 
 | États parties | Ratification<br>Adhésion (A)<br>Déclaration de succession (S) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
@@ -368,11 +368,9 @@ Champ d’application le 9 juillet 2020
 | Équateur | 29 avril | 1999 | 1<sup>er</sup> octobre | 1999 |
 | Érythrée | 27 août | 2001 A | 1<sup>er</sup> février | 2002 |
 | Espagne | 19 janvier | 1999 | 1<sup>er</sup> juillet | 1999 |
-| Estonie | 12 mai | 2004 A | 1<sup>er</sup> novembre | 2004 |
 | Eswatini | 22 décembre | 1998 | 1<sup>er</sup> juin | 1999 |
 | Éthiopie | 17 décembre | 2004 | 1<sup>er</sup> juin | 2005 |
 | Fidji | 10 juin | 1998 | 1<sup>er</sup> mars | 1999 |
-| Finlande | 9 janvier | 2012 A | 1<sup>er</sup> juillet | 2012 |
 | France | 23 juillet | 1998 | 1<sup>er</sup> mars | 1999 |
 | Gabon | 8 septembre | 2000 | 1<sup>er</sup> mars | 2001 |
 | Gambie | 23 septembre | 2002 | 1<sup>er</sup> mars | 2003 |
@@ -388,6 +386,7 @@ Champ d’application le 9 juillet 2020
 | Honduras | 24 septembre | 1998 | 1<sup>er</sup> mars | 1999 |
 | Hongrie* | 6 avril | 1998 | 1<sup>er</sup> mars | 1999 |
 | Îles Cook | 15 mars | 2006 | 1<sup>er</sup> septembre | 2006 |
+| Îles Marshall | 12 mars | 2025 | 1<sup>er</sup> septembre | 2025 |
 | Indonésie | 16 février | 2007 | 1<sup>er</sup> août | 2007 |
 | Iraq | 15 août | 2007 A | 1<sup>er</sup> février | 2008 |
 | Irlande | 3 décembre | 1997 | 1<sup>er</sup> mars | 1999 |
@@ -400,10 +399,8 @@ Champ d’application le 9 juillet 2020
 | Kiribati | 7 septembre | 2000 A | 1<sup>er</sup> mars | 2001 |
 | Koweït | 30 juillet | 2007 A | 1<sup>er</sup> janvier | 2008 |
 | Lesotho | 2 décembre | 1998 | 1<sup>er</sup> juin | 1999 |
-| Lettonie | 1<sup>er</sup> juillet | 2005 A | 1<sup>er</sup> janvier | 2006 |
 | Libéria | 23 décembre | 1999 A | 1<sup>er</sup> juin | 2000 |
 | Liechtenstein | 5 octobre | 1999 | 1<sup>er</sup> avril | 2000 |
-| Lituanie* | 12 mai | 2003 | 1<sup>er</sup> novembre | 2003 |
 | Luxembourg | 14 juin | 1999 | 1<sup>er</sup> décembre | 1999 |
 | Macédoine du Nord | 9 septembre | 1998 A | 1<sup>er</sup> mars | 1999 |
 | Madagascar | 16 septembre | 1999 | 1<sup>er</sup> mars | 2000 |
@@ -438,7 +435,6 @@ Champ d’application le 9 juillet 2020
 | Partie caraïbe (Bonaire, <br> Sint Eustatius et Saba) | 21 février | 2014 | 21 février | 2014 |
 | Pérou | 17 juin | 1998 | 1<sup>er</sup> mars | 1999 |
 | Philippines | 15 février | 2000 | 1<sup>er</sup> août | 2000 |
-| Pologne* | 27 décembre | 2012 | 1<sup>er</sup> juin | 2013 |
 | Portugal | 19 février | 1999 | 1<sup>er</sup> août | 1999 |
 | Qatar | 13 octobre | 1998 | 1<sup>er</sup> avril | 1999 |
 | République centrafricaine | 8 novembre | 2002 A | 1<sup>er</sup> mai | 2003 |
@@ -489,6 +485,7 @@ Champ d’application le 9 juillet 2020
 | Thaïlande | 27 novembre | 1998 | 1<sup>er</sup> mai | 1999 |
 | Timor-Leste | 7 mai | 2003 A | 1<sup>er</sup> novembre | 2003 |
 | Togo | 9 mars | 2000 | 1<sup>er</sup> septembre | 2000 |
+| Tonga | 25 juin | 2025 A | 1<sup>er</sup> décembre | 2025 |
 | Trinité-et-Tobago | 27 avril | 1998 | 1<sup>er</sup> mars | 1999 |
 | Tunisie | 9 juillet | 1999 | 1<sup>er</sup> janvier | 2000 |
 | Turkménistan | 19 janvier | 1998 | 1<sup>er</sup> mars | 1999 |
@@ -501,8 +498,7 @@ Champ d’application le 9 juillet 2020
 | Yémen | 1<sup>er</sup> septembre | 1998 | 1<sup>er</sup> mars | 1999 |
 | Zambie | 23 février | 2001 | 1<sup>er</sup> août | 2001 |
 | Zimbabwe | 18 juin | 1998 | 1<sup>er</sup> mars | 1999 |
-| <sup>*</sup> Réserves et déclarations.Les réserves et déclarations, à l’exception de celles de la Suisse, ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet des Nations Unies: http://treaties.un.org/ > Enregistrement et Publication > Recueil des Traités des Nations Unies, ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne. |  |  |  |  |
-| <sup>a</sup>Pour le Royaume en Europe. |  |  |  |  |
+| <sup>*</sup> Réserves et déclarations.Les réserves et déclarations, à l’exception de celles de la Suisse, ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet de l’Organisation des Nations Unies (ONU): http://treaties.un.org ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.<sup>a</sup> Pour le Royaume en Europe. |  |  |  |  |
 
 Déclaration de la Suisse relative à l’art. 18
 
