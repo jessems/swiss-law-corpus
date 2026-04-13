@@ -4,8 +4,8 @@ sr: "0.515.092"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/431"
 title: "Convenzione del 18 settembre 1997 sul divieto dell'impiego, del deposito, della fabbricazione e del trasferimento delle mine antiuomo e sulla loro distruzione"
 lang: "it"
-version: "2020-07-09"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/431/20200709/it/xml/fedlex-data-admin-ch-eli-cc-2003-431-20200709-it-xml-2.xml"
+version: "2026-04-14"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/431/20260414/it/xml/fedlex-data-admin-ch-eli-cc-2003-431-20260414-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -17,15 +17,9 @@ Traduzione
 
 Convenzione<br>sul divieto dell’impiego, del deposito,<br>della fabbricazione e del trasferimento<br>delle mine antiuomo e sulla loro distruzione
 
-Conclusa a Oslo il 18 settembre 1997
+Conclusa a Oslo il 18 settembre 1997<br>Approvata dall’Assemblea federale il 4 marzo 1998[^1]<br>Ratificata con strumenti depositati dalla Svizzera il 24 marzo 1998<br>Entrata in vigore per la Svizzera il 1<sup>o</sup> marzo 1999
 
-Approvata dall’Assemblea federale il 4 marzo 1998[^1]
-
-Ratificata con strumenti depositati dalla Svizzera il 24 marzo 1998
-
-Entrata in vigore per la Svizzera il 1<sup>o</sup> marzo 1999
-
-(Stato 9 luglio 2020)
+(Stato 14 aprile 2026)
 
 *Preambolo*
 
@@ -323,9 +317,9 @@ Fatto a Oslo il 18 settembre 1997.
 
 (Seguono le firme)
 
-Campo d’applicazione il 9 luglio 2020
+Campo d’applicazione il 14 aprile 2026
 
-| Stati partecipanti | Ratifica Adesione (A) Dichiarazione di successione (S) |  | Entrata in vigore |  |
+| Stati partecipanti | Ratifica<br>Adesione (A)<br>Dichiarazione di <br>successione (S) |  | Entrata in vigore |  |
 |---|---|---|---|---|
 | Afghanistan | 11 settembre | 2002 A | 1° marzo | 2003 |
 | Albania | 29 febbraio | 2000 | 1° agosto | 2000 |
@@ -373,12 +367,10 @@ Campo d’applicazione il 9 luglio 2020
 | Ecuador | 29 aprile | 1999 | 1° ottobre | 1999 |
 | El Salvador | 27 gennaio | 1999 | 1° luglio | 1999 |
 | Eritrea | 27 agosto | 2001 A | 1° febbraio | 2002 |
-| Estonia | 12 maggio | 2004 A | 1° novembre | 2004 |
 | Eswatini | 22 dicembre | 1998 | 1° giugno | 1999 |
 | Etiopia | 17 dicembre | 2004 | 1° giugno | 2005 |
 | Figi | 10 giugno | 1998 | 1° marzo | 1999 |
 | Filippine | 15 febbraio | 2000 | 1° agosto | 2000 |
-| Finlandia | 9 gennaio | 2012 A | 1° luglio | 2012 |
 | Francia | 23 luglio | 1998 | 1° marzo | 1999 |
 | Gabon | 8 settembre | 2000 | 1° marzo | 2001 |
 | Gambia | 23 settembre | 2002 | 1° marzo | 2003 |
@@ -402,15 +394,14 @@ Campo d’applicazione il 9 luglio 2020
 | Irlanda | 3 dicembre | 1997 | 1° marzo | 1999 |
 | Islanda | 5 maggio | 1999 | 1° novembre | 1999 |
 | Isole Cook | 15 marzo | 2006 | 1° settembre | 2006 |
+| Isole Marshall | 12 marzo | 2025 | 1° settembre | 2025 |
 | Italia | 23 aprile | 1999 | 1° ottobre | 1999 |
 | Kenya | 23 gennaio | 2001 | 1° luglio | 2001 |
 | Kiribati | 7 settembre | 2000 A | 1° marzo | 2001 |
 | Kuwait | 30 luglio | 2007 A | 1° gennaio | 2008 |
 | Lesotho | 2 dicembre | 1998 | 1° giugno | 1999 |
-| Lettonia | 1° luglio | 2005 A | 1° gennaio | 2006 |
 | Liberia | 23 dicembre | 1999 A | 1° giugno | 2000 |
 | Liechtenstein | 5 ottobre | 1999 | 1° aprile | 2000 |
-| Lituania<sup>*</sup> | 12 maggio | 2003 | 1° novembre | 2003 |
 | Lussemburgo | 14 giugno | 1999 | 1° dicembre | 1999 |
 | Macedonia del Nord | 9 settembre | 1998 A | 1° marzo | 1999 |
 | Madagascar | 16 settembre | 1999 | 1° marzo | 2000 |
@@ -443,14 +434,13 @@ Campo d’applicazione il 9 luglio 2020
 | Papua Nuova Guinea | 28 giugno | 2004 A | 1° dicembre | 2004 |
 | Paraguay | 13 novembre | 1998 | 1° maggio | 1999 |
 | Perù | 17 giugno | 1998 | 1° marzo | 1999 |
-| Polonia<sup>*</sup> | 27 dicembre | 2012 | 1° giugno | 2013 |
 | Portogallo | 19 febbraio | 1999 | 1° agosto | 1999 |
 | Qatar | 13 ottobre | 1998 | 1° aprile | 1999 |
 | Regno Unito<sup>*</sup> | 31 luglio | 1998 | 1° marzo | 1999 |
 | Akrotiri e Dhekelia | 4 dicembre | 2001 | 4 dicembre | 2001 |
 | Anguilla | 4 dicembre | 2001 | 4 dicembre | 2001 |
 | Bermuda | 4 dicembre | 2001 | 4 dicembre | 2001 |
-| gruppo Pitcairn (Ducie, Oeno, Henderson e Pitcairn) | 4 dicembre | 2001 | 4 dicembre | 2001 |
+| gruppo Pitcairn (Ducie, Oeno,<br> Henderson e Pitcairn) | 4 dicembre | 2001 | 4 dicembre | 2001 |
 | Guernesey | 3 aprile | 2002 | 3 aprile | 2002 |
 | Isola di Man | 3 aprile | 2002 | 3 aprile | 2002 |
 | Isole Caimane | 4 dicembre | 2001 | 4 dicembre | 2001 |
@@ -461,7 +451,7 @@ Campo d’applicazione il 9 luglio 2020
 | Montserrat | 4 dicembre | 2001 | 4 dicembre | 2001 |
 | Sant'Elena e dipendenze <br> (Ascension e Tristan da Cunha) | 4 dicembre | 2001 | 4 dicembre | 2001 |
 | Terra antartica britannica | 4 dicembre | 2001 | 4 dicembre | 2001 |
-| Territorio britannico dell'Oceano Indiano | 4 dicembre | 2001 | 4 dicembre | 2001 |
+| Territorio britannico dell'Oceano<br> Indiano | 4 dicembre | 2001 | 4 dicembre | 2001 |
 | Rep. Centrafricana | 8 novembre | 2002 A | 1° maggio | 2003 |
 | Romania | 30 novembre | 2000 | 1° maggio | 2001 |
 | Ruanda | 8 giugno | 2000 | 1° dicembre | 2000 |
@@ -493,6 +483,7 @@ Campo d’applicazione il 9 luglio 2020
 | Thailandia | 27 novembre | 1998 | 1° maggio | 1999 |
 | Timor-Leste | 7 maggio | 2003 A | 1° novembre | 2003 |
 | Togo | 9 marzo | 2000 | 1° settembre | 2000 |
+| Tonga | 25 giugno | 2025 A | 1° dicembre | 2025 |
 | Trinidad e Tobago | 27 aprile | 1998 | 1° marzo | 1999 |
 | Tunisia | 9 luglio | 1999 | 1° gennaio | 2000 |
 | Turchia | 25 settembre | 2003 A | 1° marzo | 2004 |
@@ -507,8 +498,7 @@ Campo d’applicazione il 9 luglio 2020
 | Yemen | 1° settembre | 1998 | 1° marzo | 1999 |
 | Zambia | 23 febbraio | 2001 | 1° agosto | 2001 |
 | Zimbabwe | 18 giugno | 1998 | 1° marzo | 1999 |
-| <sup>*</sup> Riserve e dichiarazioni.Le riserve e le dichiarazioni non sono pubblicate nella RU, eccetto quelle della Svizzera. Il testo, francese ed inglese, può essere consultato sul sito Internet dell’Organizzazione delle Nazioni Unite: http://treaties.un.org/ > Enregistrement et Publication > Recueil des Traités des Nations Unies, oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna. |  |  |  |  |
-| <sup>a</sup> Al Regno in Europa. |  |  |  |  |
+| <sup>*</sup> Riserve e dichiarazioni.Le riserve e le dichiarazioni non sono pubblicate nella RU, eccetto quelle della Svizzera. Il testo, francese ed inglese, può essere consultato sul sito Internet dell’Organizzazione delle Nazioni Unite: http://treaties.un.org oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.<sup>a</sup> Al Regno in Europa. |  |  |  |  |
 
 Dichiarazione della Svizzera
 
