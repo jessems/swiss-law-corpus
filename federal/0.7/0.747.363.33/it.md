@@ -4,8 +4,8 @@ sr: "0.747.363.33"
 eli: "https://fedlex.data.admin.ch/eli/cc/1982/128_128_128"
 title: "Convenzione internazionale del 1<sup>o</sup> novembre 1974 per la salvaguardia della vita umana in mare"
 lang: "it"
-version: "2026-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1982/128_128_128/20260101/it/xml/fedlex-data-admin-ch-eli-cc-1982-128_128_128-20260101-it-xml.xml"
+version: "2026-04-14"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1982/128_128_128/20260414/it/xml/fedlex-data-admin-ch-eli-cc-1982-128_128_128-20260414-it-xml.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Convenzione internazionale del 1974<br>per la salvaguardia della vita umana in m
 
 Conchiusa a Londra il 1<sup>o</sup> novembre 1974<br>Approvata dall’Assemblea federale il 9 giugno 1981[^1]<br>Ratificata con strumenti scambiati dalla Svizzera il 1<sup>o</sup> ottobre 1981<br>Entrata in vigore per la Svizzera il 1<sup>o</sup> gennaio 1982
 
-(Stato 1° gennaio 2026)
+(Stato 14 aprile 2026)
 
 I Governi contraenti,
 
@@ -156,9 +156,9 @@ Fatto a Londra il primo novembre millenovecentosettantaquattro.
 
 (Si omettono le firme)
 
-Campo d’applicazione il 7 settembre 2021
+Campo d’applicazione il 14 aprile 2026
 
-| Stati partecipanti | Ratifica Adesione (A) Dichiarazione di successione (S) Firmato senza riserva di ratificazione (F) |  | Entrata in vigore |  |
+| Stati partecipanti | Ratifica<br>Adesione (A)<br>Dichiarazione di successione (S)<br>Firmato senza riserva di ratificazione (F) |  | Entrata in vigore |  |
 |---|---|---|---|---|
 | Albania | 7 giugno | 2004 A | 7 settembre | 2004 |
 | Algeria | 3 novembre | 1983 A | 3 febbraio | 1984 |
@@ -330,6 +330,7 @@ Campo d’applicazione il 7 settembre 2021
 | Svizzera | 1° ottobre | 1981 | 1° gennaio | 1982 |
 | Tanzania | 28 marzo | 2001 A | 28 giugno | 2001 |
 | Thailandia | 18 dicembre | 1984 A | 18 marzo | 1985 |
+| Timor Est | 12 ottobre | 2022 A | 12 gennaio | 2023 |
 | Togo | 19 luglio | 1989 A | 19 ottobre | 1989 |
 | Tonga | 12 aprile | 1977 A | 25 maggio | 1980 |
 | Trinidad e Tobago | 15 febbraio | 1979 A | 25 maggio | 1980 |
