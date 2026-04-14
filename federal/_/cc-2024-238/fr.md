@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2024/238"
 title: "Ordonnance du SEFRI du 3 mai 2024 sur la formation professionnelle initiale dans les professions avec CFC du champ professionnel «technologie des denrées alimentaires»"
 lang: "fr"
-version: "2026-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2024/238/20260101/fr/xml/fedlex-data-admin-ch-eli-cc-2024-238-20260101-fr-xml.xml"
+version: "2026-04-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2024/238/20260415/fr/xml/fedlex-data-admin-ch-eli-cc-2024-238-20260415-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -12,7 +12,7 @@ format: "akn"
 
 Ordonnance du SEFRI <br>sur la formation professionnelle initiale <br>dans les professions avec CFC du champ professionnel «technologie des denrées alimentaires»
 
-du 3 mai 2024 (État le 1<sup>er</sup> janvier 2026)
+du 3 mai 2024 (État le 15 avril 2026)
 
 | 21418 | Technologue en denrées alimentaires CFC Lebensmitteltechnologin EFZ / Lebensmitteltechnologe EFZ Tecnica alimentarista AFC / Tecnico alimentarista AFC |
 |---|---|
@@ -196,12 +196,12 @@ La formation à la pratique professionnelle en entreprise s’étend sur toute l
 | 2 | A2 | Produits de boulangerie de longue conservation – b2 Contrôler et documenter les processus de fabrication de denrées alimentaires– b3 Diriger et surveiller les processus de fabrication de denrées alimentaires – d1 Mettre en route les installations de remplissage ou d’emballage– e2 Libérer les denrées alimentaires ou les boissons pour les processus subséquents– f1 Analyser les dérangements courants sur les installations de production et y remédier | 5 |  |  |  |
 | 2 | B1 | Produits carnés – b3 Diriger et surveiller les processus de fabrication de denrées alimentaires – d1 Mettre en route les installations de remplissage ou d’emballage |  | 2 |  |  |
 | 2 | B2 | Convenience et substituts de viande – b3 Diriger et surveiller les processus de fabrication de denrées alimentaires – d1 Mettre en route les installations de remplissage ou d’emballage |  | 5 |  |  |
-| 1 | C1 | Technologie des produits secs 1 – a3 Préparer et contrôler les matières premières, les matières auxiliaires et les additifs, les emballages ainsi que les consommables pour la production– a6 Accompagner l’introduction de denrées alimentaires ou de boissons nouvellement développées ou optimisées sur la ligne de production– b2 Contrôler et documenter les processus de fabrication de denrées alimentaires– b3 Diriger et surveiller les processus de fabrication de denrées alimentaires– e2 Libérer les denrées alimentaires ou les boissons pour les processus subséquents– f1 Analyser les dérangements courants sur les installations de production et y remédier– f2 Analyser les écarts dans la production de denrées alimentaires ou de boissons et développer des solutions au sein de l’équipe |  |  | 4 |  |
+| 2 | C1 | Technologie des produits secs 1 – a3 Préparer et contrôler les matières premières, les matières auxiliaires et les additifs, les emballages ainsi que les consommables pour la production– a6 Accompagner l’introduction de denrées alimentaires ou de boissons nouvellement développées ou optimisées sur la ligne de production– b2 Contrôler et documenter les processus de fabrication de denrées alimentaires– b3 Diriger et surveiller les processus de fabrication de denrées alimentaires– e2 Libérer les denrées alimentaires ou les boissons pour les processus subséquents– f1 Analyser les dérangements courants sur les installations de production et y remédier– f2 Analyser les écarts dans la production de denrées alimentaires ou de boissons et développer des solutions au sein de l’équipe |  |  | 4 |  |
 | 2 | C2 | Technologie des produits secs 2 – a3 Préparer et contrôler les matières premières, les matières auxiliaires et les additifs, les emballages ainsi que les consommables pour la production– a6 Accompagner l’introduction de denrées alimentaires ou de boissons nouvellement développées ou optimisées sur la ligne de production– b2 Contrôler et documenter les processus de fabrication de denrées alimentaires– b3 Diriger et surveiller les processus de fabrication de denrées alimentaires– e2 Libérer les denrées alimentaires ou les boissons pour les processus subséquents– f1 Analyser les dérangements courants sur les installations de production et y remédier– f2 Analyser les écarts dans la production de denrées alimentaires ou de boissons et développer des solutions au sein de l’équipe |  |  | 4 |  |
 | 1 | D1 | Technologie de la confiserie et du chocolat 1 – a3 Préparer et contrôler les matières premières, les matières auxiliaires et les additifs, les emballages ainsi que les consommables pour la production– b2 Contrôler et documenter les processus de fabrication de denrées alimentaires– b3 Diriger et surveiller les processus de fabrication de denrées alimentaires– e2 Libérer les denrées alimentaires ou les boissons pour les processus subséquents– f2 Analyser les écarts dans la production de denrées alimentaires ou de boissons et développer des solutions au sein de l’équipe |  |  |  | 2 |
 | 2 | D2 | Technologie de la confiserie et du chocolat 2 – a3 Préparer et contrôler les matières premières, les matières auxiliaires et les additifs, les emballages ainsi que les consommables pour la production– b2 Contrôler et documenter les processus de fabrication de denrées alimentaires– b3 Diriger et surveiller les processus de fabrication de denrées alimentaires– e2 Libérer les denrées alimentaires ou les boissons pour les processus subséquents– f2 Analyser les écarts dans la production de denrées alimentaires ou de boissons et développer des solutions au sein de l’équipe |  |  |  | 3 |
 | 2 | D3 | Développer et mettre en œuvre des recettes – a3 Préparer et contrôler les matières premières, les matières auxiliaires et les additifs, les emballages ainsi que les consommables pour la production– b2 Contrôler et documenter les processus de fabrication de denrées alimentaires– b3 Diriger et surveiller les processus de fabrication de denrées alimentaires– e2 Libérer les denrées alimentaires ou les boissons pour les processus subséquents– f2 Analyser les écarts dans la production de denrées alimentaires ou de boissons et développer des solutions au sein de l’équipe |  |  |  | 2 |
-| Total | 10 | 7 | 8 | 7 |  |  |
+| Total | 10 | 7 | 8 | 7 .[^6] |  |  |
 
 ###### Art. 9 Cours interentreprises pour la profession de technologue du brassage et des boissons CFC
 
@@ -234,7 +234,7 @@ La formation à la pratique professionnelle en entreprise s’étend sur toute l
 
 ###### Art. 10
 
-<sup>1</sup> Un plan de formation[^6] édicté par l’organisation du monde du travail compétente est disponible à l’entrée en vigueur de la présente ordonnance.
+<sup>1</sup> Un plan de formation[^7] édicté par l’organisation du monde du travail compétente est disponible à l’entrée en vigueur de la présente ordonnance.
 
 <sup>2</sup>
 
@@ -343,7 +343,7 @@ La procédure de qualification avec examen final porte sur les compétences opé
 | 3 | Présentation | 10 % |
 | 4 | Entretien professionnel | 20 % |
 
-- b. culture générale; ce domaine de qualification est régi par l’ordonnance du SEFRI du 9 avril 2025[^7] concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^8].
+- b. culture générale; ce domaine de qualification est régi par l’ordonnance du SEFRI du 9 avril 2025[^8] concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^9].
 
 <sup>2</sup> Dans chaque domaine de qualification, les prestations sont évaluées par au moins 2 experts aux examens.
 
@@ -446,7 +446,7 @@ Elle est notamment chargée des tâches suivantes:
 
 ###### Art. 24 Abrogation d’un autre acte
 
-L’ordonnance du SEFRI du 5 septembre 2012 sur la formation professionnelle initiale de technologue en denrées alimentaires avec certificat fédéral de capacité (CFC)[^9] est abrogée.
+L’ordonnance du SEFRI du 5 septembre 2012 sur la formation professionnelle initiale de technologue en denrées alimentaires avec certificat fédéral de capacité (CFC)[^10] est abrogée.
 
 ###### Art. 25 Dispositions transitoires et première application de dispositions particulières
 
@@ -467,7 +467,8 @@ La présente ordonnance entre en vigueur le 1<sup>er</sup> janvier 2025.
 [^3]: RS 822.115
 [^4]: Le renvoi a été adapté en application de l’art. 12, al. 2, de la L du 18 juin 2004 sur les publications officielles (RS 170.512), avec effet au 1er janv. 2026 (RO 2025 593).
 [^5]: RS 412.101.241
-[^6]: Le plan de formation du 3 mai 2024 est disponible dans la liste des professions du SEFRI à l’adresse suivante: www.bvz.admin.ch > Professions A–Z.
-[^7]: Le renvoi a été adapté en application de l’art. 12, al. 2, de la L du 18 juin 2004 sur les publications officielles (RS 170.512), avec effet au 1er janv. 2026 (RO 2025 593).
-[^8]: RS 412.101.241
-[^9]: [RO 2012 6277; 2017 7331 ch. I 134 et II 134; 2024 156]
+[^6]: Erratum du 15 avr. 2026 (RO 2026 150).
+[^7]: Le plan de formation du 3 mai 2024 est disponible dans la liste des professions du SEFRI à l’adresse suivante: www.bvz.admin.ch > Professions A–Z.
+[^8]: Le renvoi a été adapté en application de l’art. 12, al. 2, de la L du 18 juin 2004 sur les publications officielles (RS 170.512), avec effet au 1er janv. 2026 (RO 2025 593).
+[^9]: RS 412.101.241
+[^10]: [RO 2012 6277; 2017 7331 ch. I 134 et II 134; 2024 156]

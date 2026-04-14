@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2024/238"
 title: "Verordnung des SBFI vom 3. Mai 2024 über die berufliche Grundbildung der Berufe mit EFZ im Berufsfeld Lebensmitteltechnologie"
 lang: "de"
-version: "2026-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2024/238/20260101/de/xml/fedlex-data-admin-ch-eli-cc-2024-238-20260101-de-xml.xml"
+version: "2026-04-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2024/238/20260415/de/xml/fedlex-data-admin-ch-eli-cc-2024-238-20260415-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -12,7 +12,7 @@ format: "akn"
 
 Verordnung des SBFI <br>über die berufliche Grundbildung <br>der Berufe mit EFZ <br>im Berufsfeld Lebensmitteltechnologie
 
-vom 3. Mai 2024 (Stand am 1. Januar 2026)
+vom 3. Mai 2024 (Stand am 15. April 2026)
 
 | 21418 | Lebensmitteltechnologin EFZ / Lebensmitteltechnologe EFZ Technologue en denrées alimentaires CFC Tecnica alimentarista AFC / Tecnico alimentarista AFC |
 |---|---|
@@ -196,12 +196,12 @@ Die Bildung in beruflicher Praxis im Betrieb umfasst über die ganze Dauer der b
 | 2 | A2 | Dauerbackwaren – b2 Herstellungsprozesse von Lebensmitteln kontrollieren und dokumentieren– b3 Herstellungsprozesse von Lebensmitteln überwachen und steuern– d1 Abfüll- oder Verpackungsanlagen einfahren– e2 Lebensmittel oder Getränke für weitere Prozesse freigeben– f1 einfache Störungen an Produktionsanlagen analysieren und beheben | 5 |  |  |  |
 | 2 | B1 | Fleischerzeugnisse – b3 Herstellungsprozesse von Lebensmitteln überwachen und steuern– d1 Abfüll- oder Verpackungsanlagen einfahren |  | 2 |  |  |
 | 2 | B2 | Convenience- und Fleischersatzerzeugnisse – b3 Herstellungsprozesse von Lebensmitteln überwachen und steuern– d1 Abfüll- oder Verpackungsanlagen einfahren |  | 5 |  |  |
-| 1 | C1 | Trockenwarentechnologie 1 – a3 Roh-, Hilfs- und Zusatzstoffe, Pack- und Verbrauchsmaterial für die Produktion bereitstellen und kontrollieren– a6 die Einführung von neuen oder weiterentwickelten Lebensmitteln oder Getränken begleiten– b2 Herstellungsprozesse von Lebensmitteln kontrollieren und dokumentieren– b3 Herstellungsprozesse von Lebensmitteln überwachen und steuern– e2 Lebensmittel oder Getränke für weitere Prozesse freigeben– f1 einfache Störungen an Produktionsanlagen analysieren und beheben– f2 Abweichungen in der Produktion von Lebensmitteln oder Getränken analysieren und Lösungen im Team entwickeln |  |  | 4 |  |
+| 2 | C1 | Trockenwarentechnologie 1 – a3 Roh-, Hilfs- und Zusatzstoffe, Pack- und Verbrauchsmaterial für die Produktion bereitstellen und kontrollieren– a6 die Einführung von neuen oder weiterentwickelten Lebensmitteln oder Getränken begleiten– b2 Herstellungsprozesse von Lebensmitteln kontrollieren und dokumentieren– b3 Herstellungsprozesse von Lebensmitteln überwachen und steuern– e2 Lebensmittel oder Getränke für weitere Prozesse freigeben– f1 einfache Störungen an Produktionsanlagen analysieren und beheben– f2 Abweichungen in der Produktion von Lebensmitteln oder Getränken analysieren und Lösungen im Team entwickeln |  |  | 4 |  |
 | 2 | C2 | Trockenwarentechnologie 2 – a3 Roh-, Hilfs- und Zusatzstoffe, Pack- und Verbrauchsmaterial für die Produktion bereitstellen und kontrollieren– a6 die Einführung von neuen oder weiterentwickelten Lebensmitteln oder Getränken begleiten– b2 Herstellungsprozesse von Lebensmitteln kontrollieren und dokumentieren– b3 Herstellungsprozesse von Lebensmitteln überwachen und steuern– e2 Lebensmittel oder Getränke für weitere Prozesse freigeben– f1 einfache Störungen an Produktionsanlagen analysieren und beheben– f2 Abweichungen in der Produktion von Lebensmitteln oder Getränken analysieren und Lösungen im Team entwickeln |  |  | 4 |  |
 | 1 | D1 | Zuckerwaren- und Schokoladetechnologie 1 – a3 Roh-, Hilfs- und Zusatzstoffe, Pack- und Verbrauchsmaterial für die Produktion bereitstellen und kontrollieren– b2 Herstellungsprozesse von Lebensmitteln kontrollieren und dokumentieren– b3 Herstellungsprozesse von Lebensmitteln überwachen und steuern– e2 Lebensmittel oder Getränke für weitere Prozesse freigeben– f2 Abweichungen in der Produktion von Lebensmitteln oder Getränken analysieren und Lösungen im Team entwickeln |  |  |  | 2 |
 | 2 | D2 | Zuckerwaren- und Schokoladetechnologie 2 – a3 Roh-, Hilfs- und Zusatzstoffe, Pack- und Verbrauchsmaterial für die Produktion bereitstellen und kontrollieren– b2 Herstellungsprozesse von Lebensmitteln kontrollieren und dokumentieren– b3 Herstellungsprozesse von Lebensmitteln überwachen und steuern– e2 Lebensmittel oder Getränke für weitere Prozesse freigeben– f2 Abweichungen in der Produktion von Lebensmitteln oder Getränken analysieren und Lösungen im Team entwickeln |  |  |  | 3 |
 | 2 | D3 | Rezepte entwickeln und umsetzen – a3 Roh-, Hilfs- und Zusatzstoffe, Pack- und Verbrauchsmaterial für die Produktion bereitstellen und kontrollieren– b2 Herstellungsprozesse von Lebensmitteln kontrollieren und dokumentieren– b3 Herstellungsprozesse von Lebensmitteln überwachen und steuern– e2 Lebensmittel oder Getränke für weitere Prozesse freigeben– f2 Abweichungen in der Produktion von Lebensmitteln oder Getränken analysieren und Lösungen im Team entwickeln |  |  |  | 2 |
-| Total | 10 | 7 | 8 | 7 |  |  |
+| Total | 10 | 7 | 8 | 7[^6] |  |  |
 
 ###### Art. 9 Überbetriebliche Kurse für den Beruf Brau- und Getränketechnologin EFZ / Brau- und Getränketechnologe EFZ
 
@@ -234,7 +234,7 @@ Die Bildung in beruflicher Praxis im Betrieb umfasst über die ganze Dauer der b
 
 ###### Art. 10
 
-<sup>1</sup> Mit dem Inkrafttreten dieser Verordnung liegt ein Bildungsplan[^6] der zuständigen Organisation der Arbeitswelt vor.
+<sup>1</sup> Mit dem Inkrafttreten dieser Verordnung liegt ein Bildungsplan[^7] der zuständigen Organisation der Arbeitswelt vor.
 
 <sup>2</sup>
 
@@ -343,7 +343,7 @@ Im Qualifikationsverfahren mit Abschlussprüfung werden die Handlungskompetenzen
 | 3 | Präsentation | 10 % |
 | 4 | Fachgespräch | 20 % |
 
-- b. Allgemeinbildung: Der Qualifikationsbereich richtet sich nach der Verordnung des SBFI vom 9. April 2025[^7] über Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung[^8].
+- b. Allgemeinbildung: Der Qualifikationsbereich richtet sich nach der Verordnung des SBFI vom 9. April 2025[^8] über Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung[^9].
 
 <sup>2</sup> In jedem Qualifikationsbereich beurteilen mindestens zwei Prüfungsexpertinnen oder -experten die Leistungen.
 
@@ -446,7 +446,7 @@ Sie hat insbesondere folgende Aufgaben:
 
 ###### Art. 24 Aufhebung eines anderen Erlasses
 
-Die Verordnung des SBFI vom 5. September 2012[^9] über die berufliche Grundbildung Lebensmitteltechnologin/Lebensmitteltechnologe mit eidgenössischem Fähigkeitszeugnis (EFZ) wird aufgehoben.
+Die Verordnung des SBFI vom 5. September 2012[^10] über die berufliche Grundbildung Lebensmitteltechnologin/Lebensmitteltechnologe mit eidgenössischem Fähigkeitszeugnis (EFZ) wird aufgehoben.
 
 ###### Art. 25 Übergangsbestimmungen und erstmalige Anwendung einzelner Bestimmungen
 
@@ -467,7 +467,8 @@ Diese Verordnung tritt am 1. Januar 2025 in Kraft.
 [^3]: SR 822.115
 [^4]: SR 412.101.241
 [^5]: Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. Jan. 2026 angepasst (siehe AS 2025 593).
-[^6]: Der Bildungsplan vom 3. Mai 2024 ist zu finden auf der Website des SBFI über das Berufsverzeichnis unter: www.bvz.admin.ch > Berufe A–Z.
-[^7]: SR 412.101.241
-[^8]: Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. Jan. 2026 angepasst (siehe AS 2025 593).
-[^9]: [AS 2012 6277; 2017 7331 Ziff. I 134 und II 134; 2024 156]
+[^6]: Berichtigung vom 15. April 2026 (AS 2026 150).
+[^7]: Der Bildungsplan vom 3. Mai 2024 ist zu finden auf der Website des SBFI über das Berufsverzeichnis unter: www.bvz.admin.ch > Berufe A–Z.
+[^8]: SR 412.101.241
+[^9]: Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. Jan. 2026 angepasst (siehe AS 2025 593).
+[^10]: [AS 2012 6277; 2017 7331 Ziff. I 134 und II 134; 2024 156]
