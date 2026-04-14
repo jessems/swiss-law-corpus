@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2024/238"
 title: "Ordinanza della SEFRI del 3 maggio 2024 sulla formazione professionale di base delle professioni con AFC nel campo professionale «Tecnologie alimentari»"
 lang: "it"
-version: "2026-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2024/238/20260101/it/xml/fedlex-data-admin-ch-eli-cc-2024-238-20260101-it-xml.xml"
+version: "2026-04-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2024/238/20260415/it/xml/fedlex-data-admin-ch-eli-cc-2024-238-20260415-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -12,7 +12,7 @@ format: "akn"
 
 Ordinanza della SEFRI <br>sulla formazione professionale di base <br>delle professioni con AFC <br>nel campo professionale «Tecnologie alimentari»
 
-del 3 maggio 2024 (Stato 1° gennaio 2026)
+del 3 maggio 2024 (Stato 15 aprile 2026)
 
 | 21418 | Tecnica alimentarista AFC / Tecnico alimentarista AFC Lebensmitteltechnologin EFZ / Lebensmitteltechnologe EFZ Technologue en denrées alimentaires CFC |
 |---|---|
@@ -196,12 +196,12 @@ La formazione professionale pratica in azienda comprende in media quattro giorna
 | 2 | A2 | Prodotti di panetteria fine e di biscotteria – b2 Controllare e documentare il processo di produzione di alimenti – b3 Monitorare e gestire il processo di produzione di alimenti– d1 Avviare gli impianti di riempimento o confezionamento– e2 Approvare alimenti o bevande per ulteriori processi– f1 Analizzare e risolvere semplici guasti agli impianti di produzione | 5 |  |  |  |
 | 2 | B1 | Prodotti carnei – b3 Monitorare e gestire i processi di produzione di alimenti– d1 Avviare gli impianti di riempimento o confezionamento |  | 2 |  |  |
 | 2 | B2 | Prodotti pronti e sostitutivi della carne – b3 Monitorare e gestire i processi di produzione di alimenti– d1 Avviare gli impianti di riempimento o confezionamento |  | 5 |  |  |
-| 1 | C1 | Tecnologia dei prodotti secchi 1 – a3 Preparare e controllare materie prime, coadiuvanti, additivi, materiali di imballaggio e di consumo per la produzione– a6 Seguire l’introduzione di alimenti o bevande nuovi o perfezionati– b2 Controllare e documentare il processo di produzione di alimenti– b3 Monitorare e gestire il processo di produzione di alimenti– e2 Approvare alimenti o bevande per ulteriori processi– f1 Analizzare e risolvere semplici guasti agli impianti di produzione– f2 Analizzare anomalie nella produzione di alimenti e bevande e sviluppare soluzioni nel team |  |  | 4 |  |
+| 2 | C1 | Tecnologia dei prodotti secchi 1 – a3 Preparare e controllare materie prime, coadiuvanti, additivi, materiali di imballaggio e di consumo per la produzione– a6 Seguire l’introduzione di alimenti o bevande nuovi o perfezionati– b2 Controllare e documentare il processo di produzione di alimenti– b3 Monitorare e gestire il processo di produzione di alimenti– e2 Approvare alimenti o bevande per ulteriori processi– f1 Analizzare e risolvere semplici guasti agli impianti di produzione– f2 Analizzare anomalie nella produzione di alimenti e bevande e sviluppare soluzioni nel team |  |  | 4 |  |
 | 2 | C2 | Tecnologia dei prodotti secchi 2 – a3 Preparare e controllare materie prime, coadiuvanti, additivi, materiali di imballaggio e di consumo per la produzione– a6 Seguire l’introduzione di alimenti o bevande nuovi o perfezionati– b2 Controllare e documentare il processo di produzione di alimenti– b3 Monitorare e gestire il processo di produzione di alimenti– e2 Approvare alimenti o bevande per ulteriori processi– f1 Analizzare e risolvere semplici guasti agli impianti di produzione– f2 Analizzare anomalie nella produzione di alimenti o bevande e sviluppare soluzioni nel team |  |  | 4 |  |
 | 1 | D1 | Tecnologia dei prodotti dolciari e del cioccolato 1 – a3 Preparare e controllare materie prime, coadiuvanti, additivi, materiali di imballaggio e di consumo per la produzione– b2 Controllare e documentare il processo di produzione di alimenti– b3 Monitorare e gestire il processo di produzione di alimenti– e2 Approvare alimenti o bevande per ulteriori processi– f2 Analizzare anomalie nella produzione di alimenti o bevande e sviluppare soluzioni nel team |  |  |  | 2 |
 | 2 | D2 | Tecnologia dei prodotti dolciari e del cioccolato 2 – a3 Preparare e controllare materie prime, coadiuvanti, additivi, materiali di imballaggio e di consumo per la produzione– b2 Controllare e documentare il processo di produzione di alimenti– b3 Monitorare e gestire il processo di produzione di alimenti– e2 Approvare alimenti o bevande per ulteriori processi– f2 Analizzare anomalie nella produzione di alimenti o bevande e sviluppare soluzioni nel team |  |  |  | 3 |
 | 2 | D3 | Sviluppo e realizzazione di ricette – a3 Preparare e controllare materie prime, coadiuvanti, additivi, materiali di imballaggio e di consumo per la produzione– b2 Controllare e documentare il processo di produzione di alimenti– b3 Monitorare e gestire il processo di produzione di alimenti– e2 Approvare alimenti o bevande per ulteriori processi– f2 Analizzare anomalie nella produzione di alimenti o bevande e sviluppare soluzioni nel team |  |  |  | 2 |
-| Totale | 10 | 7 | 8 | 7 |  |  |
+| Totale | 10 | 7 | 8 | 7.[^6] |  |  |
 
 ###### Art. 9 Corsi interaziendali per tecnico della birrificazione e delle bevande AFC
 
@@ -234,7 +234,7 @@ La formazione professionale pratica in azienda comprende in media quattro giorna
 
 ###### Art. 10
 
-<sup>1</sup> All’entrata in vigore della presente ordinanza è disponibile un piano di formazione[^6] della competente organizzazione del mondo del lavoro.
+<sup>1</sup> All’entrata in vigore della presente ordinanza è disponibile un piano di formazione[^7] della competente organizzazione del mondo del lavoro.
 
 <sup>2</sup>
 
@@ -343,7 +343,7 @@ Nella procedura di qualificazione con esame finale sono esaminate, nel modo sott
 | 3 | Presentazione | 10 % |
 | 4 | Colloquio professionale | 20 % |
 
-- b. «cultura generale»: a questo campo di qualificazione si applica l’ordinanza della SEFRI del 9 aprile 2025[^7] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base[^8].
+- b. «cultura generale»: a questo campo di qualificazione si applica l’ordinanza della SEFRI del 9 aprile 2025[^8] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base[^9].
 
 <sup>2</sup> Per ogni campo di qualificazione la valutazione è effettuata da almeno due periti d’esame.
 
@@ -446,7 +446,7 @@ Essa svolge in particolare i compiti seguenti:
 
 ###### Art. 24 Abrogazione di un altro atto normativo
 
-L’ordinanza della SEFRI del 5 settembre 2012[^9] sulla formazione professionale di base Tecnologa alimentarista / Tecnologo alimentarista con attestato federale di capacità (AFC) è abrogata.
+L’ordinanza della SEFRI del 5 settembre 2012[^10] sulla formazione professionale di base Tecnologa alimentarista / Tecnologo alimentarista con attestato federale di capacità (AFC) è abrogata.
 
 ###### Art. 25 Disposizioni transitorie e prima applicazione di singole disposizioni
 
@@ -467,7 +467,8 @@ La presente ordinanza entra in vigore il 1° gennaio 2025.
 [^3]: RS 822.115
 [^4]: RS 412.101.241
 [^5]: Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° gen. 2026 (vedi RU 2025 593).
-[^6]: Il piano del 3 maggio 2024 è disponibile sul sito SEFRI nell’elenco delle professioni: www.bvz.admin.ch > Professioni A–Z.
-[^7]: RS 412.101.241
-[^8]: Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° gen. 2026 (vedi RU 2025 593).
-[^9]: [RU 2012 6277; 2017 7331 I 34, II 134; 2024 156]
+[^6]: Correzione del 15 apr. 2026 (RU 2026 150).
+[^7]: Il piano del 3 maggio 2024 è disponibile sul sito SEFRI nell’elenco delle professioni: www.bvz.admin.ch > Professioni A–Z.
+[^8]: RS 412.101.241
+[^9]: Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° gen. 2026 (vedi RU 2025 593).
+[^10]: [RU 2012 6277; 2017 7331 cifra I n. 34, cifra II n. 134; 2024 156]
