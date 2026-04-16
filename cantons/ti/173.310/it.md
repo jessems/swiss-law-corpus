@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "173.310"
 title: "Regolamento concernente le funzioni e le classificazioni dei dipendenti dello Stato"
 lang: "it"
-version: "2026-03-01"
-source: "https://www.lexfind.ch/tolv/259307/it"
+version: "2026-04-17"
+source: "https://www.lexfind.ch/tolv/260645/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21126"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 173.310
 Regolamento
 concernente le funzioni e le classificazioni dei dipendenti dello Stato
-dell’11 luglio 2017 (stato 1° marzo 2026)
+dell’11 luglio 2017 (stato 17 aprile 2026)
 IL CONSIGLIO DI STATO
 DELLA REPUBBLICA E CANTONE TICINO
 richiamata la legge sugli stipendi degli impiegati dello Stato e dei docenti del 23 gennaio 2017, in
@@ -906,7 +906,7 @@ FD
 Vicedirettore/trice Organizzazione sociopsichiatrica cantonale
 Medico psichiatra direttore/trice di settore
 Direttore/trice Centro abitativo, ricreativo e di lavoro
-Direttore/trice medico Clinica Pischiatrica Cantonale
+Direttore/trice medico Clinica psichiatrica cantonale
 Direttore/trice delle cure
 Responsabile del Servizio di psicologia clinica e psicoterapia OSC
 Medico psichiatra aggiunto/a
@@ -3275,6 +3275,7 @@ Cancelliere/a I
 Ispettore/trice giurista II
 Cancelliere/a II
 Relationship manager III
+Capo servizio II
 Bibliotecario/a I
 Segretario/a delle camere
 Capo servizio III
@@ -3318,6 +3319,7 @@ FD
 10
 10
 7
+7
 6
 6
 6
@@ -3353,17 +3355,17 @@ Segretario/a II
 MAGISTRATURA DEI MINORENNI
 Segretario/a giudiziario/a I
 Segretario/a giudiziario/a II
-Segretario/a giudiziario/a III
 
 11
 10
-7
 
 173.310
+Segretario/a giudiziario/a III
 Operatore/trice sociale I
 Operatore/trice sociale II
 Segretario/a II
 
+7
 6
 5
 4
@@ -3436,6 +3438,6 @@ Modifiche: BU 2017, 383 e 402; BU 2018, 4, 5, 6, 206, 220, 265, 409 e 471; BU 20
 386, 398 e 441; BU 2020, 16, 145, 203, 226, 324, 380 e 408; BU 2021, 31, 115, 143, 237, 273, 279,
 305 e 313; BU 2022, 35, 44, 126, 139, 189, 216, 219, 231, 245, 246 e 247; BU 2023, 3, 27, 128, 193,
 259, 293, 317, 371 e 424; BU 2024, 24, 73, 126, 168, 263 e 325; BU 2025, 45, 53, 83, 160, 176 e 332;
-BU 2026, 3, 88.
+BU 2026, 3, 88 e 129.
 
 23
