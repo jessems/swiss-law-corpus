@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "RiE 152.100"
 title: "Geschäftsordnung des Einwohnerrats der Einwohnergemeinde Riehen"
 lang: "de"
-version: "2024-01-01"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/RiE%20152.100/versions/6116/show_as_json"
+version: "2026-04-20"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/RiE%20152.100/versions/6802/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4984"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ RiE 152.100
 
 Geschäftsordnung des Einwohnerrats der Einwohnergemeinde Riehen
 
-Vom 24. Oktober 2002 (Stand 1. Januar 2024)
+Vom 24. Oktober 2002 (Stand 20. April 2026)
 
 Der Einwohnerrat der Einwohnergemeinde Riehen
 
@@ -427,15 +427,19 @@ erlässt auf Antrag seiner Kommission und gestützt auf die §§ 21 Abs. 3 lit. 
 
 ###### § 43a \* Finanzkommission \*
 
-<sup>1</sup> Die Finanzkommission besteht in der Regel aus sieben bis elf Mitgliedern. Bei der Zusammensetzung der Kommission berücksichtigt der Einwohnerrat die Stärke der Fraktionen. \*
+<sup>1</sup> Die Finanzkommission besteht aus 7 bis 11 Mitgliedern. Bei der Zusammensetzung der Kommission berücksichtigt der Einwohnerrat die Stärke der Fraktionen. \*
 
 <sup>2</sup> Der Finanzkommission obliegt die Aufsicht über den Finanzhaushalt der Gemeinde. Sie hat insbesondere folgende Aufgaben: \*
 
 - a) \* Prüfung, Berichterstattung und Antragsstellung an den Einwohnerrat:
   -  zum Aufgaben- und Finanzplan, Budget und Jahresbericht aus finanzieller Sicht,
   -  zu den finanziell orientierten Entwicklungszielen,
-  -  zu weiteren Geschäften und Berichten, soweit aus übergeordneter finanzpolitischer Sicht ein Bedarf besteht;
+  -  zu weiteren Geschäften und Berichten, soweit aus finanzpolitischer Sicht ein Bedarf besteht;
 - b) \* Diskussion der Finanzstrategie und der Planungsrichtlinien und Unterbreitung von Empfehlungen an den Gemeinderat.
+
+<sup>3</sup> Die Finanzkommission hat das Recht zur Einsicht in sämtliche Gemeindeakten, soweit nicht schwerwiegende private oder öffentliche Interessen entgegenstehen. \*
+
+<sup>4</sup> Behördenmitglieder und Mitarbeitende der Gemeinde sind ihr gegenüber auskunftspflichtig. \*
 
 ###### § 43b \* Präsidien der Geschäftsprüfungskommission und der Finanzkommission
 
@@ -481,12 +485,7 @@ erlässt auf Antrag seiner Kommission und gestützt auf die §§ 21 Abs. 3 lit. 
 - d) \* sie können zum Jahresbericht, soweit er den Stand der Zielerreichung betrifft, einen Bericht verfassen;
 - e) \* sie können parlamentarische Vorstösse einreichen.
 
-<sup>2</sup> Zu ihren Aufgaben gehören insbesondere:
-
-- a) die Vorberatung der Leistungsaufträge zu Handen des Rats;
-- b) die Antragstellung betreffend Erlass und Änderung von Leistungsaufträgen;
-- c) die Vorberatung der Verpflichtungskredite;
-- d) die Wirkungskontrolle anhand der periodischen Leistungsberichte.
+<sup>2</sup> … \*
 
 <sup>3</sup> Die Sachkommissionen können innerhalb ihres Aufgabenbereichs von sich aus Themen aufgreifen und parlamentarische Vorstösse einreichen. \*
 
@@ -780,6 +779,11 @@ KB 20.11.2002
 | 22.11.2023 | 01.01.2024 | § 54 Abs. 6. | aufgehoben | KB 25.11.2023 |
 | 22.11.2023 | 01.01.2024 | § 54a | eingefügt | KB 25.11.2023 |
 | 22.11.2023 | 01.01.2024 | § 54b | eingefügt | KB 25.11.2023 |
+| 26.11.2025 | 20.04.2026 | § 43a Abs. 1 | geändert | KB 29.11.2025 |
+| 26.11.2025 | 20.04.2026 | § 43a Abs. 2, lit. a), 3. | geändert | KB 29.11.2025 |
+| 26.11.2025 | 20.04.2026 | § 43a Abs. 3 | eingefügt | KB 29.11.2025 |
+| 26.11.2025 | 20.04.2026 | § 43a Abs. 4 | eingefügt | KB 29.11.2025 |
+| 26.11.2025 | 20.04.2026 | § 47 Abs. 2 | aufgehoben | KB 29.11.2025 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -870,9 +874,13 @@ KB 20.11.2002
 | § 43a | 28.04.2010 | 07.06.2010 | eingefügt | - |
 | § 43a | 15.12.2021 | 01.01.2023 | Titel geändert | KB 18.12.2021 |
 | § 43a Abs. 1 | 15.12.2021 | 01.01.2023 | geändert | KB 18.12.2021 |
+| § 43a Abs. 1 | 26.11.2025 | 20.04.2026 | geändert | KB 29.11.2025 |
 | § 43a Abs. 2 | 15.12.2021 | 01.01.2023 | geändert | KB 18.12.2021 |
 | § 43a Abs. 2, lit. a) | 15.12.2021 | 01.01.2023 | eingefügt | KB 18.12.2021 |
+| § 43a Abs. 2, lit. a), 3. | 26.11.2025 | 20.04.2026 | geändert | KB 29.11.2025 |
 | § 43a Abs. 2, lit. b) | 15.12.2021 | 01.01.2023 | eingefügt | KB 18.12.2021 |
+| § 43a Abs. 3 | 26.11.2025 | 20.04.2026 | eingefügt | KB 29.11.2025 |
+| § 43a Abs. 4 | 26.11.2025 | 20.04.2026 | eingefügt | KB 29.11.2025 |
 | § 43b | 15.12.2021 | 01.01.2023 | eingefügt | KB 18.12.2021 |
 | § 43b Abs. 1<sup>bis</sup> | 22.11.2023 | 01.01.2024 | eingefügt | KB 25.11.2023 |
 | § 43c | 15.12.2021 | 01.01.2023 | eingefügt | KB 18.12.2021 |
@@ -887,6 +895,7 @@ KB 20.11.2002
 | § 47 Abs. 1, lit. c) | 15.12.2021 | 01.01.2023 | eingefügt | KB 18.12.2021 |
 | § 47 Abs. 1, lit. d) | 15.12.2021 | 01.01.2023 | eingefügt | KB 18.12.2021 |
 | § 47 Abs. 1, lit. e) | 15.12.2021 | 01.01.2023 | eingefügt | KB 18.12.2021 |
+| § 47 Abs. 2 | 26.11.2025 | 20.04.2026 | aufgehoben | KB 29.11.2025 |
 | § 47 Abs. 3 | 28.04.2010 | 07.06.2010 | geändert | - |
 | § 48 Abs. 3 | 28.04.2010 | 07.06.2010 | eingefügt | - |
 | § 49a | 28.04.2010 | 07.06.2010 | eingefügt | - |
