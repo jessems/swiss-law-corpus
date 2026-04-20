@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "184.13"
 title: "Verordnung über den virtuellen Schalter"
 lang: "de"
-version: "2023-12-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/184.13/versions/7874/show_as_json"
+version: "2026-04-21"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/184.13/versions/8712/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33325"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung über den virtuellen Schalter
 
 (VSV)
 
-vom 20.11.2023 (Fassung in Kraft getreten am 01.12.2023)
+vom 20.11.2023 (Fassung in Kraft getreten am 21.04.2026)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -23,7 +23,7 @@ gestützt auf das E-Government-Gesetz vom 18. Dezember 2020 (E-GovG), insbesonde
 
 gestützt auf die Verordnung vom 28. Juni 2021 über die Governance der Digitalisierung und der Informationssysteme des Staates;
 
-gestützt auf die Stellungnahme der E-Government-Kommission vom 9. Novembre 2023;
+gestützt auf die Stellungnahme der E-Government-Kommission vom 9. November 2023;
 
 auf Antrag der Staatskanzlei,
 
@@ -39,7 +39,7 @@ beschliesst:
 
 ###### Art. 2 Verantwortliche Organe
 
-<sup>1</sup> Die Staatskanzlei (Kanzlei) ist das Organ, das mit der strategischen Ausrichtung des virtuellen Schalters beauftragt ist. Sie koordiniert dessen Entwicklung sowie die Einführung und die Nachverfolgung neuer Leistungen. Sie erlässt zu diesem Zweck die erforderlichen Richtlinien.
+<sup>1</sup> Die Informatikkommission Allgemeine Verwaltung (IKAV) ist das Organ, das mit der strategischen Ausrichtung des virtuellen Schalters beauftragt ist. Sie koordiniert dessen Entwicklung sowie die Einführung und die Nachverfolgung neuer Leistungen. Sie erlässt zu diesem Zweck die erforderlichen Richtlinien.
 
 <sup>2</sup> Für die technische Entwicklung, den technischen Unterhalt und Betrieb und die technische Weiterentwicklung sowie die Informatiksicherheit des Schalters ist gemäss der Verordnung vom 28. Juni 2021 über die Governance der Digitalisierung und der Informationssysteme des Staates (GDISV) das Amt für Informatik und Telekommunikation (ITA) zuständig.
 
@@ -144,7 +144,7 @@ beschliesst:
 
 <sup>1</sup> Die Staatskanzlei ist zuständig für das Erlassen von Allgemeinen Nutzungsbedingungen des virtuellen Schalters.
 
-<sup>2</sup> Jede neue Version oder wesentliche Änderung der Allgemeinen Nutzungsbedingungen wird vorab der E-Government-Kommission des Staates (EGovK) unterbreitet.
+<sup>2</sup> Jede neue Version oder wesentliche Änderung der Allgemeinen Nutzungsbedingungen wird vorab der IKAV unterbreitet.
 
 <sup>3</sup> Falls die Allgemeinen Nutzungsbedingungen geändert werden, wird jede Benutzerin und jeder Benutzer aufgefordert, die neuen Bedingungen zu akzeptieren. Solange die neuen Bedingungen nicht angenommen wurden, kann die Nutzung des virtuellen Schalters eingeschränkt oder gesperrt werden.
 
@@ -181,11 +181,11 @@ beschliesst:
 
 <sup>1</sup> Die Einrichtung jeder neuen Leistung im virtuellen Schalter bedarf der vorgängigen Zustimmung der zuständigen Direktion, die überprüft, ob die geltenden rechtlichen Grundlagen eingehalten werden. Die autonomen Einheiten im Sinne von Artikel 2 Abs. 2 GDISV führen diese Überprüfung selbst durch.
 
-<sup>2</sup> Eine neue Leistung wird gemäss den Bestimmungen über das Management von Informatikprojekten gemäss GDISV hinzugefügt. Die EGovK führt eine Roadmap der Leistungen und legt deren Priorisierung bei der Umsetzung fest.
+<sup>2</sup> Eine neue Leistung wird gemäss den Bestimmungen über das Management von Informatikprojekten gemäss GDISV hinzugefügt. Die IKAV führt eine Roadmap der Leistungen und legt deren Priorisierung bei der Umsetzung fest.
 
 ###### Art. 15 Online-Leistungen der Verwaltung – Leistungen von Gemeinden und Gemeindeverbänden
 
-<sup>1</sup> Die Einrichtung neuer Leistungen der Gemeinden wird in einer Vereinbarung zwischen dem Staat und den Gemeinden geregelt. Das Genehmigungsorgan im Sinne von Artikel 14 Abs. 1 ist der Freiburger Gemeindeverband oder ein anderes von ihm bezeichnetes Organ. Die EGovK nimmt die Leistungen der Gemeinden in ihre Roadmap auf.
+<sup>1</sup> Die Einrichtung neuer Leistungen der Gemeinden wird in einer Vereinbarung zwischen dem Staat und den Gemeinden geregelt. Das Genehmigungsorgan im Sinne von Artikel 14 Abs. 1 ist der Freiburger Gemeindeverband oder ein anderes von ihm bezeichnetes Organ. Die IKAV nimmt die Leistungen der Gemeinden in ihre Roadmap auf.
 
 <sup>2</sup> Das Hinzufügen und das Verwalten von Leistungen der Gemeinden im virtuellen Schalter werden von den Gemeinden finanziert. Der Staatsrat kann aber eine bis zum 31. Dezember 2026 befristete finanzielle Unterstützung vorsehen.
 
@@ -310,9 +310,19 @@ beschliesst:
 | Beschluss | Berührtes Element | Änderungstyp | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | 20.11.2023 | Erlass | Grunderlass | 01.12.2023 | 2023_102 |
+| 21.04.2026 | Art. 2 Abs. 1 | geändert | 21.04.2026 | 2026_035 |
+| 21.04.2026 | Art. 5 Abs. 3 | geändert | 21.04.2026 | 2026_035 |
+| 21.04.2026 | Art. 11 Abs. 2 | geändert | 21.04.2026 | 2026_035 |
+| 21.04.2026 | Art. 14 Abs. 2 | geändert | 21.04.2026 | 2026_035 |
+| 21.04.2026 | Art. 15 Abs. 1 | geändert | 21.04.2026 | 2026_035 |
 
 # Änderungstabelle – Nach Artikel
 
 | Berührtes Element | Änderungstyp | Beschluss | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 20.11.2023 | 01.12.2023 | 2023_102 |
+| Art. 2 Abs. 1 | geändert | 21.04.2026 | 21.04.2026 | 2026_035 |
+| Art. 5 Abs. 3 | geändert | 21.04.2026 | 21.04.2026 | 2026_035 |
+| Art. 11 Abs. 2 | geändert | 21.04.2026 | 21.04.2026 | 2026_035 |
+| Art. 14 Abs. 2 | geändert | 21.04.2026 | 21.04.2026 | 2026_035 |
+| Art. 15 Abs. 1 | geändert | 21.04.2026 | 21.04.2026 | 2026_035 |
