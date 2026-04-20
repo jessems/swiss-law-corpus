@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "17.16"
 title: "Verordnung über die Informationssicherheit"
 lang: "de"
-version: "2023-08-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/17.16/versions/7807/show_as_json"
+version: "2026-04-21"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/17.16/versions/8539/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/34359"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung über die Informationssicherheit
 
 (ISV)
 
-vom 06.07.2023 (Fassung in Kraft getreten am 01.08.2023)
+vom 06.07.2023 (Fassung in Kraft getreten am 21.04.2026)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -148,7 +148,7 @@ beschliesst:
 <sup>1</sup> Die oder der IS-Delegierte arbeitet bei der Erfüllung ihrer oder seiner Aufgaben mit folgenden Personen und Organen zusammen und tauscht mit ihnen Informationen aus:
 
 - a) mit der KGS;
-- b) mit den Präsidentinnen und Präsidenten der Fachkommissionen für die kantonale Informatik (EGovK, IKU usw.);
+- b) mit den Präsidentinnen und Präsidenten der Fachkommissionen für die kantonale Informatik gemäss Artikel 15 der Verordnung über die Governance der Digitalisierung und der Informationssysteme des Staates (GDISV);
 - c) mit der oder den Personen, die beim ITA für die IT-Sicherheit verantwortlich sind;
 - d) mit den Informationssicherheitsverantwortlichen der Verwaltung und der autonomen Einheiten nach Artikel 2 Abs. 2;
 - e) mit den Verantwortlichen für die Bearbeitung;
@@ -167,7 +167,7 @@ beschliesst:
 - b) Es beteiligt sich am Austausch von Informationen, namentlich über das Risikomanagement, über Best Practices sowie über Probleme und Vorfälle im Bereich Informationssicherheit.
 - c) Es unterstützt die IS-Delegierte oder den IS-Delegierten bei der Erarbeitung der verschiedenen Dokumente, die sie oder er gemäss dieser Verordnung verfassen muss.
 
-<sup>3</sup> Das Netzwerk steht unter dem Vorsitz der oder des IS-Delegierten und besteht aus der oder dem Datenschutzbeauftragten und mindestens einer Vertreterin oder einem Vertreter pro Direktion (IS-Ansprechperson). Informationssicherheitsverantwortliche der autonomen Einheiten nach Artikel 2 Abs. 2 der Verordnung vom 28. Juni 2021 über die Governance der Digitalisierung und der Informationssysteme des Staates und der Gemeinden können ihm ebenfalls angehören.
+<sup>3</sup> Das Netzwerk steht unter dem Vorsitz der oder des IS-Delegierten und besteht aus der oder dem Datenschutzbeauftragten und mindestens einer Vertreterin oder einem Vertreter pro Direktion (IS-Ansprechperson). Informationssicherheitsverantwortliche der autonomen Einheiten nach Artikel 2 Abs. 2 GDISV und der Gemeinden können ihm ebenfalls angehören.
 
 ## 2.3 Fachorgane
 
@@ -224,9 +224,13 @@ beschliesst:
 | Beschluss | Berührtes Element | Änderungstyp | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | 06.07.2023 | Erlass | Grunderlass | 01.08.2023 | 2023_062 |
+| 21.04.2026 | Art. 11 Abs. 1, b) | geändert | 21.04.2026 | 2026_035 |
+| 21.04.2026 | Art. 12 Abs. 3 | geändert | 21.04.2026 | 2026_035 |
 
 # Änderungstabelle – Nach Artikel
 
 | Berührtes Element | Änderungstyp | Beschluss | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 06.07.2023 | 01.08.2023 | 2023_062 |
+| Art. 11 Abs. 1, b) | geändert | 21.04.2026 | 21.04.2026 | 2026_035 |
+| Art. 12 Abs. 3 | geändert | 21.04.2026 | 21.04.2026 | 2026_035 |

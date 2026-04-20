@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "17.16"
 title: "Verordnung über die Informationssicherheit"
 lang: "fr"
-version: "2023-08-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/17.16/versions/7807/show_as_json"
+version: "2026-04-21"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/17.16/versions/8539/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/34359"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Ordonnance sur la sécurité de l'information
 
 (OSI)
 
-du 06.07.2023 (version entrée en vigueur le 01.08.2023)
+du 06.07.2023 (version entrée en vigueur le 21.04.2026)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -148,7 +148,7 @@ Arrête:
 <sup>1</sup> Dans l'accomplissement de ses tâches, le ou la délégué‑e SI collabore et échange des informations avec:
 
 - a) la CSG;
-- b) les Présidents des commissions spécialisées de l'informatique cantonale (CoCyb, CIEns, etc.);
+- b) les présidents des commissions spécialisées de l'informatique cantonale au sens de l'article 15 de l'ordonnance sur la gouvernance de la digitalisation et des systèmes d'information de l'Etat (OGDSI);
 - c) la ou les personnes responsables de la sécurité informatique au sein du SITel;
 - d) les personnes responsables de la sécurité de l'information de l'administration et celles des unités autonomes au sens de l'article 2 al. 2;
 - e) les responsables du traitement;
@@ -167,7 +167,7 @@ Arrête:
 - b) il participe à l'échange d'informations, notamment sur la gestion des risques, sur les meilleures pratiques et sur les problèmes et les incidents dans le domaine de la sécurité de l'information;
 - c) il assiste le ou la délégué‑e SI dans l'élaboration des différents documents qu'il ou elle doit rédiger en vertu de la présente ordonnance.
 
-<sup>3</sup> Le réseau, présidé par le ou la délégué‑e SI, est composé du ou de la préposé‑e à la protection des données et d'au moins un représentant ou une représentante par Direction (correspondant ou correspondante SI). Il peut également accueillir des personnes responsables de la sécurité de l'information des unités autonomes, au sens de l'article 2 al. 2 de l'ordonnance du 28 juin 2021 sur la gouvernance de la digitalisation et des systèmes d'information de l'Etat, et des communes.
+<sup>3</sup> Le réseau, présidé par le ou la délégué‑e SI, est composé du ou de la préposé‑e à la protection des données et d'au moins un représentant ou une représentante par Direction (correspondant ou correspondante SI). Il peut également accueillir des personnes responsables de la sécurité de l'information des unités autonomes, au sens de l'article 2 al. 2 OGDSI , et des communes.
 
 ## 2.3 Organes spécialisés
 
@@ -224,9 +224,13 @@ Arrête:
 | Adoption | Elément touché | Type de modification | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | 06.07.2023 | Acte | acte de base | 01.08.2023 | 2023_062 |
+| 21.04.2026 | Art. 11 al. 1, b) | modifié | 21.04.2026 | 2026_035 |
+| 21.04.2026 | Art. 12 al. 3 | modifié | 21.04.2026 | 2026_035 |
 
 # Tableau des modifications – Par article
 
 | Elément touché | Type de modification | Adoption | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | Acte | acte de base | 06.07.2023 | 01.08.2023 | 2023_062 |
+| Art. 11 al. 1, b) | modifié | 21.04.2026 | 21.04.2026 | 2026_035 |
+| Art. 12 al. 3 | modifié | 21.04.2026 | 21.04.2026 | 2026_035 |
