@@ -4,8 +4,8 @@ sr: "0.631.112.514"
 eli: "https://fedlex.data.admin.ch/eli/cc/39/551_565_576"
 title: "Traité du 29 mars 1923 entre la Suisse et la Principauté de Liechtenstein concernant la réunion de la Principauté de Liechtenstein au territoire douanier suisse (avec protocole final et annexes)"
 lang: "fr"
-version: "2025-10-29"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/39/551_565_576/20251029/fr/xml/fedlex-data-admin-ch-eli-cc-39-551_565_576-20251029-fr-xml-1.xml"
+version: "2026-04-22"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/39/551_565_576/20260422/fr/xml/fedlex-data-admin-ch-eli-cc-39-551_565_576-20260422-fr-xml.xml"
 format: "akn"
 ---
 
@@ -25,7 +25,7 @@ Instruments de ratification échangés le 28 décembre 1923
 
 Entré en vigueur le 1<sup>er</sup> janvier 1924
 
-(État le 29 octobre 2025)
+(État le 22 avril 2026)
 
 Le Conseil fédéral suisse<br>et<br>Son Altesse Sérénissime le Prince régnant de Liechtenstein,
 
@@ -348,9 +348,9 @@ Berne, le vingt-neuf mars mil neuf cent vingt-trois (29 mars 1923).
 
 Annexes
 
-| **Annexe I** | – Liste des lois et autres prescriptions fédérales applicables dans la Principauté de Liechtenstein |
+| Annexe I | – Liste des lois et autres prescriptions fédérales applicables dans la Principauté de Liechtenstein |
 |---|---|
-| **Annexe II** | – Liste des traités internationaux applicables dans la Principauté de Liechtenstein |
+| Annexe II | – Liste des traités internationaux applicables dans la Principauté de Liechtenstein |
 
 [^1]: RO 39 564
 [^2]: Introduit par l’art. 1er de l’ac. du 26 nov. 1990, approuvé par l’Ass. féd. le 21 juin 1991 et en vigueur depuis le 28 août 1991 (RO 1991 2212, 2211; FF 1991 I 573).
