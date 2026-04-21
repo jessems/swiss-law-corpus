@@ -4,8 +4,8 @@ sr: "0.748.095.14"
 eli: "https://fedlex.data.admin.ch/eli/cc/2003/487"
 title: "Échange de notes du 27 janvier 2003 entre la Suisse et le Liechtenstein concernant la collaboration entre les autorités suisses et liechtensteinoises dans le secteur de l'aviation civile (avec annexes)"
 lang: "fr"
-version: "2025-10-29"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/487/20251029/fr/xml/fedlex-data-admin-ch-eli-cc-2003-487-20251029-fr-xml-1.xml"
+version: "2026-04-22"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2003/487/20260422/fr/xml/fedlex-data-admin-ch-eli-cc-2003-487-20260422-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -17,7 +17,7 @@ RO **2003** 3431
 
 Entré en vigueur le 27 janvier 2003
 
-(État le 29 octobre 2025)
+(État le 22 avril 2026)
 
 Traduction
 
@@ -79,9 +79,9 @@ L’Ambassade de la Principauté de Liechtenstein saisit également cette occasi
 
 Annexes
 
-| **Annexe I** | – Liste des lois et autres prescriptions fédérales applicables dans la Principauté de Liechtenstein |
+| Annexe I | – Liste des lois et autres prescriptions fédérales applicables dans la Principauté de Liechtenstein |
 |---|---|
-| **Annexe II** | – Liste des traités internationaux applicables dans la Principauté de Liechtenstein |
+| Annexe II | – Liste des traités internationaux applicables dans la Principauté de Liechtenstein |
 
 [^1]: FF 1992 IV 1
 [^2]: [RO 1973 973, 1998 2532, 2001 2895]
