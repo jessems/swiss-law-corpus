@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/366"
 title: "Ordonnance du 5 juin 2015 sur la protection contre les substances et les préparations dangereuses (Ordonnance sur les produits chimiques, OChim)"
 short: "OChim"
 lang: "fr"
-version: "2025-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/366/20251201/fr/xml/fedlex-data-admin-ch-eli-cc-2015-366-20251201-fr-xml-2.xml"
+version: "2026-04-24"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/366/20260424/fr/xml/fedlex-data-admin-ch-eli-cc-2015-366-20260424-fr-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur la protection contre les substances et<br>les préparations da
 
 (Ordonnance sur les produits chimiques, OChim)
 
-du 5 juin 2015 (État le 1<sup>er</sup> décembre 2025)
+du 5 juin 2015 (État le 24 avril 2026)
 
 Le Conseil fédéral suisse,
 
@@ -43,7 +43,7 @@ La présente ordonnance règle:
 
 <sup>3</sup> La présente ordonnance s’applique aux substances et préparations radioactives pour autant qu’il ne s’agisse pas d’effets imputables à la radioactivité de ces substances et préparations.
 
-<sup>4</sup> Seuls les art. 5 à 7 et 81 s’appliquent aux cosmétiques définis à l’art. 53, al. 1, de l’ordonnance du 16 décembre 2016 sur les denrées alimentaires et les objets usuels[^13], destinés aux utilisateurs privés ou professionnels sous forme de produits finis, et pour autant qu’il s’agisse des intérêts de la protection de l’environnement et de la classification ou de l’évaluation des substances et préparations.[^14]
+<sup>4</sup> Seuls les art. 5 à 7 et 81 s’appliquent aux cosmétiques définis à l’art. 53, al. 1, de l’ordonnance du 16 décembre 2016 sur les denrées alimentaires et les objets usuels[^13], destinés aux utilisateurs privés ou professionnels sous forme de produits finis, et pour autant qu’il s’agisse des intérêts de la protection de l’environnement et de la classification ou de l’évaluation des substances et préparations en ce qui concerne leur dangerosité pour l’environnement.[^14]
 
 <sup>5</sup>
 
@@ -1829,7 +1829,7 @@ Les substances «Pigment Red 3100 (TKP 50106)», «Fadex (MU05004) AS PK» et «
 [^11]: RS 818.321
 [^12]: Introduit par l’annexe 4 ch. II 5 de l’O du 28 août 2024 sur les produits du tabac, en vigueur depuis le 1er oct. 2024 (RO 2024 491).
 [^13]: RS 817.02
-[^14]: Nouvelle teneur selon le ch. I de l’O du 31 janv. 2018, en vigueur depuis le 1er mars 2018 (RO 2018 801).
+[^14]: Nouvelle teneur selon le ch. I de l’O du 31 janv. 2018, en vigueur depuis le 1er mars 2018 (RO 2018 801). Erratum du 24 avr. 2026 (RO 2026 176).
 [^15]: Nouvelle teneur selon le ch. I de l’O du 31 janv. 2018, en vigueur depuis le 1er mars 2018 (RO 2018 801).
 [^16]: Nouvelle teneur selon le ch. I de l’O du 31 janv. 2018, en vigueur depuis le 1er mars 2018 (RO 2018 801).
 [^17]: RS 817.0
