@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2015/366"
 title: "Ordinanza del 5 giugno 2015 sulla protezione contro le sostanze e i preparati pericolosi (Ordinanza sui prodotti chimici, OPChim)"
 short: "OPChim"
 lang: "it"
-version: "2025-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/366/20251201/it/xml/fedlex-data-admin-ch-eli-cc-2015-366-20251201-it-xml-2.xml"
+version: "2026-04-24"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/366/20260424/it/xml/fedlex-data-admin-ch-eli-cc-2015-366-20260424-it-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sulla protezione contro le sostanze e i preparati pericolosi
 
 (Ordinanza sui prodotti chimici, OPChim)
 
-del 5 giugno 2015 (Stato 1° dicembre 2025)
+del 5 giugno 2015 (Stato 24 aprile 2026)
 
 Il Consiglio federale svizzero,
 
@@ -1829,7 +1829,7 @@ Le sostanze «Pigment Red 3100 (TKP 50106)», «Fadex (MU05004) AS PK» e «FSM-
 [^11]: RS 818.32
 [^12]: Introdotto dall’all. 4 cifra II n. 5 dell’O del 28 ago. 2024 sui prodotti del tabacco, in vigore dal 1° ott. 2024 (RU 2024 491).
 [^13]: RS 817.02
-[^14]: Nuovo testo giusta la cifra I dell’O del 31 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 801).
+[^14]: Nuovo testo giusta la cifra I dell’O del 31 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 801). La correzione del 24 apr. 2026, concerne soltanto il testo francese (RU 2026 176).
 [^15]: Nuovo testo giusta la cifra I dell’O del 31 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 801).
 [^16]: Nuovo testo giusta la cifra I dell’O del 31 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 801).
 [^17]: RS 817.0
@@ -1980,8 +1980,8 @@ Le sostanze «Pigment Red 3100 (TKP 50106)», «Fadex (MU05004) AS PK» e «FSM-
 [^162]: Abrogato dalla cifra I dell’O dell’11 mar. 2022, con effetto dal 1° mag. 2022 (RU 2022 220).
 [^163]: Introdotto dalla cifra I dell’O dell’11 mar. 2022, in vigore dal 1° mag. 2022 (RU 2022 220).
 [^164]: Introdotto dalla cifra I dell’O dell’11 mar. 2022, in vigore dal 1° mag. 2022 (RU 2022 220).
-[^165]: [RU 2005 2721, 2007 821, 2009 401 805, 2010 5223, 2011 5227, 2012 6103 6659, 2013 201 2673 3041 cifra I n. 3, 2014 2073 all. 11 n. 1 3857]
-[^166]: [RU 2005 2721, 2007 821, 2009 401 805, 2010 5223, 2011 5227, 2012 6103 6659, 2013 201 2673 3041 cifra I n.3, 2014 2073 all. 11 n. 1 3857]
+[^165]: [RU 2005 2721; 2007 821; 2009 401 805; 2010 5223; 2011 5227; 2012 6103, 6659; 2013 201, 2673, 3041 cifra I n. 3; 2014 2073 all. 11 n. 1, 3857]
+[^166]: [RU 2005 2721; 2007 821; 2009 401 805; 2010 5223; 2011 5227; 2012 6103, 6659; 2013 201, 2673, 3041 cifra I n.3; 2014 2073 all. 11 n. 1, 3857]
 [^167]: Regolamento (UE) n. 1297/2014 della Commissione, del 5 dicembre 2014, recante modifica, ai fini dell’adeguamento al progresso tecnico e scientifico, del regolamento (CE) n. 1272/2008 del Parlamento europeo e del Consiglio relativo alla classificazione, all’etichettatura e all’imballaggio delle sostanze e delle miscele, versione della GU L 350 del 6.12.2014, pag. 1.
 [^168]: RS 817.0
 [^169]: Introdotto dalla cifra I dell’O del 31 gen. 2018, in vigore dal 1° mar. 2018 (RU 2018 801).
