@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2022/151"
 title: "Ordinanza del 4 marzo 2022 che istituisce provvedimenti in relazione alla situazione in Ucraina"
 lang: "it"
-version: "2026-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/151/20260401/it/xml/fedlex-data-admin-ch-eli-cc-2022-151-20260401-it-xml.xml"
+version: "2026-04-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/151/20260425/it/xml/fedlex-data-admin-ch-eli-cc-2022-151-20260425-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -12,7 +12,7 @@ format: "akn"
 
 Ordinanza <br>che istituisce provvedimenti in relazione <br>alla situazione in Ucraina
 
-del 4 marzo 2022 (Stato 1° aprile 2026)
+del 4 marzo 2022 (Stato 25 aprile 2026)
 
 Il Consiglio federale svizzero,
 
@@ -546,7 +546,7 @@ Il divieto di cui al capoverso 1 non si applica:
 
 ###### Art. 12g[^157] Acquisto e importazione di gas naturale liquefatto
 
-<sup>1</sup> …
+<sup>1</sup> Sono vietati l’acquisto, l’importazione e il trasporto di gas naturale liquefatto della voce di tariffa doganale 2711 11 originario della Federazione Russa o proveniente dalla Federazione Russa.
 
 <sup>2</sup> È vietato fornire servizi di qualsiasi tipo, compresi i servizi finanziari, l’intermediazione e l’assistenza tecnica, così come concedere mezzi finanziari in relazione con il gas naturale liquefatto di cui al capoverso 1.
 
@@ -2087,7 +2087,12 @@ L’articolo 14*c* capoversi 1 e 2 non si applica:
 
 <sup>38</sup> L’articolo 11 capoverso 1<sup>bis</sup> non si applica agli affari concordati prima del 15 maggio 2025 ed eseguiti entro il 16 agosto 2025.[^440]
 
-<sup>39</sup> L’articolo 28*e* capoverso 1<sup>quater</sup> non si applica alla fornitura di software con finalità specifiche nel settore bancario e finanziario di cui all’allegato 32 numero 3, a condizione che ciò sia necessario per l’esecuzione entro il 31 gennaio 2026 di contratti conclusi prima del 30 ottobre 2025.[^441]
+<sup>39</sup>
+
+Il divieto di cui all’articolo 12*g* capoverso 1 non si applica ai contratti con scadenza superiore a un anno concordati prima del 26 febbraio 2026 ed eseguiti entro il 1° gennaio 2027 se tali contratti:
+
+- a. non riguardano l’acquisto, l’importazione, il transito o il trasporto di derivati del gas naturale;
+- b. non hanno subìto modifiche significative.[^441]
 
 <sup>40</sup> L’articolo 28*b*<sup>bis</sup> capoverso 1 non si applica all’esecuzione entro il 27 maggio 2026 dei contratti conclusi prima del 26 febbraio 2026.[^442]
 
@@ -4062,7 +4067,7 @@ Allegato 37
 [^438]: Introdotto dalla cifra I dell’O del 14 mag. 2025 (RU 2025 310). Nuovo testo giusta la cifra I dell’O del 25 feb. 2026, in vigore dal 26 feb. 2026 (RU 2026 92).
 [^439]: Introdotto dalla cifra I dell’O del 14 mag. 2025, in vigore dal 15 mag. 2025 (RU 2025 310).
 [^440]: Introdotto dalla cifra I dell’O del 14 mag. 2025, in vigore dal 15 mag. 2025 (RU 2025 310).
-[^441]: Introdotto dalla cifra I dell’O del 29 ott. 2025, in vigore dal 30 ott. 2025 (RU 2025 662).
+[^441]: Introdotto dalla cifra I dell’O del 29 ott. 2025 (RU 2025 662). Nuovo testo giusta la cifra I dell’O del 25 feb. 2026, in vigore dal 25 apr. 2026 (RU 2026 92).
 [^442]: Introdotto dalla cifra I dell’O del 25 feb. 2026, in vigore dal 26 feb. 2026 (RU 2026 92).
 [^443]: Introdotto dalla cifra I dell’O del 25 feb. 2026, in vigore dal 26 feb. 2026 (RU 2026 92).
 [^444]: Introdotto dalla cifra I dell’O del 25 feb. 2026, in vigore dal 26 feb. 2026 (RU 2026 92).
