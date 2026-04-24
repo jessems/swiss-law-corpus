@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2022/151"
 title: "Ordonnance du 4 mars 2022 instituant des mesures en lien avec la situation en Ukraine"
 lang: "fr"
-version: "2026-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/151/20260401/fr/xml/fedlex-data-admin-ch-eli-cc-2022-151-20260401-fr-xml.xml"
+version: "2026-04-25"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/151/20260425/fr/xml/fedlex-data-admin-ch-eli-cc-2022-151-20260425-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -12,7 +12,7 @@ format: "akn"
 
 Ordonnance<br>instituant des mesures en lien avec la situation <br>en Ukraine
 
-du 4 mars 2022 (État le 1<sup>er</sup> avril 2026)
+du 4 mars 2022 (État le 25 avril 2026)
 
 Le Conseil fédéral suisse,
 
@@ -546,7 +546,7 @@ L’interdiction prévue à l’al. 1 ne s’applique pas:
 
 ###### Art. 12g[^155] Achat et importation de gaz naturel liquéfié
 
-<sup>1</sup> …
+<sup>1</sup> L’achat, l’importation, le transit et le transport de gaz naturel liquéfié de la position tarifaire 2711 11 originaire ou provenant de la Fédération de Russie sont interdits.
 
 <sup>2</sup> La fourniture de services de toute sorte, y compris les services financiers, les services de courtage et l’assistance technique, ainsi que l’octroi de moyens financiers en lien avec le gaz naturel liquéfié visé à l’al. 1 sont interdits.
 
@@ -2087,7 +2087,12 @@ L’art. 14*c*, al. 1 et 2, ne s’applique pas:
 
 <sup>38</sup> L’art. 11, al. 1<sup>bis</sup>, ne s’applique pas aux opérations régies par un contrat antérieur au 15 mai 2025 et exécutées jusqu’au 16 août 2025.[^435]
 
-<sup>39</sup> L’art. 28*e*, al. 1<sup>quater</sup>, ne s’applique pas à la fourniture de logiciels ayant certaines utilisations dans le secteur bancaire et financier visés à l’annexe 32, ch. 3, si cela est nécessaire à l’exécution, jusqu’au 31 janvier 2026, de contrats conclus avant le 30 octobre 2025.[^436]
+<sup>39</sup>
+
+L’art. 12*g*, al. 1, ne s’applique pas aux contrats d’une durée supérieure à un an qui sont antérieurs au 26 février 2026 et exécutés jusqu’au 1<sup>er</sup> janvier 2027, pour autant que les conditions suivantes soient réunies:
+
+- a. ils ne portent pas sur l’achat, l’importation, le transit ou le transport d’un produit dérivé du gaz naturel;
+- b. ils n’ont pas subi de modifications significatives.[^436]
 
 <sup>40</sup> L’art. 28*b*<sup>bis</sup>, al. 1, ne s’applique pas aux contrats antérieurs au 26 février 2026 et exécutés jusqu’au 27 mai 2026.[^437]
 
@@ -4065,7 +4070,7 @@ Annexe 37
 [^433]: Introduit par le ch. I de l’O du 14 mai 2025 (RO 2025 310). Nouvelle teneur selon le ch. I de l’O du 25 fév. 2026, en vigueur depuis le 26 fév. 2026 (RO 2026 92).
 [^434]: Introduit par le ch. I de l’O du 14 mai 2025, en vigueur depuis le 15 mai 2025 (RO 2025 310).
 [^435]: Introduit par le ch. I de l’O du 14 mai 2025, en vigueur depuis le 15 mai 2025 (RO 2025 310).
-[^436]: Introduit par le ch. I de l’O du 29 oct. 2025, en vigueur depuis le 30 oct. 2025 (RO 2025 662).
+[^436]: Introduit par le ch. I de l’O du 29 oct. 2025 (RO 2025 662). Nouvelle teneur selon le ch. I de l’O du 25 fév. 2026, en vigueur depuis le 25 avr. 2026 (RO 2026 92).
 [^437]: Introduit par le ch. I de l’O du 25 fév. 2026, en vigueur depuis le 26 fév. 2026 (RO 2026 92).
 [^438]: Introduit par le ch. I de l’O du 25 fév. 2026, en vigueur depuis le 26 fév. 2026 (RO 2026 92).
 [^439]: Introduit par le ch. I de l’O du 25 fév. 2026, en vigueur depuis le 26 fév. 2026 (RO 2026 92).
