@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2022/151"
 title: "Ordonnance du 4 mars 2022 instituant des mesures en lien avec la situation en Ukraine"
 lang: "fr"
-version: "2026-04-25"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/151/20260425/fr/xml/fedlex-data-admin-ch-eli-cc-2022-151-20260425-fr-xml-1.xml"
+version: "2026-04-26"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/151/20260426/fr/xml/fedlex-data-admin-ch-eli-cc-2022-151-20260426-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -12,7 +12,7 @@ format: "akn"
 
 Ordonnance<br>instituant des mesures en lien avec la situation <br>en Ukraine
 
-du 4 mars 2022 (État le 25 avril 2026)
+du 4 mars 2022 (État le 26 avril 2026)
 
 Le Conseil fédéral suisse,
 
@@ -513,20 +513,7 @@ Les interdictions prévues aux al. 1 à 6 ne s’appliquent pas:
 - e. à la reconnaissance ou à l’exécution d’un jugement ou d’une sentence arbitrale rendus en Suisse ou dans un État membre de l’EEE;
 - f.[^151] aux enquêtes concernant des infractions à la présente ordonnance ou d’autres activités illégales.
 
-###### Art. 12e[^152] Achat et importation de gaz naturel liquéfié par l’intermédiaire de terminaux non raccordés
-
-<sup>1</sup> L’achat, l’importation, le transit et le transport de gaz naturel liquéfié de la position tarifaire 2711 11 originaire ou provenant de la Fédération de Russie par l’intermédiaire de terminaux de gaz naturel liquéfié de l’Union européenne non raccordés au réseau de gaz naturel interconnecté sont interdits.
-
-<sup>2</sup> La fourniture de services de toute sorte, y compris les services financiers, les services de courtage et l’assistance technique, ainsi que l’octroi de moyens financiers en lien avec le gaz naturel liquéfié visé à l’al. 1 sont interdits.
-
-<sup>3</sup> Les interdictions prévues aux al. 1 et 2 ne s’appliquent pas à la livraison de gaz naturel liquéfié visé à l’al. 1 aux régions ultrapériphériques de l’Union européenne à partir du territoire continental de celle-ci.
-
-<sup>4</sup>
-
-Le SECO peut, après avoir consulté les services compétents du DFAE et du DETEC, autoriser des dérogations aux interdictions prévues aux al. 1 et 2 pour l’achat, l’importation, le transit et le transport de gaz naturel liquéfié de la position tarifaire 2711 11 par un État membre de l’Union européenne disposant d’un terminal de gaz naturel liquéfié non raccordé au réseau de gaz naturel interconnecté, pour autant que les conditions suivantes soient réunies:
-
-- a. le gaz naturel liquéfié est acheté, importé ou transporté à partir d’un terminal situé dans un autre État membre de l’Union européenne et ce terminal est raccordé au réseau de gaz naturel interconnecté;
-- b. l’achat, l’importation, le transit ou le transport sert à garantir l’approvisionnement en énergie.
+###### Art. 12e[^152]
 
 ###### Art. 12f[^153] Rechargement de gaz naturel liquéfié
 

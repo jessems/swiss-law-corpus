@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2022/151"
 title: "Ordinanza del 4 marzo 2022 che istituisce provvedimenti in relazione alla situazione in Ucraina"
 lang: "it"
-version: "2026-04-25"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/151/20260425/it/xml/fedlex-data-admin-ch-eli-cc-2022-151-20260425-it-xml-1.xml"
+version: "2026-04-26"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/151/20260426/it/xml/fedlex-data-admin-ch-eli-cc-2022-151-20260426-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -12,7 +12,7 @@ format: "akn"
 
 Ordinanza <br>che istituisce provvedimenti in relazione <br>alla situazione in Ucraina
 
-del 4 marzo 2022 (Stato 25 aprile 2026)
+del 4 marzo 2022 (Stato 26 aprile 2026)
 
 Il Consiglio federale svizzero,
 
@@ -513,20 +513,7 @@ I divieti di cui ai capoversi 1–6 non si applicano:
 - e. al riconoscimento o all’esecuzione di una sentenza o di un lodo arbitrale resi in Svizzera o in uno Stato membro dello SEE;
 - f.[^153] alle investigazioni su violazioni delle disposizioni della presente ordinanza o su altre attività illecite.
 
-###### Art. 12e[^154] Acquisto e importazione di gas naturale liquefatto attraverso terminali non connessi
-
-<sup>1</sup> Sono vietati l’acquisto, l’importazione, il transito e il trasporto di gas naturale liquefatto della voce di tariffa doganale 2711 11 originario della Federazione Russa o proveniente dalla Federazione Russa attraverso terminali non connessi alla rete di gas naturale nell’Unione europea.
-
-<sup>2</sup> È vietato fornire servizi di qualsiasi tipo, compresi i servizi finanziari, l’intermediazione e l’assistenza tecnica, così come concedere mezzi finanziari in relazione con il gas naturale liquefatto di cui al capoverso 1.
-
-<sup>3</sup> I divieti di cui ai capoversi 1 e 2 non si applicano alla fornitura del gas naturale liquefatto di cui al capoverso 1 dalla terraferma dell’Unione europea alle sue regioni ultraperiferiche.
-
-<sup>4</sup>
-
-D’intesa con i servizi competenti del DFAE e del DATEC, la SECO può concedere deroghe ai capoversi 1 e 2 per l’acquisto, l’importazione, il transito o il trasporto di gas naturale liquefatto della voce di tariffa doganale 2711 11 da parte di uno Stato membro dell’UE con terminali di gas naturale liquefatto non connessi alla rete di gas naturale nell’Unione europea, a condizione che:
-
-- a. il gas naturale liquefatto sia stato acquistato, importato o trasportato da un terminale situato in un altro Stato membro dell’UE e tale terminale sia connesso alla rete di gas naturale; e
-- b. l’acquisto, l’importazione, il transito o il trasporto siano finalizzati all’approvvigionamento energetico.
+###### Art. 12e[^154]
 
 ###### Art. 12f[^155] Ricarica di gas naturale liquefatto
 
