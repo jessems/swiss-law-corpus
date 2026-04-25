@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2022/151"
 title: "Verordnung vom 4. März 2022 über Massnahmen im Zusammenhang mit der Situation in der Ukraine"
 lang: "de"
-version: "2026-04-25"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/151/20260425/de/xml/fedlex-data-admin-ch-eli-cc-2022-151-20260425-de-xml-1.xml"
+version: "2026-04-26"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/151/20260426/de/xml/fedlex-data-admin-ch-eli-cc-2022-151-20260426-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -12,7 +12,7 @@ format: "akn"
 
 Verordnung<br>über Massnahmen im Zusammenhang <br>mit der Situation in der Ukraine
 
-vom 4. März 2022 (Stand am 25. April 2026)
+vom 4. März 2022 (Stand am 26. April 2026)
 
 Der Schweizerische Bundesrat,
 
@@ -513,20 +513,7 @@ Die Verbote nach den Absätzen 1–6 gelten nicht für:
 - e. die Anerkennung oder Vollstreckung eines Gerichtsurteils oder eines Schiedsspruchs aus der Schweiz oder einem EWR-Mitgliedstaat;
 - f.[^156] die Untersuchung von Verstössen gegen diese Verordnung oder von anderen illegalen Aktivitäten.
 
-###### Art. 12e[^157] Kauf und Einfuhr von Flüssigerdgas über nicht angeschlossene Terminals
-
-<sup>1</sup> Der Kauf, die Einfuhr, die Durchfuhr und der Transport von Flüssigerdgas der Zolltarifnummer 2711 11 aus oder mit Ursprung in der Russischen Föderation über nicht an das Erdgasnetz angeschlossene Terminals in der Europäischen Union sind verboten.
-
-<sup>2</sup> Die Erbringung von Dienstleistungen aller Art, einschliesslich Finanzdienstleistungen, Vermittlung und technischer Hilfe, sowie die Gewährung von Finanzmitteln im Zusammenhang mit Flüssigerdgas nach Absatz 1 sind verboten.
-
-<sup>3</sup> Die Verbote nach den Absätzen 1 und 2 gelten nicht für die Lieferung von Flüssigerdgas nach Absatz 1 vom Festland der Europäischen Union an ihre Gebiete in äusserster Randlage.
-
-<sup>4</sup>
-
-Das SECO kann nach Rücksprache mit den zuständigen Stellen des EDA und des UVEK Ausnahmen von den Verboten nach den Absätzen 1 und 2 bewilligen für den Kauf, die Einfuhr, die Durchfuhr oder den Transport von Flüssigerdgas der Zolltarifnummer 2711 11 durch einen EU-Mitgliedstaat mit Flüssigerdgasterminals ohne Anschluss an das Erdgasnetz, sofern:
-
-- a. das Flüssigerdgas von einem Terminal in einem anderen EU-Mitgliedstaat gekauft, eingeführt oder transportiert wurde und der Terminal an das Erdgasnetz angeschlossen ist; und
-- b. der Kauf, die Einfuhr, die Durchfuhr oder der Transport der Sicherstellung der Energieversorgung dient.
+###### Art. 12e[^157]
 
 ###### Art. 12f[^158] Weiterverladung von Flüssigerdgas
 
