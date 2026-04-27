@@ -4,8 +4,8 @@ sr: "0.747.356.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1988/1144_1144_1144"
 title: "Athener Übereinkommen von 1974 über die Beförderung von Reisenden und ihrem Gepäck auf See, vom 13. Dezember 1974"
 lang: "de"
-version: "2023-03-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1144_1144_1144/20230323/de/xml/fedlex-data-admin-ch-eli-cc-1988-1144_1144_1144-20230323-de-xml-2.xml"
+version: "2026-04-28"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1144_1144_1144/20260428/de/xml/fedlex-data-admin-ch-eli-cc-1988-1144_1144_1144-20260428-de-xml.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Athener Übereinkommen von 1974 <br>über die Beförderung von Reisenden und ihr
 
 Abgeschlossen in Athen am 13. Dezember 1974 <br>Von der Bundesversammlung genehmigt am 20. März 1987[^2] <br>Schweizerische Ratifikationsurkunde hinterlegt am 15. Dezember 1987 <br>In Kraft getreten für die Schweiz am 14. März 1988
 
-(Stand am 23. März 2023)
+(Stand am 28. April 2026)
 
 Die Vertragsstaaten dieses Übereinkommens,
 
@@ -296,7 +296,7 @@ Geschehen zu Athen am 13. Dezember 1974.
 
 (Es folgen die Unterschriften)
 
-Geltungsbereich am 23. März 2023
+Geltungsbereich am 28. April 2026
 
 | Vertragsstaaten | Ratifikation Beitritt (B) |  | Inkrafttreten |  |
 |---|---|---|---|---|
@@ -304,9 +304,8 @@ Geltungsbereich am 23. März 2023
 | Äquatorialguinea | 24. April | 1996 B | 23. Juli | 1996 |
 | Argentinien* | 26. Mai | 1983 B | 28. April | 1987 |
 | Bahamas | 7. Juni | 1983 B | 28. April | 1987 |
-| Barbados | 6. Mai | 1994 B | 4. August | 1994 |
 | China* | 1. Juni | 1994 B | 30. August | 1994 |
-| Hongkong<sup>a</sup> | 1. Juli | 1997 | 1. Juli | 1997 |
+| Hongkong <sup>a</sup> | 1. Juli | 1997 | 1. Juli | 1997 |
 | Macau | 24. Juni | 2005 | 24. Juni | 2005 |
 | Dominica | 31. August | 2001 B | 29. November | 2001 |
 | Estland | 8. Oktober | 2002 B | 6. Januar | 2003 |
