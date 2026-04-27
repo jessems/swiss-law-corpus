@@ -4,8 +4,8 @@ sr: "0.747.356.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1988/1144_1144_1144"
 title: "Convenzione d'Atene del 1974 relativa al trasporto per mare di passeggeri e dei loro bagagli, del 13 dicembre 1974"
 lang: "it"
-version: "2023-03-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1144_1144_1144/20230323/it/xml/fedlex-data-admin-ch-eli-cc-1988-1144_1144_1144-20230323-it-xml-2.xml"
+version: "2026-04-28"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1144_1144_1144/20260428/it/xml/fedlex-data-admin-ch-eli-cc-1988-1144_1144_1144-20260428-it-xml.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Convenzione d’Atene del 1974<br>relativa al trasporto per mare di passeggeri<b
 
 Conclusa ad Atene il 13 dicembre 1974*<br>*Approvata dall’Assemblea federale il 20 marzo 1987[^2]*<br>*Ratificata con strumenti depositati dalla Svizzera il 15 dicembre 1987*<br>*Entrata in vigore per la Svizzera il 14 marzo 1988
 
-(Stato 23 marzo 2023)
+(Stato 28 aprile 2026)
 
 Gli Stati parti della presente Convenzione,
 
@@ -285,7 +285,7 @@ Gli Stati possono divenire Parti della presente Convenzione mediante:
 Il Segretario generale dell’Organizzazione:
 
 - a) informa tutti gli Stati che hanno firmato la Convenzione o vi hanno aderito;
-  - i) di ogni nuova firma e di ogni nuovo deposito di strumento, nonché della data in cui tale firma o deposito è stato effettuato,
+  - i) di ogni nuova firma e di ogni nuovo deposito di strumento, nonché della data in cui tale firma o deposito è stato effettuato;
   - ii) della data d’entrata in vigore della presente Convenzione;
   - iii) del deposito di ogni strumento di denuncia della presente Convenzione e della data in cui la denuncia ha effetto;
 - b) trasmette copie certificate conformi della presente Convenzione a ogni Stato che ha firmato la Convenzione o che vi ha aderito.
@@ -302,14 +302,13 @@ Fatto ad Atene il 13 dicembre 1974
 
 (Seguono le firme)
 
-Campo d’applicazione il 23 marzo 2023
+Campo d’applicazione il 28 aprile 2026
 
-| Stati partecipanti | Ratifica Adesione (A) |  | Entrata in vigore |  |
+| Stato partecipante | Denuncia<br>Adesione (A) |  | Con effetto dal |  |
 |---|---|---|---|---|
 | Argentina<sup>*</sup> | 26 maggio | 1983 A | 28 aprile | 1987 |
 | Arabia Saudita | 25 gennaio | 2019 A | 25 aprile | 2019 |
 | Bahamas | 7 giugno | 1983 A | 28 aprile | 1987 |
-| Barbados | 6 maggio | 1994 A | 4 agosto | 1994 |
 | Cina | 1° giugno | 1994 A | 30 agosto | 1994 |
 | Hong Kong <sup>a</sup> | 1° luglio | 1997 | 1° luglio | 1997 |
 | Macao | 24 giugno | 2005 | 24 giugno | 2005 |
@@ -332,7 +331,7 @@ Campo d’applicazione il 23 marzo 2023
 | Ucraina | 11 novembre | 1994 A | 9 febbraio | 1995 |
 | Vanuatu | 13 gennaio | 1989 A | 13 aprile | 1989 |
 | Yemen | 6 marzo | 1979 A | 28 aprile | 1987 |
-| * Riserve e dichiarazioni.Le riserve e le dichiarazioni non sono pubblicate nella RU. I testi in inglese possono essere consultati sul sito Internet dell’Organizzazione internazionale marittima (IMO): www.imo.org > Publications > Catalogue & Code Listings, oppure presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna. |  |  |  |  |
+| * Riserve e dichiarazioni.Le riserve e le dichiarazioni non sono pubblicate nella RU. I testi in inglese possono essere consultati sul sito Internet dell’Organizzazione internazionale marittima (IMO): www . imo.org > Publications > Catalogue & Code Listings, oppure presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna. |  |  |  |  |
 | <sup>a</sup> Dal 28 apr. 1987 al 30 giu. 1997 la Conv. era applicabile a Hong Kong in base ad una dichiarazione d’estensione territoriale del Regno Unito. Il 1° lug. 1997 Hong Kong è diventata una Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese. In virtù della dichiarazione cinese del 6 giu. 1997 la Conv. è applicabile dal 1° lug. 1997 anche alla RAS di Hong Kong. |  |  |  |  |
 
 [^1]: Gli em. del 19 nov. 1976 (RS 0.747.356.11; RU 1989 1512) sono inseriti nel presente testo. Questi em. sono in vigore solo nei rapporti tra gli Stati che li hanno ratificati. Vedi dunque i loro campi d’applicazione.
