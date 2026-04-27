@@ -4,8 +4,8 @@ sr: "0.747.356.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/1989/1512_1512_1512"
 title: "Protokoll vom 19. November 1976 zum Athener Übereinkommen von 1974 über die Beförderung von Reisenden und ihrem Gepäck auf See"
 lang: "de"
-version: "2023-03-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1989/1512_1512_1512/20230323/de/xml/fedlex-data-admin-ch-eli-cc-1989-1512_1512_1512-20230323-de-xml-2.xml"
+version: "2026-04-28"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1989/1512_1512_1512/20260428/de/xml/fedlex-data-admin-ch-eli-cc-1989-1512_1512_1512-20260428-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Protokoll <br>zum Athener Übereinkommen von 1974 über die <br>Beförderung von
 
 Abgeschlossen in London am 19. November 1976 <br>Von der Bundesversammlung genehmigt am 20. März 1987[^1] <br>Schweizerische Beitrittsurkunde hinterlegt am 15. Dezember 1987 <br>In Kraft getreten für die Schweiz am 30. April 1989
 
-(Stand am 23. März 2023)
+(Stand am 28. April 2026)
 
 Die Vertragsparteien dieses Protokolls,
 
@@ -56,8 +56,8 @@ Im Sinn dieses Protokolls haben die nachstehenden Ausdrücke folgende Bedeutung:
 
 *Artikel 9* des Übereinkommens und seine Überschrift werden durch folgenden Wortlaut ersetzt:
 
-- Rechnungseinheit oder Werteinheit und Umrechnung
-
+-
+  - Rechnungseinheit oder Werteinheit und Umrechnung
 - 1. Die in diesem Übereinkommen genannte Rechnungseinheit ist das Sonderziehungsrecht des Internationalen Währungsfonds. Die in den Artikeln 7 und 8 genannten Beträge werden in die Landeswährung des Staates des angerufenen Gerichts umgerechnet; die Umrechnung erfolgt entsprechend dem Wert der betreffenden Währung am Tag des Urteils oder an dem von den Parteien vereinbarten Tag. Der in Sonderziehungsrechten ausgedrückte Wert der Landeswährung eines Staates, der Mitglied des Internationalen Währungsfonds ist, wird nach der vom Internationalen Währungsfonds angewendeten Bewertungsmethode errechnet, die an dem betreffenden Tag für seine Operationen und Transaktionen gilt. Der in Sonderziehungsrechten ausgedrückte Wert der Landeswährung eines Staates, der nicht Mitglied des Internationalen Währungsfonds ist, wird auf eine von diesem Staat bestimmte Weise errechnet.
 -
   2. Dessen ungeachtet kann ein Staat, der nicht Mitglied des Internationalen Währungsfonds ist und dessen Recht die Anwendung des Absatzes 1 nicht zulässt, bei der Ratifikation oder dem Beitritt oder jederzeit danach erklären, dass die in seinem Hoheitsgebiet geltenden Haftungshöchstbeträge dieses Übereinkommens wie folgt festgesetzt werden:
@@ -128,15 +128,14 @@ Dieses Protokoll ist in einer Urschrift in englischer und französischer Sprache
 
 Geschehen zu London am 19. November 1976.
 
-*(Es folgen die Unterschriften)*
+(Es folgen die Unterschriften)
 
-Geltungsbereich am 23. März 2023
+Geltungsbereich am 28. April 2026
 
 | Vertragsstaaten | Ratifikation Beitritt (B) |  | Inkrafttreten |  |
 |---|---|---|---|---|
 | Argentinien | 28. April | 1987 B | 30. April | 1989 |
 | Bahamas | 28. April | 1987 B | 30. April | 1989 |
-| Barbados | 6. Mai | 1994 B | 4. August | 1994 |
 | China* | 1. Juni | 1994 B | 30. August | 1994 |
 | [tab] Hongkong | 5. Juni | 1997 | 1. Juli | 1997 |
 | [tab] Macau | 24. Juni | 2005 | 24. Juni | 2005 |

@@ -4,8 +4,8 @@ sr: "0.747.356.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/1989/1512_1512_1512"
 title: "Protocole du 19 novembre 1976 de la Convention d'Athènes 1974 relative au transport par mer de passagers et de leurs bagages"
 lang: "fr"
-version: "2023-03-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1989/1512_1512_1512/20230323/fr/xml/fedlex-data-admin-ch-eli-cc-1989-1512_1512_1512-20230323-fr-xml-2.xml"
+version: "2026-04-28"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1989/1512_1512_1512/20260428/fr/xml/fedlex-data-admin-ch-eli-cc-1989-1512_1512_1512-20260428-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -25,7 +25,7 @@ Instrument d’adhésion déposé par la Suisse le 15 décembre 1987
 
 Entré en vigueur pour la Suisse le 30 avril 1989
 
-(État le 23 mars 2023)
+(État le 28 avril 2026)
 
 Les Parties au présent Protocole,
 
@@ -135,14 +135,13 @@ Fait à Londres ce dix-neuf novembre mil neuf cent soixante-seize.
 
 (Suivent les signatures)
 
-Champ d’application le 23 mars 2023
+Champ d’application le 28 avril 2026
 
-| États parties | Ratification Adhésion (A) |  | Entrée en vigueur |  |
+| États parties | Ratification<br>Adhésion (A) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
 | Arabie Saoudite | 25 janvier | 2019 A | 25 avril | 2019 |
 | Argentine | 28 avril | 1987 A | 30 avril | 1989 |
 | Bahamas | 28 avril | 1987 A | 30 avril | 1989 |
-| Barbade | 6 mai | 1994 A | 4 août | 1994 |
 | Chine* | 1<sup>er</sup>juin | 1994 A | 30 août | 1994 |
 | [tab] Hong Kong <sup>a</sup> | 5 juin | 1997 | 1<sup>er</sup> juillet | 1997 |
 | [tab] Macao | 24 juin | 2005 | 24 juin | 2005 |
