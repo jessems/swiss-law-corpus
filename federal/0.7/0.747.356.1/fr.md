@@ -4,8 +4,8 @@ sr: "0.747.356.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1988/1144_1144_1144"
 title: "Convention d'Athènes de 1974 relative au transport par mer de passagers et de leurs bagages, du 13 décembre 1974"
 lang: "fr"
-version: "2023-03-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1144_1144_1144/20230323/fr/xml/fedlex-data-admin-ch-eli-cc-1988-1144_1144_1144-20230323-fr-xml-2.xml"
+version: "2026-04-28"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/1144_1144_1144/20260428/fr/xml/fedlex-data-admin-ch-eli-cc-1988-1144_1144_1144-20260428-fr-xml.xml"
 format: "akn"
 ---
 
@@ -25,7 +25,7 @@ Instrument de ratification déposé par la Suisse le 15 décembre 1987
 
 Entrée en vigueur pour la Suisse le 14 mars 1988
 
-(État le 23 mars 2023)
+(État le 28 avril 2026)
 
 Les États parties à la présente Convention,
 
@@ -311,14 +311,13 @@ Fait à Athènes ce treize décembre mil neuf cent soixante-quatorze.
 
 (Suivent les signatures)
 
-Champ d’application le 23 mars 2023
+Champ d’application le 28 avril 2026
 
-| États parties | Ratification Adhésion (A) |  | Entrée en vigueur |  |
+| États parties | Ratification<br>Adhésion (A) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
 | Arabie Saoudite | 25 janvier | 2019 A | 25 avril | 2019 |
 | Argentine<sup>*</sup> | 26 mai | 1983 A | 28 avril | 1987 |
 | Bahamas | 7 juin | 1983 A | 28 avril | 1987 |
-| Barbade | 6 mai | 1994 A | 4 août | 1994 |
 | Chine<sup>*</sup> | 1<sup>er</sup> juin | 1994 A | 30 août | 1994 |
 | [tab] Hong Kong <sup>a</sup> | 1<sup>er</sup> juillet | 1997 | 1<sup>er</sup> juillet | 1997 |
 | [tab] Macao | 24 juin | 2005 | 24 juin | 2005 |
@@ -341,12 +340,12 @@ Champ d’application le 23 mars 2023
 | Ukraine | 11 novembre | 1994 A | 9 février | 1995 |
 | Vanuatu | 13 janvier | 1989 A | 13 avril | 1989 |
 | Yémen | 6 mars | 1979 A | 28 avril | 1987 |
-| * Réserves et déclarations.Les réserves et déclarations ne sont pas publiées au RO. Les textes en anglais peuvent être obtenus à l’adresse du site Internet l’Organisation maritime internationale (OMI): www.imo.org > Publications > Catalogue & Code Listings, ou auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.<sup>a</sup> Du 28 avril 1987 au 30 juin 1997, la conv. était applicable à Hong Kong sur la base d’une déclaration d’extension territoriale du Royaume-Uni. À partir du 1<sup>er</sup> juillet 1997, Hong Kong est devenue une Région administrative spéciale (RAS) de la République populaire de Chine. En vertu de la déclaration chinoise du 6 juin 1997, la conv. est également applicable à la RAS Hong Kong à partir du 1<sup>er</sup> juillet 1997. |  |  |  |  |
+| * Réserves et déclarations.Les réserves et déclarations ne sont pas publiées au RO. Les textes en anglais peuvent être obtenus à l’adresse du site Internet l’Organisation maritime internationale (OMI): www.imo . org > Publications > Catalogue & Code Listings, ou auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.<sup>a</sup> Du 28 avril 1987 au 30 juin 1997, la conv. était applicable à Hong Kong sur la base d’une déclaration d’extension territoriale du Royaume-Uni. À partir du 1<sup>er</sup> juillet 1997, Hong Kong est devenue une Région administrative spéciale (RAS) de la République populaire de Chine. En vertu de la déclaration chinoise du 6 juin 1997, la conv. est également applicable à la RAS Hong Kong à partir du 1<sup>er</sup> juillet 1997. |  |  |  |  |
 
 [^1]: Les Am. du 19 nov. 1976 (RS 0.747.356.11; RO 1989 1512) sont insérés dans le présent texte. Ces Am. ne régissent que les rapports entre les Etats les ayant ratifés. Voir par conséquent leur propre champ d’application.
 [^2]: RO 1988 1143
 [^3]: Depuis le 22 mai 1982, l’Organisation porte le nom d’Organisation Maritime Internationale.
-[^4]: Nouvelle teneur selon l’art. II par. 1 du Prot. du 19 nov. 1976, approuvé par l’Ass. féd. le 20 mars 1987 et en vigueur pour la Suisse depuis le 30 avril 1989 (RO 1989 1512, 1988 1143; FF 1986 II 741).
-[^5]: Nouvelle teneur selon l’art. II par. 2 du Prot. du 19 nov. 1976, approuvé par l’Ass. féd. le 20 mars 1987, en vigueur pour la Suisse depuis le 30 avril 1989 (RO 1989 1512, 1988 1143; FF 1986 II 741).
-[^6]: Nouvelle teneur selon l’art. II par. 3 du Prot. du 19 nov. 1976, approuvé par l’Ass. féd. le 20 mars 1987, en vigueur pour la Suisse depuis le 30 avril 1989 (RO 1989 1512, 1988 1143; FF 1986 II 741).
+[^4]: Nouvelle teneur selon l’art. II par. 1 du Prot. du 19 nov. 1976, approuvé par l’Ass. féd. le 20 mars 1987 et en vigueur pour la Suisse depuis le 30 avril 1989 (RO 1989 1512; 1988 1143; FF 1986 II 741).
+[^5]: Nouvelle teneur selon l’art. II par. 2 du Prot. du 19 nov. 1976, approuvé par l’Ass. féd. le 20 mars 1987, en vigueur pour la Suisse depuis le 30 avril 1989 (RO 1989 1512; 1988 1143; FF 1986 II 741).
+[^6]: Nouvelle teneur selon l’art. II par. 3 du Prot. du 19 nov. 1976, approuvé par l’Ass. féd. le 20 mars 1987, en vigueur pour la Suisse depuis le 30 avril 1989 (RO 1989 1512; 1988 1143; FF 1986 II 741).
 [^7]: RS 0.120
