@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "C 1 10.21"
 title: "Règlement de l’enseignement primaire"
 lang: "fr"
-version: "2025-12-17"
-source: "https://www.lexfind.ch/tolv/258068/fr"
+version: "2026-04-29"
+source: "https://www.lexfind.ch/tolv/260007/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31366"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE C 1 10.21: Règlement de l’enseignement primaire (REP)
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 17 décembre 2025
+Dernières modifications au 29 avril 2026
 
 Règlement de l’enseignement
 primaire
@@ -591,7 +591,7 @@ Art. 36(43) Participation des élèves
 communautaire et civique de la jeunesse, les élèves sont informés sur la vie générale de l'école et ont la
 possibilité d'exprimer leur avis.
 2 Les domaines et les modalités de participation des élèves sont définis dans les règlements ou dispositions
-internes propre à chaque établissement. La participation peut s'exercer au sein de la classe et/ou de
+internes propres à chaque établissement. La participation peut s'exercer au sein de la classe et/ou de
 l'établissement. Au niveau de l'établissement, les élèves sont élus démocratiquement par leurs pairs afin
 d'assurer une représentativité.
 Art. 37
@@ -1073,7 +1073,7 @@ rsGE C 1 10.21: Règlement de l’enseignement primaire (REP)
 
 les années scolaires 2023-2024 et 2024-2025, en dérogation à l'article 56, alinéa 1, la fête des
 promotions des communes qui en font la demande auprès du département d'ici au 31 mars de l'année scolaire
-en cours peut avoir lieu dès le samedi qui précède la dernière semaine avant les vacances d'été.(46)
+en cours peut avoir lieu dès le samedi qui précède la dernière semaine avant les vacances d'été. (46)
 Modification du 18 juin 2025
 3 Les élèves qui sont domiciliés dans un autre canton et qui fréquentent l'école primaire pendant l'année scolaire
 2025-2026 sont autorisés à y poursuivre leur scolarité jusqu'à la fin du cycle d'enseignement en cours
@@ -1085,6 +1085,16 @@ primaire pendant l'année scolaire 2025-2026 sont autorisés à y poursuivre leu
 d'enseignement en cours (élémentaire ou moyen), au sens de l'article 60 de la loi sur l'instruction publique, du
 17 septembre 2015. Aucune poursuite de scolarité n'est accordée au-delà de cette échéance.(50)
 5 L'article 23, dans sa nouvelle teneur du 18 juin 2025, prend effet le jour de la rentrée scolaire 2026-2027.(50)
+Modification du 22 avril 2026
+6 Les élèves qui sont domiciliés dans un autre canton et qui fréquentent l'école primaire pendant l'année scolaire
+2025-2026 sont autorisés à y poursuivre leur scolarité jusqu'à la fin du degré primaire, au sens de l’article 60
+de la loi sur l'instruction publique, du 17 septembre 2015. Aucune poursuite de scolarité n'est accordée au-delà
+de cette échéance.(52)
+7 Les élèves qui sont domiciliés en France, dont l'un des parents au moins est assujetti à Genève à l'impôt sur
+le revenu de l'activité rémunérée qu'il exerce de manière permanente dans le canton, et qui fréquentent l'école
+primaire pendant l'année scolaire 2025-2026 sont autorisés à y poursuivre leur scolarité jusqu'à la fin du degré
+primaire, au sens de l’article 60 de la loi sur l'instruction publique, du 17 septembre 2015. Aucune poursuite de
+scolarité n'est accordée au-delà de cette échéance.(52)
 
 RSG
 
@@ -1121,15 +1131,6 @@ n.t. : 4, 5, 6, 7, 9/3, 9/4, 10, 11/1, 12/1,
 37/4, 37/5 (sous-note), 37/6, 38/1, 50/2,
 50/3, 51/2, 51/3, 52/2 phr. 1, 52/2e, 53/2,
 57/1, 57/3, 58/2, 58/4, 60/2, 61 (note),
-61/1, 63/1, 64/1, 72/b, 72/d, 72/i;
-a. : 27/4 phr. 2, 62
-13. n.t. : 10/4
-14. n.t. : 20, 27/4
-15. n.t. : rectification selon 7C/1, B 2 05
-(32/2, 63/1)
-16. n.t. : rectification selon 7C/1, B 2 05
-(11/3, 71/2)
-17. n.t. : 53/1, 54
 
 Date
 d'adoption
@@ -1177,24 +1178,18 @@ vigueur
 03.07.2008
 25.08.2008
 
-27.08.2008
-03.09.2008
-11.11.2008
-
-01.09.2008
-11.09.2008
-11.11.2008
-
-18.05.2010
-
-18.05.2010
-
-09.06.2010
-
-30.08.2010
 Source SILGENEVE PUBLIC, 17
 
 rsGE C 1 10.21: Règlement de l’enseignement primaire (REP)
+61/1, 63/1, 64/1, 72/b, 72/d, 72/i;
+a. : 27/4 phr. 2, 62
+13. n.t. : 10/4
+14. n.t. : 20, 27/4
+15. n.t. : rectification selon 7C/1, B 2 05
+(32/2, 63/1)
+16. n.t. : rectification selon 7C/1, B 2 05
+(11/3, 71/2)
+17. n.t. : 53/1, 54
 18. n. : 20A, 38A, 38B, 38C, (d. : chap. VII-IX
 >> chap. VIII-X) chap. VII, 59A, 59B;
 n.t. : section 8 du chap. V, 38, section 7
@@ -1246,18 +1241,23 @@ n.t. : 25, 42, 52/2b
 42/3d;
 n.t. : Remplacement de « direction
 générale de l’enseignement primaire »
-par « direction générale de
-l’enseignement obligatoire » : 2/2, 2/3,
-8C, 12C/2, 16/2, 21A/3, 25/2, 30/2b,
-37/5, 37/7, 59A/1, 72/g, 72/i, 73/1;
-n.t. : 8, 9 (note), 9/3, 11/3, 11/4, 11/5,
-18/2, 27/2, 42/6e;
-a. : 74
-31. n.t. : cons., 1/1, 8B/1, 12A/1, 12C/1, 72/i
-phr. 1
 
+27.08.2008
+03.09.2008
+11.11.2008
+
+01.09.2008
+11.09.2008
+11.11.2008
+
+18.05.2010
+
+18.05.2010
+
+09.06.2010
 23.06.2010
 
+30.08.2010
 30.08.2010
 
 31.08.2010
@@ -1302,12 +1302,18 @@ phr. 1
 13.11.2013
 21.01.2015
 
-20.01.2016
-
-27.01.2016
 Source SILGENEVE PUBLIC, 18
 
 rsGE C 1 10.21: Règlement de l’enseignement primaire (REP)
+par « direction générale de
+l’enseignement obligatoire » : 2/2, 2/3,
+8C, 12C/2, 16/2, 21A/3, 25/2, 30/2b,
+37/5, 37/7, 59A/1, 72/g, 72/i, 73/1;
+n.t. : 8, 9 (note), 9/3, 11/3, 11/4, 11/5,
+18/2, 27/2, 42/6e;
+a. : 74
+31. n.t. : cons., 1/1, 8B/1, 12A/1, 12C/1, 72/i
+phr. 1
 32. n. : 2B, 2C, 8B/6, 11A, 23/3, 27A, 27B,
 32A, 46/3, 46/4, 60/3;
 n.t. : chap. I, 1, 2/1, 2/2, 2A, 3, 7, 9,
@@ -1355,6 +1361,11 @@ chap. VIII, 60
 n.t. : 21, 23;
 a. : 23A (d. : 23B >> 23A)
 51. n.t. : 56/1, 61/h
+52. n. : 64/6, 64/7
+
+20.01.2016
+
+27.01.2016
 
 22.06.2016
 
@@ -1411,7 +1422,8 @@ a. : 23A (d. : 23B >> 23A)
 18.08.2025
 
 10.12.2025
+22.04.2026
 
 17.12.2025
-
+29.04.2026
 Source SILGENEVE PUBLIC, 19
