@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "C 1 10.26"
 title: "Règlement du cycle d'orientation"
 lang: "fr"
-version: "2025-08-18"
-source: "https://www.lexfind.ch/tolv/255113/fr"
+version: "2026-04-29"
+source: "https://www.lexfind.ch/tolv/260008/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31862"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE C 1 10.26: Règlement du cycle d'orientation (RCO)
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 18 août 2025
+Dernières modifications au 29 avril 2026
 
 Règlement du cycle d'orientation
 (RCO)
@@ -56,9 +56,9 @@ généralisée, à des degrés divers.
 élèves. Il peut être proposé notamment :
 a) par la direction générale de l'enseignement obligatoire (ci-après : la direction générale) en concertation
 avec les partenaires concernés;(5)
-b) par la direction d'un collège, en accord avec la direction générale, après concertation en son sein sous
-forme d'un projet d'établissement et dans les limites du plan d'études romand et de ses spécificités
-cantonales.(8)
+b) par la direction d'un cycle d'orientation, en accord avec la direction générale, après concertation en son
+sein sous forme d'un projet d'établissement et dans les limites du plan d'études romand et de ses
+spécificités cantonales.(18)
 3 Toute expérience ou innovation pédagogique fait l'objet d'une évaluation.
 4 Lorsqu'un projet d'expérience ou d'innovation pédagogique déroge aux dispositions réglementaires, l'accord
 préalable du Conseil d'Etat est requis. Ce dernier fixe par règlement le but, le contenu, le champ d'application,
@@ -103,7 +103,7 @@ a) politique d'engagement du corps enseignant et du personnel administratif et t
 b) formation pédagogique initiale et continue du corps enseignant;
 c) planification des constructions scolaires;
 d) budget de fonctionnement et d'équipement;
-e) plan d'études romand et ses spécificités cantonales, programmes, méthodes et moyens d'enseignement;(8)
+e) plan d'études romand et ses spécificités cantonales, programmes, méthodes et moyens d'enseignement; (8)
 f) évaluation du système de formation;
 g) évaluation des personnels;
 h) évaluation du travail des élèves.
@@ -123,7 +123,8 @@ administrative d'une école, d'un domaine, d'une année de scolarité, d'un regr
 d’un type d’enseignement. Il fait partie du conseil de direction de l'établissement.
 Art. 5
 Conseil de direction
-1 Les directeurs de collège sont réunis en conseil de direction sous la présidence du directeur général. (8)
+1 Les directrices et directeurs de cycle d'orientation sont réunis en conseil de direction sous la présidence de la
+directrice générale ou du directeur général.(18)
 2 Le conseil de direction préavise toutes les questions qui lui sont soumises par la direction générale et émet
 des propositions concernant le fonctionnement et l'évolution de l'école, notamment dans les domaines de
 l'enseignement, des programmes, des manuels, des méthodes et de l'administration.
@@ -144,6 +145,7 @@ pédagogiques et administratives qu'il reçoit de la direction de l'école, ains
 Source SILGENEVE PUBLIC, 2
 
 rsGE C 1 10.26: Règlement du cycle d'orientation (RCO)
+
 Art. 7
 Responsabilité du maître de classe ou de groupe(8)
 1 Le maître de classe ou de groupe veille à la bonne marche de sa classe ou de son groupe. (8)
@@ -157,62 +159,64 @@ b) en collaboration avec les spécialistes attachés et/ou détachés auprès de
 4 Des dispositions particulières figurent dans le cahier des charges.
 5 Le maître de classe ou de groupe est toujours informé des décisions relatives à ses élèves. Il est consulté
 préalablement lorsqu'il s'agit de décisions importantes.(8)
-Art. 8(8)
-Conférence des maîtres
-1 Plusieurs fois dans l'année scolaire, les enseignants d'un établissement sont réunis en conférence des maîtres
-par le directeur, qui les renseigne sur la vie générale de l'école. A cette occasion, ils peuvent donner leur avis.
-2 La présence des maîtres à cette conférence est obligatoire.
-Art. 9(8)
-Assemblée des maîtres
-Les maîtres d'un collège peuvent se réunir trois fois par an en assemblée de maîtres pendant l'horaire scolaire,
-selon des modalités définies dans le règlement interne du cycle d'orientation.
-Art. 10
-Groupes d'études
-1 Pour tout le cycle d'orientation, les maîtres d'une même discipline ou d'un même ensemble de disciplines
-forment un groupe dont la présidence est élue par l'ensemble des maîtres concernés. La direction générale fixe
-les critères d'éligibilité.(8)
-2 Dans chaque établissement du cycle d'orientation, les enseignants d'une même discipline ou d'un groupe de
-disciplines élisent un représentant de discipline du collège. Il participe aux réunions convoquées par la
-présidence du groupe et relaie les intentions du groupe auprès de ses collègues. En lien étroit avec la direction
-du collège, il développe les actions nécessaires à l'évolution de sa discipline. Le directeur peut réunir une
-assemblée des représentants de discipline du collège. (8)
-3 La présidence de groupe réunit les représentants de discipline du collège ou des commissions désignées
-dans ce groupe, ou l'ensemble des maîtres de la discipline pour discuter des questions qui lui sont soumises
-par la direction générale ou pour étudier spontanément toute question touchant à la discipline concernée. (8)
-4 Les groupes peuvent être appelés à préaviser des questions touchant à l'enseignement, aux plans d'études,
-aux méthodes et aux moyens d'enseignement. En collaboration avec la direction générale, les groupes sont
-chargés de définir les modalités de l'évaluation commune dans les disciplines concernées et de l'élaboration
-des tests et des épreuves.
-5 Les présidences de groupe peuvent se réunir en conférence pour examiner les problèmes concernant une ou
-plusieurs disciplines.
-6 Le mode de désignation et le cahier des charges de la présidence de la conférence, des présidences de
-groupe et des représentants de discipline du collège sont définis dans le règlement interne du cycle
-d'orientation.(8)
-Art. 11(8) Conseil paritaire
-Dans chaque collège du cycle d'orientation peut être créé un conseil paritaire. Il réunit, sous la présidence du
-directeur, les représentants du conseil de direction du collège et les représentants élus du corps enseignant,
-en nombre égal, directeur non compris.
+Art. 8(18)
+Conférence du personnel
+1 Plusieurs fois dans l'année scolaire, les collaboratrices et collaborateurs d'un établissement sont réunis en
+conférence du personnel convoquée par la directrice ou le directeur, qui les renseigne sur la vie générale de
+l'école. A cette occasion, les membres du personnel peuvent donner leur avis.
+2 La présence à cette conférence est obligatoire.
+Art. 9(18)
+Art. 10(18) Groupes d'études
+1 Pour tout le cycle d'orientation, les maîtresses et maîtres d'une même discipline ou d'un même ensemble de
+disciplines forment un groupe dont la présidence est élue par l'ensemble des maîtresses et maîtres concernés.
+La direction générale fixe les critères d'éligibilité.
+2 Dans chaque établissement du cycle d'orientation, les enseignantes et enseignants d'une même discipline ou
+d'un groupe de disciplines élisent une représentante ou un représentant de discipline. Elle ou il participe aux
+réunions convoquées par la présidence du groupe et relaie les intentions du groupe auprès de ses collègues.
+En lien étroit avec la direction de l’établissement, elle ou il développe les actions nécessaires à la mise en
+œuvre du plan d’études romand et, le cas échéant, des programmes cantonaux. La directrice ou le directeur
+peut réunir une assemblée des représentantes et représentants de discipline de l’établissement.
+3 La présidence de groupe réunit les représentantes et représentants de discipline des établissements ou des
+commissions désignées dans ce groupe, ou l'ensemble des maîtresses et maîtres de la discipline pour discuter
+des questions qui lui sont soumises par la direction générale ou pour étudier spontanément toute question
+pédagogique touchant à la discipline concernée.
+4 Les groupes peuvent être appelés à préaviser des questions touchant à l'enseignement et à l'évaluation de
+leur discipline. En collaboration avec la direction générale, les groupes sont chargés de l'élaboration de
+l'évaluation commune dans les disciplines concernées.
+5 Les présidences de groupe se réunissent en conférence pour examiner diverses questions pédagogiques
+concernant une ou plusieurs disciplines.
+6 Le mode de désignation et les attributions des présidences de groupe et des représentantes et représentants
+de discipline sont définis par la direction générale.
+Art. 11(18) Conseil consultatif du personnel
+1 Dans chaque cycle d'orientation peut être créé un conseil consultatif du personnel.
+2 Le conseil consultatif du personnel peut comprendre des représentantes et représentants du conseil de
+direction, du corps enseignant, de l’équipe médico-psycho-sociale et du personnel administratif et technique de
+l’établissement. Les séances sont présidées par la directrice ou le directeur. Le nombre de représentantes et
+représentants est décidé par la direction du cycle d’orientation.
+3 Les modalités de fonctionnement du conseil consultatif du personnel sont du ressort de la direction du cycle
+d’orientation.
 Art. 12(8) Association des maîtres
 Les associations représentatives des maîtres et les directions s'informent et se consultent sur les questions qui
 les concernent.
 
 Chapitre IV
+Art. 13(8)
 
 Participation des élèves et des parents
 
-Art. 13(8) Collaboration
-Les parents et l'école doivent collaborer à l'éducation et à l'instruction des enfants. La famille aide l'école dans
-sa tâche pédagogique et l'école complète l'action éducative de la famille.
+Collaboration
 Source SILGENEVE PUBLIC, 3
 
 rsGE C 1 10.26: Règlement du cycle d'orientation (RCO)
+Les parents et l'école doivent collaborer à l'éducation et à l'instruction des enfants. La famille aide l'école dans
+sa tâche pédagogique et l'école complète l'action éducative de la famille.
 Art. 14
 Elèves
 1 Afin d'assurer des conditions favorables à la bonne marche de l'école et de développer les sens
 communautaire et civique de la jeunesse, les élèves sont informés sur la vie générale de l'école, et possibilité
 leur est donnée d'exprimer leur avis.
 2 Les domaines et les modalités de participation des élèves sont définis dans les règlements ou dispositions
-internes propre à chaque établissement. La participation peut s'exercer au sein de la classe et/ou de
+internes propres à chaque établissement. La participation peut s'exercer au sein de la classe et/ou de
 l'établissement. Au niveau de l'établissement, les élèves sont élus démocratiquement par leurs pairs afin
 d'assurer une représentativité.(14)
 Art. 15
@@ -226,7 +230,7 @@ c) des réunions de parents;
 d) des entretiens avec les associations de parents.
 2 Les parents doivent en particulier recevoir des informations régulières relatives aux résultats scolaires, au
 comportement et à l'assiduité des élèves. L'établissement informe les parents, dans des délais les plus brefs
-possibles, de toute situation laissant présager que l'élève se trouve en difficultés, notamment en cas
+possibles, de toute situation laissant présager que l'élève se trouve en difficulté, notamment en cas
 d'absentéisme, de résultats scolaires insuffisants ou de non-promotion.(8)
 3 Les associations de parents sont informées et consultées par les directions des établissements au sujet des
 problèmes concernant l'enseignement et la vie de l'école. De leur côté, elles peuvent exprimer leur avis et
@@ -266,12 +270,14 @@ Regroupements et sections
 1 La 9e année est organisée en 3 regroupements d’élèves, appelés regroupement 1, regroupement 2,
 regroupement 3. Les élèves y sont admis en fonction de leurs acquis à l'issue de l'enseignement primaire. Ces
 regroupements visent à l'atteinte des niveaux d'attente définis pour chaque discipline.
-2 Les 10e et 11e années sont organisées en sections. Les élèves y ont accès en fonction de leurs choix
-d’orientation et des résultats obtenus à la fin de leur 9 e ou de leur 10e année. Ces 2 années comprennent les
-sections suivantes :
 Source SILGENEVE PUBLIC, 4
 
 rsGE C 1 10.26: Règlement du cycle d'orientation (RCO)
+2 Les
+
+10e et 11e années sont organisées en sections. Les élèves y ont accès en fonction de leurs choix
+d’orientation et des résultats obtenus à la fin de leur 9 e ou de leur 10e année. Ces 2 années comprennent les
+sections suivantes :
 a) communication et technologie (CT) : orientation certificats fédéraux de capacité, hormis celui de
 commerce; maturité professionnelle après obtention du certificat fédéral de capacité; attestation fédérale;
 b) langues vivantes et communication (LC) : orientation certificat de culture générale et maturité spécialisée;
@@ -285,7 +291,7 @@ Art. 21
 Organisation pédagogique
 1 L’enseignement dispensé dans les 3 années, quel que soit le regroupement ou la section, exige de tous les
 élèves qu’ils soient progressivement capables d’effectuer des apprentissages complexes et exigeants tels que
-définis dans le plan d'études romand et ses spécificités cantonales. (8)
+définis dans le plan d'études romand et ses spécificités cantonales.(8)
 2 Pour faciliter les réorientations au cours et à l’issue de la 9 e année, les mêmes disciplines y sont enseignées
 à tous les élèves. Les niveaux d'attente ainsi que les dotations horaires peuvent toutefois varier d'un
 regroupement à l'autre.
@@ -329,13 +335,14 @@ les classes régulières des élèves issus des classes d’accueil, avec une at
 9e année, dans les regroupements 2 et surtout 3.(8)
 3 En cours d'année, les effectifs moyens des classes d'un établissement ne doivent, en principe, pas dépasser
 les maxima suivants :
-a) classes-atelier et classes d’accueil : 12 élèves;
-b) regroupement 1 et section CT : 14 élèves;
-c) regroupement 2 et section LC : 18 élèves;
+a) classes-atelier : 12 élèves;
 Source SILGENEVE PUBLIC, 5
 
 rsGE C 1 10.26: Règlement du cycle d'orientation (RCO)
-d) regroupement 3 et section LS : 24 élèves.
+b) classes d’accueil : 13 élèves;
+c) regroupement 1 et section CT : 14 élèves;
+d) regroupement 2 et section LC : 18 élèves;
+e) regroupement 3 et section LS : 24 élèves.(18)
 
 Chapitre VII
 
@@ -391,15 +398,12 @@ Assurances
 Les enfants domiciliés dans le canton et qui fréquentent le cycle d'orientation doivent être assurés pour les
 soins en cas de maladie auprès d'un assureur autorisé par l'Office fédéral des assurances sociales à pratiquer
 l'assurance-maladie sociale conformément à la loi fédérale sur l'assurance-maladie, du 18 mars 1994.
-Art. 28(8)
-
-Bases de données
 Source SILGENEVE PUBLIC, 6
 
 rsGE C 1 10.26: Règlement du cycle d'orientation (RCO)
-1 Tout
 
-changement de nom, de prénom, de nationalité, de même que tout changement d'adresse ou de
+Art. 28(8) Bases de données
+1 Tout changement de nom, de prénom, de nationalité, de même que tout changement d'adresse ou de
 répondant, doit être signalé sans délai au maître de classe ou au secrétariat de l'école.
 2 Les parents fournissent les renseignements administratifs précis et actuels permettant notamment à l'école
 de les joindre lorsque cela est nécessaire.
@@ -416,18 +420,12 @@ b) accèdent au regroupement 2 les élèves qui ont obtenu un total minimal de 1
 de passage égale ou supérieure à 3,5;
 c) accèdent au regroupement 3 les élèves qui ont obtenu un total minimal de 14,0 avec chacune des 3 notes
 de passage égale ou supérieure à 4,0.
-Art. 30
-Admissions particulières
-1 L'admission au cycle d'orientation des élèves qui n'ont pas obtenu au moins la note de 3,0 dans l'une des 3
-disciplines de passage à l'issue de l'enseignement primaire est examinée de cas en cas par le cycle d'orientation
-de concert avec l'enseignement primaire et, si nécessaire, l'office médico-pédagogique (enseignement
-spécialisé) pour envisager la scolarisation la plus adéquate, qui doit tenir compte notamment des éléments
-suivants :(8)
-a) les résultats annuels, les évaluations communes;
-b) la situation de l'élève, sa progression, l'avis de ses parents;(8)
-c) les informations fournies par l'enseignement primaire;
-d) des évaluations de compétences.(8)
-2 En cas d'admission au cycle d'orientation, la direction qui statue fixe les mesures d'accompagnement scolaire
+Art. 30(18) Admissions par dérogation
+1 L'admission au cycle d'orientation des élèves non promus à l'issue de l'enseignement primaire est examinée
+de cas en cas par le cycle d'orientation, de concert avec l'enseignement primaire, pour envisager la scolarisation
+la plus adéquate.
+2 Une directive précise les conditions dans lesquelles une dérogation peut être accordée.
+3 En cas d'admission au cycle d'orientation, la direction qui statue fixe les mesures d'accompagnement scolaire
 nécessaires.
 Art. 31
 Elèves non francophones
@@ -446,27 +444,29 @@ antérieure incomplète ou de trop nombreuses difficultés d'apprentissage. Cett
 renforcer leurs apprentissages dans les autres disciplines, tout particulièrement en français. Ces élèves ainsi
 que leurs parents sont rendus attentifs aux conséquences que peut entraîner cette dispense sur leurs études
 ultérieures.(8)
-Art. 32(8) Admissions extérieures
+Art. 32(18) Admissions extérieures
 1 Les élèves qui arrivent dans un établissement scolaire public en cours de scolarité obligatoire sont placés en
 principe dans l'année de scolarité et le type de classe qui correspondent à leur âge et à leur niveau de formation
 antérieur. Les parents sont tenus de fournir les documents scolaires officiels antérieurs. Des épreuves
 pédagogiques et/ou un temps d'essai peuvent être imposés.
 2 Les élèves francophones scolarisés précédemment hors du canton et remplissant les conditions de l'article
-25 sont admis, à leur demande, sur la base de tests.
+25 sont admis, à leur demande. Elles et ils sont orientés dans un regroupement ou une section en fonction de
+leur âge, des documents qui décrivent leur parcours de formation et leurs résultats scolaires. Leur orientation
+peut également se faire sur la base de tests scolaires réalisés au sein de l'établissement.
 3 Les élèves francophones issus d'une école publique romande sont, en principe, dispensés des épreuves et/ou
-du temps d'essai et admis dans l'année correspondant à leur situation scolaire. Ils sont orientés dans un
-regroupement ou une section correspondant à l'orientation à laquelle ils auraient eu accès dans le canton de
-provenance. Dans les situations particulières, la passation d'épreuves d'orientation et/ou un temps d'essai sont
-exigés.
+du temps d'essai et admis dans l'année correspondant à leur situation scolaire. Elles et ils sont orientés dans
+un regroupement ou une section correspondant à l'orientation à laquelle elles ou ils auraient eu accès dans le
+canton de provenance. Dans les situations particulières, la passation d'épreuves d'orientation et/ou un temps
+d'essai sont exigés.
+
 Source SILGENEVE PUBLIC, 7
 
 rsGE C 1 10.26: Règlement du cycle d'orientation (RCO)
-4 Si, au terme du temps d'essai, il s'avère que l'élève n'a pas été placé dans la classe adéquate, il est transféré
+4 Si, au terme du temps d'essai, il s'avère que l'élève n'a pas été placé dans la classe adéquate, elle ou il est
 
-dans une classe correspondant mieux à ses capacités.
-5 Pour les admissions en 9 e année des élèves provenant des écoles privées, les directions de ces dernières
-peuvent formuler des préavis d'orientation détaillés en complément des bulletins scolaires.
-6 Pour les admissions en 10e et 11e années des élèves provenant des écoles privées, les directions de cellesci peuvent présenter des demandes de dispenses d'épreuves en les motivant.
+transféré dans une classe correspondant mieux à ses capacités.
+5 Pour les admissions des élèves provenant des écoles privées genevoises, les directions de ces dernières
+doivent formuler des préavis d'orientation détaillés en complément des bulletins scolaires.
 Art. 33(8)
 Art. 34
 Rattrapages
@@ -521,12 +521,14 @@ antérieures ne sont pas maintenues.
 Art. 38(8) Travaux écrits
 Les élèves sont tenus de conserver leurs travaux écrits jusqu'à la fin de l'année scolaire. Ces documents doivent
 pouvoir être consultés à tout moment par les parents, par les enseignants et par la direction.
+Art. 39
+
+Travaux à domicile
 Source SILGENEVE PUBLIC, 8
 
 rsGE C 1 10.26: Règlement du cycle d'orientation (RCO)
-Art. 39
-Travaux à domicile
 1 Chaque élève dispose d’un carnet des travaux à domicile. Ce carnet est tenu de façon que parents, élèves et
+
 maîtres puissent y trouver facilement tous les renseignements nécessaires. (8)
 2 Les maîtres aident les élèves à organiser le travail à domicile et en supervisent la répartition ainsi que la
 quantité hebdomadaire.(8)
@@ -608,21 +610,22 @@ Réorientation en cours d’année
 4 Une réorientation peut intervenir en cours d'année, lorsque l'école et les parents conviennent que cela est
 utile à l'élève. Dans ces situations, les normes relatives à l'orientation promotionnelle décrites ci-dessus ou, en
 cas de trop grandes difficultés, celles fixant les conditions de promotion annuelle fournissent un repère. (8)
-Art. 44(8)
+Art. 44
 
 Conseils d'orientation
 Le conseil de classe
-1 Les maîtres qui enseignent dans une même classe forment le conseil de classe. Ce dernier est réuni par un
-membre de la direction qui le préside. Il examine la situation de chaque élève de la classe et formule, le cas
-échéant, un préavis concernant les mesures d'orientation. Le conseil de classe débat également de questions
-touchant l'atmosphère générale de la classe.
+1 Le conseil de classe est constitué des maîtresses et maîtres qui enseignent dans une même classe. Il est
+présidé par un membre de la direction. Il examine la situation de chaque élève de la classe et détermine les
+mesures de soutien à mettre en place. Il émet un préavis concernant les mesures d'orientation. Il traite
+également les questions touchant à la dynamique de classe.(18)
 Le conseil d'école
-2 Les maîtres qui enseignent dans un établissement du cycle d'orientation forment le conseil d'école, qui peut
-être réuni par le directeur afin d'examiner les situations d'élèves et de formuler des préavis d'orientation, en
-veillant à l'égalité de traitement des situations étudiées.
-3 Les conseillers sociaux, les infirmiers, les conseillers d'orientation et les psychologues participent aux conseils
-d'orientation avec voix consultative, en principe en fonction des élèves qu'ils connaissent ou à la requête de la
-direction de l'établissement.
+2 Les maîtresses et maîtres qui enseignent dans un établissement du cycle d'orientation forment le conseil
+d'école, qui peut être réuni par la directrice ou le directeur afin d'examiner les situations d'élèves et de formuler
+des préavis d'orientation, en veillant à l'égalité de traitement des situations étudiées.(18)
+3 Les conseillères sociales et conseillers sociaux, les infirmières et infirmiers, les conseillères et conseillers
+d’orientation et les psychologues participent aux conseils d'orientation avec voix consultative, en principe en
+fonction des élèves qu'elles ou ils connaissent ou à la requête de la direction de l'établissement, et formulent
+un préavis sur les situations d’élèves qui leur sont connues. (18)
 4 Toute situation qui appelle un examen par un conseil doit avoir été étudiée préalablement avec les parents.
 La teneur des délibérations des conseils ne fait l'objet d'aucune communication.
 Art. 45
@@ -643,15 +646,15 @@ spécifiques dans une discipline, ou sur un plan particulier affectant éventuel
 soutien peut prendre la forme de divers dispositifs tels que, par exemple, dépannage, appui, rattrapage, cercle
 d'étude, méthodes de travail, tutorat scolaire et études surveillées.
 2 L'organisation du soutien pédagogique est adaptée au contexte de chaque établissement et évaluée
-régulièrement par les directions de collège et la direction générale.
+régulièrement par les directions de cycle d’orientation et la direction générale. (18)
 3 La discipline et la fréquentation de ces dispositifs répondent aux règles appliquées dans les classes
 régulières.(8)
 4 Il est attendu que les élèves bénéficiant de ces dispositifs complémentaires manifestent un engagement
 particulier.
 Art. 47
 Passerelles
-1 Les passerelles doivent permettre aux élèves qui en montrent les capacités et qui sont prêts à fournir les
-efforts nécessaires de préparer et/ou d'accompagner leur changement d'orientation.
+1 Les passerelles doivent permettre de préparer et/ou d'accompagner un changement d'orientation aux élèves
+qui en montrent les capacités et qui sont prêts à fournir les efforts nécessaires.(18)
 Source SILGENEVE PUBLIC, 10
 
 rsGE C 1 10.26: Règlement du cycle d'orientation (RCO)
@@ -665,11 +668,10 @@ section.
 raison de difficultés accrues dans certaines disciplines. Elles l'aideront alors à consolider ses connaissances
 afin de renouer avec la réussite dans sa nouvelle orientation.
 5 Les passerelles peuvent prendre des formes et des modes d'organisation variables, dans et/ou hors de la
-grille horaire de l'élève, comme par exemple une différenciation du travail au sein même de la classe ou
-l’organisation de stages, de cours supplémentaires, d'accompagnement personnalisé, de regroupement
-temporaire d'élèves, de cours d'appui d'été. Une directive de la direction générale fixe un cadre général et définit
-des outils communs. Les directions des établissements choisissent les modalités les plus pertinentes pour
-répondre aux besoins spécifiques des établissements selon les situations.
+grille horaire de l'élève. Les directions d'établissement définissent, selon les situations, les modalités les plus
+pertinentes pour répondre aux besoins spécifiques des établissements. L'organisation des passerelles est
+adaptée au contexte de chaque établissement et évaluée régulièrement par la direction d'établissement et la
+direction générale.(18)
 Art. 48
 Compléments en 11e année
 1 Les élèves des sections LC ou CT qui ont obtenu en 10 e année de très bons résultats en mathématiques ou
@@ -691,7 +693,7 @@ c’est nécessaire, ils bénéficient de l’accompagnement régulier par le ps
 3 En 10e ou 11e CT, l’élève admis par dérogation suite à un échec grave peut exceptionnellement être dispensé
 de suivre une discipline (en principe une langue seconde) au profit d'un approfondissement du reste de la
 formation. Cette mesure dérogatoire individuelle prise par la direction d'école fait l’objet d’une formalisation avec
-l’élève et ses parents qui sont clairement informés des conséquences sur la suite du parcours de formation.(8)
+l’élève et ses parents qui sont clairement informés des conséquences sur la suite du parcours de formation. (8)
 4 Une directive de la direction générale définit les modalités relatives aux dispenses et à leur suivi ainsi que les
 conditions de telles prises en charge, par exemple équipe restreinte visée, possibilité de co-maîtrise ou de
 co-enseignement sur certaines heures, concertation et travail en équipe.
@@ -716,7 +718,7 @@ c) transfert de l’élève dans une structure de prise en charge adéquate de l
 directive commune de cet office et de la direction générale précise les modalités de mise en place d’un tel
 projet et le rôle des acteurs.
 3 Pour toutes ces situations, les parents sont associés et tenus de collaborer aux démarches de l’école pour
-assurer le meilleur encadrement possible et sont informés par écrit des modalités retenues.(8)
+assurer le meilleur encadrement possible et sont informés par écrit des modalités retenues. (8)
 Source SILGENEVE PUBLIC, 11
 
 rsGE C 1 10.26: Règlement du cycle d'orientation (RCO)
@@ -784,7 +786,7 @@ Art. 54
 Elèves promus
 1 Les élèves promus des regroupements 1, 2 et 3 de 9 e sont admis respectivement dans les sections
 communication et technologie (CT), langues vivantes et communication (LC) et littéraire-scientifique (LS).
-2 Les élèves promus de 10e ont accès à la 11e année dans la même section.
+2 Les élèves promus de 10 e ont accès à la 11e année dans la même section.
 Source SILGENEVE PUBLIC, 12
 
 rsGE C 1 10.26: Règlement du cycle d'orientation (RCO)
@@ -849,7 +851,7 @@ de la promotion ordinaire.
 3 Un élève peut accéder directement à une filière de formation plus exigeante de l’enseignement secondaire II
 que celle à laquelle la promotion ordinaire de sa section donne accès, aux conditions suivantes :
 a) il est promu avec une moyenne générale d'au moins 5,0 et a au plus une seule moyenne annuelle
-insuffisante (à l'exclusion du français et des mathématiques); (5)
+insuffisante (à l'exclusion du français et des mathématiques);(5)
 b) il répond aux conditions fixées par les règlements des écoles du degré secondaire II établis en accord avec
 la direction générale.(8)
 Source SILGENEVE PUBLIC, 13
@@ -874,64 +876,64 @@ Comportement des élèves
 
 Art. 61(8) Principes
 1 Afin que l'établissement scolaire puisse être un espace favorisant l'étude, l'apprentissage et la vie en commun,
-la direction du collège et les enseignants attendent des élèves qu'ils respectent les personnes et le cadre de
-vie, qu'ils observent les lois, les règlements cantonaux, le règlement interne du collège, les directives et les
-consignes ainsi que la ponctualité.
-2 La direction du collège et les enseignants tendent à développer chez leurs élèves l'esprit de collaboration,
-d'entraide et de solidarité, ainsi que le sens des responsabilités.
+la direction du cycle d’orientation, ainsi que les enseignantes et enseignants, attendent des élèves qu'elles ou
+ils respectent les personnes et le cadre de vie, qu'elles ou ils observent les lois, les règlements cantonaux, le
+règlement interne du cycle d’orientation, les directives et les consignes ainsi que la ponctualité. (18)
+2 La direction du cycle d’orientation, avec les enseignantes et enseignants, tendent à développer chez leurs
+élèves l'esprit de collaboration, d'entraide et de solidarité, ainsi que le sens des responsabilités. (18)
 3 En matière disciplinaire, l'autorité des adultes de l'école s'exerce sur tous les élèves de l'établissement.
 4 Les élèves doivent collaborer à la bonne tenue générale de la classe et au maintien de la discipline.
-5 En particulier, les élèves développent une attitude constructive et respectueuse d’autrui. Ils s’abstiennent de
-tout acte de violence physique, verbale, psychologique ou à caractère raciste, sexiste ou homophobe, de même
-que de tout propos méprisant se rapportant à l’apparence physique ou à l’appartenance sociale, religieuse ou
-ethnique des autres élèves, des adultes qui les entourent, ou de toute autre personne.
+5 En particulier, les élèves développent une attitude constructive et respectueuse d’autrui. Elles ou ils
+s’abstiennent de tout acte de violence physique, verbale, psychologique ou à caractère raciste, sexiste ou
+homophobe, de même que de tout propos méprisant se rapportant à l’apparence physique ou à l’appartenance
+sociale, religieuse ou ethnique des autres élèves, des adultes qui les entourent, ou de toute autre personne. (18)
 6 Les élèves qui enfreignent ces règles, dans ou hors de l'établissement scolaire, de même que pendant ou en
 dehors d'une activité organisée ou placée sous la responsabilité de l'école, soit intentionnellement, soit par
 négligence, commettent une faute disciplinaire et peuvent faire l'objet d'interventions pédagogiques et/ou d'une
 sanction disciplinaire, selon la gravité de l'infraction.
 Art. 62(1) Eloignement momentané
-1 La direction du collège peut éloigner un élève du collège, momentanément et avec effet immédiat, pour une
-durée qui ne peut dépasser 2 semaines scolaires d'affilée.(8)
+1 La direction du cycle d’orientation peut éloigner une ou un élève du cycle d’orientation, momentanément et
+avec effet immédiat, pour une durée qui ne peut dépasser 2 semaines scolaires d'affilée. (18)
 2 L’éloignement momentané est une mesure de protection urgente de l'élève ou d'autres élèves, ou de la
 communauté scolaire, indépendante de toute infraction à la discipline.
 3 Il est assorti en principe :
 a) d'un travail scolaire à effectuer à domicile, sous la responsabilité des parents ou, le cas échéant, au sein
-du collège;
+du cycle d’orientation;(18)
 b) et/ou au besoin d'un accompagnement éducatif ou d’un soutien psychologique. Les parents sont informés
 et leur collaboration peut être sollicitée.(8)
-4 La direction du collège peut demander la contribution des services de l’office cantonal de l’enfance et de la
-jeunesse, de l’office médico-pédagogique ou d’autres institutions.(16)
-Art. 63(1) Obligation de suivre les cours
+4 La direction du cycle d’orientation peut demander la contribution des services de l’office cantonal de l’enfance
+et de la jeunesse, de l’office médico-pédagogique ou d’autres institutions.(18)
+Art. 63(18) Obligation de suivre les cours
 1 Les élèves sont tenus de suivre tous les cours prévus à leur horaire, sauf dispense accordée par la direction
-du collège.
-2 En cas de modification exceptionnelle et/ou temporaire et prévisible de l'horaire de l'élève, la direction du
-collège prend les mesures nécessaires pour informer les parents.(8)
+du cycle d’orientation.
+2 En cas de modification exceptionnelle et/ou temporaire et prévisible de l'horaire de l'élève, la direction du cycle
+d’orientation prend les mesures nécessaires pour informer les parents.
 Art. 64(8) Contrôle de la fréquentation scolaire
 Les enseignants contrôlent la fréquentation scolaire, en conservent la trace et peuvent en rendre compte tout
 au long de l'année.
-Art. 65(8) Absences des élèves
-1 La participation aux cours est obligatoire. Les directions d’établissements et les maîtres, par délégation,
-assurent le contrôle de la fréquentation scolaire.
-2 Toute absence doit être immédiatement annoncée à l'établissement et faire l'objet, dès le retour à l'école,
-d'une demande d'excuse écrite des parents de l'élève.
+Art. 65(18) Absences des élèves
+1 La participation aux cours est obligatoire. Les directions d’établissements, ainsi que les maîtresses et maîtres,
+par délégation, assurent le contrôle de la fréquentation scolaire.
+2 Toute absence doit être annoncée par les parents à la maîtresse ou au maître de classe selon des modalités
+définies et communiquées par l'établissement.
 Source SILGENEVE PUBLIC, 14
 
 rsGE C 1 10.26: Règlement du cycle d'orientation (RCO)
-3 Il appartient au maître de classe d'apprécier le motif invoqué pour excuser l'absence.
-4 Pour toute absence prévisible, l’autorisation doit être demandée suffisamment à l’avance à la direction de
+3 Les élèves sont tenus de fournir, à leur retour en classe, un message écrit des parents, indiquant le motif
 
-l’établissement, qui décide si le congé est accordé conformément à la directive « congés spéciaux » publiée
-par le département.
+précis et la durée de l'absence.
+4 Il appartient à la maîtresse ou au maître de classe d'apprécier le motif invoqué pour excuser l'absence.
 5 Sont notamment considérés comme des motifs valables :
 a) la maladie ou l'accident de l'élève;
-b) une obligation familiale (décès, mariage, maladie ou accident d'un membre de la famille);
-c) une convocation officielle;
-d) un stage professionnel.
+b) une obligation familiale (décès, maladie ou accident d'un membre de la famille);
+c) un cas de force majeure dûment motivé.
 6 En principe, un certificat médical est exigé :
 a) lorsqu'une absence pour raison de maladie dure plus de 3 jours;
-b) lors d'une absence à un examen;
+b) lors d'une absence à une évaluation commune;
 c) à partir de la troisième absence à une évaluation annoncée.
-7 L’élève est tenu de faire tout ce qui est en son pouvoir pour récupérer le retard scolaire lié à une absence.
+7 Le certificat médical doit être remis dans les 5 jours suivant le retour en classe de l'élève.
+8 Les élèves sont tenus de faire tout ce qui est en leur pouvoir pour récupérer le retard scolaire lié à une
+absence.
 Art. 65A(8) Absences non excusées
 1 Toute absence pour laquelle aucune demande d'excuse n'a été remise dans le délai prescrit par la direction
 de l'établissement ou dont le motif n'a pas été reconnu valable est considérée comme une absence non
@@ -951,32 +953,32 @@ son maître d’éducation physique un certificat médical qui précise si l'inc
 3 Un certificat médical portant la mention « durée indéterminée » ou « jusqu'à nouvel avis » est valable au
 maximum pendant 1 mois. Le cas échéant, l'élève concerné doit présenter personnellement un nouveau
 certificat médical à son maître d'éducation physique.
-Art. 66(8) Demandes de congé
-1 Un congé peut exceptionnellement être accordé par la direction de l'établissement, après examen de son
+Art. 66(18) Demandes de congé
+1 Pour toute absence prévisible, l’autorisation doit être demandée suffisamment à l’avance, par lettre motivée,
+le cas échéant avec pièces justificatives à l’appui, à la direction de l’établissement.
+2 Un congé peut exceptionnellement être accordé par la direction de l'établissement, après examen de son
 bien-fondé dans l’intérêt de l’élève et de l’institution.
-2 A cette fin, les parents sont tenus d'adresser à la direction du collège une demande de congé écrite et motivée,
-le cas échéant avec pièce justificative à l'appui.
-3 La demande doit parvenir à la direction du collège au moins 2 semaines à l'avance, sauf cas d'urgence ou
-imprévisible.
+3 La demande doit parvenir à la direction du cycle d’orientation au moins 2 semaines à l'avance, sauf cas
+d'urgence.
 4 Si la demande de congé concerne un groupe d'élèves (congé collectif), la demande doit être adressée :
-a) à la direction du collège qui statue, s'il s'agit d'un groupe d'élèves de la même classe ou de la même école;
+a) à la direction du cycle d’orientation qui statue, s'il s'agit d'un groupe d'élèves de la même classe ou de la
+même école;
 b) à la direction générale qui statue, s'il s'agit d'un groupe d'élèves répartis dans plusieurs écoles différentes;
-c) au conseiller d’Etat chargé du département qui statue, s'il s'agit d'un groupe d'élèves appartenant à
-plusieurs niveaux d'enseignement.
-Art. 67(1) Arrivées tardives
+c) à la conseillère ou au conseiller d’Etat chargé du département qui statue, s'il s'agit d'un groupe d'élèves
+appartenant à plusieurs niveaux d'enseignement.
+Art. 67(1)
+Arrivées tardives
 1 Les élèves sont tenus de se présenter à l'école aux heures fixées à l'horaire.
 2 Une arrivée tardive non motivée ou dont le motif n'est pas reconnu valable peut faire l'objet d'interventions
 pédagogiques et/ou d'une sanction.(1)
-Art. 67A(8) Infractions aux dispositions sur la scolarité obligatoire
+Art. 67A(18) Infractions aux dispositions sur la scolarité obligatoire
 En cas d'infraction aux dispositions sur la fréquentation scolaire obligatoire, un rapport d'infraction peut être
-adressé par la direction du collège à la direction générale, compétente pour prononcer les amendes selon
-l'article 39 de la loi sur l'instruction publique.
-Art. 68(8)
-
-Dégâts aux lieux, aux locaux et au matériel
+adressé par la direction du cycle d’orientation à la direction générale, compétente pour prononcer les amendes
+selon l'article 39 de la loi sur l'instruction publique.
 Source SILGENEVE PUBLIC, 15
 
 rsGE C 1 10.26: Règlement du cycle d'orientation (RCO)
+Art. 68(8) Dégâts aux lieux, aux locaux et au matériel
 En cas de violation intentionnelle ou par négligence des règles et usages en matière de respect des lieux, du
 bâtiment, du mobilier et du matériel de l'école, les élèves peuvent, selon la gravité de l'infraction, faire l'objet
 d'interventions pédagogiques et/ou d'une sanction disciplinaire et sont tenus de supporter les frais de réparation
@@ -987,7 +989,8 @@ pédagogiques et/ou l'une des sanctions disciplinaires figurant aux articles 70 
 2 Toute intervention pédagogique ou toute sanction doit, dans la mesure du possible, revêtir un caractère
 éducatif.
 Art. 70(1) Interventions pédagogiques
-1 Les interventions pédagogiques sont de la compétence de l'enseignant ou du maître de classe.(8)
+1 Les interventions pédagogiques sont de la compétence de l'enseignante ou de l'enseignant ou de la maîtresse
+ou du maître de classe.(18)
 2 Elles sont les suivantes :
 a) l'exécution d’un travail supplémentaire;
 b) l'observation dans le carnet de l'élève;
@@ -995,8 +998,8 @@ c) le renvoi d’une partie du cours ou de tout le cours. L'école assure la sur
 renvoi est inscrit dans le dossier de l'élève;
 d) la remise en état des lieux, des locaux et du matériel.
 3 Selon les circonstances, les interventions pédagogiques peuvent être cumulées entre elles ou être
-accompagnées d'une sanction, prise par la direction du collège, la direction générale ou le conseil de
-discipline.(5)
+accompagnées d'une sanction, prise par la direction du cycle d’orientation, la direction générale ou le conseil
+de discipline.(18)
 4 Les interventions pédagogiques, même cumulées, ne sont pas sujettes à recours.
 Art. 71(1) Sanctions disciplinaires – Dispositions générales
 1 Toute exclusion d'un ou de plusieurs cours ou de l'école est assortie d'un travail scolaire à effectuer par l'élève
@@ -1007,53 +1010,52 @@ de l'élève. Les services de l'office cantonal de l’enfance et de la jeunesse
 d'autres institutions peuvent être sollicités à cet effet.(16)
 4 Les parents sont informés et leur collaboration peut être sollicitée. (8)
 5 Les sanctions disciplinaires sont consignées dans le dossier de l'élève.
-Art. 72(1) Direction du collège
-Sont de la compétence de la direction du collège les sanctions suivantes :
+Art. 72(1) Direction du cycle d'orientation(18)
+Sont de la compétence de la direction de l'établissement les sanctions suivantes :(18)
 a) la retenue à l'école hors du temps scolaire, d'une durée maximum de 4 heures;
 b) une activité d'intérêt général hors du temps ou de l'année scolaire, d'une durée maximale de 10 jours;
 c) l’exclusion temporaire d'un ou de plusieurs cours, d'une durée maximale d'un trimestre;
-d) l’exclusion temporaire du collège, d'une demi-journée à 10 jours scolaires d'affilée.
+d) l’exclusion temporaire du cycle d'orientation d'une demi-journée à 10 jours scolaires d'affilée.(18)
 Art. 73(1)
 Direction générale(5)
-1 Est de la compétence de la direction générale l'exclusion du collège d'une durée de plus de 10 jours scolaires
-jusqu'à 20 jours scolaires d'affilée, au cours de la même année scolaire. (8)
+1 Est de la compétence de la direction générale l'exclusion du cycle d’orientation d'une durée de plus de 10
+jours scolaires jusqu'à 20 jours scolaires d'affilée, au cours de la même année scolaire.(18)
 2 L'exclusion peut être en tout ou partie convertie en activité d'intérêt général qui sera, le cas échéant, effectuée
 en dehors du temps ou de l'année scolaire.
 Art. 74(1) Conseil de discipline
-1 Est de la compétence du conseil de discipline l'exclusion du collège d'une durée dépassant 20 jours scolaires
-d'affilée, et jusqu'à 50 jours scolaires d’affilée au maximum, au cours de la même année scolaire.
-2 Le conseil de discipline est saisi par le secrétaire général du département ou par son représentant, sur
-proposition de la direction générale, au plus tard 10 jours scolaires après la commission des faits ou la prise de
-connaissance de ceux-ci par la direction du collège.(8)
+1 Est de la compétence du conseil de discipline l'exclusion du cycle d’orientation d'une durée dépassant 20 jours
+scolaires d'affilée, et jusqu'à 50 jours scolaires d’affilée au maximum, au cours de la même année scolaire. (18)
+2 Le conseil de discipline est saisi par la secrétaire générale ou le secrétaire général du département ou par sa
+représentante ou son représentant, sur proposition de la direction générale, au plus tard 10 jours scolaires
+après la commission des faits ou la prise de connaissance de ceux-ci par la direction du cycle d’orientation.(18)
 3 Le conseil de discipline statue dans les 30 jours dès sa saisine.
 4 Les conditions de la rémunération de l'activité déployée par les membres du conseil de discipline au sein du
 conseil et de remboursement de leurs frais sont fixées par un arrêté du Conseil d'Etat.
 Art. 75(1)
 
 Suspension provisoire
-
 Source SILGENEVE PUBLIC, 16
 
 rsGE C 1 10.26: Règlement du cycle d'orientation (RCO)
 1 L'élève auquel une faute disciplinaire est reprochée peut être provisoirement suspendu des cours par la
 
-direction du collège, à compter du jour où elle apprend les faits, dans l'attente du prononcé d'une sanction
-disciplinaire.
+direction du cycle d’orientation, à compter du jour où elle apprend les faits, dans l'attente du prononcé d'une
+sanction disciplinaire.(18)
 2 La suspension provisoire ne peut excéder 10 jours scolaires d’affilée.
 3 Elle est assortie :
 a) d'un travail scolaire à effectuer à domicile, sous la responsabilité des parents ou le cas échéant au sein du
-collège;(8)
+cycle d’orientation;(18)
 b) et/ou, au besoin, d'un accompagnement éducatif ou d’un soutien psychologique.
-4 Les parents sont informés et leur collaboration peut être sollicitée. La direction du collège peut demander la
-contribution des services de l'office cantonal de l’enfance et de la jeunesse, de l'office médico-pédagogique ou
-d'autres institutions.(16)
+4 Les parents sont informés et leur collaboration peut être sollicitée. La direction du cycle d’orientation peut
+demander la contribution des services de l'office cantonal de l’enfance et de la jeunesse, de l'office médicopédagogique ou d'autres institutions.(18)
 
 Chapitre XIII
 
 Voies de recours
 
 Art. 76(1) Recours hiérarchique
-1 Toute décision d'une direction de collège peut faire l'objet d'un recours auprès de la direction générale. (5)
+1 Toute décision d'une direction de cycle d’orientation peut faire l'objet d'un recours auprès de la direction
+générale.(18)
 2 Le délai de recours contre les décisions prises en application des articles 62, 71, 72 et 75 est de 10 jours dès
 la communication de la décision.(8)
 3 Dans les autres cas, le délai de recours est de 30 jours dès la communication de la décision.
@@ -1088,20 +1090,19 @@ règlement du cycle d'orientation 2001, du 10 octobre 2001.
 Modification du 7 février 2018
 4 Les enfants domiciliés hors canton et scolarisés dans l'enseignement obligatoire public genevois pendant
 l'année scolaire 2018-2019 peuvent poursuivre leur scolarisation au sein de celui-ci, pour autant qu'ils
-remplissent, sans interruption, les conditions prévues à l'article 25B. (11)
+remplissent, sans interruption, les conditions prévues à l'article 25B.(11)
 Modification du 18 juin 2025
 5 Les élèves qui sont domiciliés dans un autre canton et qui fréquentent le cycle d'orientation pendant l'année
 scolaire 2025-2026 sont autorisés à y poursuivre leur scolarité jusqu'à la fin de la 11 e année de scolarité
 obligatoire. Aucune poursuite de scolarité n'est accordée au-delà de cette échéance.(17)
 6 Les élèves qui sont domiciliés en France, dont l'un des parents au moins est assujetti à Genève à l'impôt sur
 le revenu de l'activité rémunérée qu'il exerce de manière permanente dans le canton, et qui fréquentent le cycle
-d'orientation pendant l'année scolaire 2025-2026 sont autorisés à y poursuivre leur scolarité jusqu'à la fin de la
-11e année de scolarité obligatoire. Aucune poursuite de scolarité n'est accordée au-delà de cette échéance.(17)
 Source SILGENEVE PUBLIC, 17
 
 rsGE C 1 10.26: Règlement du cycle d'orientation (RCO)
+d'orientation pendant l'année scolaire 2025-2026 sont autorisés à y poursuivre leur scolarité jusqu'à la fin de la
+11e année de scolarité obligatoire. Aucune poursuite de scolarité n'est accordée au-delà de cette échéance.(17)
 7 L'article 25A, dans sa nouvelle teneur du 18 juin 2025, prend effet le jour de la rentrée scolaire 2026-2027.(17)
-
 Art. 80(1) Entrée en vigueur
 Le présent règlement entre en vigueur le 30 août 2010.
 
@@ -1216,16 +1217,26 @@ vigueur
 16.06.2021
 30.06.2021
 01.01.2025
-
 Source SILGENEVE PUBLIC, 18
 
 rsGE C 1 10.26: Règlement du cycle d'orientation (RCO)
 17. n. : 79/5, 79/6, 79/7;
 n.t. : 25, 25A;
 a. : 25B (d. : 25C >> 25B)
+18. n.t : 2/2b, 5/1, 8, 10, 11, 24/3, 30, 32,
+44/1, 44/2, 44/3, 46/2, 47/1, 47/5, 61/1,
+61/2, 61/5, 62/1, 62/3a, 62/4, 63, 65, 66,
+67A, 70/1, 70/3, 72 (note), 72 phr. 1,
+72/d, 73/1, 74/1, 74/2, 75/1, 75/3a, 75/4,
+76/1;
+a. : 9
 
 18.06.2025
 
 18.08.2025
+
+22.04.2026
+
+29.04.2026
 
 Source SILGENEVE PUBLIC, 19
