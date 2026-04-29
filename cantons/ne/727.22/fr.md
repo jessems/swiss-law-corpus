@@ -3,190 +3,124 @@ jurisdiction: "NE"
 number: "727.22"
 title: "Arrêté portant sur la mise à disposition d’un site provisoire pour le séjour des convois nomades suisses"
 lang: "fr"
-version: "2025-05-02"
-source: "https://www.lexfind.ch/tolv/252061/fr"
+version: "2026-04-30"
+source: "https://rsn.ne.ch/DATA/program/books/rsne/htm/727.22.htm"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12528"
-format: "pdf"
+format: "portal-html"
 ---
 
-727.22
-29
-avril
-2025
+22 avril 2026
 
-Arrêté
-portant sur la mise à disposition d’un site provisoire pour
-le séjour des convois nomades suisses
+Arrêté portant sur la mise à disposition d’un site provisoire pour le séjour des convois nomades suisses
 
-État au
-2 mai 2025
+[^1]
+
+État au 30 avril 2026
 
 Le Conseil d’État de la République et Canton de Neuchâtel,
-vu la loi fédérale sur le commerce itinérant, du 23 mars 20011) ;
-vu la loi sur le stationnement des communautés nomades (LSCN), du 20 février
-20182) ;
-vu les recommandations du 31 octobre 2013 relatives au stationnement de gens
-du voyage en Suisse latine, prises par la Conférence latine des chef-fe-s des
-départements de justice et police ;
-sur la proposition du conseiller d'État, chef du Département du développement
-territorial et de l'environnement,
+
+vu la loi fédérale sur le commerce itinérant, du 23 mars 2001[^2] ;
+
+vu la loi sur le stationnement des communautés nomades (LSCN), du 20 février 2018[^3] ;
+
+vu les recommandations du 31 octobre 2013 relatives au stationnement de gens du voyage en Suisse latine, prises par la Conférence latine des chef-fe-s des départements de justice et police ;
+
+sur la proposition de la conseillère d'État, cheffe du Département de la sécurité, de la digitalisation et de la culture,
+
 arrête :
 
-But et objet
+###### Article premier But et objet
 
-Article premier 1Le présent arrêté a pour but de mettre à disposition à titre
-temporaire, un site provisoire pour le séjour des convois des communautés
-nomades suisses au sens de la LSCN sur une partie du bien-fonds n° 4511 du
-cadastre de Boudry, propriété de l’État de Neuchâtel.
-2
+<sup>1</sup> Le présent arrêté a pour but de mettre à disposition à titre temporaire, un site provisoire pour le séjour des convois des communautés nomades suisses au sens de la LSCN sur une partie du bien-fonds n° 4511 du cadastre de Boudry, propriété de l’État de Neuchâtel.
 
-Il règle les conditions et les modalités de la mise à disposition du bien-fonds
-précité.
-Période
-d’ouverture
+<sup>2</sup> Il règle les conditions et les modalités de la mise à disposition du bien-fonds précité.
 
-Art. 2 1Le site provisoire est ouvert du 2 mai 2025 au 30 septembre 2025. Des
-fermetures temporaires peuvent intervenir pour des manifestations particulières.
-2
+###### Art. 2 Période d’ouverture
 
-Le site provisoire peut être fermé à tout moment pour des raisons
-extraordinaires.
-Durée du séjour
+<sup>1</sup> Le site provisoire est ouvert du 30 avril 2026 au 30 septembre 2026. Des fermetures temporaires peuvent intervenir pour des manifestations particulières.
 
-Art. 3 1Le séjour sur le site provisoire est limité à un maximum de 20 jours
-consécutifs.
-2
+<sup>2</sup> Le site provisoire peut être fermé à tout moment pour des raisons extraordinaires.
 
-Dans des circonstances exceptionnelles, la durée du séjour peut être prolongée
-de quelques jours.
-Capacité du site
-provisoire
+###### Art. 3 Durée du séjour
 
-Art. 4 La capacité maximale du site provisoire est de 15 caravanes.
+<sup>1</sup> Le séjour sur le site provisoire est limité à un maximum de 20 jours consécutifs.
 
-Annonce
+<sup>2</sup> Dans des circonstances exceptionnelles, la durée du séjour peut être prolongée de quelques jours.
 
-Art. 5 1Les utilisateurs ou les utilisatrices du site provisoire annoncent au moins
-24 heures à l’avance la date de leur arrivée et de leur départ à la police
-neuchâteloise, au numéro de téléphone +41 32 889 90 00, les jours ouvrables
-du lundi au vendredi de 09h00 à 12h00 et de 14h00 à 17h00.
+###### Art. 4 Capacité du site provisoire
 
-FO 2025 No 18
-1) RS 943.1
-2) RSN 727.1
+La capacité maximale du site provisoire est de 15 caravanes.
 
-1
+###### Art. 5 Annonce
 
-727.22
-2
+<sup>1</sup> Les utilisateurs ou les utilisatrices du site provisoire annoncent au moins 24 heures à l’avance la date de leur arrivée et de leur départ à la police neuchâteloise, au numéro de téléphone +41 32 889 90 00, les jours ouvrables du lundi au vendredi de 09h00 à 12h00 et de 14h00 à 17h00.
 
-Les procédures d'entrée et de sortie sont effectuées en présence de la police
-neuchâteloise ou de son ou sa délégué-e, les jours ouvrables du lundi au
-vendredi de 9h00 à 12h00 et de 14h00 à 17h00.
-Taxe journalière
+<sup>2</sup> Les procédures d'entrée et de sortie sont effectuées en présence de la police neuchâteloise ou de son ou sa délégué-e, les jours ouvrables du lundi au vendredi de 9h00 à 12h00 et de 14h00 à 17h00*.*
 
-Art. 6 1Une taxe journalière de 20 francs par jour et par caravane est perçue à
-l’arrivée, pour la durée prévue du séjour.
-2
+###### Art. 6 Taxe journalière
 
-Pour chaque jour supplémentaire, il est prélevé un montant de 20 francs par
-caravane.
-Garantie
+<sup>1</sup> Une taxe journalière de 25 francs par jour et par caravane est perçue à l’arrivée, pour la durée prévue du séjour.
 
-Art. 7
+<sup>2</sup> Pour chaque jour supplémentaire, il est prélevé un montant de 25 francs par caravane.
 
-Une garantie de 100 francs par caravane est perçue à l’arrivée.
+###### Art. 7 Garantie
 
-1
+<sup>1</sup> Une garantie de 100 francs par caravane est perçue à l’arrivée.
 
-2
+<sup>2</sup> Elle est restituée lors du départ du site provisoire, sous déduction des sommes nécessaires à la remise en état et au nettoyage des lieux.
 
-Elle est restituée lors du départ du site provisoire, sous déduction des sommes
-nécessaires à la remise en état et au nettoyage des lieux.
-3
+<sup>3</sup> Elle est restituée à la communauté nomade si celle-ci a satisfait à son obligation de nettoyer le site provisoire et ses alentours dans un rayon de 200 mètres au moment du départ. Cas échéant, la conservation de tout ou partie de la garantie n’exclut pas une action ultérieure en dommages-intérêts.
 
-Elle est restituée à la communauté nomade si celle-ci a satisfait à son obligation
-de nettoyer le site provisoire et ses alentours dans un rayon de 200 mètres au
-moment du départ. Cas échéant, la conservation de tout ou partie de la garantie
-n’exclut pas une action ultérieure en dommages-intérêts.
-Attestation de
-campement licite
+###### Art. 8 Attestation de campement licite
 
-Art. 8 1La police neuchâteloise délivre, sur demande de la communauté
-nomade, une attestation de campement licite si les conditions légales et
-réglementaires sont remplies.
-L’attestation est valable 10 jours depuis la date de sa délivrance.
+<sup>1</sup> La police neuchâteloise délivre, sur demande de la communauté nomade, une attestation de campement licite si les conditions légales et réglementaires sont remplies.
 
-2
+<sup>2</sup> L’attestation est valable 10 jours depuis la date de sa délivrance.
 
-L’attestation, en sus des exigences fixées par le droit fédéral, permet d’obtenir
-les autorisations en matière de commerce itinérant.
-3
+<sup>3</sup> L’attestation, en sus des exigences fixées par le droit fédéral, permet d’obtenir les autorisations en matière de commerce itinérant.
 
-Départ
+###### Art. 9 Départ
 
-Art. 9 1Il n’y a qu’une seule procédure de départ par jour, sauf cas exceptionnel
-décidé par un organe de contrôle ou un-e délégué-e.
-2
+<sup>1</sup> Il n’y a qu’une seule procédure de départ par jour, sauf cas exceptionnel décidé par un organe de contrôle ou un-e délégué-e.
 
-Elle est en principe fixée à 14h30.
+<sup>2</sup> Elle est en principe fixée à 14h30.
 
-État des lieux
+###### Art. 10 État des lieux
 
-Art. 10 L’état des lieux et des alentours, en termes de propreté et de respect
-de l’environnement, doit être garanti par les utilisateurs et utilisatrices des lieux
-durant toute la durée du séjour.
+L’état des lieux et des alentours, en termes de propreté et de respect de l’environnement, doit être garanti par les utilisateurs et utilisatrices des lieux durant toute la durée du séjour.
 
-Aménagement
+###### Art. 11 Aménagement
 
-Art. 11 1À cette fin, une benne pour la récolte des déchets urbains ainsi que
-des toilettes mobiles sont installées.
-L’eau et l’électricité sont mises à disposition.
+<sup>1</sup> À cette fin, une benne pour la récolte des déchets urbains ainsi que des toilettes mobiles sont installées.
 
-2
-3
+<sup>2</sup> L’eau et l’électricité sont mises à disposition.
 
-La mise à disposition de ces infrastructures est gérée par le canton et financée
-par le biais de la taxe journalière perçue.
-L’accès au site provisoire (zone verte) se fait exclusivement par la voie
-indiquée en rouge sur la carte ci-dessous.
+<sup>3</sup> La mise à disposition de ces infrastructures est gérée par le canton et financée par le biais de la taxe journalière perçue.
 
-Accès et restriction Art. 12
+###### Art. 12 Accès et restriction
 
-1
+<sup>1</sup> L’accès au site provisoire (zone verte) se fait exclusivement par la voie indiquée en rouge sur la carte ci-dessous.
 
-Les membres de la communauté nomade ont l’interdiction de se rendre dans
-les zones sises dans la parcelle 4511 et illustrées en bleu sur la carte ci-dessous.
-2
+<sup>2</sup> Les membres de la communauté nomade ont l’interdiction de se rendre dans les zones sises dans la parcelle 4511 et illustrées en bleu sur la carte ci-dessous.
 
-2
+[Bild]
 
-727.22
+###### Art. 13 Séquestre
 
-Séquestre
+Il peut être procédé au séquestre provisoire de biens appartenant aux utilisateurs ou aux utilisatrices du site provisoire, si le paiement des frais de nettoyage et de réparation des dégâts paraît compromis ou incertain, conformément au code de procédure pénale.
 
-Art. 13 Il peut être procédé au séquestre provisoire de biens appartenant aux
-utilisateurs ou aux utilisatrices du site provisoire, si le paiement des frais de
-nettoyage et de réparation des dégâts paraît compromis ou incertain,
-conformément au code de procédure pénale.
+###### Art. 14 Contraventions
 
-Contraventions
+<sup>1</sup> Toute contravention aux dispositions visées par la loi, à son règlement d’exécution ou au présent arrêté peut faire l’objet d’une peine d’amende jusqu’à 40'000 francs.
 
-Art. 14 1Toute contravention aux dispositions visées par la loi, à son règlement
-d’exécution ou au présent arrêté peut faire l’objet d’une peine d’amende jusqu’à
-40'000 francs.
-2
+<sup>2</sup> Les dispositions du code pénal demeurent par ailleurs réservées.
 
-Les dispositions du code pénal demeurent par ailleurs réservées.
+###### Art. 15 Entrée en vigueur et publication
 
-Entrée en vigueur
-et publication
+<sup>1</sup> Le présent arrêté entre en vigueur au 30 avril 2026 et a effet jusqu’au 30 septembre 2026.
 
-Art. 15 1Le présent arrêté entre en vigueur au 2 mai 2025 et a effet jusqu’au
-30 septembre 2025.
-2
+<sup>2</sup> Il sera publié dans la Feuille officielle et inséré au Recueil de la législation neuchâteloise.
 
-Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
-neuchâteloise.
-
-3
+[^1]: FO 2026 No 17
+[^2]: RS 943.1
+[^3]: RSN 727.1
