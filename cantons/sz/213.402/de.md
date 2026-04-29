@@ -3,8 +3,8 @@ jurisdiction: "SZ"
 number: "213.402"
 title: "Verordnung zur Nutzung von Terravis durch kantonale und kommunale Behörden"
 lang: "de"
-version: "2024-03-22"
-source: "https://www.lexfind.ch/tolv/255154/de"
+version: "2026-04-30"
+source: "https://www.lexfind.ch/tolv/260300/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/34634"
 format: "pdf-layout"
 ---
@@ -166,10 +166,10 @@ Suchfunktionen:
 |  | S1 | S2 | S3 |
 | Suche |  |  |  |
 | Grundstückbezogene Suche | X | X | X |
-| Personenbezogene Suche (nach Name, Firma oder UID) |  | X | X |
+| Personenbezogene Suche (nach Name, Firma oder | UID) | X | X |
 | Suche ehemaliger Eigentümer |  |  | X |
 
-# Anhang 2: Zuordnung Benutzerrollen (Benutzerprofile)
+# Anhang 2: Zuordnung Benutzerrollen (Benutzerprofile)[^8]
 
 | Verwaltungseinheit / Fachstelle | Benutzerrolle |  |  |  | Rechtsgrundlage |
 |---|---|---|---|---|---|
@@ -185,23 +185,22 @@ Suchfunktionen:
 | Kantonspolizei – Kantonales Lagezentrum – Dienst Wirtschaftsdelikte – Dienst Spezialfahndung |  |  |  | X X X | StPO (SR 312.0) PolG (SRSZ 520.110) |
 | Amt für Militär, Feuer- und Zivil-Schutz – Bereich Schutzbauten – Bereich Alarmierung – Bereich Brandschutz | X | X | X |  | BZG (SR 520.1) ZSV (SR 520.11) GBZ (SRSZ 512.100) FSG (SRSZ 530.110) FSV (SRSZ 530.111) |
 | Staatsanwaltschaft |  |  |  | X | StPO (SR 312.0) JG (SRSZ 231.110) VOSta (SRSZ 231.111) |
-|  | R0 | R1 | R2 | R3 |  |
 | Finanzdepartement |  |  |  |  |  |
-| Steuerverwaltung – Rechtsdienst – Abteilung Liegenschaftenschätzung – Abteilung Grundstückgewinnsteuer |  | X |  | X X | StG (SRSZ 172.200) GGStV (SRSZ 172.213) LSchätzG (SRSZ 172.220) nLSchätzG (SRSZ 172.230) RVOG (SRSZ 143.110) VVAG (SRSZ 143.111) |
+| Steuerverwaltung – Rechtsdienst – Abteilung Liegenschaftenschätzung |  | X |  | X | StG (SRSZ 172.200) GGStV (SRSZ 172.213) LSchätzG (SRSZ 172.220) |
+| – Abteilung Grundstückgewinnsteuer |  |  |  | X | nLSchätzG (SRSZ 172.230) RVOG (SRSZ 143.110) VVAG (SRSZ 143.111) |
 | Baudepartement |  |  |  |  |  |
 | Rechtsdienst |  | X |  |  | RVOG (SRSZ 143.110) VVAG (SRSZ 143.111) |
 | Tiefbauamt |  |  | X |  | PBG (SRSZ 400.100) PBV (SRSZ 400.111) StrG (SRSZ 442.110 StrV (SRSZ 442.111) WegrodelG (SRSZ 443.110) KFWG (SRSZ 443.210) SSV (SR 741.21) |
 | Hochbauamt |  |  | X |  | EntG (SRSZ 470.100) VVAG (SRSZ 143.111) |
 | Verkehrsamt |  |  | X |  | KWRG (SRSZ 451.100) StrandbodenVO (SRSZ 454.110) |
 | Umweltdepartement |  |  |  |  |  |
-| Amt für Geoinformation |  | X |  |  | GeoIG (SR 510.62) GeoIV (SR 510.620) VAV (SR 211.432.2) KGeoiG (SRSZ 214.110) KGeoiV, SRSZ 214.111) KVAV, SRSZ 214.121) |
+| Amt für Geoinformation |  |  | X |  | GeoIG (SR 510.62) GeoIV (SR 510.620) VAV (SR 211.432.2) KGeoiG (SRSZ 214.110) KGeoiV, SRSZ 214.111) KVAV, SRSZ 214.121) |
 | Amt für Gewässer – Abteilung Wasserbau – Abteilung Gewässerschutz |  | X X |  |  | GSchG (SR 814.20) GSchV (SR 814.20) KWRG (SRSZ 451.100) WV (SRSZ 451.111) EGzGSchG (SRSZ 712.110) |
 | Amt für Wald und Natur |  | X |  |  | PBG (SRSZ 400.100) PBV (SRSZ 400.111) LSG (SRSZ 721.110) |
 | Gerichte und Inspektorate |  |  |  |  |  |
 | Kantonsgericht |  | X |  |  | ZPO (SR 272) StPO (SR 312.0) JG (SRSZ 231.110) |
 | Verwaltungsgericht |  | X |  |  | JG (SRSZ 231.110) VRP (SRSZ 234.110) |
 | Grundbuchinspektorat |  |  |  | X | ZGB (SR 210) EGzZGB (SRSZ 210.100) JG (SRSZ 231.110) |
-|  | R0 | R1 | R2 | R3 |  |
 | Betreibungs- und Konkursinspektorat |  |  | X |  | EGzZGB (SRSZ 210.100) JG (SRSZ 231.110) EGzSchKG (SRSZ 270.110) |
 | Bezirke |  |  |  |  |  |
 | Notariat/Grundbuchamt/Konkursamt |  |  |  | X | ZGB (SR 210) EGzZGB (SRSZ 210.100) SchKG (SR 281.1) EGzSchKG (SRSZ 270.110) |
@@ -212,10 +211,11 @@ Suchfunktionen:
 | Kassieramt |  | X |  |  | StG (SRSZ 172.200) SteuerbezugsVO (SRSZ 172.212) |
 | Betreibungsamt |  |  |  | X | SchKG (SR 281.1) EGzSchKG (SRSZ 270.110) |
 
-[^1]: GS 27-30.
+[^1]: GS 27-30 mit Änderungen vom 30. April 2026 (GS 28-7).
 [^2]: SR 211.432.1.
 [^3]: SRSZ 210.100.
 [^4]: SRSZ 213.401.
 [^5]: SRSZ 213.401.
-[^6]: 22. März 2024 (Abl 2024 759).
+[^6]: 22. März 2024 (Abl 2024 759). Änderung vom 30. April 2026 am 7. Mai 2026 (Abl RE-SZ16-0000000008) in Kraft getreten.
 [^7]: Das Eidgenössische Justiz- und Polizeidepartement hat die Verordnung mit Verfügung vom 7. Dezember 2023 genehmigt.
+[^8]: Amt für Geoinformation in der Fassung vom 30. April 2026.
