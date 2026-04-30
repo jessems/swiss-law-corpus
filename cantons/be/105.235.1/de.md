@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "105.235.1"
 title: "Regierungsratsbeschluss über den Beitritt zu den Vollzugsvereinbarungen zwischen den Kantonen Bern und Jura im Zusammenhang mit dem Wechsel der Einwohnergemeinde Moutier zum Kanton Jura"
 lang: "de"
-version: "2026-01-01"
-source: "https://www.lexfind.ch/tolv/256996/de"
+version: "2026-05-01"
+source: "https://www.lexfind.ch/tolv/260032/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/34855"
 format: "pdf"
 ---
@@ -17,7 +17,7 @@ Regierungsratsbeschluss
 über den Beitritt zu den Vollzugsvereinbarungen zwischen den Kantonen
 Bern und Jura im Zusammenhang mit dem Wechsel der
 Einwohnergemeinde Moutier zum Kanton Jura
-vom 27.11.2024 (Stand 01.01.2026)
+vom 27.11.2024 (Stand 01.05.2026)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 30 des Konkordats vom 14./15. November 2023 zwischen
@@ -463,9 +463,16 @@ Gesundheitsbereich *
 
 105.235.1-32
 
+Art. 1a * Änderung
+1
+Der Regierungsrat genehmigt die unter der BAG-Nummer 26-013 veröffentlichte Änderung vom 25.03.2026 der Vollzugsvereinbarung Nr. 5 betreffend die
+Sekundarstufe II2).
 Art. 2 Inkrafttreten
 1
 Dieser Beschluss tritt am 1. Januar 2025 in Kraft.
+2)
+
+BSG 105.234-1-5
 
 7
 
@@ -845,6 +852,10 @@ Inkrafttreten
 
 01.01.2026
 
+25.03.2026
+
+01.05.2026
+
 Element
 Art. 1 Abs. 1, Tabelle, "Vollzugsvereinbarung
 Nr. 27 betreffend
@@ -869,6 +880,7 @@ Vorverfahrens"
 Art. 1 Abs. 1, Tabelle, "Vollzugsvereinbarung
 Nr. 32 betreffend
 den Gesundheitsbereich"
+Art. 1a
 
 Änderung
 eingefügt
@@ -895,6 +907,10 @@ eingefügt
 eingefügt
 
 25-131
+
+eingefügt
+
+26-013
 
 13
 
@@ -1244,6 +1260,7 @@ Vorverfahrens"
 Art. 1 Abs. 1, Tabelle, "Vollzugsvereinbarung
 Nr. 32 betreffend
 den Gesundheitsbereich"
+Art. 1a
 
 105.235.1
 Beschluss
@@ -1297,3 +1314,11 @@ eingefügt
 eingefügt
 
 25-131
+
+25.03.2026
+
+01.05.2026
+
+eingefügt
+
+26-013
