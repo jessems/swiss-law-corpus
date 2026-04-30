@@ -3,230 +3,126 @@ jurisdiction: "BE"
 number: "161.13"
 title: "Dekret über die Gerichtssprachen"
 lang: "de"
-version: "2013-06-01"
-source: "https://www.lexfind.ch/tolv/253390/de"
+version: "2026-05-01"
+source: "https://www.lexfind.ch/tolv/260030/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23650"
-format: "pdf"
+format: "pdf-tagged"
 ---
 
-1
+Dekret über die Gerichtssprachen (GSD)
 
-161.13
-
-Dekret
-über die Gerichtssprachen (GSD)
-vom 24.03.2010 (Stand 01.06.2013)
+vom 24.03.2010 (Stand 01.05.2026)
 
 Der Grosse Rat des Kantons Bern,
-gestützt auf Artikel 16 des Gesetzes vom 11. Juni 2009 über die Organisation
-der Gerichtsbehörden und der Staatsanwaltschaft (GSOG1)),
+
+gestützt auf Artikel 16 des Gesetzes vom 11. Juni 2009 über die Organisation der Gerichtsbehörden und der Staatsanwaltschaft (GSOG[^1]),
+
 auf Antrag des Regierungsrates,
+
 beschliesst:
-Art. 1 Gegenstand
-1
-Dieses Dekret legt die Amts- und die Verfahrenssprache der Gerichtsbehörden und der Staatsanwaltschaft fest.
-2
 
-Vorbehalten bleiben die Artikel 32 ff. des Gesetzes vom 23. Mai 1989 über
-die Verwaltungsrechtspflege (VRPG2)).
-Art. 2 Amtssprachen
-1
-In der Gerichtsregion Berner Jura-Seeland ist die Amtssprache der folgenden
-Behörden das Französische:
-a
-b
-c
-d
+###### Art. 1 Gegenstand
 
-Aussenstelle des Regionalgerichts,
-Aussenstelle der regionalen Schlichtungsbehörde,
-Aussenstelle der regionalen Staatsanwaltschaft,
-Aussenstelle der regionalen Dienststelle der Jugendanwaltschaft.
-2
-Die Amtssprachen der übrigen Behörden der Gerichtsregion Berner JuraSeeland, der obersten Gerichte und der kantonal zuständigen Gerichtsbehörden und Staatsanwaltschaften sowie der Schlichtungsbehörde in Fällen nach
-dem Bundesgesetz vom 24. März 1995 über die Gleichstellung von Frau und
-Mann (Gleichstellungsgesetz, GlG)3) sind das Französische und das Deutsche. *
-3
+<sup>1</sup> Dieses Dekret legt die Amts- und die Verfahrenssprache der Gerichtsbehörden und der Staatsanwaltschaft fest.
 
-In den anderen Gerichtsregionen ist die Amtssprache der Gerichtsbehörden
-und Staatsanwaltschaften das Deutsche.
-1)
+<sup>2</sup> Vorbehalten bleiben die Artikel 32 ff. des Gesetzes vom 23. Mai 1989 über die Verwaltungsrechtspflege (VRPG[^2]).
 
-BSG 161.1
-BSG 155.21
-3)
-SR 151.1
-* Änderungstabellen am Schluss des Erlasses
-10-56
-2)
+###### Art. 2 Amtssprachen
 
-161.13
+<sup>1</sup> In der Gerichtsregion Berner Jura-Seeland ist die Amtssprache der folgenden Behörden das Französische:
 
-2
+- a Aussenstelle des Regionalgerichts,
+- b Aussenstelle der regionalen Schlichtungsbehörde,
+- c Aussenstelle der regionalen Staatsanwaltschaft,
+- d Aussenstelle der regionalen Dienststelle der Jugendanwaltschaft.
 
-Art. 3 Parteieingaben
-1
-In der Gerichtsregion Berner Jura-Seeland sind Schriftsätze und mündliche
-Anbringen vor den Behörden gemäss Artikel 2 Absatz 1 in französischer Sprache zu formulieren.
-2
+<sup>2</sup> Die Amtssprachen der übrigen Behörden der Gerichtsregion Berner Jura-Seeland, der obersten Gerichte und der kantonal zuständigen Gerichtsbehörden und Staatsanwaltschaften sowie der Schlichtungsbehörde in Fällen nach dem Bundesgesetz vom 24. März 1995 über die Gleichstellung von Frau und Mann (Gleichstellungsgesetz, GlG)[^3] sind das Französische und das Deutsche. \*
 
-Vor den übrigen Behörden der Gerichtsregion Berner Jura-Seeland sowie den
-obersten Gerichten, den kantonal zuständigen Gerichtsbehörden und Staatsanwaltschaften sowie der Schlichtungsbehörde in Fällen nach dem Gleichstellungsgesetz steht den Parteien für ihre Schriftsätze und ihre mündlichen Anbringen die freie Wahl zwischen den beiden Amtssprachen zu. *
-3
+<sup>3</sup> In den anderen Gerichtsregionen ist die Amtssprache der Gerichtsbehörden und Staatsanwaltschaften das Deutsche.
 
-In den anderen Gerichtsregionen sind Schriftsätze und mündliche Anbringen
-in deutscher Sprache zu formulieren.
-Art. 4 Instruktion
-1
-In der Gerichtsregion Berner Jura-Seeland instruieren die Behörden gemäss
-Artikel 2 Absatz 1 in französischer Sprache.
-2
+###### Art. 3 Parteieingaben
 
-Die Instruktionssprache der übrigen Behörden der Gerichtsregion Berner
-Jura-Seeland sowie der Schlichtungsbehörde in Fällen nach dem Gleichstellungsgesetz richtet sich nach Artikel 40 des Gesetzes vom 20. Juni 1995 über
-die Organisation des Regierungsrates und der Verwaltung (Organisationsgesetz, OrG)4) und nach den folgenden Grundsätzen: *
-a
+<sup>1</sup> In der Gerichtsregion Berner Jura-Seeland sind Schriftsätze und mündliche Anbringen vor den Behörden gemäss Artikel 2 Absatz 1 in französischer Sprache zu formulieren.
 
-Solange die Instruktionssprache nicht feststeht, werden an die Parteien
-gerichtete behördliche Mitteilungen in beiden Amtssprachen erlassen.
-b
-Auf Begehren der Betroffenen sind Einvernahmen in der anderen Amtssprache durchzuführen.
-3
-Die Behörden der anderen Gerichtsregionen instruieren in deutscher Sprache.
-4
+<sup>2</sup> Vor den übrigen Behörden der Gerichtsregion Berner Jura-Seeland sowie den obersten Gerichten, den kantonal zuständigen Gerichtsbehörden und Staatsanwaltschaften sowie der Schlichtungsbehörde in Fällen nach dem Gleichstellungsgesetz steht den Parteien für ihre Schriftsätze und ihre mündlichen Anbringen die freie Wahl zwischen den beiden Amtssprachen zu. \*
 
-Vor den obersten Gerichten und den kantonal zuständigen Gerichtsbehörden
-und Staatsanwaltschaften richtet sich die Instruktionssprache
-a
-b
-c
+<sup>3</sup> In den anderen Gerichtsregionen sind Schriftsätze und mündliche Anbringen in deutscher Sprache zu formulieren.
 
-im Rechtsmittelverfahren nach derjenigen der Vorinstanz,
-in den übrigen Verfahren sinngemäss nach Artikel 40 OrG,
-ausnahmsweise nach einer im Einvernehmen mit den Parteien getroffenen abweichenden Regelung über die Verwendung der anderen Amtssprache.
-5
-Die Regelung von Absatz 2 Buchstabe b gilt auch vor den obersten Gerichten
-und den kantonal zuständigen Gerichtsbehörden und Staatsanwaltschaften.
-4)
+<sup>4</sup> In internationalen handelsrechtlichen Streitigkeiten gemäss Artikel 6 Absatz 4 Buchstabe c der Schweizerischen Zivilprozessordnung vom 19. Dezember 2008 (Zivilprozessordnung, ZPO)[^4] können Schriftsätze und mündliche Anbringen in englischer Sprache formuliert werden. \*
 
-BSG 152.01
+###### Art. 4 Instruktion
 
-3
+<sup>1</sup> In der Gerichtsregion Berner Jura-Seeland instruieren die Behörden gemäss Artikel 2 Absatz 1 in französischer Sprache.
 
-161.13
+<sup>2</sup> Die Instruktionssprache der übrigen Behörden der Gerichtsregion Berner Jura-Seeland sowie der Schlichtungsbehörde in Fällen nach dem Gleichstellungsgesetz richtet sich nach Artikel 40 des Gesetzes vom 20. Juni 1995 über die Organisation des Regierungsrates und der Verwaltung (Organisationsgesetz, OrG)[^5] und nach den folgenden Grundsätzen: \*
 
-Art. 5 Entscheid
-1
-Entscheide sind in der Sprache der Instruktion zu eröffnen.
-2
+- a Solange die Instruktionssprache nicht feststeht, werden an die Parteien gerichtete behördliche Mitteilungen in beiden Amtssprachen erlassen.
+- b Auf Begehren der Betroffenen sind Einvernahmen in der anderen Amtssprache durchzuführen.
 
-Vor den Behörden der Gerichtsregion Berner Jura-Seeland, mit Ausnahme
-der Behörden gemäss Artikel 2 Absatz 1, kann eine Partei im Anschluss an die
-mündliche Verkündung verlangen, dass die Verfahrensleitung den Entscheid
-mündlich in der anderen Amtssprache zusammenfasst.
-Art. 6 Übersetzung
-1
-Bei Verfahren mit Personen, welche die Verfahrenssprache nicht verstehen
-oder sich darin nicht ausdrücken können, sind Dolmetscherinnen oder Dolmetscher als Sachverständige beizuziehen.
-2
+<sup>3</sup> Die Behörden der anderen Gerichtsregionen instruieren in deutscher Sprache.
 
-Beherrschen die Verfahrensleitung und die protokollführende Person die
-fremde Sprache in genügender Weise, kann in einfachen oder dringenden Fällen mit dem Einverständnis der betroffenen Person vom Beizug einer Dolmetscherin oder eines Dolmetschers abgesehen werden.
-3
+<sup>3a</sup> In internationalen handelsrechtlichen Streitigkeiten nach Artikel 6 Absatz 4 Buchstabe c ZPO kann die Instruktion auf Antrag sämtlicher Parteien in englischer Sprache erfolgen. \*
 
-Beweisurkunden, die nicht in der Verfahrenssprache verfasst sind, sind auf
-Verlangen der Behörde zu übersetzen.
-Art. 7 Simultandolmetschung
-1
-Bei öffentlichen Verhandlungen vor einer Behörde der Gerichtsregion Berner
-Jura-Seeland, mit Ausnahme der Behörden gemäss Artikel 2 Absatz 1, kann
-die Verfahrensleitung eine Simultandolmetschung in die andere Amtssprache
-anordnen, wenn die Interessen von Verfahrensbeteiligten oder der Öffentlichkeit ohne die Simultandolmetschung erheblich beeinträchtigt würden.
-2
+<sup>4</sup> Vor den obersten Gerichten und den kantonal zuständigen Gerichtsbehörden und Staatsanwaltschaften richtet sich die Instruktionssprache
 
-Der Entscheid über die Anordnung einer Simultandolmetschung ist nicht anfechtbar.
-Art. 8 Inkrafttreten
-1
-Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens.
+- a im Rechtsmittelverfahren nach derjenigen der Vorinstanz,
+- b in den übrigen Verfahren sinngemäss nach Artikel 40 OrG,
+- c ausnahmsweise nach einer im Einvernehmen mit den Parteien getroffenen abweichenden Regelung über die Verwendung der anderen Amtssprache.
 
-Bern, 24. März 2010
+<sup>5</sup> Die Regelung von Absatz 2 Buchstabe b gilt auch vor den obersten Gerichten und den kantonal zuständigen Gerichtsbehörden und Staatsanwaltschaften.
 
-Im Namen des Grossen Rates
-Die Präsidentin: Bornoz Flück
-Der Staatsschreiber: Nuspliger
+###### Art. 5 Entscheid
 
-161.13
-RRB Nr. 0591 vom 21. April 2010:
-Inkraftsetzung auf den 1. Januar 2011
+<sup>1</sup> Entscheide sind in der Sprache der Instruktion zu eröffnen.
 
-4
+<sup>2</sup> Vor den Behörden der Gerichtsregion Berner Jura-Seeland, mit Ausnahme der Behörden gemäss Artikel 2 Absatz 1, kann eine Partei im Anschluss an die mündliche Verkündung verlangen, dass die Verfahrensleitung den Entscheid mündlich in der anderen Amtssprache zusammenfasst.
 
-5
+###### Art. 6 Übersetzung
 
-161.13
+<sup>1</sup> Bei Verfahren mit Personen, welche die Verfahrenssprache nicht verstehen oder sich darin nicht ausdrücken können, sind Dolmetscherinnen oder Dolmetscher als Sachverständige beizuziehen.
+
+<sup>2</sup> Beherrschen die Verfahrensleitung und die protokollführende Person die fremde Sprache in genügender Weise, kann in einfachen oder dringenden Fällen mit dem Einverständnis der betroffenen Person vom Beizug einer Dolmetscherin oder eines Dolmetschers abgesehen werden.
+
+<sup>3</sup> Beweisurkunden, die nicht in der Verfahrenssprache verfasst sind, sind auf Verlangen der Behörde zu übersetzen.
+
+###### Art. 7 Simultandolmetschung
+
+<sup>1</sup> Bei öffentlichen Verhandlungen vor einer Behörde der Gerichtsregion Berner Jura-Seeland, mit Ausnahme der Behörden gemäss Artikel 2 Absatz 1, kann die Verfahrensleitung eine Simultandolmetschung in die andere Amtssprache anordnen, wenn die Interessen von Verfahrensbeteiligten oder der Öffentlichkeit ohne die Simultandolmetschung erheblich beeinträchtigt würden.
+
+<sup>2</sup> Der Entscheid über die Anordnung einer Simultandolmetschung ist nicht anfechtbar.
+
+###### Art. 8 Inkrafttreten
+
+<sup>1</sup> Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens.
+
+Bern, 24. März 2010 Im Namen des Grossen Rates Die Präsidentin: Bornoz Flück Der Staatsschreiber: Nuspliger
+
+RRB Nr. 0591 vom 21. April 2010: Inkraftsetzung auf den 1. Januar 2011
 
 Änderungstabelle - nach Beschluss
-Beschluss
-24.03.2010
-20.11.2012
-20.11.2012
-20.11.2012
 
-Inkrafttreten
-01.01.2011
-01.06.2013
-01.06.2013
-01.06.2013
-
-Element
-Erlass
-Art. 2 Abs. 2
-Art. 3 Abs. 2
-Art. 4 Abs. 2
-
-Änderung
-Erstfassung
-geändert
-geändert
-geändert
-
-BAG-Fundstelle
-10-56
-13-24
-13-24
-13-24
-
-161.13
-
-6
+| Beschluss | Inkrafttreten | Element | Änderung | BAG-Fundstelle |
+|---|---|---|---|---|
+| 24.03.2010 | 01.01.2011 | Erlass | Erstfassung | 10-56 |
+| 20.11.2012 | 01.06.2013 | Art. 2 Abs. 2 | geändert | 13-24 |
+| 20.11.2012 | 01.06.2013 | Art. 3 Abs. 2 | geändert | 13-24 |
+| 20.11.2012 | 01.06.2013 | Art. 4 Abs. 2 | geändert | 13-24 |
+| 11.06.2025 | 01.05.2026 | Art. 3 Abs. 4 | eingefügt | 26-017 |
+| 11.06.2025 | 01.05.2026 | Art. 4 Abs. 3a | eingefügt | 26-017 |
 
 Änderungstabelle - nach Artikel
-Element
-Erlass
-Art. 2 Abs. 2
-Art. 3 Abs. 2
-Art. 4 Abs. 2
 
-Beschluss
-24.03.2010
-20.11.2012
-20.11.2012
-20.11.2012
+| Element | Beschluss | Inkrafttreten | Änderung | BAG-Fundstelle |
+|---|---|---|---|---|
+| Erlass | 24.03.2010 | 01.01.2011 | Erstfassung | 10-56 |
+| Art. 2 Abs. 2 | 20.11.2012 | 01.06.2013 | geändert | 13-24 |
+| Art. 3 Abs. 2 | 20.11.2012 | 01.06.2013 | geändert | 13-24 |
+| Art. 3 Abs. 4 | 11.06.2025 | 01.05.2026 | eingefügt | 26-017 |
+| Art. 4 Abs. 2 | 20.11.2012 | 01.06.2013 | geändert | 13-24 |
+| Art. 4 Abs. 3a | 11.06.2025 | 01.05.2026 | eingefügt | 26-017 |
 
-Inkrafttreten
-01.01.2011
-01.06.2013
-01.06.2013
-01.06.2013
-
-Änderung
-Erstfassung
-geändert
-geändert
-geändert
-
-BAG-Fundstelle
-10-56
-13-24
-13-24
-13-24
+[^1]: BSG 161.1
+[^2]: BSG 155.21
+[^3]: SR 151.1
+[^4]: SR 272
+[^5]: BSG 152.01
