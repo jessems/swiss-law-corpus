@@ -4,8 +4,8 @@ sr: "0.453"
 eli: "https://fedlex.data.admin.ch/eli/cc/1975/1135_1136_1136"
 title: "Übereinkommen vom 3. März 1973 über den internationalen Handel mit gefährdeten Arten frei lebender Tiere und Pflanzen (mit Anhängen I-IV)"
 lang: "de"
-version: "2024-10-16"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1975/1135_1136_1136/20241016/de/xml/fedlex-data-admin-ch-eli-cc-1975-1135_1136_1136-20241016-de-xml-4.xml"
+version: "2026-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1975/1135_1136_1136/20260501/de/xml/fedlex-data-admin-ch-eli-cc-1975-1135_1136_1136-20260501-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ format: "akn"
 
 Abgeschlossen in Washington am 3. März 1973 <br>Von der Bundesversammlung genehmigt am 11. Juni 1974[^1] <br>Schweizerische Ratifikationsurkunde hinterlegt am 9. Juli 1974 <br>In Kraft getreten für die Schweiz am 1. Juli 1975
 
-(Stand am 16. Oktober 2024)
+(Stand am 1. Mai 2026)
 
 Die Vertragsstaaten,
 
@@ -480,19 +480,19 @@ Erläuterung
 - #3 bezeichnet ganze und zerkleinerte Wurzeln und Teile von Wurzeln, ausser verarbeitete Teile und Erzeugnisse, wie Puder, Tabletten, Extrakte, Tonika, Tees und konfektionierte Ware;
 - #4
   bezeichnet alle Teile und Erzeugnisse, ausser:
-  - a) Samen (einschliesslich Samenschoten von *Orchideaceae*), Sporen und Pollen (einschliesslich *Pollinia*); diese Ausnahme gilt nicht für aus Mexiko exportierte Samen von *Cactaceae* sowie für aus Madagaskar exportierten Samen von *Beccariophoenix madagascariensis*und*Dypsis decaryi*,
+  - a) Samen (einschliesslich Samenschoten von *Orchideaceae*), Sporen und Pollen (einschliesslich *Pollinia*); diese Ausnahme gilt nicht für aus Mexiko exportierte Samen von Cactaceae sowie für aus Madagaskar exportierten Samen von *Beccariophoenix madagascariensis* und *Dypsis decaryi*,
   - b) Sämlinge oder Zellkulturen gezüchtet in vitro, transportiert in sterilen Behältnissen,
   - c) abgeschnittene Blüten von künstlich vermehrten Pflanzen,
-  - d) Früchte, deren Teile und Erzeugnisse von natürlich oder künstlich vermehrten Pflanzen der Gattung *Vanilla* (*Orchidaceae*), und der Familie *Cactaceae*,
+  - d) Früchte, deren Teile und Erzeugnisse von natürlich oder künstlich vermehrten Pflanzen der Gattung *Vanilla* (*Orchidaceae*), und der Familie Cactaceae,
   - e) Stämme, Blüten sowie deren Teile oder Erzeugnisse von natürlich oder künstlich vermehrten Pflanzen der Gattung *Opuntia* Untergattung *Opuntia* und *Selenicereus* (*Cactaceae*),
-  - f) fertige Produkte von *Aloe ferox* und *Euphorbia antisyphilitica*, die verpackt und versandfertig für den Einzelhandel sind,
+  - f) fertige Produkte, verpackt und versandfertig für den Einzelhandel von *Aloe ferox* und *Euphorbia antisyphilitica*,
   - g) fertige Kosmetikprodukte, verpackt und versandfertig für den Einzelhandel, die Teile und Erzeugnisse von folgenden Orchideenarten aus künstlicher Vermehrung enthalten: *Bletilla striata, Cycnoches cooperi, Gastrodia elata, Phalaenopsis amabilis*oder*Phalaenopsis lobbii*;
 - #5 bezeichnet Stämme oder Holzblöcke, Bretter und Furnierblätter;
 - #6 bezeichnet Stämme oder Holzblöcke, Bretter und Furnierblätter sowie perrholz;
 - #7 bezeichnet Stämme oder Holzblöcke, Holzschnitzel, Pulver und Extrakte;
 - #8 bezeichnet unterirdische Teile (d.h. Wurzeln, Rhizome): ganz sowie Teile und pulverisiert;
-- #9 bezeichnet sämtliche Teile und Erzeugnisse, mit Ausnahme derjenigen, welche eine Etikette tragen mit der Bezeichnung «Erzeugt aus Material von *Hoodia* spp., das durch kontrollierte Ernte und Erzeugung gewonnen wurde, in Zusammenarbeit mit den relevanten CITES-Vollzugsbehörden (Botswana unter Vereinbarung Nr. BW xxxxxx») (Namibia unter Vereinbarung Nr. NA xxxxx) (Südafrika unter Vereinbarung Nr. ZA xxxxx); *«Produced from Hoodia spp. material obtained through controlled harvesting and production under the terms of an agreement with the relevant CITES Management Authority of [Botswana under agreement No. BW/xxxxxx] [Namibia under agreement No. NA/xxxxxx] [South Africa under agreement No. ZA/xxxxxx]»*;
-- #10 bezeichnet alle Teile, Erzeugnisse und Fertigprodukte, ausgenommen Wiederausfuhren von fertigen Musikinstrumenten, fertige Teile und Zubehör von Musikinstrumenten;
+- #9 bezeichnet sämtliche Teile und Erzeugnisse, mit Ausnahme derjenigen, welche eine Etikette tragen mit der Bezeichnung «Erzeugt aus Material von *Hoodia* spp., das durch kontrollierte Ernte und Erzeugung gewonnen wurde, in Zusammenarbeit mit den relevanten CITES-Vollzugsbehörden (Botswana unter Vereinbarung Nr. BW xxxxxx») (Namibia unter Vereinbarung Nr. NA xxxxx) (Südafrika unter Vereinbarung Nr. ZA xxxxx); *«Produced from Hoodia*spp.*material obtained through controlled harvesting and production under the terms of an agreement with the relevant CITES Management Authority of [Botswana under agreement No. BW/xxxxxx] [Namibia under agreement No. NA/xxxxxx] [South Africa under agreement No. ZA/xxxxxx]»*;
+- #10 Alle Teile und Erzeugnisse, mit Ausnahme von fertigen Musikinstrumenten und fertigen Teilen und Zubehör von Musikinstrumenten, die ausschliesslich für den nicht-kommerziellen Handel zum Zwecke von bezahlten und unbezahlten Aufführungen, persönlichem Gebrauch, Ausstellungen, Ausleihen, Wettbewerben, für Ausbildungszwecke, Expertisen oder Reparaturen bestimmt sind, sofern dies nicht zu einer Besitzänderung führt und der Transport nicht zum Verkauf, zur Weitergabe oder zur Entsorgung des Exemplars ausserhalb des Staates des gewöhnlichen Aufenthaltes des Besitzers erfolgt;
 - #11 bezeichnet Stämme oder Holzblöcke, Bretter und Furnierblätter, Sperrholz sowie Pulver und Extrakte; Fertige Produkte, die solche Extrakte beinhalten, inklusive Duftstoffe, sind von dieser Annotation ausgenommen;
 - #12 bezeichnet Stämme oder Holzblöcke, Bretter und Furnierblätter, Sperrholz sowie Extrakte. Fertige Produkte, die solche Extrakte beinhalten, inklusive Duftstoffe, sind von dieser Annotation ausgenommen;
 - #13 bezeichnet den Samenkern (Endosperm, Fruchtfleisch oder Kobra genannt) und alle Erzeugnisse davon;
@@ -507,12 +507,14 @@ Erläuterung
 - #15
   bezeichnet alle Teile und Erzeugnisse ausser:
   - a) Blätter, Blüten, Pollen, Früchte und Samen;
-  - b) fertige Produkte bis zu einem Maximalgewicht von 10kg des betroffenen Holzes pro Sendung;
+  - b) fertige Produkte bis zu einem Maximalgewicht von 10 kg des betroffenen Holzes pro Sendung;
   - c) Fertige Musikinstrumente, fertige Teile und Zubehör von Musikinstrumenten
   - d) Teile und Erzeugnisse von *Dalbergia cochinchinensis* die von der Annotation #4 erfasst sind;
   - e) Teile und Erzeugnisse von *Dalbergia* spp. der mexikanischen Population exportiert von Mexiko, welche von der Annotation #6 erfasst sind;
 - #16 bezeichnet Samen, Früchte und Öle;
 - #17 bezeichnet Stämme oder Holzblöcke, Bretter, Furnierblätter, Sperrholz und teilverarbeitetes Holz.[^5]
+- #18 ausgenommen Teile und Erzeugnisse, andere als Eier
+- #19 Extrakte (einschliesslich Harze, Gummi und ätherische Öle), ausgenommen die folgenden fertigen Produkte, verpackt und versandfertig für den Einzelhandel: Tabletten, Kapseln, Pillen, Parfüms, Kosmetika, Lösungen, Emulsionen oder Suspensionen (wie aufgegossene Öle, Hydrolate, Tinkturen) und verarbeitete Räucherstäbchen und Räucherkegel.
 
 7. Es ist keine in Anhang-I-FLORA aufgeführte Art und kein solches höhere Taxon mit einer Fussnote versehen, wonach deren Hybriden den Bestimmungen von Artikel III des Übereinkommens unterliegen. Dies bedeutet, dass künstlich vermehrte Hybriden von einer oder mehreren dieser Arten oder von einem oder mehreren Taxa mit einem Zertifikat für künstliche Vermehrung gehandelt werden dürfen und dass Samen und Pollen (einschliesslich Pollinien), Schnittblumen, in vitro Gewebe- oder Keimlingskulturen auf solidem oder in flüssigem Medium, welche in sterilen Behältern transportiert werden, dieser Hybriden nicht den Bestimmungen des Übereinkommens unterliegen.
 
@@ -537,8 +539,8 @@ Für folgende gefährdeten Arten freilebender Tiere und Pflanzen in Anhang II un
 |  | Podarcis pityusensis | 22.10.1987 |
 | FLORA |  |  |
 | APOCYNACEAE | Hoodia spp. | 12.01.2005 |
-|  | Bezeichnet sämtliche Teile und Erzeugnisse, mit Ausnahme derjenigen, welche eine Etikette tragen mit der Bezeichnung «Erzeugt aus Material von *Hoodia* spp., das durch kontrollierte Ernte und Erzeugung gewonnen wurde, in Zusammenarbeit mit den relevanten CITES-Vollzugsbehörden (Botswana unter Vereinbarung Nr. BW/xxxxxx») (Namibia unter Vereinbarung Nr. NA/xxxxx) (Südafrika unter Vereinbarung Nr. ZA/xxxxx); *«Produced from*Hoodia *spp. material obtained through controlled harvesting and production under the terms of an agreement with the relevant CITES Management Authority of [Botswana under**agreement**No. BW/xxxxxx] [Namibia under agreement No. NA/xxxxxx] [South Africa under agreement No. ZA/xxxxxx]»* |  |
-| ASPARAGACEAE | *Beaucarnea* spp. | 02.01.2017 |
+|  | Bezeichnet sämtliche Teile und Erzeugnisse, mit Ausnahme derjenigen, welche eine Etikette tragen mit der Bezeichnung «Erzeugt aus Material von Hoodia spp., das durch kontrollierte Ernte und Erzeugung gewonnen wurde, in Zusammenarbeit mit den relevanten CITES-Vollzugsbehörden (Botswana unter Vereinbarung Nr. BW/xxxxxx») (Namibia unter Vereinbarung Nr. NA/xxxxx) (Südafrika unter Vereinbarung Nr. ZA/xxxxx); *«Produced from*Hoodia spp.*material obtained**through controlled harvesting and production under the terms**of an agreement with the relevant CITES Management Authority of [Botswana under agreement No. BW/xxxxxx] [Namibia under agreement No. NA/xxxxxx] [South Africa under agreement No. ZA/xxxxxx]**».* |  |
+| ASPARAGACEAE | Beaucarnea spp. | 02.01.2017 |
 
 - b) Vorbehalte zu Anhang III
 
@@ -558,12 +560,12 @@ Für folgende gefährdeten Arten freilebender Tiere und Pflanzen in Anhang II un
 
 | Anhang I | Anhang II | Anhang III |
 |---|---|---|
-| Fauna (Tiere) |  |  |
+| FAUNA (Tiere) |  |  |
 | Chordata |  |  |
 | Mammalia Säugetiere |  |  |
 | ARTIODACTYLA Paarhufer |  |  |
-| Antilocapridae Gabelböcke Pronghornantilopen |  |  |
-| Antilocapra americana (Nur die Populationen von Mexiko) Gabelbock, Gabelhornantilope |  |  |
+| Antilocapridae Gabelböcke<br>Pronghornantilopen |  |  |
+| Antilocapra americana (Nur die Populationen von Mexiko)<br>Gabelbock, Gabelhornantilope |  |  |
 | Bovidae Rinderverwandte |  |  |
 | Addax nasomaculatus Addax oder Mendesantilope |  |  |
 |  | Ammotragus lervia Mähnenschaf |  |
@@ -577,6 +579,7 @@ Für folgende gefährdeten Arten freilebender Tiere und Pflanzen in Anhang II un
 | Bubalus mindorensis Tamarau oder Mindorobüffel |  |  |
 | Bubalus quarlesi Berganoa |  |  |
 |  | Budorcas taxicolor Takin |  |
+|  | Budorcas tibetana |  |
 |  | Capra caucasica Kaukasischer Steinbock, Tur |  |
 | Capra falconeri Schraubenziege, Markhor |  |  |
 |  |  | Capra hircus aegagrus[^9] (Pakistan) |
@@ -591,10 +594,9 @@ Für folgende gefährdeten Arten freilebender Tiere und Pflanzen in Anhang II un
 |  | Cephalophus ogilbyi Ogilby-Ducker, Fernando-Po-Ducker |  |
 |  | Cephalophus silvicultor Gelbrückenducker |  |
 |  | Cephalophus zebra Zebraducker |  |
-|  | Damaliscus pygargus pygargus Buntbock |  |
 |  |  | Gazella benettii (Pakistan) |
 | Gazella cuvieri Cuvier-Gazelle |  |  |
-|  |  | Gazella dorcas (Algeria, Tunisia) Dorcas-Gazelle |
+|  | Gazella dorcas Dorcas-Gazelle |  |
 | Gazella leptoceros Afrikanische Dünengazelle |  |  |
 | Hippotragus niger variani Riesen-Rappenantilope |  |  |
 |  | Kobus leche Litschi-Wasserbock oder Litschi-Moorantilope |  |
@@ -607,7 +609,7 @@ Für folgende gefährdeten Arten freilebender Tiere und Pflanzen in Anhang II un
 | Oryx leucoryx Weisse Oryx |  |  |
 |  | Ovis ammon Asiatisches Wildschaf, Argali |  |
 |  | Ovis arabica |  |
-|  | *Ovis bochariensis* |  |
+|  | Ovis bochariensis |  |
 |  | Ovis canadensis (Nur die Population von Mexiko) Dickhornschaf |  |
 |  | Ovis collium |  |
 |  | Ovis cycloceros |  |
@@ -632,7 +634,8 @@ Für folgende gefährdeten Arten freilebender Tiere und Pflanzen in Anhang II un
 | Camelidae Kamele |  |  |
 |  | Lama guanicoe Guanako |  |
 | Vicugna vicugna (Ausgenommen die Populationen von: <br>Argentien [die Populationen der Provinzen Jujuy, Catamarca und Salta, und die semi-captiven Populationen der Provincen von Jujuy, Salta, Catamarca, La Rioja und San Juan]; Bolivien [die ganze Population]; Chile [Populationen der Regionen Tarapacá, Arica und Parinacota] Ecuador [die ganze Population] und Peru <br>[die ganze Population]) Vikunja |  |  |
-|  | Vicugna vicugna[^12] (Populationen von Argentinien) [die Populationen der Provinzen Jujuy, Catamarca und Salta, und die semi‑captiven Populationen der Provinzen von Jujuy, Salta, Catamarca, La Rioja und San Juan]; Bolivien [die ganze Population]; Chile [Populationen der Regionen Tarapacá, Arica und Parinacota]; Ecuador [die ganze Population] Peru [die ganze Population]) Vikunja |  |
+|  | Vicugna vicugna* (Populationen von Argentinien) [die Populationen der Provinzen Jujuy, Catamarca und Salta, und die semi‑captiven Populationen der Provinzen von Jujuy, Salta, Catamarca, La Rioja und San Juan]; Bolivien [die ganze Population]; Chile [Populationen der Regionen Tarapacá, Arica und Parinacota]; Ecuador [die ganze Population] Peru [die ganze Population]) Vikunja |  |
+| * Einziger Zweck dieser Anmerkung ist es, den internationalen Handel mit Wollhaar von Vicunjas (Vicugna vicugna) und dessen Erzeugnisse nur zu genehmigen, wenn das Haar durch Scheren lebender Vicunjas gewonnen wurde. Der Handel mit Erzeungissen, die aus diesem Wollhaar hergestellt werden, ist nur unter den folgenden Bedingungen zulässig:a) Personen und Unternehmen, die bei der Herstellung von Stoffen und Kleidung Vicuña-Fasern verarbeiten, müssen eine Genehmigung der zuständigen Behörden des Herkunftslandes zur Verwendung des Schriftzuges bzw. der Marke oder des Logos «Vicuña Herkunftsland» einholen. Der Schriftzug bzw. die Marke oder das Logos wurde von den Arealstaaten dieser Art, welche Unterzeichner des Übereinkommens zum Schutz und zur Erhaltung der Vicuñas sind, angenommen.b) Zum Verkauf angebotene Stoffe oder Kleidungsstücke müssen gemäss den folgenden Bestimmungen gekennzeichnet sein:i) Beim internationalen Handel mit Stoffen aus Fasern von lebend geschorenen Vicuñas müssen der Schriftzug bzw. die Marke oder das Logo so angebracht werden, dass das Herkunftsland ersichtlich ist, ungeachtet dessen, ob der Stoff innerhalb oder ausserhalb der Arealstaaten der Art hergestellt wurde. Der Schriftzug bzw. die Marke oder das Logo VICUÑA [HERKUNFTSLAND] müssen die nachstehend beschriebene Form haben: [Bild] Schriftzug, Marke oder Logo müssen auf der Rückseite des Stoffes angebracht sein. Darüber hinaus muss die Gewebekante des Stoffes mit dem Schriftzug VICUÑA [HERKUNFTSLAND] versehen sein. Werden die Kleidungsstücke ausserhalb des Herkunftslandes hergestellt, muss zusätzlich zum Schriftzug bzw. der Marke oder dem Logo gemäss Abs b, i) auch das Land angegeben werden, in dem das Kleidungsstück hergestellt wurde.c) Beim internationalen Handel mit Kunsthandwerkserzeugnissen aus Fasern von lebend geschorenen Vicuñas, die innerhalb der Arealstaaten der Art hergestellt wurden, müssen der Schriftzug bzw. die Marke oder das Logo VICUÑA [HERKUNFTSLAND] – ARTESANÍA wie folgt verwendet werden: [Bild] d) Wenn für die Herstellung von Stoffen und Kleidung Fasern von lebend geschorenen Vicuñas aus verschiedenen Herkunftsländern verwendet werden, müssen der Schriftzug bzw. die Marke oder das Logo jedes einzelnen Herkunftslandes der Fasern verwendet werden, wie in Abs. b, i) und ii) beschrieben.e) Alle anderen Muster gelten als Muster von in Anhang I aufgeführten Arten, und der Handel ist entsprechend reguliert. |  |  |
 | Cervidae Hirsche |  |  |
 | Axis calamianensis Calamian-Schweinshirsch |  |  |
 | Axis kuhlii Bawean-Schweinshirsch oder Kuhlhirsch |  |  |
@@ -651,10 +654,11 @@ Für folgende gefährdeten Arten freilebender Tiere und Pflanzen in Anhang II un
 | Ozotoceros bezoarticus Pampashirsch |  |  |
 |  | Pudu mephistophiles Nordpudu |  |
 | Pudu puda Südpudu |  |  |
-| *Rucervus duvaucelii* Barasingha |  |  |
-| *Rucervus eldii* Leierhirsch |  |  |
+| Rucervus duvaucelii Barasingha |  |  |
+| Rucervus eldii Leierhirsch |  |  |
 | Giraffidae (Giraffen) |  |  |
 |  | Giraffa camelopardalis Giraffe |  |
+| Okapia johnstoni Okapi |  |  |
 | Hippopotamidae Flusspferde |  |  |
 |  | Hexaprotodon liberiensis Zwergflusspferd |  |
 |  | Hippopotamus amphibius Flusspferd, Nilpferd |  |
@@ -668,11 +672,12 @@ Für folgende gefährdeten Arten freilebender Tiere und Pflanzen in Anhang II un
 | Babyrousa togeanensis |  |  |
 | Sus salvanius Zwergwildschwein |  |  |
 | Tayassuidae Pekaris |  |  |
-|  | Tayassuidae spp.[^13] |  |
+|  | Tayassuidae spp.[^12] |  |
 | Catagonus wagneri Chaco-Pekari |  |  |
 | Carnivora Raubtiere |  |  |
 | Ailuridae Katzenbären |  |  |
 | Ailurus fulgens Kleiner Panda (Katzenbär) |  |  |
+| Ailurus styani |  |  |
 | Canidae Hunde |  |  |
 |  |  | Canis aureus (Indien) Goldschakal |
 | Canis lupus (Nur die Populationen von Bhutan, Indien, Nepal und Pakistan; ausgenommen die domestizierte Form und der Dingo, bezeichnet als *Canis lupus familiaris*und *Canis lupus dingo*) Wolf |  |  |
@@ -687,19 +692,19 @@ Für folgende gefährdeten Arten freilebender Tiere und Pflanzen in Anhang II un
 | Speothos venaticus Waldhund |  |  |
 |  |  | Vulpes bengalensis (Indien) Bengalfuchs |
 |  | Vulpes cana Afghanfuchs |  |
-|  |  | Vulpes vulpes griffithi (Indien) Vulpes vulpes montana (Indien) Vulpes vulpes pusilla (Indien) Unterarten des Rotfuchses |
+|  |  | Vulpes vulpes griffithi (Indien)<br>Vulpes vulpes montana (Indien)<br>Vulpes vulpes pusilla (Indien) Unterarten des Rotfuchses |
 |  | Vulpes zerda Fennek, Wüstenfuchs |  |
 | Eupleridae Madagassische Raubtiere |  |  |
 |  | Cryptoprocta ferox Fossa oder Frettkatze |  |
 |  | Eupleres goudotii Fanaluk, Ameisenschleichkatze |  |
 |  | Fossa fossana Fanaloka |  |
 | Felidae Katzen |  |  |
-|  | Felidae spp.[^14] (Ausgenommen die Arten im Anhang I) |  |
-| Acinonyx jubatus[^15] Gepard |  |  |
+|  | Felidae spp.[^13] (Ausgenommen die Arten im Anhang I) |  |
+| Acinonyx jubatus[^14] Gepard |  |  |
 | Caracal caracal (Nur die Population von Asien) Karakal, Wüstenluchs |  |  |
 | Catopuma temminckii Asiatische Goldkatze |  |  |
 | Felis nigripes Schwarzfusskatze |  |  |
-| Herpailurus yagouaroundi (Nur die Populationen von Zentral- und Nordamerika) |  |  |
+| Herpailurus yagouaroundi (Nur die Populationen von Zentral- <br>und Nordamerika) |  |  |
 | Leopardus geoffroyi Kleinfleckkatze |  |  |
 | Leopardus guttulus |  |  |
 | Leopardus jacobita Bergkatze |  |  |
@@ -709,7 +714,7 @@ Für folgende gefährdeten Arten freilebender Tiere und Pflanzen in Anhang II un
 | Lynx pardinus Pardelluchs |  |  |
 | Neofelis diardi |  |  |
 | Neofelis nebulosa Nebelparder |  |  |
-|  | Panthera leo[^16] (Populationen Afrikas) |  |
+|  | Panthera leo[^15] (Populationen Afrikas) |  |
 | Panthera leo (Nur die Populationen von Indien) Persischer Löwe |  |  |
 | Panthera onca Jaguar |  |  |
 | Panthera pardus Leopard |  |  |
@@ -719,7 +724,7 @@ Für folgende gefährdeten Arten freilebender Tiere und Pflanzen in Anhang II un
 | Prionailurus bengalensis bengalensis (Nur die Populationen von Bangladesch, Indien und Thailand) Indische Bengal- oder Leopardkatze |  |  |
 | Prionailurus planiceps Flachkopfkatze |  |  |
 | Prionailurus rubiginosus (Nur die Populationen von Indien) Rostkatze |  |  |
-| Puma concolor (Nur die Populationen von Costa Rica und Panama) Costa-Rica-Puma |  |  |
+| Puma concolor (Nur die Populationen von Costa Rica <br>und Panama) Costa-Rica-Puma |  |  |
 | Herpestidae Mungos |  |  |
 |  |  | Herpestes edwardsi (Indien, Pakistan) Indischer Mungo |
 |  |  | Herpestes fuscus (Indien) Kurzschwanz-Manguste |
@@ -729,7 +734,7 @@ Für folgende gefährdeten Arten freilebender Tiere und Pflanzen in Anhang II un
 |  |  | Herpestes urva (Indien) Krabben-Manguste |
 |  |  | Herpestes vitticollis (Indien) Goldstaub-Manguste |
 | Hyaenidae Aardwolf |  |  |
-|  |  | Hyaena hyaena (Pakistan) |
+|  | Hyaena hyaena Streifenhyäne |  |
 |  |  | Proteles cristata (Botsuana) Erdwolf |
 | Mephitidae Stinktiere |  |  |
 |  | Conepatus humboldtii Patagonischer Skunk |  |
@@ -761,10 +766,10 @@ Für folgende gefährdeten Arten freilebender Tiere und Pflanzen in Anhang II un
 |  |  | Odobenus rosmarus (Canada) Walross |
 | Otariidae Ohrenrobben |  |  |
 |  | Arctocephalus spp. Südliche Seebären |  |
-| Arctocephalus townsendi Guadalupe-Seebär |  |  |
 | Phocidae Hundsrobben |  |  |
 |  | Mirounga leonina Südlicher See-Elefant |  |
 | Monachus spp. Mönchsrobben |  |  |
+| Neomonachus spp. (Ausgenommen *Monachus tropicalis* – Karibische Mönchsroppe) |  |  |
 | Procyonidae Kleinbären |  |  |
 |  |  | Nasua narica (Honduras) Nasenbär |
 |  |  | Nasua nasua solitaria (Uruguay) Nasenbär (Unterart) |
@@ -792,7 +797,7 @@ Für folgende gefährdeten Arten freilebender Tiere und Pflanzen in Anhang II un
 |  |  | Viverra zibetha (Indien) Indien-Zibethkatze |
 |  |  | Viverricula indica (Indien) Indische Kleinzibethkatze |
 | Cetacea Wale |  |  |
-|  | Cetaceae spp.[^17] (Ausgenommen die Arten in Anhang I) |  |
+|  | Cetaceae spp.[^16] (Ausgenommen die Arten in Anhang I) |  |
 | Balaenidae Glattwale |  |  |
 | Balaena mysticetus Grönlandwal |  |  |
 | Eubalaena spp. Glattwale |  |  |
@@ -804,6 +809,7 @@ Für folgende gefährdeten Arten freilebender Tiere und Pflanzen in Anhang II un
 | Balaenoptera musculus Blauwal |  |  |
 | Balaenoptera omurai |  |  |
 | Balaenoptera physalus Finnwal |  |  |
+| Balaenoptera ricei |  |  |
 | Megaptera novaeangliae Buckelwal |  |  |
 | Delphinidae Eigentliche Delfine |  |  |
 | Orcaella brevirostris Irrawaddy-Delfin |  |  |
@@ -813,7 +819,7 @@ Für folgende gefährdeten Arten freilebender Tiere und Pflanzen in Anhang II un
 | Eschrichtiidae Grauwale |  |  |
 | Eschrichtius robustus Grauwal |  |  |
 | Iniidae |  |  |
-| *Lipotes vexillifer* Chinesischer Flussdelfin |  |  |
+| Lipotes vexillifer Chinesischer Flussdelfin |  |  |
 | Neobalaenidae Zwergglattwale |  |  |
 | Caperea marginata Zwergglattwal |  |  |
 | Phocoenidae Schweinswale |  |  |
@@ -846,8 +852,8 @@ Für folgende gefährdeten Arten freilebender Tiere und Pflanzen in Anhang II un
 | Cingulata Gürteltiere, gepanzerte Nebengelenktiere |  |  |
 | Dasypodidae Gürteltiere |  |  |
 |  |  | Cabassous tatouay (Uruguay) Nacktschwanzgürteltier |
-|  | Chaetophractus nationi[^18] Anden-Borstengürteltier |  |
-| *Priodontes maximus* Riesengürteltier |  |  |
+|  | Chaetophractus nationi[^17] Anden-Borstengürteltier |  |
+| Priodontes maximus Riesengürteltier |  |  |
 | Dasyuromorphia Raubbeutelartige |  |  |
 | Dasyuridae Raubbeutler |  |  |
 | Sminthopsis longicaudata Langschwanz-Schmalfussbeutelmaus |  |  |
@@ -865,7 +871,7 @@ Für folgende gefährdeten Arten freilebender Tiere und Pflanzen in Anhang II un
 |  | Phalanger orientalis Wollkuskus |  |
 |  | Spilocuscus kraemeri |  |
 |  | Spilocuscus maculatus Tüpfelkuskus |  |
-|  | *Spilocuscus papuensis* |  |
+|  | Spilocuscus papuensis |  |
 | Potoroidae Rattenkänguruhs |  |  |
 | Bettongia spp. Bürstenkänguruhs |  |  |
 | Vombatidae Plumpbeutler |  |  |
@@ -884,7 +890,7 @@ Für folgende gefährdeten Arten freilebender Tiere und Pflanzen in Anhang II un
 | Macrotis lagotis Grosser Kaninchennasenbeutler |  |  |
 | Perissodactyla Unpaarhufer |  |  |
 | Equidae Pferde |  |  |
-| Equus africanus[^19] Afrikanischer Wildesel |  |  |
+| Equus africanus[^18] Afrikanischer Wildesel |  |  |
 | Equus grevyi Grevyzebra |  |  |
 |  | Equus hemionus Asiatischer Wildesel |  |
 | Equus hemionus hemionus Mongolischer Wildesel |  |  |
@@ -895,13 +901,13 @@ Für folgende gefährdeten Arten freilebender Tiere und Pflanzen in Anhang II un
 |  | Equus zebra zebra Kap-Bergzebra |  |
 | Rhinocerotidae Nashörner |  |  |
 | Rhinocerotidae spp. (Ausgenommen die Unterarten, die im Anhang II inbegriffen sind) |  |  |
-|  | Ceratotherium simum simum[^20] (Nur die Population von Eswatini, Namibia[^21] und Südafrika) Weisses Nashorn, Breitmaulnashorn |  |
+|  | Ceratotherium simum simum[^19] (Nur die Population von Eswatini, Namibia[^20] und Südafrika) Weisses Nashorn, Breitmaulnashorn |  |
 | Tapiridae Tapir |  |  |
 | Tapiridae spp. (Ausgenommen die Arten in Anhang II) |  |  |
 |  | Tapirus terrestris Flachland- oder Amerikanischer Tapir |  |
 | Pholidota Schuppentiere |  |  |
 | Manidae Schuppentiere |  |  |
-|  | Manis spp.[^22] (Ausgenommen die Arten in Anhang I) |  |
+|  | Manis spp.[^21] (Ausgenommen die Arten in Anhang I) |  |
 | Manis crassicaudata Vorderindisches oder Indien-Schuppentier |  |  |
 | Manis culionensis Palawan- oder Philippinisches Schuppentier |  |  |
 | Manis gigantea Riesenschuppentier |  |  |
@@ -912,14 +918,16 @@ Für folgende gefährdeten Arten freilebender Tiere und Pflanzen in Anhang II un
 | Manis tricuspis Weissbauchschuppentier |  |  |
 | Pilosa Zahnarme |  |  |
 | Bradypodidae Dreizehenfaultiere |  |  |
-|  | *Bradypus pygmaeus* |  |
+|  | Bradypus pygmaeus |  |
 |  | Bradypus variegates Bolivianisches Dreizehenfaultier |  |
+| Megalonychidae Faultiere |  |  |
+|  | Choloepus didactylus Zweifingerfaultier |  |
+|  | Choloepus hoffmanni Hoffmann-Zweifingerfaultier |  |
 | Myrmecophagidae Ameisenbären |  |  |
 |  | Myrmecophaga tridactyla Grosser Ameisenbär |  |
 |  |  | Tamandua mexicana (Guatemala) Tamandu |
 | PRIMATES Herrentiere (Affen) |  |  |
 |  | PRIMATES |  |
-| Atelidae Klammerschwanzaffen |  |  |
 | Alouatta palliata Mantelbrüllaffe |  |  |
 | Alouatta pigra Guatemala-Brüllaffe |  |  |
 | Ateles geoffroyi frontatus Geoffroy-Klammeraffe |  |  |
@@ -938,7 +946,8 @@ Für folgende gefährdeten Arten freilebender Tiere und Pflanzen in Anhang II un
 | Saguinus martinsi Martin-Tamarin |  |  |
 | Saguinus oedipus Lisztäffchen |  |  |
 | Saimiri oerstedii Gelbes Totenkopfäffchen |  |  |
-| Cercopithecidae Meerkatzenverwandte, Altweltaffen |  |  |
+| Cercopithecidae Meerkatzenverwandte,<br>Altweltaffen |  |  |
+| Cercocebus chrysogaster Goldbauchmangabe |  |  |
 | Cercocebus galeritus Tana-Haubenmangabe |  |  |
 | Cercopithecus diana Dianameerkatze |  |  |
 | Cercopithecus roloway Roloway-Meerkatze |  |  |
@@ -990,11 +999,11 @@ Für folgende gefährdeten Arten freilebender Tiere und Pflanzen in Anhang II un
 | Proboscidea Rüsseltiere |  |  |
 | Elephantidae Elefanten |  |  |
 | Elephas maximus Asiatischer (Indischer) Elefant |  |  |
-| Loxodonta africana (Ausgenommen die Populationen von Botswana, Namibia, Südafrika und Simbabwe) Afrikanischer Elefant |  |  |
-|  | Loxodonta africana (Nur die Populationen von Botsuana, Namibia, Südafrika und Simbabwe)[^23] Afrikanischer Elefant |  |
+| Loxodonta africana (Ausgenommen die Populationen von Botsuana, Namibia, Simbabwe und Südafrika , welche mit der Annotation A10 im Anhang II aufgeführt sind) Afrikanischer Elefant |  |  |
+|  | Loxodonta africana (Nur die Populationen von Botswana, Namibia, Simbabwe und Südafrika, alle anderen Populationen sind im Anhang I aufgeführt)[^22] Afrikanischer Elefant |  |
 | Rodentia Nagetiere |  |  |
 | Chinchillidae Hasenmäuse |  |  |
-| Chinchilla spp.[^24] Chinchillas |  |  |
+| Chinchilla spp.[^23] Chinchillas |  |  |
 | Cuniculidae Pakas |  |  |
 |  |  | Cuniculus paca (Honduras) Paka |
 | Dasyproctidae Agutis |  |  |
@@ -1088,19 +1097,23 @@ Für folgende gefährdeten Arten freilebender Tiere und Pflanzen in Anhang II un
 |  | Berenicornis spp. |  |
 |  | Buceros spp. Hornvögel |  |
 | Buceros bicornis Doppelhornvogel |  |  |
+|  | Bycanistes spp. Afrikanische Kehlsack-Hornvögel |  |
+|  | Ceratogymna spp. Waldhornvögel |  |
 |  | Penelopides spp. |  |
-| Rhinoplax vigil Schildhornvogel |  |  |
+| Rhinoplax Maurvigil Schildhornvogel |  |  |
 |  | Rhyticeros spp. |  |
 | Rhyticeros subruficollis Sundajahr-Vogel |  |  |
 | CUCULIFORMES Kuckucksvögel |  |  |
 | Musophagidae Turakos |  |  |
 |  | Tauraco spp. Helmturakos |  |
 | FALCONIFORMES Tagraubvögel |  |  |
-|  | FALCONIFORMES (Alle Arten, ausgenommen *Caraca lutosa* und die Familie der Neuweltgeier) |  |
+|  | FALCONIFORMES (Alle Arten, ausgenommen diejenigen in Anhang I, *Caraca lutosa* und die Familie Cathartidae Neuweltgeier) |  |
 | Accipitridae Habichtartige |  |  |
 | Aquila adalberti Iberischer Kaiseradler |  |  |
 | Aquila heliaca Kaiseradler |  |  |
 | Chondrohierax wilsonii Wilsons Langschnabelweihe |  |  |
+| Gyps africanus Weissrückengeier |  |  |
+| Gyps rueppelli Sperbergeier |  |  |
 | Haliaeetus albicilla Seeadler |  |  |
 | Harpia harpyja Harpye |  |  |
 | Pithecophaga jefferyi Affenadler |  |  |
@@ -1192,10 +1205,10 @@ Für folgende gefährdeten Arten freilebender Tiere und Pflanzen in Anhang II un
 | Rhynochetos jubatus Kagu |  |  |
 | PASSERIFORMES Sperlingsvögel |  |  |
 | Alaudidae Lerchen |  |  |
-|  |  | *Alauda arvensis* (Ukraine) Feldlerche |
-|  |  | *Galerida cristata* (Ukraine) Haubenlerche |
-|  |  | *Lullula arborea*(Ukraine) Heidelerche |
-|  |  | *Malanocorypha calandra*(Ukraine) Kalanderlerche |
+|  |  | Alauda arvensis (Ukraine) Feldlerche |
+|  |  | Galerida cristata (Ukraine) Haubenlerche |
+|  |  | Lullula arborea (Ukraine) Heidelerche |
+|  |  | Malanocorypha calandra (Ukraine) Kalanderlerche |
 | Atrichornithidae Dickichtschlüpfer |  |  |
 | Atrichornis clamosus Grosser Dickichtschlüpfer |  |  |
 | Cotingidae Schmuckvögel |  |  |
@@ -1211,6 +1224,12 @@ Für folgende gefährdeten Arten freilebender Tiere und Pflanzen in Anhang II un
 |  |  | Melopyrrha nigra (Kuba) |
 |  | Paroaria capitata Mantelkardinal |  |
 |  | Paroaria coronata Graukardinal |  |
+|  | Sporophila angolensis Braunbauchspelzer |  |
+|  | Sporophila atrirostris Schwarzschnabelspelzer |  |
+|  | Sporophila crassirostris Grossschnabel-Saatfink |  |
+|  | Sporophila funerea Dickschnabel-Samenfink |  |
+| Sporophila maximiliani Grossschnabel-Samenfink |  |  |
+|  | Sporophila nuttingi Nicaraguanischer Samenfink |  |
 |  | Tangara fastuosa Vielfarbentangare |  |
 |  |  | Tiaris canorus (Kuba) |
 | Estrildidae Prachtfinken |  |  |
@@ -1274,7 +1293,7 @@ Für folgende gefährdeten Arten freilebender Tiere und Pflanzen in Anhang II un
 | Pitta kochi Kochs Pitta |  |  |
 |  | Pitta nympha Japanischer Neunfarbenpitta |  |
 | Pycnonotidae Haarvögel |  |  |
-| Pycnonotus zeylanicus[^25] Gelbscheitelbülbül | [^26] |  |
+| Pycnonotus zeylanicus Gelbscheitelbülbül |  |  |
 | Sturnidae Stare |  |  |
 |  | Gracula religiosa Beo |  |
 | Leucopsar rothschildi Bali-Star oder Rothschild-Maina |  |  |
@@ -1312,7 +1331,7 @@ Für folgende gefährdeten Arten freilebender Tiere und Pflanzen in Anhang II un
 | Diomedeidae Albatrosse |  |  |
 |  | Phoebastria albatrus Kurzschwanzalbatros |  |
 | PSITTACIFORMES Papageienvögel |  |  |
-|  | PSITTACIFORMES (Ausgenommen sind die Arten *Agapornis**roseicollis* Rosenköpfchen*, Melopsittacus**undulatus* Wellensittich*, Nymphicus hollandicus*Nymphensittich und *Psittacula krameri*Halsband- oder kleiner Alexandersittich) |  |
+|  | PSITTACIFORMES (Ausgenommen sind die Arten *Agapornis**roseicollis* Rosenköpfchen*, Melopsittacus**undulatus* Wellensittich*, Nymphicus hollandicus*Nymphensittich und *Psittacula**krameri*Halsband- oder kleiner Alexandersittich) |  |
 | Cacatuidae Kakadus |  |  |
 |  | Cacatua galerita Grosser Gelbhaubenkakadu |  |
 | Cacatua goffiniana Goffinkakadu |  |  |
@@ -1390,7 +1409,7 @@ Für folgende gefährdeten Arten freilebender Tiere und Pflanzen in Anhang II un
 |  | Spheniscus demersus Brillenpinguin |  |
 | Spheniscus humboldti Humboldtpinguin |  |  |
 | STRIGIFORMES Eulenvögel |  |  |
-|  | STRIGIFORMES (Ausgenommen*Sceloglaux albifacies*) |  |
+|  | STRIGIFORMES (Ausgenommen *Sceloglaux albifacies*) |  |
 | Strigidae Eulen |  |  |
 | Heteroglaux blewitti Bändersteinkauz |  |  |
 | Mimizuku gurneyi Riesenzwergohreule |  |  |
@@ -1412,18 +1431,18 @@ Für folgende gefährdeten Arten freilebender Tiere und Pflanzen in Anhang II un
 | Alligatoridae Alligatoren |  |  |
 | Alligator sinensis China-Alligator |  |  |
 | Caiman crocodilus apaporiensis Rio-Apaporis-Brillenkaiman |  |  |
-| Caiman latirostris (Ausgenommen die Population von Argentinien und Brasilien) Breitschnauzenkaiman | Caiman latirostris (Population von Argentinien und Brasilien[^27]) Breitschnauzenkaiman |  |
-| Melanosuchus niger[^28] (Ausgenommen die Population von Ecuador und Brasilien) Mohrenkaiman |  |  |
+| Caiman latirostris (Ausgenommen die Population von Argentinien und Brasilien) Breitschnauzenkaiman | Caiman latirostris (Population von Argentinien und Brasilien[^24]) Breitschnauzenkaiman |  |
+| Melanosuchus niger[^25] (Ausgenommen die Population von Ecuador und Brasilien) Mohrenkaiman |  |  |
 | Crocodylidae Echte Krokodile |  |  |
 | Crocodylus acutus (Ausgenommen die Populationen von Kuba, Mexiko und der folgenden Gebiete in Kolumbien: «Integrated Management District of Mangroves» der Cispata Bay, Tinajones, La Balsa und umgebende Gebiete im Departement Cordoba, die im Anhang II aufgeführt sind.) Spitzkrokodil |  |  |
-|  | Crocodylus acutus (Mexiko)[^29] |  |
+|  | Crocodylus acutus (Mexiko)[^26] |  |
 | Crocodylus cataphractus Panzerkrokodil |  |  |
 | Crocodylus intermedius Orinoko-Krokodil |  |  |
 | Crocodylus mindorensis Mindoro-Krokodil |  |  |
 | Crocodylus moreletii (Ausgenommen die Populationvon Belize, die in Anhang II aufgeführt ist mit einer Nullquote für Wildfänge zu kommerziellen Zwecken und der Population von Mexiko, die in Anhang II aufgeführt ist.) Beulenkrokodil |  |  |
 | Crocodylus niloticus (Ausgenommen sind die Populationen von Ägypten (mit einer Nullquote für Wildfänge zu kommerziellen Zwecken), Äthiopien, Botsuana, Kenia, Madagaskar, Malawi, Mosambik, Namibia, Südafrika, Uganda, Tansania, Sambia und Simbabwe [Ranching-Programme]; diese Populationen sind im Anhang II aufgeführt. Neben Exemplaren aus Ranching wird Tansania jährlich die Ausfuhr von maximal 1600 der Natur entnommenen Exemplaren bewilligt <br>[einschliesslich Jagdtrophäen]) Nil-Krokodil |  |  |
 | Crocodylus palustris Sumpfkrokodil |  |  |
-| Crocodylus porosus (Ausgenommen die Populationen von Australien, Indonesien, Malaysia [Einschränkung für aus der Natur entnommene Exemplare aus dem Bundesstaat Sarawak und einer Nullquote für Wildarten aus den anderen Malayischen Bundesstaaten (Sabah und Peninsular Malaysia) und keiner Änderung betreffend Nullquote ausser von den CITES-Vertragsparteien genehmigt], Papua-Neuguinea und den Philippinen [gilt nicht für die Population der Palawan Inseln], die in den Anhängen II aufgeführt sind.) Leistenkrokodil | Crocodylus porosus Philippinen [gilt nur für die Population der Palawan Inseln[^30]] Leistenkrokodil |  |
+| Crocodylus porosus (Ausgenommen die Populationen von Australien, Indonesien, Malaysia [Einschränkung für aus der Natur entnommene Exemplare aus dem Bundesstaat Sarawak und einer Nullquote für Wildarten aus den anderen Malayischen Bundesstaaten (Sabah und Peninsular Malaysia) und keiner Änderung betreffend Nullquote ausser von den CITES-Vertragsparteien genehmigt], Papua-Neuguinea und den Philippinen [gilt nicht für die Population der Palawan Inseln], die in den Anhängen II aufgeführt sind.) Leistenkrokodil | Crocodylus porosus Philippinen [gilt nur für die Population der Palawan Inseln[^27]] Leistenkrokodil |  |
 | Crocodylus rhombifer Rautenkrokodil |  |  |
 | Crocodylus siamensis Siamkrokodil |  |  |
 | Osteolaemus tetraspis Stumpfkrokodil |  |  |
@@ -1435,29 +1454,29 @@ Für folgende gefährdeten Arten freilebender Tiere und Pflanzen in Anhang II un
 | Sphenodon spp. |  |  |
 | Sauria Echsen |  |  |
 | Agamidae Agamen |  |  |
-|  |  | *Calotes ceylonensis* (Sri Lanka) |
-|  |  | *Calotes desilvai* (Sri Lanka) |
-|  |  | *Calotes liocephalus* (Sri Lanka) |
-|  |  | *Calotes liolepis* (Sri Lanka) |
-|  |  | *Calotes manamendrai* (Sri Lanka) |
-|  |  | *Calotes nigrilabris* (Sri Lanka) |
-|  |  | *Calotes pethiyagodai* (Sri Lanka) |
-|  | *Ceratophora aspera*[^31] |  |
+|  |  | Calotes ceylonensis (Sri Lanka) |
+|  |  | Calotes desilvai (Sri Lanka) |
+|  |  | Calotes liocephalus (Sri Lanka) |
+|  |  | Calotes liolepis (Sri Lanka) |
+|  |  | Calotes manamendrai (Sri Lanka) |
+|  |  | Calotes nigrilabris (Sri Lanka) |
+|  |  | Calotes pethiyagodai (Sri Lanka) |
+|  | Ceratophora aspera[^28] |  |
 | Ceratophora erdeleni |  |  |
 | Ceratophora karu |  |  |
-|  | Ceratophora stoddartii[^32] |  |
+|  | Ceratophora stoddartii[^29] |  |
 | Ceratophora tennentii |  |  |
 | Cophotis ceylanica Ceylonesische Taubagame |  |  |
 | Cophotis dumbara |  |  |
 |  |  | Ctenophorus spp. (Australien) |
 |  |  | Intellagama spp. (Australien) |
-|  | Lyriocephalus scutatus[^33] (Leierkopfagame) |  |
+|  | Lyriocephalus scutatus[^30] (Leierkopfagame) |  |
 |  | Physignathus cocincinus Grüne Wasseragame |  |
 |  | Saara spp. |  |
 |  |  | Tympanocryptis spp. (Australien) |
 |  | Uromastyx spp. Dornschwänze |  |
 | Anguidae Schleichen |  |  |
-|  | Abronia spp.[^34] (Ausgenommen die Arten in Anhang I) |  |
+|  | Abronia spp.[^31] (Ausgenommen die Arten in Anhang I) |  |
 | Abronia anzuetoi |  |  |
 | Abronia campbelli |  |  |
 | Abronia fimbriata |  |  |
@@ -1478,19 +1497,21 @@ Für folgende gefährdeten Arten freilebender Tiere und Pflanzen in Anhang II un
 |  | Trioceros spp. |  |
 | Cordylidae Gürtelschweife |  |  |
 |  | Cordylus spp. Echte Gürtelschweife |  |
+| Diploglossidae Doppelzungenschleichen |  |  |
+| Caribicus warreni |  |  |
 | Eublepharidae |  |  |
-|  | Goniurosaurus spp. (ausgenommen die einheimischen Arten <br>von Japan) Leopardgeckos |  |
-|  |  | Goniurosaurus kuroiwae[^35] (Japan) |
-|  |  | Goniurosaurus orientalis[^36] (Japan) |
-|  |  | Goniurosaurus sengokui[^37] (Japan) |
-|  |  | Goniurosaurus splendens[^38] (Japan) |
-|  |  | Goniurosaurus toyamai[^39] (Japan) |
-|  |  | Goniurosaurus yamashinae[^40] (Japan) |
+|  | Goniurosaurus spp. (ausgenommen die einheimischen Arten von Japan) Leopardgeckos |  |
+|  |  | Goniurosaurus kuroiwae #18(Japan) |
+|  |  | Goniurosaurus orientalis #18(Japan) |
+|  |  | Goniurosaurus sengokui #18(Japan) |
+|  |  | Goniurosaurus splendens #18(Japan) |
+|  |  | Goniurosaurus toyamai #18(Japan) |
+|  |  | Goniurosaurus yamashinae #18(Japan) |
 | Gekkonidae Geckos |  |  |
 |  |  | Carphodactylus spp. (Australien) |
 | Cnemaspis psychedelica |  |  |
 |  | Cyrtodactylus jeyporensis |  |
-|  |  | Dactylocnemis spp. ( Neuseeland) |
+|  |  | Dactylocnemis spp. (Neuseeland) |
 |  | Gekko gecko Tokeh |  |
 | Gonatodes daudini |  |  |
 |  |  | Hoplodactylus spp. (Neuseeland) |
@@ -1503,7 +1524,9 @@ Für folgende gefährdeten Arten freilebender Tiere und Pflanzen in Anhang II un
 |  | Paroedura androyensis Grandidier’s Madagaskar-Erdgecko |  |
 |  | Paroedura masobe |  |
 |  | Phelsuma spp. Taggeckos |  |
-|  |  | Phyllurus spp. (Australien) |
+|  |  | Phyllurus spp. (Australien) (ausgenommen die Arten in Anhang II) |
+|  | Phyllurus amnicola |  |
+|  | Phyllurus caudiannulatus |  |
 |  | Rhoptropella spp. |  |
 |  |  | Saltuarius spp. (Australien) |
 |  |  | Sphaerodactylus armasi (Kuba) |
@@ -1533,9 +1556,10 @@ Für folgende gefährdeten Arten freilebender Tiere und Pflanzen in Anhang II un
 |  | Heloderma spp. Krustenechsen |  |
 | Heloderma horridum charlesbogerti |  |  |
 | Iguanidae Leguane |  |  |
-|  | Amblyrhynchus cristatus Meerechse |  |
+| Amblyrhynchus cristatus Meerechse |  |  |
 | Brachylophus spp. Fidschi-Leguane |  |  |
-|  | Conolophus spp. Drusenköpfe |  |
+|  | Cachryx spp. |  |
+| Conolophus spp. Drusenköpfe |  |  |
 |  | Ctenosaura spp. Schwarzleguane |  |
 | Cyclura spp. Wirtelschwanzleguane |  |  |
 |  | Iguana spp. Grüne Leguane |  |
@@ -1543,11 +1567,12 @@ Für folgende gefährdeten Arten freilebender Tiere und Pflanzen in Anhang II un
 |  | Phrynosoma spp. Krötenechsen |  |
 | Sauromalus varius Esteban-Chuckwalla |  |  |
 | Lacertidae Eidechsen |  |  |
+|  |  | Galliotia spp. (Europäische Union), (ausgenommen G. simonyi in Anhang I) |
 | Gallotia simonyi Hierro-Rieseneidechse |  |  |
 |  | Podarcis lilfordi Balearen-Eidechse |  |
 |  | Podarcis pityusensis Pityusen-Eidechse |  |
 | Lanthanotidae Taubwaranae |  |  |
-|  | Lanthanotidae spp.[^41] |  |
+|  | Lanthanotidae spp.[^32] |  |
 | Polychrotidae Anoles |  |  |
 |  |  | Anolis agueroi (Kuba) |
 |  |  | Anolis baracoa (Kuba) |
@@ -1596,10 +1621,10 @@ Für folgende gefährdeten Arten freilebender Tiere und Pflanzen in Anhang II un
 | Casarea dussumieri Rundinsel-Boa |  |  |
 | Colubridae Land- und Baumnattern |  |  |
 |  |  | Atretium schistosum (Indien) Olive Kielrücken-Wasserschlange |
+|  | Boiga westermanni Indische Eierschlange |  |
 |  |  | Cerberus rhynchops (Indien) Hundskopf-Wassertrugnatter |
 |  | Clelia clelia Mussurana |  |
 |  | Cyclagras gigas Brasilianische Glattnatter |  |
-|  | Elachistodon westermanni Indische Eierschlange |  |
 |  | Ptyas mucosus Rattennatter |  |
 |  |  | Xenochrophis piscator (Indien) Fischernatter |
 | Elapidae Giftnattern |  |  |
@@ -1627,6 +1652,8 @@ Für folgende gefährdeten Arten freilebender Tiere und Pflanzen in Anhang II un
 |  | Tropidophiidae spp. |  |
 | Viperidae Vipern |  |  |
 |  | Atheris desaixi |  |
+| Bitis harenna |  |  |
+| Bitis parviocula |  |  |
 |  | Bitis worthingtoni |  |
 |  |  | Crotalus durissus (Honduras) Schreckens-Klapperschlange |
 |  |  | Daboia russelii (Indien) Kettenviper |
@@ -1636,17 +1663,17 @@ Für folgende gefährdeten Arten freilebender Tiere und Pflanzen in Anhang II un
 |  | Pseudocerastes urarachnoides Spinnenschwanzviper |  |
 | Vipera ursinii (Nur die Populationen von Europa, mit Ausnahme des Gebiets der früheren Sowjetunion) Wiesenotter |  |  |
 | TESTUDINES Schildkröten |  |  |
-| Carettochelyidae Neuguinea-Weichschildkröten |  |  |
+| Carettochelyidae <br>Neuguinea-Weichschildkröten |  |  |
 |  | Carettochelys insculpta Neuguinea-Weichschildkröten |  |
 | Chelidae Schlangenhalsschildkröten |  |  |
-|  | Chelodina mccordi[^42] McCords Schlangenhalsschildkröte |  |
+|  | Chelodina mccordi[^33] McCords Schlangenhalsschildkröte |  |
 |  | Chelus fimbriata Fransenschildkröte |  |
 |  | Chelus orinocensis Matamata |  |
 | Pseudemydura umbrina Falsche Spitzkopfschildkröte |  |  |
 | Cheloniidae Meerschildkröten |  |  |
 | Cheloniidae spp. |  |  |
 | Chelydridae Alligatorschildkröten |  |  |
-|  | *Chelydra serpentina* Schnappschildkröte |  |
+|  | Chelydra serpentina Schnappschildkröte |  |
 |  | Macroclemys temminckii Geierschildkröte |  |
 | Dermatemydidae Tabasco-Schildkröten |  |  |
 |  | Dermatemys mawii Tabasco-Schildkröte |  |
@@ -1658,7 +1685,7 @@ Für folgende gefährdeten Arten freilebender Tiere und Pflanzen in Anhang II un
 |  | Emydoidea blandingii Amerikanische Sumpfschildkröte |  |
 |  | Glyptemys insculpta Waldbachschildkröte |  |
 | Glyptemys muhlenbergii Mühlenberg-Wasserschildkröte |  |  |
-|  |  | Graptemys spp. (USA, ausgenommen Arten in Anhang II) |
+|  |  | Graptemys spp. (USA) (ausgenommen Arten in Anhang II) |
 |  | Graptemys barbouri |  |
 |  | Graptemys ernesti |  |
 |  | Graptemys gibbonsi |  |
@@ -1670,11 +1697,11 @@ Für folgende gefährdeten Arten freilebender Tiere und Pflanzen in Anhang II un
 | Geoemydidae |  |  |
 | Batagur affinis |  |  |
 | Batagur baska Batagur-Schildkröte |  |  |
-|  | Batagur borneoensis[^43] |  |
+|  | Batagur borneoensis[^34] |  |
 |  | Batagur dhongoka |  |
 | Batagur kachuga Rotkronen- oder Bengalen-Dachschildkröte |  |  |
-|  | Batagur trivittata[^44] |  |
-|  | Cuora spp.[^45] (Ausgenommen die Arten in Anhang I) Scharnierschildkröten |  |
+|  | Batagur trivittata[^35] |  |
+|  | Cuora spp.[^36] (Ausgenommen die Arten in Anhang I) Scharnierschildkröten |  |
 | Cuora bourreti Zentralvietnamesische Scharnierschildkröte |  |  |
 | Cuora galbinifrons Hinterindische- oder Dreistreifen-Scharnierschildkröte |  |  |
 | Cuora picturata Südvietnamesische Scharnierschildkröte |  |  |
@@ -1683,8 +1710,8 @@ Für folgende gefährdeten Arten freilebender Tiere und Pflanzen in Anhang II un
 |  | Geoemyda japonica Japanische Zacken-Erdschildkröte |  |
 |  | Geoemyda spengleri Zacken-Erdschildkröte |  |
 |  | Hardella thurjii Ganges-Diademschildkröte |  |
-|  | Heosemys annandalii[^46] Tempelschildkröte |  |
-|  | Heosemys depressa[^47] Flache Erdschildkröte |  |
+|  | Heosemys annandalii[^37] Tempelschildkröte |  |
+|  | Heosemys depressa[^38] Flache Erdschildkröte |  |
 |  | Heosemys grandis Riesen-Erdschildkröte |  |
 |  | Heosemys spinosa Stachel-Erdschildkröte |  |
 |  | Leucocephalon yuwonoi Sulawesi-Erdschildkröte |  |
@@ -1692,12 +1719,9 @@ Für folgende gefährdeten Arten freilebender Tiere und Pflanzen in Anhang II un
 |  | Malayemys macrocephala |  |
 |  | Malaemys subtrijuga |  |
 | Mauremys annamensis Annam-Wasserschildkröte |  |  |
-|  |  | Mauremys iversoni (China) Iversons Bachschildkröte |
 |  | Mauremys japonica Japanische Sumpfschildkröte |  |
-|  |  | Mauremys megalocephala (China) Chinesische Dickkopfschildkröte |
 |  | Mauremys mutica Dreikiel-Wasserschildkröte |  |
 |  | Mauremys nigricans Chinesische Rothalsschildkröte |  |
-|  |  | Mauremys pritchardi (China) Pritchards Bachschildkröte |
 |  |  | Mauremys reevesii (China) Chinesische Dreikielschildkröte |
 |  |  | Mauremys sinensis (China) Chinesische Streifenschildkröte |
 | Melanochelys tricarinata Dreikiel-Erdschildkröte |  |  |
@@ -1705,14 +1729,11 @@ Für folgende gefährdeten Arten freilebender Tiere und Pflanzen in Anhang II un
 | Morenia ocellata Hinterindische Pfauenaugen-Sumpfschildkröte |  |  |
 |  | Morenia petersi Vorderindische Pfauenaugen-Sumpfschildkröte |  |
 |  | Notochelys platynota Plattrückenschildkröte |  |
-|  |  | Ocadia glyphistoma (China) Guangxi-Streifenschildkröte |
-|  |  | Ocadia philippeni (China) Philippens Streifenschildkröte |
-|  | Orlitia borneensis[^48] Borneo-Flussschildkröte |  |
+|  | Orlitia borneensis[^39] Borneo-Flussschildkröte |  |
 |  | Pangshura spp. |  |
 | Pangshura tecta Indische Dachschildkröte |  |  |
 |  | Rhinoclemmys spp. Amerikanische Erdschildkröten |  |
 |  | Sacalia bealei Chinesische Pfauenaugenschildkröte |  |
-|  |  | Sacalia pseudocellata (China) Hainan-Sumpfschildkröte |
 |  | Sacalia quadriocellata Vieraugenschildkröte |  |
 |  | Siebenrockiella crassicollis Indische Dornschildkröte |  |
 |  | Siebenrockiella leytensis Philippinen-Erdschildkröte |  |
@@ -1732,13 +1753,14 @@ Für folgende gefährdeten Arten freilebender Tiere und Pflanzen in Anhang II un
 |  | Peltocephalus dumerilianus Dumerils Schienenschildkröte |  |
 |  | Podocnemis spp. Schienenschildkröten |  |
 | Testudinidae Landschildkröten |  |  |
-|  | Testudinidae spp.[^49] |  |
+|  | Testudinidae spp.[^40] |  |
 | Astrochelys radiata Strahlenschildkröte |  |  |
 | Astrochelys yniphora Madegassische Schnabelbrustschildkröte |  |  |
 | Chelonoidis nigra Elefantenschildkröte oder Galapagosriesenschildkröte |  |  |
 | Geochelone elegans Indische Sternschildkröte |  |  |
 | Geochelone platynota Burmesische Sternschildkröte |  |  |
 | Gopherus flavomarginatus Gelbrand-Gopherschildkröte |  |  |
+| Kinixys homeana Stütz-Gelenkschildkröte |  |  |
 | Malacochersus tornieri Spaltenschildkröte |  |  |
 | Psammobates geometricus Geometrische Landschildkröte |  |  |
 | Pyxis arachnoides Spinnenschildkröte |  |  |
@@ -1790,7 +1812,8 @@ Für folgende gefährdeten Arten freilebender Tiere und Pflanzen in Anhang II un
 | Sclerophrys superciliaris Zipfelkröte |  |  |
 | Calyptocephalellidae |  |  |
 |  |  | Calyptocephalella gayi (Chile) |
-| Centrolenidae Glasfrösche | *Centrolenidae**spp.* |  |
+| Centrolenidae Glasfrösche |  |  |
+|  | Centrolenidae spp. |  |
 | Dendrobatidae Pfeilgiftfrösche |  |  |
 |  | Adelphobates spp. |  |
 |  | Ameerega spp. |  |
@@ -1809,7 +1832,7 @@ Für folgende gefährdeten Arten freilebender Tiere und Pflanzen in Anhang II un
 |  | Euphlyctis hexadactylus Sechszehenfrosch |  |
 |  | Hoplobatrachus tigerinus Asiatischer Ochsenfrosch, Tigerfrosch |  |
 | Hylidae Laubfrösche |  |  |
-|  | *Agalychnis*spp.[^50] Rotaugenlaubfrösche |  |
+|  | Agalychnis spp.[^41] Rotaugenlaubfrösche |  |
 | Mantellidae Mantellas |  |  |
 |  | Mantella spp. Mantellen, madegassische Giftfrösche |  |
 | Microhylidae Engmaulfrösche |  |  |
@@ -1822,6 +1845,11 @@ Für folgende gefährdeten Arten freilebender Tiere und Pflanzen in Anhang II un
 |  | Scaphiophryne spinosa |  |
 | Myobatrachidae Südfrösche |  |  |
 |  | Rheobatrachus spp. (Ausgenommen *Rheobatrachus silus* und <br>*Rheobatrachus vitellinus*) Magenbrüterfrösche |  |
+| Ranidae Echte Frösche |  |  |
+|  | Pelophylax epeiroticus[^42] |  |
+|  | Pelophylax lessonae[^43] |  |
+|  | Pelophylax ridibundus[^44] |  |
+|  | Pelophylax shqipericus[^45] |  |
 | Telmatobiidae |  |  |
 | Telmatobius culeus |  |  |
 | CAUDATA Schwanzlurche |  |  |
@@ -1834,20 +1862,24 @@ Für folgende gefährdeten Arten freilebender Tiere und Pflanzen in Anhang II un
 | Hynobiidae Asiatische Landsalamander oder Winkelzahnmolche |  |  |
 |  |  | Hynobius amjiensis (China) |
 | Salamandridae Echte Salamander |  |  |
-|  |  | Echinotriton andersoni[^51](Japan) |
+|  |  | Echinotriton andersoni #18 Japan) |
 |  | Echinotriton chinhaiensis |  |
 |  | Echinotriton maxiquadratus |  |
-|  | Laotriton laoensis[^52] Laos-Warzenmolch |  |
+|  | Laotriton laoensis[^46] Laos-Warzenmolch |  |
 | Neurergus kaiseri Zagros-Molch |  |  |
 |  | Paramesotriton spp. |  |
 |  |  | Salamandra algira (Algerien) |
 |  | Tylototriton spp. Krokodilmolche |  |
 | Elasmobranchii Haie und Rochen |  |  |
 | CARCHARHINIFORMES Grundhaie |  |  |
-| Carcharhinidae Requiemhaie | *Carcharhinidae*spp.[^53] |  |
-|  | Carcharhinus falciformis[^54] Seidenhai |  |
-|  | Carcharhinus longimanus[^55] Weissspitzen-Hochseehai |  |
-| Sphyrnidae Hammerhaie | *Sphyrnidae*spp. |  |
+| Carcharhinidae Requiemhaie | Carcharhinidae spp. |  |
+|  | Carcharhinus falciformis Seidenhai |  |
+| Carcharhinus longimanus Weissspitzen-Hochseehai |  |  |
+| Sphyrnidae Hammerhaie |  |  |
+|  | Sphyrnidae spp. |  |
+| Triakidae Glatthaie |  |  |
+|  | Galeorhinus galeus[^47] Hundshai |  |
+|  | Mustelus spp.[^48] |  |
 | LAMNIFORMES Makrelenhaiartige |  |  |
 | Alopiidae Fuchshaie |  |  |
 |  | Alopias spp. Fuchshaie |  |
@@ -1855,11 +1887,11 @@ Für folgende gefährdeten Arten freilebender Tiere und Pflanzen in Anhang II un
 |  | Cetorhinus maximus Riesenhai |  |
 | Lamnidae Makrelenhaie |  |  |
 |  | Carcharodon carcharias Weisser Hai |  |
-|  | *Isurus oxyrinchus* Kurzflossen-Mako |  |
+|  | Isurus oxyrinchus Kurzflossen-Mako |  |
 |  | Isurus paucus Langflossen-Mako |  |
 |  | Lamna nasus Herringshai |  |
 | MYLIOBATIFORMES |  |  |
-| Myliobatidae Adler- und Teufelsrochen |  |  |
+| Mobulidae spp. |  |  |
 |  | Mobula spp. |  |
 | Potamotrygonidae Süsswasserrochen |  |  |
 |  |  | Paratrygon aiereba (Kolumbien) |
@@ -1880,19 +1912,20 @@ Für folgende gefährdeten Arten freilebender Tiere und Pflanzen in Anhang II un
 |  |  | Potamotrygon yepezi (Kolumbien) |
 | ORECTOLOBIFORMES Ammenhaie, Teppichhaie |  |  |
 | Rhincodontidae Walhaie |  |  |
-|  | Rhincodon typus Walhai |  |
-| PRISTIFORMES Sägerochen |  |  |
-| Pristidae spp. |  |  |
+| Rhincodon typus Walhai |  |  |
 | RHINOPRISTIFORMES |  |  |
 | Glaucostegidae |  |  |
-|  | Glaucostegus spp. |  |
+|  | Glaucostegus spp.[^49]<sup>,</sup>[^50] |  |
+| **Pristidae****spp**. |  |  |
 | Rhinidae Geigenrochen |  |  |
-|  | Rhinidae spp. |  |
+|  | Rhinidae spp.[^51]<sup>,</sup>[^52] |  |
 | Rhinobatidae Gitarrenfische |  |  |
 |  | Rhinobatidae spp. |  |
 | Actinopterygii Strahlenflosser |  |  |
+| SQUALIFORMES Dornhaiartige |  |  |
+|  | Centrophoridae spp.[^53] |  |
 | ACIPENSERIFORMES Störe |  |  |
-|  | ACIPENSERIFORMES (ausgenommend die Arten in Anhang I) |  |
+|  | ACIPENSERIFORMES (ausgenommen die Arten in Anhang I) |  |
 | Acipenseridae Eigentliche Störe |  |  |
 | Acipenser brevirostrum Kurznasenstör |  |  |
 | Acipenser sturio Baltischer Stör |  |  |
@@ -1923,7 +1956,7 @@ Für folgende gefährdeten Arten freilebender Tiere und Pflanzen in Anhang II un
 | Totoaba macdonaldi Macdonalds Umberfisch |  |  |
 | SILURIFORMES Welse |  |  |
 | Loricariidae Harnischwelse |  |  |
-|  | Hypancistrus zebra[^56] Zebrawels |  |
+|  | Hypancistrus zebra[^54] Zebrawels |  |
 | Pangasiidae Haiwelse |  |  |
 | Pangasianodon gigas Riesenwels |  |  |
 | SYNGNATHIFORMES Röhrenmäuler |  |  |
@@ -1941,11 +1974,12 @@ Für folgende gefährdeten Arten freilebender Tiere und Pflanzen in Anhang II un
 | ASPIDOCHIROTIDA |  |  |
 | Holothuriidae |  |  |
 |  | Holothuria (Microthele) fuscogilva |  |
+|  | Holothuria (Microthele) lessoni[^55] |  |
 |  | Holothuria (Microthele) nobilis |  |
 |  | Holothuria (Microthele) whitmaei |  |
 | Stichopodidae Seewalzen |  |  |
 |  |  | Isostichopus fuscus (Ecuador) Seegurke |
-|  | Thelenota spp.[^57] |  |
+|  | Thelenota spp. |  |
 | Arthropoda |  |  |
 | Arachnida |  |  |
 | ARANEAE Echte Spinnen |  |  |
@@ -1953,6 +1987,7 @@ Für folgende gefährdeten Arten freilebender Tiere und Pflanzen in Anhang II un
 |  | Aphonopelma pallidum |  |
 |  | Brachypelma spp. |  |
 |  |  | Caribena versicolor (EU) |
+|  | Grammostola rosea |  |
 |  | Poecilotheria spp. |  |
 |  | Sericopelma angustum |  |
 |  | Sericopelma embrithes |  |
@@ -2038,7 +2073,7 @@ Für folgende gefährdeten Arten freilebender Tiere und Pflanzen in Anhang II un
 | Cephalopoda |  |  |
 | NAUTILIDA |  |  |
 |  | Nautilidae spp. |  |
-| Gastropoda |  |  |
+| Gastropoda Schnecken |  |  |
 | Cepolidae |  |  |
 | Polymita spp |  |  |
 | MESOGASTROPODA Breitzüngler |  |  |
@@ -2055,26 +2090,29 @@ Für folgende gefährdeten Arten freilebender Tiere und Pflanzen in Anhang II un
 |  | ANTIPATHARIA spp. |  |
 | GORGONACEAE |  |  |
 | Corallidae |  |  |
-|  |  | Corallium elatius (China) |
 |  |  | Corallium japonicum (China) |
-|  |  | Corallium konjoi (China) |
-|  |  | Corallium secundum (China) |
+|  |  | Pleurocorallium elatius (China) |
+|  |  | Pleurocorallium konjoi (China) |
+|  |  | Pleurocorallium secundum (China) |
 | HELIOPORACEAE |  |  |
 | Helioporidae Blaue Korallen |  |  |
-|  | Helioporidae spp.[^58] |  |
+|  | Helioporidae spp.[^56] |  |
 | SCLERACTINIA Steinkorallen |  |  |
-|  | SCLERACTINIA spp.[^59] |  |
+|  | SCLERACTINIA spp.[^57] |  |
 | STOLONIFERA Röhrenkorallen |  |  |
 | Tubiporidae Orgelkorallen |  |  |
-|  | Tubiporidae spp.[^60] |  |
+|  | Tubiporidae spp.[^58] |  |
 | Hydrozoa |  |  |
 | MILLEPORINA Athekaten |  |  |
 | Milleporidae Feuerkorallen |  |  |
-|  | Milleporidae spp.[^61] |  |
+|  | Milleporidae spp.[^59] |  |
 | STYLASTERINA |  |  |
 | Stylasteridae Filigrankorallen |  |  |
-|  | Stylasteridae spp.[^62] |  |
-| Flora (Pflanzen) |  |  |
+|  | Stylasteridae spp.[^60] |  |
+
+| Anhang I | Anhang II | Anhang III |
+|---|---|---|
+| FLORA (Pflanzen) |  |  |
 | Agavaceae Agavengewächse |  |  |
 | Agave parviflora Little-Princess-Agave |  |  |
 |  | Agave victoriae‑reginae #4 Königin-Victoria-Agave |  |
@@ -2086,6 +2124,11 @@ Für folgende gefährdeten Arten freilebender Tiere und Pflanzen in Anhang II un
 | Amaryllidaceae Amaryllisgewächse |  |  |
 |  | Galanthus spp. #4 Schneeglöckchen |  |
 |  | Sternbergia spp. #4 Gewitterblumen |  |
+| Anacampserotaceae |  |  |
+|  | Anacampseros spp. #4 (inclusive Avonia spp., ausgenommen die Art in Anhang I) |  |
+| Anacampseros quinaria |  |  |
+|  | Lewisia serrata #4 |  |
+|  |  | Portulacaria pygmaea (Südafrika) |
 | Anacardiaceae Sumachgewächse |  |  |
 |  | Operculicarya decaryi |  |
 |  | Operculicarya hyphaenoides |  |
@@ -2108,15 +2151,17 @@ Für folgende gefährdeten Arten freilebender Tiere und Pflanzen in Anhang II un
 | Berberidaceae Berberitzengewächse |  |  |
 |  | Podophyllum hexandrum #2 Himalaya-Maiapfel |  |
 | Bignoniaceae Trompetenbaumgewächse |  |  |
-|  | Handroanthus spp.[^63] #17 |  |
-|  | Roseodendron spp.[^64] #17 |  |
-|  | Tabebuia spp.[^65] #17 |  |
+|  | Handroanthus spp. #17 |  |
+|  | Roseodendron spp. #17 |  |
+|  | Tabebuia spp. #17 |  |
 | Bromeliaceae Ananasgewächse |  |  |
 |  | Tillandsia harrisii #4 |  |
 |  | Tillandsia kammii #4 |  |
 |  | Tillandsia xerographica #4 |  |
+| Burseraceae |  |  |
+|  | Commiphora wightii #19 Indischer Bdelliumbaum, Guggul |  |
 | Cactaceae Kakteen |  |  |
-|  | Cactaceae spp. [^66] #4, ausgenommen Pereskia spp., Pereskiopsis spp. und Quiabentia spp., enthält u.A. Peyote (Lophophora williamsii), San Pedro (Echinopsis pachanoi), Königin der Nacht (Selenicereus grandiflorus), Feigenkaktus oder «nopal» (Opuntia spp.), Drachenfrucht oder Pitaya (Hylocereus spp., Selenicereus spp.), Regenhölzer oder «palos de agua» oder <br>«rainsticks» (Corryocactus spp., Echinopsis spp., Eulychnia spp.) |  |
+|  | Cactaceae spp. [^61] #4, ausgenommen Pereskia spp., Pereskiopsis spp. und Quiabentia spp., enthält u.A. Peyote (Lophophora williamsii), San Pedro (Echinopsis pachanoi), Königin der Nacht (Selenicereus grandiflorus), Feigenkaktus oder «nopal» (Opuntia spp.), Drachenfrucht oder Pitaya (Hylocereus spp., Selenicereus spp.), Regenhölzer oder «palos de agua» oder «rainsticks» (Corryocactus spp., Echinopsis spp., Eulychnia spp.) |  |
 | Ariocarpus spp. Wollfruchtkaktus |  |  |
 | Astrophytum asterias Seeigelkaktus |  |  |
 | Aztekium ritteri Aztekenkaktus |  |  |
@@ -2126,7 +2171,7 @@ Für folgende gefährdeten Arten freilebender Tiere und Pflanzen in Anhang II un
 | Echinocereus schmollii |  |  |
 | Escobaria minima |  |  |
 | Escobaria sneedii |  |  |
-| Mammillaria pectinifera <br>(enthält ssp. solisioides) |  |  |
+| Mammillaria pectinifera (enthält ssp. solisioides) |  |  |
 | Melocactus conoideus |  |  |
 | Melocactus deinacanthus |  |  |
 | Melocactus glaucescens |  |  |
@@ -2194,12 +2239,13 @@ Für folgende gefährdeten Arten freilebender Tiere und Pflanzen in Anhang II un
 | Ebenaceae Ebenholzgewächse |  |  |
 |  | Diospyros spp. #5 (Populationen von Madagaskar) |  |
 | Euphorbiaceae Wolfsmilchgewächse |  |  |
-|  | Euphorbia spp.[^67] #4 (nur sukkulente Arten gemäss der jeweils aktuellen Ausgabe von «The CITES Checklist of Succulent *Euphorbia* Taxa») enthält u.A. Candelilla-Wachs (*E. antisyphilitica*) |  |
+|  | Euphorbia spp.[^62] #4 (nur sukkulente Arten gemäss der jeweils aktuellen Ausgabe von «The CITES Checklist of Succulent *Euphorbia* Taxa») enthält u.A. Candelilla-Wachs (*E. antisyphilitica*), ausgenommen fertige Produkte, verpackt und versandfertig für den Einzelhandel von *E. antisyphilitica.* |  |
 | Euphorbia ambovombensis |  |  |
 | Euphorbia capsaintemariensis |  |  |
+| Euphorbia bupleurifolia |  |  |
 | Euphorbia cremersii (enthält forma *viridifolia* und var. *rakotozafyi*) |  |  |
 | Euphorbia cylindrifolia (enthält ssp. *tuberifera*) |  |  |
-| Euphorbia decaryi (enthält*vars. ampanihyensis, robinsonii*und *spirosticha*) |  |  |
+| Euphorbia decaryi (enthält vars. ampanihyensis, robinsonii und *spirosticha*) |  |  |
 | Euphorbia francoisii |  |  |
 | Euphorbia moratii (enthält vars. *antsingiensis, bemarahensis* und *multiflora*) |  |  |
 | Euphorbia parvicyathophora |  |  |
@@ -2227,46 +2273,51 @@ Für folgende gefährdeten Arten freilebender Tiere und Pflanzen in Anhang II un
 |  | Afzelia spp. #17 (betrifft nur die Afrikanischen Populationen) Afrikanische Mahagoni |  |
 |  | Dalbergia spp. #15 (Ausgenommen die Arten in Anhang I) |  |
 | Dalbergia nigra Rio-Palisander, Brasilianisches Rosenholz, Jacaranda |  |  |
-|  |  | Dipteryx panamensis[^68] (Costa Rica, Nicaragua) Almendro de montaña, Waldmandelbaum |
-|  | Dipteryx spp.[^69] #17 |  |
+|  | Dipteryx spp. #17 |  |
 |  | Guibourtia demeusei #15 |  |
 |  | Guibourtia pellegriniana #15 |  |
 |  | Guibourtia tessmanii #15 |  |
-|  | Paubrasilia echinata #10 Fernambuk- oder Pernambuco-Holz, pau-brasil oder Brazilwood |  |
+|  | Paubrasilia echinata[^63] #10 Fernambuk- oder Pernambuco-Holz, pau-brasil oder Brazilwood |  |
 |  | Pericopsis elata #17 Afrormosia, Afrikanisches Teak |  |
 |  | Platymiscium parviflorum #4 Macacauba |  |
 |  | Pterocarpus spp. #17 (betrifft nur die Afrikanischen Populationen) |  |
 |  | Pterocarpus santalinus #7 Rotsandelholzbaum, Padouk, Kaliaturholzbaum, Rotes Sandelholz |  |
 |  | Senna meridionalis |  |
 | Liliaceae (Aloaceae) Liliengewächse |  |  |
-|  | Aloe spp. #4 (Ausgenommen ist *Aloe vera,* wird auch <br>bezeichnet als *Aloe barbadensis* und fertige Produkte von *Aloe ferox*= Kap-Aloe oder Schwedenbitter, verpackt und versandfertig <br>für den Einzelhandel) |  |
+|  | Aloe spp. #4 (Ausgenommen ist *Aloe vera,* wird auch bezeichnet als *Aloe barbadensis* und fertige Produkte, verpackt und versandfertig für den Einzelhandel von *Aloe ferox*= Kap-Aloe oder Schwedenbitter) |  |
 | Aloe albida |  |  |
 | Aloe albiflora |  |  |
 | Aloe alfredii |  |  |
 | Aloe bakeri |  |  |
 | Aloe bellatula |  |  |
 | Aloe calcairophila |  |  |
-| Aloe compressa (enthält vars. *paucituberculata, rugosquamosa*und *schistophila*) |  |  |
+| Aloe compressa (enthält vars. *paucituberculata* und *schistophila*) |  |  |
 | Aloe delphinensis |  |  |
 | Aloe descoingsii |  |  |
 | Aloe fragilis |  |  |
-| Aloe haworthioides (enthält var. *aurantiaca*) |  |  |
+| Aloe haworthioides (enthält var. aurantiaca) |  |  |
 | Aloe helenae |  |  |
-| Aloe laeta (enthält var. *maniaensis*) |  |  |
+| Aloe laeta (enthält var. maniaensis) |  |  |
 | Aloe parallelifolia |  |  |
 | Aloe parvula |  |  |
-| Aloe pillansii |  |  |
 | Aloe polyphylla |  |  |
 | Aloe rauhii |  |  |
-| Aloe suzannae |  |  |
+| Aloe rugosqamosa |  |  |
 | Aloe versicolor |  |  |
 | Aloe vossii |  |  |
+| Aloestrela suzannae |  |  |
+|  | Aloiampelos spp. #4 |  |
+|  | Aloidendron spp. #4 (ausgenommen die Arten im Anhang I) |  |
+| Aloidendron pillansii |  |  |
+|  | Aristaloe spp. #4 |  |
+|  | Gonialoe spp. #4 |  |
+|  | Kumara spp. #4 |  |
 | Magnoliaceae Magnoliengewächse |  |  |
 |  |  | Magnolia liliifera var. obovata #1 (Nepal) Taungme-Baum |
 | Malvaceae Malvengewächse |  |  |
 |  | Adansonia grandidieri #16 Baobab |  |
 | Meliaceae Mahagonigewächse, Zedrachgewächse |  |  |
-|  | Cedrela spp. #6 [Neotropische Populationen (Mittel- und Südamerika)] Zedern |  |
+|  | Cedrela spp. #6 [Neotropische Populationen (Mittel- und <br>Südamerika)] Zedern |  |
 |  | Khaya spp. #17 (betrifft nur die Afrikanischen Populationen) Afrikanische Mahagoni |  |
 |  | Swietenia humilis #4 Mexikanisches oder Honduras-Mahagoni, Gateado-Mahagonibaum |  |
 |  | Swietenia macrophylla #6 [nur die neotropischen Populationen <br>(Mittel- und Südamerika)] Amerikanischer Mahagonibaum |  |
@@ -2278,22 +2329,23 @@ Für folgende gefährdeten Arten freilebender Tiere und Pflanzen in Anhang II un
 | Oleaceae Ölbaumgewächse |  |  |
 |  |  | Fraxinus mandshurica #5 (Russische Föderation) |
 | Orchidaceae Orchideen |  |  |
-|  | Orchidaceae spp.[^70] #4 enthält u.A. Salep |  |
-| Aerangis ellisii[^71] |  |  |
-| Cattleya jongheana[^72] |  |  |
-| Cattleya lobata[^73] |  |  |
-| Dendrobium cruentum[^74] |  |  |
-| Mexipedium xerophyticum[^75] |  |  |
-| Paphiopedilum spp.[^76] Venus-Schuh |  |  |
-| Peristeria elata[^77] |  |  |
-| Phragmipedium spp.[^78] |  |  |
-| Renanthera imschootiana[^79] |  |  |
+|  | Orchidaceae spp.[^64] #4 enthält u.A. Salep |  |
+| Aerangis ellisii[^65] |  |  |
+| Cattleya jongheana[^66] |  |  |
+| Cattleya lobata[^67] |  |  |
+| Dendrobium cruentum[^68] |  |  |
+| Mexipedium xerophyticum[^69] |  |  |
+| Paphiopedilum spp.[^70] Venus-Schuh |  |  |
+| Peristeria elata[^71] |  |  |
+| Phragmipedium spp.[^72] |  |  |
+| Renanthera imschootiana[^73] |  |  |
 | Orobanchaceae Sommerwurzgewächse |  |  |
 |  | Cistanche deserticola #4 Wüsten-Ginseng |  |
 | Palmae (Arecaceae) Palmen |  |  |
 |  | Beccariophoenix madagascariensis #4 |  |
 |  | Dypsis decaryi #4 Dreieckpalme, Dreikantpalme |  |
 | Dypsis decipiens Trügerische Goldfruchtpalme |  |  |
+| Jubaea chilensis Honigpalme |  |  |
 |  | Lemurophoenix halleuxii |  |
 |  |  | Lodoicea maldivica #13 (Seychellen) Seychellennuss |
 |  | Marojejya darianii |  |
@@ -2316,14 +2368,9 @@ Für folgende gefährdeten Arten freilebender Tiere und Pflanzen in Anhang II un
 |  |  | Pinus koraiensis #5 (Russland) |
 | Podocarpaceae Steineibengewächse |  |  |
 |  |  | Podocarpus neriifolius #1 (Nepal) Oleanderblättrige Steineibe |
-| Podocarpus parlatorei Pinoholzbaum |  |  |
-| Portulacaceae Portulakgewächse |  |  |
-|  | Anacampseros spp. #4 Liebesröschen |  |
-|  | Avonia spp. #4 |  |
-|  | Lewisia serrata #4 |  |
-|  |  | Portulacaria pygmaea (Südafrika) |
+|  | Podocarpus parlatorei[^74] Pinoholzbaum |  |
 | Primulaceae Primelgewächse |  |  |
-|  | Cyclamen[^80] spp. #4 Alpenveilchen, Zyklamen |  |
+|  | Cyclamen[^75] spp. #4 Alpenveilchen, Zyklamen |  |
 | Ranunculaceae Hahnenfussgewächse |  |  |
 |  | Adonis vernalis #2 Frühlings-Adonisröschen |  |
 |  | Hydrastis canadensis #8 Goldsiegelwurzel, Gelbwurzel |  |
@@ -2332,20 +2379,20 @@ Für folgende gefährdeten Arten freilebender Tiere und Pflanzen in Anhang II un
 | Rubiaceae Krappgewächse |  |  |
 | Balmea stormiae Ayuque |  |  |
 | Santalaceae Sandelholzgewächse |  |  |
-|  | Osyris lanceolata #2 (Populationen von Äthiopien, Burundi, Kenia, Ruanda, Uganda und Vereinigte Republik Tansania) |  |
+|  | Osyris lanceolata #2 (Populationen von Äthiopien, Burundi, Kenia, Ruanda, Uganda und Vereinigte Republik <br>Tansania) |  |
 | Sarraceniaceae Schlauchpflanzengewächse |  |  |
-|  | Sarracenia spp. #4 (Ausgenommen die Arten im Anhang I) Schlauchpflanzen |  |
+|  | Sarracenia spp. #4 (Ausgenommen die Arten im Anhang I)<br>Schlauchpflanzen |  |
 | Sarracenia oreophila Gebirgs-Schlauchpflanze |  |  |
 | Sarracenia rubra ssp. alabamensis Alabama-Schlauchpflanze |  |  |
 | Sarracenia rubra ssp. jonesii Jones’ Schlauchpflanze |  |  |
 | Scrophulariaceae Braunwurzgewächse |  |  |
-|  | Picrorhiza kurrooa #2 (Ausgenommen ist *Picrorhiza**<br>scrophulariiflora)* |  |
+|  | Picrorhiza kurrooa #2 (Ausgenommen ist *Picrorhiza**<br>scrophulariiflora*) |  |
 | Stangeriaceae Palmfarne |  |  |
 |  | Bowenia spp. #4 |  |
 | Stangeria eriopus |  |  |
 | Taxaceae Eibengewächse |  |  |
 |  | Taxus chinensis einschliesslich Unterarten #2 Chinesische Eibe (Taxol, Paclitaxel) |  |
-|  | Taxus cuspidata einschliesslich Unterarten[^81] #2 Japanische Eibe (Taxol, Paclitaxel) |  |
+|  | Taxus cuspidata einschliesslich Unterarten[^76] #2 Japanische Eibe (Taxol, Paclitaxel) |  |
 |  | Taxus fuana einschliesslich Unterarten #2 Fu-Eibe (Taxol, Paclitaxel) |  |
 |  | Taxus sumatrana einschliesslich Unterarten #2 Sumatra Eibe (Taxol, Paclitaxel) |  |
 |  | Taxus wallichiana #2 Himalaya-Eibe, Wallichs Eibe (Taxol, Paclitaxel) |  |
@@ -2356,7 +2403,7 @@ Für folgende gefährdeten Arten freilebender Tiere und Pflanzen in Anhang II un
 | Trochodendraceae (Tetracentraceae) |  |  |
 |  |  | Tetracentron sinense #1 (Nepal) Ährenblütiger Scheinjudasbaum |
 | Valerianaceae Baldriangewächse |  |  |
-|  | Nardostachys grandiflora #2 Indische Narde |  |
+|  | Nardostachys jatamansi #2 Indische Narde |  |
 | Vitaceae Weinrebengewächse |  |  |
 |  | Cyphostemma elephantopus |  |
 |  | Cyphostemma laza |  |
@@ -2382,7 +2429,7 @@ Anhang IV
 
 |  |  | Ausfuhrgenehmigung Nr.:……………………. |
 |---|---|---|
-| Ausfuhrland:…………………………………… |  | Gültig bis: (Datum)…………………………….. |
+| *Ausfuhrland:*<br>……………………………………………… |  | *Gültig bis: (Datum)* ………………………………………………… |
 
 Diese Genehmigung wird ausgestellt für: …………………………………………………………..
 
@@ -2392,16 +2439,14 @@ der erklärt, dass ihm die Bestimmungen des Übereinkommens bekannt sind, für d
 
 (Exemplar(e), oder Teil(e) oder Erzeugnis(se) aus Exemplar(en)*
 
-| einer Art nach | Anhang I: ** |
+| einer Art nach | Anhang I: ** Anhang II:** Anhang III des Übereinkommens wie nachstehend näher bezeichnet:** |
 |---|---|
-|  | Anhang II:** |
-|  | Anhang III des Übereinkommens wie nachstehend näher bezeichnet:** |
 
 (in der Gefangenschaft gezüchtet oder angebaut in:…………………………………………)**
 
 Diese(s) Exemplar(e) wird (werden) versandt an:…………………………………………………
 
-| Anschrift: ………………………………………. |  | Land: ……………………………………………….. |
+| Anschrift: ……………………………………………….. |  | Land: ……………………………………………….. |
 |---|---|---|
 | ……………………………………………………… |  |  |
 | ……………………………………………………… |  |  |
@@ -2416,9 +2461,8 @@ Diese(s) Exemplar(e) wird (werden) versandt an:……………………………
 |---|---|---|
 |  |  | Stempel und Unterschrift der Vollzugs-behörde, welche die Ausfuhrgenehmigung ausstellt |
 
-| * | Anzugeben ist die Art des Erzeugnisses |
-|---|---|
-| ** | Nichtzutreffendes streichen |
+| * Anzugeben ist die Art des Erzeugnisses** Nichtzutreffendes streichen |
+|---|
 
 Beschreibung des Exemplars (der Exemplare) oder des Teils (der Teile) oder des Erzeugnisses (der Erzeugnisse) aus Exemplaren einschliesslich etwa angebrachter Kennzeichen:
 
@@ -2426,17 +2470,17 @@ Lebende Exemplare
 
 | Art | Anzahl | Geschlecht | Grösse | Kennzeichnung |
 |---|---|---|---|---|
-| (wissenschaftliche und Vulgär-<br>bezeichnung) |  |  | (oder Umfang) | (falls vorhanden) |
+| (wissenschaftliche und Vulgär-<br>bezeichnung) |  |  | (oder Umfang) | (falls <br>vorhanden) |
 
 Teile oder Erzeugnisse
 
 | Art | Menge | Warenart | Kennzeichnung |
 |---|---|---|---|
-| (wissenschaftliche und Vulgärbezeichnung) |  |  | (falls vorhanden) |
+| (wissenschaftliche und Vulgär-<br>bezeichnung) |  |  | (falls vorhanden) |
 
 Stempel der abfertigenden Stellen
 
-| [tab]a) bei der Ausfuhr | b) bei der Einfuhr[^82] |
+| a) bei der Ausfuhr | b) bei der Einfuhr[^77] |
 |---|---|
 
 Geltungsbereich des Übereinkommens am 16. Oktober 2024
@@ -2530,7 +2574,7 @@ Geltungsbereich des Übereinkommens am 16. Oktober 2024
 | Komoren | 23. November | 1994 B | 21. Februar | 1995 |
 | Kongo (Brazzaville) | 31. Januar | 1983 B | 1. Mai | 1983 |
 | Kongo (Kinshasa) | 20. Juli | 1976 B | 18. Oktober | 1976 |
-| Korea (Süd-)*<sup>©2®**</sup> | 9. Juli | 1993 B | 7. Oktober | 1993 |
+| Korea (Süd-)* | 9. Juli | 1993 B | 7. Oktober | 1993 |
 | Kroatien | 14. März | 2000 B | 12. Juni | 2000 |
 | Kuba* | 20. April | 1990 B | 19. Juli | 1990 |
 | Kuwait* | 12. August | 2002 | 10. November | 2002 |
@@ -2961,75 +3005,70 @@ Geltungsbereich der Änderung des Artikels XXI am 24. April 2017
 [^8]: Exemplare der domestizierten Form, bezeichnet als Bubalus bubalis, sind den Bestimmungen des Übereinkommens nicht unterstellt.
 [^9]: Exemplare der domestizierten Form sind den Bestimmungen des Übereinkommens nicht unterstellt.
 [^10]: Für den Export der Natur entnommener und hauptsächlich für gewerbliche Zwecke gehandelter Exemplare ist eine Nullquote festgelegt worden.
-[^11]: Für den Export der Natur entnommener und hauptsächlich für gewerbliche Zwecke gehandelter Exemplare ist eine Nullquote festgelegt worden.
-[^12]: Einziger Zweck dieser Anmerkung ist es, den internationalen Handel mit Wollhaar von Vicunjas (Vicugna vicugna) und dessen Erzeugnisse nur zu genehmigen, wenn das Haar durch Scheren lebender Vicunjas gewonnen wurde. Der Handel mit Erzeungissen, die aus diesem Wollhaar hergestellt werden, ist nur unter den folgenden Bedingungen zulässig: a) Personen und Unternehmen, die bei der Herstellung von Stoffen und Kleidung Vicuña-Fasern verarbeiten, müssen eine Genehmigung der zuständigen Behörden des Herkunftslandes zur Verwendung des Schriftzuges bzw. der Marke oder des Logos «Vicuña Herkunftsland» einholen. Der Schriftzug bzw. die Marke oder das Logos wurde von den Arealstaaten dieser Art, welche Unterzeichner des Übereinkommens zum Schutz und zur Erhaltung der Vicuñas sind, angenommen. b) Zum Verkauf angebotene Stoffe oder Kleidungsstücke müssen gemäss den folgenden Bestimmungen gekennzeichnet sein: i) Beim internationalen Handel mit Stoffen aus Fasern von lebend geschorenen Vicuñas müssen der Schriftzug bzw. die Marke oder das Logo so angebracht werden, dass das Herkunftsland ersichtlich ist, ungeachtet dessen, ob der Stoff innerhalb oder ausserhalb der Arealstaaten der Art hergestellt wurde. Der Schriftzug bzw. die Marke oder das Logo VICUÑA [HERKUNFTSLAND] müssen die nachstehend beschriebene Form haben: Schriftzug, Marke oder Logo müssen auf der Rückseite des Stoffes angebracht sein. Darüber hinaus muss die Gewebekante des Stoffes mit dem Schriftzug VICUÑA [HERKUNFTSLAND] versehen sein. ii) Beim internationalen Handel mit Kleidungsstücken aus Fasern von lebend geschorenen Vicuñas müssen der Schriftzug bzw. die Marke oder das Logo gemäss Abs b, i) verwendet werden, ungeachtet dessen, ob der Stoff innerhalb oder ausserhalb der Arealstaaten der Art hergestellt wurde. Der Schriftzug bzw. die Marke oder das Logo müssen sich auf dem Etikett des Kleidungsstücks selbst befinden. Werden die Kleidungsstücke ausserhalb des Herkunftslandes hergestellt, muss zusätzlich zum Schriftzug bzw. der Marke oder dem Logo gemäss Abs b, i) auch das Land angegeben werden, in dem das Kleidungsstück hergestellt wurde. c) Beim internationalen Handel mit Kunsthandwerkserzeugnissen aus Fasern von lebend geschorenen Vicuñas, die innerhalb der Arealstaaten der Art hergestellt wurden, müssen der Schriftzug bzw. die Marke oder das Logo VICUÑA [HERKUNFTSLAND] – ARTESANÍA wie folgt verwendet werden: d) Wenn für die Herstellung von Stoffen und Kleidung Fasern von lebend geschorenen Vicuñas aus verschiedenen Herkunftsländern verwendet werden, müssen der Schriftzug bzw. die Marke oder das Logo jedes einzelnen Herkunftslandes der Fasern verwendet werden, wie in Abs. b, i) und ii) beschrieben. e) Alle anderen Muster gelten als Muster von in Anhang I aufgeführten Arten, und der Handel ist entsprechend reguliert.
-[^13]: Ausgenommen sind die Populationen von Pecari tajacu von Mexiko und den USA.
-[^14]: Exemplare der domestizierten Form sind den Bestimmungen des Übereinkommens nicht unterstellt.
-[^15]: Es sind folgende jährlichen Exportquoten für lebende Tiere und Jagdtrophäen festgelegt worden: – Botsuana 5 – Namibia 150 – Simbabwe 50 Der Handel dieser Exemplare unterliegt den Bestimmungen von Artikel III des Übereinkommens.
-[^16]: Für Knochen, Knochenstücke, Knochenprodukte, Krallen, Skelette, Schädel und Zähne, die aus der Natur entnommen wurden und dem Zwecke gewerblichen Handels dienen, ist eine jährliche Nullquote festgelegt worden. Jährliche Nullquoten für Knochen, Knochenstücke, Knochenprodukte, Krallen, Skelette, Schädel und Zähne zu Zwecken gewerblichen Handels, welche aus Aufzuchten in Gefangenschaft in Südafrika stammen, werden festgelegt und dem CITES Sekretariat jährlich kommuniziert.
-[^17]: Für den Export der Natur entnommener und hauptsächlich für gewerbliche Zwecke gehandelter Exemplare aus dem Schwarzen Meer der Art Tursiops truncatus ist eine Nullquote festgelegt worden.
-[^18]: Es wurde eine jährliche Nullquote festgelegt. Alle Exemplare sind als Anhang-I-Exemplare zu betrachten und sind den entsprechenden Bestimmungen zu unterstellen.
-[^19]: Exemplare der domestizierten Form, bezeichnet als Equus asinus, sind den Bestimmungen des Übereinkommens nicht unterstellt.
-[^20]: Betrifft nur den internationalen Handel mit lebenden Tieren an geeignete und akzeptierbare Einrichtungen sowie mit Jagdtrophäen. Alle anderen Exemplare sind als Anhang-I-Exemplare zu betrachten und sind den entsprechenden Bestimmungen zu unterstellen.
-[^21]: Betrifft nur den internationalen Handel mit lebenden Tieren für «in-situ»-Artenschutzprojekte und nur innerhalb des natürlichen und historischen Verbreitungsgebietes von Ceratotherium simum in Afrika.
-[^22]: Für den Export der Natur entnommener und hauptsächlich für gewerbliche Zwecke gehandelter Exemplare der Arten Manis crassicaudata, Manis javanica und Manis pentadactyla ist eine Nullquote festgelegt worden.
-[^23]: Ausschliesslich für die Gewährung des Handels mit: a) Jagdtrophäen für nicht-gewerbliche Zwecke; b) lebenden Tieren nach angemessenen und akzeptierbaren Bestimmungsorten, gemäss Resolution Conf. 11.20 (Rev. CoP17), für Simbabwe und Botsuana und für In-situ-Artenschutzprojekte für Namibia und Südafrika; c) Häuten; d) Haaren; e) Lederprodukten für gewerbliche oder nicht-gewerbliche Zwecke für Botsuana, Namibia und Südafrika und für nicht-gewerbliche Zwecke für Simbabwe; f) individuell markierten und zertifizierten Ekipas, fertig verarbeitet zu Schmuckstücken für nicht-gewerbliche Zwecke fürNamibia, und Elfenbeinschnitzereien für nicht-gewerbliche Zwecke für Simbabwe; g) reregistriertem Rohelfenbein (für Botsuana undNamibia, Südafrika und Simbabwe ganze Stosszähne und Stosszahnteile) unter folgenden Voraussetzungen: i) nur aus registrierten Lagerbeständen in Besitz der jeweiligen Regierung aus dem jeweiligen Land (mit Ausnahme von beschlagnahmtem Elfenbein und von Elfenbein unbekannter Herkunft), ii) nur an Handelspartner, die nach Überprüfung durch das Sekretariat in Abstimmung mit dem Ständigen Ausschuss nachweislich über ausreichende innerstaatliche Rechtsvorschriften und Handelskontrollen verfügen, mit denen sichergestellt wird, dass eingeführtes Elfenbein nicht wieder ausgeführt wird, sowie sämtliche Bestimmungen der Entschliessung Conf.10.10 (Rev.CoP 17) über die heimische Fertigung und den Handel angewandt werden, iii) nicht bevor das Sekretariat die vorgesehenen Einfuhrländer und die registrierten Lagerbestände in Besitz der jeweiligen Regierung überprüft hat, iv) Rohelfenbein gemäss dem an der 12. Vertragsstaatenkonferenz vereinbarten, bedingten Verkauf von registrierten Lagerbeständen in Besitz der jeweiligen Regierung von 20 000 kg (Botsuana), 10 000 kg (Namibia) und 30 000 kg (Südafrika), v) Elfenbein im Besitz der jeweiligen Regierung, zusätzlich zu den an der 12. Vertragsstaatenkonferenz vereinbarten Mengen von Botsuana, Namibia, Südafrika und Simbabwe, welches bis zum 31. Jan. 2007 registriert und vom Sekretariat kontrolliert worden ist, zusammen gehandelt und versandt mit dem Elfenbein gemäss obigem Buchstaben g) iv), vi) der Erlös aus dem Handel wird ausschliesslich verwendet zum Schutz der Elefanten und für Programme zum Schutz und zur Entwicklung der Bevölkerung in Gebieten oder angrenzend an Gebiete, die von Elefanten besiedelt werden, und vii) die zusätzlichen Mengen, festgelegt in obigem Buchstaben g) v.), sollen nur gehandelt werden, nachdem der Ständige Ausschuss übereingekommen ist, dass die oben aufgelisteten Bedingungen erfüllt sind; und h) nach der 14. Vertragsstaatenkonferenz soll kein weiterer Vorschlag für einen bewilligten Handel von Elfenbein von Populationen aus Anhang II eingereicht werden bis neun Jahre nach dem Datum des einmaligen Verkaufs gemäss den Buchstaben g) i.), g) ii.), g) iii.), g) vi.) und g) vii.). Zusätzlich sollen solche weiteren Vorschläge gemäss den Entscheidungen 14.77 und 14.88 behandelt werden. Auf Vorschlag des Sekretariats kann der Ständige Ausschuss beschliessen, den Handel teilweise oder ganz einzustellen, wenn die Aus- oder Einfuhrländer gegen die Vorschriften verstossen oder wenn sich der Handel nachweislich negativ auf die Elefantenpopulationen auswirkt. Alle anderen Exemplare sind als Anhang-I-Exemplare zu betrachten und sind den entsprechenden Bestimmungen zu unterstellen.
-[^24]: Exemplare der domestizierten Form sind den Bestimmungen des Übereinkommens nicht unterstellt.
-[^25]: In Kraft tretend mit einer Verzögerung von 12 Monaten auf 26.11.2023.
-[^26]: In Kraft bleibend bis am 25.11.2023
+[^11]: Für den Export der Natur entnommener und hauptsächlich für gewerbliche Zwecke gehandelter Exemplare ist eine Nullquote festgelegt worden, ausgenommen für Exemplare der Population von Kasachstan unter den folgenden Bedingungen: a) Handel nur mit ganzen Hörnern aus staatlichem Besitz, die aus Kasachstan stammen und gemäss den von Kasachstan entwickelten Kennzeichnungs- und Rückverfolgbarkeitsanforderungen gelagert und gekennzeichnet wurden; b) Vorherige Überprüfung durch das Sekretariat und Kasachstan in Absprache mit dem Ständigen Ausschuss über dessen Vorsitzenden, dass in Kasachstan und bei den Handelspartnern bereits ausreichende Kontrollmechanismen und Rückverfolgbarkeitssysteme vorhanden sind; c) Kasachstan überwacht die erste Lieferung an jeden neuen Handelspartner, um sicherzustellen, dass die Kennzeichnungs- und Rückverfolgbarkeitssysteme vorhanden sind und ordnungsgemäss funktionieren; und d) Begrenzung auf eine Gesamtmenge von 30 Tonnen bis zur CoP21, an welcher das Potenzial für weiteren Handel auf der Grundlage eines überarbeiteten Vorschlags ermittelt und überprüft werden soll. Auf Vorschlag des Sekretariats kann der Ständige Ausschuss beschliessen, diesen Handel teilweise oder vollständig einzustellen, wenn die exportierenden oder importierenden Länder die Vorschriften nicht einhalten oder wenn nachweislich schädliche Auswirkungen des Handels auf die Saiga-Population festgestellt werden.
+[^12]: Ausgenommen sind die Populationen von Pecari tajacu von Mexiko und den USA.
+[^13]: Exemplare der domestizierten Form sind den Bestimmungen des Übereinkommens nicht unterstellt.
+[^14]: Es sind folgende jährlichen Exportquoten für lebende Tiere und Jagdtrophäen festgelegt worden: – Botsuana 5 – Namibia 150 – Simbabwe 50 Der Handel dieser Exemplare unterliegt den Bestimmungen von Artikel III des Übereinkommens.
+[^15]: Für Knochen, Knochenstücke, Knochenprodukte, Krallen, Skelette, Schädel und Zähne, die aus der Natur entnommen wurden und dem Zwecke gewerblichen Handels dienen, ist eine jährliche Nullquote festgelegt worden. Jährliche Nullquoten für Knochen, Knochenstücke, Knochenprodukte, Krallen, Skelette, Schädel und Zähne zu Zwecken gewerblichen Handels, welche aus Aufzuchten in Gefangenschaft in Südafrika stammen, werden festgelegt und dem CITES Sekretariat jährlich kommuniziert.
+[^16]: Für den Export der Natur entnommener und hauptsächlich für gewerbliche Zwecke gehandelter Exemplare aus dem Schwarzen Meer der Art Tursiops truncatus ist eine Nullquote festgelegt worden.
+[^17]: Es wurde eine jährliche Nullquote festgelegt. Alle Exemplare sind als Anhang-I-Exemplare zu betrachten und sind den entsprechenden Bestimmungen zu unterstellen.
+[^18]: Exemplare der domestizierten Form, bezeichnet als Equus asinus, sind den Bestimmungen des Übereinkommens nicht unterstellt.
+[^19]: Betrifft nur den internationalen Handel mit lebenden Tieren an geeignete und akzeptierbare Einrichtungen sowie mit Jagdtrophäen. Alle anderen Exemplare sind als Anhang-I-Exemplare zu betrachten und sind den entsprechenden Bestimmungen zu unterstellen.
+[^20]: Betrifft nur den internationalen Handel mit lebenden Tieren für «in-situ»-Artenschutzprojekte und nur innerhalb des natürlichen und historischen Verbreitungsgebietes von Ceratotherium simum in Afrika.
+[^21]: Für den Export der Natur entnommener und hauptsächlich für gewerbliche Zwecke gehandelter Exemplare der Arten Manis crassicaudata, Manis javanica und Manis pentadactyla ist eine Nullquote festgelegt worden.
+[^22]: A10: Ausschliesslich für die Gewährung des Handels mit: a) Jagdtrophäen für nicht-gewerbliche Zwecke; b) lebenden Tieren nach angemessenen und akzeptierbaren Bestimmungsorten; c) Häuten; d) Haaren; e) Lederprodukten; f) individuell markierten und zertifizierten Ekipas, fertig verarbeitet zu Schmuckstücken für nicht-gewerbliche Zwecke für Namibia, und Elfenbeinschnitzereien für nicht-gewerbliche Zwecke für Simbabwe; g) Der Ständige Ausschuss kann beschliessen, diesen Handel teilweise oder vollständig einzustellen, wenn die exportierenden oder importierenden Länder die Vorschriften nicht einhalten oder wenn nachweislich nachteilige Auswirkungen des Handels auf andere Elefantenpopulationen vorliegen. Alle anderen Exemplare gelten als Exemplare der in Anhang I aufgeführten Arten, und der Handel mit ihnen wird entsprechend geregelt.
+[^23]: Exemplare der domestizierten Form sind den Bestimmungen des Übereinkommens nicht unterstellt.
+[^24]: Für den Export der Natur entnommener und hauptsächlich für gewerbliche Zwecke gehandelter Exemplare ist eine Nullquote festgelegt worden.
+[^25]: Population von Ecuador mit Nullquote so lange bis eine Jahresquote durch das CITES-Sekretariat und die IUCN/SSC Crocodile Specialist Group genehmigt wird.
+[^26]: Für den Export der Natur entnommener und hauptsächlich für gewerbliche Zwecke gehandelter Exemplare ist eine Nullquote festgelegt worden.
 [^27]: Für den Export der Natur entnommener und hauptsächlich für gewerbliche Zwecke gehandelter Exemplare ist eine Nullquote festgelegt worden.
-[^28]: Population von Ecuador mit Nullquote so lange bis eine Jahresquote durch das CITES-Sekretariat und die IUCN/SSC Crocodile Specialist Group genehmigt wird.
+[^28]: Für den Export der Natur entnommener und hauptsächlich für gewerbliche Zwecke gehandelter Exemplare ist eine Nullquote festgelegt worden.
 [^29]: Für den Export der Natur entnommener und hauptsächlich für gewerbliche Zwecke gehandelter Exemplare ist eine Nullquote festgelegt worden.
 [^30]: Für den Export der Natur entnommener und hauptsächlich für gewerbliche Zwecke gehandelter Exemplare ist eine Nullquote festgelegt worden.
-[^31]: Für den Export der Natur entnommener und hauptsächlich für gewerbliche Zwecke gehandelter Exemplare ist eine Nullquote festgelegt worden.
+[^31]: Für den Export der Natur entnommener Exemplare von Abronia aurita, A. gaiophantasma, A. montecristoi, A. salvadoriensis und A. vasconcelosii ist eine Nullquote festgelegt worden.
 [^32]: Für den Export der Natur entnommener und hauptsächlich für gewerbliche Zwecke gehandelter Exemplare ist eine Nullquote festgelegt worden.
 [^33]: Für den Export der Natur entnommener und hauptsächlich für gewerbliche Zwecke gehandelter Exemplare ist eine Nullquote festgelegt worden.
-[^34]: Für den Export der Natur entnommener Exemplare von Abronia aurita, A. gaiophantasma, A. montecristoi, A. salvadoriensis und A. vasconcelosii ist eine Nullquote festgelegt worden.
-[^35]: Ausgenommen Teile und Erzeugnisse, andere als Eier
-[^36]: Ausgenommen Teile und Erzeugnisse, andere als Eier
-[^37]: Ausgenommen Teile und Erzeugnisse, andere als Eier
-[^38]: Ausgenommen Teile und Erzeugnisse, andere als Eier
-[^39]: Ausgenommen Teile und Erzeugnisse, andere als Eier
-[^40]: Ausgenommen Teile und Erzeugnisse, andere als Eier
-[^41]: Für den Export der Natur entnommener und hauptsächlich für gewerbliche Zwecke gehandelter Exemplare ist eine Nullquote festgelegt worden.
-[^42]: Für den Export der Natur entnommener und hauptsächlich für gewerbliche Zwecke gehandelter Exemplare ist eine Nullquote festgelegt worden.
-[^43]: Für den Export der Natur entnommener und hauptsächlich für gewerbliche Zwecke gehandelter Exemplare ist eine Nullquote festgelegt worden.
-[^44]: Für den Export der Natur entnommener und hauptsächlich für gewerbliche Zwecke gehandelter Exemplare ist eine Nullquote festgelegt worden.
-[^45]: Für den Export der Natur entnommener und hauptsächlich für gewerbliche Zwecke gehandelter Exemplare ist für Cuora aurocapitata, C. flavomarginata, C. mccordi, C. mouhotii, C. pani, C. trifasciata, C. yunnanensis und C. zhoui eine Nullquote festgelegt worden.
+[^34]: Für den Export der Natur entnommener und hauptsächlich für gewerbliche Zwecke gehandelter Exemplare ist eine Nullquote festgelegt worden.
+[^35]: Für den Export der Natur entnommener und hauptsächlich für gewerbliche Zwecke gehandelter Exemplare ist eine Nullquote festgelegt worden.
+[^36]: Für den Export der Natur entnommener und hauptsächlich für gewerbliche Zwecke gehandelter Exemplare ist für Cuora aurocapitata, C. flavomarginata, C. mccordi, C. mouhotii, C. pani, C. trifasciata, C. yunnanensis und C. zhoui eine Nullquote festgelegt worden.
+[^37]: Für den Export der Natur entnommener und hauptsächlich für gewerbliche Zwecke gehandelter Exemplare ist eine Nullquote festgelegt worden.
+[^38]: Für den Export der Natur entnommener und hauptsächlich für gewerbliche Zwecke gehandelter Exemplare ist eine Nullquote festgelegt worden.
+[^39]: Für den Export der Natur entnommener und hauptsächlich für gewerbliche Zwecke gehandelter Exemplare ist eine Nullquote festgelegt worden.
+[^40]: Für den Export der Natur entnommener und hauptsächlich für gewerbliche Zwecke gehandelter Exemplare der Art Geochelone sulcata ist eine Nullquote festgelegt worden.
+[^41]: Für den Export der Natur entnommener Exemplare von Agalychnis lemur ist eine Nullquote festgelegt worden.
+[^42]: In Kraft tretend mit einer Verzögerung von 18 Monaten auf den 5. Juni 2027.
+[^43]: In Kraft tretend mit einer Verzögerung von 18 Monaten auf den 5. Juni 2027.
+[^44]: In Kraft tretend mit einer Verzögerung von 18 Monaten auf den 5. Juni 2027.
+[^45]: In Kraft tretend mit einer Verzögerung von 18 Monaten auf den 5. Juni 2027.
 [^46]: Für den Export der Natur entnommener und hauptsächlich für gewerbliche Zwecke gehandelter Exemplare ist eine Nullquote festgelegt worden.
-[^47]: Für den Export der Natur entnommener und hauptsächlich für gewerbliche Zwecke gehandelter Exemplare ist eine Nullquote festgelegt worden.
-[^48]: Für den Export der Natur entnommener und hauptsächlich für gewerbliche Zwecke gehandelter Exemplare ist eine Nullquote festgelegt worden.
-[^49]: Für den Export der Natur entnommener und hauptsächlich für gewerbliche Zwecke gehandelter Exemplare der Art Geochelone sulcata ist eine Nullquote festgelegt worden.
-[^50]: Für den Export der Natur entnommener Exemplare von Agalychnis lemur ist eine Nullquote festgelegt worden.
-[^51]: Ausgenommen Teile und Erzeugnisse, andere als Eier
+[^47]: In Kraft tretend mit einer Verzögerung von 18 Monaten auf den 5. Juni 2027.
+[^48]: In Kraft tretend mit einer Verzögerung von 18 Monaten auf den 5. Juni 2027.
+[^49]: In Kraft tretend mit einer Verzögerung von 18 Monaten auf den 5. Juni 2027.
+[^50]: Für den Export der Natur entnommener und hauptsächlich für gewerbliche Zwecke gehandelter Exemplare ist eine Nullquote festgelegt worden.
+[^51]: In Kraft tretend mit einer Verzögerung von 18 Monaten auf den 5. Juni 2027.
 [^52]: Für den Export der Natur entnommener und hauptsächlich für gewerbliche Zwecke gehandelter Exemplare ist eine Nullquote festgelegt worden.
-[^53]: In Kraft tretend mit einer Verzögerung von 12 Monaten auf 26.11.2023.
-[^54]: In Kraft bleibend bis am 25.11.2023
-[^55]: In Kraft bleibend bis am 25.11.2023
-[^56]: Für den Export der Natur entnommener und hauptsächlich für gewerbliche Zwecke gehandelter Exemplare ist eine Nullquote festgelegt worden.
-[^57]: In Kraft tretend mit einer Verzögerung von 18 Monaten auf 26.05.2024.
-[^58]: Beinhaltet nur die Art Heliopora coerulea. Fossiles Material unterliegt nicht den CITES-Bestimmungen.
+[^53]: In Kraft tretend mit einer Verzögerung von 18 Monaten auf den 5. Juni 2027.
+[^54]: Für den Export der Natur entnommener und hauptsächlich für gewerbliche Zwecke gehandelter Exemplare ist eine Nullquote festgelegt worden.
+[^55]: In Kraft tretend mit einer Verzögerung von 18 Monaten auf den 5. Juni 2027.
+[^56]: Beinhaltet nur die Art Heliopora coerulea. Fossiles Material unterliegt nicht den CITES-Bestimmungen.
+[^57]: Fossiles Material unterliegt nicht den CITES-Bestimmungen.
+[^58]: Fossiles Material unterliegt nicht den CITES-Bestimmungen.
 [^59]: Fossiles Material unterliegt nicht den CITES-Bestimmungen.
 [^60]: Fossiles Material unterliegt nicht den CITES-Bestimmungen.
-[^61]: Fossiles Material unterliegt nicht den CITES-Bestimmungen.
-[^62]: Fossiles Material unterliegt nicht den CITES-Bestimmungen.
-[^63]: In Kraft tretend mit einer Verzögerung von 24 Monaten auf 26.11.2024.
-[^64]: In Kraft tretend mit einer Verzögerung von 24 Monaten auf 26.11.2024.
-[^65]: In Kraft tretend mit einer Verzögerung von 24 Monaten auf 26.11.2024.
-[^66]: Künstlich vermehrte Exemplare der folgenden Hybriden und/oder Kulturvariatäten unterliegen nicht den Bestimmungen des Abkommens: – Hatiora x graeseri; – Schlumbergera x buckleyi; – Schlumbergera russelliana x Schlumbergera truncata; – Schlumbergera orssichiana x Schlumbergera truncata; – Schlumbergera opuntioides x Schlumbergera truncata; – Schlumbergera truncata (Kulturvarietäten); – Cactaceae spp. Farbmutanten, gepfropft auf folgende Unterlagen: Harrisia «Jusbertii», Hylocerus trigonus oder Hylocerus undatus; – Opuntia microdasys (Kulturvarietäten).
-[^67]: Künstlich vermehrte Exemplare der folgenden Hybriden, Kulturvarietäten und Mutanten sind von den Bestimmungen des Übereinkommens ausgenommen: – Kulturvarietäten von Euphorbia trigona; – Kristaten (Kammformen) und Farbmutanten von Euphorbia lactea, die auf künstlich vermehrte Unterlagen von E. neriifolia gepfropft sind; – Kulturvarietäten von Euphorbia «Milii» (einschliesslich E. x lomi = E. milii x E. lophogona), welche in Sendungen mit mindestens 100 Exemplaren befördert werden und ohne Weiteres als künstlich vermehrt erkennbar sind.
-[^68]: In Kraft bleibend bis am 25.11.2024.
-[^69]: In Kraft tretend mit einer Verzögerung von 24 Monaten auf 26.11.2024.
-[^70]: Künstlich vermehrte Hybriden der folgenden Gattungen unterstehen nicht den Bestimmungen des Übereinkommens, wenn die Bedingungen unter a) und b) erfüllt sind: Cymbidium, Dendrobium, Phalaenopsis und Vanda: a) Die Exemplare sind ohne Weiteres erkennbar als künstlich vermehrt und zeigen keinerlei Anzeichen, dass sie der Natur entnommen sein könnten, wie z.B. mechanische Beschädigungen oder starke Dehydrierung, die durch Naturentnahme verursacht sein können, unregelmässigen Wuchs sowie heterogene Grösse und Gestalt innerhalb eines Taxons in einer Sendung, Blätter mit Algenbewuchs oder anderen epiphyllen Organismen, oder Schädigung durch Insekten oder andere Schadorganismen; und b) i) wenn die Exemplare in nicht blühendem Zustand transportiert werden, muss die Sendung aus mindestens 20 Exemplaren pro Hybride bestehen, welche getrennt in individuellen Behältern (wie z.B. Kartons, Kisten, Holzverschläge oder einzelne Tablare von CC-Containern) abgepackt sind; die Pflanzen in jedem Behälter müssen in hohem Mass einheitlich und gesund sein; und die Sendung muss von Dokumenten, wie z.B. einer Handelsrechnung, begleitet sein, in welchen klar die Anzahl Pflanzen von jeder Hybride genannt wird, oder ii) wenn die Exemplare in blühendem Zustand transportiert werden, mit mindestens einer voll geöffneten Blüte pro Exemplar, ist keine Mindestmenge pro Hybride erforderlich, aber die Exemplare müssen fertig verarbeitet sein für den Detailhandel, z.B. mit bedruckten Etiketten versehen oder in bedruckte Verpackungen abgepackt, welche den Namen der Hybride und das Land der Endverarbeitung angeben. Diese Angaben müssen gut sichtbar sein und eine einfache Überprüfung erlauben. Pflanzen, welche diese Bedingungen nicht klar erfüllen, müssen von gültigen CITES-Dokumenten begleitet sein.
+[^61]: Künstlich vermehrte Exemplare der folgenden Hybriden und/oder Kulturvariatäten unterliegen nicht den Bestimmungen des Abkommens: – Hatiora x graeseri; – Schlumbergera x buckleyi; – Schlumbergera russelliana x Schlumbergera truncata; – Schlumbergera orssichiana x Schlumbergera truncata; – Schlumbergera opuntioides x Schlumbergera truncata; – Schlumbergera truncata (Kulturvarietäten); – Cactaceae spp. Farbmutanten, gepfropft auf folgende Unterlagen: Harrisia «Jusbertii», Hylocerus trigonus oder Hylocerus undatus; – Opuntia microdasys (Kulturvarietäten).
+[^62]: Künstlich vermehrte Exemplare der folgenden Hybriden, Kulturvarietäten und Mutanten sind von den Bestimmungen des Übereinkommens ausgenommen: – Kulturvarietäten von Euphorbia trigona; – Kristaten (Kammformen) und Farbmutanten von Euphorbia lactea, die auf künstlich vermehrte Unterlagen von E. neriifolia gepfropft sind; – Kulturvarietäten von Euphorbia «Milii» (einschliesslich E. x lomi = E. milii x E. lophogona), welche in Sendungen mit mindestens 100 Exemplaren befördert werden und ohne Weiteres als künstlich vermehrt erkennbar sind.
+[^63]: Für den Export der Natur entnommener und hauptsächlich für gewerbliche Zwecke gehandelter Exemplare ist eine Nullquote festgelegt worden.
+[^64]: Künstlich vermehrte Hybriden der folgenden Gattungen unterstehen nicht den Bestimmungen des Übereinkommens, wenn die Bedingungen unter a) und b) erfüllt sind: Cymbidium, Dendrobium, Phalaenopsis und Vanda: a) die Exemplare sind ohne Weiteres erkennbar als künstlich vermehrt und zeigen keinerlei Anzeichen, dass sie der Natur entnommen sein könnten, wie z.B. mechanische Beschädigungen oder starke Dehydrierung, die durch Naturentnahme verursacht sein können, unregelmässigen Wuchs sowie heterogene Grösse und Gestalt innerhalb eines Taxons in einer Sendung, Blätter mit Algenbewuchs oder anderen epiphyllen Organismen, oder Schädigung durch Insekten oder andere Schadorganismen; und b) i) wenn die Exemplare in nicht blühendem Zustand transportiert werden, muss die Sendung aus mindestens 20 Exemplaren pro Hybride bestehen, welche getrennt in individuellen Behältern (wie z.B. Kartons, Kisten, Holzverschläge oder einzelne Tablare von CC-Containern) abgepackt sind; die Pflanzen in jedem Behälter müssen in hohem Mass einheitlich und gesund sein; und die Sendung muss von Dokumenten, wie z.B. einer Handelsrechnung, begleitet sein, in welchen klar die Anzahl Pflanzen von jeder Hybride genannt wird, oder ii) wenn die Exemplare in blühendem Zustand transportiert werden, mit mindestens einer voll geöffneten Blüte pro Exemplar, ist keine Mindestmenge pro Hybride erforderlich, aber die Exemplare müssen fertig verarbeitet sein für den Detailhandel, z.B. mit bedruckten Etiketten versehen oder in bedruckte Verpackungen abgepackt, welche den Namen der Hybride und das Land der Endverarbeitung angeben. Diese Angaben müssen gut sichtbar sein und eine einfache Überprüfung erlauben. Pflanzen, welche diese Bedingungen nicht klar erfüllen, müssen von gültigen CITES-Dokumenten begleitet sein.
+[^65]: In-vitro Sämlings- oder Zellkulturen, die in sterilen Behältern befördert werden, sind den Bestimmungen des Übereinkommens nicht unterstellt, nur wenn die Exemplare der von der Vertragsstaatenkonferenz vereinbaren Definition von «künstlich vermehrt» entsprechen.
+[^66]: In-vitro Sämlings- oder Zellkulturen, die in sterilen Behältern befördert werden, sind den Bestimmungen des Übereinkommens nicht unterstellt, nur wenn die Exemplare der von der Vertragsstaatenkonferenz vereinbaren Definition von «künstlich vermehrt» entsprechen.
+[^67]: In-vitro Sämlings- oder Zellkulturen, die in sterilen Behältern befördert werden, sind den Bestimmungen des Übereinkommens nicht unterstellt, nur wenn die Exemplare der von der Vertragsstaatenkonferenz vereinbaren Definition von «künstlich vermehrt» entsprechen.
+[^68]: In-vitro Sämlings- oder Zellkulturen, die in sterilen Behältern befördert werden, sind den Bestimmungen des Übereinkommens nicht unterstellt, nur wenn die Exemplare der von der Vertragsstaatenkonferenz vereinbaren Definition von «künstlich vermehrt» entsprechen.
+[^69]: In-vitro Sämlings- oder Zellkulturen, die in sterilen Behältern befördert werden, sind den Bestimmungen des Übereinkommens nicht unterstellt, nur wenn die Exemplare der von der Vertragsstaatenkonferenz vereinbaren Definition von «künstlich vermehrt» entsprechen.
+[^70]: In-vitro Sämlings- oder Zellkulturen, die in sterilen Behältern befördert werden, sind den Bestimmungen des Übereinkommens nicht unterstellt, nur wenn die Exemplare der von der Vertragsstaatenkonferenz vereinbaren Definition von «künstlich vermehrt» entsprechen.
 [^71]: In-vitro Sämlings- oder Zellkulturen, die in sterilen Behältern befördert werden, sind den Bestimmungen des Übereinkommens nicht unterstellt, nur wenn die Exemplare der von der Vertragsstaatenkonferenz vereinbaren Definition von «künstlich vermehrt» entsprechen.
 [^72]: In-vitro Sämlings- oder Zellkulturen, die in sterilen Behältern befördert werden, sind den Bestimmungen des Übereinkommens nicht unterstellt, nur wenn die Exemplare der von der Vertragsstaatenkonferenz vereinbaren Definition von «künstlich vermehrt» entsprechen.
 [^73]: In-vitro Sämlings- oder Zellkulturen, die in sterilen Behältern befördert werden, sind den Bestimmungen des Übereinkommens nicht unterstellt, nur wenn die Exemplare der von der Vertragsstaatenkonferenz vereinbaren Definition von «künstlich vermehrt» entsprechen.
-[^74]: In-vitro Sämlings- oder Zellkulturen, die in sterilen Behältern befördert werden, sind den Bestimmungen des Übereinkommens nicht unterstellt, nur wenn die Exemplare der von der Vertragsstaatenkonferenz vereinbaren Definition von «künstlich vermehrt» entsprechen.
-[^75]: In-vitro Sämlings- oder Zellkulturen, die in sterilen Behältern befördert werden, sind den Bestimmungen des Übereinkommens nicht unterstellt, nur wenn die Exemplare der von der Vertragsstaatenkonferenz vereinbaren Definition von «künstlich vermehrt» entsprechen.
-[^76]: In-vitro Sämlings- oder Zellkulturen, die in sterilen Behältern befördert werden, sind den Bestimmungen des Übereinkommens nicht unterstellt, nur wenn die Exemplare der von der Vertragsstaatenkonferenz vereinbaren Definition von «künstlich vermehrt» entsprechen.
-[^77]: In-vitro Sämlings- oder Zellkulturen, die in sterilen Behältern befördert werden, sind den Bestimmungen des Übereinkommens nicht unterstellt, nur wenn die Exemplare der von der Vertragsstaatenkonferenz vereinbaren Definition von «künstlich vermehrt» entsprechen.
-[^78]: In-vitro Sämlings- oder Zellkulturen, die in sterilen Behältern befördert werden, sind den Bestimmungen des Übereinkommens nicht unterstellt, nur wenn die Exemplare der von der Vertragsstaatenkonferenz vereinbaren Definition von «künstlich vermehrt» entsprechen.
-[^79]: In-vitro Sämlings- oder Zellkulturen, die in sterilen Behältern befördert werden, sind den Bestimmungen des Übereinkommens nicht unterstellt, nur wenn die Exemplare der von der Vertragsstaatenkonferenz vereinbaren Definition von «künstlich vermehrt» entsprechen.
-[^80]: Künstlich vermehrte Exemplare von Kultivaren von Cyclamen persicum unterstehen nicht den Bestimmungen des Übereinkommens. Diese Ausnahmebestimmung gilt jedoch nicht für Exemplare, welche als ruhende Knollen befördert werden.
-[^81]: Künstlich vermehrte, lebende Exemplare von Hybriden und Kultivaren von Taxus cuspidata (z.B. Taxus x media) in Töpfen oder anderen kleinen Gefässen unterstehen nicht den Bestimmungen des Übereinkommens, wenn die Sendung von einer Etikette oder einem Dokument begleitet ist, wo der Name der Hybride(n) oder des Kultivars/der Kultivare angegeben und der Text «künstlich vermehrt» enthalten ist.
-[^82]: Dieser Stempel entwertet diese Genehmigung für den weiteren Handel; diese Genehmigung ist der Vollzugsbehörde auszuhändigen.
+[^74]: Für den Export der Natur entnommener und hauptsächlich für gewerbliche Zwecke gehandelter Exemplare ist eine Nullquote festgelegt worden.
+[^75]: Künstlich vermehrte Exemplare von Kultivaren von Cyclamen persicum unterstehen nicht den Bestimmungen des Übereinkommens. Diese Ausnahmebestimmung gilt jedoch nicht für Exemplare, welche als ruhende Knollen befördert werden.
+[^76]: Künstlich vermehrte, lebende Exemplare von Hybriden und Kultivaren von Taxus cuspidata (z.B. Taxus x media) in Töpfen oder anderen kleinen Gefässen unterstehen nicht den Bestimmungen des Übereinkommens, wenn die Sendung von einer Etikette oder einem Dokument begleitet ist, wo der Name der Hybride(n) oder des Kultivars/der Kultivare angegeben und der Text «künstlich vermehrt» enthalten ist.
+[^77]: Dieser Stempel entwertet diese Genehmigung für den weiteren Handel; diese Genehmigung ist der Vollzugsbehörde auszuhändigen.
