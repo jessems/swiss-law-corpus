@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "736"
 title: "Planungs- und Bauverordnung"
 lang: "de"
-version: "2025-06-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/736/versions/4476/show_as_json"
+version: "2026-05-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/736/versions/4732/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11374"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Planungs- und Bauverordnung
 
 (PBV)
 
-vom 29.10.2013 (Stand 01.06.2025)
+vom 29.10.2013 (Stand 01.05.2026)
 
 Der Regierungsrat des Kantons Luzern,
 
@@ -33,9 +33,9 @@ beschliesst:
 
 <sup>1</sup> Die Richt- und Nutzungspläne (bestehend aus Plan und Vorschriften) sind der Dienststelle Raum und Wirtschaft zur Vorprüfung, beim Beginn der öffentlichen Auflage, zur Genehmigung und nach ihrer Bereinigung gemäss den Anordnungen und Korrekturen im Entscheid des Regierungsrates in elektronischer Form als Datei einzureichen. Die Richtplantexte und die Vorschriften sind so aufzubereiten, dass die Verbindung und Verlinkung der Textinhalte mit den Plandaten gewährleistet ist. Die Dienststelle Raum und Wirtschaft legt die Modalitäten sowie die zu nutzenden Datenmodelle, Transferformate und Standards fest. \*
 
-<sup>1<sup>bis</sup></sup> Genehmigte Richt- und Zonenpläne sind in elektronischer Form gemäss Absatz 1 rechtsverbindlich. Wenn Differenzen zwischen den bisher in Papierform genehmigten Plänen und den Plänen in elektronischer Form festgestellt werden, kann die Dienststelle Raum und Wirtschaft von Amtes wegen oder auf Gesuch der Gemeinde eine Berichtigung vornehmen. Im Streitfall erlässt die Dienststelle Raum und Wirtschaft eine anfechtbare Verfügung. \*
+<sup>1<sup>bis</sup></sup> Genehmigte Zonenpläne sind in elektronischer Form gemäss Absatz 1 rechtsverbindlich. Wenn Differenzen zwischen den bisher in Papierform genehmigten Plänen und den Plänen in elektronischer Form festgestellt werden, kann die Dienststelle Raum und Wirtschaft von Amtes wegen oder auf Gesuch der Gemeinde eine Berichtigung vornehmen. Im Streitfall erlässt die Dienststelle Raum und Wirtschaft eine anfechtbare Verfügung. \*
 
-<sup>1<sup>ter</sup></sup> Genehmigte Bebauungs- und Gestaltungspläne sind der Dienststelle Raum und Wirtschaft nach ihrer Bereinigung gemäss den Anordnungen und Korrekturen im Entscheid des Regierungsrates zusätzlich in Papierform einzureichen. Diese legt in Richtlinien die Modalitäten fest. \*
+<sup>1<sup>ter</sup></sup> Genehmigte Richt- und Sondernutzungspläne sind in Papierform verbindlich. Sie sind der Dienststelle Raum und Wirtschaft nach ihrer Bereinigung gemäss den Anordnungen und Korrekturen im Entscheid des Regierungsrates einzureichen. Die Dienststelle Raum und Wirtschaft legt in Richtlinien die Modalitäten fest. \*
 
 <sup>2</sup> Werden Richt- und Nutzungspläne oder Bau- und Zonenreglemente geändert, gelten die Absätze 1, 1<sup>bis</sup> und 1<sup>ter</sup> sinngemäss. \*
 
@@ -206,9 +206,11 @@ beschliesst:
 
 <sup>1</sup> Die Gemeinde kann im Bau- und Zonenreglement oder im Bebauungsplan für folgende Bauten eine zusätzliche, nur für diese Bauten verwendbare Überbauungsziffer festlegen: \*
 
-- a. \* Bauten mit einer geringeren als der zulässigen Gesamthöhe,
+- a. \* Bauten mit einer geringeren als der zulässigen Gesamthöhe (Nebenbauten),
 - b. \* Kleinbauten und Anbauten,
 - c. \* Unterniveaubauten.
+
+<sup>2</sup> Bei Anbauten ist eine bauliche Selbständigkeit durch eine Abtrennung von der Hauptbaute mit einer Innenwand erforderlich, nicht dagegen bei Nebenbauten und Unterniveaubauten. \*
 
 ###### § 13a \* Einstellhallen[^10]
 
@@ -1027,7 +1029,9 @@ G 2013 523
 | § 1 Abs. 1 | 18.10.2022 | 01.01.2023 | geändert | G 2022-060 |
 | § 1 Abs. 1<sup>bis</sup> | 18.10.2022 | 01.01.2023 | eingefügt | G 2022-060 |
 | § 1 Abs. 1<sup>bis</sup> | 15.04.2025 | 01.06.2025 | geändert | G 2025-042 |
+| § 1 Abs. 1<sup>bis</sup> | 31.03.2026 | 01.05.2026 | geändert | G 2026-015 |
 | § 1 Abs. 1<sup>ter</sup> | 15.04.2025 | 01.06.2025 | eingefügt | G 2025-042 |
+| § 1 Abs. 1<sup>ter</sup> | 31.03.2026 | 01.05.2026 | geändert | G 2026-015 |
 | § 1 Abs. 2 | 18.10.2022 | 01.01.2023 | geändert | G 2022-060 |
 | § 1 Abs. 2 | 15.04.2025 | 01.06.2025 | geändert | G 2025-042 |
 | § 3 Abs. 1 | 18.10.2022 | 01.01.2023 | geändert | G 2022-060 |
@@ -1058,8 +1062,10 @@ G 2013 523
 | § 13 | 28.06.2016 | 01.08.2016 | Titel geändert | G 2016 120 |
 | § 13 Abs. 1 | 28.06.2016 | 01.08.2016 | geändert | G 2016 120 |
 | § 13 Abs. 1, a. | 28.06.2016 | 01.08.2016 | eingefügt | G 2016 120 |
+| § 13 Abs. 1, a. | 31.03.2026 | 01.05.2026 | geändert | G 2026-015 |
 | § 13 Abs. 1, b. | 28.06.2016 | 01.08.2016 | eingefügt | G 2016 120 |
 | § 13 Abs. 1, c. | 28.06.2016 | 01.08.2016 | eingefügt | G 2016 120 |
+| § 13 Abs. 2 | 31.03.2026 | 01.05.2026 | eingefügt | G 2026-015 |
 | § 13a | 28.06.2016 | 01.08.2016 | eingefügt | G 2016 120 |
 | § 14 Abs. 1, a., 1. | 25.09.2018 | 01.01.2019 | geändert | G 2018-056 |
 | § 14 Abs. 1, b., 1. | 25.09.2018 | 01.01.2019 | geändert | G 2018-056 |
@@ -1260,6 +1266,10 @@ G 2013 523
 | 15.04.2025 | 01.06.2025 | § 57 Abs. 3 | aufgehoben | G 2025-042 |
 | 15.04.2025 | 01.06.2025 | § 68 Abs. 3, b., 2. | geändert | G 2025-042 |
 | 15.04.2025 | 01.06.2025 | § 68 Abs. 3<sup>bis</sup> | eingefügt | G 2025-042 |
+| 31.03.2026 | 01.05.2026 | § 1 Abs. 1<sup>bis</sup> | geändert | G 2026-015 |
+| 31.03.2026 | 01.05.2026 | § 1 Abs. 1<sup>ter</sup> | geändert | G 2026-015 |
+| 31.03.2026 | 01.05.2026 | § 13 Abs. 1, a. | geändert | G 2026-015 |
+| 31.03.2026 | 01.05.2026 | § 13 Abs. 2 | eingefügt | G 2026-015 |
 
 [^1]: SR 746.1
 [^2]: SR 746.11
