@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "341.1"
 title: "Gesetz über den Justizvollzug"
 lang: "fr"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/253568/fr"
+version: "2026-05-01"
+source: "https://www.lexfind.ch/tolv/260024/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21616"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Loi
 sur l'exécution judiciaire (LEJ)
-du 23.01.2018 (état au 01.01.2022)
+du 23.01.2018 (état au 01.05.2026)
 
 Le Grand Conseil du canton de Berne,
 en application de l'article 123, alinéa 2 de la Constitution fédérale de la Confédération suisse du 18 avril 1999 (Cst.)1), vu les articles 91, alinéa 3, 372, alinéa
@@ -791,30 +791,13 @@ les dangers graves menaçant des tiers ou l'établissement,
 le recours à la violence,
 les faits médicaux, en cas de mise en danger grave et concrète de la santé.
 
+6. Sécurité et ordre
+6.1 … *
+Art. 28 * …
+
 341.1
 
 16
-
-6. Sécurité et ordre
-6.1 Détention pour des motifs de sécurité relevant du droit de
-l'exécution des peines et mesures
-Art. 28
-1
-Avant ou pendant l'engagement d'une procédure de décision judiciaire ultérieure indépendante en vertu du CPP, l'autorité d'exécution peut placer une
-personne en détention pour des motifs de sécurité, si la protection de la collectivité ne peut être assurée par d'autres moyens.
-2
-
-Elle demande au tribunal des mesures de contrainte, au plus tard dans les 48
-heures qui suivent le placement, de maintenir la personne en détention pour
-des motifs de sécurité.
-3
-
-Les dispositions du CPP s'appliquent à la procédure par analogie.
-
-4
-
-La détention pour des motifs de sécurité relevant de l'exécution des peines et
-mesures est exécutée selon les mêmes règles que les peines privatives de liberté et les mesures privatives de liberté de droit pénal.23)
 
 6.2 Mesures de sûreté
 Art. 29 Généralités
@@ -836,22 +819,11 @@ b
 c
 d
 
-23)
-
 le prélèvement d'empreintes digitales,
 la prise de photographies,
 la prise de mensurations,
 le recensement de caractéristiques physiques.
-
-Rectifié par la Commission de rédaction le 19 octobre 2018 en application de l’article 25 de la loi
-sur les publications officielles.
-
-17
-
-341.1
-
 2
-
 Les documents résultant de ces mesures doivent être détruits au plus tard
 cinq ans après la libération définitive.
 Art. 31 Fouilles, inspections et contrôles
@@ -868,6 +840,11 @@ d'un instrument.
 En cas de soupçon d'abus de stupéfiants ou d'alcool, elle peut faire procéder
 à des prélèvements d'urine, à des contrôles de l'haleine, à des prélèvements
 de sang, à des analyses de cheveux et à d'autres contrôles assimilés.
+
+17
+
+341.1
+
 Art. 32 Surveillance visuelle et enregistrement de données
 1
 Les établissements d'exécution et les véhicules du service compétent de la
@@ -897,11 +874,6 @@ d'exécution.
 3
 La surveillance visuelle et l'enregistrement de données au moyen d'instruments techniques doivent être signalés de manière bien visible et, dans les cas
 visés à l'alinéa 2, lettre c, annoncés préalablement aux personnes concernées.
-
-341.1
-
-18
-
 4
 
 Les données enregistrées ne peuvent être exploitées qu'en cas de soupçon
@@ -924,6 +896,11 @@ Art. 34 Fouille et exclusion de visiteurs et visiteuses
 1
 Pour des raisons d'ordre et de sûreté dans l'établissement d'exécution, les visites peuvent être subordonnées à l'obligation pour le visiteur ou la visiteuse de
 subir une fouille. L'article 31, alinéa 1 s'applique par analogie.
+
+341.1
+
+18
+
 2
 
 La direction de l'établissement d'exécution peut interdire les visites aux personnes qui enfreignent les prescriptions s'appliquant aux visites ou qui compromettent d'une autre manière l'ordre et la sûreté de l'établissement. La durée de
@@ -944,28 +921,23 @@ s'évade ou un risque qu'elle commette des actes de violence sur des tiers, sur
 elle-même ou sur des objets.
 2
 
-a
-b
-
 Peuvent en particulier être ordonnés à titre de mesure de sûreté particulière
+
+a
+
 la consignation de la personne dans sa cellule, dans une cellule vide ou
 dans une cellule de sûreté équipée à cet effet pour une durée maximale
 de 14 jours;
+b
 la confiscation de pièces du mobilier, d'objets d'usage courant ou de vêtements dont il est à craindre qu'ils soient utilisés abusivement;
-
-19
-
-341.1
-
 c
-d
-
 le changement de cellule;
+d
 l'emploi de contentions dans le but de protéger la personne détenue.
 3
 L'autorité de placement peut ordonner le transfert dans une section de sûreté
 renforcée pour les motifs visés à l'alinéa 1 ou la détention cellulaire pour les
-motifs mentionnés dans le CP, pour une durée maximale de six mois.24)
+motifs mentionnés dans le CP, pour une durée maximale de six mois.23)
 4
 
 Le transfert dans un autre établissement d'exécution est réservé.
@@ -974,6 +946,15 @@ Le transfert dans un autre établissement d'exécution est réservé.
 
 Les mesures de sûreté particulière ne peuvent durer qu'aussi longtemps
 qu'un motif contraignant les justifie.
+
+23)
+
+Rectifié par la Commission de rédaction le 19 octobre 2018 en application de l’article 25 de la loi
+sur les publications officielles.
+
+19
+
+341.1
 
 6.3 Usage de la contrainte
 6.3.1 Généralités
@@ -1002,15 +983,6 @@ ou les pieds, les autres types de liens et les chiens de service.
 
 Sont admis comme armes les matraques, les bâtons de défense et les substances lacrymogènes.
 
-24)
-
-Rectifié par la Commission de rédaction le 19 octobre 2018 en application de l’article 25 de la loi
-sur les publications officielles.
-
-341.1
-
-20
-
 6.3.2 Mesures médicales de contrainte en particulier
 Art. 38 Mesures de contrainte pour raisons médicales
 1
@@ -1025,6 +997,11 @@ courent un danger grave pour leur santé.
 Les personnes détenues ne sont pas alimentées sous contrainte tant que leur
 capacité de discernement peut être présumée. Leurs directives anticipées
 doivent être respectées.
+
+341.1
+
+20
+
 3
 
 L'alimentation sous contrainte doit être exigible des personnes impliquées et
@@ -1055,33 +1032,33 @@ ordres donnés par la direction ou par le personnel de l'établissement peuvent
 2
 
 a
-
-Sont en particulier considérés comme des infractions disciplinaires
-les évasions ou les actes préparatoires en ce sens,
-
-21
-
-341.1
-
 b
 c
 d
 e
+f
+g
+h
 
+Sont en particulier considérés comme des infractions disciplinaires
+les évasions ou les actes préparatoires en ce sens,
 le refus de travailler et la perturbation du travail,
 les atteintes illicites au patrimoine d'autrui,
 l'insubordination au personnel ou à la direction de l'établissement,
 les insultes, les menaces et les atteintes à l'intégrité corporelle du personnel ou de la direction de l'établissement, des personnes codétenues et
 d'autres personnes,
-f
 la prise de contact avec des personnes codétenues et d'autres personnes
 sans permission,
-g
 les abus du droit de congé, de sortie ou de visite,
-h
 l'introduction, la sortie, l'acquisition, la transmission, la fabrication, la possession et le commerce, par contournement des contrôles, d'objets interdits tels que des armes ou des objets pouvant être assimilés à des armes,
 des documents et de l'argent liquide,
+
+21
+
+341.1
+
 i
+
 l'introduction, la sortie, l'acquisition, la fabrication, la possession, la
 consommation et le commerce d'alcool, de stupéfiants ou d'autres produits aux effets similaires et l'abus de médicaments,
 k
@@ -1102,8 +1079,6 @@ Les sanctions disciplinaires sont
 a
 b
 
-c
-
 l'avertissement écrit,
 en cas de lien de causalité avec l'infraction disciplinaire, la suppression
 temporaire ou la limitation
@@ -1112,14 +1087,9 @@ temporaire ou la limitation
 3. des sorties et des congés, jusqu'à six mois, ou
 4. de la possibilité de disposer des ressources financières, jusqu'à deux
 mois,
+c
 l'amende jusqu'à 200 francs,
-
-341.1
-
-22
-
 d
-
 les arrêts dans la cellule de la personne détenue, dans une cellule vide ou
 dans une cellule de sûreté équipée à cet effet, pour une durée maximale
 de 14 jours.
@@ -1137,6 +1107,11 @@ La sanction disciplinaire est fixée d'après la gravité de la faute, laquelle 
 fonction, en particulier, de la gravité de la violation commise par la personne
 détenue, du comportement passé de cette dernière pendant l'exécution, de sa
 situation personnelle et des effets de la sanction sur sa réinsertion.
+
+341.1
+
+22
+
 2
 
 En cas de récidive, les sanctions disciplinaires peuvent être augmentées jusqu'aux plafonds prévus par la loi.
@@ -1165,11 +1140,6 @@ de la date où celle-ci a été commise.
 2
 
 Le délai de prescription est suspendu tant que la personne détenue est absente de l'établissement d'exécution.
-
-23
-
-341.1
-
 3
 
 L'infraction disciplinaire ne peut plus être poursuivie après un an à compter de
@@ -1186,6 +1156,10 @@ disciplinaires portant sur des infractions dirigées contre le directeur ou la d
 
 La direction de l'établissement d'exécution prononce les sanctions dans tous
 les autres cas.
+
+23
+
+341.1
 
 7. Procédure et protection juridique
 Art. 48 Décision
@@ -1222,11 +1196,6 @@ disciplinaires.
 2
 Le délai est observé lorsque le recours est remis à temps à un office postal
 suisse ou au personnel de l'établissement d'exécution. Le personnel accuse réception par écrit.
-
-341.1
-
-24
-
 Art. 50 Effet suspensif
 1
 Le recours a effet suspensif, à moins que l'autorité de décision ou d'instruction n'en décide autrement pour de justes motifs.
@@ -1242,6 +1211,10 @@ c
 décisions portant sur des mesures de sûreté particulières et sur des sanctions disciplinaires,
 décisions de placement et décisions de transfert,
 décisions de révocation de la semi-détention et de la surveillance électronique au sens du CP.
+
+341.1
+
+24
 
 Art. 51 Procédure de conciliation
 1
@@ -1267,22 +1240,27 @@ Les personnes menacées de devoir exécuter une peine privative de liberté ou
 une mesure de droit pénal prescrite peuvent recourir directement devant la
 Cour suprême dans un délai de 30 jours. La Cour suprême statue sur l'effet
 suspensif du recours.
+3
 
-25
-
-341.1
-
+Le Parquet général dispose des droits de partie dans les procédures de recours formées devant la Cour suprême. *
 Art. 53 Dispositions complémentaires
 1
 Au surplus, la procédure et la protection juridique sont régies par les dispositions de la loi du 23 mai 1989 sur la procédure et la juridiction administratives
-(LPJA)25)
+(LPJA)24)
 
 8. Frais
 8.1 Types de frais
 Art. 54 Frais d'exécution
 1
 Les frais d'exécution sont ceux qui sont en lien direct avec l'exécution judiciaire.
+24)
+
+RSB 155.21
+
+25
 2
+
+341.1
 
 Ils comprennent en particulier les dépenses pour
 
@@ -1317,15 +1295,6 @@ a
 b
 c
 d
-25)
-
-le séjour et les traitements médicaux dans un hôpital ou une clinique,
-les traitements médicaux ambulatoires,
-les traitements médicaux dispensés par des spécialistes externes,
-les médicaments,
-RSB 155.21
-
-341.1
 e
 f
 g
@@ -1335,8 +1304,10 @@ k
 l
 m
 
-26
-
+le séjour et les traitements médicaux dans un hôpital ou une clinique,
+les traitements médicaux ambulatoires,
+les traitements médicaux dispensés par des spécialistes externes,
+les médicaments,
 les moyens médicaux auxiliaires,
 les traitements dentaires,
 les primes d'assurance-maladie, les franchises et la quote-part,
@@ -1345,6 +1316,10 @@ les effets personnels,
 les prestations destinées à la réinsertion, telles que les dépenses professionnelles, les frais de formation à l'extérieur ou les loisirs, et les dépenses effectuées pendant une sortie ou un congé,
 la location et le stockage de meubles,
 les pensions alimentaires, les procédures judiciaires, les dommages-intérêts et les réparations pour tort moral.
+
+341.1
+
+26
 
 8.2 Prise en charge des frais d'exécution pendant les peines privatives
 de liberté et les mesures de droit pénal concernant des adultes
@@ -1373,19 +1348,13 @@ placée par une autorité cantonale bernoise, le canton prend en charge les frai
 d'exécution pour les formes de privation de liberté suivantes et les porte à la
 compensation des charges de l'aide sociale:
 a
-b
 
 mesure institutionnelle de droit pénal concernant des adultes, si le tribunal
 n'a pas prononcé de peine privative de liberté;
+b
 mesure institutionnelle de droit pénal concernant des adultes dépassant la
 durée d'une peine privative de liberté prononcée simultanément par le tribunal;
-
-27
-
-341.1
-
 c
-
 mesure ambulatoire de droit pénal concernant des adultes, si le tribunal
 n'a pas prononcé de peine privative de liberté ou que l'exécution de cette
 dernière a été ajournée;
@@ -1399,6 +1368,10 @@ tiers, procède au recouvrement et porte les sommes encaissées à la compensati
 Les dispositions particulières de la législation sur l'aide sociale relatives aux
 communes bourgeoises, aux corporations et aux sociétés de la commune
 bourgeoise de Berne doivent être prises en compte; les alinéas 1 et 2 s'appliquent par analogie.
+
+27
+
+341.1
 
 8.2.2 Personnes détenues non domiciliées dans le canton de Berne
 Art. 58
@@ -1431,10 +1404,6 @@ Art. 61 Concordat sur la prise en charge des frais
 1
 L'adhésion à un concordat intercantonal sur la prise en charge des frais pendant l'exécution de peines privatives de liberté et de mesures de droit pénal relève de la compétence exclusive du Grand Conseil.
 
-341.1
-
-28
-
 8.3 Prise en charge des frais d'exécution pour d'autres formes de
 privation de liberté
 Art. 62
@@ -1444,6 +1413,11 @@ charge les frais d'exécution pendant la détention provisoire, la détention po
 des motifs de sûreté, les mesures de contrainte relevant du droit des étrangers
 et requérant la privation de liberté, l'arrestation provisoire, la garde et la garde
 prolongée.
+
+341.1
+
+28
+
 2
 
 La prise en charge des frais d'exécution pour les mesures pénales de protection entraînant la privation de liberté et pour la privation de liberté concernant
@@ -1482,10 +1456,6 @@ la personne qui a fourni la prestation concernée prouve qu'elle a entrepris
 des démarches de recouvrement et
 la créance est cédée au canton.
 
-29
-
-341.1
-
 Art. 64 Compensation des charges de l'aide sociale pour les personnes détenues domiciliées dans le canton de Berne
 1
 Le service compétent en matière d'octroi d'aide sociale examine les demandes d'aide matérielle émanant de personnes détenues domiciliées dans le
@@ -1503,6 +1473,10 @@ Le service compétent porte les prestations d'aide matérielle et les remboursem
 Les dispositions particulières de la législation sur l'aide sociale relatives aux
 communes bourgeoises, aux corporations et aux sociétés de la commune
 bourgeoise de Berne doivent être prises en compte.
+
+29
+
+341.1
 
 9. Dispositions d'exécution
 Art. 65
@@ -1530,29 +1504,19 @@ Art. 66 Modification d'actes législatifs
 Les actes législatifs suivants sont modifiés:
 1.
 2.
-
-26)
-27)
-
-loi du 20 janvier 2009 portant introduction de la loi fédérale sur l'asile et de
-la loi fédérale sur les étrangers (LiLFAE)26),
-loi du 20 juin 1995 sur l'organisation du Conseil-exécutif et de l'administration (loi d'organisation, LOCA)27),
-RSB 122.20
-RSB 152.01
-
-341.1
 3.
 4.
 5.
 
-30
-
+loi du 20 janvier 2009 portant introduction de la loi fédérale sur l'asile et de
+la loi fédérale sur les étrangers (LiLFAE)25),
+loi du 20 juin 1995 sur l'organisation du Conseil-exécutif et de l'administration (loi d'organisation, LOCA)26),
 loi du 11 juin 2009 portant introduction du code de procédure civile, du
 code de procédure pénale et de la loi sur la procédure pénale applicable
-aux mineurs (LiCPM)28),
+aux mineurs (LiCPM)27),
 loi du 16 juin 2011 sur les mesures restreignant la liberté des mineurs
-dans le cadre de l'exécution des peines et mesures et de l'aide à la jeunesse (LMMin)29),
-loi du 2 décembre 1984 sur la santé publique (LSP)30).
+dans le cadre de l'exécution des peines et mesures et de l'aide à la jeunesse (LMMin)28),
+loi du 2 décembre 1984 sur la santé publique (LSP)29).
 
 Art. 67 Abrogation d'un acte législatif
 1
@@ -1561,9 +1525,22 @@ La loi du 25 juin 2003 sur l'exécution des peines et mesures (LEPM)
 Art. 68 Entrée en vigueur
 1
 Le Conseil-exécutif fixe la date d'entrée en vigueur de la présente loi.
+25)
 
+RSB 122.20
+RSB 152.01
+27)
+RSB 271.1
+28)
+RSB 341.13
+29)
+RSB 811.01
+26)
+
+341.1
 Berne, le 23 janvier 2018
 
+30
 Au nom du Grand Conseil,
 la présidente: Zybach
 le secrétaire général: Trees
@@ -1576,14 +1553,6 @@ Certifié exact
 Le chancelier: Auer
 ACE n° 739 du 27 juin 2018:
 entrée en vigueur le 1er décembre 2018
-
-28)
-
-RSB 271.1
-RSB 341.13
-30)
-RSB 811.01
-29)
 
 31
 
@@ -1616,6 +1585,9 @@ Décision
 24.02.2021
 09.03.2021
 09.03.2021
+02.09.2025
+02.09.2025
+02.09.2025
 
 Entrée en vigueur
 01.12.2018
@@ -1643,6 +1615,9 @@ Entrée en vigueur
 01.04.2021
 01.01.2022
 01.01.2022
+01.05.2026
+01.05.2026
+01.05.2026
 
 Elément
 
@@ -1675,6 +1650,9 @@ Art. 52 al. 1
 Art. 54 al. 3
 Art. 14 al. 1
 Art. 14 al. 2
+Titre 6.1
+Art. 28
+Art. 52 al. 3
 
 première version
 titre modifié
@@ -1701,6 +1679,9 @@ modifié
 modifié
 modifié
 modifié
+abrogé
+abrogé
+introduit
 
 18-074
 21-020
@@ -1727,6 +1708,9 @@ modifié
 21-020
 21-121
 21-121
+26-016
+26-016
+26-016
 
 341.1
 
@@ -1753,6 +1737,8 @@ Art. 24 al. 3
 Art. 24 al. 4
 Art. 26 al. 1
 Art. 27 al. 1
+Titre 6.1
+Art. 28
 Art. 32 al. 1
 Art. 47 al. 1
 Art. 48 al. 1
@@ -1761,6 +1747,7 @@ Art. 51 al. 1
 Art. 51 al. 2
 Art. 51 al. 3
 Art. 52 al. 1
+Art. 52 al. 3
 Art. 54 al. 3
 
 23.01.2018
@@ -1779,6 +1766,8 @@ Art. 54 al. 3
 24.02.2021
 24.02.2021
 24.02.2021
+02.09.2025
+02.09.2025
 24.02.2021
 24.02.2021
 24.02.2021
@@ -1787,6 +1776,7 @@ Art. 54 al. 3
 24.02.2021
 24.02.2021
 24.02.2021
+02.09.2025
 24.02.2021
 
 Entrée en vigueur
@@ -1806,6 +1796,8 @@ Entrée en vigueur
 01.04.2021
 01.04.2021
 01.04.2021
+01.05.2026
+01.05.2026
 01.04.2021
 01.04.2021
 01.04.2021
@@ -1814,6 +1806,7 @@ Entrée en vigueur
 01.04.2021
 01.04.2021
 01.04.2021
+01.05.2026
 01.04.2021
 
 Modification
@@ -1836,6 +1829,8 @@ modifié
 modifié
 modifié
 modifié
+abrogé
+abrogé
 modifié
 modifié
 modifié
@@ -1844,6 +1839,7 @@ modifié
 modifié
 modifié
 modifié
+introduit
 modifié
 
 18-074
@@ -1862,6 +1858,8 @@ modifié
 21-020
 21-020
 21-020
+26-016
+26-016
 21-020
 21-020
 21-020
@@ -1870,4 +1868,5 @@ modifié
 21-020
 21-020
 21-020
+26-016
 21-020
