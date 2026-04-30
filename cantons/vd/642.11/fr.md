@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "642.11"
 title: "LOI sur les impôts directs cantonaux"
 lang: "fr"
-version: "2026-01-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/a28b9d22-658e-4236-b5b1-95eccc04d2b1/html"
+version: "2026-05-01"
+source: "https://prestations.vd.ch/pub/blv-publication/actes/consolide/642.11?id=8df99d51-8df8-49ed-9ef5-2fa4817d0004"
 lexfind: "https://www.lexfind.ch/fe/de/tol/20913"
 format: "portal-html"
 ---
@@ -176,6 +176,8 @@ décrète
 ###### Art. 14 Responsabilité et responsabilité solidaire[^9]
 
 <sup>1</sup> Les époux qui vivent en ménage commun répondent solidairement du montant global de l'impôt. Lorsqu'ils ne vivent pas en ménage commun, la responsabilité solidaire prévue à la 1<sup>ère</sup> phrase cesse pour les montants d'impôt impayés résultant d'une imposition conjointe ; l'article 277m est réservé.
+
+<sup>1bis</sup> Lorsque l'un des époux est durablement insolvable, la responsabilité solidaire prévue à l'article 14, alinéa 1, 1ère phrase cesse, sur demande, pour les montants d'impôts impayés résultant d'une imposition conjointe ; pour autant que la prescription du droit de percevoir l'impôt n'est pas atteinte à l'égard de l'un des deux époux.
 
 <sup>2</sup> Les détenteurs de l'autorité parentale sont solidairement responsables de la part de l'impôt total qui frappe les revenus et la fortune de l'enfant; ils répondent en outre solidairement avec l'enfant mineur de l'impôt sur le produit de l'activité lucrative de celui-ci.
 
@@ -3119,7 +3121,7 @@ Le Conseil d'Etat arrête les dispositions d'application du présent article ; l
 [^6]: Historique: Modif. 10 du 19.12.2006 (Introduction Art. 9a; entrée en vigueur au 01.01.2007)
 [^7]: Historique: Modif. 10 du 19.12.2006 (Introduction Al. 2bis; entrée en vigueur au 01.01.2007)
 [^8]: Loi fédérale du 18.06.2004 sur le partenariat enregistré entre personnes du même sexe, RS 211.231
-[^9]: Historique: Modif. 46 du 29.04.2025 (Modification Al. 1; entrée en vigueur au 01.01.2026) / Modif. 46 du 29.04.2025 (Introduction Al. 1bis; entrée en vigueur au 01.05.2026)
+[^9]: Historique: Modif. 46 du 29.04.2025 (Modification Al. 1; entrée en vigueur au 01.01.2026; Introduction Al. 1bis; entrée en vigueur au 01.05.2026)
 [^10]: Historique: Modif. 31 du 29.09.2015 (Modification Al. 1; entrée en vigueur au 01.01.2016; Introduction Al. 1, a-c; entrée en vigueur au 01.01.2016; Introduction Al. 1bis; entrée en vigueur au 01.01.2016; Abrogation Al. 2; entrée en vigueur au 01.01.2016; Modification Al. 3; entrée en vigueur au 01.01.2016; Introduction Al. 3, a-c; entrée en vigueur au 01.01.2016; Introduction Al. 3bis; entrée en vigueur au 01.01.2016; Modification Al. 4; entrée en vigueur au 01.01.2016; Modification Al. 4, a-f; entrée en vigueur au 01.01.2016; Introduction Al. 4bis; entrée en vigueur au 01.01.2016; Modification Al. 5; entrée en vigueur au 01.01.2016)
 [^11]: Historique: Modif. 25 du 13.12.2011 (Modification Al. 1; entrée en vigueur au 01.01.2012)
 [^12]: Loi fédérale du 22.06.2017 sur les privilèges, les immunités et les facilités, ainsi que sur les aides financières accordés par la Suisse en tant qu’Etat hôte (RS 192.12)
@@ -3166,7 +3168,7 @@ Le Conseil d'Etat arrête les dispositions d'application du présent article ; l
 [^53]: Historique: Modif. 3 du 17.12.2003 (Modification Al. 1; entrée en vigueur au 01.01.2004)
 [^54]: Historique: Modif. 34 du 13.12.2017 (Abrogation Al. 2; entrée en vigueur au 01.01.2018)
 [^55]: Historique: Modif. 15 du 09.09.2008 (Introduction Art. 48a; entrée en vigueur au 01.01.2009)
-[^56]: Historique: Modif. 7 du 14.12.2005 (Modification Al. 4; entrée en vigueur au 30.12.2005) / Modif. 21 du 14.12.2010 (Modification Al. 3; entrée en vigueur au 01.01.2011) / Modif. 41 du 14.12.2021 (Modification Al. 2; entrée en vigueur au 01.01.2022) / Modif. 46 du 29.04.2025 (Modification Al. 5; entrée en vigueur au 01.01.2026) / Modif. 46 du 29.04.2025 (Introduction Art. 14, Al. 1bis; entrée en vigueur au 01.05.2026)
+[^56]: Historique: Modif. 7 du 14.12.2005 (Modification Al. 4; entrée en vigueur au 30.12.2005) / Modif. 21 du 14.12.2010 (Modification Al. 3; entrée en vigueur au 01.01.2011) / Modif. 41 du 14.12.2021 (Modification Al. 2; entrée en vigueur au 01.01.2022) / Modif. 46 du 29.04.2025 (Modification Al. 5; entrée en vigueur au 01.01.2026)
 [^57]: Historique: Modif. 1 du 04.12.2001 (Modification Al. 1; entrée en vigueur au 01.01.2003)
 [^58]: Loi du 18.11.1935 sur l'estimation fiscale des immeubles (BLV 642.21)
 [^59]: Historique: Modif. 42 du 20.12.2022 (Modification Al. 1; entrée en vigueur au 01.01.2023)
@@ -3379,7 +3381,7 @@ Le Conseil d'Etat arrête les dispositions d'application du présent article ; l
 [^266]: Historique: Modif. 36 du 12.12.2018 (Introduction Art. 277i; entrée en vigueur au 01.01.2019)
 [^267]: Historique: Modif. 36 du 12.12.2018 (Introduction Art. 277k; entrée en vigueur au 01.07.2019) / Modif. 43 du 03.10.2023 (Modification Al. 1-2; entrée en vigueur au 01.07.2023; Introduction Al. 3-4; entrée en vigueur au 01.07.2023)
 [^268]: Historique: Modif. 42 du 20.12.2022 (Introduction Art. 277l; entrée en vigueur au 01.01.2023)
-[^269]: Historique: Modif. 46 du 29.04.2025 (Introduction tArt; entrée en vigueur au 01.01.2026; Introduction Al. 1; entrée en vigueur au 01.01.2026; Introduction Art. 277m; entrée en vigueur au 01.01.2026) / Modif. 46 du 29.04.2025 (Introduction Art. 14, Al. 1bis; entrée en vigueur au 01.05.2026)
+[^269]: Historique: Modif. 46 du 29.04.2025 (Introduction tArt; entrée en vigueur au 01.01.2026; Introduction Al. 1; entrée en vigueur au 01.01.2026; Introduction Art. 277m; entrée en vigueur au 01.01.2026)
 [^270]: Historique: Modif. 1 du 04.12.2001 (Introduction Art. 278; entrée en vigueur au 01.01.2003)
 [^271]: Historique: Modif. 1 du 04.12.2001 (Introduction Art. 279; entrée en vigueur au 01.01.2003)
 [^272]: Historique: Modif. 1 du 04.12.2001 (Introduction Art. 280; entrée en vigueur au 01.01.2003)
