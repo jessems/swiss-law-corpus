@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/770"
 title: "Ordonnance du 26 octobre 2011 sur l'importation de produits agricoles (Ordonnance sur les importations agricoles, OIAgr)"
 short: "OIAgr"
 lang: "fr"
-version: "2026-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/770/20260401/fr/xml/fedlex-data-admin-ch-eli-cc-2011-770-20260401-fr-xml.xml"
+version: "2026-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/770/20260501/fr/xml/fedlex-data-admin-ch-eli-cc-2011-770-20260501-fr-xml-4.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur l’importation de produits agricoles
 
 (Ordonnance sur les importations agricoles, OIAgr)
 
-du 26 octobre 2011 (État le 1<sup>er</sup> avril 2026)
+du 26 octobre 2011 (État le 1<sup>er</sup> mai 2026)
 
 Le Conseil fédéral suisse,
 
@@ -2730,9 +2730,9 @@ Annexe 3
 | 09.1 | Œufs de consommation | **21 000** |
 | 09.1.1 | dont, du 1<sup>er</sup> janvier au 31 décembre | **13 650** |
 | 09.1.2 | dont, du 1<sup>er</sup> septembre au 31 décembre | **7350** |
-| **09.1.3** | **Augmentation temporaire du contingent tarifaire****partiel****pour 2025** | **10 000** |
-| **09.1.3.1** | **dont, du 1****<sup>er</sup>****juin au 31 décembre 2025** | **6500** |
-| **09.1.3.2** | **dont, du 1****<sup>er</sup>****septembre au 31 décembre 2025** | **3500** |
+| **09.1.3** | **Augmentation temporaire du contingent tarifaire partiel pour 2026** | **15 000** |
+| **09.1.3.1** | **dont, du 1****<sup>er</sup>****mai au 31 décembre 2026** | **9 750** |
+| **09.1.3.2** | **dont, du 1****<sup>er</sup>****septembre au 31 décembre 2026** | **5 250** |
 | 09.2 | Œufs de fabrication destinés à l’industrie alimentaire | **12 735** |
 | 09.3 | Œufs à couver et œufs ne provenant pas de poules <br>«Gallus domesticus» | **[2]** |
 | 10 | Produits d’œufs séchés | 977<br>**[3]** |
@@ -2755,6 +2755,7 @@ Annexe 3
 | 14.1 | Pommes de terre de semence | **4000** |
 | 14.1.1 | Augmentation temporaire du contingent tarifaire partiel pour 2026: du 1<sup>er</sup> mars au 31 décembre 2026 | **1500** |
 | 14.2 | Pommes de terre destinées à la transformation | **9250** |
+| 14.2.1 | Augmentation temporaire du contingent tarifaire partiel pour 2026: du 1<sup>er</sup> mai au 31 décembre 2026 | **10 000** |
 | 14.3 | Pommes de terre de table | **6500** |
 | 14.4 | Produits de pommes de terre, dont: | **4000** |
 | 14.4.1 | Catégorie de marchandises produits semi-finis | **1000** |
