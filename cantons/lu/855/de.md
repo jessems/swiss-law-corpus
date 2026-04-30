@@ -1,18 +1,19 @@
 ---
 jurisdiction: "LU"
 number: "855"
-title: "Ruhetags- und Ladenschlussgesetz"
+title: "Gesetz über die Ruhetage und die Öffnungs- und Schliessungszeiten der Verkaufsgeschäfte"
 lang: "de"
-version: "2020-05-01"
-source: "https://www.lexfind.ch/tolv/237168/de"
+version: "2026-05-01"
+source: "https://www.lexfind.ch/tolv/262469/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11049"
 format: "pdf"
 ---
 
 Nr. 855
-Ruhetags- und Ladenschlussgesetz
-(RLG)
-vom 23. November 1987 (Stand 1. Mai 2020)
+Gesetz
+über die Ruhetage und die Öffnungs- und
+Schliessungszeiten der Verkaufsgeschäfte *
+vom 23. November 1987 (Stand 1. Mai 2026)
 
 Der Grosse Rat des Kantons Luzern,
 nach Einsicht in die Botschaft des Regierungsrates vom 5. Mai 19871,
@@ -20,10 +21,10 @@ beschliesst:
 
 1 Allgemeine Bestimmungen *
 § 1*
-1
 
 Gegenstand und Geltungsbereich
-Das Gesetz regelt die Ruhetage und die Ladenschlusszeiten.
+Das Gesetz regelt die Ruhetage sowie die Öffnungs- und Schliessungszeiten der Verkaufsgeschäfte. *
+1
 
 2
 
@@ -52,8 +53,6 @@ und Fahrzeugverleiher,
 l.
 Verkaufsgeschäfte in Sportzentren, Seebädern, Autobahnraststätten und auf Campingplätzen, deren Sortiment der Einrichtung dient, der sie angegliedert sind,
 m. Märkte, Messen und Kirchweihfeste,
-n.
-Kunstgalerien mit oder ohne Verkaufstätigkeit, Versteigerungen ausgenommen.
 1
 
 *
@@ -67,10 +66,30 @@ K 1987 1863 | K 1987 2077 | G 1988 93
 
 Nr. 855
 
+n.
+Kunstgalerien mit oder ohne Verkaufstätigkeit, Versteigerungen ausgenommen.
 3
+Für folgende Verkaufsgeschäfte kommen die Bestimmungen zu den Öffnungs- und
+Schliessungszeiten in den §§ 5 Absatz 1c, 14 und 15 Absatz 1 nicht zur Anwendung: *
+a. * Tankstellen unmittelbar angegliederte Verkaufsgeschäfte mit einer ordentlichen
+Verkaufsfläche von höchstens 100 m², sofern
+1.
+die Verkaufsgeschäfte über ein Sortiment verfügen, das vorwiegend dem
+täglichen Bedarf dient,
+2.
+die Tank- oder Ladesäulen von der Allgemeinheit genutzt werden können
+und
+3.
+das Bezahlen der Tank- und Ladevorgänge ohne Registrierung möglich ist.
+b. * Verkaufsgeschäfte ohne Verkaufspersonal (Selbstbedienungsgeschäfte) mit einer
+ordentlichen Verkaufsfläche von höchstens 30 m².
+Diese Geschäfte dürfen jeden Tag von 5 bis 22 Uhr offenhalten.
+3bis
 
-Für Tankstellen angegliederte Verkaufsgeschäfte mit einer ordentlichen Verkaufsfläche von höchstens 100 m² kommen die §§ 5 Unterabsatz c, 14 und 15 Absatz 1 nicht zur
-Anwendung. Diese Geschäfte sind jeden Tag spätestens um 22 Uhr zu schliessen.
+Eine Ladestation gilt als Tankstelle, wenn sie über mindestens vier Ladepunkte mit
+einer Leistung von je mindestens 150 Kilowatt (kW) sowie eine gesamte gleichzeitige
+Ladeleistung von mindestens 300 kW verfügt und die Voraussetzungen nach Absatz 3a
+Ziffern 2 und 3 erfüllt. *
 Im Zweifelsfall entscheidet die Luzerner Polizei2, ob eine Verkaufsstelle unter dieses
 Gesetz fällt oder nicht.
 4
@@ -101,6 +120,18 @@ diejenigen gemäss Absatz 1c für das Gebiet der betreffenden Einwohnergemeinde.
 Neujahr, Karfreitag, Auffahrt, Fronleichnam, Mariä Himmelfahrt, Allerheiligen, Weihnachten und Stefanstag gelten als Feiertage im Sinne des Bundesgesetzes über die Arbeit
 in Industrie, Gewerbe und Handel (Arbeitsgesetz) vom 13. März 19643.
 
+2
+
+3
+
+Gemäss Änderung vom 10. November 2009, in Kraft seit dem 1. Januar 2010 (G 2009 369), wurde
+in den §§ 1, 8 und 16 die Bezeichnung «Kantonspolizei» durch «Luzerner Polizei» ersetzt.
+SR 822.11. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
+
+Nr. 855
+
+3
+
 § 2
 
 Hohe Feiertage
@@ -120,18 +151,6 @@ Kioske
 Kioske sind schalterartige Kleinverkaufsstellen, in denen lediglich das Kiosksortiment
 angeboten wird. Darunter fallen namentlich Presseerzeugnisse, Süssigkeiten und Raucherartikel.
 1
-
-2
-
-3
-
-Gemäss Änderung vom 10. November 2009, in Kraft seit dem 1. Januar 2010 (G 2009 369), wurde
-in den §§ 1, 8 und 16 die Bezeichnung «Kantonspolizei» durch «Luzerner Polizei» ersetzt.
-SR 822.11. Auf dieses Gesetz wird im Folgenden nicht mehr hingewiesen.
-
-Nr. 855
-
-3
 
 § 4a *
 
@@ -156,6 +175,10 @@ Kunden, mit Ausnahme an Mariä Empfängnis von 8 bis 18.30 Uhr,
 d. * die Durchführung von öffentlichen Verkäufen jeder Art, namentlich im Wanderhandel oder an Versteigerungen,
 e.* …
 1
+
+4
+
+Nr. 855
 
 § 6
 
@@ -187,10 +210,6 @@ i.* …
 
 …
 
-4
-
-Nr. 855
-
 § 8*
 
 Ausnahmebewilligungen der kantonalen Behörde
@@ -220,6 +239,16 @@ sowie traditionelle Schiessanlässe von 12 bis 20 Uhr gestatten.
 2
 
 Ausnahmsweise kann die Gemeinde Schiessveranstaltungen statt von 8 bis 12 Uhr gemäss § 6 Absatz 1g von 12 bis 18 Uhr während 4 Stunden gestatten.
+
+4
+
+Bezeichnung gemäss Änderung der Verordnung SRL Nr. 37 vom 13. Februar 2004, in Kraft seit dem
+1. April 2004 (G 2004 76).
+
+Nr. 855
+
+5
+
 3
 
 Die Gemeinde kann speziell auf den Tourismus ausgerichteten Verkaufsgeschäften,
@@ -237,25 +266,11 @@ a.
 Sportveranstaltungen sowie Übungen der Schiessvereine,
 b.* …
 c. * Veranstaltungen des Unterhaltungsgewerbes, wie Schaustellungen und dergleichen,5
-1
-
-4
-
-5
-
-Bezeichnung gemäss Änderung der Verordnung SRL Nr. 37 vom 13. Februar 2004, in Kraft seit dem
-1. April 2004 (G 2004 76).
-Gemäss Änderung vom 27. Januar 1997, in Kraft seit dem 1. Juni 1997 (G 1997 133), wurden die
-Unterabsätze b aufgehoben sowie c neu gefasst.
-
-Nr. 855
 d.
-e.
-
-5
-
 das Offenhalten von Spiellokalen,
+e.
 der Flugbetrieb auf den zivilen Flugplätzen und auf den Modellflugplätzen.
+1
 
 § 11
 
@@ -279,12 +294,25 @@ Das Justiz- und Sicherheitsdepartement6 kann in besonderen Fällen Ausnahmen bew
 Ausnahmen nach § 8 Absatz 1a und § 9 Absatz 3 können auch für die hohen Feiertage
 bewilligt werden.
 
-4 Schliessungszeiten der Verkaufsgeschäfte an
-Werktagen
+5
+
+6
+
+Gemäss Änderung vom 27. Januar 1997, in Kraft seit dem 1. Juni 1997 (G 1997 133), wurden die
+Unterabsätze b aufgehoben sowie c neu gefasst.
+Gemäss Änderung des Organisationsgesetzes vom 17. Februar 2003, in Kraft seit dem 1. Juli 2003
+(G 2003 89), wurde in den §§ 13 und 19 die Bezeichnung «Sicherheitsdepartement» durch «Justizund Sicherheitsdepartement» ersetzt.
+
+6
+
+Nr. 855
+
+4 Öffnungs- und Schliessungszeiten der
+Verkaufsgeschäfte an Werktagen *
 § 14
 
-Allgemeine Schliessungszeiten
-Am Abend sind die Verkaufsgeschäfte spätestens zu schliessen:
+Allgemeine Öffnungs- und Schliessungszeiten *
+Verkaufsgeschäfte dürfen frühestens um 6 Uhr öffnen und sind spätestens zu schliessen: *
 a. * von Montag bis Freitag um 19 Uhr,
 b. * am Samstag um 17 Uhr,
 c. * am Vorabend eines öffentlichen Ruhetages um 17 Uhr.
@@ -305,15 +333,6 @@ unterschiedliche Abendverkaufstage festlegen. *
 Sie kann speziell auf den Tourismus ausgerichteten Verkaufsgeschäften, wie Geschäften, die Uhren, Bijouterie, Broderie, Bücher, Souvenirs oder Sportartikel anbieten, in
 Zeiten erheblichen Fremdenverkehrs gestatten, bis 22.30 Uhr offenzuhalten.
 
-6
-
-Gemäss Änderung des Organisationsgesetzes vom 17. Februar 2003, in Kraft seit dem 1. Juli 2003
-(G 2003 89), wurde in den §§ 13 und 19 die Bezeichnung «Sicherheitsdepartement» durch «Justizund Sicherheitsdepartement» ersetzt.
-
-6
-
-Nr. 855
-
 § 16 *
 1
 
@@ -330,12 +349,14 @@ b.
 den Vorschriften der §§ 6 Absatz 1f und g sowie 11 über die Durchführung von
 Schiessveranstaltungen zuwiderhandelt,
 c.* …
-d.
-ohne Ausnahmebewilligung nach den §§ 8, 9 und 13 seinen Betrieb offenhält oder
-eine dort angeführte Tätigkeit ausführt,
-e.
-die allgemeinen Schliessungszeiten der Verkaufsgeschäfte von § 14 nicht befolgt.
+d. * ohne Ausnahmebewilligung nach den §§ 8, 9 und 13 seinen oder ihren Betrieb offenhält oder eine dort angeführte Tätigkeit ausführt,
+e. * die allgemeinen Öffnungs- und Schliessungszeiten der Verkaufsgeschäfte von §
+14 nicht befolgt.
 1
+
+Nr. 855
+
+7
 
 § 18
 
@@ -353,18 +374,10 @@ Der Vollzug dieses Gesetzes obliegt, soweit es keine anderslautenden Vorschrifte
 
 § 20
 
-7
-
 Änderung von Erlassen7
-
-Gemäss Sammelerlass LexWork XML vom 3. März 2015 (G 2015 91) wurde diese Bestimmung
-betreffend Fremdänderungen aus dem Erlass entfernt.
-
-Nr. 855
 
 § 21
 
-7
 Aufhebung bisherigen Rechts
 
 Das Gesetz über die öffentlichen Ruhetage vom 8. Oktober 19408 und das Gesetz über
@@ -378,12 +391,16 @@ Inkrafttreten
 Dieses Gesetz tritt am 1. März 1988 in Kraft10. Es unterliegt dem fakultativen Referendum11.
 1
 
+7
+
 8
 9
 10
 
 11
 
+Gemäss Sammelerlass LexWork XML vom 3. März 2015 (G 2015 91) wurde diese Bestimmung
+betreffend Fremdänderungen aus dem Erlass entfernt.
 G XII 277
 G 1975 11
 Dieses Gesetz trat gemäss Beschluss des Regierungsrates vom 14. Juni 1988 (K 1988 778), gestützt
@@ -409,9 +426,15 @@ Inkrafttreten
 Änderung
 Erstfassung
 
+Erlasstitel
 Titel 1
 §1
 §1
+§ 1 Abs. 1
+§ 1 Abs. 3
+§ 1 Abs. 3, a.
+§ 1 Abs. 3, b.
+§ 1 Abs. 3bis
 § 1a
 §3
 § 4a
@@ -428,6 +451,9 @@ Titel 1
 § 10 Abs. 1, c.
 § 12
 § 13
+Titel 4
+§ 14
+§ 14 Abs. 1
 § 14 Abs. 1, a.
 § 14 Abs. 1, b.
 § 14 Abs. 1, c.
@@ -437,10 +463,18 @@ Titel 1
 § 16
 § 17 Abs. 1
 § 17 Abs. 1, c .
+§ 17 Abs. 1, d.
+§ 17 Abs. 1, e.
 
+26.01.2026
 27.01.1997
 27.01.1997
 24.01.2005
+26.01.2026
+26.01.2026
+26.01.2026
+26.01.2026
+26.01.2026
 27.01.1997
 27.01.1997
 19.03.2007
@@ -457,6 +491,9 @@ Titel 1
 27.01.1997
 27.01.1997
 27.01.1997
+26.01.2026
+26.01.2026
+26.01.2026
 27.01.2020
 27.01.2020
 27.01.2020
@@ -466,10 +503,18 @@ Titel 1
 27.01.1997
 11.09.2006
 27.01.1997
+26.01.2026
+26.01.2026
 
+01.05.2026
 01.06.1997
 01.06.1997
 01.04.2005
+01.05.2026
+01.05.2026
+01.05.2026
+01.05.2026
+01.05.2026
 01.06.1997
 01.06.1997
 01.01.2008
@@ -486,6 +531,9 @@ Titel 1
 01.06.1997
 01.06.1997
 01.06.1997
+01.05.2026
+01.05.2026
+01.05.2026
 01.05.2020
 01.05.2020
 01.05.2020
@@ -495,10 +543,18 @@ Titel 1
 01.06.1997
 01.01.2007
 01.06.1997
+01.05.2026
+01.05.2026
 
 geändert
 geändert
 geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
 eingefügt
 geändert
 eingefügt
@@ -516,21 +572,32 @@ geändert
 aufgehoben
 geändert
 geändert
-geändert
-geändert
-aufgehoben
+Titel geändert
 geändert
 geändert
 geändert
 geändert
 aufgehoben
+geändert
+geändert
+geändert
+geändert
+aufgehoben
+geändert
+geändert
 
 Fundstelle G
 K 1987 1863 | K 1987
 2077 | G 1988 93
+2026-060
 G 1997 133
 G 1997 133
 G 2005 67
+2026-060
+2026-060
+2026-060
+2026-060
+2026-060
 G 1997 133
 G 1997 133
 G 2007 108
@@ -547,6 +614,9 @@ G 1997 133
 G 1997 133
 G 1997 133
 G 1997 133
+2026-060
+2026-060
+2026-060
 G 2020-027
 G 2020-027
 G 2020-027
@@ -556,6 +626,8 @@ G 2020-027
 G 1997 133
 G 2006 277
 G 1997 133
+2026-060
+2026-060
 
 Nr. 855
 
@@ -602,6 +674,17 @@ Erstfassung
 27.01.2020
 27.01.2020
 27.01.2020
+26.01.2026
+26.01.2026
+26.01.2026
+26.01.2026
+26.01.2026
+26.01.2026
+26.01.2026
+26.01.2026
+26.01.2026
+26.01.2026
+26.01.2026
 
 01.06.1997
 01.06.1997
@@ -631,6 +714,17 @@ Erstfassung
 01.05.2020
 01.05.2020
 01.05.2020
+01.05.2026
+01.05.2026
+01.05.2026
+01.05.2026
+01.05.2026
+01.05.2026
+01.05.2026
+01.05.2026
+01.05.2026
+01.05.2026
+01.05.2026
 
 Titel 1
 §1
@@ -660,6 +754,17 @@ Titel 1
 § 14 Abs. 1, b.
 § 14 Abs. 1, c.
 § 15 Abs. 1
+Erlasstitel
+§ 1 Abs. 1
+§ 1 Abs. 3
+§ 1 Abs. 3, a.
+§ 1 Abs. 3, b.
+§ 1 Abs. 3bis
+Titel 4
+§ 14
+§ 14 Abs. 1
+§ 17 Abs. 1, d.
+§ 17 Abs. 1, e.
 
 geändert
 geändert
@@ -686,6 +791,17 @@ eingefügt
 geändert
 geändert
 geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+eingefügt
+eingefügt
+geändert
+Titel geändert
 geändert
 geändert
 geändert
@@ -721,3 +837,14 @@ G 2020-027
 G 2020-027
 G 2020-027
 G 2020-027
+2026-060
+2026-060
+2026-060
+2026-060
+2026-060
+2026-060
+2026-060
+2026-060
+2026-060
+2026-060
+2026-060
