@@ -4,8 +4,8 @@ sr: "0.109"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/245"
 title: "Convention du 13 décembre 2006 relative aux droits des personnes handicapées"
 lang: "fr"
-version: "2025-03-24"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/245/20250324/fr/xml/fedlex-data-admin-ch-eli-cc-2014-245-20250324-fr-xml-1.xml"
+version: "2026-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/245/20260501/fr/xml/fedlex-data-admin-ch-eli-cc-2014-245-20260501-fr-xml.xml"
 format: "akn"
 ---
 
@@ -25,7 +25,7 @@ Instrument d’adhésion déposé par la Suisse le 15 avril 2014
 
 Entrée en vigueur pour la Suisse le 15 mai 2014
 
-(État le 24 mars 2025)
+(État le 1<sup>er</sup> mai 2026)
 
 Les États Parties à la présente Convention,
 
@@ -603,7 +603,11 @@ Les textes anglais, arabe, chinois, espagnol, français et russe de la présente
 
 (Suivent les signatures)
 
-Champ d’application le le 24 mars 2025
+Champ d’application le le 1
+
+er
+
+mai 2026
 
 | États parties | Ratification<br>Adhésion (A) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
@@ -708,6 +712,7 @@ Champ d’application le le 24 mars 2025
 | Laos | 25 septembre | 2009 | 25 octobre | 2009 |
 | Lesotho | 2 décembre | 2008 A | 1<sup>er</sup> janvier | 2009 |
 | Lettonie** | 1<sup>er</sup> mars | 2010 | 31 mars | 2010 |
+| Liban | 5 juin | 2025 | 5 juillet | 2025 |
 | Libéria | 26 juillet | 2012 | 25 août | 2012 |
 | Libye* | 13 février | 2018 | 15 mars | 2018 |
 | Liechtenstein* | 18 décembre | 2023 | 17 janvier | 2024 |
@@ -772,7 +777,7 @@ Champ d’application le le 24 mars 2025
 | Serbie | 31 juillet | 2009 | 30 août | 2009 |
 | Seychelles | 2 octobre | 2009 | 1<sup>er</sup> novembre | 2009 |
 | Sierra Leone | 4 octobre | 2010 | 3 novembre | 2010 |
-| Singapour* | 18 juillet | 2013 | 17 août | 2013 |
+| Singapour | 18 juillet | 2013 | 17 août | 2013 |
 | Slovaquie* ** | 26 mai | 2010 | 25 juin | 2010 |
 | Slovénie | 24 avril | 2008 | 24 mai | 2008 |
 | Somalie | 6 août | 2019 | 5 septembre | 2019 |
