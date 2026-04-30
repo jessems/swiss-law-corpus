@@ -3,14 +3,14 @@ jurisdiction: "VD"
 number: "222.55.1"
 title: "ARRÊTÉ établissant un contrat-type de travail pour l'agriculture"
 lang: "fr"
-version: "2021-01-01"
-source: "https://www.lexfind.ch/tolv/259719/fr"
+version: "2026-05-01"
+source: "https://www.lexfind.ch/tolv/260077/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19106"
 format: "pdf"
 ---
 
-Entrée en vigueur dès le 01.01.2021 jusqu'au 30.04.2026 (Actuelle)
-Document généré le : 31.03.2026
+Entrée en vigueur dès le 01.05.2026 (Actuelle)
+Document généré le : 01.05.2026
 
 ARRÊTÉ
 222.55.1
@@ -34,7 +34,7 @@ Section I
 Art. 1
 
 Champ d'application et effets
-Champ d'application
+Champ d'application 6
 
 1 Le présent contrat-type de travail s'applique, d'une part, aux employeurs dirigeant une entreprise
 
@@ -43,9 +43,13 @@ soit le lieu d'exécution de leur travail.
 2 Sont réputées entreprises agricoles les entreprises, quelle qu'en soit la nature juridique, qui se livrent,
 
 à titre exclusif, principal ou accessoire, à l'exploitation de champs et de prés, à l'arboriculture fruitière, à
-la viticulture, à la culture maraîchère, à la culture des baies et à la garde d'animaux d'élevage et de
-rente, à l'aviculture et à l'apiculture, ainsi que, d'une manière générale, les entreprises agricoles qui ne
-sont pas soumises à la loi fédérale sur le travail [D] .
+la viticulture, à la culture maraîchère, à la culture de plantes en pot et de fleurs coupées, à la culture des
+baies et à la garde d'animaux d'élevage et de rente, à l'aviculture et à l'apiculture, ainsi que, d'une
+manière générale, les entreprises agricoles qui ne sont pas soumises à la loi fédérale sur le travail .
+
+6
+
+Modifié par le arrêté du 25.03.2026 entré en vigueur le 01.05.2026
 
 1
 
@@ -55,14 +59,13 @@ travail, exécutent des travaux agricoles ou ménagers dans une entreprise agric
 pour autant que ces travaux constituent leur activité exclusive ou principale. Sont exclus de cette
 définition le conjoint de l'employeur, ses parents par le sang en ligne ascendante et descendante ainsi
 que leurs conjoints, ses enfants adoptifs, les enfants de son conjoint et les apprentis liés par un
-contrat conforme à la législation sur la formation professionnelle [E] .
-4 Conformément à l'article 3 de la loi fédérale sur l'égalité [F] , il est interdit de discriminer des
+contrat conforme à la législation sur la formation professionnelle [D] .
+4 Conformément à l'article 3 de la loi fédérale sur l'égalité [E] , il est interdit de discriminer des
 
 travailleurs à raison du sexe.
 
-[D] Loi fédérale du 13.03.1964 sur le travail dans l'industrie, l'artisanat et le commerce (RS 822.11)
-[E] Loi fédérale du 13.12.2002 sur la formation professionnelle (RS 412.10)
-[F] Loi fédérale du 24.03.1995 sur l’égalité entre femmes et hommes (RS 151.1)
+[D] Loi fédérale du 13.12.2002 sur la formation professionnelle (RS 412.10)
+[E] Loi fédérale du 24.03.1995 sur l’égalité entre femmes et hommes (RS 151.1)
 
 Art. 2
 
@@ -114,14 +117,14 @@ b.
 après l'expiration du temps d'essai et jusqu'à la fin de la première année de service, un mois d'avance
 pour la fin d'un mois;
 
-Modifié par le arrêté du 09.07.2008 entré en vigueur le 01.01.2009
-
-2
-
 c.
 
 de la deuxième année à la fin de la cinquième année de service, deux mois d'avance pour la fin d'un
 mois;
+
+Modifié par le arrêté du 09.07.2008 entré en vigueur le 01.01.2009
+
+2
 
 d.
 
@@ -189,6 +192,7 @@ Non-entrée en service ou abandon injustifié de l'emploi
 
 motifs, l'employeur a droit à une indemnité égale au quart du salaire mensuel; il a en outre droit à la
 réparation du dommage supplémentaire.
+
 3
 
 Art. 11
@@ -203,11 +207,12 @@ Section IV
 Art. 12
 
 Durée du travail et du repos
-Durée du travail 1, 3
+Durée du travail 1, 3, 6
 
-1 La durée hebdomadaire du travail est de 51 heures 30 en moyenne sur l'année pour les exploitations
+1 La durée hebdomadaire du travail est, en moyenne sur l'année, de 45 heures pour les exploitations
 
-qui pratiquent l'élevage de bétail et de 49 heures 30 pour les autres exploitations ; elle ne peut
+de cultures de plantes en pot et de fleurs coupées, de 51 heures 30 pour les exploitations qui
+pratiquent l'élevage de bétail et de 49 heures 30 pour les autres exploitations ; elle ne peut
 excéder 55 heures 30 par semaine, sous réserve des heures supplémentaires compensées ou payées
 selon les principes de l'article 13, alinéa 2.
 2 Le travailleur jouit d'un repos nocturne ininterrompu de 9 heures au moins. Pour le personnel de
@@ -249,21 +254,23 @@ le travailleur y consent.
 
 les jours et les demi-jours de congé.
 
+1
+3
+6
+2
+
+Modifié par le arrêté du 19.03.2003 entré en vigueur le 01.04.2003
+Modifié par le arrêté du 18.02.2015 entré en vigueur le 01.03.2015
+Modifié par le arrêté du 25.03.2026 entré en vigueur le 01.05.2026
+Modifié par le arrêté du 09.07.2008 entré en vigueur le 01.01.2009
+
+4
+
 Art. 15
 
 Congés extraordinaires
 
 1 Le travailleur a droit, au surplus, aux congés ci-après :
-
-1
-3
-2
-
-Modifié par le arrêté du 19.03.2003 entré en vigueur le 01.04.2003
-Modifié par le arrêté du 18.02.2015 entré en vigueur le 01.03.2015
-Modifié par le arrêté du 09.07.2008 entré en vigueur le 01.01.2009
-
-4
 
 a.
 
@@ -312,67 +319,100 @@ Art. 18
 
 Salaire
 
-Salaire 1, 2, 3, 4, 5
+Salaire 1, 2, 3, 4, 5, 6
 
 a) En général
 
 1 Les parties fixent le salaire avant l'entrée en service ou avant la fin du temps d'essai. Il est fixé au
 
-minimum à Fr. 3'420.- brut par mois dès le 1er janvier 2016.
-
-2 Dès 2017, le salaire minimal sera adapté en début de chaque année civile à l'indice suisse des prix à la
-
-consommation du mois d'octobre précédent.
-
-2bis Dès 2021, les salaires de base réglés à l'article 18a alinéa 1 du présent arrêté seront adaptés en
-
-début de chaque année civile à l'indice suisse des prix à la consommation du mois d'octobre précédent.
+minimum à Fr. 3'663.- brut par mois dès le 1er mai 2026.
 
 1
 2
 3
 4
 5
+6
 
 Modifié par le arrêté du 19.03.2003 entré en vigueur le 01.04.2003
 Modifié par le arrêté du 09.07.2008 entré en vigueur le 01.01.2009
 Modifié par le arrêté du 18.02.2015 entré en vigueur le 01.03.2015
 Modifié par le arrêté du 19.09.2017 entré en vigueur le 01.01.2018
 Modifié par le arrêté du 04.11.2020 entré en vigueur le 01.01.2021
+Modifié par le arrêté du 25.03.2026 entré en vigueur le 01.05.2026
 
 5
+
+2 Chaque année, avec effet au 1er janvier, le salaire minimal est indexé sur la base de l'indice suisse des
+
+prix à la consommation du mois d'octobre précédent, par rapport à l'indice en vigueur le 1er janvier de
+l'année 2026. Les salaires des travailleurs visés par l'article 18a alinéa 1 lettre b, c, d ou e ne
+sont indexés qu'en cas d'augmentation de l'indice des prix à la consommation. Il y a augmentation
+lorsque l'indice s'établit à un niveau supérieur à celui ayant donné lieu à la dernière indexation de
+salaire.
+2bis Le salaire des travailleurs visé par l'article 18a alinéa 1 lettre a ne fait pas l'objet d'une indexation
+
+automatique. Il peut être adapté par décision du Conseil d'Etat.
 
 3 Les jours fériés légaux sont payés pour les travailleurs rétribués à l'heure. Pour les travailleurs au
 
 bénéfice d'un salaire mensualisé, ils sont accordés ou compensés par une journée de congé dans un
 délai de 8 semaines. Ils peuvent également, avec l'accord du travailleur, être payés. L'article 14
 demeure réservé. Le salaire en nature est calculé selon les prescriptions de la législation fédérale sur
-l'assurance-vieillesse et survivants [G] .
+l'assurance-vieillesse et survivants [F] .
 4 Le salaire est versé au plus tard le 15 du mois suivant et, en cas de résiliation du contrat de travail, à
 
 la fin des rapports de service. Dans la mesure du travail déjà exécuté, l'employeur accorde au travailleur
 dans le besoin les avances qu'il peut raisonnablement faire.
 5 Un décompte est remis au travailleur.
 
-[G] Loi fédérale du 20.12.1946 sur l’assurance-vieillesse et survivants (RS 831.10)
+[F] Loi fédérale du 20.12.1946 sur l’assurance-vieillesse et survivants (RS 831.10)
 
 Art. 18a
 
-Salaire de base et évolution salariale des catégories de travailleurs 4, 5
+Catégories de travailleurs et évolution salariale 4, 5, 6
 
-1 Les salaires mensuels bruts de base sont les suivants :
+1 Les catégories de travailleurs et les salaires mensuels bruts de base y relatifs sont les suivants:
+
+4
+5
+6
 
 a.
 
-Travailleur non qualifié Fr. 3'482.-
+Travailleur non qualifié, exécutant des travaux liés au soin des cultures et aux récoltes, jusqu'à trois
+mois d'activité par année civile en Suisse: salaire minimum mentionné à l'article 18 alinéa 1. Ce
+montant est indexé selon les principes définis à l'article 18 alinéa 2bis. En cas de prolongation de
+l'activité au-delà de trois mois, le salaire est réévalué avec effet rétroactif conformément à la let. b du
+présent alinéa.
 
 b.
 
-Travailleur qualifié avec AFP Fr. 3'600.-
+Travailleur non qualifié avec plus de trois mois d'activité par année civile en Suisse: salaire minimum
+mentionné à l'article 18 alinéa 1. Ce montant est indexé selon les principes définis à l'article 18 alinéa
+2.
 
 c.
 
-Travailleur qualifié avec CFC Fr. 4'000.-
+Travailleur qualifié avec AFP: salaire minimum mentionné à l'article 18 alinéa 1, augmenté de CHF
+122.-. Ce montant est indexé selon les principes définis à l'article 18 alinéa 2.
+
+d.
+
+Travailleur qualifié avec CFC: salaire minimum mentionné à l'article 18 alinéa 1, augmenté de CHF
+532.-. Ce montant est indexé selon les principes définis à l'article 18 alinéa 2.
+
+e.
+
+Professionnel expérimenté, chef apte à diriger une équipe: salaire minimum mentionné à l'article 18
+alinéa 1, augmenté de CHF 996.-. Ce montant est indexé selon les principes définis à l'article 18
+alinéa 2.
+
+Modifié par le arrêté du 19.09.2017 entré en vigueur le 01.01.2018
+Modifié par le arrêté du 04.11.2020 entré en vigueur le 01.01.2021
+Modifié par le arrêté du 25.03.2026 entré en vigueur le 01.05.2026
+
+6
 
 2 Dès 24 mois d'expérience professionnelle dans l'entreprise, le salaire augmente de la manière
 
@@ -408,24 +448,14 @@ Assurance maladie 1
 
 1 Le travailleur doit être assuré pour l'assurance obligatoire des soins au sens de la législation fédérale
 
-sur l'assurance maladie [H] .
-
-4
-5
-1
-
-Modifié par le arrêté du 19.09.2017 entré en vigueur le 01.01.2018
-Modifié par le arrêté du 04.11.2020 entré en vigueur le 01.01.2021
-Modifié par le arrêté du 19.03.2003 entré en vigueur le 01.04.2003
-
-6
+sur l'assurance maladie [G] .
 
 2 L'employeur informe le travailleur de ses droits à l'obtention du subside cantonal pour le paiement de
 
 la prime d'assurance-maladie frais médicaux et pharmaceutiques.
 3…
 
-[H] Loi fédérale du 18.03.1994 sur l’assurance-maladie (RS 832.10)
+[G] Loi fédérale du 18.03.1994 sur l’assurance-maladie (RS 832.10)
 
 Art. 21
 
@@ -438,7 +468,7 @@ plus de deux mois. Cette assurance doit couvrir la perte de gain en cas de malad
 jours.
 2 Les prestations doivent correspondre au moins à celles de l'assurance d'indemnités journalières de la
 
-législation fédérale sur l'assurance-maladie[H].
+législation fédérale sur l'assurance-maladie[G].
 
 3 L'employeur et le travailleur supportent chacun la moitié des primes.
 4 Par la conclusion d'une assurance perte de gain en cas de maladie conclue aux conditions précitées,
@@ -447,12 +477,20 @@ l'employeur est libéré des obligations légales figurant à l'article 324 a du
 compris pendant le délai d'attente de deux jours ; si le délai d'attente est supérieur à deux jours, il est
 tenu de payer le 100 % du salaire dès le 3ème jour.
 
+4
+1
+
+Modifié par le arrêté du 19.09.2017 entré en vigueur le 01.01.2018
+Modifié par le arrêté du 19.03.2003 entré en vigueur le 01.04.2003
+
+7
+
 5 En cas de réserve de la part de l'assurance, l'employeur est tenu par les obligations de l'art. 324 a du
 
 Code des obligations.
 
 [A] Code des obligations du 30 mars 1911, RS 220
-[H] Loi fédérale du 18.03.1994 sur l’assurance-maladie (RS 832.10)
+[G] Loi fédérale du 18.03.1994 sur l’assurance-maladie (RS 832.10)
 
 Section IX
 
@@ -480,8 +518,6 @@ Art. 23
 
 accidents et sauvegarder la sécurité, la santé et la vie du travailleur.
 
-7
-
 2 Il est soumis à la solution par branche adoptée par l'Union suisse des paysans, dès son entrée en
 
 vigueur, dans le cadre de l'application de la Directive sur l'appel à des médecins et autres spécialistes
@@ -499,22 +535,30 @@ la législation fédérale sur le travail[B] .
 [B] Loi du 05.07.2005 sur l'emploi (BLV 822.11)
 
 Section XII
+Art. 25
 
 Dispositions finales
+6
 
-Art. 25
 1 L'employeur est tenu de remettre un exemplaire du contrat-type au travailleur, au plus tard lors de
 
 l'entrée en service. Il est responsable du dommage résultant de l'inexécution de cette obligation.
+
+6
+
+Modifié par le arrêté du 25.03.2026 entré en vigueur le 01.05.2026
+
+8
 
 2 Les greffes municipaux délivrent gratuitement des exemplaires du contrat-type aux intéressés qui en
 
 font la demande.
 
-3 Le Service de l'emploi rencontre une fois par année les partenaires sociaux de la branche d'activité
+3 La Direction générale de l'emploi et du marché du travail rencontre une fois par année les partenaires
 
-agricole afin de procéder à un échange de vue portant exclusivement sur l'application du présent
-contrat-type de travail.
+sociaux de la branche d'activité agricole afin de procéder à un échange de vue portant sur l'adaptation
+du présent contrat-type de travail.
+4 Un document fixant les conditions d'occupation du personnel agricole est établi chaque année.
 
 Art. 26
 1 Le Code des obligations [A] s'applique aux rapports de travail que le présent contrat-type ne règle pas.
@@ -529,4 +573,4 @@ Art. 28
 
 mai 2000.
 
-8
+9
