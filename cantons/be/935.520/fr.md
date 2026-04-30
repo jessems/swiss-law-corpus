@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "935.520"
 title: "Kantonale Geldspielverordnung"
 lang: "fr"
-version: "2023-03-01"
-source: "https://www.lexfind.ch/tolv/253574/fr"
+version: "2026-05-01"
+source: "https://www.lexfind.ch/tolv/262714/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19471"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Ordonnance
 cantonale sur les jeux d'argent (OCJAr)
-du 02.12.2020 (état au 01.03.2023)
+du 02.12.2020 (état au 01.05.2026)
 
 Le Conseil-exécutif du canton de Berne,
 vu les articles 11, alinéa 1, 17, alinéa 4, 18, alinéa 2, 20, alinéa 1, 21, alinéa 1,
@@ -45,13 +45,10 @@ Art. 2
 Seules les personnes morales remplissant les conditions de la législation fédérale sur les jeux d'argent peuvent exploiter des jeux de petite envergure.
 2
 
-Les exploitants de petites loteries et de paris sportifs locaux doivent en outre
+Les exploitants de petites loteries et de paris sportifs locaux *
 
-a
-b
-
-avoir leur siège dans le canton,
-poursuivre des buts d'utilité publique en vertu de leurs statuts.
+a * doivent, en règle générale, avoir leur siège dans le canton;
+b * ne peuvent pas poursuivre de buts économiques.
 3
 La participation à des petites loteries et à des paris sportifs locaux ne peut
 pas être liée à la vente de billets d'entrée, de produits ou de services.
@@ -64,6 +61,10 @@ RSB 935.52
 935.520
 
 2
+
+4
+
+Les tiers visés à l'article 6, alinéa 1 LCJAr qui exploitent des jeux de petite envergure doivent avoir leur siège dans le canton. *
 
 2.2 Procédures
 Art. 3 Compétence
@@ -105,10 +106,6 @@ Art. 6 Information
 Le Secrétariat général de la Direction de la sécurité informe les communes
 des jeux de petite envergure autorisés et annoncés.
 
-2.3 Petites loteries
-Art. 7 Condition
-1
-Les petites loteries ne sont autorisées que si elles visent des buts d'utilité publique d'importance au moins régionale.
 2)
 
 RS 935.511
@@ -117,11 +114,15 @@ RS 935.511
 
 935.520
 
+2.3 Petites loteries
+Art. 7 Condition
+1
+Les petites loteries ne sont autorisées que si elles visent des buts d'utilité publique d'importance au moins régionale.
 Art. 8 Demande
 1
 La demande visant l'émission d'une petite loterie doit être déposée auprès du
-Secrétariat général de la Direction de la sécurité au plus tard trois mois avant
-le début prévu de la mise en vente des billets. *
+Secrétariat général de la Direction de la sécurité au plus tard 30 jours avant le
+début de la mise en vente des billets. *
 Art. 9 Valeur d'émission
 1
 Le Secrétariat général de la Direction de la sécurité fixe la valeur totale des
@@ -140,15 +141,26 @@ Art. 11 Valeur des gains
 La valeur des gains en nature est calculée en fonction de leur valeur marchande.
 2
 
-La remise de gains en nature sous forme de bons ne peut pas être assortie
-de conditions ni de charges.
+La remise de bons ne peut pas être assortie de conditions ni de charges. *
+
+3
+
+Dans les cas d'exploitation de lotos ou de tombolas par des tiers en vertu de
+l'article 6, alinéa 1 LCJAr, les gains revevant aux exploitants s'élèvent à au
+moins 25 pour cent de la valeur d'émission. *
 Art. 12 Exploitation
 1
 La participation se fait par l'achat d'un billet.
 2
 
-Les billets peuvent être mis en vente sur tout le territoire cantonal du début de
-l'année jusqu'à la tenue de la manifestation.
+Les billets peuvent être mis en vente dans tout le canton jusqu'à la tenue de
+la manifestation. *
+
+3)
+
+RSB 945.3-1
+
+935.520
 3
 
 Ils doivent indiquer, de manière bien visible,
@@ -163,17 +175,11 @@ le prix du billet,
 le lieu et le délai de retrait des gains,
 la mention de l'autorisation.
 
+4
+
 Art. 13 Tirage et publication
 1
 Le tirage fait l'objet d'un procès-verbal signé par la personne responsable.
-3)
-
-RSB 945.3-1
-
-935.520
-
-4
-
 2
 
 Le procès-verbal est publié dans la commune où se déroule le tirage et comporte
@@ -206,15 +212,14 @@ le procès-verbal du tirage.
 
 Art. 15 Décompte
 1
-Un décompte intermédiaire de la petite loterie est remis à l'autorité qui a délivré l'autorisation trois mois au plus après l'expiration du délai de retrait des
-gains.
+Le décompte de la petite loterie est remis à l'autorité qui a délivré l'autorisation trois mois au plus après l'expiration du délai de retrait des gains. *
 2
-
-Il indique
 
 a
 b
 c
+
+Il indique *
 
 le nombre de billets vendus et les recettes totales de la vente de billets,
 les frais d'exploitation de la petite loterie,
@@ -224,7 +229,12 @@ le bénéfice net de la petite loterie,
 e
 l'affectation du bénéfice net.
 3
-Le décompte final de la manifestation est remis à l'autorité qui a délivré l'autorisation un an au plus après la manifestation.
+…*
+
+5
+
+935.520
+
 Art. 16 Autorisation de vente
 1
 L'autorité qui délivre les autorisations peut autoriser la mise en vente de
@@ -235,15 +245,11 @@ canton de Berne.
 
 Les articles 12, alinéa 3, 13 et 15 s'appliquent par analogie.
 
-5
-
-935.520
-
 2.4 Lotos et tombolas
 Art. 17
 1
 Les lotos et les tombolas doivent être annoncés au Secrétariat général de la
-Direction de la sécurité au moins 30 jours à l'avance.
+Direction de la sécurité au moins 30 jours à l'avance. *
 2
 
 L'annonce est transmise au moyen du formulaire officiel et comporte au
@@ -257,8 +263,17 @@ les noms de l'exploitant et de la personne responsable,
 la date et le lieu de la manifestation,
 la somme totale maximale des mises,
 la répartition des gains.
+2a
+Dans les lotos et les tombolas: *
+a
+
+la valeur des gains se monte à 50 pour cent au moins de la somme totale
+maximale des mises;
+b
+le montant maximal d'une mise unitaire est de dix francs.
 3
-Les articles 11 et 12, alinéa 1 s'appliquent.
+Les dispositions de la section 2.3 s'appliquent par analogie, à l'exception des
+articles 7, 10, 12, alinéa 3 et 16. *
 
 2.5 Paris sportifs locaux
 Art. 18 Accessibilité au public
@@ -271,6 +286,11 @@ La limite d'âge pour parier est fixée à 18 ans.
 2
 
 Les compétitions auxquelles participent majoritairement des personnes mineures ne peuvent pas faire l'objet de paris sportifs locaux.
+
+935.520
+
+6
+
 3
 
 Au moment et à l'endroit où se déroulent les jeux, des informations sont
@@ -290,26 +310,18 @@ La demande visant l'exploitation d'un pari sportif local doit être déposée, a
 
 Le décompte est régi par l'article 38 de la loi fédérale du 29 septembre 2017
 sur les jeux d'argent (LJAr)4).
-4)
-
-RS 935.51
-
-935.520
-
-6
 
 2.6 Petits tournois de poker
 Art. 21 Information
 1
 Au moment et à l'endroit où se déroulent les petits tournois de poker, des informations sont mises à disposition de manière bien visible concernant
 a
-b
-c
-
 les règles de jeu et les règles du tournoi,
-la prévention de la dépendance au jeu et les offres de conseil,
+b * la prévention de la dépendance au jeu et les offres de conseil,
+c
 l'autorisation.
-
+2
+Les petits tournois de poker doivent être annoncés sur des plateformes publiques au plus tard un mois avant leur tenue. *
 Art. 22 Lutte contre la dépendance au jeu
 1
 Quiconque entend proposer au moins douze petits tournois de poker par an
@@ -319,21 +331,19 @@ Art. 23 Procédure
 1
 La demande visant l'exploitation d'un petit tournoi de poker doit être déposée
 auprès du Secrétariat général de la Direction de la sécurité, accompagnée des
-documents requis deux mois à l'avance pour une période de trois mois, soit *
-a
-b
-c
-d
-
-fin octobre pour le premier trimestre (de janvier à mars),
-fin janvier pour le deuxième trimestre (d'avril à juin),
-fin avril pour le troisième trimestre (de juillet à septembre),
-fin juillet pour le quatrième trimestre (d'octobre à décembre).
+documents requis deux mois à l'avance pour une période de six mois au plus. *
 2
+
 Le Secrétariat général de la Direction de la sécurité peut faire appel, à titre
 consultatif, au service cantonal spécialisé en matière de prévention de la dépendance au jeu.
+4)
+
+RS 935.51
+
+7
 3
 
+935.520
 Le décompte est régi par l'article 38 LJAr.
 
 3 Impôts
@@ -342,16 +352,10 @@ Art. 24
 1
 L'impôt annuel perçu pour chaque automate de jeux d'adresse installé et exploité s'élève à
 a
+b
 
 250 francs pour les appareils offrant des chances de réaliser des gains en
 argent ou des avantages appréciables en argent,
-
-7
-
-935.520
-
-b
-
 100 francs pour les appareils nécessitant une faible mise et offrant des
 chances d'obtenir un gain en nature.
 
@@ -377,21 +381,18 @@ Art. 28
 1
 L'impôt sur les maisons de jeu est versé
 a
-b
-
 5)
-6)
 
 à la commune d'implantation, à hauteur de dix pour cent,
-au Fonds de lutte contre la toxicomanie au sens de l'article 70 de la loi du
-11 juin 2001 sur l'aide sociale (LASoc)6), à hauteur de cinq pour cent.
-
 RSB 154.21
-RSB 860.1
 
 935.520
 
 8
+
+b * au Fonds de lutte contre la toxicomanie au sens de l'article 34 de la loi du
+9 mars 2021 sur les programmes d'action sociale (LPASoc) 6), à hauteur
+de cinq pour cent.
 
 4 Affectation des moyens prélevés sur le Fonds de loterie et le
 Fonds du sport
@@ -421,13 +422,21 @@ des exceptions pour
 a
 b
 c
-d
 
 le soutien aux associations et fédérations,
 les compétitions et les grandes manifestations de sport populaire,
 les manifestations dans le domaine de la culture populaire au sens de l'article 46, alinéa 1, lettre b,
-les subventions par personne affectées aux domaines de la société et de
-la culture, dans la catégorie de la culture populaire.
+d * les subventions par personne affectées aux domaines de la société et de
+la culture, dans la catégorie de la culture populaire,
+e * les subventions pour des camps affectées au domaine de la société, catégorie de l'inclusion, conformément à l'article 63a, alinéa 3.
+
+6)
+
+RSB 860.2
+
+9
+
+935.520
 
 Art. 31 Communication sur la provenance des moyens
 1
@@ -437,11 +446,6 @@ accord avec le Secrétariat général de la Direction de la sécurité.
 Art. 32 Réduction des subventions
 1
 Une diminution des frais entraîne une réduction des subventions.
-
-9
-
-935.520
-
 2
 
 Si les bénéfices nets au sens de l'article 125, alinéa 1 LJAr sont nettement inférieurs à ceux des années précédentes, la Direction de la sécurité peut réduire proportionnellement les subventions annoncées ou calculées sur la base
@@ -476,6 +480,11 @@ promises sur présentation d'un devis, lequel vaut comme plafond des frais.
 
 À la fin des travaux, le décompte détaillé est présenté au service compétent
 ou au service spécialisé mentionné dans la promesse de subvention.
+
+935.520
+
+10
+
 3
 
 Le montant définitif est fixé par la Direction compétente en fonction du décompte et, le cas échéant, d'autres clarifications.
@@ -484,11 +493,6 @@ Art. 37 Demandes subséquentes
 Une nouvelle demande de subvention pour des investissements dans un bâtiment, des parties d'un bâtiment ou des installations sportives est généralement
 admissible dix ans après l'entrée en force de la dernière décision d'octroi d'une
 subvention.
-
-935.520
-
-10
-
 2
 
 S'agissant du subventionnement d'installations techniques, le Secrétariat général de la Direction de la sécurité assortit la décision d'octroi d'une charge
@@ -511,7 +515,7 @@ Elles sont généralement soutenues par des subventions forfaitaires.
 4.1.4 Procédure
 Art. 39 Dépôt de la demande
 1
-La demande de subvention doit être déposée, accompagné des documents
+La demande de subvention doit être déposée, accompagnée des documents
 requis, dans les délais prescrits auprès du Secrétariat général de la Direction
 de la sécurité. *
 2
@@ -521,6 +525,11 @@ Art. 40 Délais, échéances et conséquences juridiques
 1
 Les délais et échéances des différents domaines d'affectation et catégories
 de subventions sont régis par l'annexe 3.
+
+11
+
+935.520
+
 2
 
 La saisie dans le système de gestion électronique des affaires fait foi pour le
@@ -528,10 +537,6 @@ respect des délais et échéances.
 3
 
 Les demandes déposées tardivement sont irrecevables.
-
-11
-
-935.520
 
 Art. 41 Demandes a posteriori
 1
@@ -546,12 +551,17 @@ b
 Art. 42 Versements partiels
 1
 Des versements partiels peuvent être effectués sur la base de factures jusqu'à concurrence de 80 pour cent de la subvention totale si le financement global est assuré.
+1a
+
+Ces conditions ne s'appliquent pas au domaine des subventions périodiques
+destinées à la conservation et à l'entretien de monuments historiques revêtant
+une importance exceptionnelle. *
 2
 
 Sont réservées les dispositions particulières applicables au domaine de la coopération au développement.
 Art. 43 Prescription
 1
-La promesse de subvention se prescrit par quatre ans.
+La promesse de subvention se prescrit par quatre ans, sauf si le service compétent décide de délais plus longs en raison de circonstances particulières. *
 2
 
 Le Secrétariat général de la Direction de la sécurité peut prolonger une fois
@@ -567,42 +577,55 @@ Art. 44 Exclusions
 1
 Sont notamment exclus du subventionnement
 a
-b
-c
-d
-e
-f
-
 7)
 
 les projets commerciaux et à but lucratif,
-les manifestations de représentation et la participation à des manifestations à des fins de représentation,
-les congrès, les conférences, les séminaires, les salons et les ateliers,
-les manifestations visant uniquement le divertissement,
-les projets de recherche et les études, notamment les travaux de fin de
-formation et les publications scientifiques,
-les véhicules, à l'exception des biens du patrimoine mobilier technique.
-
 RSB 426.411
 
 935.520
 
 12
 
+b
+
+les manifestations de représentation et la participation à des manifestations à des fins de représentation,
+c
+les congrès, les conférences, les séminaires, les salons et les ateliers,
+c1 * les activités de collecte de fonds,
+d
+les manifestations visant uniquement le divertissement,
+e
+les projets de recherche et les études, notamment les travaux de fin de
+formation et les publications scientifiques,
+f
+les véhicules, à l'exception des biens du patrimoine mobilier technique.
 Art. 45 Travaux de construction
 1
 Des subventions peuvent être octroyées pour les travaux de construction générant une plus-value notable.
 2
 
 Le taux de subventionnement des frais imputables est calculé selon la formule figurant à l'annexe 1.
+2a
+
+Il peut être augmenté de dix pour cent au plus si les réserves des fonds sont
+suffisantes. *
 3
 
 Des taux fixes peuvent s'appliquer à certaines catégories de petits projets.
 
+3a
+
+Le Conseil-exécutif peut fixer chaque année le montant des subventions en
+fonction des recettes du Fonds de loterie qu'il reste après l'alimentation des
+fonds conformément à l'article 40, alinéa 3 LCJAr. *
+3b
+
+Les subventions sont octroyées annuellement selon la date de réception des
+demandes dûment déposées, jusqu'à concurrence du montant prévu à l'alinéa 3a. *
 4
 
-Une subvention de dix millions de francs au plus peut être octroyée une fois
-par an, au cas par cas, pour des projets de construction particuliers.
+Une subvention de dix millions de francs au plus peut être octroyée, au cas
+par cas, pour des projets de construction particuliers, si le total des subventions ne dépasse pas 40 millions de francs en l'espace de quatre ans. *
 
 4.2.2 Culture
 Art. 46 Principes
@@ -612,8 +635,16 @@ a
 
 la culture populaire suisse pratiquée par les associations actives en particulier dans les domaines de la musique de cuivres et de fanfare, du jodel
 et des costumes folkloriques,
-b
-les manifestations d'importance au moins régionale tenues par ces associations.
+b * les manifestations d'importance au moins régionale tenues par ces associations,
+
+13
+
+935.520
+
+c*
+
+le travail de fond réalisé par des associations bernoises qui s'engagent
+pour le maintien de l'artisanat d'art.
 2
 Elles doivent avoir une autre affectation que les prestations de soutien prévues par la législation cantonale sur l'encouragement des activités culturelles.
 Art. 47 Subventions par personne
@@ -624,7 +655,7 @@ l'article 46, alinéa 1, lettre a.
 2
 
 Les moyens disponibles annuellement pour les subventions visées à l'alinéa 1
-sont plafonnés à un million de francs.
+sont plafonnés à 1,5 million de francs. *
 3
 
 Le Secrétariat général de la Direction de la sécurité fixe le montant possible
@@ -635,11 +666,15 @@ Art. 48 Autres subventions
 Des subventions de 100 francs au moins peuvent être octroyées aux associations pour l'acquisition d'uniformes, de costumes folkloriques et d'instruments.
 2
 
-Des subventions de 50'000 francs au plus par manifestation peuvent être octroyées pour les manifestations visées à l'article 46, alinéa 1, lettre b.
-
-13
-
-935.520
+Le subventionnement de manifestations visées à l'article 46, alinéa 1, lettre b
+peut s'élever à 20 pour cent au plus des frais imputables, mais au plus par manifestation *
+a * à 50'000 francs pour les manifestations d'importance régionale,
+b * à 500'000 francs pour les manifestations d'importance cantonale,
+c * à un million de francs pour les manifestations d'importance nationale ou
+internationale.
+3
+Les subventions octroyées en vertu de l'article 46, alinéa 1, lettre c peuvent
+s'élever à 50 francs au plus par association membre. *
 
 4.2.3 Protection du patrimoine
 Art. 49 Principes
@@ -652,6 +687,11 @@ de biens du patrimoine immobilier,
 de biens du patrimoine mobilier technique.
 2
 Seules des personnes morales d'utilité publique peuvent bénéficier de subventions pour des biens du patrimoine mobilier technique.
+
+935.520
+
+14
+
 2a
 
 Il est possible de renoncer à l'exigence définie à l'alinéa 2 si les biens du patrimoine mobilier technique *
@@ -687,15 +727,20 @@ Art. 52 Protection du patrimoine bâti
 Des subventions peuvent être octroyées pour les mesures visant la protection
 du patrimoine bâti, sur la base d'un contrat de prestations passé avec l'Office
 de la culture.
+Art. 53 Plafonnement des subventions
+1
+Le montant total des subventions affectées à la protection du patrimoine, patrimoine bâti inclus, est plafonné à une moyenne annuelle de 7,5 millions de
+francs sur une période quadriennale. *
+1a
+
+Font exception les subventions périodiques pour les monuments historiques
+revêtant une importance exceptionnelle octroyées en vertu des articles 60 ss
+LCJAr. *
+
+15
 
 935.520
 
-14
-
-Art. 53 Plafonnement des subventions
-1
-Le montant total des subventions affectées à la protection du patrimoine, patrimoine bâti inclus, est plafonné à une moyenne annuelle de dix millions de
-francs sur une période quadriennale.
 2
 
 Le Secrétariat général de la Direction de la sécurité et l'Office de la culture
@@ -709,8 +754,8 @@ b * peuvent s'élever à 70 pour cent au plus des frais déterminants.
 4.2.4 Nature et protection de l'environnement
 Art. 54
 1
-Des subventions peuvent être octroyées pour les projets de protection de la
-nature et de l'environnement qui visent en particulier
+Des subventions peuvent être octroyées pour des projets de protection de la
+nature et de l'environnement qui, en règle générale, bénéficient d'un accompagnement spécialisé et qui visent en particulier *
 a
 b
 c
@@ -727,7 +772,12 @@ c
 de la protection contre le bruit,
 de la pollution de l'air, des eaux et de l'environnement,
 de la pollution lumineuse.
+2a
+Le subventionnement unique de nouveaux projets visés à l'alinéa 1, lettres b
+et c peut s'élever à 20 pour cent au plus des frais déterminants, mais au plus à
+20'000 francs. Les subventions ne peuvent pas être inférieures à 500 francs. *
 3
+
 Le subventionnement de manifestations peut s'élever à 30 pour cent au plus
 des frais imputables, mais à 500'000 francs au plus par manifestation.
 
@@ -741,9 +791,9 @@ en développement.
 La priorité va au tiers des pays du monde les moins prospères selon l'indice
 de développement humain (Human Development Index) des Nations Unies.
 
-15
-
 935.520
+
+16
 
 Art. 56 Conditions applicables aux projets
 1
@@ -793,9 +843,9 @@ Deux demandes au plus peuvent être prises en compte par année et par organisat
 
 Les projets doivent être mis en œuvre dans un délai de trois ans.
 
-935.520
+17
 
-16
+935.520
 
 Art. 59 Calcul et plafonnement des subventions
 1
@@ -833,6 +883,36 @@ c
 2
 Les montants non utilisés ne peuvent pas être reportés sur d'autres projets et
 doivent être restitués au Fonds de loterie.
+Art. 60a *
+Déminage humanitaire
+1
+Des subventions peuvent être accordées à des organisations certifiées ZEWO dont le siège se trouve dans le canton pour la fabrication d'engins de déminage destinés à des projets humanitaires concrets de déminage, à condition
+qu'elles ne touchent pas déjà des subventions en vertu des articles 55 ss.
+2
+
+Les subventions peuvent s'élever à 30 pour cent au plus des frais imputables,
+mais au plus
+a
+b
+
+à 200'000 francs par engin de déminage,
+à un million de francs par année au total.
+
+935.520
+3
+
+a
+b
+c
+
+18
+
+Les subventions sont versées de la façon suivante:
+versement à hauteur de 40 pour cent une fois la décision rendue,
+versement à hauteur de 40 pour cent une fois l'engin de déminage fabriqué et le décompte intermédiaire établi,
+versement à hauteur de 20 pour cent une fois l'engin de déminage mis en
+service et le décompte final établi.
+
 Art. 61 Secours en cas de catastrophe
 1
 Des subventions peuvent être octroyées pour les aides d'urgence liées à une
@@ -840,10 +920,6 @@ catastrophe naturelle ou à une grande crise humanitaire en Suisse ou à l'étra
 2
 
 Elles sont généralement versées immédiatement après la décision de l'organe compétent en matière d'autorisation de dépenses.
-
-17
-
-935.520
 
 4.2.6 Société
 Art. 62 Principes
@@ -872,10 +948,19 @@ campagnes d'information et de sensibilisation des autorités.
 3
 Le subventionnement de manifestations peut s'élever à 30 pour cent au plus
 des frais imputables, mais à 500'000 francs au plus par manifestation.
+4
+
+Pour la promotion de la cohésion sociale, de nouveaux projets peuvent faire
+l'objet de subventions uniques s'élevant au plus à 20 pour cent des frais déterminants, mais à 20'000 francs au plus. Les subventions ne peuvent pas être inférieures à 500 francs. *
+
+19
+
+935.520
+
 Art. 63 Subventions par personne pour les organisations de jeunesse
 1
-Des subventions de 50 francs au plus peuvent être octroyées, pour chaque
-membre âgé de 5 à 20 ans domicilié dans le canton, aux associations et fédérations de jeunesse actives qui
+Des subventions de 70 francs au plus peuvent être octroyées, pour chaque
+membre âgé de 5 à 20 ans domicilié dans le canton, aux associations et fédérations de jeunesse actives qui *
 a
 b
 c
@@ -895,10 +980,37 @@ sont plafonnés à 500'000 francs.
 Les demandes doivent être déposées dans le délai fixé à l'annexe 3 auprès
 du Secrétariat général de la Direction de la sécurité, lequel fixe le montant possible des subventions par personne sur la base de toutes les demandes reçues
 à l'échéance du délai.
+Art. 63a *
+Inclusion
+1
+Des subventions peuvent être octroyées pour promouvoir la participation active à la vie sociale de personnes handicapées
+a
+b
+
+pour des projets efficaces à long terme,
+pour des camps.
+2
+Des subventions peuvent être octroyées annuellement pour des projets efficaces à long terme:
+a
+
+jusqu'à 250'000 francs au maximum pour deux projets au plus par organisation,
+b
+jusqu'à 1,5 million de francs au total.
+3
+Des camps peuvent être subventionnés annuellement
+a
+b
+
+jusqu'à 200 francs au plus par personne handicapée et par jour,
+jusqu'à 500'000 francs au total.
+4
+Les demandes doivent être déposées dans le délai fixé à l'annexe 3 auprès
+du Secrétariat général de la Direction de la sécurité, lequel fixe le montant possible des subventions sur la base de toutes les demandes reçues à l'échéance
+du délai.
 
 935.520
 
-18
+20
 
 4.2.7 Grands projets d'utilité publique revêtant une importance
 considérable pour le canton
@@ -945,14 +1057,19 @@ classés d'importance nationale à l'Inventaire suisse des biens culturels
 d'importance nationale et régionale;
 d
 son image particulière dans le contexte local et paysager.
-2
-Le Secrétariat général de la Direction de la sécurité entend le Service cantonal des monuments historiques lors de l'appréciation des critères énumérés à
-l'article 61 LCJAr et à l'alinéa 1, lettres a à d.
+1a
+Une subvention est conditionnée au fait que l'objet principal, qui remplit
+toutes les conditions énoncées à l'alinéa 1, fasse partie de la demande et soit
+la propriété de la requérante ou du requérant. *
 
-19
+21
 
 935.520
 
+2
+
+Le Secrétariat général de la Direction de la sécurité entend le Service cantonal des monuments historiques lors de l'appréciation des critères énumérés à
+l'article 61 LCJAr et à l'alinéa 1, lettres a à d.
 Art. 67 Nécessité financière
 1
 La nécessité financière visée à l'article 62 LCJAr n'est pas donnée si le monument historique génère des recettes permettant d'assurer sa conservation et
@@ -1003,27 +1120,30 @@ les activités sportives organisées par des organismes publics.
 
 935.520
 
-20
+22
 
 Art. 70 Droit aux subventions
 1
 Des subventions peuvent être octroyées, aux conditions énoncées aux articles 26 ss LCJAr,
-a
-b
-c
+a * aux fédérations et clubs sportifs cantonaux dont le siège se trouve dans le
+canton;
+b * aux autres organisations cantonales bernoises d'utilité publique qui soutiennent le sport dans le canton ou qui exploitent une installation sportive
+dans le canton;
+c * aux fédérations sportives intercantonales
+1. * pour autant que le siège d'au moins 25 pour cent des clubs membres
+se situe dans le canton,
+2. * pour autant que la présente ordonnance le prévoie expressément
+dans le cadre des domaines d'affectation;
 d
-e
-f
-
-aux associations et fédérations sportives cantonales dont le siège se
-trouve dans le canton et à leurs membres domiciliés dans le canton;
-aux autres organisations cantonales bernoises d'utilité publique qui soutiennent le sport dans le canton;
-aux fédérations sportives intercantonales, pour autant que la présente ordonnance le prévoie expressément dans le cadre des domaines d'affectation;
 aux communes du canton, pour autant que la présente ordonnance le
 prévoie expressément dans le cadre des domaines d'affectation;
+e
 aux unités administratives cantonales, pour autant que la présente ordonnance le prévoie expressément dans le cadre des domaines d'affectation;
-aux personnes extérieures au canton qui y organisent des compétitions
-sportives.
+f * aux personnes extérieures au canton qui y organisent des compétitions
+sportives;
+g * aux organismes d'utilité publique responsables de centres de prestations
+régionaux et nationaux dans le canton, pour autant que la présente ordonnance le prévoie expressément dans le cadre des domaines d'affectation;
+h * aux fédérations sportives nationales, pour autant que la présente ordonnance le prévoie expressément dans le cadre des domaines d'affectation.
 
 4.3.2 Construction et remise en état d'infrastructures sportives
 Art. 71 Droit aux subventions
@@ -1043,21 +1163,25 @@ Pour les communes, le droit aux subventions se limite aux affectations visées
 
 Pour les unités administratives cantonales, le droit aux subventions se limite à
 l'affectation visée à l'alinéa 1, lettre b.
-Art. 72 Accessibilité au public et ampleur du subventionnement
-1
-Les infrastructures sportives subventionnées par le Fonds du sport doivent
-être mises à la disposition du public et de tout groupe à but non lucratif, gratuitement ou tout au plus à un prix couvrant les frais.
-2
 
-Les infrastructures sportives dont la construction est prévue par le droit public
-peuvent bénéficier de subventions du Fonds du sport dans la mesure où des
-associations ont la possibilité de les utiliser régulièrement au-delà du cadre de
-l'obligation légale.
-
-21
+23
 
 935.520
 
+4
+
+Pour les fédérations sportives intercantonales et nationales, le droit aux subventions se limite aux affectations visées à l'alinéa 1, lettre a, dans la mesure
+où les infrastructures sont mises à la disposition du sport populaire en particulier. *
+Art. 72 Accessibilité au public et ampleur du subventionnement
+1
+Les infrastructures sportives subventionnées par le Fonds du sport doivent
+être mises à la disposition du public et de tout groupe à but non lucratif à des
+horaires appropriés et gratuitement, ou tout au plus à un prix couvrant les
+frais. *
+2
+
+Les infrastructures sportives dont la construction ou la remise en état est prévue par le droit public peuvent bénéficier de subventions du Fonds du sport
+dans la mesure où des clubs ont la possibilité de les utiliser régulièrement audelà du cadre de l'obligation légale. *
 3
 
 Sont déterminants les frais relatifs à la réalisation de parties d'infrastructures
@@ -1065,35 +1189,57 @@ sportives servant directement à des buts sportifs.
 Art. 73 Calcul des subventions et contingentement des domaines visés à
 l'article 71, alinéa 1, lettres a et b
 1
-Pour les domaines visés à l'article 71, alinéa 1, lettres a et b, le taux de subventionnement des frais imputables est calculé selon la formule figurant à l'annexe 2.
-2
+Pour les projets visés à l'article 71, alinéa 1, lettre a, le taux de subventionnement des frais imputables est calculé selon la formule figurant à l'annexe 2. *
+1a
 
-Le Conseil-exécutif peut fixer chaque année le total des subventions sur la
-base des recettes du Fonds du sport.
+Si les réserves du fonds sont suffisantes, il peut être augmenté *
+
+a
+b
+
+jusqu'à dix pour cent au plus,
+pour les infrastructures sportives qui font partie de la conception des installations sportives d’importance cantonale (CISIC), jusqu'à 15 pour cent
+au plus.
+2
+Le Conseil-exécutif peut fixer chaque année le total des subventions octroyées en vertu de l'article 71, alinéa 1, lettre a sur la base des recettes du
+Fonds du sport. *
 3
 
 Les subventions sont octroyées annuellement selon la date de réception des
 demandes dûment déposées, jusqu'à concurrence du total prévu à l'alinéa 2.
+4
+
+Les subventions octroyées pour des installations sportives mobiles en vertu
+de l'article 71, alinéa 1, lettre b sont plafonnées à 20 pour cent des frais imputables. *
+
+935.520
+
+24
+
 Art. 74 Subventions pour les grands engins d'entretien
 1
 Des subventions peuvent être octroyées pour les grands engins d'entretien
 servant à effectuer des préparatifs spécifiques et indispensables à la pratique
-du sport, à hauteur de dix pour cent au plus des frais imputables et de
-10'000 francs au plus.
+du sport, à hauteur de 20 pour cent au plus des frais imputables et de
+50'000 francs au plus. *
 2
 
-Les engins d'entretien donnant droit aux subventions sont les surfaceuses à
-glace et les dispositifs traceurs pour pistes de ski de fond.
+…*
+
+3
+
+Les appareils d'entretien et de nettoyage sont exclus du subventionnement. *
 
 4.3.3 Matériel sportif
 Art. 75 Principes
 1
-Des subventions peuvent être octroyées aux associations, aux fédérations et
-aux communes du canton pour l'acquisition de matériel sportif mobile.
+Des subventions peuvent être octroyées pour l'acquisition de matériel sportif
+mobile *
+a * aux organisations visées à l'article 70, alinéa 1, lettres a à d,
+b * aux fédérations sportives nationales exploitant, dans le canton, une installation sportive à la disposition du sport populaire.
 2
-
-Les communes mettent le matériel sportif à la disposition des associations et
-des fédérations, gratuitement et sans restriction.
+Les communes et les organisations qui exploitent une installation sportive
+mettent le matériel sportif à la disposition des clubs et des fédérations, gratuitement et sans restriction. *
 Art. 76 Droit aux subventions
 1
 Le matériel donnant droit aux subventions comprend le matériel usuel et impersonnel servant à la pratique du sport ainsi que ses éléments.
@@ -1105,67 +1251,92 @@ pas être subventionnés.
 
 Le Secrétariat général de la Direction de la sécurité établit et publie une liste
 du matériel sportif donnant droit aux subventions.
-
-935.520
-
-22
-
 Art. 77 Montant
 1
 Des plafonds peuvent être fixés pour certains types de matériel.
 2
+3
 
 Les subventions ne peuvent pas être inférieures à 100 francs.
 
-4.3.4 Promotion des associations et des fédérations
+Pour les fédérations sportives nationales, les subventions sont réduites de
+50 pour cent. *
+
+25
+
+935.520
+
+4.3.4 Promotion des clubs et des fédérations *
 Art. 78 Principes
 1
 Des subventions peuvent être octroyées pour les mesures de promotion du
 sport visant
+a * le soutien aux clubs dans le sport populaire, notamment la relève dans le
+sport populaire,
+b
+la relève dans le sport de compétition,
+c
+les cours,
+d
+le soutien général aux fédérations (subventions aux fédérations),
+e
+la participation à des compétitions sportives européennes.
+Art. 78a *
+Soutien aux clubs dans le sport populaire
+1
+Les subventions octroyées par année civile pour le soutien général aux clubs
+dans le sport populaire peuvent s'élever
 a
 b
-c
-d
-e
 
-la relève dans le sport populaire,
-la relève dans le sport de compétition,
-les cours,
-le soutien général aux fédérations (subventions aux fédérations),
-la participation à des compétitions sportives européennes.
-
+à 1000 francs au plus par club,
+à un million de francs au plus au total.
+2
+Le Secrétariat général de la Direction de la sécurité fixe le montant possible
+des subventions sur la base de toutes les demandes reçues à l'échéance du
+délai.
 Art. 79 Relève dans le sport populaire
 1
-Seules ont droit aux subventions pour la relève dans le sport populaire les associations sportives cantonales qui les affectent à l'organisation d'activités
-sportives destinées à des jeunes âgés de 5 à 20 ans et domiciliés dans le canton.
+Seuls ont droit aux subventions les clubs sportifs cantonaux pour l'organisation d'activités sportives destinées à des jeunes âgés de 5 à 20 ans et domiciliés dans le canton. *
 2
 
-Les moyens disponibles pour les subventions à la promotion de la relève
-dans le sport populaire sont plafonnés à deux millions de francs par année civile, dont
-a
-
-1,5 million de francs au moins sont prévus pour des subventions par personne,
-b
-500'000 francs au plus sont prévus pour des subventions supplémentaires
-aux associations.
+Le montant des subventions octroyées pour la relève dans le sport populaire
+est plafonné à deux millions de francs par année civile, dont *
+a * 1,5 million de francs au moins pour des subventions par personne,
+b * 500'000 francs au plus pour des mesures d'encouragement supplémentaires.
 3
 Le Secrétariat général de la Direction de la sécurité fixe le montant possible
 des subventions par personne jusqu'à concurrence de 50 francs sur la base de
-toutes les demandes reçues à l'échéance du délai.
+toutes les demandes reçues à l'échéance du délai. *
+4
+
+a
+
+Pour les camps de sport destinés aux jeunes, *
+les moyens supplémentaires disponibles s'élèvent à 1500 francs au plus
+par camp et à 1,5 million de francs au total;
+
+935.520
+b
+
+26
+
+le montant par camp peut être augmenté en cas de participation de personnes handicapées;
+le Secrétariat général de la Direction de la sécurité fixe le montant possible des subventions, sur la base de toutes les demandes reçues à
+l'échéance du délai.
+
+c
+
 Art. 80 Relève dans le sport de compétition
 1
 Des subventions visant la promotion de la relève dans le sport de compétition
 peuvent être octroyées pour la relève des cadres et les jeunes talents âgés de
-5 à 20 ans et domiciliés dans le canton, jusqu'à concurrence de quatre millions
-de francs par année civile. *
+5 à 20 ans et domiciliés dans le canton, jusqu'à concurrence de 4,5 millions de
+francs par année civile. *
 1a
 
 Elles peuvent s'élever à 75 pour cent au plus des dépenses totales engagées par la requérante ou le requérant pour la promotion de la relève. *
-
-23
 2
-
-935.520
 
 Elles peuvent être octroyées
 
@@ -1174,31 +1345,40 @@ b
 
 aux fédérations sportives cantonales, pour la relève des cadres,
 aux fédérations sportives intercantonales, pour la relève des cadres domiciliés dans le canton,
-c
-aux organismes d'utilité publique qui ont leur siège dans le canton et qui
-sont responsables de centres régionaux de prestations et de centres d'appui situés dans le canton.
+c * aux organismes d'utilité publique qui ont leur siège dans le canton et qui
+sont responsables de centres de prestations régionaux et nationaux et de
+centres d'appui situés dans le canton,
+d * aux fédérations sportives nationales, pour des centres de prestations nationaux et des centres d'appui situés dans le canton, à hauteur de la moitié du taux applicable.
 3
 Le Secrétariat général de la Direction de la sécurité
 a
-b
-c
 
 classe les fédérations ayant déposé une demande à l'échéance du délai
 en se fondant sur des critères objectifs;
-définit une subvention forfaitaire de base et une part variable dépendant
-du classement prévu à la lettre a;
+b * définit une subvention forfaitaire de base et une part variable dépendant
+du classement prévu à la lettre a, le montant total par organisation ne
+pouvant pas dépasser 500'000 francs;
+c
 fixe la subvention pour une durée à déterminer.
-
 Art. 81 Cours
 1
 Les subventions aux cours, calculées en fonction du taux de subventionnement fixé par le Secrétariat général de la Direction de la sécurité, peuvent être
 octroyées aux fédérations sportives cantonales ou intercantonales qui assurent
 l'organisation, la publication et la comptabilité de formations et de perfectionnements destinés aux responsables d'entraînements et aux personnes exerçant
 une fonction dirigeante.
+
+27
+
+935.520
+
 2
 
 Sont imputables au plus huit leçons quotidiennes de 60 minutes suivies par
 des personnes domiciliées dans le canton.
+2a
+
+Les mesures encourageant la participation active de personnes handicapées
+en tant que responsables d'entraînements ou de personnes exerçant une fonction dirigeante peuvent faire l'objet de subventions supplémentaires. *
 3
 
 Les moyens disponibles pour les subventions aux cours sont plafonnés à
@@ -1206,21 +1386,13 @@ Les moyens disponibles pour les subventions aux cours sont plafonnés à
 Art. 82 Soutien général aux fédérations
 1
 Des subventions peuvent être octroyées
-a
-
-aux fédérations cantonales, en guise de soutien pour les prestations fournies aux associations sportives bernoises et à leurs membres,
+a * aux fédérations cantonales, en guise de soutien pour les prestations fournies aux clubs sportifs bernois et à leurs membres,
 b * aux fédérations intercantonales, de façon proportionnelle, pour autant que
-25 pour cent au moins des associations membres aient leur siège dans le
-canton.
+25 pour cent au moins des clubs membres aient leur siège dans le canton.
 2
 Le Secrétariat général de la Direction de la sécurité fixe le montant possible
 des subventions par fédération pour une durée à déterminer, sur la base de
 toutes les demandes reçues à l'échéance du délai et en se fondant sur des critères objectifs.
-
-935.520
-
-24
-
 3
 
 Les moyens disponibles pour le soutien général aux fédérations sont plafonnés à 700'000 francs par année civile.
@@ -1233,9 +1405,17 @@ sportives bernois, individuellement ou par équipe, à des coupes ou des champio
 La sélection des participants et participantes a lieu à l'issue d'épreuves nationales ou internationales de qualification.
 3
 
-Sont imputables les frais de déplacement effectifs, à hauteur de 40 pour cent
-au plus, et les jours déterminés de participation à l'événement, à hauteur de
-40 francs par jour et par sportif ou sportive.
+La subvention comprend *
+
+a * un montant de 50 francs par jour et par sportive ou sportif,
+b * une part des frais de déplacement.
+4
+Les coûts particuliers engendrés par la participation de sportives handicapées
+et sportifs handicapés peuvent faire l'objet de subventions supplémentaires. *
+
+935.520
+
+28
 
 4.3.5 Autres formes de promotion du sport
 Art. 84 Principes
@@ -1243,13 +1423,10 @@ Art. 84 Principes
 Des subventions peuvent être octroyées pour des mesures de promotion du
 sport dans les domaines suivants:
 a
-b
-c
-
 compétitions sportives,
-manifestations de sport populaire,
+b * grandes manifestations de sport populaire,
+c
 projets particuliers de promotion du sport.
-
 Art. 85 Conditions pour le subventionnement de compétitions sportives
 1
 Des subventions peuvent être octroyées pour des compétitions sportives organisées par des entités cantonales bernoises et se déroulant
@@ -1261,32 +1438,44 @@ dans d'autres cantons, à l'intention de sportifs et sportives bernois.
 2
 Les compétitions sportives organisées par des entités extérieures au canton
 et se déroulant dans le canton peuvent être subventionnées à hauteur de la
-moitié du taux applicable si des associations bernoises et des sportifs et sportives bernois y participent. La part des associations bernoises et des sportifs et
-sportives bernois doit s'élever à 25 pour cent au moins du nombre total de participants.
+moitié du taux applicable si des clubs bernois et des sportifs et sportives bernois y participent. La part des clubs bernois et des sportifs et sportives bernois
+doit s'élever à 25 pour cent au moins du nombre total de participants. *
 Art. 86 Montant des subventions aux compétitions sportives
 1
-Les subventions comprennent
+Les subventions pour des compétitions sportives ne peuvent pas être inférieures à 100 francs et comprennent *
 a
 b
 
 deux francs par sportif participant ou sportive participante,
 20 pour cent des frais de compétition imputables.
-
-25
 2
-
-935.520
-
 Ne sont pas imputables, en particulier, les frais relatifs
-
 a
 b
 
 aux prix en espèces,
 aux VIP et aux sponsors.
 3
-Les moyens disponibles par compétition sportive sont plafonnés à
-10'000 francs.
+Les moyens disponibles par compétition sportive sont plafonnés *
+a * à 30'000 francs en règle générale,
+b * à 100'000 francs pour certaines compétitions, en particulier d'importance
+cantonale ou nationale,
+c * à 500'000 francs pour des championnats européens ou mondiaux ou des
+manifestations sportives spéciales destinées aux personnes handicapées,
+d * à un million de francs pour des fêtes fédérales.
+
+29
+
+935.520
+
+3a
+
+Le montant peut être augmenté de 20 pour cent au plus pour les compétitions sportives destinées aux personnes handicapées ou dans lesquelles leur
+participation est possible. *
+3b
+
+Le Secrétariat général de la Direction de la sécurité établit et publie une liste
+des compétitions donnant droit aux subventions en vertu de l'alinéa 3, lettre b. *
 4
 
 a
@@ -1300,13 +1489,13 @@ Conseil-exécutif pour approbation.
 
 Art. 87 Demandes de subvention pour des compétitions sportives
 1
-La demande doit être déposée auprès du Secrétariat général de la Direction
-de la sécurité avec les documents requis et définitifs au plus tard à la fin de
-l'année civile suivant la compétition sportive. *
+La demande de subvention pour une compétition sportive doit être déposée
+auprès du Secrétariat général de la Direction de la sécurité au plus tard
+30 jours avant le début de la compétition concernée. *
 Art. 88 Grandes manifestations de sport populaire
 1
 Des subventions peuvent être octroyées pour les grandes manifestations de
-sport populaire qui
+sport populaire sans caractère de compétition qui *
 a
 
 sont organisées exclusivement par des entités cantonales bernoises et se
@@ -1315,8 +1504,7 @@ b
 s'étendent sur plusieurs cantons et ont lieu à 15 pour cent au moins dans
 le canton.
 2
-Elles sont plafonnées à 10'000 francs par manifestation et à 300'000 francs
-par an au total.
+Elles sont plafonnées à 30'000 francs par manifestation. *
 3
 
 Les subventions aux projets visés à l'alinéa 1, lettre b sont proportionnelles à
@@ -1324,23 +1512,25 @@ la part du projet se déroulant dans le canton.
 Art. 89 Projets particuliers de promotion du sport
 1
 Des subventions peuvent être octroyées, à titre de financement initial, pour
-des projets particuliers de promotion du sport, en particulier dans le domaine
-du sport populaire, s'ils sont uniques et revêtent une importance considérable
-pour le canton, jusqu'à concurrence de 500'000 francs par an.
+des projets particuliers suprarégionaux de promotion du sport dans le canton,
+en particulier dans le domaine du sport populaire, jusqu'à concurrence de
+500'000 francs par an. *
 2
 
-Les conditions énumérées ci-après s'appliquent aux projets visés à l'alinéa 1
-qui sont placés sous la responsabilité du canton:
-a
-b
-
-ce dernier supporte un tiers au moins des frais;
-un projet au plus par an peut être soutenu.
+Pour les projets visés à l'alinéa 1 qui sont placés sous la responsabilité du
+canton: *
+a * ce dernier supporte un tiers au moins des frais.
+b* …
 
 935.520
 
-26
+30
 
+2a
+
+Des subventions peuvent être octroyées à des communes, une fois par an et
+jusqu'à concurrence de 10'000 francs, pour des nouvelles mesures d'encouragement du sport rendant une activité physique accessible facilement à une
+grande partie de la population. *
 3
 
 La demande doit parvenir au Secrétariat général de la Direction de la sécurité
@@ -1379,21 +1569,19 @@ et le Fonds du sport.
 
 Les frais de gestion sont mis à la charge des fonds et approuvés par le
 Conseil-exécutif et le Grand Conseil dans le cadre des comptes annuels.
+8)
+
+RSB 620.0
+
+31
+
+935.520
+
 3
 
 L'autorisation de deux personnes est nécessaire pour disposer des moyens
 des fonds. Les dispositions pertinentes de l'ordonnance du 16 novembre 2022
 sur les finances (OFin)9) s'appliquent par analogie. *
-8)
-9)
-
-RSB 620.0
-RSB 621.1
-
-27
-
-935.520
-
 Art. 94 Placement
 1
 Les moyens du Fonds de loterie et du Fonds du sport sont placés à l'Administration des finances.
@@ -1426,6 +1614,17 @@ Les demandes de subvention relevant de la compétence du Grand Conseil en
 matière d'autorisation de dépenses sont examinées selon l'ancien droit si le
 Conseil-exécutif a arrêté sa proposition à l'intention du Grand Conseil sous le
 régime de la loi du 4 mai 1993 sur les loteries (LLot)10).
+
+9)
+10)
+
+RSB 621.1
+RSB 935.52
+
+935.520
+
+32
+
 Art. 97 Délais applicables aux demandes de subvention
 1
 Pour les subventions par personne à charge du Fonds de loterie, le premier
@@ -1435,14 +1634,6 @@ délai de dépôt des demandes échoit le 30 juin 2021.
 Pour les costumes folkloriques, les uniformes et les instruments acquis jusqu'à la fin de l'année 2020 dans la catégorie définie à l'article 46, alinéa 1,
 lettre a, les demandes de subvention peuvent être déposées jusqu'au 30 mars
 2021. Elles sont régies par l'ancien droit.
-10)
-
-RSB 935.52
-
-935.520
-
-28
-
 3
 
 Dans le domaine de la coopération au développement, les requérants et requérantes disposant du label de qualité du code d'honneur du Réseau évangélique suisse peuvent déposer des demandes jusqu'au 28 février 2021.
@@ -1469,36 +1660,33 @@ Art. 99 Modification d'actes législatifs
 Les actes législatifs suivants sont modifiés:
 a
 b
-c
-d
-e
 
 11)
+12)
 
 ordonnance du 2 novembre 2005 sur le statut particulier du Jura bernois
 et sur la minorité francophone du district bilingue de Bienne (ordonnance
 sur le statut particulier, OStP)11),
 ordonnance du 11 novembre 1987 sur le crédit de représentation du
 Conseil-exécutif12),
+
+RSB 102.111
+RSB 152.061
+
+33
+
+935.520
+
+c
+
 ordonnance du 22 février 1995 fixant les émoluments de l'administration
 cantonale (ordonnance sur les émoluments; OEmo)13),
 ordonnance du 13 novembre 2013 sur l'encouragement des activités
 culturelles (OEAC)14),
 ordonnance du 25 octobre 2000 sur la protection du patrimoine (OPat)15).
 
-RSB 102.111
-RSB 152.061
-13)
-RSB 154.21
-14)
-RSB 423.411.1
-15)
-RSB 426.411
-12)
-
-29
-
-935.520
+d
+e
 
 Art. 100 Abrogation d'actes législatifs
 1
@@ -1523,23 +1711,53 @@ Les demandes pendantes en première instance au moment de l'entrée en vigueur d
 
 Les promesses de subvention accordées selon l'ancien droit restent valables.
 
-Berne, le 2 décembre 2020
+T2 Dispositions transitoires de la modification du 04.03.2026 *
+Art. T2-1 *
+1
+Les demandes pendantes en première instance au moment de l'entrée en vigueur de la présente modification sont régies par le nouveau droit.
+2
 
+Les promesses de subvention accordées selon l'ancien droit restent valables.
+
+3
+
+Dans le domaine de la relève dans le sport de compétition, le délai pour le dépôt d'une première demande est le 31 juillet 2026 pour les organismes nouvellement subventionnables conformément à l'article 80, alinéa 2, lettres c et d.
+
+13)
+
+RSB 154.21
+RSB 423.411.1
+RSB 426.411
 16)
-
 RSB 437.63
+17)
 RSB 935.520
 18)
 RSB 935.551
-17)
+14)
+15)
+
+935.520
+
+34
+
+4
+
+Pour les compétitions sportives de 2026 visées à l'article 85, les demandes
+peuvent être déposées jusqu'à la fin de l'année 2026, en dérogation à l'article 87, alinéa 1.
+Art. T2-2 *
+1
+L'article 11, alinéa 3 est applicable à partir du 1er janvier 2027.
+
+Berne, le 2 décembre 2020
 
 Au nom du Conseil-exécutif,
 le président: Schnegg
 le chancelier: Auer
 
-935.520
+35
 
-30
+935.520
 
 Tableau des modifications par date de décision
 Décision
@@ -1574,6 +1792,16 @@ Décision
 11.01.2023
 11.01.2023
 11.01.2023
+04.03.2026
+04.03.2026
+04.03.2026
+04.03.2026
+04.03.2026
+04.03.2026
+04.03.2026
+04.03.2026
+04.03.2026
+04.03.2026
 
 Entrée en vigueur
 01.01.2021
@@ -1607,6 +1835,16 @@ Entrée en vigueur
 01.03.2023
 01.03.2023
 01.03.2023
+01.05.2026
+01.05.2026
+01.05.2026
+01.05.2026
+01.05.2026
+01.05.2026
+01.05.2026
+01.05.2026
+01.05.2026
+01.05.2026
 
 Elément
 
@@ -1645,6 +1883,16 @@ Art. 87 al. 1
 Art. 93 al. 3
 Titre 5a
 Art. 94a
+Art. 2 al. 2
+Art. 2 al. 2, a
+Art. 2 al. 2, b
+Art. 2 al. 4
+Art. 8 al. 1
+Art. 11 al. 2
+Art. 11 al. 3
+Art. 12 al. 2
+Art. 15 al. 1
+Art. 15 al. 2
 
 première version
 modifié
@@ -1677,6 +1925,16 @@ modifié
 modifié
 introduit
 introduit
+modifié
+modifié
+modifié
+introduit
+modifié
+modifié
+introduit
+modifié
+modifié
+modifié
 
 20-133
 22-045
@@ -1709,8 +1967,578 @@ introduit
 23-006
 23-006
 23-006
+26-010
+26-010
+26-010
+26-010
+26-010
+26-010
+26-010
+26-010
+26-010
+26-010
 
-31
+935.520
+Décision
+04.03.2026
+04.03.2026
+04.03.2026
+04.03.2026
+04.03.2026
+04.03.2026
+04.03.2026
+04.03.2026
+04.03.2026
+04.03.2026
+04.03.2026
+04.03.2026
+04.03.2026
+04.03.2026
+04.03.2026
+04.03.2026
+04.03.2026
+04.03.2026
+04.03.2026
+04.03.2026
+04.03.2026
+04.03.2026
+04.03.2026
+04.03.2026
+04.03.2026
+04.03.2026
+04.03.2026
+04.03.2026
+04.03.2026
+04.03.2026
+04.03.2026
+04.03.2026
+04.03.2026
+04.03.2026
+04.03.2026
+04.03.2026
+04.03.2026
+04.03.2026
+04.03.2026
+04.03.2026
+04.03.2026
+04.03.2026
+04.03.2026
+04.03.2026
+
+36
+Entrée en vigueur
+01.05.2026
+01.05.2026
+01.05.2026
+01.05.2026
+01.05.2026
+01.05.2026
+01.05.2026
+01.05.2026
+01.05.2026
+01.05.2026
+01.05.2026
+01.05.2026
+01.05.2026
+01.05.2026
+01.05.2026
+01.05.2026
+01.05.2026
+01.05.2026
+01.05.2026
+01.05.2026
+01.05.2026
+01.05.2026
+01.05.2026
+01.05.2026
+01.05.2026
+01.05.2026
+01.05.2026
+01.05.2026
+01.05.2026
+01.05.2026
+01.05.2026
+01.05.2026
+01.05.2026
+01.05.2026
+01.05.2026
+01.05.2026
+01.05.2026
+01.05.2026
+01.05.2026
+01.05.2026
+01.05.2026
+01.05.2026
+01.05.2026
+01.05.2026
+
+Elément
+
+Modification
+
+Référence ROB
+
+Art. 15 al. 3
+Art. 17 al. 1
+Art. 17 al. 2a
+Art. 17 al. 3
+Art. 21 al. 1, b
+Art. 21 al. 2
+Art. 23 al. 1
+Art. 23 al. 1, a
+Art. 23 al. 1, b
+Art. 23 al. 1, c
+Art. 23 al. 1, d
+Art. 28 al. 1, b
+Art. 30 al. 1, d
+Art. 30 al. 1, e
+Art. 42 al. 1a
+Art. 43 al. 1
+Art. 44 al. 1, c1
+Art. 45 al. 2a
+Art. 45 al. 3a
+Art. 45 al. 3b
+Art. 45 al. 4
+Art. 46 al. 1, b
+Art. 46 al. 1, c
+Art. 47 al. 2
+Art. 48 al. 2
+Art. 48 al. 2, a
+Art. 48 al. 2, b
+Art. 48 al. 2, c
+Art. 48 al. 3
+Art. 53 al. 1
+Art. 53 al. 1a
+Art. 54 al. 1
+Art. 54 al. 2a
+Art. 60a
+Art. 62 al. 4
+Art. 63 al. 1
+Art. 63a
+Art. 66 al. 1a
+Art. 70 al. 1, a
+Art. 70 al. 1, b
+Art. 70 al. 1, c
+Art. 70 al. 1, c, 1.
+Art. 70 al. 1, c, 2.
+Art. 70 al. 1, f
+
+abrogé
+modifié
+introduit
+modifié
+modifié
+introduit
+modifié
+abrogé
+abrogé
+abrogé
+abrogé
+modifié
+modifié
+introduit
+introduit
+modifié
+introduit
+introduit
+introduit
+introduit
+modifié
+modifié
+introduit
+modifié
+modifié
+introduit
+introduit
+introduit
+introduit
+modifié
+introduit
+modifié
+introduit
+introduit
+introduit
+modifié
+introduit
+introduit
+modifié
+modifié
+modifié
+introduit
+introduit
+modifié
+
+26-010
+26-010
+26-010
+26-010
+26-010
+26-010
+26-010
+26-010
+26-010
+26-010
+26-010
+26-010
+26-010
+26-010
+26-010
+26-010
+26-010
+26-010
+26-010
+26-010
+26-010
+26-010
+26-010
+26-010
+26-010
+26-010
+26-010
+26-010
+26-010
+26-010
+26-010
+26-010
+26-010
+26-010
+26-010
+26-010
+26-010
+26-010
+26-010
+26-010
+26-010
+26-010
+26-010
+26-010
+
+37
+Décision
+04.03.2026
+04.03.2026
+04.03.2026
+04.03.2026
+04.03.2026
+04.03.2026
+04.03.2026
+04.03.2026
+04.03.2026
+04.03.2026
+04.03.2026
+04.03.2026
+04.03.2026
+04.03.2026
+04.03.2026
+04.03.2026
+04.03.2026
+04.03.2026
+04.03.2026
+04.03.2026
+04.03.2026
+04.03.2026
+04.03.2026
+04.03.2026
+04.03.2026
+04.03.2026
+04.03.2026
+04.03.2026
+04.03.2026
+04.03.2026
+04.03.2026
+04.03.2026
+04.03.2026
+04.03.2026
+04.03.2026
+04.03.2026
+04.03.2026
+04.03.2026
+04.03.2026
+04.03.2026
+04.03.2026
+04.03.2026
+04.03.2026
+04.03.2026
+
+935.520
+Entrée en vigueur
+01.05.2026
+01.05.2026
+01.05.2026
+01.05.2026
+01.05.2026
+01.05.2026
+01.05.2026
+01.05.2026
+01.05.2026
+01.05.2026
+01.05.2026
+01.05.2026
+01.05.2026
+01.05.2026
+01.05.2026
+01.05.2026
+01.05.2026
+01.05.2026
+01.05.2026
+01.05.2026
+01.05.2026
+01.05.2026
+01.05.2026
+01.05.2026
+01.05.2026
+01.05.2026
+01.05.2026
+01.05.2026
+01.05.2026
+01.05.2026
+01.05.2026
+01.05.2026
+01.05.2026
+01.05.2026
+01.05.2026
+01.05.2026
+01.05.2026
+01.05.2026
+01.05.2026
+01.05.2026
+01.05.2026
+01.05.2026
+01.05.2026
+01.05.2026
+
+Elément
+
+Modification
+
+Référence ROB
+
+Art. 70 al. 1, g
+Art. 70 al. 1, h
+Art. 71 al. 4
+Art. 72 al. 1
+Art. 72 al. 2
+Art. 73 al. 1
+Art. 73 al. 1a
+Art. 73 al. 2
+Art. 73 al. 4
+Art. 74 al. 1
+Art. 74 al. 2
+Art. 74 al. 3
+Art. 75 al. 1
+Art. 75 al. 1, a
+Art. 75 al. 1, b
+Art. 75 al. 2
+Art. 77 al. 3
+Titre 4.3.4
+Art. 78 al. 1, a
+Art. 78a
+Art. 79 al. 1
+Art. 79 al. 2
+Art. 79 al. 2, a
+Art. 79 al. 2, b
+Art. 79 al. 3
+Art. 79 al. 4
+Art. 80 al. 1
+Art. 80 al. 2, c
+Art. 80 al. 2, d
+Art. 80 al. 3, b
+Art. 81 al. 2a
+Art. 82 al. 1, a
+Art. 82 al. 1, b
+Art. 83 al. 3
+Art. 83 al. 3, a
+Art. 83 al. 3, b
+Art. 83 al. 4
+Art. 84 al. 1, b
+Art. 85 al. 2
+Art. 86 al. 1
+Art. 86 al. 3
+Art. 86 al. 3, a
+Art. 86 al. 3, b
+Art. 86 al. 3, c
+
+introduit
+introduit
+introduit
+modifié
+modifié
+modifié
+introduit
+modifié
+introduit
+modifié
+abrogé
+introduit
+modifié
+introduit
+introduit
+modifié
+introduit
+modifié
+modifié
+introduit
+modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+modifié
+modifié
+introduit
+modifié
+introduit
+modifié
+modifié
+modifié
+introduit
+introduit
+introduit
+modifié
+modifié
+modifié
+modifié
+introduit
+introduit
+introduit
+
+26-010
+26-010
+26-010
+26-010
+26-010
+26-010
+26-010
+26-010
+26-010
+26-010
+26-010
+26-010
+26-010
+26-010
+26-010
+26-010
+26-010
+26-010
+26-010
+26-010
+26-010
+26-010
+26-010
+26-010
+26-010
+26-010
+26-010
+26-010
+26-010
+26-010
+26-010
+26-010
+26-010
+26-010
+26-010
+26-010
+26-010
+26-010
+26-010
+26-010
+26-010
+26-010
+26-010
+26-010
+
+935.520
+Décision
+04.03.2026
+04.03.2026
+04.03.2026
+04.03.2026
+04.03.2026
+04.03.2026
+04.03.2026
+04.03.2026
+04.03.2026
+04.03.2026
+04.03.2026
+04.03.2026
+04.03.2026
+04.03.2026
+04.03.2026
+
+38
+Entrée en vigueur
+01.05.2026
+01.05.2026
+01.05.2026
+01.05.2026
+01.05.2026
+01.05.2026
+01.05.2026
+01.05.2026
+01.05.2026
+01.05.2026
+01.05.2026
+01.05.2026
+01.05.2026
+01.05.2026
+01.05.2026
+
+Elément
+
+Modification
+
+Référence ROB
+
+Art. 86 al. 3, d
+Art. 86 al. 3a
+Art. 86 al. 3b
+Art. 87 al. 1
+Art. 88 al. 1
+Art. 88 al. 2
+Art. 89 al. 1
+Art. 89 al. 2
+Art. 89 al. 2, a
+Art. 89 al. 2, b
+Art. 89 al. 2a
+Titre T2
+Art. T2-1
+Art. T2-2
+Annexe A3
+
+introduit
+introduit
+introduit
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+abrogé
+introduit
+introduit
+introduit
+introduit
+Contenu modifié
+
+26-010
+26-010
+26-010
+26-010
+26-010
+26-010
+26-010
+26-010
+26-010
+26-010
+26-010
+26-010
+26-010
+26-010
+26-010
+
+39
 
 935.520
 
@@ -1720,25 +2548,704 @@ Elément
 Décision
 
 Texte législatif
+Art. 2 al. 2
+Art. 2 al. 2, a
+Art. 2 al. 2, b
+Art. 2 al. 4
 Art. 4 al. 1, a
 Art. 4 al. 3
 Art. 8 al. 1
+Art. 8 al. 1
+Art. 11 al. 2
+Art. 11 al. 3
+Art. 12 al. 2
+Art. 15 al. 1
+Art. 15 al. 2
+Art. 15 al. 3
+Art. 17 al. 1
 Art. 17 al. 2
+Art. 17 al. 2a
+Art. 17 al. 3
 Art. 20 al. 1
+Art. 21 al. 1, b
+Art. 21 al. 2
 Art. 23 al. 1
+Art. 23 al. 1
+Art. 23 al. 1, a
+Art. 23 al. 1, b
+Art. 23 al. 1, c
+Art. 23 al. 1, d
+Art. 28 al. 1, b
+Art. 30 al. 1, d
+Art. 30 al. 1, e
 Art. 39 al. 1
+Art. 42 al. 1a
+Art. 43 al. 1
+Art. 44 al. 1, c1
+Art. 45 al. 2a
+Art. 45 al. 3a
+Art. 45 al. 3b
+Art. 45 al. 4
+Art. 46 al. 1, b
+Art. 46 al. 1, c
+
+02.12.2020
+04.03.2026
+04.03.2026
+04.03.2026
+04.03.2026
+11.01.2023
+11.01.2023
+25.05.2022
+04.03.2026
+04.03.2026
+04.03.2026
+04.03.2026
+04.03.2026
+04.03.2026
+04.03.2026
+04.03.2026
+11.01.2023
+04.03.2026
+04.03.2026
+11.01.2023
+04.03.2026
+04.03.2026
+11.01.2023
+04.03.2026
+04.03.2026
+04.03.2026
+04.03.2026
+04.03.2026
+04.03.2026
+04.03.2026
+04.03.2026
+11.01.2023
+04.03.2026
+04.03.2026
+04.03.2026
+04.03.2026
+04.03.2026
+04.03.2026
+04.03.2026
+04.03.2026
+04.03.2026
+
+Entrée en vigueur
+01.01.2021
+01.05.2026
+01.05.2026
+01.05.2026
+01.05.2026
+01.03.2023
+01.03.2023
+01.07.2022
+01.05.2026
+01.05.2026
+01.05.2026
+01.05.2026
+01.05.2026
+01.05.2026
+01.05.2026
+01.05.2026
+01.03.2023
+01.05.2026
+01.05.2026
+01.03.2023
+01.05.2026
+01.05.2026
+01.03.2023
+01.05.2026
+01.05.2026
+01.05.2026
+01.05.2026
+01.05.2026
+01.05.2026
+01.05.2026
+01.05.2026
+01.03.2023
+01.05.2026
+01.05.2026
+01.05.2026
+01.05.2026
+01.05.2026
+01.05.2026
+01.05.2026
+01.05.2026
+01.05.2026
+
+Modification
+
+Référence ROB
+
+première version
+modifié
+modifié
+modifié
+introduit
+modifié
+abrogé
+modifié
+modifié
+modifié
+introduit
+modifié
+modifié
+modifié
+abrogé
+modifié
+modifié
+introduit
+modifié
+modifié
+modifié
+introduit
+modifié
+modifié
+abrogé
+abrogé
+abrogé
+abrogé
+modifié
+modifié
+introduit
+modifié
+introduit
+modifié
+introduit
+introduit
+introduit
+introduit
+modifié
+modifié
+introduit
+
+20-133
+26-010
+26-010
+26-010
+26-010
+23-006
+23-006
+22-045
+26-010
+26-010
+26-010
+26-010
+26-010
+26-010
+26-010
+26-010
+23-006
+26-010
+26-010
+23-006
+26-010
+26-010
+23-006
+26-010
+26-010
+26-010
+26-010
+26-010
+26-010
+26-010
+26-010
+23-006
+26-010
+26-010
+26-010
+26-010
+26-010
+26-010
+26-010
+26-010
+26-010
+
+935.520
+
+40
+
+Elément
+
+Décision
+
+Art. 47 al. 2
+Art. 48 al. 2
+Art. 48 al. 2, a
+Art. 48 al. 2, b
+Art. 48 al. 2, c
+Art. 48 al. 3
 Art. 49 al. 2a
+Art. 53 al. 1
+Art. 53 al. 1a
 Art. 53 al. 3
 Art. 53 al. 3, a
 Art. 53 al. 3, b
+Art. 54 al. 1
+Art. 54 al. 2a
 Art. 60 al. 1
+Art. 60a
+Art. 62 al. 4
+Art. 63 al. 1
+Art. 63a
+Art. 66 al. 1a
 Art. 69 al. 3, c
 Art. 69 al. 3, e
+Art. 70 al. 1, a
+Art. 70 al. 1, b
+Art. 70 al. 1, c
+Art. 70 al. 1, c, 1.
+Art. 70 al. 1, c, 2.
+Art. 70 al. 1, f
+Art. 70 al. 1, g
+Art. 70 al. 1, h
+Art. 71 al. 4
+Art. 72 al. 1
+Art. 72 al. 2
+Art. 73 al. 1
+Art. 73 al. 1a
+Art. 73 al. 2
+Art. 73 al. 4
+Art. 74 al. 1
+Art. 74 al. 2
+Art. 74 al. 3
+Art. 75 al. 1
+Art. 75 al. 1, a
+Art. 75 al. 1, b
+Art. 75 al. 2
+
+04.03.2026
+04.03.2026
+04.03.2026
+04.03.2026
+04.03.2026
+04.03.2026
+25.05.2022
+04.03.2026
+04.03.2026
+25.05.2022
+25.05.2022
+25.05.2022
+04.03.2026
+04.03.2026
+11.01.2023
+04.03.2026
+04.03.2026
+04.03.2026
+04.03.2026
+04.03.2026
+25.05.2022
+25.05.2022
+04.03.2026
+04.03.2026
+04.03.2026
+04.03.2026
+04.03.2026
+04.03.2026
+04.03.2026
+04.03.2026
+04.03.2026
+04.03.2026
+04.03.2026
+04.03.2026
+04.03.2026
+04.03.2026
+04.03.2026
+04.03.2026
+04.03.2026
+04.03.2026
+04.03.2026
+04.03.2026
+04.03.2026
+04.03.2026
+
+Entrée en vigueur
+01.05.2026
+01.05.2026
+01.05.2026
+01.05.2026
+01.05.2026
+01.05.2026
+01.07.2022
+01.05.2026
+01.05.2026
+01.07.2022
+01.07.2022
+01.07.2022
+01.05.2026
+01.05.2026
+01.03.2023
+01.05.2026
+01.05.2026
+01.05.2026
+01.05.2026
+01.05.2026
+01.07.2022
+01.07.2022
+01.05.2026
+01.05.2026
+01.05.2026
+01.05.2026
+01.05.2026
+01.05.2026
+01.05.2026
+01.05.2026
+01.05.2026
+01.05.2026
+01.05.2026
+01.05.2026
+01.05.2026
+01.05.2026
+01.05.2026
+01.05.2026
+01.05.2026
+01.05.2026
+01.05.2026
+01.05.2026
+01.05.2026
+01.05.2026
+
+Modification
+
+Référence ROB
+
+modifié
+modifié
+introduit
+introduit
+introduit
+introduit
+introduit
+modifié
+introduit
+modifié
+introduit
+introduit
+modifié
+introduit
+modifié
+introduit
+introduit
+modifié
+introduit
+introduit
+modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+introduit
+modifié
+introduit
+introduit
+introduit
+modifié
+modifié
+modifié
+introduit
+modifié
+introduit
+modifié
+abrogé
+introduit
+modifié
+introduit
+introduit
+modifié
+
+26-010
+26-010
+26-010
+26-010
+26-010
+26-010
+22-045
+26-010
+26-010
+22-045
+22-045
+22-045
+26-010
+26-010
+23-006
+26-010
+26-010
+26-010
+26-010
+26-010
+22-045
+22-045
+26-010
+26-010
+26-010
+26-010
+26-010
+26-010
+26-010
+26-010
+26-010
+26-010
+26-010
+26-010
+26-010
+26-010
+26-010
+26-010
+26-010
+26-010
+26-010
+26-010
+26-010
+26-010
+
+41
+
+935.520
+
+Elément
+
+Décision
+
+Art. 77 al. 3
+Titre 4.3.4
+Art. 78 al. 1, a
+Art. 78a
+Art. 79 al. 1
+Art. 79 al. 2
+Art. 79 al. 2, a
+Art. 79 al. 2, b
+Art. 79 al. 3
+Art. 79 al. 4
+Art. 80 al. 1
 Art. 80 al. 1
 Art. 80 al. 1a
+Art. 80 al. 2, c
+Art. 80 al. 2, d
+Art. 80 al. 3, b
+Art. 81 al. 2a
+Art. 82 al. 1, a
 Art. 82 al. 1, b
+Art. 82 al. 1, b
+Art. 83 al. 3
+Art. 83 al. 3, a
+Art. 83 al. 3, b
+Art. 83 al. 4
+Art. 84 al. 1, b
+Art. 85 al. 2
+Art. 86 al. 1
+Art. 86 al. 3
+Art. 86 al. 3, a
+Art. 86 al. 3, b
+Art. 86 al. 3, c
+Art. 86 al. 3, d
+Art. 86 al. 3a
+Art. 86 al. 3b
 Art. 87 al. 1
+Art. 87 al. 1
+Art. 88 al. 1
+Art. 88 al. 2
+Art. 89 al. 1
+Art. 89 al. 2
+Art. 89 al. 2, a
+Art. 89 al. 2, b
+Art. 89 al. 2a
 Art. 90 al. 1
+
+04.03.2026
+04.03.2026
+04.03.2026
+04.03.2026
+04.03.2026
+04.03.2026
+04.03.2026
+04.03.2026
+04.03.2026
+04.03.2026
+25.05.2022
+04.03.2026
+25.05.2022
+04.03.2026
+04.03.2026
+04.03.2026
+04.03.2026
+04.03.2026
+25.05.2022
+04.03.2026
+04.03.2026
+04.03.2026
+04.03.2026
+04.03.2026
+04.03.2026
+04.03.2026
+04.03.2026
+04.03.2026
+04.03.2026
+04.03.2026
+04.03.2026
+04.03.2026
+04.03.2026
+04.03.2026
+11.01.2023
+04.03.2026
+04.03.2026
+04.03.2026
+04.03.2026
+04.03.2026
+04.03.2026
+04.03.2026
+04.03.2026
+16.11.2022
+
+Entrée en vigueur
+01.05.2026
+01.05.2026
+01.05.2026
+01.05.2026
+01.05.2026
+01.05.2026
+01.05.2026
+01.05.2026
+01.05.2026
+01.05.2026
+01.07.2022
+01.05.2026
+01.07.2022
+01.05.2026
+01.05.2026
+01.05.2026
+01.05.2026
+01.05.2026
+01.07.2022
+01.05.2026
+01.05.2026
+01.05.2026
+01.05.2026
+01.05.2026
+01.05.2026
+01.05.2026
+01.05.2026
+01.05.2026
+01.05.2026
+01.05.2026
+01.05.2026
+01.05.2026
+01.05.2026
+01.05.2026
+01.03.2023
+01.05.2026
+01.05.2026
+01.05.2026
+01.05.2026
+01.05.2026
+01.05.2026
+01.05.2026
+01.05.2026
+01.01.2023
+
+Modification
+
+Référence ROB
+
+introduit
+modifié
+modifié
+introduit
+modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+modifié
+modifié
+introduit
+modifié
+introduit
+modifié
+introduit
+modifié
+modifié
+modifié
+modifié
+introduit
+introduit
+introduit
+modifié
+modifié
+modifié
+modifié
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+abrogé
+introduit
+modifié
+
+26-010
+26-010
+26-010
+26-010
+26-010
+26-010
+26-010
+26-010
+26-010
+26-010
+22-045
+26-010
+22-045
+26-010
+26-010
+26-010
+26-010
+26-010
+22-045
+26-010
+26-010
+26-010
+26-010
+26-010
+26-010
+26-010
+26-010
+26-010
+26-010
+26-010
+26-010
+26-010
+26-010
+26-010
+23-006
+26-010
+26-010
+26-010
+26-010
+26-010
+26-010
+26-010
+26-010
+22-099
+
+935.520
+
+42
+
+Elément
+
+Décision
+
 Art. 90 al. 1, a
 Art. 90 al. 1, b
 Art. 90 al. 1, c
@@ -1748,29 +3255,13 @@ Titre 5a
 Art. 94a
 Titre T1
 Art. T1-1
+Titre T2
+Art. T2-1
+Art. T2-2
 Annexe A1
 Annexe A3
+Annexe A3
 
-02.12.2020
-11.01.2023
-11.01.2023
-25.05.2022
-11.01.2023
-11.01.2023
-11.01.2023
-11.01.2023
-25.05.2022
-25.05.2022
-25.05.2022
-25.05.2022
-11.01.2023
-25.05.2022
-25.05.2022
-25.05.2022
-25.05.2022
-25.05.2022
-11.01.2023
-16.11.2022
 16.11.2022
 16.11.2022
 16.11.2022
@@ -1780,30 +3271,14 @@ Annexe A3
 11.01.2023
 25.05.2022
 25.05.2022
+04.03.2026
+04.03.2026
+04.03.2026
 25.05.2022
 25.05.2022
+04.03.2026
 
 Entrée en vigueur
-01.01.2021
-01.03.2023
-01.03.2023
-01.07.2022
-01.03.2023
-01.03.2023
-01.03.2023
-01.03.2023
-01.07.2022
-01.07.2022
-01.07.2022
-01.07.2022
-01.03.2023
-01.07.2022
-01.07.2022
-01.07.2022
-01.07.2022
-01.07.2022
-01.03.2023
-01.01.2023
 01.01.2023
 01.01.2023
 01.01.2023
@@ -1813,33 +3288,17 @@ Entrée en vigueur
 01.03.2023
 01.07.2022
 01.07.2022
+01.05.2026
+01.05.2026
+01.05.2026
 01.07.2022
 01.07.2022
+01.05.2026
 
 Modification
 
 Référence ROB
 
-première version
-modifié
-abrogé
-modifié
-modifié
-modifié
-modifié
-modifié
-introduit
-modifié
-introduit
-introduit
-modifié
-modifié
-modifié
-modifié
-introduit
-modifié
-modifié
-modifié
 modifié
 modifié
 modifié
@@ -1849,29 +3308,13 @@ introduit
 introduit
 introduit
 introduit
+introduit
+introduit
+introduit
+Contenu modifié
 Contenu modifié
 Contenu modifié
 
-20-133
-23-006
-23-006
-22-045
-23-006
-23-006
-23-006
-23-006
-22-045
-22-045
-22-045
-22-045
-23-006
-22-045
-22-045
-22-045
-22-045
-22-045
-23-006
-22-099
 22-099
 22-099
 22-099
@@ -1881,8 +3324,12 @@ Contenu modifié
 23-006
 22-045
 22-045
+26-010
+26-010
+26-010
 22-045
 22-045
+26-010
 
 1
 
@@ -2096,7 +3543,7 @@ imputables
 935.520-A3
 
 Annexe 3 à l'article 40, alinéa 1
-(état au 01.07.2022)
+(état au 01.05.2026)
 
 Art. A3-1 Délais et échéances
 1 Les demandes de subvention à charge du Fonds de loterie doivent être
@@ -2162,14 +3609,30 @@ cours,
 2
 
 935.520-A3
+f1
+
+f2
+
 g
 
+domaine de la société, catégorie
+de l'inclusion, subventions pour
+des projets conformément à
+l'article 63a, alinéa 1, lettre a,
+domaine de la société, catégorie
+de l'inclusion, subventions pour
+des camps conformément à
+l'article 63a, alinéa 1, lettre b,
 domaine des subventions
 périodiques pour la conservation et
 l'entretien de monuments
 historiques d'importance nationale
 conformément aux articles 66 à 68,
 
+le 31 août de l'année civile en
+cours,
+le 31 janvier pour l'année
+précédente,
 pour la première demande
 déposée, au moins deux ans avant
 le début d'une nouvelle période de
@@ -2185,14 +3648,10 @@ b
 
 c
 
-d
+c1
 
-e
-
-f
-
-domaine de la construction et de la
-remise en état d'infrastructures
+domaine de la construction et de
+la remise en état d'infrastructures
 sportives, catégorie des grands
 engins d'entretien conformément
 aux articles 71, alinéa 1, lettre c et
@@ -2202,25 +3661,18 @@ subventions pour l'acquisition de
 matériel sportif mobile
 conformément à l'article 75,
 domaine de la promotion des
-associations et des fédérations,
-catégorie de la relève dans le sport
-populaire conformément à
+clubs et des fédérations, catégorie
+de la promotion de la relève dans
+le sport populaire conformément à
 l'article 79,
 domaine de la promotion des
-associations et des fédérations,
-catégorie de la relève dans le sport
-de compétition conformément à
-l'article 80,
-domaine de la promotion des
-associations et des fédérations,
-catégorie des cours conformément
-à l'article 81,
-domaine du soutien général aux
-fédérations, catégorie du soutien
-général aux fédérations,
+clubs et des fédérations, catégorie
+des camps sportifs destinés aux
+jeunes conformément à
+l'article 79, alinéa 4,
 
-60 jours après l'acquisition de
-l'engin d'entretien,
+le 31 décembre de l'année suivant
+l'acquisition de l'engin d'entretien,
 
 le 31 décembre de l'année suivant
 l'acquisition du matériel sportif (la
@@ -2228,18 +3680,19 @@ date de la facture faisant foi),
 le 31 janvier de l'année civile en
 cours,
 
-le 30 juin des années civiles
-impaires,
-
-trois mois après la clôture de
-l'exercice de la fédération,
-
-le 30 juin des années civiles
-paires,
+le 31 mars de l'année civile en
+cours,
 
 3
 
 935.520-A3
+c2
+
+d
+
+e
+
+f
 
 g
 
@@ -2247,13 +3700,32 @@ h
 
 i
 
-subventions aux fédérations
-conformément à l'article 82,
+domaine de la promotion des
+clubs et des fédérations, catégorie
+du soutien aux clubs dans le sport
+populaire conformément à
+l'article 78a,
+domaine de la promotion des
+clubs et des fédérations, catégorie
+de la relève dans le sport de
+compétition conformément à
+l'article 80,
+domaine de la promotion des
+clubs et des fédérations, catégorie
+des cours conformément à
+l'article 81,
 domaine du soutien général aux
-fédérations, catégorie de la
-participation à des compétitions
-sportives européennes
-conformément à l'article 83,
+clubs et aux fédérations, catégorie
+du soutien général aux
+fédérations, subventions aux
+fédérations conformément à
+l'article 82,
+domaine du soutien général aux
+clubs et aux fédérations, catégorie
+de la participation à des
+compétitions sportives
+européennes conformément à
+l'article 83,
 domaine des autres formes de
 promotion du sport, catégorie des
 compétitions sportives
@@ -2264,11 +3736,21 @@ grandes manifestations de sport
 populaire conformément à
 l'article 88,
 
-90 jours après la fin de la
-compétition,
+le 31 janvier de l'année civile en
+cours,
+
+le 30 juin des années civiles
+impaires,
+
+trois mois après la clôture de
+l'exercice de la fédération,
+le 30 juin des années civiles
+paires,
 
 le 31 décembre de l'année suivant
-la compétition,
+la participation à la compétition,
 
+au plus tard 30 jours avant la
+compétition,
 le 31 décembre de l'année suivant
 la manifestation.
