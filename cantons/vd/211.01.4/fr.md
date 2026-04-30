@@ -3,353 +3,187 @@ jurisdiction: "VD"
 number: "211.01.4"
 title: "RÈGLEMENT sur les médiateurs civils agréés"
 lang: "fr"
-version: "2025-06-01"
-source: "https://www.lexfind.ch/tolv/253200/fr"
+version: "2026-05-01"
+source: "https://prestations.vd.ch/pub/blv-publication/actes/consolide/211.01.4?id=890e27d0-9a1c-4282-ae21-e245383c8480"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24259"
-format: "pdf"
+format: "portal-html"
 ---
 
-Entrée en vigueur dès le 01.06.2025 (Actuelle)
-Document généré le : 01.06.2025
-
 RÈGLEMENT
+
 sur les médiateurs civils agréés
+
 (RMCA)
 
-211.01.4
-
 du 22 juin 2010
+
 LE TRIBUNAL CANTONAL DU CANTON DE VAUD
-vu l'article 40 du Code de droit privé judiciaire vaudois du 12 janvier 2010 [A]
+
+vu l'article 40 du Code de droit privé judiciaire vaudois du 12 janvier 2010[^1]
+
 arrête
-[A] Code de droit privé judiciaire vaudois du 12.01.2010 (BLV 211.02)
 
-Chapitre I
-Art. 1
+# Chapitre I Dispositions générales
 
-Dispositions générales
-2
+###### Art. 1[^2]
 
-1 Le présent règlement fixe le cadre de la prise en charge financière de la médiation par l'Etat, les
+<sup>1</sup> Le présent règlement fixe le cadre de la prise en charge financière de la médiation par l'Etat, les conditions d'exercice de l'activité de médiateur agréé et la procédure d'agrément.
 
-conditions d'exercice de l'activité de médiateur agréé et la procédure d'agrément.
+<sup>2</sup> Toute désignation de personnes, de statuts et de fonctions utilisée dans le présent règlement s'applique indifféremment aux hommes et aux femmes.
 
-2 Toute désignation de personnes, de statuts et de fonctions utilisée dans le présent règlement
+###### Art. 2 Liste des médiateurs civils agréés[^3]
 
-s'applique indifféremment aux hommes et aux femmes.
+<sup>1</sup> Les tribunaux tiennent à disposition des parties une liste des médiateurs civils agréés par le Tribunal cantonal qui en dresse le tableau et le tient à jour.
 
-Art. 2
+<sup>2</sup> La liste des médiateurs civils agréés est remise aux justiciables qui en font la demande ou lorsque le tribunal conseille ou recommande une médiation (art. 214, al. 1 et 218, al. 2 et 3 CPC) ; elle est publiée sur le site internet de l'ordre judiciaire.
 
-Liste des médiateurs civils agréés 2
+<sup>3</sup> La Cour administrative est compétente pour statuer sur l'inscription et la radiation d'un médiateur souhaitant figurer sur dite liste.
 
-1 Les tribunaux tiennent à disposition des parties une liste des médiateurs civils agréés par le Tribunal
+<sup>4</sup> La Cour administrative statue sur la base d'un préavis délivré par la commission prévue aux articles 10 et suivants du présent règlement.
 
-cantonal qui en dresse le tableau et le tient à jour.
+###### Art. 2a Prise en charge des coûts de la médiation par l'Etat[^4]
 
-2 La liste des médiateurs civils agréés est remise aux justiciables qui en font la demande ou lorsque le
+<sup>1</sup> La médiation à titre gratuit (art. 218 al. 2 CPC) ou sa prise en charge par l'assistance judiciaire (art. 39c CDPJ) ne peut être opérée que par un médiateur agréé.
 
-tribunal conseille ou recommande une médiation (art. 214, al. 1 et 218, al. 2 et 3 CPC) ; elle est publiée
-sur le site internet de l'ordre judiciaire.
-3 La Cour administrative est compétente pour statuer sur l'inscription et la radiation d'un médiateur
+<sup>2</sup> La rémunération du médiateur dans ce cadre relève du chapitre VI du présent règlement.
 
-souhaitant figurer sur dite liste.
+<sup>3</sup> L'intervention de plusieurs médiateurs simultanément sur la même situation (comédiation) doit être autorisée par le juge.
 
-4 La Cour administrative statue sur la base d'un préavis délivré par la commission prévue aux
+<sup>4</sup> Dans les cas où une partie ne bénéficie pas de la prise en charge des coûts par l'Etat, il lui revient de payer elle-même directement au médiateur sa part des coûts.
 
-articles 10 et suivants du présent règlement.
+# Chapitre II Conditions d'agrément et règles déontologiques
 
-Art. 2a
+###### Art. 3 Conditions d'inscription[^5]
 
-Prise en charge des coûts de la médiation par l'Etat 2
+<sup>1</sup> Pour figurer sur la liste des médiateurs civils agréés, le requérant doit établir par pièces qu'il remplit les conditions cumulatives suivantes :
 
-1 La médiation à titre gratuit (art. 218 al. 2 CPC) ou sa prise en charge par l'assistance judiciaire (art.
+- a. être au bénéfice d'une formation universitaire ou d'une formation jugée équivalente, ou encore d'une expérience professionnelle jugée équivalente;
+- b. être au bénéfice d'une formation de médiation attestée par une association reconnue en Suisse dans le domaine de la médiation (Fédération Suisse des Associations de Médiation, Fédération Suisse des Avocats, Chambre Suisse de Médiation Commerciale notamment) ou d'un titre jugé équivalent ;
+- c. disposer d'une expérience professionnelle d'au moins 5 ans ;
+- d. ne pas faire l'objet d'une inscription au casier judiciaire pour une infraction intentionnelle portant atteinte à la probité et à l'honneur.
 
-39c CDPJ) ne peut être opérée que par un médiateur agréé.
+<sup>2</sup> Lorsque le médiateur justifie qu'il dispose de connaissances suffisantes dans le domaine concerné, la liste peut faire état de spécialités du médiateur : droit de la famille, conflits de voisinage, droit du travail, droit du bail, droit commercial, droit de la consommation, droit de la construction, notamment.
 
-2
+###### Art. 4 Indépendance, neutralité et impartialité
 
-Modifié par le règlement du 25.06.2024 entré en vigueur le 15.07.2024
+<sup>1</sup> Le médiateur agréé exerce ses fonctions en toute indépendance.
 
-1
+<sup>2</sup> Il ne favorise aucune des parties à la médiation et n'entreprend rien qui puisse faire douter de son impartialité.
 
-2 La rémunération du médiateur dans ce cadre relève du chapitre VI du présent règlement.
-3 L'intervention de plusieurs médiateurs simultanément sur la même situation (comédiation) doit être
+<sup>3</sup> Il n'exerce aucune pression sur les parties afin d'obtenir l'adhésion à un accord.
 
-autorisée par le juge.
+###### Art. 5 Confidentialité
 
-4 Dans les cas où une partie ne bénéficie pas de la prise en charge des coûts par l'Etat, il lui revient de
+<sup>1</sup> Le médiateur agréé est tenu de garder le secret sur les faits dont il a acquis la connaissance dans l'exercice de ses fonctions et sur les opérations auxquelles il a procédé, participé ou assisté.
 
-payer elle-même directement au médiateur sa part des coûts.
+<sup>2</sup> Aucune information confidentielle ne peut être communiquée à des tiers, à moins que l'ensemble des parties à la médiation n'y consente.
 
-Chapitre II
-Art. 3
+###### Art. 6 Serment
 
-Conditions d'agrément et règles déontologiques
+<sup>1</sup> Au moment de son accréditation, le médiateur comparaît devant la Cour administrative du Tribunal cantonal et fait la promesse solennelle suivante :
 
-Conditions d'inscription 2
+"Je m'engage à exercer ma mission dans le respect des lois, en toute indépendance, neutralité et impartialité, sans exercer sur les personnes en litige une quelconque pression destinée à obtenir leur adhésion à une entente qui ne serait pas librement consentie et à respecter la confidentialité de la médiation."
 
-1 Pour figurer sur la liste des médiateurs civils agréés, le requérant doit établir par pièces qu'il remplit
+###### Art. 7 Convention de médiation et honoraires
 
-les conditions cumulatives suivantes :
-a.
+<sup>1</sup> Le médiateur agréé passera dès le début du processus une convention écrite avec les parties, qui rappellera notamment le droit de chaque partie de mettre fin à la médiation.
 
-être au bénéfice d'une formation universitaire ou d'une formation jugée équivalente, ou encore d'une
-expérience professionnelle jugée équivalente;
+<sup>2</sup> Cette convention fixera notamment le montant des honoraires du médiateur et leur répartition entre les parties.
 
-b.
+# Chapitre III Inscription au tableau
 
-être au bénéfice d'une formation de médiation attestée par une association reconnue en Suisse
-dans le domaine de la médiation (Fédération Suisse des Associations de Médiation, Fédération
-Suisse des Avocats, Chambre Suisse de Médiation Commerciale notamment) ou d'un titre jugé
-équivalent ;
+###### Art. 8 Procédure d'inscription[^6]
 
-c.
+<sup>1</sup> Le médiateur adresse sa requête écrite, accompagnée des pièces justificatives, à la commission de préavis qui l'examine et la transmet avec son préavis à la Cour administrative, qui statue (art. 2, al. 4 du règlement).
 
-disposer d'une expérience professionnelle d'au moins 5 ans ;
+<sup>2</sup> La requête précise d'une part les spécialisations acquises dans l'un ou l'autre domaine par une formation, et d'autre part les domaines de prédilection dans lesquels le médiateur souhaite exercer. Le médiateur peut ajouter à cette dernière mention les langues autres que le français dans lesquelles il peut exercer.
 
-d.
+###### Art. 9 Emolument
 
-ne pas faire l'objet d'une inscription au casier judiciaire pour une infraction intentionnelle portant
-atteinte à la probité et à l'honneur.
+<sup>1</sup> L'inscription au tableau des médiateurs est soumise à la perception d'un émolument de 200 francs.
 
-2 Lorsque le médiateur justifie qu'il dispose de connaissances suffisantes dans le domaine concerné, la
+# Chapitre IV Commission de préavis
 
-liste peut faire état de spécialités du médiateur : droit de la famille, conflits de voisinage, droit du
-travail, droit du bail, droit commercial, droit de la consommation, droit de la construction, notamment.
+###### Art. 10 Nomination
 
-Art. 4
+<sup>1</sup> La commission de préavis est nommée pour la durée de la législature par la Cour administrative.
 
-Indépendance, neutralité et impartialité
+###### Art. 11 Composition
 
-1 Le médiateur agréé exerce ses fonctions en toute indépendance.
-2 Il ne favorise aucune des parties à la médiation et n'entreprend rien qui puisse faire douter de son
+<sup>1</sup> Elle est composée de cinq membres, soit d'un juge du Tribunal cantonal qui la préside, d'un président de tribunal d'arrondissement, d'un juge de paix et de deux médiateurs nommés par la Cour administrative parmi les médiateurs pratiquant dans le canton, sur proposition des principales associations. Chaque membre se voit désigner un suppléant.
 
-impartialité.
+###### Art. 12 Organisation[^7]
 
-3 Il n'exerce aucune pression sur les parties afin d'obtenir l'adhésion à un accord.
+<sup>1</sup> Lors d'une demande d'inscription, la commission se prononce en règle générale sur dossier. En cas de nécessité, elle entend le requérant.
 
-Art. 5
+<sup>2</sup> La commission s'organise elle-même. Elle peut rendre ses préavis par voie de circulation.
 
-Confidentialité
+<sup>3</sup> La Cour administrative statue en cas de demande de récusation d'un membre de la commission de préavis, les articles 9, 10 et 12 LPA-VD[^8] étant pour le surplus applicables par analogie.
 
-1 Le médiateur agréé est tenu de garder le secret sur les faits dont il a acquis la connaissance dans
+<sup>4</sup> Les membres médiateurs de la commission de préavis et leurs suppléants sont indemnisés par le Tribunal cantonal selon un tarif arrêté par ce dernier.
 
-l'exercice de ses fonctions et sur les opérations auxquelles il a procédé, participé ou assisté.
+# Chapitre IVbis ...[^9]
 
-2 Aucune information confidentielle ne peut être communiquée à des tiers, à moins que l'ensemble des
+###### Art. 12a ...[^10]
 
-parties à la médiation n'y consente.
+<sup>1</sup> ...
 
-2
+<sup>2</sup> ...
 
-Modifié par le règlement du 25.06.2024 entré en vigueur le 15.07.2024
+<sup>3</sup> ...
 
-2
+# Chapitre V Sanctions disciplinaires et radiation
 
-Art. 6
+###### Art. 13 Conditions et procédure
 
-Serment
+<sup>1</sup> L'inscription est radiée en cas de décès ou d'incapacité durable.
 
-1 Au moment de son accréditation, le médiateur comparaît devant la Cour administrative du Tribunal
+<sup>2</sup> A au moins une reprise par législature, les médiateurs sont invités à confirmer leur souhait de rester inscrits sur la liste.
 
-cantonal et fait la promesse solennelle suivante :
+<sup>3</sup> Lorsque les conditions prévues à l'article 3, alinéa 1er, lettre d) du présent règlement ne sont plus remplies, la Cour administrative procède à la radiation du médiateur du tableau. Le médiateur est entendu. La commission de préavis peut être consultée.
 
-"Je m'engage à exercer ma mission dans le respect des lois, en toute indépendance, neutralité et
-impartialité, sans exercer sur les personnes en litige une quelconque pression destinée à obtenir leur
-adhésion à une entente qui ne serait pas librement consentie et à respecter la confidentialité de la
-médiation."
+<sup>4</sup> En cas de manquement aux articles 4 et 5 du présent règlement, la Cour administrative peut procéder à la radiation du médiateur du tableau, voire prononcer un avertissement si le manquement est de peu de gravité. Le médiateur est entendu. La commission de préavis peut être consultée.
 
-Art. 7
+# Chapitre VI Tarif des médiations gratuites ou à charge de l'assistance judiciaire[^11]
 
-Convention de médiation et honoraires
+###### Art. 14 Rémunération du médiateur[^12]
 
-1 Le médiateur agréé passera dès le début du processus une convention écrite avec les parties, qui
+<sup>1</sup> Lorsque l'assistance judiciaire a été octroyée en application de l'article 39c CDPJ ou que les parties ont droit à la gratuité de la médiation en application de l'art. 218 al. 2 CPC, la rémunération du médiateur est fixée à un tarif horaire de 180 francs.
 
-rappellera notamment le droit de chaque partie de mettre fin à la médiation.
+- a. ...
+- b. ...
+- c. ...
 
-2 Cette convention fixera notamment le montant des honoraires du médiateur et leur répartition entre
+<sup>2</sup> Les débours du médiateur sont fixés conformément à l'art. 3bis al. 1 RAJ. L'éventuel déplacement est défrayé à hauteur de 70 centimes par kilomètre.
 
-les parties.
+<sup>3</sup> La décision fixant l'indemnité est une décision distincte du jugement au fond, prise par le juge délégué de l'autorité compétente au fond, à l'issue de la médiation.
 
-Chapitre III
-Art. 8
+<sup>4</sup> La décision fixant l'indemnité indique au surplus le montant de la TVA pour autant que cette indemnité soit soumise à l'impôt et que la TVA n'ait pas déjà été prise en compte.
 
-Inscription au tableau
+<sup>5</sup> Le médiateur peut recourir contre le montant de son indemnité selon les voies ouvertes aux conseils d'office en matière d'assistance judiciaire.
 
-Procédure d'inscription 2
+# Chapitre VII Dispositions finales
 
-1 Le médiateur adresse sa requête écrite, accompagnée des pièces justificatives, à la commission de
+###### Art. 15 Voies de recours
 
-préavis qui l'examine et la transmet avec son préavis à la Cour administrative, qui statue (art. 2, al. 4 du
-règlement).
-2 La requête précise d'une part les spécialisations acquises dans l'un ou l'autre domaine par une
+<sup>1</sup> Les décisions prises par la Cour administrative en application des chapitres III et V du présent règlement peuvent faire l'objet d'un recours selon la loi sur la procédure administrative[^8] .
 
-formation, et d'autre part les domaines de prédilection dans lesquels le médiateur souhaite exercer. Le
-médiateur peut ajouter à cette dernière mention les langues autres que le français dans lesquelles il
-peut exercer.
+###### Art. 16 Entrée en vigueur
 
-Art. 9
+<sup>1</sup> Le présent règlement entre en vigueur le 1er janvier 2011.
 
-Emolument
-
-1 L'inscription au tableau des médiateurs est soumise à la perception d'un émolument de 200 francs.
-
-Chapitre IV
-Art. 10
-
-Commission de préavis
-
-Nomination
-
-1 La commission de préavis est nommée pour la durée de la législature par la Cour administrative.
-
-Art. 11
-
-Composition
-
-1 Elle est composée de cinq membres, soit d'un juge du Tribunal cantonal qui la préside, d'un président
-
-de tribunal d'arrondissement, d'un juge de paix et de deux médiateurs nommés par la Cour
-administrative parmi les médiateurs pratiquant dans le canton, sur proposition des principales
-associations. Chaque membre se voit désigner un suppléant.
-
-2
-
-Modifié par le règlement du 25.06.2024 entré en vigueur le 15.07.2024
-
-3
-
-Art. 12
-
-Organisation 2
-
-1 Lors d'une demande d'inscription, la commission se prononce en règle générale sur dossier. En cas de
-
-nécessité, elle entend le requérant.
-
-2 La commission s'organise elle-même. Elle peut rendre ses préavis par voie de circulation.
-3 La Cour administrative statue en cas de demande de récusation d'un membre de la commission de
-
-préavis, les articles 9, 10 et 12 LPA-VD [B] étant pour le surplus applicables par analogie.
-
-4 Les membres médiateurs de la commission de préavis et leurs suppléants sont indemnisés par le
-
-Tribunal cantonal selon un tarif arrêté par ce dernier.
-
-[B] Loi du 28.10.2008 sur la procédure administrative ( BLV 173.36)
-
-Chapitre IVbis Permanence de médiation de l'Ordre judiciaire vaudois 1
-Art. 12a
-
-Organisation 1
-
-1 L'Ordre judiciaire vaudois met gratuitement à la disposition des justiciables un bureau d'information à
-
-la médiation (permanence) dont les modalités d'organisation et de fonctionnement sont réglées par le
-Tribunal cantonal.
-2 Une Commission de liaison, composée d'un juge cantonal, d'un magistrat de première instance et du
-
-coordinateur de la permanence, est chargée du suivi et de l'évaluation du bureau d'information à la
-médiation. Elle désigne les médiateurs de la permanence.
-
-3 Les médiateurs et le coordinateur sont indemnisés par le Tribunal cantonal selon un tarif arrêté par ce
-
-dernier[C] .
-
-[C] Il s'agit de directives établies par le Tribunal cantonal
-
-Chapitre V
-Art. 13
-
-Sanctions disciplinaires et radiation
-
-Conditions et procédure
-
-1 L'inscription est radiée en cas de décès ou d'incapacité durable.
-2 A au moins une reprise par législature, les médiateurs sont invités à confirmer leur souhait de rester
-
-inscrits sur la liste.
-
-3 Lorsque les conditions prévues à l'article 3, alinéa 1er, lettre d) du présent règlement ne sont plus
-
-remplies, la Cour administrative procède à la radiation du médiateur du tableau. Le médiateur est
-entendu. La commission de préavis peut être consultée.
-
-4 En cas de manquement aux articles 4 et 5 du présent règlement, la Cour administrative peut procéder
-
-à la radiation du médiateur du tableau, voire prononcer un avertissement si le manquement est de peu
-de gravité. Le médiateur est entendu. La commission de préavis peut être consultée.
-
-2
-1
-
-Modifié par le règlement du 25.06.2024 entré en vigueur le 15.07.2024
-Modifié par le règlement du 01.05.2018 entré en vigueur le 01.05.2018
-
-4
-
-Chapitre VI
-Art. 14
-
-Tarif des médiations gratuites ou à charge de l'assistance
-judiciaire 2
-
-Rémunération du médiateur 2, 3
-
-1 Lorsque l'assistance judiciaire a été octroyée en application de l'article 39c CDPJ ou que les parties
-
-ont droit à la gratuité de la médiation en application de l'art. 218 al. 2 CPC, la rémunération du
-médiateur est fixée à un tarif horaire de 180 francs.
-a.
-
-...
-
-b.
-
-...
-
-c.
-
-...
-
-2 Les débours du médiateur sont fixés conformément à l'art. 3bis al. 1 RAJ. L'éventuel déplacement est
-
-défrayé à hauteur de 70 centimes par kilomètre.
-
-3 La décision fixant l'indemnité est une décision distincte du jugement au fond, prise par le juge délégué
-
-de l'autorité compétente au fond, à l'issue de la médiation.
-
-4 La décision fixant l'indemnité indique au surplus le montant de la TVA pour autant que cette
-
-indemnité soit soumise à l'impôt et que la TVA n'ait pas déjà été prise en compte.
-
-5 Le médiateur peut recourir contre le montant de son indemnité selon les voies ouvertes aux conseils
-
-d'office en matière d'assistance judiciaire.
-
-Chapitre VII
-Art. 15
-
-Dispositions finales
-
-Voies de recours
-
-1 Les décisions prises par la Cour administrative en application des chapitres III et V du présent
-
-règlement peuvent faire l'objet d'un recours selon la loi sur la procédure administrative[B] .
-[B] Loi du 28.10.2008 sur la procédure administrative ( BLV 173.36)
-
-Art. 16
-
-Entrée en vigueur
-
-1 Le présent règlement entre en vigueur le 1er janvier 2011.
-
-2
-3
-
-Modifié par le règlement du 25.06.2024 entré en vigueur le 15.07.2024
-Modifié par le règlement du 29.04.2025 entré en vigueur le 01.06.2025
-
-5
+[^1]: Code de droit privé judiciaire vaudois du 12.01.2010 (BLV 211.02)
+[^2]: Historique: Modif. 2 du 25.06.2024 (Modification Al. 1; entrée en vigueur au 15.07.2024)
+[^3]: Historique: Modif. 2 du 25.06.2024 (Modification Al. 2; entrée en vigueur au 15.07.2024)
+[^4]: Historique: Modif. 2 du 25.06.2024 (Introduction tArt; entrée en vigueur au 15.07.2024; Introduction Al. 1-4; entrée en vigueur au 15.07.2024; Introduction Art. 2a; entrée en vigueur au 15.07.2024)
+[^5]: Historique: Modif. 2 du 25.06.2024 (Modification Al. 1, a-b; entrée en vigueur au 15.07.2024)
+[^6]: Historique: Modif. 2 du 25.06.2024 (Introduction Al. 2; entrée en vigueur au 15.07.2024)
+[^7]: Historique: Modif. 2 du 25.06.2024 (Introduction Al. 4; entrée en vigueur au 15.07.2024)
+[^8]: Loi du 28.10.2008 sur la procédure administrative ( BLV 173.36)
+[^9]: Historique: Modif. 1 du 01.05.2018 (Introduction ; entrée en vigueur au 01.05.2018) / Modif. 4 du 15.04.2026 (Abrogation ; entrée en vigueur au 01.05.2026)
+[^10]: Historique: Modif. 1 du 01.05.2018 (Introduction Art. 12a; entrée en vigueur au 01.05.2018) / Modif. 4 du 15.04.2026 (Abrogation tArt; entrée en vigueur au 01.05.2026; Abrogation Al. 1-3; entrée en vigueur au 01.05.2026)
+[^11]: Historique: Modif. 2 du 25.06.2024 (Modification ; entrée en vigueur au 15.07.2024)
+[^12]: Historique: Modif. 2 du 25.06.2024 (Modification tArt; entrée en vigueur au 15.07.2024; Modification Al. 1; entrée en vigueur au 15.07.2024; Introduction Al. 1, a-c; entrée en vigueur au 15.07.2024; Modification Al. 2; entrée en vigueur au 15.07.2024; Introduction Al. 3-5; entrée en vigueur au 15.07.2024) / Modif. 3 du 29.04.2025 (Modification Al. 1; entrée en vigueur au 01.06.2025; Abrogation Al. 1, a-c; entrée en vigueur au 01.06.2025; Modification Al. 2; entrée en vigueur au 01.06.2025)
+[^13]: Code de droit privé judiciaire vaudois du 12.01.2010 (RSV 211.01)
+[^14]: Code de procédure civile suisse du 19.12.2008 (RS 272)
+[^15]: Il s'agit de directives établies par le Tribunal cantonal
