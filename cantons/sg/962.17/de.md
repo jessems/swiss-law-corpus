@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "962.17"
 title: "Verordnung über die Bewährungshilfe"
 lang: "de"
-version: "2025-08-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/962.17/versions/3786/show_as_json"
+version: "2026-05-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/962.17/versions/3894/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14018"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über die Bewährungshilfe
 
-vom 25.05.1993 (Stand 01.08.2025)
+vom 25.05.1993 (Stand 01.05.2026)
 
 Landammann und Regierungsrat des Kantons St.Gallen
 
@@ -48,7 +48,7 @@ als Verordnung:[^3]
 <sup>1</sup> Die Bewährungshilfe St.Gallen:
 
 - a)\* übt die von der Richterin oder vom Richter oder der Vollzugsbehörde angeordnete Bewährungshilfe aus. Sie leistet und vermittelt die dafür erforderliche Sozial- und Fachhilfe;
-- a<sup>bis</sup>)\* sorgt für die Eignungsabklärung, die Erstellung des Vollzugsplans, die psychosoziale Begleitung und die technische Kontrolle beim Vollzug von Freiheitsstrafen in Form der elektronischen Überwachung;
+- a<sup>bis</sup>)\* sorgt für den Vollzug der elektronischen Überwachung nach der Verordnung über die elektronische Überwachung vom 31. März 2026[^4];
 - b)\* überwacht die Einhaltung der ambulanten Behandlungen und der Weisungen, wenn sich die oder der Verurteilte in Freiheit befindet;
 - c)\* …
 - d) sorgt auf Ansuchen der weggewiesenen Person für die Erstberatung nach häuslicher Gewalt;
@@ -58,13 +58,13 @@ als Verordnung:[^3]
 
 ###### Art. 5\* Bewährungshilfe a) allgemein
 
-<sup>1</sup> Die Bewährungshilfe richtet sich nach dem Schweizerischen Strafgesetzbuch.[^4]
+<sup>1</sup> Die Bewährungshilfe richtet sich nach dem Schweizerischen Strafgesetzbuch.[^5]
 
 <sup>2</sup> Eigenständigkeit und Eigenverantwortung der oder des Verurteilten sowie die Eingliederung in die Gesellschaft werden gezielt gefördert. Die Bewährungshilfe St.Gallen hilft insbesondere bei der Suche von Unterkunft und Arbeit sowie bei der Regulierung und Sanierung der finanziellen Verhältnisse. Sie stimmt die Entlassungsvorbereitung mit den Einrichtungen des Straf- und Massnahmenvollzugs ab.\*
 
 <sup>3</sup> Die Betreuung kann nach Ablauf der Probezeit ausnahmsweise fortgesetzt werden, wenn die oder der Verurteilte es wünscht und die Amtsleiterin oder der Amtsleiter zustimmt.\*
 
-###### Art. 6\* b) Bericht[^5]
+###### Art. 6\* b) Bericht[^6]
 
 <sup>1</sup> Die Bewährungshilfe St.Gallen berichtet auf Anfrage der Staatsanwaltschaft, der Gerichte oder der Vollzugsbehörde über die betreute Person. Der Bericht soll je nach Fragestellung Auskunft geben über die Persönlichkeit der betreuten Person, ihr persönliches Umfeld und den Verlauf der Betreuung sowie über die konkreten Möglichkeiten der Betreuung und Unterstützung.
 
@@ -87,7 +87,7 @@ als Verordnung:[^3]
 - 2. die ambulante Behandlung fortzusetzen oder aufzuheben ist;
 - 3. die Weisungen durchführbar, zweckmässig und erforderlich sind.
 
-###### Art. 8<sup>bis</sup>\* Meldepflicht[^6]
+###### Art. 8<sup>bis</sup>\* Meldepflicht[^7]
 
 <sup>1</sup> Die Bewährungshilfe St.Gallen macht der anordnenden Stelle Mitteilung, wenn:
 
@@ -115,7 +115,7 @@ als Verordnung:[^3]
 
 ###### Art. 11 Aufhebung bisherigen Rechts
 
-<sup>1</sup> Die Verordnung über Organisation und Ausübung der Schutzaufsicht vom 29. Dezember 1954[^7] wird aufgehoben.
+<sup>1</sup> Die Verordnung über Organisation und Ausübung der Schutzaufsicht vom 29. Dezember 1954[^8] wird aufgehoben.
 
 ###### Art. 12 Vollzugsbeginn
 
@@ -140,6 +140,7 @@ nGS 42–146
 | Art. 4 | geändert | 42–34 | 12.12.2006 | *keine Angabe* |
 | Art. 4, Abs. 1, a) | geändert | 2025-021 | 17.06.2025 | 01.08.2025 |
 | Art. 4, Abs. 1, a<sup>bis</sup>) | eingefügt | 2018-029 | 06.02.2018 | 01.01.2018 |
+| Art. 4, Abs. 1, a<sup>bis</sup>) | geändert | 2026-014 | 31.03.2026 | 01.05.2026 |
 | Art. 4, Abs. 1, b) | geändert | 2025-021 | 17.06.2025 | 01.08.2025 |
 | Art. 4, Abs. 1, c) | aufgehoben | 2025-021 | 17.06.2025 | 01.08.2025 |
 | Art. 5 | geändert | 42–34 | 12.12.2006 | *keine Angabe* |
@@ -192,11 +193,13 @@ nGS 42–146
 | 17.06.2025 | 01.08.2025 | Art. 8<sup>bis</sup>, Abs. 1, b) | geändert | 2025-021 |
 | 17.06.2025 | 01.08.2025 | Art. 8<sup>bis</sup>, Abs. 2 | geändert | 2025-021 |
 | 17.06.2025 | 01.08.2025 | Art. 9, Abs. 1 | geändert | 2025-021 |
+| 31.03.2026 | 01.05.2026 | Art. 4, Abs. 1, a<sup>bis</sup>) | geändert | 2026-014 |
 
 [^1]: Schweizerisches Strafgesetzbuch vom 21. Dezember 1937, SR 311.0.
 [^2]: sGS 962.1.
 [^3]: nGS 28–53. In Vollzug ab 1. Juli 1993.
-[^4]: Art. 44 Abs. 2, Art. 46 Abs. 4, Art. 62 Abs. 3 und 4, Art. 62a Abs. 5 und 6, Art. 63a Abs. 4, Art. 64a Abs. 1, 2 und 4, Art. 87 Abs. 2, Art. 89 Abs. 2 und 3, Art. 93 und Art. 95 des Schweizerischen Strafgesetzbuches vom 21. Dezember 1937, SR 311.0.
-[^5]: Art. 93 Abs. 3 und Art. 95 Abs. 1 des Schweizerischen Strafgesetzbuches vom 21. Dezember 1937, SR 311.0.
-[^6]: Art. 95 Abs. 3 des Schweizerischen Strafgesetzbuches vom 21. Dezember 1937, SR 311.0.
-[^7]: nGS 21–65 (sGS 962.17).
+[^4]: sGS 962.12.
+[^5]: Art. 44 Abs. 2, Art. 46 Abs. 4, Art. 62 Abs. 3 und 4, Art. 62a Abs. 5 und 6, Art. 63a Abs. 4, Art. 64a Abs. 1, 2 und 4, Art. 87 Abs. 2, Art. 89 Abs. 2 und 3, Art. 93 und Art. 95 des Schweizerischen Strafgesetzbuches vom 21. Dezember 1937, SR 311.0.
+[^6]: Art. 93 Abs. 3 und Art. 95 Abs. 1 des Schweizerischen Strafgesetzbuches vom 21. Dezember 1937, SR 311.0.
+[^7]: Art. 95 Abs. 3 des Schweizerischen Strafgesetzbuches vom 21. Dezember 1937, SR 311.0.
+[^8]: nGS 21–65 (sGS 962.17).
