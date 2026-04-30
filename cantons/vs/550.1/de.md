@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "550.1"
 title: "Gesetz über die Kantonspolizei"
 lang: "de"
-version: "2024-11-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/550.1/versions/3542/show_as_json"
+version: "2026-05-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/550.1/versions/3598/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19018"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über die Kantonspolizei
 
 (PolG)
 
-vom 11.11.2016 (Stand 01.11.2024)
+vom 11.11.2016 (Stand 01.05.2026)
 
 Der Grosse Rat des Kantons Wallis
 
@@ -643,9 +643,21 @@ verordnet:[^1]
 
 <sup>5</sup> Die Gemeinden stellen ihre Aufnahmen der Kantonspolizei kostenlos zur Verfügung.
 
+###### Art. 58a \* Aufnahmegeräte und Körperkameras
+
+<sup>1</sup> Im Rahmen ihrer Aufgabenerfüllung (Kapitel 2) kann die Kantonspolizei zwecks Dokumentation ihrer Einsätze mobile Bild- und Tonaufnahmegeräte sowie auf dem Körper getragene Videokameras (Körperkameras) verwenden, ohne vorherige Mitteilung oder Spezialbewilligung.
+
+<sup>2</sup> Die Aufzeichnungen werden ausgewertet, falls eine Strafanzeige, ein Strafantrag oder konkrete Verdachtsgründe für eine Straftat vorliegen und damit zu rechnen ist, dass sie als Beweismittel dienen können. Andernfalls werden die Daten nicht bearbeitet und werden 100 Tage nach ihrer Erstellung vernichtet.[^2]
+
+<sup>3</sup> Ergeben sich bei der Auswertung konkrete Verdachtsgründe auf andere Straftaten, die mit der abzuklärenden Tat in keinem Zusammenhang stehen, werden die entsprechenden Daten ebenfalls ausgewertet.
+
+<sup>4</sup> Der Staatsrat regelt die Ausführungsmodalitäten der vorliegenden Bestimmung auf dem Verordnungsweg.
+
+<sup>5</sup> Im Übrigen sind die Artikel 50 fortfolgende des vorliegenden Gesetzes anwendbar.
+
 ###### Art. 59 Automatisierte Fahrzeugfahndung \*
 
-<sup>1</sup> Die Kantonspolizei kann zur Fahndung nach Personen oder Sachen sowie zur Verhinderung, Entdeckung und Verfolgung von Verbrechen und Vergehen Fahrzeuge sowie Kontrollschilder von Fahrzeugen automatisiert (optisch) erfassen. Die Dauer der Massnahme nach dieser Bestimmung ist auf maximal 100 Tage beschränkt. \*
+<sup>1</sup> Die Kantonspolizei kann zur Fahndung nach Personen oder Sachen sowie zur Verhinderung von Verbrechen und Vergehen Fahrzeuge sowie ihre Kontrollschilder automatisiert (optisch) erfassen. Die Dauer der Massnahme gemäss dieser Bestimmung ist auf maximal 30 Tage beschränkt. \*
 
 <sup>2</sup> Sie kann die Daten mit Datenbanken automatisiert abgleichen, analysieren und zur Erstellung von Bewegungsprofilen nutzen. Der automatisierte Abgleich ist zulässig: \*
 
@@ -653,15 +665,15 @@ verordnet:[^1]
 - b) \* mit den Ausschreibungen der Kantonspolizei;
 - c) \* mit Angaben zu Kontrollschildern von Fahrzeugen, deren Haltern der Führerausweis entzogen oder verweigert worden ist.
 
-<sup>3</sup> Die automatisch erfassten Daten werden wie folgt gelöscht: \*
+<sup>3</sup> Im Falle einer Übereinstimmung werden die automatisch erfassten Daten innerhalb der Fristen gelöscht, die in den anwendbaren Bestimmungen des betreffenden Verwaltungs- oder Strafverfahrens vorgesehen sind. \*
 
-- a) \* innert einer Frist von maximal 100 Tagen in den Fällen ohne Übereinstimmung mit einer Datenbank;
-- b) \* innert den Fristen gemäss den Bestimmungen des betreffenden Verwaltungs- oder Strafverfahrens im Falle einer Übereinstimmung mit einer Datenbank.
+- a) \* …
+- b) \* …
 
-<sup>4</sup> Die Kantonspolizei darf die automatisch erfassten Daten während höchstens 100 Tagen verwenden zur: \*
+<sup>4</sup> Die Kantonspolizei darf die automatisch erfassten Daten während höchstens 100 Tagen zur Fahndung nach vermissten oder entwichenen Personen verwenden. \*
 
-- a) \* Aufklärung von Verbrechen und Vergehen;
-- b) \* Fahndung nach vermissten oder entwichenen Personen.
+- a) \* …
+- b) \* …
 
 <sup>5</sup> Artikel 58 Absatz 3 Buchstaben b bis e sind zudem analog anwendbar. \*
 
@@ -1036,6 +1048,14 @@ CSW BO/Abl. 49/2016, 49/2017
 | 16.05.2024 | 01.11.2024 | Art. 90 Abs. 1, i) | eingefügt | RO/AGS 2024-117 |
 | 16.05.2024 | 01.11.2024 | Titel T1 | aufgehoben | RO/AGS 2024-117 |
 | 16.05.2024 | 01.11.2024 | Art. T1-1 | aufgehoben | RO/AGS 2024-117 |
+| 13.11.2025 | 01.05.2026 | Art. 58a | eingefügt | RO/AGS 2026-050 |
+| 13.11.2025 | 01.05.2026 | Art. 59 Abs. 1 | geändert | RO/AGS 2026-050 |
+| 13.11.2025 | 01.05.2026 | Art. 59 Abs. 3 | geändert | RO/AGS 2026-050 |
+| 13.11.2025 | 01.05.2026 | Art. 59 Abs. 3, a) | aufgehoben | RO/AGS 2026-050 |
+| 13.11.2025 | 01.05.2026 | Art. 59 Abs. 3, b) | aufgehoben | RO/AGS 2026-050 |
+| 13.11.2025 | 01.05.2026 | Art. 59 Abs. 4 | geändert | RO/AGS 2026-050 |
+| 13.11.2025 | 01.05.2026 | Art. 59 Abs. 4, a) | aufgehoben | RO/AGS 2026-050 |
+| 13.11.2025 | 01.05.2026 | Art. 59 Abs. 4, b) | aufgehoben | RO/AGS 2026-050 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -1070,18 +1090,26 @@ CSW BO/Abl. 49/2016, 49/2017
 | Art. 53 Abs. 1, b) | 16.05.2024 | 01.11.2024 | eingefügt | RO/AGS 2024-117 |
 | Art. 53 Abs. 1, c) | 16.05.2024 | 01.11.2024 | eingefügt | RO/AGS 2024-117 |
 | Art. 53 Abs. 1<sup>bis</sup> | 16.05.2024 | 01.11.2024 | eingefügt | RO/AGS 2024-117 |
+| Art. 58a | 13.11.2025 | 01.05.2026 | eingefügt | RO/AGS 2026-050 |
 | Art. 59 | 10.06.2021 | 01.10.2021 | Titel geändert | RO/AGS 2021-141, 2021-142 |
 | Art. 59 Abs. 1 | 10.06.2021 | 01.10.2021 | geändert | RO/AGS 2021-141, 2021-142 |
 | Art. 59 Abs. 1 | 16.05.2024 | 01.11.2024 | geändert | RO/AGS 2024-117 |
+| Art. 59 Abs. 1 | 13.11.2025 | 01.05.2026 | geändert | RO/AGS 2026-050 |
 | Art. 59 Abs. 2 | 10.06.2021 | 01.10.2021 | geändert | RO/AGS 2021-141, 2021-142 |
 | Art. 59 Abs. 2, b) | 10.06.2021 | 01.10.2021 | geändert | RO/AGS 2021-141, 2021-142 |
 | Art. 59 Abs. 2, c) | 10.06.2021 | 01.10.2021 | eingefügt | RO/AGS 2021-141, 2021-142 |
 | Art. 59 Abs. 3 | 10.06.2021 | 01.10.2021 | geändert | RO/AGS 2021-141, 2021-142 |
+| Art. 59 Abs. 3 | 13.11.2025 | 01.05.2026 | geändert | RO/AGS 2026-050 |
 | Art. 59 Abs. 3, a) | 10.06.2021 | 01.10.2021 | geändert | RO/AGS 2021-141, 2021-142 |
+| Art. 59 Abs. 3, a) | 13.11.2025 | 01.05.2026 | aufgehoben | RO/AGS 2026-050 |
 | Art. 59 Abs. 3, b) | 10.06.2021 | 01.10.2021 | geändert | RO/AGS 2021-141, 2021-142 |
+| Art. 59 Abs. 3, b) | 13.11.2025 | 01.05.2026 | aufgehoben | RO/AGS 2026-050 |
 | Art. 59 Abs. 4 | 10.06.2021 | 01.10.2021 | geändert | RO/AGS 2021-141, 2021-142 |
+| Art. 59 Abs. 4 | 13.11.2025 | 01.05.2026 | geändert | RO/AGS 2026-050 |
 | Art. 59 Abs. 4, a) | 10.06.2021 | 01.10.2021 | eingefügt | RO/AGS 2021-141, 2021-142 |
+| Art. 59 Abs. 4, a) | 13.11.2025 | 01.05.2026 | aufgehoben | RO/AGS 2026-050 |
 | Art. 59 Abs. 4, b) | 10.06.2021 | 01.10.2021 | eingefügt | RO/AGS 2021-141, 2021-142 |
+| Art. 59 Abs. 4, b) | 13.11.2025 | 01.05.2026 | aufgehoben | RO/AGS 2026-050 |
 | Art. 59 Abs. 5 | 10.06.2021 | 01.10.2021 | eingefügt | RO/AGS 2021-141, 2021-142 |
 | Art. 59a | 10.06.2021 | 01.10.2021 | eingefügt | RO/AGS 2021-141, 2021-142 |
 | Art. 62 Abs. 1 | 16.05.2024 | 01.11.2024 | geändert | RO/AGS 2024-117 |
@@ -1111,3 +1139,4 @@ CSW BO/Abl. 49/2016, 49/2017
 | Art. T1-1 | 16.05.2024 | 01.11.2024 | aufgehoben | RO/AGS 2024-117 |
 
 [^1]: Im vorliegenden Gesetz gilt jede Bezeichnung der Person, des Status oder der Funktion in gleicher Weise für Mann oder Frau.
+[^2]: Berichtigung der deutschsprachigen Formulierung i.S.v. Art. 52 Abs. 4 RGR durch das Büro des Grossen Rates am 23. Dezember 2025, um die Übereinstimmung der Sprachfassungen sicherzustellen.
