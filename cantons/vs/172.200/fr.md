@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "172.200"
 title: "Verordnung über das Personal des Staates Wallis"
 lang: "fr"
-version: "2026-01-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/172.200/versions/3532/show_as_json"
+version: "2026-05-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/172.200/versions/3616/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32193"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Ordonnance<br>sur le personnel de l'Etat du Valais
 
 (OcPers)
 
-du 22.06.2011 (état 01.01.2026)
+du 22.06.2011 (état 01.05.2026)
 
 Le Conseil d'Etat du canton du Valais
 
@@ -288,6 +288,10 @@ ordonne:
 - e) refus de suivre des formations obligatoires nécessaires à l’accomplissement de la fonction, ou
 - f) suppression ou modification de poste.
 
+###### Art. 24b \* Suppression de fonction
+
+<sup>1</sup> Le montant de l'indemnité est fixé par l'autorité d'engagement dans le cadre posé par la LcPers et selon le barème arrêté par le Conseil d'Etat.
+
 ###### Art. 25 Résiliation immédiate pour justes motifs
 
 <sup>1</sup> La procédure tendant à la résiliation des rapports de service pour justes motifs doit être introduite dès la connaissance des justes motifs. La décision doit intervenir dans un délai rapide compte tenu toutefois des nécessités de l’instruction.
@@ -298,9 +302,9 @@ ordonne:
 
 <sup>2</sup> En cas de libération de l’obligation de travailler, le solde de vacances et des éventuels heures supplémentaires est supprimé.
 
-###### Art. 27 Conséquences d'une résiliation non fondée juridiquement
+###### Art. 27 Conséquences d'une résiliation non fondée juridiquement \*
 
-<sup>1</sup> Le montant de l’indemnité est fixé par l’autorité d’engagement dans le cadre posé par la LcPers.
+<sup>1</sup> Le montant de l’indemnité est fixé par l’autorité d’engagement dans le cadre posé par la LcPers et selon le barème arrêté par le Conseil d'Etat. \*
 
 ###### Art. 28 Modification et résiliation d'un engagement par contrat de droit public
 
@@ -606,6 +610,9 @@ RCV BO/Abl. 26/2011
 | 20.11.2024 | 01.01.2025 | Art. 21 al. 3 | modifié | RO/AGS 2024-133 |
 | 20.11.2024 | 01.01.2025 | Art. 21 al. 4 | modifié | RO/AGS 2024-133 |
 | 19.11.2025 | 01.01.2026 | Art. 34b | introduit | RO/AGS 2025-116 |
+| 17.06.2026 | 01.05.2026 | Art. 24b | introduit | RO/AGS 2026-070 |
+| 17.06.2026 | 01.05.2026 | Art. 27 | titre modifié | RO/AGS 2026-070 |
+| 17.06.2026 | 01.05.2026 | Art. 27 al. 1 | modifié | RO/AGS 2026-070 |
 
 # Tableau des modifications par disposition
 
@@ -635,6 +642,9 @@ RCV BO/Abl. 26/2011
 | Art. 24 al. 2, b) | 18.12.2019 | 01.01.2020 | abrogé | RO/AGS 2020-011 |
 | Art. 24 al. 3 | 18.12.2019 | 01.01.2020 | modifié | RO/AGS 2020-011 |
 | Art. 24a | 18.12.2019 | 01.01.2020 | introduit | RO/AGS 2020-011 |
+| Art. 24b | 17.06.2026 | 01.05.2026 | introduit | RO/AGS 2026-070 |
+| Art. 27 | 17.06.2026 | 01.05.2026 | titre modifié | RO/AGS 2026-070 |
+| Art. 27 al. 1 | 17.06.2026 | 01.05.2026 | modifié | RO/AGS 2026-070 |
 | Art. 29a | 26.10.2022 | 01.11.2022 | introduit | RO/AGS 2022-078 |
 | Art. 31a | 18.12.2019 | 01.01.2020 | introduit | RO/AGS 2020-011 |
 | Art. 32 al. 1 | 18.12.2019 | 01.01.2020 | modifié | RO/AGS 2020-011 |
