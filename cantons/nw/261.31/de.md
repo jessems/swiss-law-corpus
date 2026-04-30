@@ -1,25 +1,25 @@
 ---
 jurisdiction: "NW"
 number: "261.31"
-title: "Verordnung zum kantonalen Ordnungsbussengesetz"
+title: "Verordnung zum Kantonalen Ordnungsbussengesetz"
 lang: "de"
-version: "2025-07-01"
-source: "https://www.lexfind.ch/tolv/254072/de"
+version: "2026-05-01"
+source: "https://www.lexfind.ch/tolv/260046/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/35083"
 format: "pdf"
 ---
 
 261.31
 Verordnung
-zum kantonalen Ordnungsbussengesetz
-(kantonale Ordnungsbussenverordnung, kOBV)
-vom 10. Juni 2025 (Stand 1. Juli 2025)
+zum Kantonalen Ordnungsbussengesetz
+(Kantonale Ordnungsbussenverordnung, kOBV)
+vom 31. März 2026 (Stand 1. Mai 2026)
 
 Der Regierungsrat von Nidwalden,
 gestützt auf Art. 64 Abs. 1 Ziff. 1 der Kantonsverfassung, in Ausführung
-von Art. 2 des Ordnungsbussengesetzes vom 18. März 2016 (OBG) 1)
-sowie Art. 2, 3, 4, 8 und 13 des Gesetzes vom 19. Februar 2025 über
-das kantonale Ordnungsbussenverfahren (kantonales Ordnungsbussengesetz, kOBG)2),
+von Art. 2 des eidgenössischen Ordnungsbussengesetzes vom 18.
+März 2016 (OBG)1) sowie Art. 2, 3, 4, 8 und 13 des Gesetzes vom 19.
+Februar 2025 über das kantonale Ordnungsbussenverfahren (Kantonales Ordnungsbussengesetz, kOBG)2),
 beschliesst:
 § 1
 
@@ -134,315 +134,353 @@ sachdienliche Hinweise vorbringen, insbesondere zum Namen
 und zur Adresse der Person, welche die Widerhandlung als Fahrzeugführerin oder -führer begangen hat (Art. 7 Abs. 4 des eidgenössischen Ordnungsbussengesetzes)4).
 
 A1 Anhang 1
-§ A
+§ A 1-1
 
 Zuständigkeit
 
 Zusätzlich zu den Polizeiorganen sind die nachfolgenden kantonalen
-Organe zur Erhebung von Ordnungsbussen nach der kantonalen Ordnungsbussenliste unter § B berechtigt:
+Organe zur Erhebung von Ordnungsbussen nach der kantonalen Ordnungsbussenliste unter § A1-2 berechtigt:
 1.
-die Leitung des Einwohneramtes bei Übertretungen gemäss Ziffer
-1.1;
+die Leitung des Einwohneramtes bei Übertretungen gemäss §
+A1-2 Abs. 1;
 2.
-die Mitarbeitenden des Amtes für Umwelt und Energie bei Übertretungen gemäss Ziffer 3.1;
+die Mitarbeitenden des Amtes für Umwelt und Energie bei Übertretungen gemäss § A1-2 Abs. 3;
 3.
 die Mitarbeitenden der Hundekontrolle bei Übertretungen gemäss
-Ziffer 5.1 und 5.2;
+§ A1-2 Abs. 5 Ziff. 1 und 2;
 4.
-die Wildschutzorgane bei Übertretungen gemäss Ziffer 5 – 7;
+die Wildschutzorgane bei Übertretungen gemäss § A1-2 Abs. 5
+bis 7;
 5.
-die Oberförsterin oder der Oberförster sowie die Revierförsterinnen und Revierförster bei Übertretungen gemäss Ziffer 6;
+die Oberförsterin oder der Oberförster sowie die Revierförsterinnen und Revierförster bei Übertretungen gemäss § A1-2 Abs. 6;
 6.
-die Fischereiaufseherin oder der Fischereiaufseher bei Übertretungen gemäss Ziffer 7.
+die Fischereiaufseherin oder der Fischereiaufseher bei Übertretungen gemäss § A1-2 Abs. 7.
 1
 
-§ B
+§ A1-2
+
+Ordnungsbussenliste
+
 1
 
-1.
+Ziffer Tatbestand gemäss Niederlassungs- und Auf- Betrag in Fr.
+enthaltsgesetz (NAG)5)
+1
 
-Niederlassungs- und Aufenthaltsgesetz (NAG)5)
+Verletzung der Melde- oder Auskunftspflicht (Art.
+26 NAG)
 
-Betrag in Fr.
+200.–
 
-1.1 Verletzung der Melde- oder Auskunftspflicht (Art. 26 200.–
-NAG)
 2
 
-2.
-
-Kantonales Strafgesetz (kStG)6)
-
-2.1
-
-Vorsätzlicher Missbrauch
-
-2.1.1 von Alarmvorrichtungen (Art. 6 Ziff. 1 kStG)
-
-Betrag in Fr.
-100.–
+4)
+5)
 
 SR 314.1
 NG 122.1
-6)
-NG 251.1
-4)
-5)
 
 3
 
 261.31
-2.
-
-Kantonales Strafgesetz (kStG))
+Ziffer Tatbestand gemäss Kantonalem Strafgesetz
+(kStG)6)
 
 Betrag in Fr.
 
-2.1.2 von Rettungsgeräten (Art. 6 Ziff. 2 kStG)
+1
 
-200.–
+Missbräuchliche Verwendung von Alarmvorrichtungen (Art. 6 Ziff. 1 kStG)
 
-2.2
+100.–
+
+2
+
+Missbräuchliche Verwendung von Rettungsgerä- 200.–
+ten (Art. 6 Ziff. 2 kStG)
+
+3
 
 Ruhestörung (Art. 7 kStG)
 
-100.–
+4
 
-2.3
-
-Nicht gehörige Verwahrung oder Beaufsichtigung
+Nicht gehörige Verwahrung oder Beaufsichtigung 200.–
 von Tieren (Art. 8 kStG)
 
-200.–
+5
 
-2.4
-
-Verweigerung oder falsche Identitätsangabe (Art.
+Verweigerung oder falsche Identitätsangabe (Art. 100.–
 10 kStG)
 
-100.–
+6
 
-2.5
-
-Störung des Polizeidienstes
-
-2.5.1 Vorsätzliche Störung des Polizeidienstes, Widersetzung gegen oder Vereitelung des Zwecks von
+Vorsätzliche Störung des Polizeidienstes, Wider- 200.–
+setzung gegen oder Vereitelung des Zwecks von
 Polizeianordnungen (Art. 11 Ziff. 1 kStG)
 
-200.–
+7
 
-2.5.2 Vorsätzliche und unbefugte Verwendung von Poli- 200.–
-zeimerkmalen (Art. 11 Ziff. 2 kStG)
-2.6
+Vorsätzliche und unbefugte Verwendung von Po- 200.–
+lizeimerkmalen (Art. 11 Ziff. 2 kStG)
+
+8
 
 Grobe Belästigung (Art. 12 kStG)
 
-2.7
+9
 
-Verunreinigungen
-
-2.7.1 Vorsätzliche und unbefugte Verunreinigung und
+Vorsätzliche und unbefugte Verunreinigung und 200.–
 Verunstaltung von Gebäuden und Anlagen sowie
 dadurch Beeinträchtigung ihres Aussehens oder
 ihres bestimmungsgemässen Gebrauchs (Art. 13
 Ziff. 1 kStG)
 
-200.–
-200.–
+10
 
-2.7.2 Vorsätzliches und unbefugtes Anbringen oder An- 200.–
+Vorsätzliches und unbefugtes Anbringen oder An- 200.–
 bringen lassen von Werbe- oder Informationsmaterial an Gebäuden, Anlagen oder Bäumen (Art.
 13 Ziff. 2 kStG)
-3
 
-3.
-
-Kantonales Gewässergesetz (GewG)7)
-
-3.1 Befüllung von Tankanlagen ohne gültige Vignette oder mit
-offensichtlichen Mängeln (Art. 146 Abs. 2 Ziff. 7 GewG)
-
-300.–
-
-4
-
-4.
-
-Gesundheitsgesetz (GesG)8)
-
-4.1 Verkauf von Tabak und Tabakerzeugnissen an Personen
-unter 18 Jahren (Art. 72 Abs. 1 Ziff. 1 i.V.m. Art. 90 GesG)
-7)
-8)
-
-4
-
-NG 631.1
-NG 721.1
+100.–
 
 200.–
 
+3
+
+Ziffer Tatbestand gemäss Gewässergesetz (GewG)7) Betrag in Fr.
+1
+
+Befüllung von Tankanlagen ohne gültige Vignette 300.–
+oder mit offensichtlichen Mängeln (Art. 146 Abs. 2
+Ziff. 7 GewG)
+
+4
+
+6)
+7)
+
+4
+
+NG 251.1
+NG 631.1
+
 261.31
+Ziffer Tatbestand gemäss Gesundheitsgesetz
+(GesG)8)
+
+Betrag in Fr.
+
+1
+
+200.–
+
+Verkauf von Tabak und Tabakerzeugnissen an
+Personen unter 18 Jahren (Art. 72 Abs. 1 Ziff. 1
+i.V.m. Art. 90 GesG)
+
 5
 
-5.
+Ziffer Tatbestand gemäss Hundegesetz (HuG)9)
 
-Hundegesetz (HuG)9)
+Betrag in Fr.
 
-5.1 Verletzung der Meldepflicht (Art. 19 Ziff. 1 HuG)
+1
 
-100.–
-
-5.2 Nichtkennzeichnung (Art. 19 Ziff. 2 HuG)
+Verletzung der Meldepflicht (Art. 19 Ziff. 1 HuG)
 
 100.–
 
-5.3 Absichtliches Reizen eines Hundes (Art. 19 Ziff. 4 HuG)
+2
 
-300.–
+Nichtkennzeichnung (Art. 19 Ziff. 2 HuG)
 
-5.4 Nicht gehörige Verwahrung, Beaufsichtigung oder unbeauf- 100.–
-sichtigtes frei Laufen lassen eines Hundes (Art. 19 Ziff. 5
+100.–
+
+3
+
+Absichtliches Reizen eines Hundes (Art. 19 Ziff. 4 300.–
 HuG)
-5.5 Verletzung von Verboten und Pflichten (Art. 19 Ziff. 6 HuG)
 
-100.–
+4
 
-5.6 Verletzung der Pflicht zur Beseitigung von Hundekot (Art.
-19 Ziff. 7 HuG)
+Nicht gehörige Verwahrung, Beaufsichtigung oder 100.–
+unbeaufsichtigtes frei Laufen lassen eines Hundes (Art. 19 Ziff. 5 HuG)
+
+5
+
+Verletzung von Verboten und Pflichten (Art. 19
+Ziff. 6 HuG)
+
+6
+
+Verletzung der Pflicht zur Beseitigung von Hunde- 100.–
+kot (Art. 19 Ziff. 7 HuG)
 
 100.–
 
 6
 
-6.
+Ziffer Tatbestand gemäss Kantonalem Waldgesetz
+(kWaG)10)
 
-Kantonales Waldgesetz (kWaG)10)
+Betrag in Fr.
 
-6.1 Unbewilligtes Durchführen von Veranstaltungen (Art. 52
-Abs. 1 Ziff. 1 kWaG)
+1
+
+Unbewilligtes Durchführen von Veranstaltungen
+(Art. 52 Abs. 1 Ziff. 1 kWaG)
 
 300.–
 
-6.2 Reiten oder Velofahren abseits von Waldstrassen, Wegen 100.–
-oder bewilligten Sportpfaden oder Missachten von weitergehenden Anordnungen der Direktion (Art. 52 Abs. 1 Ziff. 2
-kWaG)
-6.3 Nachteilige Nutzungen des Waldes (Art. 52 Abs. 1 Ziff. 3
-kWaG)
+2
+
+Reiten oder Velofahren abseits von Waldstrassen, Wegen oder bewilligten Sportpfaden oder
+Missachten von weitergehenden Anordnungen
+der Direktion (Art. 52 Abs. 1 Ziff. 2 kWaG)
+
+100.–
+
+3
+
+Nachteilige Nutzungen des Waldes (Art. 52 Abs.
+1 Ziff. 3 kWaG)
 
 100.–
 
 7
 
-7.
-
-Fischereigesetz (kFG)11)
-
-7.1
-
-Fischfang ohne ausreichende Berechtigung (Art. 6 kFG)
-
-50.–
-
-7.2
-
-Fischfang mit einem fremden Patent (Art. 11 kFG)
-
-50.–
-
-7.3
-
-Fischfang als Inhaberin oder Inhaber eines Gewerbepatents mit mehr als zwei Gehilfinnen und Gehilfen (Art. 12
-Abs. 2 kFG)
-
-250.–
-
-7.4
-
-Fischfang als Inhaberin oder Inhaber eines Gewerbepa250.–
-tents mit Gehilfinnen und Gehilfen unter 15 Jahren (Art. 12
-Abs. 3 kFG)
-
+NG 721.1
 NG 826.3
-NG 831.1
-11)
-NG 842.1
-9)
-
 10)
+NG 831.1
+8)
+9)
 
 5
 
 261.31
-7.
+Ziffer Tatbestand gemäss Fischereigesetz (kFG)11)
 
-Fischereigesetz (kFG))
+Betrag in Fr.
 
-7.5
+1
 
-Begleitung beim Fischfang durch mehr als einen Gast bei
-einem Gäste-Zusatzpatent (Art. 15 Abs. 4 kFG)
+Fischfang ohne ausreichende Berechtigung (Art.
+6 kFG)
+
+50.–
+
+2
+
+Fischfang mit einem fremden Patent (Art. 11 kFG) 50.–
+
+3
+
+Fischfang als Inhaberin oder Inhaber eines
+Gewerbepatents mit mehr als zwei Gehilfinnen
+und Gehilfen (Art. 12 Abs. 2 kFG)
+
+4
+
+Fischfang als Inhaberin oder Inhaber eines
+250.–
+Gewerbepatents mit Gehilfinnen und Gehilfen unter 15 Jahren (Art. 12 Abs. 3 kFG)
+
+5
+
+Begleitung beim Fischfang durch mehr als einen 100.–
+Gast bei einem Gäste-Zusatzpatent (Art. 15 Abs.
+4 kFG)
+
+6
+
+Fang von Krebsen ohne Bewilligung (Art. 18), je
+Krebs
 
 100.–
 
-7.6
+7
 
-Fang von Krebsen ohne Bewilligung (Art. 18), je Krebs
+Begleitung beim Fischfang durch mehr als zwei
+Minderjährige (Art. 19 kFG)
 
-100.–
+50.–
 
-7.7
-
-Begleitung beim Fischfang durch mehr als zwei Minderjäh- 50.–
-rige (Art. 19 kFG)
-
-7.8
-
-Fischfang ohne oder mit einer fremden Fischereikarte (Art. 100.–
-29 kFG)
-
-7.9
-
-Fischfang mit unerlaubten Fangmethoden und Fanggeräten (Art. 35 kFG)
-
-100.–
-
-7.10 Verstoss beim Fischfang gegen die Schonzeiten und die
-Fangmindestmasse (Art. 36 kFG)
-
-100.–
-
-7.11 Fischfang ohne Mitführen der vorgeschriebenen Ausweise 20.–
-(Art. 49 kFG)
 8
 
-8.
+Fischfang ohne oder mit einer fremden Fischerei- 100.–
+karte (Art. 29 kFG)
 
-Gastgewerbegesetz (GGG)12)
+9
 
-8.1 Abgabe alkoholhaltiger Getränke an offensichtlich betrunke- 300.–
-ne oder an offensichtlich unter anderen Drogen stehende
-Personen sowie an Jugendliche unter 16 Jahren (Art. 46
-Abs. 1 i.V.m. Art. 27 Abs. 1 GGG)
-8.2 Abgabe gebrannter Wasser oder verdünnter alkoholhaltiger 300.–
-Getränke auf der Basis von gebrannten Wassern an Jugendliche unter 18 Jahren (Art. 46 Abs. 1 i.V.m. Art. 27 Abs.
-2 GGG)
-8.3 Nichtbefolgung von Anordnungen der verantwortlichen Per- 100.–
-son zur Einhaltung von Ruhe, Ordnung und guter Sitte
-durch den Gast (Art. 46 Abs. 2 Ziff. 3 GGG)
+Fischfang mit unerlaubten Fangmethoden und
+Fanggeräten (Art. 35 kFG)
 
-A2 Anhang 2
-§ A-1
+100.–
 
+10
+
+Verstoss beim Fischfang gegen die Schonzeiten
+und die Fangmindestmasse (Art. 36 kFG)
+
+100.–
+
+11
+
+Fischfang ohne Mitführen der vorgeschriebenen
+Ausweise (Art. 49 kFG)
+
+20.–
+
+250.–
+
+8
+
+Ziffer Tatbestand gemäss Gastgewerbegesetz
+(GGG)12)
+1
+
+11)
 12)
 
 6
 
+Betrag in Fr.
+
+Abgabe alkoholhaltiger Getränke an offensichtlich 300.–
+betrunkene oder an offensichtlich unter anderen
+Drogen stehende Personen sowie an Jugendliche
+unter 16 Jahren (Art. 46 Abs. 1 i.V.m. Art. 27 Abs.
+1 GGG)
+
+NG 842.1
 NG 854.1
+
+261.31
+Ziffer Tatbestand gemäss Gastgewerbegesetz
+(GGG))
+
+Betrag in Fr.
+
+2
+
+Abgabe gebrannter Wasser oder verdünnter alko- 300.–
+holhaltiger Getränke auf der Basis von gebrannten Wassern an Jugendliche unter 18 Jahren (Art.
+46 Abs. 1 i.V.m. Art. 27 Abs. 2 GGG)
+
+3
+
+Nichtbefolgung von Anordnungen der verantwort- 100.–
+lichen Person zur Einhaltung von Ruhe, Ordnung
+und guter Sitte durch den Gast (Art. 46 Abs. 2
+Ziff. 3 GGG)
+
+A2 Anhang 2
+§ A2-1
 
 Zuständigkeit
 
-261.31
 Zusätzlich zu den Polizeiorganen sind die folgenden kantonalen und
 kommunalen Organe zur Erhebung von Ordnungsbussen nach der eidgenössischen Bussenliste berechtigt:
 1.
@@ -473,15 +511,15 @@ Element
 
 Fundstelle
 
-10.06.2025
+31.03.2026
 
-01.07.2025
+01.05.2026
 
 Erlass
 
 Erstfassung
 
-2025-027
+2026-017
 
 8
 
@@ -500,12 +538,12 @@ Fundstelle
 
 Erlass
 
-10.06.2025
+31.03.2026
 
-01.07.2025
+01.05.2026
 
 Erstfassung
 
-2025-027
+2026-017
 
 9
