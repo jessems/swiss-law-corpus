@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2025/471"
 title: "Ordinanza dell’USAV del 17 luglio 2025 che istituisce misure in relazione alla dermatite nodulare contagiosa (Lumpy skin disease)"
 lang: "it"
-version: "2026-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2025/471/20260401/it/xml/fedlex-data-admin-ch-eli-cc-2025-471-20260401-it-xml.xml"
+version: "2026-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2025/471/20260501/it/xml/fedlex-data-admin-ch-eli-cc-2025-471-20260501-it-xml.xml"
 format: "akn"
 ---
 
@@ -12,7 +12,7 @@ format: "akn"
 
 Ordinanza dell’USAV <br>che istituisce misure in relazione alla dermatite nodulare contagiosa (Lumpy skin disease)
 
-del 17 luglio 2025 (Stato 1° aprile 2026)
+del 17 luglio 2025 (Stato 1° maggio 2026)
 
 L’Ufficio federale della sicurezza alimentare e di veterinaria (USAV),
 
@@ -160,9 +160,9 @@ Gli animali vivi delle specie ricettive possono essere trasferiti dalla zona di 
 
 - a.[^15] sono stati vaccinati almeno 28 giorni prima;
 - b. tutti gli altri animali dello stesso effettivo sono stati vaccinati almeno 28 giorni prima;
-- c. tutti gli altri animali dello stesso effettivo sono stati sottoposti a un esame clinico e, se necessario, a un esame di laboratorio con esito negativo;
-- d.[^16] gli animali sono stati tenuti nell’azienda di origine dalla nascita o per un periodo ininterrotto di almeno 28 giorni prima della data del trasferimento; e
-- e.[^17] tutti gli animali delle specie ricettive nel raggio di 50 chilometri intorno all’azienda di origine del trasferimento sono stati vaccinati o rivaccinati almeno 60 giorni prima della data di trasferimento.
+- c. tutti gli altri animali dello stesso effettivo sono stati sottoposti a un esame clinico e, se necessario, a un esame di laboratorio con esito negativo; e
+- d.[^16] gli animali sono stati tenuti nell’azienda di origine dalla nascita o per un periodo ininterrotto di almeno 28 giorni prima della data del trasferimento;
+- e.[^17] …
 
 <sup>2</sup> Il capoverso 1 non si applica agli animali trasportati direttamente per la macellazione previa autorizzazione del veterinario cantonale.
 
@@ -258,7 +258,7 @@ Sono zone di vaccinazione:
 [^14]: RS 812.212.1
 [^15]: Correzione del 18 ago. 2025, concerne soltanto il testo francese (RU 2025 512).
 [^16]: Nuovo testo giusta la cifra I dell’O dell’USAV del 22 ott. 2025, in vigore dal 24 ott. 2025 (RU 2025 637).
-[^17]: Nuovo testo giusta la cifra I dell’O dell’USAV del 22 ott. 2025, in vigore dal 24 ott. 2025 (RU 2025 637).
+[^17]: Abrogata dalla cifra I dall’O dell’USAV dell’11 mar. 2026, con effetto dal 1° mag. 2026 (RU 2026 116).
 [^18]: RS 916.441.22
 [^19]: Introdotto dalla cifra I dell’O dell’USAV del 22 ott. 2025, in vigore dal 24 ott. 2025 (RU 2025 637).
 [^20]: Introdotto dalla cifra I dell’O dell’USAV del 22 ott. 2025, in vigore dal 24 ott. 2025 (RU 2025 637).
