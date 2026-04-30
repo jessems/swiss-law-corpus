@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "736"
 title: "Planungs- und Bauverordnung"
 lang: "de"
-version: "2025-06-01"
-source: "https://www.lexfind.ch/tolv/253206/de"
+version: "2026-05-01"
+source: "https://www.lexfind.ch/tolv/260042/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/11374"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 Nr. 736
 Planungs- und Bauverordnung
 (PBV)
-vom 29. Oktober 2013 (Stand 1. Juni 2025)
+vom 29. Oktober 2013 (Stand 1. Mai 2026)
 
 Der Regierungsrat des Kantons Luzern,
 gestützt auf Artikel 52 Absatz 3 des Rohrleitungsgesetzes vom 4. Oktober 19631, Artikel
@@ -58,14 +58,15 @@ und Wirtschaft legt die Modalitäten sowie die zu nutzenden Datenmodelle, Transf
 
 1bis
 
-Genehmigte Richt- und Zonenpläne sind in elektronischer Form gemäss Absatz 1
-rechtsverbindlich. Wenn Differenzen zwischen den bisher in Papierform genehmigten
-Plänen und den Plänen in elektronischer Form festgestellt werden, kann die Dienststelle
-Raum und Wirtschaft von Amtes wegen oder auf Gesuch der Gemeinde eine Berichtigung vornehmen. Im Streitfall erlässt die Dienststelle Raum und Wirtschaft eine anfechtbare Verfügung. *
+Genehmigte Zonenpläne sind in elektronischer Form gemäss Absatz 1 rechtsverbindlich. Wenn Differenzen zwischen den bisher in Papierform genehmigten Plänen und den
+Plänen in elektronischer Form festgestellt werden, kann die Dienststelle Raum und
+Wirtschaft von Amtes wegen oder auf Gesuch der Gemeinde eine Berichtigung vornehmen. Im Streitfall erlässt die Dienststelle Raum und Wirtschaft eine anfechtbare Verfügung. *
 1ter
 
-Genehmigte Bebauungs- und Gestaltungspläne sind der Dienststelle Raum und
-Wirtschaft nach ihrer Bereinigung gemäss den Anordnungen und Korrekturen im Entscheid des Regierungsrates zusätzlich in Papierform einzureichen. Diese legt in Richtlinien die Modalitäten fest. *
+Genehmigte Richt- und Sondernutzungspläne sind in Papierform verbindlich. Sie sind
+der Dienststelle Raum und Wirtschaft nach ihrer Bereinigung gemäss den Anordnungen
+und Korrekturen im Entscheid des Regierungsrates einzureichen. Die Dienststelle Raum
+und Wirtschaft legt in Richtlinien die Modalitäten fest. *
 2
 
 Werden Richt- und Nutzungspläne oder Bau- und Zonenreglemente geändert, gelten
@@ -395,9 +396,11 @@ Als anrechenbare Gebäudefläche gilt die Fläche innerhalb der projizierten Fas
 Zusätzliche Überbauungsziffern9 *
 Die Gemeinde kann im Bau- und Zonenreglement oder im Bebauungsplan für folgende
 Bauten eine zusätzliche, nur für diese Bauten verwendbare Überbauungsziffer festlegen: *
-a. * Bauten mit einer geringeren als der zulässigen Gesamthöhe,
+a. * Bauten mit einer geringeren als der zulässigen Gesamthöhe (Nebenbauten),
 b. * Kleinbauten und Anbauten,
 c. * Unterniveaubauten.
+2
+Bei Anbauten ist eine bauliche Selbständigkeit durch eine Abtrennung von der Hauptbaute mit einer Innenwand erforderlich, nicht dagegen bei Nebenbauten und Unterniveaubauten. *
 1
 
 § 13a *
@@ -2188,6 +2191,8 @@ Ingress
 § 1 Abs. 1
 § 1 Abs. 1bis
 § 1 Abs. 1bis
+§ 1 Abs. 1bis
+§ 1 Abs. 1ter
 § 1 Abs. 1ter
 § 1 Abs. 2
 § 1 Abs. 2
@@ -2219,8 +2224,10 @@ Ingress
 § 13
 § 13 Abs. 1
 § 13 Abs. 1, a.
+§ 13 Abs. 1, a.
 § 13 Abs. 1, b.
 § 13 Abs. 1, c.
+§ 13 Abs. 2
 § 13a
 § 14 Abs. 1, a., 1.
 § 14 Abs. 1, b., 1.
@@ -2236,10 +2243,6 @@ Ingress
 Titel 3a
 § 31a
 § 31b
-§ 31b
-§ 31b Abs. 2
-§ 31c
-§ 31d
 
 Beschlussdatum
 29.10.2013
@@ -2250,7 +2253,9 @@ Beschlussdatum
 18.10.2022
 18.10.2022
 15.04.2025
+31.03.2026
 15.04.2025
+31.03.2026
 18.10.2022
 15.04.2025
 18.10.2022
@@ -2281,8 +2286,10 @@ Beschlussdatum
 28.06.2016
 28.06.2016
 28.06.2016
+31.03.2026
 28.06.2016
 28.06.2016
+31.03.2026
 28.06.2016
 25.09.2018
 25.09.2018
@@ -2298,10 +2305,6 @@ Beschlussdatum
 01.12.2017
 01.12.2017
 01.12.2017
-13.10.2020
-13.10.2020
-01.12.2017
-01.12.2017
 
 Inkrafttreten
 01.01.2014
@@ -2312,7 +2315,9 @@ Inkrafttreten
 01.01.2023
 01.01.2023
 01.06.2025
+01.05.2026
 01.06.2025
+01.05.2026
 01.01.2023
 01.06.2025
 01.01.2023
@@ -2343,8 +2348,10 @@ Inkrafttreten
 01.08.2016
 01.08.2016
 01.08.2016
+01.05.2026
 01.08.2016
 01.08.2016
+01.05.2026
 01.08.2016
 01.01.2019
 01.01.2019
@@ -2360,10 +2367,6 @@ Inkrafttreten
 01.01.2018
 01.01.2018
 01.01.2018
-01.01.2021
-01.01.2021
-01.01.2018
-01.01.2018
 
 Änderung
 Erstfassung
@@ -2374,7 +2377,9 @@ geändert
 geändert
 eingefügt
 geändert
+geändert
 eingefügt
+geändert
 geändert
 geändert
 geändert
@@ -2405,6 +2410,8 @@ eingefügt
 Titel geändert
 geändert
 eingefügt
+geändert
+eingefügt
 eingefügt
 eingefügt
 eingefügt
@@ -2420,10 +2427,6 @@ eingefügt
 eingefügt
 eingefügt
 eingefügt
-eingefügt
-eingefügt
-Titel geändert
-geändert
 eingefügt
 eingefügt
 
@@ -2436,7 +2439,9 @@ G 2024-091
 G 2022-060
 G 2022-060
 G 2025-042
+G 2026-015
 G 2025-042
+G 2026-015
 G 2022-060
 G 2025-042
 G 2022-060
@@ -2467,8 +2472,10 @@ G 2025-042
 G 2016 120
 G 2016 120
 G 2016 120
+G 2026-015
 G 2016 120
 G 2016 120
+G 2026-015
 G 2016 120
 G 2018-056
 G 2018-056
@@ -2484,13 +2491,13 @@ G 2020-073
 G 2017-105
 G 2017-105
 G 2017-105
-G 2020-073
-G 2020-073
-G 2017-105
-G 2017-105
 
 42
 Element
+§ 31b
+§ 31b Abs. 2
+§ 31c
+§ 31d
 § 31e
 § 31f
 § 31g
@@ -2552,6 +2559,10 @@ Titel 5a
 
 Nr. 736
 Beschlussdatum
+13.10.2020
+13.10.2020
+01.12.2017
+01.12.2017
 01.12.2017
 01.12.2017
 01.12.2017
@@ -2612,6 +2623,10 @@ Beschlussdatum
 25.09.2018
 
 Inkrafttreten
+01.01.2021
+01.01.2021
+01.01.2018
+01.01.2018
 01.01.2018
 01.01.2018
 01.01.2018
@@ -2672,6 +2687,10 @@ Inkrafttreten
 01.01.2019
 
 Änderung
+Titel geändert
+geändert
+eingefügt
+eingefügt
 eingefügt
 eingefügt
 eingefügt
@@ -2732,6 +2751,10 @@ eingefügt
 aufgehoben
 
 Fundstelle G
+G 2020-073
+G 2020-073
+G 2017-105
+G 2017-105
 G 2017-105
 G 2017-105
 G 2017-105
@@ -3166,6 +3189,10 @@ Beschlussdatum
 15.04.2025
 15.04.2025
 15.04.2025
+31.03.2026
+31.03.2026
+31.03.2026
+31.03.2026
 
 Nr. 736
 Inkrafttreten
@@ -3227,6 +3254,10 @@ Inkrafttreten
 01.06.2025
 01.06.2025
 01.06.2025
+01.05.2026
+01.05.2026
+01.05.2026
+01.05.2026
 
 Element
 Ingress
@@ -3287,6 +3318,10 @@ Titel 5a
 § 57 Abs. 3
 § 68 Abs. 3, b., 2.
 § 68 Abs. 3bis
+§ 1 Abs. 1bis
+§ 1 Abs. 1ter
+§ 13 Abs. 1, a.
+§ 13 Abs. 2
 
 Änderung
 geändert
@@ -3345,6 +3380,10 @@ geändert
 eingefügt
 geändert
 aufgehoben
+geändert
+eingefügt
+geändert
+geändert
 geändert
 eingefügt
 
@@ -3407,3 +3446,7 @@ G 2025-042
 G 2025-042
 G 2025-042
 G 2025-042
+G 2026-015
+G 2026-015
+G 2026-015
+G 2026-015
