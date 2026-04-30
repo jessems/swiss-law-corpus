@@ -4,8 +4,8 @@ sr: "0.109"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/245"
 title: "Convenzione del 13 dicembre 2006 sui diritti delle persone con disabilità"
 lang: "it"
-version: "2025-03-24"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/245/20250324/it/xml/fedlex-data-admin-ch-eli-cc-2014-245-20250324-it-xml-1.xml"
+version: "2026-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/245/20260501/it/xml/fedlex-data-admin-ch-eli-cc-2014-245-20260501-it-xml.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Convenzione <br>sui diritti delle persone con disabilità
 
 Conclusa a New York il 13 dicembre 2006<br>Approvata dall’Assemblea federale il 13 dicembre 2013[^1]<br>Strumento di adesione depositato dalla Svizzera il 15 aprile 2014<br>Entrata in vigore per la Svizzera il 15 maggio 2014
 
-(Stato 24 marzo 2025)
+(Stato 1° maggio 2026)
 
 Gli Stati parte di questa Convenzione,
 
@@ -597,7 +597,7 @@ I testi in arabo, cinese, francese, inglese, russo e spagnolo della presente Con
 
 (Seguono le firme)
 
-Campo d’applicazione il 24 marzo 2025
+Campo d’applicazione il 1° maggio 2026
 
 | Stati partecipanti | Ratifica<br>Adesione (A) |  | Entrata in vigore |  |
 |---|---|---|---|---|
@@ -701,6 +701,7 @@ Campo d’applicazione il 24 marzo 2025
 | Laos | 25 settembre | 2009 | 25 ottobre | 2009 |
 | Lesotho | 2 dicembre | 2008 A | 1° gennaio | 2009 |
 | Lettonia** | 1° marzo | 2010 | 31 marzo | 2010 |
+| Libano | 5 giugno | 2025 | 5 luglio | 2025 |
 | Liberia | 26 luglio | 2012 | 25 agosto | 2012 |
 | Libia* | 13 febbraio | 2018 | 15 marzo | 2018 |
 | Liechtenstein<sup>*</sup> | 18 dicembre | 2023 | 17 gennaio | 2024 |
@@ -762,7 +763,7 @@ Campo d’applicazione il 24 marzo 2025
 | Senegal | 7 settembre | 2010 | 7 ottobre | 2010 |
 | Serbia | 31 luglio | 2009 | 30 agosto | 2009 |
 | Sierra Leone | 4 ottobre | 2010 | 3 novembre | 2010 |
-| Singapore* | 18 luglio | 2013 | 17 agosto | 2013 |
+| Singapore | 18 luglio | 2013 | 17 agosto | 2013 |
 | Siria* | 10 luglio | 2009 | 9 agosto | 2009 |
 | Slovacchia* ** | 26 maggio | 2010 | 25 giugno | 2010 |
 | Slovenia | 24 aprile | 2008 | 24 maggio | 2008 |

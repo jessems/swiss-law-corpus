@@ -4,8 +4,8 @@ sr: "0.109"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/245"
 title: "Übereinkommen vom 13. Dezember 2006 über die Rechte von Menschen mit Behinderungen"
 lang: "de"
-version: "2025-03-24"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/245/20250324/de/xml/fedlex-data-admin-ch-eli-cc-2014-245-20250324-de-xml-1.xml"
+version: "2026-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/245/20260501/de/xml/fedlex-data-admin-ch-eli-cc-2014-245-20260501-de-xml.xml"
 format: "akn"
 ---
 
@@ -25,7 +25,7 @@ Beitrittsurkunde von der Schweiz hinterlegt am 15. April 2014
 
 In Kraft getreten für die Schweiz am 15. Mai 2014
 
-(Stand am 24. März 2025)
+(Stand am 1. Mai 2026)
 
 Die Vertragsstaaten dieses Übereinkommens,
 
@@ -603,7 +603,7 @@ Der arabische, der chinesische, der englische, der französische, der russische 
 
 (Es folgen die Unterschriften)
 
-Geltungsbereich am 24. März 2025
+Geltungsbereich am 1. Mai 2026
 
 | Vertragsstaaten | Ratifikation Beitritt (B) |  | Inkrafttreten |  |
 |---|---|---|---|---|
@@ -702,6 +702,7 @@ Geltungsbereich am 24. März 2025
 | Laos | 25. September | 2009 | 25. Oktober | 2009 |
 | Lesotho | 2. Dezember | 2008 B | 1. Januar | 2009 |
 | Lettland** | 1. März | 2010 | 31. März | 2010 |
+| Libanon | 5. Juni | 2025 | 5. Juli | 2025 |
 | Liberia | 26. Juli | 2012 | 25. August | 2012 |
 | Libyen* | 13. Februar | 2018 | 15. März | 2018 |
 | Liechtenstein<sup>*</sup> | 18. Dezember | 2023 | 17. Januar | 2024 |
@@ -764,7 +765,7 @@ Geltungsbereich am 24. März 2025
 | Seychellen | 2. Oktober | 2009 | 1. November | 2009 |
 | Sierra Leone | 4. Oktober | 2010 | 3. November | 2010 |
 | Simbabwe | 23. September | 2013 B | 23. Oktober | 2013 |
-| Singapur* | 18. Juli | 2013 | 17. August | 2013 |
+| Singapur | 18. Juli | 2013 | 17. August | 2013 |
 | Slowakei* ** | 26. Mai | 2010 | 25. Juni | 2010 |
 | Slowenien | 24. April | 2008 | 24. Mai | 2008 |
 | Somalia | 6. August | 2019 | 5. September | 2019 |
