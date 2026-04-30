@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "271.1"
 title: "Einführungsgesetz zur Zivilprozessordnung, zur Strafprozessordnung und zur Jugendstrafprozessordnung"
 lang: "fr"
-version: "2024-01-01"
-source: "https://www.lexfind.ch/tolv/253532/fr"
+version: "2026-05-01"
+source: "https://www.lexfind.ch/tolv/260025/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21761"
 format: "pdf"
 ---
@@ -17,7 +17,7 @@ Loi
 portant introduction du code de procédure civile, du code de procédure
 pénale et de la loi sur la procédure pénale applicable aux mineurs
 (LiCPM)
-du 11.06.2009 (état au 01.01.2024)
+du 11.06.2009 (état au 01.05.2026)
 
 Le Grand Conseil du canton de Berne,
 en application des articles 3 ss du code de procédure civile du 19 décembre
@@ -157,28 +157,31 @@ RSB 101.1
 2
 
 Elle est compétente pour connaître en instance cantonale unique des cas
-prévus à l’article 5, alinéa 1, lettres e et f CPC et des actions directes (art. 8
-CPC). Dans ce dernier cas, le président ou la présidente de la Section civile ordonne également les mesures provisionnelles requises avant litispendance et
-l’administration des preuves à futur (art. 158 CPC).
+prévus à l’article 5, alinéa 1, lettre e CPC et des actions directes (art. 8 CPC).
+Dans ce dernier cas, le président ou la présidente de la Section civile, ou l’un
+des membres de celle-ci qu’il ou elle aura désigné, ordonne également les mesures provisionnelles requises avant litispendance et l’administration des
+preuves à futur (art. 158 CPC). *
 3
 
-En matière d’arbitrage, elle est le tribunal cantonal supérieur au sens de l’article 356, alinéa 1 CPC.
+En matière d’arbitrage, la Cour suprême est le tribunal cantonal supérieur au
+sens de l’article 356, alinéa 1 CPC. *
 4
 
 Elle connaît en instance cantonale unique des recours contre les décisions de
-l’Office cantonal du registre du commerce (art. 165 de l’ordonnance fédérale du
-17 octobre 2007 sur le registre du commerce, [ORC])9).
+l’Office cantonal du registre du commerce (art. 942 du Code suisse des obligations [CO])9). *
 Art. 7 Tribunal de commerce
 1
 Le Tribunal de commerce connaît en instance cantonale unique des litiges au
-sens de l'article 5, alinéa 1, lettres a à d, g à i ainsi que de l'article 6, alinéa 1 CPC. *
+sens de l'article 5, alinéa 1, lettres a à d et f à i ainsi que de l'article 6, alinéa 1 CPC. *
 2
 
 Il connaît également des litiges relevant du droit des sociétés commerciales
 et coopératives au sens de l'article 6, alinéa 4, lettre b CPC pour autant que la
-valeur litigieuse atteigne au moins 30`000 francs. La prescription des mesures
-nécessaires en cas de carences dans l'organisation impérativement prescrite
-par la loi d'une société est réservée. *
+valeur litigieuse atteigne au moins 30’000 francs. *
+3
+
+Il connaît en outre des litiges commerciaux internationaux au sens de l’article
+6, alinéa 4, lettre c CPC. *
 Art. 8 Tribunaux régionaux
 1
 Les tribunaux régionaux connaissent en première instance de toutes les
@@ -197,7 +200,7 @@ prétentions civiles élevées contre le canton indépendamment de leur valeur l
 
 9)
 
-RS 221.411
+RS 220
 
 5
 
@@ -229,58 +232,7 @@ plus agir en cas d’audience de conciliation dans la même affaire.
 
 La Cour suprême agrée les formulaires dont le droit civil impose l’utilisation,
 notamment dans le domaine du droit du bail à loyer et du bail à ferme.
-Art. 11 Procédure sommaire
-1
-Outre les cas prévus dans le code de procédure civile, les tribunaux régionaux jugent les affaires suivantes en procédure sommaire: *
-1.
-
-10)
-11)
-
-Code civil suisse du 10 décembre 1907 (CCS)11)
-a
-Article 611, alinéa 2: formation des lots dans les partages successoraux
-b
-Article 612, alinéa 3: décision quant au mode de la vente aux enchères de biens de la succession
-c
-Article 763: décision ordonnant l'inventaire authentique des biens sujets à l'usufruit
-d * Article 851, alinéa 2: consignation des sommes dues en vertu d'une
-cédule hypothécaire ou d'une lettre de rente
-e
-Article 977: rectification d'inscriptions au registre foncier
-RS 823.11
-RS 210
-
-271.1
-2.
-
-6
-
-Loi fédérale du 30 mars 1911 complétant le Code civil suisse (livre cinquième: Code des obligations, CO)12)
-a
-Article 175, alinéa 3: fixation des sûretés en cas de reprise de dette
-b
-Article 202, alinéa 1: décision ordonnant l'examen de l'animal en cas
-de défauts
-c
-Article 204, alinéas 2 et 3: constatation de l'état de la chose et décision qui en ordonne la vente lorsque, expédiée d'un autre lieu, elle
-est prétendue défectueuse
-d
-Article 266m, alinéas 2 et 3: autorisation du conjoint ou du partenaire
-enregistré de résilier le bail du logement
-e
-Article 427, alinéas 1 et 3: décisions relatives à la constatation de
-l'état de marchandises expédiées en commission et à leur vente
-f
-Article 435: décision relative à la vente aux enchères de marchandises expédiées en commission
-g
-Articles 444, alinéa 2, 445 et 453, alinéa 1: décisions relatives à la
-constatation de l'état de marchandises transportées, à leur vente et à
-leur consignation
-h
-Articles 971, 972, 977, 982 à 988, 1073 à 1080, 1098, 1143, chiffre
-19: annulation de papiers-valeurs
-
+Art. 11 * …
 Art. 12 Juge instructeur ou juge instructrice
 1
 Le juge instructeur ou la juge instructrice est, dans la procédure devant la
@@ -291,6 +243,15 @@ devant une autorité de conciliation (art. 197 ss CPC), le président ou la pré
 
 Le juge instructeur ou la juge instructrice préside en règle générale le tribunal
 collégial et assume la fonction de premier rapporteur ou de première rapporteuse lors des débats.
+
+10)
+
+RS 823.11
+
+271.1
+
+6
+
 3
 
 Il ou elle dirige l'échange des mémoires et la procédure préparatoire, et statue
@@ -298,33 +259,25 @@ dans les cas suivants:
 a
 b
 
-12)
-
 obligation de fournir des sûretés en garantie des dépens (art. 99 CPC);
 administration des preuves à futur une fois que la procédure principale est
 pendante (art. 158 CPC);
-
-RS 220
-
-7
-
-271.1
-
-c
-
-toutes les affaires auxquelles s'applique la procédure sommaire conformément aux articles 248 ss CPC une fois que la procédure principale est
+c * toutes les affaires auxquelles s'applique la procédure sommaire conformément aux articles 248 ss CPC une fois que la procédure principale est
 pendante;
 d * non-respect de l'obligation de fournir des avances ou des sûretés (art.
-101, al. 3 CPC).
+101, al. 3 CPC);
+e * sursis, paiement échelonné et remise des frais judiciaires (art. 112, al.
+1 CPC).
 4
 En cas de litige commercial, la compétence de juge instructeur ou de juge
 instructrice au sens de l'alinéa 3 appartient au président ou à la présidente du
-Tribunal de commerce ou à un membre juriste désigné par ses soins.
+Tribunal de commerce ou à un ou une juge à titre principal désignée par ses
+soins. *
 5
 
-Si une procédure devant le juge instructeur ou la juge instructrice devient
-sans objet suite à une transaction, à un acquiescement, à un désistement d'action ou pour d'autres raisons, celui-ci ou celle-ci la raye du rôle et liquide les
-frais après avoir entendu les parties (art. 241 et 242 CPC).
+Si une procédure devient sans objet suite à une transaction, à un acquiescement, à un désistement d'action ou pour d'autres raisons, le juge instructeur ou
+la juge instructrice la raye du rôle et liquide les frais après avoir entendu les
+parties (art. 241 et 242 CPC). *
 Art. 13 Assistance judiciaire
 1
 Lorsque la procédure est pendante, le juge saisi ou la juge saisie statue sur
@@ -338,6 +291,11 @@ sur l'octroi et le retrait de l'assistance judiciaire avant la litispendance.
 Dans les affaires pour lesquelles le code de procédure civile prévoit une procédure de conciliation, la demande d'assistance judiciaire peut être déposée et
 approuvée simultanément pour la procédure de conciliation et pour la procédure judiciaire de première instance. Dans de tels cas, l'autorité régionale de
 conciliation est compétente pour accorder l'assistance judiciaire avant la litispendance également. *
+
+7
+
+271.1
+
 Art. 14 Renonciation à l'introduction de l'action
 1
 Si, après octroi de l'assistance judiciaire, il est renoncé à l'introduction de l'action, l'avocat ou l'avocate d'office peut, dans un délai d'un an à compter de la
@@ -349,11 +307,6 @@ Le service compétent de la Direction des finances statue par voie de décision
 sur l'obligation de remboursement en faveur du canton incombant à une partie
 dont la situation économique s'est améliorée. La procédure et les voies de droit
 sont régies par la loi sur la procédure et la juridiction administratives.
-
-271.1
-
-8
-
 Art. 15 Médiation gratuite
 1
 Le tribunal saisi statue sur la demande de médiation gratuite dans les affaires
@@ -369,8 +322,7 @@ CPC.
 2.2 Autres prescriptions
 Art. 16 Publicité de la procédure
 1
-Les débats, les délibérations et l’éventuelle notification orale du jugement
-sont publics.
+Les débats et l’éventuelle notification orale du jugement sont publics. *
 2
 
 Le huis clos total ou partiel peut être ordonné lorsque l’intérêt public ou un intérêt digne de protection de l’une des personnes participant à la procédure
@@ -381,7 +333,15 @@ Les procédures relevant du droit de la famille ne sont pas publiques.
 
 Art. 17 Entraide judiciaire
 1
-Les actes d’entraide judiciaire demandés par les tribunaux étrangers sont régis par l’article 11 de la loi fédérale du 18 décembre 1987 sur le droit international privé (LDIP)13).
+Les actes d’entraide judiciaire demandés par les tribunaux étrangers sont régis par l’article 11 de la loi fédérale du 18 décembre 1987 sur le droit international privé (LDIP)11).
+11)
+
+RS 291
+
+271.1
+
+8
+
 2
 
 Le tribunal régional peut, sous sa responsabilité, confier les commissions rogatoires au greffier ou à la greffière, ou à un collaborateur ou à une collaboratrice disposant d’une formation adéquate. S’il en résulte des inconvénients, la
@@ -391,15 +351,6 @@ Art. 18 Récusation (art. 50 CPC)
 Un ou une juge du tribunal régional statue sur la demande de récusation d’un
 ou d’une autre juge de ce même tribunal. En présence d’un motif de récusation, il ou elle désigne un ou une autre juge. Cette procédure s’applique par
 analogie aux autorités régionales de conciliation.
-
-13)
-
-RS 291
-
-9
-
-271.1
-
 2
 
 La Cour suprême statue sur la demande de récusation d’un tribunal régional
@@ -428,6 +379,11 @@ connaître de l’affaire au fond.
 
 La demande de récusation d’autres personnes de l’ordre judiciaire est jugée
 par le président ou la présidente du tribunal concerné.
+
+9
+
+271.1
+
 Art. 19 Cassation d’office
 1
 La Cour suprême peut casser d’office toute instance dans laquelle les règles
@@ -438,23 +394,15 @@ même annuler un jugement ou une ordonnance d’une autorité judiciaire inféri
 
 S’il y a faute grave ou dol, les frais seront mis à la charge des personnes de
 l’ordre judiciaire, des parties ou des avocats et avocates fautifs.
-
-271.1
-
-10
-
 Art. 20 Compétence du Ministère public
 1
 Le Ministère public est compétent dans les cas ci-après prévus par le Code
-civil suisse et par la loi fédérale du 18 juin 2004 sur le partenariat enregistré
-entre personnes du même sexe (loi sur le partenariat enregistré, LPart)14):
-a
+civil suisse (CC)12) et par la loi fédérale du 18 juin 2004 sur le partenariat enregistré entre personnes du même sexe (loi sur le partenariat enregistré,
+LPart)13): *
+a * pour intenter l’action en annulation du mariage (art. 106 CC);
 b
-
-pour intenter l’action en annulation du mariage (art. 106 CCS);
 pour intenter l’action en annulation du partenariat enregistré (art. 9, al. 2
 LPart).
-
 Art. 21 Frais
 1
 Le Grand Conseil fixe les frais en matière civile par voie de décret (art. 96
@@ -470,11 +418,21 @@ Art. 22 Autorités de poursuite pénale (art. 12 CPP)
 1
 Les autorités de poursuite pénale sont
 a
-b
-c
+
+12)
+13)
 
 la Police cantonale et les autres organes de police du canton et des communes pour autant qu’ils exercent leurs fonctions dans le domaine de la
 poursuite pénale;
+RS 210
+RS 211.231
+
+271.1
+b
+c
+
+10
+
 d’autres personnes compétentes en vertu d’attributions de police que leur
 confère la législation spéciale, notamment les gardes-faune, les surveillants et surveillantes de la protection de la nature et les gardes-pêche;
 le Ministère public, composé du Parquet général, des ministères publics
@@ -488,19 +446,13 @@ b
 c
 d
 e
-14)
+f
 
 la Cour suprême,
 le Tribunal cantonal des mesures de contrainte,
 le Tribunal pénal économique,
 le Tribunal des mineurs,
 les tribunaux régionaux,
-RS 211.231
-
-11
-f
-
-271.1
 les tribunaux régionaux des mesures de contrainte.
 
 Art. 24 Compétence (art. 22 à 42 CPP)
@@ -529,8 +481,12 @@ soumettent leur dossier au Parquet général lorsqu’ils ne sont pas parvenus �
 soutiennent le Parquet général lors de la détermination du for ainsi que de
 la juridiction fédérale ou cantonale.
 
-Art. 26 Entraide judiciaire (art. 43 à 55 CPP)
-1. Entraide intracantonale
+11
+
+271.1
+
+Art. 26 Entraide judiciaire (art. 43 à 55a CPP)
+1. Entraide intracantonale *
 1
 Les dispositions du code de procédure pénale suisse relatives à l’entraide judiciaire nationale s’appliquent par analogie à l’entraide judiciaire entre les autorités pénales du canton.
 Art. 27 2. Entraide intercantonale
@@ -543,16 +499,14 @@ Les ministères publics cantonaux et les ministères publics régionaux accorden
 2
 
 La Cour suprême accorde l’entraide judiciaire à des Etats étrangers lorsqu’une décision judiciaire est nécessaire à cet égard.
-
-271.1
-
-12
-
 3
 
 Le Parquet général représente le canton vis-à-vis des autorités étrangères
 dans les procédures de délégation ou d’acceptation de poursuites pénales, à
 moins que des traités internationaux ne prévoient une communication directe.
+4
+
+Le Tribunal cantonal des mesures de contrainte est compétent pour approuver les mesures de contrainte. *
 Art. 29 Décisions de récusation (art. 59 CPP)
 1
 Si la Cour suprême admet la demande de récusation concernant une personne active dans un tribunal, elle peut transférer l’affaire pénale à un autre tribunal.
@@ -565,13 +519,19 @@ tâche légale le requière impérativement.
 
 Les autorités pénales renoncent à la communication d’informations, la restreignent ou l’assortissent de charges
 a
+b
 
 si des intérêts publics importants ou des intérêts manifestement dignes de
 protection d’une personne concernée le requièrent, ou
-b
 qu’une obligation légale de garder le secret ou des dispositions spéciales
 en matière de protection des données l’exigent.
+
+271.1
+
+12
+
 3
+
 Les droits et obligations d’informer découlant de la législation spéciale sont
 réservés.
 Art. 31 Tenue du procès-verbal (art. 76 CPP)
@@ -583,19 +543,11 @@ En cas d’audition par la police, la personne qui procède à l’audition peut
 elle-même le procès-verbal. Lorsque la police agit sur mandat du Ministère public, cela n’est possible qu’avec l’autorisation de ce dernier. *
 Art. 32 Notification par publication (art. 88 CPP)
 1
-La notification par publication a lieu dans la feuille officielle cantonale conformément à la loi du 18 janvier 1993 sur les publications officielles (LPO)15). *
+La notification par publication a lieu dans la feuille officielle cantonale conformément à la loi du 18 janvier 1993 sur les publications officielles (LPO)14). *
 Art. 32a *
 Mesures visant à protéger des personnes en dehors de la procédure (art. 156 CPP)
 1
 La Police cantonale peut prendre des mesures visant à protéger des personnes en dehors de la procédure.
-15)
-
-RSB 103.1
-
-13
-
-271.1
-
 2
 
 Elle peut en particulier doter des personnes d’une identité d’emprunt en vertu
@@ -618,15 +570,21 @@ l'exception
 a
 b
 c
-d
-e
-f
-g
+14)
 
 des ordonnances de non-entrée en matière,
 de l’ouverture de l’instruction,
 de la demande de mise en détention provisoire ou de mise en détention
 pour des motifs de sûreté, ou encore de prolongation de la détention,
+RSB 103.1
+
+13
+d
+e
+f
+g
+
+271.1
 de la prescription de mesures de contrainte,
 de la suspension et du classement de la procédure,
 de la mise en accusation et de la soutenance de l'accusation,
@@ -642,11 +600,6 @@ voie civile (art. 126 CPP), l’article 62, alinéa 1 CPC s’applique à la lit
 Art. 34 Auditions (art. 142 CPP)
 1
 Les procureurs et procureures ainsi que les procureurs-assistants et les procureures-assistantes procèdent aux auditions incombant au Ministère public. *
-
-271.1
-
-14
-
 2
 
 Si des collaborateurs ou des collaboratrices spécialisés ont rendu des ordonnances pénales (art. 59, al. 2), ils peuvent procéder à une audition des personnes prévenues qui ont formé opposition afin de clarifier leurs motifs. Ils sont
@@ -670,11 +623,16 @@ l’établissement et l’interprétation de profils d’ADN.
 L’Institut de médecine légale peut déléguer, d’une manière générale ou pour
 des affaires déterminées, certaines tâches aux médecins d’arrondissement du
 canton, en particulier les examens externes de cadavres ou les examens cliniques dans les cas non critiques.
+
+271.1
+
+14
+
 3
 
-Les collaborateurs et collaboratrices scientifiques du Service de psychiatrie
-forensique de l’Université de Berne sont des experts et expertes officiels dans
-le domaine des examens et expertises de psychiatrie forensique.
+Les collaborateurs et les collaboratrices scientifiques de la Clinique universitaire de psychiatrie et psychothérapie forensiques des Services psychiatriques
+universitaires sont des experts et des expertes officiels dans le domaine des
+examens et expertises de psychiatrie forensique. *
 
 3.4 Mesures de contrainte
 Art. 37 Compétence (art. 198 CPP)
@@ -688,11 +646,6 @@ public et des tribunaux la tâche de décerner les mandats de comparution.
 3
 
 Les compétences légales de la Police cantonale et des autres organes de police du canton et des communes sont réservées.
-
-15
-
-271.1
-
 Art. 38 Décisions des tribunaux des mesures de contrainte ordonnant, autorisant ou prolongeant des mesures
 1. Décisions de mise en détention
 1
@@ -714,7 +667,13 @@ a
 
 rendre toutes les décisions de mise en détention à la demande des ministères publics cantonaux, du Ministère public régional de Berne-Mittelland
 ou du Tribunal pénal économique;
+
+15
+
+271.1
+
 b
+
 réexaminer sur demande toutes les ordonnances émanant des ministères
 publics cantonaux et régionaux;
 c
@@ -736,13 +695,7 @@ e
 la détention pour des motifs de sûreté (art. 229 CPP),
 f * les demandes de libération de la détention pour des motifs de sûreté
 (art. 230 CPP),
-
-271.1
-
-16
-
 g
-
 la limitation des relations entre la personne prévenue en détention et son
 défenseur ou sa défenseuse (art. 235, al. 4 CPP),
 h * des mesures de substitution (art. 237 CPP) ainsi que les congés pendant
@@ -753,17 +706,22 @@ k
 la mise en détention pendant la procédure distincte concernant le cautionnement préventif (art. 373, al. 5 CPP),
 l
 la poursuite de la détention imposée pour garantir l'exécution d'une ordonnance pénale (art. 440, al. 2, lit. b CPP),
-m * la mise en détention pour des motifs de sécurité relevant du droit de l'exécution des peines et mesures, afin de garantir l'exécution d'une réintégration ou d'une décision judiciaire ultérieure indépendante (art. 28 de la loi
-du 23 janvier 2018 sur l'exécution judiciaire [LEJ]16)).
+m * la détention pour des motifs de sûreté ordonnée en vue d’une décision judiciaire ultérieure indépendante (art. 364a CPP) ou pendant la procédure
+judiciaire (art. 364b CPP).
 Art. 39 2. Décisions concernant la levée des scellés
 1
 Le Tribunal cantonal des mesures de contrainte statue sur les demandes de
-levée des scellés apposés sur des documents, enregistrements ou autres objets (art. 248, al. 3, lit. a CPP). *
+levée des scellés apposés sur des documents, enregistrements ou autres objets (art. 248a, al. 1, lit. a CPP). *
 Art. 40 3. Autres décisions
 1
 Le Tribunal cantonal des mesures de contrainte est compétent pour rendre
 les autres décisions que le droit fédéral attribue au tribunal des mesures de
 contrainte.
+
+271.1
+
+16
+
 2
 
 Il dirige le tri des informations provenant de la surveillance de la correspondance par poste et télécommunication de personnes détentrices d’un secret au
@@ -773,25 +731,15 @@ Art. 41 Emploi de liens
 En principe, l’emploi de liens ou d’entraves n’est pas admis, sauf si
 a
 
-b
-c
-
-16)
-
 la personne prévenue résiste avec violence, qu’elle est suspectée de vouloir prendre la fuite, qu’elle profère des menaces à l’égard d’une personne
 présente ou encore qu’elle est ou est réputée dangereuse de quelque
 autre manière;
+b
 plusieurs personnes sont transportées ensemble;
+c
 la personne prévenue risque de jeter ou de détruire des moyens de
 preuve.
-RSB 341.1
-
-17
-
-271.1
-
 2
-
 Il convient en règle générale de renoncer à l’emploi de liens ou d’entraves
 pendant une audition par le Ministère public ou par un tribunal.
 Art. 42 Récompenses (art. 211 CPP)
@@ -816,11 +764,20 @@ appréhension subit des dommages à cette occasion, le canton en est responsable
 2
 
 Au surplus, les dispositions de la loi du 16 septembre 2004 sur le personnel
-(LPers)17) relatives à la responsabilité sont applicables.
+(LPers)15) relatives à la responsabilité sont applicables.
 3
 
 Les prétentions des particuliers vis-à-vis de tiers passent au canton jusqu’à
 concurrence des indemnités qu’il a versées.
+
+15)
+
+RSB 153.01
+
+17
+
+271.1
+
 Art. 44 Procédure applicable en cas d’arrestation provisoire suite à une
 contravention (art. 219 CPP)
 1
@@ -832,19 +789,10 @@ Art. 45 Droits et obligations des personnes prévenues en détention (art. 235
 CPP)
 1
 Les droits et les obligations des personnes prévenues en détention sont régis
-par la LEJ. *
+par la loi du 23 janvier 2018 sur l’exécution judiciaire (LEJ)16). *
 Art. 46 Statut des agents et agentes infiltrés (art. 288 CPP)
 1
 Le Conseil-exécutif règle le statut des agents et agentes infiltrés par voie d’ordonnance.
-
-17)
-
-RSB 153.01
-
-271.1
-
-18
-
 Art. 46a *
 Analyse de l'ADN
 1
@@ -852,7 +800,7 @@ En cas de procédure pénale non régie par le code de procédure pénale, la
 compétence d'ordonner le prélèvement d'échantillons et leur analyse se fonde
 sur l'article 7 de la loi fédérale du 20 juin 2003 sur l'utilisation de profils d'ADN
 dans les procédures pénales et sur l'identification de personnes inconnues ou
-disparues (loi sur les profils d'ADN)18). L'autorité d'instruction pénale au sens de
+disparues (loi sur les profils d'ADN)17). L'autorité d'instruction pénale au sens de
 l'article 7, alinéas 1 et 2 de la loi sur les profils d'ADN est le Ministère public.
 L'autorité judiciaire au sens de l'article 7, alinéa 3 de la loi sur les profils d'ADN
 est le Tribunal cantonal des mesures de contrainte.
@@ -870,6 +818,16 @@ sens des articles 16 à 19 de la loi sur les profils d'ADN. *
 L'autorité qui a traité l'affaire en dernier lieu avertit sans délai le service central cantonal lorsque les conditions légales sont remplies pour l'effacement de
 profils et requiert s'il y a lieu l'approbation de l'autorité judiciaire compétente
 conformément à l'article 17 de la loi sur les profils d'ADN.
+16)
+17)
+
+RSB 341.1
+RS 363
+
+271.1
+
+18
+
 Art. 46b *
 Effacement de données signalétiques biométriques de la
 Confédération
@@ -877,22 +835,12 @@ Confédération
 Le service compétent de la Direction administrative de la magistrature est le
 service central cantonal chargé d'avertir l’autorité fédérale responsable lorsque
 les conditions légales sont remplies pour l'effacement de données signalétiques biométriques selon les articles 17 à 21 de l’ordonnance fédérale du
-6 décembre 2013 sur le traitement des données signalétiques biométriques19). *
+6 décembre 2013 sur le traitement des données signalétiques biométriques18). *
 2
 
 L'autorité qui a traité l'affaire en dernier lieu avertit sans délai le service central cantonal lorsque les conditions légales sont remplies pour l'effacement de
 données et requiert s'il y a lieu l'approbation de l'autorité judiciaire compétente
 conformément à l'article 19 de l’ordonnance mentionnée à l'alinéa 1.
-
-18)
-19)
-
-RS 363
-RS 361.3
-
-19
-
-271.1
 
 3.5 Procédure préliminaire
 Art. 47 Amendes d’ordre
@@ -915,11 +863,20 @@ L'obligation de dénoncer incombant aux professionnels de la santé, en particul
 
 Les obligations et les droits de dénoncer ainsi que les exemptions de l'obligation de dénoncer des autorités, des employés et employées et des particuliers
 prévus dans la législation spéciale sont réservés.
+
+18)
+
+RS 361.3
+
+19
+
+271.1
+
 Art. 49 Droit de porter plainte des autorités chargées de l’aide sociale et des
 autorités de protection de l’adulte et de l’enfant
 1
 Les autorités compétentes pour exécuter les législations sur l’aide sociale et
-sur l’avance de contributions d’entretien ont qualité pour porter plainte pour violation d’une obligation d’entretien au sens de l’article 217, alinéa 2 du Code pénal suisse du 21 décembre 1937 (CPS)20).
+sur l’avance de contributions d’entretien ont qualité pour porter plainte pour violation d’une obligation d’entretien au sens de l’article 217, alinéa 2 du Code pénal suisse (CP)19). *
 Art. 50 Ministère public compétent
 1. Ministères publics régionaux
 1
@@ -928,14 +885,6 @@ Art. 51 2. Ministère public cantonal chargé de la poursuite des infractions
 économiques
 1
 L'instruction d'affaires importantes relevant de la criminalité économique incombe au Ministère public cantonal chargé de la poursuite des infractions économiques.
-20)
-
-RS 311.0
-
-271.1
-
-20
-
 2
 
 Il instruit en particulier les affaires présentant au moins deux des caractéristiques suivantes:
@@ -947,6 +896,8 @@ e
 f
 g
 
+19)
+
 prédominance d'infractions contre le patrimoine (art. 137 à 172ter CPS),
 de faux dans les titres (art. 251 à 257 CPS) ou d'actes de blanchiment
 d'argent (art. 305bis et 305ter CPS),
@@ -957,6 +908,12 @@ nombre élevé de personnes prévenues, de personnes lésées ou d'entreprises c
 nécessité de faire appel à des experts-comptables ou expertes-comptables,
 probabilité que l'accusation doive être portée devant le Tribunal pénal
 économique.
+
+RS 311.0
+
+271.1
+
+20
 
 Art. 52 3. Ministère public cantonal chargé de tâches spéciales
 1
@@ -986,11 +943,6 @@ tâches spéciales des instructions déterminées ne présentant aucune des cara
 Art. 53 4. Conflits de compétences
 1
 Si les ministères publics cantonaux et régionaux ne parviennent pas à s’entendre sur leur compétence à raison de la matière, le Parquet général tranche.
-
-21
-
-271.1
-
 Art. 54 Approbation des ordonnances de classement, de non-entrée en matière et de suspension (art. 322, 310 et 314 CPP)
 1
 Les ordonnances de classement, de non-entrée en matière et de suspension
@@ -1002,13 +954,18 @@ rendues par les procureurs et procureures sont soumises à l’approbation des
 procureurs et procureures en chef des ministères publics cantonaux ou régionaux.
 3
 
-Ne sont pas soumises à l’obligation d’obtenir une approbation
-
 a
 
+Ne sont pas soumises à l’obligation d’obtenir une approbation
 les ordonnances de suspension lorsque l’auteur ou son lieu de séjour est
 inconnu, dans la mesure où aucune infraction grave n’entre en considération;
+
+21
+
+271.1
+
 b
+
 les ordonnances de classement rendues en raison de la prescription de la
 procédure contre un auteur inconnu ou dont le lieu de séjour est inconnu,
 dans la mesure où aucune infraction grave n’entre en considération;
@@ -1028,22 +985,16 @@ Art. 55 Mise en accusation (art. 324 à 327 CPP)
 Le Ministère public porte l’accusation devant le Tribunal pénal économique
 dans les affaires présentant les caractéristiques suivantes:
 a
-b
-c
 
 prédominance d’infractions contre le patrimoine (art. 137 à 172ter CPS),
 de faux dans les titres (art. 251 à 257 CPS) ou d’actes de blanchiment
 d’argent (art. 305bis et 305ter CPS),
+b
 nécessité, pour les juges, de disposer de connaissances particulières en
 économie, et
+c
 nombre élevé de moyens de preuve écrits.
-
-271.1
-
-22
-
 2
-
 Si les conditions énoncées à l’article 19, alinéa 2 CPP sont en outre réunies,
 le Ministère public porte l’accusation devant le ou la juge unique du Tribunal
 pénal économique.
@@ -1059,13 +1010,18 @@ régional.
 
 a
 b
-c
 
 Il désigne l’autorité appelée à statuer dans son acte d’accusation, à savoir
 le ou la juge unique lorsque les conditions énoncées à l’article 19, alinéa 2
 CPP sont réunies;
 le tribunal collégial dans la composition comprenant quatre juges non professionnels s’il requiert une peine privative de liberté supérieure à cinq
 ans ou un internement au sens de l’article 64 CPS;
+
+271.1
+c
+
+22
+
 le tribunal collégial dans la composition comprenant deux juges non professionnels dans les autres cas.
 
 3.6 Procédure de première instance
@@ -1086,10 +1042,6 @@ Le procureur ou la procureure qui a dirigé l’instruction soutient en règle g
 
 Le procureur ou la procureure en chef du ministère public cantonal ou du ministère public régional peut, dans des cas particuliers, charger un autre procureur ou une autre procureure de la soutenance, la confier à plusieurs procureurs ou procureures, ou accomplir personnellement cette tâche.
 
-23
-
-271.1
-
 3.7 Procédures spéciales
 Art. 59 Procédure de l'ordonnance pénale
 Compétence
@@ -1106,7 +1058,11 @@ communes
 1
 En cas d’opposition à une amende prononcée par une commune, le Ministère
 public applique par analogie l’article 355 CPP.
+
+23
 2
+
+271.1
 
 Il décide
 
@@ -1129,17 +1085,8 @@ le Ministère public en cas d’amende ou de peine pécuniaire de 180 joursamend
 b
 le ou la juge unique en cas de peine pécuniaire de plus de 180 joursamende.
 2
-L’article 22, alinéa 1 de la loi fédérale du 22 mars 1974 sur le droit pénal administratif (DPA)21) est applicable par analogie à la compétence à raison du
+L’article 22, alinéa 1 de la loi fédérale du 22 mars 1974 sur le droit pénal administratif (DPA)20) est applicable par analogie à la compétence à raison du
 lieu.
-
-21)
-
-RS 313.0
-
-271.1
-
-24
-
 Art. 61a *
 Procédures en cas de décisions judiciaires ultérieures indépendantes (art. 363 ss CPP)
 1
@@ -1167,6 +1114,14 @@ le Parquet général disposent des mêmes compétences.
 
 Il appartient au Parquet général de saisir le Tribunal fédéral suisse.
 
+20)
+
+RS 313.0
+
+271.1
+
+24
+
 Art. 63 Invitation de l'instance précédente à se prononcer en procédure de
 recours (art. 390 et 397 CPP)
 1
@@ -1188,11 +1143,6 @@ tribunaux de première instance, à la personne qui dirige la procédure.
 2
 Le Commandement de la police et le Parquet général peuvent se prononcer
 eux-mêmes ou par l'intermédiaire de certains de leurs membres.
-
-25
-
-271.1
-
 Art. 64 Procédure d’appel (art. 399 CPP)
 1. Appel du Ministère public *
 1
@@ -1214,6 +1164,11 @@ du Ministère public, présenter une demande de non-entrée en matière ou décl
 Art. 66 3. Soutenance de l’accusation
 1
 La soutenance de l’accusation incombe au Parquet général ou à un ou plusieurs autres membres du Ministère public qu’il aura désignés au cas par cas.
+
+25
+
+271.1
+
 Art. 67 Invitation du Ministère public à se prononcer en procédure de révision (art. 390 et 412 CPP)
 1
 Si la Cour suprême doit demander au Ministère public de se prononcer au sujet d'une demande de révision, la personne qui dirige la procédure s'adresse
@@ -1229,13 +1184,9 @@ Art. 68
 Le Grand Conseil règle les frais de procédure par voie de décret (art. 424
 CPP).
 
-271.1
-
-26
-
 3.10 Exécution
 Art. 69 Peines privatives de liberté et mesures de droit pénal (art. 439
-CPP)22) *
+CPP)21) *
 1
 Le service compétent de la Direction de la sécurité est responsable de l'exécution des peines privatives de liberté et des mesures de droit pénal. *
 2
@@ -1248,18 +1199,28 @@ Le service compétent de la Direction de la sécurité rend les décisions ulté
 cantonal ne prévoie expressément la compétence d'un tribunal. Il est en particulier compétent dans les cas suivants prévus par le Code pénal suisse: *
 a*
 b
-c
-d
+c*
+d*
 e
 
 …
 Article 59, alinéa 3: traitement dans un établissement fermé
-Article 59, alinéa 4: requête de prolongation de la mesure
-Article 60, alinéa 4: requête de prolongation de la mesure
+Article 59, alinéa 4: requête de prolongation de la mesure institutionnelle
+Article 60, alinéa 4: requête de prolongation de la mesure institutionnelle
 Article 62, alinéas 1 à 3: libération conditionnelle, décision concernant le
 délai d'épreuve, décisions imposant un traitement ambulatoire, une assistance de probation et des règles de conduite
 f * Article 62, alinéa 4: requête de prolongation du délai d'épreuve
 g * Article 62a, alinéa 3: requête de réintégration
+
+21)
+
+Rectifié par la Commission de rédaction le 19 octobre 2018 en application de l’article 25 de la loi
+sur les publications officielles.
+
+271.1
+
+26
+
 h * Article 62a, alinéa 6: décision au sens de l'article 95, alinéa 4, dans la mesure où l'autorité d'exécution a imposé une assistance de probation ou
 des règles de conduite
 i
@@ -1268,33 +1229,22 @@ k
 Article 62c, alinéa 4: requête d'internement
 l * Article 62c, alinéa 5: avis aux autorités de protection de l'enfant et de
 l'adulte
-m Article 62d: libération conditionnelle et levée de la mesure
+m * Article 62d: libération conditionnelle et levée de la mesure institutionnelle
 n
 Article 63, alinéa 3: décision imposant un traitement institutionnel initial
 temporaire
-o
-Article 63, alinéa 4: requête de prolongation du traitement ambulatoire
-p
-Article 63a, alinéas 1 et 2: décision ordonnant la poursuite ou l'arrêt du
+o * Article 63, alinéa 4: requête de prolongation du traitement ambulatoire
+p * Article 63a, alinéas 1 et 2: décision ordonnant la poursuite ou l'arrêt du
 traitement ambulatoire
 q* …
 r * Article 64a, alinéa 2: requête de prolongation du délai d'épreuve
 s * Article 64a, alinéa 3: requête de réintégration
-22)
-
-Rectifié par la Commission de rédaction le 19 octobre 2018 en application de l’article 25 de la loi
-sur les publications officielles.
-
-27
-
-271.1
-
 t * Article 64a, alinéa 4: décision au sens de l'article 95, alinéa 4
 u * Article 64b, alinéa 1, lettre a: décision concernant la libération conditionnelle
 v
 Article 64b, alinéa 1, lettre b: requête visant à ce qu'un traitement thérapeutique institutionnel soit ordonné
-v1 * Article 67, alinéa 6: requête de prolongation de l’interdiction d’exercer une
-activité
+v1 * Article 67, alinéa 2bis: requête de prolongation de l’interdiction d’exercer
+une activité
 v2 * Article 67b, alinéa 3: utilisation d’appareils techniques
 v3 * Article 67b, alinéa 5: requête de prolongation de l’interdiction de contact et
 de l’interdiction géographique
@@ -1309,13 +1259,30 @@ x * Article 87, alinéas 1 et 2: décision impartissant un délai d'épreuve, d�
 y * Article 87, alinéa 3: requête de prolongation de l'assistance de probation
 ou des règles de conduite, requête visant au prononcé de règles de
 conduite
-z * Article 92a, alinéa 2: décision sur les requêtes concernant le droit à l’information
+
+27
+
+271.1
+
+z*
+
+Article 92a, alinéa 2: décision sur les requêtes concernant le droit à l’information
 4
 La Cour suprême statue en qualité de dernière instance cantonale sur les recours contre les décisions et décisions sur recours relatives à l'exécution de
 peines privatives de liberté et de mesures de droit pénal. *
 5
 
 La procédure est régie par les dispositions de la loi sur la procédure et la juridiction administratives.
+Art. 69a *
+Procédure en cas de décision judiciaire ultérieure indépendante
+1
+En dérogation à l’article 69, alinéa 3, lettres i et p, le tribunal statue sur la levée d’une mesure institutionnelle ou l’arrêt du traitement ambulatoire lorsqu’il y
+a simultanément lieu d’ordonner, dans une décision ultérieure indépendante,
+une autre mesure, un internement ou l’exécution du reste de la peine.
+2
+
+La procédure est régie par les dispositions du CPP.
+
 Art. 70 Recouvrement de prestations financières (Art. 442 CPP)
 1
 Le recouvrement de prestations financières, en particulier de frais de procédure, de peines pécuniaires et d'amendes, incombe à l'autorité judiciaire ou au
@@ -1325,23 +1292,28 @@ ministère public compétents. *
 Le service compétent de la Direction des finances statue par voie de décision
 sur l'obligation de rembourser au canton les frais imputables à la défense d'office et à l'assistance judiciaire qui incombe à une partie dont la situation économique s'est améliorée. La procédure et les voies de droit sont régies par la loi
 sur la procédure et la juridiction administratives. *
+Art. 71 Interdiction d’exercer une activité, interdiction de contact et interdiction géographique *
+1
+Le tribunal qui a rendu le jugement en première instance (art. 363 CPP) statue, au sujet de l’interdiction d’exercer une activité, l’interdiction de contact et
+l’interdiction géographique, sur *
+a*
+b*
+c*
+d*
+
+la prolongation de l’interdiction (art. 67, al. 6 et art. 67b, al. 5 CPS),
+sa limitation ou sa levée (art. 67c, al. 4 et 5 CPS),
+son extension ou une interdiction supplémentaire (art. 67d, al. 1 CPS),
+le prononcé ultérieur d’une interdiction (art. 67d, al. 2 CPS).
 
 271.1
 
 28
 
-Art. 71 Interdiction d’exercer une activité, interdiction de contact et interdiction géographique *
-1
-Le tribunal qui a rendu le jugement en première instance (art. 363 CPP) statue, au sujet de l’interdiction d’exercer une activité, l’interdiction de contact et
-l’interdiction géographique, sur *
-a * la prolongation de l’interdiction (art. 67, al. 6 et art. 67b, al. 5 CPS),
-b * sa limitation ou sa levée (art. 67c, al. 4 et 5 CPS),
-c * son extension ou une interdiction supplémentaire (art. 67d, al. 1 CPS),
-d * le prononcé ultérieur d’une interdiction (art. 67d, al. 2 CPS).
 2
-Le ou la juge unique statue sur l’interdiction d’exercer une activité, l’interdiction de contact et l’interdiction géographique selon l’article 19, alinéa 4 de la loi
-fédérale du 20 juin 2003 régissant la condition pénale des mineurs (droit pénal
-des mineurs, DPMin)23). *
+
+La ou le juge unique statue sur l’interdiction d’exercer une activité, l’interdiction de contact et l’interdiction géographique selon l’article 19b de la loi fédérale du 20 juin 2003 régissant la condition pénale des mineurs (droit pénal des
+mineurs, DPMin)22). *
 3
 
 Les décisions prévues par les alinéas 1 et 2 sont rendues dans le cadre de la
@@ -1371,14 +1343,6 @@ recours.
 Art. 75 Recours en grâce
 1
 Le droit de recourir en grâce est régi par l’article 382 CPS.
-23)
-
-RS 311.1
-
-29
-
-271.1
-
 2
 
 Le recours en grâce doit être formé par écrit devant le service compétent de
@@ -1387,6 +1351,14 @@ constatation des faits. *
 Art. 76 Effet suspensif
 1
 Le recours en grâce n’a pas d’effet suspensif.
+22)
+
+RS 311.1
+
+29
+
+271.1
+
 2
 
 En règle générale, le service compétent de la Direction de la sécurité ajourne,
@@ -1420,10 +1392,6 @@ Art. 80 Refus de la grâce
 La personne condamnée ne peut décliner la grâce prononcée à son égard
 sauf en cas de commutation de peine.
 
-271.1
-
-30
-
 4. Procédure pénale applicable aux mineurs
 4.1 Autorités pénales des mineurs
 Art. 81 Autorités de poursuite pénale (art. 6 PPMin)
@@ -1436,6 +1404,10 @@ c
 la Police cantonale et les autres organes de police au sens de l’article 22,
 les procureurs et procureures des mineurs,
 le procureur ou la procureure des mineurs en chef.
+
+271.1
+
+30
 
 Art. 82 Tribunaux et autorités de recours (art. 7 PPMin)
 1
@@ -1468,10 +1440,6 @@ Si, dans une procédure concernant à la fois des majeurs et des mineurs, les
 autorités de poursuite pénale compétentes ne parviennent pas à s’entendre sur
 la renonciation à la disjonction des procédures, le Parquet général tranche.
 
-31
-
-271.1
-
 4.1a Procureurs-assistants et procureures-assistantes des mineurs *
 Art. 84a *
 1
@@ -1482,10 +1450,6 @@ b
 c
 d
 e
-f
-g
-h
-i
 
 des ordonnances de non-entrée en matière,
 de l'ouverture de l'instruction,
@@ -1493,6 +1457,16 @@ de la demande de mise en détention provisoire ou de mise en détention
 pour des motifs de sûreté, ou encore de prolongation de la détention,
 de la prescription de mesures de contrainte,
 de la suspension et du classement de la procédure,
+
+31
+
+271.1
+
+f
+g
+h
+i
+
 de la mise en accusation et de la soutenance de l'accusation,
 des actions en annulation du mariage ou du partenariat enregistré,
 des actions alimentaires,
@@ -1514,20 +1488,11 @@ ou la mineure âgée de 10 à 15 ans révolus qui a commis une infraction à la 
 4
 
 Les articles 2 et 10 de la loi fédérale du 24 juin 1970 sur les amendes d’ordre
-(LAO)24), ainsi que les articles 2 et 3 de l’ordonnance fédérale du 4 mars 1996
-sur les amendes d’ordre (OAO)25) s’appliquent par analogie en cas de convocation par la police à un cours d’instruction routière.
+(LAO)23), ainsi que les articles 2 et 3 de l’ordonnance fédérale du 4 mars 1996
+sur les amendes d’ordre (OAO)24) s’appliquent par analogie en cas de convocation par la police à un cours d’instruction routière.
 5
 
 Il ne peut être exigé de frais pour la fréquentation d’un cours d’instruction routière.
-24)
-25)
-
-RS 741.03
-RS 741.031
-
-271.1
-
-32
 
 4.3 Voies de droit
 Art. 86
@@ -1540,7 +1505,17 @@ Art. 87 Décisions ultérieures
 1
 Le Ministère public des mineurs rend les décisions judiciaires ultérieures et
 les décisions d’exécution.
+
+23)
+24)
+
+RS 741.03
+RS 741.031
+
+271.1
 2
+
+32
 
 Le Tribunal des mineurs est compétent dans les cas suivants:
 
@@ -1575,11 +1550,6 @@ Art. 89 Arrêts
 Le Ministère public des mineurs peut placer aux arrêts pour sept jours au plus
 le mineur ou la mineure qui se soustrait à l'exécution de la sanction en prenant
 la fuite ou qui persiste à s'y opposer. *
-
-33
-
-271.1
-
 2
 
 Le mineur ou la mineure, ou son représentant légal ou sa représentante légale, peuvent recourir par écrit devant le ou la juge en chef du Tribunal des mineurs contre une mise aux arrêts, immédiatement après la notification de la décision, mais au plus tard dans les dix jours à compter de la notification de la
@@ -1587,6 +1557,11 @@ motivation écrite de celle-ci. *
 3
 
 Le recours n'a pas d'effet suspensif, à moins que le ou la juge en chef du Tribunal des mineurs ne l'ait expressément ordonné. *
+
+33
+
+271.1
+
 Art. 90 * Détention préventive dans une prison *
 1
 Pendant l'exécution d'une peine ou d'une mesure, une personne mineure placée dans un établissement peut être provisoirement transférée dans une prison
@@ -1613,11 +1588,6 @@ Art. 92 Indemnisation, participation aux frais, recouvrement de prestations fina
 Le Ministère public ou le Tribunal des mineurs détermine le montant de l’indemnisation due pour la médiation, la défense d’office et l’assistance judiciaire
 de la partie plaignante ou civile ainsi que celui de la participation aux frais du
 mineur ou de la mineure et de ses parents.
-
-271.1
-
-34
-
 2
 
 Le recouvrement des frais de procédure, des peines pécuniaires et des
@@ -1625,11 +1595,16 @@ amendes incombe au Ministère public ou au Tribunal des mineurs.
 Art. 93 Détermination du montant de la participation aux frais d’exécution
 1
 Le Ministère public des mineurs examine la situation financière des personnes ayant une obligation d’entretien dans chaque cas d’exécution de mesure. Ces personnes sont tenues de coopérer de manière appropriée.
+
+271.1
+
+34
+
 2
 
 Le procureur ou procureur-assistant ou la procureure ou procureure-assistante des mineurs passe une convention d’entretien avec les personnes ayant
 une obligation d’entretien. Les montants de la participation aux frais d’exécution qui doivent y être fixés sont en principe déterminés par analogie avec les
-principes de calcul de la loi du 3 décembre 2020 sur les prestations particulières d’encouragement et de protection destinées aux enfants (LPEP)26) et de
+principes de calcul de la loi du 3 décembre 2020 sur les prestations particulières d’encouragement et de protection destinées aux enfants (LPEP)25) et de
 son ordonnance d’application. La convention d’entretien est soumise pour approbation au procureur ou à la procureure des mineurs en chef. *
 3
 
@@ -1638,6 +1613,11 @@ son ordonnance d’application. La convention d’entretien est soumise pour app
 4
 
 Le Ministère public des mineurs intente une action alimentaire devant le tribunal civil compétent au cas où aucune convention n’est conclue ou si l’approbation en est refusée.
+5
+
+Il peut demander aux autorités fiscales des informations sur les données fiscales des personnes tenues de contribuer au sens des articles 34 et 35 LPEP
+si les renseignements nécessaires au calcul de la participation aux coûts ne
+peuvent pas être obtenus auprès de ces personnes. *
 
 5. Dispositions transitoires et dispositions finales
 Art. 94 Procédures civiles
@@ -1656,8 +1636,12 @@ par le Tribunal régional de l'Oberland pour les arrondissements judiciaires
 X, XI, XII et XIII.
 2
 Les procédures qu'un acte législatif cantonal attribue au président ou à la présidente de tribunal sont de la compétence du tribunal régional.
+3
 
-26)
+Les procédures qu'un acte législatif cantonal attribue à la Cour d'appel sont
+de la compétence de la Cour suprême.
+
+25)
 
 RSB 213.319
 
@@ -1665,10 +1649,6 @@ RSB 213.319
 
 271.1
 
-3
-
-Les procédures qu'un acte législatif cantonal attribue à la Cour d'appel sont
-de la compétence de la Cour suprême.
 4
 
 Les décisions ou jugements qu'un acte législatif cantonal rend susceptibles
@@ -1715,64 +1695,65 @@ Art. 96 Procédures pénales dirigées contre des mineurs
 Les procédures pendantes devant un tribunal des mineurs au moment de
 l’entrée en vigueur de la présente loi sont poursuivies par l’agence du Ministère
 public des mineurs compétente à raison du lieu.
+2
+
+Les procédures pendantes devant un tribunal collégial au moment de l’entrée
+en vigueur de la présente loi sont poursuivies par le Tribunal des mineurs.
 
 271.1
 
 36
 
-2
-
-Les procédures pendantes devant un tribunal collégial au moment de l’entrée
-en vigueur de la présente loi sont poursuivies par le Tribunal des mineurs.
 Art. 97 Modification d’actes législatifs
 1
 Les actes législatifs suivants sont modifiés:
 1.
 
-Loi du 16 novembre 1998 portant introduction de la loi fédérale sur l’égalité entre femmes et hommes (LiLEg)27)
-2. Loi du 28 mai 1911 sur l’introduction du Code civil suisse (LiCCS)28)
+Loi du 16 novembre 1998 portant introduction de la loi fédérale sur l’égalité entre femmes et hommes (LiLEg)26)
+2. Loi du 28 mai 1911 sur l’introduction du Code civil suisse (LiCCS)27)
 3. Loi du 16 mars 1995 portant introduction de la loi fédérale sur la poursuite
-pour dettes et la faillite (LiLP)29)
-4. Loi du 25 juin 2003 sur l’exécution des peines et mesures (LEPM)30)
-5. Loi du 19 mars 1992 sur l’école obligatoire (LEO)31)
-6. Loi du 27 mars 2007 sur les écoles moyennes (LEM)32)
+pour dettes et la faillite (LiLP)28)
+4. Loi du 25 juin 2003 sur l’exécution des peines et mesures (LEPM)29)
+5. Loi du 19 mars 1992 sur l’école obligatoire (LEO)30)
+6. Loi du 27 mars 2007 sur les écoles moyennes (LEM)31)
 7. Loi du 14 juin 2005 sur la formation professionnelle, la formation continue
-et l’orientation professionnelle (LFOP)33)
-8. Loi du 2 décembre 1984 sur la santé publique (LSP)34)
-9. Loi du 7 février 1978 concernant les chambres cantonales de conciliation35)
-10. Loi du 6 juin 2000 portant introduction des lois fédérales sur l’assurancemaladie, sur l’assurance-accidents et sur l’assurance militaire (LiLAMAM)36)
-11. Loi du 11 juin 2001 sur l’aide sociale (LASoc)37)
-12. Loi cantonale du 16 juin 1997 sur l’agriculture (LCAB)38)
+et l’orientation professionnelle (LFOP)32)
+8. Loi du 2 décembre 1984 sur la santé publique (LSP)33)
+9. Loi du 7 février 1978 concernant les chambres cantonales de conciliation34)
+10. Loi du 6 juin 2000 portant introduction des lois fédérales sur l’assurancemaladie, sur l’assurance-accidents et sur l’assurance militaire (LiLAMAM)35)
+11. Loi du 11 juin 2001 sur l’aide sociale (LASoc)36)
+12. Loi cantonale du 16 juin 1997 sur l’agriculture (LCAB)37)
 Art. 98 Adaptations relevant de la technique législative
 1
 Le Conseil-exécutif est habilité à procéder par voie d’ordonnance aux adaptations formelles relevant de la technique législative requises par la présente loi
 et par la loi sur l’organisation des autorités judiciaires et du Ministère public, et
 en particulier à corriger les renvois erronés dans d’autres lois et décrets.
-27)
+
+26)
 
 RSB 152.072
 RSB 211.1
-29)
-RSB 281.1
-30)
-RSB 341.1
-31)
-RSB 432.210
-32)
-RSB 433.12
-33)
-RSB 435.11
-34)
-RSB 811.01
-35)
-RSB 833.21
-36)
-RSB 842.11
-37)
-RSB 860.1
-38)
-RSB 910.1
 28)
+RSB 281.1
+29)
+RSB 341.1
+30)
+RSB 432.210
+31)
+RSB 433.12
+32)
+RSB 435.11
+33)
+RSB 811.01
+34)
+RSB 833.21
+35)
+RSB 842.11
+36)
+RSB 860.1
+37)
+RSB 910.1
+27)
 
 37
 
@@ -1817,15 +1798,15 @@ le vice-chancelier: Krähenbühl
 38
 
 ACE no 1885 du 28 octobre 2009:
-Les dispositions ci-dessous entrent en vigueur le 1er janvier 2010:39):
+Les dispositions ci-dessous entrent en vigueur le 1er janvier 2010:38):
 Article 97, chiffre 2 (modifications de la loi du 28 mai 1911 sur l'introduction du
-Code civil suisse40))
-– Art. 83 à 10141)
-– Art.122 à 12542)
+Code civil suisse39))
+– Art. 83 à 10140)
+– Art.122 à 12541)
 – Article 132
 – Article 139
 – Article 140
-– Article 158 Article 97, chiffre 3 (Modifications de la loi du 16 mars 1995 portant introduction de la loi fédérale sur la poursuite pour dettes et la faillite43))
+– Article 158 Article 97, chiffre 3 (Modifications de la loi du 16 mars 1995 portant introduction de la loi fédérale sur la poursuite pour dettes et la faillite42))
 – Articles 3 à 11
 – Articles 16 et 17
 ACE no 591 du 21 avril 2010 (ROB 10–44):
@@ -1834,28 +1815,28 @@ de procédure pénale et de la loi sur la procédure pénale applicable aux mine
 2.1 La loi du 11 juin 2009 portant introduction du code de procédure civile, du
 code de procédure pénale et de la loi sur la procédure pénale applicable aux
 mineurs (LiCPM) entre en vigueur le 1er janvier 2011, sous réserve des dispositions ci-après.
-2.2 L'article 97, chiffre 2 LiCPM (modification de la loi du 28 mai 1911 sur l'introduction du Code civil suisse44)) est entré en vigueur de manière anticipée le
+2.2 L'article 97, chiffre 2 LiCPM (modification de la loi du 28 mai 1911 sur l'introduction du Code civil suisse43)) est entré en vigueur de manière anticipée le
 1er janvier 2010 sur la base de l'arrêté du Conseil-exécutif no 2110 du 9 décembre 2009 s'agissant des articles 83 à 101, 122 à 125, 132, 139, 140 et 158.
 2.3 L'article 97, chiffre 3 LiCPM (modification de la loi du 16 mars 1995 portant
-introduction de la loi fédérale sur la poursuite pour dettes et la faillite45)) est entré en vigueur de manière anticipée le 1er janvier 2010 sur la base de l'arrêté du
+introduction de la loi fédérale sur la poursuite pour dettes et la faillite44)) est entré en vigueur de manière anticipée le 1er janvier 2010 sur la base de l'arrêté du
 Conseil-exécutif no 2110 du 9 décembre 2009 s'agissant des articles 3 à 11
 ainsi que 16 et 17.
 
-39)
+38)
 
 Correction ROB 10-5
 LiCCS; RSB 211.1
+40)
+Correction ROB 10-5
 41)
 Correction ROB 10-5
 42)
-Correction ROB 10-5
+LiLP; RSB 281.1
 43)
-LiLP; RSB 281.1
-44)
 LiCCS; RSB 211.1
-45)
+44)
 LiLP; RSB 281.1
-40)
+39)
 
 39
 
@@ -2004,8 +1985,8 @@ modifié
 modifié
 modifié
 modifié
-titre modifié
 modifié
+titre modifié
 introduit
 modifié
 modifié
@@ -2022,8 +2003,8 @@ modifié
 modifié
 introduit
 introduit
-titre modifié
 modifié
+titre modifié
 modifié
 modifié
 modifié
@@ -2340,6 +2321,27 @@ Décision
 05.09.2022
 05.09.2022
 13.09.2022
+02.09.2025
+02.09.2025
+02.09.2025
+02.09.2025
+02.09.2025
+02.09.2025
+02.09.2025
+02.09.2025
+02.09.2025
+02.09.2025
+02.09.2025
+02.09.2025
+02.09.2025
+02.09.2025
+02.09.2025
+02.09.2025
+02.09.2025
+02.09.2025
+02.09.2025
+02.09.2025
+02.09.2025
 
 271.1
 Entrée en vigueur
@@ -2366,6 +2368,27 @@ Entrée en vigueur
 01.01.2024
 01.01.2024
 01.04.2023
+01.05.2026
+01.05.2026
+01.05.2026
+01.05.2026
+01.05.2026
+01.05.2026
+01.05.2026
+01.05.2026
+01.05.2026
+01.05.2026
+01.05.2026
+01.05.2026
+01.05.2026
+01.05.2026
+01.05.2026
+01.05.2026
+01.05.2026
+01.05.2026
+01.05.2026
+01.05.2026
+01.05.2026
 
 Elément
 
@@ -2396,6 +2419,27 @@ Art. 93 al. 2
 Art. 3 al. 1, b
 Art. 3 al. 3
 Art. 21a
+Art. 6 al. 2
+Art. 6 al. 3
+Art. 6 al. 4
+Art. 7 al. 1
+Art. 7 al. 2
+Art. 7 al. 3
+Art. 11
+Art. 12 al. 3, c
+Art. 12 al. 3, d
+Art. 12 al. 3, e
+Art. 12 al. 4
+Art. 12 al. 5
+Art. 16 al. 1
+Art. 20 al. 1
+Art. 20 al. 1, a
+Art. 26
+Art. 28 al. 4
+Art. 36 al. 3
+Art. 38 al. 2, m
+Art. 39 al. 1
+Art. 45 al. 1
 
 introduit
 introduit
@@ -2420,6 +2464,27 @@ modifié
 modifié
 modifié
 introduit
+modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+abrogé
+modifié
+modifié
+introduit
+modifié
+modifié
+modifié
+modifié
+modifié
+titre modifié
+introduit
+modifié
+modifié
+modifié
+modifié
 
 23-061
 23-061
@@ -2444,10 +2509,101 @@ introduit
 23-073
 23-073
 23-019
+26-016
+26-016
+26-016
+26-016
+26-016
+26-016
+26-016
+26-016
+26-016
+26-016
+26-016
+26-016
+26-016
+26-016
+26-016
+26-016
+26-016
+26-016
+26-016
+26-016
+26-016
 
 271.1
+Décision
+02.09.2025
+02.09.2025
+02.09.2025
+02.09.2025
+02.09.2025
+02.09.2025
+02.09.2025
+02.09.2025
+02.09.2025
+02.09.2025
+02.09.2025
 
 42
+Entrée en vigueur
+01.05.2026
+01.05.2026
+01.05.2026
+01.05.2026
+01.05.2026
+01.05.2026
+01.05.2026
+01.05.2026
+01.05.2026
+01.05.2026
+01.05.2026
+
+Elément
+
+Modification
+
+Référence ROB
+
+Art. 49 al. 1
+Art. 69 al. 3, c
+Art. 69 al. 3, d
+Art. 69 al. 3, m
+Art. 69 al. 3, o
+Art. 69 al. 3, p
+Art. 69 al. 3, v1
+Art. 69 al. 3, v4
+Art. 69a
+Art. 71 al. 2
+Art. 93 al. 5
+
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+modifié
+introduit
+
+26-016
+26-016
+26-016
+26-016
+26-016
+26-016
+26-016
+26-016
+26-016
+26-016
+26-016
+
+43
+
+271.1
 
 Tableau des modifications par disposition
 Elément
@@ -2463,22 +2619,222 @@ Art. 3
 Art. 3 al. 1, b
 Art. 3 al. 3
 Art. 4a
+Art. 6 al. 2
+Art. 6 al. 3
+Art. 6 al. 4
+Art. 7 al. 1
 Art. 7 al. 1
 Art. 7 al. 2
+Art. 7 al. 2
+Art. 7 al. 3
+Art. 11
 Art. 11 al. 1
 Art. 11 al. 1, 1., d
+Art. 12 al. 3, c
 Art. 12 al. 3, d
+Art. 12 al. 3, d
+Art. 12 al. 3, e
+Art. 12 al. 4
+Art. 12 al. 5
 Art. 13 al. 3
 Art. 14 al. 1
 Art. 14a
+Art. 16 al. 1
+Art. 20 al. 1
+Art. 20 al. 1, a
 Art. 21a
+Art. 26
+Art. 28 al. 4
 Art. 31 al. 2
 Art. 32 al. 1
 Art. 32a
 Titre 3.1a
 Art. 32b
 Art. 34 al. 1
+
+11.06.2009
+20.11.2012
+20.11.2012
+20.11.2012
+20.11.2012
+20.11.2012
+05.09.2022
+05.09.2022
+20.11.2012
+02.09.2025
+02.09.2025
+02.09.2025
+29.11.2016
+02.09.2025
+20.11.2012
+02.09.2025
+02.09.2025
+02.09.2025
+20.11.2012
+16.06.2011
+02.09.2025
+20.11.2012
+02.09.2025
+02.09.2025
+02.09.2025
+02.09.2025
+20.11.2012
+20.11.2012
+20.11.2012
+02.09.2025
+02.09.2025
+02.09.2025
+13.09.2022
+02.09.2025
+02.09.2025
+29.11.2016
+08.03.2021
+29.11.2016
+14.06.2022
+14.06.2022
+14.06.2022
+
+Entrée en vigueur
+01.01.2010
+01.06.2013
+01.06.2013
+01.06.2013
+01.06.2013
+01.06.2013
+01.01.2024
+01.01.2024
+01.06.2013
+01.05.2026
+01.05.2026
+01.05.2026
+01.10.2017
+01.05.2026
+01.06.2013
+01.05.2026
+01.05.2026
+01.05.2026
+01.06.2013
+01.01.2012
+01.05.2026
+01.06.2013
+01.05.2026
+01.05.2026
+01.05.2026
+01.05.2026
+01.06.2013
+01.06.2013
+01.06.2013
+01.05.2026
+01.05.2026
+01.05.2026
+01.04.2023
+01.05.2026
+01.05.2026
+01.10.2017
+01.12.2021
+01.10.2017
+01.01.2024
+01.01.2024
+01.01.2024
+
+Modification
+
+Référence ROB
+
+première version
+modifié
+modifié
+modifié
+modifié
+titre modifié
+modifié
+modifié
+introduit
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+abrogé
+modifié
+modifié
+modifié
+introduit
+modifié
+introduit
+modifié
+modifié
+modifié
+modifié
+introduit
+modifié
+modifié
+modifié
+introduit
+titre modifié
+introduit
+modifié
+modifié
+introduit
+introduit
+introduit
+modifié
+
+09-148
+13-23
+13-23
+13-23
+13-23
+13-23
+23-073
+23-073
+13-23
+26-016
+26-016
+26-016
+17-038
+26-016
+13-23
+26-016
+26-016
+26-016
+13-23
+11-116
+26-016
+13-23
+26-016
+26-016
+26-016
+26-016
+13-23
+13-23
+13-23
+26-016
+26-016
+26-016
+23-019
+26-016
+26-016
+17-038
+21-094
+17-038
+23-061
+23-061
+23-061
+
+271.1
+
+44
+
+Elément
+
+Décision
+
 Art. 35
+Art. 36 al. 3
 Art. 38 al. 1
 Art. 38 al. 1, a
 Art. 38 al. 1, b
@@ -2493,34 +2849,37 @@ Art. 38 al. 2, f
 Art. 38 al. 2, h
 Art. 38 al. 2, m
 Art. 38 al. 2, m
+Art. 38 al. 2, m
+Art. 39 al. 1
 Art. 39 al. 1
 Art. 45 al. 1
+Art. 45 al. 1
+Art. 46a
+Art. 46a al. 3
+Art. 46b
+Art. 46b al. 1
+Art. 48 al. 1
+Art. 49 al. 1
+Art. 55 al. 3
+Art. 59 al. 1
+Art. 61a
+Art. 61a al. 1
+Art. 63 al. 1
+Art. 64
+Art. 67 al. 1
+Art. 69
+Art. 69 al. 1
+Art. 69 al. 1
+Art. 69 al. 2
+Art. 69 al. 3
+Art. 69 al. 3, a
+Art. 69 al. 3, c
+Art. 69 al. 3, d
+Art. 69 al. 3, f
+Art. 69 al. 3, g
 
-11.06.2009
 20.11.2012
-20.11.2012
-20.11.2012
-20.11.2012
-20.11.2012
-05.09.2022
-05.09.2022
-20.11.2012
-29.11.2016
-20.11.2012
-20.11.2012
-16.06.2011
-20.11.2012
-20.11.2012
-20.11.2012
-20.11.2012
-13.09.2022
-29.11.2016
-08.03.2021
-29.11.2016
-14.06.2022
-14.06.2022
-14.06.2022
-20.11.2012
+02.09.2025
 14.06.2022
 14.06.2022
 14.06.2022
@@ -2535,35 +2894,38 @@ Art. 45 al. 1
 14.06.2022
 15.03.2010
 23.01.2018
+02.09.2025
+14.06.2022
+02.09.2025
+23.01.2018
+02.09.2025
+20.11.2012
+14.06.2022
+29.11.2016
+14.06.2022
+20.11.2012
+02.09.2025
+29.11.2016
 14.06.2022
 23.01.2018
+02.09.2020
+29.11.2016
+29.11.2016
+29.11.2016
+23.01.2018
+23.01.2018
+02.09.2020
+23.01.2018
+02.09.2020
+23.01.2018
+02.09.2025
+02.09.2025
+29.11.2016
+29.11.2016
 
 Entrée en vigueur
-01.01.2010
 01.06.2013
-01.06.2013
-01.06.2013
-01.06.2013
-01.06.2013
-01.01.2024
-01.01.2024
-01.06.2013
-01.10.2017
-01.06.2013
-01.06.2013
-01.01.2012
-01.06.2013
-01.06.2013
-01.06.2013
-01.06.2013
-01.04.2023
-01.10.2017
-01.12.2021
-01.10.2017
-01.01.2024
-01.01.2024
-01.01.2024
-01.06.2013
+01.05.2026
 01.01.2024
 01.01.2024
 01.01.2024
@@ -2578,80 +2940,86 @@ Entrée en vigueur
 01.01.2024
 01.01.2011
 01.12.2018
+01.05.2026
+01.01.2024
+01.05.2026
+01.12.2018
+01.05.2026
+01.06.2013
+01.01.2024
+01.10.2017
+01.01.2024
+01.06.2013
+01.05.2026
+01.10.2017
 01.01.2024
 01.12.2018
+01.11.2020
+01.10.2017
+01.10.2017
+01.10.2017
+01.12.2018
+01.12.2018
+01.11.2020
+01.12.2018
+01.11.2020
+01.12.2018
+01.05.2026
+01.05.2026
+01.10.2017
+01.10.2017
 
 Modification
 
 Référence ROB
 
-première version
+abrogé
 modifié
 modifié
+abrogé
+abrogé
+introduit
+introduit
+introduit
+introduit
+introduit
+introduit
+modifié
+modifié
+modifié
+introduit
+modifié
+modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+modifié
+introduit
+modifié
+modifié
+modifié
+abrogé
+modifié
+introduit
+modifié
+modifié
+titre modifié
 modifié
 titre modifié
 modifié
 modifié
 modifié
-introduit
-modifié
-modifié
-modifié
-modifié
-introduit
-modifié
-modifié
-introduit
-introduit
-modifié
-modifié
-introduit
-introduit
-introduit
 modifié
 abrogé
 modifié
-abrogé
-abrogé
-introduit
-introduit
-introduit
-introduit
-introduit
-introduit
-modifié
-modifié
-modifié
-introduit
 modifié
 modifié
 modifié
 
-09-148
 13-23
-13-23
-13-23
-13-23
-13-23
-23-073
-23-073
-13-23
-17-038
-13-23
-13-23
-11-116
-13-23
-13-23
-13-23
-13-23
-23-019
-17-038
-21-094
-17-038
-23-061
-23-061
-23-061
-13-23
+26-016
 23-061
 23-061
 23-061
@@ -2666,10 +3034,36 @@ modifié
 23-061
 10-74
 18-074
+26-016
+23-061
+26-016
+18-074
+26-016
+13-23
+23-061
+17-038
+23-061
+13-23
+26-016
+17-038
 23-061
 18-074
+20-088
+17-038
+17-038
+17-038
+18-074
+18-074
+20-088
+18-074
+20-088
+18-074
+26-016
+26-016
+17-038
+17-038
 
-43
+45
 
 271.1
 
@@ -2677,36 +3071,21 @@ Elément
 
 Décision
 
-Art. 46a
-Art. 46a al. 3
-Art. 46b
-Art. 46b al. 1
-Art. 48 al. 1
-Art. 55 al. 3
-Art. 59 al. 1
-Art. 61a
-Art. 61a al. 1
-Art. 63 al. 1
-Art. 64
-Art. 67 al. 1
-Art. 69
-Art. 69 al. 1
-Art. 69 al. 1
-Art. 69 al. 2
-Art. 69 al. 3
-Art. 69 al. 3, a
-Art. 69 al. 3, f
-Art. 69 al. 3, g
 Art. 69 al. 3, h
 Art. 69 al. 3, l
+Art. 69 al. 3, m
+Art. 69 al. 3, o
+Art. 69 al. 3, p
 Art. 69 al. 3, q
 Art. 69 al. 3, r
 Art. 69 al. 3, s
 Art. 69 al. 3, t
 Art. 69 al. 3, u
 Art. 69 al. 3, v1
+Art. 69 al. 3, v1
 Art. 69 al. 3, v2
 Art. 69 al. 3, v3
+Art. 69 al. 3, v4
 Art. 69 al. 3, v4
 Art. 69 al. 3, v4
 Art. 69 al. 3, v5
@@ -2715,208 +3094,16 @@ Art. 69 al. 3, x
 Art. 69 al. 3, y
 Art. 69 al. 3, z
 Art. 69 al. 4
+Art. 69a
 Art. 70 al. 1
 Art. 70 al. 2
 Art. 71
 Art. 71 al. 1
 Art. 71 al. 1, a
 Art. 71 al. 1, b
-
-20.11.2012
-14.06.2022
-29.11.2016
-14.06.2022
-20.11.2012
-29.11.2016
-14.06.2022
-23.01.2018
-02.09.2020
-29.11.2016
-29.11.2016
-29.11.2016
-23.01.2018
-23.01.2018
-02.09.2020
-23.01.2018
-02.09.2020
-23.01.2018
-29.11.2016
-29.11.2016
-29.11.2016
-01.02.2012
-29.11.2016
-29.11.2016
-29.11.2016
-29.11.2016
-29.11.2016
-29.11.2016
-29.11.2016
-29.11.2016
-29.11.2016
-02.09.2020
-29.11.2016
-29.11.2016
-29.11.2016
-29.11.2016
-29.11.2016
-23.01.2018
-20.11.2012
-20.11.2012
-29.11.2016
-29.11.2016
-29.11.2016
-29.11.2016
-
-Entrée en vigueur
-01.06.2013
-01.01.2024
-01.10.2017
-01.01.2024
-01.06.2013
-01.10.2017
-01.01.2024
-01.12.2018
-01.11.2020
-01.10.2017
-01.10.2017
-01.10.2017
-01.12.2018
-01.12.2018
-01.11.2020
-01.12.2018
-01.11.2020
-01.12.2018
-01.10.2017
-01.10.2017
-01.10.2017
-01.01.2013
-01.10.2017
-01.10.2017
-01.10.2017
-01.10.2017
-01.10.2017
-01.10.2017
-01.10.2017
-01.10.2017
-01.10.2017
-01.11.2020
-01.10.2017
-01.10.2017
-01.10.2017
-01.10.2017
-01.10.2017
-01.12.2018
-01.06.2013
-01.06.2013
-01.10.2017
-01.10.2017
-01.10.2017
-01.10.2017
-
-Modification
-
-Référence ROB
-
-introduit
-modifié
-introduit
-modifié
-modifié
-abrogé
-modifié
-introduit
-modifié
-modifié
-titre modifié
-modifié
-titre modifié
-modifié
-modifié
-modifié
-modifié
-abrogé
-modifié
-modifié
-modifié
-modifié
-abrogé
-modifié
-modifié
-modifié
-modifié
-introduit
-introduit
-introduit
-introduit
-modifié
-introduit
-introduit
-modifié
-modifié
-introduit
-modifié
-modifié
-introduit
-titre modifié
-modifié
-introduit
-introduit
-
-13-23
-23-061
-17-038
-23-061
-13-23
-17-038
-23-061
-18-074
-20-088
-17-038
-17-038
-17-038
-18-074
-18-074
-20-088
-18-074
-20-088
-18-074
-17-038
-17-038
-17-038
-12-47
-17-038
-17-038
-17-038
-17-038
-17-038
-17-038
-17-038
-17-038
-17-038
-20-088
-17-038
-17-038
-17-038
-17-038
-17-038
-18-074
-13-23
-13-23
-17-038
-17-038
-17-038
-17-038
-
-271.1
-
-44
-
-Elément
-
-Décision
-
 Art. 71 al. 1, c
 Art. 71 al. 1, d
+Art. 71 al. 2
 Art. 71 al. 2
 Art. 71 al. 3
 Art. 75 al. 2
@@ -2928,6 +3115,200 @@ Titre 4.1a
 Art. 84a
 Art. 87 al. 2, a
 Art. 89 al. 1
+
+29.11.2016
+01.02.2012
+02.09.2025
+02.09.2025
+02.09.2025
+29.11.2016
+29.11.2016
+29.11.2016
+29.11.2016
+29.11.2016
+29.11.2016
+02.09.2025
+29.11.2016
+29.11.2016
+29.11.2016
+02.09.2020
+02.09.2025
+29.11.2016
+29.11.2016
+29.11.2016
+29.11.2016
+29.11.2016
+23.01.2018
+02.09.2025
+20.11.2012
+20.11.2012
+29.11.2016
+29.11.2016
+29.11.2016
+29.11.2016
+29.11.2016
+29.11.2016
+29.11.2016
+02.09.2025
+29.11.2016
+29.11.2016
+02.09.2020
+29.11.2016
+02.09.2020
+20.11.2012
+14.06.2022
+14.06.2022
+29.11.2016
+20.11.2012
+
+Entrée en vigueur
+01.10.2017
+01.01.2013
+01.05.2026
+01.05.2026
+01.05.2026
+01.10.2017
+01.10.2017
+01.10.2017
+01.10.2017
+01.10.2017
+01.10.2017
+01.05.2026
+01.10.2017
+01.10.2017
+01.10.2017
+01.11.2020
+01.05.2026
+01.10.2017
+01.10.2017
+01.10.2017
+01.10.2017
+01.10.2017
+01.12.2018
+01.05.2026
+01.06.2013
+01.06.2013
+01.10.2017
+01.10.2017
+01.10.2017
+01.10.2017
+01.10.2017
+01.10.2017
+01.10.2017
+01.05.2026
+01.10.2017
+01.10.2017
+01.11.2020
+01.10.2017
+01.11.2020
+01.06.2013
+01.01.2024
+01.01.2024
+01.10.2017
+01.06.2013
+
+Modification
+
+Référence ROB
+
+modifié
+modifié
+modifié
+modifié
+modifié
+abrogé
+modifié
+modifié
+modifié
+modifié
+introduit
+modifié
+introduit
+introduit
+introduit
+modifié
+modifié
+introduit
+introduit
+modifié
+modifié
+introduit
+modifié
+introduit
+modifié
+introduit
+titre modifié
+modifié
+introduit
+introduit
+introduit
+introduit
+introduit
+modifié
+introduit
+modifié
+modifié
+modifié
+modifié
+modifié
+introduit
+introduit
+modifié
+modifié
+
+17-038
+12-47
+26-016
+26-016
+26-016
+17-038
+17-038
+17-038
+17-038
+17-038
+17-038
+26-016
+17-038
+17-038
+17-038
+20-088
+26-016
+17-038
+17-038
+17-038
+17-038
+17-038
+18-074
+26-016
+13-23
+13-23
+17-038
+17-038
+17-038
+17-038
+17-038
+17-038
+17-038
+26-016
+17-038
+17-038
+20-088
+17-038
+20-088
+13-23
+23-061
+23-061
+17-038
+13-23
+
+271.1
+
+46
+
+Elément
+
+Décision
+
 Art. 89 al. 2
 Art. 89 al. 3
 Art. 90
@@ -2937,21 +3318,9 @@ Art. 90
 Art. 93 al. 2
 Art. 93 al. 2
 Art. 93 al. 3
+Art. 93 al. 5
 Art. 94 al. 4
 
-29.11.2016
-29.11.2016
-29.11.2016
-29.11.2016
-29.11.2016
-02.09.2020
-29.11.2016
-02.09.2020
-20.11.2012
-14.06.2022
-14.06.2022
-29.11.2016
-20.11.2012
 20.11.2012
 20.11.2012
 16.06.2011
@@ -2961,22 +3330,10 @@ Art. 94 al. 4
 03.12.2020
 14.06.2022
 03.12.2020
+02.09.2025
 20.11.2012
 
 Entrée en vigueur
-01.10.2017
-01.10.2017
-01.10.2017
-01.10.2017
-01.10.2017
-01.11.2020
-01.10.2017
-01.11.2020
-01.06.2013
-01.01.2024
-01.01.2024
-01.10.2017
-01.06.2013
 01.06.2013
 01.06.2013
 01.01.2012
@@ -2986,25 +3343,13 @@ Entrée en vigueur
 01.01.2022
 01.01.2024
 01.01.2022
+01.05.2026
 01.06.2013
 
 Modification
 
 Référence ROB
 
-introduit
-introduit
-introduit
-introduit
-modifié
-modifié
-modifié
-modifié
-modifié
-introduit
-introduit
-modifié
-modifié
 introduit
 introduit
 modifié
@@ -3014,21 +3359,9 @@ titre modifié
 modifié
 modifié
 abrogé
+introduit
 modifié
 
-17-038
-17-038
-17-038
-17-038
-17-038
-20-088
-17-038
-20-088
-13-23
-23-061
-23-061
-17-038
-13-23
 13-23
 13-23
 11-117
@@ -3038,4 +3371,5 @@ modifié
 21-066
 23-061
 21-066
+26-016
 13-23
