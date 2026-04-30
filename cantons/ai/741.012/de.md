@@ -3,8 +3,8 @@ jurisdiction: "AI"
 number: "741.012"
 title: "Standeskommissionsbeschluss über das gebührenpflichtige Parkieren"
 lang: "de"
-version: "2025-07-01"
-source: "https://www.lexfind.ch/tolv/254925/de"
+version: "2026-05-01"
+source: "https://www.lexfind.ch/tolv/260737/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1656"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ Kanton Appenzell Innerrhoden
 Standeskommissionsbeschluss über das
 gebührenpflichtige Parkieren
 (StKB Parkgebühren)
-vom 2. Juli 2019 (Stand 1. Juli 2025)
+vom 2. Juli 2019 (Stand 1. Mai 2026)
 Die Standeskommission des Kantons Appenzell I.Rh.,
 gestützt auf Art. 6 Abs. 1 des Einführungsgesetzes zum Strassenverkehrsgesetz vom 26. April 1992 (EG SVG),
 beschliesst:
@@ -124,116 +124,66 @@ Pauschalbewilligungen vermitteln keinen Anspruch auf einen Parkplatz.
 741.012
 
 Kanton Appenzell Innerrhoden
+5
+
+Eine Pauschalbewilligung gilt nur für die darauf bezeichneten Parkplätze. *
+
 Art. 8
-
-Gebühren Parkplätze A
-
-Die Gebührenpflicht gilt von Montag bis am Samstag von 08.00 bis 18.00
-Uhr. Sonn- und Feiertage sind gebührenfrei.
 1
 
+Gebühren Parkplätze *
+
+Die Gebührenpflicht gilt von 05.00 bis 01.00 Uhr. *
+
+Es werden folgende, proportional zur Parkierzeit ansteigende Gebühren erhoben: *
 2
 
-Es werden folgende Gebühren erhoben:
+a)
+b) *
+c) *
+
+bis 90 Minuten
+bis 6.5 Stunden
+danach
+
+gratis
+Fr. 1.50 bis Fr. 9.-Fr. 0.50 pro Stunde
+
+Es darf höchstens sieben Tage durchgehend parkiert werden, ausgenommen mit Pauschalbewilligungen. *
+3
+
+4
+
+Die Gebühren für Pauschalbewilligungen betragen: *
 
 a)
 b)
 c)
+d)
 
-bis 90 Minuten
-danach für jede Stunde
-ganzer Tag
+für eine Handwerkerkarte, gültig von 06.30 bis 18.30
+Uhr,
+für eine Monatskarte
+für eine Saisonkarte, gültig sechs Monate,
+für eine Jahreskarte
 
-gratis
-Fr. 1.-Fr. 8.--
+Art. 9 *
 
-Die Gebühr beträgt für eine Tageskarte Fr. 8.--, für eine Monatskarte Fr.
-80.-- und für eine Jahreskarte Fr. 800.--.
-3
-
-Art. 9
-
-Gebühren Parkplätze B
-
-1
-
-Die Gebührenpflicht gilt täglich rund um die Uhr. *
-
-2
-
-Es werden folgende Gebühren erhoben:
-
-1.
-2.
-3.
-3
-
-bis 90 Minuten
-bis drei Stunden
-ganzer Tag
-
-gratis
-Fr. 3.-Fr. 5.--
-
-Es darf höchstens für sieben Tage durchgehend parkiert werden.
-
-Die Gebühr beträgt für eine Tageskarte Fr. 5.--, für eine Monatskarte
-Fr. 50.--, für eine Saisonkarte (sechs Monate) Fr. 250.-- und für eine Jahreskarte Fr. 500.--. *
-4
+…
 
 Art. 9a *
-1
 
-Gebühren Parkplätze C
+…
 
-Die Gebührenplicht gilt täglich rund um die Uhr.
-
-Es werden folgende, proportional zur Parkierzeit ansteigende Gebühren erhoben:
-2
-
-1.
-2.
-3.
-4.
-3
-
-bis 90 Minuten
-bis 4 Stunden
-bis 12 Stunden
-bis 24 Stunden
-
-gratis
-Fr. 1.50 bis Fr. 3.-Fr. 3.-- bis Fr. 5.-Fr. 5.-- bis Fr. 8.--
-
-Es darf höchstens sieben Tage durchgehend parkiert werden.
-
-3
-
-741.012
 Art. 9b *
-1
 
-Kanton Appenzell Innerrhoden
-Gebühren Parkplätze D
-
-Die Gebührenpflicht gilt täglich rund um die Uhr.
-
-Es werden folgende, proportional zur Parkierzeit ansteigende Gebühren erhoben:
-2
-
-1.
-2.
-3.
-
-bis 90 Minuten
-bis 4 Stunden
-bis 24 Stunden
+…
 
 Art. 10
 
-fix Fr. 3.-Fr. 3.-- bis Fr. 6.-Fr. 6.-- bis Fr. 9.--
-
 Aufhebung bestehenden Rechts
+
+Fr. 8.-Fr. 80.-Fr. 400.-Fr. 800.--
 
 Der Standeskommissionsbeschluss über das gebührenpflichtige Parkieren
 vom 20. Oktober 2015 wird aufgehoben.
@@ -242,11 +192,11 @@ vom 20. Oktober 2015 wird aufgehoben.
 Art. 11
 1
 
-4
-
 Inkrafttreten
 
 Dieser Standeskommissionsbeschluss tritt am 9. Juli 2019 in Kraft.
+
+3
 
 741.012
 
@@ -382,7 +332,127 @@ Anhang 1
 Name und Inhalt 2025-27
 geändert
 
-5
+14.04.2026
+
+01.05.2026
+
+Art. 7 Abs. 5
+
+eingefügt
+
+2026-14
+
+14.04.2026
+
+01.05.2026
+
+Art. 8
+
+Titel geändert
+
+2026-14
+
+14.04.2026
+
+01.05.2026
+
+Art. 8 Abs. 1
+
+geändert
+
+2026-14
+
+14.04.2026
+
+01.05.2026
+
+Art. 8 Abs. 2
+
+geändert
+
+2026-14
+
+14.04.2026
+
+01.05.2026
+
+Art. 8 Abs. 2, b)
+
+geändert
+
+2026-14
+
+14.04.2026
+
+01.05.2026
+
+Art. 8 Abs. 2, c)
+
+geändert
+
+2026-14
+
+14.04.2026
+
+01.05.2026
+
+Art. 8 Abs. 3
+
+geändert
+
+2026-14
+
+14.04.2026
+
+01.05.2026
+
+Art. 8 Abs. 4
+
+eingefügt
+
+2026-14
+
+14.04.2026
+
+01.05.2026
+
+Art. 9
+
+aufgehoben
+
+2026-14
+
+14.04.2026
+
+01.05.2026
+
+Art. 9a
+
+aufgehoben
+
+2026-14
+
+14.04.2026
+
+01.05.2026
+
+Art. 9b
+
+aufgehoben
+
+2026-14
+
+14.04.2026
+
+01.05.2026
+
+Anhang 1
+
+Inhalt geändert
+
+2026-14
+
+4
 
 741.012
 
@@ -419,6 +489,96 @@ eingefügt
 
 2022-23
 
+Art. 7 Abs. 5
+
+14.04.2026
+
+01.05.2026
+
+eingefügt
+
+2026-14
+
+Art. 8
+
+14.04.2026
+
+01.05.2026
+
+Titel geändert
+
+2026-14
+
+Art. 8 Abs. 1
+
+14.04.2026
+
+01.05.2026
+
+geändert
+
+2026-14
+
+Art. 8 Abs. 2
+
+14.04.2026
+
+01.05.2026
+
+geändert
+
+2026-14
+
+Art. 8 Abs. 2, b)
+
+14.04.2026
+
+01.05.2026
+
+geändert
+
+2026-14
+
+Art. 8 Abs. 2, c)
+
+14.04.2026
+
+01.05.2026
+
+geändert
+
+2026-14
+
+Art. 8 Abs. 3
+
+14.04.2026
+
+01.05.2026
+
+geändert
+
+2026-14
+
+Art. 8 Abs. 4
+
+14.04.2026
+
+01.05.2026
+
+eingefügt
+
+2026-14
+
+Art. 9
+
+14.04.2026
+
+01.05.2026
+
+aufgehoben
+
+2026-14
+
 Art. 9 Abs. 1
 
 31.03.2020
@@ -449,6 +609,16 @@ eingefügt
 
 2022-23
 
+Art. 9a
+
+14.04.2026
+
+01.05.2026
+
+aufgehoben
+
+2026-14
+
 Art. 9b
 
 01.10.2024
@@ -458,6 +628,16 @@ Art. 9b
 eingefügt
 
 2024-22
+
+Art. 9b
+
+14.04.2026
+
+01.05.2026
+
+aufgehoben
+
+2026-14
 
 Anhang 1
 
@@ -477,6 +657,16 @@ Anhang 1
 
 Name und Inhalt 2025-27
 geändert
+
+Anhang 1
+
+14.04.2026
+
+01.05.2026
+
+Inhalt geändert
+
+2026-14
 
 Anhang 741.012A1
 
@@ -518,16 +708,16 @@ aufgehoben
 
 2024-22
 
-6
+5
 
 Kanton Appenzell Innerrhoden
 
 741.012-A1
 
 Anhang
-(Stand 1. Juli 2025)
+(Stand 19. Mai 2026)
 
-Parkplätze A
+Parkplätze
 Zielparkplatz, Parzelle Nr. 221, Grundbuchkreis Appenzell
 Brauereiparkplatz, Parzellen Nr. 203, Grundbuchkreis Appenzell, und Nr. 25,
 Grundbuchkreis Rüte
@@ -536,7 +726,6 @@ Nr. 1982, Grundbuchkreis Rüte
 Parkplätze zwischen Wühre- und Jakob Signer-Strasse auf der Parzelle
 Nr. 1859, Grundbuchkreis Appenzell
 Spitalparkplätze auf der Parzelle Nr. 1144, Grundbuchkreis Appenzell
-Parkplätze B
 Parkplatz auf der Parzelle Nr. 377, Grundbuchkreis Schwende
 Parkplatz auf der Parzelle Nr. 488, Grundbuchkreis Schwende
 Parkplatz auf der Parzelle Nr. 1296, Grundbuchkreis Schwende
@@ -547,18 +736,17 @@ Parkplatz auf der Parzelle Nr. 1012, Grundbuchkreis Gonten
 Parkplatz auf der Parzelle Nr. 576, Grundbuchkreis Schwende
 Parkplatz auf der Parzelle Nr. 577, Grundbuchkreis Schwende
 Parkplatz auf der Parzelle Nr. 327, Grundbuchkreis Schwende
-
+Parkplatz auf der Parzelle Nr. 646, Grundbuchkreis Rüte
+Parkplatz auf der Parzelle Nr. 1375, Grundbuchkreis Rüte
+Parkplatz auf der Parzelle Nr. 1673, Grundbuchkreis Rüte
+Parkplatz auf der Parzelle Nr. 1801, Grundbuchkreis Rüte
+Parkplatz auf der Parzelle Nr. 1802, Grundbuchkreis Rüte
 1
 
 741.012-A1
 
 Kanton Appenzell Innerrhoden
 
-Parkplätze C
-Parkplatz auf der Parzelle Nr. 1375, Grundbuchkreis Rüte
-Parkplatz auf der Parzelle Nr. 1673, Grundbuchkreis Rüte
-Parkplatz auf der Parzelle Nr. 1801, Grundbuchkreis Rüte
-Parkplatz auf der Parzelle Nr. 1802, Grundbuchkreis Rüte
 Parkplatz auf der Parzelle Nr. 1803, Grundbuchkreis Rüte
 Parkplatz auf der Parzelle Nr. 2388, Grundbuchkreis Rüte
 Parkplatz auf der Parzelle Nr. 2387, Grundbuchkreis Rüte
@@ -569,8 +757,6 @@ Parkplatz auf der Parzelle Nr. 705, Grundbuchkreis Schwende
 Parkplatz auf der Parzelle Nr. 755, Grundbuchkreis Schwende
 Parkplatz auf der Parzelle Nr. 811, Grundbuchkreis Schwende
 Parkplatz auf der Parzelle Nr. 1066, Grundbuchkreis Schwende
-Parkplatz auf der Parzelle Nr. 1252 Grundbuchkreis Schwende
-Parkplätze D
--
+Parkplatz auf der Parzelle Nr. 1252, Grundbuchkreis Schwende
 
 2
