@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "550.6"
 title: "Gesetz über häusliche Gewalt"
 lang: "fr"
-version: "2025-11-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/550.6/versions/3526/show_as_json"
+version: "2026-05-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/550.6/versions/3528/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19668"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Loi<br>sur les violences domestiques
 
 (LVD)
 
-du 18.12.2015 (état 01.11.2025)
+du 18.12.2015 (état 01.05.2026)
 
 Le Grand Conseil du canton du Valais
 
@@ -140,7 +140,7 @@ ordonne:[^1]
 
 <sup>1</sup> Lorsque les polices municipales interviennent dans des situations de violences domestiques, elles avisent dans tous les cas la Police cantonale. Un signalement est effectué à l’autorité de protection de l'enfant et de l'adulte (APEA) compétente. \*
 
-<sup>2</sup> Lors d'interventions poursuivies sur plainte, elles transmettent une copie du rapport d'intervention à la Police cantonale.
+<sup>2</sup> La police informe les personnes concernées par les violences domestiques que leurs noms, prénoms, date de naissance et numéro de téléphone seront transmis aux consultations spécialisées mandatées par le canton pour qu’elles reçoivent les informations sur les possibilités d’aides. Demeurent réservées les dispositions du Code de procédure pénale suisse (CPP) et du Code de procédure civile suisse (CPC). \*
 
 ###### Art. 11a \* Échange d’informations entre les autorités judiciaires et administratives pénales et civiles
 
@@ -299,6 +299,7 @@ RCV BO/Abl. 4/2016, 39/2016
 | 14.11.2024 | 01.11.2025 | Art. 9 al. 7 | modifié | RO/AGS 2025-104 |
 | 14.11.2024 | 01.11.2025 | Art. 9 al. 8 | abrogé | RO/AGS 2025-104 |
 | 14.11.2024 | 01.11.2025 | Art. 11 al. 1 | modifié | RO/AGS 2025-104 |
+| 14.11.2024 | 01.05.2026 | Art. 11 al. 2 | modifié | RO/AGS 2025-104 |
 | 14.11.2024 | 01.11.2025 | Art. 11a | introduit | RO/AGS 2025-104 |
 | 14.11.2024 | 01.11.2025 | Art. 14 al. 1 | modifié | RO/AGS 2025-104 |
 | 14.11.2024 | 01.11.2025 | Art. 14 al. 2 | introduit | RO/AGS 2025-104 |
@@ -369,6 +370,7 @@ RCV BO/Abl. 4/2016, 39/2016
 | Art. 9 al. 7 | 14.11.2024 | 01.11.2025 | modifié | RO/AGS 2025-104 |
 | Art. 9 al. 8 | 14.11.2024 | 01.11.2025 | abrogé | RO/AGS 2025-104 |
 | Art. 11 al. 1 | 14.11.2024 | 01.11.2025 | modifié | RO/AGS 2025-104 |
+| Art. 11 al. 2 | 14.11.2024 | 01.05.2026 | modifié | RO/AGS 2025-104 |
 | Art. 11a | 14.11.2024 | 01.11.2025 | introduit | RO/AGS 2025-104 |
 | Art. 14 al. 1 | 14.11.2024 | 01.11.2025 | modifié | RO/AGS 2025-104 |
 | Art. 14 al. 2 | 14.11.2024 | 01.11.2025 | introduit | RO/AGS 2025-104 |

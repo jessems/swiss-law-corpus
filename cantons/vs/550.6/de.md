@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "550.6"
 title: "Gesetz über häusliche Gewalt"
 lang: "de"
-version: "2025-11-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/550.6/versions/3526/show_as_json"
+version: "2026-05-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/550.6/versions/3528/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19668"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über häusliche Gewalt
 
 (GhG)
 
-vom 18.12.2015 (Stand 01.11.2025)
+vom 18.12.2015 (Stand 01.05.2026)
 
 Der Grosse Rat des Kantons Wallis
 
@@ -140,7 +140,7 @@ verordnet:[^1]
 
 <sup>1</sup> Wenn die Gemeindepolizei in Situationen häuslicher Gewalt eingreift, verständigt sie in jedem Fall die Kantonspolizei. Bei der zuständigen Kindes- und Erwachsenenschutzbehörde (KESB) wird Meldung erstattet. \*
 
-<sup>2</sup> Bei Interventionen, die auf Antrag hin verfolgt werden, lässt sie der Kantonspolizei eine Kopie des Interventionsberichts zukommen.
+<sup>2</sup> Die Polizei informiert die von häuslicher Gewalt betroffenen Personen darüber, dass ihre Namen, ihre Vornamen, ihr Geburtsdatum und ihre Telefonnummer den vom Kanton beauftragten Fachberatungsstellen übermittelt werden, damit sie Informationen über Hilfsangebote erhalten. Die Bestimmungen der Schweizerischen Strafprozessordnung (StPO) und der Schweizerischen Zivilprozessordnung (ZPO) bleiben vorbehalten. \*
 
 ###### Art. 11a \* Informationsaustausch zwischen den straf- und zivilrechtlichen Gerichts- und Verwaltungsbehörden
 
@@ -299,6 +299,7 @@ CSW BO/Abl. 4/2016, 39/2016
 | 14.11.2024 | 01.11.2025 | Art. 9 Abs. 7 | geändert | RO/AGS 2025-104 |
 | 14.11.2024 | 01.11.2025 | Art. 9 Abs. 8 | aufgehoben | RO/AGS 2025-104 |
 | 14.11.2024 | 01.11.2025 | Art. 11 Abs. 1 | geändert | RO/AGS 2025-104 |
+| 14.11.2024 | 01.05.2026 | Art. 11 Abs. 2 | geändert | RO/AGS 2025-104 |
 | 14.11.2024 | 01.11.2025 | Art. 11a | eingefügt | RO/AGS 2025-104 |
 | 14.11.2024 | 01.11.2025 | Art. 14 Abs. 1 | geändert | RO/AGS 2025-104 |
 | 14.11.2024 | 01.11.2025 | Art. 14 Abs. 2 | eingefügt | RO/AGS 2025-104 |
@@ -369,6 +370,7 @@ CSW BO/Abl. 4/2016, 39/2016
 | Art. 9 Abs. 7 | 14.11.2024 | 01.11.2025 | geändert | RO/AGS 2025-104 |
 | Art. 9 Abs. 8 | 14.11.2024 | 01.11.2025 | aufgehoben | RO/AGS 2025-104 |
 | Art. 11 Abs. 1 | 14.11.2024 | 01.11.2025 | geändert | RO/AGS 2025-104 |
+| Art. 11 Abs. 2 | 14.11.2024 | 01.05.2026 | geändert | RO/AGS 2025-104 |
 | Art. 11a | 14.11.2024 | 01.11.2025 | eingefügt | RO/AGS 2025-104 |
 | Art. 14 Abs. 1 | 14.11.2024 | 01.11.2025 | geändert | RO/AGS 2025-104 |
 | Art. 14 Abs. 2 | 14.11.2024 | 01.11.2025 | eingefügt | RO/AGS 2025-104 |
