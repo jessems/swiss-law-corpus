@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "980"
 title: "Gesetz über das Gastgewerbe, den Handel mit alkoholischen Getränken und die Fasnacht"
 lang: "de"
-version: "2026-01-01"
-source: "https://www.lexfind.ch/tolv/258115/de"
+version: "2026-05-01"
+source: "https://www.lexfind.ch/tolv/262468/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10820"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Gesetz
 über das Gastgewerbe, den Handel mit
 alkoholischen Getränken und die Fasnacht
 (Gastgewerbegesetz, GaG)
-vom 15. September 1997 (Stand 1. Januar 2026)
+vom 15. September 1997 (Stand 1. Mai 2026)
 
 Der Grosse Rat des Kantons Luzern,
 nach Einsicht in die Botschaft des Regierungsrates vom 3. September 19961,
@@ -365,7 +365,8 @@ Wassern oder verdünnten alkoholhaltigen Getränken auf der Basis von gebrannten
 Wassern verboten.
 3
 
-Die zuständige Behörde kann Testkäufe vornehmen oder vornehmen lassen. Sie arbeitet dazu mit Fachstellen des Jugendschutzes zusammen. Die Kosten trägt der Kanton. *
+…*
+
 4
 
 Jugendlichen unter 18 Jahren ist der Zutritt zu Tanzdarbietungsbetrieben mit Stripteasevorführungen zu verweigern.
@@ -485,8 +486,8 @@ Betrieb räumlich nicht getrennt sind, sind gleichzeitig mit dem Ladengeschäft 
 schliessen.
 3
 
-Am Karfreitag, am Ostersonntag, am Pfingstsonntag, am Eidgenössischen Bettag, an
-Weihnachten sowie am Aschermittwoch werden keine Verlängerungen für öffentlich zugängliche Anlässe erteilt.
+…*
+
 4
 
 Die Schliessungszeit ist bis 5.00 Uhr aufgeschoben
@@ -740,10 +741,12 @@ Erlass
 § 15 Abs. 1, b.
 § 17 Abs. 1
 § 17 Abs. 3
+§ 17 Abs. 3
 § 20 Abs. 3
 § 22
 § 24 Abs. 3
 § 25 Abs. 1
+§ 25 Abs. 3
 § 25 Abs. 4, b.
 § 26 Abs. 2
 § 31 Abs. 2
@@ -758,10 +761,12 @@ Beschlussdatum
 14.09.2009
 25.05.2009
 25.05.2009
+26.01.2026
 20.10.2025
 21.06.2010
 25.05.2009
 19.03.2007
+26.01.2026
 25.05.2009
 19.03.2007
 19.03.2007
@@ -776,10 +781,12 @@ Inkrafttreten
 01.01.2010
 01.09.2009
 01.09.2009
+01.05.2026
 01.01.2026
 01.09.2010
 01.09.2009
 01.01.2008
+01.05.2026
 01.09.2009
 01.01.2008
 01.01.2008
@@ -794,10 +801,12 @@ geändert
 geändert
 geändert
 eingefügt
+aufgehoben
 eingefügt
 aufgehoben
 geändert
 geändert
+aufgehoben
 geändert
 geändert
 eingefügt
@@ -812,10 +821,12 @@ G 2009 349
 G 2009 349
 G 2009 268
 G 2009 268
+2026-060
 G 2026-003
 G 2010 205
 G 2009 268
 G 2007 108
+2026-060
 G 2009 268
 G 2007 108
 G 2007 108
@@ -846,6 +857,8 @@ Beschlussdatum
 21.06.2010
 21.06.2010
 20.10.2025
+26.01.2026
+26.01.2026
 
 Inkrafttreten
 01.01.1998
@@ -864,6 +877,8 @@ Inkrafttreten
 01.09.2010
 01.09.2010
 01.01.2026
+01.05.2026
+01.05.2026
 
 Element
 Erlass
@@ -882,6 +897,8 @@ Erlass
 § 22
 § 32 Abs. 1, a.
 § 20 Abs. 3
+§ 17 Abs. 3
+§ 25 Abs. 3
 
 Änderung
 Erstfassung
@@ -900,6 +917,8 @@ geändert
 aufgehoben
 geändert
 eingefügt
+aufgehoben
+aufgehoben
 
 Fundstelle G
 K 1997 2527 | G 1997 401
@@ -918,3 +937,5 @@ G 2009 349
 G 2010 205
 G 2010 205
 G 2026-003
+2026-060
+2026-060
