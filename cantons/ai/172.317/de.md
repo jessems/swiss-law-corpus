@@ -3,8 +3,8 @@ jurisdiction: "AI"
 number: "172.317"
 title: "Reglement über die Aus- und Weiterbildung"
 lang: "de"
-version: "2018-01-01"
-source: "https://ai.clex.ch/api/de/texts_of_law/172.317/versions/1116/show_as_json"
+version: "2026-05-01"
+source: "https://ai.clex.ch/api/de/texts_of_law/172.317/versions/2441/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1669"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Reglement über die Aus- und Weiterbildung
 
-vom 21.11.2017 (Stand 01.01.2018)
+vom 21.11.2017 (Stand 01.05.2026)
 
 Das Finanzdepartement des Kantons Appenzell I. Rh.,
 
@@ -45,13 +45,15 @@ beschliesst:
 - d) Fachpraktika;
 - e) Sprachaufenthalte.
 
-<sup>2</sup> Aus- und Weiterbildungsmassnahmen können angeordnet werden oder freiwillig erfolgen.
+<sup>2</sup> Aus- und Weiterbildungsmassnahmen können angeordnet werden oder freiwillig erfolgen. Werden sie angeordnet, ist die Aus- und Weiterbildung obligatorisch. \*
 
 <sup>3</sup> Sie werden angeordnet, wenn der Erwerb oder die Stärkung von Wissen, Fertigkeiten, Fach-, Führungs- oder Sozialkompetenzen zur Gewährleistung der Aufgabenerfüllung notwendig sind.
 
 ###### Art. 4 Zuständigkeiten
 
 <sup>1</sup> Die Vorgesetzten stellen dem Departementsvorsteher oder der Departementsvorsteherin einen Antrag über die Aus- und Weiterbildungsmassnahmen der Mitarbeitenden.
+
+<sup>1<sup>bis</sup></sup> Die Vorgesetzten unterscheiden im Antrag zwischen angeordneten und freiwilligen Aus- und Weiterbildungsmassnahmen und bei den freiwilligen zusätzlich, ob daran im Sinne der folgenden Bestimmungen ein überwiegendes Interesse des Arbeitgebers, ein untergeordnetes Interesse des Arbeitgebers oder ein ausschliessliches Interesse des Mitarbeitenden besteht. Das Personalamt stellt dafür ein Antragsformular zur Verfügung. \*
 
 <sup>2</sup> Das Personalamt unterstützt und berät die Vorgesetzten und Mitarbeitenden bei der Festlegung sowie der Planung, Koordination, Organisation und Umsetzung der Aus- und Weiterbildung.
 
@@ -63,9 +65,7 @@ beschliesst:
 
 <sup>2</sup> Die Kosten für die angeordnete Aus- und Weiterbildung trägt der Arbeitgeber.
 
-###### Art. 6 Interne Aus- und Weiterbildung
-
-<sup>1</sup> Bei interner Aus- und Weiterbildung legt der Arbeitgeber im Einzelfall fest, ob sie obligatorisch ist und ob er bei freiwilligen Angeboten Kosten übernimmt oder Arbeitszeit zur Verfügung stellt.
+###### Art. 6 \* …
 
 ###### Art. 7 Freiwillige Aus- und Weiterbildung
 
@@ -114,9 +114,9 @@ beschliesst:
 
 ###### Art. 13 Teilzeitarbeitende
 
-<sup>1</sup> Der Beitrag des Arbeitgebers in Form von Arbeitszeit und Kostenübernahmen erfolgt bei Teilzeitangestellten im Verhältnis des Teilpensums. Massgeblich ist das voraussichtliche Pensum nach Abschluss der Aus- oder Weiterbildung.
+<sup>1</sup> Der Beitrag des Arbeitgebers in Form von Arbeitszeit und Kostenübernahmen erfolgt bei Teilzeitangestellten im Verhältnis des Teilpensums. \*
 
-<sup>2</sup> Abweichende Vereinbarungen sind möglich, namentlich bei Pensenwechseln.
+<sup>2</sup> … \*
 
 ###### Art. 14 Erfolgreicher Abschluss
 
@@ -138,13 +138,7 @@ beschliesst:
 
 <sup>2</sup> Bei einer freiwilligen Aus- und Weiterbildung ist beim Abbruch der Aus- und Weiterbildung die vom Arbeitgeber bisher zur Verfügung gestellte Arbeitszeit zu kompensieren, und die bisher geleisteten Kosten sind zurückzuerstatten.
 
-###### Art. 17 Kompensation bei Beendigung des Anstellungsverhältnisses
-
-<sup>1</sup> Bei einer freiwilligen oder selbstverschuldeten Beendigung des Anstellungsverhältnisses ist die vom Arbeitgeber für die Aus- und Weiterbildung zur Verfügung gestellte Arbeitszeit zu kompensieren.
-
-<sup>2</sup> Die Kompensation umfasst im ersten Jahr die vollumfänglich zur Verfügung gestellte Arbeitszeit, im zweiten Jahr zwei Drittel und im dritten Jahr ein Drittel dieser Zeit. Ab dem vierten Jahr entfällt die Kompensationspflicht.
-
-<sup>3</sup> Die Vorgesetzten können in Absprache mit den Mitarbeitenden festlegen, dass die zu kompensierende Arbeitszeit mit Ferien-, Überstunden- oder Zeitguthaben ausgeglichen wird.
+###### Art. 17 \* …
 
 ###### Art. 18 Verzicht auf Kompensation oder Rückzahlung
 
@@ -155,6 +149,8 @@ beschliesst:
 ###### Art. 19 Neuanstellungen
 
 <sup>1</sup> Bei Neuanstellungen übernimmt der Arbeitgeber in der Regel keine Rückzahlungspflichten der anzustellenden Person gegenüber den früheren Arbeitgebern.
+
+<sup>2</sup> Abweichende Vereinbarungen sind möglich, namentlich bei Aus- und Weiterbildungen, die der neuen Tätigkeit oder Funktion inhaltlich dienen. \*
 
 # IV. Vereinbarungen
 
@@ -197,9 +193,23 @@ cGS -
 | Beschluss | Inkrafttreten | Element | Änderung | cGS Publikation |
 |---|---|---|---|---|
 | 21.11.2017 | 01.01.2018 | Erlass | Erstfassung | - |
+| 13.04.2026 | 01.05.2026 | Art. 3 Abs. 2 | geändert | 2026-13 |
+| 13.04.2026 | 01.05.2026 | Art. 4 Abs. 1<sup>bis</sup> | eingefügt | 2026-13 |
+| 13.04.2026 | 01.05.2026 | Art. 6 | aufgehoben | 2026-13 |
+| 13.04.2026 | 01.05.2026 | Art. 13 Abs. 1 | geändert | 2026-13 |
+| 13.04.2026 | 01.05.2026 | Art. 13 Abs. 2 | aufgehoben | 2026-13 |
+| 13.04.2026 | 01.05.2026 | Art. 17 | aufgehoben | 2026-13 |
+| 13.04.2026 | 01.05.2026 | Art. 19 Abs. 2 | eingefügt | 2026-13 |
 
 # Änderungstabelle – Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | cGS Publikation |
 |---|---|---|---|---|
 | Erlass | 21.11.2017 | 01.01.2018 | Erstfassung | - |
+| Art. 3 Abs. 2 | 13.04.2026 | 01.05.2026 | geändert | 2026-13 |
+| Art. 4 Abs. 1<sup>bis</sup> | 13.04.2026 | 01.05.2026 | eingefügt | 2026-13 |
+| Art. 6 | 13.04.2026 | 01.05.2026 | aufgehoben | 2026-13 |
+| Art. 13 Abs. 1 | 13.04.2026 | 01.05.2026 | geändert | 2026-13 |
+| Art. 13 Abs. 2 | 13.04.2026 | 01.05.2026 | aufgehoben | 2026-13 |
+| Art. 17 | 13.04.2026 | 01.05.2026 | aufgehoben | 2026-13 |
+| Art. 19 Abs. 2 | 13.04.2026 | 01.05.2026 | eingefügt | 2026-13 |
