@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "611.111"
 title: "Regierungsratsbeschluss über das Inkrafttreten der Planungs- und Baugesetzgebung"
 lang: "de"
-version: "2026-01-01"
-source: "https://gesetze.nw.ch/api/de/texts_of_law/611.111/versions/1459/show_as_json"
+version: "2026-05-01"
+source: "https://gesetze.nw.ch/api/de/texts_of_law/611.111/versions/1501/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13627"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Regierungsratsbeschluss<br>über das Inkrafttreten der Planungs- und Baugesetzgebung
 
-vom 12.12.2023 (Stand 01.01.2026)
+vom 12.12.2023 (Stand 01.05.2026)
 
 Der Regierungsrat von Nidwalden,
 
@@ -35,7 +35,7 @@ beschliesst:
 | Buochs | teilweise am 1. August 2025 [^7][^8] und vollständig am 1. Dezember 2025 \* |
 | Dallenwil | noch nicht in Kraft |
 | Emmetten | noch nicht in Kraft |
-| Ennetbürgen | noch nicht in Kraft |
+| Ennetbürgen | 1. Mai 2026 \* |
 | Ennetmoos | 1. Juni 2024 \* |
 | Hergiswil | 1. Januar 2024 |
 | Oberdorf | 1. Januar 2026 \* |
@@ -58,6 +58,7 @@ beschliesst:
 | 16.09.2025 | 01.08.2025 | Ziff. 2 Abs. 1, Tabelle, "Buochs" / "Inkrafttreten" | geändert | 2025-032 |
 | 25.11.2025 | 01.12.2025 | Ziff. 2 Abs. 1, Tabelle, "Buochs" / "Inkrafttreten" | geändert | 2025-046 |
 | 16.12.2025 | 01.01.2026 | Ziff. 2 Abs. 1, Tabelle, "Oberdorf" / "Inkrafttreten" | geändert | 2025-059 |
+| 28.04.2026 | 01.05.2026 | Ziff. 2 Abs. 1, Tabelle, "Ennetbürgen" / "Inkrafttreten" | geändert | 2026-20 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -66,6 +67,7 @@ beschliesst:
 | Erlass | 12.12.2023 | 01.01.2024 | Erstfassung | 2023-050 |
 | Ziff. 2 Abs. 1, Tabelle, "Buochs" / "Inkrafttreten" | 16.09.2025 | 01.08.2025 | geändert | 2025-032 |
 | Ziff. 2 Abs. 1, Tabelle, "Buochs" / "Inkrafttreten" | 25.11.2025 | 01.12.2025 | geändert | 2025-046 |
+| Ziff. 2 Abs. 1, Tabelle, "Ennetbürgen" / "Inkrafttreten" | 28.04.2026 | 01.05.2026 | geändert | 2026-20 |
 | Ziff. 2 Abs. 1, Tabelle, "Ennetmoos" / "Inkrafttreten" | 02.07.2024 | 01.06.2024 | geändert | 2024-020 |
 | Ziff. 2 Abs. 1, Tabelle, "Oberdorf" / "Inkrafttreten" | 16.12.2025 | 01.01.2026 | geändert | 2025-059 |
 | Ziff. 2 Abs. 1, Tabelle, "Stans" / "Inkrafttreten" | 12.11.2024 | 01.01.2025 | geändert | 2024-036 |
