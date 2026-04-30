@@ -4,8 +4,8 @@ sr: "0.453"
 eli: "https://fedlex.data.admin.ch/eli/cc/1975/1135_1136_1136"
 title: "Convenzione del 3 marzo 1973 sul commercio internazionale delle specie di fauna e di flora selvatiche minacciate di estinzione (con All. 1-4)"
 lang: "it"
-version: "2024-10-16"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1975/1135_1136_1136/20241016/it/xml/fedlex-data-admin-ch-eli-cc-1975-1135_1136_1136-20241016-it-xml-4.xml"
+version: "2026-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1975/1135_1136_1136/20260501/it/xml/fedlex-data-admin-ch-eli-cc-1975-1135_1136_1136-20260501-it-xml-3.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Convenzione <br>sul commercio internazionale delle specie di fauna e di flora se
 
 Conchiusa a Washington il 3 marzo 1973<br>Approvata dall’Assemblea federale l’11 giugno 1974[^1]<br>Istrumento di ratificazione depositato dalla Svizzera il 9 luglio 1974<br>Entrata in vigore per la Svizzera il 1° luglio 1975
 
-(Stato 16 ottobre 2024)
+(Stato 1° maggio 2026)
 
 Gli Stati contraenti
 
@@ -485,14 +485,14 @@ Spiegazioni
   - c) i fiori recisi di piante riprodotte artificialmente,
   - d) i frutti, nonché loro parti e prodotti, di piante del genere *Vanilla* (Orchidaceae) riprodotte naturalmente o artificialmente e della famiglia delle Cactaceae,
   - e) i fusti, i fiori nonché loro parti e prodotti di piante riprodotte naturalmente o artificialmente del genere *Opuntia*, sottogenere *Opuntia*e*Selenicereus* (Cactaceae),
-  - f) prodotti finiti di *Aloe ferox* ed *Euphorbia antisyphilitica* che sono imballati e pronti a essere spediti per la vendita al dettaglio, e
+  - f) prodotti finiti, imballati e pronti a essere spediti per la vendita al dettaglio di *Aloe ferox* ed *Euphorbia antisyphilitica*, e
   - g) prodotti cosmetici finiti, imballati e pronti a essere spediti per la vendita al dettaglio che contengono parti e prodotti delle seguenti specie di orchidee ottenute mediante riproduzione artificiale: *Bletilla striata, Cycnoches cooperi, Gastrodia elata, Phalaenopsis amabilis*oder*Phalaenopsis lobbii;*
 - #5 designa i tronchi, il legname segato e i fogli da impiallacciatura;
 - #6 designa i tronchi, il legname segato, i fogli da impiallacciatura e il compensato;
 - #7 designa i tronchi, i trucioli, le polveri e gli estratti;
 - #8 designa tutte le parti sotterranee (radici e rizomi) intere, parziali e polverizzate;
-- #9 designa tutte le parti e i prodotti, eccetto quelli recanti l’etichetta *«Produced from Hoodia spp. material obtained through controlled harvesting and production under the terms of an agreement with the rele**vant CITES Management Authority of [Botswana under agreement No. BW/xxxxxx] [Namibia under agreement No. NA/xxxxxx] [South Africa under agreement No. ZA/xxxxxx]»* [prodotto con materiale derivato da Hoodia spp. ottenuto mediante raccolta e produzione controllate in virtù di un accordo stipulato con la competente autorità d’esecuzione della CITES di [Botswana in base all’accordo n. BW/xxxxxx] [Namibia in base all’accordo n. NA/xxxxxx] [Sudafrica in base all’accordo n. ZA/xxxxxx];
-- #10 designa tutte le parti, i prodotti e i prodotti finiti, eccetto le riesportazioni di strumenti musicali finiti e le parti e gli accessori finiti di strumenti musicali;
+- #9 designa tutte le parti e i prodotti, eccetto quelli recanti l’etichetta *«Produced**from Hoodia*spp.*material obtained through controlled harvesting and* *production**under the terms of an agreement with the rele**vant CITES Management Authority of [Botswana under agreement No. BW/xxxxxx] [Namibia**under**agreement No. NA/xxxxxx] [South Africa under agreement No. ZA/xxxxxx]»* [prodotto con materiale derivato da Hoodia spp. ottenuto mediante raccolta e produzione controllate in virtù di un accordo stipulato con la competente autorità d’esecuzione della CITES di [Botswana in base all’accordo n. BW/xxxxxx] [Namibia in base all’accordo n. NA/xxxxxx] [Sudafrica in base all’accordo n. ZA/xxxxxx];
+- #10 tutte le parti e i derivati, eccetto gli strumenti musicali finiti, gli accessori per strumenti musicali finiti e le parti di strumenti musicali finiti destinati esclusivamente al commercio non commerciale per scopi di esibizione retribuita o non retribuita, uso personale, esposizione, prestito, concorso, insegnamento, valutazione o riparazione, a condizione che ciò non modifichi la proprietà e che tale trasporto non sia finalizzato alla vendita, al trasferimento o alla cessione dell’esemplare al di fuori dello Stato di residenza abituale del proprietario;
 - #11 designa i tronchi, il legname segato, i fogli da impiallacciatura, il compensato, le polveri e gli estratti. I prodotti finiti elaborati a partire da tali estratti, compresi i profumi, non sono interessati da questa annotazione;
 - #12 designa tronchi, legname segato, fogli da impiallacciatura, compensato ed eterici estratti. I prodotti finiti che contengono tali estratti, compresi i profumi, sono esclusi da questa annotazione;
 - #13 designa la polpa (nota anche come «endosperma» o «copra») e tutti i prodotti che ne sono derivati;
@@ -512,7 +512,9 @@ Spiegazioni
   - d) parti e prodotti derivati di *Dalbergia cochinchinensis* considerati nell’annotazione #4,
   - e) parti e prodotti derivati di *Dalbergia* spp. originari e esportati dal Messico, considerati nell’annotazione #6;
 - #16 designa semi, frutti e oli;
-- #17 designa i tronchi, il legname segato, i fogli da impiallacciatura, il compensato e il legno lavorato[^5].
+- #17 designa i tronchi, il legname segato, i fogli da impiallacciatura, il compensato e il legno lavorato[^5];
+- #18 escluse le parti e i prodotti derivati, diversi dalle uova;
+- #19 estratti (comprese resine, gomme e oli essenziali) e polveri, ad eccezione dei seguenti prodotti finiti, imballati e pronti per la vendita al dettaglio: compresse, capsule, pillole, profumi, cosmetici, soluzioni, emulsioni o sospensioni (come oli infusi, idrolati, tinture) e prodotti di incenso fabbricati (come bastoncini e coni di incenso).
 
 7. Le specie e i gradi tassonomici superiori di FLORA di cui all’Allegato I non sono provvisti di alcuna annotazione indicante che i relativi ibridi sottostanno alle disposizioni dell’Articolo III della Convenzione. Gli ibridi riprodotti artificialmente da una o più specie o da uno o più gradi tassonomici menzionati possono pertanto essere commercializzati con un documento certificante la riproduzione artificiale. Inoltre, i semi e i pollini (masse polliniche comprese), nonché i fiori recisi, le colture di piantine o di tessuti *in vitro* di questi ibridi, in mezzi solidi o liquidi e trasportati in contenitori sterili, non sottostanno alle disposizioni della Convenzione.
 
@@ -538,7 +540,7 @@ La Convenzione non si applica alle seguenti specie di fauna e flora selvatiche m
 | FLORA |  |  |
 | APOCYNACEAE | Hoodia spp. | 12.01.2005 |
 |  | tutte le parti e tutti i prodotti ad eccezione di quelli recanti un’etichetta menzionante «Produced from *Hoodia* spp. material obtained through controlled harvesting and production in collaboration under the terms of an agreement with the relevant CITES Management Authoritiy of [Botswana under agreement No. BW/xxxxxx] [Namibia under agreement No. NA/xxxxxx] [South Africa under agreement No. ZA/xxxxxx]». Prodotto a partire da esemplari di *Hoodia* spp. prelevati e prodotti in modo controllato nel rispetto di un accordo con l’organo di gestione CITES interessato [del Botswana secondo l’accordo n. BW/xxxxxx], [della Namibia secondo l’accordo n. NA/xxxxxx] o [del Sudafrica secondo l’accordo n. ZA/xxxxxx]. |  |
-| ASPARAGACEAE | *Beaucarnea* spp. | 02.01.2017 |
+| ASPARAGACEAE | *Beaucarnea*spp. | 02.01.2017 |
 
 - b) Riserve relative all’Allegato III
 
@@ -558,12 +560,12 @@ La Convenzione non si applica alle seguenti specie di fauna e flora selvatiche m
 
 | Allegato I | Allegato II | Allegato III |
 |---|---|---|
-| Fauna |  |  |
+| FAUNA |  |  |
 | Chordata |  |  |
 | Mammalia |  |  |
-| Artiodactyla |  |  |
+| ARTIODACTYLA |  |  |
 | Antilocapridae |  |  |
-| Antilocapra americana (soltanto le popolazioni del Messico) |  |  |
+| *Antilocapra americana**<br>*(soltanto le popolazioni del Messico) |  |  |
 | Bovidae |  |  |
 | Addax nasomaculatus |  |  |
 |  | Ammotragus lervia |  |
@@ -577,6 +579,7 @@ La Convenzione non si applica alle seguenti specie di fauna e flora selvatiche m
 | Bubalus mindorensis |  |  |
 | Bubalus quarlesi |  |  |
 |  | Budorcas taxicolor |  |
+|  | Budorcas tibetana |  |
 |  | Capra caucasica Stambecco del Caucaso |  |
 | Capra falconeri |  |  |
 |  |  | Capra hircus aegagrus[^9] (Pakistan) |
@@ -591,10 +594,9 @@ La Convenzione non si applica alle seguenti specie di fauna e flora selvatiche m
 |  | Cephalophus ogilbyi |  |
 |  | Cephalophus silvicultor |  |
 |  | Cephalophus zebra |  |
-|  | Damaliscus pygargus pygargus |  |
 |  |  | Gazella benettii (Pakistan) |
 | Gazella cuvieri |  |  |
-|  |  | Gazella dorcas (Algeria, Tunisia) |
+|  | Gazella dorcas |  |
 | Gazella leptoceros |  |  |
 | Hippotragus niger variani |  |  |
 |  | Kobus leche |  |
@@ -631,12 +633,13 @@ La Convenzione non si applica alle seguenti specie di fauna e flora selvatiche m
 |  |  | Tetracerus quadricornis (Nepal) |
 | Camelidae |  |  |
 |  | Lama guanicoe |  |
-| Vicugna vicugna (escluse le popolazioni di: Argentina [le popolazioni delle province di Jujuy, Catamarca e Salta, e le popolazioni in semi-cattività delle province di Jujuy, Salta, Catamarca, La Rioja e San Juan]; Bolivia [l’intera popolazione]; Cile [popolazioni delle regioni di Tarapacá, Arica e Parinacota]; Ecuador [l’intera popolazione] e Perù <br>[l’intera popolazione]) Vigogna |  |  |
-|  | Vicugna vicugna[^12] (soltanto le popolazioni di: Argentina [le popolazioni delle province di Jujuy, Catamarca e Salta, e le popolazioni in semi-cattività delle province di Jujuy, Salta, Catamarca, La Rioja e San Juan]; Bolivia [l’intera popolazione]; Cile [popolazioni delle regioni di Tarapacá, Arica e Parinacota]; Ecuador [l’intera popolazione] e Perù [l’intera popolazione]; le altre popolazioni sono incluse nell’allegato I) Vigogna |  |
+| Vicugna vicugna (escluse le popolazioni di: Argentina [le popolazioni delle province di Jujuy, Catamarca e Salta, e le popolazioni in semi-cattività delle province di Jujuy, Salta, Catamarca, La Rioja e San Juan]; Bolivia [l’intera popolazione]; Cile [popolazioni delle regioni di Tarapacá, Arica e Parinacota]; Ecuador [l’intera popolazione] e Perù [l’intera popolazione]) Vigogna |  |  |
+|  | Vicugna vicugna* (soltanto le popolazioni di: Argentina [le popolazioni delle province di Jujuy, Catamarca e Salta, e le popolazioni in semi-cattività delle province di Jujuy, Salta, Catamarca, La Rioja e San Juan]; Bolivia [l’intera popolazione]; Cile [popolazioni delle regioni di Tarapacá, Arica e Parinacota]; Ecuador [l’intera popolazione] e Perù [l’intera popolazione]; le altre popolazioni sono incluse nell’Allegato I) Vigogna |  |
+| * Al fine esclusivo di permettere il commercio internazionale di fibre di vigogna (*Vicugna vicugna*) e dei prodotti derivati, solo nel caso in cui le fibre provengono dalla tosatura di vigogne vive. La commercializzazione dei prodotti derivati dalle fibre è consentita solo se si osservano le disposizioni elencate di seguito:a) qualunque persona fisica o giuridica che lavora le fibre di vigogna per produrre tessuti o indumenti deve richiedere un’autorizzazione all’autorità pertinente del Paese d’origine [Paese d’origine: uno degli Stati nei quali vive la specie in questione, vale a dire: Argentina, Bolivia, Cile, Ecuador e Peru] per utilizzare la dicitura, il marchio o il logo «VICUÑA [PAESE D’ORIGINE]» adottato dai Paesi d’origine della specie che sono firmatari del «*Convenio para la Conservación y Manejo de la Vicuña*»;b) i tessuti o gli indumenti commercializzati devono essere contrassegnati o identificati osservando le disposizioni in appresso:i) per il commercio internazionale di tessuti prodotti a partire da fibre di lana tosata da vigogne vive, sia che il tessuto venga prodotto all’interno oppure all’esterno dei Paesi nei quali questi animali vivono, devono essere apposti la dicitura, il marchio o il logo affinché il Paese d’origine possa essere identificato. La dicitura, il marchio o il logo «VICUÑA [PAESE D’ORIGINE]» ha il formato riportato di seguito: [Bild] La dicitura, il marchio o il logo devono essere apposti sul retro del tessuto. Inoltre le cimose del tessuto devono portare la dicitura VICUÑA [PAESE D’ORIGINE], Se gli indumenti sono prodotti al di fuori del Paese d’origine, deve essere indicato anche il nome dello Stato dove sono stati prodotti, in aggiunta alla dicitura, al marchio o al logo di cui al paragrafo b), i);c) per il commercio internazionale di prodotti artigianali fabbricati a partire da fibre tosate da vigogne vive e prodotti all’interno dei Paesi nei quali vivono questi animali devono essere apposti la dicitura, il marchio o il logo «VICUÑA [PAESE D’ORIGINE] – ARTESANÍA» nel formato riportato di seguito: [Bild] d) se per la produzione dei tessuti o degli indumenti vengono utilizzate fibre di lana tosata da vigogne vive provenienti da diversi Paesi d’origine, è necessario utilizzare la dicitura, il marchio o il logo per ciascun Paese d’origine come illustrato ai paragrafi b), i) e ii);e) tutti gli altri esemplari sono considerati come appartenenti alle specie elencate nell’appendice I e il loro commercio è disciplinato in conformità delle relative norme. |  |  |
 | Cervidae |  |  |
 | Axis calamianensis |  |  |
 | Axis kuhlii |  |  |
-|  |  | Axis porcinus (Pakistan) (ad eccezione delle sottospecie elencate nell’allegato I) |
+|  |  | Axis porcinus (Pakistan) (ad eccezione delle sottospecie elencate nellAllegato I) |
 | Axis porcinus annamiticus |  |  |
 | Blastocerus dichotomus |  |  |
 |  | Cervus elaphus bactrianus |  |
@@ -655,6 +658,7 @@ La Convenzione non si applica alle seguenti specie di fauna e flora selvatiche m
 | Rucervus eldii |  |  |
 | Giraffidae (giraffe) |  |  |
 |  | Giraffa camelopardalis |  |
+| Okapia johnstoni |  |  |
 | Hippopotamidae |  |  |
 |  | Hexaprotodon liberiensis |  |
 |  | Hippopotamus amphibius |  |
@@ -668,11 +672,12 @@ La Convenzione non si applica alle seguenti specie di fauna e flora selvatiche m
 | Babyrousa togeanensis |  |  |
 | Sus salvanius |  |  |
 | Tayassuidae |  |  |
-|  | Tayassuidae spp.[^13] |  |
+|  | Tayassuidae spp.[^12] |  |
 | Catagonus wagneri |  |  |
 | Carnivora |  |  |
 | Ailuridae |  |  |
 | Ailurus fulgens |  |  |
+| Ailurus styani |  |  |
 | Canidae |  |  |
 |  |  | Canis aureus (India) |
 | Canis lupus (soltanto le popolazioni di Bhutan, India, Nepal e Pakistan; esclusi la forma addomesticata e il dingo, denominati *Canis lupus familiaris* e *Canis lupus dingo*) Lupo |  |  |
@@ -696,8 +701,8 @@ La Convenzione non si applica alle seguenti specie di fauna e flora selvatiche m
 |  | Eupleres goudotii |  |
 |  | Fossa fossana |  |
 | Felidae |  |  |
-|  | Felidae spp.[^14] (ad eccezione delle specie elencate nell’allegato I) |  |
-| Acinonyx jubatus[^15] |  |  |
+|  | Felidae spp.[^13] (ad eccezione delle specie elencate nell’Allegato I) |  |
+| Acinonyx jubatus[^14] |  |  |
 | Caracal caracal (soltanto la popolazione dell’Asia) |  |  |
 | Catopuma temminckii |  |  |
 | Felis nigripes |  |  |
@@ -711,7 +716,7 @@ La Convenzione non si applica alle seguenti specie di fauna e flora selvatiche m
 | Lynx pardinus |  |  |
 | Neofelis diardi |  |  |
 | Neofelis nebulosa |  |  |
-|  | Panthera leo[^16] (popolazioni africane) |  |
+|  | Panthera leo[^15] (popolazioni africane) |  |
 | Panthera leo (Soltanto le popolazioni dell’India) |  |  |
 | Panthera onca |  |  |
 | Panthera pardus |  |  |
@@ -731,7 +736,7 @@ La Convenzione non si applica alle seguenti specie di fauna e flora selvatiche m
 |  |  | Herpestes urva (India) |
 |  |  | Herpestes vitticollis (India) |
 | Hyaenidae |  |  |
-|  |  | Hyaena hyaena (Pakistan) |
+|  | Hyaena hyaena |  |
 |  |  | Proteles cristata (Botswana) |
 | Mephitidae |  |  |
 |  | Conepatus humboldtii |  |
@@ -763,16 +768,16 @@ La Convenzione non si applica alle seguenti specie di fauna e flora selvatiche m
 |  |  | Odobenus rosmarus (Canada) |
 | Otariidae |  |  |
 |  | Arctocephalus spp. |  |
-| Arctocephalus townsendi |  |  |
 | Phocidae |  |  |
 |  | Mirounga leonina |  |
 | Monachus spp. |  |  |
+| Neomonachus spp. (esclusa Monachus tropicalis) |  |  |
 | Procyonidae |  |  |
 |  |  | Nasua narica (Honduras) |
 |  |  | Nasua nasua solitaria (Uruguay) |
 |  |  | Potos flavus (Honduras) |
 | Ursidae Orsi |  |  |
-|  | Ursidae spp. (ad eccezione delle specie elencate nell’allegato I) |  |
+|  | Ursidae spp. (ad eccezione delle specie elencate nell’Allegato I) |  |
 | Ailuropoda melanoleuca |  |  |
 | Helarctos malayanus |  |  |
 | Melursus ursinus |  |  |
@@ -794,7 +799,7 @@ La Convenzione non si applica alle seguenti specie di fauna e flora selvatiche m
 |  |  | Viverra zibetha (India) |
 |  |  | Viverricula indica (India) |
 | Cetacea |  |  |
-|  | Cetaceae spp.[^17] (ad eccezione delle specie elencate nell’allegato I) |  |
+|  | Cetaceae spp.[^16] (ad eccezione delle specie elencate nell’Allegato I) |  |
 | Balaenidae |  |  |
 | Balaena mysticetus |  |  |
 | Eubalaena spp. |  |  |
@@ -806,6 +811,7 @@ La Convenzione non si applica alle seguenti specie di fauna e flora selvatiche m
 | Balaenoptera musculus |  |  |
 | Balaenoptera omurai |  |  |
 | Balaenoptera physalus |  |  |
+| Balaenoptera ricei |  |  |
 | Megaptera novaeangliae |  |  |
 | Delphinidae |  |  |
 | Orcaella brevirostris |  |  |
@@ -832,9 +838,9 @@ La Convenzione non si applica alle seguenti specie di fauna e flora selvatiche m
 | Phyllostomidae |  |  |
 |  |  | Platyrrhinus lineatus (Uruguay) |
 | Pteropodidae Volpi volanti o Pteropti |  |  |
-|  | Acerodon spp. (ad eccezione delle specie elencate nell’allegato I) |  |
+|  | Acerodon spp. (ad eccezione delle specie elencate nell’Allegato I) |  |
 | Acerodon jubatus |  |  |
-|  | Pteropus spp. (ad eccezione delle specie elencate nell’allegato I e escluso il *Pteropus brunneus*) Volpi volanti o Pteropi |  |
+|  | Pteropus spp. (ad eccezione delle specie elencate nell’Allegato I ed escluso il *Pteropus brunneus*) Volpi volanti o Pteropi |  |
 | Pterotus insularis Pteropo delle isole Truk |  |  |
 | Pteropus loochoensis |  |  |
 | Pteropus mariannus |  |  |
@@ -847,9 +853,9 @@ La Convenzione non si applica alle seguenti specie di fauna e flora selvatiche m
 | Pteropus yapensis |  |  |
 | Cingulata |  |  |
 | Dasypodidae |  |  |
-|  |  | *Cabassous tatouay* (Uruguay) |
-|  | *Chaetophractus nationi*[^18] |  |
-| *Priodontes maximus* |  |  |
+|  |  | Cabassous tatouay (Uruguay) |
+|  | Chaetophractus nationi[^17] |  |
+| Priodontes maximus |  |  |
 | Dasyuromorphia |  |  |
 | Dasyuridae Topi marsupiali |  |  |
 | Sminthopsis longicaudata Topo marsupiale dalla coda lunga |  |  |
@@ -886,7 +892,7 @@ La Convenzione non si applica alle seguenti specie di fauna e flora selvatiche m
 | Macrotis lagot |  |  |
 | Perissodactyla |  |  |
 | Equidae |  |  |
-| Equus africanus[^19] |  |  |
+| Equus africanus[^18] |  |  |
 | Equus grevyi |  |  |
 |  | Equus hemionus |  |
 | Equus hemionus hemionus |  |  |
@@ -896,14 +902,14 @@ La Convenzione non si applica alle seguenti specie di fauna e flora selvatiche m
 |  | Equus zebra hartmannae |  |
 |  | Equus zebra zebra |  |
 | Rhinocerotidae |  |  |
-| Rhinocerotidae spp. (ad eccezione delle sottospecie elencate nell’allegato II) |  |  |
-|  | Ceratotherium simum simum[^20] (soltanto le popolazioni di Eswatini, Namibia[^21] e Sudafrica) |  |
+| Rhinocerotidae spp. (ad eccezione delle sottospecie elencate nell’Allegato II) |  |  |
+|  | Ceratotherium simum simum[^19] (soltanto le popolazioni di Eswatini, Namibia[^20] e Sudafrica) |  |
 | Tapiridae |  |  |
-| Tapiridae spp. (ad eccezione delle specie elencate <br>nell’allegato II) |  |  |
+| Tapiridae spp. (ad eccezione delle specie elencate <br>nell’Allegato II) |  |  |
 |  | Tapirus terrestris |  |
 | Pholidota |  |  |
 | Manidae Pangolini |  |  |
-|  | Manis spp.[^22] (ad eccezione delle specie elencate nell’allegato I) |  |
+|  | Manis spp.[^21] (ad eccezione delle specie elencate nell’Allegato I) |  |
 | Manis crassicaudata Pangolino indiano |  |  |
 | Manis culionensis Pangolino delle Filippine |  |  |
 | Manis gigantea Pangolino gigante |  |  |
@@ -916,6 +922,9 @@ La Convenzione non si applica alle seguenti specie di fauna e flora selvatiche m
 | Bradypodidae |  |  |
 |  | Bradypus pygmaeus |  |
 |  | Bradypus variegates |  |
+| Megalonychidae |  |  |
+|  | Choloepus didactylus |  |
+|  | Choloepus hoffmanni |  |
 | Myrmecophagidae |  |  |
 |  | Myrmecophaga tridactyla |  |
 |  |  | Tamandua mexicana (Guatemala) |
@@ -941,6 +950,7 @@ La Convenzione non si applica alle seguenti specie di fauna e flora selvatiche m
 | Saguinus oedipus |  |  |
 | Saimiri oerstedii |  |  |
 | Cercopithecidae |  |  |
+| Cercocebus chrysogaster |  |  |
 | Cercocebus galeritus |  |  |
 | Cercopithecus diana |  |  |
 | Cercopithecus roloway |  |  |
@@ -974,7 +984,8 @@ La Convenzione non si applica alle seguenti specie di fauna e flora selvatiche m
 | Gorilla gorilla |  |  |
 | Pan spp. |  |  |
 | Pongo abelii |  |  |
-| Pongo pygmaeus Pongo tapanuliensis |  |  |
+| Pongo pygmaeus |  |  |
+| Pongo tapanuliensis |  |  |
 | Hylobatidae |  |  |
 | Hylobatidae spp. |  |  |
 | Indriidae |  |  |
@@ -991,11 +1002,11 @@ La Convenzione non si applica alle seguenti specie di fauna e flora selvatiche m
 | Proboscidea |  |  |
 | Elephantidae |  |  |
 | Elephas maximus |  |  |
-| Loxodonta africana (escluse le popolazioni di Botswana, Namibia, Sudafrica e Zimbabwe) Elefante africano |  |  |
-|  | Loxodonta africana (soltanto le popolazioni di Botswana, <br>Namibia, Sudafrica e Zimbabwe)[^23] Elefante africano |  |
+| Loxodonta africana. (escluse le popolazioni di Botswana, Namibia, Sudafrica e Zimbabwe, elencati nell’Allegato II con l’annotazione A10) Elefante africano |  |  |
+|  | Loxodonta africana. (soltanto le popolazioni di Botswana, <br>Namibia, Sudafrica e Zimbabwe, tutte le altre popolazioni sono elencate nell’Allegato I)[^22] Elefante africano |  |
 | Rodentia |  |  |
 | Chinchillidae |  |  |
-| Chinchilla spp.[^24] |  |  |
+| Chinchilla spp.[^23] |  |  |
 | Cuniculidae |  |  |
 |  |  | Cuniculus paca (Honduras) |
 | Dasyproctidae |  |  |
@@ -1089,6 +1100,8 @@ La Convenzione non si applica alle seguenti specie di fauna e flora selvatiche m
 |  | Berenicornis spp. |  |
 |  | Buceros spp. |  |
 | Buceros bicornis |  |  |
+|  | Bycanistes spp. |  |
+|  | Ceratogymna spp. |  |
 |  | Penelopides spp. |  |
 | Rhinoplax vigil |  |  |
 |  | Rhyticeros spp. |  |
@@ -1097,11 +1110,13 @@ La Convenzione non si applica alle seguenti specie di fauna e flora selvatiche m
 | Musophagidae |  |  |
 |  | Tauraco spp. |  |
 | FALCONIFORMES |  |  |
-|  | FALCONIFORMES (tutte le specie, esclusi il *Caracara lutosa* e la famiglia degli avvoltoi del nuovo mondo) |  |
+|  | FALCONIFORMES (tutte le specie, ad eccezione di quelle elencate nell’Allegato I, del *Caracara lutosa* e della famiglia degli avvoltoi del nuovo mondo Cathartidae) |  |
 | Accipitridae |  |  |
 | Aquila adalberti |  |  |
 | Aquila heliaca |  |  |
 | Chondrohierax wilsonii |  |  |
+| Gyps africanus |  |  |
+| Gyps rueppelli |  |  |
 | Haliaeetus albicilla |  |  |
 | Harpia harpyja |  |  |
 | Pithecophaga jefferyi |  |  |
@@ -1175,14 +1190,14 @@ La Convenzione non si applica alle seguenti specie di fauna e flora selvatiche m
 | Antigone canaensis pulla |  |  |
 | Antigone vipio |  |  |
 | Balearica pavonina |  |  |
-|  | Gruidae spp. (ad eccezione delle specie elencate nell’allegato I) |  |
+|  | Gruidae spp. (ad eccezione delle specie elencate nell’Allegato I) |  |
 | Grus americana |  |  |
 | Grus japonensis |  |  |
 | Grus monacha |  |  |
 | Grus nigricollis |  |  |
 | Leucogeranus leucogeranus |  |  |
 | Otididae |  |  |
-|  | Otididae spp. (ad eccezione delle specie elencate nell’allegato I) |  |
+|  | Otididae spp. (ad eccezione delle specie elencate nell’Allegato I) |  |
 | Ardeotis nigriceps |  |  |
 | Chlamydotis macqueenii |  |  |
 | Chlamydotis undulata |  |  |
@@ -1193,10 +1208,10 @@ La Convenzione non si applica alle seguenti specie di fauna e flora selvatiche m
 | Rhynochetos jubatus |  |  |
 | PASSERIFORMES |  |  |
 | Alaudidae |  |  |
-|  |  | *Alauda arvensis* (Ucraina) Allodola |
-|  |  | *Galerida cristata* (Ucraina) Cappellaccia |
-|  |  | *Lullula arborea*(Ucraina) Tottavilla |
-|  |  | *Malanocorypha calandra*(Ucraina) Calandra |
+|  |  | Alauda arvensis (Ucraina) Allodola |
+|  |  | Galerida cristata (Ucraina) Cappellaccia |
+|  |  | Lullula arborea (Ucraina) Tottavilla |
+|  |  | Malanocorypha calandra (Ucraina) Calandra |
 | Atrichornithidae |  |  |
 | Atrichornis clamosus |  |  |
 | Cotingidae |  |  |
@@ -1212,6 +1227,12 @@ La Convenzione non si applica alle seguenti specie di fauna e flora selvatiche m
 |  |  | Melopyrrha nigra (Cuba) |
 |  | Paroaria capitata |  |
 |  | Paroaria coronata |  |
+|  | Sporophila angolensis |  |
+|  | Sporophila atrirostris |  |
+|  | Sporophila crassirostris |  |
+|  | Sporophila funerea |  |
+| Sporophila maximiliani |  |  |
+|  | Sporophila nuttingi |  |
 |  | Tangara fastuosa | Tiaris canorus (Cuba) |
 | Estrildidae |  |  |
 |  | Amandava formosa |  |
@@ -1273,7 +1294,7 @@ La Convenzione non si applica alle seguenti specie di fauna e flora selvatiche m
 | Pitta kochi |  |  |
 |  | Pitta nympha |  |
 | Pycnonotidae |  |  |
-| Pycnonotus zeylanicus[^25] | [^26] |  |
+| Pycnonotus zeylanicus |  |  |
 | Sturnidae |  |  |
 |  | Gracula religiosa |  |
 | Leucopsar rothschildi |  |  |
@@ -1311,7 +1332,7 @@ La Convenzione non si applica alle seguenti specie di fauna e flora selvatiche m
 | Diomedeidae |  |  |
 |  | Phoebastria albatrus |  |
 | PSITTACIFORMES |  |  |
-|  | PSITTACIFORMES (escluse le specie *Agapornis roseicollis,**Melopsittacus**undulatus, Nymphicus**hollandicus* e *Psittacula krameri*) |  |
+|  | PSITTACIFORMES (escluse le specie *Agapornis roseicollis, Melopsittacus undulatus, Nymphicus hollandicus* e *Psittacula krameri*) |  |
 | Cacatuidae |  |  |
 |  | Cacatua galerita |  |
 | Cacatua goffiniana |  |  |
@@ -1411,18 +1432,18 @@ La Convenzione non si applica alle seguenti specie di fauna e flora selvatiche m
 | Alligatoridae |  |  |
 | Alligator sinesi |  |  |
 | Caiman crocodilus apaporiensis |  |  |
-| Caiman latirostris (esclusa la popolazione dell’Argentina<br>e del Brasile) | Caiman latirostris (popolazione dell’Argentina e del Brasile[^27]) |  |
-| Melanosuchus niger[^28] (esclusa la popolazione di Ecuador e Brasile) |  |  |
+| Caiman latirostris (esclusa la popolazione dell’Argentina<br>e del Brasile) | Caiman latirostris (popolazione dell’Argentina e del Brasile[^24]) |  |
+| Melanosuchus niger[^25] (esclusa la popolazione di Ecuador e Brasile) |  |  |
 | Crocodylidae |  |  |
-| Crocodylus acutus (ad eccezione della popolazione del distretto di gestione integrata delle mangrovie di Bahia de Cispata, Tinajones, La Balsa e zone circostanti, del Dipartimento di Córdoba, Colombia, e della popolazione di Cuba e Messico, che sono incluse nell’allegato II) |  |  |
-|  | Crocodylus acutus (Messico)[^29] |  |
+| Crocodylus acutus (ad eccezione della popolazione del distretto di gestione integrata delle mangrovie di Bahia de Cispata, Tinajones, La Balsa e zone circostanti, del Dipartimento di Córdoba, Colombia, e della popolazione di Cuba e Messico, che sono incluse nell’Allegato II) |  |  |
+|  | Crocodylus acutus (Messico)[^26] |  |
 | Crocodylus cataphractus |  |  |
 | Crocodylus intermedius |  |  |
 | Crocodylus mindorensis |  |  |
-| Crocodylus moreletii (ad eccezione della popolazione del Belize che figura nell’allegato II con quota zero per gli esemplari selvatici scambiati a fini commerciali, e della popolazione del Messico, inclusa nell’allegato II) |  |  |
-| Crocodylus niloticus (ad eccezione delle popolazioni di Botswana, Egitto [soggette a quota zero per gli esemplari selvatici scambiati a fini commerciali], Etiopia, Kenya, Madagascar, Malawi, Mozambico, Namibia, Sudafrica, Uganda, Repubblica unita di Tanzania [soggetta a quota annua di esportazione di non oltre 1600 esemplari selvatici compresi trofei di caccia, oltre agli esemplari allevati], Zambia e Zimbabwe; queste popolazioni sono incluse nell’allegato II) |  |  |
+| Crocodylus moreletii (ad eccezione della popolazione del Belize che figura nell’Allegato II con quota zero per gli esemplari selvatici scambiati a fini commerciali, e della popolazione del Messico, inclusa nell’Allegato II) |  |  |
+| Crocodylus niloticus (ad eccezione delle popolazioni di Botswana, Egitto [soggette a quota zero per gli esemplari selvatici scambiati a fini commerciali], Etiopia, Kenya, Madagascar, Malawi, Mozambico, Namibia, Sudafrica, Uganda, Repubblica unita di Tanzania [soggetta a quota annua di esportazione di non oltre 1600 esemplari selvatici compresi trofei di caccia, oltre agli esemplari allevati], Zambia e Zimbabwe; queste popolazioni sono incluse nell’Allegato II) |  |  |
 | Crocodylus palustris |  |  |
-| Crocodylus porosus (ad eccezione delle popolazioni di Australia, Indonesia, Malaysia [cattura di animali selvatici limitata allo stato di Sarawak; quota zero per gli esemplari selvatici per gli altri stati malesi <br>(Sabah e Malaysia peninsulare); nessuna modifica alla quota zero se non approvata dalle parti della convenzione CITES], Filippine [soltanto la popolazione delle isole di Palawan] e Papua Nuova Guinea, che sono incluse nell’allegato II) | Crocodylus porosus Filippine [vale soltanto per la popolazione delle isole di Palawan[^30]] |  |
+| Crocodylus porosus (ad eccezione delle popolazioni di Australia, Indonesia, Malaysia [cattura di animali selvatici limitata allo stato di Sarawak; quota zero per gli esemplari selvatici per gli altri stati malesi (Sabah e Malaysia peninsulare); nessuna modifica alla quota zero se non approvata dalle parti della convenzione CITES], Filippine [soltanto la popolazione delle isole di Palawan] e Papua Nuova Guinea, che sono incluse nell’Allegato II) | Crocodylus porosus Filippine [vale soltanto per la popolazione delle isole di Palawan[^27]] |  |
 | Crocodylus rhombifer |  |  |
 | Crocodylus siamensis |  |  |
 | Osteolaemus tetraspis |  |  |
@@ -1434,27 +1455,27 @@ La Convenzione non si applica alle seguenti specie di fauna e flora selvatiche m
 | Sphenodon spp. |  |  |
 | Sauria |  |  |
 | Agamidae Agamidi |  |  |
-|  |  | *Calotes ceylonensis*(Sri Lanka) |
-|  |  | *Calotes desilvai* (Sri Lanka) |
-|  |  | *Calotes liocephalus* (Sri Lanka) |
-|  |  | *Calotes liolepis*(Sri Lanka) |
-|  |  | *Calotes nigrilabris*(Sri Lanka) |
-|  |  | *Calotes pethiyagodai*(Sri Lanka) |
-|  |  | *Calotes ceylonensis*(Sri Lanka) |
-|  | Ceratophora aspera[^31] |  |
+|  |  | Calotes ceylonensis (Sri Lanka) |
+|  |  | Calotes desilvai (Sri Lanka) |
+|  |  | Calotes liocephalus (Sri Lanka) |
+|  |  | Calotes liolepis (Sri Lanka) |
+|  |  | Calotes nigrilabris (Sri Lanka) |
+|  |  | Calotes pethiyagodai (Sri Lanka) |
+|  |  | Calotes ceylonensis (Sri Lanka) |
+|  | Ceratophora aspera[^28] |  |
 | Ceratophora erdeleni |  |  |
 | Ceratophora karu |  |  |
-|  | Ceratophora stoddartii[^32] |  |
+|  | Ceratophora stoddartii[^29] |  |
 | Ceratophora tennentii |  |  |
 | Cophotis ceylanica |  |  |
 | Cophotis dumbara |  |  |
 |  |  | Ctenophorus spp. (Australia) |
 |  |  | Intellagama spp. (Australia) |
-|  | Lyriocephalus scutatus[^33]<br>Physignathus cocincinus |  |
+|  | Lyriocephalus scutatus[^30] Physignathus cocincinus |  |
 |  | Saara spp. | Tympanocryptis spp. (Australia) |
 |  | Uromastyx spp. |  |
 | Anguidae Lucertole alligatore |  |  |
-|  | Abronia spp.[^34] (ad eccezione delle specie incluse nell’allegato I) |  |
+|  | Abronia spp.[^31] (ad eccezione delle specie incluse nell’Allegato I) |  |
 | Abronia anzutoi |  |  |
 | Abronia campbelli |  |  |
 | Abronia fimbrata |  |  |
@@ -1462,7 +1483,7 @@ La Convenzione non si applica alle seguenti specie di fauna e flora selvatiche m
 | Abronia meledona |  |  |
 | Chamaeleonidae Camaleonti |  |  |
 |  | Archaius spp. |  |
-|  | Bradypodion spp. (ad eccezione delle specie elencate nell’allegato.I) |  |
+|  | Bradypodion spp. (ad eccezione delle specie elencate nell’Allegato I) |  |
 |  | Brookesia spp. |  |
 | Brookesia perarmata |  |  |
 |  | Calumma spp. |  |
@@ -1475,19 +1496,21 @@ La Convenzione non si applica alle seguenti specie di fauna e flora selvatiche m
 |  | Trioceros spp. |  |
 | Cordylidae |  |  |
 |  | Cordylus spp. |  |
+| Diploglossidae |  |  |
+| Caribicus warreni |  |  |
 | Eublepharidae |  |  |
 |  | Goniurosaurus spp. (escluse le specie indigene del Giappone) |  |
-|  |  | Goniurosaurus kuroiwae[^35] (Giappone) |
-|  |  | Goniurosaurus orientalis[^36] (Giappone) |
-|  |  | Goniurosaurus sengokui[^37] (Giappone) |
-|  |  | Goniurosaurus splendens[^38] (Giappone) |
-|  |  | Goniurosaurus toyamai[^39] (Giappone) |
-|  |  | Goniurosaurus yamashinae[^40] (Giappone) |
+|  |  | Goniurosaurus kuroiwae #18 (Giappone) |
+|  |  | Goniurosaurus orientalis #18 (Giappone) |
+|  |  | Goniurosaurus sengokui #18 (Giappone) |
+|  |  | Goniurosaurus splendens #18 (Giappone) |
+|  |  | Goniurosaurus toyamai #18 (Giappone) |
+|  |  | Goniurosaurus yamashinae #18 (Giappone) |
 | Gekkonidae Gechi |  |  |
-|  |  | *Carphodactylus* spp. (Australia) |
+|  |  | Carphodactylus spp. (Australia) |
 | Cnemaspis psychedelica |  |  |
 |  | Cyrtodactylus jeyporensis |  |
-|  |  | Dactylocnemis spp.(Nuova Zelanda) |
+|  |  | Dactylocnemis spp. (Nuova Zelanda) |
 |  | Gekko gecko |  |
 | Gonatodes daudini |  |  |
 |  |  | Hoplodactylus spp. (Nuova Zelanda) |
@@ -1500,7 +1523,9 @@ La Convenzione non si applica alle seguenti specie di fauna e flora selvatiche m
 |  | Paroedura androyensis |  |
 |  | Paroedura masobe |  |
 |  | Phelsuma spp. Gechi diurni o Felsume |  |
-|  |  | Phyllurus spp. (Australia) |
+|  |  | Phyllurus spp. (Australia) (ad eccezione delle specie di cui all’Allegato II) |
+|  | Phyllurus amnicola |  |
+|  | Phyllurus caudiannulatus |  |
 |  | Rhoptropella spp. |  |
 |  |  | Saltuarius spp. (Australia) |
 |  |  | Sphaerodactylus armasi (Cuba) |
@@ -1528,24 +1553,26 @@ La Convenzione non si applica alle seguenti specie di fauna e flora selvatiche m
 |  | Heloderma spp. |  |
 | Heloderma horridum charlesbogerti |  |  |
 | Iguanidae |  |  |
-|  | Amblyrhynchus cristatus |  |
+| Amblyrhynchus cristatus. |  |  |
 | Brachylophus spp. |  |  |
-|  | Conolophus spp. |  |
+|  | Cachryx spp. |  |
+| Conolophus spp. |  |  |
 |  | Ctenosaura spp. |  |
 | Cyclura spp. |  |  |
 |  | Iguana spp. |  |
-| **Phrynosomatidae** |  |  |
+| Phrynosomatidae |  |  |
 |  | Phrynosoma spp. |  |
 | Sauromalus varius |  |  |
 | Lacertidae |  |  |
+|  |  | Galliotia spp. (Unione europea), (esclusa la G. *simonyi* elencata nell’Allegato I) |
 | Gallotia simonyi |  |  |
 |  | Podarcis lilfordi |  |
 |  | Podarcis pityusensis |  |
-| **Lanthanotidae** |  |  |
-|  | Lanthanotidae spp.[^41] |  |
+| Lanthanotidae |  |  |
+|  | Lanthanotidae spp.[^32] |  |
 | Polychrotidae Anoles |  |  |
 |  |  | Anolis agueroi (Cuba) |
-|  |  | Anolis baracoa (Cuba |
+|  |  | Anolis baracoa (Cuba) |
 |  |  | Anolis barbatus (Cuba) |
 |  |  | Anolis chamaeleonides (Cuba) |
 |  |  | Anolis equestris (Cuba) |
@@ -1591,10 +1618,10 @@ La Convenzione non si applica alle seguenti specie di fauna e flora selvatiche m
 | Casarea dussumieri |  |  |
 | Colubridae |  |  |
 |  |  | Atretium schistosum (India) |
+|  | Boiga westermanni |  |
 |  |  | Cerberus rhynchops (India) |
 |  | Clelia clelia |  |
 |  | Cyclagras gigas |  |
-|  | Elachistodon westermanni |  |
 |  | Ptyas mucosus |  |
 |  |  | Xenochrophis piscator (India) |
 | Elapidae |  |  |
@@ -1622,6 +1649,8 @@ La Convenzione non si applica alle seguenti specie di fauna e flora selvatiche m
 |  | Tropidophiidae spp. |  |
 | Viperidae |  |  |
 |  | Atheris desaixi |  |
+| Bitis harenna |  |  |
+| Bitis parviocula |  |  |
 |  | Bitis worthingtoni |  |
 |  |  | Crotalus durissus (Honduras) |
 |  |  | Daboia russelii (India) |
@@ -1634,7 +1663,7 @@ La Convenzione non si applica alle seguenti specie di fauna e flora selvatiche m
 | Carettochelyidae |  |  |
 |  | Carettochelys insculpta |  |
 | Chelidae |  |  |
-|  | Chelodina mccordi[^42] |  |
+|  | Chelodina mccordi[^33] |  |
 |  | Chelus fimbriata |  |
 |  | Chelus orinocensis |  |
 | Pseudemydura umbrina |  |  |
@@ -1653,7 +1682,7 @@ La Convenzione non si applica alle seguenti specie di fauna e flora selvatiche m
 |  | Emydoidea blandingii Tartaruga di Blanding |  |
 |  | Glyptemys insculpta |  |
 | Glyptemys muhlenbergii |  |  |
-|  |  | Graptemys spp. [USA (ad eccezione delle specie elencate nell’allegato II)] |
+|  |  | Graptemys spp. (USA) (ad eccezione delle specie elencate nell’Allegato II) |
 |  | Graptemys barbouri |  |
 |  | Graptemys ernesti |  |
 |  | Graptemys gibbonsi |  |
@@ -1665,11 +1694,11 @@ La Convenzione non si applica alle seguenti specie di fauna e flora selvatiche m
 | Geoemydidae |  |  |
 | Batagur affinis |  |  |
 | Batagur baska Tartaruga fluviale indiana |  |  |
-|  | Batagur borneoensis[^43] |  |
+|  | Batagur borneoensis[^34] |  |
 |  | Batagur dhongoka |  |
 | Batagur kachuga |  |  |
-|  | Batagur trivittata[^44] |  |
-|  | Cuora spp.[^45] (ad eccezione delle specie elencate nell’allegato I) Tartarughe scatole asiatiche |  |
+|  | Batagur trivittata[^35] |  |
+|  | Cuora spp.[^36] (ad eccezione delle specie elencate nell’Allegato I) Tartarughe scatole asiatiche |  |
 | Cuora bourreti |  |  |
 | Cuora galbinifrons |  |  |
 | Cuora picturata |  |  |
@@ -1678,8 +1707,8 @@ La Convenzione non si applica alle seguenti specie di fauna e flora selvatiche m
 |  | Geoemyda japonica |  |
 |  | Geoemyda spengleri Tartaruga foglia a petto nero |  |
 |  | Hardella thurjii Tartaruga di fiume incoronata |  |
-|  | Heosemys annandalii[^46] |  |
-|  | Heosemys depressa[^47] |  |
+|  | Heosemys annandalii[^37] |  |
+|  | Heosemys depressa[^38] |  |
 |  | Heosemys grandis Tartaruga palustre asiatica gigante |  |
 |  | Heosemys spinosa Tartaruga spinosa |  |
 |  | Leucocephalon yuwonoi |  |
@@ -1687,12 +1716,9 @@ La Convenzione non si applica alle seguenti specie di fauna e flora selvatiche m
 |  | Malayemys macrocephala |  |
 |  | Malaemys subtrijuga |  |
 | Mauremys annamensis |  |  |
-|  |  | Mauremys iversoni (Cina) |
 |  | Mauremys japonica Testuggine del Giappone |  |
-|  |  | Mauremys megalocephala (Cina) Testuggine palustre cinese a capo grosso |
 |  | Mauremys mutica Testuggine palustre asiatica gialla |  |
 |  | Mauremys nigricans |  |
-|  |  | Mauremys pritchardi (Cina) |
 |  |  | Mauremys reevesii (Cina) |
 |  |  | Mauremys sinensis (Cina) |
 | Melanochelys tricarinata |  |  |
@@ -1700,21 +1726,18 @@ La Convenzione non si applica alle seguenti specie di fauna e flora selvatiche m
 | Morenia ocellata |  |  |
 |  | Morenia petersi |  |
 |  | Notochelys platynota |  |
-|  |  | Ocadia glyphistoma (Cina) |
-|  |  | Ocadia philippeni (Cina) |
-|  | Orlitia borneensis[^48] |  |
+|  | Orlitia borneensis[^39] |  |
 |  | Pangshura spp. |  |
 | Pangshura tecta Tartaruga a tetto dell’India |  |  |
 |  | Rhinoclemmys spp. Tartarughe terrestri americane |  |
 |  | Sacalia bealei |  |
-|  |  | Sacalia pseudocellata (Cina) |
 |  | Sacalia quadriocellata |  |
 |  | Siebenrockiella crassicollis |  |
 |  | Siebenrockiella leytensis |  |
 |  | Vijayachelys silvatica |  |
-| **Kinosternidae** |  |  |
+| Kinosternidae |  |  |
 |  | Claudius angustatus Tartaruga del fango |  |
-|  | Kinosternon spp. (ad eccezione delle specie elencate nell’allegato I) |  |
+|  | Kinosternon spp. (ad eccezione delle specie elencate nell’Allegato I) |  |
 | Kinosternon cora |  |  |
 | Kinosternon vogti |  |  |
 |  | Staurotypus salvinii |  |
@@ -1727,13 +1750,14 @@ La Convenzione non si applica alle seguenti specie di fauna e flora selvatiche m
 |  | Peltocephalus dumerilianus |  |
 |  | Podocnemis spp. |  |
 | Testudinidae Testuggini |  |  |
-|  | Testudinidae spp.[^49] |  |
+|  | Testudinidae spp.[^40] |  |
 | Astrochelys radiata |  |  |
 | Astrochelys yniphora |  |  |
 | Chelonoidis nigra |  |  |
 | Geochelone elegans |  |  |
 | Geochelone platynota Testuggine stellata del Myanmar |  |  |
 | Gopherus flavomarginatus |  |  |
+| Kinixys homeana |  |  |
 | Malacochersus tornieri |  |  |
 | Psammobates geometricus |  |  |
 | Pyxis arachnoides |  |  |
@@ -1741,7 +1765,7 @@ La Convenzione non si applica alle seguenti specie di fauna e flora selvatiche m
 | Testudo kleinmanni |  |  |
 | Trionychidae |  |  |
 |  | Amyda cartilaginea Tartaruga dal guscio molle asiatica |  |
-|  | Apalone spp. (ad eccezione delle sottospecie elencate nell’allegato I) Tartarughe dal guscio molle |  |
+|  | Apalone spp. (ad eccezione delle sottospecie elencate nell’Allegato I) Tartarughe dal guscio molle |  |
 | Apalone spinifera atra Tartaruga dal guscio molle nera |  |  |
 |  | Chitra spp. |  |
 | Chitra chitra |  |  |
@@ -1785,7 +1809,7 @@ La Convenzione non si applica alle seguenti specie di fauna e flora selvatiche m
 | Sclerophrys superciliaris |  |  |
 | Calyptocephalellidae |  |  |
 |  |  | Calyptocephalella gayi (Cile) |
-| **Centrolenidae** | Centrolenidae spp. |  |
+| Centrolenidae | Centrolenidae spp. |  |
 | Dendrobatidae |  |  |
 |  | Adelphobates spp. |  |
 |  | Ameerega spp. |  |
@@ -1804,7 +1828,7 @@ La Convenzione non si applica alle seguenti specie di fauna e flora selvatiche m
 |  | Euphlyctis hexadactylus |  |
 |  | Hoplobatrachus tigerinus |  |
 | Hylidae |  |  |
-|  | Agalychnis spp.[^50] |  |
+|  | Agalychnis spp.[^41] |  |
 | Mantellidae |  |  |
 |  | Mantella spp. |  |
 | Microhylidae |  |  |
@@ -1816,7 +1840,12 @@ La Convenzione non si applica alle seguenti specie di fauna e flora selvatiche m
 |  | Scaphiophryne marmorat |  |
 |  | Scaphiophryne spinosa |  |
 | Myobatrachidae |  |  |
-|  | Rheobatrachus spp. (esclusi il *Rheobatrachus silus* e il *Rheobatrachus vitellinus*) |  |
+|  | Rheobatrachus spp. (esclusi il *Rheobatrachus* silus e il *Rheobatrachus vitellinus*) |  |
+| Ranidae |  |  |
+|  | Pelophylax epeiroticus[^42] |  |
+|  | Pelophylax lessonae[^43] |  |
+|  | Pelophylax ridibundus[^44] |  |
+|  | Pelophylax shqipericus[^45] |  |
 | Telmatobiidae |  |  |
 | Telmatobius culeus |  |  |
 | CAUDATA |  |  |
@@ -1829,24 +1858,28 @@ La Convenzione non si applica alle seguenti specie di fauna e flora selvatiche m
 | Hynobiidae Salamandre asiatiche |  |  |
 |  |  | Hynobius amjiensis (Cina) |
 | Salamandridae |  |  |
-|  |  | Echinotriton andersoni[^51] (Giappone) |
+|  |  | Echinotriton andersoni #18 (Giappone) |
 |  | Echinotriton chinhaiensis |  |
 |  | Echinotriton maxiquadratus |  |
-|  | Laotriton laoensis[^52] |  |
+|  | Laotriton laoensis[^46] |  |
 | Neurergus kaiseri |  |  |
 |  | Paramesotriton spp. |  |
 |  |  | Salamandra algira (Algeria) |
 |  | Tylototriton spp. |  |
 | Elasmobranchii Squali e razze |  |  |
 | CARCHARHINIFORMES |  |  |
-| Carcharhinidae Squali requiem | *Carcharhinidae*spp.[^53] |  |
-|  | Carcharhinus falciformis[^54] Squalo setoso |  |
-|  | Carcharhinus longimanus[^55] Squalo longimanus |  |
+| Carcharhinidae |  |  |
+|  | Carcharhinidae spp. |  |
+|  | Carcharhinus falciformis Squalo setoso |  |
+| Carcharhinus longimanus Squalo longimanus |  |  |
 | Sphyrnidae Squali martello |  |  |
-|  | *Sphyrnidae*spp. |  |
+|  | Sphyrnidae spp. |  |
+| Triakidae |  |  |
+|  | Galeorhinus galeus[^47] |  |
+|  | Mustelus spp.[^48] |  |
 | LAMNIFORMES |  |  |
 | Alopiidae Squali lamniformi |  |  |
-|  | *Alopias*spp. Squali lamniformi |  |
+|  | Alopias spp. Squali lamniformi |  |
 | Cetorhinidae |  |  |
 |  | Cetorhinus maximus |  |
 | Lamnidae Squali bianchi |  |  |
@@ -1856,11 +1889,11 @@ La Convenzione non si applica alle seguenti specie di fauna e flora selvatiche m
 |  | Isurus paucus Mako pinna lunga |  |
 |  | Lamna nasus Smeriglio |  |
 | MYLIOBATIFORMES |  |  |
-| Myliobatidae |  |  |
+| Mobulidae spp. |  |  |
 |  | Mobula spp. |  |
 | Potamotrygonidae |  |  |
 |  |  | Paratrygon aiereba (Colombia) |
-|  |  | Potamotrygon spp. (Brasile, ad eccezione delle specie elencate nell’allegato II) |
+|  |  | Potamotrygon spp. (Brasile, ad eccezione <br>delle specie elencate nell’Allegato II) |
 |  | Potamotrygon albimaculata |  |
 |  |  | Potamotrygon constellata (Colombia) |
 |  | Potamotrygon henlei |  |
@@ -1877,20 +1910,20 @@ La Convenzione non si applica alle seguenti specie di fauna e flora selvatiche m
 |  |  | Potamotrygon yepezi (Colombia) |
 | ORECTOLOBIFORMES |  |  |
 | Rhincodontidae Squali balena |  |  |
-|  | Rhincodon typus Squalo balena |  |
-| PRISTIFORMES Pesci sega |  |  |
-| Pristidae spp. |  |  |
+| Rhincodon typus Squalo balena |  |  |
 | RHINOPRISTIFORMES |  |  |
 | Glaucostegidae |  |  |
-|  | Glaucostegus spp. |  |
+|  | Glaucostegus spp.[^49]<sup>,</sup>[^50] |  |
+| Pristidae spp. |  |  |
 | Rhinidae Pesci violino |  |  |
-|  | Rhinidae spp. |  |
-| **Rhinobatidae** Pesci chitarra |  |  |
+|  | Rhinidae spp. [^51]<sup>,</sup>[^52] |  |
+| Rhinobatidae Pesci chitarra |  |  |
 |  | Rhinobatidae spp. |  |
-| Rajiformes |  |  |
 | Actinopterygii |  |  |
+| SQUALIFORMES |  |  |
+|  | Centrophoridae spp.[^53] |  |
 | ACIPENSERIFORMES |  |  |
-|  | ACIPENSERIFORMES (escluse le specie elencate nell’allegato I) |  |
+|  | ACIPENSERIFORMES (escluse le specie elencate nell’Allegato I) |  |
 | Acipenseridae |  |  |
 | Acipenser brevirostrum |  |  |
 | Acipenser sturio |  |  |
@@ -1908,7 +1941,8 @@ La Convenzione non si applica alle seguenti specie di fauna e flora selvatiche m
 |  | Arapaima gigas Arapaima, Piracucù |  |
 | Osteoglossidae |  |  |
 | Scleropages aureus |  |  |
-| Scleropages formosus (comprende la nuova specie descritta di recente *Scleropages inscriptus*) Scleropage asiatico |  |  |
+| Scleropages formosus (comprende la nuova specie descritta di recente |  |  |
+| Scleropages inscriptus) Scleropage asiatico |  |  |
 | Scleropages legendrei |  |  |
 | Scleropages macrocephalus |  |  |
 | PERCIFORMES |  |  |
@@ -1921,7 +1955,7 @@ La Convenzione non si applica alle seguenti specie di fauna e flora selvatiche m
 | Totoaba macdonaldi |  |  |
 | SILURIFORMES |  |  |
 | Loricariidae |  |  |
-|  | Hypancistrus zebra[^56] Pesce gatto zebra |  |
+|  | Hypancistrus zebra[^54] Pesce gatto zebra |  |
 | Pangasiidae |  |  |
 | Pangasianodon gigas |  |  |
 | SYNGNATHIFORMES |  |  |
@@ -1939,11 +1973,12 @@ La Convenzione non si applica alle seguenti specie di fauna e flora selvatiche m
 | ASPIDOCHIROTIDA |  |  |
 | Holothuriidae |  |  |
 |  | Holothuria (Microthele) fuscogilva |  |
+|  | Holothuria (Microthele) lessoni[^55] |  |
 |  | Holothuria (Microthele) nobilis |  |
 |  | Holothuria (Microthele) whitmaei |  |
 | Stichopodidae |  |  |
 |  |  | Isostichopus fuscus (Ecuador) |
-|  | Thelenota spp.[^57] |  |
+|  | Thelenota spp. |  |
 | Arthropoda |  |  |
 | Arachnida |  |  |
 | ARANEAE |  |  |
@@ -1951,6 +1986,7 @@ La Convenzione non si applica alle seguenti specie di fauna e flora selvatiche m
 |  | Aphonopelma pallidum |  |
 |  | Brachypelma spp. |  |
 |  |  | Caribena versicolor (UE) |
+|  | Grammostola rosea |  |
 |  | Poecilotheria spp. |  |
 |  | Sericopelma angustum |  |
 |  | Sericopelma embrithes |  |
@@ -2039,7 +2075,6 @@ La Convenzione non si applica alle seguenti specie di fauna e flora selvatiche m
 | Gastropoda |  |  |
 | Cepolidae |  |  |
 | Polymita spp. |  |  |
-| Archaeogastropoda |  |  |
 | MESOGASTROPODA |  |  |
 | Strombidae |  |  |
 |  | Strombus gigas |  |
@@ -2054,327 +2089,25 @@ La Convenzione non si applica alle seguenti specie di fauna e flora selvatiche m
 |  | ANTIPATHARIA spp. |  |
 | GORGONACEAE |  |  |
 | Corallidae |  |  |
-|  |  | Corallium elatius (Cina) |
 |  |  | Corallium japonicum (Cina) |
-|  |  | Corallium konjoi (Cina) |
-|  |  | Corallium secundum (Cina) |
+|  |  | Pleurocorallium elatius (Cina) |
+|  |  | Pleurocorallium konjoi (Cina) |
+|  |  | Pleurocorallium secundum (Cina) |
 | HELIOPORACEAE |  |  |
 | Helioporidae |  |  |
-|  | Helioporidae spp.[^58] |  |
+|  | Helioporidae spp.[^56] |  |
 | SCLERACTINIA |  |  |
-|  | SCLERACTINIA spp.[^59] |  |
+|  | SCLERACTINIA spp.[^57] |  |
 | STOLONIFERA |  |  |
 | Tubiporidae |  |  |
-|  | Tubiporidae spp.[^60] |  |
+|  | Tubiporidae spp.[^58] |  |
 | Hydrozoa |  |  |
 | MILLEPORINA |  |  |
 | Milleporidae |  |  |
-|  | Milleporidae spp.[^61] |  |
+|  | Milleporidae spp.[^59] |  |
 | STYLASTERINA |  |  |
 | Stylasteridae |  |  |
-|  | Stylasteridae spp.[^62] |  |
-| Flora (Piante) |  |  |
-| Agavaceae |  |  |
-| Agave parviflora |  |  |
-|  | Agave victoriae‑reginae #4 |  |
-|  | Nolina interrata (incluse tutte le parti e i prodotti, <br>e in particolare i semi) |  |
-|  | Yucca queretaroensis |  |
-| **Aizoaceae** |  |  |
-|  |  | Conophytum spp. (Sudafrica) |
-|  |  | Mestokleama tuberosum (Sudafrica) |
-| Amaryllidaceae |  |  |
-|  | Galanthus spp. #4 |  |
-|  | Sternbergia spp. #4 |  |
-| Anacardiaceae |  |  |
-|  | Operculicarya decaryi |  |
-|  | Operculicarya hyphaenoides |  |
-|  | Operculicarya pachypus |  |
-| Apocynaceae |  |  |
-|  | Hoodia spp. #9 |  |
-|  | Pachypodium spp. #4 |  |
-| Pachypodium ambongense |  |  |
-| Pachypodium baronii (comprende la var. windsorii) |  |  |
-| Pachypodium decaryi |  |  |
-|  |  | Raphionacme zeyheri spp. (Sudafrica) |
-|  | Rauvolfia serpentina #2 |  |
-| Araliaceae |  |  |
-|  | Panax ginseng #3 (soltanto la popolazione della Russia) |  |
-|  | Panax quinquefolius #3 |  |
-| Araucariaceae |  |  |
-| Araucaria araucana |  |  |
-| Asparagaceae |  |  |
-|  | Beaucarnea spp. Piede d’elefante |  |
-| Berberidaceae |  |  |
-|  | Podophyllum hexandrum #2 |  |
-| **Bignoniaceae** |  |  |
-|  | Handroanthus spp.[^63] #17 |  |
-|  | Roseodendron spp.[^64] #17 |  |
-|  | Tabebuia spp.[^65] #17 |  |
-| Bromeliaceae |  |  |
-|  | Tillandsia harrisii #4 |  |
-|  | Tillandsia kammii #4 |  |
-|  | Tillandsia xerographica #4 |  |
-| Cactaceae |  |  |
-|  | Cactaceae spp.[^66] #4, esclusi Pereskia spp., <br>Pereskiopsis spp. e Quiabentia spp., compresi, tra gli altri, Peyote (Lophophora williamsii), San Pedro (Echinopsis pachanoi), regina della notte (Selenicereus grandiflorus), fico d’India o nopal (Opuntia spp.), Pitaya (Hylocereus spp., Selenicereus spp.), «palos de agua», «rainsticks» o «bastoni della pioggia» (Corryocactus spp., Echinopsis spp., Eulychnia spp.) |  |
-| Ariocarpus spp. |  |  |
-| Astrophytum asterias |  |  |
-| Aztekium ritteri |  |  |
-| Coryphantha werdermannii |  |  |
-| Discocactus spp. |  |  |
-| Discocactus horstii |  |  |
-| Echinocereus ferreiranus ssp. Lindsayorum |  |  |
-| Echinocereus schmollii |  |  |
-| Escobaria minima |  |  |
-| Escobaria sneedii |  |  |
-| Mammillaria pectinifera <br>(incluso ssp. Solisioides) |  |  |
-| Melocactus conoideus |  |  |
-| Melocactus deinacanthus |  |  |
-| Melocactus glaucescens |  |  |
-| Melocactus paucispinus |  |  |
-| Obregonia denegrii |  |  |
-| Pachycereus militaris |  |  |
-| Pediocactus bradyi |  |  |
-| Pediocactus knowltonii |  |  |
-| Pediocactus paradinei |  |  |
-| Pediocactus peeblesianus |  |  |
-| Pediocactus sileri |  |  |
-| Pelecyphora spp. |  |  |
-| Sclerocactus blainei |  |  |
-| Sclerocactus brevihamatus ssp. tobuschii |  |  |
-| Sclerocactus brevispinus |  |  |
-| Sclerocactus cloverae |  |  |
-| Sclerocactus erectocentrus |  |  |
-| Sclerocactus glaucus |  |  |
-| Sclerocactus mariposensis |  |  |
-| Sclerocactus mesae‑verdae |  |  |
-| Sclerocactus nyensis |  |  |
-| Sclerocactus papyracanthus |  |  |
-| Sclerocactus pubispinus |  |  |
-| Sclerocactus sileri |  |  |
-| Sclerocactus wetlandicus |  |  |
-| Sclerocactus wrightiae |  |  |
-| Strombocactus spp. |  |  |
-| Turbinicarpus spp. |  |  |
-| Uebelmannia spp. |  |  |
-| Caryocaraceae |  |  |
-|  | Caryocar costaricense #4 |  |
-| Compositae (Asteraceae) |  |  |
-|  |  | *Crassothonna cacalioides*(Sudafrica) |
-|  |  | *Crassothonna clavifolia*(Sudafrica) |
-|  |  | *Othonna armiana*(Sudafrica)*)* |
-|  |  | *Othonna euphorbioides*(Sudafrica) |
-|  |  | *Othonna retrorsa*(Sudafrica) |
-| Saussurea costus <br>(nota anche come S. lappa, Aucklandia lappa <br>o A. costus) Lappa Bardena |  |  |
-| **Crassulaceae** |  |  |
-|  | Rhodiola spp. #2 Rodiola rosea |  |
-|  |  | Tylecodon bodleyae (Sudafrica) |
-|  |  | Tylecodon nolteei (Sudafrica) |
-|  |  | Tylecodon reticulatus (Sudafrica) |
-| Cucurbitaceae |  |  |
-|  | Zygosicyos pubescens |  |
-|  | Zygosicyos tripartitus |  |
-| Cupressaceae |  |  |
-| Fitzroya cupressoides |  |  |
-| Pilgerodendron uviferum |  |  |
-|  | Widdringtonia whytei |  |
-| Cyatheaceae |  |  |
-|  | Cyathea spp. #4 |  |
-| Cycadaceae |  |  |
-|  | Cycadaceae spp. #4 |  |
-| Cycas beddomei |  |  |
-| Dicksoniaceae |  |  |
-|  | Cibotium barometz #4 |  |
-|  | Dicksonia spp. #4 (popolazioni d’America) |  |
-| Didiereaceae |  |  |
-|  | Didieraceaespp. #4 |  |
-| Dioscoreaceae |  |  |
-|  | Dioscorea deltoidea #4 |  |
-| Droseraceae |  |  |
-|  | Dionaea muscipula #4 |  |
-| Ebenaceae Ebani |  |  |
-|  | Diospyros spp #5 (Popolazioni del Madagascar) |  |
-| Euphorbiaceae |  |  |
-|  | Euphorbia spp.[^67] #4 (soltanto le specie succulente che figuravano nell’edizione aggiornata di «The CITES Checklist of Succulent Euphorbia Taxa»); comprende, tra le altre, *E. antisyphilitica* |  |
-| Euphorbia ambovombensis |  |  |
-| Euphorbia capsaintemariensis |  |  |
-| Euphorbia cremersii (comprende la forma *viridifolia* e la var. *rakotozafyi*) |  |  |
-| Euphorbia cylindrifolia (comprende la ssp. *tuberifera*) |  |  |
-| Euphorbia decaryi (comprende le vars. *ampanihyensis, robinsonii* e *spirosticha*) |  |  |
-| Euphorbia francoisii |  |  |
-| Euphorbia moratii (comprende le vars. *antsingiensis, bemarahensis* e *multiflora*) |  |  |
-| Euphorbia parvicyathophora |  |  |
-| Euphorbia quartziticola |  |  |
-| Euphorbia tulearensis |  |  |
-| Fagaceae Faggi, Querce |  |  |
-|  |  | Quercus mongolica #5 (Federazione russa) |
-| Fouquieriaceae |  |  |
-|  | Fouquieria columnaris #4 |  |
-| Fouquieria fascicolata |  |  |
-| Fouquieria purpusii |  |  |
-| **Geraniaceae** |  |  |
-|  |  | Monsonia herrei (Sudafrica) |
-|  |  | Monsonia multifida (Sudafrica) |
-|  |  | Monsonia patersonii (Sudafrica) |
-|  |  | Pelargonium crassicaule (Sudafrica) |
-|  |  | Pelargonium triste (Sudafrica) |
-| Gnetaceae |  |  |
-|  |  | Gnetum montanum #1 (Nepal) |
-| Juglandaceae |  |  |
-|  | Oreomunnea pterocarpa #4 |  |
-| Lauraceae |  |  |
-|  | Aniba rosaeodora #12 |  |
-| Leguminosae (Fabaceae) Leguminose |  |  |
-|  | *Afzelia*spp. #17<br>(riguarda soltanto le popolazioni africane)<br>Mogano africano |  |
-|  | Dalbergia spp. #15 (ad eccezione delle specie incluse nell’allegato I) |  |
-| Dalbergia nigra Palissandro brasiliano |  |  |
-|  |  | Dipteryx panamensis[^68] (Costa Rica, Nicaragua) Almendro |
-|  | Dipteryx spp.[^69] #17 |  |
-|  | Guibourtia demeusei #15 |  |
-|  | Guibourtia pellegriniana #15 |  |
-|  | Guibourtia tessmanii #15 |  |
-|  | Paubrasilia echinata #10 |  |
-|  | Pericopsis elata #17 |  |
-|  | Platymiscium parviflorum #4 |  |
-|  | Pterocarpus santalinus #7 |  |
-|  | Pterocarpus spp. #17 (riguarda soltanto le popolazioni africane) |  |
-|  | Senna meridionalis |  |
-| Liliaceae (Aloaceae) |  |  |
-|  | Aloe spp. #4 (esclusa *Aloe vera,* chiamata anche *Aloe**barbadensis* e prodotti finiti di*Aloe ferox –*Aloe del Capo che sono imballati e pronti a essere spediti per la vendita al dettaglio) |  |
-| Aloe albida |  |  |
-| Aloe albiflora |  |  |
-| Aloe alfredii |  |  |
-| Aloe bakeri |  |  |
-| Aloe bellatula |  |  |
-| Aloe calcairophila |  |  |
-| Aloe compressa (comprende le vars. *paucituberculata, rugosquamosa* e *schistophila*) |  |  |
-| Aloe delphinensis |  |  |
-| Aloe descoingsii |  |  |
-| Aloe fragilis |  |  |
-| Aloe haworthioides (comprende la var. *aurantiaca*) |  |  |
-| Aloe helenae |  |  |
-| Aloe laeta (comprende la var. *maniaensis*) |  |  |
-| Aloe parallelifolia |  |  |
-| Aloe parvula |  |  |
-| Aloe pillansii |  |  |
-| Aloe polyphylla |  |  |
-| Aloe rauhii |  |  |
-| Aloe suzannae |  |  |
-| Aloe versicolor |  |  |
-| Aloe vossii |  |  |
-| Magnoliaceae |  |  |
-|  |  | Magnolia liliifera var. obovata #1 (Nepal) |
-| Malvaceae |  |  |
-|  | Adansonia granididieri #16 Baobab |  |
-| Meliaceae Mogani, Cedri |  |  |
-|  | Cedrela spp. #6 [soltanto le popolazioni neotropicali <br>(America centrale e meridionale)] |  |
-|  | Khaya spp. #17 (riguarda soltanto le popolazioni africane)<br>Mogano africano |  |
-|  | Swietenia humilis #4 |  |
-|  | Swietenia macrophylla #6 [soltanto le popolazioni neotropicali <br>(America centrale e meridionale)] |  |
-|  | Swietenia mahagoni #5 |  |
-| Nepenthaceae |  |  |
-|  | Nepenthes spp. #4 |  |
-| Nepenthes khasiana |  |  |
-| Nepenthes rajah |  |  |
-| Oleaceae Olivi, Frassini |  |  |
-|  |  | Fraxinus mandshurica #5 (Federazione russa) |
-| Orchidaceae Orchidee |  |  |
-|  | Orchidaceae spp.[^70] #4 comprende, tra le altre, il salep |  |
-| Aerangis ellisii[^71] |  |  |
-| Cattleya jongheana[^72] |  |  |
-| Cattleya lobata[^73] |  |  |
-| Dendrobium cruentum[^74] |  |  |
-| Mexipedium xerophyticum[^75] |  |  |
-| Paphiopedilum spp.[^76] |  |  |
-| Peristeria elata[^77] |  |  |
-| Phragmipedium spp.[^78] |  |  |
-| Renanthera imschootiana[^79] |  |  |
-| Orobanchaceae |  |  |
-|  | Cistanche deserticola #4 |  |
-| Palmae (Arecaceae) Palme |  |  |
-|  | Beccariophoenix madagascariensis #4 |  |
-|  | Dypsis decasyi #4 |  |
-| Dypsis decipiens |  |  |
-|  | Lemurophoenix halleuxii |  |
-|  |  | Lodoicea maldivica #13 (Seychelles) Cocco di mare (noce delle Seychelles) |
-|  | Marojejya darianii |  |
-|  | Ravenea louvelii |  |
-|  | Ravenea rivularis |  |
-|  | Satranala decussilvae |  |
-|  | Voanioala gerardii |  |
-| Papaveraceae |  |  |
-|  |  | Meconopsis regia #1 (Nepal) |
-| Passifloraceae |  |  |
-|  | Adenia firingalavensis |  |
-|  | Adenia olaboensis |  |
-|  |  | Adenia spinosa (Sudafrica) |
-|  | Adenia subsessilifolia |  |
-| **Pedaliaceae** Familia delle pedaliacee |  |  |
-|  | Uncarina grandidieri |  |
-|  | Uncarina stellulifera |  |
-| Pinaceae |  |  |
-| Abies guatemalensis |  |  |
-|  |  | Pinus koraiensis #5 (Russia) |
-| Podocarpaceae |  |  |
-|  |  | Podocarpus neriifolius #1 (Nepal) |
-| Podocarpus parlatorei |  |  |
-| Portulacaceae |  |  |
-|  | Anacampseros spp. #4 |  |
-|  | Avonia spp. #4 |  |
-|  | Lewisia serrata #4 |  |
-|  |  | Portulacaria pygmaea (Sudafrica) |
-| Primulaceae |  |  |
-|  | Cyclamen[^80] spp. #4 |  |
-| Ranunculaceae |  |  |
-|  | Adonis vernalis #2 |  |
-|  | Hydrastis canadensis #8 |  |
-| Rosaceae |  |  |
-|  | Prunus africana #4 |  |
-| Rubiaceae |  |  |
-| Balmea stormiae |  |  |
-| Santalaceae |  |  |
-|  | Osyris lanceolata #2 (Popolazioni di Burundi, Etiopia, Kenya, Ruanda, Uganda e Repubblica Unita della Tanzania) |  |
-| Sarraceniaceae |  |  |
-|  | Sarracenia spp. #4 (ad eccezione delle specie elencate nell’allegato I) |  |
-| Sarracenia oreophila |  |  |
-| Sarracenia rubra ssp. alabamensis |  |  |
-| Sarracenia rubra ssp. jonesii |  |  |
-| Scrophulariaceae |  |  |
-|  | Picrorhiza kurrooa #2 (eccetto Picrorhiza scrophulariiflora) |  |
-| Stangeriaceae |  |  |
-|  | Bowenia spp. #4 |  |
-| Stangeria eriopus |  |  |
-| Taxaceae |  |  |
-|  | Taxus chinensis comprese le sottospecie #2 |  |
-|  | Taxus cuspidata comprese le sottospecie[^81] #2 |  |
-|  | Taxus fuana comprese le sottospecie #2 |  |
-|  | Taxus sumatrana comprese le sottospecie #2 |  |
-|  | Taxus wallichiana #2 |  |
-| Thymelaeaceae (Aquilariaceae) |  |  |
-|  | Aquilaria spp. #14 Legno di agar |  |
-|  | Gonystylus spp. #4 Ramino |  |
-|  | Gyrinops spp. #14 Legno di agar |  |
-| Trochodendraceae |  |  |
-|  |  | Tetracentron sinense #1 (Nepal) |
-| Valerianaceae |  |  |
-|  | Nardostachys grandiflora #2 |  |
-| Vitaceae |  |  |
-|  | Cyphostemma elephantopus |  |
-|  | Cyphostemma laza |  |
-|  | Cyphostemma montagnacii |  |
-| Welwitschiaceae |  |  |
-|  | Welwitschia mirabilis #4 |  |
-| Zamiaceae |  |  |
-|  | Zamiaceae spp.#4 (ad eccezione delle specie elencate nell’allegato I) |  |
-| Ceratozamia spp. |  |  |
-| Encephalartos spp. |  |  |
-| Microcycas calocoma |  |  |
-| Zamia restrepoi |  |  |
-| Zingiberaceae |  |  |
-|  | Hedychium philippinense #4 |  |
-|  | Siphonochilus aethiopicus (popolazioni del Mozambico, Sudafrica, <br>Swaziland [Eswatini] e Zimbabwe) |  |
-| Zygophyllaceae |  |  |
-|  | *Bulnesia sarmientoi*#11 Palo Santo, Lignum vitae del Paraguay, guaiaco |  |
-|  | Guaiacum spp. #2 |  |
+|  | Stylasteridae spp.[^60] |  |
 
 Allegato IV
 
@@ -2392,10 +2125,8 @@ che dichiara di conoscere i disposti della Convenzione, per l’esportazione di:
 
 (esemplare(i), o parte(i) o prodotti(i) di esemplare(i)*
 
-| di una specie iscritta nello | Allegato I:** |
+| di una specie iscritta nello | Allegato I:** Allegato II:** Allegato III della Convenzione come precisato qui sotto:** |
 |---|---|
-|  | Allegato II:** |
-|  | Allegato III della Convenzione come precisato qui sotto:** |
 
 (allevato in cattività o coltivato in: ……………………………………………………………….)**
 
@@ -2416,9 +2147,8 @@ Questo(i) esemplare(i) è (sono) spedito(i) a: ……………………………
 |---|---|---|
 |  |  | (bollo e firma dell’organo di gestione che rilascia il permesso) |
 
-* Indicare il tipo di prodotto.
-
-** Cancellare quanto non fa al caso.
+| * Indicare il tipo di prodotto.** Cancellare quanto non fa al caso. |
+|---|
 
 Descrizione(i) dell’(degli) esemplare(i) o parte(i) o prodotto(i) dell’(degli) esemplare(i), incluso ogni marchio apposto:
 
@@ -2436,10 +2166,8 @@ Parti o prodotti
 
 Timbri dell’autorità d’ispezione:
 
-| a) all’esportazione | b) all’importazione* |
+| a) all’esportazione | b) all’importazione[^61] |
 |---|---|
-
-* Questo timbro rende inutilizzabili, per ogni ulteriore scopo commerciale, il presente <br>permesso, che va consegnato all’organo di gestione.
 
 Campo d’applicazione della Convenzione 16 ottobre 2024
 
@@ -2801,7 +2529,7 @@ Campo d’applicazione dell’emendamento dell’articolo XI numero 3 lettera a 
 | Seychelles | 18 novembre | 1982 | 13 aprile | 1987 |
 | Sierra Leone | 28 ottobre | 1994 | 26 gennaio | 1995 |
 | Siria | 30 aprile | 2003 | 29 luglio | 2003 |
-| Slovacchia©La_Cecoslo® | 2 marzo | 1993 S | 1° gennaio | 1993 |
+| Slovacchia | 2 marzo | 1993 S | 1° gennaio | 1993 |
 | Slovenia | 24 gennaio | 2000 | 23 aprile | 2000 |
 | Stati Uniti | 23 ottobre | 1980 | 13 aprile | 1987 |
 | Suriname | 17 agosto | 1981 | 13 aprile | 1987 |
@@ -2962,74 +2690,54 @@ il 24 aprile 2017
 [^8]: Gli esemplari della forma domestica, chiamata Bubalus bubalis, non sottostanno alle disposizioni della Conv.
 [^9]: Gli esemplari della forma domestica non sottostanno alle disposizioni della Conv.
 [^10]: È stata fissata una quota di esportazione annua pari a zero per gli esemplari prelevati dall’ambiente selvatico a fini prevalentemente commerciali.
-[^11]: È stata fissata una quota di esportazione annua pari a zero per gli esemplari prelevati dall’ambiente selvatico a fini prevalentemente commerciali.
-[^12]: Al fine esclusivo di permettere il commercio internazionale di fibre di vigogna (Vicugna vicugna) e dei prodotti derivati, solo nel caso in cui le fibre provengono dalla tosatura di vigogne vive. La commercializzazione dei prodotti derivati dalle fibre è consentita solo se si osservano le disposizioni elencate di seguito: a) qualunque persona fisica o giuridica che lavora le fibre di vigogna per produrre tessuti o indumenti deve richiedere un’autorizzazione all’autorità pertinente del Paese d’origine [Paese d’origine: uno degli Stati nei quali vive la specie in questione, vale a dire: Argentina, Bolivia, Cile, Ecuador e Peru] per utilizzare la dicitura, il marchio o il logo «VICUÑA [PAESE D’ORIGINE]» adottato dai Paesi d’origine della specie che sono firmatari del «Convenio para la Conservación y Manejo de la Vicuña»; b) i tessuti o gli indumenti commercializzati devono essere contrassegnati o identificati osservando le disposizioni in appresso: i) per il commercio internazionale di tessuti prodotti a partire da fibre di lana tosata da vigogne vive, sia che il tessuto venga prodotto all’interno oppure all’esterno dei Paesi nei quali questi animali vivono, devono essere apposti la dicitura, il marchio o il logo affinché il Paese d’origine possa essere identificato. La dicitura, il marchio o il logo «VICUÑA [PAESE D’ORIGINE]» ha il formato riportato di seguito: La dicitura, il marchio o il logo devono essere apposti sul retro del tessuto. Inoltre le cimose del tessuto devono portare la dicitura VICUÑA [PAESE D’ORIGINE], ii) per il commercio internazionale di indumenti prodotti a partire da fibre di lana tosata da vigogne vive, sia che l’indumento venga prodotto all’interno oppure all’esterno dei Paesi nei quali vivono questi animali, devono essere apposti la dicitura, il marchio o il logo di cui al paragrafo b), i). Ciascun indumento deve essere fornito di un’etichetta dove compaiono la dicitura, il marchio o il logo di cui al paragrafo b), i). Se gli indumenti sono prodotti al di fuori del Paese d’origine, deve essere indicato anche il nome dello Stato dove sono stati prodotti, in aggiunta alla dicitura, al marchio o al logo di cui al paragrafo b), i); c) per il commercio internazionale di prodotti artigianali fabbricati a partire da fibre tosate da vigogne vive e prodotti all’interno dei Paesi nei quali vivono questi animali devono essere apposti la dicitura, il marchio o il logo «VICUÑA [PAESE D’ORIGINE] – ARTESANÍA» nel formato riportato di seguito: d) se per la produzione dei tessuti o degli indumenti vengono utilizzate fibre di lana tosata da vigogne vive provenienti da diversi Paesi d’origine, è necessario utilizzare la dicitura, il marchio o il logo per ciascun Paese d’origine come illustrato ai paragrafi b), i) e ii); e) tutti gli altri esemplari sono considerati come appartenenti alle specie elencate nell’appendice I e il loro commercio è disciplinato in conformità delle relative norme.
-[^13]: Escluse le popolazioni di Pecari tajacu di Messico e Stati Uniti.
-[^14]: Gli esemplari della forma domestica non sottostanno alle disposizioni della Conv.
-[^15]: Sono state stabilite le seguenti quote di esportazione annue per gli esemplari vivi e i trofei di caccia: – Botswana 5 – Namibia 150 – Zimbabwe 50 Il commercio di tali esemplari sottostà alle disposizioni dell’art. III della Conv.
-[^16]: È stata fissata una quota annua di esportazione pari a zero per esemplari di ossa, pezzi di ossa, prodotti a base di ossa, artigli, scheletri, crani e denti prelevati dall’ambiente selvatico per fini commerciali. Saranno fissate annualmente e comunicate al segretariato CITES le quote annue per il commercio di ossa, pezzi di ossa, prodotti a base di ossa, artigli, scheletri, crani e denti provenienti da imprese di allevamento in cattività del Sudafrica.
-[^17]: È stata fissata una quota di esportazione annua pari a zero per gli esemplari di Tursiops truncatus del Mar Nero prelevati dall’ambiente selvatico a fini prevalentemente commerciali.
-[^18]: È stata fissata una quota di esportazione annua pari a zero. Tutti gli esemplari sono considerati appartenenti all’Allegato I e il loro commercio è regolamentato di conseguenza.
-[^19]: Gli esemplari della forma domestica, chiamata Equus asinus, non sottostanno alle disposizioni della Conv.
-[^20]: Al solo scopo di permettere il commercio internazionale di animali vivi destinati a sistemazioni adeguate e accettabili e di trofei di caccia. Tutti gli altri esemplari sono considerati appartenenti a specie incluse nell’Allegato I e il loro commercio è regolamentato di conseguenza.
-[^21]: Riguarda soltanto il commercio internazionale con animali vivi per progetti di conservazione della specie in situ e soltanto all’interno dell’areale di distribuzione naturale e storico del Ceratotherium simum in Africa.
-[^22]: È stata fissata una quota di esportazione annua pari a zero per gli esemplari di Manis crassicaudata, Manis javanica e Manis pentadactyla prelevati dall’ambiente selvatico a fini prevalentemente commerciali.
-[^23]: Esclusivamente al fine di permettere il commercio di: a) trofei di caccia, a scopo non commerciale; b) animali vivi destinati a sistemazioni adeguate e accettabili secondo la «Resolution Conf. 11.20» (Rev. CoP17) per Zimbabwe e Botswana, e per progetti di conservazione della specie in situ per Namibia e Sudafrica; c) pelli; d) pelami; e) oggetti in pelle a scopo commerciale e non commerciale per Botswana, Namibia e Sudafrica e a scopo non commerciale per lo Zimbabwe; f) «Ekipas» singolarmente contrassegnati e certificati, inseriti in gioielli lavorati, a scopo non commerciale per la Namibia, e oggetti intagliati in avorio, a scopo non commerciale per lo Zimbabwe; g) avorio grezzo registrato (per Botswana, Namibia, Sudafrica e Zimbabwe: parti di zanne e zanne intere) alle seguenti condizioni: i) soltanto le scorte registrate di proprietà del governo (eccetto l’avorio confiscato e quello di origine sconosciuta), ii) soltanto a partner commerciali che, in base alle verifiche del Segretariato e in accordo con il comitato permanente, dispongano di una normativa nazionale e di controlli sul commercio interno tali da garantire che l’avorio importato non sarà riesportato e che saranno osservate le disposizioni della Ris. Conf.10.10 (Rev. CoP 17) in materia di lavorazione e commercio interni, iii) non prima che il Segretariato abbia verificato i Paesi importatori e le scorte registrate di proprietà del governo, iv) avorio grezzo, esportato in base alla vendita limitata di scorte registrate di proprietà del governo, approvata dalla 14a Conferenza degli Stati parte, vale a dire 20 000 kg per il Botswana, 10 000 kg per la Namibia e 30 000 kg per il Sudafrica, v) oltre alle quantità stabilite alla 12a Conferenza degli Stati parte per Botswana, Namibia, Sudafrica e Zimbabwe, l’avorio di proprietà del governo, registrato entro il 31 gen. 2007 e controllato dal Segretariato, può essere commercializzato e spedito insieme all’avorio di cui alla lettera g) iv), in una sola volta per destinazione, sotto la stretta supervisione del Segretariato, vi) i proventi del commercio sono destinati esclusivamente alla salvaguardia degli elefanti e a programmi di sviluppo della popolazione in zone adiacenti all’areale degli elefanti, vii) le quantità supplementari di cui alla lettera g v. possono essere commercializzate soltanto dopo che il Comitato permanente ha appurato che le suddette condizioni sono soddisfatte; e h) dopo la 14a Conferenza degli Stati parte non sarà presentata alcuna ulteriore proposta di commercio autorizzato di avorio proveniente da popolazioni dell’All. II prima di nove anni dalla data della vendita unica di cui alle lettere g) i), g) ii), g) iii), g) vi) e g) vii). Inoltre, tali ulteriori proposte saranno trattate in conformità alle decisioni 14.77 e 14.88. Su proposta del Segretariato, il Comitato permanente può decidere di far cessare parzialmente o interamente il commercio qualora i Paesi importatori o esportatori non rispettassero le disposizioni pertinenti o qualora il commercio avesse effetti pregiudizievoli per le popolazioni di elefanti. Tutti gli altri esemplari sono considerati appartenenti a specie incluse nell’All. I e il loro commercio è regolamentato di conseguenza.
-[^24]: Gli esemplari delle forme domestiche non sottostanno alle disposizioni della Conv.
-[^25]: Entrata in vigore posticipata di 12 mesi, ovvero al 26 nov. 2023.
-[^26]: Resta in vigore fino al 25 nov. 2023.
+[^11]: È stata fissata una quota di esportazione annua pari a zero per gli esemplari prelevati dall’ambiente selvatico a fini prevalentemente commerciali, ad eccezione degli esemplari provenienti dalla popolazione Saiga tatarica del Kazakistan alle seguenti condizioni: a) commercio esclusivamente di corna intere di proprietà del governo, originarie del Kazakistan, immagazzinate e contrassegnate in conformità con i requisiti di marcatura e tracciabilità stabiliti dal Kazakistan; b) previa verifica da parte del Segretariato e del Kazakistan, in consultazione con il Comitato permanente attraverso il suo presidente, che in Kazakistan e nei Paesi partner commerciali siano già in atto meccanismi di controllo e sistemi di tracciabilità sufficienti; c) il Kazakistan supervisiona la prima spedizione a ciascun nuovo partner commerciale per garantire che i sistemi di marcatura e tracciabilità siano in atto e funzionino adeguatamente; e d) limitato a un quantitativo totale di 30 tonnellate fino alla CoP21, da riesaminare al fine di determinare un potenziale di ulteriore commercio sulla base di una proposta rivista. Su proposta del Segretariato, il Comitato permanente può decidere di sospendere parzialmente o completamente tale commercio in caso di inadempienza da parte dei Paesi esportatori o importatori, o nel caso di comprovati effetti negativi del commercio sulla popolazione di saiga.
+[^12]: Escluse le popolazioni di Pecari tajacu di Messico e Stati Uniti.
+[^13]: Gli esemplari della forma domestica non sottostanno alle disposizioni della Conv.
+[^14]: Sono state stabilite le seguenti quote di esportazione annue per gli esemplari vivi e i trofei di caccia: – Botswana 5 – Namibia 150 – Zimbabwe 50 Il commercio di tali esemplari sottostà alle disposizioni dell’art. III della Conv.
+[^15]: È stata fissata una quota annua di esportazione pari a zero per esemplari di ossa, pezzi di ossa, prodotti a base di ossa, artigli, scheletri, crani e denti prelevati dall’ambiente selvatico per fini commerciali. Saranno fissate annualmente e comunicate al segretariato CITES le quote annue per il commercio di ossa, pezzi di ossa, prodotti a base di ossa, artigli, scheletri, crani e denti provenienti da imprese di allevamento in cattività del Sudafrica.
+[^16]: È stata fissata una quota di esportazione annua pari a zero per gli esemplari di Tursiops truncatus del Mar Nero prelevati dall’ambiente selvatico a fini prevalentemente commerciali.
+[^17]: È stata fissata una quota di esportazione annua pari a zero. Tutti gli esemplari sono considerati appartenenti all’Allegato I e il loro commercio è regolamentato di conseguenza.
+[^18]: Gli esemplari della forma domestica, chiamata Equus asinus, non sottostanno alle disposizioni della Conv.
+[^19]: Al solo scopo di permettere il commercio internazionale di animali vivi destinati a sistemazioni adeguate e accettabili e di trofei di caccia. Tutti gli altri esemplari sono considerati appartenenti a specie incluse nell’Allegato I e il loro commercio è regolamentato di conseguenza.
+[^20]: Riguarda soltanto il commercio internazionale con animali vivi per progetti di conservazione della specie in situ e soltanto all’interno dell’areale di distribuzione naturale e storico del Ceratotherium simum in Africa.
+[^21]: È stata fissata una quota di esportazione annua pari a zero per gli esemplari di Manis crassicaudata, Manis javanica e Manis pentadactyla prelevati dall’ambiente selvatico a fini prevalentemente commerciali.
+[^22]: A10 Esclusivamente al fine di permettere: a) le transazioni non commerciali di trofei di caccia; b) il commercio di animali vivi destinati a sistemazioni adeguate e accettabili; c) il commercio di pelli; d) il commercio di pelami; e) il commercio di oggetti in pelle; f) per la Namibia, le transazioni non commerciali di «Ekipas» singolarmente contrassegnati e certificati, inseriti in gioielli lavorati, , e per lo Zimbabwe le transazioni non commerciali di oggetti intagliati in avorio; g) Il Comitato permanente può decidere di sospendere parzialmente o completamente tali transazioni o tale commercio in caso di inadempienza da parte dei Paesi esportatori o importatori, oppure qualora sia dimostrato che tali transazioni o tale commercio ha effetti negativi su altre popolazioni di elefanti. Tutti gli altri esemplari sono considerati esemplari di specie incluse nell’All. I e il loro commercio è regolamentato di conseguenza.
+[^23]: Gli esemplari delle forme domestiche non sottostanno alle disposizioni della Conv.
+[^24]: È stata fissata una quota di esportazione annua pari a zero per gli esemplari prelevati dall’ambiente selvatico a fini prevalentemente commerciali.
+[^25]: È stata fissata una quota pari a zero per la popolazione dell’Ecuador nell’Allegato II, fino all’approvazione di una quota annua da parte del Segretariato e dell’IUCN/SSC Crocodile Specialist Group.
+[^26]: È stata fissata una quota di esportazione annua pari a zero per gli esemplari prelevati dall’ambiente selvatico a fini prevalentemente commerciali.
 [^27]: È stata fissata una quota di esportazione annua pari a zero per gli esemplari prelevati dall’ambiente selvatico a fini commerciali.
-[^28]: È stata fissata una quota pari a zero per la popolazione dell’Ecuador nell’Allegato II, fino all’approvazione di una quota annua da parte del Segretariato e dell’IUCN/SSC Crocodile Specialist Group.
+[^28]: È stata fissata una quota di esportazione annua pari a zero per gli esemplari prelevati dall’ambiente selvatico a fini prevalentemente commerciali.
 [^29]: È stata fissata una quota di esportazione annua pari a zero per gli esemplari prelevati dall’ambiente selvatico a fini prevalentemente commerciali.
-[^30]: È stata fissata una quota di esportazione annua pari a zero per gli esemplari prelevati dall’ambiente selvatico a fini commerciali.
-[^31]: È stata fissata una quota di esportazione annua pari a zero per gli esemplari prelevati dall’ambiente selvatico a fini prevalentemente commerciali.
-[^32]: È stata fissata una quota di esportazione annua pari a zero per gli esemplari prelevati dall’ambiente selvatico a fini prevalentemente commerciali.
+[^30]: È stata fissata una quota di esportazione annua pari a zero per gli esemplari prelevati dall’ambiente selvatico a fini prevalentemente commerciali.
+[^31]: È stata fissata una quota pari a zero per gli esemplari selvatici di Abronia aurita, A. gaiophantasma, A. montecristoi, A. salvadorensis e A. vasconcelosii.
+[^32]: È stata fissata una quota di esportazione annua pari a zero per gli esemplari prelevati dall’ambiente selvatico a fini commerciali.
 [^33]: È stata fissata una quota di esportazione annua pari a zero per gli esemplari prelevati dall’ambiente selvatico a fini prevalentemente commerciali.
-[^34]: È stata fissata una quota pari a zero per gli esemplari selvatici di Abronia aurita, A. gaiophantasma, A. montecristoi, A. salvadorensis e A. vasconcelosii.
-[^35]: Escluse le parti e i derivati, diversi dalle uova
-[^36]: Escluse le parti e i derivati, diversi dalle uova
-[^37]: Escluse le parti e i derivati, diversi dalle uova
-[^38]: Escluse le parti e i derivati, diversi dalle uova
-[^39]: Escluse le parti e i derivati, diversi dalle uova
-[^40]: Escluse le parti e i derivati, diversi dalle uova
-[^41]: È stata fissata una quota di esportazione annua pari a zero per gli esemplari prelevati dall’ambiente selvatico a fini commerciali.
-[^42]: È stata fissata una quota di esportazione annua pari a zero per gli esemplari prelevati dall’ambiente selvatico a fini prevalentemente commerciali.
-[^43]: È stata fissata una quota di esportazione annua pari a zero per gli esemplari prelevati dall’ambiente selvatico a fini prevalentemente commerciali.
-[^44]: È stata fissata una quota di esportazione annua pari a zero per gli esemplari prelevati dall’ambiente selvatico a fini prevalentemente commerciali.
-[^45]: È stata fissata una quota di esportazione annua pari a zero per Cuora aurocapitata, C. flavomarginata, C. mccordi, C. mouhotii, C. pani, C. trifasciata, C. yunnanensis e C. zhoui per gli esemplari prelevati dall’ambiente selvatici a fini prevalentemente commerciali.
-[^46]: È stata fissata una quota di esportazione annua pari a zero per gli esemplari prelevati dall’ambiente selvatico a fini prevalentemente commerciali.
-[^47]: È stata fissata una quota di esportazione annua pari a zero per gli esemplari prelevati dall’ambiente selvatico a fini prevalentemente commerciali.
-[^48]: È stata fissata una quota di esportazione annua pari a zero per gli esemplari prelevati dall’ambiente selvatico a fini prevalentemente commerciali.
-[^49]: È stata fissata una quota di esportazione annua pari a zero per gli esemplari di Geochelone sulcata prelevati dall’ambiente selvatico a fini prevalentemente commerciali.
-[^50]: È stata fissata una quota di esportazione pari a zero per gli esemplari di Agalychnis lemur prelevati dall’ambiente selvatico a fini commerciali.
-[^51]: Escluse le parti e i derivati, diversi dalle uova
+[^34]: È stata fissata una quota di esportazione annua pari a zero per gli esemplari prelevati dall’ambiente selvatico a fini prevalentemente commerciali.
+[^35]: È stata fissata una quota di esportazione annua pari a zero per gli esemplari prelevati dall’ambiente selvatico a fini prevalentemente commerciali.
+[^36]: È stata fissata una quota di esportazione annua pari a zero per Cuora aurocapitata, C. flavomarginata, C. mccordi, C. mouhotii, C. pani, C. trifasciata, C. yunnanensis e C. zhoui per gli esemplari prelevati dall’ambiente selvatici a fini prevalentemente commerciali.
+[^37]: È stata fissata una quota di esportazione annua pari a zero per gli esemplari prelevati dall’ambiente selvatico a fini prevalentemente commerciali.
+[^38]: È stata fissata una quota di esportazione annua pari a zero per gli esemplari prelevati dall’ambiente selvatico a fini prevalentemente commerciali.
+[^39]: È stata fissata una quota di esportazione annua pari a zero per gli esemplari prelevati dall’ambiente selvatico a fini prevalentemente commerciali.
+[^40]: È stata fissata una quota di esportazione annua pari a zero per gli esemplari di Geochelone sulcata prelevati dall’ambiente selvatico a fini prevalentemente commerciali.
+[^41]: È stata fissata una quota di esportazione pari a zero per gli esemplari di Agalychnis lemur prelevati dall’ambiente selvatico a fini commerciali.
+[^42]: Entrata in vigore posticipata di 18 mesi, ovvero al 5 giugno 2027.
+[^43]: Entrata in vigore posticipata di 18 mesi, ovvero al 5 giugno 2027.
+[^44]: Entrata in vigore posticipata di 18 mesi, ovvero al 5 giugno 2027.
+[^45]: Entrata in vigore posticipata di 18 mesi, ovvero al 5 giugno 2027.
+[^46]: È stata fissata una quota di esportazione annua pari a zero per gli esemplari prelevati dall’ambiente selvatico a fini commerciali.
+[^47]: Entrata in vigore posticipata di 18 mesi, ovvero al 5 giugno 2027.
+[^48]: Entrata in vigore posticipata di 18 mesi, ovvero al 5 giugno 2027.
+[^49]: Entrata in vigore posticipata di 18 mesi, ovvero al 5 giugno 2027.
+[^50]: È stata fissata una quota di esportazione annua pari a zero per gli esemplari prelevati dall’ambiente selvatico a fini commerciali.
+[^51]: Entra in vigore posticipata di 18 mesi, ovvero al 5 giugno 2027.
 [^52]: È stata fissata una quota di esportazione annua pari a zero per gli esemplari prelevati dall’ambiente selvatico a fini commerciali.
-[^53]: Entrata in vigore posticipata di 12 mesi, ovvero al 26 nov. 2023.
-[^54]: Resta in vigore fino al 25 nov. 2023.
-[^55]: Resta in vigore fino al 25 nov. 2023.
-[^56]: È stata fissata una quota di esportazione annua pari a zero per gli esemplari prelevati dall’ambiente selvatico a fini commerciali.
-[^57]: Entrata in vigore posticipata di 18 mesi, ovvero al 26 mag. 2024.
-[^58]: Comprende solo la specie Heliopora coerulea. I coralli fossili non sottostanno alle disposizioni della Conv.
+[^53]: Entrata in vigore posticipata di 18 mesi, ovvero al 5 giugno 2027.
+[^54]: È stata fissata una quota di esportazione annua pari a zero per gli esemplari prelevati dall’ambiente selvatico a fini commerciali.
+[^55]: Entrata in vigore posticipata di 18 mesi, ovvero al 5 giugno 2027.
+[^56]: Comprende solo la specie Heliopora coerulea. I coralli fossili non sottostanno alle disposizioni della Conv.
+[^57]: I coralli fossili non sottostanno alle disposizioni della Conv.
+[^58]: I coralli fossili non sottostanno alle disposizioni della Conv.
 [^59]: I coralli fossili non sottostanno alle disposizioni della Conv.
 [^60]: I coralli fossili non sottostanno alle disposizioni della Conv.
-[^61]: I coralli fossili non sottostanno alle disposizioni della Conv.
-[^62]: I coralli fossili non sottostanno alle disposizioni della Conv.
-[^63]: Entrata in vigore posticipata di 24 mesi, ovvero al 26 nov. 2024.
-[^64]: Entrata in vigore posticipata di 24 mesi, ovvero al 26 nov. 2024.
-[^65]: Entrata in vigore posticipata di 24 mesi, ovvero al 26 nov. 2024.
-[^66]: Gli esemplari dei seguenti ibridi e/o cultivar, riprodotti artificialmente, non sottostanno alle disposizioni della Conv.: – Hatiora x graeseri – Schlumbergera x buckleyi – Schlumbergera russelliana x Schlumbergera truncata – Schlumbergera orssichiana x Schlumbergera truncata – Schlumbergera opuntioides x Schlumbergera truncata – Schlumbergera truncata (cultivar) – Cactaceae spp. varietà senza clorofilla, innestate sui seguenti portainnesti: Harrisia «Jusbertii», Hylocerus trigonus oppure Hylocerus undatus – Opuntia microdasys (cultivar)
-[^67]: Gli esemplari dei seguenti ibridi, cultivar e varietà, riprodotti artificialmente, non sottostanno alle disposizioni della Conv.: – cultivar di Euphorbia trigona; – forme crestate (pettinate) e varietà cromatiche di Euphorbia lactea, innestate su portainnesti di E. neriifolia riprodotti artificialmente; – cultivar di Euphorbia «Milii» (compresa E. x lomi = E. milii x E. lophogona), trasportate in lotti di almeno 100 esemplari e univocamente riconoscibili come esemplari riprodotti artificialmente.
-[^68]: Resta in vigore fino al 25 nov. 2024.
-[^69]: Entrata in vigore posticipata di 24 mesi, ovvero al 26 nov. 2024.
-[^70]: Gli ibridi di Cymbidium, Dendrobium, Phalaenopsis e Vanda, riprodotti artificialmente, non sottostanno alle disposizioni della Conv. e se sono soddisfatte le condizioni a) e b): a) si può facilmente riconoscere che gli esemplari sono stati riprodotti artificialmente e non vi è alcun segno di origine selvatica (es. danni di natura meccanica, forte disidratazione derivante da raccolta, crescita irregolare, dimensione e forma eterogenee rispetto al grado tassonomico di un lotto, alghe o altri epifilli aderenti alle foglie, o lesioni causate da insetti o altri organismi); e b) i) se il trasporto è effettuato quando gli esemplari non hanno ancora raggiunto la fioritura, la spedizione deve consistere di almeno 20 esemplari per ibrido, imballati in singoli contenitori (es. cartoni, scatole, casse o scaffali di container CC); le piante in ogni contenitore devono presentare un elevato grado di uniformità ed essere in buono stato; la spedizione deve essere accompagnata da documenti (es. fattura) in cui sia chiaramente riportato il numero di piante di ciascun ibrido, o ii) se gli esemplari sono trasportati in fase di fioritura, vale a dire con almeno un fiore sbocciato per esemplare, non è prevista una quantità minima per ibrido, ma gli esemplari devono essere pronti per la vendita al dettaglio, cioè provvisti per esempio di un’etichetta o contenuti in imballaggi su cui venga riportato il nome dell’ibrido e il Paese in cui è avvenuta la fase finale della lavorazione. Questi dati devono essere ben visibili, per poter essere facilmente controllati. Le piante che non rispondono chiaramente a tali requisiti devono essere accompagnate da documenti CITES validi.
-[^71]: Le colture di piantine o di tessuti in vitro, trasportate in contenitori sterili, non sottostanno alle disposizioni della Conv. soltanto se gli esemplari corrispondono alla definizione di «riprodotto artificialmente» concordata dalla Conferenza degli Stati contraenti.
-[^72]: Le colture di piantine o di tessuti in vitro, trasportate in contenitori sterili, non sottostanno alle disposizioni della Conv. soltanto se gli esemplari corrispondono alla definizione di «riprodotto artificialmente» concordata dalla Conferenza degli Stati contraenti.
-[^73]: Le colture di piantine o di tessuti in vitro, trasportate in contenitori sterili, non sottostanno alle disposizioni della Conv. soltanto se gli esemplari corrispondono alla definizione di «riprodotto artificialmente» concordata dalla Conferenza degli Stati contraenti.
-[^74]: Le colture di piantine o di tessuti in vitro, trasportate in contenitori sterili, non sottostanno alle disposizioni della Conv. soltanto se gli esemplari corrispondono alla definizione di «riprodotto artificialmente» concordata dalla Conferenza degli Stati contraenti.
-[^75]: Le colture di piantine o di tessuti in vitro, trasportate in contenitori sterili, non sottostanno alle disposizioni della Conv. soltanto se gli esemplari corrispondono alla definizione di «riprodotto artificialmente» concordata dalla Conferenza degli Stati contraenti.
-[^76]: Le colture di piantine o di tessuti in vitro, trasportate in contenitori sterili, non sottostanno alle disposizioni della Conv. soltanto se gli esemplari corrispondono alla definizione di «riprodotto artificialmente» concordata dalla Conferenza degli Stati contraenti.
-[^77]: Le colture di piantine o di tessuti in vitro, trasportate in contenitori sterili, non sottostanno alle disposizioni della Conv. soltanto se gli esemplari corrispondono alla definizione di «riprodotto artificialmente» concordata dalla Conferenza degli Stati contraenti.
-[^78]: Le colture di piantine o di tessuti in vitro, trasportate in contenitori sterili, non sottostanno alle disposizioni della Conv. soltanto se gli esemplari corrispondono alla definizione di «riprodotto artificialmente» concordata dalla Conferenza degli Stati contraenti.
-[^79]: Le colture di piantine o di tessuti in vitro, trasportate in contenitori sterili, non sottostanno alle disposizioni della Conv. soltanto se gli esemplari corrispondono alla definizione di «riprodotto artificialmente» concordata dalla Conferenza degli Stati contraenti.
-[^80]: Gli esemplari riprodotti artificialmente di cultivar di Cyclamen persicum non sottostanno alle disposizioni della Conv. Tuttavia, tale deroga non riguarda gli esemplari trasportati come tuberi dormienti.
-[^81]: Gli esemplari vivi di ibridi riprodotti artificialmente (es. Taxus x media) e i cultivar in vaso o in altri piccoli contenitori non sottostanno alle disposizioni della Conv. se la spedizione è accompagnata da un’etichetta o da un documento che indichi il nome degli ibridi o dei cultivar e che rechi la dicitura «riprodotto artificialmente».
+[^61]: Questo timbro rende inutilizzabili, per ogni ulteriore scopo commerciale, il presente permesso, che va consegnato all’organo di gestione.
