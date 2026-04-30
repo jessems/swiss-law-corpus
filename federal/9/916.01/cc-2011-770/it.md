@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/770"
 title: "Ordinanza del 26 ottobre 2011 concernente l'importazione di prodotti agricoli (Ordinanza sulle importazioni agricole, OIAgr)"
 short: "OIAgr"
 lang: "it"
-version: "2026-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/770/20260401/it/xml/fedlex-data-admin-ch-eli-cc-2011-770-20260401-it-xml.xml"
+version: "2026-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/770/20260501/it/xml/fedlex-data-admin-ch-eli-cc-2011-770-20260501-it-xml-4.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>concernente l’importazione di prodotti agricoli
 
 (Ordinanza sulle importazioni agricole, OIAgr)
 
-del 26 ottobre 2011 (Stato 1° aprile 2026)
+del 26 ottobre 2011 (Stato 1° maggio 2026)
 
 Il Consiglio federale svizzero,
 
@@ -2735,9 +2735,9 @@ Allegato 3
 | 09.1 | Uova di consumo | **21 000** |
 | 09.1.1 | di cui dal 1° gennaio al 31 dicembre | **13 650** |
 | 09.1.2 | di cui dal 1° settembre al 31 dicembre | **7350** |
-| 09.1.3 | Aumento temporaneo del contingente doganale parziale per il 2025 | **10 000** |
-| 09.1.3.1 | di cui dal 1° giugno al 31 dicembre 2025 | **6500** |
-| 09.1.3.2 | di cui dal 1° settembre al 31 dicembre 2025 | **3500** |
+| 09.1.3 | Aumento temporaneo del contingente doganale parziale <br>per il 2026 | **15 000** |
+| 09.1.3.1 | di cui dal 1° maggio al 31 dicembre 2026 | **9 750** |
+| 09.1.3.2 | di cui dal 1° settembre al 31 dicembre 2026 | **5 250** |
 | 09.2 | Uova di trasformazione destinate all’industria alimentare | **12 735** |
 | 09.3 | Uova da cova e uova che non provengono da galline *Gallus domesticus* | **[2]** |
 | 10 | Prodotti di uova, essiccati | 977<br>**[3]** |
@@ -2760,6 +2760,7 @@ Allegato 3
 | 14.1 | Patate da semina | **4000** |
 | 14.1.1 | Aumento temporaneo del contingente doganale parziale per il 2026: dal 1° marzo al 31 dicembre 2026 | **1500** |
 | 14.2 | Patate destinate alla valorizzazione | **9250** |
+| 14.2.1 | Aumento temporaneo del contingente doganale parziale<br>per il 2026: dal 1° maggio al 31 dicembre 2026 | **10 000** |
 | 14.3 | Patate da tavola | **6500** |
 | 14.4 | Prodotti a base di patate, di cui: | **4000** |
 | 14.4.1 | Categoria di merce prodotti semilavorati | **1000** |
@@ -2853,7 +2854,7 @@ Allegato 7
 
 # Modifica del diritto vigente
 
-…[^73]
+...[^73]
 
 [^1]: RS 910.1
 [^2]: RS 631.0
