@@ -3,8 +3,8 @@ jurisdiction: "SH"
 number: "923.101"
 title: "Verordnung über die Fischerei"
 lang: "de"
-version: "2021-09-01"
-source: "https://rechtsbuch.sh.ch/api/de/texts_of_law/923.101/versions/1805/show_as_json"
+version: "2026-05-01"
+source: "https://rechtsbuch.sh.ch/api/de/texts_of_law/923.101/versions/2081/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14638"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung über die Fischerei
 
-Vom 30.11.1993 (Stand 01.09.2021)
+Vom 30.11.1993 (Stand 01.05.2026)
 
 Der Regierungsrat des Kantons Schaffhausen,
 
@@ -119,9 +119,16 @@ beschliesst:
 
 ###### § 13 Verpachtung
 
-<sup>1</sup> Das Departement des Innern verpachtet die Fischereireviere an die meistbietende Person oder, sofern es im Interesse der fischereilichen Bewirtschaftung liegt, aus freier Hand. Es ist berechtigt, bestimmte Reviere zeitweise oder dauernd von der Verpachtung auszunehmen.
+<sup>1</sup> Das Departement des Innern verpachtet die Fischereireviere \*
 
-<sup>2</sup> Die Verpachtungen sind spätestens Mitte Dezember durchzuführen. Sie sind mindestens 14 Tage vorher im Amtsblatt zu veröffentlichen.
+- a. \* an die meistbietende Person, sofern ein angemessenes Pachtangebot eingereicht wurde oder
+- b. \* aus freier Hand, sofern es im Interesse der fischereilichen Bewirtschaftung liegt.
+
+<sup>1<sup>bis</sup></sup> Ein Pachtangebot gilt als angemessen, wenn es sich im Rahmen der im Kanton für vergleichbare Reviere erzielten Pachtpreise bewegt und nicht in einem offensichtlichen Missverhältnis zur Ertrags- und Nutzungsmöglichkeit des Reviers steht. \*
+
+<sup>2</sup> Das Departement des Innern ist berechtigt, bestimmte Reviere zeitweise oder dauernd von der Verpachtung auszunehmen, namentlich wenn bei der Pachtausschreibung kein angemessenes Pachtangebot eingereicht wurde. \*
+
+<sup>2<sup>bis</sup></sup> Die Verpachtungen sind grundsätzlich spätestens Mitte Dezember durchzuführen und mindestens 14 Tage vorher im Amtsblatt zu veröffentlichen. Wird bis zum genannten Zeitpunkt kein oder kein angemessenes Pachtangebot eingereicht, kann das Departement des Innern unabhängig eines Zeitpunkts und einer Frist weitere Ausschreibungen im Amtsblatt veröffentlichen. \*
 
 <sup>3</sup> Bei vorzeitigem Erlöschen (§ 15) oder bei Auflösung des Pachtvertrages (§ 16) kann das Departement des Innern das Revier für die restliche Vertragsdauer ohne öffentliche Ausschreibung sofort neu verpachten, wenn die ordentliche Bewirtschaftung des Reviers dies erfordert.
 
@@ -449,6 +456,12 @@ Abl. 1994, S. 107
 | 16.12.2014 | 01.01.2015 | § 11<sup>bis</sup> | totalrevidiert | Abl. 2014, S. 1874 |
 | 16.12.2014 | 01.01.2015 | § 22 Abs. 4 | geändert | Abl. 2014, S. 1874 |
 | 10.08.2021 | 01.09.2021 | § 36 Abs. 1, i) | aufgehoben | Abl. 2021, S. 1486 |
+| 07.04.2026 | 01.05.2026 | § 13 Abs. 1 | geändert | 2026-06 |
+| 07.04.2026 | 01.05.2026 | § 13 Abs. 1, a. | eingefügt | 2026-06 |
+| 07.04.2026 | 01.05.2026 | § 13 Abs. 1, b. | eingefügt | 2026-06 |
+| 07.04.2026 | 01.05.2026 | § 13 Abs. 1<sup>bis</sup> | eingefügt | 2026-06 |
+| 07.04.2026 | 01.05.2026 | § 13 Abs. 2 | geändert | 2026-06 |
+| 07.04.2026 | 01.05.2026 | § 13 Abs. 2<sup>bis</sup> | eingefügt | 2026-06 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -461,6 +474,12 @@ Abl. 1994, S. 107
 | § 11 Abs. 1, e) | 18.12.2001 | 01.03.2002 | geändert | Abl. 2002, S. 345 |
 | § 11<sup>bis</sup> | 18.12.2001 | 01.03.2002 | eingefügt | Abl. 2001, S. 1931 |
 | § 11<sup>bis</sup> | 16.12.2014 | 01.01.2015 | totalrevidiert | Abl. 2014, S. 1874 |
+| § 13 Abs. 1 | 07.04.2026 | 01.05.2026 | geändert | 2026-06 |
+| § 13 Abs. 1, a. | 07.04.2026 | 01.05.2026 | eingefügt | 2026-06 |
+| § 13 Abs. 1, b. | 07.04.2026 | 01.05.2026 | eingefügt | 2026-06 |
+| § 13 Abs. 1<sup>bis</sup> | 07.04.2026 | 01.05.2026 | eingefügt | 2026-06 |
+| § 13 Abs. 2 | 07.04.2026 | 01.05.2026 | geändert | 2026-06 |
+| § 13 Abs. 2<sup>bis</sup> | 07.04.2026 | 01.05.2026 | eingefügt | 2026-06 |
 | § 19 | 18.12.2001 | 01.03.2002 | totalrevidiert | Abl. 2001, S. 1931 |
 | § 22 Abs. 4 | 16.12.2014 | 01.01.2015 | geändert | Abl. 2014, S. 1874 |
 | § 30 Abs. 4 | 18.12.2001 | 01.03.2002 | geändert | Abl. 2001, S. 1931 |
