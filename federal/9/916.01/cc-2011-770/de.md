@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2011/770"
 title: "Verordnung vom 26. Oktober 2011 über die Einfuhr von landwirtschaftlichen Erzeugnissen (Agrareinfuhrverordnung, AEV)"
 short: "AEV"
 lang: "de"
-version: "2026-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/770/20260401/de/xml/fedlex-data-admin-ch-eli-cc-2011-770-20260401-de-xml.xml"
+version: "2026-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/770/20260501/de/xml/fedlex-data-admin-ch-eli-cc-2011-770-20260501-de-xml-4.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>über die Einfuhr von landwirtschaftlichen Erzeugnissen
 
 (Agrareinfuhrverordnung, AEV)
 
-vom 26. Oktober 2011 (Stand am 1. April 2026)
+vom 26. Oktober 2011 (Stand am 1. Mai 2026)
 
 Der Schweizerische Bundesrat,
 
@@ -1506,7 +1506,7 @@ Einfuhren im Reiseverkehr sind in Artikel 47 geregelt.
 
 Marktordnungsspezifische Vorschriften sind in der VEAGOG (SR *916.121.10*) geregelt. Die Tarifnummern ohne GEB-Pflicht sind von den Regelungen der VEAGOG nicht betroffen [12-3].
 
-- [**1]** **Aufgeführt sind vom Generaltarif abweichende Zollansätze.****<br>** **Im Gebrauchstarif** **www.tares.ch** **sind weitere anwendbare Zollansätze****einsehbar. Bei Vollversorgung dürfen die reduzierten Ausserkontin****gentszollansätze angewendet werden.**
+- [**1]** **Aufgeführt sind vom Generaltarif abweichende Zollansätze.****<br>** **Im Gebrauchstarif** **www.tares.ch** **sind weitere anwendbare Zollansätze einsehbar. Bei Vollversorgung dürfen die reduzierten Ausserkontin****gentszollansätze angewendet werden.**
 - [12-1] für zerstampfte oder zufolge des Transports zu Mus gewordene Früchte<br> keine GEB erforderlich
 - [12-2] Zollkontingent Nr. 19: ohne Produkte zur industriellen Weiterverarbeitung
 
@@ -2729,9 +2729,9 @@ Anhang 3
 | 09.1 | Konsumeier | **21 000** |
 | 09.1.1 | davon vom 1. Januar bis 31. Dezember | **13 650** |
 | 09.1.2 | davon vom 1. September bis 31. Dezember | **7350** |
-| 09.1.3 | Vorübergehende Erhöhung des Teilzollkontingents für 2025 | <br>10 000 |
-| 09.1.3.1 | davon vom 1. Juni bis 31. Dezember 2025 | 6500 |
-| 09.1.3.2 | davon vom 1. September bis 31. Dezember 2025 | 3500 |
+| 09.1.3 | Vorübergehende Erhöhung des Teilzollkontingents <br>für 2026 | **<br>15 000** |
+| 09.1.3.1 | davon vom 1. Mai bis 31. Dezember 2026 | 9 750 |
+| 09.1.3.2 | davon vom 1. September bis 31. Dezember 2026 | 5 250 |
 | 09.2 | Verarbeitungseier für die Nahrungsmittelindustrie | **12 735** |
 | 09.3 | Bruteier und Eier, die nicht von Hühnern «Gallus <br>domesticus» stammen | **[2]** |
 | 10 | Eiprodukte getrocknet | 977 [3] |
@@ -2755,6 +2755,7 @@ Anhang 3
 | 14.1 | Saatkartoffeln | **4000** |
 | 14.1.1 | Vorübergehende Erhöhung des Teilzollkontingents für 2026: von 1. März bis 31. Dezember 2026 | **1500** |
 | 14.2 | Veredelungskartoffeln | **9250** |
+| 14.2.1 | Vorübergehende Erhöhung des Teilzollkontingents für 2026: vom 1. Mai bis 31. Dezember 2026 | **10 000** |
 | 14.3 | Speisekartoffeln | **6500** |
 | 14.4 | Kartoffelprodukte, davon: | **4000** |
 | 14.4.1 | Warenkategorie Halbfabrikate | **1000** |
