@@ -3,23 +3,19 @@ jurisdiction: "AG"
 number: "935.211"
 title: "Verordnung zum Fischereigesetz des Kantons Aargau"
 lang: "de"
-version: "2024-07-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/935.211/versions/3520/show_as_json"
+version: "2026-05-01"
+source: "https://www.lexfind.ch/tolv/260016/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/1636"
-format: "lexwork"
+format: "pdf-tagged"
 ---
 
-935.211
+Verordnung zum Fischereigesetz des Kantons Aargau (Aargauische Fischereiverordnung, AFV)
 
-Verordnung<br>zum Fischereigesetz des Kantons Aargau
-
-(Aargauische Fischereiverordnung, AFV)
-
-Vom 12.12.2012 (Stand 01.07.2024)
+Vom 12. Dezember 2012 (Stand 1. Mai 2026)
 
 Der Regierungsrat des Kantons Aargau,
 
-gestützt auf die §§ 6 Abs. 5, 11 Abs. 2 lit. a, 12, 14 Abs. 4, 15 Abs. 2, 16 Abs. 1, 17 Abs. 2, 19 Abs. 1 und 22 Abs. 1 des Einführungsgesetzes zum Bundesgesetz über die Fischerei (Fischereigesetz des Kantons Aargau, AFG) vom 20. November 2012[^1], \*
+gestützt auf die §§ 6 Abs. 5, 11 Abs. 2 lit. a, 12, 14 Abs. 4, 15 Abs. 2, 16 Abs. 1, 17 Abs. 2, 19 Abs. 1 und 22 Abs. 1 des Einführungsgesetzes zum Bundesgesetz über die Fischerei (Fischereigesetz des Kantons Aargau, AFG) vom 20. November 2012 [^1], \*
 
 beschliesst:
 
@@ -84,7 +80,7 @@ beschliesst:
 
 <sup>4</sup> Aus der Bewirtschaftung des staatlichen Fischereireviers darf kein Gewinn resultieren.
 
-###### § 7 \* …
+###### § 7 \*…
 
 ###### § 8 Gewässer mit bestehenden privaten Fischereirechten (§ 16 AFG)
 
@@ -140,7 +136,7 @@ beschliesst:
 <sup>1</sup> Die Verwendung lebender Köderfische ist nur erlaubt
 
 - a) in Weihern und Kleinseen mit einer Fläche bis 30 Hektaren,
-- b) \* …
+- b) \*…
 
 <sup>2</sup> Es dürfen nur im Einzugsgebiet heimische Köderfische verwendet werden.
 
@@ -172,37 +168,37 @@ beschliesst:
 
 <sup>2</sup> Es gelten folgende Schonzeiten:
 
-- a) Äsche
-- b) Bach-, Fluss- und Seeforelle
-- c) Felchen
-- d) Hecht
-- e) Edel-, Dohlen- und Steinkrebs
+- a) \* Äsche ganzjährig,
+- b) Bach-, Fluss- und Seeforelle vom 1. Oktober bis Ende Februar,
+- c) Felchen vom 1. Oktober bis 31. Dezember,
+- d) Hecht vom 1. Februar bis 30. April,
+- e) Edel-, Dohlen- und Steinkrebs vom 1. Oktober bis 15. Juli.
 
 <sup>3</sup> Mit Bewilligung der Fachstelle dürfen Fische während ihrer Schonzeit zur Gewinnung des für die Fischzucht erforderlichen Brutmaterials gefangen werden. Die Bewilligung nennt die erlaubten Fanggeräte.
 
 <sup>4</sup> Für den Hallwilersee und die Aare, soweit sie die Grenze zwischen den Kantonen Aargau und Solothurn bildet, legen die beiden folgenden interkantonalen Verträge die Schonzeiten fest: \*
 
-- a) Übereinkunft über den Fischfang im Hallwilersee vom 27. Oktober 2021[^2],
-- b) Übereinkunft betreffend die Ausübung der Fischerei in der Aare, soweit diese die Grenze zwischen den Kantonen Aargau und Solothurn bildet, vom 3. Dezember 2008 / 16. Dezember 2008[^3].
+- a) Übereinkunft über den Fischfang im Hallwilersee vom 27. Oktober 2021 [^2],
+- b) Übereinkunft betreffend die Ausübung der Fischerei in der Aare, soweit diese die Grenze zwischen den Kantonen Aargau und Solothurn bildet, vom 3. Dezember 2008 / 16. Dezember 2008 [^3].
 
 ###### § 16 b) Fangmindestmasse
 
 <sup>1</sup> Es gelten folgende Fangmindestmasse:
 
-- a) \* …
-- b) Äsche
-- c) Barbe im Bach
-- d) Barbe in Rhein, Aare, Reuss und Limmat
-- e) Barsch (Egli)
-- f) Felchen
-- g) Forelle im Bach und Weiher
-- h) Forelle in Rhein, Aare, Reuss und Limmat
-- i) \* …
-- j) Hecht
-- k) Karpfen
-- l) Schleie
-- m) Edelkrebs
-- n) Dohlen- und Steinkrebs
+- a) \*…
+- b) \*…
+- c) Barbe im Bach 30 cm,
+- d) Barbe in Rhein, Aare, Reuss und Limmat 35 cm,
+- e) Barsch (Egli) 15 cm,
+- f) Felchen 25 cm,
+- g) Forelle im Bach und Weiher 22 cm,
+- h) Forelle in Rhein, Aare, Reuss und Limmat 28 cm,
+- i) \*…
+- j) Hecht 50 cm,
+- k) Karpfen 30 cm,
+- l) Schleie 25 cm,
+- m) Edelkrebs 12 cm,
+- n) Dohlen- und Steinkrebs 9 cm.
 
 <sup>2</sup> Fische und Krebse, die das festgesetzte Fangmindestmass nicht erreichen, sind sofort und mit aller Sorgfalt ins Gewässer zurückzuversetzen. Die Angel ist von der Schnur abzuschneiden, wenn sie sich nicht ohne Verletzung des gefangenen Fisches entfernen lässt.
 
@@ -210,9 +206,9 @@ beschliesst:
 
 ###### § 17 c) Fangbeschränkungen
 
-<sup>1</sup> In Rhein, Aare, Reuss und Limmat dürfen Fischereiberechtigte gesamthaft pro Tag höchstens sechs Fische der Arten Forelle, Äsche und Hecht fangen. \*
+<sup>1</sup> In Rhein, Aare, Reuss und Limmat dürfen Fischereiberechtigte gesamthaft pro Tag höchstens sechs Fische der Arten Forelle und Hecht fangen. \*
 
-<sup>1<sup>bis</sup></sup> Für den Hallwilersee und die Aare, soweit sie die Grenze zwischen den Kantonen Aargau und Solothurn bildet, legen die beiden interkantonalen Verträge (§ 15 Abs. 4) die Fangbeschränkungen fest. \*
+<sup>1bis</sup> Für den Hallwilersee und die Aare, soweit sie die Grenze zwischen den Kantonen Aargau und Solothurn bildet, legen die beiden interkantonalen Verträge (§ 15 Abs. 4) die Fangbeschränkungen fest. \*
 
 <sup>2</sup> Pächterinnen und Pächter staatlicher Fischereireviere sowie Eigentümerinnen und Eigentümer bestehender privater Fischereirechte dürfen in ihrem Revier beziehungsweise Gewässerabschnitt Krebse fangen. Alle anderen Fischereiberechtigten dürfen den Krebsfang nur mit deren Einverständnis und mit Bewilligung der Fachstelle ausüben.
 
@@ -270,23 +266,11 @@ beschliesst:
 
 <sup>1</sup> Diese Verordnung tritt unter Vorbehalt der Genehmigung durch den Bund gleichzeitig mit dem Fischereigesetz des Kantons Aargau am 1. Juli 2013 in Kraft.
 
-Aarau, 12. Dezember 2012
+Aarau, 12. Dezember 2012 Regierungsrat Aargau Landammann HOCHULI Staatsschreiber GRÜNENFELDER
 
-Regierungsrat Aargau
+Genehmigung durch den Bund: 25. Juni 2013
 
-Landammann
-
-Hochuli
-
-Staatsschreiber
-
-Grünenfelder
-
-*Genehmigung durch den Bund: 25. Juni 2013*
-
-2013/3-03
-
-# Änderungstabelle - Nach Beschluss
+Änderungstabelle - Nach Beschluss
 
 | Beschluss | Inkrafttreten | Element | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
@@ -309,8 +293,11 @@ Grünenfelder
 | 13.03.2024 | 01.07.2024 | § 7 | aufgehoben | 2024/04-03 |
 | 13.03.2024 | 01.07.2024 | § 21 Abs. 3 | aufgehoben | 2024/04-03 |
 | 13.03.2024 | 01.07.2024 | § 21 Abs. 4 | aufgehoben | 2024/04-03 |
+| 29.04.2026 | 01.05.2026 | § 15 Abs. 2, lit. a) | geändert | 2026/04-01 |
+| 29.04.2026 | 01.05.2026 | § 16 Abs. 1, lit. b) | aufgehoben | 2026/04-01 |
+| 29.04.2026 | 01.05.2026 | § 17 Abs. 1 | geändert | 2026/04-01 |
 
-# Änderungstabelle - Nach Paragraph
+Änderungstabelle - Nach Paragraph
 
 | Element | Beschluss | Inkrafttreten | Änderung | AGS Fundstelle |
 |---|---|---|---|---|
@@ -324,11 +311,14 @@ Grünenfelder
 | § 10 Abs. 1, lit. c) | 27.10.2021 | 01.01.2022 | geändert | 2021/18-15 |
 | § 12 Abs. 1, lit. b) | 27.10.2021 | 01.01.2022 | aufgehoben | 2021/18-15 |
 | § 14 Abs. 1 | 27.10.2021 | 01.01.2022 | geändert | 2021/18-15 |
+| § 15 Abs. 2, lit. a) | 29.04.2026 | 01.05.2026 | geändert | 2026/04-01 |
 | § 15 Abs. 4 | 27.10.2021 | 01.01.2022 | eingefügt | 2021/18-15 |
 | § 16 Abs. 1, lit. a) | 27.10.2021 | 01.01.2022 | aufgehoben | 2021/18-15 |
+| § 16 Abs. 1, lit. b) | 29.04.2026 | 01.05.2026 | aufgehoben | 2026/04-01 |
 | § 16 Abs. 1, lit. i) | 27.10.2021 | 01.01.2022 | aufgehoben | 2021/18-15 |
 | § 16 Abs. 3 | 27.10.2021 | 01.01.2022 | eingefügt | 2021/18-15 |
 | § 17 Abs. 1 | 27.10.2021 | 01.01.2022 | geändert | 2021/18-15 |
+| § 17 Abs. 1 | 29.04.2026 | 01.05.2026 | geändert | 2026/04-01 |
 | § 17 Abs. 1<sup>bis</sup> | 27.10.2021 | 01.01.2022 | eingefügt | 2021/18-15 |
 | § 21 Abs. 3 | 13.03.2024 | 01.07.2024 | aufgehoben | 2024/04-03 |
 | § 21 Abs. 4 | 29.05.2019 | 30.06.2019 | eingefügt | 2019/3-17 |
