@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "550.600"
 title: "Verordnung über häusliche Gewalt"
 lang: "de"
-version: "2025-11-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/550.600/versions/3527/show_as_json"
+version: "2026-05-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/550.600/versions/3529/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19670"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über häusliche Gewalt
 
 (VhG)
 
-vom 14.09.2016 (Stand 01.11.2025)
+vom 14.09.2016 (Stand 01.05.2026)
 
 Der Staatsrat des Kantons Wallis
 
@@ -174,6 +174,14 @@ verordnet:[^1]
 - h) das Sozialwesen und die Strukturen für Personen mit Migrationshintergrund.
 
 # 4a Information der Involvierten infolge eines Polizeieinsatzes \*
+
+###### Art. 10b \* Kontaktaufnahme durch die Fachberatungsstellen
+
+<sup>1</sup> Die vom Kanton beauftragten Fachberatungsstellen kontaktieren die involvierten Personen infolge eines Polizeieinsatzes gemäss den mit der Kantonspolizei und der Staatsanwaltschaft festgelegten Modalitäten, um sie über die bestehenden Hilfsangebote zu informieren.
+
+<sup>2</sup> Kommt eine Person spontan auf den Polizeiposten, um selbst erlittene Gewalt anzuzeigen, werden die Informationen erst übermittelt, wenn dadurch keine Gefahr mehr besteht, die Sicherheit der Involvierten, die Ermittlung oder das Verfahren zu gefährden.
+
+<sup>3</sup> Mit Ausnahme der im Sinne von Artikel 17 des Gesetzes einer Massnahme unterstellten Personen sind die Betroffenen in keiner Weise verpflichtet, nach dieser Kontaktaufnahme einem Gespräch zuzustimmen. Auf ihr Begehren hin löschen die Fachberatungsstellen die von der Polizei übermittelten Daten.
 
 # 5 Fernhaltemassnahmen für Personen, die mutmasslich häusliche Gewalt ausgeübt haben \*
 
@@ -352,6 +360,7 @@ CSW BO/Abl. 4/2016, 39/2016
 | 29.10.2025 | 01.11.2025 | Art. 9 Abs. 4 | geändert | RO/AGS 2025-105 |
 | 29.10.2025 | 01.11.2025 | Art. 10a | eingefügt | RO/AGS 2025-105 |
 | 29.10.2025 | 01.11.2025 | Titel 4a | eingefügt | RO/AGS 2025-105 |
+| 29.10.2025 | 01.05.2026 | Art. 10b | eingefügt | RO/AGS 2025-105 |
 | 29.10.2025 | 01.11.2025 | Titel 5 | geändert | RO/AGS 2025-105 |
 | 29.10.2025 | 01.11.2025 | Art. 11 | Titel geändert | RO/AGS 2025-105 |
 | 29.10.2025 | 01.11.2025 | Art. 11 Abs. 1 | geändert | RO/AGS 2025-105 |
@@ -453,6 +462,7 @@ CSW BO/Abl. 4/2016, 39/2016
 | Art. 9 Abs. 4 | 29.10.2025 | 01.11.2025 | geändert | RO/AGS 2025-105 |
 | Art. 10a | 29.10.2025 | 01.11.2025 | eingefügt | RO/AGS 2025-105 |
 | Titel 4a | 29.10.2025 | 01.11.2025 | eingefügt | RO/AGS 2025-105 |
+| Art. 10b | 29.10.2025 | 01.05.2026 | eingefügt | RO/AGS 2025-105 |
 | Titel 5 | 29.10.2025 | 01.11.2025 | geändert | RO/AGS 2025-105 |
 | Art. 11 | 29.10.2025 | 01.11.2025 | Titel geändert | RO/AGS 2025-105 |
 | Art. 11 Abs. 1 | 29.10.2025 | 01.11.2025 | geändert | RO/AGS 2025-105 |

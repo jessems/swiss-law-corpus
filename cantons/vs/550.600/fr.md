@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "550.600"
 title: "Verordnung über häusliche Gewalt"
 lang: "fr"
-version: "2025-11-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/550.600/versions/3527/show_as_json"
+version: "2026-05-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/550.600/versions/3529/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19670"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Ordonnance<br>sur les violences domestiques
 
 (OVD)
 
-du 14.09.2016 (état 01.11.2025)
+du 14.09.2016 (état 01.05.2026)
 
 Le Conseil d'Etat du canton du Valais
 
@@ -174,6 +174,14 @@ ordonne:[^1]
 - h) l'action sociale et les structures en faveur des personnes migrantes.
 
 # 4a Information des personnes à la suite d'une intervention de police \*
+
+###### Art. 10b \* Prise de contact par les consultations spécialisées
+
+<sup>1</sup> Les consultations spécialisées mandatées par le canton contactent les personnes suite à une intervention de police, selon les modalités définies avec la police cantonale et le ministère public, pour les informer sur les aides existantes.
+
+<sup>2</sup> Si une personne vient de sa propre initiative dénoncer une situation la concernant au poste de police, la transmission des informations ne se fera qu’au moment où elle ne constitue plus un risque de compromettre la sécurité des personnes, l’enquête ou la procédure.
+
+<sup>3</sup> A l’exception des personnes sous le coup d'une mesure prononcée sur la base de l’article 17 de la loi, les personnes concernées n’ont aucune obligation d’accepter un entretien après cette prise de contact. A leur demande, les consultations spécialisées effacent les données transmises par la police.
 
 # 5 Mesures d'éloignement des personnes présumées avoir exercé un acte de violences domestiques \*
 
@@ -352,6 +360,7 @@ RCV BO/Abl. 4/2016, 39/2016
 | 29.10.2025 | 01.11.2025 | Art. 9 al. 4 | modifié | RO/AGS 2025-105 |
 | 29.10.2025 | 01.11.2025 | Art. 10a | introduit | RO/AGS 2025-105 |
 | 29.10.2025 | 01.11.2025 | Titre 4a | introduit | RO/AGS 2025-105 |
+| 29.10.2025 | 01.05.2026 | Art. 10b | introduit | RO/AGS 2025-105 |
 | 29.10.2025 | 01.11.2025 | Titre 5 | modifié | RO/AGS 2025-105 |
 | 29.10.2025 | 01.11.2025 | Art. 11 | titre modifié | RO/AGS 2025-105 |
 | 29.10.2025 | 01.11.2025 | Art. 11 al. 1 | modifié | RO/AGS 2025-105 |
@@ -453,6 +462,7 @@ RCV BO/Abl. 4/2016, 39/2016
 | Art. 9 al. 4 | 29.10.2025 | 01.11.2025 | modifié | RO/AGS 2025-105 |
 | Art. 10a | 29.10.2025 | 01.11.2025 | introduit | RO/AGS 2025-105 |
 | Titre 4a | 29.10.2025 | 01.11.2025 | introduit | RO/AGS 2025-105 |
+| Art. 10b | 29.10.2025 | 01.05.2026 | introduit | RO/AGS 2025-105 |
 | Titre 5 | 29.10.2025 | 01.11.2025 | modifié | RO/AGS 2025-105 |
 | Art. 11 | 29.10.2025 | 01.11.2025 | titre modifié | RO/AGS 2025-105 |
 | Art. 11 al. 1 | 29.10.2025 | 01.11.2025 | modifié | RO/AGS 2025-105 |
