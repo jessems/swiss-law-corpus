@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "172.200"
 title: "Verordnung über das Personal des Staates Wallis"
 lang: "de"
-version: "2026-01-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/172.200/versions/3532/show_as_json"
+version: "2026-05-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/172.200/versions/3616/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32193"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über das Personal des Staates Wallis
 
 (kVPers)
 
-vom 22.06.2011 (Stand 01.01.2026)
+vom 22.06.2011 (Stand 01.05.2026)
 
 Der Staatsrat des Kantons Wallis
 
@@ -288,6 +288,10 @@ verordnet:
 - e) Weigerung, an obligatorischen Schulungen teilzunehmen, die für die Ausübung der Funktion erforderlich sind, oder
 - f) Aufhebung oder Änderung der Stelle.
 
+###### Art. 24b \* Aufhebung der Funktion
+
+<sup>1</sup> Die Höhe der Entschädigung wird von der Anstellungsbehörde im Rahmen des kGPers und gemäss der vom Staatsrat festgelegten Entschädigungstabelle festgesetzt.
+
 ###### Art. 25 Fristlose Auflösung aus wichtigen Gründen
 
 <sup>1</sup> Das Verfahren zur Auflösung des Dienstverhältnisses aus wichtigen Gründen muss nach der Kenntnisnahme der wichtigen Gründe eingeleitet werden und der Entscheid muss innerhalb einer kurzen Frist, jedoch unter Berücksichtigung der Erfordernisse der Untersuchung, erfolgen.
@@ -298,9 +302,9 @@ verordnet:
 
 <sup>2</sup> Im Falle einer Befreiung von der Arbeitspflicht, wird der Feriensaldo und eventuelle Überstunden gestrichen.
 
-###### Art. 27 Konsequenzen einer juristisch unbegründeten Auflösung
+###### Art. 27 Konsequenzen einer rechtlich unbegründeten Auflösung \*
 
-<sup>1</sup> Die Höhe der Entschädigung legt der Staatsrat im Rahmen des kGPers fest.
+<sup>1</sup> Die Höhe der Entschädigung wird von der Anstellungsbehörde im Rahmen des kGPers und gemäss der vom Staatsrat festgelegten Entschädigungstabelle festgesetzt. \*
 
 ###### Art. 28 Abänderung und Auflösung einer Anstellung mit einem öffentlich-rechtlichen Vertrag
 
@@ -606,6 +610,9 @@ CSW BO/Abl. 26/2011
 | 20.11.2024 | 01.01.2025 | Art. 21 Abs. 3 | geändert | RO/AGS 2024-133 |
 | 20.11.2024 | 01.01.2025 | Art. 21 Abs. 4 | geändert | RO/AGS 2024-133 |
 | 19.11.2025 | 01.01.2026 | Art. 34b | eingefügt | RO/AGS 2025-116 |
+| 17.06.2026 | 01.05.2026 | Art. 24b | eingefügt | RO/AGS 2026-070 |
+| 17.06.2026 | 01.05.2026 | Art. 27 | Titel geändert | RO/AGS 2026-070 |
+| 17.06.2026 | 01.05.2026 | Art. 27 Abs. 1 | geändert | RO/AGS 2026-070 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -635,6 +642,9 @@ CSW BO/Abl. 26/2011
 | Art. 24 Abs. 2, b) | 18.12.2019 | 01.01.2020 | aufgehoben | RO/AGS 2020-011 |
 | Art. 24 Abs. 3 | 18.12.2019 | 01.01.2020 | geändert | RO/AGS 2020-011 |
 | Art. 24a | 18.12.2019 | 01.01.2020 | eingefügt | RO/AGS 2020-011 |
+| Art. 24b | 17.06.2026 | 01.05.2026 | eingefügt | RO/AGS 2026-070 |
+| Art. 27 | 17.06.2026 | 01.05.2026 | Titel geändert | RO/AGS 2026-070 |
+| Art. 27 Abs. 1 | 17.06.2026 | 01.05.2026 | geändert | RO/AGS 2026-070 |
 | Art. 29a | 26.10.2022 | 01.11.2022 | eingefügt | RO/AGS 2022-078 |
 | Art. 31a | 18.12.2019 | 01.01.2020 | eingefügt | RO/AGS 2020-011 |
 | Art. 32 Abs. 1 | 18.12.2019 | 01.01.2020 | geändert | RO/AGS 2020-011 |
