@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "172.4"
 title: "Gesetz betreffend die Besoldung der Angestellten des Staates Wallis"
 lang: "fr"
-version: "2020-01-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/172.4/versions/2581/show_as_json"
+version: "2026-05-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/172.4/versions/3607/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19098"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Loi<br>fixant le traitement des employés de l'Etat du Valais
 
-du 12.11.1982 (état 01.01.2020)
+du 12.11.1982 (état 01.05.2026)
 
 vu les articles 41 alinéa 1 lettre d et 42 de la Constitution cantonale;
 
@@ -218,11 +218,11 @@ ordonne:
 
 ###### Art. 19a \* Renchérissement
 
-<sup>1</sup> Les éléments du traitement, à l'exception des allocations sociales et des indemnités, sont adaptés au renchérissement une fois par an, le 1<sup>er</sup> janvier, sur la base de l'indice suisse des prix à la consommation du mois de décembre précédent. \*
+<sup>1</sup> Les éléments du traitement, à l'exception des allocations sociales et des indemnités, sont adaptés au renchérissement une fois par an, le 1<sup>er</sup> janvier, sur la base de l'indice suisse des prix à la consommation du mois de mars précédent. \*
 
-<sup>2</sup> Si la situation du ménage financier de l'Etat l'exige, le Conseil d'Etat peut décider, à titre exceptionnel, de ne pas verser tout ou partie de l'allocation de renchérissement.
+<sup>2</sup> Si la situation du ménage financier de l'Etat l'exige, le Conseil d'Etat peut décider de ne pas verser tout ou partie de l'allocation de renchérissement. \*
 
-<sup>3</sup> L'adaptation au renchérissement non effectuée peut, selon la situation financière de l'Etat, faire l'objet d'un rattrapage en tout ou en partie, sans compensation.
+<sup>3</sup> L'adaptation au renchérissement non effectuée peut, selon la situation financière de l'Etat, faire l'objet d'un rattrapage en tout ou en partie, sans compensation, dans le cadre du processus budgétaire. \*
 
 # 3 Allocations sociales
 
@@ -355,6 +355,10 @@ Vendredi-Saint, lundi de Pâques, 1<sup>er</sup> mai (demi-journée), lundi de P
 ###### Art. 32 \* Entrée en vigueur
 
 <sup>1</sup> Le Conseil d'Etat fixe l'entrée en vigueur de la présente loi.
+
+###### Art. T1-1 \* Disposition transitoire de la modification du 19 décembre 2025
+
+<sup>1</sup> L’adaptation au renchérissement au 1<sup>er</sup> janvier qui suit l’année d’entrée en vigueur de la modification du 19 décembre 2025 est calculée selon la différence entre l’indice suisse des prix à la consommation (IPC) de mars de l’année en cours et l’IPC de décembre de l’année précédente.
 
 # A1 Annexe 1 à l'article 3 alinéa 1
 
@@ -492,6 +496,10 @@ RCV RO/AGS 1982 f 65 | d 67
 | 14.12.2018 | 01.01.2020 | Art. 26g | introduit | RO/AGS 2019-105, 2019-106 |
 | 14.12.2018 | 01.01.2020 | Art. 26h | introduit | RO/AGS 2019-105, 2019-106 |
 | 14.12.2018 | 01.01.2020 | Art. 27a al. 1 | modifié | RO/AGS 2019-105, 2019-106 |
+| 19.12.2025 | 01.05.2026 | Art. 19a al. 1 | modifié | RO/AGS 2026-060 |
+| 19.12.2025 | 01.05.2026 | Art. 19a al. 2 | modifié | RO/AGS 2026-060 |
+| 19.12.2025 | 01.05.2026 | Art. 19a al. 3 | modifié | RO/AGS 2026-060 |
+| 19.12.2025 | 01.05.2026 | Art. T1-1 | introduit | RO/AGS 2026-060 |
 
 # Tableau des modifications par disposition
 
@@ -546,6 +554,9 @@ RCV RO/AGS 1982 f 65 | d 67
 | Art. 18a | 20.06.1995 | 01.01.1996 | introduit | RO/AGS 1995 f 34, 171 \| d 36, 176, 1998 313 f \| d 341 |
 | Art. 19a | 20.06.1995 | 01.01.1996 | introduit | RO/AGS 1995 f 34, 171 \| d 36, 176, 1998 313 f \| d 341 |
 | Art. 19a al. 1 | 11.09.2008 | 01.01.2009 | modifié | BO/Abl. 39/2008, 41/2008 |
+| Art. 19a al. 1 | 19.12.2025 | 01.05.2026 | modifié | RO/AGS 2026-060 |
+| Art. 19a al. 2 | 19.12.2025 | 01.05.2026 | modifié | RO/AGS 2026-060 |
+| Art. 19a al. 3 | 19.12.2025 | 01.05.2026 | modifié | RO/AGS 2026-060 |
 | Art. 20 | 20.06.1995 | 01.01.1996 | abrogé | RO/AGS 1995 f 34, 171 \| d 36, 176, 1998 313 f \| d 341 |
 | Art. 20 | 11.09.2008 | 01.01.2009 | remis en vigueur | BO/Abl. 39/2008, 41/2008 |
 | Art. 20 al. 1 | 12.11.1993 | 01.01.1994 | modifié | RO/AGS 1993 f 33 \| d 38 |
@@ -574,6 +585,7 @@ RCV RO/AGS 1982 f 65 | d 67
 | Art. 31 | 12.11.1993 | 01.01.1994 | abrogé | RO/AGS 1993 f 33 \| d 38 |
 | Art. 31 al. 1 | 20.06.1990 | 01.09.1990 | modifié | RO/AGS 1990 f 57 \| 58 |
 | Art. 32 | 20.06.1995 | 01.01.1996 | révisé totalement | RO/AGS 1995 f 34, 171 \| d 36, 176, 1998 313 f \| d 341 |
+| Art. T1-1 | 19.12.2025 | 01.05.2026 | introduit | RO/AGS 2026-060 |
 | Art. A1-1 | 18.11.1988 | 01.01.1989 | révisé totalement | RO/AGS 1988 f 107 \| d 103 |
 | Art. A1-1 | 20.06.1990 | 01.09.1990 | révisé totalement | RO/AGS 1990 f 57 \| 58 |
 | Art. A1-1 | 20.06.1995 | 01.01.1996 | révisé totalement | RO/AGS 1995 f 34, 171 \| d 36, 176, 1998 313 f \| d 341 |

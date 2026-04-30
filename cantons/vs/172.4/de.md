@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "172.4"
 title: "Gesetz betreffend die Besoldung der Angestellten des Staates Wallis"
 lang: "de"
-version: "2020-01-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/172.4/versions/2581/show_as_json"
+version: "2026-05-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/172.4/versions/3607/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19098"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Gesetz<br>betreffend die Besoldung der Angestellten des Staates Wallis
 
-vom 12.11.1982 (Stand 01.01.2020)
+vom 12.11.1982 (Stand 01.05.2026)
 
 Der Grosse Rat des Kantons Wallis
 
@@ -220,11 +220,11 @@ verordnet:
 
 ###### Art. 19a \* Teuerung
 
-<sup>1</sup> Die Lohnbestandteile mit Ausnahme der Sozialzulagen und der Entschädigungen werden einmal pro Jahr am 1. Januar aufgrund des Landesindexes der Konsumentenpreise des vorherigen Monats Dezember der Teuerung angepasst. \*
+<sup>1</sup> Die Lohnbestandteile mit Ausnahme der Sozialzulagen und der Entschädigungen werden einmal pro Jahr am 1. Januar auf der Grundlage des Landesindexes der Konsumentenpreise des vorherigen Monats März der Teuerung angepasst. \*
 
-<sup>2</sup> Sofern es die Finanzlage des Staates erfordert, kann der Staatsrat beschliessen, die Teuerungszulage ausnahmsweise ganz oder teilweise nicht auszubezahlen.
+<sup>2</sup> Sofern es die Finanzlage des Staates erfordert, kann der Staatsrat beschliessen, die Teuerungszulage ganz oder teilweise nicht auszubezahlen. \*
 
-<sup>3</sup> Die nicht vorgenommene Anpassung an die Teuerung kann je nach finanzieller Situation des Staates ohne Kompensation ganz oder teilweise nachgeholt werden.
+<sup>3</sup> Die nicht vorgenommene Anpassung an die Teuerung kann je nach finanzieller Situation des Staates im Rahmen des Budgetprozesses ohne Kompensation ganz oder teilweise nachgeholt werden. \*
 
 # 3 Sozialzulagen
 
@@ -357,6 +357,10 @@ Karfreitag, Ostermontag, 1. Mai (1/2 Tag), Pfingstmontag, 1. August, 24. Dezembe
 ###### Art. 32 \* Inkrafttreten
 
 <sup>1</sup> Der Staatsrat bestimmt das Inkrafttreten des vorliegenden Gesetzes.
+
+###### Art. T1-1 \* Übergangsbestimmung der Änderung vom 19. Dezember 2025
+
+<sup>1</sup> Die Teuerungsanpassung auf den 1. Januar, der auf das Jahr des Inkrafttretens der Änderung vom 19. Dezember 2025 folgt, wird gemäss der Differenz zwischen dem Landesindex der Konsumentenpreise (LIK) vom März des laufenden Jahres und dem LIK vom Dezember des Vorjahres berechnet.
 
 # A1 Anhang 1 zu Artikel 3 Absatz 1
 
@@ -494,6 +498,10 @@ CSW RO/AGS 1982 f 65 | d 67
 | 14.12.2018 | 01.01.2020 | Art. 26g | eingefügt | RO/AGS 2019-105, 2019-106 |
 | 14.12.2018 | 01.01.2020 | Art. 26h | eingefügt | RO/AGS 2019-105, 2019-106 |
 | 14.12.2018 | 01.01.2020 | Art. 27a Abs. 1 | geändert | RO/AGS 2019-105, 2019-106 |
+| 19.12.2025 | 01.05.2026 | Art. 19a Abs. 1 | geändert | RO/AGS 2026-060 |
+| 19.12.2025 | 01.05.2026 | Art. 19a Abs. 2 | geändert | RO/AGS 2026-060 |
+| 19.12.2025 | 01.05.2026 | Art. 19a Abs. 3 | geändert | RO/AGS 2026-060 |
+| 19.12.2025 | 01.05.2026 | Art. T1-1 | eingefügt | RO/AGS 2026-060 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -548,6 +556,9 @@ CSW RO/AGS 1982 f 65 | d 67
 | Art. 18a | 20.06.1995 | 01.01.1996 | eingefügt | RO/AGS 1995 f 34, 171 \| d 36, 176, 1998 313 f \| d 341 |
 | Art. 19a | 20.06.1995 | 01.01.1996 | eingefügt | RO/AGS 1995 f 34, 171 \| d 36, 176, 1998 313 f \| d 341 |
 | Art. 19a Abs. 1 | 11.09.2008 | 01.01.2009 | geändert | BO/Abl. 39/2008, 41/2008 |
+| Art. 19a Abs. 1 | 19.12.2025 | 01.05.2026 | geändert | RO/AGS 2026-060 |
+| Art. 19a Abs. 2 | 19.12.2025 | 01.05.2026 | geändert | RO/AGS 2026-060 |
+| Art. 19a Abs. 3 | 19.12.2025 | 01.05.2026 | geändert | RO/AGS 2026-060 |
 | Art. 20 | 20.06.1995 | 01.01.1996 | aufgehoben | RO/AGS 1995 f 34, 171 \| d 36, 176, 1998 313 f \| d 341 |
 | Art. 20 | 11.09.2008 | 01.01.2009 | wieder in Kraft | BO/Abl. 39/2008, 41/2008 |
 | Art. 20 Abs. 1 | 12.11.1993 | 01.01.1994 | geändert | RO/AGS 1993 f 33 \| d 38 |
@@ -576,6 +587,7 @@ CSW RO/AGS 1982 f 65 | d 67
 | Art. 31 | 12.11.1993 | 01.01.1994 | aufgehoben | RO/AGS 1993 f 33 \| d 38 |
 | Art. 31 Abs. 1 | 20.06.1990 | 01.09.1990 | geändert | RO/AGS 1990 f 57 \| 58 |
 | Art. 32 | 20.06.1995 | 01.01.1996 | totalrevidiert | RO/AGS 1995 f 34, 171 \| d 36, 176, 1998 313 f \| d 341 |
+| Art. T1-1 | 19.12.2025 | 01.05.2026 | eingefügt | RO/AGS 2026-060 |
 | Art. A1-1 | 18.11.1988 | 01.01.1989 | totalrevidiert | RO/AGS 1988 f 107 \| d 103 |
 | Art. A1-1 | 20.06.1990 | 01.09.1990 | totalrevidiert | RO/AGS 1990 f 57 \| 58 |
 | Art. A1-1 | 20.06.1995 | 01.01.1996 | totalrevidiert | RO/AGS 1995 f 34, 171 \| d 36, 176, 1998 313 f \| d 341 |
