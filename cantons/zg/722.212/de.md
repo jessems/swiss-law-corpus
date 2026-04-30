@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "722.212"
 title: "Reglement zum Gesetz über den Feuerschutz"
 lang: "de"
-version: "2024-01-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/722.212/versions/2513/show_as_json"
+version: "2026-05-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/722.212/versions/2998/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/34135"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Reglement<br>zum Gesetz über den Feuerschutz
 
 (Feuerschutzreglement, FSR)
 
-Vom 24. November 2022 (Stand 1. Januar 2024)
+Vom 24. November 2022 (Stand 1. Mai 2026)
 
 Der Verwaltungsrat der Gebäudeversicherung Zug,
 
@@ -85,71 +85,86 @@ beschliesst:
 
 <sup>2</sup> Die Rahmenbedingungen zu den einzelnen Stützpunktaufgaben wie beispielsweise die finanzielle Abgeltung, das Einsatzgebiet, die Vorhalteleistungen und Ressourcen, Vereinbarungen und gesetzliche Grundlagen sind in den jeweiligen Leistungsvereinbarungen mit den Trägern der Stützpunktaufgaben festgelegt und beschrieben.
 
-### 3.1.1. Stützpunktaufgaben - Intervention Brand
+### 3.1.1. … \*
 
-###### Ziff. 8 Höhenrettungsgerät
+###### Ziff. 8 Rettungsgerät \*
 
-<sup>1</sup> Die Stützpunktaufgabe besteht in der Unterstützung der Zuger Gemeindefeuerwehren mit einem Höhenrettungsgerät zwecks Rettungen, Flucht- und Angriffswegen für die Einsatzkräfte oder Brandbekämpfung aus der Höhe.
+<sup>1</sup> Die Stützpunktaufgabe besteht in der Unterstützung der Zuger Gemeindefeuerwehren mit einem Rettungsgerät zwecks: \*
 
-###### Ziff. 9 Atemschutz
+- a) \* Rettung von Personen bei Brandereignissen;
+- b) \* Schaffung von Flucht- und Angriffswegen für die Einsatzkräfte bei Brandereignissen;
+- c) \* Brandbekämpfung aus der Höhe;
+- d) \* Rettung von Personen aus misslichen Lagen und Notlagen.
 
-<sup>1</sup> Die Stützpunktaufgabe besteht in der Unterstützung der Zuger Gemeindefeuerwehren mit zusätzlichem Atemschutz.
+<sup>2</sup> Die Stützpunktaufgabe besteht in der Unterstützung der Rettungsdienste mit einem Rettungsgerät zwecks Rettung von Personen in der Höhe und Tiefe sowie in unwegsamem Gelände. \*
+
+###### Ziff. 9 Unterstützung Gemeindefeuerwehren bei Brandereignissen \*
+
+<sup>1</sup> Die Stützpunktaufgabe besteht in der Unterstützung der Zuger Gemeindefeuerwehren bei Brandereignissen mit: \*
+
+- a) \* zusätzlichem Atemschutz;
+- b) \* Löschschaum und Netzmittel;
+- c) \* schwerem Wassertransport;
+- d) \* speziellen Mitteln zur Bekämpfung von Wald- und Flurbränden.
 
 ###### Ziff. 10 Ersteinsatzelement
 
 <sup>1</sup> Die Stützpunktaufgabe besteht in der Unterstützung der Zuger Gemeindefeuerwehren mit einem Ersteinsatzelement.
 
-###### Ziff. 11 Löschschaum und Netzmittel
+###### Ziff. 11 Sprungpolster \*
 
-<sup>1</sup> Die Stützpunktaufgabe besteht in der Unterstützung der Zuger Gemeindefeuerwehren mit Löschschaum und Netzmittel.
+<sup>1</sup> Die Stützpunktaufgabe besteht in der Unterstützung der Zuger Gemeindefeuerwehren mit einem Sprungpolster zwecks Rettung von Personen: \*
 
-###### Ziff. 12 Schwerer Wassertransport
+- a) \* bei Brandereignissen;
+- b) \* aus misslichen Lagen und Notlagen.
 
-<sup>1</sup> Die Stützpunktaufgabe besteht in der Unterstützung der Zuger Gemeindefeuerwehren mit schwerem Wassertransport.
+<sup>2</sup> Die Stützpunktaufgabe besteht in der Unterstützung der Zuger Polizei und der Rettungsdienste mit einem Sprungpolster zwecks Rettung von Personen aus misslichen Lagen und Notlagen. \*
 
-###### Ziff. 13 Nationalstrassen und Eisenbahnanlagen SBB
+###### Ziff. 12 \* …
 
-<sup>1</sup> Die Stützpunktaufgabe besteht in der Intervention bei Bränden auf den Nationalstrassen und ihren Bestandteilen und auf den Eisenbahnanlagen der SBB.
+###### Ziff. 13 Intervention auf Nationalstrassen und Eisenbahnanlagen SBB \*
 
-###### Ziff. 14 Tunnel
+<sup>1</sup> Die Stützpunktaufgabe besteht in der Intervention auf den Nationalstrassen und ihren Bestandteilen und auf den Eisenbahnanlagen der SBB zwecks: \*
 
-<sup>1</sup> Die Stützpunktaufgabe besteht in der Intervention bei Bränden in den Tunneln auf den Nationalstrassen und ihren Bestandteilen, den Kantonsstrassen und den Eisenbahnanlagen der SBB.
+- a) \* Rettung von Personen;
+- b) \* Brandbekämpfung;
+- c) \* Intervention in unterirdischen Verkehrsanlagen (Tunneln);
+- d) \* Bewältigung von Ereignissen mit atomaren, biologischen und chemischen Gefahrenstoffen;
+- e) \* Bewältigung von Elementarereignissen.
 
-###### Ziff. 15 Vegetationsbrände
+###### Ziff. 14 Unterirdische Verkehrsanlagen (Tunnel) \*
 
-<sup>1</sup> Die Stützpunktaufgabe besteht in der Unterstützung der Zuger Gemeindefeuerwehren bei Wald- und Flurbränden mit speziellen Mitteln.
+<sup>1</sup> Die Stützpunktaufgabe besteht in der Intervention bei Bränden in den unterirdischen Verkehrsanlagen (Tunneln). \*
 
-### 3.1.2. Stützpunktaufgaben - Intervention ABC
+###### Ziff. 15 \* …
 
-###### Ziff. 16 Strahlenwehr (A-Wehr) und Biologiewehr (B-Wehr)
+### 3.1.2. … \*
 
-<sup>1</sup> Die Stützpunktaufgabe besteht in der Erstintervention und der Unterstützung der Einsatzkräfte (A/B-Wehr) bei Ereignissen mit atomaren oder biologischen Gefahrenstoffen.
+###### Ziff. 16 Strahlenwehr (A-Wehr), Biologiewehr (B-Wehr) und Öl- und Chemiewehr (C-Wehr) \*
 
-###### Ziff. 17 Öl- und Chemiewehr (C-Wehr)
+<sup>1</sup> Die Stützpunktaufgabe besteht in der: \*
 
-<sup>1</sup> Die Stützpunktaufgabe besteht in der Intervention bei Ereignissen mit chemischen Gefahrenstoffen.
+- a) \* Erstintervention und Unterstützung der Einsatzkräfte (A/B-Wehr) bei Ereignissen mit atomaren oder biologischen Gefahrenstoffen;
+- b) \* Intervention bei Ereignissen mit chemischen Gefahrenstoffen;
+- c) \* Intervention bei Ereignissen mit Gefahrenstoffen auf den kantonalen Gewässern Zugersee, Ägerisee, Lorze, Reuss und Sihl sowie auf weiteren Gewässern im Kanton Zug, wenn eine Intervention vom Ufer aus nicht möglich ist.
 
-###### Ziff. 18 Ölwehr Gewässer
+###### Ziff. 17 Brandbekämpfung auf Gewässern \*
 
-<sup>1</sup> Die Stützpunktaufgabe besteht in der Intervention bei Ereignissen mit Gefahrenstoffen auf den kantonalen Gewässern Zugersee, Ägerisee, Lorze, Reuss und Sihl sowie auf weiteren Gewässern im Kanton Zug, wenn eine Intervention vom Ufer aus nicht möglich ist.
+<sup>1</sup> Die Stützpunktaufgabe besteht in der Intervention bei Bränden auf Gewässern oder der seeseitigen Unterstützung bei Bränden am Ufer oder in Ufernähe mit speziellen Mitteln. \*
 
-###### Ziff. 19 ABC-Wehr auf Nationalstrassen und Eisenbahnlagen SBB
+###### Ziff. 18 \* …
 
-<sup>1</sup> Die Stützpunktaufgabe besteht in der Intervention bei Ereignissen mit chemischen Gefahrenstoffen sowie der Erstintervention und der Unterstützung der Einsatzkräfte (A/B-Wehr) bei Ereignissen mit atomaren und biologischen Gefahrenstoffen auf Nationalstrassen und ihren Bestandteilen und auf den Eisenbahnanlagen der SBB.
+###### Ziff. 19 \* …
 
-### 3.1.3. Stützpunktaufgaben - Hilfe in Notlagen für Mensch und Tier / Technische Hilfeleistungen
+### 3.1.3. … \*
 
-###### Ziff. 20 Sicherungs- und Rettungstechnik (SRT)
-
-<sup>1</sup> Die Stützpunktaufgabe besteht in der Intervention mittels Sicherungs- und Rettungstechnik Stufe 2 gemäss Konzept SRT der Gebäudeversicherung Zug.
+###### Ziff. 20 \* …
 
 ###### Ziff. 21 Tierrettung
 
-<sup>1</sup> Die Stützpunktaufgabe besteht in der Unterstützung der Zuger Gemeindefeuerwehren bei Grosstierrettungen mit speziellen Mitteln.
+<sup>1</sup> Die Stützpunktaufgabe besteht in der Unterstützung der Zuger Gemeindefeuerwehren bei der Rettung von Grosstieren mit speziellen Mitteln und Rettungssystemen. \*
 
-###### Ziff. 22 Höhenrettungsgerät
-
-<sup>1</sup> Die Stützpunktaufgabe besteht in der Unterstützung der Zuger Gemeindefeuerwehren mit einem Höhenrettungsfahrzeug.
+###### Ziff. 22 \* …
 
 ###### Ziff. 23 Betreuung
 
@@ -157,29 +172,27 @@ beschliesst:
 
 ###### Ziff. 24 Elementarereignisse
 
-<sup>1</sup> Die Stützpunktaufgabe besteht in der Unterstützung der Zuger Gemeindefeuerwehren mit Sandsäcken bei der Bewältigung von Elementarereignissen.
+<sup>1</sup> Die Stützpunktaufgabe besteht in der Unterstützung der Zuger Gemeindefeuerwehren mit speziellen Mitteln bei der Bewältigung von Elementarereignissen. \*
 
-###### Ziff. 25 Strassenrettung
+###### Ziff. 25 Strassenrettung / Personenrettung / Sicherungs- und Rettungstechnik (SRT) \*
 
-<sup>1</sup> Die Stützpunktaufgabe besteht in der Rettung von Personen aus verunfallten Fahrzeugen mit hydraulischen und speziellen Mitteln auf den kantonalen, kommunalen und privaten Strassen sowie auf den Nationalstrassen und ihren Bestandteilen.
+<sup>1</sup> Die Stützpunktaufgabe besteht in der Rettung von Personen: \*
 
-###### Ziff. 26 Rettung auf Eisenbahnanlagen
+- a) \* aus verunfallten Fahrzeugen mit speziellen Mitteln und Rettungssystemen;
+- b) \* aus misslichen Lagen und Notlagen mit speziellen Mitteln und Rettungssystemen;
+- c) \* mittels Sicherungs- und Rettungstechnik gemäss Konzept SRT der Gebäudeversicherung Zug.
 
-<sup>1</sup> Die Stützpunktaufgabe besteht in der Rettung von verunfallten Personen mit hydraulischen und speziellen Mitteln auf den Eisenbahnanlagen der SBB.
+###### Ziff. 26 \* …
 
 ###### Ziff. 27 Einsatzdrohne
 
 <sup>1</sup> Die Stützpunktaufgabe besteht in der Unterstützung der Zuger Gemeindefeuerwehren mit einer Einsatzdrohne bei Gebäudebränden, Wald- und Flurbränden, Elementarereignissen, Suchen nach Personen und Tieren, Ereignissen mit Gefahrenstoffen auf Gewässern und dgl.
 
-### 3.1.4. Stützpunktaufgaben - Intervention Verbundsystem Bevölkerungsschutz und Dritte
+### 3.1.4. … \*
 
-###### Ziff. 28 Unterstützung Rettungsdienst mit Höhenrettungsgerät
+###### Ziff. 28 \* …
 
-<sup>1</sup> Die Stützpunktaufgabe besteht in der Unterstützung der Rettungsdienste zur Rettung von Personen in der Höhe und Tiefe sowie in unwegsamem Gelände mit einem Höhenrettungsgerät und speziellen Mitteln.
-
-###### Ziff. 29 Unterstützung Rettungsdienst bei Rettung stark übergewichtiger Personen
-
-<sup>1</sup> Die Stützpunktaufgabe besteht in der Unterstützung der Rettungsdienste bei der Rettung von stark übergewichtigen Personen (>180 kg) in der Höhe und Tiefe sowie in unwegsamem Gelände mit einem Höhenrettungsgerät und speziellen Mitteln.
+###### Ziff. 29 \* …
 
 ###### Ziff. 30 Bergung toter Personen
 
@@ -195,7 +208,7 @@ beschliesst:
 
 ###### Ziff. 33 Einsatzführung bei Grossereignissen
 
-<sup>1</sup> Die Stützpunktaufgabe besteht in der Einsatzkoordination Front bei grösseren und grossen Ereignissen sowie in der Bereichsleitung oder Gesamteinsatzleitung zusammen mit den Partnerorganisationen des Verbundsystems Bevölkerungsschutz im Rahmen der Einsatzführung bei Grossereignissen.
+<sup>1</sup> Die Stützpunktaufgabe besteht in der Unterstützung der übergeordneten Führungsorgane in der Einsatzführung, Einsatzkoordination und Führungsunterstützung mit personellen Ressourcen bei grossen Alltagsereignissen und Grossereignissen gemäss Konzept Einsatzführung der Gebäudeversicherung Zug. \*
 
 ###### Ziff. 34 Taktisches Feuerwehrelement (TFE)
 
@@ -205,11 +218,9 @@ beschliesst:
 
 <sup>1</sup> Die Stützpunktaufgabe besteht im Transport, Aufbau und in der Energieversorgung der mobilen Sanitätshilfsstelle.
 
-### 3.1.5. Stützpunktaufgaben - Leistungen für die Gebäudeversicherung Zug
+### 3.1.5. … \*
 
-###### Ziff. 36 Ausbildung der Gebäudeversicherung Zug
-
-<sup>1</sup> Die Stützpunktaufgabe besteht in der Unterstützung der Ausbildung der Gebäudeversicherung Zug hinsichtlich Logistik, Material und Infrastruktur sowie in der Bewirtschaftung der Bekleidung des Ausbildungspersonals der Gebäudeversicherung Zug.
+###### Ziff. 36 \* …
 
 ###### Ziff. 37 Notalarmierung
 
@@ -241,7 +252,7 @@ beschliesst:
 <sup>1</sup> Folgende Einsätze werden nach Aufwand verrechnet:
 
 - a) Intervention bei Ereignissen mit atomaren, biologischen oder chemischen Gefahrenstoffen sowie mit weiteren die Umwelt gefährdenden Stoffen
-- b) Intervention bei Strassenrettungen, Personenrettungen und Tierrettungen
+- b) \* Intervention bei Strassen-, Personen- und Tierrettungen
 - c) Wasserwehr (exkl. Elementarereignisse)
 - d) Bergung von Fahrzeugen, Maschinen etc.
 - e) Personenbefreiung aus misslicher Lage (insbesondere steckengebliebene Aufzüge, Person hat sich ein- bzw. ausgeschlossen)
@@ -430,7 +441,7 @@ beschliesst:
 - a) Tanklöschfahrzeug, Fr. 223'000.–
 - b) Atemschutzfahrzeug, Fr. 111'000.–
 - c) Pionierfahrzeug, Fr. 200'000.–
-- d) Transportfahrzeug, Fr. 45'000.–
+- d) \* Transportfahrzeug (Führerausweis-Kategorie B): bei fossilem Antrieb, Fr. 45'000.–; bei elektrischem Antrieb (inkl. Hybrid und Plug-in-Hybrid), Fr. 54'000.–.
 - e) Ersteinsatzlöschfahrzeug, Fr. 134'000.–
 
 <sup>2b</sup> Diese Beiträge sind an die Indexierung der Versicherungswerte der Gebäudeversicherung Zug gebunden. \*
@@ -473,7 +484,7 @@ beschliesst:
 
 ###### Ziff. 57 Ersatzbeschaffungen
 
-<sup>1</sup> Bei Ersatzbeschaffungen für Feuerwehrfahrzeuge kann ein Beitrag frühestens geltend gemacht werden nach:
+<sup>1</sup> Bei Ersatzbeschaffungen für Feuerwehrfahrzeuge kann ein Beitrag frühestens nach Ablauf der nachfolgend genannten Jahre geltend gemacht werden, wobei die Daten der Inverkehrssetzung des zu ersetzenden und des neuen Fahrzeugs für die Berechnung der Anzahl Jahre massgebend sind: \*
 
 - a) \* 20 Jahren für ein Tanklöschfahrzeug
 - b) \* 15 Jahren für ein Atemschutzfahrzeug
@@ -505,9 +516,21 @@ beschliesst:
 
 <sup>2</sup> Sie schliesst dazu eine entsprechende Vereinbarung mit den Gemeinden ab.
 
-###### Ziff. 60 Fahrzeuge der Stützpunktfeuerwehr oder der Träger von Stützpunktaufgaben
+###### Ziff. 60 Finanzierung von Fahrzeugen der Stützpunktfeuerwehr oder der Träger von Stützpunktaufgaben \*
 
-<sup>1</sup> Die Beiträge an Fahrzeuge sind Bestandteil der entsprechenden Leistungsvereinbarung zwischen der Stützpunktfeuerwehr respektive den Trägern von Stützpunktaufgaben und der Gebäudeversicherung Zug.
+<sup>1</sup> Die Gebäudeversicherung Zug übernimmt die Anschaffungskosten von Stützpunktfahrzeugen in folgendem Umfang: \*
+
+- a) \* Einsatzleitfahrzeug, 90%
+- b) \* Rettungsgerät, 100%
+- c) \* Öl- und Chemiewehrfahrzeug, 90%
+- d) \* Ölwehrboot, 100%
+- e) \* Pionierfahrzeug, 90%
+- f) \* Tanklöschfahrzeug, 100%
+- g) \* Transportfahrzeug, 90%
+- h) \* Universallöschfahrzeug, 100%
+- i) \* Verkehrsdienstfahrzeug, 90%
+- j) \* Wechselträgerfahrzeug, 90%
+- k) \* Spezialfahrzeug, 100%
 
 #### 4.2.3.3. Beiträge an das Material der Feuerwehren
 
@@ -532,14 +555,18 @@ beschliesst:
 
 ###### Ziff. 64 Bauten und Einrichtungen der Gemeindefeuerwehren
 
-<sup>1</sup> An Feuerwehrgebäude, die Eigentum der Gemeinde oder des Betriebes sind und der Unterbringung von beitragsberechtigten Fahrzeugen oder von beitragsberechtigtem Material dienen, werden bei der Erstellung Beiträge im Umfang von maximal 10 % geleistet, und zwar an:
+<sup>1</sup> An Gebäude, die im Eigentum der Gemeinde oder Gemeindefeuerwehr stehen und der Unterbringung von beitragsberechtigten Fahrzeugen oder von beitragsberechtigtem Material dienen, leistet die Gebäudeversicherung Zug Beiträge von 10% an die ausgewiesenen und dem Raumprogramm entsprechenden Baukosten von Neu- und Erweiterungsbauten (Baukostenplan 2). \*
 
-- a) die eigentliche Fahrzeughalle
-- b) Kommando-, Führungs-, Theorie-, Atemschutz- und Materialunterhaltsräume
-- c) Geräte- und Lagerräume
-- d) das Büro für das Kommando
-- e) den Raum für die Schlauchpflegeanlage
-- f) die sanitären Einrichtungen
+- a) \* …
+- b) \* …
+- c) \* …
+- d) \* …
+- e) \* …
+- f) \* …
+
+<sup>2</sup> Die Gebäudeversicherung Zug legt für diese Gebäude verbindlich ein maximal beitragsberechtigendes Raumprogramm mit den entsprechenden Baukosten fest. Überdies erarbeitet sie detaillierte Richtlinien. \*
+
+<sup>3</sup> Diese Dokumente werden der jeweiligen Gemeinde zur Verfügung gestellt. \*
 
 ###### Ziff. 65 Bauten und Einrichtungen der Betriebsfeuerwehren
 
@@ -575,6 +602,52 @@ beschliesst:
 
 <sup>6</sup> Die definitiven Beiträge werden aufgrund der Schlussabrechnung berechnet.
 
+### 4.2.5 Beiträge an freiwillige Massnahmen zum Schutz vor Feuerschäden \*
+
+###### Ziff. 69a \* Umfang der Unterstützung
+
+<sup>1</sup> Die Gebäudeversicherung Zug kann freiwillige Massnahmen zum Schutz von Gebäuden vor den durch sie versicherten Feuergefahren unterstützen.
+
+<sup>2</sup> Die Unterstützung besteht in der Beratung und in finanziellen Beiträgen und beschränkt sich auf Objektschutzmassnahmen, d.h. auf Massnahmen am einzelnen Gebäude.
+
+###### Ziff. 69b \* Voraussetzungen für Beiträge
+
+<sup>1</sup> Feuerschutzbeiträge im Sinne dieses Kapitels werden geleistet, wenn folgende Voraussetzungen erfüllt sind:
+
+- a) Die Massnahmen erfolgen in einem Gebäude von historischem Wert oder in einem Gebäude, das der Risikoklasse 4 oder 5 zugewiesen ist (vgl. Ziff. 3 FSR).
+- b) Die Massnahmen sind permanent mit dem Gebäude verbaut.
+- c) Die Massnahmen erfolgen freiwillig.
+- d) Die Massnahmen sind effektiv und effizient.
+- e) Es handelt sich um Massnahmen, die ein System beinhalten, welches dem aktuellen Stand der Technik entspricht und die Bedingungen für den Gebäudezugang erfüllt. Die Bedingungen für die Alarmübermittlung auf die Feuermeldestelle sind in Abhängigkeit vom gewählten System zu erfüllen.
+
+<sup>2</sup> Als historisch gilt ein Gebäude, das aufgrund seines Alters, seiner Bauweise und seiner Bedeutung für die Geschichte oder Kultur eines Ortes eine Relevanz besitzt, und welches unter früheren Generationen der Brandschutzvorschriften rechtmässig erstellt wurde.
+
+<sup>3</sup> Als freiwillig gelten Massnahmen, die für das konkrete Gebäude nicht bereits aufgrund von öffentlich- oder zivilrechtlichen Vorschriften oder von behördlichen Auflagen vorgeschrieben sind.
+
+<sup>4</sup> Effektiv sind Massnahmen, welche bei einem Gebäude Schäden durch Ereignisse definierter Häufigkeit verhindern oder massgeblich reduzieren.
+
+<sup>5</sup> Effizient sind Massnahmen, sofern ihr Nutzen (verhinderte Schäden) über die Lebensdauer des Gebäudes oder Gebäudeelementes mindestens gleich hoch ist wie ihre Kosten.
+
+<sup>6</sup> Die Antragsstellenden erbringen den Nachweis, dass die Voraussetzungen gemäss Abs. 1 – 5 erfüllt sind.
+
+<sup>7</sup> Die Gebäudeversicherung Zug entscheidet im Einzelfall, ob eine Massnahme die Voraussetzungen für einen Beitrag erfüllt.
+
+###### Ziff. 69c \* Beitragshöhe
+
+<sup>1</sup> An beitragsberechtigte Massnahmen bezahlt die Gebäudeversicherung Zug unter Einhaltung ihres jährlichen Budgets einen Beitrag von 40 % der anrechenbaren Kosten, maximal aber 2 % des Versicherungswertes.
+
+<sup>2</sup> Als anrechenbare Kosten gelten sämtliche bei Dritten zu marktüblichen Preisen eingekauften Leistungen, welche für die Umsetzung der Massnahme notwendig sind. Eigenleistungen der Eigentümerschaft sind analog den Bedingungen in der Schadenvergütung anrechenbar.
+
+###### Ziff. 69d \* Verfahren
+
+<sup>1</sup> Beitragsgesuche sind vor Ausführung der Massnahmen an die Gebäudeversicherung Zug zu stellen.
+
+<sup>2</sup> Die Massnahmen sind innert zwei Jahren nach der Beitragszusicherung der Gebäudeversicherung Zug auszuführen und ihr zur Abrechnung anzumelden.
+
+<sup>3</sup> Bei einer Beitragszusicherung schliesst die Gebäudeversicherung Zug mit der Gebäudeeigentümerschaft einen Vertrag über die wesentlichen Pflichten und Leistungen ab.
+
+<sup>4</sup> Die Gebäudeversicherung Zug regelt die Einzelheiten zum Verfahren in separaten Richtlinien, die sie auf ihrer Website veröffentlicht.
+
 ## 4.3. Beiträge zum Schutz vor Elementarschäden (§ 51a FSG)[^10]
 
 ###### Ziff. 70 Umfang der Unterstützung
@@ -608,7 +681,7 @@ beschliesst:
 
 <sup>3</sup> Als anrechenbare Kosten gelten sämtliche bei Dritten zu marktüblichen Preisen eingekauften Leistungen, welche für die Umsetzung der Massnahme notwendig sind. Eigenleistungen der Eigentümerschaft sind analog den Bedingungen in der Schadenvergütung anrechenbar.
 
-<sup>4</sup> Beiträge unter Fr. 400.– werden nicht ausbezahlt.
+<sup>4</sup> … \*
 
 <sup>5</sup> Bei besonders effektiven und effizienten Massnahmen kann die Gebäudeversicherung Zug den Beitragssatz und die minimale Auszahlungshöhe anpassen.
 
@@ -617,6 +690,8 @@ beschliesst:
 <sup>1</sup> Beitragsgesuche sind vor Ausführung der Massnahmen an die Gebäudeversicherung Zug zu stellen.
 
 <sup>2</sup> Die Massnahmen sind innert zwei Jahren nach der Beitragszusicherung durch die Gebäudeversicherung Zug auszuführen und ihr zur Abrechnung anzumelden.
+
+<sup>3</sup> Die Gebäudeversicherung Zug regelt die Einzelheiten zum Verfahren in separaten Richtlinien, die sie auf ihrer Website veröffentlicht. \*
 
 ## 4.4. Kursbesoldung (§ 56 Abs. 3 FSG)[^11]
 
@@ -686,6 +761,96 @@ GS 2022/070
 | 23.11.2023 | 01.01.2024 | Ziff. 57 Abs. 4 | geändert | GS 2023/079 |
 | 23.11.2023 | 01.01.2024 | Ziff. 57 Abs. 5 | eingefügt | GS 2023/079 |
 | 23.11.2023 | 01.01.2024 | Ziff. 69 Abs. 4 | geändert | GS 2023/079 |
+| 18.03.2026 | 01.05.2026 | Titel 3.1.1. | aufgehoben | GS 2026/019 |
+| 18.03.2026 | 01.05.2026 | Ziff. 8 | Titel geändert | GS 2026/019 |
+| 18.03.2026 | 01.05.2026 | Ziff. 8 Abs. 1 | geändert | GS 2026/019 |
+| 18.03.2026 | 01.05.2026 | Ziff. 8 Abs. 1, a) | eingefügt | GS 2026/019 |
+| 18.03.2026 | 01.05.2026 | Ziff. 8 Abs. 1, b) | eingefügt | GS 2026/019 |
+| 18.03.2026 | 01.05.2026 | Ziff. 8 Abs. 1, c) | eingefügt | GS 2026/019 |
+| 18.03.2026 | 01.05.2026 | Ziff. 8 Abs. 1, d) | eingefügt | GS 2026/019 |
+| 18.03.2026 | 01.05.2026 | Ziff. 8 Abs. 2 | eingefügt | GS 2026/019 |
+| 18.03.2026 | 01.05.2026 | Ziff. 9 | Titel geändert | GS 2026/019 |
+| 18.03.2026 | 01.05.2026 | Ziff. 9 Abs. 1 | geändert | GS 2026/019 |
+| 18.03.2026 | 01.05.2026 | Ziff. 9 Abs. 1, a) | eingefügt | GS 2026/019 |
+| 18.03.2026 | 01.05.2026 | Ziff. 9 Abs. 1, b) | eingefügt | GS 2026/019 |
+| 18.03.2026 | 01.05.2026 | Ziff. 9 Abs. 1, c) | eingefügt | GS 2026/019 |
+| 18.03.2026 | 01.05.2026 | Ziff. 9 Abs. 1, d) | eingefügt | GS 2026/019 |
+| 18.03.2026 | 01.05.2026 | Ziff. 11 | Titel geändert | GS 2026/019 |
+| 18.03.2026 | 01.05.2026 | Ziff. 11 Abs. 1 | geändert | GS 2026/019 |
+| 18.03.2026 | 01.05.2026 | Ziff. 11 Abs. 1, a) | eingefügt | GS 2026/019 |
+| 18.03.2026 | 01.05.2026 | Ziff. 11 Abs. 1, b) | eingefügt | GS 2026/019 |
+| 18.03.2026 | 01.05.2026 | Ziff. 11 Abs. 2 | eingefügt | GS 2026/019 |
+| 18.03.2026 | 01.05.2026 | Ziff. 12 | aufgehoben | GS 2026/019 |
+| 18.03.2026 | 01.05.2026 | Ziff. 13 | Titel geändert | GS 2026/019 |
+| 18.03.2026 | 01.05.2026 | Ziff. 13 Abs. 1 | geändert | GS 2026/019 |
+| 18.03.2026 | 01.05.2026 | Ziff. 13 Abs. 1, a) | eingefügt | GS 2026/019 |
+| 18.03.2026 | 01.05.2026 | Ziff. 13 Abs. 1, b) | eingefügt | GS 2026/019 |
+| 18.03.2026 | 01.05.2026 | Ziff. 13 Abs. 1, c) | eingefügt | GS 2026/019 |
+| 18.03.2026 | 01.05.2026 | Ziff. 13 Abs. 1, d) | eingefügt | GS 2026/019 |
+| 18.03.2026 | 01.05.2026 | Ziff. 13 Abs. 1, e) | eingefügt | GS 2026/019 |
+| 18.03.2026 | 01.05.2026 | Ziff. 14 | Titel geändert | GS 2026/019 |
+| 18.03.2026 | 01.05.2026 | Ziff. 14 Abs. 1 | geändert | GS 2026/019 |
+| 18.03.2026 | 01.05.2026 | Ziff. 15 | aufgehoben | GS 2026/019 |
+| 18.03.2026 | 01.05.2026 | Titel 3.1.2. | aufgehoben | GS 2026/019 |
+| 18.03.2026 | 01.05.2026 | Ziff. 16 | Titel geändert | GS 2026/019 |
+| 18.03.2026 | 01.05.2026 | Ziff. 16 Abs. 1 | geändert | GS 2026/019 |
+| 18.03.2026 | 01.05.2026 | Ziff. 16 Abs. 1, a) | eingefügt | GS 2026/019 |
+| 18.03.2026 | 01.05.2026 | Ziff. 16 Abs. 1, b) | eingefügt | GS 2026/019 |
+| 18.03.2026 | 01.05.2026 | Ziff. 16 Abs. 1, c) | eingefügt | GS 2026/019 |
+| 18.03.2026 | 01.05.2026 | Ziff. 17 | Titel geändert | GS 2026/019 |
+| 18.03.2026 | 01.05.2026 | Ziff. 17 Abs. 1 | geändert | GS 2026/019 |
+| 18.03.2026 | 01.05.2026 | Ziff. 18 | aufgehoben | GS 2026/019 |
+| 18.03.2026 | 01.05.2026 | Ziff. 19 | aufgehoben | GS 2026/019 |
+| 18.03.2026 | 01.05.2026 | Titel 3.1.3. | aufgehoben | GS 2026/019 |
+| 18.03.2026 | 01.05.2026 | Ziff. 20 | aufgehoben | GS 2026/019 |
+| 18.03.2026 | 01.05.2026 | Ziff. 21 Abs. 1 | geändert | GS 2026/019 |
+| 18.03.2026 | 01.05.2026 | Ziff. 22 | aufgehoben | GS 2026/019 |
+| 18.03.2026 | 01.05.2026 | Ziff. 24 Abs. 1 | geändert | GS 2026/019 |
+| 18.03.2026 | 01.05.2026 | Ziff. 25 | Titel geändert | GS 2026/019 |
+| 18.03.2026 | 01.05.2026 | Ziff. 25 Abs. 1 | geändert | GS 2026/019 |
+| 18.03.2026 | 01.05.2026 | Ziff. 25 Abs. 1, a) | eingefügt | GS 2026/019 |
+| 18.03.2026 | 01.05.2026 | Ziff. 25 Abs. 1, b) | eingefügt | GS 2026/019 |
+| 18.03.2026 | 01.05.2026 | Ziff. 25 Abs. 1, c) | eingefügt | GS 2026/019 |
+| 18.03.2026 | 01.05.2026 | Ziff. 26 | aufgehoben | GS 2026/019 |
+| 18.03.2026 | 01.05.2026 | Titel 3.1.4. | aufgehoben | GS 2026/019 |
+| 18.03.2026 | 01.05.2026 | Ziff. 28 | aufgehoben | GS 2026/019 |
+| 18.03.2026 | 01.05.2026 | Ziff. 29 | aufgehoben | GS 2026/019 |
+| 18.03.2026 | 01.05.2026 | Ziff. 33 Abs. 1 | geändert | GS 2026/019 |
+| 18.03.2026 | 01.05.2026 | Titel 3.1.5. | aufgehoben | GS 2026/019 |
+| 18.03.2026 | 01.05.2026 | Ziff. 36 | aufgehoben | GS 2026/019 |
+| 18.03.2026 | 01.05.2026 | Ziff. 40 Abs. 1, b) | geändert | GS 2026/019 |
+| 18.03.2026 | 01.05.2026 | Ziff. 55 Abs. 2a | geändert | GS 2026/019 |
+| 18.03.2026 | 01.05.2026 | Ziff. 55 Abs. 2a, d) | geändert | GS 2026/019 |
+| 18.03.2026 | 01.05.2026 | Ziff. 57 Abs. 1 | geändert | GS 2026/019 |
+| 18.03.2026 | 01.05.2026 | Ziff. 60 | Titel geändert | GS 2026/019 |
+| 18.03.2026 | 01.05.2026 | Ziff. 60 Abs. 1 | geändert | GS 2026/019 |
+| 18.03.2026 | 01.05.2026 | Ziff. 60 Abs. 1, a) | eingefügt | GS 2026/019 |
+| 18.03.2026 | 01.05.2026 | Ziff. 60 Abs. 1, b) | eingefügt | GS 2026/019 |
+| 18.03.2026 | 01.05.2026 | Ziff. 60 Abs. 1, c) | eingefügt | GS 2026/019 |
+| 18.03.2026 | 01.05.2026 | Ziff. 60 Abs. 1, d) | eingefügt | GS 2026/019 |
+| 18.03.2026 | 01.05.2026 | Ziff. 60 Abs. 1, e) | eingefügt | GS 2026/019 |
+| 18.03.2026 | 01.05.2026 | Ziff. 60 Abs. 1, f) | eingefügt | GS 2026/019 |
+| 18.03.2026 | 01.05.2026 | Ziff. 60 Abs. 1, g) | eingefügt | GS 2026/019 |
+| 18.03.2026 | 01.05.2026 | Ziff. 60 Abs. 1, h) | eingefügt | GS 2026/019 |
+| 18.03.2026 | 01.05.2026 | Ziff. 60 Abs. 1, i) | eingefügt | GS 2026/019 |
+| 18.03.2026 | 01.05.2026 | Ziff. 60 Abs. 1, j) | eingefügt | GS 2026/019 |
+| 18.03.2026 | 01.05.2026 | Ziff. 60 Abs. 1, k) | eingefügt | GS 2026/019 |
+| 18.03.2026 | 01.05.2026 | Ziff. 64 Abs. 1 | geändert | GS 2026/019 |
+| 18.03.2026 | 01.05.2026 | Ziff. 64 Abs. 1, a) | aufgehoben | GS 2026/019 |
+| 18.03.2026 | 01.05.2026 | Ziff. 64 Abs. 1, b) | aufgehoben | GS 2026/019 |
+| 18.03.2026 | 01.05.2026 | Ziff. 64 Abs. 1, c) | aufgehoben | GS 2026/019 |
+| 18.03.2026 | 01.05.2026 | Ziff. 64 Abs. 1, d) | aufgehoben | GS 2026/019 |
+| 18.03.2026 | 01.05.2026 | Ziff. 64 Abs. 1, e) | aufgehoben | GS 2026/019 |
+| 18.03.2026 | 01.05.2026 | Ziff. 64 Abs. 1, f) | aufgehoben | GS 2026/019 |
+| 18.03.2026 | 01.05.2026 | Ziff. 64 Abs. 2 | eingefügt | GS 2026/019 |
+| 18.03.2026 | 01.05.2026 | Ziff. 64 Abs. 3 | eingefügt | GS 2026/019 |
+| 18.03.2026 | 01.05.2026 | Titel 4.2.5 | eingefügt | GS 2026/019 |
+| 18.03.2026 | 01.05.2026 | Ziff. 69a | eingefügt | GS 2026/019 |
+| 18.03.2026 | 01.05.2026 | Ziff. 69b | eingefügt | GS 2026/019 |
+| 18.03.2026 | 01.05.2026 | Ziff. 69c | eingefügt | GS 2026/019 |
+| 18.03.2026 | 01.05.2026 | Ziff. 69d | eingefügt | GS 2026/019 |
+| 18.03.2026 | 01.05.2026 | Ziff. 72 Abs. 4 | aufgehoben | GS 2026/019 |
+| 18.03.2026 | 01.05.2026 | Ziff. 73 Abs. 3 | eingefügt | GS 2026/019 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -693,8 +858,68 @@ GS 2022/070
 |---|---|---|---|---|
 | Erlass | 24.11.2022 | 01.01.2023 | Erstfassung | GS 2022/070 |
 | Ingress | 23.11.2023 | 01.01.2024 | geändert | GS 2023/079 |
+| Titel 3.1.1. | 18.03.2026 | 01.05.2026 | aufgehoben | GS 2026/019 |
+| Ziff. 8 | 18.03.2026 | 01.05.2026 | Titel geändert | GS 2026/019 |
+| Ziff. 8 Abs. 1 | 18.03.2026 | 01.05.2026 | geändert | GS 2026/019 |
+| Ziff. 8 Abs. 1, a) | 18.03.2026 | 01.05.2026 | eingefügt | GS 2026/019 |
+| Ziff. 8 Abs. 1, b) | 18.03.2026 | 01.05.2026 | eingefügt | GS 2026/019 |
+| Ziff. 8 Abs. 1, c) | 18.03.2026 | 01.05.2026 | eingefügt | GS 2026/019 |
+| Ziff. 8 Abs. 1, d) | 18.03.2026 | 01.05.2026 | eingefügt | GS 2026/019 |
+| Ziff. 8 Abs. 2 | 18.03.2026 | 01.05.2026 | eingefügt | GS 2026/019 |
+| Ziff. 9 | 18.03.2026 | 01.05.2026 | Titel geändert | GS 2026/019 |
+| Ziff. 9 Abs. 1 | 18.03.2026 | 01.05.2026 | geändert | GS 2026/019 |
+| Ziff. 9 Abs. 1, a) | 18.03.2026 | 01.05.2026 | eingefügt | GS 2026/019 |
+| Ziff. 9 Abs. 1, b) | 18.03.2026 | 01.05.2026 | eingefügt | GS 2026/019 |
+| Ziff. 9 Abs. 1, c) | 18.03.2026 | 01.05.2026 | eingefügt | GS 2026/019 |
+| Ziff. 9 Abs. 1, d) | 18.03.2026 | 01.05.2026 | eingefügt | GS 2026/019 |
+| Ziff. 11 | 18.03.2026 | 01.05.2026 | Titel geändert | GS 2026/019 |
+| Ziff. 11 Abs. 1 | 18.03.2026 | 01.05.2026 | geändert | GS 2026/019 |
+| Ziff. 11 Abs. 1, a) | 18.03.2026 | 01.05.2026 | eingefügt | GS 2026/019 |
+| Ziff. 11 Abs. 1, b) | 18.03.2026 | 01.05.2026 | eingefügt | GS 2026/019 |
+| Ziff. 11 Abs. 2 | 18.03.2026 | 01.05.2026 | eingefügt | GS 2026/019 |
+| Ziff. 12 | 18.03.2026 | 01.05.2026 | aufgehoben | GS 2026/019 |
+| Ziff. 13 | 18.03.2026 | 01.05.2026 | Titel geändert | GS 2026/019 |
+| Ziff. 13 Abs. 1 | 18.03.2026 | 01.05.2026 | geändert | GS 2026/019 |
+| Ziff. 13 Abs. 1, a) | 18.03.2026 | 01.05.2026 | eingefügt | GS 2026/019 |
+| Ziff. 13 Abs. 1, b) | 18.03.2026 | 01.05.2026 | eingefügt | GS 2026/019 |
+| Ziff. 13 Abs. 1, c) | 18.03.2026 | 01.05.2026 | eingefügt | GS 2026/019 |
+| Ziff. 13 Abs. 1, d) | 18.03.2026 | 01.05.2026 | eingefügt | GS 2026/019 |
+| Ziff. 13 Abs. 1, e) | 18.03.2026 | 01.05.2026 | eingefügt | GS 2026/019 |
+| Ziff. 14 | 18.03.2026 | 01.05.2026 | Titel geändert | GS 2026/019 |
+| Ziff. 14 Abs. 1 | 18.03.2026 | 01.05.2026 | geändert | GS 2026/019 |
+| Ziff. 15 | 18.03.2026 | 01.05.2026 | aufgehoben | GS 2026/019 |
+| Titel 3.1.2. | 18.03.2026 | 01.05.2026 | aufgehoben | GS 2026/019 |
+| Ziff. 16 | 18.03.2026 | 01.05.2026 | Titel geändert | GS 2026/019 |
+| Ziff. 16 Abs. 1 | 18.03.2026 | 01.05.2026 | geändert | GS 2026/019 |
+| Ziff. 16 Abs. 1, a) | 18.03.2026 | 01.05.2026 | eingefügt | GS 2026/019 |
+| Ziff. 16 Abs. 1, b) | 18.03.2026 | 01.05.2026 | eingefügt | GS 2026/019 |
+| Ziff. 16 Abs. 1, c) | 18.03.2026 | 01.05.2026 | eingefügt | GS 2026/019 |
+| Ziff. 17 | 18.03.2026 | 01.05.2026 | Titel geändert | GS 2026/019 |
+| Ziff. 17 Abs. 1 | 18.03.2026 | 01.05.2026 | geändert | GS 2026/019 |
+| Ziff. 18 | 18.03.2026 | 01.05.2026 | aufgehoben | GS 2026/019 |
+| Ziff. 19 | 18.03.2026 | 01.05.2026 | aufgehoben | GS 2026/019 |
+| Titel 3.1.3. | 18.03.2026 | 01.05.2026 | aufgehoben | GS 2026/019 |
+| Ziff. 20 | 18.03.2026 | 01.05.2026 | aufgehoben | GS 2026/019 |
+| Ziff. 21 Abs. 1 | 18.03.2026 | 01.05.2026 | geändert | GS 2026/019 |
+| Ziff. 22 | 18.03.2026 | 01.05.2026 | aufgehoben | GS 2026/019 |
+| Ziff. 24 Abs. 1 | 18.03.2026 | 01.05.2026 | geändert | GS 2026/019 |
+| Ziff. 25 | 18.03.2026 | 01.05.2026 | Titel geändert | GS 2026/019 |
+| Ziff. 25 Abs. 1 | 18.03.2026 | 01.05.2026 | geändert | GS 2026/019 |
+| Ziff. 25 Abs. 1, a) | 18.03.2026 | 01.05.2026 | eingefügt | GS 2026/019 |
+| Ziff. 25 Abs. 1, b) | 18.03.2026 | 01.05.2026 | eingefügt | GS 2026/019 |
+| Ziff. 25 Abs. 1, c) | 18.03.2026 | 01.05.2026 | eingefügt | GS 2026/019 |
+| Ziff. 26 | 18.03.2026 | 01.05.2026 | aufgehoben | GS 2026/019 |
+| Titel 3.1.4. | 18.03.2026 | 01.05.2026 | aufgehoben | GS 2026/019 |
+| Ziff. 28 | 18.03.2026 | 01.05.2026 | aufgehoben | GS 2026/019 |
+| Ziff. 29 | 18.03.2026 | 01.05.2026 | aufgehoben | GS 2026/019 |
+| Ziff. 33 Abs. 1 | 18.03.2026 | 01.05.2026 | geändert | GS 2026/019 |
+| Titel 3.1.5. | 18.03.2026 | 01.05.2026 | aufgehoben | GS 2026/019 |
+| Ziff. 36 | 18.03.2026 | 01.05.2026 | aufgehoben | GS 2026/019 |
+| Ziff. 40 Abs. 1, b) | 18.03.2026 | 01.05.2026 | geändert | GS 2026/019 |
 | Ziff. 55 Abs. 2 | 23.11.2023 | 01.01.2024 | geändert | GS 2023/079 |
 | Ziff. 55 Abs. 2a | 23.11.2023 | 01.01.2024 | eingefügt | GS 2023/079 |
+| Ziff. 55 Abs. 2a | 18.03.2026 | 01.05.2026 | geändert | GS 2026/019 |
+| Ziff. 55 Abs. 2a, d) | 18.03.2026 | 01.05.2026 | geändert | GS 2026/019 |
 | Ziff. 55 Abs. 2b | 23.11.2023 | 01.01.2024 | eingefügt | GS 2023/079 |
 | Ziff. 55 Abs. 2c | 23.11.2023 | 01.01.2024 | eingefügt | GS 2023/079 |
 | Ziff. 55 Abs. 3 | 23.11.2023 | 01.01.2024 | geändert | GS 2023/079 |
@@ -718,6 +943,7 @@ GS 2022/070
 | Ziff. 56 Abs. 3, c) | 23.11.2023 | 01.01.2024 | geändert | GS 2023/079 |
 | Ziff. 56 Abs. 3, d) | 23.11.2023 | 01.01.2024 | aufgehoben | GS 2023/079 |
 | Ziff. 56 Abs. 3, e) | 23.11.2023 | 01.01.2024 | geändert | GS 2023/079 |
+| Ziff. 57 Abs. 1 | 18.03.2026 | 01.05.2026 | geändert | GS 2026/019 |
 | Ziff. 57 Abs. 1, a) | 23.11.2023 | 01.01.2024 | geändert | GS 2023/079 |
 | Ziff. 57 Abs. 1, b) | 23.11.2023 | 01.01.2024 | geändert | GS 2023/079 |
 | Ziff. 57 Abs. 1, c) | 23.11.2023 | 01.01.2024 | geändert | GS 2023/079 |
@@ -727,7 +953,36 @@ GS 2022/070
 | Ziff. 57 Abs. 2 | 23.11.2023 | 01.01.2024 | aufgehoben | GS 2023/079 |
 | Ziff. 57 Abs. 4 | 23.11.2023 | 01.01.2024 | geändert | GS 2023/079 |
 | Ziff. 57 Abs. 5 | 23.11.2023 | 01.01.2024 | eingefügt | GS 2023/079 |
+| Ziff. 60 | 18.03.2026 | 01.05.2026 | Titel geändert | GS 2026/019 |
+| Ziff. 60 Abs. 1 | 18.03.2026 | 01.05.2026 | geändert | GS 2026/019 |
+| Ziff. 60 Abs. 1, a) | 18.03.2026 | 01.05.2026 | eingefügt | GS 2026/019 |
+| Ziff. 60 Abs. 1, b) | 18.03.2026 | 01.05.2026 | eingefügt | GS 2026/019 |
+| Ziff. 60 Abs. 1, c) | 18.03.2026 | 01.05.2026 | eingefügt | GS 2026/019 |
+| Ziff. 60 Abs. 1, d) | 18.03.2026 | 01.05.2026 | eingefügt | GS 2026/019 |
+| Ziff. 60 Abs. 1, e) | 18.03.2026 | 01.05.2026 | eingefügt | GS 2026/019 |
+| Ziff. 60 Abs. 1, f) | 18.03.2026 | 01.05.2026 | eingefügt | GS 2026/019 |
+| Ziff. 60 Abs. 1, g) | 18.03.2026 | 01.05.2026 | eingefügt | GS 2026/019 |
+| Ziff. 60 Abs. 1, h) | 18.03.2026 | 01.05.2026 | eingefügt | GS 2026/019 |
+| Ziff. 60 Abs. 1, i) | 18.03.2026 | 01.05.2026 | eingefügt | GS 2026/019 |
+| Ziff. 60 Abs. 1, j) | 18.03.2026 | 01.05.2026 | eingefügt | GS 2026/019 |
+| Ziff. 60 Abs. 1, k) | 18.03.2026 | 01.05.2026 | eingefügt | GS 2026/019 |
+| Ziff. 64 Abs. 1 | 18.03.2026 | 01.05.2026 | geändert | GS 2026/019 |
+| Ziff. 64 Abs. 1, a) | 18.03.2026 | 01.05.2026 | aufgehoben | GS 2026/019 |
+| Ziff. 64 Abs. 1, b) | 18.03.2026 | 01.05.2026 | aufgehoben | GS 2026/019 |
+| Ziff. 64 Abs. 1, c) | 18.03.2026 | 01.05.2026 | aufgehoben | GS 2026/019 |
+| Ziff. 64 Abs. 1, d) | 18.03.2026 | 01.05.2026 | aufgehoben | GS 2026/019 |
+| Ziff. 64 Abs. 1, e) | 18.03.2026 | 01.05.2026 | aufgehoben | GS 2026/019 |
+| Ziff. 64 Abs. 1, f) | 18.03.2026 | 01.05.2026 | aufgehoben | GS 2026/019 |
+| Ziff. 64 Abs. 2 | 18.03.2026 | 01.05.2026 | eingefügt | GS 2026/019 |
+| Ziff. 64 Abs. 3 | 18.03.2026 | 01.05.2026 | eingefügt | GS 2026/019 |
 | Ziff. 69 Abs. 4 | 23.11.2023 | 01.01.2024 | geändert | GS 2023/079 |
+| Titel 4.2.5 | 18.03.2026 | 01.05.2026 | eingefügt | GS 2026/019 |
+| Ziff. 69a | 18.03.2026 | 01.05.2026 | eingefügt | GS 2026/019 |
+| Ziff. 69b | 18.03.2026 | 01.05.2026 | eingefügt | GS 2026/019 |
+| Ziff. 69c | 18.03.2026 | 01.05.2026 | eingefügt | GS 2026/019 |
+| Ziff. 69d | 18.03.2026 | 01.05.2026 | eingefügt | GS 2026/019 |
+| Ziff. 72 Abs. 4 | 18.03.2026 | 01.05.2026 | aufgehoben | GS 2026/019 |
+| Ziff. 73 Abs. 3 | 18.03.2026 | 01.05.2026 | eingefügt | GS 2026/019 |
 
 [^1]: BGS 722.21
 [^2]: BGS 641.1
