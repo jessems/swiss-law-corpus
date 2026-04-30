@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "152.11"
 title: "Vollzugsverordnung zum Gesetz über die Organisation des Regierungsrates und der Verwaltung"
 lang: "de"
-version: "2024-09-01"
-source: "https://www.lexfind.ch/tolv/251998/de"
+version: "2026-05-01"
+source: "https://www.lexfind.ch/tolv/260044/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32138"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Vollzugsverordnung
 zum Gesetz über die Organisation des Regierungsrates
 und der Verwaltung *
 (Regierungsratsverordnung, RRV)
-vom 7. Juli 1998 (Stand 1. September 2024)
+vom 7. Juli 1998 (Stand 1. Mai 2026)
 
 Der Regierungsrat von Nidwalden,
 gestützt auf Art. 64 der Kantonsverfassung, in Ausführung von Art. 26,
@@ -925,6 +925,7 @@ Kommunikation und Öffentlichkeitsarbeit
 Controlling
 6.
 Beratung und Mitbericht in Finanzfragen
+7. * Beratung und Koordination bei der digitalen Transformation
 Finanzverwaltung
 1.
 Finanz- und Rechnungswesen
@@ -2266,6 +2267,16 @@ geändert
 
 2024-021
 
+21.04.2026
+
+01.05.2026
+
+§ A1-2 Abs. 1, a., 7.
+
+eingefügt
+
+2026-018
+
 27
 
 152.11
@@ -2481,6 +2492,16 @@ geändert
 
 A 2020, 1808
 
+§ A1-2 Abs. 1, a., 7.
+
+21.04.2026
+
+01.05.2026
+
+eingefügt
+
+2026-018
+
 § A1-2 Abs. 1, b., 13.
 
 25.06.2024
@@ -2621,16 +2642,6 @@ geändert
 
 2022-023
 
-§ A1-5
-
-02.06.2020
-
-01.07.2020
-
-totalrevidiert
-
-A 2020, 1279
-
 28
 
 152.11
@@ -2643,6 +2654,16 @@ Inkrafttreten
 Änderung
 
 Fundstelle
+
+§ A1-5
+
+02.06.2020
+
+01.07.2020
+
+totalrevidiert
+
+A 2020, 1279
 
 § A1-5 Abs. 1, d., 5.
 
