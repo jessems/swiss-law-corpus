@@ -4,8 +4,8 @@ sr: "453.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2013/602"
 title: "Verordnung des EDI vom 4. September 2013 über die Kontrolle des Verkehrs mit Tieren und Pflanzen geschützter Arten (CITES-Kontrollverordnung)"
 lang: "de"
-version: "2024-11-26"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/602/20241126/de/xml/fedlex-data-admin-ch-eli-cc-2013-602-20241126-de-xml-5.xml"
+version: "2026-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/602/20260501/de/xml/fedlex-data-admin-ch-eli-cc-2013-602-20260501-de-xml-6.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Verordnung des EDI<br>über die Kontrolle des Verkehrs mit Tieren und Pflanzen g
 
 (CITES-Kontrollverordnung)
 
-vom 4. September 2013 (Stand am 26. November 2024)
+vom 4. September 2013 (Stand am 1. Mai 2026)
 
 Das Eidgenössische Departement des Innern (EDI),
 
@@ -170,72 +170,72 @@ Anhang 1
 | 1.1 Tiere |  |
 | ex 0101.3091 | alle Wildesel |
 | 0106.1100 | alle Primaten |
-| ex 0106.1200 | Manatis und Dugongs (Säugetiere der Ordnung der *Sirenia*); Robben, Seehunde, Seelöwen und Walrösser (Säugetiere der Unterordnung der *Pinnipedia*); Wale, Delfine und Tümmler (Säugetiere der Ordnung der *Cetacea*) |
+| ex 0106.1200 | Manatis und Dugongs (Säugetiere der Ordnung der Sirenia); Robben, Seehunde, Seelöwen und Walrösser (Säugetiere der Unterordnung der Pinnipedia); Wale, Delfine und Tümmler (Säugetiere der Ordnung der Cetacea) |
 | ex 0106.1300 | Guanako *(Lama guanicoe)* und Vikunja *(Vicugna vicugna)* |
 | ex 0106.1900 | alle anderen nicht domestizierten Säugetiere, ausgenommen die Frettchen und alle nicht dem CITES[^19] unterstellten Nagetiere (mit Ausnahme von Biber und Eichhörnchen) sowie gezüchtete Chinchillas |
 | 0106.2000 | alle Reptilien |
 | 0106.3100 | alle Greifvögel |
-| ex 0106.3200 | alle Papageienvögel (*Psittaciformes*), ausgenommen Wellensittiche (*Melopsittacus undulatus*), Nymphensittich (*Nymphicus hollandicus*), Rosenköpfchen (*Agapornis roseicollis*) und der kleine Alexander- oder Halsbandsittich (*Psittacula krameri*) |
+| ex 0106.3200 | alle Papageienvögel (Psittaciformes), ausgenommen Wellensittiche (*Melopsittacus undulatus*), Nymphensittich (*Nymphicus hollandicus*), Rosenköpfchen (*Agapornis roseicollis*) und der kleine Alexander- oder Halsbandsittich (*Psittacula krameri*) |
 | 0106.3300 | Strausse und Emus *(Dromaius novaehollandiae)* |
 | ex 0106.3910–3990 | alle Wildvögel, ausgenommen die Kanarienvögel |
 | ex 0106.4900 | Insekten der CITES-Anhänge (z. B. Schmetterlinge der Gattungen *Ornithoptera*, *Trogonoptera*, *Troides* oder Apollofalter [*Parnassius apollo*], *Achillides chikae hermeli, Achillides chikae chikae* und *Parides burchellanus*; Nashornkäfer [*Dynastes**satanas*]) |
-| ex 0106.9000 | alle Amphibien, ausgenommen die Frösche zu Speisezwecken und die Krallenfrösche (*Xenopus*) zu wissenschaftlichen Zwecken; wirbellose Tierarten der CITES-Anhänge (z. B. Kaiserskorpion [*Pandinus imperator*], gewisse Vogelspinnen, Blutegel [*Hirudo medicinalis*]) |
+| ex 0106.9000 | alle Amphibien, ausgenommen die Frösche zu Speisezwecken, die nicht dem CITES unterstellt sind, und die Krallenfrösche (*Xenopus*) zu wissenschaftlichen Zwecken; wirbellose Tierarten der CITES-Anhänge (z. B. Kaiserskorpion [*Pandinus imperator*], gewisse Vogelspinnen, Blutegel [*Hirudo medicinalis*]) |
 | ex 0301.1100 | Blindbarbe (*Caecobarbus geertsi*), Knochenzüngler (*Osteoglossidae*), Zebrawels (*Hypancistrus zebra*) |
 | ex 0301.1900 | Napoleonfisch (*Cheilinus undulatus*), Orange-Prachtkaiserfisch (*Holacanthus clarionensis*) |
 | ex 0301.9200 | Europäischer Aal (*Anguilla anguilla*) |
 | ex 0301.9920 | alle Störarten (Acipenseriformes) sowie *Arapaima gigas*und Süsswasserstechrochen (*Potamotrygon albimaculata, P. henlei, P. jabuti, P. leopoldi, P. marquesi, P. signata*und*P. wallacei*) |
-| ex 0301.9980 | Fuchshaie (*Alopias* spp.), Hammerhaie (*Spyrnidae* spp.), Heringshai (*Lamna nasus*), Kurzflossen-Mako (*Isurus**oxyrinchus*), Langflossen-Mako (*Isurus paucus*), Requiemhaie (*Carcharhinidae* spp.), Riesenhai (*Cetorhinus maximus*), Walhai (*Rhinocodon typus*) und Weisser Hai (*Carcharodon carcharias*), Mantarochen (*Manta* spp.), Geigen- oder Gitarrenrochen (*Rhinidae* spp., *Rhinobatidae* spp.) und Teufelsrochen (*Mobula* spp.), Napoleonfisch (*Cheilinus undulatus*), Orange-Prachtkaiserfisch (*Holacanthus clarionensis*) und Sägefische (*Pristidae*) |
-| ex 0307.7100 | Mördermuscheln (*Tridacnidae*) |
+| ex 0301.9980 | Fuchshaie (*Alopias* spp.), Hammerhaie (Sphyrnidae spp.), Heringshai (*Lamna nasus*), Hundshai (*Galeorhinus galeus*)[^20], Glatthaie (*Mustelus* spp.)[^21], Kurzflossen-Mako (*Isurus**oxyrinchus*), Langflossen-Mako (*Isurus paucus*), Requiemhaie (Carcharhinidae spp.), Riesenhai (*Cetorhinus maximus*), Schlingerhaie (Centrophoridae spp.)[^22], Walhai (*Rhinocodon typus*) und Weisser Hai (*Carcharodon carcharias*), Mantarochen (*Manta* spp.), Geigen- oder Gitarrenrochen (Rhinidae spp., Rhinobatidae spp.) und Teufelsrochen (*Mobula* spp.), Napoleonfisch (*Cheilinus undulatus*), Orange-Prachtkaiserfisch (*Holacanthus clarionensis*) und Sägefische (Pristidae) |
+| ex 0307.7100 | Mördermuscheln (Tridacnidae) |
 | ex 0307.8200 | Fechterschnecken (Queen conch, *Strombus gigas*) |
-| ex 0307.9100 | *Nautilidae* |
-| ex 0308.1100 | Seegurken (*Holothuria*[*Microthele*]*fuscogilva, Holothuria*[*Microthele*]*nobilis, Holothuria*[*Microthele*]*whitmaei*) und *Thelenota* spp. |
-| ex 0308.9000 | Blaue Korallen, Rote Korallen (*Corallium elatius*, *C. japonicum*, *C. konjoi*, *C. secundum*), Schwarze Korallen, Steinkorallen und andere Korallenarten (wie *Scleractinia, Anthipataria,**Tubiporidae**, Milleporidae, Stylasteridae*) |
+| ex 0307.9100 | Nautilidae |
+| ex 0308.1100 | Seegurken (*Holothuria*[*Microthele*]*fuscogilva, Holothuria*[*Microthele*]*nobilis, Holothuria*[*Microthele*]*lessoni*[^23]*, Holothuria*[*Microthele*]*whitmaei*) und *Thelenota* spp. |
+| ex 0308.9000 | Blaue Korallen, Rote Korallen (*Corallium japonicum*, *Pleurocorallium elatius*, *P. konjoi*, *P. secundum*), Schwarze Korallen, Steinkorallen und andere Korallen (wie Scleractinia*,*Anthipataria*,*Tubiporidae*,*Milleporidae*,*Stylasteridae) |
 | ex 9508.1000 | lebende Wildtiere für Zirkusse und Tierschauen; Tiere der CITES-Anhänge |
 | 1.2 Lebensmittel tierischer Herkunft |  |
 | 0208.3000; 0210.9100 | Fleisch von Primaten |
-| 0208.4000; 0210.9200 | Fleisch von: Walen, Delfinen und Tümmlern (Säugetiere der Ordnung der *Cetacea*), Manatis und Dugongs (Säugetiere der Ordnung der *Sirenia*), Robben, Seehunden, Seelöwen und Walrössern (Säugetiere der Unterordnung der *Pinnipedia*) |
+| 0208.4000; 0210.9200 | Fleisch von: Walen, Delfinen und Tümmlern (Säugetiere der Ordnung der Cetacea), Manatis und Dugongs (Säugetiere der Ordnung der Sirenia), Robben, Seehunden, Seelöwen und Walrössern (Säugetiere der Unterordnung der Pinnipedia) |
 | 0208.5000; 0210.9300 | Fleisch von Reptilien |
 | ex 0208.6000 | Fleisch von: Guanako (*Lama guanicoe*) und Vikunja (*Vicugna vicugna*) |
 | ex 0208.9090; 0210.9990 | Fleisch von CITES-Arten |
 | ex 0302.7400; 0303.2600; 0304.3900; 0304.5100; 0304.6900; 0304.9300; 0305.3100; 0305.4400; 0305.5200; 0305.6400 | Fleisch vom Europäischen Aal (*Anguilla anguilla*) |
-| ex 0302.8100; 0303.8100; 0304.4700; 0304.5600; 0304.8800; 0304.9600 | Fleisch von: Fuchshaien (*Alopias* spp.), Hammerhaien (*Sphyrnidae* spp.), Heringshai (*Lamna nasus*), Kurzflossen-Mako (*Isurus oxyrinchus*), Langflossen-Mako (*Isurus paucus*), Requiemhaien (*Carcharhinidae* spp.), Riesenhai (*Cetorhinus maximus*), Walhai (*Rhinocodon typus*) und Weissem Hai (*Carcharodon**carcharias*) |
-| ex 0302.8200; 0303.8200; 0304.4800; 0304.5700; 0304.8800; 0304.9700 | Fleisch von: Mantarochen (*Manta* spp.), Geigen- oder Gitarrenrochen (*Rhinidae* spp., *Rhinobatidae* spp.) und Teufelsrochen (*Mobula* spp.) |
-| ex 0302.8920; 0303.8920; 0304.4920; 0304.5920; 0304.8920; 0305.3920; 0305.4920; 0305.5920; 0305.6920 | Fleisch von: allen Störarten (*Acipenseriformes*) und *Arapaima gigas* und Süsswasserstechrochen (*Potamotrygon albimaculata, P. henlei, P. jabuti, P. leopoldi, P. marquesi, P. signata*und*P. wallacei*) |
-| ex 0302.8980; 0303.8980; 0304.4980; 0304.5980; 0304.8980 | Fleisch von: Napoleonfisch (*Cheilinus undulatus*), Orange-Prachtkaiserfisch (*Holacanthus clarionensis*) und Sägefischen (*Pristidae*) |
-| ex 0302.9200; 0303.9200; 0305.7100 | Flossen von: Fuchshaien (*Alopias* spp.), Hammerhaien (*Sphyrnidae* spp.), Heringshai (*Lamna nasus*), Kurzflossen-Mako (*Isurus oxyrinchus*), Langflossen-Mako (*Isurus paucus*), Requiemhaien (*Carcharhinidae* spp.), Riesenhai (*Cetorhinus maximus*), Walhai (*Rhinocodon typus*) und Weissem Hai (*Carcharodon**carcharias*) |
-| ex. 0302.9900; 0303.9900; 0302.9100; 0303.9100 | Fischnebenprodukte von: Fuchshaien (*Alopias* spp.), Hammerhaien (*Sphyrnidae* spp.), Heringshai (*Lamna nasus*), Kurzflossen-Mako (*Isurus oxyrinchus*), Langflossen-Mako (*Isurus paucus*), Requiemhaien (*Carcharhinidae* spp.), Riesenhai (*Cetorhinus**maximus*), Walhai (*Rhinocodon typus*) und Weissem Hai (*Carcharodon carcharias*), Mantarochen (*Manta* spp.), Geigen- oder Gitarrenrochen (*Rhinidae* spp., *Rhino**batidae* spp.), Süsswasserstechrochen (*Potamotrygon albimaculata, P. henlei, P. jabuti, P. leopoldi, P. marquesi, P. signata*und*P. wallacei*) und Teufelsrochen (*Mobula* spp.), *Arapaima gigas,*Europäischem Aal (*Anguilla anguilla*), Napoleonfisch (*Cheilinus undulatus*), Orange-Prachtkaiserfisch (*Holacanthus clarionensis*), Sägefischen (*Pristidae*) und Störarten (*Acipenseriformes*) |
-| ex 0304.9970 | Fischnebenprodukte von: *Arapaima gigas,*Napoleonfisch (*Cheilinus undulatus*), Orange-Prachtkaiserfisch (*Holacanthus clarionensis*), Sägefischen (*Pristidae*) und Störarten (*Acipenseriformes*) |
-| ex 0305.3990; 0305.4990; 0305.5980; 0305.6990 | Fleisch von: Fuchshaien (*Alopias* spp.), Hammerhaien (*Spyrnidae* spp.), Heringshai (*Lamna nasus*), Kurzflossen-Mako (*Isurus oxyrinchus*), Langflossen-Mako (*Isurus paucus*), Requiemhaien (*Carcharhinidae* spp.), Riesenhai (*Cetorhinus maximus*), Walhai (*Rhinocodon typus*) und Weissem Hai (*Carcharodon**carcharias*), Mantarochen (*Manta* spp.), Geigen- oder Gitarrenrochen (*Rhinidae* spp., *Rhinobatidae* spp.) und Teufelsrochen (*Mobula* spp.), Napoleonfisch (*Cheilinus**undulatus*), Orange-Prachtkaiserfisch (*Holacanthus clarionensis*) und Sägefischen (*Pristidae*) |
-| ex 0305.7200; 0305.7900 | Fischköpfe, Schwänze, Blasen und andere geniessbare Fischnebenprodukte von: allen Störarten (*Acipenseriformes*), Europäischem Aal (*Anguilla anguilla*), *Arapaima gigas,* Fuchshaien (*Alopias* spp.), Hammerhaien (*Spyrnidae* spp.), Heringshai (*Lamna nasus*), Kurzflossen-Mako (*Isurus oxyrinchus*), Langflossen-Mako (*Isurus paucus*), Requiemhaien (*Carcharhinidae* spp.), Riesenhai (*Cetorhinus maximus*), Walhai (*Rhinocodon**typus*) und Weissem Hai (*Carcharodon carcharias*), Mantarochen (*Manta* spp.), Geigen- oder Gitarrenrochen (*Rhinidae* spp., *Rhinobatidae* spp.), Süsswasserstechrochen (*Potamotrygon albimaculata, P. henlei, P. jabuti, P. leopoldi, P. marquesi, P. signata*and*P. wallacei*) und Teufelsrochen (*Mobula* spp.), Napoleonfisch (*Cheilinus undulatus*), Orange-Prachtkaiserfisch (*Holacanthus clarionensis*) und Sägefischen (*Pristidae*) |
-| ex 0307.7100; 0307.7200; 0307.7900; | Mördermuscheln (*Tridacnidae*) |
+| ex 0302.8100; 0303.8100; 0304.4700; 0304.5600; 0304.8800; 0304.9600 | Fleisch von: Fuchshaien (*Alopias* spp.), Hammerhaien (Sphyrnidae spp.), Heringshai (*Lamna nasus*), Hundshai (*Galeorhinus galeus*)[^24], Glatthaien (*Mustelus* spp.)[^25], Kurzflossen-Mako (*Isurus oxyrinchus*), Langflossen-Mako (*Isurus paucus*), Requiemhaien (Carcharhinidae spp.), Riesenhai (*Cetorhinus maximus*), Schlingerhaien (Centrophoridae spp.)[^26], Walhai (*Rhinocodon typus*) und Weissem Hai (*Carcharodon**carcharias*) |
+| ex 0302.8200; 0303.8200; 0304.4800; 0304.5700; 0304.8800; 0304.9700 | Fleisch von: Mantarochen (*Manta* spp.), Geigen- oder Gitarrenrochen (Rhinidae spp., Rhinobatidae spp.) und Teufelsrochen (*Mobula* spp.) |
+| ex 0302.8920; 0303.8920; 0304.4920; 0304.5920; 0304.8920; 0305.3920; 0305.4920; 0305.5920; 0305.6920 | Fleisch von: allen Störarten (Acipenseriformes), *Arapaima gigas* und Süsswasserstechrochen (*Potamotrygon albimaculata, P. henlei, P. jabuti, P. leopoldi, P. marquesi, P. signata*und*P. wallacei*) |
+| ex 0302.8980; 0303.8980; 0304.4980; 0304.5980; 0304.8980 | Fleisch von: Napoleonfisch (*Cheilinus undulatus*), Orange-Prachtkaiserfisch (*Holacanthus clarionensis*) und Sägefischen (Pristidae) |
+| ex 0302.9200; 0303.9200; 0305.7100 | Flossen von: Fuchshaien (*Alopias* spp.), Hammerhaien (Sphyrnidae spp.), Heringshai (*Lamna nasus*), Hundshai (*Galeorhinus galeus*)[^27], Glatthaien (*Mustelus* spp.)[^28], Kurzflossen-Mako (*Isurus oxyrinchus*), Langflossen-Mako (*Isurus paucus*), Requiemhaien (Carcharhinidae spp.), Riesenhai (*Cetorhinus maximus*), Schlingerhaien (Centrophoridae spp.)[^29], Walhai (*Rhinocodon typus*) und Weissem Hai (*Carcharodon**carcharias*) |
+| ex. 0302.9900; 0303.9900; 0302.9100; 0303.9100 | Fischnebenprodukte von: Fuchshaien (*Alopias* spp.), Hammerhaien (Sphyrnidae spp.), Heringshai (*Lamna nasus*), Hundshai (*Galeorhinus galeus*)[^30], Glatthaien (*Mustelus* spp.)[^31], Kurzflossen-Mako (*Isurus oxyrinchus*), Langflossen-Mako (*Isurus paucus*), Requiemhaien (Carcharhinidae spp.), Riesenhai (*Cetorhinus**maximus*), Schlingerhaien (Centrophoridae spp.)[^32], Walhai (*Rhinocodon typus*) und Weissem Hai (*Carcharodon carcharias*), Mantarochen (*Manta* spp.), Geigen- oder Gitarrenrochen (Rhinidae spp., Rhinobatidae spp.), Süsswasserstechrochen (*Potamotrygon albimaculata, P. henlei, P. jabuti, P. leopoldi, P. marquesi, P. signata*und*P. wallacei*) und Teufelsrochen (*Mobula* spp.), *Arapaima gigas,*Europäischem Aal (*Anguilla anguilla*), Napoleonfisch (*Cheilinus undulatus*), Orange-Prachtkaiserfisch (*Holacanthus clarionensis*), Sägefischen (Pristidae) und Störarten (Acipenseriformes) |
+| ex 0304.9970 | Fischnebenprodukte von: *Arapaima gigas,*Napoleonfisch (*Cheilinus undulatus*), Orange-Prachtkaiserfisch (*Holacanthus clarionensis*), Sägefischen (Pristidae) und Störarten (Acipenseriformes) |
+| ex 0305.3990; 0305.4990; 0305.5980; 0305.6990 | Fleisch von: Fuchshaien (*Alopias* spp.), Hammerhaien (Sphyrnidae spp.), Heringshai (*Lamna nasus*), Hundshai (*Galeorhinus galeus*)[^33], Glatthaien (*Mustelus* spp.)[^34], Kurzflossen-Mako (*Isurus oxyrinchus*), Langflossen-Mako (*Isurus paucus*), Requiemhaien (Carcharhinidae spp.), Riesenhai (*Cetorhinus maximus*), Schlingerhaien (Centrophoridae spp.)[^35], Walhai (*Rhinocodon typus*) und Weissem Hai (*Carcharodon**carcharias*), Mantarochen (*Manta* spp.), Geigen- oder Gitarrenrochen (Rhinidae spp., Rhinobatidae spp.) und Teufelsrochen (*Mobula* spp.), Napoleonfisch (*Cheilinus**undulatus*), Orange-Prachtkaiserfisch (*Holacanthus clarionensis*) und Sägefischen (Pristidae) |
+| ex 0305.7200; 0305.7900 | Fischköpfe, Schwänze, Blasen und andere geniessbare Fischnebenprodukte von: allen Störarten (Acipenseriformes), Europäischem Aal (*Anguilla anguilla*), *Arapaima gigas,* Fuchshaien (*Alopias* spp.), Hammerhaien (Sphyrnidae spp.), Heringshai (*Lamna nasus*), Hundshai (*Galeorhinus galeus*)[^36], Glatthaien (*Mustelus* spp.)[^37], Kurzflossen-Mako (*Isurus oxyrinchus*), Langflossen-Mako (*Isurus paucus*), Requiemhaien (Carcharhinidae spp.), Riesenhai (*Cetorhinus maximus*), Schlingerhaien (Centrophoridae spp.)[^38], Walhai (*Rhinocodon**typus*) und Weissem Hai (*Carcharodon carcharias*), Mantarochen (*Manta* spp.), Geigen- oder Gitarrenrochen (Rhinidae spp., Rhinobatidae spp.), Süsswasserstechrochen (*Potamotrygon albimaculata, P. henlei, P. jabuti, P. leopoldi, P. marquesi, P. signata*und*P. wallacei*) und Teufelsrochen (*Mobula* spp.), Napoleonfisch (*Cheilinus undulatus*), Orange-Prachtkaiserfisch (*Holacanthus clarionensis*) und Sägefischen (Pristidae) |
+| ex 0307.7100; 0307.7200; 0307.7900; | Mördermuscheln (Tridacnidae) |
 | ex 0307.8200; 0307.8400; 0307.8800 | Fechterschnecken (Queen conch,*Strombus gigas*) |
-| ex 0307.9100; 0307.9200; 0307.9900; 0309.9000 | *Nautilidae* |
-| ex 0308.1100; 0308.1200; 0308.1900; 0309.9000 | Seegurken (*Holothuria* [*Microthele*] *fuscogilva*, *Holothuria* [*Microthele*] *nobilis*, *Holothuria* [*Microthele*] *whitmaei*) und *Thelenota* spp. |
+| ex 0307.9100; 0307.9200; 0307.9900; 0309.9000 | Nautilidae |
+| ex 0308.1100; 0308.1200; 0308.1900; 0309.9000 | Seegurken (*Holothuria* [*Microthele*] *fuscogilva*, *Holothuria* [*Microthele*] *nobilis*, *Holothuria*[*Microthele*]*lessoni*[^39]*, Holothuria* [*Microthele*] *whitmaei*) und *Thelenota* spp. |
 | ex 0407.1990; 0407.2990; 0407.9090 | Eier von Wildvögeln |
 | ex 1602.9088 | Zubereitungen und Konserven von Krokodilen (*Crocodylia*spp.) |
-| ex 1604.1700 | Zubereitungen und Konserven von: Europäischem Aal (*Anguilla anguilla*) |
-| ex 1604.1800 | Zubereitungen und Konserven von Haifischflossen von: Fuchshaien (*Alopias* spp.), Hammerhaien (*Spyrnidae* spp.), Heringshai (*Lamna nasus*), Kurzflossen-Mako (*Isurus oxyrinchus*), Langflossen-Mako (*Isurus paucus*), Requiemhaien (*Carcharhinidae* spp.), Riesenhai (*Cetorhinus maximus*), Walhai (*Rhino**codon**typus*) und Weissem Hai (*Carcharodon carcharias*) |
-| ex 1604.3100 | Zubereitungen und Konserven von: Kaviar von allen Störarten (*Acipenseriformes*) |
-| ex 1605.5600 | Zubereitungen und Konserven von Mördermuscheln (*Tridacnidae*) |
-| ex 1605.5900 | Zubereitungen und Konserven von Fechterschnecken (Queen conch, *Strombus gigas*), *Nautilidae* |
+| ex 1604.1700 | Zubereitungen und Konserven von Europäischem Aal (*Anguilla anguilla*) |
+| ex 1604.1800 | Zubereitungen und Konserven von Haifischflossen von: Fuchshaien (*Alopias* spp.), Hammerhaien (Sphyrnidae spp.), Heringshai (*Lamna nasus*), Hundshai (*Galeorhinus galeus*)[^40], Glatthaien (*Mustelus* spp.)[^41], Kurzflossen-Mako (*Isurus oxyrinchus*), Langflossen-Mako (*Isurus paucus*), Requiemhaien (Carcharhinidae spp.), Riesenhai (*Cetorhinus maximus*), Schlingerhaien (Centrophoridae spp.)[^42], Walhai (*Rhinocodon**typus*) und Weissem Hai (*Carcharodon carcharias*) |
+| ex 1604.3100 | Zubereitungen und Konserven von Kaviar von allen Störarten (Acipenseriformes) |
+| ex 1605.5600 | Zubereitungen und Konserven von Mördermuscheln (Tridacnidae) |
+| ex 1605.5900 | Zubereitungen und Konserven von: Fechterschnecken (Queen conch, *Strombus gigas*), Nautilidae |
 | ex 1605.6100 | Zubereitungen und Konserven von Seegurken |
-| ex 2104.1000 | Haifischflossensuppe von: Fuchshaien (*Alopias* spp.), Hammerhaie (*Spyrnidae* spp.), Heringshai (*Lamna nasus*), Kurzflossen-Mako (*Isurus oxyrinchus*), Langflossen-Mako (*Isurus paucus*), Requiemhaie (*Carcharhinidae* spp.), Riesenhai (*Cetorhinus**maximus*), Walhai (*Rhinocodon typus*) und Weissem Hai (*Carcharodon**carcharias*) |
+| ex 2104.1000 | Haifischflossensuppe von: Fuchshaien (*Alopias* spp.), Hammerhaien (Sphyrnidae spp.), Heringshai (*Lamna nasus*), Hundshai (*Galeorhinus galeus*)[^43], Glatthaien (*Mustelus* spp.)[^44], Kurzflossen-Mako (*Isurus oxyrinchus*), Langflossen-Mako (*Isurus paucus*), Requiemhaien (Carcharhinidae spp.), Riesenhai (*Cetorhinus**maximus*), Schlingerhaien (Centrophoridae spp.)[^45], Walhai (*Rhinocodon typus*) und Weissem Hai (*Carcharodon**carcharias*) |
 | 1.3 Übrige Erzeugnisse tierischer Herkunft |  |
-| ex 0505.9090 | Vogelbälge und andere Vogelteile, roh, ausgenommen von Hausgeflügel und afrikanischen Zuchtstraussen |
-| ex 0507.1000 | Elfenbein von geschützten Arten, roh oder einfach bearbeitet, inklusive Mehl und Abfälle davon |
+| ex 0505.9090 | Vogelbälge und andere Vogelteile von CITES-Arten, roh, ausgenommen von Hausgeflügel und afrikanischen Zuchtstraussen |
+| ex 0507.1000 | Elfenbein von CITES-Arten, roh oder einfach bearbeitet, inklusive Mehl und Abfälle davon |
 | ex 0507.9000 | Schildpatt, roh oder einfach bearbeitet, inklusive Schildpattabfälle; Hörner, Geweihe und Schnäbel geschützter Arten |
-| ex 0508.0099 | Blaue Korallen, Schwarze Korallen, Steinkorallen, Rote Korallen (*Corallium elatius*, *C. japonicum, C. konjoi, C. secundum*) und verschiedene andere Korallenarten; Nautilidae |
+| ex 0508.0099 | Blaue Korallen, Schwarze Korallen, Steinkorallen, Rote Korallen (*Corallium japonicum*, *Pleurocorallium* *elatius*, *P. konjoi*, *P. secundum*) und verschiedene andere Korallen; Nautilidae |
 | ex 0510.0000 | Zibet, Moschus, Bärengalle, Schlangengiftdrüsen von Brillenschlangen (*Naja naja*) |
 | ex 0511.9980 | tote Blutegel, Samen geschützter Tiere (z. B. Elefantensamen, Nashornsamen) |
 | ex 1504.3010–3099 | Fette und Öle von Walen |
 | ex 1521.9010–9020 | Walrat (Spermaceti) |
 | ex 3001.9000 | Schlangengift (z. B. der Brillenschlange [*Naja naja*]) und Gewebeproben von CITES-Arten |
 | ex 3002.1200; 3002.9000 | Blut und Blutbestandteile von CITES-Arten |
-| ex 3304.3000; 3304.9900 | Kaviarextrakt von allen Störarten (*Acipenseriformes*) enthaltende Produkte |
-| ex 4101; 4104; 4107 | rohe Felle, Häute und Leder von Wildrindern (*Bovinae*) und Wildpferden (*Equidae*) |
+| ex 3304.3000; 3304.9900 | Kaviarextrakt von allen Störarten (Acipenseriformes) enthaltende Produkte |
+| ex 4101; 4104; 4107 | rohe Felle, Häute und Leder von Wildrindern (Bovinae) und Wildpferden (Equidae) |
 | ex 4103.2000; 4106.4000; 4113.3000 | Reptilleder und -häute von CITES-Arten |
 | ex 4103.3000; <br>4106.3100–3200; 4113.2000 | Pekarileder und -häute |
-| ex 4103.9000; 4106.9100; 4106.9200;4113.9000 | Leder und Häute von anderen Wildtieren, ausgenommen solche von Rehen, Rothirschen, Elchen und Rentieren |
+| ex 4103.9000; 4106.9100; 4106.9200; 4113.9000 | Leder und Häute von anderen Wildtieren, ausgenommen solche von Rehen, Rothirschen, Elchen und Rentieren |
 | ex 4106.9100–9200; 4113.9000 | Elefanten-, Vogel- oder Lurchenleder von CITES-Arten |
 | ex 4114.2000 | Elefanten-, Pekari-, Vogel-, Reptil- oder Lurchenleder von CITES-Arten |
 | ex 4202.1100; 4202.2100; 4202.3100; 4202.9100 | Lederwaren aus Elefanten-, Pekari-, Vogel-, Reptil- oder Lurchenleder von CITES-Arten |
@@ -247,15 +247,15 @@ Anhang 1
 | ex 6403.1900–9900; 6405.1000; 6406.1000; 6504.0000; 6506.9900 | Schuhe und Hüte aus Elefanten-, Flusspferd-, Pekari-, Vogel-, Reptil- oder Lurchenleder von CITES-Arten oder aus Pelzfellen geschützter Tiere |
 | ex 6602.0000 | Spazierstöcke, Sitzstöcke, Peitschen oder ähnliche Waren aus oder in Verbindung mit Elfenbein oder Reptilleder von CITES-Arten |
 | ex 6603.2000–9000 | Teile, Ausstattungen und Zubehör für Waren der Nr. 6602 aus oder in Verbindung mit Elfenbein oder Reptilleder von CITES-Arten |
-| ex 6701.0000 | Vogelbälge und andere Vogelteile von CITES-Arten, ausgenommen von Hausgeflügel und afrikanischen Straussen |
+| ex 6701.0000 | Vogelbälge und andere Vogelteile von CITES-Arten, ausgenommen von afrikanischen Zuchtstraussen |
 | ex 7101.1000 | Perlen aus der Fechterschnecke (Queen conch, *Strombus gigas*) |
-| ex 7113; 7114.1100; 7114.1900; 7117 | Bijouterie und Juwelierwaren sowie Teile davon in Verbindung mit Blauen Korallen, Schwarzen Korallen, Steinkorallen, Roten Korallen (*Corallium elatius*, *C. japonicum*, *C. konjoi*, *C.* *secundum*) sowie verschiedenen anderen Korallenarten |
-| ex 8211; 8212.1000; 8214.1000; 8215 | Besteck und Messerschmiedewaren in Verbindung mit Elfenbein, Nashornhorn oder Schildpatt |
+| ex 7113; 7114.1100; 7114.1900; 7117 | Bijouterie und Juwelierwaren sowie Teile davon in Verbindung mit Blauen Korallen, Schwarzen Korallen, Steinkorallen, Roten Korallen (*Corallium japonicum*, *Pleurocorallium* *elatius*, *P. konjoi*, *P. secundum*) sowie verschiedenen anderen Korallen |
+| ex 8211; 8212.1000; 8214.1000; 8215 | Besteck und Messerschmiedewaren in Verbindung mit Elfenbein von CITES-Arten, Nashornhorn oder Schildpatt |
 | ex 9003.1900–9000 | Fassungen für Brillen oder für ähnliche Waren und Teile davon aus oder in Verbindung mit Schildpatt |
 | ex 9004 | Brillen und ähnliche Waren aus oder in Verbindung mit Schildpatt |
-| ex 9101; 9102; 9103; 9105 | Uhrmacherwaren in Verbindung mit Schildpatt, Elfenbein, Reptilienleder |
-| ex 9113.1000; 9113.2000 | Uhrenarmbänder in Verbindung mit Blauen Korallen, Schwarzen Korallen, Steinkorallen, Roten Korallen (*Corallium elatius*, *C. japonicum, C. konjoi, C. secundum*) sowie verschiedenen anderen Korallenarten |
-| ex 9113.9000 | Uhrenarmbänder in Verbindung mit Elefanten-, Pekari-, Vogel-, Reptil- oder Lurchenleder, Blauen Korallen, Schwarzen Korallen, Steinkorallen, Roten Korallen (*Corallium elatius*, *C. japonicum, C. konjoi, C. secundum*) sowie verschiedenen anderen Korallenarten |
+| ex 9101; 9102; 9103; 9105 | Uhrmacherwaren in Verbindung mit Schildpatt, Elfenbein von CITES-Arten, Reptilienleder von CITES-Arten |
+| ex 9113.1000; 9113.2000 | Uhrenarmbänder in Verbindung mit Blauen Korallen, Schwarzen Korallen, Steinkorallen, Roten Korallen (*Corallium japonicum*, *Pleurocorallium* *elatius*, *P. konjoi*, *P. secundum*) sowie verschiedenen anderen Korallen |
+| ex 9113.9000 | Uhrenarmbänder in Verbindung mit Elefanten-, Pekari-, Vogel-, Reptil- oder Lurchenleder von CITES-Arten, Blauen Korallen, Schwarzen Korallen, Steinkorallen, Roten Korallen (*Corallium japonicum*, *Pleurocorallium* *elatius*, *P. konjoi*, *P. secundum*) sowie verschiedenen anderen Korallen |
 | ex 9201.1000–9000 | Klaviaturen aus oder in Verbindung mit Elfenbein von CITES‑Arten |
 | ex 9202.9000 | Klangkörper gefertigt aus Gürteltier (Armadillo) oder Schildkrötenpanzer |
 | ex 9205.9000 | Klaviaturen aus oder in Verbindung mit Elfenbein von CITES‑Arten |
@@ -267,12 +267,12 @@ Anhang 1
 | ex 9504.2000 | Billards und Billardzubehör aus oder in Verbindung mit Elfenbein von CITES‑Arten |
 | ex 9504.9000 | Spielbretter und -figuren aus oder in Verbindung mit Elfenbein von CITES‑Arten |
 | ex 9601.1000 | Elfenbein von CITES‑Arten, bearbeitet |
-| ex 9601.9000 | *Nautilidae*, echtes Walfischbein, Schildpatt, Blaue Korallen, Schwarze Korallen, Steinkorallen, Rote Korallen (*Corallium elatius, C. japonicum, C. konjoi, C. secundum*) sowie verschiedene andere Korallenarten sowie Waren aus diesen Stoffen; montierte Geweihe, Hörner und Schnäbel geschützter Arten |
+| ex 9601.9000 | Nautilidae, echtes Walfischbein, Schildpatt, Blaue Korallen, Schwarze Korallen, Steinkorallen, Rote Korallen (*Corallium japonicum*, *Pleurocorallium* *elatius*, *P. konjoi*, *P. secundum*) sowie verschiedene andere Korallen sowie Waren aus diesen Stoffen; montierte Geweihe, Hörner und Schnäbel geschützter Arten |
 | ex 9605.0000 | Etuis aus oder in Verbindung mit Elefanten-, Flusspferd-, Pekari-, Vogel-, Reptil- oder Lurchenleder von CITES‑Arten |
 | ex 9606.2900–3000 | Knöpfe aus Elfenbein von CITES-Arten oder Schildpatt |
 | ex 9608.1000; 9608.2000; 9608.3000; 9608.4000; 9608.5000; 9608.9100; 9608.9900 | Schreibwaren in Verbindung mit Elfenbein, Schildpatt oder Reptilleder sowie aus Wildvögelfederkielen, alle von CITES‑Arten |
 | ex 9611.0000 | Datumsstempel in Verbindung mit Elfenbein von CITES‑Arten |
-| ex 9613.2000; 9613.8000 | Feuerzeuge und Anzünder in Verbindung mit Elfenbein |
+| ex 9613.2000; 9613.8000 | Feuerzeuge und Anzünder in Verbindung mit Elfenbein von CITES-Arten |
 | ex 9614.0000 | Tabakpfeifen (einschliesslich Pfeifenköpfe, Zigarren- und Zigarettenspitzen und Teile davon) in Verbindung mit Elfenbein von CITES‑Arten |
 | ex 9615.1900 | Frisierkämme, Einsteckkämme, Haarspangen und dergleichen aus oder in Verbindung mit Schildpatt |
 | ex 9701.2200; 9701.2900; 9701.9200; 9701.9900 | Collagen aus Federn von Wildvögeln oder Teilen von geschützten Arten |
@@ -290,7 +290,7 @@ Anhang 1
 | ex 0601.2020 | im Wachstum oder in Blüte, mit Substrat oder in Nährlösung (ausgenommen Tulpen und Zichorien) |
 | ex 0601.2091 | andere, mit Knospen oder Blüten |
 | ex 0601.2099 | andere |
-| 2.1.2 Andere lebende Pflanzen (Gehölze, Stauden, andere Wurzeln als in Nr. 0601) von Arten der Anhänge I–III CITES: |  |
+| 2.1.2 Andere lebende Pflanzen (Gehölze, Stauden, andere Wurzeln als in Nr. 0601) von Arten der Anhänge I–III CITES |  |
 | ex 0602.1000 | (unbewurzelte) Stecklinge, Pfropfreiser |
 | ex 0602.9019 | andere |
 | ex 0602.9091 | andere, mit nackten Wurzeln |
@@ -302,27 +302,29 @@ Anhang 1
 | ex 0604.2090 | Blätter von CITES-Arten, namentlich von Baumfarnen (*Cyathea* spp.), Kannenpflanzen (*Sarracenia* spp., *Nepenthes* spp.), gewissen Palmen (*Dypsis decaryi, Dypsis decipiens*), Palmfarnen oder Cycadeen (z. B. *Cycas* spp., *Zamia* spp., *Bowenia* spp., *Encephalartos* spp., *Macrozamia* spp., *Dioon* spp., *Ceratozamia* spp.) |
 | 2.2 Andere pflanzliche Teile und Erzeugnisse |  |
 | 2.2.1 Salep |  |
-| ex 0714.9020–9080 | Wurzeln und Knollen von Erdorchideen (Salep) (*Orchis* spp., *Orchidaceae*) |
+| ex 0714.9020–9080 | Wurzeln und Knollen von Erdorchideen (Salep) (*Orchis* spp., Orchidaceae) |
 | 2.2.2 Früchte |  |
 | ex 0810.9098 | Früchte von Baobab (*Adansonia grandidieri*) |
 | 2.2.3 Ölsaaten |  |
 | ex 1207.9981–9989 | Samen von Baobab (*Adansonia grandidieri*) |
 | 2.2.4 Samen von Zierpflanzen, die dem CITES unterstehen |  |
-| ex 1209.9991–1209.9999 | insbesondere Arten nach Anhang I CITES, namentlich Araukarie oder Andentanne (*Araucaria araucana*), bestimmte Kakteen (z. B. *Ariocarpus* spp., *Sclerocactus* spp., *Turbinicarpus* spp., *Uebelmannia* spp.), Palmen (nur *Dypsis decipiens*), bestimmte Palmfarne oder Cycadeen (z.B. *Encephalartos* spp., *Ceratozamia* spp., *Stangeria* spp.) Arten nach Anhang II CITES wie Palmen (*Beccariophoenix**madagascariensis*, *Dypsis decaryi*) |
+| ex 1209.9991–1209.9999 | insbesondere Arten nach Anhang I CITES, namentlich Araukarie oder Andentanne (*Araucaria araucana*) und Honigpalme (*Jubaea chilensis*), bestimmte Kakteen (z. B. *Ariocarpus* spp., *Sclerocactus* spp., *Turbinicarpus* spp., *Uebelmannia* spp.), Palmen (nur *Dypsis decipiens*), bestimmte Palmfarne oder Cycadeen (z. B. *Encephalartos* spp., *Ceratozamia* spp., *Stangeria* spp.) Arten nach Anhang II CITES wie Palmen (*Beccariophoenix**madagascariensis*, *Dypsis decaryi*) |
 | 2.2.5 Andere pflanzliche Erzeugnisse |  |
 | ex 1404.9080 | Arten nach Anhang III CITES, Nüsse, Seychellennüsse (*Lodoiceae**maldivica*) mit Ursprung Seychellen |
+| ex 1702.9028 | Saft der Honigpalme (*Jubaea chilensis*) in fester Form |
+| ex 1702.9031; 1702.9038 | Saft der Honigpalme (*Jubaea chilensis*) in flüssiger Form |
 | 2.2.6 Pflanzliche Öle |  |
 | ex 1515.9091, 9098, 9099 | Öl aus Baobabsamen (*Adansonia grandidieri*) |
 | 2.3 Medizinal- und Aromapflanzen |  |
 | 2.3.1 Unverarbeitete Wurzeln und Pflanzenteile zu Zwecken der Medizin |  |
 | ex 1211.2000 | Ginsengwurzeln ganz oder in erkennbaren Teilen, unverarbeitet (Amerikanischer Ginseng [*Panax quinquefolius*] und Asiatischer Ginseng [*Panax ginseng*] mit Ursprung Russland) |
 | ex 1211.6000 | Rinde des Afrikanischen Stinkholz oder Pygeum (*Prunus africana*) |
-| ex 1211.9000 | Pflanzen und Pflanzenteile von: Afrikanischem Stinkholz oder Pygeum (*Prunus africana*), Afrikanischem Sandelholz (*Osyris lanceolata*), Agarholz oder Adlerholz (*Aquilaria* spp., *Gyrinops* spp.), Aloe (*Aloe* spp., insbesondere Kap-Aloe = *Aloe ferox*[ausgenommen fertige Produkte, die für den Einzelhandel verpackt und versandfertig sind]; betrifft nicht *Aloe vera* = *A. barbadensis*), Delta-Yamswurzel (*Dioscorea deltoidea*), asiatischen Eibenarten und deren Unterarten und Hybriden (*Taxus chinensis*, *T. cuspidata*, *T. fuana*, *T. x media, T. sumatrana*; betrifft nicht die Himalaya-Eibe [*Taxus wallichiana*] sowie europäische und amerikanische Eibenarten [*Taxus baccata*, *T. brevifolia*, *T. canadensis*, *T. globosa*, *T. floridana*]), Frühlings-Adonis (*Adonis vernalis*), Goldsiegelwurzel oder Kanadischem Gelbwurz (*Hydrastis canadensis*), Guajakholz oder Lignum-Vitae oder Palo Santo oder Guaïac oder Guayacol (*Guaiacum* spp., *Bulnesia sarmientoi*), Himalaya-Maiapfel (*Podophyllum**hexandrum*), Indischer Kostuswurzel (*Saussurea costus*) ausgenommen ganze Pflanzen und Pflanzenteile von Wildpflanzen, Indischer Narde (*Nardostachys grandiflora*), Königin der Nacht (*Selenicereus* = *Cereus grandiflorus*), Orchideen (z. B. *Bletilla striata*, *Dendrobium* spp., *Gastrodia elata*; ausgenommen Früchte von *Vanilla* spp.), Peyote (*Lophophora williamsii*), *Picorhiza kurroa*, Rosenwurz (*Rhodiola* spp.), Rotsandelholzbaum oder Padouk oder Kaliaturholzbaum (*Pterocarpus santalinus*), San Pedro (*Trichocereus* = *Echinopsis pachanoi*), Schlangenholz (*Rauvolfia serpentina*), Schneeglöckchen (*Galanthus* spp.),Vegetabilischem Lamm (*Cibotium**barometz*), Venus-Fliegenfalle (*Dionaea muscipula*), Wüstenginseng (*Cistanche deserticola*) |
-| ex 1301.9080 | Guajakharz (*Guaiacum*spp., *Bulnesia sarmientoi*), Kap-Aloe-Harz (*Aloe ferox*[ausgenommen fertige Produkte, die für den Einzelhandel verpackt und versandfertig sind], *Aloe* spp.; betrifft nicht *Aloe vera*= *A. barbadensis*) |
+| ex 1211.9000 | Pflanzen und Pflanzenteile von: Afrikanischem Stinkholz oder Pygeum (*Prunus africana*), Afrikanischem Sandelholz (*Osyris lanceolata*), Agarholz oder Adlerholz (*Aquilaria* spp., *Gyrinops* spp.), Aloe (Kap-Aloe = *Aloe ferox*[ausgenommen fertige Produkte, verpackt und versandfertig für den Einzelhandel]; *Aloe*spp., betrifft nicht *Aloe vera* = *A. barbadensis*), Delta-Yamswurzel (*Dioscorea deltoidea*), asiatischen Eibenarten und deren Unterarten und Hybriden (*Taxus chinensis*, *T. cuspidata*, *T. fuana*, *T. x media, T. sumatrana*; betrifft nicht die Himalaya-Eibe [*Taxus wallichiana*] sowie europäische und amerikanische Eibenarten [*Taxus baccata*, *T. brevifolia*, *T. canadensis*, *T. globosa*, *T. floridana*]), Frühlings-Adonis (*Adonis vernalis*), Goldsiegelwurzel oder Kanadischem Gelbwurz (*Hydrastis canadensis*), Guajakholz oder Lignum-Vitae oder Palo Santo oder Guaïac oder Guayacol (*Guaiacum* spp., *Bulnesia sarmientoi*), Himalaya-Maiapfel (*Podophyllum**hexandrum*), Indischer Kostuswurzel (*Saussurea costus*) ausgenommen ganze Pflanzen und Pflanzenteile von Wildpflanzen, Indischer Narde (*Nardostachysjatamansi*), Königin der Nacht (*Selenicereus* = *Cereus grandiflorus*), Orchideen (z. B. *Bletilla striata*, *Dendrobium* spp., *Gastrodia elata*; ausgenommen Früchte von *Vanilla* spp.), Peyote (*Lophophora williamsii*), *Picorhiza kurroa*, Rosenwurz (*Rhodiola* spp.), Rotsandelholzbaum oder Padouk oder Kaliaturholzbaum (*Pterocarpus santalinus*), San Pedro (*Trichocereus* = *Echinopsis pachanoi*), Schlangenholz (*Rauvolfia serpentina*), Schneeglöckchen (*Galanthus* spp.), Vegetabilischem Lamm (*Cibotium**barometz*), Venus-Fliegenfalle (*Dionaea muscipula*), Wüstenginseng (*Cistanche deserticola*) |
+| ex 1301.9080 | Guajakharz (*Guaiacum*spp., *Bulnesia sarmientoi*), Harz von Indischem Bdelliumbaum oder Guggul (*Commiphora wightii*), Aloe-Harz (Kap-Aloe = *Aloe ferox*[ausgenommen fertige Produkte, verpackt und versandfertig für den Einzelhandel]; *Aloe* spp., betrifft nicht *Aloe vera*= *A. barbadensis*) |
 | 2.3.2 Pflanzensäfte und -auszüge |  |
-| ex 1302.1900 | Afrikanisches Sandelholz (*Osyris lanceolata*), Kap-Aloe-Saft (*Aloe ferox*[ausgenommen fertige Produkte, die für den Einzelhandel verpackt und versandfertig sind], *Aloe* spp.; betrifft nicht *Aloe vera*= *A. barbadensis*), Argentine Lignum Vitae oder Palo Santo (*Bulnesia sarmientoi* [ausgenommen fertige Produkte, die für den Einzelhandel verpackt und versandfertig sind]), Afrikanisches Stinkholz oder Pygeum (*Prunus africana*), Eibenextrakt, auch bezeichnet als Taxol oder Paclitaxel, von asiatischen Eibenarten und deren Unterarten und Hybriden (*Taxus chinensis*, *T. cuspidata*, *T. fuana*, *T. x* *media,* *T. sumatrana*; betrifft nicht die Himalaya-Eibe [*Taxus wallichiana*] sowie europäische und amerikanische Eibenarten [*Taxus baccata*, *T. brevifolia*, *T. canadensis*, *T. globosa*, *T. floridana*]), Extrakt von Guajakholz (*Guajacum*spp.), Extrakt von Rosenwurz (*Rhodiola* spp. [ausgenommen fertige Produkte, die für den Einzelhandel verpackt und versandfertig sind]), Extrakt von Rotsandelholzbaum oder Padouk oder Kaliaturholzbaum (*Pterocarpus santalinus*) |
+| ex 1302.1900 | Afrikanisches Sandelholz (*Osyris lanceolata*), Aloe-Saft (Kap-Aloe = *Aloe ferox*[ausgenommen fertige Produkte, verpackt und versandfertig für den Einzelhandel]; *Aloe* spp., betrifft nicht *Aloe vera*= *A. barbadensis*), Argentine Lignum Vitae oder Palo Santo (*Bulnesia sarmientoi* [ausgenommen fertige Produkte, verpackt und versandfertig für den Einzelhandel]), Afrikanisches Stinkholz oder Pygeum (*Prunus africana*), Eibenextrakt, auch bezeichnet als Taxol oder Paclitaxel, von asiatischen Eibenarten und deren Unterarten und Hybriden (*Taxus chinensis*, *T. cuspidata*, *T. fuana*, *T. x* *media,* *T. sumatrana*; betrifft nicht die Himalaya-Eibe [*Taxus wallichiana*] sowie europäische und amerikanische Eibenarten [*Taxus baccata*, *T. brevifolia*, *T. canadensis*, *T. globosa*, *T. floridana*]), Extrakt von Guajakholz (*Guajacum*spp.), flüssiger Saft der Honigpalme (*Jubaea chilensis*), Extrakt von Indischem Bdelliumbaum oder Guggul (*Commiphora wightii*), Extrakt von Rosenwurz (*Rhodiola* spp. [ausgenommen fertige Produkte, verpackt und versandfertig für den Einzelhandel]), Extrakt von Rotsandelholzbaum oder Padouk oder Kaliaturholzbaum (*Pterocarpus santalinus*) |
 | 2.3.3 Candelillawachs |  |
-| ex 1521.1091; 1521.1092 | *Euphorbia antisyphilitica*(ausgenommen fertige Produkte, die für den Einzelhandel verpackt und versandfertig sind) |
+| ex 1521.1091; 1521.1092 | *Euphorbia antisyphilitica*(ausgenommen fertige Produkte, verpackt und versandfertig für den Einzelhandel) |
 | 2.3.4 Etherische Öle und Resinoide |  |
 | ex 3301.2900;<br>3302.1000–9000 | Etherische Öle von CITES-Arten |
 | ex 3304.3000; 3304.9900; 3307.9000 | Schönheits- und Körperpflegemittel, die Extrakte aus Orchidaceae enthalten (ausgenommen fertige Kosmetikprodukte, verpackt und versandfertig für den Einzelhandel, die Teile und Erzeugnisse von folgenden Orchideenarten aus künstlicher Vermehrung enthalten: *Bletilla striata, Cycnoches cooperi, Gastrodia elata, Phalaenopsis amabilis*oder *Phalaenopsis**lobbii)* |
@@ -337,12 +339,12 @@ Anhang 1
 | ex 9201.1000; 9201.2000; 9201.9000 | Klaviere, insbesondere mit: Rio-Palisander oder Brasilianischem Rosenholz (*Dalbergia nigra*) sowie mit Mexikanischem oder Honduras-Mahagoni (*Swietenia humilis*) |
 | ex 9202.1000; 9202.9000 | Saiteninstrumente, z. B. Gitarren, mit: Rio-Palisander oder Brasilianischem Rosenholz (*Dalbergia nigra*) |
 | ex 9205.1000; 9205.9000 | Blasinstrumente, z. B. Klarinetten, mit: Rio-Palisander oder Brasilianischem Rosenholz (*Dalbergia nigra*) |
-| ex 9206.0000 | Schlaginstrumente, z. B. Kastagnetten, Marimbas und Xylophone, mit: Macacauba (*Platymiscium parviflorum*), Rio-Palisander oder Brasilianischem Rosenholz (*Dalbergia nigra*) sowie Regenhölzer aus Kakteenholz (*Trichocereus* = *Echinopsis* spp., *Eulychnia* spp.) |
+| ex 9206.0000 | Schlaginstrumente, z. B. Kastagnetten, Marimbas und Xylophone, mit: Macacauba (*Platymiscium parviflorum*), Rio-Palisander oder Brasilianischem Rosenholz (*Dalbergia nigra*); Regenhölzer aus Kakteenholz (*Trichocereus* = *Echinopsis* spp., *Eulychnia* spp.) |
 | ex 9209.9200 | Stangen, vorgesägt aus Fernambuk- oder Pernambuco-Holz oder Pau-Brasil oder Brazilwood (*Paubrasilia echinata*), zur Anfertigung von Bogen für Streichinstrumente |
 | 2.4.5 Waffen, Teile und Zubehör von Waffen |  |
 | ex 9305.1000; 9305.2000 | Griffschalen von Revolvern oder Pistolen sowie Schäfte und Teile von Gewehren aus Rio-Palisander oder Brasilianischem Rosenholz (*Dalbergia nigra*) |
 | 2.4.6 Möbel |  |
-| ex 9401.3100; 9401.3900; 9401.4100; 9401.4900; 9401.6100; 9401.6900; 9401.7100; 9401.7900; 9401.8000; 9401.9100; 9403.3000–6000; 9403.9100 | Afrikanisches Stinkholz oder Pygeum (*Prunus africana*), Afrikanische Zeder (*Widdringtonia whytei*), Araukarie oder Andentanne (*Araucaria araucana*), Ayuque (*Balmea stormiae*), asiatische Eibenarten und deren Unterarten und Hybriden (*Taxus chinensis*, *T. fuana*, *T. cuspidata*, *T. x media*, *T. sumatrana*; betrifft nicht die Himalaya-Eibe [*Taxus**wallichiana*] sowie europäische und amerikanische Eibenarten [*Taxus baccata*, *T. brevifolia*, *T. canadensis*, *T. globosa*, *T. floridana*]), Bubinga (*Guibourtia demeusei*, *G. pellegriniana*, *G. tessmannii*; ausgenommen die in Ziffer 3 aufgeführten Ausnahmen), *Cedrela*spp., Chilenische Zeder (*Pilgerodendron uviferum*), Gavilan (*Oreomunnea pterocarpa*), Guatemala-Tanne (*Abies guatemalensis*), Macacauba (*Platymiscium parviflorum*), Mexikanisches oder Honduras-Mahagoni (*Swietenia humilis*), Oleanderblättrige Steineibe (*Podocarpus neriifolius*), Palisander (*Dalbergia* spp.; ausgenommen die in Ziffer 3 aufgeführten Ausnahmen), Rio-Palisander oder Brasilianisches Rosenholz (*Dalbergia nigra*) oder Patagonische Zypresse oder Alerchholz oder Alerce (*Fitzroya cupressoides*), Pinoholzbaum (*Podocarpus parlatorei*), Piquia (*Caryocar**costaricense*), *Pinus koraiensis* mit Ursprung Russland, Ramin (*Gonystylus* spp.), Taungme-Baum (*Magnolia liliifera* var. *obovata*) |
+| ex 9401.3100; 9401.3900; 9401.4100; 9401.4900; 9401.6100; 9401.6900; 9401.7100; 9401.7900; 9401.8000; 9401.9100; 9403.3000–6000; 9403.9100 | Afrikanisches Stinkholz oder Pygeum (*Prunus africana*), Afrikanische Zeder (*Widdringtonia whytei*), Araukarie oder Andentanne (*Araucaria araucana*), Ayuque (*Balmea stormiae*), asiatische Eibenarten und deren Unterarten und Hybriden (*Taxus chinensis*, *T. fuana*, *T. cuspidata*, *T. x media*, *T. sumatrana*; betrifft nicht die Himalaya-Eibe [*Taxus**wallichiana*] sowie europäische und amerikanische Eibenarten [*Taxus baccata*, *T. brevifolia*, *T. canadensis*, *T. globosa*, *T. floridana*]), Bubinga (*Guibourtia demeusei*, *G. pellegriniana*, *G. tessmannii*; ausgenommen die in Ziffer 3 aufgeführten Ausnahmen), *Cedrela*spp., Chilenische Zeder (*Pilgerodendron uviferum*), Gavilan (*Oreomunnea pterocarpa*), Guatemala-Tanne (*Abies guatemalensis*), Macacauba (*Platymiscium parviflorum*), Mexikanisches oder Honduras-Mahagoni (*Swietenia humilis*), Oleanderblättrige Steineibe (*Podocarpus neriifolius*), Palisander (*Dalbergia* spp.; ausgenommen die in Ziffer 3 aufgeführten Ausnahmen), Rio-Palisander oder Brasilianisches Rosenholz (*Dalbergia nigra*), Patagonische Zypresse oder Alerchholz oder Alerce (*Fitzroya cupressoides*), Pinoholzbaum (*Podocarpus parlatorei*), Piquia (*Caryocar**costaricense*), *Pinus koraiensis* mit Ursprung Russland, Ramin (*Gonystylus* spp.), Taungme-Baum (*Magnolia liliifera* var. *obovata*) |
 | 2.4.7 Spielzeug, Spiele |  |
 | ex 9503.0000 | Waren dieser Nummer, insbesondere Baukastenspielzeug und Musikspielzeug, aus Kakteenholz (*Trichocereus*=*Echinopsis*spp., *Eulychnia*spp.) oder in Verbindung mit Rio-Palisander oder Brasilianischem Rosenholz (*Dalbergia nigra*) oder Macacauba (*Platymiscium**parviflorum*) |
 | ex 9504.9000 | Waren dieser Nummer, insbesondere Kegelspiele oder Bowlingzubehör, aus oder in Verbindung mit Mexikanischem oder Honduras-Mahagoni (*Swietenia humilis*) oder Ramin (*Gonystylus* spp.) |
@@ -357,63 +359,63 @@ Anhang 1
 
 Ziffer 2.4.2 umfasst die folgenden Arten:
 
-| Handelsnamen | Wissenschaftlicher Name | CITES-Anhang, betroffene Populationen und Ausnahmen* |
+| Handelsnamen | Wissenschaftlicher Name | CITES-Anhang, <br>betroffene Populationen <br>und Ausnahmen* |
 |---|---|---|
-| Adlerholz, Agarholz | *Aquilaria* spp. | II |
-| Adlerholz, Agarholz | *Gyrinops* spp. | II |
-| African Mahagoni, Acajou d’Afrique, Caoba africana | *Khaya* spp. | II Populationen von Afrika |
-| Afrikanischer Mahagoni, African Mahogany, Doussié | *Afzelia* spp. | II Populationen von Afrika |
+| Adlerholz, Agarholz | Aquilaria spp. | II |
+| Adlerholz, Agarholz | Gyrinops spp. | II |
+| African Mahagoni, Acajou d’Afrique, Caoba africana | Khaya spp. | II Populationen von Afrika |
 | African Teak: siehe Afromosia |  |  |
+| Afrikanischer Mahagoni, African Mahogany, Doussié | Afzelia spp. | II Populationen von Afrika |
 | Afrikanischer Padouk: siehe Afrikanische Rosenhölzer |  |  |
-| Afrikanisches Sandelholz | *Osyris lanceolata* | II Populationen von Äthiopien, Burundi, Kenia, Ruanda und Tansania |
-| Afrikanisches Stinkholz, Pygeum | *Prunus africana* (= *Pygeum africanum*) | II |
+| Afrikanisches Sandelholz | Osyris lanceolata | II Populationen von Äthiopien, Burundi, Kenia, Ruanda und Tansania |
+| Afrikanisches Stinkholz, Pygeum | Prunus africana (= Pygeum africanum) | II |
 | Afrikanisches Teak: siehe Afromosia |  |  |
-| Afrikanische Zeder, Mulanje Cedar | *Widdringtonia whytei* | II |
-| Afromosia, African Teak, Afrikanisches Teak, Assamela | *Pericopsis elata* (= *Afrormosia elata*) | II |
+| Afrikanische Zeder, Mulanje Cedar | Widdringtonia whytei | II |
+| Afromosia, African Teak, Afrikanisches Teak, Assamela | Pericopsis elata (= Afrormosia elata) | II |
 | Agarholz: siehe Adlerholz |  |  |
-| Ährenblütiger Scheinjudasbaum | *Tetracentron sinense* | III Population von Nepal |
-| Alerce, Alerchholz, Patagonische Zypresse | *Fitzroya cupressoides* | I |
+| Ährenblütiger Scheinjudasbaum | Tetracentron sinense | III Population von Nepal |
+| Alerce, Alerchholz, Patagonische Zypresse | Fitzroya cupressoides | I |
 | Alerchholz: siehe Alerce |  |  |
 | Amazonas-Mahagoni: siehe Mahagony |  |  |
-| Amerikanisches Mahagoni: siehe Mahagony |  |  |
+| Amerikanischer Mahagoni: siehe Mahagony |  |  |
 | Andentanne: siehe Araukarie |  |  |
 | Andenzeder: siehe Cedro |  |  |
-| Araukarie, Andentanne | *Araucaria araucana* (= *A. imbricata*, *A. chilensis*, *A. dombeyi*) | I |
+| Araukarie, Andentanne | Araucaria araucana (= A. imbricata, A. chilensis, A. dombeyi) | I |
 | Argentine Lignum Vitae: siehe Guajakholz |  |  |
 | Assamela: siehe Afromosia |  |  |
-| Ayuque | *Balmea stormae* | I |
+| Ayuque | Balmea stormae | I |
 | Black Rosewood: siehe Palisander |  |  |
 | Bois de rose: siehe Rosenholz/Rosewood |  |  |
 | Brasilianisches Rosenholz: siehe Palisander |  |  |
 | Brazilian Rosewood: siehe Rosenholz/Rosewood |  |  |
 | Brazil wood: siehe Pernambuco-Holz |  |  |
-| Bubinga | *Guibourtia demeusei* | II ausgenommen: fertige Produkte bis zu einem Maximalgewicht von 10 kg des betroffenen Holzes pro Sendung; fertige Musikinstrumente, fertige Teile und Zubehör von Musikinstrumenten |
-| Bubinga | *Guibourtia pellegriniana* | II ausgenommen: fertige Produkte bis zu einem Maximalgewicht von 10 kg des betroffenen Holzes pro Sendung; fertige Musikinstrumente, fertige Teile und Zubehör von Musikinstrumenten |
-| Bubinga | *Guibourtia tessmannii* | II ausgenommen: fertige Produkte bis zu einem Maximalgewicht von 10 kg des betroffenen Holzes pro Sendung; fertige Musikinstrumente, fertige Teile und Zubehör von Musikinstrumenten |
+| Bubinga | Guibourtia demeusei | II ausgenommen: fertige Produkte bis zu einem Maximalgewicht von 10 kg des betroffenen Holzes pro Sendung; fertige Musikinstrumente, fertige Teile und Zubehör von Musikinstrumenten |
+| Bubinga | Guibourtia pellegriniana | II ausgenommen: fertige Produkte bis zu einem Maximalgewicht von 10 kg des betroffenen Holzes pro Sendung; fertige Musikinstrumente, fertige Teile und Zubehör von Musikinstrumenten |
+| Bubinga | Guibourtia tessmannii | II ausgenommen: fertige Produkte bis zu einem Maximalgewicht von 10 kg des betroffenen Holzes pro Sendung; fertige Musikinstrumente, fertige Teile und Zubehör von Musikinstrumenten |
 | Caoba africana: siehe African Mahagoni, Acajou d’Afrique |  |  |
 | Cedrela: siehe Cedro |  |  |
-| **Cedro** |  |  |
-| [tab]Cedro, Cedrela, Zedern[tab]schliesst u. a. die folgenden Handelsnamen ein: Andenzeder, Westindische Zeder, Wohlriechender Cedrobaum | *Cedrela*spp. | II Neotropische Populationen (Mittel- und Südamerika) |
-| Chilenische Zeder | *Pilgerodendron uviferum* | I |
+| Cedro |  |  |
+| Cedro, Cedrela, Zedern schliesst u. a. die folgenden Handelsnamen ein: Andenzeder, Westindische Zeder, Wohlriechender Cedrobaum | Cedrela spp. | II Neotropische Populationen (Mittel- und Südamerika) |
+| Chilenische Zeder | Pilgerodendron uviferum | I |
 | Chinesische Eibe: siehe Eiben |  |  |
 | Cocobolo: siehe Palisander |  |  |
-| [tab]Cumaru, Tonka | *Dipteryx*spp. | II |
+| Cumaru, Tonka | Dipteryx spp. | II |
 | Doussié: siehe Afrikanischer Mahagoni |  |  |
-| Ebenholz | *Diospyros*spp. | II Population von Madagaskar |
+| Ebenholz | Diospyros spp. | II Population von Madagaskar |
 | Echter Mahagoni: siehe Mahagony |  |  |
-| **Eiben** |  |  |
-| [tab]Chinesische Eibe | *Taxus chinensis* inkl. alle subspezifischen Unterarten | II |
-| [tab]Fu-Eibe | *Taxus fuana* inkl. alle subspezifischen Unterarten | II |
-| [tab]Japanische Eibe | *Taxus cuspidata* inkl. alle subspezifischen Unterarten, insbesondere *Taxus x media* | II |
-| [tab]Sumatra-Eibe | *Taxus sumatrana* inkl. alle subspezifischen Unterarten | II |
-| [tab]Fernambuk-Holz: siehe Pernambuco-Holz |  |  |
-| Fraxinus | *Fraxinus mandshurica* | III Population von Russland |
-| [tab]Fu-Eibe: siehe Eiben |  |  |
-| [tab]Gateado-Mahagonibaum: siehe Mahagony |  |  |
-| Gavilan | *Oreomunnea pterocarpa**<br>*(= *Engelhardia pterocarpa*) | II |
-| Guajakholz, Argentine Lignum Vitae, Lignum-Vitae, Palo Santo, Pockholz | *Guaiacum* spp. | II |
-| Guatemala-Tanne | *Abies guatemalensis* | I |
-| Guayacol, Palo Santo, Paraguay Lignum Vitae | *Bulnesia sarmientoi* | II |
+| Eiben |  |  |
+| Chinesische Eibe | Taxus chinensis inkl. alle subspezifischen Unterarten | II |
+| Fu-Eibe | Taxus fuana inkl. alle subspezifischen Unterarten | II |
+| Japanische Eibe | Taxus cuspidata inkl. alle subspezifischen Unterarten, insbesondere *Taxus x media* | II |
+| Sumatra-Eibe | Taxus sumatrana inkl. alle subspezifischen Unterarten | II |
+| Fernambuk-Holz: siehe Pernambuco-Holz |  |  |
+| Fraxinus | Fraxinus mandshurica | III Population von Russland |
+| Fu-Eibe: siehe Eiben |  |  |
+| Gateado-Mahagonibaum: siehe Mahagony |  |  |
+| Gavilan | Oreomunnea pterocarpa (= Engelhardia pterocarpa) | II |
+| Guajakholz, Argentine Lignum Vitae, Lignum-Vitae, Palo Santo, Pockholz | Guaiacum spp. | II |
+| Guatemala-Tanne | Abies guatemalensis | I |
+| Guayacol, Palo Santo, Paraguay Lignum Vitae | Bulnesia sarmientoi | II |
 | Honduras-Mahagoni: siehe Mahagony |  |  |
 | Honduras-Palisander: siehe Palisander |  |  |
 | Honduras-Rosewood: siehe Palisander |  |  |
@@ -424,35 +426,35 @@ Ziffer 2.4.2 umfasst die folgenden Arten:
 | Kosso: siehe Afrikanische Rosenhölzer |  |  |
 | Kuba-Mahagoni: siehe Magahony |  |  |
 | Lignum-Vitae: siehe Guajakholz |  |  |
-| Macacauba | *Platymiscium**parviflorum* | II |
-| **Mahagony, Mahogany** |  |  |
-| [tab]Mahagony, Gateado-Mahagonibaum, Honduras-Mahagoni, Mexikanischer Mahagoni | *Swietenia humilis* (= *S. bijuga*, *S. cirrhata*) | II |
-| [tab]Mahagony, Amazonas-Mahagoni, Amerikanischer Mahagoni | *Swietenia macrophylla* *(= S. candollei, S. krukovii, S. belizensis,**<br>S. m.*var.*Marabaensis)* | II neotropische Populationen (Mittel- und Südamerika) |
-| [tab]Mahagony, Echter Mahagoni, Kuba-Mahagoni, Westindischer Mahagoni | *Swietenia mahagoni* *(= Cedrela mahagoni,**<br>Cedrus mahogani,**<br>S. acutifolia, S. m.*var.*praecociflora)* | II |
+| Macacauba | Platymiscium parviflorum | II |
+| Mahagony, Mahogany |  |  |
+| Mahagony, Gateado-Mahagonibaum, Honduras-Mahagoni, Mexikanischer Mahagoni | Swietenia humilis (= S. bijuga, S. cirrhata) | II |
+| Mahagony, Amazonas-Mahagoni, Amerikanischer Mahagoni | Swietenia macrophylla (= S. candollei, S. krukovii, S. belizensis, S. m. var. Marabaensis) | II neotropische Populationen (Mittel- und Südamerika) |
+| Mahagony, Echter Mahagoni, Kuba-Mahagoni, Westindischer Mahagoni | Swietenia mahagoni (= Cedrela mahagoni, Cedrus mahogani, S. acutifolia, S. m. var. praecociflora) | II |
 | Mexikanischer Mahagoni: siehe Mahagony |  |  |
-| [tab]Mukkula: siehe Afrikanische Rosenhölzer |  |  |
-| [tab]Mulanje Cedar: siehe Afrikanische Zeder |  |  |
+| Mukkula: siehe Afrikanische Rosenhölzer |  |  |
+| Mulanje Cedar: siehe Afrikanische Zeder |  |  |
 | Nicaragua Rosewood: siehe Palisander |  |  |
-| Oleanderblättrige Steineibe | *Podocarpus neriifolius* (= *P. polyantha,**<br>P. decipiens*) | III Population von Nepal |
+| Oleanderblättrige Steineibe | Podocarpus neriifolius (= P. polyantha, P. decipiens) | III Population von Nepal |
 | Padouk: siehe Rotes Sandelholz |  |  |
 | Padouk d’Afrique: siehe Afrikanische Rosenhölzer |  |  |
-| **Palisander** |  |  |
-| [tab]Palisander[tab]schliesst u. a. die folgenden Handelsnamen ein: Black Rosewood, Cocobolo, Honduras-Palisander, Honduras-Rosewood, Jacaranda, Nicaragua Rosewood, Palissandre du Honduras, Panama-Rosewood | *Dalbergia*spp. | II ausgenommen: fertige Produkte bis zu einem Maximalgewicht von 10 kg des betroffenen Holzes pro Sendung; fertige Musikinstrumente, fertige Teile und Zubehör von Musikinstrumenten; diese Ausnahmen gelten nicht für *Dalbergia nigra, Dalbergia cochinchinensis* und Direkteinfuhren von *Dalbergia* spp. aus Mexiko |
-| [tab]Rio-Palisander, Brasilianisches Rosenholz, Jacaranda | *Dalbergia nigra* | I |
-| [tab]Thailändisches Palisander | *Dalbergia cochinchinensis* | II |
-|  | *Dalbergia**calderonii* | II Population von Mexiko |
-|  | *Dalbergia calycina* | II Population von Mexiko |
-|  | *Dalbergia congestiflora* | II Population von Mexiko |
-|  | *Dalbergia cubilquitzensis* | II Population von Mexiko |
-|  | *Dalbergia glomerata* | II Population von Mexiko |
-|  | *Dalbergia longepeduncu**lata* | II Population von Mexiko |
-|  | *Dalbergia luteola* | II Population von Mexiko |
-|  | *Dalbergia melanocardium* | II Population von Mexiko |
-|  | *Dalbergia modesta* | II Population von Mexiko |
-|  | *Dalbergia palo-escrito* | II Population von Mexiko |
-|  | *Dalbergia rhachiflexa* | II Population von Mexiko |
-|  | *Dalbergia ruddae* | II Population von Mexiko |
-|  | *Dalberiga tucurensis* | II Population von Mexiko |
+| Palisander |  |  |
+| Palisander schliesst u. a. die folgenden Handelsnamen ein: Black Rosewood, Cocobolo, Honduras-Palisander, Honduras-Rosewood, Jacaranda, Nicaragua Rosewood, Palissandre du Honduras, Panama-Rosewood | Dalbergia spp. | II ausgenommen: fertige Produkte bis zu einem Maximalgewicht von 10 kg des betroffenen Holzes pro Sendung; fertige Musikinstrumente, fertige Teile und Zubehör von Musikinstrumenten; diese Ausnahmen gelten nicht für *Dalbergia**nigra,**Dalbergia**cochinchinensis* und Direkteinfuhren von *Dalbergia* spp. aus Mexiko |
+| Rio-Palisander, Brasilianisches Rosenholz, Jacaranda | Dalbergia nigra | I |
+| Thailändisches Palisander | Dalbergia cochinchinensis | II |
+|  | Dalbergia calderonii | II Population von Mexiko |
+|  | Dalbergia calycina | II Population von Mexiko |
+|  | Dalbergia congestiflora | II Population von Mexiko |
+|  | Dalbergia cubilquitzensis | II Population von Mexiko |
+|  | Dalbergia glomerata | II Population von Mexiko |
+|  | Dalbergia longepedunculata | II Population von Mexiko |
+|  | Dalbergia luteola | II Population von Mexiko |
+|  | Dalbergia melanocardium | II Population von Mexiko |
+|  | Dalbergia modesta | II Population von Mexiko |
+|  | Dalbergia palo-escrito | II Population von Mexiko |
+|  | Dalbergia rhachiflexa | II Population von Mexiko |
+|  | Dalbergia ruddae | II Population von Mexiko |
+|  | Dalberiga tucurensis | II Population von Mexiko |
 | Palissandre du Honduras: siehe Palisander |  |  |
 | Palissandre du Sénégal: siehe Afrikanische Rosenhölzer |  |  |
 | Palo Santo: siehe Guajakholz oder Guayacol |  |  |
@@ -460,30 +462,30 @@ Ziffer 2.4.2 umfasst die folgenden Arten:
 | Paraguay Lignum Vitae: siehe Guayacol |  |  |
 | Patagonische Zypresse: siehe Alerce |  |  |
 | Pau-Brasil: siehe Pernambuco-Holz |  |  |
-| Pernambuco-Holz, Brazil wood, Fernambuk-Holz, Pau-Brasil | *Paubrasilia echinata* | II |
+| Pernambuco-Holz, Brazil wood, Fernambuk-Holz, Pau-Brasil | Paubrasilia echinata | II |
 | Pino del Cerro: siehe Pinoholzbaum |  |  |
-| Pinoholzbaum, Pino del Cerro | *Podocarpus parlatorei* <br>(= *P. angustifolia*) | I |
-| Pinus | *Pinus koraiensis* | III Population von Russland |
-| Piquia | *Caryocar costaricense* | II |
+| Pinoholzbaum, Pino del Cerro | Podocarpus parlatorei (= P. angustifolia) | II |
+| Pinus | Pinus koraiensis | III Population von Russland |
+| Piquia | Caryocar costaricense | II |
 | Pockholz: siehe Guajakholz |  |  |
 | Pygeum: siehe Afrikanisches Stinkholz |  |  |
-| Quercus | *Quercus mongolica* | III Population von Russland |
-| Ramin | *Gonystylus* spp. | II |
+| Quercus | Quercus mongolica | III Population von Russland |
+| Ramin | Gonystylus spp. | II |
 | Rio-Palisander: siehe Palisander |  |  |
-| **Rosenholz/Rosewood** |  |  |
-| [tab]Afrikanische Rosenhölzer [tab]schliesst u. a. die folgenden Handelsnamen ein: Afrikanischer Padouk oder Mukkula, Afrikanisches Rosenholz oder Kosso, African Rosewood, Padouk d’Afrique, Palissandre du Sénégal | *Pterocarpus*spp. | II Populationen von Afrika |
-| [tab]Rosenholz, Bois de rose, Brazilian Rosewood | *Aniba rosaeodora* | II |
-| Rotes Sandelholz, Kaliaturholzbaum, Padouk, Rotsandelholzbaum | *Pterocarpus santalinus* | II |
+| Rosenholz/Rosewood |  |  |
+| Afrikanische Rosenhölzer schliesst u. a. die folgenden Handelsnamen ein: Afrikanischer Padouk oder Mukkula, Afrikanisches Rosenholz oder Kosso, African Rosewood, Padouk d’Afrique, Palissandre du Sénégal | Pterocarpus spp. | II Populationen von Afrika |
+| Rosenholz, Bois de rose, Brazilian Rosewood | Aniba rosaeodora | II |
+| Rotes Sandelholz, Kaliaturholzbaum, Padouk, Rotsandelholzbaum | Pterocarpus santalinus | II |
 | Rotsandelholzbaum: siehe Rotes Sandelholz |  |  |
 | Steineibe: siehe Oleanderblättrige Steineibe |  |  |
 | Sumatra-Eibe: siehe Eiben |  |  |
-| Taungme-Baum | *Magnolia liliifera* var. <br>*obovata*(= *Talauma hodgsonii*, *M. hodgsonii,**M. candolii*var.*obovata*) | III Population von Nepal |
+| Taungme-Baum | Magnolia liliifera var. obovata (= Talauma hodgsonii, M. hodgsonii, M. candolii var. obovata) | III Population von Nepal |
 | Teak: siehe Afromosia |  |  |
 | Thailändisches Palisander: siehe Palisander |  |  |
-| [tab]Tonka, Cumaru | *Dipteryx*spp. | II |
-| Trompetenbäume, Ipé | *Handroanthus* spp. | II |
-|  | *Roseodendron* spp. | II |
-|  | *Tabebuia*spp. | II |
+| Tonka, Cumaru | Dipteryx spp. | II |
+| Trompetenbäume, Ipé | Handroanthus spp. | II |
+|  | Roseodendron spp. | II |
+|  | Tabebuia spp. | II |
 | Westindischer Mahagoni: siehe Mahagony |  |  |
 | Westindische Zeder: siehe Cedro |  |  |
 | Wohlriechender Cedrobaum: siehe Cedro |  |  |
@@ -499,59 +501,67 @@ Anhang 3
 
 | Land | Tier, Pflanze, Erzeugnis | Notifikation <sup>a</sup> |
 |---|---|---|
-| Afghanistan | alle kommerziellen Ein-, Aus‑ und Wiederausfuhren | Nr. 2013/018 (17. Mai 2013) |
-| Angola | alle kommerziellen Ein-, Aus‑ und Wiederausfuhren | Nr. 2024/033 (7. Febr. 2024) |
-| Äquatorialguinea | Prunus africana | Nr. 2023/034 (23. März 2023) |
-| Bangladesch | Aves spp. nach den Anhängen I–III CITES zu kommerziellen Zwecken | Nr. 2023/129 (23. Nov. 2023) |
-| Belize | Myrmecophila tibicinis | Nr. 2023/034 (23. März 2023) |
-| Benin | Chamaeleo gracilis | Nr. 2023/034 (23. März 2023) |
-|  | Chamaeleo senegalensis | Nr. 2023/034 (23. März 2023) |
-|  | Klinixys homeana | Nr. 2023/034 (23. März 2023) |
-|  | Pandinus imperator | Nr. 2023/034 (23. März 2023) |
+| Afghanistan | Gesamter Handel | Nr. 2013/018 (17. Mai 2013) |
+| Äquatorialguinea | Prunus africana | Nr. 2026/004 (8. Jan. 2026) |
+| Bangladesch | *Aves* spp. nach den Anhängen I–III CITES zu kommerziellen Zwecken | Nr. 2023/129 (23. Nov. 2023) |
+| Belize | Myrmecophila tibicinis | Nr. 2026/004 (8. Jan. 2026) |
+| Benin | Chamaeleo gracilis | Nr. 2026/004 (8. Jan. 2026) |
+|  | Chamaeleo senegalensis | Nr. 2026/004 (8. Jan. 2026) |
+|  | Klinixys homeana | Nr. 2026/004 (8. Jan. 2026) |
+|  | Pandinus imperator | Nr. 2026/004 (8. Jan. 2026) |
 | Demokratische Republik Kongo | Manis spp. | Nr. 2018/082 (1. Nov. 2018) |
-|  | Poicephalus fuscicollis <br>(vormals P. robustus) | Nr. 2023/034 (23. März 2023) |
+|  | Poicephalus fuscicollis (vormals P. robustus) | Nr. 2026/004 (8. Jan. 2026) |
 |  | Psittacus erithacus | Nr. 2022/017 (18. März 2022) |
 | Dominica | alle kommerziellen Ein-, Aus‑ und Wiederausfuhren | Nr. 2024/030 (2. Febr. 2024) |
-| Dschibuti | alle kommerziellen Ein-, Aus‑ und Wiederausfuhren | Nr. 2018/015 (30. Jan. 2018) |
-| Elfenbeinküste (Côte d’Ivoire) | Pericopsis elata | Nr. 2023/034 (23. März 2023) |
+| Dschibuti | alle kommerziellen Ein-, Aus‑ und Wiederausfuhren | Nr. 2011/010 (19. Jan. 2011) |
+|  | Gesamter Handel | Nr. 2018/015 (30. Jan. 2018) |
+| Ecuador | Alopias spp. | Nr. 2024/043 (11. März 2024) |
+|  | Carcharhinus falciformis | Nr. 2024/043 (11. März 2024) |
+|  | Carcharhinus longimanus | Nr. 2024/043 (11. März 2024) |
+|  | Carcharodon carcharias | Nr. 2024/043 (11. März 2024) |
+|  | Cetorhinus maximus | Nr. 2024/043 (11. März 2024) |
+|  | Isurus oxyrinchus | Nr. 2024/043 (11. März 2024) |
+|  | Isurus paucus | Nr. 2024/043 (11. März 2024) |
+|  | Mobula spp. | Nr. 2024/043 (11. März 2024) |
+|  | Sphyrna lewini | Nr. 2024/043 (11. März 2024) |
+|  | Sphyrna mokarran | Nr. 2024/043 (11. März 2024) |
+|  | Sphyrna zygaena | Nr. 2024/043 (11. März 2024) |
+|  | Rhincodon typus | Nr. 2024/043 (11. März 2024) |
 | Gambia | Pterocarpus erinaceus | Nr. 2022/045 (8. Juni 2022) |
-| Ghana | Chamaeleo gracilis | Nr. 2023/034 (23. März 2023) |
-|  | Chamaeleo senegalensis | Nr. 2023/034 (23. März 2023) |
-|  | Pandinus imperator | Nr. 2023/034 (23. März 2023) |
-| Grenada | Strombus gigas | Nr. 2023/034 (23. März 2023) |
-|  | alle kommerziellen Ein-, Aus‑ und Wiederausfuhren | Nr. 2016/022 (16. März 2016) |
-| Guinea | Hippocampus algiricus | Nr. 2023/034 (23. März 2023) |
+| Ghana | Chamaeleo gracilis | Nr. 2026/004 (8. Jan. 2026) |
+|  | Chamaeleo senegalensis | Nr. 2026/004 (8. Jan. 2026) |
+|  | Pandinus imperator | Nr. 2026/004 (8. Jan. 2026) |
+| Grenada | Strombus gigas | Nr. 2026/004 (8. Jan. 2026) |
+|  | Gesamter Handel | Nr. 2016/022 (16. März 2016) |
+| Guinea | Hippocampus algiricus | Nr. 2026/004 (8. Jan. 2026) |
 |  | alle kommerziellen Ein-, Aus‑ und Wiederausfuhren | Nr. 2023/128 (23. Nov. 2023) |
-| Guinea-Bissau | *Pterocarpus erinaceus* | Nr. 2022/045 (8. Juni 2022) |
-| Haiti (Nicht-Vertragsstaat) | Strombus gigas | Nr. 2023/034 (23. März 2023) |
+| Guinea-Bissau | Pterocarpus erinaceus | Nr. 2022/045 (8. Juni 2022) |
+| Haiti <br>(Nicht-Vertragsstaat) | Strombus gigas | Nr. 2026/004 (8. Jan. 2026) |
 | Kamerun | Pterocarpus erinaceus | Nr. 2022/045 (8. Juni 2022) |
-| Laos | Dendrobium nobile | Nr. 2023/034 (23. März 2023) |
-|  | alle kommerziellen Ein-, Aus‑ und Wiederausfuhren | Nr. 2023/127 (21. Nov. 2023) |
+| Komoren | alle kommerziellen Ein-, Aus‑ und Wiederausfuhren | Nr. 2025/061 (2. Mai 2025) |
+| Laos | Dendrobium nobile | Nr. 2026/004 (8. Jan. 2026) |
+|  | alle kommerziellen Ein-, Aus‑ und Wiederausfuhren von *Fauna* spp. | Nr. 2025/032 (13. März 2025) |
 | Liberia | alle kommerziellen Ein-, Aus‑ und Wiederausfuhren | Nr. 2018/012 (22. Jan. 2018) |
 | Libyen | alle kommerziellen Ein-, Aus‑ und Wiederausfuhren | Nr. 2024/031 (2. Febr. 2024) |
-| Madagaskar | Coracopsis vasa | Nr. 2023/034 (23. März 2023) |
-|  | Furcifer labordi | Nr. 2023/034 (23. März 2023) |
-|  | Phelsuma borai, P. gouldi, P. hoeschi, P. ravenala | Nr. 2023/034 (23. März 2023) |
-|  | Dalbergia spp. | Nr. 2022/031 (12. Mai 2022) |
-|  | Diospyros spp. | Nr. 2022/031 (12. Mai 2022) |
-| Mali | Uromastyx dispar | Nr. 2023/034 (23. März 2023) |
-|  | Uromastyx geyri | Nr. 2024/023 (24. Jan. 2024) |
+| Madagaskar | Coracopsis vasa | Nr. 2026/004 (8. Jan. 2026) |
+|  | Furcifer labordi | Nr. 2026/004 (8. Jan. 2026) |
+|  | Phelsuma borai, P. gouldi, P. hoeschi, P. ravenala | Nr. 2026/004 (8. Jan. 2026) |
+| Mali | Uromastyx dispar | Nr. 2026/004 (8. Jan. 2026) |
+|  | Uromastyx geyri | Nr. 2026/004 (8. Jan. 2026) |
 |  | Pterocarpus erinaceus | Nr. 2022/045 (8. Juni 2022) |
-| Mosambik | Smaug mossambicus | Nr. 2023/034 (23. März 2023) |
-|  | Cordylus tropidosternum | Nr. 2023/034 (23. März 2023) |
-| Niger | Chamaeleo africanus | Nr. 2023/034 (23. März 2023) |
+| Mosambik | Smaug mossambicus | Nr. 2026/004 (8. Jan. 2026) |
+|  | Cordylus tropidosternum | Nr. 2026/004 (8. Jan. 2026) |
+| Niger | Chamaeleo africanus | Nr. 2026/004 (8. Jan. 2026) |
 | Nigeria | Pterocarpus erinaceus | Nr. 2018/084 (1. Nov. 2018) |
 | Oman | alle kommerziellen Ein-, Aus‑ und Wiederausfuhren | Nr. 2024/032 (2. Febr. 2024) |
-| Salomoninseln | Corucia zebrata | Nr. 2023/034 (23. März 2023) |
-|  | Ornithoptera priamus <br>(vormals O. urvillianus) | Nr. 2023/034 (23. März 2023) |
-|  | Ornithoptera victoriae | Nr. 2023/034 (23. März 2023) |
-|  | Tridacna derasa, T. crocea, T. gigas, T. maxima, T. noae, T. squamosa | Nr. 2023/034 (23. März 2023) |
+| Salomoninseln | Corucia zebrata | Nr. 2026/004 (8. Jan. 2026) |
+|  | Ornithoptera priamus (vormals O. urvillianus) | Nr. 2026/004 (8. Jan. 2026) |
+|  | Ornithoptera victoriae | Nr. 2026/004 (8. Jan. 2026) |
 | São Tomé und Príncipe | alle kommerziellen Ein-, Aus‑ und Wiederausfuhren | Nr. 2022/038 (17. Mai 2022) |
-| Senegal | Hippocampus algiricus | Nr. 2023/034 (23. März 2023) |
-| Somalia | alle kommerziellen Ein-, Aus‑ und Wiederausfuhren | Nr. 2024/016 (12. Jan. 2024) |
-| Tansania | Balearica regulorum | Nr. 2023/034 (23. März 2023) |
-| Togo | Poicephalus fuscicollis (vormals P. robustus) | Nr. 2023/034 (23. März 2023) |
-|  | Pandinus imperator | Nr. 2023/034 (23. März 2023) |
+| Senegal | Hippocampus algiricus | Nr. 2026/004 (8. Jan. 2026) |
+| Somalia | alle kommerziellen Ein-, Aus‑ und Wiederausfuhren | Nr. 2019/035 (4. Juli 2019) |
+| Tansania | Balearica regulorum | Nr. 2026/004 (8. Jan. 2026) |
+| Togo | Poicephalus fuscicollis (vormals P. robustus) | Nr. 2026/004 (8. Jan. 2026) |
 |  | Pterocarpus erinaceus | Nr. 2022/045 (8. Juni 2022) |
 | Tschad | Pterocarpus erinaceus | Nr. 2022/045 (8. Juni 2022) |
 | Zentralafrikanische Republik | Pterocarpus erinaceus | Nr. 2022/045 (8. Juni 2022) |
@@ -563,7 +573,7 @@ Anhang 4
 
 # Kategorien von Exemplaren, für deren Einfuhr Dauerbewilligungen erteilt werden
 
-- 1. Pelze und Felle von Tierarten nach den Anhängen II und III CITES[^20] und aus diesen Pelzen und Fellen hergestellte Waren;
+- 1. Pelze und Felle von Tierarten nach den Anhängen II und III CITES[^46] und aus diesen Pelzen und Fellen hergestellte Waren;
 - 2. Häute von Tierarten nach den Anhängen II und III CITES;
 - 3. Schlangengift enthaltende Reagenzien und Medikamente;
 - 4. Gewebe, Zell- und Blutproben von Arten nach den Anhängen I–III CITES ausschliesslich zu Forschungszwecken an Hochschulen;
@@ -601,4 +611,30 @@ Anhang 5
 [^17]: [AS 2007 2677; 2008 2433; 2010 5389; 2012 583, 6479; 2013 2689]
 [^18]: [AS 1980 1878]
 [^19]: SR 0.453
-[^20]: SR 0.453
+[^20]: Gilt ab dem 5. Juni 2027
+[^21]: Gilt ab dem 5. Juni 2027
+[^22]: Gilt ab dem 5. Juni 2027
+[^23]: Gilt ab dem 5. Juni 2027
+[^24]: Gilt ab dem 5. Juni 2027
+[^25]: Gilt ab dem 5. Juni 2027
+[^26]: Gilt ab dem 5. Juni 2027
+[^27]: Gilt ab dem 5. Juni 2027
+[^28]: Gilt ab dem 5. Juni 2027
+[^29]: Gilt ab dem 5. Juni 2027
+[^30]: Gilt ab dem 5. Juni 2027
+[^31]: Gilt ab dem 5. Juni 2027
+[^32]: Gilt ab dem 5. Juni 2027
+[^33]: Gilt ab dem 5. Juni 2027
+[^34]: Gilt ab dem 5. Juni 2027
+[^35]: Gilt ab dem 5. Juni 2027
+[^36]: Gilt ab dem 5. Juni 2027
+[^37]: Gilt ab dem 5. Juni 2027
+[^38]: Gilt ab dem 5. Juni 2027
+[^39]: Gilt ab dem 5. Juni 2027
+[^40]: Gilt ab dem 5. Juni 2027
+[^41]: Gilt ab dem 5. Juni 2027
+[^42]: Gilt ab dem 5. Juni 2027
+[^43]: Gilt ab dem 5. Juni 2027
+[^44]: Gilt ab dem 5. Juni 2027
+[^45]: Gilt ab dem 5. Juni 2027
+[^46]: SR 0.453
