@@ -3,1984 +3,732 @@ jurisdiction: "VS"
 number: "172.2"
 title: "Gesetz über das Personal des Staates Wallis"
 lang: "fr"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/244785/fr"
+version: "2026-05-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/172.2/versions/3602/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18969"
-format: "pdf"
+format: "lexwork"
 ---
 
 172.2
 
-Loi
-sur le personnel de l'Etat du Valais
+Loi<br>sur le personnel de l'Etat du Valais
+
 (LcPers)
-du 19.11.2010 (état 01.01.2020)
+
+du 19.11.2010 (état 01.05.2026)
 
 Le Grand Conseil du canton du Valais
+
 vu les articles 22, 31 alinéa 1 lettre a et 42 alinéa 1 de la Constitution cantonale;
+
 sur la proposition du Conseil d’Etat,
+
 ordonne:
 
-1 Dispositions générales
-Art. 1
+# 1 Dispositions générales
 
-Objet et but de la loi
+###### Art. 1 Objet et but de la loi
 
-La présente loi a pour objet de fixer les principes de la politique et de la
-gestion du personnel de l’Etat, les rapports de travail ainsi que les droits et
-obligations du personnel qui exerce une activité dans le cadre des services
-publics cantonaux.
-1
+<sup>1</sup> La présente loi a pour objet de fixer les principes de la politique et de la gestion du personnel de l’Etat, les rapports de travail ainsi que les droits et obligations du personnel qui exerce une activité dans le cadre des services publics cantonaux.
 
-Art. 2
+###### Art. 2 Champ d'application
 
-Champ d'application
+<sup>1</sup> La présente loi régit, sous réserve des dispositions spéciales, le statut de toutes les personnes engagées par l’administration cantonale et les établissements de l’Etat, ainsi que du personnel administratif engagé par les tribunaux et par le ministère public.
 
-La présente loi régit, sous réserve des dispositions spéciales, le statut de
-toutes les personnes engagées par l’administration cantonale et les établissements de l’Etat, ainsi que du personnel administratif engagé par les tribunaux et par le ministère public.
-1
+<sup>2</sup> La présente loi est applicable au corps de la police cantonale, sous réserve des dispositions spéciales, ainsi que subsidiairement aux enseignants engagés par le Conseil d’Etat. En outre, la législation scolaire règle le statut du corps enseignant.
 
-La présente loi est applicable au corps de la police cantonale, sous réserve
-des dispositions spéciales, ainsi que subsidiairement aux enseignants engagés par le Conseil d’Etat. En outre, la législation scolaire règle le statut du
-corps enseignant.
-2
+###### Art. 3 Egalité des sexes
 
-* Tableaux des modifications à la fin du document
+<sup>1</sup> Dans la présente loi, toute désignation de personne, de statut ou de fonction vise indifféremment l’homme ou la femme.
 
-1
+###### Art. 4 Principes de la politique du personnel
 
-172.2
-Art. 3
+<sup>1</sup> Le Conseil d'Etat définit et défend les principes de la politique du personnel. Celle-ci est orientée mandats de prestations du service public et besoins de ses employés, et se fonde notamment sur les principes suivants:
 
-Egalité des sexes
+- a) elle contribue à une administration performante et proche du citoyen;
+- b) elle tient compte du marché de l'emploi et des possibilités des finances publiques;
+- c) elle veille à un partenariat social entre le canton, son personnel et les associations du personnel;
+- d) elle vise à recruter et à fidéliser des collaborateurs compétents, responsables, coopératifs et orientés qualité;
+- e) elle utilise et développe, notamment par la formation continue, les compétences et le potentiel de ses collaborateurs en fonction de leurs aptitudes et de leurs qualifications;
+- f) elle accorde une importance particulière à la sélection, à la formation et au développement des supérieurs hiérarchiques;
+- g) elle soutient la flexibilité et la mobilité professionnelles au sein de l'administration ainsi qu'une planification du personnel dynamique;
+- h) elle favorise l'égalité des chances entre femmes et hommes;
+- i) elle veille à une représentation équitable des deux langues officielles ainsi que des régions constitutionnelles;
+- j) elle promeut le bilinguisme au sein du personnel;
+- k) elle soutient la conciliation vie professionnelle et vie familiale et promeut des formes flexibles de travail et de temps de travail;
+- l) elle protège la santé des collaborateurs, incite à la tolérance et à l'acceptation entre collaborateurs et empêche toute forme de discrimination;
+- m) elle promeut une communication ouverte et veille à une information ciblée et transparente des collaborateurs;
+- n) elle offre des places d'apprentissage et de formation de qualité et soutient l'insertion professionnelle des personnes avec une capacité de prestation réduite;
+- o) elle contribue aux possibilités d'emploi des jeunes et des chômeurs afin de faciliter leur insertion ou leur réinsertion dans le marché du travail.
 
-Dans la présente loi, toute désignation de personne, de statut ou de fonction vise indifféremment l’homme ou la femme.
-1
+<sup>2</sup> Le Conseil d'Etat veille à l'application des principes de la politique du personnel et prend les mesures adéquates.
 
-Art. 4
+###### Art. 5 Service central chargé des ressources humaines
 
-Principes de la politique du personnel
+<sup>1</sup> Le service central chargé des ressources humaines est un organe spécialisé et de conseil pour toutes les questions relatives au personnel et à l'organisation.
 
-Le Conseil d'Etat définit et défend les principes de la politique du personnel. Celle-ci est orientée mandats de prestations du service public et besoins
-de ses employés, et se fonde notamment sur les principes suivants:
-1
+<sup>2</sup> Il est responsable notamment des missions suivantes:
 
-a)
-b)
-c)
-d)
-e)
+- a) soutenir le Conseil d'Etat dans la définition et la mise en œuvre de la politique du personnel;
+- b) conseiller les supérieurs hiérarchiques dans la gestion des ressources humaines et du développement organisationnel;
+- c) veiller, en collaboration avec les services, à l'application uniforme des dispositions en matière de droit du personnel ainsi que de l'application de la politique du personnel définie par le Conseil d'Etat.
 
-f)
-g)
-h)
-i)
-j)
-k)
-l)
+<sup>3</sup> Pour les questions relatives à la gestion des ressources humaines, tous les services collaborent étroitement avec le service central chargé des ressources humaines. Ces services peuvent désigner des correspondants ou responsables ressources humaines.
 
-m)
-n)
+###### Art. 6 Droit applicable
 
-2
+<sup>1</sup> Les rapports de service du personnel sont régis par le droit public.
 
-elle contribue à une administration performante et proche du citoyen;
-elle tient compte du marché de l'emploi et des possibilités des finances
-publiques;
-elle veille à un partenariat social entre le canton, son personnel et les
-associations du personnel;
-elle vise à recruter et à fidéliser des collaborateurs compétents, responsables, coopératifs et orientés qualité;
-elle utilise et développe, notamment par la formation continue, les
-compétences et le potentiel de ses collaborateurs en fonction de leurs
-aptitudes et de leurs qualifications;
-elle accorde une importance particulière à la sélection, à la formation
-et au développement des supérieurs hiérarchiques;
-elle soutient la flexibilité et la mobilité professionnelles au sein de l'administration ainsi qu'une planification du personnel dynamique;
-elle favorise l'égalité des chances entre femmes et hommes;
-elle veille à une représentation équitable des deux langues officielles
-ainsi que des régions constitutionnelles;
-elle promeut le bilinguisme au sein du personnel;
-elle soutient la conciliation vie professionnelle et vie familiale et promeut des formes flexibles de travail et de temps de travail;
-elle protège la santé des collaborateurs, incite à la tolérance et à l'acceptation entre collaborateurs et empêche toute forme de discrimination;
-elle promeut une communication ouverte et veille à une information ciblée et transparente des collaborateurs;
-elle offre des places d'apprentissage et de formation de qualité et soutient l'insertion professionnelle des personnes avec une capacité de
-prestation réduite;
+<sup>2</sup> Les dispositions du Code des obligations et les dispositions non impératives de la loi fédérale sur le travail du 13 mars 1964 sont applicables par analogie au titre de droit cantonal public supplétif, en cas de renvoi exprès ou de lacune de la législation.
 
-172.2
-o)
+<sup>3</sup> Demeurent réservées les dispositions impératives de la loi fédérale sur le travail.
 
-elle contribue aux possibilités d'emploi des jeunes et des chômeurs
-afin de faciliter leur insertion ou leur réinsertion dans le marché du travail.
+###### Art. 7 Partenaires sociaux
 
-Le Conseil d'Etat veille à l'application des principes de la politique du personnel et prend les mesures adéquates.
-2
+<sup>1</sup> Les associations de personnel reconnues doivent être informées et impliquées de façon préliminaire par le Conseil d’Etat dans les décisions et dispositions légales ayant un impact notable sur le personnel.
 
-Art. 5
+<sup>2</sup> L’Etat peut conclure avec les associations de personnel qu’il reconnaît des conventions de partenariat.
 
-Service central chargé des ressources humaines
+###### Art. 8 Système informatisé de gestion des données
 
-Le service central chargé des ressources humaines est un organe spécialisé et de conseil pour toutes les questions relatives au personnel et à l'organisation.
-1
+<sup>1</sup> L’administration cantonale exploite un système informatisé de gestion des données relatives au personnel, à l'organisation et aux postes de travail.
 
-2
+<sup>2</sup> Il est établi un inventaire informatisé des postes de travail existants au sein de l'Etat et de ses établissements.
 
-Il est responsable notamment des missions suivantes:
+<sup>3</sup> Les dispositions légales sur l’information du public, la protection des données et l’archivage sont valables également pour les données en version électronique.
 
-a)
-b)
-c)
+###### Art. 9 Places de travail protégées
 
-soutenir le Conseil d'Etat dans la définition et la mise en œuvre de la
-politique du personnel;
-conseiller les supérieurs hiérarchiques dans la gestion des ressources
-humaines et du développement organisationnel;
-veiller, en collaboration avec les services, à l'application uniforme des
-dispositions en matière de droit du personnel ainsi que de l'application
-de la politique du personnel définie par le Conseil d'Etat.
+<sup>1</sup> Le Conseil d’Etat favorise l’insertion et la réinsertion professionnelle.
 
-Pour les questions relatives à la gestion des ressources humaines, tous les
-services collaborent étroitement avec le service central chargé des ressources humaines. Ces services peuvent désigner des correspondants ou
-responsables ressources humaines.
-3
+<sup>2</sup> Il met pour cela à disposition dans le cadre du budget accordé un nombre limité de places de travail protégées à durée indéterminée et à durée déterminée, pour les personnes qui, pour des raisons de santé, ont des besoins particuliers par rapport à leurs capacités et leurs conditions de travail.
 
-Art. 6
-1
+###### Art. 10 Application des dispositions des conventions collectives de travail
 
-Droit applicable
+<sup>1</sup> Le Conseil d’Etat peut décider de faire application des dispositions des conventions collectives de travail régissant certains secteurs particuliers, sans toutefois participer aux dites conventions.
 
-Les rapports de service du personnel sont régis par le droit public.
+###### Art. 11 Notion de chef de service
 
-Les dispositions du Code des obligations et les dispositions non impératives de la loi fédérale sur le travail du 13 mars 1964 sont applicables par
-analogie au titre de droit cantonal public supplétif, en cas de renvoi exprès
-ou de lacune de la législation.
-2
+<sup>1</sup> Dans le cadre de la présente loi, la notion de chef de service englobe celle de directeur d'établissement, rattaché directement à un chef de département.
 
-Demeurent réservées les dispositions impératives de la loi fédérale sur le
-travail.
-3
+###### Art. 12 Remplacement en cas de récusation
 
-Art. 7
+<sup>1</sup> En cas de récusation d'un chef de département ou d'un chef de service, la personne récusée est remplacée par son suppléant, respectivement son adjoint.
 
-Partenaires sociaux
+# 2 Engagement et mobilité professionnelle interne
 
-Les associations de personnel reconnues doivent être informées et impliquées de façon préliminaire par le Conseil d’Etat dans les décisions et dispositions légales ayant un impact notable sur le personnel.
-1
+###### Art. 13 Statut d'employé
 
-3
+<sup>1</sup> Est considérée comme employé la personne engagée sous rapports de droit public pour une durée indéterminée ou déterminée, rémunérée mensuellement, à l’heure, ou non rémunérée, par l’autorité d’engagement compétente.
 
-172.2
-L’Etat peut conclure avec les associations de personnel qu’il reconnaît des
-conventions de partenariat.
-2
+<sup>2</sup> La définition de subdivisions (apprenti, stagiaire, semi-protégé, etc.) est réglée dans l’ordonnance.
 
-Art. 8
+###### Art. 14 Autorité d'engagement
 
-Système informatisé de gestion des données
+<sup>1</sup> Le Conseil d’Etat engage le personnel.
 
-L’administration cantonale exploite un système informatisé de gestion des
-données relatives au personnel, à l'organisation et aux postes de travail.
-1
+<sup>2</sup> Il peut déléguer la compétence d’engagement, par voie d’ordonnance, aux chefs de département et aux chefs de service.
 
-Il est établi un inventaire informatisé des postes de travail existants au sein
-de l'Etat et de ses établissements.
-2
+###### Art. 15 Nature et forme d'engagement
 
-Les dispositions légales sur l’information du public, la protection des données et l’archivage sont valables également pour les données en version
-électronique.
-3
+<sup>1</sup> En principe, l’engagement se fait par voie de décision écrite de l’autorité compétente.
 
-Art. 9
-1
+<sup>2</sup> Par voie d’ordonnance le Conseil d’Etat peut prévoir la forme du contrat écrit de droit public pour certaines situations, ou certaines catégories de personnel.
 
-Places de travail protégées
+<sup>3</sup> La loi et l’ordonnance règlent les modalités d’application.
 
-Le Conseil d’Etat favorise l’insertion et la réinsertion professionnelle.
+###### Art. 16 Promotion de la mobilité professionnelle
 
-Il met pour cela à disposition dans le cadre du budget accordé un nombre
-limité de places de travail protégées à durée indéterminée et à durée déterminée, pour les personnes qui, pour des raisons de santé, ont des besoins
-particuliers par rapport à leurs capacités et leurs conditions de travail.
-2
+<sup>1</sup> L’Etat du Valais promeut la mobilité professionnelle.
 
-Art. 10
+<sup>2</sup> La mobilité professionnelle est promue dans le cadre notamment d’une planification du personnel, des réorganisations, des mises au concours internes, des entretiens individuels, de l’entretien d’appréciation annuel et de la formation continue.
 
-Application des dispositions des conventions collectives de travail
+<sup>3</sup> Les souhaits et les possibilités de mobilité professionnelle sont examinés en se basant notamment sur les prestations, le comportement, les compétences et le potentiel des collaborateurs.
 
-Le Conseil d’Etat peut décider de faire application des dispositions des
-conventions collectives de travail régissant certains secteurs particuliers,
-sans toutefois participer aux dites conventions.
-1
+###### Art. 17 Mise au concours et description des postes
 
-Art. 11
+<sup>1</sup> Tous les postes sont mis au concours externe, sous réserve de l’alinéa 2.
 
-Notion de chef de service
+<sup>2</sup> Dans le cadre de la mobilité professionnelle, les postes peuvent être mis au concours en interne.
 
-Dans le cadre de la présente loi, la notion de chef de service englobe celle
-de directeur d'établissement, rattaché directement à un chef de département.
-1
+<sup>3</sup> Avant de repourvoir un poste vacant, l'autorité d'engagement doit évaluer l'évolution des besoins et les mesures organisationnelles et personnelles y relatives.
 
-Art. 12
+<sup>4</sup> L'autorité d'engagement veille à ce que, pour chaque poste mis au concours et pour chaque employé, une description de poste actualisée (profil, cahier des charges, etc.) soit établie. Cette dernière doit également être réexaminée en fonction des tâches des collègues et doit correspondre aux mandats de prestations opérationnels y relatifs.
 
-Remplacement en cas de récusation
+<sup>5</sup> Si le résultat d’une mise au concours externe est insuffisant, une fonction peut être repourvue par voie d’appel d’offres, pour autant que l’appelé remplisse les conditions de la mise au concours.
 
-En cas de récusation d'un chef de département ou d'un chef de service, la
-personne récusée est remplacée par son suppléant, respectivement son adjoint.
-1
+<sup>6</sup> Le Conseil d’Etat définit et garantit un processus de mise au concours méthodique et standardisé.
 
-4
+###### Art. 18 Exigences d'engagement et recrutement
 
-172.2
-2 Engagement et mobilité professionnelle interne
-Art. 13
+<sup>1</sup> Tous les employés à engager doivent correspondre au profil recherché.
 
-Statut d'employé
+<sup>2</sup> Tout engagement dans le cadre de la mobilité professionnelle doit faire l’objet d’une mise au concours interne.
 
-Est considérée comme employé la personne engagée sous rapports de
-droit public pour une durée indéterminée ou déterminée, rémunérée mensuellement, à l’heure, ou non rémunérée, par l’autorité d’engagement compétente.
-1
+<sup>3</sup> Les parents ou alliés, jusqu’au deuxième degré inclus, ne peuvent en principe pas travailler avec des rapports de subordination directe ou indirecte au sein d’un même service.
 
-La définition de subdivisions (apprenti, stagiaire, semi-protégé, etc.) est réglée dans l’ordonnance.
-2
+<sup>4</sup> Le Conseil d’Etat peut, pour certaines fonctions de souveraineté, exiger la nationalité suisse.
 
-Art. 14
-1
+<sup>4<sup>bis</sup></sup> L'autorité d'engagement peut demander une évaluation complémentaire psychologique ou un contrôle de sécurité (notamment extrait du casier judiciaire, extrait des offices des poursuites et faillites). \*
 
-Autorité d'engagement
+<sup>5</sup> Le Conseil d’Etat définit et garantit un processus de recrutement méthodique et objectif.
 
-Le Conseil d’Etat engage le personnel.
+<sup>6</sup> Le chef de service, respectivement le chef de département, peut en tout temps, à la suite de l'engagement, exiger du collaborateur qu'il démontre que les exigences indiquées dans le présent article pour l'exercice de sa fonction sont toujours remplies. \*
 
-Il peut déléguer la compétence d’engagement, par voie d’ordonnance, aux
-chefs de département et aux chefs de service.
-2
+###### Art. 19 Temps d'essai
 
-Art. 15
+<sup>1</sup> L’employé est soumis à un temps d’essai de six mois au maximum. \*
 
-Nature et forme d'engagement
+<sup>2</sup> En principe, le temps d'essai n'est pas prolongé. Lorsque, pendant le temps d'essai, le travail est interrompu par suite de maladie, d'accident ou d'accomplissement d'une obligation légale incombant au travailleur sans qu'il ait demandé de l'assumer, le temps d'essai est prolongé d'autant. \*
 
-En principe, l’engagement se fait par voie de décision écrite de l’autorité
-compétente.
-1
+<sup>3</sup> Un entretien d’appréciation a lieu au cours de cette période.
 
-Par voie d’ordonnance le Conseil d’Etat peut prévoir la forme du contrat
-écrit de droit public pour certaines situations, ou certaines catégories de personnel.
-2
+# 3 Devoirs de service
 
-3
+###### Art. 20 Devoirs généraux
 
-La loi et l’ordonnance règlent les modalités d’application.
+<sup>1</sup> L’employé est tenu de fournir des prestations de qualité. Il accomplit ses tâches dans un souci d’efficacité, de conscience professionnelle, de réserve, de loyauté et de fidélité à son employeur. Il travaille dans un esprit d’entraide et de collaboration.
 
-Art. 16
-1
+<sup>2</sup> L’employé doit agir, en toutes circonstances, de manière professionnelle et conformément aux intérêts de l’Etat et du service public, dans le respect des normes en vigueur, des missions, des objectifs et des instructions de ses supérieurs.
 
-Promotion de la mobilité professionnelle
+<sup>3</sup> La participation à une cessation de travail constitue une violation des devoirs de service.
 
-L’Etat du Valais promeut la mobilité professionnelle.
+###### Art. 21 Secret de fonction
 
-La mobilité professionnelle est promue dans le cadre notamment d’une planification du personnel, des réorganisations, des mises au concours internes, des entretiens individuels, de l’entretien d’appréciation annuel et de
-la formation continue.
-2
+<sup>1</sup> L’employé est soumis au secret de fonction pour toutes les informations dont il a connaissance dans l’exercice de ses fonctions, dans la mesure où la loi sur l’information du public, la protection des données et l’archivage du 9 octobre 2008 ne lui permet pas de les communiquer à autrui.
 
-Les souhaits et les possibilités de mobilité professionnelle sont examinés
-en se basant notamment sur les prestations, le comportement, les compétences et le potentiel des collaborateurs.
-3
+<sup>2</sup> Le secret de fonction s’applique également, dans les mêmes limites, à la communication à des tiers, en original ou en copie, des documents de service.
 
-5
+<sup>3</sup> L’obligation de garder le secret de fonction subsiste après la cessation des rapports de service.
 
-172.2
-Art. 17
-1
+<sup>4</sup> L’employé ne peut déposer en justice sur les faits dont il a eu connaissance dans l’exercice de ses fonctions qu’avec l’autorisation du Conseil d’Etat. Cette autorisation demeure nécessaire après la fin de l’engagement.
 
-Mise au concours et description des postes
+<sup>5</sup> Lorsque l’employé constate une éventuelle infraction qui se poursuit d’office, il en informe immédiatement l’autorité de poursuite pénale compétente et le Conseil d’Etat.
 
-Tous les postes sont mis au concours externe, sous réserve de l’alinéa 2.
+###### Art. 22 Durée du travail
 
-Dans le cadre de la mobilité professionnelle, les postes peuvent être mis
-au concours en interne.
-2
+<sup>1</sup> Le Conseil d’Etat fixe, par voie d’ordonnance, la durée hebdomadaire et l’horaire de travail que l'employé est tenu de respecter.
 
-Avant de repourvoir un poste vacant, l'autorité d'engagement doit évaluer
-l'évolution des besoins et les mesures organisationnelles et personnelles y
-relatives.
-3
+###### Art. 23 Formes de travail
 
-L'autorité d'engagement veille à ce que, pour chaque poste mis au
-concours et pour chaque employé, une description de poste actualisée (profil, cahier des charges, etc.) soit établie. Cette dernière doit également être
-réexaminée en fonction des tâches des collègues et doit correspondre aux
-mandats de prestations opérationnels y relatifs.
-4
+<sup>1</sup> Le Conseil d'Etat peut prévoir diverses formes de travail que l'employé est tenu de respecter.
 
-Si le résultat d’une mise au concours externe est insuffisant, une fonction
-peut être repourvue par voie d’appel d’offres, pour autant que l’appelé remplisse les conditions de la mise au concours.
-5
+###### Art. 24 Contributions de tiers
 
-Le Conseil d’Etat définit et garantit un processus de mise au concours méthodique et standardisé.
-6
+<sup>1</sup> Toute subvention ou participation au traitement accordé par la Confédération ou par des tiers reste acquise à l’Etat. Il en est de même des indemnités versées pour les travaux spéciaux et des émoluments encaissés par l’Etat.
 
-Art. 18
-1
+###### Art. 25 Dons ou autres avantages
 
-Exigences d'engagement et recrutement
+<sup>1</sup> Il est interdit à l’employé de solliciter, d’accepter ou de se faire promettre, pour lui ou pour autrui, en raison de sa situation officielle, des dons ou d’autres avantages.
 
-Tous les employés à engager doivent correspondre au profil recherché.
+<sup>2</sup> Il lui est par ailleurs interdit de participer de manière directe ou indirecte aux fournitures, soumissions ou ouvrages qui intéressent l’Etat du Valais ou ses établissements.
 
-Tout engagement dans le cadre de la mobilité professionnelle doit faire
-l’objet d’une mise au concours interne.
-2
+<sup>3</sup> Demeurent réservés les avantages et les prestations liés à l'appartenance à une association de personnel.
 
-Les parents ou alliés, jusqu’au deuxième degré inclus, ne peuvent en principe pas travailler avec des rapports de subordination directe ou indirecte au
-sein d’un même service.
-3
+###### Art. 26 Activité accessoire
 
-Le Conseil d’Etat peut, pour certaines fonctions de souveraineté, exiger la
-nationalité suisse.
-4
+<sup>1</sup> Sont incompatibles avec l’activité d’employé à plein temps ou dont le degré d’activité est de 75 pour cent au moins:
 
-L'autorité d'engagement peut demander une évaluation complémentaire
-psychologique ou un contrôle de sécurité (notamment extrait du casier judiciaire, extrait des offices des poursuites et faillites). *
-4bis
+- a) l'exercice de toute industrie et l'exploitation de tout commerce dans un but lucratif;
+- b) la participation à un conseil d'administration, à la direction d'une société à but lucratif à moins que l'employé n'agisse sur mandat du Conseil d'Etat ou, avec son autorisation, sur mandat d'une collectivité publique.
 
-Le Conseil d’Etat définit et garantit un processus de recrutement méthodique et objectif.
-5
+<sup>2</sup> Des exceptions complémentaires peuvent être admises s’il s’agit d’entreprises à caractère familial ou principalement d’intérêt général et que le temps requis par l’activité et le revenu retiré demeurent dans des proportions modestes.
 
-Le chef de service, respectivement le chef de département, peut en tout
-temps, à la suite de l'engagement, exiger du collaborateur qu'il démontre
-que les exigences indiquées dans le présent article pour l'exercice de sa
-fonction sont toujours remplies. *
-6
+<sup>3</sup> L’ordonnance peut subordonner à autorisation l’exercice d’autres activités accessoires dans la mesure où celles-ci risquent de compromettre la bonne exécution des tâches liées à la fonction, ou si l’activité accessoire est liée à dite fonction.
 
-6
+###### Art. 27 Charge publique
 
-172.2
-Art. 19
-1
+<sup>1</sup> Tout employé éligible peut se présenter lors d’une élection à une charge publique.
 
-Temps d'essai
+<sup>2</sup> L’employé qui veut être candidat à une charge publique doit en informer par écrit le Conseil d’Etat. Celui-ci en prend connaissance, informe l'employé des éventuelles incompatibilités et attire son attention sur les conséquences qui en découlent.
 
-L’employé est soumis à un temps d’essai de six mois au maximum. *
+<sup>3</sup> L'employé élu doit aviser le Conseil d’Etat de son élection et de l’acceptation de celle-ci par lui-même.
 
-En principe, le temps d'essai n'est pas prolongé. Lorsque, pendant le
-temps d'essai, le travail est interrompu par suite de maladie, d'accident ou
-d'accomplissement d'une obligation légale incombant au travailleur sans
-qu'il ait demandé de l'assumer, le temps d'essai est prolongé d'autant. *
-2
+<sup>4</sup> Le Conseil d’Etat arrête les mesures nécessaires liées à une éventuelle incompatibilité de fait ou de droit.
 
-3
+<sup>5</sup> Le Conseil d’Etat, par ordonnance, règle les congés spéciaux pour les employés occupant une charge publique.
 
-Un entretien d’appréciation a lieu au cours de cette période.
+###### Art. 28 Examen médical
 
-3 Devoirs de service
-Art. 20
+<sup>1</sup> Lorsque l’engagement a été conclu pour une période durable, l’employé doit se soumettre à un examen médical avant son entrée en fonction.
 
-Devoirs généraux
+<sup>2</sup> Le médecin-conseil détermine si l’état de santé du candidat lui permet d’exercer l’activité prévue. Si tel n’est pas le cas, l’engagement est résilié avec effet immédiat pour juste motif.
 
-L’employé est tenu de fournir des prestations de qualité. Il accomplit ses
-tâches dans un souci d’efficacité, de conscience professionnelle, de réserve,
-de loyauté et de fidélité à son employeur. Il travaille dans un esprit d’entraide
-et de collaboration.
-1
+<sup>3</sup> Les dispositions en matière de prévoyance professionnelle demeurent réservées.
 
-L’employé doit agir, en toutes circonstances, de manière professionnelle et
-conformément aux intérêts de l’Etat et du service public, dans le respect des
-normes en vigueur, des missions, des objectifs et des instructions de ses supérieurs.
-2
+<sup>4</sup> Le service central chargé des ressources humaines, ou l’autorité d'engagement, peut exiger que l'employé se soumette à un examen médical en cours d’engagement, si un motif pertinent justifie une telle mesure, et sous réserve des dispositions concernant la protection de la personnalité.
 
-La participation à une cessation de travail constitue une violation des devoirs de service.
-3
+<sup>5</sup> Le refus de l'employé de se soumettre à un examen médical lors de l'engagement, ou ultérieurement, peut constituer un motif de résiliation immédiate de l'engagement.
 
-Art. 21
+###### Art. 28a \* Information d’une poursuite pénale
 
-Secret de fonction
+<sup>1</sup> L'employé qui fait l'objet d'une poursuite pénale pour un crime ou un délit est tenu d’en informer le Conseil d’Etat sans délai, si les faits incriminés ont un lien avec la nature de son activité professionnelle ou s'ils sont de nature à jeter le discrédit sur l'employeur. Il transmet sans délai au Conseil d'Etat la décision entrée en force qui statue définitivement sur la cause.
 
-L’employé est soumis au secret de fonction pour toutes les informations
-dont il a connaissance dans l’exercice de ses fonctions, dans la mesure où
-la loi sur l’information du public, la protection des données et l’archivage du
-9 octobre 2008 ne lui permet pas de les communiquer à autrui.
-1
+<sup>2</sup> Les autorités judiciaires pénales et le ministère public saisis d’une affaire dans laquelle un employé a la qualité de prévenu, respectivement d'accusé, pour un crime ou un délit peuvent informer le Conseil d’Etat, si les faits incriminés ont un lien avec la nature de son activité professionnelle ou s'ils sont de nature à jeter le discrédit sur l'employeur. Ils peuvent transmettre au Conseil d'Etat la décision entrée en force qui statue définitivement sur la cause.
 
-Le secret de fonction s’applique également, dans les mêmes limites, à la
-communication à des tiers, en original ou en copie, des documents de service.
-2
+<sup>3</sup> Demeurent réservées les dispositions légales contraires
 
-L’obligation de garder le secret de fonction subsiste après la cessation des
-rapports de service.
-3
+# 4 Conséquences des violations des devoirs de service
 
-L’employé ne peut déposer en justice sur les faits dont il a eu connaissance dans l’exercice de ses fonctions qu’avec l’autorisation du Conseil
-d’Etat. Cette autorisation demeure nécessaire après la fin de l’engagement.
-4
+###### Art. 29 Principe de la responsabilité administrative \*
 
-7
+<sup>1</sup> L’employé qui viole intentionnellement ou par négligence ses devoirs de service engage sa responsabilité. \*
 
-172.2
-Lorsque l’employé constate une éventuelle infraction qui se poursuit d’office, il en informe immédiatement l’autorité de poursuite pénale compétente
-et le Conseil d’Etat.
-5
+<sup>2</sup> Le droit de prononcer des mesures administratives subsiste indépendamment de l’ouverture d’une procédure civile ou pénale engagée en raison des mêmes faits. \*
 
-Art. 22
+###### Art. 30 Mesures administratives \*
 
-Durée du travail
+<sup>1</sup> Après avoir entendu l'employé, l'autorité compétente peut prononcer les mesures administratives suivantes: \*
 
-Le Conseil d’Etat fixe, par voie d’ordonnance, la durée hebdomadaire et
-l’horaire de travail que l'employé est tenu de respecter.
-1
+- a) \* …
+- b) \* l'avertissement accompagné, dans la mesure du possible, de mesures d'amélioration;
+- c) \* …
+- d) \* la diminution du traitement mensuel jusqu'à concurrence du tiers, pour une durée maximale d'une année;
+- e) \* le transfert dans une autre fonction ou à un autre poste, équivalent ou inférieur, avec traitement correspondant à la nouvelle situation;
+- f) le renvoi sans délai et sans indemnité.
 
-Art. 23
+<sup>2</sup> La mesure administrative est fixée selon la gravité du manquement aux devoirs de service et selon la conduite antérieure de l’employé. \*
 
-Formes de travail
+<sup>3</sup> Si les circonstances l’exigent, plusieurs mesures administratives peuvent être cumulées. \*
 
-Le Conseil d'Etat peut prévoir diverses formes de travail que l'employé est
-tenu de respecter.
-1
+<sup>4</sup> En cas de démission présentée par l'employé concerné, l'autorité compétente peut renoncer à une mesure administrative et accepter la démission, si cette solution s'avère la plus adéquate au vu de l'ensemble des circonstances et des divers intérêts en présence. \*
 
-Art. 24
+###### Art. 31 Compétence pour le prononcé des mesures administratives \*
 
-Contributions de tiers
+<sup>1</sup> L’autorité d’engagement peut prononcer toutes les mesures administratives. \*
 
-Toute subvention ou participation au traitement accordé par la Confédération ou par des tiers reste acquise à l’Etat. Il en est de même des indemnités
-versées pour les travaux spéciaux et des émoluments encaissés par l’Etat.
-1
+<sup>2</sup> Le chef de service, respectivement le chef de département, est compétent pour prononcer un avertissement. \*
 
-Art. 25
+<sup>3</sup> S’il apparaît, en cours d’instruction, qu’une mesure plus sévère qu’un avertissement devrait être envisagée, le chef de service transmet le dossier à l'autorité d'engagement. \*
 
-Dons ou autres avantages
+<sup>4</sup> L’autorité d’engagement peut, le cas échéant, proposer au Conseil d’Etat la saisine de la commission disciplinaire. \*
 
-Il est interdit à l’employé de solliciter, d’accepter ou de se faire promettre,
-pour lui ou pour autrui, en raison de sa situation officielle, des dons ou
-d’autres avantages.
-1
+###### Art. 32 \* …
 
-Il lui est par ailleurs interdit de participer de manière directe ou indirecte
-aux fournitures, soumissions ou ouvrages qui intéressent l’Etat du Valais ou
-ses établissements.
-2
+###### Art. 32a \* Procédure administrative
 
-Demeurent réservés les avantages et les prestations liés à l'appartenance
-à une association de personnel.
-3
+<sup>1</sup> L’autorité compétente donne connaissance par écrit à l’employé des reproches formulés à son encontre. L’employé a notamment le droit de se déterminer de manière suffisante, de faire valoir tous les faits à sa décharge et de proposer des moyens de preuve.
 
-Art. 26
+<sup>2</sup> L’employé peut se faire assister d'un mandataire.
 
-Activité accessoire
+<sup>3</sup> La décision administrative doit être motivée et notifiée par écrit à l’employé, avec indication des voies de droit ainsi que des délais.
 
-Sont incompatibles avec l’activité d’employé à plein temps ou dont le degré
-d’activité est de 75 pour cent au moins:
-1
+###### Art. 33 Commission disciplinaire
 
-a)
-b)
+<sup>1</sup> Le Conseil d’Etat nomme une commission disciplinaire de trois à cinq membres. \*
 
-8
+<sup>2</sup> La commission disciplinaire traite des situations de harcèlement et des autres cas dont le Conseil d'Etat l'aurait saisie en raison de leur complexité. \*
 
-l'exercice de toute industrie et l'exploitation de tout commerce dans un
-but lucratif;
-la participation à un conseil d'administration, à la direction d'une société à but lucratif à moins que l'employé n'agisse sur mandat du Conseil
-d'Etat ou, avec son autorisation, sur mandat d'une collectivité publique.
+<sup>3</sup> La commission disciplinaire est chargée d’examiner les cas qui lui sont soumis et d’élaborer des propositions à l’attention de l’autorité d’engagement. La commission disciplinaire auditionne l’employé et veille à ce que toutes les investigations utiles soient réalisées. \*
 
-172.2
-Des exceptions complémentaires peuvent être admises s’il s’agit d’entreprises à caractère familial ou principalement d’intérêt général et que le
-temps requis par l’activité et le revenu retiré demeurent dans des proportions modestes.
-2
+<sup>4</sup> Une ordonnance précise la composition, l'organisation et le fonctionnement de la commission disciplinaire. \*
 
-L’ordonnance peut subordonner à autorisation l’exercice d’autres activités
-accessoires dans la mesure où celles-ci risquent de compromettre la bonne
-exécution des tâches liées à la fonction, ou si l’activité accessoire est liée à
-dite fonction.
-3
+<sup>5</sup> Sur demande de la commission disciplinaire ou d’office, selon les circonstances, le Conseil d’Etat confie l’examen d’une situation à un ou plusieurs spécialiste(s) externe(s) et indépendant(s). \*
 
-Art. 27
+###### Art. 34 \* …
 
-Charge publique
+###### Art. 35 Mesures provisionnelles
 
-Tout employé éligible peut se présenter lors d’une élection à une charge
-publique.
-1
+<sup>1</sup> L’autorité compétente pour prononcer la mesure administrative peut en tout temps arrêter des mesures provisionnelles, avec ou sans maintien total ou partiel du traitement. \*
 
-L’employé qui veut être candidat à une charge publique doit en informer
-par écrit le Conseil d’Etat. Celui-ci en prend connaissance, informe l'employé des éventuelles incompatibilités et attire son attention sur les conséquences qui en découlent.
-2
+<sup>2</sup> Ces mesures sont prononcées après une pesée des divers intérêts en présence et doivent répondre à un intérêt public prépondérant.
 
-L'employé élu doit aviser le Conseil d’Etat de son élection et de l’acceptation de celle-ci par lui-même.
-3
+<sup>3</sup> Sous réserve de l'urgence, l’employé doit avoir été préalablement informé des mesures envisagées le concernant et avoir eu l’occasion de se déterminer sur celles-ci. \*
 
-Le Conseil d’Etat arrête les mesures nécessaires liées à une éventuelle incompatibilité de fait ou de droit.
-4
+###### Art. 36 \* …
 
-Le Conseil d’Etat, par ordonnance, règle les congés spéciaux pour les employés occupant une charge publique.
-5
+###### Art. 37 Prescription
 
-Art. 28
+<sup>1</sup> La responsabilité administrative de l’employé est prescrite si aucune procédure administrative n’est engagée dans le délai d’une année après la découverte du manquement aux devoirs de service et dans tous les cas cinq ans après le dernier manquement aux dits devoirs. \*
 
-Examen médical
+<sup>2</sup> La prescription est suspendue pendant la durée des procédures de recours concernant la procédure administrative. \*
 
-Lorsque l’engagement a été conclu pour une période durable, l’employé
-doit se soumettre à un examen médical avant son entrée en fonction.
-1
+###### Art. 38 Responsabilité pénale
 
-Le médecin-conseil détermine si l’état de santé du candidat lui permet
-d’exercer l’activité prévue. Si tel n’est pas le cas, l’engagement est résilié
-avec effet immédiat pour juste motif.
-2
+<sup>1</sup> La responsabilité pénale de l’employé est régie par les dispositions des lois pénales fédérales et cantonales. \*
 
-Les dispositions en matière de prévoyance professionnelle demeurent réservées.
-3
+###### Art. 39 Responsabilité civile
 
-Le service central chargé des ressources humaines, ou l’autorité d'engagement, peut exiger que l'employé se soumette à un examen médical en cours
-d’engagement, si un motif pertinent justifie une telle mesure, et sous réserve
-des dispositions concernant la protection de la personnalité.
-4
+<sup>1</sup> La responsabilité civile de l’employé est régie par les dispositions de la loi cantonale sur la responsabilité des collectivités publiques et de leurs agents. \*
 
-9
+# 5 Droits de l'employé
 
-172.2
-Le refus de l'employé de se soumettre à un examen médical lors de l'engagement, ou ultérieurement, peut constituer un motif de résiliation immédiate
-de l'engagement.
-5
+###### Art. 40 Protection de la personnalité, de la santé et des données personnelles
 
-Art. 28a * Information d’une poursuite pénale
-L'employé qui fait l'objet d'une poursuite pénale pour un crime ou un délit
-est tenu d’en informer le Conseil d’Etat sans délai, si les faits incriminés ont
-un lien avec la nature de son activité professionnelle ou s'ils sont de nature
-à jeter le discrédit sur l'employeur. Il transmet sans délai au Conseil d'Etat la
-décision entrée en force qui statue définitivement sur la cause.
-1
+<sup>1</sup> L’Etat assure la protection de la personnalité de ses employés.
 
-Les autorités judiciaires pénales et le ministère public saisis d’une affaire
-dans laquelle un employé a la qualité de prévenu, respectivement d'accusé,
-pour un crime ou un délit peuvent informer le Conseil d’Etat, si les faits incri minés ont un lien avec la nature de son activité professionnelle ou s'ils sont
-de nature à jeter le discrédit sur l'employeur. Ils peuvent transmettre au
-Conseil d'Etat la décision entrée en force qui statue définitivement sur la
-cause.
-2
+<sup>2</sup> Dans ce cadre,
 
-3
+- a) il prend les dispositions nécessaires pour empêcher toute discrimination entre les collaborateurs, en particulier en relation avec le sexe, la race, la culture, l'origine, la croyance et le mode de vie;
+- b) il met en place les mesures nécessaires de prévention des accidents et des maladies professionnelles, de protection de la santé ainsi que de protection des employés contre les menaces ou les attaques en lien avec l'exercice de leur fonction;
+- c) il prend toute mesure assurant la protection des données personnelles;
+- d) il met à disposition une protection juridique pour les employés;
+- e) il met à disposition des prestations de soutien, d'aide et de conseil à ses collaborateurs.
 
-Demeurent réservées les dispositions légales contraires
+<sup>3</sup> L’employé victime d’une atteinte illicite portée par d’autres membres du personnel de l’Etat a, s’il le désire, qualité de partie dans la procédure disciplinaire ouverte contre l’auteur de l’atteinte.
 
-4 Conséquences des violations des devoirs de service
-Art. 29
+###### Art. 41 Droit à la consultation et à l'information
 
-Principe de la responsabilité administrative *
+<sup>1</sup> L’employé a le droit d’être consulté et informé sur les projets de dispositions légales et sur les projets de décisions de portée générale qui le concernent.
 
-L’employé qui viole intentionnellement ou par négligence ses devoirs de
-service engage sa responsabilité. *
-1
+<sup>2</sup> L’employé est consulté et informé par l’intermédiaire des directions, des établissements et des services, ainsi que par l’intermédiaire des associations de personnel.
 
-Le droit de prononcer des mesures administratives subsiste indépendamment de l’ouverture d’une procédure civile ou pénale engagée en raison des
-mêmes faits. *
-2
+###### Art. 42 Droit au traitement et à l'entretien d'appréciation annuel
 
-Art. 30
+<sup>1</sup> L’employé a droit à un traitement adapté aux exigences de sa fonction, à ses prestations et à son comportement.
 
-Mesures administratives *
+<sup>2</sup> L’employé a droit en outre à un entretien d’appréciation annuel.
 
-Après avoir entendu l'employé, l'autorité compétente peut prononcer les
-mesures administratives suivantes: *
-1
+<sup>3</sup> La loi et l’ordonnance arrêtent l’application de ces principes.
 
-a) * …
-b) * l'avertissement accompagné, dans la mesure du possible, de mesures
-d'amélioration;
-c) * …
+###### Art. 43 Droit aux vacances
 
-10
+<sup>1</sup> L’employé a droit à des vacances annuelles payées, dont la durée est fixée par le Conseil d’Etat par voie d’ordonnance.
 
-172.2
-d) * la diminution du traitement mensuel jusqu'à concurrence du tiers, pour
-une durée maximale d'une année;
-e) * le transfert dans une autre fonction ou à un autre poste, équivalent ou
-inférieur, avec traitement correspondant à la nouvelle situation;
-f)
-le renvoi sans délai et sans indemnité.
-La mesure administrative est fixée selon la gravité du manquement aux devoirs de service et selon la conduite antérieure de l’employé. *
-2
+###### Art. 44 Développement personnel - Formation et perfectionnement professionnels
 
-Si les circonstances l’exigent, plusieurs mesures administratives peuvent
-être cumulées. *
-3
+<sup>1</sup> Le Conseil d’Etat crée les conditions pour un développement personnel et professionnel durable.
 
-En cas de démission présentée par l'employé concerné, l'autorité compétente peut renoncer à une mesure administrative et accepter la démission, si
-cette solution s'avère la plus adéquate au vu de l'ensemble des circonstances et des divers intérêts en présence. *
-4
+<sup>2</sup> Il règlemente la formation et le perfectionnement professionnel, ainsi que la formation continue, et favorise les compétences personnelles, professionnelles, sociales et de conduite du personnel.
 
-Art. 31
+<sup>3</sup> Il met à disposition les moyens nécessaires afin de garantir un développement adéquat du personnel.
 
-Compétence pour le prononcé des mesures administratives *
+###### Art. 45 Droit d'association
 
-L’autorité d’engagement peut prononcer toutes les mesures administratives. *
-1
+<sup>1</sup> Le droit d’association est garanti à l’employé sous réserve des dispositions de droit public.
 
-Le chef de service, respectivement le chef de département, est compétent
-pour prononcer un avertissement. *
-2
+###### Art. 46 Inventions et propriété intellectuelle
 
-S’il apparaît, en cours d’instruction, qu’une mesure plus sévère qu’un avertissement devrait être envisagée, le chef de service transmet le dossier à
-l'autorité d'engagement. *
-3
+<sup>1</sup> Le Conseil d’Etat encourage les inventions et les suggestions du personnel.
 
-L’autorité d’engagement peut, le cas échéant, proposer au Conseil d’Etat la
-saisine de la commission disciplinaire. *
-4
+<sup>2</sup> Les dispositions du Code des obligations s’appliquent en qualité de droit cantonal public supplétif aux inventions faites par les employés dans l’accomplissement de leur fonction.
 
-Art. 32 *
+###### Art. 47 Reconnaissance de la fidélité
 
-…
+<sup>1</sup> L’Etat du Valais reconnaît la fidélité de ses employés par des mesures matérielles et/ou immatérielles.
 
-Art. 32a * Procédure administrative
-L’autorité compétente donne connaissance par écrit à l’employé des reproches formulés à son encontre. L’employé a notamment le droit de se dé terminer de manière suffisante, de faire valoir tous les faits à sa décharge et
-de proposer des moyens de preuve.
-1
+<sup>2</sup> Le Conseil d’Etat définit, par voie d’ordonnance, les compétences et les modalités pour l’octroi de la reconnaissance d’une telle fidélité.
 
-2
+###### Art. 48 Egalité des chances
 
-L’employé peut se faire assister d'un mandataire.
+<sup>1</sup> L'Etat du Valais promeut l'égalité des chances entre femmes et hommes et favorise des mesures matérielles et immatérielles adéquates en ce sens.
 
-La décision administrative doit être motivée et notifiée par écrit à l’employé,
-avec indication des voies de droit ainsi que des délais.
-3
+###### Art. 49 Conciliation vie professionnelle et vie familiale
 
-11
+<sup>1</sup> L’Etat du Valais soutient et promeut la conciliation entre la vie professionnelle et la vie familiale, moyennant des mesures matérielles et immatérielles adéquates. Il informe les employés des prestations offertes.
 
-172.2
-Art. 33
+<sup>2</sup> Les mesures sont définies dans les lois et les textes d’application et d’exécution et portent notamment sur les aspects suivants:
 
-Commission disciplinaire
+- a) les conditions, les horaires et les formes flexibles de travail;
+- b) les congés payés et non payés;
+- c) les tâches éducatives dans la détermination du traitement;
+- d) les mesures de (ré)insertion professionnelle;
+- e) les structures d'accueil et la participation financière aux frais de garde des enfants;
+- f) le soutien dans les situations d'urgence des enfants des employés;
+- g) les conditions et modalités relatives à la prévoyance professionnelle.
 
-Le Conseil d’Etat nomme une commission disciplinaire de trois à cinq
-membres. *
-1
+###### Art. 50 Lieu de domicile
 
-La commission disciplinaire traite des situations de harcèlement et des
-autres cas dont le Conseil d'Etat l'aurait saisie en raison de leur complexité. *
-2
+<sup>1</sup> Les employés sont en principe libres d’élire domicile à l’endroit de leur convenance.
 
-La commission disciplinaire est chargée d’examiner les cas qui lui sont
-soumis et d’élaborer des propositions à l’attention de l’autorité d’engagement. La commission disciplinaire auditionne l’employé et veille à ce que
-toutes les investigations utiles soient réalisées. *
-3
+<sup>2</sup> L’autorité d’engagement peut exiger d’un employé la domiciliation dans un lieu ou une région déterminée si les nécessités de l’accomplissement de l’activité professionnelle le requièrent.
 
-Une ordonnance précise la composition, l'organisation et le fonctionnement
-de la commission disciplinaire. *
-4
+###### Art. 51 \* …
 
-Sur demande de la commission disciplinaire ou d’office, selon les circonstances, le Conseil d’Etat confie l’examen d’une situation à un ou plusieurs
-spécialiste(s) externe(s) et indépendant(s). *
-5
+###### Art. 52 Assurance perte de gain
 
-Art. 34 *
+<sup>1</sup> L'Etat du Valais peut conclure pour son personnel une assurance perte de gain en cas d'incapacité de travail.
 
-…
+# 6 Modification et cessation des rapports de service
 
-Art. 35
+###### Art. 53 Promotion
 
-Mesures provisionnelles
+<sup>1</sup> Est considérée comme promotion la nomination d’un employé à une fonction supérieure associée à une classe de traitement plus élevée.
 
-L’autorité compétente pour prononcer la mesure administrative peut en tout
-temps arrêter des mesures provisionnelles, avec ou sans maintien total ou
-partiel du traitement. *
-1
+###### Art. 54 Transfert
 
-Ces mesures sont prononcées après une pesée des divers intérêts en présence et doivent répondre à un intérêt public prépondérant.
-2
+<sup>1</sup> Dans le cadre d’une procédure de mise au concours interne ou externe, l’employé peut, à sa demande, être transféré dans une autre fonction.
 
-Sous réserve de l'urgence, l’employé doit avoir été préalablement informé
-des mesures envisagées le concernant et avoir eu l’occasion de se déterminer sur celles-ci. *
-3
+<sup>2</sup> Lorsque l’accomplissement des tâches, ou l’engagement approprié et efficace des ressources en personnel l’exigent, l’autorité d’engagement peut transférer provisoirement ou définitivement un employé à une autre fonction, sans procédure de mise au concours.
 
-Art. 36 *
+<sup>3</sup> Aux mêmes conditions, l’autorité d’engagement peut modifier le lieu de travail de l’employé à condition que le nouveau lieu soit raisonnablement acceptable pour la personne concernée.
 
-…
+<sup>4</sup> Lorsque le transfert provisoire ordonné par l’autorité d’engagement n’est pas motivé par des insuffisances de l’employé, il n’entraîne en principe pas de diminution de traitement.
 
-Art. 37
+<sup>5</sup> Lorsque le transfert définitif ordonné par l'autorité d'engagement n'est pas motivé par des insuffisances de l'employé, le nouveau traitement est fixé compte tenu de l'ensemble des circonstances et des éléments déterminants.
 
-Prescription
+###### Art. 55 Cessation des rapports de service sans résiliation
 
-La responsabilité administrative de l’employé est prescrite si aucune procédure administrative n’est engagée dans le délai d’une année après la découverte du manquement aux devoirs de service et dans tous les cas cinq ans
-après le dernier manquement aux dits devoirs. *
-1
+<sup>1</sup> Les rapports de service prennent fin sans résiliation:
 
-12
+- a) \* à la fin du mois au cours duquel l’employé atteint l’âge de référence AVS, les rapports de service pouvant être prolongés au maximum jusqu’à 70 ans. Le Conseil d’Etat fixe les modalités d’application par voie d’ordonnance;
+- a<sup>bis</sup>) \* pour le personnel des établissements pénitentiaires et de la police cantonale, à la fin du mois au cours duquel l’employé atteint l’âge de référence AVS avec une anticipation de 2 ans, les rapports de service pouvant être prolongés au maximum jusqu’à 70 ans. Le Conseil d’Etat fixe les modalités d’application par voie d’ordonnance;
+- b) au décès de l'employé;
+- c) trois mois après la disparition de l'employé en danger de mort ou sans nouvelles de sa part;
+- d) à l'expiration de la durée du contrat de durée déterminée, sous réserve d'une éventuelle prolongation.
 
-172.2
-La prescription est suspendue pendant la durée des procédures de recours
-concernant la procédure administrative. *
-2
+###### Art. 56 Résiliation pendant le temps d'essai
 
-Art. 38
+<sup>1</sup> La résiliation d’un engagement pendant le temps d’essai ne peut intervenir, de part et d’autre, que pour la fin d’un mois, moyennant un préavis de deux semaines.
 
-Responsabilité pénale
+###### Art. 57 Résiliation ordinaire par l'employé d'un engagement de durée indéterminée
 
-La responsabilité pénale de l’employé est régie par les dispositions des lois
-pénales fédérales et cantonales. *
-1
+<sup>1</sup> Après le temps d’essai, l’employé peut présenter sa démission moyennant le respect d’un délai de trois mois pour la fin d’un mois.
 
-Art. 39
+<sup>2</sup> Moyennant le respect d’un même délai, l’employé a le droit de prendre sa retraite dès l’atteinte de l’âge minimal de la retraite flexible selon les modalités fixées dans une ordonnance du Conseil d’Etat. \*
 
-Responsabilité civile
+<sup>3</sup> Les délais précités peuvent être réduits d’un commun accord entre l’autorité d’engagement et l’employé.
 
-La responsabilité civile de l’employé est régie par les dispositions de la loi
-cantonale sur la responsabilité des collectivités publiques et de leurs
-agents. *
-1
+###### Art. 58 Résiliation ordinaire par l'employeur d'un engagement de durée indéterminée
 
-5 Droits de l'employé
-Art. 40
+<sup>1</sup> Après le temps d’essai, l’autorité compétente peut résilier un engagement de durée indéterminée moyennant le respect d’un délai de trois mois pour la fin d’un mois, et l’existence d’un motif de résiliation.
 
-Protection de la personnalité, de la santé et des données personnelles
+<sup>2</sup> Un tel motif existe notamment dans les cas suivants:
 
-1
+- a) manquements répétés ou persistants dans les prestations et/ou dans le comportement;
+- b) aptitudes ou capacités insuffisantes à accomplir les tâches liées à la fonction;
+- c) disparition de l'une des conditions d'engagement fixées dans la loi ou dans la décision d'engagement.
 
-L’Etat assure la protection de la personnalité de ses employés.
+<sup>3</sup> En cas d'incapacité de travail, par suite de maladie ou d'accident durant le délai de résiliation, le délai légal est prolongé d'une durée égale au nombre de jours effectifs d'incapacité de travail, mais au maximum de 30 jours au cours de la première année de service, 90 jours de la deuxième à la troisième année de service et de 180 jours à partir de la quatrième année de service. \*
 
-2
+###### Art. 59 Résiliation par l'employeur d'un engagement de durée indéterminée en cas d'incapacité durable de travail
 
-Dans ce cadre,
+<sup>1</sup> En cas d’incapacité durable de travail par suite de maladie ou d’accident, l’autorité compétente résilie l’engagement pour une date correspondant à celle de l’extinction du droit au traitement.
 
-a)
+<sup>2</sup> Demeure réservé, cas échéant, un éventuel réengagement total ou partiel, en cas de récupération totale ou partielle de la capacité de travail, pour autant qu'un poste correspondant au profil de l'employé soit disponible.
 
-b)
+###### Art. 60 Mise à la retraite
 
-c)
-d)
-e)
+<sup>1</sup> L’autorité d’engagement peut mettre à la retraite anticipée, totale ou partielle, un employé qui ne satisfait plus complètement aux exigences de la fonction sous l’angle des prestations, du comportement ou des aptitudes. \*
 
-il prend les dispositions nécessaires pour empêcher toute discrimination entre les collaborateurs, en particulier en relation avec le sexe, la
-race, la culture, l'origine, la croyance et le mode de vie;
-il met en place les mesures nécessaires de prévention des accidents
-et des maladies professionnelles, de protection de la santé ainsi que
-de protection des employés contre les menaces ou les attaques en
-lien avec l'exercice de leur fonction;
-il prend toute mesure assurant la protection des données personnelles;
-il met à disposition une protection juridique pour les employés;
-il met à disposition des prestations de soutien, d'aide et de conseil à
-ses collaborateurs.
+<sup>2</sup> Les modalités de la mise en retraite anticipée sont fixées par le Conseil d’Etat par voie d’ordonnance. \*
 
-L’employé victime d’une atteinte illicite portée par d’autres membres du
-personnel de l’Etat a, s’il le désire, qualité de partie dans la procédure disciplinaire ouverte contre l’auteur de l’atteinte.
-3
+###### Art. 61 Suppression et transformation de fonction
 
-13
+<sup>1</sup> Lorsqu’une fonction est supprimée ou qu’une modification structurelle est intervenue au point que l’employé ne peut plus remplir son cahier des charges, l’employé est transféré, dans la mesure des places disponibles, dans une fonction correspondant à sa formation et à ses aptitudes.
 
-172.2
-Art. 41
+<sup>2</sup> Si aucun poste correspondant à la formation et aux aptitudes de l’employé n’est disponible, les rapports de service sont résiliés, sous réserve d'un transfert à une fonction inférieure, avec l'accord de l'employé.
 
-Droit à la consultation et à l'information
+<sup>3</sup> Le délai de résiliation est de six mois pour la fin d’un mois.
 
-L’employé a le droit d’être consulté et informé sur les projets de dispositions légales et sur les projets de décisions de portée générale qui le
-concernent.
-1
+<sup>4</sup> Sous réserve de l’alinéa suivant, l’employé dont les rapports de service sont résiliés a droit à une indemnité calculée en fonction de l’âge et du nombre d’années de service et dont le montant maximal est égal à 6 mois de traitement. \*
 
-L’employé est consulté et informé par l’intermédiaire des directions, des
-établissements et des services, ainsi que par l’intermédiaire des associations de personnel.
-2
+<sup>4<sup>bis</sup></sup> L’indemnité est réduite en proportion ou supprimée lorsque l’employé retrouve un emploi durant la durée d’indemnisation. \*
 
-Art. 42
+<sup>5</sup> L’indemnité n’est pas due lorsque l’employé a refusé une offre de poste équivalent au poste supprimé sur le plan de la rémunération, ou si l’Etat a procuré à l’employé un emploi auprès d’un autre employeur public ou privé, à des conditions comparables à celles dont il bénéficiait.
 
-Droit au traitement et à l'entretien d'appréciation annuel
+<sup>6</sup> En cas de suppression de plusieurs postes dans une même unité organisationnelle, le Conseil d’Etat, après négociation avec les associations du personnel reconnues, établit un plan social avec des mesures d’accompagnement financières adéquates.
 
-L’employé a droit à un traitement adapté aux exigences de sa fonction, à
-ses prestations et à son comportement.
-1
+###### Art. 62 Résiliation immédiate pour justes motifs
 
-2
+<sup>1</sup> L’autorité compétente peut résilier immédiatement l’engagement en tout temps pour de justes motifs.
 
-L’employé a droit en outre à un entretien d’appréciation annuel.
+<sup>2</sup> Sont notamment considérées comme de justes motifs toutes les circonstances qui, selon les règles de la bonne foi, ne permettent pas d’exiger de l’employeur la continuation des rapports de service.
 
-3
+<sup>3</sup> La procédure de résiliation pour justes motifs peut être utilisée en lieu et place de la procédure disciplinaire.
 
-La loi et l’ordonnance arrêtent l’application de ces principes.
+###### Art. 63 Résiliation d'un engagement de durée déterminée
 
-Art. 43
+<sup>1</sup> L’engagement de durée déterminée peut être résilié, avant son échéance, en cas d’entente entre les parties ainsi qu’en cas de résiliation pour justes motifs.
 
-Droit aux vacances
+###### Art. 64 Compétence
 
-L’employé a droit à des vacances annuelles payées, dont la durée est fixée
-par le Conseil d’Etat par voie d’ordonnance.
-1
+<sup>1</sup> L’autorité compétente pour la résiliation est l’autorité d’engagement.
 
-Art. 44
+###### Art. 65 \* …
 
-Développement personnel - Formation et perfectionnement professionnels
+###### Art. 66 Conséquences d'une résiliation non fondée juridiquement
 
-Le Conseil d’Etat crée les conditions pour un développement personnel et
-professionnel durable.
-1
+<sup>1</sup> Lorsque la résiliation se révèle non fondée juridiquement, l’employé est réintégré dans sa fonction, si lui-même et l’autorité d’engagement acceptent cette réintégration.
 
-Il règlemente la formation et le perfectionnement professionnel, ainsi que la
-formation continue, et favorise les compétences personnelles, professionnelles, sociales et de conduite du personnel.
-2
+<sup>2</sup> Au cas où l’une des parties refuse la réintégration, l’employé a droit à une indemnité calculée en fonction de l’âge et du nombre d’années de service et dont le montant maximal est égal à une année de traitement si l’employeur refuse la réintégration et à six mois de traitement si l’employé refuse sa réintégration.
 
-Il met à disposition les moyens nécessaires afin de garantir un développement adéquat du personnel.
-3
+###### Art. 67 Modification et résiliation d'un engagement par contrat de droit public
 
-Art. 45
+<sup>1</sup> Les dispositions du présent chapitre s’appliquent par analogie aux rapports de service conclus par contrat écrit de droit public, étant précisé que les positions de l’autorité d’engagement ont, dans ce cadre, valeur de déclaration de volonté et non pas de décision au sens de la loi sur la procédure et la juridiction administratives.
 
-Droit d'association
+<sup>2</sup> En cas de litige, et si aucun accord n’a pu intervenir, l’autorité compétente prend une décision au sens de la loi précitée, décision susceptible de recours conformément aux dispositions de dite loi.
 
-Le droit d’association est garanti à l’employé sous réserve des dispositions
-de droit public.
-1
+# 6a Voies de droit \*
 
-14
+###### Art. 67a \* Voies de droit
 
-172.2
-Art. 46
+<sup>1</sup> La décision prise par un chef de service peut être attaquée auprès du Conseil d'Etat dans un délai de 30 jours à dater de sa notification. Dans le même délai, la décision prise par un chef de département ou par le Conseil d'Etat peut être attaquée par la voie du recours de droit administratif auprès de la Cour de droit public du Tribunal cantonal.
 
-Inventions et propriété intellectuelle
+<sup>2</sup> Le recours est dépourvu d’effet suspensif. L’autorité de décision ou de recours peut accorder, respectivement restituer, l’effet suspensif lié au droit au traitement en cas de recours contre une décision impliquant la fin des rapports de service, pour autant que le concerné justifie que la privation du traitement le place dans une situation financière précaire et qu'il ne peut pas bénéficier d'une autre source de revenu suffisante.
 
-Le Conseil d’Etat encourage les inventions et les suggestions du personnel.
-1
+<sup>3</sup> En cas de rejet du recours, les prestations reçues au bénéfice de l’effet suspensif sont toujours sujettes à restitution.
 
-Les dispositions du Code des obligations s’appliquent en qualité de droit
-cantonal public supplétif aux inventions faites par les employés dans l’accomplissement de leur fonction.
-2
+<sup>4</sup> Les dispositions de la loi sur la procédure et la juridiction administratives sont pour le reste applicables.
 
-Art. 47
+# 7 Dispositions transitoires et finales
 
-Reconnaissance de la fidélité
+###### Art. 68 Rapports de service existants
 
-L’Etat du Valais reconnaît la fidélité de ses employés par des mesures matérielles et/ou immatérielles.
-1
+<sup>1</sup> Les rapports de service établis avant l’entrée en vigueur de la présente loi sont automatiquement maintenus conformément au nouveau droit, à moins d’avoir été dissouts par une résiliation ou un non renouvellement en vertu de l’ancien droit.
 
-Le Conseil d’Etat définit, par voie d’ordonnance, les compétences et les
-modalités pour l’octroi de la reconnaissance d’une telle fidélité.
-2
+###### Art. 69 Procédures pendantes
 
-Art. 48
+<sup>1</sup> Les procédures pendantes lors de l’entrée en vigueur de la loi sont poursuivies conformément à l’ancien droit, l’article 66 étant toutefois applicable à ces procédures.
 
-Egalité des chances
+###### Art. 70 Dispositions d'exécution
 
-L'Etat du Valais promeut l'égalité des chances entre femmes et hommes et
-favorise des mesures matérielles et immatérielles adéquates en ce sens.
-1
+<sup>1</sup> Le Conseil d’Etat édicte par voie d’ordonnance et de règlement toutes les dispositions utiles en vue de l’application et de l’exécution de la présente loi.
 
-Art. 49
+###### Art. 71 Modifications
 
-Conciliation vie professionnelle et vie familiale
+<sup>1</sup> La loi fixant le traitement des fonctionnaires et employés de l'Etat du Valais du 12 novembre 1982 est modifiée.
 
-L’Etat du Valais soutient et promeut la conciliation entre la vie professionnelle et la vie familiale, moyennant des mesures matérielles et immatérielles
-adéquates. Il informe les employés des prestations offertes.
-1
+<sup>2</sup> La loi sur l'organisation de la justice du 11 février 2009 est modifiée.
 
-Les mesures sont définies dans les lois et les textes d’application et d’exécution et portent notamment sur les aspects suivants:
-2
+<sup>3</sup> La loi sur la police cantonale du 20 janvier 1953 est modifiée.
 
-a)
-b)
-c)
-d)
-e)
-f)
-g)
+<sup>4</sup> La loi sur la gestion et le contrôle administratifs et financiers du canton du 24 juin 1980 est modifiée.
 
-les conditions, les horaires et les formes flexibles de travail;
-les congés payés et non payés;
-les tâches éducatives dans la détermination du traitement;
-les mesures de (ré)insertion professionnelle;
-les structures d'accueil et la participation financière aux frais de garde
-des enfants;
-le soutien dans les situations d'urgence des enfants des employés;
-les conditions et modalités relatives à la prévoyance professionnelle.
+<sup>5</sup> Les modifications d'autres lois sont indiquées dans l'annexe I, partie intégrante de la présente loi.
 
-15
+<sup>6</sup> Le Conseil d'Etat est chargé de procéder aux modifications correspondantes des dispositions cantonales de rang inférieur.
 
-172.2
-Art. 50
+###### Art. 72 Abrogation
 
-Lieu de domicile
+<sup>1</sup> La présente loi abroge toutes les dispositions cantonales contraires et notamment la loi fixant le statut des fonctionnaires et employés de l’Etat du Valais du 11 mai 1983.
 
-Les employés sont en principe libres d’élire domicile à l’endroit de leur
-convenance.
-1
+###### Art. 73 Référendum et entrée en vigueur
 
-L’autorité d’engagement peut exiger d’un employé la domiciliation dans un
-lieu ou une région déterminée si les nécessités de l’accomplissement de
-l’activité professionnelle le requièrent.
-2
+<sup>1</sup> La présente loi est soumise au référendum facultatif.
 
-Art. 51 *
+<sup>2</sup> Le Conseil d’Etat fixe l’entrée en vigueur de la présente loi.
 
-…
+# T1 Dispositions transitoires de la modification du 09.05.2019 \*
 
-Art. 52
+###### Art. T1-1 \* Procédures pendantes
 
-Assurance perte de gain
+<sup>1</sup> Les procédures pendantes lors de l’entrée en vigueur de la modification de la présente loi sont poursuivies conformément à l’ancien droit.
 
-L'Etat du Valais peut conclure pour son personnel une assurance perte de
-gain en cas d'incapacité de travail.
-1
+###### Art. T1-2 \* Rapports de service existants au moment de l’entrée en vigueur de la modification
 
-6 Modification et cessation des rapports de service
-Art. 53
+<sup>1</sup> Pour le personnel engagé avant l’entrée en vigueur de la modification de la présente loi, la durée du temps d’essai et les modalités de prolongation sont traitées selon l’ancien droit.
 
-Promotion
+RCV BO/Abl. 48/2010, 27/2011
 
-Est considérée comme promotion la nomination d’un employé à une fonction supérieure associée à une classe de traitement plus élevée.
-1
+# Tableau des modifications par date de décision
 
-Art. 54
+| Adoption | Entrée en vigueur | Elément | Modification | Source publication |
+|---|---|---|---|---|
+| 19.11.2010 | 01.07.2011 | Acte législatif | première version | BO/Abl. 48/2010, 27/2011 |
+| 10.11.2016 | 17.03.2017 | Art. 58 al. 3 | introduit | BO/Abl. 49/2016, 11/2017 |
+| 14.12.2018 | 01.01.2020 | Art. 51 | abrogé | RO/AGS 2019-105, 2019-106 |
+| 14.12.2018 | 01.01.2020 | Art. 55 al. 1, a) | modifié | RO/AGS 2019-105, 2019-106 |
+| 14.12.2018 | 01.01.2020 | Art. 55 al. 1, a<sup>bis</sup>) | introduit | RO/AGS 2019-105, 2019-106 |
+| 14.12.2018 | 01.01.2020 | Art. 57 al. 2 | modifié | RO/AGS 2019-105, 2019-106 |
+| 14.12.2018 | 01.01.2020 | Art. 60 al. 1 | modifié | RO/AGS 2019-105, 2019-106 |
+| 14.12.2018 | 01.01.2020 | Art. 60 al. 2 | modifié | RO/AGS 2019-105, 2019-106 |
+| 09.05.2019 | 01.01.2020 | Art. 18 al. 4<sup>bis</sup> | introduit | RO/AGS 2020-007, 2020-008 |
+| 09.05.2019 | 01.01.2020 | Art. 18 al. 6 | introduit | RO/AGS 2020-007, 2020-008 |
+| 09.05.2019 | 01.01.2020 | Art. 19 al. 1 | modifié | RO/AGS 2020-007, 2020-008 |
+| 09.05.2019 | 01.01.2020 | Art. 19 al. 2 | modifié | RO/AGS 2020-007, 2020-008 |
+| 09.05.2019 | 01.01.2020 | Art. 28a | introduit | RO/AGS 2020-007, 2020-008 |
+| 09.05.2019 | 01.01.2020 | Art. 29 | titre modifié | RO/AGS 2020-007, 2020-008 |
+| 09.05.2019 | 01.01.2020 | Art. 29 al. 1 | modifié | RO/AGS 2020-007, 2020-008 |
+| 09.05.2019 | 01.01.2020 | Art. 29 al. 2 | modifié | RO/AGS 2020-007, 2020-008 |
+| 09.05.2019 | 01.01.2020 | Art. 30 | titre modifié | RO/AGS 2020-007, 2020-008 |
+| 09.05.2019 | 01.01.2020 | Art. 30 al. 1 | modifié | RO/AGS 2020-007, 2020-008 |
+| 09.05.2019 | 01.01.2020 | Art. 30 al. 1, a) | abrogé | RO/AGS 2020-007, 2020-008 |
+| 09.05.2019 | 01.01.2020 | Art. 30 al. 1, b) | modifié | RO/AGS 2020-007, 2020-008 |
+| 09.05.2019 | 01.01.2020 | Art. 30 al. 1, c) | abrogé | RO/AGS 2020-007, 2020-008 |
+| 09.05.2019 | 01.01.2020 | Art. 30 al. 1, d) | modifié | RO/AGS 2020-007, 2020-008 |
+| 09.05.2019 | 01.01.2020 | Art. 30 al. 1, e) | modifié | RO/AGS 2020-007, 2020-008 |
+| 09.05.2019 | 01.01.2020 | Art. 30 al. 2 | modifié | RO/AGS 2020-007, 2020-008 |
+| 09.05.2019 | 01.01.2020 | Art. 30 al. 3 | modifié | RO/AGS 2020-007, 2020-008 |
+| 09.05.2019 | 01.01.2020 | Art. 30 al. 4 | modifié | RO/AGS 2020-007, 2020-008 |
+| 09.05.2019 | 01.01.2020 | Art. 31 | titre modifié | RO/AGS 2020-007, 2020-008 |
+| 09.05.2019 | 01.01.2020 | Art. 31 al. 1 | modifié | RO/AGS 2020-007, 2020-008 |
+| 09.05.2019 | 01.01.2020 | Art. 31 al. 2 | modifié | RO/AGS 2020-007, 2020-008 |
+| 09.05.2019 | 01.01.2020 | Art. 31 al. 3 | modifié | RO/AGS 2020-007, 2020-008 |
+| 09.05.2019 | 01.01.2020 | Art. 31 al. 4 | introduit | RO/AGS 2020-007, 2020-008 |
+| 09.05.2019 | 01.01.2020 | Art. 32 | abrogé | RO/AGS 2020-007, 2020-008 |
+| 09.05.2019 | 01.01.2020 | Art. 32a | introduit | RO/AGS 2020-007, 2020-008 |
+| 09.05.2019 | 01.01.2020 | Art. 33 al. 1 | modifié | RO/AGS 2020-007, 2020-008 |
+| 09.05.2019 | 01.01.2020 | Art. 33 al. 2 | modifié | RO/AGS 2020-007, 2020-008 |
+| 09.05.2019 | 01.01.2020 | Art. 33 al. 3 | modifié | RO/AGS 2020-007, 2020-008 |
+| 09.05.2019 | 01.01.2020 | Art. 33 al. 4 | modifié | RO/AGS 2020-007, 2020-008 |
+| 09.05.2019 | 01.01.2020 | Art. 33 al. 5 | introduit | RO/AGS 2020-007, 2020-008 |
+| 09.05.2019 | 01.01.2020 | Art. 34 | abrogé | RO/AGS 2020-007, 2020-008 |
+| 09.05.2019 | 01.01.2020 | Art. 35 al. 1 | modifié | RO/AGS 2020-007, 2020-008 |
+| 09.05.2019 | 01.01.2020 | Art. 35 al. 3 | modifié | RO/AGS 2020-007, 2020-008 |
+| 09.05.2019 | 01.01.2020 | Art. 36 | abrogé | RO/AGS 2020-007, 2020-008 |
+| 09.05.2019 | 01.01.2020 | Art. 37 al. 1 | modifié | RO/AGS 2020-007, 2020-008 |
+| 09.05.2019 | 01.01.2020 | Art. 37 al. 2 | modifié | RO/AGS 2020-007, 2020-008 |
+| 09.05.2019 | 01.01.2020 | Art. 38 al. 1 | modifié | RO/AGS 2020-007, 2020-008 |
+| 09.05.2019 | 01.01.2020 | Art. 39 al. 1 | modifié | RO/AGS 2020-007, 2020-008 |
+| 09.05.2019 | 01.01.2020 | Art. 65 | abrogé | RO/AGS 2020-007, 2020-008 |
+| 09.05.2019 | 01.01.2020 | Titre 6a | introduit | RO/AGS 2020-007, 2020-008 |
+| 09.05.2019 | 01.01.2020 | Art. 67a | introduit | RO/AGS 2020-007, 2020-008 |
+| 09.05.2019 | 01.01.2020 | Titre T1 | introduit | RO/AGS 2020-007, 2020-008 |
+| 09.05.2019 | 01.01.2020 | Art. T1-1 | introduit | RO/AGS 2020-007, 2020-008 |
+| 09.05.2019 | 01.01.2020 | Art. T1-2 | introduit | RO/AGS 2020-007, 2020-008 |
+| 19.12.2025 | 01.05.2026 | Art. 55 al. 1, a) | modifié | RO/AGS 2026-058 |
+| 19.12.2025 | 01.05.2026 | Art. 55 al. 1, a<sup>bis</sup>) | modifié | RO/AGS 2026-058 |
+| 19.12.2025 | 01.05.2026 | Art. 61 al. 4 | modifié | RO/AGS 2026-058 |
+| 19.12.2025 | 01.05.2026 | Art. 61 al. 4<sup>bis</sup> | introduit | RO/AGS 2026-058 |
 
-Transfert
+# Tableau des modifications par disposition
 
-Dans le cadre d’une procédure de mise au concours interne ou externe,
-l’employé peut, à sa demande, être transféré dans une autre fonction.
-1
-
-Lorsque l’accomplissement des tâches, ou l’engagement approprié et efficace des ressources en personnel l’exigent, l’autorité d’engagement peut
-transférer provisoirement ou définitivement un employé à une autre fonction,
-sans procédure de mise au concours.
-2
-
-Aux mêmes conditions, l’autorité d’engagement peut modifier le lieu de travail de l’employé à condition que le nouveau lieu soit raisonnablement acceptable pour la personne concernée.
-3
-
-Lorsque le transfert provisoire ordonné par l’autorité d’engagement n’est
-pas motivé par des insuffisances de l’employé, il n’entraîne en principe pas
-de diminution de traitement.
-4
-
-Lorsque le transfert définitif ordonné par l'autorité d'engagement n'est pas
-motivé par des insuffisances de l'employé, le nouveau traitement est fixé
-compte tenu de l'ensemble des circonstances et des éléments déterminants.
-5
-
-16
-
-172.2
-Art. 55
-1
-
-Cessation des rapports de service sans résiliation
-
-Les rapports de service prennent fin sans résiliation:
-
-a) * à la fin du mois au cours duquel l’employé atteint l’âge légal AVS, les
-rapports de service pouvant être prolongés au maximum jusqu’à 70
-ans et le Conseil d’Etat fixant les modalités d’application par voie d’ordonnance;
-abis) * pour le personnel des établissements pénitentiaires et de la police
-cantonale, à la fin du mois au cours duquel l’employé atteint l’âge légal
-AVS avec une anticipation de 2 ans, les rapports de service pouvant
-être prolongés au maximum jusqu’à 70 ans et le Conseil d’Etat fixant
-les modalités d’application par voie d’ordonnance;
-b)
-au décès de l'employé;
-c)
-trois mois après la disparition de l'employé en danger de mort ou sans
-nouvelles de sa part;
-d)
-à l'expiration de la durée du contrat de durée déterminée, sous réserve
-d'une éventuelle prolongation.
-Art. 56
-
-Résiliation pendant le temps d'essai
-
-La résiliation d’un engagement pendant le temps d’essai ne peut intervenir,
-de part et d’autre, que pour la fin d’un mois, moyennant un préavis de deux
-semaines.
-1
-
-Art. 57
-
-Résiliation ordinaire par l'employé d'un engagement de durée
-indéterminée
-
-Après le temps d’essai, l’employé peut présenter sa démission moyennant
-le respect d’un délai de trois mois pour la fin d’un mois.
-1
-
-Moyennant le respect d’un même délai, l’employé a le droit de prendre sa
-retraite dès l’atteinte de l’âge minimal de la retraite flexible selon les modali tés fixées dans une ordonnance du Conseil d’Etat. *
-2
-
-Les délais précités peuvent être réduits d’un commun accord entre l’autorité d’engagement et l’employé.
-3
-
-Art. 58
-
-Résiliation ordinaire par l'employeur d'un engagement de durée
-indéterminée
-
-Après le temps d’essai, l’autorité compétente peut résilier un engagement
-de durée indéterminée moyennant le respect d’un délai de trois mois pour la
-fin d’un mois, et l’existence d’un motif de résiliation.
-1
-
-17
-
-172.2
-2
-
-Un tel motif existe notamment dans les cas suivants:
-
-a)
-b)
-c)
-
-manquements répétés ou persistants dans les prestations et/ou dans
-le comportement;
-aptitudes ou capacités insuffisantes à accomplir les tâches liées à la
-fonction;
-disparition de l'une des conditions d'engagement fixées dans la loi ou
-dans la décision d'engagement.
-
-En cas d'incapacité de travail, par suite de maladie ou d'accident durant le
-délai de résiliation, le délai légal est prolongé d'une durée égale au nombre
-de jours effectifs d'incapacité de travail, mais au maximum de 30 jours au
-cours de la première année de service, 90 jours de la deuxième à la troisième année de service et de 180 jours à partir de la quatrième année de
-service. *
-3
-
-Art. 59
-
-Résiliation par l'employeur d'un engagement de durée indéterminée en cas d'incapacité durable de travail
-
-En cas d’incapacité durable de travail par suite de maladie ou d’accident,
-l’autorité compétente résilie l’engagement pour une date correspondant à
-celle de l’extinction du droit au traitement.
-1
-
-Demeure réservé, cas échéant, un éventuel réengagement total ou partiel,
-en cas de récupération totale ou partielle de la capacité de travail, pour autant qu'un poste correspondant au profil de l'employé soit disponible.
-2
-
-Art. 60
-
-Mise à la retraite
-
-L’autorité d’engagement peut mettre à la retraite anticipée, totale ou partielle, un employé qui ne satisfait plus complètement aux exigences de la
-fonction sous l’angle des prestations, du comportement ou des aptitudes. *
-1
-
-Les modalités de la mise en retraite anticipée sont fixées par le Conseil
-d’Etat par voie d’ordonnance. *
-2
-
-Art. 61
-
-Suppression et transformation de fonction
-
-Lorsqu’une fonction est supprimée ou qu’une modification structurelle est
-intervenue au point que l’employé ne peut plus remplir son cahier des
-charges, l’employé est transféré, dans la mesure des places disponibles,
-dans une fonction correspondant à sa formation et à ses aptitudes.
-1
-
-18
-
-172.2
-Si aucun poste correspondant à la formation et aux aptitudes de l’employé
-n’est disponible, les rapports de service sont résiliés, sous réserve d'un
-transfert à une fonction inférieure, avec l'accord de l'employé.
-2
-
-3
-
-Le délai de résiliation est de six mois pour la fin d’un mois.
-
-Sous réserve de l’alinéa suivant, l’employé dont les rapports de service
-sont résiliés a droit à une indemnité calculée en fonction de l’âge et du
-nombre d’années de service et dont le montant maximal est égal à une année de traitement.
-4
-
-L’indemnité n’est pas due lorsque l’employé a refusé une offre de poste
-équivalent au poste supprimé sur le plan de la rémunération, ou si l’Etat a
-procuré à l’employé un emploi auprès d’un autre employeur public ou privé,
-à des conditions comparables à celles dont il bénéficiait.
-5
-
-En cas de suppression de plusieurs postes dans une même unité organisationnelle, le Conseil d’Etat, après négociation avec les associations du personnel reconnues, établit un plan social avec des mesures d’accompagnement financières adéquates.
-6
-
-Art. 62
-
-Résiliation immédiate pour justes motifs
-
-L’autorité compétente peut résilier immédiatement l’engagement en tout
-temps pour de justes motifs.
-1
-
-Sont notamment considérées comme de justes motifs toutes les circonstances qui, selon les règles de la bonne foi, ne permettent pas d’exiger de
-l’employeur la continuation des rapports de service.
-2
-
-La procédure de résiliation pour justes motifs peut être utilisée en lieu et
-place de la procédure disciplinaire.
-3
-
-Art. 63
-
-Résiliation d'un engagement de durée déterminée
-
-L’engagement de durée déterminée peut être résilié, avant son échéance,
-en cas d’entente entre les parties ainsi qu’en cas de résiliation pour justes
-motifs.
-1
-
-Art. 64
-1
-
-Compétence
-
-L’autorité compétente pour la résiliation est l’autorité d’engagement.
-
-Art. 65 *
-
-…
-
-19
-
-172.2
-Art. 66
-
-Conséquences d'une résiliation non fondée juridiquement
-
-Lorsque la résiliation se révèle non fondée juridiquement, l’employé est réintégré dans sa fonction, si lui-même et l’autorité d’engagement acceptent
-cette réintégration.
-1
-
-Au cas où l’une des parties refuse la réintégration, l’employé a droit à une
-indemnité calculée en fonction de l’âge et du nombre d’années de service et
-dont le montant maximal est égal à une année de traitement si l’employeur
-refuse la réintégration et à six mois de traitement si l’employé refuse sa réintégration.
-2
-
-Art. 67
-
-Modification et résiliation d'un engagement par contrat de droit
-public
-
-Les dispositions du présent chapitre s’appliquent par analogie aux rapports
-de service conclus par contrat écrit de droit public, étant précisé que les positions de l’autorité d’engagement ont, dans ce cadre, valeur de déclaration
-de volonté et non pas de décision au sens de la loi sur la procédure et la juridiction administratives.
-1
-
-En cas de litige, et si aucun accord n’a pu intervenir, l’autorité compétente
-prend une décision au sens de la loi précitée, décision susceptible de recours conformément aux dispositions de dite loi.
-2
-
-6a Voies de droit *
-Art. 67a * Voies de droit
-La décision prise par un chef de service peut être attaquée auprès du
-Conseil d'Etat dans un délai de 30 jours à dater de sa notification. Dans le
-même délai, la décision prise par un chef de département ou par le Conseil
-d'Etat peut être attaquée par la voie du recours de droit administratif auprès
-de la Cour de droit public du Tribunal cantonal.
-1
-
-Le recours est dépourvu d’effet suspensif. L’autorité de décision ou de recours peut accorder, respectivement restituer, l’effet suspensif lié au droit au
-traitement en cas de recours contre une décision impliquant la fin des rapports de service, pour autant que le concerné justifie que la privation du traitement le place dans une situation financière précaire et qu'il ne peut pas
-bénéficier d'une autre source de revenu suffisante.
-2
-
-En cas de rejet du recours, les prestations reçues au bénéfice de l’effet
-suspensif sont toujours sujettes à restitution.
-3
-
-20
-
-172.2
-Les dispositions de la loi sur la procédure et la juridiction administratives
-sont pour le reste applicables.
-4
-
-7 Dispositions transitoires et finales
-Art. 68
-
-Rapports de service existants
-
-Les rapports de service établis avant l’entrée en vigueur de la présente loi
-sont automatiquement maintenus conformément au nouveau droit, à moins
-d’avoir été dissouts par une résiliation ou un non renouvellement en vertu de
-l’ancien droit.
-1
-
-Art. 69
-
-Procédures pendantes
-
-Les procédures pendantes lors de l’entrée en vigueur de la loi sont poursuivies conformément à l’ancien droit, l’article 66 étant toutefois applicable à
-ces procédures.
-1
-
-Art. 70
-
-Dispositions d'exécution
-
-Le Conseil d’Etat édicte par voie d’ordonnance et de règlement toutes les
-dispositions utiles en vue de l’application et de l’exécution de la présente loi.
-1
-
-Art. 71
-
-Modifications
-
-La loi fixant le traitement des fonctionnaires et employés de l'Etat du Valais
-du 12 novembre 1982 est modifiée.
-1
-
-2
-
-La loi sur l'organisation de la justice du 11 février 2009 est modifiée.
-
-3
-
-La loi sur la police cantonale du 20 janvier 1953 est modifiée.
-
-La loi sur la gestion et le contrôle administratifs et financiers du canton du
-24 juin 1980 est modifiée.
-4
-
-Les modifications d'autres lois sont indiquées dans l'annexe I, partie intégrante de la présente loi.
-5
-
-Le Conseil d'Etat est chargé de procéder aux modifications correspondantes des dispositions cantonales de rang inférieur.
-6
-
-21
-
-172.2
-Art. 72
-
-Abrogation
-
-La présente loi abroge toutes les dispositions cantonales contraires et notamment la loi fixant le statut des fonctionnaires et employés de l’Etat du Valais du 11 mai 1983.
-1
-
-Art. 73
-
-Référendum et entrée en vigueur
-
-1
-
-La présente loi est soumise au référendum facultatif.
-
-2
-
-Le Conseil d’Etat fixe l’entrée en vigueur de la présente loi.
-
-T1 Dispositions transitoires de la modification du 09.05.2019 *
-Art. T1-1 * Procédures pendantes
-Les procédures pendantes lors de l’entrée en vigueur de la modification de
-la présente loi sont poursuivies conformément à l’ancien droit.
-1
-
-Art. T1-2 * Rapports de service existants au moment de l’entrée en vigueur
-de la modification
-Pour le personnel engagé avant l’entrée en vigueur de la modification de la
-présente loi, la durée du temps d’essai et les modalités de prolongation sont
-traitées selon l’ancien droit.
-1
-
-22
-
-172.2
-
-Tableau des modifications par date de décision
-Adoption
-Entrée en vigueur Elément
-19.11.2010 01.07.2011
-Acte législatif
-10.11.2016 17.03.2017
-14.12.2018 01.01.2020
-14.12.2018 01.01.2020
-14.12.2018 01.01.2020
-14.12.2018 01.01.2020
-14.12.2018 01.01.2020
-14.12.2018 01.01.2020
-09.05.2019 01.01.2020
-09.05.2019 01.01.2020
-09.05.2019 01.01.2020
-09.05.2019 01.01.2020
-09.05.2019 01.01.2020
-09.05.2019 01.01.2020
-09.05.2019 01.01.2020
-09.05.2019 01.01.2020
-09.05.2019 01.01.2020
-09.05.2019 01.01.2020
-09.05.2019 01.01.2020
-09.05.2019 01.01.2020
-09.05.2019 01.01.2020
-09.05.2019 01.01.2020
-09.05.2019 01.01.2020
-09.05.2019 01.01.2020
-09.05.2019 01.01.2020
-
-Modification
-Source publication
-première version BO/Abl. 48/2010,
-27/2011
-Art. 58 al. 3
-introduit
-BO/Abl. 49/2016,
-11/2017
-Art. 51
-abrogé
-RO/AGS 2019-105,
-2019-106
-Art. 55 al. 1, a)
-modifié
-RO/AGS 2019-105,
-2019-106
-Art. 55 al. 1, abis) introduit
-RO/AGS 2019-105,
-2019-106
-Art. 57 al. 2
-modifié
-RO/AGS 2019-105,
-2019-106
-Art. 60 al. 1
-modifié
-RO/AGS 2019-105,
-2019-106
-Art. 60 al. 2
-modifié
-RO/AGS 2019-105,
-2019-106
-bis
-Art. 18 al. 4
-introduit
-RO/AGS 2020-007,
-2020-008
-Art. 18 al. 6
-introduit
-RO/AGS 2020-007,
-2020-008
-Art. 19 al. 1
-modifié
-RO/AGS 2020-007,
-2020-008
-Art. 19 al. 2
-modifié
-RO/AGS 2020-007,
-2020-008
-Art. 28a
-introduit
-RO/AGS 2020-007,
-2020-008
-Art. 29
-titre modifié
-RO/AGS 2020-007,
-2020-008
-Art. 29 al. 1
-modifié
-RO/AGS 2020-007,
-2020-008
-Art. 29 al. 2
-modifié
-RO/AGS 2020-007,
-2020-008
-Art. 30
-titre modifié
-RO/AGS 2020-007,
-2020-008
-Art. 30 al. 1
-modifié
-RO/AGS 2020-007,
-2020-008
-Art. 30 al. 1, a)
-abrogé
-RO/AGS 2020-007,
-2020-008
-Art. 30 al. 1, b)
-modifié
-RO/AGS 2020-007,
-2020-008
-Art. 30 al. 1, c)
-abrogé
-RO/AGS 2020-007,
-2020-008
-Art. 30 al. 1, d)
-modifié
-RO/AGS 2020-007,
-2020-008
-Art. 30 al. 1, e)
-modifié
-RO/AGS 2020-007,
-2020-008
-Art. 30 al. 2
-modifié
-RO/AGS 2020-007,
-2020-008
-Art. 30 al. 3
-modifié
-RO/AGS 2020-007,
-2020-008
-
-23
-
-172.2
-Adoption
-Entrée en vigueur Elément
-09.05.2019 01.01.2020
-Art. 30 al. 4
-
-Modification
-modifié
-
-09.05.2019 01.01.2020
-
-Art. 31
-
-titre modifié
-
-09.05.2019 01.01.2020
-
-Art. 31 al. 1
-
-modifié
-
-09.05.2019 01.01.2020
-
-Art. 31 al. 2
-
-modifié
-
-09.05.2019 01.01.2020
-
-Art. 31 al. 3
-
-modifié
-
-09.05.2019 01.01.2020
-
-Art. 31 al. 4
-
-introduit
-
-09.05.2019 01.01.2020
-
-Art. 32
-
-abrogé
-
-09.05.2019 01.01.2020
-
-Art. 32a
-
-introduit
-
-09.05.2019 01.01.2020
-
-Art. 33 al. 1
-
-modifié
-
-09.05.2019 01.01.2020
-
-Art. 33 al. 2
-
-modifié
-
-09.05.2019 01.01.2020
-
-Art. 33 al. 3
-
-modifié
-
-09.05.2019 01.01.2020
-
-Art. 33 al. 4
-
-modifié
-
-09.05.2019 01.01.2020
-
-Art. 33 al. 5
-
-introduit
-
-09.05.2019 01.01.2020
-
-Art. 34
-
-abrogé
-
-09.05.2019 01.01.2020
-
-Art. 35 al. 1
-
-modifié
-
-09.05.2019 01.01.2020
-
-Art. 35 al. 3
-
-modifié
-
-09.05.2019 01.01.2020
-
-Art. 36
-
-abrogé
-
-09.05.2019 01.01.2020
-
-Art. 37 al. 1
-
-modifié
-
-09.05.2019 01.01.2020
-
-Art. 37 al. 2
-
-modifié
-
-09.05.2019 01.01.2020
-
-Art. 38 al. 1
-
-modifié
-
-09.05.2019 01.01.2020
-
-Art. 39 al. 1
-
-modifié
-
-09.05.2019 01.01.2020
-
-Art. 65
-
-abrogé
-
-09.05.2019 01.01.2020
-
-Titre 6a
-
-introduit
-
-09.05.2019 01.01.2020
-
-Art. 67a
-
-introduit
-
-09.05.2019 01.01.2020
-
-Titre T1
-
-introduit
-
-09.05.2019 01.01.2020
-
-Art. T1-1
-
-introduit
-
-09.05.2019 01.01.2020
-
-Art. T1-2
-
-introduit
-
-24
-
-Source publication
-RO/AGS 2020-007,
-2020-008
-RO/AGS 2020-007,
-2020-008
-RO/AGS 2020-007,
-2020-008
-RO/AGS 2020-007,
-2020-008
-RO/AGS 2020-007,
-2020-008
-RO/AGS 2020-007,
-2020-008
-RO/AGS 2020-007,
-2020-008
-RO/AGS 2020-007,
-2020-008
-RO/AGS 2020-007,
-2020-008
-RO/AGS 2020-007,
-2020-008
-RO/AGS 2020-007,
-2020-008
-RO/AGS 2020-007,
-2020-008
-RO/AGS 2020-007,
-2020-008
-RO/AGS 2020-007,
-2020-008
-RO/AGS 2020-007,
-2020-008
-RO/AGS 2020-007,
-2020-008
-RO/AGS 2020-007,
-2020-008
-RO/AGS 2020-007,
-2020-008
-RO/AGS 2020-007,
-2020-008
-RO/AGS 2020-007,
-2020-008
-RO/AGS 2020-007,
-2020-008
-RO/AGS 2020-007,
-2020-008
-RO/AGS 2020-007,
-2020-008
-RO/AGS 2020-007,
-2020-008
-RO/AGS 2020-007,
-2020-008
-RO/AGS 2020-007,
-2020-008
-RO/AGS 2020-007,
-2020-008
-
-172.2
-
-Tableau des modifications par disposition
-Elément
-Acte législatif
-Art. 18 al. 4bis
-Art. 18 al. 6
-Art. 19 al. 1
-Art. 19 al. 2
-Art. 28a
-Art. 29
-Art. 29 al. 1
-Art. 29 al. 2
-Art. 30
-Art. 30 al. 1
-Art. 30 al. 1, a)
-Art. 30 al. 1, b)
-Art. 30 al. 1, c)
-Art. 30 al. 1, d)
-Art. 30 al. 1, e)
-Art. 30 al. 2
-Art. 30 al. 3
-Art. 30 al. 4
-Art. 31
-Art. 31 al. 1
-Art. 31 al. 2
-Art. 31 al. 3
-Art. 31 al. 4
-Art. 32
-
-Adoption
-Entrée en vigueur Modification
-Source publication
-19.11.2010 01.07.2011
-première version BO/Abl. 48/2010,
-27/2011
-09.05.2019 01.01.2020
-introduit
-RO/AGS 2020-007,
-2020-008
-09.05.2019 01.01.2020
-introduit
-RO/AGS 2020-007,
-2020-008
-09.05.2019 01.01.2020
-modifié
-RO/AGS 2020-007,
-2020-008
-09.05.2019 01.01.2020
-modifié
-RO/AGS 2020-007,
-2020-008
-09.05.2019 01.01.2020
-introduit
-RO/AGS 2020-007,
-2020-008
-09.05.2019 01.01.2020
-titre modifié
-RO/AGS 2020-007,
-2020-008
-09.05.2019 01.01.2020
-modifié
-RO/AGS 2020-007,
-2020-008
-09.05.2019 01.01.2020
-modifié
-RO/AGS 2020-007,
-2020-008
-09.05.2019 01.01.2020
-titre modifié
-RO/AGS 2020-007,
-2020-008
-09.05.2019 01.01.2020
-modifié
-RO/AGS 2020-007,
-2020-008
-09.05.2019 01.01.2020
-abrogé
-RO/AGS 2020-007,
-2020-008
-09.05.2019 01.01.2020
-modifié
-RO/AGS 2020-007,
-2020-008
-09.05.2019 01.01.2020
-abrogé
-RO/AGS 2020-007,
-2020-008
-09.05.2019 01.01.2020
-modifié
-RO/AGS 2020-007,
-2020-008
-09.05.2019 01.01.2020
-modifié
-RO/AGS 2020-007,
-2020-008
-09.05.2019 01.01.2020
-modifié
-RO/AGS 2020-007,
-2020-008
-09.05.2019 01.01.2020
-modifié
-RO/AGS 2020-007,
-2020-008
-09.05.2019 01.01.2020
-modifié
-RO/AGS 2020-007,
-2020-008
-09.05.2019 01.01.2020
-titre modifié
-RO/AGS 2020-007,
-2020-008
-09.05.2019 01.01.2020
-modifié
-RO/AGS 2020-007,
-2020-008
-09.05.2019 01.01.2020
-modifié
-RO/AGS 2020-007,
-2020-008
-09.05.2019 01.01.2020
-modifié
-RO/AGS 2020-007,
-2020-008
-09.05.2019 01.01.2020
-introduit
-RO/AGS 2020-007,
-2020-008
-09.05.2019 01.01.2020
-abrogé
-RO/AGS 2020-007,
-2020-008
-
-25
-
-172.2
-Elément
-Art. 32a
-
-Adoption
-Entrée en vigueur Modification
-09.05.2019 01.01.2020
-introduit
-
-Art. 33 al. 1
-
-09.05.2019 01.01.2020
-
-modifié
-
-Art. 33 al. 2
-
-09.05.2019 01.01.2020
-
-modifié
-
-Art. 33 al. 3
-
-09.05.2019 01.01.2020
-
-modifié
-
-Art. 33 al. 4
-
-09.05.2019 01.01.2020
-
-modifié
-
-Art. 33 al. 5
-
-09.05.2019 01.01.2020
-
-introduit
-
-Art. 34
-
-09.05.2019 01.01.2020
-
-abrogé
-
-Art. 35 al. 1
-
-09.05.2019 01.01.2020
-
-modifié
-
-Art. 35 al. 3
-
-09.05.2019 01.01.2020
-
-modifié
-
-Art. 36
-
-09.05.2019 01.01.2020
-
-abrogé
-
-Art. 37 al. 1
-
-09.05.2019 01.01.2020
-
-modifié
-
-Art. 37 al. 2
-
-09.05.2019 01.01.2020
-
-modifié
-
-Art. 38 al. 1
-
-09.05.2019 01.01.2020
-
-modifié
-
-Art. 39 al. 1
-
-09.05.2019 01.01.2020
-
-modifié
-
-Art. 51
-
-14.12.2018 01.01.2020
-
-abrogé
-
-Art. 55 al. 1, a)
-
-14.12.2018 01.01.2020
-
-modifié
-
-Art. 55 al. 1, abis) 14.12.2018 01.01.2020
-
-introduit
-
-Art. 57 al. 2
-
-14.12.2018 01.01.2020
-
-modifié
-
-Art. 58 al. 3
-
-10.11.2016 17.03.2017
-
-introduit
-
-Art. 60 al. 1
-
-14.12.2018 01.01.2020
-
-modifié
-
-Art. 60 al. 2
-
-14.12.2018 01.01.2020
-
-modifié
-
-Art. 65
-
-09.05.2019 01.01.2020
-
-abrogé
-
-Titre 6a
-
-09.05.2019 01.01.2020
-
-introduit
-
-Art. 67a
-
-09.05.2019 01.01.2020
-
-introduit
-
-Titre T1
-
-09.05.2019 01.01.2020
-
-introduit
-
-Art. T1-1
-
-09.05.2019 01.01.2020
-
-introduit
-
-Art. T1-2
-
-09.05.2019 01.01.2020
-
-introduit
-
-26
-
-Source publication
-RO/AGS 2020-007,
-2020-008
-RO/AGS 2020-007,
-2020-008
-RO/AGS 2020-007,
-2020-008
-RO/AGS 2020-007,
-2020-008
-RO/AGS 2020-007,
-2020-008
-RO/AGS 2020-007,
-2020-008
-RO/AGS 2020-007,
-2020-008
-RO/AGS 2020-007,
-2020-008
-RO/AGS 2020-007,
-2020-008
-RO/AGS 2020-007,
-2020-008
-RO/AGS 2020-007,
-2020-008
-RO/AGS 2020-007,
-2020-008
-RO/AGS 2020-007,
-2020-008
-RO/AGS 2020-007,
-2020-008
-RO/AGS 2019-105,
-2019-106
-RO/AGS 2019-105,
-2019-106
-RO/AGS 2019-105,
-2019-106
-RO/AGS 2019-105,
-2019-106
-BO/Abl. 49/2016,
-11/2017
-RO/AGS 2019-105,
-2019-106
-RO/AGS 2019-105,
-2019-106
-RO/AGS 2020-007,
-2020-008
-RO/AGS 2020-007,
-2020-008
-RO/AGS 2020-007,
-2020-008
-RO/AGS 2020-007,
-2020-008
-RO/AGS 2020-007,
-2020-008
-RO/AGS 2020-007,
-2020-008
+| Elément | Adoption | Entrée en vigueur | Modification | Source publication |
+|---|---|---|---|---|
+| Acte législatif | 19.11.2010 | 01.07.2011 | première version | BO/Abl. 48/2010, 27/2011 |
+| Art. 18 al. 4<sup>bis</sup> | 09.05.2019 | 01.01.2020 | introduit | RO/AGS 2020-007, 2020-008 |
+| Art. 18 al. 6 | 09.05.2019 | 01.01.2020 | introduit | RO/AGS 2020-007, 2020-008 |
+| Art. 19 al. 1 | 09.05.2019 | 01.01.2020 | modifié | RO/AGS 2020-007, 2020-008 |
+| Art. 19 al. 2 | 09.05.2019 | 01.01.2020 | modifié | RO/AGS 2020-007, 2020-008 |
+| Art. 28a | 09.05.2019 | 01.01.2020 | introduit | RO/AGS 2020-007, 2020-008 |
+| Art. 29 | 09.05.2019 | 01.01.2020 | titre modifié | RO/AGS 2020-007, 2020-008 |
+| Art. 29 al. 1 | 09.05.2019 | 01.01.2020 | modifié | RO/AGS 2020-007, 2020-008 |
+| Art. 29 al. 2 | 09.05.2019 | 01.01.2020 | modifié | RO/AGS 2020-007, 2020-008 |
+| Art. 30 | 09.05.2019 | 01.01.2020 | titre modifié | RO/AGS 2020-007, 2020-008 |
+| Art. 30 al. 1 | 09.05.2019 | 01.01.2020 | modifié | RO/AGS 2020-007, 2020-008 |
+| Art. 30 al. 1, a) | 09.05.2019 | 01.01.2020 | abrogé | RO/AGS 2020-007, 2020-008 |
+| Art. 30 al. 1, b) | 09.05.2019 | 01.01.2020 | modifié | RO/AGS 2020-007, 2020-008 |
+| Art. 30 al. 1, c) | 09.05.2019 | 01.01.2020 | abrogé | RO/AGS 2020-007, 2020-008 |
+| Art. 30 al. 1, d) | 09.05.2019 | 01.01.2020 | modifié | RO/AGS 2020-007, 2020-008 |
+| Art. 30 al. 1, e) | 09.05.2019 | 01.01.2020 | modifié | RO/AGS 2020-007, 2020-008 |
+| Art. 30 al. 2 | 09.05.2019 | 01.01.2020 | modifié | RO/AGS 2020-007, 2020-008 |
+| Art. 30 al. 3 | 09.05.2019 | 01.01.2020 | modifié | RO/AGS 2020-007, 2020-008 |
+| Art. 30 al. 4 | 09.05.2019 | 01.01.2020 | modifié | RO/AGS 2020-007, 2020-008 |
+| Art. 31 | 09.05.2019 | 01.01.2020 | titre modifié | RO/AGS 2020-007, 2020-008 |
+| Art. 31 al. 1 | 09.05.2019 | 01.01.2020 | modifié | RO/AGS 2020-007, 2020-008 |
+| Art. 31 al. 2 | 09.05.2019 | 01.01.2020 | modifié | RO/AGS 2020-007, 2020-008 |
+| Art. 31 al. 3 | 09.05.2019 | 01.01.2020 | modifié | RO/AGS 2020-007, 2020-008 |
+| Art. 31 al. 4 | 09.05.2019 | 01.01.2020 | introduit | RO/AGS 2020-007, 2020-008 |
+| Art. 32 | 09.05.2019 | 01.01.2020 | abrogé | RO/AGS 2020-007, 2020-008 |
+| Art. 32a | 09.05.2019 | 01.01.2020 | introduit | RO/AGS 2020-007, 2020-008 |
+| Art. 33 al. 1 | 09.05.2019 | 01.01.2020 | modifié | RO/AGS 2020-007, 2020-008 |
+| Art. 33 al. 2 | 09.05.2019 | 01.01.2020 | modifié | RO/AGS 2020-007, 2020-008 |
+| Art. 33 al. 3 | 09.05.2019 | 01.01.2020 | modifié | RO/AGS 2020-007, 2020-008 |
+| Art. 33 al. 4 | 09.05.2019 | 01.01.2020 | modifié | RO/AGS 2020-007, 2020-008 |
+| Art. 33 al. 5 | 09.05.2019 | 01.01.2020 | introduit | RO/AGS 2020-007, 2020-008 |
+| Art. 34 | 09.05.2019 | 01.01.2020 | abrogé | RO/AGS 2020-007, 2020-008 |
+| Art. 35 al. 1 | 09.05.2019 | 01.01.2020 | modifié | RO/AGS 2020-007, 2020-008 |
+| Art. 35 al. 3 | 09.05.2019 | 01.01.2020 | modifié | RO/AGS 2020-007, 2020-008 |
+| Art. 36 | 09.05.2019 | 01.01.2020 | abrogé | RO/AGS 2020-007, 2020-008 |
+| Art. 37 al. 1 | 09.05.2019 | 01.01.2020 | modifié | RO/AGS 2020-007, 2020-008 |
+| Art. 37 al. 2 | 09.05.2019 | 01.01.2020 | modifié | RO/AGS 2020-007, 2020-008 |
+| Art. 38 al. 1 | 09.05.2019 | 01.01.2020 | modifié | RO/AGS 2020-007, 2020-008 |
+| Art. 39 al. 1 | 09.05.2019 | 01.01.2020 | modifié | RO/AGS 2020-007, 2020-008 |
+| Art. 51 | 14.12.2018 | 01.01.2020 | abrogé | RO/AGS 2019-105, 2019-106 |
+| Art. 55 al. 1, a) | 14.12.2018 | 01.01.2020 | modifié | RO/AGS 2019-105, 2019-106 |
+| Art. 55 al. 1, a) | 19.12.2025 | 01.05.2026 | modifié | RO/AGS 2026-058 |
+| Art. 55 al. 1, a<sup>bis</sup>) | 14.12.2018 | 01.01.2020 | introduit | RO/AGS 2019-105, 2019-106 |
+| Art. 55 al. 1, a<sup>bis</sup>) | 19.12.2025 | 01.05.2026 | modifié | RO/AGS 2026-058 |
+| Art. 57 al. 2 | 14.12.2018 | 01.01.2020 | modifié | RO/AGS 2019-105, 2019-106 |
+| Art. 58 al. 3 | 10.11.2016 | 17.03.2017 | introduit | BO/Abl. 49/2016, 11/2017 |
+| Art. 60 al. 1 | 14.12.2018 | 01.01.2020 | modifié | RO/AGS 2019-105, 2019-106 |
+| Art. 60 al. 2 | 14.12.2018 | 01.01.2020 | modifié | RO/AGS 2019-105, 2019-106 |
+| Art. 61 al. 4 | 19.12.2025 | 01.05.2026 | modifié | RO/AGS 2026-058 |
+| Art. 61 al. 4<sup>bis</sup> | 19.12.2025 | 01.05.2026 | introduit | RO/AGS 2026-058 |
+| Art. 65 | 09.05.2019 | 01.01.2020 | abrogé | RO/AGS 2020-007, 2020-008 |
+| Titre 6a | 09.05.2019 | 01.01.2020 | introduit | RO/AGS 2020-007, 2020-008 |
+| Art. 67a | 09.05.2019 | 01.01.2020 | introduit | RO/AGS 2020-007, 2020-008 |
+| Titre T1 | 09.05.2019 | 01.01.2020 | introduit | RO/AGS 2020-007, 2020-008 |
+| Art. T1-1 | 09.05.2019 | 01.01.2020 | introduit | RO/AGS 2020-007, 2020-008 |
+| Art. T1-2 | 09.05.2019 | 01.01.2020 | introduit | RO/AGS 2020-007, 2020-008 |

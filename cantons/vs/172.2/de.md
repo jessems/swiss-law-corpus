@@ -3,1835 +3,732 @@ jurisdiction: "VS"
 number: "172.2"
 title: "Gesetz über das Personal des Staates Wallis"
 lang: "de"
-version: "2020-01-01"
-source: "https://www.lexfind.ch/tolv/244785/de"
+version: "2026-05-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/172.2/versions/3602/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18969"
-format: "pdf"
+format: "lexwork"
 ---
 
 172.2
 
-Gesetz
-über das Personal des Staates Wallis
+Gesetz<br>über das Personal des Staates Wallis
+
 (kGPers)
-vom 19.11.2010 (Stand 01.01.2020)
+
+vom 19.11.2010 (Stand 01.05.2026)
 
 Der Grosse Rat des Kantons Wallis
-eingesehen die Artikel 22, 31 Absatz 1 Buchstabe a und 42 Absatz 1 der
-Kantonsverfassung;
+
+eingesehen die Artikel 22, 31 Absatz 1 Buchstabe a und 42 Absatz 1 der Kantonsverfassung;
+
 auf Antrag des Staatsrates,
+
 verordnet:
 
-1 Allgemeine Bestimmungen
-Art. 1
+# 1 Allgemeine Bestimmungen
 
-Gegenstand und Zweck des Gesetzes
+###### Art. 1 Gegenstand und Zweck des Gesetzes
 
-Das vorliegende Gesetz hat zum Ziel, die Grundsätze der Personalpolitik
-und der Personalverwaltung des Staates, die Arbeitsverhältnisse sowie die
-Rechte und Pflichten des Personals, welches eine Tätigkeit im Rahmen des
-kantonalen öffentlichen Dienstes ausübt, festzulegen.
-1
+<sup>1</sup> Das vorliegende Gesetz hat zum Ziel, die Grundsätze der Personalpolitik und der Personalverwaltung des Staates, die Arbeitsverhältnisse sowie die Rechte und Pflichten des Personals, welches eine Tätigkeit im Rahmen des kantonalen öffentlichen Dienstes ausübt, festzulegen.
 
-Art. 2
+###### Art. 2 Anwendungsbereich
 
-Anwendungsbereich
+<sup>1</sup> Das vorliegende Gesetz regelt, unter Vorbehalt von Sonderbestimmungen, das Statut aller Angestellten der kantonalen Verwaltung, der staatlichen Anstalten sowie des administrativen Personals der Gerichte und der Staatsanwaltschaft.
 
-Das vorliegende Gesetz regelt, unter Vorbehalt von Sonderbestimmungen,
-das Statut aller Angestellten der kantonalen Verwaltung, der staatlichen Anstalten sowie des administrativen Personals der Gerichte und der Staatsanwaltschaft.
-1
+<sup>2</sup> Das vorliegende Gesetz ist, unter Vorbehalt von Sonderbestimmungen, anwendbar auf das kantonale Polizeikorps sowie subsidiär auf das vom Staatsrat ernannte Lehrpersonal. Im Übrigen regelt die Schulgesetzgebung das Statut der Lehrerschaft.
 
-Das vorliegende Gesetz ist, unter Vorbehalt von Sonderbestimmungen, anwendbar auf das kantonale Polizeikorps sowie subsidiär auf das vom Staatsrat ernannte Lehrpersonal. Im Übrigen regelt die Schulgesetzgebung das
-Statut der Lehrerschaft.
-2
+###### Art. 3 Gleichstellung
 
-* Änderungstabellen am Schluss des Erlasses
+<sup>1</sup> Im vorliegenden Gesetz gilt jede Bezeichnung der Person, des Status oder der Funktion in gleicher Weise für Mann oder Frau.
 
-1
+###### Art. 4 Personalpolitische Grundsätze
 
-172.2
-Art. 3
+<sup>1</sup> Der Staatsrat definiert und vertritt die Grundsätze der Personalpolitik. Diese orientiert sich an den Leistungsaufträgen des öffentlichen Dienstes und an den Bedürfnissen seiner Angestellten sowie namentlich an folgenden Grundsätzen:
 
-Gleichstellung
+- a) sie trägt zu einer leistungsfähigen und bürgernahen Verwaltung bei;
+- b) sie orientiert sich am Arbeitsmarkt und trägt den Möglichkeiten des Finanzhaushalts Rechnung;
+- c) sie strebt ein sozialpartnerschaftliches Verhältnis zwischen Kanton, Personal und Personalverbänden an;
+- d) sie zielt darauf ab, kompetente Mitarbeiter zu gewinnen und zu erhalten, welche qualitätsorientiert, verantwortungsbewusst und kooperativ handeln;
+- e) sie nutzt und entwickelt die Kompetenzen und das Potential der Mitarbeiter, insbesondere durch die Weiterbildung, indem sie diese ihren Eignungen und Fähigkeiten entsprechend einsetzt und fördert;
+- f) sie legt ein wesentliches Augenmerk auf die Auswahl, Ausbildung und Entwicklung der Führungskräfte;
+- g) sie unterstützt die berufliche Flexibilität und Mobilität innerhalb der Verwaltung sowie eine dynamische Personalplanung;
+- h) sie fördert die Chancengleichheit zwischen Frauen und Männern;
+- i) sie sorgt für eine angemessene Vertretung beider Amtssprachen sowie der verfassungsmässigen Regionen;
+- j) sie fördert die Zweisprachigkeit beim Personal;
+- k) sie unterstützt die Vereinbarkeit von Beruf und Familie und fördert flexible Arbeitsformen und Arbeitszeitmodelle;
+- l) sie schützt die Gesundheit der Mitarbeiter, unterstützt Toleranz und Akzeptanz unter den Mitarbeitern und verhindert jegliche Form von Diskriminierung;
+- m) sie fördert eine offene Kommunikation und sorgt für eine adressatengerechte und transparente Information der Mitarbeiter;
+- n) sie bietet Lehrstellen und Ausbildungsplätze an und unterstützt die berufliche Eingliederung von Personen mit reduzierter Leistungsfähigkeit;
+- o) sie trägt dazu bei, Jugendlichen und Arbeitslosen Beschäftigungsmöglichkeiten anzubieten, um ihre berufliche Eingliederung oder Wiedereingliederung zu erleichtern.
 
-Im vorliegenden Gesetz gilt jede Bezeichnung der Person, des Status oder
-der Funktion in gleicher Weise für Mann oder Frau.
-1
+<sup>2</sup> Der Staatsrat sorgt für die Einhaltung der Grundsätze der Personalpolitik und trifft die entsprechenden Massnahmen.
 
-Art. 4
+###### Art. 5 Zentrale Dienststelle für Personalmanagement
 
-Personalpolitische Grundsätze
+<sup>1</sup> Die mit dem Personalmanagement beauftragte zentrale Dienststelle ist das Fach- und Beratungsorgan in sämtlichen Personal- und Organisationsfragen.
 
-Der Staatsrat definiert und vertritt die Grundsätze der Personalpolitik. Diese orientiert sich an den Leistungsaufträgen des öffentlichen Dienstes und
-an den Bedürfnissen seiner Angestellten sowie namentlich an folgenden
-Grundsätzen:
-1
+<sup>2</sup> Sie ist insbesondere für folgende Aufgaben zuständig:
 
-a)
-b)
-c)
-d)
+- a) Unterstützen des Staatsrats in der Festlegung der Personalpolitik und deren Umsetzung;
+- b) Beraten der Führungskräfte im Bereiche des Personalmanagements und der Organisationsentwicklung;
+- c) Sicherstellen, in Zusammenarbeit mit den Dienststellen, der einheitlichen Anwendung der arbeitsrechtlichen Bestimmungen und der vom Staatsrat festgelegten Personalpolitik.
 
-e)
+<sup>3</sup> Sämtliche Dienststellen arbeiten in Fragen des Personalmanagements eng mit der zentralen Dienststelle zusammen. Die Dienststellen können Kontaktpersonen für Personalfragen oder Personalverantwortliche bezeichnen.
 
-f)
-g)
-h)
-i)
-j)
-k)
-l)
+###### Art. 6 Anwendbares Recht
 
-m)
-n)
+<sup>1</sup> Die Dienstverhältnisse des Personals werden durch das öffentliche Recht geregelt.
 
-2
+<sup>2</sup> Die Bestimmungen des Obligationenrechts und die nicht zwingenden Bestimmungen des Bundesgesetzes über die Arbeit vom 13. März 1964 sind bei ausdrücklichem Verweis oder einer Gesetzeslücke als ergänzendes kantonales öffentliches Recht analog anwendbar.
 
-sie trägt zu einer leistungsfähigen und bürgernahen Verwaltung bei;
-sie orientiert sich am Arbeitsmarkt und trägt den Möglichkeiten des Finanzhaushalts Rechnung;
-sie strebt ein sozialpartnerschaftliches Verhältnis zwischen Kanton,
-Personal und Personalverbänden an;
-sie zielt darauf ab, kompetente Mitarbeiter zu gewinnen und zu erhalten, welche qualitätsorientiert, verantwortungsbewusst und kooperativ
-handeln;
-sie nutzt und entwickelt die Kompetenzen und das Potential der Mitarbeiter, insbesondere durch die Weiterbildung, indem sie diese ihren
-Eignungen und Fähigkeiten entsprechend einsetzt und fördert;
-sie legt ein wesentliches Augenmerk auf die Auswahl, Ausbildung und
-Entwicklung der Führungskräfte;
-sie unterstützt die berufliche Flexibilität und Mobilität innerhalb der Verwaltung sowie eine dynamische Personalplanung;
-sie fördert die Chancengleichheit zwischen Frauen und Männern;
-sie sorgt für eine angemessene Vertretung beider Amtssprachen sowie der verfassungsmässigen Regionen;
-sie fördert die Zweisprachigkeit beim Personal;
-sie unterstützt die Vereinbarkeit von Beruf und Familie und fördert flexible Arbeitsformen und Arbeitszeitmodelle;
-sie schützt die Gesundheit der Mitarbeiter, unterstützt Toleranz und
-Akzeptanz unter den Mitarbeitern und verhindert jegliche Form von
-Diskriminierung;
-sie fördert eine offene Kommunikation und sorgt für eine adressatengerechte und transparente Information der Mitarbeiter;
-sie bietet Lehrstellen und Ausbildungsplätze an und unterstützt die
-berufliche Eingliederung von Personen mit reduzierter Leistungsfähigkeit;
+<sup>3</sup> Vorbehalten bleiben die zwingenden Bestimmungen des Bundesgesetzes über die Arbeit.
 
-172.2
-o)
+###### Art. 7 Sozialpartner
 
-sie trägt dazu bei, Jugendlichen und Arbeitslosen Beschäftigungsmöglichkeiten anzubieten, um ihre berufliche Eingliederung oder Wiedereingliederung zu erleichtern.
+<sup>1</sup> Die anerkannten Personalverbände müssen vom Staatsrat vorgängig informiert und in die Entscheidungen und die gesetzlichen Bestimmungen, welche eine wesentliche Auswirkung auf das Personal haben, einbezogen werden.
 
-Der Staatsrat sorgt für die Einhaltung der Grundsätze der Personalpolitik
-und trifft die entsprechenden Massnahmen.
-2
+<sup>2</sup> Der Staat kann mit den Personalverbänden, die er anerkennt, Partnervereinbarungen abschliessen.
 
-Art. 5
+###### Art. 8 Informatiksystem für die Datenverwaltung
 
-Zentrale Dienststelle für Personalmanagement
+<sup>1</sup> Die Kantonsverwaltung verwendet ein Informatiksystem für die Verwaltung der Personaldossiers, der Organisation und des Stellenplans.
 
-Die mit dem Personalmanagement beauftragte zentrale Dienststelle ist das
-Fach- und Beratungsorgan in sämtlichen Personal- und Organisationsfragen.
-1
+<sup>2</sup> Es wird ein informatikunterstütztes Verzeichnis der beim Staat und seinen Anstalten bestehenden Stellen geführt.
 
-2
+<sup>3</sup> Die gesetzlichen Bestimmungen betreffend die Information der Öffentlichkeit, den Datenschutz und die Archivierung sind auch für die elektronischen Datenbanken anwendbar.
 
-Sie ist insbesondere für folgende Aufgaben zuständig:
+###### Art. 9 Geschützte Arbeitsplätze
 
-a)
-b)
-c)
+<sup>1</sup> Der Staatsrat unterstützt die berufliche Eingliederung und Wiedereingliederung.
 
-Unterstützen des Staatsrats in der Festlegung der Personalpolitik und
-deren Umsetzung;
-Beraten der Führungskräfte im Bereiche des Personalmanagements
-und der Organisationsentwicklung;
-Sicherstellen, in Zusammenarbeit mit den Dienststellen, der einheitlichen Anwendung der arbeitsrechtlichen Bestimmungen und der vom
-Staatsrat festgelegten Personalpolitik.
+<sup>2</sup> Er stellt dafür im Rahmen des bewilligten Voranschlags eine beschränkte Anzahl geschützter unbefristeter und befristeter Arbeitsplätze für Personen zur Verfügung, die aus gesundheitlichen Gründen besondere Bedürfnisse in Bezug auf ihre Fähigkeiten und ihre Arbeitsbedingungen haben.
 
-Sämtliche Dienststellen arbeiten in Fragen des Personalmanagements eng
-mit der zentralen Dienststelle zusammen. Die Dienststellen können Kontaktpersonen für Personalfragen oder Personalverantwortliche bezeichnen.
-3
+###### Art. 10 Anwendung der Bestimmungen von Gesamtarbeitsverträgen
 
-Art. 6
+<sup>1</sup> Der Staatsrat kann entscheiden, Bestimmungen von Gesamtarbeitsverträgen anzuwenden, die gewisse besondere Bereiche regeln, ohne allerdings an den besagten Verträgen teilzunehmen.
 
-Anwendbares Recht
+###### Art. 11 Begriff des Dienstchefs
 
-Die Dienstverhältnisse des Personals werden durch das öffentliche Recht
-geregelt.
-1
+<sup>1</sup> Im Rahmen des vorliegenden Gesetzes schliesst der Begriff des Dienstchefs denjenigen des Direktors einer Anstalt, die direkt einem Departementsvorsteher angegliedert ist, mit ein.
 
-Die Bestimmungen des Obligationenrechts und die nicht zwingenden Bestimmungen des Bundesgesetzes über die Arbeit vom 13. März 1964 sind
-bei ausdrücklichem Verweis oder einer Gesetzeslücke als ergänzendes
-kantonales öffentliches Recht analog anwendbar.
-2
+###### Art. 12 Ersatz im Fall des Ausstands
 
-Vorbehalten bleiben die zwingenden Bestimmungen des Bundesgesetzes
-über die Arbeit.
-3
+<sup>1</sup> Im Fall des Ausstands eines Departementsvorstehers oder eines Dienstchefs wird die in Ausstand getretene Person durch ihren Stellvertreter beziehungsweise ihren Adjunkten ersetzt.
 
-3
+# 2 Anstellung und interne berufliche Mobilität
 
-172.2
-Art. 7
+###### Art. 13 Angestelltenstatut
 
-Sozialpartner
+<sup>1</sup> Als Angestellter gilt diejenige Person, die von der zuständigen Anstellungsbehörde in einem öffentlich-rechtlichen Arbeitsverhältnis auf unbestimmte oder bestimmte Zeit angestellt sowie monatlich, stundenweise oder gar nicht entschädigt wird.
 
-Die anerkannten Personalverbände müssen vom Staatsrat vorgängig informiert und in die Entscheidungen und die gesetzlichen Bestimmungen, welche eine wesentliche Auswirkung auf das Personal haben, einbezogen werden.
-1
+<sup>2</sup> Die Definition der Aufgliederungen (Lernende, Praktikanten, halbgeschützte Beschäftigte usw.) wird in der Verordnung geregelt.
 
-Der Staat kann mit den Personalverbänden, die er anerkennt, Partnervereinbarungen abschliessen.
-2
+###### Art. 14 Anstellungsbehörde
 
-Art. 8
+<sup>1</sup> Der Staatsrat stellt das Personal an.
 
-Informatiksystem für die Datenverwaltung
+<sup>2</sup> Er kann diese Kompetenz zur Anstellung auf dem Verordnungsweg an die Departementsvorsteher und an die Dienstchefs delegieren.
 
-Die Kantonsverwaltung verwendet ein Informatiksystem für die Verwaltung
-der Personaldossiers, der Organisation und des Stellenplans.
-1
+###### Art. 15 Art und Weise der Anstellung
 
-Es wird ein informatikunterstütztes Verzeichnis der beim Staat und seinen
-Anstalten bestehenden Stellen geführt.
-2
+<sup>1</sup> Grundsätzlich erfolgt die Anstellung durch eine schriftliche Verfügung der zuständigen Behörde.
 
-Die gesetzlichen Bestimmungen betreffend die Information der Öffentlichkeit, den Datenschutz und die Archivierung sind auch für die elektronischen
-Datenbanken anwendbar.
-3
+<sup>2</sup> Der Staatsrat kann auf dem Verordnungsweg für bestimmte Situationen oder bestimmte Personalkategorien die Form des schriftlichen öffentlich-rechtlichen Vertrages vorsehen.
 
-Art. 9
+<sup>3</sup> Das Gesetz und die Verordnung regeln die Anwendungsmodalitäten.
 
-Geschützte Arbeitsplätze
+###### Art. 16 Förderung der beruflichen Mobilität
 
-Der Staatsrat unterstützt die berufliche Eingliederung und Wiedereingliederung.
-1
+<sup>1</sup> Der Staat Wallis fördert die berufliche Mobilität.
 
-Er stellt dafür im Rahmen des bewilligten Voranschlags eine beschränkte
-Anzahl geschützter unbefristeter und befristeter Arbeitsplätze für Personen
-zur Verfügung, die aus gesundheitlichen Gründen besondere Bedürfnisse in
-Bezug auf ihre Fähigkeiten und ihre Arbeitsbedingungen haben.
-2
+<sup>2</sup> Die berufliche Mobilität wird insbesondere im Rahmen einer Personalplanung, von Reorganisationen, von internen Stellenausschreibungen, von individuellen Gesprächen, des jährlichen Beurteilungsgesprächs und der Weiterbildung gefördert.
 
-Art. 10
+<sup>3</sup> Zur Prüfung der Wünsche und Möglichkeiten betreffend die berufliche Mobilität werden insbesondere die Leistungen, das Verhalten, die Kompetenzen und das Potential der Mitarbeiter berücksichtigt.
 
-Anwendung der Bestimmungen von Gesamtarbeitsverträgen
+###### Art. 17 Stellenausschreibung und Stellenbeschreibung
 
-Der Staatsrat kann entscheiden, Bestimmungen von Gesamtarbeitsverträgen anzuwenden, die gewisse besondere Bereiche regeln, ohne allerdings
-an den besagten Verträgen teilzunehmen.
-1
+<sup>1</sup> Sämtliche Stellen werden extern ausgeschrieben, unter Vorbehalt von Absatz 2.
 
-Art. 11
+<sup>2</sup> Im Rahmen der beruflichen Mobilität können die Stellen intern ausgeschrieben werden.
 
-Begriff des Dienstchefs
+<sup>3</sup> Bevor eine vakante Stelle besetzt wird, muss die Anstellungsbehörde die Stellenbedarfsentwicklung und die damit verbundenen organisatorischen und persönlichen Massnahmen prüfen.
 
-Im Rahmen des vorliegenden Gesetzes schliesst der Begriff des Dienstchefs denjenigen des Direktors einer Anstalt, die direkt einem Departementsvorsteher angegliedert ist, mit ein.
-1
+<sup>4</sup> Die Anstellungsbehörde sorgt dafür, dass für jede ausgeschriebene Stelle und für jeden Angestellten eine Stellenbeschreibung erstellt wird (Profil, Pflichtenheft usw.). Diese ist mit den Aufgaben der Arbeitskollegen zu koordinieren und entspricht den jeweiligen operativen Leistungsaufträgen.
 
-4
+<sup>5</sup> Wenn das Ergebnis einer externen Stellenausschreibung unzureichend ist, kann eine Funktion auf dem Berufungswege besetzt werden, sofern der Berufene die Ausschreibungsbedingungen erfüllt.
 
-172.2
-Art. 12
+<sup>6</sup> Der Staatsrat definiert und garantiert einen methodischen und standardisierten Stellenausschreibungsprozess.
 
-Ersatz im Fall des Ausstands
+###### Art. 18 Anstellungsbedingungen und Rekrutierung
 
-Im Fall des Ausstands eines Departementsvorstehers oder eines Dienstchefs wird die in Ausstand getretene Person durch ihren Stellvertreter beziehungsweise ihren Adjunkten ersetzt.
-1
+<sup>1</sup> Jede anzustellende Person muss dem gesuchten Profil entsprechen.
 
-2 Anstellung und interne berufliche Mobilität
-Art. 13
+<sup>2</sup> Jede Anstellung im Rahmen der beruflichen Mobilität muss intern ausgeschrieben werden.
 
-Angestelltenstatut
+<sup>3</sup> Verwandte oder Verschwägerte, bis und mit dem zweiten Grad, können grundsätzlich nicht in einer direkten oder indirekten Unterstellung innerhalb der gleichen Dienststelle arbeiten.
 
-Als Angestellter gilt diejenige Person, die von der zuständigen Anstellungsbehörde in einem öffentlich-rechtlichen Arbeitsverhältnis auf unbestimmte
-oder bestimmte Zeit angestellt sowie monatlich, stundenweise oder gar nicht
-entschädigt wird.
-1
+<sup>4</sup> Der Staatsrat kann für bestimmte hoheitliche Funktionen die Schweizer Staatsbürgerschaft verlangen.
 
-Die Definition der Aufgliederungen (Lernende, Praktikanten, halbgeschützte Beschäftigte usw.) wird in der Verordnung geregelt.
-2
+<sup>4<sup>bis</sup></sup> Die Anstellungsbehörde kann eine ergänzende psychologische Überprüfung oder eine Sicherheitskontrolle verlangen (insbesondere Auszug aus dem Strafregister, Auszug des Konkurs- und Betreibungsamtes). \*
 
-Art. 14
-1
+<sup>5</sup> Der Staatsrat definiert und garantiert einen methodischen und objektiven Personalrekrutierungsprozess.
 
-Anstellungsbehörde
+<sup>6</sup> Der Dienstchef, beziehungsweise der Departementsvorsteher, kann nach der Anstellung vom Mitarbeiter jederzeit den Nachweis verlangen, dass er die in diesem Artikel aufgeführten Bedingungen für die Ausübung seiner Funktion immer noch erfüllt. \*
 
-Der Staatsrat stellt das Personal an.
+###### Art. 19 Probezeit
 
-Er kann diese Kompetenz zur Anstellung auf dem Verordnungsweg an die
-Departementsvorsteher und an die Dienstchefs delegieren.
-2
+<sup>1</sup> Der Angestellte ist einer Probezeit von maximal sechs Monaten unterworfen. \*
 
-Art. 15
+<sup>2</sup> In der Regel wird die Probezeit nicht verlängert. Bei einer effektiven Verkürzung der Probezeit infolge Krankheit, Unfall oder Erfüllung einer nicht freiwillig übernommenen gesetzlichen Pflicht erfolgt eine entsprechende Verlängerung der Probezeit. \*
 
-Art und Weise der Anstellung
+<sup>3</sup> Im Verlaufe dieser Zeit findet ein Beurteilungsgespräch statt.
 
-Grundsätzlich erfolgt die Anstellung durch eine schriftliche Verfügung der
-zuständigen Behörde.
-1
+# 3 Dienstpflichten
 
-Der Staatsrat kann auf dem Verordnungsweg für bestimmte Situationen
-oder bestimmte Personalkategorien die Form des schriftlichen öffentlichrechtlichen Vertrages vorsehen.
-2
+###### Art. 20 Allgemeine Pflichten
 
-3
+<sup>1</sup> Der Angestellte ist verpflichtet, Leistungen von Qualität zu erbringen. Er erfüllt seine Aufgaben im Bemühen um Wirksamkeit, berufliches Pflichtbewusstsein, Verschwiegenheit, Loyalität und Treue zu seinem Arbeitgeber. Er arbeitet in einer Gesinnung der gegenseitigen Unterstützung und der Zusammenarbeit.
 
-Das Gesetz und die Verordnung regeln die Anwendungsmodalitäten.
+<sup>2</sup> Der Angestellte muss unter allen Umständen professionell und gemäss den Interessen des Staates und des öffentlichen Dienstes in Beachtung der geltenden Normen, Aufgaben, Zielsetzungen und Weisungen seiner Vorgesetzten handeln.
 
-Art. 16
-1
+<sup>3</sup> Die Beteiligung an einer Arbeitsniederlegung gilt als Verletzung der Dienstpflicht.
 
-Förderung der beruflichen Mobilität
+###### Art. 21 Amtsgeheimnis
 
-Der Staat Wallis fördert die berufliche Mobilität.
+<sup>1</sup> Der Angestellte unterliegt dem Amtsgeheimnis für alle Informationen, die er in Ausübung seiner Funktion zur Kenntnis nimmt, sofern das Gesetz über die Information der Öffentlichkeit, den Datenschutz und die Archivierung vom 9. Oktober 2008 ihm nicht erlaubt, diese anderen weiterzugeben.
 
-Die berufliche Mobilität wird insbesondere im Rahmen einer Personalplanung, von Reorganisationen, von internen Stellenausschreibungen, von individuellen Gesprächen, des jährlichen Beurteilungsgesprächs und der Weiterbildung gefördert.
-2
+<sup>2</sup> Das Amtsgeheimnis findet in denselben Grenzen ebenfalls Anwendung auf die Mitteilung von Dienstunterlagen im Original oder in Kopie an Dritte.
 
-5
+<sup>3</sup> Die Verpflichtung, das Amtsgeheimnis zu wahren, bleibt nach Beendigung des Dienstverhältnisses bestehen.
 
-172.2
-Zur Prüfung der Wünsche und Möglichkeiten betreffend die berufliche Mobilität werden insbesondere die Leistungen, das Verhalten, die Kompetenzen und das Potential der Mitarbeiter berücksichtigt.
-3
+<sup>4</sup> Der Angestellte darf sich vor Gericht über Wahrnehmungen, die er in Ausübung seines Amtes feststellt, nur mit Ermächtigung des Staatsrates äussern. Diese Ermächtigung ist auch nach Auflösung des Dienstverhältnisses erforderlich.
 
-Art. 17
+<sup>5</sup> Stellt der Angestellte eine möglicherweise strafbare Handlung fest, die von Amtes wegen verfolgt wird, erstattet er sofort der zuständigen Strafverfolgungsbehörde und dem Staatsrat Anzeige.
 
-Stellenausschreibung und Stellenbeschreibung
+###### Art. 22 Arbeitsdauer
 
-Sämtliche Stellen werden extern ausgeschrieben, unter Vorbehalt von Absatz 2.
-1
+<sup>1</sup> Der Staatsrat legt auf dem Verordnungsweg die wöchentliche Arbeitsdauer und Arbeitszeit fest, die der Angestellte einzuhalten hat.
 
-Im Rahmen der beruflichen Mobilität können die Stellen intern ausgeschrieben werden.
-2
+###### Art. 23 Arbeitsformen
 
-Bevor eine vakante Stelle besetzt wird, muss die Anstellungsbehörde die
-Stellenbedarfsentwicklung und die damit verbundenen organisatorischen
-und persönlichen Massnahmen prüfen.
-3
+<sup>1</sup> Der Staatsrat kann verschiedene Arbeitsformen vorsehen, an die sich der Angestellte zu halten hat.
 
-Die Anstellungsbehörde sorgt dafür, dass für jede ausgeschriebene Stelle
-und für jeden Angestellten eine Stellenbeschreibung erstellt wird (Profil,
-Pflichtenheft usw.). Diese ist mit den Aufgaben der Arbeitskollegen zu koordinieren und entspricht den jeweiligen operativen Leistungsaufträgen.
-4
+###### Art. 24 Zuwendungen Dritter
 
-Wenn das Ergebnis einer externen Stellenausschreibung unzureichend ist,
-kann eine Funktion auf dem Berufungswege besetzt werden, sofern der
-Berufene die Ausschreibungsbedingungen erfüllt.
-5
+<sup>1</sup> Sämtliche Subventionen oder Beteiligungen an Besoldungen, die vom Bund oder von Dritten geleistet werden, fallen dem Staat zu. Dasselbe gilt für Vergütungen, die für besondere Arbeiten bezahlt werden sowie für alle vom Staat erhobenen Gebühren.
 
-Der Staatsrat definiert und garantiert einen methodischen und standardisierten Stellenausschreibungsprozess.
-6
+###### Art. 25 Geschenke oder andere Vorteile
 
-Art. 18
-1
+<sup>1</sup> Dem Angestellten ist es untersagt, für sich oder für Andere Geschenke oder sonstige Vorteile zu beanspruchen, anzunehmen oder sich versprechen zu lassen, wenn dies auf Grund seiner amtlichen Stellung geschieht.
 
-Anstellungsbedingungen und Rekrutierung
+<sup>2</sup> Es ist ihm überdies untersagt, sich an Warenlieferungen, Submissionen und Werken, die den Staat oder seine Anstalten betreffen, mittelbar oder unmittelbar zu beteiligen.
 
-Jede anzustellende Person muss dem gesuchten Profil entsprechen.
+<sup>3</sup> Vorbehalten bleiben die Vorteile und die Leistungen im Zusammenhang mit der Zugehörigkeit zu einem Personalverband.
 
-Jede Anstellung im Rahmen der beruflichen Mobilität muss intern ausgeschrieben werden.
-2
+###### Art. 26 Nebenbeschäftigung
 
-Verwandte oder Verschwägerte, bis und mit dem zweiten Grad, können
-grundsätzlich nicht in einer direkten oder indirekten Unterstellung innerhalb
-der gleichen Dienststelle arbeiten.
-3
+<sup>1</sup> Unvereinbar mit der Angestelltentätigkeit in Vollzeit oder mit einem Beschäftigungsgrad von mindestens 75 Prozent sind:
 
-Der Staatsrat kann für bestimmte hoheitliche Funktionen die Schweizer
-Staatsbürgerschaft verlangen.
-4
+- a) jede Ausübung eines Gewerbes und jeder Betrieb von Handelsgeschäften mit gewinnbringender Zielsetzung;
+- b) die Mitgliedschaft in einem Verwaltungsrat oder die Leitung einer Erwerbsgesellschaft, es sei denn, der Angestellte handle im Auftrag des Staatsrates oder mit seiner Bewilligung im Auftrag eines Gemeinwesens.
 
-Die Anstellungsbehörde kann eine ergänzende psychologische Überprüfung oder eine Sicherheitskontrolle verlangen (insbesondere Auszug aus
-dem Strafregister, Auszug des Konkurs- und Betreibungsamtes). *
-4bis
+<sup>2</sup> Ergänzende Ausnahmen können zugelassen werden, wenn es sich um Unternehmungen mit Familiencharakter oder mit hauptsächlich allgemeinen Interessen handelt und die durch die Tätigkeit beanspruchte Zeit und das dadurch erzielte Einkommen in einem kleinen Rahmen bleiben.
 
-Der Staatsrat definiert und garantiert einen methodischen und objektiven
-Personalrekrutierungsprozess.
-5
+<sup>3</sup> Die Verordnung kann die Ausübung anderer Nebenbeschäftigungen der Genehmigung unterwerfen, wenn diese die gute Verrichtung von Aufgaben, welche an die Funktion gebunden sind, infrage stellen oder wenn die Nebenbeschäftigung an die Funktion gebunden ist.
 
-6
+###### Art. 27 Öffentliches Amt
 
-172.2
-Der Dienstchef, beziehungsweise der Departementsvorsteher, kann nach
-der Anstellung vom Mitarbeiter jederzeit den Nachweis verlangen, dass er
-die in diesem Artikel aufgeführten Bedingungen für die Ausübung seiner
-Funktion immer noch erfüllt. *
-6
+<sup>1</sup> Jeder wahlfähige Angestellte kann sich für ein öffentliches Amt zur Wahl stellen.
 
-Art. 19
+<sup>2</sup> Der Angestellte, der für ein öffentliches Amt kandidieren will, hat den Staatsrat darüber schriftlich zu benachrichtigen. Dieser nimmt davon Kenntnis, informiert den Angestellten über eine allfällige Unvereinbarkeit und macht ihn auf die daraus folgenden Konsequenzen aufmerksam.
 
-Probezeit
+<sup>3</sup> Der gewählte Angestellte muss den Staatsrat von seiner Wahl und von seiner Annahme der Wahl unterrichten.
 
-Der Angestellte ist einer Probezeit von maximal sechs Monaten unterworfen. *
-1
+<sup>4</sup> Der Staatsrat beschliesst die notwendigen Massnahmen aufgrund einer allfälligen tatsächlichen oder rechtlichen Unvereinbarkeit.
 
-In der Regel wird die Probezeit nicht verlängert. Bei einer effektiven Verkürzung der Probezeit infolge Krankheit, Unfall oder Erfüllung einer nicht
-freiwillig übernommenen gesetzlichen Pflicht erfolgt eine entsprechende Verlängerung der Probezeit. *
-2
+<sup>5</sup> Der Staatsrat regelt auf dem Verordnungsweg den Sonderurlaub für die Angestellten, die ein öffentliches Amt bekleiden.
 
-3
+###### Art. 28 Ärztliche Untersuchung
 
-Im Verlaufe dieser Zeit findet ein Beurteilungsgespräch statt.
+<sup>1</sup> Wenn die Anstellung für einen dauerhaften Zeitraum erfolgt, muss sich der Angestellte vor Dienstantritt einer ärztlichen Untersuchung unterziehen.
 
-3 Dienstpflichten
-Art. 20
+<sup>2</sup> Der Vertrauensarzt bestimmt, ob der Gesundheitszustand des Kandidaten ihm erlaubt, die vorgesehene Tätigkeit auszuüben. Ist dies nicht der Fall, wird die Anstellung mit sofortiger Wirkung aus wichtigem Grund aufgelöst.
 
-Allgemeine Pflichten
+<sup>3</sup> Vorbehalten bleiben die Bestimmungen über die berufliche Vorsorge.
 
-Der Angestellte ist verpflichtet, Leistungen von Qualität zu erbringen. Er erfüllt seine Aufgaben im Bemühen um Wirksamkeit, berufliches Pflichtbewusstsein, Verschwiegenheit, Loyalität und Treue zu seinem Arbeitgeber. Er
-arbeitet in einer Gesinnung der gegenseitigen Unterstützung und der Zusammenarbeit.
-1
+<sup>4</sup> Die mit dem Personalmanagement beauftragte zentrale Dienststelle oder die Anstellungsbehörde kann verlangen, dass der Angestellte sich während der Anstellungsdauer einer ärztlichen Untersuchung unterzieht, wenn ein triftiger Grund diese Massnahme rechtfertigt, dies unter Vorbehalt der Bestimmungen über den Schutz der Persönlichkeit.
 
-Der Angestellte muss unter allen Umständen professionell und gemäss
-den Interessen des Staates und des öffentlichen Dienstes in Beachtung der
-geltenden Normen, Aufgaben, Zielsetzungen und Weisungen seiner Vorgesetzten handeln.
-2
+<sup>5</sup> Die Weigerung des Angestellten, sich anlässlich der Anstellung oder später dieser ärztlichen Untersuchung zu unterziehen, kann ein Grund für eine sofortige Auflösung der Anstellung darstellen.
 
-Die Beteiligung an einer Arbeitsniederlegung gilt als Verletzung der Dienstpflicht.
-3
+###### Art. 28a \* Information bei Strafverfolgung
 
-Art. 21
+<sup>1</sup> Ein Angestellter, der aufgrund eines Verbrechens oder Vergehens, das in Zusammenhang mit der Natur seiner beruflichen Tätigkeit steht oder dem Ansehen des Arbeitgebers schaden könnte, strafrechtlich verfolgt wird, ist verpflichtet, den Staatsrat unverzüglich darüber zu informieren. Er übermittelt dem Staatsrat umgehend den rechtskräftigen, in der Sache definitiv ergangenen Entscheid.
 
-Amtsgeheimnis
+<sup>2</sup> Die Strafjustizbehörden und die Staatsanwaltschaft, die sich mit einem Fall befassen, in dem ein Angestellter für ein Verbrechen oder ein Vergehen beschuldigt beziehungsweise angeklagt wird, das in Zusammenhang mit der Natur seiner beruflichen Tätigkeit steht oder dem Ansehen des Arbeitgebers schaden könnte, können den Staatsrat darüber informieren. Sie können dem Staatsrat den rechtskräftigen, in der Sache definitiv ergangenen Entscheid übermitteln.
 
-Der Angestellte unterliegt dem Amtsgeheimnis für alle Informationen, die er
-in Ausübung seiner Funktion zur Kenntnis nimmt, sofern das Gesetz über
-die Information der Öffentlichkeit, den Datenschutz und die Archivierung
-vom 9. Oktober 2008 ihm nicht erlaubt, diese anderen weiterzugeben.
-1
+<sup>3</sup> Vorbehalten bleiben gegenteilige gesetzliche Bestimmungen.
 
-Das Amtsgeheimnis findet in denselben Grenzen ebenfalls Anwendung auf
-die Mitteilung von Dienstunterlagen im Original oder in Kopie an Dritte.
-2
+# 4 Folgen der Dienstpflichtverletzung
 
-7
+###### Art. 29 Grundsatz der administrativen Verantwortlichkeit \*
 
-172.2
-Die Verpflichtung, das Amtsgeheimnis zu wahren, bleibt nach Beendigung
-des Dienstverhältnisses bestehen.
-3
+<sup>1</sup> Der Angestellte, der vorsätzlich oder fahrlässig seine Dienstpflicht verletzt, ist für sein Handeln haftbar. \*
 
-Der Angestellte darf sich vor Gericht über Wahrnehmungen, die er in Ausübung seines Amtes feststellt, nur mit Ermächtigung des Staatsrates äussern. Diese Ermächtigung ist auch nach Auflösung des Dienstverhältnisses
-erforderlich.
-4
+<sup>2</sup> Das Recht, administrative Massnahmen zu ergreifen, bleibt unabhängig von der Eröffnung eines Zivil- oder Strafverfahrens, das aufgrund derselben Tatsachen eingeleitet wurde, fortbestehen. \*
 
-Stellt der Angestellte eine möglicherweise strafbare Handlung fest, die von
-Amtes wegen verfolgt wird, erstattet er sofort der zuständigen Strafverfolgungsbehörde und dem Staatsrat Anzeige.
-5
+###### Art. 30 Administrative Massnahmen \*
 
-Art. 22
+<sup>1</sup> Nach Anhörung des Angestellten kann die zuständige Behörde folgende administrativen Massnahmen einleiten: \*
 
-Arbeitsdauer
+- a) \* …
+- b) \* Verwarnung, sofern möglich mit Verbesserungsmassnahmen;
+- c) \* …
+- d) \* Kürzung der Besoldung um bis zu einem Drittel des Monatslohnes während höchstens eines Jahres;
+- e) \* Versetzung in eine andere Funktion oder an eine andere Stelle, die als gleichwertig oder tiefer betrachtet wird, mit einer der neuen Situation entsprechenden Besoldung;
+- f) fristlose Entlassung ohne Entschädigung.
 
-Der Staatsrat legt auf dem Verordnungsweg die wöchentliche Arbeitsdauer
-und Arbeitszeit fest, die der Angestellte einzuhalten hat.
-1
+<sup>2</sup> Die administrative Massnahme wird nach der Schwere der Dienstpflichtverletzung und unter Berücksichtigung des bisherigen Verhaltens des Angestellten festgesetzt. \*
 
-Art. 23
+<sup>3</sup> Wenn es die Umstände erfordern, können verschiedene administrative Massnahmen miteinander verbunden werden. \*
 
-Arbeitsformen
+<sup>4</sup> Falls der betroffene Angestellte seine Kündigung einreicht, kann die zuständige Behörde auf eine administrative Massnahme verzichten und die Kündigung akzeptieren, wenn dies unter Berücksichtigung aller Umstände und der verschiedenen Interessen die angemessenste Lösung ist. \*
 
-Der Staatsrat kann verschiedene Arbeitsformen vorsehen, an die sich der
-Angestellte zu halten hat.
-1
+###### Art. 31 Zuständigkeit für das Verfügen von administrativen Massnahmen \*
 
-Art. 24
+<sup>1</sup> Die Anstellungsbehörde kann alle Arten von administrativen Massnahmen anordnen. \*
 
-Zuwendungen Dritter
+<sup>2</sup> Der Dienstchef beziehungsweise der Departementsvorsteher kann eine Verwarnung aussprechen. \*
 
-Sämtliche Subventionen oder Beteiligungen an Besoldungen, die vom
-Bund oder von Dritten geleistet werden, fallen dem Staat zu. Dasselbe gilt
-für Vergütungen, die für besondere Arbeiten bezahlt werden sowie für alle
-vom Staat erhobenen Gebühren.
-1
+<sup>3</sup> Stellt sich während der Untersuchung heraus, dass eine strengere Massnahme als eine Verwarnung zu verfügen wäre, übergibt der Dienstchef das Dossier der Anstellungsbehörde. \*
 
-Art. 25
+<sup>4</sup> Die Anstellungsbehörde kann dem Staatsrat gegebenenfalls vorschlagen, die Disziplinarkommission anzurufen. \*
 
-Geschenke oder andere Vorteile
+###### Art. 32 \* …
 
-Dem Angestellten ist es untersagt, für sich oder für Andere Geschenke
-oder sonstige Vorteile zu beanspruchen, anzunehmen oder sich versprechen zu lassen, wenn dies auf Grund seiner amtlichen Stellung geschieht.
-1
+###### Art. 32a \* Verwaltungsverfahren
 
-Es ist ihm überdies untersagt, sich an Warenlieferungen, Submissionen
-und Werken, die den Staat oder seine Anstalten betreffen, mittelbar oder unmittelbar zu beteiligen.
-2
+<sup>1</sup> Die zuständige Behörde unterrichtet den Angestellten schriftlich über die gegen ihn erhobenen Vorwürfe. Der Angestellte hat namentlich das Recht, sich in ausreichender Weise zu äussern, alle zu seiner Entlastung dienenden Tatsachen vorzubringen und Beweismittel einzubringen.
 
-Vorbehalten bleiben die Vorteile und die Leistungen im Zusammenhang mit
-der Zugehörigkeit zu einem Personalverband.
-3
+<sup>2</sup> Der Angestellte kann sich von einem Vertreter verbeiständen lassen.
 
-8
+<sup>3</sup> Der Verwaltungsentscheid muss dem Angestellten begründet, in schriftlicher Form sowie unter Angabe der Rechtsmittel und der geltenden Fristen eröffnet werden.
 
-172.2
-Art. 26
+###### Art. 33 Disziplinarkommission
 
-Nebenbeschäftigung
+<sup>1</sup> Der Staatsrat ernennt eine Disziplinarkommission mit drei bis fünf Mitgliedern. \*
 
-Unvereinbar mit der Angestelltentätigkeit in Vollzeit oder mit einem Beschäftigungsgrad von mindestens 75 Prozent sind:
-1
+<sup>2</sup> Die Disziplinarkommission befasst sich mit Fällen von Belästigung und anderen Fällen, die der Staatsrat wegen ihrer Komplexität an sie überweist. \*
 
-a)
-b)
+<sup>3</sup> Die Disziplinarkommission hat die Aufgabe, die ihr unterbreiteten Fälle zu prüfen und Vorschläge zuhanden der Anstellungsbehörde zu erarbeiten. Die Disziplinarkommission befragt den Angestellten und stellt sicher, dass alle dienlichen Untersuchungen durchgeführt werden. \*
 
-jede Ausübung eines Gewerbes und jeder Betrieb von Handelsgeschäften mit gewinnbringender Zielsetzung;
-die Mitgliedschaft in einem Verwaltungsrat oder die Leitung einer Erwerbsgesellschaft, es sei denn, der Angestellte handle im Auftrag des
-Staatsrates oder mit seiner Bewilligung im Auftrag eines Gemeinwesens.
+<sup>4</sup> Eine Verordnung präzisiert die Zusammensetzung, die Organisation und die Funktionsweise der Disziplinarkommission. \*
 
-Ergänzende Ausnahmen können zugelassen werden, wenn es sich um Unternehmungen mit Familiencharakter oder mit hauptsächlich allgemeinen Interessen handelt und die durch die Tätigkeit beanspruchte Zeit und das dadurch erzielte Einkommen in einem kleinen Rahmen bleiben.
-2
+<sup>5</sup> Auf Antrag der Disziplinarkommission oder unter Umständen von Amtes wegen überträgt der Staatsrat die Prüfung eines Falls einem oder mehreren unabhängigen externen Spezialisten. \*
 
-Die Verordnung kann die Ausübung anderer Nebenbeschäftigungen der
-Genehmigung unterwerfen, wenn diese die gute Verrichtung von Aufgaben,
-welche an die Funktion gebunden sind, infrage stellen oder wenn die Nebenbeschäftigung an die Funktion gebunden ist.
-3
+###### Art. 34 \* …
 
-Art. 27
+###### Art. 35 Vorsorgliche Massnahmen
 
-Öffentliches Amt
+<sup>1</sup> Die für die Verfügung der administrativen Massnahme zuständige Behörde kann jederzeit vorsorgliche Massnahmen treffen, mit voller, teilweiser oder ohne Besoldung. \*
 
-Jeder wahlfähige Angestellte kann sich für ein öffentliches Amt zur Wahl
-stellen.
-1
+<sup>2</sup> Diese Massnahmen unterliegen einer Interessenabwägung und müssen dem überwiegenden öffentlichen Interesse dienen.
 
-Der Angestellte, der für ein öffentliches Amt kandidieren will, hat den
-Staatsrat darüber schriftlich zu benachrichtigen. Dieser nimmt davon Kenntnis, informiert den Angestellten über eine allfällige Unvereinbarkeit und
-macht ihn auf die daraus folgenden Konsequenzen aufmerksam.
-2
+<sup>3</sup> Unter Vorbehalt der Dringlichkeit muss der Angestellte vorweg über die vorgesehenen Massnahmen informiert worden sein und die Gelegenheit erhalten haben, sich dazu zu äussern. \*
 
-Der gewählte Angestellte muss den Staatsrat von seiner Wahl und von seiner Annahme der Wahl unterrichten.
-3
+###### Art. 36 \* …
 
-Der Staatsrat beschliesst die notwendigen Massnahmen aufgrund einer allfälligen tatsächlichen oder rechtlichen Unvereinbarkeit.
-4
+###### Art. 37 Verjährung
 
-Der Staatsrat regelt auf dem Verordnungsweg den Sonderurlaub für die
-Angestellten, die ein öffentliches Amt bekleiden.
-5
+<sup>1</sup> Die administrative Verantwortlichkeit des Angestellten verjährt, wenn innert eines Jahres nach Bekanntwerden der Dienstpflichtverletzung kein Verwaltungsverfahren eingeleitet wurde und in jedem Fall fünf Jahre nach der letzten Verletzung dieser Pflichten. \*
 
-Art. 28
+<sup>2</sup> Während eines Beschwerdeverfahrens betreffend das Verwaltungsverfahren wird die Verjährung unterbrochen. \*
 
-Ärztliche Untersuchung
+###### Art. 38 Strafrechtliche Verantwortlichkeit
 
-Wenn die Anstellung für einen dauerhaften Zeitraum erfolgt, muss sich der
-Angestellte vor Dienstantritt einer ärztlichen Untersuchung unterziehen.
-1
+<sup>1</sup> Für die strafrechtliche Verantwortlichkeit des Angestellten gelten die Bestimmungen der eidgenössischen und der kantonalen Strafgesetzgebung. \*
 
-9
+###### Art. 39 Zivilrechtliche Verantwortlichkeit
 
-172.2
-Der Vertrauensarzt bestimmt, ob der Gesundheitszustand des Kandidaten
-ihm erlaubt, die vorgesehene Tätigkeit auszuüben. Ist dies nicht der Fall,
-wird die Anstellung mit sofortiger Wirkung aus wichtigem Grund aufgelöst.
-2
+<sup>1</sup> Die zivilrechtliche Verantwortlichkeit des Angestellten wird durch die Bestimmungen des kantonalen Gesetzes über die Verantwortlichkeit der öffentlichen Gemeinwesen und ihrer Amtsträger geregelt. \*
 
-3
+# 5 Rechte des Angestellten
 
-Vorbehalten bleiben die Bestimmungen über die berufliche Vorsorge.
+###### Art. 40 Schutz der Persönlichkeit, der Gesundheit und der Personendaten
 
-Die mit dem Personalmanagement beauftragte zentrale Dienststelle oder
-die Anstellungsbehörde kann verlangen, dass der Angestellte sich während
-der Anstellungsdauer einer ärztlichen Untersuchung unterzieht, wenn ein triftiger Grund diese Massnahme rechtfertigt, dies unter Vorbehalt der Bestimmungen über den Schutz der Persönlichkeit.
-4
+<sup>1</sup> Der Staat schützt die Persönlichkeit seiner Angestellten.
 
-Die Weigerung des Angestellten, sich anlässlich der Anstellung oder später
-dieser ärztlichen Untersuchung zu unterziehen, kann ein Grund für eine sofortige Auflösung der Anstellung darstellen.
-5
+<sup>2</sup> In diesem Rahmen:
 
-Art. 28a * Information bei Strafverfolgung
-Ein Angestellter, der aufgrund eines Verbrechens oder Vergehens, das in
-Zusammenhang mit der Natur seiner beruflichen Tätigkeit steht oder dem
-Ansehen des Arbeitgebers schaden könnte, strafrechtlich verfolgt wird, ist
-verpflichtet, den Staatsrat unverzüglich darüber zu informieren. Er übermittelt dem Staatsrat umgehend den rechtskräftigen, in der Sache definitiv ergangenen Entscheid.
-1
+- a) unternimmt er alle notwendigen Schritte, um Diskriminierungen zwischen den Mitarbeitern zu verhindern, insbesondere in Bezug auf Geschlecht, Rasse, Kultur, Herkunft, Religion und Lebensstil;
+- b) er trifft die erforderlichen Massnahmen zur Verhütung von Berufsunfällen und Berufskrankheiten, für den Gesundheitsschutz sowie für den Schutz der Angestellten gegen Bedrohungen oder Angriffe im Zusammenhang mit der Ausübung ihrer Funktion;
+- c) er trifft alle Massnahmen, die den Datenschutz gewährleisten;
+- d) er stellt den Angestellten einen Rechtsschutz zur Verfügung;
+- e) er bietet seinen Mitarbeitern Unterstützungs-, Hilfs- und Beratungsleistungen an.
 
-Die Strafjustizbehörden und die Staatsanwaltschaft, die sich mit einem Fall
-befassen, in dem ein Angestellter für ein Verbrechen oder ein Vergehen beschuldigt beziehungsweise angeklagt wird, das in Zusammenhang mit der
-Natur seiner beruflichen Tätigkeit steht oder dem Ansehen des Arbeitgebers
-schaden könnte, können den Staatsrat darüber informieren. Sie können dem
-Staatsrat den rechtskräftigen, in der Sache definitiv ergangenen Entscheid
-übermitteln.
-2
+<sup>3</sup> Der Angestellte, der Opfer eines widerrechtlichen Angriffs durch andere Staatsangestellte wurde, hat auf seinen Wunsch Parteistellung im Disziplinarverfahren gegen den Urheber des Angriffs.
 
-3
+###### Art. 41 Recht auf Konsultation und Information
 
-Vorbehalten bleiben gegenteilige gesetzliche Bestimmungen.
+<sup>1</sup> Der Angestellte hat das Recht, zu Entwürfen von Gesetzesbestimmungen und allgemein verbindlichen Entscheiden, die das Personal betreffen, konsultiert und darüber informiert zu werden.
 
-4 Folgen der Dienstpflichtverletzung
-Art. 29
+<sup>2</sup> Der Angestellte wird über die Direktionen, die Anstalten und die Dienststellen sowie über die Personalverbände konsultiert und informiert.
 
-Grundsatz der administrativen Verantwortlichkeit *
+###### Art. 42 Anspruch auf Besoldung und auf die jährliche Beurteilung
 
-Der Angestellte, der vorsätzlich oder fahrlässig seine Dienstpflicht verletzt,
-ist für sein Handeln haftbar. *
-1
+<sup>1</sup> Der Angestellte hat Anspruch auf eine Besoldung, die den Anforderungen seiner Funktion, seinen Leistungen und seinem Verhalten entspricht.
 
-Das Recht, administrative Massnahmen zu ergreifen, bleibt unabhängig
-von der Eröffnung eines Zivil- oder Strafverfahrens, das aufgrund derselben
-Tatsachen eingeleitet wurde, fortbestehen. *
-2
+<sup>2</sup> Der Angestellte hat ebenfalls einen Anspruch auf ein jährliches Beurteilungsgespräch.
 
-10
+<sup>3</sup> Das Gesetz und die Verordnung regeln die Anwendung dieser Grundsätze.
 
-172.2
-Art. 30
+###### Art. 43 Ferienanspruch
 
-Administrative Massnahmen *
+<sup>1</sup> Der Angestellte hat Anspruch auf jährliche bezahlte Ferien, deren Dauer vom Staatsrat auf dem Verordnungsweg festgelegt wird.
 
-Nach Anhörung des Angestellten kann die zuständige Behörde folgende
-administrativen Massnahmen einleiten: *
-1
+###### Art. 44 Persönliche Entwicklung - Berufliche Aus- und Weiterbildung
 
-a) *
-b) *
-c) *
-d) *
+<sup>1</sup> Der Staatsrat schafft die Voraussetzungen für eine nachhaltige persönliche und berufliche Entwicklung.
 
-…
-Verwarnung, sofern möglich mit Verbesserungsmassnahmen;
-…
-Kürzung der Besoldung um bis zu einem Drittel des Monatslohnes
-während höchstens eines Jahres;
-e) * Versetzung in eine andere Funktion oder an eine andere Stelle, die als
-gleichwertig oder tiefer betrachtet wird, mit einer der neuen Situation
-entsprechenden Besoldung;
-f)
-fristlose Entlassung ohne Entschädigung.
-Die administrative Massnahme wird nach der Schwere der Dienstpflichtverletzung und unter Berücksichtigung des bisherigen Verhaltens des Angestellten festgesetzt. *
-2
+<sup>2</sup> Er reglementiert die berufliche Aus- und Weiterbildung sowie die Fortbildung und fördert die persönlichen, fachlichen, sozialen und führungsrelevanten Kompetenzen.
 
-Wenn es die Umstände erfordern, können verschiedene administrative
-Massnahmen miteinander verbunden werden. *
-3
+<sup>3</sup> Er stellt die notwendigen Mittel zur Verfügung, um eine angemessene Personalentwicklung zu gewährleisten.
 
-Falls der betroffene Angestellte seine Kündigung einreicht, kann die zuständige Behörde auf eine administrative Massnahme verzichten und die
-Kündigung akzeptieren, wenn dies unter Berücksichtigung aller Umstände
-und der verschiedenen Interessen die angemessenste Lösung ist. *
-4
+###### Art. 45 Vereinsrecht
 
-Art. 31
+<sup>1</sup> Das Vereinsrecht des Angestellten ist unter Vorbehalt der öffentlich-rechtlichen Bestimmungen gewährleistet.
 
-Zuständigkeit für das Verfügen von administrativen Massnahmen *
+###### Art. 46 Erfindungen und geistiges Eigentum
 
-Die Anstellungsbehörde kann alle Arten von administrativen Massnahmen
-anordnen. *
-1
+<sup>1</sup> Der Staatsrat fördert Erfindungen und Vorschläge der Angestellten.
 
-Der Dienstchef beziehungsweise der Departementsvorsteher kann eine
-Verwarnung aussprechen. *
-2
+<sup>2</sup> Die Bestimmungen des Obligationenrechts finden ergänzend zum kantonalen öffentlichen Recht Anwendung auf Erfindungen, die Angestellte während ihrer Arbeitsverrichtung machen.
 
-Stellt sich während der Untersuchung heraus, dass eine strengere Massnahme als eine Verwarnung zu verfügen wäre, übergibt der Dienstchef das
-Dossier der Anstellungsbehörde. *
-3
+###### Art. 47 Anerkennung der Diensttreue
 
-Die Anstellungsbehörde kann dem Staatsrat gegebenenfalls vorschlagen,
-die Disziplinarkommission anzurufen. *
-4
+<sup>1</sup> Der Staat Wallis anerkennt die Treue seiner Angestellten durch materielle und/oder immaterielle Massnahmen.
 
-Art. 32 *
+<sup>2</sup> Der Staatsrat legt auf dem Verordnungsweg die Kompetenzen und Modalitäten zur Gewährung der Anerkennung der Diensttreue fest.
 
-…
+###### Art. 48 Chancengleichheit
 
-11
+<sup>1</sup> Der Staat Wallis fördert die Chancengleichheit zwischen Frauen und Männern und unterstützt in diesem Sinne angemessene materielle und immaterielle Massnahmen.
 
-172.2
-Art. 32a * Verwaltungsverfahren
-Die zuständige Behörde unterrichtet den Angestellten schriftlich über die
-gegen ihn erhobenen Vorwürfe. Der Angestellte hat namentlich das Recht,
-sich in ausreichender Weise zu äussern, alle zu seiner Entlastung dienenden Tatsachen vorzubringen und Beweismittel einzubringen.
-1
+###### Art. 49 Vereinbarkeit von Beruf und Familie
 
-2
+<sup>1</sup> Der Staat Wallis unterstützt und fördert die Vereinbarkeit von Beruf und Familie durch angemessene materielle und immaterielle Massnahmen. Er informiert die Angestellten über die angebotenen Leistungen.
 
-Der Angestellte kann sich von einem Vertreter verbeiständen lassen.
+<sup>2</sup> Die Massnahmen sind in den Gesetzen und in Anwendungs- und Ausführungsbestimmungen definiert und beinhalten insbesondere folgende Aspekte:
 
-Der Verwaltungsentscheid muss dem Angestellten begründet, in schriftlicher Form sowie unter Angabe der Rechtsmittel und der geltenden Fristen
-eröffnet werden.
-3
+- a) die flexiblen Arbeitsbedingungen, -zeiten und -formen;
+- b) der bezahlte und unbezahlte Urlaub;
+- c) die erzieherischen Aufgaben bei der Festlegung der Besoldung;
+- d) die Massnahmen zur beruflichen (Wieder-)Eingliederung;
+- e) die Kinderbetreuungseinrichtungen und die finanzielle Beteiligung an den Kosten der Kinderbetreuung;
+- f) die Unterstützung der Angestellten in Notfallsituationen ihrer Kinder;
+- g) die Bedingungen und Modalitäten betreffend die berufliche Vorsorge.
 
-Art. 33
+###### Art. 50 Wohnort
 
-Disziplinarkommission
+<sup>1</sup> Die Angestellten sind grundsätzlich frei ihren Wohnort dort zu wählen, wo es ihnen beliebt.
 
-Der Staatsrat ernennt eine Disziplinarkommission mit drei bis fünf Mitgliedern. *
-1
+<sup>2</sup> Die Anstellungsbehörde kann von einem Angestellten die Wohnsitznahme an einem bestimmten Ort oder in einer bestimmten Region fordern, wenn die Bedürfnisse der Arbeitsverrichtung dies erfordern.
 
-Die Disziplinarkommission befasst sich mit Fällen von Belästigung und
-anderen Fällen, die der Staatsrat wegen ihrer Komplexität an sie überweist. *
-2
+###### Art. 51 \* …
 
-Die Disziplinarkommission hat die Aufgabe, die ihr unterbreiteten Fälle zu
-prüfen und Vorschläge zuhanden der Anstellungsbehörde zu erarbeiten. Die
-Disziplinarkommission befragt den Angestellten und stellt sicher, dass alle
-dienlichen Untersuchungen durchgeführt werden. *
-3
+###### Art. 52 Erwerbsausfallversicherung
 
-Eine Verordnung präzisiert die Zusammensetzung, die Organisation und
-die Funktionsweise der Disziplinarkommission. *
-4
+<sup>1</sup> Für den Fall einer Arbeitsunfähigkeit kann der Staat Wallis eine Erwerbsausfallversicherung für sein Personal abschliessen.
 
-Auf Antrag der Disziplinarkommission oder unter Umständen von Amtes
-wegen überträgt der Staatsrat die Prüfung eines Falls einem oder mehreren
-unabhängigen externen Spezialisten. *
-5
+# 6 Änderung und Beendigung des Dienstverhältnisses
 
-Art. 34 *
+###### Art. 53 Beförderung
 
-…
+<sup>1</sup> Als Beförderung gilt die Ernennung eines Angestellten in eine höhere Funktion, die in einer höheren Besoldungsklasse eingestuft ist.
 
-Art. 35
+###### Art. 54 Versetzung
 
-Vorsorgliche Massnahmen
+<sup>1</sup> Im Rahmen einer internen oder externen Stellenausschreibung kann der Angestellte auf sein Begehren hin in eine andere Funktion versetzt werden.
 
-Die für die Verfügung der administrativen Massnahme zuständige Behörde
-kann jederzeit vorsorgliche Massnahmen treffen, mit voller, teilweiser oder
-ohne Besoldung. *
-1
+<sup>2</sup> Die Anstellungsbehörde kann einen Angestellten ohne Stellenausschreibung vorübergehend oder dauernd in eine andere Funktion versetzen, wenn die Aufgabenerfüllung oder der zweckmässige und wirtschaftliche Personaleinsatz es erfordert.
 
-Diese Massnahmen unterliegen einer Interessenabwägung und müssen
-dem überwiegenden öffentlichen Interesse dienen.
-2
+<sup>3</sup> Unter den gleichen Voraussetzungen kann die Anstellungsbehörde den Arbeitsort des Angestellten ändern, sofern der neue Arbeitsort für die betroffene Person vernünftigerweise zumutbar ist.
 
-12
+<sup>4</sup> Wenn die von der Anstellungsbehörde angeordnete provisorische Versetzung nicht auf ungenügende Leistung des Angestellten zurückzuführen ist, hat sie grundsätzlich keine Besoldungskürzung zur Folge.
 
-172.2
-Unter Vorbehalt der Dringlichkeit muss der Angestellte vorweg über die
-vorgesehenen Massnahmen informiert worden sein und die Gelegenheit erhalten haben, sich dazu zu äussern. *
-3
+<sup>5</sup> Wenn die von der Anstellungsbehörde angeordnete dauernde Versetzung nicht auf ungenügende Leistung zurückzuführen ist, wird die neue Besoldung in Anbetracht der gesamten Umstände und entscheidenden Kriterien festgelegt.
 
-Art. 36 *
+###### Art. 55 Beendigung des Dienstverhältnisses ohne Kündigung
 
-…
+<sup>1</sup> Die Dienstverhältnisse enden ohne Kündigung:
 
-Art. 37
+- a) \* am Ende des Monats, in dem der Angestellte das AHV-Referenzalter erreicht, das Dienstverhältnis kann höchstens bis zum 70. Altersjahr verlängert werden. Der Staatsrat legt die Ausführungsbestimmungen auf dem Verordnungsweg fest;
+- a<sup>bis</sup>) \* für das Personal der Strafanstalten und der Kantonspolizei am Ende des Monats, in dem der Angestellte 2 Jahre später das AHV-Referenzalter erreicht, das Dienstverhältnis kann höchstens bis zum 70. Altersjahr verlängert werden. Der Staatsrat legt die Ausführungsbestimmungen auf dem Verordnungsweg fest;
+- b) beim Tod des Angestellten;
+- c) drei Monate nach dem Verschwinden des Angestellten in Todesgefahr oder bei Nachrichtenlosigkeit;
+- d) bei Ablauf eines zeitlich befristeten Vertrages unter Vorbehalt einer allfälligen Verlängerung.
 
-Verjährung
+###### Art. 56 Kündigung während der Probezeit
 
-Die administrative Verantwortlichkeit des Angestellten verjährt, wenn innert
-eines Jahres nach Bekanntwerden der Dienstpflichtverletzung kein Verwaltungsverfahren eingeleitet wurde und in jedem Fall fünf Jahre nach der letzten Verletzung dieser Pflichten. *
-1
+<sup>1</sup> Während der Probezeit kann die Anstellung von beiden Seiten nur auf Ende eines Monats mit einer Voranzeige von zwei Wochen gekündigt werden.
 
-Während eines Beschwerdeverfahrens betreffend das Verwaltungsverfahren wird die Verjährung unterbrochen. *
-2
+###### Art. 57 Ordentliche Kündigung einer unbefristeten Anstellung durch den Angestellten
 
-Art. 38
+<sup>1</sup> Nach der Probezeit kann der Angestellte seine Kündigung unter Wahrung einer Frist von drei Monaten auf Ende eines Monats einreichen.
 
-Strafrechtliche Verantwortlichkeit
+<sup>2</sup> Unter Wahrung derselben Frist hat der Angestellte nach Eintritt des Mindestalters der flexiblen Rente das Recht, entsprechend der durch den Staatsrat in einer Verordnung festgelegten Modalitäten, in den Ruhestand zu treten. \*
 
-Für die strafrechtliche Verantwortlichkeit des Angestellten gelten die Bestimmungen der eidgenössischen und der kantonalen Strafgesetzgebung. *
-1
+<sup>3</sup> In gegenseitigem Einvernehmen zwischen Anstellungsbehörde und Angestelltem können die vorerwähnten Fristen verkürzt werden.
 
-Art. 39
+###### Art. 58 Ordentliche Kündigung einer unbefristeten Anstellung durch den Arbeitgeber
 
-Zivilrechtliche Verantwortlichkeit
+<sup>1</sup> Nach der Probezeit kann die zuständige Behörde eine unbefristete Anstellung unter Wahrung einer Frist von drei Monaten auf Ende eines Monats und bei Vorliegen eines Kündigungsgrundes kündigen.
 
-Die zivilrechtliche Verantwortlichkeit des Angestellten wird durch die Bestimmungen des kantonalen Gesetzes über die Verantwortlichkeit der öffentlichen Gemeinwesen und ihrer Amtsträger geregelt. *
-1
+<sup>2</sup> Ein solcher Kündigungsgrund besteht insbesondere in folgenden Fällen:
 
-5 Rechte des Angestellten
-Art. 40
+- a) wiederholte oder dauerhafte Mängel in der Leistung und/oder im Verhalten;
+- b) mangelnde Eignung oder Fähigkeit, die mit der Funktion verbundenen Aufgaben zu erfüllen;
+- c) Wegfall einer der Anstellungsbedingungen gemäss Gesetz oder Anstellungsverfügung.
 
-Schutz der Persönlichkeit, der Gesundheit und der Personendaten
+<sup>3</sup> Im Falle einer Arbeitsunfähigkeit infolge Krankheit oder Unfall während der Kündigungsfrist wird die rechtliche Kündigungsfrist um die Dauer der effektiven Anzahl Tage der Arbeitsunfähigkeit, höchstens aber um 30 Tage während des ersten Dienstjahres, um 90 Tage während des zweiten bis dritten Dienstjahres sowie um 180 Tage ab dem vierten Dienstjahr verlängert. \*
 
-1
+###### Art. 59 Kündigung einer unbefristeten Anstellung durch den Arbeitgeber bei bleibender Arbeitsunfähigkeit
 
-Der Staat schützt die Persönlichkeit seiner Angestellten.
+<sup>1</sup> Bei bleibender Arbeitsunfähigkeit infolge Krankheit oder Unfall kündigt die zuständige Behörde die Anstellung auf das Datum, welches dem Erlöschen des Gehaltsanspruchs entspricht.
 
-2
+<sup>2</sup> Vorbehalten bleibt gegebenenfalls die allfällige gänzliche oder teilweise Wiederanstellung bei gänzlicher oder teilweiser Wiedererlangung der Arbeitsfähigkeit, sofern eine dem Anforderungsprofil des Angestellten entsprechende Stelle frei ist.
 
-In diesem Rahmen:
+###### Art. 60 Versetzung in den Ruhestand
 
-a)
+<sup>1</sup> Die Anstellungsbehörde kann einen Angestellten, der die Anforderungen an seine Funktion aufgrund seiner Leistung, seines Verhaltens oder seiner Fähigkeiten nicht mehr vollständig erfüllt, vorzeitig gänzlich oder teilweise in den Ruhestand versetzen. \*
 
-unternimmt er alle notwendigen Schritte, um Diskriminierungen zwischen den Mitarbeitern zu verhindern, insbesondere in Bezug auf Geschlecht, Rasse, Kultur, Herkunft, Religion und Lebensstil;
+<sup>2</sup> Die Ausführungsbestimmungen für die vorzeitige Versetzung in den Ruhestand werden vom Staatsrat auf dem Verordnungswege festgelegt. \*
 
-13
+###### Art. 61 Aufhebung und Änderung der Funktion
 
-172.2
-b)
+<sup>1</sup> Wird eine Funktion aufgehoben oder erfolgt eine strukturelle Änderung, so dass der Angestellte sein Pflichtenheft nicht mehr erfüllen kann, wird er im Rahmen verfügbarer Stellen in eine Funktion versetzt, die seiner Ausbildung und seiner Eignung entspricht.
 
-c)
-d)
-e)
+<sup>2</sup> Wenn keine Stelle verfügbar ist, die der Ausbildung und Eignung des Angestellten entspricht, wird das Dienstverhältnis aufgehoben, unter Vorbehalt einer Versetzung in eine tieferrangige Funktion im Einverständnis mit dem Angestellten.
 
-er trifft die erforderlichen Massnahmen zur Verhütung von Berufsunfällen und Berufskrankheiten, für den Gesundheitsschutz sowie für den
-Schutz der Angestellten gegen Bedrohungen oder Angriffe im Zusammenhang mit der Ausübung ihrer Funktion;
-er trifft alle Massnahmen, die den Datenschutz gewährleisten;
-er stellt den Angestellten einen Rechtsschutz zur Verfügung;
-er bietet seinen Mitarbeitern Unterstützungs-, Hilfs- und Beratungsleistungen an.
+<sup>3</sup> Die Kündigungsfrist beträgt sechs Monate auf Ende eines Monats.
 
-Der Angestellte, der Opfer eines widerrechtlichen Angriffs durch andere
-Staatsangestellte wurde, hat auf seinen Wunsch Parteistellung im Disziplinarverfahren gegen den Urheber des Angriffs.
-3
+<sup>4</sup> Unter Vorbehalt des nachfolgenden Absatzes hat der Angestellte, dessen Dienstverhältnis aufgehoben wird, Anspruch auf eine Entschädigung, die auf der Grundlage des Alters und der Anzahl Dienstjahre berechnet wird und deren Betrag höchstens 6 Monatsgehältern entspricht. \*
 
-Art. 41
+<sup>4<sup>bis</sup></sup> Die Entschädigung wird anteilig gekürzt oder gestrichen, wenn der Angestellte während der Entschädigungsdauer eine neue Stelle findet. \*
 
-Recht auf Konsultation und Information
+<sup>5</sup> Die Entschädigung ist nicht geschuldet, wenn der Angestellte das Angebot einer Stelle, deren Entlöhnung jener der aufgehobenen Stelle entspricht, ausgeschlagen hat, oder wenn der Staat dem Angestellten eine Stelle mit vergleichbaren Bedingungen wie bisher bei einem anderen öffentlichen oder privaten Arbeitgeber verschaffte.
 
-Der Angestellte hat das Recht, zu Entwürfen von Gesetzesbestimmungen
-und allgemein verbindlichen Entscheiden, die das Personal betreffen, konsultiert und darüber informiert zu werden.
-1
+<sup>6</sup> Im Falle der Aufhebung mehrerer Stellen in derselben Organisationseinheit erstellt der Staatsrat nach Verhandlungen mit den anerkannten Personalverbänden einen Sozialplan mit angepassten finanziellen Begleitmassnahmen.
 
-Der Angestellte wird über die Direktionen, die Anstalten und die Dienststellen sowie über die Personalverbände konsultiert und informiert.
-2
+###### Art. 62 Fristlose Kündigung aus wichtigen Gründen
 
-Art. 42
+<sup>1</sup> Aus wichtigen Gründen kann die zuständige Behörde die Anstellung jederzeit auflösen.
 
-Anspruch auf Besoldung und auf die jährliche Beurteilung
+<sup>2</sup> Als wichtiger Grund gilt namentlich jeder Umstand, bei dessen Vorhandensein dem Arbeitgeber nach Treu und Glauben die Fortsetzung des Dienstverhältnisses nicht mehr zugemutet werden kann.
 
-Der Angestellte hat Anspruch auf eine Besoldung, die den Anforderungen
-seiner Funktion, seinen Leistungen und seinem Verhalten entspricht.
-1
+<sup>3</sup> Das Verfahren zur Kündigung aus wichtigen Gründen kann anstelle des Disziplinarverfahrens angewandt werden.
 
-Der Angestellte hat ebenfalls einen Anspruch auf ein jährliches Beurteilungsgespräch.
-2
+###### Art. 63 Kündigung einer befristeten Anstellung
 
-3
+<sup>1</sup> Die befristete Anstellung kann vor ihrem Ablauf im gegenseitigen Einverständnis der Parteien und aus wichtigen Gründen gekündigt werden.
 
-Das Gesetz und die Verordnung regeln die Anwendung dieser Grundsätze.
+###### Art. 64 Zuständigkeit
 
-Art. 43
+<sup>1</sup> Die Anstellungsbehörde gilt als zuständige Behörde für die Kündigung.
 
-Ferienanspruch
+###### Art. 65 \* …
 
-Der Angestellte hat Anspruch auf jährliche bezahlte Ferien, deren Dauer
-vom Staatsrat auf dem Verordnungsweg festgelegt wird.
-1
+###### Art. 66 Folgen einer rechtlich unbegründeten Kündigung
 
-Art. 44
+<sup>1</sup> Erweist sich eine Kündigung als rechtlich unbegründet, wird der Angestellte wieder in die Funktion eingegliedert, falls er selbst und die Anstellungsbehörde diese Wiedereingliederung akzeptieren.
 
-Persönliche Entwicklung - Berufliche Aus- und Weiterbildung
+<sup>2</sup> Falls eine der Parteien die Wiedereingliederung verweigert, hat der Angestellte Anspruch auf eine Entschädigung, die aufgrund des Alters und der Anzahl Dienstjahre berechnet wird, und deren Betrag höchstens einem Jahresgehalt entspricht, falls der Arbeitgeber die Wiedereingliederung verweigert, und höchstens sechs Monatsgehältern, falls der Angestellte seine Wiedereingliederung verweigert.
 
-Der Staatsrat schafft die Voraussetzungen für eine nachhaltige persönliche
-und berufliche Entwicklung.
-1
+###### Art. 67 Änderung und Auflösung einer Anstellung durch öffentlich-rechtlichen Vertrag
 
-14
+<sup>1</sup> Die Bestimmungen des vorliegenden Kapitels finden auf Dienstverhältnisse, die mittels schriftlichem öffentlich-rechtlichem Vertrag abgeschlossen wurden, analoge Anwendung, wobei präzisiert wird, dass die Haltung der Anstellungsbehörde in diesem Fall einer Willenserklärung und nicht einer Verfügung im Sinne des Gesetzes über das Verwaltungsverfahren und die Verwal-tungsrechtspflege gleichkommt.
 
-172.2
-Er reglementiert die berufliche Aus- und Weiterbildung sowie die Fortbildung und fördert die persönlichen, fachlichen, sozialen und führungsrelevanten Kompetenzen.
-2
+<sup>2</sup> Bei Streitigkeiten und wenn keine Einigung erfolgt, erlässt die zuständige Behörde eine Verfügung im Sinne des vorerwähnten Gesetzes, die gemäss den Bestimmungen des genannten Gesetzes anfechtbar ist.
 
-Er stellt die notwendigen Mittel zur Verfügung, um eine angemessene Personalentwicklung zu gewährleisten.
-3
+# 6a Rechtsmittel \*
 
-Art. 45
+###### Art. 67a \* Rechtsmittel
 
-Vereinsrecht
+<sup>1</sup> Die von einem Dienstchef erlassene Verfügung kann innert 30 Tagen seit ihrer Eröffnung beim Staatsrat angefochten werden. Innert derselben Frist kann die von einem Departementsvorsteher oder vom Staatsrat erlassene Verfügung mittels Verwaltungsgerichtsbeschwerde bei der öffentlich-rechtlichen Abteilung des Kantonsgerichts angefochten werden.
 
-Das Vereinsrecht des Angestellten ist unter Vorbehalt der öffentlich-rechtlichen Bestimmungen gewährleistet.
-1
+<sup>2</sup> Die Beschwerde hat keine aufschiebende Wirkung. Die Verfügungs- oder Beschwerdeinstanz kann der mit dem Besoldungsanspruch verbundenen aufschiebenden Wirkung im Falle einer Beschwerde gegen einen Entscheid, der das Ende des Dienstverhältnisses vorsieht, zustimmen beziehungsweise sie wiederherstellen, sofern die betroffene Person belegen kann, dass sie ein Besoldungsausfall in eine heikle finanzielle Situation bringen würde und dass sie auf keine andere ausreichende Einnahmequelle zurückgreifen kann.
 
-Art. 46
-1
+<sup>3</sup> Wird die Beschwerde abgewiesen, sind die unter aufschiebender Wirkung erhaltenen Leistungen stets zurückzuerstatten.
 
-Erfindungen und geistiges Eigentum
+<sup>4</sup> Im Übrigen sind die Bestimmungen des Gesetzes über das Verwaltungsverfahren und die Verwaltungsrechtspflege anwendbar.
 
-Der Staatsrat fördert Erfindungen und Vorschläge der Angestellten.
+# 7 Übergangs- und Schlussbestimmungen
 
-Die Bestimmungen des Obligationenrechts finden ergänzend zum kantonalen öffentlichen Recht Anwendung auf Erfindungen, die Angestellte während
-ihrer Arbeitsverrichtung machen.
-2
+###### Art. 68 Bestehende Dienstverhältnisse
 
-Art. 47
+<sup>1</sup> Vor Inkrafttreten des vorliegenden Gesetzes bereits bestehende Dienstverhältnisse werden automatisch gemäss den neuen Gesetzesbestimmungen aufrechterhalten, ausser wenn sie aufgrund des alten Gesetzes durch eine Auflösung oder Nichterneuerung aufgehoben wurden.
 
-Anerkennung der Diensttreue
+###### Art. 69 Hängige Verfahren
 
-Der Staat Wallis anerkennt die Treue seiner Angestellten durch materielle
-und/oder immaterielle Massnahmen.
-1
+<sup>1</sup> Hängige Verfahren bei Inkrafttreten des vorliegenden Gesetzes werden nach altem Recht behandelt. Auf diese Verfahren bleibt Artikel 66 in jedem Fall anwendbar.
 
-Der Staatsrat legt auf dem Verordnungsweg die Kompetenzen und Modalitäten zur Gewährung der Anerkennung der Diensttreue fest.
-2
+###### Art. 70 Ausführungsbestimmungen
 
-Art. 48
+<sup>1</sup> Der Staatsrat erlässt auf dem Verordnungs- und Reglementsweg alle nützlichen Bestimmungen zur Anwendung und Ausführung des vorliegenden Gesetzes.
 
-Chancengleichheit
+###### Art. 71 Änderungen
 
-Der Staat Wallis fördert die Chancengleichheit zwischen Frauen und Männern und unterstützt in diesem Sinne angemessene materielle und immaterielle Massnahmen.
-1
+<sup>1</sup> Das Gesetz betreffend die Besoldung der Beamten und Angestellten des Staates Wallis vom 12. November 1982 wird abgeändert.
 
-Art. 49
+<sup>2</sup> Das Gesetz über die Rechtspflege vom 11. Februar 2009 wird abgeändert.
 
-Vereinbarkeit von Beruf und Familie
+<sup>3</sup> Das Gesetz über die Kantonspolizei vom 20. Januar 1953 wird abgeändert.
 
-Der Staat Wallis unterstützt und fördert die Vereinbarkeit von Beruf und Familie durch angemessene materielle und immaterielle Massnahmen. Er informiert die Angestellten über die angebotenen Leistungen.
-1
+<sup>4</sup> Das Gesetz über die Geschäftsführung und den Finanzhaushalt des Kantons und deren Kontrolle vom 24. Juni 1980 wird abgeändert.
 
-Die Massnahmen sind in den Gesetzen und in Anwendungs- und Ausführungsbestimmungen definiert und beinhalten insbesondere folgende Aspekte:
-2
+<sup>5</sup> Die Abänderungen anderer Gesetze werden im Anhang I, welcher integrierender Bestandteil des vorliegenden Gesetzes bildet, angegeben.
 
-a)
+<sup>6</sup> Der Staatsrat wird beauftragt, die Abänderung der entsprechenden untergeordneten kantonalen Bestimmungen voranzutreiben.
 
-die flexiblen Arbeitsbedingungen, -zeiten und -formen;
-15
+###### Art. 72 Aufhebung
 
-172.2
-b)
-c)
-d)
-e)
-f)
-g)
+<sup>1</sup> Das vorliegende Gesetz hebt sämtliche widersprechenden kantonalen Bestimmungen und insbesondere das Gesetz betreffend das Dienstverhältnis der Beamten und Angestellten des Staates Wallis vom 11. Mai 1983 auf.
 
-der bezahlte und unbezahlte Urlaub;
-die erzieherischen Aufgaben bei der Festlegung der Besoldung;
-die Massnahmen zur beruflichen (Wieder-)Eingliederung;
-die Kinderbetreuungseinrichtungen und die finanzielle Beteiligung an
-den Kosten der Kinderbetreuung;
-die Unterstützung der Angestellten in Notfallsituationen ihrer Kinder;
-die Bedingungen und Modalitäten betreffend die berufliche Vorsorge.
+###### Art. 73 Referendum und Inkrafttreten
 
-Art. 50
+<sup>1</sup> Das vorliegende Gesetz unterliegt dem fakultativen Referendum.
 
-Wohnort
+<sup>2</sup> Der Staatsrat legt das Datum des Inkrafttretens des vorliegenden Gesetzes fest.
 
-Die Angestellten sind grundsätzlich frei ihren Wohnort dort zu wählen, wo
-es ihnen beliebt.
-1
+# T1 Übergangsbestimmungen der Änderung vom 09.05.2019 \*
 
-Die Anstellungsbehörde kann von einem Angestellten die Wohnsitznahme
-an einem bestimmten Ort oder in einer bestimmten Region fordern, wenn die
-Bedürfnisse der Arbeitsverrichtung dies erfordern.
-2
+###### Art. T1-1 \* Hängige Verfahren
 
-Art. 51 *
+<sup>1</sup> Zum Zeitpunkt des Inkrafttretens der Änderung des vorliegenden Gesetzes hängige Verfahren werden nach den Bestimmungen des bisherigen Rechts zu Ende geführt.
 
-…
+###### Art. T1-2 \* Zum Zeitpunkt des Inkrafttretens der Änderung bestehende Dienstverhältnisse
 
-Art. 52
+<sup>1</sup> Für das Personal, das vor Inkrafttreten der Änderung des vorliegenden Gesetzes angestellt wurde, werden die Dauer der Probezeit und die Verlängerungsbestimmungen nach altem Recht behandelt.
 
-Erwerbsausfallversicherung
+CSW BO/Abl. 48/2010, 27/2011
 
-Für den Fall einer Arbeitsunfähigkeit kann der Staat Wallis eine Erwerbsausfallversicherung für sein Personal abschliessen.
-1
+# Änderungstabelle - Nach Beschluss
 
-6 Änderung und Beendigung des Dienstverhältnisses
-Art. 53
+| Beschluss | Inkrafttreten | Element | Änderung | Quelle Publikation |
+|---|---|---|---|---|
+| 19.11.2010 | 01.07.2011 | Erlass | Erstfassung | BO/Abl. 48/2010, 27/2011 |
+| 10.11.2016 | 17.03.2017 | Art. 58 Abs. 3 | eingefügt | BO/Abl. 49/2016, 11/2017 |
+| 14.12.2018 | 01.01.2020 | Art. 51 | aufgehoben | RO/AGS 2019-105, 2019-106 |
+| 14.12.2018 | 01.01.2020 | Art. 55 Abs. 1, a) | geändert | RO/AGS 2019-105, 2019-106 |
+| 14.12.2018 | 01.01.2020 | Art. 55 Abs. 1, a<sup>bis</sup>) | eingefügt | RO/AGS 2019-105, 2019-106 |
+| 14.12.2018 | 01.01.2020 | Art. 57 Abs. 2 | geändert | RO/AGS 2019-105, 2019-106 |
+| 14.12.2018 | 01.01.2020 | Art. 60 Abs. 1 | geändert | RO/AGS 2019-105, 2019-106 |
+| 14.12.2018 | 01.01.2020 | Art. 60 Abs. 2 | geändert | RO/AGS 2019-105, 2019-106 |
+| 09.05.2019 | 01.01.2020 | Art. 18 Abs. 4<sup>bis</sup> | eingefügt | RO/AGS 2020-007, 2020-008 |
+| 09.05.2019 | 01.01.2020 | Art. 18 Abs. 6 | eingefügt | RO/AGS 2020-007, 2020-008 |
+| 09.05.2019 | 01.01.2020 | Art. 19 Abs. 1 | geändert | RO/AGS 2020-007, 2020-008 |
+| 09.05.2019 | 01.01.2020 | Art. 19 Abs. 2 | geändert | RO/AGS 2020-007, 2020-008 |
+| 09.05.2019 | 01.01.2020 | Art. 28a | eingefügt | RO/AGS 2020-007, 2020-008 |
+| 09.05.2019 | 01.01.2020 | Art. 29 | Titel geändert | RO/AGS 2020-007, 2020-008 |
+| 09.05.2019 | 01.01.2020 | Art. 29 Abs. 1 | geändert | RO/AGS 2020-007, 2020-008 |
+| 09.05.2019 | 01.01.2020 | Art. 29 Abs. 2 | geändert | RO/AGS 2020-007, 2020-008 |
+| 09.05.2019 | 01.01.2020 | Art. 30 | Titel geändert | RO/AGS 2020-007, 2020-008 |
+| 09.05.2019 | 01.01.2020 | Art. 30 Abs. 1 | geändert | RO/AGS 2020-007, 2020-008 |
+| 09.05.2019 | 01.01.2020 | Art. 30 Abs. 1, a) | aufgehoben | RO/AGS 2020-007, 2020-008 |
+| 09.05.2019 | 01.01.2020 | Art. 30 Abs. 1, b) | geändert | RO/AGS 2020-007, 2020-008 |
+| 09.05.2019 | 01.01.2020 | Art. 30 Abs. 1, c) | aufgehoben | RO/AGS 2020-007, 2020-008 |
+| 09.05.2019 | 01.01.2020 | Art. 30 Abs. 1, d) | geändert | RO/AGS 2020-007, 2020-008 |
+| 09.05.2019 | 01.01.2020 | Art. 30 Abs. 1, e) | geändert | RO/AGS 2020-007, 2020-008 |
+| 09.05.2019 | 01.01.2020 | Art. 30 Abs. 2 | geändert | RO/AGS 2020-007, 2020-008 |
+| 09.05.2019 | 01.01.2020 | Art. 30 Abs. 3 | geändert | RO/AGS 2020-007, 2020-008 |
+| 09.05.2019 | 01.01.2020 | Art. 30 Abs. 4 | geändert | RO/AGS 2020-007, 2020-008 |
+| 09.05.2019 | 01.01.2020 | Art. 31 | Titel geändert | RO/AGS 2020-007, 2020-008 |
+| 09.05.2019 | 01.01.2020 | Art. 31 Abs. 1 | geändert | RO/AGS 2020-007, 2020-008 |
+| 09.05.2019 | 01.01.2020 | Art. 31 Abs. 2 | geändert | RO/AGS 2020-007, 2020-008 |
+| 09.05.2019 | 01.01.2020 | Art. 31 Abs. 3 | geändert | RO/AGS 2020-007, 2020-008 |
+| 09.05.2019 | 01.01.2020 | Art. 31 Abs. 4 | eingefügt | RO/AGS 2020-007, 2020-008 |
+| 09.05.2019 | 01.01.2020 | Art. 32 | aufgehoben | RO/AGS 2020-007, 2020-008 |
+| 09.05.2019 | 01.01.2020 | Art. 32a | eingefügt | RO/AGS 2020-007, 2020-008 |
+| 09.05.2019 | 01.01.2020 | Art. 33 Abs. 1 | geändert | RO/AGS 2020-007, 2020-008 |
+| 09.05.2019 | 01.01.2020 | Art. 33 Abs. 2 | geändert | RO/AGS 2020-007, 2020-008 |
+| 09.05.2019 | 01.01.2020 | Art. 33 Abs. 3 | geändert | RO/AGS 2020-007, 2020-008 |
+| 09.05.2019 | 01.01.2020 | Art. 33 Abs. 4 | geändert | RO/AGS 2020-007, 2020-008 |
+| 09.05.2019 | 01.01.2020 | Art. 33 Abs. 5 | eingefügt | RO/AGS 2020-007, 2020-008 |
+| 09.05.2019 | 01.01.2020 | Art. 34 | aufgehoben | RO/AGS 2020-007, 2020-008 |
+| 09.05.2019 | 01.01.2020 | Art. 35 Abs. 1 | geändert | RO/AGS 2020-007, 2020-008 |
+| 09.05.2019 | 01.01.2020 | Art. 35 Abs. 3 | geändert | RO/AGS 2020-007, 2020-008 |
+| 09.05.2019 | 01.01.2020 | Art. 36 | aufgehoben | RO/AGS 2020-007, 2020-008 |
+| 09.05.2019 | 01.01.2020 | Art. 37 Abs. 1 | geändert | RO/AGS 2020-007, 2020-008 |
+| 09.05.2019 | 01.01.2020 | Art. 37 Abs. 2 | geändert | RO/AGS 2020-007, 2020-008 |
+| 09.05.2019 | 01.01.2020 | Art. 38 Abs. 1 | geändert | RO/AGS 2020-007, 2020-008 |
+| 09.05.2019 | 01.01.2020 | Art. 39 Abs. 1 | geändert | RO/AGS 2020-007, 2020-008 |
+| 09.05.2019 | 01.01.2020 | Art. 65 | aufgehoben | RO/AGS 2020-007, 2020-008 |
+| 09.05.2019 | 01.01.2020 | Titel 6a | eingefügt | RO/AGS 2020-007, 2020-008 |
+| 09.05.2019 | 01.01.2020 | Art. 67a | eingefügt | RO/AGS 2020-007, 2020-008 |
+| 09.05.2019 | 01.01.2020 | Titel T1 | eingefügt | RO/AGS 2020-007, 2020-008 |
+| 09.05.2019 | 01.01.2020 | Art. T1-1 | eingefügt | RO/AGS 2020-007, 2020-008 |
+| 09.05.2019 | 01.01.2020 | Art. T1-2 | eingefügt | RO/AGS 2020-007, 2020-008 |
+| 19.12.2025 | 01.05.2026 | Art. 55 Abs. 1, a) | geändert | RO/AGS 2026-058 |
+| 19.12.2025 | 01.05.2026 | Art. 55 Abs. 1, a<sup>bis</sup>) | geändert | RO/AGS 2026-058 |
+| 19.12.2025 | 01.05.2026 | Art. 61 Abs. 4 | geändert | RO/AGS 2026-058 |
+| 19.12.2025 | 01.05.2026 | Art. 61 Abs. 4<sup>bis</sup> | eingefügt | RO/AGS 2026-058 |
 
-Beförderung
+# Änderungstabelle - Nach Artikel
 
-Als Beförderung gilt die Ernennung eines Angestellten in eine höhere
-Funktion, die in einer höheren Besoldungsklasse eingestuft ist.
-1
-
-Art. 54
-
-Versetzung
-
-Im Rahmen einer internen oder externen Stellenausschreibung kann der
-Angestellte auf sein Begehren hin in eine andere Funktion versetzt werden.
-1
-
-Die Anstellungsbehörde kann einen Angestellten ohne Stellenausschreibung vorübergehend oder dauernd in eine andere Funktion versetzen, wenn
-die Aufgabenerfüllung oder der zweckmässige und wirtschaftliche Personaleinsatz es erfordert.
-2
-
-16
-
-172.2
-Unter den gleichen Voraussetzungen kann die Anstellungsbehörde den
-Arbeitsort des Angestellten ändern, sofern der neue Arbeitsort für die betroffene Person vernünftigerweise zumutbar ist.
-3
-
-Wenn die von der Anstellungsbehörde angeordnete provisorische Versetzung nicht auf ungenügende Leistung des Angestellten zurückzuführen ist,
-hat sie grundsätzlich keine Besoldungskürzung zur Folge.
-4
-
-Wenn die von der Anstellungsbehörde angeordnete dauernde Versetzung
-nicht auf ungenügende Leistung zurückzuführen ist, wird die neue Besoldung in Anbetracht der gesamten Umstände und entscheidenden Kriterien
-festgelegt.
-5
-
-Art. 55
-1
-
-Beendigung des Dienstverhältnisses ohne Kündigung
-
-Die Dienstverhältnisse enden ohne Kündigung:
-
-a) * am Ende des laufenden Monats, in dem der Angestellte das gesetzliche AHV-Alter erreicht, das Arbeitsverhältnis kann höchstens bis zum
-70. Altersjahr verlängert werden, der Staatsrat legt die Ausführungsbestimmungen auf dem Verordnungswege fest;
-bis
-a ) * für das Personal der Strafanstalten und der Kantonspolizei am Ende
-des laufenden Monats, in dem der Angestellte zwei Jahre später das
-gesetzliche AHV-Alter erreicht, das Arbeitsverhältnis kann höchstens
-bis zum 70. Altersjahr verlängert werden, der Staatsrat legt die Ausführungsbestimmungen auf dem Verordnungswege fest;
-b)
-beim Tod des Angestellten;
-c)
-drei Monate nach dem Verschwinden des Angestellten in Todesgefahr
-oder bei Nachrichtenlosigkeit;
-d)
-bei Ablauf eines zeitlich befristeten Vertrages unter Vorbehalt einer allfälligen Verlängerung.
-Art. 56
-
-Kündigung während der Probezeit
-
-Während der Probezeit kann die Anstellung von beiden Seiten nur auf Ende eines Monats mit einer Voranzeige von zwei Wochen gekündigt werden.
-1
-
-Art. 57
-
-Ordentliche Kündigung einer unbefristeten Anstellung durch den
-Angestellten
-
-Nach der Probezeit kann der Angestellte seine Kündigung unter Wahrung
-einer Frist von drei Monaten auf Ende eines Monats einreichen.
-1
-
-17
-
-172.2
-Unter Wahrung derselben Frist hat der Angestellte nach Eintritt des Mindestalters der flexiblen Rente das Recht, entsprechend der durch den
-Staatsrat in einer Verordnung festgelegten Modalitäten, in den Ruhestand zu
-treten. *
-2
-
-In gegenseitigem Einvernehmen zwischen Anstellungsbehörde und Angestelltem können die vorerwähnten Fristen verkürzt werden.
-3
-
-Art. 58
-
-Ordentliche Kündigung einer unbefristeten Anstellung durch den
-Arbeitgeber
-
-Nach der Probezeit kann die zuständige Behörde eine unbefristete Anstellung unter Wahrung einer Frist von drei Monaten auf Ende eines Monats und
-bei Vorliegen eines Kündigungsgrundes kündigen.
-1
-
-2
-
-Ein solcher Kündigungsgrund besteht insbesondere in folgenden Fällen:
-
-a)
-b)
-c)
-
-wiederholte oder dauerhafte Mängel in der Leistung und/oder im Verhalten;
-mangelnde Eignung oder Fähigkeit, die mit der Funktion verbundenen
-Aufgaben zu erfüllen;
-Wegfall einer der Anstellungsbedingungen gemäss Gesetz oder Anstellungsverfügung.
-
-Im Falle einer Arbeitsunfähigkeit infolge Krankheit oder Unfall während der
-Kündigungsfrist wird die rechtliche Kündigungsfrist um die Dauer der effektiven Anzahl Tage der Arbeitsunfähigkeit, höchstens aber um 30 Tage während des ersten Dienstjahres, um 90 Tage während des zweiten bis dritten
-Dienstjahres sowie um 180 Tage ab dem vierten Dienstjahr verlängert. *
-3
-
-Art. 59
-
-Kündigung einer unbefristeten Anstellung durch den Arbeitgeber bei bleibender Arbeitsunfähigkeit
-
-Bei bleibender Arbeitsunfähigkeit infolge Krankheit oder Unfall kündigt die
-zuständige Behörde die Anstellung auf das Datum, welches dem Erlöschen
-des Gehaltsanspruchs entspricht.
-1
-
-Vorbehalten bleibt gegebenenfalls die allfällige gänzliche oder teilweise
-Wiederanstellung bei gänzlicher oder teilweiser Wiedererlangung der
-Arbeitsfähigkeit, sofern eine dem Anforderungsprofil des Angestellten entsprechende Stelle frei ist.
-2
-
-18
-
-172.2
-Art. 60
-
-Versetzung in den Ruhestand
-
-Die Anstellungsbehörde kann einen Angestellten, der die Anforderungen
-an seine Funktion aufgrund seiner Leistung, seines Verhaltens oder seiner
-Fähigkeiten nicht mehr vollständig erfüllt, vorzeitig gänzlich oder teilweise in
-den Ruhestand versetzen. *
-1
-
-Die Ausführungsbestimmungen für die vorzeitige Versetzung in den Ruhestand werden vom Staatsrat auf dem Verordnungswege festgelegt. *
-2
-
-Art. 61
-
-Aufhebung und Änderung der Funktion
-
-Wird eine Funktion aufgehoben oder erfolgt eine strukturelle Änderung, so
-dass der Angestellte sein Pflichtenheft nicht mehr erfüllen kann, wird er im
-Rahmen verfügbarer Stellen in eine Funktion versetzt, die seiner Ausbildung
-und seiner Eignung entspricht.
-1
-
-Wenn keine Stelle verfügbar ist, die der Ausbildung und Eignung des
-Angestellten entspricht, wird das Dienstverhältnis aufgehoben, unter Vorbehalt einer Versetzung in eine tieferrangige Funktion im Einverständnis mit
-dem Angestellten.
-2
-
-3
-
-Die Kündigungsfrist beträgt sechs Monate auf Ende eines Monats.
-
-Unter Vorbehalt des nachfolgenden Absatzes hat der Angestellte, dessen
-Dienstverhältnis aufgehoben wird, Anspruch auf eine Entschädigung, die
-aufgrund des Alters und der Anzahl Dienstjahre berechnet wird und deren
-Betrag höchstens einem Jahresgehalt entspricht.
-4
-
-Die Entschädigung ist nicht geschuldet, wenn der Angestellte das Angebot
-einer Stelle, deren Entlöhnung jener der aufgehobenen Stelle entspricht,
-ausgeschlagen hat, oder wenn der Staat dem Angestellten eine Stelle mit
-vergleichbaren Bedingungen wie bisher bei einem anderen öffentlichen oder
-privaten Arbeitgeber verschaffte.
-5
-
-Im Falle der Aufhebung mehrerer Stellen in derselben Organisationseinheit
-erstellt der Staatsrat nach Verhandlungen mit den anerkannten Personalverbänden einen Sozialplan mit angepassten finanziellen Begleitmassnahmen.
-6
-
-Art. 62
-
-Fristlose Kündigung aus wichtigen Gründen
-
-Aus wichtigen Gründen kann die zuständige Behörde die Anstellung jederzeit auflösen.
-1
-
-Als wichtiger Grund gilt namentlich jeder Umstand, bei dessen Vorhandensein dem Arbeitgeber nach Treu und Glauben die Fortsetzung des Dienstverhältnisses nicht mehr zugemutet werden kann.
-2
-
-19
-
-172.2
-Das Verfahren zur Kündigung aus wichtigen Gründen kann anstelle des
-Disziplinarverfahrens angewandt werden.
-3
-
-Art. 63
-
-Kündigung einer befristeten Anstellung
-
-Die befristete Anstellung kann vor ihrem Ablauf im gegenseitigen Einverständnis der Parteien und aus wichtigen Gründen gekündigt werden.
-1
-
-Art. 64
-1
-
-Zuständigkeit
-
-Die Anstellungsbehörde gilt als zuständige Behörde für die Kündigung.
-
-Art. 65 *
-
-…
-
-Art. 66
-
-Folgen einer rechtlich unbegründeten Kündigung
-
-Erweist sich eine Kündigung als rechtlich unbegründet, wird der Angestellte
-wieder in die Funktion eingegliedert, falls er selbst und die Anstellungsbehörde diese Wiedereingliederung akzeptieren.
-1
-
-Falls eine der Parteien die Wiedereingliederung verweigert, hat der Angestellte Anspruch auf eine Entschädigung, die aufgrund des Alters und der
-Anzahl Dienstjahre berechnet wird, und deren Betrag höchstens einem
-Jahresgehalt entspricht, falls der Arbeitgeber die Wiedereingliederung verweigert, und höchstens sechs Monatsgehältern, falls der Angestellte seine
-Wiedereingliederung verweigert.
-2
-
-Art. 67
-
-Änderung und Auflösung einer Anstellung durch öffentlich-rechtlichen Vertrag
-
-Die Bestimmungen des vorliegenden Kapitels finden auf Dienstverhältnisse, die mittels schriftlichem öffentlich-rechtlichem Vertrag abgeschlossen
-wurden, analoge Anwendung, wobei präzisiert wird, dass die Haltung der
-Anstellungsbehörde in diesem Fall einer Willenserklärung und nicht einer
-Verfügung im Sinne des Gesetzes über das Verwaltungsverfahren und die
-Verwal-tungsrechtspflege gleichkommt.
-1
-
-Bei Streitigkeiten und wenn keine Einigung erfolgt, erlässt die zuständige
-Behörde eine Verfügung im Sinne des vorerwähnten Gesetzes, die gemäss
-den Bestimmungen des genannten Gesetzes anfechtbar ist.
-2
-
-20
-
-172.2
-6a Rechtsmittel *
-Art. 67a * Rechtsmittel
-Die von einem Dienstchef erlassene Verfügung kann innert 30 Tagen seit
-ihrer Eröffnung beim Staatsrat angefochten werden. Innert derselben Frist
-kann die von einem Departementsvorsteher oder vom Staatsrat erlassene
-Verfügung mittels Verwaltungsgerichtsbeschwerde bei der öffentlich-rechtlichen Abteilung des Kantonsgerichts angefochten werden.
-1
-
-Die Beschwerde hat keine aufschiebende Wirkung. Die Verfügungs- oder
-Beschwerdeinstanz kann der mit dem Besoldungsanspruch verbundenen
-aufschiebenden Wirkung im Falle einer Beschwerde gegen einen Entscheid,
-der das Ende des Dienstverhältnisses vorsieht, zustimmen beziehungsweise
-sie wiederherstellen, sofern die betroffene Person belegen kann, dass sie
-ein Besoldungsausfall in eine heikle finanzielle Situation bringen würde und
-dass sie auf keine andere ausreichende Einnahmequelle zurückgreifen
-kann.
-2
-
-Wird die Beschwerde abgewiesen, sind die unter aufschiebender Wirkung
-erhaltenen Leistungen stets zurückzuerstatten.
-3
-
-Im Übrigen sind die Bestimmungen des Gesetzes über das Verwaltungsverfahren und die Verwaltungsrechtspflege anwendbar.
-4
-
-7 Übergangs- und Schlussbestimmungen
-Art. 68
-
-Bestehende Dienstverhältnisse
-
-Vor Inkrafttreten des vorliegenden Gesetzes bereits bestehende Dienstverhältnisse werden automatisch gemäss den neuen Gesetzesbestimmungen
-aufrechterhalten, ausser wenn sie aufgrund des alten Gesetzes durch eine
-Auflösung oder Nichterneuerung aufgehoben wurden.
-1
-
-Art. 69
-
-Hängige Verfahren
-
-Hängige Verfahren bei Inkrafttreten des vorliegenden Gesetzes werden
-nach altem Recht behandelt. Auf diese Verfahren bleibt Artikel 66 in jedem
-Fall anwendbar.
-1
-
-21
-
-172.2
-Art. 70
-
-Ausführungsbestimmungen
-
-Der Staatsrat erlässt auf dem Verordnungs- und Reglementsweg alle nützlichen Bestimmungen zur Anwendung und Ausführung des vorliegenden Gesetzes.
-1
-
-Art. 71
-
-Änderungen
-
-Das Gesetz betreffend die Besoldung der Beamten und Angestellten des
-Staates Wallis vom 12. November 1982 wird abgeändert.
-1
-
-2
-
-Das Gesetz über die Rechtspflege vom 11. Februar 2009 wird abgeändert.
-
-3
-
-Das Gesetz über die Kantonspolizei vom 20. Januar 1953 wird abgeändert.
-
-Das Gesetz über die Geschäftsführung und den Finanzhaushalt des
-Kantons und deren Kontrolle vom 24. Juni 1980 wird abgeändert.
-4
-
-Die Abänderungen anderer Gesetze werden im Anhang I, welcher integrierender Bestandteil des vorliegenden Gesetzes bildet, angegeben.
-5
-
-Der Staatsrat wird beauftragt, die Abänderung der entsprechenden untergeordneten kantonalen Bestimmungen voranzutreiben.
-6
-
-Art. 72
-
-Aufhebung
-
-Das vorliegende Gesetz hebt sämtliche widersprechenden kantonalen Bestimmungen und insbesondere das Gesetz betreffend das Dienstverhältnis
-der Beamten und Angestellten des Staates Wallis vom 11. Mai 1983 auf.
-1
-
-Art. 73
-1
-
-Referendum und Inkrafttreten
-
-Das vorliegende Gesetz unterliegt dem fakultativen Referendum.
-
-Der Staatsrat legt das Datum des Inkrafttretens des vorliegenden Gesetzes
-fest.
-2
-
-T1 Übergangsbestimmungen der Änderung vom 09.05.2019 *
-Art. T1-1 * Hängige Verfahren
-Zum Zeitpunkt des Inkrafttretens der Änderung des vorliegenden Gesetzes
-hängige Verfahren werden nach den Bestimmungen des bisherigen Rechts
-zu Ende geführt.
-1
-
-22
-
-172.2
-Art. T1-2 * Zum Zeitpunkt des Inkrafttretens der Änderung bestehende
-Dienstverhältnisse
-Für das Personal, das vor Inkrafttreten der Änderung des vorliegenden Gesetzes angestellt wurde, werden die Dauer der Probezeit und die Verlängerungsbestimmungen nach altem Recht behandelt.
-1
-
-23
-
-172.2
-
-Änderungstabelle - Nach Beschluss
-Beschluss
-19.11.2010
-10.11.2016
-14.12.2018
-14.12.2018
-14.12.2018
-14.12.2018
-14.12.2018
-14.12.2018
-09.05.2019
-09.05.2019
-09.05.2019
-09.05.2019
-09.05.2019
-09.05.2019
-09.05.2019
-09.05.2019
-09.05.2019
-09.05.2019
-09.05.2019
-09.05.2019
-09.05.2019
-09.05.2019
-09.05.2019
-09.05.2019
-09.05.2019
-09.05.2019
-09.05.2019
-09.05.2019
-09.05.2019
-09.05.2019
-09.05.2019
-09.05.2019
-09.05.2019
-09.05.2019
-09.05.2019
-09.05.2019
-09.05.2019
-09.05.2019
-09.05.2019
-09.05.2019
-09.05.2019
-09.05.2019
-09.05.2019
-09.05.2019
-09.05.2019
-09.05.2019
-09.05.2019
-09.05.2019
-09.05.2019
-09.05.2019
-09.05.2019
-
-24
-
-Inkrafttreten
-01.07.2011
-17.03.2017
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-
-Element
-Erlass
-Art. 58 Abs. 3
-Art. 51
-Art. 55 Abs. 1, a)
-Art. 55 Abs. 1, abis)
-Art. 57 Abs. 2
-Art. 60 Abs. 1
-Art. 60 Abs. 2
-Art. 18 Abs. 4bis
-Art. 18 Abs. 6
-Art. 19 Abs. 1
-Art. 19 Abs. 2
-Art. 28a
-Art. 29
-Art. 29 Abs. 1
-Art. 29 Abs. 2
-Art. 30
-Art. 30 Abs. 1
-Art. 30 Abs. 1, a)
-Art. 30 Abs. 1, b)
-Art. 30 Abs. 1, c)
-Art. 30 Abs. 1, d)
-Art. 30 Abs. 1, e)
-Art. 30 Abs. 2
-Art. 30 Abs. 3
-Art. 30 Abs. 4
-Art. 31
-Art. 31 Abs. 1
-Art. 31 Abs. 2
-Art. 31 Abs. 3
-Art. 31 Abs. 4
-Art. 32
-Art. 32a
-Art. 33 Abs. 1
-Art. 33 Abs. 2
-Art. 33 Abs. 3
-Art. 33 Abs. 4
-Art. 33 Abs. 5
-Art. 34
-Art. 35 Abs. 1
-Art. 35 Abs. 3
-Art. 36
-Art. 37 Abs. 1
-Art. 37 Abs. 2
-Art. 38 Abs. 1
-Art. 39 Abs. 1
-Art. 65
-Titel 6a
-Art. 67a
-Titel T1
-Art. T1-1
-
-Änderung
-Erstfassung
-eingefügt
-aufgehoben
-geändert
-eingefügt
-geändert
-geändert
-geändert
-eingefügt
-eingefügt
-geändert
-geändert
-eingefügt
-Titel geändert
-geändert
-geändert
-Titel geändert
-geändert
-aufgehoben
-geändert
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-geändert
-Titel geändert
-geändert
-geändert
-geändert
-eingefügt
-aufgehoben
-eingefügt
-geändert
-geändert
-geändert
-geändert
-eingefügt
-aufgehoben
-geändert
-geändert
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-
-Quelle Publikation
-BO/Abl. 48/2010, 27/2011
-BO/Abl. 49/2016, 11/2017
-RO/AGS 2019-105, 2019-106
-RO/AGS 2019-105, 2019-106
-RO/AGS 2019-105, 2019-106
-RO/AGS 2019-105, 2019-106
-RO/AGS 2019-105, 2019-106
-RO/AGS 2019-105, 2019-106
-RO/AGS 2020-007, 2020-008
-RO/AGS 2020-007, 2020-008
-RO/AGS 2020-007, 2020-008
-RO/AGS 2020-007, 2020-008
-RO/AGS 2020-007, 2020-008
-RO/AGS 2020-007, 2020-008
-RO/AGS 2020-007, 2020-008
-RO/AGS 2020-007, 2020-008
-RO/AGS 2020-007, 2020-008
-RO/AGS 2020-007, 2020-008
-RO/AGS 2020-007, 2020-008
-RO/AGS 2020-007, 2020-008
-RO/AGS 2020-007, 2020-008
-RO/AGS 2020-007, 2020-008
-RO/AGS 2020-007, 2020-008
-RO/AGS 2020-007, 2020-008
-RO/AGS 2020-007, 2020-008
-RO/AGS 2020-007, 2020-008
-RO/AGS 2020-007, 2020-008
-RO/AGS 2020-007, 2020-008
-RO/AGS 2020-007, 2020-008
-RO/AGS 2020-007, 2020-008
-RO/AGS 2020-007, 2020-008
-RO/AGS 2020-007, 2020-008
-RO/AGS 2020-007, 2020-008
-RO/AGS 2020-007, 2020-008
-RO/AGS 2020-007, 2020-008
-RO/AGS 2020-007, 2020-008
-RO/AGS 2020-007, 2020-008
-RO/AGS 2020-007, 2020-008
-RO/AGS 2020-007, 2020-008
-RO/AGS 2020-007, 2020-008
-RO/AGS 2020-007, 2020-008
-RO/AGS 2020-007, 2020-008
-RO/AGS 2020-007, 2020-008
-RO/AGS 2020-007, 2020-008
-RO/AGS 2020-007, 2020-008
-RO/AGS 2020-007, 2020-008
-RO/AGS 2020-007, 2020-008
-RO/AGS 2020-007, 2020-008
-RO/AGS 2020-007, 2020-008
-RO/AGS 2020-007, 2020-008
-RO/AGS 2020-007, 2020-008
-
-172.2
-Beschluss
-09.05.2019
-
-Inkrafttreten
-01.01.2020
-
-Element
-Art. T1-2
-
-Änderung
-eingefügt
-
-Quelle Publikation
-RO/AGS 2020-007, 2020-008
-
-25
-
-172.2
-
-Änderungstabelle - Nach Artikel
-Element
-Erlass
-Art. 18 Abs. 4bis
-Art. 18 Abs. 6
-Art. 19 Abs. 1
-Art. 19 Abs. 2
-Art. 28a
-Art. 29
-Art. 29 Abs. 1
-Art. 29 Abs. 2
-Art. 30
-Art. 30 Abs. 1
-Art. 30 Abs. 1, a)
-Art. 30 Abs. 1, b)
-Art. 30 Abs. 1, c)
-Art. 30 Abs. 1, d)
-Art. 30 Abs. 1, e)
-Art. 30 Abs. 2
-Art. 30 Abs. 3
-Art. 30 Abs. 4
-Art. 31
-Art. 31 Abs. 1
-Art. 31 Abs. 2
-Art. 31 Abs. 3
-Art. 31 Abs. 4
-Art. 32
-Art. 32a
-Art. 33 Abs. 1
-Art. 33 Abs. 2
-Art. 33 Abs. 3
-Art. 33 Abs. 4
-Art. 33 Abs. 5
-Art. 34
-Art. 35 Abs. 1
-Art. 35 Abs. 3
-Art. 36
-Art. 37 Abs. 1
-Art. 37 Abs. 2
-Art. 38 Abs. 1
-Art. 39 Abs. 1
-Art. 51
-Art. 55 Abs. 1, a)
-Art. 55 Abs. 1, abis)
-Art. 57 Abs. 2
-Art. 58 Abs. 3
-Art. 60 Abs. 1
-Art. 60 Abs. 2
-Art. 65
-Titel 6a
-Art. 67a
-Titel T1
-Art. T1-1
-
-26
-
-Beschluss
-19.11.2010
-09.05.2019
-09.05.2019
-09.05.2019
-09.05.2019
-09.05.2019
-09.05.2019
-09.05.2019
-09.05.2019
-09.05.2019
-09.05.2019
-09.05.2019
-09.05.2019
-09.05.2019
-09.05.2019
-09.05.2019
-09.05.2019
-09.05.2019
-09.05.2019
-09.05.2019
-09.05.2019
-09.05.2019
-09.05.2019
-09.05.2019
-09.05.2019
-09.05.2019
-09.05.2019
-09.05.2019
-09.05.2019
-09.05.2019
-09.05.2019
-09.05.2019
-09.05.2019
-09.05.2019
-09.05.2019
-09.05.2019
-09.05.2019
-09.05.2019
-09.05.2019
-14.12.2018
-14.12.2018
-14.12.2018
-14.12.2018
-10.11.2016
-14.12.2018
-14.12.2018
-09.05.2019
-09.05.2019
-09.05.2019
-09.05.2019
-09.05.2019
-
-Inkrafttreten
-01.07.2011
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-17.03.2017
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-01.01.2020
-
-Änderung
-Erstfassung
-eingefügt
-eingefügt
-geändert
-geändert
-eingefügt
-Titel geändert
-geändert
-geändert
-Titel geändert
-geändert
-aufgehoben
-geändert
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-geändert
-Titel geändert
-geändert
-geändert
-geändert
-eingefügt
-aufgehoben
-eingefügt
-geändert
-geändert
-geändert
-geändert
-eingefügt
-aufgehoben
-geändert
-geändert
-aufgehoben
-geändert
-geändert
-geändert
-geändert
-aufgehoben
-geändert
-eingefügt
-geändert
-eingefügt
-geändert
-geändert
-aufgehoben
-eingefügt
-eingefügt
-eingefügt
-eingefügt
-
-Quelle Publikation
-BO/Abl. 48/2010, 27/2011
-RO/AGS 2020-007, 2020-008
-RO/AGS 2020-007, 2020-008
-RO/AGS 2020-007, 2020-008
-RO/AGS 2020-007, 2020-008
-RO/AGS 2020-007, 2020-008
-RO/AGS 2020-007, 2020-008
-RO/AGS 2020-007, 2020-008
-RO/AGS 2020-007, 2020-008
-RO/AGS 2020-007, 2020-008
-RO/AGS 2020-007, 2020-008
-RO/AGS 2020-007, 2020-008
-RO/AGS 2020-007, 2020-008
-RO/AGS 2020-007, 2020-008
-RO/AGS 2020-007, 2020-008
-RO/AGS 2020-007, 2020-008
-RO/AGS 2020-007, 2020-008
-RO/AGS 2020-007, 2020-008
-RO/AGS 2020-007, 2020-008
-RO/AGS 2020-007, 2020-008
-RO/AGS 2020-007, 2020-008
-RO/AGS 2020-007, 2020-008
-RO/AGS 2020-007, 2020-008
-RO/AGS 2020-007, 2020-008
-RO/AGS 2020-007, 2020-008
-RO/AGS 2020-007, 2020-008
-RO/AGS 2020-007, 2020-008
-RO/AGS 2020-007, 2020-008
-RO/AGS 2020-007, 2020-008
-RO/AGS 2020-007, 2020-008
-RO/AGS 2020-007, 2020-008
-RO/AGS 2020-007, 2020-008
-RO/AGS 2020-007, 2020-008
-RO/AGS 2020-007, 2020-008
-RO/AGS 2020-007, 2020-008
-RO/AGS 2020-007, 2020-008
-RO/AGS 2020-007, 2020-008
-RO/AGS 2020-007, 2020-008
-RO/AGS 2020-007, 2020-008
-RO/AGS 2019-105, 2019-106
-RO/AGS 2019-105, 2019-106
-RO/AGS 2019-105, 2019-106
-RO/AGS 2019-105, 2019-106
-BO/Abl. 49/2016, 11/2017
-RO/AGS 2019-105, 2019-106
-RO/AGS 2019-105, 2019-106
-RO/AGS 2020-007, 2020-008
-RO/AGS 2020-007, 2020-008
-RO/AGS 2020-007, 2020-008
-RO/AGS 2020-007, 2020-008
-RO/AGS 2020-007, 2020-008
-
-172.2
-Element
-Art. T1-2
-
-Beschluss
-09.05.2019
-
-Inkrafttreten
-01.01.2020
-
-Änderung
-eingefügt
-
-Quelle Publikation
-RO/AGS 2020-007, 2020-008
-
-27
+| Element | Beschluss | Inkrafttreten | Änderung | Quelle Publikation |
+|---|---|---|---|---|
+| Erlass | 19.11.2010 | 01.07.2011 | Erstfassung | BO/Abl. 48/2010, 27/2011 |
+| Art. 18 Abs. 4<sup>bis</sup> | 09.05.2019 | 01.01.2020 | eingefügt | RO/AGS 2020-007, 2020-008 |
+| Art. 18 Abs. 6 | 09.05.2019 | 01.01.2020 | eingefügt | RO/AGS 2020-007, 2020-008 |
+| Art. 19 Abs. 1 | 09.05.2019 | 01.01.2020 | geändert | RO/AGS 2020-007, 2020-008 |
+| Art. 19 Abs. 2 | 09.05.2019 | 01.01.2020 | geändert | RO/AGS 2020-007, 2020-008 |
+| Art. 28a | 09.05.2019 | 01.01.2020 | eingefügt | RO/AGS 2020-007, 2020-008 |
+| Art. 29 | 09.05.2019 | 01.01.2020 | Titel geändert | RO/AGS 2020-007, 2020-008 |
+| Art. 29 Abs. 1 | 09.05.2019 | 01.01.2020 | geändert | RO/AGS 2020-007, 2020-008 |
+| Art. 29 Abs. 2 | 09.05.2019 | 01.01.2020 | geändert | RO/AGS 2020-007, 2020-008 |
+| Art. 30 | 09.05.2019 | 01.01.2020 | Titel geändert | RO/AGS 2020-007, 2020-008 |
+| Art. 30 Abs. 1 | 09.05.2019 | 01.01.2020 | geändert | RO/AGS 2020-007, 2020-008 |
+| Art. 30 Abs. 1, a) | 09.05.2019 | 01.01.2020 | aufgehoben | RO/AGS 2020-007, 2020-008 |
+| Art. 30 Abs. 1, b) | 09.05.2019 | 01.01.2020 | geändert | RO/AGS 2020-007, 2020-008 |
+| Art. 30 Abs. 1, c) | 09.05.2019 | 01.01.2020 | aufgehoben | RO/AGS 2020-007, 2020-008 |
+| Art. 30 Abs. 1, d) | 09.05.2019 | 01.01.2020 | geändert | RO/AGS 2020-007, 2020-008 |
+| Art. 30 Abs. 1, e) | 09.05.2019 | 01.01.2020 | geändert | RO/AGS 2020-007, 2020-008 |
+| Art. 30 Abs. 2 | 09.05.2019 | 01.01.2020 | geändert | RO/AGS 2020-007, 2020-008 |
+| Art. 30 Abs. 3 | 09.05.2019 | 01.01.2020 | geändert | RO/AGS 2020-007, 2020-008 |
+| Art. 30 Abs. 4 | 09.05.2019 | 01.01.2020 | geändert | RO/AGS 2020-007, 2020-008 |
+| Art. 31 | 09.05.2019 | 01.01.2020 | Titel geändert | RO/AGS 2020-007, 2020-008 |
+| Art. 31 Abs. 1 | 09.05.2019 | 01.01.2020 | geändert | RO/AGS 2020-007, 2020-008 |
+| Art. 31 Abs. 2 | 09.05.2019 | 01.01.2020 | geändert | RO/AGS 2020-007, 2020-008 |
+| Art. 31 Abs. 3 | 09.05.2019 | 01.01.2020 | geändert | RO/AGS 2020-007, 2020-008 |
+| Art. 31 Abs. 4 | 09.05.2019 | 01.01.2020 | eingefügt | RO/AGS 2020-007, 2020-008 |
+| Art. 32 | 09.05.2019 | 01.01.2020 | aufgehoben | RO/AGS 2020-007, 2020-008 |
+| Art. 32a | 09.05.2019 | 01.01.2020 | eingefügt | RO/AGS 2020-007, 2020-008 |
+| Art. 33 Abs. 1 | 09.05.2019 | 01.01.2020 | geändert | RO/AGS 2020-007, 2020-008 |
+| Art. 33 Abs. 2 | 09.05.2019 | 01.01.2020 | geändert | RO/AGS 2020-007, 2020-008 |
+| Art. 33 Abs. 3 | 09.05.2019 | 01.01.2020 | geändert | RO/AGS 2020-007, 2020-008 |
+| Art. 33 Abs. 4 | 09.05.2019 | 01.01.2020 | geändert | RO/AGS 2020-007, 2020-008 |
+| Art. 33 Abs. 5 | 09.05.2019 | 01.01.2020 | eingefügt | RO/AGS 2020-007, 2020-008 |
+| Art. 34 | 09.05.2019 | 01.01.2020 | aufgehoben | RO/AGS 2020-007, 2020-008 |
+| Art. 35 Abs. 1 | 09.05.2019 | 01.01.2020 | geändert | RO/AGS 2020-007, 2020-008 |
+| Art. 35 Abs. 3 | 09.05.2019 | 01.01.2020 | geändert | RO/AGS 2020-007, 2020-008 |
+| Art. 36 | 09.05.2019 | 01.01.2020 | aufgehoben | RO/AGS 2020-007, 2020-008 |
+| Art. 37 Abs. 1 | 09.05.2019 | 01.01.2020 | geändert | RO/AGS 2020-007, 2020-008 |
+| Art. 37 Abs. 2 | 09.05.2019 | 01.01.2020 | geändert | RO/AGS 2020-007, 2020-008 |
+| Art. 38 Abs. 1 | 09.05.2019 | 01.01.2020 | geändert | RO/AGS 2020-007, 2020-008 |
+| Art. 39 Abs. 1 | 09.05.2019 | 01.01.2020 | geändert | RO/AGS 2020-007, 2020-008 |
+| Art. 51 | 14.12.2018 | 01.01.2020 | aufgehoben | RO/AGS 2019-105, 2019-106 |
+| Art. 55 Abs. 1, a) | 14.12.2018 | 01.01.2020 | geändert | RO/AGS 2019-105, 2019-106 |
+| Art. 55 Abs. 1, a) | 19.12.2025 | 01.05.2026 | geändert | RO/AGS 2026-058 |
+| Art. 55 Abs. 1, a<sup>bis</sup>) | 14.12.2018 | 01.01.2020 | eingefügt | RO/AGS 2019-105, 2019-106 |
+| Art. 55 Abs. 1, a<sup>bis</sup>) | 19.12.2025 | 01.05.2026 | geändert | RO/AGS 2026-058 |
+| Art. 57 Abs. 2 | 14.12.2018 | 01.01.2020 | geändert | RO/AGS 2019-105, 2019-106 |
+| Art. 58 Abs. 3 | 10.11.2016 | 17.03.2017 | eingefügt | BO/Abl. 49/2016, 11/2017 |
+| Art. 60 Abs. 1 | 14.12.2018 | 01.01.2020 | geändert | RO/AGS 2019-105, 2019-106 |
+| Art. 60 Abs. 2 | 14.12.2018 | 01.01.2020 | geändert | RO/AGS 2019-105, 2019-106 |
+| Art. 61 Abs. 4 | 19.12.2025 | 01.05.2026 | geändert | RO/AGS 2026-058 |
+| Art. 61 Abs. 4<sup>bis</sup> | 19.12.2025 | 01.05.2026 | eingefügt | RO/AGS 2026-058 |
+| Art. 65 | 09.05.2019 | 01.01.2020 | aufgehoben | RO/AGS 2020-007, 2020-008 |
+| Titel 6a | 09.05.2019 | 01.01.2020 | eingefügt | RO/AGS 2020-007, 2020-008 |
+| Art. 67a | 09.05.2019 | 01.01.2020 | eingefügt | RO/AGS 2020-007, 2020-008 |
+| Titel T1 | 09.05.2019 | 01.01.2020 | eingefügt | RO/AGS 2020-007, 2020-008 |
+| Art. T1-1 | 09.05.2019 | 01.01.2020 | eingefügt | RO/AGS 2020-007, 2020-008 |
+| Art. T1-2 | 09.05.2019 | 01.01.2020 | eingefügt | RO/AGS 2020-007, 2020-008 |
