@@ -3,1219 +3,405 @@ jurisdiction: "VS"
 number: "550.6"
 title: "Gesetz über häusliche Gewalt"
 lang: "fr"
-version: "2025-11-01"
-source: "https://www.lexfind.ch/tolv/256197/fr"
+version: "2026-05-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/550.6/versions/3528/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19668"
-format: "pdf"
+format: "lexwork"
 ---
 
 550.6
 
-Loi
-sur les violences domestiques
+Loi<br>sur les violences domestiques
+
 (LVD)
-du 18.12.2015 (état 01.11.2025)
+
+du 18.12.2015 (état 01.05.2026)
 
 Le Grand Conseil du canton du Valais
-vu les articles 13a, 31 alinéa 1 lettre a et 42 alinéa 1 de la Constitution can tonale;
-vu la Convention du Conseil de l'Europe sur la prévention et la lutte contre la
-violence à l'égard des femmes et la violence domestique du 11 mai 2011
-(Convention d'Istanbul);
-sur la proposition du Conseil d'Etat, *
-ordonne:1)
 
-1 Dispositions générales
-Art. 1
+vu les articles 13a, 31 alinéa 1 lettre a et 42 alinéa 1 de la Constitution cantonale;
 
-But
+vu la Convention du Conseil de l'Europe sur la prévention et la lutte contre la violence à l'égard des femmes et la violence domestique du 11 mai 2011 (Convention d'Istanbul);
 
-La présente loi a pour but de renforcer et de coordonner les mesures visant à prévenir et à lutter contre les violences domestiques en adoptant une
-approche intégrée. *
-1
+sur la proposition du Conseil d'Etat, \*
 
-Elle vise à protéger les personnes qui subissent des violences domestiques et à soutenir les mesures destinées à l’accompagnement des personnes qui les exercent. *
-2
+ordonne:[^1]
 
-L’approche intégrée consiste à venir en aide à toutes les personnes
-concernées, à créer une coordination effective entre toutes les institutions
-concernées par la problématique des violences domestiques et à optimiser
-leur collaboration et leurs interventions. *
-3
+# 1 Dispositions générales
 
-Dans la présente loi, toute désignation de personne, de statut ou de fonction vise indifféremment l'homme ou la femme.
-* Tableaux des modifications à la fin du document
-1)
+###### Art. 1 But
 
-1
+<sup>1</sup> La présente loi a pour but de renforcer et de coordonner les mesures visant à prévenir et à lutter contre les violences domestiques en adoptant une approche intégrée. \*
 
-550.6
-L’Etat prend les mesures nécessaires pour adopter et mettre en œuvre des
-politiques effectives, globales et coordonnées, incluant toutes les mesures
-pertinentes pour prévenir et combattre toutes les formes de violence couvertes par la présente loi. *
-4
+<sup>2</sup> Elle vise à protéger les personnes qui subissent des violences domestiques et à soutenir les mesures destinées à l’accompagnement des personnes qui les exercent. \*
 
-Art. 2
-1
+<sup>3</sup> L’approche intégrée consiste à venir en aide à toutes les personnes concernées, à créer une coordination effective entre toutes les institutions concernées par la problématique des violences domestiques et à optimiser leur collaboration et leurs interventions. \*
 
-Définitions
+<sup>4</sup> L’Etat prend les mesures nécessaires pour adopter et mettre en œuvre des politiques effectives, globales et coordonnées, incluant toutes les mesures pertinentes pour prévenir et combattre toutes les formes de violence couvertes par la présente loi. \*
 
-On entend par:
+###### Art. 2 Définitions
 
-a) * violences domestiques: tous les actes de violence physique, sexuelle,
-psychologique ou économique, y compris les actes de harcèlement,
-qui surviennent au sein de la famille ou du foyer ou entre des anciens
-ou actuels conjoints ou partenaires, indépendamment d'un domicile
-commun actuel ou antérieur;
-b) * personnes concernées par les violences domestiques: les personnes
-qui subissent des violences domestiques, y compris les enfants exposés, celles qui les exercent, ainsi que les proches des uns et des
-autres.
+<sup>1</sup> On entend par:
 
-2 Organisation et autorités
-Art. 3
-1
+- a) \* violences domestiques: tous les actes de violence physique, sexuelle, psychologique ou économique, y compris les actes de harcèlement, qui surviennent au sein de la famille ou du foyer ou entre des anciens ou actuels conjoints ou partenaires, indépendamment d'un domicile commun actuel ou antérieur;
+- b) \* personnes concernées par les violences domestiques: les personnes qui subissent des violences domestiques, y compris les enfants exposés, celles qui les exercent, ainsi que les proches des uns et des autres.
 
-Conseil d'Etat
+# 2 Organisation et autorités
 
-Le Conseil d'Etat:
+###### Art. 3 Conseil d'Etat
 
-a)
-b)
-c)
+<sup>1</sup> Le Conseil d'Etat:
 
-détermine les lignes directrices en matière de lutte contre les violences
-domestiques;
-octroie des aides financières dans le cade de ses compétences financières ordinaires;
-édicte les dispositions d'exécution.
+- a) détermine les lignes directrices en matière de lutte contre les violences domestiques;
+- b) octroie des aides financières dans le cade de ses compétences financières ordinaires;
+- c) édicte les dispositions d'exécution.
 
-Art. 4
+###### Art. 4 Département
 
-Département
+<sup>1</sup> Le Département auquel est rattaché l'Office cantonal de l'égalité et de la famille est en charge des violences domestiques (ci-après: Département).
 
-Le Département auquel est rattaché l'Office cantonal de l'égalité et de la famille est en charge des violences domestiques (ci-après: Département).
-1
+<sup>2</sup> Il a pour tâche:
 
-2
+- a) de coordonner et de mettre en oeuvre des actions de lutte contre les violences domestiques;
+- b) d'octroyer des aides financières dans le cadre de ses compétences financières ordinaires.
 
-Il a pour tâche:
+###### Art. 5 Office cantonal de l'égalité et de la famille
 
-a)
-b)
+<sup>1</sup> L'Office cantonal de l'égalité et de la famille (ci-après: Office) est l'organe de coordination au sens de la présente loi et de la Convention d’Istanbul et a notamment pour tâches: \*
 
-2
+- a) \* d'exécuter les tâches en matière de lutte contre les violences domestiques confiées par le Conseil d'Etat et le Département et de mettre en place au niveau du canton les recommandations nationales;
+- b) \* d'encourager le travail en réseau et de coordonner la collaboration efficace entre les différentes autorités et institutions publiques ou privées luttant contre les violences domestiques;
+- c) de participer aux projets législatifs et aux décisions importantes en matière de lutte contre les violences domestiques;
+- d) d'initier des programmes de prévention et de sensibilisation;
+- e) d'octroyer des aides financières dans le cadre de ses compétences financières ordinaires;
+- f) de se tenir à disposition des professionnels pour leur fournir aide et information et les orienter vers les organismes spécialisés.
 
-de coordonner et de mettre en oeuvre des actions de lutte contre les
-violences domestiques;
-d'octroyer des aides financières dans le cadre de ses compétences financières ordinaires.
+<sup>2</sup> Le Conseil d'Etat précise par voie d'ordonnance ses tâches et compétences.
 
-550.6
-Art. 5
+###### Art. 6 Commission cantonale consultative de lutte contre les violences domestiques \*
 
-Office cantonal de l'égalité et de la famille
+<sup>1</sup> Le Conseil d'Etat nomme une commission cantonale consultative de lutte contre les violences domestiques (ci-après: Commission) composée de personnes représentant les milieux concernés par la thématique. \*
 
-L'Office cantonal de l'égalité et de la famille (ci-après: Office) est l'organe
-de coordination au sens de la présente loi et de la Convention d’Istanbul et a
-notamment pour tâches: *
-1
+<sup>2</sup> La Commission a pour tâche d'apporter un soutien à l'Office, notamment en préavisant des projets et en élaborant des recommandations.
 
-a) * d'exécuter les tâches en matière de lutte contre les violences domestiques confiées par le Conseil d'Etat et le Département et de mettre en
-place au niveau du canton les recommandations nationales;
-b) * d'encourager le travail en réseau et de coordonner la collaboration efficace entre les différentes autorités et institutions publiques ou privées
-luttant contre les violences domestiques;
-c)
-de participer aux projets législatifs et aux décisions importantes en matière de lutte contre les violences domestiques;
-d)
-d'initier des programmes de prévention et de sensibilisation;
-e)
-d'octroyer des aides financières dans le cadre de ses compétences financières ordinaires;
-f)
-de se tenir à disposition des professionnels pour leur fournir aide et information et les orienter vers les organismes spécialisés.
-Le Conseil d'Etat précise par voie d'ordonnance ses tâches et compétences.
-2
-
-Art. 6
+<sup>3</sup> Le Conseil d'Etat précise par voie d'ordonnance la composition, les attributions et le fonctionnement de la Commission.
 
-Commission cantonale consultative de lutte contre les violences
-domestiques *
+###### Art. 7 Groupes régionaux de lutte contre les violences domestiques \*
 
-Le Conseil d'Etat nomme une commission cantonale consultative de lutte
-contre les violences domestiques (ci-après: Commission) composée de personnes représentant les milieux concernés par la thématique. *
-1
+<sup>1</sup> Le Conseil d'Etat nomme les membres de trois Groupes régionaux de lutte contre les violences domestiques (ci-après: Groupes régionaux) composés de professionnels du terrain travaillant avec les personnes concernées par les violences domestiques. Il peut déléguer sa compétence à l'Office. \*
 
-La Commission a pour tâche d'apporter un soutien à l'Office, notamment
-en préavisant des projets et en élaborant des recommandations.
-2
+<sup>2</sup> Les Groupes régionaux ont notamment pour tâche de développer des stratégies d'intervention coordonnées et d'apporter un soutien pluridisciplinaire aux professionnels. \*
 
-Le Conseil d'Etat précise par voie d'ordonnance la composition, les attributions et le fonctionnement de la Commission.
-3
+<sup>3</sup> Le Conseil d'Etat précise par voie d'ordonnance la composition, les attributions et le fonctionnement des Groupes régionaux.
 
-Art. 7
+###### Art. 8 Communes
 
-Groupes régionaux de lutte contre les violences domestiques *
+<sup>1</sup> Les communes collaborent à la mise en oeuvre de la présente loi, notamment dans le domaine de l'information et de la prévention.
 
-Le Conseil d'Etat nomme les membres de trois Groupes régionaux de lutte
-contre les violences domestiques (ci-après: Groupes régionaux) composés
-de professionnels du terrain travaillant avec les personnes concernées par
-les violences domestiques. Il peut déléguer sa compétence à l'Office. *
-1
+<sup>2</sup> Elles sont représentées au sein des Groupes régionaux.
 
-3
+# 3 Collaboration entre autorités
 
-550.6
-Les Groupes régionaux ont notamment pour tâche de développer des stratégies d'intervention coordonnées et d'apporter un soutien pluridisciplinaire
-aux professionnels. *
-2
+###### Art. 9 Echange d’informations et détection précoce des risques \*
 
-Le Conseil d'Etat précise par voie d'ordonnance la composition, les attributions et le fonctionnement des Groupes régionaux.
-3
+<sup>1</sup> Les collaborateurs des services de l'Etat et des partenaires listés ci-après qui, dans l'exercice de leurs fonctions, sont amenés à traiter de situations de violences domestiques peuvent échanger des informations, y compris les données personnelles et sensibles, pour l’appréciation de la situation, la détection précoce d’actes de violence et une prise en charge coordonnée des personnes concernées par les violences domestiques. Les partenaires sont: \*
 
-Art. 8
+- a) \* les communes, les autres corporations de droit public ainsi que les établissements de droit public;
+- b) \* les autorités judiciaires et administratives pénales et civiles;
+- c) \* les institutions privées, lorsqu’elles accomplissent des tâches de droit public;
+- d) \* les professionnels de la santé et les partenaires préhospitaliers.
 
-Communes
+<sup>2</sup> Les employés au sens de la loi sur le personnel de l’Etat du Valais (LcPers) et les membres des autorités sont déliés de leur secret de fonction. \*
 
-Les communes collaborent à la mise en oeuvre de la présente loi, notamment dans le domaine de l'information et de la prévention.
-1
+<sup>3</sup> Les données personnelles et sensibles sont traitées conformément à la législation fédérale et cantonale en matière de protection des données. \*
 
-2
+<sup>3<sup>bis</sup></sup> Les professionnels de la santé sont déliés de leur secret professionnel aux conditions fixées par la loi sur la santé (LS). \*
 
-Elles sont représentées au sein des Groupes régionaux.
+<sup>4</sup> Les dispositions de la loi fédérale sur l'aide aux victimes d'infraction et de la loi cantonale sur la police sont réservées. \*
 
-3 Collaboration entre autorités
-Art. 9
+- a) \* …
+- b) \* …
 
-Echange d’informations et détection précoce des risques *
+<sup>5</sup> Dans les cas où une évaluation approfondie des risques est nécessaire, les services de l’Etat et les partenaires concernés par la situation peuvent solliciter l’unité de la Police cantonale en charge de la gestion des menaces. \*
 
-Les collaborateurs des services de l'Etat et des partenaires listés ci-après
-qui, dans l'exercice de leurs fonctions, sont amenés à traiter de situations de
-violences domestiques peuvent échanger des informations, y compris les
-données personnelles et sensibles, pour l’appréciation de la situation, la détection précoce d’actes de violence et une prise en charge coordonnée des
-personnes concernées par les violences domestiques. Les partenaires
-sont: *
-1
+<sup>6</sup> Les Départements en charge des violences domestiques et de la gestion des menaces veillent à la formation des autorités et des services spécialisés à la détection précoce et à une compréhension commune de la gestion des menaces. \*
 
-a) * les communes, les autres corporations de droit public ainsi que les
-établissements de droit public;
-b) * les autorités judiciaires et administratives pénales et civiles;
-c) * les institutions privées, lorsqu’elles accomplissent des tâches de droit
-public;
-d) * les professionnels de la santé et les partenaires préhospitaliers.
-Les employés au sens de la loi sur le personnel de l’Etat du Valais (LcPers) et les membres des autorités sont déliés de leur secret de fonction. *
-2
+<sup>7</sup> Le Conseil d’Etat précise par voie d’ordonnance les modalités d’application. \*
 
-Les données personnelles et sensibles sont traitées conformément à la législation fédérale et cantonale en matière de protection des données. *
-3
+<sup>8</sup> … \*
 
-Les professionnels de la santé sont déliés de leur secret professionnel
-aux conditions fixées par la loi sur la santé (LS). *
-3bis
+###### Art. 10 Droit de renseigner
 
-4
+<sup>1</sup> Les employés des services de l'Etat et des organismes mandatés pour accomplir des tâches d'utilité publique, qui, dans l'exercice de leurs fonctions, sont amenés à traiter de situations de violences domestiques, peuvent fournir sur demande les renseignements utiles aux autorités judiciaires et de poursuite pénale et aux services de l'Etat compétents, lorsque l'intérêt des personnes concernées l'exige.
 
-550.6
-Les dispositions de la loi fédérale sur l'aide aux victimes d'infraction et de
-la loi cantonale sur la police sont réservées. *
-4
+<sup>2</sup> Les dispositions de la loi fédérale sur l'aide aux victimes d'infraction sont réservées.
 
-a) * …
-b) * …
-Dans les cas où une évaluation approfondie des risques est nécessaire,
-les services de l’Etat et les partenaires concernés par la situation peuvent
-solliciter l’unité de la Police cantonale en charge de la gestion des menaces. *
-5
+###### Art. 11 Polices municipales et cantonale
 
-Les Départements en charge des violences domestiques et de la gestion
-des menaces veillent à la formation des autorités et des services spécialisés
-à la détection précoce et à une compréhension commune de la gestion des
-menaces. *
-6
+<sup>1</sup> Lorsque les polices municipales interviennent dans des situations de violences domestiques, elles avisent dans tous les cas la Police cantonale. Un signalement est effectué à l’autorité de protection de l'enfant et de l'adulte (APEA) compétente. \*
 
-Le Conseil d’Etat précise par voie d’ordonnance les modalités d’application. *
-7
+<sup>2</sup> La police informe les personnes concernées par les violences domestiques que leurs noms, prénoms, date de naissance et numéro de téléphone seront transmis aux consultations spécialisées mandatées par le canton pour qu’elles reçoivent les informations sur les possibilités d’aides. Demeurent réservées les dispositions du Code de procédure pénale suisse (CPP) et du Code de procédure civile suisse (CPC). \*
 
-8
+###### Art. 11a \* Échange d’informations entre les autorités judiciaires et administratives pénales et civiles
 
-…*
+<sup>1</sup> Les autorités judiciaires et administratives pénales et civiles échangent sur demande les informations nécessaires pour assurer la protection des personnes subissant de la violence, le bon déroulement de l’enquête et pour réduire le risque de récidive.
 
-Art. 10
+# 4 Mesures
 
-Droit de renseigner
+###### Art. 12 Soutien à des projets et à des organismes luttant contre les violences domestiques
 
-Les employés des services de l'Etat et des organismes mandatés pour accomplir des tâches d'utilité publique, qui, dans l'exercice de leurs fonctions,
-sont amenés à traiter de situations de violences domestiques, peuvent fournir sur demande les renseignements utiles aux autorités judiciaires et de
-poursuite pénale et aux services de l'Etat compétents, lorsque l'intérêt des
-personnes concernées l'exige.
-1
+<sup>1</sup> L'Etat soutient les projets et organismes luttant contre les violences domestiques.
 
-Les dispositions de la loi fédérale sur l'aide aux victimes d'infraction sont
-réservées.
-2
+<sup>2</sup> Il peut, dans la limite des crédits alloués, accorder par décision des aides financières à des projets de lutte contre les violences domestiques sous forme de contribution à fonds perdu.
 
-Art. 11
+<sup>3</sup> Le Conseil d'Etat précise par voie d'ordonnance la procédure et les critères d'attribution des aides financières.
 
-Polices municipales et cantonale
+<sup>4</sup> Les conditions de reconnaissance et de financement des institutions spécialisées sont réglées par des lois spéciales.
 
-Lorsque les polices municipales interviennent dans des situations de violences domestiques, elles avisent dans tous les cas la Police cantonale. Un
-signalement est effectué à l’autorité de protection de l'enfant et de l'adulte
-(APEA) compétente. *
-1
+###### Art. 13 Information et prévention
 
-Lors d'interventions poursuivies sur plainte, elles transmettent une copie du
-rapport d'intervention à la Police cantonale.
-2
+<sup>1</sup> L'Office mène des campagnes d'information et de prévention relatives aux violences domestiques auprès de la population et des professionnels en contact avec les personnes concernées par les violences domestiques.
 
-5
+###### Art. 14 Formation
 
-550.6
-Art. 11a * Échange d’informations entre les autorités judiciaires et administratives pénales et civiles
-Les autorités judiciaires et administratives pénales et civiles échangent sur
-demande les informations nécessaires pour assurer la protection des personnes subissant de la violence, le bon déroulement de l’enquête et pour réduire le risque de récidive.
-1
+<sup>1</sup> L’Office soutient la formation et le perfectionnement dans les milieux professionnels en contact avec les personnes concernées par les violences domestiques. \*
 
-4 Mesures
-Art. 12
+<sup>2</sup> Les questions de lutte contre les violences domestiques sont intégrées aux formations des milieux concernés dont le canton a la responsabilité ou qui concernent son personnel. \*
 
-Soutien à des projets et à des organismes luttant contre les violences domestiques
+<sup>3</sup> Le Conseil d’Etat précise par voie d’ordonnance les milieux professionnels concernés. \*
 
-L'Etat soutient les projets et organismes luttant contre les violences domestiques.
-1
+###### Art. 15 Accompagnement des personnes qui subissent des violences \*
 
-Il peut, dans la limite des crédits alloués, accorder par décision des aides
-financières à des projets de lutte contre les violences domestiques sous
-forme de contribution à fonds perdu.
-2
+<sup>1</sup> Les Départements en charge des violences domestiques, de l'action sociale et de la jeunesse veillent à ce que l'offre disponible en matière de structures d'accueil d'urgence et d'accompagnement des personnes qui subissent des violences, adultes ou enfants, réponde aux besoins. \*
 
-Le Conseil d'Etat précise par voie d'ordonnance la procédure et les critères
-d'attribution des aides financières.
-3
+<sup>2</sup> A cet effet, ils peuvent établir des mandats de prestations avec des organismes publics ou privés.
 
-Les conditions de reconnaissance et de financement des institutions spécialisées sont réglées par des lois spéciales.
-4
+<sup>3</sup> Le Département en charge de la santé veille à ce qu'une prise en charge spécifique en milieu hospitalier soit assurée. \*
 
-Art. 13
+###### Art. 16 Protection de l'enfant
 
-Information et prévention
+<sup>1</sup> L’enfant, qu’il subisse ou soit exposé aux violences domestiques, est une victime et doit être protégé, également au-delà de la séparation de ses parents. \*
 
-L'Office mène des campagnes d'information et de prévention relatives aux
-violences domestiques auprès de la population et des professionnels en
-contact avec les personnes concernées par les violences domestiques.
-1
+<sup>2</sup> Un signalement est adressé à l’APEA compétente suite à toute intervention de police pour des violences domestiques incluant des enfants. \*
 
-Art. 14
+<sup>3</sup> Les autorités judiciaires et administratives pénales et civiles échangent sur demande les informations nécessaires pour assurer la protection des enfants subissant des violences, le bon déroulement de l’enquête et pour réduire le risque de récidive. \*
 
-Formation
+###### Art. 17 Expulsion de la personne présumée avoir exercé des violences \*
 
-L’Office soutient la formation et le perfectionnement dans les milieux professionnels en contact avec les personnes concernées par les violences domestiques. *
-1
+<sup>1</sup> L’officier de service de la Police cantonale est l'autorité compétente au sens de l'article 28b du Code civil suisse (CC) pour ordonner l'expulsion immédiate du logement commun de la personne présumée avoir exercé des violences. Il peut prononcer une interdiction de contact et de périmètre, en plus ou indépendamment d'une mesure d'expulsion. \*
 
-Les questions de lutte contre les violences domestiques sont intégrées aux
-formations des milieux concernés dont le canton a la responsabilité ou qui
-concernent son personnel. *
-2
+<sup>2</sup> La décision est prononcée sous menace des sanctions prévues à l’article 292 du Code pénal suisse (CP). \*
 
-Le Conseil d’Etat précise par voie d’ordonnance les milieux professionnels
-concernés. *
-3
+<sup>3</sup> Le Conseil d'Etat précise par voie d'ordonnance la procédure applicable.
 
-6
+###### Art. 18 Entretiens socio-thérapeutiques obligatoires \*
 
-550.6
-Art. 15
+<sup>1</sup> La personne expulsée par la police au sens de l’article 17 de la présente loi ou sous le coup d’une mesure de protection prononcée par le tribunal civil au sens de l’article 28b CC est astreinte à trois entretiens au moins avec un organisme habilité à recevoir les personnes exerçant des violences. \*
 
-Accompagnement des personnes qui subissent des violences *
+<sup>2</sup> Elle est tenue de se présenter à ces entretiens. Cette obligation est mentionnée dans la décision sous menace des sanctions prévues à l’article 292 CP. \*
 
-Les Départements en charge des violences domestiques, de l'action sociale et de la jeunesse veillent à ce que l'offre disponible en matière de
-structures d'accueil d'urgence et d'accompagnement des personnes qui subissent des violences, adultes ou enfants, réponde aux besoins. *
-1
+<sup>3</sup> Les entretiens sont destinés à aider la personne qui exerce les violences à évaluer sa situation et à initier un travail axé sur l’arrêt de la violence. Elle reçoit à cette occasion des informations socio-thérapeutiques. \*
 
-A cet effet, ils peuvent établir des mandats de prestations avec des organismes publics ou privés.
-2
+<sup>4</sup> En principe, le Département en charge des violences domestiques prend en charge les frais occasionnés par les trois premiers entretiens socio-thérapeutiques. Les entretiens suivants peuvent être subventionnés en fonction de la situation financière des personnes exerçant des violences. Le Conseil d'Etat règle par voie d'ordonnance les conditions du subventionnement. \*
 
-Le Département en charge de la santé veille à ce qu'une prise en charge
-spécifique en milieu hospitalier soit assurée. *
-3
+<sup>5</sup> Le Département peut établir des mandats de prestations avec des organismes publics ou privés.
 
-Art. 16
+<sup>6</sup> Le Conseil d’Etat établit la liste des organismes et des professionnels habilités à recevoir les personnes exerçant des violences domestiques et précise par voie d’ordonnance la procédure applicable. \*
 
-Protection de l'enfant
+###### Art. 19 Accompagnement des personnes recourant aux violences \*
 
-L’enfant, qu’il subisse ou soit exposé aux violences domestiques, est une
-victime et doit être protégé, également au-delà de la séparation de ses parents. *
-1
+<sup>1</sup> Les Départements en charge des violences domestiques, de la santé et de l'action sociale veillent à prendre les mesures nécessaires pour accompagner les personnes recourant à la violence. \*
 
-Un signalement est adressé à l’APEA compétente suite à toute intervention
-de police pour des violences domestiques incluant des enfants. *
-2
+<sup>2</sup> Ils veillent notamment à ce que l’offre en matière d’hébergement d’urgence des personnes expulsées au sens de l’article 28b CC et de suivi thérapeutique réponde aux besoins. \*
 
-Les autorités judiciaires et administratives pénales et civiles échangent sur
-demande les informations nécessaires pour assurer la protection des enfants subissant des violences, le bon déroulement de l’enquête et pour réduire le risque de récidive. *
-3
+###### Art. 20 Prise en charge des violences intrafamiliales
 
-Art. 17
+<sup>1</sup> Afin d'assurer une prise en charge spécialisée des familles, les Départements en charge des violences domestiques, de la santé et de la jeunesse veillent à ce que l'offre en matière de thérapies familiales réponde aux besoins. \*
 
-Expulsion de la personne présumée avoir exercé des violences *
+###### Art. 21 Financement de l'accompagnement des personnes recourant aux violences et de la prise en charge spécialisée des familles \*
 
-L’officier de service de la Police cantonale est l'autorité compétente au
-sens de l'article 28b du Code civil suisse (CC) pour ordonner l'expulsion immédiate du logement commun de la personne présumée avoir exercé des
-violences. Il peut prononcer une interdiction de contact et de périmètre, en
-plus ou indépendamment d'une mesure d'expulsion. *
-1
+<sup>1</sup> L’Etat soutient financièrement les mesures prévues aux articles 19 et 20 lorsqu’il s’agit de prestations non couvertes par la LAMal. \*
 
-La décision est prononcée sous menace des sanctions prévues à l’article
-292 du Code pénal suisse (CP). *
-2
+<sup>2</sup> … \*
 
-3
+<sup>3</sup> A cet effet, les Départements en charge des violences domestiques, de la santé, de l'action sociale et de la jeunesse peuvent établir des mandats de prestations avec des organismes publics ou privés. \*
 
-Le Conseil d'Etat précise par voie d'ordonnance la procédure applicable.
+<sup>4</sup> Le Conseil d’Etat précise par voie d’ordonnance les modalités d’application. \*
 
-7
+###### Art. 22 Récolte de données à but statistique \*
 
-550.6
-Art. 18
+<sup>1</sup> Afin de permettre l'identification et la mise en œuvre de mesures utiles et efficaces, l'Office organise la récolte centralisée et anonyme des données concernant les violences domestiques. Il coordonne la collecte et le traitement des informations. Les données collectées sont publiées de manière périodique. \*
 
-Entretiens socio-thérapeutiques obligatoires *
+<sup>2</sup> Les institutions publiques ou privées en contact avec des personnes concernées par les violences domestiques doivent transmettre les informations nécessaires à la tenue des statistiques. \*
 
-La personne expulsée par la police au sens de l’article 17 de la présente loi
-ou sous le coup d’une mesure de protection prononcée par le tribunal civil
-au sens de l’article 28b CC est astreinte à trois entretiens au moins avec un
-organisme habilité à recevoir les personnes exerçant des violences. *
-1
+<sup>2<sup>bis</sup></sup> Le numéro AVS peut être utilisé afin d’effectuer des analyses statistiques transversales et longitudinales qui permettent notamment d’évaluer le fonctionnement de l’ensemble du réseau de prise en charge, ce dans le respect des normes en matière de protection des données prévues par la législation cantonale et fédérale. \*
 
-Elle est tenue de se présenter à ces entretiens. Cette obligation est mentionnée dans la décision sous menace des sanctions prévues à l’article 292
-CP. *
-2
+<sup>3</sup> Le Conseil d'Etat précise par voie d'ordonnance la liste des institutions publiques ou privées concernées.
 
-Les entretiens sont destinés à aider la personne qui exerce les violences à
-évaluer sa situation et à initier un travail axé sur l’arrêt de la violence. Elle
-reçoit à cette occasion des informations socio-thérapeutiques. *
-3
+# 5 Dispositions finales
 
-En principe, le Département en charge des violences domestiques prend
-en charge les frais occasionnés par les trois premiers entretiens socio-thérapeutiques. Les entretiens suivants peuvent être subventionnés en fonction
-de la situation financière des personnes exerçant des violences. Le Conseil
-d'Etat règle par voie d'ordonnance les conditions du subventionnement. *
-4
+###### Art. 23 Evaluation de la loi
 
-Le Département peut établir des mandats de prestations avec des organismes publics ou privés.
-5
+<sup>1</sup> Dans les cinq ans suivant l'entrée en vigueur de la présente loi, le Conseil d'Etat soumet au Grand Conseil un rapport d'évaluation sur la mise en oeuvre de la loi.
 
-Le Conseil d’Etat établit la liste des organismes et des professionnels habilités à recevoir les personnes exerçant des violences domestiques et précise
-par voie d’ordonnance la procédure applicable. *
-6
+###### Art. 24 Dispositions d'application
 
-Art. 19
+<sup>1</sup> Le Conseil d'Etat édicte les dispositions d'application de la présente loi.
 
-Accompagnement des personnes recourant aux violences *
+###### Art. 25 Modification du droit en vigueur
 
-Les Départements en charge des violences domestiques, de la santé et de
-l'action sociale veillent à prendre les mesures nécessaires pour accompagner les personnes recourant à la violence. *
-1
+<sup>1</sup> la loi concernant les dossiers de police judiciaire du 28 juin 1984 est modifiée.
 
-Ils veillent notamment à ce que l’offre en matière d’hébergement d’urgence
-des personnes expulsées au sens de l’article 28b CC et de suivi thérapeutique réponde aux besoins. *
-2
+<sup>2</sup> La loi sur la police cantonale du 20 janvier 1953 est modifiée.
 
-Art. 20
+###### Art. 26 Référendum et entrée en vigueur
 
-Prise en charge des violences intrafamiliales
+<sup>1</sup> La présente loi est sujette au référendum facultatif.
 
-Afin d'assurer une prise en charge spécialisée des familles, les Départements en charge des violences domestiques, de la santé et de la jeunesse
-veillent à ce que l'offre en matière de thérapies familiales réponde aux besoins. *
-1
+<sup>2</sup> Le Conseil d'Etat fixe l'entrée en vigueur de la présente loi.
 
-8
+RCV BO/Abl. 4/2016, 39/2016
 
-550.6
-Art. 21
+# Tableau des modifications par date de décision
 
-Financement de l'accompagnement des personnes recourant
-aux violences et de la prise en charge spécialisée des familles *
+| Adoption | Entrée en vigueur | Elément | Modification | Source publication |
+|---|---|---|---|---|
+| 18.12.2015 | 01.01.2017 | Acte législatif | première version | BO/Abl. 4/2016, 39/2016 |
+| 14.11.2024 | 01.11.2025 | Préambule | modifié | RO/AGS 2025-104 |
+| 14.11.2024 | 01.11.2025 | Art. 1 al. 1 | modifié | RO/AGS 2025-104 |
+| 14.11.2024 | 01.11.2025 | Art. 1 al. 2 | modifié | RO/AGS 2025-104 |
+| 14.11.2024 | 01.11.2025 | Art. 1 al. 3 | introduit | RO/AGS 2025-104 |
+| 14.11.2024 | 01.11.2025 | Art. 1 al. 4 | introduit | RO/AGS 2025-104 |
+| 14.11.2024 | 01.11.2025 | Art. 2 al. 1, a) | modifié | RO/AGS 2025-104 |
+| 14.11.2024 | 01.11.2025 | Art. 2 al. 1, b) | modifié | RO/AGS 2025-104 |
+| 14.11.2024 | 01.11.2025 | Art. 5 al. 1 | modifié | RO/AGS 2025-104 |
+| 14.11.2024 | 01.11.2025 | Art. 5 al. 1, a) | modifié | RO/AGS 2025-104 |
+| 14.11.2024 | 01.11.2025 | Art. 5 al. 1, b) | modifié | RO/AGS 2025-104 |
+| 14.11.2024 | 01.11.2025 | Art. 6 | titre modifié | RO/AGS 2025-104 |
+| 14.11.2024 | 01.11.2025 | Art. 6 al. 1 | modifié | RO/AGS 2025-104 |
+| 14.11.2024 | 01.11.2025 | Art. 7 | titre modifié | RO/AGS 2025-104 |
+| 14.11.2024 | 01.11.2025 | Art. 7 al. 1 | modifié | RO/AGS 2025-104 |
+| 14.11.2024 | 01.11.2025 | Art. 7 al. 2 | modifié | RO/AGS 2025-104 |
+| 14.11.2024 | 01.11.2025 | Art. 9 | titre modifié | RO/AGS 2025-104 |
+| 14.11.2024 | 01.11.2025 | Art. 9 al. 1 | modifié | RO/AGS 2025-104 |
+| 14.11.2024 | 01.11.2025 | Art. 9 al. 1, a) | introduit | RO/AGS 2025-104 |
+| 14.11.2024 | 01.11.2025 | Art. 9 al. 1, b) | introduit | RO/AGS 2025-104 |
+| 14.11.2024 | 01.11.2025 | Art. 9 al. 1, c) | introduit | RO/AGS 2025-104 |
+| 14.11.2024 | 01.11.2025 | Art. 9 al. 1, d) | introduit | RO/AGS 2025-104 |
+| 14.11.2024 | 01.11.2025 | Art. 9 al. 2 | modifié | RO/AGS 2025-104 |
+| 14.11.2024 | 01.11.2025 | Art. 9 al. 3 | modifié | RO/AGS 2025-104 |
+| 14.11.2024 | 01.11.2025 | Art. 9 al. 3<sup>bis</sup> | introduit | RO/AGS 2025-104 |
+| 14.11.2024 | 01.11.2025 | Art. 9 al. 4 | modifié | RO/AGS 2025-104 |
+| 14.11.2024 | 01.11.2025 | Art. 9 al. 4, a) | abrogé | RO/AGS 2025-104 |
+| 14.11.2024 | 01.11.2025 | Art. 9 al. 4, b) | abrogé | RO/AGS 2025-104 |
+| 14.11.2024 | 01.11.2025 | Art. 9 al. 5 | modifié | RO/AGS 2025-104 |
+| 14.11.2024 | 01.11.2025 | Art. 9 al. 6 | modifié | RO/AGS 2025-104 |
+| 14.11.2024 | 01.11.2025 | Art. 9 al. 7 | modifié | RO/AGS 2025-104 |
+| 14.11.2024 | 01.11.2025 | Art. 9 al. 8 | abrogé | RO/AGS 2025-104 |
+| 14.11.2024 | 01.11.2025 | Art. 11 al. 1 | modifié | RO/AGS 2025-104 |
+| 14.11.2024 | 01.05.2026 | Art. 11 al. 2 | modifié | RO/AGS 2025-104 |
+| 14.11.2024 | 01.11.2025 | Art. 11a | introduit | RO/AGS 2025-104 |
+| 14.11.2024 | 01.11.2025 | Art. 14 al. 1 | modifié | RO/AGS 2025-104 |
+| 14.11.2024 | 01.11.2025 | Art. 14 al. 2 | introduit | RO/AGS 2025-104 |
+| 14.11.2024 | 01.11.2025 | Art. 14 al. 3 | introduit | RO/AGS 2025-104 |
+| 14.11.2024 | 01.11.2025 | Art. 15 | titre modifié | RO/AGS 2025-104 |
+| 14.11.2024 | 01.11.2025 | Art. 15 al. 1 | modifié | RO/AGS 2025-104 |
+| 14.11.2024 | 01.11.2025 | Art. 15 al. 3 | modifié | RO/AGS 2025-104 |
+| 14.11.2024 | 01.11.2025 | Art. 16 al. 1 | modifié | RO/AGS 2025-104 |
+| 14.11.2024 | 01.11.2025 | Art. 16 al. 2 | introduit | RO/AGS 2025-104 |
+| 14.11.2024 | 01.11.2025 | Art. 16 al. 3 | introduit | RO/AGS 2025-104 |
+| 14.11.2024 | 01.11.2025 | Art. 17 | titre modifié | RO/AGS 2025-104 |
+| 14.11.2024 | 01.11.2025 | Art. 17 al. 1 | modifié | RO/AGS 2025-104 |
+| 14.11.2024 | 01.11.2025 | Art. 17 al. 2 | modifié | RO/AGS 2025-104 |
+| 14.11.2024 | 01.11.2025 | Art. 18 | titre modifié | RO/AGS 2025-104 |
+| 14.11.2024 | 01.11.2025 | Art. 18 al. 1 | modifié | RO/AGS 2025-104 |
+| 14.11.2024 | 01.11.2025 | Art. 18 al. 2 | modifié | RO/AGS 2025-104 |
+| 14.11.2024 | 01.11.2025 | Art. 18 al. 3 | modifié | RO/AGS 2025-104 |
+| 14.11.2024 | 01.11.2025 | Art. 18 al. 4 | modifié | RO/AGS 2025-104 |
+| 14.11.2024 | 01.11.2025 | Art. 18 al. 6 | modifié | RO/AGS 2025-104 |
+| 14.11.2024 | 01.11.2025 | Art. 19 | titre modifié | RO/AGS 2025-104 |
+| 14.11.2024 | 01.11.2025 | Art. 19 al. 1 | modifié | RO/AGS 2025-104 |
+| 14.11.2024 | 01.11.2025 | Art. 19 al. 2 | modifié | RO/AGS 2025-104 |
+| 14.11.2024 | 01.11.2025 | Art. 20 al. 1 | modifié | RO/AGS 2025-104 |
+| 14.11.2024 | 01.11.2025 | Art. 21 | titre modifié | RO/AGS 2025-104 |
+| 14.11.2024 | 01.11.2025 | Art. 21 al. 1 | modifié | RO/AGS 2025-104 |
+| 14.11.2024 | 01.11.2025 | Art. 21 al. 2 | abrogé | RO/AGS 2025-104 |
+| 14.11.2024 | 01.11.2025 | Art. 21 al. 3 | modifié | RO/AGS 2025-104 |
+| 14.11.2024 | 01.11.2025 | Art. 21 al. 4 | modifié | RO/AGS 2025-104 |
+| 14.11.2024 | 01.11.2025 | Art. 22 | titre modifié | RO/AGS 2025-104 |
+| 14.11.2024 | 01.11.2025 | Art. 22 al. 1 | modifié | RO/AGS 2025-104 |
+| 14.11.2024 | 01.11.2025 | Art. 22 al. 2 | modifié | RO/AGS 2025-104 |
+| 14.11.2024 | 01.11.2025 | Art. 22 al. 2<sup>bis</sup> | introduit | RO/AGS 2025-104 |
 
-L’Etat soutient financièrement les mesures prévues aux articles 19 et 20
-lorsqu’il s’agit de prestations non couvertes par la LAMal. *
-1
+# Tableau des modifications par disposition
 
-2
+| Elément | Adoption | Entrée en vigueur | Modification | Source publication |
+|---|---|---|---|---|
+| Acte législatif | 18.12.2015 | 01.01.2017 | première version | BO/Abl. 4/2016, 39/2016 |
+| Préambule | 14.11.2024 | 01.11.2025 | modifié | RO/AGS 2025-104 |
+| Art. 1 al. 1 | 14.11.2024 | 01.11.2025 | modifié | RO/AGS 2025-104 |
+| Art. 1 al. 2 | 14.11.2024 | 01.11.2025 | modifié | RO/AGS 2025-104 |
+| Art. 1 al. 3 | 14.11.2024 | 01.11.2025 | introduit | RO/AGS 2025-104 |
+| Art. 1 al. 4 | 14.11.2024 | 01.11.2025 | introduit | RO/AGS 2025-104 |
+| Art. 2 al. 1, a) | 14.11.2024 | 01.11.2025 | modifié | RO/AGS 2025-104 |
+| Art. 2 al. 1, b) | 14.11.2024 | 01.11.2025 | modifié | RO/AGS 2025-104 |
+| Art. 5 al. 1 | 14.11.2024 | 01.11.2025 | modifié | RO/AGS 2025-104 |
+| Art. 5 al. 1, a) | 14.11.2024 | 01.11.2025 | modifié | RO/AGS 2025-104 |
+| Art. 5 al. 1, b) | 14.11.2024 | 01.11.2025 | modifié | RO/AGS 2025-104 |
+| Art. 6 | 14.11.2024 | 01.11.2025 | titre modifié | RO/AGS 2025-104 |
+| Art. 6 al. 1 | 14.11.2024 | 01.11.2025 | modifié | RO/AGS 2025-104 |
+| Art. 7 | 14.11.2024 | 01.11.2025 | titre modifié | RO/AGS 2025-104 |
+| Art. 7 al. 1 | 14.11.2024 | 01.11.2025 | modifié | RO/AGS 2025-104 |
+| Art. 7 al. 2 | 14.11.2024 | 01.11.2025 | modifié | RO/AGS 2025-104 |
+| Art. 9 | 14.11.2024 | 01.11.2025 | titre modifié | RO/AGS 2025-104 |
+| Art. 9 al. 1 | 14.11.2024 | 01.11.2025 | modifié | RO/AGS 2025-104 |
+| Art. 9 al. 1, a) | 14.11.2024 | 01.11.2025 | introduit | RO/AGS 2025-104 |
+| Art. 9 al. 1, b) | 14.11.2024 | 01.11.2025 | introduit | RO/AGS 2025-104 |
+| Art. 9 al. 1, c) | 14.11.2024 | 01.11.2025 | introduit | RO/AGS 2025-104 |
+| Art. 9 al. 1, d) | 14.11.2024 | 01.11.2025 | introduit | RO/AGS 2025-104 |
+| Art. 9 al. 2 | 14.11.2024 | 01.11.2025 | modifié | RO/AGS 2025-104 |
+| Art. 9 al. 3 | 14.11.2024 | 01.11.2025 | modifié | RO/AGS 2025-104 |
+| Art. 9 al. 3<sup>bis</sup> | 14.11.2024 | 01.11.2025 | introduit | RO/AGS 2025-104 |
+| Art. 9 al. 4 | 14.11.2024 | 01.11.2025 | modifié | RO/AGS 2025-104 |
+| Art. 9 al. 4, a) | 14.11.2024 | 01.11.2025 | abrogé | RO/AGS 2025-104 |
+| Art. 9 al. 4, b) | 14.11.2024 | 01.11.2025 | abrogé | RO/AGS 2025-104 |
+| Art. 9 al. 5 | 14.11.2024 | 01.11.2025 | modifié | RO/AGS 2025-104 |
+| Art. 9 al. 6 | 14.11.2024 | 01.11.2025 | modifié | RO/AGS 2025-104 |
+| Art. 9 al. 7 | 14.11.2024 | 01.11.2025 | modifié | RO/AGS 2025-104 |
+| Art. 9 al. 8 | 14.11.2024 | 01.11.2025 | abrogé | RO/AGS 2025-104 |
+| Art. 11 al. 1 | 14.11.2024 | 01.11.2025 | modifié | RO/AGS 2025-104 |
+| Art. 11 al. 2 | 14.11.2024 | 01.05.2026 | modifié | RO/AGS 2025-104 |
+| Art. 11a | 14.11.2024 | 01.11.2025 | introduit | RO/AGS 2025-104 |
+| Art. 14 al. 1 | 14.11.2024 | 01.11.2025 | modifié | RO/AGS 2025-104 |
+| Art. 14 al. 2 | 14.11.2024 | 01.11.2025 | introduit | RO/AGS 2025-104 |
+| Art. 14 al. 3 | 14.11.2024 | 01.11.2025 | introduit | RO/AGS 2025-104 |
+| Art. 15 | 14.11.2024 | 01.11.2025 | titre modifié | RO/AGS 2025-104 |
+| Art. 15 al. 1 | 14.11.2024 | 01.11.2025 | modifié | RO/AGS 2025-104 |
+| Art. 15 al. 3 | 14.11.2024 | 01.11.2025 | modifié | RO/AGS 2025-104 |
+| Art. 16 al. 1 | 14.11.2024 | 01.11.2025 | modifié | RO/AGS 2025-104 |
+| Art. 16 al. 2 | 14.11.2024 | 01.11.2025 | introduit | RO/AGS 2025-104 |
+| Art. 16 al. 3 | 14.11.2024 | 01.11.2025 | introduit | RO/AGS 2025-104 |
+| Art. 17 | 14.11.2024 | 01.11.2025 | titre modifié | RO/AGS 2025-104 |
+| Art. 17 al. 1 | 14.11.2024 | 01.11.2025 | modifié | RO/AGS 2025-104 |
+| Art. 17 al. 2 | 14.11.2024 | 01.11.2025 | modifié | RO/AGS 2025-104 |
+| Art. 18 | 14.11.2024 | 01.11.2025 | titre modifié | RO/AGS 2025-104 |
+| Art. 18 al. 1 | 14.11.2024 | 01.11.2025 | modifié | RO/AGS 2025-104 |
+| Art. 18 al. 2 | 14.11.2024 | 01.11.2025 | modifié | RO/AGS 2025-104 |
+| Art. 18 al. 3 | 14.11.2024 | 01.11.2025 | modifié | RO/AGS 2025-104 |
+| Art. 18 al. 4 | 14.11.2024 | 01.11.2025 | modifié | RO/AGS 2025-104 |
+| Art. 18 al. 6 | 14.11.2024 | 01.11.2025 | modifié | RO/AGS 2025-104 |
+| Art. 19 | 14.11.2024 | 01.11.2025 | titre modifié | RO/AGS 2025-104 |
+| Art. 19 al. 1 | 14.11.2024 | 01.11.2025 | modifié | RO/AGS 2025-104 |
+| Art. 19 al. 2 | 14.11.2024 | 01.11.2025 | modifié | RO/AGS 2025-104 |
+| Art. 20 al. 1 | 14.11.2024 | 01.11.2025 | modifié | RO/AGS 2025-104 |
+| Art. 21 | 14.11.2024 | 01.11.2025 | titre modifié | RO/AGS 2025-104 |
+| Art. 21 al. 1 | 14.11.2024 | 01.11.2025 | modifié | RO/AGS 2025-104 |
+| Art. 21 al. 2 | 14.11.2024 | 01.11.2025 | abrogé | RO/AGS 2025-104 |
+| Art. 21 al. 3 | 14.11.2024 | 01.11.2025 | modifié | RO/AGS 2025-104 |
+| Art. 21 al. 4 | 14.11.2024 | 01.11.2025 | modifié | RO/AGS 2025-104 |
+| Art. 22 | 14.11.2024 | 01.11.2025 | titre modifié | RO/AGS 2025-104 |
+| Art. 22 al. 1 | 14.11.2024 | 01.11.2025 | modifié | RO/AGS 2025-104 |
+| Art. 22 al. 2 | 14.11.2024 | 01.11.2025 | modifié | RO/AGS 2025-104 |
+| Art. 22 al. 2<sup>bis</sup> | 14.11.2024 | 01.11.2025 | introduit | RO/AGS 2025-104 |
 
-…*
-
-A cet effet, les Départements en charge des violences domestiques, de la
-santé, de l'action sociale et de la jeunesse peuvent établir des mandats de
-prestations avec des organismes publics ou privés. *
-3
-
-Le Conseil d’Etat précise par voie d’ordonnance les modalités d’application. *
-4
-
-Art. 22
-
-Récolte de données à but statistique *
-
-Afin de permettre l'identification et la mise en œuvre de mesures utiles et
-efficaces, l'Office organise la récolte centralisée et anonyme des données
-concernant les violences domestiques. Il coordonne la collecte et le traitement des informations. Les données collectées sont publiées de manière
-périodique. *
-1
-
-Les institutions publiques ou privées en contact avec des personnes
-concernées par les violences domestiques doivent transmettre les informations nécessaires à la tenue des statistiques. *
-2
-
-Le numéro AVS peut être utilisé afin d’effectuer des analyses statistiques
-transversales et longitudinales qui permettent notamment d’évaluer le fonctionnement de l’ensemble du réseau de prise en charge, ce dans le respect
-des normes en matière de protection des données prévues par la législation
-cantonale et fédérale. *
-2bis
-
-Le Conseil d'Etat précise par voie d'ordonnance la liste des institutions publiques ou privées concernées.
-3
-
-5 Dispositions finales
-Art. 23
-
-Evaluation de la loi
-
-Dans les cinq ans suivant l'entrée en vigueur de la présente loi, le Conseil
-d'Etat soumet au Grand Conseil un rapport d'évaluation sur la mise en
-oeuvre de la loi.
-1
-
-9
-
-550.6
-Art. 24
-1
-
-Dispositions d'application
-
-Le Conseil d'Etat édicte les dispositions d'application de la présente loi.
-
-Art. 25
-
-Modification du droit en vigueur
-
-la loi concernant les dossiers de police judiciaire du 28 juin 1984 est modifiée.
-1
-
-2
-
-La loi sur la police cantonale du 20 janvier 1953 est modifiée.
-
-Art. 26
-
-Référendum et entrée en vigueur
-
-1
-
-La présente loi est sujette au référendum facultatif.
-
-2
-
-Le Conseil d'Etat fixe l'entrée en vigueur de la présente loi.
-
-10
-
-550.6
-
-Tableau des modifications par date de décision
-Adoption
-18.12.2015
-14.11.2024
-14.11.2024
-14.11.2024
-14.11.2024
-14.11.2024
-14.11.2024
-14.11.2024
-14.11.2024
-14.11.2024
-14.11.2024
-14.11.2024
-14.11.2024
-14.11.2024
-14.11.2024
-14.11.2024
-14.11.2024
-14.11.2024
-14.11.2024
-14.11.2024
-14.11.2024
-14.11.2024
-14.11.2024
-14.11.2024
-14.11.2024
-14.11.2024
-14.11.2024
-14.11.2024
-14.11.2024
-14.11.2024
-14.11.2024
-14.11.2024
-14.11.2024
-14.11.2024
-14.11.2024
-14.11.2024
-14.11.2024
-14.11.2024
-14.11.2024
-14.11.2024
-14.11.2024
-14.11.2024
-14.11.2024
-14.11.2024
-14.11.2024
-14.11.2024
-14.11.2024
-14.11.2024
-14.11.2024
-14.11.2024
-14.11.2024
-
-Entrée en vigueur
-01.01.2017
-01.11.2025
-01.11.2025
-01.11.2025
-01.11.2025
-01.11.2025
-01.11.2025
-01.11.2025
-01.11.2025
-01.11.2025
-01.11.2025
-01.11.2025
-01.11.2025
-01.11.2025
-01.11.2025
-01.11.2025
-01.11.2025
-01.11.2025
-01.11.2025
-01.11.2025
-01.11.2025
-01.11.2025
-01.11.2025
-01.11.2025
-01.11.2025
-01.11.2025
-01.11.2025
-01.11.2025
-01.11.2025
-01.11.2025
-01.11.2025
-01.11.2025
-01.11.2025
-01.11.2025
-01.11.2025
-01.11.2025
-01.11.2025
-01.11.2025
-01.11.2025
-01.11.2025
-01.11.2025
-01.11.2025
-01.11.2025
-01.11.2025
-01.11.2025
-01.11.2025
-01.11.2025
-01.11.2025
-01.11.2025
-01.11.2025
-01.11.2025
-
-Elément
-Acte législatif
-Préambule
-Art. 1 al. 1
-Art. 1 al. 2
-Art. 1 al. 3
-Art. 1 al. 4
-Art. 2 al. 1, a)
-Art. 2 al. 1, b)
-Art. 5 al. 1
-Art. 5 al. 1, a)
-Art. 5 al. 1, b)
-Art. 6
-Art. 6 al. 1
-Art. 7
-Art. 7 al. 1
-Art. 7 al. 2
-Art. 9
-Art. 9 al. 1
-Art. 9 al. 1, a)
-Art. 9 al. 1, b)
-Art. 9 al. 1, c)
-Art. 9 al. 1, d)
-Art. 9 al. 2
-Art. 9 al. 3
-Art. 9 al. 3bis
-Art. 9 al. 4
-Art. 9 al. 4, a)
-Art. 9 al. 4, b)
-Art. 9 al. 5
-Art. 9 al. 6
-Art. 9 al. 7
-Art. 9 al. 8
-Art. 11 al. 1
-Art. 11a
-Art. 14 al. 1
-Art. 14 al. 2
-Art. 14 al. 3
-Art. 15
-Art. 15 al. 1
-Art. 15 al. 3
-Art. 16 al. 1
-Art. 16 al. 2
-Art. 16 al. 3
-Art. 17
-Art. 17 al. 1
-Art. 17 al. 2
-Art. 18
-Art. 18 al. 1
-Art. 18 al. 2
-Art. 18 al. 3
-Art. 18 al. 4
-
-Modification
-première version
-modifié
-modifié
-modifié
-introduit
-introduit
-modifié
-modifié
-modifié
-modifié
-modifié
-titre modifié
-modifié
-titre modifié
-modifié
-modifié
-titre modifié
-modifié
-introduit
-introduit
-introduit
-introduit
-modifié
-modifié
-introduit
-modifié
-abrogé
-abrogé
-modifié
-modifié
-modifié
-abrogé
-modifié
-introduit
-modifié
-introduit
-introduit
-titre modifié
-modifié
-modifié
-modifié
-introduit
-introduit
-titre modifié
-modifié
-modifié
-titre modifié
-modifié
-modifié
-modifié
-modifié
-
-Source publication
-BO/Abl. 4/2016, 39/2016
-RO/AGS 2025-104
-RO/AGS 2025-104
-RO/AGS 2025-104
-RO/AGS 2025-104
-RO/AGS 2025-104
-RO/AGS 2025-104
-RO/AGS 2025-104
-RO/AGS 2025-104
-RO/AGS 2025-104
-RO/AGS 2025-104
-RO/AGS 2025-104
-RO/AGS 2025-104
-RO/AGS 2025-104
-RO/AGS 2025-104
-RO/AGS 2025-104
-RO/AGS 2025-104
-RO/AGS 2025-104
-RO/AGS 2025-104
-RO/AGS 2025-104
-RO/AGS 2025-104
-RO/AGS 2025-104
-RO/AGS 2025-104
-RO/AGS 2025-104
-RO/AGS 2025-104
-RO/AGS 2025-104
-RO/AGS 2025-104
-RO/AGS 2025-104
-RO/AGS 2025-104
-RO/AGS 2025-104
-RO/AGS 2025-104
-RO/AGS 2025-104
-RO/AGS 2025-104
-RO/AGS 2025-104
-RO/AGS 2025-104
-RO/AGS 2025-104
-RO/AGS 2025-104
-RO/AGS 2025-104
-RO/AGS 2025-104
-RO/AGS 2025-104
-RO/AGS 2025-104
-RO/AGS 2025-104
-RO/AGS 2025-104
-RO/AGS 2025-104
-RO/AGS 2025-104
-RO/AGS 2025-104
-RO/AGS 2025-104
-RO/AGS 2025-104
-RO/AGS 2025-104
-RO/AGS 2025-104
-RO/AGS 2025-104
-
-11
-
-550.6
-Adoption
-14.11.2024
-14.11.2024
-14.11.2024
-14.11.2024
-14.11.2024
-14.11.2024
-14.11.2024
-14.11.2024
-14.11.2024
-14.11.2024
-14.11.2024
-14.11.2024
-14.11.2024
-14.11.2024
-
-12
-
-Entrée en vigueur
-01.11.2025
-01.11.2025
-01.11.2025
-01.11.2025
-01.11.2025
-01.11.2025
-01.11.2025
-01.11.2025
-01.11.2025
-01.11.2025
-01.11.2025
-01.11.2025
-01.11.2025
-01.11.2025
-
-Elément
-Art. 18 al. 6
-Art. 19
-Art. 19 al. 1
-Art. 19 al. 2
-Art. 20 al. 1
-Art. 21
-Art. 21 al. 1
-Art. 21 al. 2
-Art. 21 al. 3
-Art. 21 al. 4
-Art. 22
-Art. 22 al. 1
-Art. 22 al. 2
-Art. 22 al. 2bis
-
-Modification
-modifié
-titre modifié
-modifié
-modifié
-modifié
-titre modifié
-modifié
-abrogé
-modifié
-modifié
-titre modifié
-modifié
-modifié
-introduit
-
-Source publication
-RO/AGS 2025-104
-RO/AGS 2025-104
-RO/AGS 2025-104
-RO/AGS 2025-104
-RO/AGS 2025-104
-RO/AGS 2025-104
-RO/AGS 2025-104
-RO/AGS 2025-104
-RO/AGS 2025-104
-RO/AGS 2025-104
-RO/AGS 2025-104
-RO/AGS 2025-104
-RO/AGS 2025-104
-RO/AGS 2025-104
-
-550.6
-
-Tableau des modifications par disposition
-Elément
-Acte législatif
-Préambule
-Art. 1 al. 1
-Art. 1 al. 2
-Art. 1 al. 3
-Art. 1 al. 4
-Art. 2 al. 1, a)
-Art. 2 al. 1, b)
-Art. 5 al. 1
-Art. 5 al. 1, a)
-Art. 5 al. 1, b)
-Art. 6
-Art. 6 al. 1
-Art. 7
-Art. 7 al. 1
-Art. 7 al. 2
-Art. 9
-Art. 9 al. 1
-Art. 9 al. 1, a)
-Art. 9 al. 1, b)
-Art. 9 al. 1, c)
-Art. 9 al. 1, d)
-Art. 9 al. 2
-Art. 9 al. 3
-Art. 9 al. 3bis
-Art. 9 al. 4
-Art. 9 al. 4, a)
-Art. 9 al. 4, b)
-Art. 9 al. 5
-Art. 9 al. 6
-Art. 9 al. 7
-Art. 9 al. 8
-Art. 11 al. 1
-Art. 11a
-Art. 14 al. 1
-Art. 14 al. 2
-Art. 14 al. 3
-Art. 15
-Art. 15 al. 1
-Art. 15 al. 3
-Art. 16 al. 1
-Art. 16 al. 2
-Art. 16 al. 3
-Art. 17
-Art. 17 al. 1
-Art. 17 al. 2
-Art. 18
-Art. 18 al. 1
-Art. 18 al. 2
-Art. 18 al. 3
-Art. 18 al. 4
-
-Adoption
-18.12.2015
-14.11.2024
-14.11.2024
-14.11.2024
-14.11.2024
-14.11.2024
-14.11.2024
-14.11.2024
-14.11.2024
-14.11.2024
-14.11.2024
-14.11.2024
-14.11.2024
-14.11.2024
-14.11.2024
-14.11.2024
-14.11.2024
-14.11.2024
-14.11.2024
-14.11.2024
-14.11.2024
-14.11.2024
-14.11.2024
-14.11.2024
-14.11.2024
-14.11.2024
-14.11.2024
-14.11.2024
-14.11.2024
-14.11.2024
-14.11.2024
-14.11.2024
-14.11.2024
-14.11.2024
-14.11.2024
-14.11.2024
-14.11.2024
-14.11.2024
-14.11.2024
-14.11.2024
-14.11.2024
-14.11.2024
-14.11.2024
-14.11.2024
-14.11.2024
-14.11.2024
-14.11.2024
-14.11.2024
-14.11.2024
-14.11.2024
-14.11.2024
-
-Entrée en vigueur
-01.01.2017
-01.11.2025
-01.11.2025
-01.11.2025
-01.11.2025
-01.11.2025
-01.11.2025
-01.11.2025
-01.11.2025
-01.11.2025
-01.11.2025
-01.11.2025
-01.11.2025
-01.11.2025
-01.11.2025
-01.11.2025
-01.11.2025
-01.11.2025
-01.11.2025
-01.11.2025
-01.11.2025
-01.11.2025
-01.11.2025
-01.11.2025
-01.11.2025
-01.11.2025
-01.11.2025
-01.11.2025
-01.11.2025
-01.11.2025
-01.11.2025
-01.11.2025
-01.11.2025
-01.11.2025
-01.11.2025
-01.11.2025
-01.11.2025
-01.11.2025
-01.11.2025
-01.11.2025
-01.11.2025
-01.11.2025
-01.11.2025
-01.11.2025
-01.11.2025
-01.11.2025
-01.11.2025
-01.11.2025
-01.11.2025
-01.11.2025
-01.11.2025
-
-Modification
-première version
-modifié
-modifié
-modifié
-introduit
-introduit
-modifié
-modifié
-modifié
-modifié
-modifié
-titre modifié
-modifié
-titre modifié
-modifié
-modifié
-titre modifié
-modifié
-introduit
-introduit
-introduit
-introduit
-modifié
-modifié
-introduit
-modifié
-abrogé
-abrogé
-modifié
-modifié
-modifié
-abrogé
-modifié
-introduit
-modifié
-introduit
-introduit
-titre modifié
-modifié
-modifié
-modifié
-introduit
-introduit
-titre modifié
-modifié
-modifié
-titre modifié
-modifié
-modifié
-modifié
-modifié
-
-Source publication
-BO/Abl. 4/2016, 39/2016
-RO/AGS 2025-104
-RO/AGS 2025-104
-RO/AGS 2025-104
-RO/AGS 2025-104
-RO/AGS 2025-104
-RO/AGS 2025-104
-RO/AGS 2025-104
-RO/AGS 2025-104
-RO/AGS 2025-104
-RO/AGS 2025-104
-RO/AGS 2025-104
-RO/AGS 2025-104
-RO/AGS 2025-104
-RO/AGS 2025-104
-RO/AGS 2025-104
-RO/AGS 2025-104
-RO/AGS 2025-104
-RO/AGS 2025-104
-RO/AGS 2025-104
-RO/AGS 2025-104
-RO/AGS 2025-104
-RO/AGS 2025-104
-RO/AGS 2025-104
-RO/AGS 2025-104
-RO/AGS 2025-104
-RO/AGS 2025-104
-RO/AGS 2025-104
-RO/AGS 2025-104
-RO/AGS 2025-104
-RO/AGS 2025-104
-RO/AGS 2025-104
-RO/AGS 2025-104
-RO/AGS 2025-104
-RO/AGS 2025-104
-RO/AGS 2025-104
-RO/AGS 2025-104
-RO/AGS 2025-104
-RO/AGS 2025-104
-RO/AGS 2025-104
-RO/AGS 2025-104
-RO/AGS 2025-104
-RO/AGS 2025-104
-RO/AGS 2025-104
-RO/AGS 2025-104
-RO/AGS 2025-104
-RO/AGS 2025-104
-RO/AGS 2025-104
-RO/AGS 2025-104
-RO/AGS 2025-104
-RO/AGS 2025-104
-
-13
-
-550.6
-Elément
-Art. 18 al. 6
-Art. 19
-Art. 19 al. 1
-Art. 19 al. 2
-Art. 20 al. 1
-Art. 21
-Art. 21 al. 1
-Art. 21 al. 2
-Art. 21 al. 3
-Art. 21 al. 4
-Art. 22
-Art. 22 al. 1
-Art. 22 al. 2
-Art. 22 al. 2bis
-
-14
-
-Adoption
-14.11.2024
-14.11.2024
-14.11.2024
-14.11.2024
-14.11.2024
-14.11.2024
-14.11.2024
-14.11.2024
-14.11.2024
-14.11.2024
-14.11.2024
-14.11.2024
-14.11.2024
-14.11.2024
-
-Entrée en vigueur
-01.11.2025
-01.11.2025
-01.11.2025
-01.11.2025
-01.11.2025
-01.11.2025
-01.11.2025
-01.11.2025
-01.11.2025
-01.11.2025
-01.11.2025
-01.11.2025
-01.11.2025
-01.11.2025
-
-Modification
-modifié
-titre modifié
-modifié
-modifié
-modifié
-titre modifié
-modifié
-abrogé
-modifié
-modifié
-titre modifié
-modifié
-modifié
-introduit
-
-Source publication
-RO/AGS 2025-104
-RO/AGS 2025-104
-RO/AGS 2025-104
-RO/AGS 2025-104
-RO/AGS 2025-104
-RO/AGS 2025-104
-RO/AGS 2025-104
-RO/AGS 2025-104
-RO/AGS 2025-104
-RO/AGS 2025-104
-RO/AGS 2025-104
-RO/AGS 2025-104
-RO/AGS 2025-104
-RO/AGS 2025-104
+[^1]: Dans la présente loi, toute désignation de personne, de statut ou de fonction vise indifféremment l'homme ou la femme.
