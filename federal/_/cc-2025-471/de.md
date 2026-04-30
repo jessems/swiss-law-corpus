@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2025/471"
 title: "Verordnung des BLV vom 17. Juli 2025 über Massnahmen im Zusammenhang mit der Dermatitis nodularis (Lumpy Skin Disease)​"
 lang: "de"
-version: "2026-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2025/471/20260401/de/xml/fedlex-data-admin-ch-eli-cc-2025-471-20260401-de-xml.xml"
+version: "2026-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2025/471/20260501/de/xml/fedlex-data-admin-ch-eli-cc-2025-471-20260501-de-xml.xml"
 format: "akn"
 ---
 
@@ -12,7 +12,7 @@ format: "akn"
 
 Verordnung des BLV <br>über Massnahmen im Zusammenhang mit der Dermatitis nodularis (Lumpy Skin Disease)
 
-vom 17. Juli 2025 (Stand am 1. April 2026)
+vom 17. Juli 2025 (Stand am 1. Mai 2026)
 
 Das Bundesamt für Lebensmittelsicherheit und Veterinärwesen (BLV),
 
@@ -160,9 +160,9 @@ Aus der Impfzone dürfen lebende Tiere empfänglicher Arten verstellt werden, we
 
 - a.[^15] sie mindestens 28 Tage zuvor geimpft wurden;
 - b. alle anderen Tiere des gleichen Bestandes mindestens 28 Tage zuvor geimpft wurden;
-- c. alle anderen Tiere des gleichen Bestandes einer klinischen und nötigenfalls einer Laboruntersuchung mit negativem Ergebnis unterzogen wurden;
-- d.[^16] die Tiere seit ihrer Geburt oder während eines ununterbrochenen Zeitraumes von mindestens 28 Tagen vor dem Verstelldatum in ihrem Ursprungsbetrieb gehalten wurden; und
-- e.[^17] alle Tiere empfänglicher Arten im Umkreis von 50 Kilometern um den Ursprungsbetrieb der Verstellung mindestens 60 Tage vor dem Verstelldatum geimpft oder wiedergeimpft wurden.
+- c. alle anderen Tiere des gleichen Bestandes einer klinischen und nötigenfalls einer Laboruntersuchung mit negativem Ergebnis unterzogen wurden; und
+- d.[^16] die Tiere seit ihrer Geburt oder während eines ununterbrochenen Zeitraumes von mindestens 28 Tagen vor dem Verstelldatum in ihrem Ursprungsbetrieb gehalten wurden;
+- e.[^17] …
 
 <sup>2</sup> Von Absatz 1 ausgenommen sind Tiere, die nach der Genehmigung der Kantonstierärztin oder des Kantonstierarztes direkt zur Schlachtung verbracht werden.
 
@@ -258,7 +258,7 @@ Als Impfzonen gelten:
 [^14]: SR 812.212.1
 [^15]: Die Berichtigung vom 18. Aug. 2025 betrifft nur den französischen Text (AS 2025 512).
 [^16]: Fassung gemäss Ziff. I der V des BLV vom 22. Okt. 2025, in Kraft seit 24. Okt. 2025 (AS 2025 637).
-[^17]: Fassung gemäss Ziff. I der V des BLV vom 22. Okt. 2025, in Kraft seit 24. Okt. 2025 (AS 2025 637).
+[^17]: Aufgehoben durch Ziff. I der V des BLV vom 11. März 2026, mit Wirkung seit 1. Mai 2026 (AS 2026 116).
 [^18]: SR 916.441.22
 [^19]: Eingefügt durch Ziff. I der V des BLV vom 22. Okt. 2025, in Kraft seit 24. Okt. 2025 (AS 2025 637).
 [^20]: Eingefügt durch Ziff. I der V des BLV vom 22. Okt. 2025, in Kraft seit 24. Okt. 2025 (AS 2025 637).
