@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "152.11"
 title: "Vollzugsverordnung zum Gesetz über die Organisation des Regierungsrates und der Verwaltung"
 lang: "de"
-version: "2024-09-01"
-source: "https://gesetze.nw.ch/api/de/texts_of_law/152.11/versions/1380/show_as_json"
+version: "2026-05-01"
+source: "https://gesetze.nw.ch/api/de/texts_of_law/152.11/versions/1499/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32138"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Vollzugsverordnung<br>zum Gesetz über die Organisation des Regierungsrates und 
 
 (Regierungsratsverordnung, RRV)
 
-vom 07.07.1998 (Stand 01.09.2024)
+vom 07.07.1998 (Stand 01.05.2026)
 
 Der Regierungsrat von Nidwalden,
 
@@ -460,6 +460,7 @@ beschliesst:
   -  Kommunikation und Öffentlichkeitsarbeit
   -  Controlling
   -  Beratung und Mitbericht in Finanzfragen
+  -  Beratung und Koordination bei der digitalen Transformation
 - b. Finanzverwaltung
   -  Finanz- und Rechnungswesen
   -  Budget, Staatsrechnung, Finanzplanung
@@ -883,6 +884,7 @@ A 1998, 1335, 1371
 | 24.10.2023 | 01.12.2023 | § A1-4 Abs. 1, e., 5. | aufgehoben | 2023-038 |
 | 25.06.2024 | 01.09.2024 | § A1-2 Abs. 1, b., 13. | aufgehoben | 2024-021 |
 | 25.06.2024 | 01.09.2024 | § A1-7 Abs. 1, b., 5. | geändert | 2024-021 |
+| 21.04.2026 | 01.05.2026 | § A1-2 Abs. 1, a., 7. | eingefügt | 2026-018 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -908,6 +910,7 @@ A 1998, 1335, 1371
 | § A1-1 | 02.06.2020 | 01.07.2020 | totalrevidiert | A 2020, 1279 |
 | § A1-2 | 02.06.2020 | 01.07.2020 | totalrevidiert | A 2020, 1279 |
 | § A1-2 Abs. 1, a., 1a. | 25.08.2020 | 01.01.2021 | geändert | A 2020, 1808 |
+| § A1-2 Abs. 1, a., 7. | 21.04.2026 | 01.05.2026 | eingefügt | 2026-018 |
 | § A1-2 Abs. 1, b., 13. | 25.06.2024 | 01.09.2024 | aufgehoben | 2024-021 |
 | § A1-3 | 02.06.2020 | 01.07.2020 | totalrevidiert | A 2020, 1279 |
 | § A1-3 Abs. 1, c. | 21.06.2022 | 01.07.2022 | geändert | 2022-023 |
