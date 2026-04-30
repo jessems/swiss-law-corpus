@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "211.01.4"
 title: "RÈGLEMENT sur les médiateurs civils agréés"
 lang: "fr"
-version: "2025-06-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/158f37d4-4cbb-40f5-b35b-145ca30d1b8b/html"
+version: "2026-05-01"
+source: "https://prestations.vd.ch/pub/blv-publication/actes/consolide/211.01.4?id=890e27d0-9a1c-4282-ae21-e245383c8480"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24259"
 format: "portal-html"
 ---
@@ -122,15 +122,15 @@ arrête
 
 <sup>4</sup> Les membres médiateurs de la commission de préavis et leurs suppléants sont indemnisés par le Tribunal cantonal selon un tarif arrêté par ce dernier.
 
-# Chapitre IVbis Permanence de médiation de l'Ordre judiciaire vaudois[^9]
+# Chapitre IVbis ...[^9]
 
-###### Art. 12a Organisation[^10]
+###### Art. 12a ...[^10]
 
-<sup>1</sup> L'Ordre judiciaire vaudois met gratuitement à la disposition des justiciables un bureau d'information à la médiation (permanence) dont les modalités d'organisation et de fonctionnement sont réglées par le Tribunal cantonal.
+<sup>1</sup> ...
 
-<sup>2</sup> Une Commission de liaison, composée d'un juge cantonal, d'un magistrat de première instance et du coordinateur de la permanence, est chargée du suivi et de l'évaluation du bureau d'information à la médiation. Elle désigne les médiateurs de la permanence.
+<sup>2</sup> ...
 
-<sup>3</sup> Les médiateurs et le coordinateur sont indemnisés par le Tribunal cantonal selon un tarif arrêté par ce dernier[^11] .
+<sup>3</sup> ...
 
 # Chapitre V Sanctions disciplinaires et radiation
 
@@ -144,9 +144,9 @@ arrête
 
 <sup>4</sup> En cas de manquement aux articles 4 et 5 du présent règlement, la Cour administrative peut procéder à la radiation du médiateur du tableau, voire prononcer un avertissement si le manquement est de peu de gravité. Le médiateur est entendu. La commission de préavis peut être consultée.
 
-# Chapitre VI Tarif des médiations gratuites ou à charge de l'assistance judiciaire[^12]
+# Chapitre VI Tarif des médiations gratuites ou à charge de l'assistance judiciaire[^11]
 
-###### Art. 14 Rémunération du médiateur[^13]
+###### Art. 14 Rémunération du médiateur[^12]
 
 <sup>1</sup> Lorsque l'assistance judiciaire a été octroyée en application de l'article 39c CDPJ ou que les parties ont droit à la gratuité de la médiation en application de l'art. 218 al. 2 CPC, la rémunération du médiateur est fixée à un tarif horaire de 180 francs.
 
@@ -182,8 +182,8 @@ arrête
 [^8]: Loi du 28.10.2008 sur la procédure administrative ( BLV 173.36)
 [^9]: Historique: Modif. 1 du 01.05.2018 (Introduction ; entrée en vigueur au 01.05.2018) / Modif. 4 du 15.04.2026 (Abrogation ; entrée en vigueur au 01.05.2026)
 [^10]: Historique: Modif. 1 du 01.05.2018 (Introduction Art. 12a; entrée en vigueur au 01.05.2018) / Modif. 4 du 15.04.2026 (Abrogation tArt; entrée en vigueur au 01.05.2026; Abrogation Al. 1-3; entrée en vigueur au 01.05.2026)
-[^11]: Il s'agit de directives établies par le Tribunal cantonal
-[^12]: Historique: Modif. 2 du 25.06.2024 (Modification ; entrée en vigueur au 15.07.2024)
-[^13]: Historique: Modif. 2 du 25.06.2024 (Modification tArt; entrée en vigueur au 15.07.2024; Modification Al. 1; entrée en vigueur au 15.07.2024; Introduction Al. 1, a-c; entrée en vigueur au 15.07.2024; Modification Al. 2; entrée en vigueur au 15.07.2024; Introduction Al. 3-5; entrée en vigueur au 15.07.2024) / Modif. 3 du 29.04.2025 (Modification Al. 1; entrée en vigueur au 01.06.2025; Abrogation Al. 1, a-c; entrée en vigueur au 01.06.2025; Modification Al. 2; entrée en vigueur au 01.06.2025)
-[^14]: Code de droit privé judiciaire vaudois du 12.01.2010 (RSV 211.01)
-[^15]: Code de procédure civile suisse du 19.12.2008 (RS 272)
+[^11]: Historique: Modif. 2 du 25.06.2024 (Modification ; entrée en vigueur au 15.07.2024)
+[^12]: Historique: Modif. 2 du 25.06.2024 (Modification tArt; entrée en vigueur au 15.07.2024; Modification Al. 1; entrée en vigueur au 15.07.2024; Introduction Al. 1, a-c; entrée en vigueur au 15.07.2024; Modification Al. 2; entrée en vigueur au 15.07.2024; Introduction Al. 3-5; entrée en vigueur au 15.07.2024) / Modif. 3 du 29.04.2025 (Modification Al. 1; entrée en vigueur au 01.06.2025; Abrogation Al. 1, a-c; entrée en vigueur au 01.06.2025; Modification Al. 2; entrée en vigueur au 01.06.2025)
+[^13]: Code de droit privé judiciaire vaudois du 12.01.2010 (RSV 211.01)
+[^14]: Code de procédure civile suisse du 19.12.2008 (RS 272)
+[^15]: Il s'agit de directives établies par le Tribunal cantonal
