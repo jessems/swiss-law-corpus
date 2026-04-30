@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "550.1"
 title: "Gesetz über die Kantonspolizei"
 lang: "fr"
-version: "2024-11-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/550.1/versions/3542/show_as_json"
+version: "2026-05-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/550.1/versions/3598/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19018"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Loi<br>sur la police cantonale
 
 (LPol)
 
-du 11.11.2016 (état 01.11.2024)
+du 11.11.2016 (état 01.05.2026)
 
 Le Grand Conseil du canton du Valais
 
@@ -643,9 +643,21 @@ ordonne:[^1]
 
 <sup>5</sup> Les communes doivent mettre gratuitement à disposition de la police cantonale leurs enregistrements.
 
+###### Art. 58a \* Appareils d'enregistrement et caméras-piétonnes
+
+<sup>1</sup> Dans le cadre des missions que la Police cantonale accomplit (chapitre 2), elle peut utiliser des appareils mobiles d'enregistrement d'images et de sons ainsi que des caméras vidéo portées sur le corps (caméras-piétonnes) afin de documenter les interventions, sans avertissement préalable ou autorisation spéciale.
+
+<sup>2</sup> Les données enregistrées sont analysées en cas de dénonciation ou de plainte pénale ou d'indices concrets de la commission d'une infraction et s'il faut s'attendre à ce qu'ils puissent servir de preuve. Dans le cas contraire, elles ne sont pas traitées et sont détruites après 100 jours.
+
+<sup>3</sup> Si l'analyse fait apparaître des indices concrets de la commission d'autres infractions qui ne sont pas en rapport avec le fait à élucider, les données correspondantes seront également analysées.
+
+<sup>4</sup> Le Conseil d'Etat arrête par voie d'ordonnance les modalités d'exécution de la présente disposition.
+
+<sup>5</sup> Les articles 50 et suivants de la présente loi s'appliquent pour le surplus.
+
 ###### Art. 59 Recherche automatisée de véhicules \*
 
-<sup>1</sup> La police cantonale peut enregistrer de manière automatisée (optiquement) les véhicules et leurs plaques d'immatriculation à des fins de recherche de personnes ou de biens et pour la prévention, la détection et la poursuite de crimes et de délits. La durée de la mesure selon la présente disposition se limite au maximum à 100 jours. \*
+<sup>1</sup> La police cantonale peut enregistrer de manière automatisée (optiquement) les véhicules et leurs plaques d'immatriculation à des fins de recherche de personnes ou de biens ainsi que pour la prévention de crimes et de délits. La durée de la mesure selon la présente disposition se limite au maximum à 30 jours. \*
 
 <sup>2</sup> Elle peut comparer automatiquement les données avec des bases de données, les analyser et les utiliser pour créer des profils de mouvements. La comparaison automatisée des données est admissible: \*
 
@@ -653,15 +665,15 @@ ordonne:[^1]
 - b) \* avec les avis de recherche de la police cantonale;
 - c) \* avec des informations sur les plaques d’immatriculation de véhicules dont le détenteur s'est vu retirer ou refuser son permis de conduire.
 
-<sup>3</sup> Les données enregistrées automatiquement sont effacées: \*
+<sup>3</sup> Les données enregistrées automatiquement sont effacées dans les délais prévus par les dispositions applicables de la procédure administrative ou pénale concernée lorsqu’une concordance est établie. \*
 
-- a) \* dans un délai de 100 jours maximum dans les cas où la comparaison avec les bases de données n’a donné aucun résultat;
-- b) \* dans les délais prévus par les dispositions applicables de la procédure administrative ou pénale concernée lorsqu’une concordance est établie.
+- a) \* …
+- b) \* …
 
-<sup>4</sup> La police cantonale peut, dans un délai de 100 jours au maximum, utiliser les données enregistrées automatiquement à des fins: \*
+<sup>4</sup> La police cantonale peut, dans un délai de 100 jours au maximum, utiliser les données enregistrées automatiquement à des fins de recherche de personnes disparues ou évadées. \*
 
-- a) \* d’enquête sur les crimes et les délits;
-- b) \* de recherche de personnes disparues ou évadées.
+- a) \* …
+- b) \* …
 
 <sup>5</sup> L’article 58 alinéa 3 lettres b à e s’applique pour le surplus par analogie. \*
 
@@ -1036,6 +1048,14 @@ RCV BO/Abl. 49/2016, 49/2017
 | 16.05.2024 | 01.11.2024 | Art. 90 al. 1, i) | introduit | RO/AGS 2024-117 |
 | 16.05.2024 | 01.11.2024 | Titre T1 | abrogé | RO/AGS 2024-117 |
 | 16.05.2024 | 01.11.2024 | Art. T1-1 | abrogé | RO/AGS 2024-117 |
+| 13.11.2025 | 01.05.2026 | Art. 58a | introduit | RO/AGS 2026-050 |
+| 13.11.2025 | 01.05.2026 | Art. 59 al. 1 | modifié | RO/AGS 2026-050 |
+| 13.11.2025 | 01.05.2026 | Art. 59 al. 3 | modifié | RO/AGS 2026-050 |
+| 13.11.2025 | 01.05.2026 | Art. 59 al. 3, a) | abrogé | RO/AGS 2026-050 |
+| 13.11.2025 | 01.05.2026 | Art. 59 al. 3, b) | abrogé | RO/AGS 2026-050 |
+| 13.11.2025 | 01.05.2026 | Art. 59 al. 4 | modifié | RO/AGS 2026-050 |
+| 13.11.2025 | 01.05.2026 | Art. 59 al. 4, a) | abrogé | RO/AGS 2026-050 |
+| 13.11.2025 | 01.05.2026 | Art. 59 al. 4, b) | abrogé | RO/AGS 2026-050 |
 
 # Tableau des modifications par disposition
 
@@ -1070,18 +1090,26 @@ RCV BO/Abl. 49/2016, 49/2017
 | Art. 53 al. 1, b) | 16.05.2024 | 01.11.2024 | introduit | RO/AGS 2024-117 |
 | Art. 53 al. 1, c) | 16.05.2024 | 01.11.2024 | introduit | RO/AGS 2024-117 |
 | Art. 53 al. 1<sup>bis</sup> | 16.05.2024 | 01.11.2024 | introduit | RO/AGS 2024-117 |
+| Art. 58a | 13.11.2025 | 01.05.2026 | introduit | RO/AGS 2026-050 |
 | Art. 59 | 10.06.2021 | 01.10.2021 | titre modifié | RO/AGS 2021-141, 2021-142 |
 | Art. 59 al. 1 | 10.06.2021 | 01.10.2021 | modifié | RO/AGS 2021-141, 2021-142 |
 | Art. 59 al. 1 | 16.05.2024 | 01.11.2024 | modifié | RO/AGS 2024-117 |
+| Art. 59 al. 1 | 13.11.2025 | 01.05.2026 | modifié | RO/AGS 2026-050 |
 | Art. 59 al. 2 | 10.06.2021 | 01.10.2021 | modifié | RO/AGS 2021-141, 2021-142 |
 | Art. 59 al. 2, b) | 10.06.2021 | 01.10.2021 | modifié | RO/AGS 2021-141, 2021-142 |
 | Art. 59 al. 2, c) | 10.06.2021 | 01.10.2021 | introduit | RO/AGS 2021-141, 2021-142 |
 | Art. 59 al. 3 | 10.06.2021 | 01.10.2021 | modifié | RO/AGS 2021-141, 2021-142 |
+| Art. 59 al. 3 | 13.11.2025 | 01.05.2026 | modifié | RO/AGS 2026-050 |
 | Art. 59 al. 3, a) | 10.06.2021 | 01.10.2021 | modifié | RO/AGS 2021-141, 2021-142 |
+| Art. 59 al. 3, a) | 13.11.2025 | 01.05.2026 | abrogé | RO/AGS 2026-050 |
 | Art. 59 al. 3, b) | 10.06.2021 | 01.10.2021 | modifié | RO/AGS 2021-141, 2021-142 |
+| Art. 59 al. 3, b) | 13.11.2025 | 01.05.2026 | abrogé | RO/AGS 2026-050 |
 | Art. 59 al. 4 | 10.06.2021 | 01.10.2021 | modifié | RO/AGS 2021-141, 2021-142 |
+| Art. 59 al. 4 | 13.11.2025 | 01.05.2026 | modifié | RO/AGS 2026-050 |
 | Art. 59 al. 4, a) | 10.06.2021 | 01.10.2021 | introduit | RO/AGS 2021-141, 2021-142 |
+| Art. 59 al. 4, a) | 13.11.2025 | 01.05.2026 | abrogé | RO/AGS 2026-050 |
 | Art. 59 al. 4, b) | 10.06.2021 | 01.10.2021 | introduit | RO/AGS 2021-141, 2021-142 |
+| Art. 59 al. 4, b) | 13.11.2025 | 01.05.2026 | abrogé | RO/AGS 2026-050 |
 | Art. 59 al. 5 | 10.06.2021 | 01.10.2021 | introduit | RO/AGS 2021-141, 2021-142 |
 | Art. 59a | 10.06.2021 | 01.10.2021 | introduit | RO/AGS 2021-141, 2021-142 |
 | Art. 62 al. 1 | 16.05.2024 | 01.11.2024 | modifié | RO/AGS 2024-117 |
