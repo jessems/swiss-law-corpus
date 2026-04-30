@@ -3,8 +3,8 @@ jurisdiction: "SH"
 number: "180.101"
 title: "Verordnung über die Entlöhnung des Staatspersonals"
 lang: "de"
-version: "2026-01-01"
-source: "https://rechtsbuch.sh.ch/api/de/texts_of_law/180.101/versions/2049/show_as_json"
+version: "2026-05-01"
+source: "https://rechtsbuch.sh.ch/api/de/texts_of_law/180.101/versions/2090/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32119"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung über die Entlöhnung des Staatspersonals
 
 (Lohnverordnung)
 
-Vom 27.09.2005 (Stand 01.01.2026)
+Vom 27.09.2005 (Stand 01.05.2026)
 
 Der Regierungsrat des Kantons Schaffhausen,
 
@@ -89,7 +89,7 @@ beschliesst:
 
 <sup>1</sup> Soweit nicht der Regierungsrat zuständig ist, legt die Anstellungsbehörde den Anfangslohn im Einvernehmen mit dem zuständigen Personaldienst fest.
 
-<sup>2</sup> Für den Bereich der Rechtspflege legt der Regierungsrat den Anfangslohn fest für Mitarbeiterinnen und Mitarbeiter der Lohnbänder 10 bis 17 sowie von Personen, die keinem Lohnband zugeordnet sind, aber eine vergleichbare Tätigkeit ausüben. Im Übrigen erfolgt die Lohnfindung durch die Anstellungsbehörde im Einvernehmen mit dem Personalamt.
+<sup>2</sup> Für den Bereich der Rechtspflege legt der Regierungsrat den Anfangslohn fest für Mitarbeiterinnen und Mitarbeiter der Lohnbänder 14 bis 17 sowie von Personen, die keinem Lohnband zugeordnet sind, aber eine vergleichbare Tätigkeit ausüben. Im Übrigen erfolgt die Lohnfindung durch die Anstellungsbehörde im Einvernehmen mit dem Personalamt. \*
 
 <sup>3</sup> Der Anfangslohn hängt von der Funktion und der nutzbaren Erfahrung ab. Ergänzend werden der interne Vergleich und die Lage auf dem Arbeitsmarkt berücksichtigt. Für homogene Berufsgruppen kann das zuständige Departement Richtlinien erlassen.
 
@@ -251,6 +251,7 @@ Abl. 2005, S. 1259
 | 16.12.2025 | 01.01.2026 | § 12 Abs. 1 | geändert | 2025-37 |
 | 16.12.2025 | 01.01.2026 | § 12 Abs. 4 | geändert | 2025-37 |
 | 16.12.2025 | 01.01.2026 | § T1 | aufgehoben | 2025-37 |
+| 28.04.2026 | 01.05.2026 | § 6 Abs. 2 | geändert | 2026-09 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -259,6 +260,7 @@ Abl. 2005, S. 1259
 | Erlass | 27.09.2005 | 01.11.2005 | Erstfassung | Abl. 2005, S. 1259 |
 | § 5 Abs. 3 | 10.01.2023 | 01.01.2023 | geändert | Abl. 2023, S. 35 |
 | § 5 Abs. 6 | 19.10.2010 | 01.01.2011 | geändert | Abl. 2010, S. 1897 |
+| § 6 Abs. 2 | 28.04.2026 | 01.05.2026 | geändert | 2026-09 |
 | § 7 Abs. 1 | 26.09.2006 | 01.01.2007 | geändert | Abl. 2006, S. 1293 |
 | § 7 Abs. 2 | 19.10.2010 | 01.01.2011 | geändert | Abl. 2010, S. 1897 |
 | § 12 Abs. 1 | 27.11.2018 | 01.01.2019 | geändert | Abl. 2018, S. 2025 |
