@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2025/471"
 title: "Ordonnance de l’OSAV du 17 juillet 2025 instituant des mesures contre la dermatose nodulaire contagieuse (lumpy skin disease)"
 lang: "fr"
-version: "2026-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2025/471/20260401/fr/xml/fedlex-data-admin-ch-eli-cc-2025-471-20260401-fr-xml.xml"
+version: "2026-05-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2025/471/20260501/fr/xml/fedlex-data-admin-ch-eli-cc-2025-471-20260501-fr-xml.xml"
 format: "akn"
 ---
 
@@ -12,7 +12,7 @@ format: "akn"
 
 Ordonnance de l’OSAV <br>instituant des mesures contre la dermatose nodulaire contagieuse (lumpy skin disease)
 
-du 17 juillet 2025 (État le 1<sup>er</sup> avril 2026)
+du 17 juillet 2025 (État le 1<sup>er</sup> mai 2026)
 
 L’Office fédéral de la sécurité alimentaire et des affaires vétérinaires (OSAV),
 
@@ -160,9 +160,9 @@ Les animaux vivants des espèces réceptives peuvent être déplacés hors de la
 
 - a.[^15] s’ils sont vaccinés depuis au moins 28 jours;
 - b.[^16] si tous les autres animaux du même troupeau sont vaccinés depuis au moins 28 jours;
-- c. si tous les autres animaux du même troupeau ont été soumis à un examen clinique et, le cas échéant, à un examen de laboratoire dont le résultat est négatif;
-- d.[^17] si les animaux ont été détenus dans leur exploitation d’origine depuis leur naissance ou pendant une période ininterrompue d’au moins 28 jours avant la date du déplacement, et
-- e.[^18] si tous les animaux des espèces réceptives présents dans un rayon de 50 km autour de l’exploitation d’origine à partir de laquelle ont lieu les déplacements ont reçu un vaccin ou une dose de rappel 60 jours au moins avant la date du déplacement.
+- c. si tous les autres animaux du même troupeau ont été soumis à un examen clinique et, le cas échéant, à un examen de laboratoire dont le résultat est négatif, et
+- d.[^17] si les animaux ont été détenus dans leur exploitation d’origine depuis leur naissance ou pendant une période ininterrompue d’au moins 28 jours avant la date du déplacement;
+- e.[^18] …
 
 <sup>2</sup> Ne sont pas concernés par l’al. 1 les animaux directement menés à l’abattage sur autorisation du vétérinaire cantonal.
 
@@ -259,7 +259,7 @@ Sont des zones de vaccination:
 [^15]: Erratum du 18 août 2025 (RO 2025 512).
 [^16]: Erratum du 18 août 2025 (RO 2025 512).
 [^17]: Nouvelle teneur selon le ch. I de l’O de l’OSAV du 22 oct. 2025, en vigueur depuis le 24 oct. 2025 (RO 2025 637).
-[^18]: Nouvelle teneur selon le ch. I de l’O de l’OSAV du 22 oct. 2025, en vigueur depuis le 24 oct. 2025 (RO 2025 637).
+[^18]: Abrogée par le ch. I de l’O de l’OSAV du 11 mars 2026, avec effet au 1er mai 2026 (RO 2026 116).
 [^19]: Erratum du 18 août 2025 (RO 2025 512).
 [^20]: Erratum du 18 août 2025 (RO 2025 512).
 [^21]: RS 916.441.22
