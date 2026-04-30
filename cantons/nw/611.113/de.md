@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "611.113"
 title: "Regierungsratsbeschluss zur Anwendbarkeit des Gewässerraumabstands"
 lang: "de"
-version: "2025-10-01"
-source: "https://gesetze.nw.ch/api/de/texts_of_law/611.113/versions/1406/show_as_json"
+version: "2026-05-01"
+source: "https://gesetze.nw.ch/api/de/texts_of_law/611.113/versions/1500/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/35001"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Regierungsratsbeschluss<br>zur Anwendbarkeit des Gewässerraumabstands
 
-vom 18.02.2025 (Stand 01.10.2025)
+vom 18.02.2025 (Stand 01.05.2026)
 
 Der Regierungsrat von Nidwalden,
 
@@ -36,7 +36,7 @@ beschliesst:
 | Hergiswil | ab 1. März 2025 nicht mehr anwendbar |
 | Oberdorf | noch anwendbar |
 | Stans | ab 1. März 2025 nicht mehr anwendbar |
-| Stansstad | noch anwendbar |
+| Stansstad | ab 1. Mai 2026 nicht mehr anwendbar \* |
 | Wolfenschiessen | noch anwendbar |
 
 2025-007
@@ -47,6 +47,7 @@ beschliesst:
 |---|---|---|---|---|
 | 18.02.2025 | 01.03.2025 | Erlass | Erstfassung | 2025-007 |
 | 09.09.2025 | 01.10.2025 | Ziff. 1 Abs. 1, Tabelle, "Buochs" / "Anwendbarkeit des Gewässerraumabstands" | geändert | 2025-035 |
+| 21.04.2026 | 01.05.2026 | Ziff. 1 Abs. 1, Tabelle, "Stansstad" / "Anwendbarkeit des Gewässerraumabstands" | geändert | 2026-019 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -54,6 +55,7 @@ beschliesst:
 |---|---|---|---|---|
 | Erlass | 18.02.2025 | 01.03.2025 | Erstfassung | 2025-007 |
 | Ziff. 1 Abs. 1, Tabelle, "Buochs" / "Anwendbarkeit des Gewässerraumabstands" | 09.09.2025 | 01.10.2025 | geändert | 2025-035 |
+| Ziff. 1 Abs. 1, Tabelle, "Stansstad" / "Anwendbarkeit des Gewässerraumabstands" | 21.04.2026 | 01.05.2026 | geändert | 2026-019 |
 
 [^1]: NG 611.1
 [^2]: NG 611.1
