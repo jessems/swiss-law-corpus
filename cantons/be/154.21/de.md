@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "154.21"
 title: "Verordnung über die Gebühren der Kantonsverwaltung"
 lang: "de"
-version: "2026-01-01"
-source: "https://www.lexfind.ch/tolv/257005/de"
+version: "2026-05-01"
+source: "https://www.lexfind.ch/tolv/260028/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22344"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Verordnung
 über die Gebühren der Kantonsverwaltung (Gebührenverordnung; GebV)
-vom 22.02.1995 (Stand 01.01.2026)
+vom 22.02.1995 (Stand 01.05.2026)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 36 bis 38 und 40 bis 42c des Gesetzes vom 10. November
@@ -2922,6 +2922,7 @@ Anhang 04A
 12.11.2025
 19.11.2025
 19.11.2025
+04.03.2026
 
 01.04.2025
 01.04.2025
@@ -2929,6 +2930,7 @@ Anhang 04A
 01.01.2026
 01.01.2026
 01.01.2026
+01.05.2026
 
 Anhang 02H
 Anhang 05A
@@ -2936,6 +2938,7 @@ Anhang 05B
 Anhang 03A
 Anhang 02B
 Anhang 02C
+Anhang 05A
 
 Änderung
 Inhalt geändert
@@ -2963,6 +2966,7 @@ geändert
 Inhalt geändert
 Name und Inhalt
 geändert
+Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
@@ -2998,6 +3002,7 @@ BAG-Fundstelle
 25-096
 25-101
 25-101
+26-010
 
 154.21
 
@@ -4494,6 +4499,7 @@ Anhang 05A
 01.06.2024
 
 Anhang 05A
+Anhang 05A
 Anhang 05B
 Anhang 05B
 Anhang 05B
@@ -4516,6 +4522,7 @@ Anhang 05B
 Anhang 05B
 
 19.02.2025
+04.03.2026
 20.12.1995
 24.04.1996
 20.11.1996
@@ -4538,6 +4545,7 @@ Anhang 05B
 24.04.2024
 
 01.04.2025
+01.05.2026
 01.03.1996
 01.07.1996
 01.01.1997
@@ -4576,7 +4584,6 @@ Anhang 05C
 Anhang 06
 Anhang 06
 Anhang 06
-Anhang 06
 
 19.02.2025
 26.02.1997
@@ -4595,7 +4602,6 @@ Anhang 06
 18.10.1995
 27.11.2002
 20.10.2004
-27.04.2005
 
 01.04.2025
 01.05.1997
@@ -4614,7 +4620,6 @@ Anhang 06
 01.01.1996
 01.01.2003
 01.01.2005
-01.07.2005
 
 Änderung
 Name und Inhalt
@@ -4622,6 +4627,7 @@ geändert
 Inhalt geändert
 Name und Inhalt
 geändert
+Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
@@ -4661,13 +4667,13 @@ Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
-Inhalt geändert
 
 BAG-Fundstelle
 21-127
 22-109
 24-019
 25-018
+26-010
 96-10
 96-35
 97-1
@@ -4705,13 +4711,13 @@ BAG-Fundstelle
 95-86
 03-4
 04-86
-05-35
 
 154.21
 
 36
 
 Element
+Anhang 06
 Anhang 06
 Anhang 06
 Anhang 06
@@ -4742,6 +4748,7 @@ Anhang 07
 Anhang 07
 
 Beschluss
+27.04.2005
 30.06.2010
 09.11.2011
 21.05.2014
@@ -4772,6 +4779,7 @@ Beschluss
 23.10.2019
 
 Inkrafttreten
+01.07.2005
 01.09.2010
 01.01.2012
 01.08.2014
@@ -4816,7 +4824,6 @@ Anhang 08
 Anhang 08
 Anhang 08
 Anhang 08
-Anhang 08
 
 24.11.2021
 20.03.2024
@@ -4832,7 +4839,6 @@ Anhang 08
 26.10.2005
 16.08.2006
 20.06.2007
-29.10.2008
 29.10.2008
 
 01.01.2022
@@ -4850,9 +4856,9 @@ Anhang 08
 01.11.2006
 01.09.2007
 01.01.2009
-01.01.2009
 
 Änderung
+Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
@@ -4897,9 +4903,9 @@ Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
-Inhalt geändert
 
 BAG-Fundstelle
+05-35
 10-60
 11-134
 14-52
@@ -4943,10 +4949,10 @@ BAG-Fundstelle
 06-91
 07-75
 08-124
-08-125
 
 37
 Element
+Anhang 08
 Anhang 08
 Anhang 08
 Anhang 08
@@ -4982,6 +4988,7 @@ Anhang 10
 
 154.21
 Beschluss
+29.10.2008
 14.10.2009
 22.09.2010
 24.11.2010
@@ -5016,6 +5023,7 @@ Beschluss
 15.02.2017
 
 Inkrafttreten
+01.01.2009
 01.01.2010
 01.01.2011
 01.02.2011
@@ -5065,6 +5073,7 @@ Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
+Inhalt geändert
 Name geändert
 Inhalt geändert
 aufgehoben
@@ -5084,6 +5093,7 @@ eingefügt
 Inhalt geändert
 
 BAG-Fundstelle
+08-125
 09-118
 10-76
 10-104
@@ -7818,7 +7828,7 @@ BSG 215.326.2
 
 Anhang 5A: Gebührentarif der Sicherheitsdirektion
 (ohne SVSA und Kapo)
-(Stand 01.04.2025)
+(Stand 01.05.2026)
 Die nachstehenden Gebühren sind in Taxpunkten angegeben. Der Frankenbetrag berechnet sich durch Multiplikation des in Artikel 4 vom allgemeinen Teil
 angegebenen Wertes. Für Gebühren nach Zeitaufwand ist Artikel 8 des allgemeinen Teils anzuwenden.
 Taxpunkte
@@ -7882,8 +7892,8 @@ Sistierung oder Trennung des Einbürgerungsgesuchs
 BSG 121.1
 SR 141.0
 
-50 bis 400
-50 bis 200
+50 bis 1000
+50 bis 1000
 
 120
 80
