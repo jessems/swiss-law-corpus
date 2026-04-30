@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "831.1"
 title: "Einführungsgesetz zu den Bundesgesetzen über die Alters- und Hinterlassenenversicherung und über die Invalidenversicherung"
 lang: "de"
-version: "2014-01-01"
-source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/831.1/versions/2272/show_as_json"
+version: "2026-05-01"
+source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/831.1/versions/3092/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18130"
 format: "lexwork"
 ---
@@ -15,126 +15,101 @@ Einführungsgesetz zu den Bundesgesetzen über die Alters- und Hinterlassenenver
 
 (EG AHVG/IVG)
 
-vom 12.06.2013 (Stand 01.01.2014)
+vom 22.10.2025 (Stand 01.05.2026)
 
 # 1. Allgemeine Bestimmungen
 
-###### § 1 Rechtsform, Sitz, Name
+###### § 1 Name, Rechtsform, Sitz
 
-<sup>1</sup> Die Ausgleichskasse des Kantons Thurgau für die Alters- und Hinterlassenenversicherung (AHV-Ausgleichskasse) und die IV-Stelle des Kantons Thurgau (IV-Stelle) sind öffentlich-rechtliche Anstalten mit eigener Rechtspersönlichkeit und Sitz in Frauenfeld.
+<sup>1</sup> Die Sozialversicherungsanstalt Thurgau ist eine öffentlich-rechtliche Anstalt des Kantons mit eigener Rechtspersönlichkeit. Ihr Name ist «SVA Thurgau». Sie hat ihren Sitz in Frauenfeld.
 
-<sup>2</sup> Sie sind in einem Amt mit dem Namen "Sozialversicherungszentrum Thurgau" zusammengefasst.
+# 2. Organe
 
-###### § 2 Aufgaben
+###### § 6 Organe
 
-<sup>1</sup> Die AHV-Ausgleichskasse und die IV-Stelle nehmen bundesrechtliche Aufgaben wahr, insbesondere gestützt auf das Bundesgesetz über die Alters- und Hinterlassenenversicherung (AHVG)[^1] sowie auf das Bundesgesetz über die Invalidenversicherung (IVG)[^2].
+<sup>1</sup> Organe der SVA Thurgau sind:
 
-<sup>2</sup> Die AHV-Ausgleichskasse und die IV-Stelle sind bei der Erfüllung der bundesrechtlichen Aufgaben von der kantonalen Verwaltung unabhängig.
+- 1. die Verwaltungskommission
 
-<sup>3</sup> Der Kanton kann ihnen mit Zustimmung des Bundes weitere Aufgaben zuweisen.
+## 2.1. Verwaltungskommission
 
-###### § 3 Aufsicht
+###### § 7 Verwaltungskommission
 
-<sup>1</sup> Das vom Regierungsrat bezeichnete Departement übt die Aufsicht über die AHV-Ausgleichskasse und die IV-Stelle aus, soweit diese nicht der Bundesaufsicht unterstehen.
+<sup>1</sup> Die Verwaltungskommission ist das oberste Organ der SVA Thurgau.
 
-<sup>2</sup> Dem Departement obliegen insbesondere die personellen Belange und die Genehmigung der internen Organisation.
+<sup>2</sup> Die Verwaltungskommission besteht aus:
 
-###### § 4 Organe
+- 1. der Präsidentin oder dem Präsidenten
+- 2. vier weiteren Kommissionsmitgliedern
 
-<sup>1</sup> Organe der AHV-Ausgleichskasse sind:
+<sup>3</sup> Die Summe der jährlichen Entschädigung sämtlicher Mitglieder der Verwaltungskommission beträgt maximal 40 % der Jahresbesoldung eines Mitglieds des Regierungsrats.
 
-- 1. die Leiterin oder der Leiter der AHV-Ausgleichskasse;
-- 2. die Gemeindezweigstellen;
-- 3. die externe Revisionsstelle.
+###### § 8 Wahl der Verwaltungskommission
 
-<sup>2</sup> Organe der IV-Stelle sind:
+<sup>1</sup> Der Regierungsrat wählt die Präsidentin oder den Präsidenten und die vier weiteren Mitglieder der Verwaltungskommission für eine Amtsdauer von vier Jahren. Im Übrigen konstituiert sich die Verwaltungskommission selbst. Die Wiederwahl ist zweimal zulässig.
 
-- 1. die Leiterin oder der Leiter der IV-Stelle;
-- 2. die externe Revisionsstelle.
+<sup>2</sup> Die Mitglieder des Grossen Rats, des Regierungsrats, der kantonalen Gerichte und Bezirksgerichte sowie die Mitarbeiterinnen und Mitarbeiter der Verwaltung des Kantons Thurgau, der SVA Thurgau und der AHV-Gemeindezweigstellen dürfen nicht der Verwaltungskommission angehören.
 
-###### § 5 Leitung, Personal
+<sup>3</sup> Bestehende Mitglieder scheiden spätestens fünf Jahre nach Überschreitung des AHV-Referenzalters aus der Verwaltungskommission aus.
 
-<sup>1</sup> Die Chefin oder der Chef des Sozialversicherungszentrums Thurgau ist Leiterin oder Leiter der AHV-Ausgleichskasse und der IV-Stelle.
+<sup>4</sup> Die Mitglieder der Verwaltungskommission
 
-<sup>2</sup> Der Regierungsrat bestimmt die Aufgaben und Befugnisse der Chefin oder des Chefs des Sozialversicherungszentrums Thurgau, sofern sie nicht durch Bundesrecht geregelt sind.
+- 1. verfügen über einen guten Ruf,
+- 2. legen ihre Interessenbindungen jederzeit vollständig offen und
+- 3. bieten Gewähr für eine einwandfreie Geschäftstätigkeit.
 
-<sup>3</sup> Die Anstellung des Personals richtet sich nach den personalrechtlichen Bestimmungen für das Staatspersonal.
+Der Regierungsrat erlässt hierzu Vorschriften.
 
-###### § 6 Gemeindezweigstellen
+<sup>5</sup> Die Finanzkontrolle prüft die Interessenbindung jährlich und die Einhaltung der Vorschriften für die Gewähr einer einwandfreien Geschäftstätigkeit mindestens alle vier Jahre.
 
-<sup>1</sup> Jede Gemeinde führt eine Zweigstelle der AHV-Ausgleichskasse, welche die vom Regierungsrat festgelegten Aufgaben und Befugnisse wahrnimmt.
+<sup>6</sup> Sie teilt ihre Prüfungsergebnisse dem Regierungsrat mit.
 
-<sup>2</sup> Das Departement kann eine gemeinsame Zweigstelle für mehrere Gemeinden bewilligen.
+###### § 9 Aufgaben der Verwaltungskommission
 
-<sup>3</sup> Die Zweigstellen unterliegen der direkten fachlichen Aufsicht und Weisungsbefugnis der AHV-Ausgleichskasse.
+<sup>1</sup> Der Verwaltungskommission obliegen folgende Aufgaben:
 
-###### § 7 Revisionsstelle
+- 1. Ernennung der Direktorin oder des Direktors der SVA Thurgau
+- 8. Erlass eines Geschäftsreglements, eines privatrechtlichen Personalreglements und eines Reglements über die Entschädigung der Verwaltungskommission
 
-<sup>1</sup> Der Regierungsrat bestimmt die Revisionsstelle, welche die Voraussetzungen der vom Bund erlassenen Vorschriften zu erfüllen hat.
+## 2.2. Geschäftsleitung
 
-###### § 8 Arbeitgeberkontrolle
+## 2.3. Externe Revisionsstelle
 
-<sup>1</sup> Die Arbeitgeberkontrolle obliegt der AHV-Ausgleichskasse. Diese kann geeignete Dritte beiziehen.
-
-# 2. Finanzierung
-
-###### § 9 Kosten der AHV-Ausgleichskasse
-
-<sup>1</sup> Die Kosten der AHV-Ausgleichskasse werden durch Verwaltungskostenbeiträge gemäss Art. 69 AHVG gedeckt, soweit Bundesaufgaben wahrgenommen werden.
-
-<sup>2</sup> Der Kanton trägt die Kosten der von ihm übertragenen Aufgaben, soweit nichts anderes bestimmt ist.
-
-###### § 10 Verwaltungskostenbeiträge
-
-<sup>1</sup> Die Mitglieder der AHV-Ausgleichskasse bezahlen unter Berücksichtigung des Aufwandes und ihrer wirtschaftlichen Leistungsfähigkeit Beiträge an die Verwaltungskosten.
-
-<sup>2</sup> Der Regierungsrat legt unter Berücksichtigung der vom Bund erlassenen Vorschriften die Verwaltungskostenbeiträge fest.
-
-<sup>3</sup> Die Gemeinden erhalten einen angemessenen Beitrag an die Kosten ihrer Zweigstellen.
-
-###### § 11 Erlass von Beiträgen
-
-<sup>1</sup> Die AHV-Ausgleichskasse entscheidet über Gesuche um Herabsetzung oder Erlass von Beiträgen. Anzuhörende Behörde gemäss Art. 11 Abs. 2 AHVG ist das Departement.
-
-<sup>2</sup> Der Kanton bezahlt die erlassenen Versicherungsbeiträge.
-
-###### § 12 Kosten der IV-Stelle
-
-<sup>1</sup> Die Kosten der IV-Stelle werden durch Kostenvergütungen gemäss Art. 67 IVG gedeckt, soweit Bundesaufgaben wahrgenommen werden.
-
-<sup>2</sup> Der Kanton trägt die Kosten der von ihm übertragenen Aufgaben, soweit nichts anderes bestimmt ist.
-
-# 3. Haftung und Rückgriff
-
-###### § 13 Haftung
-
-<sup>1</sup> Die Haftung für Schäden aus der bundesrechtlichen Tätigkeit der AHV-Ausgleichskasse und ihrer Zweigstellen sowie der IV-Stelle richtet sich nach Bundesrecht.
-
-<sup>2</sup> Die Haftung des Kantons für Schäden aus der Erfüllung von Aufgaben, die vom Kanton an die AHV-Ausgleichskasse oder die IV-Stelle übertragen wurden, richtet sich nach dem Gesetz über die Verantwortlichkeit (Verantwortlichkeitsgesetz)[^3].
-
-###### § 14 Rückgriff
-
-<sup>1</sup> Der Rückgriff auf Gemeinden oder fehlbare Personen richtet sich nach dem Verantwortlichkeitsgesetz.
+# 3. Beiträge
 
 # 4. Schlussbestimmungen
 
-###### § 15 Aufhebung bisherigen Rechtes
+###### § 15 Arbeitsverhältnisse, die auf die SVA Thurgau übergehen
 
-<sup>1</sup> Das Gesetz über die Einführung der eidgenössischen Alters- und Hinterlassenenversicherung im Kanton Thurgau vom 6. Dezember 1947 wird aufgehoben.
+<sup>1</sup> Die Arbeitsverhältnisse der beim Sozialversicherungszentrum Thurgau tätigen Arbeitnehmerinnen und Arbeitnehmer gehen mit Inkrafttreten dieses Gesetzes auf die SVA Thurgau über.
 
-###### § 16 Inkrafttreten
+<sup>2</sup> Gekündigte Arbeitsverhältnisse, deren Kündigungsfristen erst nach Inkrafttreten dieses Gesetzes enden, gehen ebenfalls auf die SVA Thurgau über. Die Kündigungsfristen laufen unverändert weiter.
 
-<sup>1</sup> Dieses Gesetz tritt auf einen durch den Regierungsrat zu bestimmenden Zeitpunkt in Kraft[^4].
+<sup>3</sup> Befinden sich Arbeitnehmerinnen oder Arbeitnehmer im Kündigungsschutz, gehen ihre Arbeitsverhältnisse ebenfalls auf die SVA Thurgau über. Die entsprechenden Fristen laufen unverändert weiter.
 
-25/2013
+<sup>4</sup> Wer nicht einverstanden ist, dass sein Arbeitsverhältnis auf die SVA Thurgau übergeht, hat dies vorgängig schriftlich anzuzeigen.
+
+<sup>5</sup> Den Arbeitnehmerinnen und Arbeitnehmern der bisherigen Anstalten wird beim Übertritt ins Arbeitsverhältnis mit der SVA Thurgau die bei der Verwaltung des Kantons Thurgau geleistete Dienstzeit angerechnet.
+
+###### § 16 Arbeitsverhältnisse, die nicht auf die SVA Thurgau übergehen
+
+<sup>1</sup> Folgende Arbeitsverhältnisse gehen nicht auf die SVA Thurgau über:
+
+- 1. befristete Arbeitsverhältnisse, die am Tag vor Inkrafttreten dieses Gesetzes enden
+- 2. vom Sozialversicherungszentrum Thurgau auf den Tag vor Inkrafttreten dieses Gesetzes gekündigte Arbeitsverhältnisse
+- 3. Arbeitsverhältnisse, die mit Ablauf der maximalen Lohnfortzahlung infolge Unfall oder Krankheit am Tag vor Inkrafttreten dieses Gesetzes enden
+- 4. Arbeitsverhältnisse, die mit der Vollendung des 65. Altersjahres am Tag vor Inkrafttreten dieses Gesetzes enden
+
+###### § 17 Austausch zwischen dem Personalamt und der SVA Thurgau
+
+<sup>1</sup> Die SVA Thurgau meldet dem Personalamt des Kantons Thurgau sämtliche Arbeitsverhältnisse, die nicht übernommen werden und die nicht unter § 16 fallen.
+
+<sup>2</sup> Sie übernimmt vom Personalamt des Kantons Thurgau die Personaldossiers derjenigen Arbeitnehmerinnen und Arbeitnehmer, deren Arbeitsverhältnisse auf sie übergehen.
+
+44/2025
 
 # Änderungstabelle - Nach Paragraph
 
 | Element | Beschluss | Inkrafttreten | Änderung | Amtsblatt |
 |---|---|---|---|---|
-| Erlass | 12.06.2013 | 01.01.2014 | Erstfassung | 25/2013 |
-
-[^1]: SR 831.10
-[^2]: SR 831.20
-[^3]: RB 170.3
-[^4]: In Kraft getreten auf den 1. Januar 2014, vom Bund genehmigt am 14. Oktober 2013.
+| Erlass | 22.10.2025 | 01.05.2026 | Erstfassung | 44/2025 |
