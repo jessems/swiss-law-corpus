@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "253.112"
 title: "Verordnung über den Vollzug von Strafen und Massnahmen"
 lang: "de"
-version: "2024-07-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/253.112/versions/3620/show_as_json"
+version: "2026-05-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/253.112/versions/3937/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33106"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über den Vollzug von Strafen und Massnahmen
 
 (Strafvollzugsverordnung, SMV)
 
-Vom 23.09.2020 (Stand 01.07.2024)
+Vom 23.09.2020 (Stand 01.05.2026)
 
 Der Regierungsrat des Kantons Aargau,
 
@@ -54,7 +54,8 @@ beschliesst:
 - e) die Rechtshilfe im Rahmen des Vollzugs von Strafen und Massnahmen,
 - f) die Information von Personen, Institutionen und Amtsstellen, die mit der Behandlung, Betreuung oder Kontrolle von Personen im Straf- und Massnahmenvollzug betraut sind,
 - g) die Überwachung des Vollzugs der bei bedingten Strafen erteilten Weisungen (Art. 94 des Schweizerischen Strafgesetzbuches (StGB) vom 21. Dezember 1937)[^5],
-- h) die Bewährungshilfe.
+- h) \* die Bewährungshilfe,
+- i) \* die Durchführung der erkennungsdienstlichen Erfassung gemäss Art. 260 der Schweizerischen Strafprozessordnung (Strafprozessordnung, StPO) vom 5. Oktober 2007[^6] auf Anordnung durch die Kantonspolizei, die Staatsanwaltschaft oder die Gerichte.
 
 <sup>3</sup> Als Rechtsmittelinstanz beurteilt das AJV Beschwerden gegen Entscheide der Leitungen der Vollzugsanstalten betreffend den Straf- und Massnahmenvollzug.
 
@@ -105,7 +106,7 @@ beschliesst:
 
 ###### § 10 5. Weitere Vollzugsanstalten
 
-<sup>1</sup> Das DVI entscheidet über den Fortbestand, den Um- und Ausbau bestehender und die Schaffung neuer Einrichtungen für den Vollzug aller Arten von freiheitsentziehenden Sanktionen. Die Zuständigkeit des Grossen Rats gemäss § 16 EG StPO sowie den §§ 28 und 29 des Gesetzes über die wirkungsorientierte Steuerung von Aufgaben und Finanzen (GAF) vom 5. Juni 2012[^6] bleiben vorbehalten.
+<sup>1</sup> Das DVI entscheidet über den Fortbestand, den Um- und Ausbau bestehender und die Schaffung neuer Einrichtungen für den Vollzug aller Arten von freiheitsentziehenden Sanktionen. Die Zuständigkeit des Grossen Rats gemäss § 16 EG StPO sowie den §§ 28 und 29 des Gesetzes über die wirkungsorientierte Steuerung von Aufgaben und Finanzen (GAF) vom 5. Juni 2012[^7] bleiben vorbehalten.
 
 ###### § 11 6. Psychiatrische Klinik Königsfelden und andere Massnahmenvollzugsanstalten
 
@@ -125,7 +126,7 @@ beschliesst:
 
 ###### § 13 2. Sicherung des Straf- und Massnahmenvollzugs
 
-<sup>1</sup> Zur Sicherung des Straf- und Massnahmenvollzugs können die urteilende Behörde oder das AJV auch eine Sicherheitsleistung der einzuweisenden Person anordnen. Die Art. 237–240 StPO[^7] gelten sinngemäss.
+<sup>1</sup> Zur Sicherung des Straf- und Massnahmenvollzugs können die urteilende Behörde oder das AJV auch eine Sicherheitsleistung der einzuweisenden Person anordnen. Die Art. 237–240 StPO[^8] gelten sinngemäss.
 
 ###### § 14 3. Vorladung
 
@@ -696,9 +697,9 @@ beschliesst:
 
 ###### § 75 e) Justizvollzugsanstalt Lenzburg und Jugendheim Aarburg
 
-<sup>1</sup> Das Disziplinarwesen für Gefangene der Justizvollzugsanstalt Lenzburg richtet sich nach der Verordnung über die Organisation der Justizvollzugsanstalt Lenzburg[^8].
+<sup>1</sup> Das Disziplinarwesen für Gefangene der Justizvollzugsanstalt Lenzburg richtet sich nach der Verordnung über die Organisation der Justizvollzugsanstalt Lenzburg[^9].
 
-<sup>2</sup> Das Disziplinarwesen für Insassen des Jugendheims Aarburg richtet sich nach der Verordnung über die Organisation des Jugendheims Aarburg[^9].
+<sup>2</sup> Das Disziplinarwesen für Insassen des Jugendheims Aarburg richtet sich nach der Verordnung über die Organisation des Jugendheims Aarburg[^10].
 
 ###### § 76 11. Austritt
 
@@ -785,6 +786,14 @@ beschliesst:
 <sup>1</sup> Das Amt für Migration und Integration Kanton Aargau (MIKA) ist zuständig für den Vollzug der Landesverweisungen (Art. 66a und 66a<sup>bis</sup> StGB) und für den Entscheid über den Aufschub des Vollzugs der obligatorischen Landesverweisung (Art. 66d StGB).
 
 <sup>2</sup> Das AJV teilt dem MIKA den Zeitpunkt der bedingten oder endgültigen Entlassung aus dem Sanktionenvollzug rechtzeitig mit.
+
+###### § 89a \* DNA-Analyse
+
+<sup>1</sup> Die Gerichte und die Staatsanwaltschaft stellen Entscheide über die Abnahme von DNA-Proben und das Erstellen von DNA-Profilen gemäss Art. 257 StPO nach Eintritt der Rechtskraft der Kantonspolizei zu.
+
+<sup>2</sup> Die Kantonspolizei lädt die verurteilte Person zur Abnahme der DNA-Probe vor.
+
+<sup>3</sup> Leistet die verurteilte Person der Vorladung gemäss Absatz 2 keine Folge oder ist ihr Aufenthaltsort unbekannt, erlässt die ursprünglich für das Verfahren zuständige Staatsanwaltschaft einen Vorführungsbefehl.
 
 # 11. Strafregister
 
@@ -894,6 +903,9 @@ Trivigno
 | 13.03.2024 | 01.07.2024 | Ingress | geändert | 2024/04-03 |
 | 13.03.2024 | 01.07.2024 | § 94 | aufgehoben | 2024/04-03 |
 | 13.03.2024 | 01.07.2024 | § 97 Abs. 6 | geändert | 2024/04-03 |
+| 04.03.2026 | 01.05.2026 | § 3 Abs. 2, lit. h) | geändert | 2026/03-04 |
+| 04.03.2026 | 01.05.2026 | § 3 Abs. 2, lit. i) | eingefügt | 2026/03-04 |
+| 04.03.2026 | 01.05.2026 | § 89a | eingefügt | 2026/03-04 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -901,6 +913,9 @@ Trivigno
 |---|---|---|---|---|
 | Erlass | 23.09.2020 | 01.01.2021 | Erstfassung | 2020/15-13 |
 | Ingress | 13.03.2024 | 01.07.2024 | geändert | 2024/04-03 |
+| § 3 Abs. 2, lit. h) | 04.03.2026 | 01.05.2026 | geändert | 2026/03-04 |
+| § 3 Abs. 2, lit. i) | 04.03.2026 | 01.05.2026 | eingefügt | 2026/03-04 |
+| § 89a | 04.03.2026 | 01.05.2026 | eingefügt | 2026/03-04 |
 | § 94 | 13.03.2024 | 01.07.2024 | aufgehoben | 2024/04-03 |
 | § 97 Abs. 6 | 13.03.2024 | 01.07.2024 | geändert | 2024/04-03 |
 
@@ -909,7 +924,8 @@ Trivigno
 [^3]: SAR 271.200
 [^4]: SAR 253.020
 [^5]: SR 311.0
-[^6]: SAR 612.300
-[^7]: SR 312.0
-[^8]: SAR 253.331
-[^9]: SAR 253.371
+[^6]: SR 312.0
+[^7]: SAR 612.300
+[^8]: SR 312.0
+[^9]: SAR 253.331
+[^10]: SAR 253.371
