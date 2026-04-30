@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "172.2"
 title: "Gesetz über das Personal des Staates Wallis"
 lang: "de"
-version: "2020-01-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/172.2/versions/2604/show_as_json"
+version: "2026-05-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/172.2/versions/3602/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18969"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über das Personal des Staates Wallis
 
 (kGPers)
 
-vom 19.11.2010 (Stand 01.01.2020)
+vom 19.11.2010 (Stand 01.05.2026)
 
 Der Grosse Rat des Kantons Wallis
 
@@ -461,8 +461,8 @@ verordnet:
 
 <sup>1</sup> Die Dienstverhältnisse enden ohne Kündigung:
 
-- a) \* am Ende des laufenden Monats, in dem der Angestellte das gesetzliche AHV-Alter erreicht, das Arbeitsverhältnis kann höchstens bis zum 70. Altersjahr verlängert werden, der Staatsrat legt die Ausführungsbestimmungen auf dem Verordnungswege fest;
-- a<sup>bis</sup>) \* für das Personal der Strafanstalten und der Kantonspolizei am Ende des laufenden Monats, in dem der Angestellte zwei Jahre später das gesetzliche AHV-Alter erreicht, das Arbeitsverhältnis kann höchstens bis zum 70. Altersjahr verlängert werden, der Staatsrat legt die Ausführungsbestimmungen auf dem Verordnungswege fest;
+- a) \* am Ende des Monats, in dem der Angestellte das AHV-Referenzalter erreicht, das Dienstverhältnis kann höchstens bis zum 70. Altersjahr verlängert werden. Der Staatsrat legt die Ausführungsbestimmungen auf dem Verordnungsweg fest;
+- a<sup>bis</sup>) \* für das Personal der Strafanstalten und der Kantonspolizei am Ende des Monats, in dem der Angestellte 2 Jahre später das AHV-Referenzalter erreicht, das Dienstverhältnis kann höchstens bis zum 70. Altersjahr verlängert werden. Der Staatsrat legt die Ausführungsbestimmungen auf dem Verordnungsweg fest;
 - b) beim Tod des Angestellten;
 - c) drei Monate nach dem Verschwinden des Angestellten in Todesgefahr oder bei Nachrichtenlosigkeit;
 - d) bei Ablauf eines zeitlich befristeten Vertrages unter Vorbehalt einer allfälligen Verlängerung.
@@ -511,7 +511,9 @@ verordnet:
 
 <sup>3</sup> Die Kündigungsfrist beträgt sechs Monate auf Ende eines Monats.
 
-<sup>4</sup> Unter Vorbehalt des nachfolgenden Absatzes hat der Angestellte, dessen Dienstverhältnis aufgehoben wird, Anspruch auf eine Entschädigung, die aufgrund des Alters und der Anzahl Dienstjahre berechnet wird und deren Betrag höchstens einem Jahresgehalt entspricht.
+<sup>4</sup> Unter Vorbehalt des nachfolgenden Absatzes hat der Angestellte, dessen Dienstverhältnis aufgehoben wird, Anspruch auf eine Entschädigung, die auf der Grundlage des Alters und der Anzahl Dienstjahre berechnet wird und deren Betrag höchstens 6 Monatsgehältern entspricht. \*
+
+<sup>4<sup>bis</sup></sup> Die Entschädigung wird anteilig gekürzt oder gestrichen, wenn der Angestellte während der Entschädigungsdauer eine neue Stelle findet. \*
 
 <sup>5</sup> Die Entschädigung ist nicht geschuldet, wenn der Angestellte das Angebot einer Stelle, deren Entlöhnung jener der aufgehobenen Stelle entspricht, ausgeschlagen hat, oder wenn der Staat dem Angestellten eine Stelle mit vergleichbaren Bedingungen wie bisher bei einem anderen öffentlichen oder privaten Arbeitgeber verschaffte.
 
@@ -665,6 +667,10 @@ CSW BO/Abl. 48/2010, 27/2011
 | 09.05.2019 | 01.01.2020 | Titel T1 | eingefügt | RO/AGS 2020-007, 2020-008 |
 | 09.05.2019 | 01.01.2020 | Art. T1-1 | eingefügt | RO/AGS 2020-007, 2020-008 |
 | 09.05.2019 | 01.01.2020 | Art. T1-2 | eingefügt | RO/AGS 2020-007, 2020-008 |
+| 19.12.2025 | 01.05.2026 | Art. 55 Abs. 1, a) | geändert | RO/AGS 2026-058 |
+| 19.12.2025 | 01.05.2026 | Art. 55 Abs. 1, a<sup>bis</sup>) | geändert | RO/AGS 2026-058 |
+| 19.12.2025 | 01.05.2026 | Art. 61 Abs. 4 | geändert | RO/AGS 2026-058 |
+| 19.12.2025 | 01.05.2026 | Art. 61 Abs. 4<sup>bis</sup> | eingefügt | RO/AGS 2026-058 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -711,11 +717,15 @@ CSW BO/Abl. 48/2010, 27/2011
 | Art. 39 Abs. 1 | 09.05.2019 | 01.01.2020 | geändert | RO/AGS 2020-007, 2020-008 |
 | Art. 51 | 14.12.2018 | 01.01.2020 | aufgehoben | RO/AGS 2019-105, 2019-106 |
 | Art. 55 Abs. 1, a) | 14.12.2018 | 01.01.2020 | geändert | RO/AGS 2019-105, 2019-106 |
+| Art. 55 Abs. 1, a) | 19.12.2025 | 01.05.2026 | geändert | RO/AGS 2026-058 |
 | Art. 55 Abs. 1, a<sup>bis</sup>) | 14.12.2018 | 01.01.2020 | eingefügt | RO/AGS 2019-105, 2019-106 |
+| Art. 55 Abs. 1, a<sup>bis</sup>) | 19.12.2025 | 01.05.2026 | geändert | RO/AGS 2026-058 |
 | Art. 57 Abs. 2 | 14.12.2018 | 01.01.2020 | geändert | RO/AGS 2019-105, 2019-106 |
 | Art. 58 Abs. 3 | 10.11.2016 | 17.03.2017 | eingefügt | BO/Abl. 49/2016, 11/2017 |
 | Art. 60 Abs. 1 | 14.12.2018 | 01.01.2020 | geändert | RO/AGS 2019-105, 2019-106 |
 | Art. 60 Abs. 2 | 14.12.2018 | 01.01.2020 | geändert | RO/AGS 2019-105, 2019-106 |
+| Art. 61 Abs. 4 | 19.12.2025 | 01.05.2026 | geändert | RO/AGS 2026-058 |
+| Art. 61 Abs. 4<sup>bis</sup> | 19.12.2025 | 01.05.2026 | eingefügt | RO/AGS 2026-058 |
 | Art. 65 | 09.05.2019 | 01.01.2020 | aufgehoben | RO/AGS 2020-007, 2020-008 |
 | Titel 6a | 09.05.2019 | 01.01.2020 | eingefügt | RO/AGS 2020-007, 2020-008 |
 | Art. 67a | 09.05.2019 | 01.01.2020 | eingefügt | RO/AGS 2020-007, 2020-008 |

@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "172.2"
 title: "Gesetz über das Personal des Staates Wallis"
 lang: "fr"
-version: "2020-01-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/172.2/versions/2604/show_as_json"
+version: "2026-05-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/172.2/versions/3602/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18969"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Loi<br>sur le personnel de l'Etat du Valais
 
 (LcPers)
 
-du 19.11.2010 (état 01.01.2020)
+du 19.11.2010 (état 01.05.2026)
 
 Le Grand Conseil du canton du Valais
 
@@ -461,8 +461,8 @@ ordonne:
 
 <sup>1</sup> Les rapports de service prennent fin sans résiliation:
 
-- a) \* à la fin du mois au cours duquel l’employé atteint l’âge légal AVS, les rapports de service pouvant être prolongés au maximum jusqu’à 70 ans et le Conseil d’Etat fixant les modalités d’application par voie d’ordonnance;
-- a<sup>bis</sup>) \* pour le personnel des établissements pénitentiaires et de la police cantonale, à la fin du mois au cours duquel l’employé atteint l’âge légal AVS avec une anticipation de 2 ans, les rapports de service pouvant être prolongés au maximum jusqu’à 70 ans et le Conseil d’Etat fixant les modalités d’application par voie d’ordonnance;
+- a) \* à la fin du mois au cours duquel l’employé atteint l’âge de référence AVS, les rapports de service pouvant être prolongés au maximum jusqu’à 70 ans. Le Conseil d’Etat fixe les modalités d’application par voie d’ordonnance;
+- a<sup>bis</sup>) \* pour le personnel des établissements pénitentiaires et de la police cantonale, à la fin du mois au cours duquel l’employé atteint l’âge de référence AVS avec une anticipation de 2 ans, les rapports de service pouvant être prolongés au maximum jusqu’à 70 ans. Le Conseil d’Etat fixe les modalités d’application par voie d’ordonnance;
 - b) au décès de l'employé;
 - c) trois mois après la disparition de l'employé en danger de mort ou sans nouvelles de sa part;
 - d) à l'expiration de la durée du contrat de durée déterminée, sous réserve d'une éventuelle prolongation.
@@ -511,7 +511,9 @@ ordonne:
 
 <sup>3</sup> Le délai de résiliation est de six mois pour la fin d’un mois.
 
-<sup>4</sup> Sous réserve de l’alinéa suivant, l’employé dont les rapports de service sont résiliés a droit à une indemnité calculée en fonction de l’âge et du nombre d’années de service et dont le montant maximal est égal à une année de traitement.
+<sup>4</sup> Sous réserve de l’alinéa suivant, l’employé dont les rapports de service sont résiliés a droit à une indemnité calculée en fonction de l’âge et du nombre d’années de service et dont le montant maximal est égal à 6 mois de traitement. \*
+
+<sup>4<sup>bis</sup></sup> L’indemnité est réduite en proportion ou supprimée lorsque l’employé retrouve un emploi durant la durée d’indemnisation. \*
 
 <sup>5</sup> L’indemnité n’est pas due lorsque l’employé a refusé une offre de poste équivalent au poste supprimé sur le plan de la rémunération, ou si l’Etat a procuré à l’employé un emploi auprès d’un autre employeur public ou privé, à des conditions comparables à celles dont il bénéficiait.
 
@@ -665,6 +667,10 @@ RCV BO/Abl. 48/2010, 27/2011
 | 09.05.2019 | 01.01.2020 | Titre T1 | introduit | RO/AGS 2020-007, 2020-008 |
 | 09.05.2019 | 01.01.2020 | Art. T1-1 | introduit | RO/AGS 2020-007, 2020-008 |
 | 09.05.2019 | 01.01.2020 | Art. T1-2 | introduit | RO/AGS 2020-007, 2020-008 |
+| 19.12.2025 | 01.05.2026 | Art. 55 al. 1, a) | modifié | RO/AGS 2026-058 |
+| 19.12.2025 | 01.05.2026 | Art. 55 al. 1, a<sup>bis</sup>) | modifié | RO/AGS 2026-058 |
+| 19.12.2025 | 01.05.2026 | Art. 61 al. 4 | modifié | RO/AGS 2026-058 |
+| 19.12.2025 | 01.05.2026 | Art. 61 al. 4<sup>bis</sup> | introduit | RO/AGS 2026-058 |
 
 # Tableau des modifications par disposition
 
@@ -711,11 +717,15 @@ RCV BO/Abl. 48/2010, 27/2011
 | Art. 39 al. 1 | 09.05.2019 | 01.01.2020 | modifié | RO/AGS 2020-007, 2020-008 |
 | Art. 51 | 14.12.2018 | 01.01.2020 | abrogé | RO/AGS 2019-105, 2019-106 |
 | Art. 55 al. 1, a) | 14.12.2018 | 01.01.2020 | modifié | RO/AGS 2019-105, 2019-106 |
+| Art. 55 al. 1, a) | 19.12.2025 | 01.05.2026 | modifié | RO/AGS 2026-058 |
 | Art. 55 al. 1, a<sup>bis</sup>) | 14.12.2018 | 01.01.2020 | introduit | RO/AGS 2019-105, 2019-106 |
+| Art. 55 al. 1, a<sup>bis</sup>) | 19.12.2025 | 01.05.2026 | modifié | RO/AGS 2026-058 |
 | Art. 57 al. 2 | 14.12.2018 | 01.01.2020 | modifié | RO/AGS 2019-105, 2019-106 |
 | Art. 58 al. 3 | 10.11.2016 | 17.03.2017 | introduit | BO/Abl. 49/2016, 11/2017 |
 | Art. 60 al. 1 | 14.12.2018 | 01.01.2020 | modifié | RO/AGS 2019-105, 2019-106 |
 | Art. 60 al. 2 | 14.12.2018 | 01.01.2020 | modifié | RO/AGS 2019-105, 2019-106 |
+| Art. 61 al. 4 | 19.12.2025 | 01.05.2026 | modifié | RO/AGS 2026-058 |
+| Art. 61 al. 4<sup>bis</sup> | 19.12.2025 | 01.05.2026 | introduit | RO/AGS 2026-058 |
 | Art. 65 | 09.05.2019 | 01.01.2020 | abrogé | RO/AGS 2020-007, 2020-008 |
 | Titre 6a | 09.05.2019 | 01.01.2020 | introduit | RO/AGS 2020-007, 2020-008 |
 | Art. 67a | 09.05.2019 | 01.01.2020 | introduit | RO/AGS 2020-007, 2020-008 |
