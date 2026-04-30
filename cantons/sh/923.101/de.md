@@ -3,8 +3,8 @@ jurisdiction: "SH"
 number: "923.101"
 title: "Verordnung über die Fischerei"
 lang: "de"
-version: "2021-09-01"
-source: "https://www.lexfind.ch/tolv/246422/de"
+version: "2026-05-01"
+source: "https://www.lexfind.ch/tolv/260049/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14638"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Kanton Schaffhausen
 923.101
 
 Verordnung über die Fischerei
-Vom 30. November 1993 (Stand 1. September 2021)
+Vom 30. November 1993 (Stand 1. Mai 2026)
 Der Regierungsrat des Kantons Schaffhausen,
 in Ausführung des Bundesgesetzes über die Fischerei vom 21. Juni 1991,
 der Übereinkunft zwischen der Schweiz, Baden und Elsass-Lothringen über
@@ -227,21 +227,37 @@ Ausübung des Fischfanges in Pachtreviere ein.
 1
 
 § 13
-
-Verpachtung
-
-Das Departement des Innern verpachtet die Fischereireviere an die meistbietende Person oder, sofern es im Interesse der fischereilichen Bewirtschaftung liegt, aus freier Hand. Es ist berechtigt, bestimmte Reviere zeitweise oder dauernd von der Verpachtung auszunehmen.
 1
 
-Die Verpachtungen sind spätestens Mitte Dezember durchzuführen. Sie
-sind mindestens 14 Tage vorher im Amtsblatt zu veröffentlichen.
-2
+Das Departement des Innern verpachtet die Fischereireviere *
+
+a. *
+b. *
 
 4
+
+Verpachtung
+an die meistbietende Person, sofern ein angemessenes Pachtangebot eingereicht wurde oder
+aus freier Hand, sofern es im Interesse der fischereilichen Bewirtschaftung liegt.
 
 Kanton Schaffhausen
 
 923.101
+
+Ein Pachtangebot gilt als angemessen, wenn es sich im Rahmen der im
+Kanton für vergleichbare Reviere erzielten Pachtpreise bewegt und nicht in
+einem offensichtlichen Missverhältnis zur Ertrags- und Nutzungsmöglichkeit
+des Reviers steht. *
+1bis
+
+Das Departement des Innern ist berechtigt, bestimmte Reviere zeitweise
+oder dauernd von der Verpachtung auszunehmen, namentlich wenn bei der
+Pachtausschreibung kein angemessenes Pachtangebot eingereicht wurde. *
+2
+
+Die Verpachtungen sind grundsätzlich spätestens Mitte Dezember durchzuführen und mindestens 14 Tage vorher im Amtsblatt zu veröffentlichen.
+Wird bis zum genannten Zeitpunkt kein oder kein angemessenes Pachtangebot eingereicht, kann das Departement des Innern unabhängig eines Zeitpunkts und einer Frist weitere Ausschreibungen im Amtsblatt veröffentlichen. *
+2bis
 
 Bei vorzeitigem Erlöschen (§ 15) oder bei Auflösung des Pachtvertrages
 (§ 16) kann das Departement des Innern das Revier für die restliche Vertragsdauer ohne öffentliche Ausschreibung sofort neu verpachten, wenn die
@@ -276,6 +292,12 @@ eine Fischereivereinigung mit deren Auflösung.
 Das Departement des Innern kann der Familie einer verstorbenen Pächterin oder eines verstorbenen Pächters die Fortdauer der Pacht bis zum Vertragsablauf einräumen.
 2
 
+5
+
+923.101
+
+Kanton Schaffhausen
+
 Bei vorzeitigem Vertragsende wird der Pachtzins für das begonnene Pachtjahr nicht zurückerstattet. In Härtefällen kann das Departement des Innern
 die Rückzahlung bewilligen.
 3
@@ -295,12 +317,8 @@ die zweite Jahreshälfte, so wird der Pachtzins für das begonnene Pachtjahr
 nicht zurückerstattet.
 2
 
-5
-
-923.101
 § 17
 
-Kanton Schaffhausen
 Ausschluss der Staatshaftung
 
 Die Verpachtung der Reviere erfolgt ohne Garantie für den Fischbestand.
@@ -328,7 +346,12 @@ können nicht mehr als zwei Reviere gleichzeitig pachten. Dagegen können
 Teile eines Reviers im Einverständnis mit der Fischereiaufsicht zur Bewirtschaftung an Dritte abgetreten werden.
 1
 
+6
+
+Kanton Schaffhausen
 § 20
+
+923.101
 
 Fischereikarten
 
@@ -356,12 +379,7 @@ einzusetzenden Fische (§ 43) nicht übersteigen. Bei dieser Berechnung wird
 die eigene Karte der Pächterin oder des Pächters mit dem durchschnittlichen Preis der ausgegebenen Karten bewertet.
 4
 
-6
-
-Kanton Schaffhausen
 § 21
-
-923.101
 
 Beizug von Hilfspersonen bei der Netzfischerei
 
@@ -385,6 +403,12 @@ Erteilung des Patentes
 Das Sekretariat des Departementes des Innern bezeichnet – unabhängig
 von bestehenden Pachtverträgen – bestimmte Uferstrecken für die Ausübung der Patentfischerei und gibt Angelpatente ab.
 1
+
+7
+
+923.101
+
+Kanton Schaffhausen
 
 Mit Ausnahme von Wochenkarten können Angelpatente nur an Personen
 mit Wohnsitz in der Schweiz oder in Büsingen abgegeben werden.
@@ -434,11 +458,6 @@ für Jugendliche zwischen 10 und 16 Jahren:
 Fr. 80.00
 Fr. 100.00
 Fr. 20.00
-7
-
-923.101
-
-Kanton Schaffhausen
 
 Ist das Patent bis zum 31. Dezember gültig, so erhöhen sich die Ansätze
 gemäss Abs. 1 um Fr. 50.00, für Jugendliche um Fr. 15.00.
@@ -455,6 +474,12 @@ Anwendbarkeit dieser Verordnung
 
 Die Bestimmungen dieser Verordnung gelten auch für die Ausübung privater Fischereirechte. Ausgenommen sind die §§ 12–24, 28, 31 und 44.
 1
+
+8
+
+Kanton Schaffhausen
+
+923.101
 
 3 Fangausübung und Fanggeräte
 § 26
@@ -489,13 +514,8 @@ ganze Jahr von 04:00 bis 24:00 Uhr gestattet. In der übrigen Zeit können
 diese Fanggeräte belassen werden, soweit zu ihrem Betrieb keine menschliche Arbeit erforderlich ist.
 2
 
-8
-
-Kanton Schaffhausen
 § 28
 1
-
-923.101
 
 Zeitliche Beschränkungen: Patentfischerei
 
@@ -519,8 +539,12 @@ Fischereikarteninhaberinnen und -inhaber dürfen Ruder- und Motorboote
 verwenden; die Benützung von Paddelbooten, Gummibooten und dergleichen ist untersagt.
 2
 
+9
+
+923.101
 § 30
 
+Kanton Schaffhausen
 Erlaubte Fangmethoden: Pachtfischerei
 
 Die Pachtfischerei darf nur mit folgenden Geräten ausgeübt werden: Angelgeräte, Zuggarn, Spiegelgarn, Spreitgarn, Wurfgarn, Stellnetz, Scherhamen,
@@ -557,12 +581,8 @@ den eigenen Bedarf benötigten Fische im Gewässer, in dem er sie verwenden darf
 über die Schonmasse (§ 36) zu beachten.
 6
 
-9
-
-923.101
 § 31
 
-Kanton Schaffhausen
 Erlaubte Fangmethoden: Patentfischerei
 
 Die Patentfischerei ist nur mit einer Angelrute und einem einfachen Angel
@@ -581,7 +601,12 @@ Alle Methoden der Angelfischerei, bei denen der Köder selbständig den
 Unebenheiten des Bodens folgt, sind verboten.
 4
 
+10
+
+Kanton Schaffhausen
 § 32
+
+923.101
 
 Verbotene Fangmethode
 
@@ -613,24 +638,13 @@ festgesetzt:
 1
 
 a)
-
-1)
-
-10
-
-Forellen (einschliesslich Regenbogenforellen): 1. Oktober bis Ende
-Februar
-
-SHR 451.101.
-
-Kanton Schaffhausen
 b)
 c)
 d)
 e)
 
-923.101
-
+Forellen (einschliesslich Regenbogenforellen): 1. Oktober bis Ende
+Februar
 Äschen: 1. Februar bis 30. April
 Felchen: 15. November bis 31. Dezember
 Hechte (nur unterhalb des Rheinfalls): 1. März bis 30. April
@@ -647,9 +661,17 @@ Ausland oder aus einem Kanton stammen, dessen Bestimmungen den Fang
 gestattet haben. *
 3
 
+1)
+
+SHR 451.101.
+
+11
+
+923.101
 § 36
 1
 
+Kanton Schaffhausen
 Fangmindestmasse
 
 Die Mindestmasse für den Fang werden wie folgt festgelegt:
@@ -699,12 +721,6 @@ Fische, die das Mindestmass nicht erreichen, dürfen weder gekauft noch
 feilgeboten, verkauft, versandt oder in Wirtschaften verabreicht werden.
 4
 
-11
-
-923.101
-
-Kanton Schaffhausen
-
 Diese Mindestmasse gelten nicht für Fische, die aus einem Fischproduktionsbetrieb, aus dem Ausland oder aus einem Kanton stammen, dessen Bestimmungen über die Mindestmasse den Fang gestattet haben. Auf Verlangen der kantonalen Fischereiaufsicht oder der zuständigen Organe der
 Lebensmittelkontrolle ist der entsprechende Nachweis zu erbringen.
 5
@@ -728,6 +744,12 @@ Das Sekretariat des Departementes des Innern kann einzelnen Fischereipächterinn
 des Krebsbestandes erreicht werden soll.
 2
 
+12
+
+Kanton Schaffhausen
+
+923.101
+
 Bei Krebsen, die im Anhang 1 der kantonalen Naturschutzverordnung2) aufgeführt sind, ist die Zustimmung des Naturschutzamtes erforderlich.
 3
 
@@ -749,16 +771,7 @@ Die Fischereiberechtigten sind verpflichtet, drohende oder bereits eingetretene 
 der kantonalen Fischereiaufsicht oder der Kantonspolizei zu melden.
 1
 
-2)
-
-12
-
-SHR 451.101.
-
-Kanton Schaffhausen
 § 41
-
-923.101
 
 Fangstatistik
 
@@ -783,6 +796,16 @@ Die Pächterinnen und Pächter sind verpflichtet, nach Möglichkeit den
 Laichfischfang auf Äschen und Forellen, nötigenfalls auch auf andere Fische, zu betreiben. Sie haben das Brutmaterial der kantonalen Fischereiaufsicht gegen eine Entschädigung abzuliefern.
 1
 
+2)
+
+SHR 451.101.
+
+13
+
+923.101
+
+Kanton Schaffhausen
+
 Der Laichfischfang ist nur so weit gestattet, als er der Gewinnung des erforderlichen Brutmaterials dient. Das Sekretariat des Departementes des Innern kann nach Anhörung der Pächterinnen und Pächter Vorschriften über
 die Fangmethoden und die Rückversetzung der Fische erlassen.
 2
@@ -803,12 +826,6 @@ Zu diesem Zweck legt die Pächterin oder der Pächter zusammen mit der
 kantonalen Fischereiaufsicht in den ersten zwei Monaten einer Pachtperiode
 einen Bewirtschaftungsplan fest. Dieser ist Bestandteil des Pachtvertrages.
 2
-
-13
-
-923.101
-
-Kanton Schaffhausen
 
 Der Bewirtschaftungsplan hat sich am Zweckartikel des Bundesgesetzes
 über die Fischerei3) zu orientieren und soll den Plänen der Reviernachbarn
@@ -834,6 +851,16 @@ Pflichten bei privaten Fischereirechten
 Die Inhaberinnen und Inhaber privater Fischereirechte sind zum Laichfischfang (§ 42) verpflichtet.
 1
 
+3)
+
+14
+
+SR 923.0.
+
+Kanton Schaffhausen
+
+923.101
+
 Sie haben zusammen mit der kantonalen Fischereiaufsicht Bewirtschaftungspläne im Sinne von § 43 aufzustellen.
 2
 
@@ -854,18 +881,7 @@ Heimatschutzgesetzes4) zu erlassen. Dem Sekretariat des Departementes
 des Innern steht das Anhörungs- und Antragsrecht zu.
 3
 
-3)
-4)
-
-14
-
-SR 923.0.
-SHR 451.100.
-
-Kanton Schaffhausen
 § 47
-
-923.101
 
 Naturschutz; Uferbegehungsrecht
 
@@ -888,8 +904,16 @@ Strafbestimmungen
 Vorschriften und Anordnungen werden, soweit nicht Bundesrecht zur Anwendung kommt, mit Busse bestraft.
 1
 
+4)
+
+SHR 451.100.
+
+15
+
+923.101
 § 49
 
+Kanton Schaffhausen
 Vorsorglicher Entzug der Fischereiberechtigung
 
 Bei Fischereivergehen und bei schweren oder wiederholten Fällen von Widerhandlungen gegen die eidgenössischen oder kantonalen Fischereivorschriften, bei denen ein Verbot der Fischereiausübung nach dem Bundesgesetz über die Fischerei5) in Aussicht steht, kann die kantonale Fischereiaufsicht der Beschuldigten oder dem Beschuldigten die Fischereibewilligung bis
@@ -906,20 +930,10 @@ sinngemäss angewendet. Beschlagnahmt werden:
 
 a)
 b)
-
-5)
+§ 51
 
 widerrechtlich verwendete Fanggeräte
 widerrechtlich gefangene Fische und andere Tiere
-
-SR 923.0.
-
-15
-
-923.101
-§ 51
-
-Kanton Schaffhausen
 Inkrafttreten
 
 Diese Verordnung tritt nach der Genehmigung durch den Bund 6) am 1. Januar 1994 in Kraft. Sie ist im Amtsblatt zu veröffentlichen 7) und in die kantonale Gesetzessammlung aufzunehmen.
@@ -937,13 +951,14 @@ Die Prüfung gemäss § 11bis wird erstmals im Jahre 2002 durchgeführt. Das
 Erfordernis von § 11 Abs. 1 lit. e gilt ab 1. Januar 2003.
 1
 
-6)
+SR 923.0.
+Vom Eidgenössischen Departement des Innern genehmigt am 31. Dezember 1993.
 7)
+Amtsblatt 1994, S. 107.
+5)
+6)
 
 16
-
-Vom Eidgenössischen Departement des Innern genehmigt am 31. Dezember 1993.
-Amtsblatt 1994, S. 107.
 
 923.101
 
@@ -1100,6 +1115,66 @@ aufgehoben
 
 Abl. 2021, S. 1486
 
+07.04.2026
+
+01.05.2026
+
+§ 13 Abs. 1
+
+geändert
+
+2026-06
+
+07.04.2026
+
+01.05.2026
+
+§ 13 Abs. 1, a.
+
+eingefügt
+
+2026-06
+
+07.04.2026
+
+01.05.2026
+
+§ 13 Abs. 1, b.
+
+eingefügt
+
+2026-06
+
+07.04.2026
+
+01.05.2026
+
+§ 13 Abs. 1bis
+
+eingefügt
+
+2026-06
+
+07.04.2026
+
+01.05.2026
+
+§ 13 Abs. 2
+
+geändert
+
+2026-06
+
+07.04.2026
+
+01.05.2026
+
+§ 13 Abs. 2bis
+
+eingefügt
+
+2026-06
+
 17
 
 923.101
@@ -1186,6 +1261,66 @@ Abl. 2001, S. 1931
 totalrevidiert
 
 Abl. 2014, S. 1874
+
+§ 13 Abs. 1
+
+07.04.2026
+
+01.05.2026
+
+geändert
+
+2026-06
+
+§ 13 Abs. 1, a.
+
+07.04.2026
+
+01.05.2026
+
+eingefügt
+
+2026-06
+
+§ 13 Abs. 1, b.
+
+07.04.2026
+
+01.05.2026
+
+eingefügt
+
+2026-06
+
+§ 13 Abs. 1bis
+
+07.04.2026
+
+01.05.2026
+
+eingefügt
+
+2026-06
+
+§ 13 Abs. 2
+
+07.04.2026
+
+01.05.2026
+
+geändert
+
+2026-06
+
+§ 13 Abs. 2bis
+
+07.04.2026
+
+01.05.2026
+
+eingefügt
+
+2026-06
 
 § 19
 
