@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "341.1"
 title: "Gesetz über den Justizvollzug"
 lang: "de"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/253568/de"
+version: "2026-05-01"
+source: "https://www.lexfind.ch/tolv/260024/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21616"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Gesetz
 über den Justizvollzug (Justizvollzugsgesetz, JVG)
-vom 23.01.2018 (Stand 01.01.2022)
+vom 23.01.2018 (Stand 01.05.2026)
 
 Der Grosse Rat des Kantons Bern,
 in Ausführung von Artikel 123 Absatz 2 der Bundesverfassung der Schweizerischen Eidgenossenschaft vom 18. April 1999 (BV)1), gestützt auf Artikel 91 Absatz 3, Artikel 372 Absatz 1, Artikel 376, Artikel 377, Artikel 379 und Artikel 380
@@ -710,23 +710,8 @@ medizinische Tatsachen bei konkreter schwerwiegender Gefahr für die
 Gesundheit.
 
 6. Sicherheit und Ordnung
-6.1 Vollzugsrechtliche Sicherheitshaft
-Art. 28
-1
-Die Vollzugsbehörde setzt eine Person vor oder mit der Einleitung eines Verfahrens auf Erlass eines selbstständigen nachträglichen richterlichen Entscheids nach der StPO in vollzugsrechtliche Sicherheitshaft, wenn der Schutz
-der Öffentlichkeit nicht anders gewährleistet werden kann.
-2
-
-Sie beantragt dem Zwangsmassnahmengericht spätestens innert 48 Stunden
-seit der Anordnung die Aufrechterhaltung der vollzugsrechtlichen Sicherheitshaft.
-3
-
-Für das Verfahren sind die Bestimmungen der StPO sinngemäss anwendbar.
-
-4
-
-Die vollzugsrechtliche Sicherheitshaft wird nach den Regeln des Vollzugs von
-Freiheitsstrafen und freiheitsentziehenden strafrechtlichen Massnahmen durchgeführt.
+6.1 … *
+Art. 28 * …
 
 6.2 Sicherheitsmassnahmen
 Art. 29 Im Allgemeinen
@@ -741,11 +726,6 @@ eigenen Sicherheitskräfte zur Verfügung.
 
 In ausserordentlichen Situationen können die Kantonspolizei, die Feuerwehr
 und die Rettungsdienste beigezogen werden.
-
-15
-
-341.1
-
 Art. 30 Erkennungsdienstliche Massnahmen
 1
 Zur Sicherung des Vollzugs sind als erkennungsdienstliche Massnahmen zulässig
@@ -760,6 +740,11 @@ die Durchführung von Messungen,
 die Feststellung körperlicher Merkmale.
 2
 Die entsprechenden Unterlagen sind spätestens fünf Jahre nach der definitiven Entlassung zu vernichten.
+
+15
+
+341.1
+
 Art. 31 Durchsuchungen, Untersuchungen und Kontrollen
 1
 Die Leitung der Vollzugseinrichtung kann Eingewiesene einer oberflächlichen
@@ -793,13 +778,7 @@ dürfen stattfinden
 a
 
 in Räumen und auf Flächen, mit Ausnahme der Wohnzellen und der sanitären Einrichtungen,
-
-341.1
-
-16
-
 b
-
 in Sicherheitszellen, sofern besondere Umstände wie der Gesundheitszustand der eingewiesenen Person dies erfordern,
 c
 in Besuchsräumen,
@@ -815,6 +794,10 @@ Aufgezeichnete Daten dürfen nur ausgewertet werden, wenn Verdachtsgründe für 
 5
 
 Sie müssen spätestens 100 Tage nach der Aufzeichnung vernichtet werden.
+
+341.1
+
+16
 
 Art. 33 Festnahme und Zuführung bei Entweichungen
 1
@@ -845,11 +828,7 @@ Art. 35 Besondere Sicherheitsmassnahmen
 1
 Besteht bei einer eingewiesenen Person in erhöhtem Masse Entweichungsgefahr oder die Gefahr von Gewaltanwendung gegenüber Dritten, sich selbst
 oder Sachen, kann die Leitung der Vollzugseinrichtung besondere Sicherheitsmassnahmen verfügen.
-
-17
 2
-
-341.1
 
 Als besondere Sicherheitsmassnahmen fallen insbesondere in Betracht
 
@@ -868,6 +847,10 @@ Die einweisende Behörde kann eine Unterbringung in einer Abteilung mit erhöhte
 4
 
 Vorbehalten bleibt die Verlegung in eine andere Vollzugseinrichtung.
+
+17
+
+341.1
 
 5
 
@@ -900,10 +883,6 @@ Fesselungsmittel sowie Diensthunde.
 
 Als zulässige Waffen gelten Schlag- und Abwehrstöcke sowie Reizstoffe.
 
-341.1
-
-18
-
 6.3.2 Medizinische Zwangsmassnahmen im Besonderen
 Art. 38 Medizinisch indizierte Zwangsmassnahmen
 1
@@ -917,6 +896,11 @@ oder ein Arzt eine Zwangsernährung an und leitet diese an.
 Solange von der Urteilsfähigkeit der eingewiesenen Person ausgegangen
 werden kann, erfolgt keine Zwangsernährung. Eine Patientenverfügung ist zu
 beachten.
+
+341.1
+
+18
+
 3
 
 Die Zwangsernährung muss für die Beteiligten zumutbar sein und darf nicht
@@ -944,33 +928,33 @@ des Personals der Vollzugseinrichtung verstossen, können sanktioniert werden.
 2
 
 a
+b
+c
+d
+e
+f
+g
+h
 
 Als Disziplinartatbestände gelten insbesondere
 Entweichungen oder Vorbereitungshandlungen dazu,
+die Arbeitsverweigerung und die Störung des Arbeitsbetriebs,
+rechtswidrige Eingriffe in fremde Vermögenswerte,
+Widersetzlichkeit gegenüber dem Personal oder der Leitung der Vollzugseinrichtung,
+Beleidigungen, Drohungen und Angriffe auf die körperliche Integrität gegenüber dem Personal oder der Leitung der Vollzugseinrichtung, Miteingewiesenen und anderen Personen,
+unerlaubte Kontakte mit Miteingewiesenen und anderen Personen,
+der Missbrauch des Urlaubs-, Ausgangs- oder Besuchsrechts,
+Ein- und Ausfuhr, Beschaffung, Vermittlung, Herstellung, Besitz von und
+Handel mit verbotenen Gegenständen wie Waffen und waffenähnlichen
+Gegenständen oder von Schriftstücken und Bargeld unter Umgehung der
+Kontrolle,
 
 19
 
 341.1
 
-b
-c
-d
-
-die Arbeitsverweigerung und die Störung des Arbeitsbetriebs,
-rechtswidrige Eingriffe in fremde Vermögenswerte,
-Widersetzlichkeit gegenüber dem Personal oder der Leitung der Vollzugseinrichtung,
-e
-Beleidigungen, Drohungen und Angriffe auf die körperliche Integrität gegenüber dem Personal oder der Leitung der Vollzugseinrichtung, Miteingewiesenen und anderen Personen,
-f
-unerlaubte Kontakte mit Miteingewiesenen und anderen Personen,
-g
-der Missbrauch des Urlaubs-, Ausgangs- oder Besuchsrechts,
-h
-Ein- und Ausfuhr, Beschaffung, Vermittlung, Herstellung, Besitz von und
-Handel mit verbotenen Gegenständen wie Waffen und waffenähnlichen
-Gegenständen oder von Schriftstücken und Bargeld unter Umgehung der
-Kontrolle,
 i
+
 Ein- und Ausfuhr, Beschaffung, Herstellung, Besitz, Konsum von und
 Handel mit Alkohol und Betäubungsmitteln oder ähnlich wirkenden Stoffen
 sowie der Missbrauch von Arzneimitteln,
@@ -992,9 +976,6 @@ Die Disziplinarsanktionen sind
 a
 b
 
-c
-d
-
 der schriftliche Verweis,
 bei Vorliegen eines Sachzusammenhangs zum Disziplinartatbestand der
 zeitweise Entzug oder die Beschränkung von
@@ -1003,16 +984,12 @@ zeitweise Entzug oder die Beschränkung von
 Seelsorgern vorbehalten bleibt,
 3. Ausgängen und Urlauben bis zu sechs Monaten oder
 4. der Verwendung von Geldmitteln bis zu zwei Monaten,
+c
 die Busse bis zu 200 Franken,
+d
 der Arrest in der eigenen, in einer leer stehenden Zelle oder in einer dafür
 eingerichteten Sicherheitszelle für höchstens 14 Tage.
-
-341.1
-
-20
-
 2
-
 Disziplinarsanktionen können miteinander verbunden werden. Davon ausgenommen sind
 a
 b
@@ -1028,6 +1005,11 @@ Wirkung der Sanktion auf die Resozialisierung berücksichtigt.
 
 Im Wiederholungsfall kann eine Disziplinarsanktion unter Berücksichtigung
 der gesetzlich vorgesehenen Höchstgrenzen erhöht werden.
+
+341.1
+
+20
+
 Art. 44 Bedingter Vollzug und vorzeitige Beendigung
 1
 Der Vollzug von Disziplinarsanktionen kann ganz oder teilweise unter Ansetzung einer Probezeit bis zu sechs Monaten aufgeschoben werden.
@@ -1061,11 +1043,6 @@ Vollzugseinrichtung aufhält.
 
 Nach Ablauf eines Jahres seit der Begehung kann ein Disziplinarvergehen
 nicht mehr verfolgt werden.
-
-21
-
-341.1
-
 4
 
 Die Vollstreckung einer Disziplinarsanktion verjährt sechs Monate nach
@@ -1083,6 +1060,11 @@ In allen anderen Fällen verfügt die Leitung der Vollzugseinrichtung.
 Art. 48 Verfügung
 1
 Die zuständige Stelle der Sicherheitsdirektion kann mündlich verfügen. *
+
+21
+
+341.1
+
 2
 
 Die Eingewiesenen können eine schriftliche Verfügung verlangen.
@@ -1115,11 +1097,6 @@ Art. 50 Aufschiebende Wirkung
 1
 Die Beschwerde hat aufschiebende Wirkung, sofern die verfügende oder die
 instruierende Behörde aus wichtigen Gründen nichts Gegenteiliges anordnet.
-
-341.1
-
-22
-
 2
 
 Die Beschwerde gegen folgende Verfügungen hat keine aufschiebende Wirkung, es sei denn, die verfügende oder die instruierende Behörde erteilt diese
@@ -1144,6 +1121,11 @@ Die zuständige Stelle der Sicherheitsdirektion versucht nach Durchführung eine
 Gelingt die gütliche Einigung nicht innerhalb von 30 Tagen seit Eingang der
 Beschwerde, leitet die zuständige Stelle der Sicherheitsdirektion die Akten zur
 weiteren Behandlung und zum Entscheid an die Sicherheitsdirektion weiter. *
+
+341.1
+
+22
+
 4
 
 Das Einigungsverfahren findet nicht statt, wenn sich die Beschwerden ganz
@@ -1157,17 +1139,12 @@ Bereich des Justizvollzugs kann innert 30 Tagen seit der Eröffnung beim Oberger
 
 Betrifft eine Beschwerde den drohenden Vollzug einer verjährten Freiheitsstrafe oder strafrechtlichen Massnahme, kann die betroffene Person innert 30
 Tagen direkt beim Obergericht Beschwerde führen. Das Obergericht entscheidet über die aufschiebende Wirkung der Beschwerde.
+3
+
+Die Generalstaatsanwaltschaft verfügt im Beschwerdeverfahren vor Obergericht über Parteirechte. *
 Art. 53 Ergänzende Bestimmungen
 1
 Im Übrigen gelten für das Verfahren und den Rechtsschutz die Bestimmungen des Gesetzes vom 23. Mai 1989 über die Verwaltungsrechtspflege (VRPG)14).
-
-14)
-
-BSG 155.21
-
-23
-
-341.1
 
 8. Kosten
 8.1 Kostenarten
@@ -1179,19 +1156,27 @@ Vollzugskosten sind Kosten, die in direktem Zusammenhang mit dem Justizvollzug s
 Sie umfassen insbesondere die Aufwendungen für
 
 a
+b
+c
+d
+e
+14)
 
 Unterkunft, Verpflegung, Betreuung, Sicherheit, Arbeit sowie interne Ausund Weiterbildung,
-b
 vom Gericht oder von der Vollzugsbehörde angeordnete Therapien,
-c
 den Transport zu und von einer Vollzugseinrichtung während des
 Vollzugs,
-d
 Hin- und Rückfahrten zu Einvernahmen, zu Gerichtsterminen und zum
 Besuch von Ärztinnen, Ärzten, Therapeutinnen und Therapeuten,
-e
 Hin- und Rückfahrten von Ärztinnen, Ärzten, Therapeutinnen und Therapeuten in die Vollzugseinrichtungen,
+BSG 155.21
+
+23
+
+341.1
+
 f
+
 die Sicherheit bei der Einlieferung und beim Aufenthalt in einem Spital
 oder einer Klinik,
 g
@@ -1206,6 +1191,8 @@ Persönliche Auslagen der eingewiesenen Person stehen in keinem direkten
 Zusammenhang mit dem Justizvollzug.
 2
 
+Sie umfassen insbesondere die Aufwendungen für
+
 a
 b
 c
@@ -1213,8 +1200,12 @@ d
 e
 f
 g
+h
+i
+k
+l
+m
 
-Sie umfassen insbesondere die Aufwendungen für
 den Aufenthalt und die medizinischen Behandlungen in einem Spital oder
 einer Klinik,
 ambulante medizinische Behandlungen,
@@ -1224,16 +1215,6 @@ Medikamente,
 medizinische Hilfsmittel,
 zahnärztliche Behandlungen,
 Krankenkassenprämien, Franchisen und Selbstbehalte,
-
-341.1
-h
-i
-k
-l
-m
-
-24
-
 AHV-/IV-Beiträge,
 persönliche Effekten,
 Leistungen zur Integration wie Berufsauslagen, Kosten für die externe
@@ -1250,11 +1231,16 @@ Art. 56 Kanton
 Wenn die eingewiesene Person ihren Wohnsitz im Kanton Bern hat, trägt der
 Kanton bei Einweisungen durch Behörden des Kantons Bern die Vollzugskosten bei
 a
+
+Freiheitsstrafen an Erwachsenen,
+
+341.1
 b
 c
 d
 
-Freiheitsstrafen an Erwachsenen,
+24
+
 stationären strafrechtlichen Massnahmen an Erwachsenen während der
 Dauer einer gleichzeitig ausgesprochenen Freiheitsstrafe,
 ambulanten strafrechtlichen Massnahmen an Erwachsenen während des
@@ -1266,24 +1252,18 @@ Art. 57 Lastenausgleich Sozialhilfe
 Wenn die eingewiesene Person ihren Wohnsitz im Kanton Bern hat, finanziert
 der Kanton bei Einweisungen durch Behörden des Kantons Bern die Vollzugskosten folgender Formen des Freiheitsentzugs vor und führt diese dem Lastenausgleich Sozialhilfe zu:
 a
-b
-c
-d
 
 stationäre strafrechtliche Massnahmen an Erwachsenen, wenn durch das
 Gericht keine Freiheitsstrafe ausgesprochen wurde,
+b
 stationäre strafrechtliche Massnahmen an Erwachsenen, die über die
 Dauer einer durch das Gericht gleichzeitig ausgesprochenen Freiheitsstrafe andauern,
+c
 ambulante strafrechtliche Massnahmen an Erwachsenen, wenn durch das
 Gericht keine Freiheitsstrafe ausgesprochen oder deren Vollzug aufgeschoben wurde,
+d
 Verwahrungen an Erwachsenen.
-
-25
-
-341.1
-
 2
-
 Der Kanton prüft allfällige Rückerstattungsansprüche gegenüber Dritten,
 übernimmt das Inkasso und führt die Einnahmen dem Lastenausgleich Sozialhilfe zu.
 3
@@ -1309,6 +1289,10 @@ ambulanten strafrechtlichen Massnahmen an Erwachsenen,
 Verwahrungen an Erwachsenen,
 Tätigkeits-, Kontakt- und Rayonverboten an Erwachsenen.
 
+25
+
+341.1
+
 8.2.3 Gemeinsame Bestimmungen
 Art. 59 Kostenbeteiligung der Eingewiesenen
 1
@@ -1322,10 +1306,6 @@ Art. 61 Konkordat über die Kostentragung
 1
 Der Beitritt zu einem Konkordat der Kantone über die Kostentragung beim
 Vollzug von Freiheitsstrafen und strafrechtlichen Massnahmen liegt in der abschliessenden Zuständigkeit des Grossen Rates.
-
-341.1
-
-26
 
 8.3 Träger der Vollzugskosten bei anderen Formen des
 Freiheitsentzugs
@@ -1357,13 +1337,20 @@ nach Massgabe der Sozialhilfegesetzgebung getragen.
 Die persönlichen Auslagen von ausländischen Eingewiesenen ohne Wohnsitz
 in der Schweiz werden subsidiär getragen
 a
-b
 
 vom Kanton bei Einweisungen durch Behörden des Kantons Bern,
+
+341.1
+
+26
+
+b
+
 von der einweisenden Behörde bei anderen Einweisungen.
-4
 Der Kanton trägt subsidiär die Behandlungskosten von Ärztinnen und Ärzten,
 Spitälern oder Kliniken, wenn
+4
+
 a
 b
 c
@@ -1379,11 +1366,6 @@ Kanton Bern
 1
 Bei Eingewiesenen mit Wohnsitz im Kanton Bern beurteilt die für die Gewährung von Sozialhilfe zuständige Stelle das Gesuch der eingewiesenen Person
 auf wirtschaftliche Hilfe nach Massgabe der Sozialhilfegesetzgebung.
-
-27
-
-341.1
-
 2
 
 Wenn die zuständige Stelle wirtschaftliche Hilfe gewährt, obliegt ihr die Prüfung von Rückerstattungsansprüchen nach der Sozialhilfegesetzgebung, und
@@ -1417,6 +1399,10 @@ den Umgang mit Personendaten,
 die Sicherheit und Ordnung,
 die Kosten.
 
+27
+
+341.1
+
 10. Schlussbestimmungen
 Art. 66 Änderung von Erlassen
 1
@@ -1425,8 +1411,7 @@ Folgende Erlasse werden geändert:
 2.
 3.
 4.
-
-15)
+5.
 
 Einführungsgesetz vom 20. Januar 2009 zum Ausländer- und zum Asylgesetz (EG AuG und AsylG)15),
 Gesetz vom 20. Juni 1995 über die Organisation des Regierungsrates
@@ -1434,20 +1419,6 @@ und der Verwaltung (Organisationsgesetz, OrG)16),
 Einführungsgesetz vom 11. Juni 2009 zur Zivilprozessordnung, zur Strafprozessordnung und zur Jugendstrafprozessordnung (EG ZSJ)17),
 Gesetz vom 16. Juni 2011 über freiheitsbeschränkende Massnahmen im
 Vollzug von Jugendstrafen und -massnahmen und in der stationären Jugendhilfe (FMJG)18),
-
-BSG 122.20
-BSG 152.01
-17)
-BSG 271.1
-18)
-BSG 341.13
-16)
-
-341.1
-5.
-
-28
-
 Gesundheitsgesetz vom 2. Dezember 1984 (GesG)19).
 
 Art. 67 Aufhebung eines Erlasses
@@ -1460,9 +1431,25 @@ Der Regierungsrat bestimmt den Zeitpunkt des Inkrafttretens.
 
 Bern, 23. Januar 2018
 
+15)
+
+BSG 122.20
+BSG 152.01
+17)
+BSG 271.1
+18)
+BSG 341.13
+19)
+BSG 811.01
+16)
+
 Im Namen des Grossen Rates
 Die Präsidentin: Zybach
 Der Generalsekretär: Trees
+
+341.1
+
+28
 
 Auszug aus dem Protokoll des Regierungsrates vom 20. Juni 2018
 Der Regierungsrat stellt fest, dass vom Referendumsrecht zum Gesetz über
@@ -1473,10 +1460,6 @@ Für getreuen Protokollauszug
 Der Staatsschreiber: Auer
 RRB Nr. 739 vom 27. Juni 2018:
 Inkraftsetzung auf den 1. Dezember 2018
-
-19)
-
-BSG 811.01
 
 29
 
@@ -1509,6 +1492,9 @@ Beschluss
 24.02.2021
 09.03.2021
 09.03.2021
+02.09.2025
+02.09.2025
+02.09.2025
 
 Inkrafttreten
 01.12.2018
@@ -1536,6 +1522,9 @@ Inkrafttreten
 01.04.2021
 01.01.2022
 01.01.2022
+01.05.2026
+01.05.2026
+01.05.2026
 
 Element
 Erlass
@@ -1563,6 +1552,9 @@ Art. 52 Abs. 1
 Art. 54 Abs. 3
 Art. 14 Abs. 1
 Art. 14 Abs. 2
+Titel 6.1
+Art. 28
+Art. 52 Abs. 3
 
 Änderung
 Erstfassung
@@ -1590,6 +1582,9 @@ geändert
 geändert
 geändert
 geändert
+aufgehoben
+aufgehoben
+eingefügt
 
 BAG-Fundstelle
 18-074
@@ -1617,6 +1612,9 @@ BAG-Fundstelle
 21-020
 21-121
 21-121
+26-016
+26-016
+26-016
 
 341.1
 
@@ -1640,6 +1638,8 @@ Art. 24 Abs. 3
 Art. 24 Abs. 4
 Art. 26 Abs. 1
 Art. 27 Abs. 1
+Titel 6.1
+Art. 28
 Art. 32 Abs. 1
 Art. 47 Abs. 1
 Art. 48 Abs. 1
@@ -1648,6 +1648,7 @@ Art. 51 Abs. 1
 Art. 51 Abs. 2
 Art. 51 Abs. 3
 Art. 52 Abs. 1
+Art. 52 Abs. 3
 Art. 54 Abs. 3
 
 Beschluss
@@ -1667,6 +1668,8 @@ Beschluss
 24.02.2021
 24.02.2021
 24.02.2021
+02.09.2025
+02.09.2025
 24.02.2021
 24.02.2021
 24.02.2021
@@ -1675,6 +1678,7 @@ Beschluss
 24.02.2021
 24.02.2021
 24.02.2021
+02.09.2025
 24.02.2021
 
 Inkrafttreten
@@ -1694,6 +1698,8 @@ Inkrafttreten
 01.04.2021
 01.04.2021
 01.04.2021
+01.05.2026
+01.05.2026
 01.04.2021
 01.04.2021
 01.04.2021
@@ -1702,6 +1708,7 @@ Inkrafttreten
 01.04.2021
 01.04.2021
 01.04.2021
+01.05.2026
 01.04.2021
 
 Änderung
@@ -1721,6 +1728,8 @@ geändert
 geändert
 geändert
 geändert
+aufgehoben
+aufgehoben
 geändert
 geändert
 geändert
@@ -1729,6 +1738,7 @@ geändert
 geändert
 geändert
 geändert
+eingefügt
 geändert
 
 BAG-Fundstelle
@@ -1748,6 +1758,8 @@ BAG-Fundstelle
 21-020
 21-020
 21-020
+26-016
+26-016
 21-020
 21-020
 21-020
@@ -1756,4 +1768,5 @@ BAG-Fundstelle
 21-020
 21-020
 21-020
+26-016
 21-020
