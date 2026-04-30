@@ -3,8 +3,8 @@ jurisdiction: "AG"
 number: "531.211"
 title: "Verordnung über die Gewährleistung der öffentlichen Sicherheit"
 lang: "de"
-version: "2024-07-01"
-source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/531.211/versions/3752/show_as_json"
+version: "2026-05-01"
+source: "https://gesetzessammlungen.ag.ch/api/de/texts_of_law/531.211/versions/3938/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33505"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über die Gewährleistung der öffentlichen Sicherheit
 
 (Polizeiverordnung, PolV)
 
-Vom 26.05.2021 (Stand 01.07.2024)
+Vom 26.05.2021 (Stand 01.05.2026)
 
 Der Regierungsrat des Kantons Aargau,
 
@@ -421,6 +421,8 @@ beschliesst:
 
 <sup>3</sup> Der Zugriff der Angehörigen der Polizeikräfte der Gemeinden auf die Datenbanksysteme der Kantonspolizei bedarf einer Genehmigung der Polizeikommandantin oder des Polizeikommandanten.
 
+<sup>4</sup> Die Polizeikommandantin oder der Polizeikommandant kann den Mitarbeitenden des Amts für Justizvollzug Zugriff auf Datenbanksysteme der Kantonspolizei gewähren, soweit dies für die Durchführung der erkennungsdienstlichen Erfassung gemäss Art. 260 der Schweizerischen Strafprozessordnung (Strafprozessordnung, StPO) vom 5. Oktober 2007[^13] erforderlich ist. \*
+
 ###### § 46 c) Datensicherheit
 
 <sup>1</sup> Die Polizeikommandantin oder der Polizeikommandant sowie die Chefinnen und Chefs der Polizeikräfte der Gemeinden treffen die für die Gewährleistung der Datensicherheit notwendigen technischen und organisatorischen Massnahmen.
@@ -676,7 +678,7 @@ beschliesst:
 - g) Angaben zu Fallverbindungen zwischen Ereignissen (situative und auf materiellen oder elektronischen Spuren basierende Verbindungen),
 - h) Ereignisbilder,
 - i) Angaben zu Informationsquellen,
-- j) Prozesskontrollnummern gemäss Art. 8 Abs. 3 des Bundesgesetzes über die Verwendung von DNA-Profilen im Strafverfahren und zur Identifizierung von unbekannten oder vermissten Personen (DNA-Profil-Gesetz) vom 20. Juni 2003[^13],
+- j) Prozesskontrollnummern gemäss Art. 8 Abs. 3 des Bundesgesetzes über die Verwendung von DNA-Profilen im Strafverfahren und zur Identifizierung von unbekannten oder vermissten Personen (DNA-Profil-Gesetz) vom 20. Juni 2003[^14],
 - k) Informationen zu Zahlungsmitteln und zum Geldfluss,
 - l) Verfahrensdaten.
 
@@ -764,7 +766,7 @@ beschliesst:
 
 ###### § 87 Disziplinarwesen
 
-<sup>1</sup> Disziplinarstrafen gemäss § 18 der bisherigen Verordnung über den Dienst des Polizeikorps (Dienstreglement) vom 11. Oktober 1976[^14], die vor Inkrafttreten dieser Verordnung ausgesprochen worden sind, werden gemäss bisherigem Recht vollzogen.
+<sup>1</sup> Disziplinarstrafen gemäss § 18 der bisherigen Verordnung über den Dienst des Polizeikorps (Dienstreglement) vom 11. Oktober 1976[^15], die vor Inkrafttreten dieser Verordnung ausgesprochen worden sind, werden gemäss bisherigem Recht vollzogen.
 
 <sup>2</sup> Disziplinaruntersuchungen gemäss § 19 des bisherigen Dienstreglements, die beim Inkrafttreten dieser Verordnung noch hängig sind, werden nicht weitergeführt.
 
@@ -830,6 +832,7 @@ i.V. Meier
 | 13.03.2024 | 01.07.2024 | § 85 | aufgehoben | 2024/04-03 |
 | 13.03.2024 | 01.07.2024 | Titel 8.4. | aufgehoben | 2024/04-03 |
 | 13.03.2024 | 01.07.2024 | § 86 | aufgehoben | 2024/04-03 |
+| 04.03.2026 | 01.05.2026 | § 45 Abs. 4 | eingefügt | 2026/03-04 |
 
 # Änderungstabelle - Nach Paragraph
 
@@ -841,6 +844,7 @@ i.V. Meier
 | § 25 Abs. 5 | 13.03.2024 | 01.07.2024 | aufgehoben | 2024/04-03 |
 | Titel 6<sup>bis</sup> | 30.08.2023 | 01.11.2023 | eingefügt | 2023/09-05 |
 | § 43<sup>bis</sup> | 30.08.2023 | 01.11.2023 | eingefügt | 2023/09-05 |
+| § 45 Abs. 4 | 04.03.2026 | 01.05.2026 | eingefügt | 2026/03-04 |
 | Titel 8. | 13.03.2024 | 01.07.2024 | geändert | 2024/04-03 |
 | Titel 8.3. | 13.03.2024 | 01.07.2024 | aufgehoben | 2024/04-03 |
 | § 72 | 13.03.2024 | 01.07.2024 | aufgehoben | 2024/04-03 |
@@ -872,5 +876,6 @@ i.V. Meier
 [^10]: SAR 271.200
 [^11]: SAR 851.200
 [^12]: SAR 255.113
-[^13]: SR 363
-[^14]: SAR 531.111
+[^13]: SR 312.0
+[^14]: SR 363
+[^15]: SAR 531.111
