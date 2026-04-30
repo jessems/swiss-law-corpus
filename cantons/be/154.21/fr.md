@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "154.21"
 title: "Verordnung über die Gebühren der Kantonsverwaltung"
 lang: "fr"
-version: "2026-01-01"
-source: "https://www.lexfind.ch/tolv/257005/fr"
+version: "2026-05-01"
+source: "https://www.lexfind.ch/tolv/260028/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22344"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Ordonnance
 fixant les émoluments de l'administration cantonale (Ordonnance sur les
 émoluments; OEmo)
-du 22.02.1995 (état au 01.01.2026)
+du 22.02.1995 (état au 01.05.2026)
 
 Le Conseil-exécutif du canton de Berne,
 vu les articles 36 à 38 et 40 à 42c de la loi du 10 novembre 1987 sur les finances1),
@@ -2996,6 +2996,7 @@ Annexe 04A
 12.11.2025
 19.11.2025
 19.11.2025
+04.03.2026
 
 01.04.2025
 01.04.2025
@@ -3003,6 +3004,7 @@ Annexe 04A
 01.01.2026
 01.01.2026
 01.01.2026
+01.05.2026
 
 Annexe 02H
 Annexe 05A
@@ -3010,6 +3012,7 @@ Annexe 05B
 Annexe 03A
 Annexe 02B
 Annexe 02C
+Annexe 05A
 
 introduit
 Contenu modifié
@@ -3037,6 +3040,7 @@ Contenu modifié
 Contenu modifié
 Contenu modifié
 Contenu modifié
+Contenu modifié
 
 24-019
 24-034
@@ -3047,6 +3051,7 @@ Contenu modifié
 25-096
 25-101
 25-101
+26-010
 
 29
 
@@ -4462,16 +4467,16 @@ Annexe 05A
 01.06.2024
 
 Annexe 05A
-Annexe 05B
+Annexe 05A
 Annexe 05B
 
 19.02.2025
+04.03.2026
 20.12.1995
-24.04.1996
 
 01.04.2025
+01.05.2026
 01.03.1996
-01.07.1996
 
 Modification
 
@@ -4559,8 +4564,8 @@ Contenu modifié
 22-109
 24-019
 25-018
+26-010
 96-10
-96-35
 
 154.21
 
@@ -4588,7 +4593,9 @@ Annexe 05B
 Annexe 05B
 Annexe 05B
 Annexe 05B
+Annexe 05B
 
+24.04.1996
 20.11.1996
 28.10.1998
 24.10.2001
@@ -4609,6 +4616,7 @@ Annexe 05B
 24.04.2024
 
 Entrée en vigueur
+01.07.1996
 01.01.1997
 01.01.1999
 01.01.2002
@@ -4652,7 +4660,6 @@ Annexe 06
 Annexe 06
 Annexe 06
 Annexe 06
-Annexe 06
 
 19.02.2025
 26.02.1997
@@ -4678,7 +4685,6 @@ Annexe 06
 05.11.2014
 16.09.2015
 20.01.2021
-17.11.2021
 
 01.04.2025
 01.05.1997
@@ -4704,12 +4710,12 @@ Annexe 06
 01.01.2015
 01.01.2016
 01.03.2021
-01.02.2022
 
 Modification
 
 Référence ROB
 
+Contenu modifié
 Contenu modifié
 Contenu modifié
 Contenu modifié
@@ -4753,8 +4759,8 @@ Contenu modifié
 Contenu modifié
 Contenu modifié
 Contenu modifié
-Contenu modifié
 
+96-35
 97-1
 98-77
 01-81
@@ -4797,7 +4803,6 @@ Contenu modifié
 14-109
 15-64
 21-006
-21-111
 
 37
 
@@ -4809,6 +4814,7 @@ Décision
 
 Annexe 06
 Annexe 06
+Annexe 06
 Annexe 07
 Annexe 07
 Annexe 07
@@ -4829,6 +4835,7 @@ Annexe 07
 Annexe 07
 Annexe 07
 
+17.11.2021
 01.12.2021
 02.03.2022
 09.08.1995
@@ -4852,6 +4859,7 @@ Annexe 07
 23.10.2019
 
 Entrée en vigueur
+01.02.2022
 01.01.2022
 01.02.2022
 01.10.1995
@@ -4895,7 +4903,6 @@ Annexe 08
 Annexe 08
 Annexe 08
 Annexe 08
-Annexe 08
 
 24.11.2021
 20.03.2024
@@ -4918,7 +4925,6 @@ Annexe 08
 24.11.2010
 04.05.2011
 26.10.2011
-09.11.2011
 
 01.01.2022
 01.04.2024
@@ -4941,12 +4947,12 @@ Annexe 08
 01.02.2011
 01.08.2011
 01.01.2012
-01.01.2012
 
 Modification
 
 Référence ROB
 
+Contenu modifié
 Contenu modifié
 Contenu modifié
 Contenu modifié
@@ -4990,8 +4996,8 @@ Contenu modifié
 Contenu modifié
 Contenu modifié
 Contenu modifié
-Contenu modifié
 
+21-111
 21-127
 22-022
 95-48
@@ -5034,7 +5040,6 @@ Contenu modifié
 10-104
 11-44
 11-125
-11-134
 
 154.21
 
@@ -5055,6 +5060,7 @@ Annexe 08
 Annexe 08
 Annexe 08
 Annexe 08
+Annexe 08
 Annexe 09
 Annexe 09
 Annexe 09
@@ -5071,6 +5077,7 @@ Annexe 09
 Annexe 10
 Annexe 10
 
+09.11.2011
 25.01.2012
 17.10.2012
 04.09.2013
@@ -5099,6 +5106,7 @@ Annexe 10
 15.02.2017
 
 Entrée en vigueur
+01.01.2012
 01.04.2012
 01.01.2013
 01.01.2014
@@ -5139,6 +5147,7 @@ Contenu modifié
 Contenu modifié
 Contenu modifié
 Contenu modifié
+Contenu modifié
 Titre modifié
 Contenu modifié
 abrogé
@@ -5157,6 +5166,7 @@ Contenu modifié
 introduit
 Contenu modifié
 
+11-134
 12-22
 12-86
 13-72
@@ -8218,7 +8228,7 @@ RSB 215.326.2
 
 Annexe 5A: Émoluments de la Direction de la sécurité (sans l'OCRN et la
 Police cantonale)
-(état au 01.04.2025)
+(état au 01.05.2026)
 Les émoluments suivants sont exprimés en points. Leur équivalent en francs est
 obtenu en multipliant le nombre de points par la valeur du point indiquée à l'article 4 de la partie générale. Les émoluments fixés en fonction du temps sont
 régis par l'article 8 de la partie générale.
@@ -8242,7 +8252,7 @@ Office de la population
 Service de l'état civil et des naturalisations
 Naturalisations
 Admission de personnes suisses au droit de cité cantonal, par demande (art. 8,
-al. 2 LDC 1)
+al. 2 LDC1)
 Examen et enregistrement de la décision communale d'admission au droit de
 cité de personnes déjà titulaires du droit de cité cantonal, par demande (art. 8,
 al. 1 LDC)
@@ -8254,7 +8264,7 @@ couples étrangers mariés ou liés par un partenariat enregistré, avec ou sans
 enfants mineurs, par demande (art. 16 LDC)
 Octroi du droit de cité cantonal et de la nationalité suisse qui en découle à des
 personnes étrangères mineures naturalisées sans leurs parents (art. 16 LDC)
-Annulation de la naturalisation ordinaire (art. 36, al. 3 LN 2)
+Annulation de la naturalisation ordinaire (art. 36, al. 3 LN2)
 Libération de la nationalité suisse, par demande (art. 37, al. 1 LN)
 Libération d'un droit de cité communal, par demande (art. 23, al. 1 LDC)
 Procédure de constatation de la nationalité suisse, par demande (art. 43 LN)
@@ -8286,8 +8296,8 @@ Suspension ou disjonction d'une demande de naturalisation
 RSB 121.1
 RS 141.0
 
-50 à 400
-50 à 200
+50 à 1000
+50 à 1000
 
 120
 80
@@ -8328,7 +8338,6 @@ Points
 4.1
 5.
 5.1
-
 5.1.1
 5.1.2 à 5.1.4
 5.1.5
@@ -8355,19 +8364,19 @@ rôle d'une procédure de naturalisation pour une demande déposée par une
 personne étrangère mineure naturalisée sans ses parents
 État civil
 Traitement d'une requête en changement de nom (art. 30, al. 1 CC 1)
-Communication de données personnelles aux autorités de la commune d'origine (art. 49a OEC 2 et art. 16, al. 1 OCEC 3)
+Communication de données personnelles aux autorités de la commune d'origine (art. 49a OEC2 et art. 16, al. 1 OCEC3)
 a sur demande, dans un cas particulier
 b communication systématique d'événements, par événement
 c liste d'effectifs, par liste
 Traitement de demandes relatives au droit de cité suite à une fusion de communes, par demande (art. 3, al. 2 et 31, al. 1 LDC)
-Les autres émoluments du service de l'état civil sont régis par l'ordonnance fédérale sur les émoluments en matière d'état civil (OEEC 4)
+Les autres émoluments du service de l'état civil sont régis par l'ordonnance fédérale sur les émoluments en matière d'état civil (OEEC4)
 Service des documents d'identité
 Apposition d'un certificat de conformité sur une copie de document d'identité
 établie par le Service des documents d'identité (art. 15 OiLDI), copie comprise
 …
 Office de l'exécution judiciaire
 Examen de demandes d'octroi d'autorisation d'exécuter des peines et mesures
-ou d'exploiter à un établissement privé (art. 14, al. 1 et 2 LEJ 5)
+ou d'exploiter à un établissement privé (art. 14, al. 1 et 2 LEJ5)
 Office de la sécurité civile, du sport et des affaires militaires
 Étude des demandes de permis de construire des abris, conformément aux
 «Instructions techniques pour la construction d'abris privés, ITAP 1984»
@@ -8415,7 +8424,6 @@ gratuit
 154.21-A5A
 Points
 5.3
-
 5.3.1
 5.3.2 à 5.3.4
 5.3.5
@@ -8589,10 +8597,8 @@ canton de Berne, frais inclus, hors TVA
 100
 200
 20
-
 1000
 600
-
 80
 10
 
