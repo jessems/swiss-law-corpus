@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "108.111"
 title: "Archivierungsverordnung"
 lang: "de"
-version: "2026-01-01"
-source: "https://www.lexfind.ch/tolv/256997/de"
+version: "2026-05-01"
+source: "https://www.lexfind.ch/tolv/260029/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23600"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ format: "pdf"
 108.111
 
 Archivierungsverordnung * (ArchV)
-vom 04.11.2009 (Stand 01.01.2026)
+vom 04.11.2009 (Stand 01.05.2026)
 
 Der Regierungsrat des Kantons Bern,
 gestützt auf Artikel 9 Absatz 2, 11, 15 Absatz 2, 25c Absatz 2 und 27 des Archivierungsgesetzes vom 31. März 2009 (ArchG)1),
@@ -31,7 +31,8 @@ Körperschaften, soweit keine andere Regelung in einer Verordnung oder
 einem Reglement nach Artikel 10, 12 und 12a ArchG besteht,
 b * die Archivierung von Unterlagen von Privaten, soweit diese ihnen übertragene öffentlich-rechtliche Aufgaben erfüllen,
 c * die Aufgaben des Staatsarchivs,
-d * die Zugänglichkeit und die Benützung des Archivguts.
+d * die Zugänglichkeit und die Benützung des Archivguts,
+e * die Staatsbeiträge.
 2
 Die Direktion für Inneres und Justiz regelt durch Verordnung die Archivführung *
 a* …
@@ -42,7 +43,6 @@ Art. 2 * …
 Art. 3 Begriffe
 1
 Datenträger sind alle Materialien, die sich für die vorübergehende oder dauerhafte Aufbewahrung analoger oder digitaler Informationen eignen. *
-
 1)
 
 BSG 108.1
@@ -452,14 +452,14 @@ Benützungsreglements ergreifen, namentlich Personen wegweisen und Hausverbote a
 
 10
 
-5a Staatsbeiträge an die Gosteli-Stiftung *
+5a Staatsbeiträge *
 Art. 31a *
 Finanzhilfen
 1
-Der Kanton kann der «Gosteli-Stiftung – Archiv zur Geschichte der schweizerischen Frauenbewegung» Finanzhilfen nach Artikel 25a Absätze 1 und 2
-ArchG gewähren.
+Der Kanton kann folgenden Forschungseinrichtungen von nationaler Bedeutung Finanzhilfen nach Artikel 25a Absätze 1 und 2 ArchG gewähren: *
+a * Gosteli-Stiftung – Archiv zur Geschichte der schweizerischen Frauenbewegung,
+b * Archiv für Agrargeschichte (AfA).
 2
-
 Die Finanzhilfen werden in einem Leistungsvertrag in Form von jährlichen
 Betriebsbeiträgen vereinbart.
 3
@@ -480,7 +480,8 @@ Die weiteren Beitragsbedingungen und einzelnen Leistungen werden im Leistungsver
 Art. 31c *
 Verfahren und Zuständigkeit
 1
-Das Beitragsgesuch ist bis spätestens 13 Monate vor Beginn der Beitragsperiode beim Staatsarchiv einzureichen.
+Das Beitragsgesuch ist in der Regel bis spätestens 13 Monate vor Beginn der
+Beitragsperiode beim Staatsarchiv einzureichen. *
 2
 
 a
@@ -1030,6 +1031,13 @@ Beschluss
 18.12.2024
 17.09.2025
 17.09.2025
+18.03.2026
+18.03.2026
+18.03.2026
+18.03.2026
+18.03.2026
+18.03.2026
+18.03.2026
 
 14
 Inkrafttreten
@@ -1053,6 +1061,13 @@ Inkrafttreten
 01.02.2025
 01.01.2026
 01.01.2026
+01.05.2026
+01.05.2026
+01.05.2026
+01.05.2026
+01.05.2026
+01.05.2026
+01.05.2026
 
 Element
 Art. 27 Abs. 3, d
@@ -1075,6 +1090,13 @@ Art. 31b
 Art. 31c
 Art. 21
 Art. 21 Abs. 1
+Art. 1 Abs. 1, d
+Art. 1 Abs. 1, e
+Titel 5a
+Art. 31a Abs. 1
+Art. 31a Abs. 1, a
+Art. 31a Abs. 1, b
+Art. 31c Abs. 1
 
 Änderung
 eingefügt
@@ -1096,6 +1118,13 @@ eingefügt
 eingefügt
 eingefügt
 Titel geändert
+geändert
+geändert
+eingefügt
+geändert
+geändert
+eingefügt
+eingefügt
 geändert
 
 BAG-Fundstelle
@@ -1119,6 +1148,13 @@ BAG-Fundstelle
 25-002
 25-077
 25-077
+26-012
+26-012
+26-012
+26-012
+26-012
+26-012
+26-012
 
 15
 
@@ -1133,6 +1169,8 @@ Art. 1 Abs. 1, a
 Art. 1 Abs. 1, b
 Art. 1 Abs. 1, c
 Art. 1 Abs. 1, d
+Art. 1 Abs. 1, d
+Art. 1 Abs. 1, e
 Art. 1 Abs. 2
 Art. 1 Abs. 2, a
 Art. 1 Abs. 2, a
@@ -1166,8 +1204,6 @@ Art. 6 Abs. 5
 Art. 7
 Art. 8
 Art. 8 Abs. 1
-Art. 8 Abs. 1, a
-Art. 8 Abs. 1, b
 
 Beschluss
 04.11.2009
@@ -1177,10 +1213,10 @@ Beschluss
 18.12.2024
 18.12.2024
 18.12.2024
+18.03.2026
+18.03.2026
 07.04.2021
 07.04.2021
-18.12.2024
-18.12.2024
 18.12.2024
 18.12.2024
 18.12.2024
@@ -1221,10 +1257,10 @@ Inkrafttreten
 01.02.2025
 01.02.2025
 01.02.2025
+01.05.2026
+01.05.2026
 01.07.2021
 01.07.2021
-01.02.2025
-01.02.2025
 01.02.2025
 01.02.2025
 01.02.2025
@@ -1266,6 +1302,8 @@ geändert
 geändert
 eingefügt
 geändert
+eingefügt
+geändert
 geändert
 aufgehoben
 aufgehoben
@@ -1297,8 +1335,6 @@ eingefügt
 eingefügt
 geändert
 Titel geändert
-geändert
-geändert
 geändert
 
 BAG-Fundstelle
@@ -1309,10 +1345,10 @@ BAG-Fundstelle
 25-002
 25-002
 25-002
+26-012
+26-012
 21-033
 21-033
-25-002
-25-002
 25-002
 25-002
 25-002
@@ -1347,6 +1383,8 @@ BAG-Fundstelle
 
 108.111
 Element
+Art. 8 Abs. 1, a
+Art. 8 Abs. 1, b
 Art. 10 Abs. 3
 Art. 11 Abs. 1
 Art. 11 Abs. 2
@@ -1390,11 +1428,11 @@ Art. 24 Abs. 1
 Art. 25 Abs. 1
 Art. 25 Abs. 2
 Art. 26
-Art. 27 Abs. 1
-Art. 27 Abs. 2
 
 16
 Beschluss
+18.12.2024
+18.12.2024
 18.12.2024
 19.02.2014
 18.12.2024
@@ -1438,10 +1476,10 @@ Beschluss
 18.12.2024
 18.12.2024
 18.12.2024
-18.12.2024
-18.12.2024
 
 Inkrafttreten
+01.02.2025
+01.02.2025
 01.02.2025
 01.06.2014
 01.02.2025
@@ -1485,57 +1523,57 @@ Inkrafttreten
 01.02.2025
 01.02.2025
 01.02.2025
-01.02.2025
-01.02.2025
 
 Änderung
-eingefügt
-aufgehoben
-geändert
-eingefügt
-Titel geändert
-geändert
-eingefügt
-geändert
-geändert
-Titel geändert
-eingefügt
-geändert
-geändert
-Titel geändert
-geändert
-aufgehoben
-geändert
-geändert
-eingefügt
-eingefügt
-geändert
-geändert
-geändert
-geändert
-geändert
-Titel geändert
-geändert
-geändert
-geändert
-geändert
-Titel geändert
-Titel geändert
-geändert
-geändert
-geändert
 geändert
 geändert
 eingefügt
 aufgehoben
 geändert
+eingefügt
+Titel geändert
+geändert
+eingefügt
+geändert
+geändert
+Titel geändert
+eingefügt
+geändert
+geändert
+Titel geändert
+geändert
+aufgehoben
+geändert
+geändert
+eingefügt
+eingefügt
+geändert
+geändert
+geändert
+geändert
+geändert
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+Titel geändert
+Titel geändert
+geändert
+geändert
+geändert
+geändert
+geändert
+eingefügt
+aufgehoben
+geändert
 geändert
 aufgehoben
 aufgehoben
-geändert
-geändert
 
 BAG-Fundstelle
+25-002
+25-002
 25-002
 14-28
 25-002
@@ -1579,11 +1617,11 @@ BAG-Fundstelle
 25-002
 25-002
 25-002
-25-002
-25-002
 
 17
 Element
+Art. 27 Abs. 1
+Art. 27 Abs. 2
 Art. 27 Abs. 3, b
 Art. 27 Abs. 3, c
 Art. 27 Abs. 3, d
@@ -1601,9 +1639,14 @@ Art. 30 Abs. 1
 Art. 30 Abs. 2
 Art. 31 Abs. 1
 Titel 5a
+Titel 5a
 Art. 31a
+Art. 31a Abs. 1
+Art. 31a Abs. 1, a
+Art. 31a Abs. 1, b
 Art. 31b
 Art. 31c
+Art. 31c Abs. 1
 
 108.111
 Beschluss
@@ -1626,7 +1669,14 @@ Beschluss
 18.12.2024
 18.12.2024
 18.12.2024
+18.03.2026
 18.12.2024
+18.03.2026
+18.03.2026
+18.03.2026
+18.12.2024
+18.12.2024
+18.03.2026
 
 Inkrafttreten
 01.02.2025
@@ -1648,11 +1698,20 @@ Inkrafttreten
 01.02.2025
 01.02.2025
 01.02.2025
+01.05.2026
 01.02.2025
+01.05.2026
+01.05.2026
+01.05.2026
+01.02.2025
+01.02.2025
+01.05.2026
 
 Änderung
 geändert
 geändert
+geändert
+geändert
 eingefügt
 aufgehoben
 geändert
@@ -1668,9 +1727,14 @@ geändert
 eingefügt
 geändert
 eingefügt
+geändert
+eingefügt
+geändert
 eingefügt
 eingefügt
 eingefügt
+eingefügt
+geändert
 
 BAG-Fundstelle
 25-002
@@ -1692,4 +1756,11 @@ BAG-Fundstelle
 25-002
 25-002
 25-002
+26-012
 25-002
+26-012
+26-012
+26-012
+25-002
+25-002
+26-012
