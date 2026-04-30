@@ -3,8 +3,8 @@ jurisdiction: "SH"
 number: "741.011"
 title: "Verordnung zum Bundesgesetz über den Strassenverkehr"
 lang: "de"
-version: "2016-07-01"
-source: "https://rechtsbuch.sh.ch/api/de/texts_of_law/741.011/versions/1782/show_as_json"
+version: "2026-05-01"
+source: "https://rechtsbuch.sh.ch/api/de/texts_of_law/741.011/versions/2082/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14689"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung zum Bundesgesetz über den Strassenverkehr
 
 (Kantonale Strassenverkehrsverordnung)
 
-Vom 07.07.1992 (Stand 01.07.2016)
+Vom 07.07.1992 (Stand 01.05.2026)
 
 Der Regierungsrat des Kantons Schaffhausen,
 
@@ -29,9 +29,9 @@ beschliesst:
 
 <sup>1</sup> Der Regierungsrat ist zuständig zur Bewilligung von motor- und überregionalen radsportlichen Veranstaltungen. Die betroffenen Gemeinden sind anzuhören.
 
-###### § 2 Strassenverkehrs- und Schiffahrtsamt
+###### § 2 Strassenverkehrs- und Schifffahrtsamt \*
 
-<sup>1</sup> Das Strassenverkehrs- und Schiffahrtsamt ist zuständig für den Vollzug des Strassenverkehrsrechtes, soweit in diesem oder anderen kantonalen Erlassen nicht eine andere Behörde oder Amtsstelle für zuständig erklärt wird.
+<sup>1</sup> Das Strassenverkehrs- und Schifffahrtsamt ist zuständig für den Vollzug des Strassenverkehrsrechtes, soweit in diesem oder anderen kantonalen Erlassen nicht eine andere Behörde oder Amtsstelle für zuständig erklärt wird. \*
 
 ###### § 3 \* Schaffhauser Polizei
 
@@ -50,7 +50,7 @@ beschliesst:
 
 <sup>1</sup> Die Verkehrsabteilung der Staatsanwaltschaft ist erstinstanzliche Verwaltungsbehörde für Administrativmassnahmen im Strassenverkehr.
 
-<sup>2</sup> Sie ist, in Zusammenarbeit mit dem Strassenverkehrs- und Schiffahrtsamt, zuständig für die Nachschulung von fehlbaren Lenkern und Lenkerinnen (Art. 40 f. der Verordnung über die Zulassung von Personen und Fahrzeugen zum Strassenverkehr [VZV]).
+<sup>2</sup> Sie ist zuständig für die Nachschulung von fehlbaren Lenkern und Lenkerinnen (Art. 40 f. der Verordnung über die Zulassung von Personen und Fahrzeugen zum Strassenverkehr [VZV]). \*
 
 ###### § 5 Gemeinden
 
@@ -64,7 +64,7 @@ beschliesst:
 
 ###### § 5a \* Zuständigkeit: Baudepartement
 
-<sup>1</sup> Das Baudepartement verfügt Verkehrsanordnungen (Art. 107 der Signalisationsverordnung) auf Autobahnen, Autostrassen und Kantonsstrassen, soweit die folgenden Bestimmungen keine Ausnahmen vorsehen, sowie auf Strassen von Güterkorporationen und Privatstrassen von kantonalem Interesse.
+<sup>1</sup> Das Baudepartement verfügt Verkehrsanordnungen (Art. 107 der Signalisationsverordnung) auf kantonalen Autostrassen und Kantonsstrassen sowie auf Strassen von Güterkorporationen und Privatstrassen von kantonalem Interesse. \*
 
 <sup>2</sup> Soweit es das kantonale Interesse gebietet, kann das Baudepartement anstelle der Gemeinde die nötigen Verkehrsanordnungen auf Gemeindestrassen sowie auf Strassen von Güterkorporationen und Privatstrassen von kommunalem Interesse verfügen. Es hört den Gemeinderat und die Strasseneigentümer vorgängig an.
 
@@ -74,7 +74,7 @@ beschliesst:
 
 <sup>2</sup> Berührt eine Verkehrsanordnung das Strassennetz einer Nachbargemeinde, ist deren Gemeinderat vorgängig anzuhören.
 
-<sup>3</sup> In der Stadt Schaffhausen verfügt die zuständige Gemeindebehörde Verkehrsanordnungen auf Kantonsstrassen im Einvernehmen mit dem Baudepartement.
+<sup>3</sup> … \*
 
 ###### § 5c \* Verfahren
 
@@ -86,17 +86,17 @@ beschliesst:
 
 ## 1b Signalisation und Reklamen \*
 
-###### § 5e \* Zuständigkeit: Kantonales Tiefbauamt
+###### § 5e \* Zuständigkeit: Tiefbau Schaffhausen \*
 
-<sup>1</sup> Das kantonale Tiefbauamt ist zuständig für das Anbringen und Entfernen von Signalen und Markierungen auf Autobahnen, Autostrassen und Kantonsstrassen.
+<sup>1</sup> Tiefbau Schaffhausen ist zuständig für das Anbringen und Entfernen von Signalen und Markierungen auf kantonalen Autostrassen und Kantonsstrassen. \*
 
-<sup>2</sup> Hat das Baudepartement in Anwendung von § 5a auf anderen Strassen Verkehrsanordnungen verfügt, bringt das kantonale Tiefbauamt die entsprechende Signalisation an. Der Kanton trägt die Kosten.
+<sup>2</sup> Hat das Baudepartement in Anwendung von § 5a auf anderen Strassen Verkehrsanordnungen verfügt, bringt Tiefbau Schaffhausen die entsprechende Signalisation an. Der Kanton trägt die Kosten. \*
 
 ###### § 5f \* Zuständigkeit: Gemeinden
 
 <sup>1</sup> Der zuständigen Gemeindebehörde obliegt das Anbringen und Entfernen von Signalen und Markierungen auf Gemeindestrassen sowie auf Strassen von Güterkorporationen und Privatstrassen von kommunalem Interesse.
 
-<sup>2</sup> In der Stadt Schaffhausen sind die Gemeindebehörden im Einvernehmen mit dem kantonalen Tiefbauamt auch für das Anbringen und Entfernen von Signalen und Markierungen auf Kantonsstrassen zuständig.
+<sup>2</sup> In der Stadt Schaffhausen sind die Gemeindebehörden im Einvernehmen mit Tiefbau Schaffhausen auch für das Anbringen und Entfernen von Signalen und Markierungen auf Kantonsstrassen im Eigentum der Stadt zuständig. \*
 
 ###### § 5g \* Zuständigkeit: Private
 
@@ -106,17 +106,17 @@ beschliesst:
 
 <sup>1</sup> Die Kosten der Signalisation trägt der Strasseneigentümer, soweit in diesem oder einem anderen kantonalen Erlass nichts anderes festgelegt ist.
 
-<sup>2</sup> An den Kosten der Signalisation auf Kantonsstrassen im Eigentum der Gemeinden beteiligt sich der Kanton nach Massgabe von Art. 65 des Strassengesetzes.
+<sup>2</sup> … \*
 
 <sup>3</sup> Der Strasseneigentümer hat die Signale und Markierungen zu unterhalten.
 
 ###### § 5i \* Aufsicht und Beratung
 
-<sup>1</sup> Das kantonale Tiefbauamt führt die Aufsicht über die Strassensignalisation und berät die Gemeinden in Zusammenarbeit mit der Schaffhauser Polizei.
+<sup>1</sup> Tiefbau Schaffhausen führt die Aufsicht über die Strassensignalisation und berät die Gemeinden in Zusammenarbeit mit der Schaffhauser Polizei. \*
 
 ###### § 5k \* Reklamen: Bewilligung
 
-<sup>1</sup> Das Anbringen und Ändern von Strassenreklamen bedarf einer Bewilligung der zuständigen Gemeindebehörde. Bei Strassenreklamen im Bereich von Kantonsstrassen unterbreitet sie das Gesuch dem kantonalen Tiefbauamt zur Stellungnahme.
+<sup>1</sup> Das Anbringen und Ändern von Strassenreklamen bedarf einer Bewilligung der zuständigen Gemeindebehörde. Bei Strassenreklamen im Bereich von Kantonsstrassen unterbreitet sie das Gesuch Tiefbau Schaffhausen zur Stellungnahme. \*
 
 <sup>2</sup> Ohne Bewilligung sind erlaubt:
 
@@ -125,15 +125,15 @@ beschliesst:
 
 <sup>3</sup> Vorbehalten bleiben die Bewilligungspflicht des Baugesetzes und spezielle Vorschriften der kommunalen Bauordnungen.
 
-###### § 5l \* Reklamen: Ausnahmen
-
-<sup>1</sup> Ausnahmen gemäss Art. 96 Abs. 8 der Signalisationsverordnung bedürfen einer Bewilligung des Baudepartementes.
+###### § 5l \* …
 
 # 2 Ergänzende Bestimmungen
 
 ###### § 6 \* Verkehrsmedizinische Untersuchungen
 
 <sup>1</sup> Ärztinnen und Ärzte, die verkehrsmedizinische Untersuchungen nach Stufe 1 durchführen wollen, müssen die zur Anerkennung erforderliche Bestätigung gemäss Art. 5b Abs. 1 lit. b VZV sowie die zur Verlängerung der Anerkennung erforderliche Bestätigung gemäss Art. 5f Abs. 1 lit. a VZV elektronisch erbringen, sofern ein dafür vorgesehenes System zur Verfügung steht (Art. 5d Abs. 2 und Art. 5f Abs. 2 VZV).
+
+<sup>2</sup> Ärztinnen und Ärzte verwenden zur Meldung der Untersuchungsergebnisse an die kantonale Behörde die Formulare gemäss Art. 5i Abs. 4 VZV. Werden diese Formulare elektronisch zur Verfügung gestellt, hat die Übermittlung der Untersuchungsergebnisse ausschliesslich elektronisch über das dafür vorgesehene System zu erfolgen (Art. 5i Abs. 5 VZV). \*
 
 ###### § 7 Entfernung von Fahrzeugen
 
@@ -149,7 +149,7 @@ beschliesst:
 
 <sup>1</sup> Der Fahrlehrer oder die Fahrlehrerin kann an der praktischen Führerprüfung des Schülers oder der Schülerin teilnehmen.
 
-<sup>2</sup> Muss die Prüfung wiederholt werden, so kann der Fahrschüler oder die Fahrschülerin verlangen, dass Prüfung von einem anderen Sachverständigen abgenommen wird.
+<sup>2</sup> Muss die Prüfung wiederholt werden, so kann der Fahrschüler oder die Fahrschülerin verlangen, dass Prüfung von einem anderen Verkehrsexperten oder einer anderen Verkehrsexpertin abgenommen wird. \*
 
 ###### § 10 Strafbestimmung
 
@@ -197,32 +197,62 @@ Abl. 1992, S. 801
 | 20.12.2011 | 01.01.2012 | § 8 | aufgehoben | Abl. 2011, S. 1796 |
 | 23.10.2012 | 01.11.2012 | § 3 Abs. 2 | geändert | Abl. 2012, S. 1567 |
 | 12.07.2016 | 01.07.2016 | § 6 | totalrevidiert | Abl. 2016, S. 1101 |
+| 07.04.2026 | 01.05.2026 | § 2 | Titel geändert | 2026-07 |
+| 07.04.2026 | 01.05.2026 | § 2 Abs. 1 | geändert | 2026-07 |
+| 07.04.2026 | 01.05.2026 | § 4 Abs. 2 | geändert | 2026-07 |
+| 07.04.2026 | 01.05.2026 | § 5a Abs. 1 | geändert | 2026-07 |
+| 07.04.2026 | 01.05.2026 | § 5b Abs. 3 | aufgehoben | 2026-07 |
+| 07.04.2026 | 01.05.2026 | § 5e | Titel geändert | 2026-07 |
+| 07.04.2026 | 01.05.2026 | § 5e Abs. 1 | geändert | 2026-07 |
+| 07.04.2026 | 01.05.2026 | § 5e Abs. 2 | geändert | 2026-07 |
+| 07.04.2026 | 01.05.2026 | § 5f Abs. 2 | geändert | 2026-07 |
+| 07.04.2026 | 01.05.2026 | § 5h Abs. 2 | aufgehoben | 2026-07 |
+| 07.04.2026 | 01.05.2026 | § 5i Abs. 1 | geändert | 2026-07 |
+| 07.04.2026 | 01.05.2026 | § 5k Abs. 1 | geändert | 2026-07 |
+| 07.04.2026 | 01.05.2026 | § 5l | aufgehoben | 2026-07 |
+| 07.04.2026 | 01.05.2026 | § 6 Abs. 2 | eingefügt | 2026-07 |
+| 07.04.2026 | 01.05.2026 | § 9 Abs. 2 | geändert | 2026-07 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 07.07.1992 | 01.08.1992 | Erstfassung | Abl. 1992, S. 801 |
+| § 2 | 07.04.2026 | 01.05.2026 | Titel geändert | 2026-07 |
+| § 2 Abs. 1 | 07.04.2026 | 01.05.2026 | geändert | 2026-07 |
 | § 3 | 21.12.2010 | 01.01.2011 | totalrevidiert | Abl. 2010, S. 1881 |
 | § 3 Abs. 2 | 23.10.2012 | 01.11.2012 | geändert | Abl. 2012, S. 1567 |
 | § 4 | 21.12.2010 | 01.01.2011 | totalrevidiert | Abl. 2010, S. 1881 |
+| § 4 Abs. 2 | 07.04.2026 | 01.05.2026 | geändert | 2026-07 |
 | § 5 Abs. 1, b) | 03.01.1995 | 01.03.1995 | aufgehoben | Abl. 1995, S. 127 |
 | Titel 1a | 03.01.1995 | 01.03.1995 | eingefügt | Abl. 1995, S. 127 |
 | § 5a | 03.01.1995 | 01.03.1995 | eingefügt | Abl. 1995, S. 127 |
+| § 5a Abs. 1 | 07.04.2026 | 01.05.2026 | geändert | 2026-07 |
 | § 5b | 03.01.1995 | 01.03.1995 | eingefügt | Abl. 1995, S. 127 |
+| § 5b Abs. 3 | 07.04.2026 | 01.05.2026 | aufgehoben | 2026-07 |
 | § 5c | 03.01.1995 | 01.03.1995 | eingefügt | Abl. 1995, S. 127 |
 | § 5d | 03.01.1995 | 01.03.1995 | eingefügt | Abl. 1995, S. 127 |
 | Titel 1b | 03.01.1995 | 01.03.1995 | eingefügt | Abl. 1995, S. 127 |
 | § 5e | 03.01.1995 | 01.03.1995 | eingefügt | Abl. 1995, S. 127 |
+| § 5e | 07.04.2026 | 01.05.2026 | Titel geändert | 2026-07 |
+| § 5e Abs. 1 | 07.04.2026 | 01.05.2026 | geändert | 2026-07 |
+| § 5e Abs. 2 | 07.04.2026 | 01.05.2026 | geändert | 2026-07 |
 | § 5f | 03.01.1995 | 01.03.1995 | eingefügt | Abl. 1995, S. 127 |
+| § 5f Abs. 2 | 07.04.2026 | 01.05.2026 | geändert | 2026-07 |
 | § 5g | 03.01.1995 | 01.03.1995 | eingefügt | Abl. 1995, S. 127 |
 | § 5h | 03.01.1995 | 01.03.1995 | eingefügt | Abl. 1995, S. 127 |
+| § 5h Abs. 2 | 07.04.2026 | 01.05.2026 | aufgehoben | 2026-07 |
 | § 5i | 03.01.1995 | 01.03.1995 | eingefügt | Abl. 1995, S. 127 |
 | § 5i | 21.12.2010 | 01.01.2011 | totalrevidiert | Abl. 2010, S. 1881 |
+| § 5i Abs. 1 | 07.04.2026 | 01.05.2026 | geändert | 2026-07 |
 | § 5k | 03.01.1995 | 01.03.1995 | eingefügt | Abl. 1995, S. 127 |
+| § 5k Abs. 1 | 07.04.2026 | 01.05.2026 | geändert | 2026-07 |
 | § 5l | 03.01.1995 | 01.03.1995 | eingefügt | Abl. 1995, S. 127 |
+| § 5l | 07.04.2026 | 01.05.2026 | aufgehoben | 2026-07 |
 | § 6 | 12.07.2016 | 01.07.2016 | totalrevidiert | Abl. 2016, S. 1101 |
+| § 6 Abs. 2 | 07.04.2026 | 01.05.2026 | eingefügt | 2026-07 |
 | § 8 | 20.12.2011 | 01.01.2012 | aufgehoben | Abl. 2011, S. 1796 |
+| § 9 Abs. 2 | 07.04.2026 | 01.05.2026 | geändert | 2026-07 |
 
 [^1]: SR 741.01.
 [^2]: SR 741.11.
