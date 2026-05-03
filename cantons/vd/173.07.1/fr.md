@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "173.07.1"
 title: "RÈGLEMENT du Conseil de la magistrature"
 lang: "fr"
-version: "2023-05-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/a475242b-b5ea-4b91-9f30-9af01668a310/html"
+version: "2026-05-04"
+source: "https://prestations.vd.ch/pub/blv-publication/actes/consolide/173.07.1?id=c656629b-3ef9-44de-ba81-8d1ece2b2f2e"
 lexfind: "https://www.lexfind.ch/fe/de/tol/34260"
 format: "portal-html"
 ---
@@ -333,9 +333,9 @@ adopte ce qui suit :
 
 <sup>3</sup> Le Tribunal neutre statue sur les demandes de récusation concernant l'ensemble ou la majorité des membres du Conseil de la magistrature.
 
-<sup>4</sup> Chaque membre du Conseil de la magistrature informe la présidence en cas de doute sérieux sur un motif de récusation.
+<sup>4</sup> Chaque membre du Conseil de la magistrature informe la présidence en cas de doute sur un motif de récusation.
 
-<sup>5</sup> Pour le surplus, la LPA-VD[^7] est applicable par analogie, étant précisé que le fait d'être membre d'un office judiciaire ou du Ministère public qui est concerné par une enquête ne constitue pas d'emblée un motif de récusation, sous réserve de liens particuliers avec les personnes plus directement concernées.
+<sup>5</sup> Pour le surplus, la LPA-VD est applicable par analogie.
 
 <sup>6</sup> Le membre récusé ne participe pas aux délibérations et ne reçoit pas la documentation relative à l'affaire en question.
 
