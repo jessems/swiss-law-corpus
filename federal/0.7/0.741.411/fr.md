@@ -4,8 +4,8 @@ sr: "0.741.411"
 eli: "https://fedlex.data.admin.ch/eli/cc/1973/1468_1468_1468"
 title: "Accord du 20 mars 1958 concernant l'adoption de règlements techniques harmonisé de l'ONU applicables aux véhicules à roues, aux équipements et pièces susceptibles d'être montés ou utilisés sur les véhicules à roues et les conditions de reconnaissance réciproque des homologations délivrées conformément à ces règlements (avec règlements et annexes)"
 lang: "fr"
-version: "2026-01-11"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1973/1468_1468_1468/20260111/fr/xml/fedlex-data-admin-ch-eli-cc-1973-1468_1468_1468-20260111-fr-xml.xml"
+version: "2026-05-04"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1973/1468_1468_1468/20260504/fr/xml/fedlex-data-admin-ch-eli-cc-1973-1468_1468_1468-20260504-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Accord<br>concernant l’adoption de Règlements techniques harmonisés de l’O
 
 Conclu à Genève le 20 mars 1958<br>Amendé le 10 novembre 1967<br>Approuvé par l’Assemblée fédérale le 15 mars 1973[^1]<br>Instrument d’adhésion déposé par la Suisse le 29 juin 1973<br>Entré en vigueur pour la Suisse le 28 août 1973<br>Amendements adoptés le 18 août 1994<br>Entrés en vigueur le 16 octobre 1995<br>Amendements adoptés le 25 septembre 2015<br>Entrés en vigueur le 14 septembre 2017
 
-(État le 11 janvier 2026)
+(État le 4 mai 2026)
 
 *Préambule*
 
@@ -728,7 +728,7 @@ Annexe 8
 - Il doit en outre apporter une assistance appropriée à l’autorité d’homologation ou au service technique.
 - La fourniture de l’accès et de l’assistance au service technique ne supprime aucune des obligations qui lui incombent en ce qui concerne les compétences de son personnel, le paiement des droits de licence et le respect de la confidentialité.
 
-Champ d’application de l’accord le 23 juin 2023
+Champ d’application de l’accord le 4 mai 2026
 
 | États parties | Ratification<br>Adhésion (A)<br>Déclaration de succession (S)<br>Signature sans réserve de ratification (Si) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
@@ -744,6 +744,7 @@ Champ d’application de l’accord le 23 juin 2023
 | Belgique* | 7 juillet | 1959 A | 5 septembre | 1959 |
 | Bosnie et Herzégovine | 12 janvier | 1994 S | 6 mars | 1992 |
 | Bulgarie* | 22 novembre | 1999 A | 21 janvier | 2000 |
+| Cambodge* | 3 février | 2026 A | 4 février | 2026 |
 | Corée (Sud)* | 1<sup>er</sup> novembre | 2004 A | 31 décembre | 2004 |
 | Croatie | 17 mars | 1994 S | 8 octobre | 1991 |
 | Danemark* | 21 octobre | 1976 A | 20 décembre | 1976 |
@@ -758,17 +759,20 @@ Champ d’application de l’accord le 23 juin 2023
 | Italie* | 25 février | 1963 | 26 avril | 1963 |
 | Japon* | 25 septembre | 1998 A | 24 novembre | 1998 |
 | Kazakhstan | 9 novembre | 2010 A | 8 janvier | 2011 |
+| Kirghizistan | 1<sup>er</sup> septembre | 2023 A | 31 octobre | 2023 |
 | Lettonie* | 19 novembre | 1998 A | 18 janvier | 1999 |
 | Lituanie | 28 janvier | 2002 A | 29 mars | 2002 |
 | Luxembourg | 13 octobre | 1971 A | 12 décembre | 1971 |
 | Macédoine du Nord | 1<sup>er</sup> avril | 1998 S | 17 novembre | 1991 |
 | Malaisie* | 3 février | 2006 A | 4 avril | 2006 |
 | Moldova | 21 septembre | 2016 A | 20 novembre | 2016 |
+| Mongolie | 29 avril | 2026 A | 28 juin | 2026 |
 | Monténégro | 23 octobre | 2006 S | 3 juin | 2006 |
 | Nigéria | 18 octobre | 2018 A | 17 décembre | 2018 |
 | Norvège | 3 février | 1975 A | 4 avril | 1975 |
 | Nouvelle-Zélande* | 27 novembre | 2001 A | 26 janvier | 2002 |
 | Ouganda | 23 août | 2022 A | 22 octobre | 2022 |
+| Ouzbékistan* | 20 octobre | 2025 A | 19 décembre | 2025 |
 | Pakistan | 24 février | 2020 A | 24 avril | 2020 |
 | Pays-Bas | 30 juin | 1960 | 29 août | 1960 |
 | Philippines | 3 novembre | 2022 A | 2 janvier | 2023 |
@@ -789,6 +793,7 @@ Champ d’application de l’accord le 23 juin 2023
 | Turquie* | 29 décembre | 1995 A | 27 février | 1996 |
 | Ukraine* | 1<sup>er</sup> mai | 2000 A | 30 juin | 2000 |
 | Union européenne (UE)* | 23 janvier | 1998 A | 24 mars | 1998 |
+| Vietnam* | 26 juillet | 2023 A | 24 septembre | 2023 |
 | * Réserves et déclarations.Les réserves et déclarations ne sont pas publiées au RO, à l’exception de celles de la Suisse. Les textes en français et en anglais pourront être consultés à l’adresse du site Internet de l’Organisation des Nations Unies (ONU): https://treaties.un.org/ ou obtenus à la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne. |  |  |  |  |
 
 Règlements
