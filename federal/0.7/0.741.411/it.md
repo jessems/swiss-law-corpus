@@ -4,8 +4,8 @@ sr: "0.741.411"
 eli: "https://fedlex.data.admin.ch/eli/cc/1973/1468_1468_1468"
 title: "Accordo del 20 marzo 1958 concernente l'adozione di regolamenti tecnici armonizzati delle Nazioni Unite per i veicoli a ruote, gli equipaggiamenti e i pezzi che possono essere installati o usati in veicoli a ruote, nonché le condizioni per il riconoscimento reciproco di omologazioni concesse sulla base di tali regolamenti delle Nazioni Unite (con R e All.)"
 lang: "it"
-version: "2026-01-11"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1973/1468_1468_1468/20260111/it/xml/fedlex-data-admin-ch-eli-cc-1973-1468_1468_1468-20260111-it-xml.xml"
+version: "2026-05-04"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1973/1468_1468_1468/20260504/it/xml/fedlex-data-admin-ch-eli-cc-1973-1468_1468_1468-20260504-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Accordo<br>concernente l’adozione di regolamenti tecnici armonizzati delle Naz
 
 Conchiuso a Ginevra il 20 marzo 1958<br>Emendato il 10 novembre 1967<br>Approvato dall’Assemblea federale il 15 marzo 1973[^1]<br>Istrumento d’adesione depositato dalla Svizzera il 29 giugno 1973<br>Entrato in vigore per la Svizzera il 28 agosto 1973<br>Emendamenti adottati il 18 agosto 1994<br>Entrata in vigore il 16 ottobre 1995<br>Emendamenti adottati il 25 settembre 2015<br>Entrata in vigore il 14 settembre 2017
 
-(Stato 11 gennaio 2026)
+(Stato 4 maggio 2026)
 
 *Preambolo*
 
@@ -421,7 +421,7 @@ Allegato 2
 
 # Seconda parte – Norme della prima parte del presente allegato alle quali devono conformarsi i servizi tecnici
 
-# 1 Attività relative alle prove ai fini dell’omologazione di tipo ONU, da effettuare conformemente ai regolamenti ONU
+## 1 Attività relative alle prove ai fini dell’omologazione di tipo ONU, da effettuare conformemente ai regolamenti ONU
 
 - 1.1
   Categoria A (prove eseguite presso i propri impianti):
@@ -728,7 +728,7 @@ Allegato 8
 - Il costruttore fornisce inoltre un’assistenza appropriata all’autorità di omologazione o al servizio tecnico.
 - L’accesso e l’assistenza offerti al servizio tecnico non esimono quest’ultimo dagli obblighi che gli incombono in materia di competenze del personale, pagamento dei diritti di licenza e rispetto della riservatezza.
 
-Campo d’applicazione il 23 giugno 2023
+Campo d’applicazione il 4 maggio 2026
 
 | Stati partecipanti | Ratifica<br>Adesione (A)<br>Dichiarazione di successione (S)<br>Firmato senza riserva di ratificazione (F) |  | Entrata in vigore |  |
 |---|---|---|---|---|
@@ -742,6 +742,7 @@ Campo d’applicazione il 23 giugno 2023
 | Belgio<sup>*</sup> | 7 luglio | 1959 A | 5 settembre | 1959 |
 | Bosnia e Erzegovina | 12 gennaio | 1994 S | 6 marzo | 1992 |
 | Bulgaria<sup>*</sup> | 22 novembre | 1999 A | 21 gennaio | 2000 |
+| Cambogia<sup>*</sup> | 3 febbraio | 2026 A | 4 febbraio | 2026 |
 | Ceca, Repubblica | 2 giugno | 1993 S | 1° gennaio | 1993 |
 | Corea (Sud)<sup>*</sup> | 1° novembre | 2004 A | 31 dicembre | 2004 |
 | Croazia | 17 marzo | 1994 S | 8 ottobre | 1991 |
@@ -757,12 +758,14 @@ Campo d’applicazione il 23 giugno 2023
 | Grecia | 6 ottobre | 1992 A | 5 dicembre | 1992 |
 | Italia<sup>*</sup> | 25 febbraio | 1963 | 26 aprile | 1963 |
 | Kazakistan | 9 novembre | 2010 A | 8 gennaio | 2011 |
+| Kirghizistan | 1° settembre | 2023 A | 31 ottobre | 2023 |
 | Lettonia<sup>*</sup> | 19 novembre | 1998 A | 18 gennaio | 1999 |
 | Lituania | 28 gennaio | 2002 A | 29 marzo | 2002 |
 | Lussemburgo | 13 ottobre | 1971 A | 12 dicembre | 1971 |
 | Macedonia del Nord | 1° aprile | 1998 S | 17 novembre | 1991 |
 | Malaysia<sup>*</sup> | 3 febbraio | 2006 A | 4 aprile | 2006 |
 | Moldavia | 21 settembre | 2016 A | 20 novembre | 2016 |
+| Mongolia | 29 aprile | 2026 A | 28 giugno | 2026 |
 | Montenegro | 23 ottobre | 2006 S | 3 giugno | 2006 |
 | Nigeria | 18 ottobre | 2018 A | 17 dicembre | 2018 |
 | Norvegia | 3 febbraio | 1975 A | 4 aprile | 1975 |
@@ -789,7 +792,9 @@ Campo d’applicazione il 23 giugno 2023
 | Uganda | 23 agosto | 2022 A | 22 ottobre | 2022 |
 | Ungheria<sup>*</sup> | 3 maggio | 1960 | 2 luglio | 1960 |
 | Unione europea<sup>*</sup> | 23 gennaio | 1998 A | 24 marzo | 1998 |
-| <sup>*</sup> Riserve e dichiarazioni.<br>Le riserve e le dichiarazioni non sono pubblicate nella RU, eccetto quelle della Svizzera. Il testo, in francese e inglese, può essere consultato sul sito Internet dell’Organizzazione delle Nazioni Unite (ONU): https://treaties.un.org > Enregistrement et Publication > Recueil des Traités des Nations Unies, oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna. |  |  |  |  |
+| Uzbekistan<sup>*</sup> | 20 ottobre | 2025 A | 19 dicembre | 2025 |
+| Vietnam<sup>*</sup> | 26 luglio | 2023 A | 24 settembre | 2023 |
+| <sup>*</sup> Riserve e dichiarazioni.<br>Le riserve e le dichiarazioni non sono pubblicate nella RU, eccetto quelle della Sviz-zera. Il testo, in francese e inglese, può essere consultato sul sito Internet dell’Organizzazione delle Nazioni Unite (ONU): https://treaties.un.org e URL oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna. |  |  |  |  |
 
 Regolamenti
 
@@ -984,6 +989,12 @@ Applicato dalla Svizzera dal 2 febbraio 1996
 # Regolamento n. 38 allegato all’accordo
 
 Prescrizioni uniformi relative all’omologazione dei fari fendinebbia di coda per veicoli a motore e i loro rimorchi
+
+Applicato dalla Svizzera dal 2 febbraio 1996
+
+# Regolamento n. 44 allegato all’accordo
+
+Prescrizioni uniformi relative all’omologazione dei sistemi di ritenuta per bambini (seggiolini per bambini) a bordo dei veicoli a motore
 
 Applicato dalla Svizzera dal 2 febbraio 1996
 
