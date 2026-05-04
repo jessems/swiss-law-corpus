@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "C 1 10"
 title: "Loi sur l’instruction publique"
 lang: "fr"
-version: "2026-02-27"
-source: "https://www.lexfind.ch/tolv/259244/fr"
+version: "2026-05-05"
+source: "https://www.lexfind.ch/tolv/260288/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31331"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE C 1 10: Loi sur l’instruction publique (LIP)
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 27 février 2026
+Dernières modifications au 5 mai 2026
 
 Loi sur l’instruction publique
 (LIP)
@@ -1016,7 +1016,7 @@ Définition
 a) des établissements scolaires du collège de Genève, du collège pour adultes, de l’école de culture générale
 et de l’école de culture générale pour adultes;
 b) du centre de formation pré-professionnelle(13) et du service de l’accueil du degré secondaire II;
-c) des centres de formation professionnelles;
+c) des centres de formation professionnelle;
 d) des passerelles conduisant aux filières supérieures ou tertiaires.
 2 Les établissements scolaires du collège de Genève et de l’école de culture générale et les centres de
 formation professionnelle dispensent à tous les jeunes gens soumis à l’obligation de formation, conformément
@@ -1433,7 +1433,7 @@ Art. 126 Domicile
 l’obligation de résidence dans le canton de Genève si l’intérêt public le commande, notamment quand
 l’éloignement de leur domicile porte préjudice à l’accomplissement de leurs devoirs de service ou de fonction.
 2 Le Conseil d’Etat peut déléguer cette compétence au département agissant d’entente avec l’office du
-personnel de l’Etat.
+personnel de l’Etat (ci-après : l’office du personnel)(21).
 Art. 127
 
 Perfectionnement professionnel
@@ -1463,7 +1463,7 @@ Art. 129
 Nomination
 Généralités
 1 Le Conseil d’Etat est l’autorité de nomination. Il peut déléguer cette compétence au conseiller d’Etat chargé
-du département agissant d’entente avec l’office du personnel de l’Etat.
+du département agissant d’entente avec l’office du personnel(21).
 2 En principe, la nomination intervient après 2 années passées au service du département en qualité de chargé
 d’enseignement. Lorsque la formation professionnelle initiale est acquise en emploi, elle intervient 1 année
 après l’obtention du titre professionnel requis. La nomination est subordonnée à l’obtention des titres requis et
@@ -1569,9 +1569,9 @@ avec préavis ou avec effet immédiat sont fixées par voie réglementaire.
 2 Le Conseil d’Etat peut déléguer la compétence de résiliation aux directions d’établissement scolaire agissant
 d’entente avec le service des ressources humaines compétent du département. Le Conseil d’Etat peut déléguer
 la compétence de résilier les rapports de service avec effet immédiat au conseiller d’Etat chargé du département
-agissant d’entente avec l’office du personnel de l’Etat. Il peut autoriser la sous-délégation de cette compétence
-aux directions d’établissement scolaire agissant d’entente avec le service des ressources humaines compétent
-du département.
+agissant d’entente avec l’office du personnel(21). Il peut autoriser la sous-délégation de cette compétence aux
+directions d’établissement scolaire agissant d’entente avec le service des ressources humaines compétent du
+département.
 Art. 137 Limite d’âge
 1 La limite d’âge est fixée à 65 ans pour les enseignants.
 2 Un membre du personnel peut, à sa demande, cesser ses rapports de service au-delà de l’âge limite, mais
@@ -1614,7 +1614,7 @@ pouvoir judiciaire et des établissements publics médicaux, du 4 décembre 1997
 Art. 141 Résiliation des rapports de service pour motif fondé – Corps enseignant nommé
 1 Le Conseil d’Etat peut, pour motif fondé, résilier les rapports de service d’un membre du corps enseignant. Il
 peut déléguer cette compétence au conseiller d’Etat chargé du département agissant d’entente avec l’office du
-personnel de l’Etat. La décision est motivée.
+personnel(21). La décision est motivée.
 2 L’autorité compétente est tenue, préalablement à la résiliation, de proposer des mesures de développement
 et de réinsertion professionnels et de rechercher si un autre poste au sein de l’administration cantonale
 correspond aux capacités de l’intéressé. Les modalités sont définies par règlement.
@@ -1625,8 +1625,8 @@ b) l’inaptitude à remplir les exigences du poste;
 c) la disparition durable d’un motif d’engagement.
 4 Le délai de résiliation est de 3 mois pour la fin d’un mois.
 5 Lorsque l’intérêt des élèves l’exige, le conseiller d’Etat chargé du département agissant d’entente avec l’office
-du personnel de l’Etat peut prendre des mesures provisoires et en particulier éloigner le membre du corps
-enseignant de son lieu de travail. Ces mesures ne peuvent entraîner une diminution de traitement de l’intéressé.
+du personnel(21) peut prendre des mesures provisoires et en particulier éloigner le membre du corps enseignant
+de son lieu de travail. Ces mesures ne peuvent entraîner une diminution de traitement de l’intéressé.
 Art. 141A(19) Convention de départ
 1 L’autorité compétente et le membre du corps enseignant nommé peuvent convenir par accord écrit de la fin
 des rapports de service lorsque leur continuation n’est plus compatible avec le bon fonctionnement de
@@ -1636,7 +1636,7 @@ l’institution.
 3 Le montant de l’indemnité de départ ne peut pas dépasser l’indemnité fixée à l’article 140, alinéa 4, de la
 présente loi.
 4 Les parties peuvent renoncer au délai de résiliation.
-5 L’accord écrit doit être validé par l’office du personnel de l’Etat.
+5 L’accord écrit doit être validé par l’office du personnel (21).
 Art. 142 Sanctions disciplinaires
 1 Les membres du personnel enseignant qui enfreignent leurs devoirs de service ou de fonction, soit
 intentionnellement, soit par négligence, peuvent faire l’objet des sanctions suivantes dans l’ordre croissant de
@@ -1767,6 +1767,9 @@ a. : chap. XVI, 108, 109, 110, 111, 112,
 19. n. : 141A; n.t. : 147/2; a. : 147/1
 20. n.t. : rectification selon 7C/1, B 2 05
 (104/2)
+21. n.t. : rectification selon 7C/1, B 2 05
+(126/2, 129/1, 136/2, 141/1, 141/5,
+141A/5)
 
 Date
 d'adoption
@@ -1831,5 +1834,9 @@ vigueur
 01.09.2024
 11.05.2024
 27.02.2026
+
+05.05.2026
+
+05.05.2026
 
 Source SILGENEVE PUBLIC, 27
