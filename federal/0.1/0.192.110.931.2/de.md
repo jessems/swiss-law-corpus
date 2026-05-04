@@ -4,8 +4,8 @@ sr: "0.192.110.931.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/665"
 title: "Übereinkommen vom 9. September 2002 über die Vorrechte und Immunitäten des Internationalen Strafgerichtshofs"
 lang: "de"
-version: "2025-03-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/665/20250320/de/xml/fedlex-data-admin-ch-eli-cc-2012-665-20250320-de-xml-1.xml"
+version: "2026-05-05"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/665/20260505/de/xml/fedlex-data-admin-ch-eli-cc-2012-665-20260505-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ AS **2012** 5735
 
 Abgeschlossen in New York am 9. September 2002 <br>Schweizerische Ratifikationsurkunde hinterlegt am 25. September 2012 <br>In Kraft getreten für die Schweiz am 25. Oktober 2012
 
-(Stand am 20. März 2025)
+(Stand am 5. Mai 2026)
 
 Die Vertragsstaaten dieses Übereinkommens,
 
@@ -396,7 +396,7 @@ Die Urschrift dieses Übereinkommens, dessen arabischer, chinesischer, englische
 
 (Es folgen die Unterschriften)
 
-Geltungsbereich am 20. März 2025
+Geltungsbereich am 5. Mai 2026
 
 | Vertragsstaaten | Ratifikation Beitritt (B) Nachfolgeerklärung (N) |  | Inkrafttreten |  |
 |---|---|---|---|---|
@@ -471,14 +471,14 @@ Geltungsbereich am 20. März 2025
 | Senegal | 30. September | 2014 | 30. Oktober | 2014 |
 | Serbien | 7. Mai | 2004 | 22. Juli | 2004 |
 | Slowakei* | 26. Mai | 2004 | 22. Juli | 2004 |
-| Slowenien | 23. September | 2004 | 23. Oktober | 2004 |
+| Slowenien* | 23. September | 2004 | 23. Oktober | 2004 |
 | Spanien* | 24. September | 2009 | 24. Oktober | 2009 |
+| Timor-Leste | 30. Mai | 2025 B | 29. Juni | 2025 |
 | Trinidad und Tobago | 6. Februar | 2003 | 22. Juli | 2004 |
 | Tschechische Republik* | 4. Mai | 2011 B | 3. Juni | 2011 |
 | Tunesien | 29. Juni | 2011 B | 29. Juli | 2011 |
 | Uganda | 21. Januar | 2009 | 20. Februar | 2009 |
 | Ukraine* | 29. Januar | 2007 B | 28. Februar | 2007 |
-| Ungarn | 22. März | 2006 | 21. April | 2006 |
 | Uruguay | 3. November | 2006 | 3. Dezember | 2006 |
 | Vereinigtes Königreich* | 25. Januar | 2008 | 24. Februar | 2008 |
 | Akrotiri und Dhekelia | 11. März | 2010 | 11. März | 2010 |
