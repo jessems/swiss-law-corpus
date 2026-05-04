@@ -4,8 +4,8 @@ sr: "0.192.110.931.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/665"
 title: "Accord du 9 septembre 2002 sur les privilèges et immunités de la Cour pénale internationale"
 lang: "fr"
-version: "2025-03-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/665/20250320/fr/xml/fedlex-data-admin-ch-eli-cc-2012-665-20250320-fr-xml-1.xml"
+version: "2026-05-05"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/665/20260505/fr/xml/fedlex-data-admin-ch-eli-cc-2012-665-20260505-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -23,7 +23,7 @@ Instrument de ratification déposé par la Suisse le 25 septembre 2012
 
 Entré en vigueur pour la Suisse le 25 octobre 2012
 
-(État le 20 mars 2025)
+(État le 5 mai 2026)
 
 Les États Parties au présent Accord,
 
@@ -400,7 +400,7 @@ L’original du présent Accord, dont les textes anglais, arabe, chinois, espagn
 
 (Suivent les signatures)
 
-Champ d’application le 20 mars 2025
+Champ d’application le 5 mai 2026
 
 | États parties | Ratification<br>Adhésion (A)<br>Déclaration de succession (S) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
@@ -437,7 +437,6 @@ Champ d’application le 20 mars 2025
 | Grèce* | 6 juillet | 2007 | 5 août | 2007 |
 | Guyana | 16 novembre | 2005 A | 16 décembre | 2005 |
 | Honduras | 1<sup>er</sup> avril | 2008 A | 1<sup>er</sup> mai | 2008 |
-| Hongrie | 22 mars | 2006 | 21 avril | 2006 |
 | Irlande | 20 novembre | 2006 | 20 décembre | 2006 |
 | Islande | 1<sup>er</sup> décembre | 2003 | 22 juillet | 2004 |
 | Italie* | 20 novembre | 2006 | 20 décembre | 2006 |
@@ -492,14 +491,15 @@ Champ d’application le 20 mars 2025
 | Sénégal | 30 septembre | 2014 | 30 octobre | 2014 |
 | Serbie | 7 mai | 2004 | 22 juillet | 2004 |
 | Slovaquie* | 26 mai | 2004 | 22 juillet | 2004 |
-| Slovénie | 23 septembre | 2004 | 23 octobre | 2004 |
+| Slovénie* | 23 septembre | 2004 | 23 octobre | 2004 |
 | Suède | 13 janvier | 2005 | 12 février | 2005 |
 | Suisse* | 25 septembre | 2012 | 25 octobre | 2012 |
+| Timor-Leste | 30 mai | 2025 A | 29 juin | 2025 |
 | Trinité-et-Tobago | 6 février | 2003 | 22 juillet | 2004 |
 | Tunisie | 29 juin | 2011 A | 29 juillet | 2011 |
 | Ukraine* | 29 janvier | 2007 A | 28 février | 2007 |
 | Uruguay | 3 novembre | 2006 | 3 décembre | 2006 |
-| * Réserves et déclarations.Les réserves et déclarations, à l’exception de celles de la Suisse, ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet de l’Organisation des Nations Unies (ONU): http://treaties.un.org ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.<sup>a</sup> L’accord ne s’applique pas aux îles Féroé.<sup>b</sup> La ratification ne s'appliquera aux Tokélaou que lorsque le Gouvernement néo-zélandais aura déposé une déclaration à cet effet. (C.N.363.2004) |  |  |  |  |
+| * Réserves et déclarations.Les réserves et déclarations ne sont pas publiées au RO, à l’exception de celles de la Suisse. Les textes en français et en anglais pourront être consultés à l’adresse du site Internet de l’Organisation des Nations Unies (ONU): https://treaties.un.org ou obtenus à la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.<sup>a</sup> L’accord ne s’applique pas aux îles Féroé.<sup>b</sup> La ratification ne s’appliquera aux Tokélaou que lorsque le Gouvernement néo-zélandais aura déposé une déclaration à cet effet. (C.N.363.2004) |  |  |  |  |
 
 Déclaration
 
