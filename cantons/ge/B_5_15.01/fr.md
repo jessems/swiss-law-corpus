@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "B 5 15.01"
 title: "Règlement d’application de la loi concernant le traitement et les diverses prestations alloués aux membres du personnel de l’Etat, du pouvoir judiciaire et des établissements hospitaliers"
 lang: "fr"
-version: "2025-09-17"
-source: "https://www.lexfind.ch/tolv/255683/fr"
+version: "2026-05-05"
+source: "https://www.lexfind.ch/tolv/262218/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31000"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE B 5 15.01: Règlement d’application de la loi concernant le traitement et
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 17 septembre 2025
+Dernières modifications au 5 mai 2026
 
 Règlement d’application de la loi
 concernant le traitement et les
@@ -43,8 +43,9 @@ membres du personnel de l’administration cantonale et des établissements hosp
 Art. 2
 Classification
 La classe prévue pour la fonction est déterminée par le résultat de l’évaluation des fonctions. La liste des
-fonctions, mise à jour et approuvée par le Conseil d’Etat, est à disposition à l’office du personnel de l’Etat.
-Art. 3(15) Traitement initial
+fonctions, mise à jour et approuvée par le Conseil d’Etat, est à disposition à l’office du personnel de l’Etat (ciaprès : l’office du personnel)(51).
+Art. 3(15)
+Traitement initial
 1 Le traitement initial correspond à la classe prévue pour la fonction, annuité 0.
 2 La personne candidate ayant acquis antérieurement à son engagement une expérience utile au poste qu'il
 doit occuper peut bénéficier d'une majoration du traitement initial correspondant à une annuité de la classe
@@ -57,7 +58,8 @@ découlant de l'application de l'alinéa 2 ci-dessus.
 considération dans la fixation du traitement initial à raison d'une annuité supplémentaire de la classe
 d'engagement pour 2 années, les années impaires étant arrondies à l'unité supérieure; 6 annuités au plus
 peuvent être accordées.(50)
-Art. 4(15) Code complémentaire 9
+Art. 4(15)
+Code complémentaire 9
 En principe, seuls les candidats qualifiés peuvent être engagés; toutefois si, lors de son engagement, le futur
 titulaire n'a pas encore le titre correspondant au niveau d'exigence requis pour la fonction, il se voit attribuer le
 code complémentaire 9, impliquant une diminution maximale de 2 classes par rapport à la classe prévue pour
@@ -257,18 +259,18 @@ La liste des fonctions concernées est énoncée à l’annexe du présent règl
 Art. 13H(49) Analyse de l'égalité des traitements versés aux membres du personnel de l'Etat – Méthode
 d'analyse
 1 L'analyse de l'égalité des traitements du personnel de l'Etat est effectuée sous la responsabilité de l’office du
-personnel de l’Etat.
+personnel(51).
 2 L'analyse de l'égalité des traitements est effectuée avec l'outil d'analyse standard mis à disposition par la
 Confédération ou selon une méthode scientifique et conforme au droit.
 Art. 13I(49) Vérification formelle de l’analyse de l’égalité des traitements
 1 La vérification formelle de l'analyse de l'égalité des traitements du personnel de l'Etat est placée sous la
-responsabilité de l’office du personnel de l’Etat.
-2 L'office du personnel de l'Etat charge une entreprise de révision agréée de la vérification de l'analyse au sens
-de l'article 13d, alinéa 1, lettre a, de la loi fédérale sur l'égalité entre femmes et hommes, du 24 mars 1995.
+responsabilité de l’office du personnel(51).
+2 L'office du personnel(51) charge une entreprise de révision agréée de la vérification de l'analyse au sens de
+l'article 13d, alinéa 1, lettre a, de la loi fédérale sur l'égalité entre femmes et hommes, du 24 mars 1995.
 3 L'entreprise qui dirige la révision vérifie que l'analyse de l'égalité des traitements, au sens de l'article 7, alinéa
 2, de l'ordonnance fédérale sur la vérification de l'analyse de l'égalité des salaires, du 21 août 2019, a été
-effectuée correctement au plan formel et établit un rapport à l'intention de l'office du personnel de l'Etat dans
-un délai d'un an après que l'analyse a été effectuée.
+effectuée correctement au plan formel et établit un rapport à l'intention de l'office du personnel (51) dans un délai
+d'un an après que l'analyse a été effectuée.
 4 Le Conseil d'Etat diffuse à l'intention des membres du personnel de l'Etat et des partenaires sociaux les
 résultats détaillés de l'analyse de l'égalité des traitements et de sa vérification, puis procède à leur publication.
 Art. 14
@@ -280,7 +282,9 @@ qu’au personnel des établissements hospitaliers, du 6 juin 1977, est abrogé.
 Art. 15
 Entrée en vigueur
 Le présent règlement entre en vigueur le 1er janvier 1980.
-Art. 16(23) Dispositions transitoires
+Art. 16(23)
+
+Dispositions transitoires
 Compensation
 1 Le mécanisme de compensation prévu à l'article 46 de la loi tient compte des définitions et des paramètres
 suivants :
@@ -299,7 +303,7 @@ a) le solde de compensation est l’addition des écarts cumulés entre le nouve
 pour chaque collaborateur au 31 décembre 2008, pour ses années de service antérieures, comme si le
 nouveau système était en vigueur depuis son engagement, en tenant compte des décisions du Grand
 Conseil et du Conseil d’Etat concernant les annuités, la progression de la prime de fidélité et l’indexation;
-b) le calcul du solde de compensation est effectué sur la base du salaire équivalent à un plein temps, puis
+b) le calcul du solde de compensation est effectué sur la base du salaire équivalent à un plein-temps, puis
 ramené, le cas échéant, aux taux d’activité effectif du collaborateur durant ses années de service dès le
 1er janvier 2009;
 Source SILGENEVE PUBLIC, 5
@@ -3272,6 +3276,8 @@ a. : annexe (3.7 (d. : 3.8-3.10 >> 3.7-3.9),
 48. n.t. : 13E/1
 49. n. : 13H, 13I
 50. n.t. : 3/4
+51. n.t. : rectification selon 7C/1, B 2 05 (2,
+13H/1, 13I/1, 13I/2, 13I/3)
 
 15.10.2014
 
@@ -3282,11 +3288,13 @@ a. : annexe (3.7 (d. : 3.8-3.10 >> 3.7-3.9),
 19.08.2020
 16.12.2020
 10.09.2025
+05.05.2026
 
 25.11.2015
 24.07.2019
 26.08.2020
 23.12.2020
 17.09.2025
+05.05.2026
 
 Source SILGENEVE PUBLIC, 22
