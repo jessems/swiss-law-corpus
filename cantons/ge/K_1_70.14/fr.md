@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "K 1 70.14"
 title: "Règlement sur les substances dangereuses dans l'environnement bâti"
 lang: "fr"
-version: "2021-12-22"
-source: "https://www.lexfind.ch/tolv/246913/fr"
+version: "2026-05-05"
+source: "https://www.lexfind.ch/tolv/260124/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/30956"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE K 1 70.14: Règlement sur les substances dangereuses dans l'environnement b
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 22 décembre 2021
+Dernières modifications au 5 mai 2026
 
 Règlement sur les substances
 dangereuses dans
@@ -71,8 +71,8 @@ relations du travail, l’office des autorisations de construire, l’office can
 Source SILGENEVE PUBLIC, 1
 
 rsGE K 1 70.14: Règlement sur les substances dangereuses dans l'environnement bâti (RSDEB)
-des affaires militaires, le service du pharmacien cantonal, le service de géologie, sols et déchets et le secteur
-santé du personnel de l'Etat.(3)
+des affaires militaires, le service du pharmacien cantonal, le service de géologie, sols et déchets et le service
+de prévention et de santé au travail(7).
 Art. 4
 Définitions
 1 Les substances dangereuses dans l'environnement bâti sont l'amiante, les biphényles polychlorés (PCB) et
@@ -219,6 +219,7 @@ Modifications :
 4. n.t. : 2/2, 15
 5. n.t. : 15
 6. n.t. : 6/2
+7. n.t. : rectification selon 7C/1, B 2 05 (3/3)
 
 Date
 d'adoption
@@ -236,6 +237,7 @@ vigueur
 15.06.2016
 12.09.2018
 15.12.2021
+05.05.2026
 
 03.09.2012
 04.03.2013
@@ -243,5 +245,6 @@ vigueur
 01.07.2016
 19.09.2018
 22.12.2021
+05.05.2026
 
 Source SILGENEVE PUBLIC, 4
