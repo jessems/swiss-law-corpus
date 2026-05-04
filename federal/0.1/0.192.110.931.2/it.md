@@ -4,8 +4,8 @@ sr: "0.192.110.931.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/665"
 title: "Convenzione del 9 settembre 2002 sui privilegi e le immunità della Corte penale internazionale"
 lang: "it"
-version: "2025-03-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/665/20250320/it/xml/fedlex-data-admin-ch-eli-cc-2012-665-20250320-it-xml-1.xml"
+version: "2026-05-05"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/665/20260505/it/xml/fedlex-data-admin-ch-eli-cc-2012-665-20260505-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -17,13 +17,9 @@ Traduzione
 
 Convenzione<br>sui privilegi e le immunità della Corte penale<br>internazionale
 
-Conclusa a New York il 9 settembre 2002
+Conclusa a New York il 9 settembre 2002<br>Strumento di ratifica depositato dalla Svizzera il 25 settembre 2012<br>Entrata in vigore per la Svizzera il 25 ottobre 2012
 
-Strumento di ratifica depositato dalla Svizzera il 25 settembre 2012
-
-Entrata in vigore per la Svizzera il 25 ottobre 2012
-
-(Stato 20 marzo 2025)
+(Stato 5 maggio 2026)
 
 Gli Stati Parte al presente Accordo,
 
@@ -58,7 +54,7 @@ Ai fini del presente Accordo si intende per:
 
 ###### Art. 2 Status giuridico e personalità giuridica della Corte
 
-La Corte possiede personalità giuridica internazionale e ha la capacità giuridica necessaria per l’esercizio delle sue funzioni ed il conseguimento dei suoi obiettivi. In particolare, ha la capacità di contrattare, di acquistare e vendere beni immobili e mobili e di stare in giudizio.
+La Corte possiede personalità giuridica internazionale e ha la capacità giuridica neces-saria per l’esercizio delle sue funzioni ed il conseguimento dei suoi obiettivi. In parti-colare, ha la capacità di contrattare, di acquistare e vendere beni immobili e mobili e di stare in giudizio.
 
 ###### Art. 3 Disposizioni generali su privilegi e immunità della Corte
 
@@ -400,9 +396,9 @@ L’originale del presente Accordo, i cui esemplari in lingua araba, cinese, ing
 
 (Seguono le firme)
 
-Campo d’applicazione il 20 marzo 2025
+Campo d’applicazione il 5 maggio 2026
 
-| Stati partecipanti | Ratifica Adesione (A) Dichiarazione di successione (S) |  | Entrata in vigore |  |
+| Stati partecipanti | Ratifica<br>Adesione (A)<br>Dichiarazione di <br>successione (S) |  | Entrata in vigore |  |
 |---|---|---|---|---|
 | Albania | 2 agosto | 2006 A | 1° settembre | 2006 |
 | Andorra | 11 febbraio | 2005 | 13 marzo | 2005 |
@@ -458,7 +454,7 @@ Campo d’applicazione il 20 marzo 2025
 | Montenegro | 23 ottobre | 2006 S | 3 giugno | 2006 |
 | Namibia | 29 gennaio | 2004 | 22 luglio | 2004 |
 | Norvegia | 10 settembre | 2002 | 22 luglio | 2004 |
-| Nuova Zelanda* | 14 aprile | 2004 | 22 luglio | 2004 |
+| Nuova Zelanda <sup>b</sup> | 14 aprile | 2004 | 22 luglio | 2004 |
 | Paesi Bassi | 24 luglio | 2008 | 23 agosto | 2008 |
 | Aruba | 24 luglio | 2008 | 23 agosto | 2008 |
 | Curaçao | 24 luglio | 2008 | 23 agosto | 2008 |
@@ -479,7 +475,7 @@ Campo d’applicazione il 20 marzo 2025
 | Gibilterra | 20 aprile | 2015 | 20 aprile | 2015 |
 | Man, Isola di | 11 febbraio | 2013 | 13 marzo | 2013 |
 | Montserrat | 11 marzo | 2010 | 11 marzo | 2010 |
-| Pitcairn, Isole (Ducie, Oeno, Henderson e Pitcairn) | 11 marzo | 2010 | 11 marzo | 2010 |
+| Pitcairn, Isole (Ducie, Oeno,<br> Henderson e Pitcairn) | 11 marzo | 2010 | 11 marzo | 2010 |
 | Sant’Elena e dipendenze <br> (Ascension e Tristan da Cunha) | 11 marzo | 2010 | 11 marzo | 2010 |
 | Turks e Caicos, Isole | 11 marzo | 2010 | 11 marzo | 2010 |
 | Vergini Britanniche, Isole | 11 marzo | 2010 | 11 marzo | 2010 |
@@ -489,20 +485,19 @@ Campo d’applicazione il 20 marzo 2025
 | Senegal | 30 settembre | 2014 | 30 ottobre | 2014 |
 | Serbia | 7 maggio | 2004 | 22 luglio | 2004 |
 | Slovacchia* | 26 maggio | 2004 | 22 luglio | 2004 |
-| Slovenia | 23 settembre | 2004 | 23 ottobre | 2004 |
+| Slovenia* | 23 settembre | 2004 | 23 ottobre | 2004 |
 | Spagna* | 24 settembre | 2009 | 24 ottobre | 2009 |
 | Svezia | 13 gennaio | 2005 | 12 febbraio | 2005 |
 | Svizzera* | 25 settembre | 2012 | 25 ottobre | 2012 |
+| Timor Est | 30 maggio | 2025 A | 29 giugno | 2025 |
 | Trinidad e Tobago | 6 febbraio | 2003 | 22 luglio | 2004 |
 | Tunisia | 29 giugno | 2011 A | 29 luglio | 2011 |
 | Ucraina* | 29 gennaio | 2007 A | 28 febbraio | 2007 |
 | Uganda | 21 gennaio | 2009 | 20 febbraio | 2009 |
-| Ungheria | 22 marzo | 2006 | 21 aprile | 2006 |
 | Uruguay | 3 novembre | 2006 | 3 dicembre | 2006 |
-| * Riserve e dichiarazioni.Le riserve e le dichiarazioni non sono pubblicate nella RU, eccetto quelle della Svizzera. Il testo, francese ed inglese, può essere consultato sul sito Internet dell’Organizzazione delle Nazioni Unite: http://treaties.un.org/ > Enregistrement et Publication > Recueil des Traités des Nations Unies, oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna. |  |  |  |  |
-| <sup>a</sup> La Conv. non si applica alle Isole Faeröer.<sup>b</sup> La Conv. non vale per il Tokelau. |  |  |  |  |
+| * Riserve e dichiarazioni.Le riserve e le dichiarazioni non sono pubblicate nella RU, eccetto quelle della Svizzera. Il testo, in francese e inglese, può essere consultato sul sito Internet dell’Organizzazione delle Nazioni Unite (ONU): https://treaties.un.org oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.<sup>a</sup> La Conv. non si applica alle Isole Faeröer.<sup>b</sup> La Conv. non vale per il Tokelau. |  |  |  |  |
 
-# Dichiarazione
+Dichiarazione
 
 **Svizzera**
 
