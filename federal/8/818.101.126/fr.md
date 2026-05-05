@@ -4,8 +4,8 @@ sr: "818.101.126"
 eli: "https://fedlex.data.admin.ch/eli/cc/2015/892"
 title: "Ordonnance du DFI du 1<sup>er</sup> décembre 2015 sur la déclaration d'observations en rapport avec les maladies transmissibles de l'homme (ODMT)"
 lang: "fr"
-version: "2026-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/892/20260101/fr/xml/fedlex-data-admin-ch-eli-cc-2015-892-20260101-fr-xml-1.xml"
+version: "2026-05-06"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/892/20260506/fr/xml/fedlex-data-admin-ch-eli-cc-2015-892-20260506-fr-xml.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordonnance du DFI <br>sur la déclaration d’observations en rapport avec les m
 
 (ODMT)[^1]
 
-du 1<sup>er</sup> décembre 2015 (État le 1<sup>er</sup> janvier 2026)
+du 1<sup>er</sup> décembre 2015 (État le 6 mai 2026)
 
 Le Département fédéral de l’intérieur (DFI),
 
@@ -237,7 +237,7 @@ Liste des observations que les médecins, les hôpitaux et les autres institutio
 | 14 Méningo-encéphalite verno-estivale (FSME) | résultat positif d’analyses de laboratoire | 1 semaine | – diagnostic et manifestation– diagnostic de laboratoire demandé– décours– exposition– statut vaccinal– appartenance à un groupe de personnes à risque accru d’infection– comportements à risque ou facteurs de risque– mesures prises | – initiales du prénom et du nom, lieu de domicile – date de naissance, sexe, nationalité,– activité professionnelle– numéro AVS si la déclaration est transmise par voie électronique | non |  |
 | 15 Fièvre jaune | suspicion clinique* *ou* décès des suites de la fièvre jaune | 24 heures | – diagnostic et manifestation– diagnostic de laboratoire demandé– décours– exposition– statut vaccinal– mesures prises | – nom, prénom, adresse et numéro de téléphone; le cas échéant: lieu de séjour– date de naissance, sexe, nationalité– numéro AVS si la déclaration est transmise par voie électronique | oui | * ou, en l’absence de signes cliniques spécifiques ou en cas de découverte fortuite, au plus tard lors de l’obtention du résultat positif d’analyses de laboratoire |
 | 16 Gonorrhée | résultat positif d’analyses de laboratoire | 1 semaine | – diagnostic et manifestation– diagnostic de laboratoire demandé– décours– exposition– comportements à risque ou facteurs de risque– mesures prises | – initiales du prénom et du nom, lieu de domicile– date de naissance, sexe, nationalité– numéro AVS si la déclaration est transmise par voie électronique | non |  |
-| 17 Fièvre de Hantaan | résultat positif d’analyses de laboratoire | 1 semaine | – diagnostic et manifestation– diagnostic de laboratoire demandé– décours– exposition– mesures prises | – initiales du prénom et du nom, lieu de domicile– date de naissance, sexe, nationalité– numéro AVS si la déclaration est transmise par voie électronique | non |  |
+| 17 Fièvre de Hanta | résultat positif d’analyses de laboratoire | 1 semaine | – diagnostic et manifestation– diagnostic de laboratoire demandé– décours– exposition– mesures prises | – initiales du prénom et du nom, lieu de domicile– date de naissance, sexe, nationalité– numéro AVS si la déclaration est transmise par voie électronique | non |  |
 | 18 Infection invasive à *Haemophilus* *influenzae* | résultat positif d’analyses de laboratoire* | 1 semaine | – diagnostic et manifestation– diagnostic de laboratoire demandé– décours– statut vaccinal– comportements à risque ou facteurs de risque– mesures prises | – initiales du prénom et du nom, lieu de domicile– date de naissance, sexe, nationalité– numéro AVS si la déclaration est transmise par voie électronique | non | * seulement à partir de matériel normalement stérile tel que sang, liquide céphalorachidien ou liquide articulaire; urine *exclue* |
 | 19 Hépatite A | résultat positif d’analyses de laboratoire | 24 heures | – diagnostic et manifestation– diagnostic de laboratoire demandé– décours– exposition– statut vaccinal– appartenance à un groupe de personnes à risque accru d’infection– comportements à risque ou facteurs de risque– mesures prises | – nom, prénom, adresse et numéro de téléphone; le cas échéant: lieu de séjour– date de naissance, sexe, nationalité– activité professionnelle– numéro AVS si la déclaration est transmise par voie électronique | non |  |
 | 20 Hépatite B | résultat positif d’analyses de laboratoire *et* demande du médecin cantonal de déclarer le cas* | 1 semaine | – diagnostic et manifestation– diagnostic de laboratoire demandé– décours– exposition– statut vaccinal– appartenance à un groupe de personnes à risque accru d’infection– comportements à risque ou facteurs de risque– mesures prises | – nom, prénom, adresse et numéro de téléphone; le cas échéant: lieu de séjour– date de naissance, sexe, nationalité – activité professionnelle– pays d’origine– numéro AVS si la déclaration est transmise par voie électronique | non | * si le résultat positif d’analyses cliniques n’a pas encore été déclaré |
