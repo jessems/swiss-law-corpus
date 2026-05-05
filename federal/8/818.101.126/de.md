@@ -4,8 +4,8 @@ sr: "818.101.126"
 eli: "https://fedlex.data.admin.ch/eli/cc/2015/892"
 title: "Verordnung des EDI vom 1. Dezember 2015 über die Meldung von Beobachtungen übertragbarer Krankheiten des Menschen (VMüK)"
 lang: "de"
-version: "2026-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/892/20260101/de/xml/fedlex-data-admin-ch-eli-cc-2015-892-20260101-de-xml-1.xml"
+version: "2026-05-06"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/892/20260506/de/xml/fedlex-data-admin-ch-eli-cc-2015-892-20260506-de-xml.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Verordnung des EDI <br>über die Meldung von Beobachtungen übertragbarer Krankh
 
 (VMüK)[^1]
 
-vom 1. Dezember 2015 (Stand am 1. Januar 2026)
+vom 1. Dezember 2015 (Stand am 6. Mai 2026)
 
 Das Eidgenössische Departement des Innern (EDI),
 
@@ -309,7 +309,7 @@ Liste der Beobachtungen, die Laboratorien den zuständigen Kantonsärztinnen und
 | 8 *Chlamydia trachomatis* | Positiver Befund* | 1 Woche | – Resultat mit Interpretation – Untersuchung: Material, Methode | – Initialen des Vor- und Nachnamens, Wohnort– Geburtsdatum, Geschlecht− AHV-Nummer |  | * Zu melden sind lediglich Resultate aus Proben des Genitaltrakts. |
 | 9 *Clostridium botulinum* | Positiver Befund* | 2 Stunden, telefonisch | – Resultat mit Interpretation – Untersuchung: Material, Methode | – Vorname, Name und Adresse; gegebenenfalls Aufenthaltsort– Geburtsdatum, Geschlecht− AHV-Nummer | Proben sind an eines der vom BAG empfohlenen Laboratorien im Ausland weiterzuleiten. | * Nicht melden: Wund- und Säuglingsbotulismus |
 |  | Negativer<br>Befund* | 2 Stunden, telefonisch | – Resultat mit Interpretation– Untersuchung: Material, Methode | – Vorname, Name und Adresse; gegebenenfalls Aufenthaltsort– Geburtsdatum, Geschlecht− AHV-Nummer |  |  |
-| 10 *Corynebacterium diphtheriae*und andere toxinbildende Corynebakterien *(C. ulcerans, C. pseudo-tuberculosis)* | Positiver Befund* | 24 Stunden | – Resultat mit Interpretation: Typ, Toxinnachweis– Untersuchung: Material, Methode | – Vorname, Name und Adresse; gegebenenfalls Aufenthaltsort– Geburtsdatum, Geschlecht– AHV-Nummer |  | * Nicht melden: Abklärungen zum Immunstatus. |
+| 10 *Corynebacterium diphtheriae*und andere toxinbildende Corynebakterien *(C. ulcerans,**C. pseudo-tuberculosis)* | Positiver Befund* | 24 Stunden | – Resultat mit Interpretation: Typ, Toxinnachweis– Untersuchung: Material, Methode | – Vorname, Name und Adresse; gegebenenfalls Aufenthaltsort– Geburtsdatum, Geschlecht– AHV-Nummer |  | * Nicht melden: Abklärungen zum Immunstatus. |
 |  | Negativer Befund* | 24 Stunden | – Resultat mit Interpretation– Untersuchung: Material, Methode | – Vorname, Name und Adresse; gegebenenfalls Aufenthaltsort– Geburtsdatum, Geschlecht– AHV-Nummer |  | * Immer zu melden: negative Befunde bei Test auf Toxin (PCR oder/und Elek-Test).Nur auf Anfrage der Kantonsärztin oder des Kantonsarzts und des BAG zu melden: negative Kulturbefunde.Nicht zu melden: Abklärungen zum Immunstatus. |
 | 11 *Coxiella* *burnetii* | Positiver Befund* | 1 Woche | – Resultat mit Interpretation: Nachweis IgMPhase II und IgG- Phase II– Untersuchung: Material, Methode | – Vorname, Name und Adresse; gegebenenfalls Aufenthaltsort– Geburtsdatum, Geschlecht− AHV-Nummer | Proben sind nach Aufforderung durch das BAG an das Referenzzentrum weiterzuleiten. | * Zu melden sind lediglich akute Infektionen. |
 |  | Negativer Befund* | 1 Woche | – Resultat mit Interpretation– Untersuchung: Material, Methode | – Initialen des Vor- und Nachnamens, Wohnort– Geburtsdatum, Geschlecht− AHV-Nummer |  | * Nur auf Anfrage der Kantonsärztin oder des Kantonsarzts und des BAG zu melden. |

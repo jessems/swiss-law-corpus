@@ -4,8 +4,8 @@ sr: "818.101.126"
 eli: "https://fedlex.data.admin.ch/eli/cc/2015/892"
 title: "Ordinanza del DFI del 1° dicembre 2015 sulla dichiarazione di osservazioni relative alle malattie trasmissibili dell'essere umano (ODMT)"
 lang: "it"
-version: "2026-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/892/20260101/it/xml/fedlex-data-admin-ch-eli-cc-2015-892-20260101-it-xml-1.xml"
+version: "2026-05-06"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2015/892/20260506/it/xml/fedlex-data-admin-ch-eli-cc-2015-892-20260506-it-xml.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza del DFI<br>sulla dichiarazione di osservazioni relative alle malattie 
 
 (ODMT)[^1]
 
-del 1° dicembre 2015 (Stato 1° gennaio 2026)
+del 1° dicembre 2015 (Stato 6 maggio 2026)
 
 Il Dipartimento federale dell’interno (DFI),
 
@@ -408,7 +408,7 @@ Allegato 5
 [^10]: Introdotto dalla cifra I dell’O del DFI del 1° nov. 2019 (RU 2019 3583). Nuovo testo giusta la cifra I dell’O del DFI del 29 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 792).
 [^11]: RS 0.818.103
 [^12]: Nuovo testo giusta la cifra I dell’O del DFI del 29 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 792).
-[^13]: Nuovo testo giusta la cifra I dell’O del DFI del 29 nov. 2023, in vigore dal 1° gen. 2024 ( RU 2023 792).
+[^13]: Nuovo testo giusta la cifra I dell’O del DFI del 29 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 792).
 [^14]: Nuovo testo giusta la cifra I dell’O del DFI del 1° nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 3583).
 [^15]: Nuovo testo giusta la cifra I dell’O del DFI del 1° nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 3583).
 [^16]: Nuovo testo giusta la cifra I dell’O del DFI del 1° nov. 2019, in vigore dal 1° gen. 2020 (RU 2019 3583).
