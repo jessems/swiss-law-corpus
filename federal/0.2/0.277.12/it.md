@@ -4,8 +4,8 @@ sr: "0.277.12"
 eli: "https://fedlex.data.admin.ch/eli/cc/1965/795_799_793"
 title: "Convenzione del 10 giugno 1958 concernente il riconoscimento e l'esecuzione delle sentenze arbitrali estere"
 lang: "it"
-version: "2022-05-09"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1965/795_799_793/20220509/it/xml/fedlex-data-admin-ch-eli-cc-1965-795_799_793-20220509-it-xml-3.xml"
+version: "2026-05-06"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1965/795_799_793/20260506/it/xml/fedlex-data-admin-ch-eli-cc-1965-795_799_793-20260506-it-xml-5.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Convenzione <br>concernente il riconoscimento e l’esecuzione <br>delle sentenz
 
 Conchiusa a Nuova York il l0 giugno 1958<br>Approvata dall’Assemblea federale il 2 marzo 1965[^1]<br>Istrumento di ratificazione depositato dalla Svizzera il l° giugno 1965<br>Entrata in vigore per la Svizzera il 30 agosto 1965
 
-(Stato 9 maggio 2022)
+(Stato 6 maggio 2026)
 
 ###### Art. I
 
@@ -143,11 +143,11 @@ Il Segretario generale dell’Organizzazione delle Nazioni Unite deve notificare
 
 <sup>2.</sup> Il Segretario generale dell’Organizzazione delle Nazioni Unite trasmetterà agli Stati, di cui all’articolo VIII, una copia, certificata conforme, della presente Convenzione.
 
-*(Seguono le firme)*
+(Seguono le firme)
 
-Campo d’applicazione il 9 maggio 2022
+Campo d’applicazione il 6 maggio 2026
 
-| Stati partecipanti | Ratifica Adesione (A) Successione (S) |  | Entrata in vigore |  |
+| Stati partecipanti | Ratifica<br>Adesione (A)<br>Successione (S) |  | Entrata in vigore |  |
 |---|---|---|---|---|
 | Afghanistan<sup>*</sup> | 30 novembre | 2004 A | 28 febbraio | 2005 |
 | Albania | 27 giugno | 2001 A | 25 settembre | 2001 |
@@ -212,7 +212,7 @@ Campo d’applicazione il 9 maggio 2022
 | Filippine<sup>*</sup> | 6 luglio | 1967 | 4 ottobre | 1967 |
 | Finlandia | 19 gennaio | 1962 | 19 aprile | 1962 |
 | Francia<sup>*</sup> | 26 giugno | 1959 | 24 settembre | 1959 |
-| Tutti i territori della Repubblica francese | 26 giugno | 1959 | 24 settembre | 1959 |
+| Tutti i territori della Repubblica<br> francese | 26 giugno | 1959 | 24 settembre | 1959 |
 | Gabon | 15 dicembre | 2006 A | 15 marzo | 2007 |
 | Georgia | 2 giugno | 1994 A | 31 agosto | 1994 |
 | Germania<sup>*</sup> <sup>**</sup> | 30 giugno | 1961 | 28 settembre | 1961 |
@@ -274,7 +274,7 @@ Campo d’applicazione il 9 maggio 2022
 | Oman | 25 febbraio | 1999 A | 26 maggio | 1999 |
 | Paesi Bassi<sup>*</sup> | 24 aprile | 1964 | 23 luglio | 1964 |
 | Curaçao | 24 aprile | 1964 | 23 luglio | 1964 |
-| Parte caraibica (Bonaire, Sant’Eustachio e Saba) | 24 aprile | 1964 | 23 luglio | 1964 |
+| Parte caraibica (Bonaire, <br> Sant’Eustachio e Saba) | 24 aprile | 1964 | 23 luglio | 1964 |
 | Sint Maarten | 24 aprile | 1964 | 23 luglio | 1964 |
 | Pakistan<sup>*</sup> | 14 luglio | 2005 | 12 ottobre | 2005 |
 | Palau* | 31 marzo | 2020 A | 29 giugno | 2020 |
@@ -313,14 +313,16 @@ Campo d’applicazione il 9 maggio 2022
 | Spagna | 12 maggio | 1977 A | 10 agosto | 1977 |
 | Sri Lanka | 9 aprile | 1962 | 8 luglio | 1962 |
 | Stati Uniti<sup>*</sup> | 30 settembre | 1970 A | 29 dicembre | 1970 |
-| Tutti i territori di cui gli Stati <br> Uniti garantiscono le relazioni internazionali | 3 novembre | 1970 A | 1° febbraio | 1971 |
+| Tutti i territori di cui gli Stati <br> Uniti garantiscono le relazioni <br> internazionali | 3 novembre | 1970 A | 1° febbraio | 1971 |
 | Sudafrica | 3 maggio | 1976 A | 1° agosto | 1976 |
 | Sudan | 26 marzo | 2018 A | 24 giugno | 2018 |
+| Suriname* | 10 novembre | 2022 A | 8 febbraio | 2023 |
 | Svezia | 28 gennaio | 1972 | 27 aprile | 1972 |
 | Svizzera | 1° giugno | 1965 | 30 agosto | 1965 |
 | Tagikistan* | 14 agosto | 2012 A | 12 novembre | 2012 |
 | Tanzania<sup>*</sup> | 13 ottobre | 1964 A | 11 gennaio | 1965 |
 | Thailandia | 21 dicembre | 1959 A | 20 marzo | 1960 |
+| Timor-Leste | 17 gennaio | 2023 A | 17 aprile | 2023 |
 | Tonga* | 12 giugno | 2020 A | 10 settembre | 2020 |
 | Trinidad e Tobago<sup>*</sup> | 14 febbraio | 1966 A | 15 maggio | 1966 |
 | Tunisia<sup>*</sup> | 17 luglio | 1967 A | 15 ottobre | 1967 |
@@ -335,7 +337,7 @@ Campo d’applicazione il 9 maggio 2022
 | Vietnam<sup>*</sup> | 12 settembre | 1995 A | 11 dicembre | 1995 |
 | Zambia | 14 marzo | 2002 A | 12 giugno | 2002 |
 | Zimbabwe | 29 settembre | 1994 A | 28 dicembre | 1994 |
-| * Riserve e dichiarazioni.** Obiezioni.Le riserve, dichiarazioni e obiezioni non sono pubblicate nella RU. Il testo, in francese e inglese, può essere consultato sul sito Internet dell’Organizzazione delle Nazioni Unite: https://treaties.un.org > Enregistrement et Publication > Recueil des Traités des Nations Unies, oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), <br>Sezione Trattati internazionali, 3003 Berna. |  |  |  |  |
+| * Riserve e dichiarazioni.** Obiezioni.Le riserve, dichiarazioni e obiezioni non sono pubblicate nella RU, eccetto quelle della Svizzera. Il testo, in francese e in-glese, può essere consultato sul sito Internet dell’Organizzazione delle Nazioni Unite (ONU): http://treaties.un.org oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione dei trattati internazionali, 3003 Berna. |  |  |  |  |
 
 [^1]: RU 1965 791
 [^2]: RU 1982 1496

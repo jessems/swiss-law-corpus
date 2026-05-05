@@ -4,8 +4,8 @@ sr: "0.277.12"
 eli: "https://fedlex.data.admin.ch/eli/cc/1965/795_799_793"
 title: "Übereinkommen vom 10. Juni 1958 über die Anerkennung und Vollstreckung ausländischer Schiedssprüche"
 lang: "de"
-version: "2022-05-09"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1965/795_799_793/20220509/de/xml/fedlex-data-admin-ch-eli-cc-1965-795_799_793-20220509-de-xml-3.xml"
+version: "2026-05-06"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1965/795_799_793/20260506/de/xml/fedlex-data-admin-ch-eli-cc-1965-795_799_793-20260506-de-xml-5.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ AS **1965** 795; BBl **1964** II 605
 
 Abgeschlossen in New York am 10. Juni 1958 <br>Von der Bundesversammlung genehmigt am 2. März 1965[^1] <br>Schweizerische Ratifikationsurkunde hinterlegt am 1. Juni 1965 <br>In Kraft getreten für die Schweiz am 30. August 1965
 
-(Stand am 9. Mai 2022)
+(Stand am 6. Mai 2026)
 
 ###### Art. I
 
@@ -143,7 +143,7 @@ Der Generalsekretär der Vereinten Nationen notifiziert allen in Artikel VIII be
 
 (Es folgen die Unterschriften)
 
-Geltungsbereich am 9. Mai 2022
+Geltungsbereich am 6. Mai 2026
 
 | Vertragsstaaten | Ratifikation Beitritt (B) Nachfolgeerklärung (N) |  | Inkrafttreten |  |
 |---|---|---|---|---|
@@ -263,7 +263,7 @@ Geltungsbereich am 9. Mai 2022
 | Nicaragua | 24. September | 2003 B | 23. Dezember | 2003 |
 | Niederlande* | 24. April | 1964 | 23. Juli | 1964 |
 | Curaçao | 24. April | 1964 | 23. Juli | 1964 |
-| Karibische Gebiete (Bonaire, Sint Eustatius und Saba) | 24. April | 1964 | 23. Juli | 1964 |
+| Karibische Gebiete (Bonaire, <br> Sint Eustatius und Saba) | 24. April | 1964 | 23. Juli | 1964 |
 | Sint Maarten | 24. April | 1964 | 23. Juli | 1964 |
 | Niger | 14. Oktober | 1964 B | 12. Januar | 1965 |
 | Nigeria* | 17. März | 1970 B | 15. Juni | 1970 |
@@ -303,10 +303,12 @@ Geltungsbereich am 9. Mai 2022
 | St. Vincent und die Grenadinen* | 12. September | 2000 B | 11. Dezember | 2000 |
 | Südafrika | 3. Mai | 1976 B | 1. August | 1976 |
 | Sudan | 26. März | 2018 B | 24. Juni | 2018 |
+| Suriname* | 10. November | 2022 B | 8. Februar | 2023 |
 | Syrien | 9. März | 1959 B | 7. Juni | 1959 |
 | Tadschikistan* | 14. August | 2012 B | 12. November | 2012 |
 | Tansania* | 13. Oktober | 1964 B | 11. Januar | 1965 |
 | Thailand | 21. Dezember | 1959 B | 20. März | 1960 |
+| Timor-Leste | 17. Januar | 2023 B | 17. April | 2023 |
 | Tonga* | 12. Juni | 2020 B | 10. September | 2020 |
 | Trinidad und Tobago* | 14. Februar | 1966 B | 15. Mai | 1966 |
 | Tschechische Republik* | 30. September | 1993 N | 1. Januar | 1993 |
@@ -333,7 +335,7 @@ Geltungsbereich am 9. Mai 2022
 | Vietnam* | 12. September | 1995 B | 11. Dezember | 1995 |
 | Zentralafrikanische Republik* | 15. Oktober | 1962 B | 13. Januar | 1963 |
 | Zypern* | 29. Dezember | 1980 B | 29. März | 1981 |
-| * Vorbehalte und Erklärungen. ** Einwendungen. Die Vorbehalte, Erklärungen und Einwendungen werden in der AS nicht veröffentlicht. Die französischen und englischen Texte können auf der Internetseite der Vereinten Nationen: http://treaties.un.org/ > Enregistrement et Publication > Recueil des Traités des Nations Unies eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, <br>3003 Bern, bezogen werden. |  |  |  |  |
+| * Vorbehalte und Erklärungen.** Einwendungen.Die Vorbehalte, Erklärungen und Einwendungen werden in der AS nicht veröffentlicht. Die französischen und englischen Texte können auf der Internetseite der Organisation der Vereinten Nationen (UNO): http://treaties.un.org/ eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden. |  |  |  |  |
 
 [^1]: AS 1965 793
 [^2]: SR 0.277.11
