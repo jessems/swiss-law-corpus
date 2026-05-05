@@ -4,14 +4,14 @@ sr: "0.974.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/1985/1287_1287_1287"
 title: "Acte constitutif de l'Organisation des Nations Unies pour le développement industriel, du 8 avril 1979 (avec annexes)"
 lang: "fr"
-version: "2021-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1985/1287_1287_1287/20210301/fr/xml/fedlex-data-admin-ch-eli-cc-1985-1287_1287_1287-20210301-fr-xml-2.xml"
+version: "2026-05-06"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1985/1287_1287_1287/20260506/fr/xml/fedlex-data-admin-ch-eli-cc-1985-1287_1287_1287-20260506-fr-xml-6.xml"
 format: "akn"
 ---
 
 0.974.11
 
-RO **1985** 1287; FF **1979** III 1069
+<sup></sup>RO **1985** 1287; FF **1979** III 1069
 
 Texte original
 
@@ -25,7 +25,7 @@ Instrument de ratification déposé par la Suisse le 10 février 1981
 
 Entré en vigueur pour la Suisse le 21 juin 1985
 
-(Etat le 1<sup>er</sup> mars 2021)
+(État le 6 mai 2026)
 
 *Préambule*
 
@@ -307,13 +307,15 @@ La capacité juridique, les privilèges et les immunités visés au par. 1 seron
 ###### Art. 22 Règlement des différends et demandes d’avis consultatif
 
 - 1. a) Tout différend entre deux ou plusieurs Membres concernant l’interprétation ou l’application du présent Acte constitutif, y compris ses annexes, qui n’a pas été réglé par voie de négociation, est soumis au Conseil à moins que les parties intéressées ne conviennent d’un autre mode de règlement. Si le différend concerne particulièrement un Membre non représenté au Conseil, ce Membre a le droit de se faire représenter conformément à des règles à adopter par le Conseil.
-- b) Si le différend n’a pas été réglé conformément aux dispositions du par. 1 a) à la satisfaction de l’une quelconque des parties au différend, ladite partie peut soumettre la question:
-- soit i)
-  si les parties sont d’accord:
-  - A à la Cour internationale de justice, ou
-  - B à un tribunal arbitral;
-- soit ii) s’il en est autrement, à une commission de conciliation.
-- Les règles relatives aux procédures et au fonctionnement du tribunal arbitral et de la commission de conciliation sont énoncées dans l’Annexe III au présent Acte constitutif.
+- b)
+  Si le différend n’a pas été réglé conformément aux dispositions du par. 1 a) à la satisfaction de l’une quelconque des parties au différend, ladite partie peut soumettre la question:
+  - soit i)
+    si les parties sont d’accord:
+    - A à la Cour internationale de justice, ou
+    - B à un tribunal arbitral;
+  - soit ii) s’il en est autrement, à une commission de conciliation.
+
+Les règles relatives aux procédures et au fonctionnement du tribunal arbitral et de la commission de conciliation sont énoncées dans l’Annexe III au présent Acte constitutif.
 
 <sup>2.</sup> La Conférence et le Conseil sont l’une et l’autre habilités, sous réserve de l’autorisation de l’Assemblée générale des Nations Unies, à demander à la Cour internationale de justice de donner un avis consultatif sur toute question juridique se posant dans le cadre des activités de l’Organisation.
 
@@ -426,13 +428,9 @@ Sauf décision contraire de tous les Membres parties à un différend qui n’a 
   - a) Le tribunal arbitral clôt sa procédure par une sentence qui lie toutes les parties.
   - b) La commission de conciliation clôt sa procédure par un rapport qu’elle communique à toutes les parties au différend et qui contient des recommandations dont lesdites parties tiennent le plus grand compte.
 
-Champ d’application le 1
+Champ d’application le 6 mai 2026
 
-er
-
-mars 2021
-
-| États parties | Ratification Adhésion (A) |  | Entrée en vigueur |  |
+| États parties | Ratification<br>Adhésion (A) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
 | Afghanistan | 9 septembre | 1981 | 21 juin | 1985 |
 | Afrique du Sud | 24 octobre | 2000 A | 24 octobre | 2000 |
@@ -503,6 +501,7 @@ mars 2021
 | Honduras | 3 mars | 1983 | 21 juin | 1985 |
 | Hongrie | 15 août | 1983 | 2 juillet | 1985 |
 | Îles Marshall | 16 mars | 2015 A | 16 mars | 2015 |
+| Îles Salomon | 4 octobre | 2024 A | 4 octobre | 2024 |
 | Inde | 21 janvier | 1980 | 21 juin | 1985 |
 | Indonésie | 10 novembre | 1980 | 21 juin | 1985 |
 | Iran | 9 août | 1985 | 9 août | 1985 |
@@ -552,15 +551,16 @@ mars 2021
 | Ouganda | 23 mars | 1983 | 21 juin | 1985 |
 | Ouzbékistan | 26 avril | 1994 A | 26 avril | 1994 |
 | Pakistan | 29 octobre | 1979 | 21 juin | 1985 |
+| Palaos | 17 janvier | 2023 A | 17 janvier | 2023 |
 | Palestine | 17 mai | 2018 A | 17 mai | 2018 |
 | Panama | 23 juillet | 1980 | 21 juin | 1985 |
 | Papouasie-Nouvelle-Guinée | 10 septembre | 1986 | 10 septembre | 1986 |
 | Paraguay | 2 décembre | 1981 | 18 juillet | 1985 |
 | Pays-Bas | 10 octobre | 1980 | 21 juin | 1985 |
-| [tab] Aruba | 10 octobre | 1980 | 21 juin | 1985 |
-| [tab] Curaçao | 10 octobre | 1980 | 21 juin | 1985 |
-| [tab] Partie caraïbe (Bonaire, <br> Sint Eustatius et Saba) | 10 octobre | 1980 | 21 juin | 1985 |
-| [tab] Sint Maarten | 10 octobre | 1980 | 21 juin | 1985 |
+| Aruba | 10 octobre | 1980 | 21 juin | 1985 |
+| Curaçao | 10 octobre | 1980 | 21 juin | 1985 |
+| Partie caraïbe (Bonaire, <br> Sint Eustatius et Saba) | 10 octobre | 1980 | 21 juin | 1985 |
+| Sint Maarten | 10 octobre | 1980 | 21 juin | 1985 |
 | Pérou | 13 septembre | 1982 | 21 juin | 1985 |
 | Philippines | 7 janvier | 1980 | 21 juin | 1985 |
 | Pologne | 5 mars | 1985 | 21 juin | 1985 |
@@ -583,6 +583,7 @@ mars 2021
 | Slovénie | 11 juin | 1992 A | 11 juin | 1992 |
 | Somalie | 20 novembre | 1981 | 15 novembre | 1985 |
 | Soudan | 30 septembre | 1981 | 28 juin | 1985 |
+| Soudan du Sud | 18 août | 2023 A | 18 août | 2023 |
 | Sri Lanka | 25 septembre | 1981 | 21 juin | 1985 |
 | Suède | 28 juillet | 1980 | 21 juin | 1985 |
 | Suisse | 10 février | 1981 | 21 juin | 1985 |
@@ -608,7 +609,7 @@ mars 2021
 | Yémen | 29 janvier | 1982 | 29 juillet | 1985 |
 | Zambie | 15 mai | 1981 | 21 juin | 1985 |
 | Zimbabwe | 21 juin | 1985 A | 21 juin | 1985 |
-| * Réserves et déclarations.Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet des Nations Unies: http://treaties.un.org/ > Enregistrement et Publication > Recueil des Traités des Nations Unies, ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne. |  |  |  |  |
+| * Réserves et déclarations.Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet de l’Organisation des Nations Unies (ONU): http://treaties.un.org ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne. |  |  |  |  |
 
 [^1]: RO 1985 1286
 [^2]: RS 0.120
