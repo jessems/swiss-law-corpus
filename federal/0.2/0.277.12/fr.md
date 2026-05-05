@@ -4,28 +4,22 @@ sr: "0.277.12"
 eli: "https://fedlex.data.admin.ch/eli/cc/1965/795_799_793"
 title: "Convention du 10 juin 1958 pour la reconnaissance et l'exécution des sentences arbitrales étrangères"
 lang: "fr"
-version: "2022-05-09"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1965/795_799_793/20220509/fr/xml/fedlex-data-admin-ch-eli-cc-1965-795_799_793-20220509-fr-xml-3.xml"
+version: "2026-05-06"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1965/795_799_793/20260506/fr/xml/fedlex-data-admin-ch-eli-cc-1965-795_799_793-20260506-fr-xml-5.xml"
 format: "akn"
 ---
 
 0.277.12
 
-RO **1965** 799; FF **1964** II 625
+<sup></sup>RO **1965** 799; FF **1964** II 625
 
 Texte original
 
 Convention<br>pour la reconnaissance et l’exécution des sentences arbitrales étrangères
 
-Conclue à New York le 10 juin 1958
+Conclue à New York le 10 juin 1958<br>Approuvée par l’Assemblée fédérale le 2 mars 1965[^1]<br>Instrument de ratification déposé par la Suisse le 1<sup>er</sup> juin 1965<br>Entrée en vigueur pour la Suisse le 30 août 1965
 
-Approuvée par l’Assemblée fédérale le 2 mars 1965[^1]
-
-Instrument de ratification déposé par la Suisse le 1<sup>er</sup> juin 1965
-
-Entrée en vigueur pour la Suisse le 30 août 1965
-
-(Etat le 9 mai 2022)
+(État le 6 mai 2026)
 
 ###### Art. I
 
@@ -151,9 +145,9 @@ Le Secrétaire général de l’Organisation des Nations Unies notifiera à tous
 
 (Suivent les signatures)
 
-Champ d’application le 9 mai 2022
+Champ d’application le 6 mai 2026
 
-| États parties | Ratification Adhésion (A) Déclaration de succession (S) |  | Entrée en vigueur |  |
+| États parties | Ratification<br>Adhésion (A)<br>Déclaration de succession (S) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
 | Afghanistan* | 30 novembre | 2004 A | 28 février | 2005 |
 | Afrique du Sud | 3 mai | 1976 A | 1<sup>er</sup> août | 1976 |
@@ -175,7 +169,7 @@ Champ d’application le 9 mai 2022
 | Barbade* | 16 mars | 1993 A | 14 juin | 1993 |
 | Bélarus* | 15 novembre | 1960 | 13 février | 1961 |
 | Belgique* | 18 août | 1975 | 16 novembre | 1975 |
-| Belize<sup>*</sup> | 15 mars | 2021 A | 13 juin | 2021 |
+| Belize* | 15 mars | 2021 A | 13 juin | 2021 |
 | Bénin | 16 mai | 1974 A | 14 août | 1974 |
 | Bhoutan* | 25 septembre | 2014 A | 24 décembre | 2014 |
 | Bolivie | 28 avril | 1995 A | 27 juillet | 1995 |
@@ -215,13 +209,13 @@ Champ d’application le 9 mai 2022
 | Espagne | 12 mai | 1977 A | 10 août | 1977 |
 | Estonie | 30 août | 1993 A | 28 novembre | 1993 |
 | États-Unis* | 30 septembre | 1970 A | 29 décembre | 1970 |
-| Tous les territoires dont les États‑Unis assument les relations internationales | 3 novembre | 1970 A | 1<sup>er</sup> février | 1971 |
+| Tous les territoires dont les <br> États‑Unis assument les relations <br> internationales | 3 novembre | 1970 A | 1<sup>er</sup> février | 1971 |
 | Éthiopie* | 24 août | 2020 A | 22 novembre | 2020 |
 | Fidji | 27 septembre | 2010 A | 26 décembre | 2010 |
 | Îles Cook | 12 janvier | 2009 A | 12 avril | 2009 |
 | Finlande | 19 janvier | 1962 | 19 avril | 1962 |
 | France* | 26 juin | 1959 | 24 septembre | 1959 |
-| Tous les territoires de la République française | 26 juin | 1959 | 24 septembre | 1959 |
+| Tous les territoires de la <br> République française | 26 juin | 1959 | 24 septembre | 1959 |
 | Gabon | 15 décembre | 2006 A | 15 mars | 2007 |
 | Géorgie | 2 juin | 1994 A | 31 août | 1994 |
 | Ghana | 9 avril | 1968 A | 8 juillet | 1968 |
@@ -236,7 +230,7 @@ Champ d’application le 9 mai 2022
 | Inde* | 13 juillet | 1960 | 11 octobre | 1960 |
 | Indonésie* | 7 octobre | 1981 A | 5 janvier | 1982 |
 | Iran* | 15 octobre | 2001 A | 13 janvier | 2002 |
-| Iraq<sup>*</sup> | 11 novembre | 2021 A | 9 février | 2022 |
+| Iraq* | 11 novembre | 2021 A | 9 février | 2022 |
 | Irlande* | 12 mai | 1981 A | 10 août | 1981 |
 | Islande | 24 janvier | 2002 A | 24 avril | 2002 |
 | Israël* | 5 janvier | 1959 | 7 juin | 1959 |
@@ -259,7 +253,7 @@ Champ d’application le 9 mai 2022
 | Macédoine du Nord | 10 mars | 1994 S | 17 novembre | 1991 |
 | Madagascar* | 16 juillet | 1962 A | 14 octobre | 1962 |
 | Malaisie* | 5 novembre | 1985 A | 3 février | 1986 |
-| Malawi<sup>*</sup> | 4 mars | 2021 A | 2 juin | 2021 |
+| Malawi* | 4 mars | 2021 A | 2 juin | 2021 |
 | Maldives | 17 septembre | 2019 A | 16 décembre | 2019 |
 | Mali | 8 septembre | 1994 A | 7 décembre | 1994 |
 | Malte* | 22 juin | 2000 A | 20 septembre | 2000 |
@@ -290,7 +284,7 @@ Champ d’application le 9 mai 2022
 | Paraguay | 8 octobre | 1997 A | 6 janvier | 1998 |
 | Pays-Bas* | 24 avril | 1964 | 23 juillet | 1964 |
 | Curaçao | 24 avril | 1964 | 23 juillet | 1964 |
-| Partie caraïbe (Bonaire, Sint Eustatius et Saba) | 24 avril | 1964 | 23 juillet | 1964 |
+| Partie caraïbe (Bonaire, <br> Sint Eustatius et Saba) | 24 avril | 1964 | 23 juillet | 1964 |
 | Sint Maarten | 24 avril | 1964 | 23 juillet | 1964 |
 | Pérou | 7 juillet | 1988 A | 5 octobre | 1988 |
 | Philippines* | 6 juillet | 1967 | 4 octobre | 1967 |
@@ -318,7 +312,7 @@ Champ d’application le 9 mai 2022
 | Sénégal | 17 octobre | 1994 A | 15 janvier | 1995 |
 | Serbie* | 12 mars | 2001 S | 27 avril | 1992 |
 | Seychelles* | 3 février | 2020 A | 3 mai | 2020 |
-| Sierra Leone<sup>*</sup> | 28 octobre | 2020 A | 26 janvier | 2021 |
+| Sierra Leone* | 28 octobre | 2020 A | 26 janvier | 2021 |
 | Singapour* | 21 août | 1986 A | 19 novembre | 1986 |
 | Slovaquie* | 28 mai | 1993 S | 1<sup>er</sup> janvier | 1993 |
 | Slovénie | 6 juillet | 1992 S | 25 juin | 1991 |
@@ -326,14 +320,16 @@ Champ d’application le 9 mai 2022
 | Sri Lanka | 9 avril | 1962 | 8 juillet | 1962 |
 | Suède | 28 janvier | 1972 | 27 avril | 1972 |
 | Suisse | 1<sup>er</sup> juin | 1965 | 30 août | 1965 |
+| Suriname* | 10 novembre | 2022 A | 8 février | 2023 |
 | Syrie | 9 mars | 1959 A | 7 juin | 1959 |
 | Tadjikistan* | 14 août | 2012 A | 12 novembre | 2012 |
 | Tanzanie* | 13 octobre | 1964 A | 11 janvier | 1965 |
 | Thaïlande | 21 décembre | 1959 A | 20 mars | 1960 |
+| Timor-Leste | 17 janvier | 2023 A | 17 avril | 2023 |
 | Tonga* | 12 juin | 2020 A | 10 septembre | 2020 |
 | Trinité-et-Tobago* | 14 février | 1966 A | 15 mai | 1966 |
 | Tunisie* | 17 juillet | 1967 A | 15 octobre | 1967 |
-| Turkménistan<sup>*</sup> | 4 mai | 2022 A | 2 août | 2022 |
+| Turkménistan* | 4 mai | 2022 A | 2 août | 2022 |
 | Turquie* | 2 juillet | 1992 A | 30 septembre | 1992 |
 | Ukraine* | 10 octobre | 1960 | 8 janvier | 1961 |
 | Uruguay | 30 mars | 1983 A | 28 juin | 1983 |
@@ -341,7 +337,7 @@ Champ d’application le 9 mai 2022
 | Vietnam* | 12 septembre | 1995 A | 11 décembre | 1995 |
 | Zambie | 14 mars | 2002 A | 12 juin | 2002 |
 | Zimbabwe | 29 septembre | 1994 A | 28 décembre | 1994 |
-| * Réserves et déclarations.** Objections.Les réserves, déclarations et objections ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet des Nations Unies: http://treaties.un.org/ > Enregistrement et Publication > Recueil des Traités des Nations Unies, ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne. |  |  |  |  |
+| * Réserves et déclarations.** Objections.Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en anglais pourront être consultés à l’adresse du site Internet de l’Organisation des Nations Unies (ONU): http://treaties.un.org/ ou obtenus à la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne. |  |  |  |  |
 
 [^1]: RO 1965 797
 [^2]: RS 0.277.11
