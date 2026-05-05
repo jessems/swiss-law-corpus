@@ -4,28 +4,22 @@ sr: "0.974.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/1985/1287_1287_1287"
 title: "Atto costitutivo dell'Organizzazione delle Nazioni Unite per lo sviluppo industriale, dell'8 aprile 1979 (con All.)"
 lang: "it"
-version: "2021-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1985/1287_1287_1287/20210301/it/xml/fedlex-data-admin-ch-eli-cc-1985-1287_1287_1287-20210301-it-xml-2.xml"
+version: "2026-05-06"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1985/1287_1287_1287/20260506/it/xml/fedlex-data-admin-ch-eli-cc-1985-1287_1287_1287-20260506-it-xml-6.xml"
 format: "akn"
 ---
 
 0.974.11
 
-RU **1985** 1287; FF **1979** III 1033
+<sup></sup> RU **1985** 1287; FF **1979** III 1033
 
 Traduzione
 
 Atto costitutivo<br>dell’Organizzazione delle Nazioni Unite per lo sviluppo industriale
 
-Concluso a Vienna l’8 aprile 1979
+Concluso a Vienna l’8 aprile 1979<br>Approvato dall’Assemblea federale il 20 giugno 1980[^1]<br>Ratificato con strumenti depositati dalla Svizzera il 10 febbraio 1981<br>Entrato in vigore per la Svizzera il 21 giugno 1985
 
-Approvato dall’Assemblea federale il 20 giugno 1980[^1]
-
-Ratificato con strumenti depositati dalla Svizzera il 10 febbraio 1981
-
-Entrato in vigore per la Svizzera il 21 giugno 1985
-
-(Stato 1° marzo 2021)
+(Stato 6 maggio 2026)
 
 *Preambolo*
 
@@ -93,7 +87,7 @@ La qualità di Membro dell’Organizzazione è accessibile a tutti gli Stati che
 
 ###### Art. 4 Osservatori
 
-l. Lo statuto d’osservatore presso l’Organizzazione è riconosciuto, a domanda, agli osservatori presso l’Assemblea generale delle Nazioni Unite, a meno che la Conferenza decida altrimenti.
+<sup>1.</sup> Lo statuto d’osservatore presso l’Organizzazione è riconosciuto, a domanda, agli osservatori presso l’Assemblea generale delle Nazioni Unite, a meno che la Conferenza decida altrimenti.
 
 <sup>2.</sup> Fatti salvi i disposti del paragrafo 1, la Conferenza può invitare altri osservatori a partecipare ai lavori dell’Organizzazione.
 
@@ -225,7 +219,7 @@ Ogni membro o osservatore assume le spese della propria delegazione alla Confere
 
 ###### Art. 13 Compilazione dei bilanci
 
-l. L’Organizzazione conduce innanzi le proprie attività giusta il programma di lavoro e i bilanci approvati.
+<sup>1.</sup> L’Organizzazione conduce innanzi le proprie attività giusta il programma di lavoro e i bilanci approvati.
 
 <sup>2.</sup>
 
@@ -307,17 +301,15 @@ La capacità giuridica, i privilegi e le immunità, di cui nel paragrafo 1, sara
 ###### Art. 22 Composizione delle controversie e pareri
 
 - 1. a) Ogni controversia tra due o più Membri, vertente sull’interpretazione o sull’applicazione del presente Atto costitutivo o dei suoi annessi, non composta negozialmente, va sottoposta al Consiglio, a meno che le parti in lite convengano un altro modo di regolamento. Se la controversia concerne particolarmente un Membro non rappresentato nel Consiglio, detto Membro ha il diritto di farsi rappresentare conformemente alle norme che il Consiglio adotterà.
-- b) Se i disposti del paragrafo 1 a) non hanno consentito di raggiungere una soluzione che soddisfi tutte le parti in lite, qualunque parte insoddisfatta può deferire la controversia:
+- b)
+  Se i disposti del paragrafo 1 a) non hanno consentito di raggiungere una soluzione che soddisfi tutte le parti in lite, qualunque parte insoddisfatta può deferire la controversia:
+  - sia i)
+    qualora le parti assentano:
+    - A alla Corte internazionale di giustizia; oppure
+    - B a un tribunale arbitrale;
+  - sia ii) in caso diverso, a una commissione conciliativa.
 
-sia i) qualora le parti assentano:
-
-A alla Corte internazionale di giustizia; oppure
-
-B a un tribunale arbitrale;
-
-sia ii) in caso diverso, a una commissione conciliativa.
-
-- Le norme relative alle procedure e al funzionamento del tribunale arbitrale e della commissione conciliativa sono enunciate nell’allegato III del presente Atto costitutivo.
+Le norme relative alle procedure e al funzionamento del tribunale arbitrale e della commissione conciliativa sono enunciate nell’allegato III del presente Atto costitutivo.
 
 <sup>2.</sup> La Conferenza e il Consiglio sono ambedue facoltati, riservata l’autorizzazione dell’Assemblea generale delle Nazioni Unite, a chiedere alla Corte internazionale di giustizia di dare un parere consultivo su qualunque questione giuridica insorgente nel corso delle attività dell’Organizzazione.
 
@@ -403,13 +395,13 @@ Allegato II
 
 - A. 1. Le spese d’amministrazione e ricerca, e le altre spese ordinarie
   dell’Organizzazione, sono considerate inclusive:
-- a) Delle spese relative ai consiglieri interregionali e regionali;
-- b) Delle spese relative ai servizi consultivi a breve termine forniti dai funzionari dell’Organizzazione;
-- c) Delle spese concernenti le riunioni, comprese le riunioni tecniche previste nel programma di lavoro finanziato dal bilancio ordinario dell’Organizzazione;
-- d) Delle spese di sostegno al programma, effettuate a titolo di progetti d’assistenza tecnica, nella misura in cui queste spese non siano rimborsate all’Organizzazione dalla fonte di finanziamento dei detti progetti.
+  - a) Delle spese relative ai consiglieri interregionali e regionali;
+  - b) Delle spese relative ai servizi consultivi a breve termine forniti dai funzionari dell’Organizzazione;
+  - c) Delle spese concernenti le riunioni, comprese le riunioni tecniche previste nel programma di lavoro finanziato dal bilancio ordinario dell’Organizzazione;
+  - d) Delle spese di sostegno al programma, effettuate a titolo di progetti d’assistenza tecnica, nella misura in cui queste spese non siano rimborsate all’Organizzazione dalla fonte di finanziamento dei detti progetti.
+- 2. Le proposte concrete, fatte secondo i disposti qui innanzi, saranno applicate dopo esame da parte del Comitato dei programmi e bilanci, adozione da parte del Consiglio e approvazione da parte della Conferenza giusta l’articolo 14.
 
-  - 2. Le proposte concrete, fatte secondo i disposti qui innanzi, saranno applicate dopo esame da parte del Comitato dei programmi e bilanci, adozione da parte del Consiglio e approvazione da parte della Conferenza giusta l’articolo 14.
-- B. Onde rendere più efficace il programma di lavoro dell’Organizzazione nel settore dello sviluppo industriale, il bilancio ordinario finanzia del pari altre attività, finanziate finora dal capitolo 15 del bilancio ordinario dell’Organizzazione delle Nazioni Unite, sino a concorrenza del 6 per cento del totale del bilancio ordinario. Queste attività sono destinate a rafforzare il contributo dell’Organizzazione al sistema di sviluppo delle Nazioni Unite, tenendo conto dell’importanza d’utilizzare il meccanismo di programmazione Paese per Paese, del Programma delle Nazioni Unite per lo sviluppo – subordinato al consenso del Paese interessato – in quanto quadro di riferimento per dette attività.
+B. Onde rendere più efficace il programma di lavoro dell’Organizzazione nel settore dello sviluppo industriale, il bilancio ordinario finanzia del pari altre attività, finanziate finora dal capitolo 15 del bilancio ordinario dell’Organizzazione delle Nazioni Unite, sino a concorrenza del 6 per cento del totale del bilancio ordinario. Queste attività sono destinate a rafforzare il contributo dell’Organizzazione al sistema di sviluppo delle Nazioni Unite, tenendo conto dell’importanza d’utilizzare il meccanismo di programmazione Paese per Paese, del Programma delle Nazioni Unite per lo sviluppo – subordinato al consenso del Paese interessato – in quanto quadro di riferimento per dette attività.
 
 Allegato III
 
@@ -430,9 +422,9 @@ Tranne contraria decisione di tutti i Membri parti d’una controversia non comp
   - a) Il tribunale arbitrale chiude la propria procedura con un lodo che vincola tutte le parti.
   - b) La commissione di conciliazione chiude la propria procedura con un rapporto che comunica a tutte le parti in lite e che contiene delle raccomandazioni di cui dette parti terranno il massimo conto.
 
-Campo d’applicazione il 1° marzo 2021
+Campo d’applicazione il 6 maggio 2026
 
-| Stati partecipanti | Ratifica Adesione (A) |  | Entrata in vigore |  |
+| Stati partecipanti | Ratifica<br>Adesione (A) |  | Entrata in vigore |  |
 |---|---|---|---|---|
 | Afghanistan | 9 settembre | 1981 | 21 giugno | 1985 |
 | Albania | 19 aprile | 1988 A | 19 aprile | 1988 |
@@ -511,6 +503,7 @@ Campo d’applicazione il 1° marzo 2021
 | Iran | 9 agosto | 1985 | 9 agosto | 1985 |
 | Iraq | 23 gennaio | 1981 | 27 giugno | 1985 |
 | Irlanda | 17 luglio | 1984 | 21 giugno | 1985 |
+| Isole Salomone | 4 ottobre | 2024 A | 4 ottobre | 2024 |
 | Israele* | 25 novembre | 1983 | 21 giugno | 1985 |
 | Italia* | 25 marzo | 1985 | 21 giugno | 1985 |
 | Kazakstan | 3 giugno | 1997 A | 3 giugno | 1997 |
@@ -553,9 +546,10 @@ Campo d’applicazione il 1° marzo 2021
 | Paesi Bassi | 10 ottobre | 1980 | 21 giugno | 1985 |
 | Aruba | 10 ottobre | 1980 | 21 giugno | 1985 |
 | Curaçao | 10 ottobre | 1980 | 21 giugno | 1985 |
-| Parte caraibica (Bonaire, Sant’Eustachio e Saba) | 10 ottobre | 1980 | 21 giugno | 1985 |
+| Parte caraibica (Bonaire, <br> Sant’Eustachio e Saba) | 10 ottobre | 1980 | 21 giugno | 1985 |
 | Sint Maarten | 10 ottobre | 1980 | 21 giugno | 1985 |
 | Pakistan | 29 ottobre | 1979 | 21 giugno | 1985 |
+| Palau | 17 gennaio | 2023 A | 17 gennaio | 2023 |
 | Palestina | 17 maggio | 2018 A | 17 maggio | 2018 |
 | Panama | 23 luglio | 1980 | 21 giugno | 1985 |
 | Papua Nuova Guinea | 10 settembre | 1986 | 10 settembre | 1986 |
@@ -583,6 +577,7 @@ Campo d’applicazione il 1° marzo 2021
 | Sri Lanka | 25 settembre | 1981 | 21 giugno | 1985 |
 | Sudafrica | 24 ottobre | 2000 A | 24 ottobre | 2000 |
 | Sudan | 30 settembre | 1981 | 28 giugno | 1985 |
+| Sudan del Sud | 18 agosto | 2023 A | 18 agosto | 2023 |
 | Suriname | 8 ottobre | 1981 | 24 dicembre | 1985 |
 | Svezia | 28 luglio | 1980 | 21 giugno | 1985 |
 | Svizzera | 10 febbraio | 1981 | 21 giugno | 1985 |
@@ -608,7 +603,7 @@ Campo d’applicazione il 1° marzo 2021
 | Yemen | 29 gennaio | 1982 | 29 luglio | 1985 |
 | Zambia | 15 maggio | 1981 | 21 giugno | 1985 |
 | Zimbabwe | 21 giugno | 1985 A | 21 giugno | 1985 |
-| <sup>*</sup> Riserve e dichiarazioni.Le riserve e dichiarazioni non sono pubblicate nella RU. Il testo, francese ed inglese, può essere consultato sul sito Internet dell’Organizzazione delle Nazioni Unite: http://treaties.un.org/ > Enregistrement et Publication > Recueil des Traités des Nations Unies, oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna. |  |  |  |  |
+| <sup>*</sup> Riserve e dichiarazioni.Le riserve e dichiarazioni non sono pubblicate nella RU. Il testo, francese ed inglese, può essere consultato sul sito Internet dell’Organizzazione delle Nazioni Unite: htt p ://treaties.u n . o rg , oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna. |  |  |  |  |
 
 [^1]: Art. 1 cpv. 1 del DF del 20 giu. 1980 (RU 1985 1286).
 [^2]: RS 0.120
