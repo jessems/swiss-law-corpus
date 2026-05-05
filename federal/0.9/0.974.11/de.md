@@ -4,8 +4,8 @@ sr: "0.974.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/1985/1287_1287_1287"
 title: "Satzung der Organisation der Vereinten Nationen vom 8. April 1979 für industrielle Entwicklung (mit Anhängen)"
 lang: "de"
-version: "2021-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1985/1287_1287_1287/20210301/de/xml/fedlex-data-admin-ch-eli-cc-1985-1287_1287_1287-20210301-de-xml-2.xml"
+version: "2026-05-06"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1985/1287_1287_1287/20260506/de/xml/fedlex-data-admin-ch-eli-cc-1985-1287_1287_1287-20260506-de-xml-6.xml"
 format: "akn"
 ---
 
@@ -25,7 +25,7 @@ Schweizerische Ratifikationsurkunde hinterlegt am 10. Februar 1981
 
 In Kraft getreten für die Schweiz am 21. Juni 1985
 
-(Stand am 1. März 2021)
+(Stand am 6. Mai 2026)
 
 *Präambel*
 
@@ -117,7 +117,9 @@ Die Mitgliedschaft in der Organisation steht allen Staaten offen, die den Zielen
 
 ###### Art. 7 Haupt‑ und Nebenorgane
 
-<sup>1.</sup> Die Hauptorgane der Organisation sind
+<sup>1.</sup>
+
+Die Hauptorgane der Organisation sind:
 
 - a) die Generalkonferenz (als «Konferenz» bezeichnet),
 - b) der Rat für industrielle Entwicklung (als «Rat» bezeichnet);
@@ -188,7 +190,9 @@ Ausser den sonstigen in dieser Satzung bezeichneten oder ihm von der Konferenz �
 - 3. a) Der Ausschuss hält mindestens eine Session im Jahr ab. Auf Antrag des Rates oder auf eigenen Antrag wird er vom Generaldirektor zu weiteren Sessionen einberufen.
 - b) Die Sessionen finden am Sitz der Organisation statt, sofern der Rat nichts anderes beschliesst.
 
-<sup>4.</sup> Der Ausschuss
+<sup>4.</sup>
+
+Der Ausschuss:
 
 - a) nimmt die ihm nach Artikel 14 zugewiesenen Aufgaben wahr;
 - b) erstellt den dem Rat vorzulegenden Entwurf des Beitragsschlüssels für die Ausgaben im ordentlichen Haushalt;
@@ -271,7 +275,9 @@ Die Organisation ist mit den Vereinten Nationen verbunden; sie bildet eine der i
 
 ###### Art. 19 Beziehungen zu anderen Organisationen
 
-<sup>1.</sup> Der Generaldirektor kann mit Genehmigung des Rates und vorbehältlich der von der Konferenz aufgestellten Richtlinien
+<sup>1.</sup>
+
+Der Generaldirektor kann mit Genehmigung des Rates und vorbehältlich der von der Konferenz aufgestellten Richtlinien:
 
 - a) Abkommen schliessen, die zweckdienliche Beziehungen zu anderen Organisationen des Systems der Vereinten Nationen und zu anderen zwischenstaatlichen und staatlichen Organisationen begründen;
 - b) zweckdienliche Beziehungen zu nichtstaatlichen und anderen Organisationen aufnehmen, deren Arbeit der der Organisation verwandt ist. Bei der Aufnahme solcher Beziehungen zu nationalen Organisationen konsultiert der Generaldirektor die betreffenden Regierungen.
@@ -290,7 +296,9 @@ Die Organisation ist mit den Vereinten Nationen verbunden; sie bildet eine der i
 
 <sup>1.</sup> Die Organisation geniesst im Hoheitsgebiet jedes Mitgliedes die Rechtsfähigkeit sowie die Vorrechte und Immunitäten, die notwendig sind, damit sie ihre Aufgaben wahrnehmen und ihre Ziele verwirklichen kann. Die Vertreter der Mitglieder und die Beamten der Organisation geniessen die Vorrechte und Immunitäten, die notwendig sind, damit sie ihre Aufgaben im Zusammenhang mit der Organisation vollständig unabhängig wahrnehmen können.
 
-<sup>2.</sup> Die Rechtsfähigkeit sowie die Vorrechte und Immunitäten nach Absatz 1
+<sup>2.</sup>
+
+Die Rechtsfähigkeit sowie die Vorrechte und Immunitäten nach Absatz 1:
 
 - a) entsprechen im Hoheitsgebiet eines Mitglieds, das für die Organisation dem Abkommen über die Vorrechte und Befreiungen der Spezialorganisationen beigetreten ist, der Rechtsfähigkeit sowie den Vorrechten und Immunitäten der Standardklauseln jenes Abkommens in der in einem Anhang modifizierten Fassung, die vom Rat genehmigt wurde.
 - b) entsprechen im Hoheitsgebiet eines Mitglieds, das für die Organisation nicht dem Abkommen über die Vorrechte und Befreiungen der Spezialorganisationen, wohl aber dem Übereinkommen über die Vorrechte und Immunitäten der Vereinten Nationen beigetreten ist, der Rechtsfähigkeit sowie den Vorrechten und Immunitäten nach dem letztgenannten Übereinkommen, es sei denn, der betreffende Staat notifiziert dem Depositar bei der Hinterlegung seiner Ratifikations‑, Annahme‑, Genehmigungs- oder Beitrittsurkunde, dass er dieses Übereinkommen nicht auf die Organisation anwenden wird; dreissig Tage nach einer solchen Notifikation ist das Übereinkommen über die Vorrechte und Immunitäten der Vereinten Nationen für die Organisation nicht mehr anwendbar;
@@ -313,13 +321,17 @@ Das Verfahren und die Tätigkeit des Schiedsgerichts und der Schlichtungskommiss
 
 <sup>1.</sup> Nach der zweiten ordentlichen Session der Konferenz kann jedes Mitglied Änderungen dieser Satzung vorschlagen. Der Wortlaut der Änderungsvorschläge wird allen Mitgliedern vom Generaldirektor umgehend mitgeteilt und kann von der Konferenz frühestens neunzig Tage nach der Übermittlung geprüft werden.
 
-<sup>2.</sup> Vorbehältlich des Absatzes 3 tritt eine Änderung in Kraft und wird für alle Mitglieder verbindlich, wenn
+<sup>2.</sup>
+
+Vorbehältlich des Absatzes 3 tritt eine Änderung in Kraft und wird für alle Mitglieder verbindlich, wenn:
 
 - a) sie der Konferenz vom Rat empfohlen wird;
 - b) sie von der Konferenz mit Zweidrittelmehrheit aller Mitglieder genehmigt wird und
 - c) zwei Drittel der Mitglieder beim Depositar Urkunden über die Ratifikation, Annahme oder Genehmigung der Änderung hinterlegt haben.
 
-<sup>3.</sup> Eine Änderung betreffend die Artikel 6, 9, 10, 13 oder den Anhang II tritt in Kraft und wird für alle Mitglieder verbindlich, wenn
+<sup>3.</sup>
+
+Eine Änderung betreffend die Artikel 6, 9, 10, 13 oder den Anhang II tritt in Kraft und wird für alle Mitglieder verbindlich, wenn:
 
 - a) sie der Konferenz vom Rat mit Zweidrittelmehrheit aller Ratsmitglieder empfohlen wird;
 - b) sie von der Konferenz mit Zweidrittelmehrheit aller Mitglieder genehmigt wird und
@@ -413,7 +425,7 @@ Vorbehältlich anderslautender Beschlüsse aller Mitglieder, die an einer Streit
   - a) Das Schiedsgericht schliesst sein Verfahren mit einem Schiedsspruch, der für alle Parteien verbindlich ist.
   - b) Die Schlichtungskommission schliesst ihr Verfahren mit einem an alle Streitparteien gerichteten Bericht; er enthält Empfehlungen, welche die Parteien ernstlich zu berücksichtigen haben.
 
-Geltungsbereich am 1. März 2021
+Geltungsbereich am 6. Mai 2026
 
 | Vertragsstaaten | Ratifikation Beitritt (B) |  | Inkrafttreten |  |
 |---|---|---|---|---|
@@ -536,6 +548,7 @@ Geltungsbereich am 1. März 2021
 | Österreich | 14. Mai | 1981 | 21. Juni | 1985 |
 | Pakistan | 29. Oktober | 1979 | 21. Juni | 1985 |
 | Palästina | 17. Mai | 2018 B | 17. Mai | 2018 |
+| Palau | 17. Januar | 2023 B | 17. Januar | 2023 |
 | Panama | 23. Juli | 1980 | 21. Juni | 1985 |
 | Papua-Neuguinea | 10. September | 1986 | 10. September | 1986 |
 | Paraguay | 2. Dezember | 1981 | 18. Juli | 1985 |
@@ -545,6 +558,7 @@ Geltungsbereich am 1. März 2021
 | Ruanda | 18. Januar | 1983 | 21. Juni | 1985 |
 | Rumänien | 28. November | 1980 | 21. Juni | 1985 |
 | Russland | 22. Mai | 1985 | 21. Juni | 1985 |
+| Salomoninseln | 4. Oktober | 2024 B | 4. Oktober | 2024 |
 | Sambia | 15. Mai | 1981 | 21. Juni | 1985 |
 | Samoa | 11. Dezember | 2008 B | 11. Dezember | 2008 |
 | São Tomé und Príncipe | 22. Februar | 1985 | 14. April | 1986 |
@@ -565,6 +579,7 @@ Geltungsbereich am 1. März 2021
 | St. Vincent und die Grenadinen | 30. März | 1987 B | 30. März | 1987 |
 | Südafrika | 24. Oktober | 2000 B | 24. Oktober | 2000 |
 | Sudan | 30. September | 1981 | 28. Juni | 1985 |
+| Südsudan | 18. August | 2023 B | 18. August | 2023 |
 | Suriname | 8. Oktober | 1981 | 24. Dezember | 1985 |
 | Syrien | 6. Dezember | 1982 | 21. Juni | 1985 |
 | Tadschikistan | 9. Juni | 1993 B | 9. Juni | 1993 |
@@ -591,7 +606,7 @@ Geltungsbereich am 1. März 2021
 | Vietnam | 6. Mai | 1983 | 19. Juli | 1985 |
 | Zentralafrikanische Republik | 8. Januar | 1982 | 9. Januar | 1986 |
 | Zypern | 28. April | 1983 | 21. Juni | 1985 |
-| * Vorbehalte und Erklärungen. <br>Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen und englischen Texte können auf der Internetseite der Vereinten Nationen: http://treaties.un.org/ > Enregistrement et Publication > Recueil des Traités des Nations Unies eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, <br>3003 Bern, bezogen werden. |  |  |  |  |
+| * Vorbehalte und Erklärungen. <br>Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen und englischen Texte können auf der Internetseite der Organisation der Vereinten Nationen (UNO): http://treaties.un.org eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden. |  |  |  |  |
 
 [^1]: AS 1985 1286
 [^2]: SR 0.120
