@@ -4,8 +4,8 @@ sr: "0.107"
 eli: "https://fedlex.data.admin.ch/eli/cc/1998/2055_2055_2055"
 title: "Convenzione del 20 novembre 1989 sui diritti del fanciullo"
 lang: "it"
-version: "2023-02-27"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/2055_2055_2055/20230227/it/xml/fedlex-data-admin-ch-eli-cc-1998-2055_2055_2055-20230227-it-xml-4.xml"
+version: "2026-05-07"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/2055_2055_2055/20260507/it/xml/fedlex-data-admin-ch-eli-cc-1998-2055_2055_2055-20260507-it-xml-5.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Convenzione<br>sui diritti del fanciullo
 
 Conclusa a Nuova York il 20 novembre 1989<br>Approvata dall’Assemblea federale il 13 dicembre 1996[^1]<br>Ratificata dalla Svizzera con strumento depositato il 24 febbraio 1997<br>Entrata in vigore per la Svizzera il 26 marzo 1997
 
-(Stato 27 febbraio 2023)
+(Stato 7 maggio 2026)
 
 *Preambolo*
 
@@ -499,9 +499,9 @@ Fatto a New York, il 20 novembre 1989.
 
 (Seguono le firme)
 
-Campo d’applicazione della Convenzione il 27 febbraio 2023
+Campo d’applicazione della Convenzione il 7 maggio 2026
 
-| Stati partecipanti | Ratifica Adesione (A) Dichiarazione di successione (S) |  | Entrata in vigore |  |
+| Stati partecipanti | Ratifica <br>Adesione (A)<br>Dichiarazione di <br>successione (S) |  | Entrata in vigore |  |
 |---|---|---|---|---|
 | Afghanistan* | 28 marzo | 1994 | 27 aprile | 1994 |
 | Albania | 27 febbraio | 1992 | 28 marzo | 1992 |
@@ -698,7 +698,7 @@ Campo d’applicazione della Convenzione il 27 febbraio 2023
 | Svizzera* ** | 24 febbraio | 1997 | 26 marzo | 1997 |
 | Tagikistan | 26 ottobre | 1993 A | 25 novembre | 1993 |
 | Tanzania | 10 giugno | 1991 | 10 luglio | 1991 |
-| Thailandia* | 27 marzo | 1992 A | 26 aprile | 1992 |
+| Thailandia | 27 marzo | 1992 A | 26 aprile | 1992 |
 | Timor-Leste | 16 aprile | 2003 A | 16 maggio | 2003 |
 | Togo | 1° agosto | 1990 | 2 settembre | 1990 |
 | Tonga | 6 novembre | 1995 A | 6 dicembre | 1995 |
@@ -718,9 +718,7 @@ Campo d’applicazione della Convenzione il 27 febbraio 2023
 | Yemen | 1° maggio | 1991 | 31 maggio | 1991 |
 | Zambia | 6 dicembre | 1991 | 5 gennaio | 1992 |
 | Zimbabwe | 11 settembre | 1990 | 11 ottobre | 1990 |
-| <sup>*</sup> Riserve e dichiarazioni. |  |  |  |  |
-| <sup>**</sup> Obiezioni.Le riserve, dichiarazioni e obiezioni non sono pubblicate nella RU, ad eccezione delle riserve e dichiarazioni della Svizzera. Il testo, in francese e inglese, può essere consultato sul sito Internet dell’Organizzazione delle Nazioni Unite: http://treaties.un.org/oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna. |  |  |  |  |
-| <sup>a</sup> Sino al 30 giu. 1997 la Conv. era applicabile a Hong Kong sulla base di una dichiarazione d’estensione territoriale del Regno Unito. A partire dal 1° lug. 1997 Hong Kong è divenuta una Regione amministrativa speciale (RAS) della Repubblica popolare di Cina. In virtù della dichiarazione sino-britannica del 19 dic. 1984 gli accordi applicabili a Hong Kong prima dell’annessione alla Repubblica popolare di Cina rimangono applicabili alla RAS. |  |  |  |  |
+| <sup>*</sup> Riserve e dichiarazioni.<sup>**</sup> Obiezioni.Le riserve, dichiarazioni e obiezioni non sono pubblicate nella RU, ad eccezione delle riserve e dichiarazioni della Svizzera. Il testo, in francese e inglese, può essere consultato sul sito Internet dell’Organizzazione delle Nazioni Unite: http://treaties.un.org oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.<sup>a</sup> Sino al 30 giu. 1997 la Conv. era applicabile a Hong Kong sulla base di una dichiarazione d’estensione territoriale del Regno Unito. A partire dal 1° lug. 1997 Hong Kong è divenuta una Regione amministrativa speciale (RAS) della Repubblica popolare di Cina. In virtù della dichiarazione sino-britannica del 19 dic. 1984 gli accordi applicabili a Hong Kong prima dell’annessione alla Repubblica popolare di Cina rimangono applicabili alla RAS. |  |  |  |  |
 
 Riserve e dichiarazioni
 
@@ -750,7 +748,7 @@ Articolo 40:
 
 Campo d’applicazione dell’emendamento il 4 giugno 2014
 
-| Stati partecipanti | Ratifica Dichiarazione di successione (S) |  | Entrata in vigore |  |
+| Stati partecipanti | Ratifica<br>Dichiarazione di <br>successione (S) |  | Entrata in vigore |  |
 |---|---|---|---|---|
 | Algeria | 21 gennaio | 1998 | 18 novembre | 2002 |
 | Andorra | 17 gennaio | 1997 | 18 novembre | 2002 |
