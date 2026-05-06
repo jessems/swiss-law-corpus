@@ -4,8 +4,8 @@ sr: "0.107"
 eli: "https://fedlex.data.admin.ch/eli/cc/1998/2055_2055_2055"
 title: "Convenziun dals 20 da november 1989 davart ils dretgs da l'uffant"
 lang: "rm"
-version: "2023-02-27"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/2055_2055_2055/20230227/rm/xml/fedlex-data-admin-ch-eli-cc-1998-2055_2055_2055-20230227-rm-xml-3.xml"
+version: "2026-05-07"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/2055_2055_2055/20260507/rm/xml/fedlex-data-admin-ch-eli-cc-1998-2055_2055_2055-20260507-rm-xml-4.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Convenziun<br>davart ils dretgs da l’uffant
 
 Concludida a New York ils 20 da november 1989<br>Approvada da l’Assamblea federala ils 13 da december 1996[^1]<br>Document da ratificaziun deposità da la Svizra ils 24 da favrer 1997<br>Entrada en vigur per la Svizra ils 26 da mars 1997
 
-(Versiun dals 27 da favrer 2023)
+(Versiun dals 7 da matg 2026)
 
 *Preambel*
 
@@ -499,7 +499,7 @@ Concludida a New York ils 20 da november 1989.
 
 (I suondan las suttascripziuns)
 
-Champ d’applicaziun ils 27 da favrer 2023
+Champ d’applicaziun ils 7 da matg 2026
 
 | Stadis participants | Ratificaziun Participaziun (P) Decleraziun da successiun (S) |  | Entrada en vigur |  |
 |---|---|---|---|---|
@@ -699,7 +699,7 @@ Champ d’applicaziun ils 27 da favrer 2023
 | Svezia** | 29 da zercladur | 1990 | 2 da settember | 1990 |
 | Svizra* ** | 24 da favrer | 1997 | 26 da mars | 1997 |
 | Tadschikistan | 26 d’october | 1993 P | 25 da november | 1993 |
-| Tailanda* | 27 da mars | 1992 P | 26 d’avrigl | 1992 |
+| Tailanda | 27 da mars | 1992 P | 26 d’avrigl | 1992 |
 | Tansania | 10 da zercladur | 1991 | 10 da fanadur | 1991 |
 | Timor-Leste | 16 d’avrigl | 2003 P | 16 da matg | 2003 |
 | Tirchia* | 4 d’avrigl | 1995 | 4 da matg | 1995 |
@@ -718,9 +718,7 @@ Champ d’applicaziun ils 27 da favrer 2023
 | Vanuatu | 7 da fanadur | 1993 | 6 d’avust | 1993 |
 | Venezuela* | 13 da settember | 1990 | 13 d’october | 1990 |
 | Vietnam | 28 da favrer | 1990 | 2 da settember | 1990 |
-| * Resalvas e decleraziuns. |  |  |  |  |
-| ** Objecziuns.Las resalvas, las decleraziuns e las objecziuns na vegnan betg publitgadas en la AS, cun excepziun da las resalvas e las decleraziuns da la Svizra. Ils texts franzos ed englais pon vegnir consultads sin la pagina d’internet da las Naziuns Unidas (http://treaties.un.org/) u vegnir retratgs tar la Direcziun da dretg internaziunal public, Secziun Contracts internaziunals, 3003 Berna. |  |  |  |  |
-| <sup>a</sup> Fin ils 30 da zercladur 1997 è la Convenziun stada applitgabla a Hongkong sin basa d’ina decleraziun d’extensiun da la Gronda Britannia. Dapi il 1. da fanadur 1997 è Hongkong ina regiun administrativa speziala (RAS) da la Republica Populara da la China. Sin basa da la decleraziun chinaisa-britannica dals 19 da december 1984 restan quellas convenziuns, ch’eran applitgablas a Hongkong avant la restituziun a la Republica Populara da la China, applitgablas er en la RAS. |  |  |  |  |
+| * Resalvas e decleraziuns.** Objecziuns.Las resalvas, las decleraziuns e las objecziuns na vegnan betg publitgadas en la AS, cun excepziun da las resalvas e las decleraziuns da la Svizra. Ils texts franzos ed englais pon vegnir consultads sin la pagina d’internet da las Naziuns Unidas ( http://treaties.un.org ) u vegnir retratgs tar la Direcziun da dretg internaziunal public, Secziun Contracts internaziunals, 3003 Berna.<sup>a</sup> Fin ils 30 da zercladur 1997 è la Convenziun stada applitgabla a Hongkong sin basa d’ina decleraziun d’extensiun da la Gronda Britannia. Dapi il 1. da fanadur 1997 è Hongkong ina regiun administrativa speziala (RAS) da la Republica Populara da la China. Sin basa da la decleraziun chinaisa-britannica dals 19 da december 1984 restan quellas convenziuns, ch’eran applitgablas a Hongkong avant la restituziun a la Republica Populara da la China, applitgablas er en la RAS. |  |  |  |  |
 
 Resalvas e decleraziuns
 
