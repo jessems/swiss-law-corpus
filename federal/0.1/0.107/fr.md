@@ -4,8 +4,8 @@ sr: "0.107"
 eli: "https://fedlex.data.admin.ch/eli/cc/1998/2055_2055_2055"
 title: "Convention du 20 novembre 1989 relative aux droits de l'enfant"
 lang: "fr"
-version: "2023-02-27"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/2055_2055_2055/20230227/fr/xml/fedlex-data-admin-ch-eli-cc-1998-2055_2055_2055-20230227-fr-xml-4.xml"
+version: "2026-05-07"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/2055_2055_2055/20260507/fr/xml/fedlex-data-admin-ch-eli-cc-1998-2055_2055_2055-20260507-fr-xml-5.xml"
 format: "akn"
 ---
 
@@ -25,7 +25,7 @@ Instrument de ratification déposé par la Suisse le 24 février 1997
 
 Entrée en vigueur pour la Suisse le 26 mars 1997
 
-(État le 27 février 2023)
+(État le 7 mai 2026)
 
 *Préambule*
 
@@ -505,9 +505,9 @@ Fait à New York, le 20 novembre 1989.
 
 (Suivent les signatures)
 
-Champ d’application de la Convention le 27 février 2023
+Champ d’application de la Convention le 7 mai 2026
 
-| États parties | Ratification Adhésion (A) Déclaration de succession (S) |  | Entrée en vigueur |  |
+| États parties | Ratification<br>Adhésion (A)<br>Déclaration de succession (S) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
 | Afghanistan* | 28 mars | 1994 | 27 avril | 1994 |
 | Afrique du Sud | 16 juin | 1995 | 16 juillet | 1995 |
@@ -707,7 +707,7 @@ Champ d’application de la Convention le 27 février 2023
 | Tadjikistan | 26 octobre | 1993 A | 25 novembre | 1993 |
 | Tanzanie | 10 juin | 1991 | 10 juillet | 1991 |
 | Tchad | 2 octobre | 1990 | 1<sup>er</sup> novembre | 1990 |
-| Thaïlande* | 27 mars | 1992 A | 26 avril | 1992 |
+| Thaïlande | 27 mars | 1995 A | 26 avril | 1992 |
 | Timor-Leste | 16 avril | 2003 A | 16 mai | 2003 |
 | Togo | 1<sup>er</sup> août | 1990 | 2 septembre | 1990 |
 | Tonga | 6 novembre | 1995 A | 6 décembre | 1995 |
@@ -724,7 +724,7 @@ Champ d’application de la Convention le 27 février 2023
 | Yémen | 1<sup>er</sup> mai | 1991 | 31 mai | 1991 |
 | Zambie | 6 décembre | 1991 | 5 janvier | 1992 |
 | Zimbabwe | 11 septembre | 1990 | 11 octobre | 1990 |
-| * Réserves et déclarations.** Objections. Les réserves, déclarations et objections ne sont pas publiées au RO, à l’exception des réserves et déclarations de la Suisse. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet des Nations Unies: http://treaties.un.org/ > Enregistrement et Publication > Recueil des Traités des Nations Unies, ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne. <sup>a</sup> Jusqu’au 30 juin 1997, la Convention était applicable à Hong Kong sur la base d’une déclaration d’extension territoriale du Royaume-Uni. À partir du 1<sup>er</sup> juillet 1997, Hong Kong est devenue une Région administrative spéciale (RAS) de la République populaire de Chine. En vertu de la déclaration sino-britannique du 19 déc. 1984, les accords qui étaient applicables à Hong Kong avant sa rétrocession à la République populaire de Chine demeurent applicables à la RAS. |  |  |  |  |
+| * Réserves et déclarations.** Objections. Les réserves, déclarations et objections ne sont pas publiées au RO, à l’exception des réserves et déclarations de la Suisse. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet de l’Organisation des Nations Unies (ONU): http:/treaties.un.org/ ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne. <sup>a</sup> Jusqu’au 30 juin 1997, la Convention était applicable à Hong Kong sur la base d’une déclaration d’extension territoriale du Royaume-Uni. À partir du 1<sup>er</sup> juillet 1997, Hong Kong est devenue une Région administrative spéciale (RAS) de la République populaire de Chine. En vertu de la déclaration sino-britannique du 19 déc. 1984, les accords qui étaient applicables à Hong Kong avant sa rétrocession à la République populaire de Chine demeurent applicables à la RAS. |  |  |  |  |
 
 Réserves et déclarations
 
@@ -754,7 +754,7 @@ Est réservée la procédure pénale suisse des mineurs qui ne garantit ni le dr
 
 Champ d’application de l’Amendement le 4 juin 2014
 
-| États parties | Ratification Déclaration de succession (S) |  | Entrée en vigueur |  |
+| États parties | Ratification<br>Déclaration de succession (S) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
 | Afrique du Sud | 5 août | 1997 | 18 novembre | 2002 |
 | Algérie | 21 janvier | 1998 | 18 novembre | 2002 |
