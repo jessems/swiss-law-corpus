@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1986/895_895_895"
 title: "Legge federale del 20 dicembre 1985 sulla sorveglianza dei prezzi (LSPr)"
 short: "LSPr"
 lang: "it"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1986/895_895_895/20130101/it/xml/fedlex-data-admin-ch-eli-cc-1986-895_895_895-20130101-it-xml-7.xml"
+version: "2026-05-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1986/895_895_895/20260508/it/xml/fedlex-data-admin-ch-eli-cc-1986-895_895_895-20260508-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Legge federale <br>sulla sorveglianza dei prezzi
 
 (LSPr)
 
-del 20 dicembre 1985 (Stato 1° gennaio 2013)
+del 20 dicembre 1985 (Stato 8 maggio 2026)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -114,13 +114,13 @@ Per accertare se vi è un aumento abusivo di prezzo o il mantenimento di un prez
 
 ###### Art. 14
 
-<sup>1</sup> Prima di decidere o approvare un aumento di prezzo proposto dalle parti contraenti a un accordo in materia di concorrenza o da un’impresa che domina il mercato, la competente autorità legislativa della Confederazione, del Cantone o del Comune deve chiedere il parere del Sorvegliante dei prezzi.[^12] Questi può proporre la rinuncia, completa o parziale, all’aumento di prezzo oppure la riduzione di prezzi mantenuti abusivi.
+<sup>1</sup> Prima di decidere o approvare un aumento di prezzo proposto dalle parti contraenti a un accordo in materia di concorrenza o da un’impresa che domina il mercato, la competente autorità legislativa o esecutiva della Confederazione, del Cantone o del Comune deve chiedere il parere del Sorvegliante dei prezzi.[^12] Questi può proporre la rinuncia, completa o parziale, all’aumento di prezzo oppure la riduzione di prezzi mantenuti abusivi.
 
 <sup>2</sup> L’autorità menziona il parere del Sorvegliante nella sua decisione. Ove si scosti dal parere, ne deve dare motivazione.
 
 <sup>3</sup> Nell’esaminare se un prezzo è abusivo, il Sorvegliante dei prezzi tiene conto di eventuali interessi pubblici superiori.
 
-# Sezione 6: Provvedimenti in caso di altre Sorveglianze sui prezzi previste <br>dal diritto federale
+# Sezione 6: Provvedimenti in caso di altre Sorveglianze sui prezzi previste dal diritto federale
 
 ###### Art. 15
 
@@ -226,7 +226,7 @@ Data dell’entrata in vigore: 1° luglio 1986[^22]
 [^9]: Nuova espr. giusta l’all. n. 3 della L del 6 ott. 1995 sui cartelli, in vigore dal 1° lug. 1996 (RU 1996 546, 1805; FF 1995 I 389). Di detta mod. è tenuto conto in tutto il presente testo.
 [^10]: Nuovo testo giusta il n. I della LF del 22 mar. 1991, in vigore dal 1° ott. 1991 (RU 1991 2092; FF 1990 I 81).
 [^11]: Nuovo testo giusta l’all. n. 3 della L del 6 ott. 1995 sui cartelli, in vigore dal 1° lug. 1996 (RU 1996 546; FF 1995 I 389).
-[^12]: Nuovo testo giusta l’all. n. 3 della L del 6 ott. 1995 sui cartelli, in vigore dal 1° lug. 1996 (RU 1996 546, 1805; FF 1995 I 389).
+[^12]: Nuovo testo giusta l’all. n. 3 della L del 6 ott. 1995 sui cartelli, in vigore dal 1° lug. 1996 (RU 1996 546, 1805; FF 1995 I 389). Correzione della CdR dell’AF del 7 mag. 2026, pubblicata l’8 mag. 2026 (RU 2026 206).
 [^13]: Nuovo testo giusta l’all. n. 3 della L del 6 ott. 1995 sui cartelli, in vigore dal 1° lug. 1996 (RU 1996 546, 1805; FF 1995 I 389).
 [^14]: Introdotto dal n. I della LF del 22 mar. 1991, in vigore dal 1° ott. 1991 (RU 1991 2092; FF 1990 I 81).
 [^15]: Introdotto dal n. I della LF del 22 mar. 1991, in vigore dal 1° ott. 1991 (RU 1991 2092; FF 1990 I 81).

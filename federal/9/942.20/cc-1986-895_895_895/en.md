@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1986/895_895_895"
 title: "Price Supervision Act of 20 December 1985"
 short: "(PrSA)"
 lang: "en"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1986/895_895_895/20130101/en/xml/fedlex-data-admin-ch-eli-cc-1986-895_895_895-20130101-en-xml-3.xml"
+version: "2026-05-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1986/895_895_895/20260508/en/xml/fedlex-data-admin-ch-eli-cc-1986-895_895_895-20260508-en-xml.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Price Supervision Act
 
 (PrSA)
 
-of 20 December 1985 (Status as of 1 January 2013)
+of 20 December 1985 (Last amended on 8 May 2026)
 
 The Federal Assembly of the Swiss Confederation,
 
@@ -230,7 +230,7 @@ Commencement date: 1 July 1986[^22]
 [^9]: Term in accordance with Annex No 3 of the Cartel Act of 6 Oct. 1995, in force since 1 July 1996 (AS 1996 546, 1805; BBl 1995 I 468). This amendment has been made throughout the text.
 [^10]: Amended by No I of the Federal Act of 22 March 1991, in force since 1 Oct. 1991 (AS 1991 2092; BBl 1990 I 97).
 [^11]: Amended by Annex No 3 of the Cartel Act of 6 Oct. 1995, in force since 1 July 1996 (AS 1996 546, 1805; BBl 1995 I 468).
-[^12]: Amended by Annex No 3 of the Cartel Act of 6 Oct. 1995, in force since 1 July 1996 (AS 1996 546, 1805; BBl 1995 I 468).
+[^12]: Amended by Annex No 3 of the Cartel Act of 6 Oct. 1995, in force since 1 July 1996 (AS 1996 546, 1805; BBl 1995 I 468). T he correction by the FA Drafting Committee of of 7 May 2026, publisged 8 May 2026, concerns the Italian text only (AS 2025 206).
 [^13]: Amended by Annex No 3 of the Cartel Act of 6 Oct. 1995, in force since 1 July 1996 (AS 1996 546, 1805; BBl 1995 I 468).
 [^14]: Inserted by No I of the Federal Act of 22 March 1991, in force since 1 Oct. 1991 (AS 1991 2092; BBl 1990 I 97).
 [^15]: Inserted by No I of the Federal Act of 22 March 1991, in force since 1 Oct. 1991 (AS 1991 2092; BBl 1990 I 97).
