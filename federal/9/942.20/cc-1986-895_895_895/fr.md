@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1986/895_895_895"
 title: "Loi fédérale du 20 décembre 1985 concernant la surveillance des prix (LSPr)"
 short: "LSPr"
 lang: "fr"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1986/895_895_895/20130101/fr/xml/fedlex-data-admin-ch-eli-cc-1986-895_895_895-20130101-fr-xml-7.xml"
+version: "2026-05-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1986/895_895_895/20260508/fr/xml/fedlex-data-admin-ch-eli-cc-1986-895_895_895-20260508-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Loi fédérale <br>concernant la surveillance des prix
 
 (LSPr)
 
-du 20 décembre 1985 (État le 1<sup>er</sup> janvier 2013)
+du 20 décembre 1985 (État le 8 mai 2026)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -226,7 +226,7 @@ Date de l’entrée en vigueur: 1<sup>er</sup> juillet 1986[^22]
 [^9]: Nouveau terme selon le ch. 3 de l’annexe à la loi du 6 oct. 1995 sur les cartels, en vigueur depuis le 1er juil. 1996 (RO 1996 546, 1805; FF 1995 I 472). Il a été tenu compte de cette mod. dans tout le texte.
 [^10]: Nouvelle teneur selon le ch. I de la LF du 22 mars 1991, en vigueur depuis le 1er oct. 1991 (RO 1991 2092; FF 1990 I 85).
 [^11]: Nouvelle teneur selon le ch. 3 de l’annexe à la loi du 6 oct. 1995 sur les cartels, en vigueur depuis le 1er juil. 1996 (RO 1996 546, 1805; FF 1995 I 472).
-[^12]: Nouvelle teneur selon le ch. 3 de l’annexe à la loi du 6 oct. 1995 sur les cartels, en vigueur depuis le 1er juil. 1996 (RO 1996 546, 1805; FF 1995 I 472).
+[^12]: Nouvelle teneur selon le ch. 3 de l’annexe à la loi du 6 oct. 1995 sur les cartels, en vigueur depuis le 1er juil. 1996 (RO 1996 546, 1805; FF 1995 I 472). Erratum de la CdR de l’Ass. féd. du 7 mai 2026, publié le 8 mai 2026, ne concerne que le texte italien (RO 2026 206).
 [^13]: Nouvelle teneur selon le ch. 3 de l’annexe à la loi du 6 oct. 1995 sur les cartels, en vigueur depuis le 1er juil. 1996 (RO 1996 546, 1805; FF 1995 I 472).
 [^14]: Introduit par le ch. I de la LF du 22 mars 1991, en vigueur depuis le 1er oct. 1991 (RO 1991 2092; FF 1990 I 85).
 [^15]: Introduit par le ch. I de la LF du 22 mars 1991, en vigueur depuis le 1er oct. 1991 (RO 1991 2092; FF 1990 I 85).

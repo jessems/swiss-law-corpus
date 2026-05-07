@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1986/895_895_895"
 title: "Preisüberwachungsgesetz vom 20. Dezember 1985 (PüG)"
 short: "PüG"
 lang: "de"
-version: "2013-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1986/895_895_895/20130101/de/xml/fedlex-data-admin-ch-eli-cc-1986-895_895_895-20130101-de-xml-7.xml"
+version: "2026-05-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1986/895_895_895/20260508/de/xml/fedlex-data-admin-ch-eli-cc-1986-895_895_895-20260508-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Preisüberwachungsgesetz
 
 (PüG)
 
-vom 20. Dezember 1985 (Stand am 1. Januar 2013)
+vom 20. Dezember 1985 (Stand am 8. Mai 2026)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -228,7 +228,7 @@ Datum des Inkrafttretens: 1. Juli 1986[^22]
 [^9]: Ausdruck gemäss Anhang Ziff. 3 des Kartellgesetzes vom 6. Okt. 1995, in Kraft seit 1. Juli 1996 (AS 1996 546, 1805; BBl 1995 I 468). Diese Änd. ist im ganzen Erlass berücksichtigt.
 [^10]: Fassung gemäss Ziff. I des BG vom 22. März 1991, in Kraft seit 1. Okt. 1991 (AS 1991 2092; BBl 1990 I 97).
 [^11]: Fassung gemäss Anhang Ziff. 3 des Kartellgesetzes vom 6. Okt. 1995, in Kraft seit 1. Juli 1996 (AS 1996 546, 1805; BBl 1995 I 468).
-[^12]: Fassung gemäss Anhang Ziff. 3 des Kartellgesetzes vom 6. Okt. 1995, in Kraft seit 1. Juli 1996 (AS 1996 546, 1805; BBl 1995 I 468).
+[^12]: Fassung gemäss Anhang Ziff. 3 des Kartellgesetzes vom 6. Okt. 1995, in Kraft seit 1. Juli 1996 (AS 1996 546, 1805; BBl 1995 I 468). Die Berichtigung vom 7. Mai 2026 der RedK der BVers, veröffentlicht am 8. Mai 2026, betrifft nur den italienischen Text (AS 2026 206).
 [^13]: Fassung gemäss Anhang Ziff. 3 des Kartellgesetzes vom 6. Okt. 1995, in Kraft seit 1. Juli 1996 (AS 1996 546, 1805; BBl 1995 I 468).
 [^14]: Eingefügt durch Ziff. I des BG vom 22. März 1991, in Kraft seit 1. Okt. 1991 (AS 1991 2092; BBl 1990 I 97).
 [^15]: Eingefügt durch Ziff. I des BG vom 22. März 1991, in Kraft seit 1. Okt. 1991 (AS 1991 2092; BBl 1990 I 97).
