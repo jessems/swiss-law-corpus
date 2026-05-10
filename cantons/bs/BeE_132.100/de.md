@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "BeE 132.100"
 title: "Ordnung über Wahlen und Abstimmungen der Einwohnergemeinde Bettingen"
 lang: "de"
-version: "2021-12-16"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/BeE%20132.100/versions/5386/show_as_json"
+version: "2026-05-11"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/BeE%20132.100/versions/6817/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5073"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ BeE 132.100
 
 Ordnung über Wahlen und Abstimmungen der Einwohnergemeinde Bettingen
 
-Vom 3. Dezember 1996 (Stand 16. Dezember 2021)
+Vom 3. Dezember 1996 (Stand 11. Mai 2026)
 
 Die Gemeindeversammlung der Einwohnergemeinde Bettingen,
 
@@ -257,9 +257,11 @@ gestützt auf § 9 des Gemeindegesetzes vom 17. Oktober 1984[^1], auf Antrag des
 
 ###### § 34 Stimmabgabe
 
-<sup>1</sup> Bei der Wahl des Gemeindepräsidenten oder der Gemeindepräsidentin können die Wählenden einen bedruckten oder einen leeren Wahlzettel verwenden.
+<sup>1</sup> Die Stimmberechtigten haben so viele Stimmen, wie Ämter zu besetzen sind. \*
 
-<sup>2</sup> Bei der Wahl der weiteren Mitglieder des Gemeinderates sowie der Kommissionsmitglieder gemäss Gemeindeordnung können die Wählenden so viele Stimmen abgeben, als Mitglieder zu wählen sind. Aus den ihnen zugestellten Wahlzetteln wählen sie einen aus und geben damit ihre Stimmen ab. Sie können ihren Wahlzettel unverändert einlegen oder darauf nach Belieben Namen streichen und andere an ihre Stelle setzen. Leere Linien können sie beliebig ausfüllen. Auf dem Wahlzettel darf der gleiche Name nur einmal stehen.
+<sup>2</sup> Für jede kandidierende Person darf nur eine Stimme abgegeben werden. \*
+
+<sup>3</sup> Leere Linien auf dem Wahlzettel können mit beliebigen Namen von Stimmberechtigten ausgefüllt werden. \*
 
 ###### § 35 Erster Wahlgang
 
@@ -385,6 +387,9 @@ KB 08.02.1997
 | 03.12.1996 | 01.01.1997 | Erlass | Erstfassung | KB 08.02.1997 |
 | 13.12.2016 | 01.05.2017 | § 49 Abs. 2 | geändert | KB 07.01.2017 |
 | 07.12.2021 | 16.12.2021 | § 29 Abs. 2 | geändert | KB 11.12.2021 |
+| 28.04.2026 | 11.05.2026 | § 34 Abs. 1 | geändert | KB 06.05.2026 |
+| 28.04.2026 | 11.05.2026 | § 34 Abs. 2 | geändert | KB 06.05.2026 |
+| 28.04.2026 | 11.05.2026 | § 34 Abs. 3 | eingefügt | KB 06.05.2026 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -392,6 +397,9 @@ KB 08.02.1997
 |---|---|---|---|---|
 | Erlass | 03.12.1996 | 01.01.1997 | Erstfassung | KB 08.02.1997 |
 | § 29 Abs. 2 | 07.12.2021 | 16.12.2021 | geändert | KB 11.12.2021 |
+| § 34 Abs. 1 | 28.04.2026 | 11.05.2026 | geändert | KB 06.05.2026 |
+| § 34 Abs. 2 | 28.04.2026 | 11.05.2026 | geändert | KB 06.05.2026 |
+| § 34 Abs. 3 | 28.04.2026 | 11.05.2026 | eingefügt | KB 06.05.2026 |
 | § 49 Abs. 2 | 13.12.2016 | 01.05.2017 | geändert | KB 07.01.2017 |
 
 [^1]: SG 170.100.
