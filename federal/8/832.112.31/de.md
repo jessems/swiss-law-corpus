@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/4964_4964_4964"
 title: "Verordnung des EDI vom 29. September 1995 über Leistungen in der obligatorischen Krankenpflegeversicherung (Krankenpflege-Leistungsverordnung, KLV)"
 short: "KLV"
 lang: "de"
-version: "2026-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4964_4964_4964/20260101/de/xml/fedlex-data-admin-ch-eli-cc-1995-4964_4964_4964-20260101-de-xml-5.xml"
+version: "2026-05-11"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4964_4964_4964/20260511/de/xml/fedlex-data-admin-ch-eli-cc-1995-4964_4964_4964-20260511-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung des EDI <br>über Leistungen in der obligatorischen <br>Krankenpflege
 
 (Krankenpflege-Leistungsverordnung, KLV)<sup>[^1]</sup>
 
-vom 29. September 1995 (Stand am 1. Januar 2026)
+vom 29. September 1995 (Stand am 11. Mai 2026)
 
 Das Eidgenössische Departement des Innern (EDI),
 
@@ -532,7 +532,7 @@ Die Versicherung übernimmt die Kosten für folgende prophylaktischen Impfungen 
 - q. Impfung gegen Herpes Zoster;
 - r. Impfung gegen Mpox;
 - s. Impfung gegen Rotaviren;
-- t. Impfung gegen Respiratorische Syncytial-Viren (RSV).
+- t.[^115] Impfung gegen Respiratorische Synzytial-Viren (RSV).
 
 <sup>2</sup>
 
@@ -548,7 +548,7 @@ Die Versicherung übernimmt für die Impfungen folgende Kosten für die Impfbera
 
 <sup>5</sup> Die Kosten der Impfungen werden nur übernommen, wenn der verwendete Impfstoff für die betreffende Altersgruppe und Indikation in der Spezialitätenliste aufgeführt ist und die dort festgelegten Limitationen eingehalten sind; ausgenommen sind die Impfungen nach Absatz 1 Buchstaben m und r.
 
-###### Art. 12b[^115] Massnahmen zur Prophylaxe von Krankheiten
+###### Art. 12b[^116] Massnahmen zur Prophylaxe von Krankheiten
 
 Die Versicherung übernimmt die Kosten für folgende Massnahmen zur Prophylaxe von Krankheiten unter folgenden Voraussetzungen:
 
@@ -556,54 +556,54 @@ Die Versicherung übernimmt die Kosten für folgende Massnahmen zur Prophylaxe v
 |---|---|
 | a. Vitamin-K-Prophylaxe | Bei Neugeborenen (3 Dosen). |
 | b. Vitamin-D-Gabe zur Rachitisprophylaxe | Während des ersten Lebensjahres. |
-| c.[^116] HIV-Postexpositionsprophylaxe | Gemäss den Empfehlungen des BAG vom 24. November 2014 (BAG-Bulletin Nr. 48, 2014)[^117]. Bei beruflicher Indikation erfolgt keine Kostenübernahme durch die Versicherung. |
-| d.[^118] Postexpositionelle passive <br>Immunisierung | Gemäss den Empfehlungen des BAG und der Schweizerischen Kommission für Impffragen (Richtlinien und Empfehlungen «Postexpositionelle passive Immunisierung» vom Oktober 2004)[^119]. Bei beruflicher Indikation erfolgt keine Kostenübernahme durch die Versicherung. |
-| e.[^120] Risikoreduzierende Mastektomie und/oder Adnexektomie | Bei Trägerinnen von genetischen Mutationen oder Deletionen, die mit einem stark erhöhten Brustkrebs- und/oder Eierstockkrebsrisiko verbunden sind, oder bei Frauen mit vergleichbarem individuellem Risiko. Voraussetzung für die Kostenübernahme ist eine genetische Beratung nach Artikel 12*d* Buchstabe f. Dabei sind neben der genetischen Veranlagung das Alter der zu beratenden Person sowie bereits aufgetretene Krebserkrankungen bei ihr und bei Verwandten ersten und zweiten Grades zu berücksichtigen. Indikation risiko- und altersadaptiert gemäss dem Referenzdokument des BAG «Familiär stark erhöhtes Brust- und Eierstockkrebsrisiko» vom 10. November 2023[^121]. |
-| f.[^122] Passive Impfung mit Hepatitis <br>B-Immunglobulin | Bei Neugeborenen HBs-Ag-positiver Mütter. |
-| g.[^123] Monoklonaler Antikörper zur RSV‑Prophylaxe | Mit einem humanisierten monoklonalen Antikörper. 1. Indikationsstellung für alle Kinder bis 1 Jahr sowie für Kinder bis 2 Jahre mit einem erhöhten Risiko einer schweren RSV-Erkrankung gemäss den Empfehlungen «Consensus statement / recommendation on the prevention of respiratory syncytial virus (RSV) infections with the mono- clonal antibody Nirsevimab (Beyfortus®)» der interdisziplinären Nirsevimab-Arbeitsgruppe (Pädiatrie Schweiz, Kinderärzte Schweiz, Gruppe für Pädiatrische Infektiologie Schweiz [Pediatric Infectious Disease Group of Switzerland, PIGS], Schweizerische Gesellschaft für Neonatologie [SGN], Schweizerische Gesellschaft für Pädiatrische Pneumologie [SGPP], Schweizerische Gesellschaft für Gynäkologie und Geburtshilfe, Schweizerische Gesellschaft für Neuropädiatrie, EKIF und BAG) von Januar 2024[^124]. Keine Kostenübernahme nach vorgängiger RSV-Impfung der Mutter zur passiven Immunisierung des Neugeborenen; ausgenommen sind folgende Fälle:– Geburt innerhalb von 14 Tagen nach Verabreichung der Impfung, – Frühgeburt vor 37 Wochen Gestationsalter,– wenn medizinische Gründe bei der Mutter oder beim Neugeborenen vorliegen, wie mütterliche Immunsuppression, HIV-Infektionen mit nicht unterdrückter Viruslast, bekannte mütterliche Allergie auf einen Impfstoffbestandteil, Risiko eines Verlusts der humoralen Immunität (nach kardiopulmonalem Bypass oder extrakorporaler Membranoxygenierung oder Plasmapherese) oder eine Komorbidität, die gemäss dem behandelnden Facharzt oder der behandelnden Fachärztin ein Risiko einer lebensbedrohlichen RSV-Erkrankung birgt.2. Indikationsstellung gemäss den Empfehlungen «Konsensus Statement zur Prävention von Respiratory Syncytial Virus (RSV)-Infektionen mit dem humanisierten monoklonalen Antikörper Palivizumab (Synagis®) (Update 2016)»[^125] der interdisziplinären Arbeitsgruppe aus Mitgliedern der PIGS, der SGPP, der Schweizerischen Gesellschaft für Kinderkardiologie (SGK) und der SGN.Bei ehemaligen Frühgeborenen mit bronchopulmonaler Dysplasie: Indikationsstellung durch einen Facharzt oder eine Fachärztin für Kinder- und Jugendmedizin mit Schwerpunkt Neonatologie (Weiterbildungsprogramm vom 1. Juli 2015, revidiert am 17. Juni 2021[^126]) oder pädiatrischer Pneumologie (Weiterbildungsprogramm vom 1. Juli 2004, revidiert am 16. Juni 2016[^127]).Bei Kindern mit hämodynamisch signifikantem kongenitalem Herzvitium: Indikationsstellung durch einen Facharzt oder eine Fachärztin für Kinder- und Jugendmedizin mit Schwerpunkt pädiatrischer Kardiologie (Weiterbildungsprogramm vom 1. Juli 2004, revidiert am 16. Juni 2016[^128]). |
-| h.[^129] Passive Immunisierung <br>mit Covid-19-Antikörper | Bei immundefizienten Personen mit höchster Priorität für die passive Immunisierungstherapie gemäss «Position paper on the use of monoclonal antibodies against SARS-CoV-2 as passive immunisation treatments in severely immunocompromised persons in Switzerland», Version vom 26. April 2022[^130], sowie bei Personen mit Sichelzellanämie. Die Kosten werden nur für Antikörperpräparate übernommen, die für die betreffenden Indikationen über die nötige Zulassung verfügen. |
-| i.[^131] HIV-Präexpositionsprophylaxe | 1. Durch Ärzte und Ärztinnen, die am Programm «SwissPrEPared» unter der Leitung des Instituts für Epidemiologie, Biostatistik und Prävention der Universität Zürich teilnehmen.2. Indikationen gemäss Referenzdokument des BAG «HIV-Präexpositionsprophylaxe (HIV-PrEP)» vom 11. März 2024[^132].Die Leistung umfasst das Arzneimittel und die erforderlichen ärztlichen Konsultationen und Laboranalysen gemäss Referenzdokument des BAG «HIV-Präexpositionsprophylaxe (HIV-PrEP)» vom 11. März 2024.3. Laboranalysen gemäss Analysenliste.4. Die Leistungspflicht unterliegt der Auflage der Evaluation.5. Bei reisemedizinischer Indikation erfolgt keine Kostenübernahme durch die Versicherung. |
+| c.[^117] HIV-Postexpositionsprophylaxe | Gemäss den Empfehlungen des BAG vom 24. November 2014 (BAG-Bulletin Nr. 48, 2014)[^118]. Bei beruflicher Indikation erfolgt keine Kostenübernahme durch die Versicherung. |
+| d.[^119] Postexpositionelle passive <br>Immunisierung | Gemäss den Empfehlungen des BAG und der Schweizerischen Kommission für Impffragen (Richtlinien und Empfehlungen «Postexpositionelle passive Immunisierung» vom Oktober 2004)[^120]. Bei beruflicher Indikation erfolgt keine Kostenübernahme durch die Versicherung. |
+| e.[^121] Risikoreduzierende Mastektomie und/oder Adnexektomie | Bei Trägerinnen von genetischen Mutationen oder Deletionen, die mit einem stark erhöhten Brustkrebs- und/oder Eierstockkrebsrisiko verbunden sind, oder bei Frauen mit vergleichbarem individuellem Risiko. Voraussetzung für die Kostenübernahme ist eine genetische Beratung nach Artikel 12*d* Buchstabe f. Dabei sind neben der genetischen Veranlagung das Alter der zu beratenden Person sowie bereits aufgetretene Krebserkrankungen bei ihr und bei Verwandten ersten und zweiten Grades zu berücksichtigen. Indikation risiko- und altersadaptiert gemäss dem Referenzdokument des BAG «Familiär stark erhöhtes Brust- und Eierstockkrebsrisiko» vom 10. November 2023[^122]. |
+| f.[^123] Passive Impfung mit Hepatitis <br>B-Immunglobulin | Bei Neugeborenen HBs-Ag-positiver Mütter. |
+| g.[^124] Monoklonaler Antikörper zur RSV‑Prophylaxe | Mit einem humanisierten monoklonalen Antikörper. 1. Indikationsstellung für alle Kinder bis 1 Jahr sowie für Kinder bis 2 Jahre mit einem erhöhten Risiko einer schweren RSV-Erkrankung gemäss den Empfehlungen «Consensus statement / recommendation on the prevention of respiratory syncytial virus (RSV) infections with the mono- clonal antibody Nirsevimab (Beyfortus®)» der interdisziplinären Nirsevimab-Arbeitsgruppe (Pädiatrie Schweiz, Kinderärzte Schweiz, Gruppe für Pädiatrische Infektiologie Schweiz [Pediatric Infectious Disease Group of Switzerland, PIGS], Schweizerische Gesellschaft für Neonatologie [SGN], Schweizerische Gesellschaft für Pädiatrische Pneumologie [SGPP], Schweizerische Gesellschaft für Gynäkologie und Geburtshilfe, Schweizerische Gesellschaft für Neuropädiatrie, EKIF und BAG) von Januar 2024[^125]. Keine Kostenübernahme nach vorgängiger RSV-Impfung der Mutter zur passiven Immunisierung des Neugeborenen; ausgenommen sind folgende Fälle:– Geburt innerhalb von 14 Tagen nach Verabreichung der Impfung, – Frühgeburt vor 37 Wochen Gestationsalter,– wenn medizinische Gründe bei der Mutter oder beim Neugeborenen vorliegen, wie mütterliche Immunsuppression, HIV-Infektionen mit nicht unterdrückter Viruslast, bekannte mütterliche Allergie auf einen Impfstoffbestandteil, Risiko eines Verlusts der humoralen Immunität (nach kardiopulmonalem Bypass oder extrakorporaler Membranoxygenierung oder Plasmapherese) oder eine Komorbidität, die gemäss dem behandelnden Facharzt oder der behandelnden Fachärztin ein Risiko einer lebensbedrohlichen RSV-Erkrankung birgt.2. Indikationsstellung gemäss den Empfehlungen «Konsensus Statement zur Prävention von Respiratory Syncytial Virus (RSV)-Infektionen mit dem humanisierten monoklonalen Antikörper Palivizumab (Synagis®) (Update 2016)»[^126] der interdisziplinären Arbeitsgruppe aus Mitgliedern der PIGS, der SGPP, der Schweizerischen Gesellschaft für Kinderkardiologie (SGK) und der SGN.Bei ehemaligen Frühgeborenen mit bronchopulmonaler Dysplasie: Indikationsstellung durch einen Facharzt oder eine Fachärztin für Kinder- und Jugendmedizin mit Schwerpunkt Neonatologie (Weiterbildungsprogramm vom 1. Juli 2015, revidiert am 17. Juni 2021[^127]) oder pädiatrischer Pneumologie (Weiterbildungsprogramm vom 1. Juli 2004, revidiert am 16. Juni 2016[^128]).Bei Kindern mit hämodynamisch signifikantem kongenitalem Herzvitium: Indikationsstellung durch einen Facharzt oder eine Fachärztin für Kinder- und Jugendmedizin mit Schwerpunkt pädiatrischer Kardiologie (Weiterbildungsprogramm vom 1. Juli 2004, revidiert am 16. Juni 2016[^129]). |
+| h.[^130] Passive Immunisierung <br>mit Covid-19-Antikörper | Bei immundefizienten Personen mit höchster Priorität für die passive Immunisierungstherapie gemäss «Position paper on the use of monoclonal antibodies against SARS-CoV-2 as passive immunisation treatments in severely immunocompromised persons in Switzerland», Version vom 26. April 2022[^131], sowie bei Personen mit Sichelzellanämie. Die Kosten werden nur für Antikörperpräparate übernommen, die für die betreffenden Indikationen über die nötige Zulassung verfügen. |
+| i.[^132] HIV-Präexpositionsprophylaxe | 1. Durch Ärzte und Ärztinnen, die am Programm «SwissPrEPared» unter der Leitung des Instituts für Epidemiologie, Biostatistik und Prävention der Universität Zürich teilnehmen.2. Indikationen gemäss Referenzdokument des BAG «HIV-Präexpositionsprophylaxe (HIV-PrEP)» vom 11. März 2024[^133].Die Leistung umfasst das Arzneimittel und die erforderlichen ärztlichen Konsultationen und Laboranalysen gemäss Referenzdokument des BAG «HIV-Präexpositionsprophylaxe (HIV-PrEP)» vom 11. März 2024.3. Laboranalysen gemäss Analysenliste.4. Die Leistungspflicht unterliegt der Auflage der Evaluation.5. Bei reisemedizinischer Indikation erfolgt keine Kostenübernahme durch die Versicherung. |
 
-###### Art. 12c[^133] Untersuchungen des allgemeinen Gesundheitszustandes
+###### Art. 12c[^134] Untersuchungen des allgemeinen Gesundheitszustandes
 
 Die Versicherung übernimmt die Kosten für folgende Untersuchungen des allgemeinen Gesundheitszustandes:
 
 | Massnahme | Voraussetzung |
 |---|---|
-| a.[^134] Untersuchung des Gesundheitszustandes und der normalen kindlichen Entwicklung bei Kindern im Vorschulalter | Gemäss den von der Schweizerischen Gesellschaft für Pädiatrie herausgegebenen Checklisten Vorsorgeuntersuchungen, 4. Auflage, 2011[^135]. Die Kostenübernahme erfolgt für höchstens acht Untersuchungen. |
+| a.[^135] Untersuchung des Gesundheitszustandes und der normalen kindlichen Entwicklung bei Kindern im Vorschulalter | Gemäss den von der Schweizerischen Gesellschaft für Pädiatrie herausgegebenen Checklisten Vorsorgeuntersuchungen, 4. Auflage, 2011[^136]. Die Kostenübernahme erfolgt für höchstens acht Untersuchungen. |
 
-###### Art. 12d[^136] Massnahmen zur frühzeitigen Erkennung von Krankheiten <br>bei bestimmten Risikogruppen
+###### Art. 12d[^137] Massnahmen zur frühzeitigen Erkennung von Krankheiten <br>bei bestimmten Risikogruppen
 
 <sup>1</sup> Die Versicherung übernimmt die Kosten für folgende Massnahmen zur frühzeitigen Erkennung von Krankheiten bei bestimmten Risikogruppen unter folgenden Voraussetzungen:
 
 | Massnahme | Voraussetzung |
 |---|---|
-| a.[^137] HIV-Test | Bei Neugeborenen HIV-positiver Mütter. Bei den übrigen Personen gemäss der Richtlinie «Der HIV-Test auf Initiative des Arztes/der Ärztin bei bestimmten Krankheitsbildern (HIV-Indikatorerkrankungen)» des BAG vom 18. Mai 2015[^138]. |
-| b.[^139] Koloskopie | Bei familiärem Kolonkarzinom (im <br>ersten Verwandtschaftsgrad mindestens drei Personen befallen oder eine Person vor dem 30. Altersjahr). |
+| a.[^138] HIV-Test | Bei Neugeborenen HIV-positiver Mütter. Bei den übrigen Personen gemäss der Richtlinie «Der HIV-Test auf Initiative des Arztes/der Ärztin bei bestimmten Krankheitsbildern (HIV-Indikatorerkrankungen)» des BAG vom 18. Mai 2015[^139]. |
+| b.[^140] Koloskopie | Bei familiärem Kolonkarzinom (im <br>ersten Verwandtschaftsgrad mindestens drei Personen befallen oder eine Person vor dem 30. Altersjahr). |
 | c. Untersuchung der Haut | Bei familiär erhöhtem Melanomrisiko (Melanom bei einer Person im ersten Verwandtschaftsgrad). |
-| d.[^140] Digitale Mammografie, <br>Mamma-MRI | [tab]1.[^141] Bei Frauen mit mässig oder stark erhöhtem familiären Brustkrebsrisiko oder mit vergleichbarem individuellen Risiko. Risikoeinstufung mittels Risikokalkulationsmodellen (z. B. IBIS, CanRisk).Voraussetzung für die Einstufung in die Kategorie «stark erhöhtes Risiko» ist eine genetische Beratung nach Buchstabe f. Indikation, Häufigkeit und Untersuchungsmethode risiko- und altersadaptiert gemäss BAG-Referenzdokument «Überwachungsprotokoll» (Stand 01/2021)[^142].Nach einem umfassenden Aufklärungs- und Beratungsgespräch vor der ersten Untersuchung, das dokumentiert werden muss.2. Indikationsstellung, Aufklärungs- und Beratungsgespräch sowie Durchführung der Überwachung und weitere Beratung und Abklärung bei auffälligen Befunden durch ein zertifiziertes Brustzentrum, das die Anforderungen nach den «Qualitätskriterien für die Zertifizierung von Brustzentren» der Krebsliga Schweiz und der Schweizerischen Gesellschaft für Senologie vom Oktober 2015[^143], nach den Empfehlungen «The requirements of a specialist Breast Centre» der European Society of Breast Cancer Specialists (EUSOMA), veröffentlicht am 19. August 2013[^144], oder nach den Kriterien im «Erhebungsbogen Brustkrebszentren» der Deutschen Krebsgesellschaft und der Deutschen Gesellschaft für Senologie vom 14. Juli 2016[^145] erfüllt.Durchführung der bildgebenden Untersuchungen subsidiär auch durch Leistungserbringer möglich, die auf vertraglicher Basis mit einem zertifizierten Brustzentrum zusammenarbeiten.Soll die Untersuchung in einem anderen Zentrum durchgeführt werden, so ist vorgängig die besondere Gutsprache des Versicherers einzuholen, der die Empfehlung des Vertrauensarztes oder der Vertrauensärztin berücksichtigt. |
+| d.[^141] Digitale Mammografie, <br>Mamma-MRI | [tab]1.[^142] Bei Frauen mit mässig oder stark erhöhtem familiären Brustkrebsrisiko oder mit vergleichbarem individuellen Risiko. Risikoeinstufung mittels Risikokalkulationsmodellen (z. B. IBIS, CanRisk).Voraussetzung für die Einstufung in die Kategorie «stark erhöhtes Risiko» ist eine genetische Beratung nach Buchstabe f. Indikation, Häufigkeit und Untersuchungsmethode risiko- und altersadaptiert gemäss BAG-Referenzdokument «Überwachungsprotokoll» (Stand 01/2021)[^143].Nach einem umfassenden Aufklärungs- und Beratungsgespräch vor der ersten Untersuchung, das dokumentiert werden muss.2. Indikationsstellung, Aufklärungs- und Beratungsgespräch sowie Durchführung der Überwachung und weitere Beratung und Abklärung bei auffälligen Befunden durch ein zertifiziertes Brustzentrum, das die Anforderungen nach den «Qualitätskriterien für die Zertifizierung von Brustzentren» der Krebsliga Schweiz und der Schweizerischen Gesellschaft für Senologie vom Oktober 2015[^144], nach den Empfehlungen «The requirements of a specialist Breast Centre» der European Society of Breast Cancer Specialists (EUSOMA), veröffentlicht am 19. August 2013[^145], oder nach den Kriterien im «Erhebungsbogen Brustkrebszentren» der Deutschen Krebsgesellschaft und der Deutschen Gesellschaft für Senologie vom 14. Juli 2016[^146] erfüllt.Durchführung der bildgebenden Untersuchungen subsidiär auch durch Leistungserbringer möglich, die auf vertraglicher Basis mit einem zertifizierten Brustzentrum zusammenarbeiten.Soll die Untersuchung in einem anderen Zentrum durchgeführt werden, so ist vorgängig die besondere Gutsprache des Versicherers einzuholen, der die Empfehlung des Vertrauensarztes oder der Vertrauensärztin berücksichtigt. |
 | e. In-vitro-Muskelkontraktur-Test zur Erkennung einer Prädisposition für maligne Hyperthermie | Bei Personen nach einem Anästhesiezwischenfall mit Verdacht auf maligne Hyperthermie und bei Blutsverwandten ersten Grades von Personen, bei denen eine maligne Hyperthermie unter Anästhesie bekannt ist und eine Prädisposition für maligne Hyperthermie dokumentiert ist. In einem Zentrum, das von der <br>«European Malignant Hyperthermia Group» anerkannt ist. |
-| f.[^146] Genetische Beratung, Indikationsstellung für genetische Untersuchungen und Veranlassen der dazugehörigen Laboranalysen <br>gemäss Analysenliste (AL) bei <br>Verdacht auf das Vorliegen einer Prädisposition für eine familiäre Krebskrankheit | Bei Patienten und Patientinnen und Angehörigen ersten Grades von<br>Patienten und Patientinnen mit:– hereditärem Brust- oder Ovarialkrebssyndrom– Polyposis Coli/attenuierter Form der Polyposis Coli– hereditärem Coloncarcinom-Syndrom ohne Polyposis (hereditary non polypotic colon cancer HNPCC)– Retinoblastom Durch Fachärzte und Fachärztinnen medizinische Genetik oder Mitglieder des «Network for Cancer Predisposition Testing and Counseling» der Schweizerischen Arbeitsgemeinschaft für Klinische Krebsforschung (SAKK), die den Nachweis einer fachlichen Zusammenarbeit mit einem Facharzt oder einer Fachärztin medizinische Genetik erbringen können. |
-| g.[^147] Genetische Beratung, Indikationsstellung für genetische Untersuchungen und Veranlassen der <br>dazugehörigen Laboranalysen gemäss Analysenliste (AL) bei Verdacht auf das Vorliegen einer Prädisposition für eine akute hepatische Porphyrie (akut-intermittierende Porphyrie, Porphyria variegata oder hereditäre Koproporphyrie) | Bei Familienangehörigen von Personen mit symptomatischer nachgewiesener Erkrankung, die ein Risiko von mindestens 12,5 % aufweisen, diese genetische Krankheit zu erben. |
+| f.[^147] Genetische Beratung, Indikationsstellung für genetische Untersuchungen und Veranlassen der dazugehörigen Laboranalysen <br>gemäss Analysenliste (AL) bei <br>Verdacht auf das Vorliegen einer Prädisposition für eine familiäre Krebskrankheit | Bei Patienten und Patientinnen und Angehörigen ersten Grades von<br>Patienten und Patientinnen mit:– hereditärem Brust- oder Ovarialkrebssyndrom– Polyposis Coli/attenuierter Form der Polyposis Coli– hereditärem Coloncarcinom-Syndrom ohne Polyposis (hereditary non polypotic colon cancer HNPCC)– Retinoblastom Durch Fachärzte und Fachärztinnen medizinische Genetik oder Mitglieder des «Network for Cancer Predisposition Testing and Counseling» der Schweizerischen Arbeitsgemeinschaft für Klinische Krebsforschung (SAKK), die den Nachweis einer fachlichen Zusammenarbeit mit einem Facharzt oder einer Fachärztin medizinische Genetik erbringen können. |
+| g.[^148] Genetische Beratung, Indikationsstellung für genetische Untersuchungen und Veranlassen der <br>dazugehörigen Laboranalysen gemäss Analysenliste (AL) bei Verdacht auf das Vorliegen einer Prädisposition für eine akute hepatische Porphyrie (akut-intermittierende Porphyrie, Porphyria variegata oder hereditäre Koproporphyrie) | Bei Familienangehörigen von Personen mit symptomatischer nachgewiesener Erkrankung, die ein Risiko von mindestens 12,5 % aufweisen, diese genetische Krankheit zu erben. |
 
-<sup>2</sup> Wird für die Zuordnung zu einer Risikogruppe ein bestimmter Grad der Verwandtschaft mit einer oder mehreren erkrankten Personen vorausgesetzt, so ist dieser Verwandtschaftsgrad aufgrund anamnestischer Angaben im medizinisch-biologischen Sinne zu ermitteln.[^148]
+<sup>2</sup> Wird für die Zuordnung zu einer Risikogruppe ein bestimmter Grad der Verwandtschaft mit einer oder mehreren erkrankten Personen vorausgesetzt, so ist dieser Verwandtschaftsgrad aufgrund anamnestischer Angaben im medizinisch-biologischen Sinne zu ermitteln.[^149]
 
-###### Art. 12e[^149] Massnahmen zur frühzeitigen Erkennung von Krankheiten in der allgemeinen Bevölkerung
+###### Art. 12e[^150] Massnahmen zur frühzeitigen Erkennung von Krankheiten in der allgemeinen Bevölkerung
 
 Die Versicherung übernimmt die Kosten für folgende Massnahmen zur frühzeitigen Erkennung in der allgemeinen Bevölkerung unter folgenden Voraussetzungen:
 
 | Massnahme | Voraussetzung |
 |---|---|
-| a.[^150] Screening-Untersuchung auf Phenylketonurie, Galaktosämie, <br>Biotinidasemangel, Adrenogenitales Syndrom, Kongenitale Hypothyreose, Medium-Chain-Acyl-CoA-Dehydrogenase (MCAD)-Mangel, Cystische Fibrose, Glutarazidurie Typ 1, Ahornsirupkrankheit, schwere angeborene Immundefekte, spinale Muskelatrophie. | Bei Neugeborenen. Laboranalysen gemäss Analysenliste. |
-| b.[^151] Gynäkologische Vorsorgeuntersuchung inklusive <br>Krebsabstrich | Die ersten beiden Untersuchungen inklusive Krebsabstrich (insbesondere Papanicolau-Test zur Früherkennung des Zervixkarzinoms, Dünnschicht-Zytologie zur Früherkennung des Zervixkarzinoms mit den Methoden ThinPrep oder Autocyte Prep / SurePath) im Jahresintervall und danach alle drei Jahre. Dies gilt bei normalen Befunden; sonst Untersuchungsintervall nach klinischem Ermessen. Ausgenommen von der Kostenübernahme ist der Nachweis des Humanen Papilloma Virus beim Cervix-Screening. |
-| c.[^152] Screening-Mammografie | Ab dem vollendeten 50. Lebensjahr alle zwei Jahre. Im Rahmen eines Programms zur Früherkennung des Brustkrebses gemäss der Verordnung vom 23. Juni 1999[^153] über die Qualitätssicherung bei Programmen zur Früherkennung von Brustkrebs durch Mammografie. Auf dieser Leistung wird keine Franchise erhoben. |
-| d.[^154] Früherkennung des Kolonkarzinoms | Im Alter von 50 bis 74 Jahren. Untersuchungsmethoden:– Untersuchung auf okkultes Blut im Stuhl, alle 2 Jahre, Laboranalysen gemäss Analysenliste (AL), Koloskopie im Falle eines positiven Befundes, oder– Koloskopie, alle 10 Jahre. Findet die Untersuchung im Rahmen der Früherkennungsprogramme in den Kantonen Basel-Landschaft, Basel-Stadt, Bern, Freiburg, Genf, Graubünden, Jura, Luzern, <br>Neuenburg, Solothurn, St. Gallen, Tessin, Uri, Waadt oder Wallis statt, wird auf der Leistung keine Franchise erhoben. |
+| a.[^151] Screening-Untersuchung auf Phenylketonurie, Galaktosämie, <br>Biotinidasemangel, Adrenogenitales Syndrom, Kongenitale Hypothyreose, Medium-Chain-Acyl-CoA-Dehydrogenase (MCAD)-Mangel, Cystische Fibrose, Glutarazidurie Typ 1, Ahornsirupkrankheit, schwere angeborene Immundefekte, spinale Muskelatrophie. | Bei Neugeborenen. Laboranalysen gemäss Analysenliste. |
+| b.[^152] Gynäkologische Vorsorgeuntersuchung inklusive <br>Krebsabstrich | Die ersten beiden Untersuchungen inklusive Krebsabstrich (insbesondere Papanicolau-Test zur Früherkennung des Zervixkarzinoms, Dünnschicht-Zytologie zur Früherkennung des Zervixkarzinoms mit den Methoden ThinPrep oder Autocyte Prep / SurePath) im Jahresintervall und danach alle drei Jahre. Dies gilt bei normalen Befunden; sonst Untersuchungsintervall nach klinischem Ermessen. Ausgenommen von der Kostenübernahme ist der Nachweis des Humanen Papilloma Virus beim Cervix-Screening. |
+| c.[^153] Screening-Mammografie | Ab dem vollendeten 50. Lebensjahr alle zwei Jahre. Im Rahmen eines Programms zur Früherkennung des Brustkrebses gemäss der Verordnung vom 23. Juni 1999[^154] über die Qualitätssicherung bei Programmen zur Früherkennung von Brustkrebs durch Mammografie. Auf dieser Leistung wird keine Franchise erhoben. |
+| d.[^155] Früherkennung des Kolonkarzinoms | Im Alter von 50 bis 74 Jahren. Untersuchungsmethoden:– Untersuchung auf okkultes Blut im Stuhl, alle 2 Jahre, Laboranalysen gemäss Analysenliste (AL), Koloskopie im Falle eines positiven Befundes, oder– Koloskopie, alle 10 Jahre. Findet die Untersuchung im Rahmen der Früherkennungsprogramme in den Kantonen Basel-Landschaft, Basel-Stadt, Bern, Freiburg, Genf, Graubünden, Jura, Luzern, <br>Neuenburg, Solothurn, St. Gallen, Tessin, Uri, Waadt oder Wallis statt, wird auf der Leistung keine Franchise erhoben. |
 
 ## 4. Kapitel: Besondere Leistungen bei Mutterschaft
 
 ###### Art. 13 Kontrolluntersuchungen
 
-Die Versicherung übernimmt bei Mutterschaft die folgenden Kontrolluntersuchungen (Art. 29 Abs. 2 Bst. a KVG[^155]):
+Die Versicherung übernimmt bei Mutterschaft die folgenden Kontrolluntersuchungen (Art. 29 Abs. 2 Bst. a KVG[^156]):
 
 | Massnahme | Voraussetzung |
 |---|---|
@@ -611,16 +611,16 @@ Die Versicherung übernimmt bei Mutterschaft die folgenden Kontrolluntersuchunge
 | 1. In der normalen Schwangerschaft sieben Untersuchungen | – *Erstkonsultation:* Anamnese, klinische und vaginale Untersuchung, Beratung, Untersuchung auf Varizen und Beinödeme. Veranlassung der notwendigen Laboranalysen gemäss Analysenliste (AL).– *Weitere Konsultationen:* Kontrolle des Allgemeinzustandes, insbesondere von Gewicht, Blutdruck, Fundusstand, Urinstatus und Auskultation fötaler Herztöne. Veranlassung der notwendigen Laboranalysen gemäss Analysenliste (AL). Umfassende Beratung in Zusammenhang mit der Schwangerschaft, namentlich zu aufgetretenen Schwangerschaftsbeschwerden.– Falls die Kontrollen ausschliesslich durch Ärzte und Ärztinnen durchgeführt werden, weisen diese die Versicherte darauf hin, dass im zweiten Trimenon der Schwangerschaft ein Beratungsgespräch mit der Hebamme nach Artikel 14 sinnvoll ist. |
 | [tab]2. In der Risikoschwangerschaft | Untersuchungsintervall nach klinischem Ermessen. |
 | b. Ultraschallkontrollen |  |
-| 1.[^156] In der normalen Schwangerschaft eine Routineuntersuchung in der 12.–14. Schwangerschaftswoche; eine Routineuntersuchung in der 20.–23. Schwangerschaftswoche | Nach einem umfassenden Aufklärungs- und Beratungsgespräch, das dokumentiert werden muss. Durchführung gemäss den «Empfehlungen zur Ultraschalluntersuchung in der Schwangerschaft» der Schweizerischen Gesellschaft für Ultraschall in der Medizin (SGUM), Sektion Gynäkologie und Geburtshilfe, 4. Auflage (2019)[^157]. Nur durch Ärzte und Ärztinnen mit einer Weiterbildung, die dem Fähigkeitsprogramm Schwangerschaftsultraschall (SGUM) vom 28. Mai 1998, revidiert am 15. März 2012[^158], entspricht. |
+| 1.[^157] In der normalen Schwangerschaft eine Routineuntersuchung in der 12.–14. Schwangerschaftswoche; eine Routineuntersuchung in der 20.–23. Schwangerschaftswoche | Nach einem umfassenden Aufklärungs- und Beratungsgespräch, das dokumentiert werden muss. Durchführung gemäss den «Empfehlungen zur Ultraschalluntersuchung in der Schwangerschaft» der Schweizerischen Gesellschaft für Ultraschall in der Medizin (SGUM), Sektion Gynäkologie und Geburtshilfe, 4. Auflage (2019)[^158]. Nur durch Ärzte und Ärztinnen mit einer Weiterbildung, die dem Fähigkeitsprogramm Schwangerschaftsultraschall (SGUM) vom 28. Mai 1998, revidiert am 15. März 2012[^159], entspricht. |
 | 2. In der Risikoschwangerschaft | Untersuchungsintervall nach klinischem Ermessen. Nur durch Ärzte und Ärztinnen mit einer Weiterbildung, die dem Fähigkeitsprogramm Schwangerschaftsultraschall (SGUM) vom 28. Mai 1998, revidiert am 15. März 2012, entspricht. |
-| b<sup>bis</sup>.[^159] Ersttrimestertest | Pränatale Abklärung des Risikos von Trisomie 21, 18 und 13: anhand der Messung der Nackentransparenz in der Ultraschalluntersuchung (12.–14. Woche), der Bestimmung von PAPP-A und freiem ß‑HCG im mütterlichen Blut und weiterer mütterlicher und fötaler Faktoren. Nach einer Aufklärung nach Artikel 23 des Bundesgesetzes vom 15. Juni 2018[^160] über genetische Untersuchungen beim Menschen (GUMG), der Zustimmung nach Artikel 5 GUMG und der Gewährung der übrigen Selbstbestimmungsrechte nach den Artikeln 7 und 8 GUMG. Anordnung und Messung der Nackentransparenz nur durch Ärzte und Ärztinnen mit einer Weiterbildung, die dem Fähigkeitsprogramm Schwangerschaftsultraschall (SGUM) vom 28. Mai 1998, revidiert am 15. März 2012[^161], entspricht. Laboranalysen gemäss Analysenliste (AL). |
-| b<sup>ter</sup>.[^162] Nicht-invasiver pränataler Test (NIPT) | Zur Untersuchung auf eine Trisomie 21, 18 oder 13. Ab der 12. Schwangerschaftswoche. Bei Schwangeren, bei denen ein Risiko von 1:1000 oder höher besteht, dass beim Fötus eine Trisomie 21, 18 oder 13 vorliegt. Ermittlung des Risikos und Indikationsstellung bei Fehlbildungen im Ultraschall gemäss Expertenbrief Nr. 52 vom 14. März 2018[^163] der Schweizerischen Gesellschaft für Gynäkologie und Geburtshilfe (SGGG), verfasst von der Arbeitsgruppe der Akademie für fetomaternale Medizin und der Schweizerischen Gesellschaft für medizinische Genetik. Bei Zwillingsschwangerschaften sind NIPT mittels Microarray oder Single Nucleotide Polymorphism (SNP) von der Kostenübernahme durch die Versicherung ausgeschlossen. Nach einem umfassenden Aufklärungs- und Beratungsgespräch nach den Artikeln 6, 21 und 22 GUMG sowie nach Erteilung der schriftlichen Zustimmung durch die Schwangere nach den Artikeln 5 und 25 GUMG sowie unter Gewährung der weiteren Selbstbestimmungsrechte nach den Artikeln 7 und 8 GUMG. Anordnung nur durch Fachärzte und Fachärztinnen in Gynäkologie und Geburtshilfe mit Schwerpunkt fetomaternale Medizin (Weiterbildungsprogramm vom 15. März 2012, revidiert am 16. Febr. 2017[^164]), Fachärzte und Fachärztinnen für Medizinische Genetik und Ärzte und Ärztinnen mit einer Weiterbildung, die dem Fähigkeitsprogramm Schwangerschaftsultraschall (SGUM) vom 28. Mai 1998, revidiert am 15. März 2012, entspricht. Laboranalysen gemäss Analysenliste (AL). Wird aus technischen Gründen das Geschlecht des Fötus bestimmt, darf diese Information nicht vor Ablauf von 12 Wochen seit Beginn der letzten Periode mitgeteilt werden. |
+| b<sup>bis</sup>.[^160] Ersttrimestertest | Pränatale Abklärung des Risikos von Trisomie 21, 18 und 13: anhand der Messung der Nackentransparenz in der Ultraschalluntersuchung (12.–14. Woche), der Bestimmung von PAPP-A und freiem ß‑HCG im mütterlichen Blut und weiterer mütterlicher und fötaler Faktoren. Nach einer Aufklärung nach Artikel 23 des Bundesgesetzes vom 15. Juni 2018[^161] über genetische Untersuchungen beim Menschen (GUMG), der Zustimmung nach Artikel 5 GUMG und der Gewährung der übrigen Selbstbestimmungsrechte nach den Artikeln 7 und 8 GUMG. Anordnung und Messung der Nackentransparenz nur durch Ärzte und Ärztinnen mit einer Weiterbildung, die dem Fähigkeitsprogramm Schwangerschaftsultraschall (SGUM) vom 28. Mai 1998, revidiert am 15. März 2012[^162], entspricht. Laboranalysen gemäss Analysenliste (AL). |
+| b<sup>ter</sup>.[^163] Nicht-invasiver pränataler Test (NIPT) | Zur Untersuchung auf eine Trisomie 21, 18 oder 13. Ab der 12. Schwangerschaftswoche. Bei Schwangeren, bei denen ein Risiko von 1:1000 oder höher besteht, dass beim Fötus eine Trisomie 21, 18 oder 13 vorliegt. Ermittlung des Risikos und Indikationsstellung bei Fehlbildungen im Ultraschall gemäss Expertenbrief Nr. 52 vom 14. März 2018[^164] der Schweizerischen Gesellschaft für Gynäkologie und Geburtshilfe (SGGG), verfasst von der Arbeitsgruppe der Akademie für fetomaternale Medizin und der Schweizerischen Gesellschaft für medizinische Genetik. Bei Zwillingsschwangerschaften sind NIPT mittels Microarray oder Single Nucleotide Polymorphism (SNP) von der Kostenübernahme durch die Versicherung ausgeschlossen. Nach einem umfassenden Aufklärungs- und Beratungsgespräch nach den Artikeln 6, 21 und 22 GUMG sowie nach Erteilung der schriftlichen Zustimmung durch die Schwangere nach den Artikeln 5 und 25 GUMG sowie unter Gewährung der weiteren Selbstbestimmungsrechte nach den Artikeln 7 und 8 GUMG. Anordnung nur durch Fachärzte und Fachärztinnen in Gynäkologie und Geburtshilfe mit Schwerpunkt fetomaternale Medizin (Weiterbildungsprogramm vom 15. März 2012, revidiert am 16. Febr. 2017[^165]), Fachärzte und Fachärztinnen für Medizinische Genetik und Ärzte und Ärztinnen mit einer Weiterbildung, die dem Fähigkeitsprogramm Schwangerschaftsultraschall (SGUM) vom 28. Mai 1998, revidiert am 15. März 2012, entspricht. Laboranalysen gemäss Analysenliste (AL). Wird aus technischen Gründen das Geschlecht des Fötus bestimmt, darf diese Information nicht vor Ablauf von 12 Wochen seit Beginn der letzten Periode mitgeteilt werden. |
 | c. Präpartale Untersuchungen <br>mittels Kardiotokografie | Bei entsprechender Indikation in der Risikoschwangerschaft. |
 | d. Amniozentese, Chorionbiopsie, Cordozentese | Nach einem umfassenden Aufklärungs- und Beratungsgespräch, das dokumentiert werden muss, in den folgenden Fällen:– Zur Bestätigung eines positiven Befundes bei Schwangeren, bei denen aufgrund des nicht-invasiven pränatalen genetischen Tests (NIPT) ein hochgradiger Verdacht oder aufgrund des Ersttrimestertests ein Risiko von 1:380 oder höher besteht, dass beim Fötus eine Trisomie 21, 18 oder 13 vorliegt;– bei Schwangeren, bei denen aufgrund des Ultraschallbefundes, der Familienanamnese oder aus einem andern Grund ein Risiko von 1:380 oder höher besteht, dass beim Fötus eine ausschliesslich genetisch bedingte Erkrankung vorliegt;– bei Gefährdung des Fötus durch eine Schwangerschaftskomplikation, eine Erkrankung der Mutter oder eine nicht genetisch bedingte Erkrankung oder Entwicklungsstörung des Fötus. Anordnung für genetische Untersuchungen nur durch Fachärzte und Fachärztinnen in Gynäkologie und Geburtshilfe mit Schwerpunkt fetomaternale Medizin (Weiterbildungsprogramm vom 15. März 2012, revidiert am 16. Februar 2017) sowie Fachärzte und Fachärztinnen für Medizinische Genetik und Ärzte und Ärztinnen mit einer Weiterbildung, die dem Fähigkeitsprogramm Schwangerschaftsultraschall (SGUM) vom 28. Mai 1998, revidiert am 15. März 2012, entspricht. Laboranalysen gemäss Analysenliste (AL) |
 | e. Kontrolle post-partum <br>eine Untersuchung | Zwischen sechster und zehnter postpartum-Woche: Zwischenanamnese, <br>klinische und gynäkologische Untersuchung inkl. Beratung. |
-| f. Kontrolle nach Fehlgeburt | Nach Fehlgeburt oder medizinisch indiziertem Schwangerschaftsabbruch ab der 13. bis zur vollendeten 23. Schwangerschaftswoche. Zwischenanamnese, gynäkologischer und klinischer Status, Beratung; Laboranalysen und Ultraschalluntersuchung nach klinischem Ermessen. Ultraschalluntersuchung nur durch Ärzte und Ärztinnen mit einer Weiterbildung, die dem Fähigkeitsprogramm Schwangerschaftsultraschall (SGUM) vom 28. Mai 1998, revidiert am 15. März 2012, entspricht.[^165] |
+| f. Kontrolle nach Fehlgeburt | Nach Fehlgeburt oder medizinisch indiziertem Schwangerschaftsabbruch ab der 13. bis zur vollendeten 23. Schwangerschaftswoche. Zwischenanamnese, gynäkologischer und klinischer Status, Beratung; Laboranalysen und Ultraschalluntersuchung nach klinischem Ermessen. Ultraschalluntersuchung nur durch Ärzte und Ärztinnen mit einer Weiterbildung, die dem Fähigkeitsprogramm Schwangerschaftsultraschall (SGUM) vom 28. Mai 1998, revidiert am 15. März 2012, entspricht.[^166] |
 
-###### Art. 14[^166] Geburtsvorbereitung
+###### Art. 14[^167] Geburtsvorbereitung
 
 Die Versicherung übernimmt einen Beitrag von 150 Franken:
 
@@ -629,21 +629,21 @@ Die Versicherung übernimmt einen Beitrag von 150 Franken:
 
 ###### Art. 15 Stillberatung
 
-<sup>1</sup> Die Stillberatung (Art. 29 Abs. 2 Bst. c KVG[^167]) wird von der Versicherung übernommen, wenn sie durch Hebammen, Organisationen der Hebammen oder speziell in Stillberatung ausgebildete Pflegefachfrauen und Pflegefachmänner durchgeführt wird.[^168]
+<sup>1</sup> Die Stillberatung (Art. 29 Abs. 2 Bst. c KVG[^168]) wird von der Versicherung übernommen, wenn sie durch Hebammen, Organisationen der Hebammen oder speziell in Stillberatung ausgebildete Pflegefachfrauen und Pflegefachmänner durchgeführt wird.[^169]
 
 <sup>2</sup> Die Übernahme beschränkt sich auf drei Sitzungen.
 
-###### Art. 16[^169] Leistungen der Hebammen
+###### Art. 16[^170] Leistungen der Hebammen
 
 <sup>1</sup>
 
-Die Versicherung übernimmt die Kosten der folgenden Leistungen, die von nach Artikel 45 KVV zugelassenen Hebammen oder von nach Artikel 45*a* KVV zugelassenen Organisationen der Hebammen erbracht werden:[^170]
+Die Versicherung übernimmt die Kosten der folgenden Leistungen, die von nach Artikel 45 KVV zugelassenen Hebammen oder von nach Artikel 45*a* KVV zugelassenen Organisationen der Hebammen erbracht werden:[^171]
 
 - a.
   die Leistungen nach Artikel 13 Buchstabe a:
   - 1. In der normalen Schwangerschaft kann die Hebamme oder die Organisation der Hebammen sieben Kontrolluntersuchungen durchführen; sie weist die Versicherte darauf hin, dass ersten Trimenon eine ärztliche Untersuchung angezeigt ist.
   - 2. Bei einer Risikoschwangerschaft ohne manifeste Pathologie arbeitet die Hebamme oder die Organisation der Hebammen mit dem Arzt oder mit der Ärztin zusammen; bei einer Risikoschwangerschaft mit manifester Pathologie erbringt sie ihre Leistungen auf ärztliche Anordnung.
-- a<sup>bis</sup>.[^171]
+- a<sup>bis</sup>.[^172]
   Betreuung im Rahmen von Hausbesuchen zur Pflege und zur Überwachung des Gesundheitszustands der Versicherten nach einer Fehlgeburt oder einem medizinisch indizierten Schwangerschaftsabbruch ab der 13. bis zur vollendeten 23. Schwangerschaftswoche, wie folgt:
   - 1. Nach der Fehlgeburt oder dem Schwangerschaftsabbruch kann die Hebamme oder die Organisation höchstens 10 Hausbesuche durchführen.
   - 2. Für zusätzliche Hausbesuche ist eine ärztliche Anordnung erforderlich.
@@ -662,7 +662,7 @@ Die Versicherung übernimmt die Kosten der folgenden Leistungen, die von nach Ar
 
 ###### Art. 17 Erkrankungen des Kausystems
 
-Die Versicherung übernimmt die Kosten der zahnärztlichen Behandlungen, die durch eine der folgenden schweren, nicht vermeidbaren Erkrankungen des Kausystems bedingt sind (Art. 31 Abs. 1 Bst. a KVG[^172]). Voraussetzung ist, dass das Leiden Krankheitswert erreicht; die Behandlung ist nur so weit von der Versicherung zu übernehmen, wie es der Krankheitswert des Leidens notwendig macht:
+Die Versicherung übernimmt die Kosten der zahnärztlichen Behandlungen, die durch eine der folgenden schweren, nicht vermeidbaren Erkrankungen des Kausystems bedingt sind (Art. 31 Abs. 1 Bst. a KVG[^173]). Voraussetzung ist, dass das Leiden Krankheitswert erreicht; die Behandlung ist nur so weit von der Versicherung zu übernehmen, wie es der Krankheitswert des Leidens notwendig macht:
 
 - a.
   Erkrankungen der Zähne:
@@ -695,13 +695,13 @@ Die Versicherung übernimmt die Kosten der zahnärztlichen Behandlungen, die dur
   - 2. Schwere Störungen des Schluckens,
   - 3. Schwere Schädel-Gesichts-Asymmetrien.
 
-###### Art. 18 Allgemeinerkrankungen[^173]
+###### Art. 18 Allgemeinerkrankungen[^174]
 
 <sup>1</sup>
 
-Die Versicherung übernimmt die Kosten der zahnärztlichen Behandlungen, die durch eine der folgenden schweren Allgemeinerkrankungen oder ihre Folgen bedingt und zur Behandlung des Leidens notwendig sind (Art. 31 Abs. 1 Bst. b KVG[^174]):
+Die Versicherung übernimmt die Kosten der zahnärztlichen Behandlungen, die durch eine der folgenden schweren Allgemeinerkrankungen oder ihre Folgen bedingt und zur Behandlung des Leidens notwendig sind (Art. 31 Abs. 1 Bst. b KVG[^175]):
 
-- a.[^175]
+- a.[^176]
   Erkrankungen des Blutsystems:
   - 1. Neutropenie, Agranulozytose,
   - 2. Schwere aplastische Anämie,
@@ -724,28 +724,28 @@ Die Versicherung übernimmt die Kosten der zahnärztlichen Behandlungen, die dur
   - 6. AIDS,
   - 7. Schwere psychische Erkrankungen mit konsekutiver schwerer Beeinträchtigung der Kaufunktion;
 - d. Speicheldrüsenerkrankungen;
-- e.[^176] …
+- e.[^177] …
 
-<sup>2</sup> Die Versicherung übernimmt die Kosten der in Absatz 1 aufgeführten Leistungen nur auf vorgängige besondere Gutsprache des Versicherers, der die Empfehlung des Vertrauensarztes oder der Vertrauensärztin berücksichtigt.[^177]
+<sup>2</sup> Die Versicherung übernimmt die Kosten der in Absatz 1 aufgeführten Leistungen nur auf vorgängige besondere Gutsprache des Versicherers, der die Empfehlung des Vertrauensarztes oder der Vertrauensärztin berücksichtigt.[^178]
 
-###### Art. 19[^178] Zahnärztliche Behandlungen[^179]
+###### Art. 19[^179] Zahnärztliche Behandlungen[^180]
 
-Die Versicherung übernimmt die Kosten der zahnärztlichen Behandlungen, die zur Unterstützung und Sicherstellung der ärztlichen Behandlungen notwendig sind (Art. 31 Abs. 1 Bst. c KVG[^180]):
+Die Versicherung übernimmt die Kosten der zahnärztlichen Behandlungen, die zur Unterstützung und Sicherstellung der ärztlichen Behandlungen notwendig sind (Art. 31 Abs. 1 Bst. c KVG[^181]):
 
 - a. bei Herzklappenersatz, Gefässprothesenimplantation, kraniellen Shuntoperationen;
 - b. bei Eingriffen mit nachfolgender langdauernder Immunsuppression;
 - c. bei Strahlentherapie oder Chemotherapie maligner Leiden;
 - d. bei Endokarditis;
-- e.[^181] bei Schlafapnoe-Syndrom.
+- e.[^182] bei Schlafapnoe-Syndrom.
 
-###### Art. 19a[^182] Geburtsgebrechen
+###### Art. 19a[^183] Geburtsgebrechen
 
 <sup>1</sup>
 
-Die Versicherung übernimmt die Kosten der zahnärztlichen Behandlungen, die durch ein Geburtsgebrechen nach Absatz 2 bedingt sind, wenn:[^183]
+Die Versicherung übernimmt die Kosten der zahnärztlichen Behandlungen, die durch ein Geburtsgebrechen nach Absatz 2 bedingt sind, wenn:[^184]
 
 - a. die Behandlungen nach dem 20. Lebensjahr notwendig sind;
-- b. die Behandlungen vor dem 20. Lebensjahr bei einer nach dem KVG[^184], nicht aber bei der eidgenössischen Invalidenversicherung (IV) versicherten Person notwendig sind.
+- b. die Behandlungen vor dem 20. Lebensjahr bei einer nach dem KVG[^185], nicht aber bei der eidgenössischen Invalidenversicherung (IV) versicherten Person notwendig sind.
 
 <sup>2</sup>
 
@@ -766,8 +766,8 @@ Geburtsgebrechen im Sinne von Absatz 1 sind:
 - 13. Cheilo-gnatho-palatoschisis (Lippen-, Kiefer‑, Gaumenspalte);
 - 14. Mediane, schräge und quere Gesichtsspalten;
 - 15. Angeborene Nasen- und Lippenfistel;
-- 16.[^185] *Proboscis lateralis*;
-- 17.[^186] Angeborene Dysplasien der Zähne, sofern mindestens zwölf Zähne der zweiten Dentition nach Durchbruch hochgradig befallen sind und sofern bei diesen eine definitive Versorgung mittels zirkulärer Umfassungen voraussehbar ist;
+- 16.[^186] *Proboscis lateralis*;
+- 17.[^187] Angeborene Dysplasien der Zähne, sofern mindestens zwölf Zähne der zweiten Dentition nach Durchbruch hochgradig befallen sind und sofern bei diesen eine definitive Versorgung mittels zirkulärer Umfassungen voraussehbar ist;
 - 18. *Anodontia totalis congenita* oder *Anodontia partialis congenita* bei Nichtanlage von mindestens zwei nebeneinander liegenden bleibenden Zähnen oder vier bleibenden Zähnen pro Kiefer, exklusive Weisheitszähne;
 - 19. *Hyperodontia congenita*, sofern der oder die überzähligen Zähne eine intramaxilläre oder intramandibuläre Deviation verursachen, welche eine apparative Behandlung verlangt;
 - 20.
@@ -785,8 +785,8 @@ Geburtsgebrechen im Sinne von Absatz 1 sind:
 - 25. Glossoschisis;
 - 26. Makro- und *Microglossia congenita*, sofern Operation der Zunge notwendig ist;
 - 27. Angeborene Zungenzysten und -tumoren;
-- 28.[^187] Angeborene Speicheldrüsen- und Speichelgangaffektionen (Fisteln, Stenosen, Zysten, Tumoren, Ektasien und Hypo- oder Aplasien sämtlicher grossen Speicheldrüsen);
-- 28a.[^188] Kongenitale Retention oder Ankylose von Zähnen, sofern mehrere Molaren oder mindestens zwei nebeneinander liegende Zähne im Bereich der Prämolaren und Molaren (exklusive Weisheitszähne) der zweiten Dentition betroffen sind; fehlende Anlagen (exklusive Weisheitszähne) sind retinierten und ankylosierten Zähnen gleichgestellt.
+- 28.[^188] Angeborene Speicheldrüsen- und Speichelgangaffektionen (Fisteln, Stenosen, Zysten, Tumoren, Ektasien und Hypo- oder Aplasien sämtlicher grossen Speicheldrüsen);
+- 28a.[^189] Kongenitale Retention oder Ankylose von Zähnen, sofern mehrere Molaren oder mindestens zwei nebeneinander liegende Zähne im Bereich der Prämolaren und Molaren (exklusive Weisheitszähne) der zweiten Dentition betroffen sind; fehlende Anlagen (exklusive Weisheitszähne) sind retinierten und ankylosierten Zähnen gleichgestellt.
 - 29. Angeborene Halszysten, ‑fisteln, ‑spalten und ‑tumoren (Reichert’scher Knorpel);
 - 30. *Haemangioma cavernosum aut tuberosum*;
 - 31. *Lymphangioma congenitum*, sofern Operation notwendig ist;
@@ -813,7 +813,7 @@ Geburtsgebrechen im Sinne von Absatz 1 sind:
 - 52. Kongenitale Dystrophien des Bindegewebes (wie Marfan-Syndrom, Ehlers-Danlos-Syndrom, *Cutis laxa congenita*, *Pseudoxanthoma elasticum*);
 - 53. Teratome und andere Keimzellentumoren (wie Dysgerminom, embryonales Karzinom, gemischter Keimzellentumor, Dottersacktumor, Choriokarzinom, Gonadoblastom).
 
-###### Art. 19b[^189] Narkose bei zahnärztlichen Behandlungen
+###### Art. 19b[^190] Narkose bei zahnärztlichen Behandlungen
 
 Die Versicherung übernimmt die Kosten der Allgemeinnarkose zur Durchführung von:
 
@@ -822,26 +822,26 @@ Die Versicherung übernimmt die Kosten der Allgemeinnarkose zur Durchführung vo
 
 ## 6. Kapitel: Mittel und Gegenstände, die der Untersuchung oder Behandlung <br>dienen
 
-###### Art. 20[^190] Grundsatz
+###### Art. 20[^191] Grundsatz
 
 <sup>1</sup>
 
 Die Versicherung leistet eine Vergütung an Mittel und Gegenstände, die der Behandlung oder der Untersuchung im Sinne einer Überwachung der Behandlung einer Krankheit und ihrer Folgen dienen und die:
 
 - a. auf Anordnung eines Arztes oder einer Ärztin oder, sofern es sich um Mittel und Gegenstände nach Artikel 4 Buchstabe c handelt, auf Anordnung eines Chiropraktors oder einer Chiropraktorin von einer Abgabestelle nach Artikel 55 KVV abgegeben und von der versicherten Person selbst oder mit Hilfe einer nichtberuflich an der Untersuchung oder der Behandlung mitwirkenden Person angewendet werden; oder
-- b. auf Anordnung eines Arztes oder einer Ärztin im Rahmen der Pflegeleistungen nach Artikel 25*a* KVG[^191] angewendet werden.
+- b. auf Anordnung eines Arztes oder einer Ärztin im Rahmen der Pflegeleistungen nach Artikel 25*a* KVG[^192] angewendet werden.
 
 <sup>2</sup> Die Vergütung von Mitteln und Gegenständen, die durch Leistungserbringer nach Artikel 35 Absatz 2 KVG im Rahmen ihrer Tätigkeit nicht nach Absatz 1 Buchstabe b angewendet werden, wird mit der entsprechenden Untersuchung oder Behandlung in den Tarifverträgen geregelt.
 
-###### Art. 20a[^192] Liste der Mittel und Gegenstände
+###### Art. 20a[^193] Liste der Mittel und Gegenstände
 
-<sup>1</sup> Die Mittel und Gegenstände, die nach Artikel 20 Absatz 1 vergütet werden, sind in der Liste nach Anhang 2 nach Produktgruppen aufgeführt.[^193]
+<sup>1</sup> Die Mittel und Gegenstände, die nach Artikel 20 Absatz 1 vergütet werden, sind in der Liste nach Anhang 2 nach Produktgruppen aufgeführt.[^194]
 
-<sup>2</sup> …[^194]
+<sup>2</sup> …[^195]
 
-<sup>3</sup> Die Liste der Mittel und Gegenstände wird in der AS und in der SR nicht veröffentlicht. Die Änderungen und konsolidierte Fassungen der Liste werden auf der Website des BAG publiziert[^195].[^196]
+<sup>3</sup> Die Liste der Mittel und Gegenstände wird in der AS und in der SR nicht veröffentlicht. Die Änderungen und konsolidierte Fassungen der Liste werden auf der Website des BAG publiziert[^196].[^197]
 
-###### Art. 21[^197] Anmeldung
+###### Art. 21[^198] Anmeldung
 
 Vorschläge für die Aufnahme von neuen Mitteln und Gegenständen in die Liste sowie für den Umfang der Vergütung sind beim BAG einzureichen. Das BAG prüft den Vorschlag und unterbreitet ihn der Eidgenössischen Kommission für Analysen, Mittel und Gegenstände.
 
@@ -853,7 +853,7 @@ Die Aufnahme in die Liste kann mit einer Limitierung verbunden werden. Die Limit
 
 Von den in der Liste aufgeführten Arten von Mitteln und Gegenständen dürfen sämtliche Produkte abgegeben werden, welche nach der Gesetzgebung des Bundes oder der Kantone in Verkehr gebracht werden dürfen. Massgebend ist die Gesetzgebung des Kantons, in welchem sich die Abgabestelle befindet.
 
-###### Art. 24[^198] Höhe der Vergütung
+###### Art. 24[^199] Höhe der Vergütung
 
 <sup>1</sup> Die Höchstvergütungsbeträge sind nach Produktbezeichnung in Anhang 2 festgelegt.
 
@@ -870,7 +870,7 @@ Falls für Produkte, die sowohl nach Artikel 20 Absatz 1 Buchstabe a als auch na
 
 <sup>5</sup> Die Versicherung übernimmt die Kosten im Rahmen des anwendbaren Höchstvergütungsbetrags nach Absatz 1 oder 2 nur für Mittel und Gegenstände in gebrauchsfertigem Zustand. Bei Mitteln und Gegenständen, die durch Kauf erworben werden, übernimmt die Versicherung die Kosten für die notwendige Anpassung und den Unterhalt, sofern dies in der Liste vorgesehen ist. Bei Miete sind Unterhalts- und Anpassungskosten im Mietpreis inbegriffen.
 
-<sup>6</sup> Die Versicherer können für Mittel und Gegenstände, die in der Liste aufgeführt sind, mit den Pflegefachfrauen und Pflegefachmännern, den Organisationen der Krankenpflege und Hilfe zu Hause oder den Pflegeheimen Tarife nach Artikel 46 KVG[^199] vereinbaren. In diesem Fall richtet sich die Vergütung für die Leistungserbringer, die dem Tarifvertrag beigetreten sind, nach dem Tarifvertrag.
+<sup>6</sup> Die Versicherer können für Mittel und Gegenstände, die in der Liste aufgeführt sind, mit den Pflegefachfrauen und Pflegefachmännern, den Organisationen der Krankenpflege und Hilfe zu Hause oder den Pflegeheimen Tarife nach Artikel 46 KVG[^200] vereinbaren. In diesem Fall richtet sich die Vergütung für die Leistungserbringer, die dem Tarifvertrag beigetreten sind, nach dem Tarifvertrag.
 
 ## 7. Kapitel: Beitrag an die Kosten von Badekuren sowie an Transport- und <br>Rettungskosten
 
@@ -894,19 +894,19 @@ Die Versicherung übernimmt für Rettungen in der Schweiz 50 Prozent der Rettung
 
 ###### Art. 28
 
-<sup>1</sup> Die in Artikel 52 Absatz 1 Buchstabe a Ziffer 1 KVG[^200] vorgesehene Liste gehört unter dem Titel Analysenliste (abgekürzt «AL») als Anhang 3 zu dieser Verordnung.[^201]
+<sup>1</sup> Die in Artikel 52 Absatz 1 Buchstabe a Ziffer 1 KVG[^201] vorgesehene Liste gehört unter dem Titel Analysenliste (abgekürzt «AL») als Anhang 3 zu dieser Verordnung.[^202]
 
-<sup>2</sup> Die Analysenliste wird in der AS und in der SR nicht veröffentlicht. Die Änderungen und konsolidierte Fassungen der Liste werden auf der Website des BAG publiziert[^202].[^203]
+<sup>2</sup> Die Analysenliste wird in der AS und in der SR nicht veröffentlicht. Die Änderungen und konsolidierte Fassungen der Liste werden auf der Website des BAG publiziert[^203].[^204]
 
-<sup>3</sup> Für die Vergütung der Analysen, die nach Anhang 3 im ärztlichen Praxislaboratorium durchgeführt werden dürfen, können Tarife nach den Artikeln 46 und 48 KVG festgesetzt werden.[^204]
+<sup>3</sup> Für die Vergütung der Analysen, die nach Anhang 3 im ärztlichen Praxislaboratorium durchgeführt werden dürfen, können Tarife nach den Artikeln 46 und 48 KVG festgesetzt werden.[^205]
 
 ### 2. Abschnitt: Arzneimittelliste mit Tarif
 
-###### Art. 29[^205]
+###### Art. 29[^206]
 
-<sup>1</sup> Die Liste nach Artikel 52 Absatz 1 Buchstabe a Ziffer 2 KVG[^206] gehört unter dem Titel Arzneimittelliste mit Tarif (abgekürzt «ALT») als Anhang 4 zu dieser Verordnung.
+<sup>1</sup> Die Liste nach Artikel 52 Absatz 1 Buchstabe a Ziffer 2 KVG[^207] gehört unter dem Titel Arzneimittelliste mit Tarif (abgekürzt «ALT») als Anhang 4 zu dieser Verordnung.
 
-<sup>2</sup> Die Arzneimittelliste mit Tarif wird in der AS und in der SR nicht veröffentlicht. Die Änderungen und konsolidierte Fassungen der Liste werden auf der Website des BAG publiziert[^207].[^208]
+<sup>2</sup> Die Arzneimittelliste mit Tarif wird in der AS und in der SR nicht veröffentlicht. Die Änderungen und konsolidierte Fassungen der Liste werden auf der Website des BAG publiziert[^208].[^209]
 
 ### 3. Abschnitt: Spezialitätenliste
 
@@ -914,76 +914,76 @@ Die Versicherung übernimmt für Rettungen in der Schweiz 50 Prozent der Rettung
 
 <sup>1</sup>
 
-Ein Arzneimittel wird in die Spezialitätenliste aufgenommen, wenn:[^209]
+Ein Arzneimittel wird in die Spezialitätenliste aufgenommen, wenn:[^210]
 
-- a.[^210] seine Wirksamkeit, Zweckmässigkeit und Wirtschaftlichkeit nachgewiesen sind;
-- b.[^211] die Zulassung des Schweizerischen Heilmittelinstituts (Swissmedic) vorliegt.
+- a.[^211] seine Wirksamkeit, Zweckmässigkeit und Wirtschaftlichkeit nachgewiesen sind;
+- b.[^212] die Zulassung des Schweizerischen Heilmittelinstituts (Swissmedic) vorliegt.
 
-<sup>2</sup> …[^212]
+<sup>2</sup> …[^213]
 
-###### Art. 30a[^213] Aufnahmegesuch
+###### Art. 30a[^214] Aufnahmegesuch
 
 <sup>1</sup>
 
 Ein Gesuch um Aufnahme in die Spezialitätenliste hat insbesondere zu enthalten:
 
-- a.[^214] für Gesuche nach Artikel 31 Absatz 1 Buchstaben a und c, mit Ausnahme von Gesuchen nach Artikel 69*a* Absatz 2 KVV: die Voranzeige der Swissmedic mit deren Mitteilung über die beabsichtigte Zulassung und der Angabe der zuzulassenden Indikationen und Dosierungen, sowie, falls diese vorliegen, die Zulassungsverfügung und die Zulassungsbescheinigung der Swissmedic sowie die definitive Fachinformation;
-- a<sup>bis</sup>.[^215] für Gesuche nach Artikel 31 Absatz 2: die Zulassungsverfügung von Swissmedic, die definitive Fachinformation sowie rechtzeitig vor Anpassung der Spezialitätenliste nachgereicht die Zulassungsbescheinigung von Swissmedic;
+- a.[^215] für Gesuche nach Artikel 31 Absatz 1 Buchstaben a und c, mit Ausnahme von Gesuchen nach Artikel 69*a* Absatz 2 KVV: die Voranzeige der Swissmedic mit deren Mitteilung über die beabsichtigte Zulassung und der Angabe der zuzulassenden Indikationen und Dosierungen, sowie, falls diese vorliegen, die Zulassungsverfügung und die Zulassungsbescheinigung der Swissmedic sowie die definitive Fachinformation;
+- a<sup>bis</sup>.[^216] für Gesuche nach Artikel 31 Absatz 2: die Zulassungsverfügung von Swissmedic, die definitive Fachinformation sowie rechtzeitig vor Anpassung der Spezialitätenliste nachgereicht die Zulassungsbescheinigung von Swissmedic;
 - b. die der Swissmedic eingereichte Fachinformation;
-- b<sup>bis</sup>.[^216] bei Originalpräparaten mit Patentschutz: die Nummern der Patente und der ergänzenden Schutzzertifikate sowie deren Ablaufdaten;
-- c.[^217] falls das Arzneimittel im Ausland bereits zugelassen ist: die genehmigten Indikationen im Ausland;
+- b<sup>bis</sup>.[^217] bei Originalpräparaten mit Patentschutz: die Nummern der Patente und der ergänzenden Schutzzertifikate sowie deren Ablaufdaten;
+- c.[^218] falls das Arzneimittel im Ausland bereits zugelassen ist: die genehmigten Indikationen im Ausland;
 - d. die der Swissmedic eingereichte Zusammenfassung der klinischen Dokumentation;
 - e. die wichtigsten klinischen Studien;
-- f.[^218] die Fabrikabgabepreise in allen Vergleichsländern nach Artikel 34*a*<sup>bis</sup> Absatz 1;
-- g.[^219] …
+- f.[^219] die Fabrikabgabepreise in allen Vergleichsländern nach Artikel 34*a*<sup>bis</sup> Absatz 1;
+- g.[^220] …
 
 <sup>2</sup> Zusammen mit der Zulassungsverfügung und der Zulassungsbescheinigung sind die definitive Fachinformation mit Angabe allfälliger Änderungen und der definitive Zielpreis für die Europäische Gemeinschaft nachzureichen.
 
-###### Art. 31[^220] Aufnahmeverfahren
+###### Art. 31[^221] Aufnahmeverfahren
 
 <sup>1</sup>
 
 Das BAG entscheidet nach Konsultation der Eidgenössischen Arzneimittelkommission (EAK) über:
 
-- a.[^221] Gesuche um Aufnahme von Originalpräparaten in die Spezialitätenliste;
-- b.[^222] Gesuche um Preiserhöhungen nach Artikel 67 Absatz 5 KVV;
+- a.[^222] Gesuche um Aufnahme von Originalpräparaten in die Spezialitätenliste;
+- b.[^223] Gesuche um Preiserhöhungen nach Artikel 67 Absatz 5 KVV;
 - c. Gesuche und die Folgen von Meldungen nach Artikel 65*f* KVV.
 
 <sup>2</sup>
 
 Es entscheidet ohne Konsultation der EAK über:
 
-- a.[^223] Gesuche um Aufnahme neuer galenischer Formen von bereits in der Spezialitätenliste aufgeführten Arzneimitteln, innerhalb der bestehenden Indikationen;
-- a<sup>bis</sup>.[^224] Gesuche um Aufnahme neuer Packungsgrössen oder Dosisstärken von bereits in der Spezialitätenliste aufgeführten Arzneimitteln, innerhalb der bestehenden Indikationen;
-- b.[^225] Gesuche um Aufnahme von Arzneimitteln, die nach Artikel 12 des Heilmittelgesetzes vom 15. Dezember 2000[^226] (HMG) bei der Swissmedic zweitangemeldet wurden und deren Originalpräparat bereits in der Spezialitätenliste aufgeführt ist;
+- a.[^224] Gesuche um Aufnahme neuer galenischer Formen von bereits in der Spezialitätenliste aufgeführten Arzneimitteln, innerhalb der bestehenden Indikationen;
+- a<sup>bis</sup>.[^225] Gesuche um Aufnahme neuer Packungsgrössen oder Dosisstärken von bereits in der Spezialitätenliste aufgeführten Arzneimitteln, innerhalb der bestehenden Indikationen;
+- b.[^226] Gesuche um Aufnahme von Arzneimitteln, die nach Artikel 12 des Heilmittelgesetzes vom 15. Dezember 2000[^227] (HMG) bei der Swissmedic zweitangemeldet wurden und deren Originalpräparat bereits in der Spezialitätenliste aufgeführt ist;
 - c. Gesuche um Aufnahme von Co-Marketing-Arzneimitteln, deren Basispräparat bereits in der Spezialitätenliste aufgeführt ist.
 
 <sup>3</sup> Es kann Aufnahmegesuche nach Absatz 2 der EAK zur Konsultation unterbreiten, wenn die Stellungnahme der EAK von besonderem Interesse ist.
 
 <sup>4</sup> Die EAK gibt dem BAG eine Empfehlung zu den Gesuchen ab, zu denen sie konsultiert wird.
 
-###### Art. 31a[^227] Beschleunigtes Aufnahmeverfahren
+###### Art. 31a[^228] Beschleunigtes Aufnahmeverfahren
 
-<sup>1</sup> Hat die Swissmedic die Durchführung eines beschleunigten Zulassungsverfahrens gemäss Artikel 7 der Arzneimittelverordnung vom 21. September 2018[^228] bewilligt, so führt das BAG ein beschleunigtes Aufnahmeverfahren durch.
+<sup>1</sup> Hat die Swissmedic die Durchführung eines beschleunigten Zulassungsverfahrens gemäss Artikel 7 der Arzneimittelverordnung vom 21. September 2018[^229] bewilligt, so führt das BAG ein beschleunigtes Aufnahmeverfahren durch.
 
 <sup>2</sup> Im beschleunigten Aufnahmeverfahren kann die Zulassungsinhaberin ein Gesuch bis 30 Tage vor der Sitzung der EAK, an der es behandelt werden soll, einreichen.
 
-###### Art. 31b[^229] Dauer des Verfahrens zur Aufnahme in die Spezialitätenliste
+###### Art. 31b[^230] Dauer des Verfahrens zur Aufnahme in die Spezialitätenliste
 
 Sind die Voraussetzungen für das Eintreten auf das Gesuch gemäss Artikel 69 Absatz 4 KVV vor der definitiven Zulassung durch die Swissmedic erfüllt, so entscheidet das BAG in der Regel innert 60 Tagen ab der definitiven Zulassung.
 
-###### Art. 31c[^230] Meldung über die Gesuchseinreichung bei der Swissmedic
+###### Art. 31c[^231] Meldung über die Gesuchseinreichung bei der Swissmedic
 
 Die Zulassungsinhaberin muss das BAG spätestens 30 Tage nach Einreichung eines Gesuchs bei der Swissmedic um Zulassung eines Originalpräparats oder einer Indikation, das oder die später zur Aufnahme in die Spezialitätenliste angemeldet werden soll, informieren.
 
-###### Art. 31d[^231] Vorabklärung und vorzeitige Gesuchseinreichung
+###### Art. 31d[^232] Vorabklärung und vorzeitige Gesuchseinreichung
 
 <sup>1</sup>
 
 Ein Antrag auf eine Vorabklärung kann insbesondere im Hinblick auf folgende Gesuche gestellt werden:
 
 - a. Gesuche um Aufnahme eines Arzneimittels im beschleunigten Aufnahmeverfahren;
-- b. Gesuche für wichtige Arzneimittel für seltene Krankheiten (Art. 4 Abs. 1 Bst. a<sup>decies</sup> HMG[^232]);
+- b. Gesuche für wichtige Arzneimittel für seltene Krankheiten (Art. 4 Abs. 1 Bst. a<sup>decies</sup> HMG[^233]);
 - c. Gesuche für ein Arzneimittel für neuartige Therapien;
 - d. Gesuche für ein Originalpräparat, das bereits für mindestens zwei Indikationen vergütet wird;
 - e. Gesuche, das Kombinationen verschiedener Arzneimittel betrifft;
@@ -1006,23 +1006,23 @@ Das BAG heisst den Antrag auf Vorabklärung nur gut, wenn:
 
 <sup>6</sup> Das nach der Vorabklärung vorzeitig eingereichte Gesuch muss alle Unterlagen enthalten, die für eine Überprüfung der Aufnahmebedingungen notwendig sind.
 
-###### Art. 32[^233] Wirksamkeit
+###### Art. 32[^234] Wirksamkeit
 
 Das BAG stützt sich für die Beurteilung der Wirksamkeit auf die Unterlagen, die für die Registrierung durch die Swissmedic massgebend waren. Es kann weitere Unterlagen verlangen.
 
-###### Art. 33[^234] Zweckmässigkeit
+###### Art. 33[^235] Zweckmässigkeit
 
 <sup>1</sup> Die Zweckmässigkeit eines Arzneimittels in Bezug auf seine Wirkung und Zusammensetzung wird nach klinisch-pharmakologischen und galenischen Erwägungen, nach unerwünschten Wirkungen sowie nach der Gefahr missbräuchlicher Verwendung beurteilt.
 
-<sup>2</sup> Das BAG stützt sich für die Beurteilung der Zweckmässigkeit auf die Unterlagen, die für die Zulassung durch die Swissmedic massgebend waren. Es kann weitere Unterlagen verlangen.[^235]
+<sup>2</sup> Das BAG stützt sich für die Beurteilung der Zweckmässigkeit auf die Unterlagen, die für die Zulassung durch die Swissmedic massgebend waren. Es kann weitere Unterlagen verlangen.[^236]
 
-###### Art. 34[^236]
+###### Art. 34[^237]
 
-###### Art. 34a[^237] Aufnahme neuer Packungsgrössen oder Dosisstärken
+###### Art. 34a[^238] Aufnahme neuer Packungsgrössen oder Dosisstärken
 
 Bei einem Gesuch nach Artikel 31 Absatz 2 Buchstabe a<sup>bis</sup> erfolgt die Beurteilung der Wirtschaftlichkeit ausschliesslich durch einen therapeutischen Quervergleich mit den bereits in der Spezialitätenliste aufgeführten Packungsgrössen oder Dosisstärken dieses Arzneimittels.
 
-###### Art. 34a<sup>bis</sup>[^238] Auslandpreisvergleich: Referenzländer und Gegenstand <br>des Vergleichs
+###### Art. 34a<sup>bis</sup>[^239] Auslandpreisvergleich: Referenzländer und Gegenstand <br>des Vergleichs
 
 <sup>1</sup> Die Wirtschaftlichkeit wird aufgrund eines Vergleichs mit den Preisen in Belgien, Dänemark, Deutschland, Finnland, Frankreich, Grossbritannien, den Niederlanden, Österreich und Schweden beurteilt. Der Vergleich kann mit weiteren Ländern mit wirtschaftlich vergleichbaren Strukturen im Pharmabereich vorgenommen werden, sofern der Fabrikabgabepreis, der Apothekeneinstandspreis oder der Publikumspreis öffentlich zugänglich sind.
 
@@ -1030,7 +1030,7 @@ Bei einem Gesuch nach Artikel 31 Absatz 2 Buchstabe a<sup>bis</sup> erfolgt die 
 
 <sup>3</sup> Unterschiedliche Indikationen in der Schweiz und in den Referenzländern werden nicht berücksichtigt.
 
-###### Art. 34b[^239] Auslandpreisvergleich: Abzüge und Herstellerrabatt
+###### Art. 34b[^240] Auslandpreisvergleich: Abzüge und Herstellerrabatt
 
 <sup>1</sup>
 
@@ -1049,7 +1049,7 @@ Vom Apothekeneinstandspreis oder vom Publikumspreis werden beim Auslandpreisverg
 
 Kann die Zulassungsinhaberin nachweisen, dass in Dänemark oder Grossbritannien der effektive Abzug vom Abzug nach Absatz 1 abweicht, so wird der effektive Abzug vorgenommen. Der Abzug vom Apothekeneinstandspreis oder vom Publikumspreis darf jedoch nicht tiefer sein als:
 
-- a.[^240] Dänemark: bei patentgeschützten Originalpräparaten 3 Prozent des Apothekeneinstandspreises;
+- a.[^241] Dänemark: bei patentgeschützten Originalpräparaten 3 Prozent des Apothekeneinstandspreises;
 - b. Grossbritannien: 2 Prozent des Publikumspreises.
 
 <sup>3</sup>
@@ -1057,17 +1057,17 @@ Kann die Zulassungsinhaberin nachweisen, dass in Dänemark oder Grossbritannien 
 Vom Fabrikabgabepreis in Deutschland werden beim Auslandpreisvergleich die folgenden Herstellerrabatte gemäss Artikel 65*b*<sup>quater</sup> Absatz 2 KVV abgezogen:
 
 - a. bei Originalpräparaten, die in Deutschland patentgeschützt sind: 7 Prozent abzüglich der Umsatzsteuer;
-- b. bei Generika und Originalpräparaten, die in Deutschland nicht mehr patentgeschützt sind: 16 Prozent abzüglich der Umsatzsteuer.[^241]
+- b. bei Generika und Originalpräparaten, die in Deutschland nicht mehr patentgeschützt sind: 16 Prozent abzüglich der Umsatzsteuer.[^242]
 
-<sup>4</sup> Kann die Zulassungsinhaberin oder das BAG belegen, dass der effektive Herstellerrabatt vom Herstellerrabatt nach Absatz 3 abweicht, so wird der effektive Herstellerrabatt abgezogen.[^242]
+<sup>4</sup> Kann die Zulassungsinhaberin oder das BAG belegen, dass der effektive Herstellerrabatt vom Herstellerrabatt nach Absatz 3 abweicht, so wird der effektive Herstellerrabatt abgezogen.[^243]
 
-###### Art. 34c[^243] Auslandpreisvergleich: Berechnung und Meldung des Fabrikabgabepreises der Referenzländer
+###### Art. 34c[^244] Auslandpreisvergleich: Berechnung und Meldung des Fabrikabgabepreises der Referenzländer
 
-<sup>1</sup> Die Zulassungsinhaberin muss dem BAG den Fabrikabgabepreis der Referenzländer mitteilen. Sie muss der Mitteilung eine Bestätigung des Preises durch die Zulassungsinhaberin des Referenzlandes, durch eine Behörde oder durch einen Verband beilegen. Das BAG legt in Weisungen die massgeblichen Informationsquellen fest, falls der Fabrikabgabepreis, der Apothekeneinstandspreis oder der Publikumspreis nicht eindeutig bestimmbar ist oder die Zulassungsinhaberin die Bekanntgabe der Preise an das BAG verweigert.[^244]
+<sup>1</sup> Die Zulassungsinhaberin muss dem BAG den Fabrikabgabepreis der Referenzländer mitteilen. Sie muss der Mitteilung eine Bestätigung des Preises durch die Zulassungsinhaberin des Referenzlandes, durch eine Behörde oder durch einen Verband beilegen. Das BAG legt in Weisungen die massgeblichen Informationsquellen fest, falls der Fabrikabgabepreis, der Apothekeneinstandspreis oder der Publikumspreis nicht eindeutig bestimmbar ist oder die Zulassungsinhaberin die Bekanntgabe der Preise an das BAG verweigert.[^245]
 
 <sup>2</sup> Der Fabrikabgabepreis in den Referenzländern wird gestützt auf einen vom BAG ermittelten durchschnittlichen Wechselkurs über zwölf Monate in Schweizerfranken umgerechnet.
 
-###### Art. 34d[^245] Überprüfung der Aufnahmebedingungen alle drei Jahre: Einteilung der Arzneimittel[^246]
+###### Art. 34d[^246] Überprüfung der Aufnahmebedingungen alle drei Jahre: Einteilung der Arzneimittel[^247]
 
 <sup>1</sup> Das BAG führt die Überprüfung der Fabrikabgabepreise der Arzneimittel nach Artikel 65*d* Absatz 1 KVV einmal pro Kalenderjahr durch. Es überprüft dabei Arzneimittel, die sich in der gleichen therapeutischen Gruppe (IT-Gruppe) der Spezialitätenliste befinden, gleichzeitig.
 
@@ -1081,7 +1081,7 @@ Die IT-Gruppen werden in folgende Einheiten nach Artikel 65*d* Absatz 1 KVV eing
   - 2. Stoffwechsel (07),
   - 3. Antidota (15),
   - 4. Kationenaustauscher (16),
-  - 5.[^247] …
+  - 5.[^248] …
   - 6. Gastroenterologika Komplementärmedizin (54),
   - 7. Stoffwechsel Komplementärmedizin (57);
 - b.
@@ -1104,23 +1104,23 @@ Die IT-Gruppen werden in folgende Einheiten nach Artikel 65*d* Absatz 1 KVV eing
   - 4. Gynaecologika (09),
   - 5. Ophthalmologika (11),
   - 6. Oto-Rhinolaryngologika (12),
-  - 6*a*.[^248] Weitere Arzneimittel Komplementärmedizin (20),
+  - 6*a*.[^249] Weitere Arzneimittel Komplementärmedizin (20),
   - 7. Herz und Kreislauf Komplementärmedizin (52),
   - 8. Lunge und Atmung Komplementärmedizin (53),
   - 9. Infektionskrankheiten Komplementärmedizin (58),
   - 10. Gynaecologika Komplementärmedizin (59),
   - 11. Ophthalmologika Komplementärmedizin (61),
-  - 12. Oto-Rhinolaryngologika Komplementärmedizin (62).[^249]
+  - 12. Oto-Rhinolaryngologika Komplementärmedizin (62).[^250]
 
 <sup>2</sup>
 
 Von der Überprüfung nach Absatz 1 ausgenommen sind Originalpräparate, die:
 
-- a.[^250] seit der letzten Überprüfung ihrer Wirtschaftlichkeit einer Preisüberprüfung aufgrund einer Indikationserweiterung oder einer Änderung oder Aufhebung einer Limitierung nach Artikel 65*f* Absatz 4 KVV unterzogen wurden; das BAG führt die nächste Überprüfung dieser Originalpräparate frühestens im zweiten Jahr nach der letzten Preisüberprüfung durch;
+- a.[^251] seit der letzten Überprüfung ihrer Wirtschaftlichkeit einer Preisüberprüfung aufgrund einer Indikationserweiterung oder einer Änderung oder Aufhebung einer Limitierung nach Artikel 65*f* Absatz 4 KVV unterzogen wurden; das BAG führt die nächste Überprüfung dieser Originalpräparate frühestens im zweiten Jahr nach der letzten Preisüberprüfung durch;
 - b. am 1. Januar des Überprüfungsjahres seit weniger als 13 Monaten in der Spezialitätenliste gelistet sind;
-- c. [^251] befristet in die Spezialitätenliste aufgenommen wurden oder für mindestens eine Indikation befristet vergütet werden.
+- c. [^252] befristet in die Spezialitätenliste aufgenommen wurden oder für mindestens eine Indikation befristet vergütet werden.
 
-###### Art. 34e[^252] Überprüfung der Aufnahmebedingungen alle drei Jahre: <br>Auslandpreisvergleich
+###### Art. 34e[^253] Überprüfung der Aufnahmebedingungen alle drei Jahre: <br>Auslandpreisvergleich
 
 <sup>1</sup> Die Zulassungsinhaberin muss dem BAG bis zum 15. Februar des Überprüfungsjahres die am 1. Januar des Überprüfungsjahres geltenden Fabrikabgabepreise aller Referenzländer sowie aktualisierte Daten mit Angabe der gegenüber der vorhergehenden Überprüfung veränderten Informationen zum Arzneimittel bekannt geben.
 
@@ -1133,51 +1133,51 @@ Auf Verlangen des BAG muss die Zulassungsinhaberin dem BAG folgende Unterlagen e
 
 <sup>3</sup> Für die Ermittlung der Preise nach Absatz 1 muss die Zulassungsinhaberin, die das Originalpräparat vertreibt, dem BAG die umsatzstärkste Packung sämtlicher Handelsformen desselben Wirkstoffs während der letzten zwölf Monate in der Schweiz bekannt geben. Das BAG kann die entsprechenden Umsatzzahlen einfordern.
 
-<sup>4</sup> …[^253]
+<sup>4</sup> …[^254]
 
-###### Art. 34f[^254] Überprüfung der Aufnahmebedingungen alle drei Jahre: therapeutischer Quervergleich
+###### Art. 34f[^255] Überprüfung der Aufnahmebedingungen alle drei Jahre: therapeutischer Quervergleich
 
-<sup>1</sup> Beim therapeutischen Quervergleich nach Artikel 65*b* Absatz 2 Buchstabe a KVV werden diejenigen Originalpräparate sowie Präparate mit bekanntem Wirkstoff, die nicht als Generika in der Spezialitätenliste aufgeführt sind, berücksichtigt, die zum Zeitpunkt der Überprüfung in der Spezialitätenliste aufgeführt sind und zur Behandlung derselben Krankheit eingesetzt werden.[^255]
+<sup>1</sup> Beim therapeutischen Quervergleich nach Artikel 65*b* Absatz 2 Buchstabe a KVV werden diejenigen Originalpräparate sowie Präparate mit bekanntem Wirkstoff, die nicht als Generika in der Spezialitätenliste aufgeführt sind, berücksichtigt, die zum Zeitpunkt der Überprüfung in der Spezialitätenliste aufgeführt sind und zur Behandlung derselben Krankheit eingesetzt werden.[^256]
 
 <sup>2</sup> Die Zulassungsinhaberin muss dem BAG bis zum 15. Februar des Überprüfungsjahres das Ergebnis des therapeutischen Quervergleichs mit den am 1. Januar des Überprüfungsjahres gültigen Fabrikabgabepreisen und alle für diesen Vergleich verwendeten Daten bekannt geben.
 
 <sup>3</sup> Das BAG berücksichtigt Änderungen der für den therapeutischen Quervergleich notwendigen Daten sowie der gültigen Fabrikabgabepreise der Vergleichspräparate bis zum 1. Juli des Überprüfungsjahres.
 
-###### Art. 34g[^256]
+###### Art. 34g[^257]
 
-###### Art. 34h[^257] Überprüfung der Aufnahmebedingungen alle drei Jahre: Umfang und Zeitpunkt der Senkung des Fabrikabgabepreises
+###### Art. 34h[^258] Überprüfung der Aufnahmebedingungen alle drei Jahre: Umfang und Zeitpunkt der Senkung des Fabrikabgabepreises
 
 <sup>1</sup> Ergibt sich aufgrund der Überprüfung der Aufnahmebedingungen alle drei Jahre eine Preissenkung, so wird der ermittelte Senkungssatz auf die Fabrikabgabepreise sämtlicher Handelsformen desselben Wirkstoffes angewendet.
 
-<sup>2</sup> Das BAG senkt den Fabrikabgabepreis eines Arzneimittels mit Wirkung per 1. Dezember des Überprüfungsjahres.[^258]
+<sup>2</sup> Das BAG senkt den Fabrikabgabepreis eines Arzneimittels mit Wirkung per 1. Dezember des Überprüfungsjahres.[^259]
 
-###### Art. 35[^259] Ausserordentliche Massnahme zur Eindämmung der Kostenentwicklung
+###### Art. 35[^260] Ausserordentliche Massnahme zur Eindämmung der Kostenentwicklung
 
 Preiserhöhungen nach Artikel 67 Absatz 5 KVV sind ausgeschlossen. Das BAG kann ausnahmsweise Preiserhöhungen gewähren, wenn die Versorgung der Schweizer Bevölkerung sichergestellt werden muss und therapeutische Alternativen fehlen.
 
-###### Art. 35a[^260]
+###### Art. 35a[^261]
 
-###### Art. 35b[^261]
+###### Art. 35b[^262]
 
-###### Art. 35c[^262]
+###### Art. 35c[^263]
 
-###### Art. 36 Wirtschaftlichkeitsbeurteilung während der ersten 15 Jahre[^263]
+###### Art. 36 Wirtschaftlichkeitsbeurteilung während der ersten 15 Jahre[^264]
 
-<sup>1</sup> Arzneimittel, für die ein Preiserhöhungsgesuch gestellt wird, werden vom BAG daraufhin überprüft, ob sie die Voraussetzungen nach Artikel 67 Absatz 5 KVV noch erfüllen.[^264]
+<sup>1</sup> Arzneimittel, für die ein Preiserhöhungsgesuch gestellt wird, werden vom BAG daraufhin überprüft, ob sie die Voraussetzungen nach Artikel 67 Absatz 5 KVV noch erfüllen.[^265]
 
 <sup>2</sup> Ergibt die Überprüfung, dass der ersuchte Preis zu hoch ist, lehnt das BAG das Gesuch ab.
 
-<sup>3</sup> Die EAK kann dem BAG beantragen, den Innovationszuschlag ganz oder teilweise zu streichen, wenn die Voraussetzungen dafür nicht mehr erfüllt sind.[^265]
+<sup>3</sup> Die EAK kann dem BAG beantragen, den Innovationszuschlag ganz oder teilweise zu streichen, wenn die Voraussetzungen dafür nicht mehr erfüllt sind.[^266]
 
-###### Art. 37[^266] Überprüfung der Aufnahmebedingungen nach Patentablauf
+###### Art. 37[^267] Überprüfung der Aufnahmebedingungen nach Patentablauf
 
 Für die Überprüfung eines Originalpräparates nach Artikel 65*e* KVV muss die Zulassungsinhaberin dem BAG spätestens sechs Monate vor Ablauf des Patentschutzes unaufgefordert die Preise in allen Referenzländern und die Umsatzzahlen der letzten drei Jahre vor Patentablauf nach Artikel 65*c* Absätze 2–4 KVV angeben.
 
-###### Art. 37a[^267] Indikationserweiterung und Limitierungsänderung: einzureichende Unterlagen
+###### Art. 37a[^268] Indikationserweiterung und Limitierungsänderung: einzureichende Unterlagen
 
 Beantragt die Zulassungsinhaberin eine Änderung der Limitierung oder meldet sie eine Indikationsänderung eines Originalpräparates nach Artikel 65*f* KVV, so muss sie für die Überprüfung dem BAG die Unterlagen nach Artikel 30*a* einreichen.
 
-###### Art. 37b[^268] Indikationseinschränkung
+###### Art. 37b[^269] Indikationseinschränkung
 
 <sup>1</sup>
 
@@ -1188,17 +1188,17 @@ Für die Überprüfung eines Originalpräparates aufgrund einer Einschränkung d
 - c. die definitive Fachinformation;
 - d. die Unterlagen mit Informationen und klinischen Daten, aufgrund deren die Swissmedic eine Änderung der Zulassung verfügt hat.
 
-<sup>2</sup> Das BAG kann die EAK über die Einschränkungen einer Indikation informieren und von der Zulassungsinhaberin weitere Unterlagen einfordern.[^269]
+<sup>2</sup> Das BAG kann die EAK über die Einschränkungen einer Indikation informieren und von der Zulassungsinhaberin weitere Unterlagen einfordern.[^270]
 
-###### Art. 37c[^270]
+###### Art. 37c[^271]
 
-###### Art. 37d[^271] Umfang und Zeitpunkt der Überprüfungen
+###### Art. 37d[^272] Umfang und Zeitpunkt der Überprüfungen
 
 <sup>1</sup> Die Überprüfungen nach den Artikeln 37–37*c* umfassen alle Packungsgrössen, Dosierungen und galenischen Formen des Originalpräparates.
 
-<sup>2</sup> …[^272]
+<sup>2</sup> …[^273]
 
-###### Art. 37e[^273] Rückerstattung der Mehreinnahmen
+###### Art. 37e[^274] Rückerstattung der Mehreinnahmen
 
 <sup>1</sup>
 
@@ -1229,11 +1229,11 @@ Bei der Überprüfung nach Absatz 1 Buchstabe c werden die Mehreinnahmen aufgrun
 
 <sup>6</sup> Hat das BAG begründete Zweifel an der Richtigkeit der von der Zulassungsinhaberin gemachten Angaben, so kann es von ihr für das betroffene Arzneimittel eine Bestätigung dieser Angaben durch ihre externe Revisionsstelle verlangen.
 
-<sup>7</sup> Senkt die Zulassungsinhaberin vor dem 1. Dezember des Überprüfungsjahres den Fabrikabgabepreis ihres Originalpräparates freiwillig auf den nach Artikel 65*b* KVV ermittelten Fabrikabgabepreis, so hat sie dem BAG die Fabrikabgabepreise der Referenzländer zum Zeitpunkt des Antrags auf freiwillige Preissenkung einzureichen. Erfolgt diese Senkung innerhalb der ersten 18 Monate seit der Aufnahme des Originalpräparates in die Spezialitätenliste, so ist die Zulassungsinhaberin nicht zur Rückerstattung der Mehreinnahmen nach Artikel 67*a* Absatz 1 KVV verpflichtet.[^274]
+<sup>7</sup> Senkt die Zulassungsinhaberin vor dem 1. Dezember des Überprüfungsjahres den Fabrikabgabepreis ihres Originalpräparates freiwillig auf den nach Artikel 65*b* KVV ermittelten Fabrikabgabepreis, so hat sie dem BAG die Fabrikabgabepreise der Referenzländer zum Zeitpunkt des Antrags auf freiwillige Preissenkung einzureichen. Erfolgt diese Senkung innerhalb der ersten 18 Monate seit der Aufnahme des Originalpräparates in die Spezialitätenliste, so ist die Zulassungsinhaberin nicht zur Rückerstattung der Mehreinnahmen nach Artikel 67*a* Absatz 1 KVV verpflichtet.[^275]
 
 <sup>8</sup> Das BAG legt in der Rückerstattungsverfügung die Höhe der Mehreinnahmen und die Frist fest, innert deren sie der gemeinsamen Einrichtung zu bezahlen sind.
 
-###### Art. 38[^275] Vertriebsanteil
+###### Art. 38[^276] Vertriebsanteil
 
 <sup>1</sup>
 
@@ -1258,13 +1258,13 @@ Der Zuschlag je Packung für verschreibungspflichtige Arzneimittel beträgt bei 
 
 <sup>6</sup> Der Vertriebsanteil wird für alle Leistungserbringer gleich bemessen. Das BAG kann besondere Vertriebsverhältnisse berücksichtigen.
 
-### 4. Abschnitt:[^276] Selbstbehalt bei Arzneimitteln
+### 4. Abschnitt:[^277] Selbstbehalt bei Arzneimitteln
 
-###### Art. 38a[^277]
+###### Art. 38a[^278]
 
 <sup>1</sup> Für Arzneimittel, deren Fabrikabgabepreis den Durchschnitt der Fabrikabgabepreise des günstigsten Drittels aller Arzneimittel mit gleicher Wirkstoffzusammensetzung auf der Spezialitätenliste um mindestens 10 Prozent übersteigt, beträgt der Selbstbehalt 40 Prozent der die Franchise übersteigenden Kosten.
 
-<sup>2</sup> Absatz 1 gilt für Originalpräparate, Generika, Co-Marketing-Arzneimittel, Referenzpräparate und Biosimilars.[^278]
+<sup>2</sup> Absatz 1 gilt für Originalpräparate, Generika, Co-Marketing-Arzneimittel, Referenzpräparate und Biosimilars.[^279]
 
 <sup>3</sup> Massgebend für die Berechnung des günstigsten durchschnittlichen Drittels ist der Fabrikabgabepreis der umsatzstärksten Packung pro Dosisstärke einer Handelsform aller Arzneimittel mit gleicher Wirkstoffzusammensetzung auf der Spezialitätenliste. Nicht berücksichtigt werden dabei Packungen, die über einen Zeitraum von drei aufeinanderfolgenden Monaten vor der Festlegung des durchschnittlichen günstigsten Drittels der Arzneimittel mit gleicher Wirkstoffzusammensetzung keine Umsätze aufweisen.
 
@@ -1285,7 +1285,7 @@ Der Arzt oder die Ärztin oder der Chiropraktor oder die Chiropraktorin sowie de
 
 <sup>9</sup> Für Arzneimittel, die nach den Bestimmungen von Artikel 71*a* KVV vergütet werden, findet dieser Artikel ebenfalls Anwendung.
 
-### 5. Abschnitt:[^279] Vergütung von Arzneimitteln im Einzelfall
+### 5. Abschnitt:[^280] Vergütung von Arzneimitteln im Einzelfall
 
 ###### Art. 38b Bewertung des therapeutischen Nutzens
 
@@ -1369,7 +1369,7 @@ Als sehr tiefe Therapiekosten nach Artikel 71*b* Absatz 3 KVV gelten:
 - a. Jahrestherapiekosten bis 730 Franken;
 - b. Tagestherapiekosten bis 2 Franken.
 
-###### Art. 38f[^280] Preisabschlag auf Arzneimittel der Spezialitätenliste ausserhalb der genehmigten Fachinformation oder Limitierung im Rahmen von Artikel 71a Absatz 1 Buchstaben a und c KVV
+###### Art. 38f[^281] Preisabschlag auf Arzneimittel der Spezialitätenliste ausserhalb der genehmigten Fachinformation oder Limitierung im Rahmen von Artikel 71a Absatz 1 Buchstaben a und c KVV
 
 Bei einem Arzneimittel der Spezialitätenliste ausserhalb der genehmigten Fachinformation oder Limitierung, dessen Kosten aufgrund der Erfüllung der Voraussetzung nach Artikel 71*a* Absatz 1 Buchstabe a oder c KVV übernommen werden, muss in Bezug auf den Fabrikabgabepreis der Spezialitätenliste ein Preisabschlag von 30 Prozent vorgenommen werden.
 
@@ -1381,23 +1381,23 @@ Bei einem durch die Swissmedic zugelassenen nicht in die Spezialitätenliste auf
 
 ## 1. Kapitel: …
 
-###### Art. 39[^281]
+###### Art. 39[^282]
 
 ## 2. Kapitel: …
 
-###### Art. 40[^282]
+###### Art. 40[^283]
 
 ## 3. Kapitel: …
 
-###### Art. 41[^283]
+###### Art. 41[^284]
 
 ## 4. Kapitel: Laboratorien
 
 ###### Art. 42 Aus- und Weiterbildung
 
-<sup>1</sup> Als Hochschulausbildung im Sinne von Artikel 54 Absätze 2 und 3 Buchstabe a KVV gilt ein abgeschlossenes konsekutives Masterstudium in Medizin, Zahnmedizin, Veterinärmedizin, Pharmazie, Chemie, Biochemie, Biologie, Mikrobiologie oder einem gleichwertigen Fach im Bereich der Life Sciences.[^284]
+<sup>1</sup> Als Hochschulausbildung im Sinne von Artikel 54 Absätze 2 und 3 Buchstabe a KVV gilt ein abgeschlossenes konsekutives Masterstudium in Medizin, Zahnmedizin, Veterinärmedizin, Pharmazie, Chemie, Biochemie, Biologie, Mikrobiologie oder einem gleichwertigen Fach im Bereich der Life Sciences.[^285]
 
-<sup>1bis</sup> Die Anforderungen an die Ausbildung, insbesondere die notwendige Mindestanzahl ECTS-Punkte, werden auf der Website des BAG publiziert[^285].[^286]
+<sup>1bis</sup> Die Anforderungen an die Ausbildung, insbesondere die notwendige Mindestanzahl ECTS-Punkte, werden auf der Website des BAG publiziert[^286].[^287]
 
 <sup>2</sup>
 
@@ -1406,27 +1406,27 @@ Als höhere Fachausbildung im Sinne von Artikel 54 Absatz 2 KVV gilt:
 - a. ein Diplom einer vom Schweizerischen Roten Kreuz anerkannten Ausbildungsstätte mit dem Titel «Dipl. medizinische Laborantin mit höherer Fachausbildung SRK» oder «Dipl. medizinischer Laborant mit höherer Fachausbildung SRK»;
 - b. ein Diplom einer vom Schweizerischen Roten Kreuz anerkannten Ausbildungsstätte mit dem Titel «Dipl. biomedizinische Analytikerin HF mit Höherer Fach- und Führungsausbildung SRK» oder «Dipl. biomedizinischer Analytiker mit Höherer Fach- und Führungsausbildung SRK»;
 - c. ein Äquivalenzattest für Cheflaborantinnen und Cheflaboranten des Schweizerischen Roten Kreuzes;
-- d. ein eidgenössisches Diplom «Expertin in biomedizinischer Analytik und Labormanagement» oder «Experte in biomedizinischer Analytik und Labormanagement» oder ein als gleichwertig anerkanntes Diplom.[^287]
+- d. ein eidgenössisches Diplom «Expertin in biomedizinischer Analytik und Labormanagement» oder «Experte in biomedizinischer Analytik und Labormanagement» oder ein als gleichwertig anerkanntes Diplom.[^288]
 
-<sup>3</sup> Als Weiterbildungstitel im Sinne von Artikel 54 Absatz 3 Buchstabe b KVV gilt ein Weiterbildungstitel in Labormedizin in den Fachgebieten Hämatologie, klinische Chemie, klinische Immunologie und medizinische Mikrobiologie.[^288]
+<sup>3</sup> Als Weiterbildungstitel im Sinne von Artikel 54 Absatz 3 Buchstabe b KVV gilt ein Weiterbildungstitel in Labormedizin in den Fachgebieten Hämatologie, klinische Chemie, klinische Immunologie und medizinische Mikrobiologie.[^289]
 
-<sup>4</sup> …[^289]
+<sup>4</sup> …[^290]
 
-###### Art. 43[^290] Weitergehende Anforderungen im Bereich der medizinischen Genetik
+###### Art. 43[^291] Weitergehende Anforderungen im Bereich der medizinischen Genetik
 
 <sup>1</sup>
 
 Die Analysen des Kapitels Genetik der Analysenliste dürfen nur in Laboratorien durchgeführt werden:
 
 - a. deren Leiterin oder Leiter sich über einen Weiterbildungstitel in Labormedizin im Fachgebiet medizinische Genetik (Genetik des Menschen mit Ausrichtung auf Gesundheit und Krankheit) nach Artikel 54 Absatz 3 Buchstabe b KVV ausweist;
-- b.[^291] die für die entsprechenden Untersuchungen über eine Bewilligung nach Artikel 28 GUMG[^292] verfügen.
+- b.[^292] die für die entsprechenden Untersuchungen über eine Bewilligung nach Artikel 28 GUMG[^293] verfügen.
 
 <sup>2</sup>
 
 Einzelne Analysen des Kapitels Genetik der Analysenliste dürfen auch in Laboratorien durchgeführt werden:
 
 - a. deren Leiterin oder Leiter sich über einen Weiterbildungstitel in Labormedizin nach Artikel 54 Absatz 3 Buchstabe b KVV in den Fachgebieten Hämatologie, klinische Chemie oder klinische Immunologie ausweist;
-- b.[^293] die für die entsprechenden Untersuchungen über eine Bewilligung nach Artikel 28 GUMG verfügen.
+- b.[^294] die für die entsprechenden Untersuchungen über eine Bewilligung nach Artikel 28 GUMG verfügen.
 
 # 3. Titel: Schlussbestimmungen
 
@@ -1434,48 +1434,48 @@ Einzelne Analysen des Kapitels Genetik der Analysenliste dürfen auch in Laborat
 
 Es werden aufgehoben:
 
-- a. die Verordnung 2 des EDI vom 16. Februar 1965[^294] über die Krankenversicherung betreffend die Beiträge der Versicherungsträger an die Kosten der zur Erkennung und Behandlung der Tuberkulose notwendigen Massnahmen;
-- b. die Verordnung 3 des EDI vom 5. Mai 1965[^295] über die Krankenversicherung betreffend die Geltendmachung der Bundesbeiträge an die Krankenpflege Invalider;
-- c. die Verordnung 4 des EDI vom 30. Juli 1965[^296] über die Krankenversicherung betreffend die Anerkennung und Überwachung von Präventorien zur Aufnahme Minderjähriger;
-- d. die Verordnung 6 des EDI vom 10. Dezember 1965[^297] über die Krankenversicherung betreffend die Anerkennung chiropraktischer Ausbildungsinstitute;
-- e. die Verordnung 7 des EDI vom 13. Dezember 1965[^298] über die Krankenversicherung betreffend die von den anerkannten Krankenkassen zu übernehmenden wissenschaftlich anerkannten Heilanwendungen;
-- f. die Verordnung 8 des EDI vom 20. Dezember 1985[^299] über die Krankenversicherung betreffend die von der anerkannten Krankenkassen zu übernehmenden psychotherapeutischen Behandlungen;
-- g. die Verordnung 9 des EDI vom 18. Dezember 1990[^300] über die Krankenversicherung über die Leistungspflicht der Krankenkassen für bestimmte diagnostische und therapeutische Massnahmen;
-- h. die Verordnung 10 des EDI vom 19. November 1968[^301] über die Krankenversicherung betreffend die Aufnahme von Arzneimitteln in die Spezialitätenliste;
-- i. die Verordnung des EDI vom 28. Dezember 1989[^302] über die von den anerkannten Krankenkassen als Pflichtleistungen zu übernehmenden Arzneimittel;
-- k. die Verordnung des EDI vom 23. Dezember 1988[^303] über die von den anerkannten Krankenkassen als Pflichtleistungen zu übernehmenden Analysen.
+- a. die Verordnung 2 des EDI vom 16. Februar 1965[^295] über die Krankenversicherung betreffend die Beiträge der Versicherungsträger an die Kosten der zur Erkennung und Behandlung der Tuberkulose notwendigen Massnahmen;
+- b. die Verordnung 3 des EDI vom 5. Mai 1965[^296] über die Krankenversicherung betreffend die Geltendmachung der Bundesbeiträge an die Krankenpflege Invalider;
+- c. die Verordnung 4 des EDI vom 30. Juli 1965[^297] über die Krankenversicherung betreffend die Anerkennung und Überwachung von Präventorien zur Aufnahme Minderjähriger;
+- d. die Verordnung 6 des EDI vom 10. Dezember 1965[^298] über die Krankenversicherung betreffend die Anerkennung chiropraktischer Ausbildungsinstitute;
+- e. die Verordnung 7 des EDI vom 13. Dezember 1965[^299] über die Krankenversicherung betreffend die von den anerkannten Krankenkassen zu übernehmenden wissenschaftlich anerkannten Heilanwendungen;
+- f. die Verordnung 8 des EDI vom 20. Dezember 1985[^300] über die Krankenversicherung betreffend die von der anerkannten Krankenkassen zu übernehmenden psychotherapeutischen Behandlungen;
+- g. die Verordnung 9 des EDI vom 18. Dezember 1990[^301] über die Krankenversicherung über die Leistungspflicht der Krankenkassen für bestimmte diagnostische und therapeutische Massnahmen;
+- h. die Verordnung 10 des EDI vom 19. November 1968[^302] über die Krankenversicherung betreffend die Aufnahme von Arzneimitteln in die Spezialitätenliste;
+- i. die Verordnung des EDI vom 28. Dezember 1989[^303] über die von den anerkannten Krankenkassen als Pflichtleistungen zu übernehmenden Arzneimittel;
+- k. die Verordnung des EDI vom 23. Dezember 1988[^304] über die von den anerkannten Krankenkassen als Pflichtleistungen zu übernehmenden Analysen.
 
-###### Art. 45[^304]
+###### Art. 45[^305]
 
-###### Art. 46 Inkrafttreten[^305]
+###### Art. 46 Inkrafttreten[^306]
 
 <sup>1</sup> Diese Verordnung tritt am 1. Januar 1996 in Kraft.
 
-<sup>2</sup> …[^306]
+<sup>2</sup> …[^307]
 
-<sup>3</sup> …[^307]
+<sup>3</sup> …[^308]
 
-# Schlussbestimmung der Änderung vom 17. November 2003[^308]
+# Schlussbestimmung der Änderung vom 17. November 2003[^309]
 
-Laboratorien, deren Leiter oder Leiterin sich über eine von der FAMH anerkannte Weiterbildung ohne Einschluss der medizinischen Genetik ausweist und die vor dem Inkrafttreten dieser Verordnungsänderung bereits Analysen nach Artikel 43 Absatz 2 durchgeführt haben, können diese weiterhin durchführen, sofern der Leiter oder die Leiterin über eine Bestätigung der FAMH über Erfahrung in medizinischer Genetik nach Punkt 8.4 der Übergangsbestimmungen des Reglements und Weiterbildungsprogramms zum Spezialisten für labormedizinische Analytik FAMH in der Fassung vom 1. März 2001 (Zusatz «inkl. DNS/RNS-Diagnostik») verfügt[^309].
+Laboratorien, deren Leiter oder Leiterin sich über eine von der FAMH anerkannte Weiterbildung ohne Einschluss der medizinischen Genetik ausweist und die vor dem Inkrafttreten dieser Verordnungsänderung bereits Analysen nach Artikel 43 Absatz 2 durchgeführt haben, können diese weiterhin durchführen, sofern der Leiter oder die Leiterin über eine Bestätigung der FAMH über Erfahrung in medizinischer Genetik nach Punkt 8.4 der Übergangsbestimmungen des Reglements und Weiterbildungsprogramms zum Spezialisten für labormedizinische Analytik FAMH in der Fassung vom 1. März 2001 (Zusatz «inkl. DNS/RNS-Diagnostik») verfügt[^310].
 
-# Schlussbestimmung der Änderung vom 12. Dezember 2005[^310]
+# Schlussbestimmung der Änderung vom 12. Dezember 2005[^311]
 
 Die Versicherer setzen die in Artikel 38*a* vorgesehene Selbstbehaltsregelung bis spätestens zum 1. April 2006 um.
 
-# Schlussbestimmungen der Änderung vom 3. Juli 2006[^311]
+# Schlussbestimmungen der Änderung vom 3. Juli 2006[^312]
 
-<sup>1</sup> Für die Zeit vom 1. Juli bis zum 30. September 2006 erfolgt die Kostenübernahme für die Positron-Emissions-Tomographie (PET) gemäss Anhang 1 Ziffer 9.2 der Fassung vom 9. November 2005[^312].[^313]
+<sup>1</sup> Für die Zeit vom 1. Juli bis zum 30. September 2006 erfolgt die Kostenübernahme für die Positron-Emissions-Tomographie (PET) gemäss Anhang 1 Ziffer 9.2 der Fassung vom 9. November 2005[^313].[^314]
 
-<sup>2</sup> …[^314]
+<sup>2</sup> …[^315]
 
-# Schlussbestimmungen zur Änderung vom 4. April 2007[^315]
+# Schlussbestimmungen zur Änderung vom 4. April 2007[^316]
 
 <sup>1</sup> Laborleiter und Laborleiterinnen, die die Anforderungen nach Artikel 42 Absatz 3 nicht erfüllen und bereits nach bisherigem Recht für die Durchführung von bestimmten Spezialanalysen zugelassen waren, bleiben nach Inkrafttreten der Änderung vom 4. April 2007 weiterhin zugelassen.
 
 <sup>2</sup> Für die im Zeitpunkt des Inkrafttretens der Änderung vom 4. April 2007 hängigen Gesuche wird das bisherige Recht angewendet.
 
-# Schlussbestimmungen zur Änderung vom 21. September 2007[^316]
+# Schlussbestimmungen zur Änderung vom 21. September 2007[^317]
 
 <sup>1</sup> Das BAG überprüft die Fabrikabgabepreise der Originalpräparate, die zwischen dem 1. Januar 1993 und dem 31. Dezember 2002 in die Spezialitätenliste aufgenommen wurden, und der entsprechenden Generika.
 
@@ -1492,31 +1492,31 @@ Die Versicherer setzen die in Artikel 38*a* vorgesehene Selbstbehaltsregelung bi
 
 <sup>6</sup> Setzt das BAG den Preis eines Originalpräparates aufgrund der Überprüfung neu fest, so passt es auch die Preise der entsprechenden Generika nach den geltenden Bestimmungen an.
 
-# Übergangsbestimmungen zur Änderung vom 30. Juni 2010[^317]
+# Übergangsbestimmungen zur Änderung vom 30. Juni 2010[^318]
 
-# Übergangsbestimmungen zur Änderung vom 2. Februar 2011[^318]
+# Übergangsbestimmungen zur Änderung vom 2. Februar 2011[^319]
 
 <sup>1</sup> In Abweichung von Artikel 38*a* Absatz 3 erfolgt die Festlegung des günstigsten durchschnittlichen Drittels im Jahr 2011 nur auf den 1. Juli und im Jahr 2012 auf den 1. Januar und auf den 1. November.
 
 <sup>2</sup> Bei allen Originalpräparaten und Co-Marketing-Arzneimitteln, deren Fabrikabgabepreise nach Patentablauf in einem Schritt vor dem 1. Juli 2009 auf das bei Patentablauf geltende Generikapreisniveau gesenkt wurden, wird der Selbstbehalt per 1. Juli 2011 nach Artikel 38*a* Absatz 1 festgelegt.
 
-# Übergangsbestimmungen zur Änderung vom 21. März 2012[^319]
+# Übergangsbestimmungen zur Änderung vom 21. März 2012[^320]
 
-# Übergangsbestimmungen zur Änderung vom 29. April 2015[^320]
+# Übergangsbestimmungen zur Änderung vom 29. April 2015[^321]
 
-<sup>1</sup> Im Jahr 2016 findet keine Überprüfung der Aufnahmebedingungen nach den Artikeln 34*d*–34*h* statt.[^321]
+<sup>1</sup> Im Jahr 2016 findet keine Überprüfung der Aufnahmebedingungen nach den Artikeln 34*d*–34*h* statt.[^322]
 
 <sup>2</sup> Die Bestimmungen der Änderung vom 29. April 2015 gelten auch für Gesuche, die beim Inkrafttreten dieser Änderung beim BAG hängig sind.
 
 <sup>3</sup> Die Rückerstattung von Mehreinnahmen bei Arzneimitteln, die vor dem Inkrafttreten der Änderung vom 29. April 2015 in die Spezialitätenliste aufgenommen und bis dahin noch nicht nach Artikel 65*d* KVV überprüft wurden, wird bei der nächsten Überprüfung der Aufnahmebedingungen alle drei Jahre nach Artikel 35*c* in der bisherigen Fassung beurteilt.
 
-# Übergangsbestimmungen zur Änderung vom 21. Oktober 2015[^322]
+# Übergangsbestimmungen zur Änderung vom 21. Oktober 2015[^323]
 
-<sup>1</sup> …[^323]
+<sup>1</sup> …[^324]
 
 <sup>2</sup> Für die Rückerstattung von Mehreinnahmen bei Arzneimitteln, die vor dem 1. Juni 2015 in die Spezialitätenliste aufgenommen wurden, gilt Absatz 3 der Übergangsbestimmung zur Änderung vom 29. April 2015.
 
-# Übergangsbestimmungen zur Änderung vom 1. Februar 2017[^324]
+# Übergangsbestimmungen zur Änderung vom 1. Februar 2017[^325]
 
 <sup>1</sup> Die Bestimmungen der Änderung vom 1. Februar 2017 gelten auch für Gesuche, die beim Inkrafttreten dieser Änderung beim BAG hängig sind.
 
@@ -1526,37 +1526,37 @@ Die Versicherer setzen die in Artikel 38*a* vorgesehene Selbstbehaltsregelung bi
 
 <sup>4</sup> Im Jahr 2017 sind Preiserhöhungen nach Artikel 67 Absatz 2 KVV ausgeschlossen. Das BAG kann ausnahmsweise Preiserhöhungen gewähren, wenn die Versorgung der Schweizer Bevölkerung sichergestellt werden muss und therapeutische Alternativen fehlen.
 
-# Übergangsbestimmung zur Änderung vom 2. Juli 2019[^325]
+# Übergangsbestimmung zur Änderung vom 2. Juli 2019[^326]
 
 <sup>1</sup> Die Bedarfsermittlung in Pflegeheimen kann bis zum 31. Dezember 2021 nach bisherigen Recht durchgeführt werden*.*
 
-<sup>2</sup> Die Frist nach Absatz 1 wird bis zum 31. Dezember 2023 verlängert.[^326]
+<sup>2</sup> Die Frist nach Absatz 1 wird bis zum 31. Dezember 2023 verlängert.[^327]
 
-<sup>3</sup> Die Frist nach Absatz 1 wird bis zum 31. Dezember 2025 verlängert.[^327]
+<sup>3</sup> Die Frist nach Absatz 1 wird bis zum 31. Dezember 2025 verlängert.[^328]
 
-<sup>4</sup> Die Frist nach Absatz 1 wird bis zum 31. Dezember 2027 verlängert.[^328]
+<sup>4</sup> Die Frist nach Absatz 1 wird bis zum 31. Dezember 2027 verlängert.[^329]
 
-# Übergangsbestimmung zur Änderung vom 19. März 2021[^329]
+# Übergangsbestimmung zur Änderung vom 19. März 2021[^330]
 
-# Übergangsbestimmung zur Änderung vom 23. Juni 2021<sup>[^330]</sup>
+# Übergangsbestimmung zur Änderung vom 23. Juni 2021<sup>[^331]</sup>
 
 Die Versicherung übernimmt die Kosten für Leistungen der delegierten Psychotherapie längstens bis 6 Monate nach Inkrafttreten der Änderung vom 23. Juni 2021.
 
-# Übergangsbestimmung zur Änderung vom 19. April 2023<sup>[^331]</sup>
+# Übergangsbestimmung zur Änderung vom 19. April 2023<sup>[^332]</sup>
 
 Artikel 34*b* Absatz 2 Buchstabe a gilt auch für Verfahren, die beim Inkrafttreten der Änderung vom 19. April 2023 beim BAG hängig sind.
 
-# Übergangsbestimmungen zur Änderung vom 22. September 2023<sup>[^332]</sup>
+# Übergangsbestimmungen zur Änderung vom 22. September 2023<sup>[^333]</sup>
 
 <sup>1</sup> Die Änderung vom 22. September 2023 gilt auch für Verfahren, die beim Inkrafttreten dieser Änderung beim BAG hängig sind.
 
 <sup>2</sup> Für Verfahren der Überprüfung der Aufnahmebedingungen alle drei Jahre nach Artikel 34*d*, die beim Inkrafttreten der Änderung vom 22. September 2023 beim BAG hängig sind, gilt das bisherige Recht.
 
-# Übergangsbestimmung zur Änderung vom 29. November 2023<sup>[^333]</sup>
+# Übergangsbestimmung zur Änderung vom 29. November 2023<sup>[^334]</sup>
 
-Für Verfahren der Überprüfung der Aufnahmebedingungen alle drei Jahre nach Artikel 34*d* des Jahres 2023, die beim Inkrafttreten der Änderung vom 29. November 2023 beim BAG hängig sind, gilt Artikel 34*b* Absatz 2 Buchstabe a in der Fassung vom 19. April 2023[^334].
+Für Verfahren der Überprüfung der Aufnahmebedingungen alle drei Jahre nach Artikel 34*d* des Jahres 2023, die beim Inkrafttreten der Änderung vom 29. November 2023 beim BAG hängig sind, gilt Artikel 34*b* Absatz 2 Buchstabe a in der Fassung vom 19. April 2023[^335].
 
-# Übergangsbestimmung zur Änderung vom 8. Dezember 2023<sup>[^335]</sup>
+# Übergangsbestimmung zur Änderung vom 8. Dezember 2023<sup>[^336]</sup>
 
 Die erstmalige Festlegung des Vertriebsanteils nach Artikel 38 Absatz 4 erfolgt per 1. Juli 2024. Massgebend ist dabei das durchschnittliche Generika- oder Biosimilar-Preisniveau vom 1. April 2024. Für Wirkstoffe, deren erstes Generikum oder Biosimilar per 1. Mai 2024 oder 1. Juni 2024 in die Spezialitätenliste aufgenommen wird, ist das Preisniveau des Generikums oder Biosimilars beziehungsweise das durchschnittliche Preisniveau der wirkstoffgleichen Generika oder Biosimilars per 1. Mai 2024 oder 1. Juni 2024 massgeblich.
 
@@ -1564,31 +1564,31 @@ Anhang 1
 
 (Art. 1)
 
-# Vergütungspflicht der obligatorischen <br>Krankenpflegeversicherung für bestimmte ärztliche Leistungen[^336]
+# Vergütungspflicht der obligatorischen <br>Krankenpflegeversicherung für bestimmte ärztliche Leistungen[^337]
 
 Anhang 1a
 
 (Art. 3*c* Abs. 4)
 
-# Einschränkung der Kostenübernahme bei bestimmten <br>elektiven Eingriffen[^337]
+# Einschränkung der Kostenübernahme bei bestimmten <br>elektiven Eingriffen[^338]
 
 Anhang 2
 
 (Art. 20*a*)
 
-# Mittel- und Gegenstände-Liste[^338]
+# Mittel- und Gegenstände-Liste[^339]
 
 Anhang 3
 
 (Art. 28)
 
-# Analysenliste[^339]
+# Analysenliste[^340]
 
 Anhang 4
 
 (Art. 29)
 
-# Arzneimittelliste mit Tarif[^340]
+# Arzneimittelliste mit Tarif[^341]
 
 [^1]: Fassung gemäss Ziff. I der V des EDI vom 7. Okt. 2002, in Kraft seit 1. Jan. 2003 (AS 2002 3670).
 [^2]: SR 832.102
@@ -1704,229 +1704,230 @@ Anhang 4
 [^112]: SR 832.10
 [^113]: Eingefügt durch Ziff. I der V des EDI vom 21. Nov. 2007 (AS 2007 6839). Fassung gemäss Ziff. I der V des EDI vom 2. Dez. 2025, in Kraft seit 1. Jan. 2026 (AS 2025 851).
 [^114]: Das Dokument ist einsehbar unter: www.bag.admin.ch/ref .
-[^115]: Eingefügt durch Ziff. I der V des EDI vom 21. Nov. 2007 (AS 2007 6839). Fassung gemäss Ziff. I der V des EDI vom 28. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 840).
-[^116]: Eingefügt durch Ziff. I der V des EDI vom 5. Juni 2009 (AS 2009 2821). Fassung gemäss Ziff. I der V des EDI vom 20. Nov. 2014, in Kraft seit 1. Jan. 2015 (AS 2014 4393).
-[^117]: Das Dokument ist einsehbar unter: www.bag.admin.ch/ref
-[^118]: Eingefügt durch Ziff. I der V des EDI vom 5. Juni 2009 (AS 2009 2821). Fassung gemäss Ziff. I der V des EDI vom 31. Mai 2011, in Kraft seit 1. Juli 2011 (AS 2011 2669).
-[^119]: Das Dokument ist einsehbar unter: www.bag.admin.ch/ref
-[^120]: Eingefügt durch Ziff. I der V des EDI vom 5. Dez. 2011 (AS 2011 6487). Fassung gemäss Ziff. I der V des EDI vom 4. Juni 2025, in Kraft seit 1. Juli 2025 (AS 2025 419).
-[^121]: Das Dokument ist einsehbar unter: www.bag.admin.ch/ref .
-[^122]: Eingefügt durch Ziff. I der V des EDI vom 8. Juni 2021, in Kraft seit 1. Juli 2021 (AS 2021 392).
-[^123]: Eingefügt durch Ziff. I der V des EDI vom 2. Juni 2022 (AS 2022 369). Fassung gemäss Ziff. I der V des EDI vom 4. Juni 2025, in Kraft seit 1. Juli 2025 (AS 2025 419).
-[^124]: Das Dokument ist einsehbar unter: www.bag.admin.ch/ref .
+[^115]: Berichtigung vom 11. Mai 2026 (AS 2026 209).
+[^116]: Eingefügt durch Ziff. I der V des EDI vom 21. Nov. 2007 (AS 2007 6839). Fassung gemäss Ziff. I der V des EDI vom 28. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 840).
+[^117]: Eingefügt durch Ziff. I der V des EDI vom 5. Juni 2009 (AS 2009 2821). Fassung gemäss Ziff. I der V des EDI vom 20. Nov. 2014, in Kraft seit 1. Jan. 2015 (AS 2014 4393).
+[^118]: Das Dokument ist einsehbar unter: www.bag.admin.ch/ref
+[^119]: Eingefügt durch Ziff. I der V des EDI vom 5. Juni 2009 (AS 2009 2821). Fassung gemäss Ziff. I der V des EDI vom 31. Mai 2011, in Kraft seit 1. Juli 2011 (AS 2011 2669).
+[^120]: Das Dokument ist einsehbar unter: www.bag.admin.ch/ref
+[^121]: Eingefügt durch Ziff. I der V des EDI vom 5. Dez. 2011 (AS 2011 6487). Fassung gemäss Ziff. I der V des EDI vom 4. Juni 2025, in Kraft seit 1. Juli 2025 (AS 2025 419).
+[^122]: Das Dokument ist einsehbar unter: www.bag.admin.ch/ref .
+[^123]: Eingefügt durch Ziff. I der V des EDI vom 8. Juni 2021, in Kraft seit 1. Juli 2021 (AS 2021 392).
+[^124]: Eingefügt durch Ziff. I der V des EDI vom 2. Juni 2022 (AS 2022 369). Fassung gemäss Ziff. I der V des EDI vom 4. Juni 2025, in Kraft seit 1. Juli 2025 (AS 2025 419).
 [^125]: Das Dokument ist einsehbar unter: www.bag.admin.ch/ref .
 [^126]: Das Dokument ist einsehbar unter: www.bag.admin.ch/ref .
 [^127]: Das Dokument ist einsehbar unter: www.bag.admin.ch/ref .
 [^128]: Das Dokument ist einsehbar unter: www.bag.admin.ch/ref .
-[^129]: Eingefügt durch Ziff. I der V des EDI vom 2. Juni 2022, in Kraft seit 1. Juli 2022 (AS 2022 369).
-[^130]: Das Dokument ist einsehbar unter: www.bag.admin.ch/ref
-[^131]: Eingefügt durch Ziff. I der V des EDI vom 29. Nov. 2023 (AS 2023 807). Fassung gemäss Ziff. I der V des EDI vom 17. Juni 2024, in Kraft seit 1. Juli 2024 (AS 2024 303).
-[^132]: Das Dokument ist einsehbar unter: www.bag.admin.ch/ref .
-[^133]: Eingefügt durch Ziff. I der V des EDI vom 21. Nov. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 6839).
-[^134]: Fassung gemäss Ziff. I der V des EDI vom 25. Nov. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 4639).
-[^135]: Die Checklisten sind einsehbar unter: www.bag.admin.ch/ref
-[^136]: Eingefügt durch Ziff. I der V des EDI vom 21. Nov. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 6839).
-[^137]: Fassung gemäss Ziff. I der V des EDI vom 16. Jan. 2019, in Kraft seit 1. März 2019 (AS 2019 439).
-[^138]: Das Dokument ist einsehbar unter: www.bag.admin.ch/ref
-[^139]: Fassung gemäss Ziff. I der V des EDI vom 16. Mai 2014, in Kraft seit 1. Juli 2014 (AS 2014 1251).
-[^140]: Fassung gemäss Ziff. I der V des EDI vom 28. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 7151).
-[^141]: Fassung gemäss Ziff. I der V des EDI vom 30. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6327).
-[^142]: Das Dokument ist einsehbar unter: www.bag.admin.ch/ref
+[^129]: Das Dokument ist einsehbar unter: www.bag.admin.ch/ref .
+[^130]: Eingefügt durch Ziff. I der V des EDI vom 2. Juni 2022, in Kraft seit 1. Juli 2022 (AS 2022 369).
+[^131]: Das Dokument ist einsehbar unter: www.bag.admin.ch/ref
+[^132]: Eingefügt durch Ziff. I der V des EDI vom 29. Nov. 2023 (AS 2023 807). Fassung gemäss Ziff. I der V des EDI vom 17. Juni 2024, in Kraft seit 1. Juli 2024 (AS 2024 303).
+[^133]: Das Dokument ist einsehbar unter: www.bag.admin.ch/ref .
+[^134]: Eingefügt durch Ziff. I der V des EDI vom 21. Nov. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 6839).
+[^135]: Fassung gemäss Ziff. I der V des EDI vom 25. Nov. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 4639).
+[^136]: Die Checklisten sind einsehbar unter: www.bag.admin.ch/ref
+[^137]: Eingefügt durch Ziff. I der V des EDI vom 21. Nov. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 6839).
+[^138]: Fassung gemäss Ziff. I der V des EDI vom 16. Jan. 2019, in Kraft seit 1. März 2019 (AS 2019 439).
+[^139]: Das Dokument ist einsehbar unter: www.bag.admin.ch/ref
+[^140]: Fassung gemäss Ziff. I der V des EDI vom 16. Mai 2014, in Kraft seit 1. Juli 2014 (AS 2014 1251).
+[^141]: Fassung gemäss Ziff. I der V des EDI vom 28. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 7151).
+[^142]: Fassung gemäss Ziff. I der V des EDI vom 30. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6327).
 [^143]: Das Dokument ist einsehbar unter: www.bag.admin.ch/ref
 [^144]: Das Dokument ist einsehbar unter: www.bag.admin.ch/ref
 [^145]: Das Dokument ist einsehbar unter: www.bag.admin.ch/ref
-[^146]: Fassung gemäss Ziff. I der V des EDI vom 5. Dez. 2011, in Kraft seit 1. Jan. 2012 (AS 2011 6487).
-[^147]: Eingefügt durch Ziff. I der V des EDI vom 20. Juni 2016, in Kraft seit 1. Aug. 2016 (AS 2016 2537).
-[^148]: Eingefügt durch Ziff. I der V des EDI vom 17. Juni 2015, in Kraft seit 15. Juli 2015 (AS 2015 2197).
-[^149]: Eingefügt durch Ziff. I der V des EDI vom 21. Nov. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 6839).
-[^150]: Fassung gemäss Ziff. I der V des EDI vom 17. Juni 2024, in Kraft seit 1. Juli 2024 (AS 2024 303).
-[^151]: Fassung gemäss Ziff. I der V des EDI vom 30. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6327).
-[^152]: Fassung gemäss Ziff. I der V des EDI vom 27. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 5125).
-[^153]: SR 832.102.4
-[^154]: Eingefügt durch Ziff. I der V des EDI vom 10. Juni 2013 (AS 2013 1925). Fassung gemäss Ziff. I der V des EDI vom 4. Juni 2025, in Kraft seit 1. Juli 2025 (AS 2025 419).
-[^155]: SR 832.10
-[^156]: Fassung gemäss Ziff. I der V des EDI vom 1. Dez. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 885).
-[^157]: Das Dokument ist einsehbar unter: www.bag.admin.ch/ref
+[^146]: Das Dokument ist einsehbar unter: www.bag.admin.ch/ref
+[^147]: Fassung gemäss Ziff. I der V des EDI vom 5. Dez. 2011, in Kraft seit 1. Jan. 2012 (AS 2011 6487).
+[^148]: Eingefügt durch Ziff. I der V des EDI vom 20. Juni 2016, in Kraft seit 1. Aug. 2016 (AS 2016 2537).
+[^149]: Eingefügt durch Ziff. I der V des EDI vom 17. Juni 2015, in Kraft seit 15. Juli 2015 (AS 2015 2197).
+[^150]: Eingefügt durch Ziff. I der V des EDI vom 21. Nov. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 6839).
+[^151]: Fassung gemäss Ziff. I der V des EDI vom 17. Juni 2024, in Kraft seit 1. Juli 2024 (AS 2024 303).
+[^152]: Fassung gemäss Ziff. I der V des EDI vom 30. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6327).
+[^153]: Fassung gemäss Ziff. I der V des EDI vom 27. Nov. 2015, in Kraft seit 1. Jan. 2016 (AS 2015 5125).
+[^154]: SR 832.102.4
+[^155]: Eingefügt durch Ziff. I der V des EDI vom 10. Juni 2013 (AS 2013 1925). Fassung gemäss Ziff. I der V des EDI vom 4. Juni 2025, in Kraft seit 1. Juli 2025 (AS 2025 419).
+[^156]: SR 832.10
+[^157]: Fassung gemäss Ziff. I der V des EDI vom 1. Dez. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 885).
 [^158]: Das Dokument ist einsehbar unter: www.bag.admin.ch/ref
-[^159]: Fassung gemäss Ziff. I der V des EDI vom 29. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 807).
-[^160]: SR 810.12
-[^161]: Das Dokument ist einsehbar unter www.bag.admin.ch/ref
-[^162]: Fassung gemäss Ziff. I der V des EDI vom 29. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 807).
-[^163]: Das Dokument ist einsehbar unter: www.bag.admin.ch/ref
-[^164]: Das Dokument ist einsehbar unter: www.bag.admin.ch/ref .
-[^165]: Fassung gemäss Ziff. I der V des EDI vom 30. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6327).
-[^166]: Fassung gemäss Ziff. I der V des EDI vom 9. Dez. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 4933).
-[^167]: SR 832.10
-[^168]: Fassung gemäss Ziff. I der V des EDI vom 9. Dez. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 4933).
+[^159]: Das Dokument ist einsehbar unter: www.bag.admin.ch/ref
+[^160]: Fassung gemäss Ziff. I der V des EDI vom 29. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 807).
+[^161]: SR 810.12
+[^162]: Das Dokument ist einsehbar unter www.bag.admin.ch/ref
+[^163]: Fassung gemäss Ziff. I der V des EDI vom 29. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 807).
+[^164]: Das Dokument ist einsehbar unter: www.bag.admin.ch/ref
+[^165]: Das Dokument ist einsehbar unter: www.bag.admin.ch/ref .
+[^166]: Fassung gemäss Ziff. I der V des EDI vom 30. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6327).
+[^167]: Fassung gemäss Ziff. I der V des EDI vom 9. Dez. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 4933).
+[^168]: SR 832.10
 [^169]: Fassung gemäss Ziff. I der V des EDI vom 9. Dez. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 4933).
-[^170]: Fassung gemäss Ziff. I der V des EDI vom 23. Juni 2021, in Kraft seit 1. Jan. 2022 (AS 2021 440).
-[^171]: Eingefügt durch Ziff. I der V des EDI vom 6. Juni 2019, in Kraft seit 1. Juli 2019 (AS 2019 1931).
-[^172]: SR 832.10
-[^173]: Fassung gemäss Ziff. I der V des EDI vom 9. Juli 1998, in Kraft seit 1. Jan. 1999 (AS 1998 2923).
-[^174]: SR 832.10
-[^175]: Fassung gemäss Ziff. I der V des EDI vom 9. Juli 1998, in Kraft seit 1. Jan. 1999 (AS 1998 2923).
-[^176]: Aufgehoben durch Ziff. I der V des EDI vom 9. Juli 1998, mit Wirkung seit 1. Jan. 1999 (AS 1998 2923).
-[^177]: Eingefügt durch Ziff. I der V vom 2. Juli 2002 (AS 2002 3013). Fassung gemäss Ziff. I der V des EDI vom 28. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 7151).
-[^178]: Fassung gemäss Ziff. I der V des EDI vom 9. Juli 1998, in Kraft seit 1. Jan. 1999 (AS 1998 2923).
-[^179]: Fassung gemäss Ziff. I der V des EDI vom 16. Mai 2014, in Kraft seit 1. Juli 2014 (AS 2014 1251).
-[^180]: SR 832.10
-[^181]: Eingefügt durch Ziff. I der V des EDI vom 16. Mai 2014, in Kraft seit 1. Juli 2014 (AS 2014 1251).
-[^182]: Eingefügt durch Ziff. I der V des EDI vom 13. Dez. 1996, in Kraft seit 1. Jan. 1997 (AS 1997 564).
-[^183]: Fassung gemäss Ziff. I der V des EDI vom 4. Juli 1997, in Kraft seit 1. Jan. 1998 (AS 1997 2697).
-[^184]: SR 832.10
-[^185]: Fassung gemäss Ziff. I der V des EDI vom 9. Juli 1998, in Kraft seit 1. Jan. 1998 (AS 1998 2923).
+[^170]: Fassung gemäss Ziff. I der V des EDI vom 9. Dez. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 4933).
+[^171]: Fassung gemäss Ziff. I der V des EDI vom 23. Juni 2021, in Kraft seit 1. Jan. 2022 (AS 2021 440).
+[^172]: Eingefügt durch Ziff. I der V des EDI vom 6. Juni 2019, in Kraft seit 1. Juli 2019 (AS 2019 1931).
+[^173]: SR 832.10
+[^174]: Fassung gemäss Ziff. I der V des EDI vom 9. Juli 1998, in Kraft seit 1. Jan. 1999 (AS 1998 2923).
+[^175]: SR 832.10
+[^176]: Fassung gemäss Ziff. I der V des EDI vom 9. Juli 1998, in Kraft seit 1. Jan. 1999 (AS 1998 2923).
+[^177]: Aufgehoben durch Ziff. I der V des EDI vom 9. Juli 1998, mit Wirkung seit 1. Jan. 1999 (AS 1998 2923).
+[^178]: Eingefügt durch Ziff. I der V vom 2. Juli 2002 (AS 2002 3013). Fassung gemäss Ziff. I der V des EDI vom 28. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 7151).
+[^179]: Fassung gemäss Ziff. I der V des EDI vom 9. Juli 1998, in Kraft seit 1. Jan. 1999 (AS 1998 2923).
+[^180]: Fassung gemäss Ziff. I der V des EDI vom 16. Mai 2014, in Kraft seit 1. Juli 2014 (AS 2014 1251).
+[^181]: SR 832.10
+[^182]: Eingefügt durch Ziff. I der V des EDI vom 16. Mai 2014, in Kraft seit 1. Juli 2014 (AS 2014 1251).
+[^183]: Eingefügt durch Ziff. I der V des EDI vom 13. Dez. 1996, in Kraft seit 1. Jan. 1997 (AS 1997 564).
+[^184]: Fassung gemäss Ziff. I der V des EDI vom 4. Juli 1997, in Kraft seit 1. Jan. 1998 (AS 1997 2697).
+[^185]: SR 832.10
 [^186]: Fassung gemäss Ziff. I der V des EDI vom 9. Juli 1998, in Kraft seit 1. Jan. 1998 (AS 1998 2923).
-[^187]: Fassung gemäss Ziff. I der V des EDI vom 9. Juli 2001, in Kraft seit 1. Jan. 2001 (AS 2001 2150).
-[^188]: Eingefügt durch Ziff. I der V des EDI vom 9. Juli 1998 (AS 1998 2923). Fassung gemäss Ziff. I der V des EDI vom 9. Juli 2001, in Kraft seit 1. Jan. 2001 (AS 2001 2150).
-[^189]: Eingefügt durch Ziff. I der V des EDI vom 27. Mai 2020, in Kraft seit 1. Juli 2020 (AS 2020 2539).
-[^190]: Fassung gemäss Ziff. I der V des EDI vom 4. Juni 2021, in Kraft seit 1. Okt. 2021 (AS 2021 347).
-[^191]: SR 832.10
-[^192]: Eingefügt durch Ziff. I der V des EDI vom 28. Juni 2007, in Kraft seit 1. Aug. 2007 (AS 2007 3581).
-[^193]: Fassung gemäss Ziff. I der V des EDI vom 4. Juni 2021, in Kraft seit 1. Okt. 2021 (AS 2021 347).
-[^194]: Aufgehoben durch Ziff. I der V des EDI vom 4. Juni 2021, mit Wirkung seit 1. Okt. 2021 (AS 2021 347).
-[^195]: www.bag.admin.ch > Versicherungen > Krankenversicherung > Leistungen und Tarife > Liste der Mittel und Gegenstände (MiGeL)
-[^196]: Fassung gemäss Ziff. I der V des EDI vom 7. Febr. 2020, in Kraft seit 1. Juli 2020 (AS 2020 529).
-[^197]: Fassung gemäss Ziff. I der V des EDI vom 28. Juni 2007, in Kraft seit 1. Jan. 2008 (AS 2007 3581).
-[^198]: Fassung gemäss Ziff. I der V des EDI vom 4. Juni 2021, in Kraft seit 1. Okt. 2021 (AS 2021 347).
-[^199]: SR 832.10
+[^187]: Fassung gemäss Ziff. I der V des EDI vom 9. Juli 1998, in Kraft seit 1. Jan. 1998 (AS 1998 2923).
+[^188]: Fassung gemäss Ziff. I der V des EDI vom 9. Juli 2001, in Kraft seit 1. Jan. 2001 (AS 2001 2150).
+[^189]: Eingefügt durch Ziff. I der V des EDI vom 9. Juli 1998 (AS 1998 2923). Fassung gemäss Ziff. I der V des EDI vom 9. Juli 2001, in Kraft seit 1. Jan. 2001 (AS 2001 2150).
+[^190]: Eingefügt durch Ziff. I der V des EDI vom 27. Mai 2020, in Kraft seit 1. Juli 2020 (AS 2020 2539).
+[^191]: Fassung gemäss Ziff. I der V des EDI vom 4. Juni 2021, in Kraft seit 1. Okt. 2021 (AS 2021 347).
+[^192]: SR 832.10
+[^193]: Eingefügt durch Ziff. I der V des EDI vom 28. Juni 2007, in Kraft seit 1. Aug. 2007 (AS 2007 3581).
+[^194]: Fassung gemäss Ziff. I der V des EDI vom 4. Juni 2021, in Kraft seit 1. Okt. 2021 (AS 2021 347).
+[^195]: Aufgehoben durch Ziff. I der V des EDI vom 4. Juni 2021, mit Wirkung seit 1. Okt. 2021 (AS 2021 347).
+[^196]: www.bag.admin.ch > Versicherungen > Krankenversicherung > Leistungen und Tarife > Liste der Mittel und Gegenstände (MiGeL)
+[^197]: Fassung gemäss Ziff. I der V des EDI vom 7. Febr. 2020, in Kraft seit 1. Juli 2020 (AS 2020 529).
+[^198]: Fassung gemäss Ziff. I der V des EDI vom 28. Juni 2007, in Kraft seit 1. Jan. 2008 (AS 2007 3581).
+[^199]: Fassung gemäss Ziff. I der V des EDI vom 4. Juni 2021, in Kraft seit 1. Okt. 2021 (AS 2021 347).
 [^200]: SR 832.10
-[^201]: Fassung gemäss Ziff. I der V des EDI vom 10. Juli 2000, in Kraft seit 1. Jan. 2001 (AS 2000 2546).
-[^202]: www.bag.admin.ch > Versicherungen > Krankenversicherung > Leistungen und Tarife > Analysenliste (AL)
-[^203]: Fassung gemäss Ziff. I der V des EDI vom 7. Febr. 2020, in Kraft seit 1. Juli 2020 (AS 2020 529).
-[^204]: Eingefügt durch Ziff. I der V des EDI vom 4. Juni 2021, in Kraft seit 1. Okt. 2021 (AS 2021 347).
-[^205]: Fassung gemäss Ziff. I der V des EDI vom 26. Febr. 1996, in Kraft seit 1. Juni 1996 (AS 1996 1232).
-[^206]: SR 832.10
-[^207]: www.bag.admin.ch > Versicherungen > Krankenversicherung > Leistungen und Tarife > Arzneimittel > Arzneimittelliste mit Tarif (ALT)
-[^208]: Fassung gemäss Ziff. I der V des EDI vom 7. Febr. 2020, in Kraft seit 1. Juli 2020 (AS 2020 529).
-[^209]: Fassung gemäss Ziff. I der V des EDI vom 27. Nov. 2000, in Kraft seit 1. Jan. 2001 (AS 2000 3088).
+[^201]: SR 832.10
+[^202]: Fassung gemäss Ziff. I der V des EDI vom 10. Juli 2000, in Kraft seit 1. Jan. 2001 (AS 2000 2546).
+[^203]: www.bag.admin.ch > Versicherungen > Krankenversicherung > Leistungen und Tarife > Analysenliste (AL)
+[^204]: Fassung gemäss Ziff. I der V des EDI vom 7. Febr. 2020, in Kraft seit 1. Juli 2020 (AS 2020 529).
+[^205]: Eingefügt durch Ziff. I der V des EDI vom 4. Juni 2021, in Kraft seit 1. Okt. 2021 (AS 2021 347).
+[^206]: Fassung gemäss Ziff. I der V des EDI vom 26. Febr. 1996, in Kraft seit 1. Juni 1996 (AS 1996 1232).
+[^207]: SR 832.10
+[^208]: www.bag.admin.ch > Versicherungen > Krankenversicherung > Leistungen und Tarife > Arzneimittel > Arzneimittelliste mit Tarif (ALT)
+[^209]: Fassung gemäss Ziff. I der V des EDI vom 7. Febr. 2020, in Kraft seit 1. Juli 2020 (AS 2020 529).
 [^210]: Fassung gemäss Ziff. I der V des EDI vom 27. Nov. 2000, in Kraft seit 1. Jan. 2001 (AS 2000 3088).
-[^211]: Fassung gemäss Ziff. I der V vom 2. Juli 2002, in Kraft seit 1. Juli 2002 (AS 2002 3013).
-[^212]: Aufgehoben durch Ziff. II 2 der V des EDI vom 26. Okt. 2001, mit Wirkung seit 1. Jan. 2002 (AS 2001 3397).
-[^213]: Eingefügt durch Ziff. I der V vom 2. Juli 2002, in Kraft seit 1. Juli 2002 (AS 2002 3013). Siehe auch die UeB Änd. 21.3.2012 am Schluss dieses Textes.
-[^214]: Fassung gemäss Ziff. I der V des EDI vom 22. Sept. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 571).
-[^215]: Eingefügt durch Ziff. I der V des EDI vom 1. Febr. 2017 (AS 2017 633). Fassung gemäss Ziff. I der V des EDI vom 2. Juni 2022, in Kraft seit 1. Juli 2022 (AS 2022 369).
-[^216]: Eingefügt durch Ziff. I der V des EDI vom 26. April 2006, in Kraft seit 10. Mai 2006 (AS 2006 1757).
-[^217]: Fassung gemäss Ziff. I der V des EDI vom 1. Febr. 2017, in Kraft seit 1. März 2017 (AS 2017 633).
+[^211]: Fassung gemäss Ziff. I der V des EDI vom 27. Nov. 2000, in Kraft seit 1. Jan. 2001 (AS 2000 3088).
+[^212]: Fassung gemäss Ziff. I der V vom 2. Juli 2002, in Kraft seit 1. Juli 2002 (AS 2002 3013).
+[^213]: Aufgehoben durch Ziff. II 2 der V des EDI vom 26. Okt. 2001, mit Wirkung seit 1. Jan. 2002 (AS 2001 3397).
+[^214]: Eingefügt durch Ziff. I der V vom 2. Juli 2002, in Kraft seit 1. Juli 2002 (AS 2002 3013). Siehe auch die UeB Änd. 21.3.2012 am Schluss dieses Textes.
+[^215]: Fassung gemäss Ziff. I der V des EDI vom 22. Sept. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 571).
+[^216]: Eingefügt durch Ziff. I der V des EDI vom 1. Febr. 2017 (AS 2017 633). Fassung gemäss Ziff. I der V des EDI vom 2. Juni 2022, in Kraft seit 1. Juli 2022 (AS 2022 369).
+[^217]: Eingefügt durch Ziff. I der V des EDI vom 26. April 2006, in Kraft seit 10. Mai 2006 (AS 2006 1757).
 [^218]: Fassung gemäss Ziff. I der V des EDI vom 1. Febr. 2017, in Kraft seit 1. März 2017 (AS 2017 633).
-[^219]: Aufgehoben durch Ziff. I der V des EDI vom 8. Mai 2013, mit Wirkung seit 1. Juni 2013 (AS 2013 1357).
-[^220]: Fassung gemäss Ziff. I der V des EDI vom 29. April 2015, in Kraft seit 1. Juni 2015 (AS 2015 1359).
-[^221]: Fassung gemäss Ziff. I der V des EDI vom 1. Febr. 2017, in Kraft seit 1. März 2017 (AS 2017 633).
-[^222]: Fassung gemäss Ziff. I der V des EDI vom 22. Sept. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 571).
-[^223]: Fassung gemäss Ziff. I der V des EDI vom 1. Febr. 2017, in Kraft seit 1. März 2017 (AS 2017 633).
-[^224]: Eingefügt durch Ziff. I der V des EDI vom 1. Febr. 2017, in Kraft seit 1. März 2017 (AS 2017 633).
-[^225]: Fassung gemäss Ziff. I der V des EDI vom 22. Sept. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 571).
-[^226]: SR 812.21
-[^227]: Eingefügt durch Ziff. I der V vom 2. Juli 2002 (AS 2002 3013). Fassung gemäss Ziff. I der V des EDI vom 29. April 2015, in Kraft seit 1. Juni 2015 (AS 2015 1359).
-[^228]: SR 812.212.21. Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. Jan. 2019 angepasst.
-[^229]: Eingefügt durch Ziff. I der V des EDI vom 29. April 2015, in Kraft seit 1. Juni 2015 (AS 2015 1359).
-[^230]: Eingefügt durch Ziff. I der V des EDI vom 22. Sept. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 571).
+[^219]: Fassung gemäss Ziff. I der V des EDI vom 1. Febr. 2017, in Kraft seit 1. März 2017 (AS 2017 633).
+[^220]: Aufgehoben durch Ziff. I der V des EDI vom 8. Mai 2013, mit Wirkung seit 1. Juni 2013 (AS 2013 1357).
+[^221]: Fassung gemäss Ziff. I der V des EDI vom 29. April 2015, in Kraft seit 1. Juni 2015 (AS 2015 1359).
+[^222]: Fassung gemäss Ziff. I der V des EDI vom 1. Febr. 2017, in Kraft seit 1. März 2017 (AS 2017 633).
+[^223]: Fassung gemäss Ziff. I der V des EDI vom 22. Sept. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 571).
+[^224]: Fassung gemäss Ziff. I der V des EDI vom 1. Febr. 2017, in Kraft seit 1. März 2017 (AS 2017 633).
+[^225]: Eingefügt durch Ziff. I der V des EDI vom 1. Febr. 2017, in Kraft seit 1. März 2017 (AS 2017 633).
+[^226]: Fassung gemäss Ziff. I der V des EDI vom 22. Sept. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 571).
+[^227]: SR 812.21
+[^228]: Eingefügt durch Ziff. I der V vom 2. Juli 2002 (AS 2002 3013). Fassung gemäss Ziff. I der V des EDI vom 29. April 2015, in Kraft seit 1. Juni 2015 (AS 2015 1359).
+[^229]: SR 812.212.21. Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. Jan. 2019 angepasst.
+[^230]: Eingefügt durch Ziff. I der V des EDI vom 29. April 2015, in Kraft seit 1. Juni 2015 (AS 2015 1359).
 [^231]: Eingefügt durch Ziff. I der V des EDI vom 22. Sept. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 571).
-[^232]: SR 812.21
-[^233]: Fassung gemäss Ziff. I der V vom 2. Juli 2002, in Kraft seit 1. Juli 2002 (AS 2002 3013).
-[^234]: Fassung gemäss Ziff. I der V des EDI vom 27. Nov. 2000, in Kraft seit 1. Jan. 2001 (AS 2000 3088).
-[^235]: Fassung gemäss Ziff. I der V vom 2. Juli 2002, in Kraft seit 1. Juli 2002 (AS 2002 3013).
-[^236]: Aufgehoben durch Ziff. I der V des EDI vom 1. Febr. 2017, mit Wirkung seit 1. März 2017 (AS 2017 633).
-[^237]: Eingefügt durch Ziff. I der V des EDI vom 21. Okt. 2015 (AS 2015 4189). Fassung gemäss Ziff. I der V des EDI vom 1. Febr. 2017, in Kraft seit 1. März 2017 (AS 2017 633).
-[^238]: Ursprünglich: Art. 34a. Eingefügt durch Ziff. I der V des EDI vom 29. April 2015 (AS 2015 1359). Fassung gemäss Ziff. I der V des EDI vom 22. Sept. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 571).
-[^239]: Eingefügt durch Ziff. I der V des EDI vom 29. April 2015 (AS 2015 1359). Fassung gemäss Ziff. I der V des EDI vom 22. Sept. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 571).
-[^240]: Siehe auch die UeB Änd. 29.11.2023 am Schluss des Textes.
-[^241]: Fassung gemäss Ziff. I der V des EDI vom 29. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 807).
+[^232]: Eingefügt durch Ziff. I der V des EDI vom 22. Sept. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 571).
+[^233]: SR 812.21
+[^234]: Fassung gemäss Ziff. I der V vom 2. Juli 2002, in Kraft seit 1. Juli 2002 (AS 2002 3013).
+[^235]: Fassung gemäss Ziff. I der V des EDI vom 27. Nov. 2000, in Kraft seit 1. Jan. 2001 (AS 2000 3088).
+[^236]: Fassung gemäss Ziff. I der V vom 2. Juli 2002, in Kraft seit 1. Juli 2002 (AS 2002 3013).
+[^237]: Aufgehoben durch Ziff. I der V des EDI vom 1. Febr. 2017, mit Wirkung seit 1. März 2017 (AS 2017 633).
+[^238]: Eingefügt durch Ziff. I der V des EDI vom 21. Okt. 2015 (AS 2015 4189). Fassung gemäss Ziff. I der V des EDI vom 1. Febr. 2017, in Kraft seit 1. März 2017 (AS 2017 633).
+[^239]: Ursprünglich: Art. 34a. Eingefügt durch Ziff. I der V des EDI vom 29. April 2015 (AS 2015 1359). Fassung gemäss Ziff. I der V des EDI vom 22. Sept. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 571).
+[^240]: Eingefügt durch Ziff. I der V des EDI vom 29. April 2015 (AS 2015 1359). Fassung gemäss Ziff. I der V des EDI vom 22. Sept. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 571).
+[^241]: Siehe auch die UeB Änd. 29.11.2023 am Schluss des Textes.
 [^242]: Fassung gemäss Ziff. I der V des EDI vom 29. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 807).
-[^243]: Eingefügt durch Ziff. I der V des EDI vom 29. April 2015, in Kraft seit 1. Juni 2015 (AS 2015 1359).
-[^244]: Fassung gemäss Ziff. I der V des EDI vom 22. Sept. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 571).
-[^245]: Eingefügt durch Ziff. I der V des EDI vom 29. April 2015, in Kraft seit 1. Juni 2015 (AS 2015 1359). Siehe auch die UeB Änd. 29.4.2015, Änd. 1.2.2017 und Änd. 22.9.2023 am Ende dieses Textes.
-[^246]: Fassung gemäss Ziff. I der V des EDI vom 1. Febr. 2017, in Kraft seit 1. März 2017 (AS 2017 633).
-[^247]: Aufgehoben durch Ziff. I der V des EDI vom 1. Febr. 2017, mit Wirkung seit 1. März 2017 (AS 2017 633).
-[^248]: Eingefügt durch Ziff. I der V des EDI vom 8. Juni 2021, in Kraft seit 1. Juli 2021 (AS 2021 392).
-[^249]: Eingefügt durch Ziff. I der V des EDI vom 21. Okt. 2015, in Kraft seit 15. Nov. 2015 (AS 2015 4189). Siehe auch die UeB dieser Änd. am Ende dieses Textes.
-[^250]: Fassung gemäss Ziff. I der V des EDI vom 1. Febr. 2017, in Kraft seit 1. März 2017 (AS 2017 633).
-[^251]: Eingefügt durch Ziff. I der V des EDI vom 22. Sept. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 571). Siehe auch die UeB Änd. 22.9.2023 am Ende dieses Textes.
-[^252]: Eingefügt durch Ziff. I der V des EDI vom 29. April 2015, in Kraft seit 1. Juni 2015 (AS 2015 1359). Siehe auch die UeB der Änd. 29.4.15 und 1.2.2017 am Ende dieses Textes.
-[^253]: Aufgehoben durch Ziff. I der V des EDI vom 1. Febr. 2017, mit Wirkung seit 1. März 2017 (AS 2017 633).
-[^254]: Eingefügt durch Ziff. I der V des EDI vom 29. April 2015 (AS 2015 1359). Fassung gemäss Ziff. I der V des EDI vom 1. Febr. 2017, in Kraft seit 1. März 2017 (AS 2017 633). Siehe auch die UeB dieser Änd. am Ende dieses Textes.
-[^255]: Fassung gemäss Ziff. I der V des EDI vom 22. Sept. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 571).
-[^256]: Eingefügt durch Ziff. I der V des EDI vom 29. April 2015 (AS 2015 1359). Aufgehoben durch Ziff. I der V des EDI vom 22. Sept. 2023, mit Wirkung seit 1. Jan. 2024 (AS 2023 571).
-[^257]: Eingefügt durch Ziff. I der V des EDI vom 29. April 2015, in Kraft seit 1. Juni 2015 (AS 2015 1359). Siehe auch die UeB dieser Änd. am Ende dieses Textes.
-[^258]: Fassung gemäss Ziff. I der V des EDI vom 1. Febr. 2017, in Kraft seit 1. März 2017 (AS 2017 633).
-[^259]: Fassung gemäss Ziff. I der V des EDI vom 22. Sept. 2023, in Kraft vom 1. Jan. 2024 bis zum 31. Dez. 2024, verlängert bis zum 31. Dez. 2025 und bis zum 31. Dez. 2026 (AS 2023 571, 807 Ziff. IV Abs. 5; AS 2024 788 Ziff. III Abs. 2; 2025 851 Ziff. III Abs. 3).
-[^260]: Eingefügt durch Ziff. I der V des EDI vom 27. Nov. 2000 (AS 2000 3088). Aufgehoben durch Ziff. I der V des EDI vom 29. April 2015, mit Wirkung seit 1. Juni 2015 (AS 2015 1359).
-[^261]: Eingefügt durch Ziff. I der V vom 2. Juli 2002 (AS 2002 3013). Aufgehoben durch Ziff. I der V des EDI vom 29. April 2015, mit Wirkung seit 1. Juni 2015 (AS 2015 1359).
-[^262]: Eingefügt durch Ziff. I der V des EDI vom 30. Juni 2010 (AS 2010 3249). Aufgehoben durch Ziff. I der V des EDI vom 29. April 2015, mit Wirkung seit 1. Juni 2015 (AS 2015 1359).
-[^263]: Fassung gemäss Ziff. I der V des EDI vom 26. April 2006, in Kraft seit 10. Mai 2006 (AS 2006 1757).
-[^264]: Fassung gemäss Ziff. I der V des EDI vom 22. Sept. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 571).
-[^265]: Fassung gemäss Ziff. I der V des EDI vom 8. Mai 2013, in Kraft seit 1. Juni 2013 (AS 2013 1357).
-[^266]: Fassung gemäss Ziff. I der V des EDI vom 29. April 2015, in Kraft seit 1. Juni 2015 (AS 2015 1359).
-[^267]: Eingefügt durch Ziff. I der V des EDI vom 26. April 2006 (AS 2006 1757). Fassung gemäss Ziff. I der V des EDI vom 1. Febr. 2017, in Kraft seit 1. März 2017 (AS 2017 633).
-[^268]: Eingefügt durch Ziff. I der V des EDI vom 26. April 2006 (AS 2006 1757). Fassung gemäss Ziff. I der V des EDI vom 29. April 2015, in Kraft seit 1. Juni 2015 (AS 2015 1359).
-[^269]: Fassung gemäss Ziff. I der V des EDI vom 1. Febr. 2017, in Kraft seit 1. März 2017 (AS 2017 633).
-[^270]: Eingefügt durch Ziff. I der V des EDI vom 26. April 2006 (AS 2006 1757). Aufgehoben durch Ziff. I der V des EDI vom 24. Sept. 2007, mit Wirkung seit 1. Okt. 2007 (AS 2007 4443 4633).
-[^271]: Eingefügt durch Ziff. I der V des EDI vom 26. April 2006, in Kraft seit 10. Mai 2006 (AS 2006 1757).
-[^272]: Aufgehoben durch Ziff. I der V des EDI vom 29. April 2015, mit Wirkung seit 1. Juni 2015 (AS 2015 1359).
-[^273]: Eingefügt durch Ziff. I der V des EDI vom 29. April 2015, in Kraft seit 1. Juni 2015 (AS 2015 1359).
-[^274]: Fassung gemäss Ziff. I der V des EDI vom 1. Febr. 2017, in Kraft seit 1. März 2017 (AS 2017 633).
-[^275]: Ursprünglich: Art. 35a. Eingefügt durch Ziff. I der V des EDI vom 27. Nov. 2000 (AS 2000 3088). Fassung gemäss Ziff. I der V des EDI vom 8. Dez. 2023, in Kraft seit 1. Juli 2024 (AS 2023 773). Siehe auch die UeB am Schluss des Textes.
-[^276]: Eingefügt durch Ziff. I der V des EDI vom 9. Nov. 2005 (AS 2006 23). Fassung gemäss Ziff. I der V des EDI vom 2. Febr. 2011, in Kraft seit 1. März 2011 (AS 2011 657).
-[^277]: Eingefügt durch Ziff. I der V des EDI vom 1. Feb. 2017 (AS 2017 633). Fassung gemäss Ziff. I der V des EDI vom 22. Sept. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 571).
-[^278]: Fassung gemäss Ziff. I der V des EDI vom 8. Dez. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 773).
-[^279]: Eingefügt durch Ziff. I der V des EDI vom 22. Sept. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 571).
-[^280]: Fassung gemäss Ziff. I der V des EDI vom 8. Dez. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 773).
-[^281]: Aufgehoben durch Ziff. I der V vom 2. Juli 2002, mit Wirkung seit 1. Juli 2002 (AS 2002 3013).
-[^282]: Aufgehoben durch Ziff. I der V des EDI vom 23. Juni 2021, mit Wirkung seit 1. Jan. 2022 (AS 2021 440).
-[^283]: Aufgehoben durch Ziff. I der V des EDI vom 29. Juni 1999, mit Wirkung seit 1. Jan. 2000 (AS 1999 2517).
-[^284]: Fassung gemäss Ziff. I der V des EDI vom 2. Dez. 2025, in Kraft seit 1. Jan. 2026 (AS 2025 851).
-[^285]: www.bag.admin.ch > Versicherungen > Krankenversicherung > Leistungen und Tarife > Analysenliste (AL) > Laboratorien und Laborleiter > Weitere Informationen > Dokumente > Anforderungen an die Hochschulausbildung.
-[^286]: Eingefügt durch Ziff. I der V des EDI vom 2. Dez. 2025, in Kraft seit 1. Jan. 2026 (AS 2025 851).
-[^287]: Fassung gemäss Ziff. I der V des EDI vom 16. Mai 2014, in Kraft seit 1. Juli 2014 (AS 2014 1251).
-[^288]: Fassung gemäss Ziff. I der V des EDI vom 9. Dez. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 4933).
-[^289]: Aufgehoben durch Ziff. I der V des EDI vom 4. April 2007, mit Wirkung seit 1. April 2007 (AS 2007 1367).
-[^290]: Fassung gemäss Ziff. I der V des EDI vom 9. Dez. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 4933).
-[^291]: Fassung gemäss Ziff. I der V des EDI vom 29. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 807).
-[^292]: SR 810.12
-[^293]: Fassung gemäss Ziff. I der V des EDI vom 29. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 807).
-[^294]: [AS 1965 127; 1970 949; 1971 1714; 1986 1487 Ziff. II]
-[^295]: [AS 1965 425; 1968 1012; 1974 688; 1986 891]
-[^296]: [AS 1965 613; 1986 1487 Ziff. II]
-[^297]: [AS 1965 1199; 1986 1487 Ziff. II; 1988 973]
-[^298]: [AS 1965 1201; 1968 798; 1971 1262; 1986 1487 Ziff. II; 1988 2012; 1993 349; 1995 890]
-[^299]: [AS 1986 87]
-[^300]: [AS 1991 519; 1995 891]
-[^301]: [AS 1968 1496; 1986 1487]
-[^302]: [AS 1990 127; 1991 959; 1994 765]
-[^303]: [AS 1989 374; 1995 750, 3688]
-[^304]: Aufgehoben durch Ziff. I der V des EDI vom 27. Nov. 2000, mit Wirkung seit 1. Jan. 2001 (AS 2000 3088).
-[^305]: Fassung gemäss Ziff. I der V des EDI vom 26. Febr. 1996, in Kraft seit 1. Juni 1996 (AS 1996 1232).
-[^306]: Aufgehoben durch Ziff. I der V des EDI vom 15. Jan. 1996, mit Wirkung seit 1. Mai 1996 (AS 1996 909).
-[^307]: Aufgehoben durch Ziff. I der V des EDI vom 26. Febr. 1996, mit Wirkung seit 1. Juni 1996 (AS 1996 1232).
-[^308]: AS 2003 5283
-[^309]: In der AS nicht veröffentlicht. Das Reglement kann beim Bundesamt für Gesundheit eingesehen werden.
-[^310]: AS 2006 21
-[^311]: AS 2006 2957
-[^312]: AS 2006 23
-[^313]: In Kraft seit 1. Juli 2006.
-[^314]: Aufgehoben durch Ziff. I der V des EDI vom 5. Dez. 2011, mit Wirkung seit 1. Jan. 2012 (AS 2011 6487).
-[^315]: AS 2007 1367
-[^316]: AS 2007 4443
-[^317]: AS 2010 3249
-[^318]: AS 2011 657
-[^319]: Anwendbar vom 1. Mai 2012 bis zum 31. Dez. 2014 (AS 2012 1769 Ziff. III Abs. 2).
-[^320]: AS 2015 1359
-[^321]: Fassung gemäss Ziff. I der V des EDI vom 21. März 2016, in Kraft seit 1. Mai 2016 (AS 2016 1177).
-[^322]: AS 2015 4189
-[^323]: Aufgehoben durch Ziff. I der V des EDI vom 21. März 2016, mit Wirkung seit 1. Mai 2016 (AS 2016 1177).
-[^324]: AS 2017 633
-[^325]: AS 2019 2145
-[^326]: Eingefügt durch Ziff. I der V des EDI vom 7. Febr. 2020, in Kraft seit 1. Juli 2020 (AS 2020 529).
-[^327]: Eingefügt durch Ziff. I der V des EDI vom 29. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 807).
-[^328]: Eingefügt durch Ziff. I der V des EDI vom 2. Dez. 2025, in Kraft seit 1. Jan. 2026 (AS 2025 851).
-[^329]: AS 2021 189. Aufgehoben durch Ziff. I der V des EDI vom 23. Juni 2021, mit Wirkung seit 1. Juli 2022 (AS 2021 440).
-[^330]: AS 2021 440
-[^331]: AS 2023 195
-[^332]: AS 2023 571
-[^333]: AS 2023 807
-[^334]: AS 2023 195
-[^335]: AS 2023 773
-[^336]: Der Inhalt dieses Anhangs wird in der AS und in der SR nur durch Verweis veröffentlicht. Er kann abgerufen werden unter: https://fedlex.data.admin.ch/eli/oc/2025/851 > Allgemeine Informationen > Umfang der Veröffentlichung > Veröffentlichung eines Textteils durch Verweis.
+[^243]: Fassung gemäss Ziff. I der V des EDI vom 29. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 807).
+[^244]: Eingefügt durch Ziff. I der V des EDI vom 29. April 2015, in Kraft seit 1. Juni 2015 (AS 2015 1359).
+[^245]: Fassung gemäss Ziff. I der V des EDI vom 22. Sept. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 571).
+[^246]: Eingefügt durch Ziff. I der V des EDI vom 29. April 2015, in Kraft seit 1. Juni 2015 (AS 2015 1359). Siehe auch die UeB Änd. 29.4.2015, Änd. 1.2.2017 und Änd. 22.9.2023 am Ende dieses Textes.
+[^247]: Fassung gemäss Ziff. I der V des EDI vom 1. Febr. 2017, in Kraft seit 1. März 2017 (AS 2017 633).
+[^248]: Aufgehoben durch Ziff. I der V des EDI vom 1. Febr. 2017, mit Wirkung seit 1. März 2017 (AS 2017 633).
+[^249]: Eingefügt durch Ziff. I der V des EDI vom 8. Juni 2021, in Kraft seit 1. Juli 2021 (AS 2021 392).
+[^250]: Eingefügt durch Ziff. I der V des EDI vom 21. Okt. 2015, in Kraft seit 15. Nov. 2015 (AS 2015 4189). Siehe auch die UeB dieser Änd. am Ende dieses Textes.
+[^251]: Fassung gemäss Ziff. I der V des EDI vom 1. Febr. 2017, in Kraft seit 1. März 2017 (AS 2017 633).
+[^252]: Eingefügt durch Ziff. I der V des EDI vom 22. Sept. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 571). Siehe auch die UeB Änd. 22.9.2023 am Ende dieses Textes.
+[^253]: Eingefügt durch Ziff. I der V des EDI vom 29. April 2015, in Kraft seit 1. Juni 2015 (AS 2015 1359). Siehe auch die UeB der Änd. 29.4.15 und 1.2.2017 am Ende dieses Textes.
+[^254]: Aufgehoben durch Ziff. I der V des EDI vom 1. Febr. 2017, mit Wirkung seit 1. März 2017 (AS 2017 633).
+[^255]: Eingefügt durch Ziff. I der V des EDI vom 29. April 2015 (AS 2015 1359). Fassung gemäss Ziff. I der V des EDI vom 1. Febr. 2017, in Kraft seit 1. März 2017 (AS 2017 633). Siehe auch die UeB dieser Änd. am Ende dieses Textes.
+[^256]: Fassung gemäss Ziff. I der V des EDI vom 22. Sept. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 571).
+[^257]: Eingefügt durch Ziff. I der V des EDI vom 29. April 2015 (AS 2015 1359). Aufgehoben durch Ziff. I der V des EDI vom 22. Sept. 2023, mit Wirkung seit 1. Jan. 2024 (AS 2023 571).
+[^258]: Eingefügt durch Ziff. I der V des EDI vom 29. April 2015, in Kraft seit 1. Juni 2015 (AS 2015 1359). Siehe auch die UeB dieser Änd. am Ende dieses Textes.
+[^259]: Fassung gemäss Ziff. I der V des EDI vom 1. Febr. 2017, in Kraft seit 1. März 2017 (AS 2017 633).
+[^260]: Fassung gemäss Ziff. I der V des EDI vom 22. Sept. 2023, in Kraft vom 1. Jan. 2024 bis zum 31. Dez. 2024, verlängert bis zum 31. Dez. 2025 und bis zum 31. Dez. 2026 (AS 2023 571, 807 Ziff. IV Abs. 5; AS 2024 788 Ziff. III Abs. 2; 2025 851 Ziff. III Abs. 3).
+[^261]: Eingefügt durch Ziff. I der V des EDI vom 27. Nov. 2000 (AS 2000 3088). Aufgehoben durch Ziff. I der V des EDI vom 29. April 2015, mit Wirkung seit 1. Juni 2015 (AS 2015 1359).
+[^262]: Eingefügt durch Ziff. I der V vom 2. Juli 2002 (AS 2002 3013). Aufgehoben durch Ziff. I der V des EDI vom 29. April 2015, mit Wirkung seit 1. Juni 2015 (AS 2015 1359).
+[^263]: Eingefügt durch Ziff. I der V des EDI vom 30. Juni 2010 (AS 2010 3249). Aufgehoben durch Ziff. I der V des EDI vom 29. April 2015, mit Wirkung seit 1. Juni 2015 (AS 2015 1359).
+[^264]: Fassung gemäss Ziff. I der V des EDI vom 26. April 2006, in Kraft seit 10. Mai 2006 (AS 2006 1757).
+[^265]: Fassung gemäss Ziff. I der V des EDI vom 22. Sept. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 571).
+[^266]: Fassung gemäss Ziff. I der V des EDI vom 8. Mai 2013, in Kraft seit 1. Juni 2013 (AS 2013 1357).
+[^267]: Fassung gemäss Ziff. I der V des EDI vom 29. April 2015, in Kraft seit 1. Juni 2015 (AS 2015 1359).
+[^268]: Eingefügt durch Ziff. I der V des EDI vom 26. April 2006 (AS 2006 1757). Fassung gemäss Ziff. I der V des EDI vom 1. Febr. 2017, in Kraft seit 1. März 2017 (AS 2017 633).
+[^269]: Eingefügt durch Ziff. I der V des EDI vom 26. April 2006 (AS 2006 1757). Fassung gemäss Ziff. I der V des EDI vom 29. April 2015, in Kraft seit 1. Juni 2015 (AS 2015 1359).
+[^270]: Fassung gemäss Ziff. I der V des EDI vom 1. Febr. 2017, in Kraft seit 1. März 2017 (AS 2017 633).
+[^271]: Eingefügt durch Ziff. I der V des EDI vom 26. April 2006 (AS 2006 1757). Aufgehoben durch Ziff. I der V des EDI vom 24. Sept. 2007, mit Wirkung seit 1. Okt. 2007 (AS 2007 4443 4633).
+[^272]: Eingefügt durch Ziff. I der V des EDI vom 26. April 2006, in Kraft seit 10. Mai 2006 (AS 2006 1757).
+[^273]: Aufgehoben durch Ziff. I der V des EDI vom 29. April 2015, mit Wirkung seit 1. Juni 2015 (AS 2015 1359).
+[^274]: Eingefügt durch Ziff. I der V des EDI vom 29. April 2015, in Kraft seit 1. Juni 2015 (AS 2015 1359).
+[^275]: Fassung gemäss Ziff. I der V des EDI vom 1. Febr. 2017, in Kraft seit 1. März 2017 (AS 2017 633).
+[^276]: Ursprünglich: Art. 35a. Eingefügt durch Ziff. I der V des EDI vom 27. Nov. 2000 (AS 2000 3088). Fassung gemäss Ziff. I der V des EDI vom 8. Dez. 2023, in Kraft seit 1. Juli 2024 (AS 2023 773). Siehe auch die UeB am Schluss des Textes.
+[^277]: Eingefügt durch Ziff. I der V des EDI vom 9. Nov. 2005 (AS 2006 23). Fassung gemäss Ziff. I der V des EDI vom 2. Febr. 2011, in Kraft seit 1. März 2011 (AS 2011 657).
+[^278]: Eingefügt durch Ziff. I der V des EDI vom 1. Feb. 2017 (AS 2017 633). Fassung gemäss Ziff. I der V des EDI vom 22. Sept. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 571).
+[^279]: Fassung gemäss Ziff. I der V des EDI vom 8. Dez. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 773).
+[^280]: Eingefügt durch Ziff. I der V des EDI vom 22. Sept. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 571).
+[^281]: Fassung gemäss Ziff. I der V des EDI vom 8. Dez. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 773).
+[^282]: Aufgehoben durch Ziff. I der V vom 2. Juli 2002, mit Wirkung seit 1. Juli 2002 (AS 2002 3013).
+[^283]: Aufgehoben durch Ziff. I der V des EDI vom 23. Juni 2021, mit Wirkung seit 1. Jan. 2022 (AS 2021 440).
+[^284]: Aufgehoben durch Ziff. I der V des EDI vom 29. Juni 1999, mit Wirkung seit 1. Jan. 2000 (AS 1999 2517).
+[^285]: Fassung gemäss Ziff. I der V des EDI vom 2. Dez. 2025, in Kraft seit 1. Jan. 2026 (AS 2025 851).
+[^286]: www.bag.admin.ch > Versicherungen > Krankenversicherung > Leistungen und Tarife > Analysenliste (AL) > Laboratorien und Laborleiter > Weitere Informationen > Dokumente > Anforderungen an die Hochschulausbildung.
+[^287]: Eingefügt durch Ziff. I der V des EDI vom 2. Dez. 2025, in Kraft seit 1. Jan. 2026 (AS 2025 851).
+[^288]: Fassung gemäss Ziff. I der V des EDI vom 16. Mai 2014, in Kraft seit 1. Juli 2014 (AS 2014 1251).
+[^289]: Fassung gemäss Ziff. I der V des EDI vom 9. Dez. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 4933).
+[^290]: Aufgehoben durch Ziff. I der V des EDI vom 4. April 2007, mit Wirkung seit 1. April 2007 (AS 2007 1367).
+[^291]: Fassung gemäss Ziff. I der V des EDI vom 9. Dez. 2016, in Kraft seit 1. Jan. 2017 (AS 2016 4933).
+[^292]: Fassung gemäss Ziff. I der V des EDI vom 29. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 807).
+[^293]: SR 810.12
+[^294]: Fassung gemäss Ziff. I der V des EDI vom 29. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 807).
+[^295]: [AS 1965 127; 1970 949; 1971 1714; 1986 1487 Ziff. II]
+[^296]: [AS 1965 425; 1968 1012; 1974 688; 1986 891]
+[^297]: [AS 1965 613; 1986 1487 Ziff. II]
+[^298]: [AS 1965 1199; 1986 1487 Ziff. II; 1988 973]
+[^299]: [AS 1965 1201; 1968 798; 1971 1262; 1986 1487 Ziff. II; 1988 2012; 1993 349; 1995 890]
+[^300]: [AS 1986 87]
+[^301]: [AS 1991 519; 1995 891]
+[^302]: [AS 1968 1496; 1986 1487]
+[^303]: [AS 1990 127; 1991 959; 1994 765]
+[^304]: [AS 1989 374; 1995 750, 3688]
+[^305]: Aufgehoben durch Ziff. I der V des EDI vom 27. Nov. 2000, mit Wirkung seit 1. Jan. 2001 (AS 2000 3088).
+[^306]: Fassung gemäss Ziff. I der V des EDI vom 26. Febr. 1996, in Kraft seit 1. Juni 1996 (AS 1996 1232).
+[^307]: Aufgehoben durch Ziff. I der V des EDI vom 15. Jan. 1996, mit Wirkung seit 1. Mai 1996 (AS 1996 909).
+[^308]: Aufgehoben durch Ziff. I der V des EDI vom 26. Febr. 1996, mit Wirkung seit 1. Juni 1996 (AS 1996 1232).
+[^309]: AS 2003 5283
+[^310]: In der AS nicht veröffentlicht. Das Reglement kann beim Bundesamt für Gesundheit eingesehen werden.
+[^311]: AS 2006 21
+[^312]: AS 2006 2957
+[^313]: AS 2006 23
+[^314]: In Kraft seit 1. Juli 2006.
+[^315]: Aufgehoben durch Ziff. I der V des EDI vom 5. Dez. 2011, mit Wirkung seit 1. Jan. 2012 (AS 2011 6487).
+[^316]: AS 2007 1367
+[^317]: AS 2007 4443
+[^318]: AS 2010 3249
+[^319]: AS 2011 657
+[^320]: Anwendbar vom 1. Mai 2012 bis zum 31. Dez. 2014 (AS 2012 1769 Ziff. III Abs. 2).
+[^321]: AS 2015 1359
+[^322]: Fassung gemäss Ziff. I der V des EDI vom 21. März 2016, in Kraft seit 1. Mai 2016 (AS 2016 1177).
+[^323]: AS 2015 4189
+[^324]: Aufgehoben durch Ziff. I der V des EDI vom 21. März 2016, mit Wirkung seit 1. Mai 2016 (AS 2016 1177).
+[^325]: AS 2017 633
+[^326]: AS 2019 2145
+[^327]: Eingefügt durch Ziff. I der V des EDI vom 7. Febr. 2020, in Kraft seit 1. Juli 2020 (AS 2020 529).
+[^328]: Eingefügt durch Ziff. I der V des EDI vom 29. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 807).
+[^329]: Eingefügt durch Ziff. I der V des EDI vom 2. Dez. 2025, in Kraft seit 1. Jan. 2026 (AS 2025 851).
+[^330]: AS 2021 189. Aufgehoben durch Ziff. I der V des EDI vom 23. Juni 2021, mit Wirkung seit 1. Juli 2022 (AS 2021 440).
+[^331]: AS 2021 440
+[^332]: AS 2023 195
+[^333]: AS 2023 571
+[^334]: AS 2023 807
+[^335]: AS 2023 195
+[^336]: AS 2023 773
 [^337]: Der Inhalt dieses Anhangs wird in der AS und in der SR nur durch Verweis veröffentlicht. Er kann abgerufen werden unter: https://fedlex.data.admin.ch/eli/oc/2025/851 > Allgemeine Informationen > Umfang der Veröffentlichung > Veröffentlichung eines Textteils durch Verweis.
 [^338]: Der Inhalt dieses Anhangs wird in der AS und in der SR nur durch Verweis veröffentlicht. Er kann abgerufen werden unter: https://fedlex.data.admin.ch/eli/oc/2025/851 > Allgemeine Informationen > Umfang der Veröffentlichung > Veröffentlichung eines Textteils durch Verweis.
 [^339]: Der Inhalt dieses Anhangs wird in der AS und in der SR nur durch Verweis veröffentlicht. Er kann abgerufen werden unter: https://fedlex.data.admin.ch/eli/oc/2025/851 > Allgemeine Informationen > Umfang der Veröffentlichung > Veröffentlichung eines Textteils durch Verweis.
 [^340]: Der Inhalt dieses Anhangs wird in der AS und in der SR nur durch Verweis veröffentlicht. Er kann abgerufen werden unter: https://fedlex.data.admin.ch/eli/oc/2025/851 > Allgemeine Informationen > Umfang der Veröffentlichung > Veröffentlichung eines Textteils durch Verweis.
+[^341]: Der Inhalt dieses Anhangs wird in der AS und in der SR nur durch Verweis veröffentlicht. Er kann abgerufen werden unter: https://fedlex.data.admin.ch/eli/oc/2025/851 > Allgemeine Informationen > Umfang der Veröffentlichung > Veröffentlichung eines Textteils durch Verweis.
