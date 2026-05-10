@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/4964_4964_4964"
 title: "Ordinanza del DFI del 29 settembre 1995 sulle prestazioni dell'assicurazione obbligatoria delle cure medico-sanitarie (Ordinanza sulle prestazioni, OPre)"
 short: "OPre"
 lang: "it"
-version: "2026-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4964_4964_4964/20260101/it/xml/fedlex-data-admin-ch-eli-cc-1995-4964_4964_4964-20260101-it-xml-5.xml"
+version: "2026-05-11"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4964_4964_4964/20260511/it/xml/fedlex-data-admin-ch-eli-cc-1995-4964_4964_4964-20260511-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza del DFI<br>sulle prestazioni dell’assicurazione obbligatoria<br>dell
 
 (Ordinanza sulle prestazioni, OPre)[^1]
 
-del 29 settembre 1995 (Stato 1° gennaio 2026)
+del 29 settembre 1995 (Stato 11 maggio 2026)
 
 Il Dipartimento federale dell’interno (DFI),
 
@@ -532,7 +532,7 @@ L’assicurazione assume i costi delle seguenti vaccinazioni profilattiche secon
 - q. vaccinazione contro l’herpes zoster;
 - r. vaccinazione contro l’mpox;
 - s. vaccinazione contro i rotavirus;
-- t. vaccinazione contro il virus respiratorio sinciziale (RSV).
+- t.[^110] vaccinazione contro il virus respiratorio sinciziale (RSV).
 
 <sup>2</sup>
 
@@ -548,7 +548,7 @@ Per le vaccinazioni l’assicurazione assume i costi della consulenza vaccinale 
 
 <sup>5</sup> I costi delle vaccinazioni sono assunti soltanto se il vaccino utilizzato per il rispettivo gruppo di età e la rispettiva indicazione figura nell’elenco delle specialità e sono osservate le limitazioni ivi stabilite; sono fatte salve le vaccinazioni di cui al capoverso 1 lettere m ed r.
 
-###### Art. 12b[^110] Misure di profilassi di malattie
+###### Art. 12b[^111] Misure di profilassi di malattie
 
 L’assicurazione assume i costi delle seguenti misure di profilassi di malattie alle condizioni elencate:
 
@@ -556,54 +556,54 @@ L’assicurazione assume i costi delle seguenti misure di profilassi di malattie
 |---|---|
 | a. Profilassi alla vitamina K | Per i neonati (3 dosi). |
 | b. Profilassi del rachitismo mediante vitamina D | Durante il primo anno. |
-| c.[^111] Profilassi post-esposizione ad HIV | Secondo le raccomandazioni dell’UFSP del 24 novembre 2014 (Bollettino dell’UFSP n. 48, 2014)[^112]. Se effettuato per motivi professionali, i costi non sono assunti dall’assicurazione. |
-| d.[^113] Immunizzazione passiva post-esposizione | Secondo le raccomandazioni dell’UFSP e della CFV (direttive e raccomandazioni «immunizzazione passiva post-esposizione» dell’ottobre 2004)[^114]. Se effettuato per motivi professionali, i costi non sono assunti dall’assicurazione. |
-| e.[^115] Mastectomia e/o annessectomia <br>profilattica | Per le portatrici di mutazioni o delezioni del gene con un rischio di cancro al seno e/o di cancro dell’ovaia molto elevato, o per le donne con rischio individuale comparabile. La condizione per l’assunzione dei costi è una consulenza genetica secondo l’articolo 12*d* lettera f. Oltre alla predisposizione genetica, occorre prendere in considerazione l’età della persona oggetto della consulenza nonché eventuali malattie tumorali già insorte in essa o nei suoi familiari di primo o di secondo grado. Indicazione adattata al rischio e all’età secondo il documento di riferimento «Rischio familiare molto elevato di cancro al seno e dell’ovaia» dell’UFSP del 10 novembre 2023[^116]. |
-| f.[^117] Vaccinazione passiva con Epatite B-Immunglobuline | Per i neonati di madri HBsAg-positive. |
-| g.[^118] Anticorpi monoclonali per la profilassi dell’RSV | Con un anticorpo monoclonale umanizzato. 1. Indicazione per tutti i bambini fino a 1 anno e per i bambini fino ai 2 anni con maggiore rischio di malattia grave da RSV secondo le raccomandazioni «Consensus statement / recommendation on the prevention of respiratory syncytial virus (RSV) infections with the monoclonal antibody Nirsevimab (Beyfortus®)» del gruppo di lavoro interdisciplinare Nirsevimab composto da membri di Pediatria Svizzera, di Kinderärzte Schweiz, del Gruppo malattie infettive pediatriche della Svizzera (Pediatric Infectious disease Group of Switzerland, PIGS), della Società svizzera di neonatologia (SSN), della Società svizzera di pneumologia pediatrica (SSPP), della Società svizzera di ginecologia e ostetricia (SSGO), della Società svizzera di neuropediatria, della CFV e dell’UFSP, del gennaio 2024[^119]. I costi della vaccinazione preventiva della madre contro l’RSV ai fini dell’immunizzazione passiva del neonato non sono assunti dall’assicurazione, eccetto quando:la nascita avviene entro 14 giorni dalla somministrazione del vaccino;si verifica un parto prematuro prima della 37<sup>a</sup> settimana di età gestazionale;sussistono motivi di ordine medico per la madre o per il neonato, come un’immunosoppressione materna, infezioni da HIV con carica virale non soppressa, una nota allergia materna a un componente del vaccino, un rischio di perdita dell’immunità umorale (in seguito a bypass cardiopolmonare, a ossigenazione extracorporea a membrana o a plasmaferesi) o una comorbilità che secondo il medico specialista curante comporta il rischio di contrarre una malattia da RSV potenzialmente letale.2. Indicazione secondo le raccomandazioni «Dichiarazione di consenso e raccomandazioni per la prevenzione delle infezioni da virus respiratorio sinciziale (RSV) con l’anticorpo monoclonale umanizzato palivizumab (Synagis®) (aggiornamento 2016)»[^120] del gruppo di lavoro interdisciplinare composto da membri del PIGS, della SSPP, della Società svizzera di cardiologia pediatrica (SSCP) e della SSN.Per i bambini nati prematuri e affetti da displasia broncopolmonare: indicazione da parte di un medico specializzato in pediatria con formazione approfondita in neonatologia (programma di perfezionamento del 1° luglio 2015, riveduto il 17 giugno 2021[^121]) o pneumologia pediatrica (programma di perfezionamento del 1° luglio 2004, riveduto il 16 giugno 2016[^122]).Per i bambini affetti da vizio cardiaco congenito emodinamicamente significativo: indicazione da parte di un medico specializzato in pediatria con formazione approfondita in cardiologia pediatrica (programma di perfezionamento del 1° luglio 2004, riveduto il 16 giugno 2016[^123]). |
-| h.[^124] Immunizzazione passiva con anticorpi anti-COVID-19 | Per le persone immunodeficienti con la massima priorità per la terapia di immunizzazione passiva secondo il «Position paper on the use of monoclonal antibodies against SARS-CoV-2 as passive immunisation treatments in severely immunocompromised persons in Switzerland», versione del 26 aprile 2022[^125], e per le persone con malattia falciforme. Sono assunti unicamente i costi per i preparati di anticorpi che hanno l’autorizzazione richiesta per le indicazioni in questione. |
-| i.[^126] Profilassi pre-esposizione ad HIV | 1. Da parte dei medici partecipanti al programma «SwissPrEPared» sotto la direzione dell’Istituto di epidemiologia, biostatistica e prevenzione dell’Università di Zurigo.2. Indicazioni secondo il documento di riferimento dell’UFSP «Profilassi pre-esposizione ad HIV (HIV-PrEP)» dell’11 marzo 2024[^127].La prestazione comprende il medicamento, le consultazioni mediche necessarie e le analisi di laboratorio secondo il documento di riferimento dell’UFSP «Profilassi pre-esposizione ad HIV (HIV-PrEP)» dell’11 marzo 2024.3. Le analisi di laboratorio secondo l’elenco delle analisi.4. L’obbligo di assunzione delle prestazioni è subordinato all’onere della valutazione.5. Se effettuata per motivi di medicina di viaggio, i costi non sono assunti dall’assicurazione. |
+| c.[^112] Profilassi post-esposizione ad HIV | Secondo le raccomandazioni dell’UFSP del 24 novembre 2014 (Bollettino dell’UFSP n. 48, 2014)[^113]. Se effettuato per motivi professionali, i costi non sono assunti dall’assicurazione. |
+| d.[^114] Immunizzazione passiva post-esposizione | Secondo le raccomandazioni dell’UFSP e della CFV (direttive e raccomandazioni «immunizzazione passiva post-esposizione» dell’ottobre 2004)[^115]. Se effettuato per motivi professionali, i costi non sono assunti dall’assicurazione. |
+| e.[^116] Mastectomia e/o annessectomia <br>profilattica | Per le portatrici di mutazioni o delezioni del gene con un rischio di cancro al seno e/o di cancro dell’ovaia molto elevato, o per le donne con rischio individuale comparabile. La condizione per l’assunzione dei costi è una consulenza genetica secondo l’articolo 12*d* lettera f. Oltre alla predisposizione genetica, occorre prendere in considerazione l’età della persona oggetto della consulenza nonché eventuali malattie tumorali già insorte in essa o nei suoi familiari di primo o di secondo grado. Indicazione adattata al rischio e all’età secondo il documento di riferimento «Rischio familiare molto elevato di cancro al seno e dell’ovaia» dell’UFSP del 10 novembre 2023[^117]. |
+| f.[^118] Vaccinazione passiva con Epatite B-Immunglobuline | Per i neonati di madri HBsAg-positive. |
+| g.[^119] Anticorpi monoclonali per la profilassi dell’RSV | Con un anticorpo monoclonale umanizzato. 1. Indicazione per tutti i bambini fino a 1 anno e per i bambini fino ai 2 anni con maggiore rischio di malattia grave da RSV secondo le raccomandazioni «Consensus statement / recommendation on the prevention of respiratory syncytial virus (RSV) infections with the monoclonal antibody Nirsevimab (Beyfortus®)» del gruppo di lavoro interdisciplinare Nirsevimab composto da membri di Pediatria Svizzera, di Kinderärzte Schweiz, del Gruppo malattie infettive pediatriche della Svizzera (Pediatric Infectious disease Group of Switzerland, PIGS), della Società svizzera di neonatologia (SSN), della Società svizzera di pneumologia pediatrica (SSPP), della Società svizzera di ginecologia e ostetricia (SSGO), della Società svizzera di neuropediatria, della CFV e dell’UFSP, del gennaio 2024[^120]. I costi della vaccinazione preventiva della madre contro l’RSV ai fini dell’immunizzazione passiva del neonato non sono assunti dall’assicurazione, eccetto quando:la nascita avviene entro 14 giorni dalla somministrazione del vaccino;si verifica un parto prematuro prima della 37<sup>a</sup> settimana di età gestazionale;sussistono motivi di ordine medico per la madre o per il neonato, come un’immunosoppressione materna, infezioni da HIV con carica virale non soppressa, una nota allergia materna a un componente del vaccino, un rischio di perdita dell’immunità umorale (in seguito a bypass cardiopolmonare, a ossigenazione extracorporea a membrana o a plasmaferesi) o una comorbilità che secondo il medico specialista curante comporta il rischio di contrarre una malattia da RSV potenzialmente letale.2. Indicazione secondo le raccomandazioni «Dichiarazione di consenso e raccomandazioni per la prevenzione delle infezioni da virus respiratorio sinciziale (RSV) con l’anticorpo monoclonale umanizzato palivizumab (Synagis®) (aggiornamento 2016)»[^121] del gruppo di lavoro interdisciplinare composto da membri del PIGS, della SSPP, della Società svizzera di cardiologia pediatrica (SSCP) e della SSN.Per i bambini nati prematuri e affetti da displasia broncopolmonare: indicazione da parte di un medico specializzato in pediatria con formazione approfondita in neonatologia (programma di perfezionamento del 1° luglio 2015, riveduto il 17 giugno 2021[^122]) o pneumologia pediatrica (programma di perfezionamento del 1° luglio 2004, riveduto il 16 giugno 2016[^123]).Per i bambini affetti da vizio cardiaco congenito emodinamicamente significativo: indicazione da parte di un medico specializzato in pediatria con formazione approfondita in cardiologia pediatrica (programma di perfezionamento del 1° luglio 2004, riveduto il 16 giugno 2016[^124]). |
+| h.[^125] Immunizzazione passiva con anticorpi anti-COVID-19 | Per le persone immunodeficienti con la massima priorità per la terapia di immunizzazione passiva secondo il «Position paper on the use of monoclonal antibodies against SARS-CoV-2 as passive immunisation treatments in severely immunocompromised persons in Switzerland», versione del 26 aprile 2022[^126], e per le persone con malattia falciforme. Sono assunti unicamente i costi per i preparati di anticorpi che hanno l’autorizzazione richiesta per le indicazioni in questione. |
+| i.[^127] Profilassi pre-esposizione ad HIV | 1. Da parte dei medici partecipanti al programma «SwissPrEPared» sotto la direzione dell’Istituto di epidemiologia, biostatistica e prevenzione dell’Università di Zurigo.2. Indicazioni secondo il documento di riferimento dell’UFSP «Profilassi pre-esposizione ad HIV (HIV-PrEP)» dell’11 marzo 2024[^128].La prestazione comprende il medicamento, le consultazioni mediche necessarie e le analisi di laboratorio secondo il documento di riferimento dell’UFSP «Profilassi pre-esposizione ad HIV (HIV-PrEP)» dell’11 marzo 2024.3. Le analisi di laboratorio secondo l’elenco delle analisi.4. L’obbligo di assunzione delle prestazioni è subordinato all’onere della valutazione.5. Se effettuata per motivi di medicina di viaggio, i costi non sono assunti dall’assicurazione. |
 
-###### Art. 12c[^128] Esami sullo stato di salute generale
+###### Art. 12c[^129] Esami sullo stato di salute generale
 
 L’assicurazione assume i costi dei seguenti esami sullo stato di salute generale:
 
 | Misura | Condizione |
 |---|---|
-| a.[^129] Esame dello stato di salute e dello sviluppo del fanciullo in età prescolare | Secondo le liste di controllo «Esami preventivi» della Società svizzera di pediatria (4<sup>a</sup> edizione, Berna 2011[^130]). L’assunzione dei costi è prevista per al massimo otto esami. |
+| a.[^130] Esame dello stato di salute e dello sviluppo del fanciullo in età prescolare | Secondo le liste di controllo «Esami preventivi» della Società svizzera di pediatria (4<sup>a</sup> edizione, Berna 2011[^131]). L’assunzione dei costi è prevista per al massimo otto esami. |
 
-###### Art. 12d[^131] Misure per l’individuazione precoce di malattie in determinati gruppi a rischio
+###### Art. 12d[^132] Misure per l’individuazione precoce di malattie in determinati gruppi a rischio
 
 <sup>1</sup> L’assicurazione assume i costi delle seguenti misure per l’individuazione precoce di malattie in determinati gruppi a rischio alle condizioni elencate:
 
 | Misura | Condizione |
 |---|---|
-| a.[^132] Test HIV | Per i neonati di madri sieropositive. Per le altre persone, secondo la direttiva dell’UFSP del 18 maggio 2015[^133] «Test dell’HIV e consulenza su iniziativa del medico» (non disponibile in italiano). |
+| a.[^133] Test HIV | Per i neonati di madri sieropositive. Per le altre persone, secondo la direttiva dell’UFSP del 18 maggio 2015[^134] «Test dell’HIV e consulenza su iniziativa del medico» (non disponibile in italiano). |
 | b. Colonoscopia | In caso di cancro del colon in famiglia (ne sono stati affetti almeno 3 parenti di primo grado o uno prima dell’età di 30 anni). |
 | c. Esame della pelle | In caso di rischio accresciuto di melanoma in famiglia (melanoma riscontrato in un parente di primo grado). |
-| d.[^134] Mammografia digitale, <br>RMN mammaria | [tab]1.[^135] Per le donne con un rischio familiare di cancro del seno medio o molto elevato o con rischio individuale comparabile. Classificazione del rischio mediante modelli di calcolo del rischio (p. es. IBIS, CanRisk)La condizione per la classificazione nella categoria «rischio molto elevato» è una consulenza genetica secondo la lettera f. Indicazione, frequenza e metodo d’indagine adeguato al rischio e all’età secondo il documento di riferimento dell’UFSP «Protocollo di monitoraggio» (stato al 01/2021)[^136]. Il primo esame deve essere preceduto da un colloquio approfondito con spiegazioni e consulenza, che va documentato.2. Indicazione, colloquio con spiegazioni e consulenza nonché esecuzione della sorveglianza e ulteriori consulenza ed esame in caso di risultati anomali da parte di un centro di senologia certificato che soddisfi i requisiti secondo i «Criteri di qualità per la certificazione dei centri di senologia» della Lega svizzera contro il cancro e della Società svizzera di senologia, dell’ottobre 2014[^137], secondo le raccomandazioni «The requirements of a specialist Breast Centre» della European Society of Breast Cancer Specialists (EUSOMA)*,* pubblicate il 19 agosto 2013[^138], o secondo i criteri contenuti nell’«Erhebungsbogen Brustkrebszentren» della Deutsche Krebsgesellschaft e della Deutsche Gesellschaft für Senologie del 14 luglio 2016[^139].A titolo sussidiario gli esami mediante formazione d’immagini possono essere effettuati anche da fornitori di prestazioni che collaborano su base contrattuale con un centro di senologia certificato.Se l’esame deve essere eseguito in un altro centro, va precedentemente richiesta la garanzia speciale dell’assicuratore il quale tiene conto della raccomandazione del medico di fiducia. |
+| d.[^135] Mammografia digitale, <br>RMN mammaria | [tab]1.[^136] Per le donne con un rischio familiare di cancro del seno medio o molto elevato o con rischio individuale comparabile. Classificazione del rischio mediante modelli di calcolo del rischio (p. es. IBIS, CanRisk)La condizione per la classificazione nella categoria «rischio molto elevato» è una consulenza genetica secondo la lettera f. Indicazione, frequenza e metodo d’indagine adeguato al rischio e all’età secondo il documento di riferimento dell’UFSP «Protocollo di monitoraggio» (stato al 01/2021)[^137]. Il primo esame deve essere preceduto da un colloquio approfondito con spiegazioni e consulenza, che va documentato.2. Indicazione, colloquio con spiegazioni e consulenza nonché esecuzione della sorveglianza e ulteriori consulenza ed esame in caso di risultati anomali da parte di un centro di senologia certificato che soddisfi i requisiti secondo i «Criteri di qualità per la certificazione dei centri di senologia» della Lega svizzera contro il cancro e della Società svizzera di senologia, dell’ottobre 2014[^138], secondo le raccomandazioni «The requirements of a specialist Breast Centre» della European Society of Breast Cancer Specialists (EUSOMA)*,* pubblicate il 19 agosto 2013[^139], o secondo i criteri contenuti nell’«Erhebungsbogen Brustkrebszentren» della Deutsche Krebsgesellschaft e della Deutsche Gesellschaft für Senologie del 14 luglio 2016[^140].A titolo sussidiario gli esami mediante formazione d’immagini possono essere effettuati anche da fornitori di prestazioni che collaborano su base contrattuale con un centro di senologia certificato.Se l’esame deve essere eseguito in un altro centro, va precedentemente richiesta la garanzia speciale dell’assicuratore il quale tiene conto della raccomandazione del medico di fiducia. |
 | e. Test di contrattura muscolare in vitro in esito alla diagnosi di una predisposizione all’ipertermia maligna | Per persone che, durante un’anestesia, hanno presentato un episodio sospetto d’ipertermia maligna e per i consanguinei di primo grado di persone per le quali un’ipertermia maligna sotto anestesia è conosciuta ed è documentata una predisposizione all’ipertermia maligna. In un centro riconosciuto dall’European Malignant Hyperthermia Group. |
-| f.[^140] Consulenza genetica, indicazione per le analisi genetiche e prescrizione delle relative analisi di laboratorio in conformità dell’elenco delle analisi (EA), in caso di sospetta predisposizione a una malattia cancerogena ereditaria | A pazienti e familiari di primo grado di pazienti affetti da:– una sindrome ereditaria di cancro al seno e dell’ovaia– poliposi del colon/forma attenuata di poliposi del colon– sindrome ereditaria del carcinoma non poliposo del colon (hereditary non polypotic colon cancer HNPCC)– retinoblastoma. Da parte di medici specializzati in medicina genetica o di membri del «Network for Cancer Predisposition Testing and Counseling» del Gruppo svizzero di ricerca clinica sul cancro (SAAK) in grado di dimostrare di aver svolto una collaborazione scientifica con un medico specializzato in medicina genetica. |
-| g.[^141] Consulenza genetica, indicazione per le analisi genetiche e prescrizione delle relative analisi di laboratorio in conformità con l’elenco delle analisi (EA), in caso di sospetta predisposizione alla por-firia epatica acuta (porfiria intermittente acuta, porfiria variegata o coproporfiria ereditaria) | I familiari delle persone affette da una malattia sintomatica e comprovata che presentano un rischio quantomeno del 12,5 per cento di ereditare questa malattia genetica. |
+| f.[^141] Consulenza genetica, indicazione per le analisi genetiche e prescrizione delle relative analisi di laboratorio in conformità dell’elenco delle analisi (EA), in caso di sospetta predisposizione a una malattia cancerogena ereditaria | A pazienti e familiari di primo grado di pazienti affetti da:– una sindrome ereditaria di cancro al seno e dell’ovaia– poliposi del colon/forma attenuata di poliposi del colon– sindrome ereditaria del carcinoma non poliposo del colon (hereditary non polypotic colon cancer HNPCC)– retinoblastoma. Da parte di medici specializzati in medicina genetica o di membri del «Network for Cancer Predisposition Testing and Counseling» del Gruppo svizzero di ricerca clinica sul cancro (SAAK) in grado di dimostrare di aver svolto una collaborazione scientifica con un medico specializzato in medicina genetica. |
+| g.[^142] Consulenza genetica, indicazione per le analisi genetiche e prescrizione delle relative analisi di laboratorio in conformità con l’elenco delle analisi (EA), in caso di sospetta predisposizione alla por-firia epatica acuta (porfiria intermittente acuta, porfiria variegata o coproporfiria ereditaria) | I familiari delle persone affette da una malattia sintomatica e comprovata che presentano un rischio quantomeno del 12,5 per cento di ereditare questa malattia genetica. |
 
-<sup>2</sup> Se per l’attribuzione a un gruppo a rischio è presupposto un determinato grado di parentela con una o più persone malate, questo grado di parentela deve essere accertato in base a dati anamnestici in senso medico-biologico.[^142]
+<sup>2</sup> Se per l’attribuzione a un gruppo a rischio è presupposto un determinato grado di parentela con una o più persone malate, questo grado di parentela deve essere accertato in base a dati anamnestici in senso medico-biologico.[^143]
 
-###### Art. 12e[^143] Misure per l’individuazione precoce di malattie nella popolazione in generale
+###### Art. 12e[^144] Misure per l’individuazione precoce di malattie nella popolazione in generale
 
 L’assicurazione assume i costi delle seguenti misure per l’individuazione precoce di malattie nella popolazione in generale alle condizioni elencate:
 
 | Misura | Condizione |
 |---|---|
-| a.[^144] Screening di: fenilchetonuria, galattosemia, deficit in biotinidasi, sindrome adrenogenitale, ipotiroidismo congenito, carenza di acil-CoA deidrogenasi a catena media (MCAD), fibrosi cistica, aciduria glutarica di tipo 1, malattia delle urine a sciroppo d’acero, gravi deficienze immunitarie congenite, atrofia muscolare spinale. | Per i neonati. Analisi di laboratorio secondo l’Elenco delle analisi. |
-| b.[^145] Esame ginecologico preventivo, compreso lo striscio | I primi due esami, compreso lo striscio (in particolare test di Papanicolau per l’individuazione precoce del carcinoma della cervice, citologia in strato sottile per l’individuazione precoce del carcinoma della cervice con metodi ThinPrep oppure Autocyte Prep/SurePath), con frequenza annuale, successivamente ogni tre anni. Questa frequenza è valevole se i risultati sono normali, altrimenti frequenza degli esami secondo la valutazione clinica. Il test per il virus del papilloma umano nello screening della cervice è escluso dall’assunzione dei costi. |
-| c.[^146] Mammografia di diagnosi precoce | Dal compimento dei 50 anni, ogni due anni. Nell’ambito di un programma di diagnosi precoce del cancro del seno secondo l’ordinanza del 23 giugno 1999[^147] sulla garanzia della qualità dei programmi di diagnosi precoce del cancro del seno mediante mammografia. Per questa prestazione non è riscossa nessuna franchigia. |
-| d.[^148] Individuazione precoce del carcinoma del colon | Persone di età compresa tra i 50 e i 74 anni. Metodi d’esame:– identificazione di sangue occulto nelle feci, ogni due anni, analisi di laboratorio secondo l’elenco delle analisi (EA), colonscopia in caso di esito positivo; oppure– colonscopia, ogni dieci anni. Se l’esame si svolge nel quadro dei programmi nei Cantoni di Basilea Campagna, Basilea Città, Berna, Friburgo, Ginevra, dei Grigioni, del Giura, di Lucerna, Neuchâtel, San Gallo, Soletta, del Ticino, di Uri, Vaud o del Vallese, per la prestazione non è riscossa nessuna franchigia. |
+| a.[^145] Screening di: fenilchetonuria, galattosemia, deficit in biotinidasi, sindrome adrenogenitale, ipotiroidismo congenito, carenza di acil-CoA deidrogenasi a catena media (MCAD), fibrosi cistica, aciduria glutarica di tipo 1, malattia delle urine a sciroppo d’acero, gravi deficienze immunitarie congenite, atrofia muscolare spinale. | Per i neonati. Analisi di laboratorio secondo l’Elenco delle analisi. |
+| b.[^146] Esame ginecologico preventivo, compreso lo striscio | I primi due esami, compreso lo striscio (in particolare test di Papanicolau per l’individuazione precoce del carcinoma della cervice, citologia in strato sottile per l’individuazione precoce del carcinoma della cervice con metodi ThinPrep oppure Autocyte Prep/SurePath), con frequenza annuale, successivamente ogni tre anni. Questa frequenza è valevole se i risultati sono normali, altrimenti frequenza degli esami secondo la valutazione clinica. Il test per il virus del papilloma umano nello screening della cervice è escluso dall’assunzione dei costi. |
+| c.[^147] Mammografia di diagnosi precoce | Dal compimento dei 50 anni, ogni due anni. Nell’ambito di un programma di diagnosi precoce del cancro del seno secondo l’ordinanza del 23 giugno 1999[^148] sulla garanzia della qualità dei programmi di diagnosi precoce del cancro del seno mediante mammografia. Per questa prestazione non è riscossa nessuna franchigia. |
+| d.[^149] Individuazione precoce del carcinoma del colon | Persone di età compresa tra i 50 e i 74 anni. Metodi d’esame:– identificazione di sangue occulto nelle feci, ogni due anni, analisi di laboratorio secondo l’elenco delle analisi (EA), colonscopia in caso di esito positivo; oppure– colonscopia, ogni dieci anni. Se l’esame si svolge nel quadro dei programmi nei Cantoni di Basilea Campagna, Basilea Città, Berna, Friburgo, Ginevra, dei Grigioni, del Giura, di Lucerna, Neuchâtel, San Gallo, Soletta, del Ticino, di Uri, Vaud o del Vallese, per la prestazione non è riscossa nessuna franchigia. |
 
 ## Capitolo 4: Prestazioni specifiche di maternità
 
 ###### Art. 13 Esami di controllo
 
-In caso di maternità, l’assicurazione assume gli esami di controllo seguenti (art. 29 cpv. 2 lett. a LAMal[^149]):
+In caso di maternità, l’assicurazione assume gli esami di controllo seguenti (art. 29 cpv. 2 lett. a LAMal[^150]):
 
 | Misura | Condizione |
 |---|---|
@@ -611,16 +611,16 @@ In caso di maternità, l’assicurazione assume gli esami di controllo seguenti 
 | 1. Sette esami in caso di gravidanza normale | – *Prima consultazione:* anamnesi, esame clinico e vaginale, consigli, esame delle varici e degli edemi alle gambe. Prescrizione di analisi di laboratorio necessarie secondo l’elenco delle analisi (EA).*–* *Ulteriori consultazioni:* controllo dello stato di salute generale, in particolare del peso, della pressione sanguigna, dello stato del fondo, uroscopia e ascoltazione dei toni cardiaci fetali. Prescrizione di analisi di laboratorio necessarie secondo l’elenco delle analisi (EA). Consulenza approfondita sulla gravidanza, segnatamente se insorgono disturbi in relazione ad essa.– Se i controlli sono effettuati esclusivamente da medici, questi ultimi segnalano all’assicurata che un colloquio di consulenza con la levatrice secondo l’articolo 14 è opportuno nel secondo trimestre di gravidanza. |
 | 2. In caso di gravidanza a rischio | Ripetizione di esami secondo la valutazione clinica |
 | b. Controllo agli ultrasuoni |  |
-| 1.[^150] In caso di gravidanza normale: un esame di routine tra la 12<sup>a</sup> e la 14<sup>a</sup> settimana di gravidanza; un esame di routine tra la 20<sup>a</sup> e la 23<sup>a</sup> settimana di gravidanza | Dopo approfondito colloquio, con spiegazioni e consulenza, che dev’essere documentato. Effettuazione, secondo le «Raccomandazioni relative agli esami con ultrasuoni durante la gravidanza» della Società Svizzera di Ultrasuoni in Medicina (SSUM), Sezione ginecologia e ostetricia, 4<sup>a</sup> edizione (2019)[^151]. Solo da parte di medici con titolo di perfezionamento corrispondente al programma di formazione complementare del 28 maggio 1998 «Ultrasuoni in gravidanza (SSUM)», riveduto il 15 marzo 2012[^152]. |
+| 1.[^151] In caso di gravidanza normale: un esame di routine tra la 12<sup>a</sup> e la 14<sup>a</sup> settimana di gravidanza; un esame di routine tra la 20<sup>a</sup> e la 23<sup>a</sup> settimana di gravidanza | Dopo approfondito colloquio, con spiegazioni e consulenza, che dev’essere documentato. Effettuazione, secondo le «Raccomandazioni relative agli esami con ultrasuoni durante la gravidanza» della Società Svizzera di Ultrasuoni in Medicina (SSUM), Sezione ginecologia e ostetricia, 4<sup>a</sup> edizione (2019)[^152]. Solo da parte di medici con titolo di perfezionamento corrispondente al programma di formazione complementare del 28 maggio 1998 «Ultrasuoni in gravidanza (SSUM)», riveduto il 15 marzo 2012[^153]. |
 | 2. In caso di gravidanza a rischio | Ripetizione di esami secondo la valutazione clinica. Solo da parte di medici con titolo di perfezionamento corrispondente al programma di formazione complementare del 28 maggio 1998 «Ultrasuoni in gravidanza (SSUM)», riveduto il 15 marzo 2012. |
-| b.<sup>bis</sup>[^153] Test del primo trimestre | Esame prenatale volto a valutare il rischio di trisomie 21, 18 e 13: in base alla misurazione della translucenza nucale nell’ecografia (tra la 12<sup>a</sup> e la 14<sup>a</sup> settimana), alla determinazione della PAPP-A e della ß-hCG libera nel sangue della madre, nonché ad altri fattori materni e fetali. Previa informazione secondo l’articolo 23 della legge federale del 15 giugno 2018[^154] concernente gli esami genetici sull’essere umano (LEGU), previo consenso secondo l’articolo 5 LEGU e previa concessione degli altri diritti di autodeterminazione secondo gli articoli 7 e 8 LEGU. Prescrizione e misurazione della translucenza nucale solo da parte di medici con titolo di perfezionamento corrispondente al programma di formazione complementare del 28 maggio 1998 Ultrasuoni in gravidanza (SSUM), riveduto il 15 marzo 2012[^155]. Analisi di laboratorio secondo l’elenco delle analisi (EA). |
-| b.<sup>ter</sup>[^156] Test prenatale non invasivo (TPNI) | Per Per l’identificazione di una trisomia 21, 18 o 13. A partire dalla 12<sup>a</sup> settimana di gravidanza. Per le donne incinte presso le quali sussiste un rischio pari o superiore a 1:1000 che il feto sia affetto da una trisomia 21, 18 o 13. Determinazione del rischio e indicazione in caso di malformazioni visibili con l’ecografia secondo la comunicazione degli esperti n. 52 del 14 marzo 2018[^157] della Società svizzera di ginecologia e ostetricia (SSGO), redatta dal Gruppo di lavoro dell’Accademia di medicina feto-materna e della Società svizzera di genetica medica. Nelle gravidanze gemellari i TPNI mediante microarray o polimorfismo a singolo nucleotide (SNP) sono esclusi dall’assunzione dei costi da parte dell’assicurazione. Dopo colloquio approfondito con spiegazioni e consulenza secondo gli articoli 6, 21 e 22 LEGU, nonché previo consenso scritto della donna incinta secondo gli articoli 5 e 25 LEGU e previa concessione degli altri diritti di autodeterminazione secondo gli articoli 7 e 8 LEGU. Prescrizione solo da parte di medici specializzati in ginecologia e ostetricia con formazione approfondita in medicina feto-materna (programma di perfezionamento del 15 marzo 2012, riveduto il 16 febbraio 2017[^158]), di medici specializzati in medicina genetica e di medici con titolo di perfezionamento corrispondente al programma di formazione complementare del 28 maggio 1998 «Ultrasuoni in gravidanza SSUM», riveduto il 15 marzo 2012. Analisi di laboratorio secondo l’elenco delle analisi (EA). Se per motivi tecnici è stabilito il sesso del feto, questa informazione non può essere comunicata prima del termine di dodici settimane dall’inizio dell’ultima mestruazione. |
+| b.<sup>bis</sup>[^154] Test del primo trimestre | Esame prenatale volto a valutare il rischio di trisomie 21, 18 e 13: in base alla misurazione della translucenza nucale nell’ecografia (tra la 12<sup>a</sup> e la 14<sup>a</sup> settimana), alla determinazione della PAPP-A e della ß-hCG libera nel sangue della madre, nonché ad altri fattori materni e fetali. Previa informazione secondo l’articolo 23 della legge federale del 15 giugno 2018[^155] concernente gli esami genetici sull’essere umano (LEGU), previo consenso secondo l’articolo 5 LEGU e previa concessione degli altri diritti di autodeterminazione secondo gli articoli 7 e 8 LEGU. Prescrizione e misurazione della translucenza nucale solo da parte di medici con titolo di perfezionamento corrispondente al programma di formazione complementare del 28 maggio 1998 Ultrasuoni in gravidanza (SSUM), riveduto il 15 marzo 2012[^156]. Analisi di laboratorio secondo l’elenco delle analisi (EA). |
+| b.<sup>ter</sup>[^157] Test prenatale non invasivo (TPNI) | Per Per l’identificazione di una trisomia 21, 18 o 13. A partire dalla 12<sup>a</sup> settimana di gravidanza. Per le donne incinte presso le quali sussiste un rischio pari o superiore a 1:1000 che il feto sia affetto da una trisomia 21, 18 o 13. Determinazione del rischio e indicazione in caso di malformazioni visibili con l’ecografia secondo la comunicazione degli esperti n. 52 del 14 marzo 2018[^158] della Società svizzera di ginecologia e ostetricia (SSGO), redatta dal Gruppo di lavoro dell’Accademia di medicina feto-materna e della Società svizzera di genetica medica. Nelle gravidanze gemellari i TPNI mediante microarray o polimorfismo a singolo nucleotide (SNP) sono esclusi dall’assunzione dei costi da parte dell’assicurazione. Dopo colloquio approfondito con spiegazioni e consulenza secondo gli articoli 6, 21 e 22 LEGU, nonché previo consenso scritto della donna incinta secondo gli articoli 5 e 25 LEGU e previa concessione degli altri diritti di autodeterminazione secondo gli articoli 7 e 8 LEGU. Prescrizione solo da parte di medici specializzati in ginecologia e ostetricia con formazione approfondita in medicina feto-materna (programma di perfezionamento del 15 marzo 2012, riveduto il 16 febbraio 2017[^159]), di medici specializzati in medicina genetica e di medici con titolo di perfezionamento corrispondente al programma di formazione complementare del 28 maggio 1998 «Ultrasuoni in gravidanza SSUM», riveduto il 15 marzo 2012. Analisi di laboratorio secondo l’elenco delle analisi (EA). Se per motivi tecnici è stabilito il sesso del feto, questa informazione non può essere comunicata prima del termine di dodici settimane dall’inizio dell’ultima mestruazione. |
 | c. Esami preparto mediante cardiotocografia | In caso di gravidanza a rischio. |
 | d. Amniocentesi, prelievo di villi coriali, cordocentesi | Dopo approfondito colloquio con spiegazioni e consulenza che dev’essere documentato, nei casi seguenti:– per confermare un esito positivo nel caso di donne incinte presso le quali sussiste un sospetto di grado elevato, in base al test genetico prenatale non invasivo (NIPT), o un rischio pari o superiore a 1:380, in base al test del primo trimestre, che il feto sia affetto da una trisomia 21, 18 o 13; – nelle donne incinte presso le quali, in base all’esito dell’ecografia o all’anamnesi familiare o per un altro motivo, sussiste un rischio pari o superiore a 1:380 che il feto sia affetto da una malattia di origine esclusivamente genetica;– se il feto è in pericolo a causa di una complicazione insorta nella gravidanza, di una malattia della madre o di una malattia di origine non genetica o di un disturbo dello sviluppo del feto. Prescrizione di esami genetici solo da parte di medici specializzati in ginecologia e ostetricia con formazione approfondita in medicina feto-materna (programma di perfezionamento del 15 marzo 2012, riveduto il 16 febbraio 2017), di medici specializzati in medicina genetica e di medici con titolo di perfezionamento corrispondente al programma di formazione complementare del 28 maggio 1998 «Ultrasuoni in gravidanza SSUM», riveduto il 15 marzo 2012. Analisi di laboratorio secondo l’elenco delle analisi (EA). |
 | e. Controllo post-partum un esame | Tra la sesta e la decima settimana post-partum: anamnesi intermedia, esame clinico e ginecologico, consulenza compresa. |
-| f. Controllo dopo un aborto spontaneo | Dopo un aborto spontaneo o un’interruzione di gravidanza indicata dal profilo medico a partire dalla 13<sup>a</sup> settimana di gravidanza fino alla 23<sup>a</sup> settimana di gravidanza compresa. Anamnesi intermedia, esame clinico e ginecologico, consulenza; analisi di laboratorio ed ecografia secondo la valutazione clinica. L’ecografia può essere effettuata solo da medici con titolo di perfezionamento corrispondente al programma di formazione complementare del 28 maggio 1998 «Ultrasuoni in gravidanza (SSUM)», riveduto il 15 marzo 2012.[^159] |
+| f. Controllo dopo un aborto spontaneo | Dopo un aborto spontaneo o un’interruzione di gravidanza indicata dal profilo medico a partire dalla 13<sup>a</sup> settimana di gravidanza fino alla 23<sup>a</sup> settimana di gravidanza compresa. Anamnesi intermedia, esame clinico e ginecologico, consulenza; analisi di laboratorio ed ecografia secondo la valutazione clinica. L’ecografia può essere effettuata solo da medici con titolo di perfezionamento corrispondente al programma di formazione complementare del 28 maggio 1998 «Ultrasuoni in gravidanza (SSUM)», riveduto il 15 marzo 2012.[^160] |
 
-###### Art. 14[^160] Preparazione al parto
+###### Art. 14[^161] Preparazione al parto
 
 L’assicurazione assume un contributo di 150 franchi:
 
@@ -629,21 +629,21 @@ L’assicurazione assume un contributo di 150 franchi:
 
 ###### Art. 15 Consulenza per l’allattamento
 
-<sup>1</sup> La consulenza per l’allattamento (art. 29 cpv. 2 lett. c LAMal[^161]) è assunta dall’assicurazione se dispensata da una levatrice, un’organizzazione delle levatrici o un infermiere con relativa formazione speciale.[^162]
+<sup>1</sup> La consulenza per l’allattamento (art. 29 cpv. 2 lett. c LAMal[^162]) è assunta dall’assicurazione se dispensata da una levatrice, un’organizzazione delle levatrici o un infermiere con relativa formazione speciale.[^163]
 
 <sup>2</sup> La rimunerazione è limitata a tre sedute.
 
-###### Art. 16[^163] Prestazioni delle levatrici
+###### Art. 16[^164] Prestazioni delle levatrici
 
 <sup>1</sup>
 
-L’assicurazione assume i costi delle seguenti prestazioni delle levatrici autorizzate ai sensi dell’articolo 45 OAMal o delle organizzazioni di levatrici autorizzate ai sensi dell’articolo 45*a* OAMal:[^164]
+L’assicurazione assume i costi delle seguenti prestazioni delle levatrici autorizzate ai sensi dell’articolo 45 OAMal o delle organizzazioni di levatrici autorizzate ai sensi dell’articolo 45*a* OAMal:[^165]
 
 - a.
   le prestazioni di cui all’articolo 13 lettera a:
   - 1. in caso di gravidanza normale, la levatrice o l’organizzazione delle levatrici può effettuare sette esami di controllo; deve segnalare all’assicurata che una consultazione medica è indicata nel primo trimestre di gravidanza,
   - 2. in caso di gravidanza a rischio, senza patologia manifesta, la levatrice o l’organizzazione delle levatrici collabora con il medico; in caso di gravidanza patologica, effettua le prestazioni previa prescrizione medica;
-- a<sup>bis</sup>.[^165]
+- a<sup>bis</sup>.[^166]
   assistenza nel quadro di visite a domicilio per curare l’assicurata e sorvegliare il suo stato di salute dopo un aborto spontaneo o un’interruzione di gravidanza indicata dal profilo medico a partire dalla 13<sup>a</sup> settimana di gravidanza fino alla 23<sup>a</sup> settimana di gravidanza compresa, come segue:
   - 1. dopo l’aborto spontaneo o l’interruzione di gravidanza, la levatrice o l’organizzazione delle levatrici possono effettuare al massimo dieci visite a domicilio,
   - 2. per visite a domicilio supplementari è necessaria una prescrizione medica.
@@ -662,7 +662,7 @@ L’assicurazione assume i costi delle seguenti prestazioni delle levatrici auto
 
 ###### Art. 17 Malattie dell’apparato masticatorio
 
-L’assicurazione assume i costi delle cure dentarie attinenti alle seguenti malattie gravi e non evitabili dell’apparato masticatorio (art. 31 cpv. 1 lett. a LAMal[^166]). La condizione è che l’affezione abbia il carattere di malattia; la cura va assunta dall’assicurazione solo in quanto la malattia la esiga:
+L’assicurazione assume i costi delle cure dentarie attinenti alle seguenti malattie gravi e non evitabili dell’apparato masticatorio (art. 31 cpv. 1 lett. a LAMal[^167]). La condizione è che l’affezione abbia il carattere di malattia; la cura va assunta dall’assicurazione solo in quanto la malattia la esiga:
 
 - a.
   malattie dentarie:
@@ -695,13 +695,13 @@ L’assicurazione assume i costi delle cure dentarie attinenti alle seguenti mal
   - 2. turbe gravi di deglutizione,
   - 3. asimmetrie cranio-facciali gravi.
 
-###### Art. 18 Malattie sistemiche[^167]
+###### Art. 18 Malattie sistemiche[^168]
 
 <sup>1</sup>
 
-L’assicurazione assume i costi delle cure dentarie attinenti alle malattie gravi sistemiche seguenti o ai loro postumi e necessarie al trattamento dell’affezione: (art. 31 cpv. 1 lett. b LAMal[^168]):
+L’assicurazione assume i costi delle cure dentarie attinenti alle malattie gravi sistemiche seguenti o ai loro postumi e necessarie al trattamento dell’affezione: (art. 31 cpv. 1 lett. b LAMal[^169]):
 
-- a.[^169]
+- a.[^170]
   malattie del sistema sanguigno:
   - 1. neutropenia, agranulocitosi,
   - 2. anemia aplastica grave,
@@ -724,28 +724,28 @@ L’assicurazione assume i costi delle cure dentarie attinenti alle malattie gra
   - 6. AIDS,
   - 7. psicopatie gravi con lesione consecutiva grave della funzione masticatoria;
 - d. malattie delle ghiandole salivari;
-- e.[^170] ...
+- e.[^171] ...
 
-<sup>2</sup> L’assicurazione assume i costi di cui al capoverso 1 soltanto previa garanzia speciale dell’assicuratore il quale tiene conto della raccomandazione del medico di fiducia.[^171]
+<sup>2</sup> L’assicurazione assume i costi di cui al capoverso 1 soltanto previa garanzia speciale dell’assicuratore il quale tiene conto della raccomandazione del medico di fiducia.[^172]
 
-###### Art. 19[^172] Cure dentarie[^173]
+###### Art. 19[^173] Cure dentarie[^174]
 
-L’assicurazione assume i costi delle cure dentarie necessarie per conseguire le cure mediche (art. 31 cpv. 1 lett. c LAMal[^174]) in caso di:
+L’assicurazione assume i costi delle cure dentarie necessarie per conseguire le cure mediche (art. 31 cpv. 1 lett. c LAMal[^175]) in caso di:
 
 - a. sostituzione delle valvole cardiache, impianto di protesi vascolari o di shunt del cranio;
 - b. interventi che necessitano di un trattamento immunosoppressore a vita;
 - c. radioterapia o chemioterapia di una patologia maligna;
 - d. endocardite;
-- e.[^175] sindrome dell’apnea da sonno.
+- e.[^176] sindrome dell’apnea da sonno.
 
-###### Art. 19a[^176] Infermità congenite
+###### Art. 19a[^177] Infermità congenite
 
 <sup>1</sup>
 
-L’assicurazione assume i costi delle cure dentarie conseguenti ad infermità congenita di cui al capoverso 2, se:[^177]
+L’assicurazione assume i costi delle cure dentarie conseguenti ad infermità congenita di cui al capoverso 2, se:[^178]
 
 - a. le cure sono necessarie dopo il 20° anno di età;
-- b. le cure sono necessarie prima del 20° anno di età per persona soggetta alla LAMal[^178] ma non all’assicurazione federale per l’invalidità (AI).
+- b. le cure sono necessarie prima del 20° anno di età per persona soggetta alla LAMal[^179] ma non all’assicurazione federale per l’invalidità (AI).
 
 <sup>2</sup>
 
@@ -766,8 +766,8 @@ Sono infermità congenite ai sensi del capoverso 1:
 - 13. cheilo-gnato-palatoschisi (fessura labiale, mascellare, palatina);
 - 14. fessure facciali mediane, oblique e trasversali;
 - 15. fistole congenite del naso e delle labbra;
-- 16.[^179] proboscide laterale;
-- 17.[^180] displasie dentarie congenite, per quanto ne siano colpiti in modo grave almeno 12 denti della seconda dentizione dopo la crescita e se è prevedibile trattarli definitivamente mediante una posa di corone;
+- 16.[^180] proboscide laterale;
+- 17.[^181] displasie dentarie congenite, per quanto ne siano colpiti in modo grave almeno 12 denti della seconda dentizione dopo la crescita e se è prevedibile trattarli definitivamente mediante una posa di corone;
 - 18. anodontia congenita totale o anodontia congenita parziale, per assenza di almeno due denti permanenti contigui o di quattro denti permanenti per ogni mascella ad esclusione dei denti del giudizio;
 - 19. iperodontia congenita, quando il o i denti soprannumerari provocano una deformazione intramascellare o intramandibolare per cui sia necessaria una cura a mezzo di apparecchi;
 - 20.
@@ -782,8 +782,8 @@ Sono infermità congenite ai sensi del capoverso 1:
 - 25. glossoschisi;
 - 26. macroglossia e microglossia congenite, per quanto sia necessaria un’operazione della lingua;
 - 27. cisti e tumori congeniti della lingua;
-- 28.[^181] affezioni congenite delle ghiandole salivari e dei loro canali escretori (fistole, stenosi, cisti, tumori, ectasie e ipo- o aplasie di tutte le grandi ghiandole salivari importanti);
-- 28*a*.[^182] ritenzione o anchilosi congenita di denti se sono colpiti diversi molari oppure almeno due premolari o molari contigui della seconda dentizione (esclusi i denti del giudizio); l’assenza di abbozzi (esclusi i denti del giudizio) è equiparata alla ritenzione e all’anchilosi dei denti;
+- 28.[^182] affezioni congenite delle ghiandole salivari e dei loro canali escretori (fistole, stenosi, cisti, tumori, ectasie e ipo- o aplasie di tutte le grandi ghiandole salivari importanti);
+- 28*a*.[^183] ritenzione o anchilosi congenita di denti se sono colpiti diversi molari oppure almeno due premolari o molari contigui della seconda dentizione (esclusi i denti del giudizio); l’assenza di abbozzi (esclusi i denti del giudizio) è equiparata alla ritenzione e all’anchilosi dei denti;
 - 29. cisti congenite del collo, fistole e fessure cervicali congenite e tumori congeniti (cartilagine di Reichert);
 - 30. emangioma cavernoso o tuberoso;
 - 31. linfangioma congenito, se è necessaria un’operazione;
@@ -810,7 +810,7 @@ Sono infermità congenite ai sensi del capoverso 1:
 - 52. distrofie congenite del tessuto connettivo (p. es.: sindrome di Marfan, sindrome di Ehlers-Danlos, cutis laxa congenita, pseudoxanthoma elastico);
 - 53. teratomi e altri tumori delle cellule germinali (p. es.: disgerminoma, carcinoma embrionale, tumore misto delle cellule germinali, tumore vitellino, coriocarcinoma, gonadoblastoma).
 
-###### Art. 19b[^183] Anestesia generale in caso di cure dentarie
+###### Art. 19b[^184] Anestesia generale in caso di cure dentarie
 
 L’assicurazione assume i costi dell’anestesia generale per l’esecuzione di:
 
@@ -819,26 +819,26 @@ L’assicurazione assume i costi dell’anestesia generale per l’esecuzione di
 
 ## Capitolo 6: Mezzi e apparecchi diagnostici o terapeutici
 
-###### Art. 20[^184] Principio
+###### Art. 20[^185] Principio
 
 <sup>1</sup>
 
 L’assicurazione assume una determinata rimunerazione dei mezzi e degli apparecchi che servono alla cura o alla diagnosi per sorvegliare il trattamento e le conseguenze di una malattia e che:
 
 - a. sono consegnati da un centro di consegna secondo l’articolo 55 OAMal su prescrizione medica o, qualora si tratti di mezzi e apparecchi di cui all’articolo 4 lettera c, su prescrizione di un chiropratico e sono utilizzati dalla persona assicurata da sola o con lʼaiuto di una persona non professionista che collabora alla diagnosi o alla cura; oppure che
-- b. sono utilizzati nell’ambito delle cure conformemente all’articolo 25*a* LAMal[^185] previa prescrizione medica.
+- b. sono utilizzati nell’ambito delle cure conformemente all’articolo 25*a* LAMal[^186] previa prescrizione medica.
 
 <sup>2</sup> La rimunerazione dei mezzi e degli apparecchi che i fornitori di prestazioni di cui all’articolo 35 capoverso 2 LAMal, nel quadro della loro attività, non utilizzano ai sensi del capoverso 1 lettera b è fissata nelle convenzioni tariffali con la relativa diagnosi o cura.
 
-###### Art. 20a[^186] Elenco dei mezzi e degli apparecchi
+###### Art. 20a[^187] Elenco dei mezzi e degli apparecchi
 
-<sup>1</sup> I mezzi e gli apparecchi rimunerati secondo l’articolo 20 capoverso 1 figurano nell’elenco di cui all’allegato 2 secondo i gruppi di prodotti.[^187]
+<sup>1</sup> I mezzi e gli apparecchi rimunerati secondo l’articolo 20 capoverso 1 figurano nell’elenco di cui all’allegato 2 secondo i gruppi di prodotti.[^188]
 
-<sup>2</sup> ...[^188]
+<sup>2</sup> ...[^189]
 
-<sup>3</sup> Lʼelenco dei mezzi e degli apparecchi non è pubblicato né nella RU né nella RS. Le modifiche e le versioni consolidate dellʼelenco sono pubblicate sul sito Internet dellʼUFSP[^189].[^190]
+<sup>3</sup> Lʼelenco dei mezzi e degli apparecchi non è pubblicato né nella RU né nella RS. Le modifiche e le versioni consolidate dellʼelenco sono pubblicate sul sito Internet dellʼUFSP[^190].[^191]
 
-###### Art. 21[^191] Domanda
+###### Art. 21[^192] Domanda
 
 La domanda d’ammissione nell’elenco di nuovi mezzi e apparecchi e della corrispettiva rimunerazione va presentata all’UFSP. L’UFSP esamina la domanda e la sottopone alla Commissione federale delle analisi, dei mezzi e degli apparecchi.
 
@@ -850,7 +850,7 @@ L’ammissione nell’elenco può essere vincolata a limitazioni. La limitazione
 
 Riguardo le categorie dei mezzi e degli apparecchi indicati nell’elenco, possono essere consegnati quelli che la legislazione federale o cantonale permette di veicolare. È applicabile la legislazione del Cantone in cui ha sede il centro di consegna.
 
-###### Art. 24[^192] Entità della rimunerazione
+###### Art. 24[^193] Entità della rimunerazione
 
 <sup>1</sup> Gli importi massimi della rimunerazione sono fissati nell’allegato 2 in funzione della denominazione dei prodotti.
 
@@ -867,7 +867,7 @@ Se per prodotti che possono essere utilizzati sia secondo l’articolo 20 capove
 
 <sup>5</sup> L’assicurazione assume i costi, nei limiti dell’importo massimo della rimunerazione applicabile conformemente al capoverso 1 o 2, soltanto per mezzi e apparecchi pronti ad essere utilizzati. In caso di vendita, l’assicurazione assume i costi d’adeguamento e di manutenzione necessari, se ciò è previsto nell’elenco. I costi d’adeguamento e di manutenzione sono compresi nel prezzo di noleggio.
 
-<sup>6</sup> Gli assicuratori possono convenire tariffe secondo l’articolo 46 LAMal[^193] con il personale infermieristico, le organizzazioni di cure e d’aiuto a domicilio e le case di cura per i mezzi e gli apparecchi che figurano nell’elenco. In questo caso, la rimunerazione per i fornitori di prestazioni che hanno aderito alla convenzione tariffale è stabilita in funzione di tale convenzione.
+<sup>6</sup> Gli assicuratori possono convenire tariffe secondo l’articolo 46 LAMal[^194] con il personale infermieristico, le organizzazioni di cure e d’aiuto a domicilio e le case di cura per i mezzi e gli apparecchi che figurano nell’elenco. In questo caso, la rimunerazione per i fornitori di prestazioni che hanno aderito alla convenzione tariffale è stabilita in funzione di tale convenzione.
 
 ## Capitolo 7: Contributo alle spese di cure balneari, di trasporto e di salvataggio
 
@@ -889,21 +889,21 @@ Per salvataggi in Svizzera, l’assicurazione assume il 50 per cento delle relat
 
 ### Sezione 1: Elenco delle analisi
 
-###### Art. 28[^194]
+###### Art. 28[^195]
 
-<sup>1</sup> L’elenco previsto nell’articolo 52 capoverso 1 lettera a numero 1 LAMal[^195] è parte integrante della presente ordinanza e ne costituisce l’allegato 3 sotto il titolo Elenco delle analisi (abbreviato «EA»).[^196]
+<sup>1</sup> L’elenco previsto nell’articolo 52 capoverso 1 lettera a numero 1 LAMal[^196] è parte integrante della presente ordinanza e ne costituisce l’allegato 3 sotto il titolo Elenco delle analisi (abbreviato «EA»).[^197]
 
-<sup>2</sup> Lʼelenco delle analisi non è pubblicato né nella RU né nella RS. Le modifiche e le versioni consolidate dellʼelenco sono pubblicate sul sito Internet dellʼUFSP[^197].[^198]
+<sup>2</sup> Lʼelenco delle analisi non è pubblicato né nella RU né nella RS. Le modifiche e le versioni consolidate dellʼelenco sono pubblicate sul sito Internet dellʼUFSP[^198].[^199]
 
-<sup>3</sup> Per la rimunerazione delle analisi che secondo l’allegato 3 possono essere eseguite nei laboratori degli studi medici è possibile fissare tariffe secondo gli articoli 46 e 48 LAMal.[^199]
+<sup>3</sup> Per la rimunerazione delle analisi che secondo l’allegato 3 possono essere eseguite nei laboratori degli studi medici è possibile fissare tariffe secondo gli articoli 46 e 48 LAMal.[^200]
 
 ### Sezione 2: Elenco dei medicamenti con tariffa
 
-###### Art. 29[^200]
+###### Art. 29[^201]
 
-<sup>1</sup> L’elenco previsto nell’articolo 52 capoverso 1 lettera a numero 2 LAMal[^201] è parte integrante della presente ordinanza e ne costituisce l’allegato 4 sotto il titolo di Elenco dei medicamenti con tariffa (abbreviato «EMT»).
+<sup>1</sup> L’elenco previsto nell’articolo 52 capoverso 1 lettera a numero 2 LAMal[^202] è parte integrante della presente ordinanza e ne costituisce l’allegato 4 sotto il titolo di Elenco dei medicamenti con tariffa (abbreviato «EMT»).
 
-<sup>2</sup> Lʼelenco dei medicamenti con tariffa non è pubblicato né nella RU né nella RS. Le modifiche e le versioni consolidate dellʼelenco sono pubblicate sul sito Internet dellʼUFSP[^202].[^203]
+<sup>2</sup> Lʼelenco dei medicamenti con tariffa non è pubblicato né nella RU né nella RS. Le modifiche e le versioni consolidate dellʼelenco sono pubblicate sul sito Internet dellʼUFSP[^203].[^204]
 
 ### Sezione 3: Elenco delle specialità
 
@@ -911,76 +911,76 @@ Per salvataggi in Svizzera, l’assicurazione assume il 50 per cento delle relat
 
 <sup>1</sup>
 
-Un medicamento è ammesso nell’elenco delle specialità se:[^204]
+Un medicamento è ammesso nell’elenco delle specialità se:[^205]
 
-- a.[^205] ne sono dimostrati l’efficacia, il valore terapeutico e l’economicità;
-- b.[^206] è stato omologato dall’Istituto svizzero per gli agenti terapeutici (Swissmedic).
+- a.[^206] ne sono dimostrati l’efficacia, il valore terapeutico e l’economicità;
+- b.[^207] è stato omologato dall’Istituto svizzero per gli agenti terapeutici (Swissmedic).
 
-<sup>2</sup> ...[^207]
+<sup>2</sup> ...[^208]
 
-###### Art. 30a[^208] Domanda di ammissione
+###### Art. 30a[^209] Domanda di ammissione
 
 <sup>1</sup>
 
 Una domanda di ammissione nell’elenco delle specialità deve contenere in particolare:
 
-- a.[^209] per le domande di cui all’articolo 31 capoverso 1 lettere a e c, fatta eccezione per le domande di cui all’articolo 69*a* capoverso 2 OAMal, il preavviso di Swissmedic in cui si comunicano la prevista omologazione e i dati concernenti le indicazioni e i dosaggi da omologare nonché, se già disponibili, anche la decisione di omologazione e il relativo attestato di Swissmedic nonché l’informazione professionale definitiva;
-- a<sup>bis</sup>.[^210] per le domande di cui all’articolo 31 capoverso 2, la decisione di omologazione e il relativo attestato di Swissmedic nonché l’informazione professionale<sup>[^211]</sup> definitiva e l’attestato di omologazione di Swissmedic presentato in tempo utile prima dell’adeguamento dell’elenco delle specialità;
+- a.[^210] per le domande di cui all’articolo 31 capoverso 1 lettere a e c, fatta eccezione per le domande di cui all’articolo 69*a* capoverso 2 OAMal, il preavviso di Swissmedic in cui si comunicano la prevista omologazione e i dati concernenti le indicazioni e i dosaggi da omologare nonché, se già disponibili, anche la decisione di omologazione e il relativo attestato di Swissmedic nonché l’informazione professionale definitiva;
+- a<sup>bis</sup>.[^211] per le domande di cui all’articolo 31 capoverso 2, la decisione di omologazione e il relativo attestato di Swissmedic nonché l’informazione professionale<sup>[^212]</sup> definitiva e l’attestato di omologazione di Swissmedic presentato in tempo utile prima dell’adeguamento dell’elenco delle specialità;
 - b. l’informazione professionale fornita a Swissmedic;
-- b<sup>bis</sup>.[^212] in caso di preparati originali protetti da un brevetto: i numeri dei brevetti e i certificati protettivi complementari con la data di scadenza;
-- c.[^213] se il medicamento è già omologato all’estero, le informazioni approvate all’estero;
+- b<sup>bis</sup>.[^213] in caso di preparati originali protetti da un brevetto: i numeri dei brevetti e i certificati protettivi complementari con la data di scadenza;
+- c.[^214] se il medicamento è già omologato all’estero, le informazioni approvate all’estero;
 - d. il riassunto della documentazione clinica inoltrato a Swissmedic;
 - e. gli studi clinici più importanti;
-- f.[^214] i prezzi di fabbrica per la consegna praticati in tutti gli Stati di riferimento secondo l’articolo 34*a*<sup>bis</sup> capoverso 1;
-- g.[^215] ...
+- f.[^215] i prezzi di fabbrica per la consegna praticati in tutti gli Stati di riferimento secondo l’articolo 34*a*<sup>bis</sup> capoverso 1;
+- g.[^216] ...
 
 <sup>2</sup> Unitamente alla decisione di omologazione e al relativo attestato si devono presentare in seguito l’informazione professionale definitiva con l’indicazione di eventuali modifiche e il prezzo d’obiettivo definitivo per la Comunità europea.
 
-###### Art. 31[^216] Procedura di ammissione
+###### Art. 31[^217] Procedura di ammissione
 
 <sup>1</sup>
 
 Previa consultazione della Commissione federale dei medicamenti (CFM), l’UFSP decide in merito alle:
 
-- a.[^217] domande di ammissione di preparati originali nell’elenco delle specialità;
-- b.[^218] domande di aumento del prezzo secondo l’articolo 67 capoverso 5 OAMal;
+- a.[^218] domande di ammissione di preparati originali nell’elenco delle specialità;
+- b.[^219] domande di aumento del prezzo secondo l’articolo 67 capoverso 5 OAMal;
 - c. domande e conseguenze delle comunicazioni secondo l’articolo 65*f* OAMal.
 
 <sup>2</sup>
 
 Senza consultare la CFM, l’UFSP decide in merito alle:
 
-- a.[^219] domande di ammissione di nuove forme galeniche di medicamenti che figurano già nell’elenco delle specialità, all’interno delle indicazioni esistenti;
-- a<sup>bis</sup>.[^220] domande di ammissione di nuove dimensioni della confezione[^221] o di nuovi dosaggi di medicamenti che figurano già nell’elenco delle specialità, all’interno delle indicazioni esistenti;
-- b.[^222] domande di ammissione dei medicamenti per cui è stata presentata una domanda presso Swissmedic secondo l’articolo 12 della legge del 15 dicembre 2000[^223] sugli agenti terapeutici (LATer) e il cui preparato originale figura già nell’elenco delle specialità;
+- a.[^220] domande di ammissione di nuove forme galeniche di medicamenti che figurano già nell’elenco delle specialità, all’interno delle indicazioni esistenti;
+- a<sup>bis</sup>.[^221] domande di ammissione di nuove dimensioni della confezione[^222] o di nuovi dosaggi di medicamenti che figurano già nell’elenco delle specialità, all’interno delle indicazioni esistenti;
+- b.[^223] domande di ammissione dei medicamenti per cui è stata presentata una domanda presso Swissmedic secondo l’articolo 12 della legge del 15 dicembre 2000[^224] sugli agenti terapeutici (LATer) e il cui preparato originale figura già nell’elenco delle specialità;
 - c. domande di ammissione di medicamenti in co-marketing il cui preparato di base figura già nell’elenco delle specialità.
 
 <sup>3</sup> L’UFSP può sottoporre alla CFM per consultazione le domande di ammissione di cui al capoverso 2, qualora il parere della CFM sia di particolare interesse.
 
 <sup>4</sup> La CFM trasmette all’UFSP una raccomandazione in merito alle domande su cui viene consultata.
 
-###### Art. 31a[^224] Procedura di ammissione accelerata
+###### Art. 31a[^225] Procedura di ammissione accelerata
 
-<sup>1</sup> Se Swissmedic ha approvato lo svolgimento di una procedura di omologazione accelerata secondo l’articolo 7 dell’ordinanza del 21 settembre 2018[^225] sui medicamenti, l’UFSP esegue una procedura di ammissione accelerata.
+<sup>1</sup> Se Swissmedic ha approvato lo svolgimento di una procedura di omologazione accelerata secondo l’articolo 7 dell’ordinanza del 21 settembre 2018[^226] sui medicamenti, l’UFSP esegue una procedura di ammissione accelerata.
 
 <sup>2</sup> Nella procedura di ammissione accelerata il titolare dell’omologazione può presentare una domanda fino a 30 giorni prima della seduta della CFM durante la quale tale domanda sarà trattata.
 
-###### Art. 31b[^226] Durata della procedura di ammissione nell’elenco delle specialità
+###### Art. 31b[^227] Durata della procedura di ammissione nell’elenco delle specialità
 
 Se le condizioni per l’entrata nel merito della domanda secondo l’articolo 69 capoverso 4 OAMal sono soddisfatte prima dell’omologazione definitiva da parte di Swissmedic, l’UFSP decide sull’ammissione nell’elenco delle specialità di norma entro 60 giorni dall’omologazione definitiva.
 
-###### Art. 31c[^227] Comunicazione della presentazione della domanda presso Swissmedic
+###### Art. 31c[^228] Comunicazione della presentazione della domanda presso Swissmedic
 
 Il titolare dell’omologazione deve informare l’UFSP al più tardi 30 giorni dopo aver presentato presso Swissmedic una domanda di omologazione per un preparato originale o un’indicazione che verranno successivamente presentati per l’ammissione nell’elenco delle specialità.
 
-###### Art. 31d[^228] Accertamento preliminare e presentazione anticipata della domanda
+###### Art. 31d[^229] Accertamento preliminare e presentazione anticipata della domanda
 
 <sup>1</sup>
 
 Una richiesta di accertamento preliminare può essere presentata segnatamente in vista delle seguenti domande:
 
 - a. domande di ammissione di un medicamento in procedura di ammissione accelerata;
-- b. domande per medicamenti importanti per malattie rare (art. 4 cpv. 1 lett. a<sup>decies</sup> LATer[^229]);
+- b. domande per medicamenti importanti per malattie rare (art. 4 cpv. 1 lett. a<sup>decies</sup> LATer[^230]);
 - c. domande per un medicamento per terapie avanzate;
 - d. domande per un preparato originale già rimunerato per almeno due indicazioni;
 - e. domande concernenti la combinazione di più medicamenti;
@@ -1003,23 +1003,23 @@ L’UFSP approva la richiesta di accertamento preliminare solo se:
 
 <sup>6</sup> La domanda presentata anticipatamente dopo l’accertamento preliminare deve contenere tutti i documenti necessari per un riesame delle condizioni di ammissione.
 
-###### Art. 32[^230] Efficacia
+###### Art. 32[^231] Efficacia
 
 Per la valutazione dell’efficacia, l’UFSP si avvale dei documenti su cui si è fondato Swissmedic per procedere all’omologazione. L’UFSP può esigere ulteriori documenti.
 
-###### Art. 33[^231] Valore terapeutico
+###### Art. 33[^232] Valore terapeutico
 
 <sup>1</sup> Il valore terapeutico di un medicamento in relazione alla sua efficacia e alla sua composizione è valutato dal profilo clinico-farmatologico e galenico, in rapporto agli effetti secondari e al pericolo di abuso.
 
-<sup>2</sup> Per la valutazione del valore terapeutico, l’UFSP si avvale dei documenti su cui si è fondato Swissmedic per procedere all’omologazione. L’UFSP può esigere ulteriori documenti.[^232]
+<sup>2</sup> Per la valutazione del valore terapeutico, l’UFSP si avvale dei documenti su cui si è fondato Swissmedic per procedere all’omologazione. L’UFSP può esigere ulteriori documenti.[^233]
 
-###### Art. 34[^233]
+###### Art. 34[^234]
 
-###### Art. 34a[^234] Ammissione di nuove dimensioni della confezione o di nuovi dosaggi
+###### Art. 34a[^235] Ammissione di nuove dimensioni della confezione o di nuovi dosaggi
 
 Per una domanda secondo l’articolo 31 capoverso 2 lettera a<sup>bis</sup> l’economicità è valutata esclusivamente in base a un confronto terapeutico trasversale con le dimensioni della confezione o i dosaggi del medicamento che già figurano nell’elenco delle specialità.
 
-###### Art. 34a<sup>bis</sup>[^235] Confronto con i prezzi praticati all’estero: Stati di riferimento e oggetto del confronto
+###### Art. 34a<sup>bis</sup>[^236] Confronto con i prezzi praticati all’estero: Stati di riferimento e oggetto del confronto
 
 <sup>1</sup> L’economicità è valutata in base al confronto con i prezzi praticati in Austria, Belgio, Danimarca, Finlandia, Francia, Germania, Gran Bretagna, Paesi Bassi e Svezia. Il confronto può essere eseguito anche con altri Stati con strutture economiche paragonabili nel settore farmaceutico purché il prezzo di fabbrica per la consegna, il prezzo di costo per le farmacie o il prezzo di vendita al pubblico siano pubblicamente accessibili.
 
@@ -1027,7 +1027,7 @@ Per una domanda secondo l’articolo 31 capoverso 2 lettera a<sup>bis</sup> l’
 
 <sup>3</sup> Eventuali indicazioni differenti in Svizzera e negli Stati di riferimento non sono prese in considerazione.
 
-###### Art. 34b[^236] Confronto con i prezzi praticati all’estero: detrazioni e sconto dei fabbricanti
+###### Art. 34b[^237] Confronto con i prezzi praticati all’estero: detrazioni e sconto dei fabbricanti
 
 <sup>1</sup>
 
@@ -1046,7 +1046,7 @@ Per il confronto con i prezzi praticati all’estero, al prezzo di costo per le 
 
 Se il titolare dell’omologazione è in grado di dimostrare che in Danimarca o in Gran Bretagna la detrazione effettiva diverge dalla detrazione di cui al capoverso 1, si applica la detrazione effettiva. La detrazione dal prezzo di costo per le farmacie o dal prezzo di vendita al pubblico non può tuttavia essere inferiore ai seguenti valori:
 
-- a.[^237] Danimarca: 3 per cento del prezzo di costo per le farmacie per preparati originali protetti da brevetto;
+- a.[^238] Danimarca: 3 per cento del prezzo di costo per le farmacie per preparati originali protetti da brevetto;
 - b. Gran Bretagna: 2 per cento del prezzo di vendita al pubblico.
 
 <sup>3</sup>
@@ -1054,17 +1054,17 @@ Se il titolare dell’omologazione è in grado di dimostrare che in Danimarca o 
 Per il confronto con i prezzi praticati all’estero, dal prezzo di fabbrica per la consegna praticato in Germania sono detratti i seguenti sconti dei fabbricanti secondo l’articolo 65*b*<sup>quater</sup> capoverso 2 OAMal:
 
 - a. sui preparati originali protetti da un brevetto in Germania: il 7 per cento, dedotta l’imposta sul valore aggiunto;
-- b. sui generici e sui preparati originali non più protetti da un brevetto in Germania: il 16 per cento, dedotta l’imposta sul valore aggiunto.[^238]
+- b. sui generici e sui preparati originali non più protetti da un brevetto in Germania: il 16 per cento, dedotta l’imposta sul valore aggiunto.[^239]
 
-<sup>4</sup> Se il titolare dell’omologazione o l’UFSP è in grado di dimostrare che lo sconto effettivo dei fabbricanti diverge dallo sconto dei fabbricanti di cui al capoverso 3, si detrae lo sconto effettivo dei fabbricanti.[^239]
+<sup>4</sup> Se il titolare dell’omologazione o l’UFSP è in grado di dimostrare che lo sconto effettivo dei fabbricanti diverge dallo sconto dei fabbricanti di cui al capoverso 3, si detrae lo sconto effettivo dei fabbricanti.[^240]
 
-###### Art. 34c[^240] Confronto con i prezzi praticati all’estero: calcolo e comunicazione dei prezzi di fabbrica per la consegna negli Stati di riferimento
+###### Art. 34c[^241] Confronto con i prezzi praticati all’estero: calcolo e comunicazione dei prezzi di fabbrica per la consegna negli Stati di riferimento
 
-<sup>1</sup> Il titolare dell’omologazione deve comunicare all’UFSP i prezzi di fabbrica per la consegna praticati negli Stati di riferimento. Allega una conferma del prezzo da parte del titolare dell’omologazione nello Stato di riferimento, da parte di un’autorità o di una federazione. L’UFSP definisce in istruzioni le fonti di informazione determinanti nel caso in cui il prezzo di fabbrica per la consegna, il prezzo di costo per le farmacie o il prezzo di vendita al pubblico non possano essere stabiliti inequivocabilmente oppure il titolare dell’omologazione si rifiuti di comunicare i prezzi all’UFSP.[^241]
+<sup>1</sup> Il titolare dell’omologazione deve comunicare all’UFSP i prezzi di fabbrica per la consegna praticati negli Stati di riferimento. Allega una conferma del prezzo da parte del titolare dell’omologazione nello Stato di riferimento, da parte di un’autorità o di una federazione. L’UFSP definisce in istruzioni le fonti di informazione determinanti nel caso in cui il prezzo di fabbrica per la consegna, il prezzo di costo per le farmacie o il prezzo di vendita al pubblico non possano essere stabiliti inequivocabilmente oppure il titolare dell’omologazione si rifiuti di comunicare i prezzi all’UFSP.[^242]
 
 <sup>2</sup> I prezzi di fabbrica per la consegna praticati negli Stati di riferimento sono convertiti in franchi svizzeri in base a un tasso di cambio medio calcolato dall’UFSP sull’arco di dodici mesi.
 
-###### Art. 34d[^242] Riesame delle condizioni di ammissione ogni tre anni: suddivisione dei medicamenti[^243]
+###### Art. 34d[^243] Riesame delle condizioni di ammissione ogni tre anni: suddivisione dei medicamenti[^244]
 
 <sup>1</sup> L’UFSP riesamina i prezzi di fabbrica per la consegna dei medicamenti di cui all’articolo 65*d* capoverso 1 OAMal una volta ogni anno civile. Riesamina contemporaneamente i medicamenti che figurano nello stesso gruppo terapeutico (gruppo IT) dell’elenco delle specialità.
 
@@ -1078,7 +1078,7 @@ I gruppi IT sono suddivisi nelle seguenti unità conformemente all’articolo 65
   - 2. metabolismo (07),
   - 3. antidoti (15),
   - 4. scambiatori di cationi (16),
-  - 5.[^244] ...
+  - 5.[^245] ...
   - 6. gastroenterologici medicina complementare (54),
   - 7. metabolismo medicina complementare (57).
 - b.
@@ -1101,23 +1101,23 @@ I gruppi IT sono suddivisi nelle seguenti unità conformemente all’articolo 65
   - 4. ginecologici (09),
   - 5. oftalmologici (11),
   - 6. otorinolaringologici (12),
-  - [tab] 6*a*.[^245] ulteriori medicamenti della medicina complementare (20),
+  - [tab] 6*a*.[^246] ulteriori medicamenti della medicina complementare (20),
   - 7. sistema cardiovascolare medicina complementare (52),
   - 8. sistema respiratorio medicina complementare (53),
   - 9. malattie infettive medicina complementare (58),
   - 10. ginecologici medicina complementare (59),
   - 11. oftalmologici medicina complementare (61),
-  - 12. otorinolaringologici medicina complementare (62).[^246]
+  - 12. otorinolaringologici medicina complementare (62).[^247]
 
 <sup>2</sup>
 
 Sono esclusi dal riesame secondo il capoverso 1 i preparati originali che:
 
-- a.[^247] dall’ultimo riesame dell’economicità sono stati sottoposti a un riesame del prezzo in base a un’estensione dell’indicazione oppure a una modificazione o soppressione di una limitazione secondo l’articolo 65*f* capoverso 4 OAMal; l’UFSP procede al riesame di questi preparati originali al più presto nel secondo anno dopo l’ultimo riesame del prezzo;
+- a.[^248] dall’ultimo riesame dell’economicità sono stati sottoposti a un riesame del prezzo in base a un’estensione dell’indicazione oppure a una modificazione o soppressione di una limitazione secondo l’articolo 65*f* capoverso 4 OAMal; l’UFSP procede al riesame di questi preparati originali al più presto nel secondo anno dopo l’ultimo riesame del prezzo;
 - b. il 1° gennaio dell’anno del riesame figurano nell’elenco delle specialità da meno di 13 mesi;
-- c.[^248] sono stati ammessi temporaneamente nell’elenco delle specialità oppure sono rimunerati temporaneamente per almeno un’indicazione.
+- c.[^249] sono stati ammessi temporaneamente nell’elenco delle specialità oppure sono rimunerati temporaneamente per almeno un’indicazione.
 
-###### Art. 34e[^249] Riesame delle condizioni di ammissione ogni tre anni: confronto con i prezzi praticati all’estero
+###### Art. 34e[^250] Riesame delle condizioni di ammissione ogni tre anni: confronto con i prezzi praticati all’estero
 
 <sup>1</sup> Il titolare dell’omologazione deve comunicare all’UFSP, entro il 15 febbraio dell’anno del riesame, i prezzi di fabbrica per la consegna in vigore il 1° gennaio dell’anno del riesame in tutti gli Stati di riferimento nonché i dati aggiornati, con indicazione delle informazioni relative al medicamento modificate rispetto al precedente riesame.
 
@@ -1130,51 +1130,51 @@ Su richiesta dell’UFSP il titolare dell’omologazione deve presentare all’U
 
 <sup>3</sup> Per la determinazione dei prezzi secondo il capoverso 1, il titolare dell’omologazione responsabile della distribuzione del preparato originale deve comunicare all’UFSP, per tutte le forme di commercio del medesimo principio attivo, la confezione che ha generato la maggiore cifra d’affari nel corso dei precedenti 12 mesi in Svizzera. L’UFSP può esigere le cifre in questione.
 
-<sup>4</sup> ...[^250]
+<sup>4</sup> ...[^251]
 
-###### Art. 34f[^251] Riesame delle condizioni di ammissione ogni tre anni: confronto terapeutico trasversale
+###### Art. 34f[^252] Riesame delle condizioni di ammissione ogni tre anni: confronto terapeutico trasversale
 
-<sup>1</sup> Nel confronto terapeutico trasversale secondo l’articolo 65*b* capoverso 2 lettera a OAMal si tiene conto dei preparati originali e dei preparati con principio attivo noto che non figurano come generici nell’elenco delle specialità che al momento del riesame figurano nell’elenco delle specialità e che sono utilizzati per il trattamento della stessa malattia.[^252]
+<sup>1</sup> Nel confronto terapeutico trasversale secondo l’articolo 65*b* capoverso 2 lettera a OAMal si tiene conto dei preparati originali e dei preparati con principio attivo noto che non figurano come generici nell’elenco delle specialità che al momento del riesame figurano nell’elenco delle specialità e che sono utilizzati per il trattamento della stessa malattia.[^253]
 
 <sup>2</sup> Il titolare dell’omologazione deve comunicare all’UFSP, entro il 15 febbraio dell’anno del riesame, il risultato del confronto terapeutico trasversale con i prezzi di fabbrica per la consegna in vigore il 1° gennaio dell’anno del riesame e tutti i dati utilizzati per questo confronto.
 
 <sup>3</sup> L’UFSP tiene in considerazione fino al 1° luglio dell’anno del riesame le modifiche dei dati necessari per il confronto terapeutico trasversale e dei prezzi di fabbrica per la consegna in vigore per i preparati confrontati.
 
-###### Art. 34g[^253]
+###### Art. 34g[^254]
 
-###### Art. 34h[^254] Riesame delle condizioni di ammissione ogni tre anni: portata e momento della riduzione del prezzo di fabbrica per la consegna
+###### Art. 34h[^255] Riesame delle condizioni di ammissione ogni tre anni: portata e momento della riduzione del prezzo di fabbrica per la consegna
 
 <sup>1</sup> Se dal riesame triennale delle condizioni di ammissione risulta una riduzione di prezzo, il tasso di riduzione calcolato è applicato ai prezzi di fabbrica per la consegna di tutte le forme di commercio del medesimo principio attivo.
 
-<sup>2</sup> L’UFSP riduce il prezzo di fabbrica per la consegna dei medicamenti con effetto dal 1° dicembre dell’anno del riesame.[^255]
+<sup>2</sup> L’UFSP riduce il prezzo di fabbrica per la consegna dei medicamenti con effetto dal 1° dicembre dell’anno del riesame.[^256]
 
-###### Art. 35[^256] Misura straordinaria per contenere l’aumento dei costi
+###### Art. 35[^257] Misura straordinaria per contenere l’aumento dei costi
 
 Aumenti dei prezzi secondo l’articolo 67 capoverso 5 OAMal sono esclusi. In via eccezionale l’UFSP può concedere aumenti dei prezzi se occorre garantire il fabbisogno in cure per la popolazione svizzera e non esistono alternative terapeutiche.
 
-###### Art. 35a[^257]
+###### Art. 35a[^258]
 
-###### Art. 35b[^258]
+###### Art. 35b[^259]
 
-###### Art. 35c[^259]
+###### Art. 35c[^260]
 
-###### Art. 36 Riesame dell’economicità durante i primi 15 anni[^260]
+###### Art. 36 Riesame dell’economicità durante i primi 15 anni[^261]
 
-<sup>1</sup> L’UFSP riesamina i medicamenti oggetto di una domanda di aumento di prezzo al fine di verificare se soddisfano ancora le condizioni di ammissione di cui all’articolo 67 capoverso 5 OAMal.[^261]
+<sup>1</sup> L’UFSP riesamina i medicamenti oggetto di una domanda di aumento di prezzo al fine di verificare se soddisfano ancora le condizioni di ammissione di cui all’articolo 67 capoverso 5 OAMal.[^262]
 
 <sup>2</sup> Se questo riesame rivela che il prezzo domandato è troppo alto, l’UFSP rifiuta la domanda.
 
-<sup>3</sup> La CFM può proporre all’UFSP di sopprimere in tutto o in parte il premio all’innovazione se le condizioni che ne avevano determinato la concessione non sono più soddisfatte.[^262]
+<sup>3</sup> La CFM può proporre all’UFSP di sopprimere in tutto o in parte il premio all’innovazione se le condizioni che ne avevano determinato la concessione non sono più soddisfatte.[^263]
 
-###### Art. 37[^263] Riesame delle condizioni di ammissione alla scadenza del brevetto
+###### Art. 37[^264] Riesame delle condizioni di ammissione alla scadenza del brevetto
 
 Per il riesame di un preparato originale secondo l’articolo 65*e* OAMal, il titolare dell’omologazione deve comunicare spontaneamente all’UFSP, al più tardi sei mesi prima della scadenza della protezione del brevetto, i prezzi praticati in tutti gli Stati di riferimento e la cifra d’affari realizzata nei tre anni precedenti la scadenza del brevetto secondo l’articolo 65*c* capoversi 2–4 OAMal.
 
-###### Art. 37a[^264] Estensione dell’indicazione e modificazione della limitazione: documenti da presentare
+###### Art. 37a[^265] Estensione dell’indicazione e modificazione della limitazione: documenti da presentare
 
 Se il titolare dell’omologazione richiede una modificazione della limitazione o comunica una modifica dell’indicazione di un preparato originale secondo l’articolo 65*f* OAMal, deve presentare all’UFSP per il riesame i documenti di cui all’articolo 30*a*.
 
-###### Art. 37b[^265] Limitazione dell’indicazione
+###### Art. 37b[^266] Limitazione dell’indicazione
 
 <sup>1</sup>
 
@@ -1185,17 +1185,17 @@ Per il riesame di un preparato originale a seguito di una limitazione dell’ind
 - c. l’informazione professionale definitiva;
 - d. i documenti contenenti informazioni e dati clinici in base ai quali Swissmedic ha deciso una modifica dell’omologazione.
 
-<sup>2</sup> L’UFSP può informare la CFM in merito alle limitazioni di un’indicazione ed esigere ulteriori documenti dal titolare dell’omologazione.[^266]
+<sup>2</sup> L’UFSP può informare la CFM in merito alle limitazioni di un’indicazione ed esigere ulteriori documenti dal titolare dell’omologazione.[^267]
 
-###### Art. 37c[^267]
+###### Art. 37c[^268]
 
-###### Art. 37d[^268] Portata e momento del riesame
+###### Art. 37d[^269] Portata e momento del riesame
 
 <sup>1</sup> I riesami giusta gli articoli 37–37*c* comprendono tutte le dimensioni della confezione, i dosaggi e le forme galeniche del preparato originale.
 
-<sup>2</sup> ...[^269]
+<sup>2</sup> ...[^270]
 
-###### Art. 37e[^270] Restituzione delle eccedenze
+###### Art. 37e[^271] Restituzione delle eccedenze
 
 <sup>1</sup>
 
@@ -1226,11 +1226,11 @@ Per il riesame di cui al capoverso 1 lettera c, le eccedenze sono calcolate in b
 
 <sup>6</sup> Se nutre sospetti fondati sulla correttezza delle indicazioni fornite dal titolare dell’omologazione, l’UFSP può richiedere che l’ufficio di revisione esterno del titolare dell’omologazione confermi tali indicazioni per il medicamento in questione.
 
-<sup>7</sup> Se riduce volontariamente il prezzo di fabbrica per la consegna del suo preparato originale prima del 1° dicembre dell’anno del riesame al prezzo di fabbrica per la consegna determinato secondo l’articolo 65*b* OAMal, il titolare dell’omologazione deve comunicare all’UFSP i prezzi di fabbrica per la consegna degli Stati di riferimento al momento in cui presenta la domanda di riduzione volontaria del prezzo. Se tale riduzione avviene entro i primi 18 mesi successivi all’ammissione del preparato originale nell’elenco delle specialità, il titolare dell’omologazione non è tenuto a restituire le eccedenze secondo l’articolo 67*a* capoverso 1 OAMal.[^271]
+<sup>7</sup> Se riduce volontariamente il prezzo di fabbrica per la consegna del suo preparato originale prima del 1° dicembre dell’anno del riesame al prezzo di fabbrica per la consegna determinato secondo l’articolo 65*b* OAMal, il titolare dell’omologazione deve comunicare all’UFSP i prezzi di fabbrica per la consegna degli Stati di riferimento al momento in cui presenta la domanda di riduzione volontaria del prezzo. Se tale riduzione avviene entro i primi 18 mesi successivi all’ammissione del preparato originale nell’elenco delle specialità, il titolare dell’omologazione non è tenuto a restituire le eccedenze secondo l’articolo 67*a* capoverso 1 OAMal.[^272]
 
 <sup>8</sup> L’UFSP stabilisce nella decisione di restituzione l’ammontare delle eccedenze e il termine entro cui queste vanno restituite all’istituzione comune.
 
-###### Art. 38[^272] Parte propria alla distribuzione
+###### Art. 38[^273] Parte propria alla distribuzione
 
 <sup>1</sup>
 
@@ -1255,13 +1255,13 @@ Il supplemento per imballaggio per medicamenti soggetti a prescrizione medica am
 
 <sup>6</sup> La parte propria alla distribuzione è fissata in modo uniforme per tutti i fornitori. L’UFSP può tenere conto di condizioni di distribuzione particolari.
 
-### Sezione 4:[^273] Aliquota percentuale dei medicamenti
+### Sezione 4:[^274] Aliquota percentuale dei medicamenti
 
-###### Art. 38a[^274]
+###### Art. 38a[^275]
 
 <sup>1</sup> Per i medicamenti il cui prezzo di fabbrica per la consegna supera almeno del 10 per cento la media dei prezzi di fabbrica per la consegna dei prodotti che rientrano nel terzo meno caro di tutti i medicamenti con la stessa composizione di principi attivi figuranti nell’elenco delle specialità, l’aliquota percentuale ammonta al 40 per cento dei costi eccedenti la franchigia.
 
-<sup>2</sup> Il capoverso 1 si applica ai preparati originali, ai generici, ai medicamenti in co-marketing, ai preparati di riferimento e ai medicamenti biosimilari.[^275]
+<sup>2</sup> Il capoverso 1 si applica ai preparati originali, ai generici, ai medicamenti in co-marketing, ai preparati di riferimento e ai medicamenti biosimilari.[^276]
 
 <sup>3</sup> Per il calcolo della media del terzo meno caro è determinante il prezzo di fabbrica per la consegna della confezione che raggiunge la cifra d’affari più elevata per dosaggio di una forma di commercio di tutti i medicamenti con la stessa composizione di principi attivi figuranti nell’elenco delle specialità. Non sono considerate le confezioni che non generano alcuna cifra d’affari per un periodo di tre mesi consecutivi prima della determinazione della media del terzo meno caro dei medicamenti con la stessa composizione di principi attivi.
 
@@ -1282,7 +1282,7 @@ Il medico o il chiropratico e il farmacista informano il paziente se:
 
 <sup>9</sup> Il presente articolo si applica anche ai medicamenti rimunerati secondo le disposizioni di cui all’articolo 71*a* OAMal.
 
-### Sezione 5:[^276] Rimunerazione di medicamenti nel singolo caso
+### Sezione 5:[^277] Rimunerazione di medicamenti nel singolo caso
 
 ###### Art. 38b Valutazione del beneficio terapeutico
 
@@ -1366,7 +1366,7 @@ Sono considerati costi terapeutici molto bassi secondo l’articolo 71*b* capove
 - a. i costi terapeutici annuali fino a 730 franchi;
 - b. i costi terapeutici giornalieri fino a 2 franchi.
 
-###### Art. 38f[^277] Sconto di prezzo su medicamenti ammessi nell’elenco delle specialità che non rientrano nell’informazione professionale approvata o nella limitazione nell’ambito dell’articolo 71a capoverso 1 lettere a e c OAMal
+###### Art. 38f[^278] Sconto di prezzo su medicamenti ammessi nell’elenco delle specialità che non rientrano nell’informazione professionale approvata o nella limitazione nell’ambito dell’articolo 71a capoverso 1 lettere a e c OAMal
 
 Nel caso di un medicamento ammesso nell’elenco delle specialità che non rientra nell’informazione professionale approvata o nella limitazione, i cui costi sono assunti in virtù dell’adempimento delle condizioni di cui all’articolo 71*a* capoverso 1 lettera a o c OAMal, al prezzo di fabbrica per la consegna figurante nell’elenco delle specialità deve essere applicato uno sconto di prezzo del 30 per cento.
 
@@ -1378,23 +1378,23 @@ Nel caso di un medicamento omologato da Swissmedic non ammesso nell’elenco del
 
 ## Capitolo 1: ...
 
-###### Art. 39[^278]
+###### Art. 39[^279]
 
 ## Capitolo 2: ...
 
-###### Art. 40[^279]
+###### Art. 40[^280]
 
 ## Capitolo 3: ...
 
-###### Art. 41[^280]
+###### Art. 41[^281]
 
 ## Capitolo 4: Laboratori
 
 ###### Art. 42 Formazione e perfezionamento
 
-<sup>1</sup> È ritenuto formazione universitaria ai sensi dell’articolo 54 capoversi 2 e 3 lettera a OAMal il conseguimento degli studi universitari livello master consecutivo in scienze mediche, medicina dentaria, medicina veterinaria, farmacia, chimica, biochimica, biologia, microbiologia o un ramo equivalente nel settore delle scienze della vita.[^281]
+<sup>1</sup> È ritenuto formazione universitaria ai sensi dell’articolo 54 capoversi 2 e 3 lettera a OAMal il conseguimento degli studi universitari livello master consecutivo in scienze mediche, medicina dentaria, medicina veterinaria, farmacia, chimica, biochimica, biologia, microbiologia o un ramo equivalente nel settore delle scienze della vita.[^282]
 
-<sup>1bis</sup> I requisiti per la formazione, in particolare il numero minimo di crediti ECTS richiesti, sono pubblicati sul sito Internet dell’UFSP[^282].[^283]
+<sup>1bis</sup> I requisiti per la formazione, in particolare il numero minimo di crediti ECTS richiesti, sono pubblicati sul sito Internet dell’UFSP[^283].[^284]
 
 <sup>2</sup>
 
@@ -1403,27 +1403,27 @@ Nel caso di un medicamento omologato da Swissmedic non ammesso nell’elenco del
 - a. un diploma di «laboratorista medico con formazione professionale superiore», rilasciato da un’istituzione di formazione riconosciuta dalla Croce Rossa svizzera;
 - b. un diploma rilasciato da un’istituzione di formazione riconosciuta dalla Croce Rossa svizzera, recante il titolo «tecnico in analisi biomediche SSS con la formazione superiore»;
 - c. un certificato di equivalenza per capi laboratorio della Croce rossa svizzera;
-- d. un diploma federale quale «esperto in analisi biomediche e gestione di laboratorio» o un diploma riconosciuto equipollente.[^284]
+- d. un diploma federale quale «esperto in analisi biomediche e gestione di laboratorio» o un diploma riconosciuto equipollente.[^285]
 
-<sup>3</sup> È ritenuto titolo di perfezionamento ai sensi dell’articolo 54 capoverso 3 lettera b OAMal quello in medicina di laboratorio nei settori ematologia, chimica clinica, immunologia clinica e microbiologia medica.[^285]
+<sup>3</sup> È ritenuto titolo di perfezionamento ai sensi dell’articolo 54 capoverso 3 lettera b OAMal quello in medicina di laboratorio nei settori ematologia, chimica clinica, immunologia clinica e microbiologia medica.[^286]
 
-<sup>4</sup> ...[^286]
+<sup>4</sup> ...[^287]
 
-###### Art. 43[^287] Esigenze supplementari in materia di genetica medica
+###### Art. 43[^288] Esigenze supplementari in materia di genetica medica
 
 <sup>1</sup>
 
 Le analisi del capitolo «Genetica» dell’elenco delle analisi possono essere eseguite solo nei laboratori:
 
 - a. il cui direttore attesta un titolo di perfezionamento in medicina di laboratorio in genetica medica (genetica umana specializzata sulla salute e le malattie) secondo l’articolo 54 capoverso 3 lettera b OAMal;
-- b.[^288] i quali, per tali analisi, hanno ottenuto un’autorizzazione secondo l’articolo 28 LEGU[^289].
+- b.[^289] i quali, per tali analisi, hanno ottenuto un’autorizzazione secondo l’articolo 28 LEGU[^290].
 
 <sup>2</sup>
 
 Singole analisi del capitolo «Genetica» dell’elenco delle analisi possono anche essere eseguite nei laboratori:
 
 - a. il cui direttore attesta un titolo di perfezionamento in medicina di laboratorio secondo l’articolo 54 capoverso 3 lettera b OAMal nei settori ematologia, chimica clinica o immunologia clinica;
-- b.[^290] i quali, per tali analisi, hanno ottenuto un’autorizzazione secondo l’articolo 28 LEGU.
+- b.[^291] i quali, per tali analisi, hanno ottenuto un’autorizzazione secondo l’articolo 28 LEGU.
 
 # Titolo 3: Disposizioni finali
 
@@ -1431,48 +1431,48 @@ Singole analisi del capitolo «Genetica» dell’elenco delle analisi possono an
 
 Sono abrogate:
 
-- a. l’ordinanza 2 del DFI sull’assicurazione contro le malattie del 16 febbraio 1965[^291] che stabilisce i contributi degli assicurati alle spese di diagnosi e di trattamento della tubercolosi;
-- b. l’ordinanza 3 del DFI sull’assicurazione contro le malattie del 5 maggio 1965[^292] concernente l’esercizio del diritto ai sussidi federali per la cura medica e i medicamenti degli invalidi;
-- c. l’ordinanza 4 del DFI sull’assicurazione contro le malattie del 30 luglio 1965[^293] concernente il riconoscimento e la vigilanza dei preventori autorizzati ad accogliere assicurati minorenni;
-- d. l’ordinanza 6 del DFI sull’assicurazione contro le malattie del 10 dicembre 1965[^294] concernente gli istituti di chiropratica riconosciuti;
-- e. l’ordinanza 7 del DFI sull’assicurazione contro le malattie del 13 dicembre 1965[^295] concernente le terapie scientificamente riconosciute che devono essere prese a carico dalle casse malati riconosciute;
-- f. l’ordinanza 8 del DFI sull’assicurazione contro le malattie del 20 dicembre 1985[^296] concernente i trattamenti psicoterapeutici a carico delle casse malati riconosciute;
-- g. l’ordinanza 9 del DFI sull’assicurazione contro le malattie del 18 dicembre 1990[^297] concernente determinati provvedimenti diagnostici e terapeutici a carico delle casse malati riconosciute;
-- h. l’ordinanza 10 del DFI sull’assicurazione contro le malattie del 19 novembre 1968[^298] concernente l’ammissione di medicamenti nell’elenco delle specialità;
-- i. l’ordinanza del DFI del 28 dicembre 1989[^299] concernente i medicamenti obbligatoriamente a carico delle casse malati riconosciute;
-- k. l’ordinanza del DFI del 23 dicembre 1988[^300] concernente le analisi obbligatoriamente a carico delle casse malati riconosciute.
+- a. l’ordinanza 2 del DFI sull’assicurazione contro le malattie del 16 febbraio 1965[^292] che stabilisce i contributi degli assicurati alle spese di diagnosi e di trattamento della tubercolosi;
+- b. l’ordinanza 3 del DFI sull’assicurazione contro le malattie del 5 maggio 1965[^293] concernente l’esercizio del diritto ai sussidi federali per la cura medica e i medicamenti degli invalidi;
+- c. l’ordinanza 4 del DFI sull’assicurazione contro le malattie del 30 luglio 1965[^294] concernente il riconoscimento e la vigilanza dei preventori autorizzati ad accogliere assicurati minorenni;
+- d. l’ordinanza 6 del DFI sull’assicurazione contro le malattie del 10 dicembre 1965[^295] concernente gli istituti di chiropratica riconosciuti;
+- e. l’ordinanza 7 del DFI sull’assicurazione contro le malattie del 13 dicembre 1965[^296] concernente le terapie scientificamente riconosciute che devono essere prese a carico dalle casse malati riconosciute;
+- f. l’ordinanza 8 del DFI sull’assicurazione contro le malattie del 20 dicembre 1985[^297] concernente i trattamenti psicoterapeutici a carico delle casse malati riconosciute;
+- g. l’ordinanza 9 del DFI sull’assicurazione contro le malattie del 18 dicembre 1990[^298] concernente determinati provvedimenti diagnostici e terapeutici a carico delle casse malati riconosciute;
+- h. l’ordinanza 10 del DFI sull’assicurazione contro le malattie del 19 novembre 1968[^299] concernente l’ammissione di medicamenti nell’elenco delle specialità;
+- i. l’ordinanza del DFI del 28 dicembre 1989[^300] concernente i medicamenti obbligatoriamente a carico delle casse malati riconosciute;
+- k. l’ordinanza del DFI del 23 dicembre 1988[^301] concernente le analisi obbligatoriamente a carico delle casse malati riconosciute.
 
-###### Art. 45[^301]
+###### Art. 45[^302]
 
-###### Art. 46 Entrata in vigore[^302]
+###### Art. 46 Entrata in vigore[^303]
 
 <sup>1</sup> La presente ordinanza entra in vigore il 1° gennaio 1996.
 
-<sup>2</sup> ...[^303]
+<sup>2</sup> ...[^304]
 
-<sup>3</sup> ...[^304]
+<sup>3</sup> ...[^305]
 
-# Disposizione finale della modifica del 17 novembre 2003[^305]
+# Disposizione finale della modifica del 17 novembre 2003[^306]
 
-I laboratori il cui direttore attesta un perfezionamento riconosciuto dalla FAMH non comprendente la genetica medica e che, prima dell’entrata in vigore della presente modifica d’ordinanza, hanno già eseguito analisi ai sensi dell’articolo 43 capoverso 2 possono continuare ad eseguirle, a condizione che il direttore disponga di un attestato della FAMH che ne certifichi l’esperienza in genetica medica conformemente al punto 8.4 delle disposizioni transitorie del regolamento e del programma di perfezionamento per specialisti FAMH in analisi di laboratorio medico del 1° marzo 2001 (complemento «diagnostica DNA/RNA»)[^306].
+I laboratori il cui direttore attesta un perfezionamento riconosciuto dalla FAMH non comprendente la genetica medica e che, prima dell’entrata in vigore della presente modifica d’ordinanza, hanno già eseguito analisi ai sensi dell’articolo 43 capoverso 2 possono continuare ad eseguirle, a condizione che il direttore disponga di un attestato della FAMH che ne certifichi l’esperienza in genetica medica conformemente al punto 8.4 delle disposizioni transitorie del regolamento e del programma di perfezionamento per specialisti FAMH in analisi di laboratorio medico del 1° marzo 2001 (complemento «diagnostica DNA/RNA»)[^307].
 
-# Disposizione finale della modifica del 12 dicembre 2005[^307]
+# Disposizione finale della modifica del 12 dicembre 2005[^308]
 
 Gli assicuratori applicano il disciplinamento dell’aliquota percentuale previsto all’articolo 38*a* al più tardi entro il 1° aprile 2006.
 
-# Disposizioni finali della modifica del 3 luglio 2006[^308]
+# Disposizioni finali della modifica del 3 luglio 2006[^309]
 
-<sup>1</sup> Per il periodo compreso tra il 1<sup>°</sup> luglio e il 30 settembre 2006 l’assunzione dei costi per la tomografia ad emissione di positroni (PET) è effettuata secondo l’allegato 1 numero 9.2 della versione del 9 novembre 2005[^309].[^310]
+<sup>1</sup> Per il periodo compreso tra il 1<sup>°</sup> luglio e il 30 settembre 2006 l’assunzione dei costi per la tomografia ad emissione di positroni (PET) è effettuata secondo l’allegato 1 numero 9.2 della versione del 9 novembre 2005[^310].[^311]
 
-<sup>2</sup> ...[^311]
+<sup>2</sup> ...[^312]
 
-# Disposizioni finali della modifica del 4 aprile 2007[^312]
+# Disposizioni finali della modifica del 4 aprile 2007[^313]
 
-<sup>1</sup> I direttori di laboratori che non soddisfano le esigenze di cui all’articolo 42 capoverso 3 e che secondo il diritto anteriore erano autorizzati ad eseguire determinate analisi speciali continuano ad esserlo anche dopo l’entrata in vigore della modifica del 4 aprile 2007.[^313]
+<sup>1</sup> I direttori di laboratori che non soddisfano le esigenze di cui all’articolo 42 capoverso 3 e che secondo il diritto anteriore erano autorizzati ad eseguire determinate analisi speciali continuano ad esserlo anche dopo l’entrata in vigore della modifica del 4 aprile 2007.[^314]
 
 <sup>2</sup> Per le domande pendenti al momento dell’entrata in vigore della modifica del 4 aprile 2007 si applica il diritto anteriore.
 
-# Disposizioni finali della modifica del 21 settembre 2007[^314]
+# Disposizioni finali della modifica del 21 settembre 2007[^315]
 
 <sup>1</sup> L’UFSP esamina i prezzi di fabbrica per la consegna dei preparati originali ammessi nell’elenco delle specialità tra il 1° gennaio 1993 e il 31 dicembre 2002 e i prezzi dei corrispettivi generici.
 
@@ -1489,31 +1489,31 @@ Gli assicuratori applicano il disciplinamento dell’aliquota percentuale previs
 
 <sup>6</sup> Se in base all’esame determina un nuovo prezzo per un preparato originale, l’UFSP adegua pure i prezzi dei corrispettivi generici secondo le disposizioni vigenti.
 
-# Disposizioni transitorie della modifica del 30 giugno 2010[^315]
+# Disposizioni transitorie della modifica del 30 giugno 2010[^316]
 
-# Disposizioni transitorie della modifica del 2 febbraio 2011[^316]
+# Disposizioni transitorie della modifica del 2 febbraio 2011[^317]
 
 <sup>1</sup> In deroga all’articolo 38*a* capoverso 3, la media del terzo meno caro è determinata nel 2011 solo il 1° luglio e nel 2012 il 1° gennaio e il 1° novembre.
 
 <sup>2</sup> Per tutti i preparati originali e i medicamenti in co-marketing il cui prezzo di fabbrica per la consegna è stato ridotto prima del 1° luglio 2009 in un’unica volta al livello di prezzo del generico in vigore allo scadere del brevetto, l’aliquota percentuale secondo l’articolo 38*a* capoverso 1 è determinata il 1° luglio 2011.
 
-# Disposizioni transitorie della modifica del 21 marzo 2012[^317]
+# Disposizioni transitorie della modifica del 21 marzo 2012[^318]
 
-# Disposizioni transitorie della modifica del 29 aprile 2015[^318]
+# Disposizioni transitorie della modifica del 29 aprile 2015[^319]
 
-<sup>1</sup> Nel 2016 non si svolge alcun riesame delle condizioni di ammissione secondo gli articoli 34*d*–34*h*.[^319]
+<sup>1</sup> Nel 2016 non si svolge alcun riesame delle condizioni di ammissione secondo gli articoli 34*d*–34*h*.[^320]
 
 <sup>2</sup> Le disposizioni della modifica del 29 aprile 2015 si applicano anche alle domande che al momento dell’entrata in vigore di tale modifica sono pendenti presso l’UFSP.
 
 <sup>3</sup> La restituzione delle eccedenze per i medicamenti che sono stati ammessi nell’elenco delle specialità prima dell’entrata in vigore della modifica del 29 aprile 2015 e che fino ad allora non sono stati ancora riesaminati conformemente all’articolo 65*d* è valutata in occasione del successivo riesame triennale delle condizioni di ammissione conformemente all’articolo 35*c* OPre nel suo tenore previgente.
 
-# Disposizioni transitorie della modifica del 21 ottobre 2015[^320]
+# Disposizioni transitorie della modifica del 21 ottobre 2015[^321]
 
-<sup>1</sup> ...[^321]
+<sup>1</sup> ...[^322]
 
-<sup>2</sup> Per la restituzione delle eccedenze riguardanti i medicamenti che sono stati ammessi nell’elenco delle specialità anteriormente al 1° giugno 2015, si applica il capoverso 3 delle disposizioni transitorie della modifica del 29 aprile 2015[^322].
+<sup>2</sup> Per la restituzione delle eccedenze riguardanti i medicamenti che sono stati ammessi nell’elenco delle specialità anteriormente al 1° giugno 2015, si applica il capoverso 3 delle disposizioni transitorie della modifica del 29 aprile 2015[^323].
 
-# Disposizioni transitorie della modifica del 1° febbraio 2017[^323]
+# Disposizioni transitorie della modifica del 1° febbraio 2017[^324]
 
 <sup>1</sup> Le disposizioni della modifica del 1° febbraio 2017 si applicano anche alle domande che al momento dell’entrata in vigore della presente modifica sono pendenti presso l’UFSP.
 
@@ -1523,37 +1523,37 @@ Gli assicuratori applicano il disciplinamento dell’aliquota percentuale previs
 
 <sup>4</sup> Nel 2017 sono esclusi aumenti del prezzo secondo l’articolo 67 capoverso 2 OAMal. In via eccezionale l’UFSP può autorizzare aumenti del prezzo se deve essere garantito il fabbisogno della popolazione svizzera e non esistono alternative terapeutiche.
 
-# Disposizione transitoria della modifica del 2 luglio 2019[^324]
+# Disposizione transitoria della modifica del 2 luglio 2019[^325]
 
 <sup>1</sup>La valutazione dei bisogni nelle case di cura può essere effettuata secondo il diritto anteriore fino al 31 dicembre 2021*.*
 
-<sup>2</sup> Il termine di cui al capoverso 1 è prorogato fino al 31 dicembre 2023.[^325]
+<sup>2</sup> Il termine di cui al capoverso 1 è prorogato fino al 31 dicembre 2023.[^326]
 
-<sup>3</sup> Il termine di cui al capoverso 1 è prorogato fino al 31 dicembre 2025.[^326]
+<sup>3</sup> Il termine di cui al capoverso 1 è prorogato fino al 31 dicembre 2025.[^327]
 
-<sup>4</sup> Il termine di cui al capoverso 1 è prorogato fino al 31 dicembre 2027.[^327]
+<sup>4</sup> Il termine di cui al capoverso 1 è prorogato fino al 31 dicembre 2027.[^328]
 
-# Disposizione transitoria della modifica del 19 marzo 2021[^328]
+# Disposizione transitoria della modifica del 19 marzo 2021[^329]
 
-# Disposizione transitoria della modifica del 23 giugno 2021[^329]
+# Disposizione transitoria della modifica del 23 giugno 2021[^330]
 
 L’assicurazione assume i costi delle prestazioni di psicoterapia delegata fino a un massimo di sei mesi dall’entrata in vigore della modifica del 23 giugno 2021.
 
-# Disposizione transitoria della modifica del 19 aprile 2023[^330]
+# Disposizione transitoria della modifica del 19 aprile 2023[^331]
 
 L’articolo 34*b* capoverso 2 lettera a si applica anche alle procedure che al momento dell’entrata in vigore della modifica del 19 aprile 2023 sono pendenti presso l’UFSP.
 
-# Disposizioni transitorie della modifica del 22 settembre 2023[^331]
+# Disposizioni transitorie della modifica del 22 settembre 2023[^332]
 
 <sup>1</sup> Le disposizioni della modifica del 22 settembre 2023 si applicano anche alle procedure pendenti presso l’UFSP al momento dell’entrata in vigore della presente modifica.
 
 <sup>2</sup> Alle procedure di riesame delle condizioni di ammissione ogni tre anni secondo modifica del 22 settembre 2023 si applica il diritto anteriore.
 
-# Disposizione transitoria della modifica del 29 novembre 2023[^332]
+# Disposizione transitoria della modifica del 29 novembre 2023[^333]
 
-Alle procedure di riesame delle condizioni di ammissione ogni tre anni secondo l’articolo 34*d* dell’anno 2023 che al momento dell’entrata in vigore della modifica del 29 novembre 2023 sono pendenti presso l’UFSP si applica l’articolo 34*b* capoverso 2 lettera a nella versione del 19 aprile 2023[^333].
+Alle procedure di riesame delle condizioni di ammissione ogni tre anni secondo l’articolo 34*d* dell’anno 2023 che al momento dell’entrata in vigore della modifica del 29 novembre 2023 sono pendenti presso l’UFSP si applica l’articolo 34*b* capoverso 2 lettera a nella versione del 19 aprile 2023[^334].
 
-# Disposizione transitoria della modifica dell’8 dicembre 2023[^334]
+# Disposizione transitoria della modifica dell’8 dicembre 2023[^335]
 
 La prima determinazione della parte propria alla distribuzione secondo l’articolo 38 capoverso 4 ha luogo il 1° luglio 2024. Per essa è determinante il livello medio di prezzo dei generici o dei medicamenti biosimilari del 1° aprile 2024. Per i principi attivi il cui primo generico o medicamento biosimilare è ammesso nell’elenco delle specialità il 1° maggio 2024 o il 1° giugno 2024, è determinante il livello di prezzo del generico o del medicamento biosimilare o il livello medio di prezzo dei generici o dei medicamenti biosimilari contenenti i medesimi principi attivi al 1° maggio 2024 o al 1° giugno 2024.
 
@@ -1561,31 +1561,31 @@ Allegato 1
 
 (art. 1)
 
-# Rimunerazione da parte dellʼassicurazione obbligatoria delle cure medico-sanitarie di determinate prestazioni mediche[^335]
+# Rimunerazione da parte dellʼassicurazione obbligatoria delle cure medico-sanitarie di determinate prestazioni mediche[^336]
 
 Allegato 1a
 
 (art. 3*c* cpv. 4)
 
-# Limitazione dellʼassunzione dei costi per determinati interventi elettivi[^336]
+# Limitazione dellʼassunzione dei costi per determinati interventi elettivi[^337]
 
 Allegato 2
 
 (art. 20*a*)
 
-# Elenco dei mezzi e degli apparecchi[^337]
+# Elenco dei mezzi e degli apparecchi[^338]
 
 Allegato 3
 
 (art. 28)
 
-# Elenco delle analisi[^338]
+# Elenco delle analisi[^339]
 
 Allegato 4
 
 (art. 29)
 
-# Elenco dei medicamenti con tariffa (EMT)[^339]
+# Elenco dei medicamenti con tariffa (EMT)[^340]
 
 [^1]: Nuovo testo giusta la cifra I dellʼO del DFI del 7 ott. 2002, in vigore dal 1° gen. 2003 (RU 2002 3670).
 [^2]: RS 832.102
@@ -1696,233 +1696,234 @@ Allegato 4
 [^107]: RS 832.10
 [^108]: Introdotto dalla cifra I dellʼO del DFI del 21 nov. 2007 (RU 2007 6839). Nuovo testo giusta la cifra I dellʼO del DFI del 2 dic. 2025, in vigore dal 1° gen. 2026 (RU 2025 851).
 [^109]: Il documento può essere consultato al seguente indirizzo: www.ufsp.admin.ch/rif .
-[^110]: Introdotto dalla cifra I dellʼO del DFI del 21 nov. 2007, in vigore dal 1° gen. 2008 (RU 2007 6839).
-[^111]: Introdotta dalla cifra I dellʼO del DFI del 5 giu. 2009 (RU 2009 2821). Nuovo testo giusta la cifra I dellʼO del DFI del 20 nov. 2014, in vigore dal 1° gen. 2015 (RU 2014 4393).
-[^112]: Il doc. può essere consultato al seguente indirizzo Internet: www.ufsp.admin.ch/rif
-[^113]: Introdotta dalla cifra I dellʼO del DFI del 5 giu. 2009 (RU 2009 2821). Nuovo testo giusta la cifra I dellʼO del DFI del 31 mag. 2011, in vigore dal 1° lug. 2011 (RU 2011 2669).
-[^114]: I doc. possono essere consultati allʼindirizzo www.bag.admin.ch > Assicurazione malattie > Basi giuridiche e dʼesecuzione> Diritto applicabile > Documenti di riferimento.
-[^115]: Introdotta dalla cifra I dellʼO del DFI del 5 dic. 2011 (RU 2011 6487). Nuovo testo giusta la cifra I dellʼO del DFI del 4 giu. 2025, in vigore dal 1° lug. 2025 (RU 2025 419).
-[^116]: Il documento può essere consultato al seguente indirizzo: www.ufps.admin.ch/rif.
-[^117]: Introdotta dalla cifra I dell’O del DFI dell’8 giu. 2021, in vigore dal 1° lug. 2021 (RU 2021 392).
-[^118]: Introdotta dalla cifra I dellʼO del DFI del 2 giu. 2022 (RU 2022 369). Nuovo testo giusta la cifra I dellʼO del DFI del 4 giu. 2025, in vigore dal 1° lug. 2025 (RU 2025 419).
-[^119]: Il documento può essere consultato al seguente indirizzo: www.ufsp.admin.ch/rif .
+[^110]: La correzione dell’11 mag. 2026 concerne soltanto il testo tedesco (RU 2026 209).
+[^111]: Introdotto dalla cifra I dellʼO del DFI del 21 nov. 2007, in vigore dal 1° gen. 2008 (RU 2007 6839).
+[^112]: Introdotta dalla cifra I dellʼO del DFI del 5 giu. 2009 (RU 2009 2821). Nuovo testo giusta la cifra I dellʼO del DFI del 20 nov. 2014, in vigore dal 1° gen. 2015 (RU 2014 4393).
+[^113]: Il doc. può essere consultato al seguente indirizzo Internet: www.ufsp.admin.ch/rif
+[^114]: Introdotta dalla cifra I dellʼO del DFI del 5 giu. 2009 (RU 2009 2821). Nuovo testo giusta la cifra I dellʼO del DFI del 31 mag. 2011, in vigore dal 1° lug. 2011 (RU 2011 2669).
+[^115]: I doc. possono essere consultati allʼindirizzo www.bag.admin.ch > Assicurazione malattie > Basi giuridiche e dʼesecuzione> Diritto applicabile > Documenti di riferimento.
+[^116]: Introdotta dalla cifra I dellʼO del DFI del 5 dic. 2011 (RU 2011 6487). Nuovo testo giusta la cifra I dellʼO del DFI del 4 giu. 2025, in vigore dal 1° lug. 2025 (RU 2025 419).
+[^117]: Il documento può essere consultato al seguente indirizzo: www.ufps.admin.ch/rif.
+[^118]: Introdotta dalla cifra I dell’O del DFI dell’8 giu. 2021, in vigore dal 1° lug. 2021 (RU 2021 392).
+[^119]: Introdotta dalla cifra I dellʼO del DFI del 2 giu. 2022 (RU 2022 369). Nuovo testo giusta la cifra I dellʼO del DFI del 4 giu. 2025, in vigore dal 1° lug. 2025 (RU 2025 419).
 [^120]: Il documento può essere consultato al seguente indirizzo: www.ufsp.admin.ch/rif .
 [^121]: Il documento può essere consultato al seguente indirizzo: www.ufsp.admin.ch/rif .
 [^122]: Il documento può essere consultato al seguente indirizzo: www.ufsp.admin.ch/rif .
-[^123]: Il doc. può essere consultato al seguente indirizzo: www.ufsp.admin.ch/rif
-[^124]: Introdotta dalla cifra I dellʼO del DFI del 2 giu. 2022, in vigore dal 1° lug. 2022 (RU 2022 369).
-[^125]: Il documento può essere consultato al seguente indirizzo: www.ufsp.admin.ch/rif
-[^126]: Introdotta dalla cifra I dellʼO del DFI del 29 nov. 2023 (RU 2023 807). Nuovo testo giusta la cifra I dellʼO del DFI del 17 giu. 2024, in vigore dal 1° lug. 2024 (RU 2024 303).
-[^127]: Il documento può essere consultato al seguente indirizzo: www.ufsp.admin.ch/rif .
-[^128]: Introdotto dalla cifra I dellʼO del DFI del 21 nov. 2007, in vigore dal 1° gen. 2008 (RU 2007 6839).
-[^129]: Nuovo testo giusta la cifra I dellʼO del DFI del 25 nov. 2016, in vigore dal 1° gen. 2017 (RU 2016 4639).
-[^130]: Le liste possono essere consultate allʼindirizzo: www.bag.admin.ch/ref (solo in versione tedesca o francese).
-[^131]: Introdotto dalla cifra I dellʼO del DFI del 21 nov. 2007, in vigore dal 1° gen. 2008 (RU 2007 6839).
-[^132]: Nuovo testo giusta la cifra I dellʼO del DFI del 16 gen. 2019, in vigore dal 1° mar. 2019 (RU 2019 439).
-[^133]: Il doc. può essere consultato al seguente indirizzo Internet: www.ufsp.admin.ch/rif
-[^134]: Nuovo testo giusta la cifra I dellʼO del DFI del 17 giu. 2015, in vigore dal 15 lug. 2015 (RU 2015 2197).
-[^135]: Nuovo testo giusta la cifra I dellʼO del DFI del 30 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6327).
-[^136]: Il doc. può essere consultato al seguente indirizzo: www.ufsp.admin.ch/rif
-[^137]: Il doc. può essere consultato al seguente indirizzo Internet: www.ufsp.admin.ch/rif
+[^123]: Il documento può essere consultato al seguente indirizzo: www.ufsp.admin.ch/rif .
+[^124]: Il doc. può essere consultato al seguente indirizzo: www.ufsp.admin.ch/rif
+[^125]: Introdotta dalla cifra I dellʼO del DFI del 2 giu. 2022, in vigore dal 1° lug. 2022 (RU 2022 369).
+[^126]: Il documento può essere consultato al seguente indirizzo: www.ufsp.admin.ch/rif
+[^127]: Introdotta dalla cifra I dellʼO del DFI del 29 nov. 2023 (RU 2023 807). Nuovo testo giusta la cifra I dellʼO del DFI del 17 giu. 2024, in vigore dal 1° lug. 2024 (RU 2024 303).
+[^128]: Il documento può essere consultato al seguente indirizzo: www.ufsp.admin.ch/rif .
+[^129]: Introdotto dalla cifra I dellʼO del DFI del 21 nov. 2007, in vigore dal 1° gen. 2008 (RU 2007 6839).
+[^130]: Nuovo testo giusta la cifra I dellʼO del DFI del 25 nov. 2016, in vigore dal 1° gen. 2017 (RU 2016 4639).
+[^131]: Le liste possono essere consultate allʼindirizzo: www.bag.admin.ch/ref (solo in versione tedesca o francese).
+[^132]: Introdotto dalla cifra I dellʼO del DFI del 21 nov. 2007, in vigore dal 1° gen. 2008 (RU 2007 6839).
+[^133]: Nuovo testo giusta la cifra I dellʼO del DFI del 16 gen. 2019, in vigore dal 1° mar. 2019 (RU 2019 439).
+[^134]: Il doc. può essere consultato al seguente indirizzo Internet: www.ufsp.admin.ch/rif
+[^135]: Nuovo testo giusta la cifra I dellʼO del DFI del 17 giu. 2015, in vigore dal 15 lug. 2015 (RU 2015 2197).
+[^136]: Nuovo testo giusta la cifra I dellʼO del DFI del 30 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6327).
+[^137]: Il doc. può essere consultato al seguente indirizzo: www.ufsp.admin.ch/rif
 [^138]: Il doc. può essere consultato al seguente indirizzo Internet: www.ufsp.admin.ch/rif
 [^139]: Il doc. può essere consultato al seguente indirizzo Internet: www.ufsp.admin.ch/rif
-[^140]: Nuovo testo giusta la cifra I dellʼO del DFI del 5 dic. 2011, in vigore dal 1° gen. 2012 (RU 2011 6487).
-[^141]: Introdotta dalla cifra I dellʼO del DFI del 20 giu. 2016, in vigore dal 1° ago. 2016 (RU 2016 2537).
-[^142]: Introdotto dalla cifra I dellʼO del DFI del 17 giu. 2015, in vigore dal 15 lug. 2015 (RU 2015 2197).
-[^143]: Introdotto dalla cifra I dellʼO del DFI del 21 nov. 2007, in vigore dal 1° gen. 2008 (RU 2007 6839).
-[^144]: Nuovo testo giusta la cifra I dellʼO del DFI del 17 giu. 2024, in vigore dal 1° lug. 2024 (RU 2024 303).
-[^145]: Nuovo testo giusta la cifra I dellʼO del DFI del 30 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6327).
-[^146]: Nuovo testo giusta la cifra I dellʼO del DFI del 27 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 5125).
-[^147]: RS 832.102.4
-[^148]: Introdotta dalla cifra I dellʼO del DFI del 10 giu. 2013 (RU 2013 1925). Nuovo testo giusta la cifra I dellʼO del DFI del 4 giu. 2025, in vigore dal 1° lug. 2025 (RU 2025 419).
-[^149]: RS 832.10
-[^150]: Nuovo testo giusta la cifra I dellʼO del DFI del 1° dic. 2021, in vigore dal 1° gen. 2022 (RU 2021 885).
-[^151]: Il documento può essere consultato al seguente indirizzo: www.ufsp.admin.ch/rif (disponibile in tedesco e francese).
+[^140]: Il doc. può essere consultato al seguente indirizzo Internet: www.ufsp.admin.ch/rif
+[^141]: Nuovo testo giusta la cifra I dellʼO del DFI del 5 dic. 2011, in vigore dal 1° gen. 2012 (RU 2011 6487).
+[^142]: Introdotta dalla cifra I dellʼO del DFI del 20 giu. 2016, in vigore dal 1° ago. 2016 (RU 2016 2537).
+[^143]: Introdotto dalla cifra I dellʼO del DFI del 17 giu. 2015, in vigore dal 15 lug. 2015 (RU 2015 2197).
+[^144]: Introdotto dalla cifra I dellʼO del DFI del 21 nov. 2007, in vigore dal 1° gen. 2008 (RU 2007 6839).
+[^145]: Nuovo testo giusta la cifra I dellʼO del DFI del 17 giu. 2024, in vigore dal 1° lug. 2024 (RU 2024 303).
+[^146]: Nuovo testo giusta la cifra I dellʼO del DFI del 30 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6327).
+[^147]: Nuovo testo giusta la cifra I dellʼO del DFI del 27 nov. 2015, in vigore dal 1° gen. 2016 (RU 2015 5125).
+[^148]: RS 832.102.4
+[^149]: Introdotta dalla cifra I dellʼO del DFI del 10 giu. 2013 (RU 2013 1925). Nuovo testo giusta la cifra I dellʼO del DFI del 4 giu. 2025, in vigore dal 1° lug. 2025 (RU 2025 419).
+[^150]: RS 832.10
+[^151]: Nuovo testo giusta la cifra I dellʼO del DFI del 1° dic. 2021, in vigore dal 1° gen. 2022 (RU 2021 885).
 [^152]: Il documento può essere consultato al seguente indirizzo: www.ufsp.admin.ch/rif (disponibile in tedesco e francese).
-[^153]: Nuovo testo giusta la cifra I dellʼO del DFI del 29 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 807).
-[^154]: RS 810.12
-[^155]: Il doc. può essere consultato al seguente indirizzo: www.ufsp.admin.ch/rif .
-[^156]: Nuovo testo giusta la cifra I dellʼO del DFI del 29 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 807).
-[^157]: Il doc. può essere consultato al seguente indirizzo: www.ufsp.admin.ch/rif .
-[^158]: Il doc. può essere consultato al seguente indirizzo: www.ufsp.admin.ch/rif
-[^159]: Nuovo testo giusta la cifra I dellʼO del DFI del 30 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6327).
-[^160]: Nuovo testo giusta la cifra I dellʼO del DFI del 9 dic. 2016, in vigore dal 1° gen. 2017 (RU 2016 4933).
-[^161]: RS 832.10
-[^162]: Nuovo testo giusta la cifra I dellʼO del DFI del 9 dic. 2016, in vigore dal 1° gen. 2017 (RU 2016 4933).
+[^153]: Il documento può essere consultato al seguente indirizzo: www.ufsp.admin.ch/rif (disponibile in tedesco e francese).
+[^154]: Nuovo testo giusta la cifra I dellʼO del DFI del 29 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 807).
+[^155]: RS 810.12
+[^156]: Il doc. può essere consultato al seguente indirizzo: www.ufsp.admin.ch/rif .
+[^157]: Nuovo testo giusta la cifra I dellʼO del DFI del 29 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 807).
+[^158]: Il doc. può essere consultato al seguente indirizzo: www.ufsp.admin.ch/rif .
+[^159]: Il doc. può essere consultato al seguente indirizzo: www.ufsp.admin.ch/rif
+[^160]: Nuovo testo giusta la cifra I dellʼO del DFI del 30 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6327).
+[^161]: Nuovo testo giusta la cifra I dellʼO del DFI del 9 dic. 2016, in vigore dal 1° gen. 2017 (RU 2016 4933).
+[^162]: RS 832.10
 [^163]: Nuovo testo giusta la cifra I dellʼO del DFI del 9 dic. 2016, in vigore dal 1° gen. 2017 (RU 2016 4933).
-[^164]: Nuovo testo giusta la cifra I dellʼO del DFI del 23 giu. 2021, in vigore dal 1° gen. 2022 (RU 2021 440).
-[^165]: Introdotta dalla cifra I dellʼO del DFI del 6 giu. 2019, in vigore dal 1° lug. 2019 (RU 2019 1931).
-[^166]: RS 832.10
-[^167]: Nuovo testo giusta la cifra I dellʼO del DFI del 9 lug. 1998, in vigore dal 1° gen. 1999 (RU 1998 2923).
-[^168]: RS 832.10
-[^169]: Nuovo testo giusta la cifra I dellʼO del DFI del 9 lug. 1998, in vigore dal 1° gen. 1999 (RU 1998 2923).
-[^170]: Abrogata dalla cifra I dellʼO del DFI del 9 lug. 1998, con effetto dal 1° gen. 1999 (RU 1998 2923).
-[^171]: Introdotto dalla cifra I dellʼO del DFI del 2 lug. 2002 (RU 2002 3013). Nuovo testo giusta la cifra I dellʼO del DFI del 28 nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 7151).
-[^172]: Nuovo testo giusta la cifra I dellʼO del DFI del 9 lug. 1998, in vigore dal 1° gen. 1999 (RU 1998 2923).
-[^173]: Nuovo testo giusta la cifra I dellʼO del DFI del 16 mag. 2014, in vigore dal 1° lug. 2014 (RU 2014 1251).
-[^174]: RS 832.10
-[^175]: Introdotta dalla cifra I dellʼO del DFI del 16 mag. 2014, in vigore dal 1° lug. 2014 (RU 2014 1251).
-[^176]: Introdotto dalla cifra I dellʼO del DFI del 13 dic. 1996, in vigore dal 1° gen. 1997 (RU 1997 564).
-[^177]: Nuovo testo giusta la cifra I dellʼO del DFI del 4 lug. 1997, in vigore dal 1° gen. 1998 (RU 1997 2697).
-[^178]: RS 832.10
-[^179]: Nuovo testo giusta la cifra I dellʼO del DFI del 9 lug. 1998, in vigore retroattivamente dal 1° gen. 1998 (RU 1998 2923).
+[^164]: Nuovo testo giusta la cifra I dellʼO del DFI del 9 dic. 2016, in vigore dal 1° gen. 2017 (RU 2016 4933).
+[^165]: Nuovo testo giusta la cifra I dellʼO del DFI del 23 giu. 2021, in vigore dal 1° gen. 2022 (RU 2021 440).
+[^166]: Introdotta dalla cifra I dellʼO del DFI del 6 giu. 2019, in vigore dal 1° lug. 2019 (RU 2019 1931).
+[^167]: RS 832.10
+[^168]: Nuovo testo giusta la cifra I dellʼO del DFI del 9 lug. 1998, in vigore dal 1° gen. 1999 (RU 1998 2923).
+[^169]: RS 832.10
+[^170]: Nuovo testo giusta la cifra I dellʼO del DFI del 9 lug. 1998, in vigore dal 1° gen. 1999 (RU 1998 2923).
+[^171]: Abrogata dalla cifra I dellʼO del DFI del 9 lug. 1998, con effetto dal 1° gen. 1999 (RU 1998 2923).
+[^172]: Introdotto dalla cifra I dellʼO del DFI del 2 lug. 2002 (RU 2002 3013). Nuovo testo giusta la cifra I dellʼO del DFI del 28 nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 7151).
+[^173]: Nuovo testo giusta la cifra I dellʼO del DFI del 9 lug. 1998, in vigore dal 1° gen. 1999 (RU 1998 2923).
+[^174]: Nuovo testo giusta la cifra I dellʼO del DFI del 16 mag. 2014, in vigore dal 1° lug. 2014 (RU 2014 1251).
+[^175]: RS 832.10
+[^176]: Introdotta dalla cifra I dellʼO del DFI del 16 mag. 2014, in vigore dal 1° lug. 2014 (RU 2014 1251).
+[^177]: Introdotto dalla cifra I dellʼO del DFI del 13 dic. 1996, in vigore dal 1° gen. 1997 (RU 1997 564).
+[^178]: Nuovo testo giusta la cifra I dellʼO del DFI del 4 lug. 1997, in vigore dal 1° gen. 1998 (RU 1997 2697).
+[^179]: RS 832.10
 [^180]: Nuovo testo giusta la cifra I dellʼO del DFI del 9 lug. 1998, in vigore retroattivamente dal 1° gen. 1998 (RU 1998 2923).
-[^181]: Nuovo testo giusta la cifra I dellʼO del DFI del 9 lug. 2001, in vigore dal 1° gen. 2001 (RU 2001 2150).
-[^182]: Introdotto dalla cifra I dellʼO del DFI del 9 lug. 1998 (RU 1998 2923). Nuovo testo giusta la cifra I dellʼO del DFI del 9 lug. 2001, in vigore dal 1° gen. 2001 (RU 2001 2150).
-[^183]: Introdotto dalla cifra I dellʼO del DFI del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2539).
-[^184]: Nuovo testo giusta la cifra I dellʼO del DFI del 4 giu. 2021, in vigore dal 1° ott. 2021 (RU 2021 347).
-[^185]: RS 832.10
-[^186]: Introdotto dalla cifra I dellʼO del DFI del 28 giu. 2007, in vigore dal 1° ago. 2007 (RU 2007 3581).
-[^187]: Nuovo testo giusta la cifra I dellʼO del DFI del 4 giu. 2021, in vigore dal 1° ott. 2021 (RU 2021 347).
-[^188]: Abrogato dalla cifra I dellʼO del DFI del 4 giu. 2021, con effetto dal 1° ott. 2021 (RU 2021 347).
-[^189]: www.ufsp.admin.ch > Assicurazioni > Assicurazione malattie > Prestazioni e tariffe > Elenco dei mezzi e degli apparecchi analisi (EMAp)
-[^190]: Nuovo testo giusta la cifra I dellʼO del DFI del 7 feb. 2020, in vigore dal 1° lug. 2020 (RU 2020 529).
-[^191]: Nuovo testo giusta la cifra I dellʼO del DFI del 28 giu. 2007, in vigore dal 1° gen. 2008 (RU 2007 3581).
-[^192]: Nuovo testo giusta la cifra I dellʼO del DFI del 4 giu. 2021, in vigore dal 1° ott. 2021 (RU 2021 347).
-[^193]: RS 832.10
-[^194]: Nuovo testo giusta la cifra I dellʼO del DFI del 3 lug. 1996, in vigore dal 1° ott. 1996 (RU 1996 2430).
-[^195]: RS 832.10
-[^196]: Nuovo testo giusta la cifra I dellʼO del DFI del 10 lug. 2000, in vigore dal 1° gen. 2001 (RU 2000 2546).
-[^197]: www.ufsp.admin.ch > Assicurazioni > Assicurazione malattie > Prestazioni e tariffe > Elenco delle analisi (EA)
-[^198]: Nuovo testo giusta la cifra I dellʼO del DFI del 7 feb. 2020, in vigore dal 1° lug. 2020 (RU 2020 529).
-[^199]: Introdotto dalla cifra I dellʼO del DFI del 4 giu. 2021, in vigore dal 1° ott. 2021 (RU 2021 347).
-[^200]: Nuovo testo giusta la cifra I dellʼO del DFI del 26 feb. 1996, in vigore dal 1° giu. 1996 (RU 1996 1232).
-[^201]: RS 832.10
-[^202]: www.ufsp.admin.ch > Assicurazioni > Assicurazione malattie > Prestazioni e tariffe > Medicamenti > Elenco dei medicamenti con tariffa (EMT)
-[^203]: Nuovo testo giusta la cifra I dellʼO del DFI del 7 feb. 2020, in vigore dal 1° lug. 2020 (RU 2020 529).
-[^204]: Nuovo testo giusta la cifra I dellʼO del DFI del 27 nov. 2000, in vigore dal 1° gen. 2001 (RU 2000 3088).
+[^181]: Nuovo testo giusta la cifra I dellʼO del DFI del 9 lug. 1998, in vigore retroattivamente dal 1° gen. 1998 (RU 1998 2923).
+[^182]: Nuovo testo giusta la cifra I dellʼO del DFI del 9 lug. 2001, in vigore dal 1° gen. 2001 (RU 2001 2150).
+[^183]: Introdotto dalla cifra I dellʼO del DFI del 9 lug. 1998 (RU 1998 2923). Nuovo testo giusta la cifra I dellʼO del DFI del 9 lug. 2001, in vigore dal 1° gen. 2001 (RU 2001 2150).
+[^184]: Introdotto dalla cifra I dellʼO del DFI del 27 mag. 2020, in vigore dal 1° lug. 2020 (RU 2020 2539).
+[^185]: Nuovo testo giusta la cifra I dellʼO del DFI del 4 giu. 2021, in vigore dal 1° ott. 2021 (RU 2021 347).
+[^186]: RS 832.10
+[^187]: Introdotto dalla cifra I dellʼO del DFI del 28 giu. 2007, in vigore dal 1° ago. 2007 (RU 2007 3581).
+[^188]: Nuovo testo giusta la cifra I dellʼO del DFI del 4 giu. 2021, in vigore dal 1° ott. 2021 (RU 2021 347).
+[^189]: Abrogato dalla cifra I dellʼO del DFI del 4 giu. 2021, con effetto dal 1° ott. 2021 (RU 2021 347).
+[^190]: www.ufsp.admin.ch > Assicurazioni > Assicurazione malattie > Prestazioni e tariffe > Elenco dei mezzi e degli apparecchi analisi (EMAp)
+[^191]: Nuovo testo giusta la cifra I dellʼO del DFI del 7 feb. 2020, in vigore dal 1° lug. 2020 (RU 2020 529).
+[^192]: Nuovo testo giusta la cifra I dellʼO del DFI del 28 giu. 2007, in vigore dal 1° gen. 2008 (RU 2007 3581).
+[^193]: Nuovo testo giusta la cifra I dellʼO del DFI del 4 giu. 2021, in vigore dal 1° ott. 2021 (RU 2021 347).
+[^194]: RS 832.10
+[^195]: Nuovo testo giusta la cifra I dellʼO del DFI del 3 lug. 1996, in vigore dal 1° ott. 1996 (RU 1996 2430).
+[^196]: RS 832.10
+[^197]: Nuovo testo giusta la cifra I dellʼO del DFI del 10 lug. 2000, in vigore dal 1° gen. 2001 (RU 2000 2546).
+[^198]: www.ufsp.admin.ch > Assicurazioni > Assicurazione malattie > Prestazioni e tariffe > Elenco delle analisi (EA)
+[^199]: Nuovo testo giusta la cifra I dellʼO del DFI del 7 feb. 2020, in vigore dal 1° lug. 2020 (RU 2020 529).
+[^200]: Introdotto dalla cifra I dellʼO del DFI del 4 giu. 2021, in vigore dal 1° ott. 2021 (RU 2021 347).
+[^201]: Nuovo testo giusta la cifra I dellʼO del DFI del 26 feb. 1996, in vigore dal 1° giu. 1996 (RU 1996 1232).
+[^202]: RS 832.10
+[^203]: www.ufsp.admin.ch > Assicurazioni > Assicurazione malattie > Prestazioni e tariffe > Medicamenti > Elenco dei medicamenti con tariffa (EMT)
+[^204]: Nuovo testo giusta la cifra I dellʼO del DFI del 7 feb. 2020, in vigore dal 1° lug. 2020 (RU 2020 529).
 [^205]: Nuovo testo giusta la cifra I dellʼO del DFI del 27 nov. 2000, in vigore dal 1° gen. 2001 (RU 2000 3088).
-[^206]: Nuovo testo giusta la cifra I dellʼO del DFI del 2 lug. 2002, in vigore dal 1° lug. 2002 (RU 2002 3013).
-[^207]: Abrogato dalla cifra II n. 2 dellʼO del DFI del 26 ott. 2001, con effetto dal 1° gen. 2002 (RU 2001 3397).
-[^208]: Introdotto dalla cifra I dellʼO del DFI del 2 lug. 2002, in vigore dal 1° lug. 2002 (RU 2002 3013).
-[^209]: Nuovo testo giusta la cifra I dellʼO del DFI del 22 set. 2023, in vigore dal 1° gen. 2024 (RU 2023 571).
-[^210]: Introdotta dalla cifra I dellʼO del DFI del 1° feb. 2017 (RU 2017 633). Nuovo testo giusta la cifra I dellʼO del DFI del 2 giu. 2022, in vigore dal 1° lug. 2022 (RU 2022 369).
-[^211]: Nuova espressione giusta la cifra I dellʼO del DFI del 22 set. 2023, in vigore dal 1° gen. 2024 (RU 2023 571). Di detta mod. é tenuto conto unicamente nelle disp. menzionate nella RU.
-[^212]: Introdotta dalla cifra I dellʼO del DFI del 26 apr. 2006, in vigore dal 1° mag. 2006 (RU 2006 1757).
-[^213]: Nuovo testo giusta la cifra I dellʼO del DFI del 1° feb. 2017, in vigore dal 1° mar. 2017 (RU 2017 633).
+[^206]: Nuovo testo giusta la cifra I dellʼO del DFI del 27 nov. 2000, in vigore dal 1° gen. 2001 (RU 2000 3088).
+[^207]: Nuovo testo giusta la cifra I dellʼO del DFI del 2 lug. 2002, in vigore dal 1° lug. 2002 (RU 2002 3013).
+[^208]: Abrogato dalla cifra II n. 2 dellʼO del DFI del 26 ott. 2001, con effetto dal 1° gen. 2002 (RU 2001 3397).
+[^209]: Introdotto dalla cifra I dellʼO del DFI del 2 lug. 2002, in vigore dal 1° lug. 2002 (RU 2002 3013).
+[^210]: Nuovo testo giusta la cifra I dellʼO del DFI del 22 set. 2023, in vigore dal 1° gen. 2024 (RU 2023 571).
+[^211]: Introdotta dalla cifra I dellʼO del DFI del 1° feb. 2017 (RU 2017 633). Nuovo testo giusta la cifra I dellʼO del DFI del 2 giu. 2022, in vigore dal 1° lug. 2022 (RU 2022 369).
+[^212]: Nuova espressione giusta la cifra I dellʼO del DFI del 22 set. 2023, in vigore dal 1° gen. 2024 (RU 2023 571). Di detta mod. é tenuto conto unicamente nelle disp. menzionate nella RU.
+[^213]: Introdotta dalla cifra I dellʼO del DFI del 26 apr. 2006, in vigore dal 1° mag. 2006 (RU 2006 1757).
 [^214]: Nuovo testo giusta la cifra I dellʼO del DFI del 1° feb. 2017, in vigore dal 1° mar. 2017 (RU 2017 633).
-[^215]: Abrogata dalla cifra I dellʼO del DFI dellʼ8 mag. 2013, con effetto dal 1° giu. 2013 (RU 2013 1357).
-[^216]: Nuovo testo giusta la cifra I dellʼO del DFI del 29 apr. 2015, in vigore dal 1° giu. 2015 (RU 2015 1359).
-[^217]: Nuovo testo giusta la cifra I dellʼO del DFI del 1° feb. 2017, in vigore dal 1° mar. 2017 (RU 2017 633).
-[^218]: Nuovo testo giusta la cifra I dellʼO del DFI del 22 set. 2023, in vigore dal 1° gen. 2024 (RU 2023 571).
-[^219]: Nuovo testo giusta la cifra I dellʼO del DFI del 1° feb. 2017, in vigore dal 1° mar. 2017 (RU 2017 633).
-[^220]: Introdotta dalla cifra I dellʼO del DFI del 1° feb. 2017, in vigore dal 1° mar. 2017 (RU 2017 633).
-[^221]: Nuova espr. giusta la cifra I dellʼO del DFI del 22 set. 2023, in vigore dal 1° gen. 2024 (RU 2023 571). Di detta mod. é tenuto conto in tutto il presente testo.
-[^222]: Nuovo testo giusta la cifra I dellʼO del DFI del 22 set. 2023, in vigore dal 1° gen. 2024 (RU 2023 571).
-[^223]: RS 812.21
-[^224]: Introdotto dalla cifra I dellʼO del DFI del 2 lug. 2002 (RU 2002 3013). Nuovo testo giusta la cifra I dellʼO del DFI del 29 apr. 2015, in vigore dal 1° giu. 2015 (RU 2015 1359).
-[^225]: RS 812.212.21. Il rimando è stato adeguato in applicazione dellʼart. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512) con effetto dal 1° gen. 2019.
-[^226]: Introdotto dalla cifra I dellʼO del DFI del 29 apr. 2015, in vigore dal 1° giu. 2015 (RU 2015 1359).
-[^227]: Introdotto dalla cifra I dellʼO del DFI del 22 set. 2023, in vigore dal 1° gen. 2024 (RU 2023 571).
+[^215]: Nuovo testo giusta la cifra I dellʼO del DFI del 1° feb. 2017, in vigore dal 1° mar. 2017 (RU 2017 633).
+[^216]: Abrogata dalla cifra I dellʼO del DFI dellʼ8 mag. 2013, con effetto dal 1° giu. 2013 (RU 2013 1357).
+[^217]: Nuovo testo giusta la cifra I dellʼO del DFI del 29 apr. 2015, in vigore dal 1° giu. 2015 (RU 2015 1359).
+[^218]: Nuovo testo giusta la cifra I dellʼO del DFI del 1° feb. 2017, in vigore dal 1° mar. 2017 (RU 2017 633).
+[^219]: Nuovo testo giusta la cifra I dellʼO del DFI del 22 set. 2023, in vigore dal 1° gen. 2024 (RU 2023 571).
+[^220]: Nuovo testo giusta la cifra I dellʼO del DFI del 1° feb. 2017, in vigore dal 1° mar. 2017 (RU 2017 633).
+[^221]: Introdotta dalla cifra I dellʼO del DFI del 1° feb. 2017, in vigore dal 1° mar. 2017 (RU 2017 633).
+[^222]: Nuova espr. giusta la cifra I dellʼO del DFI del 22 set. 2023, in vigore dal 1° gen. 2024 (RU 2023 571). Di detta mod. é tenuto conto in tutto il presente testo.
+[^223]: Nuovo testo giusta la cifra I dellʼO del DFI del 22 set. 2023, in vigore dal 1° gen. 2024 (RU 2023 571).
+[^224]: RS 812.21
+[^225]: Introdotto dalla cifra I dellʼO del DFI del 2 lug. 2002 (RU 2002 3013). Nuovo testo giusta la cifra I dellʼO del DFI del 29 apr. 2015, in vigore dal 1° giu. 2015 (RU 2015 1359).
+[^226]: RS 812.212.21. Il rimando è stato adeguato in applicazione dellʼart. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512) con effetto dal 1° gen. 2019.
+[^227]: Introdotto dalla cifra I dellʼO del DFI del 29 apr. 2015, in vigore dal 1° giu. 2015 (RU 2015 1359).
 [^228]: Introdotto dalla cifra I dellʼO del DFI del 22 set. 2023, in vigore dal 1° gen. 2024 (RU 2023 571).
-[^229]: RS 812.21
-[^230]: Nuovo testo giusta la cifra I dellʼO del DFI del 2 lug. 2002, in vigore dal 1° lug. 2002 (RU 2002 3013).
-[^231]: Nuovo testo giusta la cifra I dellʼO del DFI del 27 nov. 2000, in vigore dal 1° gen. 2001 (RU 2000 3088).
-[^232]: Nuovo testo giusta la cifra I dellʼO del DFI del 29 apr. 2015, in vigore dal 1° giu. 2015 (RU 2015 1359).
-[^233]: Abrogato dalla cifra I dellʼO del DFI del 1° feb. 2017, con effetto dal 1° mar. 2017 (RU 2017 633).
-[^234]: Introdotto dalla cifra I dellʼO del DFI del 21 ott. 2015 (RU 2015 4189). Nuovo testo giusta la cifra I dellʼO del DFI del 1° feb. 2017, in vigore dal 1° mar. 2017 (RU 2017 633).
-[^235]: Originario art. 34a. Introdotto dalla cifra I dellʼO del DFI del 29 apr. 2015 (RU 2015 1359). Nuovo testo giusta la cifra I dellʼO del DFI del 22 set. 2023, in vigore dal 1° gen. 2024 (RU 2023 571).
-[^236]: Introdotto dalla cifra I dellʼO del DFI del 29 apr. 2015 (RU 2015 1359). Nuovo testo giusta la cifra I dellʼO del DFI del 22 set. 2023, in vigore dal 1° gen. 2024 (RU 2023 571).
-[^237]: Vedi anche la disp. trans. della mod. del 29 nov. 2023 alla fine del testo.
-[^238]: Nuovo testo giusta la cifra I dellʼO del DFI del 29 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 807).
+[^229]: Introdotto dalla cifra I dellʼO del DFI del 22 set. 2023, in vigore dal 1° gen. 2024 (RU 2023 571).
+[^230]: RS 812.21
+[^231]: Nuovo testo giusta la cifra I dellʼO del DFI del 2 lug. 2002, in vigore dal 1° lug. 2002 (RU 2002 3013).
+[^232]: Nuovo testo giusta la cifra I dellʼO del DFI del 27 nov. 2000, in vigore dal 1° gen. 2001 (RU 2000 3088).
+[^233]: Nuovo testo giusta la cifra I dellʼO del DFI del 29 apr. 2015, in vigore dal 1° giu. 2015 (RU 2015 1359).
+[^234]: Abrogato dalla cifra I dellʼO del DFI del 1° feb. 2017, con effetto dal 1° mar. 2017 (RU 2017 633).
+[^235]: Introdotto dalla cifra I dellʼO del DFI del 21 ott. 2015 (RU 2015 4189). Nuovo testo giusta la cifra I dellʼO del DFI del 1° feb. 2017, in vigore dal 1° mar. 2017 (RU 2017 633).
+[^236]: Originario art. 34a. Introdotto dalla cifra I dellʼO del DFI del 29 apr. 2015 (RU 2015 1359). Nuovo testo giusta la cifra I dellʼO del DFI del 22 set. 2023, in vigore dal 1° gen. 2024 (RU 2023 571).
+[^237]: Introdotto dalla cifra I dellʼO del DFI del 29 apr. 2015 (RU 2015 1359). Nuovo testo giusta la cifra I dellʼO del DFI del 22 set. 2023, in vigore dal 1° gen. 2024 (RU 2023 571).
+[^238]: Vedi anche la disp. trans. della mod. del 29 nov. 2023 alla fine del testo.
 [^239]: Nuovo testo giusta la cifra I dellʼO del DFI del 29 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 807).
-[^240]: Introdotto dalla cifra I dellʼO del DFI del 29 apr. 2015, in vigore dal 1° giu. 2015 (RU 2015 1359). Vedi anche le disp. trans. di detta mod. alla fine del presente testo.
-[^241]: Nuovo testo giusta la cifra I dellʼO del DFI del 22 set. 2023, in vigore dal 1° gen. 2024 (RU 2023 571).
-[^242]: Introdotto dalla cifra I dellʼO del DFI del 29 apr. 2015, in vigore dal 1° giu. 2015 (RU 2015 1359). Vedi anche le disp. trans. delle mod. del 29.04.2015, del 01.02.2017 e del 22.09.2023 alla fine del presente testo.
-[^243]: Nuovo testo giusta la cifra I dellʼO del DFI del 1° feb. 2017, in vigore dal 1° mar. 2017 (RU 2017 633).
-[^244]: Abrogata dalla cifra I dellʼO del DFI del 1° feb. 2017, con effetto dal 1° mar. 2017 (RU 2017 633).
-[^245]: Introdotto dalla cifra I dell’O del DFI dell’8 giu. 2021, in vigore dal 1° lug. 2021 (RU 2021 392).
-[^246]: Introdotto dalla cifra I dellʼO del DFI del 21 ott. 2015, in vigore dal 15 nov. 2015 (RU 2015 4189).
-[^247]: Nuovo testo giusta la cifra I dellʼO del DFI del 1° feb. 2017, in vigore dal 1° mar. 2017 (RU 2017 633).
-[^248]: Introdotta dalla cifra I dellʼO del DFI del 22 set. 2023, in vigore dal 1° gen. 2024 (RU 2023 571).
-[^249]: Introdotto dalla cifra I dellʼO del DFI del 29 apr. 2015, in vigore dal 1° giu. 2015 (RU 2015 1359). Vedi anche le disp. trans. di detta mod. alla fine del presente testo.
-[^250]: Abrogato dalla cifra I dellʼO del DFI del 1° feb. 2017, con effetto dal 1° mar. 2017 (RU 2017 633).
-[^251]: Introdotto dalla cifra I dellʼO del DFI del 29 apr. 2015 (RU 2015 1359). Nuovo testo giusta la cifra I dellʼO del DFI del 1° feb. 2017, in vigore dal 1° mar. 2017 (RU 2017 633). Vedi anche le disp. trans. di detta mod. alla fine del presente testo.
-[^252]: Nuovo testo giusta la cifra I dellʼO del DFI del 22 set. 2023, in vigore dal 1° gen. 2024 (RU 2023 571).
-[^253]: Introdotto dalla cifra I dellʼO del DFI del 29 apr. 2015 (RU 2015 1359). Abrogato dalla cifra I dellʼO del DFI del 22 set. 2023, con ffetto dal 1° gen. 2024 (RU 2023 571).
-[^254]: Introdotto dalla cifra I dellʼO del DFI del 29 apr. 2015, in vigore dal 1° giu. 2015 (RU 2015 1359). Vedi anche le disp. trans. di detta mod. alla fine del presente testo.
-[^255]: Nuovo testo giusta la cifra I dellʼO del DFI del 1° feb. 2017, in vigore dal 1° mar. 2017 (RU 2017 633).
-[^256]: Nuovo testo giusta la cifra I dellʼO del DFI del 22 set. 2023, in vigore dal 1° gen. 2024 al 31 dic. 2024, prorogata sino al 31 dic. 2026 (RU 2023 571, 807 cifra IV cpv. 5; 2024 788 cifra III cpv. 2; 2025 851 cifra III cpv. 3).
-[^257]: Introdotto dalla cifra I dellʼO del DFI del 27 nov. 2000 (RU 2000 3088). Abrogato dalla cifra I dellʼO del DFI del 29 apr. 2015, con effetto dal 1° giu. 2015 (RU 2015 1359).
-[^258]: Introdotto dalla cifra I dellʼO del DFI del 2 lug. 2002 (RU 2002 3013). Abrogato dalla cifra I dellʼO del DFI del 29 apr. 2015, con effetto dal 1° giu. 2015 (RU 2015 1359).
-[^259]: Introdotto dalla cifra I dellʼO del DFI del 30 giu. 2010 (RU 2010 3249). Abrogato dalla cifra I dellʼO del DFI del 29 apr. 2015, con effetto dal 1° giu. 2015 (RU 2015 1359).
-[^260]: Nuovo testo giusta la cifra I dellʼO del DFI del 26 apr. 2006, in vigore dal 1° mag. 2006 (RU 2006 1757).
-[^261]: Nuovo testo giusta la cifra I dellʼO del DFI del 22 set. 2023, in vigore dal 1° gen. 2024 (RU 2023 571).
-[^262]: Nuovo testo giusta la cifra I dellʼO del DFI dellʼ8 mag. 2013, in vigore dal 1° giu. 2013 (RU 2013 1357).
-[^263]: Nuovo testo giusta la cifra I dellʼO del DFI del 29 apr. 2015, in vigore dal 1° giu. 2015 (RU 2015 1359).
-[^264]: Introdotto dalla cifra I dellʼO del DFI del 26 apr. 2006 (RU 2006 1757). Nuovo testo giusta la cifra I dellʼO del DFI del 1° feb. 2017, in vigore dal 1° mar. 2017 (RU 2017 633).
-[^265]: Introdotto dalla cifra I dellʼO del DFI del 26 apr. 2006 (RU 2006 1757). Nuovo testo giusta la cifra I dellʼO del DFI del 29 apr. 2015, in vigore dal 1° giu. 2015 (RU 2015 1359).
-[^266]: Nuovo testo giusta la cifra I dellʼO del DFI del 1° feb. 2017, in vigore dal 1° mar. 2017 (RU 2017 633).
-[^267]: Introdotto dalla cifra I dellʼO del DFI del 26 apr. 2006 (RU 2006 1757). Abrogato dalla cifra I dellʼO del DFI del 24 set. 2007, con effetto dal 1° ott. 2007 (RU 2007 4443 4633).
-[^268]: Introdotto dalla cifra I dellʼO del DFI del 26 apr. 2006, in vigore dal 1° mag. 2006 (RU 2006 1757).
-[^269]: Abrogato dalla cifra I dellʼO del DFI del 29 apr. 2015, con effetto dal 1° giu. 2015 (RU 2015 1359).
-[^270]: Introdotto dalla cifra I dellʼO del DFI del 29 apr. 2015, in vigore dal 1° giu. 2015 (RU 2015 1359).
-[^271]: Nuovo testo giusta la cifra I dellʼO del DFI del 1° feb. 2017, in vigore dal 1° mar. 2017 (RU 2017 633).
-[^272]: Originario art. 35a. Introdotto dalla cifra I dellʼO del DFI del 27 nov. 2000 (RU 2000 3088). Nuovo testo giusta la cifra I dellʼO del DFI dell’8 dic. 2023, in vigore dal 1° lug. 2024 (RU 2023 773). Vedi anche la disp. trans. di detta mod. alla fine del testo.
-[^273]: Introdotta dalla cifra I dellʼO del DFI del 9 nov. 2005, in vigore dal 1° gen. 2006 (RU 2006 23).
-[^274]: Introdotto dalla cifra I dellʼO del DFI del 1° feb. 2017 (RU 2017 633). Nuovo testo giusta la cifra I dellʼO del DFI del 22 set. 2023, in vigore dal 1° gen. 2024 (RU 2023 571).
-[^275]: Nuovo testo giusta la cifra I dellʼO del DFI dell’8 dic. 2023, in vigore dal 1° gen. 2024 (RU 2023 773).
-[^276]: Introdotta dalla cifra I dellʼO del DFI del 22 set. 2023, in vigore dal 1° gen. 2024 (RU 2023 571).
-[^277]: Nuovo testo giusta la cifra I dellʼO del DFI dell’8 dic. 2023, in vigore dal 1° gen. 2024 (RU 2023 773).
-[^278]: Abrogato dalla cifra I dellʼO del DFI del 2 lug. 2002, con effetto dal 1° lug. 2002 (RU 2002 3013).
-[^279]: Abrogato dalla cifra I dellʼO del DFI del 23 giu. 2021, con effetto dal 1° gen. 2022 (RU 2021 440).
-[^280]: Abrogato dalla cifra I dellʼO del DFI del 9 giu. 1999, con effetto dal 1° gen. 2000 (RU 1999 2517).
-[^281]: Nuovo testo giusta la cifra I dellʼO del DFI del 2 dic. 2025, in vigore dal 1° gen. 2026 (RU 2025 851).
-[^282]: www.ufsp.admin.ch > Assicurazioni > Assicurazione malattie > Prestazioni e tariffe > Elenco delle analisi (EA) > Laboratori e capi di laboratorio > ulteriori informazioni > documenti > criteri dell’UFSP
-[^283]: Introdotto dalla cifra I dellʼO del DFI del 2 dic. 2025, in vigore dal 1° gen. 2026 (RU 2025 851).
-[^284]: Nuovo testo giusta la cifra I dellʼO del DFI del 16 mag. 2014, in vigore dal 1° lug. 2014 (RU 2014 1251).
-[^285]: Nuovo testo giusta la cifra I dellʼO del DFI del 9 dic. 2016, in vigore dal 1° gen. 2017 (RU 2016 4933).
-[^286]: Abrogato dalla cifra I dellʼO del DFI del 4 apr. 2007, con effetto dal 1° apr. 2007 (RU 2007 1367).
-[^287]: Nuovo testo giusta la cifra I dellʼO del DFI del 9 dic. 2016, in vigore dal 1° gen. 2017 (RU 2016 4933).
-[^288]: Nuovo testo giusta la cifra I dellʼO del DFI del 29 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 807).
-[^289]: RS 810.12
-[^290]: Nuovo testo giusta la cifra I dellʼO del DFI del 29 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 807).
-[^291]: [RU 1965 131, 1970 949, 1971 1719, 1986 1487 cifra II]
-[^292]: [RU 1965 423, 1968 968, 1974 688, 1986 891]
-[^293]: [RU 1965 612, 1986 1487 cifra II]
-[^294]: [RU 1965 1201, 1986 1487 cifra II, 1988 973]
-[^295]: [RU 1965 1202, 1968 754, 1971 1258, 1986 1487 cifra II, 1988 2012, 1993 349, 1995 890]
-[^296]: [RU 1986 87]
-[^297]: [RU 1991 519; 1994 743, 1078; 1995 891]
-[^298]: [RU 1968 1463, 1986 1487]
-[^299]: [RU 1990 127, 1991 959, 1994 765]
-[^300]: [RU 1989 374; 1995 750, 3688]
-[^301]: Abrogato dalla cifra I dellʼO del DFI del 27 nov. 2000, con effetto dal 1° gen. 2001 (RU 2000 3088).
-[^302]: Nuovo testo giusta la cifra I dellʼO del DFI del 26 feb. 1996, in vigore dal 1° giu. 1996 (RU 1996 1232).
-[^303]: Abrogato dalla cifra I dellʼO del DFI del 15 gen. 1996, con effetto dal 1° mag. 1996 (RU 1996 909).
-[^304]: Abrogato dalla cifra I dellʼO del DFI del 26 feb. 1996, con effetto dal 1° giu. 1996 (RU 1996 1232).
-[^305]: RU 2003 5283
-[^306]: Non pubblicato nella RU. Il regolamento può essere consultato presso lʼUfficio federale della sanità pubblica.
-[^307]: RU 2006 21
-[^308]: RU 2006 2957
-[^309]: RU 2006 23
-[^310]: In vigore dal 1° lug. 2006.
-[^311]: Abrogato dalla cifra I dellʼO del DFI del 5 dic. 2011, con effetto dal 1° gen. 2012 (RU 2011 6487).
-[^312]: RU 2007 1367
-[^313]: La mod. entra in vigore il 1° apr. 2007.
-[^314]: RU 2007 4443
-[^315]: RU 2010 3249
-[^316]: RU 2011 657
-[^317]: Applicabili dal 1° mag. 2012 al 31 dic. 2014 (RU 2012 1769 cifra III cpv. 2).
-[^318]: RU 2015 1359
-[^319]: Nuovo testo giusta la cifra I dellʼO del DFI del 21 mar. 2016, in vigore dal 1° mag. 2016 (RU 2016 1177).
-[^320]: RU 2015 4189
-[^321]: Abrogato dalla cifra I dellʼO del DFI del 21 mar. 2016, con effetto dal 1° mag. 2016 (RU 2016 1177).
-[^322]: RU 2015 1359
-[^323]: RU 2017 633
-[^324]: RU 2019 2145
-[^325]: Introdotto dalla cifra I dellʼO del DFI del 4 giu. 2021, in vigore dal 1° ott. 2021 (RU 2021 347).
-[^326]: Introdotto dalla cifra I dellʼO del DFI del 29 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 807).
-[^327]: Introdotto dalla cifra I dellʼO del DFI del 2 dic. 2025, in vigore dal 1° gen. 2026 (RU 2025 851).
-[^328]: RU 2021 118, 440
-[^329]: RU 2021 440
-[^330]: RU 2023 195
-[^331]: RU 2023 571
-[^332]: RU 2023 807
-[^333]: RU 2023 195
-[^334]: RU 2023 773
-[^335]: Il contenuto dei presenti allegati è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2025/851 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
+[^240]: Nuovo testo giusta la cifra I dellʼO del DFI del 29 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 807).
+[^241]: Introdotto dalla cifra I dellʼO del DFI del 29 apr. 2015, in vigore dal 1° giu. 2015 (RU 2015 1359). Vedi anche le disp. trans. di detta mod. alla fine del presente testo.
+[^242]: Nuovo testo giusta la cifra I dellʼO del DFI del 22 set. 2023, in vigore dal 1° gen. 2024 (RU 2023 571).
+[^243]: Introdotto dalla cifra I dellʼO del DFI del 29 apr. 2015, in vigore dal 1° giu. 2015 (RU 2015 1359). Vedi anche le disp. trans. delle mod. del 29.04.2015, del 01.02.2017 e del 22.09.2023 alla fine del presente testo.
+[^244]: Nuovo testo giusta la cifra I dellʼO del DFI del 1° feb. 2017, in vigore dal 1° mar. 2017 (RU 2017 633).
+[^245]: Abrogata dalla cifra I dellʼO del DFI del 1° feb. 2017, con effetto dal 1° mar. 2017 (RU 2017 633).
+[^246]: Introdotto dalla cifra I dell’O del DFI dell’8 giu. 2021, in vigore dal 1° lug. 2021 (RU 2021 392).
+[^247]: Introdotto dalla cifra I dellʼO del DFI del 21 ott. 2015, in vigore dal 15 nov. 2015 (RU 2015 4189).
+[^248]: Nuovo testo giusta la cifra I dellʼO del DFI del 1° feb. 2017, in vigore dal 1° mar. 2017 (RU 2017 633).
+[^249]: Introdotta dalla cifra I dellʼO del DFI del 22 set. 2023, in vigore dal 1° gen. 2024 (RU 2023 571).
+[^250]: Introdotto dalla cifra I dellʼO del DFI del 29 apr. 2015, in vigore dal 1° giu. 2015 (RU 2015 1359). Vedi anche le disp. trans. di detta mod. alla fine del presente testo.
+[^251]: Abrogato dalla cifra I dellʼO del DFI del 1° feb. 2017, con effetto dal 1° mar. 2017 (RU 2017 633).
+[^252]: Introdotto dalla cifra I dellʼO del DFI del 29 apr. 2015 (RU 2015 1359). Nuovo testo giusta la cifra I dellʼO del DFI del 1° feb. 2017, in vigore dal 1° mar. 2017 (RU 2017 633). Vedi anche le disp. trans. di detta mod. alla fine del presente testo.
+[^253]: Nuovo testo giusta la cifra I dellʼO del DFI del 22 set. 2023, in vigore dal 1° gen. 2024 (RU 2023 571).
+[^254]: Introdotto dalla cifra I dellʼO del DFI del 29 apr. 2015 (RU 2015 1359). Abrogato dalla cifra I dellʼO del DFI del 22 set. 2023, con ffetto dal 1° gen. 2024 (RU 2023 571).
+[^255]: Introdotto dalla cifra I dellʼO del DFI del 29 apr. 2015, in vigore dal 1° giu. 2015 (RU 2015 1359). Vedi anche le disp. trans. di detta mod. alla fine del presente testo.
+[^256]: Nuovo testo giusta la cifra I dellʼO del DFI del 1° feb. 2017, in vigore dal 1° mar. 2017 (RU 2017 633).
+[^257]: Nuovo testo giusta la cifra I dellʼO del DFI del 22 set. 2023, in vigore dal 1° gen. 2024 al 31 dic. 2024, prorogata sino al 31 dic. 2026 (RU 2023 571, 807 cifra IV cpv. 5; 2024 788 cifra III cpv. 2; 2025 851 cifra III cpv. 3).
+[^258]: Introdotto dalla cifra I dellʼO del DFI del 27 nov. 2000 (RU 2000 3088). Abrogato dalla cifra I dellʼO del DFI del 29 apr. 2015, con effetto dal 1° giu. 2015 (RU 2015 1359).
+[^259]: Introdotto dalla cifra I dellʼO del DFI del 2 lug. 2002 (RU 2002 3013). Abrogato dalla cifra I dellʼO del DFI del 29 apr. 2015, con effetto dal 1° giu. 2015 (RU 2015 1359).
+[^260]: Introdotto dalla cifra I dellʼO del DFI del 30 giu. 2010 (RU 2010 3249). Abrogato dalla cifra I dellʼO del DFI del 29 apr. 2015, con effetto dal 1° giu. 2015 (RU 2015 1359).
+[^261]: Nuovo testo giusta la cifra I dellʼO del DFI del 26 apr. 2006, in vigore dal 1° mag. 2006 (RU 2006 1757).
+[^262]: Nuovo testo giusta la cifra I dellʼO del DFI del 22 set. 2023, in vigore dal 1° gen. 2024 (RU 2023 571).
+[^263]: Nuovo testo giusta la cifra I dellʼO del DFI dellʼ8 mag. 2013, in vigore dal 1° giu. 2013 (RU 2013 1357).
+[^264]: Nuovo testo giusta la cifra I dellʼO del DFI del 29 apr. 2015, in vigore dal 1° giu. 2015 (RU 2015 1359).
+[^265]: Introdotto dalla cifra I dellʼO del DFI del 26 apr. 2006 (RU 2006 1757). Nuovo testo giusta la cifra I dellʼO del DFI del 1° feb. 2017, in vigore dal 1° mar. 2017 (RU 2017 633).
+[^266]: Introdotto dalla cifra I dellʼO del DFI del 26 apr. 2006 (RU 2006 1757). Nuovo testo giusta la cifra I dellʼO del DFI del 29 apr. 2015, in vigore dal 1° giu. 2015 (RU 2015 1359).
+[^267]: Nuovo testo giusta la cifra I dellʼO del DFI del 1° feb. 2017, in vigore dal 1° mar. 2017 (RU 2017 633).
+[^268]: Introdotto dalla cifra I dellʼO del DFI del 26 apr. 2006 (RU 2006 1757). Abrogato dalla cifra I dellʼO del DFI del 24 set. 2007, con effetto dal 1° ott. 2007 (RU 2007 4443 4633).
+[^269]: Introdotto dalla cifra I dellʼO del DFI del 26 apr. 2006, in vigore dal 1° mag. 2006 (RU 2006 1757).
+[^270]: Abrogato dalla cifra I dellʼO del DFI del 29 apr. 2015, con effetto dal 1° giu. 2015 (RU 2015 1359).
+[^271]: Introdotto dalla cifra I dellʼO del DFI del 29 apr. 2015, in vigore dal 1° giu. 2015 (RU 2015 1359).
+[^272]: Nuovo testo giusta la cifra I dellʼO del DFI del 1° feb. 2017, in vigore dal 1° mar. 2017 (RU 2017 633).
+[^273]: Originario art. 35a. Introdotto dalla cifra I dellʼO del DFI del 27 nov. 2000 (RU 2000 3088). Nuovo testo giusta la cifra I dellʼO del DFI dell’8 dic. 2023, in vigore dal 1° lug. 2024 (RU 2023 773). Vedi anche la disp. trans. di detta mod. alla fine del testo.
+[^274]: Introdotta dalla cifra I dellʼO del DFI del 9 nov. 2005, in vigore dal 1° gen. 2006 (RU 2006 23).
+[^275]: Introdotto dalla cifra I dellʼO del DFI del 1° feb. 2017 (RU 2017 633). Nuovo testo giusta la cifra I dellʼO del DFI del 22 set. 2023, in vigore dal 1° gen. 2024 (RU 2023 571).
+[^276]: Nuovo testo giusta la cifra I dellʼO del DFI dell’8 dic. 2023, in vigore dal 1° gen. 2024 (RU 2023 773).
+[^277]: Introdotta dalla cifra I dellʼO del DFI del 22 set. 2023, in vigore dal 1° gen. 2024 (RU 2023 571).
+[^278]: Nuovo testo giusta la cifra I dellʼO del DFI dell’8 dic. 2023, in vigore dal 1° gen. 2024 (RU 2023 773).
+[^279]: Abrogato dalla cifra I dellʼO del DFI del 2 lug. 2002, con effetto dal 1° lug. 2002 (RU 2002 3013).
+[^280]: Abrogato dalla cifra I dellʼO del DFI del 23 giu. 2021, con effetto dal 1° gen. 2022 (RU 2021 440).
+[^281]: Abrogato dalla cifra I dellʼO del DFI del 9 giu. 1999, con effetto dal 1° gen. 2000 (RU 1999 2517).
+[^282]: Nuovo testo giusta la cifra I dellʼO del DFI del 2 dic. 2025, in vigore dal 1° gen. 2026 (RU 2025 851).
+[^283]: www.ufsp.admin.ch > Assicurazioni > Assicurazione malattie > Prestazioni e tariffe > Elenco delle analisi (EA) > Laboratori e capi di laboratorio > ulteriori informazioni > documenti > criteri dell’UFSP
+[^284]: Introdotto dalla cifra I dellʼO del DFI del 2 dic. 2025, in vigore dal 1° gen. 2026 (RU 2025 851).
+[^285]: Nuovo testo giusta la cifra I dellʼO del DFI del 16 mag. 2014, in vigore dal 1° lug. 2014 (RU 2014 1251).
+[^286]: Nuovo testo giusta la cifra I dellʼO del DFI del 9 dic. 2016, in vigore dal 1° gen. 2017 (RU 2016 4933).
+[^287]: Abrogato dalla cifra I dellʼO del DFI del 4 apr. 2007, con effetto dal 1° apr. 2007 (RU 2007 1367).
+[^288]: Nuovo testo giusta la cifra I dellʼO del DFI del 9 dic. 2016, in vigore dal 1° gen. 2017 (RU 2016 4933).
+[^289]: Nuovo testo giusta la cifra I dellʼO del DFI del 29 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 807).
+[^290]: RS 810.12
+[^291]: Nuovo testo giusta la cifra I dellʼO del DFI del 29 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 807).
+[^292]: [RU 1965 131, 1970 949, 1971 1719, 1986 1487 cifra II]
+[^293]: [RU 1965 423, 1968 968, 1974 688, 1986 891]
+[^294]: [RU 1965 612, 1986 1487 cifra II]
+[^295]: [RU 1965 1201, 1986 1487 cifra II, 1988 973]
+[^296]: [RU 1965 1202, 1968 754, 1971 1258, 1986 1487 cifra II, 1988 2012, 1993 349, 1995 890]
+[^297]: [RU 1986 87]
+[^298]: [RU 1991 519; 1994 743, 1078; 1995 891]
+[^299]: [RU 1968 1463, 1986 1487]
+[^300]: [RU 1990 127, 1991 959, 1994 765]
+[^301]: [RU 1989 374; 1995 750, 3688]
+[^302]: Abrogato dalla cifra I dellʼO del DFI del 27 nov. 2000, con effetto dal 1° gen. 2001 (RU 2000 3088).
+[^303]: Nuovo testo giusta la cifra I dellʼO del DFI del 26 feb. 1996, in vigore dal 1° giu. 1996 (RU 1996 1232).
+[^304]: Abrogato dalla cifra I dellʼO del DFI del 15 gen. 1996, con effetto dal 1° mag. 1996 (RU 1996 909).
+[^305]: Abrogato dalla cifra I dellʼO del DFI del 26 feb. 1996, con effetto dal 1° giu. 1996 (RU 1996 1232).
+[^306]: RU 2003 5283
+[^307]: Non pubblicato nella RU. Il regolamento può essere consultato presso lʼUfficio federale della sanità pubblica.
+[^308]: RU 2006 21
+[^309]: RU 2006 2957
+[^310]: RU 2006 23
+[^311]: In vigore dal 1° lug. 2006.
+[^312]: Abrogato dalla cifra I dellʼO del DFI del 5 dic. 2011, con effetto dal 1° gen. 2012 (RU 2011 6487).
+[^313]: RU 2007 1367
+[^314]: La mod. entra in vigore il 1° apr. 2007.
+[^315]: RU 2007 4443
+[^316]: RU 2010 3249
+[^317]: RU 2011 657
+[^318]: Applicabili dal 1° mag. 2012 al 31 dic. 2014 (RU 2012 1769 cifra III cpv. 2).
+[^319]: RU 2015 1359
+[^320]: Nuovo testo giusta la cifra I dellʼO del DFI del 21 mar. 2016, in vigore dal 1° mag. 2016 (RU 2016 1177).
+[^321]: RU 2015 4189
+[^322]: Abrogato dalla cifra I dellʼO del DFI del 21 mar. 2016, con effetto dal 1° mag. 2016 (RU 2016 1177).
+[^323]: RU 2015 1359
+[^324]: RU 2017 633
+[^325]: RU 2019 2145
+[^326]: Introdotto dalla cifra I dellʼO del DFI del 4 giu. 2021, in vigore dal 1° ott. 2021 (RU 2021 347).
+[^327]: Introdotto dalla cifra I dellʼO del DFI del 29 nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 807).
+[^328]: Introdotto dalla cifra I dellʼO del DFI del 2 dic. 2025, in vigore dal 1° gen. 2026 (RU 2025 851).
+[^329]: RU 2021 118, 440
+[^330]: RU 2021 440
+[^331]: RU 2023 195
+[^332]: RU 2023 571
+[^333]: RU 2023 807
+[^334]: RU 2023 195
+[^335]: RU 2023 773
 [^336]: Il contenuto dei presenti allegati è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2025/851 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
 [^337]: Il contenuto dei presenti allegati è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2025/851 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
 [^338]: Il contenuto dei presenti allegati è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2025/851 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
 [^339]: Il contenuto dei presenti allegati è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2025/851 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
+[^340]: Il contenuto dei presenti allegati è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2025/851 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
