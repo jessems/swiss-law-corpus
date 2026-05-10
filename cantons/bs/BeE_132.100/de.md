@@ -3,743 +3,406 @@ jurisdiction: "BS"
 number: "BeE 132.100"
 title: "Ordnung über Wahlen und Abstimmungen der Einwohnergemeinde Bettingen"
 lang: "de"
-version: "2021-12-16"
-source: "https://www.lexfind.ch/tolv/240857/de"
+version: "2026-05-11"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/BeE%20132.100/versions/6817/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5073"
-format: "pdf"
+format: "lexwork"
 ---
 
-Wahl- und Abstimmungsordnung
-
 BeE 132.100
 
-Ordnung über Wahlen und Abstimmungen der Einwohnergemeinde
-Bettingen
-Vom 3. Dezember 1996 (Stand 16. Dezember 2021)
+Ordnung über Wahlen und Abstimmungen der Einwohnergemeinde Bettingen
+
+Vom 3. Dezember 1996 (Stand 11. Mai 2026)
+
 Die Gemeindeversammlung der Einwohnergemeinde Bettingen,
-gestützt auf § 9 des Gemeindegesetzes vom 17. Oktober 1984 1), auf Antrag des Gemeinderates, beschliesst folgende Ordnung über die Wahlen und Abstimmungen in der Einwohnergemeinde Bettingen:
 
-I. Geltungsbereich der Ordnung
-§ 1
-Diese Ordnung gilt für alle an der Urne durchzuführenden Wahlen und Abstimmungen der
-Einwohnergemeinde.
-1
+gestützt auf § 9 des Gemeindegesetzes vom 17. Oktober 1984[^1], auf Antrag des Gemeinderates, beschliesst folgende Ordnung über die Wahlen und Abstimmungen in der Einwohnergemeinde Bettingen:
 
-II. Das Stimmrecht
-II.A. Stimmberechtigung 2)
-§ 2
+# I. Geltungsbereich der Ordnung
 
-Inhalt des Stimmrechts
+###### § 1
 
-Das Stimmrecht gemäss dieser Ordnung ist das Recht, an der Wahl des Gemeindepräsidenten oder
-der Gemeindepräsidentin, der weiteren Mitglieder des Gemeinderates, gegebenenfalls der weiteren
-Wahlen gemäss den Bestimmungen der Gemeindeordnung und an den kommunalen Abstimmungen
-teilzunehmen.
-1
+<sup>1</sup> Diese Ordnung gilt für alle an der Urne durchzuführenden Wahlen und Abstimmungen der Einwohnergemeinde.
 
-§ 3
+# II. Das Stimmrecht
 
-Voraussetzungen
+## II.A. Stimmberechtigung[^2]
 
-Stimmberechtigt sind die über 18 Jahre alten Schweizer Bürgerinnen und Bürger, die in der Gemeinde wohnen und angemeldet und nicht nach Art. 369 des Schweizerischen Zivilgesetzbuches entmündigt sind.
-1
+###### § 2 Inhalt des Stimmrechts
 
-II.B. Stimmregister
-§ 4
-1
+<sup>1</sup> Das Stimmrecht gemäss dieser Ordnung ist das Recht, an der Wahl des Gemeindepräsidenten oder der Gemeindepräsidentin, der weiteren Mitglieder des Gemeinderates, gegebenenfalls der weiteren Wahlen gemäss den Bestimmungen der Gemeindeordnung und an den kommunalen Abstimmungen teilzunehmen.
 
-Führung
+###### § 3 Voraussetzungen
 
-Der Gemeinderat sorgt für die Führung des Stimmregisters.
+<sup>1</sup> Stimmberechtigt sind die über 18 Jahre alten Schweizer Bürgerinnen und Bürger, die in der Gemeinde wohnen und angemeldet und nicht nach Art. 369 des Schweizerischen Zivilgesetzbuches entmündigt sind.
 
-§ 5
+## II.B. Stimmregister
 
-Eintragung
+###### § 4 Führung
 
-Eintragungen sind bis zum Schalterschluss am Dienstag vor dem Wahl- und Abstimmungssonntag
-vorzunehmen.
-2
-Das Stimmregister steht den Stimmberechtigten während 14 Tagen vor Wahlen und Abstimmungen
-zur Einsicht offen.
-3
-Wer im Stimmregister nicht eingetragen ist, kann das Stimmrecht nicht ausüben, es sei denn, dass die
-Eintragung pflichtwidrig unterlassen worden ist. Über die Eintragung entscheidet der Gemeinderat.
-1
+<sup>1</sup> Der Gemeinderat sorgt für die Führung des Stimmregisters.
 
-1)
-2)
+###### § 5 Eintragung
 
-SG 170.100.
-Softwarebedingte, redaktionelle Einfügung von Gliederungsziffern oder -buchsstaben.
+<sup>1</sup> Eintragungen sind bis zum Schalterschluss am Dienstag vor dem Wahl- und Abstimmungssonntag vorzunehmen.
 
-1
+<sup>2</sup> Das Stimmregister steht den Stimmberechtigten während 14 Tagen vor Wahlen und Abstimmungen zur Einsicht offen.
 
-Wahl- und Abstimmungsordnung
+<sup>3</sup> Wer im Stimmregister nicht eingetragen ist, kann das Stimmrecht nicht ausüben, es sei denn, dass die Eintragung pflichtwidrig unterlassen worden ist. Über die Eintragung entscheidet der Gemeinderat.
 
-§ 6
+###### § 6 Stimmrechtsausweise
 
-BeE 132.100
+<sup>1</sup> Aufgrund des Stimmregisters werden die Stimmrechtsausweise durch die Gemeindeverwaltung ausgefertigt und den Stimmberechtigten zusammen mit den Wahl- und Stimmzetteln mindestens drei und frühestens vier Wochen vor dem Wahl- oder Abstimmungssonntag zugestellt.
 
-Stimmrechtsausweise
+<sup>2</sup> Den zu einem späteren Zeitpunkt im Stimmregister Eingetragenen sind die vorstehenden Unterlagen so rasch als möglich auf dem Versandwege oder durch Aushändigung am Schalter gegen Empfangsbestätigung zukommen zu lassen.
 
-Aufgrund des Stimmregisters werden die Stimmrechtsausweise durch die Gemeindeverwaltung ausgefertigt und den Stimmberechtigten zusammen mit den Wahl- und Stimmzetteln mindestens drei und
-frühestens vier Wochen vor dem Wahl- oder Abstimmungssonntag zugestellt.
-2
-Den zu einem späteren Zeitpunkt im Stimmregister Eingetragenen sind die vorstehenden Unterlagen
-so rasch als möglich auf dem Versandwege oder durch Aushändigung am Schalter gegen Empfangsbestätigung zukommen zu lassen.
-1
+## II.C. Ausübung des Stimmrechts
 
-II.C. Ausübung des Stimmrechts
-§ 7
+###### § 7 Grundsatz
 
-Grundsatz
+<sup>1</sup> Die Stimmabgabe erfolgt persönlich an der Urne oder brieflich.
 
-Die Stimmabgabe erfolgt persönlich an der Urne oder brieflich.
-Es müssen die amtlichen Wahl- und Stimmzettel verwendet werden.
-3
-Das Stimmgeheimnis ist zu wahren.
-1
-2
+<sup>2</sup> Es müssen die amtlichen Wahl- und Stimmzettel verwendet werden.
 
-§ 8
+<sup>3</sup> Das Stimmgeheimnis ist zu wahren.
 
-Persönliche Stimmabgabe
+###### § 8 Persönliche Stimmabgabe
 
-Die persönliche Stimmabgabe an der Urne erfolgt im Wahllokal.
-Die Stimmberechtigten geben ihren Stimmrechtsausweis ab und legen die abgestempelten Wahl- und
-Stimmzettel in die Urne.
-1
-2
+<sup>1</sup> Die persönliche Stimmabgabe an der Urne erfolgt im Wahllokal.
 
-§ 9
+<sup>2</sup> Die Stimmberechtigten geben ihren Stimmrechtsausweis ab und legen die abgestempelten Wahl- und Stimmzettel in die Urne.
 
-Briefliche Stimmabgabe
+###### § 9 Briefliche Stimmabgabe
 
-Die briefliche Stimmabgabe ist ab Erhalt der Wahl- und Abstimmungsunterlagen zulässig. Die Wahlund Stimmzettel müssen bis 12.00 Uhr des Tages vor dem Wahl- und Abstimmungssonntag bei der
-Gemeindeverwaltung eingetroffen sein. Später eintreffende Wahl- und Stimmzettel bleiben unberücksichtigt.
-1
+<sup>1</sup> Die briefliche Stimmabgabe ist ab Erhalt der Wahl- und Abstimmungsunterlagen zulässig. Die Wahl- und Stimmzettel müssen bis 12.00 Uhr des Tages vor dem Wahl- und Abstimmungssonntag bei der Gemeindeverwaltung eingetroffen sein. Später eintreffende Wahl- und Stimmzettel bleiben unberücksichtigt.
 
-§ 10
+###### § 10 Stimmabgabe durch Dritte
 
-Stimmabgabe durch Dritte
-
-Stimmberechtigte, die infolge einer körperlichen Behinderung nicht in der Lage sind, die für die
-Stimmabgabe erforderlichen Handlungen (Ausfüllen der Wahl- und Stimmzettel usw.) selbst vorzunehmen, können diese durch andere Stimmberechtigte ausführen lassen.
-2
-Eine weitergehende oder organisierte Stellvertretung ist nicht zulässig.
-3
-In allen Fällen der Stimmabgabe durch Dritte hat der politische Wille des Vertretenen unzweifelhaft
-zum Ausdruck zu kommen.
-1
-
-II.D. Fehlerhafte Stimmabgabe
-§ 11
-1
-
-Wahl- und Stimmzettel sind ungültig, wenn sie:
-1.
-nicht amtlich sind;
-2.
-im Vervielfältigungsverfahren ausgefüllt sind;
-3.
-bei persönlicher Stimmabgabe an der Urne vom Wahlbüro nicht abgestempelt sind;
-4.
-ehrverletzende Bemerkungen enthalten.
+<sup>1</sup> Stimmberechtigte, die infolge einer körperlichen Behinderung nicht in der Lage sind, die für die Stimmabgabe erforderlichen Handlungen (Ausfüllen der Wahl- und Stimmzettel usw.) selbst vorzunehmen, können diese durch andere Stimmberechtigte ausführen lassen.
 
-§ 12
-1
-
-Ungültige Wahl- und Stimmzettel
-
-Ungültige Stimmen
-
-Einzelne Stimmen sind ungültig, wenn sie:
-1.
-den Willen der Stimmenden nicht eindeutig erkennen lassen;
-2.
-für eine nicht wählbare Person abgegeben werden.
-
-2
-
-Wahl- und Abstimmungsordnung
-
-§ 13
-1
-2
-
-BeE 132.100
+<sup>2</sup> Eine weitergehende oder organisierte Stellvertretung ist nicht zulässig.
 
-Leere Wahl- und Stimmzettel
+<sup>3</sup> In allen Fällen der Stimmabgabe durch Dritte hat der politische Wille des Vertretenen unzweifelhaft zum Ausdruck zu kommen.
 
-Wahl- und Stimmzettel sind leer, wenn sie überhaupt nicht ausgefüllt worden sind.
-Gültige Stimmzettel gelten als leer, wenn eine von mehreren Fragen nicht beantwortet ist.
+## II.D. Fehlerhafte Stimmabgabe
 
-III. Das Verfahren bei Wahlen und Abstimmungen
-III.A. Allgemeine Bestimmungen
-III.A.1. Wahllokale
-§ 14
-1
-2
+###### § 11 Ungültige Wahl- und Stimmzettel
 
-Der Gemeinderat bezeichnet das Wahllokal und sorgt für dessen Einrichtung.
-Er legt die Öffnungszeiten des Wahllokals fest.
+<sup>1</sup> Wahl- und Stimmzettel sind ungültig, wenn sie:
 
-III.A.2. Wahlbüros
-§ 15
+- 1. nicht amtlich sind;
+- 2. im Vervielfältigungsverfahren ausgefüllt sind;
+- 3. bei persönlicher Stimmabgabe an der Urne vom Wahlbüro nicht abgestempelt sind;
+- 4. ehrverletzende Bemerkungen enthalten.
 
-Bestellung
+###### § 12 Ungültige Stimmen
 
-Die Leitung der im Wahllokal vorzunehmenden Wahl- und Stimmhandlungen wird einem oder mehreren aus wenigstens fünf Mitgliedern bestehenden Wahlbüro übertragen.
-2
-Die Mitglieder des/der Wahlbüros werden vom Gemeinderat aus den Stimmberechtigten bestellt.
-Personen, die auf einem schriftlichen Wahlvorschlag stehen, dürfen bei der betreffenden Wahl nicht
-als Mitglied des Wahlbüros amten.
-3
-Im übrigen gelten hinsichtlich des Ausstandes der Mitglieder des/der Wahlbüros die Bestimmungen
-von § 1 des kantonalen Gesetzes betreffend den Austritt in Behörden vom 4. März 1872 (GS BS
-138.100) sinngemäss.
-1
+<sup>1</sup> Einzelne Stimmen sind ungültig, wenn sie:
 
-§ 16
+- 1. den Willen der Stimmenden nicht eindeutig erkennen lassen;
+- 2. für eine nicht wählbare Person abgegeben werden.
 
-Organisation
+###### § 13 Leere Wahl- und Stimmzettel
 
-Der Gemeinderat bezeichnet ein Mitglied als Vorstand des Wahlbüros, ein anderes als Stellvertreter.
-Dem Vorstand und bei dessen Verhinderung dem Stellvertreter steht der Vorsitz und die Leitung des
-Wahlbüros zu.
-2
-Dem Wahlbüro wird ein Sekretär oder eine Sekretärin, in der Regel ein Mitarbeiter oder eine Mitarbeiterin der Gemeindeverwaltung, zugeteilt.
-3
-Das Wahlbüro trifft seine Entscheidungen nach Stimmenmehrheit der anwesenden Mitglieder. Bei
-Stimmengleichheit hat der Vorstand den Stichentscheid. Der Sekretär oder die Sekretärin hat beratende Stimme.
-1
+<sup>1</sup> Wahl- und Stimmzettel sind leer, wenn sie überhaupt nicht ausgefüllt worden sind.
 
-§ 17
+<sup>2</sup> Gültige Stimmzettel gelten als leer, wenn eine von mehreren Fragen nicht beantwortet ist.
 
-Aufgaben und Befugnisse
+# III. Das Verfahren bei Wahlen und Abstimmungen
 
-Das Wahlbüro sorgt für die Ordnung im Wahllokal und in den unmittelbar dazu führenden Räumlichkeiten, einschliesslich Höfen und Vorplätzen, und achtet auf ungehinderten Zugang.
-2
-Es sorgt dafür, dass die Stimmabgabe durch die Berechtigten persönlich und geheim erfolgt. Das
-Wahlbüro achtet auf allfällige widerrechtliche Teilnahme an der Stimmhandlung und erstattet darüber
-dem Gemeinderat Bericht.
-3
-Nach Schliessung des Wahllokals öffnet das Wahlbüro die Urnen, ermittelt das Ergebnis und erstellt
-das Protokoll.
-4
-Das Wahlbüro entscheidet vorläufig über die Gültigkeit der abgegebenen Stimmen.
-5
-Nach Ermittlung des Ergebnisses übergibt das Wahlbüro die Protokolle, Stimmzettel, Stimmrechtsausweise und alle weiteren Akten der Gemeindeverwaltung.
-1
+## III.A. Allgemeine Bestimmungen
 
-3
+### III.A.1. Wahllokale
 
-Wahl- und Abstimmungsordnung
+###### § 14
 
-§ 18
+<sup>1</sup> Der Gemeinderat bezeichnet das Wahllokal und sorgt für dessen Einrichtung.
 
-BeE 132.100
+<sup>2</sup> Er legt die Öffnungszeiten des Wahllokals fest.
 
-Unzulässige Beeinflussung der Stimmberechtigten
+### III.A.2. Wahlbüros
 
-Jede Beeinflussung oder Behinderung der Stimmberechtigten im Wahllokal und dessen unmittelbarer
-Nähe ist untersagt. Während des Urnenganges und der Ermittlung der Ergebnisse ist der Aufenthalt
-von Unbefugten im Wahllokal verboten. Das Wahlbüro ist verpflichtet, Personen, die diesem Verbot
-zuwiderhandeln, wegzuweisen.
-2
-Die Mitglieder sowie der Sekretär oder die Sekretärin des Wahlbüros haben sich jeder Beeinflussung
-der Stimmberechtigten zu enthalten.
-1
+###### § 15 Bestellung
 
-§ 19
+<sup>1</sup> Die Leitung der im Wahllokal vorzunehmenden Wahl- und Stimmhandlungen wird einem oder mehreren aus wenigstens fünf Mitgliedern bestehenden Wahlbüro übertragen.
 
-Urnen, Kontrollstempel
+<sup>2</sup> Die Mitglieder des/der Wahlbüros werden vom Gemeinderat aus den Stimmberechtigten bestellt. Personen, die auf einem schriftlichen Wahlvorschlag stehen, dürfen bei der betreffenden Wahl nicht als Mitglied des Wahlbüros amten.
 
-Die Urnen sind mit versiegeltem Deckel aufzustellen. Wenn der Urnengang unterbrochen wird oder
-wenn Urnen, die Stimmzettel enthalten, in ein anderes Lokal gebracht werden müssen, sind Deckel
-und Einwurf zu versiegeln.
-2
-Die Kontrollstempel sind in verschlossenen und versiegelten Kästchen zu transportieren. Während
-Unterbrechungen der Wahlhandlungen sind sie in den Kästchen in gleicher Weise wie die Urne aufzu bewahren.
-1
+<sup>3</sup> Im übrigen gelten hinsichtlich des Ausstandes der Mitglieder des/der Wahlbüros die Bestimmungen von § 1 des kantonalen Gesetzes betreffend den Austritt in Behörden vom 4. März 1872 (GS BS 138.100) sinngemäss.
 
-§ 20
+###### § 16 Organisation
 
-Schweigepflicht
+<sup>1</sup> Der Gemeinderat bezeichnet ein Mitglied als Vorstand des Wahlbüros, ein anderes als Stellvertreter. Dem Vorstand und bei dessen Verhinderung dem Stellvertreter steht der Vorsitz und die Leitung des Wahlbüros zu.
 
-Alle mit der Durchführung von Wahlen und Abstimmungen betrauten Personen haben das Stimmgeheimnis zu wahren.
-1
+<sup>2</sup> Dem Wahlbüro wird ein Sekretär oder eine Sekretärin, in der Regel ein Mitarbeiter oder eine Mitarbeiterin der Gemeindeverwaltung, zugeteilt.
 
-§ 21
+<sup>3</sup> Das Wahlbüro trifft seine Entscheidungen nach Stimmenmehrheit der anwesenden Mitglieder. Bei Stimmengleichheit hat der Vorstand den Stichentscheid. Der Sekretär oder die Sekretärin hat beratende Stimme.
 
-Entschädigung
+###### § 17 Aufgaben und Befugnisse
 
-Die Mitglieder des Wahlbüros sowie dessen Sekretär oder Sekretärin werden für ihre Tätigkeit bei
-Wahlen und Abstimmungen entschädigt. Die Höhe der Entschädigung wird durch den Gemeinderat
-festgelegt
-1
+<sup>1</sup> Das Wahlbüro sorgt für die Ordnung im Wahllokal und in den unmittelbar dazu führenden Räumlichkeiten, einschliesslich Höfen und Vorplätzen, und achtet auf ungehinderten Zugang.
 
-III.A.3. Durchführung der Wahlen und Abstimmungen
-§ 22
+<sup>2</sup> Es sorgt dafür, dass die Stimmabgabe durch die Berechtigten persönlich und geheim erfolgt. Das Wahlbüro achtet auf allfällige widerrechtliche Teilnahme an der Stimmhandlung und erstattet darüber dem Gemeinderat Bericht.
 
-Administrative Aufgaben
+<sup>3</sup> Nach Schliessung des Wahllokals öffnet das Wahlbüro die Urnen, ermittelt das Ergebnis und erstellt das Protokoll.
 
-Der Gemeinderat setzt die Termine für Wahlen und Abstimmungen fest. Wahlen sind in der Regel
-drei Monate, Abstimmungen zwei Monate im voraus bekanntzugeben.
-2
-Die Stimmberechtigten sind durch öffentliche Aufforderungen einzuladen, Beanstandungen wegen
-nicht erhaltener oder unrichtiger Stimmrechtsausweise bzw. Wahl- und Stimmzettel bis Schalterschluss am Freitag vor dem Wahl- und Abstimmungssonntag bei der Gemeindeverwaltung anzubringen, die darüber unverzüglich entscheidet.
-3
-Stimmberechtigte, die ihren Stimmrechtsausweis verloren haben, können bei der Gemeindeverwaltung bis Schalterschluss am Freitag vor dem Wahl- und Abstimmungssonntag einen neuen beziehen,
-sofern sie den Verlust glaubhaft machen.
-1
+<sup>4</sup> Das Wahlbüro entscheidet vorläufig über die Gültigkeit der abgegebenen Stimmen.
 
-§ 23
+<sup>5</sup> Nach Ermittlung des Ergebnisses übergibt das Wahlbüro die Protokolle, Stimmzettel, Stimmrechtsausweise und alle weiteren Akten der Gemeindeverwaltung.
 
-Amtliche Erläuterungen
+###### § 18 Unzulässige Beeinflussung der Stimmberechtigten
 
-Den Abstimmungsunterlagen sind kurze, sachliche Erläuterungen des Gemeinderates zur Vorlage
-beizulegen, die auch den gegnerischen Auffassungen Rechnung tragen.
-1
+<sup>1</sup> Jede Beeinflussung oder Behinderung der Stimmberechtigten im Wahllokal und dessen unmittelbarer Nähe ist untersagt. Während des Urnenganges und der Ermittlung der Ergebnisse ist der Aufenthalt von Unbefugten im Wahllokal verboten. Das Wahlbüro ist verpflichtet, Personen, die diesem Verbot zuwiderhandeln, wegzuweisen.
 
-§ 24
+<sup>2</sup> Die Mitglieder sowie der Sekretär oder die Sekretärin des Wahlbüros haben sich jeder Beeinflussung der Stimmberechtigten zu enthalten.
 
-Bedingte Eventualabstimmung
+###### § 19 Urnen, Kontrollstempel
 
-Abstimmungen mit mehr als einer Frage sind mit bedingter Eventualabstimmung (doppeltes Ja mit
-Stichfrage) durchzuführen.
-1
+<sup>1</sup> Die Urnen sind mit versiegeltem Deckel aufzustellen. Wenn der Urnengang unterbrochen wird oder wenn Urnen, die Stimmzettel enthalten, in ein anderes Lokal gebracht werden müssen, sind Deckel und Einwurf zu versiegeln.
 
-§ 25
+<sup>2</sup> Die Kontrollstempel sind in verschlossenen und versiegelten Kästchen zu transportieren. Während Unterbrechungen der Wahlhandlungen sind sie in den Kästchen in gleicher Weise wie die Urne aufzubewahren.
 
-Annahme
+###### § 20 Schweigepflicht
 
-Für die Annahme einer Abstimmungsvorlage ist die Mehrheit der gültigen Stimmen erforderlich. Bei
-Stimmengleichheit gilt die Vorlage als abgelehnt.
-1
+<sup>1</sup> Alle mit der Durchführung von Wahlen und Abstimmungen betrauten Personen haben das Stimmgeheimnis zu wahren.
 
-4
+###### § 21 Entschädigung
 
-Wahl- und Abstimmungsordnung
+<sup>1</sup> Die Mitglieder des Wahlbüros sowie dessen Sekretär oder Sekretärin werden für ihre Tätigkeit bei Wahlen und Abstimmungen entschädigt. Die Höhe der Entschädigung wird durch den Gemeinderat festgelegt
 
-BeE 132.100
+### III.A.3. Durchführung der Wahlen und Abstimmungen
 
-Zur Erlangung des Ergebnisses einer bedingten Eventualabstimmung wird zuerst jede Frage getrennt
-ausgemehrt. Unbeantwortete Fragen fallen für die Bestimmung des absoluten Mehrs ausser Betracht.
-Werden beide Fragen mehrheitlich bejaht, ist das Ergebnis der Stichfrage entscheidend.
-2
+###### § 22 Administrative Aufgaben
 
-III.B. Abstimmungen
-III.B.1. Allgemeine Bestimmungen
-§ 26
-1
+<sup>1</sup> Der Gemeinderat setzt die Termine für Wahlen und Abstimmungen fest. Wahlen sind in der Regel drei Monate, Abstimmungen zwei Monate im voraus bekanntzugeben.
 
-Abstimmungen erfolgen in den durch die Gemeindeordnung vorgesehenen Fällen.
+<sup>2</sup> Die Stimmberechtigten sind durch öffentliche Aufforderungen einzuladen, Beanstandungen wegen nicht erhaltener oder unrichtiger Stimmrechtsausweise bzw. Wahl- und Stimmzettel bis Schalterschluss am Freitag vor dem Wahl- und Abstimmungssonntag bei der Gemeindeverwaltung anzubringen, die darüber unverzüglich entscheidet.
 
-III.B.2. Einführung der ausserordentlichen Gemeindeorganisation
-§ 27
-Über die Einführung der ausserordentlichen Gemeindeorganisation haben die Stimmberechtigten an
-der Urne zu befinden.
-1
+<sup>3</sup> Stimmberechtigte, die ihren Stimmrechtsausweis verloren haben, können bei der Gemeindeverwaltung bis Schalterschluss am Freitag vor dem Wahl- und Abstimmungssonntag einen neuen beziehen, sofern sie den Verlust glaubhaft machen.
 
-III.C. Wahlen
-III.C.1. Allgemeine Bestimmungen
-§ 28
+###### § 23 Amtliche Erläuterungen
 
-Wahlarten
+<sup>1</sup> Den Abstimmungsunterlagen sind kurze, sachliche Erläuterungen des Gemeinderates zur Vorlage beizulegen, die auch den gegnerischen Auffassungen Rechnung tragen.
 
-1
+###### § 24 Bedingte Eventualabstimmung
 
-Die Stimmberechtigten wählen:
-1.
-den Gemeindepräsidenten oder die Gemeindepräsidentin,
-2.
-die weiteren Mitglieder des Gemeinderates,
-3.
-gegebenenfalls Kommissionsmitglieder gemäss den Bestimmungen der Gemeindeordnung.
+<sup>1</sup> Abstimmungen mit mehr als einer Frage sind mit bedingter Eventualabstimmung (doppeltes Ja mit Stichfrage) durchzuführen.
 
-2
+###### § 25 Annahme
 
-Die Wahlen erfolgen nach dem Majorzsystem.
+<sup>1</sup> Für die Annahme einer Abstimmungsvorlage ist die Mehrheit der gültigen Stimmen erforderlich. Bei Stimmengleichheit gilt die Vorlage als abgelehnt.
 
-§ 29
+<sup>2</sup> Zur Erlangung des Ergebnisses einer bedingten Eventualabstimmung wird zuerst jede Frage getrennt ausgemehrt. Unbeantwortete Fragen fallen für die Bestimmung des absoluten Mehrs ausser Betracht. Werden beide Fragen mehrheitlich bejaht, ist das Ergebnis der Stichfrage entscheidend.
 
-Zeitpunkt der Wahlen
+## III.B. Abstimmungen
 
-Die Gesamterneuerungswahlen finden alle vier Jahre statt. Sie sind zeitlich so anzuordnen, dass der
-Gemeinderat seine Tätigkeit im Mai beginnen kann.
-2
-Ersatzwahlen sind beförderlich anzuordnen. Die Ersatzwahl kann bis zum nächsten eidgenössischen
-oder kantonalen Wahl- und Abstimmungstag hinausgeschoben werden. *
-3
-Eine Ersatzwahl des Gemeindepräsidenten oder der Gemeindepräsidentin oder einzelner Mitglieder
-des Gemeinderates erfolgt für den Rest der laufenden Amtsdauer.
-1
+### III.B.1. Allgemeine Bestimmungen
 
-§ 30
+###### § 26
 
-Stille Wahl
+<sup>1</sup> Abstimmungen erfolgen in den durch die Gemeindeordnung vorgesehenen Fällen.
 
-Beim ersten Wahlgang für den Gemeindepräsidenten oder für die Gemeindepräsidentin und die weiteren Mitglieder des Gemeinderates ist stille Wahl ausgeschlossen.
-1
+### III.B.2. Einführung der ausserordentlichen Gemeindeorganisation
 
-III.C.2. Wahl des Gemeindepräsidenten oder der Gemeindepräsidentin, der weiteren Mitglieder des
-Gemeinderates und der Kommissionsmitglieder gemäss der Gemeindeordnung
-§ 31
-1
+###### § 27
 
-Wählbarkeit
+<sup>1</sup> Über die Einführung der ausserordentlichen Gemeindeorganisation haben die Stimmberechtigten an der Urne zu befinden.
 
-Wählbar ist, wer stimmberechtigt ist, auch wenn kein Wahlvorschlag eingereicht worden ist.
+## III.C. Wahlen
 
-5
+### III.C.1. Allgemeine Bestimmungen
 
-Wahl- und Abstimmungsordnung
+###### § 28 Wahlarten
 
-§ 32
+<sup>1</sup> Die Stimmberechtigten wählen:
 
-BeE 132.100
+- 1. den Gemeindepräsidenten oder die Gemeindepräsidentin,
+- 2. die weiteren Mitglieder des Gemeinderates,
+- 3. gegebenenfalls Kommissionsmitglieder gemäss den Bestimmungen der Gemeindeordnung.
 
-Wahlvorschlag
+<sup>2</sup> Die Wahlen erfolgen nach dem Majorzsystem.
 
-Ein Wahlvorschlag muss von mindestens drei Stimmberechtigten unterzeichnet sein. Die Stimmbe rechtigten dürfen nur je einen Wahlvorschlag unterzeichnen.
-2
-Vorgeschlagene dürfen ihren eigenen Wahlvorschlag nicht unterzeichnen.
-3
-Wahlvorschläge für den ersten Wahlgang sind dem Gemeinderat spätestens am achtletzten Montag
-vor dem Wahlsonntag, Schalterschluss, einzureichen.
-4
-Der gleiche Name darf nur einmal auf dem Wahlvorschlag stehen. Im ganzen darf der Wahlvorschlag
-nicht mehr Namen enthalten, als Personen zu wählen sind.
-1
+###### § 29 Zeitpunkt der Wahlen
 
-§ 33
+<sup>1</sup> Die Gesamterneuerungswahlen finden alle vier Jahre statt. Sie sind zeitlich so anzuordnen, dass der Gemeinderat seine Tätigkeit im Mai beginnen kann.
 
-Veröffentlichung, Zustellung
+<sup>2</sup> Ersatzwahlen sind beförderlich anzuordnen. Die Ersatzwahl kann bis zum nächsten eidgenössischen oder kantonalen Wahl- und Abstimmungstag hinausgeschoben werden. \*
 
-Für die Veröffentlichung und Zustellung der Wahlvorschläge gelten die Bestimmungen des kantonalen Wahlgesetzes sinngemäss.
-1
+<sup>3</sup> Eine Ersatzwahl des Gemeindepräsidenten oder der Gemeindepräsidentin oder einzelner Mitglieder des Gemeinderates erfolgt für den Rest der laufenden Amtsdauer.
 
-§ 34
+###### § 30 Stille Wahl
 
-Stimmabgabe
+<sup>1</sup> Beim ersten Wahlgang für den Gemeindepräsidenten oder für die Gemeindepräsidentin und die weiteren Mitglieder des Gemeinderates ist stille Wahl ausgeschlossen.
 
-Bei der Wahl des Gemeindepräsidenten oder der Gemeindepräsidentin können die Wählenden einen
-bedruckten oder einen leeren Wahlzettel verwenden.
-2
-Bei der Wahl der weiteren Mitglieder des Gemeinderates sowie der Kommissionsmitglieder gemäss
-Gemeindeordnung können die Wählenden so viele Stimmen abgeben, als Mitglieder zu wählen sind.
-Aus den ihnen zugestellten Wahlzetteln wählen sie einen aus und geben damit ihre Stimmen ab. Sie
-können ihren Wahlzettel unverändert einlegen oder darauf nach Belieben Namen streichen und andere
-an ihre Stelle setzen. Leere Linien können sie beliebig ausfüllen. Auf dem Wahlzettel darf der gleiche
-Name nur einmal stehen.
-1
+### III.C.2. Wahl des Gemeindepräsidenten oder der Gemeindepräsidentin, der weiteren Mitglieder des Gemeinderates und der Kommissionsmitglieder gemäss der Gemeindeordnung
 
-§ 35
+###### § 31 Wählbarkeit
 
-Erster Wahlgang
+<sup>1</sup> Wählbar ist, wer stimmberechtigt ist, auch wenn kein Wahlvorschlag eingereicht worden ist.
 
-Gewählt sind jene Kandidaten und Kandidatinnen, die das absolute Mehr erreichen und die meisten
-Stimmen auf sich vereinigen, gleichgültig, ob sie auf einem Wahlvorschlag stehen oder nicht.
-2
-Bei Stimmengleichheit entscheidet das Los. Dieses wird sofort vom Wahlbüro gezogen.
-1
+###### § 32 Wahlvorschlag
 
-§ 36
+<sup>1</sup> Ein Wahlvorschlag muss von mindestens drei Stimmberechtigten unterzeichnet sein. Die Stimmberechtigten dürfen nur je einen Wahlvorschlag unterzeichnen.
 
-Absolutes Mehr
+<sup>2</sup> Vorgeschlagene dürfen ihren eigenen Wahlvorschlag nicht unterzeichnen.
 
-Zur Festlegung des absoluten Mehrs wird die Gesamtzahl der gültigen sowie leeren Wahlzettel durch
-zwei geteilt. Die nächsthöhere ganze Zahl, die auf den so erhaltenen Quotienten folgt, bildet das absolute Mehr.
-1
+<sup>3</sup> Wahlvorschläge für den ersten Wahlgang sind dem Gemeinderat spätestens am achtletzten Montag vor dem Wahlsonntag, Schalterschluss, einzureichen.
 
-§ 37
+<sup>4</sup> Der gleiche Name darf nur einmal auf dem Wahlvorschlag stehen. Im ganzen darf der Wahlvorschlag nicht mehr Namen enthalten, als Personen zu wählen sind.
 
-Zweiter Wahlgang
+###### § 33 Veröffentlichung, Zustellung
 
-Sind im ersten Wahlgang nicht alle Wahlen zustande gekommen, findet in der Regel innerhalb von
-vier Wochen ein zweiter Wahlgang statt. Wahlvorschläge sind dem Gemeinderat bis spätestens Mittwoch nach dem ersten Wahlgang, Schalterschluss, einzureichen. Werden gleich viele Wahlvorschläge
-eingereicht, wie Sitze zu vergeben sind, so gelten die Vorgeschlagenen als in stiller Wahl gewählt.
-1
+<sup>1</sup> Für die Veröffentlichung und Zustellung der Wahlvorschläge gelten die Bestimmungen des kantonalen Wahlgesetzes sinngemäss.
 
-§ 38
+###### § 34 Stimmabgabe
 
-Neuer Stimmrechtsausweis
+<sup>1</sup> Die Stimmberechtigten haben so viele Stimmen, wie Ämter zu besetzen sind. \*
 
-Die Stimmberechtigten erhalten mindestens zehn Tage vor dem Urnengang einen neuen Stimmrechtsausweis sowie die amtlichen Wahlzettel.
-1
+<sup>2</sup> Für jede kandidierende Person darf nur eine Stimme abgegeben werden. \*
 
-§ 39
+<sup>3</sup> Leere Linien auf dem Wahlzettel können mit beliebigen Namen von Stimmberechtigten ausgefüllt werden. \*
 
-Relatives Mehr
+###### § 35 Erster Wahlgang
 
-Im zweiten Wahlgang sind jene Kandidaten und Kandidatinnen gewählt, die die meisten Stimmen
-auf sich vereinigen, gleichgültig, ob sie auf einem Wahlvorschlag stehen oder nicht.
-2
-Bei Stimmengleichheit entscheidet das Los gemäss den Vorschriften für den ersten Wahlgang.
-1
+<sup>1</sup> Gewählt sind jene Kandidaten und Kandidatinnen, die das absolute Mehr erreichen und die meisten Stimmen auf sich vereinigen, gleichgültig, ob sie auf einem Wahlvorschlag stehen oder nicht.
 
-6
+<sup>2</sup> Bei Stimmengleichheit entscheidet das Los. Dieses wird sofort vom Wahlbüro gezogen.
 
-Wahl- und Abstimmungsordnung
+###### § 36 Absolutes Mehr
 
-BeE 132.100
+<sup>1</sup> Zur Festlegung des absoluten Mehrs wird die Gesamtzahl der gültigen sowie leeren Wahlzettel durch zwei geteilt. Die nächsthöhere ganze Zahl, die auf den so erhaltenen Quotienten folgt, bildet das absolute Mehr.
 
-IV. Validierung
-§ 40
+###### § 37 Zweiter Wahlgang
 
-Bekanntmachung der Ergebnisse
+<sup>1</sup> Sind im ersten Wahlgang nicht alle Wahlen zustande gekommen, findet in der Regel innerhalb von vier Wochen ein zweiter Wahlgang statt. Wahlvorschläge sind dem Gemeinderat bis spätestens Mittwoch nach dem ersten Wahlgang, Schalterschluss, einzureichen. Werden gleich viele Wahlvorschläge eingereicht, wie Sitze zu vergeben sind, so gelten die Vorgeschlagenen als in stiller Wahl gewählt.
 
-Die Ergebnisse der Wahlen und Abstimmungen werden durch Anschlag am Gemeindehaus bekanntgemacht und im Kantonsblatt unter Hinweis auf das Beschwerderecht publiziert.
-1
+###### § 38 Neuer Stimmrechtsausweis
 
-§ 41
+<sup>1</sup> Die Stimmberechtigten erhalten mindestens zehn Tage vor dem Urnengang einen neuen Stimmrechtsausweis sowie die amtlichen Wahlzettel.
 
-Aufbewahrung der Stimm- und Wahlzettel
+###### § 39 Relatives Mehr
 
-Die Stimm- und Wahlzettel werden amtlich verwahrt, bis über die Gültigkeit der Wahl oder Abstim mung und über allfällige Beschwerden endgültig entschieden ist. Nachher werden sie vernichtet.
-1
+<sup>1</sup> Im zweiten Wahlgang sind jene Kandidaten und Kandidatinnen gewählt, die die meisten Stimmen auf sich vereinigen, gleichgültig, ob sie auf einem Wahlvorschlag stehen oder nicht.
 
-§ 42
+<sup>2</sup> Bei Stimmengleichheit entscheidet das Los gemäss den Vorschriften für den ersten Wahlgang.
 
-Wahlen und Abstimmungen
+# IV. Validierung
 
-Der Gemeinderat beschliesst über die Gültigkeit der Abstimmungen und stellt das Ergebnis fest.
-Die Prüfung der Wahlen wird durch die Wahlprüfungskommission vorgenommen. Der Gemeinderat
-entscheidet über die Gültigkeit der Wahlen auf den Bericht dieser Kommission hin.
-3
-Die Validierung der Gemeinderatswahlen nimmt der Regierungsrat nach Erhalt des Berichtes der
-Wahlprüfungskommission sowie der Genehmigung durch den Gemeinderat vor.
-4
-Die Beschlüsse über die Gültigkeit der Wahlen und Abstimmungen sind im Kantonsblatt zu veröffentlichen.
-1
-2
+###### § 40 Bekanntmachung der Ergebnisse
 
-§ 43
+<sup>1</sup> Die Ergebnisse der Wahlen und Abstimmungen werden durch Anschlag am Gemeindehaus bekanntgemacht und im Kantonsblatt unter Hinweis auf das Beschwerderecht publiziert.
 
-Anordnung einer Nachzählung
+###### § 41 Aufbewahrung der Stimm- und Wahlzettel
 
-Der Gemeinderat und bei Wahlen auch die Wahlprüfungskommission können eine Nachzählung anordnen, wenn stichhaltige Gründe vorliegen, welche die Richtigkeit des Ergebnisses der Wahl oder
-Abstimmung als zweifelhaft erscheinen lassen.
-2
-Zur Nachzählung werden die Mitglieder des von der Nachzählung betroffenen Wahlbüros herangezogen. Ausserdem sind bei der Nachzählung zwei Mitglieder des Gemeinderates anwesend.
-1
+<sup>1</sup> Die Stimm- und Wahlzettel werden amtlich verwahrt, bis über die Gültigkeit der Wahl oder Abstimmung und über allfällige Beschwerden endgültig entschieden ist. Nachher werden sie vernichtet.
 
-§ 44
-1
+###### § 42 Wahlen und Abstimmungen
 
-Ungültigkeit
+<sup>1</sup> Der Gemeinderat beschliesst über die Gültigkeit der Abstimmungen und stellt das Ergebnis fest.
 
-Wahlen und Abstimmungen sind ungültig:
-1.
-wenn durch gerichtliches Urteil festgestellt wird, dass Gesetzesübertretungen gemäss Art.
-279ff. des Schweizerischen Strafgesetzbuches vorgekommen sind und dadurch auf das
-Ergebnis wesentlicher Einfluss ausgeübt wurde oder dies nicht mit Sicherheit als ausgeschlossen betrachtet werden kann;
-2.
-wenn mehr abgestempelte Stimm- oder Wahlzettel als Stimmrechtsausweise abgegeben
-worden sind und dies das Resultat der Abstimmung oder der Wahl entscheidend beeinflussen kann;
-3.
-wenn sonst die gesetzlichen Vorschriften in einer Weise verletzt worden sind, die die
-Richtigkeit des Ergebnisses der Abstimmung oder Wahl als zweifelhaft erscheinen lässt.
+<sup>2</sup> Die Prüfung der Wahlen wird durch die Wahlprüfungskommission vorgenommen. Der Gemeinderat entscheidet über die Gültigkeit der Wahlen auf den Bericht dieser Kommission hin.
 
-Die Befugnis, eine Wahl oder Abstimmung für ungültig zu erklären, steht derjenigen Behörde zu, die
-über die Gültigkeit zu entscheiden hat.
-2
+<sup>3</sup> Die Validierung der Gemeinderatswahlen nimmt der Regierungsrat nach Erhalt des Berichtes der Wahlprüfungskommission sowie der Genehmigung durch den Gemeinderat vor.
 
-§ 45
+<sup>4</sup> Die Beschlüsse über die Gültigkeit der Wahlen und Abstimmungen sind im Kantonsblatt zu veröffentlichen.
 
-Wiederholung der Wahl oder Abstimmung
+###### § 43 Anordnung einer Nachzählung
 
-Wird durch Ungültigerklärung eine neue Wahl, ein weiterer Wahlgang oder eine neue Abstimmung
-notwendig, so erlässt der Gemeinderat sofort die erforderlichen Anordnungen.
-1
+<sup>1</sup> Der Gemeinderat und bei Wahlen auch die Wahlprüfungskommission können eine Nachzählung anordnen, wenn stichhaltige Gründe vorliegen, welche die Richtigkeit des Ergebnisses der Wahl oder Abstimmung als zweifelhaft erscheinen lassen.
 
-§ 46
+<sup>2</sup> Zur Nachzählung werden die Mitglieder des von der Nachzählung betroffenen Wahlbüros herangezogen. Ausserdem sind bei der Nachzählung zwei Mitglieder des Gemeinderates anwesend.
 
-Ausübung des Mandates
+###### § 44 Ungültigkeit
 
-Ein Gewählter darf seine Funktionen erst ausüben, wenn seine Wahl rechtskräftig für gültig erklärt
-worden ist.
-1
+<sup>1</sup> Wahlen und Abstimmungen sind ungültig:
 
-7
+- 1. wenn durch gerichtliches Urteil festgestellt wird, dass Gesetzesübertretungen gemäss Art. 279ff. des Schweizerischen Strafgesetzbuches vorgekommen sind und dadurch auf das Ergebnis wesentlicher Einfluss ausgeübt wurde oder dies nicht mit Sicherheit als ausgeschlossen betrachtet werden kann;
+- 2. wenn mehr abgestempelte Stimm- oder Wahlzettel als Stimmrechtsausweise abgegeben worden sind und dies das Resultat der Abstimmung oder der Wahl entscheidend beeinflussen kann;
+- 3. wenn sonst die gesetzlichen Vorschriften in einer Weise verletzt worden sind, die die Richtigkeit des Ergebnisses der Abstimmung oder Wahl als zweifelhaft erscheinen lässt.
 
-Wahl- und Abstimmungsordnung
+<sup>2</sup> Die Befugnis, eine Wahl oder Abstimmung für ungültig zu erklären, steht derjenigen Behörde zu, die über die Gültigkeit zu entscheiden hat.
 
-BeE 132.100
+###### § 45 Wiederholung der Wahl oder Abstimmung
 
-V. Rechtsmittel
-§ 47
-1
+<sup>1</sup> Wird durch Ungültigerklärung eine neue Wahl, ein weiterer Wahlgang oder eine neue Abstimmung notwendig, so erlässt der Gemeinderat sofort die erforderlichen Anordnungen.
 
-Beschwerden
+###### § 46 Ausübung des Mandates
 
-Die Stimmberechtigten können Beschwerde erheben:
-1.
-wegen Verletzung des Stimmrechts gemäss den §§ 2–10 dieser Ordnung;
-2.
-wegen Unregelmässigkeiten bei der Vorbereitung und Durchführung von Wahlen und
-Abstimmungen.
+<sup>1</sup> Ein Gewählter darf seine Funktionen erst ausüben, wenn seine Wahl rechtskräftig für gültig erklärt worden ist.
 
-Die Beschwerde ist schriftlich und begründet innert fünf Tagen seit Entdeckung des Beschwerdegrundes, jedoch spätestens am fünften Tag nach der Veröffentlichung des Wahl- oder Abstimmungsergebnisses im Kantonsblatt an den Gemeinderat zu richten.
-2
+# V. Rechtsmittel
 
-§ 48
+###### § 47 Beschwerden
 
-Begründung, Wirkung
+<sup>1</sup> Die Stimmberechtigten können Beschwerde erheben:
 
-In der Beschwerdebegründung ist glaubhaft zu machen, dass die gerügten Unregelmässigkeiten nach
-Art und Umfang dazu geeignet waren, das Resultat der Wahl oder Abstimmung wesentlich zu beein flussen.
-2
-Die Beschwerde hat keine aufschiebende Wirkung. Erachtet jedoch der Gemeinderat die Beschwerde
-für begründet, so kann er ihr ausnahmsweise aufschiebende Wirkung gewähren.
-1
+- 1. wegen Verletzung des Stimmrechts gemäss den §§ 2–10 dieser Ordnung;
+- 2. wegen Unregelmässigkeiten bei der Vorbereitung und Durchführung von Wahlen und Abstimmungen.
 
-§ 49
+<sup>2</sup> Die Beschwerde ist schriftlich und begründet innert fünf Tagen seit Entdeckung des Beschwerdegrundes, jedoch spätestens am fünften Tag nach der Veröffentlichung des Wahl- oder Abstimmungsergebnisses im Kantonsblatt an den Gemeinderat zu richten.
 
-Entscheid
+###### § 48 Begründung, Wirkung
 
-Der Entscheid des Gemeinderates ist dem Beschwerdeführer oder der Beschwerdeführerin unverzüglich schriftlich zu eröffnen.
-2
-Gegen den Entscheid des Gemeinderates kann innert 5 Tagen Rekurs an den Regierungsrat ergriffen
-werden. Auf das Rekursrecht ist im Entscheid hinzuweisen. *
-1
+<sup>1</sup> In der Beschwerdebegründung ist glaubhaft zu machen, dass die gerügten Unregelmässigkeiten nach Art und Umfang dazu geeignet waren, das Resultat der Wahl oder Abstimmung wesentlich zu beeinflussen.
 
-VI. Schlussbestimmungen
-§ 50
+<sup>2</sup> Die Beschwerde hat keine aufschiebende Wirkung. Erachtet jedoch der Gemeinderat die Beschwerde für begründet, so kann er ihr ausnahmsweise aufschiebende Wirkung gewähren.
 
-Änderung des bisherigen Rechts
+###### § 49 Entscheid
 
-Die Gemeindeordnung der Einwohnergemeinde Bettingen vom 12. November 1985 wird wie folgt
-geändert: 3)
-1
+<sup>1</sup> Der Entscheid des Gemeinderates ist dem Beschwerdeführer oder der Beschwerdeführerin unverzüglich schriftlich zu eröffnen.
 
-§ 51
-1
+<sup>2</sup> Gegen den Entscheid des Gemeinderates kann innert 5 Tagen Rekurs an den Regierungsrat ergriffen werden. Auf das Rekursrecht ist im Entscheid hinzuweisen. \*
 
-Ausführungsbestimmungen
+# VI. Schlussbestimmungen
 
-Die weiteren Einzelheiten werden vom Gemeinderat in einem Reglement geordnet.
+###### § 50 Änderung des bisherigen Rechts
 
-§ 52
+<sup>1</sup> Die Gemeindeordnung der Einwohnergemeinde Bettingen vom 12. November 1985 wird wie folgt geändert:[^3]
 
-Aufhebung des bisherigen Rechts
+###### § 51 Ausführungsbestimmungen
 
-Mit Inkrafttreten dieser Ordnung ist die Ordnung über Wahlen und Abstimmungen der Einwohnergemeinde Bettingen vom 19. November 1985 aufgehoben.
-1
+<sup>1</sup> Die weiteren Einzelheiten werden vom Gemeinderat in einem Reglement geordnet.
 
-§ 53
+###### § 52 Aufhebung des bisherigen Rechts
 
-Inkrafttreten
+<sup>1</sup> Mit Inkrafttreten dieser Ordnung ist die Ordnung über Wahlen und Abstimmungen der Einwohnergemeinde Bettingen vom 19. November 1985 aufgehoben.
 
-Diese Ordnung ersetzt diejenige vom 19. November 1985 und wird auf den 1. Januar 1997 wirksam. 4)
-2
-Die Amtsperiode der im Zeitpunkt des Inkrafttretens dieser Ordnung im Amte stehenden Mitglieder
-des Gemeinderates inklusive diejenige dessen Präsidenten verlängert sich bis zu den Gesamterneuerungswahlen im Frühjahr 1999.
-3
-Die ersten Gesamterneuerungswahlen gemäss § 29 dieser Ordnung finden im Frühjahr 1999 statt.
-4
-Diese Ordnung ist zu publizieren.
-1
+###### § 53 Inkrafttreten
 
-3)
-4)
+<sup>1</sup> Diese Ordnung ersetzt diejenige vom 19. November 1985 und wird auf den 1. Januar 1997 wirksam.[^4]
 
-Diese Änderung wird hier nicht abgedruckt.
-Publiziert am 8. 2. 1997.
+<sup>2</sup> Die Amtsperiode der im Zeitpunkt des Inkrafttretens dieser Ordnung im Amte stehenden Mitglieder des Gemeinderates inklusive diejenige dessen Präsidenten verlängert sich bis zu den Gesamterneuerungswahlen im Frühjahr 1999.
 
-8
+<sup>3</sup> Die ersten Gesamterneuerungswahlen gemäss § 29 dieser Ordnung finden im Frühjahr 1999 statt.
 
-BeE 132.100
-
-Wahl- und Abstimmungsordnung
-
-Änderungstabelle - Nach Beschluss
-Beschluss
-
-Inkrafttreten
-
-Element
-
-Änderung
-
-Fundstelle
-
-03.12.1996
-
-01.01.1997
-
-Erlass
-
-Erstfassung
+<sup>4</sup> Diese Ordnung ist zu publizieren.
 
 KB 08.02.1997
 
-13.12.2016
+# Änderungstabelle - Nach Beschluss
 
-01.05.2017
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 03.12.1996 | 01.01.1997 | Erlass | Erstfassung | KB 08.02.1997 |
+| 13.12.2016 | 01.05.2017 | § 49 Abs. 2 | geändert | KB 07.01.2017 |
+| 07.12.2021 | 16.12.2021 | § 29 Abs. 2 | geändert | KB 11.12.2021 |
+| 28.04.2026 | 11.05.2026 | § 34 Abs. 1 | geändert | KB 06.05.2026 |
+| 28.04.2026 | 11.05.2026 | § 34 Abs. 2 | geändert | KB 06.05.2026 |
+| 28.04.2026 | 11.05.2026 | § 34 Abs. 3 | eingefügt | KB 06.05.2026 |
 
-§ 49 Abs. 2
+# Änderungstabelle - Nach Artikel
 
-geändert
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 03.12.1996 | 01.01.1997 | Erstfassung | KB 08.02.1997 |
+| § 29 Abs. 2 | 07.12.2021 | 16.12.2021 | geändert | KB 11.12.2021 |
+| § 34 Abs. 1 | 28.04.2026 | 11.05.2026 | geändert | KB 06.05.2026 |
+| § 34 Abs. 2 | 28.04.2026 | 11.05.2026 | geändert | KB 06.05.2026 |
+| § 34 Abs. 3 | 28.04.2026 | 11.05.2026 | eingefügt | KB 06.05.2026 |
+| § 49 Abs. 2 | 13.12.2016 | 01.05.2017 | geändert | KB 07.01.2017 |
 
-KB 07.01.2017
-
-07.12.2021
-
-16.12.2021
-
-§ 29 Abs. 2
-
-geändert
-
-KB 11.12.2021
-
-9
-
-BeE 132.100
-
-Wahl- und Abstimmungsordnung
-
-Änderungstabelle - Nach Artikel
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-Fundstelle
-
-Erlass
-
-03.12.1996
-
-01.01.1997
-
-Erstfassung
-
-KB 08.02.1997
-
-§ 29 Abs. 2
-
-07.12.2021
-
-16.12.2021
-
-geändert
-
-KB 11.12.2021
-
-§ 49 Abs. 2
-
-13.12.2016
-
-01.05.2017
-
-geändert
-
-KB 07.01.2017
-
-10
+[^1]: SG 170.100.
+[^2]: Softwarebedingte, redaktionelle Einfügung von Gliederungsziffern oder -buchsstaben.
+[^3]: Diese Änderung wird hier nicht abgedruckt.
+[^4]: Publiziert am 8. 2. 1997.
