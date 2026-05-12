@@ -3,14 +3,14 @@ jurisdiction: "VD"
 number: "431.01.1"
 title: "RÈGLEMENT d'application de la loi du 15 septembre 1999 sur la statistique cantonale"
 lang: "fr"
-version: "2025-05-14"
-source: "https://www.lexfind.ch/tolv/253038/fr"
+version: "2026-05-13"
+source: "https://www.lexfind.ch/tolv/260396/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21895"
 format: "pdf"
 ---
 
-Entrée en vigueur dès le 14.05.2025 (Actuelle)
-Document généré le : 20.05.2025
+Entrée en vigueur dès le 13.05.2026 (Actuelle)
+Document généré le : 22.05.2026
 
 RÈGLEMENT
 431.01.1
@@ -401,7 +401,7 @@ Entrée en vigueur
 
 immédiatement en vigueur.
 
-Annexes 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15
+Annexes 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16
 1. Enquêtes
 
 Modifié par le règlement du 05.05.2000 entré en vigueur le 05.05.2000
@@ -426,6 +426,7 @@ Modifié par le arrêté du 12.08.2009 entré en vigueur le 01.09.2009
 13 Modifié par le arrêté du 19.09.2012 entré en vigueur le 01.10.2012
 14 Modifié par le arrêté du 13.04.2022 entré en vigueur le 13.04.2022
 15 Modifié par le arrêté du 14.05.2025 entré en vigueur le 14.05.2025
+16 Modifié par le règlement du 13.05.2026 entré en vigueur le 13.05.2026
 1
 2
 
@@ -496,14 +497,14 @@ Fiche no 1
 
 Adoptée par le Conseil d’Etat le 07.02.2000
 
-1/31
+1
 
 Fiche no 2
 
 Adoptée par le Conseil d’Etat le 07.02.2000
 et abrogée par arrêté du 07.09.2011
 
-2/31
+2
 
 Enquêtes réalisées en application des articles 8 et 9
 de la loi sur la statistique cantonale
@@ -568,7 +569,7 @@ Fiche no 3
 
 Adoptée par le Conseil d’Etat le 07.02.2000
 
-3/31
+3
 
 Enquêtes réalisées en application des articles 8 et 9
 de la loi sur la statistique cantonale
@@ -631,14 +632,14 @@ Fiche no 4
 
 Adoptée par le Conseil d’Etat le 07.02.2000
 
-4/31
+4
 
 Fiche no 5
 
 Adoptée par le Conseil d’Etat le 07.02.2000
 et abrogée par règlement du 12.08.2009
 
-5/31
+5
 
 Enquêtes réalisées en application des articles 8 et 9
 de la loi sur la statistique cantonale
@@ -708,7 +709,7 @@ Fiche no 6
 
 Adoptée par le Conseil d’Etat le 07.02.2000
 
-6/31
+6
 
 Enquêtes réalisées en application des articles 8 et 9
 de la loi sur la statistique cantonale
@@ -773,7 +774,7 @@ Fiche no 7
 
 Adoptée par le Conseil d’Etat le 07.02.2000
 
-7/31
+7
 
 Enquêtes réalisées en application des articles 8 et 9
 de la loi sur la statistique cantonale
@@ -841,7 +842,7 @@ Fiche no 8
 Adoptée par le Conseil d’Etat le 07.02.2000
 et modifiée par règlement du 18.12.2003
 
-8/31
+8
 
 Enquêtes réalisées en application des articles 8 et 9
 de la loi sur la statistique cantonale
@@ -904,7 +905,7 @@ Coût de l’enquête pour le canton
 
 15 jours équivalent plein-temps
 
-9/31
+9
 
 But de l’enquête
 
@@ -919,7 +920,7 @@ Fiche no 9
 
 Adoptée par le Conseil d’Etat le 07.02.2000
 
-10/31
+10
 
 Enquêtes réalisées en application des articles 8 et 9
 de la loi sur la statistique cantonale
@@ -985,7 +986,7 @@ Fiche no 10
 
 Adoptée par le Conseil d’Etat le 07.02.2000
 
-11/31
+11
 
 Enquêtes réalisées en application des articles 8 et 9
 de la loi sur la statistique cantonale
@@ -1046,7 +1047,7 @@ Coût de l’enquête pour le canton
 
 25 jours équivalent plein-temps
 
-12/31
+12
 
 But de l’enquête
 
@@ -1058,7 +1059,7 @@ Fiche no 11
 
 Adoptée par le Conseil d’Etat le 07.02.2000
 
-13/31
+13
 
 Enquête réalisée en application des articles 8 et 9
 de la loi sur la statistique cantonale
@@ -1120,7 +1121,7 @@ Coût de l’enquête pour le canton
 
 80 jours équivalent plein-temps
 
-14/31
+14
 
 But de l’enquête
 
@@ -1135,7 +1136,7 @@ Fiche no 12
 Adoptée par le Conseil d’Etat le 07.02.2000
 et modifiée par règlement du 18.12.2003
 
-15/31
+15
 
 Enquête réalisée en application des articles 8 et 9
 de la loi sur la statistique cantonale
@@ -1196,7 +1197,7 @@ Coût de l’enquête pour le canton
 
 100 jours équivalent plein-temps
 
-16/31
+16
 
 But de l’enquête
 
@@ -1214,7 +1215,7 @@ Fiche no 13
 Adoptée par le Conseil d’Etat le 07.02.2000
 et modifiée par règlement du 18.12.2003
 
-17/31
+17
 
 Enquête réalisée en application des articles 8 et 9
 de la loi sur la statistique cantonale
@@ -1278,7 +1279,7 @@ complète la statistique administrative des
 hôpitaux, volet de la statistique fédérale des
 établissements de santé.
 
-18/31
+18
 
 Coût de l’enquête
 
@@ -1295,7 +1296,7 @@ Fiche no 14
 
 Adopté par le Conseil d’Etat le 5 mai 2000
 
-19/31
+19
 
 Fiche no 15
 
@@ -1327,7 +1328,7 @@ Fiche no 20
 Adoptée par le Conseil d’Etat le 16.08.2006
 et abrogée par règlement du 12.08.2009
 
-20/31
+20
 
 Enquête réalisée en application des articles 8 et 9
 de la loi sur la statistique cantonale
@@ -1387,7 +1388,7 @@ enfants, structures de coordination de
 l’accueil familial de jour et organisateurs des
 restaurants scolaires.
 
-21/31
+21
 
 Dispositions particulières
 
@@ -1430,7 +1431,7 @@ Modifiée par l'arrêté ordonnant une enquête
 sur l’accueil de jour des enfants en milieu
 préscolaire et parascolaire du 15.06.2022
 
-22/31
+22
 
 Enquête réalisée en application des articles 8 et 9
 de la loi sur la statistique cantonale
@@ -1492,7 +1493,7 @@ Vaud, prestataires touristiques
 
 .
 
-23/31
+23
 
 Dispositions particulières
 
@@ -1514,7 +1515,7 @@ Fiche no 22
 
 Adoptée par le Conseil d’Etat le 03.03.2010
 
-24/31
+24
 
 Enquête réalisée en application des articles 8 et 9
 de la loi sur la statistique cantonale
@@ -1583,7 +1584,7 @@ Fiche no 23
 
 Adoptée par le Conseil d’Etat le 07.09.2011
 
-25/31
+25
 
 Enquête réalisée en application des articles 8 et 9
 de la loi sur la statistique cantonale
@@ -1645,7 +1646,7 @@ Coût de l’enquête pour le canton
 
 10 jours équivalents plein-temps par an
 
-26/31
+26
 
 But de l’enquête
 
@@ -1662,7 +1663,7 @@ Fiche no 24
 
 Adoptée par le Conseil d’Etat le 07.09.2011
 
-27/31
+27
 
 Enquête réalisée en application des articles 8 et 9
 de la loi sur la statistique cantonale
@@ -1726,7 +1727,7 @@ Coût de l’enquête pour le canton
 
 4 mois équivalents plein-temps
 
-28/31
+28
 
 But de l’enquête
 
@@ -1741,7 +1742,7 @@ Fiche no 25
 
 Adoptée par le Conseil d’Etat le 19.09.2012
 
-29/31
+29
 
 Enquête réalisée en application des articles 8 et 9
 de la loi sur la statistique cantonale
@@ -1806,7 +1807,7 @@ Coût de l’enquête pour le canton
 
 Néant
 
-30/31
+30
 
 But de l’enquête
 
@@ -1821,13 +1822,10 @@ Fiche no 26
 
 Adoptée par le Conseil d’Etat le 13.04.2022
 
-31/31
+31
 
-ANNEXE 1
-Enquêtes réalisées en application des articles 8 et 9
+Enquête réalisée en application des articles 8 et 9
 de la loi sur la statistique cantonale
-(Annexe au règlement d’application du 7 février 2000
-de la loi sur la statistique cantonale)
 
 Organe responsable de l'enquête
 
@@ -1899,8 +1897,88 @@ municipales et municipaux afin de pouvoir mettre
 en place des mesures permettant de diminuer le
 taux de rotation des municipales et municipaux.
 
-2
-
 Fiche n° 27
 
 Adoptée par le Conseil d’Etat le 14.05.2025
+
+32
+
+Enquêtes réalisées en application des articles 8 et 9
+de la loi sur la statistique cantonale
+Organe responsable de l’enquête
+
+Statistique Vaud (StatVD)
+
+Définition de l’enquête
+
+Enquête auprès des clubs sportifs vaudois
+
+Objet de l’enquête
+
+Clubs sportifs déployant leur activité dans
+le canton de Vaud. Variables relevées,
+notamment : pratiquant-e-s par groupe
+d’âges, sexe et sport ; quantité et qualité
+des infrastructures et leur adéquation avec
+les besoins ; rémunération moyenne des
+entraîneurs et des athlètes ; situation
+financière des clubs ; difficultés et défis
+principaux auxquels les clubs sont
+confrontés.
+
+Type et méthode de l’enquête
+
+Enquête directe exhaustive par questionnaire
+en ligne
+
+Responsable du traitement
+
+StatVD
+
+Milieux interrogés
+
+Clubs sportifs membres d’une association
+sportive cantonale
+
+Renseignement
+
+Facultatif
+
+Date de l’enquête
+
+2e trimestre
+
+Périodicité
+
+Ponctuel
+
+Milieu participant à l’enquête
+
+Service de l’éducation physique et des sports
+(SEPS)
+
+Dispositions particulières
+
+L’anonymat des clubs sera assuré lors de la
+transmission des résultats par StatVD au
+SEPS.
+
+Coût de l’enquête pour le canton
+
+10 jours équivalents plein temps + 2-3 mois
+CDD.
+
+But de l’enquête
+
+Collecter toutes informations en vue de
+décrire la situation et les activités des
+clubs sportifs vaudois, afin notamment de
+mesurer et d’orienter la politique de
+promotion de l’activité sportive des
+Vaudoises et des Vaudois.
+
+Fiche no 28
+
+Adoptée par le Conseil d’Etat le 13.05.2026
+
+33
