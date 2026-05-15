@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "153.275"
 title: "Verordnung über den Einsatz von unbemannten Luftfahrzeugen bei der Kantonspolizei als Pilotversuch"
 lang: "de"
-version: "2024-05-15"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/153.275/versions/6289/show_as_json"
+version: "2026-05-16"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/153.275/versions/6804/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/34658"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung über den Einsatz von unbemannten Luftfahrzeugen bei der Kantonspoliz
 
 (Drohnenverordnung)
 
-Vom 30. April 2024 (Stand 15. Mai 2024)
+Vom 30. April 2024 (Stand 16. Mai 2026)
 
 Der Regierungsrat des Kantons Basel-Stadt,
 
@@ -60,7 +60,7 @@ beschliesst:
 
 ###### § 5 Anordnungskompetenz
 
-<sup>1</sup> Jeder Einsatz eines unbemannten Luftfahrzeuges muss vorgängig durch eine Dienstoffizierin bzw. einen Dienstoffizier angeordnet werden.
+<sup>1</sup> Jeder Einsatz eines unbemannten Luftfahrzeuges muss vorgängig durch die zuständige Einsatzleitung angeordnet werden. \*
 
 <sup>2</sup> Die Anordnung umfasst mindestens den Einsatzzweck nach § 2, und die voraussichtliche Dauer des Einsatzes sowie die Art der Bild- und Tonaufnahmen nach § 9. Erfolgt während eines Einsatzes eine Änderung des Einsatzzwecks, wird diese Änderung protokolliert.
 
@@ -142,7 +142,7 @@ beschliesst:
 
 ###### § 15 Dauer des Pilotversuches
 
-<sup>1</sup> Der Pilotversuch dauert vom 15. Mai 2024 bis zum 15. Mai 2026.
+<sup>1</sup> Der Pilotversuch dauert bis zum 15. Mai 2029. \*
 
 ###### § 16 Evaluation
 
@@ -150,7 +150,7 @@ beschliesst:
 
 *Schlussbestimmung*
 
-Diese Verordnung ist zu publizieren; sie tritt am 15. Mai 2024 in Kraft und ist bis zum 15. Mai 2026 befristet.
+Diese Änderung ist zu publizieren; sie tritt am 16. Mai 2026 in Kraft und ist bis zum 15. Mai 2029 befristet.
 
 KB 11.05.2024
 
@@ -159,11 +159,15 @@ KB 11.05.2024
 | Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
 |---|---|---|---|---|
 | 30.04.2024 | 15.05.2024 | Erlass | Erstfassung | KB 11.05.2024 |
+| 14.04.2026 | 16.05.2026 | § 5 Abs. 1 | geändert | KB 18.04.2026 |
+| 14.04.2026 | 16.05.2026 | § 15 Abs. 1 | geändert | KB 18.04.2026 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 30.04.2024 | 15.05.2024 | Erstfassung | KB 11.05.2024 |
+| § 5 Abs. 1 | 14.04.2026 | 16.05.2026 | geändert | KB 18.04.2026 |
+| § 15 Abs. 1 | 14.04.2026 | 16.05.2026 | geändert | KB 18.04.2026 |
 
 [^1]: SG 153.260
