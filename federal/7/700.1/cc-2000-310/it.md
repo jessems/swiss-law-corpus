@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/310"
 title: "Ordinanza del 28 giugno 2000 sulla pianificazione del territorio (OPT)"
 short: "OPT"
 lang: "it"
-version: "2026-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/310/20260101/it/xml/fedlex-data-admin-ch-eli-cc-2000-310-20260101-it-xml-2.xml"
+version: "2026-05-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/310/20260520/it/xml/fedlex-data-admin-ch-eli-cc-2000-310-20260520-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza <br>sulla pianificazione del territorio
 
 (OPT)
 
-del 28 giugno 2000 (Stato 1° gennaio 2026)
+del 28 giugno 2000 (Stato 20 maggio 2026)
 
 Il Consiglio federale svizzero,
 
@@ -979,7 +979,7 @@ In virtù dell’articolo 38*a*capoverso 5 LPT e dell’articolo 52*a*capoverso 
 [^69]: Nuovo testo giusta la cifra I dell’O del 15 ott. 2025, in vigore dal 1° gen. 2026 (RU 2025 659).
 [^70]: Nuovo testo giusta la cifra I dell’O del 10 ott. 2012, in vigore dal 1° nov. 2012 (RU 2012 5537).
 [^71]: Nuovo testo giusta la cifra I dell’O del 15 ott. 2025, in vigore dal 1° gen. 2026 (RU 2025 659).
-[^72]: Introdotto dalla cifra I dell’O del 3 giu. 2022 (RU 2022 357). Nuovo testo giusta la cifra I dell’O del 15 ott. 2025, in vigore dal 1° gen. 2026 (RU 2025 659).
+[^72]: Introdotto dalla cifra I dell’O del 3 giu. 2022 (RU 2022 357). Nuovo testo giusta la cifra I dell’O del 15 ott. 2025, in vigore dal 1° gen. 2026 (RU 2025 659). La correzione del 20 mag. 2026 concerne soltanto il testo francese (RU 2026 227).
 [^73]: Introdotto dalla cifra I dell’O del 21 mag. 2003, in vigore dal 1° lug. 2003 (RU 2003 1489).
 [^74]: Nuovo testo giusta la cifra I dell’O del 10 ott. 2012, in vigore dal 1° nov. 2012 (RU 2012 5537).
 [^75]: Nuovo testo giusta la cifra I dell’O del 15 ott. 2025, in vigore dal 1° gen. 2026 (RU 2025 659).
