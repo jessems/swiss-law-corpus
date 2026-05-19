@@ -4,8 +4,8 @@ sr: "0.343"
 eli: "https://fedlex.data.admin.ch/eli/cc/1988/761_761_761"
 title: "Übereinkommen vom 21. März 1983 über die Überstellung verurteilter Personen"
 lang: "de"
-version: "2020-05-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/761_761_761/20200505/de/xml/fedlex-data-admin-ch-eli-cc-1988-761_761_761-20200505-de-xml-8.xml"
+version: "2026-05-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/761_761_761/20260520/de/xml/fedlex-data-admin-ch-eli-cc-1988-761_761_761-20260520-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ format: "akn"
 
 Abgeschlossen in Strassburg am 21. März 1983 <br>Von der Bundesversammlung genehmigt am 18. Juni 1987[^1] <br>Schweizerische Ratifikationsurkunde hinterlegt am 15. Januar 1988 <br>In Kraft getreten für die Schweiz am 1. Mai 1988
 
-(Stand am 5. Mai 2020)
+(Stand am 20. Mai 2026)
 
 Die Mitgliedstaaten des Europarats und die anderen Staaten, die dieses <br>Übereinkommen unterzeichnen,
 
@@ -283,7 +283,7 @@ Geschehen zu Strassburg am 21. März 1983 in englischer und französischer Sprac
 
 (Es folgen die Unterschriften)
 
-Geltungsbereich am 5. Mai 2020
+Geltungsbereich am 20. Mai 2026
 
 | Vertragsstaaten | Ratifikation Beitritt (B) |  | Inkrafttreten |  |
 |---|---|---|---|---|
@@ -294,8 +294,9 @@ Geltungsbereich am 5. Mai 2020
 | Australien | 5. September | 2002 B | 1. Januar | 2003 |
 | Bahamas* | 12. November | 1991 B | 1. März | 1992 |
 | Belgien* | 6. August | 1990 | 1. Dezember | 1990 |
-| Bolivien* | 26. Februar | 2004 B | 1. Juni | 2004 |
+| Bolivien* | 2. März | 2004 B | 1. Juni | 2004 |
 | Bosnien und Herzegowina | 15. April | 2005 | 1. August | 2005 |
+| Brasilien | 26. Juni | 2023 B | 1. Oktober | 2023 |
 | Bulgarien* | 17. Juni | 1994 | 1. Oktober | 1994 |
 | Chile | 30. Juli | 1998 B | 1. November | 1998 |
 | Costa Rica | 14. April | 1998 B | 1. August | 1998 |
@@ -318,6 +319,7 @@ Geltungsbereich am 5. Mai 2020
 | Italien* | 30. Juni | 1989 | 1. Oktober | 1989 |
 | Japan* | 17. Februar | 2003 B | 1. Juni | 2003 |
 | Kanada | 13. Mai | 1985 | 1. September | 1985 |
+| Kirgisistan | 22. April | 2024 B | 1. August | 2024 |
 | Korea (Süd-)* | 20. Juli | 2005 B | 1. November | 2005 |
 | Kroatien* | 25. Januar | 1995 B | 1. Mai | 1995 |
 | Lettland* | 2. Mai | 1997 | 1. September | 1997 |
@@ -372,7 +374,7 @@ Geltungsbereich am 5. Mai 2020
 | Pitcairn-Inseln (Ducie, Oeno, <br> Henderson und Pitcairn)* | 23. Januar | 1987 | 1. Mai | 1987 |
 | St. Helena und Nebengebiete <br> (Ascension und Tristan da Cunha)* | 23. Januar | 1987 | 1. Mai | 1987 |
 | Zypern | 18. April | 1986 | 1. August | 1986 |
-| * Vorbehalte und Erklärungen.** Einwendungen.Die Vorbehalte, Erklärungen und Einwendungen werden in der AS nicht veröffentlicht, mit Ausnahme der Vorbehalte und Erklärungen der Schweiz. Die französischen und englischen Texte können auf der Internetseite des Europarates: www.coe.int > Deutsch > Mehr > Vertragsbüro > Gesamtverzeichnis eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden. |  |  |  |  |
+| * Vorbehalte und Erklärungen.** Einwendungen.Die Vorbehalte, Erklärungen und Einwendungen werden in der AS nicht veröffentlicht, mit Ausnahme der Vorbehalte und Erklärungen der Schweiz. Die französischen und englischen Texte können auf der Internetseite des Europarates: www.coe.int > Vertragsbüro > Gesamtverzeichnis eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden. |  |  |  |  |
 | <sup>a</sup> Datum der Hinterlegung der Ratifikationsurkunde durch die Tschechoslowakei. |  |  |  |  |
 
 Vorbehalte und Erklärungen
