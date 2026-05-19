@@ -4,8 +4,8 @@ sr: "0.730.0"
 eli: "https://fedlex.data.admin.ch/eli/cc/1998/2734_2734_2734"
 title: "Traité du 17 décembre 1994 sur la Charte de l'énergie (avec annexes, décisions et acte final)"
 lang: "fr"
-version: "2025-10-22"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/2734_2734_2734/20251022/fr/xml/fedlex-data-admin-ch-eli-cc-1998-2734_2734_2734-20251022-fr-xml-3.xml"
+version: "2026-05-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/2734_2734_2734/20260520/fr/xml/fedlex-data-admin-ch-eli-cc-1998-2734_2734_2734-20260520-fr-xml.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Traité<br>sur la Charte de l’énergie
 
 Conclu à Lisbonne le 17 décembre 1994<br>Approuvé par l’Assemblée fédérale le 14 décembre 1995[^1]<br>Instrument de ratification déposé par la Suisse le 19 septembre 1996<br>Entré en vigueur pour la Suisse le 16 avril 1998
 
-(État le 22 octobre 2025)
+(État le 20 mai 2026)
 
 *Préambule*
 
@@ -1961,7 +1961,7 @@ Les négociations relatives au traité sur la Charte de l’énergie et le proto
 
 III. À l’issue de ses délibérations, la Conférence sur la Charte européenne de l’énergie a adopté le texte du traité sur la Charte de l’énergie, ci-après dénommé «traité», qui figure à l’annexe 1, ainsi que les décisions y relatives, qui figurent à l’annexe 2, et elle est convenue que le traité serait ouvert à la signature à Lisbonne du 17 décembre 1994 au 16 juin 1995.
 
-## Clauses interprétatives
+## Clauses interprétatives[^51]
 
 IV. En signant l’Acte final, les représentants sont convenus d’adopter les clauses interprétatives suivantes concernant le traité:
 
@@ -1985,7 +1985,7 @@ IV. En signant l’Acte final, les représentants sont convenus d’adopter les 
   - iv) l’enlèvement et l’élimination des déchets provenant d’installations liées à l’énergie, telles que les centrales électriques, y compris les déchets radioactifs provenant des centrales nucléaires;
   - v) le déclassement des installations liées à l’énergie, y compris les plates-formes pétrolières, les raffineries de pétrole et les centrales électriques;
   - vi) la commercialisation, la vente et les échanges de matières et de produits énergétiques, par exemple la vente d’essence au détail, et
-  - vii) les activités de recherche, de conseil, de planification, de gestion et de conception liées aux activités mentionnées ci-dessus, y compris celles visant à améliorer l’efficacité énergétique, telles que définies à l’art. 19 par. 7 pt. c)[^51].
+  - vii) les activités de recherche, de conseil, de planification, de gestion et de conception liées aux activités mentionnées ci-dessus, y compris celles visant à améliorer l’efficacité énergétique, telles que définies à l’art. 19, par. 7, pt. c)[^52].
 
 3. En ce qui concerne l’art. 1, point 6
 
@@ -2040,9 +2040,21 @@ Il appartient à chaque partie contractante de décider dans quelle mesure l’�
 
 Pour ce qui est des échanges de matières et de produits énergétiques régis par l’art. 29, celui-ci indique les dispositions relatives aux questions couvertes par les art. 22 et 23.
 
+14.[^53] En ce qui concerne l’art. 34
+
+La Conférence de la Charte devrait adopter le budget annuel avant le début de l’exercice financier.
+
 15. En ce qui concerne l’art. 24
 
 Les exceptions figurant dans le GATT et les instruments connexes s’appliquent entre les parties contractantes concernées qui sont parties au GATT, comme le reconnaît l’art. 4. Pour ce qui est des échanges de matières et des produits énergétiques régis par l’art. 29, celui-ci indique les dispositions relatives aux questions couvertes par l’art. 24.
+
+15.[^54] Clause interprétative en ce qui concerne les art. 32, par. 6 et 7[^55], et 34, par. 3, pt. o)
+
+La Conférence de la Charte procède à un examen annuel concernant la possibilité de transférer des éléments des annexes EM I (matières et produits énergétiques) ou EQ I (équipements liés à l’énergie) aux annexes EM II ou EQ II.
+
+15.[^56] En ce qui concerne l’art. 34, par. 3, point m)
+
+Les modifications techniques des annexes pourraient inclure, par exemple, la radiation des pays non signataires ou signataires qui ont manifesté leur intention de ne pas ratifier, ou des additions aux annexes N et VC. Il est considéré que le Secrétariat devrait proposer ces modifications à la Conférence de la Charte au moment opportun.
 
 16. En ce qui concerne l’art. 26, par. 2, point a)
 
@@ -2060,15 +2072,6 @@ La référence aux obligations conventionnelles faite dans l’avant-dernière p
 19. En ce qui concerne l’art. 33
 
 La Conférence provisoire de la Charte devrait, dès que possible, décider de la meilleure façon de donner effet au but du titre III de la Charte européenne de l’énergie, à savoir la négociation de protocoles dans des domaines de coopération tels que ceux énumérés au titre III de la Charte.
-
-20. En ce qui concerne l’art. 34
-
-- a) Le Secrétaire général provisoire devrait prendre immédiatement contact avec les autres instances internationales afin de déterminer les conditions auxquelles elles seraient disposées à se charger de tâches découlant du traité et de la Charte. Il pourrait faire rapport à la Conférence provisoire de la Charte lors de la réunion qui, aux termes de l’art. 45, par. 4, doit être convoquée au plus tard 180 jours après la date d’ouverture à la signature du traité.
-- b) La Conférence de la Charte devrait adopter le budget annuel avant le début de l’exercice financier.
-
-21. En ce qui concerne l’art. 34, par. 3, point m)
-
-Les modifications techniques des annexes pourraient inclure, par exemple, la radiation des pays non signataires ou signataires qui ont manifesté leur intention de ne pas ratifier, ou des additions aux annexes N et VC. Il est considéré que le Secrétariat devrait proposer ces modifications à la Conférence de la Charte au moment opportun.
 
 22. En ce qui concerne l’annexe TFU par. 1
 
@@ -2128,7 +2131,35 @@ Fait à Lisbonne, le 17 décembre 1994.
 
 (Suivent les signatures)
 
-# Application provisoire[^52]
+# Acte final de la Conférence internationale et décision de la Conférence sur la Charte de l’énergie relative à l’Amendement des dispositions commerciales du Traité sur la Charte de l’énergie[^57]
+
+## Clauses interprétatives
+
+Les clauses interprétatives ci-après ont été adoptées à propos de l’amendement:
+
+1. Clause interprétative relative à l’article 29, paragraphe 2, point a), et à l’annexe W
+
+Nonobstant la citation du paragraphe 6 de l’article XXIV du GATT 1994 à l’annexe W, partie A), point 1), a) i), tout signataire affecté par une augmentation des droits de douane ou d’autres taxes de quelque nature que ce soit appliqués ou liés à l’importation ou à l’exportation visée à la première phrase de ce paragraphe, est habilité à demander des consultations à la Conférence de la Charte.
+
+2. Clause interprétative relative à l’article 29, paragraphe 7
+
+Dans le cas d’un signataire non membre de l’OMC qui figure à l’annexe BR ou BRQ ou aux deux, toute concession formellement offerte au cours de son accession à l’OMC et portant sur des matières et produits énergétiques énumérés à l’annexe EM II ou sur des équipements liés à l’énergie visés à l’annexe EQ II est considérée, aux fins de cet article, comme un engagement OMC.
+
+## Déclarations
+
+Les déclarations ci-après ont été formulées à propos de l’amendement:
+
+Déclaration commune sur les droits de propriété intellectuelle touchant au commerce
+
+Les signataires confirment qu’ils s’engagent à assurer une protection efficace des droits de propriété intellectuelle selon les normes internationales les plus élevées.
+
+Aux fins de la présente déclaration, les droits de propriété intellectuelle comprennent en particulier les droits d’auteur et les droits connexes (y compris les programmes et les bases de données informatiques,) les marques commerciales, les indications géographiques, les brevets, les dessins et modèles, les topographies des semi-conducteurs et les informations non divulguées).
+
+Déclaration commune de la Fédération de Russie et de l’Union européenne
+
+…
+
+# Application provisoire[^58]
 
 (1) Les signataires, qui appliquent provisoirement le traité sur la Charte de l’énergie conformément à l’art. 45, par. 1, et les parties contractantes conviennent d’appliquer la présente modification à titre provisoire, en attendant son entrée en vigueur en ce qui les concerne, dans la mesure où cette application provisoire n’est pas incompatible avec leur Constitution ou leurs lois et règlements.
 
@@ -2141,9 +2172,19 @@ Fait à Lisbonne, le 17 décembre 1994.
 
 (3) Tout signataire ou partie contractante peut mettre un terme à son application provisoire de la présente modification en notifiant par écrit au dépositaire son intention de ne pas la ratifier, l’accepter ou l’approuver. La fin de l’application provisoire prend effet, pour tout signataire ou partie contractante, à l’expiration d’un délai de soixante jours à compter du jour où le dépositaire reçoit sa notification écrite. Tout signataire qui met fin à son application provisoire du traité sur la Charte de l’énergie conformément à l’art. 45, par. 3, point (a), est réputé avoir également mis un terme à son application provisoire de la présente modification, avec effet à la même date.
 
-# Statut des décisions[^53]
+# Statut des décisions[^59]
 
 Les décisions adoptées en liaison avec l’adoption de la présente modification font partie intégrante du traité sur la Charte de l’énergie.
+
+# Décisions liées à l’adoption de l’amendement des dispositions commerciales du traité sur la Charte de l’énergie[^60]
+
+1. Un signataire qui n’applique pas provisoirement l’amendement adopté le 24 avril 1998 peut, au moment où il entreprend les démarches en vue de l’appliquer, que ce soit sur une base définitive ou provisoire, notifier par écrit au secrétariat que, jusqu’à ce qu’il figure dans les listes des annexes BR et BRQ, il appliquera l’amendement comme si tous les éléments des matières et produits énergétiques ou des équipements liés à l’énergie figuraient encore dans les annexes EM I et EQ I.
+
+L’amendement s’appliquera en conséquence à un tel signataire.
+
+Tout signataire peut à tout moment retirer la notification susmentionnée en l’adressant par écrit au secrétariat.
+
+2. Les «Dispositions finales» de l’amendement sont fondées sur la partie VII du traité sur la Charte de l’énergie, notamment sur son article 42, dans la mesure où elle est pertinente.
 
 Champ d’application le 2 octobre 2025
 
@@ -2250,7 +2291,14 @@ La Confédération suisse a adopté et maintient des mesures à l’égard de la
 [^47]: Les listes de dérogations par pays contenues dans l’Annexe T peuvent être obtenues auprès de l’Office fédéral des affaires économiques extérieures, 3003 Berne.
 [^48]: Mises à jour par l’art. 1 ch. III de l’Am. du 3 déc. 2024, en vigueur depuis le 3 déc. 2024 (RO 2026 145).
 [^49]: RS 0.142.115.981
-[^50]: Mis à jour par l’art. 1 ch. I par. 1 et 3, II par. 1 à 7 et IV de l’Am. du 3 déc. 2024, en vigueur depuis le 3 déc. 2024 (RO 2026 145).
-[^51]: Actuellement art. 19, par. 3, pt. c.
-[^52]: Introduit par l’art. 6 de l’Am. du 24 avril 1998, en vigueur depuis le 21 janv. 2010 (RO 2010 3461).
-[^53]: Introduit par l’art. 7 de l’Am. du 24 avril 1998, en vigueur depuis le 21 janv. 2010 (RO 2010 3461).
+[^50]: Mis à jour par l’art. 1 ch. I , II et IV de l’Am. du 3 déc. 2024, en vigueur depuis le 3 déc. 2024 (RO 2026 145).
+[^51]: Suite à la mise en vigueur de l’Am. du 3 déc. 2024 (RO 2026 145), la numérotation des clauses n’est plus continue, voire incohérente: elle sera harmonisée ultérieurement, lors de l’approbation des autres mod. adoptées le 3 déc. 2024.
+[^52]: Actuellement art. 19, par. 3, pt. c.
+[^53]: Anciennement clause 20
+[^54]: Anciennement clause 3 de l’Acte final de la Conférence internationale et décision de la Conférence sur la Charte de l’énergie relative à l’Amendement des dispositions commerciales du Traité sur la Charte de l’énergie.
+[^55]: Actuellement art. 29, par. 6 et 7
+[^56]: Anciennement clause 21
+[^57]: Introduit par l’erratum du 20 mai 2026, corrigeant l’Am. du 24 avril 1998 (RO 2010 3461; 2026 228). Mis à jour par l’art. 1 ch. I par. 19 et II par. 8 de l’Am. du 3 déc. 2024, en vigueur depuis le 3 déc. 2024 (RO 2026 145).
+[^58]: Introduit par l’art. 6 de l’Am. du 24 avril 1998, en vigueur depuis le 21 janv. 2010 (RO 2010 3461).
+[^59]: Introduit par l’art. 7 de l’Am. du 24 avril 1998, en vigueur depuis le 21 janv. 2010 (RO 2010 3461).
+[^60]: Introduit par l’erratum du 20 mai 2026, corrigeant l’Am. du 24 avril 1998 (RO 2010 3461; 2026 228).
