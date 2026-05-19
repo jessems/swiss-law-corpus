@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "J 7 20.01"
 title: "Règlement d'application de la loi sur la gestion des établissements pour personnes âgées"
 lang: "fr"
-version: "2025-02-28"
-source: "https://www.lexfind.ch/tolv/251260/fr"
+version: "2026-05-20"
+source: "https://www.lexfind.ch/tolv/260306/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31616"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE J 7 20.01: Règlement d'application de la loi sur la gestion des établisse
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 28 février 2025
+Dernières modifications au 20 mai 2026
 
 Règlement d'application de la loi
 sur la gestion des établissements
@@ -92,7 +92,8 @@ Section 1
 
 Admission des résidants
 
-Art. 3(18) Principe
+Art. 3(18)
+Principe
 1 Le dispositif d'orientation et d'admission des futures résidantes et futurs résidants est régi par l'article 23 de la
 loi sur l’organisation du réseau de soins en vue du maintien à domicile, du 28 janvier 2021, et par le règlement
 d’application de la loi sur l’organisation du réseau de soins en vue du maintien à domicile, du 10 mars 2021.
@@ -112,11 +113,11 @@ règle la procédure.(18)
 Art. 5
 Contrat-type d'accueil
 1 Un contrat-type d'accueil unique, selon modèle approuvé par le service cantonal des seniors et de la proche
-aidance, est conclu par l'établissement avec chaque résidante ou résidant.(18)
+aidance, est conclu par l'établissement avec chaque résidante ou résidant. (18)
 2 Il contient notamment :
 a) la description des prestations fournies par l'établissement;
 b) le montant du prix de pension;
-c) les règles relatives à la facturation et au financement des prestations;(18)
+c) les règles relatives à la facturation et au financement des prestations; (18)
 d) le nom de la représentante ou du représentant administratif et thérapeutique; (18)
 e) selon les circonstances, le nom de la garante financière ou du garant financier; (18)
 f) les modalités d'utilisation du forfait mensuel pour dépenses personnelles (FDP), selon la directive du
@@ -137,7 +138,7 @@ Art. 6
 Autorisation préalable : principes
 1 Le département délivre, sur demande écrite adressée au service cantonal des seniors et de la proche aidance,
 une autorisation d’exploitation préalable, lorsque le projet de création de nouveaux lits ou de transformation
-conséquente remplit les conditions définies à l’article 7 du présent règlement. (18)
+conséquente remplit les conditions définies à l’article 7 du présent règlement.(18)
 
 Source SILGENEVE PUBLIC, 2
 
@@ -162,7 +163,7 @@ et
 la nature et la durée du bail à loyer (meublé ou non meublé) remis au département, (18)
 3° le prix de pension prévisible,
 4° le mode de gouvernance choisi, en particulier la forme juridique de l'établissement projeté,
-5° la validation du projet institutionnel visé à l’article 13 du présent règlement. (18)
+5° la validation du projet institutionnel visé à l’article 13 du présent règlement.(18)
 Art. 8
 Transformation conséquente
 Est considérée comme transformation conséquente, au sens de l'article 7, alinéa 1, lettre b, de la loi, la
@@ -175,7 +176,7 @@ Standards de construction
 relative au programme des locaux des établissements médico-sociaux, établie en collaboration avec le
 département auquel est rattaché l’office cantonal des bâtiments. Les standards de construction portent
 notamment sur l'organisation spatiale de l'établissement, les chambres des résidantes et résidants ainsi que la
-délimitation et la circulation entre les espaces dévolus aux différentes activités. (18)
+délimitation et la circulation entre les espaces dévolus aux différentes activités.(18)
 Art. 10
 Autorisation d'exploitation
 1 La demande d'autorisation d'exploitation est adressée par écrit au service cantonal des seniors et de la proche
@@ -205,7 +206,7 @@ g) le nom de la médecin-répondante ou du médecin-répondant, avec les documen
 aux exigences de la fonction.(18)
 3 L'autorisation d'exploitation au sens de l'article 7, alinéa 2, de la loi est délivrée par la conseillère ou le
 conseiller d’Etat chargé du département sur la base du préavis du service cantonal des seniors et de la proche
-aidance relatif au respect des exigences découlant de la loi sur la santé, du 7 avril 2006. (18)
+aidance relatif au respect des exigences découlant de la loi sur la santé, du 7 avril 2006.(18)
 Source SILGENEVE PUBLIC, 3
 
 rsGE J 7 20.01: Règlement d'application de la loi sur la gestion des établissements pour personnes ...
@@ -216,7 +217,7 @@ Art. 11
 Publication et émoluments
 1 Les autorisations d'exploitation délivrées par le département sont publiées dans la Feuille d'avis officielle.
 2 Le service cantonal des seniors et de la proche aidance (16) tient un registre public des autorisations délivrées
-par le département et, sur cette base, le département édicte la liste des établissements reconnus par le canton.(4)
+par le département et, sur cette base, le département édicte la liste des établissements reconnus par le canton. (4)
 3 Il est perçu :
 a) un émolument de 1 000 francs pour une autorisation d'exploitation;
 b) un émolument de 300 francs pour les modifications de ladite autorisation.
@@ -252,7 +253,7 @@ d’exploitation doit être annoncée par écrit au service cantonal des seniors
 préavis de 6 mois pour la fin d'un mois.(18)
 2 Une directive fixe :
 a) les actions à mener pour transmettre les informations aux résidantes et résidants et à leur famille, ainsi
-que les informations et les démarches légales concernant le personnel;(18)
+que les informations et les démarches légales concernant le personnel; (18)
 b) la mise en place, si nécessaire, d'un groupe d'accompagnement;
 c) les mesures prévues à l'article 10, alinéa 3, de la loi;
 d) les modalités de contrôle des démarches de l'établissement par le service cantonal des seniors et de la
@@ -302,20 +303,22 @@ Autorisation d'exploiter une pharmacie d'établissement médical(18)
 1 La demande d'autorisation d'exploiter une pharmacie d'établissement médical est présentée par écrit au
 service du pharmacien cantonal avec les éléments suivants :(18)
 a) la justification de la nécessité d'exploiter une pharmacie d'établissement médical dans l'établissement; (18)
-b) le nom de la pharmacienne ou du pharmacien responsable, son taux d'activité et son cahier des charges;(18)
+b) le nom de la pharmacienne ou du pharmacien responsable, son taux d'activité et son cahier des charges; (18)
 c) les plans des locaux et les aménagements envisagés.
 2 L'autorisation d'exploiter une pharmacie d'établissement médical est en outre subordonnée aux conditions de
-l'article 77 du règlement sur les institutions de santé, du 9 septembre 2020.(18)
+l'article 77 du règlement sur les institutions de santé, du 9 septembre 2020. (18)
 3 Le département chargé de la santé délivre l’autorisation d'exploitation, sur préavis du service cantonal des
 seniors et de la proche aidance, quant aux éléments économiques et financiers qui justifieraient la mise en
 place d'une assistance pharmaceutique.(18)
 4 Le changement de pharmacienne ou de pharmacien responsable, ou de tout autre élément relatif à
 l'autorisation d'exploiter une pharmacie d’établissement médical, doit être annoncé au service du pharmacien
-cantonal. Le cas échéant, l'autorisation est modifiée ou retirée par le département chargé de la santé. (18)
+cantonal. Le cas échéant, l'autorisation est modifiée ou retirée par le département chargé de la santé.(18)
 5 Les conditions concernant la conformité des locaux et des installations contenues dans les législations
 fédérales et cantonales relatives au travail, à la sécurité et à la salubrité des constructions, ainsi qu'à la lutte
 contre l'incendie, sont réservées.
-Art. 21(18) Acquisition des médicaments par les établissements ne disposant pas d’une pharmacie
+Art. 21(18)
+
+Acquisition des médicaments par les établissements ne disposant pas d’une pharmacie
 d’établissement médical
 1 Les établissements ne disposant pas d'une pharmacie d’établissement médical doivent acquérir les
 médicaments nécessaires aux résidantes et résidants auprès d'une pharmacie reconnue comme fournisseur.
@@ -387,7 +390,7 @@ d) les modalités de versement;
 e) le moment à partir duquel l'acte déploie ses effets, les conditions de sa révocation ou de sa résiliation et
 les voies de droit.
 3 Le département est chargé de vérifier la réalisation des conditions définies à l'alinéa 2.
-4 Le mandat de prestations porte en principe sur une période quadriennale.(18)
+4 Le mandat de prestations porte en principe sur une période quadriennale. (18)
 5 Il est signé par la personne titulaire de l'autorisation d'exploitation. (18)
 Art. 28A(18) Contrat de prestations
 1 Le contrat de prestations entre l’Etat et l'établissement qui dispose de lits de court séjour dans des unités
@@ -415,8 +418,6 @@ Art. 29(18) Financement résiduel des soins
 a) de l'outil d'évaluation des soins reconnu par le département et par les assureurs;
 b) des coûts des soins, selon la comptabilité analytique, admis par le département.
 2 Le versement du financement résiduel des soins est fixé par un mandat de prestations. Une directive règle les
-modalités.
-3 Un financement exceptionnel peut être alloué à l’ouverture d’un établissement. Une directive règle les
 modalités.
 Art. 30
 Participation financière à la formation
@@ -458,14 +459,16 @@ tiennent lieu de cahier des charges des contrôles à effectuer au sens de l'art
 fédérale.
 
 Section 6
+Art. 35
 
 Surveillance de la qualité de l'encadrement
+
+Surveillance de l'encadrement médico-social
 Source SILGENEVE PUBLIC, 7
 
 rsGE J 7 20.01: Règlement d'application de la loi sur la gestion des établissements pour personnes ...
-Art. 35
-Surveillance de l'encadrement médico-social
 1 Les visites de surveillance sont effectuées par l’office cantonal de la santé (17), en application des articles 105
+
 et suivants de la loi sur la santé, du 7 avril 2006, et de son règlement d’application.(3)
 2 Il veille à ce que des visites de contrôles soient effectuées aussi souvent que nécessaire, mais en principe au
 moins une fois par an et par établissement, afin de s'assurer que les conditions dont dépend l'autorisation
@@ -533,7 +536,6 @@ Le présent règlement entre en vigueur le 1er avril 2010.
 Source SILGENEVE PUBLIC, 8
 
 rsGE J 7 20.01: Règlement d'application de la loi sur la gestion des établissements pour personnes ...
-
 Art. 43(5)
 
 Dispositions transitoires
@@ -589,6 +591,7 @@ n.t. : 1/d, 2/2, 3, 4/2, 4/3, 5/1, 5/2c, 5/3,
 35/3, 35/4, 35/5, 37, 38
 19. n.t. : rectification selon 7C/1, B 2 05
 (2A/1, 2B/1)
+20. a. : 29/3
 
 Date
 d'adoption
@@ -649,5 +652,9 @@ vigueur
 28.02.2025
 
 28.02.2025
+
+13.05.2026
+
+20.05.2026
 
 Source SILGENEVE PUBLIC, 9
