@@ -4,8 +4,8 @@ sr: "0.343"
 eli: "https://fedlex.data.admin.ch/eli/cc/1988/761_761_761"
 title: "Convenzione del 21 marzo 1983 sul trasferimento dei condannati"
 lang: "it"
-version: "2020-05-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/761_761_761/20200505/it/xml/fedlex-data-admin-ch-eli-cc-1988-761_761_761-20200505-it-xml-8.xml"
+version: "2026-05-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/761_761_761/20260520/it/xml/fedlex-data-admin-ch-eli-cc-1988-761_761_761-20260520-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Convenzione<br>sul trasferimento dei condannati
 
 Conclusa a Strasburgo il 21 marzo 1983<br>Approvata dall’Assemblea federale il 18 giugno 1987[^1]<br>Istrumento di ratificazione depositato dalla Svizzera il 15 gennaio 1988<br>Entrata in vigore per la Svizzera il 1° maggio 1988
 
-(Stato 5 maggio 2020)
+(Stato 20 maggio 2026)
 
 Gli Stati membri del Consiglio d’Europa e gli altri Stati, firmatari della presente Convenzione,
 
@@ -283,7 +283,7 @@ Fatto a Strasburgo, il 21 marzo 1983, in francese ed in inglese, i due testi fac
 
 (Seguono le firme)
 
-Campo d’applicazione il 5 maggio 2020
+Campo d’applicazione il 20 maggio 2026
 
 | Stati partecipanti | Ratifica Adesione (A) |  | Entrata in vigore |  |
 |---|---|---|---|---|
@@ -295,8 +295,9 @@ Campo d’applicazione il 5 maggio 2020
 | Azerbaigian<sup>*</sup> | 25 gennaio | 2001 | 1° maggio | 2001 |
 | Bahamas<sup>*</sup> | 12 novembre | 1991 A | 1° marzo | 1992 |
 | Belgio<sup>*</sup> | 6 agosto | 1990 | 1° dicembre | 1990 |
-| Bolivia<sup>*</sup> | 26 febbraio | 2004 A | 1° giugno | 2004 |
+| Bolivia<sup>*</sup> | 2 marzo | 2004 A | 1° giugno | 2004 |
 | Bosnia e Erzegovina | 15 aprile | 2005 | 1° agosto | 2005 |
+| Brasile | 26 giugno | 2023 A | 1° ottobre | 2023 |
 | Bulgaria<sup>*</sup> | 17 giugno | 1994 | 1° ottobre | 1994 |
 | Canada | 13 maggio | 1985 | 1° settembre | 1985 |
 | Ceca, Repubblica <sup>a</sup> | 15 aprile | 1992 | 1° gennaio | 1993 |
@@ -322,6 +323,7 @@ Campo d’applicazione il 5 maggio 2020
 | Islanda<sup>*</sup> | 6 agosto | 1993 | 1° dicembre | 1993 |
 | Israele<sup>*</sup> | 24 settembre | 1997 A | 1° gennaio | 1998 |
 | Italia<sup>*</sup> | 30 giugno | 1989 | 1° ottobre | 1989 |
+| Kirghizistan | 22 aprile | 2024 A | 1° agosto | 2024 |
 | Lettonia<sup>*</sup> | 2 maggio | 1997 | 1° settembre | 1997 |
 | Liechtenstein<sup>*</sup> | 14 gennaio | 1998 | 1° maggio | 1998 |
 | Lituania<sup>*</sup> | 24 maggio | 1996 | 1° settembre | 1996 |
@@ -372,7 +374,7 @@ Campo d’applicazione il 5 maggio 2020
 | Ucraina<sup>*</sup> | 28 settembre | 1995 A | 1° gennaio | 1996 |
 | Ungheria<sup>*</sup> | 13 luglio | 1993 | 1° novembre | 1993 |
 | Venezuela | 11 giugno | 2003 A | 1° ottobre | 2003 |
-| * Riserve e dichiarazioni.** Obiezioni.Le riserve, dichiarazioni e obiezioni non sono pubblicate nella RU, eccetto le riserve e dichiarazioni della Svizzera. I testi, francese ed inglese, possono essere consultati sul sito Internet del Consiglio d’Europa: www.coe.int > Explorer > Bureau des Traités > Liste complète, oppure ottenuti presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna. |  |  |  |  |
+| * Riserve e dichiarazioni.[tab] Le riserve e le dichiarazioni non sono pubblicate nella RU, eccetto quelle della Svizzera. Il testo, in francese e inglese, può essere consultato sul sito Internet del Consiglio d’Europa: www.coe.int > Ufficio trattati > Lista completa oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.** Obiezioni.Le riserve, dichiarazioni e obiezioni non sono pubblicate nella RU, eccetto le riserve e dichiarazioni della Svizzera. I testi, francese ed inglese, possono essere consultati sul sito Internet del Consiglio d’Europa: www.coe.int > Explorer > Bureau des Traités > Liste complète, oppure ottenuti presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna. |  |  |  |  |
 | <sup>a</sup> Data di deposito dello strumento di ratificazione della Cecoslovacchia |  |  |  |  |
 
 Riserve e dichiarazioni
