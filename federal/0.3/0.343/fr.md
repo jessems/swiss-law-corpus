@@ -4,8 +4,8 @@ sr: "0.343"
 eli: "https://fedlex.data.admin.ch/eli/cc/1988/761_761_761"
 title: "Convention du 21 mars 1983 sur le transfèrement des personnes condamnées"
 lang: "fr"
-version: "2020-05-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/761_761_761/20200505/fr/xml/fedlex-data-admin-ch-eli-cc-1988-761_761_761-20200505-fr-xml-8.xml"
+version: "2026-05-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/761_761_761/20260520/fr/xml/fedlex-data-admin-ch-eli-cc-1988-761_761_761-20260520-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Convention <br>sur le transfèrement des personnes condamnées
 
 Conclue à Strasbourg le 21 mars 1983<br>Approuvée par l’Assemblée fédérale le 18 juin 1987[^1]<br>Instrument de ratification déposé par la Suisse le 15 janvier 1988<br>Entrée en vigueur pour la Suisse le 1<sup>er</sup> mai 1988
 
-(État le 5 mai 2020)
+(État le 20 mai 2026)
 
 Les États membres du Conseil de l’Europe <br>et<br>les autres États, signataires de la présente Convention,
 
@@ -283,7 +283,7 @@ Fait à Strasbourg, le 21 mars 1983, en français et en anglais, les deux textes
 
 (Suivent les signatures)
 
-Champ d’application le 5 mai 2020
+Champ d’application le 20 mai 2026
 
 | États parties | Ratification<br>Adhésion (A)<br>Déclaration de succession (S) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
@@ -296,8 +296,9 @@ Champ d’application le 5 mai 2020
 | Azerbaïdjan* | 25 janvier | 2001 | 1<sup>er</sup> mai | 2001 |
 | Bahamas* | 12 novembre | 1991 A | 1<sup>er</sup> mars | 1992 |
 | Belgique* | 6 août | 1990 | 1<sup>er</sup> décembre | 1990 |
-| Bolivie* | 26 février | 2004 A | 1<sup>er</sup> juin | 2004 |
+| Bolivie* | 2 mars | 2004 A | 1<sup>er</sup> juin | 2004 |
 | Bosnie et Herzégovine | 15 avril | 2005 | 1<sup>er</sup> août | 2005 |
+| Brésil | 26 juin | 2023 A | 1<sup>er</sup> octobre | 2023 |
 | Bulgarie* | 17 juin | 1994 | 1<sup>er</sup> octobre | 1994 |
 | Canada | 13 mai | 1985 | 1<sup>er</sup> septembre | 1985 |
 | Chili | 30 juillet | 1998 A | 1<sup>er</sup> novembre | 1998 |
@@ -324,6 +325,7 @@ Champ d’application le 5 mai 2020
 | Israël* | 24 septembre | 1997 A | 1<sup>er</sup> janvier | 1998 |
 | Italie* | 30 juin | 1989 | 1<sup>er</sup> octobre | 1989 |
 | Japon* | 17 février | 2003 A | 1<sup>er</sup> juin | 2003 |
+| Kirghizistan | 22 avril | 2024 A | 1<sup>er</sup> août | 2024 |
 | Lettonie* | 2 mai | 1997 | 1<sup>er</sup> septembre | 1997 |
 | Liechtenstein* | 14 janvier | 1998 | 1<sup>er</sup> mai | 1998 |
 | Lituanie* | 24 mai | 1996 | 1<sup>er</sup> septembre | 1996 |
@@ -372,7 +374,7 @@ Champ d’application le 5 mai 2020
 | Turquie* | 3 septembre | 1987 | 1<sup>er</sup> janvier | 1988 |
 | Ukraine* | 28 septembre | 1995 A | 1<sup>er</sup> janvier | 1996 |
 | Venezuela | 11 juin | 2003 A | 1<sup>er</sup> octobre | 2003 |
-| * Réserves et déclarations.** [tab]Ojections.Les réserves, déclarations et objections, à l’exception des réserves et déclarations de la Suisse, ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet du Conseil de l’Europe: www.coe.int > Explorer > Bureau des Traités > Liste complète, ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.<sup>a</sup> Date du dépôt de l’instrument de ratification par la Tchécoslovaquie. |  |  |  |  |
+| * Réserves et déclarations.Les réserves et déclarations ne sont pas publiées au RO, à l’exception de celles de la Suisse. Les textes en français et en anglais pourront être consultés à l’adresse du site Internet du Conseil de l’Europe: www.coe.int > Bureau des traités > Liste complète ou obtenus à la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.** [tab]Ojections.<sup>a</sup> Date du dépôt de l’instrument de ratification par la Tchécoslovaquie. |  |  |  |  |
 
 Réserves et déclarations
 
