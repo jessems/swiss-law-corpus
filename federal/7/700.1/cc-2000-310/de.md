@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2000/310"
 title: "Raumplanungsverordnung vom 28. Juni 2000 (RPV)"
 short: "RPV"
 lang: "de"
-version: "2026-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/310/20260101/de/xml/fedlex-data-admin-ch-eli-cc-2000-310-20260101-de-xml-2.xml"
+version: "2026-05-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2000/310/20260520/de/xml/fedlex-data-admin-ch-eli-cc-2000-310-20260520-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Raumplanungsverordnung
 
 (RPV)
 
-vom 28. Juni 2000 (Stand am 1. Januar 2026)
+vom 28. Juni 2000 (Stand am 20. Mai 2026)
 
 Der Schweizerische Bundesrat,
 
@@ -385,7 +385,7 @@ Fruchtfolgeflächen dürfen nur eingezont werden, wenn:
 
 ## 3. Abschnitt:[^21] Energieerzeugungs- und Infrastrukturanlagen[^22]
 
-###### Art. 32 <sup>bi</sup><sup>s</sup>[^23]Bündelung von Infrastrukturanlagen (Art. 24<sup>bis</sup> Abs. 1 RPG)
+###### Art. 32<sup>bis</sup>[^23] Bündelung von Infrastrukturanlagen (Art. 24<sup>bis</sup> Abs. 1 RPG)
 
 <sup>1</sup> Infrastrukturanlagen sind soweit möglich und zweckmässig zu bündeln oder zusammenzulegen und an möglichst unempfindlichen Standorten vorzusehen. Kulturland ist zu schonen.
 
@@ -734,7 +734,7 @@ Ob die Identität der Baute oder Anlage im Wesentlichen gewahrt bleibt, ist unte
 
 <sup>4</sup> Eine Baute oder Anlage darf nur wieder aufgebaut werden, wenn sie im Zeitpunkt der Zerstörung oder des Abbruchs noch bestimmungsgemäss nutzbar war und an ihrer Nutzung ein ununterbrochenes Interesse besteht. Das Gebäudevolumen darf nur so weit wieder aufgebaut werden, dass es die nach Absatz 3 Buchstabe b zulässige Fläche umfassen kann. Der Standort der Ersatzbaute oder -anlage darf von demjenigen der früheren Baute oder Anlage geringfügig abweichen, wenn es dafür objektive Gründe gibt.[^70]
 
-<sup>5</sup> Solaranlagen nach Artikel 18*a* Absatz 1 RPG sind bei der Beurteilung nach Artikel 24*c* RPG unbeachtlich. Eine für eine energetische Sanierung notwendige Aussenisolation oder eine für die Isolierung notwendige Anhebung des Daches darf samt allfälliger Solaranlage bewilligt werden, auch wenn damit die Grenzen nach Absatz 3 Buchstabe a oder b überschritten werden. Sie allein führen nicht dazu, dass Absatz 3 Buchstabe b statt Absatz 3 Buchstabe a anzuwenden wäre[^71]
+<sup>5</sup> Solaranlagen nach Artikel 18*a* Absatz 1 RPG sind bei der Beurteilung nach Artikel 24*c* RPG unbeachtlich. Eine für eine energetische Sanierung notwendige Aussenisolation oder eine für die Isolierung notwendige Anhebung des Daches darf samt allfälliger Solaranlage bewilligt werden, auch wenn damit die Grenzen nach Absatz 3 Buchstabe a oder b überschritten werden. Sie allein führen nicht dazu, dass Absatz 3 Buchstabe b statt Absatz 3 Buchstabe a anzuwenden wäre.[^71]
 
 ###### Art. 42a[^72] Änderung neurechtlicher landwirtschaftlicher Wohnbauten (Art. 24d Abs. 1 RPG)[^73]
 
@@ -978,7 +978,7 @@ In folgenden Kantonen ist die Ausscheidung neuer Bauzonen gestützt auf Artikel 
 [^68]: Fassung gemäss Ziff. I der V vom 15. Okt. 2025, in Kraft seit 1. Jan. 2026 (AS 2025 659).
 [^69]: Fassung gemäss Ziff. I der V vom 10. Okt. 2012, in Kraft seit 1. Nov. 2012 (AS 2012 5537).
 [^70]: Fassung gemäss Ziff. I der V vom 15. Okt. 2025, in Kraft seit 1. Jan. 2026 (AS 2025 659).
-[^71]: Eingefügt durch Ziff. I der V vom 3. Juni 2022 (AS 2022 357). Fassung gemäss Ziff. I der V vom 15. Okt. 2025, in Kraft seit 1. Jan. 2026 (AS 2025 659).
+[^71]: Eingefügt durch Ziff. I der V vom 3. Juni 2022 (AS 2022 357). Fassung gemäss Ziff. I der V vom 15. Okt. 2025, in Kraft seit 1. Jan. 2026 (AS 2025 659). Die Berichtigung vom 20. Mai 2026 betrifft nur den französischen Text (AS 2026 227).
 [^72]: Eingefügt durch Ziff. I der V vom 21. Mai 2003, in Kraft seit 1. Juli 2003 (AS 2003 1489).
 [^73]: Fassung gemäss Ziff. I der V vom 10. Okt. 2012, in Kraft seit 1. Nov. 2012 (AS 2012 5537).
 [^74]: Fassung gemäss Ziff. I der V vom 15. Okt. 2025, in Kraft seit 1. Jan. 2026 (AS 2025 659).
