@@ -4,8 +4,8 @@ sr: "0.456"
 eli: "https://fedlex.data.admin.ch/eli/cc/1994/919_919_919"
 title: "Convenzione europea del 13 novembre 1987 per la protezione degli animali da compagnia"
 lang: "it"
-version: "2017-08-10"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/919_919_919/20170810/it/xml/fedlex-data-admin-ch-eli-cc-1994-919_919_919-20170810-it-xml-6.xml"
+version: "2026-05-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/919_919_919/20260520/it/xml/fedlex-data-admin-ch-eli-cc-1994-919_919_919-20260520-it-xml.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Convenzione europea<br>per la protezione degli animali da compagnia
 
 Conclusa a Strasburgo il 13 novembre 1987<br>Approvata dall’Assemblea federale il 17 giugno 1993[^1] <br>Istrumento di ratificazione depositato dalla Svizzera il 3 novembre 1993<br>Entrata in vigore per la Svizzera il 1° giugno 1994
 
-(Stato 10 agosto 2017)
+(Stato 20 maggio 2026)
 
 Preambolo
 
@@ -224,7 +224,7 @@ Le Parti si impegnano a promuovere lo sviluppo di programmi d’informazione e d
 - a) l’addestramento di animali da compagnia a fini commerciali o di competizione, da effettuarsi da parte di persone con nozioni e competenze specifiche;
 - b)
   la necessità di scoraggiare:
-  - i) il dono di animali da compagnia ai minori di 16 anni senza l’espresso consenso dei loro genitori o di altre persone che esercitano la responsabilità parentale;
+  - i) il dono di animali da compagnia ai minori di 16 anni senza l’espresso consenso dei loro genitori o di altre persone che esercitano la responsabilità parentale,
   - ii) il dono di animali da compagnia come premio, ricompensa, o omaggio;
   - iii) la procreazione non pianificata di animali da compagnia;
 - c) le eventuali conseguenze negative per la salute ed il benessere degli animali selvatici, del loro acquisto o inserimento come animali da compagnia;
@@ -307,10 +307,11 @@ Fatto a Strasburgo il 13 novembre 1987 in francese ed in inglese, i due testi fa
 
 (Seguono le firme)
 
-Campo d’applicazione il 10 agosto 2017
+Campo d’applicazione il 20 maggio 2026
 
 | Stati partecipanti | Ratifica |  | Entrata in vigore |  |
 |---|---|---|---|---|
+| Andorra | 18 ottobre | 2022 | 1° maggio | 2023 |
 | Austria | 10 agosto | 1999 | 1° marzo | 2000 |
 | Azerbaigian<sup>*</sup> | 19 ottobre | 2007 | 1° maggio | 2008 |
 | Belgio | 20 dicembre | 1991 | 1° luglio | 1992 |
@@ -325,7 +326,9 @@ Campo d’applicazione il 10 agosto 2017
 | Lettonia<sup>*</sup> | 22 ottobre | 2010 | 1° maggio | 2011 |
 | Lituania | 19 maggio | 2004 | 1° dicembre | 2004 |
 | Lussemburgo | 25 ottobre | 1991 | 1° maggio | 1992 |
+| Moldova | 26 febbraio | 2025 | 1° settembre | 2025 |
 | Norvegia | 3 febbraio | 1988 | 1° maggio | 1992 |
+| Paesi Bassi* | 15 dicembre | 2022 | 1° luglio | 2023 |
 | Portogallo<sup>*</sup> | 28 giugno | 1993 | 1° gennaio | 1994 |
 | Repubblica Ceca<sup>*</sup> | 23 settembre | 1998 | 24 marzo | 1999 |
 | Romania | 6 agosto | 2004 | 1° marzo | 2005 |
@@ -335,9 +338,7 @@ Campo d’applicazione il 10 agosto 2017
 | Svizzera | 3 novembre | 1993 | 1° giugno | 1994 |
 | Turchia | 28 novembre | 2003 | 1° giugno | 2004 |
 | Ucraina | 9 gennaio | 2014 | 1° agosto | 2014 |
-| * Riserve e dichiarazioni.Le riserve e dichiarazioni non sono pubblicate nella RU. Il testo, in francese e inglese, può essere consultato sul sito Internet del Consiglio d’Europa: http://conventions.coe.int oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna. |  |  |  |  |
-| <sup>a</sup> Non si applica alle isole Faroe e alla Groenlandia. |  |  |  |  |
-| <sup>b</sup> La Conv. si applica al territorio della Repubblica francese, ad eccezione della Nuova Caledonia, della Polinesia francese e delle terre australi ed antartiche francesi |  |  |  |  |
+| * Riserve e dichiarazioni.Le riserve e le dichiarazioni non sono pubblicate nella RU. Il testo, in francese e inglese, può essere consultato sul sito Internet del Consiglio d’Europa: www.coe.int > Ufficio trattati > Lista completa oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione dei trattati internazionali, 3003 Berna.<sup>a</sup> Non si applica alle isole Faroe e alla Groenlandia.<sup>b</sup> La Conv. si applica al territorio della Repubblica francese, ad eccezione della Nuova Caledonia, della Polinesia francese e delle terre australi ed antartiche francesi |  |  |  |  |
 
 [^1]: Art. 1 cpv. 1 lett. c del DF del 17 giu. 1993 (RU 1994 918).
 [^2]: RS 0.192.030

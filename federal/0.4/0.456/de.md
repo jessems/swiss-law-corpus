@@ -4,8 +4,8 @@ sr: "0.456"
 eli: "https://fedlex.data.admin.ch/eli/cc/1994/919_919_919"
 title: "Europäisches Übereinkommen vom 13. November 1987 zum Schutz von Heimtieren"
 lang: "de"
-version: "2017-08-10"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/919_919_919/20170810/de/xml/fedlex-data-admin-ch-eli-cc-1994-919_919_919-20170810-de-xml-6.xml"
+version: "2026-05-20"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/919_919_919/20260520/de/xml/fedlex-data-admin-ch-eli-cc-1994-919_919_919-20260520-de-xml.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Europäisches Übereinkommen <br>zum Schutz von Heimtieren
 
 Abgeschlossen in Strassburg am 13. November 1987 <br>Von der Bundesversammlung genehmigt am 17. Juni 1993[^1] <br>Schweizerische Ratifikationsurkunde hinterlegt am 3. November 1993 <br>Inkrafttreten für die Schweiz am 1. Juni 1994
 
-(Stand am 10. August 2017)
+(Stand am 20. Mai 2026)
 
 *Präambel*
 
@@ -306,10 +306,11 @@ Geschehen zu Strassburg am 13. November 1987 in englischer und französischer Sp
 
 (Es folgen die Unterschriften)
 
-Geltungsbereich am 10. August 2017
+Geltungsbereich am 20. Mai 2026
 
 | Vertragsstaaten | Ratifikation |  | Inkrafttreten |  |
 |---|---|---|---|---|
+| Andorra | 18. Oktober | 2022 | 1. Mai | 2023 |
 | Aserbaidschan* | 19. Oktober | 2007 | 1. Mai | 2008 |
 | Belgien | 20. Dezember | 1991 | 1. Juli | 1992 |
 | Bulgarien | 20. Juli | 2004 | 1. Februar | 2005 |
@@ -322,6 +323,8 @@ Geltungsbereich am 10. August 2017
 | Lettland* | 22. Oktober | 2010 | 1. Mai | 2011 |
 | Litauen | 19. Mai | 2004 | 1. Dezember | 2004 |
 | Luxemburg | 25. Oktober | 1991 | 1. Mai | 1992 |
+| Moldau | 26. Februar | 2025 | 1. September | 2025 |
+| Niederlande* | 15. Dezember | 2022 | 1. Juli | 2023 |
 | Norwegen | 3. Februar | 1988 | 1. Mai | 1992 |
 | Österreich | 10. August | 1999 | 1. März | 2000 |
 | Portugal* | 28. Juni | 1993 | 1. Januar | 1994 |
@@ -334,7 +337,7 @@ Geltungsbereich am 10. August 2017
 | Türkei | 28. November | 2003 | 1. Juni | 2004 |
 | Ukraine | 9. Januar | 2014 | 1. August | 2014 |
 | Zypern | 9. Dezember | 1993 | 1. Juli | 1994 |
-| * Vorbehalte und Erklärungen.Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen und englischen Texte können auf der Internetseite des Europarates: http://conventions.coe.int eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden. |  |  |  |  |
+| * Vorbehalte und Erklärungen.Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen und englischen Texte können auf der Internetseite des Europarates: www.coe.int > Vertragsbüro > Gesamtverzeichnis eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden. |  |  |  |  |
 | <sup>a</sup> Das Übereink. gilt nicht für Färöer und Grönland. |  |  |  |  |
 | <sup>b</sup> Das Übereink. gilt für das Hoheitsgebiet der Französischen Republik mit Ausnahme von Neukaledonien, Französisch-Polynesien und die Französischen Süd- und Antarktis-Gebiete. |  |  |  |  |
 
