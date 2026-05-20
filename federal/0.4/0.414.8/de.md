@@ -4,8 +4,8 @@ sr: "0.414.8"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/423"
 title: "Übereinkommen vom 11. April 1997 über die Anerkennung von Qualifikationen im Hochschulbereich in der europäischen Region"
 lang: "de"
-version: "2018-08-21"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/423/20180821/de/xml/fedlex-data-admin-ch-eli-cc-2002-423-20180821-de-xml-2.xml"
+version: "2026-05-21"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/423/20260521/de/xml/fedlex-data-admin-ch-eli-cc-2002-423-20260521-de-xml.xml"
 format: "akn"
 ---
 
@@ -23,7 +23,7 @@ Unterzeichnet von der Schweiz am 24. März 1998<sup>[^1]</sup>
 
 In Kraft getreten für die Schweiz am 1. Februar 1999
 
-(Stand am 21. August 2018)
+(Stand am 21. Mai 2026)
 
 Die Vertragsparteien dieses Übereinkommens,
 
@@ -240,7 +240,7 @@ Gegebenenfalls reicht es aus, wenn eine Vertragspartei es einer Person, die eine
 Insbesondere erleichtert jede Vertragspartei die Anerkennung von Studienzeiten, wenn
 
 - a) zwischen der für die entsprechende Studienzeit verantwortlichen Hochschuleinrichtung oder zuständigen Behörde einerseits und der für die angestrebte Anerkennung verantwortlichen Hochschuleinrichtung oder zuständigen Behörde andererseits zuvor eine diesbezügliche Vereinbarung geschlossen worden ist und
-- a) die Hochschuleinrichtung, an der die Studienzeit abgeschlossen worden ist, ein Zeugnis oder einen Nachweis der Studienleistungen ausgestellt hat, aus dem hervorgeht, dass der Studierende die für die betreffende Studienzeit festgelegten Voraussetzungen erfüllt hat.
+- die Hochschuleinrichtung, an der die Studienzeit abgeschlossen worden ist, ein Zeugnis oder einen Nachweis der Studienleistungen ausgestellt hat, aus dem hervorgeht, dass der Studierende die für die betreffende Studienzeit festgelegten Voraussetzungen erfüllt hat.
 
 # Abschnitt VI: Anerkennung von Hochschulqualifikationen
 
@@ -484,7 +484,7 @@ Geschehen zu Lissabon am 11. April 1997 in englischer, französischer, russische
 
 (Es folgen die Unterschriften)
 
-Geltungsbereich am 21. August 2018
+Geltungsbereich am 21. Mai 2026
 
 | Vertragsstaaten | Ratifikation Beitritt (B) Nachfolgeerklärung (N) Unterzeichnet ohne Ratifikationsvorbehalt (U) |  | Inkrafttreten |  |
 |---|---|---|---|---|
@@ -503,6 +503,7 @@ Geltungsbereich am 21. August 2018
 | Finnland | 21. Januar | 2004 | 1. März | 2004 |
 | Frankreich | 4. Oktober | 1999 | 1. Dezember | 1999 |
 | Georgien | 13. Oktober | 1999 | 1. Dezember | 1999 |
+| Griechenland* | 13. September | 2024 B | 1. November | 2024 |
 | Heiliger Stuhl<sup>*</sup> | 28. Februar | 2001 | 1. April | 2001 |
 | Irland | 8. März | 2004 U | 1. Mai | 2004 |
 | Island | 21. März | 2001 | 1. Mai | 2001 |
@@ -517,12 +518,13 @@ Geltungsbereich am 21. August 2018
 | Litauen | 17. Dezember | 1998 | 1. Februar | 1999 |
 | Luxemburg | 4. Oktober | 2000 | 1. Dezember | 2000 |
 | Malta | 16. November | 2005 | 1. Januar | 2006 |
-| Mazedonien<sup>*</sup> | 29. November | 2002 | 1. Januar | 2003 |
 | Moldau | 23. September | 1999 | 1. November | 1999 |
+| Monaco | 6. März | 2023 B | 1. Mai | 2023 |
 | Montenegro | 6. Juni | 2006 N | 6. Juni | 2006 |
 | Neuseeland <sup>b</sup> | 4. Dezember | 2007 B | 1. Februar | 2008 |
 | Niederlande <sup>c</sup> | 19. März | 2008 | 1. Mai | 2008 |
-| Karibische Gebiete (Bonaire, Sint Eustatius und Saba) | 7. September | 2011 | 1. November | 2011 |
+| Karibische Gebiete (Bonaire, <br> Sint Eustatius und Saba) | 7. September | 2011 | 1. November | 2011 |
+| Nordmazedonien<sup>*</sup> | 29. November | 2002 | 1. Januar | 2003 |
 | Norwegen | 29. April | 1999 | 1. Juni | 1999 |
 | Österreich<sup>*</sup> | 3. Februar | 1999 | 1. April | 1999 |
 | Polen | 17. März | 2004 | 1. Mai | 2004 |
@@ -539,12 +541,13 @@ Geltungsbereich am 21. August 2018
 | Tadschikistan | 28. März | 2012 | 1. Mai | 2012 |
 | Tschechische Republik<sup>*</sup> | 15. Dezember | 1999 | 1. Februar | 2000 |
 | Türkei<sup>*</sup> | 8. Januar | 2007 | 1. März | 2007 |
+| Turkmenistan | 15. Februar | 2023 B | 1. April | 2023 |
 | Ukraine | 14. April | 2000 | 1. Juni | 2000 |
 | Ungarn | 4. Februar | 2000 | 1. April | 2000 |
 | Vereinigtes Königreich | 23. Mai | 2003 | 1. Juli | 2003 |
 | Insel Man | 23. Mai | 2003 | 1. Juli | 2003 |
 | Zypern | 21. November | 2001 | 1. Januar | 2002 |
-| * Vorbehalte und Erklärungen (die Erklärungen aller Vertragsstaaten über die zuständigen Anerkennungsbehörden und die nationalen Informationszentren, gemäss Art. II.2 und IX.2, sind im oben erwähnten Geltungsbereich nicht mit *aufgeführt).Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme jener der Schweiz. Die französischen und englischen Texte können auf der Internetseite des Europarates: http://conventions.coe.int eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.<sup>a</sup>Das Übereinkommen gilt nicht für die Färöer und Grönland.<sup>b</sup>Das Übereinkommen gilt nicht für Tokelau.<sup>c</sup>Für das Königreich in Europa. |  |  |  |  |
+| * Vorbehalte und Erklärungen (die Erklärungen aller Vertragsstaaten über die zuständigen Anerkennungsbehörden und die nationalen Informationszentren, gemäss Art. II.2 und IX.2, sind im oben erwähnten Geltungsbereich nicht mit *aufgeführt).Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme jener der Schweiz. Die französischen und englischen Texte können auf der Internetseite des Europarates: www.coe.int > Vertragsbüro > Gesamtverzeichnis eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.<sup>a</sup> Das Übereinkommen gilt nicht für die Färöer und Grönland.<sup>b</sup> Das Übereinkommen gilt nicht für Tokelau.<sup>c</sup> Für das Königreich in Europa. |  |  |  |  |
 
 Erklärungen
 
@@ -556,15 +559,15 @@ Die Schweizerische Zentralstelle für Hochschulwesen (SZfH) <br>Informationsstel
 
 liefert Informationen über die für die verschiedenen Arten von Entscheidungen in Anerkennungsfällen zuständigen Behörden.
 
-Diese Informationen sind auf der Website verfügbar: www.szfh.ch
+Diese Informationen sind auf der Website verfügbar: www.swissuniversities.ch
 
 Das Nationale Informationszentrum der Schweiz ist die:
 
-Schweizerische Zentralstelle für Hochschulwesen (SZfH) <br>Informationsstelle für Anerkennungsfragen (Swiss ENIC) <br>Sennweg 2 <br>CH-3012 Bern <br>Tel.: +41 (0)31 306 60 33/32 <br>Fax: +41 (0)31 302 68 11 <br>www.szfh.ch.
+Schweizerische Zentralstelle für Hochschulwesen (SZfH) <br>Informationsstelle für Anerkennungsfragen (Swiss ENIC) <br>Sennweg 2 <br>CH-3012 Bern <br>Tel.: +41 (0)31 306 60 33/32 <br>Fax: +41 (0)31 302 68 11 <br>www.swissuniversities.ch
 
 Aufgrund einer Reorganisation der Rektorenkonferenz der Schweizer Universitäten (CRUS) wurde die Schweizerische Zentralstelle für Hochschulwesen aufgelöst und ins Generalsekretariat der Konferenz integriert. Folglich lautet die Adresse der Nationalen Informationsstelle wie folgt:
 
-Rektorenkonferenz der Schweizer Universitäten (CRUS) <br>Informationsstelle für Anerkennungsfragen (Swiss ENIC) <br>Sennweg 2 <br>CH-3012 Bern <br>Internet: www.crus.ch.
+Rektorenkonferenz der Schweizer Universitäten (CRUS) <br>Informationsstelle für Anerkennungsfragen (Swiss ENIC) <br>Sennweg 2 <br>CH-3012 Bern <br>Internet: www . crus.ch
 
 [^1]: Ohne Ratifikationsvorbehalt.
 [^2]: SR 0.414.1

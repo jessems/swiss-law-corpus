@@ -4,26 +4,22 @@ sr: "0.414.8"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/423"
 title: "Convenzione n. 165 dell' 11 aprile 1997 sul riconoscimento delle qualifiche relative all'insegnamento superiore nella regione europea"
 lang: "it"
-version: "2018-08-21"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/423/20180821/it/xml/fedlex-data-admin-ch-eli-cc-2002-423-20180821-it-xml-2.xml"
+version: "2026-05-21"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/423/20260521/it/xml/fedlex-data-admin-ch-eli-cc-2002-423-20260521-it-xml.xml"
 format: "akn"
 ---
 
 0.414.8
 
-RU **2002** 2870
+<sup></sup> RU **2002** 2870
 
 Traduzione
 
 Convenzione <br>sul riconoscimento delle qualifiche<br>relative all’insegnamento superiore nella regione europea
 
-Concluso a Lisbona l’11 aprile 1997
+Concluso a Lisbona l’11 aprile 1997<br>Firmato dalla Svizzera il 24 marzo 1998[^1]<br>Entrato in vigore per la Svizzera il 1° febbraio 1999
 
-Firmato dalla Svizzera il 24 marzo 1998[^1]
-
-Entrato in vigore per la Svizzera il 1° febbraio 1999
-
-(Stato 21 agosto 2018)
+(Stato 21 maggio 2026)
 
 Le Parti della presente Convenzione
 
@@ -484,9 +480,9 @@ Fatto a Lisbona, l’11 aprile 1997, in inglese, francese, russo e spagnolo, i q
 
 (*Seguono le firme*)
 
-Campo d’applicazione il 21 agosto 2018
+Campo d’applicazione il 21 maggio 2026
 
-| Stati partecipanti | Ratifica Adesione (A) Dichiarazione di successione (S) Firmato senza riserva di ratificazione (F) |  | Entrata in vigore |  |
+| Stati partecipanti | Ratifica<br>Adesione (A)<br>Dichiarazione di successione (S)<br>Firmato senza riserva di ratificazione (F) |  | Entrata in vigore |  |
 |---|---|---|---|---|
 | Albania | 6 marzo | 2002 | 1° maggio | 2002 |
 | Andorra | 22 aprile | 2008 A | 1° giugno | 2008 |
@@ -508,6 +504,7 @@ Campo d’applicazione il 21 agosto 2018
 | Francia | 4 ottobre | 1999 | 1° dicembre | 1999 |
 | Georgia | 13 ottobre | 1999 | 1° dicembre | 1999 |
 | Germania<sup>*</sup> | 23 agosto | 2007 | 1° ottobre | 2007 |
+| Grecia* | 13 settembre | 2024 A | 1° novembre | 2024 |
 | Irlanda | 8 marzo | 2004 F | 1° maggio | 2004 |
 | Islanda | 21 marzo | 2001 | 1° maggio | 2001 |
 | Israele | 12 luglio | 2007 | 1° settembre | 2007 |
@@ -518,9 +515,10 @@ Campo d’applicazione il 21 agosto 2018
 | Liechtenstein<sup>*</sup> | 1° febbraio | 2000 A | 1° aprile | 2000 |
 | Lituania | 17 dicembre | 1998 | 1° febbraio | 1999 |
 | Lussemburgo | 4 ottobre | 2000 | 1° dicembre | 2000 |
-| Macedonia<sup>*</sup> | 29 novembre | 2002 | 1° gennaio | 2003 |
+| Macedonia del Nord<sup>*</sup> | 29 novembre | 2002 | 1° gennaio | 2003 |
 | Malta | 16 novembre | 2005 | 1° gennaio | 2006 |
 | Moldova | 23 settembre | 1999 | 1° novembre | 1999 |
+| Monaco | 6 marzo | 2023 A | 1° maggio | 2023 |
 | Montenegro | 6 giugno | 2006 S | 6 giugno | 2006 |
 | Norvegia | 29 aprile | 1999 | 1° giugno | 1999 |
 | Nuova Zelanda <sup>b</sup> | 4 dicembre | 2007 A | 1° febbraio | 2008 |
@@ -542,12 +540,10 @@ Campo d’applicazione il 21 agosto 2018
 | Svizzera<sup>*</sup> | 24 marzo | 1998 F | 1° febbraio | 1999 |
 | Tagikistan | 28 marzo | 2012 | 1° maggio | 2012 |
 | Turchia<sup>*</sup> | 8 gennaio | 2007 | 1° marzo | 2007 |
+| Turkmenistan | 15 febbraio | 2023 A | 1° aprile | 2023 |
 | Ucraina | 14 aprile | 2000 | 1° giugno | 2000 |
 | Ungheria | 4 febbraio | 2000 | 1° aprile | 2000 |
-| * Riserve e dichiarazioni (gli * del campo d’applicazione non comprendono le dichiarazioni di tutti gli Stati partecipanti relative alle autorità competenti in materia di riconoscimento e di centri nazionali di informazione conformemente all’art. II.2 e IX.2 della Convenzione). Le riserve e le dichiarazioni non sono pubblicate nella RU, eccetto quelle della Svizzera. Il testo, in francese e inglese, può essere consultato sul sito internet del Consiglio d’Europa: http://conventions.coe.int oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna. |  |  |  |  |
-| <sup>a</sup>La Conv. non si applica alle Isole Faeröer e alla Groenlandia. |  |  |  |  |
-| <sup>b</sup> La Conv. non si applica a Tokelau. |  |  |  |  |
-| <sup>c</sup> Per il Regno in Europa. |  |  |  |  |
+| * Riserve e dichiarazioni (gli * del campo d’applicazione non comprendono le dichiarazioni di tutti gli Stati partecipanti relative alle autorità competenti in materia di riconoscimento e di centri nazionali di informazione conformemente all’art. II.2 e IX.2 della Convenzione).Le riserve e le dichiarazioni non sono pubblicate nella RU, eccetto quelle della Svizzera. Il testo, in francese e inglese, può essere consultato sul sito Internet del Consiglio d’Europa: https://www.coe.int > Ufficio trattati > Lista completa oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.<sup>a</sup> La Conv. non si applica alle Isole Faeröer e alla Groenlandia.<sup>b</sup> La Conv. non si applica a Tokelau.<sup>c</sup> Per il Regno in Europa. |  |  |  |  |
 
 Dichiarazioni
 
@@ -569,7 +565,7 @@ Fax +41 (0)31 302 68 11
 
 fornisce informazioni sulle autorità competenti per adottare i vari tipi di decisione in materia di riconoscimento.
 
-Queste informazioni sono disponibili all’indirizzo www.szfh.ch
+Queste informazioni sono disponibili all’indirizzo www.swissuniversities.ch
 
 Il centro nazionale di informazione è il seguente:
 
@@ -585,7 +581,7 @@ Tel. +41 (0)31 306 60 33/32
 
 Fax +41 (0)31 302 68 11
 
-www.szfh.ch
+www.swissuniversities.ch
 
 In seguito a una riorganizzazione della Conferenza dei Rettori delle Università Svizzere (CRUS), l’Ufficio centrale universitario svizzero è stato sciolto e integrato nella Segreteria generale della Conferenza. L’indirizzo del centro nazionale di informazione è pertanto il seguente:
 
@@ -597,7 +593,7 @@ Sennweg 2
 
 CH-3012 Berna
 
-Internet: www.crus.ch
+Internet: www.c r us.ch
 
 [^1]: Senza riserve di ratifica.
 [^2]: RS 0.414.1
