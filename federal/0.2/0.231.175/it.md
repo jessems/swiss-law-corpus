@@ -4,8 +4,8 @@ sr: "0.231.175"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/186"
 title: "Trattato di Marrakech del 27 giugno 2013 volto a facilitare l'accesso alle opere pubblicate per le persone non vedenti, con disabilità visive o con altre difficoltà nella lettura di testi a stampa (con Dichiarazioni concordate)"
 lang: "it"
-version: "2025-03-04"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/186/20250304/it/xml/fedlex-data-admin-ch-eli-cc-2020-186-20250304-it-xml.xml"
+version: "2026-05-21"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/186/20260521/it/xml/fedlex-data-admin-ch-eli-cc-2020-186-20260521-it-xml.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Trattato di Marrakech <br>volto a facilitare l’accesso alle opere pubblicate <
 
 Concluso a Marrakech il 27 giugno 2013<br>Approvato dall’Assemblea federale il 21 giugno 2019[^1]<br>Ratificato dalla Svizzera con strumento depositato l’11 febbraio 2020<br>Entrato in vigore per la Svizzera l’11 maggio 2020
 
-(Stato 4 marzo 2025)
+(Stato 21 maggio 2026)
 
 Le Parti contraenti,
 
@@ -284,12 +284,13 @@ In merito all’art. 10 par. 2
 
 Resta inteso che per le opere, anche in formato audio, che rientrano nella definizione di cui all’articolo 2 lettera a, le limitazioni e le eccezioni previste dal presente Trattato si applicano, in quanto compatibili, ai diritti affini necessari per produrne esemplari in formato accessibile, distribuirli e renderli disponibili ai beneficiari.
 
-Campo d’applicazione il 4 marzo 2025
+Campo d’applicazione il 21 maggio 2026
 
 | Stati partecipanti | Ratifica<br>Adesione (A) |  | Entrata in vigore |  |
 |---|---|---|---|---|
 | Afghanistan | 26 luglio | 2018 | 26 ottobre | 2018 |
 | Arabia Saudita | 21 novembre | 2018 A | 21 febbraio | 2019 |
+| Angola | 15 dicembre | 2025 A | 15 marzo | 2026 |
 | Argentina | 1° aprile | 2015 | 30 settembre | 2016 |
 | Armenia* | 1° giugno | 2022 A | 1° settembre | 2022 |
 | Australia* | 10 dicembre | 2015 | 30 settembre | 2016 |
@@ -310,19 +311,21 @@ Campo d’applicazione il 4 marzo 2025
 | Cile | 10 maggio | 2016 | 30 settembre | 2016 |
 | Cina* <sup>a</sup> | 5 febbraio | 2022 | 5 maggio | 2022 |
 | Hong Kong* | 5 febbraio | 2022 | 5 maggio | 2022 |
+| Colombia | 27 febbraio | 2025 | 27 maggio | 2025 |
 | Comore | 25 gennaio | 2021 | 25 aprile | 2021 |
 | Corea (Nord) | 19 febbraio | 2016 | 30 settembre | 2016 |
 | Corea (Sud) | 8 ottobre | 2015 | 30 settembre | 2016 |
 | Costa d’Avorio | 17 settembre | 2020 | 17 dicembre | 2020 |
 | Costa Rica | 9 ottobre | 2017 | 9 gennaio | 2018 |
+| Cuba | 4 marzo | 2026 A | 4 giugno | 2026 |
 | Dominicana, Repubblica* | 5 giugno | 2018 | 5 settembre | 2018 |
 | Ecuador | 29 giugno | 2016 | 30 settembre | 2016 |
 | El Salvador | 1° ottobre | 2014 | 30 settembre | 2016 |
 | Emirati Arabi Uniti | 15 ottobre | 2014 A | 30 settembre | 2016 |
 | Etiopia | 2 novembre | 2020 | 2 febbraio | 2021 |
 | Filippine | 18 dicembre | 2018 A | 18 marzo | 2019 |
-| Ghana | 11 maggio | 2018 | 11 agosto | 2018 |
 | Georgia* | 26 novembre | 2024 A | 26 febbraio | 2025 |
+| Ghana | 11 maggio | 2018 | 11 agosto | 2018 |
 | Giamaica | 28 maggio | 2024 A | 28 agosto | 2024 |
 | Giappone* | 1° ottobre | 2018 A | 1° gennaio | 2019 |
 | Giordania | 26 giugno | 2018 | 26 settembre | 2018 |
@@ -334,6 +337,7 @@ Campo d’applicazione il 4 marzo 2025
 | Islanda | 9 dicembre | 2021 A | 9 marzo | 2022 |
 | Isole Marshall | 8 febbraio | 2019 A | 8 maggio | 2019 |
 | Israele | 21 marzo | 2016 A | 30 settembre | 2016 |
+| Kazakistan | 14 aprile | 2025 A | 14 luglio | 2025 |
 | Kenya | 2 giugno | 2017 | 2 settembre | 2017 |
 | Kirghizistan | 15 maggio | 2017 A | 15 agosto | 2017 |
 | Kiribati | 31 luglio | 2019 A | 31 ottobre | 2019 |
@@ -349,6 +353,7 @@ Campo d’applicazione il 4 marzo 2025
 | Moldova | 19 febbraio | 2018 | 19 maggio | 2018 |
 | Mongolia | 23 settembre | 2015 | 30 settembre | 2016 |
 | Montenegro | 8 marzo | 2022 A | 8 giugno | 2022 |
+| Mozambico | 27 gennaio | 2026 | 27 aprile | 2026 |
 | Nicaragua | 16 gennaio | 2020 A | 16 aprile | 2020 |
 | Nigeria | 4 ottobre | 2017 | 4 gennaio | 2018 |
 | Norvegia | 31 agosto | 2021 | 30 novembre | 2021 |
@@ -392,7 +397,7 @@ Campo d’applicazione il 4 marzo 2025
 | Venezuela | 2 ottobre | 2019 A | 2 gennaio | 2020 |
 | Vietnam | 6 dicembre | 2022 A | 6 marzo | 2023 |
 | Zimbabwe | 12 settembre | 2019 | 12 dicembre | 2019 |
-| * Riserve e dichiarazioni.Riserve e dichiarazioni.Le riserve e le dichiarazioni non sono pubblicate nella RU, eccetto quelle della Svizzera. Il testo, in francese e inglese, può essere consultato sul sito Internet dell’Organizzazione mondiale della proprietà intellettuale (OMPI): www.wipo.int/treaties/fr/ip/marrakesh/ oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.<sup>a</sup> Il Trattato di Marrakech non si applica a Macao.[tab] |  |  |  |  |
+| * Riserve e dichiarazioni.Le riserve e le dichiarazioni non sono pubblicate nella RU, eccetto quelle della Svizzera. Il testo, in francese e inglese, può essere consultato sul sito Internet dell’Organizzazione mondiale della proprietà intellettuale (OMPI): www.wipo.int/treaties/fr/ip/marrakesh/ oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.<sup>a</sup> Il Trattato di Marrakech non si applica a Macao. |  |  |  |  |
 
 [^1]: Art. 1 cpv. del DF del 21 giu. 2019 (RU 2020 1013).
 [^2]: RS 0.109
