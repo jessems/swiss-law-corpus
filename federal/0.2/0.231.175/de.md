@@ -4,8 +4,8 @@ sr: "0.231.175"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/186"
 title: "Vertrag von Marrakesch vom 27. Juni 2013 über die Erleichterung des Zugangs zu veröffentlichten Werken für blinde, sehbehinderte oder sonst lesebehinderte Menschen (mit vereinbarten Erklärungen)"
 lang: "de"
-version: "2025-03-04"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/186/20250304/de/xml/fedlex-data-admin-ch-eli-cc-2020-186-20250304-de-xml.xml"
+version: "2026-05-21"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/186/20260521/de/xml/fedlex-data-admin-ch-eli-cc-2020-186-20260521-de-xml.xml"
 format: "akn"
 ---
 
@@ -25,7 +25,7 @@ Schweizerische Ratifikationsurkunde hinterlegt am 11. Februar 2020
 
 In Kraft getreten für die Schweiz am 11. Mai 2020
 
-(Stand am 4. März 2025)
+(Stand am 21. Mai 2026)
 
 Die Vertragsparteien,
 
@@ -290,11 +290,12 @@ Vereinbarte Erklärung zu Artikel 10 Absatz 2
 
 In Bezug auf Werke, die Werke im Sinne von Artikel 2 Buchstabe a) dieses Vertrags bilden, einschliesslich Werke in Audioformat, gelten die in diesem Vertrag vorgesehenen Beschränkungen und Ausnahmen *mutatis mutandis* und sofern für die Erstellung, Verbreitung und Bereitstellung des Werkexemplars in einer zugänglichen Form an die Begünstigten notwendig auch für die verwandten Schutzrechte.
 
-Geltungsbereich am 4. März 2025
+Geltungsbereich am 21. Mai 2026
 
 | Vertragsstaaten | Ratifikation Beitritt (B) |  | Inkrafttreten |  |
 |---|---|---|---|---|
 | Afghanistan | 26. Juli | 2018 | 26. Oktober | 2018 |
+| Angola | 15. Dezember | 2025 B | 15. März | 2026 |
 | Argentinien | 1. April | 2015 | 30. September | 2016 |
 | Armenien* | 1. Juni | 2022 B | 1. September | 2022 |
 | Aserbaidschan* | 24. September | 2018 B | 24. Dezember | 2018 |
@@ -333,13 +334,16 @@ Geltungsbereich am 4. März 2025
 | Kamerun | 5. Oktober | 2021 | 5. Januar | 2022 |
 | Kanada* | 30. Juni | 2016 B | 30. September | 2016 |
 | Kap Verde | 22. Februar | 2019 B | 22. Mai | 2019 |
+| Kasachstan | 14. April | 2025 B | 14. Juli | 2025 |
 | Katar | 24. Oktober | 2018 B | 24. Januar | 2019 |
 | Kenia | 2. Juni | 2017 | 2. September | 2017 |
 | Kirgisistan | 15. Mai | 2017 B | 15. August | 2017 |
 | Kiribati | 31. Juli | 2019 B | 31. Oktober | 2019 |
+| Kolumbien | 27. Februar | 2025 | 27. Mai | 2025 |
 | Komoren | 25. Januar | 2021 | 25. April | 2021 |
 | Korea (Nord-) | 19. Februar | 2016 | 30. September | 2016 |
 | Korea (Süd-) | 8. Oktober | 2015 | 30. September | 2016 |
+| Kuba | 4. März | 2026 B | 4. Juni | 2026 |
 | Lesotho | 30. April | 2018 B | 30. Juli | 2018 |
 | Liberia | 6. Oktober | 2016 B | 6. Januar | 2017 |
 | Liechtenstein | 22. September | 2021 B | 22. Dezember | 2021 |
@@ -353,6 +357,7 @@ Geltungsbereich am 4. März 2025
 | Moldau | 19. Februar | 2018 | 19. Mai | 2018 |
 | Mongolei | 23. September | 2015 | 30. September | 2016 |
 | Montenegro | 8. März | 2022 B | 8. Juni | 2022 |
+| Mosambik | 27. Januar | 2026 | 27. April | 2026 |
 | Neuseeland | 4. Oktober | 2019 B | 4. Januar | 2020 |
 | Cook-Inseln | 19. März | 2019 B | 19. Juni | 2019 |
 | Tokelau | 4. Oktober | 2019 B | 4. Januar | 2020 |

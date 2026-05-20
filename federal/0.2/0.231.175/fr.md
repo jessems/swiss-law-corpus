@@ -4,8 +4,8 @@ sr: "0.231.175"
 eli: "https://fedlex.data.admin.ch/eli/cc/2020/186"
 title: "Traité de Marrakech du 27 juin 2013 visant à faciliter l'accès des aveugles, des déficients visuels et des personnes ayant d'autres difficultés de lecture des textes imprimés aux uvres publiées (avec décl. communes)"
 lang: "fr"
-version: "2025-03-04"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/186/20250304/fr/xml/fedlex-data-admin-ch-eli-cc-2020-186-20250304-fr-xml.xml"
+version: "2026-05-21"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/186/20260521/fr/xml/fedlex-data-admin-ch-eli-cc-2020-186-20260521-fr-xml.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Traité de Marrakech <br>visant à faciliter l’accès des aveugles, des défic
 
 Conclu à Marrakech le 27 juin 2013<br>Approuvé par l’Assemblée fédérale le 21 juin 2019[^1]<br>Instrument de ratification déposé par la Suisse le 11 février 2020<br>Entré en vigueur pour la Suisse le 11 mai 2020
 
-(État le 4 mars 2025)
+(État le 21 mai 2026)
 
 Les Parties contractantes,
 
@@ -284,11 +284,12 @@ Déclaration commune concernant l’art. 10.2)
 
 Il est entendu que lorsqu’une œuvre constitue une œuvre au sens de l’art. 2.a) du présent Traité, y compris les œuvres sous forme audio, les limitations et exceptions prévues dans le présent Traité s’appliquent *mutatis mutandis* aux droits connexes dans la mesure nécessaire pour réaliser l’exemplaire en format accessible, le distribuer et le mettre à la disposition des personnes bénéficiaires.
 
-Champ d’application le 4 mars 2025
+Champ d’application le 21 mai 2026
 
 | États parties | Ratification<br>Adhésion (A) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
 | Afghanistan | 26 juillet | 2018 | 26 octobre | 2018 |
+| Angola | 15 décembre | 2025 A | 15 mars | 2026 |
 | Arabie Saoudite | 21 novembre | 2018 A | 21 février | 2019 |
 | Argentine | 1<sup>er</sup> avril | 2015 | 30 septembre | 2016 |
 | Arménie* | 1<sup>er</sup> juin | 2022 A | 1<sup>er</sup> septembre | 2022 |
@@ -309,11 +310,13 @@ Champ d’application le 4 mars 2025
 | Chili | 10 mai | 2016 | 30 septembre | 2016 |
 | Chine* <sup>a</sup> | 5 février | 2022 | 5 mai | 2022 |
 | Hong Kong* | 5 février | 2022 | 5 mai | 2022 |
+| Colombie | 27 février | 2025 | 27 mai | 2025 |
 | Comores | 25 janvier | 2021 | 25 avril | 2021 |
 | Corée (Nord) | 19 février | 2016 | 30 septembre | 2016 |
 | Corée (Sud) | 8 octobre | 2015 | 30 septembre | 2016 |
 | Costa Rica | 9 octobre | 2017 | 9 janvier | 2018 |
 | Côte d’Ivoire | 17 septembre | 2020 | 17 décembre | 2020 |
+| Cuba | 4 mars | 2026 A | 4 juin | 2026 |
 | El Salvador | 1<sup>er</sup> octobre | 2014 | 30 septembre | 2016 |
 | Émirats arabes unis | 15 octobre | 2014 A | 30 septembre | 2016 |
 | Équateur | 29 juin | 2016 | 30 septembre | 2016 |
@@ -332,6 +335,7 @@ Champ d’application le 4 mars 2025
 | Jamaïque | 28 mai | 2024 A | 28 août | 2024 |
 | Japon* | 1<sup>er</sup> octobre | 2018 A | 1<sup>er</sup> janvier | 2019 |
 | Jordanie | 26 juin | 2018 | 26 septembre | 2018 |
+| Kazakhstan | 14 avril | 2025 A | 14 juillet | 2025 |
 | Kenya | 2 juin | 2017 | 2 septembre | 2017 |
 | Kirghizistan | 15 mai | 2017 A | 15 août | 2017 |
 | Kiribati | 31 juillet | 2019 A | 31 octobre | 2019 |
@@ -347,6 +351,7 @@ Champ d’application le 4 mars 2025
 | Moldova | 19 février | 2018 | 19 mai | 2018 |
 | Mongolie | 23 septembre | 2015 | 30 septembre | 2016 |
 | Monténégro | 8 mars | 2022 A | 8 juin | 2022 |
+| Mozambique | 27 janvier | 2026 | 27 avril | 2026 |
 | Nicaragua | 16 janvier | 2020 A | 16 avril | 2020 |
 | Nigéria | 4 octobre | 2017 | 4 janvier | 2018 |
 | Norvège | 31 août | 2021 | 30 novembre | 2021 |
