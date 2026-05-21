@@ -4,8 +4,8 @@ sr: "0.231.171"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/2696_2696_2696"
 title: "Internationales Abkommen vom 26. Oktober 1961 über den Schutz der ausübenden Künstler, der Hersteller von Tonträgern und der Sendeunternehmen"
 lang: "de"
-version: "2020-11-17"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/2696_2696_2696/20201117/de/xml/fedlex-data-admin-ch-eli-cc-1993-2696_2696_2696-20201117-de-xml-2.xml"
+version: "2026-05-22"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/2696_2696_2696/20260522/de/xml/fedlex-data-admin-ch-eli-cc-1993-2696_2696_2696-20260522-de-xml-3.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Internationales Abkommen <br>über den Schutz der ausübenden Künstler, <br>der
 
 Abgeschlossen in Rom am 26. Oktober 1961 <br>Von der Bundesversammlung genehmigt am 4. Juni 1992[^1] <br>Schweizerische Beitrittsurkunde hinterlegt am 24. Juni 1993 <br>In Kraft getreten für die Schweiz am 24. September 1993
 
-(Stand am 17. November 2020)
+(Stand am 22. Mai 2026)
 
 Die vertragsschliessenden Staaten,
 
@@ -119,7 +119,7 @@ Die Hersteller von Tonträgern geniessen das Recht, die unmittelbare oder mittel
 
 ###### Art. 11
 
-Wenn ein vertragsschliessender Staat in seiner nationalen Gesetzgebung als Voraussetzung für den Schutz der Rechte der Hersteller von Tonträgern oder der ausübenden Künstler oder beider mit Bezug auf Tonträger die Erfüllung von Förmlichkeiten fordert, sind diese Erfordernisse als erfüllt anzusehen, wenn alle im Handel befindlichen Vervielfältigungsstücke des veröffentlichten Tonträgers oder ihre Umhüllungen einen Vermerk tragen, der aus dem Kennzeichen [F05D] in Verbindung mit der Angabe des Jahres der ersten Veröffentlichung besteht und in einer Weise angebracht ist, die klar erkennen lässt, dass der Schutz vorbehalten wird. Wenn die Vervielfältigungsstücke oder ihre Umhüllungen den Hersteller des Tonträgers oder den Inhaber des vom Hersteller eingeräumten Nutzungsrechts nicht – mit Hilfe des Namens, der Marke oder jeder anderen geeigneten Bezeichnung – erkennen lassen, muss der Vermerk ausserdem auch den Namen des Inhabers der Rechte des Herstellers des Tonträgers enthalten. Wenn schliesslich die Vervielfältigungsstücke oder ihre Umhüllungen die Hauptpersonen unter den ausübenden Künstlern nicht erkennen lassen, muss der Vermerk auch den Namen der Person enthalten, die in dem Land, in dem die Festlegung stattgefunden hat, die Rechte dieser Künstler innehat.
+Wenn ein vertragsschliessender Staat in seiner nationalen Gesetzgebung als Voraussetzung für den Schutz der Rechte der Hersteller von Tonträgern oder der ausübenden Künstler oder beider mit Bezug auf Tonträger die Erfüllung von Förmlichkeiten fordert, sind diese Erfordernisse als erfüllt anzusehen, wenn alle im Handel befindlichen Vervielfältigungsstücke des veröffentlichten Tonträgers oder ihre Umhüllungen einen Vermerk tragen, der aus dem Kennzeichen  in Verbindung mit der Angabe des Jahres der ersten Veröffentlichung besteht und in einer Weise angebracht ist, die klar erkennen lässt, dass der Schutz vorbehalten wird. Wenn die Vervielfältigungsstücke oder ihre Umhüllungen den Hersteller des Tonträgers oder den Inhaber des vom Hersteller eingeräumten Nutzungsrechts nicht – mit Hilfe des Namens, der Marke oder jeder anderen geeigneten Bezeichnung – erkennen lassen, muss der Vermerk ausserdem auch den Namen des Inhabers der Rechte des Herstellers des Tonträgers enthalten. Wenn schliesslich die Vervielfältigungsstücke oder ihre Umhüllungen die Hauptpersonen unter den ausübenden Künstlern nicht erkennen lassen, muss der Vermerk auch den Namen der Person enthalten, die in dem Land, in dem die Festlegung stattgefunden hat, die Rechte dieser Künstler innehat.
 
 ###### Art. 12
 
@@ -306,7 +306,7 @@ Geschehen zu Rom am 26. Oktober 1961 in einem einzigen Exemplar in englischer, f
 
 (Es folgen die Unterschriften)
 
-Geltungsbereich am 17. November 2020
+Geltungsbereich am 22. Mai 2026
 
 | Vertragsstaaten | Ratifikation Beitritt (B) Nachfolgeerklärung (N) |  | Inkrafttreten |  |
 |---|---|---|---|---|
@@ -390,16 +390,20 @@ Geltungsbereich am 17. November 2020
 | Slowakei* | 28. Mai | 1993 N | 1. Januar | 1993 |
 | Slowenien* | 9. Juli | 1996 B | 9. Oktober | 1996 |
 | Spanien* | 14. August | 1991 | 14. November | 1991 |
+| St. Kitts und Nevis | 6. November | 2025 B | 6. Februar | 2026 |
 | St. Lucia* | 17. Mai | 1996 B | 17. August | 1996 |
 | Syrien | 13. Februar | 2006 B | 13. Mai | 2006 |
-| Togo | 10. März | 2003 B | 10. Juni | 2003 |
 | Tadschikistan | 19. Februar | 2008 B | 19. Mai | 2008 |
+| Togo | 10. März | 2003 B | 10. Juni | 2003 |
+| Trinidad und Tobago | 9. Dezember | 2019 B | 9. März | 2020 |
 | Tschechische Republik* | 30. September | 1993 N | 1. Januar | 1993 |
+| Tunesien | 13. April | 2023 B | 13. Juli | 2023 |
 | Türkei | 8. Januar | 2004 B | 8. April | 2004 |
 | Turkmenistan | 31. August | 2020 B | 30. November | 2020 |
 | Ukraine | 12. März | 2002 B | 12. Juni | 2002 |
 | Ungarn | 10. November | 1994 | 10. Februar | 1995 |
 | Uruguay | 4. April | 1977 B | 4. Juli | 1977 |
+| Usbekistan* | 16. Juli | 2024 B | 16. Oktober | 2024 |
 | Venezuela | 30. Oktober | 1995 B | 30. Januar | 1996 |
 | Vereinigte Arabische Emirate | 14. Oktober | 2004 B | 14. Januar | 2005 |
 | Vereinigtes Königreich* | 30. Oktober | 1963 | 18. Mai | 1964 |
@@ -410,8 +414,7 @@ Geltungsbereich am 17. November 2020
 | Jersey | 30. September | 2020 | 30. Dezember | 2020 |
 | Vietnam* | 1. Dezember | 2006 B | 1. März | 2007 |
 | Zypern | 17. März | 2009 B | 17. Juni | 2009 |
-| * Vorbehalte und Erklärungen. |  |  |  |  |
-| Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme jener der Schweiz. Die französischen und englischen Texte können auf der Internetseite der Vereinten Nationen: http://treaties.un.org/ > Enregistrement et Publication > Recueil des Traités des Nations Unies eingesehen oder bei der Direktion für Völkerrecht, <br>Sektion Staatsverträge, 3003 Bern, bezogen werden. |  |  |  |  |
+| * Vorbehalte und Erklärungen.Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme jener der Schweiz. Die französischen und englischen Texte können auf der Internetseite der Organisation der Vereinten Nationen (UNO): https://treaties.un.org eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden. |  |  |  |  |
 
 Erklärungen
 
