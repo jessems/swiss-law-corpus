@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2023/335"
 title: "Ordinanza del 28 giugno 2023 che istituisce provvedimenti concernenti la Moldova"
 lang: "it"
-version: "2025-09-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2023/335/20250915/it/xml/fedlex-data-admin-ch-eli-cc-2023-335-20250915-it-xml.xml"
+version: "2026-05-22"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2023/335/20260522/it/xml/fedlex-data-admin-ch-eli-cc-2023-335-20260522-it-xml.xml"
 format: "akn"
 ---
 
@@ -12,7 +12,7 @@ format: "akn"
 
 Ordinanza <br>che istituisce provvedimenti concernenti la Moldova
 
-del 28 giugno 2023 (Stato 15 settembre 2025)
+del 28 giugno 2023 (Stato 22 maggio 2026)
 
 Il Consiglio federale,
 
@@ -155,4 +155,4 @@ Allegato
 [^6]: Introdotto dalla cifra I n. 9 dell’O del 13 ago. 2025 concernente l’armonizzazione di ordinanze sulle sanzioni, in vigore dal 15 set. 2025 (RU 2025 528).
 [^7]: Introdotto dalla cifra I n. 9 dell’O del 13 ago. 2025 concernente l’armonizzazione di ordinanze sulle sanzioni, in vigore dal 15 set. 2025 (RU 2025 528).
 [^8]: Nuovo testo giusta la cifra I n. 9 dell’O del 13 ago. 2025 concernente l’armonizzazione di ordinanze sulle sanzioni, in vigore dal 15 set. 2025 (RU 2025 528).
-[^9]: Il contenuto del presente allegato è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2025/496 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
+[^9]: Il contenuto del presente all. è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2026/234 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
