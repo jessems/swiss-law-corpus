@@ -4,8 +4,8 @@ sr: "0.221.211.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1991/307_307_307"
 title: "Convention des Nations Unies du 11 avril 1980 sur les contrats de vente internationale de marchandises"
 lang: "fr"
-version: "2022-10-26"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/307_307_307/20221026/fr/xml/fedlex-data-admin-ch-eli-cc-1991-307_307_307-20221026-fr-xml-4.xml"
+version: "2026-05-22"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/307_307_307/20260522/fr/xml/fedlex-data-admin-ch-eli-cc-1991-307_307_307-20260522-fr-xml.xml"
 format: "akn"
 ---
 
@@ -25,7 +25,7 @@ Instrument d’adhésion déposé par la suisse le 21 février 1990
 
 Entrée en vigueur pour la Suisse le 1<sup>er</sup> mars 1991
 
-(État le 26 octobre 2022)
+(État le 22 mai 2026)
 
 Les États parties à la présente Convention
 
@@ -779,19 +779,20 @@ Fait à Vienne, le onze avril mil neuf cent quatre-vingt, en un seul original, d
 
 (Suivent les signatures)
 
-Champ d’application le 26 octobre 2022
+Champ d’application le 22 mai 2026
 
-| États parties | Ratification Adhésion (A) Déclaration de succession (S) |  | Entrée en vigueur |  |
+| États parties | Ratification<br>Adhésion (A)<br>Déclaration de succession (S) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
 | Albanie | 13 mai | 2009 A | 1<sup>er</sup> juin | 2010 |
 | Allemagne* | 21 décembre | 1989 | 1<sup>er</sup> janvier | 1991 |
+| Arabie Saoudite* | 3 août | 2023 | 1<sup>er</sup> septembre | 2024 |
 | Argentine* | 19 juillet | 1983 A | 1<sup>er</sup> janvier | 1988 |
 | Arménie* | 2 décembre | 2008 A | 1<sup>er</sup> janvier | 2010 |
 | Australie* | 17 mars | 1988 A | 1<sup>er</sup> avril | 1989 |
 | États australiens et <br> Territoires continentaux<br> australiens | 17 mars | 1988 | 1<sup>er</sup> avril | 1989 |
 | Territoires australiens <br> extérieurs, à l’exception de <br> l’Île Christmas, des Îles<br> Cocos (Keeling) et des Îles <br> Ashmore et Cartier | 17 mars | 1988 | 1<sup>er</sup> avril | 1989 |
 | Autriche | 29 décembre | 1987 | 1<sup>er</sup> janvier | 1989 |
-| Azerbaïdjan<sup>*</sup> | 3 mai | 2016 A | 1<sup>er</sup> juin | 2017 |
+| Azerbaïdjan* | 3 mai | 2016 A | 1<sup>er</sup> juin | 2017 |
 | Bahreïn | 25 septembre | 2013 A | 1<sup>er</sup> octobre | 2014 |
 | Bélarus* | 9 octobre | 1989 A | 1<sup>er</sup> novembre | 1990 |
 | Belgique | 31 octobre | 1996 A | 1<sup>er</sup> novembre | 1997 |
@@ -837,7 +838,7 @@ Champ d’application le 26 octobre 2022
 | Italie | 11 décembre | 1986 | 1<sup>er</sup> janvier | 1988 |
 | Japon | 1<sup>er</sup> juillet | 2008 A | 1<sup>er</sup> août | 2009 |
 | Kirghizistan | 11 mai | 1999 A | 1<sup>er</sup> juin | 2000 |
-| Laos<sup>*</sup> | 24 septembre | 2019 A | 1<sup>er</sup> octobre | 2020 |
+| Laos* | 24 septembre | 2019 A | 1<sup>er</sup> octobre | 2020 |
 | Lesotho | 18 juin | 1981 | 1<sup>er</sup> janvier | 1988 |
 | Lettonie | 31 juillet | 1997 A | 1<sup>er</sup> août | 1998 |
 | Liban | 21 novembre | 2008 A | 1<sup>er</sup> décembre | 2009 |
@@ -867,6 +868,7 @@ Champ d’application le 26 octobre 2022
 | République tchèque | 30 septembre | 1993 S | 1<sup>er</sup> janvier | 1993 |
 | Roumanie | 22 mai | 1991 A | 1<sup>er</sup> juin | 1992 |
 | Russie* | 16 août | 1990 A | 1<sup>er</sup> septembre | 1991 |
+| Rwanda | 22 septembre | 2023 A | 1<sup>er</sup> octobre | 2024 |
 | Saint-Marin | 22 février | 2012 A | 1<sup>er</sup> mars | 2013 |
 | [tab]Saint-Vincent-et-les Grenadines* | 12 septembre | 2000 A | 1<sup>er</sup> octobre | 2001 |
 | Serbie | 12 mars | 2001 S | 27 avril | 1992 |
@@ -880,8 +882,8 @@ Champ d’application le 26 octobre 2022
 | Turquie | 7 juillet | 2010 A | 1<sup>er</sup> août | 2011 |
 | Ukraine* | 3 janvier | 1990 A | 1<sup>er</sup> février | 1991 |
 | Uruguay | 25 janvier | 1999 A | 1<sup>er</sup> février | 2000 |
-| Vietnam<sup>*</sup> | 18 décembre | 2015 A | 1<sup>er</sup> janvier | 2017 |
+| Vietnam* | 18 décembre | 2015 A | 1<sup>er</sup> janvier | 2017 |
 | Zambie | 6 juin | 1986 A | 1<sup>er</sup> janvier | 1988 |
-| * Réserves et déclarations.Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet des Nations Unies: http://treaties.un.org/ > Enregistrement et Publication > Recueil des Traités des Nations Unies, ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne. |  |  |  |  |
+| * Réserves et déclarations.Les réserves et déclarations ne sont pas publiées au RO. Les textes en français et en anglais pourront être consultés à l’adresse du site Internet de l’Organisation des Nations Unies (ONU): https://treaties.un.org ou obtenus à la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne. |  |  |  |  |
 
 [^1]: RO 1991 306
