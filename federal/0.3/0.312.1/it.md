@@ -4,8 +4,8 @@ sr: "0.312.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/586"
 title: "Statuto di Roma della Corte penale internazionale del 17 luglio 1998"
 lang: "it"
-version: "2024-06-13"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/586/20240613/it/xml/fedlex-data-admin-ch-eli-cc-2002-586-20240613-it-xml-2.xml"
+version: "2026-05-22"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/586/20260522/it/xml/fedlex-data-admin-ch-eli-cc-2002-586-20260522-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Statuto di Roma<br>della Corte penale internazionale[^1]
 
 Concluso a Roma il 17 luglio 1998<br>Approvato dall’Assemblea federale il 22 giugno 2001[^2]<br>Ratificato con strumenti depositati dalla Svizzera il 12 ottobre 2001<br>Entrato in vigore per la Svizzera il 1° luglio 2002
 
-(Stato 13 giugno 2024)
+(Stato 22 maggio 2026)
 
 *Preambolo*
 
@@ -86,7 +86,7 @@ La competenza della Corte è limitata ai crimini più gravi, motivo di allarme p
 - c) crimini di guerra;
 - d) crimine di aggressione.
 
-<sup>2.</sup> ...[^4]
+2.[^4] …
 
 ###### Art. 6 Crimine di genocidio
 
@@ -204,7 +204,7 @@ Agli effetti dello Statuto, si intende per «crimini di guerra»:
   - xii) distruggere o confiscare beni dell’avversario, a meno che la confisca o la distruzione non siano imperativamente richieste dalle necessità del conflitto;
   - [tab] xiii)[^9] utilizzare veleno o armi velenose;
   - [tab] xiv)[^10] utilizzare gas asfissianti, gas tossici o gas simili nonché tutti i liquidi, le materie o i procedimenti analoghi;
-  - xv)[^11] utilizzare proiettili che si espandono o si appiattiscono facilmente all’interno del corpo umano, quali i proiettili con l’involucro duro che non ricopre interamente la parte centrale o quelli perforati ad in taglio;
+  - [tab] xv)[^11] utilizzare proiettili che si espandono o si appiattiscono facilmente all’interno del corpo umano, quali i proiettili con l’involucro duro che non ricopre interamente la parte centrale o quelli perforati ad in taglio;
   - xvi)[^12] utilizzare armi che impiegano agenti microbici o altri agenti biologici o tossine, qualunque ne sia l’origine o il modo di produzione;
   - xvii)[^13] utilizzare armi il cui effetto principale sia di ferire mediante schegge che non siano localizzabili nel corpo umano con i raggi X;
   - xviii)[^14] utilizzare armi laser specificamente concepite in modo tale che la loro unica funzione di combattimento o una delle loro funzioni di combattimento sia di provocare la cecità permanente delle persone la cui vista non è protetta, ossia che guardano a occhio nudo o che portano lenti correttrici;
@@ -652,8 +652,6 @@ Il Presidente, il primo Vicepresidente ed il Secondo Vicepresidente compongono l
 <sup>1.</sup> Il prima possibile dopo l’elezione dei giudici, la Corte si organizza in sezioni come previsto dall’articolo 34 paragrafo b). La Sezione degli appelli è composta dal presidente e da altri quattro giudici; la Sezione di primo grado e la Sezione preliminare sono ciascuna composte da almeno sei giudici. L’assegnazione dei giudici alle Sezioni è fondata sulla natura delle funzioni attribuite a ciascuna di esse e sulle competenze ed esperienza dei giudici eletti alla Corte, in modo tale che ciascuna sezione includa in misura adeguata membri con competenze specializzate in diritto e procedura penale, ed in diritto internazionale. La Sezione preliminare e la Sezione di primo grado sono composte in prevalenza da giudici aventi esperienza in materia di procedimenti penali.
 
 - 2. a) Le funzioni giudiziarie della Corte sono esercitate in ciascuna sezione dalle Camere.
--
-- [tab]
 - b) Fatta salva la sostituzione di un giudice ai sensi del Regolamento di procedura e di prova:[^23]
 - i) La Camera di appello è composta da tutti i giudici della sezione degli appelli.
   - ii) Le funzioni della Camera di primo grado sono esercitate da tre giudici della Sezione di primo grado.
@@ -1951,15 +1949,16 @@ Seguono le firme
 
 )
 
-Campo d’applicazione il 12 maggio 2022
+Campo d’applicazione il 22 maggio 2026
 
-| Stati partecipanti | Ratifica Adesione (A) Dichiarazione di successione (S) |  | Entrata in vigore |  |
+| Stati partecipanti | Ratifica<br>Adesione (A) <br>Dichiarazione di <br>successione (S) |  | Entrata in vigore |  |
 |---|---|---|---|---|
 | Afghanistan | 10 febbraio | 2003 A | 1° maggio | 2003 |
 | Albania<sup>*</sup> | 31 gennaio | 2003 | 1° maggio | 2003 |
 | Andorra<sup>*</sup> | 30 aprile | 2001 | 1° luglio | 2002 |
 | Antigua e Barbuda | 18 giugno | 2001 | 1° luglio | 2002 |
 | Argentina<sup>*</sup> | 8 febbraio | 2001 | 1° luglio | 2002 |
+| Armenia | 14 novembre | 2023 | 1° febbraio | 2024 |
 | Australia<sup>*</sup> | 1° luglio | 2002 | 1° settembre | 2002 |
 | Austria<sup>*</sup> | 28 dicembre | 2000 | 1° luglio | 2002 |
 | Bangladesh | 23 marzo | 2010 | 1° giugno | 2010 |
@@ -2090,13 +2089,13 @@ Campo d’applicazione il 12 maggio 2022
 | Timor-Leste<sup>*</sup> | 6 settembre | 2002 A | 1° dicembre | 2002 |
 | Trinidad e Tobago | 6 aprile | 1999 | 1° luglio | 2002 |
 | Tunisia | 24 giugno | 2011 A | 1° settembre | 2011 |
+| Ucraina* | 25 ottobre | 2024 | 1° gennaio | 2025 |
 | Uganda | 14 giugno | 2002 | 1° settembre | 2002 |
-| Ungheria<sup>*</sup> | 30 novembre | 2001 | 1° luglio | 2002 |
 | Uruguay<sup>*</sup> | 28 giugno | 2002 | 1° settembre | 2002 |
 | Vanuatu | 2 dicembre | 2011 A | 1° febbraio | 2012 |
 | Venezuela | 7 giugno | 2000 | 1° luglio | 2002 |
 | Zambia | 13 novembre | 2002 | 1° febbraio | 2003 |
-| * Riserve e dichiarazioni.** Obiezioni.Le riserve, dichiarazioni ed obiezioni, non sono pubblicate nella RU, eccetto quelle della Svizzera. Il testo, francese ed inglese, può essere consultato sul sito Internet dell’Organizzazione delle Nazioni Unite: http://treaties.un.org > Enregistrement et Publication > Recueil des Traités des Nations Unies, oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.<sup>a</sup> Lo Statuto non vale per Tokelau.<sup>b</sup> Al Regno in Europa. |  |  |  |  |
+| * Riserve e dichiarazioni.** Obiezioni.Le riserve e le dichiarazioni non sono pubblicate nella RU, eccetto quelle della Svizzera. Il testo, in francese e inglese, può essere consultato sul sito Internet dell’Organizzazione delle Nazioni Unite (ONU): http://treaties.un.org oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.<sup>a</sup> Lo Statuto non vale per Tokelau.<sup>b</sup> Al Regno in Europa. |  |  |  |  |
 
 Riserve e dichiarazioni
 
@@ -2114,7 +2113,7 @@ Dichiarazione in virtù dell’articolo 103 paragrafo 1
 
 Conformemente all’articolo 103 paragrafo 1 dello Statuto, la Svizzera dichiara di essere pronta ad assumersi l’onere dell’esecuzione delle pene privative della libertà inflitte dalla Corte a cittadini svizzeri o a persone che hanno il loro domicilio abituale in Svizzera.
 
-[^1]: Le mod. del 10 giu. 2010 (RS 0.312.12; RU 2015 3833) e dell’11 giu. 2010 (RS 0.312.11; RU 2015 3825) sono introdotte nel presente testo. Le stesse valgono comunque unicamente nei rapporti con gli Stati parte. Vedi pertanto il loro specifico campo d’applicazione.
+[^1]: Le mod. del 10 giu. 2010 (RS 0.312.12 ; RU 2015 3833) e dell’11 giu. 2010 (RS 0.312.11 ; RU 2015 3825 ) sono introdotte nel presente testo. Le stesse valgono comunque unicamente nei rapporti con gli Stati parte. Vedi pertanto il loro specifico campo d’applicazione.
 [^2]: Art. 1 cpv. 1 del DF del 22 giu. 2001 (RU 2002 3741).
 [^3]: RS 0.120
 [^4]: Abrogato dall’all. I n. 1 degli emendamenti dell’11 giu. 2010 relativi al crimine di aggressione, accettati dall’AF il 20 mar. 2015 e con effetto per la Svizzera dal 10 set. 2016 (RU 2015 3825 3823; FF 2014 1827).

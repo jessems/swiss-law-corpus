@@ -4,8 +4,8 @@ sr: "0.312.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/586"
 title: "Statut de Rome de la Cour pénale internationale du 17 juillet 1998"
 lang: "fr"
-version: "2024-06-13"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/586/20240613/fr/xml/fedlex-data-admin-ch-eli-cc-2002-586-20240613-fr-xml-2.xml"
+version: "2026-05-22"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/586/20260522/fr/xml/fedlex-data-admin-ch-eli-cc-2002-586-20260522-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -25,7 +25,7 @@ Instrument de ratification déposé par la Suisse le 12 octobre 2001
 
 Entré en vigueur pour la Suisse le 1<sup>er</sup> juillet 2002
 
-(État le 13 juin 2024)
+(État le 22 mai 2026)
 
 *Préambule*
 
@@ -1952,9 +1952,9 @@ Fait à Rome ce dix-septième jour de juillet de l’an mil neuf cent quatre-vin
 
 *(Suivent les signatures)*
 
-Champ d’application le 12 mai 2022
+Champ d’application le 22 mai 2026
 
-| États parties | Ratification Adhésion (A) Succession (S) |  | Entrée en vigueur |  |
+| États parties | Ratification<br>Adhésion (A)<br>Déclaration de succession (S) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
 | Afghanistan | 10 février | 2003 A | 1<sup>er</sup> mai | 2003 |
 | Afrique du Sud | 27 novembre | 2000 | 1<sup>er</sup> juillet | 2002 |
@@ -1963,6 +1963,7 @@ Champ d’application le 12 mai 2022
 | Andorre* | 30 avril | 2001 | 1<sup>er</sup> juillet | 2002 |
 | Antigua-et-Barbuda | 18 juin | 2001 | 1<sup>er</sup> juillet | 2002 |
 | Argentine* | 8 février | 2001 | 1<sup>er</sup> juillet | 2002 |
+| Arménie | 14 novembre | 2023 | 1<sup>er</sup> février | 2024 |
 | Australie* | 1<sup>er</sup> juillet | 2002 | 1<sup>er</sup> septembre | 2002 |
 | Autriche* | 28 décembre | 2000 | 1<sup>er</sup> juillet | 2002 |
 | Bangladesh | 23 mars | 2010 | 1<sup>er</sup> juin | 2010 |
@@ -1978,7 +1979,7 @@ Champ d’application le 12 mai 2022
 | Burkina Faso | 16 avril | 2004 | 1<sup>er</sup> juillet | 2004 |
 | Cambodge | 11 avril | 2002 | 1<sup>er</sup> juillet | 2002 |
 | Canada | 7 juillet | 2000 | 1<sup>er</sup> juillet | 2002 |
-| Cap-Vert<sup>*</sup> | 10 octobre | 2011 | 1<sup>er</sup> janvier | 2012 |
+| Cap-Vert* | 10 octobre | 2011 | 1<sup>er</sup> janvier | 2012 |
 | Chili* | 29 juin | 2009 | 1<sup>er</sup> septembre | 2009 |
 | Chypre* | 7 mars | 2002 | 1<sup>er</sup> juillet | 2002 |
 | Colombie* | 5 août | 2002 | 1<sup>er</sup> novembre | 2002 |
@@ -2011,7 +2012,6 @@ Champ d’application le 12 mai 2022
 | Guinée | 14 juillet | 2003 | 1<sup>er</sup> octobre | 2003 |
 | Guyana | 24 septembre | 2004 | 1<sup>er</sup> décembre | 2004 |
 | Honduras* | 1<sup>er</sup> juillet | 2002 | 1<sup>er</sup> septembre | 2002 |
-| Hongrie* | 30 novembre | 2001 | 1<sup>er</sup> juillet | 2002 |
 | Îles Cook | 18 juillet | 2008 A | 1<sup>er</sup> octobre | 2008 |
 | Îles Marshall* | 7 décembre | 2000 | 1<sup>er</sup> juillet | 2002 |
 | Irlande | 11 avril | 2002 | 1<sup>er</sup> juillet | 2002 |
@@ -2054,7 +2054,6 @@ Champ d’application le 12 mai 2022
 | Partie caraïbe (Bonaire, <br> Sint Eustatius et Saba) | 17 juillet | 2001 | 1<sup>er</sup> juillet | 2002 |
 | Sint Maarten | 17 juillet | 2001 | 1<sup>er</sup> juillet | 2002 |
 | Pérou* | 10 novembre | 2001 | 1<sup>er</sup> juillet | 2002 |
-| Philippines | 30 août | 2011 | 1<sup>er</sup> novembre | 2011 |
 | Pologne* | 12 novembre | 2001 | 1<sup>er</sup> juillet | 2002 |
 | Portugal* | 5 février | 2002 | 1<sup>er</sup> juillet | 2002 |
 | République centrafricaine | 3 octobre | 2001 | 1<sup>er</sup> juillet | 2002 |
@@ -2094,13 +2093,12 @@ Champ d’application le 12 mai 2022
 | Timor-Leste* | 6 septembre | 2002 A | 1<sup>er</sup> décembre | 2002 |
 | Trinité-et-Tobago | 6 avril | 1999 | 1<sup>er</sup> juillet | 2002 |
 | Tunisie | 24 juin | 2011 A | 1<sup>er</sup> septembre | 2011 |
+| Ukraine* | 25 octobre | 2024 | 1<sup>er</sup> janvier | 2025 |
 | Uruguay* | 28 juin | 2002 | 1<sup>er</sup> septembre | 2002 |
 | Vanuatu | 2 décembre | 2011 A | 1<sup>er</sup> février | 2012 |
 | Venezuela | 7 juin | 2000 | 1<sup>er</sup> juillet | 2002 |
 | Zambie | 13 novembre | 2002 | 1<sup>er</sup> février | 2003 |
-| * [tab]Réserves et déclarations.** Objections.Les réserves, déclarations et objections, à l’exception de celles de la Suisse, ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet des Nations Unies: http://treaties.un.org/ ou obtenus à la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne. |  |  |  |  |
-| <sup>a</sup> La présente ratification ne s’appliquera aux Tokélaou que lorsque le Gouvernement néo‑zélandais aura déposé une déclaration à ce sujet auprès du dépositaire à la suite d’une consultation appropriée avec ce territoire. |  |  |  |  |
-| <sup>b</sup> Pour le Royaume en Europe. |  |  |  |  |
+| * [tab]Réserves et déclarations.** Objections.Les réserves, déclarations et objections, à l’exception de celles de la Suisse, ne sont pas publiées au RO. Les textes en français et en anglais pourront être consultés à l’adresse du site Internet de l’Organisation des Nations Unies (ONU): http://treaties.un.org ou obtenus à la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.<sup>a</sup> La présente ratification ne s’appliquera aux Tokélaou que lorsque le Gouvernement néo‑zélandais aura déposé une déclaration à ce sujet auprès du dépositaire à la suite d’une consultation appropriée avec ce territoire.<sup>b</sup> Pour le Royaume en Europe. |  |  |  |  |
 
 Réserves et déclarations
 
@@ -2118,10 +2116,10 @@ Déclarations en vertu de l’art. 103, par. 1
 
 Conformément à l’art. 103, par. 1 du Statut, la Suisse déclare être prête à prendre en charge l’exécution des peines privatives de liberté infligées par la Cour à des ressortissants suisses ou à des personnes ayant leur résidence habituelle en Suisse.
 
-[^1]: Les Am. du 10 juin 2010 (RS 0.312.12; RO 2015 3833) et du 11 juin 2010 (RS 0.312.11; RO 2015 3825) sont insérés dans ce texte, mais ils sont applicables uniquement aux États les ayant ratifiés. Voir en conséquence leur propre champ d’application.
+[^1]: Les Am. du 10 juin 2010 (RS 0.312.12; RO 2015 3833) et du 11 juin 2010 (RS 0.312.11 ; RO 2015 3825 ) sont insérés dans ce texte, mais ils sont applicables uniquement aux États les ayant ratifiés. Voir en conséquence leur propre champ d’application.
 [^2]: Art. 1 al. 1 de l’AF du 22 juin 2001 (RO 2002 3741)
 [^3]: RS 0.120
-[^4]: Abrogé par le ch. 1 de l’annexe I des Am. du 11 juin 2010 relatifs au crime d’agression, approuvés par l’Ass. féd. le 20 mars 2015, avec effet pour la Suisse au 10 sept. 2016 (RO 2015 3825, 3823; FF 2014 1973).
+[^4]: Abrogé par l’annexe I ch. 1 des Am. du 11 juin 2010 relatifs au crime d’agression, approuvés par l’Ass. féd. le 20 mars 2015, avec effet pour la Suisse au 10 sept. 2016 (RO 2015 3825, 3823; FF 2014 1973).
 [^5]: RS 0.518.12, RS 0.518.23, RS 0.518.42, RS 0.518.51
 [^6]: Introduit par l’annexe I des Am. du 14 déc. 2017, approuvés par l’Ass. féd. le 20 déc. 2019, en vigueur pour la Suisse depuis le 7 juil. 2021 (RO 2021 334, 333; FF 2019 3781).
 [^7]: Introduit par l’annexe II des Am. du 14 déc. 2017, approuvés par l’Ass. féd. le 20 déc. 2019, en vigueur pour la Suisse depuis le 7 juil. 2021 (RO 2021 334, 333; FF 2019 3781).
@@ -2133,12 +2131,12 @@ Conformément à l’art. 103, par. 1 du Statut, la Suisse déclare être prête
 [^13]: Introduit par l’annexe II des Am. du 14 déc. 2017, approuvés par l’Ass. féd. le 20 déc. 2019, en vigueur pour la Suisse depuis le 7 juil. 2021 (RO 2021 334, 333; FF 2019 3781).
 [^14]: Introduit par l’annexe III des Am. du 14 déc. 2017, approuvés par l’Ass. féd. le 20 déc. 2019, en vigueur pour la Suisse depuis le 7 juil. 2021 (RO 2021 334, 333; FF 2019 3781).
 [^15]: Introduit par l’annexe I des Am. du 6 déc. 2019, approuvés par l’Ass. féd. le 18 mars 2022, en vigueur pour la Suisse depuis le 21 sept. 2023 (RO 2023 303, 302; FF 2022 708).
-[^16]: Introduit par le ch. 2 de l’annexe I des Am. du 11 juin 2010 relatifs au crime d’agression, approuvés par l’Ass. féd. le 20 mars 2015, en vigueur pour la Suisse depuis le 10 sept. 2016 (RO 2015 3825, 3823; FF 2014 1973).
+[^16]: Introduit par l’annexe I ch. 2 des Am. du 11 juin 2010 relatifs au crime d’agression, approuvés par l’Ass. féd. le 20 mars 2015, en vigueur pour la Suisse depuis le 10 sept. 2016 (RO 2015 3825, 3823; FF 2014 1973).
 [^17]: RS 0.120
-[^18]: Nouvelle teneur selon le ch. 6 de l’annexe I des Am. du 11 juin 2010 relatifs au crime d’agression, approuvés par l’Ass. féd. le 20 mars 2015, en vigueur pour la Suisse depuis le 10 sept. 2016 (RO 2015 3825, 3823; FF 2014 1973).
-[^19]: Introduit par le ch. 6 de l’annexe I des Am. du 11 juin 2010 relatifs au crime d’agression, approuvés par l’Ass. féd. le 20 mars 2015, en vigueur pour la Suisse depuis le 10 sept. 2016 (RO 2015 3825, 3823; FF 2014 1973).
-[^20]: Introduit par le ch. 4 de l’annexe I des Am. du 11 juin 2010 relatifs au crime d’agression, approuvés par l’Ass. féd. le 20 mars 2015, en vigueur pour la Suisse depuis le 10 sept. 2016 (RO 2015 3825, 3823; FF 2014 1973).
-[^21]: Nouvelle teneur selon le ch. 7 de l’annexe I des Am. du 11 juin 2010 relatifs au crime d’agression, approuvés par l’Ass. féd. le 20 mars 2015, en vigueur pour la Suisse depuis le 10 sept. 2016 (RO 2015 3825, 3823; FF 2014 1973).
-[^22]: Introduit par le ch. 5 de l’annexe I des Am. du 11 juin 2010 relatifs au crime d’agression, approuvés par l’Ass. féd. le 20 mars 2015, en vigueur pour la Suisse depuis le 10 sept. 2016 (RO 2015 3825, 3823; FF 2014 1973).
+[^18]: Nouvelle teneur selon l’annexe I ch. 6 des Am. du 11 juin 2010 relatifs au crime d’agression, approuvés par l’Ass. féd. le 20 mars 2015, en vigueur pour la Suisse depuis le 10 sept. 2016 (RO 2015 3825, 3823; FF 2014 1973).
+[^19]: Introduit par l’annexe I ch. 6 des Am. du 11 juin 2010 relatifs au crime d’agression, approuvés par l’Ass. féd. le 20 mars 2015, en vigueur pour la Suisse depuis le 10 sept. 2016 (RO 2015 3825, 3823; FF 2014 1973).
+[^20]: Introduit par l’annexe I ch. 4 des Am. du 11 juin 2010 relatifs au crime d’agression, approuvés par l’Ass. féd. le 20 mars 2015, en vigueur pour la Suisse depuis le 10 sept. 2016 (RO 2015 3825, 3823; FF 2014 1973).
+[^21]: Nouvelle teneur selon l’annexe I ch. 7 des Am. du 11 juin 2010 relatifs au crime d’agression, approuvés par l’Ass. féd. le 20 mars 2015, en vigueur pour la Suisse depuis le 10 sept. 2016 (RO 2015 3825, 3823; FF 2014 1973).
+[^22]: Introduit par l’annexe I ch. 5 des Am. du 11 juin 2010 relatifs au crime d’agression, approuvés par l’Ass. féd. le 20 mars 2015, en vigueur pour la Suisse depuis le 10 sept. 2016 (RO 2015 3825, 3823; FF 2014 1973).
 [^23]: Introduite par l’Am. du 13 déc. 2023, en vigueur pour la Suisse depuis le 13 juin 2024 (RO 2024 319).
 [^24]: Art. 1 al. 3 de l’AF du 21 juin 2001 (RO 2002 3741)
