@@ -4,8 +4,8 @@ sr: "0.142.40"
 eli: "https://fedlex.data.admin.ch/eli/cc/1972/2320_2374_2150"
 title: "Übereinkommen vom 28. September 1954 über die Rechtsstellung der Staatenlosen (mit Anhang und Muster)"
 lang: "de"
-version: "2023-06-09"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1972/2320_2374_2150/20230609/de/xml/fedlex-data-admin-ch-eli-cc-1972-2320_2374_2150-20230609-de-xml-9.xml"
+version: "2026-05-22"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1972/2320_2374_2150/20260522/de/xml/fedlex-data-admin-ch-eli-cc-1972-2320_2374_2150-20260522-de-xml.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ AS **1972** 2320; BBl **1971** II 424
 
 Abgeschlossen in New York am 28. September 1954 <br>Von der Bundesversammlung genehmigt am 27. April 1972[^1] <br>Schweizerische Ratifikationsurkunde hinterlegt am 3. Juli 1972 <br>In Kraft getreten für die Schweiz am 1. Oktober 1972
 
-(Stand am 9. Juni 2023)
+(Stand am 22. Mai 2026)
 
 *Präambel*
 
@@ -546,7 +546,7 @@ Der Name des Ausweisinhabers ist in jedem Visum zu wiederholen.
 
 (Dieser Ausweis enthält ohne Umschlag 32 Seiten.)
 
-Geltungsbereich am 9. Juni 2023
+Geltungsbereich am 22. Mai 2026
 
 | Vertragsstaaten | Ratifikation Beitritt (B) Nachfolgeerklärung (N) |  | Inkrafttreten |  |
 |---|---|---|---|---|
@@ -595,6 +595,7 @@ Geltungsbereich am 9. Juni 2023
 | Italien* | 3. Dezember | 1962 | 3. März | 1963 |
 | Kiribati* | 29. November | 1983 N | 12. Juli | 1979 |
 | Kolumbien | 7. Oktober | 2019 | 5. Januar | 2020 |
+| Kongo (Brazzaville) | 10. Oktober | 2023 B | 8. Januar | 2024 |
 | Korea (Süd-) | 22. August | 1962 B | 20. November | 1962 |
 | Kroatien | 12. Oktober | 1992 N | 8. Oktober | 1991 |
 | Lesotho* | 4. November | 1974 | 4. Oktober | 1966 |
@@ -626,6 +627,7 @@ Geltungsbereich am 9. Juni 2023
 | Ruanda | 4. Oktober | 2006 B | 2. Januar | 2007 |
 | Rumänien* | 27. Januar | 2006 B | 27. April | 2006 |
 | Sambia* | 1. November | 1974 | 24. Oktober | 1964 |
+| São Tomé und Príncipe | 15. Januar | 2024 B | 14. April | 2024 |
 | Schweden* | 2. April | 1965 | 1. Juli | 1965 |
 | Schweiz | 3. Juli | 1972 | 1. Oktober | 1972 |
 | Senegal | 21. September | 2005 B | 20. Dezember | 2005 |
@@ -636,6 +638,7 @@ Geltungsbereich am 9. Juni 2023
 | Slowenien | 6. Juli | 1992 N | 25. Juni | 1991 |
 | Spanien* | 12. Mai | 1997 B | 10. August | 1997 |
 | St. Vincent und die Grenadinen* | 27. April | 1999 N | 27. Oktober | 1979 |
+| Südsudan | 4. November | 2024 B | 2. Februar | 2025 |
 | Togo | 14. Juli | 2021 B | 12. Oktober | 2021 |
 | Trinidad und Tobago | 11. April | 1966 | 31. August | 1962 |
 | Tschad | 12. August | 1999 B | 10. November | 1999 |
