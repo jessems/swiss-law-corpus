@@ -4,28 +4,22 @@ sr: "0.231.171"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/2696_2696_2696"
 title: "Convention internationale du 26 octobre 1961 sur la protection des artistes interprètes ou exécutants, des producteurs de phonogrammes et des organismes de radiodiffusion"
 lang: "fr"
-version: "2020-11-17"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/2696_2696_2696/20201117/fr/xml/fedlex-data-admin-ch-eli-cc-1993-2696_2696_2696-20201117-fr-xml-2.xml"
+version: "2026-05-22"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/2696_2696_2696/20260522/fr/xml/fedlex-data-admin-ch-eli-cc-1993-2696_2696_2696-20260522-fr-xml-3.xml"
 format: "akn"
 ---
 
 0.231.171
 
-RO **1993** 2696
+<sup></sup>RO **1993** 2696
 
 Texte original
 
 Convention internationale<br>sur la protection des artistes interprètes ou exécutants, des producteurs de phonogrammes et des organismes de radiodiffusion
 
-Conclue à Rome le 26 octobre 1961
+Conclue à Rome le 26 octobre 1961<br>Approuvée par l’Assemblée fédérale le 4 juin 1992[^1]<br>Instrument d’adhésion déposé par la Suisse le 24 juin 1993<br>Entrée en vigueur pour la Suisse le 24 septembre 1993
 
-Approuvée par l’Assemblée fédérale le 4 juin 1992[^1]
-
-Instrument d’adhésion déposé par la Suisse le 24 juin 1993
-
-Entrée en vigueur pour la Suisse le 24 septembre 1993
-
-(Etat le 17 novembre 2020)
+(État le 22 mai 2026)
 
 Les États contractants,
 
@@ -315,9 +309,9 @@ Fait à Rome, le 26 octobre 1961, en un seul exemplaire en français, en anglais
 
 (Suivent les signatures)
 
-Champ d’application le 17 novembre 2020
+Champ d’application le 22 mai 2026
 
-| États parties | Ratification Adhésion (A) Déclaration de succession (S) |  | Entrée en vigueur |  |
+| États parties | Ratification<br>Adhésion (A)<br>Déclaration de succession (S) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
 | Albanie | 1<sup>er</sup> juin | 2000 A | 1<sup>er</sup> septembre | 2000 |
 | Algérie* | 22 janvier | 2007 A | 22 avril | 2007 |
@@ -386,6 +380,7 @@ Champ d’application le 17 novembre 2020
 | Niger* | 5 avril | 1963 A | 18 mai | 1964 |
 | Nigéria* | 29 juillet | 1993 A | 29 octobre | 1993 |
 | Norvège* | 10 avril | 1978 A | 10 juillet | 1978 |
+| Ouzbékistan* | 16 juillet | 2024 A | 16 octobre | 2024 |
 | Panama | 2 juin | 1983 A | 2 septembre | 1983 |
 | Paraguay | 26 novembre | 1969 | 26 février | 1970 |
 | Pays-Bas* | 7 juillet | 1993 A | 7 octobre | 1993 |
@@ -398,12 +393,13 @@ Champ d’application le 17 novembre 2020
 | République tchèque* | 30 septembre | 1993 S | 1<sup>er</sup> janvier | 1993 |
 | Roumanie* | 22 juillet | 1998 A | 22 octobre | 1998 |
 | Royaume-Uni* | 30 octobre | 1963 | 18 mai | 1964 |
-| [tab]Bermudes* | 10 mars | 1970 | 10 juin | 1970 |
-| [tab]Gibraltar* | 20 décembre | 1966 | 20 mars | 1967 |
+| Bermudes* | 10 mars | 1970 | 10 juin | 1970 |
+| Gibraltar* | 20 décembre | 1966 | 20 mars | 1967 |
 | Guernesey | 30 septembre | 2020 | 30 décembre | 2020 |
-| [tab]Île de Man* | 28 avril | 1999 | 28 juillet | 1999 |
+| Île de Man* | 28 avril | 1999 | 28 juillet | 1999 |
 | Jersey | 30 septembre | 2020 | 30 décembre | 2020 |
 | Russie* | 26 février | 2003 A | 26 mai | 2003 |
+| Saint-Kitts-et-Nevis | 6 novembre | 2025 A | 6 février | 2026 |
 | Sainte-Lucie* | 17 mai | 1996 A | 17 août | 1996 |
 | Serbie | 10 mars | 2003 | 10 juin | 2003 |
 | Slovaquie* | 28 mai | 1993 S | 1<sup>er</sup> janvier | 1993 |
@@ -413,13 +409,15 @@ Champ d’application le 17 novembre 2020
 | Syrie | 13 février | 2006 A | 13 mai | 2006 |
 | Tadjikistan | 19 février | 2008 A | 19 mai | 2008 |
 | Togo | 10 mars | 2003 A | 10 juin | 2003 |
+| Trinité-et-Tobago | 9 décembre | 2019 A | 9 mars | 2020 |
+| Tunisie | 13 avril | 2023 A | 13 juillet | 2023 |
 | Turkménistan | 31 août | 2020 A | 30 novembre | 2020 |
 | Turquie | 8 janvier | 2004 A | 8 avril | 2004 |
 | Ukraine | 12 mars | 2002 A | 12 juin | 2002 |
 | Uruguay | 4 avril | 1977 A | 4 juillet | 1977 |
 | Venezuela | 30 octobre | 1995 A | 30 janvier | 1996 |
 | Vietnam* | 1<sup>er</sup> décembre | 2006 A | 1<sup>er</sup> mars | 2007 |
-| <sup>*</sup> Réserves et déclarations.Les réserves et déclarations, à l’exception de celles de la Suisse, ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l'adresse du site Internet des Nations Unies: http://treaties.un.org/ > Enregistrement et Publication > Recueil des Traités des Nations Unies, ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne. |  |  |  |  |
+| * Réserves et déclarations.Les réserves et déclarations ne sont pas publiées au RO, à l’exception de celles de la Suisse. Les textes en français et en anglais pourront être consultés à l’adresse du site Internet de l’Organisation des Nations Unies (ONU): https://treaties.un.org ou obtenus à la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne. |  |  |  |  |
 
 Réserves et déclarations
 
