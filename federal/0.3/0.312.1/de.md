@@ -4,8 +4,8 @@ sr: "0.312.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2002/586"
 title: "Römer Statut des Internationalen Strafgerichtshofs vom 17. Juli 1998"
 lang: "de"
-version: "2024-06-13"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/586/20240613/de/xml/fedlex-data-admin-ch-eli-cc-2002-586-20240613-de-xml-2.xml"
+version: "2026-05-22"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2002/586/20260522/de/xml/fedlex-data-admin-ch-eli-cc-2002-586-20260522-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Römer Statut <br>des Internationalen Strafgerichtshofs<sup>[^1]</sup> <sup>[^2]
 
 Abgeschlossen in Rom am 17. Juli 1998 <br>Von der Bundesversammlung genehmigt am 22. Juni 2001[^3] <br>Ratifikationsurkunde durch die Schweiz hinterlegt am 12. Oktober 2001 <br>In Kraft getreten für die Schweiz am 1. Juli 2002
 
-(Stand am 13. Juni 2024)
+(Stand am 22. Mai 2026)
 
 *Präambel*
 
@@ -1832,7 +1832,7 @@ Geschehen zu Rom am 17. Juli 1998.
 
 (Es folgen die Unterschriften)
 
-Geltungsbereich am 12. Mai 2022
+Geltungsbereich am 22. Mai 2026
 
 | Vertragsstaaten | Ratifikation Beitritt (B) Nachfolgeerklärung (N) |  | Inkrafttreten |  |
 |---|---|---|---|---|
@@ -1841,6 +1841,7 @@ Geltungsbereich am 12. Mai 2022
 | Andorra<sup>*</sup> | 30. April | 2001 | 1. Juli | 2002 |
 | Antigua und Barbuda | 18. Juni | 2001 | 1. Juli | 2002 |
 | Argentinien<sup>*</sup> | 8. Februar | 2001 | 1. Juli | 2002 |
+| Armenien | 14. November | 2023 | 1. Februar | 2024 |
 | Australien<sup>*</sup> | 1. Juli | 2002 | 1. September | 2002 |
 | Bangladesch | 23. März | 2010 | 1. Juni | 2010 |
 | Barbados | 10. Dezember | 2002 | 1. März | 2003 |
@@ -1958,7 +1959,7 @@ Geltungsbereich am 12. Mai 2022
 | Tschechische Republik* | 21. Juli | 2009 | 1. Oktober | 2009 |
 | Tunesien | 24. Juni | 2011 B | 1. September | 2011 |
 | Uganda | 14. Juni | 2002 | 1. September | 2002 |
-| Ungarn<sup>*</sup> | 30. November | 2001 | 1. Juli | 2002 |
+| Ukraine* | 25. Oktober | 2024 | 1. Januar | 2025 |
 | Uruguay<sup>*</sup> | 28. Juni | 2002 | 1. September | 2002 |
 | Vanuatu | 2. Dezember | 2011 B | 1. Februar | 2012 |
 | Venezuela | 7. Juni | 2000 | 1. Juli | 2002 |
@@ -1972,12 +1973,12 @@ Geltungsbereich am 12. Mai 2022
 | Insel Man | 28. November | 2012 | 1. Februar | 2013 |
 | Kaimaninseln | 11. März | 2010 | 11. März | 2010 |
 | Montserrat | 11. März | 2010 | 11. März | 2010 |
-| Pitcairn-Inseln (Ducie, Oeno, Henderson und Pitcairn) | 11. März | 2010 | 11. März | 2010 |
+| Pitcairn-Inseln (Ducie, Oeno, <br> Henderson und Pitcairn) | 11. März | 2010 | 11. März | 2010 |
 | St. Helena und Nebengebiete <br> (Ascension und <br> Tristan da Cunha) | 11. März | 2010 | 11. März | 2010 |
 | Turks- und Caicosinseln | 11. März | 2010 | 11. März | 2010 |
 | Zentralafrikanische Republik | 3. Oktober | 2001 | 1. Juli | 2002 |
 | Zypern<sup>*</sup> | 7. März | 2002 | 1. Juli | 2002 |
-| * Vorbehalte und Erklärungen.** Einwendungen.Die Vorbehalte, Erklärungen und Einwendungen werden in der AS nicht veröffentlicht, mit Ausnahme der Vorbehalte und Erklärungen der Schweiz. Die französischen und englischen Texte können auf der Internetseite der Vereinten Nationen: treaties.un.org/ eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.<sup>a</sup> Das Statut gilt nicht für Tokelau.<sup>b</sup> Für das Königreich in Europa. |  |  |  |  |
+| * Vorbehalte und Erklärungen.** Einwendungen.Die Vorbehalte, Erklärungen und Einwendungen werden in der AS nicht veröffentlicht, mit Ausnahme der Vorbehalte und Erklärungen der Schweiz. Die französischen und englischen Texte können auf der Internetseite der Organisation der Vereinten Nationen (UNO): http://treaties.un.org eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.<sup>a</sup> Das Statut gilt nicht für Tokelau.<sup>b</sup> Für das Königreich in Europa. |  |  |  |  |
 
 Vorbehalte und Erklärungen
 
@@ -1996,7 +1997,7 @@ Erklärungen der Schweiz auf Grund des Artikels 103 Absatz 1
 Die Schweiz erklärt ihre Bereitschaft, nach Artikel 103 Absatz 1 des Statuts Personen, die vom Gerichtshof zu einer Freiheitsstrafe verurteilt wurden, zum Vollzug der Strafe zu übernehmen, sofern diese Personen Schweizer Bürgerinnen oder Bürger sind oder in der Schweiz ihren gewöhnlichen Aufenthalt haben.
 
 [^1]: Der Titel der abgestimmten deutschen Übersetzung dieses Vertrags lautet: «Römisches Statut des Internationalen Strafgerichtshofs». Es wurde Einvernehmen unter den Beteiligten erzielt, dass jede Seite in innerstaatlichen Dokumenten die Bezeichnung «Römer Statut des Internationalen Strafgerichtshofs» verwenden kann.
-[^2]: Die Änd. vom 10. Juni 2010 (SR 0.312.12; AS 2015 3833) und 11. Juni 2010 (SR 0.312.11; AS 2015 3825) sind im vorliegenden Text eingebaut, gelten aber nur im Verhältnis zu jenen Staaten, die ihnen beigetreten sind. Siehe die entsprechenden Geltungsbereiche.
+[^2]: Die Änd. vom 10. Juni 2010 (SR 0.312.12 ; AS 2015 3833) und 11. Juni 2010 (SR 0.312.11 ; AS 2015 3825 ) sind im vorliegenden Text eingebaut, gelten aber nur im Verhältnis zu jenen Staaten, die ihnen beigetreten sind. Siehe die entsprechenden Geltungsbereiche.
 [^3]: Art. 1 Abs. 1 des BB vom 22. Juni 2001 (AS 2002 3741)
 [^4]: SR 0.120
 [^5]: Aufgehoben durch Anhang I Ziff. 1 der Änderungen betreffend das Verbrechen der Aggression vom 11. Juni 2010, von der BVers genehmigt am 20. März 2015 und mit Wirkung für die Schweiz am 10. Sept. 2016 (AS 2015 3825; BBl 2014 2045).
