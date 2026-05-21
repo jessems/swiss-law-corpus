@@ -4,28 +4,24 @@ sr: "0.231.171"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/2696_2696_2696"
 title: "Convenzione internazionale del 26 ottobre 1961 sulla protezione degli artisti interpreti o esecutori, dei produttori di fonogrammi e degli organismi di radiodiffusione"
 lang: "it"
-version: "2020-11-17"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/2696_2696_2696/20201117/it/xml/fedlex-data-admin-ch-eli-cc-1993-2696_2696_2696-20201117-it-xml-2.xml"
+version: "2026-05-22"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/2696_2696_2696/20260522/it/xml/fedlex-data-admin-ch-eli-cc-1993-2696_2696_2696-20260522-it-xml-3.xml"
 format: "akn"
 ---
 
 0.231.171
 
-RU **1993** 2696; FF **1989** II 413
+<sup></sup>RU **1993** 2696; FF **1989** II 413
 
 Testo ufficiale italiano
 
 Convenzione internazionale<br>sulla protezione degli artisti interpreti<br>o esecutori, dei produttori di fonogrammi<br>e degli organismi di radiodiffusione
 
-Conclusa a Roma il 26 ottobre 1961
-
-Appprovata dall’Assemblea federale il 4 giugno 1992[^1]
-
-Strumento di adesione depositato dalla Svizzera il 24 giugno 1993
+Conclusa a Roma il 26 ottobre 1961<br>Appprovata dall’Assemblea federale il 4 giugno 1992[^1]<br>Strumento di adesione depositato dalla Svizzera il 24 giugno 1993
 
 Entrata in vigore per la Svizzera il 24 settembre 1993
 
-(Stato 17 novembre 2020)
+(Stato 22 maggio 2026)
 
 Gli Stati contraenti,
 
@@ -176,7 +172,7 @@ Nel partecipare alla presente convenzione, ogni Stato accetta tutti gli obblighi
   - ii) che non applicherà le disposizioni di tale articolo per quanto riguarda determinate utilizzazioni;
   - iii) che non applicherà le disposizioni di tale articolo per quanto riguarda i fonogrammi il cui produttore non sia cittadino di uno Stato contraente;
   - iv) che per quanto concerne i fonogrammi il cui produttore sia cittadino di un altro Stato contraente, limiterà l’estensione e la durata della protezione prevista in tale articolo a quelle relative alla protezione che quest’ultimo Stato contraente accorda ai fonogrammi fissati per la prima volta dal cittadino dello Stato autore della dichiarazione; tuttavia, quando lo Stato contraente del quale il produttore è cittadino non accorda la protezione allo stesso beneficiario o agli stessi beneficiari cui la protezione è accordata dallo Stato contraente autore della dichiarazione, questo fatto non pregiudicherà in alcun modo l’estensione della protezione stessa;
-- b) per quanto riguarda l’articolo 13, che non applicherà le disposizioni del comma *d)*di tale articolo; se uno Stato contraente fa una simile dichiarazione, gli altri Stati contraenti non saranno tenuti ad accordare il diritto previsto nel comma d) dell’articolo 13 agli organismi di radiodiffusione aventi la loro sede. sociale nel territorio dello Stato predetto.
+- b) per quanto riguarda l’articolo 13, che non applicherà le disposizioni del comma d) di tale articolo; se uno Stato contraente fa una simile dichiarazione, gli altri Stati contraenti non saranno tenuti ad accordare il diritto previsto nel comma d) dell’articolo 13 agli organismi di radiodiffusione aventi la loro sede. sociale nel territorio dello Stato predetto.
 
 <sup>2.</sup> Se la notifica prevista nel paragrafo 1 del presente articolo è depositata in una data posteriore a quella del deposito dello strumento di ratifica, di accettazione o di adesione, essa non prenderà effetto che sei mesi dopo il suo deposito.
 
@@ -315,9 +311,9 @@ Fatto a Roma, il 26 ottobre 1961, in un solo esemplare in francese, in inglese e
 
 (Seguono le firme)
 
-Campo d’applicazione il 17 novembre 2020
+Campo d’applicazione il 22 maggio 2026
 
-| Stati partecipanti | Ratifica Adesione (A) Dichiarazione di successione (S) |  | Entrata in vigore |  |
+| Stati partecipanti | Ratifica<br>Adesione (A)<br>Dichiarazione <br>di successione (S) |  | Entrata in vigore |  |
 |---|---|---|---|---|
 | Albania | 1° giugno | 2000 A | 1° settembre | 2000 |
 | Algeria<sup>*</sup> | 22 gennaio | 2007 A | 22 aprile | 2007 |
@@ -402,6 +398,7 @@ Campo d’applicazione il 17 novembre 2020
 | Jersey | 30 settembre | 2020 | 30 dicembre | 2020 |
 | Romania<sup>*</sup> | 22 luglio | 1998 A | 22 ottobre | 1998 |
 | Russia<sup>*</sup> | 26 febbraio | 2003 A | 26 maggio | 2003 |
+| Saint Kitts e Nevis | 6 novembre | 2025 A | 6 febbraio | 2026 |
 | Saint Lucia<sup>*</sup> | 17 maggio | 1996 A | 17 agosto | 1996 |
 | Serbia | 10 marzo | 2003 | 10 giugno | 2003 |
 | Siria | 13 febbraio | 2006 A | 13 maggio | 2006 |
@@ -412,14 +409,17 @@ Campo d’applicazione il 17 novembre 2020
 | Svizzera<sup>*</sup> | 24 giugno | 1993 A | 24 settembre | 1993 |
 | Tagikistan | 19 febbraio | 2008 A | 19 maggio | 2008 |
 | Togo | 10 marzo | 2003 A | 10 giugno | 2003 |
+| Trinidad e Tobago | 9 dicembre | 2019 A | 9 marzo | 2020 |
+| Tunisia | 13 aprile | 2023 A | 13 luglio | 2023 |
 | Turchia | 8 gennaio | 2004 A | 8 aprile | 2004 |
 | Turkmenistan | 31 agosto | 2020 A | 30 novembre | 2020 |
 | Ucraina | 12 marzo | 2002 A | 12 giugno | 2002 |
 | Ungheria | 10 novembre | 1994 | 10 febbraio | 1995 |
 | Uruguay | 4 aprile | 1977 A | 4 luglio | 1977 |
+| Uzbekistan<sup>*</sup> | 16 luglio | 2024 A | 16 ottobre | 2024 |
 | Venezuela | 30 ottobre | 1995 A | 30 gennaio | 1996 |
 | Vietnam<sup>*</sup> | 1° dicembre | 2006 A | 1° marzo | 2007 |
-| * Riserve e dichiarazioni.<br>Le riserve e dichiarazioni non sono pubblicate nella RU, eccetto quelle della Svizzera. Il testo, francese ed inglese, può essere consultato sul sito Internet dell'Organizzazione delle Nazioni Unite: http://treaties.un.org/ > Enregistrement et Publication > Recueil des Traités des Nations Unies, oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna. |  |  |  |  |
+| * Riserve e dichiarazioni.<br>Le riserve e le dichiarazioni non sono pubblicate nella RU, eccetto quelle della Svizzera. Il testo, in francese e inglese, può essere consultato sul sito Internet dell’Organizzazione delle Nazioni Unite (ONU): https://treaties.un.org oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna. |  |  |  |  |
 
 Riserve e dichiarazioni
 
@@ -436,9 +436,9 @@ Conformemente alle disposizioni dell’articolo 16 paragrafo 1 della convenzione
 Il Governo svizzero dichiara inoltre che, per quanto concerne i fonogrammi il cui produttore è cittadino di un altro Stato contraente, limiterà l’estensione e la durata della protezione prevista all’articolo 12 a quelle relative alla protezione che quest’ultimo Stato contraente accorda ai fonogrammi fissati per la prima volta da un cittadino svizzero, conformemente alle disposizioni dell’articolo 16 paragrafo 1 comma a) iv) della convenzione.
 
 [^1]: Art. 2 cpv. I del DF del 4 giu. 1992 (RU 1993 2634).
-[^2]: RS 0.231.0, 0.231.01
+[^2]: RS 0.231.0,0.231.01
 [^3]: RS 0.231.0, 0.231.01
-[^4]: RS 0.231.0, 0.231.01
+[^4]: RS 0.231.0,0.231.01
 [^5]: RS 0.231.12,0.231.13, 0.231.14,0.231.15
 [^6]: RS 0.231.0, 0.231.01
 [^7]: RS 0.231.12,0.231.13,0.231.14,0.231.15
