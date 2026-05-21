@@ -4,8 +4,8 @@ sr: "0.814.201"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/207"
 title: "Protocole du 17 juin 1999 sur l'eau et la santé à la Convention de 1992 sur la protection et l'utilisation des cours d'eau transfrontières et des lacs internationaux"
 lang: "fr"
-version: "2020-07-07"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/207/20200707/fr/xml/fedlex-data-admin-ch-eli-cc-2007-207-20200707-fr-xml-2.xml"
+version: "2026-05-22"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/207/20260522/fr/xml/fedlex-data-admin-ch-eli-cc-2007-207-20260522-fr-xml.xml"
 format: "akn"
 ---
 
@@ -25,33 +25,33 @@ Instrument de ratification déposé par la Suisse le 27 octobre 2006
 
 Entré en vigueur pour la Suisse le 25 janvier 2007
 
-(Etat le 7 juillet 2020)
+(État le 22 mai 2026)
 
 Les Parties au présent Protocole,
 
-sachant que l’eau est essentielle à la vie et que la disponibilité d’eau en quantité et d’une qualité suffisantes pour répondre aux besoins fondamentaux de l’homme est indispensable aussi bien pour une amélioration de la santé que pour un développement durable;
+sachant que l’eau est essentielle à la vie et que la disponibilité d’eau en quantité et d’une qualité suffisantes pour répondre aux besoins fondamentaux de l’homme est indispensable aussi bien pour une amélioration de la santé que pour un développement durable,
 
-reconnaissant les avantages pour la santé et le bien-être de l’homme qu’offrent une eau salubre et propre et un milieu aquatique harmonieux et fonctionnant correctement;
+reconnaissant les avantages pour la santé et le bien-être de l’homme qu’offrent une eau salubre et propre et un milieu aquatique harmonieux et fonctionnant correctement,
 
-conscientes du fait que les eaux superficielles et les eaux souterraines sont des ressources renouvelables ayant une capacité limitée à se remettre des impacts préjudiciables, sur le plan quantitatif et qualitatif, des activités humaines et du fait que tout non-respect de ces limites peut avoir des effets préjudiciables, à court et à long termes, sur la santé et le bien-être des personnes qui dépendent de ces ressources et de leur qualité, et qu’en conséquence une gestion durable du cycle hydrologique est indispensable tant pour répondre aux besoins de l’homme que pour protéger l’environnement;
+conscientes du fait que les eaux superficielles et les eaux souterraines sont des ressources renouvelables ayant une capacité limitée à se remettre des impacts préjudiciables, sur le plan quantitatif et qualitatif, des activités humaines et du fait que tout non-respect de ces limites peut avoir des effets préjudiciables, à court et à long termes, sur la santé et le bien-être des personnes qui dépendent de ces ressources et de leur qualité, et qu’en conséquence une gestion durable du cycle hydrologique est indispensable tant pour répondre aux besoins de l’homme que pour protéger l’environnement,
 
-conscientes également des conséquences sur la santé publique des déficits d’eau en quantité et d’une qualité suffisantes pour répondre aux besoins fondamentaux de l’homme, et des graves effets de tels déficits, en particulier sur les personnes vulnérables, défavorisées ou socialement exclues;
+conscientes également des conséquences sur la santé publique des déficits d’eau en quantité et d’une qualité suffisantes pour répondre aux besoins fondamentaux de l’homme, et des graves effets de tels déficits, en particulier sur les personnes vulnérables, défavorisées ou socialement exclues,
 
-conscientes du fait que prévenir, combattre et faire reculer les maladies liées à l’eau sont des tâches importantes et urgentes qui ne peuvent être menées à bien que par une coopération renforcée à tous les niveaux et entre tous les secteurs, aussi bien au sein des pays qu’entre les États;
+conscientes du fait que prévenir, combattre et faire reculer les maladies liées à l’eau sont des tâches importantes et urgentes qui ne peuvent être menées à bien que par une coopération renforcée à tous les niveaux et entre tous les secteurs, aussi bien au sein des pays qu’entre les États,
 
-conscientes également du fait que la surveillance des maladies liées à l’eau et la mise en place de systèmes d’alerte rapide et d’intervention sont des aspects importants de l’action à mener pour prévenir, combattre et faire reculer ces maladies;
+conscientes également du fait que la surveillance des maladies liées à l’eau et la mise en place de systèmes d’alerte rapide et d’intervention sont des aspects importants de l’action à mener pour prévenir, combattre et faire reculer ces maladies,
 
-se fondant sur les conclusions de la Conférence des Nations Unies sur l’environnement et le développement (Rio de Janeiro, 1992), notamment sur la Déclaration de Rio sur l’environnement et le développement et le programme Action 21, ainsi que sur le programme relatif à la poursuite de la mise en œuvre d’Action 21 (New York, 1997) et sur la décision concernant à la gestion durable des eaux douces, prise en conséquence par la Commission du développement durable (New York, 1998);
+se fondant sur les conclusions de la Conférence des Nations Unies sur l’environnement et le développement (Rio de Janeiro, 1992), notamment sur la Déclaration de Rio sur l’environnement et le développement et le programme Action 21, ainsi que sur le programme relatif à la poursuite de la mise en œuvre d’Action 21 (New York, 1997) et sur la décision concernant à la gestion durable des eaux douces, prise en conséquence par la Commission du développement durable (New York, 1998),
 
-s’inspirant des dispositions pertinentes de la Convention de 1992 sur la protection et l’utilisation des cours d’eau transfrontières et des lacs internationaux[^2] et soulignant la nécessité à la fois d’encourager une application plus large de ces dispositions et de compléter ladite convention par d’autres mesures visant à renforcer la protection de la santé publique;
+s’inspirant des dispositions pertinentes de la Convention de 1992 sur la protection et l’utilisation des cours d’eau transfrontières et des lacs internationaux[^2] et soulignant la nécessité à la fois d’encourager une application plus large de ces dispositions et de compléter ladite convention par d’autres mesures visant à renforcer la protection de la santé publique,
 
-notant la Convention de 1991 sur l’évaluation de l’impact sur l’environnement dans un contexte transfrontière[^3], la Convention de 1992 sur les effets transfrontières des accidents industriels[^4], la Convention des Nations Unies de 1997 sur le droit relatif aux utilisations des cours d’eau internationaux à des fins autres que la navigation et la Convention de 1998 sur l’accès à l’information, la participation du public au processus décisionnel et l’accès à la justice en matière d’environnement;
+notant la Convention de 1991 sur l’évaluation de l’impact sur l’environnement dans un contexte transfrontière[^3], la Convention de 1992 sur les effets transfrontières des accidents industriels[^4], la Convention des Nations Unies de 1997 sur le droit relatif aux utilisations des cours d’eau internationaux à des fins autres que la navigation et la Convention de 1998 sur l’accès à l’information, la participation du public au processus décisionnel et l’accès à la justice en matière d’environnement,
 
-notant en outre les principes, buts et recommandations pertinents de la Charte européenne de l’environnement et de la santé de 1989, la Déclaration d’Helsinki de 1994 sur l’environnement et la santé, et les déclarations ministérielles, les recommandations et les résolutions adoptées dans le cadre du processus «Un environnement pour l’Europe»;
+notant en outre les principes, buts et recommandations pertinents de la Charte européenne de l’environnement et de la santé de 1989, la Déclaration d’Helsinki de 1994 sur l’environnement et la santé, et les déclarations ministérielles, les recommandations et les résolutions adoptées dans le cadre du processus «Un environnement pour l’Europe»,
 
-reconnaissant le bien-fondé et l’utilité d’autres initiatives, instruments et processus liés à l’environnement en Europe et notant également l’élaboration et la mise en œuvre de plans d’action nationaux pour l’environnement et la santé et de plans d’action nationaux pour l’environnement;
+reconnaissant le bien-fondé et l’utilité d’autres initiatives, instruments et processus liés à l’environnement en Europe et notant également l’élaboration et la mise en œuvre de plans d’action nationaux pour l’environnement et la santé et de plans d’action nationaux pour l’environnement,
 
-notant avec satisfaction les mesures déjà prises par la Commission économique des Nations Unies pour l’Europe et par le Bureau régional de l’Europe de l’Organisation mondiale de la santé pour renforcer la coopération bilatérale et multilatérale en vue de prévenir, de combattre et de faire reculer les maladies liées à l’eau;
+notant avec satisfaction les mesures déjà prises par la Commission économique des Nations Unies pour l’Europe et par le Bureau régional de l’Europe de l’Organisation mondiale de la santé pour renforcer la coopération bilatérale et multilatérale en vue de prévenir, de combattre et de faire reculer les maladies liées à l’eau,
 
 encouragées par les nombreux exemples de résultats positifs obtenus par les États membres de la Commission économique des Nations Unies pour l’Europe et par les États membres du Comité régional de l’Europe de l’Organisation mondiale de la santé pour ce qui est d’atténuer la pollution et de maintenir ou de rétablir des milieux aquatiques à même de favoriser la santé et le bien-être de l’homme,
 
@@ -492,11 +492,11 @@ L’original du présent Protocole, dont les textes allemand, anglais, français
 
 Fait à Londres, le dix-sept juin mil neuf cent quatre-vingt-dix-neuf.
 
-(*Suivent les signatures*)
+(Suivent les signatures)
 
-Champ d’application le 7 juillet 2020
+Champ d’application le 22 mai 2026
 
-| États parties | Ratification Adhésion (A) |  | Entrée en vigueur |  |
+| États parties | Ratification<br>Adhésion (A) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
 | Albanie | 8 mars | 2002 | 4 août | 2005 |
 | Allemagne | 15 janvier | 2007 | 15 avril | 2007 |
@@ -510,12 +510,15 @@ Champ d’application le 7 juillet 2020
 | Finlande | 3 mars | 2005 | 4 août | 2005 |
 | France | 6 mai | 2005 | 4 août | 2005 |
 | Hongrie | 7 décembre | 2001 | 4 août | 2005 |
+| Kazakhstan | 5 janvier | 2026 A | 5 avril | 2026 |
 | Lettonie | 24 novembre | 2004 | 4 août | 2005 |
 | Lituanie | 17 mars | 2004 | 4 août | 2005 |
 | Luxembourg | 4 octobre | 2001 | 4 août | 2005 |
+| Macédoine du Nord | 28 septembre | 2023 A | 27 décembre | 2023 |
 | Moldova | 16 septembre | 2005 | 15 décembre | 2005 |
 | Monténégro | 22 novembre | 2019 A | 20 février | 2020 |
 | Norvège | 6 janvier | 2004 | 4 août | 2005 |
+| Ouzbékistan | 26 décembre | 2023 A | 25 mars | 2024 |
 | Pays-Bas | 25 juin | 2009 | 23 septembre | 2009 |
 | Portugal | 6 septembre | 2006 | 5 décembre | 2006 |
 | République tchèque | 15 novembre | 2001 | 4 août | 2005 |
