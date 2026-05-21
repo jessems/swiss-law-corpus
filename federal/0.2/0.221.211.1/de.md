@@ -4,8 +4,8 @@ sr: "0.221.211.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1991/307_307_307"
 title: "Übereinkommen der Vereinten Nationen vom 11. April 1980 über Verträge über den internationalen Warenkauf"
 lang: "de"
-version: "2022-10-26"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/307_307_307/20221026/de/xml/fedlex-data-admin-ch-eli-cc-1991-307_307_307-20221026-de-xml-4.xml"
+version: "2026-05-22"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/307_307_307/20260522/de/xml/fedlex-data-admin-ch-eli-cc-1991-307_307_307-20260522-de-xml.xml"
 format: "akn"
 ---
 
@@ -25,7 +25,7 @@ Schweizerische Beitrittsurkunde hinterlegt am 21. Februar 1990
 
 In Kraft getreten für die Schweiz am 1. März 1991
 
-(Stand am 26. Oktober 2022)
+(Stand am 22. Mai 2026)
 
 Die Vertragsstaaten dieses Übereinkommens,
 
@@ -768,7 +768,7 @@ Geschehen zu Wien, am 11. April 1980 in einer Urschrift in arabischer, chinesisc
 
 (Es folgen die Unterschriften)
 
-Geltungsbereich am 26. Oktober 2022
+Geltungsbereich am 22. Mai 2026
 
 | Vertragsstaaten | Ratifikation Beitritt (B) Nachfolgeerklärung (N) |  | Inkrafttreten |  |
 |---|---|---|---|---|
@@ -847,10 +847,12 @@ Geltungsbereich am 26. Oktober 2022
 | Peru | 25. März | 1999 B | 1. April | 2000 |
 | Polen | 19. Mai | 1995 | 1. Juni | 1996 |
 | Portugal | 23. September | 2020 B | 1. Oktober | 2021 |
+| Ruanda | 22. September | 2023 B | 1. Oktober | 2024 |
 | Rumänien | 22. Mai | 1991 B | 1. Juni | 1992 |
 | Russland* | 16. August | 1990 B | 1. September | 1991 |
 | Sambia | 6. Juni | 1986 B | 1. Januar | 1988 |
 | San Marino | 22. Februar | 2012 B | 1. März | 2013 |
+| Saudi-Arabien* | 3. August | 2023 | 1. September | 2024 |
 | Schweden* | 15. Dezember | 1987 | 1. Januar | 1989 |
 | Schweiz | 21. Februar | 1990 B | 1. März | 1991 |
 | Serbien | 12. März | 2001 N | 27. April | 1992 |
@@ -871,6 +873,6 @@ Geltungsbereich am 26. Oktober 2022
 | Vereinigte Staaten* | 11. Dezember | 1986 | 1. Januar | 1988 |
 | Vietnam<sup>*</sup> | 18. Dezember | 2015 B | 1. Januar | 2017 |
 | Zypern | 7. März | 2005 B | 1. April | 2006 |
-| * Vorbehalte und Erklärungen.Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen und englischen Texte können auf der Internetseite der Vereinten Nationen: http://treaties.un.org/ > Enregistrement et Publication > Recueil des Traités des Nations Unies eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern bezogen werden. |  |  |  |  |
+| * Vorbehalte und Erklärungen.Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen und englischen Texte können auf der Internetseite der Organisation der Vereinten Nationen (UNO): https://treaties.un.org eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden. |  |  |  |  |
 
 [^1]: AS 1991 306

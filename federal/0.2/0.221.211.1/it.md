@@ -4,8 +4,8 @@ sr: "0.221.211.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1991/307_307_307"
 title: "Convenzione delle Nazioni Unite dell'11 aprile 1980 sui contratti di compravendita internazionale di merci"
 lang: "it"
-version: "2022-10-26"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/307_307_307/20221026/it/xml/fedlex-data-admin-ch-eli-cc-1991-307_307_307-20221026-it-xml-4.xml"
+version: "2026-05-22"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1991/307_307_307/20260522/it/xml/fedlex-data-admin-ch-eli-cc-1991-307_307_307-20260522-it-xml.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Convenzione delle Nazioni Unite<br>sui contratti di compravendita internazionale
 
 Conclusa a Vienna l’11 aprile 1980<br>Approvata dall’Assemblea federale il 6 ottobre 1989[^1]<br>Strumento di adesione depositato dalla Svizzera il 21 febbraio 1990<br>Entrata in vigore per la Svizzera il 1° marzo 1991
 
-(Stato 26 ottobre 2022)
+(Stato 22 maggio 2026)
 
 Gli Stati partecipi della presente Convenzione,
 
@@ -773,11 +773,12 @@ Fatto a Vienna, l’11 aprile millenovecentoottanta, in un solo esemplare di cui
 
 (Seguono le firme)
 
-Campo d’applicazione il 26 ottobre 2022
+Campo d’applicazione il 22 maggio 2026
 
-| Stati partecipanti | Ratifica<br>Adesione (A)<br>Dichiarazione di successione (S) |  | Entrata in vigore |  |
+| Stati partecipanti | Ratifica<br>Adesione (A)<br>Dichiarazione di <br>successione (S) |  | Entrata in vigore |  |
 |---|---|---|---|---|
 | Albania | 13 maggio | 2009 A | 1° giugno | 2010 |
+| Arabia Saudita* | 3 agosto | 2023 | 1° settembre | 2024 |
 | Argentina* | 19 luglio | 1983 A | 1° gennaio | 1988 |
 | Armenia* | 2 dicembre | 2008 A | 1° gennaio | 2010 |
 | Australia* | 17 marzo | 1988 A | 1° aprile | 1989 |
@@ -855,7 +856,8 @@ Campo d’applicazione il 26 ottobre 2022
 | Polonia | 19 maggio | 1995 | 1° giugno | 1996 |
 | Portogallo | 23 settembre | 2020 A | 1° ottobre | 2021 |
 | Romania | 22 maggio | 1991 A | 1° giugno | 1992 |
-| Russia<sup>*</sup> | 16 agosto | 1990 A | 1° settembre | 1991 |
+| Ruanda | 22 settembre | 2023 A | 1° ottobre | 2024 |
+| Russia* | 16 agosto | 1990 A | 1° settembre | 1991 |
 | Saint Vincent e Grenadine* | 12 settembre | 2000 A | 1° ottobre | 2001 |
 | San Marino | 22 febbraio | 2012 A | 1° marzo | 2013 |
 | Serbia | 12 marzo | 2001 S | 27 aprile | 1992 |
@@ -876,6 +878,6 @@ Campo d’applicazione il 26 ottobre 2022
 | Uzbekistan | 27 novembre | 1996 A | 1° dicembre | 1997 |
 | Vietnam<sup>*</sup> | 18 dicembre | 2015 A | 1° gennaio | 2017 |
 | Zambia | 6 giugno | 1986 A | 1° gennaio | 1988 |
-| * Riserve e dichiarazioni.Le riserve e dichiarazioni non sono pubblicate nella RU. Il testo, francese ed inglese, può essere consultato sul sito Internet dell’Organizzazione delle Nazioni Unite: http://treaties.un.org/ > Enregistrement et Publication > Recueil des Traités des Nations Unies, oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna. |  |  |  |  |
+| * Riserve e dichiarazioni.Le riserve e le dichiarazioni non sono pubblicate nella RU, eccetto quelle della Svizzera. Il testo, in francese e inglese, può essere consultato sul sito Internet dell’Organizzazione delle Nazioni Unite (ONU): https://treaties.un.org oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna. |  |  |  |  |
 
 [^1]: RU 1991 306
