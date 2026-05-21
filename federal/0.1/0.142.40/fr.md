@@ -4,8 +4,8 @@ sr: "0.142.40"
 eli: "https://fedlex.data.admin.ch/eli/cc/1972/2320_2374_2150"
 title: "Convention du 28 septembre 1954 relative au statut des apatrides (avec annexe et modèle)"
 lang: "fr"
-version: "2023-06-09"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1972/2320_2374_2150/20230609/fr/xml/fedlex-data-admin-ch-eli-cc-1972-2320_2374_2150-20230609-fr-xml-9.xml"
+version: "2026-05-22"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1972/2320_2374_2150/20260522/fr/xml/fedlex-data-admin-ch-eli-cc-1972-2320_2374_2150-20260522-fr-xml.xml"
 format: "akn"
 ---
 
@@ -25,7 +25,7 @@ Instrument de ratification déposé par la Suisse le 3 juillet 1972
 
 Entrée en vigueur pour la Suisse le 1<sup>er</sup> octobre 1972
 
-(État le 9 juin 2023)
+(État le 22 mai 2026)
 
 *Préambule*
 
@@ -414,7 +414,7 @@ Titre de voyage
 
 (Convention du 28 septembre 1954)
 
-N<sup>o</sup> ......................
+N<sup>o</sup> ………………….
 
 (1)
 
@@ -422,16 +422,16 @@ Titre de voyage
 
 (Convention du 28 septembre 1954)
 
-Ce document expire le .................. sauf prorogation de validité.
+Ce document expire le ……………… sauf prorogation de validité.
 
 Nom:
 
 Prénom(s):
 
-Accompagné de ........ enfant(s)
+Accompagné de …….. enfant(s)
 
 - 1. Ce titre délivré uniquement en vue de fournir au titulaire un document de voyage pouvant tenir lieu de passeport national. Il ne préjuge pas de la nationalité du titulaire et est sans effet sur celle-ci.
-- 2. Le titulaire est autorisé à retourner en, ................... (indication du pays dont les autorités délivrent le titre) jusqu’au ................. sauf mention ci-après d’une date ultérieure. (La période pendant laquelle le titulaire est autorisé à retourner ne doit pas être inférieure à trois mois, sauf lorsque le pays où le titulaire désire se rendre n’exige pas que ce document comporte le droit ne rentrée.)
+- 2. Le titulaire est autorisé à retourner en, ………………. (indication du pays dont les autorités délivrent le titre) jusqu’au …………….. sauf mention ci-après d’une date ultérieure. (La période pendant laquelle le titulaire est autorisé à retourner ne doit pas être inférieure à trois mois, sauf lorsque le pays où le titulaire désire se rendre n’exige pas que ce document comporte le droit ne rentrée.)
 - 3. En cas d’établissement dans un autre pays que celui où le présent titre a été délivré, le titulaire doit, s’il veut se déplacer à nouveau, faire la demande d’un nouveau titre aux autorités compétentes du pays de sa résidence. (L’ancien titre de voyage sera remis à l’autorité qui délivre le nouveau titre pour être renvoyé à l’autorité qui l’a délivré[^4].)
 
 (Ce titre contient 32 pages, non compris la couverture.
@@ -549,9 +549,9 @@ Reproduire dans chaque visa le nom du titulaire.
 
 (Ce titre contient 32 pages, non compris la couverture.)
 
-Champ d’application le 9 juin 2023
+Champ d’application le 22 mai 2026
 
-| États parties | Ratification Adhésion (A) Déclaration de succession (S) |  | Entrée en vigueur |  |
+| États parties | Ratification<br>Adhésion (A)<br>Déclaration de succession (S) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
 | Albanie | 23 juin | 2003 A | 22 septembre | 2003 |
 | Algérie | 15 juillet | 1964 A | 13 octobre | 1964 |
@@ -577,6 +577,7 @@ Champ d’application le 9 juin 2023
 | Chine |  |  |  |  |
 | Hong Kong <sup>a</sup> | 10 juin | 1997 | 1<sup>er</sup>juillet | 1997 |
 | Colombie | 7 octobre | 2019 | 5 janvier | 2020 |
+| Congo (Brazzaville) | 10 octobre | 2023 A | 8 janvier | 2024 |
 | Corée (Sud) | 22 août | 1962 A | 20 novembre | 1962 |
 | Costa Rica | 2 novembre | 1977 | 31 janvier | 1978 |
 | Côte d’Ivoire | 3 octobre | 2013 A | 1<sup>er</sup> janvier | 2014 |
@@ -634,11 +635,13 @@ Champ d’application le 9 juin 2023
 | Royaume-Uni | 16 avril | 1959 | 15 juillet | 1959 |
 | Rwanda | 4 octobre | 2006 A | 2 janvier | 2007 |
 | Saint-Vincent-et-les Grenadines* | 27 avril | 1999 S | 27 octobre | 1979 |
+| Sao Tomé-et-Principe | 15 janvier | 2024 A | 14 avril | 2024 |
 | Sénégal | 21 septembre | 2005 A | 20 décembre | 2005 |
 | Serbie | 12 mars | 2001 S | 27 avril | 1992 |
 | Sierra Leone | 9 mai | 2016 A | 7 août | 2016 |
 | Slovaquie* | 3 avril | 2000 A | 2 juillet | 2000 |
 | Slovénie | 6 juillet | 1992 S | 25 juin | 1991 |
+| Soudan du Sud | 4 novembre | 2024 A | 2 février | 2025 |
 | Suède* | 2 avril | 1965 | 1<sup>er</sup> juillet | 1965 |
 | Suisse | 3 juillet | 1972 | 1<sup>er</sup> octobre | 1972 |
 | Tchad | 12 août | 1999 A | 10 novembre | 1999 |
