@@ -4,8 +4,8 @@ sr: "0.814.201"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/207"
 title: "Protokoll vom 17. Juni 1999 über Wasser und Gesundheit zu dem Übereinkommen von 1992 zum Schutz und zur Nutzung grenzüberschreitender Wasserläufe und internationaler Seen"
 lang: "de"
-version: "2020-07-07"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/207/20200707/de/xml/fedlex-data-admin-ch-eli-cc-2007-207-20200707-de-xml-2.xml"
+version: "2026-05-22"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/207/20260522/de/xml/fedlex-data-admin-ch-eli-cc-2007-207-20260522-de-xml.xml"
 format: "akn"
 ---
 
@@ -25,7 +25,7 @@ Ratifikationsurkunde von der Schweiz hinterlegt am 27. Oktober 2006
 
 In Kraft getreten für die Schweiz am 25. Januar 2007
 
-(Stand am 7. Juli 2020)
+(Stand am 22. Mai 2026)
 
 Die Vertragsparteien dieses Protokolls,
 
@@ -491,7 +491,7 @@ Geschehen zu London am 17. Juni 1999.
 
 (Es folgen die Unterschriften)
 
-Geltungsbereich am 7. Juli 2020
+Geltungsbereich am 22. Mai 2026
 
 | Vertragsstaaten | Ratifikation Beitritt (B) |  | Inkrafttreten |  |
 |---|---|---|---|---|
@@ -504,6 +504,7 @@ Geltungsbereich am 7. Juli 2020
 | Estland | 9. September | 2003 | 4. August | 2005 |
 | Finnland | 3. März | 2005 | 4. August | 2005 |
 | Frankreich | 6. Mai | 2005 | 4. August | 2005 |
+| Kasachstan | 5. Januar | 2026 B | 5. April | 2026 |
 | Kroatien | 28. Juli | 2006 | 26. Oktober | 2006 |
 | Lettland | 24. November | 2004 | 4. August | 2005 |
 | Litauen | 17. März | 2004 | 4. August | 2005 |
@@ -511,6 +512,7 @@ Geltungsbereich am 7. Juli 2020
 | Moldau | 16. September | 2005 | 15. Dezember | 2005 |
 | Montenegro | 22. November | 2019 B | 20. Februar | 2020 |
 | Niederlande | 25. Juni | 2009 | 23. September | 2009 |
+| Nordmazedonien | 28. September | 2023 B | 27. Dezember | 2023 |
 | Norwegen | 6. Januar | 2004 | 4. August | 2005 |
 | Portugal | 6. September | 2006 | 5. Dezember | 2006 |
 | Rumänien | 5. Januar | 2001 | 4. August | 2005 |
@@ -522,6 +524,7 @@ Geltungsbereich am 7. Juli 2020
 | Tschechische Republik | 15. November | 2001 | 4. August | 2005 |
 | Ukraine | 26. September | 2003 | 4. August | 2005 |
 | Ungarn | 7. Dezember | 2001 | 4. August | 2005 |
+| Usbekistan | 26. Dezember | 2023 B | 25. März | 2024 |
 
 [^1]: AS 2007 1275
 [^2]: SR 0.814.20

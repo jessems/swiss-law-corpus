@@ -4,28 +4,22 @@ sr: "0.814.201"
 eli: "https://fedlex.data.admin.ch/eli/cc/2007/207"
 title: "Protocollo del 17 giugno 1999 su acqua e salute della Convenzione del 1992 sulla protezione e l'utilizzazione dei corsi d'acqua transfrontalieri e dei laghi internazionali"
 lang: "it"
-version: "2020-07-07"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/207/20200707/it/xml/fedlex-data-admin-ch-eli-cc-2007-207-20200707-it-xml-2.xml"
+version: "2026-05-22"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/207/20260522/it/xml/fedlex-data-admin-ch-eli-cc-2007-207-20260522-it-xml.xml"
 format: "akn"
 ---
 
 0.814.201
 
-RU **2007** 1277; FF **2004** 6049
+<sup></sup>RU **2007** 1277; FF **2004** 6049
 
 Traduzione
 
 Protocollo <br>su acqua e salute della Convenzione del 1992 <br>sulla protezione e l’utilizzazione dei corsi d’acqua <br>transfrontalieri e dei laghi internazionali
 
-Fatto a Londra il 17 giugno 1999
+Fatto a Londra il 17 giugno 1999<br>Approvato dall’Assemblea federale il 23 giugno 2006[^1]<br>Ratificato con strumenti depositati dalla Svizzera il 27 ottobre 2006<br>Entrato in vigore per la Svizzera il 25 gennaio 2007
 
-Approvato dall’Assemblea federale il 23 giugno 2006[^1]
-
-Ratificato con strumenti depositati dalla Svizzera il 27 ottobre 2006
-
-Entrato in vigore per la Svizzera il 25 gennaio 2007
-
-(Stato 7 luglio 2020)
+(Stato 22 maggio 2026)
 
 Le Parti al presente Protocollo,
 
@@ -45,7 +39,7 @@ basandosi sulle conclusioni della Conferenza delle Nazioni Unite sull’ambiente
 
 traendo ispirazione dalle disposizioni applicabili contenute nella Convenzione del 1992[^2] sulla protezione e l’utilizzazione dei corsi d’acqua transfrontalieri e dei laghi internazionali e sottolineando la necessità di incentivare la più ampia applicazione delle disposizioni in questione e di integrare la Convenzione con altre misure atte ad aumentare la protezione della salute pubblica;
 
-facendo riferimento alla Convenzione del 1991[^3] sulla valutazione dell’impatto ambientale in un contesto transfrontaliero, alla Convenzione del 1992[^4] sugli effetti transfrontalieri degli incidenti industriali, alla Convenzione delle Nazioni Unite del 1997 sul diritto in materia di uso dei corsi d’acqua internazionali per scopi diversi dalla navigazione (*Convention on the Law of the Non-Navigational Uses of Inter**n**a**tional Watercourses*) e alla Convenzione del 1998 sull’accesso all’informazione, la partecipazione dei cittadini al processo decisionale e l’accesso alla giustizia in materia di ambiente;
+facendo riferimento alla Convenzione del 1991[^3] sulla valutazione dell’impatto ambientale in un contesto transfrontaliero, alla Convenzione del 1992[^4] sugli effetti transfrontalieri degli incidenti industriali, alla Convenzione delle Nazioni Unite del 1997 sul diritto in materia di uso dei corsi d’acqua internazionali per scopi diversi dalla navigazione (*Convention on the Law of the Non-Navigational Uses of Inter**national Watercourses*) e alla Convenzione del 1998 sull’accesso all’informazione, la partecipazione dei cittadini al processo decisionale e l’accesso alla giustizia in materia di ambiente;
 
 facendo inoltre riferimento ai principi, ai traguardi e alle raccomandazioni pertinenti della Carta europea sull’ambiente e sulla salute del 1989, della dichiarazione di Helsinki del 1994 su ambiente e salute e alle dichiarazioni, raccomandazioni e risoluzioni ministeriali del processo «Ambiente per l’Europa»;
 
@@ -491,9 +485,9 @@ Fatto a Londra, il diciassette giugno millenovencentonovantanove.
 
 (Seguono le firme)
 
-Campo d’applicazione il 7 luglio 2020
+Campo d’applicazione il 22 maggio 2026
 
-| Stati partecipanti | Ratifica Adesione (A) |  | Entrata in vigore |  |
+| Stati partecipanti | Ratifica<br>Adesione (A) |  | Entrata in vigore |  |
 |---|---|---|---|---|
 | Albania | 8 marzo | 2002 | 4 agosto | 2005 |
 | Azerbaigian | 9 gennaio | 2003 A | 4 agosto | 2005 |
@@ -506,9 +500,11 @@ Campo d’applicazione il 7 luglio 2020
 | Finlandia | 3 marzo | 2005 | 4 agosto | 2005 |
 | Francia | 6 maggio | 2005 | 4 agosto | 2005 |
 | Germania | 15 gennaio | 2007 | 15 aprile | 2007 |
+| Kazakistan | 5 gennaio | 2026 A | 5 aprile | 2026 |
 | Lettonia | 24 novembre | 2004 | 4 agosto | 2005 |
 | Lituania | 17 marzo | 2004 | 4 agosto | 2005 |
 | Lussemburgo | 4 ottobre | 2001 | 4 agosto | 2005 |
+| Macedonia del Nord | 28 settembre | 2023 A | 27 dicembre | 2023 |
 | Moldova | 16 settembre | 2005 | 15 dicembre | 2005 |
 | Montenegro | 22 novembre | 2019 A | 20 febbraio | 2020 |
 | Norvegia | 6 gennaio | 2004 | 4 agosto | 2005 |
@@ -522,6 +518,7 @@ Campo d’applicazione il 7 luglio 2020
 | Svizzera | 27 ottobre | 2006 | 25 gennaio | 2007 |
 | Ucraina | 26 settembre | 2003 | 4 agosto | 2005 |
 | Ungheria | 7 dicembre | 2001 | 4 agosto | 2005 |
+| Uzbekistan | 26 dicembre | 2023 A | 25 marzo | 2024 |
 
 [^1]: RU 2007 1275
 [^2]: RS 0.814.20
