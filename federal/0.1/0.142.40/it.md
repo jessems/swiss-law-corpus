@@ -4,8 +4,8 @@ sr: "0.142.40"
 eli: "https://fedlex.data.admin.ch/eli/cc/1972/2320_2374_2150"
 title: "Convenzione del 28 settembre 1954 sullo statuto degli apolidi (con. All. e Modello)"
 lang: "it"
-version: "2023-06-09"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1972/2320_2374_2150/20230609/it/xml/fedlex-data-admin-ch-eli-cc-1972-2320_2374_2150-20230609-it-xml-9.xml"
+version: "2026-05-22"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1972/2320_2374_2150/20260522/it/xml/fedlex-data-admin-ch-eli-cc-1972-2320_2374_2150-20260522-it-xml.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Convenzione sullo statuto degli apolidi
 
 Conchiusa a Nuova York il 28 settembre 1954<br>Approvata dall’Assemblea federale il 27 aprile 1972[^1]<br>Istrumento di ratificazione depositato dalla Svizzera il 3 luglio 1972<br>Entrata in vigore per la Svizzera il 1° ottobre 1972
 
-(Stato 9 giugno 2023)
+(Stato 22 maggio 2026)
 
 *Preambolo*
 
@@ -543,7 +543,7 @@ Iscrivere in ogni visto il nome del titolare.
 
 (Il presente titolo consta di 32 pagine, copertina esclusa)
 
-Campo d’applicazione il 9 giugno 2023
+Campo d’applicazione il 22 maggio 2026
 
 | Stati partecipanti | Ratifica<br>Adesione (A)<br>Dichiarazione di <br>successione (S) |  | Entrata in vigore |  |
 |---|---|---|---|---|
@@ -572,6 +572,7 @@ Campo d’applicazione il 9 giugno 2023
 | Cina |  |  |  |  |
 | Cina-Hong Kong<sup>*</sup> <sup>a</sup> | 10 giugno | 1997 | 1° luglio | 1999 |
 | Colombia | 7 ottobre | 2019 | 5 gennaio | 2020 |
+| Congo (Brazzaville) | 10 ottobre | 2023 A | 8 gennaio | 2024 |
 | Corea (Sud) | 22 agosto | 1962 A | 20 novembre | 1962 |
 | Costa d’Avorio | 3 ottobre | 2013 A | 1° gennaio | 2014 |
 | Costa Rica | 2 novembre | 1977 | 31 gennaio | 1978 |
@@ -626,12 +627,14 @@ Campo d’applicazione il 9 giugno 2023
 | Romania<sup>*</sup> | 27 gennaio | 2006 A | 27 aprile | 2006 |
 | Ruanda | 4 ottobre | 2006 A | 2 gennaio | 2007 |
 | Saint Vincent e Grenadine<sup>*</sup> | 27 aprile | 1999 S | 27 ottobre | 1979 |
+| São Tomé e Príncipe | 15 gennaio | 2024 A | 14 aprile | 2024 |
 | Senegal | 21 settembre | 2005 A | 20 dicembre | 2005 |
 | Serbia | 12 marzo | 2001 S | 27 aprile | 1992 |
 | Sierra Leone | 9 maggio | 2016 A | 7 agosto | 2016 |
 | Slovacchia<sup>*</sup> | 3 aprile | 2000 A | 2 luglio | 2000 |
 | Slovenia | 6 luglio | 1992 S | 25 giugno | 1991 |
 | Spagna<sup>*</sup> | 12 maggio | 1997 A | 10 agosto | 1997 |
+| Sudan del Sud | 4 novembre | 2024 A | 2 febbraio | 2025 |
 | Svezia<sup>*</sup> | 2 aprile | 1965 | 1° luglio | 1965 |
 | Svizzera | 3 luglio | 1972 | 1° ottobre | 1972 |
 | Togo | 14 luglio | 2021 A | 12 ottobre | 2021 |
