@@ -4,8 +4,8 @@ sr: "0.192.122.971.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1982/1990_1990_1990"
 title: "Protocole du 30 juillet 1936 relatif aux immunités de la Banque des règlements internationaux"
 lang: "fr"
-version: "2016-02-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1982/1990_1990_1990/20160223/fr/xml/fedlex-data-admin-ch-eli-cc-1982-1990_1990_1990-20160223-fr-xml-9.xml"
+version: "2026-05-26"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1982/1990_1990_1990/20260526/fr/xml/fedlex-data-admin-ch-eli-cc-1982-1990_1990_1990-20260526-fr-xml.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Protocole<br>relatif aux immunités de la Banque<br>des règlements internationa
 
 Conclu à Bruxelles le 30 juillet 1936<br>Entré en vigueur pour la Suisse le 24 mai 1937
 
-(État le 23 février 2016)
+(État le 26 mai 2026)
 
 Les représentants dûment autorisés du Gouvernement de Sa Majesté le Roi des Belges, du Gouvernement du Royaume‑Uni de Grande‑Bretagne et d’Irlande du Nord, du Gouvernement du Canada, du Gouvernement du Commonwealth d’Australie, du Gouvernement de la Nouvelle‑Zélande, du Gouvernement de l’Union de l’Afrique du Sud, du Gouvernement de l’Inde, du Gouvernement de la République Française, du Gouvernement de Sa Majesté le Roi des Hellènes, du Gouvernement de Sa Majesté le Roi d’Italie, du Gouvernement de Sa Majesté l’Empereur du Japon, du Gouvernement de la République de Pologne, du Gouvernement de la République du Portugal, du Gouvernement de Sa Majesté le Roi de Roumanie, du Gouvernement de la Confédération suisse, du Gouvernement de Sa Majesté le Roi de Yougoslavie,
 
@@ -41,7 +41,7 @@ Seront considérés comme confiés à la Banque des Règlements Internationaux e
 
 ###### Art. 2
 
-Le présent Protocole entrera en vigueur, pour chaque Partie contractante, à la date du dépôt de son instrument de ratification au Ministère des Affaires Etrangères de Belgique. Il entrera en vigueur immédiatement pour les Parties contractantes qui, lors de la signature, auront déclaré renoncer à la procédure de ratification.
+Le présent Protocole entrera en vigueur, pour chaque Partie contractante, à la date du dépôt de son instrument de ratification au Ministère des Affaires Étrangères de Belgique. Il entrera en vigueur immédiatement pour les Parties contractantes qui, lors de la signature, auront déclaré renoncer à la procédure de ratification.
 
 ###### Art. 3
 
@@ -51,7 +51,7 @@ Le Gouvernement qui désire adhérer notifie par écrit son intention au Gouvern
 
 ###### Art. 4
 
-Les Gouvernements non signataires de l’Accord avec l’Allemagne signé à La Haye le 20 janvier 1930, pourront adhérer à la présente Convention en signant, sous réserve de ratification s’il y a lieu, l’original de cette Convention qui restera déposé à la Chancellerie du Ministère des Affaires Etrangères de Belgique. La signature ainsi apposée par un Gouvernement non signataire des Accords de La Haye impliquera adhésion aux Art. X et XV de l’Accord avec l’Allemagne du 20 janvier 1930, ainsi qu’à l’Annexe XII dudit Accord réglant la procédure devant le Tribunal Arbitral, à la juridiction duquel les Gouvernements en question se seront ainsi soumis pour l’application et l’interprétation dudit Art. X et de la présente Convention.
+Les Gouvernements non signataires de l’Accord avec l’Allemagne signé à La Haye le 20 janvier 1930, pourront adhérer à la présente Convention en signant, sous réserve de ratification s’il y a lieu, l’original de cette Convention qui restera déposé à la Chancellerie du Ministère des Affaires Étrangères de Belgique. La signature ainsi apposée par un Gouvernement non signataire des Accords de La Haye impliquera adhésion aux Art. X et XV de l’Accord avec l’Allemagne du 20 janvier 1930, ainsi qu’à l’Annexe XII dudit Accord réglant la procédure devant le Tribunal Arbitral, à la juridiction duquel les Gouvernements en question se seront ainsi soumis pour l’application et l’interprétation dudit Art. X et de la présente Convention.
 
 ###### Art. 5
 
@@ -65,7 +65,7 @@ Fait à Bruxelles, le 30 juillet 1936.
 
 (Suivent les signatures)
 
-Champ d’application le 23 février 2016
+Champ d’application le 26 mai 2026
 
 | États parties | Ratification<br>Adhésion (A)<br>Déclaration de succession (S)<br>Signature sans réserve de ratification (Si) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
@@ -84,6 +84,7 @@ Champ d’application le 23 février 2016
 | Irlande | 19 janvier | 1954 A | 19 janvier | 1954 |
 | Italie | 22 mars | 1939 Si | 22 mars | 1939 |
 | Luxembourg | 26 juillet | 2013 | 26 juillet | 2013 |
+| Mexique | 10 août | 2000 | 10 août | 2000 |
 | Nouvelle-Zélande | 4 décembre | 1936 Si | 4 décembre | 1936 |
 | Pologne | 29 juin | 1938 | 29 juin | 1938 |
 | Portugal | 14 juillet | 1953 | 14 juillet | 1953 |
