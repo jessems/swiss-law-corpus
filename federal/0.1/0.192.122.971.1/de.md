@@ -4,8 +4,8 @@ sr: "0.192.122.971.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1982/1990_1990_1990"
 title: "Protokoll vom 30. Juli 1936 über die Immunitäten der Bank für Internationalen Zahlungsausgleich"
 lang: "de"
-version: "2016-02-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1982/1990_1990_1990/20160223/de/xml/fedlex-data-admin-ch-eli-cc-1982-1990_1990_1990-20160223-de-xml-9.xml"
+version: "2026-05-26"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1982/1990_1990_1990/20260526/de/xml/fedlex-data-admin-ch-eli-cc-1982-1990_1990_1990-20260526-de-xml.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Protokoll<br>über die Immunitäten der Bank<br>für Internationalen Zahlungsaus
 
 Abgeschlossen in Brüsselam 30. Juli 1936 <br>In Kraft getreten für die Schweiz am 24. Mai 1937
 
-(Stand am 23. Februar 2016)
+(Stand am 26. Mai 2026)
 
 Die gehörig bevollmächtigten Vertreter der Regierung Seiner Majestät des Königs der Belgier, der Regierung des Vereinigten Königreichs von Grossbritannien und Nordirland, der Regierung von Kanada, der Regierung des Australischen Commonwealth, der Regierung von Neuseeland, der Regierung der Südafrikanischen Union, der Regierung von Indien, der Regierung der Französischen Republik, <br>der Regierung Seiner Majestät des Königs der Hellenen, der Regierung Seiner Majestät des Königs von Italien, der Regierung Seiner Majestät des Kaisers von Japan, der Regierung der Polnischen Republik, der Regierung der Portugiesischen Republik, der Regierung Seiner Majestät des Königs von Rumänien, der Regierung der Schweizerischen Eidgenossenschaft, der Regierung Seiner Majestät des Königs von Jugoslawien
 
@@ -65,7 +65,7 @@ Geschehen zu Brüssel, am 30. Juli 1936.
 
 (Es folgen die Unterschriften)
 
-Geltungsbereich am 23. Februar 2016
+Geltungsbereich am 26. Mai 2026
 
 | Vertragsstaaten | Ratifikation Beitritt (B) Nachfolgeerklärung (N) Unterzeichnet ohne Ratifikationsvorbehalt (U) |  | Inkrafttreten |  |
 |---|---|---|---|---|
@@ -83,6 +83,7 @@ Geltungsbereich am 23. Februar 2016
 | Kanada | 20. Januar | 1938 | 20. Januar | 1938 |
 | Kroatien | 8. Dezember | 1997 N | 8. Oktober | 1991 |
 | Luxemburg | 26. Juli | 2013 | 26. Juli | 2013 |
+| Mexiko | 10. August | 2000 | 10. August | 2000 |
 | Neuseeland | 4. Dezember | 1936 U | 4. Dezember | 1936 |
 | Polen | 29. Juni | 1938 | 29. Juni | 1938 |
 | Portugal | 14. Juli | 1953 | 14. Juli | 1953 |

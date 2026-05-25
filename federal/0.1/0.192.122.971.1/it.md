@@ -4,8 +4,8 @@ sr: "0.192.122.971.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/1982/1990_1990_1990"
 title: "Protocollo del 30 luglio 1936 sulle immunità della Banca dei regolamenti internazionali"
 lang: "it"
-version: "2016-02-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1982/1990_1990_1990/20160223/it/xml/fedlex-data-admin-ch-eli-cc-1982-1990_1990_1990-20160223-it-xml-9.xml"
+version: "2026-05-26"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1982/1990_1990_1990/20260526/it/xml/fedlex-data-admin-ch-eli-cc-1982-1990_1990_1990-20260526-it-xml.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Protocollo<br>sulle immunità della Banca<br>dei regolamenti internazionali
 
 Conchiuso a Bruxelles il 30 luglio 1936<br>Entrato in vigore per la Svizzera il 24 maggio 1937
 
-(Stato 23 febbraio 2016)
+(Stato 26 maggio 2026)
 
 I rappresentanti debitamente autorizzati del Governo di Sua Maestà il Re dei Belgi, del Governo del Regno Unito della Gran Bretagna e dell’Irlanda del Nord,<br>del Governo del Canada, dei Governo del Commonwealth di Australia, del Governo della Nuova Zelanda, del Governo dell’Unione dell’Africa del Sud, del Governo dell’India, del Governo della Repubblica Francese, del Governo di Sua Maestà il Re degli Elleni, del Governo di Sua Maestà il Re d’Italia, del Governo di Sua Maestà l’Imperatore del Giappone, del Governo della Repubblica di Polonia, del Governo della Repubblica del Portogallo, del Governo di Sua Maestà il Re di Romania,<br>del Governo della Confederazione svizzera, del Governo di Sua Maestà il Re di Jugoslavia,
 
@@ -65,9 +65,9 @@ Fatto a Bruxelles il 30 luglio 1936.
 
 (Seguono le firme)
 
-Campo d’applicazione il 23 febbraio 2016
+Campo d’applicazione il 26 maggio 2026
 
-| Stati partecipanti | Ratifica Adesione (A) Dichiarazione di successione (S) Firmato senza riserva di ratificazione (F) |  | Entrata in vigore |  |
+| Stati partecipanti | Ratifica<br>Adesione (A)<br>Dichiarazione di successione (S)<br>Firmato senza riserva di ratificazione (F) |  | Entrata in vigore |  |
 |---|---|---|---|---|
 | Australia | 25 agosto | 1938 | 25 agosto | 1938 |
 | Belgio | 30 luglio | 1936 F | 30 luglio | 1936 |
@@ -83,6 +83,7 @@ Campo d’applicazione il 23 febbraio 2016
 | Irlanda | 19 gennaio | 1954 A | 19 gennaio | 1954 |
 | Italia | 22 marzo | 1939 F | 22 marzo | 1939 |
 | Lussemburgo | 26 luglio | 2013 | 26 luglio | 2013 |
+| Messico | 10 agosto | 2000 | 10 agosto | 2000 |
 | Nuova Zelanda | 4 dicembre | 1936 F | 4 dicembre | 1936 |
 | Polonia | 29 giugno | 1938 | 29 giugno | 1938 |
 | Portogallo | 14 luglio | 1953 | 14 luglio | 1953 |
