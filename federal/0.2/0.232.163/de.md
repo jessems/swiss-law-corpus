@@ -4,8 +4,8 @@ sr: "0.232.163"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/527"
 title: "Internationales Übereinkommen vom 2. Dezember 1961 zum Schutz von Pflanzenzüchtungen, revidiert in Genf am 10. November 1972, 23. Oktober 1978 und 19. März 1991"
 lang: "de"
-version: "2022-11-10"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/527/20221110/de/xml/fedlex-data-admin-ch-eli-cc-2008-527-20221110-de-xml-3.xml"
+version: "2026-05-26"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/527/20260526/de/xml/fedlex-data-admin-ch-eli-cc-2008-527-20260526-de-xml.xml"
 format: "akn"
 ---
 
@@ -25,7 +25,7 @@ Schweizerische Ratifikationsurkunde hinterlegt am 1. August 2008
 
 In Kraft getreten für die Schweiz am 1. September 2008
 
-(Stand am 10. November 2022)
+(Stand am 26. Mai 2026)
 
 # Kapitel I: Begriffsbestimmungen
 
@@ -503,13 +503,14 @@ Dieses Übereinkommen schränkt keine Züchterrechte ein, die auf Grund des Rech
 
 (Es folgen die Unterschriften)
 
-Geltungsbereich am 10. November 2022
+Geltungsbereich am 26. Mai 2026
 
 | Vertragsstaaten | Ratifikation Beitritt (B) |  | Inkrafttreten |  |
 |---|---|---|---|---|
 | Ägypten | 1. November | 2019 B | 1. Dezember | 2019 |
 | Albanien | 15. September | 2005 B | 15. Oktober | 2005 |
 | Afrikanische Organisation <br>für Geistiges Eigentum | 10. Juni | 2014 B | 10. Juli | 2014 |
+| Armenien | 2. Februar | 2024 B | 2. März | 2024 |
 | Aserbaidschan | 9. November | 2004 B | 9. Dezember | 2004 |
 | Australien | 20. Dezember | 1999 B | 20. Januar | 2000 |
 | Belarus | 5. Dezember | 2002 B | 5. Januar | 2003 |
@@ -542,6 +543,7 @@ Geltungsbereich am 10. November 2022
 | Moldau | 28. September | 1998 B | 28. Oktober | 1998 |
 | Montenegro | 24. August | 2015 B | 24. September | 2015 |
 | Niederlande <sup>b</sup> | 14. Oktober | 1996 | 24. April | 1998 |
+| Nigeria | 27. Februar | 2025 B | 27. März | 2025 |
 | Nordmazedonien | 4. April | 2011 B | 4. Mai | 2011 |
 | Oman | 22. Oktober | 2009 B | 22. November | 2009 |
 | Österreich | 1. Juni | 2004 B | 1. Juli | 2004 |
@@ -567,8 +569,9 @@ Geltungsbereich am 10. November 2022
 | Usbekistan | 14. Oktober | 2004 B | 14. November | 2004 |
 | Vereinigte Staaten* | 22. Januar | 1999 | 22. Februar | 1999 |
 | Vereinigtes Königreich | 3. Dezember | 1998 | 3. Januar | 1999 |
+| Insel Man | 25. April | 2023 | 25. April | 2023 |
 | Vietnam | 24. November | 2006 B | 24. Dezember | 2006 |
-| * Vorbehalte und Erklärungen. <br>Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die Texte können auf der Internetseite des Internationalen Verbands zum Schutz von Pflanzenzüchtungen: www.upov.int > À propos de l’UPOV > Publications eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden. |  |  |  |  |
+| * Vorbehalte und Erklärungen. <br>Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die Texte können auf der Internetseite des Internationalen Verbands zum Schutz von Pflanzenzüchtungen: https://upovlex.upov.int/de/convention eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden. |  |  |  |  |
 | <sup>a</sup> Das Übereinkommen gilt nicht für die Färöer und Grönland. |  |  |  |  |
 | <sup>b</sup> Für das Königreich in Europa. |  |  |  |  |
 

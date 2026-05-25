@@ -4,8 +4,8 @@ sr: "0.232.163"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/527"
 title: "Convenzione internazionale del 2 dicembre 1961 per la protezione delle novità vegetali, riveduta a Ginevra il 10 novembre 1972, il 23 ottobre 1978 e il 19 marzo 1991"
 lang: "it"
-version: "2022-11-10"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/527/20221110/it/xml/fedlex-data-admin-ch-eli-cc-2008-527-20221110-it-xml-3.xml"
+version: "2026-05-26"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/527/20260526/it/xml/fedlex-data-admin-ch-eli-cc-2008-527-20260526-it-xml.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Convenzione internazionale del 2 dicembre 1961<br>per la protezione delle novit�
 
 Approvata dall’Assemblea federale il 5 ottobre 2007[^1]<br>Strumento di ratifica depositato dalla Svizzera il 1° agosto 2008<br>Entrata in vigore per la Svizzera il 1° settembre 2008
 
-(Stato 10 novembre 2022)
+(Stato 26 maggio 2026)
 
 # Capitolo I: Definizioni
 
@@ -520,11 +520,12 @@ La presente Convenzione non può in alcun modo pregiudicare i diritti di costitu
 
 (Seguono le firme)
 
-Campo d’applicazione il 10 novembre 2022
+Campo d’applicazione il 26 maggio 2026
 
-| Stati partecipanti | Ratifica Adesione (A) |  | Entrata in vigore |  |
+| Stati partecipanti | Ratifica<br>Adesione (A) |  | Entrata in vigore |  |
 |---|---|---|---|---|
 | Albania | 15 settembre | 2005 A | 15 ottobre | 2005 |
+| Armenia | 2 febbraio | 2024 A | 2 marzo | 2024 |
 | Australia | 20 dicembre | 1999 A | 20 gennaio | 2000 |
 | Austria | 1° giugno | 2004 A | 1° luglio | 2004 |
 | Azerbaigian | 9 novembre | 2004 A | 9 dicembre | 2004 |
@@ -562,10 +563,12 @@ Campo d’applicazione il 10 novembre 2022
 | Oman | 22 ottobre | 2009 A | 22 novembre | 2009 |
 | Organizzazione africana della <br> proprietà intellettuale (OAPI) | 10 giugno | 2014 A | 10 luglio | 2014 |
 | Paesi Bassi <sup>b</sup> | 14 ottobre | 1996 | 24 aprile | 1998 |
+| Nigeria | 27 febbraio | 2025 A | 27 marzo | 2025 |
 | Panama | 22 ottobre | 2012 A | 22 novembre | 2012 |
 | Perù | 8 luglio | 2011 A | 8 agosto | 2011 |
 | Polonia | 15 luglio | 2003 A | 15 agosto | 2003 |
 | Regno Unito | 3 dicembre | 1998 | 3 gennaio | 1999 |
+| Isola di Man | 25 aprile | 2023 | 25 aprile | 2023 |
 | Romania | 16 febbraio | 2001 A | 16 marzo | 2001 |
 | Russia | 24 marzo | 1998 A | 24 aprile | 1998 |
 | Saint Vincent e Grenadine | 22 febbraio | 2021 A | 22 marzo | 2021 |

@@ -4,8 +4,8 @@ sr: "0.232.163"
 eli: "https://fedlex.data.admin.ch/eli/cc/2008/527"
 title: "Convention internationale du 2 décembre 1961 pour la protection des obtentions végétales, révisée à Genève les 10 novembre 1972, 23 octobre 1978 et 19 mars 1991"
 lang: "fr"
-version: "2022-11-10"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/527/20221110/fr/xml/fedlex-data-admin-ch-eli-cc-2008-527-20221110-fr-xml-3.xml"
+version: "2026-05-26"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/527/20260526/fr/xml/fedlex-data-admin-ch-eli-cc-2008-527-20260526-fr-xml.xml"
 format: "akn"
 ---
 
@@ -23,7 +23,7 @@ Instrument de ratification déposé par la Suisse le 1<sup>er</sup> août 2008
 
 Entrée en vigueur pour la Suisse le 1<sup>er</sup> septembre 2008
 
-(État le 10 novembre 2022)
+(État le 26 mai 2026)
 
 # Chapitre I Définitions
 
@@ -367,7 +367,7 @@ Les organes permanents de l’Union sont le Conseil et le Bureau de l’Union.
 
 <sup>(4)</sup>
 
-*Contributions : calcul des parts:*
+*Contributions: calcul des parts:*
 
 - a) Pour chaque exercice budgétaire, le montant d’une unité de contribution est égal au montant total des dépenses à couvrir pendant cet exercice à l’aide des contributions des États membres de l’Union divisé par le nombre total d’unités applicable à ces États membres.
 - b) Le montant de la contribution de chaque État membre de l’Union est égal au montant d’une unité de contribution multiplié par le nombre d’unités applicable à cet État membre.
@@ -507,12 +507,13 @@ La présente Convention ne saurait limiter les droits d’obtenteur acquis soit 
 
 (Suivent les signatures)
 
-Champ d’application le 10 novembre 2022
+Champ d’application le 26 mai 2026
 
-| États parties | Ratification Adhésion (A) |  | Entrée en vigueur |  |
+| États parties | Ratification<br>Adhésion (A) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
 | Albanie | 15 septembre | 2005 A | 15 octobre | 2005 |
 | Allemagne | 25 juin | 1998 | 25 juillet | 1998 |
+| Arménie | 2 février | 2024 A | 2 mars | 2024 |
 | Australie | 20 décembre | 1999 A | 20 janvier | 2000 |
 | Autriche | 1<sup>er</sup> juin | 2004 A | 1<sup>er</sup> juillet | 2004 |
 | Azerbaïdjan | 9 novembre | 2004 A | 9 décembre | 2004 |
@@ -547,6 +548,7 @@ Champ d’application le 10 novembre 2022
 | Maroc | 8 septembre | 2006 A | 8 octobre | 2006 |
 | Moldova | 28 septembre | 1998 A | 28 octobre | 1998 |
 | Monténégro | 24 août | 2015 A | 24 septembre | 2015 |
+| Nigéria | 27 février | 2025 A | 27 mars | 2025 |
 | Oman | 22 octobre | 2009 A | 22 novembre | 2009 |
 | Organisation africaine de la <br>propriété intellectuelle (OAPI) | 10 juin | 2014 A | 10 juillet | 2014 |
 | Ouzbékistan | 14 octobre | 2004 A | 14 novembre | 2004 |
@@ -558,6 +560,7 @@ Champ d’application le 10 novembre 2022
 | République tchèque | 24 octobre | 2002 A | 24 novembre | 2002 |
 | Roumanie | 16 février | 2001 A | 16 mars | 2001 |
 | Royaume-Uni | 3 décembre | 1998 | 3 janvier | 1999 |
+| Île de Man | 25 avril | 2023 | 25 avril | 2023 |
 | Russie | 24 mars | 1998 A | 24 avril | 1998 |
 | Saint-Vincent-et-les Grenadines | 22 février | 2021 A | 22 mars | 2021 |
 | Serbie | 5 décembre | 2012 A | 5 janvier | 2013 |
@@ -572,7 +575,7 @@ Champ d’application le 10 novembre 2022
 | Ukraine | 19 décembre | 2006 A | 19 janvier | 2007 |
 | Union européenne | 29 juin | 2005 A | 29 juillet | 2005 |
 | Vietnam | 24 novembre | 2006 A | 24 décembre | 2006 |
-| * Réserves et déclarations.Les réserves et déclarations ne sont pas publiées au RO. Les textes peuvent être consultés à l'adresse du site Internet de l'Union internationale pour la protection des obtentions végétales: www.upov.int > À propos de l’UPOV > Publications, ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne<sup>a</sup> La Convention ne s’applique pas aux Îles Féroé ni au Groenland.<sup>b</sup> Pour le Royaume en Europe. |  |  |  |  |
+| * Réserves et déclarations.Les réserves et déclarations ne sont pas publiées au RO. Les textes peuvent être consultés à l’adresse du site Internet de l’Union internationale pour la protection des obtentions végétales: www.upo v .int > À propos de l’UPOV > Publications, ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne<sup>a</sup> La Convention ne s’applique pas aux Îles Féroé ni au Groenland.<sup>b</sup> Pour le Royaume en Europe. |  |  |  |  |
 
 [^1]: Art. 1 al. 1 de l’AF du 5 oct. 2007 (RO 2008 3897)
 [^2]: RS 0.232.161
