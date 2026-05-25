@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2022/151"
 title: "Verordnung vom 4. März 2022 über Massnahmen im Zusammenhang mit der Situation in der Ukraine"
 lang: "de"
-version: "2026-05-22"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/151/20260522/de/xml/fedlex-data-admin-ch-eli-cc-2022-151-20260522-de-xml.xml"
+version: "2026-05-26"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/151/20260526/de/xml/fedlex-data-admin-ch-eli-cc-2022-151-20260526-de-xml.xml"
 format: "akn"
 ---
 
@@ -12,7 +12,7 @@ format: "akn"
 
 Verordnung<br>über Massnahmen im Zusammenhang <br>mit der Situation in der Ukraine
 
-vom 4. März 2022 (Stand am 22. Mai 2026)
+vom 4. März 2022 (Stand am 26. Mai 2026)
 
 Der Schweizerische Bundesrat,
 
@@ -2491,6 +2491,10 @@ Anhang 13a
 # Kryptowerte, die Transaktionsverboten unterliegen
 
 A7A5
+
+RUBx
+
+Digitaler Rubel
 
 Anhang 14
 
