@@ -4,8 +4,8 @@ sr: "0.814.01"
 eli: "https://fedlex.data.admin.ch/eli/cc/1994/1052_1052_1052"
 title: "Convention-cadre des Nations Unies du 9 mai 1992 sur les changements climatiques (avec annexes)"
 lang: "fr"
-version: "2020-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/1052_1052_1052/20200501/fr/xml/fedlex-data-admin-ch-eli-cc-1994-1052_1052_1052-20200501-fr-xml-5.xml"
+version: "2026-05-27"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/1052_1052_1052/20260527/fr/xml/fedlex-data-admin-ch-eli-cc-1994-1052_1052_1052-20260527-fr-xml.xml"
 format: "akn"
 ---
 
@@ -25,7 +25,7 @@ Instrument de ratification déposé par la Suisse le 10 décembre 1993
 
 Entrée en vigueur pour la Suisse le 21 mars 1994
 
-(Etat le 1<sup>er</sup> mai 2020)
+(État le 27 mai 2026)
 
 Les Parties à la présente Convention,
 
@@ -526,11 +526,7 @@ Suisse
 
 Turquie
 
-Champ d’application le 1
-
-er
-
-mai 2020
+Champ d’application le 27 mai 2026
 
 | États parties | Ratification<br>Adhésion (A)<br>Déclaration de succession (S) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
@@ -581,7 +577,7 @@ mai 2020
 | Corée (Nord) | 5 décembre | 1994 | 5 mars | 1995 |
 | Corée (Sud) | 14 décembre | 1993 | 21 mars | 1994 |
 | Costa Rica | 26 août | 1994 | 24 novembre | 1994 |
-| Côte d'Ivoire | 29 novembre | 1994 | 27 février | 1995 |
+| Côte d’Ivoire | 29 novembre | 1994 | 27 février | 1995 |
 | Croatie<sup>*</sup> | 8 avril | 1996 | 7 juillet | 1996 |
 | Cuba<sup>*</sup> | 5 janvier | 1994 | 5 avril | 1994 |
 | Danemark | 21 décembre | 1993 | 21 mars | 1994 |
@@ -595,7 +591,6 @@ mai 2020
 | Espagne | 21 décembre | 1993 | 21 mars | 1994 |
 | Estonie | 27 juillet | 1994 | 25 octobre | 1994 |
 | Eswatini | 7 octobre | 1996 | 5 janvier | 1997 |
-| États-Unis* | 15 octobre | 1992 | 21 mars | 1994 |
 | Éthiopie | 5 avril | 1994 | 4 juillet | 1994 |
 | Fidji | 25 février | 1993 | 21 mars | 1994 |
 | Finlande | 3 mai | 1994 | 1<sup>er</sup> août | 1994 |
@@ -614,7 +609,6 @@ mai 2020
 | Haïti | 25 septembre | 1996 | 24 décembre | 1996 |
 | Honduras | 19 octobre | 1995 | 17 janvier | 1996 |
 | Hongrie<sup>*</sup> | 24 février | 1994 | 25 mai | 1994 |
-| Îles Cook | 20 avril | 1993 | 21 mars | 1994 |
 | Îles Marshall | 8 octobre | 1992 | 21 mars | 1994 |
 | Îles Salomon<sup>*</sup> | 28 décembre | 1994 | 28 mars | 1995 |
 | Inde | 1<sup>er</sup> novembre | 1993 | 21 mars | 1994 |
@@ -666,9 +660,10 @@ mai 2020
 | Nicaragua | 31 octobre | 1995 | 29 janvier | 1996 |
 | Niger | 25 juillet | 1995 | 23 octobre | 1995 |
 | Nigéria | 29 août | 1994 | 27 novembre | 1994 |
-| Nioué | 28 février | 1996 A | 28 mai | 1996 |
 | Norvège | 9 juillet | 1993 | 21 mars | 1994 |
 | Nouvelle-Zélande | 16 septembre | 1993 | 21 mars | 1994 |
+| Îles Cook | 20 avril | 1993 | 21 mars | 1994 |
+| Nioué | 28 février | 1996 A | 28 mai | 1996 |
 | Tokélaou | 13 novembre | 2017 | 13 novembre | 2017 |
 | Oman | 8 février | 1995 | 9 mai | 1995 |
 | Ouganda | 8 septembre | 1993 | 21 mars | 1994 |
@@ -699,10 +694,11 @@ mai 2020
 | [tab] Jersey | 8 décembre | 1993 | 21 mars | 1994 |
 | Russie | 28 décembre | 1994 | 28 mars | 1995 |
 | Rwanda | 18 août | 1998 | 16 novembre | 1998 |
-| Sainte-Lucie | 14 juin | 1993 | 21 mars | 1994 |
 | Saint-Kitts-et-Nevis | 7 janvier | 1993 | 21 mars | 1994 |
 | Saint-Marin | 28 octobre | 1994 | 26 janvier | 1995 |
+| Saint-Siège* | 6 juillet | 2022 A | 4 octobre | 2022 |
 | Saint-Vincent-et-les Grenadines | 2 décembre | 1996 A | 2 mars | 1997 |
+| Sainte-Lucie | 14 juin | 1993 | 21 mars | 1994 |
 | Samoa | 29 novembre | 1994 | 27 février | 1995 |
 | Sao Tomé-et-Principe | 29 septembre | 1999 | 28 décembre | 1999 |
 | Sénégal | 17 octobre | 1994 | 15 janvier | 1995 |

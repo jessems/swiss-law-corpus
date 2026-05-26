@@ -2,10 +2,10 @@
 jurisdiction: "CH"
 sr: "0.814.01"
 eli: "https://fedlex.data.admin.ch/eli/cc/1994/1052_1052_1052"
-title: "Rahmenübereinkommen vom 9. Mai 1992 der Vereinten Nationen über Klimaänderungen (mit Anlagen)"
+title: "Rahmenübereinkommen der Vereinten Nationen vom 9. Mai 1992 über Klimaänderungen (mit Anlagen)"
 lang: "de"
-version: "2020-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/1052_1052_1052/20200501/de/xml/fedlex-data-admin-ch-eli-cc-1994-1052_1052_1052-20200501-de-xml-5.xml"
+version: "2026-05-27"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/1052_1052_1052/20260527/de/xml/fedlex-data-admin-ch-eli-cc-1994-1052_1052_1052-20260527-de-xml.xml"
 format: "akn"
 ---
 
@@ -25,7 +25,7 @@ Schweizerische Ratifikationsurkunde hinterlegt am 10. Dezember 1993
 
 In Kraft getreten für die Schweiz am 21. März 1994
 
-(Stand am 1. Mai 2020)
+(Stand am 27. Mai 2026)
 
 Die Vertragsparteien dieses Übereinkommens,
 
@@ -457,7 +457,7 @@ Anlage II
 | Australien<br>Belgien Dänemark Deutschland Europäische Wirtschaftsgemeinschaft Finnland Frankreich Griechenland Irland Island Italien Japan Kanada | Luxemburg Neuseeland Niederlande Norwegen Österreich Portugal Schweden Schweiz Spanien Türkei Vereinigte Staaten Vereinigtes Königreich<br>Grossbritannien und Nordirland |
 |---|---|
 
-Geltungsbereich am 1. Mai 2020, Nachtrag
+Geltungsbereich am 27. Mai 2026
 
 | Vertragsstaaten | Ratifikation<br>Beitritt (B)<br>Nachfolgeerklärung (N) |  | Inkrafttreten |  |
 |---|---|---|---|---|
@@ -493,11 +493,10 @@ Geltungsbereich am 1. Mai 2020, Nachtrag
 | Burundi | 6. Januar | 1997 | 6. April | 1997 |
 | Chile | 22. Dezember | 1994 | 22. März | 1995 |
 | China | 5. Januar | 1993 | 21. März | 1994 |
-| [tab]Hongkong | 8. April | 2003 | 8. April | 2003 |
-| [tab]Macau <sup>a</sup> | 15. Dezember | 1999 | 20. Dezember | 1999 |
-| Cook-Inseln | 20. April | 1993 | 21. März | 1994 |
+| Hongkong | 8. April | 2003 | 8. April | 2003 |
+| Macau <sup>a</sup> | 15. Dezember | 1999 | 20. Dezember | 1999 |
 | Costa Rica | 26. August | 1994 | 24. November | 1994 |
-| Côte d'Ivoire | 29. November | 1994 | 27. Februar | 1995 |
+| Côte d’Ivoire | 29. November | 1994 | 27. Februar | 1995 |
 | Dänemark | 21. Dezember | 1993 | 21. März | 1994 |
 | Deutschland | 9. Dezember | 1993 | 21. März | 1994 |
 | Dominica | 21. Juni | 1993 B | 21. März | 1994 |
@@ -523,6 +522,7 @@ Geltungsbereich am 1. Mai 2020, Nachtrag
 | Guinea-Bissau | 27. Oktober | 1995 | 25. Januar | 1996 |
 | Guyana | 29. August | 1994 | 27. November | 1994 |
 | Haiti | 25. September | 1996 | 24. Dezember | 1996 |
+| Heiliger Stuhl* | 6. Juli | 2022 B | 4. Oktober | 2022 |
 | Honduras | 19. Oktober | 1995 | 17. Januar | 1996 |
 | Indien | 1. November | 1993 | 21. März | 1994 |
 | Indonesien | 23. August | 1994 | 21. November | 1994 |
@@ -585,12 +585,13 @@ Geltungsbereich am 1. Mai 2020, Nachtrag
 | Nauru | 11. November | 1993 | 21. März | 1994 |
 | Nepal | 2. Mai | 1994 | 31. Juli | 1994 |
 | Neuseeland | 16. September | 1993 | 21. März | 1994 |
+| Cook-Inseln | 20. April | 1993 | 21. März | 1994 |
+| Niue | 28. Februar | 1996 B | 28. Mai | 1996 |
 | Tokelau | 13. November | 2017 | 13. November | 2017 |
 | Nicaragua | 31. Oktober | 1995 | 29. Januar | 1996 |
 | Niederlande <sup>b</sup>* | 20. Dezember | 1993 | 21. März | 1994 |
 | Niger | 25. Juli | 1995 | 23. Oktober | 1995 |
 | Nigeria | 29. August | 1994 | 27. November | 1994 |
-| Niue | 28. Februar | 1996 B | 28. Mai | 1996 |
 | Nordmazedonien | 28. Januar | 1998 B | 28. April | 1998 |
 | Norwegen | 9. Juli | 1993 | 21. März | 1994 |
 | Oman | 8. Februar | 1995 | 9. Mai | 1995 |
@@ -656,19 +657,18 @@ Geltungsbereich am 1. Mai 2020, Nachtrag
 | Vanuatu | 25. März | 1993 | 21. März | 1994 |
 | Venezuela | 28. Dezember | 1994 | 28. März | 1995 |
 | Vereinigte Arabische Emirate | 29. Dezember | 1995 B | 28. März | 1996 |
-| Vereinigte Staaten* | 15. Oktober | 1992 | 21. März | 1994 |
 | Vereinigtes Königreich | 8. Dezember | 1993 | 21. März | 1994 |
-| [tab]Bermudas | 7. März | 2007 | 7. März | 2007 |
-| [tab]Falklandinseln | 7. März | 2007 | 7. März | 2007 |
-| [tab]Gibraltar | 2. Januar | 2007 | 2. Januar | 2007 |
-| [tab]Guernsey | 4. April | 2006 | 4. April | 2006 |
-| [tab]Insel Man | 8. Dezember | 1993 | 21. März | 1994 |
-| [tab]Jersey | 8. Dezember | 1993 | 21. März | 1994 |
-| [tab]Kaimaninseln | 7. März | 2007 | 7. März | 2007 |
+| Bermudas | 7. März | 2007 | 7. März | 2007 |
+| Falklandinseln | 7. März | 2007 | 7. März | 2007 |
+| Gibraltar | 2. Januar | 2007 | 2. Januar | 2007 |
+| Guernsey | 4. April | 2006 | 4. April | 2006 |
+| Insel Man | 8. Dezember | 1993 | 21. März | 1994 |
+| Jersey | 8. Dezember | 1993 | 21. März | 1994 |
+| Kaimaninseln | 7. März | 2007 | 7. März | 2007 |
 | Vietnam | 16. November | 1994 | 14. Februar | 1995 |
 | Zentralafrikanische Republik | 10. März | 1995 | 8. Juni | 1995 |
 | Zypern | 15. Oktober | 1997 | 13. Januar | 1998 |
-| * Vorbehalte und Erklärungen.Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen und englischen Texte können auf der Internetseite der Vereinten Nationen: http://treaties.un.org/ > Enregistrement et Publication > Recueil des Traités des Nations Unies eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.<sup>a</sup> Vom 28. Juni 1999 bis zum 19. Dez. 1999 war das Übereink. auf Grund einer Ausdehnungserklärung Portugals in Macau anwendbar. Seit dem 20. Dez. 1999 bildet Macau eine Besondere Verwaltungsregion (SAR) der Volksrepublik China. Auf Grund der chinesischen Erklärung vom 15. Dez. 1999 ist das Übereink. seit dem 20. Dez. 1999 auch in der SAR Macau anwendbar.<sup>b</sup> Für das Königreich in Europa. |  |  |  |  |
+| * Vorbehalte und Erklärungen.Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die französischen und englischen Texte können auf der Internetseite der Organisation der Vereinten Nationen (UNO): https://treaties.un.org eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.<sup>a</sup> Vom 28. Juni 1999 bis zum 19. Dez. 1999 war das Übereink. auf Grund einer Ausdehnungserklärung Portugals in Macau anwendbar. Seit dem 20. Dez. 1999 bildet Macau eine Besondere Verwaltungsregion (SAR) der Volksrepublik China. Auf Grund der chinesischen Erklärung vom 15. Dez. 1999 ist das Übereink. seit dem 20. Dez. 1999 auch in der SAR Macau anwendbar.<sup>b</sup> Für das Königreich in Europa. |  |  |  |  |
 
 [^1]: AS 1994 1051
 [^2]: SR 0.120

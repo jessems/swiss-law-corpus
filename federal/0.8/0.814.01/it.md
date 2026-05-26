@@ -4,8 +4,8 @@ sr: "0.814.01"
 eli: "https://fedlex.data.admin.ch/eli/cc/1994/1052_1052_1052"
 title: "Convenzione quadro delle Nazioni Unite del 9 maggio 1992 sui cambiamenti climatici (con All.)"
 lang: "it"
-version: "2020-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/1052_1052_1052/20200501/it/xml/fedlex-data-admin-ch-eli-cc-1994-1052_1052_1052-20200501-it-xml-5.xml"
+version: "2026-05-27"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1994/1052_1052_1052/20260527/it/xml/fedlex-data-admin-ch-eli-cc-1994-1052_1052_1052-20260527-it-xml.xml"
 format: "akn"
 ---
 
@@ -17,15 +17,9 @@ Traduzione
 
 Convenzione quadro delle Nazioni Unite<br>sui cambiamenti climatici
 
-Conclusa a New York il 9 maggio 1992
+Conclusa a New York il 9 maggio 1992<br>Approvata dall’Assemblea federale il 23 settembre 1993[^1]<br>Ratificata dalla Svizzera con strumento depositato il 10 dicembre 1993<br>Entrata in vigore per la Svizzera il 21 marzo 1994
 
-Approvata dall’Assemblea federale il 23 settembre 1993[^1]
-
-Ratificata dalla Svizzera con strumento depositato il 10 dicembre 1993
-
-Entrata in vigore per la Svizzera il 21 marzo 1994
-
-(Stato 1° maggio 2020)
+(Stato 27 maggio 2026)
 
 Le Parti alla Convenzione,
 
@@ -443,7 +437,11 @@ L’originale della presente Convenzione, di cui i testi in lingua araba, in lin
 
 Fatto a New York, il nove maggio millenovecentonovantadue.
 
-(Seguono le firme)
+(
+
+Seguono le firme
+
+)
 
 Allegato I
 
@@ -473,8 +471,6 @@ Allegato I
 | * Paesi che si trovano in un processo di transizione verso un’economia di mercato. |  |
 
 Allegato II
-
-Australia
 
 Austria
 
@@ -526,13 +522,9 @@ Svizzera
 
 Turchia
 
-Campo d’applicazione il 1
+Campo d’applicazione il 27 maggio 2026
 
-o
-
-maggio 2020
-
-| Stati partecipanti | Ratifica<br>Adesione (A)<br>Dichiarazione di successione (S) |  | Entrata in vigore |  |
+| Stati partecipanti | Ratifica<br>Adesione (A)<br>Dichiarazione di <br>successione (S) |  | Entrata in vigore |  |
 |---|---|---|---|---|
 | Afghanistan | 19 settembre | 2002 | 18 dicembre | 2002 |
 | Albania | 3 ottobre | 1994 A | 1° gennaio | 1995 |
@@ -623,7 +615,6 @@ maggio 2020
 | Iraq | 28 luglio | 2009 A | 26 ottobre | 2009 |
 | Irlanda | 20 aprile | 1994 | 19 luglio | 1994 |
 | Islanda | 16 giugno | 1993 | 21 marzo | 1994 |
-| Isole Cook | 20 aprile | 1993 | 21 marzo | 1994 |
 | Isole Marshall | 8 ottobre | 1992 | 21 marzo | 1994 |
 | Israele<sup>*</sup> | 4 giugno | 1996 | 2 settembre | 1996 |
 | Italia | 15 aprile | 1994 | 14 luglio | 1994 |
@@ -665,9 +656,10 @@ maggio 2020
 | Nicaragua | 31 ottobre | 1995 | 29 gennaio | 1996 |
 | Niger | 25 luglio | 1995 | 23 ottobre | 1995 |
 | Nigeria | 29 agosto | 1994 | 27 novembre | 1994 |
-| Niue | 28 febbraio | 1996 A | 28 maggio | 1996 |
 | Norvegia | 9 luglio | 1993 | 21 marzo | 1994 |
 | Nuova Zelanda | 16 settembre | 1993 | 21 marzo | 1994 |
+| Isole Cook | 20 aprile | 1993 | 21 marzo | 1994 |
+| Niue | 28 febbraio | 1996 A | 28 maggio | 1996 |
 | Tokelau | 13 novembre | 2017 | 13 novembre | 2017 |
 | Oman | 8 febbraio | 1995 | 9 maggio | 1995 |
 | Paesi Bassi<sup>*</sup> <sup>b</sup> | 20 dicembre | 1993 | 21 marzo | 1994 |
@@ -700,6 +692,7 @@ maggio 2020
 | Samoa | 29 novembre | 1994 | 27 febbraio | 1995 |
 | San Marino | 28 ottobre | 1994 | 26 gennaio | 1995 |
 | São Tomé e Príncipe | 29 settembre | 1999 | 28 dicembre | 1999 |
+| Santa Sede<sup>*</sup> | 6 luglio | 2022 A | 4 ottobre | 2022 |
 | Seicelle | 22 settembre | 1992 | 21 marzo | 1994 |
 | Senegal | 17 ottobre | 1994 | 15 gennaio | 1995 |
 | Serbia | 12 marzo | 2001 A | 12 marzo | 2001 |
@@ -711,7 +704,6 @@ maggio 2020
 | Somalia | 11 settembre | 2009 A | 10 dicembre | 2009 |
 | Spagna | 21 dicembre | 1993 | 21 marzo | 1994 |
 | Sri Lanka | 23 novembre | 1993 | 21 marzo | 1994 |
-| Stati Uniti d’America<sup>*</sup> | 15 ottobre | 1992 | 21 marzo | 1994 |
 | Sudafrica | 29 agosto | 1997 | 27 novembre | 1997 |
 | Sudan | 19 novembre | 1993 | 21 marzo | 1994 |
 | Sudan del Sud | 17 febbraio | 2014 A | 18 maggio | 2014 |
@@ -741,7 +733,7 @@ maggio 2020
 | Yemen | 21 febbraio | 1996 | 21 maggio | 1996 |
 | Zambia | 28 maggio | 1993 | 21 marzo | 1994 |
 | Zimbabwe | 3 novembre | 1992 | 21 marzo | 1994 |
-| * Riserve e dichiarazioni.Le riserve e dichiarazioni non sono pubblicate nella RU. <br>Il testo, francese ed inglese, può essere consultato sul sito Internet dell’Organizzazione delle Nazioni Unite (ONU): http://treaties.un.org oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.<sup>a</sup> Dal 28 giu. 1999 al 19 dic. 1999 la Conv. era applicabile a Macao in base a una dichiarazione d’estensione territoriale del Portogallo. Il 20 dic. 1999 Macao è diventata una Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese. In virtù della dichiarazione cinese de 15 dic. 1999 la Conv. è applicabile dal 20 dic. 1999 anche alla RAS Macao.<sup>b</sup> Per il Regno in Europa. |  |  |  |  |
+| * Riserve e dichiarazioni.Le riserve e le dichiarazioni non sono pubblicate nella RU. Il testo, in francese e inglese, può essere consultato sul sito Internet dell’Organizzazione delle Nazioni Unite (ONU): https://treaties.un.org oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.<sup>a</sup> Dal 28 giu. 1999 al 19 dic. 1999 la Conv. era applicabile a Macao in base a una dichiarazione d’estensione territoriale del Portogallo. Il 20 dic. 1999 Macao è diventata una Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese. In virtù della dichiarazione cinese de 15 dic. 1999 la Conv. è applicabile dal 20 dic. 1999 anche alla RAS Macao.<sup>b</sup> Per il Regno in Europa. |  |  |  |  |
 
 [^1]: RU 1994 1051
 [^2]: RS 0.120
