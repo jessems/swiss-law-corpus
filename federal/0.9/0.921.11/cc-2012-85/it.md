@@ -4,8 +4,8 @@ sr: "0.921.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/85"
 title: "Accordo internazionale del 2006 sui legni tropicali del 27 gennaio 2006 (con all.)"
 lang: "it"
-version: "2022-01-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/85/20220120/it/xml/fedlex-data-admin-ch-eli-cc-2012-85-20220120-it-xml-6.xml"
+version: "2026-05-27"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/85/20260527/it/xml/fedlex-data-admin-ch-eli-cc-2012-85-20260527-it-xml.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Accordo internazionale del 2006<br>sui legni tropicali
 
 Concluso a Ginevra il 27 gennaio 2006<br>Approvato dall’Assemblea federale il 12 marzo 2007[^1]<br>Ratificato dalla Svizzera con strumento depositato il 27 aprile 2007<br>Entrato in vigore per la Svizzera il 7 dicembre 2011
 
-(Stato 20 gennaio 2022)
+(Stato 27 maggio 2026)
 
 *Preambolo*
 
@@ -738,11 +738,12 @@ Stati Uniti d’America*
 
 - * Membro dell’accordo internazionale del 1994 sui legni tropicali
 
-Campo d’applicazione il 20 gennaio 2022
+Campo d’applicazione il 27 maggio 2026
 
 | Stati partecipanti | Ratifica<br>Adesione (A)<br>Firmato senza riserva di ratificazione (F) |  | Entrata in vigore |  |
 |---|---|---|---|---|
 | Albania | 26 ottobre | 2011 F | 7 dicembre | 2011 |
+| Angola | 7 luglio | 2022 A | 7 luglio | 2022 |
 | Australia | 24 settembre | 2008 | 7 dicembre | 2011 |
 | Belgio | 28 luglio | 2015 | 28 luglio | 2015 |
 | Benin | 7 dicembre | 2011 F | 7 dicembre | 2011 |
@@ -750,6 +751,7 @@ Campo d’applicazione il 20 gennaio 2022
 | Bulgaria | 17 dicembre | 2009 | 7 dicembre | 2011 |
 | Cambogia | 15 luglio | 2009 | 7 dicembre | 2011 |
 | Camerun | 21 agosto | 2009 | 7 dicembre | 2011 |
+| Canada | 22 novembre | 2023 A | 22 novembre | 2023 |
 | Ceca, Repubblica | 17 dicembre | 2009 | 7 dicembre | 2011 |
 | Centrafricana, Repubblica | 4 novembre | 2014 | 4 novembre | 2014 |
 | Cina <sup>a</sup> | 14 dicembre | 2009 | 7 dicembre | 2011 |
