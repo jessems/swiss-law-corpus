@@ -4,8 +4,8 @@ sr: "0.921.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/85"
 title: "Accord international de 2006 sur les bois tropicaux, du 27 janvier 2006 (avec annexes)"
 lang: "fr"
-version: "2022-01-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/85/20220120/fr/xml/fedlex-data-admin-ch-eli-cc-2012-85-20220120-fr-xml-6.xml"
+version: "2026-05-27"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/85/20260527/fr/xml/fedlex-data-admin-ch-eli-cc-2012-85-20260527-fr-xml.xml"
 format: "akn"
 ---
 
@@ -25,7 +25,7 @@ Instrument de ratification suisse déposé le 27 avril 2007
 
 Entré en vigueur pour la Suisse le 7 décembre 2011
 
-(État le 20 janvier 2022)
+(État le 27 mai 2026)
 
 *Préambule*
 
@@ -744,20 +744,22 @@ Suisse*
 
 - * Membre de l’Accord international de 1994 sur les bois tropicaux
 
-Champ d’application le 20 janvier 2022
+Champ d’application le 27 mai 2026
 
 | États parties | Ratification<br>Adhésion (A)<br>Signature sans réserve de ratification (Si) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
 | Albanie | 26 octobre | 2011 Si | 7 décembre | 2011 |
 | Allemagne | 17 décembre | 2009 | 7 décembre | 2011 |
+| Angola | 7 juillet | 2022 A | 7 juillet | 2022 |
 | Australie | 24 septembre | 2008 | 7 décembre | 2011 |
 | Belgique | 28 juillet | 2015 | 28 juillet | 2015 |
-| Bulgarie | 17 décembre | 2009 | 7 décembre | 2011 |
 | Bénin | 7 décembre | 2011 Si | 7 décembre | 2011 |
 | Brésil | 18 octobre | 2013 | 18 octobre | 2013 |
+| Bulgarie | 17 décembre | 2009 | 7 décembre | 2011 |
 | Cambodge | 15 juillet | 2009 | 7 décembre | 2011 |
 | Cameroun | 21 août | 2009 | 7 décembre | 2011 |
-| Chine<sup>a</sup> | 14 décembre | 2009 | 7 décembre | 2011 |
+| Canada | 22 novembre | 2023 A | 22 novembre | 2023 |
+| Chine <sup>a</sup> | 14 décembre | 2009 | 7 décembre | 2011 |
 | Macao | 14 décembre | 2009 | 7 décembre | 2011 |
 | Chypre | 9 juillet | 2010 | 7 décembre | 2011 |
 | Colombie | 15 mars | 2013 | 15 mars | 2013 |
@@ -767,7 +769,7 @@ Champ d’application le 20 janvier 2022
 | Costa Rica | 1<sup>er</sup> novembre | 2013 A | 1<sup>er</sup> novembre | 2013 |
 | Côte d’Ivoire | 31 octobre | 2008 | 7 décembre | 2011 |
 | Croatie | 28 avril | 2015 A | 28 avril | 2015 |
-| Danemark<sup>b</sup> | 18 novembre | 2009 Si | 7 décembre | 2011 |
+| Danemark <sup>b</sup> | 18 novembre | 2009 Si | 7 décembre | 2011 |
 | Équateur | 5 novembre | 2008 | 7 décembre | 2011 |
 | Espagne | 17 décembre | 2009 | 7 décembre | 2011 |
 | Estonie | 9 août | 2011 | 7 décembre | 2011 |
@@ -799,10 +801,10 @@ Champ d’application le 20 janvier 2022
 | Mozambique | 5 novembre | 2012 A | 5 novembre | 2012 |
 | Myanmar | 12 septembre | 2011 | 7 décembre | 2011 |
 | Norvège | 3 septembre | 2008 | 7 décembre | 2011 |
-| Nouvelle-Zélande<sup>c</sup> | 13 octobre | 2008 | 7 décembre | 2011 |
+| Nouvelle-Zélande <sup>c</sup> | 13 octobre | 2008 | 7 décembre | 2011 |
 | Panama | 14 février | 2008 | 7 décembre | 2011 |
 | Papouasie-Nouvelle-Guinée | 16 décembre | 2010 | 7 décembre | 2011 |
-| Pays-Bas<sup>d</sup> | 30 septembre | 2009 | 7 décembre | 2011 |
+| Pays-Bas <sup>d</sup> | 30 septembre | 2009 | 7 décembre | 2011 |
 | Philippines | 8 juillet | 2009 | 7 décembre | 2011 |
 | Pologne | 5 novembre | 2010 | 7 décembre | 2011 |
 | Portugal | 17 décembre | 2009 | 7 décembre | 2011 |

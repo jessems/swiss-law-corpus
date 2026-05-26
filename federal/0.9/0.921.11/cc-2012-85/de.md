@@ -4,8 +4,8 @@ sr: "0.921.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/85"
 title: "Internationales Tropenholz-Übereinkommen von 2006 vom 27. Januar 2006 (mit Anlagen)"
 lang: "de"
-version: "2022-01-20"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/85/20220120/de/xml/fedlex-data-admin-ch-eli-cc-2012-85-20220120-de-xml-6.xml"
+version: "2026-05-27"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/85/20260527/de/xml/fedlex-data-admin-ch-eli-cc-2012-85-20260527-de-xml.xml"
 format: "akn"
 ---
 
@@ -25,7 +25,7 @@ Schweizerische Ratifikationsurkunde hinterlegt am 27. April 2007
 
 Für die Schweiz in Kraft getreten am 7. Dezember 2011
 
-(Stand am 20. Januar 2022)
+(Stand am 27. Mai 2026)
 
 *Präambel*
 
@@ -746,11 +746,12 @@ Vereinigte Staaten von Amerika*
 
 - * Mitglieder des Internationalen Tropenholz-Übereinkommens von 1994
 
-Geltungsbereich am 20. Januar 2022
+Geltungsbereich am 27. Mai 2026
 
 | Vertragsstaaten | Ratifikation<br>Beitritt (B)<br>Unterzeichnet ohne Ratifikationsvorbehalt (U) |  | Inkrafttreten |  |
 |---|---|---|---|---|
 | Albanien | 26. Oktober | 2011 U | 7. Dezember | 2011 |
+| Angola | 7. Juli | 2022 B | 7. Juli | 2022 |
 | Australien | 24. September | 2008 | 7. Dezember | 2011 |
 | Belgien | 28. Juli | 2015 | 28. Juli | 2015 |
 | Benin | 7. Dezember | 2011 U | 7. Dezember | 2011 |
@@ -781,6 +782,7 @@ Geltungsbereich am 20. Januar 2022
 | Japan | 31. August | 2007 | 7. Dezember | 2011 |
 | Kambodscha | 15. Juli | 2009 | 7. Dezember | 2011 |
 | Kamerun | 21. August | 2009 | 7. Dezember | 2011 |
+| Kanada | 22. November | 2023 B | 22. November | 2023 |
 | Kolumbien* | 15. März | 2013 | 15. März | 2013 |
 | Kongo (Brazzaville) | 2. Dezember | 2010 | 7. Dezember | 2011 |
 | Kongo (Kinshasa) | 21. Juli | 2010 | 7. Dezember | 2011 |
