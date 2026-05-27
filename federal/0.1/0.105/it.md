@@ -4,8 +4,8 @@ sr: "0.105"
 eli: "https://fedlex.data.admin.ch/eli/cc/1987/1307_1307_1307"
 title: "Convenzione del 10 dicembre 1984 contro la tortura ed altre pene o trattamenti crudeli, inumani o degradanti"
 lang: "it"
-version: "2022-02-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/1307_1307_1307/20220215/it/xml/fedlex-data-admin-ch-eli-cc-1987-1307_1307_1307-20220215-it-xml-15.xml"
+version: "2026-05-28"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/1307_1307_1307/20260528/it/xml/fedlex-data-admin-ch-eli-cc-1987-1307_1307_1307-20260528-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Convenzione<br>contro la tortura ed altre pene <br>o trattamenti crudeli, inuman
 
 Conclusa a Nuova York il 10 dicembre 1984<br>Approvata dall’Assemblea federale il 6 ottobre 1986[^1]<br>Istrumento di ratificazione depositato dalla Svizzera il 2 dicembre 1986<br>Entrata in vigore per la Svizzera il 26 giugno 1987
 
-(Stato 15 febbraio 2022)
+(Stato 28 maggio 2026)
 
 Gli Stati Parte della presente Convenzione,
 
@@ -318,7 +318,7 @@ Il Segretario generale dell’Organizzazione delle Nazioni Unite notificherà a 
 
 <sup>2.</sup> Il Segretario generale dell’Organizzazione delle Nazioni Unite ne trasmetterà una copia certificata conforme a tutti gli Stati.
 
-Campo d’applicazione il 15 febbraio 2022
+Campo d’applicazione il 28 maggio 2026
 
 | Stati partecipanti | Ratifica <br>Adesione (A)<br>Dichiarazione di successione (S) <br>Firmato senza riserva di ratificazione (F) |  | Entrata in vigore |  |
 |---|---|---|---|---|
@@ -336,7 +336,7 @@ Campo d’applicazione il 15 febbraio 2022
 | Azerbaigian | 16 agosto | 1996 A | 15 settembre | 1996 |
 | Bahamas* | 31 maggio | 2018 | 30 giugno | 2018 |
 | Bahrein* | 6 marzo | 1998 A | 5 aprile | 1998 |
-| Bangladesh* | 5 ottobre | 1998 A | 4 novembre | 1998 |
+| Bangladesh | 5 ottobre | 1998 A | 4 novembre | 1998 |
 | Belarus | 13 marzo | 1987 | 26 giugno | 1987 |
 | Belgio** | 25 giugno | 1999 | 25 luglio | 1999 |
 | Belize | 17 marzo | 1986 A | 26 giugno | 1987 |
@@ -371,6 +371,7 @@ Campo d’applicazione il 15 febbraio 2022
 | Croazia | 12 ottobre | 1992 S | 8 ottobre | 1991 |
 | Cuba* | 17 maggio | 1995 | 16 giugno | 1995 |
 | Danimarca** | 27 maggio | 1987 | 26 giugno | 1987 |
+| Dominica* | 5 dicembre | 2024 A | 4 gennaio | 2025 |
 | Dominicana, Repubblica | 24 gennaio | 2012 | 23 febbraio | 2012 |
 | Ecuador* | 30 marzo | 1988 | 29 aprile | 1988 |
 | Egitto | 25 giugno | 1986 A | 26 giugno | 1987 |
@@ -475,6 +476,7 @@ Campo d’applicazione il 15 febbraio 2022
 | Ruanda | 15 dicembre | 2008 A | 14 gennaio | 2009 |
 | Russia | 3 marzo | 1987 | 26 giugno | 1987 |
 | Saint Kitts e Nevis | 21 settembre | 2020 A | 21 ottobre | 2020 |
+| Saint Lucia* | 12 febbraio | 2026 A | 14 marzo | 2026 |
 | Saint Vincent e Grenadine | 1° agosto | 2001 A | 31 agosto | 2001 |
 | Samoa* | 28 marzo | 2019 A | 27 aprile | 2019 |
 | San Marino | 27 novembre | 2006 | 27 dicembre | 2006 |
@@ -504,6 +506,7 @@ Campo d’applicazione il 15 febbraio 2022
 | Tunisia* | 23 settembre | 1988 | 23 ottobre | 1988 |
 | Turchia* | 2 agosto | 1988 | 1° settembre | 1988 |
 | Turkmenistan | 25 giugno | 1999 A | 25 luglio | 1999 |
+| Tuvalu* | 25 marzo | 2024 A | 24 aprile | 2024 |
 | Ucraina* | 24 febbraio | 1987 | 26 giugno | 1987 |
 | Uganda | 3 novembre | 1986 A | 26 giugno | 1987 |
 | Ungheria** | 15 aprile | 1987 | 26 giugno | 1987 |
@@ -514,7 +517,9 @@ Campo d’applicazione il 15 febbraio 2022
 | Vietnam* | 5 febbraio | 2015 | 7 marzo | 2015 |
 | Yemen | 5 novembre | 1991 A | 5 dicembre | 1991 |
 | Zambia | 7 ottobre | 1998 A | 6 novembre | 1998 |
-| * Riserve e dichiarazioni.** Obiezioni.Le riserve, dichiarazioni e obiezioni, non sono pubblicate nella RU. Il testo, in francese e inglese, può essere consultato sul sito Internet dell’Organizzazione delle Nazioni Unite: http://treaties.un.org oppure richiesto alla Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.<sup>a</sup> Dall’8 ott. 1992 al 30 giu. 1997, la Conv. era applicabile a Hong Kong in base a una dichiarazione d’estensione territoriale del Regno Unito. Dal 1° lug. 1997, Hong Kong è diventata una Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese. In virtù della dichiarazione cinese del 6 giu. 1997, la Conv. è applicabile anche alla RAS Hong Kong dal 1° lug. 1997.<sup>b</sup> Dal 28 giu. 1999 al 19 dic. 1999, la Conv. era applicabile a Macao in base a una dichiarazione d’estensione territoriale del Portogallo. Dal 20 dic. 1999, Macao è diventata una Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese. In virtù della dichiarazione cinese, la Conv. è applicabile anche alla RAS Macao dal 20 dic. 1999.<sup>c</sup> Al Regno in Europa. |  |  |  |  |
+
+| * Riserve e dichiarazioni.** Obiezioni.Le riserve, dichiarazioni e obiezioni, non sono pubblicate nella RU. Il testo, in francese e inglese, può essere consultato sul sito Internet dell’Organizzazione delle Nazioni Unite: http://treaties.un.org oppure richiesto alla Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.<sup>a</sup> Dall’8 ott. 1992 al 30 giu. 1997, la Conv. era applicabile a Hong Kong in base a una dichiarazione d’estensione territoriale del Regno Unito. Dal 1° lug. 1997, Hong Kong è diventata una Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese. In virtù della dichiarazione cinese del 6 giu. 1997, la Conv. è applicabile anche alla RAS Hong Kong dal 1° lug. 1997.<sup>b</sup> Dal 28 giu. 1999 al 19 dic. 1999, la Conv. era applicabile a Macao in base a una dichiarazione d’estensione territoriale del Portogallo. Dal 20 dic. 1999, Macao è diventata una Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese. In virtù della dichiarazione cinese, la Conv. è applicabile anche alla RAS Macao dal 20 dic. 1999.c Al Regno in Europa. |
+|---|
 
 Stato che ha dichiarato di riconoscere la competenza del Comitato contro la tortura, conformemente all’articolo 21 della Convenzione
 
@@ -557,28 +562,29 @@ Stato che ha dichiarato di riconoscere la competenza del Comitato contro la tort
 | Algeria | Liechtenstein |
 |---|---|
 | Andorra | Lussemburgo |
-| Argentina | Malta |
-| Australia | Marocco |
-| Austria | Messico |
-| Azerbaigian | Moldova |
-| Belgio | Monaco |
-| Bolivia | Montenegro |
-| Bosnia ed Erzegovina | Norvegia |
-| Brasile | Nuova Zelanda |
-| Bulgaria | Paesi Bassi |
-| Burundi | Paraguay |
-| Camerun | Perù |
-| Canada | Polonia |
-| Ceca, Repubblica | Portogallo |
-| Cile | Russia |
-| Cipro | San Marino |
-| Corea del Sud | Seicelle |
-| Costa Rica | Senegal |
-| Croazia | Serbia |
-| Danimarca | Slovacchia |
-| Ecuador | Slovenia |
-| Finlandia | Spagna |
-| Francia | Sri Lanka |
+| Argentina | Maldive |
+| Australia | Malta |
+| Austria | Marocco |
+| Azerbaigian | Messico |
+| Belgio | Moldova |
+| Bolivia | Monaco |
+| Bosnia ed Erzegovina | Montenegro |
+| Brasile | Norvegia |
+| Bulgaria | Nuova Zelanda |
+| Burundi | Paesi Bassi |
+| Camerun | Paraguay |
+| Canada | Perù |
+| Ceca, Repubblica | Polonia |
+| Cile | Portogallo |
+| Cipro | Russia |
+| Corea del Sud | San Marino |
+| Costa Rica | Seicelle |
+| Croazia | Senegal |
+| Danimarca | Serbia |
+| Ecuador | Slovacchia |
+| Finlandia | Slovenia |
+| Francia | Spagna |
+| Honduras | Sri Lanka |
 | Georgia | Sudafrica |
 | Germania | Svezia |
 | Ghana | Svizzera[^4] |

@@ -4,8 +4,8 @@ sr: "0.105"
 eli: "https://fedlex.data.admin.ch/eli/cc/1987/1307_1307_1307"
 title: "Convention du 10 décembre 1984 contre la torture et autres peines ou traitements cruels, inhumains ou dégradants"
 lang: "fr"
-version: "2022-02-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/1307_1307_1307/20220215/fr/xml/fedlex-data-admin-ch-eli-cc-1987-1307_1307_1307-20220215-fr-xml-15.xml"
+version: "2026-05-28"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/1307_1307_1307/20260528/fr/xml/fedlex-data-admin-ch-eli-cc-1987-1307_1307_1307-20260528-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Convention<br>contre la torture et autres peines ou traitements cruels, inhumain
 
 Conclue à New York le 10 décembre 1984<br>Approuvée par l’Assemblée fédérale le 6 octobre 1986[^1]<br>Instrument de ratification déposé par la Suisse le 2 décembre 1986<br>Entrée en vigueur pour la Suisse le 26 juin 1987
 
-(État le 15 février 2022)
+(État le 28 mai 2026)
 
 Les États parties à la présente Convention,
 
@@ -29,7 +29,7 @@ reconnaissant que ces droits procèdent de la dignité inhérente à la personne
 
 considérant que les États sont tenus, en vertu de la Charte, en particulier de l’art. 55, d’encourager le respect universel et effectif des droits de l’homme et des libertés fondamentales,
 
-renant compte de l’art. 5 de la Déclaration universelle des droits de l’homme et de l’art. 7 du Pacte international relatif aux droits civils et politiques qui prescrivent tous deux que nul ne sera soumis à la torture, ni à des peines ou traitements cruels, inhumains ou dégradants,
+tenant compte de l’art. 5 de la Déclaration universelle des droits de l’homme et de l’art. 7 du Pacte international relatif aux droits civils et politiques qui prescrivent tous deux que nul ne sera soumis à la torture, ni à des peines ou traitements cruels, inhumains ou dégradants,
 
 tenant compte également de la Déclaration sur la protection de toutes les personnes contre la torture et autres peines ou traitements cruels, inhumains ou dégradants, adoptée par l’Assemblée générale le 9 décembre 1975,
 
@@ -317,7 +317,7 @@ Le Secrétaire général de l’Organisation des Nations Unies notifiera à tous
 
 <sup>2.</sup> Le Secrétaire général de l’Organisation des Nations Unies fera tenir une copie certifiée conforme de la présente Convention à tous les États.
 
-Champ d’application le 15 février 2022
+Champ d’application le 28 mai 2026
 
 | États parties | Ratification<br>Adhésion (A)<br>Déclaration de succession (S)<br>Signature sans réserve de ratification (Si) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
@@ -337,7 +337,7 @@ Champ d’application le 15 février 2022
 | Azerbaïdjan | 16 août | 1996 A | 15 septembre | 1996 |
 | Bahamas* | 31 mai | 2018 | 30 juin | 2018 |
 | Bahreïn* | 6 mars | 1998 A | 5 avril | 1998 |
-| Bangladesh* | 5 octobre | 1998 A | 4 novembre | 1998 |
+| Bangladesh | 5 octobre | 1998 A | 4 novembre | 1998 |
 | Bélarus | 13 mars | 1987 | 26 juin | 1987 |
 | Belgique** | 25 juin | 1999 | 25 juillet | 1999 |
 | Belize | 17 mars | 1986 A | 26 juin | 1987 |
@@ -369,6 +369,7 @@ Champ d’application le 15 février 2022
 | Cuba* | 17 mai | 1995 | 16 juin | 1995 |
 | Danemark** | 27 mai | 1987 | 26 juin | 1987 |
 | Djibouti | 5 novembre | 2002 A | 5 décembre | 2002 |
+| Dominique* | 5 décembre | 2024 A | 4 janvier | 2025 |
 | Égypte | 25 juin | 1986 A | 26 juin | 1987 |
 | El Salvador | 17 juin | 1996 A | 17 juillet | 1996 |
 | Émirats arabes unis* | 19 juillet | 2012 A | 18 août | 2012 |
@@ -482,6 +483,7 @@ Champ d’application le 15 février 2022
 | Saint-Marin | 27 novembre | 2006 | 27 décembre | 2006 |
 | Saint-Siège* | 26 juin | 2002 A | 26 juillet | 2002 |
 | Saint-Vincent-et-les Grenadines | 1<sup>er</sup> août | 2001 A | 31 août | 2001 |
+| Sainte-Lucie* | 12 février | 2026 A | 14 mars | 2026 |
 | Samoa* | 28 mars | 2019 A | 27 avril | 2019 |
 | Sao Tomé-et-Principe | 10 janvier | 2017 | 9 février | 2017 |
 | Sénégal | 21 août | 1986 | 26 juin | 1987 |
@@ -506,6 +508,7 @@ Champ d’application le 15 février 2022
 | Tunisie* | 23 septembre | 1988 | 23 octobre | 1988 |
 | Turkménistan | 25 juin | 1999 A | 25 juillet | 1999 |
 | Turquie* | 2 août | 1988 | 1<sup>er</sup> septembre | 1988 |
+| Tuvalu* | 25 mars | 2024 A | 24 avril | 2024 |
 | Ukraine* | 24 février | 1987 | 26 juin | 1987 |
 | Uruguay | 24 octobre | 1986 | 26 juin | 1987 |
 | Vanuatu | 12 juillet | 2011 A | 11 août | 2011 |
@@ -513,7 +516,7 @@ Champ d’application le 15 février 2022
 | Vietnam* | 5 février | 2015 | 7 mars | 2015 |
 | Yémen | 5 novembre | 1991 A | 5 décembre | 1991 |
 | Zambie | 7 octobre | 1998 A | 6 novembre | 1998 |
-| * Réserves et déclarations.** Objections.Les réserves, déclarations et objections ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet des Nations Unies: <br> http://treaties.un.org ou obtenus à la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.<sup>a</sup> Du 8 déc. 1992 au 30 juin 1997, la convention était applicable à Hong Kong sur la base d’une déclaration d’extension territoriale du Royaume-Uni. À partir du 1<sup>er</sup> juillet 1997, Hong Kong est devenue une Région administrative spéciale (RAS) de la République populaire de Chine. En vertu de la déclaration chinoise du 6 juin 1997, la convention est également applicable à la RAS Hong Kong à partir du 1<sup>er</sup> juillet 1997.<sup>b</sup> Du 28 juin 1999 au 19 déc. 1999, la convention était applicable à Macao sur la base d’une déclaration d’extension territoriale du Portugal. À partir du 20 déc. 1999, Macao est devenue une Région administrative spéciale (RAS) de la République populaire de Chine. En vertu de la déclaration chinoise du 13 déc. 1999, la convention est également applicable à la RAS Macao à partir du 20 déc. 1999.<sup>c</sup> Pour le Royaume en Europe. |  |  |  |  |
+| * Réserves et déclarations.** Objections.Les réserves, déclarations et objections ne sont pas publiées au RO. Les textes en français et en anglais pourront être consultés à l’adresse du site Internet de l’Organisation des Nations Unies (ONU): https://treaties.un.org ou obtenus à la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.<sup>a</sup> Du 8 déc. 1992 au 30 juin 1997, la convention était applicable à Hong Kong sur la base d’une déclaration d’extension territoriale du Royaume-Uni. À partir du 1<sup>er</sup> juillet 1997, Hong Kong est devenue une Région administrative spéciale (RAS) de la République populaire de Chine. En vertu de la déclaration chinoise du 6 juin 1997, la convention est également applicable à la RAS Hong Kong à partir du 1<sup>er</sup> juillet 1997.<sup>b</sup> Du 28 juin 1999 au 19 déc. 1999, la convention était applicable à Macao sur la base d’une déclaration d’extension territoriale du Portugal. À partir du 20 déc. 1999, Macao est devenue une Région administrative spéciale (RAS) de la République populaire de Chine. En vertu de la déclaration chinoise du 13 déc. 1999, la convention est également applicable à la RAS Macao à partir du 20 déc. 1999.<sup>c</sup> Pour le Royaume en Europe. |  |  |  |  |
 
 États ayant déclarés reconnaître la compétence du Comité contre la torture, conformément à l’art. 21 de la Convention
 
@@ -558,33 +561,34 @@ Champ d’application le 15 février 2022
 | Algérie | Kazakhstan |
 | Allemagne | Liechtenstein |
 | Andorre | Luxembourg |
-| Argentine | Malte |
-| Australie | Maroc |
-| Autriche | Mexique |
-| Azerdaïdjan | Moldova |
-| Belgique | Monaco |
-| Bolivie | Monténégro |
-| Bosnie et Herzégovine | Norvège |
-| Brésil | Nouvelle-Zélande |
-| Bulgarie | Paraguay |
-| Burundi | Pays-Bas |
-| Cameroun | Pérou |
-| Canada | Pologne |
-| Chili | Portugal |
-| Chypre | République tchèque |
-| Corée (Sud) | Russie |
-| Costa Rica | Saint-Marin |
-| Croatie | Sénégal |
-| Danemark | Serbie |
-| Équateur | Seychelles |
-| Espagne | Slovaquie |
-| Finlande | Slovénie |
-| France | Sri Lanka |
-| Géorgie | Suède |
-| Ghana | Suisse[^4] |
-| Grèce | Togo |
-| Guatemala | Tunisie |
-| Guinée-Bissau | Turquie |
+| Argentine | Maldives |
+| Australie | Malte |
+| Autriche | Maroc |
+| Azerdaïdjan | Mexique |
+| Belgique | Moldova |
+| Bolivie | Monaco |
+| Bosnie et Herzégovine | Monténégro |
+| Brésil | Norvège |
+| Bulgarie | Nouvelle-Zélande |
+| Burundi | Paraguay |
+| Cameroun | Pays-Bas |
+| Canada | Pérou |
+| Chili | Pologne |
+| Chypre | Portugal |
+| Corée (Sud) | République tchèque |
+| Costa Rica | Russie |
+| Croatie | Saint-Marin |
+| Danemark | Sénégal |
+| Équateur | Serbie |
+| Espagne | Seychelles |
+| Finlande | Slovaquie |
+| France | Slovénie |
+| Géorgie | Sri Lanka |
+| Ghana | Suède |
+| Grèce | Suisse[^4] |
+| Guatemala | Togo |
+| Guinée-Bissau | Tunisie |
+| Honduras | Turquie |
 | Hongrie | Ukraine |
 | Irlande | Uruguay |
 | Islande | Venezuela |
