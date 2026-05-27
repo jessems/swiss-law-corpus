@@ -4,8 +4,8 @@ sr: "0.105"
 eli: "https://fedlex.data.admin.ch/eli/cc/1987/1307_1307_1307"
 title: "Übereinkommen vom 10. Dezember 1984 gegen Folter und andere grausame, unmenschliche oder erniedrigende Behandlung oder Strafe"
 lang: "de"
-version: "2022-02-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/1307_1307_1307/20220215/de/xml/fedlex-data-admin-ch-eli-cc-1987-1307_1307_1307-20220215-de-xml-15.xml"
+version: "2026-05-28"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1987/1307_1307_1307/20260528/de/xml/fedlex-data-admin-ch-eli-cc-1987-1307_1307_1307-20260528-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ format: "akn"
 
 Abgeschlossen in New York am 10. Dezember 1984<br>Von der Bundesversammlung genehmigt am 6. Oktober 1986[^1]<br>Schweizerische Ratifikationsurkunde hinterlegt am 2. Dezember 1986<br>In Kraft getreten für die Schweiz am 26. Juni 1987
 
-(Stand am 15. Februar 2022)
+(Stand am 28. Mai 2026)
 
 Die Vertragsstaaten dieses Übereinkommens,
 
@@ -316,7 +316,7 @@ Der Generalsekretär der Vereinten Nationen unterrichtet alle Mitgliedstaaten de
 
 <sup>2.</sup> Der Generalsekretär der Vereinten Nationen übermittelt allen Staaten beglaubigte Abschriften dieses Übereinkommens.
 
-Geltungsbereich am 15. Februar 2022
+Geltungsbereich am 28. Mai 2026
 
 | Vertragsstaaten | Ratifikation <br>Beitritt (B) <br>Nachfolgeerklärung (N) <br>Unterzeichnet ohne Ratifikationsvorbehalt (U) |  | Inkrafttreten |  |
 |---|---|---|---|---|
@@ -335,7 +335,7 @@ Geltungsbereich am 15. Februar 2022
 | Australien** | 8. August | 1989 | 7. September | 1989 |
 | Bahamas* | 31. Mai | 2018 | 30. Juni | 2018 |
 | Bahrain* | 6. März | 1998 B | 5. April | 1998 |
-| Bangladesch* | 5. Oktober | 1998 B | 4. November | 1998 |
+| Bangladesch | 5. Oktober | 1998 B | 4. November | 1998 |
 | Belarus | 13. März | 1987 | 26. Juni | 1987 |
 | Belgien** | 25. Juni | 1999 | 25. Juli | 1999 |
 | Belize | 17. März | 1986 B | 26. Juni | 1987 |
@@ -355,6 +355,7 @@ Geltungsbereich am 15. Februar 2022
 | Côte d’Ivoire | 18. Dezember | 1995 B | 17. Januar | 1996 |
 | Dänemark** | 27. Mai | 1987 | 26. Juni | 1987 |
 | Deutschland* ** | 1. Oktober | 1990 | 31. Oktober | 1990 |
+| Dominica* | 5. Dezember | 2024 B | 4. Januar | 2025 |
 | Dominikanische Republik | 24. Januar | 2012 | 23. Februar | 2012 |
 | Dschibuti | 5. November | 2002 B | 5. Dezember | 2002 |
 | Ecuador* | 30. März | 1988 | 29. April | 1988 |
@@ -471,6 +472,7 @@ Geltungsbereich am 15. Februar 2022
 | Spanien** | 21. Oktober | 1987 | 20. November | 1987 |
 | Sri Lanka | 3. Januar | 1994 B | 2. Februar | 1994 |
 | St. Kitts und Nevis | 21. September | 2020 B | 21. Oktober | 2020 |
+| St. Lucia* | 12. Februar | 2026 B | 14. März | 2026 |
 | St. Vincent und die Grenadinen | 1. August | 2001 B | 31. August | 2001 |
 | Südafrika* | 10. Dezember | 1998 | 9. Januar | 1999 |
 | Sudan* | 10. August | 2021 | 9. September | 2021 |
@@ -486,6 +488,7 @@ Geltungsbereich am 15. Februar 2022
 | Tunesien* | 23. September | 1988 | 23. Oktober | 1988 |
 | Türkei* | 2. August | 1988 | 1. September | 1988 |
 | Turkmenistan | 25. Juni | 1999 B | 25. Juli | 1999 |
+| Tuvalu* | 25. März | 2024 B | 24. April | 2024 |
 | Uganda | 3. November | 1986 B | 26. Juni | 1987 |
 | Ukraine* | 24. Februar | 1987 | 26. Juni | 1987 |
 | Ungarn** | 15. April | 1987 | 26. Juni | 1987 |
@@ -512,7 +515,7 @@ Geltungsbereich am 15. Februar 2022
 | Vietnam* | 5. Februar | 2015 | 7. März | 2015 |
 | Zentralafrikanische Republik | 11. Oktober | 2016 B | 11. Oktober | 2016 |
 | Zypern | 18. Juli | 1991 | 17. August | 1991 |
-| * Vorbehalte und Erklärungen.** Einwendungen.Die Vorbehalte, Erklärungen und Einwendungen werden in der AS nicht veröffentlicht. Die französischen und englischen Texte können auf der Internetseite der Vereinten Nationen: http://treaties.un.org oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, <br>3003 Bern, bezogen werden.<sup>a</sup> Vom 8. Dezember 1992 bis zum 30. Juni 1997 war das Übereinkommen auf Grund einer Ausdehnungserklärung des Vereinigten Königreichs in Hongkong anwendbar. Seit dem <br>1. Juli 1997 bildet Hongkong eine Besondere Verwaltungsregion (SAR) der Volksrepublik China. Auf Grund der chinesischen Erklärung vom 6. Juni 1997 ist das Übereinkommen seit dem 1. Juli 1997 auch in der SAR Hongkong anwendbar.<sup>b</sup> Vom 15. Juni 1999 bis zum 19. Dezember 1999 war das Übereinkommen auf Grund einer Ausdehnungserklärung Portugals in Macau anwendbar. Seit dem 20. Dezember 1999 <br>bildet Macau eine Besondere Verwaltungsregion (SAR) der Volksrepublik China. Aufgrund der chinesischen Erklärung vom 13. Dezember 1999 ist das Übereinkommen seit dem 20. Dezember 1999 auch in der SAR Macau anwendbar.<sup>c</sup> Für das Königreich in Europa. |  |  |  |  |
+| * Vorbehalte und Erklärungen.** Einwendungen.Die Vorbehalte, Erklärungen und Einwendungen werden in der AS nicht veröffentlicht. Die französischen und englischen Texte können auf der Internetseite der Organisation der Vereinten Nationen (UNO): https://treaties.un.org eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.<sup>a</sup> Vom 8. Dezember 1992 bis zum 30. Juni 1997 war das Übereinkommen auf Grund einer Ausdehnungserklärung des Vereinigten Königreichs in Hongkong anwendbar. Seit dem <br>1. Juli 1997 bildet Hongkong eine Besondere Verwaltungsregion (SAR) der Volksrepublik China. Auf Grund der chinesischen Erklärung vom 6. Juni 1997 ist das Übereinkommen seit dem 1. Juli 1997 auch in der SAR Hongkong anwendbar.<sup>b</sup> Vom 15. Juni 1999 bis zum 19. Dezember 1999 war das Übereinkommen auf Grund einer Ausdehnungserklärung Portugals in Macau anwendbar. Seit dem 20. Dezember 1999 <br>bildet Macau eine Besondere Verwaltungsregion (SAR) der Volksrepublik China. Aufgrund der chinesischen Erklärung vom 13. Dezember 1999 ist das Übereinkommen seit dem 20. Dezember 1999 auch in der SAR Macau anwendbar.<sup>c</sup> Für das Königreich in Europa. |  |  |  |  |
 
 Staaten, die nach Artikel 21 des Übereinkommens erklärt haben, die Zuständigkeit des Ausschusses gegen Folter anzuerkennen
 
@@ -552,42 +555,42 @@ Staaten, die nach Artikel 21 des Übereinkommens erklärt haben, die Zuständigk
 
 Staaten, die nach Artikel 22 des Übereinkommens erklärt haben, die Zuständigkeit des Ausschusses gegen Folter anzuerkennen
 
-| Algerien | Mexiko |
+| Algerien | Malta |
 |---|---|
-| Andorra | Moldau |
-| Argentinien | Monaco |
-| Aserbaidschan | Montenegro |
-| Australien | Neuseeland |
-| Belgien | Niederlande |
-| Bolivien | Norwegen |
-| Bosnien und Herzegowina | Österreich |
-| Brasilien | Paraguay |
-| Bulgarien | Peru |
-| Burundi | Polen |
-| Chile | Portugal |
-| Costa Rica | Russland |
-| Deutschland | San Marino |
-| Dänemark | Schweden |
-| Ecuador | Schweiz[^5] |
-| Finnland | Senegal |
-| Frankreich | Serbien |
-| Georgien | Seychellen |
-| Ghana | Slowakei |
-| Griechenland | Slowenien |
-| Guatemala | Spanien |
-| Guinea-Bissau | Sri Lanka |
-| Irland | Südafrika |
-| Island | Togo |
-| Italien | Tschechische Republik |
-| Kamerun | Tunesien |
-| Kanada | Türkei |
-| Kasachstan | Ungarn |
-| Korea (Süd-) | Ukraine |
-| Kroatien | Uruguay |
-| Liechtenstein | Venezuela |
-| Luxemburg | Zypern |
-| Malta |  |
-| Marokko |  |
+| Andorra | Marokko |
+| Argentinien | Mexiko |
+| Aserbaidschan | Moldau |
+| Australien | Monaco |
+| Belgien | Montenegro |
+| Bolivien | Neuseeland |
+| Bosnien und Herzegowina | Niederlande |
+| Brasilien | Norwegen |
+| Bulgarien | Österreich |
+| Burundi | Paraguay |
+| Chile | Peru |
+| Costa Rica | Polen |
+| Deutschland | Portugal |
+| Dänemark | Russland |
+| Ecuador | San Marino |
+| Finnland | Schweden |
+| Frankreich | Schweiz[^5] |
+| Georgien | Senegal |
+| Ghana | Serbien |
+| Griechenland | Seychellen |
+| Guatemala | Slowakei |
+| Guinea-Bissau | Slowenien |
+| Honduras | Spanien |
+| Irland | Sri Lanka |
+| Island | Südafrika |
+| Italien | Togo |
+| Kamerun | Tschechische Republik |
+| Kanada | Tunesien |
+| Kasachstan | Türkei |
+| Korea (Süd-) | Ungarn |
+| Kroatien | Ukraine |
+| Liechtenstein | Uruguay |
+| Luxemburg | Venezuela |
+| Malediven | Zypern |
 
 [^1]: Art. 1 Abs. 1 des BB vom 6. Okt. 1986 (AS 1987 1306).
 [^2]: SR 0.120
