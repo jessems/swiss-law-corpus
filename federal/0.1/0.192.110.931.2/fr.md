@@ -4,8 +4,8 @@ sr: "0.192.110.931.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/665"
 title: "Accord du 9 septembre 2002 sur les privilèges et immunités de la Cour pénale internationale"
 lang: "fr"
-version: "2026-05-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/665/20260505/fr/xml/fedlex-data-admin-ch-eli-cc-2012-665-20260505-fr-xml-1.xml"
+version: "2026-05-29"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/665/20260529/fr/xml/fedlex-data-admin-ch-eli-cc-2012-665-20260529-fr-xml.xml"
 format: "akn"
 ---
 
@@ -23,7 +23,7 @@ Instrument de ratification déposé par la Suisse le 25 septembre 2012
 
 Entré en vigueur pour la Suisse le 25 octobre 2012
 
-(État le 5 mai 2026)
+(État le 29 mai 2026)
 
 Les États Parties au présent Accord,
 
@@ -400,7 +400,7 @@ L’original du présent Accord, dont les textes anglais, arabe, chinois, espagn
 
 (Suivent les signatures)
 
-Champ d’application le 5 mai 2026
+Champ d’application le 29 mai 2026
 
 | États parties | Ratification<br>Adhésion (A)<br>Déclaration de succession (S) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
@@ -437,6 +437,7 @@ Champ d’application le 5 mai 2026
 | Grèce* | 6 juillet | 2007 | 5 août | 2007 |
 | Guyana | 16 novembre | 2005 A | 16 décembre | 2005 |
 | Honduras | 1<sup>er</sup> avril | 2008 A | 1<sup>er</sup> mai | 2008 |
+| Hongrie | 22 mars | 2006 | 21 avril | 2006 |
 | Irlande | 20 novembre | 2006 | 20 décembre | 2006 |
 | Islande | 1<sup>er</sup> décembre | 2003 | 22 juillet | 2004 |
 | Italie* | 20 novembre | 2006 | 20 décembre | 2006 |

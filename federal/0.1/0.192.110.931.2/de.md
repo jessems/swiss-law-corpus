@@ -4,8 +4,8 @@ sr: "0.192.110.931.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/665"
 title: "Übereinkommen vom 9. September 2002 über die Vorrechte und Immunitäten des Internationalen Strafgerichtshofs"
 lang: "de"
-version: "2026-05-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/665/20260505/de/xml/fedlex-data-admin-ch-eli-cc-2012-665-20260505-de-xml-1.xml"
+version: "2026-05-29"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/665/20260529/de/xml/fedlex-data-admin-ch-eli-cc-2012-665-20260529-de-xml.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ AS **2012** 5735
 
 Abgeschlossen in New York am 9. September 2002 <br>Schweizerische Ratifikationsurkunde hinterlegt am 25. September 2012 <br>In Kraft getreten für die Schweiz am 25. Oktober 2012
 
-(Stand am 5. Mai 2026)
+(Stand am 29. Mai 2026)
 
 Die Vertragsstaaten dieses Übereinkommens,
 
@@ -396,7 +396,7 @@ Die Urschrift dieses Übereinkommens, dessen arabischer, chinesischer, englische
 
 (Es folgen die Unterschriften)
 
-Geltungsbereich am 5. Mai 2026
+Geltungsbereich am 29. Mai 2026
 
 | Vertragsstaaten | Ratifikation Beitritt (B) Nachfolgeerklärung (N) |  | Inkrafttreten |  |
 |---|---|---|---|---|
@@ -479,6 +479,7 @@ Geltungsbereich am 5. Mai 2026
 | Tunesien | 29. Juni | 2011 B | 29. Juli | 2011 |
 | Uganda | 21. Januar | 2009 | 20. Februar | 2009 |
 | Ukraine* | 29. Januar | 2007 B | 28. Februar | 2007 |
+| Ungarn | 22. März | 2006 | 21. April | 2006 |
 | Uruguay | 3. November | 2006 | 3. Dezember | 2006 |
 | Vereinigtes Königreich* | 25. Januar | 2008 | 24. Februar | 2008 |
 | Akrotiri und Dhekelia | 11. März | 2010 | 11. März | 2010 |

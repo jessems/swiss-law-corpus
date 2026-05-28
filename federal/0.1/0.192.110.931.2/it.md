@@ -4,8 +4,8 @@ sr: "0.192.110.931.2"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/665"
 title: "Convenzione del 9 settembre 2002 sui privilegi e le immunità della Corte penale internazionale"
 lang: "it"
-version: "2026-05-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/665/20260505/it/xml/fedlex-data-admin-ch-eli-cc-2012-665-20260505-it-xml-1.xml"
+version: "2026-05-29"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/665/20260529/it/xml/fedlex-data-admin-ch-eli-cc-2012-665-20260529-it-xml.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Convenzione<br>sui privilegi e le immunità della Corte penale<br>internazionale
 
 Conclusa a New York il 9 settembre 2002<br>Strumento di ratifica depositato dalla Svizzera il 25 settembre 2012<br>Entrata in vigore per la Svizzera il 25 ottobre 2012
 
-(Stato 5 maggio 2026)
+(Stato 29 maggio 2026)
 
 Gli Stati Parte al presente Accordo,
 
@@ -396,7 +396,7 @@ L’originale del presente Accordo, i cui esemplari in lingua araba, cinese, ing
 
 (Seguono le firme)
 
-Campo d’applicazione il 5 maggio 2026
+Campo d’applicazione il 29 maggio 2026
 
 | Stati partecipanti | Ratifica<br>Adesione (A)<br>Dichiarazione di <br>successione (S) |  | Entrata in vigore |  |
 |---|---|---|---|---|
@@ -494,6 +494,7 @@ Campo d’applicazione il 5 maggio 2026
 | Tunisia | 29 giugno | 2011 A | 29 luglio | 2011 |
 | Ucraina* | 29 gennaio | 2007 A | 28 febbraio | 2007 |
 | Uganda | 21 gennaio | 2009 | 20 febbraio | 2009 |
+| Ungheria | 22 marzo | 2006 | 21 aprile | 2006 |
 | Uruguay | 3 novembre | 2006 | 3 dicembre | 2006 |
 | * Riserve e dichiarazioni.Le riserve e le dichiarazioni non sono pubblicate nella RU, eccetto quelle della Svizzera. Il testo, in francese e inglese, può essere consultato sul sito Internet dell’Organizzazione delle Nazioni Unite (ONU): https://treaties.un.org oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.<sup>a</sup> La Conv. non si applica alle Isole Faeröer.<sup>b</sup> La Conv. non vale per il Tokelau. |  |  |  |  |
 
