@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "172.110.3"
 title: "Organisationsverordnung der Finanzdirektion"
 lang: "de"
-version: "2026-03-01"
-source: "https://www.lexfind.ch/tolv/259318/de"
+version: "2026-06-01"
+source: "https://www.lexfind.ch/tolv/260690/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23981"
 format: "pdf"
 ---
@@ -316,6 +316,14 @@ Direktionsvorsteher Vorschläge für eine entsprechende Regelung und
 allfällige Anpassungen.
 3 Die Regelung wird im Intranet veröffentlicht.
 
+Handbücher
+zur Rechnungslegung und
+Steuerung
+
+§ 17 a.16 1 Die Finanzverwaltung erlässt namens der Direktion die
+Handbücher zur Rechnungslegung und Steuerung.
+2 Im Streitfall entscheidet sie namens der Direktion über deren Auslegung.
+
 3. Teil: Zusammenarbeit
 A. Sitzungen
 Geschäftsleitungssitzungen
@@ -328,19 +336,16 @@ b. Direktionsstrategie in den Querschnittaufgaben,
 c. Schwerpunktthemen, die mehrere Verwaltungseinheiten betreffen,
 d. Geschäftsverwaltung.
 
-Amtsrapporte
-
-§ 19. 1 Zur Wahrnehmung der Führungs- und Aufsichtsfunktion
-führt die Direktionsvorsteherin oder der Direktionsvorsteher regelmässig
-Rapporte mit den Leiterinnen und Leitern der einzelnen Verwaltungseinheiten und der oder dem Compliancebeauftragten durch. An den
-Rapporten nehmen auch die Generalsekretärin oder der Generalsekretär und bei Bedarf weitere Personen teil.12
-
 8
 
 Organisationsverordnung der Finanzdirektion (OV FD)
 
 172.110.3
 
+§ 19. 1 Zur Wahrnehmung der Führungs- und Aufsichtsfunktion Amtsrapporte
+führt die Direktionsvorsteherin oder der Direktionsvorsteher regelmässig
+Rapporte mit den Leiterinnen und Leitern der einzelnen Verwaltungseinheiten und der oder dem Compliancebeauftragten durch. An den
+Rapporten nehmen auch die Generalsekretärin oder der Generalsekretär und bei Bedarf weitere Personen teil.12
 2 In den Rapporten werden insbesondere die folgenden Inhalte
 thematisiert:
 a. Führungs-, Planungs- und Steuerungsaufgaben sowie Auftragserteilung der Direktionsvorsteherin oder des Direktionsvorstehers,
@@ -349,7 +354,6 @@ c. Berichterstattung über die Verwaltungseinheit anhand von Führungskennzahlen
 d. Orientierung über wichtige Projekte, Entwicklungen, besondere
 Vorfälle und Personalia aus der Verwaltungseinheit und ihrem
 Umfeld.
-
 § 20. Für den persönlichen und vertraulichen Austausch führt die Chefgespräche
 Direktionsvorsteherin oder der Direktionsvorsteher regelmässig Chefgespräche mit den Leiterinnen und Leitern der einzelnen Verwaltungseinheiten durch.
 
@@ -364,9 +368,6 @@ tionsvorsteherin oder den Direktionsvorsteher werden vorab den Ver- Stellungnahm
 waltungseinheiten, die in ihren Zuständigkeitsbereichen gemäss dem
 Anhang zu dieser Verordnung besonders betroffen sind, zur Stellungnahme unterbreitet.
 2 Die Stellungnahmen werden dem Antrag beigelegt.
-§ 23. Die Verantwortlichen der Verwaltungseinheiten für die Quer- Koordination
-schnittaufgaben Finanzen und Controlling, Personal, Informatik und bei QuerschnittKommunikation sorgen für die erforderliche Koordination unter den aufgaben
-Verwaltungseinheiten und für die erforderliche Weiterleitung von Informationen in ihrer jeweiligen Verwaltungseinheit.
 
 1. 4. 26 - 132
 
@@ -375,6 +376,13 @@ Verwaltungseinheiten und für die erforderliche Weiterleitung von Informationen 
 172.110.3
 
 Organisationsverordnung der Finanzdirektion (OV FD)
+
+Koordination
+bei Querschnittaufgaben
+
+§ 23. Die Verantwortlichen der Verwaltungseinheiten für die Querschnittaufgaben Finanzen und Controlling, Personal, Informatik und
+Kommunikation sorgen für die erforderliche Koordination unter den
+Verwaltungseinheiten und für die erforderliche Weiterleitung von Informationen in ihrer jeweiligen Verwaltungseinheit.
 
 Information
 über Planungen
@@ -409,17 +417,14 @@ Gegenseitigkeitsprinzip
 § 26. Führungskräfte und Mitarbeitende kommunizieren aktiv
 und holen sich die für ihre Aufgabenerfüllung notwendigen Informationen.
 
-Vier-AugenPrinzip
-
-§ 27. Wichtige Entscheidungen, insbesondere solche mit wesentlichen rechtlichen oder finanziellen Auswirkungen, werden nach dem
-Vier-Augen-Prinzip vorbereitet, soweit keine gleichwertigen allgemeinen Vorkehren bestehen.
-
 10
 
 Organisationsverordnung der Finanzdirektion (OV FD)
 
 172.110.3
 
+§ 27. Wichtige Entscheidungen, insbesondere solche mit wesent- Vier-Augenlichen rechtlichen oder finanziellen Auswirkungen, werden nach dem Prinzip
+Vier-Augen-Prinzip vorbereitet, soweit keine gleichwertigen allgemeinen Vorkehren bestehen.
 § 28. 1 Die zuständige Abteilung des Personalamtes steht den PersonalMitarbeitenden für personalrechtliche Fragen und für die persönliche auskünfte
 Beratung direkt zur Verfügung.
 2 Die Anfragen werden vertraulich behandelt.
@@ -446,14 +451,6 @@ f. Krisensituationen.
 § 31. 1 Die Verwaltungseinheiten informieren die Kommunika- Medientionsbeauftragte oder den Kommunikationsbeauftragten unverzüglich anfragen und
 über eingegangene Medienanfragen und anstehende Öffentlichkeits- Öffentlichkeitsarbeiten
 arbeiten.
-2 Die oder der Kommunikationsbeauftragte übernimmt die Beantwortung der Medienanfragen und die Öffentlichkeitsarbeiten in der
-Regel selber. Bei Geschäften ohne besondere Tragweite kann sie oder
-er dies im Einzelfall oder allgemein für bestimmte Fälle der zuständigen Verwaltungseinheit überlassen.
-§ 32. 1 Medienmitteilungen und Medienkonferenzen werden von Medienmitteilungen
-der oder dem Kommunikationsbeauftragten koordiniert.
-
-und
--konferenzen
 
 1. 4. 26 - 132
 
@@ -463,6 +460,16 @@ und
 
 Organisationsverordnung der Finanzdirektion (OV FD)
 
+2 Die oder der Kommunikationsbeauftragte übernimmt die Beantwortung der Medienanfragen und die Öffentlichkeitsarbeiten in der
+Regel selber. Bei Geschäften ohne besondere Tragweite kann sie oder
+er dies im Einzelfall oder allgemein für bestimmte Fälle der zuständigen Verwaltungseinheit überlassen.
+
+Medienmitteilungen
+und
+-konferenzen
+
+§ 32. 1 Medienmitteilungen und Medienkonferenzen werden von
+der oder dem Kommunikationsbeauftragten koordiniert.
 2 Sie oder er holt dafür vorab das Einverständnis der Direktionsvorsteherin oder des Direktionsvorstehers ein und besorgt die Koordination mit der Kommunikationsabteilung des Regierungsrates.
 
 Kommunikation
@@ -498,9 +505,14 @@ Organisationsreglemente
 der Direktionsvorsteherin oder des Direktionsvorstehers bis spätestens 30. September 2016 ein Organisationsreglement gemäss § 11, das
 spätestens auf den 1. Januar 2017 in Kraft gesetzt werden kann.
 
-Inkrafttreten
+12
+
+Organisationsverordnung der Finanzdirektion (OV FD)
+
+172.110.3
 
 § 37. 1 Diese Verordnung tritt am 1. April 2016 in Kraft.
+Inkrafttreten
 2 Die Organisationsverordnung der Finanzdirektion vom 15. Oktober 2014 wird auf diesen Zeitpunkt aufgehoben.
 
 1
@@ -511,17 +523,7 @@ LS 170.4.
 4 LS 172.11.
 5 LS 611.2.
 6 LS 631.51.
-2
-
-12
-
-Organisationsverordnung der Finanzdirektion (OV FD)
-
-172.110.3
-
-7
-
-Eingefügt durch Vfg. vom 30. September 2016 (OS 71, 470; ABl 2016-10-07).
+7 Eingefügt durch Vfg. vom 30. September 2016 (OS 71, 470; ABl 2016-10-07).
 In Kraft seit 1. Januar 2017.
 8 Fassung gemäss Vfg. vom 30. September 2016 (OS 71, 470; ABl 2016-10-07).
 In Kraft seit 1. Januar 2017.
@@ -539,6 +541,10 @@ In Kraft seit 1. März 2022.
 Kraft seit 1. April 2025.
 15 Eingefügt durch Vfg. vom 27. November 2025 (OS 81, 39; ABl 2025-12-05). In
 Kraft seit 1. März 2026.
+16 Eingefügt durch Vfg. vom 3. März 2026 (OS 81, 127; ABl 2026-03-13). In Kraft
+seit 1. Juni 2026.
+2
+
 1. 4. 26 - 132
 
 13
