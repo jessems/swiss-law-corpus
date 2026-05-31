@@ -3,69 +3,43 @@ jurisdiction: "VD"
 number: "172.751"
 title: "DÉCRET créant un fonds de roulement \"Véhicules à moteur de l'administration cantonale\""
 lang: "fr"
-version: "2014-05-13"
-source: "https://www.lexfind.ch/tolv/183250/fr"
+version: "2026-06-01"
+source: "https://prestations.vd.ch/pub/blv-publication/actes/consolide/172.751?id=e84c1815-e599-4031-8d6b-62634334f309"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19028"
-format: "pdf"
+format: "portal-html"
 ---
 
-Entrée en vigueur dès le 13.05.2014 (Actuelle)
-Document généré le : 22.02.2020
-
 DÉCRET
-172.751
-créant un fonds de roulement "Véhicules à moteur de
-l'administration cantonale"
+
+créant un fonds de roulement "Véhicules à moteur de l'administration cantonale"
+
 (DF-VMA)
+
 du 24 mai 1954
+
 LE GRAND CONSEIL DU CANTON DE VAUD
+
 vu le projet de décret présenté par le Conseil d'Etat
 
 décrète
-Art. 1
-1 Un compte spécial est ouvert dans la comptabilité de l'Etat pour l'achat de tous les véhicules à
 
-moteur.
+###### Art. 1
 
-Art. 2
+<sup>1</sup> Un compte spécial est ouvert dans la comptabilité de l'Etat pour l'achat de tous les véhicules à moteur.
 
-5
+###### Art. 2[^1]
 
-1 Des amortissements suffisants sont prévus chaque année au budget du service en charge des routes
+<sup>1</sup> Des amortissements suffisants sont prévus chaque année au budget du service en charge des routes pour l'ensemble des achats des véhicules à moteur mis à la disposition des départements.
 
-pour l'ensemble des achats des véhicules à moteur mis à la disposition des départements.
-2 Le produit de la vente des véhicules usagés sera porté au crédit de ce compte.
+<sup>2</sup> Le produit de la vente des véhicules usagés est comptabilisé dans un compte de produit.
 
-Art. 3
+###### Art. 3[^2]
 
-1, 2, 3, 4, 5, 6, 7
+<sup>1</sup> Le Conseil d'Etat autorise, sur préavis du département intéressé et du département en charge des infrastructures, les acquisitions prévues dans le présent décret. Elles ne peuvent, dans leur totalité, figurer au bilan de l'Etat pour une somme excédant 12'720'000.- francs sans une nouvelle décision du Grand Conseil.
 
-1 Le Conseil d'Etat autorise, sur préavis du département intéressé et du département en charge des
+###### Art. 4
 
-infrastructures, les acquisitions prévues dans le présent décret. Elles ne peuvent, dans leur totalité,
-figurer au bilan de l'Etat pour une somme excédant 5'050'000 francs sans une nouvelle décision du
-Grand Conseil.
+<sup>1</sup> Le Conseil d'Etat est chargé de l'exécution du présent décret. Il en publiera le texte conformément à l'article 27, chiffre 3, de la constitution cantonale et en fixera, par voie d'arrêté, la date d'entrée en vigueur.
 
-Art. 4
-1 Le Conseil d'Etat est chargé de l'exécution du présent décret. Il en publiera le texte conformément à
-
-l'article 27, chiffre 3, de la constitution cantonale et en fixera, par voie d'arrêté, la date d'entrée en
-vigueur.
-
-5
-1
-2
-3
-4
-6
-7
-
-Modifié par le décret du 17.12.2008 entré en vigueur le 01.01.2009
-Modifié par le décret du 21.11.1967 entré en vigueur le 16.01.1968
-Modifié par le décret du 19.09.1978 entré en vigueur le 17.11.1978
-Modifié par le décret du 26.05.1986 entré en vigueur le 29.07.1986
-Modifié par le décret du 16.11.1992 entré en vigueur le 29.01.1993
-Modifié par le décret du 15.03.2011 entré en vigueur le 29.03.2011
-Modifié par le décret du 29.04.2014 entré en vigueur le 13.05.2014
-
-1
+[^1]: Historique: Modif. 5 du 17.12.2008 (Modification Al. 1; entrée en vigueur au 01.01.2009) / Modif. 8 du 10.03.2026 (Modification Al. 2; entrée en vigueur au 01.06.2026)
+[^2]: Historique: Modif. 1 du 21.11.1967 (Modification Art. 3; entrée en vigueur au 16.01.1968) / Modif. 2 du 19.09.1978 (Modification Art. 3; entrée en vigueur au 17.11.1978) / Modif. 3 du 26.05.1986 (Modification Art. 3; entrée en vigueur au 29.07.1986) / Modif. 4 du 16.11.1992 (Modification Art. 3; entrée en vigueur au 29.01.1993) / Modif. 5 du 17.12.2008 (Modification Art. 3; entrée en vigueur au 01.01.2009) / Modif. 6 du 15.03.2011 (Modification Art. 3; entrée en vigueur au 29.03.2011) / Modif. 7 du 29.04.2014 (Modification Al. 1; entrée en vigueur au 13.05.2014) / Modif. 8 du 10.03.2026 (Modification Al. 1; entrée en vigueur au 01.06.2026)
