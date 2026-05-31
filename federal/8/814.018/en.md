@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1997/2972_2972_2972"
 title: "Ordinance of 12 November 1997 on the Incentive Tax on Volatile Organic Compounds (OVOC)"
 short: "OVOC"
 lang: "en"
-version: "2024-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2972_2972_2972/20240101/en/xml/fedlex-data-admin-ch-eli-cc-1997-2972_2972_2972-20240101-en-xml-3.xml"
+version: "2026-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2972_2972_2972/20260601/en/xml/fedlex-data-admin-ch-eli-cc-1997-2972_2972_2972-20260601-en-xml.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Ordinance<br>on the Incentive Tax on Volatile Organic Compounds
 
 (OVOC)
 
-of 12 November 1997 (Status as of 1 January 2024)
+of 12 November 1997 (Last amended on 1 June 2026)
 
 The Swiss Federal Council,
 
@@ -285,7 +285,12 @@ The prescriptive period shall be interrupted:
 
 <sup>1</sup> The right to a refund, unless it concerns an export, must be claimed within six months of the end of the financial year. The FOCBS may on request extend this deadline by 30 days in justified cases.[^40]
 
-<sup>2</sup> The right to a refund expires in all cases two years after the grounds for a refund originated.
+<sup>2</sup>
+
+The right to a refund shall expire:
+
+- a. two years after the grounds for a refund originated;
+- b. in the case of retrospective audits, 60 days after the subsequent claim decision becomes legally effective, if this period expires later than that specified in letter a.[^41]
 
 ###### Art. 20 Request for a refund
 
@@ -304,20 +309,20 @@ In the case of exported VOCs, the request must contain:
 - b. reports on manufacture, samples contained in their original packaging, or other documentation required to assess the quantity of VOCs exported;
 - c. any further information required for the calculation of the request for a refunded by the Directorate General of Customs.
 
-# Section 7 Obtaining VOCs provisionally exempt from Tax (Procedure for Formal Commitment)[^41]
+# Section 7 Obtaining VOCs provisionally exempt from Tax (Procedure for Formal Commitment)[^42]
 
-###### Art. 21[^42] Authorisation
+###### Art. 21[^43] Authorisation
 
 <sup>1</sup>
 
-The FOCBS may authorise persons to acquire VOCs provisionally exempt from tax provided that they undertake: [^43]
+The FOCBS may authorise persons to acquire VOCs provisionally exempt from tax provided that they undertake: [^44]
 
 - a. to use or handle at least 25t of VOCs per annum in such a way that they are not released to the environment;
 - b. to export at least 25t of VOCs per annum;
-- c.[^44] to process at least 25t of VOCs per annum into mixtures or products in which content does not exceed 3 per cent (% by weight); or
-- d.[^45] to process at least 25t of VOCs per annum into mixtures or products that are not listed on the positive list of products.[^46]
+- c.[^45] to process at least 25t of VOCs per annum into mixtures or products in which content does not exceed 3 per cent (% by weight); or
+- d.[^46] to process at least 25t of VOCs per annum into mixtures or products that are not listed on the positive list of products.[^47]
 
-<sup>1a</sup> …[^47]
+<sup>1a</sup> …[^48]
 
 <sup>1bis</sup>
 
@@ -325,13 +330,13 @@ It may also grant this authorisation to persons who use a substance listed in An
 
 - a. this substance amounts to at least 55 per cent of their entire consumption of VOCs;
 - b. they use at least 1 tonne of this substance each year; and
-- c. due to chemical transformation caused by the process for using the substance, on average no more than 2 per cent of the substance is released to the environment.[^48]
+- c. due to chemical transformation caused by the process for using the substance, on average no more than 2 per cent of the substance is released to the environment.[^49]
 
-<sup>2</sup> Authorisation may also be granted to persons who deal wholesale in VOCs and prove average stocks of at least 10t of VOCs or an annual minimum turnover of 25 t of VOCs.[^49]
+<sup>2</sup> Authorisation may also be granted to persons who deal wholesale in VOCs and prove average stocks of at least 10t of VOCs or an annual minimum turnover of 25 t of VOCs.[^50]
 
 <sup>3</sup> The formal commitment or the proof must be submitted to the Directorate General of Customs.
 
-<sup>4</sup> The Directorate General of Customs shall maintain a public register of persons who have been authorised to acquire provisionally exempted VOCs.[^50]
+<sup>4</sup> The Directorate General of Customs shall maintain a public register of persons who have been authorised to acquire provisionally exempted VOCs.[^51]
 
 ###### Art. 22 Account
 
@@ -339,25 +344,25 @@ It may also grant this authorisation to persons who use a substance listed in An
 
 <sup>2</sup> For VOCs used in such a way that they are not exempt from tax, payments of the tax must be made subsequently.
 
-<sup>3</sup> .…[^51]
+<sup>3</sup> .…[^52]
 
-<sup>4</sup> Documents relating to the procedure for obtaining VOC provisionally exempt from tax must be retained for five years after submission of the VOC balance sheet.[^52]
+<sup>4</sup> Documents relating to the procedure for obtaining VOC provisionally exempt from tax must be retained for five years after submission of the VOC balance sheet.[^53]
 
-###### Art. 22a[^53] Correcting the customs declaration
+###### Art. 22a[^54] Correcting the customs declaration
 
-Any person required to make a customs declaration who applies for a new customs assessment in accordance with Article 34 paragraph 3 of the Customs Act of 18 March 2005[^54] must prove that an authorisation to obtain VOCs provisionally exempt from tax existed at the time of the original customs declaration.
+Any person required to make a customs declaration who applies for a new customs assessment in accordance with Article 34 paragraph 3 of the Customs Act of 18 March 2005[^55] must prove that an authorisation to obtain VOCs provisionally exempt from tax existed at the time of the original customs declaration.
 
-###### Art. 22b[^55] Errors in the submission of VOC balance sheet
+###### Art. 22b[^56] Errors in the submission of VOC balance sheet
 
-<sup>1</sup> …[^56]
+<sup>1</sup> …[^57]
 
-<sup>2</sup> If the VOC balance sheet is incomplete or has not been submitted on time, the FOCBS shall allow a grace period within which to submit a proper balance sheet.[^57]
+<sup>2</sup> If the VOC balance sheet is incomplete or has not been submitted on time, the FOCBS shall allow a grace period within which to submit a proper balance sheet.[^58]
 
 <sup>3</sup> Interest shall be charged on the taxes due in accordance with Art. 22 paragraph 2 on the basis of the balance sheet submitted during the grace period. The charging of interest begins on expiry of the submission deadline in accordance with Art. 22 paragraph 1.
 
 <sup>4</sup> If the resubmission deadline in accordance with paragraph 2 expires without resubmission being made, the Directorate General of Customs shall assess the tax due in accordance with due discretion and taking account of outgoings taxed in previous years.
 
-###### Art. 22c[^58] Suspension
+###### Art. 22c[^59] Suspension
 
 <sup>1</sup>
 
@@ -376,9 +381,9 @@ Payment shall in particular appear to be jeopardised if:
 
 # Section 8 Distribution of Revenue from the Tax
 
-###### Art. 23[^59] Principle
+###### Art. 23[^60] Principle
 
-<sup>1</sup> The insurers shall, on behalf and under the supervision of the Federal Office, distribute the revenue from the tax under deduction of the implementation costs to the population as instructed.[^60]
+<sup>1</sup> The insurers shall, on behalf and under the supervision of the Federal Office, distribute the revenue from the tax under deduction of the implementation costs to the population as instructed.[^61]
 
 <sup>2</sup> The distribution shall be carried out in the next year but one (the year of distribution) based on the annual revenue from the tax obtained in the year of collection.
 
@@ -388,8 +393,8 @@ Payment shall in particular appear to be jeopardised if:
 
 The insurers are as follows:
 
-- a. insurers providing mandatory health insurance in accordance with the Federal Act of 18 March 1994[^61] on Health Insurance (HIA);
-- b. the military insurance fund in accordance with the Federal Act of 19 June 1992[^62] on Military Insurance (MIA).
+- a. insurers providing mandatory health insurance in accordance with the Federal Act of 18 March 1994[^62] on Health Insurance (HIA);
+- b. the military insurance fund in accordance with the Federal Act of 19 June 1992[^63] on Military Insurance (MIA).
 
 <sup>5</sup>
 
@@ -398,11 +403,11 @@ The insurers shall distribute the annual revenue in equal parts to all those who
 - a. are required to insure themselves in terms of the HIA or of Article 2 paragraph 1 or 2 MIA; and
 - b. are domiciled or habitually resident in Switzerland.
 
-<sup>6</sup> Persons who are insured for only part of the distribution year shall be entitled to a deduction pro rata temporis.[^63]
+<sup>6</sup> Persons who are insured for only part of the distribution year shall be entitled to a deduction pro rata temporis.[^64]
 
-<sup>7</sup> The insurers shall offset the amounts against the premiums due in the distribution year.[^64]
+<sup>7</sup> The insurers shall offset the amounts against the premiums due in the distribution year.[^65]
 
-###### Art. 23a[^65] Disbursement to the insurers
+###### Art. 23a[^66] Disbursement to the insurers
 
 <sup>1</sup> The annual revenue shall be disbursed to the insurers proportionately by 30 June of each distribution year.
 
@@ -410,7 +415,7 @@ The insurers shall distribute the annual revenue in equal parts to all those who
 
 <sup>3</sup> The difference between the share disbursed and the sum of the amounts actually distributed will in each case be settled in the following year.
 
-###### Art. 23b[^66] Organisation
+###### Art. 23b[^67] Organisation
 
 <sup>1</sup>
 
@@ -419,11 +424,11 @@ Each insurer shall report the following to the Federal Office of Public Health b
 - a. the number of persons that it insures that meet the requirements of Article 23 paragraph 5 as of 1 January of the distribution year;
 - b. the sum actually distributed in the previous year.
 
-<sup>2</sup> The insurers shall inform the insured persons of the amount to be distributed when notifying them of the new premium for the distribution year. In addition, they must provide the insured persons with a factsheet prepared by the FOEN on the redistribution procedure.[^67]
+<sup>2</sup> The insurers shall inform the insured persons of the amount to be distributed when notifying them of the new premium for the distribution year. In addition, they must provide the insured persons with a factsheet prepared by the FOEN on the redistribution procedure.[^68]
 
-###### Art. 23c[^68] Compensation for the insurers
+###### Art. 23c[^69] Compensation for the insurers
 
-- [tab] Compensation for the insurers is governed by Article 123 of the CO<sub>2</sub>Ordinance of 30 November 2012[^69].
+- [tab] Compensation for the insurers is governed by Article 123 of the CO<sub>2</sub>Ordinance of 30 November 2012[^70].
 
 # Section 9 Final Provisions
 
@@ -435,11 +440,15 @@ Manufacturers of VOCs must report to the Directorate General of Customs within t
 
 <sup>1</sup> This Ordinance comes into force on 1 January 1998.
 
-<sup>2</sup> The incentive tax shall be levied for the first time on 1 January 2000.[^70]
+<sup>2</sup> The incentive tax shall be levied for the first time on 1 January 2000.[^71]
 
-# Transitional Provision to the Amendment of 27 June 2012[^71]
+# Transitional Provision to the Amendment of 27 June 2012[^72]
 
 Applications for the approval of a measures plan with a view to obtaining a tax exemption for 2013 must be submitted by 30 April 2013 at the latest.
+
+# Transitional Provision to the Amendment of 22 April 2026[^73]
+
+In the case of subsequent claim decisions that became legally effective after 1 December 2025, the time limit for asserting refund claims specified in Article 19 paragraph 2 letter b shall commence from the date on which the Amendment of 22 April 2026 comes into force.
 
 Annex 1
 
@@ -447,19 +456,19 @@ Annex 1
 
 # Positive List of Substances (Volatile Organic Compounds (VOCs) subject to the Tax)
 
-| Customs Tariff No<sup>[^72]</sup> | Substance(s) | CAS No |
+| Customs Tariff No<sup>[^74]</sup> | Substance(s) | CAS No |
 |---|---|---|
 | 2914.1100 | acetone | 67-64-1 |
 | 2707.1090 + 2902.2090 | benzene | 71-43-2 |
-| ex[^73] 2915.3900 | benzyl acetate | 140-11-4 |
+| ex[^75] 2915.3900 | benzyl acetate | 140-11-4 |
 | 2906.2100 | benzyl alcohol (phenylmethanol) | 100-51-6 |
 | ex 2909.1990 | **bis(2-ethoxyethyl) ether** (diethylene glycol diethyl ether, diethyl diglycol) | 112-36-7 |
 | ex 2909.1990 | **bis(2-methoxyethyl) ether** (diethylene glycol dimethyl ether, (dimethyl diglycol) | 111-96-6 |
 | 2711.1390 + ex 2901.1019 | n-butane | 106-97-8 |
-| 2905.1300 | **butan****e-1****-ol** (n-butyl alcohol) | 71-36-3 |
-| ex 2905.1490 | **butan****e****-2-ol** (sec-butyl alcohol) | 78-92-2 |
+| 2905.1300 | **butane-1-ol** (n-butyl alcohol) | 71-36-3 |
+| ex 2905.1490 | **butane-2-ol** (sec-butyl alcohol) | 78-92-2 |
 | ex 2909.4390 | **2-n-butoxyethanol** (ethylene glycol monobutyl ether, butyl glycol) | 111-76-2 |
-| ex 2909.4390 | **2-(2-n-butoxyethoxy)****ethanol** (diethylen glycol monobutyl ether, butyl diglycol) | 112-34-5 |
+| ex 2909.4390 | **2-(2-n-butoxyethoxy) ethanol** (diethylen glycol monobutyl ether, butyl diglycol) | 112-34-5 |
 | ex 2915. 3900 | **2-n-butoxyethyl acetate** (ethylene glycol monobutyl ether acetate, butyl glycol acetate) | 112-07-2 |
 | ex 2909.4990 | 1-n-butoxypropan-2-ol (propylene glycol monobutyl ether) | 5131-66-8 |
 | ex 2909.4990 | 1-tert-butoxypropan-2-ol | 57018-52-7 |
@@ -471,17 +480,17 @@ Annex 1
 | ex 2902.1990 | cyclopentane | 287-92-3 |
 | ex 2902.9090 + ex 3805.9000 | p-cymene | 99-87-6 |
 | 2903.1200 | **dichloromethane**(methylene chloride) | 75-09-2 |
-| ex 2909.1990 | **1****,2-diethoxyethane** (ethylene glycol diethyl ether, diethyl glycol) | 629-14-1 |
+| ex 2909.1990 | **1,2-diethoxyethane** (ethylene glycol diethyl ether, diethyl glycol) | 629-14-1 |
 | 2909.1100 | diethyl ether | 60-29-7 |
 | ex 2909.1990 | **diisopropyl ether** (2-isopropoxypropane) | 108-20-3 |
 | ex 2909.1990 | **1,2-dimethoxyethane** (ethylene glycol dimethyl ether, dimethylglycol) | 110-71-4 |
 | ex 2909.1990 | dimethyl ether | 115-10-6 |
 | ex 2932.9900 | **1,4-dioxane** (diethylene dioxide) | 123-91-1 |
-| ex 2909.1990 | **di****-n-****propyl ether**(propyl ether) | 111-43-3 |
+| ex 2909.1990 | **di-n-propyl ether**(propyl ether) | 111-43-3 |
 | 2915.2100 | acetic acid | 64-19-7 |
 | 2915.2400 | acetic anhydride | 108-24-7 |
 |  | **ethanol,** other than distilled liquids for drinking or consumption (Art. 31 Alcohol Act) | 64-17-5 |
-| ex 2909. 4480 | **2-****ethoxyethanol** (ethylene glycol monoethyl ether, ethyl glycol) | 110-80-5 |
+| ex 2909. 4480 | **2-ethoxyethanol** (ethylene glycol monoethyl ether, ethyl glycol) | 110-80-5 |
 | ex 2909.4990 | **1-ethoxypropan-2-ol** (propylene glycolmonoethyl ether) | 1569-02-4 |
 | 2915.3100 | ethyl acetate | 141-78-6 |
 | 2902.6090 | ethyl benzene | 100-41-4 |
@@ -498,28 +507,28 @@ Annex 1
 | ex 2902.1990 | **l-limonene** ((S)-p-mentha-1,8-dien) | 5989-54-8 |
 | 2905.1190 | methanol | 67-56-1 |
 | ex 2915.3900 | **1-methoxy-2-propyl acetate** (propylene glycol monomethyl ether acetate) | 108-65-6 |
-| ex 2909. 4480 | **2-****methoxy****ethanol** (ethylene glycol monomethyl ether, methyl glycol) | 109-86-4 |
+| ex 2909. 4480 | **2-methoxy ethanol** (ethylene glycol monomethyl ether, methyl glycol) | 109-86-4 |
 | ex 2915. 3900 | **2-methoxy ethyl acetate** (methyl glycol acetate) | 110-49-6 |
 | ex 2909.4990 | **1-methoxypropan-2-ol** (propylene glycol monomethyl ether) | 107-98-2 |
 | ex 2915.3900 | methyl acetate | 79-20-9 |
-| ex 2901.1099 | **2-****methyl****butane** (i-pentane) | 78-78-4 |
+| ex 2901.1099 | **2-methyl butane** (i-pentane) | 78-78-4 |
 | ex 2902.1990 | methylcyclohexane | 108-87-2 |
 | 2914.1200 | **methyl ethyl ketone**(2-butanone, MEK) | 78-93-3 |
 | ex 2915.1300 | methyl formate | 107-31-3 |
 | ex 2901.1099 | **2-methyl pentane** (i-hexane) | 107-83-5 |
-| 2914.1300 | **4-****methyl pentane****-2-one** (methyl isobutyl ketone, MIBK) | 108-10-1 |
-| 2711.1390 + ex 2901.1019 | **2-methyl****propane**(isobutane) | 75-28-5 |
-| ex 2905.1490 | **2-****methyl propane-1****-ol** (isobutanol) | 78-83-1 |
+| 2914.1300 | **4-methyl pentane-2-one** (methyl isobutyl ketone, MIBK) | 108-10-1 |
+| 2711.1390 + ex 2901.1019 | **2-methyl propane**(isobutane) | 75-28-5 |
+| ex 2905.1490 | **2-methyl propane-1-ol** (isobutanol) | 78-83-1 |
 | ex 2933.7900 | **n-methyl-2-pyrrolidone** (1-methyl-2-pyrrolidone) | 872-50-4 |
 | ex 2901.1099 | n-pentane | 109-66-0 |
-| ex 2905.1980 | **pentan-****1****-ol** (n-amyl alcohol) | 71-41-0 |
+| ex 2905.1980 | **pentan-1-ol** (n-amyl alcohol) | 71-41-0 |
 | ex 2905.1980 | **pentan-2-ol** (sec-amyl alcohol) | 6032-29-7 |
 | 2711.1290 + ex 2711.2990 | propane | 74-98-6 |
 | ex 2905.1290 | propan-1-ol | 71-23-8 |
 | ex 2905.1290 | **propan-2-ol** (isopropyl alcohol, isopropanol) | 67-63-0 |
 | ex 2909.4480 | **2-propoxyethanol** (ethylene glycol monopropyl ether, propylglycol) | 2807-30-9 |
 | ex 2915.3900 | n-propyl acetate | 109-60-4 |
-| 2903.2300 | **tetrachlorethylene** (perchlorethylene, PER) | 127-18-4 |
+| 2903.2300 | **tetrachlorethylene** (perchlorethylene, PER ) | 127-18-4 |
 | 2932.1100 | **tetrahydrofuran**(oxolan) | 109-99-9 |
 | 2707.2090 + 2902.3090 | toluene | 108-88-3 |
 | 2903.2200 | trichlorethylene | 79-01-6 |
@@ -530,7 +539,7 @@ Annex 1
 
 ## 2 Groups of Substances
 
-| Custom Tariff No<sup>[^74]</sup> | Group(s) of Substances | CAS No |
+| Custom Tariff No<sup>[^76]</sup> | Group(s) of Substances | CAS No |
 |---|---|---|
 | 2707.5090 | **aromatic hydrocarbon mixtures** (including solvent naphtha)* | various |
 | ex 2909.4990 | butoxypropanols (mixture of isomers) | various |
@@ -549,7 +558,7 @@ Annex 2
 
 # Positive List of Products (Volatile Organic Compounds (VOCs) subject to the Tax)
 
-| Customs Tariff No<sup>[^75]</sup> | Product(s)/Group(s) of Products |
+| Customs Tariff No<sup>[^77]</sup> | Product(s)/Group(s) of Products |
 |---|---|
 | ex 2207. | Undenatured ethyl alcohol of an alcoholic content of 80 % vol or higher; ethyl alcohol or other spirits, denatured of any strength; not for consumption |
 | 1000 | [tab]– undenatured ethyl alcohol of an alcoholic strength of 80 % vol or higher |
@@ -782,13 +791,13 @@ Annex 2
 | 3826. | Biodiesel and its mixtures, not containing or containing less than 70 % by weight of petroleum oils or oils obtained from bituminous minerals: |
 | 0090 | [tab]– other |
 | 3827. | Mixtures containing halogenated derivatives of methane, ethane or propane, not mentioned or included elsewhere: |
-|  | [tab]– containing chlorinated fluorocarbons (CFC), including partially halogenated fluorochlorocarbons (HCFC), perfluorinated hydrocarbons or partially fluorinated hydrocarbons (PFH); containing partially halogenated bromo-fluorocarbons (HBFC); containing carbon tetrachloride; containing 1,1,1-trichlorethane (methyl chloroform): |
-| 1100 | [tab]– – containing fluorochlorocarbons (CFC), including partially halogented fluorochlorocarbons (HCFC), perfluorinated carbons or partially fluorinated hydrocarbons (PFH) |
+|  | [tab]– containing chlorinated fluorocarbons (CFC), including partially halogenated fluorochlorocarbons ( HCFC ), perfluorinated hydrocarbons or partially fluorinated hydrocarbons (PFH); containing partially halogenated bromo-fluorocarbons (HBFC); containing carbon tetrachloride; containing 1,1,1-trichlorethane (methyl chloroform): |
+| 1100 | [tab]– – containing fluorochlorocarbons (CFC), including partially halogented fluorochlorocarbons ( HCFC ), perfluorinated carbons or partially fluorinated hydrocarbons (PFH) |
 | 1200 | [tab]– – containing partially halogenated bromo-fluorocarbons (HBFC) |
 | 1300 | [tab]– – containing carbon tetrachloride |
 | 1400 | [tab]– – containing 1,1,1-trichlorethane (methyl chloroform) |
 | 2000 | [tab]– containing bromochlorodifluoromethane (Halon 1211), bromotrifluoromethane (Halon 1301) or 1,2- dibromotetrafluorethane (Halon 2402) |
-|  | [tab]– containing partially halogenated chlorofluorocarbons (HCFC), including perfluorocarbons (PFC) or partially fluorinated hydrocarbons, but not containing chlorofluorocarbons (CFC) |
+|  | [tab]– containing partially halogenated chlorofluorocarbons ( HCFC ), including perfluorocarbons (PFC) or partially fluorinated hydrocarbons, but not containing chlorofluorocarbons (CFC) |
 | 3100 | [tab]– – containing substances under numbers 2903.41 to 2903.48 |
 | 3200 | [tab]– – other, containing substances under numbers 2903.71 to 2903.75 |
 | 3900 | [tab]– – other |
@@ -820,8 +829,8 @@ Annex 2
 |  | [tab]– polystyrene: |
 | 1100 | [tab]– – expansible |
 | 1900 | [tab]– – other |
-| 2000 | [tab]– styrene-acrylonitrile (SAN) copolymers |
-| 3000 | [tab]– acrylnitrile-butadiene-styrene (ABS) copolymers |
+| 2000 | [tab]– styrene-acrylonitrile ( SAN ) copolymers |
+| 3000 | [tab]– acrylnitrile-butadiene-styrene ( ABS ) copolymers |
 | 9000 | [tab]– other |
 | 3904. | Polymers of vinyl chloride or other halogenated olefins, in primary forms: |
 | 1000 | [tab]– poly(vinyl chloride), not mixed with any other substances |
@@ -1015,38 +1024,40 @@ The requirements in terms of this Annex may on request be replaced by other requ
 [^38]: Inserted by No I of the O of 2 April 2008, in force since 1 Jan. 2009 (AS 2008 1765).
 [^39]: Amended by No I of the O of 2 April 2008, in force since 1 Jan. 2009 (AS 2008 1765).
 [^40]: Amended by No I of the O of 23 Feb. 2022, in force since 1 Jan. 2023 (AS 2022 160).
-[^41]: Amended by No I of the O of 14 Dec. 1998, in force since 1 Jan. 1999 (AS 1999 604)
+[^41]: Amended by No I of the O of 22 April 2026, in force since 1 June 2026 (AS 2026 201). See also the transitional provision to this Amendment at the end of the text.
 [^42]: Amended by No I of the O of 14 Dec. 1998, in force since 1 Jan. 1999 (AS 1999 604)
-[^43]: Amended by No I of the O of 23 Feb. 2022, in force since 1 Jan. 2023 (AS 2022 160).
-[^44]: Inserted by No I of the O of 23 Feb. 2022, in force since 1 Jan. 2023 (AS 2022 160).
+[^43]: Amended by No I of the O of 14 Dec. 1998, in force since 1 Jan. 1999 (AS 1999 604)
+[^44]: Amended by No I of the O of 23 Feb. 2022, in force since 1 Jan. 2023 (AS 2022 160).
 [^45]: Inserted by No I of the O of 23 Feb. 2022, in force since 1 Jan. 2023 (AS 2022 160).
-[^46]: Amended by No I of the O of 26 June 2002, in force since 1 Dec. 2002 (AS 2002 3117).
-[^47]: Inserted by No I of the O of 4 Dec. 2000 (AS 2000 3049). Repealed by No I of the O of 27 June 2012, with effect from 1 Jan. 2013 (AS 2012 3785).
-[^48]: Inserted by No I of the O of 27 June 2012, in force since 1 Jan. 2013 (AS 2012 3785).
-[^49]: Amended by No I of the O of 23 Feb. 2022, in force since 1 Jan. 2023 (AS 2022 160).
-[^50]: Inserted by No I of the O of 27 June 2012, in force since 1 Jan. 2013 (AS 2012 3785).
-[^51]: Repealed by No I of the O of 2 April 2008, in force since 1 June 2008 (AS 2008 1765).
-[^52]: Amended by No I of the O of 14 Dec. 1998, in force since 1 Jan. 1999 (AS 1999 604).
-[^53]: Inserted by Annex 4 No 43 of the Customs Ordinance of 1 Nov. 2006, in force since 1 May 2007 (AS 2007 1469).
-[^54]: SR 631.0
-[^55]: Inserted by No I of the O of 2 April 2008, in force since 1 June 2008 (AS 2008 1765).
-[^56]: Repealed by No I of the O of 23 Feb. 2022, with effect from 1 Jan. 2023 (AS 2022 160).
-[^57]: Amended by No I of the O of 23 Feb. 2022, in force since 1 Jan. 2023 (AS 2022 160).
-[^58]: Inserted by No I of the O of 23 Feb. 2022, in force since 1 Jan. 2023 (AS 2022 160).
-[^59]: Amended by No I of the O of 11 May 2011, in force since 1 Jan. 2012, with the exception of para. 7 first sentence, in force since 1 Jan. 2011 (AS 2011 1951).
-[^60]: Amended by No I of the O of 23 Feb. 2022, in force since 1 Jan. 2023 (AS 2022 160).
-[^61]: SR 832.10
-[^62]: SR 833.1
-[^63]: Amended by Art. 137 of the CO2 Ordinance of 30 Nov. 2012, in force since 1 Jan. 2013 (AS 2012 7005).
+[^46]: Inserted by No I of the O of 23 Feb. 2022, in force since 1 Jan. 2023 (AS 2022 160).
+[^47]: Amended by No I of the O of 26 June 2002, in force since 1 Dec. 2002 (AS 2002 3117).
+[^48]: Inserted by No I of the O of 4 Dec. 2000 (AS 2000 3049). Repealed by No I of the O of 27 June 2012, with effect from 1 Jan. 2013 (AS 2012 3785).
+[^49]: Inserted by No I of the O of 27 June 2012, in force since 1 Jan. 2013 (AS 2012 3785).
+[^50]: Amended by No I of the O of 23 Feb. 2022, in force since 1 Jan. 2023 (AS 2022 160).
+[^51]: Inserted by No I of the O of 27 June 2012, in force since 1 Jan. 2013 (AS 2012 3785).
+[^52]: Repealed by No I of the O of 2 April 2008, in force since 1 June 2008 (AS 2008 1765).
+[^53]: Amended by No I of the O of 14 Dec. 1998, in force since 1 Jan. 1999 (AS 1999 604).
+[^54]: Inserted by Annex 4 No 43 of the Customs Ordinance of 1 Nov. 2006, in force since 1 May 2007 (AS 2007 1469).
+[^55]: SR 631.0
+[^56]: Inserted by No I of the O of 2 April 2008, in force since 1 June 2008 (AS 2008 1765).
+[^57]: Repealed by No I of the O of 23 Feb. 2022, with effect from 1 Jan. 2023 (AS 2022 160).
+[^58]: Amended by No I of the O of 23 Feb. 2022, in force since 1 Jan. 2023 (AS 2022 160).
+[^59]: Inserted by No I of the O of 23 Feb. 2022, in force since 1 Jan. 2023 (AS 2022 160).
+[^60]: Amended by No I of the O of 11 May 2011, in force since 1 Jan. 2012, with the exception of para. 7 first sentence, in force since 1 Jan. 2011 (AS 2011 1951).
+[^61]: Amended by No I of the O of 23 Feb. 2022, in force since 1 Jan. 2023 (AS 2022 160).
+[^62]: SR 832.10
+[^63]: SR 833.1
 [^64]: Amended by Art. 137 of the CO2 Ordinance of 30 Nov. 2012, in force since 1 Jan. 2013 (AS 2012 7005).
-[^65]: Inserted by Art. 137 of the CO2 Ordinance of 30 Nov. 2012, in force since 1 Jan. 2013 (AS 2012 7005).
-[^66]: Originally Art. 23a. Inserted by No I of the O of 11 May 2011, in force since 1 Jan. 2012 (AS 2011 1951).
-[^67]: Amended by No III 2 of the O of 4 May 2022, in force since 1 June 2022 (AS 2022 311).
-[^68]: Originally Art. 23b. Inserted by No I of the O of 11 May 2011 (AS 2011 1951). Amended by Art. 137 of the CO2 Ordinance of 30 Nov. 2012, in force since 1 Jan. 2013 (AS 2012 7005).
-[^69]: SR 641.711
-[^70]: Amended by No I of the O of 14 Dec. 1998, in force since 1 Jan. 1999 (AS 1999 604).
-[^71]: AS 2012 3785
-[^72]: SR 632.10 Annex
-[^73]: ‘ex’ means ‘from’, i.e. only the substances expressly named under this customs tariff number are liable to the VOC tax.
+[^65]: Amended by Art. 137 of the CO2 Ordinance of 30 Nov. 2012, in force since 1 Jan. 2013 (AS 2012 7005).
+[^66]: Inserted by Art. 137 of the CO2 Ordinance of 30 Nov. 2012, in force since 1 Jan. 2013 (AS 2012 7005).
+[^67]: Originally Art. 23a. Inserted by No I of the O of 11 May 2011, in force since 1 Jan. 2012 (AS 2011 1951).
+[^68]: Amended by No III 2 of the O of 4 May 2022, in force since 1 June 2022 (AS 2022 311).
+[^69]: Originally Art. 23b. Inserted by No I of the O of 11 May 2011 (AS 2011 1951). Amended by Art. 137 of the CO2 Ordinance of 30 Nov. 2012, in force since 1 Jan. 2013 (AS 2012 7005).
+[^70]: SR 641.711
+[^71]: Amended by No I of the O of 14 Dec. 1998, in force since 1 Jan. 1999 (AS 1999 604).
+[^72]: AS 2012 3785
+[^73]: AS 2026 201
 [^74]: SR 632.10 Annex
-[^75]: SR 632.10, Annex
+[^75]: ‘ex’ means ‘from’, i.e. only the substances expressly named under this customs tariff number are liable to the VOC tax.
+[^76]: SR 632.10 Annex
+[^77]: SR 632.10, Annex
