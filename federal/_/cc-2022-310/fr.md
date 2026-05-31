@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2022/310"
 title: "Ordonnance du 18 mai 2022 sur la garantie des capacités de livraison en cas de pénurie grave de gaz naturel"
 lang: "fr"
-version: "2025-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/310/20251201/fr/xml/fedlex-data-admin-ch-eli-cc-2022-310-20251201-fr-xml.xml"
+version: "2026-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/310/20260601/fr/xml/fedlex-data-admin-ch-eli-cc-2022-310-20260601-fr-xml.xml"
 format: "akn"
 ---
 
@@ -12,7 +12,7 @@ format: "akn"
 
 Ordonnance<br>sur la garantie des capacités de livraison <br>en cas de pénurie grave de gaz naturel
 
-du 18 mai 2022 (État le 1<sup>er</sup> décembre 2025)
+du 18 mai 2022 (État le 1<sup>er</sup> juin 2026)
 
 Le Conseil fédéral suisse,
 
@@ -36,7 +36,7 @@ Les gestionnaires régionaux de réseaux de gaz naturel suivants sont tenus de p
 - d. Gasverbund Mittelland AG;
 - e. Gaznat SA.
 
-<sup>2</sup> Ils doivent garantir que, à partir du 1<sup>er</sup> novembre 2025, à partir du 1<sup>er</sup> décembre 2026 et à partir du 1<sup>er</sup> décembre 2027, un volume de gaz naturel correspondant à au moins 15 % de la consommation annuelle moyenne de gaz naturel de la Suisse est stocké en qualité marchande dans des installations de stockage et disponible.
+<sup>2</sup> En 2026 et 2027, ils doivent garantir qu’à un moment quelconque entre le 1<sup>er</sup> octobre et le 1<sup>er</sup> décembre, un volume de gaz naturel correspondant à au moins 15 % de la consommation annuelle moyenne de gaz naturel de la Suisse est stocké et disponible en qualité marchande dans des installations de stockage.[^3]
 
 ###### Art. 3 Mesures
 
@@ -46,9 +46,9 @@ Sont notamment réputées mesures adéquates au sens de l’art. 2, al. 1:
 - b. la conclusion d’accords de droit privé avec des tiers en vue du stockage, en Suisse et à l’étranger, de gaz naturel destiné à des consommateurs suisses;
 - c. l’achat de capacités de transport transfrontalières supplémentaires afin d’acheminer le gaz naturel en Suisse.
 
-###### Art. 4[^3] Coûts imputables du réseau de transport
+###### Art. 4[^4] Coûts imputables du réseau de transport
 
-<sup>1</sup> Les coûts occasionnés par des mesures prises en application de la présente ordonnance sont considérés comme des coûts imputables du réseau de transport en vertu de l’art. 8*a* de la loi du 30 septembre 2016 sur l’énergie[^4].
+<sup>1</sup> Les coûts occasionnés par des mesures prises en application de la présente ordonnance sont considérés comme des coûts imputables du réseau de transport en vertu de l’art. 8*a* de la loi du 30 septembre 2016 sur l’énergie[^5].
 
 <sup>2</sup> Ils doivent être indiqués séparément dans la rémunération pour l’utilisation du réseau.
 
@@ -68,19 +68,20 @@ Sur demande, les gestionnaires régionaux de réseaux de gaz naturel visés à l
 
 <sup>2</sup> Elle a effet jusqu’au 30 septembre 2023.
 
-<sup>3</sup> La durée de validité de la présente ordonnance est prolongée jusqu’au 30 septembre 2024.[^5]
+<sup>3</sup> La durée de validité de la présente ordonnance est prolongée jusqu’au 30 septembre 2024.[^6]
 
-<sup>4</sup> La durée de validité de la présente ordonnance est prolongée jusqu’au 30 septembre 2025.[^6]
+<sup>4</sup> La durée de validité de la présente ordonnance est prolongée jusqu’au 30 septembre 2025.[^7]
 
-<sup>5</sup> La durée de validité de la présente ordonnance est prolongée jusqu’au 30 septembre 2026.[^7]
+<sup>5</sup> La durée de validité de la présente ordonnance est prolongée jusqu’au 30 septembre 2026.[^8]
 
-<sup>6</sup> La durée de validité de la présente ordonnance est prolongée jusqu’au 30 septembre 2028.[^8]
+<sup>6</sup> La durée de validité de la présente ordonnance est prolongée jusqu’au 30 septembre 2028.[^9]
 
 [^1]: RS 531
 [^2]: Nouvelle teneur selon le ch. I de l’O du 15 oct. 2025, en vigueur depuis le 1er déc. 2025 (RO 2025 631).
-[^3]: Nouvelle teneur selon le ch. I de l’O du 15 oct. 2025, en vigueur depuis le 1er déc. 2025 (RO 2025 631).
-[^4]: RS 730.0
-[^5]: Introduit par le ch. I de l’O du 1er fév. 2023, en vigueur depuis le 1er mai 2023 (RO 2023 52).
-[^6]: Introduit par le ch. I de l’O du 29 sept. 2023, en vigueur depuis le 1er déc. 2023 (RO 2023 580).
-[^7]: Introduit par le ch. I de l’O du 13 sept. 2024, en vigueur depuis le 1er nov. 2024 (RO 2024 514).
-[^8]: Introduit par le ch. I de l’O du 15 oct. 2025, en vigueur depuis le 1er déc. 2025 (RO 2025 631).
+[^3]: Nouvelle teneur selon le ch. I de l’O du 15 avr. 2026, en vigueur depuis le 1er juin 2026 (RO 2026 167).
+[^4]: Nouvelle teneur selon le ch. I de l’O du 15 oct. 2025, en vigueur depuis le 1er déc. 2025 (RO 2025 631).
+[^5]: RS 730.0
+[^6]: Introduit par le ch. I de l’O du 1er fév. 2023, en vigueur depuis le 1er mai 2023 (RO 2023 52).
+[^7]: Introduit par le ch. I de l’O du 29 sept. 2023, en vigueur depuis le 1er déc. 2023 (RO 2023 580).
+[^8]: Introduit par le ch. I de l’O du 13 sept. 2024, en vigueur depuis le 1er nov. 2024 (RO 2024 514).
+[^9]: Introduit par le ch. I de l’O du 15 oct. 2025, en vigueur depuis le 1er déc. 2025 (RO 2025 631).

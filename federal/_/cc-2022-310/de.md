@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2022/310"
 title: "Verordnung vom 18. Mai 2022 über die Sicherstellung der Lieferkapazitäten bei einer schweren Mangellage in der Erdgasversorgung"
 lang: "de"
-version: "2025-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/310/20251201/de/xml/fedlex-data-admin-ch-eli-cc-2022-310-20251201-de-xml.xml"
+version: "2026-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/310/20260601/de/xml/fedlex-data-admin-ch-eli-cc-2022-310-20260601-de-xml.xml"
 format: "akn"
 ---
 
@@ -12,7 +12,7 @@ format: "akn"
 
 Verordnung <br>über die Sicherstellung der Lieferkapazitäten bei einer schweren Mangellage in der Erdgasversorgung
 
-vom 18. Mai 2022 (Stand am 1. Dezember 2025)
+vom 18. Mai 2022 (Stand am 1. Juni 2026)
 
 Der Schweizerische Bundesrat,
 
@@ -36,7 +36,7 @@ Die folgenden regionalen Gasnetzbetreiber sind verpflichtet, durch geeignete Mas
 - d. Gasverbund Mittelland AG;
 - e. Gaznat SA.
 
-<sup>2</sup> Sie müssen sicherstellen, dass ab dem 1. November 2025, ab dem 1. Dezember 2026 und ab dem 1. Dezember 2027 Erdgas im Umfang von mindestens 15 Prozent des durchschnittlichen schweizerischen Jahresverbrauchs in handelsüblicher Qualität in Speicheranlagen gelagert und verfügbar ist.
+<sup>2</sup> Sie müssen in den Jahren 2026 und 2027 sicherstellen, dass zu einem beliebigen Zeitpunkt zwischen 1. Oktober und 1. Dezember Erdgas im Umfang von mindestens 15 Prozent des durchschnittlichen schweizerischen Jahresverbrauchs in handelsüblicher Qualität in Speicheranlagen gelagert und verfügbar ist.[^3]
 
 ###### Art. 3 Massnahmen
 
@@ -46,9 +46,9 @@ Als geeignete Massnahmen im Sinne von Artikel 2 Absatz 1 gelten namentlich:
 - b. der Abschluss von privatrechtlichen Vereinbarungen mit Dritten zur Lagerung von Erdgas im In- und Ausland zugunsten der schweizerischen Erdgaskonsumentinnen und -konsumenten;
 - c. der Kauf von zusätzlichen grenzüberschreitenden Rohrleitungskapazitäten zum Transport von Erdgas in die Schweiz.
 
-###### Art. 4[^3] Anrechenbare Kosten des Transportnetzes
+###### Art. 4[^4] Anrechenbare Kosten des Transportnetzes
 
-<sup>1</sup> Kosten, die aufgrund von Massnahmen nach dieser Verordnung entstehen, gelten nach Artikel 8*a* des Energiegesetzes vom 30. September 2016[^4] als anrechenbare Kosten des Transportnetzes.
+<sup>1</sup> Kosten, die aufgrund von Massnahmen nach dieser Verordnung entstehen, gelten nach Artikel 8*a* des Energiegesetzes vom 30. September 2016[^5] als anrechenbare Kosten des Transportnetzes.
 
 <sup>2</sup> Sie müssen im Netznutzungsentgelt separat ausgewiesen werden.
 
@@ -68,19 +68,20 @@ Die regionalen Gasnetzbetreiber nach Artikel 2 Absatz 1 sind verpflichtet, dem F
 
 <sup>2</sup> Sie gilt bis zum 30. September 2023.
 
-<sup>3</sup> Die Geltungsdauer dieser Verordnung wird bis zum 30. September 2024 verlängert.[^5]
+<sup>3</sup> Die Geltungsdauer dieser Verordnung wird bis zum 30. September 2024 verlängert.[^6]
 
-<sup>4</sup> Die Geltungsdauer dieser Verordnung wird bis zum 30. September 2025 verlängert.[^6]
+<sup>4</sup> Die Geltungsdauer dieser Verordnung wird bis zum 30. September 2025 verlängert.[^7]
 
-<sup>5</sup> Die Geltungsdauer dieser Verordnung wird bis zum 30. September 2026 verlängert.[^7]
+<sup>5</sup> Die Geltungsdauer dieser Verordnung wird bis zum 30. September 2026 verlängert.[^8]
 
-<sup>6</sup> Die Geltungsdauer dieser Verordnung wird bis zum 30. September 2028 verlängert.[^8]
+<sup>6</sup> Die Geltungsdauer dieser Verordnung wird bis zum 30. September 2028 verlängert.[^9]
 
 [^1]: SR 531
 [^2]: Fassung gemäss Ziff. I der V vom 15. Okt. 2025, in Kraft seit 1. Dez. 2025 (AS 2025 631).
-[^3]: Fassung gemäss Ziff. I der V vom 15. Okt. 2025, in Kraft seit 1. Dez. 2025 (AS 2025 631).
-[^4]: SR 730.0
-[^5]: Eingefügt durch Ziff. I der V vom 1. Febr. 2023, in Kraft seit 1. Mai 2023 (AS 2023 52).
-[^6]: Eingefügt durch Ziff. I der V vom 29. Sept. 2023, in Kraft seit 1. Dez. 2023 (AS 2023 580).
-[^7]: Eingefügt durch Ziff. I der V vom 13. Sept. 2024, in Kraft seit 1. Nov. 2024 (AS 2024 514).
-[^8]: Eingefügt durch Ziff. I der V vom 15. Okt. 2025, in Kraft seit 1. Dez. 2025 (AS 2025 631).
+[^3]: Fassung gemäss Ziff. I der V vom 15. April 2026, in Kraft seit 1. Juni 2026 (AS 2026 167).
+[^4]: Fassung gemäss Ziff. I der V vom 15. Okt. 2025, in Kraft seit 1. Dez. 2025 (AS 2025 631).
+[^5]: SR 730.0
+[^6]: Eingefügt durch Ziff. I der V vom 1. Febr. 2023, in Kraft seit 1. Mai 2023 (AS 2023 52).
+[^7]: Eingefügt durch Ziff. I der V vom 29. Sept. 2023, in Kraft seit 1. Dez. 2023 (AS 2023 580).
+[^8]: Eingefügt durch Ziff. I der V vom 13. Sept. 2024, in Kraft seit 1. Nov. 2024 (AS 2024 514).
+[^9]: Eingefügt durch Ziff. I der V vom 15. Okt. 2025, in Kraft seit 1. Dez. 2025 (AS 2025 631).
