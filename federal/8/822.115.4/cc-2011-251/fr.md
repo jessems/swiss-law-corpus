@@ -4,8 +4,8 @@ sr: "822.115.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/251"
 title: "Ordonnance du DEFR du 21 avril 2011 concernant les dérogations à l'interdiction du travail de nuit et du dimanche pendant la formation professionnelle initiale"
 lang: "fr"
-version: "2022-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/251/20220801/fr/xml/fedlex-data-admin-ch-eli-cc-2011-251-20220801-fr-xml-6.xml"
+version: "2026-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/251/20260601/fr/xml/fedlex-data-admin-ch-eli-cc-2011-251-20260601-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordonnance du DEFR <br>concernant les dérogations à l’interdiction du travail de nuit et du dimanche pendant la formation professionnelle initiale
 
-du 21 avril 2011 (État le 1<sup>er</sup> août 2022)
+du 21 avril 2011 (État le 1<sup>er</sup> juin 2026)
 
 Le Département fédéral de l’économie, de la formation et de la recherche (DEFR)[^1],
 
@@ -31,17 +31,16 @@ Les formations professionnelles initiales mentionnées dans les articles suivant
 
 Les dispositions s’appliquent aux formations professionnelles initiales suivantes:
 
-- a. gestionnaire en intendance CFC;
-- b. employée en intendance AFP/employé en intendance AFP;
-- c. employée en hôtellerie AFP/employé en hôtellerie AFP;
-- d. spécialiste en hôtellerie CFC;
-- e. employée en restauration AFP/employé en restauration AFP;
-- f. spécialiste en restauration CFC;
-- g. cuisinière CFC/cuisinier CFC;
-- h. employée de cuisine AFP/employé de cuisine AFP;
-- i.[^3] employée de commerce CFC/employé de commerce CFC (formation initiale de base et formation initiale élargie) dans la branche de formation et d’examen hôtellerie-gastronomie-tourisme;
-- j.[^4] spécialiste en restauration de système CFC;
-- k.[^5] spécialiste en communication hôtelière CFC.
+- a. gestionnaire en hôtellerie-intendance CFC;
+- b. employée en hôtellerie-intendance AFP / employé en hôtellerie-intendance AFP;
+- c. spécialiste en restauration CFC;
+- d. employée en restauration AFP / employé en restauration AFP;
+- e. cuisinière CFC / cuisinier CFC;
+- f. employée de cuisine AFP / employé de cuisine AFP;
+- g. employée de commerce CFC / employé de commerce CFC dans la branche de formation et d’examen hôtellerie-gastronomie-tourisme;
+- h. gestionnaire en restauration de système CFC;
+- i employée en restauration de système AFP / employé en restauration de système AFP;
+- j. spécialiste en communication hôtelière CFC.[^3]
 
 <sup>2</sup>
 
@@ -80,14 +79,14 @@ Les personnes en formation sont autorisées à travailler le dimanche dans les l
 - a. dès 16 ans révolus: au maximum un dimanche par mois;
 - b. dès 17 ans révolus: au maximum deux dimanches par mois.
 
-###### Art. 4 Commerce de détail dans la boulangerie, la pâtisserie et la confiserie
+###### Art. 4 Commerce de détail dans la boulangerie et la confiserie[^4]
 
 <sup>1</sup>
 
 Les dispositions s’appliquent aux formations professionnelles initiales suivantes:
 
-- a. gestionnaire du commerce de détail CFC dans la branche de formation et d’examen boulangerie/pâtisserie/confiserie;
-- b. assistante du commerce de détail AFP/assistant du commerce de détail AFP dans la branche de formation et d’examen boulangerie/pâtisserie/confiserie.
+- a. gestionnaire du commerce de détail CFC dans la branche de formation et d’examen boulangerie-confiserie;
+- b. assistante du commerce de détail AFP / assistant du commerce de détail AFP dans la branche de formation et d’examen boulangerie-confiserie.[^5]
 
 <sup>2</sup>
 
@@ -127,11 +126,12 @@ Les dispositions suivantes s’appliquent à l’occupation le dimanche de perso
 Les dispositions s’appliquent aux formations professionnelles initiales suivantes:
 
 - a.[^9] technologue en denrées alimentaires CFC;
-- b. praticienne en denrées alimentaires AFP/praticien en denrées alimentaires AFP.
+- b. praticienne en denrées alimentaires AFP/praticien en denrées alimentaires AFP;
+- c.[^10] technologue du brassage et des boissons CFC.
 
 <sup>2</sup>
 
-Les dispositions suivantes s’appliquent à l’occupation la nuit de personnes en formation dans le domaine spécifique produits de boulangerie:[^10]
+Les dispositions suivantes s’appliquent à l’occupation la nuit de personnes en formation dans le domaine spécifique produits de boulangerie:[^11]
 
 - a. les personnes en formation âgées d’au moins 16 ans révolus sont autorisées à travailler au maximum cinq nuits par semaine et au maximum 90 nuits par an, dont 25 nuits jusqu’à 1 heure et 25 nuits à partir de 3 heures;
 - b. les personnes en formation âgées d’au moins 17 ans révolus sont autorisées à travailler au maximum cinq nuits par semaine et au maximum 100 nuits par an, dont 25 nuits jusqu’à 1 heure et 25 nuits à partir de 3 heures;
@@ -140,7 +140,7 @@ Les dispositions suivantes s’appliquent à l’occupation la nuit de personnes
 
 <sup>3</sup>
 
-Les dispositions suivantes s’appliquent à l’occupation la nuit de personnes en formation dans les autres domaines spécifiques:[^11]
+Les dispositions suivantes s’appliquent à l’occupation la nuit de personnes en formation dans les autres domaines spécifiques:[^12]
 
 - a. les personnes en formation âgées d’au moins 16 ans révolus sont autorisées à travailler au maximum cinq nuits par semaine et au maximum 50 nuits par an, dont douze nuits jusqu’à 1 heure et douze nuits à partir de 3 heures;
 - b. les personnes en formation âgées d’au moins 17 ans révolus sont autorisées à travailler au maximum cinq nuits par semaine et au maximum 60 nuits par an, dont quinze nuits jusqu’à 1 heure et quinze nuits à partir de 3 heures;
@@ -162,7 +162,7 @@ Les dispositions suivantes s’appliquent à l’occupation la nuit de personnes
 Les dispositions s’appliquent aux formations professionnelles initiales suivantes:
 
 - a. bouchère-charcutière CFC/boucher-charcutier CFC;
-- b. assistante en boucherie et charcuterie AFP/assistant en boucherie et charcuterie AFP.
+- b.[^13] bouchère-charcutière AFP / boucher-charcutier AFP.
 
 <sup>2</sup> Les personnes en formation âgées d’au moins 16 ans révolus sont autorisées à travailler au maximum deux nuits par semaine jusqu’à 23 heures ou à partir de 4 heures.
 
@@ -172,8 +172,8 @@ Les dispositions s’appliquent aux formations professionnelles initiales suivan
 
 Les dispositions s’appliquent aux formations professionnelles initiales suivantes:
 
-- a. professionnelle du cheval CFC/professionnel du cheval CFC (soins aux chevaux, monte classique, chevaux d’allures, sport de course, monte western);
-- b. gardienne de cheval AFP/gardien de cheval AFP;
+- a.[^14] professionnelle du cheval CFC / professionnel du cheval CFC;
+- b.[^15] gardienne de chevaux AFP / gardien de chevaux AFP;
 - c. gardienne d’animaux CFC/gardien d’animaux CFC.
 
 <sup>2</sup> Les personnes en formation âgées d’au moins 16 ans révolus sont autorisées à travailler au maximum un dimanche sur deux et au maximum la moitié des jours fériés de l’année assimilés à un dimanche.
@@ -186,16 +186,16 @@ Les dispositions s’appliquent aux formations professionnelles initiales suivan
 
 - a. assistante en soins et santé communautaire CFC/assistant en soins et santé communautaire CFC;
 - b. assistante socio-éducative CFC/assistant socio-éducatif CFC;
-- c.[^12] …
+- c.[^16] …
 - d. assistante médicale CFC/assistant médical CFC;
 - e. assistante en médecine vétérinaire CFC/assistant en médecine vétérinaire CFC;
-- f.[^13] aide en soins et accompagnement AFP.
+- f.[^17] aide en soins et accompagnement AFP.
 
 <sup>2</sup> Les personnes en formation âgées d’au moins 17 ans révolus sont autorisées à travailler au maximum deux nuits par semaine et au maximum dix nuits par an.
 
 <sup>3</sup> Les personnes en formation âgées d’au moins 17 ans révolus sont autorisées à travailler au maximum un dimanche ou jour férié assimilé à un dimanche par mois, mais au maximum deux jours fériés autres que des dimanches par an.
 
-###### Art. 11[^14] Construction de voies ferrées
+###### Art. 11[^18] Construction de voies ferrées
 
 <sup>1</sup>
 
@@ -212,7 +212,7 @@ Les dispositions suivantes s’appliquent à l’occupation la nuit de personnes
 - b. les personnes en formation âgées d’au moins 17 ans révolus sont autorisées à travailler au maximum six nuits par semaine, au maximum quinze nuits en l’espace de deux mois et au maximum 60 nuits par an;
 - c. une semaine comportant du travail de nuit doit être suivie d’au moins une semaine sans travail de nuit.
 
-###### Art. 11a[^15] Électricité de réseau
+###### Art. 11a[^19] Électricité de réseau
 
 <sup>1</sup>
 
@@ -230,7 +230,7 @@ Les dispositions suivantes s’appliquent aux personnes en formation dans la for
 - b. les personnes en formation âgées d’au moins 17 ans révolus sont autorisées à travailler au maximum quatre nuits par semaine, au maximum quinze nuits en l’espace de deux mois et au maximum 52 nuits par an;
 - c. une semaine comportant du travail de nuit doit être suivie d’au moins une semaine sans travail de nuit.
 
-###### Art. 11b[^16] Transports publics
+###### Art. 11b[^20] Transports publics
 
 <sup>1</sup>
 
@@ -254,7 +254,7 @@ Les dispositions suivantes s’appliquent à l’occupation le dimanche ou les j
 - a. les personnes en formation dès l’âge de 16 ans révolus sont autorisées à travailler au maximum quatre dimanches ou jours fériés par an;
 - b. les personnes en formation dès l’âge de 17 ans révolus sont autorisées à travailler au maximum deux dimanches ou jours fériés par mois et au maximum douze dimanches ou jours fériés par an, mais au maximum deux jours fériés ne tombant pas sur un dimanche par an.
 
-###### Art. 11c[^17] Logistique
+###### Art. 11c[^21] Logistique
 
 <sup>1</sup>
 
@@ -284,9 +284,9 @@ Les dispositions suivantes s’appliquent à l’occupation de personnes en form
 
 ###### Art. 13 Abrogation du droit en vigueur
 
-L’ordonnance du DEFR du 29 mai 2008 concernant les dérogations à l’interdiction du travail de nuit et du dimanche pendant la formation professionnelle initiale[^18] est abrogée.
+L’ordonnance du DEFR du 29 mai 2008 concernant les dérogations à l’interdiction du travail de nuit et du dimanche pendant la formation professionnelle initiale[^22] est abrogée.
 
-###### Art. 13a[^19] Disposition transitoire relative à la modification du 2 mai 2022
+###### Art. 13a[^23] Disposition transitoire relative à la modification du 2 mai 2022
 
 Les personnes en formation qui ont commencé leur apprentissage avant le 1<sup>er</sup> août 2022 sont soumises à l’ancien droit en ce qui concerne le travail de nuit et du dimanche.
 
@@ -296,20 +296,24 @@ La présente ordonnance entre en vigueur le 15 mai 2011.
 
 [^1]: La désignation de l’unité administrative a été adaptée au 1er janv. 2013 en application de l’art. 16, al. 3, de l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937). Il a été tenu compte de cette mod. dans tout le texte.
 [^2]: RS 822.115
-[^3]: Nouvelle teneur selon le ch. I de l’O du DEFR du 26 mars 2013, en vigueur depuis le 1er mai 2013 (RO 2013 1057).
-[^4]: Introduite par le ch. I de l’O du DEFR du 26 mars 2013, en vigueur depuis le 1er mai 2013 (RO 2013 1057).
-[^5]: Introduite par le ch. I de l’O du DEFR du 19 juil. 2017, en vigueur depuis le 15 août 2017 (RO 2017 3821).
+[^3]: Nouvelle teneur selon le ch. I de l’O du DEFR du 15 avr. 2026, en vigueur depuis le 1er juin 2026 (RO 2026 203).
+[^4]: Nouvelle teneur selon le ch. I de l’O du DEFR du 15 avr. 2026, en vigueur depuis le 1er juin 2026 (RO 2026 203).
+[^5]: Nouvelle teneur selon le ch. I de l’O du DEFR du 15 avr. 2026, en vigueur depuis le 1er juin 2026 (RO 2026 203).
 [^6]: Nouvelle teneur selon le ch. I de l’O du DEFR du 25 juin 2019, en vigueur depuis le 1er août 2019 (RO 2019 2089).
 [^7]: Nouvelle teneur selon le ch. I de l’O du DEFR du 25 juin 2019, en vigueur depuis le 1er août 2019 (RO 2019 2089).
 [^8]: Introduit par le ch. I de l’O du DEFR du 25 juin 2019, en vigueur depuis le 1er août 2019 (RO 2019 2089).
 [^9]: Nouvelle teneur selon le ch. I de l’O du DEFR du 26 mars 2013, en vigueur depuis le 1er mai 2013 (RO 2013 1057).
-[^10]: Nouvelle teneur selon le ch. I de l’O du DEFR du 26 mars 2013, en vigueur depuis le 1er mai 2013 (RO 2013 1057).
+[^10]: Introduite par le ch. I de l’O du DEFR du 15 avr. 2026, en vigueur depuis le 1er juin 2026 (RO 2026 203).
 [^11]: Nouvelle teneur selon le ch. I de l’O du DEFR du 26 mars 2013, en vigueur depuis le 1er mai 2013 (RO 2013 1057).
-[^12]: Abrogée par le ch. I de l’O du DEFR du 26 mars 2013, avec effet au 1er mai 2013 (RO 2013 1057).
-[^13]: Introduit par le ch. I de l’O du DEFR du 3 fév. 2012, en vigueur depuis le 1er avr. 2012 (RO 2012 927)
-[^14]: Nouvelle teneur selon le ch. I de l’O du DEFR du 20 mars 2015, en vigueur depuis le 1er mai 2015 (RO 2015 1087).
-[^15]: Introduit par le ch. I de l’O du DEFR du 29 oct. 2013, en vigueur depuis le 1er déc. 2013 (RO 2013 3859).
-[^16]: Introduit par le ch. I de l’O du DEFR du 20 mars 2015 (RO 2015 1087). Nouvelle teneur selon le ch. I de l’O du DEFR du 2 mai 2022, en vigueur depuis le 1er août 2022 (RO 2022 308).
-[^17]: Introduit par le ch. I de l’O du DEFR du 2 mai 2016, en vigueur depuis le 1er juil. 2016 (RO 2016 1411).
-[^18]: [RO 2008 2473, 2009 1613, 2010 533 1507]
-[^19]: Introduit par le ch. I de l’O du DEFR du 2 mai 2022, en vigueur depuis le 1er août 2022 (RO 2022 308).
+[^12]: Nouvelle teneur selon le ch. I de l’O du DEFR du 26 mars 2013, en vigueur depuis le 1er mai 2013 (RO 2013 1057).
+[^13]: Nouvelle teneur selon le ch. I de l’O du DEFR du 15 avr. 2026, en vigueur depuis le 1er juin 2026 (RO 2026 203).
+[^14]: Nouvelle teneur selon le ch. I de l’O du DEFR du 15 avr. 2026, en vigueur depuis le 1er juin 2026 (RO 2026 203).
+[^15]: Nouvelle teneur selon le ch. I de l’O du DEFR du 15 avr. 2026, en vigueur depuis le 1er juin 2026 (RO 2026 203).
+[^16]: Abrogée par le ch. I de l’O du DEFR du 26 mars 2013, avec effet au 1er mai 2013 (RO 2013 1057).
+[^17]: Introduit par le ch. I de l’O du DEFR du 3 fév. 2012, en vigueur depuis le 1er avr. 2012 (RO 2012 927)
+[^18]: Nouvelle teneur selon le ch. I de l’O du DEFR du 20 mars 2015, en vigueur depuis le 1er mai 2015 (RO 2015 1087).
+[^19]: Introduit par le ch. I de l’O du DEFR du 29 oct. 2013, en vigueur depuis le 1er déc. 2013 (RO 2013 3859).
+[^20]: Introduit par le ch. I de l’O du DEFR du 20 mars 2015 (RO 2015 1087). Nouvelle teneur selon le ch. I de l’O du DEFR du 2 mai 2022, en vigueur depuis le 1er août 2022 (RO 2022 308).
+[^21]: Introduit par le ch. I de l’O du DEFR du 2 mai 2016, en vigueur depuis le 1er juil. 2016 (RO 2016 1411).
+[^22]: [RO 2008 2473, 2009 1613, 2010 533 1507]
+[^23]: Introduit par le ch. I de l’O du DEFR du 2 mai 2022, en vigueur depuis le 1er août 2022 (RO 2022 308).
