@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2020/888"
 title: "Ordinanza sulla protezione civile (OPCi)"
 short: "OPCi"
 lang: "it"
-version: "2026-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/888/20260101/it/xml/fedlex-data-admin-ch-eli-cc-2020-888-20260101-it-xml.xml"
+version: "2026-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/888/20260601/it/xml/fedlex-data-admin-ch-eli-cc-2020-888-20260601-it-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza <br>sulla protezione civile
 
 (OPCi)
 
-dell’11 novembre 2020 (Stato 1° gennaio 2026)
+dell’11 novembre 2020 (Stato 1° giugno 2026)
 
 Il Consiglio federale svizzero,
 
@@ -122,7 +122,7 @@ Una domanda di nuovo apprezzamento medico dell’idoneità al servizio di protez
 
 <sup>2</sup> Le persone di cui al capoverso 1 lettere a–d presentano la loro domanda motivata all’organo cantonale responsabile della protezione civile all’attenzione del Servizio medico militare.
 
-<sup>3</sup> La domanda deve essere corredata del libretto di servizio e di un eventuale certificato medico in busta chiusa.
+<sup>3</sup> La domanda deve essere corredata di un eventuale certificato medico.[^3]
 
 <sup>4</sup> Fino alla decisione in merito alla sua idoneità al servizio di protezione civile, la persona da sottoporre ad apprezzamento medico non può essere chiamata a prestare servizio di protezione civile.
 
@@ -173,7 +173,7 @@ L’organo responsabile della convocazione o della chiamata in servizio si assum
 
 <sup>2</sup> Essi sono tenuti a presentare i certificati medici necessari e se ne assumono i costi.
 
-<sup>3</sup> Le visite di un medico di fiducia o di un medico specialista al di fuori di un servizio di protezione civile non danno alcun diritto al soldo, all’indennità per perdita di guadagno, al rimborso delle spese o a prestazioni secondo la legge federale del 19 giugno 1992[^3] sull’assicurazione militare.
+<sup>3</sup> Le visite di un medico di fiducia o di un medico specialista al di fuori di un servizio di protezione civile non danno alcun diritto al soldo, all’indennità per perdita di guadagno, al rimborso delle spese o a prestazioni secondo la legge federale del 19 giugno 1992[^4] sull’assicurazione militare.
 
 ## Sezione 4: Disposizioni comuni
 
@@ -183,7 +183,7 @@ Le persone che collaborano o che sono presenti alla visita medica o all’apprez
 
 ###### Art. 16 Trattamento dei dati
 
-<sup>1</sup> I dati secondo l’articolo 26 capoversi 2 e 3 della legge federale del 3 ottobre 2008[^4] sui sistemi d’informazione militari e su altri sistemi d’informazione nel DDPS (LSIM) registrati sulla base dell’apprezzamento medico dell’idoneità al servizio di protezione civile sono trattati nel sistema d’informazione medica dell’esercito.[^5]
+<sup>1</sup> I dati secondo l’articolo 26 capoversi 2 e 3 della legge federale del 3 ottobre 2008[^5] sui sistemi d’informazione militari e su altri sistemi d’informazione nel DDPS (LSIM) registrati sulla base dell’apprezzamento medico dell’idoneità al servizio di protezione civile sono trattati nel sistema d’informazione medica dell’esercito.[^6]
 
 <sup>2</sup> I dati sanitari concernenti l’idoneità a prestare servizio di protezione civile sono conservati dai medici di fiducia.
 
@@ -282,11 +282,7 @@ L’organo cantonale responsabile della protezione civile prende una decisione i
 - b. all’organizzazione partner interessata;
 - c. all’organo responsabile della protezione civile del luogo di domicilio del milite in questione.
 
-###### Art. 23 Libretto di servizio
-
-<sup>1</sup> La persona prosciolta anzitempo deve conservare con cura il libretto di servizio.
-
-<sup>2</sup> Se viene reincorporata nella protezione civile, deve trasmettere il libretto di servizio all’organo responsabile della protezione civile del suo luogo di domicilio.
+###### Art. 23[^7]
 
 ###### Art. 24 Riammissione
 
@@ -336,7 +332,7 @@ Danno diritto al soldo:
 
 ###### Art. 27 Calcolo del soldo
 
-<sup>1</sup> L’ammontare del soldo si basa sul grado secondo l’articolo 31 capoverso 1 dell’ordinanza del 21 febbraio 2018[^6] concernente l’amministrazione dell’esercito.[^7]
+<sup>1</sup> L’ammontare del soldo si basa sul grado secondo l’articolo 31 capoverso 1 dell’ordinanza del 21 febbraio 2018[^8] concernente l’amministrazione dell’esercito.[^9]
 
 <sup>2</sup> Prestazioni di servizio corrispondenti a una funzione superiore a quella del proprio grado non danno diritto a un soldo più elevato.
 
@@ -410,12 +406,12 @@ La tenuta dei controlli da parte della protezione civile nel Sistema di gestione
 - d. l’allestimento di preavvisi di servizio e convocazioni;
 - e. l’amministrazione della corrispondenza;
 - f. la registrazione dei giorni di servizio prestati;
-- g.[^8] l’amministrazione dei volontari e di altre persone secondo l’articolo 4 capoverso 4 dell’ordinanza del 16 dicembre 2009[^9] sui sistemi d’informazione militari e su altri sistemi d’informazione nel DDPS (OSIM);
+- g.[^10] l’amministrazione dei volontari e di altre persone secondo l’articolo 4 capoverso 4 dell’ordinanza del 16 dicembre 2009[^11] sui sistemi d’informazione militari e su altri sistemi d’informazione nel DDPS (OSIM);
 - h. l’archiviazione dei documenti allestiti o ricevuti in relazione alle persone soggette all’obbligo di prestare servizio, dichiarate abili al servizio o che prestano servizio oppure a una prestazione di servizio.
 
 <sup>2</sup> La tenuta dei controlli è di competenza degli organi cantonali responsabili della protezione civile.
 
-<sup>3</sup> Titolare dei dati contenuti nel PISA è il comando Istruzione (art. 2*a* e allegato 1 OSIM). L’UFPP è titolare dei dati contenuti nel PISA per il settore protezione civile.[^10]
+<sup>3</sup> Titolare dei dati contenuti nel PISA è il comando Istruzione (art. 2*a* e allegato 1 OSIM). L’UFPP è titolare dei dati contenuti nel PISA per il settore protezione civile.[^12]
 
 ###### Art. 38 Correttezza dei dati nel PISA
 
@@ -443,9 +439,9 @@ Possono essere convocati a un servizio d’istruzione successivo all’istruzion
 
 In caso di chiamata in servizio o di convocazione i militi sono tenuti ad entrare in servizio secondo le disposizioni dell’organo responsabile della chiamata in servizio o della convocazione.
 
-###### Art. 43 Annuncio di malattia o infortunio prima dell’entrata in servizio
+###### Art. 43[^13] Annuncio di malattia o infortunio prima dell’entrata in servizio
 
-Chi, per motivi di salute, non può entrare in servizio, deve informare senza indugio l’organo responsabile della convocazione o della chiamata in servizio e inviare allo stesso un certificato medico in busta chiusa e il libretto di servizio.
+Chi, per motivi di salute, non può entrare in servizio, deve informare senza indugio l’organo responsabile della convocazione o della chiamata in servizio e inviare allo stesso un certificato medico.
 
 ###### Art. 44 Congedo
 
@@ -469,7 +465,7 @@ Chi, per motivi di salute, non può entrare in servizio, deve informare senza in
 
 <sup>3</sup>
 
-Per «personale degli organi cantonali e comunali responsabili della protezione civile» secondo l’articolo 1*a* capoverso 3 della legge federale del 25 settembre 1952[^11] sulle indennità di perdita di guadagno s’intendono le seguenti persone impiegate a tempo pieno o parziale presso un organo statale:
+Per «personale degli organi cantonali e comunali responsabili della protezione civile» secondo l’articolo 1*a* capoverso 3 della legge federale del 25 settembre 1952[^14] sulle indennità di perdita di guadagno s’intendono le seguenti persone impiegate a tempo pieno o parziale presso un organo statale:
 
 - a. comandanti della protezione civile e loro sostituti;
 - b. istruttori della protezione civile.
@@ -525,7 +521,7 @@ Il Cantone in cui si svolge l’intervento di pubblica utilità deve dimostrare 
 
 ###### Art. 52 Versamento di una parte dell’introito al fondo di compensazione dell’ordinamento delle indennità di perdita di guadagno
 
-<sup>1</sup> Se l’evento gli permette di conseguire un cospicuo introito, il richiedente è tenuto a versare una parte adeguata dello stesso al fondo di compensazione dell’ordinamento delle indennità di perdita di guadagno. Su relativa richiesta presenta il conteggio finale dell’evento all’UFPP.[^12]
+<sup>1</sup> Se l’evento gli permette di conseguire un cospicuo introito, il richiedente è tenuto a versare una parte adeguata dello stesso al fondo di compensazione dell’ordinamento delle indennità di perdita di guadagno. Su relativa richiesta presenta il conteggio finale dell’evento all’UFPP.[^15]
 
 <sup>2</sup> L’importo da versare corrisponde al massimo alla somma delle indennità di perdita di guadagno versate ai militi della protezione civile impiegati conformemente all’ordinamento delle indennità di perdita di guadagno.
 
@@ -675,33 +671,33 @@ Il numero di posti protetti da realizzare in caso di nuove costruzioni è defini
 - a. per abitazioni a partire da 38 locali: due posti protetti ogni tre locali;
 - b. per ospedali, case per anziani e di cura: un posto protetto per letto di paziente.
 
-<sup>1bis</sup> Sono considerate nuove costruzioni anche gli ampliamenti, le sopraelevazioni, le ristrutturazioni e i cambiamenti di destinazione che creano superficie abitativa supplementare o posti letto per pazienti supplementari.[^13]
+<sup>1bis</sup> Sono considerate nuove costruzioni anche gli ampliamenti, le sopraelevazioni, le ristrutturazioni e i cambiamenti di destinazione che creano superficie abitativa supplementare o posti letto per pazienti supplementari.[^16]
 
 <sup>2</sup> I mezzi locali non sono presi in considerazione nel calcolo.
 
 <sup>3</sup> Nella determinazione del numero di posti protetti non si tiene conto delle frazioni risultanti dal calcolo dei posti protetti.
 
-<sup>4</sup> I posti protetti eccedenti in rifugi sono tenuti in considerazione nel calcolo a condizione che:
+<sup>4</sup>
 
-a. i locali si trovino in un edificio esistente situato sullo stesso terreno della nuova costruzione;
+I posti protetti eccedenti in rifugi sono tenuti in considerazione nel calcolo a condizione che:
 
-b. l’edificio esistente appartenga allo stesso proprietario della nuova costruzione; e
-
-c. i locali esistenti soddisfino le esigenze minime secondo l’articolo 104.
+- a. i locali si trovino in un edificio esistente situato sullo stesso terreno della nuova costruzione;
+- b. l’edificio esistente appartenga allo stesso proprietario della nuova costruzione; e
+- c. i locali esistenti soddisfino le esigenze minime secondo l’articolo 104.
 
 <sup>5</sup> Se il proprietario ha versato dei contributi sostitutivi per edifici esistenti ubicati sullo stesso terreno, nel calcolo si tiene conto anche di questi.
 
 <sup>6</sup> Se le spese supplementari riconosciute derivanti dal rifugio superano del 5 per cento il costo totale della costruzione, il numero di posti protetti va proporzionalmente ridotto. Se, di conseguenza, il loro numero scende al di sotto di 25, il proprietario dell’immobile deve versare contributi sostitutivi secondo l’articolo 61 capoverso 1 LPPC.
 
-<sup>7</sup> Nei Comuni e nelle zone di valutazione (art. 74 cpv. 1) in cui la copertura di posti protetti è insufficiente, i Cantoni possono disporre la realizzazione di rifugi anche negli edifici abitativi con meno di 38 locali.[^14]
+<sup>7</sup> Nei Comuni e nelle zone di valutazione (art. 74 cpv. 1) in cui la copertura di posti protetti è insufficiente, i Cantoni possono disporre la realizzazione di rifugi anche negli edifici abitativi con meno di 38 locali.[^17]
 
 ###### Art. 71 Eccezioni
 
 <sup>1</sup> I Cantoni possono stabilire che, in casi particolari, al posto di realizzare un rifugio debbano essere versati contributi sostitutivi; ciò vale in particolare per edifici ubicati in zone particolarmente minacciate.
 
-<sup>1bis</sup> Se nel caso di un ampliamento, una sopraelevazione, una ristrutturazione o un cambiamento di destinazione la costruzione di un rifugio risultasse sproporzionata o impossibile, l’obbligo di costruire un rifugio può essere adempiuto con il versamento di un contributo sostitutivo.[^15]
+<sup>1bis</sup> Se nel caso di un ampliamento, una sopraelevazione, una ristrutturazione o un cambiamento di destinazione la costruzione di un rifugio risultasse sproporzionata o impossibile, l’obbligo di costruire un rifugio può essere adempiuto con il versamento di un contributo sostitutivo.[^18]
 
-<sup>2</sup> I Cantoni possono stabilire che in edifici isolati, abitati solo saltuariamente, non siano realizzati rifugi e che non vengano versati i corrispondenti contributi sostitutivi.[^16]
+<sup>2</sup> I Cantoni possono stabilire che in edifici isolati, abitati solo saltuariamente, non siano realizzati rifugi e che non vengano versati i corrispondenti contributi sostitutivi.[^19]
 
 <sup>3</sup> L’UFPP può stabilire condizioni quadro per le eccezioni dall’obbligo di costruire rifugi.
 
@@ -719,9 +715,9 @@ c. i locali esistenti soddisfino le esigenze minime secondo l’articolo 104.
 
 <sup>2</sup> I rifugi realizzati prima del 1° gennaio 1987 e conformi alle esigenze minime devono essere equipaggiati solo su ordine del Consiglio federale.
 
-<sup>2bis</sup> I rifugi pubblici che non ne sono ancora dotati devono essere equipaggiati con latrine a secco e letti.[^17]
+<sup>2bis</sup> I rifugi pubblici che non ne sono ancora dotati devono essere equipaggiati con latrine a secco e letti.[^20]
 
-<sup>3</sup> I rifugi e i posti protetti privati realizzati prima del 1° gennaio 1987 e conformi alle esigenze minime ma non equipaggiati a sufficienza devono essere equipaggiati se sono presi in considerazione nel calcolo dei posti protetti secondo l’articolo 70 capoversi 4 e 5 in caso di una nuova costruzione sullo stesso terreno.[^18]
+<sup>3</sup> I rifugi e i posti protetti privati realizzati prima del 1° gennaio 1987 e conformi alle esigenze minime ma non equipaggiati a sufficienza devono essere equipaggiati se sono presi in considerazione nel calcolo dei posti protetti secondo l’articolo 70 capoversi 4 e 5 in caso di una nuova costruzione sullo stesso terreno.[^21]
 
 <sup>4</sup> L’UFPP emana direttive per l’equipaggiamento dei rifugi da parte dei proprietari di ospedali e case per anziani e di cura.
 
@@ -758,7 +754,7 @@ L’UFPP stabilisce le condizioni quadro e la procedura per la gestione della co
 
 <sup>1</sup> I contributi sostitutivi secondo l’articolo 61 LPPC devono essere versati entro tre mesi dall’inizio dei lavori costruzione.
 
-<sup>2</sup> Essi ammontano a 1400 franchi per ogni posto protetto non realizzato.[^19]
+<sup>2</sup> Essi ammontano a 1400 franchi per ogni posto protetto non realizzato.[^22]
 
 <sup>3</sup> Se un edificio abitativo, un istituto socio-sanitario o un ospedale viene alienato, l’eventuale debito da pagare sul contributo sostitutivo è trasferito al nuovo proprietario.
 
@@ -768,7 +764,7 @@ L’UFPP stabilisce le condizioni quadro e la procedura per la gestione della co
 
 <sup>2</sup>
 
-I contributi sostitutivi possono essere utilizzati per il cambiamento di destinazione per scopi legati alla protezione civile. Sono considerati cambiamenti di destinazione per scopi legati alla protezione civile:[^20]
+I contributi sostitutivi possono essere utilizzati per il cambiamento di destinazione per scopi legati alla protezione civile. Sono considerati cambiamenti di destinazione per scopi legati alla protezione civile:[^23]
 
 - a. l’utilizzo di impianti di protezione soppressi come rifugi pubblici, rifugi di istituti socio-sanitari o rifugi per beni culturali;
 - b. l’utilizzo di impianti di protezione soppressi a favore delle organizzazioni partner della protezione della popolazione mantenendo la funzione protettiva.
@@ -823,7 +819,7 @@ L’UFPP disciplina le condizioni quadro, in particolare:
 
 <sup>4</sup>
 
-Su richiesta, i Cantoni trasmettono all’UFPP un compendio comprendente, per zona di valutazione e tipo di rifugio, almeno le seguenti indicazioni:[^21]
+Su richiesta, i Cantoni trasmettono all’UFPP un compendio comprendente, per zona di valutazione e tipo di rifugio, almeno le seguenti indicazioni:[^24]
 
 - a. il numero di rifugi e di posti protetti controllati;
 - b. il numero di rifugi e di posti protetti operativi.
@@ -875,7 +871,7 @@ L’UFPP approva il progetto se le seguenti condizioni sono soddisfatte:
 
 <sup>3</sup> Nel caso di eventi più rari con un periodo di ritorno fino a 1000 anni, i danni devono essere limitati al minimo grazie a misure architettoniche e organizzative.
 
-<sup>4</sup> Nell’eventualità di possibili danni causati da eventi dannosi, in particolare anche da pericoli naturali, i rifugi per beni culturali devono essere conformi allo stato attuale della tecnica e realizzati almeno nella classe di costruzione II secondo la norma SIA 261[^22].
+<sup>4</sup> Nell’eventualità di possibili danni causati da eventi dannosi, in particolare anche da pericoli naturali, i rifugi per beni culturali devono essere conformi allo stato attuale della tecnica e realizzati almeno nella classe di costruzione II secondo la norma SIA 261[^25].
 
 <sup>5</sup> L’involucro protettivo deve essere concepito per una durata d’utilizzo di almeno 100 anni.
 
@@ -925,7 +921,7 @@ Su richiesta, i Cantoni trasmettono all’UFPP un compendio di tutti i rifugi pe
 - a. l’ultimo controllo eseguito;
 - b. la prontezza d’esercizio;
 - c. la sede, il nome e il gestore;
-- d. il proprietario.[^23]
+- d. il proprietario.[^26]
 
 ###### Art. 89 Soppressione
 
@@ -1058,7 +1054,7 @@ L’UFPP controlla gli impianti di protezione di nuova costruzione o rimodernati
 
 <sup>5</sup> Disciplina i dettagli, in particolare le responsabilità, la procedura, il personale e gli strumenti di controllo.
 
-###### Art. 102 Soppressione, cambiamento di destinazione e dismissione di singoli impianti di protezione[^24]
+###### Art. 102 Soppressione, cambiamento di destinazione e dismissione di singoli impianti di protezione[^27]
 
 <sup>1</sup> I Cantoni presentano all’UFPP le loro domande di soppressione o dismissione di impianti di protezione.
 
@@ -1076,7 +1072,7 @@ Nell’ambito della soppressione di un impianto di protezione occorre verificare
 
 <sup>5</sup> Esso può disciplinare le condizioni quadro e emanare le direttive.
 
-###### Art. 102a[^25] Soppressione, cambiamento di destinazione e dismissione di impianti di protezione nell’ambito dell’approvazione della pianificazione del fabbisogno
+###### Art. 102a[^28] Soppressione, cambiamento di destinazione e dismissione di impianti di protezione nell’ambito dell’approvazione della pianificazione del fabbisogno
 
 <sup>1</sup> La domanda di approvazione della pianificazione del fabbisogno vale al contempo come domanda per la soppressione degli impianti di protezione che non sono più previsti nella pianificazione del fabbisogno.
 
@@ -1129,7 +1125,7 @@ Le costruzioni di protezione devono garantire una protezione di base dagli effet
 
 L’UFPP può disciplinare i dettagli tecnici relativi alla manutenzione e alla prontezza d’esercizio delle costruzioni di protezione.
 
-###### Art. 105a[^26] Salvaguardia del valore
+###### Art. 105a[^29] Salvaguardia del valore
 
 <sup>1</sup> Nelle costruzioni di protezione che hanno 40 anni o più devono essere sostituiti tutti i componenti e l’equipaggiamento, ad eccezione delle chiusure. Si può valutare se rinunciare alla sostituzione di singoli componenti ed equipaggiamenti che sono già stati sostituiti in precedenza.
 
@@ -1198,7 +1194,7 @@ L’abrogazione e la modifica di altri atti normativi sono disciplinate nell’a
 
 <sup>3</sup> Le basi per l’istruzione devono essere adeguate entro il 31 dicembre 2022.
 
-<sup>4</sup> Ai Cantoni in cui non esiste una pianificazione del fabbisogno approvata per i posti di comando e gli impianti di apprestamento conformemente all’articolo 69 capoverso 2 LPPC in combinato disposto con gli articoli 91, 92 e 94 della presente ordinanza e con l’articolo 99 capoverso 4 primo periodo LPPC, il contributo forfettario annuo (allegato 4) è versato secondo il diritto anteriore fino al 31 dicembre 2026.[^27]
+<sup>4</sup> Ai Cantoni in cui non esiste una pianificazione del fabbisogno approvata per i posti di comando e gli impianti di apprestamento conformemente all’articolo 69 capoverso 2 LPPC in combinato disposto con gli articoli 91, 92 e 94 della presente ordinanza e con l’articolo 99 capoverso 4 primo periodo LPPC, il contributo forfettario annuo (allegato 4) è versato secondo il diritto anteriore fino al 31 dicembre 2026.[^30]
 
 ###### Art. 113 Entrata in vigore
 
@@ -1401,46 +1397,49 @@ I
 
 Sono abrogate:
 
-- 1. l’ordinanza del 5 dicembre 2003[^28] sulla protezione civile;
-- 2. l’ordinanza del DDPS del 9 dicembre 2003[^29] sulle funzioni, i gradi e il soldo nella protezione civile;
-- 3. l’ordinanza del 6 giugno 2008[^30] sugli interventi di pubblica utilità della protezione civile;
-- 4. l’ordinanza del 5 dicembre 2003[^31] concernente l’apprezzamento medico dell’idoneità al servizio di protezione civile e all’idoneità a prestare servizio di protezione civile.
+- 1. l’ordinanza del 5 dicembre 2003[^31] sulla protezione civile;
+- 2. l’ordinanza del DDPS del 9 dicembre 2003[^32] sulle funzioni, i gradi e il soldo nella protezione civile;
+- 3. l’ordinanza del 6 giugno 2008[^33] sugli interventi di pubblica utilità della protezione civile;
+- 4. l’ordinanza del 5 dicembre 2003[^34] concernente l’apprezzamento medico dell’idoneità al servizio di protezione civile e all’idoneità a prestare servizio di protezione civile.
 
 II
 
 Gli atti normativi qui appresso sono modificati come segue:
 
-...[^32]
+…[^35]
 
 [^1]: RS 520.1
 [^2]: RS 511.12
-[^3]: RS 833.1
-[^4]: RS 510.91
-[^5]: Nuovo testo giusta l’all. n. 8 dell’O del 3 mar. 2023, in vigore dal 1° apr. 2023 (RU 2023 133).
-[^6]: RS 510.301
-[^7]: Nuovo testo giusta la cifra I dell’O del 1° nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 647).
-[^8]: Nuovo testo giusta l’all. n. 8 dell’O del 3 mar. 2023, in vigore dal 1° apr. 2023 ( RU 2023 133 )
-[^9]: RS 510.911
-[^10]: Nuovo testo giusta l’all. 2 cifra II n. 66 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
-[^11]: RS 834.1
-[^12]: La correzione del 22 gen. 2021 concerne soltanto il testo francese (RU 2021 27).
-[^13]: Introdotto dalla cifra I dell’O del 22 ott. 2025, in vigore dal 1° gen. 2026 (RU 2025 657).
-[^14]: Nuovo testo giusta la cifra I dell’O del 22 ott. 2025, in vigore dal 1° gen. 2026 (RU 2025 657).
-[^15]: Introdotto dalla cifra I dell’O del 22 ott. 2025, in vigore dal 1° gen. 2026 (RU 2025 657).
-[^16]: Nuovo testo giusta la cifra I dell’O del 22 ott. 2025, in vigore dal 1° gen. 2026 (RU 2025 657).
-[^17]: Introdotto dalla cifra I dell’O del 22 ott. 2025, in vigore dal 1° gen. 2026 (RU 2025 657).
-[^18]: Nuovo testo giusta la cifra I dell’O del 22 ott. 2025, in vigore dal 1° gen. 2026 (RU 2025 657).
+[^3]: Nuovo testo giusta l’all. n. 7 dell’O del 1° apr. 2026, in vigore dal 1° giu. 2026 (RU 2026 174).
+[^4]: RS 833.1
+[^5]: RS 510.91
+[^6]: Nuovo testo giusta l’all. n. 8 dell’O del 3 mar. 2023, in vigore dal 1° apr. 2023 (RU 2023 133).
+[^7]: Abrogato dall’all. n. 7 dell’O del 1° apr. 2026, con effetto dal 1° giu. 2026 (RU 2026 174).
+[^8]: RS 510.301
+[^9]: Nuovo testo giusta la cifra I dell’O del 1° nov. 2023, in vigore dal 1° gen. 2024 (RU 2023 647).
+[^10]: Nuovo testo giusta l’all. n. 8 dell’O del 3 mar. 2023, in vigore dal 1° apr. 2023 ( RU 2023 133 )
+[^11]: RS 510.911
+[^12]: Nuovo testo giusta l’all. 2 cifra II n. 66 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
+[^13]: Nuovo testo giusta l’all. n. 7 dell’O del 1° apr. 2026, in vigore dal 1° giu. 2026 (RU 2026 174).
+[^14]: RS 834.1
+[^15]: La correzione del 22 gen. 2021 concerne soltanto il testo francese (RU 2021 27).
+[^16]: Introdotto dalla cifra I dell’O del 22 ott. 2025, in vigore dal 1° gen. 2026 (RU 2025 657).
+[^17]: Nuovo testo giusta la cifra I dell’O del 22 ott. 2025, in vigore dal 1° gen. 2026 (RU 2025 657).
+[^18]: Introdotto dalla cifra I dell’O del 22 ott. 2025, in vigore dal 1° gen. 2026 (RU 2025 657).
 [^19]: Nuovo testo giusta la cifra I dell’O del 22 ott. 2025, in vigore dal 1° gen. 2026 (RU 2025 657).
-[^20]: Nuovo testo giusta la cifra I dell’O del 22 ott. 2025, in vigore dal 1° gen. 2026 (RU 2025 657).
+[^20]: Introdotto dalla cifra I dell’O del 22 ott. 2025, in vigore dal 1° gen. 2026 (RU 2025 657).
 [^21]: Nuovo testo giusta la cifra I dell’O del 22 ott. 2025, in vigore dal 1° gen. 2026 (RU 2025 657).
-[^22]: La Norma SIA 261 è disponibile a pagamento nel sito Internet della Società svizzera degli ingegneri e degli architetti (www.sia.ch> sia-shop > Normenwerk > Architekt > 261).
-[^23]: Introdotto dalla cifra I dell’O del 22 ott. 2025, in vigore dal 1° gen. 2026 (RU 2025 657).
+[^22]: Nuovo testo giusta la cifra I dell’O del 22 ott. 2025, in vigore dal 1° gen. 2026 (RU 2025 657).
+[^23]: Nuovo testo giusta la cifra I dell’O del 22 ott. 2025, in vigore dal 1° gen. 2026 (RU 2025 657).
 [^24]: Nuovo testo giusta la cifra I dell’O del 22 ott. 2025, in vigore dal 1° gen. 2026 (RU 2025 657).
-[^25]: Introdotto dalla cifra I dell’O del 22 ott. 2025, in vigore dal 1° gen. 2026 (RU 2025 657).
+[^25]: La Norma SIA 261 è disponibile a pagamento nel sito Internet della Società svizzera degli ingegneri e degli architetti (www.sia.ch> sia-shop > Normenwerk > Architekt > 261).
 [^26]: Introdotto dalla cifra I dell’O del 22 ott. 2025, in vigore dal 1° gen. 2026 (RU 2025 657).
-[^27]: Introdotto dalla cifra I dell’O del 22 ott. 2025, in vigore dal 1° gen. 2026 (RU 2025 657).
-[^28]: [RU 2003 5147; 2006 4705 cifra II n. 41; 2008 2887 art. 15; 2009 6667 all. 36 n. 7; 2011 5903; 2012 6493 all. 2 n. 3; 2015 195; 2018 641 cifra III]
-[^29]: [RU 2003 5161; 2012 449; 2015 3933]
-[^30]: [RU 2008 2887; 2015 195 all. n. 2]
-[^31]: [RU 2003 5179; 2005 2885 all. n. 6; 2012 6493 all. 2 n. 4]
-[^32]: Le mod. possono essere consultate alla RU 2020 5031.
+[^27]: Nuovo testo giusta la cifra I dell’O del 22 ott. 2025, in vigore dal 1° gen. 2026 (RU 2025 657).
+[^28]: Introdotto dalla cifra I dell’O del 22 ott. 2025, in vigore dal 1° gen. 2026 (RU 2025 657).
+[^29]: Introdotto dalla cifra I dell’O del 22 ott. 2025, in vigore dal 1° gen. 2026 (RU 2025 657).
+[^30]: Introdotto dalla cifra I dell’O del 22 ott. 2025, in vigore dal 1° gen. 2026 (RU 2025 657).
+[^31]: [RU 2003 5147; 2006 4705 cifra II n. 41; 2008 2887 art. 15; 2009 6667 all. 36 n. 7; 2011 5903; 2012 6493 all. 2 n. 3; 2015 195; 2018 641 cifra III]
+[^32]: [RU 2003 5161; 2012 449; 2015 3933]
+[^33]: [RU 2008 2887; 2015 195 all. n. 2]
+[^34]: [RU 2003 5179; 2005 2885 all. n. 6; 2012 6493 all. 2 n. 4]
+[^35]: Le mod. possono essere consultate alla RU 2020 5031.
