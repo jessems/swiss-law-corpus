@@ -3,300 +3,231 @@ jurisdiction: "ZH"
 number: "741.2"
 title: "Kantonale Signalisationsverordnung"
 lang: "de"
-version: "2022-11-01"
-source: "https://www.lexfind.ch/tolv/225003/de"
+version: "2026-06-01"
+source: "https://zh.odat.ch/cc/741.2-134.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22536"
-format: "pdf"
+format: "odat"
+license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
 ---
 
-Kantonale Signalisationsverordnung (KSigV)
+Kantonale Signalisationsverordnung (KSigV)[^1]
 
-741.2
+(vom 21. November 2001)[^2]
 
-Kantonale Signalisationsverordnung (KSigV)9
-(vom 21. November 2001)1
 Der Regierungsrat beschliesst:
 
-I. Verkehrsanordnungen
-§ 1. Der Vollzug des Signalisationsrechts des Bundes obliegt der Behörden
-Kantonspolizei9, soweit Bestimmungen des Bundes oder dieser Ver- a. Sicherheitsdirektion7
-ordnung nichts anderes vorsehen.
-§ 2. 1 Der Regierungsrat wählt eine Verkehrstechnische Kommis- b. Verkehrssion, die aus fünf Mitgliedern besteht. Die Kommission setzt sich aus technische
-zwei Vertreterinnen oder Vertretern des Gemeindepräsidentenverbandes Kommission
-sowie aus je einer Vertreterin oder einem Vertreter der Verkehrspolizei,
-der Statthalterkonferenz und der Beratungsstelle für Unfallverhütung
-(bfu) zusammen.
-2 Die Verkehrstechnische Kommission nimmt zu Anträgen der Gemeinden im Sinne von § 4 Abs. 2 Satz 3 Stellung. Sie kann von der
-Sicherheitsdirektion7 für Stellungnahmen zu weiteren Sachfragen beigezogen werden.
-§ 3. Als Verkehrsanordnungen im Sinne dieser Verordnung gelten Begriff
-Signale, Lichtsignale, Markierungen und Verkehrsbeschränkungen.
-§ 4. 1 Dauernde Verkehrsanordnungen auf Autobahnen und Auto- Zuständigkeit
-strassen sowie auf den übrigen Staatsstrassen verfügt die Kantonspoli- a. Dauernde
-zei9, soweit Bestimmungen des Bundes oder dieser Verordnung nichts Verkehrsanordnungen
-anderes vorsehen.
-2 Dauernde Verkehrsanordnungen auf Gemeindestrassen verfügt
-die Kantonspolizei9 auf Antrag der zuständigen Gemeindebehörde. Sind
-weitere Gemeinden davon betroffen, ist deren Stellungnahme einzuholen. Ein Antrag darf nur nach Anhörung der Verkehrstechnischen
-Kommission abgelehnt werden.
-3 Halteverbote vor Schulgebäuden und -anlagen auf Staats- und Gemeindestrassen verfügt die Gemeinde. Sie holt vorgängig eine verkehrstechnische Stellungnahme der Kantonspolizei ein.11
-§ 5. 1 Vorübergehende Verkehrsanordnungen für Autobahnen und b. VorüberAutostrassen verfügt die Kantonspolizei9. Vorbehalten bleibt die Zu- gehende
-Verkehrsständigkeit der Baudirektion gemäss SMOG-Verordnung4.8
-anordnungen
+# I. Verkehrsanordnungen
 
-1. 1. 23 - 119
+###### § 1 Behörden – a. Sicherheitsdirektion
 
-1
+Der Vollzug des Signalisationsrechts des Bundes obliegt der Kantonspolizei[^1], soweit Bestimmungen des Bundes oder dieser Verordnung nichts anderes vorsehen.
 
-741.2
+###### § 2 b. Verkehrstechnische Kommission
 
-Kantonale Signalisationsverordnung (KSigV)
+<sup>1</sup> Der Regierungsrat wählt eine Verkehrstechnische Kommission, die aus fünf Mitgliedern besteht. Die Kommission setzt sich aus zwei Vertreterinnen oder Vertretern des Gemeindepräsidentenverbandes sowie aus je einer Vertreterin oder einem Vertreter der Verkehrspolizei, der Statthalterkonferenz und der Beratungsstelle für Unfallverhütung (bfu) zusammen.
 
-2 Auf den übrigen Staatsstrassen sind für vorübergehende Anordnungen zuständig:
-a. das Tiefbauamt9, soweit die Anordnung wegen Strassenbauarbeiten
-erforderlich ist,
-b. die Kantonspolizei9 in den übrigen Fällen.
-3 Auf Gemeindestrassen sind für solche Anordnungen die Gemeindebehörden zuständig.
-4 Vorübergehende Verkehrsanordnungen mit Auswirkungen auf
-übergeordnete Strassen verfügt diejenige Behörde, die für diese zuständig ist.
-5 Für die Anordnung von Versuchen mit Verkehrsmassnahmen im
-Sinne von Art. 107 Abs. 2bis SSV6 ist für alle Strassen die Kantonspolizei9
-zuständig.
+<sup>2</sup> Die Verkehrstechnische Kommission nimmt zu Anträgen der Gemeinden im Sinne von § 4 Abs. 2 Satz 3 Stellung. Sie kann von der Sicherheitsdirektion[^3] für Stellungnahmen zu weiteren Sachfragen beigezogen werden.
 
-c. Dringliche
-Massnahmen
+###### § 3 Begriff
 
-§ 6. 1 In besonderen Fällen, namentlich zur sofortigen Behebung
-von unvorhergesehen eingetretenen Gefahren für den Strassenverkehr,
-können die Polizei oder die Strassenunterhaltsorgane die erforderlichen
-Massnahmen ergreifen, insbesondere den Verkehr vorübergehend beschränken oder umleiten.
-2 Sollen solche Anordnungen länger als acht Tage gelten, müssen
-sie von der nach § 5 zuständigen Behörde genehmigt werden.
+Als Verkehrsanordnungen im Sinne dieser Verordnung gelten Signale, Lichtsignale, Markierungen und Verkehrsbeschränkungen.
 
-Veröffentlichung
+###### § 4 Zuständigkeit – a. Dauernde Verkehrsanordnungen
 
-§ 7. 1 Soweit Verkehrsanordnungen nach den Bestimmungen des
-Bundes zu veröffentlichen sind, erfolgt die Publikation bei Autobahnen
-und Autostrassen im kantonalen Amtsblatt, bei den übrigen Staatsstrassen im kantonalen Amtsblatt und im amtlichen Publikationsorgan der
-Gemeinde, bei Gemeindestrassen im amtlichen Publikationsorgan der
-Gemeinde.
-2 Vorübergehende Verkehrsanordnungen werden in gleicher Weise
-veröffentlicht, wenn sie länger als 60 Tage gelten sollen; dabei ist die
-voraussichtliche Dauer anzugeben.
-3 Halteverbote nach § 4 Abs. 3 sind zusätzlich der Kantonspolizei
-mitzuteilen.11
+<sup>1</sup> Dauernde Verkehrsanordnungen auf Autobahnen und Autostrassen sowie auf den übrigen Staatsstrassen verfügt die Kantonspolizei[^1], soweit Bestimmungen des Bundes oder dieser Verordnung nichts anderes vorsehen.
 
-Kosten der Veröffentlichung
+<sup>2</sup> Dauernde Verkehrsanordnungen auf Gemeindestrassen verfügt die Kantonspolizei[^1] auf Antrag der zuständigen Gemeindebehörde. Sind weitere Gemeinden davon betroffen, ist deren Stellungnahme einzuholen. Ein Antrag darf nur nach Anhörung der Verkehrstechnischen Kommission abgelehnt werden.
 
-§ 8. 1 Die Kosten der Veröffentlichung trägt bei Gemeindestrassen die Gemeinde, bei den übrigen Strassen die anordnende Behörde.
-2 Die Kosten können demjenigen auferlegt werden, der die überwiegende Ursache für die Verkehrsanordnung gesetzt hat.
+<sup>3</sup> Halteverbote vor Schulgebäuden und -anlagen auf Staats- und Gemeindestrassen verfügt die Gemeinde. Sie holt vorgängig eine verkehrstechnische Stellungnahme der Kantonspolizei ein.[^4]
 
-Zeitpunkt der
-Signalisation
+###### § 5 b. Vorübergehende Verkehrsanordnungen
 
-§ 9. 1 Verkehrsanordnungen, die der Veröffentlichung bedürfen,
-werden erst signalisiert, wenn sie rechtskräftig geworden sind.
+<sup>1</sup> Vorübergehende Verkehrsanordnungen für Autobahnen und Autostrassen verfügt die Kantonspolizei[^1]. Vorbehalten bleibt die Zuständigkeit der Baudirektion gemäss SMOG-Verordnung[^5].[^6]
 
-2
+<sup>2</sup> Auf den übrigen Staatsstrassen sind für vorübergehende Anordnungen zuständig:
 
-Kantonale Signalisationsverordnung (KSigV)
+- a. das Tiefbauamt[^1], soweit die Anordnung wegen Strassenbauarbeiten erforderlich ist,
+- b. die Kantonspolizei[^1] in den übrigen Fällen.
 
-741.2
+<sup>3</sup> Auf Gemeindestrassen sind für solche Anordnungen die Gemeindebehörden zuständig.
 
-2 Ohne Veröffentlichung dürfen die verfügten Signale, Lichtsignale
-und Markierungen ausnahmsweise und während höchstens 60 Tagen
-angebracht werden, sofern die Verkehrssicherheit dies erfordert.
+<sup>4</sup> Vorübergehende Verkehrsanordnungen mit Auswirkungen auf übergeordnete Strassen verfügt diejenige Behörde, die für diese zuständig ist.
 
-II. Vollzug
-§ 10. 1 Über Art, Standort und Ausführung der Signale, Lichtsignale Dauernde
-und Markierungen entscheidet die Kantonspolizei9, soweit diese Ver- Verkehrsanordnungen
-ordnung nichts anderes bestimmt.
-a. Art, Standort
-2 Über Art, Standort und Ausführung von Halteverboten nach § 4
-und Ausführung
-11
-Abs. 3 entscheidet die Gemeinde.
-§ 11.9 1 Die Anschaffung, das Aufstellen oder Anbringen und der b. Anschaffung
-Unterhalt der Signale, Lichtsignale und Markierungen obliegen, soweit und Unterhalt
-diese Verordnung nichts anderes bestimmt, auf Gemeindestrassen der
-Gemeinde, auf den übrigen Strassen dem Tiefbauamt im Rahmen seiner Finanzkompetenzen.
-2 Die Anschaffung, das Aufstellen oder Anbringen und der Unterhalt
-von Halteverboten nach § 4 Abs. 3 obliegen der Gemeinde.11
-§ 12. Der Entscheid über Art, Standort und Ausführung von Signa- Vorüberlen, Lichtsignalen und Markierungen, welche vorübergehende Verkehrs- gehende
-anordnungen anzeigen oder mit ihnen in direktem Zusammenhang ste- Verkehrsanordnungen
-hen, erfolgt durch die Behörde, die nach § 5 die Anordnung verfügt hat. a. Art, Standort
-und Ausführung
+<sup>5</sup> Für die Anordnung von Versuchen mit Verkehrsmassnahmen im Sinne von Art. 107 Abs. 2<sup>bis</sup> SSV[^7] ist für alle Strassen die Kantonspolizei[^1] zuständig.
 
-§ 13. Die Anschaffung, das Aufstellen oder Anbringen und der Un- b. Anschaffung
-terhalt von Signalen, Lichtsignalen und Markierungen obliegen, wenn und Unterhalt
-die Verkehrsanordnung von der Kantonspolizei9 verfügt wurde, der von
-ihr im einzelnen Fall bestimmten Stelle, in den übrigen Fällen der Behörde, welche die Verkehrsanordnung verfügt hat.
-§ 14. Für die Steuerung der Lichtsignale ist die Kantonspolizei9 Lichtsignale
-zuständig.
-§ 15. Die anordnende Behörde kann die Signalisation, die im Zu- Vorkehren
-sammenhang mit Bauarbeiten steht, dem Bauunternehmer übertragen, der Bauausgenommen für Autobahnen und Autostrassen. Sie erteilt ihm die unternehmer
-nötigen Weisungen und überwacht die Ausführung.
+###### § 6 c. Dringliche Massnahmen
 
-1. 1. 23 - 119
+<sup>1</sup> In besonderen Fällen, namentlich zur sofortigen Behebung von unvorhergesehen eingetretenen Gefahren für den Strassenverkehr, können die Polizei oder die Strassenunterhaltsorgane die erforderlichen Massnahmen ergreifen, insbesondere den Verkehr vorübergehend beschränken oder umleiten.
 
-3
+<sup>2</sup> Sollen solche Anordnungen länger als acht Tage gelten, müssen sie von der nach § 5 zuständigen Behörde genehmigt werden.
 
-741.2
+###### § 7 Veröffentlichung
 
-Kantonale Signalisationsverordnung (KSigV)
+<sup>1</sup> Soweit Verkehrsanordnungen nach den Bestimmungen des Bundes zu veröffentlichen sind, erfolgt die Publikation bei Autobahnen und Autostrassen im kantonalen Amtsblatt, bei den übrigen Staatsstrassen im kantonalen Amtsblatt und im amtlichen Publikationsorgan der Gemeinde, bei Gemeindestrassen im amtlichen Publikationsorgan der Gemeinde.
 
-Vorkehren von
-Organisationen
-und Privaten
+<sup>2</sup> Vorübergehende Verkehrsanordnungen werden in gleicher Weise veröffentlicht, wenn sie länger als 60 Tage gelten sollen; dabei ist die voraussichtliche Dauer anzugeben.
 
-§ 16. 1 Behördliche Weisungen an Organisationen und Private in
-den Fällen von Art. 104 Abs. 5 lit. a und b sowie Art. 115 Abs. 3 SSV6
-erteilt die Kantonspolizei9.
-2 Die Anschaffung, das Aufstellen oder Anbringen und der Unterhalt der entsprechenden Signale und Markierungen obliegen in diesen
-Fällen den dazu ermächtigten Organisationen und Privaten.
+<sup>3</sup> Halteverbote nach § 4 Abs. 3 sind zusätzlich der Kantonspolizei mitzuteilen.[^4]
 
-Orientierung
+###### § 8 Kosten der Veröffentlichung
 
-§ 17. Die mit dem Aufstellen oder Anbringen sowie dem Entfernen der Signalisation beauftragte Behörde wie auch die Organisationen
-und Privaten im Sinne von § 16 orientieren die anordnende Behörde
-über ihr Vorgehen. Die Organisationen und Privaten werden durch die
-anordnende Behörde auf diese Pflicht aufmerksam gemacht.
+<sup>1</sup> Die Kosten der Veröffentlichung trägt bei Gemeindestrassen die Gemeinde, bei den übrigen Strassen die anordnende Behörde.
 
-Kostentragung
+<sup>2</sup> Die Kosten können demjenigen auferlegt werden, der die überwiegende Ursache für die Verkehrsanordnung gesetzt hat.
 
-§ 18. 1 Die Kosten für die Signalisation tragen die für die Anschaffung, das Aufstellen oder Anbringen und den Unterhalt zuständigen
-Behörden, in den Fällen von § 16 die dazu ermächtigten Organisationen und Privaten.
-2 Die Behörden können die Kosten demjenigen auferlegen, der die
-überwiegende Ursache für die Signalisation gesetzt hat.
+###### § 9 Zeitpunkt der Signalisation
 
-III. Weitere Aufgaben und Befugnisse
-Neubau
-oder Umbau
-von Strassen
+<sup>1</sup> Verkehrsanordnungen, die der Veröffentlichung bedürfen, werden erst signalisiert, wenn sie rechtskräftig geworden sind.
 
-§ 19. 1 Wenn beim Neubau oder Umbau von Strassen dauernde
-Verkehrsanordnungen vorgesehen sind, wird bei der Planung die Kantonspolizei9 angehört.
-2 Die Projekte werden zur Stellungnahme und zum Vorentscheid
-über die erforderlichen Verkehrsanordnungen rechtzeitig der Kantonspolizei9 vorgelegt, welche die mit dem Ausführungsprojekt verbundenen Verkehrsanordnungen vor Baubeginn erlässt und veröffentlicht.
+<sup>2</sup> Ohne Veröffentlichung dürfen die verfügten Signale, Lichtsignale und Markierungen ausnahmsweise und während höchstens 60 Tagen angebracht werden, sofern die Verkehrssicherheit dies erfordert.
 
-Haltestellen
+# II. Vollzug
 
-§ 20. Haltestellen für Fahrzeuge im öffentlichen Linienverkehr werden für Bahnen und Trolleybusse bei der Plangenehmigung unter Berücksichtigung der Anträge der Kantonspolizei9, für Busse im Einvernehmen mit ihr festgelegt.
+###### § 10 Dauernde Verkehrsanordnungen – a. Art, Standort und Ausführung
 
-Verkehrsflächen in
-privatem
-Eigentum
+<sup>1</sup> Über Art, Standort und Ausführung der Signale, Lichtsignale und Markierungen entscheidet die Kantonspolizei[^1], soweit diese Verordnung nichts anderes bestimmt.
 
-§ 21. Anordnungen und Weisungen hinsichtlich öffentlicher Verkehrsflächen in privatem Eigentum im Sinne von Art. 113 SSV6 erlässt
-die Kantonspolizei9.
+<sup>2</sup> Über Art, Standort und Ausführung von Halteverboten nach § 4 Abs. 3 entscheidet die Gemeinde.[^4]
 
-4
+###### § 11[^1] b. Anschaffung und Unterhalt
 
-Kantonale Signalisationsverordnung (KSigV)
+<sup>1</sup> Die Anschaffung, das Aufstellen oder Anbringen und der Unterhalt der Signale, Lichtsignale und Markierungen obliegen, soweit diese Verordnung nichts anderes bestimmt, auf Gemeindestrassen der Gemeinde, auf den übrigen Strassen dem Tiefbauamt im Rahmen seiner Finanzkompetenzen.
 
-741.2
+<sup>2</sup> Die Anschaffung, das Aufstellen oder Anbringen und der Unterhalt von Halteverboten nach § 4 Abs. 3 obliegen der Gemeinde.[^4]
 
-§ 22. 1 Für Verkehrsanordnungen auf dem Strassennetz des Flug- Strassennetz
-im Kopf des
-hafenkopfes ist für alle Strassen die Kantonspolizei9 zuständig.
-Flughafens
-2 Das Strassennetz des Flughafenkopfes umfasst sämtliche öffentZürich
-lichen Verkehrsflächen innerhalb des Gebietes westlich der Autobahn
-A51 zwischen der Ausfahrt Kloten Süd, Fahrbahn Zürich, und der Brücke
-Werftstrasse (südliche Begrenzung), östlich des nicht öffentlichen Bereiches des Flughafens, südlich der Liegenschaften Flughafenstrasse 18–
-22 (einschliesslich der genannten Liegenschaften, als nördliche Begrenzung).
-3 Haben Verkehrsanordnungen Auswirkungen auf das umliegende
-Strassennetz einer Gemeinde, wird diese angehört.
-§ 23. 1 Die Kantonspolizei9 führt eine Statistik über die Strassen- Unfallstatistik
-verkehrsunfälle. Gestützt auf diese Statistik veranlasst sie Massnahmen
-zur Förderung der Verkehrssicherheit.
-2 Die Kantonspolizei9 orientiert über das Unfallgeschehen.
-§ 24.9 Für die Verkehrsinformation im Sinne von Art. 57 d Abs. 2 Verkehrsinformation
-SVG5 ist die Kantonspolizei zuständig.
-§ 25. Die Verkehrsregelung durch Schüler-, Werk-, Kadetten- und Verkehrsdienste
-ähnliche Verkehrsdienste bedarf der Bewilligung der Kantonspolizei9.
+###### § 12 Vorübergehende Verkehrsanordnungen – a. Art, Standort und Ausführung
 
-IV. Strassenreklamen
-§ 26. Für den Vollzug des Bundesrechts über die Strassenreklamen Zuständigkeit
-sind zuständig
-a. die Kantonspolizei9 im Bereich der Autobahnen und Autostrassen,
-b. die Gemeindebehörden im Bereich der übrigen Strassen.
+Der Entscheid über Art, Standort und Ausführung von Signalen, Lichtsignalen und Markierungen, welche vorübergehende Verkehrsanordnungen anzeigen oder mit ihnen in direktem Zusammenhang stehen, erfolgt durch die Behörde, die nach § 5 die Anordnung verfügt hat.
 
-V. Besondere Bestimmungen für die Städte Zürich und Winterthur
-§ 27. In Zürich und Winterthur üben die städtischen Behörden die Zuständigkeit
-in den Abschnitten I–IV erwähnten Befugnisse und Aufgaben aus, ausgenommen diejenigen für Autobahnen und Autostrassen.
-§ 28. Die städtischen Behörden holen die Zustimmung der Kan- Zustimmung der
-tonspolizei9 ein, bevor Verkehrsanordnungen verfügt werden, die den Kantonspolizei9
-Verkehr auf Durchgangsstrassen ausserhalb des Stadtgebietes beeinflussen können.
+###### § 13 b. Anschaffung und Unterhalt
 
-1. 1. 23 - 119
+Die Anschaffung, das Aufstellen oder Anbringen und der Unterhalt von Signalen, Lichtsignalen und Markierungen obliegen, wenn die Verkehrsanordnung von der Kantonspolizei[^1] verfügt wurde, der von ihr im einzelnen Fall bestimmten Stelle, in den übrigen Fällen der Behörde, welche die Verkehrsanordnung verfügt hat.
 
-5
+###### § 14 Lichtsignale
 
-741.2
+Für die Steuerung der Lichtsignale ist die Kantonspolizei[^1] zuständig.
 
-Kantonale Signalisationsverordnung (KSigV)
+###### § 15 Vorkehren der Bauunternehmer
 
-Orientierung
-der Kantonspolizei
+Die anordnende Behörde kann die Signalisation, die im Zusammenhang mit Bauarbeiten steht, dem Bauunternehmer übertragen, ausgenommen für Autobahnen und Autostrassen. Sie erteilt ihm die nötigen Weisungen und überwacht die Ausführung.
 
-§ 29.9 1 Die städtischen Behörden teilen der Kantonspolizei durch
-Zustellung einer Verfügungskopie die von ihnen verfügten dauernden
-Verkehrsanordnungen mit, soweit sie nicht ausschliesslich den ruhenden Verkehr betreffen.
-2 Die städtischen Behörden informieren die Kantonspolizei über
-Ereignisse, die Auswirkungen auf Durchgangsstrassen ausserhalb des
-Stadtgebietes haben.
+###### § 16 Vorkehren von Organisationen und Privaten
 
-Veröffentlichung
+<sup>1</sup> Behördliche Weisungen an Organisationen und Private in den Fällen von Art. 104 Abs. 5 lit. a und b sowie Art. 115 Abs. 3 SSV[^7] erteilt die Kantonspolizei[^1].
 
-§ 30. Verkehrsanordnungen der städtischen Behörden werden nur
-im amtlichen Publikationsorgan der Stadt veröffentlicht.
+<sup>2</sup> Die Anschaffung, das Aufstellen oder Anbringen und der Unterhalt der entsprechenden Signale und Markierungen obliegen in diesen Fällen den dazu ermächtigten Organisationen und Privaten.
 
-VI. Verschiedene Bestimmungen
-Rechtsmittel
+###### § 17 Orientierung
 
-§ 31.9 Über Einsprachen im Sinne von Art. 106 Abs. 1 SSV6 entscheiden die anordnenden Behörden.
+Die mit dem Aufstellen oder Anbringen sowie dem Entfernen der Signalisation beauftragte Behörde wie auch die Organisationen und Privaten im Sinne von § 16 orientieren die anordnende Behörde über ihr Vorgehen. Die Organisationen und Privaten werden durch die anordnende Behörde auf diese Pflicht aufmerksam gemacht.
 
-Aufsicht
+###### § 18 Kostentragung
 
-§ 32. 1 Die Sicherheitsdirektion7 übt die Aufsicht über die Verkehrsanordnungen und die Strassenreklamen im Kanton aus.
-2 Gegenüber den Gemeindebehörden üben die Statthalterämter die
-erstinstanzliche Aufsicht aus.
-§ 33.10
+<sup>1</sup> Die Kosten für die Signalisation tragen die für die Anschaffung, das Aufstellen oder Anbringen und den Unterhalt zuständigen Behörden, in den Fällen von § 16 die dazu ermächtigten Organisationen und Privaten.
 
-Inkrafttreten
+<sup>2</sup> Die Behörden können die Kosten demjenigen auferlegen, der die überwiegende Ursache für die Signalisation gesetzt hat.
 
-§ 34. 1 Diese Verordnung tritt am 1. Januar 2002 in Kraft.
-2 Auf den gleichen Zeitpunkt wird die Verordnung über den Vollzug
-des Strassensignalisationsrechts des Bundes (kantonale Signalisationsverordnung) vom 12. November 1980 aufgehoben.
+# III. Weitere Aufgaben und Befugnisse
 
-1
+###### § 19 Neubau oder Umbau von Strassen
 
-OS 57, 69.
-LS 700.1.
-3 LS 700.6.
-4 LS 713.12.
-5 SR 741.01.
-6 SR 741.21.
-7 Fassung gemäss RRB vom 15. März 2006 (OS 61, 112; ABl 2006, 348). In Kraft
-seit 1. Mai 2006.
-8 Fassung gemäss RRB vom 22. November 2006 (OS 61, 464; ABl 2006, 1669).
-In Kraft seit 1. Januar 2007.
-2
+<sup>1</sup> Wenn beim Neubau oder Umbau von Strassen dauernde Verkehrsanordnungen vorgesehen sind, wird bei der Planung die Kantonspolizei[^1] angehört.
 
-6
+<sup>2</sup> Die Projekte werden zur Stellungnahme und zum Vorentscheid über die erforderlichen Verkehrsanordnungen rechtzeitig der Kantonspolizei[^1] vorgelegt, welche die mit dem Ausführungsprojekt verbundenen Verkehrsanordnungen vor Baubeginn erlässt und veröffentlicht.
 
-Kantonale Signalisationsverordnung (KSigV)
+###### § 20 Haltestellen
 
-741.2
+Haltestellen für Fahrzeuge im öffentlichen Linienverkehr werden für Bahnen und Trolleybusse bei der Plangenehmigung unter Berücksichtigung der Anträge der Kantonspolizei[^1], für Busse im Einvernehmen mit ihr festgelegt.
 
-9
+###### § 21 Verkehrsflächen in privatem Eigentum
 
-Fassung gemäss RRB vom 2. Juni 2010 (OS 65, 378; ABl 2010, 1242). In Kraft
-seit 1. Juli 2010.
-10 Aufgehoben durch RRB vom 2. Juni 2010 (OS 65, 378; ABl 2010, 1242). In
-Kraft seit 1. Juli 2010.
-11 Eingefügt durch RRB vom 24. August 2022 (OS 77, 526; ABl 2022-09-02). In
-Kraft seit 1. November 2022.
-1. 1. 23 - 119
+Anordnungen und Weisungen hinsichtlich öffentlicher Verkehrsflächen in privatem Eigentum im Sinne von Art. 113 SSV[^7] erlässt die Kantonspolizei[^1].
 
-7
+###### § 22 Strassennetz im Kopf des Flughafens Zürich
+
+<sup>1</sup> Für Verkehrsanordnungen auf dem Strassennetz des Flughafenkopfes ist für alle Strassen die Kantonspolizei[^1] zuständig.
+
+<sup>2</sup> Das Strassennetz des Flughafenkopfes umfasst sämtliche öffentlichen Verkehrsflächen innerhalb des Gebietes westlich der Autobahn A51 zwischen der Ausfahrt Kloten Süd, Fahrbahn Zürich, und der Brücke Werftstrasse (südliche Begrenzung), östlich des nicht öffentlichen Bereiches des Flughafens, südlich der Liegenschaften Flughafenstrasse 18– 22 (einschliesslich der genannten Liegenschaften, als nördliche Begrenzung).
+
+<sup>3</sup> Haben Verkehrsanordnungen Auswirkungen auf das umliegende Strassennetz einer Gemeinde, wird diese angehört.
+
+###### § 23 Unfallstatistik
+
+<sup>1</sup> Die Kantonspolizei[^1] führt eine Statistik über die Strassenverkehrsunfälle. Gestützt auf diese Statistik veranlasst sie Massnahmen zur Förderung der Verkehrssicherheit.
+
+<sup>2</sup> Die Kantonspolizei[^1] orientiert über das Unfallgeschehen.
+
+###### § 24[^1] Verkehrsinformation
+
+Für die Verkehrsinformation im Sinne von Art. 57 d Abs. 2 SVG[^8] ist die Kantonspolizei zuständig.
+
+###### § 25 Verkehrsdienste
+
+Die Verkehrsregelung durch Schüler-, Werk-, Kadetten- und ähnliche Verkehrsdienste bedarf der Bewilligung der Kantonspolizei[^1].
+
+# IV. Strassenreklamen
+
+###### § 26 Zuständigkeit
+
+Für den Vollzug des Bundesrechts über die Strassenreklamen sind zuständig
+
+- a. die Kantonspolizei[^1] im Bereich der Autobahnen und Autostrassen,
+- b. die Gemeindebehörden im Bereich der übrigen Strassen.
+
+# V. Besondere Bestimmungen für die Städte Zürich und Winterthur
+
+###### § 27[^9] Zuständigkeit
+
+<sup>1</sup> In den Städten Zürich und Winterthur üben die städtischen Behörden die in den Abschnitten I–IV erwähnten Befugnisse und Aufgaben aus.
+
+<sup>2</sup> Ausgenommen sind
+
+- a. Befugnisse und Aufgaben für Autobahnen und Autostrassen,
+- b. Geschwindigkeitsanordnungen auf Staatsstrassen und Strassen mit überkommunaler Bedeutung.
+
+###### § 28 Zustimmung der Kantonspolizei
+
+Die städtischen Behörden holen die Zustimmung der Kantonspolizei[^1] ein, bevor Verkehrsanordnungen verfügt werden, die den Verkehr auf Durchgangsstrassen ausserhalb des Stadtgebietes beeinflussen können.
+
+###### § 29[^1] Orientierung der Kantonspolizei
+
+<sup>1</sup> Die städtischen Behörden teilen der Kantonspolizei durch Zustellung einer Verfügungskopie die von ihnen verfügten dauernden Verkehrsanordnungen mit, soweit sie nicht ausschliesslich den ruhenden Verkehr betreffen.
+
+<sup>2</sup> Die städtischen Behörden informieren die Kantonspolizei über Ereignisse, die Auswirkungen auf Durchgangsstrassen ausserhalb des Stadtgebietes haben.
+
+###### § 30 Veröffentlichung
+
+Verkehrsanordnungen der städtischen Behörden werden nur im amtlichen Publikationsorgan der Stadt veröffentlicht.
+
+# VI. Verschiedene Bestimmungen
+
+###### § 31[^1] Rechtsmittel
+
+Über Einsprachen im Sinne von Art. 106 Abs. 1 SSV[^7] entscheiden die anordnenden Behörden.
+
+###### § 32 Aufsicht
+
+<sup>1</sup> Die Sicherheitsdirektion[^3] übt die Aufsicht über die Verkehrsanordnungen und die Strassenreklamen im Kanton aus.
+
+<sup>2</sup> Gegenüber den Gemeindebehörden üben die Statthalterämter die erstinstanzliche Aufsicht aus.
+
+###### § 33[^10]
+
+###### § 34 Inkrafttreten
+
+<sup>1</sup> Diese Verordnung tritt am 1. Januar 2002 in Kraft.
+
+<sup>2</sup> Auf den gleichen Zeitpunkt wird die Verordnung über den Vollzug des Strassensignalisationsrechts des Bundes (kantonale Signalisationsverordnung) vom 12. November 1980 aufgehoben.
+
+[^1]: Fassung gemäss RRB vom 2. Juni 2010 (OS 65, 378; ABl 2010, 1242). In Kraft seit 1. Juli 2010.
+[^2]: OS 57, 69.
+[^3]: Fassung gemäss RRB vom 15. März 2006 (OS 61, 112; ABl 2006, 348). In Kraft seit 1. Mai 2006.
+[^4]: Eingefügt durch RRB vom 24. August 2022 (OS 77, 526; ABl 2022-09-02). In Kraft seit 1. November 2022.
+[^5]: LS 713.12.
+[^6]: Fassung gemäss RRB vom 22. November 2006 (OS 61, 464; ABl 2006, 1669). In Kraft seit 1. Januar 2007.
+[^7]: SR 741.21.
+[^8]: SR 741.01.
+[^9]: Fassung gemäss RRB vom 18. März 2026 (OS 81, 250; ABl 2026-03-27). In Kraft seit 1. Juni 2026.
+[^10]: Aufgehoben durch RRB vom 2. Juni 2010 (OS 65, 378; ABl 2010, 1242). In Kraft seit 1. Juli 2010.
+[^11]: LS 700.1.
+[^12]: LS 700.6.
