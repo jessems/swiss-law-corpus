@@ -3,72 +3,51 @@ jurisdiction: "VD"
 number: "172.752"
 title: "DÉCRET créant le compte spécial intitulé \"Véhicules lourds et spéciaux de l'Administration cantonale et matériel du Département des travaux publics\""
 lang: "fr"
-version: "2017-01-31"
-source: "https://www.lexfind.ch/tolv/209174/fr"
+version: "2026-06-01"
+source: "https://prestations.vd.ch/pub/blv-publication/actes/consolide/172.752?id=ef9186cb-c504-4c30-aff5-7ad5ad6533b3"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21150"
-format: "pdf"
+format: "portal-html"
 ---
 
-Entrée en vigueur dès le 31.01.2017 (Actuelle)
-Document généré le : 05.10.2021
-
 DÉCRET
-172.752
-créant le compte spécial intitulé "Véhicules lourds et spéciaux
-de l'Administration cantonale et matériel du Département des
-travaux publics "
+
+créant le compte spécial intitulé "Véhicules lourds et spéciaux de l'Administration cantonale et matériel du Département des travaux publics "
+
 (DVLA)
+
 du 24 novembre 1987
+
 LE GRAND CONSEIL DU CANTON DE VAUD
+
 vu le projet de décret présenté par le Conseil d'Etat
+
 décrète
-Art. 1
 
-1
+###### Art. 1[^1]
 
-1 Un compte spécial est ouvert au bilan de l'Etat pour l'achat de tous les véhicules lourds et spéciaux de
+<sup>1</sup> Un compte spécial est ouvert au bilan de l'Etat pour l'achat de tous les véhicules lourds et spéciaux de l'administration cantonale et le matériel du département en charge des infrastructures[^2] .
 
-l'administration cantonale et le matériel du département en charge des infrastructures[A] .
-[A] Voir l'organigramme de l'Etat de Vaud
+###### Art. 2[^3]
 
-Art. 2
+<sup>1</sup> Des amortissements suffisants sont prévus chaque année au budget du service en charge des routes pour les achats des véhicules lourds et spéciaux mis à la disposition des départements, ainsi que du matériel du département en charge des infrastructures .
 
-1
+<sup>2</sup> Le produit de la vente des véhicules et du matériel usagé est comptabilisé dans un compte de produit.
 
-1 Des amortissements suffisants sont prévus chaque année au budget du service en charge des routes
+###### Art. 3[^4]
 
-pour les achats des véhicules lourds et spéciaux mis à la disposition des départements, ainsi que du
-matériel du département en charge des infrastructures .
-2 Le produit de la vente des véhicules et du matériel usagé sera porté au crédit de ce compte.
+<sup>1</sup> Le Conseil d'État autorise, sur préavis du département intéressé et du département en charge des infrastructures, les acquisitions prévues dans le présent décret.
 
-Art. 3
+<sup>2</sup> Celles-ci ne peuvent, dans leur totalité, figurer au bilan de l'État pour une somme excédant 17'680'000.- francs sans une nouvelle décision du Grand Conseil.
 
-1, 2
+###### Art. 4
 
-1 Le Conseil d'Etat autorise, sur préavis du département intéressé et du département en charge des
+<sup>1</sup> Le décret du 30 novembre 1981 autorisant la création d'un compte spécial intitulé «Véhicules lourds et spéciaux de l'Administration cantonale et matériel du Département des travaux publics» est abrogé.
 
-infrastructures et des ressources humaines, les acquisitions prévues dans le présent décret.
-2 Celles-ci ne peuvent, dans leur totalité, figurer au bilan de l'Etat pour une somme excédant
+###### Art. 5
 
-CHF 6'000'000.- sans une nouvelle décision du Grand Conseil.
+<sup>1</sup> Le Conseil d'Etat est chargé de l'exécution du présent décret. Il en publiera le texte conformément à l'article 27, chiffre 2, de la Constitution cantonale et en fixera, par voie d'arrêté, la date d'entrée en vigueur.
 
-Art. 4
-1 Le décret du 30 novembre 1981 autorisant la création d'un compte spécial intitulé «Véhicules lourds
-
-et spéciaux de l'Administration cantonale et matériel du Département des travaux publics» est abrogé.
-
-1
-2
-
-Modifié par le décret du 17.12.2008 entré en vigueur le 01.01.2009
-Modifié par le décret du 17.01.2017 entré en vigueur le 31.01.2017
-
-1
-
-Art. 5
-1 Le Conseil d'Etat est chargé de l'exécution du présent décret. Il en publiera le texte conformément à
-
-l'article 27, chiffre 2, de la Constitution cantonale et en fixera, par voie d'arrêté, la date d'entrée en
-vigueur.
-
-2
+[^1]: Historique: Modif. 1 du 17.12.2008 (Modification Art. 1; entrée en vigueur au 01.01.2009)
+[^2]: Voir l'organigramme de l'Etat de Vaud
+[^3]: Historique: Modif. 1 du 17.12.2008 (Modification Al. 1; entrée en vigueur au 01.01.2009) / Modif. 3 du 10.03.2026 (Modification Al. 2; entrée en vigueur au 01.06.2026)
+[^4]: Historique: Modif. 1 du 17.12.2008 (Modification Al. 1; entrée en vigueur au 01.01.2009) / Modif. 2 du 17.01.2017 (Modification Al. 1,2; entrée en vigueur au 31.01.2017) / Modif. 3 du 10.03.2026 (Modification Al. 1-2; entrée en vigueur au 01.06.2026)
