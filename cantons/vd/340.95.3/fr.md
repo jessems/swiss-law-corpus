@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "340.95.3"
 title: "RÈGLEMENT concordataire sur l'exécution des peines sous la forme de la semi-détention"
 lang: "fr"
-version: "2018-01-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/77766fb9-749a-4e56-bd38-488e15403d2a/html"
+version: "2026-06-01"
+source: "https://prestations.vd.ch/pub/blv-publication/actes/consolide/340.95.3?id=32b844b7-da52-4f04-bda1-778b7f863057"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24364"
 format: "portal-html"
 ---
@@ -70,8 +70,8 @@ arrête
 - a. une demande de la personne condamnée ;
 - b. pas de crainte qu'elle ne s'enfuie ;
 - c. pas de crainte qu'elle ne commette d'autres infractions ;
-- d. une autorisation de séjour en Suisse et le droit de travailler, de suivre une formation ou d'exercer une activité au sens de la lettre f) 2<sup>ème</sup>phrase ci-dessous ;
-- e. pas d'expulsion en vertu des art. 66a et 66a<sup>bis</sup>CP[^1] ;
+- d. être admis à travailler, à suivre une formation ou à exercer une activité au sens de la lettre f) 2<sup>ème</sup> phrase ci-dessous ;
+- e. ...
 - f. la poursuite de l'activité professionnelle ou d'une formation reconnue avec un taux d'occupation d'au moins 20 heures par semaine. Le travail domestique, le travail éducatif, la participation à un programme d'occupation ou tout autre occupation structurée sont réputés équivalents ;
 - g. des garanties quant au respect des conditions-cadre de la semi-détention et du règlement de l'établissement d'exécution.
 
@@ -84,7 +84,8 @@ arrête
 - a. informe la personne condamnée des modalités de cette forme d'exécution, en particulier des contrôles prévus à l'art. 11 du présent règlement ;
 - b. impartit à la personne condamnée un délai pour le dépôt d'une demande relative à cette forme particulière d'exécution ;
 - c. examine la demande de la personne condamnée et les pièces jointes ;
-- d. statue sur la demande et, en cas d'acceptation, fixe le lieu et le début de l'exécution, ainsi que les conditions auxquelles elle est soumise.
+- d. contacte, si nécessaire, toutes les autorités compétentes, notamment en matière de droit des étrangers, en vue de s'assurer de la compatibilité de cette forme d'exécution avec la situation personnelle de la personne condamnée ;
+- e. statue sur la demande et, en cas d'acceptation, fixe le lieu et le début de l'exécution, ainsi que les conditions auxquelles elle est soumise.
 
 ###### Art. 7 Documents à remettre
 
@@ -144,15 +145,15 @@ arrête
 
 <sup>3</sup> L'autorité peut déléguer sa compétence à la direction de l'établissement ou à une autre autorité.
 
-###### Art. 12 Autorisation de sorties[^6]
+###### Art. 12 Sorties[^6]
 
-<sup>1</sup> La personne détenue peut bénéficier des autorisations de sortie conformément au Règlement du 31 octobre 2013 concernant l'octroi d'autorisations de sortie aux personnes condamnées adultes et jeunes adultes[^7] applicable par analogie.
+<sup>1</sup> Les sorties sont régies par le Règlement du 27 mars 2025 concernant les sorties.
 
 # Chapitre V Changement des conditions d'admission après octroi de l'autorisation ou pendant l'exécution
 
-###### Art. 13 Extinction de conditions[^8]
+###### Art. 13 Extinction de conditions[^7]
 
-<sup>1</sup> Si la personne condamnée ne remplit plus les conditions fixées aux art. 3 et 4, il est mis fin à la semi-détention.
+<sup>1</sup> Si la personne condamnée ne remplit plus les conditions fixées aux art. 3, 4 et 5, il est mis fin à la semi-détention.
 
 <sup>2</sup> La personne condamnée continue de purger sa peine dans un établissement pénitentiaire ouvert ou fermé.
 
@@ -265,8 +266,8 @@ arrête
 [^1]: Code pénal suisse du 21.12.1937, RS 311.0
 [^2]: Ordonnance du 19.09.2006 relative au code pénal et au code pénal militaire (RS 311.01)
 [^3]: Concordat du 10.04.2006 sur l'exécution des peines privatives de liberté et des mesures concernant les adultes et les jeunes adultes dans les cantons latins (BLV 340.93)
-[^4]: Historique: Modif. 1 du 22.04.2026 (Modification Al. 1, d; entrée en vigueur au 01.06.2026; Abrogation Al. 1, e; entrée en vigueur au 01.06.2026; Introduction Art. 6, Al. 1, e; entrée en vigueur au 01.06.2026)
+[^4]: Historique: Modif. 1 du 22.04.2026 (Modification Al. 1, d; entrée en vigueur au 01.06.2026; Abrogation Al. 1, e; entrée en vigueur au 01.06.2026)
 [^5]: Historique: Modif. 1 du 22.04.2026 (Modification Al. 1, d; entrée en vigueur au 01.06.2026; Introduction Al. 1, e; entrée en vigueur au 01.06.2026)
-[^6]: Historique: Modif. 1 du 22.04.2026 (Introduction Art. 6, Al. 1, e; entrée en vigueur au 01.06.2026; Modification tArt; entrée en vigueur au 01.06.2026; Modification Al. 1; entrée en vigueur au 01.06.2026)
-[^7]: Règlement du 31.10.2013 concernant l'octroi d'autorisations de sortie aux personnes condamnées adultes et jeunes adultes (BLV 340.93.1)
-[^8]: Historique: Modif. 1 du 22.04.2026 (Introduction Art. 6, Al. 1, e; entrée en vigueur au 01.06.2026; Modification Al. 1; entrée en vigueur au 01.06.2026)
+[^6]: Historique: Modif. 1 du 22.04.2026 (Modification tArt; entrée en vigueur au 01.06.2026; Modification Al. 1; entrée en vigueur au 01.06.2026)
+[^7]: Historique: Modif. 1 du 22.04.2026 (Modification Al. 1; entrée en vigueur au 01.06.2026)
+[^8]: Règlement du 31.10.2013 concernant l'octroi d'autorisations de sortie aux personnes condamnées adultes et jeunes adultes (BLV 340.93.1)
