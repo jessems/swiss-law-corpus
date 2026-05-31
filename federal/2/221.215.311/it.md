@@ -5,20 +5,22 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1956/1543_1645_1658"
 title: "Legge federale del 28 settembre 1956 concernente il conferimento del carattere obbligatorio generale al contratto collettivo di lavoro (LOCCL)"
 short: "LOCCL"
 lang: "it"
-version: "2016-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1956/1543_1645_1658/20160101/it/xml/fedlex-data-admin-ch-eli-cc-1956-1543_1645_1658-20160101-it-xml-13.xml"
+version: "2026-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1956/1543_1645_1658/20260601/it/xml/fedlex-data-admin-ch-eli-cc-1956-1543_1645_1658-20260601-it-xml.xml"
 format: "akn"
 ---
 
 221.215.311
 
-Legge federale<br>concernente il conferimento <br>del carattere obbligatorio generale <br>al contratto collettivo di lavoro
+Legge federale<br>concernente il conferimento del carattere obbligatorio<br>generale al contratto collettivo di lavoro
 
-del 28 settembre 1956 (Stato 1° gennaio 2016)
+(LOCCL)[^1]
+
+del 28 settembre 1956 (Stato 1° giugno 2026)
 
 L’Assemblea federale della Confederazione Svizzera,
 
-visto l’articolo 34<sup>ter</sup> della Costituzione federale[^1]<sup>,</sup>[^2],<br>visto il messaggio del Consiglio federale del 29 gennaio 1954[^3],
+visto l’articolo 34<sup>ter</sup> della Costituzione federale[^2]<sup>,</sup>[^3],<br>visto il messaggio del Consiglio federale del 29 gennaio 1954[^4],
 
 decreta:
 
@@ -26,21 +28,21 @@ decreta:
 
 ## Conferimento del carattere obbligatorio generale
 
-### 1. In generale[^4]
+### 1. In generale[^5]
 
 ###### Art. 1
 
 <sup>1</sup> L’autorità competente, a domanda di tutte le parti contraenti, può, con una decisione particolare (conferimento del carattere obbligatorio generale), estendere il campo di applicazione di un contratto collettivo, conchiuso fra associazioni, ai datori di lavoro e ai lavoratori, del ramo o della professione, che non sono vincolati da tale contratto.
 
-<sup>2</sup> Il carattere obbligatorio generale può essere conferito soltanto alle disposizioni che vincolano i datori di lavoro e i lavoratori, conformemente all’articolo 323 del Codice delle obbligazioni[^5], o che sono state oggetto di una stipulazione conformemente all’articolo 323<sup>ter</sup> di detto Codice[^6].
+<sup>2</sup> Il carattere obbligatorio generale può essere conferito soltanto alle disposizioni che vincolano i datori di lavoro e i lavoratori, conformemente all’articolo 323 del Codice delle obbligazioni[^6], o che sono state oggetto di una stipulazione conformemente all’articolo 323<sup>ter</sup> di detto Codice[^7].
 
 <sup>3</sup> Il carattere obbligatorio generale non può essere conferito alle disposizioni che sottomettono le contestazioni al giudizio di tribunali arbitrali.
 
-### 2. In caso <br>di abusi
+### 2. In caso di abusi
 
-###### Art. 1a[^7]
+###### Art. 1a[^8]
 
-<sup>1</sup> Se constata che in un ramo o in una professione vengono ripetutamente e abusivamente offerti salari e durate di lavoro inferiori a quelli usuali per il luogo, il ramo o la professione, la Commissione tripartita di cui all’articolo 360*b* del Codice delle obbligazioni[^8] può, con il consenso delle parti contraenti, chiedere che venga conferito il carattere obbligatorio generale al contratto collettivo di lavoro valido per il ramo interessato.
+<sup>1</sup> Se constata che in un ramo o in una professione vengono ripetutamente e abusivamente offerti salari e durate di lavoro inferiori a quelli usuali per il luogo, il ramo o la professione, la Commissione tripartita di cui all’articolo 360*b* del Codice delle obbligazioni[^9] può, con il consenso delle parti contraenti, chiedere che venga conferito il carattere obbligatorio generale al contratto collettivo di lavoro valido per il ramo interessato.
 
 <sup>2</sup>
 
@@ -51,7 +53,7 @@ Il carattere obbligatorio generale può in tal caso essere conferito:
 - c. ai controlli paritetici;
 - d. alle sanzioni contro datori di lavoro e lavoratori inadempienti, in particolare alle pene convenzionali e all’addossamento delle spese dei controlli.
 
-## Condizioni <br>generali
+## Condizioni generali
 
 ###### Art. 2
 
@@ -60,17 +62,17 @@ Il conferimento del carattere obbligatorio generale è subordinato alle condizio
 - 1. esso dev’essere necessario, nel senso che se non fosse attuato i datori di lavoro e i lavoratori vincolati dal contratto collettivo sarebbero esposti a grave pregiudizio;
 - 2. esso non deve contrastare l’interesse generale e non deve ledere gl’interessi legittimi di altri rami economici o di altri circoli della popolazione. Entro i rami economici direttamente toccati esso deve inoltre tenere adeguato conto degli interessi di minoranza che risultano dalle diverse condizioni regionali e aziendali;
 - 3. i datori di lavoro e i lavoratori già vincolati dal contratto collettivo devono poter formare la maggioranza dei datori di lavoro e dei lavoratori che sarebbero vincolati dal contratto quando ad esso fosse conferita l’obbligatorietà generale. I datori di lavoro vincolati devono inoltre impiegare la maggioranza di tutti i lavoratori. Se circostanze particolari lo giustificano, si può eccezionalmente derogare all’esigenza che i lavoratori già vincolati abbiano a formare la maggioranza;
-- 3.<sup>bis</sup> in caso di istanza di conferimento dell’obbligatorietà generale ai sensi dell’articolo 1*a* i datori di lavoro vincolati dal contratto collettivo devono impiegare almeno il 50 per cento di tutti i lavoratori;[^9]
-- 4. il contratto collettivo non deve violare l’eguaglianza davanti alla legge né essere contrario alle disposizioni imperative del diritto federale o cantonale, riservato l’articolo 323<sup>quater</sup> del Codice delle obbligazioni[^10];
+- 3.<sup>bis</sup> in caso di istanza di conferimento dell’obbligatorietà generale ai sensi dell’articolo 1*a* i datori di lavoro vincolati dal contratto collettivo devono impiegare almeno il 50 per cento di tutti i lavoratori;[^10]
+- 4. il contratto collettivo non deve violare l’eguaglianza davanti alla legge né essere contrario alle disposizioni imperative del diritto federale o cantonale, riservato l’articolo 323<sup>quater</sup> del Codice delle obbligazioni[^11];
 - 5. il contratto collettivo non deve ledere la libertà d’associazione e in particolare il diritto di affiliarsi o no a un’associazione;
 - 6. le altre associazioni di datori di lavoro o di lavoratori, che dimostrano un interesse legittimo e offrono garanzie sufficienti per l’osservanza del contratto collettivo, devono potervi aderire a parità di diritti e di obblighi con le associazioni contraenti;
 - 7. singoli datori di lavoro o lavoratori non vincolati dal contratto collettivo devono poter affiliarsi alle associazioni contraenti o partecipare al contratto.
 
-## Condizioni <br>particolari
+## Condizioni particolari
 
 ###### Art. 3
 
-<sup>1</sup> Il carattere obbligatorio generale può essere conferito alle disposizioni concernenti casse di compensazione o altre istituzioni previste nell’articolo 323<sup>ter</sup> capoverso 1 lettera b del Codice delle obbligazioni[^11] soltanto se l’organizzazione di queste casse o istituzioni è disciplinata in modo soddisfacente e se ne è assicurata una gestione corretta.
+<sup>1</sup> Il carattere obbligatorio generale può essere conferito alle disposizioni concernenti casse di compensazione o altre istituzioni previste nell’articolo 323<sup>ter</sup> capoverso 1 lettera b del Codice delle obbligazioni[^12] soltanto se l’organizzazione di queste casse o istituzioni è disciplinata in modo soddisfacente e se ne è assicurata una gestione corretta.
 
 <sup>2</sup>
 
@@ -80,25 +82,29 @@ Il carattere obbligatorio generale può essere conferito alle disposizioni su i 
 - b. i contributi alle spese di controllo richiesti ai datori di lavoro e ai lavoratori non vincolati dal contratto collettivo non superano le quote date dalla ripartizione uniforme delle spese effettive fra tutti i datori di lavoro da una parte e fra tutti i lavoratori dall’altra;
 - c. le pene convenzionali sono destinate alla copertura delle spese di controllo e le eccedenze sono impiegate in modo adeguato e innanzitutto per gli scopi generali del ramo economico o della professione.
 
-## Effetti per <br>i datori di lavoro <br>e i lavoratori <br>non vincolati
+## Effetti per i datori di lavoro e i lavoratori non vincolati
 
 ###### Art. 4
 
-<sup>1</sup> Le disposizioni del contratto collettivo, previste all’articolo 323 del Codice delle obbligazioni[^12], e gli obblighi verso le parti contraenti, conformemente all’articolo 323<sup>ter</sup> capoverso 1 di detto Codice[^13] dei datori di lavoro e dei lavoratori vincolati si applicano pure ai datori di lavoro e ai lavoratori ai quali il campo di applicazione del contratto è esteso.
+<sup>1</sup> Le disposizioni del contratto collettivo, previste all’articolo 323 del Codice delle obbligazioni[^13], e gli obblighi verso le parti contraenti, conformemente all’articolo 323<sup>ter</sup> capoverso 1 di detto Codice[^14] dei datori di lavoro e dei lavoratori vincolati si applicano pure ai datori di lavoro e ai lavoratori ai quali il campo di applicazione del contratto è esteso.
 
 <sup>2</sup> Le disposizioni di un contratto collettivo dichiarato di carattere obbligatorio generale prevalgono su quelle di un contratto collettivo al quale il carattere obbligatorio generale non è stato conferito; sono riservate le derogazioni pattuite in favore dei lavoratori.
 
-## Effetti <br>per le parti <br>contraenti
+## Effetti per le parti contraenti
 
 ###### Art. 5
 
 <sup>1</sup> Nell’esecuzione del contratto collettivo, le parti contraenti devono trattare ugualmente i datori di lavoro e i lavoratori vincolati e quelli ai quali il campo d’applicazione del contratto è esteso.
 
-<sup>2</sup> Se disposizioni concernenti le casse di compensazione o altre istituzioni, di cui all’articolo 323<sup>ter</sup> capoverso 1 lettera *b* del Codice delle obbligazioni[^14], sono dichiarate di carattere obbligatorio generale, le casse o le istituzioni sono sottoposte alla sorveglianza dell’autorità competente. Questa deve vigilare che le casse o le istituzioni siano correttamente amministrate e a questo scopo può domandare agli amministratori ogni indicazione utile.
+<sup>2</sup> Se disposizioni concernenti le casse di compensazione o altre istituzioni, di cui all’articolo 323<sup>ter</sup> capoverso 1 lettera *b* del Codice delle obbligazioni[^15], sono dichiarate di carattere obbligatorio generale, le casse o le istituzioni sono sottoposte alla sorveglianza dell’autorità competente. Questa deve vigilare che le casse o le istituzioni siano correttamente amministrate e a questo scopo può domandare agli amministratori ogni indicazione utile.
 
-## Organo speciale <br>di controllo
+<sup>3</sup> Se disposizioni sui contributi ai sensi dell’articolo 3 capoverso 2 lettera b sono dichiarate di carattere obbligatorio generale, gli organi responsabili dell’esecuzione in comune secondo l’articolo 357*b* capoverso 1 del Codice delle obbligazioni sono tenuti ad autorizzare ogni datore di lavoro o lavoratore sottoposto al contratto collettivo di lavoro dichiarato di carattere obbligatorio generale che ne fa richiesta a consultare gratuitamente i conti annuali dettagliati relativi a questi contributi.[^16]
 
-###### Art. 6[^15]
+<sup>4</sup> Il conto annuale si compone del bilancio, del conto economico e dell’allegato.[^17]
+
+## Organo speciale di controllo
+
+###### Art. 6[^18]
 
 <sup>1</sup> I datori di lavoro e i lavoratori ai quali viene esteso il campo d’applicazione del contratto collettivo di lavoro possono chiedere in ogni momento all’autorità competente l’istituzione di uno speciale organo di controllo indipendente dalle parti contraenti al posto degli organi di controllo previsti nel contratto. Questo organo di controllo può essere anche istituito su richiesta delle parti contraenti, se un datore di lavoro che non fa parte del contratto si rifiuta di sottoporsi a un controllo dell’organo paritetico.
 
@@ -108,7 +114,7 @@ Il carattere obbligatorio generale può essere conferito alle disposizioni su i 
 
 # II. Competenza e procedura
 
-## Autorità <br>competente
+## Autorità competente
 
 ###### Art. 7
 
@@ -116,7 +122,7 @@ Il carattere obbligatorio generale può essere conferito alle disposizioni su i 
 
 <sup>2</sup> L’autorità designata dal Cantone è competente a conferire il carattere obbligatorio generale se l’estensione del campo d’applicazione tocca quel solo Cantone in tutto o in parte.
 
-## Domanda <br>di conferimento del carattere <br>obbligatorio<br>generale
+## Domanda di conferimento del carattere obbligatoriogenerale
 
 ###### Art. 8
 
@@ -146,7 +152,7 @@ Il carattere obbligatorio generale può essere conferito alle disposizioni su i 
 
 <sup>3</sup> Nessuna spesa può essere addossata all’oppositore.
 
-## Consultazione <br>di periti
+## Consultazione di periti
 
 ###### Art. 11
 
@@ -162,25 +168,25 @@ L’autorità competente domanda, prima di decidere, il parere di periti indipen
 
 <sup>3</sup> La risoluzione, debitamente motivata, deve essere notificata per iscritto alle parti e, in quanto essa le riguarda, alle persone che hanno fatto opposizione.
 
-<sup>4</sup> Il Dipartimento federale dell’economia, della formazione e della ricerca[^16] o l’autorità cantonale competente a conferire l’obbligatorietà generale devono, dopo ave sentito le parti, determinare in modo più preciso il campo d’applicazione che fosse apparso successivamente dubbio.
+<sup>4</sup> Il Dipartimento federale dell’economia, della formazione e della ricerca[^19] o l’autorità cantonale competente a conferire l’obbligatorietà generale devono, dopo ave sentito le parti, determinare in modo più preciso il campo d’applicazione che fosse apparso successivamente dubbio.
 
-## Approvazione della decisione cantonale che <br>conferisce <br>il carattere <br>obbligatorio generale
+## Approvazione della decisione cantonale che conferisce il carattere obbligatorio generale
 
 ###### Art. 13
 
-<sup>1</sup> Le decisioni cantonali che conferiscono il carattere obbligatorio generale sono valide soltanto se approvate dalla Confederazione[^17].
+<sup>1</sup> Le decisioni cantonali che conferiscono il carattere obbligatorio generale sono valide soltanto se approvate dalla Confederazione[^20].
 
 <sup>2</sup> L’approvazione è concessa se le condizioni per il conferimento sono adempiute e se la procedura è stata regolare.
 
 <sup>3</sup> La risoluzione, debitamente motivata deve essere comunicata per iscritto al Cantone e alle parti contraenti.
 
-<sup>4</sup> La Confederazione[^18] ritira la sua approvazione se successivamente risulta che le condizioni per il conferimento non erano o non sono più adempiute. È applicabile inoltre l’articolo 15 capoverso 2.
+<sup>4</sup> La Confederazione[^21] ritira la sua approvazione se successivamente risulta che le condizioni per il conferimento non erano o non sono più adempiute. È applicabile inoltre l’articolo 15 capoverso 2.
 
 ## Pubblicazione della decisione
 
 ###### Art. 14
 
-<sup>1</sup> Le decisioni che conferiscono il carattere obbligatorio generale e le disposizioni che ne sono oggetto devono essere pubblicate nelle lingue ufficiali delle regioni interessate. Le decisioni della Confederazione sono pubblicate nel Foglio federale e quelle dei Cantoni nei rispettivi Fogli ufficiali; le une e le altre devono essere menzionate nel Foglio ufficiale svizzero di commercio.[^19]
+<sup>1</sup> Le decisioni che conferiscono il carattere obbligatorio generale e le disposizioni che ne sono oggetto devono essere pubblicate nelle lingue ufficiali delle regioni interessate. Le decisioni della Confederazione sono pubblicate nel Foglio federale e quelle dei Cantoni nei rispettivi Fogli ufficiali; le une e le altre devono essere menzionate nel Foglio ufficiale svizzero di commercio.[^22]
 
 <sup>2</sup> L’abrogazione in virtù degli art. 17 e 18, dell’obbligatorietà generale, dev’essere pubblicata secondo le stesse norme.
 
@@ -190,7 +196,7 @@ L’autorità competente domanda, prima di decidere, il parere di periti indipen
 
 <sup>1</sup> Le spese di pubblicazione della domanda e della decisione sono sopportate dalle parti, che ne rispondono solidalmente; di regola, ciò vale parimente per le spese di perizia e altre.
 
-<sup>2</sup> Dopo la chiusura della procedura, l’autorità competente statuisce sulle spese e le ripartisce tra le parti. Le decisioni passate in giudicato concernenti tali spese sono sentenze esecutive secondo l’articolo 80 della legge federale dell’11 aprile 1889[^20] sulla esecuzione e sul fallimento.
+<sup>2</sup> Dopo la chiusura della procedura, l’autorità competente statuisce sulle spese e le ripartisce tra le parti. Le decisioni passate in giudicato concernenti tali spese sono sentenze esecutive secondo l’articolo 80 della legge federale dell’11 aprile 1889[^23] sulla esecuzione e sul fallimento.
 
 ## Modificazioni
 
@@ -200,7 +206,7 @@ L’autorità competente domanda, prima di decidere, il parere di periti indipen
 
 <sup>2</sup> Le parti devono comunicare immediatamente e per iscritto all’autorità competente ogni modificazione del contratto.
 
-## Cessazione della obbligatorietà <br>generale in caso <br>di fine anticipata del contratto
+## Cessazione della obbligatorietà generale in caso di fine anticipata del contratto
 
 ###### Art. 17
 
@@ -208,7 +214,7 @@ L’autorità competente domanda, prima di decidere, il parere di periti indipen
 
 <sup>2</sup> Le parti devono comunicare immediatamente e per iscritto all’autorità competente la disdetta o lo scioglimento del contratto. Se non lo fanno in tempo utile le disposizioni dichiarate di obbligatorietà generale rimangono in vigore fino a tanto che l’obbligatorietà non sia stata abrogata.
 
-## Cessazione della obbligatorietà generale a <br>domanda o d’ufficio
+## Cessazione della obbligatorietà generale a domanda o d’ufficio
 
 ###### Art. 18
 
@@ -218,45 +224,48 @@ L’autorità competente domanda, prima di decidere, il parere di periti indipen
 
 # III. Disposizioni finali
 
-###### Art. 19[^21]
+###### Art. 19[^24]
 
-## Designazione<br>delle autorità competenti
+## Designazione delle autorità competenti
 
 ###### Art. 20
 
 <sup>1</sup> I Cantoni designano le autorità competenti a pronunciare e ad abrogare l’obbligatorietà generale, ad applicare la procedura disciplinata negli articoli 8, 9, 10, 11, 14, 15, 16, 17 e 18, come pure a prendere le misure previste negli articoli 5 capoverso 2, e 6.
 
-<sup>2</sup> Se il conferimento dell’obbligatorietà generale è di competenza del Consiglio federale, della procedura e delle misure previste negli articoli 5 capoverso 2 e 6 è incaricata l’autorità competente[^22].[^23]
+<sup>2</sup> Se il conferimento dell’obbligatorietà generale è di competenza del Consiglio federale, della procedura e delle misure previste negli articoli 5 capoverso 2 e 6 è incaricata l’autorità competente[^25].[^26]
 
-## Entrata <br>in vigore
+## Entrata in vigore
 
 ###### Art. 21
 
 Il Consiglio federale fissa la data dell’entrata in vigore della presente legge.
 
-Data dell’entrata in vigore: 1° gennaio 1957[^24]
+Data dell’entrata in vigore: 1° gennaio 1957[^27]
 
-[^1]: [CS 1 3, RU 1976 2001]. A questa disp. corrisponde ora l’art. 110 della Cost. federale del 18 apr. 1999 (RS 101).
-[^2]: Nuovo testo giusta il n. 3 dell’all. alla LF dell’8 ott. 1999 sui lavoratori distaccati in Svizzera, in vigore dal 1° giu. 2004 (RU 2003 1370; FF 1999 5092).
-[^3]: FF 1954 I 253
-[^4]: Nuovo testo giusta il n. 3 dell’all. alla LF dell’8 ott. 1999 sui lavoratori distaccati in Svizzera, in vigore dal 1° giu. 2004 (RU 2003 1370; FF 1999 5092).
-[^5]: RS 220. All’art. cit., nel testo in vigore alla data della presente L (RU 1956 1658 art. 19), corrispondono ora gli art. 357 e 341 cpv. 1, nel testo del 25 giu. 1971.
-[^6]: RS 220. All’art. cit., nel testo in vigore alla data della presente L (RU 1956 1658 art. 19), corrisponde ora l’art. 357b, nel testo del 25 giu. 1971.
-[^7]: Introdotto dal n. 3 dell’all. alla LF dell’8 ott. 1999 sui lavoratori distaccati in Svizzera (RU 2003 1370; FF 1999 5092). Nuovo testo giusta la cifra I n. 1 della LF del 15 giu. 2012 (misure collaterali alla libera circolazione delle persone), in vigore dal 1° gen. 2013 (RU 2012 6703; FF 2012 3017).
-[^8]: RS 220
-[^9]: Introdotto dal n. 3 dell’all. alla LF dell’8 ott. 1999 sui lavoratori distaccati in Svizzera (RU 2003 1370; FF 1999 5092). Nuovo testo giusta l’art. 2 n. 3 del DF del 17 dic. 2004 che approva e traspone nel diritto svizzero, mediante revisione delle misure collaterali, il Prot. concluso con la CE e i suoi Stati membri relativo all’estensione dell’Acc. sulla libera circolazione delle persone ai nuovi Stati membri della CE, in vigore dal 1° apr. 2006 (RU 2006 979; FF 2004 5203 5863).
-[^10]: RS 220. All’art. cit., nel testo in vigore alla data della presente L (RU 1956 1658 art. 19), corrisponde ora l’art. 358, nel testo del 25 giu. 1971.
-[^11]: RS 220. Alla disp. cit., nel testo in vigore alla data della presente L (RU 1956 1658 art. 19), corrisponde ora l’art. 357b cpv. 1 lett. b, nel testo del 25 giu. 1971.
-[^12]: RS 220. All’art. cit., nel testo in vigore alla data della presente L (RU 1956 1658 art. 19), corrispondono ora gli art. 357 e 341 cpv. 1, nel testo del 25 giu. 1971.
-[^13]: RS 220. Alla disp. cit., nel testo in vigore alla data della presente L (RU 1956 1658 art. 19), corrisponde ora l’art. 357b cpv. 1, nel testo del 25 giu. 1971.
-[^14]: RS 220. Alla disp. cit., nel testo in vigore alla data della presente L (RU 1956 1658 art. 19), corrisponde ora l’art 357b, cpv. 1 lett. b, nel testo del 25 giu. 1971.
-[^15]: Nuovo testo giusta il n. 3 dell’all. alla LF dell’8 ott. 1999 sui lavoratori distaccati in Svizzera, in vigore dal 1° giu. 2004 (RU 2003 1370; FF 1999 5092).
-[^16]: Nuova espr. giusta la cifra I n. 4 dell’O del 15 giu. 2012 (Riorganizzazione dei dipartimenti), in vigore dal 1° gen. 2013 (RU 2012 3655).
-[^17]: Espressione modificata dalla cifra III della LF del 15 dic. 1989 conc. l’approvazione di atti legislativi dei Cantoni da parte della Confederazione, in vigore dal 1° feb. 1991 (RU 1991 362; FF 1988 II 1149).
-[^18]: Espressione modificata dalla cifra III della LF del 15 dic. 1989 conc. l’approvazione di atti legislativi dei Cantoni da parte della Confederazione, in vigore dal 1° feb. 1991 (RU 1991 362; FF 1988 II 1149).
-[^19]: Nuovo giusta il n. 2 dell’all. alla LF del 26 set. 2014, in vigore dal 1° gen. 2016 (RU 2015 3977; FF 2013 6069).
-[^20]: RS 281.1
-[^21]: Abrogato dalla cifra II art. 6 n. 9 della LF del 25 giu. 1971 (Contratto di lavoro), con effetto dal 1° gen. 1972 (RU 1971 1461; FF 1968 II 177).
-[^22]: Attualmente la Segreteria di Stato dell’economia (SECO).
-[^23]: Nuovo testo giusta il n. 3 dell’all. alla LF dell’8 ott. 1999 sui lavoratori distaccati in Svizzera, in vigore dal 1° lug. 2004 (RU 2003 1370; FF 1999 5092).
-[^24]: DCF del 29 dic. 1956.
+[^1]: Nuovo testo giusta la cifra I della LF del 26 set. 2025 (Consultazione dei conti annuali degli organi responsabili dell’esecuzione in comune), in vigore dal 1° giu. 2026 (RU 2026 138; FF 2025 125).
+[^2]: [CS 1 3, RU 1976 2001]. A questa disp. corrisponde ora l’art. 110 della Cost. federale del 18 apr. 1999 (RS 101).
+[^3]: Nuovo testo giusta il n. 3 dell’all. alla LF dell’8 ott. 1999 sui lavoratori distaccati in Svizzera, in vigore dal 1° giu. 2004 (RU 2003 1370; FF 1999 5092).
+[^4]: FF 1954 I 253
+[^5]: Nuovo testo giusta il n. 3 dell’all. alla LF dell’8 ott. 1999 sui lavoratori distaccati in Svizzera, in vigore dal 1° giu. 2004 (RU 2003 1370; FF 1999 5092).
+[^6]: RS 220. All’art. cit., nel testo in vigore alla data della presente L (RU 1956 1658 art. 19), corrispondono ora gli art. 357 e 341 cpv. 1, nel testo del 25 giu. 1971.
+[^7]: RS 220. All’art. cit., nel testo in vigore alla data della presente L (RU 1956 1658 art. 19), corrisponde ora l’art. 357b, nel testo del 25 giu. 1971.
+[^8]: Introdotto dal n. 3 dell’all. alla LF dell’8 ott. 1999 sui lavoratori distaccati in Svizzera (RU 2003 1370; FF 1999 5092). Nuovo testo giusta la cifra I n. 1 della LF del 15 giu. 2012 (misure collaterali alla libera circolazione delle persone), in vigore dal 1° gen. 2013 (RU 2012 6703; FF 2012 3017).
+[^9]: RS 220
+[^10]: Introdotto dal n. 3 dell’all. alla LF dell’8 ott. 1999 sui lavoratori distaccati in Svizzera (RU 2003 1370; FF 1999 5092). Nuovo testo giusta l’art. 2 n. 3 del DF del 17 dic. 2004 che approva e traspone nel diritto svizzero, mediante revisione delle misure collaterali, il Prot. concluso con la CE e i suoi Stati membri relativo all’estensione dell’Acc. sulla libera circolazione delle persone ai nuovi Stati membri della CE, in vigore dal 1° apr. 2006 (RU 2006 979; FF 2004 5203 5863).
+[^11]: RS 220. All’art. cit., nel testo in vigore alla data della presente L (RU 1956 1658 art. 19), corrisponde ora l’art. 358, nel testo del 25 giu. 1971.
+[^12]: RS 220. Alla disp. cit., nel testo in vigore alla data della presente L (RU 1956 1658 art. 19), corrisponde ora l’art. 357b cpv. 1 lett. b, nel testo del 25 giu. 1971.
+[^13]: RS 220. All’art. cit., nel testo in vigore alla data della presente L (RU 1956 1658 art. 19), corrispondono ora gli art. 357 e 341 cpv. 1, nel testo del 25 giu. 1971.
+[^14]: RS 220. Alla disp. cit., nel testo in vigore alla data della presente L (RU 1956 1658 art. 19), corrisponde ora l’art. 357b cpv. 1, nel testo del 25 giu. 1971.
+[^15]: RS 220. Alla disp. cit., nel testo in vigore alla data della presente L (RU 1956 1658 art. 19), corrisponde ora l’art 357b, cpv. 1 lett. b, nel testo del 25 giu. 1971.
+[^16]: Introdotto dalla cifra I della LF del 26 set. 2025 (Consultazione dei conti annuali degli organi responsabili dell’esecuzione in comune), in vigore dal 1° giu. 2026 (RU 2026 138; FF 2025 125).
+[^17]: Introdotto dalla cifra I della LF del 26 set. 2025 (Consultazione dei conti annuali degli organi responsabili dell’esecuzione in comune), in vigore dal 1° giu. 2026 (RU 2026 138; FF 2025 125).
+[^18]: Nuovo testo giusta il n. 3 dell’all. alla LF dell’8 ott. 1999 sui lavoratori distaccati in Svizzera, in vigore dal 1° giu. 2004 (RU 2003 1370; FF 1999 5092).
+[^19]: Nuova espr. giusta la cifra I n. 4 dell’O del 15 giu. 2012 (Riorganizzazione dei dipartimenti), in vigore dal 1° gen. 2013 (RU 2012 3655).
+[^20]: Espressione modificata dalla cifra III della LF del 15 dic. 1989 conc. l’approvazione di atti legislativi dei Cantoni da parte della Confederazione, in vigore dal 1° feb. 1991 (RU 1991 362; FF 1988 II 1149).
+[^21]: Espressione modificata dalla cifra III della LF del 15 dic. 1989 conc. l’approvazione di atti legislativi dei Cantoni da parte della Confederazione, in vigore dal 1° feb. 1991 (RU 1991 362; FF 1988 II 1149).
+[^22]: Nuovo giusta il n. 2 dell’all. alla LF del 26 set. 2014, in vigore dal 1° gen. 2016 (RU 2015 3977; FF 2013 6069).
+[^23]: RS 281.1
+[^24]: Abrogato dalla cifra II art. 6 n. 9 della LF del 25 giu. 1971 (Contratto di lavoro), con effetto dal 1° gen. 1972 (RU 1971 1461; FF 1968 II 177).
+[^25]: Attualmente la Segreteria di Stato dell’economia (SECO).
+[^26]: Nuovo testo giusta il n. 3 dell’all. alla LF dell’8 ott. 1999 sui lavoratori distaccati in Svizzera, in vigore dal 1° lug. 2004 (RU 2003 1370; FF 1999 5092).
+[^27]: DCF del 29 dic. 1956.
