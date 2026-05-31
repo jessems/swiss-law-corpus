@@ -3,8 +3,8 @@ jurisdiction: "SH"
 number: "412.100"
 title: "Einführungsgesetz zum Berufsbildungsgesetz"
 lang: "de"
-version: "2025-04-01"
-source: "https://rechtsbuch.sh.ch/api/de/texts_of_law/412.100/versions/1982/show_as_json"
+version: "2026-06-01"
+source: "https://rechtsbuch.sh.ch/api/de/texts_of_law/412.100/versions/2105/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14507"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Einführungsgesetz zum Berufsbildungsgesetz
 
-Vom 08.05.2006 (Stand 01.04.2025)
+Vom 08.05.2006 (Stand 01.06.2026)
 
 Der Kantonsrat Schaffhausen,
 
@@ -297,6 +297,17 @@ beschliesst:
 
 <sup>2</sup> Die Beiträge decken höchstens die ausgewiesenen Kosten.
 
+###### Art. 38a \* Spitalschulung
+
+<sup>1</sup> Besuchen Lernende der Sekundarstufe II mit stipendienrechtlichem Wohnsitz im Kanton Schaffhausen während eines längeren oder wiederkehrenden Spitalaufenthalts den Unterricht in einer Spitalschule, übernimmt der Kanton die Kosten für die Spitalschulung, sofern
+
+- a) das Angebot der Spitalschulung im Anhang zur Interkantonalen Spitalschulvereinbarung (ISV) aufgeführt ist und der Kanton Schaffhausen von diesem Angebot gemäss Anhang zur ISV Gebrauch macht oder
+- b) das entsprechende Spital bzw. die entsprechende Klinik auf der Spitalliste des Kantons Schaffhausen aufgeführt ist.
+
+<sup>2</sup> Es ist in jedem Fall vorgängig eine Kostengutsprache bei der Abteilung Ausbildungsbeiträge des Erziehungsdepartements einzuholen. Eine Kostengutsprache wird in der Regel für drei Monate erteilt und kann bei zureichenden Gründen für jeweils weitere drei Monate verlängert werden. In begründeten Fällen kann stattdessen eine Kostengutsprache für bis zu einem Jahr erteilt werden.
+
+<sup>3</sup> Der Vollzug obliegt der Abteilung Ausbildungsbeiträge des Erziehungsdepartements.
+
 ###### Art. 39 Höhere Berufsbildung
 
 <sup>1</sup> Der Kanton leistet den Anbietenden Beiträge an Angebote der höheren Berufsbildung.
@@ -469,6 +480,7 @@ Abl. 2006, S. 1423
 | 02.12.2024 | 01.04.2025 | Art. 41<sup>bis</sup> | eingefügt | Abl. 06.12.2024, S. 18, Abl. 28.03.2025, S. 10 |
 | 02.12.2024 | 01.04.2025 | Art. 46 | Titel geändert | Abl. 06.12.2024, S. 18, Abl. 28.03.2025, S. 10 |
 | 02.12.2024 | 01.04.2025 | Art. 46 Abs. 3 | eingefügt | Abl. 06.12.2024, S. 18, Abl. 28.03.2025, S. 10 |
+| 19.01.2026 | 01.06.2026 | Art. 38a | eingefügt | Abl. 23.1.2026, S. 12, Abl. 22.5.2026, S. 10 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -492,6 +504,7 @@ Abl. 2006, S. 1423
 | Art. 17 Abs. 4 | 10.07.2007 | 01.01.2008 | geändert | Abl. 2007, S. 1025 |
 | Art. 27 Abs. 3 | 10.07.2007 | 01.01.2008 | geändert | Abl. 2007, S. 1025 |
 | Art. 34 Abs. 1 | 10.07.2007 | 01.01.2008 | geändert | Abl. 2007, S. 1025 |
+| Art. 38a | 19.01.2026 | 01.06.2026 | eingefügt | Abl. 23.1.2026, S. 12, Abl. 22.5.2026, S. 10 |
 | Art. 39 Abs. 3 | 10.07.2007 | 01.01.2008 | geändert | Abl. 2007, S. 1025 |
 | Art. 41<sup>bis</sup> | 02.12.2024 | 01.04.2025 | eingefügt | Abl. 06.12.2024, S. 18, Abl. 28.03.2025, S. 10 |
 | Art. 46 | 02.12.2024 | 01.04.2025 | Titel geändert | Abl. 06.12.2024, S. 18, Abl. 28.03.2025, S. 10 |
