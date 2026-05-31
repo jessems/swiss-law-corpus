@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/359"
 title: "Asylverordnung 1 vom 11. August 1999 über Verfahrensfragen (Asylverordnung 1, AsylV 1)"
 short: "AsylV 1"
 lang: "de"
-version: "2026-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/359/20260101/de/xml/fedlex-data-admin-ch-eli-cc-1999-359-20260101-de-xml.xml"
+version: "2026-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/359/20260601/de/xml/fedlex-data-admin-ch-eli-cc-1999-359-20260601-de-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Asylverordnung 1*<br>*über Verfahrensfragen
 
 (Asylverordnung 1, AsylV 1)
 
-vom 11. August 1999 (Stand am 1. Januar 2026)
+vom 11. August 1999 (Stand am 1. Juni 2026)
 
 Der Schweizerische Bundesrat,
 
@@ -199,7 +199,7 @@ Das SEM kann die Einreise auch bewilligen, wenn:
 
 <sup>1</sup> Die für die Grenzkontrolle zuständige Behörde meldet dem SEM unverzüglich Asylgesuche, die in einem schweizerischen Flughafen eingereicht werden.
 
-<sup>2</sup> Das Eidgenössische Justiz- und Polizeidepartement (EJPD) erlässt in einer Verordnung Bestimmungen über den Betrieb von Unterkünften am Flughafen, insbesondere den Ort, an welchem sich die Asylsuchenden am Flughafen aufhalten, die Unterkunft, die Modalitäten der Zimmerbelegung, den Spaziergang im Freien und die Verwahrung von Gegenständen dieser Personen.[^49]
+<sup>2</sup> …[^49]
 
 <sup>3</sup> Das SEM kann eine Einreise aus humanitären Gründen bewilligen; dies gilt auch dann, wenn die Zuständigkeit der Schweiz für die Durchführung des Asylverfahrens aufgrund der Verordnung (EU) Nr. 604/2013 nicht feststeht.[^50]
 
@@ -232,9 +232,7 @@ Eine erhebliche Störung des Betriebs und der Sicherheit eines Zentrums des Bund
 
 ## 3. Abschnitt: Das erstinstanzliche Verfahren
 
-###### Art. 16[^56] Betrieb der Zentren des Bundes (Art. 24b Abs. 2 AsylG)
-
-Das EJPD erlässt in einer Verordnung Bestimmungen über den Betrieb der Zentren des Bundes, insbesondere über die Öffnungszeiten, das Zutrittsrecht, die Eintritts-, Aufenthalts- und Austrittsbedingungen, die Durchsuchungen der Asylsuchenden und die Verwahrung von Gegenständen der Asylsuchenden.
+###### Art. 16[^56]
 
 ###### Art. 16a[^57]
 
@@ -851,14 +849,14 @@ Anhang 3
 [^46]: Fassung gemäss Ziff. I 4 der V vom 22. Okt. 2008 (Schengen und Dublin), in Kraft seit 12. Dez. 2008 (AS 2008 5421).
 [^47]: Eingefügt durch Ziff. I 4 der V vom 22. Okt. 2008 (Schengen und Dublin (AS 2008 5421). Fassung gemäss Ziff. I 3 der V vom 12. Juni 2015 über die Anpassung von Verordnungen aufgrund von Neuerungen bezüglich des Dublin/Eurodac-Besitzstands, in Kraft seit 1. Juli 2015 (AS 2015 1849).
 [^48]: Fassung gemäss Ziff. I der V vom 24. Okt. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 5577).
-[^49]: Fassung gemäss Ziff. I der V vom 8. Juni 2018, in Kraft seit 1. März 2019 (AS 2018 2857).
+[^49]: Aufgehoben durch Ziff. I der V vom 6. Mai 2026, mit Wirkung seit 1. Juni 2026 (AS 2026 199).).
 [^50]: Fassung gemäss Ziff. I 3 der V vom 12. Juni 2015 über die Anpassung von Verordnungen aufgrund von Neuerungen bezüglich des Dublin/Eurodac-Besitzstands, in Kraft seit 1. Juli 2015 (AS 2015 1849).
 [^51]: eingefügt durch Ziff. I der V vom 8. Juni 2018, in Kraft seit 1. März 2019 (AS 2018 2857).
 [^52]: Fassung gemäss Ziff. I der V vom 8. Juni 2018, in Kraft seit 1. März 2019 (AS 2018 2857).
 [^53]: Fassung gemäss Ziff. I der V vom 8. Juni 2018, in Kraft seit 1. März 2019 (AS 2018 2857).
 [^54]: Fassung gemäss Ziff. I der V vom 8. Juni 2018, in Kraft seit 1. März 2019 (AS 2018 2857).
 [^55]: SR 142.20
-[^56]: Fassung gemäss Ziff. I der V vom 8. Juni 2018, in Kraft seit 1. März 2019 (AS 2018 2857).
+[^56]: Aufgehoben durch Ziff. I der V vom 6. Mai 2026, mit Wirkung seit 1. Juni 2026 (AS 2026 199).).
 [^57]: Eingefügt durch Ziff. I der V vom 24. Okt. 2007 (AS 2007 5577). Aufgehoben durch Ziff. I der V vom 8. Juni 2018, mit Wirkung seit 1. März 2019 (AS 2018 2857).
 [^58]: Eingefügt durch Ziff. I der V vom 4. Sept. 2013 (AS 2013 3065). Aufgehoben durch Ziff. I der V vom 8. Juni 2018, mit Wirkung seit 1. März 2019 (AS 2018 2857).
 [^59]: Fassung gemäss Ziff. I der V vom 19. Febr. 2020, in Kraft seit 1. April 2020 (AS 2020 913).
