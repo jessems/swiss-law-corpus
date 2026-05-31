@@ -3,8 +3,8 @@ jurisdiction: "OW"
 number: "851.11"
 title: "Verordnung zum Einführungsgesetz zum Krankenversicherungsgesetz"
 lang: "de"
-version: "2025-12-18"
-source: "https://gdb.ow.ch/api/de/texts_of_law/851.11/versions/1966/show_as_json"
+version: "2026-06-01"
+source: "https://gdb.ow.ch/api/de/texts_of_law/851.11/versions/1967/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12794"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>zum Einführungsgesetz zum Krankenversicherungsgesetz
 
 (EV KVG)
 
-vom 28.01.1999 (Stand 18.12.2025)
+vom 28.01.1999 (Stand 01.06.2026)
 
 Der Kantonsrat des Kantons Obwalden,
 
@@ -162,9 +162,9 @@ beschliesst:
 
 <sup>2</sup> Versicherte, welche keine Zugangsdaten erhalten haben, können diese bei der Vollzugsstelle verlangen. \*
 
-<sup>3</sup> Die ausgefüllten Anmelde- oder Antragsformulare sind zusammen mit den nötigen Unterlagen bis 31. Mai des Jahres, für das die Prämienverbilligung geltend gemacht wird, bei der zuständigen kantonalen Stelle einzureichen. \*
+<sup>3</sup> Der Antrag ist zusammen mit den nötigen Unterlagen bis 30. April des Jahres, für das die Prämienverbilligung geltend gemacht wird, bei der Vollzugsstelle einzureichen. Der Antrag kann auch in Papierform eingereicht werden. \*
 
-<sup>4</sup> Ebenfalls bis 31. Mai sind Anträge auf Prämienverbilligung nach der wirtschaftlichen Leistungsfähigkeit im Sinne von Art. 8 Abs. 4 dieser Verordnung einzureichen. Treten die genannten Ereignisse später ein, so können sie erst im Folgejahr berücksichtigt werden. \*
+<sup>4</sup> Ebenfalls bis 30. April sind Anträge auf Prämienverbilligung nach der wirtschaftlichen Leistungsfähigkeit im Sinne von Art. 8 Abs. 4 dieser Verordnung einzureichen. Treten die genannten Ereignisse später ein, so können sie erst im Folgejahr berücksichtigt werden. \*
 
 <sup>5</sup> … \*
 
@@ -340,7 +340,7 @@ geändert durch
 - Nachtrag zum Einführungsgesetz zum Krankenversicherungsgesetz vom 28. Juni 2019 (OGS 2019, 28), Botschaft und Vorlage des Regierungsrats vom 2. April 2019, Kantonsratssitzungen vom 23. Mai und 28. Juni 2019 (22.19.02), in Kraft seit 1. Januar 2020 (OGS 2019, 28),
 - Nachtrag vom 28. Juni 2019 (OGS 2019, 29), Botschaft und Vorlage des Regierungsrats vom 2. April 2019, Kantonsratssitzungen vom 23. Mai und 28. Juni 2019 (23.19.05), in Kraft seit 1. Januar 2020 (OGS 2019, 29),
 - Nachtrag zum Gesundheitsgesetz vom 25. Juni 2021 (OGS 2021, 23), Botschaft und Vorlage des Regierungsrats vom 9. März 2021), Kantonsratssitzungen vom 27. Mai und 25. Juni 2021 (22.21.01), Volksabstimmung vom 28. November 2021 (ABl 2021, 1747), in Kraft seit 1. Januar 2022 (OGS 2021, 41),
-- Nachtrag vom 20. März 2025, Botschaft und Vorlage des Regierungsrates vom 14. Januar 2025, Kantonsratssitzung vom 20. März 2025 (22.25.01 und 23.25.01), in Kraft seit 18. Dezember 2025 (OGS 2025, 33)
+- Nachtrag vom 20. März 2025, Botschaft und Vorlage des Regierungsrates vom 14. Januar 2025, Kantonsratssitzung vom 20. März 2025 (22.25.01 und 23.25.01), in Kraft seit 18. Dezember 2025 und 1. Juni 2026 (Art. 10 Abs. 3 und 4; OGS 2025, 33)
 
 Die Änderung der Verordnung durch den Nachtrag zum Einführungsgesetz zum Krankenversicherungsgesetz vom 28. Januar 2016 (OGS 2016, 9 und OGS 2016, 18 und 26) wurde an der Volksabstimmung vom 25. September 2016 (OGS 2016, 15, 52, 53 und 54) abgelehnt.
 
@@ -477,6 +477,8 @@ OGS 1999, 65
 | 20.03.2025 | 18.12.2025 | Art. 9 Abs. 2 | geändert | OGS 2025, 4 |
 | 20.03.2025 | 18.12.2025 | Art. 10 Abs. 1 | geändert | OGS 2025, 4 |
 | 20.03.2025 | 18.12.2025 | Art. 10 Abs. 2 | geändert | OGS 2025, 4 |
+| 20.03.2025 | 01.06.2026 | Art. 10 Abs. 3 | geändert | OGS 2025, 4 |
+| 20.03.2025 | 01.06.2026 | Art. 10 Abs. 4 | geändert | OGS 2025, 4 |
 | 20.03.2025 | 18.12.2025 | Art. 10 Abs. 6 | geändert | OGS 2025, 4 |
 | 20.03.2025 | 18.12.2025 | Art. 13 Abs. 1 | geändert | OGS 2025, 4 |
 | 20.03.2025 | 18.12.2025 | Art. 13 Abs. 2 | geändert | OGS 2025, 4 |
@@ -576,7 +578,9 @@ OGS 1999, 65
 | Art. 10 Abs. 2 | 25.04.2013 | 01.01.2014 | geändert | OGS 2013, 27 |
 | Art. 10 Abs. 2 | 20.03.2025 | 18.12.2025 | geändert | OGS 2025, 4 |
 | Art. 10 Abs. 3 | 25.04.2013 | 01.01.2014 | geändert | OGS 2013, 27 |
+| Art. 10 Abs. 3 | 20.03.2025 | 01.06.2026 | geändert | OGS 2025, 4 |
 | Art. 10 Abs. 4 | 25.04.2013 | 01.01.2014 | eingefügt | OGS 2013, 27 |
+| Art. 10 Abs. 4 | 20.03.2025 | 01.06.2026 | geändert | OGS 2025, 4 |
 | Art. 10 Abs. 5 | 25.04.2013 | 01.01.2014 | eingefügt | OGS 2013, 27 |
 | Art. 10 Abs. 5 | 28.06.2019 | 01.01.2020 | aufgehoben | OGS 2019, 29 |
 | Art. 10 Abs. 6 | 25.04.2013 | 01.01.2014 | eingefügt | OGS 2013, 27 |
