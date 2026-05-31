@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "321.4"
 title: "Verordnung über psychiatrische und psychologische Gutachten in Straf- und Zivilverfahren"
 lang: "de"
-version: "2019-03-01"
-source: "https://zh.odat.ch/cc/321.4-104.html"
+version: "2026-06-01"
+source: "https://zh.odat.ch/cc/321.4-133.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22516"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -49,8 +49,8 @@ Die Verordnung gilt für psychiatrische und psychologische Gutachten, die im Auf
 - a. zwei Vertretungen der Gerichte, wovon mindestens eine des Obergerichts,
 - b. einer Vertretung der Direktion der Justiz und des Innern,
 - c. einer Vertretung der Strafverfolgungsbehörden,
-- d. [^7] einer Vertretung des Geschäftsfeldes Medizin der Gesundheitsdirektion,
-- e. [^7] einer Vertretung des Amtes für Justizvollzug,
+- d. [^7] einer Vertretung des Amtes für Gesundheit,
+- e. [^8] einer Vertretung des Amtes für Justizvollzug,
 - f. einer Vertretung des Institutes für Rechtsmedizin der Universität Zürich,
 - g. zwei Vertretungen der ärztlichen Leitungen der forensisch-psychiatrischen Dienste der kantonalen psychiatrischen Kliniken,
 - h. einer Ärztin oder einem Arzt und einer psychologischen Psychotherapeutin oder einem psychologischen Psychotherapeuten, je mit Bewilligung zur selbstständigen Berufsausübung und mehrjähriger Erfahrung in der Gutachtenserstellung,
@@ -92,7 +92,7 @@ Das Obergericht führt das Sekretariat der Fachkommission.
 <sup>1</sup> Mitglieder der Fachkommission werden wie folgt entschädigt:
 
 - a. Angehörige eines öffentlichen Organs für Spesen,
-- b. andere Mitglieder gemäss § 55 Abs. 2 der Vollzugsverordnung zum Personalgesetz vom 19. Mai 1999[^8].
+- b. andere Mitglieder gemäss § 55 Abs. 2 der Vollzugsverordnung zum Personalgesetz vom 19. Mai 1999[^9].
 
 <sup>2</sup> Für besondere Aufträge an einzelne Mitglieder der Fachkommission, insbesondere für die Überprüfung der Qualität von Gutachten und die Durchführung von Weiterbildungsveranstaltungen, wird eine Entschädigung von Fr. 140 pro Stunde ausgerichtet und die Spesen werden vergütet.
 
@@ -102,7 +102,7 @@ Das Obergericht trägt die Kosten der Fachkommission und des Sekretariats.
 
 ###### § 9 Amtsgeheimnis
 
-Die Mitglieder der Kommission unterstehen dem Amtsgeheimnis im Sinne von § 51 des Personalgesetzes vom 27. September 1998[^9].
+Die Mitglieder der Kommission unterstehen dem Amtsgeheimnis im Sinne von § 51 des Personalgesetzes vom 27. September 1998[^10].
 
 # C. Sachverständigenverzeichnis
 
@@ -121,23 +121,32 @@ Die Mitglieder der Kommission unterstehen dem Amtsgeheimnis im Sinne von § 51 d
 
 <sup>3</sup> Die Eintragung kann innerhalb einer Art von Gutachten beschränkt werden.
 
-###### § 11 Eintragungsvoraussetzungen – a. Grundsatz
+###### § 11[^7] Eintragungsvoraussetzungen – a. Grundsatz
 
-<sup>1</sup> Die Eintragung in das Sachverständigenverzeichnis setzt voraus, dass die einzutragende Person[^5]
+<sup>1</sup> Die Eintragung in das Sachverständigenverzeichnis setzt bei Ärztinnen und Ärzten voraus, dass die einzutragende Person
 
 - a. über einen eidgenössischen oder eidgenössisch anerkannten ausländischen Facharzttitel für Psychiatrie und Psychotherapie verfügt und
 - b. eine Berufsausübungsbewilligung innehat oder einer Institution gemäss § 15 angehört.
 
-<sup>2</sup> Die einzutragende Person muss ausserdem über einen guten Leumund und die persönliche Eignung zur Sachverständigentätigkeit verfügen und ausreichende Erfahrung in der gutachterlichen Tätigkeit nachweisen.
+<sup>2</sup> Die Eintragung setzt bei Psychologinnen und Psychologen voraus, dass die einzutragende Person
 
-<sup>3</sup> Über ausreichende Erfahrung verfügt, wer zehn Gutachten erstellt hat, die den Richtlinien der Fachkommission und den Anforderungen der forensischen Lehre entsprechen.
+- a. im Psychologieberuferegister als Inhaberin oder Inhaber einer Bewilligung zur Ausübung der Psychotherapie eingetragen ist und
+- b. über das Zertifikat der Schweizerischen Gesellschaft für Forensische Psychiatrie (SGFP) «Forensische Psychologie SGFP» mit Schwerpunkt «Begutachtung im Strafrecht SGFP» verfügt.
 
-###### § 12[^5] b. Gutachten gemäss § 10 Abs. 2 lit. a
+<sup>3</sup> Die einzutragende Person muss ausserdem über einen guten Leumund und die persönliche Eignung zur Sachverständigentätigkeit verfügen und ausreichende Erfahrung in der gutachterlichen Tätigkeit nachweisen.
 
-<sup>1</sup> Die Eintragung in das Sachverständigenverzeichnis für die Erstellung von Gutachten gemäss § 10 Abs. 2 lit. a setzt zusätzlich zu den Voraussetzungen gemäss § 11 voraus, dass die einzutragende Person
+<sup>4</sup> Über ausreichende Erfahrung verfügt, wer zehn Gutachten erstellt hat, die den Richtlinien der Fachkommission und den Anforderungen der forensischen Lehre entsprechen.
 
-- a. in leitender Stellung in der forensischen Psychiatrie tätig ist oder über mindestens zehn Jahre Berufserfahrung in diesem Bereich verfügt,
-- b. über besondere forensische Qualifikationen verfügt, wie insbesondere das Zertifikat «Forensische Psychiatrie SGFP» der Schweizerischen Gesellschaft für Forensische Psychiatrie (SGFP), das Diploma of Advanced Studies in Forensic Science (DAS) «Forensic Risk Assessment» oder «Forensic Expert Assessment» der Universität Zürich oder gleichwertige von der Fachkommission anerkannte Qualifikationen,
+###### § 11a[^11] b. Ausnahme betreffend fürsorgerische Unterbringung
+
+Die Eintragung in das Sachverständigenverzeichnis für die Erstellung von Gutachten zur gerichtlichen Beurteilung der fürsorgerischen Unterbringung gemäss § 2 lit. d ist Fachärztinnen und Fachärzten gemäss § 11 Abs. 1 vorbehalten.
+
+###### § 12[^7] c. Gutachten zur Beurteilung komplexer Problemstellungen oder Risiken (§ 10 Abs. 2 lit. a)
+
+<sup>1</sup> Die Eintragung in das Sachverständigenverzeichnis für die Erstellung von Gutachten zur Beurteilung komplexer Problemstellungen oder Risiken setzt zusätzlich zu den Voraussetzungen gemäss § 11 voraus, dass die einzutragende Person
+
+- a. in leitender Stellung in der forensischen Psychiatrie oder forensischen Psychologie tätig ist oder über mindestens zehn Jahre Berufserfahrung in diesen Bereichen verfügt,
+- b. über besondere forensische Qualifikationen verfügt, wie insbesondere den FMH-Schwerpunkt «Forensische Psychiatrie und Psychotherapie» (Zertifikat «Forensische Psychiatrie SGFP») oder das Zertifikat «Forensische Psychologie SGFP» mit Schwerpunkt «Begutachtung im Strafrecht SGFP», oder gleichwertige von der Fachkommission anerkannte Qualifikationen,
 - c. mindestens fünf Gutachten im Sinne von § 10 Abs. 2 lit. a verfasst hat und
 - d. über vertiefte Kenntnisse des Straf- und Massnahmenvollzugs verfügt.
 
@@ -145,11 +154,9 @@ Die Mitglieder der Kommission unterstehen dem Amtsgeheimnis im Sinne von § 51 d
 
 <sup>3</sup> Eingetragene Sachverständige ohne ausreichende Berufserfahrung gemäss Abs. 1 lit. a, die aus ihrer leitenden Stellung ausscheiden, können der Fachkommission schriftlich die Aufrechterhaltung des Eintrags beantragen. Die Fachkommission legt im Einzelfall fest, welche Erfahrungs- und Eignungsnachweise zu erbringen sind, und entscheidet über die Aufrechterhaltung der Eintragung.
 
-###### § 12a[^10] c. Gutachten gemäss § 10 Abs. 2 lit. b
+###### § 12a[^7] d. Gutachten zur Beurteilung der Glaubhaftigkeit von Aussagen (§ 10 Abs. 2 lit. b)
 
-<sup>1</sup> Die Eintragung in das Sachverständigenverzeichnis für die Erstellung von Gutachten gemäss § 10 Abs. 2 lit. b setzt zusätzlich zu den gemäss § 11 genannten Voraussetzungen voraus, dass die einzutragende Person eine anerkannte Ausbildung in Aussagepsychologie abgeschlossen hat.
-
-<sup>2</sup> Für die Erstellung von Gutachten gemäss § 10 Abs. 2 lit. b können auch Psychologinnen und Psychologen in das Sachverständigenverzeichnis eingetragen werden, wenn sie gemäss § 25 Abs. 1 und 2 des Gesundheitsgesetzes vom 2. April 2007[^11] über eine Bewilligung des Kantons Zürich zur Ausübung der Psychotherapie in eigener fachlicher Verantwortung verfügen bzw. ohne Bewilligung dazu berechtigt sind.
+Die Eintragung in das Sachverständigenverzeichnis für die Erstellung von Gutachten zur Beurteilung der Glaubhaftigkeit von Aussagen setzt für Fachärztinnen und Fachärzte gemäss § 11 Abs. 1 und für Psychologinnen und Psychologen gemäss § 11 Abs. 2 lit. a zusätzlich zu den Anforderungen gemäss § 11 Abs. 3 und 4 voraus, dass die einzutragende Person eine anerkannte Ausbildung in Aussagepsychologie abgeschlossen hat.
 
 ###### § 13 Kandidatur
 
@@ -179,7 +186,7 @@ Die Mitglieder der Kommission unterstehen dem Amtsgeheimnis im Sinne von § 51 d
 
 ###### § 15 b. Angehörige von Institutionen
 
-<sup>1</sup> Chefärztinnen und Chefärzte, leitende Ärztinnen und Ärzte, hauptamtlich im forensisch-psychiatrischen Bereich tätige Oberärztinnen und Oberärzte der psychiatrischen Kliniken und Polikliniken im Kanton Zürich gemäss der Zürcher Spitalliste Psychiatrie können auf Antrag unabhängig vom formellen Nachweis der Voraussetzungen gemäss § 11 Abs. 2 und 3 in das Sachverständigenverzeichnis eingetragen werden, wenn sie sich zur Übernahme entsprechender Gutachtensaufträge bereit erklären.[^5]
+<sup>1</sup> Chefärztinnen und Chefärzte, leitende Ärztinnen und Ärzte, hauptamtlich im forensisch-psychiatrischen Bereich tätige Oberärztinnen und Oberärzte und in entsprechenden Funktionen tätige Psychologinnen und Psychologen der psychiatrischen Kliniken und Polikliniken im Kanton Zürich gemäss der Zürcher Spitalliste Psychiatrie können auf Antrag unabhängig vom formellen Nachweis der Voraussetzungen gemäss § 11 Abs. 3 und 4 in das Sachverständigenverzeichnis eingetragen werden, wenn sie sich zur Übernahme entsprechender Gutachtensaufträge bereit erklären.[^7]
 
 <sup>2</sup> Für die Eintragung in das Sachverständigenverzeichnis gemäss § 10 Abs. 2 lit. a und b müssen sie alle Voraussetzungen gemäss §§ 11– 12 a nachweisen.[^5]
 
@@ -321,11 +328,13 @@ Den Mitarbeitenden des Instituts für Rechtsmedizin, die über einen Facharzttit
 [^4]: LS 331.
 [^5]: Fassung gemäss RRB vom 26. November 2014 und Beschluss des Obergerichts vom 3. Dezember 2014 (OS 70, 9; ABl 2014-12-12). In Kraft seit 1. April 2015.
 [^6]: SR 311.0.
-[^7]: Fassung gemäss RRB vom 24. Oktober 2018 und Beschluss des Obergerichts vom 5. Dezember 2018 (OS 74, 92; ABl 2018-11-02). In Kraft seit 1. März 2019.
-[^8]: LS 177.111.
-[^9]: LS 177.10.
-[^10]: Eingefügt durch RRB vom 26. November 2014 und Beschluss des Obergerichts vom 3. Dezember 2014 (OS 70, 9; ABl 2014-12-12). In Kraft seit 1. April 2015.
-[^11]: LS 810.1.
+[^7]: Fassung gemäss RRB vom 19. November 2025 und Beschluss des Obergerichts vom 4. März 2026 (OS 81, 135; ABl 2026-03-20). In Kraft seit 1. Juni 2026.
+[^8]: Fassung gemäss RRB vom 24. Oktober 2018 und Beschluss des Obergerichts vom 5. Dezember 2018 (OS 74, 92; ABl 2018-11-02). In Kraft seit 1. März 2019.
+[^9]: LS 177.111.
+[^10]: LS 177.10.
+[^11]: Eingefügt durch RRB vom 19. November 2025 und Beschluss des Obergerichts vom 4. März 2026 (OS 81, 135; ABl 2026-03-20). In Kraft seit 1. Juni 2026.
 [^12]: LS 175.2.
 [^13]: LS 211.12.
-[^14]: Fassung gemäss RRB vom 5. Februar 2014 und Beschluss des Obergerichts vom 5. März 2014 (OS 69, 185; ABl 2014-02-14). In Kraft seit 1. Mai 2014.
+[^14]: LS 810.1.
+[^15]: Fassung gemäss RRB vom 5. Februar 2014 und Beschluss des Obergerichts vom 5. März 2014 (OS 69, 185; ABl 2014-02-14). In Kraft seit 1. Mai 2014.
+[^16]: Eingefügt durch RRB vom 26. November 2014 und Beschluss des Obergerichts vom 3. Dezember 2014 (OS 70, 9; ABl 2014-12-12). In Kraft seit 1. April 2015.
