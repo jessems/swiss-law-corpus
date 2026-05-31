@@ -1,21 +1,21 @@
 ---
 jurisdiction: "FR"
 number: "16.1"
-title: "Gesetz über die Haftung der Gemeinwesen und ihrer Amtsträger"
+title: "Gesetz über die Haftung der Gemeinwesen und ihrer Amtsträgerinnen und Amtsträger"
 lang: "fr"
-version: "2026-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/16.1/versions/8274/show_as_json"
+version: "2026-06-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/16.1/versions/8597/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5829"
 format: "lexwork"
 ---
 
 16.1
 
-Loi sur la responsabilité civile des collectivités publiques et de leurs agents
+Loi sur la responsabilité civile des collectivités publiques et de leurs agents et agentes
 
 (LResp)
 
-du 16.09.1986 (version entrée en vigueur le 01.01.2026)
+du 16.09.1986 (version entrée en vigueur le 01.06.2026)
 
 Le Grand Conseil du canton de Fribourg
 
@@ -33,8 +33,8 @@ Décrète:
 
 <sup>1</sup> La présente loi régit:
 
-- a) la responsabilité des collectivités publiques pour le préjudice que leurs agents causent d'une manière illicite à autrui dans l'exercice de leurs fonctions;
-- b) la responsabilité de l'agent pour le dommage qu'il cause à la collectivité publique en violant ses devoirs de fonction.
+- a) la responsabilité des collectivités publiques pour le préjudice que leurs agents et agentes causent d'une manière illicite à autrui dans l'exercice de leurs fonctions;
+- b) la responsabilité de l'agent ou de l'agente pour le dommage qu'il ou elle cause à la collectivité publique en violant ses devoirs de fonction.
 
 <sup>2</sup> Elle régit aussi la réparation du préjudice causé à autrui par certains actes licites.
 
@@ -48,9 +48,9 @@ Décrète:
 
 <sup>2</sup> Sont également considérés comme collectivités publiques au sens de la présente loi les établissements de droit public dotés de la personnalité juridique.
 
-###### Art. 3 Agents
+###### Art. 3 Agents et agentes
 
-<sup>1</sup> Sont des agents au sens de la présente loi:
+<sup>1</sup> Sont des agents ou agentes au sens de la présente loi:
 
 - a) les membres des autorités, des organes et des commissions des collectivités publiques;
 - b) les membres du personnel de ces collectivités, qu'ils aient un statut de droit public ou un statut de droit privé;
@@ -58,7 +58,7 @@ Décrète:
 
 ###### Art. 4 Réserve du droit fédéral
 
-<sup>1</sup> La présente loi ne s'applique pas aux prétentions du tiers lésé lorsque la responsabilité des collectivités publiques ou de leurs agents est régie par le droit fédéral. La procédure est régie par le code de procédure civile et la loi sur la justice.
+<sup>1</sup> La présente loi ne s'applique pas aux prétentions du tiers lésé lorsque la responsabilité des collectivités publiques ou de leurs agents et agentes est régie par le droit fédéral. La procédure est régie par le code de procédure civile et la loi sur la justice.
 
 ###### Art. 5 Réserve du droit cantonal
 
@@ -68,21 +68,21 @@ Décrète:
 
 ###### Art. 6 Principes
 
-<sup>1</sup> Les collectivités publiques répondent du préjudice que leurs agents causent d'une manière illicite à autrui dans l'exercice de leurs fonctions.
+<sup>1</sup> Les collectivités publiques répondent du préjudice que leurs agents et agentes causent d'une manière illicite à autrui dans l'exercice de leurs fonctions.
 
-<sup>2</sup> Le lésé ne peut faire valoir aucune prétention contre l'agent.
+<sup>2</sup> La personne lésée ne peut faire valoir aucune prétention contre l'agent ou l'agente.
 
-<sup>3</sup> La responsabilité de la collectivité est exclue lorsque le lésé n'a pas fait usage des moyens de droit qui étaient à sa disposition pour s'opposer à l'acte ou à l'omission préjudiciable.
+<sup>3</sup> La responsabilité de la collectivité est exclue lorsque la personne lésée n'a pas fait usage des moyens de droit qui étaient à sa disposition pour s'opposer à l'acte ou à l'omission préjudiciable.
 
 ###### Art. 7 Réparation morale
 
 <sup>1</sup> Si les circonstances le justifient, la victime de lésions corporelles ou, en cas de mort d'homme, la famille a droit à une indemnité équitable à titre de réparation morale.
 
-<sup>2</sup> Celui qui subit une autre atteinte illicite à sa personnalité a aussi droit à une indemnité, pour autant que la gravité de l'atteinte le justifie et que l'auteur ne lui ait pas donné satisfaction autrement. Un autre mode de réparation peut être substitué ou ajouté à l'allocation de cette indemnité.
+<sup>2</sup> Celui ou celle qui subit une autre atteinte illicite à sa personnalité a aussi droit à une indemnité, pour autant que la gravité de l'atteinte le justifie et que l'auteur‑e ne lui ait pas donné satisfaction autrement. Un autre mode de réparation peut être substitué ou ajouté à l'allocation de cette indemnité.
 
 ###### Art. 8 Préjudice causé par des actes licites
 
-<sup>1</sup> Celui qui subit un préjudice résultant de mesures de police prises pour parer à un état de nécessité a droit à une indemnité si l'équité le justifie.
+<sup>1</sup> Celui ou celle qui subit un préjudice résultant de mesures de police prises pour parer à un état de nécessité a droit à une indemnité si l'équité le justifie.
 
 <sup>2</sup> Les dispositions d'autres lois prévoyant ou excluant expressément une indemnisation en cas d'actes licites sont réservées.
 
@@ -90,21 +90,21 @@ Décrète:
 
 <sup>1</sup> Pour le surplus, les dispositions du code des obligations s'appliquent, en particulier à la détermination du préjudice et à la fixation de l'indemnité.
 
-# 3 Responsabilité de l'agent envers la collectivité publique
+# 3 Responsabilité de l'agent ou de l'agente envers la collectivité publique
 
 ###### Art. 10 Dommage direct
 
-<sup>1</sup> L'agent répond envers la collectivité publique du dommage qu'il lui cause directement en violant intentionnellement ou par négligence grave ses devoirs de fonction.
+<sup>1</sup> L'agent ou l'agente répond envers la collectivité publique du dommage qu'il ou elle lui cause directement en violant intentionnellement ou par négligence grave ses devoirs de fonction.
 
 ###### Art. 11 Dommage indirect
 
-<sup>1</sup> La collectivité publique qui a réparé, en application de la présente loi ou d'une autre loi, le préjudice causé à un tiers dispose d'une action récursoire contre l'agent qui a causé le préjudice en violant intentionnellement ou par négligence grave ses devoirs de fonction.
+<sup>1</sup> La collectivité publique qui a réparé, en application de la présente loi ou d'une autre loi, le préjudice causé à un tiers dispose d'une action récursoire contre l'agent ou l'agente qui a causé le préjudice en violant intentionnellement ou par négligence grave ses devoirs de fonction.
 
-<sup>2</sup> Ce droit subsiste même après la cessation des rapports qui lient l'agent à la collectivité.
+<sup>2</sup> Ce droit subsiste même après la cessation des rapports qui lient l'agent ou l'agente à la collectivité.
 
 ###### Art. 12 Responsabilité plurale
 
-<sup>1</sup> Lorsque plusieurs agents ont causé ensemble un préjudice, ils en répondent envers la collectivité publique solidairement en cas de dol ou proportionnellement à leur faute en cas de négligence grave.
+<sup>1</sup> Lorsque plusieurs agents ou agentes ont causé ensemble un préjudice, ils en répondent envers la collectivité publique solidairement en cas de dol ou proportionnellement à leur faute en cas de négligence grave.
 
 <sup>2</sup> Les membres d'un organe collégial sont présumés avoir souscrit à l'acte préjudiciable, sauf preuve du contraire.
 
@@ -122,11 +122,11 @@ Décrète:
 - d) au Conseil d'Etat, s'agissant de prétentions d'un établissement cantonal contre les membres de l'un de ses organes;
 - e) au conseil communal, s'agissant de prétentions d'un établissement communal contre les membres de l'un de ses organes.
 
-<sup>2</sup> La décision du Grand Conseil est définitive. Les autres décisions rendues en application de l'alinéa 1 sont sujettes à un recours auprès du Tribunal cantonal et seuls la collectivité publique lésée et l'agent concerné ont qualité pour recourir.
+<sup>2</sup> La décision du Grand Conseil est définitive. Les autres décisions rendues en application de l'alinéa 1 sont sujettes à un recours auprès du Tribunal cantonal et seuls la collectivité publique lésée et l'agent ou l'agente concerné‑e ont qualité pour recourir.
 
 ###### Art. 15 Décisions sur les prétentions – Procédure devant le Grand Conseil
 
-<sup>1</sup> Lorsqu'il appartient au Grand Conseil de statuer, une commission entend l'agent et recueille les renseignements qu'elle estime nécessaires.
+<sup>1</sup> Lorsqu'il appartient au Grand Conseil de statuer, une commission entend l'agent ou l'agente et recueille les renseignements qu'elle estime nécessaires.
 
 <sup>2</sup> Le Grand Conseil statue au bulletin secret après avoir entendu le rapport de la commission.
 
@@ -154,7 +154,7 @@ Décrète:
 
 ###### Art. 20 Prétentions d'un tiers – Demande d'indemnité
 
-<sup>1</sup> Le lésé doit faire valoir par écrit:
+<sup>1</sup> La personne lésée doit faire valoir par écrit:
 
 - a) auprès du Conseil d'Etat, ses prétentions contre l'Etat qui dépassent le montant de 10 000 francs, et auprès des Directions du Conseil d'Etat ses prétentions d'un montant inférieur;
 - b) auprès du conseil communal ou du comité de direction, ses prétentions contre la commune ou l'association de communes;
@@ -168,9 +168,9 @@ Décrète:
 
 ###### Art. 20a Prétentions d'un tiers – Décision
 
-<sup>1</sup> L'organe saisi doit rendre sa décision par écrit dans le délai de douze mois à compter du jour où le lésé a fait valoir sa prétention. Ce délai peut exceptionnellement être dépassé, notamment si des preuves doivent être administrées.
+<sup>1</sup> L'organe saisi doit rendre sa décision par écrit dans le délai de douze mois à compter du jour où la personne lésée a fait valoir sa prétention. Ce délai peut exceptionnellement être dépassé, notamment si des preuves doivent être administrées.
 
-<sup>2</sup> Si l'organe saisi entend rejeter totalement ou partiellement la demande ou ne pas entrer en matière, il en indique le motif au lésé et lui fixe un délai pour se déterminer.
+<sup>2</sup> Si l'organe saisi entend rejeter totalement ou partiellement la demande ou ne pas entrer en matière, il en indique le motif à la personne lésée et lui fixe un délai pour se déterminer.
 
 ###### Art. 21 Prétentions d'un tiers – Recours
 
@@ -180,41 +180,39 @@ Décrète:
 
 <sup>1</sup> La légalité d'une décision et d'un jugement ne peut pas être revue dans une procédure en responsabilité lorsqu'une autorité de recours a statué à titre définitif sur la décision ou le jugement.
 
-###### Art. 23 Prétentions d'un tiers – Information et intervention de l'agent
+###### Art. 23 Prétentions d'un tiers – Information et intervention de l'agent ou de l'agente
 
-<sup>1</sup> La collectivité publique informe l'agent par écrit dès qu'un lésé fait valoir une prétention, puis, le cas échéant, dès qu'un recours est interjeté.
+<sup>1</sup> La collectivité publique informe l'agent ou l'agente par écrit dès qu'une personne lésée fait valoir une prétention, puis, le cas échéant, dès qu'un recours est interjeté.
 
-<sup>2</sup> L'agent a le droit de se constituer intervenant dans la procédure.
+<sup>2</sup> L'agent ou l'agente a le droit de se constituer intervenant dans la procédure.
 
 ###### Art. 23a Prétentions d'un tiers – Transaction
 
-<sup>1</sup> Si la demande d'indemnité semble fondée dans son principe, l'organe saisi et le lésé s'efforcent de transiger.
+<sup>1</sup> Si la demande d'indemnité semble fondée dans son principe, l'organe saisi et la personne lésée s'efforcent de transiger.
 
 <sup>2</sup> La transaction peut également porter sur des points externes au litige, dans la mesure où ils servent au règlement à l'amiable.
 
 <sup>3</sup> La transaction a les effets d'une décision entrée en force.
 
-###### Art. 24 Péremption – Prétention du tiers
+###### Art. 24 Prescription – Prétention d'un tiers
 
-<sup>1</sup> La responsabilité de la collectivité publique s'éteint si le lésé ne fait pas valoir sa prétention auprès d'elle:
+<sup>1</sup> Les actions en responsabilité civile contre les collectivités publiques se prescrivent conformément aux dispositions du code des obligations sur les actes illicites.
 
-- a) dans le délai d'un an à compter du jour où il a eu connaissance du préjudice et de la collectivité débitrice;
-- b) au plus tard, dans le délai de dix ans dès le jour où le fait préjudiciable s'est produit.
+- a) …
+- b) …
 
-<sup>2</sup> …
+<sup>2</sup> Le dépôt d'une demande écrite auprès d'une autorité mentionné à l'article 20 interrompt la prescription.
 
-###### Art. 24a Responsabilité civile médicale – Prescription
+###### Art. 24a …
 
-<sup>1</sup> L'article 24 de la présente loi n'est pas applicable aux actions en responsabilité civile médicale dirigées contre les établissements hospitaliers publics, qui se prescrivent conformément à l'article 60 du code des obligations.
+###### Art. 25 Prescription – Prétention de la collectivité publique
 
-###### Art. 25 Péremption – Prétention de la collectivité publique
+<sup>1</sup> La prétention de la collectivité publique se prescrit:
 
-<sup>1</sup> La prétention de la collectivité publique se périme:
+- a) en cas de dommage direct (art. 10), par trois ans dès le jour où l'organe compétent selon les articles 13 et 14 a connu le dommage et son auteur‑e et, dans tous les cas, par dix ans dès l'acte dommageable de l'agent ou de l'agente ou, en cas de mort d'homme ou de lésions corporelles, par vingt ans;
+- b) en cas de dommage indirect (art. 11), par trois ans dès le jour où la collectivité s'est engagée à réparer ou a été condamnée à le faire par jugement définitif et, dans tous les cas, par dix ans dès l'acte dommageable de l'agent ou de l'agente.
 
-- a) en cas de dommage direct (art. 10), par un an dès le jour où l'organe compétent selon les articles 13 et 14 a connu le dommage et son auteur et, dans tous les cas, par dix ans dès l'acte dommageable de l'agent;
-- b) en cas de dommage indirect (art. 11), par un an dès le jour où la collectivité s'est engagée à réparer ou a été condamnée à le faire par jugement définitif et, dans tous les cas, par dix ans dès l'acte dommageable de l'agent.
-
-###### Art. 26 Péremption – Suspension des délais
+###### Art. 26 Prescription – Suspension des délais
 
 <sup>1</sup> Les délais prévus aux articles 24 et 25 sont suspendus pendant la durée d'une procédure pénale ou disciplinaire introduite sur la base du même état de fait.
 
@@ -358,17 +356,73 @@ BL/AGS 1986 f 252 / d 258
 | 02.09.2025 | Art. 20 al. 1, d) | modifié | 01.01.2026 | 2025_068 |
 | 02.09.2025 | Art. 20 al. 1, e) | introduit | 01.01.2026 | 2025_068 |
 | 02.09.2025 | Art. 24a | introduit | 01.01.2026 | 2025_068 |
+| 26.03.2026 | Titre de l'acte | modifié | 01.06.2026 | 2026_029 |
+| 26.03.2026 | Art. 1 al. 1, a) | modifié | 01.06.2026 | 2026_029 |
+| 26.03.2026 | Art. 1 al. 1, b) | modifié | 01.06.2026 | 2026_029 |
+| 26.03.2026 | Art. 3 | titre modifié | 01.06.2026 | 2026_029 |
+| 26.03.2026 | Art. 3 al. 1 | modifié | 01.06.2026 | 2026_029 |
+| 26.03.2026 | Art. 4 al. 1 | modifié | 01.06.2026 | 2026_029 |
+| 26.03.2026 | Art. 6 al. 1 | modifié | 01.06.2026 | 2026_029 |
+| 26.03.2026 | Art. 6 al. 2 | modifié | 01.06.2026 | 2026_029 |
+| 26.03.2026 | Art. 6 al. 3 | modifié | 01.06.2026 | 2026_029 |
+| 26.03.2026 | Art. 7 al. 1 | modifié | 01.06.2026 | 2026_029 |
+| 26.03.2026 | Art. 7 al. 2 | modifié | 01.06.2026 | 2026_029 |
+| 26.03.2026 | Art. 8 al. 1 | modifié | 01.06.2026 | 2026_029 |
+| 26.03.2026 | Section 3 | modifié | 01.06.2026 | 2026_029 |
+| 26.03.2026 | Art. 10 al. 1 | modifié | 01.06.2026 | 2026_029 |
+| 26.03.2026 | Art. 11 al. 1 | modifié | 01.06.2026 | 2026_029 |
+| 26.03.2026 | Art. 11 al. 2 | modifié | 01.06.2026 | 2026_029 |
+| 26.03.2026 | Art. 12 al. 1 | modifié | 01.06.2026 | 2026_029 |
+| 26.03.2026 | Art. 14 al. 2 | modifié | 01.06.2026 | 2026_029 |
+| 26.03.2026 | Art. 15 al. 1 | modifié | 01.06.2026 | 2026_029 |
+| 26.03.2026 | Art. 20 al. 1 | modifié | 01.06.2026 | 2026_029 |
+| 26.03.2026 | Art. 20a al. 1 | modifié | 01.06.2026 | 2026_029 |
+| 26.03.2026 | Art. 20a al. 2 | modifié | 01.06.2026 | 2026_029 |
+| 26.03.2026 | Art. 23 | titre modifié | 01.06.2026 | 2026_029 |
+| 26.03.2026 | Art. 23 al. 1 | modifié | 01.06.2026 | 2026_029 |
+| 26.03.2026 | Art. 23 al. 2 | modifié | 01.06.2026 | 2026_029 |
+| 26.03.2026 | Art. 23a al. 1 | modifié | 01.06.2026 | 2026_029 |
+| 26.03.2026 | Art. 24 | titre modifié | 01.06.2026 | 2026_029 |
+| 26.03.2026 | Art. 24 al. 1 | modifié | 01.06.2026 | 2026_029 |
+| 26.03.2026 | Art. 24 al. 1, a) | abrogé | 01.06.2026 | 2026_029 |
+| 26.03.2026 | Art. 24 al. 1, b) | abrogé | 01.06.2026 | 2026_029 |
+| 26.03.2026 | Art. 24 al. 2 | révisé totalement | 01.06.2026 | 2026_029 |
+| 26.03.2026 | Art. 24a | abrogé | 01.06.2026 | 2026_029 |
+| 26.03.2026 | Art. 25 | titre modifié | 01.06.2026 | 2026_029 |
+| 26.03.2026 | Art. 25 al. 1 | modifié | 01.06.2026 | 2026_029 |
+| 26.03.2026 | Art. 25 al. 1, a) | modifié | 01.06.2026 | 2026_029 |
+| 26.03.2026 | Art. 25 al. 1, b) | modifié | 01.06.2026 | 2026_029 |
+| 26.03.2026 | Art. 26 | titre modifié | 01.06.2026 | 2026_029 |
 
 # Tableau des modifications – Par article
 
 | Elément touché | Type de modification | Adoption | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | Acte | acte de base | 16.09.1986 | 01.01.1987 | BL/AGS 1986 f 252 / d 258 |
+| Titre de l'acte | modifié | 26.03.2026 | 01.06.2026 | 2026_029 |
+| Art. 1 al. 1, a) | modifié | 26.03.2026 | 01.06.2026 | 2026_029 |
+| Art. 1 al. 1, b) | modifié | 26.03.2026 | 01.06.2026 | 2026_029 |
+| Art. 3 | titre modifié | 26.03.2026 | 01.06.2026 | 2026_029 |
+| Art. 3 al. 1 | modifié | 26.03.2026 | 01.06.2026 | 2026_029 |
 | Art. 4 | modifié | 19.12.2014 | 01.07.2015 | 2014_103 |
+| Art. 4 al. 1 | modifié | 26.03.2026 | 01.06.2026 | 2026_029 |
+| Art. 6 al. 1 | modifié | 26.03.2026 | 01.06.2026 | 2026_029 |
+| Art. 6 al. 2 | modifié | 26.03.2026 | 01.06.2026 | 2026_029 |
+| Art. 6 al. 3 | modifié | 26.03.2026 | 01.06.2026 | 2026_029 |
+| Art. 7 al. 1 | modifié | 26.03.2026 | 01.06.2026 | 2026_029 |
+| Art. 7 al. 2 | modifié | 26.03.2026 | 01.06.2026 | 2026_029 |
+| Art. 8 al. 1 | modifié | 26.03.2026 | 01.06.2026 | 2026_029 |
+| Section 3 | modifié | 26.03.2026 | 01.06.2026 | 2026_029 |
+| Art. 10 al. 1 | modifié | 26.03.2026 | 01.06.2026 | 2026_029 |
+| Art. 11 al. 1 | modifié | 26.03.2026 | 01.06.2026 | 2026_029 |
+| Art. 11 al. 2 | modifié | 26.03.2026 | 01.06.2026 | 2026_029 |
+| Art. 12 al. 1 | modifié | 26.03.2026 | 01.06.2026 | 2026_029 |
 | Art. 13 | modifié | 25.09.1991 | 01.01.1992 | BL/AGS 1991 f 448 / d 455 |
 | Art. 13 | modifié | 08.01.2008 | 01.01.2008 | 2008_001 |
 | Art. 13 | modifié | 19.12.2014 | 01.07.2015 | 2014_103 |
 | Art. 14 | modifié | 19.12.2014 | 01.07.2015 | 2014_103 |
+| Art. 14 al. 2 | modifié | 26.03.2026 | 01.06.2026 | 2026_029 |
+| Art. 15 al. 1 | modifié | 26.03.2026 | 01.06.2026 | 2026_029 |
 | Art. 17 | modifié | 25.09.1991 | 01.01.1992 | BL/AGS 1991 f 448 / d 455 |
 | Art. 17 | modifié | 08.01.2008 | 01.01.2008 | 2008_001 |
 | Art. 17 | modifié | 09.10.2008 | 01.01.2009 | 2008_118 |
@@ -380,15 +434,33 @@ BL/AGS 1986 f 252 / d 258
 | Art. 18 al. 3 | introduit | 02.09.2025 | 01.01.2026 | 2025_068 |
 | Art. 19 | abrogé | 25.09.1991 | 01.01.1992 | BL/AGS 1991 f 448 / d 455 |
 | Art. 20 | modifié | 19.12.2014 | 01.07.2015 | 2014_103 |
+| Art. 20 al. 1 | modifié | 26.03.2026 | 01.06.2026 | 2026_029 |
 | Art. 20 al. 1, d) | modifié | 02.09.2025 | 01.01.2026 | 2025_068 |
 | Art. 20 al. 1, e) | introduit | 02.09.2025 | 01.01.2026 | 2025_068 |
 | Art. 20a | introduit | 19.12.2014 | 01.07.2015 | 2014_103 |
+| Art. 20a al. 1 | modifié | 26.03.2026 | 01.06.2026 | 2026_029 |
+| Art. 20a al. 2 | modifié | 26.03.2026 | 01.06.2026 | 2026_029 |
 | Art. 21 | modifié | 25.09.1991 | 01.01.1992 | BL/AGS 1991 f 448 / d 455 |
 | Art. 21 | modifié | 19.12.2014 | 01.07.2015 | 2014_103 |
 | Art. 23 | modifié | 19.12.2014 | 01.07.2015 | 2014_103 |
+| Art. 23 | titre modifié | 26.03.2026 | 01.06.2026 | 2026_029 |
+| Art. 23 al. 1 | modifié | 26.03.2026 | 01.06.2026 | 2026_029 |
+| Art. 23 al. 2 | modifié | 26.03.2026 | 01.06.2026 | 2026_029 |
 | Art. 23a | introduit | 19.12.2014 | 01.07.2015 | 2014_103 |
+| Art. 23a al. 1 | modifié | 26.03.2026 | 01.06.2026 | 2026_029 |
 | Art. 24 | modifié | 19.12.2014 | 01.07.2015 | 2014_103 |
+| Art. 24 | titre modifié | 26.03.2026 | 01.06.2026 | 2026_029 |
+| Art. 24 al. 1 | modifié | 26.03.2026 | 01.06.2026 | 2026_029 |
+| Art. 24 al. 1, a) | abrogé | 26.03.2026 | 01.06.2026 | 2026_029 |
+| Art. 24 al. 1, b) | abrogé | 26.03.2026 | 01.06.2026 | 2026_029 |
+| Art. 24 al. 2 | révisé totalement | 26.03.2026 | 01.06.2026 | 2026_029 |
 | Art. 24a | introduit | 02.09.2025 | 01.01.2026 | 2025_068 |
+| Art. 24a | abrogé | 26.03.2026 | 01.06.2026 | 2026_029 |
+| Art. 25 | titre modifié | 26.03.2026 | 01.06.2026 | 2026_029 |
+| Art. 25 al. 1 | modifié | 26.03.2026 | 01.06.2026 | 2026_029 |
+| Art. 25 al. 1, a) | modifié | 26.03.2026 | 01.06.2026 | 2026_029 |
+| Art. 25 al. 1, b) | modifié | 26.03.2026 | 01.06.2026 | 2026_029 |
+| Art. 26 | titre modifié | 26.03.2026 | 01.06.2026 | 2026_029 |
 | Art. 42 | modifié | 19.12.2014 | 01.07.2015 | 2014_103 |
 | Art. 43 | modifié | 19.12.2014 | 01.07.2015 | 2014_103 |
 
