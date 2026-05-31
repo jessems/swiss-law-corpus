@@ -3,8 +3,8 @@ jurisdiction: "SH"
 number: "410.100"
 title: "Schulgesetz"
 lang: "de"
-version: "2023-04-01"
-source: "https://rechtsbuch.sh.ch/api/de/texts_of_law/410.100/versions/1873/show_as_json"
+version: "2026-06-01"
+source: "https://rechtsbuch.sh.ch/api/de/texts_of_law/410.100/versions/2104/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14283"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Schulgesetz
 
-Vom 27.04.1981 (Stand 01.04.2023)
+Vom 27.04.1981 (Stand 01.06.2026)
 
 Der Grosse Rat des Kantons Schaffhausen,
 
@@ -521,7 +521,7 @@ beschliesst:
 
 <sup>1</sup> Der Kantonsrat kann durch Dekret Einrichtungen beschliessen oder Vereinbarungen mit bestehenden Organisationen treffen, die der Mittelschulbildung für Berufstätige dienen[^15]. \*
 
-## 3.7 Die Sonderschulen
+## 3.7 Die Sonderschulen und die Spitalschulung \*
 
 ###### Art. 52 Aufgabe
 
@@ -538,6 +538,22 @@ beschliesst:
 <sup>2</sup> Die Schaffhauser Sonderschulen stellen im Rahmen eines Leistungsauftrages ein breit gefächertes Schulungs-, Therapie-, Förderungs- und Betreuungsangebot zur Verfügung, das die Bedürfnisse aller nach diesem Gesetz berechtigten Kinder im schul- sowie vor- und nachschulpflichtigen Alter bis zum vollendeten 20. Lebensjahr so weit wie möglich berücksichtigt. Das Angebot ist im Sinne von Art. 10 dieses Gesetzes grundsätzlich unentgeltlich und steht allen Kindern offen, die im Kanton üblicherweise schulpflichtig sind.
 
 <sup>3</sup> Der Kanton stellt die Erfüllung von Bedürfnissen, welche die Schaffhauser Sonderschulen nicht abdecken, durch den Abschluss von Vereinbarungen mit anderen Schulträgern nach Art. 15a oder durch die Übernahme der Kosten auswärtiger Institutionen sicher.
+
+###### Art. 52b \* Spitalschulung
+
+<sup>1</sup> Die Spitalschulung dient der Erziehung und Bildung von Kindern und Jugendlichen der Primar- und Sekundarstufe I, welche während mindestens sieben Tagen hospitalisiert sind oder sich über einen längeren Zeitraum wiederkehrend und geplant für jeweils weniger als sieben Tage im Spital aufhalten.
+
+<sup>2</sup> Der Kanton ist zuständig für die Spitalschulung.
+
+<sup>3</sup> Der Vollzug obliegt der Abteilung Aufsicht Sonderschulung und Therapien des Erziehungsdepartements. Sie erlässt Richtlinien zum Verfahren.
+
+<sup>4</sup> Für Spitalschulungen auf der Sekundarstufe II gelten die Bestimmungen des Einführungsgesetzes zum Berufsbildungsgesetz.
+
+###### Art. 52c \* Einzelunterricht vor oder nach einer Spitalschulung
+
+<sup>1</sup> Ist ein Schulbesuch vor oder nach einer Spitalschulung während mindestens vier Wochen aus medizinischen Gründen nicht möglich, organisiert der Schulträger einen Einzelunterricht. Der Kanton beteiligt sich an den Besoldungskosten der Lehrperson gemäss Kostenteiler in Art. 92 Abs. 1 Schulgesetz.
+
+<sup>2</sup> Der Einzelunterricht setzt eine ärztliche Bestätigung betreffend die Notwendigkeit sowie die Genehmigung der Abteilung Aufsicht Sonderschulung und Therapien voraus.
 
 ## 3.8 Fortbildungsunterricht, Erwachsenenbildung und Elternschulung
 
@@ -735,6 +751,16 @@ beschliesst:
 ###### Art. 81a \* Beitragsvereinbarungen
 
 <sup>1</sup> Der Regierungsrat kann im Geltungsbereich dieses Gesetzes sowie im nachobligatorischen Schulbereich mit anderen Kantonen oder Schulträgern über den Besuch von Schulen und über die Leistungen an die Betriebskosten Vereinbarungen abschliessen.
+
+###### Art. 81b \* Spitalschulung
+
+<sup>1</sup> Die Kosten für die Spitalschulung werden vom Kanton getragen, soweit sie nicht durch anderweitige Beiträge gedeckt sind. Es ist vorgängig eine Kostengutsprache beim Erziehungsdepartement einzuholen, sofern im Rahmen einer Vereinbarung keine generelle Zahlungsbereitschaft erklärt wurde.
+
+<sup>2</sup> Eine allfällige Kostengutsprache wird in der Regel für drei Monate erteilt und kann bei zureichenden Gründen für jeweils weitere drei Monate verlängert werden. In begründeten Fällen kann stattdessen eine Kostengutsprache für bis zu einem Jahr erteilt werden.
+
+<sup>3</sup> Die Gemeinde, in der das Kind üblicherweise die Schulpflicht erfüllen würde, beteiligt sich vorbehältlich Abs. 4 an den Kosten in der Höhe eines Schulgeldes nach Art. 91 dieses Gesetzes. Das Erziehungsdepartement setzt diesen Beitrag fest.
+
+<sup>4</sup> Werden für ein Kind zeitgleich eine Sonderschulung und eine Spitalschulung finanziert, so entfällt der Gemeindebeitrag gemäss Abs. 3.
 
 ###### Art. 82 Fahrtkosten
 
@@ -1013,6 +1039,10 @@ Abl. 1981 S. 829
 | 20.06.2022 | 01.04.2023 | Art. 15 | aufgehoben | Abl. 2022 S. 1157, 2023, S. 583 |
 | 20.06.2022 | 01.04.2023 | Art. 31 | aufgehoben | Abl. 2022 S. 1157, 2023, S. 583 |
 | 20.06.2022 | 01.04.2023 | Art. T4 | eingefügt | Abl. 2022 S. 1157, 2023, S. 583 |
+| 19.01.2026 | 01.06.2026 | Titel 3.7 | geändert | Abl. 23.1.2026, S. 12, Abl. 22.5.2026, S. 10 |
+| 19.01.2026 | 01.06.2026 | Art. 52b | eingefügt | Abl. 23.1.2026, S. 12, Abl. 22.5.2026, S. 10 |
+| 19.01.2026 | 01.06.2026 | Art. 52c | eingefügt | Abl. 23.1.2026, S. 12, Abl. 22.5.2026, S. 10 |
+| 19.01.2026 | 01.06.2026 | Art. 81b | eingefügt | Abl. 23.1.2026, S. 12, Abl. 22.5.2026, S. 10 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -1079,9 +1109,12 @@ Abl. 1981 S. 829
 | Art. 48 | 17.06.2002 | 01.01.2003 | totalrevidiert | Abl. 2002, S. 1917 |
 | Art. 50 Abs. 1, c) | 17.05.2004 | 01.09.2004 | geändert | Abl. 2004, S. 707, S. 1263 |
 | Art. 51 Abs. 1 | 17.05.2004 | 01.09.2004 | geändert | Abl. 2004, S. 707, S. 1263 |
+| Titel 3.7 | 19.01.2026 | 01.06.2026 | geändert | Abl. 23.1.2026, S. 12, Abl. 22.5.2026, S. 10 |
 | Art. 52 Abs. 2 | 12.12.2016 | 01.08.2017 | geändert | Abl. 2016, S. 2027, 2017, S. 560 |
 | Art. 52 Abs. 3 | 05.11.1990 | 01.01.1991 | geändert | Abl. 1991, S. 117 |
 | Art. 52a | 19.01.2004 | 01.01.2005 | eingefügt | Abl. 2004, S. 1317, S. 1320 |
+| Art. 52b | 19.01.2026 | 01.06.2026 | eingefügt | Abl. 23.1.2026, S. 12, Abl. 22.5.2026, S. 10 |
+| Art. 52c | 19.01.2026 | 01.06.2026 | eingefügt | Abl. 23.1.2026, S. 12, Abl. 22.5.2026, S. 10 |
 | Art. 53 Abs. 1 | 17.05.2004 | 01.09.2004 | geändert | Abl. 2004, S. 707, S. 1263 |
 | Art. 53 Abs. 2, b) | 20.01.2014 | 01.08.2014 | geändert | Abl. 2014, S. 131, S. 856 |
 | Titel 3.9 | 02.12.2019 | 01.08.2020 | aufgehoben | Abl. 2019, S. 2043, 2020, S. 857 |
@@ -1127,6 +1160,7 @@ Abl. 1981 S. 829
 | Art. 80 Abs. 2 | 02.12.2019 | 01.08.2020 | geändert | Abl. 2019, S. 2043, 2020, S. 857 |
 | Art. 81 | 19.01.2004 | 01.01.2005 | totalrevidiert | Abl. 2004, S. 1317, S. 1320 |
 | Art. 81a | 20.02.1995 | 01.08.1995 | totalrevidiert | Abl. 1995, S. 901 |
+| Art. 81b | 19.01.2026 | 01.06.2026 | eingefügt | Abl. 23.1.2026, S. 12, Abl. 22.5.2026, S. 10 |
 | Art. 84 | 20.01.2014 | 01.08.2014 | totalrevidiert | Abl. 2014, S. 131, S. 856 |
 | Art. 85 | 27.09.1993 | 01.05.1994 | totalrevidiert | Abl. 1994, S. 275 |
 | Art. 85 Abs. 1 | 15.12.2009 | 01.02.2010 | geändert | Abl. 2009, S. 1922 |
