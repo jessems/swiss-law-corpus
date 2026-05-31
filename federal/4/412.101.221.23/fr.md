@@ -4,8 +4,8 @@ sr: "412.101.221.23"
 eli: "https://fedlex.data.admin.ch/eli/cc/2009/819"
 title: "Ordonnance du SEFRI du 30 octobre 2009 sur la formation professionnelle initiale de mouleuse/mouleur avec certificat fédéral de capacité (CFC)"
 lang: "fr"
-version: "2026-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/819/20260101/fr/xml/fedlex-data-admin-ch-eli-cc-2009-819-20260101-fr-xml.xml"
+version: "2026-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/819/20260601/fr/xml/fedlex-data-admin-ch-eli-cc-2009-819-20260601-fr-xml.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordonnance du SEFRI <br>sur la formation professionnelle initiale <br>de mouleuse/mouleur avec certificat fédéral de capacité (CFC)[^1]*
 
-du 30 octobre 2009 (État le 1<sup>er</sup> janvier 2026)
+du 30 octobre 2009 (État le 1<sup>er</sup> juin 2026)
 
 | 30905 | Mouleuse CFC/Mouleur CFC Formenbauerin EFZ/Formenbauer EFZ Costruttrice di modelli e stampi AFC/ Costruttore di modelli e stampi AFC |
 |---|---|
@@ -94,13 +94,13 @@ Lors de la troisième et de la quatrième année, la formation approfondie compr
 
 # Section 4 Parts assumées par les différents lieux de formation et langue d’enseignement
 
-###### Art. 5 Parts assumées par les différents lieux de formation
+###### Art. 5[^13] Parts assumées par les différents lieux de formation
 
-<sup>1</sup> La formation à la pratique professionnelle s’étend sur toute la durée de la formation professionnelle initiale, en moyenne à raison de 3 jours et demi par semaine.
+<sup>1</sup> La formation à la pratique professionnelle en entreprise s’étend sur toute la durée de la formation professionnelle initiale, en moyenne à raison de 3 jours par semaine.
 
-<sup>2</sup> L’enseignement obligatoire dispensé à l’école professionnelle comprend 2120 périodes d’enseignement. Parmi celles-ci, 200 périodes sont consacrées à l’enseignement du sport.[^13]
+<sup>2</sup> L’enseignement obligatoire dispensé à l’école professionnelle comprend 2480 périodes d’enseignement. Parmi celles-ci, 240 périodes sont consacrées à l’enseignement du sport.
 
-<sup>3</sup> Les cours interentreprises comprennent au total 26 jours de cours au minimum et 30 au maximum, à raison de 8 heures de cours par jour. Durant le dernier semestre de la formation professionnelle initiale, aucun cours interentreprises n’a lieu.
+<sup>3</sup> Les cours interentreprises comprennent 26 jours de cours, à raison de 8 heures de cours par jour. Aucun cours interentreprises ne doit avoir lieu durant le dernier se-mestre de la formation professionnelle initiale.
 
 ###### Art. 6 Langue d’enseignement
 
@@ -211,8 +211,8 @@ L’examen final porte sur les domaines de qualification ci-après selon les mod
   - 2. l’examen concerne la compétence b4 de la formation de base, les compétences S1 et S2 et une autre compétence acquise durant la formation approfondie,
   - 3. la personne en formation doit montrer qu’elle est à même d’exécuter les tâches demandées dans les règles de l’art et en fonction des besoins et de la situation,
   - 4. le dossier de formation et les documents relatifs aux cours interentreprises peuvent être utilisés comme aides;
-- b. connaissances professionnelles d’une durée de 4 à 5 heures. Ce domaine de qualification est évalué vers la fin de la formation professionnelle initiale. La personne en formation subit un examen écrit;
-- c. culture générale. Ce domaine de qualification est régi par l’ordonnance du SEFRI du 9 avril 2025[^36] concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^37].
+- b.[^36] connaissances professionnelles d’une durée d’une heure; ce domaine de qualification est évalué vers la fin de la formation professionnelle initiale; la personne en formation subit un examen écrit;
+- c. culture générale. Ce domaine de qualification est régi par l’ordonnance du SEFRI du 9 avril 2025[^37] concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^38].
 
 <sup>3</sup> Dans chaque domaine de qualification, deux experts aux examens au moins évaluent les prestations.
 
@@ -222,8 +222,8 @@ L’examen final porte sur les domaines de qualification ci-après selon les mod
 
 La procédure de qualification avec examen final est réussie si:
 
-- a.[^38] la note du domaine de qualification «travail pratique» est supérieure ou égale à 4, et
-- b.[^39] …
+- a.[^39] la note du domaine de qualification «travail pratique» est supérieure ou égale à 4, et
+- b.[^40] …
 - c. la note globale est supérieure ou égale à 4.
 
 <sup>2</sup>
@@ -231,7 +231,7 @@ La procédure de qualification avec examen final est réussie si:
 La note d’expérience correspond à la moyenne, arrondie à une note entière ou à une demi-note, des notes ci-après:
 
 - a. la moyenne, arrondie à une note entière ou à une demi-note, des huit notes du domaine d’enseignement «mécanique» figurant dans les bulletins semestriels;
-- b.[^40] la moyenne, arrondie à une note entière ou à une demi-note, des huit notes du domaine d’enseignement «moulage» figurant dans les bulletins semestriels.[^41]
+- b.[^41] la moyenne, arrondie à une note entière ou à une demi-note, des huit notes du domaine d’enseignement «moulage» figurant dans les bulletins semestriels.[^42]
 
 <sup>3</sup>
 
@@ -240,7 +240,7 @@ La note globale correspond à la moyenne, arrondie à la première décimale, de
 - a. travail pratique: 40 %;
 - b. connaissances professionnelles: 20 %;
 - c. culture générale: 20 %;
-- d. note d’expérience: 20 %.[^42]
+- d. note d’expérience: 20 %.[^43]
 
 ###### Art. 17 Répétitions
 
@@ -256,8 +256,8 @@ La note globale correspond à la moyenne, arrondie à la première décimale, de
 
 Pour le calcul de la note globale, les notes sont pondérées de la manière suivante:
 
-- a.[^43] …
-- b.[^44] travail pratique: 50 %;
+- a.[^44] …
+- b.[^45] travail pratique: 50 %;
 - c. connaissances professionnelles: 30 %;
 - d. culture générale: 20 %.
 
@@ -267,16 +267,16 @@ Pour le calcul de la note globale, les notes sont pondérées de la manière sui
 
 <sup>1</sup> La personne qui a réussi une procédure de qualification reçoit le certificat fédéral de capacité (CFC).
 
-<sup>2</sup> Le CFC autorise ses titulaires à porter le titre légalement protégé de «mouleuse CFC»/«mouleur CFC».[^45]
+<sup>2</sup> Le CFC autorise ses titulaires à porter le titre légalement protégé de «mouleuse CFC»/«mouleur CFC».[^46]
 
 <sup>3</sup>
 
-Si le CFC a été obtenu selon la procédure de qualification avec examen final, le bulletin de notes mentionne:[^46]
+Si le CFC a été obtenu selon la procédure de qualification avec examen final, le bulletin de notes mentionne:[^47]
 
 - a. la note globale;
-- b.[^47] les notes de chaque domaine de qualification de l’examen final et, sous réserve de l’art. 18, al. 1, la note d’expérience.
+- b.[^48] les notes de chaque domaine de qualification de l’examen final et, sous réserve de l’art. 18, al. 1, la note d’expérience.
 
-# Section 10[^48] Développement de la qualité et organisation
+# Section 10[^49] Développement de la qualité et organisation
 
 ###### Art. 20
 
@@ -314,8 +314,8 @@ Elle est notamment chargée des tâches suivantes:
 
 Sont abrogés:
 
-- a. le règlement du 20 février 1998 concernant l’apprentissage et l’examen de fin d’apprentissage de modeleur technique qualifié[^49];
-- b. le programme d’enseignement professionnel du 20 février 1998 pour les modeleurs techniques qualifiés[^50].
+- a. le règlement du 20 février 1998 concernant l’apprentissage et l’examen de fin d’apprentissage de modeleur technique qualifié[^50];
+- b. le programme d’enseignement professionnel du 20 février 1998 pour les modeleurs techniques qualifiés[^51].
 
 <sup>2</sup> L’approbation du règlement du 16 avril 1997 concernant les cours d’introduction pour les modeleurs techniques qualifiés est révoquée.
 
@@ -325,19 +325,29 @@ Sont abrogés:
 
 <sup>2</sup> Si elles en font la demande, les personnes qui répètent jusqu’au 31 décembre 2015 l’examen de fin d’apprentissage de modeleur technique qualifié verront leurs prestations appréciées selon l’ancien droit.
 
-###### Art. 22a[^51] Dispositions transitoires relatives à la modification du 22 février 2016
+###### Art. 22a[^52] Dispositions transitoires relatives à la modification du 22 février 2016
 
 <sup>1</sup> Les personnes qui ont commencé leur formation avant la modification du 22 février 2016 l’achèvent selon l’ancien droit.
 
 <sup>2</sup> Si elles en font la demande, les personnes qui répètent jusqu’au 31 décembre 2021 l’examen de fin d’apprentissage de mouleur CFC verront leurs prestations appréciées selon l’ancien droit.
 
-###### Art. 22b[^52] Dispositions transitoires relatives à la modification 1<sup>er</sup> juin 2021
+###### Art. 22b[^53] Dispositions transitoires relatives à la modification 1<sup>er</sup> juin 2021
 
 <sup>1</sup> Les personnes qui ont commencé leur formation de mouleur CFC avant l’entrée en vigueur de la modification du 1<sup>er</sup> juin 2021 l’achèvent selon l’ancien droit, mais au plus tard le 31 décembre 2026.
 
 <sup>2</sup> Les candidats qui répètent la procédure de qualification avec examen final de mouleur CFC jusqu’au 31 décembre 2026 voient leurs prestations appréciées selon l’ancien droit. Sur demande écrite, ils sont évalués selon le nouveau droit.
 
 <sup>3</sup> Les modifications des dispositions relatives aux procédures de qualification, au certificat et au titre (art. 14 à 19) sont applicables au 1<sup>er</sup> janvier 2025.
+
+###### Art. 22c[^54] Dispositions transitoires relatives à la modification du 30 avril 2026
+
+<sup>1</sup> La modification des dispositions relatives aux procédures de qualification, au certificat et au titre (art. 15, al. 2, let. b) est applicable au 1<sup>er</sup> janvier 2030.
+
+<sup>2</sup> Les personnes qui ont commencé leur formation de mouleur CFC avant l’entrée en vigueur de la modification du 1<sup>er</sup> juin 2026 l’achèvent selon l’ancien droit, pour autant qu’elles l’achèvent avant le 31 décembre 2031.
+
+<sup>3</sup> Les personnes qui, après l’entrée en vigueur de la modification du 1<sup>er</sup> juin 2026, commencent une formation raccourcie se terminant avant la première application de la modification des dispositions relatives aux procédures de qualification, au certificat et au titre (al. 1) la suivent et l’achèvent selon l’ancien droit, pour autant qu’elles l’achèvent avant le 31 décembre 2031.
+
+<sup>4</sup> Les candidats qui se sont présentés à la procédure de qualification avec examen final de mouleur CFC selon l’ancien droit et qui la répètent jusqu’au 31 décembre 2031 voient leurs prestations appréciées selon l’ancien droit.
 
 ###### Art. 23 Entrée en vigueur
 
@@ -359,7 +369,7 @@ Sont abrogés:
 [^10]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 1er juin 2021, en vigueur depuis le 1er juil. 2021 (RO 2021 343).
 [^11]: Nouvelle teneur selon le ch. II 91 de l’O du SEFRI du 24 nov. 2017 concernant la mod. d’O sur la formation relative à l’interdiction d’effectuer des travaux dangereux, en vigueur depuis le 1er janv. 2018 (RO 2017 7331).
 [^12]: Le renvoi a été adapté en application de l’art. 12, al. 2, de la L du 18 juin 2004 sur les publications officielles (RS 170.512), avec effet au 1er avr. 2024 (RO 2024 156).
-[^13]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 1er juin 2021, en vigueur depuis le 1er juil. 2021 (RO 2021 343).
+[^13]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 30 avr. 2026, en vigueur depuis le 1er juin 2026 (RO 2026 217).
 [^14]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 22 fév. 2016, en vigueur depuis le 1er avr. 2016 (RO 2016 997).
 [^15]: Le plan de formation du 1er juin 2021 est disponible dans la liste des professions du SEFRI à l’adresse suivante: www.bvz.admin.ch > Professions A–Z.
 [^16]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 1er juin 2021, en vigueur depuis le 1er juil. 2021 (RO 2021 343).
@@ -382,20 +392,22 @@ Sont abrogés:
 [^33]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 1er juin 2021, en vigueur depuis le 1er juil. 2021 (RO 2021 343).
 [^34]: Abrogé par le ch. I de l’O du SEFRI du 22 fév. 2016, avec effet au 1er avr. 2016 (RO 2016 997).
 [^35]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 1er juin 2021, en vigueur depuis le 1er juil. 2021 (RO 2021 343).
-[^36]: Le renvoi a été adapté en application de l’art. 12, al. 2, de la L du 18 juin 2004 sur les publications officielles (RS 170.512), avec effet au 1er janv. 2026 (RO 2025 593).
-[^37]: RS 412.101.241
-[^38]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 22 fév. 2016, en vigueur depuis le 1er avr. 2016 (RO 2016 997).
-[^39]: Abrogée par le ch. I de l’O du SEFRI du 22 fév. 2016, avec effet au 1er avr. 2016 (RO 2016 997).
-[^40]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 1er juin 2021, en vigueur depuis le 1er juil. 2021 (RO 2021 343).
-[^41]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 22 fév. 2016, en vigueur depuis le 1er avr. 2016 (RO 2016 997).
+[^36]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 30 avr. 2026, en vigueur depuis le 1er juin 2026 (RO 2026 217).
+[^37]: Le renvoi a été adapté en application de l’art. 12, al. 2, de la L du 18 juin 2004 sur les publications officielles (RS 170.512), avec effet au 1er janv. 2026 (RO 2025 593).
+[^38]: RS 412.101.241
+[^39]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 22 fév. 2016, en vigueur depuis le 1er avr. 2016 (RO 2016 997).
+[^40]: Abrogée par le ch. I de l’O du SEFRI du 22 fév. 2016, avec effet au 1er avr. 2016 (RO 2016 997).
+[^41]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 1er juin 2021, en vigueur depuis le 1er juil. 2021 (RO 2021 343).
 [^42]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 22 fév. 2016, en vigueur depuis le 1er avr. 2016 (RO 2016 997).
-[^43]: Abrogée par le ch. I de l’O du SEFRI du 22 fév. 2016, avec effet au 1er avr. 2016 (RO 2016 997).
-[^44]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 22 fév. 2016, en vigueur depuis le 1er avr. 2016 (RO 2016 997).
+[^43]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 22 fév. 2016, en vigueur depuis le 1er avr. 2016 (RO 2016 997).
+[^44]: Abrogée par le ch. I de l’O du SEFRI du 22 fév. 2016, avec effet au 1er avr. 2016 (RO 2016 997).
 [^45]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 22 fév. 2016, en vigueur depuis le 1er avr. 2016 (RO 2016 997).
-[^46]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 1er juin 2021, en vigueur depuis le 1er juil. 2021 (RO 2021 343).
+[^46]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 22 fév. 2016, en vigueur depuis le 1er avr. 2016 (RO 2016 997).
 [^47]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 1er juin 2021, en vigueur depuis le 1er juil. 2021 (RO 2021 343).
 [^48]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 1er juin 2021, en vigueur depuis le 1er juil. 2021 (RO 2021 343).
-[^49]: FF 1998 3202
+[^49]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 1er juin 2021, en vigueur depuis le 1er juil. 2021 (RO 2021 343).
 [^50]: FF 1998 3202
-[^51]: Introduit par le ch. I de l’O du SEFRI du 22 fév. 2016, en vigueur depuis le 1er avr. 2016 (RO 2016 997).
-[^52]: Introduit par le ch. I de l’O du SEFRI du 1er juin 2021, en vigueur depuis le 1er juil. 2021 (RO 2021 343).
+[^51]: FF 1998 3202
+[^52]: Introduit par le ch. I de l’O du SEFRI du 22 fév. 2016, en vigueur depuis le 1er avr. 2016 (RO 2016 997).
+[^53]: Introduit par le ch. I de l’O du SEFRI du 1er juin 2021, en vigueur depuis le 1er juil. 2021 (RO 2021 343).
+[^54]: Introduit par le ch. I de l’O du SEFRI du 30 avr. 2026, en vigueur depuis le 1er juin 2026 (RO 2026 217).
