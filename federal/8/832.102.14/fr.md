@@ -4,8 +4,8 @@ sr: "832.102.14"
 eli: "https://fedlex.data.admin.ch/eli/cc/2012/867"
 title: "Ordonnance du DFI du 20 novembre 2012 sur les fichiers de données pour la transmission des données entre fournisseurs de prestations et assureurs"
 lang: "fr"
-version: "2025-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/867/20250601/fr/xml/fedlex-data-admin-ch-eli-cc-2012-867-20250601-fr-xml.xml"
+version: "2026-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2012/867/20260601/fr/xml/fedlex-data-admin-ch-eli-cc-2012-867-20260601-fr-xml.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordonnance du DFI<br>sur les fichiers de données pour la transmission <br>des données entre fournisseurs de prestations et assureurs
 
-du 20 novembre 2012 (État le 1<sup>er</sup> juin 2025)
+du 20 novembre 2012 (État le 1<sup>er</sup> juin 2026)
 
 Le Département fédéral de l’intérieur (DFI),
 
@@ -46,52 +46,47 @@ Annexe
 
 ### 1.2 Fichier de données médicales
 
-| Intitulé | Variable de la statistique médicale | Teneur |
+| Désignation selon SpiGes | Variable selon SpiGes | Description |
 |---|---|---|
-| Poids à la naissance | 2.2.V04 | En grammes |
-| Diagnostic principal | 4.2.V010 | Code CIM-10-GM |
-| Complément au diagnostic principal | 4.2.V020 | Code CIM-10-GM |
-| 1<sup>er</sup> au 49<sup>e</sup> diagnostic supplémentaire | 4.2.V030, 4.2.V040 etc. jusqu’à 4.2.V510 | Code CIM-10-GM |
-| Traitement principal | 4.3.V010 | Code CHOP |
-| Latéralité pour le traitement principal | 4.3.V011 | 0 = bilatéral 1 = unilatéral droit 2 = unilatéral gauche 3 = unilatéral côté inconnu 9 = inconnu Vide = la question ne se pose pas |
-| Début du traitement principal | 4.3.V015 | Date (avec indication de l’heure) |
-| 1<sup>er</sup> au 99<sup>e</sup> traitement supplémentaire | 4.3.V020, 4.3.V030 etc. jusqu’à 4.3.V1000 | Code CHOP |
-| Latéralité 1<sup>er</sup> au 99<sup>e</sup> traitement supplémentaire | 4.3.V021, 4.3.V031 etc. jusqu’à 4.3.V1001 | 0 = bilatéral 1 = unilatéral droit 2 = unilatéral gauche 3 = unilatéral côté inconnu 9 = inconnu Vide = la question ne se pose pas |
-| Début du 1<sup>er</sup> au 99<sup>e</sup> traitement supplémentaire | 4.3.V025, 4.3.V035 etc. jusqu’à 4.3.V1005 | Date (avec indication de l’heure) |
-| Durée de la ventilation artificielle | 4.4.V01 | Nombre d’heures |
-| Poids à l’admission | 4.5.V01 | En grammes |
-| Prise en charge | 2.2.V06 | 0 = non 1 = oui 9 = inconnu |
-| Justification pour le séjour <br>à l’hôpital | – | Selon colonne «N<sup>o</sup>» de l’annexe 1*a*, ch. II, de l’ordonnance du 29 septembre 1995 sur les prestations de l’assurance des soins[^4] |
+| Poids à la naissance | geburtsgewicht | En grammes |
+| Code diagnostic Classement du diagnostic | diagnose_kode diagnose_id | Code CIM-10-GM Numéro attribué au diagnostic. La catégorie 1 caractérise le diagnostic principal |
+| Code de traitement ID du traitement | behandlung_chop behandlung_id | Code CHOP Numéro attribué au traitement, dans l’ordre |
+| Latéralité pour le traitement | behandlung_seitigkeit | 0 = bilatéral1 = unilatéral droit2 = unilatéral gauche3 = unilatéral côté inconnu9 = inconnu Vide = la question ne se pose pas |
+| Début du traitement | behandlung_beginn | Date (avec indication de l’heure) |
+| Durée de la ventilation artificielle | beatmung | Nombre d’heures |
+| Poids à l’admission | aufnahmegewicht | En grammes |
+| Malformations congénitales | missbildungen | 0 = non1 = oui9 = inconnu |
+| Justification pour le séjour à l’hôpital | – | Selon colonne «N<sup>o</sup>» de l’annexe 1*a*, ch. II, de l’ordonnance du 29 septembre 1995 sur les prestations de l’assurance des soins[^4] |
+| ID du médicament | medi_id | Identificateur permettant de distinguer les médicaments |
+| Code ATC du médicament | medi_atc | Code ATC des médicaments onéreux selon les directives de SwissDRG SA (ATC=*Anatomical**Therapeutic**Chemical*) |
+| Indications supplémentaires | medi_zusatz | Indications supplémentaires pour les médicaments onéreux selon les directives de SwissDRG SA |
+| Mode d’administration | medi_verabreichungsart | Mode d’administration des médicaments onéreux selon les directives de SwissDRG SA |
+| Dosage | medi_dosis | Nombre (unité de mesure) pour les médicaments onéreux selon les directives de SwissDRG SA |
+| Unité de mesure | medi_einheit | Unité de mesure pour les médicaments onéreux selon les directives de SwissDRG SA |
 
 ### 1.3 Fichier de données administratives
 
-| Intitulé selon la statistique médicale | Variable de la statistique médicale | Teneur |
+| Désignation selon SpiGes | Variable selon SpiGes | Description |
 |---|---|---|
-| Sexe | 1.1.V01 | 1 = masculin2 = féminin |
-| Date de naissance | 1.1.V02 | Indication de la date |
-| Âge à l’admission | 1.1.V03 | Âge exact |
-| Date et heure d’admission | 1.2.V01 |  |
-| Séjour avant l’admission | 1.2.V02 | 1 = domicile2 = domicile avec soins à domicile3 = établissement de santé non hospitalier médicalisé4 = établissement de santé non hospitalier non médicalisé5 = hôpital psychiatrique, autre établissement55 = division/clinique psychiatrique, même établissement6 = autre institution hospitalière (soins aigus) ou maison de naissance66 = division/clinique de soins aigus, même établissement7 = institution d’exécution des peines8 = autre83 = clinique de réadaptation, autre établissement84 = division/clinique de réadaptation, même établissement9 = inconnu |
-| Mode d’admission | 1.2.V03 | 1 = urgence (nécessité d’un traitement dans les 12 heures)2 = annoncé, planifié3 = naissance (enfant né intra-muros)4 = transfert interne5 = transfert dans les 24 heures8 = autre9 = inconnu |
-| Vacances, congés administratifs | 1.3.V04 | Heures révolues |
-| Centre de prise en charge <br>des coûts | 1.4.V01 | M000 = Disciplines médicales (en général) M050 = Soins intensifs M100 = Médecine interne M200 = Chirurgie M300 = Gynécologie et obstétrique M400 = Pédiatrie M500 = Psychiatrie et psychothérapie M600 = OphtalmologieM700 = Oto-rhino-laryngologie M800 = Dermatologie et vénérologieM850 = Radiologie médicaleM900 = GériatrieM950 = Médecine physique et réadaptation M960 = Centres d’urgenceM970 = Cabinet d’urgences des médecins M990 = Autres domaines d’activités |
-| Date et heure de sortie | 1.5.V01 |  |
-| Décision de sortie | 1.5.V02 | 1 = sur l’initiative du traitant2 = sur l’initiative du patient (contre l’avis du traitant)3 = sur l’initiative d’une tierce personne4 = transfert interne5 = décédé8 = autre9 = inconnu |
-| Séjour après la sortie | 1.5.V03 | 1 = domicile2 = établissement de santé non hospitalier médicalisé3 = établissement de santé non hospitalier non médicalisé4 = institution psychiatrique, autre établissement44 = division/clinique psychiatrique, même établissement5 = institution de réadaptation, autre établissement55 = division/clinique de réadaptation, même établissement6 = autre institution hospitalière (soins aigus) ou maison de naissance 66 = division/clinique de soins aigus, même établissement7 = institution d’exécution des peines8 = autre9 = inconnu0 = décédé |
-| 1<sup>re</sup> interruption, sortie | 4.7.V01 | Date (sans heure) |
-| 1<sup>re</sup> interruption, réadmission | 4.7.V02 | Date (sans heure) |
-| 2<sup>e</sup> à 4<sup>e</sup> interruptions, sortie | 4.7.V11, 4.7.V21 resp. 4.7.V31 | Date (sans heure) |
-| 2<sup>e</sup> à 4<sup>e</sup> interruptions, réadmission | 4.7.V12, 4.7.V22 resp. 4.7.V32 | Date (sans heure) |
-| Réadmissions ultérieures | 4.7.V41 | 0 = (défaut), pas plus de 5 séjours (soit 4 réadmissions)1 = plus de 5 séjours (4 réadmissions) |
-| Durée de la grossesse | 4.8.V16 | Sous forme chiffrée |
-| Séjour après première <br>interruption | 4.8.V17 | 1 = domicile 2 = établissement de santé non hospitalier médicalisé 3 = établissement de santé non hospitalier non médicalisé 4 = institution psychiatrique, dans un autre établissement 44 = division/institution psychiatrique, dans le même établissement5 = institution de réadaptation, dans un autre établissement 55 = division/institution de réadaptation, dans le même établissement 6 = autre institution hospitalière (soins aigus) ou maison de naissance 66 = division/clinique de soins aigus, dans le même établissement 7 = institution d’exécution des peines 8 = autre 9 = inconnu 0 = décédé |
-| Séjour après deuxième interruption | 4.8.V18 | 1 = domicile2 = établissement de santé non hospitalier médicalisé3 = établissement de santé non hospitalier non médicalisé4 = institution psychiatrique, dans un autre établissement44 = division/institution psychiatrique, dans le même établissement5 = institution de réadaptation, dans un autre établissement55 = division/institution de réadaptation, dans le même établissement6 = autre institution hospitalière (soins aigus) ou maison de naissance66 = division/clinique de soins aigus, dans le même établissement7 = institution d’exécution des peines8 = autre9 = inconnu0 = décédé |
-| Séjour après troisième <br>interruption | 4.8.V19 | 1 = domicile 2 = établissement de santé non hospitalier médicalisé3 = établissement de santé non hospitalier non médicalisé4 = institution psychiatrique, dans un autre établissement44 = division/institution psychiatrique, dans le même établissement5 = institution de réadaptation, dans un autre établissement55 = division/institution de réadaptation, dans le même établissement6 = autre institution hospitalière (soins aigus) ou maison de naissance66 = division/clinique de soins aigus, dans le même établissement7 = institution d’exécution des peines8 = autre9 = inconnu0 = décédé |
-| Séjour après quatrième interruption | 4.8.V20 | 1 = domicile2 = établissement de santé non hospitalier médicalisé 3 = établissement de santé non hospitalier non médicalisé 4 = institution psychiatrique, dans un autre établissement 44 = division/institution psychiatrique, dans le même établissement 5 = institution de réadaptation, dans un autre établissement 55 = division/institution de réadaptation, dans le même établissement 6 = autre institution hospitalière (soins aigus) ou maison de naissance 66 = division/clinique de soins aigus, dans le même établissement7 = institution d’exécution des peines8 = autre9 = inconnu 0 = décédé |
-| Décision d’envoi | 1.2.V04 | 1 = initiative propre, proches2 = service de sauvetage (ambulance, police)3 = médecin4 = thérapeute non médecin8 = autre9 = inconnu |
-| Type de prise en charge | 1.3.V01 | 1 = ambulatoire3 = hospitalisation9 = inconnu |
-| Classe | 1.3.V02 | 1 = chambre commune2 = semi-privé3 = privé9 = inconnu |
-| Date de naissance de la mère | 2.3.V01 | Date (année et mois) |
+| Sexe | geschlecht | 1 = masculin2 = féminin |
+| Date de naissance | geburtsdatum | Indication de la date |
+| Âge à l’admission | alter | Âge exact |
+| Âge en jours des enfants de moins d’un an | alter_U1 | Âge à l’entrée en jours |
+| Date et heure d’admission | eintrittsdatum |  |
+| Séjour avant l’admission | eintritt_aufenthalt | 1 = domicile2 = domicile avec soins à domicile3 = établissement de santé non hospitalier médicalisé4 = établissement de santé non hospitalier non médicalisé5 = hôpital psychiatrique, autre établissement55 = division/clinique psychiatrique, même établissement6 = autre institution hospitalière (soins aigus) ou maison de naissance66 = division/clinique de soins aigus, même établissement7 = institution d’exécution des peines8 = autre83 = clinique de réadaptation, autre établissement84 = division/clinique de réadaptation, même établissement9 = inconnu |
+| Mode d’admission | eintrittsart | 1 = urgence (nécessité d’un traitement dans les 12 heures)2 = annoncé, planifié3 = naissance (enfant né lors de ce séjour stationnaire et dans cette clinique)4 = transfert interne5 = transfert dans les 24 heures[tab]6 = réhospitalisation[tab]7 = rapatriement8 = autre9 = inconnu |
+| Vacances, congés administratifs | admin_urlaub | Heures révolues |
+| Centre de prestations médicales principal | hauptleistungsstelle | M000 = Disciplines médicales (en général)M050 = Soins intensifsM100 = Médecine interneM200 = ChirurgieM300 = Gynécologie et obstétriqueM400 = PédiatrieM500 = Psychiatrie et psychothérapieM600 = OphtalmologieM700 = Oto-rhino-laryngologieM800 = Dermatologie et vénérologieM850 = Radiologie médicaleM900 = GériatrieM950 = Médecine physique et réadaptationM960 = Centres d’urgenceM970 = Cabinet d’urgences des médecins M990 = Autres domaines d’activités |
+| Date et heure de sortie | austrittsdatum |  |
+| Décision de sortie | austrittsentscheid | 1 = sur l’initiative du traitant2 = sur l’initiative du patient (contre l’avis du traitant)3 = sur l’initiative d’une tierce personne4 = transfert interne5 = décédé8 = autre9 = inconnu |
+| Séjour après la sortie | austritt_aufenthalt | 1 = domicile2 = établissement de santé non hospitalier médicalisé3 = établissement de santé non hospitalier non médicalisé4 = institution psychiatrique, autre établissement44 = division/clinique psychiatrique, même établissement5 = institution de réadaptation, autre établissement55 = division/clinique de réadaptation, même établissement6 = autre institution hospitalière (soins aigus) ou maison de naissance66 = division/clinique de soins aigus, même établissement7 = institution d’exécution des peines8 = autre9 = inconnu0 = décédé |
+| Début de l’épisode | episode_beginn | Date (sans heure), seulement pour séjours après interruption/réadmission (episode_art = 2) |
+| Fin de l’épisode | episode_ende | Date (sans heure), seulement pour séjours après interruption/réadmission (episode_art = 2) |
+| Séjour après interruption | wiedereintritt_<br>aufenthalt | 1 = domicile2 = établissement de santé non hospitalier médicalisé3 = établissement de santé non hospitalier non médicalisé4 = institution psychiatrique, dans un autre établissement44 = division/institution psychiatrique, dans le même établissement5 = institution de réadaptation, dans un autre établissement55 = division/institution de réadaptation, dans le même établissement6 = autre institution hospitalière (soins aigus) ou maison de naissance66 = division/clinique de soins aigus, dans le même établissement7 = institution d’exécution des peines8 = autre9 = inconnu |
+| Durée de la grossesse en fonction des dernières menstruations | gestationsalter1 | Durée de la grossesse de la mère en fonction des dernières menstruation |
+| Durée de la grossesse en fonction de l’échographie | gestationsalter2 | Durée de la grossesse de la mère en fonction de l’échographie |
+| Décision d’envoi | einw_instanz | 1 = initiative propre, proches2 = service de sauvetage (ambulance, police)3 = médecin4 = thérapeute non médecin[tab]5 = services socio-médicaux[tab]6 = autorités judiciaires8 = autre9 = inconnu |
+| Classe (de traitement) | liegeklasse | 1 = chambre commune2 = semi-privé3 = privé9 = inconnu |
 
 [^1]: RS 832.102
 [^2]: RS 832.10
