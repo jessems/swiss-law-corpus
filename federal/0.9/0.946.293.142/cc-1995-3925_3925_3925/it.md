@@ -4,8 +4,8 @@ sr: "0.946.293.142"
 eli: "https://fedlex.data.admin.ch/eli/cc/1995/3925_3925_3925"
 title: "Accordo del 12 gennaio 1994 tra il Governo Svizzero da una parte, il Governo della Danimarca ed il Governo autonomo delle Isole Färöer dall'altra, sul libero scambio tra la Svizzera e le Isole Färöer (con Protocollo e All.)"
 lang: "it"
-version: "1995-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/3925_3925_3925/19950301/it/xml/fedlex-data-admin-ch-eli-cc-1995-3925_3925_3925-19950301-it-xml-2.xml"
+version: "2026-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/3925_3925_3925/20260601/it/xml/fedlex-data-admin-ch-eli-cc-1995-3925_3925_3925-20260601-it-xml.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 RU **1995** 3925; FF **1994** I 836
 
-Traduzione*[^1]*
+Traduzione[^1]
 
 Accordo<br>tra il Governo Svizzero da una parte, <br>il Governo della Danimarca ed il Governo autonomo <br>delle Isole Färöer dall’altra, sul libero scambio <br>tra la Svizzera e le Isole Färöer
 
@@ -23,7 +23,7 @@ Approvato dall’Assemblea federale il 17 marzo 1994[^2]
 
 Entrato in vigore mediante scambio di note il 1° marzo 1995
 
-(Stato 1° marzo 1995)
+(Stato 1° giugno 2026)
 
 Il Governo Svizzero da una parte, <br>il Governo della Danimarca ed il Governo autonomo delle Isole Färöer dall’altra,
 
@@ -94,19 +94,19 @@ Gli accordi raggiunti secondo la procedura definita dal capoverso precedente son
 
 ###### Art. 9
 
-I quattro Protocolli, compresi i loro allegati, sono parte integrante dell’Accordo. Il Protocollo 3[^5] può essere emendato mediante accordi intergovernativi tra le Parti contraenti.
+I quattro Protocolli, compresi i loro allegati, sono parte integrante dell’Accordo. Il Protocollo 3 può essere emendato mediante accordi intergovernativi tra le Parti contraenti.
 
 ###### Art. 10
 
 L’Accordo si applica alle Isole Färöer da una parte, al territorio svizzero dall’altra.
 
-L’Accordo si applica al Principato del Liechtenstein finché esso rimarrà legato alla Confederazione Svizzera da un’unione doganale[^6].
+L’Accordo si applica al Principato del Liechtenstein finché esso rimarrà legato alla Confederazione Svizzera da un’unione doganale[^5].
 
 ###### Art. 11
 
 Il presente Accordo è redatto nelle lingue danese, inglese, faorese, tedesco e francese, ogni testo facente parimenti fede.
 
-Il presente Accordo è approvato dalle Parti contraenti secondo le procedure corrispondenti. Esso entra in vigore il 1° giorno del secondo mese a contare dal giorno in cui le Parti contraenti si sono reciprocamente comunicate per via diplomatica che le formalità richieste per l’entrata in vigore dell’Accordo sono state soddisfatte. Le Parti contraenti possono dichiarare all’atto della firma dell’Accordo che esse lo applicheranno in una fase iniziale provvisoria a partire dal 1° settembre 1993[^7] o a contare da una data ulteriore fissata di comune accordo.
+Il presente Accordo è approvato dalle Parti contraenti secondo le procedure corrispondenti. Esso entra in vigore il 1° giorno del secondo mese a contare dal giorno in cui le Parti contraenti si sono reciprocamente comunicate per via diplomatica che le formalità richieste per l’entrata in vigore dell’Accordo sono state soddisfatte. Le Parti contraenti possono dichiarare all’atto della firma dell’Accordo che esse lo applicheranno in una fase iniziale provvisoria a partire dal 1° settembre 1993[^6] o a contare da una data ulteriore fissata di comune accordo.
 
 ###### Art. 12
 
@@ -212,6 +212,10 @@ ex capitolo 23 Foraggi per animali da reddito
 
 Per i prodotti a base di balena, la Svizzera estende alle importazioni originarie delle Isole Färöer il trattamento riservato alle importazioni originarie dei Paesi dell’AELS mantenendo il divieto d’importazione e le restrizioni d’importazione previsti nella Convenzione CITES.
 
+# Protocollo 3[^7]
+
+Citato nell’articolo 2
+
 # Protocollo 4
 
 Concernente il trattamento che la Svizzera può applicare alle importazioni di alcuni prodotti sottoposti al regime delle scorte obbligatorie
@@ -224,6 +228,6 @@ La Svizzera applicherà detto regime in modo tale da non creare discriminazioni,
 [^2]: RU 1995 3924
 [^3]: RS 0.632.21
 [^4]: RS 0.632.21
-[^5]: Non pubblicato nella RU. Il testo di questo protocollo può essere ottenuto presso l’Ufficio centrale federale degli stampati e del materiale, 3000 Berna.
-[^6]: RS 0.631.112.514
-[^7]: Mediante scambio di note del 12 gen. 1994, la Svizzera, la Danimarca e le Isole Färöer hanno deciso di applicare provvisoriamente l’Accordo a partire dal 1° apr. 1994.
+[^5]: RS 0.631.112.514
+[^6]: Mediante scambio di note del 12 gen. 1994, la Svizzera, la Danimarca e le Isole Färöer hanno deciso di applicare provvisoriamente l’Accordo a partire dal 1° apr. 1994.
+[^7]: Aggiornato dall’Acc. del 27 ott. 2025, approvato dall’AF il 18 mar. 2021, in vigore dal 1° giu. 2026 (RU 2026 177; 2021 644 Art. 1 cpv. 2 lett. b n. 17; FF 2021 344). Il presente Prot. non è pubblicato nella RU né nella RS. Può essere ottenuto in versione originale inglese presso l’Ufficio federale delle costruzioni e della logistica, Vendita di pubblicazioni, 3003 Berna. È inoltre disponibile sul sito Internet della SECO: www.seco.admin.ch/seco/it/home/Aussenwirtschaftspolitik_Wirtschaftliche_Zusammen arbeit/Wirtschaftsbeziehungen/Freihandelsabkommen/partner_fha/europa/faeroeer-inseln.html .
