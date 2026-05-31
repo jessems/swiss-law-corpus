@@ -3,3202 +3,919 @@ jurisdiction: "NW"
 number: "165.1"
 title: "Gesetz über das öffentlich-rechtliche Arbeitsverhältnis"
 lang: "de"
-version: "2026-01-01"
-source: "https://www.lexfind.ch/tolv/257307/de"
+version: "2026-06-01"
+source: "https://gesetze.nw.ch/api/de/texts_of_law/165.1/versions/1546/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13231"
-format: "pdf"
+format: "lexwork"
 ---
 
 165.1
-Gesetz
-über das öffentlich-rechtliche Arbeitsverhältnis *
+
+Gesetz<br>über das öffentlich-rechtliche Arbeitsverhältnis \*
+
 (Personalgesetz, PersG)
-vom 3. Juni 1998 (Stand 1. Januar 2026)
+
+vom 03.06.1998 (Stand 01.06.2026)
 
 Der Landrat von Nidwalden,
+
 gestützt auf Art. 10 Ziff. 3, Art. 46 und Art. 52a Ziff. 1 der Kantonsverfassung,
+
 beschliesst:
 
-1 Allgemeine Bestimmungen
-Art. 1
+# 1 Allgemeine Bestimmungen
 
-Geltungsbereich
-1. Kanton *
+###### Art. 1 Geltungsbereich 1. Kanton \*
 
-1
+<sup>1</sup> Dieses Gesetz gilt für die vom Kanton beschäftigten Personen. \*
 
-Dieses Gesetz gilt für die vom Kanton beschäftigten Personen. *
+<sup>2</sup> … \*
 
-2
+###### Art. 2 2. Gemeinden \*
 
-…*
+<sup>1</sup> Dieses Gesetz gilt für die von den Gemeinden beschäftigten Personen. \*
 
-Art. 2
+<sup>2</sup> Die Stimmberechtigten der Gemeinde können in einem Reglement: \*
 
-2. Gemeinden *
+- 1. \* Regelungen erlassen, die von den personalrechtlichen Verordnungen des Kantons abweichen; oder
+- 2. \* den administrativen Rat ermächtigen, in einer Verordnung Regelungen zu erlassen, die von den personalrechtlichen Verordnungen des Kantons abweichen.
 
-Dieses Gesetz gilt für die von den Gemeinden beschäftigten Personen. *
-1
+<sup>3</sup> Beim Vollzug nimmt: \*
 
-Die Stimmberechtigten der Gemeinde können in einem Reglement: *
-1. * Regelungen erlassen, die von den personalrechtlichen Verordnungen des Kantons abweichen; oder
-2. * den administrativen Rat ermächtigen, in einer Verordnung Regelungen zu erlassen, die von den personalrechtlichen Verordnungen des Kantons abweichen.
-2
+- 1. die Gemeindeversammlung die Aufgaben wahr, welche die Personalgesetzgebung dem Landrat zuweist;
+- 2. der administrative Rat die Aufgaben wahr, welche die Personalgesetzgebung dem Regierungsrat zuweist.
 
-Beim Vollzug nimmt: *
-1.
-die Gemeindeversammlung die Aufgaben wahr, welche die Personalgesetzgebung dem Landrat zuweist;
-2.
-der administrative Rat die Aufgaben wahr, welche die Personalgesetzgebung dem Regierungsrat zuweist.
-3
+<sup>4</sup> Die Gemeinden haben sich bei der Anpassung der Löhne an die steigende Teuerung am Beschluss des Landrates zum Teuerungsausgleich gemäss Art. 35a zu orientieren. \*
 
-* Änderungstabellen am Schluss des Erlasses
+<sup>5</sup> Die Entlöhnung der Lehrpersonen der Gemeinden richtet sich nach Art. 23 des Bildungsgesetzes[^1] \*
 
-1
+###### Art. 3 3. öffentlich-rechtliche Anstalten \*
 
-165.1
-Die Anpassung der Lohnsumme für das folgende Jahr gemäss Art. 33
-Abs. 2 Ziff. 2 und Abs. 3 hat sich am Beschluss des Landrates für das
-Kantonspersonal zu orientieren. *
-4
+<sup>1</sup> Dieses Gesetz gilt für die von selbständigen öffentlich-rechtlichen Anstalten des Kantons und der Gemeinden beschäftigten Personen, soweit die kantonale beziehungsweise kommunale Spezialgesetzgebung nichts anderes bestimmt. \*
 
-Die Entlöhnung der Lehrpersonen der Gemeinden richtet sich nach
-Art. 23 des Bildungsgesetzes1) *
-5
+<sup>2</sup> Die Verwaltungsbehörde der Anstalt kann Regelungen erlassen, die von den personalrechtlichen Verordnungen des Kantons abweichen. Sie bedürfen der Genehmigung durch den Regierungsrat. \*
 
-Art. 3
+<sup>3</sup> Beim Vollzug nimmt die Verwaltungsbehörde der Anstalt die Aufgaben und Befugnisse wahr, welche die Personalgesetzgebung dem Landrat oder dem Regierungsrat zuweist. \*
 
-3. öffentlich-rechtliche Anstalten *
+###### Art. 4 \* …
 
-Dieses Gesetz gilt für die von selbständigen öffentlich-rechtlichen Anstalten des Kantons und der Gemeinden beschäftigten Personen, soweit die kantonale beziehungsweise kommunale Spezialgesetzgebung
-nichts anderes bestimmt. *
-1
+###### Art. 5 Rechtsnatur des Arbeitsverhältnisses
 
-Die Verwaltungsbehörde der Anstalt kann Regelungen erlassen, die
-von den personalrechtlichen Verordnungen des Kantons abweichen. Sie
-bedürfen der Genehmigung durch den Regierungsrat. *
-2
+<sup>1</sup> Die Arbeitsverhältnisse sind öffentlich-rechtlich. \*
 
-Beim Vollzug nimmt die Verwaltungsbehörde der Anstalt die Aufgaben
-und Befugnisse wahr, welche die Personalgesetzgebung dem Landrat
-oder dem Regierungsrat zuweist. *
-3
+###### Art. 6 Ergänzende Bestimmungen
 
-Art. 4 *
+<sup>1</sup> Soweit in der Personalgesetzgebung keine eigene Regelung enthalten ist, sind die Bestimmungen des Schweizerischen Obligationenrechts sinngemäss anwendbar.
 
-…
+###### Art. 7 Paritätische Personalkommission
 
-Art. 5
+<sup>1</sup> Die paritätische Personalkommission berät den Regierungsrat in grundsätzlichen Personalfragen und nimmt Stellung zu grundlegenden Personalentscheiden.
 
-Rechtsnatur des Arbeitsverhältnisses
+<sup>2</sup> Sie besteht aus sechs Mitgliedern, wobei zwei Mitglieder vom Regierungsrat, ein Mitglied vom Obergericht und drei Mitglieder von der Arbeitsgemeinschaft der kantonal tätigen Personalverbände bestimmt werden; reicht diese Arbeitsgemeinschaft nicht rechtzeitig einen Wahlvorschlag ein, bestimmt der Regierungsrat auch deren Mitglieder.
 
-1
+###### Art. 8 Personalamt
 
-Die Arbeitsverhältnisse sind öffentlich-rechtlich. *
+<sup>1</sup> Das Personalamt ist die allgemeine Stabsstelle für Personalfragen des Regierungsrates, der Verwaltung und der Gerichte.
 
-Art. 6
+<sup>2</sup> Es arbeitet mit den führungsverantwortlichen Linienstellen unmittelbar zusammen. Es kann zu allen Personal- und Organisationsentscheiden Stellung nehmen.
 
-Ergänzende Bestimmungen
+<sup>3</sup> … \*
 
-Soweit in der Personalgesetzgebung keine eigene Regelung enthalten
-ist, sind die Bestimmungen des Schweizerischen Obligationenrechts
-sinngemäss anwendbar.
-1
+# 2 Personalpolitik
 
-Art. 7
+###### Art. 9 Grundsätze
 
-Paritätische Personalkommission
+<sup>1</sup> Die Personalpolitik des Regierungsrates orientiert sich am Leistungsauftrag, der nach den Grundsätzen der Gesetzmässigkeit, der Zweckmässigkeit, der Verhältnismässigkeit und der Wirtschaftlichkeit erfüllt wird. \*
 
-Die paritätische Personalkommission berät den Regierungsrat in
-grundsätzlichen Personalfragen und nimmt Stellung zu grundlegenden
-Personalentscheiden.
-1
+<sup>2</sup> Sie schafft insbesondere die Voraussetzungen für die Anstellung und Förderung geeigneter Mitarbeiterinnen und Mitarbeiter, für die marktgerechte Entlöhnung sowie für eine zeitgemässe Arbeitsorganisation. \*
 
-Sie besteht aus sechs Mitgliedern, wobei zwei Mitglieder vom Regierungsrat, ein Mitglied vom Obergericht und drei Mitglieder von der
-Arbeitsgemeinschaft der kantonal tätigen Personalverbände bestimmt
-werden; reicht diese Arbeitsgemeinschaft nicht rechtzeitig einen Wahlvorschlag ein, bestimmt der Regierungsrat auch deren Mitglieder.
-2
+# 3 Begründung und Dauer des Arbeitsverhältnisses
 
-1)
+###### Art. 10 \* Ausschreibung
 
-2
+<sup>1</sup> Offene Stellen sind zumindest im elektronischen Stellenanzeiger der Arbeitgeberin oder des Arbeitgebers im Internet öffentlich auszuschreiben.
 
-NG 311.1
+<sup>2</sup> Mit Ausnahme der Stellen, bei denen der Regierungsrat oder der Landrat Anstellungsinstanz ist, kann auf eine Ausschreibung verzichtet werden, bei:
 
-165.1
-Art. 8
+- 1. bis zu einem Jahr befristete Stellen;
+- 2. Stellen, die durch eine bereits bei der Arbeitgeberin oder dem Arbeitgeber angestellte Person besetzt werden; oder
+- 3. Stellen mit einem Teilpensum von bis zu 30 Prozent.
 
-Personalamt
+<sup>3</sup> Bleibt eine Ausschreibung ohne Erfolg oder ist deren Ergebnis ungenügend, kann die Stelle neu ausgeschrieben oder auf dem Berufungsweg besetzt werden.
 
-Das Personalamt ist die allgemeine Stabsstelle für Personalfragen des
-Regierungsrates, der Verwaltung und der Gerichte.
-1
+###### Art. 11 Anstellungsinstanz
 
-Es arbeitet mit den führungsverantwortlichen Linienstellen unmittelbar
-zusammen. Es kann zu allen Personal- und Organisationsentscheiden
-Stellung nehmen.
-2
+<sup>1</sup> Der Landrat bestimmt, welche Mitarbeiterinnen und Mitarbeiter von ihm oder von den Gerichtsbehörden zu wählen sind.
 
-3
+<sup>2</sup> Der Regierungsrat ernennt die Landschreiberin oder den Landschreiber, die Amtsvorsteherinnen und die Amtsvorsteher sowie die ihm direkt unterstellten Mitarbeiterinnen und Mitarbeiter. Er bezeichnet im Rahmen der Gesetzgebung die Anstellungsinstanz für das übrige Personal der Direktionen, Ämter und Abteilungen. \*
 
-…*
+###### Art. 12 \* Voraussetzungen 1. allgemeine
 
-2 Personalpolitik
-Art. 9
+<sup>1</sup> Die Anstellungsinstanz kann für die Besetzung einer Stelle persönliche Voraussetzungen, insbesondere Befähigungsausweis, Vorbildung, Erfahrung, festlegen.
 
-Grundsätze
+<sup>2</sup> Sie kann in begründeten Fällen das Schweizer Bürgerrecht verlangen sowie die Wohnsitznahme in einem begrenzten Umkreis des Arbeitsortes vorschreiben.
 
-Die Personalpolitik des Regierungsrates orientiert sich am Leistungsauftrag, der nach den Grundsätzen der Gesetzmässigkeit, der Zweckmässigkeit, der Verhältnismässigkeit und der Wirtschaftlichkeit erfüllt
-wird. *
-1
+<sup>3</sup> Die Arbeitgeberin oder der Arbeitgeber kann das Vorweisen von Registerauszügen vorschreiben. Der Regierungsrat legt in einer Verordnung fest, welche Registerauszüge einverlangt werden können. \*
 
-Sie schafft insbesondere die Voraussetzungen für die Anstellung und
-Förderung geeigneter Mitarbeiterinnen und Mitarbeiter, für die marktgerechte Entlöhnung sowie für eine zeitgemässe Arbeitsorganisation. *
-2
+###### Art. 13 \* 2. Anstellung pensionierter Personen
 
-3 Begründung und Dauer des Arbeitsverhältnisses
-Art. 10 *
+<sup>1</sup> Werden Personen angestellt, die Altersleistungen gemäss der Bundesgesetzgebung über die berufliche Alters-, Hinterlassenen und Invalidenvorsorge[^2] beziehen (pensionierte Mitarbeitende), wird ein neues Arbeitsverhältnis begründet.
 
-Ausschreibung
+<sup>2</sup> Die massgebende Dauer für den Lohnanspruch bei Arbeitsverhinderung und für den Anspruch auf Treueprämien beginnt für pensionierte Mitarbeitende neu.
 
-Offene Stellen sind zumindest im elektronischen Stellenanzeiger der
-Arbeitgeberin oder des Arbeitgebers im Internet öffentlich auszuschreiben.
-1
+<sup>3</sup> Für pensionierte Mitarbeitende besteht kein Anspruch auf Entlöhnungsnachgenuss.
 
-Mit Ausnahme der Stellen, bei denen der Regierungsrat oder der
-Landrat Anstellungsinstanz ist, kann auf eine Ausschreibung verzichtet
-werden, bei:
-1.
-bis zu einem Jahr befristete Stellen;
-2.
-Stellen, die durch eine bereits bei der Arbeitgeberin oder dem
-Arbeitgeber angestellte Person besetzt werden; oder
-3.
-Stellen mit einem Teilpensum von bis zu 30 Prozent.
-2
+<sup>4</sup> Bei der Teilpensionierung bisheriger Mitarbeitenden (teilpensionierte Mitarbeitende) wird kein neues Arbeitsverhältnis begründet.
 
-Bleibt eine Ausschreibung ohne Erfolg oder ist deren Ergebnis ungenügend, kann die Stelle neu ausgeschrieben oder auf dem Berufungsweg besetzt werden.
-3
+###### Art. 14 Begründung
 
-3
+<sup>1</sup> Das Arbeitsverhältnis wird durch einen schriftlichen Vertrag begründet.
 
-165.1
-Art. 11
+<sup>2</sup> Der Arbeitsvertrag wird durch die Anstellungsinstanz beziehungsweise durch den Regierungsrat für die vom Landrat gewählten Mitarbeiterinnen und Mitarbeiter abgeschlossen.
 
-Anstellungsinstanz
+###### Art. 15 Inpflichtnahme
 
-Der Landrat bestimmt, welche Mitarbeiterinnen und Mitarbeiter von
-ihm oder von den Gerichtsbehörden zu wählen sind.
-1
+<sup>1</sup> Der Landrat bezeichnet die Mitarbeiterinnen und Mitarbeiter, die den Amtseid oder das Handgelübde abzulegen haben[^3].
 
-Der Regierungsrat ernennt die Landschreiberin oder den Landschreiber, die Amtsvorsteherinnen und die Amtsvorsteher sowie die ihm direkt
-unterstellten Mitarbeiterinnen und Mitarbeiter. Er bezeichnet im Rahmen
-der Gesetzgebung die Anstellungsinstanz für das übrige Personal der
-Direktionen, Ämter und Abteilungen. *
-2
+###### Art. 16 Dauer
 
-Art. 12 *
+<sup>1</sup> Die Anstellung erfolgt unter dem Vorbehalt einer abweichenden Regelung auf unbestimmte Dauer.
 
-Voraussetzungen
-1. allgemeine
+# 4 Rechte und Pflichten des Personals
 
-Die Anstellungsinstanz kann für die Besetzung einer Stelle persönliche
-Voraussetzungen, insbesondere Befähigungsausweis, Vorbildung, Erfahrung, festlegen.
-1
+## 4.1 Grundsätze
 
-Sie kann in begründeten Fällen das Schweizer Bürgerrecht verlangen
-sowie die Wohnsitznahme in einem begrenzten Umkreis des Arbeitsortes vorschreiben.
-2
+###### Art. 17 Schutz der Persönlichkeit
 
-Die Arbeitgeberin oder der Arbeitgeber kann das Vorweisen von Registerauszügen vorschreiben. Der Regierungsrat legt in einer Verordnung fest, welche Registerauszüge einverlangt werden können. *
-3
+<sup>1</sup> Die Arbeitgeberin beziehungsweise der Arbeitgeber achtet die Persönlichkeit des Personals und trifft die erforderlichen Massnahmen zum Schutz von Leben, Gesundheit und persönlicher Integrität.
 
-Art. 13 *
+<sup>2</sup> Die Arbeitgeberin beziehungsweise der Arbeitgeber schützt seine Mitarbeiterinnen und Mitarbeiter bei ungerechtfertigten Angriffen und Ansprüchen.
 
-2. Anstellung pensionierter Personen
+###### Art. 18 Internes Verfahren 1. allgemein
 
-Werden Personen angestellt, die Altersleistungen gemäss der Bundesgesetzgebung über die berufliche Alters-, Hinterlassenen und Invalidenvorsorge2) beziehen (pensionierte Mitarbeitende), wird ein neues
-Arbeitsverhältnis begründet.
-1
+<sup>1</sup> Gegenüber Mitarbeiterinnen und Mitarbeitern kann die zuständige Instanz gemäss Art. 14 Abs. 2 ein internes Verfahren durchführen, wenn der Verdacht besteht, dass sie vorsätzlich oder fahrlässig ihre Pflicht verletzt haben.
 
-Die massgebende Dauer für den Lohnanspruch bei Arbeitsverhinderung und für den Anspruch auf Treueprämien beginnt für pensionierte
-Mitarbeitende neu.
-2
+<sup>2</sup> Allfällige Pflichtverletzungen müssen geeignet sein, die ordnungsgemässe Erfüllung der beruflichen Obliegenheiten, das Ansehen oder die Vertrauenswürdigkeit des Amtes oder der kantonalen Verwaltung zu beeinträchtigen.
 
-Für pensionierte Mitarbeitende besteht kein Anspruch auf Entlöhnungsnachgenuss.
-3
+<sup>3</sup> Die Mitarbeiterin oder der Mitarbeiter hat das Recht, die Aufnahme eines internen Verfahrens betreffend die eigene Person zu beantragen.
 
-Bei der Teilpensionierung bisheriger Mitarbeitenden (teilpensionierte
-Mitarbeitende) wird kein neues Arbeitsverhältnis begründet.
-4
+<sup>4</sup> Das interne Verfahren kann jederzeit eingestellt werden.
 
-Art. 14
+###### Art. 19 2. Verhältnis zu andern Verfahren
 
-Begründung
+<sup>1</sup> Ein Verfahren gemäss Art. 18 kann eingeleitet werden, auch wenn zivil- oder strafrechtliche Verfahren im Gange sind.
 
-1
+###### Art. 20 3. vorläufige Freistellung
 
-Das Arbeitsverhältnis wird durch einen schriftlichen Vertrag begründet.
+<sup>1</sup> Die zuständige Instanz gemäss Art. 14 Abs. 2 kann während der Durchführung eines internen Verfahrens die betroffenen Mitarbeiterinnen und Mitarbeiter vorläufig von der Erfüllung ihrer Pflichten freistellen.
 
-2)
+<sup>2</sup> Vor der Anordnung der vorläufigen Freistellung ist die betroffene Person anzuhören.
 
-SR 831.10
+<sup>3</sup> Während der vorläufigen Freistellung kann der Lohn nicht entzogen werden.
 
-4
+###### Art. 21 4. schriftlicher Bericht
 
-165.1
-Der Arbeitsvertrag wird durch die Anstellungsinstanz beziehungsweise
-durch den Regierungsrat für die vom Landrat gewählten Mitarbeiterinnen und Mitarbeiter abgeschlossen.
-2
+<sup>1</sup> Der Abschluss des internen Verfahrens ist der betroffenen Mitarbeiterin oder dem Mitarbeiter mit einem schriftlichen Bericht zu eröffnen.
 
-Art. 15
+<sup>2</sup> Die Kosten des internen Verfahrens können bei leichtsinnigem oder mutwilligem Verhalten ganz oder teilweise der Mitarbeiterin oder dem Mitarbeiter auferlegt werden.
 
-Inpflichtnahme
+## 4.2 Rechte
 
-Der Landrat bezeichnet die Mitarbeiterinnen und Mitarbeiter, die den
-Amtseid oder das Handgelübde abzulegen haben3).
-1
+### 4.2.1 Personalgespräch und Leistungsbeurteilung
 
-Art. 16
+###### Art. 22 Inhalt und Ziele
 
-Dauer
+<sup>1</sup> Das Personalgespräch zwischen der direkten vorgesetzten Person und der Mitarbeiterin oder dem Mitarbeiter dient der Standortbestimmung, der Überprüfung der Notwendigkeit und Wirtschaftlichkeit der Aufgabenerfüllung, der Vereinbarung der Ziele, der Förderung der Zusammenarbeit und der beruflichen Entwicklung sowie der Leistungsbeurteilung.
 
-Die Anstellung erfolgt unter dem Vorbehalt einer abweichenden Regelung auf unbestimmte Dauer.
-1
+<sup>2</sup> Das Personalgespräch findet jährlich statt; für einzelne Personalkategorien kann der Regierungsrat Ausnahmen festlegen.
 
-4 Rechte und Pflichten des Personals
-4.1 Grundsätze
-Art. 17
+<sup>3</sup> Die Leistungsbeurteilung ist im Rahmen des Beschwerderechtes nicht anfechtbar.
 
-Schutz der Persönlichkeit
+### 4.2.2 Lohnanspruch
 
-Die Arbeitgeberin beziehungsweise der Arbeitgeber achtet die Persönlichkeit des Personals und trifft die erforderlichen Massnahmen zum
-Schutz von Leben, Gesundheit und persönlicher Integrität.
-1
+###### Art. 23 Individueller Lohn
 
-Die Arbeitgeberin beziehungsweise der Arbeitgeber schützt seine Mitarbeiterinnen und Mitarbeiter bei ungerechtfertigten Angriffen und Ansprüchen.
-2
+<sup>1</sup> Die Mitarbeiterinnen und Mitarbeiter haben für ihre Arbeit Anspruch auf einen individuellen Lohn.
 
-Art. 18
+###### Art. 24 Zulagen
 
-Internes Verfahren
-1. allgemein
+<sup>1</sup> Der individuelle Lohn wird ergänzt durch:
 
-Gegenüber Mitarbeiterinnen und Mitarbeitern kann die zuständige Instanz gemäss Art. 14 Abs. 2 ein internes Verfahren durchführen, wenn
-der Verdacht besteht, dass sie vorsätzlich oder fahrlässig ihre Pflicht
-verletzt haben.
-1
+- 1. \* Sozialzulagen (Geburtszulage, Familien- beziehungsweise Unterstützungszulage sowie Kinder- und Ausbildungszulagen);
+- 2. Anerkennungsprämien für ausserordentliche Leistungen;
+- 3. Treueprämien.
+- 4. \* Inkonvenienzzulagen.
 
-Allfällige Pflichtverletzungen müssen geeignet sein, die ordnungsgemässe Erfüllung der beruflichen Obliegenheiten, das Ansehen oder die
-Vertrauenswürdigkeit des Amtes oder der kantonalen Verwaltung zu beeinträchtigen.
-2
+<sup>2</sup> Der Anspruch auf Kinder- und Ausbildungszulagen richtet sich nach der Gesetzgebung über die Familienzulagen[^4]. \*
 
-Die Mitarbeiterin oder der Mitarbeiter hat das Recht, die Aufnahme eines internen Verfahrens betreffend die eigene Person zu beantragen.
-3
+<sup>3</sup> Die Voraussetzungen für den Anspruch auf die übrigen Zulagen ordnet der Regierungsrat in der Vollzugsverordnung. Für den Anspruch auf Treueprämien gelten alle bei der gleichen Arbeitgeberin oder beim gleichen Arbeitgeber geleisteten Anstellungsjahre als anrechenbar. Die Lehrzeit sowie die unbezahlten Urlaube von mehr als einem Monat werden nicht angerechnet.
 
-3)
+###### Art. 25 Zusätzliche Entschädigungen
 
-NG 161.12
+<sup>1</sup> Zusätzliche Entschädigungen werden ausgerichtet:
 
-5
+- 1. für angeordnete Überstunden, wenn sie nicht kompensiert werden können;
+- 2. für die berufliche Inanspruchnahme ausserhalb des Arbeitsortes.
 
-165.1
-4
+###### Art. 26 Lohnanspruch bei Arbeitsverhinderung
 
-Das interne Verfahren kann jederzeit eingestellt werden.
+<sup>1</sup> Bei unverschuldeter Verhinderung an der Arbeitsleistung infolge Krankheit, Schwangerschaft und Niederkunft, Unfall und Erfüllung gesetzlicher Pflichten haben Mitarbeiterinnen und Mitarbeiter Anspruch auf Lohn. Der Lohnanspruch endet spätestens mit Beendigung des Arbeitsverhältnisses. \*
 
-Art. 19
+###### Art. 27 Auszahlung und Verrechnung
 
-2. Verhältnis zu andern Verfahren
+<sup>1</sup> Der Lohn wird in der Regel monatlich ausbezahlt.
 
-Ein Verfahren gemäss Art. 18 kann eingeleitet werden, auch wenn zivil- oder strafrechtliche Verfahren im Gange sind.
-1
+<sup>2</sup> Ansprüche der Arbeitgeberin oder des Arbeitgebers, welche in direktem Zusammenhang mit dem Arbeitsverhältnis stehen, sowie Beiträge an Versicherungen können mit dem Lohn verrechnet werden.
 
-Art. 20
+###### Art. 28 Entlöhnungsnachgenuss
 
-3. vorläufige Freistellung
+<sup>1</sup> Die Erben von während der Dauer des Arbeitsverhältnisses verstorbenen Mitarbeiterinnen und Mitarbeitern haben Anspruch auf Entlöhnungsnachgenuss.
 
-Die zuständige Instanz gemäss Art. 14 Abs. 2 kann während der
-Durchführung eines internen Verfahrens die betroffenen Mitarbeiterinnen und Mitarbeiter vorläufig von der Erfüllung ihrer Pflichten freistellen.
-1
+### 4.2.3 Lohnsystem und Lohnsumme
 
-Vor der Anordnung der vorläufigen Freistellung ist die betroffene Person anzuhören.
-2
+###### Art. 29 Lohnsystem 1. Grundsatz
 
-Während der vorläufigen Freistellung kann der Lohn nicht entzogen
-werden.
-3
+<sup>1</sup> Jede Stelle wird einem Funktions- und Leistungslohnband zugeordnet.
 
-Art. 21
+<sup>2</sup> Das Leistungslohnband ergänzt das Funktionslohnband und wird vom höchstmöglichen Lohn begrenzt.
 
-4. schriftlicher Bericht
+<sup>3</sup> Der Regierungsrat legt die Funktions- und Leistungslohnbänder fest; er kann diese anheben oder senken.
 
-Der Abschluss des internen Verfahrens ist der betroffenen Mitarbeiterin oder dem Mitarbeiter mit einem schriftlichen Bericht zu eröffnen.
-1
+<sup>4</sup> Für jedes Leistungslohnband legt er in der Form einer Lohnleitlinie den Zielbereich für einen leistungsgerechten Lohn fest; er kann diesen den veränderten Verhältnissen anpassen.
 
-Die Kosten des internen Verfahrens können bei leichtsinnigem oder
-mutwilligem Verhalten ganz oder teilweise der Mitarbeiterin oder dem
-Mitarbeiter auferlegt werden.
-2
+###### Art. 30 2. Begriffe
 
-4.2 Rechte
-4.2.1 Personalgespräch und Leistungsbeurteilung
-Art. 22
+<sup>1</sup> Der Funktionslohn ist die Abgeltung der Anforderungen und Belastungen einer Stelle, unabhängig von der Leistung und der Erfahrung.
 
-Inhalt und Ziele
+<sup>2</sup> Der Leistungslohn ist der jährlich durch die Vorgesetzten neu festgelegte individuelle Lohnanteil.
 
-Das Personalgespräch zwischen der direkten vorgesetzten Person
-und der Mitarbeiterin oder dem Mitarbeiter dient der Standortbestimmung, der Überprüfung der Notwendigkeit und Wirtschaftlichkeit der
-Aufgabenerfüllung, der Vereinbarung der Ziele, der Förderung der Zusammenarbeit und der beruflichen Entwicklung sowie der Leistungsbeurteilung.
-1
+###### Art. 31 3. Festlegung des individuellen Lohnes
 
-Das Personalgespräch findet jährlich statt; für einzelne Personalkategorien kann der Regierungsrat Ausnahmen festlegen.
-2
+<sup>1</sup> Der individuelle Lohn wird aufgrund der Leistungsbeurteilung sowie der Position innerhalb des Leistungslohnbandes beziehungsweise der Abweichung zur Lohnleitlinie jährlich durch die Vorgesetzten festgelegt. Er kann ohne Einhaltung einer Kündigungsfrist auf den 1. Januar angehoben oder gekürzt werden.
 
-Die Leistungsbeurteilung ist im Rahmen des Beschwerderechtes nicht
-anfechtbar.
-3
+<sup>2</sup> Der Regierungsrat kann in begründeten Fällen vom Leistungslohnband abweichen.
 
-6
+###### Art. 32–34 \* …
 
-165.1
-4.2.2 Lohnanspruch
-Art. 23
+###### Art. 35 \* Lohnanpassung 1. Grundsatz \*
 
-Individueller Lohn
+<sup>1</sup> Der Regierungsrat legt fest, wie die zur Verfügung stehenden Mittel generell und leistungsbezogen zu verteilen sind. Der Teuerungsausgleich gemäss Art. 35a ist für die generelle Lohnanpassung und nicht für die individuelle Lohnentwicklung der bestehenden Mitarbeiterinnen und Mitarbeiter einzusetzen. \*
 
-Die Mitarbeiterinnen und Mitarbeiter haben für ihre Arbeit Anspruch auf
-einen individuellen Lohn.
-1
+<sup>2</sup> Die Gerichte, die Schlichtungsbehörde und die Staatsanwaltschaft sind an diesen Entscheid gebunden. \*
 
-Art. 24
+###### Art. 35a \* 2. Teuerungsausgleich
 
-Zulagen
+<sup>1</sup> Der Landrat kann bei steigender Teuerung jeweils im Rahmen des Budgets eine Anpassung der Löhne auf Jahresbeginn beschliessen. Der Stand des Landesindexes für Konsumentenpreise Ende Juni ist dabei massgebend.
 
-Der individuelle Lohn wird ergänzt durch:
-1. * Sozialzulagen (Geburtszulage, Familien- beziehungsweise Unterstützungszulage sowie Kinder- und Ausbildungszulagen);
-2.
-Anerkennungsprämien für ausserordentliche Leistungen;
-3.
-Treueprämien.
-4. * Inkonvenienzzulagen.
-1
+<sup>2</sup> Bei seinem Entscheid lässt sich der Landrat von der Wirtschaftslage und der Lage der Kantonsfinanzen leiten.
 
-Der Anspruch auf Kinder- und Ausbildungszulagen richtet sich nach
-der Gesetzgebung über die Familienzulagen4). *
-2
+<sup>3</sup> Unterbleibt eine Teuerungsanpassung ganz oder teilweise, kann der Landrat im Rahmen eines künftigen Budgets eine Angleichung an den Landesindex für Konsumentenpreise beschliessen.
 
-Die Voraussetzungen für den Anspruch auf die übrigen Zulagen ordnet
-der Regierungsrat in der Vollzugsverordnung. Für den Anspruch auf
-Treueprämien gelten alle bei der gleichen Arbeitgeberin oder beim gleichen Arbeitgeber geleisteten Anstellungsjahre als anrechenbar. Die
-Lehrzeit sowie die unbezahlten Urlaube von mehr als einem Monat werden nicht angerechnet.
-3
+### 4.2.4 Weitere Ansprüche
 
-Art. 25
+###### Art. 36 Ferien und Urlaub
 
-Zusätzliche Entschädigungen
+<sup>1</sup> Die Mitarbeiterinnen und Mitarbeiter haben Anspruch auf mindestens vier Wochen bezahlte Ferien und in Einzelfällen auf Urlaub.
 
-Zusätzliche Entschädigungen werden ausgerichtet:
-1.
-für angeordnete Überstunden, wenn sie nicht kompensiert werden können;
-2.
-für die berufliche Inanspruchnahme ausserhalb des Arbeitsortes.
-1
+###### Art. 37 Aus- und Weiterbildung
 
-Art. 26
+<sup>1</sup> Die Arbeitgeberin beziehungsweise der Arbeitgeber fördert und unterstützt die Aus- und Weiterbildung des Personals durch geeignete Massnahmen.
 
-Lohnanspruch bei Arbeitsverhinderung
+###### Art. 38 Versicherungen 1. Krankentaggeld
 
-Bei unverschuldeter Verhinderung an der Arbeitsleistung infolge
-Krankheit, Schwangerschaft und Niederkunft, Unfall und Erfüllung gesetzlicher Pflichten haben Mitarbeiterinnen und Mitarbeiter Anspruch auf
-Lohn. Der Lohnanspruch endet spätestens mit Beendigung des Arbeitsverhältnisses. *
-1
+<sup>1</sup> Die Arbeitgeberin beziehungsweise der Arbeitgeber schliesst für das Personal eine Kollektivkrankentaggeldversicherung ab; der Regierungsrat setzt die Beteiligung der Versicherten an den Prämienzahlungen fest.
 
-Art. 27
+###### Art. 39 2. Unfall
 
-Auszahlung und Verrechnung
+<sup>1</sup> Die Arbeitgeberin beziehungsweise der Arbeitgeber versichert das Personal gegen die Folgen von Unfällen; der Regierungsrat setzt die Beteiligung der Versicherten an den Prämienzahlungen der Nichtberufsunfallversicherung fest.
 
-1
+###### Art. 40 3. Berufliche Vorsorge
 
-Der Lohn wird in der Regel monatlich ausbezahlt.
+<sup>1</sup> Die berufliche Vorsorge richtet sich nach der Gesetzgebung über die kantonale Pensionskasse[^5].
 
-4)
+<sup>2</sup> Der Regierungsrat legt im Rahmen der bewilligten Kredite die besonderen Sparpläne fest, die für das Personal gelten; Art. 17 Abs. 3 des Pensionskassengesetzes[^6] bleibt vorbehalten. \*
 
-NG 762.1, SR 836.2
+###### Art. 41 Mitsprache- und Vorschlagsrecht
 
-7
+<sup>1</sup> Mitarbeiterinnen und Mitarbeiter haben Anspruch auf regelmässige Information. Sie haben das Recht, sich zu allen Betriebs- und Personalfragen zu äussern und Vorschläge einzureichen.
 
-165.1
-Ansprüche der Arbeitgeberin oder des Arbeitgebers, welche in direktem Zusammenhang mit dem Arbeitsverhältnis stehen, sowie Beiträge
-an Versicherungen können mit dem Lohn verrechnet werden.
-2
+<sup>2</sup> Die Arbeitgeberin beziehungsweise der Arbeitgeber pflegt die Sozialpartnerschaft. Organ der Mitsprache in allen grundsätzlichen Fragen des Arbeitsverhältnisses ist die Arbeitsgemeinschaft der kantonal tätigen Personalverbände.
 
-Art. 28
+## 4.3 Pflichten
 
-Entlöhnungsnachgenuss
+###### Art. 42 Grundsatz
 
-Die Erben von während der Dauer des Arbeitsverhältnisses verstorbenen Mitarbeiterinnen und Mitarbeitern haben Anspruch auf Entlöhnungsnachgenuss.
-1
+<sup>1</sup> Mitarbeiterinnen und Mitarbeiter haben in Beachtung von Verfassung und Gesetzgebung, die ihnen übertragenen Aufgaben sorgfältig, gewissenhaft und wirtschaftlich auszuführen und die Interessen der Arbeitgeberin oder des Arbeitgebers in guten Treuen zu wahren.
 
-4.2.3 Lohnsystem und Lohnsumme
-Art. 29
-1
+###### Art. 43 Geschenke und andere Vorteile
 
-Lohnsystem
-1. Grundsatz
+<sup>1</sup> Mitarbeiterinnen und Mitarbeitern ist es untersagt, im Hinblick auf berufliche Verrichtungen Geschenke oder andere Vorteile für sich oder für Dritte zu beanspruchen, anzunehmen oder sich versprechen zu lassen.
 
-Jede Stelle wird einem Funktions- und Leistungslohnband zugeordnet.
+<sup>2</sup> Widerrechtlich angenommene Geschenke und andere Vorteile verfallen der Arbeitgeberin oder dem Arbeitgeber.
 
-Das Leistungslohnband ergänzt das Funktionslohnband und wird vom
-höchstmöglichen Lohn begrenzt.
-2
+###### Art. 44 Schweigepflicht
 
-Der Regierungsrat legt die Funktions- und Leistungslohnbänder fest;
-er kann diese anheben oder senken.
-3
+<sup>1</sup> Mitarbeiterinnen und Mitarbeiter haben Wahrnehmungen, die sie in Ausübung ihrer Arbeit gemacht haben und sich auf ihre beruflichen Obliegenheiten beziehen, geheim zu halten.
 
-Für jedes Leistungslohnband legt er in der Form einer Lohnleitlinie den
-Zielbereich für einen leistungsgerechten Lohn fest; er kann diesen den
-veränderten Verhältnissen anpassen.
-4
+<sup>2</sup> Die Schweigepflicht bleibt auch nach Auflösung des Arbeitsverhältnisses bestehen.
 
-Art. 30
+<sup>3</sup> Wo es im Interesse der Sache liegt, kann die zuständige Direktion Mitarbeiterinnen und Mitarbeiter von der Schweigepflicht schriftlich entbinden.
 
-2. Begriffe
+<sup>4</sup> Die Schweigepflicht gilt nicht:
 
-Der Funktionslohn ist die Abgeltung der Anforderungen und Belastungen einer Stelle, unabhängig von der Leistung und der Erfahrung.
-1
+- 1. gegenüber vorgesetzten Instanzen und Behörden in deren Zuständigkeitsbereich;
+- 2. wo die Gesetzgebung Ausnahmen vorsieht.
 
-Der Leistungslohn ist der jährlich durch die Vorgesetzten neu festgelegte individuelle Lohnanteil.
-2
+###### Art. 45 Herausgabe von Akten
 
-Art. 31
+<sup>1</sup> Mitarbeiterinnen und Mitarbeiter haben andern Ämtern Akteneinsicht zu gewähren und Auskünfte zu erteilen, wenn dies zur Erfüllung von deren gesetzlichen Aufgabe notwendig ist und dadurch nicht die das öffentliche Interesse überwiegenden schutzwürdigen Interessen einer betroffenen Person verletzt werden.
 
-3. Festlegung des individuellen Lohnes
+<sup>2</sup> Im Zweifelsfalle entscheidet die zuständige Direktion unter Vorbehalt des Weiterzugs an den Regierungsrat.
 
-Der individuelle Lohn wird aufgrund der Leistungsbeurteilung sowie
-der Position innerhalb des Leistungslohnbandes beziehungsweise der
-Abweichung zur Lohnleitlinie jährlich durch die Vorgesetzten festgelegt.
-Er kann ohne Einhaltung einer Kündigungsfrist auf den 1. Januar angehoben oder gekürzt werden.
-1
+###### Art. 46 Streikverbot
 
-Der Regierungsrat kann in begründeten Fällen vom Leistungslohnband
-abweichen.
-2
+<sup>1</sup> Mitarbeiterinnen und Mitarbeiter dürfen nicht in Streik treten.
 
-8
+###### Art. 47 Tätigkeitsbereich und Stellvertretung
 
-165.1
-Art. 32 *
+<sup>1</sup> Mitarbeiterinnen und Mitarbeiter können verpflichtet werden, Arbeiten auszuführen, für die sie nicht ausdrücklich angestellt worden sind, soweit ihnen dies aufgrund ihrer Voraussetzungen und Fähigkeiten sowie ihrer bisherigen Tätigkeit zugemutet werden kann. Insbesondere besteht eine Stellvertretungspflicht.
 
-Lohnsumme
-1. Begriff
+###### Art. 48 Nebenberufliche Tätigkeit und Mandat
 
-Die Lohnsumme ist der für die Erfüllung des Leistungsauftrages zur
-Verfügung gestellte Betrag zur Bezahlung der individuellen Löhne.
-1
+<sup>1</sup> Mitarbeiterinnen und Mitarbeiter haben die Übernahme einer bezahlten beruflichen oder nebenberuflichen Tätigkeit oder eines Mandats vorgängig der Anstellungsinstanz zu melden. \*
 
-Die Sozialzulagen, die Anerkennungsprämien, die Treueprämien und
-die erforderlichen Mittel für den Entlöhnungsnachgenuss sind nicht Bestandteil der Lohnsumme.
-2
+<sup>2</sup> Die Anstellungsinstanz kann die Übernahme der bezahlten nebenberuflichen Tätigkeit beziehungsweise des Mandats mittels Verfügung untersagen, wenn dies zu einem Interessenkonflikt oder zu einer zeitlichen Überbeanspruchung führen kann. Nachträglich darf die Ausübung der nebenberuflichen Tätigkeit beziehungsweise des Mandats nur untersagt werden, wenn sich seit der ordnungsgemässen Meldung die Verhältnisse erheblich geändert haben. \*
 
-Art. 33 *
+<sup>3</sup> Übt die Mitarbeiterin beziehungsweise der Mitarbeiter die bezahlten nebenberufliche Tätigkeit beziehungsweise das Mandat trotz rechtskräftiger Untersagung aus, stellt dies einen wesentlichen Kündigungsgrund gemäss Art. 59 Abs. 1 Ziff. 5 dar. \*
 
-2. Festlegung
+###### Art. 49 Mitgliedschaft in Behörden
 
-Der Landrat legt auf Antrag des Regierungsrates beziehungsweise des
-Obergerichts mit dem Budget die Lohnsumme für das folgende Jahr
-fest.
-1
+<sup>1</sup> Für die im Rahmen der Gesetzgebung zulässige Wahl in eine Behörde ist die Bewilligung des Regierungsrates beziehungsweise der zuständigen Gerichtsbehörde erforderlich.
 
-Dabei ist die bisher zur Verfügung gestellte Lohnsumme wie folgt anzupassen:
-1.
-um den Betrag, der sich aus der Erweiterung oder Verminderung
-des Leistungsauftrages ergibt;
-2.
-um den Betrag für generelle sowie leistungsbezogene Lohnanpassungen.
-2
+<sup>2</sup> Die Mitgliedschaft in der Behörde darf die Aufgabenerfüllung nicht beeinträchtigen.
 
-Der Landrat kann die Lohnsumme des Kantons und der Gemeinden
-zusätzlich anpassen, um dem Arbeitsmarkt oder der Lohnstruktur Rechnung zu tragen. *
-3
+<sup>3</sup> Gleichzeitig ist festzulegen, ob für die Beanspruchung während der ordentlichen Arbeitszeit ein Lohnabzug zu erfolgen hat.
 
-Art. 34 *
+###### Art. 50 Wohnsitz
 
-3. Nachtragskredit
+<sup>1</sup> Die Anstellungsinstanz ist berechtigt, Mitarbeiterinnen und Mitarbeiter in begründeten Fällen zur Wohnsitznahme in einem begrenzten Umkreis des Arbeitsortes zu verpflichten.
 
-Wird der Leistungsauftrag nach erfolgter Genehmigung des Budgets
-erweitert, hat der Landrat die erforderlichen Mittel durch Anpassung der
-Lohnsumme bereitzustellen.
-1
+###### Art. 51 \* Arbeitszeit 1. Leistungserfassung
 
-Der Nachtragskredit ist gleichzeitig mit der Erweiterung des Leistungsauftrages zu beschliessen.
-2
+<sup>1</sup> Die Mitarbeiterinnen und Mitarbeiter erfassen ihre Arbeitszeit und ihre Leistungen.
 
-Art. 35 *
+<sup>2</sup> Die Arbeitszeit wird den Leistungen zugeordnet.
 
-Lohnanpassung
+###### Art. 52 2. Überstunden
 
-Der Regierungsrat legt fest, wie die zur Verfügung stehenden Mittel
-generell und leistungsbezogen zu verteilen sind.
-1
+<sup>1</sup> Die Mitarbeiterinnen und Mitarbeiter sind zur Leistung von Überstunden ausserhalb der vorgeschriebenen Arbeitszeit verpflichtet, wenn es der Arbeitsanfall erfordert und die vorgesetzte Person die Überstunden anordnet. \*
 
-4.2.4 Weitere Ansprüche
-Art. 36
+###### Art. 53 Ausstand
 
-Ferien und Urlaub
+<sup>1</sup> Mitarbeiterinnen und Mitarbeiter haben in den Ausstand zu treten und das Geschäft der stellvertretenden oder vorgesetzten Person zu überweisen:
 
-Die Mitarbeiterinnen und Mitarbeiter haben Anspruch auf mindestens
-vier Wochen bezahlte Ferien und in Einzelfällen auf Urlaub.
-1
+- 1. in eigener Sache, oder wenn sie sonst ein unmittelbares persönliches Interesse am Geschäft haben;
+- 2. \* in Sachen einer Person, die in gerader Linie oder bis und mit dem dritten Grad der Seitenlinie blutsverwandt oder verschwägert ist;
+- 2a. \* in Sachen der Ehegattin oder des Ehegatten und der Partnerin oder des Partners aus eingetragener Partnerschaft;
+- 2b. \* in Sachen der Ehegattin oder des Ehegatten und der Partnerin oder des Partners aus eingetragener Partnerschaft von Geschwistern;
+- 3. \* in Sachen der Adoptiv- oder Pflegeeltern, eines Adoptiv- oder Pflegekindes sowie einer Person, deren Vormund oder Beistand sie ist;
+- 4. in Sachen einer juristischen Person des öffentlichen oder privaten Rechts, der sie als Organ angehören, und in Sachen einer Kollektiv- oder Kommanditgesellschaft, deren Mitglied sie sind;
+- 5. \* in Sachen, in denen sie mit der Anwältin oder dem Anwalt beziehungsweise der bevollmächtigten Person einer Partei in einem Verwandtschaftsverhältnis gemäss Ziff. 2, 2a und 2b steht;
+- 6. in Sachen, in denen sie selbst oder eine Partei aus begründeten Bedenken gegen ihre Unbefangenheit den Ausstand verlangen.
 
-9
+<sup>2</sup> Über Streitigkeiten entscheidet die vorgesetzte Stelle.
 
-165.1
-Art. 37
+<sup>3</sup> Weitergehende Bestimmungen der Gesetzgebung über den Ausstand bleiben vorbehalten.
 
-Aus- und Weiterbildung
+###### Art. 53a \* Registerauszüge
 
-Die Arbeitgeberin beziehungsweise der Arbeitgeber fördert und unterstützt die Aus- und Weiterbildung des Personals durch geeignete Massnahmen.
-1
+<sup>1</sup> Die Anstellungsinstanz kann von Mitarbeiterinnen und Mitarbeitern in begründeten Fällen Registerauszüge verlangen.
 
-Art. 38
+# 5 Beendigung des Arbeitsverhältnisses
 
-Versicherungen
-1. Krankentaggeld
+###### Art. 54 Beendigungsarten
 
-Die Arbeitgeberin beziehungsweise der Arbeitgeber schliesst für das
-Personal eine Kollektivkrankentaggeldversicherung ab; der Regierungsrat setzt die Beteiligung der Versicherten an den Prämienzahlungen
-fest.
-1
+<sup>1</sup> Das Arbeitsverhältnis endet durch:
 
-Art. 39
+- 1. Kündigung;
+- 1a. \* Auflösung infolge Invalidität;
+- 2. Auflösung im gegenseitigen Einvernehmen;
+- 3. Fristablauf gemäss Vertrag;
+- 4. vorzeitige Pensionierung;
+- 5. Erreichen der Altersgrenze;
+- 6. Tod.
 
-2. Unfall
+###### Art. 54a \* Auflösung infolge Invalidität
 
-Die Arbeitgeberin beziehungsweise der Arbeitgeber versichert das
-Personal gegen die Folgen von Unfällen; der Regierungsrat setzt die
-Beteiligung der Versicherten an den Prämienzahlungen der Nichtberufsunfallversicherung fest.
-1
+<sup>1</sup> Die Anstellungsinstanz löst Arbeitsverhältnisse mit Mitarbeiterinnen und Mitarbeiter, die durch die Sozialversicherung invalid erklärt werden, unter Einhaltung der ordentlichen Fristen und Termine auf.
 
-Art. 40
+<sup>2</sup> Das Arbeitsverhältnis wird entsprechend der Rentenabstufung gemäss dem Grad der Invalidität ganz oder teilweise aufgelöst.
 
-3. Berufliche Vorsorge
+<sup>3</sup> Die Auflösungsverfügung durch eine vom Regierungsrat bezeichnete Anstellungsinstanz bedarf der Genehmigung des Regierungsrates. Dieser eröffnet die Auflösungsverfügung zusammen mit dem Genehmigungsentscheid.
 
-Die berufliche Vorsorge richtet sich nach der Gesetzgebung über die
-kantonale Pensionskasse5).
-1
+<sup>4</sup> Gegen Auflösungsverfügungen infolge Invalidität kann binnen 20 Tagen nach erfolgter Zustellung Einsprache erhoben werden.
 
-Der Regierungsrat legt im Rahmen der bewilligten Kredite die besonderen Sparpläne fest, die für das Personal gelten; Art. 17 Abs. 3 des
-Pensionskassengesetzes6) bleibt vorbehalten. *
-2
+<sup>5</sup> Gegen den Einspracheentscheid kann binnen 20 Tagen nach erfolgter Zustellung beim Verwaltungsgericht Beschwerde erhoben werden.
 
-Art. 41
+###### Art. 55 Kündigung 1. Grundsatz, Zuständigkeit
 
-Mitsprache- und Vorschlagsrecht
+<sup>1</sup> Das Arbeitsverhältnis kann von jeder Vertragspartei gekündigt werden.
 
-Mitarbeiterinnen und Mitarbeiter haben Anspruch auf regelmässige Information. Sie haben das Recht, sich zu allen Betriebs- und Personalfragen zu äussern und Vorschläge einzureichen.
-1
+<sup>2</sup> Für die Kündigung der Arbeitgeberin beziehungsweise des Arbeitgebers sind zuständig:
 
-Die Arbeitgeberin beziehungsweise der Arbeitgeber pflegt die Sozialpartnerschaft. Organ der Mitsprache in allen grundsätzlichen Fragen
-des Arbeitsverhältnisses ist die Arbeitsgemeinschaft der kantonal tätigen Personalverbände.
-2
+- 1. die Gerichtsbehörden für ihre Mitarbeiterinnen und Mitarbeiter;
+- 2. das Landratsbüro für die vom Landrat gewählten Mitarbeiterinnen und Mitarbeiter;
+- 3. der Regierungsrat beziehungsweise die von ihm bezeichnete Anstellungsinstanz für alle anderen Mitarbeiterinnen und Mitarbeiter.
 
-5)
-6)
+<sup>3</sup> Die Kündigung durch eine vom Regierungsrat bezeichnete Anstellungsinstanz bedarf der Genehmigung des Regierungsrates. Dieser eröffnet die Kündigung zusammen mit dem Genehmigungsentscheid. \*
 
-NG 165.2
-NG 165.2
+###### Art. 56 2. Kündigungsfristen und ‑termine
 
-10
+<sup>1</sup> Die Kündigungsfrist beträgt drei Monate auf das Monatsende beziehungsweise während der Probezeit sieben Tage auf das Ende der Kalenderwoche. \*
 
-165.1
-4.3 Pflichten
-Art. 42
+<sup>1a</sup> Die Probezeit beträgt drei Monate. \*
 
-Grundsatz
+<sup>2</sup> Bei Lehrkräften gilt während des ersten Jahres eine Kündigungsfrist von 2 Monaten auf das Ende eines Semesters und im überjährigen Arbeitsverhältnis eine Kündigungsfrist von 6 Monaten auf Ende Juli, sofern nicht im Arbeitsvertrag ausdrücklich eine andere Regelung vereinbart wurde.
 
-Mitarbeiterinnen und Mitarbeiter haben in Beachtung von Verfassung
-und Gesetzgebung, die ihnen übertragenen Aufgaben sorgfältig, gewissenhaft und wirtschaftlich auszuführen und die Interessen der Arbeitgeberin oder des Arbeitgebers in guten Treuen zu wahren.
-1
+<sup>3</sup> Im Arbeitsvertrag vereinbarte Kündigungsfristen gehen vor.
 
-Art. 43
+<sup>4</sup> Nach erfolgter Kündigung kann im gegenseitigen Einvernehmen der Zeitpunkt des Austritts abweichend von der Kündigungsfrist festgelegt werden.
 
-Geschenke und andere Vorteile
+###### Art. 57 3. fristlose Auflösung
 
-Mitarbeiterinnen und Mitarbeitern ist es untersagt, im Hinblick auf
-berufliche Verrichtungen Geschenke oder andere Vorteile für sich oder
-für Dritte zu beanspruchen, anzunehmen oder sich versprechen zu lassen.
-1
+<sup>1</sup> Aus wichtigen Gründen kann das Arbeitsverhältnis jederzeit fristlos aufgelöst werden.
 
-Widerrechtlich angenommene Geschenke und andere Vorteile verfallen der Arbeitgeberin oder dem Arbeitgeber.
-2
+<sup>2</sup> Als wichtiger Grund gilt namentlich jeder Umstand, bei dessen Vorhandensein der kündigenden Partei nach Treu und Glauben die Fortsetzung des Arbeitsverhältnisses nicht mehr zugemutet werden darf.
 
-Art. 44
+<sup>3</sup> Die unverschuldete Verhinderung der Mitarbeiterin oder des Mitarbeiters an der Arbeitsleistung gilt in keinem Fall als wichtiger Grund.
 
-Schweigepflicht
+###### Art. 58 4. Form, Begründung, Anhörung
 
-Mitarbeiterinnen und Mitarbeiter haben Wahrnehmungen, die sie in
-Ausübung ihrer Arbeit gemacht haben und sich auf ihre beruflichen Obliegenheiten beziehen, geheim zu halten.
-1
+<sup>1</sup> Die Kündigung hat schriftlich zu erfolgen.
 
-Die Schweigepflicht bleibt auch nach Auflösung des Arbeitsverhältnisses bestehen.
-2
+<sup>2</sup> Die Mitarbeiterin oder der Mitarbeiter hat nur die fristlose Kündigung zu begründen.
 
-Wo es im Interesse der Sache liegt, kann die zuständige Direktion Mitarbeiterinnen und Mitarbeiter von der Schweigepflicht schriftlich entbinden.
-3
+<sup>3</sup> Die zuständige Instanz gemäss Art. 55 Abs. 2 hat die Kündigung in jedem Fall zu begründen; sie hat vor der Kündigung Betroffene anzuhören.
 
-Die Schweigepflicht gilt nicht:
-1.
-gegenüber vorgesetzten Instanzen und Behörden in deren Zuständigkeitsbereich;
-2.
-wo die Gesetzgebung Ausnahmen vorsieht.
-4
+###### Art. 59 5. zulässige Gründe und Vorverfahren
 
-Art. 45
+<sup>1</sup> Gemäss Art. 56 kann gekündigt werden, wenn wesentliche Gründe vorliegen. Wesentliche Gründe liegen insbesondere vor, wenn:
 
-Herausgabe von Akten
+- 1. die Mitarbeiterin oder der Mitarbeiter längerfristig oder dauernd an der Aufgabenerfüllung verhindert ist;
+- 2. \* die Stelle aufgehoben oder geänderten organisatorischen beziehungsweise wirtschaftlichen Gegebenheiten angepasst wird;
+- 3. die Mitarbeiterin oder der Mitarbeiter ungenügende Leistungen erbringt;
+- 4. die Mitarbeiterin oder der Mitarbeiter mangelnde Fach-, Führungs- oder Sozialkompetenz ausweist;
+- 4a. \* die Mitarbeiterin oder der Mitarbeiter ungenügend mit Vorgesetzten und Mitarbeitenden im Sinne der gemeinsamen Zielsetzung kooperiert;
+- 5. die Mitarbeiterin oder der Mitarbeiter die vertraglichen oder gesetzlichen Verpflichtungen verletzt hat;
+- 6. die Mitarbeiterin oder der Mitarbeiter eine strafbare Handlung begangen hat, die nach Treu und Glauben mit der korrekten Aufgabenerfüllung nicht vereinbar ist.
 
-Mitarbeiterinnen und Mitarbeiter haben andern Ämtern Akteneinsicht
-zu gewähren und Auskünfte zu erteilen, wenn dies zur Erfüllung von deren gesetzlichen Aufgabe notwendig ist und dadurch nicht die das öffentliche Interesse überwiegenden schutzwürdigen Interessen einer
-betroffenen Person verletzt werden.
-1
+<sup>2</sup> Soll die Kündigung mangels erforderlicher Fach-, Führungs- oder Sozialkompetenz beziehungsweise wegen mangelnder Kooperationsbereitschaft oder ungenügender Leistungen ausgesprochen werden, ist der Mitarbeiterin beziehungsweise dem Mitarbeiter vorgängig eine angemessene Bewährungsfrist einzuräumen. \*
 
-Im Zweifelsfalle entscheidet die zuständige Direktion unter Vorbehalt
-des Weiterzugs an den Regierungsrat.
-2
+<sup>3</sup> Die Einräumung einer Bewährungsfrist ist nicht erforderlich:
 
-11
+- 1. \* während der Probezeit;
+- 2. \* für Mitarbeiterinnen und Mitarbeiter, die das ordentliche Pensionsalter gemäss Art. 71 erreicht haben.
 
-165.1
-Art. 46
-1
+<sup>4</sup> Keine wesentlichen Gründe müssen vorliegen für Mitarbeiterinnen und Mitarbeiter, die sich in der Probezeit befinden oder das ordentliche Pensionsalter erreicht haben. \*
 
-Streikverbot
+###### Art. 60 Einsprache
 
-Mitarbeiterinnen und Mitarbeiter dürfen nicht in Streik treten.
+<sup>1</sup> Gegen die Kündigung kann binnen 20 Tagen nach erfolgter Zustellung Einsprache erhoben werden: \*
 
-Art. 47
+- 1. bei der zuständigen Gerichtsinstanz durch ihre Mitarbeiterinnen und Mitarbeiter;
+- 2. beim Landratsbüro durch die vom Landrat gewählten Mitarbeiterinnen und Mitarbeiter;
+- 3. beim Regierungsrat durch alle anderen Mitarbeiterinnen und Mitarbeiter.
 
-Tätigkeitsbereich und Stellvertretung
+###### Art. 61 Verwaltungsgerichtsbeschwerde
 
-Mitarbeiterinnen und Mitarbeiter können verpflichtet werden, Arbeiten
-auszuführen, für die sie nicht ausdrücklich angestellt worden sind, soweit ihnen dies aufgrund ihrer Voraussetzungen und Fähigkeiten sowie
-ihrer bisherigen Tätigkeit zugemutet werden kann. Insbesondere besteht eine Stellvertretungspflicht.
-1
+<sup>1</sup> Gegen den Einspracheentscheid kann binnen 20 Tagen nach erfolgter Zustellung beim Verwaltungsgericht Beschwerde erhoben werden.
 
-Art. 48
+###### Art. 62 Aufschiebende Wirkung
 
-Nebenberufliche Tätigkeit und Mandat
+<sup>1</sup> Einsprache und Verwaltungsgerichtsbeschwerde haben keine aufschiebende Wirkung.
 
-Mitarbeiterinnen und Mitarbeiter haben die Übernahme einer bezahlten
-beruflichen oder nebenberuflichen Tätigkeit oder eines Mandats vorgängig der Anstellungsinstanz zu melden. *
-1
+###### Art. 63 Feststellungsentscheid
 
-Die Anstellungsinstanz kann die Übernahme der bezahlten nebenberuflichen Tätigkeit beziehungsweise des Mandats mittels Verfügung untersagen, wenn dies zu einem Interessenkonflikt oder zu einer zeitlichen
-Überbeanspruchung führen kann. Nachträglich darf die Ausübung der
-nebenberuflichen Tätigkeit beziehunsweise des Mandats nur untersagt
-werden, wenn sich seit der ordnungsgemässen Meldung die Verhältnisse erheblich geändert haben. *
-2
+<sup>1</sup> Erachtet das Verwaltungsgericht eine Kündigung als unzulässig im Sinne von Art. 57 beziehungsweise Art. 59, erlässt es einen Feststellungsentscheid.
 
-Übt die Mitarbeiterin beziehungsweise der Mitarbeiter die bezahlten
-nebenberufliche Tätigkeit beziehungsweise das Mandat trotz rechtskräftiger Untersagung aus, stellt dies einen wesentlichen Kündigungsgrund
-gemäss Art. 59 Abs. 1 Ziff. 5 dar. *
-3
+<sup>2</sup> Dieser Entscheid ist den Parteien und der Anstellungsinstanz zu eröffnen.
 
-Art. 49
+###### Art. 64 Schadenersatz
 
-Mitgliedschaft in Behörden
+<sup>1</sup> Bei unzulässiger Kündigung durch die Arbeitgeberin oder den Arbeitgeber hat die bisherige Mitarbeiterin oder der bisherige Mitarbeiter Anspruch auf Schadenersatz, höchstens aber die Hälfte der bisherigen Jahresbesoldung.
 
-Für die im Rahmen der Gesetzgebung zulässige Wahl in eine Behörde
-ist die Bewilligung des Regierungsrates beziehungsweise der zuständigen Gerichtsbehörde erforderlich.
-1
+<sup>2</sup> Der Anspruch entfällt, sobald die von der Anstellungsinstanz angebotene Weiterbeschäftigung an einem gleichwertigen Arbeitsplatz abgelehnt wird.
 
-Die Mitgliedschaft in der Behörde darf die Aufgabenerfüllung nicht beeinträchtigen.
-2
+###### Art. 65 \* Abgangsentschädigung 1. allgemein
 
-Gleichzeitig ist festzulegen, ob für die Beanspruchung während der ordentlichen Arbeitszeit ein Lohnabzug zu erfolgen hat.
-3
+<sup>1</sup> Endigt ein Arbeitsverhältnis durch Kündigung der Arbeitgeberin oder des Arbeitgebers oder durch Auflösung des Arbeitsverhältnisses im gegenseitigen Einvernehmen, kann eine Abgangsentschädigung in der Höhe von höchstens der Hälfte der bisherigen Jahresbesoldung geleistet werden.
 
-Art. 50
+<sup>2</sup> An Arbeitnehmende, die das 62. Altersjahr vollendet haben, kann nur eine Entschädigung gemäss Art. 65a geleistet werden.
 
-Wohnsitz
+<sup>3</sup> Der Regierungsrat entscheidet im Einzelfall über Auszahlung und Höhe der Abgangsentschädigung.
 
-Die Anstellungsinstanz ist berechtigt, Mitarbeiterinnen und Mitarbeiter
-in begründeten Fällen zur Wohnsitznahme in einem begrenzten Umkreis des Arbeitsortes zu verpflichten.
-1
+###### Art. 65a \* 2. bei vorzeitiger Pensionierung
 
-12
+<sup>1</sup> Bei einer vorzeitigen Pensionierung nach dem vollendeten 62. Altersjahr besteht ein Anspruch auf eine Abgangsentschädigung, wenn:
 
-165.1
-Art. 51 *
+- 1. die vorzeitige Pensionierung aufgrund einer Kündigung durch die Arbeitgeberin beziehungsweise den Arbeitgeber oder aufgrund der Auflösung des Arbeitsverhältnisses im gegenseitigen Einvernehmen erfolgt; und
+- 2. die Wahrnehmung der beruflichen Aufgaben infolge ausgewiesener gesundheitlicher Probleme eingeschränkt ist oder die Stelle aufgehoben oder geänderten organisatorischen beziehungsweise wirtschaftlichen Gegebenheiten angepasst wird.
 
-Arbeitszeit
-1. Leistungserfassung
+<sup>2</sup> Die Entschädigung erfolgt in Form einer Einlage in die Pensionskasse zur Finanzierung einer AHV-Ersatzrente. Der Anspruch auf die Abgangsentschädigung entfällt, wenn bei der Pensionskasse keine Einlage mehr möglich ist.
 
-Die Mitarbeiterinnen und Mitarbeiter erfassen ihre Arbeitszeit und ihre
-Leistungen.
-1
+<sup>3</sup> Die Höhe der Einlage ist so festzulegen, dass damit bis zum Erreichen des ordentlichen Pensionsalters gemäss der Bundesgesetzgebung über die Alters- und Hinterlassenenversicherung[^7] je vollendetes Dienstjahr 4 Prozent, höchstens aber 60 Prozent der ungekürzten maximalen und einfachen AHV-Altersrente als AHV-Ersatzrente ausgerichtet werden kann. Die Einlage wird gestützt auf das durchschnittliche Arbeitspensum der letzten fünf Jahre anteilsmässig gekürzt.
 
-2
+<sup>4</sup> Der Regierungsrat entscheidet über den Anspruch und die Höhe der Einlage
 
-Die Arbeitszeit wird den Leistungen zugeordnet.
+###### Art. 66 Nichtige Kündigung 1. Gründe
 
-Art. 52
+<sup>1</sup> Eine Kündigung durch die Arbeitgeberin oder den Arbeitgeber ist nichtig, wenn sie:
 
-2. Überstunden
+- 1. Folge der ordnungsgemässen Durchsetzung gesetzlicher oder behördlicher Erlasse ist;
+- 2. wegen einer Eigenschaft ausgesprochen wird, die der Mitarbeiterin beziehungsweise dem Mitarbeiter kraft der eigenen Persönlichkeit zusteht, es sei denn, diese Eigenschaft stehe in einem Zusammenhang mit dem Arbeitsverhältnis oder beeinträchtige wesentlich die Zusammenarbeit im Betrieb;
+- 3. ausschliesslich ausgesprochen wird, um die Entstehung von Ansprüchen der Mitarbeiterin beziehungsweise des Mitarbeiters aus dem Arbeitsverhältnis zu vereiteln;
+- 4. erfolgt, weil die Mitarbeiterin oder der Mitarbeiter nach Treu und Glauben Ansprüche aus dem Arbeitsverhältnis geltend macht;
+- 5. ausgesprochen wird, weil die Mitarbeiterin oder der Mitarbeiter schweizerischen obligatorischen Militär- oder Schutzdienst oder schweizerischen Zivildienst leistet oder eine nicht freiwillig übernommene gesetzliche Pflicht erfüllt;
+- 6. im Zusammenhang mit der Tätigkeit als gewählte Personalvertreterin oder gewählter Personalvertreter steht;
+- 7. erfolgt, weil die Mitarbeiterin oder der Mitarbeiter einem Personalverband angehört oder nicht angehört oder weil sie oder er eine gewerkschaftliche Tätigkeit rechtmässig ausübt;
+- 8. zur Unzeit gemäss Art. 336c Abs. 1 OR erfolgt.
 
-Die Mitarbeiterinnen und Mitarbeiter sind zur Leistung von Überstunden ausserhalb der vorgeschriebenen Arbeitszeit verpflichtet, wenn es
-der Arbeitsanfall erfordert und die vorgesetzte Person die Überstunden
-anordnet. *
-1
+###### Art. 67 2. Verfahren a) Einsprache
 
-Art. 53
+<sup>1</sup> Die Nichtigkeit der Kündigung ist mit der Einsprache gemäss Art. 60 geltend zu machen.
 
-Ausstand
+<sup>2</sup> Jedes spätere Vorbringen der Nichtigkeit ist unzulässig.
 
-Mitarbeiterinnen und Mitarbeiter haben in den Ausstand zu treten und
-das Geschäft der stellvertretenden oder vorgesetzten Person zu überweisen:
-1.
-in eigener Sache, oder wenn sie sonst ein unmittelbares persönliches Interesse am Geschäft haben;
-2. * in Sachen einer Person, die in gerader Linie oder bis und mit dem
-dritten Grad der Seitenlinie blutsverwandt oder verschwägert ist;
-2a. * in Sachen der Ehegattin oder des Ehegatten und der Partnerin
-oder des Partners aus eingetragener Partnerschaft;
-2b. * in Sachen der Ehegattin oder des Ehegatten und der Partnerin
-oder des Partners aus eingetragener Partnerschaft von Geschwistern;
-3. * in Sachen der Adoptiv- oder Pflegeeltern, eines Adoptiv- oder
-Pflegekindes sowie einer Person, deren Vormund oder Beistand
-sie ist;
-4.
-in Sachen einer juristischen Person des öffentlichen oder privaten
-Rechts, der sie als Organ angehören, und in Sachen einer
-Kollektiv- oder Kommanditgesellschaft, deren Mitglied sie sind;
-5. * in Sachen, in denen sie mit der Anwältin oder dem Anwalt beziehungsweise der bevollmächtigten Person einer Partei in einem
-Verwandtschaftsverhältnis gemäss Ziff. 2, 2a und 2b steht;
-6.
-in Sachen, in denen sie selbst oder eine Partei aus begründeten
-Bedenken gegen ihre Unbefangenheit den Ausstand verlangen.
-1
+###### Art. 68 b) Verwaltungsgerichtsbeschwerde
 
-2
+<sup>1</sup> Gegen den Einspracheentscheid kann binnen 20 Tagen nach erfolgter Zustellung beim Verwaltungsgericht Beschwerde erhoben werden.
 
-Über Streitigkeiten entscheidet die vorgesetzte Stelle.
+###### Art. 69 c) aufschiebende Wirkung
 
-Weitergehende Bestimmungen der Gesetzgebung über den Ausstand
-bleiben vorbehalten.
-3
+<sup>1</sup> Einsprache und Verwaltungsgerichtsbeschwerde haben keine aufschiebende Wirkung.
 
-13
+###### Art. 70 Folgen der Nichtigkeit
 
-165.1
-Art. 53a *
+<sup>1</sup> Ist die Kündigung nichtig, hat die Mitarbeiterin oder der Mitarbeiter Anspruch auf eine angemessene Weiterbeschäftigung an einem gleichwertigen Arbeitsplatz.
 
-Registerauszüge
+<sup>2</sup> Ist die Weiterbeschäftigung ohne Verschulden der Mitarbeiterin oder des Mitarbeiters nicht möglich, besteht ein Anspruch auf vollen Schadenersatz; Leistungen von AHV, IV, Unfallversicherung, Militärversicherung und entsprechenden ausländischen Sozialversicherungen sind bei der Berechnung des Schadenersatzes voll anrechenbar.
 
-Die Anstellungsinstanz kann von Mitarbeiterinnen und Mitarbeitern in
-begründeten Fällen Registerauszüge verlangen.
-1
+###### Art. 71 Pensionierung 1. ordentliche
 
-5 Beendigung des Arbeitsverhältnisses
-Art. 54
+<sup>1</sup> Mitarbeiterinnen und Mitarbeiter treten ordentlicherweise auf das Ende jenes Monats, in welchem sie das 65. Altersjahr vollenden, in den Ruhestand.
 
-Beendigungsarten
+###### Art. 72 \* 2. vorzeitige
 
-Das Arbeitsverhältnis endet durch:
-1.
-Kündigung;
-1a. * Auflösung infolge Invalidität;
-2.
-Auflösung im gegenseitigen Einvernehmen;
-3.
-Fristablauf gemäss Vertrag;
-4.
-vorzeitige Pensionierung;
-5.
-Erreichen der Altersgrenze;
-6.
-Tod.
-1
+<sup>1</sup> Mitarbeiterinnen und Mitarbeiter haben das Recht, ab Vollendung des 58. Altersjahres auf jedes Monatsende nach vorangegangener sechsmonatiger schriftlicher Voranzeige in den Ruhestand zu treten.
 
-Art. 54a *
+<sup>2</sup> Für Lehrpersonen ist eine vorzeitige Pensionierung unter Einhaltung der sechsmonatigen Kündigungsfrist nur auf Ende Juli möglich.
 
-Auflösung infolge Invalidität
+###### Art. 72a \* 3. aufgeschobene
 
-Die Anstellungsinstanz löst Arbeitsverhältnisse mit Mitarbeiterinnen
-und Mitarbeiter, die durch die Sozialversicherung invalid erklärt werden,
-unter Einhaltung der ordentlichen Fristen und Termine auf.
-1
+<sup>1</sup> Die Anstellung kann im gegenseitigen Einvernehmen über das ordentliche Pensionsalter bis längstens zur Vollendung des 70. Altersjahres weitergeführt werden. Bei Lehrpersonen ist das Arbeitsverhältnis bis zum Ende eines Schuljahres weiterzuführen.
 
-Das Arbeitsverhältnis wird entsprechend der Rentenabstufung gemäss
-dem Grad der Invalidität ganz oder teilweise aufgelöst.
-2
+<sup>2</sup> Die Anstellungsinstanz und die Mitarbeiterin oder der Mitarbeiter haben sich spätestens sechs Monate vor Erreichen des ordentlichen Pensionsalters schriftlich über die Weiterführung des Arbeitsverhältnisses zu einigen.
 
-Die Auflösungsverfügung durch eine vom Regierungsrat bezeichnete
-Anstellungsinstanz bedarf der Genehmigung des Regierungsrates. Dieser eröffnet die Auflösungsverfügung zusammen mit dem Genehmigungsentscheid.
-3
+###### Art. 73 Arbeitszeugnis, Arbeitsbestätigung
 
-Gegen Auflösungsverfügungen infolge Invalidität kann binnen 20 Tagen nach erfolgter Zustellung Einsprache erhoben werden.
-4
+<sup>1</sup> Mitarbeiterinnen und Mitarbeitern wird bei Beendigung des Arbeitsverhältnisses oder auf Verlangen ein Arbeitszeugnis oder eine Arbeitsbestätigung ausgestellt.
 
-Gegen den Einspracheentscheid kann binnen 20 Tagen nach erfolgter
-Zustellung beim Verwaltungsgericht Beschwerde erhoben werden.
-5
+# 6 Datenschutz
 
-Art. 55
-1
+###### Art. 74 Bearbeitung von Personendaten
 
-Kündigung
-1. Grundsatz, Zuständigkeit
+<sup>1</sup> Die Arbeitgeberin beziehungsweise der Arbeitgeber bearbeitet nur Personendaten, die für das Arbeitsverhältnis notwendig sind.
 
-Das Arbeitsverhältnis kann von jeder Vertragspartei gekündigt werden.
+<sup>2</sup> Personendaten dürfen im Hinblick auf die Besetzung einer Stelle beschafft werden, soweit sie für die Beurteilung der Eignung, der Leistung und des Verhaltens für das Arbeitsverhältnis notwendig sind. Bei Nichtanstellung werden diese Daten zurückgegeben oder vernichtet, wenn die betroffene Person der weiteren Aufbewahrung nicht zustimmt.
 
-Für die Kündigung der Arbeitgeberin beziehungsweise des Arbeitgebers sind zuständig:
-1.
-die Gerichtsbehörden für ihre Mitarbeiterinnen und Mitarbeiter;
-2
+###### Art. 74a \*
 
-14
+<sup>1</sup> Die Arbeitgeberinnen und Arbeitgeber, für die dieses Gesetz anwendbar ist, sind berechtigt, die AHV-Nummer gemäss AHVG[^8] für die Erfüllung ihrer gesetzlichen Aufgaben systematisch zu verwenden.
 
-165.1
-2.
-3.
+###### Art. 75 Bekanntgabe von Personendaten
 
-das Landratsbüro für die vom Landrat gewählten Mitarbeiterinnen
-und Mitarbeiter;
-der Regierungsrat beziehungsweise die von ihm bezeichnete Anstellungsinstanz für alle anderen Mitarbeiterinnen und Mitarbeiter.
+<sup>1</sup> Personendaten der Mitarbeiterinnen und Mitarbeiter dürfen nur bekanntgegeben werden:
 
-Die Kündigung durch eine vom Regierungsrat bezeichnete Anstellungsinstanz bedarf der Genehmigung des Regierungsrates. Dieser eröffnet die Kündigung zusammen mit dem Genehmigungsentscheid. *
-3
+- 1. wenn eine gesetzliche Grundlage dies erlaubt;
+- 2. wenn es im Einzelfall zur Erfüllung einer öffentlichen Aufgabe der Empfängerinnen oder Empfänger unentbehrlich ist;
+- 3. wenn die betroffene Person im Einzelfall schriftlich eingewilligt hat;
+- 4. für den Staatskalender, Behördenverzeichnisse und ähnliche Nachschlagewerke.
 
-Art. 56
+###### Art. 76 \* Ablieferungspflicht
 
-2. Kündigungsfristen und -termine
+<sup>1</sup> Die Anstellungsinstanzen haben nach dem Austritt von Mitarbeiterinnen und Mitarbeitern deren Personendaten dem Personalamt abzuliefern.
 
-Die Kündigungsfrist beträgt drei Monate auf das Monatsende beziehungsweise während der Probezeit sieben Tage auf das Ende der Kalenderwoche. *
-1a
-Die Probezeit beträgt drei Monate. *
-1
+###### Art. 77 Einsichtsrecht der Mitarbeiterinnen und Mitarbeiter
 
-Bei Lehrkräften gilt während des ersten Jahres eine Kündigungsfrist
-von 2 Monaten auf das Ende eines Semesters und im überjährigen
-Arbeitsverhältnis eine Kündigungsfrist von 6 Monaten auf Ende Juli, sofern nicht im Arbeitsvertrag ausdrücklich eine andere Regelung vereinbart wurde.
-2
+<sup>1</sup> Mitarbeiterinnen und Mitarbeiter haben das Recht auf Einsicht in die sie betreffenden Personendaten. Sie können verlangen, dass unrichtige Daten berichtigt oder durch eine kurze Gegendarstellung ergänzt werden.
 
-3
+# 7 Rechtsschutz
 
-Im Arbeitsvertrag vereinbarte Kündigungsfristen gehen vor.
+###### Art. 78 Anhörungsrecht
 
-Nach erfolgter Kündigung kann im gegenseitigen Einvernehmen der
-Zeitpunkt des Austritts abweichend von der Kündigungsfrist festgelegt
-werden.
-4
+<sup>1</sup> Mitarbeiterinnen und Mitarbeiter sind vor Erlass einer sie belastenden Verfügung anzuhören.
 
-Art. 57
+###### Art. 79 Beschwerderecht
 
-3. fristlose Auflösung
+<sup>1</sup> Verfügungen der vorgesetzten Stelle können unter dem Vorbehalt abweichender Bestimmungen binnen 20 Tagen nach erfolgter Zustellung beim Regierungsrat beziehungsweise beim Obergericht mit Verwaltungsbeschwerde angefochten werden.
 
-Aus wichtigen Gründen kann das Arbeitsverhältnis jederzeit fristlos
-aufgelöst werden.
-1
+<sup>2</sup> Gegen Verfügungen und Verwaltungsbeschwerdeentscheide des Regierungsrates beziehungsweise des Obergerichts kann binnen 20 Tagen nach erfolgter Zustellung beim Verwaltungsgericht Beschwerde erhoben werden.
 
-Als wichtiger Grund gilt namentlich jeder Umstand, bei dessen Vorhandensein der kündigenden Partei nach Treu und Glauben die Fortsetzung des Arbeitsverhältnisses nicht mehr zugemutet werden darf.
-2
+<sup>3</sup> Das Verfahren richtet sich nach den Vorschriften der Verwaltungsrechtspflege[^9].
 
-Die unverschuldete Verhinderung der Mitarbeiterin oder des Mitarbeiters an der Arbeitsleistung gilt in keinem Fall als wichtiger Grund.
-3
+###### Art. 79a \* Verfahrenskosten
 
-Art. 58
-1
+<sup>1</sup> Bei Streitigkeiten aus dem Arbeitsverhältnis bis zu dem in Art. 114 lit. c der Schweizerischen Zivilprozessordnung (ZPO)[^10] festgelegten Streitwert dürfen den Mitarbeiterinnen und Mitarbeitern keine Verfahrenskosten auferlegt werden, soweit diese das Verfahren nicht mutwillig veranlasst haben.
 
-4. Form, Begründung, Anhörung
+# 8 Übergangs- und Schlussbestimmungen
 
-Die Kündigung hat schriftlich zu erfolgen.
+###### Art. 80 Anpassung bisherigen Rechts 1. Landratsgesetz
 
-Die Mitarbeiterin oder der Mitarbeiter hat nur die fristlose Kündigung zu
-begründen.
-2
+<sup>1</sup> Das Gesetz vom 4. Februar 1998 über die Organisation und die Geschäftsführung des Landrates (Landratsgesetz)[^11] wird wie folgt geändert: …
 
-15
+###### Art. 81 2. Behördengesetz
 
-165.1
-Die zuständige Instanz gemäss Art. 55 Abs. 2 hat die Kündigung in jedem Fall zu begründen; sie hat vor der Kündigung Betroffene anzuhören.
-3
+<sup>1</sup> Das Gesetz vom 20. April 1971 über die kantonalen und kommunalen Behörden (Behördengesetz)[^12] lautet neu: …
 
-Art. 59
+###### Art. 82 3. Gemeindegesetz
 
-5. zulässige Gründe und Vorverfahren
+<sup>1</sup> Das Gesetz vom 28. April 1974 über Organisation und Verwaltung der Gemeinden (Gemeindegesetz)[^13] lautet neu: …
 
-Gemäss Art. 56 kann gekündigt werden, wenn wesentliche Gründe
-vorliegen. Wesentliche Gründe liegen insbesondere vor, wenn:
-1.
-die Mitarbeiterin oder der Mitarbeiter längerfristig oder dauernd an
-der Aufgabenerfüllung verhindert ist;
-2. * die Stelle aufgehoben oder geänderten organisatorischen beziehungsweise wirtschaftlichen Gegebenheiten angepasst wird;
-3.
-die Mitarbeiterin oder der Mitarbeiter ungenügende Leistungen erbringt;
-4.
-die Mitarbeiterin oder der Mitarbeiter mangelnde Fach-, Führungs- oder Sozialkompetenz ausweist;
-4a. * die Mitarbeiterin oder der Mitarbeiter ungenügend mit Vorgesetzten und Mitarbeitenden im Sinne der gemeinsamen Zielsetzung
-kooperiert;
-5.
-die Mitarbeiterin oder der Mitarbeiter die vertraglichen oder gesetzlichen Verpflichtungen verletzt hat;
-6.
-die Mitarbeiterin oder der Mitarbeiter eine strafbare Handlung begangen hat, die nach Treu und Glauben mit der korrekten Aufgabenerfüllung nicht vereinbar ist.
-1
+###### Art. 83 Übergangsordnung betreffend die ordentliche Pensionierung
 
-Soll die Kündigung mangels erforderlicher Fach-, Führungs- oder Sozialkompetenz beziehungsweise wegen mangelnder Kooperationsbereitschaft oder ungenügender Leistungen ausgesprochen werden, ist der
-Mitarbeiterin beziehungsweise dem Mitarbeiter vorgängig eine angemessene Bewährungsfrist einzuräumen. *
-2
+###### Art. 83a \* Übergangsbestimmungen zur Änderung vom 27. Mai 2015 1. Übergangsrenten für vorzeitige Pensionierungen der Jahrgänge 1951 bis 1955
 
-Die Einräumung einer Bewährungsfrist ist nicht erforderlich:
-1. * während der Probezeit;
-2. * für Mitarbeiterinnen und Mitarbeiter, die das ordentliche Pensionsalter gemäss Art. 71 erreicht haben.
-3
+<sup>1</sup> Für bisherige Mitarbeiterinnen und Mitarbeiter mit den Jahrgängen 1951 bis 1955, welche gemäss Art. 72 in den vorzeitigen Ruhestand treten, bezahlt die Arbeitgeberin oder der Arbeitgeber bis zur Erreichung des ordentlichen AHV-Alters eine Übergangsrente im Umfang von 70 Prozent des Höchstbetrages der AHV-Altersrente und allfälliger AHV-Kinderrenten.
 
-Keine wesentlichen Gründe müssen vorliegen für Mitarbeiterinnen und
-Mitarbeiter, die sich in der Probezeit befinden oder das ordentliche Pensionsalter erreicht haben. *
-4
+<sup>2</sup> Übergangsrenten werden nur ausbezahlt, wenn die Mitarbeiterin oder der Mitarbeiter bisher gemäss der Pensionskassengesetzgebung versichert war. Bei Teilzeit-Mitarbeiterinnen und ‑Mitarbeitern werden sie anteilsmässig ausbezahlt, wobei das durchschnittliche Arbeitspensum der letzten fünf Jahre massgebend ist.
 
-16
+<sup>3</sup> Die Übergangsrente wird gekürzt, sofern das anrechenbare Einkommen mehr als 80 Prozent der vor der vorzeitigen Pensionierung erzielten Bruttoentlöhnung beträgt. Als anrechenbares Einkommen gelten Leistungen von Pensionskasse, AHV, IV, Unfallversicherung, Militärversicherung und entsprechenden ausländischen Sozialversicherungen.
 
-165.1
-Art. 60
+###### Art. 83b \* 2. Übergangsrenten für vorzeitige Pensionierungen der Jahrgänge 1956 bis 1959
 
-Einsprache
+<sup>1</sup> Für bisherige Mitarbeiterinnen und Mitarbeiter mit den Jahrgängen 1956 bis 1959, welche gemäss Art. 72 in den vorzeitigen Ruhestand treten, bezahlt die Arbeitgeberin oder der Arbeitgeber bis zur Erreichung des ordentlichen AHV-Alters, längstens jedoch bis zum Jahre 2020, eine Übergangsrente im Umfang gemäss Art. 83a.
 
-Gegen die Kündigung kann binnen 20 Tagen nach erfolgter Zustellung
-Einsprache erhoben werden: *
-1.
-bei der zuständigen Gerichtsinstanz durch ihre Mitarbeiterinnen
-und Mitarbeiter;
-2.
-beim Landratsbüro durch die vom Landrat gewählten Mitarbeiterinnen und Mitarbeiter;
-3.
-beim Regierungsrat durch alle anderen Mitarbeiterinnen und Mitarbeiter.
-1
+<sup>2</sup> Eine Übergangsrente wird nur bezahlt, wenn die Mitarbeiterin oder der Mitarbeiter nicht vor dem 61. Altersjahr in den Ruhestand tritt.
 
-Art. 61
+###### Art. 83c \* Übergangsbestimmungen zur Änderung vom 31. Januar 2018
 
-Verwaltungsgerichtsbeschwerde
+<sup>1</sup> Hat eine Mitarbeiterin oder ein Mitarbeiter sowohl auf eine Abgangsentschädigung gemäss Art. 65a als auch auf eine Übergangsrente gemäss Art. 83a oder 83b Anspruch, wird ausschliesslich die höhere der beiden Leistungen entrichtet.
 
-Gegen den Einspracheentscheid kann binnen 20 Tagen nach erfolgter
-Zustellung beim Verwaltungsgericht Beschwerde erhoben werden.
-1
+<sup>2</sup> Für die Vergleichsrechnung ist die Übergangsrente auf den Zeitpunkt der vorzeitigen Pensionierung zu kapitalisieren
 
-Art. 62
+###### Art. 84 Vollzug
 
-Aufschiebende Wirkung
+<sup>1</sup> Der Regierungsrat erlässt die zum Vollzug dieses Gesetzes erforderlichen Bestimmungen.
 
-Einsprache und Verwaltungsgerichtsbeschwerde haben keine aufschiebende Wirkung.
-1
+<sup>2</sup> Unter Vorbehalt von Art. 85 regelt er in Vollzugsverordnungen insbesondere:
 
-Art. 63
+- 1. die Arbeitszeit;
+- 1a. \* die Telearbeit;
+- 2. die Personalbeurteilung;
+- 3. das Lohnsystem und die Entlöhnung;
+- 4a. \* die Anerkennungsprämien für ausserordentliche Leistungen;
+- 4b. \* die Inkonvenienzzulagen;
+- 5. die zusätzlichen Entschädigungen;
+- 6. die Entlöhnung bei Arbeitsverhinderung;
+- 7. die Treueprämien;
+- 8. den Entlöhnungsnachgenuss;
+- 9. die Dauer und den Bezug der Ferien;
+- 10. die Bedingungen für die Gewährung von Urlaub;
+- 11. die Dauer und den Bezug von Mutterschaftsurlaub sowie den Umfang der Entlöhnung während des Mutterschaftsurlaubes;
+- 12. die Anrechnung von Arbeitsausfall wegen Krankheit, Unfall, Erfüllung gesetzlicher Pflichten, Urlaub sowie Schwangerschaft und Niederkunft auf die Ferien;
+- 13. die Aus- und Weiterbildung;
+- 14. das Vorschlagswesen und die Leistung von Prämien;
+- 15. die Benützung von Parkplätzen durch Mitarbeiterinnen und Mitarbeiter;
+- 16. Detailbestimmungen betreffend das interne Verfahren gemäss Art. 18;
+- 16a. \* Detailbestimmungen betreffend den Datenschutz;
+- 17. die Bewilligung der Mitgliedschaft in Behörden.
 
-Feststellungsentscheid
+###### Art. 85 Gesamtarbeitsverträge
 
-Erachtet das Verwaltungsgericht eine Kündigung als unzulässig im
-Sinne von Art. 57 beziehungsweise Art. 59, erlässt es einen Feststellungsentscheid.
-1
+<sup>1</sup> Der Regierungsrat kann in den Bereichen gemäss Art. 84 mit den Personalverbänden Gesamtarbeitsverträge für das gesamte Personal oder einzelne Personalkategorien abschliessen.
 
-Dieser Entscheid ist den Parteien und der Anstellungsinstanz zu eröffnen.
-2
+<sup>2</sup> Der Gesamtarbeitsvertrag wird nach erfolgter Inkraftsetzung Bestandteil der einzelnen Arbeitsverhältnisse.
 
-Art. 64
+<sup>3</sup> Gesamtarbeitsverträge für Mitarbeiterinnen und Mitarbeiter der Rechtspflege werden vom Regierungsrat zusammen mit dem Obergericht abgeschlossen.
 
-Schadenersatz
+<sup>4</sup> Kommt binnen einer angemessenen Frist nach der Verhandlungsaufnahme ein Vertragsabschluss nicht zustande, ist der Bereich gesetzlich zu regeln.
 
-Bei unzulässiger Kündigung durch die Arbeitgeberin oder den Arbeitgeber hat die bisherige Mitarbeiterin oder der bisherige Mitarbeiter Anspruch auf Schadenersatz, höchstens aber die Hälfte der bisherigen
-Jahresbesoldung.
-1
+###### Art. 86 Leistungsauftrag und Lohnsumme
 
-Der Anspruch entfällt, sobald die von der Anstellungsinstanz angebotene Weiterbeschäftigung an einem gleichwertigen Arbeitsplatz abgelehnt wird.
-2
+<sup>1</sup> Der Leistungsauftrag im Jahre 1998 entspricht der in diesem Jahr ausbezahlten Lohnsumme. Diese Kennziffern bilden die Bemessungsgrundlagen für das Jahr 1999.
 
-17
+###### Art. 87 Referendum und Inkrafttreten
 
-165.1
-Art. 65 *
+<sup>1</sup> Dieses Gesetz untersteht dem fakultativen Referendum; es ist im Amtsblatt zu veröffentlichen.
 
-Abgangsentschädigung
-1. allgemein
+<sup>2</sup> Es tritt auf den 1. Januar 1999 in Kraft und ist in die Gesetzessammlung aufzunehmen.
 
-Endigt ein Arbeitsverhältnis durch Kündigung der Arbeitgeberin oder
-des Arbeitgebers oder durch Auflösung des Arbeitsverhältnisses im gegenseitigen Einvernehmen, kann eine Abgangsentschädigung in der
-Höhe von höchstens der Hälfte der bisherigen Jahresbesoldung geleistet werden.
-1
-
-An Arbeitnehmende, die das 62. Altersjahr vollendet haben, kann nur
-eine Entschädigung gemäss Art. 65a geleistet werden.
-2
-
-Der Regierungsrat entscheidet im Einzelfall über Auszahlung und Höhe der Abgangsentschädigung.
-3
-
-Art. 65a *
-
-2. bei vorzeitiger Pensionierung
-
-Bei einer vorzeitigen Pensionierung nach dem vollendeten 62. Altersjahr besteht ein Anspruch auf eine Abgangsentschädigung, wenn:
-1.
-die vorzeitige Pensionierung aufgrund einer Kündigung durch die
-Arbeitgeberin beziehungsweise den Arbeitgeber oder aufgrund
-der Auflösung des Arbeitsverhältnisses im gegenseitigen Einvernehmen erfolgt; und
-2.
-die Wahrnehmung der beruflichen Aufgaben infolge ausgewiesener gesundheitlicher Probleme eingeschränkt ist oder die Stelle
-aufgehoben oder geänderten organisatorischen beziehungsweise
-wirtschaftlichen Gegebenheiten angepasst wird.
-1
-
-Die Entschädigung erfolgt in Form einer Einlage in die Pensionskasse
-zur Finanzierung einer AHV-Ersatzrente. Der Anspruch auf die Abgangsentschädigung entfällt, wenn bei der Pensionskasse keine Einlage
-mehr möglich ist.
-2
-
-Die Höhe der Einlage ist so festzulegen, dass damit bis zum Erreichen
-des ordentlichen Pensionsalters gemäss der Bundesgesetzgebung über
-die Alters- und Hinterlassenenversicherung7) je vollendetes Dienstjahr
-4 Prozent, höchstens aber 60 Prozent der ungekürzten maximalen und
-einfachen AHV-Altersrente als AHV-Ersatzrente ausgerichtet werden
-kann. Die Einlage wird gestützt auf das durchschnittliche Arbeitspensum
-der letzten fünf Jahre anteilsmässig gekürzt.
-3
-
-Der Regierungsrat entscheidet über den Anspruch und die Höhe der
-Einlage
-4
-
-7)
-
-SR 831.10
-
-18
-
-165.1
-Art. 66
-
-Nichtige Kündigung
-1. Gründe
-
-Eine Kündigung durch die Arbeitgeberin oder den Arbeitgeber ist nichtig, wenn sie:
-1.
-Folge der ordnungsgemässen Durchsetzung gesetzlicher oder
-behördlicher Erlasse ist;
-2.
-wegen einer Eigenschaft ausgesprochen wird, die der Mitarbeiterin beziehungsweise dem Mitarbeiter kraft der eigenen Persönlichkeit zusteht, es sei denn, diese Eigenschaft stehe in einem
-Zusammenhang mit dem Arbeitsverhältnis oder beeinträchtige
-wesentlich die Zusammenarbeit im Betrieb;
-3.
-ausschliesslich ausgesprochen wird, um die Entstehung von Ansprüchen der Mitarbeiterin beziehungsweise des Mitarbeiters aus
-dem Arbeitsverhältnis zu vereiteln;
-4.
-erfolgt, weil die Mitarbeiterin oder der Mitarbeiter nach Treu und
-Glauben Ansprüche aus dem Arbeitsverhältnis geltend macht;
-5.
-ausgesprochen wird, weil die Mitarbeiterin oder der Mitarbeiter
-schweizerischen obligatorischen Militär- oder Schutzdienst oder
-schweizerischen Zivildienst leistet oder eine nicht freiwillig übernommene gesetzliche Pflicht erfüllt;
-6.
-im Zusammenhang mit der Tätigkeit als gewählte Personalvertreterin oder gewählter Personalvertreter steht;
-7.
-erfolgt, weil die Mitarbeiterin oder der Mitarbeiter einem Personalverband angehört oder nicht angehört oder weil sie oder er eine
-gewerkschaftliche Tätigkeit rechtmässig ausübt;
-8.
-zur Unzeit gemäss Art. 336c Abs. 1 OR erfolgt.
-1
-
-Art. 67
-
-2. Verfahren
-a) Einsprache
-
-Die Nichtigkeit der Kündigung ist mit der Einsprache gemäss Art. 60
-geltend zu machen.
-1
-
-2
-
-Jedes spätere Vorbringen der Nichtigkeit ist unzulässig.
-
-Art. 68
-
-b) Verwaltungsgerichtsbeschwerde
-
-Gegen den Einspracheentscheid kann binnen 20 Tagen nach erfolgter
-Zustellung beim Verwaltungsgericht Beschwerde erhoben werden.
-1
-
-Art. 69
-
-c) aufschiebende Wirkung
-
-Einsprache und Verwaltungsgerichtsbeschwerde haben keine aufschiebende Wirkung.
-1
-
-19
-
-165.1
-Art. 70
-
-Folgen der Nichtigkeit
-
-Ist die Kündigung nichtig, hat die Mitarbeiterin oder der Mitarbeiter Anspruch auf eine angemessene Weiterbeschäftigung an einem gleichwertigen Arbeitsplatz.
-1
-
-Ist die Weiterbeschäftigung ohne Verschulden der Mitarbeiterin oder
-des Mitarbeiters nicht möglich, besteht ein Anspruch auf vollen Schadenersatz; Leistungen von AHV, IV, Unfallversicherung, Militärversicherung und entsprechenden ausländischen Sozialversicherungen sind bei
-der Berechnung des Schadenersatzes voll anrechenbar.
-2
-
-Art. 71
-
-Pensionierung
-1. ordentliche
-
-Mitarbeiterinnen und Mitarbeiter treten ordentlicherweise auf das Ende
-jenes Monats, in welchem sie das 65. Altersjahr vollenden, in den Ruhestand.
-1
-
-Art. 72 *
-
-2. vorzeitige
-
-Mitarbeiterinnen und Mitarbeiter haben das Recht, ab Vollendung des
-58. Altersjahres auf jedes Monatsende nach vorangegangener sechsmonatiger schriftlicher Voranzeige in den Ruhestand zu treten.
-1
-
-Für Lehrpersonen ist eine vorzeitige Pensionierung unter Einhaltung
-der sechsmonatigen Kündigungsfrist nur auf Ende Juli möglich.
-2
-
-Art. 72a *
-
-3. aufgeschobene
-
-Die Anstellung kann im gegenseitigen Einvernehmen über das ordentliche Pensionsalter bis längstens zur Vollendung des 70. Altersjahres
-weitergeführt werden. Bei Lehrpersonen ist das Arbeitsverhältnis bis
-zum Ende eines Schuljahres weiterzuführen.
-1
-
-Die Anstellungsinstanz und die Mitarbeiterin oder der Mitarbeiter haben sich spätestens sechs Monate vor Erreichen des ordentlichen Pensionsalters schriftlich über die Weiterführung des Arbeitsverhältnisses
-zu einigen.
-2
-
-Art. 73
-
-Arbeitszeugnis, Arbeitsbestätigung
-
-Mitarbeiterinnen und Mitarbeitern wird bei Beendigung des Arbeitsverhältnisses oder auf Verlangen ein Arbeitszeugnis oder eine Arbeitsbestätigung ausgestellt.
-1
-
-20
-
-165.1
-6 Datenschutz
-Art. 74
-
-Bearbeitung von Personendaten
-
-Die Arbeitgeberin beziehungsweise der Arbeitgeber bearbeitet nur
-Personendaten, die für das Arbeitsverhältnis notwendig sind.
-1
-
-Personendaten dürfen im Hinblick auf die Besetzung einer Stelle beschafft werden, soweit sie für die Beurteilung der Eignung, der Leistung
-und des Verhaltens für das Arbeitsverhältnis notwendig sind. Bei Nichtanstellung werden diese Daten zurückgegeben oder vernichtet, wenn
-die betroffene Person der weiteren Aufbewahrung nicht zustimmt.
-2
-
-Art. 74a *
-Die Arbeitgeberinnen und Arbeitgeber, für die dieses Gesetz anwendbar ist, sind berechtigt, die AHV-Nummer gemäss AHVG 8) für die Erfüllung ihrer gesetzlichen Aufgaben systematisch zu verwenden.
-1
-
-Art. 75
-
-Bekanntgabe von Personendaten
-
-Personendaten der Mitarbeiterinnen und Mitarbeiter dürfen nur bekanntgegeben werden:
-1.
-wenn eine gesetzliche Grundlage dies erlaubt;
-2.
-wenn es im Einzelfall zur Erfüllung einer öffentlichen Aufgabe der
-Empfängerinnen oder Empfänger unentbehrlich ist;
-3.
-wenn die betroffene Person im Einzelfall schriftlich eingewilligt
-hat;
-4.
-für den Staatskalender, Behördenverzeichnisse und ähnliche
-Nachschlagewerke.
-1
-
-Art. 76 *
-
-Ablieferungspflicht
-
-Die Anstellungsinstanzen haben nach dem Austritt von Mitarbeiterinnen und Mitarbeitern deren Personendaten dem Personalamt abzuliefern.
-1
-
-Art. 77
-
-Einsichtsrecht der Mitarbeiterinnen und Mitarbeiter
-
-Mitarbeiterinnen und Mitarbeiter haben das Recht auf Einsicht in die
-sie betreffenden Personendaten. Sie können verlangen, dass unrichtige
-Daten berichtigt oder durch eine kurze Gegendarstellung ergänzt werden.
-1
-
-8)
-
-SR 831.10
-
-21
-
-165.1
-7 Rechtsschutz
-Art. 78
-
-Anhörungsrecht
-
-Mitarbeiterinnen und Mitarbeiter sind vor Erlass einer sie belastenden
-Verfügung anzuhören.
-1
-
-Art. 79
-
-Beschwerderecht
-
-Verfügungen der vorgesetzten Stelle können unter dem Vorbehalt abweichender Bestimmungen binnen 20 Tagen nach erfolgter Zustellung
-beim Regierungsrat beziehungsweise beim Obergericht mit Verwaltungsbeschwerde angefochten werden.
-1
-
-Gegen Verfügungen und Verwaltungsbeschwerdeentscheide des Regierungsrates beziehungsweise des Obergerichts kann binnen 20 Tagen nach erfolgter Zustellung beim Verwaltungsgericht Beschwerde erhoben werden.
-2
-
-Das Verfahren richtet sich nach den Vorschriften der Verwaltungsrechtspflege9).
-3
-
-Art. 79a *
-
-Verfahrenskosten
-
-Bei Streitigkeiten aus dem Arbeitsverhältnis bis zu dem in Art. 114 lit. c
-der Schweizerischen Zivilprozessordnung (ZPO)10) festgelegten Streitwert dürfen den Mitarbeiterinnen und Mitarbeitern keine Verfahrenskosten auferlegt werden, soweit diese das Verfahren nicht mutwillig veranlasst haben.
-1
-
-8 Übergangs- und Schlussbestimmungen
-Art. 80
-
-Anpassung bisherigen Rechts
-1. Landratsgesetz
-
-Das Gesetz vom 4. Februar 1998 über die Organisation und die Geschäftsführung des Landrates (Landratsgesetz)11) wird wie folgt geändert: …
-1
-
-NG 265.1
-SR 272
-11)
-NG 151.1
-9)
-
-10)
-
-22
-
-165.1
-Art. 81
-
-2. Behördengesetz
-
-Das Gesetz vom 20. April 1971 über die kantonalen und kommunalen
-Behörden (Behördengesetz)12) lautet neu: …
-1
-
-Art. 82
-
-3. Gemeindegesetz
-
-Das Gesetz vom 28. April 1974 über Organisation und Verwaltung der
-Gemeinden (Gemeindegesetz)13) lautet neu: …
-1
-
-Art. 83
-
-Übergangsordnung betreffend die ordentliche Pensionierung
-
-Art. 83a *
-
-Übergangsbestimmungen zur Änderung
-vom 27. Mai 2015
-1. Übergangsrenten für vorzeitige Pensionierungen der
-Jahrgänge 1951 bis 1955
-
-Für bisherige Mitarbeiterinnen und Mitarbeiter mit den Jahrgängen
-1951 bis 1955, welche gemäss Art. 72 in den vorzeitigen Ruhestand treten, bezahlt die Arbeitgeberin oder der Arbeitgeber bis zur Erreichung
-des ordentlichen AHV-Alters eine Übergangsrente im Umfang von
-70 Prozent des Höchstbetrages der AHV-Altersrente und allfälliger
-AHV-Kinderrenten.
-1
-
-Übergangsrenten werden nur ausbezahlt, wenn die Mitarbeiterin oder
-der Mitarbeiter bisher gemäss der Pensionskassengesetzgebung versichert war. Bei Teilzeit-Mitarbeiterinnen und -Mitarbeitern werden sie
-anteilsmässig ausbezahlt, wobei das durchschnittliche Arbeitspensum
-der letzten fünf Jahre massgebend ist.
-2
-
-Die Übergangsrente wird gekürzt, sofern das anrechenbare Einkommen mehr als 80 Prozent der vor der vorzeitigen Pensionierung erzielten Bruttoentlöhnung beträgt. Als anrechenbares Einkommen gelten
-Leistungen von Pensionskasse, AHV, IV, Unfallversicherung, Militärversicherung und entsprechenden ausländischen Sozialversicherungen.
-3
-
-12)
-13)
-
-NG 161.1
-NG 171.1
-
-23
-
-165.1
-Art. 83b *
-
-2. Übergangsrenten für vorzeitige Pensionierungen der
-Jahrgänge 1956 bis 1959
-
-Für bisherige Mitarbeiterinnen und Mitarbeiter mit den Jahrgängen
-1956 bis 1959, welche gemäss Art. 72 in den vorzeitigen Ruhestand treten, bezahlt die Arbeitgeberin oder der Arbeitgeber bis zur Erreichung
-des ordentlichen AHV-Alters, längstens jedoch bis zum Jahre 2020, eine Übergangsrente im Umfang gemäss Art. 83a.
-1
-
-Eine Übergangsrente wird nur bezahlt, wenn die Mitarbeiterin oder der
-Mitarbeiter nicht vor dem 61. Altersjahr in den Ruhestand tritt.
-2
-
-Art. 83c *
-
-Übergangsbestimmungen zur Änderung
-vom 31. Januar 2018
-
-Hat eine Mitarbeiterin oder ein Mitarbeiter sowohl auf eine Abgangsentschädigung gemäss Art. 65a als auch auf eine Übergangsrente gemäss Art. 83a oder 83b Anspruch, wird ausschliesslich die höhere der
-beiden Leistungen entrichtet.
-1
-
-Für die Vergleichsrechnung ist die Übergangsrente auf den Zeitpunkt
-der vorzeitigen Pensionierung zu kapitalisieren
-2
-
-Art. 84
-
-Vollzug
-
-Der Regierungsrat erlässt die zum Vollzug dieses Gesetzes erforderlichen Bestimmungen.
-1
-
-Unter Vorbehalt von Art. 85 regelt er in Vollzugsverordnungen insbesondere:
-1.
-die Arbeitszeit;
-1a. * die Telearbeit;
-2.
-die Personalbeurteilung;
-3.
-das Lohnsystem und die Entlöhnung;
-4a. * die Anerkennungsprämien für ausserordentliche Leistungen;
-4b. * die Inkonvenienzzulagen;
-5.
-die zusätzlichen Entschädigungen;
-6.
-die Entlöhnung bei Arbeitsverhinderung;
-7.
-die Treueprämien;
-8.
-den Entlöhnungsnachgenuss;
-9.
-die Dauer und den Bezug der Ferien;
-10. die Bedingungen für die Gewährung von Urlaub;
-11. die Dauer und den Bezug von Mutterschaftsurlaub sowie den
-Umfang der Entlöhnung während des Mutterschaftsurlaubes;
-2
-
-24
-
-165.1
-12.
-
-die Anrechnung von Arbeitsausfall wegen Krankheit, Unfall, Erfüllung gesetzlicher Pflichten, Urlaub sowie Schwangerschaft und
-Niederkunft auf die Ferien;
-13. die Aus- und Weiterbildung;
-14. das Vorschlagswesen und die Leistung von Prämien;
-15. die Benützung von Parkplätzen durch Mitarbeiterinnen und Mitarbeiter;
-16. Detailbestimmungen betreffend das interne Verfahren gemäss
-Art. 18;
-16a. * Detailbestimmungen betreffend den Datenschutz;
-17. die Bewilligung der Mitgliedschaft in Behörden.
-Art. 85
-
-Gesamtarbeitsverträge
-
-Der Regierungsrat kann in den Bereichen gemäss Art. 84 mit den Personalverbänden Gesamtarbeitsverträge für das gesamte Personal oder
-einzelne Personalkategorien abschliessen.
-1
-
-Der Gesamtarbeitsvertrag wird nach erfolgter Inkraftsetzung Bestandteil der einzelnen Arbeitsverhältnisse.
-2
-
-Gesamtarbeitsverträge für Mitarbeiterinnen und Mitarbeiter der
-Rechtspflege werden vom Regierungsrat zusammen mit dem Obergericht abgeschlossen.
-3
-
-Kommt binnen einer angemessenen Frist nach der Verhandlungsaufnahme ein Vertragsabschluss nicht zustande, ist der Bereich gesetzlich
-zu regeln.
-4
-
-Art. 86
-
-Leistungsauftrag und Lohnsumme
-
-Der Leistungsauftrag im Jahre 1998 entspricht der in diesem Jahr ausbezahlten Lohnsumme. Diese Kennziffern bilden die Bemessungsgrundlagen für das Jahr 1999.
-1
-
-Art. 87
-
-Referendum und Inkrafttreten
-
-Dieses Gesetz untersteht dem fakultativen Referendum; es ist im
-Amtsblatt zu veröffentlichen.
-1
-
-Es tritt auf den 1. Januar 1999 in Kraft und ist in die Gesetzessammlung aufzunehmen.
-2
-
-25
-
-165.1
-Alle mit ihm in Widerspruch stehenden Bestimmungen sind aufgehoben, insbesondere das Gesetz vom 24. April 1994 über das Arbeitsverhältnis der Beamten und Angestellten (Beamtengesetz)14) und die Vollziehungsverordnung vom 19. April 1990 zum Gesetz über das Arbeitsverhältnis der Beamten und Angestellten (Beamtenverordnung)15).
-3
-
-14)
-15)
-
-A 1994, 687
-A 1990, 685
-
-26
-
-165.1
-
-Änderungstabelle - Nach Beschluss
-Beschluss
-
-Inkrafttreten
-
-Element
-
-Änderung
-
-Fundstelle
-
-03.06.1998
-
-01.01.1999
-
-Erlass
-
-Erstfassung
+<sup>3</sup> Alle mit ihm in Widerspruch stehenden Bestimmungen sind aufgehoben, insbesondere das Gesetz vom 24. April 1994 über das Arbeitsverhältnis der Beamten und Angestellten (Beamtengesetz)[^14] und die Vollziehungsverordnung vom 19. April 1990 zum Gesetz über das Arbeitsverhältnis der Beamten und Angestellten (Beamtenverordnung)[^15].
 
 A 1998, 981, 1530
 
-13.03.2002
-
-01.01.2003
-
-Art. 24 Abs. 1, 1.
-
-geändert
-
-A 2002, 391, 1178
-
-13.03.2002
-
-01.01.2003
-
-Art. 24 Abs. 2
-
-geändert
-
-A 2002, 391, 1178
-
-23.11.2005
-
-01.03.2006
-
-Art. 4
-
-aufgehoben
-
-A 2005, 1815, A 2006, 249
-
-23.11.2005
-
-01.03.2006
-
-Art. 12
-
-totalrevidiert
-
-A 2005, 1815, A 2006, 249
-
-23.11.2005
-
-01.03.2006
-
-Art. 24 Abs. 1, 4.
-
-geändert
-
-A 2005, 1815, A 2006, 249
-
-23.11.2005
-
-01.03.2006
-
-Art. 51
-
-totalrevidiert
-
-A 2005, 1815, A 2006, 249
-
-23.11.2005
-
-01.03.2006
-
-Art. 84 Abs. 2, 4a.
-
-eingefügt
-
-A 2005, 1815, A 2006, 249
-
-23.11.2005
-
-01.03.2006
-
-Art. 84 Abs. 2, 4b.
-
-eingefügt
-
-A 2005, 1815, A 2006, 249
-
-23.01.2008
-
-01.05.2008
-
-Art. 53 Abs. 1, 2.
-
-geändert
-
-A 2008, 179, 694
-
-23.01.2008
-
-01.05.2008
-
-Art. 53 Abs. 1, 2a.
-
-eingefügt
-
-A 2008, 179, 694
-
-23.01.2008
-
-01.05.2008
-
-Art. 53 Abs. 1, 2b.
-
-eingefügt
-
-A 2008, 179, 694
-
-23.01.2008
-
-01.05.2008
-
-Art. 53 Abs. 1, 5.
-
-geändert
-
-A 2008, 179, 694
-
-20.02.2008
-
-01.06.2008
-
-Art. 84 Abs. 2, 16a.
-
-eingefügt
-
-A 2008, 347, 978
-
-17.12.2008
-
-01.05.2009
-
-Art. 76
-
-totalrevidiert
-
-A 2008, 2545, A 2009, 355
-
-18.11.2009
-
-01.05.2010
-
-Erlasstitel
-
-geändert
-
-A 2009, 2103, A 2010, 739
-
-18.11.2009
-
-01.05.2010
-
-Art. 3 Abs. 3
-
-geändert
-
-A 2009, 2103, A 2010, 739
-
-18.11.2009
-
-01.05.2010
-
-Art. 32
-
-totalrevidiert
-
-A 2009, 2103, A 2010, 739
-
-18.11.2009
-
-01.05.2010
-
-Art. 33
-
-totalrevidiert
-
-A 2009, 2103, A 2010, 739
-
-18.11.2009
-
-01.05.2010
-
-Art. 34
-
-totalrevidiert
-
-A 2009, 2103, A 2010, 739
-
-18.11.2009
-
-01.05.2010
-
-Art. 35
-
-totalrevidiert
-
-A 2009, 2103, A 2010, 739
-
-18.11.2009
-
-01.05.2010
-
-Art. 59 Abs. 1, 2.
-
-geändert
-
-A 2009, 2103, A 2010, 739
-
-18.11.2009
-
-01.05.2010
-
-Art. 59 Abs. 1, 4a.
-
-eingefügt
-
-A 2009, 2103, A 2010, 739
-
-18.11.2009
-
-01.05.2010
-
-Art. 59 Abs. 2
-
-geändert
-
-A 2009, 2103, A 2010, 739
-
-21.11.2012
-
-01.03.2013
-
-Art. 11 Abs. 2
-
-geändert
-
-A 2012, 1789; A 2013, 322
-
-25.09.2013
-
-01.01.2014
-
-Art. 40 Abs. 2
-
-geändert
-
-A 2013, 1582; A 2014, 9
-
-23.10.2013
-
-01.01.2014
-
-Art. 3 Abs. 2
-
-geändert
-
-A 2013, 1757; A 2014, 9
-
-23.10.2013
-
-01.01.2014
-
-Art. 10
-
-totalrevidiert
-
-A 2013, 1757; A 2014, 9
-
-23.10.2013
-
-01.01.2014
-
-Art. 33 Abs. 3
-
-geändert
-
-A 2013, 1757; A 2014, 9
-
-27.05.2015
-
-01.01.2016
-
-Art. 83a
-
-eingefügt
-
-A 2015, 864, 2102
-
-27.05.2015
-
-01.01.2016
-
-Art. 83b
-
-totalrevidiert
-
-A 2015, 864, 2102
-
-31.01.2018
-
-01.01.2019
-
-Art. 13
-
-totalrevidiert
-
-A 2018, 231, 822
-
-31.01.2018
-
-01.01.2019
-
-Art. 59 Abs. 3, 2.
-
-totalrevidiert
-
-A 2018, 231, 822
-
-31.01.2018
-
-01.01.2019
-
-Art. 59 Abs. 4
-
-geändert
-
-A 2018, 231, 822
-
-31.01.2018
-
-01.01.2019
-
-Art. 65
-
-totalrevidiert
-
-A 2018, 231, 822
-
-27
-
-165.1
-Beschluss
-
-Inkrafttreten
-
-Element
-
-Änderung
-
-Fundstelle
-
-31.01.2018
-
-01.01.2019
-
-Art. 65a
-
-eingefügt
-
-A 2018, 231, 822
-
-31.01.2018
-
-01.01.2019
-
-Art. 72
-
-totalrevidiert
-
-A 2018, 231, 822
-
-31.01.2018
-
-01.01.2019
-
-Art. 72a
-
-eingefügt
-
-A 2018, 231, 822
-
-31.01.2018
-
-01.01.2019
-
-Art. 79a
-
-eingefügt
-
-A 2018, 231, 822
-
-31.01.2018
-
-01.01.2019
-
-Art. 83c
-
-eingefügt
-
-A 2018, 231, 822
-
-12.02.2020
-
-01.02.2022
-
-Art. 53 Abs. 1, 3.
-
-geändert
-
-A 2020, 327, 2029
-
-31.05.2023
-
-01.10.2023
-
-Erlasstitel
-
-geändert
-
-2023-031
-
-31.05.2023
-
-01.10.2023
-
-Art. 1
-
-Titel geändert
-
-2023-031
-
-31.05.2023
-
-01.10.2023
-
-Art. 1 Abs. 1
-
-geändert
-
-2023-031
-
-31.05.2023
-
-01.10.2023
-
-Art. 1 Abs. 2
-
-aufgehoben
-
-2023-031
-
-31.05.2023
-
-01.10.2023
-
-Art. 2
-
-Titel geändert
-
-2023-031
-
-31.05.2023
-
-01.10.2023
-
-Art. 2 Abs. 1
-
-geändert
-
-2023-031
-
-31.05.2023
-
-01.10.2023
-
-Art. 2 Abs. 2
-
-geändert
-
-2023-031
-
-31.05.2023
-
-01.10.2023
-
-Art. 2 Abs. 2, 1.
-
-eingefügt
-
-2023-031
-
-31.05.2023
-
-01.10.2023
-
-Art. 2 Abs. 2, 2.
-
-eingefügt
-
-2023-031
-
-31.05.2023
-
-01.10.2023
-
-Art. 2 Abs. 3
-
-eingefügt
-
-2023-031
-
-31.05.2023
-
-01.10.2023
-
-Art. 2 Abs. 4
-
-eingefügt
-
-2023-031
-
-31.05.2023
-
-01.10.2023
-
-Art. 2 Abs. 5
-
-eingefügt
-
-2023-031
-
-31.05.2023
-
-01.10.2023
-
-Art. 3
-
-Titel geändert
-
-2023-031
-
-31.05.2023
-
-01.10.2023
-
-Art. 3 Abs. 1
-
-geändert
-
-2023-031
-
-31.05.2023
-
-01.10.2023
-
-Art. 3 Abs. 2
-
-geändert
-
-2023-031
-
-31.05.2023
-
-01.10.2023
-
-Art. 3 Abs. 3
-
-geändert
-
-2023-031
-
-31.05.2023
-
-01.10.2023
-
-Art. 5 Abs. 1
-
-geändert
-
-2023-031
-
-31.05.2023
-
-01.10.2023
-
-Art. 8 Abs. 3
-
-aufgehoben
-
-2023-031
-
-31.05.2023
-
-01.10.2023
-
-Art. 9 Abs. 1
-
-geändert
-
-2023-031
-
-31.05.2023
-
-01.10.2023
-
-Art. 9 Abs. 2
-
-eingefügt
-
-2023-031
-
-31.05.2023
-
-01.10.2023
-
-Art. 12 Abs. 3
-
-eingefügt
-
-2023-031
-
-31.05.2023
-
-01.10.2023
-
-Art. 26 Abs. 1
-
-geändert
-
-2023-031
-
-31.05.2023
-
-01.10.2023
-
-Art. 48 Abs. 1
-
-geändert
-
-2023-031
-
-31.05.2023
-
-01.10.2023
-
-Art. 48 Abs. 2
-
-geändert
-
-2023-031
-
-31.05.2023
-
-01.10.2023
-
-Art. 48 Abs. 3
-
-eingefügt
-
-2023-031
-
-31.05.2023
-
-01.10.2023
-
-Art. 52 Abs. 1
-
-geändert
-
-2023-031
-
-31.05.2023
-
-01.10.2023
-
-Art. 53a
-
-eingefügt
-
-2023-031
-
-31.05.2023
-
-01.10.2023
-
-Art. 54 Abs. 1, 1a.
-
-eingefügt
-
-2023-031
-
-31.05.2023
-
-01.10.2023
-
-Art. 54a
-
-eingefügt
-
-2023-031
-
-31.05.2023
-
-01.10.2023
-
-Art. 55 Abs. 3
-
-geändert
-
-2023-031
-
-31.05.2023
-
-01.10.2023
-
-Art. 56 Abs. 1
-
-geändert
-
-2023-031
-
-31.05.2023
-
-01.10.2023
-
-Art. 56 Abs. 1, 1.
-
-aufgehoben
-
-2023-031
-
-28
-
-165.1
-Beschluss
-
-Inkrafttreten
-
-Element
-
-Änderung
-
-Fundstelle
-
-31.05.2023
-
-01.10.2023
-
-Art. 56 Abs. 1, 2.
-
-aufgehoben
-
-2023-031
-
-31.05.2023
-
-01.10.2023
-
-Art. 56 Abs. 1, 3.
-
-aufgehoben
-
-2023-031
-
-31.05.2023
-
-01.10.2023
-
-Art. 56 Abs. 1a
-
-eingefügt
-
-2023-031
-
-31.05.2023
-
-01.10.2023
-
-Art. 59 Abs. 3, 1.
-
-geändert
-
-2023-031
-
-31.05.2023
-
-01.10.2023
-
-Art. 59 Abs. 4
-
-geändert
-
-2023-031
-
-31.05.2023
-
-01.10.2023
-
-Art. 60 Abs. 1
-
-geändert
-
-2023-031
-
-31.05.2023
-
-01.10.2023
-
-Art. 74a
-
-eingefügt
-
-2023-031
-
-31.05.2023
-
-01.10.2023
-
-Art. 84 Abs. 2, 1a.
-
-eingefügt
-
-2023-031
-
-23.10.2024
-
-01.01.2026
-
-Art. 2 Abs. 2, 2.
-
-geändert
-
-2025-052
-
-29
-
-165.1
-
-Änderungstabelle - Nach Artikel
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-Fundstelle
-
-Erlass
-
-03.06.1998
-
-01.01.1999
-
-Erstfassung
-
-A 1998, 981, 1530
-
-Erlasstitel
-
-18.11.2009
-
-01.05.2010
-
-geändert
-
-A 2009, 2103, A 2010, 739
-
-Erlasstitel
-
-31.05.2023
-
-01.10.2023
-
-geändert
-
-2023-031
-
-Art. 1
-
-31.05.2023
-
-01.10.2023
-
-Titel geändert
-
-2023-031
-
-Art. 1 Abs. 1
-
-31.05.2023
-
-01.10.2023
-
-geändert
-
-2023-031
-
-Art. 1 Abs. 2
-
-31.05.2023
-
-01.10.2023
-
-aufgehoben
-
-2023-031
-
-Art. 2
-
-31.05.2023
-
-01.10.2023
-
-Titel geändert
-
-2023-031
-
-Art. 2 Abs. 1
-
-31.05.2023
-
-01.10.2023
-
-geändert
-
-2023-031
-
-Art. 2 Abs. 2
-
-31.05.2023
-
-01.10.2023
-
-geändert
-
-2023-031
-
-Art. 2 Abs. 2, 1.
-
-31.05.2023
-
-01.10.2023
-
-eingefügt
-
-2023-031
-
-Art. 2 Abs. 2, 2.
-
-31.05.2023
-
-01.10.2023
-
-eingefügt
-
-2023-031
-
-Art. 2 Abs. 2, 2.
-
-23.10.2024
-
-01.01.2026
-
-geändert
-
-2025-052
-
-Art. 2 Abs. 3
-
-31.05.2023
-
-01.10.2023
-
-eingefügt
-
-2023-031
-
-Art. 2 Abs. 4
-
-31.05.2023
-
-01.10.2023
-
-eingefügt
-
-2023-031
-
-Art. 2 Abs. 5
-
-31.05.2023
-
-01.10.2023
-
-eingefügt
-
-2023-031
-
-Art. 3
-
-31.05.2023
-
-01.10.2023
-
-Titel geändert
-
-2023-031
-
-Art. 3 Abs. 1
-
-31.05.2023
-
-01.10.2023
-
-geändert
-
-2023-031
-
-Art. 3 Abs. 2
-
-23.10.2013
-
-01.01.2014
-
-geändert
-
-A 2013, 1757; A 2014, 9
-
-Art. 3 Abs. 2
-
-31.05.2023
-
-01.10.2023
-
-geändert
-
-2023-031
-
-Art. 3 Abs. 3
-
-18.11.2009
-
-01.05.2010
-
-geändert
-
-A 2009, 2103, A 2010, 739
-
-Art. 3 Abs. 3
-
-31.05.2023
-
-01.10.2023
-
-geändert
-
-2023-031
-
-Art. 4
-
-23.11.2005
-
-01.03.2006
-
-aufgehoben
-
-A 2005, 1815, A 2006, 249
-
-Art. 5 Abs. 1
-
-31.05.2023
-
-01.10.2023
-
-geändert
-
-2023-031
-
-Art. 8 Abs. 3
-
-31.05.2023
-
-01.10.2023
-
-aufgehoben
-
-2023-031
-
-Art. 9 Abs. 1
-
-31.05.2023
-
-01.10.2023
-
-geändert
-
-2023-031
-
-Art. 9 Abs. 2
-
-31.05.2023
-
-01.10.2023
-
-eingefügt
-
-2023-031
-
-Art. 10
-
-23.10.2013
-
-01.01.2014
-
-totalrevidiert
-
-A 2013, 1757; A 2014, 9
-
-Art. 11 Abs. 2
-
-21.11.2012
-
-01.03.2013
-
-geändert
-
-A 2012, 1789; A 2013, 322
-
-Art. 12
-
-23.11.2005
-
-01.03.2006
-
-totalrevidiert
-
-A 2005, 1815, A 2006, 249
-
-Art. 12 Abs. 3
-
-31.05.2023
-
-01.10.2023
-
-eingefügt
-
-2023-031
-
-Art. 13
-
-31.01.2018
-
-01.01.2019
-
-totalrevidiert
-
-A 2018, 231, 822
-
-Art. 24 Abs. 1, 1.
-
-13.03.2002
-
-01.01.2003
-
-geändert
-
-A 2002, 391, 1178
-
-Art. 24 Abs. 1, 4.
-
-23.11.2005
-
-01.03.2006
-
-geändert
-
-A 2005, 1815, A 2006, 249
-
-Art. 24 Abs. 2
-
-13.03.2002
-
-01.01.2003
-
-geändert
-
-A 2002, 391, 1178
-
-Art. 26 Abs. 1
-
-31.05.2023
-
-01.10.2023
-
-geändert
-
-2023-031
-
-30
-
-165.1
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-Fundstelle
-
-Art. 32
-
-18.11.2009
-
-01.05.2010
-
-totalrevidiert
-
-A 2009, 2103, A 2010, 739
-
-Art. 33
-
-18.11.2009
-
-01.05.2010
-
-totalrevidiert
-
-A 2009, 2103, A 2010, 739
-
-Art. 33 Abs. 3
-
-23.10.2013
-
-01.01.2014
-
-geändert
-
-A 2013, 1757; A 2014, 9
-
-Art. 34
-
-18.11.2009
-
-01.05.2010
-
-totalrevidiert
-
-A 2009, 2103, A 2010, 739
-
-Art. 35
-
-18.11.2009
-
-01.05.2010
-
-totalrevidiert
-
-A 2009, 2103, A 2010, 739
-
-Art. 40 Abs. 2
-
-25.09.2013
-
-01.01.2014
-
-geändert
-
-A 2013, 1582; A 2014, 9
-
-Art. 48 Abs. 1
-
-31.05.2023
-
-01.10.2023
-
-geändert
-
-2023-031
-
-Art. 48 Abs. 2
-
-31.05.2023
-
-01.10.2023
-
-geändert
-
-2023-031
-
-Art. 48 Abs. 3
-
-31.05.2023
-
-01.10.2023
-
-eingefügt
-
-2023-031
-
-Art. 51
-
-23.11.2005
-
-01.03.2006
-
-totalrevidiert
-
-A 2005, 1815, A 2006, 249
-
-Art. 52 Abs. 1
-
-31.05.2023
-
-01.10.2023
-
-geändert
-
-2023-031
-
-Art. 53 Abs. 1, 2.
-
-23.01.2008
-
-01.05.2008
-
-geändert
-
-A 2008, 179, 694
-
-Art. 53 Abs. 1, 2a.
-
-23.01.2008
-
-01.05.2008
-
-eingefügt
-
-A 2008, 179, 694
-
-Art. 53 Abs. 1, 2b.
-
-23.01.2008
-
-01.05.2008
-
-eingefügt
-
-A 2008, 179, 694
-
-Art. 53 Abs. 1, 3.
-
-12.02.2020
-
-01.02.2022
-
-geändert
-
-A 2020, 327, 2029
-
-Art. 53 Abs. 1, 5.
-
-23.01.2008
-
-01.05.2008
-
-geändert
-
-A 2008, 179, 694
-
-Art. 53a
-
-31.05.2023
-
-01.10.2023
-
-eingefügt
-
-2023-031
-
-Art. 54 Abs. 1, 1a.
-
-31.05.2023
-
-01.10.2023
-
-eingefügt
-
-2023-031
-
-Art. 54a
-
-31.05.2023
-
-01.10.2023
-
-eingefügt
-
-2023-031
-
-Art. 55 Abs. 3
-
-31.05.2023
-
-01.10.2023
-
-geändert
-
-2023-031
-
-Art. 56 Abs. 1
-
-31.05.2023
-
-01.10.2023
-
-geändert
-
-2023-031
-
-Art. 56 Abs. 1, 1.
-
-31.05.2023
-
-01.10.2023
-
-aufgehoben
-
-2023-031
-
-Art. 56 Abs. 1, 2.
-
-31.05.2023
-
-01.10.2023
-
-aufgehoben
-
-2023-031
-
-Art. 56 Abs. 1, 3.
-
-31.05.2023
-
-01.10.2023
-
-aufgehoben
-
-2023-031
-
-Art. 56 Abs. 1a
-
-31.05.2023
-
-01.10.2023
-
-eingefügt
-
-2023-031
-
-Art. 59 Abs. 1, 2.
-
-18.11.2009
-
-01.05.2010
-
-geändert
-
-A 2009, 2103, A 2010, 739
-
-Art. 59 Abs. 1, 4a.
-
-18.11.2009
-
-01.05.2010
-
-eingefügt
-
-A 2009, 2103, A 2010, 739
-
-Art. 59 Abs. 2
-
-18.11.2009
-
-01.05.2010
-
-geändert
-
-A 2009, 2103, A 2010, 739
-
-Art. 59 Abs. 3, 1.
-
-31.05.2023
-
-01.10.2023
-
-geändert
-
-2023-031
-
-Art. 59 Abs. 3, 2.
-
-31.01.2018
-
-01.01.2019
-
-totalrevidiert
-
-A 2018, 231, 822
-
-Art. 59 Abs. 4
-
-31.01.2018
-
-01.01.2019
-
-geändert
-
-A 2018, 231, 822
-
-Art. 59 Abs. 4
-
-31.05.2023
-
-01.10.2023
-
-geändert
-
-2023-031
-
-Art. 60 Abs. 1
-
-31.05.2023
-
-01.10.2023
-
-geändert
-
-2023-031
-
-Art. 65
-
-31.01.2018
-
-01.01.2019
-
-totalrevidiert
-
-A 2018, 231, 822
-
-Art. 65a
-
-31.01.2018
-
-01.01.2019
-
-eingefügt
-
-A 2018, 231, 822
-
-Art. 72
-
-31.01.2018
-
-01.01.2019
-
-totalrevidiert
-
-A 2018, 231, 822
-
-Art. 72a
-
-31.01.2018
-
-01.01.2019
-
-eingefügt
-
-A 2018, 231, 822
-
-Art. 74a
-
-31.05.2023
-
-01.10.2023
-
-eingefügt
-
-2023-031
-
-31
-
-165.1
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-Fundstelle
-
-Art. 76
-
-17.12.2008
-
-01.05.2009
-
-totalrevidiert
-
-A 2008, 2545, A 2009, 355
-
-Art. 79a
-
-31.01.2018
-
-01.01.2019
-
-eingefügt
-
-A 2018, 231, 822
-
-Art. 83a
-
-27.05.2015
-
-01.01.2016
-
-eingefügt
-
-A 2015, 864, 2102
-
-Art. 83b
-
-27.05.2015
-
-01.01.2016
-
-totalrevidiert
-
-A 2015, 864, 2102
-
-Art. 83c
-
-31.01.2018
-
-01.01.2019
-
-eingefügt
-
-A 2018, 231, 822
-
-Art. 84 Abs. 2, 1a.
-
-31.05.2023
-
-01.10.2023
-
-eingefügt
-
-2023-031
-
-Art. 84 Abs. 2, 4a.
-
-23.11.2005
-
-01.03.2006
-
-eingefügt
-
-A 2005, 1815, A 2006, 249
-
-Art. 84 Abs. 2, 4b.
-
-23.11.2005
-
-01.03.2006
-
-eingefügt
-
-A 2005, 1815, A 2006, 249
-
-Art. 84 Abs. 2, 16a.
-
-20.02.2008
-
-01.06.2008
-
-eingefügt
-
-A 2008, 347, 978
-
-32
+# Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 03.06.1998 | 01.01.1999 | Erlass | Erstfassung | A 1998, 981, 1530 |
+| 13.03.2002 | 01.01.2003 | Art. 24 Abs. 1, 1. | geändert | A 2002, 391, 1178 |
+| 13.03.2002 | 01.01.2003 | Art. 24 Abs. 2 | geändert | A 2002, 391, 1178 |
+| 23.11.2005 | 01.03.2006 | Art. 4 | aufgehoben | A 2005, 1815, A 2006, 249 |
+| 23.11.2005 | 01.03.2006 | Art. 12 | totalrevidiert | A 2005, 1815, A 2006, 249 |
+| 23.11.2005 | 01.03.2006 | Art. 24 Abs. 1, 4. | geändert | A 2005, 1815, A 2006, 249 |
+| 23.11.2005 | 01.03.2006 | Art. 51 | totalrevidiert | A 2005, 1815, A 2006, 249 |
+| 23.11.2005 | 01.03.2006 | Art. 84 Abs. 2, 4a. | eingefügt | A 2005, 1815, A 2006, 249 |
+| 23.11.2005 | 01.03.2006 | Art. 84 Abs. 2, 4b. | eingefügt | A 2005, 1815, A 2006, 249 |
+| 23.01.2008 | 01.05.2008 | Art. 53 Abs. 1, 2. | geändert | A 2008, 179, 694 |
+| 23.01.2008 | 01.05.2008 | Art. 53 Abs. 1, 2a. | eingefügt | A 2008, 179, 694 |
+| 23.01.2008 | 01.05.2008 | Art. 53 Abs. 1, 2b. | eingefügt | A 2008, 179, 694 |
+| 23.01.2008 | 01.05.2008 | Art. 53 Abs. 1, 5. | geändert | A 2008, 179, 694 |
+| 20.02.2008 | 01.06.2008 | Art. 84 Abs. 2, 16a. | eingefügt | A 2008, 347, 978 |
+| 17.12.2008 | 01.05.2009 | Art. 76 | totalrevidiert | A 2008, 2545, A 2009, 355 |
+| 18.11.2009 | 01.05.2010 | Erlasstitel | geändert | A 2009, 2103, A 2010, 739 |
+| 18.11.2009 | 01.05.2010 | Art. 3 Abs. 3 | geändert | A 2009, 2103, A 2010, 739 |
+| 18.11.2009 | 01.05.2010 | Art. 32 | totalrevidiert | A 2009, 2103, A 2010, 739 |
+| 18.11.2009 | 01.05.2010 | Art. 33 | totalrevidiert | A 2009, 2103, A 2010, 739 |
+| 18.11.2009 | 01.05.2010 | Art. 34 | totalrevidiert | A 2009, 2103, A 2010, 739 |
+| 18.11.2009 | 01.05.2010 | Art. 35 | totalrevidiert | A 2009, 2103, A 2010, 739 |
+| 18.11.2009 | 01.05.2010 | Art. 59 Abs. 1, 2. | geändert | A 2009, 2103, A 2010, 739 |
+| 18.11.2009 | 01.05.2010 | Art. 59 Abs. 1, 4a. | eingefügt | A 2009, 2103, A 2010, 739 |
+| 18.11.2009 | 01.05.2010 | Art. 59 Abs. 2 | geändert | A 2009, 2103, A 2010, 739 |
+| 21.11.2012 | 01.03.2013 | Art. 11 Abs. 2 | geändert | A 2012, 1789; A 2013, 322 |
+| 25.09.2013 | 01.01.2014 | Art. 40 Abs. 2 | geändert | A 2013, 1582; A 2014, 9 |
+| 23.10.2013 | 01.01.2014 | Art. 3 Abs. 2 | geändert | A 2013, 1757; A 2014, 9 |
+| 23.10.2013 | 01.01.2014 | Art. 10 | totalrevidiert | A 2013, 1757; A 2014, 9 |
+| 23.10.2013 | 01.01.2014 | Art. 33 Abs. 3 | geändert | A 2013, 1757; A 2014, 9 |
+| 27.05.2015 | 01.01.2016 | Art. 83a | eingefügt | A 2015, 864, 2102 |
+| 27.05.2015 | 01.01.2016 | Art. 83b | totalrevidiert | A 2015, 864, 2102 |
+| 31.01.2018 | 01.01.2019 | Art. 13 | totalrevidiert | A 2018, 231, 822 |
+| 31.01.2018 | 01.01.2019 | Art. 59 Abs. 3, 2. | totalrevidiert | A 2018, 231, 822 |
+| 31.01.2018 | 01.01.2019 | Art. 59 Abs. 4 | geändert | A 2018, 231, 822 |
+| 31.01.2018 | 01.01.2019 | Art. 65 | totalrevidiert | A 2018, 231, 822 |
+| 31.01.2018 | 01.01.2019 | Art. 65a | eingefügt | A 2018, 231, 822 |
+| 31.01.2018 | 01.01.2019 | Art. 72 | totalrevidiert | A 2018, 231, 822 |
+| 31.01.2018 | 01.01.2019 | Art. 72a | eingefügt | A 2018, 231, 822 |
+| 31.01.2018 | 01.01.2019 | Art. 79a | eingefügt | A 2018, 231, 822 |
+| 31.01.2018 | 01.01.2019 | Art. 83c | eingefügt | A 2018, 231, 822 |
+| 12.02.2020 | 01.02.2022 | Art. 53 Abs. 1, 3. | geändert | A 2020, 327, 2029 |
+| 31.05.2023 | 01.10.2023 | Erlasstitel | geändert | 2023-031 |
+| 31.05.2023 | 01.10.2023 | Art. 1 | Titel geändert | 2023-031 |
+| 31.05.2023 | 01.10.2023 | Art. 1 Abs. 1 | geändert | 2023-031 |
+| 31.05.2023 | 01.10.2023 | Art. 1 Abs. 2 | aufgehoben | 2023-031 |
+| 31.05.2023 | 01.10.2023 | Art. 2 | Titel geändert | 2023-031 |
+| 31.05.2023 | 01.10.2023 | Art. 2 Abs. 1 | geändert | 2023-031 |
+| 31.05.2023 | 01.10.2023 | Art. 2 Abs. 2 | geändert | 2023-031 |
+| 31.05.2023 | 01.10.2023 | Art. 2 Abs. 2, 1. | eingefügt | 2023-031 |
+| 31.05.2023 | 01.10.2023 | Art. 2 Abs. 2, 2. | eingefügt | 2023-031 |
+| 31.05.2023 | 01.10.2023 | Art. 2 Abs. 3 | eingefügt | 2023-031 |
+| 31.05.2023 | 01.10.2023 | Art. 2 Abs. 4 | eingefügt | 2023-031 |
+| 31.05.2023 | 01.10.2023 | Art. 2 Abs. 5 | eingefügt | 2023-031 |
+| 31.05.2023 | 01.10.2023 | Art. 3 | Titel geändert | 2023-031 |
+| 31.05.2023 | 01.10.2023 | Art. 3 Abs. 1 | geändert | 2023-031 |
+| 31.05.2023 | 01.10.2023 | Art. 3 Abs. 2 | geändert | 2023-031 |
+| 31.05.2023 | 01.10.2023 | Art. 3 Abs. 3 | geändert | 2023-031 |
+| 31.05.2023 | 01.10.2023 | Art. 5 Abs. 1 | geändert | 2023-031 |
+| 31.05.2023 | 01.10.2023 | Art. 8 Abs. 3 | aufgehoben | 2023-031 |
+| 31.05.2023 | 01.10.2023 | Art. 9 Abs. 1 | geändert | 2023-031 |
+| 31.05.2023 | 01.10.2023 | Art. 9 Abs. 2 | eingefügt | 2023-031 |
+| 31.05.2023 | 01.10.2023 | Art. 12 Abs. 3 | eingefügt | 2023-031 |
+| 31.05.2023 | 01.10.2023 | Art. 26 Abs. 1 | geändert | 2023-031 |
+| 31.05.2023 | 01.10.2023 | Art. 48 Abs. 1 | geändert | 2023-031 |
+| 31.05.2023 | 01.10.2023 | Art. 48 Abs. 2 | geändert | 2023-031 |
+| 31.05.2023 | 01.10.2023 | Art. 48 Abs. 3 | eingefügt | 2023-031 |
+| 31.05.2023 | 01.10.2023 | Art. 52 Abs. 1 | geändert | 2023-031 |
+| 31.05.2023 | 01.10.2023 | Art. 53a | eingefügt | 2023-031 |
+| 31.05.2023 | 01.10.2023 | Art. 54 Abs. 1, 1a. | eingefügt | 2023-031 |
+| 31.05.2023 | 01.10.2023 | Art. 54a | eingefügt | 2023-031 |
+| 31.05.2023 | 01.10.2023 | Art. 55 Abs. 3 | geändert | 2023-031 |
+| 31.05.2023 | 01.10.2023 | Art. 56 Abs. 1 | geändert | 2023-031 |
+| 31.05.2023 | 01.10.2023 | Art. 56 Abs. 1, 1. | aufgehoben | 2023-031 |
+| 31.05.2023 | 01.10.2023 | Art. 56 Abs. 1, 2. | aufgehoben | 2023-031 |
+| 31.05.2023 | 01.10.2023 | Art. 56 Abs. 1, 3. | aufgehoben | 2023-031 |
+| 31.05.2023 | 01.10.2023 | Art. 56 Abs. 1a | eingefügt | 2023-031 |
+| 31.05.2023 | 01.10.2023 | Art. 59 Abs. 3, 1. | geändert | 2023-031 |
+| 31.05.2023 | 01.10.2023 | Art. 59 Abs. 4 | geändert | 2023-031 |
+| 31.05.2023 | 01.10.2023 | Art. 60 Abs. 1 | geändert | 2023-031 |
+| 31.05.2023 | 01.10.2023 | Art. 74a | eingefügt | 2023-031 |
+| 31.05.2023 | 01.10.2023 | Art. 84 Abs. 2, 1a. | eingefügt | 2023-031 |
+| 23.10.2024 | 01.01.2026 | Art. 2 Abs. 2, 2. | geändert | 2025-052 |
+| 04.02.2026 | 01.06.2026 | Art. 2 Abs. 4 | geändert | 2026-023 |
+| 04.02.2026 | 01.06.2026 | Art. 32 | aufgehoben | 2026-023 |
+| 04.02.2026 | 01.06.2026 | Art. 33 | aufgehoben | 2026-023 |
+| 04.02.2026 | 01.06.2026 | Art. 34 | aufgehoben | 2026-023 |
+| 04.02.2026 | 01.06.2026 | Art. 35 | Titel geändert | 2026-023 |
+| 04.02.2026 | 01.06.2026 | Art. 35 Abs. 1 | geändert | 2026-023 |
+| 04.02.2026 | 01.06.2026 | Art. 35 Abs. 2 | eingefügt | 2026-023 |
+| 04.02.2026 | 01.06.2026 | Art. 35a | eingefügt | 2026-023 |
+
+# Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 03.06.1998 | 01.01.1999 | Erstfassung | A 1998, 981, 1530 |
+| Erlasstitel | 18.11.2009 | 01.05.2010 | geändert | A 2009, 2103, A 2010, 739 |
+| Erlasstitel | 31.05.2023 | 01.10.2023 | geändert | 2023-031 |
+| Art. 1 | 31.05.2023 | 01.10.2023 | Titel geändert | 2023-031 |
+| Art. 1 Abs. 1 | 31.05.2023 | 01.10.2023 | geändert | 2023-031 |
+| Art. 1 Abs. 2 | 31.05.2023 | 01.10.2023 | aufgehoben | 2023-031 |
+| Art. 2 | 31.05.2023 | 01.10.2023 | Titel geändert | 2023-031 |
+| Art. 2 Abs. 1 | 31.05.2023 | 01.10.2023 | geändert | 2023-031 |
+| Art. 2 Abs. 2 | 31.05.2023 | 01.10.2023 | geändert | 2023-031 |
+| Art. 2 Abs. 2, 1. | 31.05.2023 | 01.10.2023 | eingefügt | 2023-031 |
+| Art. 2 Abs. 2, 2. | 31.05.2023 | 01.10.2023 | eingefügt | 2023-031 |
+| Art. 2 Abs. 2, 2. | 23.10.2024 | 01.01.2026 | geändert | 2025-052 |
+| Art. 2 Abs. 3 | 31.05.2023 | 01.10.2023 | eingefügt | 2023-031 |
+| Art. 2 Abs. 4 | 31.05.2023 | 01.10.2023 | eingefügt | 2023-031 |
+| Art. 2 Abs. 4 | 04.02.2026 | 01.06.2026 | geändert | 2026-023 |
+| Art. 2 Abs. 5 | 31.05.2023 | 01.10.2023 | eingefügt | 2023-031 |
+| Art. 3 | 31.05.2023 | 01.10.2023 | Titel geändert | 2023-031 |
+| Art. 3 Abs. 1 | 31.05.2023 | 01.10.2023 | geändert | 2023-031 |
+| Art. 3 Abs. 2 | 23.10.2013 | 01.01.2014 | geändert | A 2013, 1757; A 2014, 9 |
+| Art. 3 Abs. 2 | 31.05.2023 | 01.10.2023 | geändert | 2023-031 |
+| Art. 3 Abs. 3 | 18.11.2009 | 01.05.2010 | geändert | A 2009, 2103, A 2010, 739 |
+| Art. 3 Abs. 3 | 31.05.2023 | 01.10.2023 | geändert | 2023-031 |
+| Art. 4 | 23.11.2005 | 01.03.2006 | aufgehoben | A 2005, 1815, A 2006, 249 |
+| Art. 5 Abs. 1 | 31.05.2023 | 01.10.2023 | geändert | 2023-031 |
+| Art. 8 Abs. 3 | 31.05.2023 | 01.10.2023 | aufgehoben | 2023-031 |
+| Art. 9 Abs. 1 | 31.05.2023 | 01.10.2023 | geändert | 2023-031 |
+| Art. 9 Abs. 2 | 31.05.2023 | 01.10.2023 | eingefügt | 2023-031 |
+| Art. 10 | 23.10.2013 | 01.01.2014 | totalrevidiert | A 2013, 1757; A 2014, 9 |
+| Art. 11 Abs. 2 | 21.11.2012 | 01.03.2013 | geändert | A 2012, 1789; A 2013, 322 |
+| Art. 12 | 23.11.2005 | 01.03.2006 | totalrevidiert | A 2005, 1815, A 2006, 249 |
+| Art. 12 Abs. 3 | 31.05.2023 | 01.10.2023 | eingefügt | 2023-031 |
+| Art. 13 | 31.01.2018 | 01.01.2019 | totalrevidiert | A 2018, 231, 822 |
+| Art. 24 Abs. 1, 1. | 13.03.2002 | 01.01.2003 | geändert | A 2002, 391, 1178 |
+| Art. 24 Abs. 1, 4. | 23.11.2005 | 01.03.2006 | geändert | A 2005, 1815, A 2006, 249 |
+| Art. 24 Abs. 2 | 13.03.2002 | 01.01.2003 | geändert | A 2002, 391, 1178 |
+| Art. 26 Abs. 1 | 31.05.2023 | 01.10.2023 | geändert | 2023-031 |
+| Art. 32 | 18.11.2009 | 01.05.2010 | totalrevidiert | A 2009, 2103, A 2010, 739 |
+| Art. 32 | 04.02.2026 | 01.06.2026 | aufgehoben | 2026-023 |
+| Art. 33 | 18.11.2009 | 01.05.2010 | totalrevidiert | A 2009, 2103, A 2010, 739 |
+| Art. 33 | 04.02.2026 | 01.06.2026 | aufgehoben | 2026-023 |
+| Art. 33 Abs. 3 | 23.10.2013 | 01.01.2014 | geändert | A 2013, 1757; A 2014, 9 |
+| Art. 34 | 18.11.2009 | 01.05.2010 | totalrevidiert | A 2009, 2103, A 2010, 739 |
+| Art. 34 | 04.02.2026 | 01.06.2026 | aufgehoben | 2026-023 |
+| Art. 35 | 18.11.2009 | 01.05.2010 | totalrevidiert | A 2009, 2103, A 2010, 739 |
+| Art. 35 | 04.02.2026 | 01.06.2026 | Titel geändert | 2026-023 |
+| Art. 35 Abs. 1 | 04.02.2026 | 01.06.2026 | geändert | 2026-023 |
+| Art. 35 Abs. 2 | 04.02.2026 | 01.06.2026 | eingefügt | 2026-023 |
+| Art. 35a | 04.02.2026 | 01.06.2026 | eingefügt | 2026-023 |
+| Art. 40 Abs. 2 | 25.09.2013 | 01.01.2014 | geändert | A 2013, 1582; A 2014, 9 |
+| Art. 48 Abs. 1 | 31.05.2023 | 01.10.2023 | geändert | 2023-031 |
+| Art. 48 Abs. 2 | 31.05.2023 | 01.10.2023 | geändert | 2023-031 |
+| Art. 48 Abs. 3 | 31.05.2023 | 01.10.2023 | eingefügt | 2023-031 |
+| Art. 51 | 23.11.2005 | 01.03.2006 | totalrevidiert | A 2005, 1815, A 2006, 249 |
+| Art. 52 Abs. 1 | 31.05.2023 | 01.10.2023 | geändert | 2023-031 |
+| Art. 53 Abs. 1, 2. | 23.01.2008 | 01.05.2008 | geändert | A 2008, 179, 694 |
+| Art. 53 Abs. 1, 2a. | 23.01.2008 | 01.05.2008 | eingefügt | A 2008, 179, 694 |
+| Art. 53 Abs. 1, 2b. | 23.01.2008 | 01.05.2008 | eingefügt | A 2008, 179, 694 |
+| Art. 53 Abs. 1, 3. | 12.02.2020 | 01.02.2022 | geändert | A 2020, 327, 2029 |
+| Art. 53 Abs. 1, 5. | 23.01.2008 | 01.05.2008 | geändert | A 2008, 179, 694 |
+| Art. 53a | 31.05.2023 | 01.10.2023 | eingefügt | 2023-031 |
+| Art. 54 Abs. 1, 1a. | 31.05.2023 | 01.10.2023 | eingefügt | 2023-031 |
+| Art. 54a | 31.05.2023 | 01.10.2023 | eingefügt | 2023-031 |
+| Art. 55 Abs. 3 | 31.05.2023 | 01.10.2023 | geändert | 2023-031 |
+| Art. 56 Abs. 1 | 31.05.2023 | 01.10.2023 | geändert | 2023-031 |
+| Art. 56 Abs. 1, 1. | 31.05.2023 | 01.10.2023 | aufgehoben | 2023-031 |
+| Art. 56 Abs. 1, 2. | 31.05.2023 | 01.10.2023 | aufgehoben | 2023-031 |
+| Art. 56 Abs. 1, 3. | 31.05.2023 | 01.10.2023 | aufgehoben | 2023-031 |
+| Art. 56 Abs. 1a | 31.05.2023 | 01.10.2023 | eingefügt | 2023-031 |
+| Art. 59 Abs. 1, 2. | 18.11.2009 | 01.05.2010 | geändert | A 2009, 2103, A 2010, 739 |
+| Art. 59 Abs. 1, 4a. | 18.11.2009 | 01.05.2010 | eingefügt | A 2009, 2103, A 2010, 739 |
+| Art. 59 Abs. 2 | 18.11.2009 | 01.05.2010 | geändert | A 2009, 2103, A 2010, 739 |
+| Art. 59 Abs. 3, 1. | 31.05.2023 | 01.10.2023 | geändert | 2023-031 |
+| Art. 59 Abs. 3, 2. | 31.01.2018 | 01.01.2019 | totalrevidiert | A 2018, 231, 822 |
+| Art. 59 Abs. 4 | 31.01.2018 | 01.01.2019 | geändert | A 2018, 231, 822 |
+| Art. 59 Abs. 4 | 31.05.2023 | 01.10.2023 | geändert | 2023-031 |
+| Art. 60 Abs. 1 | 31.05.2023 | 01.10.2023 | geändert | 2023-031 |
+| Art. 65 | 31.01.2018 | 01.01.2019 | totalrevidiert | A 2018, 231, 822 |
+| Art. 65a | 31.01.2018 | 01.01.2019 | eingefügt | A 2018, 231, 822 |
+| Art. 72 | 31.01.2018 | 01.01.2019 | totalrevidiert | A 2018, 231, 822 |
+| Art. 72a | 31.01.2018 | 01.01.2019 | eingefügt | A 2018, 231, 822 |
+| Art. 74a | 31.05.2023 | 01.10.2023 | eingefügt | 2023-031 |
+| Art. 76 | 17.12.2008 | 01.05.2009 | totalrevidiert | A 2008, 2545, A 2009, 355 |
+| Art. 79a | 31.01.2018 | 01.01.2019 | eingefügt | A 2018, 231, 822 |
+| Art. 83a | 27.05.2015 | 01.01.2016 | eingefügt | A 2015, 864, 2102 |
+| Art. 83b | 27.05.2015 | 01.01.2016 | totalrevidiert | A 2015, 864, 2102 |
+| Art. 83c | 31.01.2018 | 01.01.2019 | eingefügt | A 2018, 231, 822 |
+| Art. 84 Abs. 2, 1a. | 31.05.2023 | 01.10.2023 | eingefügt | 2023-031 |
+| Art. 84 Abs. 2, 4a. | 23.11.2005 | 01.03.2006 | eingefügt | A 2005, 1815, A 2006, 249 |
+| Art. 84 Abs. 2, 4b. | 23.11.2005 | 01.03.2006 | eingefügt | A 2005, 1815, A 2006, 249 |
+| Art. 84 Abs. 2, 16a. | 20.02.2008 | 01.06.2008 | eingefügt | A 2008, 347, 978 |
+
+[^1]: NG 311.1
+[^2]: SR 831.10
+[^3]: NG 161.12
+[^4]: NG 762.1, SR 836.2
+[^5]: NG 165.2
+[^6]: NG 165.2
+[^7]: SR 831.10
+[^8]: SR 831.10
+[^9]: NG 265.1
+[^10]: SR 272
+[^11]: NG 151.1
+[^12]: NG 161.1
+[^13]: NG 171.1
+[^14]: A 1994, 687
+[^15]: A 1990, 685
