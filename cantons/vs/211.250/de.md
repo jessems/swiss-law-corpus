@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "211.250"
 title: "Verordnung über den Kindes- und Erwachsenenschutz"
 lang: "de"
-version: "2024-01-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/211.250/versions/3245/show_as_json"
+version: "2026-06-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/211.250/versions/3617/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18889"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über den Kindes- und Erwachsenenschutz
 
 (VKES)
 
-vom 28.09.2022 (Stand 01.01.2024)
+vom 28.09.2022 (Stand 01.06.2026)
 
 Der Staatsrat des Kantons Wallis
 
@@ -211,7 +211,7 @@ verordnet:
 
 <sup>2</sup> Im Protokoll der Anhörung des Kindes werden nur die für den Entscheid wesentlichen Ergebnisse festgehalten.
 
-<sup>3</sup> Die KESB hält das Ergebnis ihrer Beratungen schriftlich in zusammengefasster Form fest.
+<sup>3</sup> … \*
 
 ###### Art. 21a \* Mitteilungspflicht
 
@@ -442,12 +442,14 @@ CSW RO/AGS 2022-071
 | 22.11.2023 | 01.01.2024 | Art. 21e | eingefügt | RO/AGS 2023-110 |
 | 22.11.2023 | 01.01.2024 | Titel T1 | eingefügt | RO/AGS 2023-110 |
 | 22.11.2023 | 01.01.2024 | Art. T1-1 | eingefügt | RO/AGS 2023-110 |
+| 17.06.2026 | 01.06.2026 | Art. 21 Abs. 3 | aufgehoben | RO/AGS 2026-071 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Quelle Publikation |
 |---|---|---|---|---|
 | Erlass | 28.09.2022 | 01.01.2023 | Erstfassung | RO/AGS 2022-071 |
+| Art. 21 Abs. 3 | 17.06.2026 | 01.06.2026 | aufgehoben | RO/AGS 2026-071 |
 | Art. 21a | 22.11.2023 | 01.01.2024 | eingefügt | RO/AGS 2023-110 |
 | Art. 21b | 22.11.2023 | 01.01.2024 | eingefügt | RO/AGS 2023-110 |
 | Art. 21c | 22.11.2023 | 01.01.2024 | eingefügt | RO/AGS 2023-110 |

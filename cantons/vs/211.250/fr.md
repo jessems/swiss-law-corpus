@@ -3,8 +3,8 @@ jurisdiction: "VS"
 number: "211.250"
 title: "Verordnung über den Kindes- und Erwachsenenschutz"
 lang: "fr"
-version: "2024-01-01"
-source: "https://lex.vs.ch/api/fr/texts_of_law/211.250/versions/3245/show_as_json"
+version: "2026-06-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/211.250/versions/3617/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18889"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Ordonnance<br>sur la protection de l'enfant et de l'adulte
 
 (OPEA)
 
-du 28.09.2022 (état 01.01.2024)
+du 28.09.2022 (état 01.06.2026)
 
 Le Conseil d'Etat du canton du Valais
 
@@ -211,7 +211,7 @@ ordonne:
 
 <sup>2</sup> Lors de l’audition de l’enfant, seules les informations nécessaires à la décision sont consignées au procès-verbal.
 
-<sup>3</sup> L’APEA consigne par écrit le résultat de ses délibérations, sous forme succincte.
+<sup>3</sup> … \*
 
 ###### Art. 21a \* Obligation de communiquer
 
@@ -442,12 +442,14 @@ RCV RO/AGS 2022-071
 | 22.11.2023 | 01.01.2024 | Art. 21e | introduit | RO/AGS 2023-110 |
 | 22.11.2023 | 01.01.2024 | Titre T1 | introduit | RO/AGS 2023-110 |
 | 22.11.2023 | 01.01.2024 | Art. T1-1 | introduit | RO/AGS 2023-110 |
+| 17.06.2026 | 01.06.2026 | Art. 21 al. 3 | abrogé | RO/AGS 2026-071 |
 
 # Tableau des modifications par disposition
 
 | Elément | Adoption | Entrée en vigueur | Modification | Source publication |
 |---|---|---|---|---|
 | Acte législatif | 28.09.2022 | 01.01.2023 | première version | RO/AGS 2022-071 |
+| Art. 21 al. 3 | 17.06.2026 | 01.06.2026 | abrogé | RO/AGS 2026-071 |
 | Art. 21a | 22.11.2023 | 01.01.2024 | introduit | RO/AGS 2023-110 |
 | Art. 21b | 22.11.2023 | 01.01.2024 | introduit | RO/AGS 2023-110 |
 | Art. 21c | 22.11.2023 | 01.01.2024 | introduit | RO/AGS 2023-110 |
