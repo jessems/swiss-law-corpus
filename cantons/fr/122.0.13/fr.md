@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.0.13"
 title: "Verordnung zur Bezeichnung der Verwaltungseinheiten der Direktionen des Staatsrats und der Staatskanzlei"
 lang: "fr"
-version: "2025-08-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/122.0.13/versions/8216/show_as_json"
+version: "2026-06-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/122.0.13/versions/8619/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6194"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Ordonnance désignant les unités administratives des Directions du Conseil d'Etat et de la Chancellerie d'Etat
 
-du 09.07.2002 (version entrée en vigueur le 01.08.2025)
+du 09.07.2002 (version entrée en vigueur le 01.06.2026)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -170,7 +170,7 @@ Arrête:
 <sup>1</sup> La Chancellerie d'Etat comprend les unités administratives subordonnées suivantes:
 
 - a) le Service de législation (SLeg);
-- b) le Service d'achat du matériel et des imprimés (SAMI);
+- b) …
 - c) les Archives de l'Etat (AEF).
 
 <sup>2</sup> Lui est en outre rattachée administrativement l'Autorité cantonale de la transparence, de la protection des données et de la médiation (ATPrDM).
@@ -184,7 +184,7 @@ Arrête:
 - c) le Service du personnel et d'organisation;
 - d) le Service de l'informatique et des télécommunications;
 - e) le Service des bâtiments;
-- f) le Service d'achat du matériel et des imprimés;
+- f) …
 - g) les Archives de l'Etat;
 - h) le Service de la statistique et de la donnée.
 
@@ -207,7 +207,7 @@ Arrête:
 
 # ANNEXES SOUS FORME DE DOCUMENTS SÉPARÉS
 
-- [Annexe 1: Organigrammes (art. 10)](https://bdlf.fr.ch/api/annex_document_dictionaries/7639)
+- [Annexe 1: Organigrammes (art. 10)](https://bdlf.fr.ch/api/annex_document_dictionaries/9420)
 
 # Tableau des modifications – Par date d'adoption
 
@@ -316,6 +316,8 @@ Arrête:
 | 07.01.2025 | Art. 9 al. 1, h) | introduit | 01.02.2025 | 2025_003 |
 | 07.01.2025 | Annexe 1 | contenu modifié | 01.02.2025 | 2025_003 |
 | 17.06.2025 | Art. 1 al. 2, b) | abrogé | 01.08.2025 | 2025_038 |
+| 26.05.2026 | Art. 8 al. 1, b) | abrogé | 01.06.2026 | 2026_039 |
+| 26.05.2026 | Art. 9 al. 1, f) | abrogé | 01.06.2026 | 2026_039 |
 
 # Tableau des modifications – Par article
 
@@ -392,8 +394,10 @@ Arrête:
 | Art. 8 | modifié | 14.12.2010 | 01.01.2011 | 2010_144 |
 | Art. 8 | modifié | 07.12.2015 | 01.01.2016 | 2015_134 |
 | Art. 8 | modifié | 08.11.2016 | 01.01.2017 | 2016_149 |
+| Art. 8 al. 1, b) | abrogé | 26.05.2026 | 01.06.2026 | 2026_039 |
 | Art. 8 al. 2 | modifié | 31.01.2022 | 01.01.2022 | 2022_010 |
 | Art. 9 | modifié | 07.12.2015 | 01.01.2016 | 2015_134 |
+| Art. 9 al. 1, f) | abrogé | 26.05.2026 | 01.06.2026 | 2026_039 |
 | Art. 9 al. 1, h) | introduit | 07.01.2025 | 01.02.2025 | 2025_003 |
 | Art. 10 | modifié | 13.03.2012 | 15.03.2012 | 2012_023 |
 | Annexe 1 | contenu modifié | 12.12.2006 | 01.01.2007 | 2006_161 |
