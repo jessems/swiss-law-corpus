@@ -4,8 +4,8 @@ sr: "822.115.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/251"
 title: "Ordinanza del DEFR del 21 aprile 2011 sulle deroghe al divieto del lavoro notturno e domenicale durante la formazione professionale di base"
 lang: "it"
-version: "2022-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/251/20220801/it/xml/fedlex-data-admin-ch-eli-cc-2011-251-20220801-it-xml-6.xml"
+version: "2026-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/251/20260601/it/xml/fedlex-data-admin-ch-eli-cc-2011-251-20260601-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordinanza del DEFR <br>sulle deroghe al divieto del lavoro notturno e domenicale durante la formazione professionale di base
 
-del 21 aprile 2011 (Stato 1° agosto 2022)
+del 21 aprile 2011 (Stato 1° giugno 2026)
 
 Il Dipartimento federale dell’economia, della formazione e della ricerca (DEFR)[^1],
 
@@ -31,17 +31,16 @@ Durante le formazioni professionali di base elencate di seguito non è richiesta
 
 Le disposizioni si applicano alle seguenti formazioni professionali di base:
 
-- a. impiegata d’economia domestica AFC/impiegato d’economia domestica AFC;
-- b. addetta d’economia domestica CFP/addetto d’economia domestica CFP;
-- c. addetta d’albergo CFP/addetto d’albergo CFP;
-- d. impiegata d’albergo AFC/impiegato d’albergo AFC;
-- e. addetta di ristorazione CFP/addetto di ristorazione CFP;
-- f. impiegata di ristorazione AFC/impiegato di ristorazione AFC;
-- g. cuoca AFC/cuoco AFC;
-- h. addetta di cucina CFP/addetto di cucina CFP;
-- i.[^3] impiegata di commercio AFC/impiegato di commercio AFC (formazione di base e formazione estesa) nel ramo di formazione e d’esame settore alberghiero-gastronomia-turismo;
-- j.[^4] impiegata di gastronomia standardizzata AFC/impiegato di gastronomia standardizzata AFC;
-- k.[^5] impiegata in comunicazione alberghiera AFC/impiegato in comunicazione alberghiera AFC.
+- a. impiegata del settore alberghiero-economia domestica AFC / impiegato del settore alberghiero-economia domestica AFC;
+- b. addetta del settore alberghiero-economia domestica CFP / addetto del settore alberghiero-economia domestica CFP;
+- c. impiegata di ristorazione AFC / impiegato di ristorazione AFC;
+- d. addetta di ristorazione CFP / addetto di ristorazione CFP;
+- e. cuoca AFC / cuoco AFC;
+- f. addetta di cucina CFP / addetto di cucina CFP;
+- g. impiegata di commercio AFC / impiegato di commercio AFC nel ramo di formazione e d’esame settore alberghiero-gastronomia-turismo;
+- h. impiegata di gastronomia standardizzata AFC / impiegato di gastronomia standardizzata AFC;
+- i. addetta di gastronomia standardizzata CFP / addetto di gastronomia standardizzata CFP;
+- j. impiegata in comunicazione alberghiera AFC / impiegato in comunicazione alberghiera AFC.[^3]
 
 <sup>2</sup>
 
@@ -80,14 +79,14 @@ Le persone in formazione sono autorizzate a lavorare di domenica entro i seguent
 - a. a partire dai 16 anni compiuti: al massimo una domenica al mese;
 - b. a partire dai 17 anni compiuti: al massimo due domeniche al mese.
 
-###### Art. 4 Commercio al dettaglio di panetteria, pasticceria e confetteria
+###### Art. 4 Commercio al dettaglio di panetteria e confetteria [^4]
 
 <sup>1</sup>
 
 Le disposizioni si applicano alle seguenti formazioni professionali di base:
 
-- a. impiegata del commercio al dettaglio AFC/impiegato del commercio al dettaglio AFC nel ramo di formazione e d’esame panetteria, pasticceria e confetteria;
-- b. assistente del commercio al dettaglio CFP nel ramo di formazione e d’esame panetteria, pasticceria e confetteria.
+- a. impiegata del commercio al dettaglio AFC / impiegato del commercio al dettaglio AFC nel ramo di formazione e d’esame panetteria-confetteria;
+- b. assistente del commercio al dettaglio CFP nel ramo di formazione e d’esame panetteria-confetteria.[^5]
 
 <sup>2</sup>
 
@@ -127,11 +126,12 @@ Per l’occupazione domenicale di persone in formazione si applicano le seguenti
 Le disposizioni si applicano alle seguenti formazioni professionali di base:
 
 - a.[^9] tecnica alimentarista AFC/tecnico alimentarista AFC;
-- b. addetta alimentarista CFP/addetto alimentarista CFP.
+- b. addetta alimentarista CFP/addetto alimentarista CFP;
+- c.[^10] tecnica della birrificazione e delle bevande AFC / tecnico della birrificazione e delle bevande AFC.
 
 <sup>2</sup>
 
-Per l’occupazione notturna di persone in formazione nell’orientamento prodotti da forno si applicano le seguenti disposizioni:[^10]
+Per l’occupazione notturna di persone in formazione nell’orientamento prodotti da forno si applicano le seguenti disposizioni:[^11]
 
 - a. le persone in formazione a partire dai 16 anni compiuti sono autorizzate a lavorare al massimo cinque notti alla settimana e al massimo 90 notti all’anno, di cui 25 notti al più tardi fino alle 01.00 e 25 notti al più presto a partire dalle 03.00;
 - b. le persone in formazione a partire dai 17 anni compiuti sono autorizzate a lavorare al massimo cinque notti alla settimana e al massimo 100 notti all’anno, di cui 25 notti al più tardi fino alle 01.00 e 25 notti al più presto a partire dalle 03.00;
@@ -140,7 +140,7 @@ Per l’occupazione notturna di persone in formazione nell’orientamento prodot
 
 <sup>3</sup>
 
-Per l’occupazione notturna di persone in formazione negli altri orientamenti si applicano le seguenti disposizioni:[^11]
+Per l’occupazione notturna di persone in formazione negli altri orientamenti si applicano le seguenti disposizioni:[^12]
 
 - a. le persone in formazione a partire dai 16 anni compiuti sono autorizzate a lavorare al massimo cinque notti alla settimana e al massimo 50 notti all’anno, di cui 12 notti al più tardi fino alle 01.00 e 12 notti al più presto a partire dalle 03.00;
 - b. le persone in formazione a partire dai 17 anni compiuti sono autorizzate a lavorare al massimo cinque notti alla settimana e al massimo 60 notti all’anno, di cui 15 notti al più tardi fino alle 01.00 e 15 notti al più presto a partire dalle 03.00;
@@ -162,7 +162,7 @@ Per l’occupazione di persone che seguono la formazione professionale di base d
 Le disposizioni si applicano alle seguenti formazioni professionali di base:
 
 - a. macellaia-salumiera AFC/macellaio-salumiere AFC;
-- b. addetta di macelleria CFP/addetto di macelleria CFP.
+- b.[^13] macellaia-salumiera CFP / macellaio-salumiere CFP.
 
 <sup>2</sup> Le persone in formazione a partire dai 16 anni compiuti sono autorizzate a lavorare al massimo due notti alla settimana fino alle 23.00 o a partire dalle 04.00.
 
@@ -172,7 +172,7 @@ Le disposizioni si applicano alle seguenti formazioni professionali di base:
 
 Le disposizioni si applicano alle seguenti formazioni professionali di base:
 
-- a. professionista del cavallo AFC (cure, monta classica, cavalli d’andatura, corse, monta western);
+- a.[^14] professionista del cavallo AFC;
 - b. custode di cavalli CFP;
 - c. guardiana di animali AFC/guardiano di animali AFC.
 
@@ -186,16 +186,16 @@ Le disposizioni si applicano alle seguenti formazioni professionali di base:
 
 - a. operatrice sociosanitaria AFC/operatore sociosanitario AFC;
 - b. operatrice socioassistenziale AFC/operatore socioassistenziale AFC;
-- c.[^12] ...
+- c.[^15] ...
 - d. assistente di studio medico AFC;
 - e. assistente di studio veterinario AFC;
-- f.[^13] addetta alle cure sociosanitarie CFP/addetto alle cure sociosanitarie CFP.
+- f.[^16] addetta alle cure sociosanitarie CFP/addetto alle cure sociosanitarie CFP.
 
 <sup>2</sup> Le persone in formazione a partire dai 17 anni compiuti sono autorizzate a lavorare al massimo due notti alla settimana e al massimo 10 notti all’anno.
 
 <sup>3</sup> Le persone in formazione a partire dai 17 anni compiuti sono autorizzate a lavorare al massimo una domenica al mese o un giorno festivo equiparato alla domenica al mese, ma al massimo due giorni festivi all’anno che non cadono di domenica.
 
-###### Art. 11[^14] Costruzione di binari
+###### Art. 11[^17] Costruzione di binari
 
 <sup>1</sup>
 
@@ -212,7 +212,7 @@ Per l’occupazione notturna di persone in formazione si applicano le seguenti d
 - b. le persone in formazione a partire dai 17 anni compiuti sono autorizzate a lavorare al massimo sei notti alla settimana, al massimo 15 notti in due mesi e al massimo 60 notti all’anno;
 - c. una settimana con lavoro notturno deve essere seguita da almeno una settimana senza lavoro notturno.
 
-###### Art. 11a[^15] Elettricità di rete
+###### Art. 11a[^18] Elettricità di rete
 
 <sup>1</sup>
 
@@ -230,7 +230,7 @@ Per l’occupazione di persone che seguono la formazione professionale di base d
 - b. le persone in formazione a partire dai 17 anni compiuti sono autorizzate a lavorare al massimo quattro notti alla settimana, al massimo 15 notti in due mesi e al massimo 52 notti all’anno;
 - c. una settimana di lavoro notturno deve essere seguita da almeno una settimana senza lavoro notturno.
 
-###### Art. 11b[^16] Trasporti pubblici
+###### Art. 11b[^19] Trasporti pubblici
 
 <sup>1</sup>
 
@@ -254,7 +254,7 @@ Per l’occupazione domenicale o in giorni festivi equiparati alla domenica di p
 - a. le persone in formazione a partire dai 16 anni compiuti sono autorizzate a lavorare al massimo quattro domeniche o giorni festivi all’anno;
 - b. le persone in formazione a partire dai 17 anni compiuti sono autorizzate a lavorare al massimo due domeniche o giorni festivi al mese e al massimo 12 domeniche o giorni festivi all’anno, ma al massimo due giorni festivi all’anno che non cadono di domenica.
 
-###### Art. 11c[^17] Logistica
+###### Art. 11c[^20] Logistica
 
 <sup>1</sup>
 
@@ -284,9 +284,9 @@ Per l’occupazione domenicale o in giorni festivi equiparati alla domenica di p
 
 ###### Art. 13 Diritto previgente: abrogazione
 
-L’ordinanza del DEFR del 29 maggio 2008[^18] sulle deroghe al divieto del lavoro notturno e domenicale durante la formazione professionale di base è abrogata.
+L’ordinanza del DEFR del 29 maggio 2008[^21] sulle deroghe al divieto del lavoro notturno e domenicale durante la formazione professionale di base è abrogata.
 
-###### Art. 13a[^19] Disposizione transitoria relativa alla modifica del 2 maggio 2022
+###### Art. 13a[^22] Disposizione transitoria relativa alla modifica del 2 maggio 2022
 
 Per le persone in formazione che hanno iniziato il tirocinio prima del 1° agosto 2022 si applica, riguardo al lavoro notturno e domenicale, il diritto previgente.
 
@@ -296,20 +296,23 @@ La presente ordinanza entra in vigore il 15 maggio 2011.
 
 [^1]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937), con effetto dal 1° gen. 2013. Di detta mod. è tenuto conto in tutto il presente testo.
 [^2]: RS 822.115
-[^3]: Nuovo testo il n. I dell’O del DEFR del 26 mar. 2013, in vigore dal 1° mag. 2013 (RU 2013 1057).
-[^4]: Introdotta dal n. I dell’O del DEFR del 26 mar. 2013, in vigore dal 1° mag. 2013 (RU 2013 1057).
-[^5]: Introdotta dal n. I dell’O del DEFR del 19 lug. 2017, in vigore dal 15 ago. 2017 (RU 2017 3821).
-[^6]: Nuovo testo il n. I dell’O del DEFR del 25 giu. 2019, in vigore dal 1° ago. 2019 (RU 2019 2089).
-[^7]: Nuovo testo il n. I dell’O del DEFR del 25 giu. 2019, in vigore dal 1° ago. 2019 (RU 2019 2089).
-[^8]: Introdotto dal n. I dell’O del DEFR del 25 giu. 2019, in vigore dal 1° ago. 2019 (RU 2019 2089).
-[^9]: Nuovo testo il n. I dell’O del DEFR del 26 mar. 2013, in vigore dal 1° mag. 2013 (RU 2013 1057).
-[^10]: Nuovo testo il n. I dell’O del DEFR del 26 mar. 2013, in vigore dal 1° mag. 2013 (RU 2013 1057).
-[^11]: Nuovo testo il n. I dell’O del DEFR del 26 mar. 2013, in vigore dal 1° mag. 2013 (RU 2013 1057).
-[^12]: Abrogata dal n. I dell’O del DEFR del 26 mar. 2013, con effetto dal 1° mag. 2013 (RU 2013 1057).
-[^13]: Introdotta dal n. I dell’O del DEFR del 3 feb. 2012, in vigore dal 1° apr. 2012 (RU 2012 927).
-[^14]: Nuovo testo giusta il n. I dell’O del DEFR del 20 mar. 2015, in vigore dal 1° mag. 2015 (RU 2015 1087).
-[^15]: Introdotto dal n. I dell’O del DEFR del 29 ott. 2013, in vigore dal 1° dic. 2013 (RU 2013 3859).
-[^16]: Introdotto dal n. I dell’O del DEFR del 20 mar. 2015 (RU 2015 1087). Nuovo testo giusta il n. I dell’O del DEFR del 2 mag. 2022, in vigore dal 1° ago. 2022 (RU 2022 308).
-[^17]: Introdotto dal n. I dell’O del DEFR del 2 mag. 2016, in vigore dal 1° lug. 2016 (RU 2016 1411).
-[^18]: [RU 2008 2473; 2009 1613; 2010 533, 1507]
-[^19]: Introdotto dal n. I dell’O del DEFR del 2 mag. 2022, in vigore dal 1° ago. 2022 (RU 2022 308).
+[^3]: Nuovo testo giusta la cifra I dell’O del DEFR del 15 apr. 2026, in vigore dal 1° giu. 2026 (RU 2026 203).
+[^4]: Nuovo testo giusta la cifra I dell’O del DEFR del 15 apr. 2026, in vigore dal 1° giu. 2026 (RU 2026 203).
+[^5]: Nuovo testo giusta la cifra I dell’O del DEFR del 15 apr. 2026, in vigore dal 1° giu. 2026 (RU 2026 203).
+[^6]: Nuovo testo giusta la cifra I dell’O del DEFR del 25 giu. 2019, in vigore dal 1° ago. 2019 (RU 2019 2089).
+[^7]: Nuovo testo giusta la cifra I dell’O del DEFR del 25 giu. 2019, in vigore dal 1° ago. 2019 (RU 2019 2089).
+[^8]: Introdotto dalla cifra I dell’O del DEFR del 25 giu. 2019, in vigore dal 1° ago. 2019 (RU 2019 2089).
+[^9]: Nuovo testo giusta la cifra I dell’O del DEFR del 26 mar. 2013, in vigore dal 1° mag. 2013 (RU 2013 1057).
+[^10]: Introdotta dalla cifra I dell’O del DEFR del 15 apr. 2026, in vigore dal 1° giu. 2026 (RU 2026 203).
+[^11]: Nuovo testo giusta la cifra I dell’O del DEFR del 26 mar. 2013, in vigore dal 1° mag. 2013 (RU 2013 1057).
+[^12]: Nuovo testo giusta la cifra I dell’O del DEFR del 26 mar. 2013, in vigore dal 1° mag. 2013 (RU 2013 1057).
+[^13]: Nuovo testo giusta la cifra I dell’O del DEFR del 15 apr. 2026, in vigore dal 1° giu. 2026 (RU 2026 203).
+[^14]: Nuovo testo giusta la cifra I dell’O del DEFR del 15 apr. 2026, in vigore dal 1° giu. 2026 (RU 2026 203).
+[^15]: Abrogata dalla cifra I dell’O del DEFR del 26 mar. 2013, con effetto dal 1° mag. 2013 (RU 2013 1057).
+[^16]: Introdotta dalla cifra I dell’O del DEFR del 3 feb. 2012, in vigore dal 1° apr. 2012 (RU 2012 927).
+[^17]: Nuovo testo giusta la cifra I dell’O del DEFR del 20 mar. 2015, in vigore dal 1° mag. 2015 (RU 2015 1087).
+[^18]: Introdotto dalla cifra I dell’O del DEFR del 29 ott. 2013, in vigore dal 1° dic. 2013 (RU 2013 3859).
+[^19]: Introdotto dalla cifra I dell’O del DEFR del 20 mar. 2015 (RU 2015 1087). Nuovo testo giusta la cifra I dell’O del DEFR del 2 mag. 2022, in vigore dal 1° ago. 2022 (RU 2022 308).
+[^20]: Introdotto dalla cifra I dell’O del DEFR del 2 mag. 2016, in vigore dal 1° lug. 2016 (RU 2016 1411).
+[^21]: [RU 2008 2473; 2009 1613; 2010 533, 1507]
+[^22]: Introdotto dalla cifra I dell’O del DEFR del 2 mag. 2022, in vigore dal 1° ago. 2022 (RU 2022 308).
