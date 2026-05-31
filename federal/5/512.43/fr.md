@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/812"
 title: "Ordonnance du 22 novembre 2017 sur les indemnités de formation pour les cadres de milice de l'armée (OIFC)"
 short: "OIFC"
 lang: "fr"
-version: "2022-11-10"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/812/20221110/fr/xml/fedlex-data-admin-ch-eli-cc-2017-812-20221110-fr-xml-3.xml"
+version: "2026-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/812/20260601/fr/xml/fedlex-data-admin-ch-eli-cc-2017-812-20260601-fr-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur les indemnités de formation pour les cadres de milice de l’
 
 (OIFC)
 
-du 22 novembre 2017 (État le 10 novembre 2022)
+du 22 novembre 2017 (État le 1<sup>er</sup> juin 2026)
 
 Le Conseil fédéral suisse,
 
@@ -104,7 +104,7 @@ Le commandement de l’Instruction statue sur les demandes d’indemnités de fo
 
 <sup>1</sup>
 
-Une demande peut être déposée auprès du commandement de l’Instruction:
+Une demande peut être déposée sur papier ou sous forme électronique auprès du commandement de l’instruction:[^5]
 
 - a. au plus tard douze mois après que le militaire a suivi intégralement ou partiellement une formation ou un perfectionnement civil au sens de l’art. 4, et
 - b. après que le paiement de la facture est attesté.
@@ -113,15 +113,17 @@ Une demande peut être déposée auprès du commandement de l’Instruction:
 
 Les documents ci-dessous doivent être présentés avec la demande:
 
-- a.[^5]
+- a.[^6]
   l’attestation de formation ou de perfectionnement, y compris:
   - 1. une description précise du contenu de la formation ou du perfectionnement accompli,
   - 2. l’indication de la durée de la formation ou du perfectionnement accompli,
   - 3. une déclaration signée par un représentant de l’établissement de formation attestant que la personne concernée a accompli la formation ou le perfectionnement correspondant;
 - b. la facture et la preuve du versement;
-- c. le formulaire de demande dûment rempli et signé.
+- c.[^7] le formulaire de demande dûment rempli; il doit contenir la signature du requérant ou sa signature électronique qualifiée au sens de la loi du 18 mars 2016 sur la signature électronique[^8].
 
-<sup>3</sup> Les demandes qui n’ont pas été suffisamment étayées dans le délai indiqué à l’al. 1, let. a, peuvent être rejetées.[^6]
+<sup>2bis</sup> La signature électronique n’est pas requise lorsque l’identification du requérant et l’intégrité de la communication sont assurées de manière adéquate par d’autres moyens.[^9]
+
+<sup>3</sup> Les demandes qui n’ont pas été suffisamment étayées dans le délai indiqué à l’al. 1, let. a, peuvent être rejetées.[^10]
 
 ###### Art. 7 Versement
 
@@ -137,7 +139,7 @@ Les documents ci-dessous doivent être présentés avec la demande:
 
 Le droit aux indemnités de formation est limité aux personnes qui ont commencé leur perfectionnement militaire au plus tôt le 1<sup>er</sup> juillet 2017 et l’achèvent après le 31 décembre 2017.
 
-###### Art. 8a[^7] Disposition transitoire relative à la modification du 22 avril 2020
+###### Art. 8a[^11] Disposition transitoire relative à la modification du 22 avril 2020
 
 Le droit aux indemnités de formation s’applique aux personnes qui ont commencé leur perfectionnement militaire de sous-officier au plus tôt le 1<sup>er</sup> janvier 2020 ou qui ne l’avaient pas encore achevé à cette date.
 
@@ -149,6 +151,10 @@ La présente ordonnance entre en vigueur le 1<sup>er</sup> janvier 2018.
 [^2]: Nouvelle teneur selon le ch. I de l’O du 22 avr. 2020, en vigueur depuis le 1er juin 2020 (RO 2020 1549).
 [^3]: Nouvelle teneur selon le ch. I de l’O du 22 avr. 2020, en vigueur depuis le 1er juin 2020 (RO 2020 1549).
 [^4]: Nouvelle teneur selon le ch. I de l’O du 22 avr. 2020, en vigueur depuis le 1er juin 2020 (RO 2020 1549).
-[^5]: Nouvelle teneur selon le ch. I de l’O du 22 avr. 2020, en vigueur depuis le 1er juin 2020 (RO 2020 1549).
-[^6]: Erratum du 10 nov. 2022, ne concerne que le texte italien (RO 2022 664).
-[^7]: Introduit par le ch. I de l’O du 22 avr. 2020, en vigueur depuis le 1er juin 2020 (RO 2020 1549).
+[^5]: Nouvelle teneur selon l’annexe ch. 3 de l’O du 1er avr. 2026, en vigueur depuis le 1er juin 2026 (RO 2026 174).
+[^6]: Nouvelle teneur selon le ch. I de l’O du 22 avr. 2020, en vigueur depuis le 1er juin 2020 (RO 2020 1549).
+[^7]: Nouvelle teneur selon l’annexe ch. 3 de l’O du 1er avr. 2026, en vigueur depuis le 1er juin 2026 (RO 2026 174).
+[^8]: RS 943.03
+[^9]: Introduit par l’annexe ch. 3 de l’O du 1er avr. 2026, en vigueur depuis le 1er juin 2026 (RO 2026 174).
+[^10]: Erratum du 10 nov. 2022, ne concerne que le texte italien (RO 2022 664).
+[^11]: Introduit par le ch. I de l’O du 22 avr. 2020, en vigueur depuis le 1er juin 2020 (RO 2020 1549).

@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/812"
 title: "Ordinanza del 22 novembre 2017 sul contributo per la formazione per i quadri di milizia dell'esercito (OCFQE)"
 short: "OCFQE"
 lang: "it"
-version: "2022-11-10"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/812/20221110/it/xml/fedlex-data-admin-ch-eli-cc-2017-812-20221110-it-xml-3.xml"
+version: "2026-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/812/20260601/it/xml/fedlex-data-admin-ch-eli-cc-2017-812-20260601-it-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sul contributo per la formazione per i quadri di milizia dell’ese
 
 (OCFQE)
 
-del 22 novembre 2017 (Stato 10 novembre 2022)
+del 22 novembre 2017 (Stato 1° giugno 2026)
 
 Il Consiglio federale svizzero,
 
@@ -104,7 +104,7 @@ Il Comando Istruzione decide in merito alle domande di riscossione di contributi
 
 <sup>1</sup>
 
-Una domanda può essere inoltrata al Comando Istruzione:
+Una domanda può essere inoltrata al Comando Istruzione in forma cartacea o elettronica:[^5]
 
 - a. al più tardi 12 mesi dopo che il militare ha frequentato in modo completo o parziale una formazione o una formazione continua in ambito civile di cui all’articolo 4; e
 - b. dopo che è stata prodotta la prova che la fattura è pagata.
@@ -113,15 +113,17 @@ Una domanda può essere inoltrata al Comando Istruzione:
 
 Occorre inoltrare la seguente documentazione:
 
-- a.[^5]
+- a.[^6]
   l’attestato di formazione o di formazione continua, incluse:
   - 1. una descrizione precisa del contenuto della formazione o formazione continua conclusa,
   - 2. l’indicazione della durata della formazione o formazione continua conclusa,
   - 3. una conferma firmata da un rappresentante dell’istituto di formazione che la persona interessata ha concluso la corrispondente formazione o formazione continua;
 - b. la fattura o il relativo giustificativo del pagamento;
-- c. l’apposito modulo debitamente compilato e firmato.
+- c.[^7] l’apposito modulo debitamente compilato; questo deve contenere la firma del richiedente o la sua firma elettronica secondo la legge del 18 marzo 2016[^8] sulla firma elettronica.
 
-<sup>3</sup> Le domande che non vengono corredate di sufficiente documentazione entro il termine di cui al capoverso 1 lettera a possono essere respinte.[^6]
+<sup>2bis</sup> La firma elettronica non è richiesta se l’identificazione del richiedente e l’integrità della comunicazione sono garantite con altri mezzi adeguati.[^9]
+
+<sup>3</sup> Le domande che non vengono corredate di sufficiente documentazione entro il termine di cui al capoverso 1 lettera a possono essere respinte.[^10]
 
 ###### Art. 7 Particolarità per il calcolo del diritto
 
@@ -137,7 +139,7 @@ Occorre inoltrare la seguente documentazione:
 
 Sussiste un diritto alla concessione di contributi per la formazione per gli avanzamenti militari iniziati non prima del 1° luglio 2017 e non ancora conclusi al 31 dicembre 2017.
 
-###### Art. 8a[^7] Disposizione transitoria della modifica del 22 aprile 2020
+###### Art. 8a[^11] Disposizione transitoria della modifica del 22 aprile 2020
 
 Sussiste un diritto alla concessione di contributi per la formazione per gli avanzamenti militari a sottufficiale che sono iniziati al più presto il 1° gennaio 2020 oppure che in tale data non erano ancora conclusi.
 
@@ -146,9 +148,13 @@ Sussiste un diritto alla concessione di contributi per la formazione per gli ava
 La presente ordinanza entra in vigore il 1° gennaio 2018.
 
 [^1]: RS 510.10
-[^2]: Nuovo testo giusta il n. I dell’O del 22 apr. 2020, in vigore dal 1° giu. 2020 (RU 2020 1549).
-[^3]: Nuovo testo giusta il n. I dell’O del 22 apr. 2020, in vigore dal 1° giu. 2020 (RU 2020 1549).
-[^4]: Nuovo testo giusta il n. I dell’O del 22 apr. 2020, in vigore dal 1° giu. 2020 (RU 2020 1549).
-[^5]: Nuovo testo giusta il n. I dell’O del 22 apr. 2020, in vigore dal 1° giu. 2020 (RU 2020 1549).
-[^6]: Correzione del 10 nov. 2022 (RU 2022 664).
-[^7]: Introdotto dal n. I dell’O del 22 apr. 2020, in vigore dal 1° giu. 2020 (RU 2020 1549).
+[^2]: Nuovo testo giusta la cifra I dell’O del 22 apr. 2020, in vigore dal 1° giu. 2020 (RU 2020 1549).
+[^3]: Nuovo testo giusta la cifra I dell’O del 22 apr. 2020, in vigore dal 1° giu. 2020 (RU 2020 1549).
+[^4]: Nuovo testo giusta la cifra I dell’O del 22 apr. 2020, in vigore dal 1° giu. 2020 (RU 2020 1549).
+[^5]: Nuovo testo giusta l’all. n. 3 dell’O del 1° apr. 2026, in vigore dal 1° giu. 2026 (RU 2026 174).
+[^6]: Nuovo testo giusta la cifra I dell’O del 22 apr. 2020, in vigore dal 1° giu. 2020 (RU 2020 1549).
+[^7]: Nuovo testo giusta l’all. n. 3 dell’O del 1° apr. 2026, in vigore dal 1° giu. 2026 (RU 2026 174).
+[^8]: RS 943.03
+[^9]: Introdotto dall’all. n. 3 dell’O del 1° apr. 2026, in vigore dal 1° giu. 2026 (RU 2026 174).
+[^10]: Correzione del 10 nov. 2022 (RU 2022 664).
+[^11]: Introdotto dalla cifra I dell’O del 22 apr. 2020, in vigore dal 1° giu. 2020 (RU 2020 1549).
