@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/170_170_170"
 title: "Règlement de service de l'armée du 22 juin 1994 (RSA)"
 short: "RSA"
 lang: "fr"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/170_170_170/20220101/fr/xml/fedlex-data-admin-ch-eli-cc-1995-170_170_170-20220101-fr-xml-5.xml"
+version: "2026-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/170_170_170/20260601/fr/xml/fedlex-data-admin-ch-eli-cc-1995-170_170_170-20260601-fr-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Règlement<br>de service de l’armée
 
 (RSA)[^1]
 
-du 22 juin 1994 (État le 1<sup>er</sup> janvier 2022)
+du 22 juin 1994 (État le 1<sup>er</sup> juin 2026)
 
 Le Conseil fédéral suisse,
 
@@ -907,7 +907,7 @@ L’obligation de servir n’implique pas uniquement une réduction de certains 
 
 ### 80a[^75] Obligation de justifier son identité
 
-Au début de chaque service, les militaires doivent présenter l’ordre de marche, le livret de service, la plaque d’identité et une pièce d’identité officielle valable avec photo (passeport, carte d’identité ou permis de conduire) à des fins de contrôle d’identité.
+Au début de chaque service, les militaires doivent présenter, à des fins de contrôle d’identité, l’ordre de marche, la plaque d’identité et une pièce d’identité officielle valable avec photo, comme le passeport, la carte d’identité ou le permis de conduire.
 
 ### 81 Respect des prescriptions de service
 
@@ -981,7 +981,7 @@ Les militaires doivent collaborer dans un esprit de camaraderie. Ils respectent 
 
 <sup>2</sup> La convocation aux cours de tir pour retardataires se fait par affiches. Aucun ordre de marche n’est envoyé.
 
-<sup>3</sup> Les militaires sont tenus de respecter l’obligation d’annoncer. Toute modification de données personnelles, d’adresse ou de profession doit être communiquée, dans les quinze jours, au chef de section ou au commandement d’arrondissement.[^85] Il faut aussi annoncer immédiatement la perte du livret de service.
+<sup>3</sup> Les militaires sont tenus de respecter l’obligation d’annoncer. Toute modification de données personnelles, d’adresse ou de profession doit être communiquée, dans les quatorze jours, au chef de section ou au commandement d’arrondissement.[^85]
 
 <sup>4</sup> Les militaires qui désirent séjourner plus de douze mois à l’étranger doivent demander un congé pour l’étranger. Cette demande est à adresser au commandement d’arrondissement concerné.[^86]
 
@@ -1025,7 +1025,7 @@ Les militaires doivent collaborer dans un esprit de camaraderie. Ils respectent 
 
 <sup>2</sup> Des renseignements relatifs aux militaires ne peuvent être enregistrés que dans la mesure où la législation militaire le prévoit. Les militaires ont en principe le droit de prendre connaissance des informations les concernant.
 
-<sup>3</sup> Les militaires ont droit à ce que les données personnelles contenues dans le système d’informations personnelles de l’armée, dans le livret de service ou dans d’autres documents militaires soient traitées de manière confidentielle. Il en va de même notamment en ce qui concerne les informations résultant de jugements ou de décisions de tribunaux civils ou militaires, d’autorités administratives ou d’organes de commandement.
+<sup>3</sup> Les militaires ont droit à ce que les données personnelles contenues dans le Système d’information sur le personnel de l’armée et de la protection civile, sur l’attestation de l’accomplissement des obligations militaires ou dans d’autres documents militaires soient traitées de manière confidentielle. Il en va de même notamment en ce qui concerne les informations résultant de jugements ou de décisions de tribunaux civils ou militaires, d’autorités administratives ou d’organes de commandement.[^89]
 
 <sup>4</sup> En outre, les militaires ont le droit au respect du secret postal et au secret professionnel liant les médecins et leurs collaborateurs ainsi que les aumôniers. Ils ont droit à ce que le personnel des services de conseil dans les domaines social et psychologique respectent le secret en ce qui concerne les données personnelles.
 
@@ -1043,7 +1043,7 @@ Les militaires doivent collaborer dans un esprit de camaraderie. Ils respectent 
 
 <sup>1</sup> Au service aussi, les militaires peuvent s’exprimer librement, y compris sur des questions en rapport avec le service et l’armée. Les déclarations faites ne doivent toutefois pas entraver l’exécution des missions, l’obéissance due aux supérieurs, la discipline et l’esprit de corps de la troupe ni troubler la marche du service.
 
-<sup>2</sup> En service, les militaires exercent, si c’est possible, leurs droits civiques au moyen du vote anticipé ou par correspondance.[^89]
+<sup>2</sup> En service, les militaires exercent, si c’est possible, leurs droits civiques au moyen du vote anticipé ou par correspondance.[^90]
 
 <sup>3</sup> Il est interdit aux militaires d’organiser des assemblées politiques, des manifestations et des campagnes de propagande quelles qu’elles soient ou d’y participer, de même que de collecter des signatures pour des listes de candidats, des initiatives populaires, des référendums et des pétitions:
 
@@ -1051,7 +1051,7 @@ Les militaires doivent collaborer dans un esprit de camaraderie. Ils respectent 
 - b. dans la sphère de la communauté;
 - c. lorsqu’ils portent l’uniforme.
 
-<sup>4</sup> …[^90]
+<sup>4</sup> …[^91]
 
 ### 97 Exercice de mandats publics
 
@@ -1059,7 +1059,7 @@ Les militaires doivent collaborer dans un esprit de camaraderie. Ils respectent 
 
 <sup>2</sup> Les membres des parlements et gouvernements cantonaux ont en principe, au service d’instruction, droit au congé pour participer aux séances de leurs conseils.
 
-<sup>3</sup> Les membres de l’Assemblée fédérale sont exemptés du service d’instruction et du service d’appui pendant la durée des sessions, des séances des commissions et des groupes des Chambres fédérales.[^91]
+<sup>3</sup> Les membres de l’Assemblée fédérale sont exemptés du service d’instruction et du service d’appui pendant la durée des sessions, des séances des commissions et des groupes des Chambres fédérales.[^92]
 
 ### 98 Droit à l’information
 
@@ -1085,9 +1085,9 @@ Les militaires doivent collaborer dans un esprit de camaraderie. Ils respectent 
 
 <sup>1</sup> Les militaires peuvent, au besoin, bénéficier de conseils et d’assistance en matière spirituelle, médicale, psychologique et sociale. Le service social de l’armée offre en particulier son soutien dans les domaines personnel et financier.
 
-<sup>2</sup> Les militaires peuvent s’adresser directement à leur commandant, au médecin de troupe, à l’aumônier, au Service social de l’armée, au Service psycho-pédagogique de l’armée et au Service de médiation de l’armée pour toute question ou affaire personnelle.[^92]
+<sup>2</sup> Les militaires peuvent s’adresser directement à leur commandant, au médecin de troupe, à l’aumônier, au Service social de l’armée, au Service psycho-pédagogique de l’armée et au Service de médiation de l’armée pour toute question ou affaire personnelle.[^93]
 
-### 100a[^93] Service de médiation de l’armée
+### 100a[^94] Service de médiation de l’armée
 
 <sup>1</sup> Le Service de médiation de l’armée conseille les militaires qui ont des problèmes en lien avec le service militaire. Il coordonne ses activités avec les personnes et les services mentionnés au ch. 100, al. 2.
 
@@ -1105,9 +1105,9 @@ Les militaires doivent collaborer dans un esprit de camaraderie. Ils respectent 
 
 <sup>4</sup> En cas de maladies ou d’accidents dont les causes sont imputables au service, les militaires ont droit aux prestations de l’assurance militaire.
 
-<sup>5</sup> Pendant le service, l’utilisation des transports publics est à la charge de la Confédération.[^94]
+<sup>5</sup> Pendant le service, l’utilisation des transports publics est à la charge de la Confédération.[^95]
 
-<sup>6</sup> Conformément aux prescriptions de la poste de campagne, les militaires ont droit à l’acheminement gratuit de lettres et de paquets.[^95]
+<sup>6</sup> Conformément aux prescriptions de la poste de campagne, les militaires ont droit à l’acheminement gratuit de lettres et de paquets.[^96]
 
 <sup>7</sup> Dans les cas urgents, les militaires peuvent être atteints par procédure de rappel via le «Bureau Suisse».
 
@@ -1125,7 +1125,7 @@ Si un militaire s’estime victime d’un préjudice, il doit d’abord chercher
 
 <sup>3</sup> Le commandant accorde l’entretien personnel dès que possible. Il donne ensuite son avis au militaire, si nécessaire après enquête ou plus amples informations, et le renseigne sur ses intentions.
 
-### 104[^96] Plainte de service
+### 104[^97] Plainte de service
 
 <sup>1</sup> Les militaires peuvent déposer une plainte de service écrite lorsqu’ils sont convaincus de subir une injustice de la part d’un supérieur militaire, d’un autre militaire ou d’une autorité militaire.
 
@@ -1138,7 +1138,7 @@ Si un militaire s’estime victime d’un préjudice, il doit d’abord chercher
 - e. les qualifications et décisions dans le cadre de la procédure d’avancement;
 - f. la nomination au grade d’officier spécialiste et le retrait de la fonction d’officier;
 - g. les décisions relatives à la prolongation du service militaire obligatoire;
-- h.[^97] …
+- h.[^98] …
 - i. la remise et le retrait du permis de conduire militaire;
 - j. la suspension du service de vol ou de saut en parachute;
 - k. la remise ou le retrait de distinctions militaires;
@@ -1211,17 +1211,17 @@ Les militaires sont soumis au droit pénal militaire lorsqu’ils sont au servic
 
 Une particularité du droit pénal militaire réside dans le fait que les manquements à l’ordre militaire et les infractions mineures peuvent être traités par voie disciplinaire. Celui qui, au service militaire, commet un acte punissable de peu de gravité n’est donc pas immédiatement remis à la justice. Il en répond devant son commandant, qui le connaît et qui prend aussi en considération les circonstances particulières liées au service militaire.
 
-Les sanctions disciplinaires sont: la réprimande, l’interdiction de sortie, l’amende disciplinaire et les arrêts.[^98]
+Les sanctions disciplinaires sont: la réprimande, l’interdiction de sortie, l’amende disciplinaire et les arrêts.[^99]
 
-Une décision disciplinaire peut être contestée auprès du commandant immédiatement supérieur. La décision sur recours rendue par ce commandant peut, dès lors qu’il s’agit d’arrêts ou d’une amende d’un montant de 300 francs ou plus, être soumise à la section du tribunal militaire d’appel.[^99]
+Une décision disciplinaire peut être contestée auprès du commandant immédiatement supérieur. La décision sur recours rendue par ce commandant peut, dès lors qu’il s’agit d’arrêts ou d’une amende d’un montant de 300 francs ou plus, être soumise à la section du tribunal militaire d’appel.[^100]
 
-…[^100]
+…[^101]
 
 # Chapitre 10 Dispositions finales
 
-## 110[^101] Abrogation du droit en vigueur
+## 110[^102] Abrogation du droit en vigueur
 
-Le règlement de service du 27 juin 1979 de l’armée suisse (RS 80)[^102] est abrogé.
+Le règlement de service du 27 juin 1979 de l’armée suisse (RS 80)[^103] est abrogé.
 
 ## 111 Entrée en vigueur
 
@@ -1309,7 +1309,7 @@ Les prescriptions relatives à la marche du service au service de promotion de l
 
 <sup>3</sup> Le DDPS décide du port de l’uniforme et de l’utilisation des véhicules de service pendant les jours de congé réglementaires et les vacances.
 
-<sup>4</sup> Il n’y a pas de sorties ou de congés durant l’engagement. Le temps libre correspond au temps qui n’est pas considéré comme du temps de travail selon l’ordonnance du 2 décembre 2005 sur le personnel affecté à la promotion de la paix, au renforcement des droits de l’homme et à l’aide humanitaire[^103].
+<sup>4</sup> Il n’y a pas de sorties ou de congés durant l’engagement. Le temps libre correspond au temps qui n’est pas considéré comme du temps de travail selon l’ordonnance du 2 décembre 2005 sur le personnel affecté à la promotion de la paix, au renforcement des droits de l’homme et à l’aide humanitaire[^104].
 
 ### 10 Pièces d’identité
 
@@ -1403,7 +1403,7 @@ Les dispositions relatives à l’assistance spirituelle et aux services religie
 [^72]: Nouvelle teneur selon le ch. I de l’O du 30 juin 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 451).
 [^73]: Nouvelle teneur selon le ch. I 4 de l’O du 3 déc. 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 5971).
 [^74]: Nouvelle teneur selon le ch. I de l’O du 22 nov. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 7383).
-[^75]: Introduit par le ch. I de l’O du 19 nov. 2014, en vigueur depuis le 1er janv. 2015 (RO 2014 4341).
+[^75]: Introduit par le ch. I de l’O du 19 nov. 2014 (RO 2014 4341). Nouvelle teneur selon l’annexe ch. 1 de l’O du 1er avr. 2026, en vigueur depuis le 1er juin 2026 (RO 2026 174).
 [^76]: Nouvelle teneur selon le ch. I 4 de l’O du 3 déc. 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 5971).
 [^77]: Nouvelle teneur selon le ch. I de l’O du 19 déc. 2003, en vigueur depuis le 1er mars 2004 (RO 2004 729).
 [^78]: Nouvelle teneur selon le ch. I de l’O du 19 déc. 2003, en vigueur depuis le 1er mars 2004 (RO 2004 729).
@@ -1413,22 +1413,23 @@ Les dispositions relatives à l’assistance spirituelle et aux services religie
 [^82]: RS 321.0
 [^83]: Nouvelle teneur selon le ch. I de l’O du 19 déc. 2003, en vigueur depuis le 1er mars 2004 (RO 2004 729).
 [^84]: Nouvelle teneur selon le ch. I 4 de l’O du 3 déc. 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 5971).
-[^85]: Nouvelle teneur de la phrase selon le ch. I de l’O du 19 déc. 2003, en vigueur depuis le 1er mars 2004 (RO 2004 729).
+[^85]: Nouvelle teneur selon l’annexe ch. 1 de l’O du 1er avr. 2026, en vigueur depuis le 1er juin 2026 (RO 2026 174).
 [^86]: Nouvelle teneur selon le ch. I de l’O du 19 déc. 2003, en vigueur depuis le 1er mars 2004 (RO 2004 729).
 [^87]: Phrase introduite par le ch. I de l’O du 19 déc. 2003, en vigueur depuis le 1er mars 2004 (RO 2004 729).
 [^88]: Nouvelle teneur selon le ch. I de l’O du 19 déc. 2003, en vigueur depuis le 1er mars 2004 (RO 2004 729).
-[^89]: Nouvelle teneur selon le ch. I de l’O du 19 déc. 2003, en vigueur depuis le 1er mars 2004 (RO 2004 729).
-[^90]: Abrogé par le ch. II 2 de l’O du 28 nov. 2014, avec effet au 1er janv. 2015 (RO 2014 4493).
-[^91]: Nouvelle teneur selon le ch. I de l’O du 19 déc. 2003, en vigueur depuis le 1er mars 2004 (RO 2004 729).
-[^92]: Nouvelle teneur selon le ch. I de l’O du 30 juin 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 451).
-[^93]: Introduit par le ch. I de l’O du 30 juin 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 451).
-[^94]: Nouvelle teneur selon le ch. I de l’O du 19 déc. 2003, en vigueur depuis le 1er mars 2004 (RO 2004 729).
+[^89]: Nouvelle teneur selon l’annexe ch. 1 de l’O du 1er avr. 2026, en vigueur depuis le 1er juin 2026 (RO 2026 174).
+[^90]: Nouvelle teneur selon le ch. I de l’O du 19 déc. 2003, en vigueur depuis le 1er mars 2004 (RO 2004 729).
+[^91]: Abrogé par le ch. II 2 de l’O du 28 nov. 2014, avec effet au 1er janv. 2015 (RO 2014 4493).
+[^92]: Nouvelle teneur selon le ch. I de l’O du 19 déc. 2003, en vigueur depuis le 1er mars 2004 (RO 2004 729).
+[^93]: Nouvelle teneur selon le ch. I de l’O du 30 juin 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 451).
+[^94]: Introduit par le ch. I de l’O du 30 juin 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 451).
 [^95]: Nouvelle teneur selon le ch. I de l’O du 19 déc. 2003, en vigueur depuis le 1er mars 2004 (RO 2004 729).
 [^96]: Nouvelle teneur selon le ch. I de l’O du 19 déc. 2003, en vigueur depuis le 1er mars 2004 (RO 2004 729).
-[^97]: Abrogée par l’annexe 2 ch. 1 de l’O du 21 nov. 2007, avec effet au 1er janv. 2007 (RO 2007 6751).
-[^98]: Nouvelle teneur selon le ch. I de l’O du 19 déc. 2003, en vigueur depuis le 1er mars 2004 (RO 2004 729).
-[^99]: Nouvelle teneur de la phrase selon le ch. I de l’O du 19 déc. 2003, en vigueur depuis le 1er mars 2004 (RO 2004 729).
-[^100]: Abrogé par le ch. I de l’O du 19 déc. 2003, avec effet au 1er mars 2004 (RO 2004 729).
-[^101]: Nouvelle teneur selon le ch. I de l’O du 19 déc. 2003, en vigueur depuis le 1er mars 2004 (RO 2004 729).
-[^102]: [RO 1980 16, 1995 170 ch. 110 al. 1 let. a, dans la teneur du 22 juin 1994]
-[^103]: RS 172.220.111.9
+[^97]: Nouvelle teneur selon le ch. I de l’O du 19 déc. 2003, en vigueur depuis le 1er mars 2004 (RO 2004 729).
+[^98]: Abrogée par l’annexe 2 ch. 1 de l’O du 21 nov. 2007, avec effet au 1er janv. 2007 (RO 2007 6751).
+[^99]: Nouvelle teneur selon le ch. I de l’O du 19 déc. 2003, en vigueur depuis le 1er mars 2004 (RO 2004 729).
+[^100]: Nouvelle teneur de la phrase selon le ch. I de l’O du 19 déc. 2003, en vigueur depuis le 1er mars 2004 (RO 2004 729).
+[^101]: Abrogé par le ch. I de l’O du 19 déc. 2003, avec effet au 1er mars 2004 (RO 2004 729).
+[^102]: Nouvelle teneur selon le ch. I de l’O du 19 déc. 2003, en vigueur depuis le 1er mars 2004 (RO 2004 729).
+[^103]: [RO 1980 16, 1995 170 ch. 110 al. 1 let. a, dans la teneur du 22 juin 1994]
+[^104]: RS 172.220.111.9
