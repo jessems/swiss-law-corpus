@@ -1,335 +1,147 @@
 ---
 jurisdiction: "VS"
 number: "805.130"
-title: "Beschluss über die Festsetzung der fakturierbaren Kosten und der Restbeiträge der öffentlichen Hand für die Organisationen der Pflege und Hilfe zu Hause und die selbstständigen Pflegefachpersonen"
+title: "Beschluss über die Festsetzung der fakturierbaren Kosten und der Restbeiträge der öffentlichen Hand für die Organisationen der Pflege und Hilfe zu Hause und die selbstständigen Pflegefachfrauen"
 lang: "fr"
-version: "2025-01-01"
-source: "https://www.lexfind.ch/tolv/249513/fr"
+version: "2026-06-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/805.130/versions/3615/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19735"
-format: "pdf"
+format: "lexwork"
 ---
 
 805.130
 
-Arrêté
-fixant les coûts facturables et les
-contributions résiduelles des pouvoirs
-publics pour les organisations de soins et
-d'aide à domicile et les infirmières et
-infirmiers indépendants
-du 18.12.2024 (état 01.01.2025)
+Arrêté<br>fixant les coûts facturables et les contributions résiduelles des pouvoirs publics pour les organisations de soins et d'aide à domicile et les infirmières indépendantes
+
+du 10.06.2026 (état 01.06.2026)
 
 Le Conseil d’Etat du canton du Valais
+
 vu l’article 57 alinéa 3 de la Constitution cantonale;
+
 vu la loi fédérale sur l’assurance-maladie du 18 mars 1994 (LAMal), en particulier l’article 25a;
-vu l’ordonnance du Département fédéral de l’intérieur sur les prestations
-dans l’assurance obligatoire des soins en cas de maladie du 29 septembre
-1995 (OPAS);
+
+vu l’ordonnance du Département fédéral de l’intérieur sur les prestations dans l’assurance obligatoire des soins en cas de maladie du 29 septembre 1995 (OPAS);
+
 vu la loi sur les soins de longue durée du 14 septembre 2011 (LSLD);
-vu l’ordonnance sur la planification et le financement des soins de longue
-durée du 15 octobre 2014;
+
+vu l’ordonnance sur la planification et le financement des soins de longue durée du 15 octobre 2014;
+
+vu l’arrêté du Conseil d’Etat du 18 décembre 2024 fixant les coûts facturables et les contributions résiduelles des pouvoirs publics pour l’année 2025;
+
+vu la décision du Conseil d’Etat du 21 janvier 2026 et la décision du Conseil d’Etat du 27 mai 2026 reconduisant à titre provisoire les coûts facturables et les contributions résiduelles fixés dans l’arrêté du 18 décembre 2024 pour les cinq premiers mois de l’année 2026;
+
 sur la proposition du département en charge de la santé,
-arrête:
-Art. 1
 
-Dispositions générales
+arrête: [^1]
 
-Le présent arrêté fixe pour les organisations de soins et d'aide à domicile
-(OSAD) et les infirmières et infirmiers indépendants:
-1
+###### Art. 1 Dispositions générales
 
-a)
+<sup>1</sup> Le présent arrêté fixe pour les organisations de soins et d'aide à domicile (OSAD) et les infirmières et infirmiers indépendants:
 
-b)
+- a) les coûts facturables pour les prestations de soins au sens de l’article 21 alinéa 2 de l’ordonnance sur la planification et le financement des soins de longue durée, et
+- b) les contributions résiduelles des pouvoirs publics aux coûts des soins pour les assurés domiciliés en Valais, au sens de l’article 21 alinéa 3 et 4 de l’ordonnance sur la planification et le financement des soins de longue durée.
 
-les coûts facturables pour les prestations de soins au sens de l’article
-21 alinéa 2 de l’ordonnance sur la planification et le financement des
-soins de longue durée, et
-les contributions résiduelles des pouvoirs publics aux coûts des soins
-pour les assurés domiciliés en Valais, au sens de l’article 21 alinéa 3
-et 4 de l’ordonnance sur la planification et le financement des soins de
-longue durée.
+<sup>2</sup> Le petit matériel à usage courant est compris dans les coûts facturables.
 
-* Tableaux des modifications à la fin du document
+<sup>3</sup> Pour les organisations de soins et d’aide à domicile qui emploient et rémunèrent des proches aidants aucune contribution résiduelle des pouvoirs publics n’est accordée pour les prestations effectuées par ces derniers.
 
-1
+<sup>4</sup> Les OSAD ainsi que les infirmières indépendantes qui fournissent des soins exclusivement dans leurs propres locaux sans se déplacer au domicile du patient ne sont pas éligibles aux contributions résiduelles. Des exceptions sont possibles pour des OSAD sans but lucratif.
 
-805.130
-Art. 2
+###### Art. 2 Coûts facturables et contributions résiduelles du 1<sup>er</sup> janvier au 31 mai 2026
 
-Coûts facturables 2025
+<sup>1</sup> Les coûts facturables et les contributions résiduelles pour la période du 1<sup>er</sup> janvier au 31 mai 2026 sont ceux fixés aux articles 2 et 3 de l’arrêté du Conseil d’Etat du 18 décembre 2024.
 
-Pour les organisations de soins et d’aide à domicile standards (OSAD standards) qui appliquent la CCT soins longue durée, les coûts facturables pour
-les prestations de soins s’élèvent, par heure, à:
-1
+###### Art. 3 Coûts facturables dès le 1<sup>er</sup> juin 2026
 
-a)
-b)
-c)
+<sup>1</sup> Pour les organisations de soins et d’aide à domicile standards (OSAD standards) qui appliquent la CCT soins longue durée, les coûts facturables pour les prestations de soins s’élèvent, par heure, à:
 
-124,20 francs pour les prestations d’évaluation et de conseils;
-103,95 francs pour les prestations d’examens et de traitements;
-75,10 francs pour les prestations de soins de base.
+- a) 124,35 francs pour les prestations d’évaluation et de conseils;
+- b) 104,30 francs pour les prestations d’examens et de traitements;
+- c) 75,20 francs pour les prestations de soins de base.
 
-Pour les organisations de soins et d’aide à domicile standards (OSAD standards) qui n’appliquent pas la CCT soins longue durée, les coûts facturables
-pour les prestations de soins s’élèvent, par heure, à:
-2
+<sup>2</sup> Pour les organisations de soins et d’aide à domicile standards (OSAD standards) qui n’appliquent pas la CCT soins longue durée, les coûts facturables pour les prestations de soins s’élèvent, par heure, à:
 
-a)
-b)
-c)
+- a) 112,60 francs pour les prestations d’évaluation et de conseils;
+- b) 94,35 francs pour les prestations d’examens et de traitements;
+- c) 67,95 francs pour les prestations de soins de base.
 
-116,00 francs pour les prestations d’évaluation et de conseils;
-97,00 francs pour les prestations d’examens et de traitements;
-70,00 francs pour les prestations de soins de base.
+<sup>3</sup> Pour les organisations de soins et d’aide à domicile fournissant des soins uniquement en appartement à encadrement médico-social (In-House Spitex) qui appliquent la CCT soins longue durée, les coûts facturables pour les prestations de soins s’élèvent, par heure, à:
 
-Pour les organisations de soins et d’aide à domicile fournissant des soins
-uniquement en appartement à encadrement médico-social (In-House Spitex)
-qui appliquent la CCT soins longue durée, les coûts facturables pour les
-prestations de soins s’élèvent, par heure, à:
-3
+- a) 94,15 francs pour les prestations d’évaluation et de conseils;
+- b) 83,15 francs pour les prestations d’examens et de traitements;
+- c) 65,35 francs pour les prestations de soins de base.
 
-a)
-b)
-c)
+<sup>4</sup> Pour les organisations de soins et d’aide à domicile fournissant des soins uniquement en appartement à encadrement médico-social (In-House Spitex) qui n’appliquent pas la CCT soins longue durée, les coûts facturables pour les prestations de soins s’élèvent, par heure, à:
 
-94,00 francs pour les prestations d’évaluation et de conseils;
-82,90 francs pour les prestations d’examens et de traitements;
-65,25 francs pour les prestations de soins de base.
+- a) 84,75 francs pour les prestations d’évaluation et de conseils;
+- b) 74,85 francs pour les prestations d’examens et de traitements;
+- c) 58,80 francs pour les prestations de soins de base.
 
-Pour les organisations de soins et d’aide à domicile fournissant des soins
-uniquement en appartement à encadrement médico-social (In-House Spitex)
-qui n’appliquent pas la CCT soins longue durée, les coûts facturables pour
-les prestations de soins s’élèvent, par heure, à:
-4
+<sup>5</sup> Pour les infirmières et infirmiers indépendants, les coûts facturables pour les prestations de soins s’élèvent, par heure, à:
 
-a)
-b)
-c)
+- a) 112,05 francs pour les prestations d’évaluation et de conseils;
+- b) 94,70 francs pour les prestations d’examens et de traitements;
+- c) 69,10 francs pour les prestations de soins de base.
 
-87,45 francs pour les prestations d’évaluation et de conseils;
-77,10 francs pour les prestations d’examens et de traitements;
-60,65 francs pour les prestations de soins de base.
+###### Art. 4 Contributions résiduelles dès le 1<sup>er</sup> juin 2026
 
-Pour les infirmières et infirmiers indépendants, les coûts facturables pour
-les prestations de soins s’élèvent, par heure, à:
-5
+<sup>1</sup> Pour les organisations de soins et d’aide à domicile standards (OSAD standards) qui appliquent la CCT soins longue durée, les contributions résiduelles des pouvoirs publics aux coûts de soins s’élèvent, par heure, à:
 
-a)
-b)
-c)
+| Prestations | Part canton (CHF) | Part communes (CHF) |
+|---|---|---|
+| Evaluation et conseils | 33,20 | 14,25 |
+| Examens et traitements | 28,90 | 12,40 |
+| Soins de base | 15,80 | 6,80 |
 
-2
+<sup>2</sup> Pour les organisations de soins et d’aide à domicile standards (OSAD standards) qui n’appliquent pas la CCT soins longue durée, les contributions résiduelles des pouvoirs publics aux coûts de soins s’élèvent, par heure, à:
 
-111,90 francs pour les prestations d’évaluation et de conseils;
-94,40 francs pour les prestations d’examens et de traitements;
-69,00 francs pour les prestations de soins de base.
+| Prestations | Part canton (CHF) | Part communes (CHF) |
+|---|---|---|
+| Evaluation et conseils | 25,00 | 10,70 |
+| Examens et traitements | 21,95 | 9,40 |
+| Soins de base | 10,75 | 4,60 |
 
-805.130
-Art. 3
+<sup>3</sup> Pour les organisations de soins et d’aide à domicile fournissant des soins uniquement en appartement à encadrement médico-social (In-House Spitex) qui appliquent la CCT soins longue durée, les contributions résiduelles des pouvoirs publics aux coûts des soins s’élèvent, par heure, à:
 
-Contributions résiduelles 2025
+| Prestations | Part canton (CHF) | Part communes (CHF) |
+|---|---|---|
+| Evaluation et conseils | 12,10 | 5,15 |
+| Examens et traitements | 14,10 | 6,05 |
+| Soins de base | 8,95 | 3,80 |
 
-Pour les organisations de soins et d’aide à domicile standards (OSAD standards) qui appliquent la CCT soins longue durée, les contributions résiduelles des pouvoirs publics aux coûts de soins s’élèvent, par heure, à:
-1
+<sup>4</sup> Pour les organisations de soins et d’aide à domicile fournissant des soins uniquement en appartement à encadrement médico-social (In-House Spitex) qui n’appliquent pas la CCT soins longue durée, les contributions résiduelles des pouvoirs publics aux coûts des soins s'élèvent, par heure, à:
 
-Prestations
+| Prestations | Part canton (CHF) | Part communes (CHF) |
+|---|---|---|
+| Evaluation et conseils | 5,50 | 2,35 |
+| Examens et traitements | 8,30 | 3,55 |
+| Soins de base | 4,35 | 1,85 |
 
-Part canton (CHF)
+<sup>5</sup> Pour les infirmières et infirmiers indépendants, les contributions résiduelles des pouvoirs publics aux coûts des soins s’élèvent, par heure, à:
 
-Part communes (CHF)
+| Prestations | Part canton (CHF) | Part communes (CHF) |
+|---|---|---|
+| Evaluation et conseils | 24,60 | 10,55 |
+| Examens et traitements | 22,20 | 9,50 |
+| Soins de base | 11,55 | 4,95 |
 
-Evaluation et conseils
+###### Art. 5 Dispositions finales
 
-33,10
+<sup>1</sup> Le département en charge de la santé est chargé de l’exécution du présent arrêté.
 
-14,20
+RCV RO/AGS 2026-069
 
-Examens et traitements
+# Tableau des modifications par date de décision
 
-28,65
+| Adoption | Entrée en vigueur | Elément | Modification | Source publication |
+|---|---|---|---|---|
+| 10.06.2026 | 01.06.2026 | Acte législatif | première version | RO/AGS 2026-069 |
 
-12,30
+# Tableau des modifications par disposition
 
-Soins de base
+| Elément | Adoption | Entrée en vigueur | Modification | Source publication |
+|---|---|---|---|---|
+| Acte législatif | 10.06.2026 | 01.06.2026 | première version | RO/AGS 2026-069 |
 
-15,75
-
-6,75
-
-Pour les organisations de soins et d’aide à domicile standards (OSAD standards) qui n’appliquent pas la CCT soins longue durée, les contributions résiduelles des pouvoirs publics aux coûts de soins s’élèvent, par heure, à:
-2
-
-Prestations
-
-Part canton (CHF)
-
-Part communes (CHF)
-
-Evaluation et conseils
-
-27,35
-
-11,75
-
-Examens et traitements
-
-23,80
-
-10,20
-
-Soins de base
-
-12,20
-
-5,20
-
-Pour les organisations de soins et d’aide à domicile fournissant des soins
-uniquement en appartement à encadrement médico-social (In-House Spitex)
-qui appliquent la CCT soins longue durée, les contributions résiduelles des
-pouvoirs publics aux coûts des soins s’élèvent, par heure, à:
-3
-
-Prestations
-
-Part canton (CHF)
-
-Part communes (CHF)
-
-Evaluation et conseils
-
-12,00
-
-5,10
-
-Examens et traitements
-
-13,95
-
-5,95
-
-Soins de base
-
-8,85
-
-3,80
-
-Pour les organisations de soins et d’aide à domicile fournissant des soins
-uniquement en appartement à encadrement médico-social (In-House Spitex)
-qui n’appliquent pas la CCT soins longue durée, les contributions résiduelles
-des pouvoirs publics aux coûts des soins s'élèvent, par heure, à:
-4
-
-Prestations
-
-Part canton (CHF)
-
-Part communes (CHF)
-
-Evaluation et conseils
-
-7,40
-
-3,15
-
-Examens et traitements
-
-9,85
-
-4,25
-
-Soins de base
-
-5,65
-
-2,40
-3
-
-805.130
-Pour les infirmières et infirmiers indépendants, les contributions résiduelles
-des pouvoirs publics aux coûts des soins s’élèvent, par heure, à:
-5
-
-Prestations
-
-Part canton (CHF)
-
-Part communes (CHF)
-
-Evaluation et conseils
-
-24,50
-
-10,50
-
-Examens et traitements
-
-22,00
-
-9,40
-
-Soins de base
-
-11,50
-
-4,90
-
-Pour les organisations de soins et d'aide à domicile qui emploient et rémunèrent des membres de la famille (proches aidants), aucune contribution résiduelle des pouvoirs publics n'est accordée pour les prestations effectuées
-par les membres de la famille.
-6
-
-Les In-House Spitex (OSAD fournissant des soins exclusivement dans
-leurs locaux sans se déplacer au domicile du patient) ne sont pas éligibles
-aux contributions résiduelles. Des exceptions sont possibles pour des OSAD
-sans but lucratif.
-7
-
-Art. 4
-
-Dispositions finales
-
-Le département en charge de la santé est chargé de l’exécution du présent
-arrêté.
-1
-
-4
-
-805.130
-
-Tableau des modifications par date de décision
-Adoption
-18.12.2024
-
-Entrée en vigueur
-01.01.2025
-
-Elément
-Acte législatif
-
-Modification
-première version
-
-Source publication
-RO/AGS 2024-143
-
-5
-
-805.130
-
-Tableau des modifications par disposition
-Elément
-Acte législatif
-
-6
-
-Adoption
-18.12.2024
-
-Entrée en vigueur
-01.01.2025
-
-Modification
-première version
-
-Source publication
-RO/AGS 2024-143
+[^1]: Dans le présent arrêté, toute désignation de personne, de statut ou de fonction vise indifféremment l’homme ou la femme.
