@@ -3,80 +3,47 @@ jurisdiction: "SG"
 number: "571.31"
 title: "Regierungsbeschluss über die Festlegung des Zinssatzes für Kredite nach dem Gesetz über die wirtschaftliche Unterstützung von Unternehmen sowie von durch die öffentliche Hand geführten Institutionen der familienergänzenden Kinderbetreuung in Zusammenhang mit der Covid-19-Epidemie"
 lang: "de"
-version: "2025-06-01"
-source: "https://www.lexfind.ch/tolv/253123/de"
+version: "2026-06-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/571.31/versions/3916/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33355"
-format: "pdf"
+format: "lexwork"
 ---
 
-Gesetzessammlung des Kantons St.Gallen
-
 571.31
 
-Regierungsbeschluss
-über die Festlegung des Zinssatzes für Kredite nach dem Gesetz
-über die wirtschaftliche Unterstützung von Unternehmen sowie
-von durch die öffentliche Hand geführten Institutionen der
-familienergänzenden Kinderbetreuung in Zusammenhang mit
-der Covid-19-Epidemie
-vom 13. Mai 2025 (Stand 1. Juni 2025)
+Regierungsbeschluss<br>über die Festlegung des Zinssatzes für Kredite nach dem Gesetz über die wirtschaftliche Unterstützung von Unternehmen sowie von durch die öffentliche Hand geführten Institutionen der familienergänzenden Kinderbetreuung in Zusammenhang mit der Covid-19-Epidemie
+
+vom 12.05.2026 (Stand 01.06.2026)
 
 Die Regierung des Kantons St.Gallen
+
 erlässt
-in Ausführung von Art. 7 des Gesetzes über die wirtschaftliche Unterstützung von
-Unternehmen sowie von durch die öffentliche Hand geführten Institutionen der
-familienergänzenden Kinderbetreuung in Zusammenhang mit der Covid-19-Epidemie vom 18. Februar 20211
-als Beschluss:2
-Ziff. 1
-Der Zinssatz für Kredite, die durch Solidarbürgschaften nach dem Gesetz über
-die wirtschaftliche Unterstützung von Unternehmen sowie von durch die öffentliche Hand geführten Institutionen der familienergänzenden Kinderbetreuung in
-Zusammenhang mit der Covid-19-Epidemie vom 18. Februar 20213 besichert sind,
-beträgt 0,25 Prozent.
-1
 
-Abs. 1 dieser Bestimmung wird sachgemäss angewendet auf Kredite nach der
-Verordnung des Kantons St.Gallen über Härtefallmassnahmen für Unternehmen
-in Zusammenhang mit der Covid-19-Epidemie vom 15. Dezember 20204.
-2
+in Ausführung von Art. 7 des Gesetzes über die wirtschaftliche Unterstützung von Unternehmen sowie von durch die öffentliche Hand geführten Institutionen der familienergänzenden Kinderbetreuung in Zusammenhang mit der Covid-19-Epidemie vom 18. Februar 2021[^1]
 
-1
-2
-3
-4
+als Beschluss:[^2]
 
-sGS 571.3.
-In Vollzug ab 1. Juni 2025.
-sGS 571.3.
-sGS 571.301.
+###### Ziff. 1
 
-nGS 2025-018
+<sup>1</sup> Der Zinssatz für Kredite, die durch Solidarbürgschaften nach dem Gesetz über die wirtschaftliche Unterstützung von Unternehmen sowie von durch die öffentliche Hand geführten Institutionen der familienergänzenden Kinderbetreuung in Zusammenhang mit der Covid-19-Epidemie vom 18. Februar 2021[^3] besichert sind, beträgt 0,0 Prozent.
 
-571.31
+<sup>2</sup> Abs. 1 dieser Bestimmung wird sachgemäss angewendet auf Kredite nach der Verordnung des Kantons St.Gallen über Härtefallmassnahmen für Unternehmen in Zusammenhang mit der Covid-19-Epidemie vom 15. Dezember 2020[^4].
 
-* Änderungstabelle - Nach Bestimmung
-Bestimmung
-Erlass
+nGS 2026-022
 
-Änderungstyp
-Grunderlass
+# \* Änderungstabelle - Nach Bestimmung
 
-nGS-Fundstelle
-2025-018
+| Bestimmung | Änderungstyp | nGS-Fundstelle | Erlassdatum | Vollzugsbeginn |
+|---|---|---|---|---|
+| Erlass | Grunderlass | 2026-022 | 12.05.2026 | 01.06.2026 |
 
-Erlassdatum Vollzugsbeginn
-13.05.2025
-01.06.2025
+# \* Änderungstabelle - Nach Erlassdatum
 
-* Änderungstabelle - Nach Erlassdatum
-Erlassdatum Vollzugsbeginn Bestimmung
-13.05.2025
-01.06.2025
-Erlass
+| Erlassdatum | Vollzugsbeginn | Bestimmung | Änderungstyp | nGS-Fundstelle |
+|---|---|---|---|---|
+| 12.05.2026 | 01.06.2026 | Erlass | Grunderlass | 2026-022 |
 
-2
-
-Änderungstyp
-Grunderlass
-
-nGS-Fundstelle
-2025-018
+[^1]: sGS 571.3.
+[^2]: In Vollzug ab 1. Juni 2026.
+[^3]: sGS 571.3.
+[^4]: sGS 571.301.
