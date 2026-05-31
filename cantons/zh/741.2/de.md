@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "741.2"
 title: "Kantonale Signalisationsverordnung"
 lang: "de"
-version: "2022-11-01"
-source: "https://zh.odat.ch/cc/741.2-119.html"
+version: "2026-06-01"
+source: "https://zh.odat.ch/cc/741.2-134.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22536"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -176,9 +176,14 @@ Für den Vollzug des Bundesrechts über die Strassenreklamen sind zuständig
 
 # V. Besondere Bestimmungen für die Städte Zürich und Winterthur
 
-###### § 27 Zuständigkeit
+###### § 27[^9] Zuständigkeit
 
-In Zürich und Winterthur üben die städtischen Behörden die in den Abschnitten I–IV erwähnten Befugnisse und Aufgaben aus, ausgenommen diejenigen für Autobahnen und Autostrassen.
+<sup>1</sup> In den Städten Zürich und Winterthur üben die städtischen Behörden die in den Abschnitten I–IV erwähnten Befugnisse und Aufgaben aus.
+
+<sup>2</sup> Ausgenommen sind
+
+- a. Befugnisse und Aufgaben für Autobahnen und Autostrassen,
+- b. Geschwindigkeitsanordnungen auf Staatsstrassen und Strassen mit überkommunaler Bedeutung.
 
 ###### § 28 Zustimmung der Kantonspolizei
 
@@ -206,7 +211,7 @@ Verkehrsanordnungen der städtischen Behörden werden nur im amtlichen Publikati
 
 <sup>2</sup> Gegenüber den Gemeindebehörden üben die Statthalterämter die erstinstanzliche Aufsicht aus.
 
-###### § 33[^9]
+###### § 33[^10]
 
 ###### § 34 Inkrafttreten
 
@@ -222,6 +227,7 @@ Verkehrsanordnungen der städtischen Behörden werden nur im amtlichen Publikati
 [^6]: Fassung gemäss RRB vom 22. November 2006 (OS 61, 464; ABl 2006, 1669). In Kraft seit 1. Januar 2007.
 [^7]: SR 741.21.
 [^8]: SR 741.01.
-[^9]: Aufgehoben durch RRB vom 2. Juni 2010 (OS 65, 378; ABl 2010, 1242). In Kraft seit 1. Juli 2010.
-[^10]: LS 700.1.
-[^11]: LS 700.6.
+[^9]: Fassung gemäss RRB vom 18. März 2026 (OS 81, 250; ABl 2026-03-27). In Kraft seit 1. Juni 2026.
+[^10]: Aufgehoben durch RRB vom 2. Juni 2010 (OS 65, 378; ABl 2010, 1242). In Kraft seit 1. Juli 2010.
+[^11]: LS 700.1.
+[^12]: LS 700.6.
