@@ -4,8 +4,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2022/213"
 title: "Ordonnance du 18 mars 2022 sur le service de vol militaire (OSV)"
 short: "OSV"
 lang: "fr"
-version: "2022-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/213/20220701/fr/xml/fedlex-data-admin-ch-eli-cc-2022-213-20220701-fr-xml-5.xml"
+version: "2026-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/213/20260601/fr/xml/fedlex-data-admin-ch-eli-cc-2022-213-20260601-fr-xml.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordonnance<br>sur le service de vol militaire
 
 (OSV)
 
-du 18 mars 2022 (État le 1<sup>er</sup> juillet 2022)
+du 18 mars 2022 (État le 1<sup>er</sup> juin 2026)
 
 Le Conseil fédéral suisse,
 
@@ -122,7 +122,7 @@ Chaque année, les membre de la milice ci-après sont convoqués à un entraîne
   - 1. qui volent professionnellement sur des aéronefs d’État et qui ne sont pas incorporés dans une escadrille d’aviation: 45 jours au plus,
   - 2. tous les autres: 12 jours au plus.
 
-<sup>4</sup> L’entraînement individuel est considéré comme service militaire, mais ne compte pas comme service d’instruction obligatoire.
+<sup>4</sup> L’entraînement individuel est considéré comme service militaire, mais ne compte pas comme service d’instruction obligatoire, sauf pour les éclaireurs parachutistes de milice.[^4]
 
 # Section 4 Contrôle des aptitudes médicales
 
@@ -145,7 +145,7 @@ Les membres du service de vol militaire sont suspendus du service de vol, provis
 - a. lorsqu’ils ne sont plus aptes du point de vue médical;
 - b. lorsqu’ils ne satisfont plus aux exigences techniques ou personnelles;
 - c. lorsque leur fonction n’est plus nécessaire sur le plan militaire;
-- d. lorsqu’ils ont reçu un congé à l’étranger conformément à l’art. 48 de l’ordonnance du 22 novembre 2017 sur les obligations militaires<sup>[^4]</sup> ou lorsque, en cas de séjour à l’étranger de moins de six mois, ils ne peuvent pas exécuter les entraînements exigés;
+- d. lorsqu’ils ont reçu un congé à l’étranger conformément à l’art. 48 de l’ordonnance du 22 novembre 2017 sur les obligations militaires<sup>[^5]</sup> ou lorsque, en cas de séjour à l’étranger de moins de six mois, ils ne peuvent pas exécuter les entraînements exigés;
 - e. lorsqu’ils se trouvent en congé maternité, ou
 - f. lorsque la poursuite de l’engagement dans leur fonction ne paraît plus indiquée pour d’autres raisons importantes.
 
@@ -236,7 +236,9 @@ Le DDPS régle l’indemnité en cas de suspension du service de vol militaire e
 
 <sup>4</sup> L’assurance est facultative pour les membres du service de vol et du service de saut en parachute de carrière et pour les pilotes d’essai d’armasuisse.
 
-<sup>5</sup> Quiconque a droit à l’indemnité prévue à l’art. 17 ou à une allocation spéciale selon l’art. 48 de l’ordonnance du 3 juillet 2001 sur le personnel de la Confédération[^5] doit payer lui-même ses primes d’assurance. Dans les autres cas, la Confédération prend les primes d’assurance à sa charge.
+<sup>4bis</sup> Les éclaireurs parachutistes de milice accomplissant des entraînements civils individuels avec des parachutes de l’armée doivent conclure une assurance de responsabilité civile pour les dommages causés à des tiers.[^6]
+
+<sup>5</sup> Quiconque a droit à l’indemnité prévue à l’art. 17 ou à une allocation spéciale selon l’art. 48 de l’ordonnance du 3 juillet 2001 sur le personnel de la Confédération[^7] doit payer lui-même ses primes d’assurance. Dans les autres cas, la Confédération prend les primes d’assurance à sa charge.
 
 # Section 9 Dispositions finales
 
@@ -246,7 +248,7 @@ Le DDPS est chargé de l’exécution de la présente ordonnance. Il édicte les
 
 ###### Art. 21 Abrogation d’un autre acte
 
-L’ordonnance du 19 novembre 2003 sur le service de vol militaire[^6] est abrogée.
+L’ordonnance du 19 novembre 2003 sur le service de vol militaire[^8] est abrogée.
 
 ###### Art. 22 Modification d’autres actes
 
@@ -276,12 +278,14 @@ Appendice 2
 
 Les actes mentionnés ci-après sont modifiés comme suit:
 
-…[^7]
+…[^9]
 
 [^1]: RS 510.10
 [^2]: RS 172.220.1
 [^3]: RS 510.30
-[^4]: RS 512.21
-[^5]: RS 172.220.111.3
-[^6]: [RO 2003 4711;20045043;20062401;20111385]
-[^7]: Les mod. peuvent être consultées au RO 2022 213.
+[^4]: Nouvelle teneur selon l’annexe ch. 2 de l’O du 1er avr. 2026, en vigueur depuis le 1er juin 2026 (RO 2026 174).
+[^5]: RS 512.21
+[^6]: Introduit par l’annexe ch. 2 de l’O du 1er avr. 2026, en vigueur depuis le 1er juin 2026 (RO 2026 174).
+[^7]: RS 172.220.111.3
+[^8]: [RO 2003 4711;20045043;20062401;20111385]
+[^9]: Les mod. peuvent être consultées au RO 2022 213.

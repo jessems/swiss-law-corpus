@@ -4,8 +4,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2022/213"
 title: "Verordnung vom 18. März 2022 über den militärischen Flugdienst (Militärflugdienstverordnung, MFV)"
 short: "MFV"
 lang: "de"
-version: "2022-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/213/20220701/de/xml/fedlex-data-admin-ch-eli-cc-2022-213-20220701-de-xml-5.xml"
+version: "2026-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/213/20260601/de/xml/fedlex-data-admin-ch-eli-cc-2022-213-20260601-de-xml.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Verordnung <br>über den militärischen Flugdienst
 
 (Militärflugdienstverordnung, MFV)
 
-vom 18. März 2022 (Stand am 1. Juli 2022)
+vom 18. März 2022 (Stand am 1. Juni 2026)
 
 Der Schweizerische Bundesrat,
 
@@ -122,7 +122,7 @@ Jährlich werden zu einem individuellen Training wie folgt aufgeboten:
   - 1. die in ihrer beruflichen Funktion Staatsluftfahrzeuge fliegen und nicht in einer Drohnenstaffel eingeteilt sind: für höchstens 45 Tage,
   - 2. alle übrigen Milizdrohnenoperateure und Milizdrohnenoperateurinnen: für höchstens 12 Tage.
 
-<sup>4</sup> Das individuelle Training gilt als Militärdienst, wird aber nicht an die Ausbildungsdienstpflicht angerechnet.
+<sup>4</sup> Das individuelle Training gilt als Militärdienst, wird aber nicht an die Ausbildungsdienstpflicht angerechnet, ausser bei Milizfallschirmaufklärern und Milizfallschirmaufklärerinnen.[^4]
 
 # 4. Abschnitt: Eignungs- und Tauglichkeitsuntersuchung
 
@@ -145,7 +145,7 @@ Die Angehörigen des militärischen Flugdienstes werden vorübergehend oder endg
 - a. sie medizinisch nicht mehr tauglich sind;
 - b. sie den fachlichen oder persönlichen Anforderungen nicht mehr genügen;
 - c. kein militärisches Bedürfnis nach ihrer Funktion mehr besteht;
-- d. sie Auslandurlaub nach Artikel 44 der Verordnung vom 22. November 2017[^4] über die Militärdienstpflicht erhalten haben oder bei Auslandaufenthalt von weniger als sechs Monaten das Training nicht aufrechterhalten können;
+- d. sie Auslandurlaub nach Artikel 44 der Verordnung vom 22. November 2017[^5] über die Militärdienstpflicht erhalten haben oder bei Auslandaufenthalt von weniger als sechs Monaten das Training nicht aufrechterhalten können;
 - e. sie sich im Mutterschaftsurlaub befinden; oder
 - f. andere wichtige Gründe einen weiteren Einsatz in ihrer Funktion nicht mehr angezeigt erscheinen lassen.
 
@@ -236,7 +236,9 @@ Das VBS regelt die Entschädigung bei Einstellung im militärischen Flugdienst u
 
 <sup>4</sup> Für die Berufsangehörigen des Flug- und Fallschirmsprungdienstes und die Testpiloten und Testpilotinnen der Armasuisse ist der Abschluss der Versicherung freiwillig.
 
-<sup>5</sup> Wer Anspruch auf eine Entschädigung nach Artikel 17 oder auf eine Sonderzulage nach Artikel 48 der Bundespersonalverordnung vom 3. Juli 2001[^5] hat, muss die Versicherungsprämien selber tragen. In den übrigen Fällen übernimmt der Bund die Versicherungsprämien.
+<sup>4bis</sup> Milizfallschirmaufklärer und Milizfallschirmaufklärerinnen, welche zivile, individuelle Trainings mit den Fallschirmen der Armee absolvieren, müssen eine Haftpflichtversicherung für Drittschäden abschliessen.[^6]
+
+<sup>5</sup> Wer Anspruch auf eine Entschädigung nach Artikel 17 oder auf eine Sonderzulage nach Artikel 48 der Bundespersonalverordnung vom 3. Juli 2001[^7] hat, muss die Versicherungsprämien selber tragen. In den übrigen Fällen übernimmt der Bund die Versicherungsprämien.
 
 # 9. Abschnitt: Schlussbestimmungen
 
@@ -246,7 +248,7 @@ Das VBS vollzieht diese Verordnung. Es erlässt die Ausführungsvorschriften.
 
 ###### Art. 21 Aufhebung eines anderen Erlasses
 
-Die Militärflugdienstverordnung vom 19. November 2003[^6] wird aufgehoben.
+Die Militärflugdienstverordnung vom 19. November 2003[^8] wird aufgehoben.
 
 ###### Art. 22 Änderung anderer Erlasse
 
@@ -276,12 +278,14 @@ Anhang 2
 
 Die nachstehenden Erlasse werden wie folgt geändert:
 
-…[^7]
+…[^9]
 
 [^1]: SR 510.10
 [^2]: SR 172.220.1
 [^3]: SR 510.30
-[^4]: SR 512.21
-[^5]: SR 172.220.111.3
-[^6]: [AS 2003 4711; 2004 5043; 2006 2401; 2011 1385]
-[^7]: Die Änderungen können unter AS 2022 213 konsultiert werden.
+[^4]: Fassung gemäss Anhang Ziff. 2 der V vom 1. April 2026, in Kraft seit 1. Juni 2026 (AS 2026 174).
+[^5]: SR 512.21
+[^6]: Eingefügt durch Anhang Ziff. 2 der V vom 1. April 2026, in Kraft seit 1. Juni 2026 (AS 2026 174).
+[^7]: SR 172.220.111.3
+[^8]: [AS 2003 4711; 2004 5043; 2006 2401; 2011 1385]
+[^9]: Die Änderungen können unter AS 2022 213 konsultiert werden.
