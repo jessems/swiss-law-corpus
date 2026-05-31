@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "172.751"
 title: "DÉCRET créant un fonds de roulement \"Véhicules à moteur de l'administration cantonale\""
 lang: "fr"
-version: "2014-05-13"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/223184ba-8d97-4807-805b-fa1f1b9aa739/html"
+version: "2026-06-01"
+source: "https://prestations.vd.ch/pub/blv-publication/actes/consolide/172.751?id=e84c1815-e599-4031-8d6b-62634334f309"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19028"
 format: "portal-html"
 ---
@@ -31,11 +31,11 @@ décrète
 
 <sup>1</sup> Des amortissements suffisants sont prévus chaque année au budget du service en charge des routes pour l'ensemble des achats des véhicules à moteur mis à la disposition des départements.
 
-<sup>2</sup> Le produit de la vente des véhicules usagés sera porté au crédit de ce compte.
+<sup>2</sup> Le produit de la vente des véhicules usagés est comptabilisé dans un compte de produit.
 
 ###### Art. 3[^2]
 
-<sup>1</sup> Le Conseil d'Etat autorise, sur préavis du département intéressé et du département en charge des infrastructures, les acquisitions prévues dans le présent décret. Elles ne peuvent, dans leur totalité, figurer au bilan de l'Etat pour une somme excédant 5'050'000 francs sans une nouvelle décision du Grand Conseil.
+<sup>1</sup> Le Conseil d'Etat autorise, sur préavis du département intéressé et du département en charge des infrastructures, les acquisitions prévues dans le présent décret. Elles ne peuvent, dans leur totalité, figurer au bilan de l'Etat pour une somme excédant 12'720'000.- francs sans une nouvelle décision du Grand Conseil.
 
 ###### Art. 4
 
