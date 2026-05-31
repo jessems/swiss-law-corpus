@@ -3,8 +3,8 @@ jurisdiction: "SH"
 number: "411.222"
 title: "Verordnung des Erziehungsrates über die Sonderschulung"
 lang: "de"
-version: "2023-09-01"
-source: "https://rechtsbuch.sh.ch/api/de/texts_of_law/411.222/versions/801/show_as_json"
+version: "2026-06-01"
+source: "https://rechtsbuch.sh.ch/api/de/texts_of_law/411.222/versions/2099/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14460"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung des Erziehungsrates über die Sonderschulung \*
 
 (Sonderschulverordnung)
 
-Vom 27.10.2004 (Stand 01.09.2023)
+Vom 27.10.2004 (Stand 01.06.2026)
 
 Der Erziehungsrat des Kantons Schaffhausen,
 
@@ -78,15 +78,17 @@ beschliesst:
 
 <sup>5</sup> Die im Abklärungsverfahren erhobenen Informationen dienen zur Entscheidung, ob eine Massnahme der Sonderschulung angezeigt ist. Die Entscheidungsfindung erfolgt nach dem Grundsatz der Verhältnismässigkeit und unter Berücksichtigung der vom Kanton vorgesehenen Angebote. \*
 
-<sup>6</sup> Die kantonalen Unterstützungsdienste beantragen den Status und den Rahmenvorschlag eines Massnahmenpakets bei der Schulbehörde bzw. Schulleitung. \*
+<sup>6</sup> Die kantonalen Unterstützungsdienste beantragen den Status und einen Vorschlag für eine Sonderschulung. \*
 
-<sup>7</sup> Die Schulbehörde bzw. Schulleitung beantragt den Status und den Rahmenvorschlag eines Massnahmenpakets bei der Abteilung Aufsicht Sonderschulung und Therapien, die für die formale und fachliche Überprüfung zuständig ist. \*
+<sup>7</sup> Die Abteilung Aufsicht Sonderschulung und Therapien überprüft den Antrag fachlich und formal. Die fachliche Überprüfung erfolgt unter Einbezug der Durchführungsstelle. Bei Bedarf kann die Abteilung den Vorschlag für eine Sonderschulung abändern. \*
 
-<sup>8</sup> Gestützt auf den Entscheid der Abteilung Aufsicht Sonderschulung und Therapien verfügt die Schulbehörde bzw. Schulleitung die Massnahme. \*
+<sup>8</sup> Die Schulbehörde bzw. Schulleitung verfügt die Sonderschulung. \*
 
 <sup>9</sup> Die Abteilung Aufsicht Sonderschulung und Therapien erteilt die Kostengutsprache. \*
 
 <sup>10</sup> In speziellen Fällen steht bei der Abklärung und Umsetzung von Sonderschulmassnahmen der Sozialdienst des Erziehungsdepartements beratend, vermittelnd und ausführend zur Verfügung. \*
+
+<sup>11</sup> Wird keine Sonderschulmassnahme verfügt, muss diese bei anhaltendem Bedarf seitens der kantonalen Unterstützungsdienste oder der Abteilung Aufsicht Sonderschulung und Therapien neu beantragt werden. \*
 
 ###### § 4 \* Rekursmöglichkeit
 
@@ -257,6 +259,10 @@ Abl. 2004, S. 1791
 | 17.05.2023 | 01.09.2023 | § 5 | totalrevidiert | Abl. 2023, S. 998 |
 | 17.05.2023 | 01.09.2023 | § 19 Abs. 2 | geändert | Abl. 2023, S. 998 |
 | 17.05.2023 | 01.09.2023 | § 19a | totalrevidiert | Abl. 2023, S. 998 |
+| 06.05.2026 | 01.06.2026 | § 3 Abs. 6 | geändert | 2026-11 |
+| 06.05.2026 | 01.06.2026 | § 3 Abs. 7 | geändert | 2026-11 |
+| 06.05.2026 | 01.06.2026 | § 3 Abs. 8 | geändert | 2026-11 |
+| 06.05.2026 | 01.06.2026 | § 3 Abs. 11 | eingefügt | 2026-11 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -276,10 +282,14 @@ Abl. 2004, S. 1791
 | § 3 Abs. 4 | 26.09.2012 | 01.01.2013 | geändert | Abl. 2012, S. 1449 |
 | § 3 Abs. 5 | 26.09.2012 | 01.01.2013 | geändert | Abl. 2012, S. 1449 |
 | § 3 Abs. 6 | 24.05.2017 | 01.08.2017 | geändert | Abl. 2017, S. 1006 |
+| § 3 Abs. 6 | 06.05.2026 | 01.06.2026 | geändert | 2026-11 |
 | § 3 Abs. 7 | 17.05.2023 | 01.09.2023 | geändert | Abl. 2023, S. 998 |
+| § 3 Abs. 7 | 06.05.2026 | 01.06.2026 | geändert | 2026-11 |
 | § 3 Abs. 8 | 17.05.2023 | 01.09.2023 | geändert | Abl. 2023, S. 998 |
+| § 3 Abs. 8 | 06.05.2026 | 01.06.2026 | geändert | 2026-11 |
 | § 3 Abs. 9 | 17.05.2023 | 01.09.2023 | geändert | Abl. 2023, S. 998 |
 | § 3 Abs. 10 | 26.09.2012 | 01.01.2013 | geändert | Abl. 2012, S. 1449 |
+| § 3 Abs. 11 | 06.05.2026 | 01.06.2026 | eingefügt | 2026-11 |
 | § 4 | 12.12.2007 | 01.01.2008 | totalrevidiert | Abl. 2008, S. 25 |
 | § 4 Abs. 1 | 24.05.2017 | 01.08.2017 | geändert | Abl. 2017, S. 1006 |
 | § 5 | 17.05.2023 | 01.09.2023 | totalrevidiert | Abl. 2023, S. 998 |
