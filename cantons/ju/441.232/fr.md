@@ -1,153 +1,104 @@
 ---
 jurisdiction: "JU"
 number: "441.232"
-title: "Arrêté instituant la commission des musées"
+title: "Ordonnance concernant la commission des musées"
 lang: "fr"
-version: "2012-07-01"
-source: "https://www.lexfind.ch/tolv/49464/fr"
+version: "2026-06-01"
+source: "https://www.lexfind.ch/tolv/260563/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/9337"
-format: "pdf"
+format: "pdf-tagged"
 ---
 
-441.232
+Ordonnance concernant la commission des musées
 
-Arrêté
-instituant la commission des musées
-du 9 décembre 1986
+du 14 avril 2026
 
 Le Gouvernement de la République et Canton du Jura,
-vu l'article 13 de la loi d'organisation du Gouvernement et de
-l'administration cantonale du 26 octobre 19781),
-vu les articles 4, lettre a, et 7, alinéa 3, de la loi du 9 novembre 1978 sur
-l'encouragement des activités culturelles2),
-vu l'article 5 de l'ordonnance du 6 décembre 1978 sur la protection et la
-conservation des curiosités naturelles et des antiquités dans le canton du
-Jura3),
+
+vu l'article 13 de la loi d'organisation du Gouvernement et de l'administration cantonale du 26 octobre 1978[^1],
+
+vu l’article 4, lettre a, de la loi du 9 novembre 1978 sur l'encouragement des activités culturelles[^2],
+
 arrête :
 
-Article premier 1 Sous la dénomination de "commission des musées", il
-est créé une commission cantonale chargée d'élaborer une politique
-générale des musées.
-2 Par politique générale des musées, il faut entendre essentiellement la
+###### Article premier But
 
-coordination de l'activité des musées suivants :
-
-
-
-
-
-
+<sup>1</sup> Sous la dénomination de "commission des musées", il est créé une commission cantonale chargée d'élaborer une politique générale des musées.
 
-le Musée jurassien d'art et d'histoire, Delémont;
-le Musée de Porrentruy;
-le Musée rural jurassien, Les Genevez;
-le Musée lapidaire, Saint-Ursanne;
-le Musée jurassien des sciences naturelles, Porrentruy;
-le Club jurassien des arts, Moutier.
+<sup>2</sup> Par politique générale des musées, il faut entendre essentiellement la coordination de l'activité des musées suivants :
 
-3
+- − le Musée jurassien d'art et d'histoire, Delémont;
+- − le Musée de l’Hôtel-Dieu, Porrentruy;
+- − le Musée rural jurassien, Les Genevez;
+- − le JURASSICA Museum, Porrentruy;
+- − le Musée jurassien des arts, Moutier.
 
-L'Office du patrimoine historique est associé à cette tâche de
-coordination.
-Art. 2 1 La commission des musées se compose de sept membres.
-2
+<sup>3</sup> L'Office de la culture est associé à cette tâche de coordination.
 
-La commission comprend un représentant de chacun des musées
-suivants :
- Musée jurassien d'art et d'histoire, Delémont;
- Musée de Porrentruy;
- Musée rural jurassien, Les Genevez;
+###### Art. 2 Terminologie
 
-1
+Les termes utilisés dans la présente ordonnance pour désigner des personnes s’appliquent indifféremment aux femmes et aux hommes.
 
-441.232
- Musée lapidaire, Saint-Ursanne;
- Club jurassien des arts, Moutier.
-3
+###### Art. 3 Composition et nomination
 
-La commission comprend en outre un fonctionnaire ou employé de
-l'Office du patrimoine historique (en tant que responsable de la Collection
-jurassienne des beaux-arts notamment), ainsi que le conservateur du
-Musée jurassien des sciences naturelles.
-4
+<sup>1</sup> La commission se compose de six membres dont le chef de l’Office de la culture qui en est membre d’office.
 
-Le Gouvernement nomme les membres mentionnés à l'alinéa 2 sur
-proposition des musées concernés et le représentant de l'Office du
-patrimoine historique sur proposition de cet office.
-Art. 3 1 Les membres de la commission qui représentent les musées
-selon l'article 2, alinéa 2, sont nommés pour la législature.6)
-2 Ils sont rééligibles deux fois.
-3 Le membre qui n'exerce plus d'activité dans l'institution qu'il représente
+<sup>2</sup> Les cinq autres membres représentent chacun des musées cités à l’article premier, alinéa 2, et sont nommés par le Gouvernement sur proposition des musées concernés.
 
-ne peut plus être nommé pour une nouvelle période.
-Art. 4 Le conservateur des musées jurassiens participe aux séances de
-la commission avec voix consultative. Il assume le secrétariat de la
-commission.
-Art. 5 1 La commission des musées peut s'adjoindre des représentants
-d'institutions similaires avec voix consultative.
-2
+###### Art. 4 Représentativité
 
-Dans l'accomplissement de son mandat, elle peut faire appel à des
-experts.
-3 Elle peut demander au conservateur des musées d'exécuter des tâches
+<sup>1</sup> Les membres de la commission qui représentent les musées selon l'article premier, alinéa 2, sont nommés pour la législature.
 
-particulières ou lui confier des mandats spéciaux.
-Art. 6 Les tâches de la commission des musées sont les suivantes :
-a) proposer au Gouvernement une politique générale des musées dans
-le but d'assurer la conservation du patrimoine jurassien;
-b) susciter la collaboration entre les musées et préciser leur orientation;
-c) établir une politique d'acquisition, d'échange et de dépôt des objets;
-d) préaviser les demandes de subventions cantonales;
-e) rechercher, avec la collaboration du public, des objets pouvant
-enrichir le patrimoine jurassien;
-f) favoriser la collaboration avec d'autres associations, institutions ou
-groupements.
+<sup>2</sup> Ils sont rééligibles deux fois.
 
-2
+<sup>3</sup> Le membre qui n'exerce plus d'activité dans l'institution qu'il représente ne peut plus être nommé pour une nouvelle période.
 
-441.232
+###### Art. 5 Collaboration
 
-Art. 7 1 La commission se réunit au moins deux fois par an.
-2 En
+<sup>1</sup> La commission peut s'adjoindre des représentants d’autres musées jurassiens ou institutions jurassiennes de collection avec voix consultative.
 
-outre, le président peut, de lui-même ou à la demande de deux
-membres au moins, convoquer la commission pour délibérer d'affaires
-urgentes.
-Art. 8 Les membres de la commission sont indemnisés conformément à
-l'ordonnance du 11 novembre 1980 concernant les indemnités
-journalières et de déplacement des membres de commissions
-cantonales4).
-Art. 9 Les membres de la commission sont soumis au secret de fonction
-tel que défini par l'article 25 de la loi du 26 octobre 1978 sur le statut des
-magistrats, fonctionnaires et employés de la République et Canton du
-Jura5).
-Art. 10 L'arrêté du 25 mai 1982 instituant la commission chargée de la
-politique générale des musées est abrogé.
-Art. 11 Le présent arrêté entre en vigueur le 1er janvier 1987.
-Delémont, le 9 décembre 1986
+<sup>2</sup> Dans l'accomplissement de son mandat, elle peut faire appel à des experts.
 
-AU NOM DU GOUVERNEMENT DE LA
-REPUBLIQUE ET CANTON DU JURA
-Le président : François Mertenat
-Le chancelier : Joseph Boinay
+###### Art 6 Tâches
 
-1)
-2)
-3)
-4)
-5)
-6)
+La commission exerce les tâches suivantes :
 
-RSJU 172.11
-RSJU 443.1
-RSJU 445.2
-RSJU 172.356
-RSJU 173.11
-Nouvelle teneur selon le ch. XII de l'ordonnance du 29 mai 2012 modifiant les actes
-législatifs liés à la prolongation de la législature, en vigueur depuis le 1er juillet 2012
+- a) proposer au Gouvernement une politique générale des musées dans le but d'assurer la conservation du patrimoine jurassien;
+- b) susciter la collaboration entre les musées et préciser leur orientation;
+- c) établir une politique d'acquisition, d'échange et de dépôt des objets;
+- d) favoriser la collaboration avec d'autres associations, institutions ou groupements.
 
-3
+###### Art. 7 Fonctionnement
 
-441.232
+<sup>1</sup> La présidence de la commission est confiée au chef de l’Office de la culture.
 
-4
+<sup>2</sup> L’Office de la culture assume le secrétariat de la commission.
+
+<sup>3</sup> La commission se réunit au moins une fois par an.
+
+<sup>4</sup> En outre, le président peut, de lui-même ou à la demande de deux membres au moins, convoquer la commission pour délibérer d'affaires urgentes.
+
+###### Art. 8 Indemnisation
+
+Les membres de la commission sont indemnisés conformément à l'ordonnance du 11 novembre 1980 concernant les indemnités journalières et de déplacement des membres de commissions cantonales[^3].
+
+###### Art. 9 Secret de fonction
+
+Les membres de la commission sont soumis au secret de fonction tel que défini par l'article 25 de la loi du 22 septembre 2010 sur le personnel de l’Etat[^4].
+
+###### Art. 10 Abrogation
+
+L'arrêté du 9 décembre 1986 instituant la commission des musées est abrogé.
+
+###### Art. 11 Entrée en vigueur
+
+La présente ordonnance entre en vigueur le 1er juin 2026.
+
+Delémont, le 14 avril 2026
+
+AU NOM DU GOUVERNEMENT DE LA REPUBLIQUE ET CANTON DU JURA La présidente : Rosalie Beuret Siess Le chancelier : Jean-Baptiste Maître
+
+[^1]: RSJU 172.11
+[^2]: RSJU 443.1
+[^3]: RSJU 172.356
+[^4]: RSJU 173.11
