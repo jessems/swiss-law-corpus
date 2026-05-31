@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "181.10"
 title: "Kirchenordnung der Evangelisch-reformierten Landeskirche des Kantons Zürich"
 lang: "de"
-version: "2024-01-01"
-source: "https://zh.odat.ch/cc/181.10-123.html"
+version: "2026-06-01"
+source: "https://zh.odat.ch/cc/181.10-133.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23713"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -1739,9 +1739,11 @@ Der Kirchenrat regelt durch Vertrag mit den Kirchgemeinschaften namentlich[^4]
 
 <sup>2</sup> Die Bezirkskirchenpflege ist beim Entscheid über ein Rechtsmittel an keine Weisungen gebunden, ausgenommen bei der Rückweisung durch eine übergeordnete Instanz.
 
-<sup>3</sup> Der Kirchenrat regelt die Aufsichts- und Visitationstätigkeit sowie die fachliche und administrative Unterstützung der Bezirkskirchenpflegen in einer Verordnung.
+<sup>3</sup> Die Bezirkskirchenpflegen verfügen für die Bearbeitung von Rekursen, Beschwerden und Rechtsfragen über eine fachliche Unterstützung, die von den Gesamtkirchlichen Diensten unabhängig ist.[^18]
 
-<sup>4</sup> Die Landeskirche trägt den Aufwand der Bezirkskirchenpflegen.
+<sup>4</sup> Der Kirchenrat regelt die Aufsichts- und Visitationstätigkeit sowie die fachliche und administrative Unterstützung der Bezirkskirchenpflegen in einer Verordnung.
+
+<sup>5</sup> Die Landeskirche trägt den Aufwand der Bezirkskirchenpflegen.
 
 ###### Art. 186 Aufgaben
 
@@ -2091,7 +2093,7 @@ Die Kirchensynode wählt
 - k. Personalverantwortung für die Pfarrerinnen und Pfarrer,
 - l. Aufsicht über die kirchlichen Bezirke, ihre Behörden und Organe,
 - m. Oberaufsicht über die Kirchgemeinden, Kirchgemeinschaften und Kirchgemeindeverbände, ihre Behörden und Organe sowie über die Gemeindepfarrämter und die Angestellten der Kirchgemeinden,
-- n. Aufsicht über die selbstständigen, aufgrund des Zivilgesetzbuches[^18] zur Förderung von Aufgaben der Landeskirche geschaffenen kirchlichen Stiftungen,
+- n. Aufsicht über die selbstständigen, aufgrund des Zivilgesetzbuches[^19] zur Förderung von Aufgaben der Landeskirche geschaffenen kirchlichen Stiftungen,
 - o. Stellungnahme zu Fragen theologischer und kirchlicher sowie ethischer und gesellschaftlicher Natur durch öffentliche Erklärungen,
 - p. Beurteilung von Rekursen gegen erstinstanzliche Anordnungen der Bezirkskirchenpflegen und gegen Rekursentscheide der Bezirkskirchenpflegen, sofern der Weiterzug an die Rekurskommission oder an das kantonale Verwaltungsgericht ausgeschlossen ist.
 
@@ -2158,7 +2160,7 @@ Die Kirchensynode wählt
 
 <sup>2</sup> Der Kirchenrat kann unter denselben Voraussetzungen Pfarrerinnen, Pfarrer, Angestellte von Kirchgemeinden und Kirchgemeindeverbänden sowie andere mit kirchlichen Funktionen betraute Personen im Amt oder Dienst einstellen.
 
-<sup>3</sup> Vorsorgliche Massnahmen richten sich nach den Bestimmungen des Verwaltungsrechtspflegegesetzes[^19] und der Personalverordnung.
+<sup>3</sup> Vorsorgliche Massnahmen richten sich nach den Bestimmungen des Verwaltungsrechtspflegegesetzes[^20] und der Personalverordnung.
 
 ### D. Rekurskommission
 
@@ -2203,7 +2205,7 @@ Die Kirchensynode wählt
 
 ###### Art. 229 Verfahren
 
-<sup>1</sup> Das Verfahren vor der Rekurskommission richtet sich nach den Bestimmungen des Verwaltungsrechtspflegegesetzes[^19] über das Beschwerdeverfahren vor Verwaltungsgericht.
+<sup>1</sup> Das Verfahren vor der Rekurskommission richtet sich nach den Bestimmungen des Verwaltungsrechtspflegegesetzes[^20] über das Beschwerdeverfahren vor Verwaltungsgericht.
 
 <sup>2</sup> Die Vernehmlassungsfrist im Rahmen eines Rekurses ist in der Regel gleich lang wie die Rekursfrist. Sie kann in begründeten Fällen erstreckt werden.[^7]
 
@@ -2213,7 +2215,7 @@ Die Kirchensynode wählt
 
 <sup>1</sup> Die kantonale Ombudsstelle erfüllt die Aufgaben der Ombudsstelle der Landeskirche.
 
-<sup>2</sup> Sie ist im Rahmen des Verwaltungsrechtspflegegesetzes[^19] für alle Angelegenheiten der Landeskirche und der Kirchgemeinden zuständig.
+<sup>2</sup> Sie ist im Rahmen des Verwaltungsrechtspflegegesetzes[^20] für alle Angelegenheiten der Landeskirche und der Kirchgemeinden zuständig.
 
 ###### Art. 231 Unabhängigkeit
 
@@ -2391,7 +2393,7 @@ Die Vereinigung der kirchlichen Bezirke Zürich links der Limmat und Zürich rec
 
 ###### Art. 254 Inkrafttreten
 
-Diese Kirchenordnung tritt nach der Annahme durch die Stimmberechtigten und nach der amtlichen Veröffentlichung des Genehmigungsbeschlusses des Regierungsrates[^20] auf den vom Kirchenrat bestimmten Zeitpunkt in Kraft[^21].
+Diese Kirchenordnung tritt nach der Annahme durch die Stimmberechtigten und nach der amtlichen Veröffentlichung des Genehmigungsbeschlusses des Regierungsrates[^21] auf den vom Kirchenrat bestimmten Zeitpunkt in Kraft[^22].
 
 # Übergangsbestimmung zur Änderung vom 15. Mai 2018
 
@@ -2434,74 +2436,74 @@ Diese Kirchenordnung tritt nach der Annahme durch die Stimmberechtigten und nach
 
 Verzeichnis der evangelisch-reformierten Kirchgemeinden und Kirchgemeinschaften
 
-# Bezirk Zürich[^22]
+# Bezirk Zürich[^23]
 
 | Zürich | Zürich Hirzenbach | Zürich Witikon |
 |---|---|---|
 | Bezirk Affoltern |  |  |
-| Kappel a. A. | Knonauer Amt<sup>[^23]</sup> | Stallikon-Wettswil |
+| Kappel a. A. | Knonauer Amt<sup>[^24]</sup> | Stallikon-Wettswil |
 | Knonau | Obfelden |  |
-| Bezirk Horgen<sup>[^24]</sup> |  |  |
-| Horgen<sup>[^25]</sup> | Richterswil | Schönenberg-Hütten<sup>[^25]</sup> |
+| Bezirk Horgen<sup>[^25]</sup> |  |  |
+| Horgen<sup>[^26]</sup> | Richterswil | Schönenberg-Hütten<sup>[^26]</sup> |
 | Kilchberg | Rüschlikon | Thalwil |
 | Oberrieden | Sihltal | Wädenswil |
 | Bezirk Meilen |  |  |
-| Erlenbach | Männedorf | Stäfa-Hombrechtikon<sup>[^26]</sup> |
+| Erlenbach | Männedorf | Stäfa-Hombrechtikon<sup>[^27]</sup> |
 | Herrliberg | Meilen | Uetikon a. S. |
-| Küsnacht | Oetwil a. S. | Zollikon-Zumikon<sup>[^27]</sup> |
+| Küsnacht | Oetwil a. S. | Zollikon-Zumikon<sup>[^28]</sup> |
 | Bezirk Hinwil |  |  |
 | Bäretswil | Gossau | Seegräben |
 | Bubikon | Grüningen | Wald |
 | Dürnten | Hinwil | Wetzikon |
 | Fischenthal | Rüti |  |
-| Bezirk Uster<sup>[^28]</sup> Brüttiseller Kreuz<sup>[^29]</sup> |  |  |
+| Bezirk Uster<sup>[^29]</sup> |  |  |
+| Brüttiseller Kreuz<sup>[^30]</sup> |  |  |
 | Dübendorf- | Fällanden | Mönchaltorf |
-| Schwerzenbach<sup>[^30]</sup> | Greifensee | Uster |
+| Schwerzenbach<sup>[^31]</sup> | Greifensee | Uster |
 | Egg | Maur | Volketswil |
 
 # Bezirk Pfäffikon
 
-| Bauma-Sternenberg<sup>[^18]</sup> | Illnau-Effretikon<sup>[^31]</sup> | Weisslingen |
+| Bauma-Sternenberg<sup>[^19]</sup> | Illnau-Effretikon<sup>[^32]</sup> | Weisslingen |
 |---|---|---|
 | Fehraltorf | Pfäffikon | Wildberg |
 | Hittnau | Russikon |  |
 
-# Bezirk Winterthur[^24]
+# Bezirk Winterthur[^25]
 
 | Dägerlen | Sitzberg | Winterthur Seen |
 |---|---|---|
-| Dättlikon-Pfungen<sup>[^27]</sup> | Turbenthal-Wila<sup>[^32]</sup> | Winterthur Töss |
+| Dättlikon-Pfungen<sup>[^28]</sup> | Turbenthal-Wila<sup>[^33]</sup> | Winterthur Töss |
 | Eulachtal | Wiesendangen | Winterthur Veltheim |
 | Hettlingen | Winterthur Stadt | Winterthur Wülflingen |
 | Neftenbach | Winterthur Mattenbach | Zell |
 | Seuzach-Thurtal | Oberwinterthur |  |
 
-# Bezirk Andelfingen[^24]
+# Bezirk Andelfingen[^25]
 
 | Andelfingen | Flaachtal<sup>[^13]</sup> | Stammheim |
 |---|---|---|
-| Dorf | Henggart | Weinland Mitte<sup>[^23]</sup> |
+| Dorf | Henggart | Weinland Mitte<sup>[^24]</sup> |
 | Feuerthalen | Laufen |  |
 
-# Bezirk Bülach[^24][^28]
+# Bezirk Bülach[^25][^29]
 
-| Breite<sup>[^23]</sup> | Kloten Wil-Hüntwangen-Wasterkingen |
-|---|---|
-| Bülach | Opfikon |
-| Eglisau | Rafz |
-| Embrach-Oberembrach- | Rorbas-Freienstein- |
-| Lufingen | Teufen |
-| Glattfelden | Wallisellen |
+| Breite<sup>[^24]</sup> | Kloten | Wil-Hüntwangen-Wasterkingen |
+|---|---|---|
+| Bülach | Opfikon |  |
+| Eglisau | Rafz |  |
+| Embrach-Oberembrach-Lufingen | Rorbas-Freienstein-Teufen |  |
+| Glattfelden | Wallisellen |  |
 
 # Bezirk Dielsdorf
 
-| Dielsdorf | Otelfingen-Boppelsen- | Stadlerberg<sup>[^33]</sup> |
+| Dielsdorf | Otelfingen-Boppelsen- | Stadlerberg<sup>[^34]</sup> |
 |---|---|---|
-| Furttal<sup>[^33]</sup> | Hüttikon | Steinmaur-Neerach |
+| Furttal<sup>[^34]</sup> | Hüttikon | Steinmaur-Neerach |
 | Niederhasli-Niederglatt | Regensberg | Wehntal<sup>[^13]</sup> |
 | Oberglatt | Rümlang | Weiach |
 
-# Bezirk Dietikon[^22]
+# Bezirk Dietikon[^23]
 
 | Birmensdorf-Aesch | Schlieren | Urdorf |
 |---|---|---|
@@ -2532,23 +2534,24 @@ Iglesia Evangélica Hispana del Cantón de Zúrich
 [^15]: LS 181.13.
 [^16]: Eingefügt durch B vom 12. Juli 2022 (OS 78, 57; ABl 2022-07-15). In Kraft seit 1. März 2023.
 [^17]: Aufgehoben durch B vom 12. Juli 2022 (OS 78, 57; ABl 2022-07-15). In Kraft seit 1. März 2023.
-[^18]: SR 210.
-[^19]: LS 175.2.
-[^20]: Vom Regierungsrat genehmigt am 25. November 2009.
-[^21]: Inkrafttreten: 1. Januar 2010.
-[^22]: Fassung gemäss B vom 16. Januar 2018 (OS 73, 447; ABl 2018-01-26). In Kraft seit 1. Januar 2019.
-[^23]: Fassung gemäss B vom 29. Juni 2021 (OS 76, 464; ABl 2021-07-02). In Kraft seit 1. Januar 2022.
-[^24]: Fassung gemäss B vom 26. März 2019 (OS 74, 482; ABl 2019-03-29). In Kraft seit 1. Januar 2020.
-[^25]: Fassung gemäss B vom 13. Juni 2017 (OS 72, 576; ABl 2017-06-16). In Kraft seit 1. Januar 2018.
-[^26]: Fassung gemäss B vom 28. September 2021 (OS 76, 546; ABl 2021-11-19). In Kraft seit 1. Januar 2022.
-[^27]: Fassung gemäss B vom 27. September 2022 (OS 77, 555; ABl 2022-09-30). In Kraft seit 1. Januar 2023.
-[^28]: Fassung gemäss B vom 27. Juni 2023 (OS 78, 417; ABl 2023-06-30). In Kraft seit 1. Januar 2024.
-[^29]: Eingefügt durch B vom 27. Juni 2023 (OS 78, 417; ABl 2023-06-30). In Kraft seit 1. Januar 2024.
-[^30]: Fassung gemäss B vom 13. Juni 2017 (OS 72, 576; ABl 2017-06-16). In Kraft seit 1. Juli 2018.
-[^31]: Fassung gemäss B vom 29. März 2022 (OS 77, 261; ABl 2022-04-01). In Kraft seit 1. Juli 2022.
-[^32]: Fassung gemäss B vom 8. Mai 2018 (OS 73, 327; ABl 2018-05-18). In Kraft seit 1. Januar 2019.
-[^33]: Fassung gemäss B vom 28. November 2017 (OS 73, 168; ABl 2017-12-01). In Kraft seit 1. Juli 2018.
-[^34]: Fassung gemäss B vom 5. Januar 2010 (OS 65, 516). In Kraft seit 1. September 2010.
-[^35]: Fassung gemäss B vom 26. November 2013 (OS 69, 598; ABl 2013-11-29). In Kraft seit 1. Januar 2015.
-[^36]: Fassung gemäss B vom 25. März 2014 (OS 69, 600; ABl 2014-03-28). In Kraft seit 1. Januar 2015.
-[^37]: Fassung gemäss B vom 24. November 2015 (OS 71, 107; ABl 2015-11-27). In Kraft seit 1. April 2016.
+[^18]: Eingefügt durch B vom 25. März 2025 (OS 81, 128; ABl 2025-03-28). In Kraft seit 1. Juni 2026.
+[^19]: SR 210.
+[^20]: LS 175.2.
+[^21]: Vom Regierungsrat genehmigt am 25. November 2009.
+[^22]: Inkrafttreten: 1. Januar 2010.
+[^23]: Fassung gemäss B vom 16. Januar 2018 (OS 73, 447; ABl 2018-01-26). In Kraft seit 1. Januar 2019.
+[^24]: Fassung gemäss B vom 29. Juni 2021 (OS 76, 464; ABl 2021-07-02). In Kraft seit 1. Januar 2022.
+[^25]: Fassung gemäss B vom 26. März 2019 (OS 74, 482; ABl 2019-03-29). In Kraft seit 1. Januar 2020.
+[^26]: Fassung gemäss B vom 13. Juni 2017 (OS 72, 576; ABl 2017-06-16). In Kraft seit 1. Januar 2018.
+[^27]: Fassung gemäss B vom 28. September 2021 (OS 76, 546; ABl 2021-11-19). In Kraft seit 1. Januar 2022.
+[^28]: Fassung gemäss B vom 27. September 2022 (OS 77, 555; ABl 2022-09-30). In Kraft seit 1. Januar 2023.
+[^29]: Fassung gemäss B vom 27. Juni 2023 (OS 78, 417; ABl 2023-06-30). In Kraft seit 1. Januar 2024.
+[^30]: Eingefügt durch B vom 27. Juni 2023 (OS 78, 417; ABl 2023-06-30). In Kraft seit 1. Januar 2024.
+[^31]: Fassung gemäss B vom 13. Juni 2017 (OS 72, 576; ABl 2017-06-16). In Kraft seit 1. Juli 2018.
+[^32]: Fassung gemäss B vom 29. März 2022 (OS 77, 261; ABl 2022-04-01). In Kraft seit 1. Juli 2022.
+[^33]: Fassung gemäss B vom 8. Mai 2018 (OS 73, 327; ABl 2018-05-18). In Kraft seit 1. Januar 2019.
+[^34]: Fassung gemäss B vom 28. November 2017 (OS 73, 168; ABl 2017-12-01). In Kraft seit 1. Juli 2018.
+[^35]: Fassung gemäss B vom 5. Januar 2010 (OS 65, 516). In Kraft seit 1. September 2010.
+[^36]: Fassung gemäss B vom 26. November 2013 (OS 69, 598; ABl 2013-11-29). In Kraft seit 1. Januar 2015.
+[^37]: Fassung gemäss B vom 25. März 2014 (OS 69, 600; ABl 2014-03-28). In Kraft seit 1. Januar 2015.
+[^38]: Fassung gemäss B vom 24. November 2015 (OS 71, 107; ABl 2015-11-27). In Kraft seit 1. April 2016.
