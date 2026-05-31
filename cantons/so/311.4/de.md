@@ -3,8 +3,8 @@ jurisdiction: "SO"
 number: "311.4"
 title: "Verordnung über die kantonalen Ordnungsbussen und den Vollzug der Ordnungsbussengesetzgebung durch die Transportpolizei"
 lang: "de"
-version: "2021-08-20"
-source: "https://bgs.so.ch/api/de/texts_of_law/311.4/versions/5105/show_as_json"
+version: "2026-06-01"
+source: "https://bgs.so.ch/api/de/texts_of_law/311.4/versions/5646/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/16495"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung über die kantonalen Ordnungsbussen und den Vollzug der Ordnungsbusse
 
 (KOV)
 
-Vom 07.11.2016 (Stand 20.08.2021)
+Vom 07.11.2016 (Stand 01.06.2026)
 
 Der Regierungsrat des Kantons Solothurn
 
@@ -53,7 +53,7 @@ beschliesst:
 
 <sup>1</sup> Verletzung der generellen Leinenpflicht (§ 15 Gesetz über das Halten von Hunden vom 7. November 2006[^7] i. V. m. § 4 Abs. 1 Verordnung über das Halten von Hunden vom 6. März 2007[^8])\*
 
-- a) im Wald in den Monaten Mai und Juni
+- a)\* im Wald vom 1. April bis 31. Juli
 - b) in den entsprechend bezeichneten öffentlichen Räumen
 
 ###### § 7\* Missachtung des Feuerverbots
@@ -78,6 +78,7 @@ GS 2016, 33
 | 01.06.2021 | 20.08.2021 | § 5 Abs. 1 | geändert | GS 2021, 19 |
 | 01.06.2021 | 20.08.2021 | § 6 Abs. 1 | geändert | GS 2021, 19 |
 | 01.06.2021 | 20.08.2021 | § 7 | eingefügt | GS 2021, 19 |
+| 03.03.2026 | 01.06.2026 | § 6 Abs. 1, a) | geändert | GS 2026, 6 |
 
 # \* Änderungstabelle - Nach Artikel
 
@@ -86,6 +87,7 @@ GS 2016, 33
 | Erlass | 07.11.2016 | 01.01.2017 | Erstfassung | GS 2016, 33 |
 | § 5 Abs. 1 | 01.06.2021 | 20.08.2021 | geändert | GS 2021, 19 |
 | § 6 Abs. 1 | 01.06.2021 | 20.08.2021 | geändert | GS 2021, 19 |
+| § 6 Abs. 1, a) | 03.03.2026 | 01.06.2026 | geändert | GS 2026, 6 |
 | § 7 | 01.06.2021 | 20.08.2021 | eingefügt | GS 2021, 19 |
 
 [^1]: BGS 125.12.
