@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/812"
 title: "Verordnung vom 22. November 2017 über die Ausbildungsgutschrift für Milizkader der Armee (VAK)"
 short: "VAK"
 lang: "de"
-version: "2022-11-10"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/812/20221110/de/xml/fedlex-data-admin-ch-eli-cc-2017-812-20221110-de-xml-3.xml"
+version: "2026-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/812/20260601/de/xml/fedlex-data-admin-ch-eli-cc-2017-812-20260601-de-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>über die Ausbildungsgutschrift für Milizkader der Armee
 
 (VAK)
 
-vom 22. November 2017 (Stand am 10. November 2022)
+vom 22. November 2017 (Stand am 1. Juni 2026)
 
 Der Schweizerische Bundesrat,
 
@@ -104,7 +104,7 @@ Das Kommando Ausbildung entscheidet über Gesuche um Bezug von Ausbildungsgutsch
 
 <sup>1</sup>
 
-Ein Gesuch kann beim Kommando Ausbildung eingereicht werden:
+Ein Gesuch kann beim Kommando Ausbildung in Papierform oder elektronisch eingereicht werden:[^5]
 
 - a. spätestens zwölf Monate, nachdem die oder der Angehörige der Armee eine zivile Aus- oder Weiterbildung gemäss Artikel 4 ganz oder teilweise besucht hat; und
 - b. nachdem die Rechnung nachweislich bezahlt ist.
@@ -113,15 +113,17 @@ Ein Gesuch kann beim Kommando Ausbildung eingereicht werden:
 
 Folgende Unterlagen sind einzureichen:
 
-- a.[^5]
+- a.[^6]
   der Aus- oder Weiterbildungsnachweis einschliesslich:
   - 1. einer genauen Umschreibung des Inhalts der absolvierten Aus- oder Weiterbildung,
   - 2. der Angabe der Dauer der absolvierten Aus- oder Weiterbildung,
   - 3. einer unterschriftlichen Bestätigung einer Vertreterin oder eines Vertreters der Ausbildungsinstitution, dass die betroffene Person die entsprechende Aus- oder Weiterbildung absolviert hat;
 - b. die Rechnung und der dazugehörige Zahlungsbeleg;
-- c. das vollständig ausgefüllte und unterschriebene Antragsformular.
+- c.[^7] das vollständig ausgefüllte Antragsformular; dieses muss die Unterschrift der gesuchstellenden Person beziehungsweise ihre qualifizierte elektronische Signatur gemäss Bundesgesetz vom 18. März 2016[^8] über die elektronische Signatur enthalten.
 
-<sup>3</sup> Gesuche, die innert der Frist gemäss Absatz 1 Buchstabe a nicht ausreichend belegt werden, können abgelehnt werden.[^6]
+<sup>2bis</sup> Die elektronische Signatur ist nicht erforderlich, wenn die Identifizierung der gesuchstellenden Person und die Integrität der Übermittlung in anderer geeigneter Weise sichergestellt sind.[^9]
+
+<sup>3</sup> Gesuche, die innert der Frist gemäss Absatz 1 Buchstabe a nicht ausreichend belegt werden, können abgelehnt werden.[^10]
 
 ###### Art. 7 Auszahlung
 
@@ -137,7 +139,7 @@ Folgende Unterlagen sind einzureichen:
 
 Ein Anspruch auf Gewährung von Ausbildungsgutschriften besteht für militärische Weiterausbildungen, die frühestens per 1. Juli 2017 begonnen wurden und die am 31. Dezember 2017 noch nicht abgeschlossen waren.
 
-###### Art. 8a[^7] Übergangsbestimmung zur Änderung vom 22. April 2020
+###### Art. 8a[^11] Übergangsbestimmung zur Änderung vom 22. April 2020
 
 Ein Anspruch auf Gewährung von Ausbildungsgutschriften besteht für militärische Weiterausbildungen zum Unteroffizier, die frühestens per 1. Januar 2020 begonnen wurden oder zu diesem Zeitpunkt noch nicht abgeschlossen waren.
 
@@ -149,6 +151,10 @@ Diese Verordnung tritt am 1. Januar 2018 in Kraft.
 [^2]: Fassung gemäss Ziff. I der V vom 22. April 2020, in Kraft seit 1. Juni 2020 (AS 2020 1549).
 [^3]: Fassung gemäss Ziff. I der V vom 22. April 2020, in Kraft seit 1. Juni 2020 (AS 2020 1549).
 [^4]: Fassung gemäss Ziff. I der V vom 22. April 2020, in Kraft seit 1. Juni 2020 (AS 2020 1549).
-[^5]: Fassung gemäss Ziff. I der V vom 22. April 2020, in Kraft seit 1. Juni 2020 (AS 2020 1549).
-[^6]: Die Berichtigung vom 10. Nov. 2022 betrifft nur den italienischen Text (AS 2022 664).
-[^7]: Eingefügt durch Ziff. I der V vom 22. April 2020, in Kraft seit 1. Juni 2020 (AS 2020 1549).
+[^5]: Fassung gemäss Anhang Ziff. 3 der V vom 1. April 2026, in Kraft seit 1. Juni 2026 (AS 2026 174).
+[^6]: Fassung gemäss Ziff. I der V vom 22. April 2020, in Kraft seit 1. Juni 2020 (AS 2020 1549).
+[^7]: Fassung gemäss Anhang Ziff. 3 der V vom 1. April 2026, in Kraft seit 1. Juni 2026 (AS 2026 174).
+[^8]: SR 943.03
+[^9]: Eingefügt durch Anhang Ziff. 3 der V vom 1. April 2026, in Kraft seit 1. Juni 2026 (AS 2026 174).
+[^10]: Die Berichtigung vom 10. Nov. 2022 betrifft nur den italienischen Text (AS 2022 664).
+[^11]: Eingefügt durch Ziff. I der V vom 22. April 2020, in Kraft seit 1. Juni 2020 (AS 2020 1549).
