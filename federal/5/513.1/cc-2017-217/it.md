@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/217"
 title: "Ordinanza dell'Assemblea federale del 18 marzo 2016 sull'organizzazione dell'esercito (Organizzazione dell'esercito, OEs)"
 short: "OEs"
 lang: "it"
-version: "2023-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/217/20230101/it/xml/fedlex-data-admin-ch-eli-cc-2017-217-20230101-it-xml-3.xml"
+version: "2026-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/217/20260601/it/xml/fedlex-data-admin-ch-eli-cc-2017-217-20260601-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza dell’Assemblea federale <br>sull’organizzazione dell’esercito
 
 (Organizzazione dell’esercito, OEs)
 
-del 18 marzo 2016 (Stato 1° gennaio 2023)
+del 18 marzo 2016 (Stato 1° giugno 2026)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -26,7 +26,7 @@ decreta:
 
 ###### Art. 1 Effettivo regolamentare dell’esercito
 
-<sup>1</sup> L’esercito dispone di un effettivo regolamentare di 100 000 persone soggette all’obbligo di prestare servizio militare e di un effettivo reale di al massimo 140 000 persone soggette all’obbligo di prestare servizio militare.
+<sup>1</sup> L’esercito dispone di un effettivo regolamentare di almeno 100 000 persone soggette all’obbligo di prestare servizio militare e di un effettivo reale in grado di garantire in ogni momento l’effettivo regolamentare.[^3]
 
 <sup>2</sup>
 
@@ -46,14 +46,14 @@ L’esercito si articola in:
 - b.
   Comando Operazioni, comprendente:
   - 1. il Servizio informazioni militare,
-  - 2.[^3] le Forze terrestri, comprendenti le tre brigate meccanizzate,
-  - 3.[^4] le quattro divisioni territoriali,
+  - 2.[^4] le Forze terrestri, comprendenti le tre brigate meccanizzate,
+  - 3.[^5] le quattro divisioni territoriali,
   - 4. il comando polizia militare,
-  - 5.[^5] le Forze aeree, comprendenti la brigata d’aviazione e la brigata DTA,
+  - 5.[^6] le Forze aeree, comprendenti la brigata d’aviazione e la brigata DTA,
   - 6. il Centro di competenza SWISSINT,
-  - 7.[^6] il comando forze speciali;
-- c.[^7] Base logistica dell’esercito, comprendente la brigata logistica e la Sanità militare;
-- c<sup>bis</sup>.[^8] Comando Ciber, comprendente la brigata di aiuto alla condotta;
+  - 7.[^7] il comando forze speciali;
+- c.[^8] Base logistica dell’esercito, comprendente la brigata logistica e la Sanità militare;
+- c<sup>bis</sup>.[^9] Comando Ciber, comprendente la brigata di aiuto alla condotta;
 - d.
   Comando Istruzione, comprendente:
   - 1. l’Istruzione superiore dei quadri,
@@ -90,26 +90,27 @@ Dopo l’entrata in vigore della presente ordinanza il Consiglio federale introd
 - b. i cambiamenti di incorporazione e le nuove incorporazioni che il passaggio rende necessari;
 - c. l’articolazione dell’esercito.
 
-###### Art. 6a[^9] Disposizione transitoria della modifica del 18 marzo 2022
+###### Art. 6a[^10] Disposizione transitoria della modifica del 18 marzo 2022
 
 Il Consiglio federale istituisce il Comando Ciber entro due anni dall’entrata in vigore della modifica del 18 marzo 2022.
 
 ###### Art. 7 Abrogazione di un altro atto normativo
 
-L’organizzazione dell’esercito del 4 ottobre 2002[^10] è abrogata.
+L’organizzazione dell’esercito del 4 ottobre 2002[^11] è abrogata.
 
 ###### Art. 8 Entrata in vigore
 
-La presente ordinanza entra in vigore simultaneamente alla modifica del 18 marzo 2016[^11] della legge militare del 3 febbraio 1995.
+La presente ordinanza entra in vigore simultaneamente alla modifica del 18 marzo 2016[^12] della legge militare del 3 febbraio 1995.
 
 [^1]: RS 510.10
 [^2]: FF 2014 5939
-[^3]: Nuovo testo giusta il n. I dell’O dell’AF del 18 mar. 2022, in vigore dal 1° gen. 2023 (RU 2022 718).
-[^4]: Nuovo testo giusta il n. I dell’O dell’AF del 18 mar. 2022, in vigore dal 1° gen. 2023 (RU 2022 718).
-[^5]: Nuovo testo giusta il n. I dell’O dell’AF del 18 mar. 2022, in vigore dal 1° gen. 2023 (RU 2022 718).
-[^6]: Introdotto dal n. I dell’O dell’AF del 18 mar. 2022, in vigore dal 1° gen. 2023 (RU 2022 718).
-[^7]: Nuovo testo giusta il n. I dell’O dell’AF del 18 mar. 2022, in vigore dal 1° gen. 2023 (RU 2022 718).
-[^8]: Introdotta dal n. I dell’O dell’AF del 18 mar. 2022, in vigore dal 1° gen. 2023 (RU 2022 718).
-[^9]: Introdotto dal n. I dell’O dell’AF del 18 mar. 2022, in vigore dal 1° gen. 2023 (RU 2022 718).
-[^10]: [RU 2003 4027; 2004 5047 n. III; 2007 2971; 2009 3131 n. III, 6921 n. I 6]
-[^11]: RU 2017 2297. In vigore dal 1° gen. 2018.
+[^3]: Nuovo testo giusta la cifra I dell’O dell’AF del 19 dic. 2025, in vigore dal 1° giu. 2026 (RU 2026 166; FF 2025 960).
+[^4]: Nuovo testo giusta la cifra I dell’O dell’AF del 18 mar. 2022, in vigore dal 1° gen. 2023 (RU 2022 718; FF 2021 2198).
+[^5]: Nuovo testo giusta la cifra I dell’O dell’AF del 18 mar. 2022, in vigore dal 1° gen. 2023 (RU 2022 718; FF 2021 2198).
+[^6]: Nuovo testo giusta la cifra I dell’O dell’AF del 18 mar. 2022, in vigore dal 1° gen. 2023 (RU 2022 718; FF 2021 2198).
+[^7]: Introdotto dalla cifra I dell’O dell’AF del 18 mar. 2022, in vigore dal 1° gen. 2023 (RU 2022 718; FF 2021 2198).
+[^8]: Nuovo testo giusta la cifra I dell’O dell’AF del 18 mar. 2022, in vigore dal 1° gen. 2023 (RU 2022 718; FF 2021 2198).
+[^9]: Introdotta dalla cifra I dell’O dell’AF del 18 mar. 2022, in vigore dal 1° gen. 2023 (RU 2022 718; FF 2021 2198).
+[^10]: Introdotto dalla cifra I dell’O dell’AF del 18 mar. 2022, in vigore dal 1° gen. 2023 (RU 2022 718; FF 2021 2198).
+[^11]: [RU 2003 4027; 2004 5047 cifra III; 2007 2971; 2009 3131 cifra III, 6921 cifra I n. 6]
+[^12]: RU 2017 2297. In vigore dal 1° gen. 2018.
