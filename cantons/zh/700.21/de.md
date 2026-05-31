@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "700.21"
 title: "Besondere Bauverordnung I"
 lang: "de"
-version: "2026-04-01"
-source: "https://zh.odat.ch/cc/700.21-132.html"
+version: "2026-06-01"
+source: "https://zh.odat.ch/cc/700.21-133.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22549"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -769,7 +769,7 @@ Solange gemäss den Übergangsbestimmungen zur Änderung vom 23. Oktober 2023 de
 | 2.7<sup>[^65]</sup> | Abwasserentsorgung |
 | 2.71<sup>[^65]</sup> | Empfehlung SIA 431, Ausgabe 1997, Entwässerung von Baustellen (Norm SN 509 431) |
 | 2.72<sup>[^66]</sup> | Norm VSA/suissetec, Anlagen für die Liegenschaftsentwässerung – Planung und Ausführung, Ausgabe 2012 (Norm SN 592 000) |
-| 2.73<sup>[^67]</sup> | Richtlinie VSA, Regenwasserentsorgung, Ausgabe 2002, mit Update 2008 |
+| 2.73<sup>[^67]</sup> | Regenwasserbewirtschaftung, Richtlinie und Praxishilfe der Baudirektion, Ausgabe 2025 |
 | 2.8<sup>[^68]</sup> | Luftreinhaltung |
 | 2.81<sup>[^27]</sup> | Richtlinie des Bundesamtes für Umwelt, Luftreinhaltung auf Baustellen (Baurichtlinie Luft), Ausgabe 2016 |
 | 2.9<sup>[^69]</sup> | Erdbebenvorsorge |
@@ -883,7 +883,7 @@ Der privaten Kontrolle werden hinsichtlich Projekt und Ausführung unterstellt:
 [^64]: Fassung gemäss RRB vom 4. April 2018 (OS 73, 185; ABl 2018-04-20). In Kraft seit 1. Juni 2018.
 [^65]: Eingefügt durch RRB vom 2. Juli 1997 (OS 54, 132). In Kraft seit 1. August 1997.
 [^66]: Fassung gemäss RRB vom 29. Mai 2013 (OS 68, 236; ABl 2013-06-07). In Kraft seit 1. August 2013.
-[^67]: Fassung gemäss RRB vom 6. September 2011 (OS 66, 806; ABl 2011, 2495). In Kraft seit 1. Dezember 2011.
+[^67]: Fassung gemäss RRB vom 2. Juli 2025 (OS 81, 243; ABl 2025-08-22). In Kraft seit 1. Juni 2026.
 [^68]: Eingefügt durch RRB vom 30. Juni 2004 (OS 59, 177). In Kraft seit 1. Juli 2004.
 [^69]: Eingefügt durch RRB vom 6. September 2011 (OS 66, 806; ABl 2011, 2495). In Kraft seit 1. Dezember 2011.
 [^70]: Fassung gemäss RRB vom 28. Mai 1997 (OS 54, 120). In Kraft seit 1. Oktober 1997.
@@ -903,5 +903,6 @@ Der privaten Kontrolle werden hinsichtlich Projekt und Ausführung unterstellt:
 [^84]: Aufgehoben durch RRB vom 27. März 2002 (OS 57, 159). In Kraft seit 1. Mai 2002.
 [^85]: Eingefügt durch RRB vom 30. März 2005 (OS 60, 132). In Kraft seit 1. Juli 2005.
 [^86]: Fassung gemäss RRB vom 24. Oktober 2007 (OS 62, 450; ABl 2007, 1999). In Kraft seit 1. Januar 2008.
-[^87]: Eingefügt durch RRB vom 27. Februar 2013 (OS 68, 192; ABl 2013-03-08). In Kraft seit 1. Juni 2013.
-[^88]: Fassung gemäss RRB vom 2. September 2020 (OS 75, 463; ABl 2020-09-11). In Kraft seit 1. November 2020.
+[^87]: Fassung gemäss RRB vom 6. September 2011 (OS 66, 806; ABl 2011, 2495). In Kraft seit 1. Dezember 2011.
+[^88]: Eingefügt durch RRB vom 27. Februar 2013 (OS 68, 192; ABl 2013-03-08). In Kraft seit 1. Juni 2013.
+[^89]: Fassung gemäss RRB vom 2. September 2020 (OS 75, 463; ABl 2020-09-11). In Kraft seit 1. November 2020.
