@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/4324_4324_4324"
 title: "Ordinanza del 30 agosto 1995 sulla tassa d'esenzione dall'obbligo militare (OTEO)"
 short: "OTEO"
 lang: "it"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4324_4324_4324/20210101/it/xml/fedlex-data-admin-ch-eli-cc-1995-4324_4324_4324-20210101-it-xml-5.xml"
+version: "2026-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4324_4324_4324/20260601/it/xml/fedlex-data-admin-ch-eli-cc-1995-4324_4324_4324-20260601-it-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza <br>sulla tassa d’esenzione dall’obbligo militare
 
 (OTEO)[^1]
 
-del 30 agosto 1995 (Stato 1° gennaio 2021)
+del 30 agosto 1995 (Stato 1° giugno 2026)
 
 Il Consiglio federale svizzero,
 
@@ -408,7 +408,7 @@ Il rilascio del congedo per l’estero è, di regola, differito se l’assoggett
 
 <sup>1</sup> I sottoufficiali superiori e gli ufficiali del servizio di protezione civile ricevono il rimborso di una parte o della totalità della tassa d’esenzione per i giorni di servizio di protezione civile prestati dopo il termine dell’obbligo di assoggettamento.
 
-<sup>2</sup> Il libretto di servizio o i conteggi dell’indennità di perdita di guadagno sono considerati come attestato dei giorni di servizio prestati.
+<sup>2</sup> I dati contenuti nel PISA o i conteggi dell’indennità di perdita di guadagno sono considerati come attestato dei giorni di servizio prestati.[^68]
 
 <sup>3</sup> L’importo del rimborso dipende dal numero di giorni di servizio di protezione civile effettivamente prestati e computabili a partire dall’anno successivo alla fine dell’assoggettamento alla tassa fino al termine dell’obbligo di prestare servizio di protezione civile. Nel calcolo del rimborso si tiene conto dei giorni di servizio di protezione civile prestati in eccesso durante gli 11 anni di assoggettamento alla tassa.
 
@@ -426,15 +426,15 @@ Il rilascio del congedo per l’estero è, di regola, differito se l’assoggett
 
 <sup>2</sup> La decisione penale amministrativa e il rinvio all’autorità incaricata del perseguimento penale sono differite sino a quando non vi sia una decisione passata in giudicato che statuisca sull’obbligo di assoggettamento e sulle basi di calcolo della tassa.
 
-<sup>3</sup> I Cantoni provvedono affinché vengano perseguite e giudicate anche le infrazioni commesse dagli assoggettati assenti dalla Svizzera ai quali non può essere intimata una citazione o non vi ottemperano. Se mancano prescrizioni in materia, si applicano per analogia gli articoli 32 e 148 della legge federale del 15 giugno 1934[^68] sulla procedura penale.
+<sup>3</sup> I Cantoni provvedono affinché vengano perseguite e giudicate anche le infrazioni commesse dagli assoggettati assenti dalla Svizzera ai quali non può essere intimata una citazione o non vi ottemperano. Se mancano prescrizioni in materia, si applicano per analogia gli articoli 32 e 148 della legge federale del 15 giugno 1934[^69] sulla procedura penale.
 
-###### Art. 56[^69] Esazione delle multe
+###### Art. 56[^70] Esazione delle multe
 
 Gli articoli 32*b*, 34, 37 e 38 LTEO e gli articoli 44, 46, 48, 52 e 53 della presente ordinanza si applicano per analogia all’esazione delle multe irrogate dalle autorità amministrative.
 
 # Sezione 9: Regolamento dei conti con la Confederazione
 
-###### Art. 57[^70]
+###### Art. 57[^71]
 
 <sup>1</sup> Entro il 10 gennaio, ogni Cantone invia all’Amministrazione federale delle contribuzioni, servendosi del modulo «Distinta generale», un rendiconto per l’anno civile trascorso. Il Cantone allega alla distinta generale il rapporto annuale e i giustificativi relativi alle tasse che ha rimborsato; dai giustificativi devono risultare le generalità e l’indirizzo dei destinatari, il motivo e l’ammontare del rimborso.
 
@@ -442,7 +442,7 @@ Gli articoli 32*b*, 34, 37 e 38 LTEO e gli articoli 44, 46, 48, 52 e 53 della pr
 
 # Sezione 10: Disposizioni finali
 
-###### Art. 57a[^71] Disposizioni transitorie della modifica del 12 agosto 2020
+###### Art. 57a[^72] Disposizioni transitorie della modifica del 12 agosto 2020
 
 <sup>1</sup> Le modifiche del 12 agosto 2020 della presente ordinanza si applicano per la prima volta all’anno di assoggettamento 2021.
 
@@ -452,11 +452,11 @@ Gli articoli 32*b*, 34, 37 e 38 LTEO e gli articoli 44, 46, 48, 52 e 53 della pr
 
 <sup>4</sup> Il rimborso proporzionale delle tasse d’esenzione secondo l’articolo 54*a* è concesso per la prima volta ai sottoufficiali superiori e agli ufficiali del servizio di protezione civile che nel 2021, nel corso del loro 41° anno d’età, sono prosciolti dall’obbligo di prestare servizio di protezione civile.
 
-<sup>5</sup> Il rimborso proporzionale è concesso a tutte le persone alle quali è stato prolungato il periodo di servizio secondo l’articolo 99 capoverso 3 LPPC[^72].
+<sup>5</sup> Il rimborso proporzionale è concesso a tutte le persone alle quali è stato prolungato il periodo di servizio secondo l’articolo 99 capoverso 3 LPPC[^73].
 
 ###### Art. 58 Diritto previgente: abrogazione
 
-L’ordinanza d’esecuzione della legge federale sulla tassa d’esenzione dal servizio militare, del 20 dicembre 1971[^73], è abrogata.
+L’ordinanza d’esecuzione della legge federale sulla tassa d’esenzione dal servizio militare, del 20 dicembre 1971[^74], è abrogata.
 
 ###### Art. 59 Entrata in vigore
 
@@ -464,74 +464,75 @@ La presente ordinanza entra in vigore il 1° gennaio 1966 ed è applicabile per 
 
 [^1]: Nuovo testo giusta l’appendice 3 n. 5 dell’O dell’11 set. 1996 sul servizio civile, in vigore dal 1° gen. 1997 (RU 1996 2685).
 [^2]: RS 661
-[^3]: Nuova espr. giusta il n. I dell’O del 12 ago. 2020, in vigore dal 1° gen. 2021 (RU 2020 3625). Di detta mod. é tenuto conto in tutto il presente testo.
-[^4]: Nuovo testo giusta il n. I dell’O del 3 set. 2003, in vigore dal 1° gen. 2004 (RU 2003 3715). Questa mod. s’applica per la prima volta all’anno d’assoggettamento 2004.
-[^5]: Abrogato dal n. I dell’O del 26 set. 2003, con effetto dal 1° gen. 2004 (RU 2003 3715).
+[^3]: Nuova espr. giusta la cifra I dell’O del 12 ago. 2020, in vigore dal 1° gen. 2021 (RU 2020 3625). Di detta mod. é tenuto conto in tutto il presente testo.
+[^4]: Nuovo testo giusta la cifra I dell’O del 3 set. 2003, in vigore dal 1° gen. 2004 (RU 2003 3715). Questa mod. s’applica per la prima volta all’anno d’assoggettamento 2004.
+[^5]: Abrogato dalla cifra I dell’O del 26 set. 2003, con effetto dal 1° gen. 2004 (RU 2003 3715).
 [^6]: Nuova denominazione giusta l’appendice 3 n. 5 dell’O dell’11 set. 1996 sul servizio civile, in vigore dal 1° gen. 1997 (RU 1996 2685). Di detta mod. è tenuto conto in tutto il presente testo.
-[^7]: Nuovo testo giusta il n. I dell’O del 3 set. 2003, in vigore dal 1° gen. 2004 (RU 2003 3715). Questa mod. s’applica per la prima volta all’anno d’assoggettamento 2004.
+[^7]: Nuovo testo giusta la cifra I dell’O del 3 set. 2003, in vigore dal 1° gen. 2004 (RU 2003 3715). Questa mod. s’applica per la prima volta all’anno d’assoggettamento 2004.
 [^8]: RS 510.10
-[^9]: Nuovo testo giusta il n. I dell’O del 3 set. 2003, in vigore dal 1° gen. 2004 (RU 2003 3715). Questa mod. s’applica per la prima volta all’anno d’assoggettamento 2004.
-[^10]: Nuovo testo giusta il n. I dell’O del 12 ago. 2020, in vigore dal 1° gen. 2021 (RU 2020 3625).
-[^11]: Nuovo testo giusta il n. I dell’O del 12 ago. 2020, in vigore dal 1° gen. 2021 (RU 2020 3625).
+[^9]: Nuovo testo giusta la cifra I dell’O del 3 set. 2003, in vigore dal 1° gen. 2004 (RU 2003 3715). Questa mod. s’applica per la prima volta all’anno d’assoggettamento 2004.
+[^10]: Nuovo testo giusta la cifra I dell’O del 12 ago. 2020, in vigore dal 1° gen. 2021 (RU 2020 3625).
+[^11]: Nuovo testo giusta la cifra I dell’O del 12 ago. 2020, in vigore dal 1° gen. 2021 (RU 2020 3625).
 [^12]: RS 510.10
 [^13]: RS 513.11
-[^14]: Introdotto dal n. I dell’O del 3 set. 2003, in vigore dal 1° gen. 2004 (RU 2003 3715). Nuovo testo giusta il n. I dell’O del 12 ago. 2020, in vigore dal 1° gen. 2021 (RU 2020 3625).
+[^14]: Introdotto dalla cifra I dell’O del 3 set. 2003, in vigore dal 1° gen. 2004 (RU 2003 3715). Nuovo testo giusta la cifra I dell’O del 12 ago. 2020, in vigore dal 1° gen. 2021 (RU 2020 3625).
 [^15]: FF 2019 7237
-[^16]: Abrogato dal n. I dell’O del 26 set. 2003, con effetto dal 1° gen. 2004 (RU 2003 3715).
-[^17]: Abrogato dal n. I dell’O del 14 ott. 2009, con effetto dal 1° gen. 2010 (RU 2009 5259).
+[^16]: Abrogato dalla cifra I dell’O del 26 set. 2003, con effetto dal 1° gen. 2004 (RU 2003 3715).
+[^17]: Abrogato dalla cifra I dell’O del 14 ott. 2009, con effetto dal 1° gen. 2010 (RU 2009 5259).
 [^18]: Nuova denominazione giusta l’appendice 3 n. 5 dell’O dell’11 set. 1996 sul servizio civile, in vigore dal 1° gen. 1997 (RU 1996 2685). Di detta mod. è tenuto conto in tutto il presente testo.
-[^19]: Nuovo testo giusta il n. I dell’O del 12 ago. 2020, in vigore dal 1° gen. 2021 (RU 2020 3625).
-[^20]: Abrogato dal n. I dell’O del 12 ago. 2020, con effetto dal 1° gen. 2021 (RU 2020 3625).
-[^21]: Abrogato dal n. I dell’O del 26 set. 2003, con effetto dal 1° gen. 2004 (RU 2003 3715).
-[^22]: Abrogato dal n. I dell’O del 12 ago. 2020, con effetto dal 1° gen. 2021 (RU 2020 3625).
-[^23]: Nuovo testo giusta il n. II 48 dell’O dell’8 nov. 2006 concernente l’adeguamento di ordinanze del Consiglio federale alla revisione totale dell’organizzazione giudiziaria federale, in vigore dal 1° gen. 2007 (RU 2006 4705).
-[^24]: Nuovo testo giusta il n. I dell’O del 14 ott. 2009, in vigore dal 1° gen. 2010 (RU 2009 5259).
-[^25]: Abrogato dal n. I dell’O del 14 ott. 2009, con effetto dal 1° gen. 2010 (RU 2009 5259).
-[^26]: Abrogato dal n. I dell’O del 12 ago. 2020, con effetto dal 1° gen. 2021 (RU 2020 3625).
-[^27]: Nuovo testo giusta il n. I dell’O del 14 ott. 2009, in vigore dal 1° gen. 2010 (RU 2009 5259).
-[^28]: Nuovo testo giusta il n. I dell’O del 3 set. 2003, in vigore dal 1° gen. 2004 (RU 2003 3715). Questa mod. s’applica per la prima volta all’anno d’assoggettamento 2004.
-[^29]: Nuovo testo giusta il n. I dell’O del 14 ott. 2009, in vigore dal 1° gen. 2010 (RU 2009 5259).
-[^30]: Nuovo testo giusta il n. I dell’O del 12 ago. 2020, in vigore dal 1° gen. 2021 (RU 2020 3625).
-[^31]: Nuovo testo giusta il n. I dell’O del 14 ott. 2009, in vigore dal 1° gen. 2010 (RU 2009 5259).
-[^32]: Nuovo testo giusta il n. I dell’O del 3 set. 2003, in vigore dal 1° gen. 2004 (RU 2003 3715). Questa mod. s’applica per la prima volta all’anno d’assoggettamento 2004.
-[^33]: Nuova espr. giusta il n. I dell’O del 3 set. 2003, in vigore dal 1° gen. 2004 (RU 2003 3715). Questa mod. s’applica per la prima volta all’anno d’assoggettamento 2004.
-[^34]: Nuovo testo giusta il n. I dell’O del 14 ott. 2009, in vigore dal 1° gen. 2010 (RU 2009 5259).
-[^35]: Nuovo testo giusta il n. I dell’O del 3 set. 2003, in vigore dal 1° gen. 2004 (RU 2003 3715). Questa mod. s’applica per la prima volta all’anno d’assoggettamento 2004.
-[^36]: Nuovo testo giusta il n. I dell’O del 12 ago. 2020, in vigore dal 1° gen. 2021 (RU 2020 3625).
+[^19]: Nuovo testo giusta la cifra I dell’O del 12 ago. 2020, in vigore dal 1° gen. 2021 (RU 2020 3625).
+[^20]: Abrogato dalla cifra I dell’O del 12 ago. 2020, con effetto dal 1° gen. 2021 (RU 2020 3625).
+[^21]: Abrogato dalla cifra I dell’O del 26 set. 2003, con effetto dal 1° gen. 2004 (RU 2003 3715).
+[^22]: Abrogato dalla cifra I dell’O del 12 ago. 2020, con effetto dal 1° gen. 2021 (RU 2020 3625).
+[^23]: Nuovo testo giusta la cifra II n. 48 dell’O dell’8 nov. 2006 concernente l’adeguamento di ordinanze del Consiglio federale alla revisione totale dell’organizzazione giudiziaria federale, in vigore dal 1° gen. 2007 (RU 2006 4705).
+[^24]: Nuovo testo giusta la cifra I dell’O del 14 ott. 2009, in vigore dal 1° gen. 2010 (RU 2009 5259).
+[^25]: Abrogato dalla cifra I dell’O del 14 ott. 2009, con effetto dal 1° gen. 2010 (RU 2009 5259).
+[^26]: Abrogato dalla cifra I dell’O del 12 ago. 2020, con effetto dal 1° gen. 2021 (RU 2020 3625).
+[^27]: Nuovo testo giusta la cifra I dell’O del 14 ott. 2009, in vigore dal 1° gen. 2010 (RU 2009 5259).
+[^28]: Nuovo testo giusta la cifra I dell’O del 3 set. 2003, in vigore dal 1° gen. 2004 (RU 2003 3715). Questa mod. s’applica per la prima volta all’anno d’assoggettamento 2004.
+[^29]: Nuovo testo giusta la cifra I dell’O del 14 ott. 2009, in vigore dal 1° gen. 2010 (RU 2009 5259).
+[^30]: Nuovo testo giusta la cifra I dell’O del 12 ago. 2020, in vigore dal 1° gen. 2021 (RU 2020 3625).
+[^31]: Nuovo testo giusta la cifra I dell’O del 14 ott. 2009, in vigore dal 1° gen. 2010 (RU 2009 5259).
+[^32]: Nuovo testo giusta la cifra I dell’O del 3 set. 2003, in vigore dal 1° gen. 2004 (RU 2003 3715). Questa mod. s’applica per la prima volta all’anno d’assoggettamento 2004.
+[^33]: Nuova espr. giusta la cifra I dell’O del 3 set. 2003, in vigore dal 1° gen. 2004 (RU 2003 3715). Questa mod. s’applica per la prima volta all’anno d’assoggettamento 2004.
+[^34]: Nuovo testo giusta la cifra I dell’O del 14 ott. 2009, in vigore dal 1° gen. 2010 (RU 2009 5259).
+[^35]: Nuovo testo giusta la cifra I dell’O del 3 set. 2003, in vigore dal 1° gen. 2004 (RU 2003 3715). Questa mod. s’applica per la prima volta all’anno d’assoggettamento 2004.
+[^36]: Nuovo testo giusta la cifra I dell’O del 12 ago. 2020, in vigore dal 1° gen. 2021 (RU 2020 3625).
 [^37]: RS 172.021
-[^38]: Nuovo testo giusta il n. I dell’O del 12 ago. 2020, in vigore dal 1° gen. 2021 (RU 2020 3625).
-[^39]: Nuovo testo giusta il n. I dell’O del 12 ago. 2020, in vigore dal 1° gen. 2021 (RU 2020 3625).
-[^40]: Nuovo testo giusta il n. I dell’O del 14 ott. 2009, in vigore dal 1° gen. 2010 (RU 2009 5259).
-[^41]: Nuovo testo giusta il n. I dell’O del 14 ott. 2009, in vigore dal 1° gen. 2010 (RU 2009 5259).
-[^42]: Introdotto dal n. I dell’O del 14 ott. 2009, in vigore dal 1° gen. 2010 (RU 2009 5259).
-[^43]: Nuova espr. giusta il n. I dell’O del 12 ago. 2020, in vigore dal 1° gen. 2021 (RU 2020 3625).
-[^44]: Nuova espr. giusta il n. I dell’O del 12 ago. 2020, in vigore dal 1° gen. 2021 (RU 2020 3625). Di detta mod. é tenuto conto in tutto il presente testo.
-[^45]: Nuovo testo giusta il n. I dell’O del 14 ott. 2009, in vigore dal 1° gen. 2010 (RU 2009 5259).
-[^46]: Abrogato dal n. II 48 dell’O dell’8 nov. 2006 concernente l’adeguamento di ordinanze del Consiglio federale alla revisione totale dell’organizzazione giudiziaria federale, con effetto dal 1° gen. 2007 (RU 2006 4705).
-[^47]: Abrogato dal n. I dell’O del 14 ott. 2009, con effetto dal 1° gen. 2010 (RU 2009 5259).
-[^48]: Nuovo testo giusta il n. I dell’O del 12 ago. 2020, in vigore dal 1° gen. 2021 (RU 2020 3625).
-[^49]: Nuovo testo giusta il n. I dell’O del 14 ott. 2009, in vigore dal 1° gen. 2010 (RU 2009 5259).
-[^50]: Nuovo testo giusta il n. I dell’O del 14 ott. 2009, in vigore dal 1° gen. 2010 (RU 2009 5259).
+[^38]: Nuovo testo giusta la cifra I dell’O del 12 ago. 2020, in vigore dal 1° gen. 2021 (RU 2020 3625).
+[^39]: Nuovo testo giusta la cifra I dell’O del 12 ago. 2020, in vigore dal 1° gen. 2021 (RU 2020 3625).
+[^40]: Nuovo testo giusta la cifra I dell’O del 14 ott. 2009, in vigore dal 1° gen. 2010 (RU 2009 5259).
+[^41]: Nuovo testo giusta la cifra I dell’O del 14 ott. 2009, in vigore dal 1° gen. 2010 (RU 2009 5259).
+[^42]: Introdotto dalla cifra I dell’O del 14 ott. 2009, in vigore dal 1° gen. 2010 (RU 2009 5259).
+[^43]: Nuova espr. giusta la cifra I dell’O del 12 ago. 2020, in vigore dal 1° gen. 2021 (RU 2020 3625).
+[^44]: Nuova espr. giusta la cifra I dell’O del 12 ago. 2020, in vigore dal 1° gen. 2021 (RU 2020 3625). Di detta mod. é tenuto conto in tutto il presente testo.
+[^45]: Nuovo testo giusta la cifra I dell’O del 14 ott. 2009, in vigore dal 1° gen. 2010 (RU 2009 5259).
+[^46]: Abrogato dalla cifra II n. 48 dell’O dell’8 nov. 2006 concernente l’adeguamento di ordinanze del Consiglio federale alla revisione totale dell’organizzazione giudiziaria federale, con effetto dal 1° gen. 2007 (RU 2006 4705).
+[^47]: Abrogato dalla cifra I dell’O del 14 ott. 2009, con effetto dal 1° gen. 2010 (RU 2009 5259).
+[^48]: Nuovo testo giusta la cifra I dell’O del 12 ago. 2020, in vigore dal 1° gen. 2021 (RU 2020 3625).
+[^49]: Nuovo testo giusta la cifra I dell’O del 14 ott. 2009, in vigore dal 1° gen. 2010 (RU 2009 5259).
+[^50]: Nuovo testo giusta la cifra I dell’O del 14 ott. 2009, in vigore dal 1° gen. 2010 (RU 2009 5259).
 [^51]: RS 281.1
-[^52]: Abrogato dal n. I dell’O del 12 ago. 2020, con effetto dal 1° gen. 2021 (RU 2020 3625).
-[^53]: Nuovo testo giusta il n. I dell’O del 12 ago. 2020, in vigore dal 1° gen. 2021 (RU 2020 3625).
-[^54]: Abrogato dal n. IV 15 dell’O del 22 ago. 2007 concernente l’aggiornamento formale del diritto federale, con effetto dal 1° gen. 2008 (RU 2007 4477).
-[^55]: Nuovo testo giusta il n. I dell’O del 12 ago. 2020, in vigore dal 1° gen. 2021 (RU 2020 3625).
-[^56]: Nuovo testo giusta il n. I dell’O del 14 ott. 2009, in vigore dal 1° gen. 2010 (RU 2009 5259).
-[^57]: Nuovo testo giusta il n. I dell’O del 12 ago. 2020, in vigore dal 1° gen. 2021 (RU 2020 3625).
-[^58]: Nuovo testo giusta il n. I dell’O del 3 set. 2003, in vigore dal 1° gen. 2004 (RU 2003 3715). Questa mod. s’applica per la prima volta all’anno d’assoggettamento 2004.
-[^59]: Nuovo testo giusta il n. I dell’O del 3 set. 2003, in vigore dal 1° gen. 2004 (RU 2003 3715). Questa mod. s’applica per la prima volta all’anno d’assoggettamento 2004.
-[^60]: Nuovo testo giusta il n. I dell’O del 12 ago. 2020, in vigore dal 1° gen. 2021 (RU 2020 3625).
-[^61]: Introdotto dal n. I dell’O del 12 ago. 2020, in vigore dal 1° gen. 2021 (RU 2020 3625).
-[^62]: Nuovo testo giusta il n. I dell’O del 14 ott. 2009, in vigore dal 1° gen. 2010 (RU 2009 5259).
-[^63]: Nuovo testo giusta il n. I dell’O del 12 ago. 2020, in vigore dal 1° gen. 2021 (RU 2020 3625).
-[^64]: Abrogato dal n. I dell’O del 26 set. 2003, con effetto dal 1° gen. 2004 (RU 2003 3715).
-[^65]: Nuovo testo giusta il n. I dell’O del 14 ott. 2009, in vigore dal 1° gen. 2010 (RU 2009 5259).
-[^66]: Introdotto dal n. I dell’O del 12 ago. 2020, in vigore dal 1° gen. 2021 (RU 2020 3625).
-[^67]: Introdotto dal n. I dell’O del 12 ago. 2020, in vigore dal 1° gen. 2021 (RU 2020 3625).
-[^68]: [CS 3 286; RU 1971 777 n. III 4, 1974 1857 all. n. 2, 1978 688 art. 88 n. 4, 1979 1170, 1992 288 all. n. 15 2465 all. n. 2, 1993 1993, 1997 2465 all. n. 7, 2000 505 n. I 3 2719 n. II 3 2725 n. II, 2001 118 n. I 3 3071 n. II 1 3096 all. n. 2 3308, 2003 2133 all. n. 9, 2004 1633 n. I 4, 2005 5685 all. n. 19, 2006 1205 all. n. 10, 2007 6087, 2008 1607 all. n. 1 4989 all. 1 n. 6 5463 all. n. 3, 2009 6605 all. n. II 3. RU 2010 1881]. Vedi ora il Codice di procedura penale del 5 ott. 2007 (RS 312.0).
-[^69]: Nuovo testo giusta il n. I dell’O del 14 ott. 2009, in vigore dal 1° gen. 2010 (RU 2009 5259).
-[^70]: Nuovo testo giusta il n. I dell’O del 14 ott. 2009, in vigore dal 1° gen. 2010 (RU 2009 5259).
-[^71]: Introdotto dal n. I dell’O del 12 ago. 2020, in vigore dal 1° gen. 2021 (RU 2020 3625).
-[^72]: RS 520.1
-[^73]: [RU 1972 6, 1979 1740, 1983 1649, 1992 1337]
+[^52]: Abrogato dalla cifra I dell’O del 12 ago. 2020, con effetto dal 1° gen. 2021 (RU 2020 3625).
+[^53]: Nuovo testo giusta la cifra I dell’O del 12 ago. 2020, in vigore dal 1° gen. 2021 (RU 2020 3625).
+[^54]: Abrogato dalla cifra IV n. 15 dell’O del 22 ago. 2007 concernente l’aggiornamento formale del diritto federale, con effetto dal 1° gen. 2008 (RU 2007 4477).
+[^55]: Nuovo testo giusta la cifra I dell’O del 12 ago. 2020, in vigore dal 1° gen. 2021 (RU 2020 3625).
+[^56]: Nuovo testo giusta la cifra I dell’O del 14 ott. 2009, in vigore dal 1° gen. 2010 (RU 2009 5259).
+[^57]: Nuovo testo giusta la cifra I dell’O del 12 ago. 2020, in vigore dal 1° gen. 2021 (RU 2020 3625).
+[^58]: Nuovo testo giusta la cifra I dell’O del 3 set. 2003, in vigore dal 1° gen. 2004 (RU 2003 3715). Questa mod. s’applica per la prima volta all’anno d’assoggettamento 2004.
+[^59]: Nuovo testo giusta la cifra I dell’O del 3 set. 2003, in vigore dal 1° gen. 2004 (RU 2003 3715). Questa mod. s’applica per la prima volta all’anno d’assoggettamento 2004.
+[^60]: Nuovo testo giusta la cifra I dell’O del 12 ago. 2020, in vigore dal 1° gen. 2021 (RU 2020 3625).
+[^61]: Introdotto dalla cifra I dell’O del 12 ago. 2020, in vigore dal 1° gen. 2021 (RU 2020 3625).
+[^62]: Nuovo testo giusta la cifra I dell’O del 14 ott. 2009, in vigore dal 1° gen. 2010 (RU 2009 5259).
+[^63]: Nuovo testo giusta la cifra I dell’O del 12 ago. 2020, in vigore dal 1° gen. 2021 (RU 2020 3625).
+[^64]: Abrogato dalla cifra I dell’O del 26 set. 2003, con effetto dal 1° gen. 2004 (RU 2003 3715).
+[^65]: Nuovo testo giusta la cifra I dell’O del 14 ott. 2009, in vigore dal 1° gen. 2010 (RU 2009 5259).
+[^66]: Introdotto dalla cifra I dell’O del 12 ago. 2020, in vigore dal 1° gen. 2021 (RU 2020 3625).
+[^67]: Introdotto dalla cifra I dell’O del 12 ago. 2020, in vigore dal 1° gen. 2021 (RU 2020 3625).
+[^68]: Nuovo testo giusta l’all. n. 8 dell’O del 1° apr. 2026, in vigore dal 1° giu. 2026 (RU 2026 174).
+[^69]: [CS 3 286; RU 1971 777 cifra III n. 4; 1974 1857 all. n. 2; 1978 688 art. 88 n. 4; 1979 1170; 1992 288 all. n. 15, 2465 all. n. 2; 1993 1993; 1997 2465 all. n. 7; 2000 505 cifra I n. 3, 2719 cifra II n. 3, 2725 cifra II; 2001 118 cifra I n. 3, 3071 cifra II n. 1, 3096 all. n. 2, 3308; 2003 2133 all. n. 9; 2004 1633 cifra I n. 4; 2005 5685 all. n. 19; 2006 1205 all. n. 10; 2007 6087; 2008 1607 all. n. 1, 4989 all. 1 n. 6, 5463 all. n. 3; 2009 6605 all. cifra II n. 3. RU 2010 1881]. Vedi ora il Codice di procedura penale del 5 ott. 2007 (RS 312.0).
+[^70]: Nuovo testo giusta la cifra I dell’O del 14 ott. 2009, in vigore dal 1° gen. 2010 (RU 2009 5259).
+[^71]: Nuovo testo giusta la cifra I dell’O del 14 ott. 2009, in vigore dal 1° gen. 2010 (RU 2009 5259).
+[^72]: Introdotto dalla cifra I dell’O del 12 ago. 2020, in vigore dal 1° gen. 2021 (RU 2020 3625).
+[^73]: RS 520.1
+[^74]: [RU 1972 6; 1979 1740; 1983 1649; 1992 1337]
