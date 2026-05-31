@@ -4,8 +4,8 @@ sr: "412.101.221.05"
 eli: "https://fedlex.data.admin.ch/eli/cc/2009/421"
 title: "Ordinanza della SEFRI del 21 aprile 2009 sulla formazione professionale di base Doratrice corniciaia/Doratore corniciaio con attestato federale di capacità (AFC)"
 lang: "it"
-version: "2026-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/421/20260101/it/xml/fedlex-data-admin-ch-eli-cc-2009-421-20260101-it-xml-1.xml"
+version: "2026-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/421/20260601/it/xml/fedlex-data-admin-ch-eli-cc-2009-421-20260601-it-xml.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordinanza della SEFRI<br>sulla formazione professionale di base <br>Doratrice corniciaia/Doratore corniciaio <br>con attestato federale di capacità (AFC)
 
-del 21 aprile 2009 (Stato 1° gennaio 2026)
+del 21 aprile 2009 (Stato 1° giugno 2026)
 
 | 31604 | Doratrice corniciaia AFC/Doratore corniciaio AFC Vergolderin-Einrahmerin EFZ/Vergolder-Einrahmer EFZ Doreuse-Encadreuse CFC/Doreur-Encadreur CFC |
 |---|---|
@@ -99,13 +99,13 @@ La competenza sociale e personale comprende conoscenze e capacità nei seguenti 
 
 # Sezione 4: Parti svolte dai luoghi di formazione e lingua d’insegnamento
 
-###### Art. 8 Parti svolte dai luoghi di formazione
+###### Art. 8[^8] Parti svolte dai luoghi di formazione
 
-<sup>1</sup> La formazione professionale pratica si svolge in media quattro giorni alla settimana per tutta la durata della formazione professionale di base.
+<sup>1</sup> La formazione professionale pratica in azienda comprende in media 4 giornate alla settimana per tutta la durata della formazione professionale di base.
 
-<sup>2</sup> L’insegnamento scolastico obbligatorio comprende 1440 lezioni. Di queste, 160 sono dedicate all’insegnamento dello sport.
+<sup>2</sup> L’insegnamento scolastico obbligatorio comprende 1440 lezioni. Di queste, 160 sono dedicate all’insegnamento dell’educazione fisica.
 
-<sup>3</sup> I corsi interaziendali hanno una durata complessiva minima di 16 e massima di 18 giornate di otto ore. Nell’ultimo semestre della formazione professionale di base non si svolgono corsi interaziendali.
+<sup>3</sup> I corsi interaziendali comprendono 16 giornate di otto ore. Nell’ultimo semestre della formazione professionale di base non si possono svolgere corsi interaziendali.
 
 ###### Art. 9 Lingua d’insegnamento
 
@@ -117,9 +117,9 @@ La competenza sociale e personale comprende conoscenze e capacità nei seguenti 
 
 # Sezione 5: Piano di formazione e cultura generale
 
-###### Art. 10[^8] Piano di formazione
+###### Art. 10[^9] Piano di formazione
 
-<sup>1</sup> All’entrata in vigore della presente ordinanza è disponibile un piano di formazione[^9], emanato dalla competente organizzazione del mondo del lavoro e approvato dalla SEFRI.
+<sup>1</sup> All’entrata in vigore della presente ordinanza è disponibile un piano di formazione[^10], emanato dalla competente organizzazione del mondo del lavoro e approvato dalla SEFRI.
 
 <sup>2</sup>
 
@@ -134,13 +134,13 @@ Il piano di formazione:
 
 ###### Art. 11 Cultura generale
 
-Per gli insegnamenti di cultura generale fa stato l’ordinanza della SEFRI del 9 aprile 2025[^10] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base[^11].
+Per gli insegnamenti di cultura generale fa stato l’ordinanza della SEFRI del 9 aprile 2025[^11] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base[^12].
 
-# Sezione 6: Requisiti per gli operatori della formazione di base organizzata dall’azienda
+# Sezione 6: Requisiti per i formatori e numero massimo di persone in formazione in azienda[^13]
 
-###### Art. 12 Requisiti professionali richiesti ai formatori[^12]
+###### Art. 12 Requisiti professionali richiesti ai formatori[^14]
 
-Il formatore soddisfa i requisiti professionali se possiede una delle qualifiche seguenti:[^13]
+Il formatore soddisfa i requisiti professionali se possiede una delle qualifiche seguenti:[^15]
 
 - a. attestato federale di capacità di doratore corniciaio con almeno tre anni di esperienza professionale nel campo d’insegnamento;
 - b. attestato federale di capacità di doratore qualificato con almeno tre anni di esperienza professionale nel campo d’insegnamento;
@@ -149,25 +149,27 @@ Il formatore soddisfa i requisiti professionali se possiede una delle qualifiche
 
 ###### Art. 13 Numero massimo di persone in formazione
 
-<sup>1</sup> Nelle aziende che impiegano un formatore al 100 per cento o due formatori ciascuno almeno al 60 per cento può svolgere il tirocinio una persona in formazione.[^14]
+<sup>1</sup> Nelle aziende che impiegano un formatore all’80 per cento o due formatori ciascuno almeno al 60 per cento può svolgere il tirocinio una persona in formazione.[^16]
 
-<sup>2</sup> Per ogni altro specialista impiegato al 100 per cento o per ogni due specialisti in più impiegati ciascuno almeno al 60 per cento può svolgere il tirocinio una persona in formazione in più.[^15]
+<sup>2</sup> Per ogni altro specialista impiegato all’80 per cento o per ogni due specialisti in più impiegati ciascuno almeno al 60 per cento può svolgere il tirocinio una persona in formazione in più.[^17]
 
-<sup>3</sup> È considerato specialista il titolare di un attestato federale di capacità o di una qualifica equivalente nel campo della persona in formazione.[^16]
+<sup>3</sup> È considerato specialista il titolare di un attestato federale di capacità o di una qualifica equivalente nel campo della persona in formazione.[^18]
 
-<sup>4</sup> Nelle aziende che possono impiegare soltanto una persona in formazione una seconda persona può iniziare il tirocinio quando la prima inizia l’ultimo anno della formazione professionale di base.[^17]
+<sup>4</sup> Nelle aziende che possono impiegare soltanto una persona in formazione una seconda persona può iniziare il tirocinio quando la prima inizia l’ultimo anno della formazione professionale di base.[^19]
 
 <sup>5</sup> In casi particolari l’autorità cantonale può autorizzare il superamento del numero massimo di persone in formazione nelle aziende di tirocinio che da più anni svolgono la loro funzione di formazione con un successo superiore alla media.
 
-# Sezione 7: Documentazione dell’apprendimento, rapporto di formazione e documentazione delle prestazioni<sup>[^18]</sup>
+<sup>6</sup> L’azienda pianifica gli orari lavorativi dei formatori e degli specialisti affinché, durante la pratica professionale, la persona in formazione possa essere seguita da un formatore o da uno specialista.[^20]
 
-###### Art. 14[^19] Documentazione dell’apprendimento
+# Sezione 7: Documentazione dell’apprendimento, rapporto di formazione e documentazione delle prestazioni<sup>[^21]</sup>
+
+###### Art. 14[^22] Documentazione dell’apprendimento
 
 <sup>1</sup> Nel corso della formazione professionale pratica la persona in formazione tiene una documentazione dell’apprendimento in cui annota regolarmente i principali lavori eseguiti in relazione alle competenze operative da acquisire.
 
 <sup>2</sup> Almeno una volta al semestre il formatore controlla e firma la documentazione dell’apprendimento e la discute con la persona in formazione.
 
-###### Art. 14a[^20] Rapporto di formazione
+###### Art. 14a[^23] Rapporto di formazione
 
 <sup>1</sup> Alla fine di ogni semestre, il formatore rileva in un rapporto il livello raggiunto dalla persona in formazione. A tal fine si basa sulle prestazioni nella formazione professionale pratica e sui resoconti delle prestazioni nella scuola professionale e nei corsi interaziendali. Discute il rapporto con la persona in formazione.
 
@@ -177,7 +179,7 @@ Il formatore soddisfa i requisiti professionali se possiede una delle qualifiche
 
 <sup>4</sup> Se nonostante le misure concordate gli obiettivi non sono raggiunti o se è a rischio il buon esito della formazione, il formatore lo comunica per iscritto alle parti contraenti e all’autorità cantonale.
 
-###### Art. 15 Documentazione delle prestazioni nella formazione scolastica e formazione di base organizzata dalla scuola[^21]
+###### Art. 15 Documentazione delle prestazioni nella formazione scolastica e formazione di base organizzata dalla scuola[^24]
 
 Gli operatori della formazione scolastica e della formazione di base organizzata dalla scuola documentano le prestazioni delle persone in formazione nelle materie insegnate e consegnano loro una pagella alla fine di ogni semestre.
 
@@ -191,8 +193,8 @@ Gli operatori della formazione scolastica e della formazione di base organizzata
 - b. in un istituto di formazione autorizzato dal Cantone; o
 - c. al di fuori di un ciclo di formazione regolamentato, se
   - 1. ha maturato l’esperienza professionale di cui all’articolo 32 OFPr,
-  - 2.[^22] ha svolto almeno tre anni di tale esperienza professionale nel campo del doratore corniciaio AFC, e
-  - 3.[^23] rende verosimile il possesso dei requisiti per la rispettiva procedura di qualificazione.
+  - 2.[^25] ha svolto almeno tre anni di tale esperienza professionale nel campo del doratore corniciaio AFC, e
+  - 3.[^26] rende verosimile il possesso dei requisiti per la rispettiva procedura di qualificazione.
 
 ###### Art. 17 Oggetto
 
@@ -204,9 +206,9 @@ Nelle procedure di qualificazione si deve dimostrare di aver acquisito le compet
 
 L’esame finale della procedura di qualificazione valuta i campi di qualificazione sotto elencati nel seguente modo:
 
-- a. «lavoro pratico», sotto forma di lavoro pratico individuale della durata da 36 a 48 ore. L’esame ha luogo verso la fine della formazione professionale di base. La persona in formazione deve dimostrare di essere in grado di svolgere le attività richieste in modo professionalmente corretto e adeguato alle necessità e alla situazione. È ammessa come ausilio la consultazione della documentazione dell’apprendimento e dei corsi interaziendali;
-- b. «conoscenze professionali», della durata di quattro ore. L’esame ha luogo verso la fine della formazione professionale di base. L’esame è scritto oppure sia scritto sia orale. Se si svolge un esame orale, la durata massima è di un’ora;
-- c. «cultura generale». Per l’esame finale fa stato l’ordinanza della SEFRI del 9 aprile 2025[^24] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base[^25].
+- a. «lavoro pratico» sotto forma di lavoro pratico individuale, della durata da 36 a 48 ore; per questo campo di qualificazione l’esame ha luogo verso la fine della formazione professionale di base; la persona in formazione deve dimostrare di essere in grado dif svolgere le attività richieste in modo professionalmente corretto e adeguato alle necessità e alla situazione; è ammessa la consultazione della documentazione dell’apprendimento e dei corsi interaziendali;
+- b. «conoscenze professionali», della durata di quattro ore; per questo campo di qualificazione l’esame ha luogo verso la fine della formazione professionale di base; l’esame è scritto;
+- c. «cultura generale»: per l’esame finale fa stato l’ordinanza della SEFRI del 9 aprile 2025[^27] sulle prescrizioni minime in materia di cultura generale nella formazione professionale di base.[^28]
 
 <sup>2</sup> Per ogni campo di qualificazione la valutazione è effettuata da almeno due periti d’esame.
 
@@ -221,7 +223,7 @@ La procedura di qualificazione con esame finale è superata se:
 
 <sup>2</sup> La nota complessiva è data dalla media, arrotondata a un decimale, delle note ponderate dei singoli campi di qualificazione dell’esame finale e della nota ponderata relativa all’insegnamento professionale.
 
-<sup>3</sup> Per nota relativa all’insegnamento professionale si intende la media arrotondata al punto o al mezzo punto della somma delle otto note delle pagelle semestrali relative all’insegnamento professionale.[^26]
+<sup>3</sup> Per nota relativa all’insegnamento professionale si intende la media arrotondata al punto o al mezzo punto della somma delle otto note delle pagelle semestrali relative all’insegnamento professionale.[^29]
 
 <sup>4</sup>
 
@@ -265,13 +267,13 @@ Se l’attestato federale di capacità è stato conseguito mediante procedura di
 - a. la nota complessiva;
 - b. le note di ogni campo di qualificazione dell’esame finale e, fatto salvo l’articolo 21 capoverso 1, la nota relativa all’insegnamento professionale.
 
-# Sezione 10: Sviluppo della qualità e organizzazione[^27]
+# Sezione 10: Sviluppo della qualità e organizzazione[^30]
 
 ###### Art. 23
 
 <sup>1</sup>
 
-La Commissione svizzera per lo sviluppo professionale e la qualità della formazione dei doratori corniciai AFC è composta da:[^28]
+La Commissione svizzera per lo sviluppo professionale e la qualità della formazione dei doratori corniciai AFC è composta da:[^31]
 
 - a. da quattro a sei rappresentanti dell’associazione *Schweizerischer Verband Bild und Rahmen (SVBR)*;
 - b. da uno a due rappresentanti dei docenti di materie professionali;
@@ -282,9 +284,9 @@ La Commissione svizzera per lo sviluppo professionale e la qualità della formaz
 Per la composizione vale inoltre quanto segue:
 
 - a. si cerca di raggiungere una rappresentanza paritetica di entrambi i sessi;
-- b. le regioni linguistiche sono adeguatamente rappresentate.[^29]
+- b. le regioni linguistiche sono adeguatamente rappresentate.[^32]
 
-<sup>3</sup> La Commissione non rientra nel campo d’applicazione dell’ordinanza del 3 giugno 1996[^30] sulle commissioni. Essa si autocostituisce.
+<sup>3</sup> La Commissione non rientra nel campo d’applicazione dell’ordinanza del 3 giugno 1996[^33] sulle commissioni. Essa si autocostituisce.
 
 <sup>4</sup>
 
@@ -296,7 +298,7 @@ Essa svolge in particolare i compiti seguenti:
 - d.
   esprime un parere:
   - 1. riguardo agli strumenti per la validazione degli apprendimenti acquisiti;
-  - 2. riguardo agli strumenti volti a garantire e attuare la formazione professionale di base nonché a promuovere la qualità, in particolare sulle disposizioni esecutive per la procedura di qualificazione con esame finale.[^31]
+  - 2. riguardo agli strumenti volti a garantire e attuare la formazione professionale di base nonché a promuovere la qualità, in particolare sulle disposizioni esecutive per la procedura di qualificazione con esame finale.[^34]
 
 # Sezione 11: Disposizioni finali
 
@@ -306,8 +308,8 @@ Essa svolge in particolare i compiti seguenti:
 
 Sono abrogati:
 
-- a. il regolamento del 30 ottobre 1987[^32] concernente il tirocinio e l’esame finale di tirocinio per doratori;
-- b. il programma del 30 ottobre 1987[^33] per l’insegnamento professionale dei doratori.
+- a. il regolamento del 30 ottobre 1987[^35] concernente il tirocinio e l’esame finale di tirocinio per doratori;
+- b. il programma del 30 ottobre 1987[^36] per l’insegnamento professionale dei doratori.
 
 <sup>2</sup> È revocata l’approvazione del regolamento del 21 novembre 1988 concernente i corsi d’introduzione per doratori.
 
@@ -330,29 +332,32 @@ Sono abrogati:
 [^5]: Nuovo testo giusta la cifra I dell’O della SEFRI del 11 dic. 2017, in vigore dal 1° feb. 2018 (RU 2018 51).
 [^6]: Nuovo testo giusta la cifra I dell’O della SEFRI del 11 dic. 2017, in vigore dal 1° feb. 2018 (RU 2018 51).
 [^7]: Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° apr. 2024 (vedi RU 2024 156).
-[^8]: Nuovo testo giusta la cifra I dell’O della SEFRI del 11 dic. 2017, in vigore dal 1° feb. 2018 (RU 2018 51).
-[^9]: Il piano è disponibile sul sito SEFRI nell’elenco delle professioni: www.bvz.admin.ch > Professioni A‒Z
-[^10]: RS 412.101.241
-[^11]: Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° gen. 2026 (vedi RU 2025 593).
-[^12]: Nuovo testo giusta la cifra I dell’O della SEFRI del 11 dic. 2017, in vigore dal 1° feb. 2018 (RU 2018 51).
-[^13]: Nuovo testo giusta la cifra I dell’O della SEFRI del 11 dic. 2017, in vigore dal 1° feb. 2018 (RU 2018 51).
+[^8]: Nuovo testo giusta la cifra I dell’O della SEFRI del 30 apr. 2026, in vigore dal 1° giu. 2026 (RU 2026 223).
+[^9]: Nuovo testo giusta la cifra I dell’O della SEFRI del 11 dic. 2017, in vigore dal 1° feb. 2018 (RU 2018 51).
+[^10]: Il piano è disponibile sul sito SEFRI nell’elenco delle professioni: www.bvz.admin.ch > Professioni A‒Z
+[^11]: RS 412.101.241
+[^12]: Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° gen. 2026 (vedi RU 2025 593).
+[^13]: Nuovo testo giusta la cifra I dell’O della SEFRI del 30 apr. 2026, in vigore dal 1° giu. 2026 (RU 2026 223).
 [^14]: Nuovo testo giusta la cifra I dell’O della SEFRI del 11 dic. 2017, in vigore dal 1° feb. 2018 (RU 2018 51).
 [^15]: Nuovo testo giusta la cifra I dell’O della SEFRI del 11 dic. 2017, in vigore dal 1° feb. 2018 (RU 2018 51).
-[^16]: Nuovo testo giusta la cifra I dell’O della SEFRI del 11 dic. 2017, in vigore dal 1° feb. 2018 (RU 2018 51).
-[^17]: Nuovo testo giusta la cifra I dell’O della SEFRI del 11 dic. 2017, in vigore dal 1° feb. 2018 (RU 2018 51).
+[^16]: Nuovo testo giusta la cifra I dell’O della SEFRI del 30 apr. 2026, in vigore dal 1° giu. 2026 (RU 2026 223).
+[^17]: Nuovo testo giusta la cifra I dell’O della SEFRI del 30 apr. 2026, in vigore dal 1° giu. 2026 (RU 2026 223).
 [^18]: Nuovo testo giusta la cifra I dell’O della SEFRI del 11 dic. 2017, in vigore dal 1° feb. 2018 (RU 2018 51).
 [^19]: Nuovo testo giusta la cifra I dell’O della SEFRI del 11 dic. 2017, in vigore dal 1° feb. 2018 (RU 2018 51).
-[^20]: Introdotto dalla cifra I dell’O della SEFRI del 11 dic. 2017, in vigore dal 1° feb. 2018 (RU 2018 51).
+[^20]: Introdotto dalla cifra I dell’O della SEFRI del 30 apr. 2026, in vigore dal 1° giu. 2026 (RU 2026 223).
 [^21]: Nuovo testo giusta la cifra I dell’O della SEFRI del 11 dic. 2017, in vigore dal 1° feb. 2018 (RU 2018 51).
 [^22]: Nuovo testo giusta la cifra I dell’O della SEFRI del 11 dic. 2017, in vigore dal 1° feb. 2018 (RU 2018 51).
-[^23]: Nuovo testo giusta la cifra I dell’O della SEFRI del 11 dic. 2017, in vigore dal 1° feb. 2018 (RU 2018 51).
-[^24]: RS 412.101.241
-[^25]: Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° gen. 2026 (vedi RU 2025 593).
+[^23]: Introdotto dalla cifra I dell’O della SEFRI del 11 dic. 2017, in vigore dal 1° feb. 2018 (RU 2018 51).
+[^24]: Nuovo testo giusta la cifra I dell’O della SEFRI del 11 dic. 2017, in vigore dal 1° feb. 2018 (RU 2018 51).
+[^25]: Nuovo testo giusta la cifra I dell’O della SEFRI del 11 dic. 2017, in vigore dal 1° feb. 2018 (RU 2018 51).
 [^26]: Nuovo testo giusta la cifra I dell’O della SEFRI del 11 dic. 2017, in vigore dal 1° feb. 2018 (RU 2018 51).
-[^27]: Nuovo testo giusta la cifra I dell’O della SEFRI del 11 dic. 2017, in vigore dal 1° feb. 2018 (RU 2018 51).
-[^28]: Nuovo testo giusta la cifra I dell’O della SEFRI del 11 dic. 2017, in vigore dal 1° feb. 2018 (RU 2018 51).
+[^27]: RS 412.101.241
+[^28]: Nuovo testo giusta la cifra I dell’O della SEFRI del 30 apr. 2026, in vigore dal 1° giu. 2026 (RU 2026 223).
 [^29]: Nuovo testo giusta la cifra I dell’O della SEFRI del 11 dic. 2017, in vigore dal 1° feb. 2018 (RU 2018 51).
-[^30]: [RU 1996 1651, 2000 1157, 2008 5949 n. II. RU 2009 6137 n. II 1]
+[^30]: Nuovo testo giusta la cifra I dell’O della SEFRI del 11 dic. 2017, in vigore dal 1° feb. 2018 (RU 2018 51).
 [^31]: Nuovo testo giusta la cifra I dell’O della SEFRI del 11 dic. 2017, in vigore dal 1° feb. 2018 (RU 2018 51).
-[^32]: FF 1988 I 244
-[^33]: FF 1988 I 244
+[^32]: Nuovo testo giusta la cifra I dell’O della SEFRI del 11 dic. 2017, in vigore dal 1° feb. 2018 (RU 2018 51).
+[^33]: [RU 1996 1651, 2000 1157, 2008 5949 n. II. RU 2009 6137 n. II 1]
+[^34]: Nuovo testo giusta la cifra I dell’O della SEFRI del 11 dic. 2017, in vigore dal 1° feb. 2018 (RU 2018 51).
+[^35]: FF 1988 I 244
+[^36]: FF 1988 I 244

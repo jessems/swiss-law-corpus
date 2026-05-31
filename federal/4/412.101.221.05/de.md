@@ -4,8 +4,8 @@ sr: "412.101.221.05"
 eli: "https://fedlex.data.admin.ch/eli/cc/2009/421"
 title: "Verordnung des SBFI vom 21. April 2009 über die berufliche Grundbildung Vergolderin-Einrahmerin/Vergolder-Einrahmer mit eidgenössischem Fähigkeitszeugnis (EFZ)"
 lang: "de"
-version: "2026-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/421/20260101/de/xml/fedlex-data-admin-ch-eli-cc-2009-421-20260101-de-xml-1.xml"
+version: "2026-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/421/20260601/de/xml/fedlex-data-admin-ch-eli-cc-2009-421-20260601-de-xml.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Verordnung des SBFI <br>über die berufliche Grundbildung <br>Vergolderin-Einrahmerin/Vergolder-Einrahmer <br>mit eidgenössischem Fähigkeitszeugnis (EFZ)
 
-vom 21. April 2009 (Stand am 1. Januar 2026)
+vom 21. April 2009 (Stand am 1. Juni 2026)
 
 | 31604 | Vergolderin-Einrahmerin EFZ/Vergolder-Einrahmer EFZ Doreuse-encadreuse CFC/Doreur-encadreur CFC Doratrice corniciaia AFC/Doratore corniciaio AFC |
 |---|---|
@@ -99,13 +99,13 @@ Die Sozial- und Selbstkompetenz umfasst Kenntnisse und Fähigkeiten in folgenden
 
 # 4. Abschnitt: Anteile der Lernorte und Unterrichtssprache
 
-###### Art. 8 Anteile der Lernorte
+###### Art. 8[^8] Anteile der Lernorte
 
-<sup>1</sup> Die Bildung in beruflicher Praxis erfolgt über die ganze Dauer der beruflichen Grundbildung im Durchschnitt an 4 Tagen pro Woche.
+<sup>1</sup> Die Bildung in beruflicher Praxis im Betrieb umfasst über die ganze Dauer der beruflichen Grundbildung im Durchschnitt 4 Tage pro Woche.
 
-<sup>2</sup> Die schulische Bildung im obligatorischen Unterricht erfolgt in 1440 Lektionen. Davon entfallen auf den Sportunterricht 160 Lektionen.
+<sup>2</sup> Die schulische Bildung im obligatorischen Unterricht umfasst 1440 Lektionen. Davon entfallen auf den Sportunterricht 160 Lektionen.
 
-<sup>3</sup> Die überbetrieblichen Kurse umfassen insgesamt mindestens 16 und höchstens 18 Tage zu 8 Stunden. Im letzten Semester der beruflichen Grundbildung finden keine überbetrieblichen Kurse mehr statt.
+<sup>3</sup> Die überbetrieblichen Kurse umfassen insgesamt 16 Tage zu 8 Stunden. Im letzten Semester der beruflichen Grundbildung dürfen keine überbetrieblichen Kurse stattfinden.
 
 ###### Art. 9 Unterrichtssprache
 
@@ -117,9 +117,9 @@ Die Sozial- und Selbstkompetenz umfasst Kenntnisse und Fähigkeiten in folgenden
 
 # 5. Abschnitt: Bildungsplan und Allgemeinbildung
 
-###### Art. 10[^8] Bildungsplan
+###### Art. 10[^9] Bildungsplan
 
-<sup>1</sup> Mit dem Inkrafttreten dieser Verordnung liegt ein Bildungsplan[^9] vor, der von der zuständigen Organisation der Arbeitswelt erlassen und vom SBFI genehmigt ist.
+<sup>1</sup> Mit dem Inkrafttreten dieser Verordnung liegt ein Bildungsplan[^10] vor, der von der zuständigen Organisation der Arbeitswelt erlassen und vom SBFI genehmigt ist.
 
 <sup>2</sup>
 
@@ -134,13 +134,13 @@ Der Bildungsplan hat folgenden Inhalt:
 
 ###### Art. 11 Allgemeinbildung
 
-Für den allgemeinbildenden Unterricht gilt die Verordnung des SBFI vom 9. April 2025[^10] über die Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung[^11].
+Für den allgemeinbildenden Unterricht gilt die Verordnung des SBFI vom 9. April 2025[^11] über die Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung[^12].
 
-# 6. Abschnitt: Anforderungen an die Anbieter der betrieblich organisierten <br>Grundbildung
+# 6. Abschnitt: <br>Fachliche Anforderungen an die Berufsbildnerinnen und Berufsbildner und Höchstzahl der Lernenden im Betrieb[^13]
 
-###### Art. 12 Fachliche Anforderungen an Berufsbildnerinnen und Berufsbildner[^12]
+###### Art. 12 Fachliche Anforderungen an Berufsbildnerinnen und Berufsbildner[^14]
 
-Die fachlichen Anforderungen an eine Berufsbildnerin oder einen Berufsbildner erfüllt, wer über eine der folgenden Qualifikationen verfügt:[^13]
+Die fachlichen Anforderungen an eine Berufsbildnerin oder einen Berufsbildner erfüllt, wer über eine der folgenden Qualifikationen verfügt:[^15]
 
 - a. Vergolderin-Einrahmerin EFZ/Vergolder-Einrahmer EFZ mit mindestens 3 Jahren beruflicher Praxis im Lehrgebiet;
 - b. gelernte Vergolderin/gelernter Vergolder mit mindestens 3 Jahren beruflicher Praxis im Lehrgebiet;
@@ -149,25 +149,27 @@ Die fachlichen Anforderungen an eine Berufsbildnerin oder einen Berufsbildner er
 
 ###### Art. 13 Höchstzahl der Lernenden
 
-<sup>1</sup> Betriebe, die eine Berufsbildnerin oder einen Berufsbildner zu 100 Prozent oder zwei Berufsbildnerinnen oder Berufsbildner zu je mindestens 60 Prozent beschäftigen, dürfen eine lernende Person ausbilden.[^14]
+<sup>1</sup> Betriebe, die eine Berufsbildnerin oder einen Berufsbildner zu 80 Prozent oder zwei Berufsbildnerinnen oder Berufsbildner zu je mindestens 60 Prozent beschäftigen, dürfen eine lernende Person ausbilden.[^16]
 
-<sup>2</sup> Mit jeder zusätzlichen Beschäftigung einer Fachkraft zu 100 Prozent oder von zwei Fachkräften zu je mindestens 60 Prozent darf eine weitere lernende Person im Betrieb ausgebildet werden.[^15]
+<sup>2</sup> Mit jeder zusätzlichen Beschäftigung einer Fachkraft zu 80 Prozent oder von zwei Fachkräften zu je mindestens 60 Prozent darf eine weitere lernende Person im Betrieb ausgebildet werden.[^17]
 
-<sup>3</sup> Als Fachkraft gilt, wer im Fachbereich der lernenden Person über ein eidgenössisches Fähigkeitszeugnis oder über eine gleichwertige Qualifikation verfügt.[^16]
+<sup>3</sup> Als Fachkraft gilt, wer im Fachbereich der lernenden Person über ein eidgenössisches Fähigkeitszeugnis oder über eine gleichwertige Qualifikation verfügt.[^18]
 
-<sup>4</sup> In Betrieben, die nur eine lernende Person ausbilden dürfen, kann eine zweite lernende Person ihre Bildung beginnen, wenn die erste in das letzte Jahr der beruflichen Grundbildung eintritt.[^17]
+<sup>4</sup> In Betrieben, die nur eine lernende Person ausbilden dürfen, kann eine zweite lernende Person ihre Bildung beginnen, wenn die erste in das letzte Jahr der beruflichen Grundbildung eintritt.[^19]
 
 <sup>5</sup> In besonderen Fällen kann die kantonale Behörde einem Betrieb, der seit mehreren Jahren Lernende mit überdurchschnittlichem Erfolg ausgebildet hat, die Überschreitung der Höchstzahl der Lernenden bewilligen.
 
-# 7. Abschnitt: Lerndokumentation, Bildungsbericht und Leistungsdokumentation[^18]
+<sup>6</sup> Der Betrieb organisiert die Arbeitszeit der Berufsbildnerinnen oder Berufsbildner und Fachkräfte so, dass die Lernenden während der beruflichen Praxis von einer Berufsbildnerin oder einem Berufsbildner oder von einer Fachkraft beaufsichtigt sind.[^20]
 
-###### Art. 14[^19] Lerndokumentation
+# 7. Abschnitt: Lerndokumentation, Bildungsbericht und Leistungsdokumentation[^21]
+
+###### Art. 14[^22] Lerndokumentation
 
 <sup>1</sup> Die lernende Person führt während der Bildung in beruflicher Praxis eine Lerndokumentation, in der sie laufend alle wesentlichen Arbeiten im Zusammenhang mit den zu erwerbenden Handlungskompetenzen festhält.
 
 <sup>2</sup> Mindestens einmal pro Semester kontrolliert und unterzeichnet die Berufsbildnerin oder der Berufsbildner die Lerndokumentation und bespricht sie mit der lernenden Person.
 
-###### Art. 14a[^20] Bildungsbericht
+###### Art. 14a[^23] Bildungsbericht
 
 <sup>1</sup> Die Berufsbildnerin oder der Berufsbildner hält am Ende jedes Semesters den Bildungsstand der lernenden Person in einem Bildungsbericht fest. Sie oder er stützt sich dabei auf die Leistungen in der beruflichen Praxis und auf Rückmeldungen über die Leistungen in der Berufsfachschule und in den überbetrieblichen Kursen. Sie oder er bespricht den Bildungsbericht mit der lernenden Person.
 
@@ -177,7 +179,7 @@ Die fachlichen Anforderungen an eine Berufsbildnerin oder einen Berufsbildner er
 
 <sup>4</sup> Werden trotz der vereinbarten Massnahmen die Ziele nicht erreicht oder ist der Ausbildungserfolg gefährdet, so teilt die Berufsbildnerin oder der Berufsbildner dies den Vertragsparteien und der kantonalen Behörde schriftlich mit.
 
-###### Art. 15 Leistungsdokumentation in der schulischen Bildung und in der schulisch organisierten Grundbildung[^21]
+###### Art. 15 Leistungsdokumentation in der schulischen Bildung und in der schulisch organisierten Grundbildung[^24]
 
 Die Anbieter der schulischen Bildung und die Anbieter schulisch organisierter Grundbildungen dokumentieren die Leistungen der Lernenden in den unterrichteten Bereichen und stellen ihnen am Ende jedes Semesters ein Zeugnis aus.
 
@@ -192,8 +194,8 @@ Zu den Qualifikationsverfahren wird zugelassen, wer die berufliche Grundbildung 
 - c.
   ausserhalb eines geregelten Bildungsganges und:
   - 1. die nach Artikel 32 BBV erforderliche Erfahrung erworben hat,
-  - 2.[^22] von dieser beruflichen Erfahrung mindestens drei Jahre im Bereich der Vergolderin-Einrahmerin EFZ und des Vergolders-Einrahmers EFZ erworben hat, und
-  - 3.[^23] glaubhaft macht, den Anforderungen der jeweiligen Qualifikationsverfahren gewachsen zu sein.
+  - 2.[^25] von dieser beruflichen Erfahrung mindestens drei Jahre im Bereich der Vergolderin-Einrahmerin EFZ und des Vergolders-Einrahmers EFZ erworben hat, und
+  - 3.[^26] glaubhaft macht, den Anforderungen der jeweiligen Qualifikationsverfahren gewachsen zu sein.
 
 ###### Art. 17 Gegenstand der Qualifikationsverfahren
 
@@ -205,9 +207,9 @@ In den Qualifikationsverfahren ist nachzuweisen, dass die Handlungskompetenzen n
 
 Im Qualifikationsverfahren mit Abschlussprüfung werden die nachstehenden Qualifikationsbereiche wie folgt geprüft:
 
-- a. Praktische Arbeit, als individuelle praktische Arbeit (IPA) im Umfang von 36–48 Stunden. Dieser Qualifikationsbereich wird gegen Ende der beruflichen Grundbildung geprüft. Die lernende Person muss zeigen, dass sie fähig ist, die geforderten Tätigkeiten fachlich korrekt sowie bedarfs- und situationsgerecht auszuführen. Die Lerndokumentation und die Unterlagen der überbetrieblichen Kurse dürfen als Hilfsmittel verwendet werden.
-- b. Berufskenntnisse, im Umfang von 4 Stunden. Dieser Qualifikationsbereich wird gegen Ende der beruflichen Grundbildung geprüft. Die lernende Person wird schriftlich oder sowohl schriftlich wie mündlich befragt. Wird eine mündliche Prüfung durchgeführt, so dauert diese höchstens 1 Stunde.
-- c. Allgemeinbildung. Der Qualifikationsbereich richtet sich nach der Verordnung des SBFI vom 9. April 2025[^24] über die Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung[^25].
+- a. praktische Arbeit, als individuelle praktische Arbeit (IPA) im Umfang von 36 – 48 Stunden; dieser Qualifikationsbereich wird gegen Ende der beruflichen Grundbildung geprüft; die lernende Person muss zeigen, dass sie fähig ist, die geforderten Tätigkeiten fachlich korrekt sowie bedarfs- und situationsgerecht auszuführen; die Lerndokumentation und die Unterlagen der überbetrieblichen Kurse dürfen als Hilfsmittel verwendet werden;
+- b. Berufskenntnisse, im Umfang von 4 Stunden; dieser Qualifikationsbereich wird gegen Ende der beruflichen Grundbildung geprüft; die lernende Person wird schriftlich befragt;
+- c. Allgemeinbildung; der Qualifikationsbereich richtet sich nach der Verordnung des SBFI vom 9. April 2025[^27] über die Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung.[^28]
 
 <sup>2</sup> In jedem Qualifikationsbereich beurteilen mindestens zwei Prüfungsexpertinnen oder -experten die Leistungen.
 
@@ -222,7 +224,7 @@ Das Qualifikationsverfahren mit Abschlussprüfung ist bestanden, wenn:
 
 <sup>2</sup> Die Gesamtnote ist das auf eine Dezimalstelle gerundete Mittel der gewichteten Noten der einzelnen Qualifikationsbereiche der Abschlussprüfung sowie der gewichteten Erfahrungsnote.
 
-<sup>3</sup> Die Erfahrungsnote ist das auf eine ganze oder halbe Note gerundete Mittel aus der Summe der acht Semesterzeugnisnoten des berufskundlichen Unterrichts.[^26]
+<sup>3</sup> Die Erfahrungsnote ist das auf eine ganze oder halbe Note gerundete Mittel aus der Summe der acht Semesterzeugnisnoten des berufskundlichen Unterrichts.[^29]
 
 <sup>4</sup>
 
@@ -257,7 +259,7 @@ Für die Berechnung der Gesamtnote werden die einzelnen Noten wie folgt gewichte
 
 <sup>1</sup> Wer ein Qualifikationsverfahren erfolgreich durchlaufen hat, erhält das eidgenössische Fähigkeitszeugnis EFZ.
 
-<sup>2</sup> Das Fähigkeitszeugnis berechtigt, den gesetzlich geschützten Titel «Vergolderin-Einrahmerin EFZ» oder «Vergolder-Einrahmer EFZ» zu führen.[^27]
+<sup>2</sup> Das Fähigkeitszeugnis berechtigt, den gesetzlich geschützten Titel «Vergolderin-Einrahmerin EFZ» oder «Vergolder-Einrahmer EFZ» zu führen.[^30]
 
 <sup>3</sup>
 
@@ -266,13 +268,13 @@ Ist das Fähigkeitszeugnis mittels Qualifikationsverfahren mit Abschlussprüfung
 - a. die Gesamtnote;
 - b. die Noten jedes Qualifikationsbereichs der Abschlussprüfung sowie, unter dem Vorbehalt von Artikel 21 Absatz 1, die Erfahrungsnote.
 
-# 10. Abschnitt: Qualitätsentwicklung und Organisation[^28]
+# 10. Abschnitt: Qualitätsentwicklung und Organisation[^31]
 
 ###### Art. 23
 
 <sup>1</sup>
 
-Die Schweizerische Kommission für Berufsentwicklung und Qualität für Vergolderin-Einrahmerin EFZ und Vergolder-Einrahmer EFZsetzt sich zusammen aus:[^29]
+Die Schweizerische Kommission für Berufsentwicklung und Qualität für Vergolderin-Einrahmerin EFZ und Vergolder-Einrahmer EFZsetzt sich zusammen aus:[^32]
 
 - a. 4–6 Vertreterinnen oder Vertretern des Schweizerischen Verbandes Bild und Rahmen SVBR;
 - b. 1–2 Vertreterinnen oder Vertretern der Fachlehrerschaft;
@@ -283,9 +285,9 @@ Die Schweizerische Kommission für Berufsentwicklung und Qualität für Vergolde
 Für die Zusammensetzung gilt überdies:
 
 - a. Eine paritätische Vertretung beider Geschlechter ist anzustreben.
-- b. Die Sprachregionen müssen gebührend vertreten sein.[^30]
+- b. Die Sprachregionen müssen gebührend vertreten sein.[^33]
 
-<sup>3</sup> Die Kommission fällt nicht in den Geltungsbereich der Kommissionenverordnung vom 3. Juni 1996[^31]. Sie konstituiert sich selbst.
+<sup>3</sup> Die Kommission fällt nicht in den Geltungsbereich der Kommissionenverordnung vom 3. Juni 1996[^34]. Sie konstituiert sich selbst.
 
 <sup>4</sup>
 
@@ -297,7 +299,7 @@ Sie hat insbesondere folgende Aufgaben:
 - d.
   Sie nimmt Stellung zu:
   - 1. den Instrumenten für die Validierung von Bildungsleistungen;
-  - 2. den Instrumenten zur Sicherstellung und Umsetzung der beruflichen Grundbildung sowie zur Förderung der Qualität, insbesondere zu <br> den Ausführungsbestimmungen zum Qualifikationsverfahren mit Abschlussprüfung.[^32]
+  - 2. den Instrumenten zur Sicherstellung und Umsetzung der beruflichen Grundbildung sowie zur Förderung der Qualität, insbesondere zu <br> den Ausführungsbestimmungen zum Qualifikationsverfahren mit Abschlussprüfung.[^35]
 
 # 11. Abschnitt: Schlussbestimmungen
 
@@ -307,8 +309,8 @@ Sie hat insbesondere folgende Aufgaben:
 
 Es werden aufgehoben:
 
-- a. das Reglement vom 30. Oktober 1987[^33] über die Ausbildung und die Lehrabschlussprüfung der Vergolder;
-- b. der Lehrplan vom 30. Oktober 1987[^34] für den beruflichen Unterricht der Vergolder.
+- a. das Reglement vom 30. Oktober 1987[^36] über die Ausbildung und die Lehrabschlussprüfung der Vergolder;
+- b. der Lehrplan vom 30. Oktober 1987[^37] für den beruflichen Unterricht der Vergolder.
 
 <sup>2</sup> Die Genehmigung des Reglements vom 21. November 1988 über die Einführungskurse für Vergolder wird widerrufen.
 
@@ -331,30 +333,33 @@ Es werden aufgehoben:
 [^5]: Fassung gemäss Ziff. I der V des SBFI vom 11. Dez. 2017, in Kraft seit 1. Febr. 2018 (AS 2018 51).
 [^6]: Fassung gemäss Ziff. I der V des SBFI vom 11. Dez. 2017, in Kraft seit 1. Febr. 2018 (AS 2018 51).
 [^7]: Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. April 2024 angepasst (siehe AS 2024 156).
-[^8]: Fassung gemäss Ziff. I der V des SBFI vom 11. Dez. 2017, in Kraft seit 1. Febr. 2018 (AS 2018 51).
-[^9]: Der Bildungsplan ist zu finden auf der Website des SBFI über das Berufsverzeichnis unter: www.bvz.admin.ch > Berufe von A–Z.
-[^10]: SR 412.101.241
-[^11]: Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. Jan. 2026 angepasst (siehe AS 2025 593).
-[^12]: Fassung gemäss Ziff. I der V des SBFI vom 11. Dez. 2017, in Kraft seit 1. Febr. 2018 (AS 2018 51).
-[^13]: Fassung gemäss Ziff. I der V des SBFI vom 11. Dez. 2017, in Kraft seit 1. Febr. 2018 (AS 2018 51).
+[^8]: Fassung gemäss Ziff. I der V des SBFI vom 30. April 2026, in Kraft seit 1. Juni 2026 (AS 2026 223).
+[^9]: Fassung gemäss Ziff. I der V des SBFI vom 11. Dez. 2017, in Kraft seit 1. Febr. 2018 (AS 2018 51).
+[^10]: Der Bildungsplan ist zu finden auf der Website des SBFI über das Berufsverzeichnis unter: www.bvz.admin.ch > Berufe von A–Z.
+[^11]: SR 412.101.241
+[^12]: Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. Jan. 2026 angepasst (siehe AS 2025 593).
+[^13]: Fassung gemäss Ziff. I der V des SBFI vom 30. April 2026, in Kraft seit 1. Juni 2026 (AS 2026 223).
 [^14]: Fassung gemäss Ziff. I der V des SBFI vom 11. Dez. 2017, in Kraft seit 1. Febr. 2018 (AS 2018 51).
 [^15]: Fassung gemäss Ziff. I der V des SBFI vom 11. Dez. 2017, in Kraft seit 1. Febr. 2018 (AS 2018 51).
-[^16]: Fassung gemäss Ziff. I der V des SBFI vom 11. Dez. 2017, in Kraft seit 1. Febr. 2018 (AS 2018 51).
-[^17]: Fassung gemäss Ziff. I der V des SBFI vom 11. Dez. 2017, in Kraft seit 1. Febr. 2018 (AS 2018 51).
+[^16]: Fassung gemäss Ziff. I der V des SBFI vom 30. April 2026, in Kraft seit 1. Juni 2026 (AS 2026 223).
+[^17]: Fassung gemäss Ziff. I der V des SBFI vom 30. April 2026, in Kraft seit 1. Juni 2026 (AS 2026 223).
 [^18]: Fassung gemäss Ziff. I der V des SBFI vom 11. Dez. 2017, in Kraft seit 1. Febr. 2018 (AS 2018 51).
 [^19]: Fassung gemäss Ziff. I der V des SBFI vom 11. Dez. 2017, in Kraft seit 1. Febr. 2018 (AS 2018 51).
-[^20]: Eingefügt durch Ziff. I der V des SBFI vom 11. Dez. 2017, in Kraft seit 1. Febr. 2018 (AS 2018 51).
+[^20]: Eingefügt durch Ziff. I der V des SBFI vom 30. April 2026, in Kraft seit 1. Juni 2026 (AS 2026 223).
 [^21]: Fassung gemäss Ziff. I der V des SBFI vom 11. Dez. 2017, in Kraft seit 1. Febr. 2018 (AS 2018 51).
 [^22]: Fassung gemäss Ziff. I der V des SBFI vom 11. Dez. 2017, in Kraft seit 1. Febr. 2018 (AS 2018 51).
-[^23]: Fassung gemäss Ziff. I der V des SBFI vom 11. Dez. 2017, in Kraft seit 1. Febr. 2018 (AS 2018 51).
-[^24]: SR 412.101.241
-[^25]: Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. Jan. 2026 angepasst (siehe AS 2025 593).
+[^23]: Eingefügt durch Ziff. I der V des SBFI vom 11. Dez. 2017, in Kraft seit 1. Febr. 2018 (AS 2018 51).
+[^24]: Fassung gemäss Ziff. I der V des SBFI vom 11. Dez. 2017, in Kraft seit 1. Febr. 2018 (AS 2018 51).
+[^25]: Fassung gemäss Ziff. I der V des SBFI vom 11. Dez. 2017, in Kraft seit 1. Febr. 2018 (AS 2018 51).
 [^26]: Fassung gemäss Ziff. I der V des SBFI vom 11. Dez. 2017, in Kraft seit 1. Febr. 2018 (AS 2018 51).
-[^27]: Fassung gemäss Ziff. I der V des SBFI vom 11. Dez. 2017, in Kraft seit 1. Febr. 2018 (AS 2018 51).
-[^28]: Fassung gemäss Ziff. I der V des SBFI vom 11. Dez. 2017, in Kraft seit 1. Febr. 2018 (AS 2018 51).
+[^27]: SR 412.101.241
+[^28]: Fassung gemäss Ziff. I der V des SBFI vom 30. April 2026, in Kraft seit 1. Juni 2026 (AS 2026 223).
 [^29]: Fassung gemäss Ziff. I der V des SBFI vom 11. Dez. 2017, in Kraft seit 1. Febr. 2018 (AS 2018 51).
 [^30]: Fassung gemäss Ziff. I der V des SBFI vom 11. Dez. 2017, in Kraft seit 1. Febr. 2018 (AS 2018 51).
-[^31]: SR 172.31
+[^31]: Fassung gemäss Ziff. I der V des SBFI vom 11. Dez. 2017, in Kraft seit 1. Febr. 2018 (AS 2018 51).
 [^32]: Fassung gemäss Ziff. I der V des SBFI vom 11. Dez. 2017, in Kraft seit 1. Febr. 2018 (AS 2018 51).
-[^33]: BBl 1988 I 282
-[^34]: BBl 1988 I 282
+[^33]: Fassung gemäss Ziff. I der V des SBFI vom 11. Dez. 2017, in Kraft seit 1. Febr. 2018 (AS 2018 51).
+[^34]: SR 172.31
+[^35]: Fassung gemäss Ziff. I der V des SBFI vom 11. Dez. 2017, in Kraft seit 1. Febr. 2018 (AS 2018 51).
+[^36]: BBl 1988 I 282
+[^37]: BBl 1988 I 282
