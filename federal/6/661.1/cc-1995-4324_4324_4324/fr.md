@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/4324_4324_4324"
 title: "Ordonnance du 30 août 1995 sur la taxe d'exemption de l'obligation de servir (OTEO)"
 short: "OTEO"
 lang: "fr"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4324_4324_4324/20210101/fr/xml/fedlex-data-admin-ch-eli-cc-1995-4324_4324_4324-20210101-fr-xml-5.xml"
+version: "2026-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4324_4324_4324/20260601/fr/xml/fedlex-data-admin-ch-eli-cc-1995-4324_4324_4324-20260601-fr-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance <br>sur la taxe d’exemption de l’obligation de servir
 
 (OTEO)[^1]
 
-du 30 août 1995 (État le 1<sup>er</sup> janvier 2021)
+du 30 août 1995 (État le 1<sup>er</sup> juin 2026)
 
 Le Conseil fédéral suisse,
 
@@ -408,7 +408,7 @@ L’octroi du congé pour l’étranger est en règle générale différé si l�
 
 <sup>1</sup> Pour les jours de service accomplis dans la protection civile après la fin de l’assujettissement à la taxe, les sous-officiers supérieurs et les officiers de la protection civile obtiennent le remboursement de tout ou partie des taxes.
 
-<sup>2</sup> La preuve des jours de service accomplis est apportée par le livret de service ou le décompte des allocations pour perte de gain.
+<sup>2</sup> La preuve des jours de service accomplis est apportée par les données contenues dans le SIPA ou le décompte des allocations pour perte de gain.[^66]
 
 <sup>3</sup> Le montant du remboursement dépend du nombre de jours de service imputables effectivement accomplis dans la protection civile à compter de l’année suivant la suppression de l’assujettissement à la taxe et jusqu’à la fin de l’obligation de servir dans la protection civile. Les jours de service accomplis en trop pendant les onze ans de l’obligation de servir sont pris en compte pour le remboursement.
 
@@ -426,15 +426,15 @@ L’octroi du congé pour l’étranger est en règle générale différé si l�
 
 <sup>2</sup> Tant que l’assujettissement et les bases de calcul de la taxe ne sont pas déterminés par une décision passée en force, le prononcé administratif ne peut être rendu et le renvoi devant l’autorité chargée de la poursuite pénale ne peut avoir lieu.
 
-<sup>3</sup> Les cantons veillent à ce que les infractions commises par les assujettis absents du pays auxquels un mandat de comparution ne peut être notifié ou qui n’y donnent pas suite puissent être aussi poursuivis et jugés. À défaut de prescriptions à cet effet, les art. 32 et 148 de la loi fédérale du 15 juin 1934 sur la procédure pénale[^66] sont applicables par analogie.
+<sup>3</sup> Les cantons veillent à ce que les infractions commises par les assujettis absents du pays auxquels un mandat de comparution ne peut être notifié ou qui n’y donnent pas suite puissent être aussi poursuivis et jugés. À défaut de prescriptions à cet effet, les art. 32 et 148 de la loi fédérale du 15 juin 1934 sur la procédure pénale[^67] sont applicables par analogie.
 
-###### Art. 56[^67] Recouvrement des amendes
+###### Art. 56[^68] Recouvrement des amendes
 
 Les art. 32*b*, 34, 37 et 38 LTEO et les art. 44, 46, 48, 52 et 53 de la présente ordonnance sont applicables par analogie au recouvrement des amendes prononcées par les autorités administratives.
 
 # Section 9 Décompte avec la Confédération
 
-###### Art. 57[^68]
+###### Art. 57[^69]
 
 <sup>1</sup> Chaque canton remet à l’Administration fédérale des contributions un relevé des comptes de l’année civile écoulée, au plus tard le 10 janvier inclus de l’année en cours, à l’aide du formulaire «état sommaire». Il joint à ce formulaire le rapport annuel et les pièces justificatives qui se rapportent aux taxes qu’il a remboursées et sur lesquelles figurent le nom et l’adresse des destinataires ainsi que le motif et le montant du remboursement.
 
@@ -442,7 +442,7 @@ Les art. 32*b*, 34, 37 et 38 LTEO et les art. 44, 46, 48, 52 et 53 de la présen
 
 # Section 10 Dispositions finales
 
-###### Art. 57a[^69] Dispositions transitoires concernant la modification du 12 août 2020
+###### Art. 57a[^70] Dispositions transitoires concernant la modification du 12 août 2020
 
 <sup>1</sup> Toutes les modifications du 12 août 2020 de la présente ordonnance seront appliquées pour la première fois à l’année d’assujettissement 2021.
 
@@ -452,11 +452,11 @@ Les art. 32*b*, 34, 37 et 38 LTEO et les art. 44, 46, 48, 52 et 53 de la présen
 
 <sup>4</sup> Le remboursement proportionnel de la taxe d’exemption visé à l’art. 54*a* sera accordé pour la première fois aux officiers et aux sous-officiers supérieurs de la protection civile qui, en 2021, seront libérés de l’obligation de servir dans la protection civile, ayant atteint l’âge de 41 ans.
 
-<sup>5</sup> Le remboursement proportionnel est accordé à toutes les personnes dont la durée du service a été prolongée conformément à l’art. 99, al. 3, LPPCi[^70].
+<sup>5</sup> Le remboursement proportionnel est accordé à toutes les personnes dont la durée du service a été prolongée conformément à l’art. 99, al. 3, LPPCi[^71].
 
 ###### Art. 58 Abrogation du droit en vigueur
 
-Le règlement du 20 décembre 1971 sur la taxe d’exemption du service militaire[^71] est abrogé.
+Le règlement du 20 décembre 1971 sur la taxe d’exemption du service militaire[^72] est abrogé.
 
 ###### Art. 59 Entrée en vigueur
 
@@ -527,9 +527,10 @@ La présente ordonnance entre en vigueur le 1<sup>er</sup> janvier 1996; elle es
 [^63]: Nouvelle teneur selon le ch. I de l’O du 14 oct. 2009, en vigueur depuis le 1er janv. 2010 (RO 2009 5259).
 [^64]: Introduit par le ch. I de l’O du 12 août 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 3625).
 [^65]: Introduit par le ch. I de l’O du 12 août 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 3625).
-[^66]: [RS 3 295; RO 1971 777 III ch. 4, 1974 1857 annexe ch. 2, 1978 688 art. 88 ch. 4, 1979 1170, 1992 288 annexe ch. 15 2465 annexe ch. 2, 1993 1993, 1997 2465 appendice ch. 7, 2000 505 ch. I 3 2719 ch. II 3 2725, 2001 118 ch. I 3 3071 ch. II 1 3096 annexe ch. 2 3308, 2003 2133 annexe ch. 9, 2004 1633 ch. I 4, 2005 5685 annexe ch. 19, 2006 1205 annexe ch. 10, 2007 6087, 2008 1607 annexe ch. I 4989 annexe 1 ch. 6 5463 annexe ch. 3, 2009 6605 annexe ch. II 3. RO 2010 1881 annexe 1 ch. I 1]. Voir actuellement le code de procédure pénale suisse du 5 oct. 2007 (RS 312.0).
-[^67]: Nouvelle teneur selon le ch. I de l’O du 14 oct. 2009, en vigueur depuis le 1er janv. 2010 (RO 2009 5259).
+[^66]: Nouvelle teneur selon l’annexe ch. 8 de l’O du 1er avr. 2026, en vigueur depuis le 1er juin 2026 (RO 2026 174).
+[^67]: [RS 3 295; RO 1971 777 III ch. 4, 1974 1857 annexe ch. 2, 1978 688 art. 88 ch. 4, 1979 1170, 1992 288 annexe ch. 15 2465 annexe ch. 2, 1993 1993, 1997 2465 appendice ch. 7, 2000 505 ch. I 3 2719 ch. II 3 2725, 2001 118 ch. I 3 3071 ch. II 1 3096 annexe ch. 2 3308, 2003 2133 annexe ch. 9, 2004 1633 ch. I 4, 2005 5685 annexe ch. 19, 2006 1205 annexe ch. 10, 2007 6087, 2008 1607 annexe ch. I 4989 annexe 1 ch. 6 5463 annexe ch. 3, 2009 6605 annexe ch. II 3. RO 2010 1881 annexe 1 ch. I 1]. Voir actuellement le code de procédure pénale suisse du 5 oct. 2007 (RS 312.0).
 [^68]: Nouvelle teneur selon le ch. I de l’O du 14 oct. 2009, en vigueur depuis le 1er janv. 2010 (RO 2009 5259).
-[^69]: Introduit par le ch. I de l’O du 12 août 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 3625).
-[^70]: RS 520.1
-[^71]: [RO 1972 6, 1979 1740, 1983 1649, 1992 1337]
+[^69]: Nouvelle teneur selon le ch. I de l’O du 14 oct. 2009, en vigueur depuis le 1er janv. 2010 (RO 2009 5259).
+[^70]: Introduit par le ch. I de l’O du 12 août 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 3625).
+[^71]: RS 520.1
+[^72]: [RO 1972 6, 1979 1740, 1983 1649, 1992 1337]

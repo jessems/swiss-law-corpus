@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/4324_4324_4324"
 title: "Verordnung vom 30. August 1995 über die Wehrpflichtersatzabgabe (WPEV)"
 short: "WPEV"
 lang: "de"
-version: "2021-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4324_4324_4324/20210101/de/xml/fedlex-data-admin-ch-eli-cc-1995-4324_4324_4324-20210101-de-xml-5.xml"
+version: "2026-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4324_4324_4324/20260601/de/xml/fedlex-data-admin-ch-eli-cc-1995-4324_4324_4324-20260601-de-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung <br>über die Wehrpflichtersatzabgabe
 
 (WPEV)<sup>[^1]</sup>
 
-vom 30. August 1995 (Stand am 1. Januar 2021)
+vom 30. August 1995 (Stand am 1. Juni 2026)
 
 Der Schweizerische Bundesrat,
 
@@ -408,7 +408,7 @@ Die Erteilung des Auslandurlaubes ist in der Regel aufzuschieben, wenn der Wehrp
 
 <sup>1</sup> Höhere Unteroffiziere und Offiziere des Zivilschutzes erhalten für die nach der Ersatzpflicht geleisteten Schutzdiensttage einen Teil oder alle Ersatzabgaben zurückerstattet.
 
-<sup>2</sup> Als Ausweis der geleisteten Diensttage gelten das Dienstbüchlein oder die EO-Abrechnungen.
+<sup>2</sup> Als Ausweis der geleisteten Diensttage gelten die im PISA enthaltenen Daten oder die EO-Abrechnungen.[^70]
 
 <sup>3</sup> Die Höhe der Rückerstattung ist abhängig von den effektiv absolvierten und anrechenbaren Schutzdiensttagen ab dem Folgejahr des Wegfalls der Ersatzpflicht bis zum Ende der Schutzdienstpflicht. Zu viel geleistete Schutzdiensttage aus den elf Jahren Ersatzpflicht werden bei der Rückerstattung berücksichtigt.
 
@@ -426,15 +426,15 @@ Die Erteilung des Auslandurlaubes ist in der Regel aufzuschieben, wenn der Wehrp
 
 <sup>2</sup> Der Erlass einer Strafverfügung und die Überweisung an die Strafverfolgungsbehörde unterbleiben, bis über die Ersatzpflicht und die Bemessung der Ersatzabgabe eine rechtskräftige Verfügung oder Entscheidung vorliegt.
 
-<sup>3</sup> Die Kantone sorgen dafür, dass auch die Widerhandlungen landesabwesender Ersatzpflichtiger, denen eine Vorladung nicht zugestellt werden kann oder die dieser Vorladung keine Folge geben, verfolgt und beurteilt werden können. Fehlen entsprechende Vorschriften, so sind die Artikel 32 und 148 des Bundesgesetzes vom 15. Juni 1934[^70] ber die Bundesstrafrechtspflege[^71] sinngemäss anwendbar.
+<sup>3</sup> Die Kantone sorgen dafür, dass auch die Widerhandlungen landesabwesender Ersatzpflichtiger, denen eine Vorladung nicht zugestellt werden kann oder die dieser Vorladung keine Folge geben, verfolgt und beurteilt werden können. Fehlen entsprechende Vorschriften, so sind die Artikel 32 und 148 des Bundesgesetzes vom 15. Juni 1934[^71] ber die Bundesstrafrechtspflege[^72] sinngemäss anwendbar.
 
-###### Art. 56[^72] Bezug von Bussen
+###### Art. 56[^73] Bezug von Bussen
 
 Für den Bezug der von den Verwaltungsbehörden verhängten Bussen gelten die Artikel 32*b*, 34, 37 und 38 WPEG sowie die Artikel 44, 46, 48, 52 und 53 dieser Verordnung sinngemäss.
 
 # 9. Abschnitt: Abrechnung mit dem Bund
 
-###### Art. 57[^73]
+###### Art. 57[^74]
 
 <sup>1</sup> Jeder Kanton reicht der Eidgenössischen Steuerverwaltung auf dem Formular «Generalausweis» bis zum 10. Januar eine Abrechnung über das abgelaufene Kalenderjahr ein. Dem Generalausweis legt der Kanton den Jahresbericht und die Belege über die von ihm zurückerstatteten Ersatzabgaben bei, aus denen die Namen und Adressen der Empfänger sowie der Grund und der Betrag der Rückerstattung ersichtlich sind.
 
@@ -442,7 +442,7 @@ Für den Bezug der von den Verwaltungsbehörden verhängten Bussen gelten die Ar
 
 # 10. Abschnitt: Schlussbestimmungen
 
-###### Art. 57a[^74] Übergangsbestimmungen zur Änderung vom 12. August 2020
+###### Art. 57a[^75] Übergangsbestimmungen zur Änderung vom 12. August 2020
 
 <sup>1</sup> Die Änderungen vom 12. August 2020 dieser Verordnung werden erstmals auf das Ersatzjahr 2021 angewendet.
 
@@ -452,11 +452,11 @@ Für den Bezug der von den Verwaltungsbehörden verhängten Bussen gelten die Ar
 
 <sup>4</sup> Die anteilsmässige Rückerstattung von Ersatzabgaben nach Artikel 54*a* wird erstmals denjenigen höheren Unteroffizieren und Offizieren des Zivilschutzes gewährt, die im Jahr 2021 in ihrem 41. Altersjahr aus der Schutzdienstpflicht entlassen werden.
 
-<sup>5</sup> Die anteilsmässige Rückerstattung wird allen Personen gewährt, deren Dienstzeit gemäss Artikel 99 Absatz 3 BZG[^75] verlängert wurde
+<sup>5</sup> Die anteilsmässige Rückerstattung wird allen Personen gewährt, deren Dienstzeit gemäss Artikel 99 Absatz 3 BZG[^76] verlängert wurde
 
 ###### Art. 58 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 20. Dezember 1971[^76] über den Militärpflichtersatz wird aufgehoben.
+Die Verordnung vom 20. Dezember 1971[^77] über den Militärpflichtersatz wird aufgehoben.
 
 ###### Art. 59 Inkrafttreten
 
@@ -531,10 +531,11 @@ Diese Verordnung tritt am 1. Januar 1996 in Kraft und ist erstmals auf das Ersat
 [^67]: Fassung gemäss Ziff. I der V vom 14. Okt. 2009, in Kraft seit 1. Jan. 2010 (AS 2009 5259).
 [^68]: Eingefügt durch Ziff. I der V vom 12. Aug. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 3625).
 [^69]: Eingefügt durch Ziff. I der V vom 12. Aug. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 3625).
-[^70]: [BS 3 303; AS 1971 777 Ziff. III 4, 1974 1857 Anhang Ziff. 2, 1978 688 Art. 88 Ziff. 4, 1979 1170, 1992 288 Anhang Ziff. 15 2465 Anhang Ziff. 2, 1993 1993, 1997 2465 Anhang Ziff. 7, 2000 505 Ziff. I 3 2719 Ziff. II 3 2725 Ziff. II, 2001 118 Ziff. I 3 3071 Ziff. II 1 3096 Anhang Ziff. 2 3308, 2003 2133 Anhang Ziff. 9, 2004 1633 Ziff. I 4, 2005 5685 Anhang Ziff. 19, 2006 1205 Anhang Ziff. 10, 2007 6087, 2008 1607 Anhang Ziff. 1 4989 Anhang 1 Ziff. 6 5463 Anhang Ziff. 3, 2009 6605 Anhang Ziff. II 3. AS 2010 1881 Anhang 1 Ziff. I 1]. Siehe heute: die Strafprozessordnung vom 5. Okt. 2007 (SR 312.0).
-[^71]: SR 312.0
-[^72]: Fassung gemäss Ziff. I der V vom 14. Okt. 2009, in Kraft seit 1. Jan. 2010 (AS 2009 5259).
+[^70]: Fassung gemäss Anhang Ziff. 8 der V vom 1. April 2026, in Kraft seit 1. Juni 2026 (AS 2026 174).
+[^71]: [BS 3 303; AS 1971 777 Ziff. III 4, 1974 1857 Anhang Ziff. 2, 1978 688 Art. 88 Ziff. 4, 1979 1170, 1992 288 Anhang Ziff. 15 2465 Anhang Ziff. 2, 1993 1993, 1997 2465 Anhang Ziff. 7, 2000 505 Ziff. I 3 2719 Ziff. II 3 2725 Ziff. II, 2001 118 Ziff. I 3 3071 Ziff. II 1 3096 Anhang Ziff. 2 3308, 2003 2133 Anhang Ziff. 9, 2004 1633 Ziff. I 4, 2005 5685 Anhang Ziff. 19, 2006 1205 Anhang Ziff. 10, 2007 6087, 2008 1607 Anhang Ziff. 1 4989 Anhang 1 Ziff. 6 5463 Anhang Ziff. 3, 2009 6605 Anhang Ziff. II 3. AS 2010 1881 Anhang 1 Ziff. I 1]. Siehe heute: die Strafprozessordnung vom 5. Okt. 2007 (SR 312.0).
+[^72]: SR 312.0
 [^73]: Fassung gemäss Ziff. I der V vom 14. Okt. 2009, in Kraft seit 1. Jan. 2010 (AS 2009 5259).
-[^74]: Eingefügt durch Ziff. I der V vom 12. Aug. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 3625).
-[^75]: SR 520.1
-[^76]: [AS 1972 6, 1979 1740, 1983 1649, 1992 1337]
+[^74]: Fassung gemäss Ziff. I der V vom 14. Okt. 2009, in Kraft seit 1. Jan. 2010 (AS 2009 5259).
+[^75]: Eingefügt durch Ziff. I der V vom 12. Aug. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 3625).
+[^76]: SR 520.1
+[^77]: [AS 1972 6, 1979 1740, 1983 1649, 1992 1337]
