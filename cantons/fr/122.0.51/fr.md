@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.0.51"
 title: "Verordnung über die Information über die Tätigkeit des Staatsrats und der Kantonsverwaltung"
 lang: "fr"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/213771/fr"
+version: "2026-06-01"
+source: "https://www.lexfind.ch/tolv/260450/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4338"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 122.0.51
 Ordonnance relative à l'information sur les activités du
 Conseil d'Etat et de l'administration (OInf)
-du 14.12.2010 (version entrée en vigueur le 01.01.2022)
+du 14.12.2010 (version entrée en vigueur le 01.06.2026)
 
 Le Conseil d'Etat du canton de Fribourg
 Vu la loi du 9 septembre 2009 sur l'information et l'accès aux documents
@@ -124,6 +124,8 @@ sites Internet et veille au respect des directives en la matière;
 f)
 il établit l'index des thèmes et mots clés destiné à faciliter la recherche
 sur les sites Internet et assure, dans la mesure du possible, la coordination avec le Portail suisse;
+f1) il fournit aux Directions et à leurs unités des prestations en matière
+d'impression, de reproduction et d'édition de documents;
 g) il exerce les autres fonctions qui lui sont confiées par la présente ordonnance.
 2
 D'autres tâches peuvent lui être attribuées, notamment dans le domaine de
@@ -210,10 +212,11 @@ Elle édicte au besoin des directives relatives à la protection des données pe
 Elle reçoit en outre, pour préavis, tous les projets prévoyant la diffusion sur
 un site Internet de données personnelles sensibles.
 2
+2.1
 
 Information par les médias
+En général
 
-2.1 En général
 Art. 12
 Transmission des informations
 1
@@ -549,7 +552,7 @@ Art. 35
 
 Organisation et gestion des sites – Système de gestion du contenu
 1
-Le processus de création, de maintenance et de mise à jour des sites est administré à l'aide d'un système informatique de gestion du contenu (CMS) centralisé, qui garantit une identité structurelle et visuelle.
+Le processus de création, de maintenance et de mise à jour des sites est ad ministré à l'aide d'un système informatique de gestion du contenu (CMS) centralisé, qui garantit une identité structurelle et visuelle.
 2
 Ne sont pas soumises à l'obligation d'administrer leur site à l'aide du CMS:
 a) les entités qui ne sont pas concernées par les exigences relatives à
@@ -687,11 +690,13 @@ Elément touché
 31.01.2022
 31.01.2022
 31.01.2022
+26.05.2026
 
 Acte
 Art. 11
 Art. 11 al. 1
 Art. 31 al. 1
+Art. 6 al. 1, f1)
 
 Type de
 modification
@@ -699,6 +704,7 @@ acte de base
 titre modifié
 modifié
 modifié
+introduit
 
 Entrée en
 vigueur
@@ -706,12 +712,14 @@ vigueur
 01.01.2022
 01.01.2022
 01.01.2022
+01.06.2026
 
 Source (ROF depuis 2002)
 
 Entrée en
 vigueur
 01.01.2011
+01.06.2026
 01.01.2022
 01.01.2022
 01.01.2022
@@ -722,10 +730,12 @@ Source (ROF depuis 2002)
 2022_010
 2022_010
 2022_010
+2026_039
 
 Tableau des modifications – Par article
 Elément touché
 Acte
+Art. 6 al. 1, f1)
 Art. 11
 Art. 11 al. 1
 Art. 31 al. 1
@@ -733,12 +743,14 @@ Art. 31 al. 1
 Type de
 modification
 acte de base
+introduit
 titre modifié
 modifié
 modifié
 
 Adoption
 14.12.2010
+26.05.2026
 31.01.2022
 31.01.2022
 31.01.2022
@@ -746,6 +758,7 @@ Adoption
 15
 
 2010_143
+2026_039
 2022_010
 2022_010
 2022_010

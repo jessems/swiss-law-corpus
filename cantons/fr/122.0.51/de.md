@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.0.51"
 title: "Verordnung über die Information über die Tätigkeit des Staatsrats und der Kantonsverwaltung"
 lang: "de"
-version: "2022-01-01"
-source: "https://www.lexfind.ch/tolv/213771/de"
+version: "2026-06-01"
+source: "https://www.lexfind.ch/tolv/260450/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4338"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 122.0.51
 Verordnung über die Information über die Tätigkeit des
 Staatsrats und der Kantonsverwaltung (InfoV)
-vom 14.12.2010 (Fassung in Kraft getreten am 01.01.2022)
+vom 14.12.2010 (Fassung in Kraft getreten am 01.06.2026)
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf das Gesetz vom 9. September 2009 über die Information und den
@@ -121,6 +121,8 @@ werden.
 f)
 Es erstellt den Index mit den Themen und Suchwörtern, mit denen die
 Suche auf Internet vereinfacht wird, und stellt so weit möglich die Koordination mit dem Schweizer Portal sicher.
+f1) Es erbringt für die Direktionen und ihre Einheiten Dienstleistungen im
+Bereich des Drucks, der Reproduktion und der Herausgabe von Dokumenten.
 g) Es übt die übrigen Funktionen aus, die ihm in dieser Verordnung übertragen werden.
 2
 Es können ihm, insbesondere auf dem Gebiet der internen Information, weitere Aufgaben zugewiesen werden.
@@ -139,7 +141,6 @@ c) Sie gewährleisten die Koordination mit der Staatskanzlei und wenn nötig mit
 3
 Ausserdem nehmen sie die Aufgaben wahr, die ihnen beim Zugang zu den
 Dokumenten übertragen werden.
-
 3
 
 122.0.51
@@ -624,7 +625,10 @@ Die Verwaltungseinheiten geben den Benützerinnen und Benützern die nötigen Au
 2
 Sie verbreiten diese Auskünfte auf angemessene Weise und organisieren
 sich so, dass sie schnell und vollständig zusätzliche Fragen beantworten können.
-4 Schlussbestimmungen
+4
+
+Schlussbestimmungen
+
 Art. 41
 Aufhebung bisherigen Rechts
 1
@@ -654,39 +658,46 @@ Beschluss
 31.01.2022
 31.01.2022
 31.01.2022
+26.05.2026
 
 Berührtes Element
 Erlass
 Art. 11
 Art. 11 Abs. 1
 Art. 31 Abs. 1
+Art. 6 Abs. 1, f1)
 
 Änderungstyp
 Grunderlass
 Titel geändert
 geändert
 geändert
+eingefügt
 
 Inkrafttreten
 01.01.2011
 01.01.2022
 01.01.2022
 01.01.2022
+01.06.2026
 
 Quelle (ASF seit 2002)
 2010_143
 2022_010
 2022_010
 2022_010
+2026_039
 
 Inkrafttreten
 01.01.2011
+01.06.2026
 01.01.2022
 01.01.2022
 01.01.2022
 
 Quelle (ASF seit 2002)
 2010_143
+2026_039
 2022_010
 2022_010
 2022_010
@@ -694,18 +705,21 @@ Quelle (ASF seit 2002)
 Änderungstabelle – Nach Artikel
 Berührtes Element
 Erlass
+Art. 6 Abs. 1, f1)
 Art. 11
 Art. 11 Abs. 1
 Art. 31 Abs. 1
 
 Änderungstyp
 Grunderlass
+eingefügt
 Titel geändert
 geändert
 geändert
 
 Beschluss
 14.12.2010
+26.05.2026
 31.01.2022
 31.01.2022
 31.01.2022
