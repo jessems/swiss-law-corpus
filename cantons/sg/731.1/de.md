@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "731.1"
 title: "Planungs- und Baugesetz"
 lang: "de"
-version: "2026-01-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/731.1/versions/3797/show_as_json"
+version: "2026-06-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/731.1/versions/3910/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15243"
 format: "lexwork"
 ---
@@ -15,11 +15,11 @@ Planungs- und Baugesetz
 
 (PBG)
 
-vom 05.07.2016 (Stand 01.01.2026)
+vom 05.07.2016 (Stand 01.06.2026)
 
 Der Kantonsrat des Kantons St.Gallen
 
-hat von der Botschaft der Regierung vom 30. Juni 2015[^1] Kenntnis genommen und
+hat von der Botschaft der Regierung vom 11. August 2015[^1] Kenntnis genommen und
 
 erlässt
 
@@ -1605,11 +1605,11 @@ als Gesetz:[^2]
 
 ###### Art. 175 c) Rahmennutzungspläne
 
-<sup>1</sup> Zonenpläne und Baureglemente der politischen Gemeinden werden innert zehn Jahren seit Vollzugsbeginn dieses Erlasses im ordentlichen Verfahren an das neue Recht angepasst.
+<sup>1</sup> Die an das neue Recht angepassten Rahmennutzungspläne der politischen Gemeinde werden innert zwölf Jahren seit Vollzugsbeginn dieses Erlasses nach Art. 41 Abs. 1 dieses Erlasses öffentlich aufgelegt. Die Regierung kann diese Frist für einzelne politische Gemeinden auf begründetes schriftliches Gesuch hin einmalig um höchstens ein Jahr verlängern. Das Gesuch enthält einen verbindlichen Zeitplan und wird wenigstens ein halbes Jahr vor Ablauf der Frist gestellt. Das Gesuch wird durch die politische Gemeinde öffentlich bekannt gemacht.\*
 
-<sup>2</sup> Nach Ablauf der Frist kann die Regierung anstelle und auf Kosten der politischen Gemeinde notwendige Anpassungen von Rahmennutzungsplänen der politischen Gemeinde beschliessen. Die Bestimmungen über das Verfahren für den Erlass der kantonalen Sondernutzungspläne werden sachgemäss angewendet.
+<sup>2</sup> Nach Ablauf der Frist beschliesst die Regierung anstelle und auf Kosten der politischen Gemeinde notwendige Anpassungen von Rahmennutzungsplänen der politischen Gemeinde. Die Bestimmungen über das Verfahren für den Erlass der kantonalen Sondernutzungspläne werden sachgemäss angewendet.\*
 
-<sup>3</sup> Formale Anpassungen an das neue Recht kann der Rat der politischen Gemeinde ohne öffentliche Auflage und fakultatives Referendum beschliessen. Der Beschluss ist öffentlich bekannt zu machen.
+<sup>3</sup> Formale Anpassungen an das neue Recht kann der Rat der politischen Gemeinde ohne öffentliche Auflage und fakultatives Referendum beschliessen. Der Beschluss wird öffentlich bekannt gemacht.\*
 
 ###### Art. 175a\* c<sup>bis</sup>) sachgemässe Anwendung von Bestimmungen des Gesetzes über die Raumplanung und das öffentliche Baurecht (Baugesetz) vom 6. Juni 1972
 
@@ -1617,7 +1617,18 @@ als Gesetz:[^2]
 
 - a) kommunale Rahmennutzungspläne, die noch nicht an diesen Erlass angepasst worden sind;
 - b) Änderungen der Rahmennutzungsplanung jener politischen Gemeinden, deren Rahmennutzungsplan noch nicht an diesen Erlass angepasst worden ist;
-- c) Sondernutzungspläne wie Überbauungs-, Gestaltungs-, Deponie- und Abbaupläne, die unter Geltung des Baugesetzes vom 6. Juni 1972 erlassen und nicht an diesen Erlass angepasst worden sind.
+- c)\* Sondernutzungspläne wie Überbauungs-, Gestaltungs-, Deponie- und Abbaupläne, die unter Geltung des Baugesetzes vom 6. Juni 1972 erlassen und nicht an diesen Erlass angepasst worden sind;
+- d)\* Erlass und Änderungen von Sondernutzungsplänen jener politischen Gemeinden, deren Rahmennutzungsplan nach diesem Erlass erst nach der Genehmigung des Sondernutzungsplans durch die zuständige kantonale Stelle genehmigt wird.
+
+###### Art. 175b\* c<sup>ter</sup>) Sondernutzungspläne
+
+<sup>1</sup> Sondernutzungspläne nach diesem Erlass, die sowohl mit dem an diesen Erlass angepassten Rahmennutzungsplan als auch mit dem auf der Grundlage des Baugesetzes vom 6. Juni 1972 in der Fassung vor Vollzugsbeginn dieses Erlasses erlassenen Rahmennutzungsplan vereinbar sind, können ab Beginn der öffentlichen Auflage des an diesen Erlass angepassten Rahmennutzungsplans aufgelegt und in Vollzug gesetzt werden. Solche Sondernutzungspläne unterstehen dem fakultativen Referendum.
+
+<sup>2</sup> Der Rat der politischen Gemeinde kann beschliessen, dass ein Sondernutzungsplan, der unter Geltung des auf der Grundlage des Baugesetzes vom 6. Juni 1972 in der Fassung vor Vollzugsbeginn dieses Erlasses erlassenen Rahmennutzungsplans beschlossen wurde, unter die Regelung nach Abs. 1 dieser Bestimmung fällt und die laufenden Verfahren weitergeführt werden, wenn der Sondernutzungsplan bei Genehmigung des an diesen Erlass angepassten Rahmennutzungsplans noch nicht genehmigt und mit diesem ebenfalls vereinbar ist.
+
+<sup>3</sup> Sondernutzungspläne nach diesem Erlass, die lediglich mit dem an diesen Erlass angepassten Rahmennutzungsplan vereinbar sind, können ab Beginn der öffentlichen Auflage des Rahmennutzungsplans aufgelegt und genehmigt, aber erst mit Vollzugsbeginn des angepassten Rahmennutzungsplans in Vollzug gesetzt werden.
+
+<sup>4</sup> Formale Anpassungen an das neue Recht kann der Rat der politischen Gemeinde ohne öffentliche Auflage beschliessen. Der Beschluss wird öffentlich bekannt gemacht.
 
 ###### Art. 176 d) Schutzinventare
 
@@ -1695,7 +1706,13 @@ nGS 2017-049
 | Art. 157, Abs. 1<sup>bis</sup> | eingefügt | 2022-045 | 09.08.2022 | 01.10.2022 |
 | Art. 157a | eingefügt | 2023-004 | 15.11.2022 | 01.03.2023 |
 | Art. 162, Abs. 1, d) | geändert | 2017-059 | 15.08.2017 | 01.01.2018 |
+| Art. 175, Abs. 1 | geändert | 2026-019 | 28.04.2026 | 01.06.2026 |
+| Art. 175, Abs. 2 | geändert | 2026-019 | 28.04.2026 | 01.06.2026 |
+| Art. 175, Abs. 3 | geändert | 2026-019 | 28.04.2026 | 01.06.2026 |
 | Art. 175a | eingefügt | 2020-065 | 21.07.2020 | 01.09.2020 |
+| Art. 175a, Abs. 1, c) | geändert | 2026-019 | 28.04.2026 | 01.06.2026 |
+| Art. 175a, Abs. 1, d) | eingefügt | 2026-019 | 28.04.2026 | 01.06.2026 |
+| Art. 175b | eingefügt | 2026-019 | 28.04.2026 | 01.06.2026 |
 
 # \* Änderungstabelle - Nach Erlassdatum
 
@@ -1759,8 +1776,14 @@ nGS 2017-049
 | 15.11.2022 | 01.03.2023 | Art. 122, Abs. 4 | eingefügt | 2023-004 |
 | 15.11.2022 | 01.03.2023 | Art. 157a | eingefügt | 2023-004 |
 | 29.07.2025 | 01.01.2026 | Art. 6, Abs. 4 | eingefügt | 2025-034 |
+| 28.04.2026 | 01.06.2026 | Art. 175, Abs. 1 | geändert | 2026-019 |
+| 28.04.2026 | 01.06.2026 | Art. 175, Abs. 2 | geändert | 2026-019 |
+| 28.04.2026 | 01.06.2026 | Art. 175, Abs. 3 | geändert | 2026-019 |
+| 28.04.2026 | 01.06.2026 | Art. 175a, Abs. 1, c) | geändert | 2026-019 |
+| 28.04.2026 | 01.06.2026 | Art. 175a, Abs. 1, d) | eingefügt | 2026-019 |
+| 28.04.2026 | 01.06.2026 | Art. 175b | eingefügt | 2026-019 |
 
-[^1]: ABl 2015, 2399 ff.
+[^1]: ABl 2015, 2399 ff. Im ursprünglichen Erlasstext war fälschlicherweise der 30. Juni 2015 als Beschlussdatum der Regierung aufgeführt. Dieses Versehen wurde am 7. Mai 2026 formlos berichtigt.
 [^2]: Abgekürzt PBG. Vom Kantonsrat erlassen am 27. April 2016; nach unbenützter Referendumsfrist rechtsgültig geworden am 5.Juli 2016; in Vollzug ab 1. Oktober 2017.
 [^3]: sGS 735.1.
 [^4]: sGS 735.1, Art. 41 ff.
