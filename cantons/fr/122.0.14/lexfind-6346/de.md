@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.0.14"
 title: "Verordnung über das Corporate Design des Staates Freiburg"
 lang: "de"
-version: "2025-01-01"
-source: "https://www.lexfind.ch/tolv/249117/de"
+version: "2026-06-01"
+source: "https://www.lexfind.ch/tolv/260455/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6346"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 122.0.14
 Verordnung über das Corporate Design des Staates
 Freiburg (CDV)
-vom 06.12.2011 (Fassung in Kraft getreten am 01.01.2025)
+vom 06.12.2011 (Fassung in Kraft getreten am 01.06.2026)
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf Artikel 70 des Gesetzes vom 16. Oktober 2001 über die Organisation des Staatsrats und der Verwaltung (SVOG);
@@ -139,8 +139,14 @@ Designs in ihrer Direktion.
 Ausserdem sind mit der Anwendung des Corporate Designs beauftragt:
 a) das Amt für Informatik und Telekommunikation, bei der Informatik;
 b) das Hochbauamt, bei der Gebäudebeschriftung;
-c) das Amt für Drucksachen und Material (DMA), bei den Veröffentlichungen, beim Kauf von Material und bei den Drucksachen.
-
+c) das Büro für Information und die kantonale Lehrmittelverwaltung
+(KLV), bei den Veröffentlichungen und bei den Drucksachen.
+Art. 8
+Anschaffung und Bestellung von Material und Drucksachen
+1
+Die Verwaltungseinheiten wenden sich an das Büro für Information, wenn
+sie Drucksachen bestellen, welche die Anforderungen der Grafikcharta erfüllen müssen (Dokumente, die serienmässig produziert werden und die nicht in
+der Verwaltungseinheit hergestellt werden können, einschliesslich die Gestaltung und das Grafikdesign).
 1)
 
 Grafische Darstellung: siehe Anhang 1.
@@ -151,13 +157,12 @@ Grafische Darstellung: siehe Anhang 1.
 
 Corporate Design des Staates Freiburg – V
 
-Art. 8
-Anschaffung und Bestellung von Material und Drucksachen
-1
-Die Verwaltungseinheiten wenden sich an das DMA, wenn sie Material anschaffen wollen, das den Anforderungen der Grafikcharta genügt, oder wenn
-sie Drucksachen bestellen (Dokumente, die serienmässig produziert werden
-oder besondere Anforderungen in Bezug auf ihre Gestaltung stellen und deshalb nicht in der Verwaltungseinheit hergestellt werden können). Das DMA
-kann Arbeiten an private Unternehmen vergeben.
+Die Anschaffung von Material, das diese Anforderungen erfüllt, erfolgt
+durch die KLV in Absprache mit dem Büro für Information.
+3
+Das Büro für Information kann Arbeiten an private Unternehmen vergeben.
+2
+
 Art. 9
 Leistungen Dritter
 1
@@ -185,6 +190,9 @@ Verpflichtung zur Nutzung der Marken bei staatlicher Unterstützung
 1
 Die Gewährung einer staatlichen Unterstützung für Projekte oder Aktivitäten, die ausserhalb oder innerhalb des Kantons zu dessen Ausstrahlung in den
 Bereichen Wirtschaft, Kultur, Sport oder Soziales beitragen, kann davon abhängig gemacht werden, dass bei diesen Projekten oder Aktivitäten die Marken «FRIBOURG» und «FREIBURG» verwendet und hervorgehoben werden.
+2
+Erfolgt die Unterstützung in Form einer Subvention, so kann deren Gewährung mit einer Auflage für die Verwendung dieser Marken einhergehen,
+wenn die Kriterien nach Absatz 1 erfüllt sind.
 
 4
 
@@ -192,14 +200,11 @@ Bereichen Wirtschaft, Kultur, Sport oder Soziales beitragen, kann davon abhängi
 
 Corporate Design des Staates Freiburg – V
 
-Erfolgt die Unterstützung in Form einer Subvention, so kann deren Gewährung mit einer Auflage für die Verwendung dieser Marken einhergehen,
-wenn die Kriterien nach Absatz 1 erfüllt sind.
-3
 Das Organ, das über die Unterstützung entscheidet, ist dafür zuständig, zu
 beurteilen, ob das betreffende Projekt oder die betreffende Aktivität die Kriterien nach Absatz 1 erfüllt und ob die darin festgelegte Massnahme zweckmässig ist; die Richtlinien nach Artikel 9a Abs. 3 bleiben vorbehalten.
 4
 Die Verpflichtung, die Marken «FRIBOURG» und «FREIBURG» hervorzuheben, ersetzt für betroffene Dritte nicht den Hinweis auf die staatliche Unterstützung mit den üblichen Mitteln.
-2
+3
 
 Art. 9c
 Verwendung der Marken durch staatliche Organe
@@ -233,18 +238,17 @@ Aufhebung bisherigen Rechts
 1
 Der Beschluss vom 13. Dezember 1994 über den Kopf des Briefpapiers der
 Organe der Kantonsverwaltung wird aufgehoben.
-
+Art. 12
+Änderung bisherigen Rechts
+1
+Der Beschluss vom 18. November 1985 über die Stellung und die Aufgaben
+des Amts für Drucksachen und Material (SGF 122.21.61) wird wie folgt geändert:
 5
 
 122.0.14
 
 Corporate Design des Staates Freiburg – V
 
-Art. 12
-Änderung bisherigen Rechts
-1
-Der Beschluss vom 18. November 1985 über die Stellung und die Aufgaben
-des Amts für Drucksachen und Material (SGF 122.21.61) wird wie folgt geändert:
 ...
 Art. 13
 Inkrafttreten
@@ -281,6 +285,10 @@ Beschluss
 03.12.2024
 03.12.2024
 03.12.2024
+26.05.2026
+26.05.2026
+26.05.2026
+26.05.2026
 
 Berührtes Element
 Erlass
@@ -301,6 +309,10 @@ Art. 9b
 Art. 9c
 Art. 9d
 Abschnitt 4
+Art. 7 Abs. 2, c)
+Art. 8 Abs. 1
+Art. 8 Abs. 2
+Art. 8 Abs. 3
 
 Änderungstyp
 Grunderlass
@@ -321,6 +333,10 @@ eingefügt
 eingefügt
 eingefügt
 eingefügt
+geändert
+geändert
+eingefügt
+eingefügt
 
 Inkrafttreten
 01.01.2012
@@ -341,6 +357,10 @@ Inkrafttreten
 01.01.2025
 01.01.2025
 01.01.2025
+01.06.2026
+01.06.2026
+01.06.2026
+01.06.2026
 
 Quelle (ASF seit 2002)
 2011_140
@@ -361,6 +381,10 @@ Quelle (ASF seit 2002)
 2024_101
 2024_101
 2024_101
+2026_039
+2026_039
+2026_039
+2026_039
 
 Inkrafttreten
 01.01.2012
@@ -375,7 +399,10 @@ Inkrafttreten
 01.01.2025
 01.01.2025
 01.01.2025
-01.01.2025
+01.06.2026
+01.06.2026
+01.06.2026
+01.06.2026
 01.01.2025
 01.01.2025
 01.01.2025
@@ -395,7 +422,10 @@ Quelle (ASF seit 2002)
 2024_101
 2024_101
 2024_101
-2024_101
+2026_039
+2026_039
+2026_039
+2026_039
 2024_101
 2024_101
 2024_101
@@ -416,12 +446,15 @@ Art. 3 Abs. 1, l)
 Art. 3 Abs. 1, m)
 Art. 3 Abs. 3
 Abschnitt 2
+Art. 7 Abs. 2, c)
+Art. 8 Abs. 1
+Art. 8 Abs. 2
+Art. 8 Abs. 3
 Abschnitt 3
 Art. 9a
 Art. 9b
 Art. 9c
 Art. 9d
-Abschnitt 4
 
 Änderungstyp
 Grunderlass
@@ -435,6 +468,9 @@ geändert
 eingefügt
 eingefügt
 eingefügt
+eingefügt
+geändert
+geändert
 eingefügt
 eingefügt
 eingefügt
@@ -456,7 +492,10 @@ Beschluss
 03.12.2024
 03.12.2024
 03.12.2024
-03.12.2024
+26.05.2026
+26.05.2026
+26.05.2026
+26.05.2026
 03.12.2024
 03.12.2024
 03.12.2024
@@ -464,6 +503,24 @@ Beschluss
 03.12.2024
 
 7
+
+122.0.14
+
+Corporate Design des Staates Freiburg – V
+Berührtes Element
+Abschnitt 4
+
+Änderungstyp
+eingefügt
+
+Beschluss
+03.12.2024
+
+8
+
+Inkrafttreten Quelle (ASF seit 2002)
+01.01.2025
+2024_101
 
 Corporate Design des Staates Freiburg – V
 

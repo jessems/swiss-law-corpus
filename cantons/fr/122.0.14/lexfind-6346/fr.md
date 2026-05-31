@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.0.14"
 title: "Verordnung über das Corporate Design des Staates Freiburg"
 lang: "fr"
-version: "2025-01-01"
-source: "https://www.lexfind.ch/tolv/249117/fr"
+version: "2026-06-01"
+source: "https://www.lexfind.ch/tolv/260455/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6346"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 122.0.14
 Ordonnance relative à l'identité visuelle de l'Etat de
 Fribourg (OIV)
-du 06.12.2011 (version entrée en vigueur le 01.01.2025)
+du 06.12.2011 (version entrée en vigueur le 01.06.2026)
 
 Le Conseil d'Etat du canton de Fribourg
 Vu l'article 70 de la loi du 16 octobre 2001 sur l'organisation du Conseil
@@ -146,8 +146,8 @@ Sont en outre chargés de la mise en œuvre de l'identité visuelle:
 a) le Service de l'informatique et des télécommunications, dans le domaine
 informatique;
 b) le Service des bâtiments, dans le domaine de la signalétique des bâtiments;
-c) le Service d'achat du matériel et des imprimés (SAMI), dans le domaine
-des publications, de l'achat du matériel et des imprimés.
+c) le Bureau de l'information (BdI) et l'Office cantonal du matériel scolaire
+(OCMS), dans le domaine des publications et des imprimés.
 
 1)
 
@@ -162,10 +162,14 @@ Identité visuelle de l'Etat de Fribourg – O
 Art. 8
 Acquisition et commandes de matériel et d'imprimés
 1
-Les unités administratives recourent au SAMI pour l'acquisition de matériel
-soumis aux exigences de la charte graphique et pour les commandes d'imprimés (documents à produire en série et ne pouvant être réalisés dans l'unité, y
-compris pour leur conception graphique et leur façonnage). Le SAMI peut
-sous-traiter des travaux à des entreprises privées.
+Les unités administratives recourent au BdI pour les commandes d'imprimés
+soumises aux exigences de la charte graphique (documents à produire en série et ne pouvant être réalisés dans l'unité, y compris pour leur conception
+graphique et leur façonnage).
+2
+L'acquisition de matériel soumis à ces exigences est effectuée par l'OCMS,
+d'entente avec le BdI.
+3
+Le BdI peut sous-traiter des travaux à des entreprises privées.
 Art. 9
 Prestations par des tiers
 1
@@ -199,7 +203,6 @@ dans ces projets ou activités.
 Lorsque le soutien prend la forme d'une subvention, son octroi peut, si les
 critères fixés à l'alinéa 1 sont remplis, être accompagné d'une charge relative
 à l'utilisation de ces marques.
-
 4
 
 122.0.14
@@ -294,6 +297,10 @@ Elément touché
 03.12.2024
 03.12.2024
 03.12.2024
+26.05.2026
+26.05.2026
+26.05.2026
+26.05.2026
 
 Acte
 Art. 3
@@ -313,6 +320,10 @@ Art. 9b
 Art. 9c
 Art. 9d
 Section 4
+Art. 7 al. 2, c)
+Art. 8 al. 1
+Art. 8 al. 2
+Art. 8 al. 3
 
 Type de
 modification
@@ -334,6 +345,10 @@ introduit
 introduit
 introduit
 introduit
+modifié
+modifié
+introduit
+introduit
 
 Entrée en
 vigueur
@@ -355,6 +370,10 @@ vigueur
 01.01.2025
 01.01.2025
 01.01.2025
+01.06.2026
+01.06.2026
+01.06.2026
+01.06.2026
 
 Source (ROF depuis 2002)
 
@@ -372,9 +391,10 @@ vigueur
 01.01.2025
 01.01.2025
 01.01.2025
-01.01.2025
-01.01.2025
-01.01.2025
+01.06.2026
+01.06.2026
+01.06.2026
+01.06.2026
 01.01.2025
 01.01.2025
 01.01.2025
@@ -399,6 +419,10 @@ Source (ROF depuis 2002)
 2024_101
 2024_101
 2024_101
+2026_039
+2026_039
+2026_039
+2026_039
 
 Tableau des modifications – Par article
 Elément touché
@@ -414,12 +438,13 @@ Art. 3 al. 1, l)
 Art. 3 al. 1, m)
 Art. 3 al. 3
 Section 2
+Art. 7 al. 2, c)
+Art. 8 al. 1
+Art. 8 al. 2
+Art. 8 al. 3
 Section 3
 Art. 9a
 Art. 9b
-Art. 9c
-Art. 9d
-Section 4
 
 Type de
 modification
@@ -435,7 +460,8 @@ introduit
 introduit
 introduit
 introduit
-introduit
+modifié
+modifié
 introduit
 introduit
 introduit
@@ -455,9 +481,10 @@ Adoption
 03.12.2024
 03.12.2024
 03.12.2024
-03.12.2024
-03.12.2024
-03.12.2024
+26.05.2026
+26.05.2026
+26.05.2026
+26.05.2026
 03.12.2024
 03.12.2024
 03.12.2024
@@ -476,9 +503,42 @@ Adoption
 2024_101
 2024_101
 2024_101
+2026_039
+2026_039
+2026_039
+2026_039
 2024_101
 2024_101
 2024_101
+
+122.0.14
+
+Identité visuelle de l'Etat de Fribourg – O
+Elément touché
+Art. 9c
+Art. 9d
+Section 4
+
+Type de
+modification
+introduit
+introduit
+introduit
+
+Adoption
+03.12.2024
+03.12.2024
+03.12.2024
+
+8
+
+Entrée en
+vigueur
+01.01.2025
+01.01.2025
+01.01.2025
+
+Source (ROF depuis 2002)
 2024_101
 2024_101
 2024_101
