@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/187"
 title: "Erwerbsersatzverordnung vom 24. November 2004 (EOV)"
 short: "EOV"
 lang: "de"
-version: "2025-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/187/20250101/de/xml/fedlex-data-admin-ch-eli-cc-2005-187-20250101-de-xml-7.xml"
+version: "2026-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/187/20260601/de/xml/fedlex-data-admin-ch-eli-cc-2005-187-20260601-de-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Erwerbsersatzverordnung[^1]
 
 (EOV)
 
-vom 24. November 2004 (Stand am 1. Januar 2025)
+vom 24. November 2004 (Stand am 1. Juni 2026)
 
 Der Schweizerische Bundesrat,
 
@@ -194,7 +194,7 @@ Das Bundesamt für Sozialversicherungen[^22] gibt das Anmeldeformular und die be
 
 <sup>4</sup> Jeder entschädigungsberechtigte Diensttag darf nur einmal bescheinigt werden.
 
-<sup>5</sup> Wurde die Anmeldung auf einem offiziellen Papierformular geltend gemacht und wurden darin falsche Angaben gemacht oder ist das Papierformular verloren gegangen, so stellt die zuständige Ausgleichkasse ein Ersatzformular aus. Sie bescheinigt darauf anhand der im Informationssystem gemäss Artikel 21*a* EOG enthaltenen Daten, des Dienstbüchleins, des Ausweises über den Kursbesuch oder eines Auszugs aus dem Informationssystem des Zivildiensts die Diensttage, die zu einer Entschädigung berechtigen.[^27]
+<sup>5</sup> Wurde die Anmeldung auf einem offiziellen Papierformular geltend gemacht und wurden darin falsche Angaben gemacht oder ist das Papierformular verloren gegangen, so stellt die zuständige Ausgleichkasse ein Ersatzformular aus. Sie bescheinigt darauf anhand der im Informationssystem gemäss Artikel 21*a* EOG enthaltenen Daten, des Ausweises über den Kursbesuch oder eines Auszugs aus dem Informationssystem des Zivildiensts die Diensttage, die zu einer Entschädigung berechtigen.[^27]
 
 ###### Art. 17[^28] Lohnbescheinigung durch den Arbeitgeber (Art. 19 Abs. 3 EOG)
 
@@ -730,7 +730,7 @@ Diese Verordnung tritt am 1. Juli 2005 in Kraft.
 [^24]: Fassung gemäss Ziff. I der V vom 20. Nov. 2024 (Digitalisierung in der Erwerbsersatzordnung: Einführungsphase des Informationssystems), in Kraft seit 1. Jan. 2025 (AS 2024 719).
 [^25]: Fassung gemäss Ziff. I der V vom 20. Nov. 2024 (Digitalisierung in der Erwerbsersatzordnung: Einführungsphase des Informationssystems), in Kraft seit 1. Jan. 2025 (AS 2024 719).
 [^26]: Seit 1.1.2019: Bundesamt für Zivildienst.
-[^27]: Fassung gemäss Ziff. I der V vom 20. Nov. 2024 (Digitalisierung in der Erwerbsersatzordnung: Einführungsphase des Informationssystems), in Kraft seit 1. Jan. 2025 (AS 2024 719).
+[^27]: Fassung gemäss Anhang Ziff. 9 der V vom 1. April 2026, in Kraft seit 1. Juni 2026 (AS 2026 174).
 [^28]: Fassung gemäss Ziff. I der V vom 20. Nov. 2024 (Digitalisierung in der Erwerbsersatzordnung: Einführungsphase des Informationssystems), in Kraft seit 1. Jan. 2025 (AS 2024 719).
 [^29]: Fassung gemäss Ziff. I der V vom 20. Nov. 2024 (Digitalisierung in der Erwerbsersatzordnung: Einführungsphase des Informationssystems), in Kraft seit 1. Jan. 2025 (AS 2024 719).
 [^30]: Fassung gemäss Ziff. I der V vom 20. Nov. 2024 (Digitalisierung in der Erwerbsersatzordnung: Einführungsphase des Informationssystems), in Kraft seit 1. Jan. 2025 (AS 2024 719).

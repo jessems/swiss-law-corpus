@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/187"
 title: "Ordinanza del 24 novembre 2004 sulle indennità di perdita di guadagno (OIPG)"
 short: "OIPG"
 lang: "it"
-version: "2025-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/187/20250101/it/xml/fedlex-data-admin-ch-eli-cc-2005-187-20250101-it-xml-7.xml"
+version: "2026-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/187/20260601/it/xml/fedlex-data-admin-ch-eli-cc-2005-187-20260601-it-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sulle indennità di perdita di guadagno
 
 (OIPG)
 
-del 24 novembre 2004 (Stato 1° gennaio 2025)
+del 24 novembre 2004 (Stato 1° giugno 2026)
 
 Il Consiglio federale svizzero,
 
@@ -194,7 +194,7 @@ L’Ufficio federale delle assicurazioni sociali distribuisce il formulario per 
 
 <sup>4</sup> Ogni giorno di servizio che dà diritto a un’indennità può essere attestato una volta sola.
 
-<sup>5</sup> In caso di presentazione della domanda d’indennità mediante un formulario ufficiale cartaceo, se questo contiene errori o è andato perduto la cassa di compensazione competente rilascia un formulario sostitutivo. In tale formulario essa attesta, sulla base dei dati contenuti nel sistema d’informazione di cui all’articolo 21*a* LIPG, del libretto di servizio, dell’attestazione di frequenza del corso o di un estratto del sistema d’informazione del servizio civile, il numero dei giorni di servizio che danno diritto a un’indennità.[^25]
+<sup>5</sup> In caso di presentazione della domanda d’indennità mediante un formulario ufficiale cartaceo, se questo contiene errori o è andato perduto la cassa di compensazione competente rilascia un formulario sostitutivo. In tale formulario essa attesta, sulla base dei dati contenuti nel sistema d’informazione di cui all’articolo 21*a* LIPG, dell’attestazione di frequenza del corso o di un estratto del sistema d’informazione del servizio civile, il numero dei giorni di servizio che danno diritto a un’indennità.[^25]
 
 ###### Art. 17[^26] Dichiarazione del salario da parte del datore di lavoro (art. 19 cpv. 3 LIPG)
 
@@ -694,7 +694,7 @@ Le seguenti ordinanze sono abrogate:
 
 ###### Art. 45 Modifica del diritto vigente
 
-...[^113]
+…[^113]
 
 ###### Art. 46 Disposizione transitoria
 
@@ -728,7 +728,7 @@ La presente ordinanza entra in vigore il 1° luglio 2005.
 [^22]: Nuovo testo giusta la cifra I dell’O del 20 nov. 2024 (Digitalizzazione nell’ordinamento delle indennità di perdita di guadagno: fase d’introduzione del sistema d’informazione), in vigore dal 1° gen. 2025 (RU 2024 719).
 [^23]: Nuovo testo giusta la cifra I dell’O del 20 nov. 2024 (Digitalizzazione nell’ordinamento delle indennità di perdita di guadagno: fase d’introduzione del sistema d’informazione), in vigore dal 1° gen. 2025 (RU 2024 719).
 [^24]: Dal 1° gen. 2019: Ufficio federale del servizio civile.
-[^25]: Nuovo testo giusta la cifra I dell’O del 20 nov. 2024 (Digitalizzazione nell’ordinamento delle indennità di perdita di guadagno: fase d’introduzione del sistema d’informazione), in vigore dal 1° gen. 2025 (RU 2024 719).
+[^25]: Nuovo testo giusta l’all. n. 9 dell’O del 1° apr. 2026, in vigore dal 1° giu. 2026 (RU 2026 174).
 [^26]: Nuovo testo giusta la cifra I dell’O del 20 nov. 2024 (Digitalizzazione nell’ordinamento delle indennità di perdita di guadagno: fase d’introduzione del sistema d’informazione), in vigore dal 1° gen. 2025 (RU 2024 719).
 [^27]: Nuovo testo giusta la cifra I dell’O del 20 nov. 2024 (Digitalizzazione nell’ordinamento delle indennità di perdita di guadagno: fase d’introduzione del sistema d’informazione), in vigore dal 1° gen. 2025 (RU 2024 719).
 [^28]: Nuovo testo giusta la cifra I dell’O del 20 nov. 2024 (Digitalizzazione nell’ordinamento delle indennità di perdita di guadagno: fase d’introduzione del sistema d’informazione), in vigore dal 1° gen. 2025 (RU 2024 719).
