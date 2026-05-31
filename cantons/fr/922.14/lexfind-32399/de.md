@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "922.14"
 title: "Verordnung über die Jagd auf das Wildschwein"
 lang: "de"
-version: "2025-07-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/922.14/versions/8180/show_as_json"
+version: "2026-06-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/922.14/versions/8475/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32399"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung über die Jagd auf das Wildschwein
 
-vom 06.05.2025 (Fassung in Kraft getreten am 01.07.2025)
+vom 17.03.2026 (Fassung in Kraft getreten am 01.06.2026)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -31,7 +31,7 @@ beschliesst:
 
 ###### Art. 1 Zweck und Geltungsbereich
 
-<sup>1</sup> Mit dieser Verordnung wird bezweckt, die Jagd auf das Wildschwein im Juli 2025 zu gestatten, um die Wildschäden in der Landwirtschaft zu reduzieren.
+<sup>1</sup> Mit dieser Verordnung wird bezweckt, die Jagd auf das Wildschwein im Juli 2026 zu gestatten, um die Wildschäden in der Landwirtschaft zu reduzieren.
 
 <sup>2</sup> Im Übrigen gelten die eidgenössische und die kantonale Jagdgesetzgebung.
 
@@ -41,7 +41,7 @@ beschliesst:
 
 [Bild]
 
-<sup>2</sup> Im Wald und in allen Wildschutzgebieten gemäss den Artikeln 29 und 36 der Verordnung vom 21. Juni 2016 über den Schutz wildlebender Säugetiere und Vögel und ihrer Lebensräume ist die Jagd verboten.
+<sup>2</sup> Im Wald und in allen Wildschutzgebieten gemäss den Artikeln 29 und 36 der Verordnung vom 21. Juni 2016 über den Schutz wildlebender Säugetiere und Vögel und ihrer Lebensräume[^1] ist die Jagd verboten.
 
 ###### Art. 3 Jagdarten
 
@@ -63,7 +63,7 @@ beschliesst:
 
 <sup>1</sup> Wer an der Sommerjagd auf das Wildschwein teilnehmen will, muss ein Grundpatent und ein Spezialpatent, für das eine Taxe von 50 Franken bezahlt werden muss, erwerben.
 
-<sup>2</sup> Das Spezialpatent kann vom 15. bis 30. Juni 2025 beim Oberamt beantragt werden.
+<sup>2</sup> Das Spezialpatent kann vom 15. bis 30. Juni 2026 beim Oberamt beantragt werden.
 
 ###### Art. 7 Meldung und Kontrolle der erlegten Tiere
 
@@ -73,18 +73,21 @@ beschliesst:
 
 ###### Art. 8 Strafbestimmungen
 
-<sup>1</sup> Als Übertretungen im Sinne von Artikel 54 Abs. 1 Bst. b und Abs. 3 JaG gelten Widerhandlungen gegen Artikel 2–7 dieser Verordnung.
+<sup>1</sup> Als Übertretungen im Sinne von Artikel 54 Abs. 1 Bst. b und Abs. 3 JaG[^2] gelten Widerhandlungen gegen Artikel 2–7 dieser Verordnung.
 
-2025_024
+2026_023
 
 # Änderungstabelle – Nach Beschlussdatum
 
 | Beschluss | Berührtes Element | Änderungstyp | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
-| 06.05.2025 | Erlass | Grunderlass | 01.07.2025 | 2025_024 |
+| 17.03.2026 | Erlass | Grunderlass | 01.06.2026 | 2026_023 |
 
 # Änderungstabelle – Nach Artikel
 
 | Berührtes Element | Änderungstyp | Beschluss | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
-| Erlass | Grunderlass | 06.05.2025 | 01.07.2025 | 2025_024 |
+| Erlass | Grunderlass | 17.03.2026 | 01.06.2026 | 2026_023 |
+
+[^1]: SGF 922.13
+[^2]: SGF 922.1
