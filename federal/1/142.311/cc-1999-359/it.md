@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/359"
 title: "Ordinanza 1 dell' 11 agosto 1999 sull'asilo relativa a questioni procedurali (Ordinanza 1 sull'asilo, OAsi 1)"
 short: "OAsi 1"
 lang: "it"
-version: "2026-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/359/20260101/it/xml/fedlex-data-admin-ch-eli-cc-1999-359-20260101-it-xml.xml"
+version: "2026-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/359/20260601/it/xml/fedlex-data-admin-ch-eli-cc-1999-359-20260601-it-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza 1<br>sull’asilo relativa a questioni procedurali
 
 (Ordinanza 1 sull’asilo, OAsi 1)
 
-dell’11 agosto 1999 (Stato 1° gennaio 2026)
+dell’11 agosto 1999 (Stato 1° giugno 2026)
 
 Il Consiglio federale svizzero,
 
@@ -199,7 +199,7 @@ La SEM può parimenti autorizzare l’entrata se:
 
 <sup>1</sup> L’autorità competente per il controllo di frontiera comunica senza indugio alla SEM le domande d’asilo presentate in un aeroporto svizzero.
 
-<sup>2</sup> Il Dipartimento federale di giustizia e polizia (DFGP) emana in un’ordinanza disposizioni sulla gestione degli alloggi all’aeroporto, segnatamente il luogo di soggiorno dei richiedenti l’asilo presso l’aeroporto, l’alloggio, le modalità per l’occupazione delle stanze, le passeggiate all’aria aperta e la custodia degli oggetti di queste persone.[^50]
+<sup>2</sup> ...[^50]
 
 <sup>3</sup> La SEM può concludere con le autorità competenti degli aeroporti di Zurigo-Kloten e Ginevra-Cointrin o con terzi convenzioni relative alla gestione dell’infrastruttura presso l’aeroporto.
 
@@ -232,9 +232,7 @@ Vi è disturbo considerevole dell’esercizio e della sicurezza del centro della
 
 ## Sezione 3: Procedura di prima istanza
 
-###### Art. 16[^56] Esercizio dei centri della Confederazione (art. 24b cpv. 2 LAsi)
-
-Il DFGP emana in un’ordinanza disposizioni sull’esercizio dei centri della Confederazione inerenti segnatamente gli orari di apertura, il diritto d’accesso, le condizioni di entrata, di soggiorno e di uscita, le perquisizioni dei richiedenti l’asilo e la custodia degli oggetti dei richiedenti l’asilo.
+###### Art. 16[^56]
 
 ###### Art. 16a[^57]
 
@@ -850,13 +848,13 @@ Allegato 3
 [^47]: Nuovo testo giusta la cifra I n. 4 dell’O del 22 ott. 2008 (Schengen/Dublino), in vigore dal 12 dic. 2008 (RU 2008 5421).
 [^48]: Introdotto dalla cifra I n. 4 dell’O del 22 ott. 2008 (Schengen/Dublino (RU 2008 5421). Nuovo testo giusta la dalla cifra I n. 3 dell’O del 12 giu. 2015 sull’adeguamento di ordinanze in seguito a innovazioni concernenti l’acquis di Dublino/Eurodac, in vigore dal 1° lug. 2015 (RU 2015 1849).
 [^49]: Nuovo testo giusta la cifra I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008 (RU 2007 5577).
-[^50]: Nuovo testo giusta la cifra I dell’O dell’8 giu. 2018, in vigore dal 1° mar. 2019 (RU 2018 2857).
+[^50]: Abrogato dalla cifra I dell’O del 6 mag. 2026, con effetto dal 1° giu. 2026 (RU 2026 199).
 [^51]: Introdotto dalla cifra I dell’O dell’8 giu. 2018, in vigore dal 1° mar. 2019 (RU 2018 2857).
 [^52]: Nuovo testo giusta la cifra I dell’O dell’8 giu. 2018, in vigore dal 1° mar. 2019 (RU 2018 2857).
 [^53]: Nuovo testo giusta la cifra I dell’O dell’8 giu. 2018, in vigore dal 1° mar. 2019 (RU 2018 2857).
 [^54]: Nuovo testo giusta la cifra I dell’O dell’8 giu. 2018, in vigore dal 1° mar. 2019 (RU 2018 2857).
 [^55]: RS 142.20
-[^56]: Nuovo testo giusta la cifra I dell’O dell’8 giu. 2018, in vigore dal 1° mar. 2019 (RU 2018 2857).
+[^56]: Abrogato dalla cifra I dell’O del 6 mag. 2026, con effetto dal 1° giu. 2026 (RU 2026 199).
 [^57]: Introdotto dalla cifra I dell’O del 24 ott. 2007 (RU 2007 5577). Abrogato dalla cifra I dell’O dell’8 giu. 2018, con effetto dal 1° mar. 2019 (RU 2018 2857).
 [^58]: Introdotti dalla cifra I dell’O del 4 set. 2013 (RU 2013 3065). Abrogati dalla cifra I dell’O dell’8 giu. 2018, con effetto dal 1° mar. 2019 (RU 2018 2857).
 [^59]: Nuovo testo giusta la cifra I dell’O 19 feb. 2020, in vigore dal 1° apr. 2020 (RU 2020 913).

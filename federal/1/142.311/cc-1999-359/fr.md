@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/359"
 title: "Ordonnance 1 du 11 août 1999 sur l'asile relative à la procédure (Ordonnance 1 sur l'asile, OA 1)"
 short: "OA 1"
 lang: "fr"
-version: "2026-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/359/20260101/fr/xml/fedlex-data-admin-ch-eli-cc-1999-359-20260101-fr-xml.xml"
+version: "2026-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/359/20260601/fr/xml/fedlex-data-admin-ch-eli-cc-1999-359-20260601-fr-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance 1*<br>*sur l’asile relative à la procédure
 
 (Ordonnance 1 sur l’asile, OA 1)
 
-du 11 août 1999 (État le 1<sup>er</sup> janvier 2026)
+du 11 août 1999 (État le 1<sup>er</sup> juin 2026)
 
 Le Conseil fédéral suisse,
 
@@ -199,7 +199,7 @@ Le SEM peut également autoriser l’entrée en Suisse:
 
 <sup>1</sup> L’autorité compétente pour le contrôle à la frontière communique immédiatement au SEM les demandes d’asile déposées dans un aéroport suisse.
 
-<sup>2</sup> Le Département fédéral de justice et police (DFJP) édicte dans une ordonnance des dispositions concernant l’exploitation des logements situés dans les aéroports, notamment l’utilisation des locaux dans lesquels les requérants d’asile séjournent, l’hébergement, l’occupation des chambres, la possibilité de se promener à l’air libre et la garde des objets appartenant aux requérants d’asile.[^47]
+<sup>2</sup> …[^47]
 
 <sup>3</sup> Le SEM peut conclure des règlements d’exploitation des logements de la Confédération avec les autorités compétentes des aéroports de Zurich-Kloten et de Genève-Cointrin ou des tiers.
 
@@ -232,9 +232,7 @@ Il y a notamment une atteinte sensible au fonctionnement et à la sécurité d�
 
 ## Section 3 Procédure de première instance
 
-###### Art. 16[^53] Exploitation des centres de la Confédération (art. 24b, al. 2, LAsi)
-
-Le DFJP édicte dans une ordonnance des dispositions concernant l’exploitation des centres de la Confédération, notamment les heures d’ouverture, le droit d’accès, les conditions d’entrée, de séjour et de sortie, la fouille des requérants d’asile et la garde des objets leur appartenant.
+###### Art. 16[^53]
 
 ###### Art. 16a[^54]
 
@@ -849,13 +847,13 @@ Annexe 3
 [^44]: Nouvelle teneur selon le ch. I 4 de l’O du 22 oct. 2008 (Schengen et Dublin), en vigueur depuis le 12 déc. 2008 (RO 2008 5421).
 [^45]: Introduit par le ch. I 4 de l’O du 22 oct. 2008 (Schengen et Dublin) (RO 2008 5421). Nouvelle teneur selon le ch. I 3 de l’O du 12 juin 2015 portant adaptation d’actes en raison de nouveautés en lien avec l’acquis de Dublin/Eurodac, en vigueur depuis le 1er juil. 2015 (RO 2015 1849).
 [^46]: Nouvelle teneur selon le ch. I de l’O du 24 oct. 2007, en vigueur depuis le 1er janv. 2008 (RO 2007 5577).
-[^47]: Nouvelle teneur selon le ch. I de l’O du 8 juin 2018, en vigueur depuis le 1er mars 2019 (RO 2018 2857).
+[^47]: Abrogé par le ch. I de l’O du 6 mai 2026, avec effet au 1er juin 2026 (RO 2026 199).
 [^48]: Introduit par le ch. I de l’O du 8 juin 2018, en vigueur depuis le 1er mars 2019 (RO 2018 2857).
 [^49]: Nouvelle teneur selon le ch. I de l’O du 8 juin 2018, en vigueur depuis le 1er mars 2019 (RO 2018 2857).
 [^50]: Nouvelle teneur selon le ch. I de l’O du 8 juin 2018, en vigueur depuis le 1er mars 2019 (RO 2018 2857).
 [^51]: Nouvelle teneur selon le ch. I de l’O du 8 juin 2018, en vigueur depuis le 1er mars 2019 (RO 2018 2857).
 [^52]: RS 142.20
-[^53]: Nouvelle teneur selon le ch. I de l’O du 8 juin 2018, en vigueur depuis le 1er mars 2019 (RO 2018 2857).
+[^53]: Abrogé par le ch. I de l’O du 6 mai 2026, avec effet au 1er juin 2026 (RO 2026 199).
 [^54]: Introduit par le ch. I de l’O du 24 oct. 2007 (RO 2007 5577). Abrogé par le ch. I de l’O du 8 juin 2018, avec effet au 1er mars 2019 (RO 2018 2857).
 [^55]: Introduits par le ch. I de l’O du 4 sept. 2013 (RO 2013 3065. Abrogés par le ch. I de l’O du 8 juin 2018, avec effet au 1er mars 2019 (RO 2018 2857).
 [^56]: Nouvelle teneur selon le ch. I de l’O du 19 fév. 2020, en vigueur depuis le 1er avr. 2020 (RO 2020 913).
