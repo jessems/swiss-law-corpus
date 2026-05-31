@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "700.1"
 title: "Planungs- und Baugesetz"
 lang: "de"
-version: "2025-11-01"
-source: "https://www.lexfind.ch/tolv/256153/de"
+version: "2026-06-01"
+source: "https://www.lexfind.ch/tolv/260495/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23183"
 format: "pdf"
 ---
@@ -41,7 +41,7 @@ kommunalen Erlasse.
 3 Als ausführende Verfügungen gelten alle andern Gesetzesanwendungen.
 4 . . .58
 
-1. 1. 26 - 131
+1. 7. 26 - 133
 
 1
 
@@ -136,7 +136,7 @@ lagen und die Ziele der räumlichen Entwicklung ihres Gebietes und
 behandeln die Vorlagen zu den regionalen Richtplänen aufgrund von
 Initiativen, von Anträgen ihres Vorstandes oder von Aufträgen der
 zuständigen Direktion33.
-1. 1. 26 - 131
+1. 7. 26 - 133
 
 3
 
@@ -242,7 +242,7 @@ a. Siedlungs- und Landschaftsplan,
 b. Verkehrsplan,
 c. Versorgungsplan,
 d. Plan der öffentlichen Bauten und Anlagen.
-1. 1. 26 - 131
+1. 7. 26 - 133
 
 5
 
@@ -336,7 +336,7 @@ e. das Gesundheitswesen,
 f. die Erholung und den Sport.
 §§ 27−29.25
 
-1. 1. 26 - 131
+1. 7. 26 - 133
 
 7
 
@@ -417,7 +417,7 @@ Staat heimzuschlagen.
 2 Beiden Parteien steht dabei das Ausdehnungsrecht nach dem
 Gesetz betreffend die Abtretung von Privatrechten zu.
 
-1. 1. 26 - 131
+1. 7. 26 - 133
 
 9
 
@@ -499,7 +499,7 @@ nicht von Waldareal erfasste Gemeindebann rechtsverbindlich in Bauzonen, Erholun
 3 Ferner können ergänzende Landwirtschaftszonen, namentlich im
 Siedlungsgebiet, festgesetzt werden.26
 
-1. 1. 26 - 131
+1. 7. 26 - 133
 
 11
 
@@ -593,7 +593,7 @@ Gestaltungspläne zu erhöhten Ausnützungsmöglichkeiten, kann für Wohnraum
 ganze Zonen, gebietsweise oder für einzelne Geschosse, die ganz oder
 teilweise für Wohnzwecke bestimmt sind, ein Mindestanteil an preisgünstigem Wohnraum festgelegt werden.
 
-1. 1. 26 - 131
+1. 7. 26 - 133
 
 13
 
@@ -675,7 +675,7 @@ licher Aufgaben benötigt werden.27
 3 Die Bau- und Zonenordnung kann im Rahmen dieses Gesetzes
 Bauvorschriften aufstellen.
 
-1. 1. 26 - 131
+1. 7. 26 - 133
 
 15
 
@@ -746,15 +746,16 @@ linien fest.
 festzusetzen; bei kleinen Waldparzellen oder bei besonderen örtlichen
 Verhältnissen können sie näher an oder weiter von der Waldgrenze
 gezogen werden.
-§ 67. Die Bau- und Zonenordnung kann gegenüber im Zonenplan B. Gewässereingetragenen Gewässern Linien festlegen, die den kantonalrechtlichen abstandslinien
-Mindestabstand erhöhen und vom Grenzabstand gegenüber Nachbargrundstücken abweichen.
+§ 67.75 1 Die Bau- und Zonenordnung kann gegenüber im Zonen- B. Gewässerplan eingetragenen Gewässern Linien festlegen, die über den Gewässer- abstandslinien
+raum hinausgehen und vom Grenzabstand gegenüber Nachbargrundstücken abweichen.
+2 Mit der Festlegung können die zulässigen Nutzungen geregelt werden.
 § 67 a.63 1 Für den Uferbereich von Seen werden in der Bau- und C. Uferbereich
 Zonenordnung nach den Vorgaben der Richtplanung ergänzende Fest- von Seen
 legungen für Bauzonen und, soweit zweckmässig, für Freihalte- und
 Erholungszonen getroffen. Dabei werden insbesondere die ökologische
 Gestaltung des Seeufers und die Planung von Seeuferwegen berücksichtigt.
 
-1. 1. 26 - 131
+1. 7. 26 - 133
 
 17
 
@@ -837,7 +838,7 @@ der Nutzungsziffern unbeachtlich.
 § 77.27 Die Bau- und Zonenordnung kann für Terrassen- und ähn- H.64 Terrassenliche Überbauungen Bestimmungen aufstellen, die von den normalen und ähnliche
 Überbauungen
 Zonenvorschriften abweichen.
-1. 1. 26 - 131
+1. 7. 26 - 133
 
 19
 
@@ -924,7 +925,7 @@ kung auch von den Grundeigentümern aufgestellt werden.
 die Grundeigentümer zustimmen, denen mindestens zwei Drittel der
 einbezogenen Flächen gehören, und wenn keine schutzwürdigen Interessen der andern Grundeigentümer verletzt werden.27
 
-1. 1. 26 - 131
+1. 7. 26 - 133
 
 21
 
@@ -1013,7 +1014,7 @@ Erschliessungsplans nicht vorausgesehen werden konnten.
 3 Der Regierungsrat kann nötigenfalls Fristerstreckungen mit der
 Anweisung verbinden, die Bauzonen zu verkleinern.
 
-1. 1. 26 - 131
+1. 7. 26 - 133
 
 23
 
@@ -1038,8 +1039,9 @@ sowie der baulichen Gestaltung.55
 a. Verkehrsbaulinien für Strassen, Wege, Plätze und Eisenbahnen,
 gegebenenfalls samt begleitenden Vorgärten, Lärmschutzanlagen,
 Grünzügen und Fahrzeugabstellplätzen;
-b. Baulinien für Betriebsanlagen zu Verkehrsbauten, wie Parkhäuser, Grossparkierungsanlagen, Unterhalts-, Überwachungs- und
-Versorgungsdienste, sowie für Fluss- und Bachkorrektionen;
+b.75 Baulinien für Betriebsanlagen zu Verkehrsbauten, wie Parkhäuser,
+Grossparkierungsanlagen, Unterhalts-, Überwachungs- und Versorgungsdienste, sowie für kantonale und kommunale Wasserbauprojekte einschliesslich der Flächen für den Rückhalt oder die
+Ableitung von Hochwasser,
 c.27 Baulinien für Versorgungsleitungen und für Anschlussgleise.
 
 II. Besondere
@@ -1069,15 +1071,16 @@ bestimmte Vertikalbereiche beschränken.
 2. Ausnahmen
 
 § 100.55, 59 1 Verkehrsbaulinien und Baulinien für Versorgungsleitungen und Industriegeleise beziehen sich auf die projizierte Fassadenlinie.
-2 Vorspringende Gebäudeteile müssen entschädigungslos beseitigt
-werden, sobald die Ausführung des Werks oder der Anlage, wofür die
-Baulinie festgesetzt worden ist, dies erfordert.
+
 24
 
 Planungs- und Baugesetz (PBG)
 
 700.1
 
+2 Vorspringende Gebäudeteile müssen entschädigungslos beseitigt
+werden, sobald die Ausführung des Werks oder der Anlage, wofür die
+Baulinie festgesetzt worden ist, dies erfordert.
 3 Fallen Baulinie und Grenze des für die Anlage benötigten Raumes zusammen, haben derartige Vorsprünge einen dem Charakter der
 betreffenden Anlage entsprechenden Vertikalabstand, in der Regel
 wenigstens 3 m, einzuhalten.
@@ -1100,17 +1103,19 @@ gemacht werden, nachdem die endgültige Unüberbaubarkeit feststeht
 oder behördlich festgestellt worden ist, und zwar gegenüber dem
 Gemeinwesen, das die Baulinien festgesetzt hat.
 2 Für die Entschädigung, das Verfahren, den Verzicht auf die Rechtsausübung und den Rückgriff des belangten Gemeinwesens gelten sinngemäss die entsprechenden Bestimmungen über die Freihaltezone.
-§ 105. 1 Öffentliche Unternehmungen und gemischtwirtschaftliche V. Leitungsoder private Unternehmungen, die öffentliche Aufgaben erfüllen, sind baurecht
-berechtigt, im Baulinienbereich gegen Ersatz des verursachten Schadens unterirdische Leitungen samt zugehörigen Bauwerken zu erstellen und fortbestehen zu lassen.
 
-1. 1. 26 - 131
+1. 7. 26 - 133
 
 25
 
 700.1
+V. Leitungsbaurecht
 
 Planungs- und Baugesetz (PBG)
 
+§ 105. 1 Öffentliche Unternehmungen und gemischtwirtschaftliche
+oder private Unternehmungen, die öffentliche Aufgaben erfüllen, sind
+berechtigt, im Baulinienbereich gegen Ersatz des verursachten Schadens unterirdische Leitungen samt zugehörigen Bauwerken zu erstellen und fortbestehen zu lassen.
 2 Kommt über den Bestand und Umfang des Anspruchs sowie über
 die Entschädigung keine Einigung zustande, entscheidet die Schätzungskommission nach der Gesetzgebung betreffend die Abtretung
 von Privatrechten.51
@@ -1119,8 +1124,8 @@ von Privatrechten.51
 II. Die Niveaulinien
 Begriff
 
-§ 106. Die Niveaulinien bestimmen die Höhenlage der Anlagen,
-die durch Verkehrsbaulinien gesichert werden.
+§ 106.75 Die Niveaulinien bestimmen die Höhenlage der Anlagen,
+die durch Verkehrsbaulinien oder Baulinien für kantonale und kommunale Wasserbauprojekte gesichert werden.
 
 Rechtswirkung
 
@@ -1152,20 +1157,17 @@ Werkträger im Rahmen ihrer Zweckbestimmung das Enteignungsrecht zu.
 § 110 a.26 Eigentümer von Grundstücken, die von Bau- und Niveaulinien betroffen sind, haben Anspruch auf deren Überprüfung, wenn
 die Richtplanung den durch die Bau- und Niveaulinien gesicherten
 Ausbau nicht mehr vorsieht.
-
-E. Ski- und Schlittellinien
-Zweck
-
-§ 111. 1 Die Ski- und Schlittellinien dienen der Sicherung von Skiund Schlittelabfahrten.
 26
 
 Planungs- und Baugesetz (PBG)
 
 700.1
 
+E. Ski- und Schlittellinien
+§ 111. 1 Die Ski- und Schlittellinien dienen der Sicherung von Ski- Zweck
+und Schlittelabfahrten.
 2 Sie können Festlegungen über befristete Betretungsrechte und
 Hagräumungspflichten enthalten.
-
 § 112. 1 Innerhalb der Ski- und Schlittellinien sind Bauten, An- Rechtslagen und Bewirtschaftungen unzulässig, die dem Zweck dieser Linien wirkungen
 widersprechen.
 2 Aufwendungen aus der Hagräumungspflicht und Schäden aus der
@@ -1192,16 +1194,19 @@ festgesetzt.
 2 Werkpläne, die nicht von staatlichen Instanzen festgesetzt worden
 sind, bedürfen der Genehmigung.
 3 Festsetzung und Genehmigung sind den betroffenen Grundeigentümern schriftlich mitzuteilen.
-§ 116. Die Genehmigung des Werkplans schliesst die Erteilung C. Rechtswirkungen
-des Enteignungsrechts ein.
-I. Enteignungsrecht
-1. 1. 26 - 131
+1. 7. 26 - 133
 
 27
 
 700.1
 
 Planungs- und Baugesetz (PBG)
+
+C. Rechtswirkungen
+I. Enteignungsrecht
+
+§ 116. Die Genehmigung des Werkplans schliesst die Erteilung
+des Enteignungsrechts ein.
 
 II. Änderungsverbot
 
@@ -1246,17 +1251,16 @@ stellen.
 den andern Fällen die zuständige Direktion51; der Gemeindevorstand57
 der Standortgemeinde ist vorher anzuhören, wenn er nicht Gesuchsteller ist.
 
-Befristung
-
-§ 122. 1 Das Bauverbot fällt dahin, wenn innert fünf Jahren seit
-Eintritt seiner Rechtskraft nicht der entsprechende Richtplan ergänzt
-und ein Werkplan festgesetzt oder das Enteignungsverfahren eingeleitet wird.
-2 . . .25
 28
 
 Planungs- und Baugesetz (PBG)
 
 700.1
+
+§ 122. 1 Das Bauverbot fällt dahin, wenn innert fünf Jahren seit Befristung
+Eintritt seiner Rechtskraft nicht der entsprechende Richtplan ergänzt
+und ein Werkplan festgesetzt oder das Enteignungsverfahren eingeleitet wird.
+2 . . .25
 
 4. Abschnitt: Quartierplan, Grenzbereinigung und Gebietssanierung27
 A. Der Quartierplan27
@@ -1280,16 +1284,17 @@ geplante öffentliche Strassen, ausnahmsweise auch durch Quartierstrassen, begre
 § 125. 1 Vor oder mit dem Quartierplan sind für die öffentlichen BaulinienStrassen, die sein Gebiet begrenzen oder durchkreuzen, sowie für die festsetzung
 Quartierstrassen und andere Verkehrsanlagen Bau- und Niveaulinien
 festzusetzen, soweit dafür ein Bedürfnis besteht.27
-2 Ist in diesem Zeitpunkt die Festsetzung von Bau- und Niveaulinien noch nicht möglich, kann ausnahmsweise das voraussichtlich
-hiefür notwendige Land mit projektierten Baulinien bezeichnet werden.
 
-1. 1. 26 - 131
+1. 7. 26 - 133
 
 29
 
 700.1
 
 Planungs- und Baugesetz (PBG)
+
+2 Ist in diesem Zeitpunkt die Festsetzung von Bau- und Niveaulinien noch nicht möglich, kann ausnahmsweise das voraussichtlich
+hiefür notwendige Land mit projektierten Baulinien bezeichnet werden.
 
 Landeinteilung
 
@@ -1331,24 +1336,22 @@ Ordnung der
 
 § 129. 1 Mit dem Quartierplan können unter den hiefür geltenden
 Voraussetzungen und im dafür vorgeschriebenen Verfahren Sonderbauvorschriften oder ein Gestaltungsplan festgesetzt werden.
-2 Der Grundsatzentscheid darüber soll in der Regel bei privaten
-Gestaltungsplänen spätestens an der ersten Quartierplanversammlung
-getroffen werden, in den andern Fällen durch den Gemeindevorstand57
-nach der Verfahrenseinleitung.
 
-Aufstellung
-
-§ 130.27 1 Quartierpläne werden im privaten Verfahren von den
-Grundeigentümern, im amtlichen Verfahren vom Gemeindevorstand57
-aufgestellt.
 30
 
 Planungs- und Baugesetz (PBG)
 
 700.1
 
-2 Für die Durchführung der Quartierplanverfahren kann der Gemeindevorstand57 eine Quartierplankommission bestellen, der auch ausserhalb der Gemeinde wohnhafte Sachverständige angehören können.
+2 Der Grundsatzentscheid darüber soll in der Regel bei privaten
+Gestaltungsplänen spätestens an der ersten Quartierplanversammlung
+getroffen werden, in den andern Fällen durch den Gemeindevorstand57
+nach der Verfahrenseinleitung.
 
+§ 130.27 1 Quartierpläne werden im privaten Verfahren von den Aufstellung
+Grundeigentümern, im amtlichen Verfahren vom Gemeindevorstand57
+aufgestellt.
+2 Für die Durchführung der Quartierplanverfahren kann der Gemeindevorstand57 eine Quartierplankommission bestellen, der auch ausserhalb der Gemeinde wohnhafte Sachverständige angehören können.
 §§ 131−136.25
 
 2. Bewertung und Zuteilung des Landes26
@@ -1369,20 +1372,21 @@ der Masse nicht übersteigen;
 b. der Landbedarf für die Neuanlagen oder den Ausbau öffentlicher
 Verkehrswege, die das Quartierplangebiet umgrenzen oder durchkreuzen, sowie kleinerer öffentlicher Versorgungsanlagen, die auch
 dem Quartier dienen.
-3 Die Summe aller Abzüge darf in der Regel bei der Aufstellung
-des Quartierplans nicht mehr als 25% und bei dessen Änderung nicht
-mehr als 10% betragen.
-4 Bei der Umlegung nach Flächen sind die Abzüge den Grundstücken des Altbestands, entsprechend dem Erschliessungsgrad im
-alten und neuen Bestand, prozentual gleichmässig zu belasten, für
-gemeinschaftliche Ausstattungen und Ausrüstungen jedoch nur soweit, als sie ihnen zugute kommen.
 
-1. 1. 26 - 131
+1. 7. 26 - 133
 
 31
 
 700.1
 
 Planungs- und Baugesetz (PBG)
+
+3 Die Summe aller Abzüge darf in der Regel bei der Aufstellung
+des Quartierplans nicht mehr als 25% und bei dessen Änderung nicht
+mehr als 10% betragen.
+4 Bei der Umlegung nach Flächen sind die Abzüge den Grundstücken des Altbestands, entsprechend dem Erschliessungsgrad im
+alten und neuen Bestand, prozentual gleichmässig zu belasten, für
+gemeinschaftliche Ausstattungen und Ausrüstungen jedoch nur soweit, als sie ihnen zugute kommen.
 
 C. Zuteilung der
 Gesamtfläche
@@ -1420,21 +1424,18 @@ werden.
 § 141. Grundstücke des Altbestands, die für eine geeignete Überbauung flächenmässig nicht ausreichen und die weder durch Bauvorschriften noch durch Zusammenlegung, noch durch eine geringe,
 den andern Beteiligten zumutbare Mehrzuteilung überbaubar gemacht
 werden können, sind auszukaufen.
-
-II. Bei
-Umlegung
-nach Werten
-
-§ 142. 1 Erfolgt die Umlegung nach Werten, sind die neuen Parzellen so auszuscheiden, dass das Verhältnis ihrer Verkehrswerte demjenigen des Altbestands entspricht.
-2 Im Übrigen gelten die Bestimmungen über die Zuteilung nach
-Flächen sinngemäss.
-
 32
 
 Planungs- und Baugesetz (PBG)
 
 700.1
 
+§ 142. 1 Erfolgt die Umlegung nach Werten, sind die neuen Par- II. Bei
+zellen so auszuscheiden, dass das Verhältnis ihrer Verkehrswerte dem- Umlegung
+nach Werten
+jenigen des Altbestands entspricht.
+2 Im Übrigen gelten die Bestimmungen über die Zuteilung nach
+Flächen sinngemäss.
 § 143. Das für öffentliche Verkehrs- und Versorgungsanlagen D. Besondere
 sowie für Quartierstrassen abgezogene Land wird der Gemeinde oder Zuteilung an das
 Gemeinwesen
@@ -1461,13 +1462,8 @@ chen, ebenso die Abzüge für öffentliche Verkehrs- und Versorgungsanlagen.
 a. durch die Neuzuteilung, Beseitigung oder Anpassung von Gebäuden
 samt Nebenanlagen ohne entsprechende Rechtspflicht des bisherigen Eigentümers,
 b. durch die Aufhebung, Änderung oder Begründung von Rechten.
-3 Für die Bemessung der Entschädigungen sind grundsätzlich die
-Verhältnisse massgebend, die bei der Festsetzung des Quartierplans
-bestehen.
-§ 146. 1 Der Quartierplan bestimmt, wie die Erstellungskosten F. Erstellungsvon Erschliessungsanlagen sowie von gemeinschaftlichen Ausstattun- kosten
-gen und Ausrüstungen zu tragen sind.
 
-1. 1. 26 - 131
+1. 7. 26 - 133
 
 33
 
@@ -1475,6 +1471,14 @@ gen und Ausrüstungen zu tragen sind.
 
 Planungs- und Baugesetz (PBG)
 
+3 Für die Bemessung der Entschädigungen sind grundsätzlich die
+Verhältnisse massgebend, die bei der Festsetzung des Quartierplans
+bestehen.
+
+F. Erstellungskosten
+
+§ 146. 1 Der Quartierplan bestimmt, wie die Erstellungskosten
+von Erschliessungsanlagen sowie von gemeinschaftlichen Ausstattungen und Ausrüstungen zu tragen sind.
 2 Massgebend ist dabei in erster Linie das Interesse an den betreffenden Anlagen.
 3 Zu berücksichtigen ist ferner, ob bei der Überbauung noch weitere eigene Aufwendungen, wie längere Zufahrten und Zugänge, Werkleitungen und dergleichen, nötig sein werden, die sich bei andern
 Grundstücken wegen ihrer Lage und Form erübrigen, und ob solchen
@@ -1508,26 +1512,22 @@ Weisungen
 
 § 149 a.26 Bei der Einleitung des Verfahrens und bei deren Genehmigung durch die zuständige Direktion51 werden angemessene Fristen für die Vorlegung des Quartierplans angesetzt, und es können Weisungen über dessen Inhalt erteilt werden.
 
-V. Quartierplanbann
-
-§ 150. 1 Ist das Verfahren rechtskräftig eingeleitet, dürfen an den
-Grundstücken des Beizugsgebiets ohne Bewilligung des Gemeindevorstands57 weder tatsächliche noch rechtliche Änderungen vorgenommen werden; die Bewilligung ist zu erteilen, wenn die Änderung die
-Aufstellung oder den Vollzug des Quartierplans weder verunmöglicht
-noch wesentlich erschwert.
-2 Auf Antrag des Gemeindevorstands57 kann die zuständige Direktion51 den Quartierplanbann vor Abschluss des Einleitungsverfahrens
-anordnen, wenn besondere Verhältnisse es rechtfertigen.
-3 Der Quartierplanbann ist im Grundbuch anzumerken.
-
 34
 
 Planungs- und Baugesetz (PBG)
 
 700.1
 
+§ 150. 1 Ist das Verfahren rechtskräftig eingeleitet, dürfen an den V. QuartierplanGrundstücken des Beizugsgebiets ohne Bewilligung des Gemeinde- bann
+vorstands57 weder tatsächliche noch rechtliche Änderungen vorgenommen werden; die Bewilligung ist zu erteilen, wenn die Änderung die
+Aufstellung oder den Vollzug des Quartierplans weder verunmöglicht
+noch wesentlich erschwert.
+2 Auf Antrag des Gemeindevorstands57 kann die zuständige Direktion51 den Quartierplanbann vor Abschluss des Einleitungsverfahrens
+anordnen, wenn besondere Verhältnisse es rechtfertigen.
+3 Der Quartierplanbann ist im Grundbuch anzumerken.
 4 Der Quartierplanbann ist aufzuheben, wenn der Quartierplan
 vollzogen ist oder wenn die Einleitung verweigert oder nachträglich
 rückgängig gemacht wird.
-
 § 151.51 1 Nach rechtskräftiger Verfahrenseinleitung wird ein Ent- B. Planausarbeitung
 wurf des Quartierplans erstellt.
 2 Der Entwurf kann der zuständigen Direktion zur Vorprüfung ein- I. Erster
@@ -1554,13 +1554,7 @@ Beteiligten aufzulegen; gleichzeitig sind diese zu einer zweiten Versammlung ein
 a. zu den Grundlagen der Erschliessungen sowie zu gemeinschaft- von Begehren
 lichen Ausstattungen und Ausrüstungen,
 b. auf Entlassung aus dem Verfahren,
-c. um eine andere Neuzuteilung,
-d. auf Zurückweisung von Ersatzland eines Gemeinwesens ausserhalb des Quartierplangebiets.
-2 Später sind solche Begehren nur noch zulässig, wenn der Nachweis erbracht wird, dass sie auch bei Anwendung der erforderlichen
-Sorgfalt nicht fristgerecht hätten vorgebracht werden können.
-3 Anderweitige Begehren können auch noch in der zweiten Versammlung vorgebracht werden.
-
-1. 1. 26 - 131
+1. 7. 26 - 133
 
 35
 
@@ -1568,8 +1562,12 @@ Sorgfalt nicht fristgerecht hätten vorgebracht werden können.
 
 Planungs- und Baugesetz (PBG)
 
+c. um eine andere Neuzuteilung,
+d. auf Zurückweisung von Ersatzland eines Gemeinwesens ausserhalb des Quartierplangebiets.
+2 Später sind solche Begehren nur noch zulässig, wenn der Nachweis erbracht wird, dass sie auch bei Anwendung der erforderlichen
+Sorgfalt nicht fristgerecht hätten vorgebracht werden können.
+3 Anderweitige Begehren können auch noch in der zweiten Versammlung vorgebracht werden.
 4 Wer nicht rechtzeitig Begehren stellt, ist damit im Rekursverfahren ausgeschlossen.
-
 IV. Zweite
 Versammlung
 
@@ -1609,20 +1607,17 @@ ausgeübt werden, solange tatsächliche Gründe es erfordern.
 2 Rechte und Pflichten der Grundpfandgläubiger richten sich unabhängig davon, ob sie auf einem gesetzlichen oder vertraglichen Grundpfandrecht beruhen, nach den Bestimmungen des Schweizerischen
 Zivilgesetzbuchs12 über Pfandrechte bei Güterzusammenlegungen.
 
-D. Planausarbeitung
-durch die
-Grundeigentümer
-
-§ 160 a.26 1 Wird das Gesuch um Verfahrenseinleitung von allen
-Grundeigentümern des Beizugsgebiets gemeinsam gestellt, kann ihnen
-der Gemeindevorstand57 mit dem Einleitungsbeschluss auf ihr Begehren die Aufstellung des Quartierplans überlassen.
-
 36
 
 Planungs- und Baugesetz (PBG)
 
 700.1
 
+§ 160 a.26 1 Wird das Gesuch um Verfahrenseinleitung von allen D. PlanGrundeigentümern des Beizugsgebiets gemeinsam gestellt, kann ihnen ausarbeitung
+die
+der Gemeindevorstand57 mit dem Einleitungsbeschluss auf ihr Begeh- durch
+Grundren die Aufstellung des Quartierplans überlassen.
+eigentümer
 2 Der von den Grundeigentümern aufgestellte Quartierplan muss
 hinsichtlich der Abgrenzung, der Abzüge für öffentliche Verkehrswege und für Versorgungsanlagen sowie der Zuteilungen und sonstigen Rechtsverhältnisse an Erschliessungsanlagen den gesetzlichen
 Anforderungen entsprechen. Im Übrigen kann er andere und weiter
@@ -1636,7 +1631,6 @@ ist auch deren Zustimmung nötig.
 wird vom Gemeindevorstand57 unter den Voraussetzungen und mit den
 rechtlichen Folgen genehmigt, die für die Festsetzung eines amtlich
 aufgestellten Quartierplans gelten.
-
 § 160 b.26 Bei Quartierplanrevisionen, die sich auf Teilmassnahmen E. Revision
 beschränken, kann der Gemeindevorstand57 unmittelbar nach rechtskräftiger Genehmigung der Verfahrenseinleitung durch die zuständige
 Direktion51 den Revisionsentwurf auflegen und zu einer Versammlung
@@ -1647,16 +1641,17 @@ einladen, die der zweiten Versammlung im ordentlichen Verfahren entspricht.
 wobei auf die Vermarkung und die Aufnahme im Feld verzichtet werden kann, soweit das Vermessungsrecht es zulässt; die Beteiligten erhalten die sie betreffenden Auszüge aus den Mutationsunterlagen.
 2 Hernach gibt der Gemeindevorstand57 unter Beifügung der nötigen Unterlagen die Anmeldung für den grundbuchlichen Vollzug des
 Quartierplans ab.
-3 Liegt lediglich eine Teilgenehmigung des Quartierplans vor, erfolgt
-die Anmeldung für den genehmigten Teil.
 
-1. 1. 26 - 131
+1. 7. 26 - 133
 
 37
 
 700.1
 
 Planungs- und Baugesetz (PBG)
+
+3 Liegt lediglich eine Teilgenehmigung des Quartierplans vor, erfolgt
+die Anmeldung für den genehmigten Teil.
 
 B. Geldschulden und
 -forderungen
@@ -1702,9 +1697,6 @@ I. Grundsatz
 gemeinschaftlichen Ausstattungen und Ausrüstungen können durch
 die beteiligten Grundeigentümer gebaut werden.
 2 Die Projekte müssen den technischen Anforderungen vergleichbarer öffentlicher Werke entsprechen.
-3 Dem Werkträger, in dessen Eigentum die Erschliessungsanlagen
-nach ihrer Vollendung übergehen, stehen Projektgenehmigung und
-Aufsicht über den Bau zu.
 
 38
 
@@ -1712,6 +1704,9 @@ Planungs- und Baugesetz (PBG)
 
 700.1
 
+3 Dem Werkträger, in dessen Eigentum die Erschliessungsanlagen
+nach ihrer Vollendung übergehen, stehen Projektgenehmigung und
+Aufsicht über den Bau zu.
 4 Der Gemeindevorstand57 genehmigt die Projekte der gemeinschaftlichen Ausstattungen und Ausrüstungen und beaufsichtigt deren Bau.
 
 § 167. 1 Ist die Groberschliessung rechtlich und finanziell gesichert, II. Gemeinde
@@ -1741,7 +1736,7 @@ auf eigene Kosten anzupassen.27
 Werkträgers über, soweit das Eigentum nicht schon aufgrund der Zu- I. Erschliessungsanlagen
 teilung übertragen worden ist.
 
-1. 1. 26 - 131
+1. 7. 26 - 133
 
 39
 
@@ -1835,7 +1830,7 @@ wünschbar erscheinen lassen, durch den Gemeindevorstand57 von Amtes wegen durch
 § 182. Die Quartierplankommission oder das Bauamt unterbrei- II. Entwurf
 tet den Beteiligten einen Entwurf und strebt dabei eine gütliche Einigung an.
 
-1. 1. 26 - 131
+1. 7. 26 - 133
 
 41
 
@@ -1923,7 +1918,7 @@ oder Geschäftsräume, hat das Unternehmen alle zumutbaren Anstren- der Mieter
 gungen zur Beschaffung oder Vermittlung von geeigneten Ersatzräumen für die betroffenen Eigentümer, Mieter und Pächter im Zeitpunkt
 der Planfestsetzung vorzukehren; der Nachweis dafür ist spätestens
 vor Baubeginn zu erbringen.
-1. 1. 26 - 131
+1. 7. 26 - 133
 
 43
 
@@ -2018,7 +2013,7 @@ g.27 seltene oder vom Aussterben bedrohte Tiere und Pflanzen und
 die für ihre Erhaltung nötigen Lebensräume.
 2 Über die Schutzobjekte erstellen die für Schutzmassnahmen zuständigen Behörden Inventare. Die Inventare stehen bei den Gemeindeverwaltungen am Ort der gelegenen Sache, die überkommunalen überdies bei der zuständigen Direktion33, zur Einsichtnahme offen.26
 
-1. 1. 26 - 131
+1. 7. 26 - 133
 
 45
 
@@ -2122,7 +2117,7 @@ kann eine Schutzmassnahme nur bei wesentlich veränderten Verhältnissen angeord
 § 214. 1 Bewirkt die Schutzmassnahme eine materielle Enteig- II. Heimschlagsnung, steht dem Betroffenen neben einem allfälligen Entschädigungs- recht
 anspruch das Heimschlagsrecht zu.
 
-1. 1. 26 - 131
+1. 7. 26 - 133
 
 47
 
@@ -2201,7 +2196,7 @@ hiefür nötigenfalls Vorleistungen zu erbringen,
 b. an bestehende derartige Werke gegen angemessene Entschädigung
 anzuschliessen.
 
-1. 1. 26 - 131
+1. 7. 26 - 133
 
 49
 
@@ -2296,7 +2291,7 @@ je nach den Umständen einer Bewilligung oder Konzession.
 2 Die Inanspruchnahme ist zu entschädigen, soweit sie nicht nach
 planungsrechtlichen Festlegungen und Bestimmungen vorgeschrieben
 oder erlaubt ist.
-1. 1. 26 - 131
+1. 7. 26 - 133
 
 51
 
@@ -2382,7 +2377,7 @@ und der Benützer. Bei grösseren Überbauungen muss überdies die Erreichbarkei
 verlangen, wo dies technisch möglich und zumutbar ist.27
 2 Zufahrten sollen für jedermann verkehrssicher sein. Der Regierungsrat erlässt über die Anforderungen Normalien7.27
 
-1. 1. 26 - 131
+1. 7. 26 - 133
 
 53
 
@@ -2470,7 +2465,7 @@ lichen baulichen Massnahmen bestimmt sich nach den anerkannten Bestimmungen
 Regeln der Baukunde. Der Regierungsrat bezeichnet die massgebenden Regelwerke.
 2 Im Übrigen ist das Behindertengleichstellungsgesetz anwendbar.
 
-1. 1. 26 - 131
+1. 7. 26 - 133
 
 55
 
@@ -2562,7 +2557,7 @@ sind.
 4 In der Bau- und Zonenordnung können die Anforderungen an die
 Ausstattung der Abstellplätze genauer geregelt werden.
 
-1. 1. 26 - 131
+1. 7. 26 - 133
 
 57
 
@@ -2642,7 +2637,7 @@ Ausnützung, Bauweise und Nutzweise aus der Bau- und Zonenordnung und aus den Ba
 2 Die Bau- und Zonenordnung geht dabei den Bauvorschriften des
 kantonalen Rechts vor, soweit sie sich innerhalb der Rechtsetzungsbefugnis der Gemeinde hält.
 
-1. 1. 26 - 131
+1. 7. 26 - 133
 
 59
 
@@ -2723,7 +2718,7 @@ Mass zu berücksichtigen.
 Grundstücksteile.
 2 Die Flächen der Hauszufahrten werden angerechnet. Nicht angerechnet werden die Flächen der Grund-, Grob- und Feinerschliessung.
 
-1. 1. 26 - 131
+1. 7. 26 - 133
 
 61
 
@@ -2811,7 +2806,7 @@ rückwärtig um das Mass der Mehrhöhe, unter Vorbehalt der Bestimmungen für Ho
 3 Durch nachbarliche Vereinbarung kann unter Vorbehalt einwandfreier wohnhygienischer und feuerpolizeilicher Verhältnisse ein
 Näherbaurecht begründet werden.26
 
-1. 1. 26 - 131
+1. 7. 26 - 133
 
 63
 
@@ -2904,7 +2899,7 @@ deren um einen Neuntel vergrösserten Abstand und kann um das Mass
 einer allfälligen Gebäuderückversetzung erhöht werden. Sie gilt bis auf
 eine Tiefe von 15 m. Im Bereich unterschiedlicher Baulinienabstände ist
 bis auf eine Tiefe von 15 m der grössere Abstand massgebend.
-1. 1. 26 - 131
+1. 7. 26 - 133
 
 65
 
@@ -2921,8 +2916,8 @@ Begriff
 
 § 281.55, 59 Die Gesamthöhe ist der grösste Höhenunterschied zwischen dem höchsten Punkt der Dachkonstruktion und den lotrecht
 darunter liegenden Punkten auf dem massgebenden Terrain.
-4. Hochhäuser55
 
+4. Hochhäuser55
 Begriff und
 Zulässigkeit
 
@@ -2996,7 +2991,7 @@ jeder auf eigenem Grund eine hinreichende Brandmauer zu errichten.
 der Mauer, Gebäude zu scheiden und zu sichern, nicht beeinträchtigt
 wird. Für das Verfahren gelten die Bestimmungen über die Inanspruchnahme von Nachbargrundstücken.
 
-1. 1. 26 - 131
+1. 7. 26 - 133
 
 67
 
@@ -3078,7 +3073,7 @@ der Bodenfläche zu betragen.27
 Bauten und Anlagen, sowie bei einschränkenden Schutzbestimmungen für die Dachgestaltungen bei geschützten Einzelobjekten oder in
 Kernzonen.27
 
-1. 1. 26 - 131
+1. 7. 26 - 133
 
 69
 
@@ -3168,7 +3163,7 @@ n.70 das Fällen von Bäumen, für die eine Erhaltungspflicht besteht,
 o.69 wesentliche Veränderung der Umgebungsgestaltung, sofern sie
 die Begrünung beeinträchtigen.
 
-1. 1. 26 - 131
+1. 7. 26 - 133
 
 71
 
@@ -3261,7 +3256,7 @@ erfolgt ist.
 § 317. Die Wahrung anderer Ansprüche richtet sich inhaltlich B. Privatrecht
 nach dem Privatrecht und für das Verfahren nach dem Zivilprozessrecht13.
 
-1. 1. 26 - 131
+1. 7. 26 - 133
 
 73
 
@@ -3351,7 +3346,7 @@ Anzeigeverfahren ein Audienzverfahren einführen.
 Sanierungen
 im Anzeigeverfahren beurteilt.
 
-1. 1. 26 - 131
+1. 7. 26 - 133
 
 75
 
@@ -3443,7 +3438,7 @@ musste.
 eine Anordnung nicht ab oder kann eine Anordnung nicht auf der Plattform zum Abruf bereitgestellt werden, wird die Anordnung schriftlich
 mitgeteilt, sofern ein inländisches Zustelldomizil bekannt ist.
 
-1. 1. 26 - 131
+1. 7. 26 - 133
 
 77
 
@@ -3541,7 +3536,7 @@ Streitwert oder dem tatsächlichen Streitinteresse fest.
 durch die angefochtene Anordnung berührt ist und ein schutzwürdiges BeschwerdeInteresse an ihrer Aufhebung oder Änderung hat. Dasselbe gilt für die legitimation
 I. Allgemein
 Anfechtung von Erlassen.22
-1. 1. 26 - 131
+1. 7. 26 - 133
 
 79
 
@@ -3627,7 +3622,7 @@ VII. Titel: Einführungs- und Schlussbestimmungen
 § 342. 1 Nach Inkrafttreten dieses Gesetzes sind innert zwei Jahren A. Richtder kantonale Gesamtplan, innert vier Jahren die regionalen Gesamt- planungen
 pläne und innert fünf Jahren die kommunalen Gesamtpläne festzusetzen.
 
-1. 1. 26 - 131
+1. 7. 26 - 133
 
 81
 
@@ -3724,7 +3719,7 @@ tige Vorhaben unterliegen hinsichtlich Inhalt und Verfahren den neuen bewilligun
 Vorhaben
 diums unzumutbar ist.
 
-1. 1. 26 - 131
+1. 7. 26 - 133
 
 83
 
@@ -3830,7 +3825,7 @@ Sachverhalte bedürfen der Genehmigung durch den Kantonsrat.
 Normalien
 gesehenen Fällen Richtlinien und Normalien.
 
-1. 1. 26 - 131
+1. 7. 26 - 133
 
 85
 
@@ -3894,7 +3889,7 @@ Die bisherigen Zuständigkeiten gelten auch dann, wenn die Rechtsmittelfrist vor
 hat, aber erst nachher endet. Im Übrigen findet das neue Recht auf
 hängige Verfahren Anwendung.
 
-1. 1. 26 - 131
+1. 7. 26 - 133
 
 87
 
@@ -3968,7 +3963,7 @@ Inkrafttreten: 1. April 1976 (OS 46, 41) und 1. Juli 1978 (OS 46, 833).
 18 Text siehe OS 45, 643 ff., und OS 51, 848.
 2
 
-1. 1. 26 - 131
+1. 7. 26 - 133
 
 89
 
@@ -4067,7 +4062,7 @@ In Kraft seit 1. März 2017.
 59 Übergangsbestimmungen zur Änderung vom 14. September 2015. In Kraft seit
 1. März 2017 (siehe Anhang).
 
-1. 1. 26 - 131
+1. 7. 26 - 133
 
 91
 
@@ -4106,6 +4101,7 @@ Heimatschutz und für Erholungsgebiete vom 14. Dezember 2020 (OS 76, 331;
 ABl 2019-11-29). In Kraft seit 1. September 2025.
 74 Eingefügt durch G vom 27. Januar 2025 (OS 80, 277; ABl 2024-05-31). In Kraft
 seit 1. November 2025.
+75 Fassung gemäss Wassergesetz vom 12. Dezember 2022 (OS 81, 145; ABl 202002-28). In Kraft seit 1. Juni 2026.
 
 92
 
@@ -4152,7 +4148,7 @@ ein Dachgeschoss über Flachdächern sowie ein anrechenbares Untergeschoss zugel
 
 Weitergeltung gemäss (OS 72, 52).
 
-1. 1. 26 - 131
+1. 7. 26 - 133
 
 93
 
@@ -4242,7 +4238,7 @@ und Industriegeleise hinausragen, müssen jedoch entschädigungslos
 beseitigt werden, sobald die Ausführung des Werks oder der Anlage,
 wofür die Baulinie festgesetzt worden ist, dies erfordert.
 
-1. 1. 26 - 131
+1. 7. 26 - 133
 
 95
 
@@ -4326,7 +4322,7 @@ Grundstückteile der Bauzone.
 schen Fassade und massgebender Grenzlinie, der Gebäudeabstand Gebäudeabstand
 diejenige zwischen zwei Gebäuden.
 
-1. 1. 26 - 131
+1. 7. 26 - 133
 
 97
 
@@ -4413,7 +4409,7 @@ zu rechnen.27
 deren um einen Neuntel vergrösserten Abstand; sie kann um das Mass
 einer allfälligen Gebäuderückversetzung erhöht werden.
 
-1. 1. 26 - 131
+1. 7. 26 - 133
 
 99
 
@@ -4480,6 +4476,6 @@ Planungs- und Baugesetz (PBG)
 unterschritten werden.
 3 In Dachräumen muss die Mindesthöhe wenigstens über der halben Bodenfläche vorhanden sein.
 
-1. 1. 26 - 131
+1. 7. 26 - 133
 
 101
