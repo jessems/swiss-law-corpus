@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.0.13"
 title: "Verordnung zur Bezeichnung der Verwaltungseinheiten der Direktionen des Staatsrats und der Staatskanzlei"
 lang: "de"
-version: "2025-08-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/122.0.13/versions/8216/show_as_json"
+version: "2026-06-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/122.0.13/versions/8619/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6194"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung zur Bezeichnung der Verwaltungseinheiten der Direktionen des Staatsrats und der Staatskanzlei
 
-vom 09.07.2002 (Fassung in Kraft getreten am 01.08.2025)
+vom 09.07.2002 (Fassung in Kraft getreten am 01.06.2026)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -170,7 +170,7 @@ beschliesst:
 <sup>1</sup> Der Staatskanzlei sind folgende Verwaltungseinheiten unterstellt:
 
 - a) das Amt für Gesetzgebung (GeGA);
-- b) das Amt für Drucksachen und Material (DMA);
+- b) …
 - c) das Staatsarchiv (StAF).
 
 <sup>2</sup> Ihr ist ausserdem die kantonale Behörde für Öffentlichkeit, Datenschutz und Mediation (ÖDSMB) administrativ zugewiesen.
@@ -184,7 +184,7 @@ beschliesst:
 - c) das Amt für Personal und Organisation;
 - d) das Amt für Informatik und Telekommunikation;
 - e) das Hochbauamt;
-- f) das Amt für Drucksachen und Material;
+- f) …
 - g) das Staatsarchiv.
 - h) das Amt für Statistik und Daten.
 
@@ -207,7 +207,7 @@ beschliesst:
 
 # ANHÄNGE IN DER FORM SEPARATER DOKUMENTE
 
-- [Anhang 1: Organigramme (Art. 10)](https://bdlf.fr.ch/api/annex_document_dictionaries/7640)
+- [Anhang 1: Organigramme (Art. 10)](https://bdlf.fr.ch/api/annex_document_dictionaries/9421)
 
 # Änderungstabelle – Nach Beschlussdatum
 
@@ -316,6 +316,8 @@ beschliesst:
 | 07.01.2025 | Art. 9 Abs. 1, h) | eingefügt | 01.02.2025 | 2025_003 |
 | 07.01.2025 | Anhang 1 | Inhalt geändert | 01.02.2025 | 2025_003 |
 | 17.06.2025 | Art. 1 Abs. 2, b) | aufgehoben | 01.08.2025 | 2025_038 |
+| 26.05.2026 | Art. 8 Abs. 1, b) | aufgehoben | 01.06.2026 | 2026_039 |
+| 26.05.2026 | Art. 9 Abs. 1, f) | aufgehoben | 01.06.2026 | 2026_039 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -392,8 +394,10 @@ beschliesst:
 | Art. 8 | geändert | 14.12.2010 | 01.01.2011 | 2010_144 |
 | Art. 8 | geändert | 07.12.2015 | 01.01.2016 | 2015_134 |
 | Art. 8 | geändert | 08.11.2016 | 01.01.2017 | 2016_149 |
+| Art. 8 Abs. 1, b) | aufgehoben | 26.05.2026 | 01.06.2026 | 2026_039 |
 | Art. 8 Abs. 2 | geändert | 31.01.2022 | 01.01.2022 | 2022_010 |
 | Art. 9 | geändert | 07.12.2015 | 01.01.2016 | 2015_134 |
+| Art. 9 Abs. 1, f) | aufgehoben | 26.05.2026 | 01.06.2026 | 2026_039 |
 | Art. 9 Abs. 1, h) | eingefügt | 07.01.2025 | 01.02.2025 | 2025_003 |
 | Art. 10 | geändert | 13.03.2012 | 15.03.2012 | 2012_023 |
 | Anhang 1 | Inhalt geändert | 12.12.2006 | 01.01.2007 | 2006_161 |
