@@ -1,92 +1,90 @@
 ---
 jurisdiction: "ZH"
 number: "810.11"
-title: "Verordnung über die Entschädigung der Bezirksärztinnen und Bezirksärzte"
+title: "Verordnung über die Bezirksärztinnen und Bezirksärzte"
 lang: "de"
-version: "2011-01-01"
-source: "https://www.lexfind.ch/tolv/124601/de"
+version: "2026-06-01"
+source: "https://zh.odat.ch/cc/810.11-133.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22370"
-format: "pdf"
+format: "odat"
+license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
 ---
 
-Entschädigung der Bezirksärztinnen und Bezirksärzte (VEB)
+Verordnung über die Bezirksärztinnen und Bezirksärzte (VBÄ)
 
-810.11
+(vom 11. März 2026)[^1][^2]
 
-Verordnung
-über die Entschädigung der Bezirksärztinnen
-und Bezirksärzte (VEB)7
-(vom 12. Dezember 1963)1
-§ 1.7 1 Die Bezirksärztinnen und Bezirksärzte und ihre Stellver- Arten der Enttretungen beziehen jährlich Wartegelder sowie Entschädigungen für schädigung
-die einzelnen Verrichtungen.
-2 Die für besondere Aufgaben im ganzen Kanton eingesetzten ausserordentlichen Bezirksärztinnen und Bezirksärzte werden lediglich
-für die einzelnen Verrichtungen entschädigt.
-3 Den von der Bezirksärztin oder vom Bezirksarzt Zürich zugezogenen ausserordentlichen Stellvertretungen für den polizeiärztlichen
-Dienst werden Fr. 400 je Dienstwoche ausgerichtet. Für die einzelnen
-Verrichtungen werden sie ausschliesslich nach der Verordnung über die
-Gebühren und Kostenansätze der Strafverfolgungsbehörden3 entschädigt.
-§ 2. 1 Das jährliche Wartegeld der Bezirksärzte beträgt Fr. 8000, Wartegeld
-dasjenige ihrer Stellvertreter Fr. 5500.4
-2 Im Wartegeld ist die Entschädigung für geringfügige Bemühungen, wie Auskünfte und dergleichen, inbegriffen.
-§ 3.5 1 Für die einzelnen Verrichtungen bemisst sich die Entschä- Entschädigungen für einzelne
-digung nach dem Tarmed und dem SUVA-Taxpunktwert.
-Verrichtungen
-2 Handelt die Bezirksärztin oder der Bezirksarzt auf Verlangen von
-6
-Behörden oder Privaten, stellt sie oder er ihnen Rechnung.
-3 In den übrigen Fällen legt der Kantonsärztliche Dienst die Höhe
-der Entschädigung fest.6
-§ 4.8
-§ 5.7 1 Für die Teilnahme an amtsärztlichen Fortbildungskursen Kurse und
-und Tagungen kann der Kantonsärztliche Dienst ein Taggeld bis zu Tagungen
-Fr. 270 für den halben und Fr. 400 für den ganzen Tag ausrichten. Er
-kann auch die Kurs- und Tagungskosten vergüten.
-2 Ausserdem werden den Teilnehmerinnen und Teilnehmern die
-Fahrkosten nach den für die oberen kantonalen Angestellten geltenden Bestimmungen ersetzt.
+Der Regierungsrat beschliesst:
 
-1. 1. 11 - 71
+# A. Bezirksärztinnen und Bezirksärzte
 
-1
+###### § 1 Anzahl und Amtsdauer
 
-810.11
+<sup>1</sup> Das Amt für Gesundheit ernennt nach Möglichkeit für jeden Bezirk zwei Bezirksärztinnen oder Bezirksärzte.
 
-Entschädigung der Bezirksärztinnen und Bezirksärzte (VEB)
+<sup>2</sup> Die Amtsdauer beträgt vier Jahre.
 
-Vollamtliche
-Bezirksärzte
-und Adjunkte
+###### § 2 Voraussetzungen
 
-§ 6.5 Angestellte des Kantons mit einem vollen Pensum, die auch
-bezirksärztliche Aufgaben erfüllen, beziehen lediglich Entschädigungen
-gemäss § 3. Die Bestimmungen des kantonalen Personalrechts bleiben
-vorbehalten.
+<sup>1</sup> Als Bezirksärztinnen und Bezirksärzte können Ärztinnen und Ärzte ernannt werden, die über eine Bewilligung zur selbstständigen Berufsausübung im Kanton verfügen.
 
-Rekurs
+<sup>2</sup> Sie haben eine Praxis im betreffenden Bezirk zu führen.
 
-§ 7.7 Gegen die Festsetzung der Entschädigungen kann Rekurs
-nach §§ 19 ff. des Verwaltungsrechtspflegegesetzes vom 24. Mai 19592
-bei der Gesundheitsdirektion erhoben werden.
+<sup>3</sup> Vom Erfordernis gemäss Abs. 2 kann aus wichtigem Grund abgewichen werden.
 
-Inkrafttreten
+###### § 3 Entschädigung – a. jährliche Pauschale
 
-§ 8. Diese Verordnung tritt am 1. Januar 1964 in Kraft. Auf den
-gleichen Zeitpunkt wird die Verordnung über die Entschädigung der
-Bezirksärzte vom 8. Oktober 1959 aufgehoben.
+<sup>1</sup> Das Amt für Gesundheit richtet den Bezirksärztinnen und Bezirksärzten eine jährliche Pauschale von Fr. 7000 aus.
 
-1
+<sup>2</sup> In der Pauschale inbegriffen sind
 
-OS 41, 623 und GS VI, 21. Vom Regierungsrat erlassen.
-LS 175.2.
-3 LS 323.1.
-4 Fassung gemäss RRB vom 14. Juni 2000 (OS 56, 137). In Kraft seit 1. Januar
-2000.
-5 Fassung gemäss RRB vom 4. Juni 2003 (OS 58, 122). In Kraft seit 1. Juli 2003.
-6 Eingefügt durch RRB vom 6. Oktober 2010 (OS 65, 744; ABl 2010, 2181). In
-Kraft seit 1. Januar 2011.
-7 Fassung gemäss RRB vom 6. Oktober 2010 (OS 65, 744; ABl 2010, 2181). In
-Kraft seit 1. Januar 2011.
-8 Aufgehoben durch RRB vom 6. Oktober 2010 (OS 65, 744; ABl 2010, 2181).
-In Kraft seit 1. Januar 2011.
-2
+- a. die Entschädigung für geringfügige Bemühungen, insbesondere für die Erteilung von Auskünften,
+- b. die Auslagen für Fortbildungsveranstaltungen gemäss § 6.
 
-2
+###### § 4 b. einzelne Verrichtungen
+
+<sup>1</sup> Die Entschädigung für einzelne ärztliche Verrichtungen bemisst sich nach den geltenden ärztlichen Tarifen.
+
+<sup>2</sup> In den übrigen Fällen legt das Amt für Gesundheit die Entschädigung fest.
+
+<sup>3</sup> Für Verrichtungen auf Verlangen von Behörden oder Privaten erheben die Bezirksärztinnen und Bezirksärzte von diesen die anwendbare Gebühr.
+
+###### § 5 c. öffentlich-rechtliche Arbeitsverhältnisse
+
+Werden bezirksärztliche Aufgaben im Rahmen eines öffentlich-rechtlichen Arbeitsverhältnisses erfüllt, sind nur einzelne Verrichtungen gemäss § 4 Abs. 3 entschädigungsberechtigt.
+
+###### § 6 Fortbildungsveranstaltungen
+
+<sup>1</sup> Das Amt für Gesundheit führt Fortbildungsveranstaltungen durch.
+
+<sup>2</sup> Die Teilnahme ist für die Bezirksärztinnen und Bezirksärzte verpflichtend.
+
+<sup>3</sup> Das Amt für Gesundheit kann sie auf begründetes Gesuch hin im Einzelfall von der Teilnahme entbinden.
+
+###### § 7 Entlassung – a. auf Gesuch hin
+
+<sup>1</sup> Das Amt für Gesundheit kann Bezirksärztinnen und Bezirksärzte auf Gesuch hin mit einer Frist von sechs Monaten auf das Ende eines Monats vorzeitig aus ihrem Amt entlassen, wenn dadurch keine wesentlichen Interessen des Kantons beeinträchtigt werden.
+
+<sup>2</sup> Aus besonderen Gründen kann das Amt für Gesundheit die Entlassung auf einen früheren Zeitpunkt bewilligen.
+
+###### § 8 b. wegen Unzumutbarkeit
+
+Das Amt für Gesundheit kann Bezirksärztinnen und Bezirksärzte jederzeit aus dem Amt entlassen, wenn die Fortsetzung ihrer Amtstätigkeit unzumutbar ist.
+
+# B. Übertragung bezirksärztlicher Aufgaben
+
+###### § 9 Dauer
+
+<sup>1</sup> Die Übertragung von bezirksärztlichen Aufgaben gemäss § 60 Abs. 4 des Gesundheitsgesetzes vom 2. April 2007[^3] erfolgt auf unbestimmte Zeit.
+
+<sup>2</sup> Sie kann vom Amt für Gesundheit oder von der Gemeinde oder Einrichtung, der die Aufgaben übertragen worden sind, mit einer Frist von sechs Monaten auf das Ende eines Monats beendet werden.
+
+<sup>3</sup> Ist die Fortsetzung der Übertragung unzumutbar, kann diese jederzeit beendet werden.
+
+###### § 10 Entschädigung
+
+Die Entschädigung von Gemeinden oder Einrichtungen, denen bezirksärztliche Aufgaben übertragen worden sind, richtet sich sinngemäss nach § 4.
+
+[^1]: OS 81, 252; Begründung siehe ABl 2026-03-27.
+[^2]: Inkrafttreten: 1. Juni 2026.
+[^3]: LS 810.1.
