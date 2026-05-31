@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1997/2187_2187_2187"
 title: "Legge del 30 aprile 1997 sulle telecomunicazioni (LTC)"
 short: "LTC"
 lang: "it"
-version: "2023-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2187_2187_2187/20230901/it/xml/fedlex-data-admin-ch-eli-cc-1997-2187_2187_2187-20230901-it-xml-6.xml"
+version: "2026-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2187_2187_2187/20260601/it/xml/fedlex-data-admin-ch-eli-cc-1997-2187_2187_2187-20260601-it-xml-8.xml"
 format: "akn"
 ---
 
@@ -16,11 +16,11 @@ Legge<br>sulle telecomunicazioni
 
 (LTC)
 
-del 30 aprile 1997 (Stato 1° settembre 2023)
+del 30 aprile 1997 (Stato 1° giugno 2026)
 
 L’Assemblea federale della Confederazione Svizzera,
 
-visto l’articolo 92 della Costituzione federale[^1];[^2]<br>visto il messaggio del Consiglio federale del 10 giugno 1996<sup>©FF_1996_II®</sup>[^3],
+visto l’articolo 92 della Costituzione federale[^1];[^2]<br>visto il messaggio del Consiglio federale del 10 giugno 1996[^3],
 
 decreta:
 
@@ -54,7 +54,7 @@ Nella presente legge s’intende per:[^8]
 - c<sup>bis</sup>.[^9] *servizio telefonico pubblico:*servizio di telecomunicazione che permette la trasmissione della voce in tempo reale mediante uno o più elementi di indirizzo previsti a tale scopo nel quadro di un piano di numerazione nazionale o internazionale;
 - c<sup>ter</sup>.[^10] *servizio a valore aggiunto:* prestazione fornita mediante un servizio di telecomunicazione e fatturata agli utenti dal loro fornitore di servizi di telecomunicazione in aggiunta ai servizi di telecomunicazione;
 - d. *impianti di telecomunicazione:*apparecchi, linee o altri dispositivi previsti o impiegati per la trasmissione di informazioni mediante telecomunicazione;
-- [tab] d<sup>bis</sup>. e d<sup>ter</sup>.[^11] ...
+- d<sup>bis</sup>. e d<sup>ter</sup>.[^11] ...
 - e.[^12] *interconnessione*: accesso mediante la connessione di impianti e servizi di due fornitori di servizi di telecomunicazione che ne permette l’integrazione funzionale mediante sistemi logici e tecniche di telecomunicazione e che rende possibile l’accesso a servizi di terzi;
 - e<sup>bis</sup>.[^13] *linee affittate*: fornitura di capacità di trasmissione trasparenti tra collegamenti punto-punto;
 - e<sup>ter</sup>.[^14] *canalizzazioni di cavi*: condotte sotterranee in cui sono inserite le linee per la trasmissione di informazioni mediante telecomunicazione, inclusi i pozzi d’accesso;
@@ -122,7 +122,7 @@ I fornitori di servizi di telecomunicazione bloccano l’accesso alla telefonia 
 I fornitori di servizi di telecomunicazione che detengono una posizione dominante sul mercato devono concedere agli altri fornitori, in modo trasparente e non discriminatorio e a prezzi orientati ai costi, le seguenti prestazioni d’accesso ai loro dispositivi e servizi:[^27]
 
 - a.[^28] accesso completamente disaggregato al collegamento d’utente per utilizzare tutto lo spettro di frequenze disponibile sulla coppia elicoidale metallica;
-- [tab] b. e c.[^29] *...*
+- b. e c.[^29] *...*
 - d. interconnessione;
 - e. linee affittate;
 - f. accesso alle canalizzazioni di cavi, se queste dispongono di capacità sufficienti.
@@ -809,15 +809,15 @@ Le persone che sono o erano incaricate di svolgere compiti di servizio nell’am
 
 ###### Art. 45a[^163] Protezione dei fanciulli e degli adolescenti[^164]
 
-<sup>1</sup> Il Consiglio federale può emanare disposizioni volte a proteggere i fanciulli e gli adolescenti dai pericoli derivanti dall’utilizzazione dei servizi di telecomunicazione. Può segnatamente obbligare i fornitori di servizi d’accesso a Internet a consigliare i loro clienti sulle possibili misure in materia di protezione dei fanciulli e degli adolescenti.[^165]
+<sup>1</sup> I fornitori di servizi di telecomunicazione lottano contro la pubblicità effettuata in modo sleale ai sensi dell’articolo 3 capoverso 1 lettere o, u e v della legge federale del 19 dicembre 1986[^165] contro la concorrenza sleale.[^166]
 
 <sup>2</sup> Il Consiglio federale può determinare le misure di lotta appropriate e necessarie.
 
-###### Art. 45b[^166] Dati relativi all’ubicazione
+###### Art. 45b[^167] Dati relativi all’ubicazione
 
 I fornitori di servizi di telecomunicazione possono elaborare dati relativi all’ubicazione dei loro clienti soltanto per fornire e fatturare servizi di telecomunicazione; possono farlo anche per servizi d’altro genere se i clienti hanno dato previamente il loro consenso oppure se i dati sono previamente resi anonimi.
 
-###### Art. 45c[^167] Dati memorizzati su apparecchi di terzi
+###### Art. 45c[^168] Dati memorizzati su apparecchi di terzi
 
 L’elaborazione, attraverso la trasmissione mediante telecomunicazione, di dati memorizzati su apparecchi di terzi è autorizzata unicamente:
 
@@ -828,17 +828,17 @@ L’elaborazione, attraverso la trasmissione mediante telecomunicazione, di dati
 
 Il Consiglio federale disciplina in particolare l’identificazione del collegamento che ha stabilito la chiamata, la deviazione della stessa, l’impiego di dati relativi al traffico delle telecomunicazioni nonché la sicurezza dei servizi di telecomunicazione contro le intercettazioni e le ingerenze non autorizzate. In tale contesto, tiene conto della protezione della personalità degli utenti e degli interessi pubblici preponderanti.
 
-###### Art. 46a[^168] Protezione dei fanciulli e degli adolescenti
+###### Art. 46a[^169] Protezione dei fanciulli e degli adolescenti
 
 <sup>1</sup> Il Consiglio federale può emanare disposizioni volte a proteggere i fanciulli e gli adolescenti dai pericoli derivanti dall’utilizzazione dei servizi di telecomunicazione. Può segnatamente obbligare i fornitori di servizi d’accesso a Internet a consigliare i loro clienti sulle possibili misure in materia di protezione dei fanciulli e degli adolescenti.
 
-<sup>2</sup> Allo scopo di cancellare tempestivamente e su scala internazionale informazioni dai contenuti pornografici ai sensi dell’articolo 197 capoversi 4 e 5 del Codice penale[^169], l’UFCOM, l’Ufficio federale di polizia e i servizi cantonali competenti coordinano misure adeguate. Possono sostenere e far capo a servizi di segnalazione gestiti da terzi nonché ad autorità all’estero. Il Consiglio federale disciplina i dettagli.
+<sup>2</sup> Allo scopo di cancellare tempestivamente e su scala internazionale informazioni dai contenuti pornografici ai sensi dell’articolo 197 capoversi 4 e 5 del Codice penale[^170], l’UFCOM, l’Ufficio federale di polizia e i servizi cantonali competenti coordinano misure adeguate. Possono sostenere e far capo a servizi di segnalazione gestiti da terzi nonché ad autorità all’estero. Il Consiglio federale disciplina i dettagli.
 
 <sup>3</sup> I fornitori di servizi di telecomunicazione dissimulano le informazioni dai contenuti pornografici ai sensi dell’articolo 197 capoversi 4 e 5 del Codice penale segnalate loro dall’Ufficio federale di polizia. I fornitori di servizi di telecomunicazione segnalano all’Ufficio federale di polizia casi sospetti di informazioni dai contenuti pornografici ai sensi dell’articolo 197 capoversi 4 e 5 del Codice penale scoperti casualmente nel quadro della loro attività o segnalati loro per scritto da terzi.
 
 # Capitolo 8: Interessi nazionali importanti
 
-###### Art. 47[^170] Comunicazione a garanzia della sicurezza
+###### Art. 47[^171] Comunicazione a garanzia della sicurezza
 
 <sup>1</sup> Il Consiglio federale determina i servizi di telecomunicazione che i fornitori di servizi di telecomunicazione devono assicurare affinché l’esercito, la protezione civile, il Corpo delle guardie di confine, la polizia, i pompieri, i servizi di protezione e di salvataggio nonché gli stati maggiori di comando civili possano adempiere i propri compiti in tutte le situazioni.
 
@@ -846,17 +846,17 @@ Il Consiglio federale disciplina in particolare l’identificazione del collegam
 
 <sup>3</sup> Disciplina l’indennizzo per tali prestazioni tenendo in debito conto gli interessi del fornitore.
 
-<sup>4</sup> Può obbligare il personale necessario a prestare servizio se una situazione straordinaria lo richiede.
+<sup>4</sup> …[^172]
 
-<sup>5</sup> Sono fatte salve le disposizioni della legge militare del 3 febbraio 1995[^171] riguardanti la requisizione e la facoltà del generale di disporre.
+<sup>5</sup> Sono fatte salve le disposizioni della legge militare del 3 febbraio 1995[^173] riguardanti la requisizione e la facoltà del generale di disporre.
 
 ###### Art. 48 Limitazione del traffico delle telecomunicazioni
 
-<sup>1</sup> Il Consiglio federale può ordinare la sorveglianza, la restrizione o l’interruzione del traffico delle telecomunicazioni qualora una situazione straordinaria o altri importanti interessi nazionali lo esigano. Disciplina l’indennizzo per l’attuazione di tali misure tenendo in debito conto gli interessi delle persone incaricate.[^172]
+<sup>1</sup> Il Consiglio federale può ordinare la sorveglianza, la restrizione o l’interruzione del traffico delle telecomunicazioni qualora una situazione straordinaria o altri importanti interessi nazionali lo esigano. Disciplina l’indennizzo per l’attuazione di tali misure tenendo in debito conto gli interessi delle persone incaricate.[^174]
 
 <sup>2</sup> Le misure di cui al capoverso 1 non danno diritto né al risarcimento dei danni né al rimborso di tasse.
 
-###### Art. 48a[^173] Sicurezza
+###### Art. 48a[^175] Sicurezza
 
 <sup>1</sup> I fornitori di servizi di telecomunicazione lottano contro le manipolazioni non autorizzate degli impianti di telecomunicazione commesse con trasmissioni mediante telecomunicazione. Al fine di proteggere gli impianti, sono autorizzati a deviare o a impedire le comunicazioni e a dissimulare informazioni.
 
@@ -877,37 +877,37 @@ Al fine di proteggere dai pericoli, prevenire i danni e ridurre i rischi, il Con
 
 <sup>1</sup>
 
-È punito con una pena detentiva sino a tre anni o con una pena pecuniaria chiunque, incaricato di compiti di servizio nell’ambito delle telecomunicazioni:[^174]
+È punito con una pena detentiva sino a tre anni o con una pena pecuniaria chiunque, incaricato di compiti di servizio nell’ambito delle telecomunicazioni:[^176]
 
 - a. contraffà o dissimula informazioni;
 - b. dà occasione ad altri di contraffare o dissimulare informazioni.
 
-<sup>2</sup> Chiunque, per dolo, induce una persona incaricata di compiti di servizio nell’ambito delle telecomunicazioni a contraffare o a dissimulare informazioni, è punito con una pena detentiva sino a tre anni o con una pena pecuniaria.[^175]
+<sup>2</sup> Chiunque, per dolo, induce una persona incaricata di compiti di servizio nell’ambito delle telecomunicazioni a contraffare o a dissimulare informazioni, è punito con una pena detentiva sino a tre anni o con una pena pecuniaria.[^177]
 
 ###### Art. 50 Utilizzazione non autorizzata di informazioni
 
-Chiunque riceve, mediante un impianto di telecomunicazione, informazioni non pubbliche che non gli sono destinate e le utilizza abusivamente o le comunica a terzi, è punito con una pena detentiva sino a un anno o con una pena pecuniaria.[^176]
+Chiunque riceve, mediante un impianto di telecomunicazione, informazioni non pubbliche che non gli sono destinate e le utilizza abusivamente o le comunica a terzi, è punito con una pena detentiva sino a un anno o con una pena pecuniaria.[^178]
 
-###### Art. 51[^177]
+###### Art. 51[^179]
 
 ###### Art. 52 Contravvenzioni
 
 <sup>1</sup>
 
-È punito con una multa sino a 100 000 franchi chiunque:[^178]
+È punito con una multa sino a 100 000 franchi chiunque:[^180]
 
-- a.[^179] ...
-- b.[^180]
+- a.[^181] ...
+- b.[^182]
   utilizza lo spettro delle frequenze:
   - 1. senza la necessaria concessione,
   - 2. senza previa notifica, se richiesta,
   - 3. senza essere titolare del certificato di capacità necessario, o
   - 4. violando le disposizioni d’utilizzo o la concessione;
-- c.[^181] mette in servizio elementi di indirizzo gestiti a livello nazionale senza esserne autorizzato;
-- d.[^182] importa, offre, mette a disposizione sul mercato o mette in servizio impianti di telecomunicazione non conformi alle prescrizioni;
+- c.[^183] mette in servizio elementi di indirizzo gestiti a livello nazionale senza esserne autorizzato;
+- d.[^184] importa, offre, mette a disposizione sul mercato o mette in servizio impianti di telecomunicazione non conformi alle prescrizioni;
 - e. installa o esercita impianti di telecomunicazione non conformi alle prescrizioni;
 - f. cede impianti di telecomunicazione a persone non autorizzate;
-- g.[^183] fabbrica, importa, offre, mette a disposizione sul mercato, possiede, mette in servizio, installa o esercita impianti di telecomunicazione o altri dispositivi destinati a interferire nel traffico delle telecomunicazioni o nella radiodiffusione oppure a impedirli.
+- g.[^185] fabbrica, importa, offre, mette a disposizione sul mercato, possiede, mette in servizio, installa o esercita impianti di telecomunicazione o altri dispositivi destinati a interferire nel traffico delle telecomunicazioni o nella radiodiffusione oppure a impedirli.
 
 <sup>2</sup> Se l’atto avviene per negligenza, la multa può ammontare fino a 50 000 franchi.
 
@@ -917,11 +917,11 @@ Chiunque riceve, mediante un impianto di telecomunicazione, informazioni non pub
 
 ###### Art. 54 Altre disposizioni penali
 
-Sono applicabili gli articoli 14–18 della legge federale del 22 marzo 1974[^184] sul diritto penale amministrativo<sup>©RS_313.0_b®</sup>.
+Sono applicabili gli articoli 14–18 della legge federale del 22 marzo 1974[^186] sul diritto penale amministrativo.
 
 ###### Art. 55 Competenza
 
-<sup>1</sup> Le infrazioni di cui agli articoli 52–54 sono perseguite e giudicate dal DATEC secondo le prescrizioni della legge federale del 22 marzo 1974[^185] sul diritto penale amministrativo<sup>©RS_313.0_b®</sup>.
+<sup>1</sup> Le infrazioni di cui agli articoli 52–54 sono perseguite e giudicate dal DATEC secondo le prescrizioni della legge federale del 22 marzo 1974[^187] sul diritto penale amministrativo.
 
 <sup>2</sup> Il DATEC può delegare all’UFCOM il perseguimento e il giudizio delle infrazioni come pure l’esecuzione della decisione.
 
@@ -945,19 +945,19 @@ Sono applicabili gli articoli 14–18 della legge federale del 22 marzo 1974[^18
 
 # Capitolo 11: Vigilanza e rimedi giuridici
 
-###### Art. 58[^186] Vigilanza
+###### Art. 58[^188] Vigilanza
 
 <sup>1</sup> L’UFCOM vigila affinché il diritto internazionale delle telecomunicazioni, la presente legge, le prescrizioni d’esecuzione e le concessioni siano rispettati. Può delegare singoli compiti di vigilanza a organizzazioni di diritto privato e collaborare con esse.
 
 <sup>2</sup>
 
-Se accerta una violazione del diritto, l’UFCOM può:[^187]
+Se accerta una violazione del diritto, l’UFCOM può:[^189]
 
 - a. esigere che la persona fisica o giuridica responsabile della violazione vi ponga rimedio o prenda i provvedimenti necessari per evitare ch’essa abbia a ripetersi; questa persona deve comunicare all’UFCOM le disposizioni prese;
 - b. esigere che la persona fisica o giuridica responsabile della violazione versi alla Confederazione i proventi così conseguiti;
 - c. completare la concessione con oneri;
 - d. limitare, sospendere, revocare o ritirare la concessione oppure limitare, sospendere o vietare completamente l’attività della persona fisica o giuridica responsabile della violazione;
-- e.[^188] ritirare il certificato di capacità o imporre oneri al suo titolare.
+- e.[^190] ritirare il certificato di capacità o imporre oneri al suo titolare.
 
 <sup>3</sup> L’UFCOM ritira la concessione se le condizioni essenziali per il suo rilascio non sono più adempiute.
 
@@ -967,9 +967,9 @@ Se accerta una violazione del diritto, l’UFCOM può:[^187]
 
 ###### Art. 59 Obbligo d’informazione
 
-<sup>1</sup> Le persone sottostanti alla presente legge devono fornire all’autorità competente le informazioni necessarie alla sua esecuzione e alla sua valutazione.[^189]
+<sup>1</sup> Le persone sottostanti alla presente legge devono fornire all’autorità competente le informazioni necessarie alla sua esecuzione e alla sua valutazione.[^191]
 
-<sup>2</sup> Sono tenute a presentare regolarmente all’UFCOM i dati necessari all’allestimento di una statistica ufficiale sulle telecomunicazioni.[^190]
+<sup>2</sup> Sono tenute a presentare regolarmente all’UFCOM i dati necessari all’allestimento di una statistica ufficiale sulle telecomunicazioni.[^192]
 
 <sup>2bis</sup>
 
@@ -978,13 +978,13 @@ I dati raccolti o comunicati a scopi statistici possono essere utilizzati per al
 - a. una legge federale lo permette espressamente;
 - b. la persona interessata vi acconsente per scritto;
 - c. essi servono per valutare la legislazione sulle telecomunicazioni; o
-- d. essi servono quale base per l’adozione delle necessarie decisioni regolatrici.[^191]
+- d. essi servono quale base per l’adozione delle necessarie decisioni regolatrici.[^193]
 
-<sup>2ter</sup> L’UFCOM può pubblicare le quote di mercato.[^192]
+<sup>2ter</sup> L’UFCOM può pubblicare le quote di mercato.[^194]
 
 <sup>3</sup> Il Consiglio federale disciplina i dettagli.
 
-###### Art. 60[^193] Sanzioni amministrative
+###### Art. 60[^195] Sanzioni amministrative
 
 <sup>1</sup> L’impresa che viola il diritto applicabile, la concessione o una decisione passata in giudicato può essere tenuta a pagare un importo che può raggiungere il 10 per cento della cifra d’affari media realizzata in Svizzera nel corso degli ultimi tre esercizi.
 
@@ -992,7 +992,7 @@ I dati raccolti o comunicati a scopi statistici possono essere utilizzati per al
 
 <sup>3</sup> Per valutare l’importo della sanzione, l’autorità competente tiene conto in particolare della gravità della violazione e delle condizioni finanziarie dell’impresa.
 
-###### Art. 61[^194]
+###### Art. 61[^196]
 
 # Capitolo 12: Disposizioni finali
 
@@ -1004,37 +1004,37 @@ I dati raccolti o comunicati a scopi statistici possono essere utilizzati per al
 
 <sup>2</sup> Il Consiglio federale può delegare all’UFCOM l’adozione delle necessarie prescrizioni amministrative e tecniche.
 
-###### Art. 63[^195]
+###### Art. 63[^197]
 
-###### Art. 64 Cooperazione e accordi internazionali[^196]
+###### Art. 64 Cooperazione e accordi internazionali[^198]
 
 <sup>1</sup> Il Consiglio federale può concludere accordi internazionali che rientrano nel campo d’applicazione della presente legge.
 
 <sup>2</sup> In materia di accordi internazionali dal contenuto tecnico o amministrativo, può delegare questa competenza all’UFCOM.
 
-<sup>3</sup> La ComCom assume a livello internazionale i compiti che rientrano nel suo settore di competenza e rappresenta la Svizzera in seno alle organizzazioni internazionali interessate.[^197]
+<sup>3</sup> La ComCom assume a livello internazionale i compiti che rientrano nel suo settore di competenza e rappresenta la Svizzera in seno alle organizzazioni internazionali interessate.[^199]
 
-<sup>4</sup> L’UFCOM rappresenta gli interessi della Svizzera in seno alle organizzazioni e ai forum internazionali, segnatamente nel settore della governanza di Internet.[^198]
+<sup>4</sup> L’UFCOM rappresenta gli interessi della Svizzera in seno alle organizzazioni e ai forum internazionali, segnatamente nel settore della governanza di Internet.[^200]
 
-<sup>5</sup> Per rafforzare la tutela degli interessi della Svizzera, nel suo ambito di competenza l’UFCOM può assegnare a organizzazioni che ne fanno richiesta aiuti finanziari che non sono concessi nel quadro di accordi internazionali secondo i capoversi 1 e 2.[^199]
+<sup>5</sup> Per rafforzare la tutela degli interessi della Svizzera, nel suo ambito di competenza l’UFCOM può assegnare a organizzazioni che ne fanno richiesta aiuti finanziari che non sono concessi nel quadro di accordi internazionali secondo i capoversi 1 e 2.[^201]
 
-<sup>6</sup> L’importo dell’aiuto finanziario dipende dall’importanza dell’organizzazione, del progetto o del provvedimento a tutela degli interessi della Svizzera e dalle altre possibilità di finanziamento del beneficiario. Ammonta al massimo al 66 per cento del costo totale della prestazione per cui è stanziato l’aiuto.[^200]
+<sup>6</sup> L’importo dell’aiuto finanziario dipende dall’importanza dell’organizzazione, del progetto o del provvedimento a tutela degli interessi della Svizzera e dalle altre possibilità di finanziamento del beneficiario. Ammonta al massimo al 66 per cento del costo totale della prestazione per cui è stanziato l’aiuto.[^202]
 
 ###### Art. 65 Diritto previgente: abrogazione
 
-La legge sulle telecomunicazioni del 21 giugno 1991<sup>©RU_1992_58®</sup>[^201] è abrogata.
+La legge sulle telecomunicazioni del 21 giugno 1991[^203] è abrogata.
 
 ## Sezione 2: Disposizioni transitorie
 
-###### Art. 66 a 68[^202]
+###### Art. 66 a 68[^204]
 
-###### Art. 68a[^203] Disposizioni transitorie relative alla modifica del 24 marzo 2006
+###### Art. 68a[^205] Disposizioni transitorie relative alla modifica del 24 marzo 2006
 
 <sup>1</sup> I servizi offerti nell’ambito di una concessione di servizi di telecomunicazione al momento dell’entrata in vigore della modifica della presente legge del 24 marzo 2006 sono considerati notificati ai sensi dell’articolo 4 capoverso 1. Le concessioni di radiocomunicazione che fanno parte delle concessioni di servizi di telecomunicazione soppresse rimangono valide e assumono gli oneri e le condizioni di queste ultime.
 
 <sup>2</sup> La concessione per il servizio universale rilasciata secondo il vecchio diritto è retta da questo sino alla scadenza.
 
-###### Art. 69[^204]
+###### Art. 69[^206]
 
 ## Sezione 3: Referendum ed entrata in vigore
 
@@ -1044,220 +1044,222 @@ La legge sulle telecomunicazioni del 21 giugno 1991<sup>©RU_1992_58®</sup>[^20
 
 <sup>2</sup> Il Consiglio federale ne determina l’entrata in vigore.
 
-<sup>3</sup> ... [^205]
+<sup>3</sup> ... [^207]
 
-Data dell’entrata in vigore 1° gennaio 1998:[^206] <br>Art. 56, 57, 64, 67, 68: 20 ottobre 1997
+Data dell’entrata in vigore 1° gennaio 1998:[^208] <br>Art. 56, 57, 64, 67, 68: 20 ottobre 1997
 
 Allegato
 
 # Modifica del diritto vigente
 
-... [^207]
+... [^209]
 
 [^1]: RS 101
-[^2]: Nuovo testo giusta il n. I della LF del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 6159; FF 2017 5599).
+[^2]: Nuovo testo giusta la cifra I della LF del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 6159; FF 2017 5599).
 [^3]: FF 1996 III 1297
-[^4]: Introdotta dal n. I della LF del 24 mar. 2006 (RU 2007 921; FF 2003 6883). Nuovo testo giusta il n. I della LF del 22 mar. 2019, in vigore dal 1° lug. 2021 (RU 2020 6159; FF 2017 5599).
-[^5]: Introdotta dal n. I della LF del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 6159; FF 2017 5599).
-[^6]: Nuovo testo giusta l’all. n. II 2 della LF del 24 mar. 2006 sulla radiotelevisione, in vigore dal 1° apr. 2007 (RU 2007 737; FF 2003 1399).
+[^4]: Introdotta dalla cifra I della LF del 24 mar. 2006 (RU 2007 921; FF 2003 6883). Nuovo testo giusta la cifra I della LF del 22 mar. 2019, in vigore dal 1° lug. 2021 (RU 2020 6159; FF 2017 5599).
+[^5]: Introdotta dalla cifra I della LF del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 6159; FF 2017 5599).
+[^6]: Nuovo testo giusta l’all. cifra II n. 2 della LF del 24 mar. 2006 sulla radiotelevisione, in vigore dal 1° apr. 2007 (RU 2007 737; FF 2003 1399).
 [^7]: RS 784.40
-[^8]: Nuovo testo giusta il n. I della LF del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 6159; FF 2017 5599).
-[^9]: Introdotta dal n. I della LF del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 6159; FF 2017 5599).
-[^10]: Introdotta dal n. I della LF del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 6159; FF 2017 5599).
-[^11]: Introdotte dal n. I della LF del 24 mar. 2006 (RU 2007 921; FF 2003 6883). Abrogate dal n. I della LF del 22 mar. 2019, con effetto dal 1° gen. 2021 (RU 2020 6159; FF 2017 5599).
-[^12]: Nuovo testo giusta il n. I della LF del 24 mar. 2006, in vigore dal 1° apr. 2007 (RU 2007 921; FF 2003 6883).
-[^13]: Introdotta dal n. I della LF del 24 mar. 2006, in vigore dal 1° apr. 2007 (RU 2007 921; FF 2003 6883).
-[^14]: Introdotta dal n. I della LF del 24 mar. 2006, in vigore dal 1° apr. 2007 (RU 2007 921; FF 2003 6883).
-[^15]: Nuovo testo giusta il n. I della LF del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 6159; FF 2017 5599).
-[^16]: Nuovo testo giusta il n. I della LF del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 6159; FF 2017 5599).
-[^17]: Introdotta dall’all. n. II 2 della LF del 24 mar. 2006 sulla radiotelevisione, in vigore dal 1° apr. 2007 (RU 2007 737; FF 2003 1399).
+[^8]: Nuovo testo giusta la cifra I della LF del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 6159; FF 2017 5599).
+[^9]: Introdotta dalla cifra I della LF del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 6159; FF 2017 5599).
+[^10]: Introdotta dalla cifra I della LF del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 6159; FF 2017 5599).
+[^11]: Introdotte dalla cifra I della LF del 24 mar. 2006 (RU 2007 921; FF 2003 6883). Abrogate dal cifra I della LF del 22 mar. 2019, con effetto dal 1° gen. 2021 (RU 2020 6159; FF 2017 5599).
+[^12]: Nuovo testo giusta la cifra I della LF del 24 mar. 2006, in vigore dal 1° apr. 2007 (RU 2007 921; FF 2003 6883).
+[^13]: Introdotta dalla cifra I della LF del 24 mar. 2006, in vigore dal 1° apr. 2007 (RU 2007 921; FF 2003 6883).
+[^14]: Introdotta dalla cifra I della LF del 24 mar. 2006, in vigore dal 1° apr. 2007 (RU 2007 921; FF 2003 6883).
+[^15]: Nuovo testo giusta la cifra I della LF del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 6159; FF 2017 5599).
+[^16]: Nuovo testo giusta la cifra I della LF del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 6159; FF 2017 5599).
+[^17]: Introdotta dall’all. cifra II n. 2 della LF del 24 mar. 2006 sulla radiotelevisione, in vigore dal 1° apr. 2007 (RU 2007 737; FF 2003 1399).
 [^18]: RS 784.40
-[^19]: Introdotto dal n. I della LF del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 6159; FF 2017 5599).
-[^20]: Nuovo testo giusta il n. I della LF del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 6159; FF 2017 5599).
-[^21]: Nuovo testo giusta il n. I della LF del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 6159; FF 2017 5599).
-[^22]: Nuovo testo giusta il n. I della LF del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 6159; FF 2017 5599).
-[^23]: Introdotto dall’all. n. II 3 della LF del 18 mar. 2016 sulla sorveglianza della corrispondenza postale e del traffico delle telecomunicazioni, in vigore dal 1° mar. 2018 (RU 2018 117; FF 2013 2283).
+[^19]: Introdotto dalla cifra I della LF del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 6159; FF 2017 5599).
+[^20]: Nuovo testo giusta la cifra I della LF del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 6159; FF 2017 5599).
+[^21]: Nuovo testo giusta la cifra I della LF del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 6159; FF 2017 5599).
+[^22]: Nuovo testo giusta la cifra I della LF del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 6159; FF 2017 5599).
+[^23]: Introdotto dall’all. cifra II n. 3 della LF del 18 mar. 2016 sulla sorveglianza della corrispondenza postale e del traffico delle telecomunicazioni, in vigore dal 1° mar. 2018 (RU 2018 117; FF 2013 2283).
 [^24]: RS 780.1
-[^25]: Abrogati dal n. I della LF del 24 mar. 2006, con effetto dal 1° apr. 2007 (RU 2007 921; FF 2003 6883).
+[^25]: Abrogati dalla cifra I della LF del 24 mar. 2006, con effetto dal 1° apr. 2007 (RU 2007 921; FF 2003 6883).
 [^26]: Nuovo testo giusta l’art. 106 n. 2 della LF del 24 mar. 2006 sulla radiotelevisione, in vigore dal 1° apr. 2007 (RU 2007 737; FF 2003 1399).
-[^27]: Nuovo testo giusta il n. I della LF del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 6159; FF 2017 5599).
-[^28]: Nuovo testo giusta il n. I della LF del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 6159; FF 2017 5599).
-[^29]: Abrogate dal n. I della LF del 22 mar. 2019, con effetto dal 1° gen. 2021 (RU 2020 6159; FF 2017 5599).
-[^30]: Nuova espr. giusta il n. I della LF del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 6159; FF 2017 5599). Di detta mod. è tenuto conto in tutto il presente testo.
-[^31]: Introdotto dal n. I della LF del 24 mar. 2006, in vigore dal 1° apr. 2007 (RU 2007 921; FF 2003 6883).
-[^32]: Nuovo testo giusta il n. I della LF del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 6159; FF 2017 5599).
-[^33]: Nuova espr. giusta il n. I della LF del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 6159; FF 2017 5599). Di detta mod. è tenuto conto in tutto il presente testo.
-[^34]: Introdotto dal n. I della LF del 24 mar. 2006, in vigore dal 1° apr. 2007 (RU 2007 921; FF 2003 6883).
-[^35]: Nuovo testo giusta il n. I della LF del 24 mar. 2006, in vigore dal 1° apr. 2007 (RU 2007 921; FF 2003 6883).
-[^36]: Introdotto dal n. I della LF del 24 mar. 2006 (RU 2007 921; FF 2003 6883). Nuovo testo giusta il n. I della LF del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 6159; FF 2017 5599).
-[^37]: Introdotto dal n. I della LF del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 6159; FF 2017 5599).
-[^38]: Introdotto dal n. I della LF del 24 mar. 2006 (RU 2007 921; FF 2003 6883). Nuovo testo giusta il n. I della LF del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 6159; FF 2017 5599).
-[^39]: Introdotto dal n. I della LF del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 6159; FF 2017 5599).
-[^40]: Introdotto dal n. I della LF del 24 mar. 2006, in vigore dal 1° apr. 2007 (RU 2007 921; FF 2003 6883).
-[^41]: Introdotto dal n. I della LF del 24 mar. 2006 (RU 2007 921; FF 2003 6883). Nuovo testo giusta il n. I della LF del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 6159; FF 2017 5599).
-[^42]: Introdotto dal n. I della LF del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 6159; FF 2017 5599).
-[^43]: Nuovo testo giusta il n. I della LF del 24 mar. 2006, in vigore dal 1° apr. 2007 (RU 2007 921; FF 2003 6883).
-[^44]: Introdotto dal n. I della LF del 24 mar. 2006, in vigore dal 1° apr. 2007 (RU 2007 921; FF 2003 6883).
-[^45]: Nuovo testo giusta l’all. 1 n. II 68 della LF del 25 set. 2020 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 491; FF 2017 5939).
-[^46]: Introdotto dal n. I della LF del 24 mar. 2006, in vigore dal 1° apr. 2007 (RU 2007 921; FF 2003 6883).
-[^47]: Nuovo testo del secondo per. giusta l’all. 1 n. II 68 della LF del 25 set. 2020 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 491; FF 2017 5939).
-[^48]: Nuovo testo giusta l’all. 1 n. II 68 della LF del 25 set. 2020 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 491; FF 2017 5939).
-[^49]: Nuovo testo giusta l’all. 1 n. II 68 della LF del 25 set. 2020 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 491; FF 2017 5939).
-[^50]: Nuovo testo giusta il n. I della LF del 24 mar. 2006, in vigore dal 1° apr. 2007 (RU 2007 921; FF 2003 6883).
-[^51]: Nuovo testo giusta il n. I della LF del 24 mar. 2006, in vigore dal 1° apr. 2007 (RU 2007 921; FF 2003 6883).
-[^52]: Per. introdotto dal n. I della LF del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 6159; FF 2017 5599).
-[^53]: Nuovo testo giusta il n. I della LF del 24 mar. 2006, in vigore dal 1° apr. 2007 (RU 2007 921; FF 2003 6883).
-[^54]: Nuovo testo giusta il n. I della LF del 24 mar. 2006, in vigore dal 1° apr. 2007 (RU 2007 921; FF 2003 6883).
-[^55]: Nuovo testo giusta il n. I della LF del 24 mar. 2006, in vigore dal 1° apr. 2007 (RU 2007 921; FF 2003 6883).
-[^56]: Nuovo testo giusta il n. I della LF del 24 mar. 2006, in vigore dal 1° apr. 2007 (RU 2007 921; FF 2003 6883).
-[^57]: Nuovo testo giusta il n. I della LF del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 6159; FF 2017 5599).
-[^58]: Nuovo testo giusta il n. I della LF del 24 mar. 2006, in vigore dal 1° apr. 2007 (RU 2007 921; FF 2003 6883).
-[^59]: Nuovo testo giusta il n. I della LF del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 6159; FF 2017 5599).
+[^27]: Nuovo testo giusta la cifra I della LF del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 6159; FF 2017 5599).
+[^28]: Nuovo testo giusta la cifra I della LF del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 6159; FF 2017 5599).
+[^29]: Abrogate dalla cifra I della LF del 22 mar. 2019, con effetto dal 1° gen. 2021 (RU 2020 6159; FF 2017 5599).
+[^30]: Nuova espr. giusta la cifra I della LF del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 6159; FF 2017 5599). Di detta mod. è tenuto conto in tutto il presente testo.
+[^31]: Introdotto dalla cifra I della LF del 24 mar. 2006, in vigore dal 1° apr. 2007 (RU 2007 921; FF 2003 6883).
+[^32]: Nuovo testo giusta la cifra I della LF del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 6159; FF 2017 5599).
+[^33]: Nuova espr. giusta la cifra I della LF del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 6159; FF 2017 5599). Di detta mod. è tenuto conto in tutto il presente testo.
+[^34]: Introdotto dalla cifra I della LF del 24 mar. 2006, in vigore dal 1° apr. 2007 (RU 2007 921; FF 2003 6883).
+[^35]: Nuovo testo giusta la cifra I della LF del 24 mar. 2006, in vigore dal 1° apr. 2007 (RU 2007 921; FF 2003 6883).
+[^36]: Introdotto dalla cifra I della LF del 24 mar. 2006 (RU 2007 921; FF 2003 6883). Nuovo testo giusta la cifra I della LF del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 6159; FF 2017 5599).
+[^37]: Introdotto dalla cifra I della LF del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 6159; FF 2017 5599).
+[^38]: Introdotto dalla cifra I della LF del 24 mar. 2006 (RU 2007 921; FF 2003 6883). Nuovo testo giusta la cifra I della LF del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 6159; FF 2017 5599).
+[^39]: Introdotto dalla cifra I della LF del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 6159; FF 2017 5599).
+[^40]: Introdotto dalla cifra I della LF del 24 mar. 2006, in vigore dal 1° apr. 2007 (RU 2007 921; FF 2003 6883).
+[^41]: Introdotto dalla cifra I della LF del 24 mar. 2006 (RU 2007 921; FF 2003 6883). Nuovo testo giusta la cifra I della LF del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 6159; FF 2017 5599).
+[^42]: Introdotto dalla cifra I della LF del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 6159; FF 2017 5599).
+[^43]: Nuovo testo giusta la cifra I della LF del 24 mar. 2006, in vigore dal 1° apr. 2007 (RU 2007 921; FF 2003 6883).
+[^44]: Introdotto dalla cifra I della LF del 24 mar. 2006, in vigore dal 1° apr. 2007 (RU 2007 921; FF 2003 6883).
+[^45]: Nuovo testo giusta l’all. 1 cifra II n. 68 della LF del 25 set. 2020 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 491; FF 2017 5939).
+[^46]: Introdotto dalla cifra I della LF del 24 mar. 2006, in vigore dal 1° apr. 2007 (RU 2007 921; FF 2003 6883).
+[^47]: Nuovo testo del secondo per. giusta l’all. 1 cifra II n. 68 della LF del 25 set. 2020 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 491; FF 2017 5939).
+[^48]: Nuovo testo giusta l’all. 1 cifra II n. 68 della LF del 25 set. 2020 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 491; FF 2017 5939).
+[^49]: Nuovo testo giusta l’all. 1 cifra II n. 68 della LF del 25 set. 2020 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 491; FF 2017 5939).
+[^50]: Nuovo testo giusta la cifra I della LF del 24 mar. 2006, in vigore dal 1° apr. 2007 (RU 2007 921; FF 2003 6883).
+[^51]: Nuovo testo giusta la cifra I della LF del 24 mar. 2006, in vigore dal 1° apr. 2007 (RU 2007 921; FF 2003 6883).
+[^52]: Per. introdotto dalla cifra I della LF del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 6159; FF 2017 5599).
+[^53]: Nuovo testo giusta la cifra I della LF del 24 mar. 2006, in vigore dal 1° apr. 2007 (RU 2007 921; FF 2003 6883).
+[^54]: Nuovo testo giusta la cifra I della LF del 24 mar. 2006, in vigore dal 1° apr. 2007 (RU 2007 921; FF 2003 6883).
+[^55]: Nuovo testo giusta la cifra I della LF del 24 mar. 2006, in vigore dal 1° apr. 2007 (RU 2007 921; FF 2003 6883).
+[^56]: Nuovo testo giusta la cifra I della LF del 24 mar. 2006, in vigore dal 1° apr. 2007 (RU 2007 921; FF 2003 6883).
+[^57]: Nuovo testo giusta la cifra I della LF del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 6159; FF 2017 5599).
+[^58]: Nuovo testo giusta la cifra I della LF del 24 mar. 2006, in vigore dal 1° apr. 2007 (RU 2007 921; FF 2003 6883).
+[^59]: Nuovo testo giusta la cifra I della LF del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 6159; FF 2017 5599).
 [^60]: Abrogata dall’all. n. 5 della L del 13 dic. 2002 sui disabili, con effetto dal 1° gen. 2004 (RU 2003 4487; FF 2001 1477).
 [^61]: Questo elenco non è più aggiornato. Vedi ora: il cpv. 3 nonché l’art. 15 dell’O del 9 mar. 2007 sui servizi di telecomunicazione (RS 784.101.1).
 [^62]: Introdotto dall’all. n. 5 della L del 13 dic. 2002 sui disabili, in vigore dal 1° gen. 2004 (RU 2003 4487; FF 2001 1477).
-[^63]: Nuovo testo del per. giusta il n. I della LF del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 6159; FF 2017 5599).
-[^64]: Abrogato dal n. I della LF del 24 mar. 2006, con effetto dal 1° apr. 2007 (RU 2007 921; FF 2003 6883).
-[^65]: Nuovo testo giusta il n. I della LF del 24 mar. 2006, in vigore dal 1° apr. 2007 (RU 2007 921; FF 2003 6883).
-[^66]: Introdotto dal n. I della LF del 24 mar. 2006 (RU 2007 921; FF 2003 6883). Nuovo testo giusta il n. I della LF del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 6159; FF 2017 5599).
-[^67]: Introdotto dal n. I della LF del 24 mar. 2006, in vigore dal 1° apr. 2007 (RU 2007 921; FF 2003 6883).
-[^68]: Introdotto dal n. I della LF del 24 mar. 2006, in vigore dal 1° apr. 2007 (RU 2007 921; FF 2003 6883).
-[^69]: Nuovo testo giusta il n. I della LF del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 6159; FF 2017 5599).
-[^70]: Nuovo testo giusta il n. I della LF del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 6159; FF 2017 5599).
-[^71]: Introdotto dal n. I della LF del 24 mar. 2006, in vigore dal 1° apr. 2007 (RU 2007 921; FF 2003 6883).
-[^72]: Nuovo testo giusta il n. I della LF del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 6159; FF 2017 5599).
-[^73]: Nuovo testo giusta il n. I della LF del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 6159; FF 2017 5599).
-[^74]: Nuovo testo del per. giusta il n. I della LF del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 6159; FF 2017 5599).
-[^75]: Introdotto dal n. I della LF del 24 mar. 2006 (RU 2007 921; FF 2003 6883). Abrogato dal n. I della LF del 22 mar. 2019, con effetto dal 1° gen. 2021 (RU 2020 6159; FF 2017 5599).
-[^76]: Nuovo testo giusta il n. I della LF del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 6159; FF 2017 5599).
-[^77]: Introdotto dal n. I della LF del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 6159; FF 2017 5599).
-[^78]: Nuovo testo giusta il n. I della LF del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 6159; FF 2017 5599).
-[^79]: Nuovo testo giusta dall’all. n. II 2 della LF del 24 mar. 2006 sulla radiotelevisione, in vigore dal 1° apr. 2007 (RU 2007 737; FF 2003 1399).
+[^63]: Nuovo testo del per. giusta la cifra I della LF del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 6159; FF 2017 5599).
+[^64]: Abrogato dalla cifra I della LF del 24 mar. 2006, con effetto dal 1° apr. 2007 (RU 2007 921; FF 2003 6883).
+[^65]: Nuovo testo giusta la cifra I della LF del 24 mar. 2006, in vigore dal 1° apr. 2007 (RU 2007 921; FF 2003 6883).
+[^66]: Introdotto dalla cifra I della LF del 24 mar. 2006 (RU 2007 921; FF 2003 6883). Nuovo testo giusta la cifra I della LF del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 6159; FF 2017 5599).
+[^67]: Introdotto dalla cifra I della LF del 24 mar. 2006, in vigore dal 1° apr. 2007 (RU 2007 921; FF 2003 6883).
+[^68]: Introdotto dalla cifra I della LF del 24 mar. 2006, in vigore dal 1° apr. 2007 (RU 2007 921; FF 2003 6883).
+[^69]: Nuovo testo giusta la cifra I della LF del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 6159; FF 2017 5599).
+[^70]: Nuovo testo giusta la cifra I della LF del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 6159; FF 2017 5599).
+[^71]: Introdotto dalla cifra I della LF del 24 mar. 2006, in vigore dal 1° apr. 2007 (RU 2007 921; FF 2003 6883).
+[^72]: Nuovo testo giusta la cifra I della LF del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 6159; FF 2017 5599).
+[^73]: Nuovo testo giusta la cifra I della LF del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 6159; FF 2017 5599).
+[^74]: Nuovo testo del per. giusta la cifra I della LF del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 6159; FF 2017 5599).
+[^75]: Introdotto dalla cifra I della LF del 24 mar. 2006 (RU 2007 921; FF 2003 6883). Abrogato dal cifra I della LF del 22 mar. 2019, con effetto dal 1° gen. 2021 (RU 2020 6159; FF 2017 5599).
+[^76]: Nuovo testo giusta la cifra I della LF del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 6159; FF 2017 5599).
+[^77]: Introdotto dalla cifra I della LF del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 6159; FF 2017 5599).
+[^78]: Nuovo testo giusta la cifra I della LF del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 6159; FF 2017 5599).
+[^79]: Nuovo testo giusta dall’all. cifra II n. 2 della LF del 24 mar. 2006 sulla radiotelevisione, in vigore dal 1° apr. 2007 (RU 2007 737; FF 2003 1399).
 [^80]: RS 784.40
-[^81]: Nuovo testo del per. giusta il n. I della LF del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 6159; FF 2017 5599).
-[^82]: Nuovo testo giusta il n. I della LF del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 6159; FF 2017 5599).
+[^81]: Nuovo testo del per. giusta la cifra I della LF del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 6159; FF 2017 5599).
+[^82]: Nuovo testo giusta la cifra I della LF del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 6159; FF 2017 5599).
 [^83]: RS 172.021
-[^84]: Introdotto dal n. I della LF del 24 mar. 2006 (RU 2007 921; FF 2003 6883). Abrogato dal n. I della LF del 22 mar. 2019, con effetto dal 1° gen. 2021 (RU 2020 6159; FF 2017 5599).
-[^85]: Introdotto dal n. I della LF del 24 mar. 2006, in vigore dal 1° apr. 2007 (RU 2007 921; FF 2003 6883).
-[^86]: Introdotto dal n. I della LF del 24 mar. 2006, in vigore dal 1° apr. 2007 (RU 2007 921; FF 2003 6883).
-[^87]: Introdotto dal n. I della LF del 24 mar. 2006 (RU 2007 921; FF 2003 6883). Nuovo testo giusta il n. I della LF del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 6159; FF 2017 5599).
-[^88]: Introdotto dal n. I della LF del 24 mar. 2006, in vigore dal 1° apr. 2007 (RU 2007 921; FF 2003 6883).
-[^89]: Introdotto dal n. I della LF del 24 mar. 2006, in vigore dal 1° apr. 2007 (RU 2007 921; FF 2003 6883).
-[^90]: Nuovo testo giusta il n. I della LF del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 6159; FF 2017 5599).
-[^91]: Introdotto dal n. I della LF del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 6159; FF 2017 5599).
-[^92]: Nuovo testo giusta dall’all. n. II 2 della LF del 24 mar. 2006 sulla radiotelevisione, in vigore dal 1° apr. 2007 (RU 2007 737; FF 2003 1399).
-[^93]: Introdotto dal n. I della LF del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 6159; FF 2017 5599).
-[^94]: Nuovo testo giusta il n. I della LF del 24 mar. 2006, in vigore dal 1° apr. 2007 (RU 2007 921; FF 2003 6883).
-[^95]: Nuovo testo giusta il n. I della LF del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 6159; FF 2017 5599).
-[^96]: Introdotto dal n. I della LF del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 6159; FF 2017 5599).
-[^97]: Introdotto dal n. I della LF del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 6159; FF 2017 5599).
-[^98]: Introdotto dal n. I della LF del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 6159; FF 2017 5599).
+[^84]: Introdotto dalla cifra I della LF del 24 mar. 2006 (RU 2007 921; FF 2003 6883). Abrogato dal cifra I della LF del 22 mar. 2019, con effetto dal 1° gen. 2021 (RU 2020 6159; FF 2017 5599).
+[^85]: Introdotto dalla cifra I della LF del 24 mar. 2006, in vigore dal 1° apr. 2007 (RU 2007 921; FF 2003 6883).
+[^86]: Introdotto dalla cifra I della LF del 24 mar. 2006, in vigore dal 1° apr. 2007 (RU 2007 921; FF 2003 6883).
+[^87]: Introdotto dalla cifra I della LF del 24 mar. 2006 (RU 2007 921; FF 2003 6883). Nuovo testo giusta la cifra I della LF del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 6159; FF 2017 5599).
+[^88]: Introdotto dalla cifra I della LF del 24 mar. 2006, in vigore dal 1° apr. 2007 (RU 2007 921; FF 2003 6883).
+[^89]: Introdotto dalla cifra I della LF del 24 mar. 2006, in vigore dal 1° apr. 2007 (RU 2007 921; FF 2003 6883).
+[^90]: Nuovo testo giusta la cifra I della LF del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 6159; FF 2017 5599).
+[^91]: Introdotto dalla cifra I della LF del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 6159; FF 2017 5599).
+[^92]: Nuovo testo giusta dall’all. cifra II n. 2 della LF del 24 mar. 2006 sulla radiotelevisione, in vigore dal 1° apr. 2007 (RU 2007 737; FF 2003 1399).
+[^93]: Introdotto dalla cifra I della LF del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 6159; FF 2017 5599).
+[^94]: Nuovo testo giusta la cifra I della LF del 24 mar. 2006, in vigore dal 1° apr. 2007 (RU 2007 921; FF 2003 6883).
+[^95]: Nuovo testo giusta la cifra I della LF del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 6159; FF 2017 5599).
+[^96]: Introdotto dalla cifra I della LF del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 6159; FF 2017 5599).
+[^97]: Introdotto dalla cifra I della LF del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 6159; FF 2017 5599).
+[^98]: Introdotto dalla cifra I della LF del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 6159; FF 2017 5599).
 [^99]: RS 611.0
-[^100]: Introdotto dal n. I della LF del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 6159; FF 2017 5599).
-[^101]: Introdotto dal n. I della LF del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 6159; FF 2017 5599).
-[^102]: Nuovo testo giusta il n. I della LF del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 6159; FF 2017 5599).
-[^103]: Introdotto dal n. I della LF del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 6159; FF 2017 5599).
-[^104]: Nuovo testo giusta il n. I della LF del 24 mar. 2006, in vigore dal 1° apr. 2007 (RU 2007 921; FF 2003 6883).
-[^105]: Nuovo testo giusta il n. I della LF del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 6159; FF 2017 5599).
+[^100]: Introdotto dalla cifra I della LF del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 6159; FF 2017 5599).
+[^101]: Introdotto dalla cifra I della LF del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 6159; FF 2017 5599).
+[^102]: Nuovo testo giusta la cifra I della LF del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 6159; FF 2017 5599).
+[^103]: Introdotto dalla cifra I della LF del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 6159; FF 2017 5599).
+[^104]: Nuovo testo giusta la cifra I della LF del 24 mar. 2006, in vigore dal 1° apr. 2007 (RU 2007 921; FF 2003 6883).
+[^105]: Nuovo testo giusta la cifra I della LF del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 6159; FF 2017 5599).
 [^106]: RS 946.51
-[^107]: Nuovo testo giusta il n. I della LF del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 6159; FF 2017 5599).
-[^108]: Nuovo testo giusta il n. I della LF del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 6159; FF 2017 5599).
-[^109]: Nuovo testo giusta il n. I della LF del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 6159; FF 2017 5599).
+[^107]: Nuovo testo giusta la cifra I della LF del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 6159; FF 2017 5599).
+[^108]: Nuovo testo giusta la cifra I della LF del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 6159; FF 2017 5599).
+[^109]: Nuovo testo giusta la cifra I della LF del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 6159; FF 2017 5599).
 [^110]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937).
-[^111]: Introdotto dal n. I della LF del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 6159; FF 2017 5599).
+[^111]: Introdotto dalla cifra I della LF del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 6159; FF 2017 5599).
 [^112]: Nuova espr. giusta l’all. n. 4 della LF del 16 giu. 2017, in vigore dal 1° gen. 2018 (RU 2017 5607; FF 2016 6401). Di detta mod. è tenuto conto in tutto il presente testo.
 [^113]: Nuova espr. giusta l’all. n. 4 della LF del 16 giu. 2017, in vigore dal 1° gen. 2018 (RU 2017 5607; FF 2016 6401). Di detta mod. è tenuto conto in tutto il presente testo.
-[^114]: Per. introdotto dal n. I della LF del 24 mar. 2006, in vigore dal 1° apr. 2007 (RU 2007 921; FF 2003 6883).
-[^115]: Introdotto dal n. I della LF del 24 mar. 2006 (RU 2007 921; FF 2003 6883). Nuovo testo giusta il n. I della LF del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 6159; FF 2017 5599).
+[^114]: Per. introdotto dalla cifra I della LF del 24 mar. 2006, in vigore dal 1° apr. 2007 (RU 2007 921; FF 2003 6883).
+[^115]: Introdotto dalla cifra I della LF del 24 mar. 2006 (RU 2007 921; FF 2003 6883). Nuovo testo giusta la cifra I della LF del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 6159; FF 2017 5599).
 [^116]: Introdotto dall’all. n. 4 della LF del 16 giu. 2017, in vigore dal 1° gen. 2018 (RU 2017 5607; FF 2016 6401).
-[^117]: Nuovo testo giusta il n. I della LF del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 6159; FF 2017 5599).
-[^118]: Nuovo testo giusta il n. I della LF del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 6159; FF 2017 5599).
-[^119]: Introdotto dal n. I della LF del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 6159; FF 2017 5599).
-[^120]: Introdotto dal n. I della LF del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 6159; FF 2017 5599).
-[^121]: Introdotto dal n. I della LF del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 6159; FF 2017 5599).
-[^122]: Nuovo testo giusta il n. I della LF del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 6159; FF 2017 5599).
-[^123]: Introdotto dal n. I della LF del 24 mar. 2006 (RU 2007 921; FF 2003 6883). Nuovo testo giusta l’all. n. 2 della LF del 12 giu. 2009, in vigore dal 1° lug. 2010 (RU 2010 2617; FF 2008 6385).
-[^124]: Introdotto dal n. I della LF del 24 mar. 2006 (RU 2007 921; FF 2003 6883). Nuovo testo giusta il n. I della LF del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 6159; FF 2017 5599).
-[^125]: Introdotto dall’all. n. II 13 della LF del 25 set. 2015 sulle attività informative, in vigore dal 1° set. 2017 (RU 2017 4095; FF 2014 1885).
-[^126]: Nuovo testo giusta il n. I della LF del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 6159; FF 2017 5599).
-[^127]: Introdotto dal n. I della LF del 24 mar. 2006, in vigore dal 1° apr. 2007 (RU 2007 921; FF 2003 6883).
-[^128]: Nuovo testo giusta il n. I della LF del 24 mar. 2006, in vigore dal 1° apr. 2007 (RU 2007 921; FF 2003 6883).
-[^129]: Nuovo testo giusta il n. I della LF del 24 mar. 2006, in vigore dal 1° apr. 2007 (RU 2007 921; FF 2003 6883).
-[^130]: Nuovo testo giusta il n. I della LF del 24 mar. 2006, in vigore dal 1° apr. 2007 (RU 2007 921; FF 2003 6883).
-[^131]: Nuovo testo giusta il n. I della LF del 24 mar. 2006, in vigore dal 1° apr. 2007 (RU 2007 921; FF 2003 6883).
-[^132]: Nuovo testo del per. giusta il n. I della LF del 24 mar. 2006, in vigore dal 1° apr. 2007 (RU 2007 921; FF 2003 6883).
-[^133]: Introdotto dall’all. n. II 2 della LF del 24 mar. 2006 sulla radiotelevisione, in vigore dal 1° apr. 2007 (RU 2007 737; FF 2003 1399).
-[^134]: Nuovo testo giusta il n. I della LF del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 6159; FF 2017 5599).
-[^135]: Nuovo testo giusta il n. I della LF del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 6159; FF 2017 5599).
-[^136]: Introdotto dal n. I della LF del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 6159; FF 2017 5599).
-[^137]: Nuova espr. giusta il n. I della LF del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 6159; FF 2017 5599). Di detta mod. è tenuto conto in tutto il presente testo.
+[^117]: Nuovo testo giusta la cifra I della LF del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 6159; FF 2017 5599).
+[^118]: Nuovo testo giusta la cifra I della LF del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 6159; FF 2017 5599).
+[^119]: Introdotto dalla cifra I della LF del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 6159; FF 2017 5599).
+[^120]: Introdotto dalla cifra I della LF del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 6159; FF 2017 5599).
+[^121]: Introdotto dalla cifra I della LF del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 6159; FF 2017 5599).
+[^122]: Nuovo testo giusta la cifra I della LF del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 6159; FF 2017 5599).
+[^123]: Introdotto dalla cifra I della LF del 24 mar. 2006 (RU 2007 921; FF 2003 6883). Nuovo testo giusta l’all. n. 2 della LF del 12 giu. 2009, in vigore dal 1° lug. 2010 (RU 2010 2617; FF 2008 6385).
+[^124]: Introdotto dalla cifra I della LF del 24 mar. 2006 (RU 2007 921; FF 2003 6883). Nuovo testo giusta la cifra I della LF del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 6159; FF 2017 5599).
+[^125]: Introdotto dall’all. cifra II n. 13 della LF del 25 set. 2015 sulle attività informative, in vigore dal 1° set. 2017 (RU 2017 4095; FF 2014 1885).
+[^126]: Nuovo testo giusta la cifra I della LF del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 6159; FF 2017 5599).
+[^127]: Introdotto dalla cifra I della LF del 24 mar. 2006, in vigore dal 1° apr. 2007 (RU 2007 921; FF 2003 6883).
+[^128]: Nuovo testo giusta la cifra I della LF del 24 mar. 2006, in vigore dal 1° apr. 2007 (RU 2007 921; FF 2003 6883).
+[^129]: Nuovo testo giusta la cifra I della LF del 24 mar. 2006, in vigore dal 1° apr. 2007 (RU 2007 921; FF 2003 6883).
+[^130]: Nuovo testo giusta la cifra I della LF del 24 mar. 2006, in vigore dal 1° apr. 2007 (RU 2007 921; FF 2003 6883).
+[^131]: Nuovo testo giusta la cifra I della LF del 24 mar. 2006, in vigore dal 1° apr. 2007 (RU 2007 921; FF 2003 6883).
+[^132]: Nuovo testo del per. giusta la cifra I della LF del 24 mar. 2006, in vigore dal 1° apr. 2007 (RU 2007 921; FF 2003 6883).
+[^133]: Introdotto dall’all. cifra II n. 2 della LF del 24 mar. 2006 sulla radiotelevisione, in vigore dal 1° apr. 2007 (RU 2007 737; FF 2003 1399).
+[^134]: Nuovo testo giusta la cifra I della LF del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 6159; FF 2017 5599).
+[^135]: Nuovo testo giusta la cifra I della LF del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 6159; FF 2017 5599).
+[^136]: Introdotto dalla cifra I della LF del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 6159; FF 2017 5599).
+[^137]: Nuova espr. giusta la cifra I della LF del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 6159; FF 2017 5599). Di detta mod. è tenuto conto in tutto il presente testo.
 [^138]: RS 711
-[^139]: Nuovo testo giusta il n. I della LF del 24 mar. 2006, in vigore dal 1° apr. 2007 (RU 2007 921; FF 2003 6883).
-[^140]: Introdotto dal n. I della LF del 24 mar. 2006, in vigore dal 1° apr. 2007 (RU 2007 921; FF 2003 6883).
-[^141]: Introdotto dal n. I della LF del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 6159; FF 2017 5599).
-[^142]: Nuovo testo giusta il n. I della LF del 24 mar. 2006, in vigore dal 1° apr. 2007 (RU 2007 921; FF 2003 6883).
-[^143]: Introdotto dal n. I della LF del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 6159; FF 2017 5599).
-[^144]: Nuovo testo giusta il n. I della LF del 24 mar. 2006, in vigore dal 1° apr. 2007 (RU 2007 921; FF 2003 6883).
-[^145]: Nuovo testo giusta l’all. n. II 2 della LF del 24 mar. 2006 sulla radiotelevisione, in vigore dal 1° apr. 2007 (RU 2007 737; FF 2003 1399).
+[^139]: Nuovo testo giusta la cifra I della LF del 24 mar. 2006, in vigore dal 1° apr. 2007 (RU 2007 921; FF 2003 6883).
+[^140]: Introdotto dalla cifra I della LF del 24 mar. 2006, in vigore dal 1° apr. 2007 (RU 2007 921; FF 2003 6883).
+[^141]: Introdotto dalla cifra I della LF del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 6159; FF 2017 5599).
+[^142]: Nuovo testo giusta la cifra I della LF del 24 mar. 2006, in vigore dal 1° apr. 2007 (RU 2007 921; FF 2003 6883).
+[^143]: Introdotto dalla cifra I della LF del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 6159; FF 2017 5599).
+[^144]: Nuovo testo giusta la cifra I della LF del 24 mar. 2006, in vigore dal 1° apr. 2007 (RU 2007 921; FF 2003 6883).
+[^145]: Nuovo testo giusta l’all. cifra II n. 2 della LF del 24 mar. 2006 sulla radiotelevisione, in vigore dal 1° apr. 2007 (RU 2007 737; FF 2003 1399).
 [^146]: RS 784.40
 [^147]: Nuovo testo giusta l’all. n. 4 della LF del 26 set. 2014, in vigore dal 1° dic. 2017 (RU 2016 2131, 2017 5929; FF 2013 4237).
 [^148]: Nuovo testo giusta l’all. n. 4 della LF del 26 set. 2014, in vigore dal 1° dic. 2017 (RU 2016 2131, 2017 5929; FF 2013 4237).
 [^149]: Introdotto dall’all. n. 4 della LF del 26 set. 2014, in vigore dal 1° dic. 2017 (RU 2016 2131, 2017 5929; FF 2013 4237).
-[^150]: Nuovo testo giusta il n. I della LF del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 6159; FF 2017 5599).
+[^150]: Nuovo testo giusta la cifra I della LF del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 6159; FF 2017 5599).
 [^151]: RS 192.12
-[^152]: Nuovo testo giusta il n. I della LF del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 6159; FF 2017 5599).
-[^153]: Introdotto dal n. I della LF del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 6159; FF 2017 5599).
+[^152]: Nuovo testo giusta la cifra I della LF del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 6159; FF 2017 5599).
+[^153]: Introdotto dalla cifra I della LF del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 6159; FF 2017 5599).
 [^154]: Nuovo testo giusta l’art. 106 n. 2 della LF del 24 mar. 2006 sulla radiotelevisione, in vigore dal 1° apr. 2007 (RU 2007 737; FF 2003 1399).
-[^155]: Nuovo testo giusta il n. I della LF del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 6159; FF 2017 5599).
-[^156]: Nuovo testo giusta il n. I della LF del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 6159; FF 2017 5599).
-[^157]: Nuovo testo giusta il n. I della LF del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 6159; FF 2017 5599).
-[^158]: Introdotto dal n. I della LF del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 6159; FF 2017 5599).
-[^159]: Nuovo testo giusta il n. I della LF del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 6159; FF 2017 5599).
-[^160]: Nuovo testo giusta il n. I della LF del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 6159; FF 2017 5599).
-[^161]: Abrogato dal n. II 31 della LF del 20 mar. 2008 concernente l’aggiornamento formale del diritto federale, con effetto dal 1° ago. 2008 (RU 2008 3437; FF 2007 5575).
-[^162]: Nuovo testo giusta il n. I della LF del 24 mar. 2006, in vigore dal 1° apr. 2007 (RU 2007 921; FF 2003 6883).
-[^163]: Introdotto dal n. I della LF del 24 mar. 2006, in vigore dal 1° apr. 2007 (RU 2007 921; FF 2003 6883).
-[^164]: Nuovo testo giusta il n. I della LF del 22 mar. 2019, in vigore dal 1° lug. 2021 (RU 2020 6159; FF 2017 5599).
-[^165]: Nuovo testo giusta il n. I della LF del 22 mar. 2019, in vigore dal 1° lug. 2021 (RU 2020 6159; FF 2017 5599).
-[^166]: Introdotto dal n. I della LF del 24 mar. 2006, in vigore dal 1° apr. 2007 (RU 2007 921; FF 2003 6883).
-[^167]: Introdotto dal n. I della LF del 24 mar. 2006, in vigore dal 1° apr. 2007 (RU 2007 921; FF 2003 6883).
-[^168]: Introdotto dal n. I della LF del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 6159; FF 2017 5599).
-[^169]: RS 311.0
-[^170]: Nuovo testo giusta il n. I della LF del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 6159; FF 2017 5599).
-[^171]: RS 510.10
-[^172]: Nuovo testo del per. giusta il n. I della LF del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 6159; FF 2017 5599).
-[^173]: Introdotto dal n. I della LF del 24 mar. 2006 (RU 2007 921 939; FF 2003 6883). Nuovo testo giusta il n. I della LF del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 6159; FF 2017 5599).
-[^174]: Nuovo testo giusta l’art. 333 del Codice penale , nella versione della LF del 13 dic. 2002, in vigore dal 1° gen. 2007 (RU 2006 3459; FF 1999 1669).
-[^175]: Nuovo testo giusta l’art. 333 del Codice penale , nella versione della LF del 13 dic. 2002, in vigore dal 1° gen. 2007 (RU 2006 3459; FF 1999 1669).
+[^155]: Nuovo testo giusta la cifra I della LF del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 6159; FF 2017 5599).
+[^156]: Nuovo testo giusta la cifra I della LF del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 6159; FF 2017 5599).
+[^157]: Nuovo testo giusta la cifra I della LF del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 6159; FF 2017 5599).
+[^158]: Introdotto dalla cifra I della LF del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 6159; FF 2017 5599).
+[^159]: Nuovo testo giusta la cifra I della LF del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 6159; FF 2017 5599).
+[^160]: Nuovo testo giusta la cifra I della LF del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 6159; FF 2017 5599).
+[^161]: Abrogato dalla cifra II n. 31 della LF del 20 mar. 2008 concernente l’aggiornamento formale del diritto federale, con effetto dal 1° ago. 2008 (RU 2008 3437; FF 2007 5575).
+[^162]: Nuovo testo giusta la cifra I della LF del 24 mar. 2006, in vigore dal 1° apr. 2007 (RU 2007 921; FF 2003 6883).
+[^163]: Introdotto dalla cifra I della LF del 24 mar. 2006, in vigore dal 1° apr. 2007 (RU 2007 921; FF 2003 6883).
+[^164]: Nuovo testo giusta la cifra I della LF del 22 mar. 2019, in vigore dal 1° lug. 2021 (RU 2020 6159; FF 2017 5599).
+[^165]: RS 241
+[^166]: Nuovo testo giusta la cifra I della LF del 22 mar. 2019, in vigore dal 1° lug. 2021 (RU 2020 6159; FF 2017 5599).
+[^167]: Introdotto dalla cifra I della LF del 24 mar. 2006, in vigore dal 1° apr. 2007 (RU 2007 921; FF 2003 6883).
+[^168]: Introdotto dalla cifra I della LF del 24 mar. 2006, in vigore dal 1° apr. 2007 (RU 2007 921; FF 2003 6883).
+[^169]: Introdotto dalla cifra I della LF del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 6159; FF 2017 5599).
+[^170]: RS 311.0
+[^171]: Nuovo testo giusta la cifra I della LF del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 6159; FF 2017 5599).
+[^172]: Abrogato dall’all. n. 3 della LF del 19 dic. 2025, con effetto dal 1° giu. 2026 (RU 2026 164; FF 2025 960).
+[^173]: RS 510.10
+[^174]: Nuovo testo del per. giusta la cifra I della LF del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 6159; FF 2017 5599).
+[^175]: Introdotto dalla cifra I della LF del 24 mar. 2006 (RU 2007 921 939; FF 2003 6883). Nuovo testo giusta la cifra I della LF del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 6159; FF 2017 5599).
 [^176]: Nuovo testo giusta l’art. 333 del Codice penale , nella versione della LF del 13 dic. 2002, in vigore dal 1° gen. 2007 (RU 2006 3459; FF 1999 1669).
-[^177]: Abrogato dall’all. n. 4 della LF del 16 giu. 2017, con effetto dal 1° gen. 2018 (RU 2017 5607; FF 2016 6401).
+[^177]: Nuovo testo giusta l’art. 333 del Codice penale , nella versione della LF del 13 dic. 2002, in vigore dal 1° gen. 2007 (RU 2006 3459; FF 1999 1669).
 [^178]: Nuovo testo giusta l’art. 333 del Codice penale , nella versione della LF del 13 dic. 2002, in vigore dal 1° gen. 2007 (RU 2006 3459; FF 1999 1669).
-[^179]: Abrogata dal n. I della LF del 22 mar. 2019, con effetto dal 1° gen. 2021 (RU 2020 6159; FF 2017 5599).
-[^180]: Nuovo testo giusta il n. I della LF del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 6159; FF 2017 5599).
-[^181]: Nuovo testo giusta il n. I della LF del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 6159; FF 2017 5599).
-[^182]: Nuovo testo giusta il n. I della LF del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 6159; FF 2017 5599).
-[^183]: Introdotta dall’all. n. 4 della LF del 16 giu. 2017, in vigore dal 1° gen. 2018 (RU 2017 5607; FF 2016 6401).
-[^184]: RS 313.0
-[^185]: RS 313.0
-[^186]: Nuovo testo giusta il n. I della LF del 24 mar. 2006, in vigore dal 1° apr. 2007 (RU 2007 921; FF 2003 6883).
-[^187]: Nuovo testo giusta il n. I della LF del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 6159; FF 2017 5599).
-[^188]: Introdotta dal n. I della LF del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 6159; FF 2017 5599).
-[^189]: Nuovo testo giusta il n. I della LF del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 6159; FF 2017 5599).
-[^190]: Nuovo testo giusta il n. I della LF del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 6159; FF 2017 5599).
-[^191]: Introdotto dal n. I della LF del 24 mar. 2006, in vigore dal 1° apr. 2007 (RU 2007 921; FF 2003 6883).
-[^192]: Introdotto dal n. I della LF del 24 mar. 2006, in vigore dal 1° apr. 2007 (RU 2007 921; FF 2003 6883).
-[^193]: Nuovo testo giusta il n. I della LF del 24 mar. 2006, in vigore dal 1° apr. 2007 (RU 2007 921; FF 2003 6883).
-[^194]: Abrogato dall’all. n. 86 della L del 17 giu. 2005 sul Tribunale amministrativo federale, con effetto dal 1° gen. 2007 (RU 2006 2197; FF 2001 3764).
-[^195]: Abrogato dall’all. n. 86 della L del 17 giu. 2005 sul Tribunale amministrativo federale, con effetto dal 1° gen. 2007 (RU 2006 2197; FF 2001 3764).
-[^196]: Nuovo testo giusta il n. I della LF del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 6159; FF 2017 5599).
-[^197]: Introdotto dal n. I della LF del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 6159; FF 2017 5599).
-[^198]: Introdotto dal n. I della LF del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 6159; FF 2017 5599).
-[^199]: Introdotto dal n. I della LF del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 6159; FF 2017 5599).
-[^200]: Introdotto dal n. I della LF del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 6159; FF 2017 5599).
-[^201]: [RU 1992 581, 1993 901 all. n. 18]
-[^202]: Abrogati dal n. II 31 della LF del 20 mar. 2008 concernente l’aggiornamento formale del diritto federale, con effetto dal 1° ago. 2008 (RU 2008 3437; FF 2007 5575).
-[^203]: Introdotto dal n. I della LF del 24 mar. 2006, in vigore dal 1° apr. 2007 (RU 2007 921; FF 2003 6883).
-[^204]: Abrogato dal n. II 31 della LF del 20 mar. 2008 concernente l’aggiornamento formale del diritto federale, con effetto dal 1° ago. 2008 (RU 2008 3437; FF 2007 5575).
-[^205]: Abrogato dal n. II 31 della LF del 20 mar. 2008 concernente l’aggiornamento formale del diritto federale, con effetto dal 1° ago. 2008 (RU 2008 3437; FF 2007 5575).
-[^206]: DCF del 6 ott. 1997.
-[^207]: Le mod. possono essere consultate alla RU 1997 2187.
+[^179]: Abrogato dall’all. n. 4 della LF del 16 giu. 2017, con effetto dal 1° gen. 2018 (RU 2017 5607; FF 2016 6401).
+[^180]: Nuovo testo giusta l’art. 333 del Codice penale , nella versione della LF del 13 dic. 2002, in vigore dal 1° gen. 2007 (RU 2006 3459; FF 1999 1669).
+[^181]: Abrogata dalla cifra I della LF del 22 mar. 2019, con effetto dal 1° gen. 2021 (RU 2020 6159; FF 2017 5599).
+[^182]: Nuovo testo giusta la cifra I della LF del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 6159; FF 2017 5599).
+[^183]: Nuovo testo giusta la cifra I della LF del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 6159; FF 2017 5599).
+[^184]: Nuovo testo giusta la cifra I della LF del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 6159; FF 2017 5599).
+[^185]: Introdotta dall’all. n. 4 della LF del 16 giu. 2017, in vigore dal 1° gen. 2018 (RU 2017 5607; FF 2016 6401).
+[^186]: RS 313.0
+[^187]: RS 313.0
+[^188]: Nuovo testo giusta la cifra I della LF del 24 mar. 2006, in vigore dal 1° apr. 2007 (RU 2007 921; FF 2003 6883).
+[^189]: Nuovo testo giusta la cifra I della LF del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 6159; FF 2017 5599).
+[^190]: Introdotta dalla cifra I della LF del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 6159; FF 2017 5599).
+[^191]: Nuovo testo giusta la cifra I della LF del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 6159; FF 2017 5599).
+[^192]: Nuovo testo giusta la cifra I della LF del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 6159; FF 2017 5599).
+[^193]: Introdotto dalla cifra I della LF del 24 mar. 2006, in vigore dal 1° apr. 2007 (RU 2007 921; FF 2003 6883).
+[^194]: Introdotto dalla cifra I della LF del 24 mar. 2006, in vigore dal 1° apr. 2007 (RU 2007 921; FF 2003 6883).
+[^195]: Nuovo testo giusta la cifra I della LF del 24 mar. 2006, in vigore dal 1° apr. 2007 (RU 2007 921; FF 2003 6883).
+[^196]: Abrogato dall’all. n. 86 della L del 17 giu. 2005 sul Tribunale amministrativo federale, con effetto dal 1° gen. 2007 (RU 2006 2197; FF 2001 3764).
+[^197]: Abrogato dall’all. n. 86 della L del 17 giu. 2005 sul Tribunale amministrativo federale, con effetto dal 1° gen. 2007 (RU 2006 2197; FF 2001 3764).
+[^198]: Nuovo testo giusta la cifra I della LF del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 6159; FF 2017 5599).
+[^199]: Introdotto dalla cifra I della LF del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 6159; FF 2017 5599).
+[^200]: Introdotto dalla cifra I della LF del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 6159; FF 2017 5599).
+[^201]: Introdotto dalla cifra I della LF del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 6159; FF 2017 5599).
+[^202]: Introdotto dalla cifra I della LF del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 6159; FF 2017 5599).
+[^203]: [RU 1992 581, 1993 901 all. n. 18]
+[^204]: Abrogati dalla cifra II n. 31 della LF del 20 mar. 2008 concernente l’aggiornamento formale del diritto federale, con effetto dal 1° ago. 2008 (RU 2008 3437; FF 2007 5575).
+[^205]: Introdotto dalla cifra I della LF del 24 mar. 2006, in vigore dal 1° apr. 2007 (RU 2007 921; FF 2003 6883).
+[^206]: Abrogato dalla cifra II n. 31 della LF del 20 mar. 2008 concernente l’aggiornamento formale del diritto federale, con effetto dal 1° ago. 2008 (RU 2008 3437; FF 2007 5575).
+[^207]: Abrogato dalla cifra II n. 31 della LF del 20 mar. 2008 concernente l’aggiornamento formale del diritto federale, con effetto dal 1° ago. 2008 (RU 2008 3437; FF 2007 5575).
+[^208]: DCF del 6 ott. 1997.
+[^209]: Le mod. possono essere consultate alla RU 1997 2187.
