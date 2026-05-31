@@ -4,8 +4,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2022/213"
 title: "Ordinanza del 18 marzo sul servizio di volo militare (OSVM)"
 short: "OSVM"
 lang: "it"
-version: "2022-07-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/213/20220701/it/xml/fedlex-data-admin-ch-eli-cc-2022-213-20220701-it-xml-5.xml"
+version: "2026-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2022/213/20260601/it/xml/fedlex-data-admin-ch-eli-cc-2022-213-20260601-it-xml.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza<br>sul servizio di volo militare
 
 (OSVM)
 
-del 18 marzo 2022 (Stato 1° luglio 2022)
+del 18 marzo 2022 (Stato 1° giugno 2026)
 
 Il Consiglio federale svizzero,
 
@@ -130,7 +130,7 @@ Sono chiamati annualmente a un allenamento individuale come segue:
   - 1. che nella loro funzione professionale pilotano aeromobili di Stato e non sono incorporati in una squadriglia di ricognitori telecomandati: per 45 giorni al massimo,
   - 2. tutti gli altri operatori di ricognitori telecomandati di milizia: per 12 giorni al massimo.
 
-<sup>4</sup> L’allenamento individuale è considerato servizio militare, ma non è computato sul totale obbligatorio di giorni di servizio d’istruzione.
+<sup>4</sup> L’allenamento individuale è considerato servizio militare, ma non è computato sul totale obbligatorio di giorni di servizio d’istruzione, tranne che per gli esploratori paracadutisti di milizia.[^4]
 
 # Sezione 4: Esame dell’idoneità
 
@@ -153,7 +153,7 @@ I membri del servizio di volo militare sono sospesi temporaneamente o definitiva
 - a. non sussiste più l’idoneità medica;
 - b. non soddisfano più le esigenze tecniche o personali;
 - c. la loro funzione militare non è più necessaria;
-- d. è loro accordato un congedo per l’estero secondo l’articolo 44 dell’ordinanza del 22 novembre 2017[^4] concernente l’obbligo di prestare servizio militare o non riescono ad allenarsi convenientemente durante un soggiorno all’estero di durata inferiore a sei mesi;
+- d. è loro accordato un congedo per l’estero secondo l’articolo 44 dell’ordinanza del 22 novembre 2017[^5] concernente l’obbligo di prestare servizio militare o non riescono ad allenarsi convenientemente durante un soggiorno all’estero di durata inferiore a sei mesi;
 - e. si trovano in congedo di maternità; o
 - f. altri motivi importanti rendono inopportuno un ulteriore impiego nella loro funzione.
 
@@ -244,7 +244,9 @@ L’indennità in caso di sospensione dal servizio di volo militare e la riduzio
 
 <sup>4</sup> Per i membri professionisti del servizio di volo e del servizio di lancio con il paracadute e per i piloti collaudatori di armasuisse, la conclusione dell’assicurazione è facoltativa.
 
-<sup>5</sup> Chi ha diritto a un’indennità secondo l’articolo 17 o a un’indennità speciale secondo l’articolo 48 dell’ordinanza del 3 luglio 2001[^5] sul personale federale, si assume i premi d’assicurazione. Negli altri casi i premi d’assicurazione sono assunti dalla Confederazione.
+<sup>4bis</sup> Gli esploratori paracadutisti di milizia che assolvono allenamenti individuali civili con i paracadute dell’esercito devono stipulare un’assicurazione di responsabilità civile per danni a terzi.[^6]
+
+<sup>5</sup> Chi ha diritto a un’indennità secondo l’articolo 17 o a un’indennità speciale secondo l’articolo 48 dell’ordinanza del 3 luglio 2001[^7] sul personale federale, si assume i premi d’assicurazione. Negli altri casi i premi d’assicurazione sono assunti dalla Confederazione.
 
 # Sezione 9: Disposizioni finali
 
@@ -254,7 +256,7 @@ Il DDPS è incaricato dell’esecuzione della presente ordinanza. Esso emana le 
 
 ###### Art. 21 Abrogazione di un altro atto normativo
 
-L’ordinanza del 19 novembre 2003[^6] sul servizio di volo militare è abrogata.
+L’ordinanza del 19 novembre 2003[^8] sul servizio di volo militare è abrogata.
 
 ###### Art. 22 Modifica di altri atti normativi
 
@@ -282,12 +284,14 @@ Allegato 2
 
 # Modifica di altri atti normativi
 
-...[^7]
+…[^9]
 
 [^1]: RS 510.10
 [^2]: RS 172.220.1
 [^3]: RS 510.30
-[^4]: RS 512.21
-[^5]: RS 172.220.111.3
-[^6]: [RU 2003 4711; 2004 5043; 2006 2401; 2011 1385]
-[^7]: Le mod. possono essere consultate alla RU 2022 213.
+[^4]: Nuovo testo giusta l’all. n. 2 dell’O del 1° apr. 2026, in vigore dal 1° giu. 2026 (RU 2026 174).
+[^5]: RS 512.21
+[^6]: Introdotto dall’all. n. 2 dell’O del 1° apr. 2026, in vigore dal 1° giu. 2026 (RU 2026 174).
+[^7]: RS 172.220.111.3
+[^8]: [RU 2003 4711; 2004 5043; 2006 2401; 2011 1385]
+[^9]: Le mod. possono essere consultate alla RU 2022 213.
