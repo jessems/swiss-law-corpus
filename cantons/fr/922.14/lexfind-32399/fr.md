@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "922.14"
 title: "Verordnung über die Jagd auf das Wildschwein"
 lang: "fr"
-version: "2025-07-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/922.14/versions/8180/show_as_json"
+version: "2026-06-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/922.14/versions/8475/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/32399"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Ordonnance concernant la chasse du sanglier
 
-du 06.05.2025 (version entrée en vigueur le 01.07.2025)
+du 17.03.2026 (version entrée en vigueur le 01.06.2026)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -31,7 +31,7 @@ Arrête:
 
 ###### Art. 1 But et champ d'application
 
-<sup>1</sup> La présente ordonnance a pour but d'ouvrir la période de chasse du sanglier au mois de juillet 2025, afin de réduire les dommages causés dans le domaine agricole.
+<sup>1</sup> La présente ordonnance a pour but d'ouvrir la période de chasse du sanglier au mois de juillet 2026, afin de réduire les dommages causés dans le domaine agricole.
 
 <sup>2</sup> Pour le reste, les législations fédérale et cantonale sur la chasse sont applicables.
 
@@ -41,7 +41,7 @@ Arrête:
 
 [Bild]
 
-<sup>2</sup> La chasse est interdite en forêt ainsi que dans toutes les zones protégées pour les animaux sauvages mentionnées aux articles 29 et 36 de l'ordonnance du 21 juin 2016 concernant la protection des mammifères, des oiseaux sauvages et de leurs biotopes.
+<sup>2</sup> La chasse est interdite en forêt ainsi que dans toutes les zones protégées pour les animaux sauvages mentionnés aux articles 29 et 36 de l'ordonnance du 21 juin 2016 concernant la protection des mammifères, des oiseaux sauvages et de leurs biotopes[^1].
 
 ###### Art. 3 Moyens
 
@@ -63,7 +63,7 @@ Arrête:
 
 <sup>1</sup> La participation à la chasse d'été du sanglier est subordonnée à l'acquisition du permis de base ainsi que d'un permis spécial, moyennant paiement d'une taxe de 50 francs.
 
-<sup>2</sup> Le permis spécial peut être demandé auprès de la préfecture du 15 au 30 juin 2025.
+<sup>2</sup> Le permis spécial peut être demandé auprès de la préfecture du 15 au 30 juin 2026.
 
 ###### Art. 7 Annonce et contrôle des animaux abattus
 
@@ -73,18 +73,21 @@ Arrête:
 
 ###### Art. 8 Dispositions pénales
 
-<sup>1</sup> Constituent des contraventions, au sens de l'article 54 al. 1 let. b et 3 LCha, les infractions aux articles 2 à 7 de la présente ordonnance.
+<sup>1</sup> Constituent des contraventions, au sens de l'article 54 al. 1 let. b et 3 LCha[^2], les infractions aux articles 2 à 7 de la présente ordonnance.
 
-2025_024
+2026_023
 
 # Tableau des modifications – Par date d'adoption
 
 | Adoption | Elément touché | Type de modification | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
-| 06.05.2025 | Acte | acte de base | 01.07.2025 | 2025_024 |
+| 17.03.2026 | Acte | acte de base | 01.06.2026 | 2026_023 |
 
 # Tableau des modifications – Par article
 
 | Elément touché | Type de modification | Adoption | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
-| Acte | acte de base | 06.05.2025 | 01.07.2025 | 2025_024 |
+| Acte | acte de base | 17.03.2026 | 01.06.2026 | 2026_023 |
+
+[^1]: RSF 922.12
+[^2]: RSF 922.1
