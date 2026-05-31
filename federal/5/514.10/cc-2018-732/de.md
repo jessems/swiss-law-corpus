@@ -4,8 +4,8 @@ sr: "514.10"
 eli: "https://fedlex.data.admin.ch/eli/cc/2018/732"
 title: "Verordnung vom 21. November 2018 über die persönliche Ausrüstung der Armeeangehörigen (VPAA)"
 lang: "de"
-version: "2023-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/732/20230101/de/xml/fedlex-data-admin-ch-eli-cc-2018-732-20230101-de-xml-3.xml"
+version: "2026-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/732/20260601/de/xml/fedlex-data-admin-ch-eli-cc-2018-732-20260601-de-xml.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Verordnung<br>über die persönliche Ausrüstung der Armeeangehörigen
 
 (VPAA)
 
-vom 21. November 2018 (Stand am 1. Januar 2023)
+vom 21. November 2018 (Stand am 1. Juni 2026)
 
 Der Schweizerische Bundesrat,
 
@@ -69,7 +69,7 @@ Die persönliche Ausrüstung umfasst:
 
 <sup>3</sup> Bestehen ernstzunehmende Anzeichen oder Hinweise nach Artikel 113 Absatz 1 MG, die der Abgabe der persönlichen Waffe entgegenstehen, so prüft das Kommando Ausbildung die Hinderungsgründe.
 
-<sup>4</sup> Die Abgabe der Ausrüstungsgegenstände ist im Dienstbüchlein einzutragen.
+<sup>4</sup> Die Abgabe der Ausrüstungsgegenstände ist im Ausweis über die Erfüllung der Militärdienstpflicht anzuzeigen.[^3]
 
 ###### Art. 5 Aufbewahrung
 
@@ -100,13 +100,13 @@ Sie müssen vor dem Einrücken:
 
 <sup>1</sup> Die persönliche Ausrüstung von Angehörigen der Armee, die in eine andere Truppengattung oder Berufsformation, in einen anderen Dienstzweig oder in eine andere Funktion versetzt, neu eingeteilt oder befördert werden, ist entsprechend anzupassen.
 
-<sup>2</sup> Die Anpassung ist im Dienstbüchlein einzutragen.
+<sup>2</sup> Die Anpassung ist im Ausweis über die Erfüllung der Militärdienstpflicht anzuzeigen.[^4]
 
 # 4. Kapitel: Kontrolle und Inspektion
 
 ###### Art. 8 Kontrolle im Dienst
 
-<sup>1</sup> Die persönliche Ausrüstung der Angehörigen der Armee gemäss Dienstbüchlein wird im Militärdienst überprüft.
+<sup>1</sup> Die persönliche Ausrüstung der Angehörigen der Armee wird gemäss Ausweis über die Erfüllung der Militärdienstpflicht überprüft.[^5]
 
 <sup>2</sup> Die Überprüfung erfolgt durch den Kommandanten oder die Kommandantin mit truppeneigenem Personal.
 
@@ -119,7 +119,7 @@ Die Waffeninspektion wird von der Truppe durchgeführt:
 - a. als Teil der Ausbildung in den letzten zwei Wochen der Rekrutenschule, in jedem Fall nach dem letzten Gefechtsschiessen;
 - b. in der letzten Woche des Fortbildungsdienstes der Truppe.
 
-<sup>2</sup> Die Inspektion ist im Dienstbüchlein einzutragen.
+<sup>2</sup> Die Inspektion ist im Ausweis über die Erfüllung der Militärdienstpflicht anzuzeigen.[^6]
 
 # 5. Kapitel: Instandhaltung und Reparatur
 
@@ -145,7 +145,7 @@ Die Waffeninspektion wird von der Truppe durchgeführt:
 
 ###### Art. 12 Hinterlegung von Ausrüstungsgegenständen ohne persönliche Waffe
 
-<sup>1</sup> Angehörige der Armee, die ihre persönliche Ausrüstung oder Teile davon hinterlegen möchten, reichen beim zuständigen Kreiskommandanten oder bei der zuständigen Kreiskommandantin ein begründetes, schriftliches Gesuch unter Beilage des Dienstbüchleins ein.
+<sup>1</sup> Angehörige der Armee, die ihre persönliche Ausrüstung oder Teile davon hinterlegen möchten, reichen beim zuständigen Kreiskommandanten oder bei der zuständigen Kreiskommandantin ein begründetes Gesuch ein.[^7]
 
 <sup>2</sup> Der Kreiskommandant oder die Kreiskommandantin entscheidet aufgrund der Gesuchsgründe, ob die Hinterlegung gegen Entrichtung einer Gebühr erfolgt oder kostenlos ist.
 
@@ -243,7 +243,7 @@ Die Benützung der persönlichen Waffe ausser Dienst ist in den folgenden Fälle
 
 Die Benützung der Uniform ausser Dienst ist in folgenden Fällen gestattet:
 
-- a. bei der Teilnahme an ausserdienstlichen Tätigkeiten nach der Verordnung vom 26. November 2003[^3] über die ausserdienstliche Tätigkeit in den militärischen Gesellschaften und Dachverbänden sowie bei der Teilnahme an Aktivitäten nach der Verordnung vom 29. Oktober 2003[^4] über den Militärsport;
+- a. bei der Teilnahme an ausserdienstlichen Tätigkeiten nach der Verordnung vom 26. November 2003[^8] über die ausserdienstliche Tätigkeit in den militärischen Gesellschaften und Dachverbänden sowie bei der Teilnahme an Aktivitäten nach der Verordnung vom 29. Oktober 2003[^9] über den Militärsport;
 - b. als Angestellte oder Beauftragte der Armee oder der Militärverwaltung, wenn dies bei der Zusammenarbeit mit der Truppe oder für truppendienstliche Anlässe notwendig ist;
 - c. an politischen Veranstaltungen, die von Behörden durchgeführt werden;
 - d. an privaten Anlässen wie Offiziersbällen, historischen Umzügen und Veranstaltungen, Messen, Hochzeiten oder Trauerfeiern, wenn vorgängig eine Bewilligung durch den Bereich Schiesswesen und ausserdienstliche Tätigkeiten (SAT) in der Gruppe Verteidigung eingeholt wurde. Der Bereich SAT entscheidet nach Rücksprache mit den kantonalen Militärbehörden endgültig.
@@ -267,9 +267,9 @@ Zur Rückgabe der persönlichen Ausrüstung verpflichtet sind Angehörige der Ar
 - a. nach Artikel 18 MG von der Militärdienstpflicht befreit werden;
 - b. für einen Auslandaufenthalt beurlaubt sind;
 - c. für dienstuntauglich erklärt werden;
-- d. nach den Artikeln 22 und 22*a* MG oder Artikel 35 des Militärstrafgesetzes vom 13. Juni 1927[^5] (MStG) von der Militärdienstleistung ausgeschlossen werden;
+- d. nach den Artikeln 22 und 22*a* MG oder Artikel 35 des Militärstrafgesetzes vom 13. Juni 1927[^10] (MStG) von der Militärdienstleistung ausgeschlossen werden;
 - e. nach den Artikeln 48 oder 49 MStG aus der Armee ausgeschlossen werden;
-- f. nach Artikel 1 des Zivildienstgesetzes vom 6. Oktober 1995[^6] zum Zivildienst zugelassen werden;
+- f. nach Artikel 1 des Zivildienstgesetzes vom 6. Oktober 1995[^11] zum Zivildienst zugelassen werden;
 - g. als Doppelbürger oder Doppelbürgerin den Nichteingeteilten zugewiesen werden; oder
 - h. aus der Militärdienstpflicht entlassen werden.
 
@@ -277,9 +277,9 @@ Zur Rückgabe der persönlichen Ausrüstung verpflichtet sind Angehörige der Ar
 
 <sup>3</sup> Die Rücknahme der persönlichen Ausrüstung erfolgt durch die Retablierungsstelle.
 
-<sup>4</sup> Die Rückgabe ist im Dienstbüchlein einzutragen.
+<sup>4</sup> Die Rückgabe ist im Ausweis über die Erfüllung der Militärdienstpflicht anzuzeigen.[^12]
 
-###### Art. 24[^7] Aufforderung
+###### Art. 24[^13] Aufforderung
 
 <sup>1</sup> Bei ordentlicher Entlassung aus der Militärdienstpflicht werden Angehörige der Mannschaft und Unteroffiziere durch den zuständigen Kreiskommandanten oder die zuständige Kreiskommandantin zur Rückgabe der persönlichen Ausrüstung aufgefordert.
 
@@ -320,9 +320,9 @@ Folgende Gegenstände sind von der Überlassung zu Eigentum ausgenommen:
 
 Angehörige der Armee erhalten keine Ausrüstungsgegenstände zu Eigentum, wenn sie:
 
-- a. nach den Artikeln 22 und 22*a* MG oder Artikel 35 MStG[^8] von der Militärdienstleistung ausgeschlossen worden sind; ist im Zeitpunkt der Entlassung ein Ausschlussverfahren hängig, so entscheidet das Kommando Ausbildung über die Überlassung der Ausrüstungsgegenstände zu Eigentum;
+- a. nach den Artikeln 22 und 22*a* MG oder Artikel 35 MStG[^14] von der Militärdienstleistung ausgeschlossen worden sind; ist im Zeitpunkt der Entlassung ein Ausschlussverfahren hängig, so entscheidet das Kommando Ausbildung über die Überlassung der Ausrüstungsgegenstände zu Eigentum;
 - b. nach den Artikeln 48 oder 49 MStG aus der Armee ausgeschlossen worden sind; ist im Zeitpunkt der Entlassung ein Ausschlussverfahren hängig, so entscheidet das Kommando Ausbildung über die Überlassung der Ausrüstungsgegenstände zu Eigentum; oder
-- c. nach Artikel 1 des Zivildienstgesetzes vom 6. Oktober 1995[^9] zum Zivildienst zugelassen sind.
+- c. nach Artikel 1 des Zivildienstgesetzes vom 6. Oktober 1995[^15] zum Zivildienst zugelassen sind.
 
 <sup>2</sup> Wer nach den Ziffern NM IV (R) oder NM 2460-2550, 2580-2621, 2691, 2700-2733, 2750, 2770, 2800-2902, 2940-2970, 3060-3074, 3910, 3920 und 3930 der *Nosologia Militaris* (NM), Dokumentation 59.10, für dienstuntauglich erklärt worden ist, kann nicht Eigentümer oder Eigentümerin einer persönlichen Waffe werden.
 
@@ -333,14 +333,14 @@ Angehörige der Armee erhalten keine Ausrüstungsgegenstände zu Eigentum, wenn 
 Angehörige der Armee erhalten beim Ausscheiden aus der Armee ein Sturmgewehr zu Eigentum, wenn:
 
 - a. sie Anrecht auf die persönliche Ausrüstung oder auf Teile davon haben (Art. 26 und 28);
-- b.[^10] sie in den letzten drei Kalenderjahren vier Bundesübungen mit der entsprechenden Waffe absolviert haben und diese im Schiessbüchlein oder im militärischen Leistungsausweis eingetragen sind; und
-- c. sie einen gültigen Waffenerwerbsschein nach Artikel 8 Absatz 1 des Waffengesetzes vom 20. Juni 1997[^11] (WG) für das Sturmgewehr vorlegen.
+- b.[^16] sie in den letzten drei Kalenderjahren vier Bundesübungen mit der entsprechenden Waffe absolviert haben und diese mittels Einträge im Informationssystem Schiesswesen ausser Dienst belegbar sind; und
+- c. sie einen gültigen Waffenerwerbsschein nach Artikel 8 Absatz 1 des Waffengesetzes vom 20. Juni 1997[^17] (WG) für das Sturmgewehr vorlegen.
 
 <sup>2</sup> Das Sturmgewehr wird den Angehörigen der Armee gegen eine Entschädigung von 100 Franken zu Eigentum überlassen.
 
 <sup>3</sup> Vor der Überlassung wird das Sturmgewehr durch die LBA zu einer halbautomatischen Feuerwaffe mit Einzelfeuer abgeändert.
 
-<sup>4</sup> Im Grundsatz geht die zugeteilte persönliche Waffe ins Eigentum über. In Ausnahmefällen kann aus Bestandesgründen eine Waffe eines anderen Typs abgegeben werden.[^12]
+<sup>4</sup> Im Grundsatz geht die zugeteilte persönliche Waffe ins Eigentum über. In Ausnahmefällen kann aus Bestandesgründen eine Waffe eines anderen Typs abgegeben werden.[^18]
 
 ###### Art. 30 Überlassung der Pistole
 
@@ -349,11 +349,11 @@ Angehörige der Armee erhalten beim Ausscheiden aus der Armee ein Sturmgewehr zu
 Angehörige der Armee erhalten beim Ausscheiden aus der Armee eine Pistole ohne Schiessnachweis zu Eigentum, wenn:
 
 - a. sie Anrecht auf die persönliche Ausrüstung oder auf Teile davon haben (Art. 26 und 28); und
-- b. sie einen gültigen Waffenerwerbsschein nach Artikel 8 Absatz 1 WG[^13] für die Pistole vorlegen.
+- b. sie einen gültigen Waffenerwerbsschein nach Artikel 8 Absatz 1 WG[^19] für die Pistole vorlegen.
 
 <sup>2</sup> Die Pistole wird den Angehörigen der Armee gegen eine Entschädigung von 30 Franken zu Eigentum überlassen.
 
-<sup>3</sup> Im Grundsatz geht die zugeteilte persönliche Waffe ins Eigentum über. In Ausnahmefällen kann aus Bestandesgründen eine Waffe eines anderen Typs abgegeben werden.[^14]
+<sup>3</sup> Im Grundsatz geht die zugeteilte persönliche Waffe ins Eigentum über. In Ausnahmefällen kann aus Bestandesgründen eine Waffe eines anderen Typs abgegeben werden.[^20]
 
 ###### Art. 31 Registrierung
 
@@ -362,7 +362,7 @@ Angehörige der Armee erhalten beim Ausscheiden aus der Armee eine Pistole ohne 
 Die LBA erfasst bei der Überlassung des Sturmgewehres oder der Pistole zu Eigentum:
 
 - a. den Namen und den Vornamen des oder der Berechtigten;
-- b. die AHV-Nummer[^15];
+- b. die AHV-Nummer[^21];
 - c. die Adresse;
 - d. die Waffennummer; und
 - e. das Überlassungsjahr.
@@ -371,9 +371,9 @@ Die LBA erfasst bei der Überlassung des Sturmgewehres oder der Pistole zu Eigen
 
 <sup>3</sup> Die Waffe wird mit einem «P» als Privateigentum gekennzeichnet.
 
-###### Art. 32 Eintrag im Dienstbüchlein
+###### Art. 32[^22] Eintrag im Ausweis über die Erfüllung der Militärdienstpflicht
 
-Die Überlassung der persönlichen Ausrüstungsgegenstände ist im Dienstbüchlein einzutragen.
+Die Überlassung der persönlichen Ausrüstungsgegenstände ist im Ausweis über die Erfüllung der Militärdienstpflicht anzuzeigen.
 
 ###### Art. 33 Anwendbares Recht
 
@@ -406,8 +406,8 @@ Schutzdienstpflichtige Personen können das durch die LBA definierte Ordonnanzsc
 
 Die folgenden Erlasse werden aufgehoben:
 
-- 1. Die Verordnung vom 5. Dezember 2003[^16] über die persönliche Ausrüstung der Armeeangehörigen;
-- 2. Die Verordnung des VBS vom 9. Dezember 2003[^17] über die persönliche Ausrüstung der Armeeangehörigen.
+- 1. Die Verordnung vom 5. Dezember 2003[^23] über die persönliche Ausrüstung der Armeeangehörigen;
+- 2. Die Verordnung des VBS vom 9. Dezember 2003[^24] über die persönliche Ausrüstung der Armeeangehörigen.
 
 ###### Art. 38 Übergangsbestimmung
 
@@ -419,18 +419,25 @@ Diese Verordnung tritt am 1. Januar 2019 in Kraft.
 
 [^1]: SR 510.10
 [^2]: SR 520.1
-[^3]: SR 512.30
-[^4]: SR 512.38
-[^5]: SR 321.0
-[^6]: SR 824.0
-[^7]: Fassung gemäss Ziff. I der V vom 25. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6075).
-[^8]: SR 321.0
-[^9]: SR 824.0
-[^10]: Fassung gemäss Ziff. II der V vom 23. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 828).
-[^11]: SR 514.54
-[^12]: Fassung gemäss Ziff. II der V vom 23. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 828).
-[^13]: SR 514.54
-[^14]: Fassung gemäss Ziff. II der V vom 23. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 828).
-[^15]: Ausdruck gemäss Anhang Ziff. II 20 der V vom 17. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 800).
-[^16]: [AS 2003 5137; 2005 1413; 2006 4791; 2009 6503; 2010 5971 Ziff. I 12; 2014 4493; 2017 7405 Anhang 7 Ziff. II 5]
-[^17]: [AS 2004 69; 2005 1479; 2006 4795; 2007 6801 Art. 36; 2008 69; 2009 6735; 2014 4495]
+[^3]: Fassung gemäss Anhang Ziff. 4 der V vom 1. April 2026, in Kraft seit 1. Juni 2026 (AS 2026 174).
+[^4]: Fassung gemäss Anhang Ziff. 4 der V vom 1. April 2026, in Kraft seit 1. Juni 2026 (AS 2026 174).
+[^5]: Fassung gemäss Anhang Ziff. 4 der V vom 1. April 2026, in Kraft seit 1. Juni 2026 (AS 2026 174).
+[^6]: Fassung gemäss Anhang Ziff. 4 der V vom 1. April 2026, in Kraft seit 1. Juni 2026 (AS 2026 174).
+[^7]: Fassung gemäss Anhang Ziff. 4 der V vom 1. April 2026, in Kraft seit 1. Juni 2026 (AS 2026 174).
+[^8]: SR 512.30
+[^9]: SR 512.38
+[^10]: SR 321.0
+[^11]: SR 824.0
+[^12]: Fassung gemäss Anhang Ziff. 4 der V vom 1. April 2026, in Kraft seit 1. Juni 2026 (AS 2026 174).
+[^13]: Fassung gemäss Ziff. I der V vom 25. Nov. 2020, in Kraft seit 1. Jan. 2021 (AS 2020 6075).
+[^14]: SR 321.0
+[^15]: SR 824.0
+[^16]: Fassung gemäss Anhang Ziff. 4 der V vom 1. April 2026, in Kraft seit 1. Juni 2026 (AS 2026 174).
+[^17]: SR 514.54
+[^18]: Fassung gemäss Ziff. II der V vom 23. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 828).
+[^19]: SR 514.54
+[^20]: Fassung gemäss Ziff. II der V vom 23. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 828).
+[^21]: Ausdruck gemäss Anhang Ziff. II 20 der V vom 17. Nov. 2021, in Kraft seit 1. Jan. 2022 (AS 2021 800).
+[^22]: Fassung gemäss Anhang Ziff. 4 der V vom 1. April 2026, in Kraft seit 1. Juni 2026 (AS 2026 174).
+[^23]: [AS 2003 5137; 2005 1413; 2006 4791; 2009 6503; 2010 5971 Ziff. I 12; 2014 4493; 2017 7405 Anhang 7 Ziff. II 5]
+[^24]: [AS 2004 69; 2005 1479; 2006 4795; 2007 6801 Art. 36; 2008 69; 2009 6735; 2014 4495]
