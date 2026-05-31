@@ -3,192 +3,162 @@ jurisdiction: "ZH"
 number: "841"
 title: "Gesetz über die Wohnbau- und Wohneigentumsförderung"
 lang: "de"
-version: "2016-01-01"
-source: "https://www.lexfind.ch/tolv/123162/de"
+version: "2026-06-01"
+source: "https://zh.odat.ch/cc/841-133.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22170"
-format: "pdf"
+format: "odat"
+license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
 ---
 
-Gesetz über die Wohnbau- und Wohneigentumsförderung
+Gesetz über die Wohnbau- und Wohneigentumsförderung (WBFG)[^1]
 
-841
+(vom 7. Juni 2004)[^2][^3]
 
-Gesetz
-über die Wohnbau- und Wohneigentumsförderung
-(vom 7. Juni 2004)1, 2
 Der Kantonsrat,
-nach Einsichtnahme in den Antrag des Regierungsrates vom 20. August
-20033 und in den Antrag der Kommission für Wirtschaft und Abgaben
-vom 6. Januar 2004,
+
+nach Einsichtnahme in den Antrag des Regierungsrates vom 20. August 2003[^4] und in den Antrag der Kommission für Wirtschaft und Abgaben vom 6. Januar 2004,
+
 beschliesst:
 
-I. Allgemeines
-§ 1. 1 Der Staat und die Gemeinden fördern die Bereitstellung Zweck
-von preisgünstigen Mietwohnungen für Personen mit geringem Einkommen und Vermögen, soweit ein Mangel besteht.
-2 Der Staat fördert das selbst genutzte Wohneigentum für Personen
-mit höchstens mittlerem Einkommen und Vermögen.
-§ 2. Die staatliche Förderung setzt Eigenleistungen von mindes- Eigenleistung
-tens 10 Prozent der gesamten Investitionskosten voraus.
-§ 3. Die Leistungen nach diesem Gesetz erfolgen unabhängig von Leistungen des
-Bundes
-Leistungen des Bundes.
+# I. Allgemeines
 
-II. Förderung des Mietwohnungsbaus
-§ 4. 1 Der Staat kann den Bau, den Erwerb und die Erneuerung Zinslose oder
-von Mietwohnungen durch die Gewährung von zinslosen oder zins- zinsgünstige
-günstigen grundpfandgesicherten Darlehen fördern. Die Darlehen Wohnbaudarlehen
-betragen unter Einschluss der Gemeindeleistung höchstens 60 Prozent
-der anrechenbaren Investitionskosten.
-2 Die obere Belehnungsgrenze für Darlehen beträgt 90 Prozent der
-gesamten Investitionskosten. Für Bauvorhaben von finanzschwachen
-Gemeinden oder von gemeinnützigen Wohnbauträgern kann die Belehnungsgrenze auf 95 Prozent erhöht werden.
-3 Bei Liegenschaften im Verwaltungsvermögen der Gemeinden
-und bei landwirtschaftlichen Heimwesen wird auf eine Grundpfandverschreibung verzichtet.
-1. 1. 16 - 91
+###### § 1 Zweck
 
-1
+<sup>1</sup> Der Staat und die Gemeinden fördern die Bereitstellung von preisgünstigen Mietwohnungen für Personen mit geringem Einkommen und Vermögen, soweit ein Mangel besteht.
 
-841
+<sup>2</sup> Der Staat fördert das selbst genutzte Wohneigentum für Personen mit höchstens mittlerem Einkommen und Vermögen.
 
-Gesetz über die Wohnbau- und Wohneigentumsförderung
+###### § 2 Eigenleistung
 
-Eigentumsbeschränkungen
+Die staatliche Förderung setzt Eigenleistungen von mindestens 10 Prozent der gesamten Investitionskosten voraus.
 
-§ 5. 1 Empfängerinnen und Empfänger von Darlehen müssen
-öffentlichrechtliche Eigentumsbeschränkungen im Grundbuch anmerken lassen, die sicherstellen, dass die Gebäude hauptsächlich zu Wohnzwecken benutzt und die unterstützten Wohnungen nach dem Grundsatz der Kostenmiete an berechtigte Personen vermietet werden; zudem
-haben die Eigentumsbeschränkungen jeden Gewinn beim Verkauf
-auszuschliessen. Zu diesem Zweck steht dem Staat und der Gemeinde
-ein im Grundbuch anzumerkendes Vorkaufsrecht zum Selbstkostenpreis zu.
-2 Mit der Rückzahlung der staatlichen Hilfe fallen die Eigentumsbeschränkungen dahin. Davon ausgenommen ist das Vorkaufsrecht,
-das frühestens 15 Jahre nach Anmerkung im Grundbuch erlischt.
+###### § 3 Leistungen des Bundes
 
-Gründungsdarlehen für
-gemeinnützige
-Wohnbauträger
+Die Leistungen nach diesem Gesetz erfolgen unabhängig von Leistungen des Bundes.
 
-§ 6. 1 Gemeinnützige Wohnbauträger können in der Gründungsphase mit Darlehen unterstützt werden, die in der Regel im Zusammenhang mit der Verwirklichung des ersten Wohnbauvorhabens gewährt
-werden.
-2 Die Darlehenshöhe beträgt höchstens 3 Prozent der voraussichtlichen gesamten Investitionskosten.
+# II. Förderung des Mietwohnungsbaus
 
-Finanzierung
-und Zuständigkeit
+###### § 4 Zinslose oder zinsgünstige Wohnbaudarlehen
 
-§ 7. 1 Die ausstehenden Darlehen betragen höchstens 180 Millionen Franken. Nicht wiedereinbringliche Darlehen werden abgeschrieben und zählen nicht mehr zu den ausstehenden Darlehen.
-2 Die zuständige Direktion entscheidet über die Gewährung von
-Darlehen.
+<sup>1</sup> Der Staat kann den Bau, den Erwerb und die Erneuerung von Mietwohnungen durch die Gewährung von zinslosen oder zinsgünstigen grundpfandgesicherten Darlehen fördern. Die Darlehen betragen unter Einschluss der Gemeindeleistung höchstens 60 Prozent der anrechenbaren Investitionskosten.
 
-Gemeindeleistung
+<sup>2</sup> Die obere Belehnungsgrenze für Darlehen beträgt 90 Prozent der gesamten Investitionskosten. Für Bauvorhaben von finanzschwachen Gemeinden oder von gemeinnützigen Wohnbauträgern kann die Belehnungsgrenze auf 95 Prozent erhöht werden.
 
-§ 8. 1 Der Staat gewährt Darlehen nur, wenn die Gemeinde eine
-gleichwertige Leistung erbringt.
-2 Der Regierungsrat kann finanzschwache Gemeinden von den
-Leistungen ganz oder teilweise befreien. Die ausfallenden Gemeindeleistungen werden in der Regel vom Staat übernommen.
-3 Leistungen von Arbeitgebern, Stiftungen und ähnlichen Institutionen sowie des gemeinnützigen Wohnbauträgers selbst können als
-Gemeindeleistungen angerechnet werden.
+<sup>3</sup> Bei Liegenschaften im Verwaltungsvermögen der Gemeinden und bei landwirtschaftlichen Heimwesen wird auf eine Grundpfandverschreibung verzichtet.
 
-III. Förderung des selbst genutzten Wohneigentums
-Bürgschaften
+###### § 5 Eigentumsbeschränkungen
 
-§ 9. Der Staat fördert das selbst genutzte Wohneigentum mit Bürgschaften. Zu diesem Zweck kann er sich am Kapital von HypothekarBürgschaftsgenossenschaften beteiligen, die Wohneigentum fördern.
+<sup>1</sup> Empfängerinnen und Empfänger von Darlehen müssen öffentlichrechtliche Eigentumsbeschränkungen im Grundbuch anmerken lassen, die sicherstellen, dass die Gebäude hauptsächlich zu Wohnzwecken benutzt und die unterstützten Wohnungen nach dem Grundsatz der Kostenmiete an berechtigte Personen vermietet werden; zudem haben die Eigentumsbeschränkungen jeden Gewinn beim Verkauf auszuschliessen. Zu diesem Zweck steht dem Staat und der Gemeinde ein im Grundbuch anzumerkendes Vorkaufsrecht zum Selbstkostenpreis zu.
 
-2
+<sup>2</sup> Mit der Rückzahlung der staatlichen Hilfe fallen die Eigentumsbeschränkungen dahin. Davon ausgenommen ist das Vorkaufsrecht, das frühestens 15 Jahre nach Anmerkung im Grundbuch erlischt.
 
-Gesetz über die Wohnbau- und Wohneigentumsförderung
+###### § 6 Gründungsdarlehen für gemeinnützige Wohnbauträger
 
-841
+<sup>1</sup> Gemeinnützige Wohnbauträger können in der Gründungsphase mit Darlehen unterstützt werden, die in der Regel im Zusammenhang mit der Verwirklichung des ersten Wohnbauvorhabens gewährt werden.
 
-§ 10. 1 Der Staat kann für den erstmaligen Erwerb von selbst Übernahme von
-genutztem Wohneigentum Bürgschaftsgebühren für die Dauer von Bürgschaftsgebühren
-längstens 15 Jahren übernehmen.
-2 Der jährliche Aufwand für Bürgschaftsgebühren darf 2 Millionen
-Franken nicht übersteigen.
-3 Die zuständige Direktion entscheidet über die Übernahme von
-Bürgschaftsgebühren.
+<sup>2</sup> Die Darlehenshöhe beträgt höchstens 3 Prozent der voraussichtlichen gesamten Investitionskosten.
 
-IV. Vollzug
-§ 11. 1 Die Wohnungen dürfen während der Dauer der Unter- Zweckerhaltung
-stützung nur zu Wohnzwecken verwendet werden.
-2 Die zuständige Direktion kann die vorübergehende Benutzung
-von Wohnungen durch Personen bewilligen, welche die Voraussetzungen für die staatlichen Leistungen nicht erfüllen. Für die Dauer einer
-vorübergehenden Zweckentfremdung wird in der Regel die Verbilligungswirkung aufgehoben.
-§ 12. Die staatlichen Leistungen werden mit Zins zurückgefor- Rückforderung
-dert, wenn sie zu Unrecht ausbezahlt oder erwirkt worden sind sowie
-wenn die Wohnung zweckentfremdet worden ist.
-§ 13. 1 Der Regierungsrat legt durch Verordnung4 insbesondere Ausführungsfest: das Verfahren, die Bedingungen für die Gewährung und den bestimmungen
-Umfang der staatlichen Leistungen sowie den Inhalt der Eigentumsbeschränkungen.
-2 Er erlässt Vorschriften über die höchstzulässigen und anrechenbaren Investitionskosten und die Anforderungen an die Wohnbauten.
-3 Er legt die Voraussetzungen fest, welche die Mieterinnen und
-Mieter sowie Wohnungseigentümerinnen und -eigentümer in personeller und finanzieller Hinsicht zu erfüllen haben, und regelt, wie die
-Einhaltung dieser Voraussetzungen überprüft wird.
-4 Er setzt die Bedingungen für die Rückzahlung und die Voraussetzungen für die Rückforderung der staatlichen Leistungen fest.
-5 Er bestimmt für den Fall vorübergehender Zweckentfremdungen,
-wie die staatlichen Leistungen zu verzinsen sind und welcher monatliche Mindestbetrag dabei zu entrichten ist.
+###### § 7 Finanzierung und Zuständigkeit
 
-1. 1. 16 - 91
+<sup>1</sup> Die ausstehenden Darlehen betragen höchstens 360 Millionen Franken. Nicht wiedereinbringliche Darlehen werden abgeschrieben und zählen nicht mehr zu den ausstehenden Darlehen.[^1]
 
-3
+<sup>2</sup> Die zuständige Direktion entscheidet über die Gewährung von Darlehen.
 
-841
+###### § 8 Gemeindeleistung
 
-Gesetz über die Wohnbau- und Wohneigentumsförderung
+<sup>1</sup> Der Staat gewährt Darlehen nur, wenn die Gemeinde eine gleichwertige Leistung erbringt.
 
-V. Wohnbauförderung der Gemeinden5
-Verhältnis zum
-kommunalen
-Recht6
+<sup>2</sup> Der Regierungsrat kann finanzschwache Gemeinden von den Leistungen ganz oder teilweise befreien. Die ausfallenden Gemeindeleistungen werden in der Regel vom Staat übernommen.
 
-§ 14. 1 Dieses Gesetz ist auf die Wohnbauförderung der Gemeinden anwendbar, soweit sie hierzu keine eigenen Bestimmungen erlassen haben.
-2 Bestimmungen der Gemeinden über die Ausdehnung der Eigentumsbeschränkungen bedürfen der Genehmigung des Regierungsrates.
+<sup>3</sup> Leistungen von Arbeitgebern, Stiftungen und ähnlichen Institutionen sowie des gemeinnützigen Wohnbauträgers selbst können als Gemeindeleistungen angerechnet werden.
 
-Kommunale
-Wohnraumfonds
+# III. Förderung des selbst genutzten Wohneigentums
 
-§ 14 a.5 1 Die Gemeinden können kommunale Fonds zur Bereitstellung von preisgünstigen Mietwohnungen schaffen. Aus den Fonds
-werden zu diesem Zweck Beiträge oder zinslose bzw. zinsgünstige
-Darlehen ausgerichtet an:
-a. den Erwerb von Baugrundstücken,
-b. den Bau, den Erwerb und die Erneuerung von Mietwohnungen.
-2 Rückzahlungen und Zinsen fliessen in die Fonds.
-3 Die Gemeinden regeln die Voraussetzungen für die Gewährung
-von Beiträgen und Darlehen.
+###### § 9 Bürgschaften
 
-VI. Strafbestimmung5
-§ 15. Mit Busse bis zu 50 000 Franken wird bestraft, wer vorsätzlich
-a. durch unwahre oder unvollständige Angaben oder in anderer
-Weise zu Unrecht Leistungen nach diesem Gesetz erwirkt,
-b. falsche Angaben über seine persönlichen und finanziellen Verhältnisse macht,
-c. eine Wohnung ihrem Zweck entfremdet.
+Der Staat fördert das selbst genutzte Wohneigentum mit Bürgschaften. Zu diesem Zweck kann er sich am Kapital von Hypothekar-Bürgschaftsgenossenschaften beteiligen, die Wohneigentum fördern.
 
-VII.6 Schlussbestimmungen
-Übergangsbestimmungen
+###### § 10 Übernahme von Bürgschaftsgebühren
 
-§ 16. 1 Hängige Gesuche, die vor dem Inkrafttreten dieses Gesetzes eingereicht wurden, werden nach neuem Recht behandelt.
-2 Das bisherige Recht bleibt anwendbar auf:
-a. zugesicherte Darlehen zur Förderung des Wohnungsbaus,
-b. zugesicherte Beiträge und übernommene Bürgschaften zur Förderung des Wohneigentums,
-c. bestehende öffentlichrechtliche Eigentumsbeschränkungen.
+<sup>1</sup> Der Staat kann für den erstmaligen Erwerb von selbst genutztem Wohneigentum Bürgschaftsgebühren für die Dauer von längstens 15 Jahren übernehmen.
 
-4
+<sup>2</sup> Der jährliche Aufwand für Bürgschaftsgebühren darf 2 Millionen Franken nicht übersteigen.
 
-Gesetz über die Wohnbau- und Wohneigentumsförderung
+<sup>3</sup> Die zuständige Direktion entscheidet über die Übernahme von Bürgschaftsgebühren.
 
-841
+# IV. Vollzug
 
-§ 17. Das Gesetz über die Förderung des Wohnungsbaus und des Aufhebung bisherigen Rechts
-Wohneigentums vom 24. September 1989 wird aufgehoben.
+###### § 11 Zweckerhaltung
 
-1
+<sup>1</sup> Die Wohnungen dürfen während der Dauer der Unterstützung nur zu Wohnzwecken verwendet werden.
 
-OS 59, 306.
-In Kraft seit 1. Juli 2005 (OS 60, 173).
-3 ABl 2003, 1482.
-4 LS 841.1.
-5 Eingefügt durch G vom 2. März 2015 (OS 70, 405; ABl 2014-02-07). In Kraft
-seit 1. Januar 2016.
-6 Fassung gemäss G vom 2. März 2015 (OS 70, 405; ABl 2014-02-07). In Kraft
-seit 1. Januar 2016.
-2
+<sup>2</sup> Die zuständige Direktion kann die vorübergehende Benutzung von Wohnungen durch Personen bewilligen, welche die Voraussetzungen für die staatlichen Leistungen nicht erfüllen. Für die Dauer einer vorübergehenden Zweckentfremdung wird in der Regel die Verbilligungswirkung aufgehoben.
 
-1. 1. 16 - 91
+###### § 12 Rückforderung
 
-5
+Die staatlichen Leistungen werden mit Zins zurückgefordert, wenn sie zu Unrecht ausbezahlt oder erwirkt worden sind sowie wenn die Wohnung zweckentfremdet worden ist.
+
+###### § 13 Ausführungsbestimmungen
+
+<sup>1</sup> Der Regierungsrat legt durch Verordnung[^5] insbesondere fest: das Verfahren, die Bedingungen für die Gewährung und den Umfang der staatlichen Leistungen sowie den Inhalt der Eigentumsbeschränkungen.
+
+<sup>2</sup> Er erlässt Vorschriften über die höchstzulässigen und anrechenbaren Investitionskosten und die Anforderungen an die Wohnbauten.
+
+<sup>3</sup> Er legt die Voraussetzungen fest, welche die Mieterinnen und Mieter sowie Wohnungseigentümerinnen und -eigentümer in personeller und finanzieller Hinsicht zu erfüllen haben, und regelt, wie die Einhaltung dieser Voraussetzungen überprüft wird.
+
+<sup>4</sup> Er setzt die Bedingungen für die Rückzahlung und die Voraussetzungen für die Rückforderung der staatlichen Leistungen fest.
+
+<sup>5</sup> Er bestimmt für den Fall vorübergehender Zweckentfremdungen, wie die staatlichen Leistungen zu verzinsen sind und welcher monatliche Mindestbetrag dabei zu entrichten ist.
+
+# V. Wohnbauförderung der Gemeinden[^6]
+
+###### § 14 Verhältnis zum kommunalen Recht
+
+<sup>1</sup> Dieses Gesetz ist auf die Wohnbauförderung der Gemeinden anwendbar, soweit sie hierzu keine eigenen Bestimmungen erlassen haben.
+
+<sup>2</sup> Bestimmungen der Gemeinden über die Ausdehnung der Eigentumsbeschränkungen bedürfen der Genehmigung des Regierungsrates.
+
+###### § 14a[^6] Kommunale Wohnraumfonds
+
+<sup>1</sup> Die Gemeinden können kommunale Fonds zur Bereitstellung von preisgünstigen Mietwohnungen schaffen. Aus den Fonds werden zu diesem Zweck Beiträge oder zinslose bzw. zinsgünstige Darlehen ausgerichtet an:
+
+- a. den Erwerb von Baugrundstücken,
+- b. den Bau, den Erwerb und die Erneuerung von Mietwohnungen.
+
+<sup>2</sup> Rückzahlungen und Zinsen fliessen in die Fonds.
+
+<sup>3</sup> Die Gemeinden regeln die Voraussetzungen für die Gewährung von Beiträgen und Darlehen.
+
+# VI. Strafbestimmung[^6]
+
+###### § 15
+
+Mit Busse bis zu 50 000 Franken wird bestraft, wer vorsätzlich
+
+- a. durch unwahre oder unvollständige Angaben oder in anderer Weise zu Unrecht Leistungen nach diesem Gesetz erwirkt,
+- b. falsche Angaben über seine persönlichen und finanziellen Verhältnisse macht,
+- c. eine Wohnung ihrem Zweck entfremdet.
+
+# VII.[^7] Schlussbestimmungen
+
+###### § 16 Übergangsbestimmungen
+
+<sup>1</sup> Hängige Gesuche, die vor dem Inkrafttreten dieses Gesetzes eingereicht wurden, werden nach neuem Recht behandelt.
+
+<sup>2</sup> Das bisherige Recht bleibt anwendbar auf:
+
+- a. zugesicherte Darlehen zur Förderung des Wohnungsbaus,
+- b. zugesicherte Beiträge und übernommene Bürgschaften zur Förderung des Wohneigentums,
+- c. bestehende öffentlichrechtliche Eigentumsbeschränkungen.
+
+###### § 17 Aufhebung bisherigen Rechts
+
+Das Gesetz über die Förderung des Wohnungsbaus und des Wohneigentums vom 24. September 1989 wird aufgehoben.
+
+[^1]: Fassung gemäss G vom 30. Juni 2025 (OS 81, 257; ABl 2024-07-12). In Kraft seit 1. Juni 2026.
+[^2]: OS 59, 306.
+[^3]: In Kraft seit 1. Juli 2005 (OS 60, 173).
+[^4]: ABl 2003, 1482.
+[^5]: LS 841.1.
+[^6]: Eingefügt durch G vom 2. März 2015 (OS 70, 405; ABl 2014-02-07). In Kraft seit 1. Januar 2016.
+[^7]: Fassung gemäss G vom 2. März 2015 (OS 70, 405; ABl 2014-02-07). In Kraft seit 1. Januar 2016.
