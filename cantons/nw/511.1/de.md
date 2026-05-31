@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "511.1"
 title: "Gesetz über den Finanzhaushalt des Kantons"
 lang: "de"
-version: "2016-10-01"
-source: "https://gesetze.nw.ch/api/de/texts_of_law/511.1/versions/1385/show_as_json"
+version: "2026-06-01"
+source: "https://gesetze.nw.ch/api/de/texts_of_law/511.1/versions/1507/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/12720"
 format: "lexwork"
 ---
@@ -15,11 +15,11 @@ Gesetz<br>über den Finanzhaushalt des Kantons
 
 (Finanzhaushaltgesetz, kFHG)
 
-vom 21.10.2009 (Stand 01.10.2016)
+vom 21.10.2009 (Stand 01.06.2026)
 
 Der Landrat von Nidwalden,
 
-gestützt auf Art. 60 der Kantonsverfassung,
+gestützt auf Art. 60 Abs. 1 der Kantonsverfassung, \*
 
 beschliesst:
 
@@ -415,7 +415,7 @@ Die Investitionsrechnung umfasst:
 
 <sup>2</sup> Kredite sind vor dem Eingehen neuer Verpflichtungen einzuholen.
 
-<sup>3</sup> Kredite sind in Form von Verpflichtungskrediten, Zusatzkrediten, Budgetkrediten oder Nachtragskrediten zu beantragen.
+<sup>3</sup> Kredite sind in Form von Verpflichtungskrediten, Zusatzkrediten, Budgetkrediten, Nachtragskrediten oder Globalkrediten für Personallöhne zu beantragen. \*
 
 <sup>4</sup> Kredite sind für jenen Zweck zu verwenden, für den sie bewilligt wurden.
 
@@ -514,6 +514,75 @@ Die Investitionsrechnung umfasst:
 <sup>3</sup> Verwaltungseinheiten mit Leistungsauftrag und Globalbudget können Rücklagen bilden, wenn Globalkredite wegen projektbedingter Verzögerungen nicht oder nicht vollständig beansprucht werden oder wenn bei Einhaltung der festgelegten Leistungsziele durch die Erbringung zusätzlicher nicht budgetierter Erträge oder durch Unterschreitung des budgetierten Aufwandes eine Nettoverbesserung erzielt wird.
 
 <sup>4</sup> Der Regierungsrat erstattet dem Landrat über die Positionen gemäss Abs. 2 und 3 anlässlich der Genehmigung der Jahresrechnung Bericht.
+
+## 3.3a Globalkredit für Personallöhne \*
+
+###### Art. 49a \* Gegenstand
+
+<sup>1</sup> Für die Kontogruppen Löhne des Verwaltungs- und Betriebspersonals sowie Löhne der Lehrpersonen gemäss dem Harmonisierten Rechnungsmodell wird die Ermächtigung zur Belastung der Jahresrechnungen mittels eines dreijährigen Globalkredits eingeräumt.
+
+<sup>2</sup> Ausgaben in Zusammenhang mit dem Verwaltungs- und Betriebspersonal, Lehrpersonen und Mitgliedern von Behörden, Kommissionen sowie Gerichten, die nicht zu den Kontogruppen gemäss Abs. 1 gehören, sind nicht vom Globalkredit erfasst.
+
+###### Art. 49b \* Festlegung
+
+<sup>1</sup> Der Landrat beschliesst den Globalkredit jeweils für drei Jahre. Er legt dazu einen Basisbetrag und eine durchschnittliche Kostenveränderungsquote (KVQ) fest. Dieser Beschluss untersteht nicht dem Referendum.
+
+<sup>2</sup> Zur Ermittlung des Globalkredits sind folgende Teilbeträge zusammenzurechnen:
+
+- 1. dem Basisbetrag zuzüglich des Produkts aus dem Basisbetrag und der KVQ (Teilbetrag 1);
+- 2. dem Teilbetrag 1 zuzüglich des Produkts aus diesem Teilbetrag und der KVQ (Teilbetrag 2);
+- 3. dem Teilbetrag 2 zuzüglich des Produkts aus diesem Teilbetrag und der KVQ (Teilbetrag 3).
+
+<sup>3</sup> Der Basisbetrag berücksichtigt die bis zum Antrag an den Landrat erfolgte Entwicklung der Kontogruppen gemäss Art. 49a Abs. 1 einschliesslich die nicht ausgeschöpften Mittel des letzten Globalkredits, die exogenen Veränderungen gemäss Art. 49d sowie 49e, die Nachträge gemäss Art. 49f und den Teuerungsausgleich gemäss Art. 35a des Personalgesetzes (PersG)[^2].
+
+<sup>4</sup> Die Kostenveränderungsquote deckt insbesondere folgende Veränderungen bei den Lohnkosten ab:
+
+- 1. Veränderungen im Personalbestand infolge neuer Leistungsaufträge oder Erhöhung der Geschäftslast;
+- 2. die individuelle Lohnentwicklung der bestehenden Mitarbeitenden;
+- 3. Marktanpassungen der Löhne.
+
+<sup>5</sup> Der Landrat setzt im Beschluss gemäss Abs. 1 den Basisbetrag und die Kostenveränderungsquote fest für:
+
+- 1. das Personal der Gerichte, der Schlichtungsbehörde und der Staatsanwaltschaft;
+- 2. das übrige Personal.
+
+###### Art. 49c \* Bindungswirkung, Einstellung des Mittelbedarfs
+
+<sup>1</sup> Der Landrat, der Regierungsrat, die Gerichte, die Schlichtungsbehörde und die Staatsanwaltschaft sind an den Globalkredit gebunden. Vorbehalten bleiben die Ausgabenbremse gemäss Art. 35 Abs. 1, die exogenen Veränderungen gemäss Art. 49d sowie 49e, die Nachträge gemäss Art. 49f dieses Gesetzes und der Teuerungsausgleich gemäss Art. 35a PersG[^3].
+
+<sup>2</sup> Der Regierungsrat stellt den jährlichen Mittelbedarf im Rahmen des Globalkredits nach Anhörung der Gerichte, der Schlichtungsbehörde und der Staatsanwaltschaft in das jeweilige Budget ein. Der eingestellte Betrag darf über- oder unterschritten werden, sofern der Globalkredit insgesamt eingehalten werden kann.
+
+<sup>3</sup> Der Landrat ist nicht ermächtigt, den im Budget eingestellten Mittelbedarf zu verändern.
+
+###### Art. 49d \* Exogene Veränderungen 1. Grundsatz
+
+<sup>1</sup> Der Globalkredit verändert sich, soweit exogene Faktoren die Ursache sind. Der Regierungsrat passt den Globalkredit entsprechend an.
+
+<sup>2</sup> Fallen exogen verursachte Lohnkosten weg, dürfen die frei werdenden Mittel nicht anderweitig eingesetzt werden.
+
+###### Art. 49e \* 2. Definition, Kategorien, Entscheid
+
+<sup>1</sup> Als exogene Faktoren gelten jene äusseren Umstände, die der Kanton nicht aktiv beeinflussen kann und die unmittelbare Auswirkungen auf die Lohnkosten haben.
+
+<sup>2</sup> Bei den exogenen Faktoren werden folgende Kategorien unterschieden:
+
+- 1. notwendige Veränderungen an den kantonalen Schulen, insbesondere bei der Anzahl Klassen und bei den Lohnkosten der am Unterricht beteiligten Personen;
+- 2. unmittelbar durch Bundesvorgaben verursachte Lohnkosten;
+- 3. Lohnkosten, deren Bezahlung durch Dritte in ihrer Höhe rechtskräftig zugesichert ist;
+- 4. dauerhafte Übertragung von Aufgabenbereichen an Dritte mit gleichzeitiger Reduktion des Personalbestands;
+- 5. weitere exogen verursachte Lohnkosten.
+
+<sup>3</sup> Der Regierungsrat entscheidet, welche Lohnkosten exogen verursacht sind.
+
+###### Art. 49f \* Nachtrag zum Globalkredit
+
+<sup>1</sup> Der Landrat ist ermächtigt, eine Erhöhung des Basisbetrags für die Restzeit der dreijährigen Zeitdauer des Globalkredits zu beschliessen.
+
+###### Art. 49g \* Berichterstattung
+
+<sup>1</sup> Der Regierungsrat erstattet dem Landrat jeweils zusammen mit der Jahresrechnung Bericht über die Verwendung des Globalkredits und die Veränderungen der Stellen.
+
+<sup>2</sup> Er informiert den Landrat jeweils zusammen mit dem Budget und der Jahresrechnung über die exogen verursachten Veränderungen des Globalkredits.
 
 ## 3.4 Spezialfinanzierungen
 
@@ -732,7 +801,7 @@ Die Investitionsrechnung umfasst:
 
 ###### Art. 76 Interkantonale Verträge
 
-<sup>1</sup> Der Landrat ist zuständig, in den Aufgabenbereichen gemäss Art. 48a Abs. 1 der Bundesverfassung[^2] interkantonale Verträge zu genehmigen. Er ist dabei nicht an seine verfassungsmässigen Finanzkompetenzen gebunden.
+<sup>1</sup> Der Landrat ist zuständig, in den Aufgabenbereichen gemäss Art. 48a Abs. 1 der Bundesverfassung[^4] interkantonale Verträge zu genehmigen. Er ist dabei nicht an seine verfassungsmässigen Finanzkompetenzen gebunden.
 
 ###### Art. 77 Landrat
 
@@ -804,17 +873,21 @@ Die Investitionsrechnung umfasst:
 
 ###### Art. 84 2. Aufhebungen
 
-<sup>1</sup> Das Gesetz vom 29. April 1979 über den Finanzhaushalt des Kantons (Finanzhaushaltgesetz)[^3] und die Verordnung vom 10. Oktober 1964 über das Kassen- und Rechnungswesen des Kantons[^4] werden aufgehoben.
+<sup>1</sup> Das Gesetz vom 29. April 1979 über den Finanzhaushalt des Kantons (Finanzhaushaltgesetz)[^5] und die Verordnung vom 10. Oktober 1964 über das Kassen- und Rechnungswesen des Kantons[^6] werden aufgehoben.
 
 ###### Art. 84a \* Übergangsbestimmung zur Änderung vom 29. Juni 2016
 
 <sup>1</sup> Die bilanzierten Vorfinanzierungen sind mit Ausnahme der Vorfinanzierungen für das Kantonsspital Nidwalden in die finanzpolitischen Reserven zu überführen.
 
+###### Art. 84b \* Übergangsbestimmung zur Änderung vom 4. Februar 2026
+
+<sup>1</sup> Der Landrat beschliesst den Globalkredit für Personallöhne erstmals für die ersten Kalenderjahre nach Inkrafttreten der Änderung vom 4. Februar 2026.
+
 ###### Art. 85 Inkraftreten
 
 <sup>1</sup> Dieses Gesetz untersteht dem fakultativen Referendum.
 
-<sup>2</sup> Der Regierungsrat legt den Zeitpunkt des Inkrafttretens fest[^5].
+<sup>2</sup> Der Regierungsrat legt den Zeitpunkt des Inkrafttretens fest[^7].
 
 A 2009, 1823; A 2010, 71
 
@@ -839,12 +912,24 @@ A 2009, 1823; A 2010, 71
 | 29.06.2016 | 01.10.2016 | Art. 54 Abs. 5 | geändert | A 2016, 1177, 1604 |
 | 29.06.2016 | 01.10.2016 | Art. 54 Abs. 6 | geändert | A 2016, 1177, 1604 |
 | 29.06.2016 | 01.10.2016 | Art. 84a | eingefügt | A 2016, 1177, 1604 |
+| 04.02.2026 | 01.06.2026 | Ingress | geändert | 2026-023 |
+| 04.02.2026 | 01.06.2026 | Art. 37 Abs. 3 | geändert | 2026-023 |
+| 04.02.2026 | 01.06.2026 | Titel 3.3a | eingefügt | 2026-023 |
+| 04.02.2026 | 01.06.2026 | Art. 49a | eingefügt | 2026-023 |
+| 04.02.2026 | 01.06.2026 | Art. 49b | eingefügt | 2026-023 |
+| 04.02.2026 | 01.06.2026 | Art. 49c | eingefügt | 2026-023 |
+| 04.02.2026 | 01.06.2026 | Art. 49d | eingefügt | 2026-023 |
+| 04.02.2026 | 01.06.2026 | Art. 49e | eingefügt | 2026-023 |
+| 04.02.2026 | 01.06.2026 | Art. 49f | eingefügt | 2026-023 |
+| 04.02.2026 | 01.06.2026 | Art. 49g | eingefügt | 2026-023 |
+| 04.02.2026 | 01.06.2026 | Art. 84b | eingefügt | 2026-023 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
 | Erlass | 21.10.2009 | 01.01.2010 | Erstfassung | A 2009, 1823; A 2010, 71 |
+| Ingress | 04.02.2026 | 01.06.2026 | geändert | 2026-023 |
 | Art. 21 Abs. 2, 2. | 11.06.2014 | 01.01.2015 | geändert | A 2014; 1110, 1578 |
 | Art. 25 Abs. 2 | 11.06.2014 | 01.01.2015 | geändert | A 2014; 1110, 1578 |
 | Art. 25 Abs. 3 | 11.06.2014 | 01.01.2015 | geändert | A 2014; 1110, 1578 |
@@ -853,6 +938,15 @@ A 2009, 1823; A 2010, 71
 | Art. 25a | 29.06.2016 | 01.10.2016 | eingefügt | A 2016, 1177, 1604 |
 | Art. 35 | 11.06.2014 | 01.01.2015 | totalrevidiert | A 2014; 1110, 1578 |
 | Art. 36 | 11.06.2014 | 01.01.2015 | totalrevidiert | A 2014; 1110, 1578 |
+| Art. 37 Abs. 3 | 04.02.2026 | 01.06.2026 | geändert | 2026-023 |
+| Titel 3.3a | 04.02.2026 | 01.06.2026 | eingefügt | 2026-023 |
+| Art. 49a | 04.02.2026 | 01.06.2026 | eingefügt | 2026-023 |
+| Art. 49b | 04.02.2026 | 01.06.2026 | eingefügt | 2026-023 |
+| Art. 49c | 04.02.2026 | 01.06.2026 | eingefügt | 2026-023 |
+| Art. 49d | 04.02.2026 | 01.06.2026 | eingefügt | 2026-023 |
+| Art. 49e | 04.02.2026 | 01.06.2026 | eingefügt | 2026-023 |
+| Art. 49f | 04.02.2026 | 01.06.2026 | eingefügt | 2026-023 |
+| Art. 49g | 04.02.2026 | 01.06.2026 | eingefügt | 2026-023 |
 | Art. 54 Abs. 5 | 29.06.2016 | 01.10.2016 | geändert | A 2016, 1177, 1604 |
 | Art. 54 Abs. 6 | 29.06.2016 | 01.10.2016 | geändert | A 2016, 1177, 1604 |
 | Art. 56 | 11.06.2014 | 01.01.2015 | totalrevidiert | A 2014; 1110, 1578 |
@@ -861,9 +955,12 @@ A 2009, 1823; A 2010, 71
 | Art. 82a | 11.06.2014 | 01.01.2015 | eingefügt | A 2014; 1110, 1578 |
 | Art. 82b | 11.06.2014 | 01.01.2015 | eingefügt | A 2014; 1110, 1578 |
 | Art. 84a | 29.06.2016 | 01.10.2016 | eingefügt | A 2016, 1177, 1604 |
+| Art. 84b | 04.02.2026 | 01.06.2026 | eingefügt | 2026-023 |
 
 [^1]: www.srs-cspcp.ch
-[^2]: SR 101
-[^3]: A 1979, 651
-[^4]: A 1964, 1028; A 1966, 1255; A 1972, 1266
-[^5]: Datum des Inkrafttretens: 1. Januar 2010
+[^2]: NG 165.1
+[^3]: NG 165.1
+[^4]: SR 101
+[^5]: A 1979, 651
+[^6]: A 1964, 1028; A 1966, 1255; A 1972, 1266
+[^7]: Datum des Inkrafttretens: 1. Januar 2010
