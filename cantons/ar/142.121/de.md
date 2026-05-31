@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "142.121"
 title: "Verordnung zum Regierungs- und Verwaltungsorganisationsgesetz"
 lang: "de"
-version: "2026-01-01"
-source: "https://www.lexfind.ch/tolv/256980/de"
+version: "2026-06-01"
+source: "https://www.lexfind.ch/tolv/260442/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2437"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Verordnung
 zum Regierungs- und
 Verwaltungsorganisationsgesetz
 (Organisationsverordnung, OrV)
-vom 31. Mai 2005 (Stand 1. Januar 2026)
+vom 31. Mai 2005 (Stand 1. Juni 2026)
 
 Der Regierungsrat von Appenzell Ausserrhoden,
 gestützt auf das Regierungs- und Verwaltungsorganisationsgesetz vom
@@ -799,15 +799,17 @@ Art. 42a * Aufgaben
 1
 
 Die Aufgaben der Organisationseinheiten richten sich nach der Sachgesetzgebung und dem Anhang zu dieser Verordnung. *
-Art. 43
-
-Überprüfung der Staatsaufgaben
-
+Art. 42b * Stellenplan
 1
 
-Der Regierungsrat überprüft die Aufgaben des Kantons und ihre Erfüllung
-sowie die Organisation der kantonalen Verwaltung regelmässig auf ihre Notwendigkeit und ihre Übereinstimmung mit den Zielen, die sich aus Verfassung und Gesetz ergeben. *
+Die Departemente und die Kantonskanzlei führen zur Steuerung der Personalressourcen einen Stellenplan nach den Vorgaben des Personalamtes.
+2
 
+Der Stellenplan wird jährlich mit der Erstellung des Voranschlags überprüft
+und bei Bedarf angepasst.
+3
+
+Der bereinigte Stellenplan ist dem Regierungsrat zusammen mit dem Entwurf für den Voranschlag zur Genehmigung zu unterbreiten.
 4)
 
 REIS (bGS 142.211.1)
@@ -818,6 +820,17 @@ REIS (bGS 142.211.1)
 
 Ausserrhodische Gesetzessammlung
 
+4
+
+Der genehmigte Stellenplan ist für die Departemente und die Kantonskanzlei verbindlich. Über ausserordentliche Anpassungen entscheidet der Regierungsrat.
+Art. 43
+
+Überprüfung der Staatsaufgaben
+
+1
+
+Der Regierungsrat überprüft die Aufgaben des Kantons und ihre Erfüllung
+sowie die Organisation der kantonalen Verwaltung regelmässig auf ihre Notwendigkeit und ihre Übereinstimmung mit den Zielen, die sich aus Verfassung und Gesetz ergeben. *
 Art. 43a * Dokumentenverwaltung
 1
 
@@ -851,10 +864,15 @@ ein Kredit bewilligt ist und soweit keine besondere Regelung besteht, eine
 Finanzkompetenz für:
 a)
 b)
+14
 
 neue Ausgaben einmalig bis Fr. 100'000 und wiederkehrend bis Fr.
 50'000;
 gebundene Ausgaben bis zur Höhe des Voranschlagkredits.
+
+Ausserrhodische Gesetzessammlung
+
+142.121
 
 2
 
@@ -865,13 +883,6 @@ Art. 44b * Gliederung der kantonalen Verwaltung
 
 Die Gliederung der Departemente und der Kantonskanzlei richtet sich nach
 dem Anhang zu dieser Verordnung.
-
-14
-
-Ausserrhodische Gesetzessammlung
-
-142.121
-
 Art. 44c * Organisationsreglemente
 1
 
@@ -907,7 +918,13 @@ des Departementsvorstehers zu unterzeichnen.
 2
 
 Von der Kantonskanzlei ausgehende Schreiben werden von der Ratschreiberin oder dem Ratschreiber unterzeichnet.
+
+15
+
+142.121
 Art. 44f *
+
+Ausserrhodische Gesetzessammlung
 
 b) für die Organisationseinheiten
 
@@ -918,13 +935,6 @@ Ausgehende Schreiben der Organisationseinheiten werden von der jeweiligen Leiter
 
 Die Departementsvorsteherinnen oder Departementsvorsteher sowie die
 Ratschreiberin oder der Ratschreiber legen weitere Unterschriftsberechtigungen im Organisationsreglement fest.
-
-15
-
-142.121
-
-Ausserrhodische Gesetzessammlung
-
 Art. 44g * c) für die Kommissionen
 1
 
@@ -967,21 +977,20 @@ Sie oder er vertritt die Departementsvorsteherin oder den Departementsvorsteher 
 Jede Departementssekretärin und jeder Departementssekretär verfügt über
 eine Stellvertretung. Diese unterstützt und entlastet sie oder ihn in allen
 Funktionen und nimmt im Verhinderungsfall die Vertretung in allen Funktionen wahr.
-Art. 44j *
-
-1
-
-Konferenz der Departementssekretärinnen und Departementssekretäre (DSK)
-a) Zusammensetzung
-
-An der DSK nehmen die Departementssekretärinnen und Departementssekretäre sowie die Leiterin oder der Leiter Kanzleidienste teil.
-
 16
 
 Ausserrhodische Gesetzessammlung
 
+Art. 44j *
+
 142.121
 
+Konferenz der Departementssekretärinnen und Departementssekretäre (DSK)
+a) Zusammensetzung
+
+1
+
+An der DSK nehmen die Departementssekretärinnen und Departementssekretäre sowie die Leiterin oder der Leiter Kanzleidienste teil.
 2
 
 Die Departementssekretärinnen und Departementssekretäre können sich
@@ -1029,6 +1038,12 @@ die Vorberatung wichtiger departementsübergreifender Geschäfte
 des Regierungsrates;
 die Vorbereitung, Steuerung und Ausführung von wichtigen departementsübergreifenden Projekten.
 
+17
+
+142.121
+
+Ausserrhodische Gesetzessammlung
+
 Abschnitt 4a: Administrativuntersuchung *
 
 (4a.)
@@ -1038,12 +1053,6 @@ Art. 45a * Zweck
 
 Die Administrativuntersuchung ist ein spezielles Verfahren der Kontrolle,
 mit dem abgeklärt wird, ob ein Sachverhalt vorliegt, der im öffentlichen Interesse ein Einschreiten von Amtes wegen erfordert.
-17
-
-142.121
-
-Ausserrhodische Gesetzessammlung
-
 2
 
 Die Administrativuntersuchung richtet sich nicht gegen bestimmte Personen. Die Disziplinaruntersuchung aufgrund des Personalgesetzes sowie
@@ -1071,15 +1080,6 @@ Art. 45c * Durchführung
 
 Zur Feststellung des Sachverhaltes bedient sich das Untersuchungsorgan
 der Beweismittel nach dem Gesetz über die Verwaltungsrechtspflege 5). Ausgenommen ist die Zeugeneinvernahme.
-2
-
-Das Untersuchungsorgan weist die Personen, die befragt werden sollen,
-darauf hin, dass sie die Aussage verweigern können, wenn sie sich mit dieser im Hinblick auf ein Disziplinar- oder Strafverfahren selbst belasten würden. Es weist Personen ausserhalb der kantonalen Verwaltung, die befragt
-werden sollen, darauf hin, dass ihre Auskunftserteilung freiwillig erfolgt.
-3
-
-Die in die Administrativuntersuchung einbezogenen Personen haben Gelegenheit, alle Akten, die sie betreffen, einzusehen und dazu Stellung zu nehmen. Sie haben Anspruch auf rechtliches Gehör und können sich vertreten
-und verbeiständen lassen.
 
 5)
 
@@ -1091,6 +1091,15 @@ Ausserrhodische Gesetzessammlung
 
 142.121
 
+2
+
+Das Untersuchungsorgan weist die Personen, die befragt werden sollen,
+darauf hin, dass sie die Aussage verweigern können, wenn sie sich mit dieser im Hinblick auf ein Disziplinar- oder Strafverfahren selbst belasten würden. Es weist Personen ausserhalb der kantonalen Verwaltung, die befragt
+werden sollen, darauf hin, dass ihre Auskunftserteilung freiwillig erfolgt.
+3
+
+Die in die Administrativuntersuchung einbezogenen Personen haben Gelegenheit, alle Akten, die sie betreffen, einzusehen und dazu Stellung zu nehmen. Sie haben Anspruch auf rechtliches Gehör und können sich vertreten
+und verbeiständen lassen.
 4
 
 Zeigt sich im Verlauf der Administrativuntersuchung, dass Informationen,
@@ -1998,6 +2007,7 @@ Beschluss
 18.03.2025
 01.04.2025
 09.12.2025
+05.05.2026
 
 Inkrafttreten
 01.01.2016
@@ -2031,6 +2041,7 @@ Inkrafttreten
 01.04.2025
 01.05.2025
 01.01.2026
+01.06.2026
 
 Element
 Art. 45 Abs. 1, f)
@@ -2064,6 +2075,7 @@ Anhang 1
 Anhang 1
 Anhang 1
 Anhang 1
+Art. 42b
 
 Änderung
 eingefügt
@@ -2097,6 +2109,7 @@ Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
+eingefügt
 
 142.121
 Lf. Nr. / Abl.
@@ -2131,6 +2144,7 @@ Lf. Nr. / Abl.
 1521 / 21.03.2025
 1524 / 04.04.2025
 1536 / 12.12.2025
+1539 / 08.05.2026
 
 23
 
@@ -2443,11 +2457,11 @@ Art. 42 Abs. 8
 Art. 42 Abs. 8, f)
 Art. 42a
 Art. 42a Abs. 1
+Art. 42b
 Art. 43 Abs. 1
 Art. 43a
 Art. 43b
 Art. 44
-Art. 44 Abs. 1, a)
 Art. 44 Abs. 1, a)
 
 142.121
@@ -2522,12 +2536,12 @@ aufgehoben
 11.12.2012
 15.12.2015
 20.03.2018
+05.05.2026
 11.12.2007
 15.12.2015
 20.03.2018
 15.12.2015
 01.05.2007
-11.12.2007
 
 01.01.2008
 01.01.2011
@@ -2571,12 +2585,12 @@ aufgehoben
 01.01.2013
 01.01.2016
 01.04.2018
+01.06.2026
 01.01.2008
 01.01.2016
 01.04.2018
 01.01.2016
 01.05.2007
-01.01.2008
 
 geändert
 geändert
@@ -2620,11 +2634,11 @@ geändert
 geändert
 eingefügt
 geändert
+eingefügt
 geändert
 eingefügt
 eingefügt
 aufgehoben
-geändert
 geändert
 
 1065 / 2007, S. 1419
@@ -2669,17 +2683,18 @@ geändert
 1241 / 2012, S. 1504
 1297 / 2015, S. 1458
 1358 / 2018, S. 450
+1539 / 08.05.2026
 1065 / 2007, S. 1419
 1297 / 2015, S. 1458
 1358 / 2018, S. 450
 1297 / 2015, S. 1458
 984 / 2007, S. 392
-1065 / 2007, S. 1419
 
 25
 
 142.121
 Element
+Art. 44 Abs. 1, a)
 Art. 44 Abs. 1, a)
 Art. 44 Abs. 2, a)
 Art. 44 Abs. 2, a),
@@ -2733,18 +2748,19 @@ Art. 44h
 Art. 44i
 Art. 44j
 Art. 45
-Art. 45 Abs. 1
 
 26
 
 Ausserrhodische Gesetzessammlung
 
 Beschluss
+11.12.2007
 07.12.2010
 01.05.2007
 11.12.2012
 
 Inkrafttreten
+01.01.2008
 01.01.2011
 01.05.2007
 01.01.2013
@@ -2753,8 +2769,10 @@ Inkrafttreten
 geändert
 geändert
 geändert
+geändert
 
 Lf. Nr. / Abl.
+1065 / 2007, S. 1419
 1181 / 2010, S. 1507
 984 / 2007, S. 392
 1240 / 2012, S. 1502
@@ -2922,10 +2940,8 @@ aufgehoben
 15.12.2015
 15.12.2015
 15.12.2015
-15.12.2015
 
 01.01.2014
-01.01.2016
 01.01.2016
 01.01.2016
 01.01.2016
@@ -2948,10 +2964,8 @@ eingefügt
 eingefügt
 eingefügt
 Titel geändert
-geändert
 
 1263 / 2013, S. 1435
-1297 / 2015, S. 1458
 1297 / 2015, S. 1458
 1297 / 2015, S. 1458
 1297 / 2015, S. 1458
@@ -2966,6 +2980,7 @@ geändert
 Ausserrhodische Gesetzessammlung
 
 Element
+Art. 45 Abs. 1
 Art. 45 Abs. 1, a)
 Art. 45 Abs. 1, b)
 Art. 45 Abs. 1, c)
@@ -3007,6 +3022,7 @@ Beschluss
 15.12.2015
 15.12.2015
 15.12.2015
+15.12.2015
 11.12.2007
 11.12.2007
 11.12.2007
@@ -3040,6 +3056,7 @@ Inkrafttreten
 01.01.2016
 01.01.2016
 01.01.2016
+01.01.2016
 01.01.2008
 01.01.2008
 01.01.2008
@@ -3065,6 +3082,7 @@ Inkrafttreten
 01.01.2026
 
 Änderung
+geändert
 eingefügt
 eingefügt
 eingefügt
@@ -3099,6 +3117,7 @@ Inhalt geändert
 
 142.121
 Lf. Nr. / Abl.
+1297 / 2015, S. 1458
 1297 / 2015, S. 1458
 1297 / 2015, S. 1458
 1297 / 2015, S. 1458
