@@ -4,8 +4,8 @@ sr: "822.115.4"
 eli: "https://fedlex.data.admin.ch/eli/cc/2011/251"
 title: "Verordnung des WBF vom 21. April 2011 über die Ausnahmen vom Verbot von Nacht- und Sonntagsarbeit während der beruflichen Grundbildung"
 lang: "de"
-version: "2022-08-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/251/20220801/de/xml/fedlex-data-admin-ch-eli-cc-2011-251-20220801-de-xml-6.xml"
+version: "2026-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2011/251/20260601/de/xml/fedlex-data-admin-ch-eli-cc-2011-251-20260601-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Verordnung des WBF <br>über die Ausnahmen vom Verbot von Nacht- und Sonntagsarbeit während der beruflichen Grundbildung
 
-vom 21. April 2011 (Stand am 1. August 2022)
+vom 21. April 2011 (Stand am 1. Juni 2026)
 
 Das Eidgenössische Departement für Wirtschaft, Bildung und Forschung (WBF)[^1],
 
@@ -31,17 +31,16 @@ In den nachfolgend aufgeführten beruflichen Grundbildungen ist für eine Ausnah
 
 Die Bestimmungen gelten für folgende berufliche Grundbildungen:
 
-- a. Fachfrau Hauswirtschaft EFZ/Fachmann Hauswirtschaft EFZ;
-- b. Hauswirtschaftspraktikerin EBA/Hauswirtschaftspraktiker EBA;
-- c. Hotellerieangestellte EBA/Hotellerieangestellter EBA;
-- d. Hotelfachfrau EFZ/Hotelfachmann EFZ;
-- e. Restaurationsangestellte EBA/Restaurationsangestellter EBA;
-- f. Restaurationsfachfrau EFZ/Restaurationsfachmann EFZ;
-- g. Köchin EFZ/Koch EFZ;
-- h. Küchenangestellte EBA/Küchenangestellter EBA;
-- i.[^3] Kauffrau EFZ/Kaufmann EFZ (Basis-Grundbildung und erweiterte Grundbildung) in der Ausbildungs- und Prüfungsbranche Hotel-Gastro-Tourismus;
-- j.[^4] Systemgastronomiefachfrau EFZ/Systemgastronomiefachmann EFZ;
-- k.[^5] Hotelkommunikationsfachfrau EFZ/Hotelkommunikationsfachmann EFZ.
+- a. Fachfrau Hotellerie-Hauswirtschaft EFZ / Fachmann Hotellerie-Hauswirtschaft EFZ;
+- b. Praktikerin Hotellerie-Hauswirtschaft EBA / Praktiker Hotellerie-Hauswirtschaft EBA;
+- c. Restaurantfachfrau EFZ / Restaurantfachmann EFZ;
+- d. Restaurantangestellte EBA / Restaurantangestellter EBA;
+- e. Köchin EFZ / Koch EFZ;
+- f. Küchenangestellte EBA / Küchenangestellter EBA;
+- g. Kauffrau EFZ / Kaufmann EFZ in der Ausbildungs- und Prüfungsbranche Hotel-Gastro-Tourismus;
+- h. Systemgastronomiefachfrau EFZ / Systemgastronomiefachmann EFZ;
+- i. Systemgastronomiepraktikerin EBA / Systemgastronomiepraktiker EBA;
+- j. Hotel-Kommunikationsfachfrau EFZ / Hotel-Kommunikationsfachmann EFZ.[^3]
 
 <sup>2</sup>
 
@@ -80,14 +79,14 @@ Lernende dürfen wie folgt an Sonntagen arbeiten:
 - a. ab dem vollendeten 16. Altersjahr: höchstens einen Sonntag pro Monat;
 - b. ab dem vollendeten 17. Altersjahr: höchstens 2 Sonntage pro Monat.
 
-###### Art. 4 Detailhandel in Bäckereien, Konditoreien <br>und Confiserien
+###### Art. 4 Detailhandel in Bäckereien und Confiserien[^4]
 
 <sup>1</sup>
 
 Die Bestimmungen gelten für folgende berufliche Grundbildungen:
 
-- a. Detailhandelsfachfrau EFZ/Detailhandelsfachmann EFZ in der Ausbildungs- und Prüfungsbranche Bäckerei/Konditorei/Confiserie;
-- b. Detailhandelsassistentin EBA/Detailhandelsassistent EBA in der Ausbildungs- und Prüfungsbranche Bäckerei/Konditorei/Confiserie.
+- a. Detailhandelsfachfrau EFZ / Detailhandelsfachmann EFZ in der Ausbildungs- und Prüfungsbranche Bäckerei-Confiserie;
+- b. Detailhandelsassistentin EBA / Detailhandelsassistent EBA in der Ausbildungs- und Prüfungsbranche Bäckerei-Confiserie.[^5]
 
 <sup>2</sup>
 
@@ -127,11 +126,12 @@ Für den Einsatz von Lernenden am Sonntag gelten folgende Bestimmungen:
 Die Bestimmungen gelten für folgende berufliche Grundbildungen:
 
 - a.[^7] Lebensmitteltechnologin EFZ/Lebensmitteltechnologe EFZ;
-- b. Lebensmittelpraktikerin EBA/Lebensmittelpraktiker EBA.
+- b. Lebensmittelpraktikerin EBA/Lebensmittelpraktiker EBA;
+- c.[^8] Brau- und Getränketechnologin EFZ/Brau- und Getränketechnologe EFZ.
 
 <sup>2</sup>
 
-Für den Einsatz von Lernenden des Schwerpunkts Backwaren in der Nacht gelten folgende Bestimmungen:[^8]
+Für den Einsatz von Lernenden des Schwerpunkts Backwaren in der Nacht gelten folgende Bestimmungen:[^9]
 
 - a. Lernende ab dem vollendeten 16. Altersjahr dürfen höchstens 5 Nächte pro Woche und höchstens 90 Nächte pro Jahr arbeiten, wovon 25 Nächte spätestens bis 1 Uhr und 25 Nächte frühestens ab 3 Uhr.
 - b. Lernende ab dem vollendeten 17. Altersjahr dürfen höchstens 5 Nächte pro Woche und höchstens 100 Nächte pro Jahr arbeiten, wovon 25 Nächte spätestens bis 1 Uhr und 25 Nächte frühestens ab 3 Uhr.
@@ -140,7 +140,7 @@ Für den Einsatz von Lernenden des Schwerpunkts Backwaren in der Nacht gelten fo
 
 <sup>3</sup>
 
-Für den Einsatz von Lernenden der übrigen Schwerpunkte in der Nacht gelten folgende Bestimmungen:[^9]
+Für den Einsatz von Lernenden der übrigen Schwerpunkte in der Nacht gelten folgende Bestimmungen:[^10]
 
 - a. Lernende ab dem vollendeten 16. Altersjahr dürfen höchstens 5 Nächte pro Woche und höchstens 50 Nächte pro Jahr arbeiten, wovon 12 Nächte spätestens bis 1 Uhr und 12 Nächte frühestens ab 3 Uhr.
 - b. Lernende ab dem vollendeten 17. Altersjahr dürfen höchstens 5 Nächte pro Woche und höchstens 60 Nächte pro Jahr arbeiten, wovon 15 Nächte spätestens bis 1 Uhr und 15 Nächte frühestens ab 3 Uhr.
@@ -149,7 +149,7 @@ Für den Einsatz von Lernenden der übrigen Schwerpunkte in der Nacht gelten fol
 
 ###### Art. 7 Bereich Produktions- und Verpackungsanlagen
 
-Für den Einsatz von Lernenden in der beruflichen Grundbildung Anlagenführerin EFZ/Anlagenführer EFZ gelten folgende Bestimmungen:[^10]
+Für den Einsatz von Lernenden in der beruflichen Grundbildung Anlagenführerin EFZ/Anlagenführer EFZ gelten folgende Bestimmungen:[^11]
 
 - a. Lernende ab dem vollendeten 16. Altersjahr dürfen höchstens 5 Nächte pro Woche und höchstens 30 Nächte pro Jahr arbeiten.
 - b. Lernende ab dem vollendeten 17. Altersjahr dürfen höchstens 5 Nächte pro Woche und höchstens 50 Nächte pro Jahr arbeiten.
@@ -172,7 +172,7 @@ Die Bestimmungen gelten für folgende berufliche Grundbildungen:
 
 Die Bestimmungen gelten für folgende berufliche Grundbildungen:
 
-- a. Pferdefachfrau EFZ/Pferdefachmann EFZ (Pferdepflege, Klassisches Reiten, Gangpferdereiten, Pferderennsport, Westernreiten);
+- a.[^12] Pferdefachfrau EFZ / Pferdefachmann EFZ;
 - b. Pferdewartin EBA/Pferdewart EBA;
 - c. Tierpflegerin EFZ/Tierpfleger EFZ.
 
@@ -186,16 +186,16 @@ Die Bestimmungen gelten für folgende berufliche Grundbildungen:
 
 - a. Fachfrau Gesundheit EFZ/Fachmann Gesundheit EFZ;
 - b. Fachfrau Betreuung EFZ/Fachmann Betreuung EFZ;
-- c.[^11] …
+- c.[^13] …
 - d. medizinische Praxisassistentin EFZ/medizinischer Praxisassistent EFZ;
 - e. tiermedizinische Praxisassistentin EFZ/tiermedizinischer Praxisassistent EFZ;
-- f.[^12] Assistentin Gesundheit und Soziales EBA/Assistent Gesundheit und Soziales EBA.
+- f.[^14] Assistentin Gesundheit und Soziales EBA/Assistent Gesundheit und Soziales EBA.
 
 <sup>2</sup> Lernende ab dem vollendeten 17. Altersjahr dürfen höchstens 2 Nächte pro Woche und höchstens 10 Nächte pro Jahr arbeiten.
 
 <sup>3</sup> Lernende ab dem vollendeten 17. Altersjahr dürfen höchstens einen Sonntag oder einen den Sonntagen gleichgestellten Feiertag pro Monat arbeiten, jedoch höchstens 2 Feiertage pro Jahr, die nicht auf einen Sonntag fallen.
 
-###### Art. 11[^13] Gleisbau
+###### Art. 11[^15] Gleisbau
 
 <sup>1</sup>
 
@@ -212,7 +212,7 @@ Für den Einsatz von Lernenden in der Nacht gelten folgende Bestimmungen:
 - b. Lernende ab dem vollendeten 17. Altersjahr dürfen höchstens 6 Nächte pro Woche, höchstens 15 Nächte innert zwei Monaten und höchstens 60 Nächte pro Jahr arbeiten.
 - c. Auf eine Woche mit Nachtarbeit folgt mindestens eine Woche ohne Nachtarbeit.
 
-###### Art. 11a[^14] Netzelektrik
+###### Art. 11a[^16] Netzelektrik
 
 <sup>1</sup>
 
@@ -230,7 +230,7 @@ Für den Einsatz von Lernenden in der beruflichen Grundbildung Netzelektrikerin 
 - b. Lernende ab dem vollendeten 17. Altersjahr dürfen höchstens 4 Nächte pro Woche, höchstens 15 Nächte innert zwei Monaten und höchstens 52 Nächte pro Jahr arbeiten.
 - c. Auf eine Woche mit Nachtarbeit folgt mindestens eine Woche ohne Nachtarbeit.
 
-###### Art. 11b[^15] Öffentlicher Verkehr
+###### Art. 11b[^17] Öffentlicher Verkehr
 
 <sup>1</sup>
 
@@ -254,7 +254,7 @@ Für den Einsatz von Lernenden in der beruflichen Grundbildung Detailhandelsfach
 - a. Lernende ab dem vollendeten 16. Altersjahr dürfen höchstens 4 Sonn- oder Feiertage pro Jahr arbeiten.
 - b. Lernende ab dem vollendeten 17. Altersjahr dürfen höchstens 2 Sonn- oder Feiertage pro Monat und höchstens 12 Sonn- oder Feiertage pro Jahr arbeiten, jedoch höchstens 2 Feiertage pro Jahr, die nicht auf einen Sonntag fallen.
 
-###### Art. 11c[^16] Logistik
+###### Art. 11c[^18] Logistik
 
 <sup>1</sup>
 
@@ -284,9 +284,9 @@ Für den Einsatz von Lernenden an Sonntagen und den Sonntagen gleichgestellten F
 
 ###### Art. 13 Aufhebung bisherigen Rechts
 
-Die Verordnung des WBF vom 29. Mai 2008[^17] über die Ausnahmen vom Verbot von Nacht- und Sonntagsarbeit während der beruflichen Grundbildung wird aufgehoben.
+Die Verordnung des WBF vom 29. Mai 2008[^19] über die Ausnahmen vom Verbot von Nacht- und Sonntagsarbeit während der beruflichen Grundbildung wird aufgehoben.
 
-###### Art. 13a[^18] Übergangsbestimmung zur Änderung vom 2. Mai 2022
+###### Art. 13a[^20] Übergangsbestimmung zur Änderung vom 2. Mai 2022
 
 Für Lernende, die vor dem 1. August 2022 die Lehre angefangen haben, gilt betreffend Nacht- und Sonntagsarbeit das bisherige Recht.
 
@@ -296,19 +296,21 @@ Diese Verordnung tritt am 15. Mai 2011 in Kraft.
 
 [^1]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) auf den 1. Jan. 2013 angepasst. Die Anpassung wurde im ganzen Text vorgenommen.
 [^2]: SR 822.115
-[^3]: Fassung gemäss Ziff. I der V des WBF vom 26. März 2013, in Kraft seit 1. Mai 2013 (AS 2013 1057).
-[^4]: Eingefügt durch Ziff. I der V des WBF vom 26. März 2013, in Kraft seit 1. Mai 2013 (AS 2013 1057).
-[^5]: Eingefügt durch Ziff. I der V vom 19. Juli 2017, in Kraft seit 15. Aug. 2017 (AS 2017 3821).
+[^3]: Fassung gemäss Ziff. I der V des WBF vom 15. April 2026, in Kraft seit 1. Juni 2026 (AS 2026 203).
+[^4]: Fassung gemäss Ziff. I der V des WBF vom 15. April 2026, in Kraft seit 1. Juni 2026 (AS 2026 203).
+[^5]: Fassung gemäss Ziff. I der V des WBF vom 15. April 2026, in Kraft seit 1. Juni 2026 (AS 2026 203).
 [^6]: Eingefügt durch Ziff. I der V des WBF vom 25. Juni 2019, in Kraft seit 1. Aug. 2019 (AS 2019 2089).
 [^7]: Fassung gemäss Ziff. I der V des WBF vom 26. März 2013, in Kraft seit 1. Mai 2013 (AS 2013 1057).
-[^8]: Fassung gemäss Ziff. I der V des WBF vom 26. März 2013, in Kraft seit 1. Mai 2013 (AS 2013 1057).
+[^8]: Eingefügt durch Ziff. I der V des WBF vom 15. April 2026, in Kraft seit 1. Juni 2026 (AS 2026 203).
 [^9]: Fassung gemäss Ziff. I der V des WBF vom 26. März 2013, in Kraft seit 1. Mai 2013 (AS 2013 1057).
 [^10]: Fassung gemäss Ziff. I der V des WBF vom 26. März 2013, in Kraft seit 1. Mai 2013 (AS 2013 1057).
-[^11]: Aufgehoben durch Ziff. I der V des WBF vom 26. März 2013, mit Wirkung seit 1. Mai 2013 (AS 2013 1057).
-[^12]: Eingefügt durch Ziff. I der V des WBF vom 3. Febr. 2012, in Kraft seit 1. April 2012 (AS 2012 927).
-[^13]: Fassung gemäss Ziff. I der V des WBF vom 20. März 2015, in Kraft seit 1. Mai 2015 (AS 2015 1087).
-[^14]: Eingefügt durch Ziff. I der V des WBF vom 29. Okt. 2013, in Kraft seit 1. Dez. 2013 (AS 2013 3859).
-[^15]: Eingefügt durch Ziff. I der V des WBF vom 20. März 2015 (AS 2015 1087). Fassung gemäss Ziff. I der V des WBF vom 2. Mai 2022, in Kraft seit 1. Aug. 2022 (AS 2022 308).
-[^16]: Eingefügt durch Ziff. I der V des WBF vom 2. Mai 2016, in Kraft seit 1. Juli 2016 (AS 2016 1411).
-[^17]: [AS 2008 2473; 2009 1613; 2010 533, 1507]
-[^18]: Eingefügt durch Ziff. I der V des WBF vom 2. Mai 2022, in Kraft seit 1. Aug. 2022 (AS 2022 308).
+[^11]: Fassung gemäss Ziff. I der V des WBF vom 26. März 2013, in Kraft seit 1. Mai 2013 (AS 2013 1057).
+[^12]: Fassung gemäss Ziff. I der V des WBF vom 15. April 2026, in Kraft seit 1. Juni 2026 (AS 2026 203).
+[^13]: Aufgehoben durch Ziff. I der V des WBF vom 26. März 2013, mit Wirkung seit 1. Mai 2013 (AS 2013 1057).
+[^14]: Eingefügt durch Ziff. I der V des WBF vom 3. Febr. 2012, in Kraft seit 1. April 2012 (AS 2012 927).
+[^15]: Fassung gemäss Ziff. I der V des WBF vom 20. März 2015, in Kraft seit 1. Mai 2015 (AS 2015 1087).
+[^16]: Eingefügt durch Ziff. I der V des WBF vom 29. Okt. 2013, in Kraft seit 1. Dez. 2013 (AS 2013 3859).
+[^17]: Eingefügt durch Ziff. I der V des WBF vom 20. März 2015 (AS 2015 1087). Fassung gemäss Ziff. I der V des WBF vom 2. Mai 2022, in Kraft seit 1. Aug. 2022 (AS 2022 308).
+[^18]: Eingefügt durch Ziff. I der V des WBF vom 2. Mai 2016, in Kraft seit 1. Juli 2016 (AS 2016 1411).
+[^19]: [AS 2008 2473; 2009 1613; 2010 533, 1507]
+[^20]: Eingefügt durch Ziff. I der V des WBF vom 2. Mai 2022, in Kraft seit 1. Aug. 2022 (AS 2022 308).
