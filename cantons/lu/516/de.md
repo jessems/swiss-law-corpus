@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "516"
 title: "Statut der Pädagogischen Hochschule Luzern"
 lang: "de"
-version: "2024-08-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/516/versions/4239/show_as_json"
+version: "2026-06-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/516/versions/4788/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10004"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Statut<br>der Pädagogischen Hochschule Luzern
 
 (PH-Statut)
 
-vom 20.09.2013 (Stand 01.08.2024)
+vom 20.09.2013 (Stand 01.06.2026)
 
 Der Rat der Pädagogischen Hochschule Luzern,
 
@@ -79,7 +79,7 @@ beschliesst:
 
 ###### Art. 7 Vorbereitungskurse
 
-<sup>1</sup> Die PH Luzern bietet im Rahmen des erweiterten Aufnahmeverfahrens Kurse für die Vorbereitung der Aufnahmeprüfung in die Studiengänge Kindergarten und Unterstufe der Primarschule, Primarstufe und Sekundarstufe I an.
+<sup>1</sup> Die PH Luzern bietet im Rahmen des erweiterten Aufnahmeverfahrens Kurse für die Vorbereitung der Aufnahmeprüfung in die Studiengänge Kindergarten/Unterstufe, Primarstufe und Sekundarstufe I an. \*
 
 # 2 Organisation und Aufgaben der Organe
 
@@ -96,7 +96,7 @@ beschliesst:
 - g. erlässt einheitliche Rahmenvorgaben zur Organisation,
 - h. regelt die Voraussetzungen für die Verleihung von Titeln einer Professorin oder eines Professors an Dozierende und verleiht diese Titel auf Antrag der Hochschulleitung durch Beschluss,
 - i. schliesst im Rahmen seiner Entscheidungs- und Finanzkompetenz Vereinbarungen mit Dritten ab,
-- j. wählt die Rektorin oder den Rektor und genehmigt auf deren Antrag die Wahl der Mitglieder der Hochschulleitung.
+- j. \* stellt die Rektorin oder den Rektor an und genehmigt auf deren Antrag die Anstellung der Leitenden der Leistungsbereiche und der Leiterin oder des Leiters Verwaltung.
 
 <sup>2</sup> Der PH-Rat regelt seine Organisation und Geschäftstätigkeit.
 
@@ -145,7 +145,7 @@ beschliesst:
 
 <sup>2</sup> Die Bereichsleiterin oder der Bereichsleiter führt die Geschäfte ihres oder seines Bereichs und nimmt alle Aufgaben des Bereichs wahr, die keinem anderen Organ übertragen sind. Sie oder er hat insbesondere
 
-- a. das Personal in ihrem oder seinem Bereich anzustellen, zu führen und zu fördern,
+- a. \* das Personal in ihrem oder seinem Bereich zu führen und zu fördern,
 - b. ihren oder seinen Bereich nach innen und in Absprache mit der Rektorin oder dem Rektor nach aussen zu vertreten,
 - c. das Budget ihres oder seines Bereichs zuhanden der Rektorin oder des Rektors zu erstellen,
 - d. die Organisation und Geschäftstätigkeit in ihrem oder seinem Bereich zu regeln,
@@ -170,7 +170,7 @@ beschliesst:
 
 ###### Art. 14 Dozentinnen oder Dozenten
 
-<sup>1</sup> Dozentinnen oder Dozenten sind angestellt für verschiedene Tätigkeiten der Leistungsbereiche der PH Luzern, insbesondere für Lehrtätigkeiten und wissenschaftlich qualifizierte Arbeiten. Sie sind verantwortlich für die Erfüllung der ihnen gemäss individueller Wahlurkunde übertragenen Aufgaben.
+<sup>1</sup> Dozentinnen oder Dozenten sind angestellt für verschiedene Tätigkeiten der Leistungsbereiche der PH Luzern, insbesondere für Lehrtätigkeiten und wissenschaftlich qualifizierte Arbeiten. Sie sind verantwortlich für die Erfüllung der ihnen gemäss individuellem öffentlich-rechtlichem Vertrag übertragenen Aufgaben. \*
 
 <sup>2</sup> Die PH Luzern kann Gastdozentinnen oder Gastdozenten sowie Gastprofessorinnen oder Gastprofessoren berufen.
 
@@ -273,12 +273,16 @@ G 2013 443
 | Element | Beschlussdatum | Inkrafttreten | Änderung | Fundstelle G |
 |---|---|---|---|---|
 | Erlass | 20.09.2013 | 01.08.2013 | Erstfassung | G 2013 443 |
+| Art. 7 Abs. 1 | 18.05.2026 | 01.06.2026 | geändert | 2026-030 |
+| Art. 8 Abs. 1, j. | 18.05.2026 | 01.06.2026 | geändert | 2026-030 |
 | Art. 9 Abs. 2<sup>bis</sup> | 26.06.2024 | 01.08.2024 | eingefügt | G 2024-031 |
 | Art. 10 Abs. 1 | 11.06.2018 | 01.08.2018 | geändert | G 2018-044 |
 | Art. 10 Abs. 2 | 26.06.2024 | 01.08.2024 | geändert | G 2024-031 |
 | Art. 10 Abs. 5 | 11.06.2018 | 01.08.2018 | geändert | G 2018-044 |
 | Art. 11 Abs. 1 | 26.06.2024 | 01.08.2024 | geändert | G 2024-031 |
+| Art. 11 Abs. 2, a. | 18.05.2026 | 01.06.2026 | geändert | 2026-030 |
 | Art. 12 Abs. 1 | 26.06.2024 | 01.08.2024 | geändert | G 2024-031 |
+| Art. 14 Abs. 1 | 18.05.2026 | 01.06.2026 | geändert | 2026-030 |
 | Art. 17 Abs. 1 | 26.06.2024 | 01.08.2024 | geändert | G 2024-031 |
 | Art. 18 Abs. 1 | 26.06.2024 | 01.08.2024 | geändert | G 2024-031 |
 
@@ -295,5 +299,9 @@ G 2013 443
 | 26.06.2024 | 01.08.2024 | Art. 12 Abs. 1 | geändert | G 2024-031 |
 | 26.06.2024 | 01.08.2024 | Art. 17 Abs. 1 | geändert | G 2024-031 |
 | 26.06.2024 | 01.08.2024 | Art. 18 Abs. 1 | geändert | G 2024-031 |
+| 18.05.2026 | 01.06.2026 | Art. 7 Abs. 1 | geändert | 2026-030 |
+| 18.05.2026 | 01.06.2026 | Art. 8 Abs. 1, j. | geändert | 2026-030 |
+| 18.05.2026 | 01.06.2026 | Art. 11 Abs. 2, a. | geändert | 2026-030 |
+| 18.05.2026 | 01.06.2026 | Art. 14 Abs. 1 | geändert | 2026-030 |
 
 [^1]: SRL Nr. 515
