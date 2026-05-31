@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "140.25"
 title: "Verordnung über die Zuständigkeit für die Genehmigung von Gemeindenormen"
 lang: "de"
-version: "2024-09-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/140.25/versions/3944/show_as_json"
+version: "2026-06-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/140.25/versions/4465/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3191"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verordnung<br>über die Zuständigkeit für die Genehmigung von Gemeindenormen
 
-Vom 24.10.2017 (Stand 01.09.2024)
+Vom 24.10.2017 (Stand 01.06.2026)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 
@@ -53,7 +53,8 @@ beschliesst:
 - h. Baurechte,
 - i. Feuerwehr,
 - j. \* Bürgernutzen,
-- k. \* Mietzinsbeiträge.
+- k. \* Mietzinsbeiträge,
+- l. \* Behindertenrechte.
 
 ###### § 4 Volkswirtschafts- und Gesundheitsdirektion
 
@@ -135,6 +136,8 @@ GS 2017.055
 | 30.05.2023 | 01.07.2023 | § 4 Abs. 1, Bst. d. | aufgehoben | GS 2023.038 |
 | 25.06.2024 | 01.09.2024 | § 6 Abs. 1, Bst. h. | geändert | GS 2024.032 |
 | 25.06.2024 | 01.09.2024 | § 6 Abs. 1, Bst. i. | eingefügt | GS 2024.032 |
+| 05.05.2026 | 01.06.2026 | § 3 Abs. 1, Bst. k. | geändert | 2026.021 |
+| 05.05.2026 | 01.06.2026 | § 3 Abs. 1, Bst. l. | eingefügt | 2026.021 |
 
 # Änderungstabelle - Nach Paragraf
 
@@ -144,6 +147,8 @@ GS 2017.055
 | Ingress | 19.12.2017 | 01.01.2018 | geändert | GS 2017.086 |
 | § 3 Abs. 1, Bst. j. | 30.05.2023 | 01.07.2023 | geändert | GS 2023.038 |
 | § 3 Abs. 1, Bst. k. | 30.05.2023 | 01.07.2023 | eingefügt | GS 2023.038 |
+| § 3 Abs. 1, Bst. k. | 05.05.2026 | 01.06.2026 | geändert | 2026.021 |
+| § 3 Abs. 1, Bst. l. | 05.05.2026 | 01.06.2026 | eingefügt | 2026.021 |
 | § 4 Abs. 1, Bst. d. | 30.05.2023 | 01.07.2023 | aufgehoben | GS 2023.038 |
 | § 6 Abs. 1, Bst. g. | 13.04.2021 | 01.04.2022 | geändert | GS 2021.039 |
 | § 6 Abs. 1, Bst. h. | 13.04.2021 | 01.04.2022 | eingefügt | GS 2021.039 |
