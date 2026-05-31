@@ -3,8 +3,8 @@ jurisdiction: "SG"
 number: "941.114"
 title: "Reglement über Organisation und Geschäftsgang des Versicherungsgerichtes"
 lang: "de"
-version: "2017-06-01"
-source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/941.114/versions/2216/show_as_json"
+version: "2026-06-01"
+source: "https://www.gesetzessammlung.sg.ch/api/de/texts_of_law/941.114/versions/3913/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/15913"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Reglement<br>über Organisation und Geschäftsgang des Versicherungsgerichtes
 
-vom 15.03.2017 (Stand 01.06.2017)
+vom 15.03.2017 (Stand 01.06.2026)
 
 Das Versicherungsgericht des Kantons St.Gallen
 
@@ -61,7 +61,7 @@ als Reglement:[^2]
 
 - a) bestimmt die Abteilungspräsidentinnen und Abteilungspräsidenten;
 - b) teilt jeder Abteilung mindestens zwei weitere Mitglieder zu;
-- c) wählt für die Dauer von zwei Jahren mit Möglichkeit der Wiederwahl aus den Abteilungspräsidentinnen und Abteilungspräsidenten die Präsidentin oder den Präsidenten sowie die Vizepräsidentin oder den Vizepräsidenten des Versicherungsgerichtes;
+- c)\* wählt für die Dauer von zwei Jahren mit Möglichkeit der Wiederwahl aus den Mitgliedern der Geschäftsleitung die Präsidentin oder den Präsidenten sowie die Vizepräsidentin oder den Vizepräsidenten des Versicherungsgerichtes;
 - d) bestimmt die Präsidentin oder den Präsidenten und die Vizepräsidentin oder den Vizepräsidenten des Schiedsgerichtes;
 - e) erlässt die in die Zuständigkeit des Versicherungsgerichtes fallenden Reglemente;
 - f) beschliesst über wichtige Verwaltungsgeschäfte und kann interne Weisungen zum Geschäftsgang erlassen;
@@ -102,6 +102,8 @@ als Reglement:[^2]
 ###### Art. 11 Zusammensetzung
 
 <sup>1</sup> Die Geschäftsleitung besteht aus den Abteilungspräsidentinnen und den Abteilungspräsidenten.
+
+<sup>2</sup> Verzichtet eine Abteilungspräsidentin oder ein Abteilungspräsident auf die Einsitznahme in die Geschäftsleitung, wählt das Plenum ein anderes Mitglied in die Geschäftsleitung.\*
 
 ###### Art. 12 Zuständigkeit
 
@@ -240,12 +242,16 @@ nGS 2017-029
 | Bestimmung | Änderungstyp | nGS-Fundstelle | Erlassdatum | Vollzugsbeginn |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 2017-029 | 15.03.2017 | 01.06.2017 |
+| Art. 6, Abs. 1, c) | geändert | 2026-020 | 07.05.2026 | 01.06.2026 |
+| Art. 11, Abs. 2 | eingefügt | 2026-020 | 07.05.2026 | 01.06.2026 |
 
 # \* Änderungstabelle - Nach Erlassdatum
 
 | Erlassdatum | Vollzugsbeginn | Bestimmung | Änderungstyp | nGS-Fundstelle |
 |---|---|---|---|---|
 | 15.03.2017 | 01.06.2017 | Erlass | Grunderlass | 2017-029 |
+| 07.05.2026 | 01.06.2026 | Art. 6, Abs. 1, c) | geändert | 2026-020 |
+| 07.05.2026 | 01.06.2026 | Art. 11, Abs. 2 | eingefügt | 2026-020 |
 
 [^1]: sGS 941.1.
 [^2]: In Vollzug ab 1. Juni 2017.
