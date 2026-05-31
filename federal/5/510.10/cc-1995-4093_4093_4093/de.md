@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/4093_4093_4093"
 title: "Bundesgesetz vom 3. Februar 1995 über die Armee und die Militärverwaltung (Militärgesetz, MG)"
 short: "MG"
 lang: "de"
-version: "2026-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4093_4093_4093/20260101/de/xml/fedlex-data-admin-ch-eli-cc-1995-4093_4093_4093-20260101-de-xml.xml"
+version: "2026-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/4093_4093_4093/20260601/de/xml/fedlex-data-admin-ch-eli-cc-1995-4093_4093_4093-20260601-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz <br>über die Armee und die Militärverwaltung
 
 (Militärgesetz, MG)
 
-vom 3. Februar 1995 (Stand am 1. Januar 2026)
+vom 3. Februar 1995 (Stand am 1. Juni 2026)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -172,29 +172,39 @@ Bei der Rekrutierung der Stellungspflichtigen werden mittels Untersuchungen, Tes
 
 ###### Art. 11 Zuständigkeit und Aufteilung der Kosten
 
-<sup>1</sup> Die Einwohnergemeinden melden den kantonalen Militärbehörden jährlich und unentgeltlich Namen, Vornamen, Wohnadresse und AHV-Nummer[^24] der Stellungspflichtigen nach ihrem Einwohnerregister.[^25]
+<sup>1</sup>
+
+Die für die Einwohnerregister zuständigen Behörden melden den kantonalen Militärbehörden jährlich und unentgeltlich folgende Daten der Stellungspflichtigen:
+
+- a. Namen und Vornamen;
+- b. Wohnadresse und Heimatgemeinden;
+- c. AHV-Nummer;
+- d. Geburtsdatum;
+- e. Geschlecht;
+- f. Muttersprache;
+- g. ausgeübter Beruf.[^24]
 
 <sup>2</sup>
 
 Die Kantone haben folgende Aufgaben:
 
 - a. Sie nehmen die Stellungspflichtigen in die Militärkontrolle auf.
-- b.[^26] Sie führen die Orientierungsveranstaltung durch.
-- c.[^27] Sie geben an der Orientierungsveranstaltung den Ausweis über die Erfüllung der Militärdienstpflicht ab.
+- b.[^25] Sie führen die Orientierungsveranstaltung durch.
+- c.[^26] Sie geben an der Orientierungsveranstaltung den Ausweis über die Erfüllung der Militärdienstpflicht ab.
 - d. Sie wirken bei der Rekrutierung mit.
-- e.[^28] Sie laden die Frauen zur Orientierungsveranstaltung ein.
+- e.[^27] Sie laden die Frauen zur Orientierungsveranstaltung ein.
 
-<sup>2bis</sup> Der Bundesrat legt die Ziele der Orientierungsveranstaltung, die zu vermittelnden Informationen und die zu erhebenden Daten fest. Das Eidgenössische Departement für Verteidigung, Bevölkerungsschutz und Sport (VBS) regelt die Einzelheiten.[^29]
+<sup>2bis</sup> Der Bundesrat legt die Ziele der Orientierungsveranstaltung, die zu vermittelnden Informationen und die zu erhebenden Daten fest. Das Eidgenössische Departement für Verteidigung, Bevölkerungsschutz und Sport (VBS) regelt die Einzelheiten.[^28]
 
 <sup>3</sup> Der Bund führt die Rekrutierung durch. Er unterstützt die Kantone bei der Erfassung der stellungspflichtigen Auslandschweizer.
 
-<sup>4</sup> Der Bund trägt die Kosten für die Rekrutierung. Die Kantone tragen die Kosten für die Orientierungsveranstaltung.[^30]
+<sup>4</sup> Der Bund trägt die Kosten für die Rekrutierung. Die Kantone tragen die Kosten für die Orientierungsveranstaltung.[^29]
 
-### 2. Abschnitt: Militärdienst[^31]
+### 2. Abschnitt: Militärdienst[^30]
 
-###### Art. 12[^32] Grundsatz
+###### Art. 12[^31] Grundsatz
 
-Militärdienstpflichtige, die militärdiensttauglich sind, müssen folgende Dienste leisten:
+Militärdienstpflichtige, die militärdiensttauglich sind, müssen folgende Dienste leisten und Pflichten erfüllen:[^32]
 
 - a. Ausbildungsdienste (Art. 41–61);
 - b. Friedensförderungsdienst, für den sie sich angemeldet haben (Art. 66);
@@ -210,7 +220,8 @@ Die Militärdienstpflicht dauert:
 
 - a. für Angehörige der Mannschaft und für Unteroffiziere: bis zum Ende des zwölften Jahres nach Abschluss der Rekrutenschule;
 - a<sup>bis</sup>.[^34] für Rekrutierte, die nach Artikel 49 Absatz 2 aus der Armee entlassen wurden: bis zum Ende des zwölften Jahres nach der Entlassung aus der Armee;
-- b.[^35]
+- a<sup>ter</sup>.[^35] für Stellungspflichtige, welche die Altersgrenze zur Absolvierung der Rekrutierung nach Artikel 9 Absatz 2 überschritten haben: bis zum Ende des zwölften Jahres nach deren Überschreitung;
+- b.[^36]
   für höhere Unteroffiziere:
   - 1.
     die nicht in Stäben grosser Verbände eingeteilt sind:
@@ -231,9 +242,9 @@ Der Bundesrat kann:
 
 - a. zur Steuerung des Bestandes der Armee die Altersgrenzen um höchstens fünf Jahre herabsetzen;
 - b. für einen Aktiv- oder Assistenzdienst die Altersgrenzen um höchstens fünf Jahre hinaufsetzen;
-- c.[^36] vorsehen, dass höhere Unteroffiziere, Offiziere sowie Spezialistinnen und Spezialisten bei Bedarf der Armee die Dauer der Militärdienstpflicht verlängern können, jedoch längstens bis zum Ende des Jahres, in dem sie das 65. Altersjahr vollenden.
+- c.[^37] vorsehen, dass höhere Unteroffiziere, Offiziere sowie Spezialistinnen und Spezialisten bei Bedarf der Armee die Dauer der Militärdienstpflicht verlängern können, jedoch längstens bis zum Ende des Jahres, in dem sie das 65. Altersjahr vollenden.
 
-###### Art. 14[^37] Prüfung der Vertrauenswürdigkeit
+###### Art. 14[^38] Prüfung der Vertrauenswürdigkeit
 
 <sup>1</sup>
 
@@ -244,7 +255,7 @@ Die Angehörigen der Armee können auf ihre Vertrauenswürdigkeit hin geprüft w
 
 <sup>2</sup> Der Bundesrat legt fest, welche Funktionen geprüft werden müssen. Er beschränkt sich dabei auf das erforderliche Mindestmass.
 
-<sup>3</sup> Die Vertrauenswürdigkeitsprüfungen werden von der Fachstelle nach Artikel 31 Absatz 2 des Informationssicherheitsgesetzes vom 18. Dezember 2020[^38] (ISG) durchgeführt. Das Verfahren richtet sich sinngemäss nach den entsprechenden Bestimmungen des ISG.
+<sup>3</sup> Die Vertrauenswürdigkeitsprüfungen werden von der Fachstelle nach Artikel 31 Absatz 2 des Informationssicherheitsgesetzes vom 18. Dezember 2020[^39] (ISG) durchgeführt. Das Verfahren richtet sich sinngemäss nach den entsprechenden Bestimmungen des ISG.
 
 <sup>4</sup> Werden die Angehörigen der Armee gleichzeitig einer Personensicherheitsprüfung nach dem ISG unterzogen, so werden die beiden Verfahren vereinigt.
 
@@ -254,11 +265,11 @@ Die Angehörigen der Armee können verpflichtet werden, einen bestimmten Grad zu
 
 ###### Art. 16 Waffenloser Militärdienst
 
-<sup>1</sup> Militärdienstpflichtige, die den bewaffneten Militärdienst mit ihrem Gewissen nicht vereinbaren können, leisten waffenlosen Militärdienst.[^39]
+<sup>1</sup> Militärdienstpflichtige, die den bewaffneten Militärdienst mit ihrem Gewissen nicht vereinbaren können, leisten waffenlosen Militärdienst.[^40]
 
 <sup>2</sup> Über Gesuche um Zulassung zum waffenlosen Militärdienst entscheiden besondere Bewilligungsinstanzen. Der Bundesrat regelt deren Zuständigkeit und Organisation.
 
-###### Art. 17 Dienstbefreiung der Parlamentarier und Parlamentarierinnen
+###### Art. 17 Dienstbefreiung der Mitglieder der Bundesversammlung[^41]
 
 <sup>1</sup> Die Mitglieder der Bundesversammlung sind während der Dauer der Sessionen und der Sitzungen der Kommissionen und Fraktionen der eidgenössischen Räte vom Ausbildungsdienst und vom Assistenzdienst befreit.
 
@@ -270,9 +281,9 @@ Die Angehörigen der Armee können verpflichtet werden, einen bestimmten Grad zu
 
 Für die Dauer ihres Amtes oder ihrer Anstellung werden von der Militärdienstpflicht befreit:
 
-- a. die Mitglieder des Bundesrates, der Bundeskanzler und die Vizekanzler;
-- b. Geistliche, die nicht der Armeeseelsorge angehören;
-- c.[^40]
+- a.[^42] die Mitglieder des Bundesrates, die Bundeskanzlerin oder der Bundeskanzler sowie die Vizekanzlerinnen oder Vizekanzler;
+- b.[^43] …
+- c.[^44]
   die folgenden hauptberuflich tätigen Personen:
   - 1. Medizinalpersonen, die für die Sicherstellung des Betriebs von sanitätsdienstlichen Einrichtungen des zivilen Gesundheitswesens notwendig sind und von der Armee nicht zwingend für sanitätsdienstliche Aufgaben benötigt werden,
   - 2. Angehörige von Rettungsdiensten, die von der Armee nicht zwingend für eigene Rettungsdienste benötigt werden,
@@ -282,26 +293,26 @@ Für die Dauer ihres Amtes oder ihrer Anstellung werden von der Militärdienstpf
   - 6. Angestellte der Postdienste, der vom Bund konzessionierten Transportunternehmen sowie der Verwaltung, die in ausserordentlichen Lagen für den Sicherheitsverbund Schweiz unentbehrlich sind,
   - 7. Angehörige von staatlich anerkannten Feuerwehren und Wehrdiensten,
   - 8. Angestellte der zivilen Flugsicherungsdienste, die für die Sicherstellung der zivilen Flugsicherung unentbehrlich sind und nicht zwingend für die militärische Flugsicherung benötigt werden;
-- d.–i.[^41] …
-- j.[^42] …
+- d.–i.[^45] …
+- j.[^46] …
 
-<sup>2</sup> Das VBS[^43] kann in begründeten Ausnahmefällen weitere hauptberufliche Angehörige von öffentlichen und privaten Institutionen und Diensten, die lebensnotwendige oder für die Nothilfe oder die Bewältigung von Katastrophen unentbehrliche Dienstleistungen erbringen, befreien, soweit sie für die entsprechenden Aufgaben in der Armee nicht zwingend benötigt werden.
+<sup>2</sup> Das VBS[^47] kann in begründeten Ausnahmefällen weitere hauptberufliche Angehörige von öffentlichen und privaten Institutionen und Diensten, die lebensnotwendige oder für die Nothilfe oder die Bewältigung von Katastrophen unentbehrliche Dienstleistungen erbringen, befreien, soweit sie für die entsprechenden Aufgaben in der Armee nicht zwingend benötigt werden.
 
-<sup>3</sup> Die Mitglieder des Bundesrates, der Bundeskanzler und die Vizekanzler werden von Amtes wegen befreit, die andern Personen auf Gesuch hin. Das Gesuch wird vom Arbeitgeber, der Arbeitgeberin oder der Stelle, die der militärdienstpflichtigen Person übergeordnet ist, gemeinsam mit dieser gestellt.
+<sup>3</sup> Personen nach Absatz 1 Buchstabe a werden von Amtes wegen befreit, die anderen Personen auf Gesuch hin.[^48] Das Gesuch wird vom Arbeitgeber, der Arbeitgeberin oder der Stelle, die der militärdienstpflichtigen Person übergeordnet ist, gemeinsam mit dieser gestellt.
 
 <sup>4</sup> Der Bundesrat regelt die Einzelheiten in Bezug auf die Institutionen, Personen und Tätigkeiten sowie die Zuständigkeit für den Entscheid.
 
-<sup>5</sup> Militärdienstpflichtige nach Absatz 1 Buchstabe c werden erst befreit, wenn sie die Rekrutenschule bestanden haben.[^44]
+<sup>5</sup> Militärdienstpflichtige nach Absatz 1 Buchstabe c werden erst befreit, wenn sie die Rekrutenschule bestanden haben.[^49]
 
-<sup>6</sup> Nicht von der Militärdienstpflicht befreit werden Angehörige der Armee, die als Cyberspezialistinnen und Cyberspezialisten eingeteilt sind und die von der Armee zwingend benötigt werden.[^45]
+<sup>6</sup> Nicht von der Militärdienstpflicht befreit werden Angehörige der Armee, die als Cyberspezialistinnen und Cyberspezialisten eingeteilt sind und die von der Armee zwingend benötigt werden.[^50]
 
-###### Art. 19[^46] Wiedereinteilung
+###### Art. 19[^51] Wiedereinteilung
 
-Wer nach Artikel 18 vom Militärdienst befreit war, wird beim Wegfall des Grundes für die Dienstbefreiung wieder in die Armee eingeteilt, wenn er von der Armee noch benötigt wird.
+Personen, die nach Artikel 18 von der Militärdienstpflicht befreit waren, werden beim Wegfall des Grundes für die Dienstbefreiung wieder in die Armee eingeteilt, wenn sie von der Armee noch benötigt werden.
 
 ###### Art. 20 Neubeurteilung der Tauglichkeit; Neueinteilung
 
-<sup>1</sup> Der Militärärztliche Dienst kann von Amtes wegen eine Neubeurteilung der Militärdiensttauglichkeit anordnen.[^47]
+<sup>1</sup> Der Militärärztliche Dienst kann von Amtes wegen eine Neubeurteilung der Militärdiensttauglichkeit anordnen.[^52]
 
 <sup>1bis</sup>
 
@@ -312,67 +323,61 @@ Ein schriftliches und begründetes Gesuch um Neubeurteilung stellen können:
 - c. die behandelnden und begutachtenden Zivilärztinnen und -ärzte;
 - d. die Behörden der Militärverwaltung und die Militärversicherung;
 - e. die militärischen Strafbehörden;
-- f. das Bundesamt für Zivildienst[^48], im Rahmen der Rekrutierung auch mündlich.[^49]
+- f. das Bundesamt für Zivildienst[^53], im Rahmen der Rekrutierung auch mündlich.[^54]
 
-<sup>1ter</sup> Personen, die im Hinblick auf ihre dienstlichen Pflichten teilweise oder völlig urteilsunfähig sind, sind dienstuntauglich. Die Erwachsenenschutzbehörden melden dem Kommando Operationen[^50] unverzüglich alle rechtskräftig verfügten Beistandschaften sowie deren Aufhebung, die Stellungspflichtige und Angehörige der Armee betreffen. Das Kommando Operationen[^51] leitet die Meldungen an die Rekrutierungsorgane sowie die Kreiskommandantinnen und Kreiskommandanten weiter.[^52] [^53]
+<sup>1ter</sup> Personen, die im Hinblick auf ihre dienstlichen Pflichten teilweise oder völlig urteilsunfähig sind, sind dienstuntauglich. Die Erwachsenenschutzbehörden melden dem Kommando Ausbildung[^55] unverzüglich alle rechtskräftig verfügten Beistandschaften sowie deren Aufhebung, die Stellungspflichtige und Angehörige der Armee betreffen. Das Kommando Operationen[^56] leitet die Meldungen an die Rekrutierungsorgane sowie die Kreiskommandantinnen und Kreiskommandanten weiter.[^57] [^58]
 
-<sup>2</sup> Die Einteilung und die Zuteilung eines Angehörigen der Armee können jederzeit geändert werden.
+<sup>2</sup> Die Einteilung und die Zuteilung von Angehörigen der Armee können jederzeit geändert werden.[^59]
 
 <sup>3</sup> Der Bundesrat regelt die Voraussetzungen und das Verfahren.
 
-### 3. Abschnitt: Nichtrekrutierung, Ausschluss aus der Armee, Degradation[^54]
+### 3. Abschnitt: Nichtrekrutierung, Ausschluss aus der Armee, Degradation[^60]
 
-###### Art. 21[^55] Nichtrekrutierung[^56]
+###### Art. 21[^61] Nichtrekrutierung[^62]
 
 <sup>1</sup>
 
 Stellungspflichtige werden nicht rekrutiert, wenn:
 
-- a.
-  sie für die Armee untragbar geworden sind, weil:
-  - 1. sie wegen eines Verbrechens oder Vergehens rechtskräftig verurteilt wurden,
-  - 2. für sie eine freiheitsentziehende Massnahme rechtskräftig angeordnet wurde;
-- b. ihnen keine persönliche Waffe überlassen werden darf (Art. 113 Abs. 1).[^57]
+- a.[^63] sie für die Armee untragbar sind, weil sie wegen eines Verbrechens oder Vergehens rechtskräftig verurteilt wurden;
+- b. ihnen keine persönliche Waffe überlassen werden darf (Art. 113 Abs. 1).[^64]
 
 <sup>2</sup>
 
 Auf ihr Gesuch hin können Personen nach Absatz 1 zur Rekrutierung zugelassen werden, wenn die Armee sie benötigt und:
 
 - a. in Fällen nach Absatz 1 Buchstabe a: sie sich während der Probezeit bei bedingtem oder teilbedingtem Strafvollzug oder bei bedingter Entlassung aus dem Strafvollzug bewährt haben;
-- b. in Fällen nach Absatz 1 Buchstabe b: keine Hinderungsgründe für die Überlassung der persönlichen Waffe mehr bestehen.[^58]
+- b. in Fällen nach Absatz 1 Buchstabe b: keine Hinderungsgründe für die Überlassung der persönlichen Waffe mehr bestehen.[^65]
 
 <sup>3</sup> Die Zulassung kann widerrufen werden, wenn nachträglich bekannt wird, dass ihre Voraussetzungen nicht gegeben waren.
 
-###### Art. 22[^59] Ausschluss aus der Armee[^60]
+###### Art. 22[^66] Ausschluss aus der Armee[^67]
 
 <sup>1</sup>
 
 Angehörige der Armee werden aus der Armee ausgeschlossen, wenn:
 
-- a.
-  sie für die Armee untragbar geworden sind, weil:
-  - 1. sie wegen eines Verbrechens oder Vergehens rechtskräftig verurteilt wurden,
-  - 2. für sie eine freiheitsentziehende Massnahme rechtskräftig angeordnet wurde;
-- b. ihnen keine persönliche Waffe überlassen werden darf (Art. 113 Abs. 1).[^61]
+- a.[^68] sie für die Armee untragbar geworden sind, weil sie wegen eines Verbrechens oder Vergehens rechtskräftig verurteilt wurden;
+- b. ihnen keine persönliche Waffe überlassen werden darf (Art. 113 Abs. 1).[^69]
 
 <sup>2</sup>
 
 Auf ihr Gesuch hin können Personen nach Absatz 1 wieder zur Armee zugelassen werden, wenn die Armee sie benötigt und:
 
 - a. in Fällen nach Absatz 1 Buchstabe a: sie sich während der Probezeit bei bedingtem oder teilbedingtem Strafvollzug oder bei bedingter Entlassung aus dem Strafvollzug bewährt haben;
-- b. in Fällen nach Absatz 1 Buchstabe b: keine Hinderungsgründe für die Überlassung der persönlichen Waffe mehr bestehen.[^62]
+- b. in Fällen nach Absatz 1 Buchstabe b: keine Hinderungsgründe für die Überlassung der persönlichen Waffe mehr bestehen.[^70]
 
 <sup>3</sup> Die Wiederzulassung kann widerrufen werden, wenn nachträglich bekannt wird, dass ihre Voraussetzungen nicht gegeben waren.
 
-###### Art. 22a[^63] Degradation infolge eines Strafurteils
+###### Art. 22a[^71] Degradation infolge eines Strafurteils
 
 <sup>1</sup> Haben sich Angehörige der Armee infolge eines Strafurteils wegen eines Verbrechens oder Vergehens ihres Grades unwürdig gemacht, so werden sie degradiert.
 
 <sup>2</sup> Mit der Degradation ist gleichzeitig zu entscheiden, ob degradierte Angehörige der Armee weiter zu Dienstleistungen aufgeboten werden.
 
-###### Art. 23[^64] Zuständigkeit und Datenzugriff
+###### Art. 23[^72] Zuständigkeit und Datenzugriff
 
-<sup>1</sup> Für die Entscheide nach den Artikeln 21–22*a* ist das Kommando Operationen[^65] [^66] zuständig.
+<sup>1</sup> Für die Entscheide nach den Artikeln 21–22*a* ist das Kommando Ausbildung zuständig.
 
 <sup>2</sup>
 
@@ -383,53 +388,55 @@ Es kann für den Entscheid:
 - c. Auszüge aus dem Betreibungs- und Konkursregister verlangen sowie in Betreibungs- und Konkursakten Einsicht nehmen;
 - d. die Durchführung einer Personensicherheitsprüfung verlangen.
 
-<sup>3</sup> Hat ein Militärgericht auf den Ausschluss aus der Armee oder die Degradation ausdrücklich verzichtet, so ist das Kommando Operationen[^67] an dieses Urteil gebunden.
+<sup>3</sup> Hat ein Militärgericht auf den Ausschluss aus der Armee oder die Degradation ausdrücklich verzichtet, so ist das Kommando Ausbildung an dieses Urteil gebunden.
 
-###### Art. 24 Funktionsänderung[^68]
+###### Art. 24 Funktionsänderung[^73]
 
-<sup>1</sup> Erweist sich, dass Angehörige der Armee zur Ausübung ihrer Funktion nicht fähig sind, so ist ihnen umgehend eine Funktion zu übertragen, zu der sie fähig sind.[^69]
+<sup>1</sup> Erweist sich, dass Angehörige der Armee zur Ausübung ihrer Funktion nicht fähig sind, so ist ihnen umgehend eine Funktion zu übertragen, zu der sie fähig sind.[^74]
 
 <sup>2</sup> Der Bundesrat regelt die Zuständigkeit und das Verfahren.
 
-### 4. Abschnitt: Pflichten ausser Dienst[^70]
+### 4. Abschnitt: Pflichten ausser Dienst[^75]
 
-###### Art. 25 Allgemeine Pflichten[^71]
+###### Art. 25 Allgemeine Pflichten[^76]
 
 <sup>1</sup>
 
 Die Militärdienstpflichtigen haben ausser Dienst die folgenden Pflichten:
 
 - a. Sie sorgen für die sichere Aufbewahrung und den Unterhalt der persönlichen Ausrüstung (Art. 112).
-- b.[^72] Sie erfüllen die Meldepflicht (Art. 27).
+- b.[^77] Sie erfüllen die Meldepflicht (Art. 27).
 - c. Sie erfüllen die Schiesspflicht (Art. 63).
 - d. Sie befolgen die übrigen Vorschriften über das Verhalten ausser Dienst.
 
 <sup>2</sup> Der Bundesrat kann für Angehörige der Armee, die in bestimmten Formationen eingeteilt sind oder bestimmte Funktionen ausüben, Vorschriften über die Sicherstellung der Erreichbarkeit ausser Dienst erlassen.
 
-###### Art. 26[^73] Besondere Pflichten
+###### Art. 26[^78] Besondere Pflichten
 
 Die Militärdienstpflichtigen müssen ausser Dienst die folgenden Amtstermine wahrnehmen:
 
 - a. persönliche Befragungen bei Personensicherheitsprüfungen für Stellungspflichtige und Angehörige der Armee;
-- b. medizinische Untersuchungen zur Neubeurteilung der Tauglichkeit.
+- b. medizinische Untersuchungen zur Neubeurteilung der Tauglichkeit;
+- c.[^79] Schiesskurse nach Artikel 63 Absatz 5;
+- d.[^80] Rückgabetermin nach Artikel 112 Absatz 3.
 
-###### Art. 27 Meldepflicht[^74]
+###### Art. 27 Meldepflicht[^81]
 
 <sup>1</sup>
 
-Die Militärdienstpflichtigen, einschliesslich der Stellungspflichtigen, sowie die nicht militärdienstpflichtigen Doppelbürger müssen der Kreiskommandantin oder dem Kreiskommandanten ihres Wohnsitzkantons unaufgefordert folgende Personendaten und deren Änderungen melden:[^75]
+Die Militärdienstpflichtigen, einschliesslich der Stellungspflichtigen, sowie die nicht militärdienstpflichtigen Doppelbürger müssen der Kreiskommandantin oder dem Kreiskommandanten ihres Wohnsitzkantons unaufgefordert folgende Personendaten und deren Änderungen melden:[^82]
 
 - a. Namen, Vornamen, Geburtsdatum;
-- b.[^76] Wohnadresse, Postadresse, E-Mail-Adresse und Mobiltelefonnummer;
+- b.[^83] Wohnadresse, Postadresse, E-Mail-Adresse und Mobiltelefonnummer;
 - c. Muttersprache, Heimatgemeinde und -kanton;
-- d. erlernter Beruf und berufliche Tätigkeit.[^77]
+- d. erlernter Beruf und berufliche Tätigkeit.[^84]
 
 <sup>1bis</sup>
 
-Sie müssen dem Kommando Operationen[^78] unaufgefordert folgende Daten und deren Änderungen melden:
+Sie müssen dem Kommando Ausbildung unaufgefordert folgende Daten und deren Änderungen melden:
 
 - a. rechtskräftige Strafurteile wegen eines Verbrechens oder Vergehens sowie rechtskräftige Strafurteile, die eine freiheitsentziehende Massnahme anordnen;
-- b. fruchtlose Pfändung und Konkurseröffnung.[^79]
+- b. fruchtlose Pfändung und Konkurseröffnung.[^85]
 
 <sup>2</sup> Der Bundesrat regelt die Meldepflicht der Auslandschweizer, der Personen, die einen Zivildienst leisten und der Personen, die Auslandurlaub haben.
 
@@ -443,43 +450,105 @@ Sie müssen dem Kommando Operationen[^78] unaufgefordert folgende Daten und dere
 
 <sup>2</sup> Einschränkungen sind nur zulässig, soweit es der Ausbildungsdienst oder der jeweilige Einsatz erfordert.
 
-<sup>3</sup> Der Bundesrat erlässt Bestimmungen über die Rechte und Pflichten der Angehörigen der Armee.[^80]
+<sup>3</sup> Der Bundesrat erlässt Bestimmungen über die Rechte und Pflichten der Angehörigen der Armee.[^86]
 
-###### Art. 29[^81] Versorgung
+###### Art. 29[^87] Versorgung, Postdienste und digitale Kommunikation
 
-<sup>1</sup> Die Angehörigen der Armee erhalten im Militärdienst vom Bund Sold und Verpflegung.
+<sup>1</sup> Der Bund kommt für die Versorgung der Angehörigen der Armee auf.
 
-<sup>2</sup> Der Bund sorgt für ihre Unterkunft und kommt für ihre Dienstreisen auf.
+<sup>2</sup> Er sorgt für Angehörige der Armee im Militärdienst und in dienstlichen Angelegenheiten ausser Dienst für eine ausreichende und kostenlose Grundversorgung mit Postdiensten und für angemessene digitale Kommunikationsmöglichkeiten.
 
-<sup>3</sup> Er sorgt für Angehörige der Armee im Militärdienst und in dienstlichen Angelegenheiten ausser Dienst für eine ausreichende und kostenlose Grundversorgung mit Postdiensten.
+###### Art. 29a[^88] Sold
 
-<sup>4</sup> Die Bundesversammlung erlässt die Bestimmungen über Sold, Verpflegung, Unterkunft und Dienstreisen.
+<sup>1</sup> Angehörige der Armee werden nach ihrem Grad besoldet.
 
-###### Art. 29a[^82] Ausbildungsgutschrift
+<sup>2</sup> Die Soldberechtigung beginnt mit dem Einrückungstag gemäss Aufgebot und hört mit dem Entlassungstag auf.
 
-<sup>1</sup> Der Bund kann Angehörigen der Miliz für das Absolvieren von Kaderschulen und des praktischen Dienstes für die Ausbildung zum Unteroffizier, zum höheren Unteroffizier oder zum Offizier bis Stufe Stäbe der Truppenkörper einen finanziellen Betrag gutschreiben, den sie für zivile Ausbildungen beziehen können.[^83]
+<sup>3</sup>
+
+Die Soldberechtigung besteht auch in der Zeit zwischen:
+
+- a. der Rekrutenschule und Ausbildungsdiensten zur Erlangung des Grades Wachtmeister, Feldweibel, Hauptfeldweibel, Fourier oder Leutnant oder zwischen solchen Ausbildungsdiensten, sofern die jeweiligen Dienste höchstens sechs Wochen auseinanderliegen;
+- b. den separaten Teilen einer Rekrutenschule, sofern diese Teile höchstens sechs Wochen auseinanderliegen.
+
+<sup>4</sup>
+
+Nicht soldberechtigt sind:
+
+- a.
+  Militärdienstpflichtige, die:
+  - 1. eine Altersrente der Alters- und Hinterlassenenversicherung beziehen,
+  - 2. als militärisches Personal oder Angestellte der Militärverwaltung Dienst im Sinne von Artikel 59 Absatz 4 leisten,
+  - 3. als Angestellte der Militärverwaltung des Bundes einen Einsatz nach Artikel 65*c* leisten;
+- b. Pilotinnen und Piloten sowie Beobachterinnen und Beobachter für das individuelle Training.
+
+<sup>5</sup> Der Bundesrat setzt den Sold fest.
+
+###### Art. 29b[^89] Verpflegung
+
+<sup>1</sup> Angehörige der Armee, die Sold beziehen, sind verpflegungsberechtigt.
+
+<sup>2</sup> Sie erhalten entweder Natural- oder Pensionsverpflegung.
+
+<sup>3</sup> Die Naturalverpflegung bildet die Regel. Sie kann für bestimmte Dienstleistungen durch eine Zulage ergänzt werden.
+
+<sup>4</sup> Die Logistikbasis der Armee (LBA) setzt für die Naturalverpflegung den Basiskredit pro Person und Tag sowie allfällige Zulagen nach der Entwicklung der Marktpreise fest.
+
+###### Art. 29c[^90] Unterkunft
+
+<sup>1</sup> Der Bund sorgt für die Unterkunft der Angehörigen der Armee im Militärdienst.
+
+<sup>2</sup>
+
+Die Unterkunft erfolgt:
+
+- a. in Kasernen oder kasernenmässig eingerichteten Gebäuden;
+- b. in Kantonnementen von Gemeinden oder Privaten;
+- c. in Biwaks;
+- d. durch Einquartierung bei Privaten.
+
+###### Art. 29d[^91] Kasernierung in Gebäuden Dritter
+
+Für die Benützung von Kasernen oder kasernenmässig eingerichteten Gebäuden, die nicht dem Bund gehören, schliesst der Bund mit den Eigentümerinnen und Eigentümern Verträge ab.
+
+###### Art. 29e[^92] Reisen und Transport
+
+<sup>1</sup>
+
+Der Bund trägt die Reise- und Transportkosten für das öffentliche Verkehrsmittel:
+
+- a. von Angehörigen der Armee beim Einrücken in Dienste nach Artikel 12 Buchstaben a–d und bei der Entlassung daraus;
+- b. von Angehörigen der Armee im Militärdienst für Dienstreisen;
+- c. für alle Transporte von Truppen, Fahrzeugen, Armeetieren und Material für den dienstlichen Bedarf der Armee;
+- d. von Militärdienstpflichtigen für die Wahrnehmung von Amtsterminen nach Artikel 26.
+
+<sup>2</sup> Der Bundesrat kann vorsehen, dass die Kosten für die Reise in den Urlaub ganz oder teilweise vom Bund übernommen werden.
+
+###### Art. 29f[^93] Ausbildungsgutschrift
+
+<sup>1</sup> Der Bund kann Angehörigen der Miliz für das Absolvieren von Kaderschulen und des praktischen Dienstes für die Ausbildung zum Unteroffizier, zum höheren Unteroffizier oder zum Offizier bis Stufe Stäbe der Truppenkörper einen finanziellen Betrag gutschreiben, den sie für zivile Ausbildungen beziehen können.[^94]
 
 <sup>2</sup> Der Bundesrat erlässt die Bestimmungen über die Ausbildungsgutschrift.
 
 ###### Art. 30 Ersatz des Erwerbsausfalls
 
-<sup>1</sup> Wer Militärdienst leistet, hat Anspruch auf eine Entschädigung für den Erwerbsausfall.
+<sup>1</sup> Wer Militärdienst leistet, hat Anspruch auf eine Entschädigung für den Erwerbsausfall. Der Anspruch besteht auch in den Zeiträumen nach Artikel 29*a* Absatz 3.[^95]
 
-<sup>1bis</sup> Zwischen der Rekrutenschule und Ausbildungsdiensten zur Erlangung des Grades Wachtmeister, Feldweibel, Hauptfeldweibel, Fourier oder Leutnant oder zwischen solchen Ausbildungsdiensten besteht ein Anspruch auf Sold und Erwerbsersatz, sofern die jeweiligen Dienste höchstens sechs Wochen auseinanderliegen.[^84]
+<sup>1bis</sup> …[^96]
 
 <sup>2</sup> Der Erwerbsersatz wird durch ein besonderes Bundesgesetz geregelt.
 
 ###### Art. 31 Beratung und Betreuung
 
-<sup>1</sup> Den Angehörigen der Armee stehen Dienste für die medizinische, seelsorgliche, psychologische und soziale Beratung und Betreuung im Zusammenhang mit dem Militärdienst zur Verfügung.[^85]
+<sup>1</sup> Den Angehörigen der Armee stehen Dienste für die medizinische, seelsorgliche, psychologische und soziale Beratung und Betreuung im Zusammenhang mit dem Militärdienst zur Verfügung.[^97]
 
-<sup>2</sup> Der Bund unterhält die entsprechenden Dienste. Diese dürfen Personendaten, einschliesslich besonders schützenswerter Personendaten, bearbeiten, soweit und solange es der Vollzug ihrer Aufgaben erfordert.[^86]
+<sup>2</sup> Der Bund unterhält die entsprechenden Dienste. Diese dürfen Personendaten, einschliesslich besonders schützenswerter Personendaten, bearbeiten, soweit und solange es der Vollzug ihrer Aufgaben erfordert.[^98]
 
 ## 2. Kapitel: Allgemeine Pflichten
 
 ###### Art. 32 Befehl und Gehorsam
 
-<sup>1</sup> Die Vorgesetzten und die von ihnen ermächtigten Führungsgehilfen haben das Recht, den Unterstellten in Dienstsachen Befehle zu erteilen.
+<sup>1</sup> Die Vorgesetzten und die von ihnen ermächtigten Führungsgehilfinnen und Führungsgehilfen haben das Recht, den Unterstellten in Dienstsachen Befehle zu erteilen.[^99]
 
 <sup>2</sup> Die Angehörigen der Armee sind den Vorgesetzten gegenüber in Dienstsachen zu Gehorsam verpflichtet.
 
@@ -493,11 +562,11 @@ Sie müssen dem Kommando Operationen[^78] unaufgefordert folgende Daten und dere
 
 ## 3. Kapitel: Krankheit und Unfall
 
-###### Art. 34[^87] Versicherung
+###### Art. 34[^100] Versicherung
 
 Die Versicherung der Stellungspflichtigen und der Angehörigen der Armee gegen Krankheit und Unfall wird durch ein besonderes Bundesgesetz geregelt. Für Personenschäden richtet sich die Haftung des Bundes ausschliesslich nach diesem besonderen Gesetz.
 
-###### Art. 34a[^88] Militärisches Gesundheitswesen
+###### Art. 34a[^101] Militärisches Gesundheitswesen
 
 <sup>1</sup> Das militärische Gesundheitswesen umfasst alle medizinischen, pharmazeutischen und sanitätsdienstlichen Leistungen, die die Armee oder die Militärverwaltung unter der Verantwortung des Bundes zugunsten der Stellungspflichtigen, der Angehörigen der Armee und Dritter erbringt.
 
@@ -505,15 +574,15 @@ Die Versicherung der Stellungspflichtigen und der Angehörigen der Armee gegen K
 
 <sup>3</sup> Der Bundesrat legt die Voraussetzungen für die Leistungserbringung fest. Er bezeichnet die Dritten, zu deren Gunsten das militärische Gesundheitswesen Leistungen erbringt. Als Dritte gelten insbesondere Amtsstellen, Angestellte der Bundesverwaltung sowie zivile Patientinnen und Patienten, die im Rahmen der Ausbildung und während Einsätzen behandelt werden.
 
-###### Art. 35 Schutz vor schweren und vor übertragbaren Krankheiten[^89]
+###### Art. 35 Schutz vor schweren und vor übertragbaren Krankheiten[^102]
 
-<sup>1</sup> Der Bundesrat erlässt Vorschriften über den Schutz vor schweren und vor übertragbaren Krankheiten in der Armee. Er regelt dabei die Massnahmen und die Zuständigkeiten unter Berücksichtigung der Bestimmungen des Epidemiengesetzes vom 28. September 2012[^90] und des Tierseuchengesetzes vom 1. Juli 1966[^91].[^92]
+<sup>1</sup> Der Bundesrat erlässt Vorschriften über den Schutz vor schweren und vor übertragbaren Krankheiten in der Armee. Er regelt dabei die Massnahmen und die Zuständigkeiten unter Berücksichtigung der Bestimmungen des Epidemiengesetzes vom 28. September 2012[^103] und des Tierseuchengesetzes vom 1. Juli 1966[^104].[^105]
 
-<sup>2</sup> Er kann für die Ausübung von Funktionen der Armee mit erhöhtem Infektionsrisiko vorbeugende Blutuntersuchungen und Impfungen verlangen.[^93]
+<sup>2</sup> Er kann für die Ausübung von Funktionen der Armee mit erhöhtem Infektionsrisiko vorbeugende Blutuntersuchungen und Impfungen verlangen.[^106]
 
-<sup>3</sup> Er kann vorsehen, dass Stellungspflichtigen und Angehörigen der Armee freiwillige Blutuntersuchungen und Impfungen angeboten werden.[^94]
+<sup>3</sup> Er kann vorsehen, dass Stellungspflichtigen und Angehörigen der Armee freiwillige Blutuntersuchungen und Impfungen angeboten werden.[^107]
 
-###### Art. 35a[^95] Medizinische Routineuntersuchungen
+###### Art. 35a[^108] Medizinische Routineuntersuchungen
 
 Das VBS kann für die höheren Stabsoffiziere, für das militärische Personal der Militärpolizei sowie für das oberste Kader der Militärverwaltung des Bundes regelmässige medizinische Routineuntersuchungen durch eine Vertrauensärztin oder einen Vertrauensarzt oder durch den ärztlichen Dienst vorsehen.
 
@@ -521,7 +590,7 @@ Das VBS kann für die höheren Stabsoffiziere, für das militärische Personal d
 
 ###### Art. 36 Dienstbeschwerde
 
-<sup>1</sup> Die Angehörigen der Armee haben das Recht, Dienstbeschwerde zu erheben, wenn sie der Überzeugung sind, ein militärischer Vorgesetzter, ein anderer Angehöriger der Armee oder eine Militärbehörde habe ihnen Unrecht getan.
+<sup>1</sup> Stellungspflichtige und Angehörige der Armee haben das Recht, Dienstbeschwerde zu erheben, wenn sie der Überzeugung sind, andere Stellungspflichtige, andere Angehörige der Armee oder eine Militärbehörde hätten ihnen Unrecht getan.[^109]
 
 <sup>2</sup> Der Entscheid über die Dienstbeschwerde kann bei der nächst höheren Stelle und deren Entscheid beim zuständigen Departement angefochten werden. Das Departement entscheidet endgültig.
 
@@ -533,7 +602,7 @@ Das VBS kann für die höheren Stabsoffiziere, für das militärische Personal d
 
 ###### Art. 37 Kommandosachen
 
-<sup>1</sup> Kommandosachen im Sinne von Artikel 3 Buchstabe d des Bundesgesetzes vom 20. Dezember 1968[^96] über das Verwaltungsverfahren (Verwaltungsverfahrensgesetz) sind alle Anordnungen der militärischen Vorgesetzten. Der Bundesrat bestimmt, welche Anordnungen der eidgenössischen und der kantonalen Militärbehörden über die militärische Verwendung als Angehörige der Armee ebenfalls Kommandosachen sind.
+<sup>1</sup> Kommandosachen im Sinne von Artikel 3 Buchstabe d des Bundesgesetzes vom 20. Dezember 1968[^110] über das Verwaltungsverfahren (Verwaltungsverfahrensgesetz) sind alle Anordnungen der militärischen Vorgesetzten. Der Bundesrat bestimmt, welche Anordnungen der eidgenössischen und der kantonalen Militärbehörden über die militärische Verwendung als Angehörige der Armee ebenfalls Kommandosachen sind.
 
 <sup>2</sup> Die Dienstbeschwerde ist auch in Kommandosachen zulässig.
 
@@ -547,11 +616,11 @@ Gegen Entscheide der medizinischen Untersuchungskommissionen über die Beurteilu
 
 ###### Art. 40 Rechtsschutz in andern nicht vermögensrechtlichen Angelegenheiten
 
-<sup>1</sup> Der Rechtsschutz in andern nicht vermögensrechtlichen Angelegenheiten, insbesondere bei Entscheiden nach den Artikeln 21–24 und ähnlichen verwaltungsrechtlichen Sanktionen, richtet sich nach dem Verwaltungsverfahrensgesetz[^97] und vor kantonalen Behörden nach dem entsprechenden kantonalen Recht.
+<sup>1</sup> Der Rechtsschutz in andern nicht vermögensrechtlichen Angelegenheiten, insbesondere bei Entscheiden nach den Artikeln 21–24 und ähnlichen verwaltungsrechtlichen Sanktionen, richtet sich nach dem Verwaltungsverfahrensgesetz[^111] und vor kantonalen Behörden nach dem entsprechenden kantonalen Recht.
 
-<sup>2</sup> Gegen Entscheide der Bewilligungsinstanzen für den waffenlosen Militärdienst (Art. 16 Abs. 2) kann beim VBS und gegen dessen Entscheid beim Bundesverwaltungsgericht Beschwerde erhoben werden.[^98]
+<sup>2</sup> Gegen Entscheide der Bewilligungsinstanzen für den waffenlosen Militärdienst (Art. 16 Abs. 2) kann beim VBS und gegen dessen Entscheid beim Bundesverwaltungsgericht Beschwerde erhoben werden.[^112]
 
-## 5. Kapitel:[^99] Titel und Orden ausländischer Behörden
+## 5. Kapitel:[^113] Titel und Orden ausländischer Behörden
 
 ###### Art. 40a
 
@@ -559,13 +628,19 @@ Gegen Entscheide der medizinischen Untersuchungskommissionen über die Beurteilu
 
 <sup>2</sup> Angehörige der Armee, die aus der Zeit vor ihrem Eintritt in die schweizerische Armee Titel oder Orden besitzen, dürfen bis zu ihrer Entlassung aus der Militärdienstpflicht weder im Inland noch im Ausland die verliehenen Titel führen oder die Orden tragen.
 
-## 6. Kapitel:[^100] Urheberrechte
+## 6. Kapitel:[^114] Urheberrechte
 
-###### Art. 40b
+###### Art. 40b[^115]
 
-<sup>1</sup> Schafft ein Angehöriger der Armee in Ausübung seiner dienstlichen Tätigkeit ein Werk im Sinne des Urheberrechtsgesetzes vom 9. Oktober 1992[^101], so stehen dem Bund allein die Verwendungsbefugnisse zu.
+<sup>1</sup> Schaffen Angehörige der Armee in Ausübung ihrer dienstlichen Tätigkeit ein Werk im Sinne der Artikel 2–4 des Urheberrechtsgesetzes vom 9. Oktober 1992[^116], so stehen die Verwendungsbefugnisse ausschliesslich dem Bund zu.
 
-<sup>2</sup> Ist das Werk von grossem Nutzen für den Bund, so kann dem Angehörigen der Armee eine angemessene Entschädigung ausgerichtet werden.
+<sup>2</sup> Ist das Werk von grossem Nutzen für den Bund, so kann den betreffenden Angehörigen der Armee eine angemessene Entschädigung ausgerichtet werden.
+
+## 7. Kapitel:[^117] Pflicht zur Rückerstattung von Ausbildungskosten
+
+###### Art. 40c
+
+Die Armee kann von Personen, die auf Kosten der Armee eine zivil anerkannte Ausbildung gemacht haben, Ausbildungskosten zurückfordern, wenn diese Personen nach Abschluss der Ausbildung innert einer gewissen Zeitspanne nicht eine Mindestanzahl Tage Militärdienst leisten.
 
 # Vierter Titel: Ausbildung der Armee
 
@@ -575,61 +650,63 @@ Gegen Entscheide der medizinischen Untersuchungskommissionen über die Beurteilu
 
 <sup>1</sup> Die Ausbildungsdienste umfassen Schulen, Kurse, Übungen und Rapporte.
 
-<sup>2</sup> Offiziere, höhere Unteroffiziere und Unteroffiziere sowie Gefreite und Soldaten in Kaderfunktionen werden vor Ausbildungsdiensten zu Kadervorkursen aufgeboten.[^102]
+<sup>2</sup> Offiziere, höhere Unteroffiziere und Unteroffiziere sowie Gefreite und Soldaten in Kaderfunktionen werden vor Ausbildungsdiensten zu Kadervorkursen aufgeboten.[^118]
 
 <sup>3</sup> Der Bundesrat legt die Ausbildungsdienste sowie deren Dauer und Unterstellung fest; er bestimmt, wer daran teilnimmt.
 
-<sup>4</sup> …[^103]
+<sup>4</sup> …[^119]
 
-###### Art. 42[^104] Ausbildungsdienstpflicht
+###### Art. 42[^120] Ausbildungsdienstpflicht
 
 <sup>1</sup> Die Zahl der insgesamt zu leistenden Tage Ausbildungsdienst richtet sich nach dem Bedarf der Armee.
 
-<sup>2</sup> Sie beträgt für die Mannschaft höchstens 280 Tage; für Soldaten und Gefreite, die ihre Ausbildungsdienstpflicht ohne Unterbrechung leisten, beträgt sie höchstens 300 Tage.[^105]
+<sup>2</sup> Sie beträgt für die Mannschaft höchstens 280 Tage; für Soldaten und Gefreite, die ihre Ausbildungsdienstpflicht ohne Unterbrechung leisten, beträgt sie höchstens 300 Tage.[^121]
 
 <sup>3</sup> Der Bundesrat bestimmt die Zahl für die übrigen Angehörigen der Armee. Diese darf höchstens 1700 Tage betragen.
 
-###### Art. 43[^106] Anrechnung von Ausbildungsdiensten
+###### Art. 43[^122] Anrechnung von Ausbildungsdiensten
 
 <sup>1</sup> Die Ausbildung und die Vorbereitungsdienste für Einsätze im In- und Ausland werden besoldet und an die Ausbildungsdienstpflicht angerechnet.
 
 <sup>2</sup> Ausbildungsdienste, die im Rahmen eines vertraglichen Arbeitsverhältnisses geleistet und entschädigt werden, werden nicht besoldet und nicht angerechnet.
 
-###### Art. 44[^107] Freiwillige Ausbildungsdienste
+###### Art. 44[^123] Freiwillige Ausbildungsdienste
 
 <sup>1</sup> Angehörige der Armee können zur freiwilligen Leistung von Ausbildungsdiensten zugelassen werden, wenn dafür ein Bedürfnis der Armee besteht.
 
 <sup>2</sup> Freiwillig geleistete Ausbildungsdienste werden nicht an die Ausbildungsdienstpflicht angerechnet.
 
-###### Art. 45[^108] Zusätzliche Ausbildungsdienste
+###### Art. 45[^124] Zusätzliche Ausbildungsdienste
 
 Der Bundesrat kann bei der Umorganisation oder Neuausrüstung einer Formation zusätzliche Ausbildungsdienste anordnen und deren Dauer festlegen.
 
 ###### Art. 46 Ausbildungsziele und Ausbildungsführung
 
-<sup>1</sup> Die Ausbildung richtet sich auf allen Stufen nach den Aufgaben der Armee.[^109]
+<sup>1</sup> Die Ausbildung richtet sich auf allen Stufen nach den Aufgaben der Armee.[^125]
 
 <sup>2</sup> Das VBS legt die Ausbildungsziele und die Ausbildungsführung für den Einsatz der Armee fest.
 
-###### Art. 47[^110] Militärisches Personal
+###### Art. 47[^126] Militärisches Personal
 
-<sup>1</sup> Das militärische Personal umfasst Berufs- und Zeitmilitärs.
+<sup>1</sup> Das militärische Personal umfasst die unter dem militärischen Statut angestellten Berufs- und Zeitmilitärs. Das Statut beinhaltet die Gesamtheit aller Rechte und Pflichten des militärischen Personals. Dieses untersteht dem Bundespersonalrecht.
 
-<sup>2</sup> Berufsmilitärs sind Berufsoffiziere, Berufsunteroffiziere und Berufssoldaten. In der Regel sind sie in einem unbefristeten vertraglichen Arbeitsverhältnis nach der Bundespersonalgesetzgebung angestellt.
+<sup>2</sup> Berufsmilitärs sind Berufsoffiziere, Berufsunteroffiziere und Berufssoldaten. In der Regel sind sie in einem unbefristeten vertraglichen Arbeitsverhältnis angestellt.
 
-<sup>3</sup> Zeitmilitärs sind Zeitoffiziere, Zeitunteroffiziere und Zeitsoldaten. Sie sind in einem befristeten vertraglichen Arbeitsverhältnis nach der Bundespersonalgesetzgebung angestellt.
+<sup>3</sup> Zeitmilitärs sind Zeitoffiziere, Zeitunteroffiziere und Zeitsoldaten. Sie sind in einem befristeten vertraglichen Arbeitsverhältnis angestellt.
 
-<sup>4</sup> Das militärische Personal wird in den Bereichen Ausbildung und Führung sowie in allen Einsatzarten der Armee verwendet.[^111] Es kann im In- oder Ausland eingesetzt werden. Wer zum militärischen Personal gehört, gilt als Angehöriger der Armee.
+<sup>4</sup> Das militärische Personal wird in den Bereichen Ausbildung und Führung sowie in allen Einsatzarten der Armee verwendet. Es kann im In- oder Ausland eingesetzt werden. Wer zum militärischen Personal gehört, gilt als Angehörige oder Angehöriger der Armee.
 
-<sup>5</sup> Das militärische Personal wird für seine Tätigkeit besonders ausgebildet. Die Ausbildung kann in Zusammenarbeit mit Hochschulen und Fachhochschulen, mit Spezialisten sowie mit ausländischen Streitkräften erfolgen.
+<sup>5</sup> Das militärische Personal wird für seine Tätigkeit besonders ausgebildet. Die Ausbildung kann in Zusammenarbeit mit Hochschulen und Fachhochschulen, mit Spezialistinnen und Spezialisten sowie mit ausländischen Streitkräften erfolgen.
 
-###### Art. 48[^112] Ausbildung und Einsatz der Truppen
+<sup>6</sup> Angehörigen des militärischen Personals kann aufgrund ihrer beruflichen Funktion auf Gesuch hin ein tieferer Grad verliehen werden.
 
-<sup>1</sup> Die Truppenkommandanten sind für die Ausbildung und den Einsatz der ihnen unterstellten Truppen verantwortlich.
+###### Art. 48[^127] Ausbildung und Einsatz der Truppen
+
+<sup>1</sup> Die Truppenkommandantinnen und Truppenkommandanten sind für die Ausbildung und den Einsatz der ihnen unterstellten Truppen verantwortlich.[^128]
 
 <sup>2</sup> Der Bundesrat regelt die Organisation der Ausbildung der Truppen.
 
-###### Art. 48a[^113] Ausbildung im Ausland oder mit ausländischen Truppen
+###### Art. 48a[^129] Ausbildung im Ausland oder mit ausländischen Truppen
 
 <sup>1</sup>
 
@@ -651,23 +728,28 @@ Er erlässt Bestimmungen über den obligatorischen und freiwilligen Militärdien
 - c. Dienstreisen;
 - d. Ausrüstung und Material;
 - e. Versicherungen;
-- f. Haftung.[^114]
+- f. Haftung.[^130]
 
-###### Art. 48b[^115] Aus- und Weiterbildung militärischer Medizinalpersonen
+###### Art. 48b[^131] Aus-, Weiter- und Fortbildung sowie Forschung im militärischen Gesundheitswesen
 
-<sup>1</sup> Aus- und Weiterbildung der militärischen Medizinalpersonen sind, soweit sie nicht an einer Hochschule erfolgen, Sache des Bundes.
+<sup>1</sup> Aus-, Weiter- und Fortbildung von Personen mit einer Tätigkeit im militärischen Gesundheitswesen sind, soweit sie nicht an einer Hochschule erfolgen, Sache des Bundes.
 
-<sup>2</sup> Der Bund gewährleistet und koordiniert im Bereich der Militär- und Katastrophenmedizin die Aus- und Weiterbildung von Militärärztinnen und -ärzten und anderen Kaderpersonen der Gesundheitsberufe.
+<sup>2</sup>
 
-<sup>3</sup> Er führt zu diesem Zweck ein Kompetenzzentrum für Militär- und Katastrophenmedizin. Das Kompetenzzentrum ist eine Verwaltungseinheit des VBS. Es kann Dritte mit der Durchführung von Aus- und Weiterbildungsmassnahmen beauftragen.
+Der Bund hat insbesondere folgende Aufgaben:
 
-###### Art. 48c[^116] Aus- und Weiterbildung von Cyberspezialistinnen und Cyberspezialisten
+- a. Er gewährleistet und koordiniert im Bereich der Militär- und Katastrophenmedizin die Aus-, Weiter- und Fortbildung von Personen mit einer Tätigkeit im militärischen Gesundheitswesen.
+- b. Er fördert und steuert die Forschung im Bereich der Militär- und Katastrophenmedizin.
+
+<sup>3</sup> Er führt zu diesem Zweck ein Kompetenzzentrum für Militär- und Katastrophenmedizin. Das Kompetenzzentrum ist eine Verwaltungseinheit des VBS. Es kann Dritte mit der Durchführung von Aus-, Weiter- und Fortbildungsmassnahmen sowie Forschungstätigkeiten, insbesondere im Bereich der Ressortforschung, beauftragen.
+
+###### Art. 48c[^132] Aus- und Weiterbildung von Cyberspezialistinnen und Cyberspezialisten
 
 <sup>1</sup> Das VBS ist für die Aus- und Weiterbildung der Angehörigen der Armee zuständig, die als Cyberspezialistinnen und Cyberspezialisten eingeteilt sind.
 
 <sup>2</sup> Es kann Dritte mit der Durchführung von Aus- und Weiterbildungsmassnahmen beauftragen.
 
-###### Art. 48d[^117] Militärische Mittel zur Verfügung ziviler oder ausserdienstlicher Tätigkeiten im Inland
+###### Art. 48d[^133] Militärische Mittel zur Verfügung ziviler oder ausserdienstlicher Tätigkeiten im Inland
 
 <sup>1</sup>
 
@@ -676,13 +758,13 @@ Die Armee und die Militärverwaltung des Bundes können zivilen Behörden und Dr
 - a. zivilen oder ausserdienstlichen Tätigkeiten von öffentlichem Interesse;
 - b. Anlässen oder Veranstaltungen von nationaler oder internationaler Bedeutung.
 
-<sup>2</sup> Zivile Behörden haben gegenüber anderen Gesuchstellern Vorrang.
+<sup>2</sup> Zivile Behörden haben gegenüber anderen Gesuchstellenden Vorrang.[^134]
 
 <sup>3</sup>
 
 Die militärischen Mittel dürfen nur zur Verfügung gestellt werden, wenn:
 
-- a. die Gesuchsteller die Tätigkeiten nachweisbar weder mit eigenen Mitteln noch mit Unterstützung des Zivilschutzes oder anerkannter militärischer Vereine oder Verbände durchführen können;
+- a.[^135] Gesuchstellende die Tätigkeiten nachweisbar weder mit eigenen Mitteln noch mit Unterstützung von anderen militärischen Vereinen oder Verbänden oder des Zivilschutzes durchführen können;
 - b. die dafür vorgesehenen Personen aufgrund ihrer Ausbildung und Ausrüstung geeignet sind, die geforderte Leistung zu erbringen; und
 - c. die erforderliche Sicherheit gewährleistet ist.
 
@@ -718,33 +800,33 @@ Der Bundesrat regelt das Verfahren und die Kostentragung. Er kann:
 
 ## 2. Kapitel: Grundausbildung
 
-###### Art. 49[^118] Rekrutenschule
+###### Art. 49[^136] Rekrutenschule
 
 <sup>1</sup> Militärdienstpflichtige absolvieren die Rekrutenschule frühestens ab Beginn des 19. Altersjahres und spätestens in dem Jahr, in dem sie das 25. Altersjahr vollenden. Der Zeitpunkt richtet sich nach dem Bedarf der Armee. Die Wünsche der Stellungspflichtigen werden so weit wie möglich berücksichtigt.
 
-<sup>2</sup> Rekrutierte, welche die Rekrutenschule am Ende des Jahres, in dem sie das 25. Altersjahr vollenden, nicht absolviert haben, werden aus der Militärdienstpflicht entlassen und der Schutzdienstpflicht unterstellt.[^119]
+<sup>2</sup> Rekrutierte, welche die Rekrutenschule am Ende des Jahres, in dem sie das 25. Altersjahr vollenden, nicht absolviert haben, werden aus der Militärdienstpflicht entlassen und der Schutzdienstpflicht unterstellt.[^137]
 
 <sup>3</sup> Der Bundesrat kann vorsehen, dass die Rekrutenschule auch noch später absolviert werden kann, sofern innerhalb der Altersgrenzen für die Militärdienstpflicht (Art. 13) die Ausbildungsdienstpflicht (Art. 42) noch erfüllt werden kann.
 
-<sup>4</sup> Die Rekrutenschule dauert 18 Wochen. Der Bundesrat kann für Formationen mit einem besonderen Ausbildungsbedürfnis eine um höchstens sechs Wochen kürzere oder längere Dauer vorsehen.
+<sup>4</sup> Die Rekrutenschule dauert 18 Wochen. Der Bundesrat kann für Formationen mit einem besonderen Ausbildungsbedürfnis eine kürzere oder längere Dauer vorsehen. Die Rekrutenschule dauert aber mindestens sechs Wochen.[^138]
 
-###### Art. 50 Fachkurse
+###### Art. 50[^139] Fachkurse
 
-Spezialisten und Spezialistinnen können nach der Rekrutenschule in Fachkursen weiter ausgebildet werden.
+Spezialistinnen und Spezialisten können nach der Rekrutenschule in Fachkursen weiter ausgebildet werden.
 
 ## 3. Kapitel: Ausbildungsdienste der Formationen
 
-###### Art. 51[^120] Wiederholungskurse
+###### Art. 51[^140] Wiederholungskurse
 
 <sup>1</sup> Die Militärdienstpflichtigen leisten jährlich Wiederholungskurse. Diese werden in der Regel in den Formationen geleistet, in denen die Pflichtigen eingeteilt sind.
 
-<sup>2</sup> Die Mannschaft leistet sechs dreiwöchige Wiederholungskurse.
+<sup>2</sup> Der Wiederholungskurs dauert für die Mannschaft längstens 19 Tage, für die anderen Militärdienstpflichtigen längstens 26 Tage.[^141]
 
 <sup>3</sup> Der Bundesrat legt Anzahl und Dauer der Wiederholungskurse für Militärdienstpflichtige mit Schlüsselfunktionen, Unteroffiziere, höhere Unteroffiziere und Offiziere fest. Er berücksichtigt dabei insbesondere die Ausbildungsbedürfnisse, die Einsatzbereitschaft und die verfügbaren Ressourcen.
 
 <sup>4</sup> Er kann bei besonderen Ausbildungsbedürfnissen kürzere Wiederholungskurse oder die tageweise Leistung des Wiederholungskurses vorsehen.
 
-###### Art. 52[^121]
+###### Art. 52[^142]
 
 ###### Art. 53 Vorbereitungs- und Entlassungsarbeiten
 
@@ -756,37 +838,37 @@ Spezialisten und Spezialistinnen können nach der Rekrutenschule in Fachkursen w
 
 Der Bundesrat kann für Angehörige der Armee mit bestimmten Funktionen besondere Ausbildungsdienste ausserhalb der Formation anordnen.
 
-## 3a. Kapitel:[^122] Erfüllung der Ausbildungsdienstpflicht ohne Unterbrechung
+## 3a. Kapitel:[^143] Erfüllung der Ausbildungsdienstpflicht ohne Unterbrechung
 
-###### Art. 54a
+###### Art. 54a[^144]
 
-<sup>1</sup> Der Militärdienstpflichtige kann seine Ausbildungsdienstpflicht freiwillig ohne Unterbrechung erfüllen. Die Anzahl der berücksichtigten Dienstpflichtigen richtet sich nach dem Bedarf der Armee.
+<sup>1</sup> Militärdienstpflichtige können ihre Ausbildungsdienstpflicht freiwillig ohne Unterbrechung erfüllen. Die Anzahl der berücksichtigten Dienstpflichtigen richtet sich nach dem Bedarf der Armee.
 
-<sup>2</sup> Wer seine Ausbildungsdienstpflicht ohne Unterbrechung leistet (Durchdiener), absolviert die Rekrutenschule und leistet unmittelbar danach die restlichen Diensttage ohne Unterbrechung.[^123]
+<sup>2</sup> Wer die Ausbildungsdienstpflicht ohne Unterbrechung leistet (der oder die Durchdienende), absolviert die Rekrutenschule und leistet unmittelbar danach die restlichen Diensttage ohne Unterbrechung.
 
-<sup>3</sup> Der Anteil der Durchdiener an einem Rekrutenjahrgang darf 15 Prozent nicht übersteigen.[^124]
+<sup>3</sup> Der Anteil der Durchdienenden an einem Rekrutenjahrgang darf 15 Prozent nicht übersteigen.
 
-<sup>4</sup> Durchdiener, die ihre Ausbildungsdienstpflicht erfüllt haben, bleiben während vier Jahren in der Armee eingeteilt. Sie können bei Bedarf zu Einsätzen der Armee aufgeboten werden.[^125]
+<sup>4</sup> Durchdienende, die ihre Ausbildungsdienstpflicht erfüllt haben, bleiben während vier Jahren in der Armee eingeteilt. Sie können bei Bedarf zu Einsätzen der Armee aufgeboten werden.
 
-## 4. Kapitel: Ausbildung der Unteroffiziere, höheren Unteroffiziere und Offiziere[^126]
+## 4. Kapitel: Ausbildung der Unteroffiziere, höheren Unteroffiziere und Offiziere[^145]
 
-###### Art. 55[^127]
+###### Art. 55[^146]
 
 <sup>1</sup> Angehende Wachtmeister und Leutnants müssen eine auf ihre Aufgabe ausgerichtete Kaderausbildung bestehen.
 
-<sup>2</sup> Die neu ernannten Wachtmeister und Leutnants müssen einen Ausbildungsdienst in einer Rekrutenschule bestehen. Sie tragen die Ausbildungs- und Führungsverantwortung auf ihrer Stufe.
+<sup>2</sup> Nach der Beförderung müssen die Wachtmeister, Feldweibel, Hauptfeldweibel, Fouriere und Leutnants einen praktischen Dienst in einer Rekrutenschule bestehen, bei dem sie auf ihrer Stufe die Ausbildungs- und Führungsverantwortung tragen.[^147]
 
 <sup>3</sup>
 
 Der Bundesrat regelt:
 
-- a. welche weiteren Ausbildungsdienste für einen höheren Grad, eine neue Funktion oder eine Umschulung zu bestehen sind;
-- b.[^128] welche besonderen Dienste Unteroffiziere, höhere Unteroffiziere und Offiziere zu leisten haben;
+- a.[^148] welche weiteren Ausbildungsdienste für eine Gradänderung, eine Änderung der Funktion oder eine Umschulung zu bestehen sind;
+- b.[^149] welche besonderen Dienste Unteroffiziere, höhere Unteroffiziere und Offiziere zu leisten haben;
 - c. die maximale Dauer der Kaderausbildung und der Ausbildungsdienste.
 
-<sup>4</sup> Er kann das VBS ermächtigen, die Einzelheiten zu den Ausbildungsdiensten wie Aufteilung, Teilnehmer und Zulassungsbedingungen zu regeln.
+<sup>4</sup> Er kann das VBS ermächtigen, die Einzelheiten zu den Ausbildungsdiensten wie Aufteilung, Teilnehmende und Zulassungsbedingungen zu regeln, und diese Kompetenz ganz oder teilweise an die Gruppe Verteidigung delegieren.[^150]
 
-###### Art. 56–58[^129]
+###### Art. 56–58[^151]
 
 ## 5. Kapitel: Dienst in Schulen und Kursen sowie in der Militärverwaltung
 
@@ -803,35 +885,35 @@ Ein zwingender Bedarf liegt vor, wenn:
 - a. die Militärverwaltung oder deren Betriebe eine ausserordentliche Mehrbelastung bewältigen müssen;
 - b. Arbeiten ein besonderes Fachwissen verlangen.
 
-<sup>4</sup> Dienste in der Militärverwaltung des Bundes oder der Kantone, die militärisches Personal oder Angestellte dieser Militärverwaltung im Rahmen des Arbeitsverhältnisses leisten, werden nicht besoldet und nicht angerechnet.[^130]
+<sup>4</sup> Dienste in der Militärverwaltung des Bundes oder der Kantone, die militärisches Personal oder Angestellte dieser Militärverwaltung im Rahmen des Arbeitsverhältnisses leisten, werden nicht besoldet und nicht angerechnet.[^152]
 
 ## 6. Kapitel: Verwendung ausserhalb der Truppe
 
-###### Art. 60 Nicht eingeteilte Angehörige der Armee[^131]
+###### Art. 60 Nicht eingeteilte Angehörige der Armee[^153]
 
-<sup>1</sup> Angehörige der Armee mit Ausnahme der Rekruten, die nicht in Formationen eingeteilt worden sind, stehen dem VBS zur Verfügung.[^132] Dies gilt in der Regel auch für die Angehörigen der Armee, die vom Assistenz- oder vom Aktivdienst dispensiert sind.
+<sup>1</sup> Angehörige der Armee mit Ausnahme der Rekruten, die nicht in Formationen eingeteilt worden sind, stehen dem VBS zur Verfügung.[^154] Dies gilt in der Regel auch für die Angehörigen der Armee, die vom Assistenz- oder vom Aktivdienst dispensiert sind.
 
 <sup>2</sup> Sie können zu Dienstleistungen in Schulen, Kursen und in der Militärverwaltung aufgeboten werden; ausgenommen sind die Auslandschweizer.
 
 <sup>3</sup> Der Bundesrat bezeichnet die Angehörigen der Armee, die nicht in eine Formation eingeteilt werden.
 
-###### Art. 61 Verwendung im Rahmen des Sicherheitsverbundes Schweiz[^133]
+###### Art. 61 Verwendung im Rahmen des Sicherheitsverbundes Schweiz[^155]
 
-<sup>1</sup> Angehörige der Armee können bei Bedarf dem Zivilschutz, den zivilen Führungsorganen des Sicherheitsverbundes Schweiz oder den Stützpunkt-Feuerwehren für eine Führungs- oder Spezialistenfunktion zur Verfügung gestellt werden, soweit die Bedürfnisse der Armee dies zulassen.[^134]
+<sup>1</sup> Angehörige der Armee können bei Bedarf dem Zivilschutz, den zivilen Führungsorganen des Sicherheitsverbundes Schweiz oder den Stützpunkt-Feuerwehren für eine Führungs- oder Spezialistenfunktion zur Verfügung gestellt werden, soweit die Bedürfnisse der Armee dies zulassen.[^156]
 
 <sup>2</sup> Während der Dauer dieser Verwendung leisten sie keinen Militärdienst.
 
-<sup>3</sup> Der Bundesrat kann Angehörige der Armee zivilen Behörden auf Dauer zur Koordination zur Verfügung stellen, damit die Armee Unterstützungsaufgaben rasch und wirksam erfüllen kann.[^135]
+<sup>3</sup> Der Bundesrat kann Angehörige der Armee zivilen Behörden auf Dauer zur Koordination zur Verfügung stellen, damit die Armee Unterstützungsaufgaben rasch und wirksam erfüllen kann.[^157]
 
 ## 7. Kapitel: Ausserdienstliche Tätigkeiten
 
 ###### Art. 62 Unterstützung des Bundes
 
-<sup>1</sup> Der Bund unterstützt die Tätigkeiten der anerkannten militärischen Verbände und Vereine für die vor- und ausserdienstliche Aus- und Weiterbildung zum Nutzen der Armee.[^136]
+<sup>1</sup> Der Bund unterstützt die Tätigkeiten der anerkannten militärischen Verbände und Vereine für die vor- und ausserdienstliche Aus- und Weiterbildung zum Nutzen der Armee.[^158]
 
 <sup>2</sup> Er unterstützt die anerkannten Schiessvereine für die mit Ordonnanzwaffen und mit Ordonnanzmunition durchgeführten Schiessübungen.
 
-<sup>3</sup> Der Bundesrat regelt die Voraussetzungen für die Anerkennung nach den Absätzen 1 und 2. Er bezeichnet weitere Tätigkeiten, die der Bund unterstützt.[^137]
+<sup>3</sup> Der Bundesrat regelt die Voraussetzungen für die Anerkennung nach den Absätzen 1 und 2. Er bezeichnet weitere Tätigkeiten, die der Bund unterstützt.[^159]
 
 <sup>4</sup> Der Bund führt Ausbildungskurse durch.
 
@@ -841,7 +923,7 @@ Ein zwingender Bedarf liegt vor, wenn:
 
 Während der Dauer der Militärdienstpflicht müssen die folgenden Angehörigen der Armee jährlich ausserdienstliche Schiessübungen bestehen:
 
-- a.[^138] höhere Unteroffiziere, Unteroffiziere, Gefreite und Soldaten, die mit dem Sturmgewehr ausgerüstet sind;
+- a.[^160] höhere Unteroffiziere, Unteroffiziere, Gefreite und Soldaten, die mit dem Sturmgewehr ausgerüstet sind;
 - b. Subalternoffiziere, die einer Truppengattung oder einem Dienstzweig angehören, welche mit dem Sturmgewehr ausgerüstet sind.
 
 <sup>2</sup> Diese Schiessübungen werden von Schiessvereinen organisiert und sind für die Schützen kostenlos.
@@ -850,7 +932,7 @@ Während der Dauer der Militärdienstpflicht müssen die folgenden Angehörigen 
 
 <sup>4</sup> Er kann die Dauer der Schiesspflicht anders regeln und Ausnahmen von der Schiesspflicht vorsehen.
 
-<sup>5</sup> Wer der Schiesspflicht nicht nachkommt oder die vorgeschriebene Mindestleistung nicht erreicht, muss einen Schiesskurs ohne Sold absolvieren.[^139]
+<sup>5</sup> Wer der Schiesspflicht nicht nachkommt oder die vorgeschriebene Mindestleistung nicht erreicht, muss einen Schiesskurs ohne Sold absolvieren.[^161]
 
 <sup>6</sup> Der Bund entschädigt die anerkannten Verbände und Vereine für die Organisation und die Durchführung der Bundesübungen.
 
@@ -862,15 +944,23 @@ Während der Dauer der Militärdienstpflicht müssen die folgenden Angehörigen 
 
 <sup>2</sup> Das VBS kann vordienstliche Ausbildungskurse durchführen oder andere Organisationen damit beauftragen. Diese Kurse sind freiwillig. Das Bestehen eines solchen Kurses kann für die Einteilung in Truppengattungen oder für die Übertragung von bestimmten Funktionen vorausgesetzt werden.
 
-# Fünfter Titel: Einsatz der Armee[^140]
+## 9. Kapitel:[^162] Informationsplattformen
 
-## 1. Kapitel: Allgemeine Bestimmungen[^141]
+###### Art. 64a
 
-###### Art. 65 Einsatzarten[^142]
+<sup>1</sup> Die Armee und die Militärverwaltung können für den persönlichen, nicht öffentlichen Austausch von Informationen und Dokumenten elektronische Plattformen betreiben.
+
+<sup>2</sup> Sie können für die Öffentlichkeit bestimmte Informationen und Dokumente digital über beliebige Informationskanäle zugänglich machen. Sie können dafür Dritte beiziehen und im Rahmen der bewilligten Kredite entschädigen.
+
+# Fünfter Titel: Einsatz der Armee[^163]
+
+## 1. Kapitel: Allgemeine Bestimmungen[^164]
+
+###### Art. 65 Einsatzarten[^165]
 
 Die Armee wird für Friedensförderungsdienst, Assistenzdienst und Aktivdienst eingesetzt.
 
-###### Art. 65a[^143] Anrechnung von Friedensförderungs- und Assistenzdienst<br>an die Ausbildungsdienstpflicht
+###### Art. 65a[^166] Anrechnung von Friedensförderungs- und Assistenzdienst<br>an die Ausbildungsdienstpflicht
 
 <sup>1</sup> Einsätze im Friedensförderungsdienst und im Assistenzdienst werden besoldet und an die Ausbildungsdienstpflicht angerechnet.
 
@@ -878,11 +968,11 @@ Die Armee wird für Friedensförderungsdienst, Assistenzdienst und Aktivdienst e
 
 <sup>3</sup> Bei einem grösseren Truppenaufgebot oder bei länger dauernden Einsätzen kann der Bundesrat anordnen, dass der Assistenzdienst nicht oder nur teilweise an die Ausbildungsdienstpflicht angerechnet wird.
 
-###### Art. 65b[^144] Milizformationen mit hoher Bereitschaft
+###### Art. 65b[^167] Milizformationen mit hoher Bereitschaft
 
 Der Bundesrat kann für Milizformationen, die besonders rasch für Einsätze zur Verfügung stehen müssen, eine erhöhte Bereitschaft vorsehen.
 
-###### Art. 65c[^145] Einsatz von Angestellten der Militärverwaltung des Bundes
+###### Art. 65c[^168] Einsatz von Angestellten der Militärverwaltung des Bundes
 
 <sup>1</sup> Das VBS kann für Angestellte der Militärverwaltung des Bundes, die für einen Einsatz der Armee unentbehrliche Leistungen erbringen, den militärischen Einsatz anordnen.
 
@@ -892,33 +982,33 @@ Der Bundesrat kann für Milizformationen, die besonders rasch für Einsätze zur
 
 ## 2. Kapitel: Friedensförderungsdienst
 
-###### Art. 66[^146] Voraussetzungen
+###### Art. 66[^169] Voraussetzungen
 
 <sup>1</sup> Einsätze zur Friedensförderung können auf der Grundlage eines UNO- oder OSZE-Mandates angeordnet werden. Sie müssen den Grundsätzen der schweizerischen Aussen- und Sicherheitspolitik entsprechen.
 
 <sup>2</sup> Friedensförderungsdienst wird von schweizerischen Personen oder Truppen geleistet, die eigens dafür ausgebildet sind.
 
-<sup>3</sup> Die Anmeldung für die Teilnahme an einem Einsatz für Friedensförderung ist freiwillig.[^147]
+<sup>3</sup> Die Anmeldung für die Teilnahme an einem Einsatz für Friedensförderung ist freiwillig.[^170]
 
-###### Art. 66a[^148] Bewaffnung, Einsatz
+###### Art. 66a[^171] Bewaffnung, Einsatz
 
 <sup>1</sup> Der Bundesrat bestimmt im Einzelfall die Bewaffnung, die für den Schutz der durch die Schweiz eingesetzten Personen und Truppen sowie für die Erfüllung ihres Auftrages erforderlich ist.
 
 <sup>2</sup> Die Teilnahme an Kampfhandlungen zur Friedenserzwingung ist ausgeschlossen.
 
-###### Art. 66b[^149] Zuständigkeiten
+###### Art. 66b[^172] Zuständigkeiten
 
 <sup>1</sup> Zuständig für die Anordnung eines Einsatzes ist der Bundesrat.
 
 <sup>2</sup> Der Bundesrat kann die für die Durchführung des Einsatzes notwendigen internationalen Abkommen abschliessen.
 
-<sup>3</sup> Soll der Einsatz bewaffnet erfolgen, so konsultiert der Bundesrat vorgängig die Aussenpolitischen und die Sicherheitspolitischen Kommissionen beider Räte.
+<sup>3</sup> Der Einsatz bewaffneter Angehöriger der Armee unterliegt der vorgängigen Genehmigung durch die Bundesversammlung. In dringenden Fällen kann der Bundesrat die Genehmigung der Bundesversammlung nachträglich einholen.[^173]
 
-<sup>4</sup> Werden für einen bewaffneten Einsatz mehr als 100 Angehörige der Armee eingesetzt oder dauert dieser länger als drei Wochen, so muss die Bundesversammlung den Einsatz genehmigen. In dringenden Fällen kann der Bundesrat die Genehmigung der Bundesversammlung nachträglich einholen.
+<sup>4</sup> Über den Einsatz und die Bewaffnung von höchstens 18 Angehörigen der Armee pro Mission zum Selbstschutz, zur Notwehr und zur Notwehrhilfe entscheidet der Bundesrat selbstständig.[^174]
 
 ## 3. Kapitel: Assistenzdienst
 
-###### Art. 67[^150] Assistenzdienst zur Unterstützung ziviler Behörden
+###### Art. 67[^175] Assistenzdienst zur Unterstützung ziviler Behörden
 
 <sup>1</sup>
 
@@ -945,14 +1035,15 @@ Die Unterstützung erfolgt auf Gesuch der betroffenen Behörden von Bund oder Ka
 
 Zur Erhöhung der Bereitschaft der Armee können militärische Führungsstäbe oder Truppen aufgeboten werden.
 
-###### Art. 69[^151] Assistenzdienst im Ausland
+###### Art. 69[^176] Assistenzdienst im Ausland
 
 <sup>1</sup>
 
 Im Ausland wird Assistenzdienst geleistet zur Unterstützung ziviler Behörden:
 
 - a. beim Schutz von Personen und besonders schutzwürdigen Sachen, soweit schweizerische Interessen zu wahren sind;
-- b. bei der Unterstützung humanitärer Hilfeleistungen, auf Ersuchen des betroffenen Staates oder einer internationalen Organisation.
+- b. bei der Unterstützung humanitärer Hilfeleistungen, auf Ersuchen des betroffenen Staates oder einer internationalen Organisation;
+- c.[^177] bei Friedensprozessen von Schweizer Behörden sowie von internationalen und regionalen Organisationen, sofern der Gaststaat und die Konfliktparteien zustimmen.
 
 <sup>2</sup> Der Assistenzdienst im Ausland ist freiwillig. Zur Unterstützung humanitärer Hilfeleistungen im grenznahen Raum kann er obligatorisch erklärt werden.
 
@@ -968,11 +1059,11 @@ Zuständig für das Aufgebot und die Zuweisung an die zivilen Behörden sind:
 
 - a. der Bundesrat;
 - b. das VBS bei Katastrophen im Inland;
-- c.[^152] das VBS auf Antrag des Eidgenössischen Departements für auswärtige Angelegenheiten bei Katastrophen im Ausland, die einen dringlichen Einsatz erfordern; das VBS kann höchstens 100 unbewaffnete Angehörige der Armee aufbieten; es informiert umgehend den Bundesrat.
+- c.[^178] das VBS auf Antrag des Eidgenössischen Departements für auswärtige Angelegenheiten bei Katastrophen im Ausland, die einen dringlichen Einsatz erfordern; das VBS kann höchstens 100 unbewaffnete Angehörige der Armee aufbieten; es informiert umgehend den Bundesrat.
 
 <sup>2</sup> Werden mehr als 2000 Angehörige der Armee aufgeboten oder dauert der Einsatz länger als drei Wochen, so muss die Bundesversammlung den Einsatz in der nächsten Session genehmigen. Ist der Einsatz vor der Session beendet, so erstattet der Bundesrat Bericht.
 
-<sup>3</sup> Der Bundesrat kann ohne Genehmigung der Bundesversammlung gleichzeitig höchstens zehn Angehörige der Armee für länger als drei Wochen dauernde Einsätze aufbieten. Er erstattet über diese Aufgebote jährlich Bericht an die Aussenpolitischen und die Sicherheitspolitischen Kommissionen.[^153]
+<sup>3</sup> Der Bundesrat kann ohne Genehmigung der Bundesversammlung gleichzeitig höchstens 36 bewaffnete Angehörige der Armee für länger als drei Wochen dauernde Einsätze aufbieten. Er erstattet über diese Aufgebote jährlich Bericht an die Aussenpolitischen und die Sicherheitspolitischen Kommissionen.[^179]
 
 ###### Art. 71 Auftrag und Führung
 
@@ -980,9 +1071,9 @@ Zuständig für das Aufgebot und die Zuweisung an die zivilen Behörden sind:
 
 <sup>2</sup> Der Bundesrat oder das VBS legt die Kommandostruktur fest.
 
-<sup>3</sup> Der Truppenkommandant führt die Truppe im Einsatz.
+<sup>3</sup> Die Truppenkommandantin oder der Truppenkommandant führt die Truppe im Einsatz.[^180]
 
-###### Art. 72[^154] Pflichten der Kantone, Gemeinden und Privatpersonen
+###### Art. 72[^181] Pflichten der Kantone, Gemeinden und Privatpersonen
 
 Der Bundesrat regelt die Pflichten der Kantone, Gemeinden und Privatpersonen bei einem Aufgebot zum Assistenzdienst.
 
@@ -997,9 +1088,9 @@ Für Assistenzdienste im Ausland, die Angestellte der Bundesverwaltung im Rahmen
 - a. Lohn, Zuschläge zum Lohn und Sozialleistungen;
 - b. Höchstarbeitszeit, Arbeitszeit, Ferien und Urlaub sowie Umfang und Ausgleich von Mehrarbeit und Überzeit;
 - c. Ausrüstung des Personals mit den Geräten, den Dienstkleidern und dem Material, die zur Erfüllung der Aufgaben erforderlich sind;
-- d. Ersatz der Auslagen und Vergütung für Inkonvenienzen.[^155]
+- d. Ersatz der Auslagen und Vergütung für Inkonvenienzen.[^182]
 
-<sup>3</sup> Der Beizug von Personal von ausserhalb der Bundesverwaltung wird vertraglich geregelt.[^156]
+<sup>3</sup> Der Beizug von Personal von ausserhalb der Bundesverwaltung wird vertraglich geregelt.[^183]
 
 ###### Art. 74 Requisition im Assistenzdienst
 
@@ -1033,23 +1124,23 @@ Aktivdienst wird geleistet, um:
 
 - a. die Schweiz und ihre Bevölkerung zu verteidigen (Landesverteidigungsdienst);
 - b. die zivilen Behörden bei der Abwehr von schwerwiegenden Bedrohungen der inneren Sicherheit zu unterstützen (Ordnungsdienst);
-- c.[^157] bei steigender Bedrohung den Ausbildungsstand der Armee zu erhöhen.
+- c.[^184] bei steigender Bedrohung den Ausbildungsstand der Armee zu erhöhen.
 
 <sup>2</sup> Während des Aktivdienstes können Truppen auch Aufgaben des Assistenzdienstes und des Friedensförderungsdienstes wahrnehmen.
 
 ###### Art. 77 Zuständigkeit
 
-<sup>1</sup> Die Bundesversammlung ordnet den Aktivdienst an und bietet die Armee oder Teile davon auf.[^158]
+<sup>1</sup> Die Bundesversammlung ordnet den Aktivdienst an und bietet die Armee oder Teile davon auf.[^185]
 
 <sup>2</sup> Sie kann den Bundesrat ermächtigen, im Rahmen einer festgelegten Höchstgrenze zusätzliche Truppen aufzubieten und Wiederaufgebote anzuordnen.
 
-<sup>3</sup> Sind die Räte nicht versammelt, so kann der Bundesrat in dringlichen Fällen den Aktivdienst anordnen. Bietet er mehr als 4000 Angehörige der Armee auf oder dauert der Einsatz voraussichtlich länger als drei Wochen, so verlangt er die unverzügliche Einberufung der Bundesversammlung; diese entscheidet über die Aufrechterhaltung der Massnahme.[^159]
+<sup>3</sup> Sind die Räte nicht versammelt, so kann der Bundesrat in dringlichen Fällen den Aktivdienst anordnen. Bietet er mehr als 4000 Angehörige der Armee auf oder dauert der Einsatz voraussichtlich länger als drei Wochen, so verlangt er die unverzügliche Einberufung der Bundesversammlung; diese entscheidet über die Aufrechterhaltung der Massnahme.[^186]
 
-<sup>4</sup> Der Bundesrat kann die Pikettstellung von Truppen anordnen. Bei angeordneter Pikettstellung haben sich die betroffenen Angehörigen der Armee für die Erfüllung der Aufgaben bereitzuhalten, die ihnen zugewiesen sind.[^160]
+<sup>4</sup> Der Bundesrat kann die Pikettstellung von Truppen anordnen. Bei angeordneter Pikettstellung haben sich die betroffenen Angehörigen der Armee für die Erfüllung der Aufgaben bereitzuhalten, die ihnen zugewiesen sind.[^187]
 
 <sup>5</sup> Der Bundesrat entscheidet über die Entlassung von Truppen.
 
-<sup>6</sup> …[^161]
+<sup>6</sup> …[^188]
 
 ###### Art. 78 Vereidigung
 
@@ -1063,17 +1154,39 @@ Aktivdienst wird geleistet, um:
 
 <sup>2</sup> Er kann in einer schwerwiegenden Notlage als letztes Mittel alle Schweizer verpflichten, sich dem Land zur Verfügung zu stellen und, soweit es in ihren Kräften steht, zur Verteidigung des Landes beizutragen.
 
-###### Art. 80 Requisition und Unbrauchbarmachung
+###### Art. 80[^189] Nutzungseinschränkung und -verbot, Requisition und Unbrauchbarmachung: Pflichten
 
-<sup>1</sup> Bietet der Bund Truppen zum Aktivdienst auf, ist jedermann verpflichtet, für die Erfüllung der militärischen Aufträge sein bewegliches und unbewegliches Eigentum den Militärbehörden und der Truppe zur Verfügung zu stellen. Diese Pflicht gilt bereits für die notwendigen Vorbereitungen in Friedenszeiten.
+<sup>1</sup>
 
-<sup>2</sup> Militärbehörden und Truppe dürfen von der Requisition nur soweit Gebrauch machen, als es ihre Aufträge unbedingt erfordern und sie diese nicht mit eigenen Mitteln erfüllen können.
+Bietet der Bund die Armee oder Teile davon zum Aktivdienst auf, ist jede Person verpflichtet, der Militärverwaltung und der Armee für die Erfüllung der militärischen Aufträge folgende Requisitionsgüter zur Verfügung zu stellen, die Einschränkung oder das Verbot von deren Nutzung oder deren Unbrauchbarmachung zu dulden:
 
-<sup>3</sup> Der Bund leistet für Gebrauch, Wertverminderung und Verlust des Eigentums angemessene Entschädigung.
+- a. bewegliches und unbewegliches Eigentum;
+- b. Naturkräfte, soweit sie beherrschbar sind, wie etwa Strom;
+- c. Daten;
+- d. Funkfrequenzen;
+- e. Immaterialgüter;
+- f. Arbeits- und Dienstleistungen.
 
-<sup>4</sup> Alle Verfügungen und Befehle, welche die zuständigen Organe im Zusammenhang mit der Requisition erlassen, sind endgültig und sofort vollstreckbar. Betrifft eine Verfügung jedoch Ansprüche vermögensrechtlicher Art, so kann bei der Gruppe Verteidigung des VBS dagegen Beschwerde erhoben werden.[^162]
+<sup>2</sup> Diese Pflichten gelten auch für die notwendigen Arbeiten zur Vorbereitung auf einen angeordneten Aktivdienst.
 
-<sup>5</sup> Der Bundesrat kann im Aktivdienst die Unbrauchbarmachung von Betrieben, Anlagen und Warenlagern anordnen.
+<sup>3</sup> Die Unbrauchbarmachung von Betrieben, Anlagen und Warenlagern bedarf der Genehmigung durch den Bundesrat.
+
+<sup>4</sup> Die Militärverwaltung und die Armee dürfen von den Verpflichtungen nach den Absätzen 1 und 2 nur soweit Gebrauch machen, als es ihre Aufträge unbedingt erfordern und sie diese nicht mit eigenen Mitteln erfüllen können.
+
+<sup>5</sup>
+
+Der Bund leistet angemessene Entschädigung für:
+
+- a. die Einschränkung oder das Verbot der Nutzung von Requisitionsgut;
+- b. den Gebrauch, die Wertverminderung, die Unbrauchbarmachung oder den Verlust von Requisitionsgut.
+
+<sup>6</sup> Der Bundesrat kann für Behörden und Organisationen, die für das Funktionieren der Wirtschaft und das Wohlergehen der Bevölkerung notwendig sind, Ausnahmen von den Pflichten nach den Absätzen 1 und 2 vorsehen.
+
+<sup>7</sup> Er bezeichnet die zuständigen Organe der Militärverwaltung und der Armee und legt ihre Aufgaben fest.
+
+###### Art. 80a[^190] Nutzungseinschränkung und -verbot, Requisition und Unbrauchbarmachung: Verfügung und Beschwerde
+
+Nutzungseinschränkung und -verbot, Requisition sowie Unbrauchbarmachung werden durch die zuständigen Organe der Militärverwaltung und der Armee verfügt. Das Verfahren richtet sich nach dem Verwaltungsverfahrensgesetz[^191].
 
 ###### Art. 81 Militärischer Betrieb
 
@@ -1081,10 +1194,11 @@ Aktivdienst wird geleistet, um:
 
 Der Bundesrat kann im Aktivdienst den militärischen Betrieb anordnen für:
 
-- a. die mit öffentlichen Aufgaben betrauten privaten Unternehmen, mit Ausnahme der vom Bund konzessionierten Transportunternehmen;
-- b. die militärischen Anstalten und Betriebe.
+- a.[^192] die mit öffentlichen Aufgaben betrauten privaten Unternehmen;
+- b. die militärischen Anstalten und Betriebe;
+- c.[^193] Betriebe der kritischen Infrastruktur im Sinne von Artikel 74*b* Absatz 1 Buchstaben d, g, h, j, k, p–r, t und u des Informationssicherheitsgesetzes vom 18. Dezember 2020[^194].
 
-<sup>2</sup> Im militärischen Betrieb verfügen die Militärbehörden über das Personal und das Material der Unternehmen.[^163]
+<sup>2</sup> Im militärischen Betrieb verfügt die Militärverwaltung über das Personal, die Infrastruktur und das Material der Unternehmen.[^195]
 
 <sup>3</sup> Die Militärbehörden können anordnen, dass neue Einrichtungen erstellt oder bestehende zerstört werden.
 
@@ -1092,27 +1206,31 @@ Der Bundesrat kann im Aktivdienst den militärischen Betrieb anordnen für:
 
 <sup>5</sup> Der Bund leistet den Unternehmen für den Schaden, der ihnen aus dem militärischen Betrieb entsteht, angemessene Entschädigung.
 
-###### Art. 82[^164]
+<sup>6</sup> Der Bundesrat kann für Behörden und Organisationen, die für das Funktionieren der Wirtschaft und das Wohlergehen der Bevölkerung notwendig sind, Ausnahmen von den Pflichten nach den Absätzen 1 und 2 vorsehen.[^196]
+
+<sup>7</sup> Er bezeichnet die zuständigen Organe der Militärverwaltung und der Armee und legt ihre Aufgaben fest.[^197]
+
+###### Art. 82[^198]
 
 ###### Art. 83 Ordnungsdienst
 
 <sup>1</sup> Truppen können für den Ordnungsdienst eingesetzt werden, wenn die Mittel der zivilen Behörden zur Abwehr schwerwiegender Bedrohungen der inneren Sicherheit nicht mehr ausreichen.
 
-<sup>2</sup> Der Ordnungsdienst wird von der Bundesversammlung oder in dringlichen Fällen vom Bundesrat nach Artikel 77 Absatz 3 angeordnet.[^165]
+<sup>2</sup> Der Ordnungsdienst wird von der Bundesversammlung oder in dringlichen Fällen vom Bundesrat nach Artikel 77 Absatz 3 angeordnet.[^199]
 
-<sup>3</sup> Die zivile Behörde bestimmt den Auftrag für den Einsatz nach Rücksprache mit dem VBS oder dem Oberbefehlshaber der Armee.[^166]
+<sup>3</sup> Die zivile Behörde bestimmt den Auftrag für den Einsatz nach Rücksprache mit dem VBS oder der Oberbefehlshaberin beziehungsweise dem Oberbefehlshaber der Armee.[^200]
 
-<sup>4</sup> …[^167]
+<sup>4</sup> …[^201]
 
 <sup>5</sup> Die Kantone können beantragen, dass der Bund Truppen zum Ordnungsdienst aufbietet.
 
-<sup>6</sup> Im Landesverteidigungsdienst sorgt der Bund für die Wahrung der inneren Sicherheit, soweit dafür Truppen eingesetzt werden müssen. Der Bundesrat erteilt dem Oberbefehlshaber der Armee die erforderlichen Weisungen.
+<sup>6</sup> Im Landesverteidigungsdienst sorgt der Bund für die Wahrung der inneren Sicherheit, soweit dafür Truppen eingesetzt werden müssen. Der Bundesrat erteilt der Oberbefehlshaberin oder dem Oberbefehlshaber der Armee die erforderlichen Weisungen.[^202]
 
 ### 2. Abschnitt: Oberbefehl
 
-###### Art. 84 General
+###### Art. 84[^203] General
 
-Der General ist der Oberbefehlshaber der Armee.
+Der General ist der Oberbefehlshaber oder die Oberbefehlshaberin der Armee.
 
 ###### Art. 85 Wahl; Stellvertretung
 
@@ -1120,7 +1238,7 @@ Der General ist der Oberbefehlshaber der Armee.
 
 <sup>2</sup> Bis zur Wahl des Generals regelt der Bundesrat den Oberbefehl.
 
-<sup>3</sup> Der Bundesrat bestimmt auf Antrag des Generals dessen Stellvertreter.[^168]
+<sup>3</sup> Der Bundesrat bestimmt auf Antrag des Generals dessen Stellvertreterin oder Stellvertreter.[^204]
 
 ###### Art. 86 Oberste Leitung; Auftrag des Generals
 
@@ -1142,7 +1260,7 @@ Der Bundesrat hört den General zu Entscheiden an, welche die Landesverteidigung
 
 <sup>1</sup> Der General kann Kommandos übertragen und entziehen.
 
-<sup>2</sup> Der Bundesrat regelt die personalrechtliche Stellung der Betroffenen.[^169] Er ist dabei, unter Vorbehalt der vermögensrechtlichen Ansprüche, nicht an die personalrechtlichen Bestimmungen gebunden.
+<sup>2</sup> Der Bundesrat regelt die personalrechtliche Stellung der Betroffenen.[^205] Er ist dabei, unter Vorbehalt der vermögensrechtlichen Ansprüche, nicht an die personalrechtlichen Bestimmungen gebunden.
 
 ###### Art. 90 Unterstellung von Verwaltungseinheiten
 
@@ -1152,11 +1270,11 @@ Der Bundesrat bestimmt die Verwaltungseinheiten, die nach der Wahl des Generals 
 
 In einer schwerwiegenden Notlage kann der Bundesrat anordnen, dass der General über weitere personelle und materielle Mittel des Landes verfügt, die er zur Erfüllung seines Auftrags benötigt, soweit sie nicht durch Gesetz ausgenommen sind.
 
-# 5a. Titel: Polizeibefugnisse[^170]
+# 5a. Titel: Polizeibefugnisse[^206]
 
-###### Art. 92[^171] Grundsätze
+###### Art. 92[^207] Grundsätze
 
-<sup>1</sup> Die Angehörigen der Armee, die im Inland Assistenzdienst oder Spontanhilfe für die zivilen Polizeiorgane oder für das Grenzwachtkorps leisten, sind zur Anwendung polizeilichen Zwangs und polizeilicher Massnahmen nach dem Zwangsanwendungsgesetz vom 20. März 2008[^172] (ZAG) berechtigt, soweit dies zur Erfüllung ihrer Aufgaben erforderlich ist.
+<sup>1</sup> Die Angehörigen der Armee, die im Inland Assistenzdienst oder Spontanhilfe für die zivilen Polizeiorgane oder für das Grenzwachtkorps leisten, sind zur Anwendung polizeilichen Zwangs und polizeilicher Massnahmen nach dem Zwangsanwendungsgesetz vom 20. März 2008[^208] (ZAG) berechtigt, soweit dies zur Erfüllung ihrer Aufgaben erforderlich ist.
 
 <sup>2</sup>
 
@@ -1179,7 +1297,7 @@ Der Bundesrat regelt unter Berücksichtigung der Art der Aufgaben und des Ausbil
 - a. die Ausübung der Polizeibefugnisse und den Waffengebrauch durch Angehörige der Armee nach Absatz 2;
 - b. die Aufgaben, zu deren Erfüllung die Angestellten der Militärverwaltung des Bundes bewaffnet werden dürfen.
 
-###### Art. 92a[^173] Waffeneinsatz gegen Luftfahrzeuge
+###### Art. 92a[^209] Waffeneinsatz gegen Luftfahrzeuge
 
 <sup>1</sup> Ein Waffeneinsatz gegen Luftfahrzeuge ist nur zulässig, wenn andere verfügbare Mittel nicht ausreichen.
 
@@ -1189,7 +1307,7 @@ Der Bundesrat regelt unter Berücksichtigung der Art der Aufgaben und des Ausbil
 
 <sup>4</sup> Gegen Staatsluftfahrzeuge, namentlich Militärluftfahrzeuge, die ohne Bewilligung oder unter Missachtung der Bewilligungsauflagen den schweizerischen Luftraum benützen, dürfen Waffen eingesetzt werden, wenn die Luftfahrzeuge den luftpolizeilichen Anordnungen nicht Folge leisten.
 
-<sup>5</sup> Die Vorsteherin oder der Vorsteher des VBS ordnet den Waffeneinsatz an. Sie oder er kann die Kompetenz für den Waffeneinsatz an den Kommandanten der Luftwaffe delegieren.
+<sup>5</sup> Die Vorsteherin oder der Vorsteher des VBS ordnet den Waffeneinsatz an. Sie oder er kann die Kompetenz für den Waffeneinsatz an die Kommandantin oder den Kommandanten der Luftwaffe delegieren.[^210]
 
 <sup>6</sup> Vorbehalten bleiben Waffeneinsätze bei Notstand oder Notwehr.
 
@@ -1197,15 +1315,15 @@ Der Bundesrat regelt unter Berücksichtigung der Art der Aufgaben und des Ausbil
 
 # Sechster Titel: Organisation der Armee
 
-## 1. Kapitel: Grundsätze[^174]
+## 1. Kapitel: Grundsätze[^211]
 
-###### Art. 93[^175] Ziel und Zuständigkeit
+###### Art. 93[^212] Ziel und Zuständigkeit
 
 <sup>1</sup> Die Armee ist so zu organisieren, auszurüsten und auszubilden, dass sie ihre Aufgaben zeitgerecht und vollumfänglich erfüllen kann.
 
 <sup>2</sup> Die Bundesversammlung erlässt die Grundsätze über die Organisation der Armee, legt die Gliederung der Armee fest und bestimmt die Truppengattungen, Berufsformationen und Dienstzweige. Sie kann ihre Befugnisse dem Bundesrat und dem VBS übertragen.
 
-###### Art. 94[^176] Milizprinzip
+###### Art. 94[^213] Milizprinzip
 
 <sup>1</sup>
 
@@ -1221,57 +1339,89 @@ Die Organisation der Armee nach dem Milizprinzip beruht auf:
 
 <sup>2</sup> Vom Grundsatz des Milizprinzips darf nur abgewichen werden, soweit dies gesetzlich vorgesehen und für die Aufgabenerfüllung der Armee zwingend notwendig ist.
 
-###### Art. 95[^177]
+###### Art. 95[^214]
 
-## 2. Kapitel: Militärische Informations- und Kommunikationstechnologie[^178]
+## 2. Kapitel: Militärische Informations- und Kommunikationstechnologie[^215]
 
-###### Art. 96[^179]
+###### Art. 96[^216]
 
 <sup>1</sup> Die Armee erstellt, betreibt und nutzt für die Erfüllung ihrer Aufgaben eigene, robuste und unabhängige Installationen und Systeme, die im Rahmen der Auftragserfüllung der Armee der Datenbearbeitung dienen (militärische Informations- und Kommunikationstechnologie).
 
 <sup>2</sup> Sie kann im Rahmen der Erstellung, des Betriebs und der Nutzung oder des Schutzes der militärischen Informations- und Kommunikationstechnologie mit zivilen Behörden zusammenarbeiten.
 
-###### Art. 97 und 98[^180]
+## 2a. Kapitel: Betriebskontinuität und Resilienz[^217]
 
-## 3. Kapitel: Nachrichtendienst und Militärische Sicherheit[^181]
+###### Art. 97[^218]
+
+<sup>1</sup> Zum Schutz der Lieferketten der Armee und der militärischen Informations- und Kommunikationstechnologie sowie zur Erhaltung der Betriebskontinuität und der Resilienz gegenüber Bedrohungen, insbesondere im Cyberbereich, können die Militärverwaltung und die Armee die Nutzung von Gütern nach Artikel 80 Absatz 1 Buchstaben a–c, e und f einschränken oder verbieten oder solche Güter requirieren.
+
+<sup>2</sup> Massnahmen nach Absatz 1 bedürfen der Genehmigung durch den Bundesrat.
+
+<sup>3</sup> Der Bund leistet für die Einschränkung oder das Verbot der Nutzung der Güter nach Artikel 80 Absatz 1 sowie deren Requisition angemessene Entschädigung.
+
+<sup>4</sup> Nutzungseinschränkungen und -verbote sowie Requisition werden durch die zuständigen Organe der Militärverwaltung und der Armee verfügt. Das Verfahren richtet sich nach dem Verwaltungsverfahrensgesetz[^219].
+
+<sup>5</sup> Der Bundesrat kann für Behörden und Organisationen, die für das Funktionieren der Wirtschaft und das Wohlergehen der Bevölkerung notwendig sind, Ausnahmen von den Pflichten nach Absatz 1 vorsehen.
+
+<sup>6</sup> Er bezeichnet die zuständigen Organe der Militärverwaltung und der Armee und legt ihre Aufgaben fest.
+
+## 2b. Kapitel: Kommissariatsdienst[^220]
+
+###### Art. 98[^221]
+
+<sup>1</sup> Der Kommissariatsdienst der Armee ist verantwortlich für die Versorgung der Angehörigen der Armee nach den Artikeln 29–29*e* sowie für das Rechnungs-, Betriebsstoff- und Transportwesen.
+
+<sup>2</sup>
+
+Für folgende Bereiche des Kommissariatsdienstes ist das Finanzhaushaltsgesetz vom 7. Oktober 2005[^222] (FHG) sinngemäss anwendbar:
+
+- a. Buchführung, interne Kontrolle und Kostentransparenz (Art. 38–40 FHG);
+- b. Rechnungslegung, Bilanzierung und Bewertung (Art. 47 und 48 FHG);
+- c. Aufgaben und Zuständigkeiten (56–60 FHG).
+
+<sup>3</sup> Die Eidgenössische Finanzkontrolle ist die Oberrevisionsstelle für das Rechnungswesen der Armee.
+
+<sup>4</sup> Sämtliche Forderungen auf Entschädigung aus Truppenunterkunft sowie Sold und Soldzulage verjähren mit dem Ablauf von fünf Jahren nach dem Ende des Dienstes und Wegzug der Truppe.
+
+## 3. Kapitel: Nachrichtendienst und Militärische Sicherheit[^223]
 
 ###### Art. 99 Nachrichtendienst
 
-<sup>1</sup> Der Nachrichtendienst der Armee (Nachrichtendienst) hat zur Aufgabe, für die Armee bedeutsame Informationen über das Ausland zu beschaffen und auszuwerten, insbesondere im Hinblick auf die Verteidigung des Landes, den Friedensförderungsdienst und den Assistenzdienst im Ausland.[^182] Bei Assistenzdiensteinsätzen im Inland tauscht er, unter der Führung der zuständigen zivilen Behörden, mit den am Einsatz beteiligten Stellen einsatzrelevante Informationen aus.[^183]
+<sup>1</sup> Der Nachrichtendienst der Armee (Nachrichtendienst) hat zur Aufgabe, für die Armee bedeutsame Informationen über das Ausland zu beschaffen und auszuwerten, insbesondere im Hinblick auf die Verteidigung des Landes, den Friedensförderungsdienst und den Assistenzdienst im Ausland.[^224] Bei Assistenzdiensteinsätzen im Inland tauscht er, unter der Führung der zuständigen zivilen Behörden, mit den am Einsatz beteiligten Stellen einsatzrelevante Informationen aus.[^225]
 
-<sup>1bis</sup> Zur Erfüllung seiner Aufgabe kann er sich der Funkaufklärung nach Artikel 38 des Nachrichtendienstgesetzes vom 25. September 2015[^184] (NDG) bedienen. Der Bundesrat regelt die Aufklärungsbereiche in einer Verordnung.[^185]
+<sup>1bis</sup> Zur Erfüllung seiner Aufgabe kann er sich der Funkaufklärung nach Artikel 38 des Nachrichtendienstgesetzes vom 25. September 2015[^226] (NDG) bedienen. Der Bundesrat regelt die Aufklärungsbereiche in einer Verordnung.[^227]
 
 <sup>1ter</sup>
 
 Er kann elektromagnetische Ausstrahlungen von Telekommunikationssystemen erfassen und auswerten:
 
 - a. um militärisch benutzte Frequenzen in der Schweiz zu überwachen und die Nutzung durch die Armee sicher zu stellen;
-- b. um in der Schweiz und im Ausland Informationen zur Luftverkehrssituation zu beschaffen.[^186]
+- b. um in der Schweiz und im Ausland Informationen zur Luftverkehrssituation zu beschaffen.[^228]
 
-<sup>1quater</sup> Er kann auch Fluggeräte und Satelliten einsetzen, um Vorgänge und Einrichtungen zu beobachten und die Beobachtungen aufzuzeichnen. Das Beobachten und Festhalten in Bild und Ton von Vorgängen und Einrichtungen, die der geschützten Privatsphäre zuzurechnen sind, ist nicht zulässig. Aufnahmen in Bild und Ton, die der geschützten Privatsphäre zuzurechnen sind, die aber aus technischen Gründen nicht verhindert werden können, sind umgehend zu vernichten.[^187]
+<sup>1quater</sup> Er kann auch Fluggeräte und Satelliten einsetzen, um Vorgänge und Einrichtungen zu beobachten und die Beobachtungen aufzuzeichnen. Das Beobachten und Festhalten in Bild und Ton von Vorgängen und Einrichtungen, die der geschützten Privatsphäre zuzurechnen sind, ist nicht zulässig. Aufnahmen in Bild und Ton, die der geschützten Privatsphäre zuzurechnen sind, die aber aus technischen Gründen nicht verhindert werden können, sind umgehend zu vernichten.[^229]
 
-<sup>2</sup> Er ist befugt, Personendaten, einschliesslich Personendaten, welche die Beurteilung des Grades der Gefährlichkeit einer Person erlauben, zu bearbeiten, unabhängig davon, ob es sich um besonders schützenswerte Personendaten handelt oder nicht, gegebenenfalls ohne Wissen der betroffenen Personen, soweit und solange es der Vollzug seiner Aufgaben erfordert.[^188] Er kann im Einzelfall Personendaten in Abweichung von den datenschutzrechtlichen Bestimmungen ins Ausland weitergeben.
+<sup>2</sup> Er ist befugt, Personendaten, einschliesslich Personendaten, welche die Beurteilung des Grades der Gefährlichkeit einer Person erlauben, zu bearbeiten, unabhängig davon, ob es sich um besonders schützenswerte Personendaten handelt oder nicht, gegebenenfalls ohne Wissen der betroffenen Personen, soweit und solange es der Vollzug seiner Aufgaben erfordert.[^230] Er kann im Einzelfall Personendaten in Abweichung von den datenschutzrechtlichen Bestimmungen ins Ausland weitergeben.
 
-<sup>2bis</sup> Er kann Informationen über Personen in der Schweiz, die bei Gelegenheit seiner Tätigkeit nach Absatz 1 anfallen und die für die Strafverfolgung von Bedeutung sein können, den Strafverfolgungsbehörden des Bundes weiterleiten. Der Bundesrat regelt die Einzelheiten.[^189]
+<sup>2bis</sup> Er kann Informationen über Personen in der Schweiz, die bei Gelegenheit seiner Tätigkeit nach Absatz 1 anfallen und die für die Strafverfolgung von Bedeutung sein können, den Strafverfolgungsbehörden des Bundes weiterleiten. Der Bundesrat regelt die Einzelheiten.[^231]
 
 <sup>3</sup>
 
 Der Bundesrat regelt:
 
 - a. die Aufgaben des Nachrichtendienstes im Einzelnen, dessen Organisation sowie den Datenschutz;
-- b.[^190] die Tätigkeit des Nachrichtendienstes im Friedensförderungs-, Assistenz- und Aktivdienst;
-- c.[^191] die Zusammenarbeit des Nachrichtendienstes mit interessierten Stellen von Bund und Kantonen;
-- d.[^192] die Ausnahmen von den Vorschriften über die Registrierung von Datenbearbeitungstätigkeiten, wenn diese die Informationsbeschaffung gefährden würden.
+- b.[^232] die Tätigkeit des Nachrichtendienstes im Friedensförderungs-, Assistenz- und Aktivdienst;
+- c.[^233] die Zusammenarbeit des Nachrichtendienstes mit interessierten Stellen von Bund und Kantonen;
+- d.[^234] die Ausnahmen von den Vorschriften über die Registrierung von Datenbearbeitungstätigkeiten, wenn diese die Informationsbeschaffung gefährden würden.
 
-<sup>3bis</sup> Der Bundesrat kann selbstständig völkerrechtliche Verträge über die internationale Zusammenarbeit im Bereich des Nachrichtendienstes der Armee betreffend den Informationsschutz oder die Beteiligung an internationalen militärischen Informationssystemen abschliessen.[^193]
+<sup>3bis</sup> Der Bundesrat kann selbstständig völkerrechtliche Verträge über die internationale Zusammenarbeit im Bereich des Nachrichtendienstes der Armee betreffend den Informationsschutz oder die Beteiligung an internationalen militärischen Informationssystemen abschliessen.[^235]
 
-<sup>4</sup> Der Bundesrat regelt den Quellenschutz entsprechend den Schutzbedürfnissen der verschiedenen Quellen. Personen, die aufgrund ihrer Informationstätigkeit über das Ausland gefährdet sind, sind in jedem Fall zu schützen.[^194]
+<sup>4</sup> Der Bundesrat regelt den Quellenschutz entsprechend den Schutzbedürfnissen der verschiedenen Quellen. Personen, die aufgrund ihrer Informationstätigkeit über das Ausland gefährdet sind, sind in jedem Fall zu schützen.[^236]
 
-<sup>5</sup> Der Bundesrat regelt die Unterstellung des Nachrichtendienstes. Die Aufsicht über den Nachrichtendienst richtet sich nach Artikel 78 NDG.[^195]
+<sup>5</sup> Der Bundesrat regelt die Unterstellung des Nachrichtendienstes. Die Aufsicht über den Nachrichtendienst richtet sich nach Artikel 78 NDG.[^237]
 
-<sup>6</sup> Der Bundesrat legt jährlich die Zusammenarbeit des Nachrichtendienstes mit ausländischen Behörden fest; er genehmigt zwischenstaatliche Verwaltungsvereinbarungen des Nachrichtendienstes und sorgt dafür, dass solche Vereinbarungen erst nach erfolgter Genehmigung vollzogen werden dürfen.[^196]
+<sup>6</sup> Der Bundesrat legt jährlich die Zusammenarbeit des Nachrichtendienstes mit ausländischen Behörden fest; er genehmigt zwischenstaatliche Verwaltungsvereinbarungen des Nachrichtendienstes und sorgt dafür, dass solche Vereinbarungen erst nach erfolgter Genehmigung vollzogen werden dürfen.[^238]
 
-###### Art. 100[^197] Militärische Sicherheit
+###### Art. 100[^239] Militärische Sicherheit
 
 <sup>1</sup>
 
@@ -1292,10 +1442,10 @@ Die für die militärische Sicherheit zuständigen Stellen haben folgende Aufgab
 
 Die für die militärische Sicherheit zuständigen Stellen sind berechtigt:
 
-- a.[^198] Personendaten, einschliesslich Personendaten, welche die Beurteilung des Grades der Gefährlichkeit einer Person erlauben, zu bearbeiten, unabhängig davon, ob es sich um besonders schützenswerte Personendaten handelt oder nicht, soweit und solange es ihre Aufgaben erfordern;
-- b.[^199] Personendaten ins Ausland bekannt zu geben, sofern die Voraussetzungen der Artikel 16 und 17 des Datenschutzgesetzes vom 25. September 2020[^200] (DSG) erfüllt sind;
+- a.[^240] Personendaten, einschliesslich Personendaten, welche die Beurteilung des Grades der Gefährlichkeit einer Person erlauben, zu bearbeiten, unabhängig davon, ob es sich um besonders schützenswerte Personendaten handelt oder nicht, soweit und solange es ihre Aufgaben erfordern;
+- b.[^241] Personendaten ins Ausland bekannt zu geben, sofern die Voraussetzungen der Artikel 16 und 17 des Datenschutzgesetzes vom 25. September 2020[^242] (DSG) erfüllt sind;
 - c. bei der Aufgabenerfüllung angefallene Informationen über Personen in der Schweiz den Strafverfolgungsbehörden des Bundes weiterzugeben, soweit diese Informationen für die Strafverfolgung von Bedeutung sein können;
-- d. bei der Spontanhilfe zugunsten der zivilen Polizeiorgane und des Grenzwachtkorps polizeilichen Zwang und polizeiliche Massnahmen gegenüber Zivilpersonen nach dem Zwangsanwendungsgesetz vom 20. März 2008[^201] anzuwenden.
+- d. bei der Spontanhilfe zugunsten der zivilen Polizeiorgane und des Grenzwachtkorps polizeilichen Zwang und polizeiliche Massnahmen gegenüber Zivilpersonen nach dem Zwangsanwendungsgesetz vom 20. März 2008[^243] anzuwenden.
 
 <sup>4</sup>
 
@@ -1306,11 +1456,27 @@ Der Bundesrat regelt:
 - c.
   für den Fall des Assistenz- oder des Aktivdienstes:
   - 1. den Datenschutz und die Befugnis, Personendaten ohne Wissen der betroffenen Personen zu bearbeiten,
-  - 2.[^202] die Ausnahmen von der Pflicht, Verzeichnisse der Bearbeitungstätigkeiten beim Eidgenössischen Datenschutz- und Öffentlichkeitsbeauftragten zur Registrierung anzumelden (Art. 12 Abs. 4 DSG), wenn diese Registrierung die Informationsbeschaffung gefährden würde.
+  - 2.[^244] die Ausnahmen von der Pflicht, Verzeichnisse der Bearbeitungstätigkeiten beim Eidgenössischen Datenschutz- und Öffentlichkeitsbeauftragten zur Registrierung anzumelden (Art. 12 Abs. 4 DSG), wenn diese Registrierung die Informationsbeschaffung gefährden würde.
+
+###### Art. 100a[^245] Schutz militärischer Fernmeldeanlagen
+
+<sup>1</sup> Die Militärverwaltung und die Armee können zum Schutz von militärischen Fernmeldeanlagen ein nach dem Fernmeldegesetz vom 30. April 1997[^246] konformes Betriebsmittel oder eine konforme Fernmeldeanlage auf Kosten des Bundes ändern oder ersetzen, sofern die Konformität gewahrt bleibt.
+
+<sup>2</sup> Die Militärverwaltung und die Armee können zum gleichen Zweck und zur Wahrung der Sicherheit die zuständige zivile Behörde anweisen, die Nutzung von Fernmeldeanlagen und Betriebsmitteln örtlich und zeitlich begrenzt einzuschränken oder zu verbieten.
+
+<sup>3</sup> Massnahmen nach Absatz 2 bedürfen der Genehmigung durch den Bundesrat.
+
+<sup>4</sup> Der Bund leistet für die Änderung, den Ersatz, Einschränkung und Verbot angemessene Entschädigung.
+
+<sup>5</sup> Änderung, Ersatz, Einschränkung und Verbot werden durch die zuständigen Organe der Militärverwaltung und der Armee verfügt. Das Verfahren richtet sich nach dem Verwaltungsverfahrensgesetz[^247].
+
+<sup>6</sup> Der Bundesrat kann für Behörden und Organisationen, die für das Funktionieren der Wirtschaft und das Wohlergehen der Bevölkerung notwendig sind, Ausnahmen von den Pflichten nach den Absätzen 1 und 2 vorsehen.
+
+<sup>7</sup> Er bezeichnet die zuständigen Organe der Militärverwaltung und der Armee und legt ihre Aufgaben fest.
 
 ## 4. Kapitel: Berufsformationen
 
-###### Art. 101[^203]
+###### Art. 101[^248]
 
 <sup>1</sup>
 
@@ -1325,13 +1491,13 @@ Berufsformationen können zur Erfüllung der folgenden Aufgaben gebildet werden,
 
 <sup>3</sup> Sie werden als militärisches Personal angestellt.
 
-## 5. Kapitel: Grade und besondere Funktionen[^204]
+## 5. Kapitel: Grade und besondere Funktionen[^249]
 
-###### Art. 102[^205] Grade
+###### Art. 102[^250] Grade
 
 In der Armee gibt es folgende Grade:
 
-- a.[^206] Mannschaft: Rekrut, Soldat, Gefreiter;
+- a.[^251] Mannschaft: Rekrut, Soldat, Gefreiter;
 - b. Unteroffiziere: Korporal, Wachtmeister, Oberwachtmeister;
 - c. höhere Unteroffiziere: Feldweibel, Hauptfeldweibel, Fourier, Adjutantunteroffizier, Stabsadjutant, Hauptadjutant, Chefadjutant;
 - d.
@@ -1340,13 +1506,13 @@ In der Armee gibt es folgende Grade:
   - 2. Hauptmann,
   - 3. Stabsoffiziere: Major, Oberstleutnant, Oberst,
   - 4. höhere Stabsoffiziere: Brigadier, Divisionär, Korpskommandant,
-  - 5. Oberbefehlshaber der Armee: General.
+  - 5.[^252] Oberbefehlshaberin oder Oberbefehlshaber der Armee: General.
 
 ###### Art. 103 Beförderungen und Ernennungen
 
 <sup>1</sup> Beförderungen und Ernennungen werden nach Bedarf und Eignung vorgenommen. Der Bundesrat legt die Voraussetzungen und die Zuständigkeiten fest.
 
-<sup>2</sup> …[^207]
+<sup>2</sup> …[^253]
 
 <sup>3</sup>
 
@@ -1355,13 +1521,17 @@ Die zuständige Behörde kann für die Abklärung der Eignung eines Anwärters o
 - a. polizeiliche Berichte und militärische Führungsberichte verlangen;
 - b. in das Strafregister sowie in Straf- und Strafvollzugsakten Einsicht nehmen;
 - c. Auszüge aus dem Betreibungs- und Konkursregister verlangen sowie in Betreibungs- und Konkursakten Einsicht nehmen;
-- d. die Durchführung einer Personensicherheitsprüfung verlangen.[^208]
+- d. die Durchführung einer Personensicherheitsprüfung verlangen.[^254]
+
+<sup>3bis</sup> Bei Angehörigen der Armee, die nach einer Beförderung den praktischen Dienst nach Artikel 55 Absatz 2 nicht bestehen, wird die Beförderung rückgängig gemacht.[^255]
 
 <sup>4</sup> Beförderungen und Ernennungen, die diesem Gesetz oder seinen Ausführungsbestimmungen widersprechen, können für ungültig erklärt werden.
 
+<sup>5</sup> Angehörigen der Armee, die eine Funktion mit einem tieferen Grad ausüben wollen, kann auf Gesuch hin und nach Absolvierung der entsprechenden Ausbildung der tiefere Grad verliehen werden.[^256]
+
 ###### Art. 104 Fachoffiziere
 
-<sup>1</sup> Höhere Unteroffiziere, Unteroffiziere, Gefreite und Soldaten mit besonderen Kenntnissen können bei Bedarf mit Offiziersfunktionen betraut werden.[^209] Sie haben die damit verbundenen Dienste und die für die Funktionsausübung notwendigen Ausbildungsdienste ganz oder teilweise zu leisten.[^210]
+<sup>1</sup> Höhere Unteroffiziere, Unteroffiziere, Gefreite und Soldaten mit besonderen Kenntnissen können bei Bedarf mit Offiziersfunktionen betraut werden.[^257] Sie haben die damit verbundenen Dienste und die für die Funktionsausübung notwendigen Ausbildungsdienste ganz oder teilweise zu leisten.[^258]
 
 <sup>2</sup> Sie werden zum Fachoffizier ernannt und haben die gleichen Rechte und Pflichten wie die Offiziere in gleicher Funktion.
 
@@ -1369,36 +1539,47 @@ Die zuständige Behörde kann für die Abklärung der Eignung eines Anwärters o
 
 <sup>4</sup> Wird die Offiziersfunktion nicht mehr ausgeübt, so wird die Ernennung zum Fachoffizier in der Regel belassen. Der Bundesrat legt die Ausnahmen fest.
 
-###### Art. 104a[^211] Spezialistinnen und Spezialisten
+###### Art. 104a[^259] Spezialistinnen und Spezialisten
 
 <sup>1</sup> Angehörige der Armee, die aufgrund besonderer Kenntnisse, vor allem in den Bereichen Sicherheit und Technik, oder aufgrund ihrer beruflichen Tätigkeit für die Armee oder den Sicherheitsverbund Schweiz unentbehrliche Leistungen erbringen, können zu Spezialistinnen und Spezialisten ernannt und militärisch entsprechend eingeteilt werden.
 
 <sup>2</sup> Der Bundesrat bezeichnet und umschreibt die Funktionen im Einzelnen in einer Verordnung.
 
-# Siebter Titel: Armeematerial[^212]
+# Siebter Titel: Armeematerial[^260]
 
 ## 1. Kapitel: Allgemeine Bestimmungen
 
-###### Art. 105[^213] Armeematerial
+###### Art. 105[^261] Armeematerial
 
 Das Armeematerial umfasst:
 
 - a. die persönliche Ausrüstung;
 - b. das übrige Armeematerial.
 
-###### Art. 106[^214] Beschaffung
+###### Art. 106[^262] Beschaffung und Kompensationsgeschäfte[^263]
 
 <sup>1</sup> Der Bund beschafft das Armeematerial.
 
-<sup>2</sup> Er beschafft das Material möglichst aus schweizerischer Herkunft und unter Berücksichtigung aller Landesgegenden.[^215]
+<sup>2</sup> Er beschafft das Material möglichst aus schweizerischer Herkunft und unter Berücksichtigung aller Landesgegenden.[^264]
 
-###### Art. 106a[^216] Bewirtschaftung und Unterhalt
+<sup>3</sup>
+
+Der Bundesrat kann für die Beschaffung von Armeematerial im Ausland ab einem bestimmten Auftragswert eine Pflicht der Lieferanten zu Kompensationsgeschäften in der Schweiz vorsehen. Er beachtet dabei folgende Grundsätze:
+
+- a. Eine Pflicht zu Kompensationsgeschäften darf höchstens bis zum Vertragswert der Beschaffung bestehen.
+- b. Die Kompensationsgeschäfte erfolgen durch eine industrielle Zusammenarbeit des Lieferanten mit Forschungseinrichtungen und Unternehmen aus dem wehr- und sicherheitstechnischen Bereich im Inland; der Bundesrat bestimmt, welche zivilen Industriezweige ebenfalls für Kompensationsgeschäfte infrage kommen.
+- c. Das Ziel der Kompensationsgeschäfte ist die Förderung, die Erhaltung und der Aufbau von sicherheitsrelevanten Technologien, industriellen Kernfähigkeiten und Kapazitäten im Inland, die dem Schutz wesentlicher nationaler Sicherheitsinteressen dienen.
+- d. Bei den Kompensationsgeschäften werden alle Landesgegenden und die Besonderheiten des Rüstungsmarktes angemessen berücksichtigt.[^265]
+
+<sup>4</sup> Der Bundesrat regelt die Organisation, die Zuständigkeiten, den Mindestauftragswert, den zu kompensierenden Betrag und das Verfahren der Beschaffung von Armeematerial.[^266]
+
+###### Art. 106a[^267] Bewirtschaftung und Unterhalt
 
 <sup>1</sup> Der Bund sorgt für die Bewirtschaftung und den Unterhalt des Armeematerials.
 
 <sup>2</sup> Er kann die Kantone gegen Entschädigung mit der Bewirtschaftung und dem Unterhalt beauftragen.
 
-###### Art. 107[^217]
+###### Art. 107[^268]
 
 ###### Art. 108 Vorrat
 
@@ -1410,7 +1591,7 @@ Der Bund stellt einen angemessenen Vorrat an Versorgungsgütern bereit, damit di
 
 <sup>2</sup> Die Bundesversammlung setzt jeweils mit dem Voranschlag den Höchstbetrag fest, bis zu dem im Voranschlagsjahr Haltern von Armeetieren und armeetauglichen Fahrzeugen Beiträge zugesichert werden dürfen.
 
-###### Art. 109a[^218] Ausserdienststellung
+###### Art. 109a[^269] Ausserdienststellung
 
 <sup>1</sup> Das VBS besorgt die Ausserdienststellung von Armeematerial.
 
@@ -1418,9 +1599,9 @@ Der Bund stellt einen angemessenen Vorrat an Versorgungsgütern bereit, damit di
 
 <sup>3</sup> Es stellt als erhaltenswert eingestuftes Kulturgut der Armee sicher. Es kann die Bewahrung und Verwaltung solcher Kulturgüter ganz oder teilweise Dritten übertragen.
 
-<sup>4</sup> Der Bundesrat unterbreitet der Bundesversammlung mit einer Botschaft die Ausserdienststellung oder Liquidation von grossen Waffensystemen zur Genehmigung.[^219]
+<sup>4</sup> Der Bundesrat unterbreitet der Bundesversammlung mit einer Botschaft die Ausserdienststellung oder Liquidation von grossen Waffensystemen zur Genehmigung.[^270]
 
-###### Art. 109b[^220] Rüstungskooperation mit Partnerstaaten
+###### Art. 109b[^271] Rüstungskooperation mit Partnerstaaten
 
 <sup>1</sup> Der Bundesrat kann im Rahmen der schweizerischen Aussen- und Sicherheitspolitik internationale Abkommen über die Kooperation im Rüstungsbereich abschliessen.
 
@@ -1434,19 +1615,32 @@ Diese Abkommen können insbesondere folgende Gegenstände betreffen:
 - d. Bedingungen der projektspezifischen Zusammenarbeit mit der Industrie im Rüstungsbereich;
 - e. Festlegung von gemeinsamen Projekten in diesem Bereich.
 
+###### Art. 109c[^272] Forschung und Entwicklung
+
+<sup>1</sup>
+
+Das VBS kann zur Erfüllung seiner sicherheitspolitischen Aufgaben:
+
+- a. Forschungs- und Entwicklungsarbeiten sowie Technologiefolgeabschätzungen in Auftrag geben;
+- b. sich an bestehenden Förderprogrammen Dritter in den Bereichen Forschung und Innovation beteiligen;
+- c. eigene Forschungsprogramme durchführen;
+- d. projektspezifisch mit der Industrie und Hochschulen zusammenarbeiten.
+
+<sup>2</sup> Es kann an den Arbeiten nationaler oder internationaler Organisationen mitwirken und mit nationalen oder internationalen Partnern zusammenarbeiten.
+
 ## 2. Kapitel: Persönliche Ausrüstung
 
 ###### Art. 110 Grundsätze
 
 <sup>1</sup> Die Angehörigen der Armee werden vom Bund unentgeltlich ausgerüstet.
 
-<sup>2</sup> …[^221]
+<sup>2</sup> …[^273]
 
 <sup>3</sup> Der Bundesrat regelt Instandstellung, Ersatz und Hinterlegung der persönlichen Ausrüstung. Er bestimmt, wie weit sich die Angehörigen der Armee an den Kosten beteiligen müssen.
 
-<sup>4</sup> Er regelt die Abgabe der persönlichen Ausrüstung an Angehörige des Grenzwachtkorps. Die Artikel 112, 114 und 139 Absatz 2 gelten sinngemäss.[^222]
+<sup>4</sup> Er regelt die Abgabe der persönlichen Ausrüstung an Angehörige des Grenzwachtkorps. Die Artikel 112, 114 und 139 Absatz 2 gelten sinngemäss.[^274]
 
-###### Art. 111[^223]
+###### Art. 111[^275]
 
 ###### Art. 112 Aufbewahrung und Unterhalt
 
@@ -1454,26 +1648,27 @@ Diese Abkommen können insbesondere folgende Gegenstände betreffen:
 
 <sup>2</sup> Verletzen Angehörige der Armee diese Pflichten oder missbrauchen sie die Ausrüstung, so kann ihnen diese abgenommen werden.
 
-<sup>3</sup> Ehemalige Angehörige der Armee sind verpflichtet, die persönliche Ausrüstung bis zu deren Rückgabe sicher aufzubewahren und zu unterhalten.[^224]
+<sup>3</sup> Ehemalige Angehörige der Armee sind verpflichtet, die persönliche Ausrüstung bis zu deren Rückgabe sicher aufzubewahren und zu unterhalten sowie den Rückgabetermin wahrzunehmen.[^276]
 
-###### Art. 113[^225] Persönliche Waffe
+###### Art. 113[^277] Persönliche Waffe
 
 <sup>1</sup>
 
-Angehörigen der Armee darf keine persönliche Waffe abgegeben werden, wenn ernstzunehmende Anzeichen oder Hinweise bestehen, dass:
+Stellungspflichtige dürfen nicht rekrutiert werden und Angehörigen der Armee darf keine persönliche Waffe abgegeben werden, wenn ernstzunehmende Anzeichen oder Hinweise bestehen, dass:[^278]
 
 - a. sie sich selbst oder Dritte mit der persönlichen Waffe gefährden könnten;
 - b. sie oder Dritte die persönliche Waffe missbrauchen könnten.
 
-<sup>2</sup> Werden Anzeichen oder Hinweise nach Absatz 1 bekannt, nachdem die persönliche Waffe abgegeben wurde, so wird diese dem Angehörigen der Armee unverzüglich entzogen.
+<sup>2</sup> Werden Anzeichen oder Hinweise nach Absatz 1 bekannt, nachdem die persönliche Waffe abgegeben wurde, so wird diese dem betroffenen Angehörigen der Armee unverzüglich entzogen.[^279]
 
 <sup>3</sup>
 
 Das VBS prüft, ob Anzeichen oder Hinweise nach Absatz 1 bestehen:
 
-- a. vor der geplanten Abgabe der persönlichen Waffe;
+- a.[^280] an der Rekrutierung;
+- a<sup>bis</sup>.[^281] vor der geplanten Abgabe der persönlichen Waffe;
 - b. nachdem ein entsprechender Verdacht gemeldet wurde;
-- c. bevor dem Angehörigen der Armee die persönliche Waffe zu Eigentum überlassen wird.
+- c.[^282] bevor die persönliche Waffe zu Eigentum überlassen wird.
 
 <sup>4</sup>
 
@@ -1482,21 +1677,21 @@ Es kann dazu ohne Zustimmung der zu prüfenden Person:
 - a. polizeiliche Berichte und militärische Führungsberichte verlangen;
 - b. in das Strafregister sowie in Straf- und Strafvollzugsakten Einsicht nehmen;
 - c. Auszüge aus den Betreibungs- und Konkursregistern verlangen sowie in Betreibungs- und Konkursakten Einsicht nehmen;
-- d. die Beurteilung des Gefährdungs- oder Missbrauchpotenzials durch eine bundesinterne Prüfbehörde verlangen.
+- d.[^283] die Beurteilung des Gefährdungs- oder Missbrauchspotenzials durch eine bundesinterne Prüfbehörde verlangen.
 
 <sup>5</sup>
 
-Die bundesinterne Prüfbehörde kann zur Beurteilung des Gefährdungs- oder Missbrauchpotenzials:
+Die bundesinterne Prüfbehörde kann zur Beurteilung des Gefährdungs- oder Missbrauchspotenzials:[^284]
 
 - a. die Daten nach den Absätzen 3 Buchstabe b, 7 und 8 einholen;
 - b. Auszüge aus den Betreibungs- und Konkursregistern verlangen sowie in Betreibungs- und Konkursakten Einsicht nehmen;
-- c. Einsicht in das Strafregister, in das informatisierte Staatsschutz-Informationssystem und in den nationalen Polizeiindex nehmen;
-- d.[^226] bei den zuständigen Straf- und Strafvollzugsbehörden Auskünfte und Akten über laufende, abgeschlossene oder eingestellte Strafverfahren sowie Strafvollzüge einholen;
+- c.[^285] Einsicht in das Strafregister, in das Informationssystem INDEX NDB und in den nationalen Polizeiindex nehmen;
+- d.[^286] bei den zuständigen Straf- und Strafvollzugsbehörden Auskünfte und Akten über laufende, abgeschlossene oder eingestellte Strafverfahren sowie Strafvollzüge einholen;
 - e. die zu beurteilende Person und Dritte befragen, falls aufgrund der vorliegenden Daten ein Gefährdungs- oder Missbrauchspotenzial nicht eindeutig ausgeschlossen werden kann.
 
-<sup>6</sup> Das Verfahren richtet sich sinngemäss nach den Bestimmungen über die Grundsicherheitsprüfung nach Artikel 30 Buchstabe a ISG[^227]. Ist gleichzeitig aus anderen Gründen eine Grundsicherheitsprüfung durchzuführen, so werden die beiden Verfahren vereinigt.[^228]
+<sup>6</sup> Das Verfahren richtet sich sinngemäss nach den Bestimmungen über die Grundsicherheitsprüfung nach Artikel 30 Buchstabe a ISG[^287]. Ist gleichzeitig aus anderen Gründen eine Grundsicherheitsprüfung durchzuführen, so werden die beiden Verfahren vereinigt.[^288]
 
-<sup>7</sup> Behörden des Bundes, der Kantone und der Gemeinden, Ärztinnen und Ärzte, Seelsorgerinnen und Seelsorger, Psychologinnen und Psychologen, Sozialarbeiterinnen und Sozialarbeiter sowie Angehörige der Betreuungsdienste der Armee sind ohne Rücksicht auf die Bindung an das Amts- oder Berufsgeheimnis ermächtigt, Anzeichen oder Hinweise nach Absatz 1 oder einen entsprechenden Verdacht den zuständigen Stellen des VBS zu melden.[^229]
+<sup>7</sup> Behörden des Bundes, der Kantone und der Gemeinden, Ärztinnen und Ärzte, Seelsorgerinnen und Seelsorger, Psychologinnen und Psychologen, Sozialarbeiterinnen und Sozialarbeiter sowie Angehörige der Betreuungsdienste der Armee sind ohne Rücksicht auf die Bindung an das Amts- oder Berufsgeheimnis ermächtigt, Anzeichen oder Hinweise nach Absatz 1 oder einen entsprechenden Verdacht den zuständigen Stellen des VBS zu melden.[^289]
 
 <sup>8</sup> Dritte können, unter Angabe der Gründe, Anzeichen oder Hinweise nach Absatz 1 oder einen entsprechenden Verdacht den zuständigen Stellen des VBS melden.
 
@@ -1504,55 +1699,55 @@ Die bundesinterne Prüfbehörde kann zur Beurteilung des Gefährdungs- oder Miss
 
 <sup>1</sup> Die persönliche Ausrüstung bleibt Eigentum des Bundes. Sie darf von den Angehörigen der Armee nicht veräussert oder verpfändet werden.
 
-<sup>2</sup> …[^230]
+<sup>2</sup> …[^290]
 
 <sup>3</sup> Der Bundesrat bezeichnet die Gegenstände der persönlichen Ausrüstung, die den Angehörigen der Armee zu Eigentum überlassen werden.
 
-<sup>4</sup> Die Angehörigen der Armee dürfen die persönliche Ausrüstung nicht für private Zwecke verwenden; der Bundesrat regelt die Ausnahmen.[^231]
+<sup>4</sup> Die Angehörigen der Armee dürfen die persönliche Ausrüstung nicht für private Zwecke verwenden; der Bundesrat regelt die Ausnahmen.[^291]
 
-<sup>5</sup> Das VBS regelt das ausnahmsweise Tragen der Uniform durch Personen, die nicht Angehörige der Armee sind.[^232]
+<sup>5</sup> Das VBS regelt das ausnahmsweise Tragen der Uniform durch Personen, die nicht Angehörige der Armee sind.[^292]
 
-###### Art. 115[^233]
+###### Art. 115[^293]
 
 # Achter Titel: Armeeleitung und Militärverwaltung
 
 ## 1. Kapitel: Leitung des Militärwesens
 
-###### Art. 116[^234] Oberste Leitung
+###### Art. 116[^294] Oberste Leitung
 
-<sup>1</sup> Der Bundesrat hat die oberste Leitung des Militärwesens. Soweit er sie nicht selber wahrnimmt, wird sie vom VBS ausgeübt.[^235]
+<sup>1</sup> Der Bundesrat hat die oberste Leitung des Militärwesens. Soweit er sie nicht selber wahrnimmt, wird sie vom VBS ausgeübt.[^295]
 
 <sup>2</sup> Der Bundesrat bestimmt die Armeeführung und legt deren Aufgaben fest. Vorbehalten bleiben die Artikel 84–91.
 
-###### Art. 117[^236]
+###### Art. 117[^296]
 
 ## 2. Kapitel: Bund und Kantone
 
-###### Art. 118[^237] Oberaufsicht
+###### Art. 118[^297] Oberaufsicht
 
 Das Militärwesen ist Sache des Bundes sowie der Kantone, soweit es ihnen übertragen ist. Der Bund hat die Oberaufsicht.
 
-###### Art. 119[^238] Zusammenarbeit der Armee mit den anderen Akteuren des Sicherheitsverbundes Schweiz
+###### Art. 119[^298] Zusammenarbeit der Armee mit den anderen Akteuren des Sicherheitsverbundes Schweiz
 
 Die Armee arbeitet mit den anderen Akteuren des Sicherheitsverbundes Schweiz so zusammen, dass der Sicherheitsverbund flexibel, umfassend, rechtzeitig und wirkungsvoll auf sicherheitspolitische Bedrohungen und Gefahren in der Schweiz und im grenznahen Ausland reagieren kann.
 
-###### Art. 120[^239] Rekrutierungsorganisation
+###### Art. 120[^299] Rekrutierungsorganisation
 
 <sup>1</sup> Der Bundesrat regelt die Organisation der Rekrutierung.
 
 <sup>2</sup> Er hört vorgängig die Kantone an.
 
-###### Art. 121[^240] Kreiskommandantinnen und Kreiskommandanten, Sektionschefinnen und Sektionschefs
+###### Art. 121[^300] Kreiskommandantinnen und Kreiskommandanten, Sektionschefinnen und Sektionschefs
 
 <sup>1</sup> Die Kantone ernennen für die Bearbeitung der Kontrolldaten und für den Verkehr mit den Militärdienstpflichtigen Kreiskommandantinnen und Kreiskommandanten.
 
 <sup>2</sup> Sie teilen die Kreise wenn nötig in Sektionen ein und ernennen dafür je eine Sektionschefin oder einen Sektionschef.
 
-###### Art. 122[^241] Entlassung aus der Militärdienstpflicht
+###### Art. 122[^301] Entlassung aus der Militärdienstpflicht
 
 Die Kantone sorgen für die administrative Abwicklung der Entlassung aus der Militärdienstpflicht sowie in Zusammenarbeit mit dem Bund für die Organisation der Rückgabe der persönlichen Ausrüstung.
 
-###### Art. 122a[^242] Tätigkeiten der Landesverteidigung
+###### Art. 122a[^302] Tätigkeiten der Landesverteidigung
 
 Für Tätigkeiten, die der Landesverteidigung dienen, sind keine kantonalen Bewilligungen und kantonalen Pläne erforderlich.
 
@@ -1569,7 +1764,7 @@ Kantone und Gemeinden erheben keine Abgaben auf:
 
 Sie erheben keine Steuern auf:
 
-- a.[^243] Militäranstalten oder Militärwerkstätten mit Ausnahme der Rüstungsunternehmen des Bundes, die Aktiengesellschaften des privaten Rechts sind;
+- a.[^303] Militäranstalten oder Militärwerkstätten mit Ausnahme der Rüstungsunternehmen des Bundes, die Aktiengesellschaften des privaten Rechts sind;
 - b. zu militärischen Zwecken bestimmtem Eigentum des Bundes.
 
 <sup>3</sup>
@@ -1577,7 +1772,7 @@ Sie erheben keine Steuern auf:
 Sie erheben keine Gebühren für:
 
 - a. die Ausführung von Arbeiten, die der Landesverteidigung dienen;
-- b. die Mitwirkung in Plangenehmigungsverfahren für militärische Bauten und Anlagen.[^244]
+- b. die Mitwirkung in Plangenehmigungsverfahren für militärische Bauten und Anlagen.[^304]
 
 ###### Art. 124 Waffen-, Schiess- und Übungsplätze
 
@@ -1593,9 +1788,9 @@ Sie erheben keine Gebühren für:
 
 <sup>3</sup> Der Bundesrat regelt den Zuständigkeitsbereich und die Pflichten der Kantone.
 
-<sup>4</sup> Gegen letztinstanzliche kantonale Verfügungen im Bereich des Schiesswesens ausser Dienst kann Beschwerde beim Bundesverwaltungsgericht erhoben werden. Das VBS ist ebenfalls zur Beschwerde berechtigt. Die letztinstanzlich verfügenden kantonalen Behörden stellen ihm ihre Verfügungen sofort und unentgeltlich zu.[^245]
+<sup>4</sup> Gegen letztinstanzliche kantonale Verfügungen im Bereich des Schiesswesens ausser Dienst kann Beschwerde beim Bundesverwaltungsgericht erhoben werden. Das VBS ist ebenfalls zur Beschwerde berechtigt. Die letztinstanzlich verfügenden kantonalen Behörden stellen ihm ihre Verfügungen sofort und unentgeltlich zu.[^305]
 
-## 3. Kapitel:[^246] Militärische Bauten und Anlagen
+## 3. Kapitel:[^306] Militärische Bauten und Anlagen
 
 ### 1. Abschnitt: Allgemeine Bestimmungen
 
@@ -1607,13 +1802,17 @@ Sie erheben keine Gebühren für:
 
 <sup>3</sup> Kantonale Bewilligungen und Pläne sind nicht erforderlich. Das kantonale Recht ist zu berücksichtigen, soweit es die Erfüllung der Aufgaben der Landesverteidigung nicht unverhältnismässig einschränkt.
 
-<sup>4</sup> Die Plangenehmigung für Vorhaben, die sich erheblich auf Raum und Umwelt auswirken, setzt grundsätzlich einen Sachplan nach dem Bundesgesetz über die Raumplanung vom 22. Juni 1979[^247] voraus.
+<sup>4</sup> Die Plangenehmigung für Vorhaben, die sich erheblich auf Raum und Umwelt auswirken, setzt grundsätzlich einen Sachplan nach dem Bundesgesetz über die Raumplanung vom 22. Juni 1979[^307] voraus.
 
-###### Art. 126a[^248] Anwendbares Recht
+<sup>5</sup> Der Erwerb von Grundstücken für militärische Bauten und Anlagen sowie die Begründung dinglicher Rechte an solchen Grundstücken ist Sache des VBS.[^308]
 
-<sup>1</sup> Das Plangenehmigungsverfahren richtet sich nach dem Verwaltungsverfahrensgesetz vom 20. Dezember 1968[^249], soweit dieses Gesetz nicht davon abweicht.
+<sup>6</sup> Das VBS ist ermächtigt, nötigenfalls Enteignungen durchzuführen.[^309]
 
-<sup>2</sup> Sind Enteignungen notwendig, finden zudem die Vorschriften des Bundesgesetzes vom 20. Juni 1930[^250] über die Enteignung (EntG) Anwendung.
+###### Art. 126a[^310] Anwendbares Recht
+
+<sup>1</sup> Das Plangenehmigungsverfahren richtet sich nach dem Verwaltungsverfahrensgesetz vom 20. Dezember 1968[^311], soweit dieses Gesetz nicht davon abweicht.
+
+<sup>2</sup> Sind Enteignungen notwendig, finden zudem die Vorschriften des Bundesgesetzes vom 20. Juni 1930[^312] über die Enteignung (EntG) Anwendung.
 
 ### 2. Abschnitt: Plangenehmigungsverfahren
 
@@ -1623,7 +1822,7 @@ Das Plangenehmigungsgesuch ist mit den erforderlichen Unterlagen bei der Genehmi
 
 ###### Art. 126c Aussteckung
 
-<sup>1</sup> Vor der öffentlichen Auflage des Gesuchs muss der Gesuchsteller die Veränderungen, welche die geplanten Bauten und Anlagen im Gelände bewirken, sichtbar machen, indem er sie aussteckt; bei Hochbauten hat er Profile aufzustellen.
+<sup>1</sup> Vor der öffentlichen Auflage des Gesuchs müssen Gesuchstellende die Veränderungen, welche die geplanten Bauten und Anlagen im Gelände bewirken, sichtbar machen, indem sie diese ausstecken; bei Hochbauten müssen sie Profile aufstellen.[^313]
 
 <sup>2</sup> Aus wichtigen Gründen kann die Genehmigungsbehörde ganz oder teilweise von der Pflicht nach Absatz 1 befreien.
 
@@ -1635,21 +1834,21 @@ Das Plangenehmigungsgesuch ist mit den erforderlichen Unterlagen bei der Genehmi
 
 <sup>2</sup> Das Gesuch ist in den amtlichen Publikationsorganen der betroffenen Kantone und Gemeinden sowie im Bundesblatt zu publizieren und während 30 Tagen öffentlich aufzulegen.
 
-<sup>3</sup> …[^251]
+<sup>3</sup> …[^314]
 
-###### Art. 126e[^252]
+###### Art. 126e[^315]
 
 ###### Art. 126f Einsprache
 
-<sup>1</sup> Wer nach den Vorschriften des Verwaltungsverfahrensgesetzes 20. Dezember 1968[^253] Partei ist, kann während der Auflagefrist bei der Genehmigungsbehörde Einsprache erheben.[^254] Wer keine Einsprache erhebt, ist vom weiteren Verfahren ausgeschlossen.
+<sup>1</sup> Wer nach den Vorschriften des Verwaltungsverfahrensgesetzes 20. Dezember 1968[^316] Partei ist, kann während der Auflagefrist bei der Genehmigungsbehörde Einsprache erheben.[^317] Wer keine Einsprache erhebt, ist vom weiteren Verfahren ausgeschlossen.
 
-<sup>2</sup> Wer nach den Vorschriften des EntG[^255] Partei ist, kann während der Auflagefrist sämtliche Begehren nach Artikel 33 EntG geltend machen.[^256]
+<sup>2</sup> Wer nach den Vorschriften des EntG[^318] Partei ist, kann während der Auflagefrist sämtliche Begehren nach Artikel 33 EntG geltend machen.[^319]
 
 <sup>3</sup> Die betroffenen Gemeinden wahren ihre Interessen mit Einsprache.
 
 ###### Art. 126g Bereinigung in der Bundesverwaltung
 
-Das Bereinigungsverfahren in der Bundesverwaltung richtet sich nach Artikel 62*b* des Regierungs- und Verwaltungsorganisationsgesetzes vom 21. März 1997[^257].
+Das Bereinigungsverfahren in der Bundesverwaltung richtet sich nach Artikel 62*b* des Regierungs- und Verwaltungsorganisationsgesetzes vom 21. März 1997[^320].
 
 ###### Art. 127 Plangenehmigung; Geltungsdauer
 
@@ -1677,35 +1876,35 @@ Das vereinfachte Plangenehmigungsverfahren wird angewendet bei:
 
 ###### Art. 128a Schutz militärischer Anlagen
 
-<sup>1</sup> Für Bauten und Anlagen, welche dem Bundesgesetz vom 23. Juni 1950[^258] über den Schutz militärischer Anlagen unterstehen, ist keine Plangenehmigung erforderlich.
+<sup>1</sup> Für Bauten und Anlagen, welche dem Bundesgesetz vom 23. Juni 1950[^321] über den Schutz militärischer Anlagen unterstehen, ist keine Plangenehmigung erforderlich.
 
 <sup>2</sup> Das vereinfachte Plangenehmigungsverfahren ist sinngemäss anwendbar. Dem Geheimhaltungsinteresse ist dabei Rechnung zu tragen.
 
-### 3. Abschnitt: Einigungs- und Schätzungsverfahren; vorzeitige Besitzeinweisung[^259]
+### 3. Abschnitt: Einigungs- und Schätzungsverfahren; vorzeitige Besitzeinweisung[^322]
 
 ###### Art. 129
 
-<sup>1</sup> Nach Abschluss des Plangenehmigungsverfahrens wird, soweit erforderlich, das Einigungs- und Schätzungsverfahren vor der Eidgenössischen Schätzungskommission (Schätzungskommission) nach den Bestimmungen des EntG[^260] durchgeführt.[^261]
+<sup>1</sup> Nach Abschluss des Plangenehmigungsverfahrens wird, soweit erforderlich, das Einigungs- und Schätzungsverfahren vor der Eidgenössischen Schätzungskommission (Schätzungskommission) nach den Bestimmungen des EntG[^323] durchgeführt.[^324]
 
-<sup>2</sup> …[^262]
+<sup>2</sup> …[^325]
 
-<sup>3</sup> Der Präsident der Schätzungskommission kann gestützt auf einen vollstreckbaren Plangenehmigungsentscheid die vorzeitige Besitzeinweisung bewilligen. Dabei wird vermutet, dass dem Enteigner ohne die vorzeitige Besitzeinweisung bedeutende Nachteile entstünden. Im Übrigen gilt Artikel 76 EntG.
+<sup>3</sup> Die Präsidentin oder der Präsident der Schätzungskommission kann gestützt auf einen vollstreckbaren Plangenehmigungsentscheid die vorzeitige Besitzeinweisung bewilligen.[^326] Dabei wird vermutet, dass dem Enteigner ohne die vorzeitige Besitzeinweisung bedeutende Nachteile entstünden. Im Übrigen gilt Artikel 76 EntG.
 
 ### 4. Abschnitt: Rechtsmittelverfahren
 
-###### Art. 130 …[^263]
+###### Art. 130 …[^327]
 
-<sup>1</sup> Für das Rechtsmittelverfahren gelten die allgemeinen Bestimmungen über die Bundesrechtspflege.[^264]
+<sup>1</sup> Für das Rechtsmittelverfahren gelten die allgemeinen Bestimmungen über die Bundesrechtspflege.[^328]
 
 <sup>2</sup> Das Beschwerderecht richtet sich nach dem jeweils in der Sache anwendbaren Bundesrecht. Zur Beschwerde berechtigt sind auch die betroffenen Kantone und Gemeinden.
 
-### 5. Abschnitt:[^265] Ausserbetriebnahme von militärischen Immobilien
+### 5. Abschnitt:[^329] Ausserbetriebnahme von militärischen Immobilien
 
 ###### Art. 130a Zuständigkeit
 
 <sup>1</sup> Das VBS regelt die Ausserbetriebnahme von Immobilien des Bundes, die nicht mehr für militärische Zwecke benötigt werden.
 
-<sup>1bis</sup> Es spricht sich mit den Kantons- und Gemeindebehörden ab.[^266]
+<sup>1bis</sup> Es spricht sich mit den Kantons- und Gemeindebehörden ab.[^330]
 
 <sup>2</sup> Es schliesst die für die Ausserbetriebnahme notwendigen Verträge ab.
 
@@ -1715,19 +1914,21 @@ Das vereinfachte Plangenehmigungsverfahren wird angewendet bei:
 
 <sup>2</sup> Der Bundesrat regelt die Einzelheiten.
 
-## 4. Kapitel: Leistungen der Gemeinden und der Einwohner
+## 4. Kapitel: Leistungen der Gemeinden sowie Privater[^331]
 
 ###### Art. 131 Unterkunft für die Truppe
 
-<sup>1</sup> Gemeinden und Einwohner sind verpflichtet, den Truppen und Armeetieren Unterkunft zu gewähren.
+<sup>1</sup> Gemeinden und Private sind verpflichtet, den Truppen und Armeetieren Unterkunft zu gewähren sowie die dazu notwendigen geeigneten Räumlichkeiten und Plätze mit den erforderlichen Einrichtungen und Geräten zur Verfügung zu stellen.[^332]
 
 <sup>2</sup> Sie werden dafür vom Bund angemessen entschädigt.
+
+<sup>3</sup> Über streitige Forderungen entscheidet die LBA im Verfahren nach Artikel 142.[^333]
 
 ###### Art. 132 Lokale; Anschlagstellen
 
 Die Gemeinden stellen unentgeltlich zur Verfügung:
 
-- a.[^267] die Lokale und Anlagen für die Orientierungsveranstaltungen;
+- a.[^334] die Lokale und Anlagen für die Orientierungsveranstaltungen;
 - b. die Wacht- und Arrestlokale;
 - c. die Plätze und Lokale für die Mobilmachung;
 - d. die Besammlungs- und Parkplätze für die Truppe;
@@ -1737,15 +1938,15 @@ Die Gemeinden stellen unentgeltlich zur Verfügung:
 
 <sup>1</sup> Die Gemeinden sorgen dafür, dass die Schiessanlagen, die für die ausserdienstlichen militärischen Schiessübungen sowie die entsprechende Tätigkeit der Schiessvereine benötigt werden, unentgeltlich zur Verfügung stehen. Die Schiessanlagen sind der Truppe gegen Entschädigung für Schiessübungen zur Verfügung zu stellen.
 
-<sup>2</sup> Das VBS kann den Gemeinden für die Errichtung von Schiessanlagen das Enteignungsrecht nach dem EntG[^268] erteilen, sofern ihnen diese Möglichkeit nicht aufgrund des kantonalen Rechts zusteht.
+<sup>2</sup> Das VBS kann den Gemeinden für die Errichtung von Schiessanlagen das Enteignungsrecht nach dem EntG[^335] erteilen, sofern ihnen diese Möglichkeit nicht aufgrund des kantonalen Rechts zusteht.
 
 <sup>3</sup> Das VBS erlässt Vorschriften über Lage, Bau und Betrieb von Schiessanlagen für das Schiesswesen ausser Dienst sowie über die zulasten der Schiessvereine gehenden Einrichtungen. Es berücksichtigt dabei die Bedürfnisse der Sicherheit, des Umweltschutzes sowie des Natur- und Heimatschutzes.
 
 ###### Art. 134 Benützung von Privatgrund
 
-<sup>1</sup> Die Grundbesitzer sind verpflichtet, die Benützung ihres Landes zu militärischen Übungen zu gestatten.
+<sup>1</sup> Die Grundbesitzerinnen und Grundbesitzer sind verpflichtet, die Benützung ihres Landes zu militärischen Übungen zu gestatten.[^336]
 
-<sup>2</sup> Für den dadurch entstehenden Schaden leistet der Bund Ersatz nach Massgabe der Artikel 135–143. …[^269]
+<sup>2</sup> Für den dadurch entstehenden Schaden leistet der Bund Ersatz nach Massgabe der Artikel 135–143. …[^337]
 
 ## 5. Kapitel: Haftung für Schäden
 
@@ -1784,35 +1985,35 @@ Hat der Bund eine Entschädigung geleistet, so steht ihm der Rückgriff auf die 
 
 <sup>2</sup> Sie sind für ihre persönliche Ausrüstung sowie für das ihnen im Dienst anvertraute Material verantwortlich und haften für deren Verlust und Beschädigung. Sie haften nicht, wenn sie nachweisen, dass sie den Schaden weder durch vorsätzliche noch durch grobfahrlässige Verletzung ihrer Dienstpflicht verursacht haben. In gleicher Weise haften die Angehörigen der Armee, die für die Organisation des Materialdienstes oder der Materialkontrolle verantwortlich sind.
 
-<sup>3</sup> Die Rechnungsführer und -führerinnen und die sie kontrollierenden Organe sind für den Kommissariatsdienst, die ihnen anvertrauten Gelder und deren vorschriftsgemässe Verwendung verantwortlich und haften für Schaden in diesen Bereichen. Sie haften nicht, wenn sie nachweisen, dass sie den Schaden weder durch vorsätzliche noch durch grobfahrlässige Verletzung ihrer Dienstpflicht verursacht haben.
+<sup>3</sup> Die Rechnungsführerinnen und Rechnungsführer sowie die sie kontrollierenden Organe sind für den Kommissariatsdienst, die ihnen anvertrauten Gelder und deren vorschriftsgemässe Verwendung verantwortlich und haften für Schaden in diesen Bereichen.[^338] Sie haften nicht, wenn sie nachweisen, dass sie den Schaden weder durch vorsätzliche noch durch grobfahrlässige Verletzung ihrer Dienstpflicht verursacht haben.
 
 ###### Art. 140 Haftung der Formationen
 
-<sup>1</sup> Die Formationen sind für das ihnen übergebene Armeematerial verantwortlich. Sie haften für Verlust und Beschädigung, wenn die dafür Verantwortlichen nicht festgestellt werden können. Dagegen haften sie nicht, wenn sie nachweisen, dass kein schuldhaftes Verhalten ihrer Angehörigen vorliegt.[^270]
+<sup>1</sup> Die Formationen sind für das ihnen übergebene Armeematerial verantwortlich. Sie haften für Verlust und Beschädigung, wenn die dafür Verantwortlichen nicht festgestellt werden können. Dagegen haften sie nicht, wenn sie nachweisen, dass kein schuldhaftes Verhalten ihrer Angehörigen vorliegt.[^339]
 
 <sup>2</sup> Zur Deckung des Schadens kann ein Soldabzug vorgenommen werden.
 
 ###### Art. 141 Haftungsgrundsätze
 
-<sup>1</sup> Die Artikel 42, 43 Absatz 1, 44 Absatz 1, 45–47, 49, 50 Absatz 1 und 51–53 des Obligationenrechts[^271] gelten sinngemäss.
+<sup>1</sup> Die Artikel 42, 43 Absatz 1, 44 Absatz 1, 45–47, 49, 50 Absatz 1 und 51–53 des Obligationenrechts[^340] gelten sinngemäss.
 
 <sup>2</sup> Bei der Festsetzung der Entschädigungen, welche die Angehörigen der Armee leisten müssen, werden ausserdem die Art des Dienstes sowie die militärische Führung und die finanziellen Verhältnisse der Haftenden angemessen berücksichtigt.
 
 <sup>3</sup> Bei der Festsetzung der Entschädigung, die Formationen leisten müssen, werden ausserdem die Art des Dienstes und die besonderen Umstände angemessen berücksichtigt.
 
-###### Art. 142[^272] Verfahrensbestimmungen
+###### Art. 142[^341] Verfahrensbestimmungen
 
-<sup>1</sup> Das Verfahren richtet sich nach dem Verwaltungsverfahrensgesetz[^273]. Die Kosten des erstinstanzlichen Verfahrens werden vom Bund getragen; Barauslagen können jedoch der unterliegenden Partei auferlegt werden.
+<sup>1</sup> Das Verfahren richtet sich nach dem Verwaltungsverfahrensgesetz[^342]. Die Kosten des erstinstanzlichen Verfahrens werden vom Bund getragen; Barauslagen können jedoch der unterliegenden Partei auferlegt werden.
 
 <sup>2</sup> Über die Haftung der Formationen (Art. 140) wird in einem vereinfachten Verfahren entschieden.
 
 <sup>3</sup> Der Bundesrat bezeichnet die Behörden, die für die erstinstanzliche Beurteilung streitiger verwaltungs- und vermögensrechtlicher Ansprüche des Bundes oder gegen den Bund nach diesem Gesetz zuständig sind.
 
-<sup>4</sup> Die Entscheide dieser Behörden können mit Beschwerde an das Bundesverwaltungsgericht weitergezogen werden.[^274]
+<sup>4</sup> Die Entscheide dieser Behörden können mit Beschwerde an das Bundesverwaltungsgericht weitergezogen werden.[^343]
 
-###### Art. 143[^275] Verjährung
+###### Art. 143[^344] Verjährung
 
-<sup>1</sup> Der Schadenersatzanspruch gegenüber dem Bund verjährt nach den Bestimmungen des Obligationenrechts[^276] über die unerlaubten Handlungen. Als Klage im Sinne von Artikel 135 Ziffer 2 des Obligationenrechts gilt auch die schriftliche Geltendmachung des Schadenersatzanspruchs beim VBS.
+<sup>1</sup> Der Schadenersatzanspruch gegenüber dem Bund verjährt nach den Bestimmungen des Obligationenrechts[^345] über die unerlaubten Handlungen. Als Klage im Sinne von Artikel 135 Ziffer 2 des Obligationenrechts gilt auch die schriftliche Geltendmachung des Schadenersatzanspruchs beim VBS.
 
 <sup>2</sup> Der Anspruch des Bundes gegenüber Angehörigen der Armee sowie Formationen verjährt innert drei Jahren, nachdem der Bund vom Schaden und von der ersatzpflichtigen Person Kenntnis erhalten hat, jedenfalls aber mit Ablauf von zehn Jahren, vom Tage an gerechnet, an welchem das schädigende Verhalten erfolgte oder aufhörte.
 
@@ -1820,35 +2021,43 @@ Hat der Bund eine Entschädigung geleistet, so steht ihm der Rückgriff auf die 
 
 <sup>4</sup> Der Rückgriffsanspruch des Bundes gegenüber Angehörigen der Armee verjährt innert drei Jahren seit der Anerkennung oder der rechtskräftigen Feststellung der Schadenersatzpflicht des Bundes, jedenfalls aber mit Ablauf von zehn Jahren, bei Tötung eines Menschen oder bei Körperverletzung mit Ablauf von zwanzig Jahren, vom Tage an gerechnet, an welchem das schädigende Verhalten erfolgte oder aufhörte.
 
-## 6. Kapitel: Aufgebote, Verschiebungen, Dispensationen und Urlaub[^277]
+## 6. Kapitel: Aufgebote, Verschiebungen, Dispensationen und Urlaub[^346]
 
 ###### Art. 144 Aufgebote und Verschiebungen
 
 <sup>1</sup> Der Bundesrat erlässt Vorschriften über das Aufgebot und über die Verschiebung von Ausbildungsdiensten.
 
-<sup>2</sup> Er bezeichnet nach Anhörung der Kantone die Verwaltungseinheiten des Bundes und der Kantone, die über Gesuche um Verschiebung der Rekrutenschule und von Ausbildungsdiensten entscheiden.[^278]
+<sup>2</sup> Er bezeichnet nach Anhörung der Kantone die Verwaltungseinheiten des Bundes und der Kantone, die über Gesuche um Verschiebung der Rekrutenschule und von Ausbildungsdiensten entscheiden.[^347]
 
-<sup>3</sup> Bund und Kantone sorgen im Rahmen ihrer Zuständigkeiten für die Vereinbarkeit von ziviler Ausbildung und der Rekrutenschule sowie den Ausbildungsdiensten zur Erlangung des Grades Wachtmeister, Feldweibel, Hauptfeldweibel, Fourier oder Leutnant.[^279]
+<sup>3</sup> Bund und Kantone sorgen im Rahmen ihrer Zuständigkeiten für die Vereinbarkeit von ziviler Ausbildung und der Rekrutenschule sowie den Ausbildungsdiensten zur Erlangung des Grades Wachtmeister, Feldweibel, Hauptfeldweibel, Fourier oder Leutnant.[^348]
 
-###### Art. 145[^280] Dispensation und Urlaub
+###### Art. 145[^349] Dispensation und Urlaub
 
 Für die Erfüllung wichtiger Aufgaben in den zivilen Bereichen des Sicherheitsverbundes Schweiz können Militärdienstpflichtige vom Assistenz- und vom Aktivdienst dispensiert oder beurlaubt werden.
 
-## 7. Kapitel:[^281] Bearbeitung von Personendaten
+## 7. Kapitel:[^350] Bearbeitung von Personendaten
 
-###### Art. 146[^282] Militärische Informationssysteme
+###### Art. 146[^351] Militärische Informationssysteme
 
-Die Bearbeitung von Personendaten in Informationssystemen und beim Einsatz von Überwachungsmitteln der Armee und der Militärverwaltung wird im Bundesgesetz vom 3. Oktober 2008[^283] über militärische und andere Informationssysteme im VBS geregelt.
+Die Bearbeitung von Personendaten in Informationssystemen und beim Einsatz von Überwachungsmitteln der Armee und der Militärverwaltung wird im Bundesgesetz vom 3. Oktober 2008[^352] über militärische und andere Informationssysteme im VBS geregelt.
 
-###### Art. 146a[^284] Befragungen zu wissenschaftlichen Zwecken
+###### Art. 146a[^353] Befragungen zu wissenschaftlichen Zwecken
 
 Bei der Rekrutierung und im Verlauf der Ausbildung können Stellungspflichtige und Angehörige der Armee im Auftrag des VBS zu wissenschaftlichen Zwecken befragt werden. Der Persönlichkeits- und der Datenschutz sind dabei zu wahren.
 
-###### Art. 147–148h
+## 7a. Kapitel: Elektronische Verfahren[^354]
+
+###### Art. 147[^355]
+
+<sup>1</sup> Schriftliche Verfahren in Verwaltungs- und Dienstsachen mit Personen nach Artikel 17*b* des Bundesgesetzes vom 3. Oktober 2008[^356] über militärische und andere Informationssysteme im VBS werden mit dem Einverständnis der Betroffenen elektronisch über das Informationssystem Dienstmanager geführt.
+
+<sup>2</sup> Der Bundesrat bezeichnet die Verfahren im Einzelnen.
+
+###### Art. 148–148h
 
 Aufgehoben
 
-## 8. Kapitel:[^285] Gewerbliche Leistungen
+## 8. Kapitel:[^357] Gewerbliche Leistungen
 
 ###### Art. 148i
 
@@ -1862,23 +2071,27 @@ Die Verwaltungseinheiten des VBS können Dritten gewerbliche Leistungen erbringe
 
 <sup>2</sup> Gewerbliche Leistungen sind auf der Grundlage einer Kosten- und Leistungsrechnung zu mindestens kostendeckenden Preisen zu erbringen. Das VBS kann für bestimmte Leistungen Ausnahmen vorsehen, wenn dadurch die Privatwirtschaft in keiner Weise konkurrenziert wird.
 
-# 8a. Titel:[^286] Finanzielle Mittel für die Armee
+<sup>3</sup> Die Armee kann ihre Führungs- und Kommunikationsausbildung für Miliz- und Berufskader der Armee auch Dritten gegenüber erbringen. Die Absätze 1 und 2 gelten sinngemäss.[^358]
+
+# 8a. Titel:[^359] Finanzielle Mittel für die Armee
 
 ###### Art. 148j
 
-Die Bundesversammlung beschliesst für jeweils vier Jahre mit einfachem Bundesbeschluss den Zahlungsrahmen für die finanziellen Mittel der Armee.
+<sup>1</sup> Die Bundesversammlung beschliesst für jeweils vier Jahre mit einfachem Bundesbeschluss den Zahlungsrahmen für die finanziellen Mittel der Armee.
+
+<sup>2</sup> Der Bundesrat kann in den Bereichen Verpflegung und Unterkunft Rahmenkredite vorsehen. In diesen Fällen legt das VBS die Ansätze fest.[^360]
 
 # Neunter Titel: Schlussbestimmungen
 
-###### Art. 149[^287] Verordnungen der Bundesversammlung
+###### Art. 149[^361] Verordnung der Bundesversammlung
 
-Die Bundesversammlung erlässt die Bestimmungen nach den Artikeln 29 Absatz 4 und 93 Absatz 2 sowie ergänzende Bestimmungen über das Militärverwaltungsverfahren in der Form der Verordnung der Bundesversammlung.
+Die Bundesversammlung erlässt die Bestimmungen nach Artikel 93 Absatz 2 in der Form einer Verordnung der Bundesversammlung.
 
-###### Art. 149a[^288] Massnahmen zur Friedensförderung
+###### Art. 149a[^362] Massnahmen zur Friedensförderung
 
-Der Bundesrat kann Einrichtungen und Material der Armee für Massnahmen der internationalen Friedensförderung zur Verfügung stellen.[^289] Er kann für solche Massnahmen auch juristische Personen unterstützen, gründen oder sich an solchen beteiligen.[^290]
+Der Bundesrat kann Einrichtungen und Material der Armee für Massnahmen der internationalen Friedensförderung zur Verfügung stellen.[^363] Er kann für solche Massnahmen auch juristische Personen unterstützen, gründen oder sich an solchen beteiligen.[^364]
 
-###### Art. 149b[^291] Politisches Controlling
+###### Art. 149b[^365] Politisches Controlling
 
 <sup>1</sup> Der Bundesrat überprüft periodisch, ob die der Armee gesetzten Ziele erreicht werden; er erstattet der Bundesversammlung Bericht. Die zuständigen parlamentarischen Kommissionen bestimmen Form und Gegenstand der Berichterstattung.
 
@@ -1892,9 +2105,9 @@ Der Bundesrat kann Einrichtungen und Material der Armee für Massnahmen der inte
 
 <sup>3</sup> Er kann das VBS ermächtigen, zur Wahrung der militärischen Geheimhaltung Vorschriften zu erlassen.
 
-<sup>4</sup> …[^292]
+<sup>4</sup> …[^366]
 
-###### Art. 150a[^293] Abkommen über den Status von Angehörigen der Armee
+###### Art. 150a[^367] Abkommen über den Status von Angehörigen der Armee
 
 <sup>1</sup> Der Bundesrat kann internationale Abkommen zur Regelung der rechtlichen und administrativen Fragen abschliessen, die sich aus der zeitweiligen Entsendung von schweizerischen Angehörigen der Armee ins Ausland oder dem zeitweiligen Aufenthalt von Angehörigen ausländischer Armeen in der Schweiz ergeben.
 
@@ -1906,7 +2119,7 @@ Dabei kann er die folgenden Bereiche abweichend vom geltenden Recht regeln:
 - b. die Zuständigkeit zur Verfolgung strafbarer Handlungen und disziplinarischer Verstösse;
 - c. die Ein- und Ausfuhr von Material und Ausrüstungsgegenständen sowie Heiz- und Treibstoffen ausländischer Truppen.
 
-###### Art. 151[^294] Übergangsbestimmungen zur Änderung vom 18. März 2016
+###### Art. 151[^368] Übergangsbestimmungen zur Änderung vom 18. März 2016
 
 <sup>1</sup> Der Bundesrat führt die Neuordnung der Armee gemäss der Änderung vom 18. März 2016 innerhalb von längstens fünf Jahren nach Inkrafttreten der Änderung durch.
 
@@ -1918,9 +2131,23 @@ Während dieser Dauer kann er aus zwingenden Gründen abweichen von den gesetzli
 - b. die Altersgrenzen für die Militärdienstpflicht (Art. 13);
 - c. die Höchstzahl der Ausbildungsdiensttage (Art. 42 Abs. 2 und 3);
 - d. die Absolvierung der Rekrutenschule (Art. 49 Abs. 1);
-- e. den Sollbestand der Armee (Art. 1 der Armeeorganisation vom 18. März 2016[^295]).
+- e. den Sollbestand der Armee (Art. 1 der Armeeorganisation vom 18. März 2016[^369]).
 
 <sup>3</sup> Er regelt für diese Dauer durch Verordnung die Ausbildung und Organisation der Armee sowie deren Zusammenarbeit und Koordination mit den anderen Akteuren des Sicherheitsverbundes Schweiz.
+
+###### Art. 151a[^370] Übergangsbestimmungen zur Änderung vom 19. Dezember 2025
+
+<sup>1</sup>
+
+Der Bundesrat kann nach Inkrafttreten der Änderung vom 19. Dezember 2025 während fünf Jahren zur Schaffung eines flexiblen Ausbildungs- und Dienstleistungssystems für die Miliz abweichen von den gesetzlichen Bestimmungen über:
+
+- a. die Altersgrenzen für die Militärdienstpflicht (Art. 13);
+- b. die Höchstzahl der Ausbildungsdiensttage für die Mannschaft (Art. 42 Abs. 2);
+- c. die Höchstdauer der Rekrutenschulen (Art. 49 Abs. 4);
+- d. die Höchstdauer der Wiederholungskurse (Art. 51 Abs. 2);
+- e. die Erfüllung der Ausbildungsdienstpflicht ohne Unterbrechung (Art. 54*a*).
+
+<sup>2</sup> Die Höchstzahl nach Absatz 1 Buchstabe b darf um maximal 30 Tage abweichen. Die Höchstdauer nach Absatz 1 Buchstabe c darf um maximal sechs Wochen abweichen. Die Höchstdauer nach Absatz 1 Buchstabe d darf um maximal 14 Tage abweichen.
 
 ###### Art. 152 Referendum und Inkrafttreten
 
@@ -1928,7 +2155,7 @@ Während dieser Dauer kann er aus zwingenden Gründen abweichen von den gesetzli
 
 <sup>2</sup> Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens:[^296]
+Datum des Inkrafttretens:[^371]
 
 Anhang Ziffer 3: 1. Juli 1995 <br>alle übrigen Bestimmungen: 1. Januar 1996
 
@@ -1938,35 +2165,35 @@ Anhang
 
 ## 1. – 6.
 
-…[^297]
+…[^372]
 
-## 7. Bundesgesetz vom 12. April 1907[^298] über die Militärorganisation
+## 7. Bundesgesetz vom 12. April 1907[^373] über die Militärorganisation
 
 Aufgehoben
 
 ## 8.
 
-…[^299]
+…[^374]
 
-## 9. Beschluss der Bundesversammlung vom 12. Juni 1946[^300] <br>betreffend Festsetzung der an die Kantone für den Unterhalt und <br>die Instandstellung der Bekleidung und persönlichen Ausrüstung <br>zu leistenden Entschädigung
-
-Aufgehoben
-
-## 10. Beschluss der Bundesversammlung vom 28. Juni 1946[^301] <br>über die Ausrüstung des Heeres mit Schuhwerk
+## 9. Beschluss der Bundesversammlung vom 12. Juni 1946[^375] <br>betreffend Festsetzung der an die Kantone für den Unterhalt und <br>die Instandstellung der Bekleidung und persönlichen Ausrüstung <br>zu leistenden Entschädigung
 
 Aufgehoben
 
-## 11. Bundesgesetz vom 24. Juni 1904[^302] betreffend die Überwachung <br>der Einführung und der Verwendung von Brieftauben
+## 10. Beschluss der Bundesversammlung vom 28. Juni 1946[^376] <br>über die Ausrüstung des Heeres mit Schuhwerk
 
 Aufgehoben
 
-## 12. Bundesbeschluss vom 8. Dezember 1961[^303] über den Militärdienst <br>der Auslandschweizer und der Doppelbürger
+## 11. Bundesgesetz vom 24. Juni 1904[^377] betreffend die Überwachung <br>der Einführung und der Verwendung von Brieftauben
+
+Aufgehoben
+
+## 12. Bundesbeschluss vom 8. Dezember 1961[^378] über den Militärdienst <br>der Auslandschweizer und der Doppelbürger
 
 Aufgehoben
 
 ## 13. – 15.
 
-…[^304]
+…[^379]
 
 [^1]: SR 101
 [^2]: BBl 1993 IV 1
@@ -1991,284 +2218,359 @@ Aufgehoben
 [^21]: Eingefügt durch Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2018 (AS 2016 4277, 2017 2297; BBl 2014 6955).
 [^22]: Fassung gemäss Ziff. I des BG vom 19. März 2010, in Kraft seit 1. Jan. 2011 (AS 2010 6015; BBl 2009 5917).
 [^23]: Fassung gemäss Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2018 (AS 2016 4277, 2017 2297; BBl 2014 6955).
-[^24]: Ausdruck gemäss Anhang Ziff. 13 des BG vom 18. Dez. 2020 (Systematische Verwendung der AHV-Nummer durch Behörden), in Kraft seit 1. Jan. 2022 (AS 2021 758; BBl 2019 7359).
+[^24]: Fassung gemäss Ziff. I des BG vom 19. Dez. 2025, in Kraft seit 1. Juni 2026 (AS 2026 164; BBl 2025 960).
 [^25]: Fassung gemäss Ziff. I des BG vom 19. März 2010, in Kraft seit 1. Jan. 2011 (AS 2010 6015; BBl 2009 5917).
 [^26]: Fassung gemäss Ziff. I des BG vom 19. März 2010, in Kraft seit 1. Jan. 2011 (AS 2010 6015; BBl 2009 5917).
-[^27]: Fassung gemäss Ziff. I des BG vom 19. März 2010, in Kraft seit 1. Jan. 2011 (AS 2010 6015; BBl 2009 5917).
-[^28]: Eingefügt durch Ziff. I des BG vom 4. Okt. 2002, in Kraft seit 1. Jan. 2004 (AS 2003 3957; BBl 2002 858).
-[^29]: Eingefügt durch Ziff. I des BG vom 19. März 2010, in Kraft seit 1. Jan. 2011 (AS 2010 6015; BBl 2009 5917).
-[^30]: Fassung gemäss Ziff. I des BG vom 4. Okt. 2002, in Kraft seit 1. Jan. 2004 (AS 2003 3957; BBl 2002 858).
-[^31]: Fassung gemäss Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2018 (AS 2016 4277, 2017 2297; BBl 2014 6955).
-[^32]: Fassung gemäss Ziff. I des BG vom 19. März 2010, in Kraft seit 1. Jan. 2011 (AS 2010 6015; BBl 2009 5917).
+[^27]: Eingefügt durch Ziff. I des BG vom 4. Okt. 2002, in Kraft seit 1. Jan. 2004 (AS 2003 3957; BBl 2002 858).
+[^28]: Eingefügt durch Ziff. I des BG vom 19. März 2010, in Kraft seit 1. Jan. 2011 (AS 2010 6015; BBl 2009 5917).
+[^29]: Fassung gemäss Ziff. I des BG vom 4. Okt. 2002, in Kraft seit 1. Jan. 2004 (AS 2003 3957; BBl 2002 858).
+[^30]: Fassung gemäss Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2018 (AS 2016 4277, 2017 2297; BBl 2014 6955).
+[^31]: Fassung gemäss Ziff. I des BG vom 19. März 2010, in Kraft seit 1. Jan. 2011 (AS 2010 6015; BBl 2009 5917).
+[^32]: Fassung gemäss Ziff. I des BG vom 19. Dez. 2025, in Kraft seit 1. Juni 2026 (AS 2026 164; BBl 2025 960).
 [^33]: Fassung gemäss Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2018 (AS 2016 4277, 2017 2297; BBl 2014 6955).
 [^34]: Eingefügt durch Ziff. I des BG vom 18. März 2022, in Kraft seit 1. Jan. 2023 (AS 2022 725; BBl 2021 2198).
-[^35]: Fassung gemäss Ziff. I des BG vom 18. März 2022, in Kraft seit 1. Jan. 2023 (AS 2022 725; BBl 2021 2198).
+[^35]: Eingefügt durch Ziff. I des BG vom 19. Dez. 2025, in Kraft seit 1. Juni 2026 (AS 2026 164; BBl 2025 960).
 [^36]: Fassung gemäss Ziff. I des BG vom 18. März 2022, in Kraft seit 1. Jan. 2023 (AS 2022 725; BBl 2021 2198).
-[^37]: Fassung gemäss Anhang 1 Ziff. 12 des Informationssicherheitsgesetzes vom 18. Dez. 2020, in Kraft seit 1. Jan. 2024 (AS 2022 232; 2023 650; BBl 2017 2953).
-[^38]: SR 128
-[^39]: Fassung gemäss Anhang Ziff. 6 des Zivildienstgesetzes vom 6. Okt. 1995, in Kraft seit 1. Okt. 1996 (AS 1996 1445; BBl 1994 III 1609).
-[^40]: Fassung gemäss Ziff. I des BG vom 18. März 2022, in Kraft seit 1. Jan. 2023 (AS 2022 725; BBl 2021 2198).
-[^41]: Aufgehoben durch Ziff. I des BG vom 18. März 2022, mit Wirkung seit 1. Jan. 2023 (AS 2022 725; BBl 2021 2198).
-[^42]: Eingefügt durch Ziff. I des BG vom 18. März 2016 (AS 2016 4277; BBl 2014 6955). Aufgehoben durch Ziff. I des BG vom 18. März 2022, mit Wirkung seit 1. Jan. 2023 (AS 2022 725; BBl 2021 2198).
-[^43]: Bezeichnung gemäss Ziff. I des BG vom 19. März 2010, in Kraft seit 1. Jan. 2011 (AS 2010 6015; BBl 2009 5917). Diese Änd. wurde im ganzen Erlass berücksichtigt.
+[^37]: Fassung gemäss Ziff. I des BG vom 18. März 2022, in Kraft seit 1. Jan. 2023 (AS 2022 725; BBl 2021 2198).
+[^38]: Fassung gemäss Anhang 1 Ziff. 12 des Informationssicherheitsgesetzes vom 18. Dez. 2020, in Kraft seit 1. Jan. 2024 (AS 2022 232; 2023 650; BBl 2017 2953).
+[^39]: SR 128
+[^40]: Fassung gemäss Anhang Ziff. 6 des Zivildienstgesetzes vom 6. Okt. 1995, in Kraft seit 1. Okt. 1996 (AS 1996 1445; BBl 1994 III 1609).
+[^41]: Fassung gemäss Ziff. I des BG vom 19. Dez. 2025, in Kraft seit 1. Juni 2026 (AS 2026 164; BBl 2025 960).
+[^42]: Fassung gemäss Ziff. I des BG vom 19. Dez. 2025, in Kraft seit 1. Juni 2026 (AS 2026 164; BBl 2025 960).
+[^43]: Aufgehoben durch Ziff. I des BG vom 19. Dez. 2025, mit Wirkung seit 1. Juni 2026 (AS 2026 164; BBl 2025 960).
 [^44]: Fassung gemäss Ziff. I des BG vom 18. März 2022, in Kraft seit 1. Jan. 2023 (AS 2022 725; BBl 2021 2198).
-[^45]: Eingefügt durch Ziff. I des BG vom 18. März 2022, in Kraft seit 1. Jan. 2023 (AS 2022 725; BBl 2021 2198).
-[^46]: Fassung gemäss Ziff. I des BG vom 4. Okt. 2002, in Kraft seit 1. Jan. 2004 (AS 2003 3957; BBl 2002 858).
-[^47]: Fassung gemäss Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2018 (AS 2016 4277, 2017 2297; BBl 2014 6955).
-[^48]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 20 Abs. 2 der Publikationsverordnung vom 7. Okt. 2015 (SR 170.512.1) auf den 1. Jan. 2019 angepasst.
-[^49]: Eingefügt durch Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2018 (AS 2016 4277, 2017 2297; BBl 2014 6955).
-[^50]: Richtig: Kommando Ausbildung.
-[^51]: Richtig: Kommando Ausbildung.
-[^52]: Fassung des zweiten und dritten Satzes gemäss Ziff. I des BG vom 18. März 2022, in Kraft seit 1. Jan. 2023 (AS 2022 725; BBl 2021 2198).
-[^53]: Ursprünglich: Abs. 1bis. Eingefügt durch Ziff. I des BG vom 19. März 2010, in Kraft seit 1. Jan. 2011 (AS 2010 6015; BBl 2009 5917).
-[^54]: Eingefügt durch Ziff. I des BG vom 19. März 2010, in Kraft seit 1. Jan. 2011 (AS 2010 6015; BBl 2009 5917).
-[^55]: Fassung gemäss Ziff. I des BG vom 19. März 2010, in Kraft seit 1. Jan. 2011 (AS 2010 6015; BBl 2009 5917).
-[^56]: Fassung gemäss Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2018 (AS 2016 4277, 2017 2297; BBl 2014 6955).
-[^57]: Fassung gemäss Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2018 (AS 2016 4277, 2017 2297; BBl 2014 6955).
-[^58]: Fassung gemäss Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2018 (AS 2016 4277, 2017 2297; BBl 2014 6955).
-[^59]: Fassung gemäss Ziff. I des BG vom 19. März 2010, in Kraft seit 1. Jan. 2011 (AS 2010 6015; BBl 2009 5917).
-[^60]: Fassung gemäss Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2018 (AS 2016 4277, 2017 2297; BBl 2014 6955).
-[^61]: Fassung gemäss Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2018 (AS 2016 4277, 2017 2297; BBl 2014 6955).
+[^45]: Aufgehoben durch Ziff. I des BG vom 18. März 2022, mit Wirkung seit 1. Jan. 2023 (AS 2022 725; BBl 2021 2198).
+[^46]: Eingefügt durch Ziff. I des BG vom 18. März 2016 (AS 2016 4277; BBl 2014 6955). Aufgehoben durch Ziff. I des BG vom 18. März 2022, mit Wirkung seit 1. Jan. 2023 (AS 2022 725; BBl 2021 2198).
+[^47]: Bezeichnung gemäss Ziff. I des BG vom 19. März 2010, in Kraft seit 1. Jan. 2011 (AS 2010 6015; BBl 2009 5917). Diese Änd. wurde im ganzen Erlass berücksichtigt.
+[^48]: Fassung gemäss Ziff. I des BG vom 19. Dez. 2025, in Kraft seit 1. Juni 2026 (AS 2026 164; BBl 2025 960).
+[^49]: Fassung gemäss Ziff. I des BG vom 18. März 2022, in Kraft seit 1. Jan. 2023 (AS 2022 725; BBl 2021 2198).
+[^50]: Eingefügt durch Ziff. I des BG vom 18. März 2022, in Kraft seit 1. Jan. 2023 (AS 2022 725; BBl 2021 2198).
+[^51]: Fassung gemäss Ziff. I des BG vom 19. Dez. 2025, in Kraft seit 1. Juni 2026 (AS 2026 164; BBl 2025 960).
+[^52]: Fassung gemäss Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2018 (AS 2016 4277, 2017 2297; BBl 2014 6955).
+[^53]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 20 Abs. 2 der Publikationsverordnung vom 7. Okt. 2015 (SR 170.512.1) auf den 1. Jan. 2019 angepasst.
+[^54]: Eingefügt durch Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2018 (AS 2016 4277, 2017 2297; BBl 2014 6955).
+[^55]: Ausdruck gemäss Ziff. I des BG vom 19. Dez. 2025, in Kraft seit 1. Juni 2026 (AS 2026 164; BBl 2025 960). Diese Änd. wurde in den in der AS genannten Bestimmungen vorgenommen.
+[^56]: Richtig: Kommando Ausbildung.
+[^57]: Fassung des zweiten und dritten Satzes gemäss Ziff. I des BG vom 18. März 2022, in Kraft seit 1. Jan. 2023 (AS 2022 725; BBl 2021 2198).
+[^58]: Ursprünglich: Abs. 1bis. Eingefügt durch Ziff. I des BG vom 19. März 2010, in Kraft seit 1. Jan. 2011 (AS 2010 6015; BBl 2009 5917).
+[^59]: Fassung gemäss Ziff. I des BG vom 19. Dez. 2025, in Kraft seit 1. Juni 2026 (AS 2026 164; BBl 2025 960).
+[^60]: Eingefügt durch Ziff. I des BG vom 19. März 2010, in Kraft seit 1. Jan. 2011 (AS 2010 6015; BBl 2009 5917).
+[^61]: Fassung gemäss Ziff. I des BG vom 19. März 2010, in Kraft seit 1. Jan. 2011 (AS 2010 6015; BBl 2009 5917).
 [^62]: Fassung gemäss Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2018 (AS 2016 4277, 2017 2297; BBl 2014 6955).
-[^63]: Eingefügt durch Ziff. I des BG vom 19. März 2010, in Kraft seit 1. Jan. 2011 (AS 2010 6015; BBl 2009 5917).
-[^64]: Fassung gemäss Ziff. I des BG vom 19. März 2010, in Kraft seit 1. Jan. 2011 (AS 2010 6015; BBl 2009 5917).
-[^65]: Ausdruck gemäss Ziff. I des BG vom 18. März 2022, in Kraft seit 1. Jan. 2023 (AS 2022 725; BBl 2021 2198). Diese Änd. wurde in den in der AS genannten Bestimmungen berücksichtigt.
-[^66]: Richtig: Kommando Ausbildung.
-[^67]: Richtig: Kommando Ausbildung.
-[^68]: Fassung gemäss Ziff. I des BG vom 19. März 2010, in Kraft seit 1. Jan. 2011 (AS 2010 6015; BBl 2009 5917).
-[^69]: Fassung gemäss Ziff. I des BG vom 19. März 2010, in Kraft seit 1. Jan. 2011 (AS 2010 6015; BBl 2009 5917).
-[^70]: Eingefügt durch Ziff. I des BG vom 19. März 2010, in Kraft seit 1. Jan. 2011 (AS 2010 6015; BBl 2009 5917).
-[^71]: Fassung gemäss Ziff. I des BG vom 19. März 2010, in Kraft seit 1. Jan. 2011 (AS 2010 6015; BBl 2009 5917).
+[^63]: Fassung gemäss Ziff. I des BG vom 19. Dez. 2025, in Kraft seit 1. Juni 2026 (AS 2026 164; BBl 2025 960).
+[^64]: Fassung gemäss Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2018 (AS 2016 4277, 2017 2297; BBl 2014 6955).
+[^65]: Fassung gemäss Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2018 (AS 2016 4277, 2017 2297; BBl 2014 6955).
+[^66]: Fassung gemäss Ziff. I des BG vom 19. März 2010, in Kraft seit 1. Jan. 2011 (AS 2010 6015; BBl 2009 5917).
+[^67]: Fassung gemäss Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2018 (AS 2016 4277, 2017 2297; BBl 2014 6955).
+[^68]: Fassung gemäss Ziff. I des BG vom 19. Dez. 2025, in Kraft seit 1. Juni 2026 (AS 2026 164; BBl 2025 960).
+[^69]: Fassung gemäss Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2018 (AS 2016 4277, 2017 2297; BBl 2014 6955).
+[^70]: Fassung gemäss Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2018 (AS 2016 4277, 2017 2297; BBl 2014 6955).
+[^71]: Eingefügt durch Ziff. I des BG vom 19. März 2010, in Kraft seit 1. Jan. 2011 (AS 2010 6015; BBl 2009 5917).
 [^72]: Fassung gemäss Ziff. I des BG vom 19. März 2010, in Kraft seit 1. Jan. 2011 (AS 2010 6015; BBl 2009 5917).
-[^73]: Fassung gemäss Ziff. I des BG vom 18. März 2022, in Kraft seit 1. Jan. 2023 (AS 2022 725; BBl 2021 2198).
-[^74]: Eingefügt durch Ziff. I des BG vom 19. März 2010, in Kraft seit 1. Jan. 2011 (AS 2010 6015; BBl 2009 5917).
-[^75]: Fassung gemäss Ziff. I des BG vom 18. März 2022, in Kraft seit 1. Jan. 2023 (AS 2022 725; BBl 2021 2198).
-[^76]: Fassung gemäss Ziff. I des BG vom 18. März 2022, in Kraft seit 1. Jan. 2023 (AS 2022 725; BBl 2021 2198).
+[^73]: Fassung gemäss Ziff. I des BG vom 19. März 2010, in Kraft seit 1. Jan. 2011 (AS 2010 6015; BBl 2009 5917).
+[^74]: Fassung gemäss Ziff. I des BG vom 19. März 2010, in Kraft seit 1. Jan. 2011 (AS 2010 6015; BBl 2009 5917).
+[^75]: Eingefügt durch Ziff. I des BG vom 19. März 2010, in Kraft seit 1. Jan. 2011 (AS 2010 6015; BBl 2009 5917).
+[^76]: Fassung gemäss Ziff. I des BG vom 19. März 2010, in Kraft seit 1. Jan. 2011 (AS 2010 6015; BBl 2009 5917).
 [^77]: Fassung gemäss Ziff. I des BG vom 19. März 2010, in Kraft seit 1. Jan. 2011 (AS 2010 6015; BBl 2009 5917).
-[^78]: Richtig: Kommando Ausbildung.
-[^79]: Eingefügt durch Ziff. I des BG vom 19. März 2010, in Kraft seit 1. Jan. 2011 (AS 2010 6015; BBl 2009 5917).
-[^80]: Fassung gemäss Ziff. I des BG vom 4. Okt. 2002, in Kraft seit 1. Jan. 2004 (AS 2003 3957; BBl 2002 858).
-[^81]: Fassung gemäss Ziff. I des BG vom 18. März 2022, in Kraft seit 1. Jan. 2023 (AS 2022 725; BBl 2021 2198).
-[^82]: Eingefügt durch Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2018 (AS 2016 4277, 2017 2297; BBl 2014 6955).
-[^83]: Fassung gemäss Ziff. I des BG vom 27. Sept. 2019, in Kraft seit 1. Juni 2020 (AS 2020 1547; BBl 2019 2177).
-[^84]: Eingefügt durch Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2018 (AS 2016 4277, 2017 2297; BBl 2014 6955).
-[^85]: Fassung gemäss Ziff. I des BG vom 18. März 2022, in Kraft seit 1. Jan. 2023 (AS 2022 725; BBl 2021 2198).
-[^86]: Fassung des zweiten Satzes gemäss Anhang 1 Ziff. II 40 des Datenschutzgesetzes vom 25. Sept. 2020, in Kraft seit 1. Sept. 2023 (AS 2022 491; BBl 2017 6941).
-[^87]: Fassung gemäss Ziff. I des BG vom 4. Okt. 2002, in Kraft seit 1. Jan. 2004 (AS 2003 3957; BBl 2002 858).
-[^88]: Eingefügt durch Ziff. I des BG vom 18. März 2022, in Kraft seit 1. Jan. 2023 (AS 2022 725; BBl 2021 2198).
-[^89]: Fassung gemäss Ziff. I des BG vom 18. März 2022, in Kraft seit 1. Jan. 2023 (AS 2022 725; BBl 2021 2198).
-[^90]: SR 818.101
-[^91]: SR 916.40
-[^92]: Fassung gemäss Ziff. I des BG vom 18. März 2022, in Kraft seit 1. Jan. 2023 (AS 2022 725; BBl 2021 2198).
-[^93]: Eingefügt durch Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2018 (AS 2016 4277, 2017 2297; BBl 2014 6955).
-[^94]: Eingefügt durch Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2018 (AS 2016 4277, 2017 2297; BBl 2014 6955).
-[^95]: Eingefügt durch Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2018 (AS 2016 4277, 2017 2297; BBl 2014 6955).
-[^96]: SR 172.021
-[^97]: SR 172.021
-[^98]: Fassung gemäss Anhang Ziff. 46 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, in Kraft seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
-[^99]: Eingefügt durch Ziff. I 5 des BG vom 23. Juni 2000 über Titel und Orden ausländischer Behörden, in Kraft seit 1. Febr. 2001 (AS 2001 114; BBl 1999 7922).
-[^100]: Eingefügt durch Ziff. I des BG vom 4. Okt. 2002, in Kraft seit 1. Jan. 2004 (AS 2003 3957; BBl 2002 858).
-[^101]: SR 231.1
-[^102]: Fassung gemäss Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2018 (AS 2016 4277, 2017 2297; BBl 2014 6955).
-[^103]: Aufgehoben durch Ziff. I des BG vom 18. März 2016, mit Wirkung seit 1. Jan. 2018 (AS 2016 4277, 2017 2297; BBl 2014 6955).
-[^104]: Fassung gemäss Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2018 (AS 2016 4277, 2017 2297; BBl 2014 6955).
+[^78]: Fassung gemäss Ziff. I des BG vom 18. März 2022, in Kraft seit 1. Jan. 2023 (AS 2022 725; BBl 2021 2198).
+[^79]: Eingefügt durch Ziff. I des BG vom 19. Dez. 2025, in Kraft seit 1. Juni 2026 (AS 2026 164; BBl 2025 960).
+[^80]: Eingefügt durch Ziff. I des BG vom 19. Dez. 2025, in Kraft seit 1. Juni 2026 (AS 2026 164; BBl 2025 960).
+[^81]: Eingefügt durch Ziff. I des BG vom 19. März 2010, in Kraft seit 1. Jan. 2011 (AS 2010 6015; BBl 2009 5917).
+[^82]: Fassung gemäss Ziff. I des BG vom 18. März 2022, in Kraft seit 1. Jan. 2023 (AS 2022 725; BBl 2021 2198).
+[^83]: Fassung gemäss Ziff. I des BG vom 18. März 2022, in Kraft seit 1. Jan. 2023 (AS 2022 725; BBl 2021 2198).
+[^84]: Fassung gemäss Ziff. I des BG vom 19. März 2010, in Kraft seit 1. Jan. 2011 (AS 2010 6015; BBl 2009 5917).
+[^85]: Eingefügt durch Ziff. I des BG vom 19. März 2010, in Kraft seit 1. Jan. 2011 (AS 2010 6015; BBl 2009 5917).
+[^86]: Fassung gemäss Ziff. I des BG vom 4. Okt. 2002, in Kraft seit 1. Jan. 2004 (AS 2003 3957; BBl 2002 858).
+[^87]: Fassung gemäss Ziff. I des BG vom 19. Dez. 2025, in Kraft seit 1. Juni 2026 (AS 2026 164; BBl 2025 960).
+[^88]: Eingefügt durch Ziff. I des BG vom 19. Dez. 2025, in Kraft seit 1. Juni 2026 (AS 2026 164; BBl 2025 960).
+[^89]: Eingefügt durch Ziff. I des BG vom 19. Dez. 2025, in Kraft seit 1. Juni 2026 (AS 2026 164; BBl 2025 960).
+[^90]: Eingefügt durch Ziff. I des BG vom 19. Dez. 2025, in Kraft seit 1. Juni 2026 (AS 2026 164; BBl 2025 960).
+[^91]: Eingefügt durch Ziff. I des BG vom 19. Dez. 2025, in Kraft seit 1. Juni 2026 (AS 2026 164; BBl 2025 960).
+[^92]: Eingefügt durch Ziff. I des BG vom 19. Dez. 2025, in Kraft seit 1. Juni 2026 (AS 2026 164; BBl 2025 960).
+[^93]: Ursprünglich: Art. 29a. Eingefügt durch Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2018 (AS 2016 4277, 2017 2297; BBl 2014 6955).
+[^94]: Fassung gemäss Ziff. I des BG vom 27. Sept. 2019, in Kraft seit 1. Juni 2020 (AS 2020 1547; BBl 2019 2177).
+[^95]: Zweiter Satz eingefügt durch Ziff. I des BG vom 19. Dez. 2025, in Kraft seit 1. Juni 2026 (AS 2026 164; BBl 2025 960).
+[^96]: Eingefügt durch Ziff. I des BG vom 18. März 2016 (AS 2016 4277; BBl 2014 6955). Aufgehoben durch Ziff. I des BG vom 19. Dez. 2025, mit Wirkung seit 1. Juni 2026 (AS 2026 164; BBl 2025 960).
+[^97]: Fassung gemäss Ziff. I des BG vom 18. März 2022, in Kraft seit 1. Jan. 2023 (AS 2022 725; BBl 2021 2198).
+[^98]: Fassung des zweiten Satzes gemäss Anhang 1 Ziff. II 40 des Datenschutzgesetzes vom 25. Sept. 2020, in Kraft seit 1. Sept. 2023 (AS 2022 491; BBl 2017 6941).
+[^99]: Fassung gemäss Ziff. I des BG vom 19. Dez. 2025, in Kraft seit 1. Juni 2026 (AS 2026 164; BBl 2025 960).
+[^100]: Fassung gemäss Ziff. I des BG vom 4. Okt. 2002, in Kraft seit 1. Jan. 2004 (AS 2003 3957; BBl 2002 858).
+[^101]: Eingefügt durch Ziff. I des BG vom 18. März 2022, in Kraft seit 1. Jan. 2023 (AS 2022 725; BBl 2021 2198).
+[^102]: Fassung gemäss Ziff. I des BG vom 18. März 2022, in Kraft seit 1. Jan. 2023 (AS 2022 725; BBl 2021 2198).
+[^103]: SR 818.101
+[^104]: SR 916.40
 [^105]: Fassung gemäss Ziff. I des BG vom 18. März 2022, in Kraft seit 1. Jan. 2023 (AS 2022 725; BBl 2021 2198).
-[^106]: Fassung gemäss Ziff. I des BG vom 4. Okt. 2002, in Kraft seit 1. Jan. 2004 (AS 2003 3957; BBl 2002 858).
-[^107]: Fassung gemäss Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2018 (AS 2016 4277, 2017 2297; BBl 2014 6955).
-[^108]: Fassung gemäss Ziff. I des BG vom 4. Okt. 2002, in Kraft seit 1. Jan. 2004 (AS 2003 3957; BBl 2002 858).
-[^109]: Fassung gemäss Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2018 (AS 2016 4277, 2017 2297; BBl 2014 6955).
-[^110]: Fassung gemäss Ziff. I des BG vom 4. Okt. 2002, in Kraft seit 1. Jan. 2004 (AS 2003 3957; BBl 2002 858).
-[^111]: Fassung gemäss Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2018 (AS 2016 4277, 2017 2297; BBl 2014 6955).
-[^112]: Fassung gemäss Ziff. I des BG vom 4. Okt. 2002, in Kraft seit 1. Jan. 2004 (AS 2003 3957; BBl 2002 858).
-[^113]: Eingefügt durch Ziff. I des BG vom 6. Okt. 2000 (AS 2001 2264; BBl 2000 477). Fassung gemäss Ziff. I des BG vom 19. März 2010, in Kraft seit 1. Jan. 2011 (AS 2010 6015; BBl 2009 5917).
-[^114]: Eingefügt durch Ziff. I des BG vom 18. März 2022, in Kraft seit 1. Jan. 2023 (AS 2022 725; BBl 2021 2198).
-[^115]: Eingefügt durch Ziff. I des BG vom 19. März 2010 (AS 2010 6015; BBl 2009 5917). Die Änd. gemäss BG vom 20. Juni 2014 über die Weiterbildung, in Kraft seit 1. Jan. 2017, betrifft nur den französischen und den italienischen Text (AS 2016 689; BBl 2013 3729).
-[^116]: Eingefügt durch Ziff. I des BG vom 18. März 2022, in Kraft seit 1. Jan. 2023 (AS 2022 725; BBl 2021 2198).
-[^117]: Eingefügt durch Ziff. I des BG vom 18. März 2022, in Kraft seit 1. Jan. 2023 (AS 2022 725; BBl 2021 2198).
+[^106]: Eingefügt durch Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2018 (AS 2016 4277, 2017 2297; BBl 2014 6955).
+[^107]: Eingefügt durch Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2018 (AS 2016 4277, 2017 2297; BBl 2014 6955).
+[^108]: Eingefügt durch Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2018 (AS 2016 4277, 2017 2297; BBl 2014 6955).
+[^109]: Fassung gemäss Ziff. I des BG vom 19. Dez. 2025, in Kraft seit 1. Juni 2026 (AS 2026 164; BBl 2025 960).
+[^110]: SR 172.021
+[^111]: SR 172.021
+[^112]: Fassung gemäss Anhang Ziff. 46 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, in Kraft seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
+[^113]: Eingefügt durch Ziff. I 5 des BG vom 23. Juni 2000 über Titel und Orden ausländischer Behörden, in Kraft seit 1. Febr. 2001 (AS 2001 114; BBl 1999 7922).
+[^114]: Eingefügt durch Ziff. I des BG vom 4. Okt. 2002, in Kraft seit 1. Jan. 2004 (AS 2003 3957; BBl 2002 858).
+[^115]: Fassung gemäss Ziff. I des BG vom 19. Dez. 2025, in Kraft seit 1. Juni 2026 (AS 2026 164; BBl 2025 960).
+[^116]: SR 231.1
+[^117]: Eingefügt durch Ziff. I des BG vom 19. Dez. 2025, in Kraft seit 1. Juni 2026 (AS 2026 164; BBl 2025 960).
 [^118]: Fassung gemäss Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2018 (AS 2016 4277, 2017 2297; BBl 2014 6955).
-[^119]: Fassung gemäss Anhang Ziff. 1 des BG vom 21. März 2025, in Kraft seit 1. Jan. 2026 (AS 2025 703; BBl 2024 1216).
+[^119]: Aufgehoben durch Ziff. I des BG vom 18. März 2016, mit Wirkung seit 1. Jan. 2018 (AS 2016 4277, 2017 2297; BBl 2014 6955).
 [^120]: Fassung gemäss Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2018 (AS 2016 4277, 2017 2297; BBl 2014 6955).
-[^121]: Aufgehoben durch Ziff. I des BG vom 18. März 2022, mit Wirkung seit 1. Jan. 2023 (AS 2022 725; BBl 2021 2198).
-[^122]: Eingefügt durch Ziff. I des BG vom 4. Okt. 2002, in Kraft seit 1. Jan. 2004 (AS 2003 3957; BBl 2002 858).
-[^123]: Fassung gemäss Ziff. I des BG vom 19. März 2010, in Kraft seit 1. Jan. 2011 (AS 2010 6015; BBl 2009 5917).
-[^124]: Fassung gemäss Ziff. I des BG vom 19. März 2010, in Kraft seit 1. Jan. 2011 (AS 2010 6015; BBl 2009 5917).
-[^125]: Eingefügt durch Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2018 (AS 2016 4277, 2017 2297; BBl 2014 6955).
-[^126]: Fassung gemäss Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2018 (AS 2016 4277, 2017 2297; BBl 2014 6955).
-[^127]: Fassung gemäss Ziff. I des BG vom 19. März 2010, in Kraft seit 1. Jan. 2011 (AS 2010 6015; BBl 2009 5917).
-[^128]: Fassung gemäss Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2018 (AS 2016 4277, 2017 2297; BBl 2014 6955).
-[^129]: Aufgehoben durch Ziff. I des BG vom 19. März 2010, mit Wirkung seit 1. Jan. 2011 (AS 2010 6015; BBl 2009 5917).
-[^130]: Eingefügt durch Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2018 (AS 2016 4277, 2017 2297; BBl 2014 6955).
-[^131]: Fassung gemäss Ziff. I des BG vom 4. Okt. 2002, in Kraft seit 1. Jan. 2004 (AS 2003 3957; BBl 2002 858).
-[^132]: Fassung gemäss Ziff. I des BG vom 4. Okt. 2002, in Kraft seit 1. Jan. 2004 (AS 2003 3957; BBl 2002 858).
-[^133]: Fassung gemäss Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2018 (AS 2016 4277, 2017 2297; BBl 2014 6955).
-[^134]: Fassung gemäss Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2018 (AS 2016 4277, 2017 2297; BBl 2014 6955).
-[^135]: Eingefügt durch Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2018 (AS 2016 4277, 2017 2297; BBl 2014 6955).
+[^121]: Fassung gemäss Ziff. I des BG vom 18. März 2022, in Kraft seit 1. Jan. 2023 (AS 2022 725; BBl 2021 2198).
+[^122]: Fassung gemäss Ziff. I des BG vom 4. Okt. 2002, in Kraft seit 1. Jan. 2004 (AS 2003 3957; BBl 2002 858).
+[^123]: Fassung gemäss Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2018 (AS 2016 4277, 2017 2297; BBl 2014 6955).
+[^124]: Fassung gemäss Ziff. I des BG vom 4. Okt. 2002, in Kraft seit 1. Jan. 2004 (AS 2003 3957; BBl 2002 858).
+[^125]: Fassung gemäss Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2018 (AS 2016 4277, 2017 2297; BBl 2014 6955).
+[^126]: Fassung gemäss Ziff. I des BG vom 19. Dez. 2025, in Kraft seit 1. Juni 2026 (AS 2026 164; BBl 2025 960).
+[^127]: Fassung gemäss Ziff. I des BG vom 4. Okt. 2002, in Kraft seit 1. Jan. 2004 (AS 2003 3957; BBl 2002 858).
+[^128]: Fassung gemäss Ziff. I des BG vom 19. Dez. 2025, in Kraft seit 1. Juni 2026 (AS 2026 164; BBl 2025 960).
+[^129]: Eingefügt durch Ziff. I des BG vom 6. Okt. 2000 (AS 2001 2264; BBl 2000 477). Fassung gemäss Ziff. I des BG vom 19. März 2010, in Kraft seit 1. Jan. 2011 (AS 2010 6015; BBl 2009 5917).
+[^130]: Eingefügt durch Ziff. I des BG vom 18. März 2022, in Kraft seit 1. Jan. 2023 (AS 2022 725; BBl 2021 2198).
+[^131]: Eingefügt durch Ziff. I des BG vom 19. März 2010 (AS 2010 6015; BBl 2009 5917). Fassung gemäss Ziff. I des BG vom 19. Dez. 2025, in Kraft seit 1. Juni 2026 (AS 2026 164; BBl 2025 960).
+[^132]: Eingefügt durch Ziff. I des BG vom 18. März 2022, in Kraft seit 1. Jan. 2023 (AS 2022 725; BBl 2021 2198).
+[^133]: Eingefügt durch Ziff. I des BG vom 18. März 2022, in Kraft seit 1. Jan. 2023 (AS 2022 725; BBl 2021 2198).
+[^134]: Fassung gemäss Ziff. I des BG vom 19. Dez. 2025, in Kraft seit 1. Juni 2026 (AS 2026 164; BBl 2025 960).
+[^135]: Fassung gemäss Ziff. I des BG vom 19. Dez. 2025, in Kraft seit 1. Juni 2026 (AS 2026 164; BBl 2025 960).
 [^136]: Fassung gemäss Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2018 (AS 2016 4277, 2017 2297; BBl 2014 6955).
-[^137]: Fassung gemäss Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2018 (AS 2016 4277, 2017 2297; BBl 2014 6955).
-[^138]: Fassung gemäss Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2018 (AS 2016 4277, 2017 2297; BBl 2014 6955).
-[^139]: Fassung gemäss Ziff. I des BG vom 18. März 2022, in Kraft seit 1. Jan. 2023 (AS 2022 725; BBl 2021 2198).
-[^140]: Fassung gemäss Ziff. I des BG vom 18. März 2022, in Kraft seit 1. Jan. 2023 (AS 2022 725; BBl 2021 2198).
-[^141]: Fassung gemäss Ziff. I des BG vom 4. Okt. 2002, in Kraft seit 1. Jan. 2004 (AS 2003 3957; BBl 2002 858).
-[^142]: Eingefügt durch Ziff. I des BG vom 4. Okt. 2002, in Kraft seit 1. Jan. 2004 (AS 2003 3957; BBl 2002 858).
+[^137]: Fassung gemäss Anhang Ziff. 1 des BG vom 21. März 2025, in Kraft seit 1. Jan. 2026 (AS 2025 703; BBl 2024 1216).
+[^138]: Fassung gemäss Ziff. I des BG vom 19. Dez. 2025, in Kraft seit 1. Juni 2026 (AS 2026 164; BBl 2025 960).
+[^139]: Fassung gemäss Ziff. I des BG vom 19. Dez. 2025, in Kraft seit 1. Juni 2026 (AS 2026 164; BBl 2025 960).
+[^140]: Fassung gemäss Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2018 (AS 2016 4277, 2017 2297; BBl 2014 6955).
+[^141]: Fassung gemäss Ziff. I des BG vom 19. Dez. 2025, in Kraft seit 1. Juni 2026 (AS 2026 164; BBl 2025 960).
+[^142]: Aufgehoben durch Ziff. I des BG vom 18. März 2022, mit Wirkung seit 1. Jan. 2023 (AS 2022 725; BBl 2021 2198).
 [^143]: Eingefügt durch Ziff. I des BG vom 4. Okt. 2002, in Kraft seit 1. Jan. 2004 (AS 2003 3957; BBl 2002 858).
-[^144]: Eingefügt durch Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2018 (AS 2016 4277, 2017 2297; BBl 2014 6955).
-[^145]: Eingefügt durch Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2018 (AS 2016 4277, 2017 2297; BBl 2014 6955).
-[^146]: Fassung gemäss Ziff. I des BG vom 6. Okt. 2000, in Kraft seit 1. Sept. 2001 (AS 2001 2266 2267; BBl 2000 477).
-[^147]: Fassung gemäss Ziff. I des BG vom 4. Okt. 2002, in Kraft seit 1. Jan. 2004 (AS 2003 3957; BBl 2002 858).
-[^148]: Eingefügt durch Ziff. I des BG vom 6. Okt. 2000, in Kraft seit 1. Sept. 2001 (AS 2001 2266; BBl 2000 477).
-[^149]: Eingefügt durch Ziff. I des BG vom 6. Okt. 2000, in Kraft seit 1. Sept. 2001 (AS 2001 2266; BBl 2000 477).
-[^150]: Fassung gemäss Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2018 (AS 2016 4277, 2017 2297; BBl 2014 6955).
-[^151]: Fassung gemäss Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2018 (AS 2016 4277, 2017 2297; BBl 2014 6955).
-[^152]: Eingefügt durch Ziff. I des BG vom 18. März 2022, in Kraft seit 1. Jan. 2023 (AS 2022 725; BBl 2021 2198).
-[^153]: Eingefügt durch Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2017 (AS 2016 4277; BBl 2014 6955).
-[^154]: Fassung gemäss Ziff. I des BG vom 18. März 2022, in Kraft seit 1. Jan. 2023 (AS 2022 725; BBl 2021 2198).
+[^144]: Fassung gemäss Ziff. I des BG vom 19. Dez. 2025, in Kraft seit 1. Juni 2026 (AS 2026 164; BBl 2025 960).
+[^145]: Fassung gemäss Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2018 (AS 2016 4277, 2017 2297; BBl 2014 6955).
+[^146]: Fassung gemäss Ziff. I des BG vom 19. März 2010, in Kraft seit 1. Jan. 2011 (AS 2010 6015; BBl 2009 5917).
+[^147]: Fassung gemäss Ziff. I des BG vom 19. Dez. 2025, in Kraft seit 1. Juni 2026 (AS 2026 164; BBl 2025 960).
+[^148]: Fassung gemäss Ziff. I des BG vom 19. Dez. 2025, in Kraft seit 1. Juni 2026 (AS 2026 164; BBl 2025 960).
+[^149]: Fassung gemäss Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2018 (AS 2016 4277, 2017 2297; BBl 2014 6955).
+[^150]: Fassung gemäss Ziff. I des BG vom 19. Dez. 2025, in Kraft seit 1. Juni 2026 (AS 2026 164; BBl 2025 960).
+[^151]: Aufgehoben durch Ziff. I des BG vom 19. März 2010, mit Wirkung seit 1. Jan. 2011 (AS 2010 6015; BBl 2009 5917).
+[^152]: Eingefügt durch Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2018 (AS 2016 4277, 2017 2297; BBl 2014 6955).
+[^153]: Fassung gemäss Ziff. I des BG vom 4. Okt. 2002, in Kraft seit 1. Jan. 2004 (AS 2003 3957; BBl 2002 858).
+[^154]: Fassung gemäss Ziff. I des BG vom 4. Okt. 2002, in Kraft seit 1. Jan. 2004 (AS 2003 3957; BBl 2002 858).
 [^155]: Fassung gemäss Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2018 (AS 2016 4277, 2017 2297; BBl 2014 6955).
 [^156]: Fassung gemäss Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2018 (AS 2016 4277, 2017 2297; BBl 2014 6955).
-[^157]: Eingefügt durch Ziff. I des BG vom 4. Okt. 2002, in Kraft seit 1. Jan. 2004 (AS 2003 3957; BBl 2002 858).
-[^158]: Fassung gemäss Ziff. I des BG vom 4. Okt. 2002, in Kraft seit 1. Jan. 2004 (AS 2003 3957; BBl 2002 858).
-[^159]: Fassung gemäss Ziff. I des BG vom 4. Okt. 2002, in Kraft seit 1. Jan. 2004 (AS 2003 3957; BBl 2002 858).
-[^160]: Fassung des zweiten Satzes gemäss Ziff. I des BG vom 4. Okt. 2002, in Kraft seit 1. Jan. 2004 (AS 2003 3957; BBl 2002 858).
-[^161]: Aufgehoben durch Ziff. I des BG vom 4. Okt. 2002, mit Wirkung seit 1. Jan. 2004 (AS 2003 3957; BBl 2002 858).
-[^162]: Fassung des zweiten Satzes gemäss Ziff. I des BG vom 19. März 2010, in Kraft seit 1. Jan. 2011 (AS 2010 6015; BBl 2009 5917).
-[^163]: Fassung gemäss Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2018 (AS 2016 4277, 2017 2297; BBl 2014 6955).
-[^164]: Aufgehoben durch Ziff. I des BG vom 18. März 2016, mit Wirkung seit 1. Jan. 2018 (AS 2016 4277, 2017 2297; BBl 2014 6955).
-[^165]: Fassung gemäss Ziff. I des BG vom 4. Okt. 2002, in Kraft seit 1. Jan. 2004 (AS 2003 3957; BBl 2002 858).
-[^166]: Fassung gemäss Ziff. I des BG vom 4. Okt. 2002, in Kraft seit 1. Jan. 2004 (AS 2003 3957; BBl 2002 858).
-[^167]: Aufgehoben durch Ziff. I des BG vom 4. Okt. 2002, mit Wirkung seit 1. Jan. 2004 (AS 2003 3957; BBl 2002 858).
-[^168]: Fassung gemäss Ziff. I des BG vom 19. März 2010, in Kraft seit 1. Jan. 2011 (AS 2010 6015; BBl 2009 5917).
-[^169]: Fassung gemäss Ziff. I des BG vom 4. Okt. 2002, in Kraft seit 1. Jan. 2004 (AS 2003 3957; BBl 2002 858).
-[^170]: Fassung gemäss Ziff. I des BG vom 18. März 2022, in Kraft seit 1. Jan. 2023 (AS 2022 725; BBl 2021 2198).
-[^171]: Fassung gemäss Ziff. I des BG vom 18. März 2022, in Kraft seit 1. Jan. 2023 (AS 2022 725; BBl 2021 2198).
-[^172]: SR 364
-[^173]: Eingefügt durch Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2018 (AS 2016 4277, 2017 2297; BBl 2014 6955).
-[^174]: Fassung gemäss Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2018 (AS 2016 4277, 2017 2297; BBl 2014 6955).
+[^157]: Eingefügt durch Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2018 (AS 2016 4277, 2017 2297; BBl 2014 6955).
+[^158]: Fassung gemäss Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2018 (AS 2016 4277, 2017 2297; BBl 2014 6955).
+[^159]: Fassung gemäss Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2018 (AS 2016 4277, 2017 2297; BBl 2014 6955).
+[^160]: Fassung gemäss Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2018 (AS 2016 4277, 2017 2297; BBl 2014 6955).
+[^161]: Fassung gemäss Ziff. I des BG vom 18. März 2022, in Kraft seit 1. Jan. 2023 (AS 2022 725; BBl 2021 2198).
+[^162]: Eingefügt durch Ziff. I des BG vom 19. Dez. 2025, in Kraft seit 1. Juni 2026 (AS 2026 164; BBl 2025 960).
+[^163]: Fassung gemäss Ziff. I des BG vom 18. März 2022, in Kraft seit 1. Jan. 2023 (AS 2022 725; BBl 2021 2198).
+[^164]: Fassung gemäss Ziff. I des BG vom 4. Okt. 2002, in Kraft seit 1. Jan. 2004 (AS 2003 3957; BBl 2002 858).
+[^165]: Eingefügt durch Ziff. I des BG vom 4. Okt. 2002, in Kraft seit 1. Jan. 2004 (AS 2003 3957; BBl 2002 858).
+[^166]: Eingefügt durch Ziff. I des BG vom 4. Okt. 2002, in Kraft seit 1. Jan. 2004 (AS 2003 3957; BBl 2002 858).
+[^167]: Eingefügt durch Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2018 (AS 2016 4277, 2017 2297; BBl 2014 6955).
+[^168]: Eingefügt durch Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2018 (AS 2016 4277, 2017 2297; BBl 2014 6955).
+[^169]: Fassung gemäss Ziff. I des BG vom 6. Okt. 2000, in Kraft seit 1. Sept. 2001 (AS 2001 2266 2267; BBl 2000 477).
+[^170]: Fassung gemäss Ziff. I des BG vom 4. Okt. 2002, in Kraft seit 1. Jan. 2004 (AS 2003 3957; BBl 2002 858).
+[^171]: Eingefügt durch Ziff. I des BG vom 6. Okt. 2000, in Kraft seit 1. Sept. 2001 (AS 2001 2266; BBl 2000 477).
+[^172]: Eingefügt durch Ziff. I des BG vom 6. Okt. 2000, in Kraft seit 1. Sept. 2001 (AS 2001 2266; BBl 2000 477).
+[^173]: Fassung gemäss Ziff. I des BG vom 19. Dez. 2025, in Kraft seit 1. Juni 2026 (AS 2026 164; BBl 2025 960).
+[^174]: Fassung gemäss Ziff. I des BG vom 19. Dez. 2025, in Kraft seit 1. Juni 2026 (AS 2026 164; BBl 2025 960).
 [^175]: Fassung gemäss Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2018 (AS 2016 4277, 2017 2297; BBl 2014 6955).
 [^176]: Fassung gemäss Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2018 (AS 2016 4277, 2017 2297; BBl 2014 6955).
-[^177]: Aufgehoben durch Ziff. I des BG vom 4. Okt. 2002, mit Wirkung seit 1. Jan. 2004 (AS 2003 3957; BBl 2002 858).
-[^178]: Fassung gemäss Ziff. I des BG vom 18. März 2022, in Kraft seit 1. Jan. 2023 (AS 2022 725; BBl 2021 2198).
-[^179]: Fassung gemäss Ziff. I des BG vom 18. März 2022, in Kraft seit 1. Jan. 2023 (AS 2022 725; BBl 2021 2198).
-[^180]: Aufgehoben durch Ziff. I des BG vom 4. Okt. 2002, mit Wirkung seit 1. Jan. 2004 (AS 2003 3957; BBl 2002 858).
-[^181]: Fassung gemäss Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2018 (AS 2016 4277, 2017 2297; BBl 2014 6955).
-[^182]: Fassung gemäss Anhang Ziff. 2 des BG vom 3. Okt. 2008 über die Zuständigkeiten im Bereich des zivilen Nachrichtendienstes, in Kraft seit 1. Jan. 2010 (AS 2009 6565; BBl 2008 4015 4035).
-[^183]: Zweiter Satz eingefügt durch Ziff. I des BG vom 18. März 2022, in Kraft seit 1. Jan. 2023 (AS 2022 725; BBl 2021 2198).
-[^184]: SR 121
-[^185]: Eingefügt durch Anhang Ziff. 4 des BG vom 23. Dez. 2011 (AS 2012 3745 5525; BBl 2007 5037, 2010 7841). Fassung gemäss Anhang Ziff. II 8 des Nachrichtendienstgesetzes vom 25. Sept. 2015, in Kraft seit 1. Sept. 2017 (AS 2017 4095; BBl 2014 2105).
-[^186]: Eingefügt durch Anhang Ziff. 4 des BG vom 23. Dez. 2011, in Kraft seit 1. Nov. 2012 (AS 2012 3745 5525; BBl 2007 5037, 2010 7841).
-[^187]: Eingefügt durch Anhang Ziff. 4 des BG vom 23. Dez. 2011 (AS 2012 3745 5525; BBl 2007 5037, 2010 7841). Fassung gemäss Anhang Ziff. II 8 des Nachrichtendienstgesetzes vom 25. Sept. 2015, in Kraft seit 1. Sept. 2017 (AS 2017 4095; BBl 2014 2105).
-[^188]: Fassung gemäss Anhang 1 Ziff. II 40 des Datenschutzgesetzes vom 25. Sept. 2020, in Kraft seit 1. Sept. 2023 (AS 2022 491; BBl 2017 6941).
-[^189]: Eingefügt durch Ziff. I des BG vom 4. Okt. 2002 (AS 2003 3957; BBl 2002 858). Fassung gemäss Anhang Ziff. 2 des BG vom 3. Okt. 2008 über die Zuständigkeiten im Bereich des zivilen Nachrichtendienstes, in Kraft seit 1. Jan. 2010 (AS 2009 6565; BBl 2008 4015 4035).
-[^190]: Fassung gemäss Ziff. I des BG vom 4. Okt. 2002, in Kraft seit 1. Jan. 2004 (AS 2003 3957; BBl 2002 858).
-[^191]: Fassung gemäss Anhang Ziff. II 8 des Nachrichtendienstgesetzes vom 25. Sept. 2015, in Kraft seit 1. Sept. 2017 (AS 2017 4095; BBl 2014 2105).
-[^192]: Fassung gemäss Anhang 1 Ziff. II 40 des Datenschutzgesetzes vom 25. Sept. 2020, in Kraft seit 1. Sept. 2023 (AS 2022 491; BBl 2017 6941).
-[^193]: Eingefügt durch Anhang Ziff. II 8 des Nachrichtendienstgesetzes vom 25. Sept. 2015, in Kraft seit 1. Sept. 2017 (AS 2017 4095; BBl 2014 2105).
-[^194]: Eingefügt durch Ziff. I des BG vom 4. Okt. 2002 (AS 2003 3957; BBl 2002 858). Fassung gemäss Anhang Ziff. 2 des BG vom 3. Okt. 2008 über die Zuständigkeiten im Bereich des zivilen Nachrichtendienstes, in Kraft seit 1. Jan. 2010 (AS 2009 6565; BBl 2008 4015 4035).
-[^195]: Eingefügt durch Ziff. I des BG vom 4. Okt. 2002 (AS 2003 3957; BBl 2002 858). Fassung gemäss Anhang Ziff. II 8 des Nachrichtendienstgesetzes vom 25. Sept. 2015, in Kraft seit 1. Sept. 2017 (AS 2017 4095; BBl 2014 2105).
-[^196]: Eingefügt durch Anhang Ziff. II 8 des Nachrichtendienstgesetzes vom 25. Sept. 2015, in Kraft seit 1. Sept. 2017 (AS 2017 4095; BBl 2014 2105).
-[^197]: Fassung gemäss Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2018 (AS 2016 4277, 2017 2297; BBl 2014 6955).
-[^198]: Fassung gemäss Anhang 1 Ziff. II 40 des Datenschutzgesetzes vom 25. Sept. 2020, in Kraft seit 1. Sept. 2023 (AS 2022 491; BBl 2017 6941).
-[^199]: Fassung gemäss Anhang 1 Ziff. II 40 des Datenschutzgesetzes vom 25. Sept. 2020, in Kraft seit 1. Sept. 2023 (AS 2022 491; BBl 2017 6941).
-[^200]: SR 235.1
-[^201]: SR 364
-[^202]: Fassung gemäss Anhang 1 Ziff. II 40 des Datenschutzgesetzes vom 25. Sept. 2020, in Kraft seit 1. Sept. 2023 (AS 2022 491; BBl 2017 6941).
-[^203]: Fassung gemäss Ziff. I des BG vom 4. Okt. 2002, in Kraft seit 1. Jan. 2004 (AS 2003 3957; BBl 2002 858).
-[^204]: Fassung gemäss Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2018 (AS 2016 4277, 2017 2297; BBl 2014 6955).
-[^205]: Fassung gemäss Ziff. I des BG vom 19. März 2010, in Kraft seit 1. Jan. 2011 (AS 2010 6015; BBl 2009 5917).
-[^206]: Fassung gemäss Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2018 (AS 2016 4277, 2017 2297; BBl 2014 6955).
-[^207]: Aufgehoben durch Ziff. I des BG vom 4. Okt. 2002, mit Wirkung seit 1. Jan. 2004 (AS 2003 3957; BBl 2002 858).
-[^208]: Fassung gemäss Ziff. I des BG vom 19. März 2010, in Kraft seit 1. Jan. 2011 (AS 2010 6015; BBl 2009 5917).
-[^209]: Fassung gemäss Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2018 (AS 2016 4277, 2017 2297; BBl 2014 6955).
-[^210]: Fassung des zweiten Satzes gemäss Ziff. I des BG vom 18. März 2022, in Kraft seit 1. Jan. 2023 (AS 2022 725; BBl 2021 2198).
-[^211]: Eingefügt durch Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2018 (AS 2016 4277, 2017 2297; BBl 2014 6955).
-[^212]: Fassung gemäss Ziff. II 8 des BG vom 6. Okt. 2006 über die Neugestaltung des Finanzausgleichs und die Aufgabenteilung zwischen Bund und Kantonen (NFA), in Kraft seit 1. Jan. 2008 (AS 2007 5779; BBl 2005 6029).
-[^213]: Fassung gemäss Ziff. II 8 des BG vom 6. Okt. 2006 über die Neugestaltung des Finanzausgleichs und die Aufgabenteilung zwischen Bund und Kantonen (NFA), in Kraft seit 1. Jan. 2008 (AS 2007 5779; BBl 2005 6029).
-[^214]: Fassung gemäss Ziff. II 8 des BG vom 6. Okt. 2006 über die Neugestaltung des Finanzausgleichs und die Aufgabenteilung zwischen Bund und Kantonen (NFA), in Kraft seit 1. Jan. 2008 (AS 2007 5779; BBl 2005 6029).
-[^215]: Eingefügt durch Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2018 (AS 2016 4277, 2017 2297; BBl 2014 6955).
-[^216]: Eingefügt durch Ziff. II 8 des BG vom 6. Okt. 2006 über die Neugestaltung des Finanzausgleichs und die Aufgabenteilung zwischen Bund und Kantonen (NFA), in Kraft seit 1. Jan. 2008 (AS 2007 5779; BBl 2005 6029).
-[^217]: Aufgehoben durch Ziff. II 8 des BG vom 6. Okt. 2006 über die Neugestaltung des Finanzausgleichs und die Aufgabenteilung zwischen Bund und Kantonen (NFA), mit Wirkung seit 1. Jan. 2008 (AS 2007 5779; BBl 2005 6029).
-[^218]: Eingefügt durch Ziff. I des BG vom 19. März 2010, in Kraft seit 1. Jan. 2011 (AS 2010 6015; BBl 2009 5917).
-[^219]: Eingefügt durch Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2018 (AS 2016 4277, 2017 2297; BBl 2014 6955).
-[^220]: Eingefügt durch Ziff. I des BG vom 19. März 2010, in Kraft seit 1. Jan. 2011 (AS 2010 6015; BBl 2009 5917).
-[^221]: Aufgehoben durch Ziff. II 8 des BG vom 6. Okt. 2006 über die Neugestaltung des Finanzausgleichs und die Aufgabenteilung zwischen Bund und Kantonen (NFA), mit Wirkung seit 1. Jan. 2008 (AS 2007 5779; BBl 2005 6029).
-[^222]: Eingefügt durch Anhang Ziff. 4 des Zollgesetzes vom 18. März 2005, in Kraft seit 1. Mai 2007 (AS 2007 1411; BBl 2004 567).
-[^223]: Aufgehoben durch Ziff. II 8 des BG vom 6. Okt. 2006 über die Schaffung und die Änderung von Erlassen zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA), mit Wirkung seit 1. Jan. 2008 (AS 2007 5779; BBl 2005 6029).
-[^224]: Eingefügt durch Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2018 (AS 2016 4277, 2017 2297; BBl 2014 6955).
-[^225]: Fassung gemäss Ziff. I 3 des BG vom 25. Sept. 2015 über Verbesserungen beim Informationsaustausch zwischen Behörden im Umgang mit Waffen, in Kraft seit 1. Juli 2016 (AS 2016 1831; BBl 2014 303).
-[^226]: Die Berichtigung der RedK der BVers vom 23. Aug. 2016, veröffentlicht am 13. Sept. 2016 betrifft nur den französischen Text (AS 2016 3167).
-[^227]: SR 128
-[^228]: Fassung gemäss Anhang 1 Ziff. 12 des Informationssicherheitsgesetzes vom 18. Dez. 2020, in Kraft seit 1. Jan. 2024 (AS 2022 232; 2023 650; BBl 2017 2953).
-[^229]: Fassung gemäss Ziff. I des BG vom 18. März 2022, in Kraft seit 1. Jan. 2023 (AS 2022 725; BBl 2021 2198).
-[^230]: Aufgehoben durch Ziff. I des BG vom 4. Okt. 2002, mit Wirkung seit 1. Jan. 2004 (AS 2003 3957; BBl 2002 858).
-[^231]: Fassung gemäss Ziff. I des BG vom 18. März 2022, in Kraft seit 1. Jan. 2023 (AS 2022 725; BBl 2021 2198).
-[^232]: Eingefügt durch Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2018 (AS 2016 4277, 2017 2297; BBl 2014 6955).
-[^233]: Aufgehoben durch Ziff. II 8 des BG vom 6. Okt. 2006 über die Schaffung und die Änderung von Erlassen zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA), mit Wirkung seit 1. Jan. 2008 (AS 2007 5779; BBl 2005 6029).
-[^234]: Fassung gemäss Ziff. I des BG vom 4. Okt. 2002, in Kraft seit 1. Jan. 2004 (AS 2003 3957; BBl 2002 858).
-[^235]: Fassung des zweiten Satzes gemäss Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2018 (AS 2016 4277, 2017 2297; BBl 2014 6955).
-[^236]: Aufgehoben durch Ziff. I des BG vom 4. Okt. 2002, mit Wirkung seit 1. Jan. 2004 (AS 2003 3957; BBl 2002 858).
-[^237]: Fassung gemäss Ziff. I des BG vom 4. Okt. 2002, in Kraft seit 1. Jan. 2004 (AS 2003 3957; BBl 2002 858).
-[^238]: Fassung gemäss Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2018 (AS 2016 4277, 2017 2297; BBl 2014 6955).
-[^239]: Fassung gemäss Ziff. I des BG vom 4. Okt. 2002, in Kraft seit 1. Jan. 2004 (AS 2003 3957; BBl 2002 858).
-[^240]: Fassung gemäss Ziff. I des BG vom 18. März 2022, in Kraft seit 1. Jan. 2023 (AS 2022 725; BBl 2021 2198).
-[^241]: Fassung gemäss Ziff. I des BG vom 19. März 2010, in Kraft seit 1. Jan. 2011 (AS 2010 6015; BBl 2009 5917).
-[^242]: Eingefügt durch Ziff. I 4 des BG vom 18. Juni 1999 über die Koordination und Vereinfachung von Entscheidverfahren, in Kraft seit 1. Jan. 2000 (AS 1999 3071; BBl 1998 2591).
-[^243]: Fassung gemäss Ziff. I des BG vom 19. März 2010, in Kraft seit 1. Jan. 2011 (AS 2010 6015; BBl 2009 5917).
-[^244]: Fassung gemäss Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2018 (AS 2016 4277, 2017 2297; BBl 2014 6955).
-[^245]: Eingefügt durch Ziff. I des BG vom 19. März 2010, in Kraft seit 1. Jan. 2011 (AS 2010 6015; BBl 2009 5917).
-[^246]: Fassung gemäss Ziff. I 3 des BG vom 18. Juni 1999 über die Koordination und Vereinfachung von Entscheidverfahren, in Kraft seit 1. Jan. 2000 (AS 1999 3071; BBl 1998 2591).
-[^247]: SR 700
-[^248]: Fassung gemäss Anhang Ziff. 6 des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2021 (AS 2020 4085; BBl 2018 4713).
-[^249]: SR 172.021
-[^250]: SR 711
-[^251]: Aufgehoben durch Anhang Ziff. 6 des BG vom 19. Juni 2020, mit Wirkung seit 1. Jan. 2021 (AS 2020 4085; BBl 2018 4713).
-[^252]: Aufgehoben durch Anhang Ziff. 6 des BG vom 19. Juni 2020, mit Wirkung seit 1. Jan. 2021 (AS 2020 4085; BBl 2018 4713).
-[^253]: SR 172.021
-[^254]: Fassung gemäss Anhang Ziff. 6 des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2021 (AS 2020 4085; BBl 2018 4713).
-[^255]: SR 711
-[^256]: Fassung gemäss Anhang Ziff. 6 des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2021 (AS 2020 4085; BBl 2018 4713).
-[^257]: SR 172.010
-[^258]: SR 510.518
-[^259]: Fassung gemäss Anhang Ziff. 6 des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2021 (AS 2020 4085; BBl 2018 4713).
-[^260]: SR 711
-[^261]: Fassung gemäss Anhang Ziff. 6 des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2021 (AS 2020 4085; BBl 2018 4713).
-[^262]: Aufgehoben durch Anhang Ziff. 6 des BG vom 19. Juni 2020, mit Wirkung seit 1. Jan. 2021 (AS 2020 4085; BBl 2018 4713).
-[^263]: Aufgehoben durch Anhang Ziff. 46 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, mit Wirkung seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
-[^264]: Fassung gemäss Anhang Ziff. 46 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, in Kraft seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
-[^265]: Eingefügt durch Ziff. I des BG vom 19. März 2010, in Kraft seit 1. Jan. 2011 (AS 2010 6015; BBl 2009 5917).
-[^266]: Eingefügt durch Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2018 (AS 2016 4277, 2017 2297; BBl 2014 6955).
-[^267]: Fassung gemäss Ziff. I des BG vom 19. März 2010, in Kraft seit 1. Jan. 2011 (AS 2010 6015; BBl 2009 5917).
-[^268]: SR 711
-[^269]: Zweiter Satz aufgehoben durch Ziff. I des BG vom 4. Okt. 2002, mit Wirkung seit 1. Jan. 2004 (AS 2003 3957; BBl 2002 858).
-[^270]: Fassung gemäss Ziff. I des BG vom 19. März 2010, in Kraft seit 1. Jan. 2011 (AS 2010 6015; BBl 2009 5917).
-[^271]: SR 220
-[^272]: Fassung gemäss Ziff. I des BG vom 4. Okt. 2002, in Kraft seit 1. Jan. 2004 (AS 2003 3957; BBl 2002 858).
-[^273]: SR 172.021
-[^274]: Fassung gemäss Ziff. I des BG vom 19. März 2010, in Kraft seit 1. Jan. 2011 (AS 2010 6015; BBl 2009 5917).
-[^275]: Fassung gemäss Anhang Ziff. 6 des BG vom 15. Juni 2018 (Revision des Verjährungsrechts), in Kraft seit 1. Jan. 2020 (AS 2018 5343; BBl 2014 235).
-[^276]: SR 220
-[^277]: Fassung gemäss Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2018 (AS 2016 4277, 2017 2297; BBl 2014 6955).
-[^278]: Fassung gemäss Ziff. I des BG vom 4. Okt. 2002, in Kraft seit 1. Jan. 2004 (AS 2003 3957; BBl 2002 858).
-[^279]: Fassung gemäss Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2018 (AS 2016 4277, 2017 2297; BBl 2014 6955).
-[^280]: Fassung gemäss Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2018 (AS 2016 4277, 2017 2297; BBl 2014 6955).
-[^281]: Fassung gemäss Anhang Ziff. 2 des BG vom 3. Okt. 2008 über die militärischen Informationssysteme, in Kraft seit 1. Jan. 2010 (AS 2009 6617; BBl 2008 3213).
-[^282]: Fassung gemäss Anhang Ziff. 1 des BG vom 17. Juni 2022, in Kraft seit 1. Sept. 2023 (AS 2023 117; BBl 2021 3046).
-[^283]: SR 510.91
-[^284]: Eingefügt durch Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2018 (AS 2016 4277, 2017 2297; BBl 2014 6955).
-[^285]: Eingefügt durch Ziff. I des BG vom 19. März 2010, in Kraft seit 1. Jan. 2011 (AS 2010 6015; BBl 2009 5917).
-[^286]: Eingefügt durch Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2018 (AS 2016 4277, 2017 2297; BBl 2014 6955).
-[^287]: Fassung gemäss Ziff. I des BG vom 18. März 2022, in Kraft seit 1. Jan. 2023 (AS 2022 725; BBl 2021 2198).
-[^288]: Eingefügt durch Ziff. I des BG vom 20. März 1998, in Kraft seit 1. März 1999 (AS 1999 1153; BBl 1998 679).
-[^289]: Fassung gemäss Ziff. II 8 des BG vom 6. Okt. 2006 über die Neugestaltung des Finanzausgleichs und die Aufgabenteilung zwischen Bund und Kantonen (NFA), in Kraft seit 1. Jan. 2008 (AS 2007 5779; BBl 2005 6029).
-[^290]: Fassung des zweiten Satzes gemäss Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2018 (AS 2016 4277, 2017 2297; BBl 2014 6955).
-[^291]: Eingefügt durch Ziff. I des BG vom 4. Okt. 2002, in Kraft seit 1. Jan. 2004 (AS 2003 3957; BBl 2002 858).
-[^292]: Eingefügt durch Ziff. I des BG vom 4. Okt. 2002 (AS 2003 3957; BBl 2002 858). Aufgehoben durch Anhang 1 Ziff. 12 des Informationssicherheitsgesetzes vom 18. Dez. 2020, mit Wirkung seit 1. Jan. 2024 (AS 2022 232; 2023 650; BBl 2017 2953).
-[^293]: Eingefügt durch Ziff. I des BG vom 6. Okt. 2000, in Kraft seit 1. Sept. 2001 (AS 2001 2264; BBl 2000 477).
-[^294]: Fassung gemäss Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2018 (AS 2016 4277, 2017 2297; BBl 2014 6955).
-[^295]: SR 513.1; BBl 2014 6955
-[^296]: BRB vom 19. Juni 1995
-[^297]: Die Änderungen können unter AS 1995 4093 konsultiert werden.
-[^298]: [BS 5 3; AS 1948 425; 1949 1491 Art. 1–3, 5 Bst. a–d; 1952 331 338 Art. 2; 1959 2035 Art. 48 Abs. 2 Bst. d; 1961 231; 1968 73 Ziff. I, III; 1970 43; 1972 897 Art. 15 Ziff. 3; 1975 11; 1979 114 Art. 72 Bst. e; 1984 1324; 1990 1882; 1991 857 Anhang Ziff. 10 1412; 1992 288 Anhang Ziff. 20, 2521 Art. 55 Ziff. 3, 2392 Ziff. I 2; 1993 901 Anhang Ziff. 5, 3043 Anhang Ziff. 2; 1994 1622 Art. 22 Abs. 2]
-[^299]: Die Änderungen können unter AS 1995 4093 konsultiert werden.
-[^300]: [BS 5 291]
-[^301]: [BS 5 299]
-[^302]: [BS 5 377; AS 1949 43]
-[^303]: [AS 1961 1151; 1986 696; 1990 1882 Anhang Ziff. 6]
-[^304]: Die Änderungen können unter AS 1995 4093 konsultiert werden.
+[^177]: Eingefügt durch Ziff. I des BG vom 19. Dez. 2025, in Kraft seit 1. Juni 2026 (AS 2026 164; BBl 2025 960).
+[^178]: Eingefügt durch Ziff. I des BG vom 18. März 2022, in Kraft seit 1. Jan. 2023 (AS 2022 725; BBl 2021 2198).
+[^179]: Eingefügt durch Ziff. I des BG vom 18. März 2016 (AS 2016 4277; BBl 2014 6955). Fassung gemäss Ziff. I des BG vom 19. Dez. 2025, in Kraft seit 1. Juni 2026 (AS 2026 164; BBl 2025 960).
+[^180]: Fassung gemäss Ziff. I des BG vom 19. Dez. 2025, in Kraft seit 1. Juni 2026 (AS 2026 164; BBl 2025 960).
+[^181]: Fassung gemäss Ziff. I des BG vom 18. März 2022, in Kraft seit 1. Jan. 2023 (AS 2022 725; BBl 2021 2198).
+[^182]: Fassung gemäss Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2018 (AS 2016 4277, 2017 2297; BBl 2014 6955).
+[^183]: Fassung gemäss Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2018 (AS 2016 4277, 2017 2297; BBl 2014 6955).
+[^184]: Eingefügt durch Ziff. I des BG vom 4. Okt. 2002, in Kraft seit 1. Jan. 2004 (AS 2003 3957; BBl 2002 858).
+[^185]: Fassung gemäss Ziff. I des BG vom 4. Okt. 2002, in Kraft seit 1. Jan. 2004 (AS 2003 3957; BBl 2002 858).
+[^186]: Fassung gemäss Ziff. I des BG vom 4. Okt. 2002, in Kraft seit 1. Jan. 2004 (AS 2003 3957; BBl 2002 858).
+[^187]: Fassung des zweiten Satzes gemäss Ziff. I des BG vom 4. Okt. 2002, in Kraft seit 1. Jan. 2004 (AS 2003 3957; BBl 2002 858).
+[^188]: Aufgehoben durch Ziff. I des BG vom 4. Okt. 2002, mit Wirkung seit 1. Jan. 2004 (AS 2003 3957; BBl 2002 858).
+[^189]: Fassung gemäss Ziff. I des BG vom 19. Dez. 2025, in Kraft seit 1. Juni 2026 (AS 2026 164; BBl 2025 960).
+[^190]: Eingefügt durch Ziff. I des BG vom 19. Dez. 2025, in Kraft seit 1. Juni 2026 (AS 2026 164; BBl 2025 960).
+[^191]: SR 172.021
+[^192]: Fassung gemäss Ziff. I des BG vom 19. Dez. 2025, in Kraft seit 1. Juni 2026 (AS 2026 164; BBl 2025 960).
+[^193]: Eingefügt durch Ziff. I des BG vom 19. Dez. 2025, in Kraft seit 1. Juni 2026 (AS 2026 164; BBl 2025 960).
+[^194]: SR 128
+[^195]: Fassung gemäss Ziff. I des BG vom 19. Dez. 2025, in Kraft seit 1. Juni 2026 (AS 2026 164; BBl 2025 960).
+[^196]: Eingefügt durch Ziff. I des BG vom 19. Dez. 2025, in Kraft seit 1. Juni 2026 (AS 2026 164; BBl 2025 960).
+[^197]: Eingefügt durch Ziff. I des BG vom 19. Dez. 2025, in Kraft seit 1. Juni 2026 (AS 2026 164; BBl 2025 960).
+[^198]: Aufgehoben durch Ziff. I des BG vom 18. März 2016, mit Wirkung seit 1. Jan. 2018 (AS 2016 4277, 2017 2297; BBl 2014 6955).
+[^199]: Fassung gemäss Ziff. I des BG vom 4. Okt. 2002, in Kraft seit 1. Jan. 2004 (AS 2003 3957; BBl 2002 858).
+[^200]: Fassung gemäss Ziff. I des BG vom 19. Dez. 2025, in Kraft seit 1. Juni 2026 (AS 2026 164; BBl 2025 960).
+[^201]: Aufgehoben durch Ziff. I des BG vom 4. Okt. 2002, mit Wirkung seit 1. Jan. 2004 (AS 2003 3957; BBl 2002 858).
+[^202]: Fassung des zweiten Satzes gemäss Ziff. I des BG vom 19. Dez. 2025, in Kraft seit 1. Juni 2026 (AS 2026 164; BBl 2025 960).
+[^203]: Fassung gemäss Ziff. I des BG vom 19. Dez. 2025, in Kraft seit 1. Juni 2026 (AS 2026 164; BBl 2025 960).
+[^204]: Fassung gemäss Ziff. I des BG vom 19. Dez. 2025, in Kraft seit 1. Juni 2026 (AS 2026 164; BBl 2025 960).
+[^205]: Fassung gemäss Ziff. I des BG vom 4. Okt. 2002, in Kraft seit 1. Jan. 2004 (AS 2003 3957; BBl 2002 858).
+[^206]: Fassung gemäss Ziff. I des BG vom 18. März 2022, in Kraft seit 1. Jan. 2023 (AS 2022 725; BBl 2021 2198).
+[^207]: Fassung gemäss Ziff. I des BG vom 18. März 2022, in Kraft seit 1. Jan. 2023 (AS 2022 725; BBl 2021 2198).
+[^208]: SR 364
+[^209]: Eingefügt durch Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2018 (AS 2016 4277, 2017 2297; BBl 2014 6955).
+[^210]: Fassung des zweiten Satzes gemäss Ziff. I des BG vom 19. Dez. 2025, in Kraft seit 1. Juni 2026 (AS 2026 164; BBl 2025 960).
+[^211]: Fassung gemäss Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2018 (AS 2016 4277, 2017 2297; BBl 2014 6955).
+[^212]: Fassung gemäss Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2018 (AS 2016 4277, 2017 2297; BBl 2014 6955).
+[^213]: Fassung gemäss Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2018 (AS 2016 4277, 2017 2297; BBl 2014 6955).
+[^214]: Aufgehoben durch Ziff. I des BG vom 4. Okt. 2002, mit Wirkung seit 1. Jan. 2004 (AS 2003 3957; BBl 2002 858).
+[^215]: Fassung gemäss Ziff. I des BG vom 18. März 2022, in Kraft seit 1. Jan. 2023 (AS 2022 725; BBl 2021 2198).
+[^216]: Fassung gemäss Ziff. I des BG vom 18. März 2022, in Kraft seit 1. Jan. 2023 (AS 2022 725; BBl 2021 2198).
+[^217]: Eingefügt durch Ziff. I des BG vom 19. Dez. 2025, in Kraft seit 1. Juni 2026 (AS 2026 164; BBl 2025 960).
+[^218]: Fassung gemäss Ziff. I des BG vom 19. Dez. 2025, in Kraft seit 1. Juni 2026 (AS 2026 164; BBl 2025 960).
+[^219]: SR 172.021
+[^220]: Eingefügt durch Ziff. I des BG vom 19. Dez. 2025, in Kraft seit 1. Juni 2026 (AS 2026 164; BBl 2025 960).
+[^221]: Fassung gemäss Ziff. I des BG vom 19. Dez. 2025, in Kraft seit 1. Juni 2026 (AS 2026 164; BBl 2025 960).
+[^222]: SR 611.0
+[^223]: Fassung gemäss Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2018 (AS 2016 4277, 2017 2297; BBl 2014 6955).
+[^224]: Fassung gemäss Anhang Ziff. 2 des BG vom 3. Okt. 2008 über die Zuständigkeiten im Bereich des zivilen Nachrichtendienstes, in Kraft seit 1. Jan. 2010 (AS 2009 6565; BBl 2008 4015 4035).
+[^225]: Zweiter Satz eingefügt durch Ziff. I des BG vom 18. März 2022, in Kraft seit 1. Jan. 2023 (AS 2022 725; BBl 2021 2198).
+[^226]: SR 121
+[^227]: Eingefügt durch Anhang Ziff. 4 des BG vom 23. Dez. 2011 (AS 2012 3745 5525; BBl 2007 5037, 2010 7841). Fassung gemäss Anhang Ziff. II 8 des Nachrichtendienstgesetzes vom 25. Sept. 2015, in Kraft seit 1. Sept. 2017 (AS 2017 4095; BBl 2014 2105).
+[^228]: Eingefügt durch Anhang Ziff. 4 des BG vom 23. Dez. 2011, in Kraft seit 1. Nov. 2012 (AS 2012 3745 5525; BBl 2007 5037, 2010 7841).
+[^229]: Eingefügt durch Anhang Ziff. 4 des BG vom 23. Dez. 2011 (AS 2012 3745 5525; BBl 2007 5037, 2010 7841). Fassung gemäss Anhang Ziff. II 8 des Nachrichtendienstgesetzes vom 25. Sept. 2015, in Kraft seit 1. Sept. 2017 (AS 2017 4095; BBl 2014 2105).
+[^230]: Fassung gemäss Anhang 1 Ziff. II 40 des Datenschutzgesetzes vom 25. Sept. 2020, in Kraft seit 1. Sept. 2023 (AS 2022 491; BBl 2017 6941).
+[^231]: Eingefügt durch Ziff. I des BG vom 4. Okt. 2002 (AS 2003 3957; BBl 2002 858). Fassung gemäss Anhang Ziff. 2 des BG vom 3. Okt. 2008 über die Zuständigkeiten im Bereich des zivilen Nachrichtendienstes, in Kraft seit 1. Jan. 2010 (AS 2009 6565; BBl 2008 4015 4035).
+[^232]: Fassung gemäss Ziff. I des BG vom 4. Okt. 2002, in Kraft seit 1. Jan. 2004 (AS 2003 3957; BBl 2002 858).
+[^233]: Fassung gemäss Anhang Ziff. II 8 des Nachrichtendienstgesetzes vom 25. Sept. 2015, in Kraft seit 1. Sept. 2017 (AS 2017 4095; BBl 2014 2105).
+[^234]: Fassung gemäss Anhang 1 Ziff. II 40 des Datenschutzgesetzes vom 25. Sept. 2020, in Kraft seit 1. Sept. 2023 (AS 2022 491; BBl 2017 6941).
+[^235]: Eingefügt durch Anhang Ziff. II 8 des Nachrichtendienstgesetzes vom 25. Sept. 2015, in Kraft seit 1. Sept. 2017 (AS 2017 4095; BBl 2014 2105).
+[^236]: Eingefügt durch Ziff. I des BG vom 4. Okt. 2002 (AS 2003 3957; BBl 2002 858). Fassung gemäss Anhang Ziff. 2 des BG vom 3. Okt. 2008 über die Zuständigkeiten im Bereich des zivilen Nachrichtendienstes, in Kraft seit 1. Jan. 2010 (AS 2009 6565; BBl 2008 4015 4035).
+[^237]: Eingefügt durch Ziff. I des BG vom 4. Okt. 2002 (AS 2003 3957; BBl 2002 858). Fassung gemäss Anhang Ziff. II 8 des Nachrichtendienstgesetzes vom 25. Sept. 2015, in Kraft seit 1. Sept. 2017 (AS 2017 4095; BBl 2014 2105).
+[^238]: Eingefügt durch Anhang Ziff. II 8 des Nachrichtendienstgesetzes vom 25. Sept. 2015, in Kraft seit 1. Sept. 2017 (AS 2017 4095; BBl 2014 2105).
+[^239]: Fassung gemäss Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2018 (AS 2016 4277, 2017 2297; BBl 2014 6955).
+[^240]: Fassung gemäss Anhang 1 Ziff. II 40 des Datenschutzgesetzes vom 25. Sept. 2020, in Kraft seit 1. Sept. 2023 (AS 2022 491; BBl 2017 6941).
+[^241]: Fassung gemäss Anhang 1 Ziff. II 40 des Datenschutzgesetzes vom 25. Sept. 2020, in Kraft seit 1. Sept. 2023 (AS 2022 491; BBl 2017 6941).
+[^242]: SR 235.1
+[^243]: SR 364
+[^244]: Fassung gemäss Anhang 1 Ziff. II 40 des Datenschutzgesetzes vom 25. Sept. 2020, in Kraft seit 1. Sept. 2023 (AS 2022 491; BBl 2017 6941).
+[^245]: Eingefügt durch Ziff. I des BG vom 19. Dez. 2025, in Kraft seit 1. Juni 2026 (AS 2026 164; BBl 2025 960).
+[^246]: SR 784.10
+[^247]: SR 172.021
+[^248]: Fassung gemäss Ziff. I des BG vom 4. Okt. 2002, in Kraft seit 1. Jan. 2004 (AS 2003 3957; BBl 2002 858).
+[^249]: Fassung gemäss Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2018 (AS 2016 4277, 2017 2297; BBl 2014 6955).
+[^250]: Fassung gemäss Ziff. I des BG vom 19. März 2010, in Kraft seit 1. Jan. 2011 (AS 2010 6015; BBl 2009 5917).
+[^251]: Fassung gemäss Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2018 (AS 2016 4277, 2017 2297; BBl 2014 6955).
+[^252]: Fassung gemäss Ziff. I des BG vom 19. Dez. 2025, in Kraft seit 1. Juni 2026 (AS 2026 164; BBl 2025 960).
+[^253]: Aufgehoben durch Ziff. I des BG vom 4. Okt. 2002, mit Wirkung seit 1. Jan. 2004 (AS 2003 3957; BBl 2002 858).
+[^254]: Fassung gemäss Ziff. I des BG vom 19. März 2010, in Kraft seit 1. Jan. 2011 (AS 2010 6015; BBl 2009 5917).
+[^255]: Eingefügt durch Ziff. I des BG vom 19. Dez. 2025, in Kraft seit 1. Juni 2026 (AS 2026 164; BBl 2025 960).
+[^256]: Eingefügt durch Ziff. I des BG vom 19. Dez. 2025, in Kraft seit 1. Juni 2026 (AS 2026 164; BBl 2025 960).
+[^257]: Fassung gemäss Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2018 (AS 2016 4277, 2017 2297; BBl 2014 6955).
+[^258]: Fassung des zweiten Satzes gemäss Ziff. I des BG vom 18. März 2022, in Kraft seit 1. Jan. 2023 (AS 2022 725; BBl 2021 2198).
+[^259]: Eingefügt durch Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2018 (AS 2016 4277, 2017 2297; BBl 2014 6955).
+[^260]: Fassung gemäss Ziff. II 8 des BG vom 6. Okt. 2006 über die Neugestaltung des Finanzausgleichs und die Aufgabenteilung zwischen Bund und Kantonen (NFA), in Kraft seit 1. Jan. 2008 (AS 2007 5779; BBl 2005 6029).
+[^261]: Fassung gemäss Ziff. II 8 des BG vom 6. Okt. 2006 über die Neugestaltung des Finanzausgleichs und die Aufgabenteilung zwischen Bund und Kantonen (NFA), in Kraft seit 1. Jan. 2008 (AS 2007 5779; BBl 2005 6029).
+[^262]: Fassung gemäss Ziff. II 8 des BG vom 6. Okt. 2006 über die Neugestaltung des Finanzausgleichs und die Aufgabenteilung zwischen Bund und Kantonen (NFA), in Kraft seit 1. Jan. 2008 (AS 2007 5779; BBl 2005 6029).
+[^263]: Fassung gemäss Ziff. I des BG vom 19. Dez. 2025, in Kraft seit 1. Juni 2026 (AS 2026 164; BBl 2025 960).
+[^264]: Eingefügt durch Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2018 (AS 2016 4277, 2017 2297; BBl 2014 6955).
+[^265]: Eingefügt durch Ziff. I des BG vom 19. Dez. 2025, in Kraft seit 1. Juni 2026 (AS 2026 164; BBl 2025 960).
+[^266]: Eingefügt durch Ziff. I des BG vom 19. Dez. 2025, in Kraft seit 1. Juni 2026 (AS 2026 164; BBl 2025 960).
+[^267]: Eingefügt durch Ziff. II 8 des BG vom 6. Okt. 2006 über die Neugestaltung des Finanzausgleichs und die Aufgabenteilung zwischen Bund und Kantonen (NFA), in Kraft seit 1. Jan. 2008 (AS 2007 5779; BBl 2005 6029).
+[^268]: Aufgehoben durch Ziff. II 8 des BG vom 6. Okt. 2006 über die Neugestaltung des Finanzausgleichs und die Aufgabenteilung zwischen Bund und Kantonen (NFA), mit Wirkung seit 1. Jan. 2008 (AS 2007 5779; BBl 2005 6029).
+[^269]: Eingefügt durch Ziff. I des BG vom 19. März 2010, in Kraft seit 1. Jan. 2011 (AS 2010 6015; BBl 2009 5917).
+[^270]: Eingefügt durch Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2018 (AS 2016 4277, 2017 2297; BBl 2014 6955).
+[^271]: Eingefügt durch Ziff. I des BG vom 19. März 2010, in Kraft seit 1. Jan. 2011 (AS 2010 6015; BBl 2009 5917).
+[^272]: Eingefügt durch Ziff. I des BG vom 19. Dez. 2025, in Kraft seit 1. Juni 2026 (AS 2026 164; BBl 2025 960).
+[^273]: Aufgehoben durch Ziff. II 8 des BG vom 6. Okt. 2006 über die Neugestaltung des Finanzausgleichs und die Aufgabenteilung zwischen Bund und Kantonen (NFA), mit Wirkung seit 1. Jan. 2008 (AS 2007 5779; BBl 2005 6029).
+[^274]: Eingefügt durch Anhang Ziff. 4 des Zollgesetzes vom 18. März 2005, in Kraft seit 1. Mai 2007 (AS 2007 1411; BBl 2004 567).
+[^275]: Aufgehoben durch Ziff. II 8 des BG vom 6. Okt. 2006 über die Schaffung und die Änderung von Erlassen zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA), mit Wirkung seit 1. Jan. 2008 (AS 2007 5779; BBl 2005 6029).
+[^276]: Eingefügt durch Ziff. I des BG vom 18. März 2016 (AS 2016 4277; BBl 2014 6955). Fassung gemäss Ziff. I des BG vom 19. Dez. 2025, in Kraft seit 1. Juni 2026 (AS 2026 164; BBl 2025 960).
+[^277]: Fassung gemäss Ziff. I 3 des BG vom 25. Sept. 2015 über Verbesserungen beim Informationsaustausch zwischen Behörden im Umgang mit Waffen, in Kraft seit 1. Juli 2016 (AS 2016 1831; BBl 2014 303).
+[^278]: Fassung gemäss Ziff. I des BG vom 19. Dez. 2025, in Kraft seit 1. Juni 2026 (AS 2026 164; BBl 2025 960).
+[^279]: Fassung gemäss Ziff. I des BG vom 19. Dez. 2025, in Kraft seit 1. Juni 2026 (AS 2026 164; BBl 2025 960).
+[^280]: Eingefügt durch Ziff. I des BG vom 19. Dez. 2025, in Kraft seit 1. Juni 2026 (AS 2026 164; BBl 2025 960).
+[^281]: Ursprünglich: Bst. a
+[^282]: Fassung gemäss Ziff. I des BG vom 19. Dez. 2025, in Kraft seit 1. Juni 2026 (AS 2026 164; BBl 2025 960).
+[^283]: Fassung gemäss Ziff. I des BG vom 19. Dez. 2025, in Kraft seit 1. Juni 2026 (AS 2026 164; BBl 2025 960).
+[^284]: Fassung gemäss Ziff. I des BG vom 19. Dez. 2025, in Kraft seit 1. Juni 2026 (AS 2026 164; BBl 2025 960).
+[^285]: Fassung gemäss Ziff. I des BG vom 19. Dez. 2025, in Kraft seit 1. Juni 2026 (AS 2026 164; BBl 2025 960).
+[^286]: Die Berichtigung der RedK der BVers vom 23. Aug. 2016, veröffentlicht am 13. Sept. 2016 betrifft nur den französischen Text (AS 2016 3167).
+[^287]: SR 128
+[^288]: Fassung gemäss Anhang 1 Ziff. 12 des Informationssicherheitsgesetzes vom 18. Dez. 2020, in Kraft seit 1. Jan. 2024 (AS 2022 232; 2023 650; BBl 2017 2953).
+[^289]: Fassung gemäss Ziff. I des BG vom 18. März 2022, in Kraft seit 1. Jan. 2023 (AS 2022 725; BBl 2021 2198).
+[^290]: Aufgehoben durch Ziff. I des BG vom 4. Okt. 2002, mit Wirkung seit 1. Jan. 2004 (AS 2003 3957; BBl 2002 858).
+[^291]: Fassung gemäss Ziff. I des BG vom 18. März 2022, in Kraft seit 1. Jan. 2023 (AS 2022 725; BBl 2021 2198).
+[^292]: Eingefügt durch Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2018 (AS 2016 4277, 2017 2297; BBl 2014 6955).
+[^293]: Aufgehoben durch Ziff. II 8 des BG vom 6. Okt. 2006 über die Schaffung und die Änderung von Erlassen zur Neugestaltung des Finanzausgleichs und der Aufgabenteilung zwischen Bund und Kantonen (NFA), mit Wirkung seit 1. Jan. 2008 (AS 2007 5779; BBl 2005 6029).
+[^294]: Fassung gemäss Ziff. I des BG vom 4. Okt. 2002, in Kraft seit 1. Jan. 2004 (AS 2003 3957; BBl 2002 858).
+[^295]: Fassung des zweiten Satzes gemäss Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2018 (AS 2016 4277, 2017 2297; BBl 2014 6955).
+[^296]: Aufgehoben durch Ziff. I des BG vom 4. Okt. 2002, mit Wirkung seit 1. Jan. 2004 (AS 2003 3957; BBl 2002 858).
+[^297]: Fassung gemäss Ziff. I des BG vom 4. Okt. 2002, in Kraft seit 1. Jan. 2004 (AS 2003 3957; BBl 2002 858).
+[^298]: Fassung gemäss Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2018 (AS 2016 4277, 2017 2297; BBl 2014 6955).
+[^299]: Fassung gemäss Ziff. I des BG vom 4. Okt. 2002, in Kraft seit 1. Jan. 2004 (AS 2003 3957; BBl 2002 858).
+[^300]: Fassung gemäss Ziff. I des BG vom 18. März 2022, in Kraft seit 1. Jan. 2023 (AS 2022 725; BBl 2021 2198).
+[^301]: Fassung gemäss Ziff. I des BG vom 19. März 2010, in Kraft seit 1. Jan. 2011 (AS 2010 6015; BBl 2009 5917).
+[^302]: Eingefügt durch Ziff. I 4 des BG vom 18. Juni 1999 über die Koordination und Vereinfachung von Entscheidverfahren, in Kraft seit 1. Jan. 2000 (AS 1999 3071; BBl 1998 2591).
+[^303]: Fassung gemäss Ziff. I des BG vom 19. März 2010, in Kraft seit 1. Jan. 2011 (AS 2010 6015; BBl 2009 5917).
+[^304]: Fassung gemäss Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2018 (AS 2016 4277, 2017 2297; BBl 2014 6955).
+[^305]: Eingefügt durch Ziff. I des BG vom 19. März 2010, in Kraft seit 1. Jan. 2011 (AS 2010 6015; BBl 2009 5917).
+[^306]: Fassung gemäss Ziff. I 3 des BG vom 18. Juni 1999 über die Koordination und Vereinfachung von Entscheidverfahren, in Kraft seit 1. Jan. 2000 (AS 1999 3071; BBl 1998 2591).
+[^307]: SR 700
+[^308]: Eingefügt durch Ziff. I des BG vom 19. Dez. 2025, in Kraft seit 1. Juni 2026 (AS 2026 164; BBl 2025 960).
+[^309]: Eingefügt durch Ziff. I des BG vom 19. Dez. 2025, in Kraft seit 1. Juni 2026 (AS 2026 164; BBl 2025 960).
+[^310]: Fassung gemäss Anhang Ziff. 6 des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2021 (AS 2020 4085; BBl 2018 4713).
+[^311]: SR 172.021
+[^312]: SR 711
+[^313]: Fassung gemäss Ziff. I des BG vom 19. Dez. 2025, in Kraft seit 1. Juni 2026 (AS 2026 164; BBl 2025 960).
+[^314]: Aufgehoben durch Anhang Ziff. 6 des BG vom 19. Juni 2020, mit Wirkung seit 1. Jan. 2021 (AS 2020 4085; BBl 2018 4713).
+[^315]: Aufgehoben durch Anhang Ziff. 6 des BG vom 19. Juni 2020, mit Wirkung seit 1. Jan. 2021 (AS 2020 4085; BBl 2018 4713).
+[^316]: SR 172.021
+[^317]: Fassung gemäss Anhang Ziff. 6 des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2021 (AS 2020 4085; BBl 2018 4713).
+[^318]: SR 711
+[^319]: Fassung gemäss Anhang Ziff. 6 des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2021 (AS 2020 4085; BBl 2018 4713).
+[^320]: SR 172.010
+[^321]: SR 510.518
+[^322]: Fassung gemäss Anhang Ziff. 6 des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2021 (AS 2020 4085; BBl 2018 4713).
+[^323]: SR 711
+[^324]: Fassung gemäss Anhang Ziff. 6 des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2021 (AS 2020 4085; BBl 2018 4713).
+[^325]: Aufgehoben durch Anhang Ziff. 6 des BG vom 19. Juni 2020, mit Wirkung seit 1. Jan. 2021 (AS 2020 4085; BBl 2018 4713).
+[^326]: Fassung gemäss Ziff. I des BG vom 19. Dez. 2025, in Kraft seit 1. Juni 2026 (AS 2026 164; BBl 2025 960).
+[^327]: Aufgehoben durch Anhang Ziff. 46 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, mit Wirkung seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
+[^328]: Fassung gemäss Anhang Ziff. 46 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, in Kraft seit 1. Jan. 2007 (AS 2006 2197 1069; BBl 2001 4202).
+[^329]: Eingefügt durch Ziff. I des BG vom 19. März 2010, in Kraft seit 1. Jan. 2011 (AS 2010 6015; BBl 2009 5917).
+[^330]: Eingefügt durch Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2018 (AS 2016 4277, 2017 2297; BBl 2014 6955).
+[^331]: Fassung gemäss Ziff. I des BG vom 19. Dez. 2025, in Kraft seit 1. Juni 2026 (AS 2026 164; BBl 2025 960).
+[^332]: Fassung gemäss Ziff. I des BG vom 19. Dez. 2025, in Kraft seit 1. Juni 2026 (AS 2026 164; BBl 2025 960).
+[^333]: Eingefügt durch Ziff. I des BG vom 19. Dez. 2025, in Kraft seit 1. Juni 2026 (AS 2026 164; BBl 2025 960).
+[^334]: Fassung gemäss Ziff. I des BG vom 19. März 2010, in Kraft seit 1. Jan. 2011 (AS 2010 6015; BBl 2009 5917).
+[^335]: SR 711
+[^336]: Fassung gemäss Ziff. I des BG vom 19. Dez. 2025, in Kraft seit 1. Juni 2026 (AS 2026 164; BBl 2025 960).
+[^337]: Zweiter Satz aufgehoben durch Ziff. I des BG vom 4. Okt. 2002, mit Wirkung seit 1. Jan. 2004 (AS 2003 3957; BBl 2002 858).
+[^338]: Fassung gemäss Ziff. I des BG vom 19. Dez. 2025, in Kraft seit 1. Juni 2026 (AS 2026 164; BBl 2025 960).
+[^339]: Fassung gemäss Ziff. I des BG vom 19. März 2010, in Kraft seit 1. Jan. 2011 (AS 2010 6015; BBl 2009 5917).
+[^340]: SR 220
+[^341]: Fassung gemäss Ziff. I des BG vom 4. Okt. 2002, in Kraft seit 1. Jan. 2004 (AS 2003 3957; BBl 2002 858).
+[^342]: SR 172.021
+[^343]: Fassung gemäss Ziff. I des BG vom 19. März 2010, in Kraft seit 1. Jan. 2011 (AS 2010 6015; BBl 2009 5917).
+[^344]: Fassung gemäss Anhang Ziff. 6 des BG vom 15. Juni 2018 (Revision des Verjährungsrechts), in Kraft seit 1. Jan. 2020 (AS 2018 5343; BBl 2014 235).
+[^345]: SR 220
+[^346]: Fassung gemäss Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2018 (AS 2016 4277, 2017 2297; BBl 2014 6955).
+[^347]: Fassung gemäss Ziff. I des BG vom 4. Okt. 2002, in Kraft seit 1. Jan. 2004 (AS 2003 3957; BBl 2002 858).
+[^348]: Fassung gemäss Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2018 (AS 2016 4277, 2017 2297; BBl 2014 6955).
+[^349]: Fassung gemäss Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2018 (AS 2016 4277, 2017 2297; BBl 2014 6955).
+[^350]: Fassung gemäss Anhang Ziff. 2 des BG vom 3. Okt. 2008 über die militärischen Informationssysteme, in Kraft seit 1. Jan. 2010 (AS 2009 6617; BBl 2008 3213).
+[^351]: Fassung gemäss Anhang Ziff. 1 des BG vom 17. Juni 2022, in Kraft seit 1. Sept. 2023 (AS 2023 117; BBl 2021 3046).
+[^352]: SR 510.91
+[^353]: Eingefügt durch Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2018 (AS 2016 4277, 2017 2297; BBl 2014 6955).
+[^354]: Eingefügt durch Ziff. I des BG vom 19. Dez. 2025, in Kraft seit 1. Juni 2026 (AS 2026 164; BBl 2025 960).
+[^355]: Fassung gemäss Ziff. I des BG vom 19. Dez. 2025, in Kraft seit 1. Juni 2026 (AS 2026 164; BBl 2025 960).
+[^356]: SR 510.91
+[^357]: Eingefügt durch Ziff. I des BG vom 19. März 2010, in Kraft seit 1. Jan. 2011 (AS 2010 6015; BBl 2009 5917).
+[^358]: Eingefügt durch Ziff. I des BG vom 19. Dez. 2025, in Kraft seit 1. Juni 2026 (AS 2026 164; BBl 2025 960).
+[^359]: Eingefügt durch Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2018 (AS 2016 4277, 2017 2297; BBl 2014 6955).
+[^360]: Eingefügt durch Ziff. I des BG vom 19. Dez. 2025, in Kraft seit 1. Juni 2026 (AS 2026 164; BBl 2025 960).
+[^361]: Fassung gemäss Ziff. I des BG vom 19. Dez. 2025, in Kraft seit 1. Juni 2026 (AS 2026 164; BBl 2025 960).
+[^362]: Eingefügt durch Ziff. I des BG vom 20. März 1998, in Kraft seit 1. März 1999 (AS 1999 1153; BBl 1998 679).
+[^363]: Fassung gemäss Ziff. II 8 des BG vom 6. Okt. 2006 über die Neugestaltung des Finanzausgleichs und die Aufgabenteilung zwischen Bund und Kantonen (NFA), in Kraft seit 1. Jan. 2008 (AS 2007 5779; BBl 2005 6029).
+[^364]: Fassung des zweiten Satzes gemäss Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2018 (AS 2016 4277, 2017 2297; BBl 2014 6955).
+[^365]: Eingefügt durch Ziff. I des BG vom 4. Okt. 2002, in Kraft seit 1. Jan. 2004 (AS 2003 3957; BBl 2002 858).
+[^366]: Eingefügt durch Ziff. I des BG vom 4. Okt. 2002 (AS 2003 3957; BBl 2002 858). Aufgehoben durch Anhang 1 Ziff. 12 des Informationssicherheitsgesetzes vom 18. Dez. 2020, mit Wirkung seit 1. Jan. 2024 (AS 2022 232; 2023 650; BBl 2017 2953).
+[^367]: Eingefügt durch Ziff. I des BG vom 6. Okt. 2000, in Kraft seit 1. Sept. 2001 (AS 2001 2264; BBl 2000 477).
+[^368]: Fassung gemäss Ziff. I des BG vom 18. März 2016, in Kraft seit 1. Jan. 2018 (AS 2016 4277, 2017 2297; BBl 2014 6955).
+[^369]: SR 513.1; BBl 2014 6955
+[^370]: Eingefügt durch Ziff. I des BG vom 19. Dez. 2025, in Kraft seit 1. Juni 2026 (AS 2026 164; BBl 2025 960).
+[^371]: BRB vom 19. Juni 1995
+[^372]: Die Änderungen können unter AS 1995 4093 konsultiert werden.
+[^373]: [BS 5 3; AS 1948 425; 1949 1491 Art. 1–3, 5 Bst. a–d; 1952 331 338 Art. 2; 1959 2035 Art. 48 Abs. 2 Bst. d; 1961 231; 1968 73 Ziff. I, III; 1970 43; 1972 897 Art. 15 Ziff. 3; 1975 11; 1979 114 Art. 72 Bst. e; 1984 1324; 1990 1882; 1991 857 Anhang Ziff. 10 1412; 1992 288 Anhang Ziff. 20, 2521 Art. 55 Ziff. 3, 2392 Ziff. I 2; 1993 901 Anhang Ziff. 5, 3043 Anhang Ziff. 2; 1994 1622 Art. 22 Abs. 2]
+[^374]: Die Änderungen können unter AS 1995 4093 konsultiert werden.
+[^375]: [BS 5 291]
+[^376]: [BS 5 299]
+[^377]: [BS 5 377; AS 1949 43]
+[^378]: [AS 1961 1151; 1986 696; 1990 1882 Anhang Ziff. 6]
+[^379]: Die Änderungen können unter AS 1995 4093 konsultiert werden.
