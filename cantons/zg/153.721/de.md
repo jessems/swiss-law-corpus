@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "153.721"
 title: "Verfügung über die Delegation von Entscheidbefugnissen in der Direktion für Bildung und Kultur"
 lang: "de"
-version: "2012-07-01"
-source: "https://bgs.zg.ch/api/de/texts_of_law/153.721/versions/981/show_as_json"
+version: "2026-06-01"
+source: "https://bgs.zg.ch/api/de/texts_of_law/153.721/versions/3014/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21103"
 format: "lexwork"
 ---
@@ -13,11 +13,11 @@ format: "lexwork"
 
 Verfügung über die Delegation von Entscheidbefugnissen in der Direktion für Bildung und Kultur
 
-Vom 20. Juni 2012 (Stand 1. Juli 2012)
+Vom 20. Juni 2012 (Stand 1. Juni 2026)
 
 Die Direktion für Bildung und Kultur des Kantons Zug,
 
-gestützt auf die §§ 5 und 6 Abs. 2 des Gesetzes über die Organisation der Staatsverwaltung vom 29. Oktober 1998 (Organisationsgesetz, OG)[^1], § 1 Abs. 4 des Gesetzes über das Arbeitsverhältnis des Staatspersonals vom 1. September 1994 (Personalgesetz; PG)[^2], § 3a Abs. 2 der Vollziehungsverordnung zum Gesetz über das Arbeitsverhältnis des Staatspersonals vom 12. Dezember 1994 (Personalverordnung; PV)[^3], § 2 der Delegationsverordnung vom 23. Dezember 1999 (DelV)[^4],
+gestützt auf § 5 und § 6 Abs. 2 des Gesetzes über die Organisation der Staatsverwaltung (Organisationsgesetz, OG) vom 29. Oktober 1998 [^1], § 1 Abs. 4 des Gesetzes über das Arbeitsverhältnis des Staatspersonals (Personalgesetz; PG) vom 1. September 1994 [^2], § 3a Abs. 2 der Vollziehungsverordnung zum Gesetz über das Arbeitsverhältnis des Staatspersonals (Personalverordnung; PV) vom 12. Dezember 1994 [^3] und § 2 der Delegationsverordnung (DelV) vom 23. Dezember 1999[^4], \*
 
 verfügt:
 
@@ -43,24 +43,24 @@ verfügt:
 
 <sup>1</sup> Leiterinnen und Leiter der Ämter bzw. die Leiterinnen und Leiter der Abteilungen beim Amt für Mittelschulen entscheiden vorbehältlich der Bestimmungen des Gesetzes über den Finanzhaushalt des Kantons und der Gemeinden vom 31. August 2006 (Finanzhaushaltgesetz, FHG)[^5] über die in dieser Delegationsverfügung aufgeführten Personalgeschäfte.
 
-<sup>2</sup> Die Delegation zur Änderung (§§ 32 und 48 PG) und Auflösung der Arbeitsverhältnisse (§§ 8, 9, 10 Abs. 1 und 3, 19 PG) sowie die Anordnung von Massnahmen (§ 10 Abs. 4 und 5 PG) setzt voraus, dass die Anstellung durch das Amt bzw. bei den kantonalen Schulen durch die Abteilung erfolgte oder gestützt auf die Delegationsverfügung hätte erfolgen können.
+<sup>2</sup> Die Delegation zur Änderung (§ 32 und § 48 PG) und Auflösung der Arbeitsverhältnisse (§ 8, § 9, § 10 Abs. 1 und 3 und § 19 PG) sowie die Anordnung von Massnahmen (§ 10 Abs. 4 und § 5 PG) setzt voraus, dass die Anstellung durch das Amt bzw. bei den kantonalen Schulen durch die Abteilung erfolgte oder gestützt auf die Delegationsverfügung hätte erfolgen können. \*
 
-<sup>3</sup> Die Delegation zur Funktionsänderung (§§ 10 Abs. 4 und 32 PG) sowie zur einvernehmlichen Auflösung des Arbeitsverhältnisses (§ 19 PG) setzen voraus, dass keine Leistungen ausgerichtet werden, die über die ordentliche Besoldung gemäss § 40 PG in der neuen Funktion hinausgehen bzw. über die Besoldung gemäss § 40 PG während der Dauer des Arbeitsverhältnisses und über die gesetzlich vorgesehenen Entschädigungen gemäss §§ 24 – 26 PG hinausgehen.
+<sup>3</sup> Die Delegation zur Funktionsänderung (§ 10 Abs. 4 und § 32 PG) sowie zur einvernehmlichen Auflösung des Arbeitsverhältnisses (§ 19 PG) setzen voraus, dass keine Leistungen ausgerichtet werden, die über die ordentliche Besoldung gemäss § 40 PG in der neuen Funktion hinausgehen bzw. über die Besoldung gemäss § 40 PG während der Dauer des Arbeitsverhältnisses und über die gesetzlich vorgesehenen Entschädigungen gemäss § 24 und § 25 PG hinausgehen. \*
 
 ###### § 4 Einbezug der Direktionsvorsteherin bzw. des Direktionsvorstehers
 
-<sup>1</sup> Vor der Begründung (§§ 4 – 6 PG) bzw. Änderung eines Arbeitsverhältnisses (§§ 32 und 48 PG) ist die Zustimmung der Direktionsvorsteherin bzw. des Direktionsvorstehers einzuholen. Ausgenommen hiervon sind Arbeitsverhältnisse für Stellvertreterinnen und Stellvertreter von Lehrpersonen bis zur Anstellungsdauer von einem halben Jahr.
+<sup>1</sup> Vor der Begründung (§§ 4 – 6 PG) bzw. Änderung eines Arbeitsverhältnisses (§ 32 und § 48 PG) ist die Zustimmung der Direktionsvorsteherin bzw. des Direktionsvorstehers einzuholen. Ausgenommen hiervon sind Arbeitsverhältnisse für Stellvertreterinnen und Stellvertreter von Lehrpersonen bis zur Anstellungsdauer von einem halben Jahr. \*
 
-<sup>2</sup> Vor der Auflösung eines Arbeitsverhältnisses (§§ 10 Abs. 1 und 3, 19 PG) ist mit der Direktionsvorsteherin bzw. mit dem Direktionsvorsteher Rücksprache zu nehmen.
+<sup>2</sup> Vor der Auflösung eines Arbeitsverhältnisses (§ 10 Abs. 1 und 3 und § 19 PG) ist mit der Direktionsvorsteherin bzw. mit dem Direktionsvorsteher Rücksprache zu nehmen. \*
 
 ###### § 5 Delegierte Personalgeschäfte
 
 <sup>1</sup> Folgende Personalgeschäfte sind delegiert:
 
-- a) Begründung von öffentlich-rechtlichen oder privatrechtlichen Arbeitsverhältnissen, welche befristet oder unbefristet abgeschlossen werden (§ 4 – 6 PG);
+- a) \* Begründung von öffentlich-rechtlichen oder privatrechtlichen Arbeitsverhältnissen, welche befristet oder unbefristet abgeschlossen werden (§§ 4 – 6 PG);
 - b) Änderung von Arbeitsverhältnissen, namentlich die Funktionsänderung (§ 32 PG) und die Beförderung (§ 48 PG);
 - c) Besoldung, namentlich die Einreihung (§ 48 PG), die Gehaltskürzung (§ 50 PG) und die Vergütung von Überstundenarbeit (§ 31 Abs. 2 PG);
-- d) Bewilligung zur Ausübung von Nebenerwerbstätigkeiten und öffentlichen Nebenämtern (§ 34 und 35 PG; § 15 Abs. 1 PV);
+- d) \* Bewilligung zur Ausübung von Nebenerwerbstätigkeiten und öffentlichen Nebenämtern (§ 34 und § 35 PG; § 15 Abs. 1 PV);
 - e) Bewilligung und Anordnung von Weiter- und Zusatzausbildungen inkl. Ausrichtung von Kantonsbeiträgen an diese Kurse (§ 37 PG, § 2 Weiterbildungsreglement); über Bewilligungen von Studienurlauben für die Lehrpersonen der kantonalen Schulen entscheidet die Leiterin bzw. der Leiter des Amtes für Mittelschulen;
 - f) Ausrichtung von Dienstaltersgeschenken (§ 54 PG);
 - g) Bewilligung von Urlaub und Anrechenbarkeit an Ferien (§ 63 PG);
@@ -68,20 +68,20 @@ verfügt:
 - i) Anordnung von weniger weit als die Kündigung reichenden Massnahmen (§ 10 Abs. 4 und 5 PG);
 - j) Ausstellung von Arbeitszeugnissen (§ 9 Abs. 2 PV).
 
-<sup>2</sup> Ausgenommen von der Delegation gemäss Abs. 1 sind die Personalgeschäfte gemäss Bst. a, b, c und h, wenn stellvertretende Leiterinnen und Leiter von Ämtern, Leiterinnen und Leiter von Abteilungen, Leiterinnen und Leiter von Bereichen, Rektorinnen und Rektoren der Kantonsschule Zug sowie Prorektorinnen und Prorektoren der weiteren kantonalen Schulen betroffen sind (§ 1 Abs. 4 PG).
+<sup>2</sup> Ausgenommen von der Delegation gemäss Abs. 1 sind die Personalgeschäfte gemäss Bst. a, b, c und h, wenn stellvertretende Leiterinnen und Leiter von Ämtern, Leiterinnen und Leiter von Abteilungen, Leiterinnen und Leiter von Bereichen sowie Prorektorinnen und Prorektoren von kantonalen Schulen betroffen sind (§ 1 Abs. 4 PG). \*
 
 # 3. Weitere Entscheide
 
 ###### § 6 Entscheide über Kantonsbeiträge zur Kulturförderung
 
-<sup>1</sup> Die Leiterin bzw. der Leiter des Amtes für Kultur entscheidet erstinstanzlich über Beiträge zur Förderung des kulturellen Lebens zu Lasten des Fonds für wohltätige, gemeinnützige und kulturelle Zwecke, sofern sie im Einzelfall den Betrag von Fr. 5’000.– nicht übersteigen (§ 4 Abs. 1 Kulturförderungsgesetz[^6], § 9 Abs. 2 Finanzhaushaltgesetz[^7], § 27<sup>bis</sup> Abs. 3 Lotteriegesetz[^8].
+<sup>1</sup> Die Leiterin bzw. der Leiter des Amtes für Kultur entscheidet erstinstanzlich über Beiträge zur Förderung des kulturellen Lebens zu Lasten des Fonds für wohltätige, gemeinnützige und kulturelle Zwecke, sofern sie im Einzelfall den Betrag von Fr. 5’000.– nicht übersteigen (§ 4 Abs. 1 Kulturförderungsgesetz[^6], § 9 Abs. 2 Finanzhaushaltgesetz[^7], § 7 Abs. 1 Einführungsgesetz zum Bundesgesetz über Geldspiele[^8]. \*
 
 ###### § 7 Entscheide gemäss Schulgesetz[^9]
 
 <sup>1</sup> Die Leiterin bzw. der Leiter des Amts für gemeindliche Schulen entscheidet in folgenden Fällen:
 
-- a) die Mitfinanzierung von Sonderschulbesuchen sowie die Finanzierung der heilpädagogischen Früherziehung, sofern im Einzelfall der Betrag zwischen Fr. 20’000.– und Fr. 100’000.– liegt (§ 34 Abs. 3 und § 37 Abs. 3 SchulG);
-- b) Gesuche für befristete Lehrbewilligungen von Lehrpersonen der gemeindlichen Schulen (§ 45 Abs. 1 Bst. c und § 66 Abs. 3 Bst. h SchulG);
+- a) \* die Mitfinanzierung von Sonderschulbesuchen sowie die Finanzierung der heilpädagogischen Früherziehung, sofern im Einzelfall der Betrag zwischen Fr. 20’000.– und Fr. 100’000.– liegt (§ 34 Abs. 3 und § 37 Abs. 3 SchulG);
+- b) \* Gesuche für befristete Lehrbewilligungen von Lehrpersonen der gemeindlichen Schulen (§ 45 Abs. 1 Bst. c und § 66 Abs. 3 Bst. h SchulG);
 - c) Gesuche um Ausnahmen vom Erfordernis eines von der Schweizerischen Konferenz der kantonalen Erziehungsdirektoren oder eines von ihr anerkannten Diploms von Lehrpersonen an anerkannten Privatschulen (§ 75 Abs. 4 SchulG);
 - d) die Einsetzung von Kommissionen zur Begutachtung von Spezialfragen im Bereich der Schulentwicklung (§ 66 Abs. 4 SchulG);
 - e) die Führung von kantonalen Schulentwicklungsprojekten (§ 66 Abs. 3 Bst. d SchulG);
@@ -102,11 +102,11 @@ verfügt:
 
 <sup>1</sup> Das Oberaufsichtsrecht der Direktion für Bildung und Kultur gemäss § 3 Abs. 3 OG wie auch generelle Weisungen bezüglich der delegierten Kompetenzen bleiben vorbehalten.
 
-# 5. Schlussbestimmungen
+<sup>2</sup> Die Direktion für Bildung und Kultur delegiert die Aufsichtsbefugnisse über die Pädagogische Hochschule an das Amt für Mittelschulen und Pädagogische Hochschule. \*
 
-###### § 10 Aufhebung bisherigen Rechts
+# 5. … \*
 
-<sup>1</sup> Die Delegationsverfügung vom 29. Februar 2008[^10] wird aufgehoben.
+###### § 10 \* …
 
 GS 31, 551
 
@@ -115,12 +115,40 @@ GS 31, 551
 | Beschluss | Inkrafttreten | Element | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | 20.06.2012 | 01.07.2012 | Erlass | Erstfassung | GS 31, 551 |
+| 27.04.2026 | 01.06.2026 | Ingress | geändert | GS 2026/024 |
+| 27.04.2026 | 01.06.2026 | § 3 Abs. 2 | geändert | GS 2026/024 |
+| 27.04.2026 | 01.06.2026 | § 3 Abs. 3 | geändert | GS 2026/024 |
+| 27.04.2026 | 01.06.2026 | § 4 Abs. 1 | geändert | GS 2026/024 |
+| 27.04.2026 | 01.06.2026 | § 4 Abs. 2 | geändert | GS 2026/024 |
+| 27.04.2026 | 01.06.2026 | § 5 Abs. 1, a) | geändert | GS 2026/024 |
+| 27.04.2026 | 01.06.2026 | § 5 Abs. 1, d) | geändert | GS 2026/024 |
+| 27.04.2026 | 01.06.2026 | § 5 Abs. 2 | geändert | GS 2026/024 |
+| 27.04.2026 | 01.06.2026 | § 6 Abs. 1 | geändert | GS 2026/024 |
+| 27.04.2026 | 01.06.2026 | § 7 Abs. 1, a) | geändert | GS 2026/024 |
+| 27.04.2026 | 01.06.2026 | § 7 Abs. 1, b) | geändert | GS 2026/024 |
+| 27.04.2026 | 01.06.2026 | § 9 Abs. 2 | eingefügt | GS 2026/024 |
+| 27.04.2026 | 01.06.2026 | Titel 5. | aufgehoben | GS 2026/024 |
+| 27.04.2026 | 01.06.2026 | § 10 | aufgehoben | GS 2026/024 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | GS Fundstelle |
 |---|---|---|---|---|
 | Erlass | 20.06.2012 | 01.07.2012 | Erstfassung | GS 31, 551 |
+| Ingress | 27.04.2026 | 01.06.2026 | geändert | GS 2026/024 |
+| § 3 Abs. 2 | 27.04.2026 | 01.06.2026 | geändert | GS 2026/024 |
+| § 3 Abs. 3 | 27.04.2026 | 01.06.2026 | geändert | GS 2026/024 |
+| § 4 Abs. 1 | 27.04.2026 | 01.06.2026 | geändert | GS 2026/024 |
+| § 4 Abs. 2 | 27.04.2026 | 01.06.2026 | geändert | GS 2026/024 |
+| § 5 Abs. 1, a) | 27.04.2026 | 01.06.2026 | geändert | GS 2026/024 |
+| § 5 Abs. 1, d) | 27.04.2026 | 01.06.2026 | geändert | GS 2026/024 |
+| § 5 Abs. 2 | 27.04.2026 | 01.06.2026 | geändert | GS 2026/024 |
+| § 6 Abs. 1 | 27.04.2026 | 01.06.2026 | geändert | GS 2026/024 |
+| § 7 Abs. 1, a) | 27.04.2026 | 01.06.2026 | geändert | GS 2026/024 |
+| § 7 Abs. 1, b) | 27.04.2026 | 01.06.2026 | geändert | GS 2026/024 |
+| § 9 Abs. 2 | 27.04.2026 | 01.06.2026 | eingefügt | GS 2026/024 |
+| Titel 5. | 27.04.2026 | 01.06.2026 | aufgehoben | GS 2026/024 |
+| § 10 | 27.04.2026 | 01.06.2026 | aufgehoben | GS 2026/024 |
 
 [^1]: BGS 153.1
 [^2]: BGS 154.21
@@ -129,6 +157,5 @@ GS 31, 551
 [^5]: BGS 611.1
 [^6]: BGS 421.1
 [^7]: BGS 611.1
-[^8]: BGS 942.41
+[^8]: BGS 942.46
 [^9]: BGS 412.11
-[^10]: GS 29, 685 (BGS 153.721)
