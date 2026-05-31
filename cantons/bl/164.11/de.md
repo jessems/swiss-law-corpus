@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "164.11"
 title: "Verordnung zum Gesetz über die elektronische Geschäftsabwicklung und Kommunikation"
 lang: "de"
-version: "2025-04-01"
-source: "https://www.lexfind.ch/tolv/252957/de"
+version: "2026-06-01"
+source: "https://www.lexfind.ch/tolv/260447/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33752"
 format: "pdf"
 ---
@@ -16,7 +16,7 @@ format: "pdf"
 Verordnung
 zum Gesetz über die elektronische Geschäftsabwicklung
 und Kommunikation (E-Government-Verordnung, Vo EGovG)
-Vom 14. Dezember 2021 (Stand 1. April 2025)
+Vom 14. Dezember 2021 (Stand 1. Juni 2026)
 Der Regierungsrat des Kantons Basel-Landschaft,
 gestützt auf § 74 Abs. 2 der Verfassung des Kantons Basel-Landschaft vom
 17. Mai 19841) und das Gesetz über die elektronische Geschäftsabwicklung
@@ -597,6 +597,16 @@ Inhalt geändert
 
 GS 2024.080
 
+21.04.2026
+
+01.06.2026
+
+Anhang 1
+
+Name und Inhalt geändert
+
+2026.018
+
 * Änderungstabellen am Schluss des Erlasses
 
 GS 2021.116
@@ -896,6 +906,16 @@ eingefügt
 
 GS 2024.013
 
+Anhang 1
+
+21.04.2026
+
+01.06.2026
+
+Name und Inhalt geändert
+
+2026.018
+
 Anhang 2
 
 12.03.2024
@@ -942,11 +962,9 @@ GS 2021.116
 
 1
 
-164.11-Anhang 1
+164.11-Anhang 1, Stand: 01.06.2026
 
-Anhang 1: Anerkannte Zustellplattformen gemäss § 4 EGovernment-Gesetz
-(Stand 1. Januar 2022)
-
+Anhang 1: Anerkannte Plattformen gemäss § 4 EGovernment-Gesetz
 Name
 
 Anbieterin
@@ -958,23 +976,40 @@ IncaMail
 Post AG
 
 Elektronischer
-§ 2 VEVV i. V. m.
-Verkehr im Ver- § 1 Vo E-GovG und
-waltungsverfah§ 4 E-GovG
+§ 2 VEVV
+Verkehr im Ver- i.V.m.
+waltungsverfah§ 1 Vo E-GovG
 ren sowie weitere
 Behördengänge
 
 PrivaSphere Secure PrivaSphere AG
 Messaging
 
+Plattform
+justitia.swiss
+
 Rechtsgrundlage
 
 Elektronischer
-§ 2 VEVV i. V. m.
-Verkehr im Ver- § 1 Vo E-GovG und
-§ 4 E-GovG
-waltungsverfahren sowie weitere
+§ 2 VEVV
+Verkehr im Ver- i.V.m.
+waltungsverfah§ 1 Vo E-GovG
+ren sowie weitere
 Behördengänge
+
+Justitia 4.0 re- Pilotprojekt
+für § 2 VEVV
+spektive
+öffen- das Verwaltungs- i.V.m.
+tlich-rechtliche
+beschwerdever§ 1 Vo E-GovG
+Körperschaft
+fahren: Für regiein rungsrätliche Bejustitia.swiss
+Gründung
+schwerdeverfahren, sofern dies
+durch die jeweilige Instruktionsbehörde angeboten wird. Die Nutzung durch Private setzt eine
+Vereinbarung mit
+der Instruktionsbehörde voraus.
 
 1/1
 
