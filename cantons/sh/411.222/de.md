@@ -3,1213 +3,310 @@ jurisdiction: "SH"
 number: "411.222"
 title: "Verordnung des Erziehungsrates über die Sonderschulung"
 lang: "de"
-version: "2023-09-01"
-source: "https://www.lexfind.ch/tolv/246595/de"
+version: "2026-06-01"
+source: "https://rechtsbuch.sh.ch/api/de/texts_of_law/411.222/versions/2099/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14460"
-format: "pdf"
+format: "lexwork"
 ---
 
-Kanton Schaffhausen
-
 411.222
 
-Verordnung des Erziehungsrates über die
-Sonderschulung *
+Verordnung des Erziehungsrates über die Sonderschulung \*
+
 (Sonderschulverordnung)
-Vom 27. Oktober 2004 (Stand 1. September 2023)
+
+Vom 27.10.2004 (Stand 01.06.2026)
+
 Der Erziehungsrat des Kantons Schaffhausen,
-gestützt auf Art. 52 Abs. 3 sowie Art. 52a Abs. 2 und 3 des Schulgesetzes
-vom 27. April 1981,
+
+gestützt auf Art. 52 Abs. 3 sowie Art. 52a Abs. 2 und 3 des Schulgesetzes vom 27. April 1981,
+
 beschliesst:
 
-1 Allgemeine Bestimmungen
-§ 1
-
-Zweck und Inhalt
-
-Die Sonderschulung dient der Schulung, Therapie, Förderung und Betreuung von Kindern und Jugendlichen, die infolge einer Behinderung in ihrer
-Bildungsfähigkeit erheblich benachteiligt oder in ihrer Entwicklung erheblich
-gefährdet sind und dem Unterricht in Regel- oder Sonderklassen nicht zu folgen vermögen, insbesondere aufgrund einer: *
-1
-
-a)
-b)
-c)
-d)
-e)
-f)
-
-gesundheitlichen oder körperlichen Beeinträchtigung in Form von umschriebenen Entwicklungsstörungen der motorischen Funktionen und
-weiteren bleibenden Störungen von Organen
-sensorischen Beeinträchtigung des Sehens, des Hörens oder der
-Selbstwahrnehmung in Raum und Zeit
-tiefgreifenden Entwicklungsstörung
-verminderten intellektuellen Leistungsfähigkeit mit IQ tiefer als 70
-schweren Störung des Sprechens und der Sprache
-schweren Verhaltensstörung
-
-Die Richtlinien für den sonderpädagogischen Bereich im Kanton Schaffhausen regeln die Umsetzung und das Verfahren der Sonderschulung. *
-2
-
-Die Sonderschulung erfolgt entweder durch regelmässigen Schulunterricht
-in einer Sonderschulinstitution oder unterstützt durch heilpädagogische Zusatzangebote integrativ in einer Regelklasse am Wohnort des Kindes bzw.
-Jugendlichen. *
-3
-
-1
-* Änderungstabellen am Schluss des Erlasses
-
-411.222
-4
-
-Kanton Schaffhausen
-
-Zur Sonderschulung gehören im Weiteren: *
-
-a)
-
-b)
-c)
-d)
-§ 2*
-
-vom Erziehungsdepartement genehmigte:
-1.
-pädagogisch-therapeutische Massnahmen
-2.
-medizinisch-therapeutische Massnahmen
-3.
-spezielle Fördermassnahmen
-4.
-sonderpädagogische Massnahmen im Frühbereich
-die notwendige Betreuung
-die durch den Schulbesuch bedingte Verpflegung und Unterbringung
-die notwendigen Transporte
-Arten von Sonderschulungen *
+# 1 Allgemeine Bestimmungen
 
-Für Kinder und Jugendliche, die eine Behinderung gemäss § 1 Abs. 1 haben, bestehen folgende Arten von Sonderschulungen:
-1
+###### § 1 Zweck und Inhalt
 
-a)
-b)
-c)
-d)
-e)
-f)
-g)
-h)
+<sup>1</sup> Die Sonderschulung dient der Schulung, Therapie, Förderung und Betreuung von Kindern und Jugendlichen, die infolge einer Behinderung in ihrer Bildungsfähigkeit erheblich benachteiligt oder in ihrer Entwicklung erheblich gefährdet sind und dem Unterricht in Regel- oder Sonderklassen nicht zu folgen vermögen, insbesondere aufgrund einer: \*
 
-Integrative Sonderschulung für Kinder und Jugendliche mit einer Behinderung
-Unterricht für Kinder und Jugendliche mit einer geistigen Behinderung
-Unterricht für Kinder und Jugendliche mit einer Körperbehinderung
-oder mit einer tiefgreifenden Entwicklungsstörung
-Unterricht für Kinder und Jugendliche mit einer schweren Verhaltensauffälligkeit
-Unterricht für Kinder und Jugendliche mit einer Sprachbehinderung
-Unterricht für Kinder und Jugendliche mit einer Sinnesbehinderung
-Unterricht für Kinder und Jugendliche mit einer Mehrfachbehinderung
-Unterricht für Kinder und Jugendliche mit weiteren Behinderungen
+- a) gesundheitlichen oder körperlichen Beeinträchtigung in Form von umschriebenen Entwicklungsstörungen der motorischen Funktionen und weiteren bleibenden Störungen von Organen
+- b) sensorischen Beeinträchtigung des Sehens, des Hörens oder der Selbstwahrnehmung in Raum und Zeit
+- c) tiefgreifenden Entwicklungsstörung
+- d) verminderten intellektuellen Leistungsfähigkeit mit IQ tiefer als 70
+- e) schweren Störung des Sprechens und der Sprache
+- f) schweren Verhaltensstörung
 
-2 Verfahren *
-§ 3
-1
+<sup>2</sup> Die Richtlinien für den sonderpädagogischen Bereich im Kanton Schaffhausen regeln die Umsetzung und das Verfahren der Sonderschulung. \*
 
-Abklärung, Antrag und Anordnung *
+<sup>3</sup> Die Sonderschulung erfolgt entweder durch regelmässigen Schulunterricht in einer Sonderschulinstitution oder unterstützt durch heilpädagogische Zusatzangebote integrativ in einer Regelklasse am Wohnort des Kindes bzw. Jugendlichen. \*
 
-Die Anordnung einer Sonderschulung setzt eine Abklärung voraus.
+<sup>4</sup> Zur Sonderschulung gehören im Weiteren: \*
 
-Die Abklärung der Sonderschulbedürftigkeit kann mittels begründetem Gesuch veranlasst werden durch die Erziehungsberechtigten, die Klassenlehrerin bzw. den Klassenlehrer, die Kindergärtnerin bzw. den Kindergärtner, die
-Ärztin bzw. den Arzt oder die Früherzieherin bzw. den Früherzieher. Die Erziehungsberechtigten sind in jedem Fall zur Mitsprache berechtigt.
-2
+- a) vom Erziehungsdepartement genehmigte:
+  -  pädagogisch-therapeutische Massnahmen
+  -  medizinisch-therapeutische Massnahmen
+  -  spezielle Fördermassnahmen
+  -  sonderpädagogische Massnahmen im Frühbereich
+- b) die notwendige Betreuung
+- c) die durch den Schulbesuch bedingte Verpflegung und Unterbringung
+- d) die notwendigen Transporte
 
-2
+###### § 2 \* Arten von Sonderschulungen \*
 
-Kanton Schaffhausen
+<sup>1</sup> Für Kinder und Jugendliche, die eine Behinderung gemäss § 1 Abs. 1 haben, bestehen folgende Arten von Sonderschulungen:
 
-411.222
+- a) Integrative Sonderschulung für Kinder und Jugendliche mit einer Behinderung
+- b) Unterricht für Kinder und Jugendliche mit einer geistigen Behinderung
+- c) Unterricht für Kinder und Jugendliche mit einer Körperbehinderung oder mit einer tiefgreifenden Entwicklungsstörung
+- d) Unterricht für Kinder und Jugendliche mit einer schweren Verhaltensauffälligkeit
+- e) Unterricht für Kinder und Jugendliche mit einer Sprachbehinderung
+- f) Unterricht für Kinder und Jugendliche mit einer Sinnesbehinderung
+- g) Unterricht für Kinder und Jugendliche mit einer Mehrfachbehinderung
+- h) Unterricht für Kinder und Jugendliche mit weiteren Behinderungen
 
-Die Abklärung erfolgt in der Regel durch die kantonalen Unterstützungsdienste. Im Frühbereich erfolgt die Zuweisung in der Regel durch die Ärztin
-bzw. den Arzt. *
-3
+# 2 Verfahren \*
 
-Das Abklärungsverfahren bezieht sowohl die Funktionseinschränkungen
-als auch die Bedingungen im familiären und schulischen Umfeld mit ein und
-beschreibt die anzustrebenden Entwicklungs- und Bildungsziele. *
-4
+###### § 3 Abklärung, Antrag und Anordnung \*
 
-Die im Abklärungsverfahren erhobenen Informationen dienen zur Entscheidung, ob eine Massnahme der Sonderschulung angezeigt ist. Die Entscheidungsfindung erfolgt nach dem Grundsatz der Verhältnismässigkeit und unter Berücksichtigung der vom Kanton vorgesehenen Angebote. *
-5
+<sup>1</sup> Die Anordnung einer Sonderschulung setzt eine Abklärung voraus.
 
-Die kantonalen Unterstützungsdienste beantragen den Status und den
-Rahmenvorschlag eines Massnahmenpakets bei der Schulbehörde bzw.
-Schulleitung. *
-6
+<sup>2</sup> Die Abklärung der Sonderschulbedürftigkeit kann mittels begründetem Gesuch veranlasst werden durch die Erziehungsberechtigten, die Klassenlehrerin bzw. den Klassenlehrer, die Kindergärtnerin bzw. den Kindergärtner, die Ärztin bzw. den Arzt oder die Früherzieherin bzw. den Früherzieher. Die Erziehungsberechtigten sind in jedem Fall zur Mitsprache berechtigt.
 
-Die Schulbehörde bzw. Schulleitung beantragt den Status und den Rahmenvorschlag eines Massnahmenpakets bei der Abteilung Aufsicht Sonderschulung und Therapien, die für die formale und fachliche Überprüfung zuständig ist. *
-7
+<sup>3</sup> Die Abklärung erfolgt in der Regel durch die kantonalen Unterstützungsdienste. Im Frühbereich erfolgt die Zuweisung in der Regel durch die Ärztin bzw. den Arzt. \*
 
-Gestützt auf den Entscheid der Abteilung Aufsicht Sonderschulung und
-Therapien verfügt die Schulbehörde bzw. Schulleitung die Massnahme. *
-8
+<sup>4</sup> Das Abklärungsverfahren bezieht sowohl die Funktionseinschränkungen als auch die Bedingungen im familiären und schulischen Umfeld mit ein und beschreibt die anzustrebenden Entwicklungs- und Bildungsziele. \*
 
-Die Abteilung Aufsicht Sonderschulung und Therapien erteilt die Kostengutsprache. *
-9
+<sup>5</sup> Die im Abklärungsverfahren erhobenen Informationen dienen zur Entscheidung, ob eine Massnahme der Sonderschulung angezeigt ist. Die Entscheidungsfindung erfolgt nach dem Grundsatz der Verhältnismässigkeit und unter Berücksichtigung der vom Kanton vorgesehenen Angebote. \*
 
-In speziellen Fällen steht bei der Abklärung und Umsetzung von Sonderschulmassnahmen der Sozialdienst des Erziehungsdepartements beratend,
-vermittelnd und ausführend zur Verfügung. *
-10
+<sup>6</sup> Die kantonalen Unterstützungsdienste beantragen den Status und einen Vorschlag für eine Sonderschulung. \*
 
-§ 4*
+<sup>7</sup> Die Abteilung Aufsicht Sonderschulung und Therapien überprüft den Antrag fachlich und formal. Die fachliche Überprüfung erfolgt unter Einbezug der Durchführungsstelle. Bei Bedarf kann die Abteilung den Vorschlag für eine Sonderschulung abändern. \*
 
-Rekursmöglichkeit
+<sup>8</sup> Die Schulbehörde bzw. Schulleitung verfügt die Sonderschulung. \*
 
-Der schriftlich begründete und mit einer Rechtsmittelbelehrung versehene
-Entscheid der Schulbehörde bzw. Schulleitung kann mit Rekurs beim Erziehungsrat angefochten werden. Die Rekursfrist beträgt 20 Tage. *
-1
+<sup>9</sup> Die Abteilung Aufsicht Sonderschulung und Therapien erteilt die Kostengutsprache. \*
 
-Das Verfahren richtet sich nach den Vorschriften des Gesetzes über den
-Rechtsschutz in Verwaltungssachen.
-2
+<sup>10</sup> In speziellen Fällen steht bei der Abklärung und Umsetzung von Sonderschulmassnahmen der Sozialdienst des Erziehungsdepartements beratend, vermittelnd und ausführend zur Verfügung. \*
 
-3
+<sup>11</sup> Wird keine Sonderschulmassnahme verfügt, muss diese bei anhaltendem Bedarf seitens der kantonalen Unterstützungsdienste oder der Abteilung Aufsicht Sonderschulung und Therapien neu beantragt werden. \*
 
-411.222
-§ 5*
+###### § 4 \* Rekursmöglichkeit
 
-Kanton Schaffhausen
-Privatschulung
+<sup>1</sup> Der schriftlich begründete und mit einer Rechtsmittelbelehrung versehene Entscheid der Schulbehörde bzw. Schulleitung kann mit Rekurs beim Erziehungsrat angefochten werden. Die Rekursfrist beträgt 20 Tage. \*
 
-Sonderschulung, die nicht basierend auf von den kantonalen Unterstützungsdiensten vorgenommene oder vom Erziehungsdepartement bewilligte
-Abklärungen bzw. ohne Kostengutsprache der Abteilung Aufsicht Sonderschulung und Therapien angeordnet wurde, gilt als Privatschulung. Es entfällt jede Leistungspflicht von Kanton und Gemeinden.
-1
+<sup>2</sup> Das Verfahren richtet sich nach den Vorschriften des Gesetzes über den Rechtsschutz in Verwaltungssachen.
 
-3 Sonderschulung im Kanton Schaffhausen *
-3.1 Öffentliche und private Sonderschulung *
-§ 6
+###### § 5 \* Privatschulung
 
-Öffentliche Sonderschulung *
+<sup>1</sup> Sonderschulung, die nicht basierend auf von den kantonalen Unterstützungsdiensten vorgenommene oder vom Erziehungsdepartement bewilligte Abklärungen bzw. ohne Kostengutsprache der Abteilung Aufsicht Sonderschulung und Therapien angeordnet wurde, gilt als Privatschulung. Es entfällt jede Leistungspflicht von Kanton und Gemeinden.
 
-Die öffentlichen Sonderschuleinrichtungen im Kanton werden unter dem
-Namen «Schaffhauser Sonderschulen» als eine selbstständige öffentlichrechtliche Anstalt des Kantons mit eigener Rechtspersönlichkeit und Sitz in
-Schaffhausen geführt.
-1
+# 3 Sonderschulung im Kanton Schaffhausen \*
 
-2–3
+## 3.1 Öffentliche und private Sonderschulung \*
 
-…*
+###### § 6 Öffentliche Sonderschulung \*
 
-§ 7
+<sup>1</sup> Die öffentlichen Sonderschuleinrichtungen im Kanton werden unter dem Namen «Schaffhauser Sonderschulen» als eine selbstständige öffentlich-rechtliche Anstalt des Kantons mit eigener Rechtspersönlichkeit und Sitz in Schaffhausen geführt.
 
-Private Sonderschulung *
+<sup>2–3</sup> … \*
 
-Die Eröffnung und der Betrieb von privaten Sonderschulen bedürfen der
-Bewilligung des Erziehungsrates.
-1
+###### § 7 Private Sonderschulung \*
 
-Über die Bewilligung hinaus kann der Erziehungsrat einer privaten Sonderschule die Berechtigung zuerkennen, Gelder der öffentlichen Hand zu beanspruchen, wenn:
-2
+<sup>1</sup> Die Eröffnung und der Betrieb von privaten Sonderschulen bedürfen der Bewilligung des Erziehungsrates.
 
-a)
-b)
+<sup>2</sup> Über die Bewilligung hinaus kann der Erziehungsrat einer privaten Sonderschule die Berechtigung zuerkennen, Gelder der öffentlichen Hand zu beanspruchen, wenn:
 
-ihr Angebot einem ausgewiesenen öffentlichen Bedürfnis entspricht
-und nicht einen unverhältnismässig hohen Aufwand erfordert
-sie grundsätzlich allen Bevölkerungskreisen offen steht
+- a) ihr Angebot einem ausgewiesenen öffentlichen Bedürfnis entspricht und nicht einen unverhältnismässig hohen Aufwand erfordert
+- b) sie grundsätzlich allen Bevölkerungskreisen offen steht
 
-Voraussetzungen und Umfang der Unterstützung richten sich sinngemäss
-nach den für die öffentlichen Sonderschulen geltenden Regelungen.
-3
+<sup>3</sup> Voraussetzungen und Umfang der Unterstützung richten sich sinngemäss nach den für die öffentlichen Sonderschulen geltenden Regelungen.
 
-§ 8
+###### § 8 Pflicht zur Aufnahme
 
-Pflicht zur Aufnahme
+<sup>1</sup> Sonderschulen, die Gelder der öffentlichen Hand beanspruchen, sind grundsätzlich zur Aufnahme von Kindern und Jugendlichen aus dem Kanton Schaffhausen, für welche eine Sonderschulung angeordnet wurde, verpflichtet.
 
-Sonderschulen, die Gelder der öffentlichen Hand beanspruchen, sind
-grundsätzlich zur Aufnahme von Kindern und Jugendlichen aus dem Kanton
-Schaffhausen, für welche eine Sonderschulung angeordnet wurde, verpflichtet.
-1
+## 3.2 Betrieb und Organisation
 
-4
+###### § 9 \* Sonderpädagogische Kompetenzzentren
 
-Kanton Schaffhausen
+<sup>1</sup> In folgenden Bereichen bestehen sonderpädagogische Kompetenzzentren im Kanton Schaffhausen:
 
-411.222
+- a) Kompetenzzentrum im Frühbereich
+- b) Kompetenzzentrum im Bereich Sprach- und Hörbehinderung
+- c) Kompetenzzentrum im Bereich schwere Verhaltensauffälligkeit
+- d) Kompetenzzentrum im Bereich geistige und körperliche Behinderung
 
-3.2 Betrieb und Organisation
-§ 9*
+###### § 10 Klassengrösse
 
-Sonderpädagogische Kompetenzzentren
+<sup>1</sup> Die Klassengrösse richtet sich nach Art und Grad der Behinderungen der Kinder und Jugendlichen. Sie soll in der Regel vier Kinder bzw. Jugendliche nicht unter- und zehn Kinder bzw. Jugendliche nicht überschreiten.
 
-In folgenden Bereichen bestehen sonderpädagogische Kompetenzzentren
-im Kanton Schaffhausen:
-1
+<sup>2</sup> In Sprachheilkindergärten und in der Sprachheilschule soll in der Regel die Zahl von acht Kindern nicht unter- und jene von zwölf Kindern nicht überschritten werden.
 
-a)
-b)
-c)
-d)
-§ 10
+<sup>3</sup> Therapien sind mit dem einzelnen Kind bzw. Jugendlichen oder in Kleingruppen durchzuführen.
 
-Kompetenzzentrum im Frühbereich
-Kompetenzzentrum im Bereich Sprach- und Hörbehinderung
-Kompetenzzentrum im Bereich schwere Verhaltensauffälligkeit
-Kompetenzzentrum im Bereich geistige und körperliche Behinderung
-Klassengrösse
+###### § 11 \* Teilstationäre und stationäre Unterbringung sowie Tagesbetreuung
 
-Die Klassengrösse richtet sich nach Art und Grad der Behinderungen der
-Kinder und Jugendlichen. Sie soll in der Regel vier Kinder bzw. Jugendliche
-nicht unter- und zehn Kinder bzw. Jugendliche nicht überschreiten.
-1
+<sup>1</sup> Die sonderpädagogischen Kompetenzzentren im Kanton Schaffhausen bieten teilstationäre und stationäre Unterbringung sowie Tagesbetreuung im Rahmen der Leistungsvereinbarung an.
 
-In Sprachheilkindergärten und in der Sprachheilschule soll in der Regel die
-Zahl von acht Kindern nicht unter- und jene von zwölf Kindern nicht überschritten werden.
-2
+###### § 12 Schülerpensen und Schulung
 
-Therapien sind mit dem einzelnen Kind bzw. Jugendlichen oder in Kleingruppen durchzuführen.
-3
+<sup>1</sup> Die Schülerpensen richten sich nach den Pensenrichtlinien der Regelschule. Aufgrund geographischer oder behindertenspezifischer Gegebenheiten können diese unterschritten werden, in der Regel jedoch nicht um mehr als 20 Prozent.
 
-§ 11 *
+<sup>2</sup> Die Schulung orientiert sich an den rechtlichen Grundlagen des Kantons Schaffhausen für die Sonderschulung und soweit möglich am kantonalen Lehrplan.
 
-Teilstationäre und stationäre Unterbringung sowie Tagesbetreuung
+###### § 13 Lehrstellen pro Klasse
 
-Die sonderpädagogischen Kompetenzzentren im Kanton Schaffhausen
-bieten teilstationäre und stationäre Unterbringung sowie Tagesbetreuung im
-Rahmen der Leistungsvereinbarung an.
-1
+<sup>1</sup> Pro Klasse sind die Stellen einer verantwortlichen Lehrperson sowie der notwendigen Fach- und Hilfskräfte zu besetzen.
 
-§ 12
+###### § 14 \* Stellen im Bereich der teilstationären und stationären Unterbringung sowie bei der Tagesbetreuung
 
-Schülerpensen und Schulung
+<sup>1</sup> Die Anzahl der Stellen und der Anteil des ausgebildeten Fachpersonals in den Kompetenzzentren im Kanton Schaffhausen werden in der Leistungsvereinbarung geregelt.
 
-Die Schülerpensen richten sich nach den Pensenrichtlinien der Regelschule. Aufgrund geographischer oder behindertenspezifischer Gegebenheiten
-können diese unterschritten werden, in der Regel jedoch nicht um mehr als
-20 Prozent.
-1
+###### § 15 Ausbildung des Personals
 
-Die Schulung orientiert sich an den rechtlichen Grundlagen des Kantons
-Schaffhausen für die Sonderschulung und soweit möglich am kantonalen
-Lehrplan.
-2
+<sup>1</sup> Ausbildungsmässige Voraussetzungen sind:
 
-5
+- a) für die Leiterin bzw. den Leiter einer Sonderschule oder eines Sonderschulheims kumulativ:
+  -  sonderpädagogische Ausbildung
+  -  Kaderausbildung
+  -  mehrjährige Berufserfahrung im pädagogischen Bereich
+- b) für Lehrpersonen mit Klassenverantwortung ein von der EDK anerkannter pädagogischer Grundberuf sowie eine sonderpädagogische Ausbildung
+- c) für Sozialpädagoginnen bzw. Sozialpädagogen sowie für Pflegeeltern das Diplom einer Fach- bzw. Fachhochschule für Sozialpädagogik oder einer gleichwertigen Ausbildung
+- d) für Betreuerinnen bzw. Betreuer im Behindertenbereich ein entsprechendes Diplom einer Fachschule
+- e) für die Tätigkeit als Therapeutin oder Therapeut eine anerkannte Ausbildung im Fachgebiet
 
-411.222
-§ 13
+###### § 16 Weiterbildung des Personals
 
-Kanton Schaffhausen
-Lehrstellen pro Klasse
+<sup>1</sup> Die Weiterbildung des Personals aller Sonderschulinstitutionen ist auf geeignete Weise zu fördern, insbesondere durch:
 
-Pro Klasse sind die Stellen einer verantwortlichen Lehrperson sowie der
-notwendigen Fach- und Hilfskräfte zu besetzen.
-1
+- a) die Ermöglichung des Besuches von Veranstaltungen, Seminarien, Kursen und Konferenzen, die der Vertiefung der Berufskenntnisse dienen
+- b) die Veranstaltung von kantonalen Kursen und Tagungen
 
-§ 14 *
+<sup>2</sup> Für die Anrechnung der Weiterbildungskosten bleibt § 8 der regierungsrätlichen Verordnung über die Beiträge des Kantons an die Sonderschulung vorbehalten.
 
-Stellen im Bereich der teilstationären und stationären Unterbringung sowie bei der Tagesbetreuung
+<sup>3</sup> Weiterbildungskurse und schulinterne Konferenzen finden in der Regel ausserhalb der Unterrichtszeit statt. Bei ausfallenden Unterrichts- und Therapiestunden sind in Bezug auf die Stellvertretung schulinterne Lösungen anzustreben.
 
-Die Anzahl der Stellen und der Anteil des ausgebildeten Fachpersonals in
-den Kompetenzzentren im Kanton Schaffhausen werden in der Leistungsvereinbarung geregelt.
-1
+###### § 17 Entscheidungsbefugnis für Ausnahmefälle
 
-§ 15
-1
+<sup>1</sup> Über die Gleichwertigkeit von Ausbildungen und Ausnahmen zu den vorstehenden Bestimmungen entscheidet das Erziehungsdepartement.
 
-Ausbildung des Personals
+###### § 18 Regelung der Einzelheiten
 
-Ausbildungsmässige Voraussetzungen sind:
+<sup>1</sup> Die Einzelheiten von Betrieb und Organisation werden in der zwischen dem Kanton und den Sonderschulen abzuschliessenden Leistungsvereinbarung geregelt.
 
-a)
+###### § 19 \* Aufsicht
 
-b)
-c)
-d)
-e)
+<sup>1</sup> Im schulischen Bereich unterstehen die Sonderschulen im Kanton Schaffhausen gemäss Schulgesetz der Aufsicht des Erziehungsrates und des Erziehungsdepartementes.
 
-§ 16
+<sup>2</sup> Die Aufsichtsfunktion übt die Abteilung Aufsicht Sonderschulung und Therapien aus. \*
 
-für die Leiterin bzw. den Leiter einer Sonderschule oder eines
-Sonderschulheims kumulativ:
-1.
-sonderpädagogische Ausbildung
-2.
-Kaderausbildung
-3.
-mehrjährige Berufserfahrung im pädagogischen Bereich
-für Lehrpersonen mit Klassenverantwortung ein von der EDK anerkannter pädagogischer Grundberuf sowie eine sonderpädagogische
-Ausbildung
-für Sozialpädagoginnen bzw. Sozialpädagogen sowie für Pflegeeltern
-das Diplom einer Fach- bzw. Fachhochschule für Sozialpädagogik
-oder einer gleichwertigen Ausbildung
-für Betreuerinnen bzw. Betreuer im Behindertenbereich ein entsprechendes Diplom einer Fachschule
-für die Tätigkeit als Therapeutin oder Therapeut eine anerkannte
-Ausbildung im Fachgebiet
-Weiterbildung des Personals
+## 3.3 Unterstellung von Einrichtungen der Sonderschulung unter die IVSE \*
 
-Die Weiterbildung des Personals aller Sonderschulinstitutionen ist auf geeignete Weise zu fördern, insbesondere durch:
-1
+###### § 19a \* Verfahren und Zuständigkeit
 
-a)
-b)
+<sup>1</sup> Auf Antrag einer Einrichtung der Sonderschulung veranlasst die Abteilung Aufsicht Sonderschulung und Therapien die Unterstellung der Einrichtung oder einzelner Abteilungen unter die Interkantonale Vereinbarung für soziale Einrichtungen (IVSE) vom 13. Dezember 2002, wenn die Voraussetzungen der IVSE erfüllt sind.
 
-6
+<sup>2</sup> Die Abteilung Aufsicht Sonderschulung und Therapien prüft die Erfüllung der Voraussetzungen regelmässig. Sind diese nicht mehr erfüllt, kann sie die Unterstellung einer Einrichtung einer Sonderschulung oder einzelner Abteilungen unter die IVSE widerrufen.
 
-die Ermöglichung des Besuches von Veranstaltungen, Seminarien,
-Kursen und Konferenzen, die der Vertiefung der Berufskenntnisse
-dienen
-die Veranstaltung von kantonalen Kursen und Tagungen
+# 4 Übergangs- und Schlussbestimmungen
 
-Kanton Schaffhausen
+###### § 20 Übergangsbestimmung, In-Kraft-Treten
 
-411.222
+<sup>1</sup> Diese Verordnung findet Anwendung auf alle zur Zeit ihres In-Kraft-Tretens noch nicht rechtskräftig abgeschlossenen Fälle. Vorbehalten bleibt Abs. 3.
 
-Für die Anrechnung der Weiterbildungskosten bleibt § 8 der regierungsrätlichen Verordnung über die Beiträge des Kantons an die Sonderschulung vorbehalten.
-2
+<sup>2</sup> Diese Verordnung tritt nach der Genehmigung durch den Regierungsrat[^1] am 1. Januar 2005 in Kraft und ersetzt, unter dem Vorbehalt von Abs. 3, die Verordnung des Erziehungsrates über das Sonderschulwesen (Sonderschulverordnung) vom 19. August 1993. Sie ist im Amtsblatt zu veröffentlichen[^2] und in die kantonale Gesetzessammlung aufzunehmen.
 
-Weiterbildungskurse und schulinterne Konferenzen finden in der Regel
-ausserhalb der Unterrichtszeit statt. Bei ausfallenden Unterrichts- und
-Therapiestunden sind in Bezug auf die Stellvertretung schulinterne Lösungen anzustreben.
-3
-
-§ 17
-
-Entscheidungsbefugnis für Ausnahmefälle
-
-Über die Gleichwertigkeit von Ausbildungen und Ausnahmen zu den vorstehenden Bestimmungen entscheidet das Erziehungsdepartement.
-1
-
-§ 18
-
-Regelung der Einzelheiten
-
-Die Einzelheiten von Betrieb und Organisation werden in der zwischen
-dem Kanton und den Sonderschulen abzuschliessenden Leistungsvereinbarung geregelt.
-1
-
-§ 19 *
-
-Aufsicht
-
-Im schulischen Bereich unterstehen die Sonderschulen im Kanton Schaffhausen gemäss Schulgesetz der Aufsicht des Erziehungsrates und des Erziehungsdepartementes.
-1
-
-Die Aufsichtsfunktion übt die Abteilung Aufsicht Sonderschulung und
-Therapien aus. *
-2
-
-3.3 Unterstellung von Einrichtungen der Sonderschulung unter die
-IVSE *
-§ 19a *
-
-Verfahren und Zuständigkeit
-
-Auf Antrag einer Einrichtung der Sonderschulung veranlasst die Abteilung
-Aufsicht Sonderschulung und Therapien die Unterstellung der Einrichtung
-oder einzelner Abteilungen unter die Interkantonale Vereinbarung für soziale
-Einrichtungen (IVSE) vom 13. Dezember 2002, wenn die Voraussetzungen
-der IVSE erfüllt sind.
-1
-
-7
-
-411.222
-
-Kanton Schaffhausen
-
-Die Abteilung Aufsicht Sonderschulung und Therapien prüft die Erfüllung
-der Voraussetzungen regelmässig. Sind diese nicht mehr erfüllt, kann sie die
-Unterstellung einer Einrichtung einer Sonderschulung oder einzelner Abteilungen unter die IVSE widerrufen.
-2
-
-4 Übergangs- und Schlussbestimmungen
-§ 20
-
-Übergangsbestimmung, In-Kraft-Treten
-
-Diese Verordnung findet Anwendung auf alle zur Zeit ihres In-Kraft-Tretens
-noch nicht rechtskräftig abgeschlossenen Fälle. Vorbehalten bleibt Abs. 3.
-1
-
-Diese Verordnung tritt nach der Genehmigung durch den Regierungsrat 1)
-am 1. Januar 2005 in Kraft und ersetzt, unter dem Vorbehalt von Abs. 3, die
-Verordnung des Erziehungsrates über das Sonderschulwesen (Sonderschulverordnung) vom 19. August 1993. Sie ist im Amtsblatt zu veröffentlichen2) und in die kantonale Gesetzessammlung aufzunehmen.
-2
-
-Die Verordnung des Erziehungsrates über das Sonderschulwesen
-(Sonderschulverordnung) vom 19. August 1993 gilt bis zum Zeitpunkt des
-Zustandekommens einer Leistungsvereinbarung, längstens jedoch bis zum
-31. Juli 2005, weiterhin für Sonderschulen, die bis anhin nach Art. 15a des
-Schulgesetzes Gelder der öffentlichen Hand beanspruchen konnten.
-3
-
-1)
-2)
-
-8
-
-Vom Regierungsrat genehmigt am 7. Dezember 2004.
-Amtsblatt 2004, S. 1791.
-
-411.222
-
-Kanton Schaffhausen
-
-Änderungstabelle - Nach Beschluss
-Beschluss
-
-Inkrafttreten
-
-Element
-
-Änderung
-
-Fundstelle
-
-27.10.2004
-
-01.01.2005
-
-Erlass
-
-Erstfassung
+<sup>3</sup> Die Verordnung des Erziehungsrates über das Sonderschulwesen (Sonderschulverordnung) vom 19. August 1993 gilt bis zum Zeitpunkt des Zustandekommens einer Leistungsvereinbarung, längstens jedoch bis zum 31. Juli 2005, weiterhin für Sonderschulen, die bis anhin nach Art. 15a des Schulgesetzes Gelder der öffentlichen Hand beanspruchen konnten.
 
 Abl. 2004, S. 1791
 
-12.12.2007
-
-01.01.2008
-
-Erlasstitel
-
-geändert
-
-Abl. 2008, S. 25
-
-12.12.2007
-
-01.01.2008
-
-§ 1 Abs. 2
-
-geändert
-
-Abl. 2008, S. 25
-
-12.12.2007
-
-01.01.2008
-
-§ 1 Abs. 3
-
-geändert
-
-Abl. 2008, S. 25
-
-12.12.2007
-
-01.01.2008
-
-§ 1 Abs. 4
-
-geändert
-
-Abl. 2008, S. 25
-
-12.12.2007
-
-01.01.2008
-
-§2
-
-Titel geändert
-
-Abl. 2008, S. 25
-
-12.12.2007
-
-01.01.2008
-
-Titel 2
-
-geändert
-
-Abl. 2008, S. 25
-
-12.12.2007
-
-01.01.2008
-
-§3
-
-Titel geändert
-
-Abl. 2008, S. 25
-
-12.12.2007
-
-01.01.2008
-
-§ 3 Abs. 3
-
-geändert
-
-Abl. 2008, S. 25
-
-12.12.2007
-
-01.01.2008
-
-§4
-
-totalrevidiert
-
-Abl. 2008, S. 25
-
-12.12.2007
-
-01.01.2008
-
-Titel 3
-
-geändert
-
-Abl. 2008, S. 25
-
-12.12.2007
-
-01.01.2008
-
-Titel 3.1
-
-geändert
-
-Abl. 2008, S. 25
-
-12.12.2007
-
-01.01.2008
-
-§6
-
-Titel geändert
-
-Abl. 2008, S. 25
-
-12.12.2007
-
-01.01.2008
-
-§7
-
-Titel geändert
-
-Abl. 2008, S. 25
-
-12.12.2007
-
-01.01.2008
-
-§9
-
-totalrevidiert
-
-Abl. 2008, S. 25
-
-12.12.2007
-
-01.01.2008
-
-§ 11
-
-totalrevidiert
-
-Abl. 2008, S. 25
-
-12.12.2007
-
-01.01.2008
-
-§ 14
-
-totalrevidiert
-
-Abl. 2008, S. 25
-
-12.12.2007
-
-01.01.2008
-
-§ 19
-
-totalrevidiert
-
-Abl. 2008, S. 25
-
-11.02.2009
-
-01.01.2009
-
-Titel 3.3
-
-eingefügt
-
-Abl. 2009, S. 291
-
-11.02.2009
-
-01.01.2009
-
-§ 19a
-
-eingefügt
-
-Abl. 2009, S. 291
-
-13.04.2011
-
-01.05.2011
-
-§ 6 Abs. 2
-
-aufgehoben
-
-Abl. 2011, S. 554
-
-13.04.2011
-
-01.05.2011
-
-§ 6 Abs. 3
-
-aufgehoben
-
-Abl. 2011, S. 554
-
-26.09.2012
-
-01.01.2013
-
-§ 1 Abs. 1
-
-geändert
-
-Abl. 2012, S. 1449
-
-26.09.2012
-
-01.01.2013
-
-§2
-
-totalrevidiert
-
-Abl. 2012, S. 1449
-
-26.09.2012
-
-01.01.2013
-
-§ 3 Abs. 4
-
-geändert
-
-Abl. 2012, S. 1449
-
-26.09.2012
-
-01.01.2013
-
-§ 3 Abs. 5
-
-geändert
-
-Abl. 2012, S. 1449
-
-26.09.2012
-
-01.01.2013
-
-§ 3 Abs. 10
-
-geändert
-
-Abl. 2012, S. 1449
-
-24.05.2017
-
-01.08.2017
-
-§ 3 Abs. 6
-
-geändert
-
-Abl. 2017, S. 1006
-
-24.05.2017
-
-01.08.2017
-
-§ 4 Abs. 1
-
-geändert
-
-Abl. 2017, S. 1006
-
-17.05.2023
-
-01.09.2023
-
-§ 3 Abs. 7
-
-geändert
-
-Abl. 2023, S. 998
-
-17.05.2023
-
-01.09.2023
-
-§ 3 Abs. 8
-
-geändert
-
-Abl. 2023, S. 998
-
-17.05.2023
-
-01.09.2023
-
-§ 3 Abs. 9
-
-geändert
-
-Abl. 2023, S. 998
-
-9
-
-411.222
-
-Kanton Schaffhausen
-
-Beschluss
-
-Inkrafttreten
-
-Element
-
-Änderung
-
-Fundstelle
-
-17.05.2023
-
-01.09.2023
-
-§5
-
-totalrevidiert
-
-Abl. 2023, S. 998
-
-17.05.2023
-
-01.09.2023
-
-§ 19 Abs. 2
-
-geändert
-
-Abl. 2023, S. 998
-
-17.05.2023
-
-01.09.2023
-
-§ 19a
-
-totalrevidiert
-
-Abl. 2023, S. 998
-
-10
-
-411.222
-
-Kanton Schaffhausen
-
-Änderungstabelle - Nach Artikel
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-Fundstelle
-
-Erlass
-
-27.10.2004
-
-01.01.2005
-
-Erstfassung
-
-Abl. 2004, S. 1791
-
-Erlasstitel
-
-12.12.2007
-
-01.01.2008
-
-geändert
-
-Abl. 2008, S. 25
-
-§ 1 Abs. 1
-
-26.09.2012
-
-01.01.2013
-
-geändert
-
-Abl. 2012, S. 1449
-
-§ 1 Abs. 2
-
-12.12.2007
-
-01.01.2008
-
-geändert
-
-Abl. 2008, S. 25
-
-§ 1 Abs. 3
-
-12.12.2007
-
-01.01.2008
-
-geändert
-
-Abl. 2008, S. 25
-
-§ 1 Abs. 4
-
-12.12.2007
-
-01.01.2008
-
-geändert
-
-Abl. 2008, S. 25
-
-§2
-
-12.12.2007
-
-01.01.2008
-
-Titel geändert
-
-Abl. 2008, S. 25
-
-§2
-
-26.09.2012
-
-01.01.2013
-
-totalrevidiert
-
-Abl. 2012, S. 1449
-
-Titel 2
-
-12.12.2007
-
-01.01.2008
-
-geändert
-
-Abl. 2008, S. 25
-
-§3
-
-12.12.2007
-
-01.01.2008
-
-Titel geändert
-
-Abl. 2008, S. 25
-
-§ 3 Abs. 3
-
-12.12.2007
-
-01.01.2008
-
-geändert
-
-Abl. 2008, S. 25
-
-§ 3 Abs. 4
-
-26.09.2012
-
-01.01.2013
-
-geändert
-
-Abl. 2012, S. 1449
-
-§ 3 Abs. 5
-
-26.09.2012
-
-01.01.2013
-
-geändert
-
-Abl. 2012, S. 1449
-
-§ 3 Abs. 6
-
-24.05.2017
-
-01.08.2017
-
-geändert
-
-Abl. 2017, S. 1006
-
-§ 3 Abs. 7
-
-17.05.2023
-
-01.09.2023
-
-geändert
-
-Abl. 2023, S. 998
-
-§ 3 Abs. 8
-
-17.05.2023
-
-01.09.2023
-
-geändert
-
-Abl. 2023, S. 998
-
-§ 3 Abs. 9
-
-17.05.2023
-
-01.09.2023
-
-geändert
-
-Abl. 2023, S. 998
-
-§ 3 Abs. 10
-
-26.09.2012
-
-01.01.2013
-
-geändert
-
-Abl. 2012, S. 1449
-
-§4
-
-12.12.2007
-
-01.01.2008
-
-totalrevidiert
-
-Abl. 2008, S. 25
-
-§ 4 Abs. 1
-
-24.05.2017
-
-01.08.2017
-
-geändert
-
-Abl. 2017, S. 1006
-
-§5
-
-17.05.2023
-
-01.09.2023
-
-totalrevidiert
-
-Abl. 2023, S. 998
-
-Titel 3
-
-12.12.2007
-
-01.01.2008
-
-geändert
-
-Abl. 2008, S. 25
-
-Titel 3.1
-
-12.12.2007
-
-01.01.2008
-
-geändert
-
-Abl. 2008, S. 25
-
-§6
-
-12.12.2007
-
-01.01.2008
-
-Titel geändert
-
-Abl. 2008, S. 25
-
-§ 6 Abs. 2
-
-13.04.2011
-
-01.05.2011
-
-aufgehoben
-
-Abl. 2011, S. 554
-
-§ 6 Abs. 3
-
-13.04.2011
-
-01.05.2011
-
-aufgehoben
-
-Abl. 2011, S. 554
-
-§7
-
-12.12.2007
-
-01.01.2008
-
-Titel geändert
-
-Abl. 2008, S. 25
-
-§9
-
-12.12.2007
-
-01.01.2008
-
-totalrevidiert
-
-Abl. 2008, S. 25
-
-§ 11
-
-12.12.2007
-
-01.01.2008
-
-totalrevidiert
-
-Abl. 2008, S. 25
-
-§ 14
-
-12.12.2007
-
-01.01.2008
-
-totalrevidiert
-
-Abl. 2008, S. 25
-
-§ 19
-
-12.12.2007
-
-01.01.2008
-
-totalrevidiert
-
-Abl. 2008, S. 25
-
-§ 19 Abs. 2
-
-17.05.2023
-
-01.09.2023
-
-geändert
-
-Abl. 2023, S. 998
-
-11
-
-411.222
-
-Kanton Schaffhausen
-
-Element
-
-Beschluss
-
-Inkrafttreten
-
-Änderung
-
-Fundstelle
-
-Titel 3.3
-
-11.02.2009
-
-01.01.2009
-
-eingefügt
-
-Abl. 2009, S. 291
-
-§ 19a
-
-11.02.2009
-
-01.01.2009
-
-eingefügt
-
-Abl. 2009, S. 291
-
-§ 19a
-
-17.05.2023
-
-01.09.2023
-
-totalrevidiert
-
-Abl. 2023, S. 998
-
-12
+# Änderungstabelle - Nach Beschluss
+
+| Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
+|---|---|---|---|---|
+| 27.10.2004 | 01.01.2005 | Erlass | Erstfassung | Abl. 2004, S. 1791 |
+| 12.12.2007 | 01.01.2008 | Erlasstitel | geändert | Abl. 2008, S. 25 |
+| 12.12.2007 | 01.01.2008 | § 1 Abs. 2 | geändert | Abl. 2008, S. 25 |
+| 12.12.2007 | 01.01.2008 | § 1 Abs. 3 | geändert | Abl. 2008, S. 25 |
+| 12.12.2007 | 01.01.2008 | § 1 Abs. 4 | geändert | Abl. 2008, S. 25 |
+| 12.12.2007 | 01.01.2008 | § 2 | Titel geändert | Abl. 2008, S. 25 |
+| 12.12.2007 | 01.01.2008 | Titel 2 | geändert | Abl. 2008, S. 25 |
+| 12.12.2007 | 01.01.2008 | § 3 | Titel geändert | Abl. 2008, S. 25 |
+| 12.12.2007 | 01.01.2008 | § 3 Abs. 3 | geändert | Abl. 2008, S. 25 |
+| 12.12.2007 | 01.01.2008 | § 4 | totalrevidiert | Abl. 2008, S. 25 |
+| 12.12.2007 | 01.01.2008 | Titel 3 | geändert | Abl. 2008, S. 25 |
+| 12.12.2007 | 01.01.2008 | Titel 3.1 | geändert | Abl. 2008, S. 25 |
+| 12.12.2007 | 01.01.2008 | § 6 | Titel geändert | Abl. 2008, S. 25 |
+| 12.12.2007 | 01.01.2008 | § 7 | Titel geändert | Abl. 2008, S. 25 |
+| 12.12.2007 | 01.01.2008 | § 9 | totalrevidiert | Abl. 2008, S. 25 |
+| 12.12.2007 | 01.01.2008 | § 11 | totalrevidiert | Abl. 2008, S. 25 |
+| 12.12.2007 | 01.01.2008 | § 14 | totalrevidiert | Abl. 2008, S. 25 |
+| 12.12.2007 | 01.01.2008 | § 19 | totalrevidiert | Abl. 2008, S. 25 |
+| 11.02.2009 | 01.01.2009 | Titel 3.3 | eingefügt | Abl. 2009, S. 291 |
+| 11.02.2009 | 01.01.2009 | § 19a | eingefügt | Abl. 2009, S. 291 |
+| 13.04.2011 | 01.05.2011 | § 6 Abs. 2 | aufgehoben | Abl. 2011, S. 554 |
+| 13.04.2011 | 01.05.2011 | § 6 Abs. 3 | aufgehoben | Abl. 2011, S. 554 |
+| 26.09.2012 | 01.01.2013 | § 1 Abs. 1 | geändert | Abl. 2012, S. 1449 |
+| 26.09.2012 | 01.01.2013 | § 2 | totalrevidiert | Abl. 2012, S. 1449 |
+| 26.09.2012 | 01.01.2013 | § 3 Abs. 4 | geändert | Abl. 2012, S. 1449 |
+| 26.09.2012 | 01.01.2013 | § 3 Abs. 5 | geändert | Abl. 2012, S. 1449 |
+| 26.09.2012 | 01.01.2013 | § 3 Abs. 10 | geändert | Abl. 2012, S. 1449 |
+| 24.05.2017 | 01.08.2017 | § 3 Abs. 6 | geändert | Abl. 2017, S. 1006 |
+| 24.05.2017 | 01.08.2017 | § 4 Abs. 1 | geändert | Abl. 2017, S. 1006 |
+| 17.05.2023 | 01.09.2023 | § 3 Abs. 7 | geändert | Abl. 2023, S. 998 |
+| 17.05.2023 | 01.09.2023 | § 3 Abs. 8 | geändert | Abl. 2023, S. 998 |
+| 17.05.2023 | 01.09.2023 | § 3 Abs. 9 | geändert | Abl. 2023, S. 998 |
+| 17.05.2023 | 01.09.2023 | § 5 | totalrevidiert | Abl. 2023, S. 998 |
+| 17.05.2023 | 01.09.2023 | § 19 Abs. 2 | geändert | Abl. 2023, S. 998 |
+| 17.05.2023 | 01.09.2023 | § 19a | totalrevidiert | Abl. 2023, S. 998 |
+| 06.05.2026 | 01.06.2026 | § 3 Abs. 6 | geändert | 2026-11 |
+| 06.05.2026 | 01.06.2026 | § 3 Abs. 7 | geändert | 2026-11 |
+| 06.05.2026 | 01.06.2026 | § 3 Abs. 8 | geändert | 2026-11 |
+| 06.05.2026 | 01.06.2026 | § 3 Abs. 11 | eingefügt | 2026-11 |
+
+# Änderungstabelle - Nach Artikel
+
+| Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
+|---|---|---|---|---|
+| Erlass | 27.10.2004 | 01.01.2005 | Erstfassung | Abl. 2004, S. 1791 |
+| Erlasstitel | 12.12.2007 | 01.01.2008 | geändert | Abl. 2008, S. 25 |
+| § 1 Abs. 1 | 26.09.2012 | 01.01.2013 | geändert | Abl. 2012, S. 1449 |
+| § 1 Abs. 2 | 12.12.2007 | 01.01.2008 | geändert | Abl. 2008, S. 25 |
+| § 1 Abs. 3 | 12.12.2007 | 01.01.2008 | geändert | Abl. 2008, S. 25 |
+| § 1 Abs. 4 | 12.12.2007 | 01.01.2008 | geändert | Abl. 2008, S. 25 |
+| § 2 | 12.12.2007 | 01.01.2008 | Titel geändert | Abl. 2008, S. 25 |
+| § 2 | 26.09.2012 | 01.01.2013 | totalrevidiert | Abl. 2012, S. 1449 |
+| Titel 2 | 12.12.2007 | 01.01.2008 | geändert | Abl. 2008, S. 25 |
+| § 3 | 12.12.2007 | 01.01.2008 | Titel geändert | Abl. 2008, S. 25 |
+| § 3 Abs. 3 | 12.12.2007 | 01.01.2008 | geändert | Abl. 2008, S. 25 |
+| § 3 Abs. 4 | 26.09.2012 | 01.01.2013 | geändert | Abl. 2012, S. 1449 |
+| § 3 Abs. 5 | 26.09.2012 | 01.01.2013 | geändert | Abl. 2012, S. 1449 |
+| § 3 Abs. 6 | 24.05.2017 | 01.08.2017 | geändert | Abl. 2017, S. 1006 |
+| § 3 Abs. 6 | 06.05.2026 | 01.06.2026 | geändert | 2026-11 |
+| § 3 Abs. 7 | 17.05.2023 | 01.09.2023 | geändert | Abl. 2023, S. 998 |
+| § 3 Abs. 7 | 06.05.2026 | 01.06.2026 | geändert | 2026-11 |
+| § 3 Abs. 8 | 17.05.2023 | 01.09.2023 | geändert | Abl. 2023, S. 998 |
+| § 3 Abs. 8 | 06.05.2026 | 01.06.2026 | geändert | 2026-11 |
+| § 3 Abs. 9 | 17.05.2023 | 01.09.2023 | geändert | Abl. 2023, S. 998 |
+| § 3 Abs. 10 | 26.09.2012 | 01.01.2013 | geändert | Abl. 2012, S. 1449 |
+| § 3 Abs. 11 | 06.05.2026 | 01.06.2026 | eingefügt | 2026-11 |
+| § 4 | 12.12.2007 | 01.01.2008 | totalrevidiert | Abl. 2008, S. 25 |
+| § 4 Abs. 1 | 24.05.2017 | 01.08.2017 | geändert | Abl. 2017, S. 1006 |
+| § 5 | 17.05.2023 | 01.09.2023 | totalrevidiert | Abl. 2023, S. 998 |
+| Titel 3 | 12.12.2007 | 01.01.2008 | geändert | Abl. 2008, S. 25 |
+| Titel 3.1 | 12.12.2007 | 01.01.2008 | geändert | Abl. 2008, S. 25 |
+| § 6 | 12.12.2007 | 01.01.2008 | Titel geändert | Abl. 2008, S. 25 |
+| § 6 Abs. 2 | 13.04.2011 | 01.05.2011 | aufgehoben | Abl. 2011, S. 554 |
+| § 6 Abs. 3 | 13.04.2011 | 01.05.2011 | aufgehoben | Abl. 2011, S. 554 |
+| § 7 | 12.12.2007 | 01.01.2008 | Titel geändert | Abl. 2008, S. 25 |
+| § 9 | 12.12.2007 | 01.01.2008 | totalrevidiert | Abl. 2008, S. 25 |
+| § 11 | 12.12.2007 | 01.01.2008 | totalrevidiert | Abl. 2008, S. 25 |
+| § 14 | 12.12.2007 | 01.01.2008 | totalrevidiert | Abl. 2008, S. 25 |
+| § 19 | 12.12.2007 | 01.01.2008 | totalrevidiert | Abl. 2008, S. 25 |
+| § 19 Abs. 2 | 17.05.2023 | 01.09.2023 | geändert | Abl. 2023, S. 998 |
+| Titel 3.3 | 11.02.2009 | 01.01.2009 | eingefügt | Abl. 2009, S. 291 |
+| § 19a | 11.02.2009 | 01.01.2009 | eingefügt | Abl. 2009, S. 291 |
+| § 19a | 17.05.2023 | 01.09.2023 | totalrevidiert | Abl. 2023, S. 998 |
+
+[^1]: Vom Regierungsrat genehmigt am 7. Dezember 2004.
+[^2]: Amtsblatt 2004, S. 1791.
