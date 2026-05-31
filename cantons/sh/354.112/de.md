@@ -1,273 +1,337 @@
 ---
 jurisdiction: "SH"
 number: "354.112"
-title: "Verordnung über Registraturen und elektronische Datenverarbeitung bei der Schaffhauser Polizei"
+title: "Verordnung über die polizeiliche Datenbearbeitung"
 lang: "de"
-version: "2018-01-01"
-source: "https://rechtsbuch.sh.ch/api/de/texts_of_law/354.112/versions/1750/show_as_json"
+version: "2026-06-01"
+source: "https://rechtsbuch.sh.ch/api/de/texts_of_law/354.112/versions/2101/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/14343"
 format: "lexwork"
 ---
 
 354.112
 
-Verordnung über Registraturen und elektronische Datenverarbeitung bei der Schaffhauser Polizei
+Verordnung über die polizeiliche Datenbearbeitung
 
-(RegVO)
+(PolDatV)
 
-Vom 02.03.2004 (Stand 01.01.2018)
+Vom 12.05.2026 (Stand 01.06.2026)
 
 Der Regierungsrat des Kantons Schaffhausen,
 
-gestützt auf Art. 23 Abs. 4 des Gesetzes über die Organisation des Polizeiwesens (Polizeiorganisationsgesetz) vom 21. Februar 2000 und Art. 14 der Schweizerischen Strafprozessordnung vom 5. Oktober 2007, \*
+gestützt auf Art. 23 Abs. 4 des Polizeigesetzes vom 21. Februar 2000 und Art. 14 der Schweizerischen Strafprozessordnung vom 5. Oktober 2007,
 
 beschliesst:
 
-# 1 Allgemeine Bestimmungen
+# 1 Datensammlung und Datenlöschung
+
+###### § 1 Zuständigkeit, Befugnis und anwendbares Recht
+
+<sup>1</sup> Die Schaffhauser Polizei erhebt im Rahmen der gesetzlichen Bestimmungen die zur Erfüllung ihrer Aufgaben erforderlichen Daten und ist berechtigt, die dazu notwendigen Datenbearbeitungs- und Informationssysteme sowie Datensammlungen zu betreiben.
+
+<sup>2</sup> Für die Bearbeitung von Daten gelten die Bestimmungen des Polizeigesetzes vom 21. Februar 2000 [^1], die Polizeiverordnung vom 23. Oktober 2012[^2], das Gesetz über den Schutz von Personendaten (Datenschutzgesetz) vom 7. März 1994[^3], diese Verordnung und die Verordnung über den Schutz von Personendaten (Kantonale Datenschutzverordnung) vom 28. Februar 1995[^4].
+
+###### § 2 Datenarten
+
+<sup>1</sup> Die Datensammlungen der Schaffhauser Polizei in den polizeilichen Datenbearbeitungs- und Informationssystemen umfassen folgende Datenarten:
+
+- a) Geschäftskontrolle, bestehend aus Journal-, Grund-, Geschäftsdaten, erkennungsdienstlichen Daten, Haft- und Fahndungsdaten;
+- b) Journaldaten;
+- c) Grunddaten;
+- d) Geschäftsdaten;
+- e) erkennungsdienstliche Daten;
+- f) Fahndungsdaten;
+- g) Haftdaten;
+- h) Asservatsdaten;
+- i) Waffendaten;
+- j) Daten über Unfälle im Strassenverkehr;
+- k) archivierte Akten;
+- l) Datenbearbeitungsregister.
+
+<sup>2</sup> Weitere Datensammlungen bedürfen der vorgängigen Zustimmung des Finanzdepartementes und sind in das Register gemäss §13 aufzunehmen.
+
+###### § 3 Zweck der polizeilichen Datenbearbeitungs- und Informationssysteme
+
+<sup>1</sup> Die polizeilichen Datenbearbeitungs- und Informationssysteme dienen folgenden Zwecken:
+
+- a) Erfüllung der Aufgaben als Strafverfolgungsbehörde gemäss StPO[^5];
+- b) Erstellen von Berichten und Lagebeurteilungen;
+- c) Festhalten von ungesicherten Sachverhalten (Arbeitsregister);
+- d) Dokumentation polizeilichen Handelns;
+- e) Recherche;
+- f) Erstellen von Täterschaftsprofilen;
+- g) Datenübermittlung in Systeme des Bundes;
+- h) Datenübermittlung in die interkantonale ViCLAS-Datenbank;
+- i) Datenaustausch mit weiteren Justiz-, Polizei- und Verwaltungsbehörden;
+- j) Datenübernahme von Polizeien, die nicht an POLIS oder einer vergleichbaren Geschäftskontrolle beteiligt sind;
+- k) Sicherstellung der Verfügbarkeit von Daten, die für Polizeiermittlungen, insbesondere zur Aufklärung von Straftatbeständen benötigt werden;
+- l) Automatisierte Akten- und Datenverwaltung nach definierten Aufbewahrungsfristen;
+- m) statistische Auswertungen.
+
+###### § 4 Journaldaten
+
+<sup>1</sup> Die Journaldaten beinhalten:
+
+- a) Angaben zur Person oder zu Systemen, die Anzeigen oder Meldungen von polizeilicher Bedeutung erstatten;
+- b) Angaben zum Melde- oder Anzeigeeingang mit Bezeichnung der Polizistin oder des Polizisten;
+- c) Angaben zum Ereignis mit Örtlichkeit und Zeitablauf;
+- d) beteiligte Personen und Art der Beteiligung;
+- e) beteiligte Fahrzeuge, andere Sachen oder Tiere;
+- f) Hinweise auf Straftaten sowie Delikts- oder Fundgut.
+
+<sup>2</sup> Die Journaldaten werden bei geklärten Delikten mit Eintritt der Vollstreckungsverjährung und bei ungeklärten Delikten mit Eintritt der Verfolgungsverjährung gelöscht. Bei unverjährbaren Verbrechen erfolgt die Löschung nach 90 Jahren.
+
+<sup>3</sup> Journaldaten, die nicht mit einem Delikt zusammenhängen, werden nach drei Jahren gelöscht.
+
+###### § 5 Grunddaten
+
+<sup>1</sup> Die Schaffhauser Polizei kann Grunddaten zu natürlichen und juristischen Personen erfassen, wenn über diese Geschäftsdaten, erkennungsdienstliche Daten, Fahndungsdaten, Haftdaten, Asservatsdaten, Waffendaten, Unfalldaten oder archivierte Akten vorliegen. Die Erfassung von Grunddaten ist ebenfalls zulässig, wenn das über- oder gleichgeordnete Recht deren Sammlung voraussetzt.
+
+<sup>2</sup> Als Grunddaten einer natürlichen Person können erfasst werden:
+
+- a) Namen, Vornamen, Geburtsname, Aliasnamen und Spitznamen;
+- b) Geburtsdatum und Geburtsort mit Geburtsstaat;
+- c) Heimatort oder Nationalität sowie Aufenthaltsstatus;
+- d) Geschlecht;
+- e) Wohn- oder Aufenthaltsort mit Adresse;
+- f) Kinder (Vorname und Name sowie Geburtsdatum);
+- g) Arbeitsort und Arbeitgeberin oder Arbeitgeber;
+- h) Sprachen;
+- i) Kontaktmittel wie Telefonnummer oder E-Mail;
+- j) Namen und Vornamen der Eltern;
+- k) Zivilstand sowie Namen und Vornamen der Ehegattin respektive des Ehegatten, der eingetragenen Partnerin respektive des eingetragenen Partners oder der Lebenspartnerin respektive des Lebenspartners;
+- l) gesetzliche Vertretung;
+- m) Ausweispapier;
+- n) Sterbedatum;
+- o) Beruf und Funktion in beteiligten juristischen Personen;
+- p) militärische Einteilung;
+- q) Beteiligungsart am Geschehen;
+- r) Verbindungen sowie Personen- und Fahndungshinweise;
+- s) versicherungsrechtliche Angaben;
+- t) Freitext für Bemerkungen.
+
+<sup>3</sup> Die Grunddaten juristischer Personen sowie weiterer Körperschaften können umfassen:
+
+- a) Firma;
+- b) Branche;
+- c) Sitz mit Adresse;
+- d) Organe sowie weitere zeichnungsberechtigte Vertreterinnen und Vertreter;
+- e) Handelsregistereintrag;
+- f) Kontaktmittel wie Telefonnummer, E-Mail oder Homepage;
+- g) Beteiligungsart am Geschehen;
+- h) Verbindungen sowie Personen- und Fahndungshinweise;
+- i) Freitext für Bemerkungen.
+
+<sup>4</sup> Die Grunddaten werden spätestens zusammen mit den jeweiligen Geschäftsdaten, erkennungsdienstlichen Daten, Fahndungsdaten, Haftdaten, Asservatsdaten, Waffendaten oder Unfalldaten gelöscht.
 
-###### § 1 Geltungsbereich
+<sup>5</sup> Angaben über die politische Tätigkeit oder Gesinnung werden nicht gespeichert.
 
-<sup>1</sup> Diese Verordnung regelt die elektronische Datenverarbeitung und das Registraturwesen durch die Schaffhauser Polizei (Polizei).
+###### § 6 Geschäftsdaten
 
-<sup>2</sup> Soweit diese Verordnung keine spezielle Regelung enthält, gelten für das Bearbeiten von Personendaten die Bestimmungen des Gesetzes über den Schutz von Personendaten (Datenschutzgesetz) vom 7. März 1994[^1] sowie der Verordnung über den Schutz von Personendaten (Kantonale Datenschutzverordnung) vom 28. Februar 1995[^2].
+<sup>1</sup> Die Geschäftsdaten (Falldatensatz) können folgende Informationen enthalten:
 
-<sup>3</sup> Für die Bearbeitung von Daten in Bundessystemen gilt Bundesrecht. Die Polizei ist für den Vollzug zuständig.
+- a) Geschäftsnummer, Dokumentennummer;
+- b) Lauffrist (Löschdatum);
+- c) Journalnummer;
+- d) Zugriffsschutz;
+- e) Geschäftsstatus (neutral, geklärt, ungeklärt);
+- f) Infotext (Bezeichnung des Geschäfts oder der Akten zur Person);
+- g) Angabe Sachgebiet und Sachverhalt;
+- h) Geschäfts-Nummer Hauptgeschäft, Anzahl Nebengeschäfte;
+- i) Geschäftstyp (Fall oder Akten zur Person);
+- j) RIPOL-Fallnummer, Hauptdokument, Nachtragsdokument;
+- k) Ereignisdatum (Tag, Zeit);
+- l) Strasse, Nummer, Bezirk, Kanton, Nation;
+- m) Postleitzahl und Ort mit Stadtkreis;
+- n) erfassende Person, Erfassungsdatum, Organisations-Einheit;
+- o) Mutation bearbeitende Person und Mutationsdatum.
 
-###### § 2 Erhebung und Bearbeitung von Daten
+<sup>2</sup> Geschäftsdaten werden gelöscht, wenn die Verfolgungsverjährung eingetreten oder die Löschfrist abgelaufen ist, wobei die vorzeitige Löschung aufgrund übergeordneter Bestimmungen oder der Weisung der zuständigen Strafverfolgungsbehörde oder des zuständigen Gerichts vorbehalten bleibt. Die Löschfrist beginnt mit dem Datum des Ereignisses zu laufen. Daten zu unverjährbaren Verbrechen sind nach 90 Jahren zu löschen.
 
-<sup>1</sup> Die Polizei ist befugt, die zur Ausübung ihrer Tätigkeit notwendigen Daten zu erheben, zu bearbeiten und darüber Registraturen anzulegen und zu führen. Sie kann hierfür die elektronische Datenverarbeitung einsetzen.
+<sup>3</sup> Übertretungen des Bundesrechts, des kantonalen sowie des kommunalen Rechts werden nach drei Jahren gelöscht.
 
-<sup>2</sup> Das Polizeikommando erlässt die nötigen Weisungen und führt eine Kontrolle über sämtliche Registraturen.
+<sup>4</sup> Im Übrigen gelten folgende Löschfristen:
 
-###### § 3 Datensicherung und Zugriff auf Daten
+- a) aussergewöhnliche Todesfälle
+- b) Grossereignisse, Katastrophen und Notfälle
+- c) vermisste Personen
+- d) Ausweisverluste
+- e) fürsorgerische Unterbringungen
+- f) aufzubewahrende Zuschriften
+- g) Gewaltschutzverfahren
+- h) Bürgerrechtsberichte
+- i) Sicherheitsüberprüfungen
+- j) Suizidversuche
+- k) Aufenthaltsnachforschungen
+- l) Entweichung oder Entlaufen
+- m) Fundsachen
+- n) Informationsberichte
+- o) Personen- und Fahrzeugkontrollberichte
+- p) übrige Berichte und andere Ereignisse
 
-<sup>1</sup> Die durch die Polizei erhobenen und bearbeiteten Daten sind durch angemessene technische und organisatorische Massnahmen vor Verlust, Entwendung und unbefugtem Bearbeiten zu schützen.
+<sup>5</sup> Dokumente und Verknüpfungen mit Personendaten werden mit den Geschäftsdaten gelöscht.
 
-<sup>2</sup> Zugriff auf die Daten haben die Angestellten der Polizei, welche die Daten zur Erfüllung ihrer Aufgaben benötigen. Sie sind zur strikten Beachtung des Amtsgeheimnisses verpflichtet.
+<sup>6</sup> Ungesicherte Sachverhalte des Arbeitsregisters sind nach deren Aufklärung dem entsprechenden Fall der Geschäftskontrolle beizufügen. Sie sind mit diesem Geschäft zu löschen. Dokumente über ungeklärt gebliebene Straftaten sind gemäss der Verjährungsfrist des Straftatbestandes zu löschen. Unverjährbare Verbrechen sind nach 90 Jahren zu löschen.
 
-<sup>3</sup> Das Polizeikommando erteilt die Zugriffsberechtigungen und erlässt die nötigen Weisungen für den Datenzugriff sowie die Datensicherung.
+###### § 7 Erkennungsdienstliche Daten
 
-<sup>4</sup> Die Polizei kann Informationssysteme durch Dritte betreiben lassen. Sie muss durch Vereinbarung, Auflagen oder auf andere Weise sicherstellen, dass die Informationssicherheit gewährleistet ist. \*
+<sup>1</sup> Erkennungsdienstliche Daten sind:
 
-###### § 4 Richtigkeit der Daten
+- a) Abnahmestelle, -datum und -grund;
+- b) Ausweisdaten;
+- c) Ton- und Bildaufzeichnungsdaten;
+- d) Signalement und besondere Merkmale;
+- e) Schriftproben und Spurenvergleiche;
+- f) daktyloskopische Daten und DNA-Profile.
 
-<sup>1</sup> Die Daten sind von den Bearbeitenden auf ihre Richtigkeit und Aktualität hin zu überprüfen.
+<sup>2</sup> Die erkennungsdienstlichen Daten werden spätestens 20 Jahre nach der Erhebung gelöscht, sofern nicht eine vorherige Löschung angeordnet wird. Wenn zu jenem Zeitpunkt noch Geschäftsdaten, Fahndungsdaten oder Haftdaten vorhanden sind, verlängert sich die Aufbewahrungszeit bis zur Löschung dieser Daten.
 
-###### § 4a \* Nationaler Polizeiindex
+###### § 8 Fahndungsdaten
 
-<sup>1</sup> Zur Verbesserung der Suche nach Informationen über Personen und zur Vereinfachung der Rechtshilfe schliesst die Schaffhauser Polizei ihre Informationssysteme nach Massgabe des Bundesgesetzes über die polizeilichen Informationssysteme (BPI) an den Nationalen Polizeiindex an.
+<sup>1</sup> Die Fahndungsdaten beinhalten:
 
-<sup>2</sup> Der Umfang der erfassten Daten richtet sich nach Art. 17 Abs. 3 BPI. Aus ermittlungstaktischen Gründen oder zum Schutz besonders sensibler Daten kann der Umfang der Datenweitergabe eingeschränkt werden.
+- a) Fahndungsauftrag und -grund;
+- b) Fahndungshinweise;
+- c) auftraggebende Stelle;
+- d) Ausschreibungs-, Verfall- und Widerrufsdaten.
 
-# 2 Tagesjournal
+<sup>2</sup> Die Fahndungsdaten werden zehn Jahre nach Widerruf der Ausschreibung, spätestens mit Eintritt der Verfolgungsverjährung gelöscht. Bei unverjährbaren Verbrechen erfolgt die Löschung nach 90 Jahren.
 
-###### § 5
+###### § 9 Haftdaten
 
-<sup>1</sup> Die Polizei führt mittels elektronischer Datenverarbeitung ein Tagesjournal.
+<sup>1</sup> Die Schaffhauser Polizei kann im Rahmen der vorläufigen Festnahme und des polizeilichen Gewahrsams sowie bei Inhaftierungen, die im Auftrag einer dazu befugten Behörde erfolgen, Haftdaten erfassen.
 
-# 3 Auftrags-, Pendenzen- und Geschäftskontrolle
+<sup>2</sup> Die Haftdaten beinhalten:
 
-###### § 6
+- a) Eintrittsdaten mit erforderlichen Informationen;
+- b) Festnahme-, Gewahrsams- und Inhaftierungsort;
+- c) Festnahme-, Gewahrsams- und Inhaftierungsgrund;
+- d) Effektenverzeichnis;
+- e) Entlassungsdaten;
+- f) Entweichungsdaten;
+- g) zuständige Stelle;
+- h) Transporte;
+- i) administrative Hinweise.
 
-<sup>1</sup> Die Polizei führt mittels elektronischer Datenverarbeitung eine Auftrags-, Pendenzen- und Geschäftskontrolle.
+<sup>3</sup> Die Haftdaten werden mit den Geschäftsdaten gelöscht.
 
-###### § 7 Auftrags- und Pendenzenkontrolle
+###### § 10 Asservatsdaten
 
-<sup>1</sup> Die Auftrags- und Pendenzenkontrolle dient der Kontrolle über den Eingang, den Bearbeitungsstand und die Erledigung von Geschäften (inklusive Anzeigen und Requisitionen).
+<sup>1</sup> Die Asservatsdaten umfassen Spuren und sichergestellte Sachen.
 
-<sup>2</sup> Die Abteilungen sind mit Zustimmung des Kommandanten befugt, eine eigene Auftrags- und Pendenzenkontrolle zu führen.
+<sup>2</sup> Sie werden zusammen mit den jeweiligen Geschäftsdaten oder spätestens 20 Jahre nach der Erhebung gelöscht, sofern nicht eine vorherige Löschung angeordnet wird. Bei unverjährbaren Verbrechen erfolgt die Löschung nach 90 Jahren.
 
-###### § 8 Geschäftskontrolle
+<sup>3</sup> Daten über Deliktsgut können so lange aufbewahrt werden, als ein polizeiliches Interesse daran besteht.
 
-<sup>1</sup> Die Geschäftskontrolle enthält die Daten über alle bearbeiteten beziehungsweise erledigten Geschäfte. Sie bezweckt die Informationsbeschaffung zur Aufklärung von Straftaten. Dazu gehören unter anderem folgende Daten:
+###### § 11 Waffendaten
 
-- a) Grunddaten
-- b) Geschäftsdaten
-- c) erkennungsdienstliche Daten
-- d) Haftdaten
-- e) Fahndungsdaten
+<sup>1</sup> Die Waffendaten beinhalten Angaben zu:
 
-# 4 Bezeichnung der gespeicherten Daten
+- a) Personen, die eine registrierungspflichtige Waffe besitzen oder im Zusammenhang mit Waffen ein Gesuch gemäss der Waffengesetzgebung einreichen;
+- b) Personen, bei denen eine Waffe sichergestellt oder beschlagnahmt wurde;
+- c) sichergestellten oder beschlagnahmten Waffen.
 
-###### § 9 Grunddaten
+<sup>2</sup> Die Waffendaten werden gemäss der Waffengesetzgebung gelöscht.
 
-<sup>1</sup> Grunddaten sind vollständige Angaben zu natürlichen und juristischen Personen sowie zu anderen Körperschaften, Anstalten, Stiftungen, Vereinen oder Einzelfirmen etc.
+###### § 12 Daten über Unfälle im Strassenverkehr
 
-<sup>2</sup> Grunddaten dürfen im Zusammenhang mit erkennungsdienstlichen Daten, Haftdaten, Fahndungsdaten, Geschäftsdaten, Daten über Tatbestände mit zu ermittelnder Täterschaft und Daten der Waffengesetzgebung gespeichert werden.
+<sup>1</sup> Unfalldaten im Strassenverkehr sind:
 
-<sup>3</sup> In der Regel können folgende Grunddaten über natürliche Personen gespeichert werden:
+- a) Angaben zum Unfall oder Ereignis mit Örtlichkeit und Zeitablauf;
+- b) beteiligte Personen samt Art der Beteiligung;
+- c) Schädigungsgrad der verletzten Personen;
+- d) Fahrzeughalterin respektive Fahrzeughalter und Fahrzeuglenkerin respektive Fahrzeuglenker;
+- e) fahrzeugtechnische Angaben;
+- f) Spuren sowie Ton- und Bildaufzeichnungsdaten.
 
-- a) Name, Vorname, Geburtsname
-- b) Genannt- und Spitznamen
-- c) Geburtsdatum und Geburtsort
-- d) Heimatort oder Heimatland; Ausländerstatus
-- e) Geschlecht
-- f) Ausweis
-- g) Namen und Vornamen der Eltern
-- h) Wohn- oder Aufenthaltsort, Adresse, Geschäftsadresse
-- i) Angaben der Kommunikationsmittel wie Telefon, Fax, E-Mail und Pager
-- j) Zivilstand, Geburtsdaten sowie Namen und Vornamen des Ehegatten und Angehöriger
-- k) Gesetzliche Vertreter
-- l) Beruf, Inhaberverhältnisse von Firmen
-- m) Militärische Einteilung
-- n) Verbindungen
-- o) Personen- und Fahndungshinweise
+<sup>2</sup> Die Daten über Unfälle im Strassenverkehr werden bei Ereignissen mit Todesfolge mit Eintritt der Verfolgungsverjährung und in allen übrigen Fällen nach zehn Jahren gelöscht.
 
-<sup>4</sup> In der Regel können folgende Grunddaten über juristische Personen und andere Körperschaften und Anstalten gespeichert werden:
+###### § 13 Datenbearbeitungstätigkeit
 
-- a) Name, Sitz, Verwaltungsdomizil und Form
-- b) Adressen, Angaben der Kommunikationsmittel
-- c) Daten über Inhaber, Vertreter und verantwortliche Personen
-- d) Angaben aus dem Handelsregister
-- e) Verbindungen
-- f) Personen- und Fahndungshinweise
+<sup>1</sup> Die Schaffhauser Polizei führt ein öffentliches Register über die Datenbearbeitungstätigkeiten in ihrem Zuständigkeitsbereich. Dieses enthält Angaben über die Rechtsgrundlage, den Zweck und die Mittel der Bearbeitung sowie die Art, Herkunft und regelmässigen Empfänger der Personendaten.
 
-<sup>5</sup> Angaben über die politische und religiöse Tätigkeit oder Gesinnung werden nicht gespeichert.
+###### § 14 Nationaler Polizeiindex
 
-###### § 10 Geschäftsdaten
+<sup>1</sup> Zur Verbesserung der Suche nach Informationen über Personen und zur Vereinfachung der Rechtshilfe schliesst die Schaffhauser Polizei ihre Informationssysteme nach Massgabe des Bundesgesetzes über die polizeilichen Informationssysteme vom 13. Juni 2008 (BPI)[^6] an den Nationalen Polizeiindex an.
 
-<sup>1</sup> Geschäftsdaten sind Angaben über den Inhalt von polizeilichen Geschäften, die sich aus Ermittlungsverfahren, Strafanzeigen, Requisitionen und dem Berichtwesen ergeben.
+<sup>2</sup> Der Umfang der erfassten Daten richtet sich nach Art. 17 Abs. 3 BPI[^7]. Aus ermittlungstaktischen Gründen oder zum Schutz besonders sensibler Daten kann der Umfang der Datenweitergabe eingeschränkt werden.
 
-<sup>2</sup> Es können in der Regel folgende Angaben gespeichert werden:
+###### § 15 Amts- und Rechtshilfe
 
-- a) Tatbestand, Art des Ereignisses
-- b) Tatvorgehen
-- c) Sachverhalt
-- d) Tatzusammenhang
-- e) Hinweise auf die Täterschaft
-- f) Spuren
-- g) getroffene oder zu treffende Massnahmen
-- h) Verfügungen und Registraturvermerke
+<sup>1</sup> Die in polizeilichen Datenbearbeitungs- und Informationssystemen bearbeiteten Daten können an folgende Behörden zwecks Erfüllung ihrer gesetzlichen Aufgaben oder internationaler Verpflichtungen insbesondere bekannt gegeben werden:
 
-<sup>3</sup> Das Tatvorgehen bestimmt sich auf Grund des Polizeirapportes.
+- a) Justiz- und Polizeibehörden;
+- b) Grenzstellen;
+- c) Strassenverkehrsämter;
+- d) Schweizerische Vertretungen im Ausland mit konsularischen Aufgaben;
+- e) Fremdenpolizei- oder Migrationsbehörden;
+- f) Behörden anderer Länder mit Polizei- und Strafverfolgungsfunktionen;
+- g) Unfalluntersuchungsbehörden;
+- h) Rettungs-, Sicherheits- oder gesundheitsdienstliche Organisationen von Bund, Kantonen und Gemeinden.
 
-###### § 11 Erkennungsdienstliche Daten
+<sup>2</sup> Die Bekanntgabe von Daten setzt voraus, dass die zu informierende Behörde über einen gesetzlichen Anspruch auf Amts- oder Rechtshilfe verfügt.
 
-<sup>1</sup> Erkennungsdienstliche Daten sind Angaben über erkennungsdienstliche Unterlagen.
+<sup>3</sup> Die Bekanntgabe von Daten ist mit einem Hinweis zu versehen, wonach die Auskunft vertraulich zu behandeln ist und nicht an weitere Personen oder Stellen weitergegeben werden darf. Zudem ist darauf hinzuweisen, dass die Daten dem Stand im Zeitpunkt ihrer Erfassung in den polizeilichen Datenbearbeitungs- und Informationssystemen entsprechen und über den Ausgang allfälliger Verfahren keine Auskunft geben.
 
-<sup>2</sup> In der Regel können folgende erkennungsdienstliche Daten gespeichert werden:
+# 2 Rechte der Betroffenen
 
-- a) Abnahmestelle, Abnahmedatum und Abnahmegrund
-- b) Ausweisdaten
-- c) Fotodatum und Fotonummer
-- d) Signalement und besondere Merkmale
-- e) Profile auf bestimmte Tatvorgehen
-- f) Hinweise auf Fingerabdrücke, DNA-Profile, Schriftproben und Spurenvergleiche etc.
+###### § 16 Einsicht und Löschung
 
-###### § 12 Fahndungsdaten
+<sup>1</sup> Die Rechte der betroffenen Personen richten sich nach dem Polizeigesetz vom 21. Februar 2000 [^8], dem Gesetz über den Schutz von Personendaten (Datenschutzgesetz) vom 7. März 1994[^9], dieser Verordnung und der Verordnung über den Schutz von Personendaten (Kantonale Datenschutzverordnung) vom 28. Februar 1995[^10] sowie die jeweils anwendbaren Verfahrensordnungen.
 
-<sup>1</sup> Fahndungsdaten sind Angaben über Personen, die zur Fahndung ausgeschrieben sind.
+<sup>2</sup> Die Daten der Geschäftskontrolle können ungeachtet der Erledigung des Verfahrens nur dann vorzeitig gelöscht oder berichtigt werden, wenn ein Eintrag nicht mit dem entsprechenden Polizeirapport übereinstimmt, die betroffene Person beweisen kann, dass der Eintrag offensichtlich falsch ist, oder sie nachweist, dass ihr Anspruch auf Achtung des Familienlebens und des informationellen Selbstbestimmungsrechts verletzt ist.
 
-<sup>2</sup> In der Regel können folgende Fahndungsdaten gespeichert werden:
+<sup>3</sup> In Fällen von Freispruch, Einstellung oder Nichtanhandnahme von Strafverfahren erfolgt die Nachführung der Eintragungen in den polizeilichen Datenbearbeitungs- und Informationssystemen von Amtes wegen. Erhält die Schaffhauser Polizei keine Mitteilung von einem solchen Abschluss eines Strafverfahrens, kann die betroffene Person unter Vorlage des formell rechtskräftigen Entscheids die Nachführung verlangen.
 
-- a) Fahndungsauftrag und Fahndungsgrund
-- b) Fahndungshinweise
-- c) Auftraggeber
-- d) Ausschreibungsdaten und Verfalldaten
+<sup>4</sup> Das Einsichtsrecht kann aufgeschoben oder verweigert werden, wenn dies zum Schutz von Leib und Leben Dritter erforderlich ist oder der notwendige Schutz anderer wesentlicher Rechtsgüter höher zu gewichten ist.
 
-###### § 13 Haftdaten
+# 3 Schutz und Sicherheit der Daten
 
-<sup>1</sup> Haftdaten sind Angaben über den Grund der Inhaftierung und die Entlassung.
+###### § 17 Aufsicht
 
-<sup>2</sup> In der Regel können folgende Haftdaten gespeichert werden:
+<sup>1</sup> Die Schaffhauser Polizei bestimmt eine Datenverantwortliche oder einen Datenverantwortlichen. Diese oder dieser überwacht die Einhaltung dieser Verordnung und der gestützt darauf erlassenen Weisungen.
 
-- a) Ein- und Austrittsdatum, Ort
-- b) Haftart, Grund, Delikt
-- c) Verfügungen und Registraturvermerke
+###### § 18 Datenzugriff
 
-# 5 Datensammlung gemäss Waffengesetzgebung
+<sup>1</sup> Die Benutzerinnen oder Benutzer haben auf nur diejenigen Daten Zugriff, die sie zur Erfüllung ihrer jeweiligen gesetzlichen Aufgaben benötigen.
 
-###### § 14
+<sup>2</sup> Die Schaffhauser Polizei trifft die gemäss den datenschutzrechtlichen Bestimmungen angemessenen organisatorischen und technischen Massnahmen.
 
-<sup>1</sup> Die Polizei führt mittels elektronischer Datenverarbeitung eine Registratur über die von den kantonalen Behörden erteilten Bewilligungen im Bereich des Waffenrechtes gemäss dem Bundesgesetz über Waffen, Waffenzubehör und Munition (Waffengesetz) vom 20. Juni 1997[^3].
+<sup>3</sup> Sie regelt die Zugangsberechtigung zu den Datenstationen und sichert die Arbeitsräume wirksam gegen den Zutritt unbefugter Personen.
 
-<sup>2</sup> Das Register enthält die anhand der eidgenössischen Formulare erhobenen Personendaten sowie die Waffendaten.
+###### § 19 Datensicherheit
 
-# 6 Weitere Datensammlungen und Registraturen
+<sup>1</sup> Die elektronische Datenübermittlung aus den polizeilichen Datenbearbeitungs- und Informationssystemen an andere Datensysteme erfolgt verschlüsselt.
 
-###### § 15
+<sup>2</sup> Der Zugriff auf die polizeilichen Datenbearbeitungs- und Informationssysteme erfolgt mit starker Authentifizierung.
 
-<sup>1</sup> Für weitere Registraturen und Datensammlungen bedarf es der Bewilligung durch das zuständige Departement, soweit die Polizei nicht auf Grund der Gesetzgebung dazu verpflichtet ist.
+###### § 20 Protokollierung
 
-<sup>2</sup> Die Bewilligung wird erteilt, wenn die Registratur oder Datensammlung zur Erfüllung des polizeilichen Auftrages notwendig ist.
+<sup>1</sup> In den polizeilichen Datenbearbeitungs- und Informationssystemen werden Benutzerzugriffe auf Daten protokolliert. Das Protokoll ist während mindestens eines Jahres zugriffs- und schreibgeschützt aufzubewahren.
 
-# 7 Löschung von Daten
+<sup>2</sup> Die zuständigen Datenverantwortlichen können Kontrollen oder Auswertungen von Benutzerzugriffen zur Verhinderung von Missbrauch von in den polizeilichen Datenbearbeitungs- und Informationssystemen gespeicherten Daten anordnen.
 
-###### § 16
-
-<sup>1</sup> Soweit diese Verordnung keine Regelung enthält, erlässt das Polizeikommando Weisungen über die Aufbewahrungsdauer von Daten.
-
-###### § 17 Tagesjournal
-
-<sup>1</sup> Die elektronischen Daten des Tagesjournals werden nach 3 Jahren gelöscht. In Papierform wird der Ausdruck des Journals 10 Jahre aufbewahrt.
-
-<sup>2</sup> Daten der Auftrags- und Pendenzenkontrolle werden nach 3 Jahren gelöscht.
-
-###### § 18 Grunddaten
-
-<sup>1</sup> Grunddaten von natürlichen Personen werden nach deren Tode oder nach dem 80. Altersjahr gelöscht, sofern keine Geschäftsdaten mehr vorhanden sind, andernfalls nach Ablauf der Laufzeit der Geschäftsdaten.
-
-<sup>2</sup> Grunddaten von Firmen und juristischen Personen werden nach deren Auflösung gelöscht, sofern keine Geschäftsdaten mehr vorhanden sind, andernfalls nach Ablauf der Laufzeit der Geschäftsdaten.
-
-###### § 19 Geschäftsdaten
-
-<sup>1</sup> Geschäftsdaten werden wie folgt gelöscht:
-
-- a) nach 20 Jahren, soweit das Gesetz keine andere Regelung enthält
-- b) \* …
-- c) tatbestandsbezogene Daten mit bekannter Täterschaft nach 20 Jahren, sofern kein weiteres polizeiliches Interesse daran besteht
-- d) administrative Geschäftsdaten nach 10 Jahren
-- e) Geschäftsdaten von vermissten, nicht mehr aufgefundenen Personen mit dem 100. Altersjahr
-
-<sup>2</sup> Daten über Deliktsgut und Fundgut können so lange aufbewahrt werden, als ein polizeiliches Interesse daran besteht.
-
-###### § 20 Erkennungsdienstliche Daten
-
-<sup>1</sup> Erkennungsdienstliche Daten werden nach dem Tode oder dem 80. Altersjahr der betroffenen Person gelöscht, soweit das Bundesrecht keine abweichenden Fristen vorsieht.
-
-<sup>2</sup> Haftdaten werden 10 Jahre nach der Entlassung aus der Haft gelöscht.
-
-# 8 Rechte der betroffenen Personen
-
-###### § 21
-
-<sup>1</sup> Die Rechte der betroffenen Personen richten sich nach dem Datenschutzgesetz und der Datenschutzverordnung beziehungsweise in hängigen Verfahren nach den entsprechenden Verfahrensordnungen.
-
-<sup>2</sup> Die Daten der Geschäftskontrolle können ungeachtet der Erledigung des Verfahrens nur dann vorzeitig gelöscht oder berichtigt werden, wenn ein Eintrag nicht mit dem entsprechenden Polizeirapport übereinstimmt oder der Betroffene beweisen kann, dass der Eintrag offensichtlich falsch ist.
-
-# 9 Schlussbestimmung
-
-###### § 22 In-Kraft-Treten
-
-<sup>1</sup> Diese Verordnung tritt am 1. April 2004 in Kraft.
-
-<sup>2</sup> Sie ist im Amtsblatt zu veröffentlichen[^4] und in die kantonale Gesetzessammlung aufzunehmen.
-
-<sup>3</sup> Sie ersetzt die Verordnung über Registraturen bei der Kantonspolizei vom 18. Dezember 1990.
-
-Abl. 2004, S. 293
+2026-12
 
 # Änderungstabelle - Nach Beschluss
 
 | Beschluss | Inkrafttreten | Element | Änderung | Fundstelle |
 |---|---|---|---|---|
-| 02.03.2004 | 01.04.2004 | Erlass | Erstfassung | Abl. 2004, S. 293 |
-| 24.11.2009 | 01.01.2010 | § 4a | eingefügt | Abl. 2009, S. 1773 |
-| 21.12.2010 | 01.01.2011 | Ingress | geändert | Abl. 2010, S. 1881 |
-| 05.12.2017 | 01.01.2018 | § 3 Abs. 4 | eingefügt | Abl. 2017, S. 1935 |
-| 05.12.2017 | 01.01.2018 | § 19 Abs. 1, b) | aufgehoben | Abl. 2017, S. 1935 |
+| 12.05.2026 | 01.06.2026 | Erlass | Erstfassung | 2026-12 |
 
 # Änderungstabelle - Nach Artikel
 
 | Element | Beschluss | Inkrafttreten | Änderung | Fundstelle |
 |---|---|---|---|---|
-| Erlass | 02.03.2004 | 01.04.2004 | Erstfassung | Abl. 2004, S. 293 |
-| Ingress | 21.12.2010 | 01.01.2011 | geändert | Abl. 2010, S. 1881 |
-| § 3 Abs. 4 | 05.12.2017 | 01.01.2018 | eingefügt | Abl. 2017, S. 1935 |
-| § 4a | 24.11.2009 | 01.01.2010 | eingefügt | Abl. 2009, S. 1773 |
-| § 19 Abs. 1, b) | 05.12.2017 | 01.01.2018 | aufgehoben | Abl. 2017, S. 1935 |
+| Erlass | 12.05.2026 | 01.06.2026 | Erstfassung | 2026-12 |
 
-[^1]: SHR 174.100.
-[^2]: SHR 174.101.
-[^3]: SR 514.54.
-[^4]: Amtsblatt 2004, S. 293.
+[^1]: SHR 354.100.
+[^2]: SHR 354.111.
+[^3]: SHR 174.100.
+[^4]: SHR 174.101.
+[^5]: SR 312.0.
+[^6]: SR 361.
+[^7]: SR 361.
+[^8]: SHR 354.100.
+[^9]: SHR 174.100.
+[^10]: SHR 174.101.
