@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2018/161"
 title: "Ordinanza del 21 febbraio 2018 concernente l'amministrazione dell'esercito (OAE)"
 short: "OAE"
 lang: "it"
-version: "2023-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/161/20230101/it/xml/fedlex-data-admin-ch-eli-cc-2018-161-20230101-it-xml-6.xml"
+version: "2026-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/161/20260601/it/xml/fedlex-data-admin-ch-eli-cc-2018-161-20260601-it-xml.xml"
 format: "akn"
 ---
 
@@ -16,11 +16,11 @@ Ordinanza<br>concernente l’amministrazione dell’esercito
 
 (OAE)
 
-del 21 febbraio 2018 (Stato 1° gennaio 2023)
+del 21 febbraio 2018 (Stato 1° giugno 2026)
 
 Il Consiglio federale svizzero,
 
-visti gli articoli 142 capoverso 3 e 150 capoverso 1 della legge militare del 3 febbraio 1995[^1] (LM);<br>visto l’articolo 167 capoverso 3 dell’ordinanza dell’Assemblea federale del 30 marzo 1949[^2] sull’amministrazione dell’esercito,
+visti gli articoli 29*a* capoverso 5, 29*e*capoverso 2, 142 capoverso 3, 148*j* capoverso 2 e 150 capoverso 1 della legge militare del 3 febbraio 1995[^1] (LM),[^2]
 
 ordina:
 
@@ -49,6 +49,8 @@ I contabili per la contabilità della truppa e del servizio tecnico nelle formaz
 - c. il furiere;
 - d. il contabile della truppa.
 
+<sup>1bis</sup> Dirigono e svolgono il servizio del commissariato degli stati maggiori e delle unità dell’esercito nonché delle scuole e dei corsi.[^3]
+
 <sup>2</sup> Gli impiegati della Confederazione possono esercitare la funzione di contabile nell’ambito della loro attività professionale.
 
 <sup>3</sup> In casi particolari la BLEs designa il contabile.
@@ -58,6 +60,10 @@ I contabili per la contabilità della truppa e del servizio tecnico nelle formaz
 <sup>1</sup> Nel caso di una sostituzione del contabile, la consegna degli affari, della contabilità, delle casse e delle merci ha luogo in buona e debita forma. La consegna è documentata in un verbale, la cui esattezza è attestata dalla persona che la effettua e dalla persona che la riceve. Il comandante prende conoscenza della consegna e vi appone la firma. Il verbale dev’essere allegato alla contabilità.
 
 <sup>2</sup> La persona uscente è responsabile della sua gestione e può essere tenuta a prestare il suo aiuto per il disbrigo di affari in sospeso.
+
+###### Art. 4a[^4] Sorveglianza del servizio del commissariato
+
+I comandanti sorvegliano il servizio del commissariato nell’ambito del loro comando.
 
 ###### Art. 5 Organo di controllo della contabilità della truppa
 
@@ -70,6 +76,8 @@ L’organo di controllo della contabilità della truppa è, in ordine gerarchico
 - c. il quartiermastro.
 
 <sup>2</sup> Il capo della BLEs può ordinare controlli in tutto l’esercito.
+
+<sup>3</sup> I comandanti delle Grandi Unità e dei corpi di truppa provvedono affinché i capi del servizio del commissariato e i quartiermastri esercitino l’attività di controllo.[^5]
 
 ###### Art. 6 Controlli
 
@@ -89,9 +97,25 @@ L’organo di controllo della contabilità della truppa è, in ordine gerarchico
 
 <sup>2</sup> La Formazione d’addestramento della logistica redige le basi per l’istruzione.
 
+###### Art. 7a[^6] Funzione e compiti del contabile
+
+<sup>1</sup> Le unità e gli stati maggiori sono autonomi sul piano amministrativo.
+
+<sup>2</sup> Il contabile tiene la contabilità della truppa secondo il principio della parsimonia. Fa in modo che le spese non necessarie siano evitate.
+
 ###### Art. 8 Giustificativi
 
 Le entrate e le uscite di tutte le casse devono essere comprovate con moduli o fatture originali.
+
+###### Art. 8a[^7] Inventario
+
+<sup>1</sup> Di tutti gli oggetti di valore duraturo acquistati dalle truppe (oggetti d’inventario) è tenuto un inventario.
+
+<sup>2</sup> I comandanti di truppa si accertano che gli inventari siano tenuti e controllati in modo completo.
+
+<sup>3</sup> I capi del servizio del commissariato e i quartiermastri procedono, in occasione della revisione della contabilità prescritta, anche alla revisione degli inventari.
+
+<sup>4</sup> Alla BLEs spetta l’alta vigilanza sulla tenuta degli inventari.
 
 ###### Art. 9 Firme
 
@@ -121,9 +145,9 @@ Nei casi in cui la contabilità militare secondo gli articoli 7–10 non è poss
 
 <sup>1</sup> Se il comandante intende ordinare spese non previste, presenta, per la via di servizio, una domanda di credito alla BLEs.
 
-<sup>2</sup> La BLEs decide sulle domande di credito sino a un importo di 50 000 franchi, l’Aggruppamento Difesa decide sulle domande in merito a importi superiori.
+<sup>2</sup> La BLEs decide sulla domanda di credito.[^8]
 
-<sup>3</sup> La BLEs tiene il controllo delle domande di credito e stabilisce la procedura di contabilizzazione.
+<sup>3</sup> Tiene inoltre il controllo delle domande di credito e stabilisce la procedura di contabilizzazione.[^9]
 
 ## Sezione 3: Casse
 
@@ -161,21 +185,15 @@ Per il denaro che militari della formazione volessero depositare durante il serv
 
 <sup>2</sup> I fondi provenienti da sponsor e vincolati a oneri devono essere impiegati esclusivamente secondo la loro destinazione particolare.
 
-###### Art. 19 Cassa del chiosco
-
-<sup>1</sup> Le casse dei chioschi possono essere tenute soltanto sulle piazze d’armi.
-
-<sup>2</sup> Una cassa del chiosco può essere aperta soltanto con l’autorizzazione della BLEs.
-
-<sup>3</sup> La BLEs stabilisce i margini di guadagno e disciplina l’impiego degli utili.
+###### Art. 19[^10]
 
 ###### Art. 20 Casse associative
 
 Al di fuori dei singoli servizi una formazione può gestire una cassa associativa.
 
-###### Art. 21 Obbligo di notifica all’apertura di una cassa degli sponsor, una cassa del chiosco o una cassa societaria
+###### Art. 21[^11] Obbligo di notifica all’apertura di una cassa degli sponsor o di una cassa societaria
 
-All’apertura di una cassa degli sponsor, una cassa del chiosco o una cassa societaria, il contabile garantisce che la BLEs ne sia informata per la via di servizio.
+All’apertura di una cassa degli sponsor o di una cassa societaria, il contabile garantisce che la BLEs ne sia informata per la via di servizio.
 
 ## Sezione 4: Pagamenti
 
@@ -217,9 +235,17 @@ All’apertura di una cassa degli sponsor, una cassa del chiosco o una cassa soc
 
 <sup>2</sup> La BLEs adotta le misure necessarie per correggere errori e omissioni.
 
-###### Art. 27 Custodia dei documenti contabili
+###### Art. 27[^12] Conservazione dei documenti contabili
 
-I contabili conservano per cinque anni tutti i documenti della contabilità della truppa delle formazioni, delle scuole e dei corsi.
+La BLEs e i contabili conservano per cinque anni tutti i documenti della contabilità della truppa delle formazioni, delle scuole e dei corsi. La BLEs conserva gli originali.
+
+###### Art. 27a[^13] Osservazioni in sede di revisione e obbligo d’informazione
+
+<sup>1</sup> Se alla truppa vengono comunicate osservazioni in sede di revisione da parte della BLEs, il contabile deve presentare alla BLEs una presa di posizione scritta entro due mesi.
+
+<sup>2</sup> Tutte le parti coinvolte sono tenute a fornire le informazioni necessarie ai fini dell’accertamento.
+
+<sup>3</sup> La BLEs decide in merito alle controversie inerenti a pretese derivanti dalle osservazioni in sede di revisione.
 
 # Capitolo 3: Soldo
 
@@ -276,7 +302,7 @@ In caso di trapasso del comando fuori del servizio vi è diritto:
 | appuntato capo | 9.50 |
 | appuntato | 8.50 |
 | soldato | 7.50 |
-| recluta | 6.— .[^3] |
+| recluta | 6.— .[^14] |
 
 <sup>2</sup> I servizi in una funzione superiore a quella del proprio grado non danno diritto a un soldo più elevato.
 
@@ -284,13 +310,15 @@ In caso di trapasso del comando fuori del servizio vi è diritto:
 
 ###### Art. 32 Supplemento di soldo
 
-<sup>1</sup>
+<sup>1</sup> Gli ufficiali subalterni, gli aspiranti ufficiali, i sottufficiali, gli appuntati e i soldati ricevono un supplemento di soldo per i servizi non computati sulla durata dei corsi di ripetizione e richiesti per conseguire un grado superiore o per la loro formazione specialistica.[^15]
+
+<sup>1bis</sup>
 
 Durante i servizi d’istruzione di base per ottenere un grado superiore, il supplemento di soldo giornaliero ammonta al massimo a:
 
 - a. 50 franchi per l’ottenimento di un grado di sottufficiale o di sottufficiale superiore;
 - b. 80 franchi per l’ottenimento di un grado di ufficiale;
-- c. 100 franchi per l’ottenimento di un grado di sottufficiale superiore a livello di corpo di truppa o del grado di capitano.
+- c. 100 franchi per l’ottenimento di un grado di sottufficiale superiore a livello di corpo di truppa o del grado di capitano.[^16]
 
 <sup>2</sup> L’Aggruppamento Difesa disciplina l’ammontare del supplemento di soldo tenendo conto del grado e della funzione dei militari nonché della natura, della durata e delle particolarità dei servizi d’istruzione di base.
 
@@ -308,7 +336,7 @@ Il personale militare ai sensi dell’articolo 47 LM e gli impiegati civili dell
 
 <sup>1</sup> I comandanti, i loro stati maggiori e i quadri che li accompagnano ricevono, per le visite alla truppa, il soldo e le indennità correlate. Hanno lo stesso diritto gli ufficiali degli stati maggiori delle Grandi Unità che, su ordine, visitano i corsi di formazioni subordinate nonché i comandanti di tutti i livelli per la ricognizione con i loro subordinati. Sono eccettuati i militari secondo l’articolo 34.
 
-<sup>2</sup> L’esattezza dei giustificativi dev’essere certificata dal comandante superiore.
+<sup>2</sup> …[^17]
 
 ###### Art. 36 Promozione
 
@@ -378,6 +406,14 @@ Le trattenute sul soldo possono essere utilizzate soltanto per coprire perdite o
 
 ## Sezione 1: Sussistenza in natura
 
+###### Art. 45a[^18] Approvvigionamento
+
+L’approvvigionamento di sussistenza e di foraggi è effettuato:
+
+- a. tramite l’acquisto libero della truppa;
+- b. tramite il rifornimento attingendo ai depositi per la sussistenza dell’esercito o di altre truppe;
+- c. tramite l’acquisto libero dei militari.
+
 ###### Art. 46 Credito per la sussistenza
 
 <sup>1</sup> Il credito per la sussistenza in natura per persona e giorno ammonta a 15 franchi al massimo.
@@ -420,11 +456,11 @@ Le persone soggette all’obbligo di leva hanno diritto alla sussistenza necessa
 
 Allo scopo di rinnovare le scorte dell’esercito, la BLEs può ordinare il consumo di determinati viveri e quantità.
 
-###### Art. 53 Ordinario
+###### Art. 53[^19] Cucina di truppa
 
-<sup>1</sup> La sussistenza è di norma preparata nell’ordinario della truppa.
+<sup>1</sup> La sussistenza viene di norma preparata nelle cucine di truppa.
 
-<sup>2</sup> Ogni formazione ha di norma un ordinario proprio. Le formazioni per le quali non è possibile o è inopportuno un ordinario proprio devono essere aggregate all’ordinario di un’altra formazione.
+<sup>2</sup> Ogni formazione gestisce una propria cucina. Le formazioni per le quali non è possibile o conveniente gestire una propria cucina ricevono la sussistenza dalla cucina di un’altra formazione.
 
 ###### Art. 54 Sorveglianza
 
@@ -432,29 +468,25 @@ Allo scopo di rinnovare le scorte dell’esercito, la BLEs può ordinare il cons
 
 <sup>2</sup> Essi provvedono affinché i viveri non vengano sprecati né usati abusivamente.
 
-###### Art. 55 Indennità per il servizio
+###### Art. 55[^20]
 
-<sup>1</sup> Per la sussistenza degli ufficiali e dei sottufficiali superiori in ristoranti sulle piazze d’armi e nei relativi stazionamenti esterni è pagata, a carico della cassa di servizio, un’indennità per il servizio, il coperto, la biancheria da tavola e gli ingredienti usuali (indennità per il servizio), sempre che ciò sia stato autorizzato dalla BLEs.
+###### Art. 56[^21] Fornitura a terzi
 
-<sup>2</sup> In tutti gli altri casi, la Confederazione non assume alcuna spesa per l’indennità per il servizio. Queste spese sono esclusivamente a carico del militare.
+<sup>1</sup> Per la sussistenza della truppa fornita a terzi i contabili chiedono i relativi contributi.
 
-###### Art. 56 Fornitura a terzi
+<sup>2</sup> I contabili chiedono agli impiegati della Confederazione e ai collaboratori cantonali stazionati sulle piazze d’armi al massimo 10 franchi per ogni colazione e 20 franchi per ogni pranzo o ogni cena, sempre che vi sia un interesse di servizio a partecipare alla sussistenza dalla truppa.
 
-<sup>1</sup> Per la sussistenza della truppa fornita a terzi i contabili devono chiedere i relativi contributi.
+<sup>3</sup> La BLEs stabilisce il contributo.
 
-<sup>2</sup> I contabili chiedono agli impiegati della Confederazione e ai collaboratori cantonali stazionati sulle piazze d’armi 7 franchi per ogni colazione e 10 franchi per ogni pranzo o ogni cena, sempre che vi sia un interesse di servizio alla sussistenza ritirata presso l’ordinario della truppa.
-
-<sup>3</sup> Negli altri casi il comandante deve ottenere l’autorizzazione dalla BLEs. Questa stabilisce il contributo caso per caso.
-
-<sup>4</sup> Tutte le entrate provenienti da sussistenza fornita dalla truppa a terzi sono versate alla cassa di servizio della formazione e accreditate nel conteggio della sussistenza.
+<sup>4</sup> Tutte le entrate sono contabilizzate sulla cassa di servizio della truppa. Le entrate che superano il credito per la sussistenza confluiscono nella cassa della Confederazione.
 
 ###### Art. 57 Sussistenza per i pazienti
 
 I pazienti curati presso la truppa, nei centri medici regionali, in infermerie e in ospedali militari ricevono la sussistenza secondo le istruzioni dei medici di truppa competenti, nei limiti del credito di sussistenza. Le spese supplementari in seguito a prescrizione medica devono essere giustificate.
 
-###### Art. 58 Sussistenza in natura al di fuori dell’ordinario della truppa
+###### Art. 58 Sussistenza in natura al di fuori della cucina di truppa[^22]
 
-<sup>1</sup> Quando le formazioni non possono partecipare a un ordinario della truppa, i viveri devono essere consegnati a un ristorante o a un privato per la loro preparazione dietro pagamento di un’indennità.
+<sup>1</sup> Quando le formazioni non possono ricevere la sussistenza da una cucina di truppa, i viveri sono consegnati a un ristorante o a un privato per la loro preparazione dietro pagamento di un’indennità.[^23]
 
 <sup>2</sup> Per la preparazione della sussistenza da parte di ristoranti o privati è pagata l’indennità seguente, comprensiva dell’utilizzo della cucina e del combustibile:
 
@@ -521,9 +553,35 @@ I viveri forniti alle truppe sono destinati esclusivamente al loro consumo.
 
 ## Sezione 2: Accantonamenti
 
-###### Art. 65 Installazioni d’accantonamento
+###### Art. 65[^24] Compiti dei comandanti di truppa
 
-Per ottenere le installazioni indispensabili negli accantonamenti e per le misure destinate a garantire la protezione dei locali i comandanti si rivolgono previamente all’autorità comunale. L’autorità comunale procura il materiale necessario secondo le indicazioni dei comandanti e lo tiene a disposizione della truppa. Per quanto possibile, la truppa stessa esegue i lavori d’installazione.
+<sup>1</sup> Per ottenere alloggio in accantonamenti o per l’acquartieramento di truppe, i comandanti di truppa si rivolgono il più presto possibile alle autorità comunali.
+
+<sup>2</sup> Provvedono affinché vengano occupati soltanto i locali che corrispondono alle effettive esigenze della truppa.
+
+###### Art. 65a[^25] Compiti delle autorità comunali
+
+<sup>1</sup> Le autorità comunali procurano il materiale necessario secondo le indicazioni dei comandanti e lo tengono a disposizione della truppa.
+
+<sup>2</sup> Per quanto possibile, la truppa stessa esegue i lavori d’installazione.
+
+###### Art. 65b[^26] Modalità della presa in consegna e della restituzione
+
+<sup>1</sup> Prima di occupare o di lasciare un alloggio, la truppa verifica insieme al proprietario lo stato dei locali, delle istallazioni e degli utensili.
+
+<sup>2</sup> Gli eventuali difetti e danni sono messi a verbale. Questo viene firmato dal rappresentante della truppa e dal proprietario.
+
+<sup>3</sup> Quando lascia l’alloggio, la truppa restituisce in buono stato al proprietario le piazze, i locali e le installazioni utilizzati, dietro rilascio di un’attestazione scritta.
+
+<sup>4</sup> Ai danni causati dall’occupazione da parte della truppa sono applicabili le disposizioni concernenti la liquidazione delle pretese per danni cagionati alle colture e alla proprietà.
+
+###### Art. 65c[^27] Alloggi adatti ed eccezioni
+
+<sup>1</sup> La truppa accetta i locali e le istallazioni assegnatile dalle autorità comunali, per quanto essi siano adatti per l’alloggio.
+
+<sup>2</sup> Sulle divergenze di opinione fra comandanti di truppa e autorità comunali in merito all’idoneità e all’uso di locali d’alloggio e installazioni decide il comandante della divisione territoriale.
+
+<sup>3</sup> I locali adibiti alle attività religiose e culturali come pure i locali di lusso e gli edifici che non potrebbero essere occupati senza correre il rischio di causare danni e spese sproporzionate o altri gravi svantaggi possono essere occupati soltanto in caso di assoluta necessità.
 
 ###### Art. 66 Spese eccezionalmente elevate
 
@@ -537,25 +595,39 @@ Se le spese per le installazioni d’accantonamento, per le misure destinate a g
 
 <sup>3</sup> La BLEs può autorizzare eccezioni.
 
+###### Art. 67a[^28] Alloggi per i quadri
+
+<sup>1</sup> Gli ufficiali, i sottufficiali superiori e singoli militari che per motivi di servizio non possono essere ospitati presso la truppa vengono, se possibile, alloggiati in camere con letti.
+
+<sup>2</sup> I sergenti capi, i sergenti e i caporali sono alloggiati, se possibile, in locali separati da quelli della truppa.
+
+<sup>3</sup> I militari che per mancanza di sottufficiali, sottufficiali superiori o ufficiali, esercitano funzioni corrispondenti hanno lo stesso diritto all’alloggio dei sottufficiali, dei sottufficiali superiori e degli ufficiali. Detto diritto esiste unicamente se l’effettivo regolamentare secondo le prescrizioni concernenti l’organizzazione dell’esercito non può essere raggiunto e non è possibile riequilibrare l’effettivo nel quadro del corpo di truppa.
+
+<sup>4</sup> Se possibile agli ufficiali superiori e ai comandanti d’unità sono messe a disposizione camere singole.
+
 ###### Art. 68 Camere
 
-<sup>1</sup> Se il costo delle camere che il Comune fornisce per alloggiare gli ufficiali, i sottufficiali superiori e i militari donna è superiore all’indennità stabilita dal Consiglio federale per la camera, il Comune si assume i costi supplementari.
+<sup>1</sup> Se il costo delle camere che il Comune fornisce per alloggiare gli ufficiali, i sottufficiali superiori e i militari che per motivi di servizio non possono essere ospitati presso la truppa è superiore all’indennità stabilita dal Consiglio federale per la camera, il Comune si assume i costi supplementari.[^29]
 
 <sup>2</sup> Se l’alloggio in camere non è possibile, si devono approntare accantonamenti particolari con letti o materassi e con la mobilia necessaria. In tal caso, i Comuni ricevono le indennità per gli accantonamenti e per l’utilizzo dei letti o materassi.
 
 <sup>3</sup> Le persone di cui al capoverso 1 che, con l’autorizzazione del comandante, occupano camere o accantonamenti diversi da quelli designati dal Comune, devono assumersi i costi supplementari.
 
-<sup>4</sup> In casi particolari la BLEs può aumentare l’indennità per la camera fino a 200 franchi al massimo per persona e notte.
+<sup>4</sup> In casi particolari la BLEs può aumentare l’indennità per la camera fino a 275 franchi al massimo a persona e a notte.[^30]
 
-<sup>5</sup> I militari devono pagare essi stessi all’alloggiatore i costi per la camera.
+<sup>5</sup> *…*[^31]
 
-###### Art. 69[^4] Indennità
+###### Art. 69[^32] Indennità
 
-Le indennità per l’uso di locali e piazze si fondano sulle aliquote nell’allegato.
+<sup>1</sup> Le indennità per l’uso di locali e piazze si basano sulle aliquote indicate nell’allegato.
+
+<sup>2</sup> Le indennità per l’uso di locali sono corrisposte dal giorno della presa in consegna fino a quello della restituzione. Il fatto di non utilizzare i locali occupati non interrompe il diritto all’indennità.
+
+<sup>3</sup> Nelle indennità versate per l’uso di locali d’alloggio è compreso il compenso per l’utilizzazione e l’usura normale dei locali, delle installazioni e delle apparecchiature, per lo sgombero e la sistemazione come pure per la pulizia.
 
 ###### Art. 70 Indennità forfettaria
 
-<sup>1</sup> Per l’utilizzo degli accantonamenti arredati in permanenza, la BLEs può concordare con Comuni e privati un’indennità forfettaria. Per gli accantonamenti arredati in permanenza, non sussidiati dalla Confederazione, può autorizzare un aumento dell’indennità forfettaria del 40 per cento al massimo per persona e giorno.
+<sup>1</sup> Per l’utilizzo degli accantonamenti arredati in permanenza, la BLEs può concordare con Comuni e privati indennità forfettarie. Per gli accantonamenti arredati in permanenza non sussidiati dalla Confederazione può autorizzare un aumento dell’indennità forfettaria del 40 per cento al massimo.[^33]
 
 <sup>2</sup> Pubblica un elenco dei Comuni e dei privati con i quali sono state concordate delle indennità forfettarie.
 
@@ -575,28 +647,9 @@ La BLEs disciplina il diritto al ritiro di paglia.
 
 Per il bivacco la truppa dispone della stessa quantità di paglia consegnata per gli accantonamenti.
 
-## Sezione 4: Indennità di pernottamento
+## Sezione 4: …
 
-###### Art. 74 Diritto
-
-<sup>1</sup>
-
-Hanno diritto a un’indennità di pernottamento:
-
-- a. i militari che conducono i veicoli a motore dei comandanti delle Grandi Unità nonché dei subordinati diretti del capo dell’esercito e che durante queste corse devono alloggiare a proprie spese;
-- b. gli specialisti che non possono essere alloggiati presso la truppa.
-
-<sup>2</sup> La domanda d’indennità è presentata alla BLEs.
-
-<sup>3</sup> I costi per la camera devono essere pagati personalmente all’alloggiatore.
-
-###### Art. 75 Aliquote
-
-<sup>1</sup> L’indennità di pernottamento corrisponde al prezzo locale usuale di una camera, ma è di franchi 70 al massimo per persona e notte. In casi speciali la BLEs può aumentare l’indennità di pernottamento fino a 200 franchi al massimo per persona e notte.
-
-<sup>2</sup> L’indennità è aumentata del 25 per cento quando la camera è occupata per non più di quattro notti.
-
-<sup>3</sup> Con l’indennità di pernottamento sono saldati tutti i costi per l’utilizzo della camera.
+###### Art. 74 e 75[^34]
 
 ## Sezione 5: Altre infrastrutture
 
@@ -616,7 +669,7 @@ Per la celebrazione di funzioni religiose militari in chiese o luoghi di culto a
 
 ###### Art. 79 Camera privata
 
-<sup>1</sup> Se durante il servizio i militari sono autorizzati a pernottare nella propria camera, non è pagata né un’indennità per la camera, né un’indennità di pernottamento.
+<sup>1</sup> Se durante il servizio i militari sono autorizzati a pernottare nella propria camera, non è pagata alcuna indennità per la camera.[^35]
 
 <sup>2</sup> Il personale militare, purché non presti servizio militare con soldo, deve assumersi le spese d’alloggio e pagare la camera direttamente all’alloggiatore.
 
@@ -636,6 +689,10 @@ Per l’utilizzo dell’impianto di tiro, dei bersagli e del materiale per il ma
 
 <sup>4</sup> I marcatori e il servizio di sicurezza sono garantiti dalla truppa stessa.
 
+###### Art. 80a[^36] Aerodromi civili
+
+Nell’interesse della difesa nazionale le Forze aeree possono prevedere esercizi e impieghi su aerodromi civili. Per l’utilizzo la BLEs può concordare con Comuni e terzi indennità forfettarie. Queste sono calcolate in base alle tariffe locali.
+
 ###### Art. 81 Manutenzione degli alloggi
 
 Nei servizi d’istruzione delle formazioni, i militari della corrispondente formazione provvedono alla manutenzione dell’equipaggiamento personale e dell’alloggio dei quadri superiori.
@@ -646,7 +703,7 @@ Nei servizi d’istruzione delle formazioni, i militari della corrispondente for
 
 <sup>1</sup> Per i viaggi e i trasporti ordinati dalla truppa e da autorità militari, l’ordine di marcia vale come titolo di trasporto.
 
-<sup>2</sup> In caso di mobilitazione, l’uniforme assieme al libretto di servizio danno diritto al trasporto gratuito da parte delle imprese di trasporto pubblico.
+<sup>2</sup> In caso di mobilitazione, l’uniforme dà diritto al trasporto gratuito da parte delle imprese di trasporto pubblico.[^37]
 
 ###### Art. 83 Utilizzo di altri mezzi di trasporto
 
@@ -656,7 +713,7 @@ L’utilizzo di altri mezzi di trasporto (teleferiche, sciovie, carico ferroviar
 
 La BLEs, d’intesa con le imprese di trasporto pubblico, definisce l’accordo per i viaggi e i trasporti della truppa, delle persone soggette all’obbligo di leva e delle autorità militari.
 
-###### Art. 85[^5] Diritto
+###### Art. 85[^38] Diritto
 
 Quando viaggiano a spese della Confederazione, gli ufficiali, gli aspiranti ufficiali, i sottufficiali superiori e gli aspiranti sottufficiali superiori hanno diritto al biglietto di prima classe; gli altri militari nonché le persone soggette all’obbligo di leva hanno diritto al biglietto di seconda classe.
 
@@ -671,19 +728,18 @@ Il prezzo del biglietto per i viaggi a carico della Confederazione può essere r
 
 Per i viaggi durante il periodo di servizio, in territorio svizzero i militari hanno diritto al trasporto gratuito sui mezzi di trasporto pubblici.
 
-###### Art. 88 Indennità di viaggio a Svizzeri all’estero: scuola reclute
+###### Art. 88[^39] Indennità di viaggio a Svizzeri all’estero
 
-Il Dipartimento federale della difesa, della protezione della popolazione e dello sport (DDPS) paga, agli Svizzeri all’estero che assolvono la scuola reclute, il giorno dell’entrata in servizio il prezzo del biglietto dal domicilio all’estero fino al luogo d’entrata in servizio e il giorno del licenziamento il prezzo del biglietto dal luogo di licenziamento fino al domicilio all’estero.
+<sup>1</sup>
 
-###### Art. 89 Indennità di viaggio a Svizzeri all’estero: altri servizi d’istruzione
+La BLEs paga agli Svizzeri all’estero chiamati in servizio:
 
-<sup>1</sup> Gli Svizzeri all’estero che prestano altri servizi d’istruzione devono pagare loro stessi le spese per il viaggio di andata e di ritorno tra il domicilio all’estero e la stazione di confine o l’aeroporto.
+- a. in occasione del reclutamento e di servizi d’istruzione: le spese di viaggio dal luogo di domicilio all’estero al luogo d’entrata in servizio e dal luogo di licenziamento al luogo di domicilio all’estero;
+- b. durante il servizio attivo: le spese per il viaggio di andata e ritorno tra il luogo di domicilio all’estero e la stazione di confine o l’aeroporto.
 
-<sup>2</sup> Se, in seguito alla mancanza di quadri, il comandante ritiene indispensabile chiamare per un servizio d’istruzione militari in congedo all’estero e i militari sono disposti a prestare volontariamente servizio, la BLEs può autorizzare il rimborso del prezzo del biglietto per il viaggio di andata e di ritorno tra il domicilio all’estero e la stazione di confine o l’aeroporto, su domanda motivata presentata prima del servizio.
+<sup>2</sup> La BLEs stabilisce i dettagli delle condizioni di rimborso.
 
-###### Art. 90 Indennità di viaggio a Svizzeri all’estero: servizio attivo
-
-Agli Svizzeri all’estero chiamati in servizio attivo sono rimborsate le spese per il viaggio di andata e di ritorno tra il domicilio all’estero e la stazione di confine o l’aeroporto. Le spese sono addebitate alla cassa di servizio.
+###### Art. 89 e 90[^40]
 
 # Capitolo 7: Servizio sanitario
 
@@ -731,19 +787,37 @@ Per le prestazioni fornite in occasione dell’impiego di militari delle truppe 
 
 <sup>3</sup> Nell’indennità forfettaria sono comprese le spese per la messa a disposizione degli uffici, la pulizia dei locali di lavoro, la fornitura, la pulizia e la riparazione della biancheria d’ospedale e le altre spese accessorie.
 
-# Capitolo 8: Cappellani civili
+# Capitolo 8: Prestazioni civili[^41]
 
-###### Art. 98
+###### Art. 98 Cappellani[^42]
 
 <sup>1</sup> Nei casi in cui non è possibile chiamare in servizio un cappellano per compiti di assistenza spirituale, si può far capo a un cappellano civile.
 
 <sup>2</sup> I cappellani civili che collaborano in occasione di funzioni religiose militari particolari vengono indennizzati secondo le tariffe locali, a carico della cassa di servizio.
 
+###### Art. 98a[^43] Personale insegnante civile
+
+<sup>1</sup> Se per carenza di personale insegnante proprio nelle scuole e nei corsi è necessario ricorrere a insegnanti aggiuntivi che non prestano servizio militare, la loro assunzione avviene nel quadro di un rapporto di servizio civile.
+
+<sup>2</sup> La BLEs stabilisce le condizioni di assunzione.
+
+###### Art. 98b[^44] Offerte di formazione civili
+
+<sup>1</sup> Se per l’esercizio della funzione dei militari è assolutamente necessaria una formazione e non è possibile ricorrere a offerte formative proprie, è possibile avvalersi di prestazioni civili.
+
+<sup>2</sup> La BLEs autorizza le formazioni civili.
+
+<sup>3</sup> Il conteggio viene effettuato secondo le tariffe locali a carico della cassa di servizio.
+
 # Capitolo 9: Sussistenza degli animali dell’esercito
 
-###### Art. 99
+###### Art. 99 Modalità[^45]
 
 La BLEs disciplina la sussistenza degli animali dell’esercito.
+
+###### Art. 99a[^46] Obbligo di foraggiamento
+
+La truppa ha l’obbligo di foraggiare tutti i cavalli ed i muli ritenuti idonei al servizio militare, i cavalli ed i muli del Centro equestre nazionale come pure i cavalli privati degli istruttori dal giorno della presa in consegna fino a quello della restituzione.
 
 # Capitolo 10: Disposizione e impiego di veicoli civili
 
@@ -994,8 +1068,8 @@ La BLEs stabilisce le indennità, sempre che non siano definite nella presente o
 
 Sono abrogate:
 
-- 1. l’ordinanza del 29 novembre 1995<sup>[^6]</sup> concernente l’amministrazione dell’esercito;
-- 2. l’ordinanza del DDPS del 12 dicembre 1995<sup>[^7]</sup> concernente l’amministrazione dell’esercito.
+- 1. l’ordinanza del 29 novembre 1995<sup>[^47]</sup> concernente l’amministrazione dell’esercito;
+- 2. l’ordinanza del DDPS del 12 dicembre 1995<sup>[^48]</sup> concernente l’amministrazione dell’esercito.
 
 ###### Art. 123 Entrata in vigore
 
@@ -1007,98 +1081,130 @@ Allegato
 
 # Indennità per l’uso di locali e piazze
 
-|  | Per persona e giorno | Locali in |  |
+|  |  | Fr. |
+|---|---|---|
+| 1. Accantonamenti |  |  |
+| 1.1 Indennità forfettaria per superfici utili principali in alloggi della truppa. Sono inclusi il locale di accantonamento, le docce, la cucina e il refettorio con le stoviglie. | ogni m<sup>2</sup> | 0.85 |
+| 1.2 *Alloggio d’emergenza*[tab](soltanto il locale d’alloggio) (l’indennità è aumentata del 25 % se l’acquartieramento dura fino a tre giorni). | ogni mil | 2.10 |
+| 1.3 Indennità per i lavori preparatori e successivi negli impianti (esplorazione, messa in funzione, degli impianti, lavaggio degli impianti sanitari, supporto nella presa in consegna dell’alloggio, presa in consegna/riconsegna dell’alloggio, servizio di lavanderia, pulizia materassi). Questa indennità viene versata forfettariamente ogni 30 giorni di occupazione. | fino a 499 m<sup>2</sup> | 1381.– |
+|  | da 500 a 999 m<sup>2</sup> | 2072.– |
+|  | da 1000 a 1499 m<sup>2</sup> | 2763.– |
+|  | da 1500 m<sup>2</sup> | 3453.– |
+| 1.4 Indennità per l’assistenza ai quartiermastri durante l’occupazione da parte dell’esercito compreso il servizio di picchetto. Questa indennità viene versata per ogni giorno d’occupazione. | fino a 499 m<sup>2</sup> | 21.25 |
+|  | da 500 a 999 m<sup>2</sup> | 31.88 |
+|  | da 1000 a 1499 m<sup>2</sup> | 42.50 |
+|  | da 1500 m<sup>2</sup> | 53.13 |
+| 1.5 Indennità per materiale di consumo, che comprende sapone, carta igienica/asciugamani di carta, prodotti di pulizia. Questa indennità viene versata in forma forfettaria ogni 30 giorni di occupazione. | fino a 499 m<sup>2</sup> | 250.– |
+|  | da 500 a 999 m<sup>2</sup> | 375.– |
+|  | da 1000 a 1499 m<sup>2</sup> | 500.– |
+|  | da 1500 m<sup>2</sup> | 625.– |
+
+| 1.6 *Piscine all’aperto e piscine coperte* |
+|---|
+| 1.6.1 Per l’utilizzo di piscine all’aperto e di piscine coperte per le quali è richiesto un prezzo d’entrata, i costi sono a carico della cassa di servizio. Sono conteggiati i prezzi d’entrata usuali fino a un importo massimo di 7 franchi. |
+| 1.6.2 L’indennità può essere versata una sola volta per ogni mese civile. La BLEs decide in merito alle eccezioni. |
+| 1.7 *Riscaldamento* |
+| 1.7.1 Se gli impianti di riscaldamento sono muniti di dispositivi di misurazione, le spese energetiche effettive sono pagate al prezzo di mercato locale usuale e sono addebitate alla cassa di servizio. |
+| 1.7.2 Se le spese energetiche effettive non possono essere determinate, le indennità di riscaldamento si basano sul numero 3.1. |
+| 1.8 *Smaltimento dei rifiuti* |
+| Se viene prelevata una tassa comunale per lo smaltimento dei rifiuti (tassa sul contenitore, sul sacco, sul peso ecc.), le spese effettive per lo smaltimento dei rifiuti sono pagate secondo la tariffa locale usuale e addebitate alla cassa di servizio. |
+| 1.9 In caso di disdetta a breve termine inferiore a due settimane nei confronti dei fornitori di alloggi dell’esercito, la Base logistica dell’esercito può versare ai fornitori di prestazioni un importo forfettario massimo di 1000 franchi a titolo di indennità per le spese sostenute fino a quel momento. |
+
+|  | A persona <br>e a notte | Camere in |  |
 |---|---|---|---|
-|  |  | accantonamenti della truppa fr. | impianti / locali della protezione civile fr. |
-| **1.****Accantonamenti** |  |  |  |
-| 1.1 *Indennità forfettarie* |  |  |  |
-| Queste indennità comprendono tutte le prestazioni secondo il numero 1.2. Se non sono fornite tutte le prestazioni, l’indennità va proporzionalmente ridotta. | × | 8.10 | 4.20 |
-| 1.2 *Prestazioni singole* |  |  |  |
-| Per le persone che alloggiano in camere possono essere pagate soltanto le indennità secondo i numeri 1.2.3, 1.2.4 e 1.2.5. | × |  |  |
-| 1.2.1 Locale di accantonamento(compresi lettiere, materassi, cuscini, federe di cuscini, installazioni, elettricità per l’illuminazione e per piccoli apparecchi, gabinetti, carta igienica, lavabi, acqua, materiale di pulizia, depurazione delle acque) | × | 4.30 | 1.60 |
-| 1.2.2 Docce(compresi elettricità per l’illuminazione e per piccoli apparecchi, acqua, spese per la preparazione dell’acqua calda, materiale di pulizia, depurazione delle acque) | × | –.80 | –.80 |
-| 1.2.3 Refettorio(compresi mobilio, elettricità per l’illuminazione e per piccoli apparecchi, gabinetti, carta igienica, lavabi, acqua, materiale di pulizia, depurazione delle acque) | × | 1.70 | –.80 |
-| 1.2.4 Stoviglie | × | –.10 | –.10 |
-| 1.2.5 Cucina(compresi apparecchi di cucina, altri equipaggiamenti nonché apparecchi, elettricità per l’illuminazione e per piccoli apparecchi, acqua, depurazione delle acque) | × | 1.20 | –.90 |
-| 1.3 *Prestazioni speciali* |  |  |  |
-| 1.3.1 Accantonamento d’emergenza(soltanto il locale di accantonamento) | × | 2.10 |  |
-| 1.3.2 Accantonamenti per quadri superiori, se l’alloggio in camere non è possibile(comprese le prestazioni secondo i <br>n. 1.2.1–1.2.5, letti con biancheria; la biancheria è lavata a spese della cassa di servizio) | × | 10.60 | 6.70 |
-| 1.3.3 Materassi | × | –.50 | –.30 |
-| 1.3.4 Lettiere con materassi | × | 1.50 | –.80 |
-| 1.4 *Cucine* |  | per giorno | per giorno |
-| 1.4.1 Utilizzo per piccole cucine(compresi cucina con forno, altri apparecchi e utensili, combustibile e illuminazione) |  | 40.— | 40.— |
-| 1.4.2 Utilizzo per riscaldare i viveri |  | 20.— | 20.— |
-| 1.5 *Supplemento per acquartieramenti di breve durata* |  |  |  |
-| Tutte le indennità secondo i numeri 1.1–1.4 sono aumentate del 25 per cento quando l’acquartieramento dura sino a tre giorni. |  |  |  |
-| 1.6 *Bagni all’aperto* |  |  |  |
-| 1.6.1 Per l’utilizzo di bagni all’aperto e di piscine coperte per i quali è domandato un prezzo d’entrata, i costi vanno a carico della cassa di servizio. Si possono conteggiare i prezzi d’entrata usuali fino a un importo massimo di 7 franchi. |  |  |  |
-| 1.6.2 L’indennità può essere versata una sola volta per mese civile. La BLEs decide in merito alle eccezioni. |  |  |  |
-| 1.7 *Riscaldamento* |  |  |  |
-| 1.7.1 Se gli impianti di riscaldamento sono muniti di dispositivi di misurazione, le spese energetiche effettive sono pagate al prezzo di mercato locale usuale e sono addebitate alla cassa di servizio. |  |  |  |
-| 1.7.2 Se le spese energetiche effettive non possono essere determinate, le indennità di riscaldamento si fondano sui numeri 3.1 e 3.2. |  |  |  |
-| 1.8 *Eliminazione dei rifiuti* |  |  |  |
-| 1.8.1 Se viene prelevata una tassa comunale per l’eliminazione dei rifiuti (tassa sul contenitore, sul sacco, a peso ecc.), le spese effettive per l’eliminazione dei rifiuti possono essere pagate secondo la tariffa locale usuale e addebitate alla cassa di servizio. |  |  |  |
-| 1.8.2 Se le spese effettive per l’eliminazione dei rifiuti non possono essere determinate, possono essere pagati, per persona e giorno, 10 centesimi per i rifiuti domestici e 10 centesimi per i rifiuti di cucina, a carico della cassa di servizio. |  |  |  |
+|  |  | hotel <br>e locande<br><br><br>fr. | edifici <br>pubblici <br>e privati fr. |
+| 2. Camere | Prezzi delle camere (riscaldamento compreso) secondo le tariffe locali in uso, ma al massimo fr. |  |  |
+| Manutenzione delle camere e <br>dell’equipaggiamento personale da parte <br>della truppa (v. art. 68 e 81) |  |  |  |
+| 2.1 Singoli militari donne, quadri superiori <br>se alloggiano in camere |  | 100.– |  |
+| 2.2 Sottufficiali e militari di truppa, se <br>le condizioni di servizio permettono <br>l’utilizzo di camere |  | 50.– |  |
+|  | Le indennità summenzionate aumentano del 25 per cento se la camera è occupata per non più di quattro notti |  |  |
 
-|  | Per persona e notte | Camere in |  |
+|  | Per ogni | Locali <br>in<br><br><br><br><br>fr. | Riscaldamento soltanto <br>per i giorni di <br>riscaldamento effettivi<br><br>fr. |
 |---|---|---|---|
-|  |  | hotel e trattorie<br><br> fr. | edifici pubblici e privati fr. |
-| **2.****Camere** | Prezzi delle camere (riscaldamento compreso) secondo le tariffe locali in uso, ma al massimo fr.: |  |  |
-| Manutenzione delle camere e dell’equipaggiamento personale da parte della truppa (vedi art. 68 e 81) |  |  |  |
-| 2.1 Singoli militari donne, quadri superiori se alloggiano in camere |  | 100.— |  |
-| 2.2 Sottufficiali e militari di truppa, se le condizioni di servizio permettono l’utilizzo di camere. |  | 50.– |  |
-|  | Le indennità summenzionate sono aumentate del 25 % quando la camera è occupata sino a quattro notti |  |  |
+| 3. Uffici, locali postali, ambulatori e infermerie, locali di lavoro, sale di teoria [tab]compresi l’illuminazione e <br>l’arredamento |  |  |  |
+| 3.1 Locale | m<sup>2</sup> e giorno | 0.75 | 14.80 |
+| 4. Locali per rapporti [tab](utilizzo occasionale) compresa l’illuminazione |  |  |  |
+| 4.1. Locale | m<sup>2</sup> e giorno | 0.75 | 14.80 |
+| 5. Depositi [tab]compresa l’illuminazione |  |  |  |
+| 5.1 Depositi generali |  |  |  |
+| 5.1.1 Locale | m<sup>2</sup> e giorno | 0.35 |  |
+| 6. Stalle |  |  |  |
+| 6.1 *Indennità**forfettaria*[tab]Comprende tutte le prestazioni secondo <br>il numero 6.2. Se non sono fornite tutte <br>le prestazioni, l’indennità va proporzionalmente ridotta. | <br>cavallo o mulo <br>e giorno | <br><br>8.– |  |
+| 6.2 *Prestazioni**singole* |  |  |  |
+| 6.2.1 Stalle | cavallo o mulo <br>e giorno | 7.– |  |
+| 6.2.2 Illuminazione | cavallo o mulo <br>e giorno | 0.30 |  |
+| 6.2.3 Impianti delle stalle | cavallo o mulo <br>e giorno | 0.60 |  |
+| 6.2.4 Acqua | cavallo o mulo <br>e giorno | 0.10 |  |
+| 7. Officine [tab]compresi l’illuminazione e <br>il riscaldamento |  |  |  |
+| 7.1 Officine attrezzate ed equipaggiate ad uso <br>degli artigiani di truppa | effettivo posto di lavoro e giorno <br>effettivo di utilizzo 12 franchi |  |  |
+| 7.2 Utilizzo di macchine <br>e attrezzi | secondo le tariffe locali |  |  |
+| 7.3 Consumo di energia elettrica | secondo le tariffe locali |  |  |
 
-|  | Per | Locali in |  | Riscaldamento soltanto per i giorni di riscaldamento effettivi |
+|  | Per ogni | Motociclette <br>e rimorchi delle <br>autovetture <br>fuoristrada fr. | Veicoli a <br>motore fino a 3,5 t di peso totale fr. | Veicoli a <br>motore di <br>oltre 3,5 t di peso totale fr. |
 |---|---|---|---|---|
-|  |  | hotel e trattorie<br> fr. | edifici pubblici e privati fr. | <br><br> fr. |
-| **3.****Uffici, locali postali, sale di consultazione e infermerie,****locali****di lavoro, sale di teoria**compresi l’illuminazione e l’arredamento |  |  |  |  |
-| 3.1 Locale fino a 30 m<sup>2</sup> | giorno | 15.— | 11.— | 2.50 |
-| 3.2 Supplemento per locali più grandi | ogni 10 m<sup>2</sup> o frazione in più / giorno | 3.— | 3.— | –.50 |
-| 3.3 Arredamenti speciali per le sale di consultazione e le infermerie: |  |  |  |  |
-| a. letti con materassi e biancheria; | giorno | 2.50 | 2.50 |  |
-| b. letti con materassi senza biancheria; | giorno | 1.50 | 1.50 |  |
-| c. materassi con biancheria da letto | giorno | 1.50 | 1.50 |  |
-| La biancheria è lavata a carico della cassa di servizio |  |  |  |  |
-| **4.****Locali per rapporti**(utilizzo saltuario) compresa l’illuminazione |  |  |  |  |
-| 4.1. Locale fino a 30 m<sup>2</sup> | giorno effettivo d’utilizzo | 15.— | 11.— | 2.50 |
-| 4.2. Supplemento per locali più grandi | ogni 10 m<sup>2</sup> o frazione in più / giorno effettivo d’utilizzo | 3.— | 3.— | –.50 |
-| **5.****Magazzini**compresa l’illuminazione |  |  |  |  |
-| 5.1 Locale fino a 30 m<sup>2</sup> |  |  |  |  |
-| 5.1.1 Raum bis 30 m<sup>2</sup> | giorno | 3.— | 3.— |  |
-| 5.1.2 Supplemento per locali più grandi | ogni 10 m<sup>2</sup> o frazione in più / giorno | 1.— | 1.— |  |
-| 5.2 Magazzini provvisti di binari di raccordo alla rete ferroviaria, rampe di carico, montacarichi e altri impianti |  |  |  |  |
-| 5.2.1 Locale fino a 30 m<sup>2</sup> |  | 5.— | 5.— |  |
-| 5.2.2 Supplemento per locali più grandi | ogni 10 m<sup>2</sup> o frazione in più / giorno | 1.— | 1.— |  |
-| **6.****Stalle** |  |  |  |  |
-| 6.1 *Indennità forfettaria*Questa indennità comprende tutte le prestazioni secondo il numero 6.2. Se non sono fornite tutte le prestazioni, l’indennità va proporzionalmente ridotta. | cavallo o mulo e giorno | 3.— |  |  |
-| 6.2 *Prestazioni singole* |  |  |  |  |
-| 6.2.1 Stalle | cavallo o mulo e giorno | 2.10 |  |  |
-| 6.2.2 Illuminazione | cavallo o mulo e giorno | –.30 |  |  |
-| 6.2.3 Impianti delle stalle | cavallo o mulo e giorno | –.60 |  |  |
-
-|  | Per | Locali in |  | Riscaldamento soltanto per i giorni di riscaldamento effettivi |
-|---|---|---|---|---|
-|  |  | hotel e trattorie<br> fr. | edifici pubblici e privati fr. | <br><br> fr. |
-| **7.****Officine**compresi l’illuminazione e il riscaldamento |  |  |  |  |
-| 7.1 Officine attrezzate ed equipaggiate utilizzate da artigiani di truppa | per ogni posto di lavoro effettivo e giorno effettivo d’utilizzo 12 franchi |  |  |  |
-| 7.2 Utilizzo di macchine e attrezzi | secondo le tariffe locali in uso |  |  |  |
-| 7.3 Consumo di energia elettrica | secondo le tariffe locali in uso |  |  |  |
-
-|  | Per | Motociclette, rimorchi dei veicoli fuoristrada fr. | Veicoli a motore fino a 3,5 t di peso totale fr. | Veicoli a motore di oltre 3,5 t di peso totale fr. |
-|---|---|---|---|---|
-| **8.****Garage e aree di stazionamento per veicoli a motore**(se è necessario mettere i veicoli al riparo) |  |  |  |  |
+| 8. Garage e aree di parcheggio<br>per veicoli a motore [tab](se è necessario mettere i veicoli al riparo) |  |  |  |  |
 | 8.1 Garage (compresi illuminazione, riscaldamento e consumo d’acqua) |  |  |  |  |
-| – durante le prime 10 notti | veicolo e notte | 1.50 | 5.— | 7.50 |
-| – dall’11<sup>a</sup> notte | veicolo e notte | –.75 | 2.50 | 3.75 |
-| 8.2 Area di stazionamento | giorno |  |  |  |
-| – fino a 1500 m<sup>2</sup> | Fr. 50.– |  |  |  |
-| – da 1501 m<sup>2</sup> | Fr. 80.– |  |  |  |
+| – per le prime 10 notti | veicolo e <br>notte | 1.50 | 5.– | 7.50 |
+| – a partire dall’11° giorno | veicolo e<br>notte | 0.75 | 2.50 | 3.75 |
+| 8.2 Area di parcheggio | giorno |  |  |  |
+| – fino a 499 m<sup>2</sup> | fr. 20.– |  |  |  |
+| – da 500 a 999 m<sup>2</sup> | fr. 50.– |  |  |  |
+| – da 1000 a 1499 m<sup>2</sup> | fr. 80.– |  |  |  |
+| – oltre 1500 m<sup>2</sup> | fr. 110.– |  |  |  |
+
+|  | Al giorno |
+|---|---|
+| 9. Aree per le sequenze <br>d’istruzione militare |  |
+| – fino a 499 m<sup>2</sup> | fr. 30.– |
+| – da 500 a 999 m<sup>2</sup> | fr. 60.– |
+| – da 1000 a 1499 m<sup>2</sup> | fr. 90.– |
+| – oltre 1500 m<sup>2</sup> | fr. 120.– |
 
 [^1]: RS 510.10
-[^2]: RS 510.30
-[^3]: Nuovo testo giusta il n. I dell’O del 23 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 769).
-[^4]: Nuovo testo giusta il n. I dell’O del 25 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6009).
-[^5]: Nuovo testo giusta il n. III dell’O del 16 ott. 2019, in vigore dal 1° dic. 2019 (RU 2019 3233).
-[^6]: [RU 1996 340, 2752; 1997 2622, 2779 n. II 26; 1999 878, 3532; 2000 2976; 2001 2706; 2002 4201; 2003 4007, 5097; 2004 3197, 1795; 2006 4269; 2008 4871; 2009 4291 appendice n. 2, 6667 all. 36 n. 2; 2011 5227 n. I 4.3; 2014 771 art. 11]
-[^7]: [RU 1996 388; 1997 2623; 1999 882; 2000 67, 2978; 2001 2708; 2002 4203; 2003 4059; 2004 3515, 5295; 2009 5557; 2010 4923; 2011 5015; 2014 775 art. 47]
+[^2]: Nuovo testo giusta la cifra I dell’O del 1° apr. 2026, in vigore dal 1° giu. 2026 (RU 2026 171).
+[^3]: Introdotto dalla cifra I dell’O del 1° apr. 2026, in vigore dal 1° giu. 2026 (RU 2026 171).
+[^4]: Introdotto dalla cifra I dell’O del 1° apr. 2026, in vigore dal 1° giu. 2026 (RU 2026 171).
+[^5]: Introdotto dalla cifra I dell’O del 1° apr. 2026, in vigore dal 1° giu. 2026 (RU 2026 171).
+[^6]: Introdotto dalla cifra I dell’O del 1° apr. 2026, in vigore dal 1° giu. 2026 (RU 2026 171).
+[^7]: Introdotto dalla cifra I dell’O del 1° apr. 2026, in vigore dal 1° giu. 2026 (RU 2026 171).
+[^8]: Nuovo testo giusta la cifra I dell’O del 1° apr. 2026, in vigore dal 1° giu. 2026 (RU 2026 171).
+[^9]: Nuovo testo giusta la cifra I dell’O del 1° apr. 2026, in vigore dal 1° giu. 2026 (RU 2026 171).
+[^10]: Abrogato dalla cifra I dell’O del 1° apr. 2026, con effetto dal 1° giu. 2026 (RU 2026 171).
+[^11]: Nuovo testo giusta la cifra I dell’O del 1° apr. 2026, in vigore dal 1° giu. 2026 (RU 2026 171).
+[^12]: Nuovo testo giusta la cifra I dell’O del 1° apr. 2026, in vigore dal 1° giu. 2026 (RU 2026 171).
+[^13]: Introdotto dalla cifra I dell’O del 1° apr. 2026, in vigore dal 1° giu. 2026 (RU 2026 171).
+[^14]: Nuovo testo giusta la cifra I dell’O del 23 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 769).
+[^15]: Introdotto dalla cifra I dell’O del 1° apr. 2026, in vigore dal 1° giu. 2026 (RU 2026 171).
+[^16]: Originario cpv. 1.
+[^17]: Abrogato dalla cifra I dell’O del 1° apr. 2026, con effetto dal 1° giu. 2026 (RU 2026 171).
+[^18]: Introdotto dalla cifra I dell’O del 1° apr. 2026, in vigore dal 1° giu. 2026 (RU 2026 171).
+[^19]: Nuovo testo giusta la cifra I dell’O del 1° apr. 2026, in vigore dal 1° giu. 2026 (RU 2026 171).
+[^20]: Abrogato dalla cifra I dell’O del 1° apr. 2026, con effetto dal 1° giu. 2026 (RU 2026 171).
+[^21]: Nuovo testo giusta la cifra I dell’O del 1° apr. 2026, in vigore dal 1° giu. 2026 (RU 2026 171).
+[^22]: Nuovo testo giusta la cifra I dell’O del 1° apr. 2026, in vigore dal 1° giu. 2026 (RU 2026 171).
+[^23]: Nuovo testo giusta la cifra I dell’O del 1° apr. 2026, in vigore dal 1° giu. 2026 (RU 2026 171).
+[^24]: Nuovo testo giusta la cifra I dell’O del 1° apr. 2026, in vigore dal 1° giu. 2026 (RU 2026 171).
+[^25]: Introdotto dalla cifra I dell’O del 1° apr. 2026, in vigore dal 1° giu. 2026 (RU 2026 171).
+[^26]: Introdotto dalla cifra I dell’O del 1° apr. 2026, in vigore dal 1° giu. 2026 (RU 2026 171).
+[^27]: Introdotto dalla cifra I dell’O del 1° apr. 2026, in vigore dal 1° giu. 2026 (RU 2026 171).
+[^28]: Introdotto dalla cifra I dell’O del 1° apr. 2026, in vigore dal 1° giu. 2026 (RU 2026 171).
+[^29]: Nuovo testo giusta la cifra I dell’O del 1° apr. 2026, in vigore dal 1° giu. 2026 (RU 2026 171).
+[^30]: Nuovo testo giusta la cifra I dell’O del 1° apr. 2026, in vigore dal 1° giu. 2026 (RU 2026 171).
+[^31]: Abrogato dalla cifra I dell’O del 1° apr. 2026, con effetto dal 1° giu. 2026 (RU 2026 171).
+[^32]: Nuovo testo giusta la cifra I dell’O del 1° apr. 2026, in vigore dal 1° giu. 2026 (RU 2026 171).
+[^33]: Nuovo testo giusta la cifra I dell’O del 1° apr. 2026, in vigore dal 1° giu. 2026 (RU 2026 171).
+[^34]: Abrogati dalla cifra I dell’O del 1° apr. 2026, con effetto dal 1° giu. 2026 (RU 2026 171).
+[^35]: Nuovo testo giusta la cifra I dell’O del 1° apr. 2026, in vigore dal 1° giu. 2026 (RU 2026 171).
+[^36]: Introdotto dalla cifra I dell’O del 1° apr. 2026, in vigore dal 1° giu. 2026 (RU 2026 171).
+[^37]: Nuovo testo giusta la cifra I dell’O del 1° apr. 2026, in vigore dal 1° giu. 2026 (RU 2026 171).
+[^38]: Nuovo testo giusta la cifra III dell’O del 16 ott. 2019, in vigore dal 1° dic. 2019 (RU 2019 3233).
+[^39]: Nuovo testo giusta la cifra I dell’O del 1° apr. 2026, in vigore dal 1° giu. 2026 (RU 2026 171).
+[^40]: Abrogati dalla cifra I dell’O del 1° apr. 2026, con effetto dal 1° giu. 2026 (RU 2026 171).
+[^41]: Nuovo testo giusta la cifra I dell’O del 1° apr. 2026, in vigore dal 1° giu. 2026 (RU 2026 171).
+[^42]: Introdotto dalla cifra I dell’O del 1° apr. 2026, in vigore dal 1° giu. 2026 (RU 2026 171).
+[^43]: Introdotto dalla cifra I dell’O del 1° apr. 2026, in vigore dal 1° giu. 2026 (RU 2026 171).
+[^44]: Introdotto dalla cifra I dell’O del 1° apr. 2026, in vigore dal 1° giu. 2026 (RU 2026 171).
+[^45]: Introdotto dalla cifra I dell’O del 1° apr. 2026, in vigore dal 1° giu. 2026 (RU 2026 171).
+[^46]: Introdotto dalla cifra I dell’O del 1° apr. 2026, in vigore dal 1° giu. 2026 (RU 2026 171).
+[^47]: [RU 1996 340, 2752; 1997 2622, 2779 cifra II n. 26; 1999 878, 3532; 2000 2976; 2001 2706; 2002 4201; 2003 4007, 5097; 2004 1795, 3197; 2006 4269; 2008 4871; 2009 4291 appendice n. 2, 6667 all. 36 n. 2; 2011 5227 cifra I n. 4.3; 2014 771 art. 11]
+[^48]: [RU 1996 388; 1997 2623; 1999 882; 2000 67, 2978; 2001 2708; 2002 4203; 2003 4059; 2004 3515, 5295; 2009 5557; 2010 4923; 2011 5015; 2014 775 art. 47]

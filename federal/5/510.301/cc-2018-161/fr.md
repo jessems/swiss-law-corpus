@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2018/161"
 title: "Ordonnance du 21 février 2018 sur l'administration de l'armée (OAA)"
 short: "OAA"
 lang: "fr"
-version: "2023-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/161/20230101/fr/xml/fedlex-data-admin-ch-eli-cc-2018-161-20230101-fr-xml-6.xml"
+version: "2026-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/161/20260601/fr/xml/fedlex-data-admin-ch-eli-cc-2018-161-20260601-fr-xml.xml"
 format: "akn"
 ---
 
@@ -16,11 +16,11 @@ Ordonnance<br>sur l’administration de l’armée
 
 (OAA)
 
-du 21 février 2018 (État le 1<sup>er</sup> janvier 2023)
+du 21 février 2018 (État le 1<sup>er</sup> juin 2026)
 
 Le Conseil fédéral suisse,
 
-vu les art. 142, al. 3, et 150, al. 1, de la loi du 3 février 1995 sur l’armée (LAAM)[^1],<br>vu l’art. 167, al. 3, de l’ordonnance de l’Assemblée fédérale du 30 mars 1949 concernant l’administration de l’armée[^2],
+vu les art. 29*a*, al. 5, 29*e*, al. 2, 142, al. 3, 148*j*, al. 2, et 150, al. 1, <br>de la loi du 3 février 1995 sur l’armée (LAAM)[^1],[^2]
 
 arrête:
 
@@ -49,6 +49,8 @@ Les personnes responsables de la comptabilité de la troupe et du service techni
 - c. le fourrier;
 - d. le comptable de la troupe.
 
+<sup>1bis</sup> Elles dirigent et exécutent le service du commissariat des états-majors et des unités de l’armée ainsi que des écoles et des cours.[^3]
+
 <sup>2</sup> Les membres du personnel fédéral peuvent exercer la fonction de comptable dans leurs activités professionnelles.
 
 <sup>3</sup> Dans les cas particuliers, la BLA désigne le comptable.
@@ -58,6 +60,10 @@ Les personnes responsables de la comptabilité de la troupe et du service techni
 <sup>1</sup> En cas de changement de comptable, les affaires en cours, les comptes, les caisses et les marchandises sont transmis en bonne et due forme. Cette opération fait l’objet d’un procès-verbal dont l’exactitude doit être certifiée par le comptable sortant et le comptable entrant. Le commandant en prend connaissance et le contresigne. Le procès-verbal est joint à la comptabilité.
 
 <sup>2</sup> Le comptable sortant reste entièrement responsable des actes de service dont il est l’auteur et peut être tenu d’apporter son concours aux affaires en suspens.
+
+###### Art. 4a[^4] Surveillance du service du commissariat
+
+Les commandants surveillent le service du commissariat de leurs troupes.
 
 ###### Art. 5 Organes de contrôle de la comptabilité de la troupe
 
@@ -70,6 +76,8 @@ Les organes de contrôle de la comptabilité de la troupe, classés selon le deg
 - c. le quartier-maître.
 
 <sup>2</sup> Le chef de la BLA peut ordonner des contrôles dans toute l’armée.
+
+<sup>3</sup> Les commandants des Grandes Unités et des corps de troupe veillent à ce que les chefs du service du commissariat et les quartiers-maîtres effectuent leurs tâches de contrôle.[^5]
 
 ###### Art. 6 Contrôles
 
@@ -89,9 +97,25 @@ Les organes de contrôle de la comptabilité de la troupe, classés selon le deg
 
 <sup>2</sup> La Formation d’application de la logistique établit les supports didactiques.
 
+###### Art. 7a[^6] Position et tâches des comptables
+
+<sup>1</sup> Les unités et les états-majors sont administrativement indépendants.
+
+<sup>2</sup> Le comptable tient la comptabilité de la troupe selon le principe de l’emploi ménager des fonds. Il veille à ce que les dépenses inutiles soient évitées.
+
 ###### Art. 8 Pièces comptables
 
 Les dépenses et les recettes de toutes les caisses doivent être justifiées par des formulaires et des factures originales.
+
+###### Art. 8a[^7] Inventaire
+
+<sup>1</sup> Tous les objets de valeur durable acquis par la troupe (objets d’inventaire) figurent dans un inventaire.
+
+<sup>2</sup> Les commandants de troupe s’assurent que les inventaires sont tenus et contrôlés de façon exhaustive.
+
+<sup>3</sup> Les chefs du service du commissariat et les quartiers-maîtres vérifient les inventaires lors des révisions de la comptabilité prescrites.
+
+<sup>4</sup> La BLA exerce la haute surveillance sur la tenue des inventaires.
 
 ###### Art. 9 Signature
 
@@ -121,9 +145,9 @@ Lorsqu’il n’est pas possible de tenir une comptabilité militaire conformém
 
 <sup>1</sup> Lorsque le commandant entend engager une dépense non prévue, il adresse une demande de crédit à la BLA par la voie hiérarchique.
 
-<sup>2</sup> La BLA statue sur les demandes de crédit ne dépassant pas 50 000 francs; le Groupement Défense statue sur les demandes dépassant ce montant.
+<sup>2</sup> La BLA statue sur la demande de crédit.[^8]
 
-<sup>3</sup> La BLA tient le contrôle des demandes et règle leur mise en compte.
+<sup>3</sup> Elle tient le contrôle des demandes et règle leur mise en compte.[^9]
 
 ## Section 3 Caisses
 
@@ -161,21 +185,15 @@ Une caisse de dépôt est tenue lorsque les militaires d’une formation désire
 
 <sup>2</sup> Les fonds assortis de conditions versés par les sponsors doivent être utilisés exclusivement selon les dispositions de ces derniers.
 
-###### Art. 19 Caisse de kiosque
-
-<sup>1</sup> Les caisses de kiosque peuvent être tenues uniquement dans les places d’armes.
-
-<sup>2</sup> Leur ouverture nécessite l’accord de la BLA.
-
-<sup>3</sup> La BLA fixe la marge bénéficiaire et règle l’utilisation des recettes.
+###### Art. 19[^10]
 
 ###### Art. 20 Caisse d’association
 
 Une formation peut tenir une caisse d’association, même en dehors du service.
 
-###### Art. 21 Obligation d’annoncer l’ouverture d’une caisse de sponsors, de kiosque ou d’association
+###### Art. 21[^11] Obligation d’annoncer l’ouverture d’une caisse de sponsors ou d’association
 
-Les comptables veillent à informer la BLA, par la voie hiérarchique, de l’ouverture d’une caisse de sponsors, de kiosque ou d’association.
+Les comptables veillent à ce que la BLA soit informée, par la voie hiérarchique, de l’ouverture d’une caisse de sponsors ou d’association.
 
 ## Section 4 Paiements
 
@@ -217,9 +235,17 @@ Les comptables veillent à informer la BLA, par la voie hiérarchique, de l’ou
 
 <sup>2</sup> La BLA prend toutes les mesures nécessaires pour corriger les erreurs et les omissions.
 
-###### Art. 27 Conservation des documents comptables
+###### Art. 27[^12] Conservation des documents comptables
 
-Les comptables conservent pendant cinq ans les documents comptables des formations, des écoles et des cours.
+La BLA et les comptables conservent pendant cinq ans tous les documents comptables de la troupe concernant les formations, les écoles et les cours. La BLA conserve les originaux.
+
+###### Art. 27a[^13] Observations de révision et obligation de renseigner
+
+<sup>1</sup> Lorsque des observations de révision de la BLA sont communiquées à la troupe, le comptable doit adresser ses explications par écrit à la BLA dans un délai de deux mois.
+
+<sup>2</sup> Tous les participants sont tenus de fournir les renseignements nécessaires aux clarifications.
+
+<sup>3</sup> La BLA tranche les litiges concernant les prétentions fondées sur des observations de révision.
 
 # Chapitre 3 Solde
 
@@ -276,7 +302,7 @@ La remise d’un commandement en dehors du service donne droit:
 | Appointé-chef | 9.50 |
 | Appointé | 8.50 |
 | Soldat | 7.50 |
-| Recrue | 6.— .[^3] |
+| Recrue | 6.— .[^14] |
 
 <sup>2</sup> L’exercice d’une fonction correspondant à un grade supérieur ne donne pas droit à une solde plus élevée.
 
@@ -284,13 +310,15 @@ La remise d’un commandement en dehors du service donne droit:
 
 ###### Art. 32 Supplément de solde
 
-<sup>1</sup>
+<sup>1</sup> Les officiers subalternes, les aspirants officiers, les sous-officiers, les appointés et les soldats reçoivent un supplément de solde pour les services qui ne sont pas imputés sur la durée des cours de répétition et qui sont exigés pour accéder à un grade supérieur ou obtenir une formation spéciale.[^15]
+
+<sup>1bis</sup>
 
 Pendant le service d’instruction de base dans une école, le montant du supplément de solde par jour s’élève au plus:
 
 - a. à 50 francs pour l’obtention d’un grade de sous-officier ou de sous-officier supérieur;
 - b. à 80 francs pour l’obtention du grade de lieutenant;
-- c. à 100 francs pour l’obtention d’un grade de sous-officier supérieur de l’échelon d’un corps de troupe ou du grade de capitaine.
+- c. à 100 francs pour l’obtention d’un grade de sous-officier supérieur de l’échelon d’un corps de troupe ou du grade de capitaine.[^16]
 
 <sup>2</sup> Le Groupement Défense fixe le montant des suppléments de solde en tenant compte du grade et de la fonction des militaires, ainsi que de la nature, de la durée et des particularités du service d’instruction de base.
 
@@ -308,7 +336,7 @@ Le personnel militaire au sens de l’art. 47 LAAM et le personnel civil de l’
 
 <sup>1</sup> Les commandants, leur état-major et les cadres qui les accompagnent reçoivent, pour les visites à la troupe, la solde et les indemnités réglementaires. Les officiers des états-majors des Grandes Unités ont les mêmes droits lorsque, sur ordre, ils rendent visite lors de leur cours aux troupes qui leur sont subordonnées, ainsi qu’aux commandants effectuant des reconnaissances avec leurs subordonnés. Font exception les militaires visés à l’art. 34.
 
-<sup>2</sup> Le commandant supérieur certifie l’exactitude des pièces justificatives.
+<sup>2</sup> …[^17]
 
 ###### Art. 36 Promotion
 
@@ -378,6 +406,14 @@ Les retenues de solde ne peuvent être utilisées que pour couvrir les dépenses
 
 ## Section 1 Subsistance en nature
 
+###### Art. 45a[^18] Approvisionnement
+
+L’approvisionnement en vivres et en fourrages est assuré:
+
+- a. par les soins de la troupe;
+- b. par les magasins des subsistances de l’armée ou d’autres troupes;
+- c. par les soins des militaires.
+
 ###### Art. 46 Crédit de subsistance
 
 <sup>1</sup> Le crédit pour la subsistance en nature par personne et par jour se monte à 15 francs au maximum.
@@ -420,11 +456,11 @@ Les conscrits ont droit à une subsistance suffisante lors du recrutement.
 
 Pour permettre le renouvellement des réserves de l’armée, la BLA peut ordonner la consommation de quantités et de denrées déterminées.
 
-###### Art. 53 Ordinaire
+###### Art. 53[^19] Cuisine de la troupe
 
-<sup>1</sup> La subsistance est préparée dans le cadre de l’ordinaire de la troupe.
+<sup>1</sup> La subsistance est préparée dans les cuisines de la troupe.
 
-<sup>2</sup> En général, chaque formation tient un ordinaire. Les formations où il n’est pas possible ni indiqué de tenir un ordinaire doivent dépendre d’une formation qui en tient un.
+<sup>2</sup> Chaque formation exploite sa propre cuisine. Les formations où il n’est pas possible ni indiqué d’exploiter une cuisine bénéficient de celle d’une autre formation.
 
 ###### Art. 54 Surveillance
 
@@ -432,29 +468,25 @@ Pour permettre le renouvellement des réserves de l’armée, la BLA peut ordonn
 
 <sup>2</sup> Ils s’assurent que les vivres ne soient ni gaspillés ni utilisés abusivement.
 
-###### Art. 55 Indemnité de service de table
+###### Art. 55[^20]
 
-<sup>1</sup> Lorsque les officiers et les sous-officiers supérieurs reçoivent l’ordinaire de la troupe dans les restaurants des places d’armes et de leurs annexes, une indemnité pour le service, les couverts, le linge de table et les petits extras (indemnité de service de table) prélevée sur la caisse de service est versée, pour autant que le versement ait été approuvé par la BLA.
-
-<sup>2</sup> Dans tous les autres cas, la Confédération ne verse aucune indemnité de service de table. Son coût est assumé exclusivement par le militaire.
-
-###### Art. 56 Remise de la subsistance à des tiers
+###### Art. 56[^21] Remise de la subsistance à des tiers
 
 <sup>1</sup> Les comptables demandent des indemnités aux tiers auxquels la subsistance de la troupe est remise.
 
-<sup>2</sup> Ils demandent 7 francs par déjeuner et 10 francs par dîner ou souper au personnel fédéral et au personnel cantonal stationnant sur les places d’armes dans la mesure où la possibilité de bénéficier de l’ordinaire de la troupe est dans l’intérêt du service.
+<sup>2</sup> Ils demandent au maximum 10 francs par déjeuner et 20 francs par dîner ou souper au personnel fédéral et au personnel cantonal qui stationne sur les places d’armes dans la mesure où la possibilité de bénéficier de la subsistance de la troupe est dans l’intérêt du service.
 
-<sup>3</sup> Dans tous les autres cas, le commandant demande l’autorisation à la BLA. Celle-ci fixe le montant de l’indemnité au cas par cas.
+<sup>3</sup> La BLA fixe le montant de l’indemnité.
 
-<sup>4</sup> Toutes les recettes provenant de la remise de la subsistance de la troupe à des tiers sont versées à la caisse de service de la formation et portées au crédit de subsistance.
+<sup>4</sup> Toutes les recettes sont comptabilisées dans la caisse de service de la troupe. Les recettes dépassant le crédit de subsistance sont versées à la caisse fédérale.
 
 ###### Art. 57 Subsistance des patients
 
 Les patients qui sont soignés à la troupe, dans les centres médicaux d’une région médico-militaire, dans les infirmeries centrales ou dans les hôpitaux militaires, sont nourris selon les ordres des médecins de troupe compétents, dans les limites du crédit de subsistance. Les frais supplémentaires dus à des prescriptions médicales doivent être justifiés.
 
-###### Art. 58 Subsistance en nature en dehors de l’ordinaire de la troupe
+###### Art. 58 Subsistance en nature en dehors de la cuisine de la troupe[^22]
 
-<sup>1</sup> Si des formations ne peuvent bénéficier de l’ordinaire d’une troupe, les vivres sont remis à un restaurateur ou à un particulier qui se charge de préparer les repas, moyennant une indemnité.
+<sup>1</sup> Si des formations ne peuvent pas bénéficier de la cuisine de la troupe, les vivres sont remis à un restaurateur ou à un particulier qui se charge de préparer les repas moyennant une indemnité.[^23]
 
 <sup>2</sup> L’indemnité payée au restaurateur ou au particulier pour la préparation des vivres, utilisation de la cuisine et combustible compris, est de:
 
@@ -521,9 +553,35 @@ Les subsistances livrées à la troupe sont destinées exclusivement à son usag
 
 ## Section 2 Cantonnements
 
-###### Art. 65 Installations de cantonnement
+###### Art. 65[^24] Tâches du commandant de troupe
 
-Les commandants s’adressent aux autorités communales avant le service pour obtenir les installations de cantonnement qui leur sont indispensables et prendre les mesures nécessaires à la protection des locaux. Les communes se procurent le matériel nécessaire selon les indications des commandants et le tiennent à la disposition de la troupe. Autant que possible, la troupe procède elle-même aux installations.
+<sup>1</sup> Pour s’assurer du cantonnement ou du logement chez l’habitant, les commandants de troupe s’adressent aussitôt que possible aux autorités communales.
+
+<sup>2</sup> Ils veillent à ce que les troupes n’occupent que les locaux dont elles ont réellement besoin.
+
+###### Art. 65a[^25] Tâches des autorités communales
+
+<sup>1</sup> Les autorités communales se procurent le matériel nécessaire selon les indications des commandants et le tiennent à la disposition de la troupe.
+
+<sup>2</sup> Autant que possible, la troupe procède elle-même aux travaux d’installation.
+
+###### Art. 65b[^26] Modalités de la prise de possession et de la remise
+
+<sup>1</sup> Avant d’occuper et de quitter un cantonnement, la troupe constate l’état des locaux, des installations et des ustensiles avec le propriétaire.
+
+<sup>2</sup> Les défauts et les dommages sont consignés dans un procès-verbal. Celui-ci est signé par le représentant de la troupe et le propriétaire.
+
+<sup>3</sup> En quittant un cantonnement, la troupe rend au propriétaire les places, les locaux et les installations utilisés en bon état; elle demande une attestation.
+
+<sup>4</sup> Les dégâts causés par la troupe sont réglés conformément aux dispositions concernant les dommages aux cultures et à la propriété.
+
+###### Art. 65c[^27] Cantonnements adéquats et exceptions
+
+<sup>1</sup> La troupe est tenue d’accepter les locaux et les installations désignés par les autorités communales s’ils sont adéquats au cantonnement.
+
+<sup>2</sup> Les divergences entre les commandants de troupe et les autorités communales concernant l’adéquation et l’usage des locaux et des installations sont tranchées par le commandant de la division territoriale.
+
+<sup>3</sup> Les lieux à caractère religieux ou culturel, ainsi que les locaux luxueux et les bâtiments qui ne pourraient être occupés qu’au risque de détériorations et de frais excessifs ou d’autres graves inconvénients ne doivent être occupés qu’en cas de nécessité absolue.
 
 ###### Art. 66 Frais exceptionnellement élevés
 
@@ -537,25 +595,39 @@ Si les frais d’installation de cantonnement, de protection des locaux ou de ra
 
 <sup>3</sup> La BLA peut accorder des dérogations.
 
+###### Art. 67a[^28] Cantonnements des cadres
+
+<sup>1</sup> Les officiers, les sous-officiers supérieurs et certains militaires qui ne peuvent pas loger auprès de la troupe pour des raisons de service disposent si possible de chambres avec lits.
+
+<sup>2</sup> Les sergents-chefs, les sergents et les caporaux disposent si possible de leurs propres locaux.
+
+<sup>3</sup> Les militaires qui, en raison du manque de sous-officiers, de sous-officiers supérieurs ou d’officiers, exercent des fonctions normalement dévolues à ceux-ci ont le même droit au cantonnement que les sous-officiers, les sous-officiers supérieurs et les officiers. Ce droit existe uniquement si l’effectif réglementaire selon les prescriptions concernant l’organisation de l’armée ne peut pas être atteint et s’il n’est pas possible d’équilibrer l’effectif dans le cadre du corps de troupe.
+
+<sup>4</sup> Les officiers supérieurs et les commandants d’unité ont droit, si possible, à des chambres individuelles.
+
 ###### Art. 68 Chambres
 
-<sup>1</sup> Si le prix des chambres que les communes mettent à la disposition des officiers, sous-officiers supérieurs et militaires féminins dépasse l’indemnité fixée par le Conseil fédéral, les communes prennent à leur charge les frais supplémentaires.
+<sup>1</sup> Si le prix des chambres que les communes mettent à la disposition des officiers, des sous-officiers supérieurs et des militaires qui ne peuvent pas loger auprès de la troupe pour des raisons de service dépasse l’indemnité fixée par le Conseil fédéral, les communes prennent à leur charge les frais supplémentaires.[^29]
 
 <sup>2</sup> Si le logement en chambres n’est pas possible, il y a lieu d’installer des cantonnements particuliers pourvus de lits ou de matelas et du mobilier nécessaire. Dans ce cas, les communes reçoivent des indemnités de cantonnement et d’utilisation des lits ou matelas.
 
 <sup>3</sup> Les militaires mentionnés à l’al. 1 qui, avec l’autorisation du commandant, occupent d’autres chambres ou cantonnements que ceux qui leur ont été attribués, paient les frais supplémentaires.
 
-<sup>4</sup> Dans des cas particuliers, la BLA peut augmenter l’indemnité de chambre jusqu’au montant de 200 francs par personne et par nuit.
+<sup>4</sup> Dans des cas particuliers, la BLA peut augmenter l’indemnité de chambre jusqu’au montant de 275 francs par personne et par nuit.[^30]
 
-<sup>5</sup> Les militaires paient directement le prix de leur chambre au logeur.
+<sup>5</sup> …[^31]
 
-###### Art. 69[^4] Indemnités
+###### Art. 69[^32] Indemnités
 
-Les indemnités pour usage de locaux et de places sont calculées d’après le barème annexé.
+<sup>1</sup> Les indemnités pour usage de locaux et de places sont calculées d’après le barème annexé.
+
+<sup>2</sup> Le droit à l’indemnité pour l’usage de locaux court du jour de la prise de possession à celui de la restitution. Le fait de laisser temporairement des locaux vacants ne suspend pas l’obligation d’indemniser le propriétaire.
+
+<sup>3</sup> Les indemnités couvrent l’usage et l’usure normale des locaux, installations et ustensiles requis, le déménagement et l’emménagement, ainsi que le nettoyage.
 
 ###### Art. 70 Indemnité forfaitaire
 
-<sup>1</sup> La BLA peut convenir une indemnité forfaitaire avec les communes ou les particuliers pour l’utilisation de cantonnements aménagés en permanence. Elle peut augmenter cette indemnité jusqu’à concurrence de 40 % par personne et par jour pour les cantonnements aménagés en permanence non subventionnés par la Confédération.
+<sup>1</sup> La BLA peut convenir une indemnité forfaitaire avec les communes ou les particuliers pour l’utilisation de cantonnements aménagés en permanence. Elle peut augmenter cette indemnité jusqu’à concurrence de 40 % pour les cantonnements aménagés en permanence non subventionnés par la Confédération.[^33]
 
 <sup>2</sup> Elle établit la liste des communes et des particuliers avec lesquels une indemnité forfaitaire a été convenue.
 
@@ -575,28 +647,9 @@ La BLA règle le droit à la paille.
 
 Au bivouac, la troupe dispose de la même quantité de paille qu’au cantonnement.
 
-## Section 4 Indemnité de nuitée
+## Section 4 …
 
-###### Art. 74 Droit
-
-<sup>1</sup>
-
-Ont droit à une indemnité de nuitée:
-
-- a. les chauffeurs de commandants de Grandes Unités et de subordonnés directs du chef de l’armée si, lors de déplacements effectués à ce titre, ces militaires doivent se loger par leurs propres moyens;
-- b. les spécialistes qui ne peuvent pas loger auprès de la troupe.
-
-<sup>2</sup> La demande d’indemnisation doit être adressée à la BLA.
-
-<sup>3</sup> Les personnes visées à l’al. 1 paient directement le prix de leur chambre au logeur.
-
-###### Art. 75 Montants
-
-<sup>1</sup> L’indemnité de nuitée correspond au prix local courant d’une chambre jusqu’à concurrence de 70 francs par personne et par nuit. Dans des cas particuliers, la BLA peut augmenter l’indemnité à 200 francs au plus par personne et par nuit.
-
-<sup>2</sup> Elle est majorée de 25 % si la chambre n’est utilisée que pour une durée n’excédant pas quatre nuits.
-
-<sup>3</sup> Elle comprend tous les frais liés à l’utilisation ed la chambre.
+###### Art. 74 et 75[^34]
 
 ## Section 5 Autres infrastructures
 
@@ -616,7 +669,7 @@ L’utilisation d’églises ou de lieux de culte pour la célébration de servi
 
 ###### Art. 79 Chambre privée
 
-<sup>1</sup> Lorsque le militaire est autorisé à loger chez lui lors d’un service, il n’a droit à aucune indemnité de chambre ou de nuitée.
+<sup>1</sup> Lorsque le militaire est autorisé à loger chez lui lors d’un service, il n’a droit à aucune indemnité de chambre.[^35]
 
 <sup>2</sup> Lorsque le personnel militaire accomplit un service non soldé, il subvient lui-même à son logement et paie directement le logeur.
 
@@ -636,6 +689,10 @@ En outre, la Confédération verse pour l’utilisation de l’installation de t
 
 <sup>4</sup> Le marquage et la sécurité sont du ressort de la troupe.
 
+###### Art. 80a[^36] Aérodromes civils
+
+Dans l’intérêt de la défense nationale, les Forces aériennes peuvent prévoir des exercices et des engagements sur des aérodromes civils. La BLA peut convenir une indemnité forfaitaire avec les communes ou les particuliers pour leur utilisation. Les tarifs locaux s’appliquent.
+
 ###### Art. 81 Entretien des logements
 
 Dans les services d’instruction des formations, l’équipement personnel et les logements des cadres supérieurs sont entretenus par les militaires de la formation concernée.
@@ -646,7 +703,7 @@ Dans les services d’instruction des formations, l’équipement personnel et l
 
 <sup>1</sup> L’ordre de marche tient lieu de titre de tranport pour les voyages ordonnés par la troupe ou les autorités militaires.
 
-<sup>2</sup> En cas de mobilisation, le livret de service et le port simultané de l’uniforme servent de justificatifs au transport.
+<sup>2</sup> En cas de mobilisation, le port de l’uniforme sert de justificatif au transport.[^37]
 
 ###### Art. 83 Autres moyens de transport
 
@@ -656,7 +713,7 @@ L’utilisation d’autres moyens de transport (téléphérique, remonte-pente, 
 
 La BLA convient avec les entreprises de transports publics d’une base contractuelle pour les voyages et les transports de la troupe, des conscrits et des autorités militaires.
 
-###### Art. 85[^5] Droit
+###### Art. 85[^38] Droit
 
 Les officiers, aspirants officiers, sous-officiers supérieurs et aspirants sous-officiers supérieurs ont droit au transport en première classe lorsqu’ils voyagent aux frais de la Confédération; les autres militaires et les conscrits voyagent en deuxième classe.
 
@@ -671,19 +728,18 @@ Les frais du transport pris en charge par la Confédération peuvent être rembo
 
 Lors de voyages pendant le service, les militaires ont droit d’emprunter gratuitement les transports publics sur le territoire suisse.
 
-###### Art. 88 Indemnités de voyage pour les Suisses de l’étranger: école de recrues
+###### Art. 88[^39] Indemnités de voyage pour les Suisses de l’étranger
 
-Le Département fédéral de la défense, de la protection de la population et des sports (DDPS) paie le prix du billet du domicile à l’étranger jusqu’au lieu d’entrée en service et du lieu de licenciement jusqu’au domicile à l’étranger aux Suisses de l’étranger qui accomplissent l’école de recrue.
+<sup>1</sup>
 
-###### Art. 89 Indemnités de voyage pour les Suisses de l’étranger: autres services d’instruction
+La BLA paie aux Suisses de l’étranger convoqués:
 
-<sup>1</sup> Les billets pour le trajet aller et retour entre le domicile à l’étranger et la gare frontière ou l’aéroport sont à la charge des Suisses de l’étranger qui accomplissent d’autres services d’instruction.
+- a. le prix du trajet entre leur domicile à l’étranger et le lieu d’entrée en service ou le lieu de licenciement lors du recrutement et des services d’instruction;
+- b. le prix du billet aller et retour entre leur domicile à l’étranger et la gare frontière ou l’aéroport durant le service actif.
 
-<sup>2</sup> Lorsqu’un commandant considère que la mise sur pied de militaires bénéficiant d’un congé pour l’étranger est indispensable pour un service d’instruction qui souffre d’une carence de cadres et que les militaires sont prêts à faire du service volontaire, la BLA peut, sur la base d’une demande dûment justifiée et adressée avant le service, autoriser le remboursement du billet pour le trajet aller et retour entre le domicile à l’étranger et la gare frontière ou l’aéroport.
+<sup>2</sup> La BLA fixe les modalités des conditions de remboursement.
 
-###### Art. 90 Indemnités de voyage pour les Suisses de l’étranger: service actif
-
-Les Suisses de l’étranger mobilisés pour le service actif ont droit au remboursement du billet aller et retour entre leur domicile à l’étranger et la gare frontière ou l’aéroport. Les frais sont à la charge de la caisse de service.
+###### Art. 89 et 90[^40]
 
 # Chapitre 7 Service sanitaire
 
@@ -731,19 +787,37 @@ L’indemnité forfaitaire pour les prestations, par personne et par jour, se mo
 
 <sup>3</sup> L’indemnité forfaitaire comprend les frais pour la mise à la disposition de l’armée des bureaux, le nettoyage des locaux de travail, le prêt, le blanchissage et la remise en état du linge d’hôpital et les autres frais accessoires.
 
-# Chapitre 8 Personnel ecclésiastique civil
+# Chapitre 8 Prestations civiles[^41]
 
-###### Art. 98
+###### Art. 98 Aumôniers[^42]
 
 <sup>1</sup> Lorsqu’aucun aumônier militaire ne peut être convoqué, il est possible de recourir à du personnel ecclésiastique civil.
 
 <sup>2</sup> Le personnel ecclésiastique civil officiant lors de cultes militaires particuliers est indemnisé au tarif local, sur les fonds de la caisse de service.
 
+###### Art. 98a[^43] Personnel enseignant civil
+
+<sup>1</sup> Si, par manque de personnel enseignant dans des écoles et des cours, il doit être fait appel à des enseignants externes n’effectuant pas de service militaire, ceux-ci sont engagés selon des rapports de service civils.
+
+<sup>2</sup> La BLA fixe les conditions d’engagement.
+
+###### Art. 98b[^44] Offres de formation civiles
+
+<sup>1</sup> Si l’exercice d’une fonction requiert impérativement de suivre une instruction mais qu’il n’existe pas de formation interne, il est alors possible de recourir à des prestations civiles.
+
+<sup>2</sup> La BLA autorise les formations civiles.
+
+<sup>3</sup> Le décompte est établi selon le tarif local à la charge de la caisse de service.
+
 # Chapitre 9 Subsistance des animaux de l’armée
 
-###### Art. 99
+###### Art. 99 Modalités[^45]
 
 La BLA fixe la subsistance des animaux de l’armée.
+
+###### Art. 99a[^46] Obligation de garantir le fourrage
+
+Tous les chevaux et mulets estimés aptes au service, les chevaux et les mulets du Centre équestre national, ainsi que les chevaux privés du personnel de carrière, reçoivent le fourrage du jour de leur prise en charge par la troupe à celui de leur restitution.
 
 # Chapitre 10 Disponibilité et emploi de véhicules civils
 
@@ -994,8 +1068,8 @@ La BLA fixe le montant des indemnités qui ne sont pas déterminées par la pré
 
 Sont abrogées:
 
-- 1. l’ordonnance du 29 novembre 1995 sur l’administration de l’armée[^6],
-- 2. l’ordonnance du DDPS du 12 décembre 1995 sur l’administration de l’armée[^7].
+- 1. l’ordonnance du 29 novembre 1995 sur l’administration de l’armée[^47],
+- 2. l’ordonnance du DDPS du 12 décembre 1995 sur l’administration de l’armée[^48].
 
 ###### Art. 123 Entrée en vigueur
 
@@ -1007,95 +1081,130 @@ Annexe
 
 # Indemnités pour usage de locaux et de places
 
-|  | Par personne et par jour | Locaux dans |  |
-|---|---|---|---|
-|  |  | Cantonnements<br><br><br> fr. | Constructions et locaux de la protection civile fr. |
-| 1. Cantonnements |  |  |  |
-| 1.1 Indemnités forfaitaires |  |  |  |
-| Les indemnités ci-après comprennent toutes les prestations selon le ch. 1.2. Lorsque les prestations sont partielles, les taux correspondant aux prestations non fournies sont déduits. | × | 8,10 | 4,20 |
-| 1.2 Prestations spécifiques |  |  |  |
-| Pour les personnes logées en chambre, seules les indemnités prévues aux ch. 1.2.3, 1.2.4 et 1.2.5 peuvent être allouées. | × |  |  |
-| 1.2.1 Local de cantonnement (châlits, matelas, oreillers, taies, installations de cantonnement, électricité pour l’éclairage et les petits appareils, WC, papier hygiénique, lavabos, eau, produits de nettoyage, épuration des eaux usées compris) | × | 4,30 | 1,60 |
-| 1.2.2 Douches(électricité pour l’éclairage et les petits appareils, eau, eau chaude, produits de nettoyage, épuration des eaux usées compris) | × | –.80 | –.80 |
-| 1.2.3 Réfectoire(mobilier, électricité pour l’éclairage et les petits appareils, WC, papier hygiénique, lavabos, eau, produits de nettoyage, épuration des eaux usées compris) | × | 1,70 | –.80 |
-| 1.2.4 Vaisselle | × | –.10 | –.10 |
-| 1.2.5 Cuisine(appareils de cuisson, de cuisine et autres équipements, électricité pour l’éclairage et les petits appareils, eau, épuration des eaux usées compris) | × | 1,20 | –.90 |
-| 1.3 Prestations spéciales |  |  |  |
-| 1.3.1 Cantonnement de fortune(seulement local de cantonnement) | × | 2,10 |  |
-| 1.3.2 Cantonnements pour cadres supérieurs, si le logement en chambre n’est pas possible(prestations selon ch. 1.2.1 à 1.2.5, lits avec literie; nettoyage de la literie à la charge de la caisse de service compris) | × | 10,60 | 6,70 |
-| 1.3.3 Matelas | × | –.50 | –.30 |
-| 1.3.4 Châlits avec matelas | × | 1,50 | –.80 |
-| 1.4 Cuisines |  | par jour | par jour |
-| 1.4.1 Utilisation pour les petites cuisines(fourneau, batterie de cuisine et autres ustensiles, combustible et éclairage compris) |  | 40.— | 40.— |
-| 1.4.2 Utilisation pour réchauffer des mets |  | 20.— | 20.— |
-| 1.5 Supplément pour utilisation de courte durée |  |  |  |
-| Toutes les indemnités selon les ch. 1.1 à 1.4 sont augmentées de 25 % lorsque l’utilisation est de trois jours ou moins. |  |  |  |
-| 1.6 Piscines |  |  |  |
-| 1.6.1 En cas d’utilisation de piscines en plein air ou couvertes, le prix des entrées est supporté par la caisse de service. Un prix correspondant au tarif local, mais ne dépassant pas 7 francs, peut être porté en compte. |  |  |  |
-| 1.6.2 L’indemnité ne peut être versée qu’une fois par mois calendaire. La BLA statue sur les exceptions. |  |  |  |
-| 1.7 Chauffage |  |  |  |
-| 1.7.1 Lorsque des appareils de mesure sont installés, les coûts effectifs d’énergie sont facturés au prix du marché local et sont payés par la caisse de service. |  |  |  |
-| 1.7.2 Lorsque les coûts effectifs d’énergie ne peuvent être déterminés, les indemnités de chauffage sont calculées selon les dispositions des ch. 3.1 et 3.2. |  |  |  |
-| 1.8 Évacuation des ordures |  |  |  |
-| 1.8.1 Lorsqu’une taxe communale est prélevée pour l’évacuation des ordures (taxes par conteneur, par sac, selon le poids, etc.), les coûts effectifs d’évacuation des ordures peuvent être facturés au tarif local et être payés par la caisse de service. |  |  |  |
-| 1.8.2 Lorsque les coûts effectifs d’évacuation des ordures ne peuvent être déterminés, la caisse de service peut payer, par personne et par jour, 10 centimes pour les ordures ménagères et 10 centimes pour les déchets de cuisine. |  |  |  |
+|  |  | fr. |
+|---|---|---|
+| 1. Cantonnements |  |  |
+| 1.1 Indemnité forfaitaire pour les surfaces utiles principales dans les cantonnements de la troupe. Elle comprend le local de cantonnement, les douches et le réfectoire, vaisselle comprise. | par m<sup>2</sup> | 0.85 |
+| 1.2 *Cantonnement de fortune*[tab](seulement local de cantonnement) <br>(l’indemnité est majorée de 25 % en cas d’utilisation de trois jours ou moins). | par militaire | 2.10 |
+| 1.3 Indemnité pour la préparation et le rétablissement de l’installation (reconnaissance, mise en service de l’installation, vérification du fonctionnement des installations sanitaires, soutien lors de la prise du cantonnement, restitution/ remise du logement, services de blanchisserie, nettoyage des matelas). Cette indemnité est versée à titre forfaitaire pour 30 jours d’occupation. | jusqu’à 499 m<sup>2</sup> | 1381.– |
+|  | de 500 à 999 m<sup>2</sup> | 2072.– |
+|  | de 1000 à 1499 m<sup>2</sup> | 2763.– |
+|  | à partir de 1500 m<sup>2</sup> | 3453.– |
+| 1.4 Indemnité versée au quartier-maître pour le soutien fourni durant l’occupation par l’armée, service de piquet compris. Cette indemnité est versée par jour d’occupation. | jusqu’à 499 m<sup>2</sup> | <br>21.25 |
+|  | de 500 à 999 m<sup>2</sup> | 31.88 |
+|  | de 1000 à 1499 m<sup>2</sup> | 42.50 |
+|  | à partir de 1500 m<sup>2</sup> | 53.13 |
+| 1.5 Indemnité pour le matériel courant, tel que le savon, le papier hygiénique, les essuie-mains en papier et les produits de nettoyage. Cette indemnité est versée à titre forfaitaire pour 30 jours d’occupation. | jusqu’à 499 m<sup>2</sup> | <br>250.– |
+|  | de 500 à 999 m<sup>2</sup> | 375.– |
+|  | de 1000 à 1499 m<sup>2</sup> | 500.– |
+|  | à partir de 1500 m<sup>2</sup> | 625.– |
+
+| 1.6 *Piscines en plein air et piscines couvertes* |
+|---|
+| 1.6.1 En cas d’utilisation de piscines en plein air ou couvertes, le prix des entrées est pris en charge par la caisse de service. Un prix correspondant au tarif local, mais ne dépassant pas 7 francs, peut être porté en compte. |
+| 1.6.2 L’indemnité ne peut être versée qu’une fois par mois calendaire. La BLA statue sur les exceptions. |
+| 1.7 *Chauffage* |
+| 1.7.1 Lorsque des appareils de mesure sont installés, les coûts effectifs d’énergie sont facturés au prix du marché local et sont payés par la caisse de service. |
+| 1.7.2 Lorsque les coûts effectifs d’énergie ne peuvent être déterminés, les indemnités de chauffage sont calculées selon les dispositions du ch. 3.1. |
+| 1.8 *Évacuation des ordures* |
+| Lorsqu’une taxe communale est prélevée pour l’évacuation des ordures (taxes par conteneur, par sac, selon le poids, etc.), les coûts effectifs d’évacuation des ordures peuvent être facturés au tarif local et être payés par la caisse de service. |
+| 1.9 En cas d’annulation de la réservation communiquée moins de deux semaines à l’avance, l’armée peut verser au fournisseur de prestations un montant forfaitaire allant jusqu’à 1000 francs par l’intermédiaire de la BLA à titre de dédommagement des dépenses déjà effectuées. |
 
 |  | Par personne et par nuitée | Chambres dans |  |
 |---|---|---|---|
-|  |  | Hôtels et pensions <br> fr. | Bâtiments publics et privés fr. |
+|  |  | hôtels et <br>pensions<br><br><br>fr. | bâtiments <br>publics <br>et privés<br><br>fr. |
 | 2. Chambre | Les prix locaux (chauffage compris) sont applicables, mais au maximum fr. |  |  |
 | Entretien des chambres et de l’équipement personnel par la troupe (cf. art. 68 et 81) |  |  |  |
-| 2.1 Cadres supérieurs et personnel militaire féminin logés en chambre |  | 100.— |  |
-| 2.2 Sous-officiers et troupe lorsque, pour des raisons de service, ils doivent être logés en chambre |  | 50.— |  |
-|  | Les indemnités indiquées ci-dessus sont majorées de 25 % lorsque l’utilisation est de quatre nuits ou moins |  |  |
+| 2.1 Cadres supérieurs et personnel militaire féminin logés en chambre |  | 100.– |  |
+| 2.2 Sous-officiers et troupe lorsque, pour des raisons de service, ils doivent être logés en chambre |  | 50.– |  |
+|  | Les indemnités indiquées ci-dessus sont majorées de 25 % lorsque l’utilisation est de quatre nuits ou moins. |  |  |
 
-|  | Par | Locaux dans |  | Chauffage exclusivement pour les jours effectifs de chauffage |
-|---|---|---|---|---|
-|  |  | Hôtels et pensions<br> fr. | Bâtiments publics et privés fr. | <br><br> fr. |
-| 3. Bureaux, locaux de poste, locaux de travail, salles de théorie, salles de consultation, infirmerie éclairage et installations compris |  |  |  |  |
-| 3.1 Local jusqu’à 30 m<sup>2</sup> | jour | 15.— | 11.— | 2,50 |
-| 3.2 Majoration pour locaux plus grands | par 10 m<sup>2</sup> en plus ou fraction de ce nombre/ jour | 3.— | 3.— | –.50 |
-| 3.3 Installations spéciales pour la salle de consultation et pour l’infirmerie: |  |  |  |  |
-| a. lits avec matelas et literie; | jour | 2,50 | 2,50 |  |
-| b. lits avec matelas sans literie; | jour | 1,50 | 1,50 |  |
-| c. matelas avec literie. | jour | 1,50 | 1,50 |  |
-| Le nettoyage de la literie est à la charge de la caisse de service |  |  |  |  |
-| 4. Locaux pour les rapports (utilisation sporadique) éclairage compris |  |  |  |  |
-| 4.1 Local jusqu’à 30 m<sup>2</sup> | jour d’utilisa-tion effective | 15.— | 11.— | 2,50 |
-| 4.2 Supplément pour locaux plus grands | par 10 m<sup>2</sup> en plus ou fraction de ce nombre/<br>jour d’utilisa-tion effective | 3.— | 3.— | –.50 |
-| 5. Magasins éclairage compris |  |  |  |  |
-| 5.1 Magasins généraux |  |  |  |  |
-| 5.1.1 Local jusqu’à 30 m<sup>2</sup> | jour | 3.— | 3.— |  |
-| 5.1.2 Supplément pour locaux plus grands | par 10 m<sup>2</sup> en plus ou fraction de ce nombre/<br>jour | 1.— | 1.— |  |
-| 5.2 Magasins installés, avec raccordement ferroviaire, rampe de chargement, monte-charges et autres installations |  |  |  |  |
-| 5.2.1 Local jusqu’à 30 m<sup>2</sup> |  | 5.— | 5.— |  |
-| 5.2.2 Majoration pour locaux plus grands | 10 m<sup>2</sup> en plus ou fraction de ce nombre/<br>jour | 1.— | 1.— |  |
-| 6. Écuries |  |  |  |  |
-| 6.1 Indemnité forfaitaire Cette indemnité comprend toutes les prestations prévues au ch. 6.2. Lorsque les prestations sont partielles, les taux correspondant aux prestations non fournies sont déduits | cheval ou mulet et par jour | 3.— |  |  |
-| 6.2 Prestations spécifiques |  |  |  |  |
-| 6.2.1 Écuries | cheval ou mulet et par jour | 2,10 |  |  |
-| 6.2.2 Éclairage | cheval ou mulet et par jour | –.30 |  |  |
-| 6.2.3 Installation d’écurie | cheval ou mulet et par jour | –.60 |  |  |
-| 7. Ateliers éclairage et chauffage compris |  |  |  |  |
-| 7.1 Ateliers installés et équipés, utilisés par les artisans de la troupe | par place de travail effective et par jour de travail effectif: 12 francs |  |  |  |
-| 7.2 Utilisation de machines et d’outillage | selon les tarifs locaux |  |  |  |
-| 7.3 Utilisation du courant | selon les tarifs locaux |  |  |  |
+|  | Par | Locaux <br>dans<br><br><br><br><br>fr. | Chauffage <br>exclusivement pour les jours effectifs <br>de chauffage<br><br>fr. |
+|---|---|---|---|
+| 3. Bureaux, locaux de poste, locaux de travail, salles de théorie, salles de consultation, infirmerie [tab]éclairage et installations compris |  |  |  |
+| 3.1 Local | par m<sup>2</sup> et par jour | 0.75 | 14.80 |
+| 4. Locaux pour les rapports [tab](utilisation sporadique) éclairage compris |  |  |  |
+| 4.1. Local | par m<sup>2</sup> et par jour | 0.75 | 14.80 |
+| 5. Magasins [tab]éclairage compris |  |  |  |
+| 5.1 *Magasins généraux* |  |  |  |
+| 5.1.1 Local | par m<sup>2</sup> et par jour | 0.35 |  |
+| 6. Écuries |  |  |  |
+| 6.1 *Indemnité forfaitaire*[tab]Cette indemnité comprend toutes les prestations prévues au ch. 6.2. Lorsque les prestations sont partielles, les taux correspondant aux prestations non fournies sont déduits. | <br>par cheval ou mulet et par jour | <br><br>8.– |  |
+| 6.2 *Prestations spécifiques* |  |  |  |
+| 6.2.1 Écuries | par cheval ou mulet et par jour | 7.– |  |
+| 6.2.2 Éclairage | par cheval ou mulet et par jour | 0.30 |  |
+| 6.2.3 Installation d’écurie | par cheval ou mulet et par jour | 0.60 |  |
+| 6.2.4 Eau | par cheval ou mulet et par jour | 0.10 |  |
+| 7. Ateliers [tab]éclairage et chauffage compris |  |  |  |
+| 7.1 Ateliers installés et équipés, utilisés par les artisans de la troupe |  |  |  |
+| 7.2 Utilisation de machines et d’outillage |  |  |  |
+| 7.3 Consommation électrique |  |  |  |
 
-|  | Par | Locaux dans |  | Chauffage exclusivement pour les jours effectifs de chauffage |
+|  | Par | Motocycle <br>ou remorque <br>de voiture <br>tout terrain <br>fr. | Véhicule à moteur d’un poids total n’excédant pas 3,5 t fr. | Véhicule à <br>moteur d’un <br>poids total <br>excédant <br>3,5 t fr. |
 |---|---|---|---|---|
-|  |  | Hôtels et pensions<br> fr. | Bâtiments publics et privés fr. | <br><br> fr. |
-| **8.****Garages et places de stationnement pour véhicules à moteur**(lorsqu’il est indispensable de les abriter) |  |  |  |  |
+| 8. Garages et places de stationnement pour véhicules à moteur [tab](lorsqu’il est indispensable de les abriter) |  |  |  |  |
 | 8.1 Garage (éclairage, chauffage et utilisation de l’eau compris) |  |  |  |  |
-| – pendant les dix premières nuits | par véhicule et par nuit | 1,50 | 5.— | 7,50 |
-| – à partir de la onzième nuit | par véhicule et par nuit | –.75 | 2,50 | 3,75 |
-| 8.2 Place de stationnement | [tab]par jour |  |  |  |
-| – jusqu’à 1500 m<sup>2</sup> | 50.– |  |  |  |
-| – à partir de 1501 m<sup>2</sup> | 80.– |  |  |  |
+| – pendant les dix premiers jours | par véhicule <br>et par jour | 1.50 | 5.– | 7.50 |
+| – dès le onzième jour | par véhicule <br>et par jour | 0.75 | 2.50 | 3.75 |
+| 8.2 Place de stationnement | par jour |  |  |  |
+| – jusqu’à 499 m<sup>2</sup> | 20 fr. |  |  |  |
+| – de 500 à 999 m<sup>2</sup> | 50 fr. |  |  |  |
+| – de 1000 à 1499 m<sup>2</sup> | 80 fr. |  |  |  |
+| – de plus de 1500 m<sup>2</sup> | 110 fr. |  |  |  |
+
+|  | Par jour |
+|---|---|
+| 9. Surfaces pour instruction militaire |  |
+| – jusqu’à 499 m<sup>2</sup> | 30 fr. |
+| – de 500 à 999 m<sup>2</sup> | 60 fr. |
+| – de 1000 à 1499 m<sup>2</sup> | 90 fr. |
+| – de plus de 1500 m<sup>2</sup> | 120 fr. |
 
 [^1]: RS 510.10
-[^2]: RS 510.30
-[^3]: Nouvelle teneur selon le ch. I de l’O du 23 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 769).
-[^4]: Nouvelle teneur selon le ch. I de l’O du 25 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6009).
-[^5]: Nouvelle teneur selon le ch. III de l’O du 16 oct. 2019, en vigueur depuis le 1er déc. 2019 (RO 2019 3233).
-[^6]: [RO 1996 340 2752, 1997 2622 2779 ch. II 26, 1999 878 3532, 2000 2976, 2001 2706, 2002 4201, 2003 4007, 2004 3197, 2006 4269, 2008 4871, 2009 4291 app. ch. 2, 2011 5227 ch. I 4.3, 2014 771 ch. I 4.3]
-[^7]: [RO 1996 388, 1997 2623, 1999 882, 2000 67 2978, 2001 2708, 2002 4203, 2003 4059, 2004 3515 5295, 2009 5557, 2010 4923, 2011 5015, 2014 775 art. 47]
+[^2]: Nouvelle teneur selon le ch. I de l’O du 1er avr. 2026, en vigueur depuis le 1er juin 2026 (RO 2026 171).
+[^3]: Introduit par le ch. I de l’O du 1er avr. 2026, en vigueur depuis le 1er juin 2026 (RO 2026 171).
+[^4]: Introduit par le ch. I de l’O du 1er avr. 2026, en vigueur depuis le 1er juin 2026 (RO 2026 171).
+[^5]: Introduit par le ch. I de l’O du 1er avr. 2026, en vigueur depuis le 1er juin 2026 (RO 2026 171).
+[^6]: Introduit par le ch. I de l’O du 1er avr. 2026, en vigueur depuis le 1er juin 2026 (RO 2026 171).
+[^7]: Introduit par le ch. I de l’O du 1er avr. 2026, en vigueur depuis le 1er juin 2026 (RO 2026 171).
+[^8]: Nouvelle teneur selon le ch. I de l’O du 1er avr. 2026, en vigueur depuis le 1er juin 2026 (RO 2026 171).
+[^9]: Nouvelle teneur selon le ch. I de l’O du 1er avr. 2026, en vigueur depuis le 1er juin 2026 (RO 2026 171).
+[^10]: Abrogé par le ch. I de l’O du 1er avr. 2026, avec effet au 1er juin 2026 (RO 2026 171).
+[^11]: Nouvelle teneur selon le ch. I de l’O du 1er avr. 2026, en vigueur depuis le 1er juin 2026 (RO 2026 171).
+[^12]: Nouvelle teneur selon le ch. I de l’O du 1er avr. 2026, en vigueur depuis le 1er juin 2026 (RO 2026 171).
+[^13]: Introduit par le ch. I de l’O du 1er avr. 2026, en vigueur depuis le 1er juin 2026 (RO 2026 171).
+[^14]: Nouvelle teneur selon le ch. I de l’O du 23 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 769).
+[^15]: Introduit par le ch. I de l’O du 1er avr. 2026, en vigueur depuis le 1er juin 2026 (RO 2026 171).
+[^16]: Anciennement al.1
+[^17]: Abrogé par le ch. I de l’O du 1er avr. 2026, avec effet au 1er juin 2026 (RO 2026 171).
+[^18]: Introduit par le ch. I de l’O du 1er avr. 2026, en vigueur depuis le 1er juin 2026 (RO 2026 171).
+[^19]: Nouvelle teneur selon le ch. I de l’O du 1er avr. 2026, en vigueur depuis le 1er juin 2026 (RO 2026 171).
+[^20]: Abrogé par le ch. I de l’O du 1er avr. 2026, avec effet au 1er juin 2026 (RO 2026 171).
+[^21]: Nouvelle teneur selon le ch. I de l’O du 1er avr. 2026, en vigueur depuis le 1er juin 2026 (RO 2026 171).
+[^22]: Nouvelle teneur selon le ch. I de l’O du 1er avr. 2026, en vigueur depuis le 1er juin 2026 (RO 2026 171).
+[^23]: Nouvelle teneur selon le ch. I de l’O du 1er avr. 2026, en vigueur depuis le 1er juin 2026 (RO 2026 171).
+[^24]: Nouvelle teneur selon le ch. I de l’O du 1er avr. 2026, en vigueur depuis le 1er juin 2026 (RO 2026 171).
+[^25]: Introduit par le ch. I de l’O du 1er avr. 2026, en vigueur depuis le 1er juin 2026 (RO 2026 171).
+[^26]: Introduit par le ch. I de l’O du 1er avr. 2026, en vigueur depuis le 1er juin 2026 (RO 2026 171).
+[^27]: Introduit par le ch. I de l’O du 1er avr. 2026, en vigueur depuis le 1er juin 2026 (RO 2026 171).
+[^28]: Introduit par le ch. I de l’O du 1er avr. 2026, en vigueur depuis le 1er juin 2026 (RO 2026 171).
+[^29]: Nouvelle teneur selon le ch. I de l’O du 1er avr. 2026, en vigueur depuis le 1er juin 2026 (RO 2026 171).
+[^30]: Nouvelle teneur selon le ch. I de l’O du 1er avr. 2026, en vigueur depuis le 1er juin 2026 (RO 2026 171).
+[^31]: Abrogé par le ch. I de l’O du 1er avr. 2026, avec effet au 1er juin 2026 (RO 2026 171).
+[^32]: Nouvelle teneur selon le ch. I de l’O du 1er avr. 2026, en vigueur depuis le 1er juin 2026 (RO 2026 171).
+[^33]: Nouvelle teneur selon le ch. I de l’O du 1er avr. 2026, en vigueur depuis le 1er juin 2026 (RO 2026 171).
+[^34]: Abrogés par le ch. I de l’O du 1er avr. 2026, avec effet au 1er juin 2026 (RO 2026 171).
+[^35]: Nouvelle teneur selon le ch. I de l’O du 1er avr. 2026, en vigueur depuis le 1er juin 2026 (RO 2026 171).
+[^36]: Introduit par le ch. I de l’O du 1er avr. 2026, en vigueur depuis le 1er juin 2026 (RO 2026 171).
+[^37]: Nouvelle teneur selon le ch. I de l’O du 1er avr. 2026, en vigueur depuis le 1er juin 2026 (RO 2026 171).
+[^38]: Nouvelle teneur selon le ch. III de l’O du 16 oct. 2019, en vigueur depuis le 1er déc. 2019 (RO 2019 3233).
+[^39]: Nouvelle teneur selon le ch. I de l’O du 1er avr. 2026, en vigueur depuis le 1er juin 2026 (RO 2026 171).
+[^40]: Abrogés par le ch. I de l’O du 1er avr. 2026, avec effet au 1er juin 2026 (RO 2026 171).
+[^41]: Nouvelle teneur selon le ch. I de l’O du 1er avr. 2026, en vigueur depuis le 1er juin 2026 (RO 2026 171).
+[^42]: Introduit par le ch. I de l’O du 1er avr. 2026, en vigueur depuis le 1er juin 2026 (RO 2026 171).
+[^43]: Introduit par le ch. I de l’O du 1er avr. 2026, en vigueur depuis le 1er juin 2026 (RO 2026 171).
+[^44]: Introduit par le ch. I de l’O du 1er avr. 2026, en vigueur depuis le 1er juin 2026 (RO 2026 171).
+[^45]: Introduit par le ch. I de l’O du 1er avr. 2026, en vigueur depuis le 1er juin 2026 (RO 2026 171).
+[^46]: Introduit par le ch. I de l’O du 1er avr. 2026, en vigueur depuis le 1er juin 2026 (RO 2026 171).
+[^47]: [RO 1996 340 2752, 1997 2622 2779 ch. II 26, 1999 878 3532, 2000 2976, 2001 2706, 2002 4201, 2003 4007, 2004 3197, 2006 4269, 2008 4871, 2009 4291 app. ch. 2, 2011 5227 ch. I 4.3, 2014 771 ch. I 4.3]
+[^48]: [RO 1996 388, 1997 2623, 1999 882, 2000 67 2978, 2001 2708, 2002 4203, 2003 4059, 2004 3515 5295, 2009 5557, 2010 4923, 2011 5015, 2014 775 art. 47]
