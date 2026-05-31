@@ -3,429 +3,222 @@ jurisdiction: "VD"
 number: "340.95.4"
 title: "RÈGLEMENT concordataire sur l'exécution des peines sous la forme du travail d'intérêt général"
 lang: "fr"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/260081/fr"
+version: "2026-06-01"
+source: "https://prestations.vd.ch/pub/blv-publication/actes/consolide/340.95.4?id=5e2be99a-ef9f-473d-8bdb-b8cf5e860056"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24363"
-format: "pdf"
+format: "portal-html"
 ---
 
-Entrée en vigueur dès le 01.01.2018 jusqu'au 31.05.2026 (Actuelle)
-Document généré le : 01.05.2026
-
 RÈGLEMENT
-340.95.4
-concordataire sur l'exécution des peines sous la forme du
-travail d'intérêt général
+
+concordataire sur l'exécution des peines sous la forme du travail d'intérêt général
+
 (RTIG)
+
 du 20 décembre 2017
+
 (LA CONFERENCE LATINE DES CHEFS DES DEPARTEMENTS DE JUSTICE ET POLICE (CLDJP))
-La Conférence latine des autorités cantonales compétentes en matière d'exécution des peines
-et des mesures (la Conférence)
-vu les articles 75, 79a, 96, 372 al. 3, 375, 379 et 380 du Code pénal suisse
-du 21 décembre 1937 (CP) [RS 311.0][A]
-vu l'ordonnance du 19 septembre 2006 relative au code pénal suisse et au code pénal militaire
-(O-CP-CPM) [RS 311.01][B]
-vu les articles 1eret 4 du concordat du 10 avril 2006 sur l'exécution des peines privatives de
-liberté et des mesures concernant les adultes et les jeunes adultes dans les cantons latins
-(Concordat latin sur la détention pénale des adultes)[C]
-Sur les propositions de la Commission latine de probation, du 8 mars 2017, et de la
-Commission concordataire latine, du 9 mars 2017,
+
+La Conférence latine des autorités cantonales compétentes en matière d'exécution des peines et des mesures (la Conférence)
+
+vu les articles 75, 79a, 96, 372 al. 3, 375, 379 et 380 du Code pénal suisse du 21 décembre 1937 (CP) [RS 311.0][^1]
+
+vu l'ordonnance du 19 septembre 2006 relative au code pénal suisse et au code pénal militaire (O-CP-CPM) [RS 311.01][^2]
+
+vu les articles 1<sup>er</sup>et 4 du concordat du 10 avril 2006 sur l'exécution des peines privatives de liberté et des mesures concernant les adultes et les jeunes adultes dans les cantons latins (Concordat latin sur la détention pénale des adultes)[^3]
+
+Sur les propositions de la Commission latine de probation, du 8 mars 2017, et de la Commission concordataire latine, du 9 mars 2017,
+
 arrête
-[A] Code pénal suisse du 21.12.1937, RS 311.0
-[B] Ordonnance du 19.09.2006 relative au code pénal et au code pénal militaire (RS 311.01)
-[C] Concordat du 10.04.2006 sur l'exécution des peines privatives de liberté et des mesures
 
-concernant les adultes et les jeunes adultes dans les cantons latins (BLV 340.93)
+# Chapitre I Principes
 
-Chapitre I
-Art. 1
+###### Art. 1 Types de sanctions
 
-Principes
-Types de sanctions
+<sup>1</sup> Les conditions d'octroi du travail d'intérêt général (TIG) sont définies par l'article 79a CP[^1] .
 
-1 Les conditions d'octroi du travail d'intérêt général (TIG) sont définies par l'article 79a CP[A] .
-2 Le TIG est admissible pour les peines privatives de liberté, les amendes [Le TIG n'entre pas en ligne de
+<sup>2</sup> Le TIG est admissible pour les peines privatives de liberté, les amendes [Le TIG n'entre pas en ligne de compte pour les amendes d'ordre. Si la personne condamnée ne paie pas l'amende d'ordre immédiatement ou dans le délai prescrit, elle fait l'objet d'une procédure pénale ordinaire. L'amende d'ordre infligée dans la procédure pénale ordinaire demeure réservée (voir les art. 6 et 14 de la loi du 18.03.2016 sur les amendes d'ordre[^4])]et les peines pécuniaires.
 
-compte pour les amendes d'ordre. Si la personne condamnée ne paie pas l'amende d'ordre
-immédiatement ou dans le délai prescrit, elle fait l'objet d'une procédure pénale ordinaire. L'amende
-d'ordre infligée dans la procédure pénale ordinaire demeure réservée (voir les art. 6 et 14 de la loi
-du 18.03.2016 sur les amendes d'ordre[D])]et les peines pécuniaires.
+<sup>3</sup> Le TIG n'est pas admis si l'amende ou la peine pécuniaire n'a pas été payée et que l'exécution d'une peine privative de liberté de substitution [Voir art. 79a al. 2 CP. Cette exclusion est valable également si des peines privatives de liberté de substitution doivent être exécutées en même temps que des peines privatives de liberté] a été ordonnée.
 
-1
+###### Art. 2 Description
 
-3 Le TIG n'est pas admis si l'amende ou la peine pécuniaire n'a pas été payée et que l'exécution d'une
+<sup>1</sup> Le TIG doit être accompli au profit d'institutions sociales, d'oeuvres d'utilité publique ou de personnes dans le besoin.
 
-peine privative de liberté de substitution [Voir art. 79a al. 2 CP. Cette exclusion est valable également si
-des peines privatives de liberté de substitution doivent être exécutées en même temps que des peines
-privatives de liberté] a été ordonnée.
-[A] Code pénal suisse du 21.12.1937, RS 311.0
-[D] Loi fédérale du 18.03.2016 sur les amendes d'ordre (RS 314.1)
+<sup>2</sup> Le condamné exécute son TIG durant son temps libre.
 
-Art. 2
+<sup>3</sup> Il n'est pas rémunéré.
 
-Description
+###### Art. 3 Calcul des heures
 
-1 Le TIG doit être accompli au profit d'institutions sociales, d'oeuvres d'utilité publique ou de personnes
+<sup>1</sup> Quatre heures de TIG accomplies correspondent à un jour de peine privative de liberté, un jour-amende de peine pécuniaire ou un jour de peine privative de liberté de substitution en cas de contravention [Le travail d'intérêt général pourra également venir se substituer à une amende pour contravention. Il n'est pas question, par contre, qu'un condamné puisse demander à exécuter sous cette forme une peine privative de liberté de substitution qu'il doit purger parce qu'il n'a pas payé une peine pécuniaire ou une amende (cf. Message, FF 2012, p. 4410)].
 
-dans le besoin.
+<sup>2</sup> Si la peine est prononcée en mois, un mois équivaut à trente jours, soit 120 heures.
 
-2 Le condamné exécute son TIG durant son temps libre.
-3 Il n'est pas rémunéré.
+# Chapitre II Conditions d'application
 
-Art. 3
+###### Art. 4 Conditions temporelles
 
-Calcul des heures
+<sup>1</sup> Le TIG est admissible à condition que la peine prononcée ou la durée totale des peines exécutables simultanément:
 
-1 Quatre heures de TIG accomplies correspondent à un jour de peine privative de liberté, un jour-
+- a. soit inférieure ou égale à 6 mois ; la détention provisoire ou pour des motifs de sûreté n'est pas prise en compte dans le calcul (principe brut) [Le principe brut signifie que l'examen des conditions temporelles se fonde sur la durée de la peine prononcée, sans imputation de la détention déjà effectuée], ou
+- b. soit supérieure à 6 mois mais que, compte tenu de la détention provisoire ou pour des motifs de sûreté, 6 mois au maximum restent à exéctuer (principe net) [Le principe net signifie que l'examen des conditions temporelles se fonde sur la durée de la peine prononcée, avec imputation de la détention déjà effectuée].
 
-amende de peine pécuniaire ou un jour de peine privative de liberté de substitution en cas de
-contravention [Le travail d'intérêt général pourra également venir se substituer à une amende pour
-contravention. Il n'est pas question, par contre, qu'un condamné puisse demander à exécuter sous
-cette forme une peine privative de liberté de substitution qu'il doit purger parce qu'il n'a pas payé une
-peine pécuniaire ou une amende (cf. Message, FF 2012, p. 4410)].
-2 Si la peine est prononcée en mois, un mois équivaut à trente jours, soit 120 heures.
+<sup>2</sup> Pour les peines avec sursis partiel, la partie ferme est déterminante pour l'application de l'alinéa 1.
 
-Chapitre II
-Art. 4
+###### Art. 5 Solde de peines
 
-Conditions d'application
+<sup>1</sup> Si un ou plusieurs soldes de peines doivent être exécutés après révocation de la libération conditionnelle, les éléments suivants sont déterminants pour le calcul de la durée de la peine:
 
-Conditions temporelles
+le solde de la peine, si le juge n'a pas fixé de peine d'ensemble dans une nouvelle affaire:
 
-1 Le TIG est admissible à condition que la peine prononcée ou la durée totale des peines exécutables
+la peine d'ensemble, si le juge a fixé une peine d'ensemble dans une nouvelle affaire.
 
-simultanément:
-a.
+###### Art. 6 Conditions personnelles[^5]
 
-soit inférieure ou égale à 6 mois ; la détention provisoire ou pour des motifs de sûreté n'est pas prise
-en compte dans le calcul (principe brut) [Le principe brut signifie que l'examen des conditions
-temporelles se fonde sur la durée de la peine prononcée, sans imputation de la détention déjà
-effectuée], ou
+<sup>1</sup> Les conditions suivantes doivent être remplies pour bénéficier du TIG:
 
-b.
+- a. une demande de la personne condamnée ;
+- b. pas de crainte qu'elle ne s'enfuie ;
+- c. pas de crainte qu'elle ne commette d'autres infractions ;
+- d. ...
+- e. ...
+- f. l'autorisation de la personne condamnée de communiquer à l'employeur [Est un employeur au sens du présent règlement toute institution ou personne auprès de laquelle une personne condamnée exécute un TIG] l'infraction qui a conduit à la sanction ;
+- g. des garanties quant au respect des conditions-cadre posées par l'autorité d'exécution et par l'entreprise d'engagement.
 
-soit supérieure à 6 mois mais que, compte tenu de la détention provisoire ou pour des motifs de
-sûreté, 6 mois au maximum restent à exéctuer (principe net) [Le principe net signifie que l'examen
-des conditions temporelles se fonde sur la durée de la peine prononcée, avec imputation de la
-détention déjà effectuée].
+# Chapitre III Procédure
 
-2 Pour les peines avec sursis partiel, la partie ferme est déterminante pour l'application de l'alinéa 1.
+###### Art. 7 Tâches de l'autorité[^6]
 
-Art. 5
+<sup>1</sup> L'autorité d'exécution:
 
-Solde de peines
+- a. informe la personne condamnée des modalités de cette forme d'exécution;
+- b. impartit à la personne condamnée un délai pour le dépôt d'une demande relative à cette forme particulière d'exécution ;
+- c. examine la demande de la personne condamnée et les pièces jointes ;
+- d. contacte, si nécessaire, toutes les autorités compétentes, notamment en matière de droit des étrangers, en vue de s'assurer de la compatibilité de cette forme d'exécution avec la situation personnelle de la personne condamnée ;
+- e. statue sur la demande et, en cas d'acceptation, fixe le lieu et le début de l'exécution, ainsi que les conditions auxquelles elle est soumise.
 
-1 Si un ou plusieurs soldes de peines doivent être exécutés après révocation de la libération
+###### Art. 8 Obligation de la personne condamnée
 
-conditionnelle, les éléments suivants sont déterminants pour le calcul de la durée de la peine:
-2
+<sup>1</sup> La personne condamnée doit fournir, sur requête de l'autorité d'exécution, tous documents et toutes informations utiles à l'appui de sa demande.
 
-a. le solde de la peine, si le juge n'a pas fixé de peine d'ensemble dans une nouvelle affaire:
-b. la peine d'ensemble, si le juge a fixé une peine d'ensemble dans une nouvelle affaire.
+<sup>2</sup> En particulier, la personne condamnée de nationalité étrangère remet une attestation de son droit de séjour en Suisse.
 
-Art. 6
+###### Art. 9 Autre forme d'exécution
 
-Conditions personnelles
+<sup>1</sup> Si la personne condamnée ne remplit pas les conditions requises pour bénéficier de cette forme particulière d'exécution, l'autorité peut lui accorder un délai pour solliciter une autre forme d'exécution.
 
-1 Les conditions suivantes doivent être remplies pour bénéficier du TIG:
+<sup>2</sup> Cette possibilité est exclue en cas d'abus, de non-respect de l'obligation de coopérer et de communiquer, de non-observation des délais, de remise de documents incomplets, ainsi qu'en présence de circonstances qui excluent d'emblée une forme d'exécution alternative.
 
-a.
+# Chapitre IV Mise en oeuvre
 
-une demande de la personne condamnée ;
+###### Art. 10 Autorisation
 
-b.
+<sup>1</sup> L'autorisation du TIG, respectivement la convention entre l'autorité d'exécution, la personne condamnée et l'employeur règlent notamment:
 
-pas de crainte qu'elle ne s'enfuie ;
+- a. la nature et la durée du TIG ;
+- b. le plan d'engagement du TIG, avec le début de l'engagement et le temps de travail ;
+- c. la surveillance du TIG, la communication du non-respect de l'obligation de travailler et l'annonce de la fin de l'engagement.
 
-c.
+<sup>2</sup> La personne condamnée effectue huit heures de travail d'intérêt général par semaine au minimum.
 
-pas de crainte qu'elle ne commette d'autres infractions ;
+<sup>3</sup> La durée des déplacements et le temps des repas ne sont pas pris en compte dans le calcul des heures d'exécution du TIG.
 
-d.
+###### Art. 11 Obligations de la personne condamnée
 
-une autorisation de séjour en suisse ;
+<sup>1</sup> Si la personne condamnée constate qu'elle ne pourra pas respecter les conditions fixées, elle doit en faire part sans délai à l'autorité compétente.
 
-e.
+<sup>2</sup> Par ailleurs, elle informe immédiatement l'autorité compétente de toute modification dans sa situation personnelle.
 
-pas d'expulsion en vertu des art. 66a et 66abis CP[A] ;
+###### Art. 12 Contrôles
 
-f.
+<sup>1</sup> Durant l'exécution du TIG, l'autorité veille à ce que la personne condamnée exécute effectivement son activité.
 
-l'autorisation de la personne condamnée de communiquer à l'employeur [Est un employeur au sens
-du présent règlement toute institution ou personne auprès de laquelle une personne condamnée
-exécute un TIG] l'infraction qui a conduit à la sanction ;
+<sup>2</sup> A ce titre, elle prend toutes les mesures qui lui apparaissent utiles. En particulier, elle peut, en tout temps et notamment, se rendre sur le lieu d'activité du condamné.
 
-g.
+<sup>3</sup> L'autorité peut déléguer sa compétence à une autre autorité.
 
-des garanties quant au respect des conditions-cadre posées par l'autorité d'exécution et par
-l'entreprise d'engagement.
-[A] Code pénal suisse du 21.12.1937, RS 311.0
+# Chapitre V Changement des conditions d'admission après octroi de l'autorisation ou pendant l'exécution
 
-Chapitre III
-Art. 7
+###### Art. 13 Extinction de conditions[^7]
 
-Procédure
+<sup>1</sup> Le cumul d'une peine privative de liberté de substitution pour amende ou peine pécuniaire pendant l'exécution du TIG implique en règle générale l'interruption du TIG.
 
-Tâches de l'autorité
+<sup>2</sup> Si la personne condamnée ne remplit plus les conditions fixées aux art. 4, 5 et 6 ou si elle y renonce, le TIG est interrompu. Le solde de peine privative de liberté est exécuté sous la forme ordinaire ou sous celle de la semi-détention, si elle en remplit les conditions. Le cas échéant, la peine pécuniaire ou l'amende est recouvrée.
 
-1 L'autorité d'exécution:
+# Chapitre VI Violation des règles / non-respect du plan d'exécution
 
-a.
+###### Art. 14 Avertissement
 
-informe la personne condamnée des modalités de cette forme d'exécution;
+<sup>1</sup> L'autorité dont le condamné dépend peut adresser un avertissement au condamné qui ne respecte pas les conditions inhérentes au TIG ou si, de toute autre manière, il trompe la confiance mise en lui, notamment s'il:
 
-b.
+- a. n'effectue pas le travail dans les délais ;
+- b. possède ou consomme des produits stupéfiants ;
+- c. ne respecte pas une obligation qui lui a été faite.
 
-impartit à la personne condamnée un délai pour le dépôt d'une demande relative à cette
-forme particulière d'exécution ;
+###### Art. 15 Révocation du régime
 
-c.
+<sup>1</sup> Si, en dépit d'un avertissement formel, le condamné persiste dans son comportement, l'autorité dont il dépend peut révoquer le TIG et ordonner, avec effet immédiat, l'exécution du solde de peine en régime ordinaire ou sous la forme de la semi-détention, s'il en remplit les conditions. Le cas échéant, la peine pécuniaire ou l'amende est recouvrée.
 
-examine la demande de la personne condamnée et les pièces jointes ;
+<sup>2</sup> Dans les cas graves, la révocation peut être ordonnée sans avertissement préalable.
 
-d.
+###### Art. 16 suspension provisoire
 
-statue sur la demande et, en cas d'acceptation, fixe le lieu et le début de l'exécution, ainsi que les
-conditions auxquelles elle est soumise.
+<sup>1</sup> L'autorité compétente peut, pour des motifs graves ou à titre de mesure conservatoire, suspendre provisoirement le TIG.
 
-Art. 8
+<sup>2</sup> En cas de solde de peine privative de liberté, l'exécution se poursuit alors immédiatement en régime ordinaire.
 
-Obligation de la personne condamnée
+<sup>3</sup> Une décision au fond est rendue dans les 10 jours.
 
-1 La personne condamnée doit fournir, sur requête de l'autorité d'exécution, tous documents et toutes
+###### Art. 17 Enquête pénale
 
-informations utiles à l'appui de sa demande.
+<sup>1</sup> Si une enquête pénale est ouverte à l'encontre de la personne condamnée, l'exécution du TIG peut être suspendue ou révoquée.
 
-2 En particulier, la personne condamnée de nationalité étrangère remet une attestation de son droit de
+###### Art. 18 Imputation en cas de plusieurs peines
 
-séjour en Suisse.
+<sup>1</sup> Lorsque plusieurs peines doivent être purgées, le TIG effectué est en principe imputé sur les peines qui se prescrivent en premier.
 
-3
+# Chapitre VII Imputation de paiements partiels
 
-Art. 9
+###### Art. 19 Modalités
 
-Autre forme d'exécution
+<sup>1</sup> Les paiements d'amendes et de peines pécuniaires sont imputés selon la volonté déclarée de la personne condamnée. A défaut d'une déclaration, l'autorité choisit la solution la plus favorable pour la personne condamnée.
 
-1 Si la personne condamnée ne remplit pas les conditions requises pour bénéficier de cette
+<sup>2</sup> Une dérogation à cette règle est possible si la prescription est proche. Le cas échéant, l'imputation se fait sur les amendes ou peines pécuniaires qui se prescrivent en premier.
 
-forme particulière d'exécution, l'autorité peut lui accorder un délai pour solliciter une autre
-forme d'exécution.
+# Chapitre VIII Participation aux frais d'exécution
 
-2 Cette possibilité est exclue en cas d'abus, de non-respect de l'obligation de coopérer et de
+###### Art. 20 Principe
 
-communiquer, de non-observation des délais, de remise de documents incomplets, ainsi qu'en
-présence de circonstances qui excluent d'emblée une forme d'exécution alternative.
+<sup>1</sup> La personne condamnée assume elle-même les frais liés à l'accomplissement du TIG, notamment les frais de déplacement entre le domicile et le lieu de travail et les frais des repas.
 
-Chapitre IV
-Art. 10
+# Chapitre IX Libération conditionnelle
 
-Mise en oeuvre
+###### Art. 21 Principe
 
-Autorisation
+<sup>1</sup> La personne qui effectue un TIG comme alternative à une peine privative de liberté peut bénéficier d'une libération conditionnelle selon les dispositions relatives à la libération conditionnelle de l'exécution ordinaire, avec les particularités suivantes:
 
-1 L'autorisation du TIG, respectivement la convention entre l'autorité d'exécution, la personne
+- a. les données de l'exécution sont calculées sur la base des heures de travail effectuées, converties en jours d'exécution ;
+- b. le rapport de la direction de l'établissement est remplacé par la grille de contrôle des heures de travail et, le cas échéant, l'appréciation de la qualité du travail.
 
-condamnée et l'employeur règlent notamment:
-a.
+<sup>2</sup> Les règles de la libération conditionnelle ne s'appliquent pas à un TIG ou à la partie du TIG effectué comme alternative au paiement d'une amende ou d'une peine pécuniaire.
 
-la nature et la durée du TIG ;
+# Chapitre X Dispositions finales
 
-b.
+###### Art. 22 Entrée en vigueur
 
-le plan d'engagement du TIG, avec le début de l'engagement et le temps de travail ;
+<sup>1</sup> Le présent règlement entre en vigueur le 1er janvier 2018.
 
-c.
+<sup>2</sup> La Conférence invite les gouvernements des cantons de la Suisse latine à adapter leurs réglementations cantonales relatives à l'exécution d'une peine sous forme de travail d'intérêt général.
 
-la surveillance du TIG, la communication du non-respect de l'obligation de travailler et l'annonce de la
-fin de l'engagement.
+<sup>3</sup> Le présent règlement est également applicable aux peines qui ont été prononcées avant son entrée en vigueur, mais dont l'exécution n'a pas encore débuté.
 
-2 La personne condamnée effectue huit heures de travail d'intérêt général par semaine au minimum.
-3 La durée des déplacements et le temps des repas ne sont pas pris en compte dans le calcul des
+<sup>4</sup> Il est publié sur le site internet de la Conférence et par chaque canton selon la procédure qui lui est propre.
 
-heures d'exécution du TIG.
-
-Art. 11
-
-Obligations de la personne condamnée
-
-1 Si la personne condamnée constate qu'elle ne pourra pas respecter les conditions fixées, elle doit en
-
-faire part sans délai à l'autorité compétente.
-
-2 Par ailleurs, elle informe immédiatement l'autorité compétente de toute modification dans sa
-
-situation personnelle.
-
-Art. 12
-
-Contrôles
-
-1 Durant l'exécution du TIG, l'autorité veille à ce que la personne condamnée exécute effectivement son
-
-activité.
-
-2 A ce titre, elle prend toutes les mesures qui lui apparaissent utiles. En particulier, elle peut, en tout
-
-temps et notamment, se rendre sur le lieu d'activité du condamné.
-3 L'autorité peut déléguer sa compétence à une autre autorité.
-
-4
-
-Chapitre V
-Art. 13
-
-Changement des conditions d'admission après octroi de
-l'autorisation ou pendant l'exécution
-
-Extinction de conditions
-
-1 Le cumul d'une peine privative de liberté de substitution pour amende ou peine pécuniaire pendant
-
-l'exécution du TIG implique en règle générale l'interruption du TIG.
-
-2 Si la personne condamnée ne remplit plus les conditions personnelles pour le TIG ou si elle y renonce,
-
-celui-ci est interrompu. Le solde de peine privative de liberté est exécuté sous la forme ordinaire ou
-sous celle de la semi-détention, si elle en remplit les conditions. Le cas échéant, la peine pécuniaire ou
-l'amende est recouvrée.
-
-Chapitre VI
-Art. 14
-
-Violation des règles / non-respect du plan d'exécution
-
-Avertissement
-
-1 L'autorité dont le condamné dépend peut adresser un avertissement au condamné qui ne respecte
-
-pas les conditions inhérentes au TIG ou si, de toute autre manière, il trompe la confiance mise en lui,
-notamment s'il:
-a.
-
-n'effectue pas le travail dans les délais ;
-
-b.
-
-possède ou consomme des produits stupéfiants ;
-
-c.
-
-ne respecte pas une obligation qui lui a été faite.
-
-Art. 15
-
-Révocation du régime
-
-1 Si, en dépit d'un avertissement formel, le condamné persiste dans son comportement, l'autorité dont il
-
-dépend peut révoquer le TIG et ordonner, avec effet immédiat, l'exécution du solde de peine en
-régime ordinaire ou sous la forme de la semi-détention, s'il en remplit les conditions. Le cas échéant, la
-peine pécuniaire ou l'amende est recouvrée.
-2 Dans les cas graves, la révocation peut être ordonnée sans avertissement préalable.
-
-Art. 16
-
-suspension provisoire
-
-1 L'autorité compétente peut, pour des motifs graves ou à titre de mesure conservatoire, suspendre
-
-provisoirement le TIG.
-
-2 En cas de solde de peine privative de liberté, l'exécution se poursuit alors immédiatement en
-
-régime ordinaire.
-
-3 Une décision au fond est rendue dans les 10 jours.
-
-Art. 17
-
-Enquête pénale
-
-1 Si une enquête pénale est ouverte à l'encontre de la personne condamnée, l'exécution du TIG peut être
-
-suspendue ou révoquée.
-
-5
-
-Art. 18
-
-Imputation en cas de plusieurs peines
-
-1 Lorsque plusieurs peines doivent être purgées, le TIG effectué est en principe imputé sur les peines
-
-qui se prescrivent en premier.
-
-Chapitre VII
-Art. 19
-
-Imputation de paiements partiels
-
-Modalités
-
-1 Les paiements d'amendes et de peines pécuniaires sont imputés selon la volonté déclarée de la
-
-personne condamnée. A défaut d'une déclaration, l'autorité choisit la solution la plus favorable pour la
-personne condamnée.
-2 Une dérogation à cette règle est possible si la prescription est proche. Le cas échéant, l'imputation se
-
-fait sur les amendes ou peines pécuniaires qui se prescrivent en premier.
-
-Chapitre VIII
-Art. 20
-
-Participation aux frais d'exécution
-
-Principe
-
-1 La personne condamnée assume elle-même les frais liés à l'accomplissement du TIG, notamment les
-
-frais de déplacement entre le domicile et le lieu de travail et les frais des repas.
-
-Chapitre IX
-Art. 21
-
-Libération conditionnelle
-
-Principe
-
-1 La personne qui effectue un TIG comme alternative à une peine privative de liberté peut bénéficier
-
-d'une libération conditionnelle selon les dispositions relatives à la libération conditionnelle de
-l'exécution ordinaire, avec les particularités suivantes:
-a.
-
-les données de l'exécution sont calculées sur la base des heures de travail effectuées, converties en
-jours d'exécution ;
-
-b.
-
-le rapport de la direction de l'établissement est remplacé par la grille de contrôle des heures de
-travail et, le cas échéant, l'appréciation de la qualité du travail.
-
-2 Les règles de la libération conditionnelle ne s'appliquent pas à un TIG ou à la partie du TIG effectué
-
-comme alternative au paiement d'une amende ou d'une peine pécuniaire.
-
-Chapitre X
-Art. 22
-
-Dispositions finales
-
-Entrée en vigueur
-
-1 Le présent règlement entre en vigueur le 1er janvier 2018.
-2 La Conférence invite les gouvernements des cantons de la Suisse latine à adapter leurs
-
-réglementations cantonales relatives à l'exécution d'une peine sous forme de travail d'intérêt général.
-
-6
-
-3 Le présent règlement est également applicable aux peines qui ont été prononcées avant son entrée
-
-en vigueur, mais dont l'exécution n'a pas encore débuté.
-
-4 Il est publié sur le site internet de la Conférence et par chaque canton selon la procédure qui lui est
-
-propre.
-
-7
+[^1]: Code pénal suisse du 21.12.1937, RS 311.0
+[^2]: Ordonnance du 19.09.2006 relative au code pénal et au code pénal militaire (RS 311.01)
+[^3]: Concordat du 10.04.2006 sur l'exécution des peines privatives de liberté et des mesures concernant les adultes et les jeunes adultes dans les cantons latins (BLV 340.93)
+[^4]: Loi fédérale du 18.03.2016 sur les amendes d'ordre (RS 314.1)
+[^5]: Historique: Modif. 1 du 22.04.2026 (Abrogation Al. 1, d-e; entrée en vigueur au 01.06.2026)
+[^6]: Historique: Modif. 1 du 22.04.2026 (Modification Al. 1, d; entrée en vigueur au 01.06.2026; Introduction Al. 1, e; entrée en vigueur au 01.06.2026)
+[^7]: Historique: Modif. 1 du 22.04.2026 (Modification Al. 2; entrée en vigueur au 01.06.2026)
