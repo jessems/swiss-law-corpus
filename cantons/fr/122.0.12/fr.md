@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.0.12"
 title: "Verordnung über die Zuständigkeitsbereiche der Direktionen des Staatsrats und der Staatskanzlei"
 lang: "fr"
-version: "2025-02-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/122.0.12/versions/8121/show_as_json"
+version: "2026-06-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/122.0.12/versions/8605/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4371"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Ordonnance fixant les attributions des Directions du Conseil d'Etat et de la Cha
 
 (OADir)
 
-du 12.03.2002 (version entrée en vigueur le 01.02.2025)
+du 12.03.2002 (version entrée en vigueur le 01.06.2026)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -222,7 +222,7 @@ et les autres tâches placées dans sa compétence.
 - d) les publications officielles;
 - e) le service des langues;
 - f) la coordination des relations extérieures;
-- g) les achats de matériel et les imprimés;
+- g) la commande et l'exécution de travaux d'impression, de reproduction et d'édition;
 - h) les élections et votations;
 - i) les légalisations;
 - j) le protocole et l'organisation des manifestations officielles;
@@ -315,6 +315,7 @@ et les autres tâches placées dans sa compétence.
 | 06.07.2023 | Art. 3 al. 1, r) | introduit | 01.08.2023 | 2023_062 |
 | 20.02.2024 | Art. 7 al. 1, k) | modifié | 01.03.2024 | 2024_016 |
 | 07.01.2025 | Art. 5 al. 1, p) | introduit | 01.02.2025 | 2025_003 |
+| 26.05.2026 | Art. 9 al. 1, g) | modifié | 01.06.2026 | 2026_039 |
 
 # Tableau des modifications – Par article
 
@@ -377,4 +378,5 @@ et les autres tâches placées dans sa compétence.
 | Art. 9 | modifié | 07.12.2015 | 01.01.2016 | 2015_134 |
 | Art. 9 | modifié | 08.11.2016 | 01.01.2017 | 2016_149 |
 | Art. 9 | modifié | 15.05.2017 | 01.06.2017 | 2017_041 |
+| Art. 9 al. 1, g) | modifié | 26.05.2026 | 01.06.2026 | 2026_039 |
 | Art. 9a | introduit | 29.02.2016 | 01.03.2016 | 2016_032 |
