@@ -4,8 +4,8 @@ sr: "412.101.221.23"
 eli: "https://fedlex.data.admin.ch/eli/cc/2009/819"
 title: "Verordnung des SBFI vom 30. Oktober 2009 über die berufliche Grundbildung Formenbauerin/Formenbauer mit eidgenössischem Fähigkeitszeugnis (EFZ)"
 lang: "de"
-version: "2026-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/819/20260101/de/xml/fedlex-data-admin-ch-eli-cc-2009-819-20260101-de-xml.xml"
+version: "2026-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/819/20260601/de/xml/fedlex-data-admin-ch-eli-cc-2009-819-20260601-de-xml.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Verordnung des SBFI <br>über die berufliche Grundbildung <br>Formenbauerin/Formenbauer <br>mit eidgenössischem Fähigkeitszeugnis (EFZ)
 
-vom 30. Oktober 2009 (Stand am 1. Januar 2026)
+vom 30. Oktober 2009 (Stand am 1. Juni 2026)
 
 | 30905 | Formenbauerin EFZ/Formenbauer EFZ Mouleuse CFC/Mouleur CFC Costruttrice di modelli e stampi AFC/ Costruttore di modelli e stampi AFC |
 |---|---|
@@ -94,13 +94,13 @@ Die Schwerpunktausbildung im dritten und vierten Ausbildungsjahr umfasst die fol
 
 # 4. Abschnitt: Anteile der Lernorte und Unterrichtssprache
 
-###### Art. 5 Anteile der Lernorte
+###### Art. 5[^12] Anteile der Lernorte
 
-<sup>1</sup> Die Bildung in beruflicher Praxis erfolgt über die ganze Dauer der beruflichen Grundbildung im Durchschnitt an 3½ Tagen pro Woche.
+<sup>1</sup> Die Bildung in beruflicher Praxis im Betrieb umfasst über die ganze Dauer der beruflichen Grundbildung im Durchschnitt 3 Tage pro Woche.
 
-<sup>2</sup> Die schulische Bildung im obligatorischen Unterricht erfolgt in 2120 Lektionen. Davon entfallen auf den Sportunterricht 200 Lektionen.[^12]
+<sup>2</sup> Die schulische Bildung im obligatorischen Unterricht umfasst 2480 Lektionen. Davon entfallen auf den Sportunterricht 240 Lektionen.
 
-<sup>3</sup> Die überbetrieblichen Kurse umfassen insgesamt mindestens 26 und höchstens 30 Tage zu 8 Stunden. Im letzten Semester der beruflichen Grundbildung finden keine überbetrieblichen Kurse mehr statt.
+<sup>3</sup> Die überbetrieblichen Kurse umfassen insgesamt 26 Tage zu 8 Stunden. Im letzten Semester der beruflichen Grundbildung dürfen keine überbetrieblichen Kurse stattfinden.
 
 ###### Art. 6 Unterrichtssprache
 
@@ -211,8 +211,8 @@ In der Abschlussprüfung werden die nachstehenden Qualifikationsbereiche wie fol
   - 2. die Prüfung umfasst die Basiskompetenz B4, die beiden Kompetenzen S1 und S2 sowie eine weitere für die Schwerpunktausbildung erworbene Kompetenz,
   - 3. die lernende Person muss zeigen, dass sie fähig ist, die geforderten Tätigkeiten fachlich korrekt sowie bedarfs- und situationsgerecht auszuführen,
   - 4. die Lerndokumentation und die Unterlagen der überbetrieblichen Kurse dürfen als Hilfsmittel verwendet werden;
-- b. Berufskenntnisse im Umfang von 4–5 Stunden. Dieser Qualifikationsbereich wird gegen Ende der beruflichen Grundbildung geprüft. Die lernende Person wird schriftlich geprüft.
-- c. Allgemeinbildung. Der Qualifikationsbereich richtet sich nach der Verordnung des SBFI vom 9. April 2025[^35] über die Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung[^36].
+- b.[^35] Berufskenntnisse, im Umfang von 1 Stunde; dieser Qualifikationsbereich wird gegen Ende der beruflichen Grundbildung geprüft; die lernende Person wird schriftlich geprüft;
+- c. Allgemeinbildung. Der Qualifikationsbereich richtet sich nach der Verordnung des SBFI vom 9. April 2025[^36] über die Mindestvorschriften für die Allgemeinbildung in der beruflichen Grundbildung[^37].
 
 <sup>3</sup> In jedem Qualifikationsbereich beurteilen mindestens zwei Prüfungsexpertinnen oder -experten die Leistungen.
 
@@ -222,8 +222,8 @@ In der Abschlussprüfung werden die nachstehenden Qualifikationsbereiche wie fol
 
 Das Qualifikationsverfahren mit Abschlussprüfung ist bestanden, wenn:
 
-- a.[^37] der Qualifikationsbereich «praktische Arbeit» mit der Note 4 oder höher bewertet wird; und
-- b.[^38] …
+- a.[^38] der Qualifikationsbereich «praktische Arbeit» mit der Note 4 oder höher bewertet wird; und
+- b.[^39] …
 - c. die Gesamtnote 4 oder höher erreicht wird.
 
 <sup>2</sup>
@@ -231,7 +231,7 @@ Das Qualifikationsverfahren mit Abschlussprüfung ist bestanden, wenn:
 Die Erfahrungsnote ist das auf eine ganze oder halbe Note gerundete Mittel aus der Summe der folgenden Noten:
 
 - a. dem auf eine ganze oder halbe Note gerundeten Mittel der acht Semesterzeugnisnoten des Unterrichtsbereichs Mechanik;
-- b.[^39] dem auf eine ganze oder halbe Note gerundeten Mittel der acht Semesterzeugnisnoten des Unterrichtsbereichs Formenbau.[^40]
+- b.[^40] dem auf eine ganze oder halbe Note gerundeten Mittel der acht Semesterzeugnisnoten des Unterrichtsbereichs Formenbau.[^41]
 
 <sup>3</sup>
 
@@ -256,8 +256,8 @@ Die Gesamtnote ist das auf eine Dezimalstelle gerundete Mittel aus der Summe der
 
 Für die Berechnung der Gesamtnote werden die einzelnen Noten wie folgt gewichtet:
 
-- a.[^41] …
-- b.[^42] praktische Arbeit: 50 Prozent;
+- a.[^42] …
+- b.[^43] praktische Arbeit: 50 Prozent;
 - c. Berufskenntnisse: 30 Prozent;
 - d. Allgemeinbildung: 20 Prozent.
 
@@ -267,16 +267,16 @@ Für die Berechnung der Gesamtnote werden die einzelnen Noten wie folgt gewichte
 
 <sup>1</sup> Wer ein Qualifikationsverfahren erfolgreich durchlaufen hat, erhält das eidgenössische Fähigkeitszeugnis EFZ.
 
-<sup>2</sup> Das Fähigkeitszeugnis berechtigt, den gesetzlich geschützten Titel «Formenbauerin EFZ» oder «Formenbauer EFZ» zu führen.[^43]
+<sup>2</sup> Das Fähigkeitszeugnis berechtigt, den gesetzlich geschützten Titel «Formenbauerin EFZ» oder «Formenbauer EFZ» zu führen.[^44]
 
 <sup>3</sup>
 
-Ist das Fähigkeitszeugnis mittels Qualifikationsverfahren mit Abschlussprüfung erworben worden, so werden im Notenausweis aufgeführt:[^44]
+Ist das Fähigkeitszeugnis mittels Qualifikationsverfahren mit Abschlussprüfung erworben worden, so werden im Notenausweis aufgeführt:[^45]
 
 - a. die Gesamtnote;
-- b.[^45] die Noten jedes Qualifikationsbereichs der Abschlussprüfung sowie, unter Vorbehalt von Artikel 18 Absatz 1, die Erfahrungsnote.
+- b.[^46] die Noten jedes Qualifikationsbereichs der Abschlussprüfung sowie, unter Vorbehalt von Artikel 18 Absatz 1, die Erfahrungsnote.
 
-# 10. Abschnitt:[^46] Qualitätsentwicklung und Organisation
+# 10. Abschnitt:[^47] Qualitätsentwicklung und Organisation
 
 ###### Art. 20
 
@@ -314,8 +314,8 @@ Sie hat insbesondere folgende Aufgaben:
 
 Es werden aufgehoben:
 
-- a. das Reglement vom 20. Februar 1998[^47] über die Ausbildung und die Lehrabschlussprüfung der gelernten technischen Modellbauerin/des gelernten technischen Modellbauers;
-- b. der Lehrplan vom 20. Februar 1998[^48] für den beruflichen Unterricht der gelernten technischen Modellbauerin/des gelernten technischen Modellbauers.
+- a. das Reglement vom 20. Februar 1998[^48] über die Ausbildung und die Lehrabschlussprüfung der gelernten technischen Modellbauerin/des gelernten technischen Modellbauers;
+- b. der Lehrplan vom 20. Februar 1998[^49] für den beruflichen Unterricht der gelernten technischen Modellbauerin/des gelernten technischen Modellbauers.
 
 <sup>2</sup> Die Genehmigung des Reglements vom 16. April 1997 über die Einführungskurse für gelernte technische Modellbauerinnen/gelernte technische Modellbauer wird widerrufen.
 
@@ -325,19 +325,29 @@ Es werden aufgehoben:
 
 <sup>2</sup> Wer die Lehrabschlussprüfung für gelernte technische Modellbauerin/gelernter technischer Modellbauer bis zum 31. Dezember 2015 wiederholt, kann verlangen, nach bisherigem Recht beurteilt zu werden.
 
-###### Art. 22a[^49] Übergangsbestimmungen zur Änderung vom 22. Februar 2016
+###### Art. 22a[^50] Übergangsbestimmungen zur Änderung vom 22. Februar 2016
 
 <sup>1</sup> Lernende, die ihre Bildung vor dem Inkrafttreten der Änderung vom 22. Februar 2016 begonnen haben, schliessen sie nach bisherigem Recht ab.
 
 <sup>2</sup> Wer die Lehrabschlussprüfung für Formenbauerin EFZ/Formenbauer EFZ bis zum 31. Dezember 2021 wiederholt, kann verlangen, nach bisherigem Recht beurteilt zu werden.
 
-###### Art. 22b[^50] Übergangsbestimmungen zur Änderung vom 1. Juni 2021
+###### Art. 22b[^51] Übergangsbestimmungen zur Änderung vom 1. Juni 2021
 
 <sup>1</sup> Lernende, die ihre Bildung als Formenbauerin oder Formenbauer EFZ vor dem Inkrafttreten der Änderung vom 1. Juni 2021 begonnen haben, schliessen sie nach bisherigem Recht ab, längstens jedoch bis zum 31. Dezember 2026.
 
 <sup>2</sup> Kandidierende, die das Qualifikationsverfahren mit Abschlussprüfung für Formenbauerin oder Formenbauer EFZ bis zum 31. Dezember 2026 wiederholen, werden nach bisherigem Recht beurteilt. Auf ihren schriftlichen Antrag hin werden sie nach neuem Recht beurteilt.
 
 <sup>3</sup> Die Änderungen der Bestimmungen über Qualifikationsverfahren, Ausweise und Titel (Art. 14*–*19) kommen ab dem 1. Januar 2025 zur Anwendung.
+
+###### Art. 22c[^52] Übergangsbestimmungen zur Änderung vom 30. April 2026
+
+<sup>1</sup> Die Änderung der Bestimmungen über Qualifikationsverfahren, Ausweise und Titel (Art. 15 Abs. 2 Bst. b) kommt ab dem 1. Januar 2030 zur Anwendung.
+
+<sup>2</sup> Lernende, die ihre Ausbildung als Formenbauerin oder Formenbauer EFZ vor dem Inkrafttreten der Änderung vom 1. Juni 2026 begonnen haben, schliessen sie nach bisherigem Recht ab, sofern der Abschluss vor dem 31. Dezember 2031 erfolgt.
+
+<sup>3</sup> Lernende, die nach dem Inkrafttreten der Änderung vom 1. Juni 2026 eine verkürzte Ausbildung beginnen, die vor der erstmaligen Anwendung der Änderung der Bestimmungen über Qualifikationsverfahren, Ausweise und Titel (Abs. 1) endet, absolvieren sie nach bisherigem Recht und schliessen sie gemäss diesem ab, sofern der Abschluss vor dem 31. Dezember 2031 erfolgt.
+
+<sup>4</sup> Kandidierende, die das Qualifikationsverfahren mit Abschlussprüfung für Formenbauerin oder Formenbauer EFZ gemäss bisherigem Recht absolviert haben und dieses bis zum 31. Dezember 2031 wiederholen, werden nach bisherigem Recht beurteilt.
 
 ###### Art. 23 Inkrafttreten
 
@@ -358,7 +368,7 @@ Es werden aufgehoben:
 [^9]: Fassung gemäss Ziff. I der V des SBFI vom 1. Juni 2021, in Kraft seit 1. Juli 2021 (AS 2021 343).
 [^10]: Fassung gemäss Ziff. II 91 der V des SBFI vom 24. Nov. 2017 über die Änderung von Bildungsverordnungen betreffend das Verbot gefährlicher Arbeiten, in Kraft seit 1. Jan. 2018 (AS 2017 7331).
 [^11]: Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. April 2024 angepasst (siehe AS 2024 156).
-[^12]: Fassung gemäss Ziff. I der V des SBFI vom 1. Juni 2021, in Kraft seit 1. Juli 2021 (AS 2021 343).
+[^12]: Fassung gemäss Ziff. I der V des SBFI vom 30. April 2026, in Kraft seit 1. Juni 2026 (AS 2026 217).
 [^13]: Fassung gemäss Ziff. I der V des SBFI vom 22. Febr. 2016, in Kraft seit 1. April 2016 (AS 2016 997).
 [^14]: Der Bildungsplan vom 1. Juni 2021 ist zu finden auf der Website des SBFI über das Berufsverzeichnis unter: www.bvz.admin.ch > Berufe A–Z.
 [^15]: Fassung gemäss Ziff. I der V des SBFI vom 1. Juni 2021, in Kraft seit 1. Juli 2021 (AS 2021 343).
@@ -381,19 +391,21 @@ Es werden aufgehoben:
 [^32]: Fassung gemäss Ziff. I der V des SBFI vom 1. Juni 2021, in Kraft seit 1. Juli 2021 (AS 2021 343).
 [^33]: Aufgehoben durch Ziff. I der V des SBFI vom 22. Febr. 2016, mit Wirkung seit 1. April 2016 (AS 2016 997).
 [^34]: Fassung gemäss Ziff. I der V des SBFI vom 1. Juni 2021, in Kraft seit 1. Juli 2021 (AS 2021 343).
-[^35]: SR 412.101.241
-[^36]: Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. Jan. 2026 angepasst (siehe AS 2025 593).
-[^37]: Fassung gemäss Ziff. I der V des SBFI vom 22. Febr. 2016, in Kraft seit 1. April 2016 (AS 2016 997).
-[^38]: Aufgehoben durch Ziff. I der V des SBFI vom 22. Febr. 2016, mit Wirkung seit 1. April 2016 (AS 2016 997).
-[^39]: Fassung gemäss Ziff. I der V des SBFI vom 1. Juni 2021, in Kraft seit 1. Juli 2021 (AS 2021 343).
-[^40]: Fassung gemäss Ziff. I der V des SBFI vom 22. Febr. 2016, in Kraft seit 1. April 2016 (AS 2016 997).
-[^41]: Aufgehoben durch Ziff. I der V des SBFI vom 22. Febr. 2016, mit Wirkung seit 1. April 2016 (AS 2016 997).
-[^42]: Fassung gemäss Ziff. I der V des SBFI vom 22. Febr. 2016, in Kraft seit 1. April 2016 (AS 2016 997).
+[^35]: Fassung gemäss Ziff. I der V des SBFI vom 30. April 2026, in Kraft seit 1. Juni 2026 (AS 2026 217).
+[^36]: SR 412.101.241
+[^37]: Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. Jan. 2026 angepasst (siehe AS 2025 593).
+[^38]: Fassung gemäss Ziff. I der V des SBFI vom 22. Febr. 2016, in Kraft seit 1. April 2016 (AS 2016 997).
+[^39]: Aufgehoben durch Ziff. I der V des SBFI vom 22. Febr. 2016, mit Wirkung seit 1. April 2016 (AS 2016 997).
+[^40]: Fassung gemäss Ziff. I der V des SBFI vom 1. Juni 2021, in Kraft seit 1. Juli 2021 (AS 2021 343).
+[^41]: Fassung gemäss Ziff. I der V des SBFI vom 22. Febr. 2016, in Kraft seit 1. April 2016 (AS 2016 997).
+[^42]: Aufgehoben durch Ziff. I der V des SBFI vom 22. Febr. 2016, mit Wirkung seit 1. April 2016 (AS 2016 997).
 [^43]: Fassung gemäss Ziff. I der V des SBFI vom 22. Febr. 2016, in Kraft seit 1. April 2016 (AS 2016 997).
-[^44]: Fassung gemäss Ziff. I der V des SBFI vom 1. Juni 2021, in Kraft seit 1. Juli 2021 (AS 2021 343).
+[^44]: Fassung gemäss Ziff. I der V des SBFI vom 22. Febr. 2016, in Kraft seit 1. April 2016 (AS 2016 997).
 [^45]: Fassung gemäss Ziff. I der V des SBFI vom 1. Juni 2021, in Kraft seit 1. Juli 2021 (AS 2021 343).
 [^46]: Fassung gemäss Ziff. I der V des SBFI vom 1. Juni 2021, in Kraft seit 1. Juli 2021 (AS 2021 343).
-[^47]: BBl 1998 2883
+[^47]: Fassung gemäss Ziff. I der V des SBFI vom 1. Juni 2021, in Kraft seit 1. Juli 2021 (AS 2021 343).
 [^48]: BBl 1998 2883
-[^49]: Eingefügt durch Ziff. I der V des SBFI vom 22. Febr. 2016, in Kraft seit 1. April 2016 (AS 2016 997).
-[^50]: Eingefügt durch Ziff. I der V des SBFI vom 1. Juni 2021, in Kraft seit 1. Juli 2021 (AS 2021 343).
+[^49]: BBl 1998 2883
+[^50]: Eingefügt durch Ziff. I der V des SBFI vom 22. Febr. 2016, in Kraft seit 1. April 2016 (AS 2016 997).
+[^51]: Eingefügt durch Ziff. I der V des SBFI vom 1. Juni 2021, in Kraft seit 1. Juli 2021 (AS 2021 343).
+[^52]: Eingefügt durch Ziff. I der V des SBFI vom 30. April 2026, in Kraft seit 1. Juni 2026 (AS 2026 217).
