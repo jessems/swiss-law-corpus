@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "528.1"
 title: "Verordnung über den ABC-Schutz"
 lang: "de"
-version: "2025-06-01"
-source: "https://zh.odat.ch/cc/528.1-129.html"
+version: "2026-06-01"
+source: "https://zh.odat.ch/cc/528.1-133.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23420"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -16,17 +16,17 @@ Verordnung über den ABC-Schutz (ABCV)
 
 Der Regierungsrat,
 
-gestützt auf Art. 14 des Bevölkerungs- und Zivilschutzgesetzes vom 20. Dezember 2019 (BZG)<sup>9</sup> , Art. 36 und 42 des Umweltschutzgesetzes vom 7. Oktober 1983<sup>10</sup> , Art. 45 des Gewässerschutzgesetzes vom 24. Januar 1991
+gestützt auf Art. 14 des Bevölkerungs- und Zivilschutzgesetzes vom 20. Dezember 2019 (BZG)<sup>10</sup> , Art. 36 und 42 des Umweltschutzgesetzes vom 7. Oktober 1983<sup>11</sup> , Art. 45 des Gewässerschutzgesetzes vom 24. Januar 1991
 
-<sup>12</sup> , Art. 3, 54 und 59 des Tierseuchengesetzes vom 1. Juli 1966 (TSG)
+<sup>13</sup> , Art. 3, 54 und 59 des Tierseuchengesetzes vom 1. Juli 1966 (TSG)
 
-<sup>17</sup> , Art. 21 Abs. 1 des Strahlenschutzgesetzes vom 22. März 1991<sup>13</sup> , Art. 75 des Epidemiengesetzes vom 28. September 2012 (EpG)
+<sup>18</sup> , Art. 21 Abs. 1 des Strahlenschutzgesetzes vom 22. März 1991<sup>14</sup> , Art. 75 des Epidemiengesetzes vom 28. September 2012 (EpG)
 
-<sup>16</sup> , § 28 des Bevölkerungsschutzgesetzes vom 4. Februar 2008[^3]
+<sup>17</sup> , § 28 des Bevölkerungsschutzgesetzes vom 4. Februar 2008[^3]
 
-, §§ 2 Abs. 3, 29 Abs. 2 und 57 des Einführungsgesetzes zum Gewässerschutzgesetz vom 8. Dezember 1974[^4], § 36 Abs. 1 des Gesetzes über die Feuerpolizei und das Feuerwehrwesen vom 24. September 1978 (FFG)[^5], § 2 Abs. 1 des Zivilschutzgesetzes vom 19. März 2007[^6]
+, § 102 des Wassergesetzes vom 12. Dezember 2022[^4], § 36 Abs. 1 des Gesetzes über die Feuerpolizei und das Feuerwehrwesen vom 24. September 1978 (FFG)<sup>8</sup> , § 2 Abs. 1 des Zivilschutzgesetzes vom 19. März 2007[^5]
 
-und § 2 Abs. 2 des Gesetzes über die Gebäudeversicherung vom 2. März 1975[^7],
+und § 2 Abs. 2 des Gesetzes über die Gebäudeversicherung vom 2. März 1975<sup>9, 19</sup>
 
 beschliesst:
 
@@ -247,7 +247,7 @@ Die ABC-Wehr
 
 ###### § 28 c. Aufgaben des AWEL
 
-<sup>1</sup> Das AWEL bildet die kantonale Fachstelle im Sinne der Freisetzungsverordnung vom 10. September 2008<sup>14</sup> und der Einschliessungsverordnung vom 9. Mai 2012 (ESV)<sup>15</sup>.
+<sup>1</sup> Das AWEL bildet die kantonale Fachstelle im Sinne der Freisetzungsverordnung vom 10. September 2008<sup>15</sup> und der Einschliessungsverordnung vom 9. Mai 2012 (ESV)<sup>16</sup>.
 
 <sup>2</sup> Das AWEL
 
@@ -288,7 +288,7 @@ Die B-Fachberatenden beurteilen die Lage vor Ort und beraten die Einsatzleitung 
 - c. die erforderlichen Schutzmassnahmen zur Sicherheit der Einsatzkräfte,
 - d. die Massnahmen zur Inaktivierung der Organismen.
 
-<sup>3</sup> Bei Tätigkeiten ab Klasse 3 gemäss Art. 7 ESV sind zusätzlich die nach der Störfallverordnung vom 27. Februar 1991<sup>11</sup> erforderlichen Massnahmen zu treffen. Die Betriebsinhaberinnen und Betriebsinhaber erstellen zusammen mit der Feuerwehr und dem AWEL insbesondere eine Einsatzplanung im Sinne der Störfallverordnung. Die Einsatzplanung gibt zudem Auskunft über die erforderlichen Schutzmassnahmen zur Sicherheit der Einsatzkräfte.
+<sup>3</sup> Bei Tätigkeiten ab Klasse 3 gemäss Art. 7 ESV sind zusätzlich die nach der Störfallverordnung vom 27. Februar 1991<sup>12</sup> erforderlichen Massnahmen zu treffen. Die Betriebsinhaberinnen und Betriebsinhaber erstellen zusammen mit der Feuerwehr und dem AWEL insbesondere eine Einsatzplanung im Sinne der Störfallverordnung. Die Einsatzplanung gibt zudem Auskunft über die erforderlichen Schutzmassnahmen zur Sicherheit der Einsatzkräfte.
 
 <sup>4</sup> Die Betriebsinhaberinnen und Betriebsinhaber reichen die Betriebseinsatzdokumentation B und die Einsatzplanung dem AWEL ein und sorgen für die dauernde Aktualität und Richtigkeit der Angaben.
 
@@ -401,7 +401,7 @@ In den Städten Zürich und Winterthur nehmen die Gewässerschutzfachstellen die
 
 <sup>1</sup> Das Gewässerschutzlabor des AWEL stellt in den ihm gemäss § 6 der Verordnung über den Gewässerschutz vom 22. Januar 1975 zugewiesenen Bereichen die Analyse von umweltrelevanten Schadstoffen sicher.
 
-<sup>2</sup> Das KLZH und das VETA untersuchen und beurteilen Schadstoffe in Lebens- und Futtermitteln sowie Trinkwasser gemäss §§ 1 und 2 der Vollzugsverordnung zur Lebensmittel- und Gebrauchsgegenständegesetzgebung vom 5. März 2019[^8] und ordnen die notwendigen Massnahmen an.
+<sup>2</sup> Das KLZH und das VETA untersuchen und beurteilen Schadstoffe in Lebens- und Futtermitteln sowie Trinkwasser gemäss §§ 1 und 2 der Vollzugsverordnung zur Lebensmittel- und Gebrauchsgegenständegesetzgebung vom 5. März 2019[^6] und ordnen die notwendigen Massnahmen an.
 
 <sup>3</sup> Das FOR stellt die Untersuchung anderer Schadstoffe sicher.
 
@@ -466,8 +466,7 @@ Zu den von Verursacherinnen und Verursachern zu tragenden Kosten für den Einsat
 [^1]: OS 80, 99; Begründung siehe ABl 2025-03-28.
 [^2]: Inkrafttreten: 1. Juni 2025.
 [^3]: LS 520.
-[^4]: LS 711.1.
-[^5]: LS 861.1.
-[^6]: LS 522.
-[^7]: LS 862.1. SR 520.1. SR 814.01. SR 814.012. SR 814.20. SR 814.50. SR 814.911. SR 814.912. SR 818.101. SR 916.40.
-[^8]: LS 817.1.
+[^4]: LS 724.1.
+[^5]: LS 522.
+[^6]: LS 817.1. LS 861.1. LS 862.1. SR 520.1. SR 814.01. SR 814.012. SR 814.20. SR 814.50. SR 814.911. SR 814.912. SR 818.101. SR 916.40. Fassung gemäss RRB vom 2. Juli 2025 (OS 81, 237; ABl 2025-08-22). In Kraft seit 1. Juni 2026.
+[^7]: Obsolet.
