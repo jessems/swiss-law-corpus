@@ -3,8 +3,8 @@ jurisdiction: "BE"
 number: "153.41"
 title: "Gesetz über die kantonalen Pensionskassen"
 lang: "de"
-version: "2015-01-01"
-source: "https://www.lexfind.ch/tolv/253380/de"
+version: "2026-06-01"
+source: "https://www.lexfind.ch/tolv/260444/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22499"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ format: "pdf"
 
 Gesetz
 über die kantonalen Pensionskassen (PKG)
-vom 18.05.2014 (Stand 01.01.2015)
+vom 18.05.2014 (Stand 01.06.2026)
 
 Der Grosse Rat des Kantons Bern,
 in Ausführung von Artikel 95 der Kantonsverfassung1) und Artikel 50 des Bundesgesetzes vom 25. Juni 1982 über die berufliche Alters-, Hinterlassenenund Invalidenvorsorge (BVG)2),
@@ -122,9 +122,18 @@ BSG 430.250
 
 153.41
 
-Art. 6 Wechsel bei Auflösung der Anschlussverträge
+Art. 6 Auflösung des Anschlussvertrags oder Änderung des gesetzlichen
+Anschlusses *
 1
-Ein Anschlussvertrag kann nur aufgelöst werden, wenn neben den Versicherten auch die Rentenbezügerinnen und Rentenbezüger des mit Vertrag angeschlossenen Arbeitgebers die BPK bzw. die BLVK verlassen. Vorbehalten bleiben die bundesrechtlichen Bestimmungen über die Auflösung bei Zahlungsunfähigkeit des Arbeitgebers.
+Ein Anschlussvertrag gemäss Artikel 4 Absatz 2 bzw. Artikel 5 Absatz 2 kann
+nur aufgelöst werden, wenn neben den Versicherten auch die Rentenbezügerinnen und Rentenbezüger des mit Vertrag angeschlossenen Arbeitgebers die
+BPK bzw. die BLVK verlassen. Vorbehalten bleiben die bundesrechtlichen Bestimmungen über die Auflösung bei Zahlungsunfähigkeit des Arbeitgebers. *
+2
+
+Wird ein Anschluss gemäss Artikel 4 Absatz 1 bzw. Artikel 5 Absatz 1 aufgelöst oder verlässt eine Organisationseinheit eines gemäss Artikel 4 Absatz 1
+bzw. Artikel 5 Absatz 1 angeschlossenen Arbeitgebers die BPK bzw. die BLVK,
+so verlassen neben den Versicherten auch die Rentenbezügerinnen und Rentenbezüger des Arbeitgebers bzw. der austretenden Organisationeinheit die
+BPK bzw. die BLVK. Vorbehalten bleiben zwingende Vorschriften des Bundesrechts. *
 
 3 Vorsorgepläne
 Art. 7 Vorsorgepläne
@@ -429,8 +438,8 @@ e
 bis zu 2 Prozent des versicherten Lohns, wenn die Deckungsgrade zu Beginn der Sanierung zwischen 1 und 5 Prozentpunkten unter den Vorgaben
 liegen.
 4
-Der Anteil der Arbeitgeberseite an den Massnahmen zur Sanierung beträgt
-50 Prozent. Allfällige Verzinsungen der Sparguthaben unter dem bundesrechtlichen Mindestzinssatz gelten als Anteil der Arbeitnehmerseite an den Massnahmen zur Sanierung.
+Die aktiv Versicherten haben gleich hohe Sanierungslasten wie die Arbeitgeber zur Sanierung zu tragen. Allfällige Verzinsungen der Sparguthaben unter
+dem bundesrechtlichen Mindestzinssatz gelten als Anteil der Arbeitnehmerseite an den Massnahmen zur Sanierung. *
 Art. 25 Beschluss über die Höhe der Sanierungsbeiträge
 1
 Die zuständige kantonale Behörde beschliesst über die Höhe der Sanierungsbeiträge.
@@ -447,6 +456,13 @@ der Sanierungsbeiträge.
 
 Die BPK oder die BLVK stellen Antrag und begründen ihn. Die zuständige
 kantonale Behörde kann vom Antrag abweichen.
+
+4.4 Massnahmen zur Behebung der Unterdeckung im System der
+Vollkapitalisierung *
+Art. 25a *
+1
+Richtet sich die Finanzierung der BPK oder der BLVK nach dem System der
+Vollkapitalisierung, gelten die Artikel 24 und 25 für die Massnahmen zur Behebung der Unterdeckung sinngemäss.
 
 5 Organisation
 5.1 Organe
@@ -481,6 +497,10 @@ Die Amtsdauer der Mitglieder der Verwaltungskommission beträgt vier Jahre.
 
 Ersatzwahlen erfolgen für den Rest der Amtsdauer.
 
+153.41
+
+10
+
 Art. 29 Aufgaben und Befugnisse
 1
 Die Verwaltungskommission nimmt die Gesamtleitung wahr. Ihr obliegen die
@@ -491,19 +511,14 @@ gemäss der Bundesgesetzgebung über die berufliche Alters-, Hinterlassenenund I
 a
 b
 c
+d
+e
 
 Sie stellt dem Kanton Antrag
 zur Höhe der Sparbeiträge und der Risikobeiträge,
 zur Höhe der Beiträge zur Finanzierung der Überbrückungsrenten der
 Kantonspolizei,
 zum Finanzierungsplan,
-
-153.41
-d
-e
-
-10
-
 zur Höhe der Beiträge zur Erfüllung des Finanzierungsplans,
 zur Höhe der Sanierungsbeiträge.
 
@@ -520,9 +535,9 @@ Die Delegiertenversammlung regelt die Zahl ihrer Mitglieder, das Wahlverfahren f
 Dieses Reglement bedarf der Genehmigung durch die Verwaltungskommission.
 2
 
-Die Delegiertenversammlung
-
 a
+
+Die Delegiertenversammlung
 
 erlässt ein Anforderungsprofil für die Vertreterinnen und Vertreter der
 Arbeitnehmerseite in der Verwaltungskommission,
@@ -533,6 +548,10 @@ kann der Verwaltungskommission Vorschläge unterbreiten.
 3
 Sie wird mindestens einmal jährlich von der Verwaltungskommission über den
 Geschäftsverlauf orientiert.
+
+11
+
+153.41
 
 5.4 Direktorin oder Direktor
 Art. 33
@@ -547,13 +566,6 @@ Art. 34
 1
 Das Arbeitsverhältnis der Angestellten der BPK und der BLVK richtet sich
 nach dem Schweizerischen Obligationenrecht vom 31. März 1911 (OR)5).
-5)
-
-SR 220
-
-11
-
-153.41
 
 7 Datenschutz
 Art. 35
@@ -572,6 +584,17 @@ in elektronischer Form zu liefern.
 Art. 36 Grosser Rat
 1
 Der Grosse Rat beschliesst über die Höhe der Sparbeiträge und der Risikobeiträge, soweit vom Standardvorsorgeplan abweichende Vorsorgepläne gemäss Artikel 7 Absatz 3 Buchstabe a betroffen sind.
+
+5)
+6)
+
+SR 220
+BSG 152.04
+
+153.41
+
+12
+
 Art. 37 Regierungsrat
 1
 Der Regierungsrat beschliesst über die Höhe der übrigen Sparbeiträge und
@@ -591,15 +614,6 @@ der Sanierungsbeiträge.
 Er beschliesst unter Vorbehalt der Genehmigung der Bernischen BVG- und
 Stiftungsaufsicht über den Finanzierungsplan und nimmt Kenntnis vom Bericht
 über dessen Erfüllung.
-
-6)
-
-BSG 152.04
-
-153.41
-
-12
-
 Art. 38 Anhörung
 1
 Die Universität, die Berner Fachhochschule, die deutschsprachige Pädagogische Hochschule oder die Gemeinden, soweit sie Trägerinnen der Volksschule
@@ -619,6 +633,14 @@ in der Verwaltungskommission.
 2
 
 Er wählt die Vertreterinnen und Vertreter der Arbeitgeber in die Verwaltungskommissionen.
+3
+
+Als Vertreterinnen und Vertreter der nach diesem Gesetz angeschlossenen
+Arbeitgeber können nur Personen gewählt werden, die nicht selbst in der jeweiligen Pensionskasse versichert sind. *
+
+13
+
+153.41
 
 9 Rechtspflege
 Art. 40
@@ -637,15 +659,6 @@ Art. 41 Anschlussverträge
 Die Arbeitgeber, die bisher Arbeitnehmerinnen und Arbeitnehmer bei der BPK
 bzw. der BLVK versichert haben, können weiterhin der BPK bzw. der BLVK
 angeschlossen bleiben.
-
-7)
-
-BSG 155.21
-
-13
-
-153.41
-
 2
 
 Die BPK und die BLVK passen die Verträge mit den angeschlossenen Arbeitgebern auf den Zeitpunkt des Inkrafttretens dieses Gesetzes den Vorgaben
@@ -659,6 +672,14 @@ der BPK bzw. der BLVK auf einen Zeitpunkt nach dem 1. Januar 2014 auf, erstattet
 
 Der zu erstattende Betrag reduziert sich ab dem 1. Januar 2014 jährlich um
 einen Zwanzigstel.
+
+7)
+
+BSG 155.21
+
+153.41
+
+14
 
 10.2 Bereits bei der BPK versicherte Personen
 Art. 43
@@ -683,11 +704,6 @@ Die Höhe der Schuldanerkennung entspricht der Höhe des versicherungstechnische
 Rentnerinnen und Rentnern zum Zeitpunkt des Inkrafttretens dieses Gesetzes,
 wobei ein technischer Zinssatz von drei Prozent angenommen wird. Für die
 Berechnung des Anteils des Vorsorgevermögens, das den Verpflichtungen gegenüber den Rentnerinnen und Rentnern am gesamthaft vorhandenen Vorsorgevermögen zuzuordnen ist, gelten die am 31. Dezember 2011 gültigen Bilanzierungsgrundsätze der BPK und der BLVK.
-
-153.41
-
-14
-
 Art. 45 Amortisation und Verzinsung
 1
 Der Kanton amortisiert und verzinst die anerkannte Schuld.
@@ -699,12 +715,18 @@ Die jährliche Amortisation beträgt mindestens einen Vierzigstel des ursprüngl
 Die jährliche Verzinsung der per 1. Januar bestehenden Restschuld ist per
 31. Dezember des gleichen Jahres fällig. Der Zinssatz entspricht
 a
+b
 
 dem Basiszinssatz, wenn der Deckungsgrad am 31. Dezember des Vorjahres weniger als 105 Prozent beträgt,
-b
 dem Basiszinssatz abzüglich 0,5 Prozentpunkte, wenn der Deckungsgrad
 am 31. Dezember des Vorjahres zwischen 105 und 115 Prozent beträgt,
+
+15
+
+153.41
+
 c
+
 dem Basiszinssatz abzüglich eines Prozentpunkts, wenn der Deckungsgrad am 31. Dezember des Vorjahres mehr als 115 Prozent beträgt.
 4
 Der Basiszinssatz entspricht jeweils dem durchschnittlichen Jahreszinssatz
@@ -721,17 +743,6 @@ Schuld sowie als Folge der Aufhebung von Artikel 15 des Gesetzes vom 20.
 Januar 1993 über die Anstellung der Lehrkräfte (LAG)8) werden ab dem Zeitpunkt ihres Eintretens dem Lastenausgleich gemäss Artikel 29b des Gesetzes
 vom 27. November 2000 über den Finanz- und Lastenausgleich (FILAG)9)
 angerechnet.
-
-8)
-9)
-
-BSG 430.250
-BSG 631.1
-
-15
-
-153.41
-
 Art. 47 Beteiligung der übrigen Arbeitgeber
 1
 Löst ein mit Vertrag angeschlossener Arbeitgeber den Anschlussvertrag mit
@@ -751,6 +762,16 @@ dieses Gesetzes jährlich um einen Zehntel.
 Art. 48
 1
 Der Finanzierungsplan wird auf den 1. Januar 2014 erlassen.
+8)
+9)
+
+BSG 430.250
+BSG 631.1
+
+153.41
+
+16
+
 2
 
 Der Ausgangsdeckungsgrad für sämtliche Verpflichtungen der BPK bzw. der
@@ -777,11 +798,6 @@ Die Ausgangsdeckungsgrade werden im Finanzierungsplan festgehalten.
 Art. 49
 1
 Die BPK und die BLVK schreiben den Versicherten auf den Zeitpunkt des Inkrafttretens dieses Gesetzes ein Anfangssparguthaben in der Höhe der Austrittsleistung gut.
-
-153.41
-
-16
-
 2
 
 Die Höhe der Austrittsleistung berechnet sich nach dem am Tag vor dem Inkrafttreten dieses Gesetzes gültigen Vorsorgereglement.
@@ -794,6 +810,11 @@ Tag vor dem Inkrafttreten dieses Gesetzes und zum Zeitpunkt des Inkrafttretens d
 2
 
 Die Übergangseinlage gleicht die einmalige Leistungseinbusse ganz oder teilweise aus, die aus dem Wechsel vom Leistungs- zum Beitragsprimat entsteht.
+
+17
+
+153.41
+
 Art. 51 Höhe
 1
 Die Übergangseinlage ist so bemessen, dass sie, im Sinne einer Vergleichsrechnung am Tag vor dem Inkrafttreten dieses Gesetzes, zusammen mit dem
@@ -810,12 +831,11 @@ für die bei der BLVK Versicherten bei Vollendung des 65. Altersjahres.
 Der Vergleichsrechnung liegen folgende Annahmen und Parameter zugrunde:
 a
 
-b
-
 ein Basissparguthaben in der Höhe der Austrittsleistung am Tag vor dem
 Inkrafttreten dieses Gesetzes, wobei die am 31. Dezember 2011 gültigen
 reglementarischen Leistungsparameter gelten und die Guthaben auf den
 individuellen Sparkonti abgezogen werden,
+b
 die folgenden Sparbeiträge der Arbeitgeber und Versicherten gesamthaft
 in Prozenten des nach Artikel 15 Absatz 1 bis 3 berechneten versicherten
 Lohns am Tag vor dem Inkrafttreten dieses Gesetzes:
@@ -826,15 +846,9 @@ Lohns am Tag vor dem Inkrafttreten dieses Gesetzes:
 5. ab 45 Jahren: 20.5% BPK, 23.5% BPK Kantonspolizei, 20% BLVK
 6. ab 50 Jahren: 24% BPK, 27% BPK Kantonspolizei, 23% BLVK
 7. ab 55 Jahren: 27% BPK, 30% BPK Kantonspolizei, 26.5% BLVK
-
-17
-
-153.41
-
 c
-d
-
 ein Projektionszinssatz von 2 Prozent,
+d
 die folgenden Umwandlungssätze:
 1. 5,75 Prozent für die Versicherten der Kantonspolizei,
 2. 6,14 Prozent für die übrigen bei der BPK Versicherten,
@@ -847,7 +861,11 @@ Art. 52 Anspruch
 1
 Die Übergangseinlage wird zugunsten des Sparguthabens der versicherten
 Person geleistet.
+
+153.41
 2
+
+18
 
 Sie wird in jährlichen Teilbeträgen, jeweils am 31. Dezember, geleistet.
 
@@ -882,10 +900,6 @@ Art. 53 Einzelheiten
 1
 Die BPK und die BLVK regeln die Einzelheiten und berechnen die Übergangseinlagen.
 
-153.41
-
-18
-
 10.7 Finanzhaushaltsrechtliche Bestimmungen
 Art. 54 Zuständigkeit für Ausgaben
 1
@@ -902,11 +916,15 @@ Art. 55 Erfolgsneutrale Bilanzierung
 Zulasten des Eigenkapitals des Kantons erfolgsneutral bilanziert werden:
 a
 b
-c
 
 die anerkannte Schuld gemäss Artikel 44,
 die Rückstellungen für die am 1. Januar 2014 erkennbaren Beiträge zur
 Erfüllung des Finanzierungsplans,
+
+19
+c
+
+153.41
 die Rückstellung für die Übergangseinlagen.
 
 10.8 Verwaltungskommissionen und Delegiertenversammlungen
@@ -934,11 +952,6 @@ Art. 57 Befristete Erhöhung der Risikoleistungen
 1
 Die BPK und die BLVK gewähren eine Erhöhung der Risikoleistung, wenn eine versicherte Person während der ersten drei Jahre nach Inkrafttreten dieses
 Gesetzes invalid wird oder stirbt.
-
-19
-
-153.41
-
 2
 
 Die Erhöhung wird nur denjenigen Personen gewährt, die bereits am Tag vor
@@ -962,6 +975,11 @@ Invalidität bzw. des Todes gültigen Vorsorgereglement ausbezahlt wird,
 wobei die Übergangseinlagen vollumfänglich eingerechnet werden.
 5
 Ergibt die Differenz einen negativen Betrag, wird kein Abzug auf der Risikoleistung vorgenommen.
+
+153.41
+
+20
+
 Art. 58 Übergangsbestimmung für die Leistungen der BPK
 1
 Die BPK gleicht die Senkungen des technischen Zinssatzes, die zwischen
@@ -991,11 +1009,6 @@ vor.
 
 Sie regelt im Übrigen die Anpassungen der Leistungen, die sich aus dem
 Übergang von der bisherigen zur neuen gesetzlichen Regelung ergeben.
-
-153.41
-
-20
-
 4
 
 Die Übergangsregelungen werden von den angeschlossenen Arbeitgebern
@@ -1010,10 +1023,19 @@ Art. 61 Aufhebung von Erlassen
 1
 Folgende Erlasse werden aufgehoben:
 1.
-2.
+
+10)
 
 Gesetz vom 30. Juni 1993 über die Bernische Pensionskasse (BPKG)
 (BSG 153.41),
+BSG 430.250
+
+21
+
+153.41
+
+2.
+
 Gesetz vom 14. Dezember 2004 über die Bernische Lehrerversicherungskasse (BLVKG) (BSG 430.261).
 
 Art. 62 Inkrafttreten
@@ -1037,46 +1059,112 @@ tritt am 1. Januar 2015 in Kraft. Vorbehalten bleibt Ziffer 2.
 2. Die Artikel 11, 12, 13, 29 Absatz 2 Buchstabe c, 37 Absatz 3, 38, 42 und 48
 treten rückwirkend auf den 1. Januar 2014 in Kraft.
 
-10)
-
-BSG 430.250
-
-21
-
-153.41
-
-Änderungstabelle - nach Beschluss
-Beschluss
-18.05.2014
-
-Inkrafttreten
-01.01.2014
-
-Element
-Erlass
-
-Änderung
-Erstfassung
-
-BAG-Fundstelle
-14-74
-
 153.41
 
 22
 
-Änderungstabelle - nach Artikel
-Element
-Erlass
-
+Änderungstabelle - nach Beschluss
 Beschluss
 18.05.2014
+09.09.2025
+09.09.2025
+09.09.2025
+09.09.2025
+09.09.2025
+09.09.2025
+09.09.2025
 
 Inkrafttreten
 01.01.2014
+01.06.2026
+01.06.2026
+01.06.2026
+01.06.2026
+01.06.2026
+01.06.2026
+01.06.2026
+
+Element
+Erlass
+Art. 6
+Art. 6 Abs. 1
+Art. 6 Abs. 2
+Art. 24 Abs. 4
+Titel 4.4
+Art. 25a
+Art. 39 Abs. 3
 
 Änderung
 Erstfassung
+Titel geändert
+geändert
+eingefügt
+geändert
+eingefügt
+eingefügt
+eingefügt
 
 BAG-Fundstelle
 14-74
+26-007
+26-007
+26-007
+26-007
+26-007
+26-007
+26-007
+
+23
+
+153.41
+
+Änderungstabelle - nach Artikel
+Element
+Erlass
+Art. 6
+Art. 6 Abs. 1
+Art. 6 Abs. 2
+Art. 24 Abs. 4
+Titel 4.4
+Art. 25a
+Art. 39 Abs. 3
+
+Beschluss
+18.05.2014
+09.09.2025
+09.09.2025
+09.09.2025
+09.09.2025
+09.09.2025
+09.09.2025
+09.09.2025
+
+Inkrafttreten
+01.01.2014
+01.06.2026
+01.06.2026
+01.06.2026
+01.06.2026
+01.06.2026
+01.06.2026
+01.06.2026
+
+Änderung
+Erstfassung
+Titel geändert
+geändert
+eingefügt
+geändert
+eingefügt
+eingefügt
+eingefügt
+
+BAG-Fundstelle
+14-74
+26-007
+26-007
+26-007
+26-007
+26-007
+26-007
+26-007
