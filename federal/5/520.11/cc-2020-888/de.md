@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2020/888"
 title: "Verordnung vom 11. November 2020 über den Zivilschutz (Zivilschutzverordnung, ZSV)"
 short: "ZSV"
 lang: "de"
-version: "2026-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/888/20260101/de/xml/fedlex-data-admin-ch-eli-cc-2020-888-20260101-de-xml.xml"
+version: "2026-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2020/888/20260601/de/xml/fedlex-data-admin-ch-eli-cc-2020-888-20260601-de-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung <br>über den Zivilschutz
 
 (Zivilschutzverordnung, ZSV)
 
-vom 11. November 2020 (Stand am 1. Januar 2026)
+vom 11. November 2020 (Stand am 1. Juni 2026)
 
 Der Schweizerische Bundesrat,
 
@@ -122,7 +122,7 @@ Ein Gesuch um erneute medizinische Beurteilung der Schutzdiensttauglichkeit kön
 
 <sup>2</sup> Die Personen nach Absatz 1 Buchstaben a–d reichen ihr begründetes Gesuch bei der für den Zivilschutz zuständigen Stelle des Kantons zuhanden des Militärärztlichen Diensts ein.
 
-<sup>3</sup> Dem Gesuch sind das Dienstbüchlein und gegebenenfalls die Arztzeugnisse in einem verschlossenen Umschlag beizulegen.
+<sup>3</sup> Dem Gesuch sind gegebenenfalls die Arztzeugnisse beizulegen.[^3]
 
 <sup>4</sup> Bis zum Entscheid über ihre Schutzdiensttauglichkeit darf die zu überprüfende Person zu keinen Schutzdienstleistungen aufgeboten werden.
 
@@ -173,7 +173,7 @@ Die aufbietende Stelle trägt die Kosten der Beurteilung durch den Vertrauensarz
 
 <sup>2</sup> Sie müssen die erforderlichen Arztzeugnisse beibringen und die Kosten dafür tragen.
 
-<sup>3</sup> Vertrauens- und fachärztliche Untersuchungen ausserhalb einer Dienstleistung begründen keinen Anspruch auf Sold, Erwerbsausfallentschädigung, Rückerstattung von Auslagen und Leistungen nach dem Bundesgesetz vom 19. Juni 1992[^3] über die Militärversicherung.
+<sup>3</sup> Vertrauens- und fachärztliche Untersuchungen ausserhalb einer Dienstleistung begründen keinen Anspruch auf Sold, Erwerbsausfallentschädigung, Rückerstattung von Auslagen und Leistungen nach dem Bundesgesetz vom 19. Juni 1992[^4] über die Militärversicherung.
 
 ## 4. Abschnitt: Gemeinsame Bestimmungen
 
@@ -183,7 +183,7 @@ Die an der medizinischen Untersuchung oder Beurteilung beteiligten und anwesende
 
 ###### Art. 16 Datenbearbeitung
 
-<sup>1</sup> Daten nach Artikel 26 Absätze 2 und 3 des Bundesgesetzes vom 3. Oktober 2008[^4] über militärische und andere Informationssysteme im VBS (MIG), die aufgrund der medizinischen Beurteilung der Schutzdiensttauglichkeit erfasst werden, werden im Medizinischen Informationssystem der Armee bearbeitet.[^5]
+<sup>1</sup> Daten nach Artikel 26 Absätze 2 und 3 des Bundesgesetzes vom 3. Oktober 2008[^5] über militärische und andere Informationssysteme im VBS (MIG), die aufgrund der medizinischen Beurteilung der Schutzdiensttauglichkeit erfasst werden, werden im Medizinischen Informationssystem der Armee bearbeitet.[^6]
 
 <sup>2</sup> Die sanitätsdienstlichen Daten im Zusammenhang mit der Schutzdienstfähigkeit werden von den Vertrauensärzten und Vertrauensärztinnen aufbewahrt.
 
@@ -282,11 +282,7 @@ Die für den Zivilschutz zuständige Stelle des Kantons verfügt die Wiedereinte
 - b. der betroffenen Partnerorganisation;
 - c. der am Wohnort des oder der Schutzdienstpflichtigen für den Zivilschutz zuständigen Stelle.
 
-###### Art. 23 Dienstbüchlein
-
-<sup>1</sup> Die vorzeitig entlassene Person muss das Dienstbüchlein sorgfältig aufbewahren.
-
-<sup>2</sup> Im Falle einer Wiedereinteilung muss der oder die Schutzdienstpflichtige das Dienstbüchlein der an seinem oder ihrem Wohnort für den Zivilschutz zuständigen Stelle zustellen.
+###### Art. 23[^7]
 
 ###### Art. 24 Wiederzulassung
 
@@ -336,7 +332,7 @@ Anspruch auf Sold besteht für:
 
 ###### Art. 27 Berechnung des Solds
 
-<sup>1</sup> Die Soldansätze richten sich, entsprechend dem Grad, nach Artikel 31 Absatz 1 der Verordnung vom 21. Februar 2018[^6] über die Verwaltung der Armee.[^7]
+<sup>1</sup> Die Soldansätze richten sich, entsprechend dem Grad, nach Artikel 31 Absatz 1 der Verordnung vom 21. Februar 2018[^8] über die Verwaltung der Armee.[^9]
 
 <sup>2</sup> Dienstleistungen, die der Funktion in einem höheren Grad entsprechen, berechtigen nicht zu einem höheren Sold.
 
@@ -410,12 +406,12 @@ Die Kontrollführung durch den Zivilschutz im Personalinformationssystem der Arm
 - d. Erstellung von Dienstvoranzeigen und Aufgeboten;
 - e. Korrespondenzverwaltung;
 - f. Erfassung der geleisteten Schutzdiensttage;
-- g.[^8] Verwaltung von freiwilligen Schutzdienstleistenden sowie der übrigen Personen nach Artikel 4 Absatz 4 der Verordnung vom 16. Dezember 2009[^9] über militärische und andere Informationssysteme im VBS (MIV);
+- g.[^10] Verwaltung von freiwilligen Schutzdienstleistenden sowie der übrigen Personen nach Artikel 4 Absatz 4 der Verordnung vom 16. Dezember 2009[^11] über militärische und andere Informationssysteme im VBS (MIV);
 - h. Ablage der im Zusammenhang mit Schutzdienstpflichtigen, Schutzdiensttauglichen, Schutzdienstleistenden oder einer Schutzdienstleistung erstellten oder erhaltenen Dokumente.
 
 <sup>2</sup> Die Kontrollführung ist Sache der zuständigen Stellen der Kantone.
 
-<sup>3</sup> Das Kommando Ausbildung ist für die im PISA enthaltenen Daten verantwortlich (Art. 2*a* und Anhang 1 MIV). Für den Bereich Zivilschutz ist das BABS für die im PISA enthaltenen Daten verantwortlich.[^10]
+<sup>3</sup> Das Kommando Ausbildung ist für die im PISA enthaltenen Daten verantwortlich (Art. 2*a* und Anhang 1 MIV). Für den Bereich Zivilschutz ist das BABS für die im PISA enthaltenen Daten verantwortlich.[^12]
 
 ###### Art. 38 Richtigkeit der Daten im PISA
 
@@ -443,9 +439,9 @@ Für Ausbildungsdienste nach der Grundausbildung sowie für Einsätze dürfen nu
 
 Bei einem Aufgebot haben die Schutzdienstpflichtigen nach den Anordnungen der aufbietenden Stelle einzurücken.
 
-###### Art. 43 Meldung von Erkrankungen und Unfällen vor dem Einrücken
+###### Art. 43[^13] Meldung von Erkrankungen und Unfällen vor dem Einrücken
 
-Wer aus gesundheitlichen Gründen nicht einrücken kann, hat die aufbietende Stelle unverzüglich darüber zu orientieren und ihr das Dienstbüchlein und in einem verschlossenen Umschlag ein Arztzeugnis zuzustellen.
+Wer aus gesundheitlichen Gründen nicht einrücken kann, hat die aufbietende Stelle unverzüglich darüber zu orientieren und ihr ein Arztzeugnis zuzustellen.
 
 ###### Art. 44 Urlaub
 
@@ -469,7 +465,7 @@ Wer aus gesundheitlichen Gründen nicht einrücken kann, hat die aufbietende Ste
 
 <sup>3</sup>
 
-Als Personal der für den Zivilschutz zuständigen Stellen nach Artikel 1*a* Absatz 3 des Erwerbsersatzgesetzes vom 25. September 1952[^11] gelten folgende Personen, die in einem Voll- oder Teilzeitarbeitsverhältnis mit einer staatlichen Stelle stehen:
+Als Personal der für den Zivilschutz zuständigen Stellen nach Artikel 1*a* Absatz 3 des Erwerbsersatzgesetzes vom 25. September 1952[^14] gelten folgende Personen, die in einem Voll- oder Teilzeitarbeitsverhältnis mit einer staatlichen Stelle stehen:
 
 - a. Zivilschutzkommandanten und Zivilschutzkommandantinnen sowie ihre Stellvertreter und Stellvertreterinnen;
 - b. Zivilschutzinstruktoren und Zivilschutzinstruktorinnen.
@@ -525,7 +521,7 @@ Der Kanton, in dem der Einsatz erfolgen soll, hat den Nachweis zu erbringen, das
 
 ###### Art. 52 Überweisung eines Gewinnanteils an den Ausgleichsfonds der Erwerbsersatzordnung
 
-<sup>1</sup> Erwirtschaftet der Gesuchsteller oder die Gesuchstellerin mit dem Anlass einen namhaften Gewinn, so ist er oder sie verpflichtet, dem Ausgleichsfonds der Erwerbsersatzordnung einen angemessenen Teil zu überweisen. Dem BABS ist auf Verlangen die Schlussabrechnung des Anlasses vorzulegen.[^12]
+<sup>1</sup> Erwirtschaftet der Gesuchsteller oder die Gesuchstellerin mit dem Anlass einen namhaften Gewinn, so ist er oder sie verpflichtet, dem Ausgleichsfonds der Erwerbsersatzordnung einen angemessenen Teil zu überweisen. Dem BABS ist auf Verlangen die Schlussabrechnung des Anlasses vorzulegen.[^15]
 
 <sup>2</sup> Der zu überweisende Betrag entspricht höchstens der Summe des nach der Erwerbsersatzordnung an die eingesetzten Schutzdienstpflichtigen ausbezahlten Erwerbsersatzes.
 
@@ -675,7 +671,7 @@ Die Anzahl der bei Neubauten zu erstellenden Schutzplätze beträgt:
 - a. für Wohnhäuser ab 38 Zimmern: zwei Schutzplätze pro drei Zimmer;
 - b. für Spitäler, Alters- und Pflegeheime: einen Schutzplatz pro Patientenbett.
 
-<sup>1bis</sup> Als Neubauten gelten auch Anbauten, Aufbauten, Umbauten und Nutzungsänderungen, die zu zusätzlicher Wohnfläche oder einer Erhöhung der Anzahl Patientenbetten führen.[^13]
+<sup>1bis</sup> Als Neubauten gelten auch Anbauten, Aufbauten, Umbauten und Nutzungsänderungen, die zu zusätzlicher Wohnfläche oder einer Erhöhung der Anzahl Patientenbetten führen.[^16]
 
 <sup>2</sup> Halbe Zimmer werden nicht mitgezählt.
 
@@ -693,15 +689,15 @@ Die Anzahl der bei Neubauten zu erstellenden Schutzplätze beträgt:
 
 <sup>6</sup> Übersteigen die anerkannten Mehrkosten des Schutzraums 5 Prozent der Gebäudekosten, so ist die Zahl der Schutzplätze entsprechend herabzusetzen. Fällt damit deren Zahl unter 25, so hat der Eigentümer oder die Eigentümerin einen Ersatzbeitrag nach Artikel 61 Absatz 1 BZG zu entrichten.
 
-<sup>7</sup> Die Kantone können anordnen, dass in Gemeinden oder Beurteilungsgebieten (Art. 74 Abs. 1), in denen eine Unterdeckung an Schutzplätzen besteht, auch bei Wohnhäusern mit weniger als 38 Zimmern Schutzräume erstellt werden müssen.[^14]
+<sup>7</sup> Die Kantone können anordnen, dass in Gemeinden oder Beurteilungsgebieten (Art. 74 Abs. 1), in denen eine Unterdeckung an Schutzplätzen besteht, auch bei Wohnhäusern mit weniger als 38 Zimmern Schutzräume erstellt werden müssen.[^17]
 
 ###### Art. 71 Ausnahmen
 
 <sup>1</sup> Die Kantone können festlegen, dass in besonderen Fällen anstelle des Baus von Schutzräumen Ersatzbeiträge zu leisten sind; dies gilt insbesondere für Gebäude in besonders stark gefährdeten Gebieten.
 
-<sup>1bis</sup> Ist bei Anbauten, Aufbauten, Umbauten oder Nutzungsänderungen der Bau eines Schutzraums mit unverhältnismässigem Aufwand verbunden oder unmöglich, so kann die Baupflicht durch die Leistung eines Ersatzbeitrags erfüllt werden.[^15]
+<sup>1bis</sup> Ist bei Anbauten, Aufbauten, Umbauten oder Nutzungsänderungen der Bau eines Schutzraums mit unverhältnismässigem Aufwand verbunden oder unmöglich, so kann die Baupflicht durch die Leistung eines Ersatzbeitrags erfüllt werden.[^18]
 
-<sup>2</sup> Die Kantone können festlegen, dass in abgelegenen Gebäuden, in denen sich nur zeitweise Menschen aufhalten, keine Schutzräume erstellt und für diese keine Ersatzbeiträge geleistet werden müssen.[^16]
+<sup>2</sup> Die Kantone können festlegen, dass in abgelegenen Gebäuden, in denen sich nur zeitweise Menschen aufhalten, keine Schutzräume erstellt und für diese keine Ersatzbeiträge geleistet werden müssen.[^19]
 
 <sup>3</sup> Das BABS kann die Rahmenbedingungen für die Ausnahmen von der Schutzraumbaupflicht festlegen.
 
@@ -719,9 +715,9 @@ Die Anzahl der bei Neubauten zu erstellenden Schutzplätze beträgt:
 
 <sup>2</sup> Schutzräume, die vor dem 1. Januar 1987 erstellt wurden und den Mindestanforderungen entsprechen, müssen erst auf Anordnung des Bundesrats ausgerüstet werden.
 
-<sup>2bis</sup> Nicht mit Trockenklosetts und Liegestellen ausgerüstete öffentliche Schutzräume müssen damit nachgerüstet werden.[^17]
+<sup>2bis</sup> Nicht mit Trockenklosetts und Liegestellen ausgerüstete öffentliche Schutzräume müssen damit nachgerüstet werden.[^20]
 
-<sup>3</sup> Vor dem 1. Januar 1987 erstellte private Schutzräume und Schutzplätze, welche die Mindestanforderungen erfüllen, die aber nicht genügend ausgerüstet sind, müssen nachgerüstet werden, wenn sie bei einem Neubau auf dem gleichen Areal in die Berechnung nach Artikel 70 Absätze 4 und 5 einbezogen werden.[^18]
+<sup>3</sup> Vor dem 1. Januar 1987 erstellte private Schutzräume und Schutzplätze, welche die Mindestanforderungen erfüllen, die aber nicht genügend ausgerüstet sind, müssen nachgerüstet werden, wenn sie bei einem Neubau auf dem gleichen Areal in die Berechnung nach Artikel 70 Absätze 4 und 5 einbezogen werden.[^21]
 
 <sup>4</sup> Das BABS erlässt Vorgaben zur Ausrüstung der Schutzräume durch Eigentümer und Eigentümerinnen von Spitälern, Alters- und Pflegeheimen.
 
@@ -758,7 +754,7 @@ Das BABS legt die Rahmenbedingungen und das Verfahren zur Steuerung des Schutzra
 
 <sup>1</sup> Die Ersatzbeiträge nach Artikel 61 BZG sind spätestens drei Monate nach dem Baubeginn zu entrichten.
 
-<sup>2</sup> Sie betragen 1400 Franken pro nicht erstellten Schutzplatz.[^19]
+<sup>2</sup> Sie betragen 1400 Franken pro nicht erstellten Schutzplatz.[^22]
 
 <sup>3</sup> Wird ein Wohnhaus, ein Heim oder ein Spital veräussert, so geht eine noch nicht beglichene Ersatzbeitragsschuld auf den neuen Eigentümer oder die neue Eigentümerin über.
 
@@ -823,7 +819,7 @@ Das BABS regelt die Rahmenbedingungen, insbesondere:
 
 <sup>4</sup>
 
-Die Kantone übermitteln dem BABS auf Antrag eine Zusammenstellung, die pro Beurteilungsgebiet und Art des Schutzraums mindestens folgende Angaben enthält:[^20]
+Die Kantone übermitteln dem BABS auf Antrag eine Zusammenstellung, die pro Beurteilungsgebiet und Art des Schutzraums mindestens folgende Angaben enthält:[^23]
 
 - a. die Anzahl der kontrollierten Schutzräume und Schutzplätze;
 - b. die Anzahl der betriebsbereiten Schutzräume und Schutzplätze.
@@ -875,7 +871,7 @@ Das BABS genehmigt das Projekt, sofern die folgenden Voraussetzungen erfüllt si
 
 <sup>3</sup> Bei sehr seltenen Ereignissen mit einer Wiederkehrperiode von bis zu 1000 Jahren sind allfällige Schäden durch bauliche und organisatorische Massnahmen auf ein Minimum zu begrenzen.
 
-<sup>4</sup> Kulturgüterschutzräume müssen im Hinblick auf mögliche Einwirkungen, insbesondere auch durch Naturgefahren, dem aktuellen Stand der Technik entsprechen und mindestens in der Bauwerksklasse II nach der SIA-Norm 261[^21] errichtet werden.
+<sup>4</sup> Kulturgüterschutzräume müssen im Hinblick auf mögliche Einwirkungen, insbesondere auch durch Naturgefahren, dem aktuellen Stand der Technik entsprechen und mindestens in der Bauwerksklasse II nach der SIA-Norm 261[^24] errichtet werden.
 
 <sup>5</sup> Die Schutzhülle muss auf eine Nutzungsdauer von mindestens 100 Jahren ausgerichtet sein.
 
@@ -925,7 +921,7 @@ Die Kantone übermitteln dem BABS auf Antrag eine Zusammenstellung aller Kulturg
 - a. letzte erfolgte Kontrolle;
 - b. Betriebsbereitschaft;
 - c. Ort, Bezeichnung und Betreiberin;
-- d. Eigentümer oder Eigentümerin.[^22]
+- d. Eigentümer oder Eigentümerin.[^25]
 
 ###### Art. 89 Aufhebung
 
@@ -1058,7 +1054,7 @@ Das BABS kontrolliert die neuen und erneuerten Schutzanlagen.
 
 <sup>5</sup> Es regelt die Einzelheiten, insbesondere die Verantwortlichkeiten, das Verfahren, das Personal sowie die Kontrollinstrumente.
 
-###### Art. 102 Aufhebung, Umnutzung und Stilllegung von einzelnen Schutzanlagen[^23]
+###### Art. 102 Aufhebung, Umnutzung und Stilllegung von einzelnen Schutzanlagen[^26]
 
 <sup>1</sup> Die Kantone reichen dem BABS ihre Gesuche um Aufhebung oder Stilllegung einer Schutzanlage ein.
 
@@ -1076,7 +1072,7 @@ Bei der Aufhebung einer Schutzanlage ist Folgendes zu prüfen:
 
 <sup>5</sup> Es kann die Rahmenbedingungen und Vorgaben regeln.
 
-###### Art. 102a[^24] Aufhebung, Umnutzung und Stilllegung von Schutzanlagen im Rahmen der Genehmigung der Bedarfsplanung
+###### Art. 102a[^27] Aufhebung, Umnutzung und Stilllegung von Schutzanlagen im Rahmen der Genehmigung der Bedarfsplanung
 
 <sup>1</sup> Das Gesuch um Genehmigung der Bedarfsplanung gilt gleichzeitig als Gesuch um Aufhebung der nicht mehr in der Bedarfsplanung vorgesehenen Schutzanlagen.
 
@@ -1129,7 +1125,7 @@ Schutzbauten müssen einen Basisschutz gegen die Wirkungen moderner Waffen gewä
 
 Das BABS kann die technischen Einzelheiten für den Unterhalt und die Betriebsbereitschaft der Schutzbauten regeln.
 
-###### Art. 105a[^25] Werterhalt
+###### Art. 105a[^28] Werterhalt
 
 <sup>1</sup> Ist eine Schutzbaute vierzig oder mehr Jahre alt, so müssen mit Ausnahme der Schutzbauabschlüsse sämtliche Schutzbaukomponenten sowie die Ausrüstung ersetzt werden. Bei Komponenten oder Ausrüstungen, die schon ersetzt wurden, kann ein Verzicht auf den Ersatz einzelner Komponenten oder Ausrüstungen geprüft werden.
 
@@ -1198,7 +1194,7 @@ Die Aufhebung und die Änderung anderer Erlasse sind in Anhang 6 geregelt.
 
 <sup>3</sup> Die Grundlagen für die Ausbildung sind bis 31. Dezember 2022 anzupassen.
 
-<sup>4</sup> Kantonen, in denen keine genehmigte Bedarfsplanung für ihre Kommandoposten und Bereitstellungsanlagen nach Artikel 69 Absatz 2 BZG in Verbindung mit den Artikeln 91, 92 und 94 dieser Verordnung sowie Artikel 99 Absatz 4 erster Satz BZG vorliegt, wird der jährliche Pauschalbetrag (Anhang 4) bis 31. Dezember 2026 nach bisherigem Recht ausgerichtet.[^26]
+<sup>4</sup> Kantonen, in denen keine genehmigte Bedarfsplanung für ihre Kommandoposten und Bereitstellungsanlagen nach Artikel 69 Absatz 2 BZG in Verbindung mit den Artikeln 91, 92 und 94 dieser Verordnung sowie Artikel 99 Absatz 4 erster Satz BZG vorliegt, wird der jährliche Pauschalbetrag (Anhang 4) bis 31. Dezember 2026 nach bisherigem Recht ausgerichtet.[^29]
 
 ###### Art. 113 Inkrafttreten
 
@@ -1401,45 +1397,48 @@ I
 
 Die folgenden Erlasse werden aufgehoben:
 
-- 1. Verordnung vom 5. Dezember 2003[^27] über den Zivilschutz;
-- 2. Verordnung des VBS vom 9. Dezember 2003[^28] über die Funktionen, die Grade und den Sold im Zivilschutz;
-- 3. Verordnung vom 6. Juni 2008[^29] über Einsätze des Zivilschutzes zugunsten der Gemeinschaft;
-- 4. Verordnung vom 5. Dezember 2003[^30] über die medizinische Beurteilung der Schutzdiensttauglichkeit und der Schutzdienstfähigkeit.
+- 1. Verordnung vom 5. Dezember 2003[^30] über den Zivilschutz;
+- 2. Verordnung des VBS vom 9. Dezember 2003[^31] über die Funktionen, die Grade und den Sold im Zivilschutz;
+- 3. Verordnung vom 6. Juni 2008[^32] über Einsätze des Zivilschutzes zugunsten der Gemeinschaft;
+- 4. Verordnung vom 5. Dezember 2003[^33] über die medizinische Beurteilung der Schutzdiensttauglichkeit und der Schutzdienstfähigkeit.
 
 II
 
 Die nachstehenden Erlasse werden wie folgt geändert:
 
-…[^31]
+…[^34]
 
 [^1]: SR 520.1
 [^2]: SR 511.12
-[^3]: SR 833.1
-[^4]: SR 510.91
-[^5]: Fassung gemäss Anhang Ziff. 8 der V vom 3. März 2023, in Kraft seit 1. April 2023 (AS 2023 133).
-[^6]: SR 510.301
-[^7]: Fassung gemäss Ziff. I der V vom 1. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 647).
-[^8]: Fassung gemäss Anhang Ziff. 8 der V vom 3. März 2023, in Kraft seit 1. April 2023 (AS 2023 133).
-[^9]: SR 510.911
-[^10]: Fassung gemäss Anhang 2 Ziff. II 66 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
-[^11]: SR 834.1
-[^12]: Die Berichtigung vom 22. Jan. 2021 betrifft nur den französischen Text (AS 2021 27).
-[^13]: Eingefügt durch Ziff. I der V vom 22. Okt. 2025, in Kraft seit 1. Jan. 2026 (AS 2025 657).
-[^14]: Fassung gemäss Ziff. I der V vom 22. Okt. 2025, in Kraft seit 1. Jan. 2026 (AS 2025 657).
-[^15]: Eingefügt durch Ziff. I der V vom 22. Okt. 2025, in Kraft seit 1. Jan. 2026 (AS 2025 657).
-[^16]: Fassung gemäss Ziff. I der V vom 22. Okt. 2025, in Kraft seit 1. Jan. 2026 (AS 2025 657).
-[^17]: Eingefügt durch Ziff. I der V vom 22. Okt. 2025, in Kraft seit 1. Jan. 2026 (AS 2025 657).
-[^18]: Fassung gemäss Ziff. I der V vom 22. Okt. 2025, in Kraft seit 1. Jan. 2026 (AS 2025 657).
+[^3]: Fassung gemäss Anhang Ziff. 7 der V vom 1. April 2026, in Kraft seit 1. Juni 2026 (AS 2026 174).
+[^4]: SR 833.1
+[^5]: SR 510.91
+[^6]: Fassung gemäss Anhang Ziff. 8 der V vom 3. März 2023, in Kraft seit 1. April 2023 (AS 2023 133).
+[^7]: Aufgehoben durch Anhang Ziff. 7 der V vom 1. April 2026, mit Wirkung seit 1. Juni 2026 (AS 2026 174).
+[^8]: SR 510.301
+[^9]: Fassung gemäss Ziff. I der V vom 1. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 647).
+[^10]: Fassung gemäss Anhang Ziff. 8 der V vom 3. März 2023, in Kraft seit 1. April 2023 (AS 2023 133).
+[^11]: SR 510.911
+[^12]: Fassung gemäss Anhang 2 Ziff. II 66 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
+[^13]: Fassung gemäss Anhang Ziff. 7 der V vom 1. April 2026, in Kraft seit 1. Juni 2026 (AS 2026 174).
+[^14]: SR 834.1
+[^15]: Die Berichtigung vom 22. Jan. 2021 betrifft nur den französischen Text (AS 2021 27).
+[^16]: Eingefügt durch Ziff. I der V vom 22. Okt. 2025, in Kraft seit 1. Jan. 2026 (AS 2025 657).
+[^17]: Fassung gemäss Ziff. I der V vom 22. Okt. 2025, in Kraft seit 1. Jan. 2026 (AS 2025 657).
+[^18]: Eingefügt durch Ziff. I der V vom 22. Okt. 2025, in Kraft seit 1. Jan. 2026 (AS 2025 657).
 [^19]: Fassung gemäss Ziff. I der V vom 22. Okt. 2025, in Kraft seit 1. Jan. 2026 (AS 2025 657).
-[^20]: Fassung gemäss Ziff. I der V vom 22. Okt. 2025, in Kraft seit 1. Jan. 2026 (AS 2025 657).
-[^21]: Die SIA-Norm 261 kann im Internet beim Schweizerischen Ingenieur- und Architektenverein kostenpflichtig abgerufen werden ( www.sia.ch > sia.shop > Normenwerk > Architekt > 261).
-[^22]: Eingefügt durch Ziff. I der V vom 22. Okt. 2025, in Kraft seit 1. Jan. 2026 (AS 2025 657).
+[^20]: Eingefügt durch Ziff. I der V vom 22. Okt. 2025, in Kraft seit 1. Jan. 2026 (AS 2025 657).
+[^21]: Fassung gemäss Ziff. I der V vom 22. Okt. 2025, in Kraft seit 1. Jan. 2026 (AS 2025 657).
+[^22]: Fassung gemäss Ziff. I der V vom 22. Okt. 2025, in Kraft seit 1. Jan. 2026 (AS 2025 657).
 [^23]: Fassung gemäss Ziff. I der V vom 22. Okt. 2025, in Kraft seit 1. Jan. 2026 (AS 2025 657).
-[^24]: Eingefügt durch Ziff. I der V vom 22. Okt. 2025, in Kraft seit 1. Jan. 2026 (AS 2025 657).
+[^24]: Die SIA-Norm 261 kann im Internet beim Schweizerischen Ingenieur- und Architektenverein kostenpflichtig abgerufen werden ( www.sia.ch > sia.shop > Normenwerk > Architekt > 261).
 [^25]: Eingefügt durch Ziff. I der V vom 22. Okt. 2025, in Kraft seit 1. Jan. 2026 (AS 2025 657).
-[^26]: Eingefügt durch Ziff. I der V vom 22. Okt. 2025, in Kraft seit 1. Jan. 2026 (AS 2025 657).
-[^27]: [AS 2003 5147; 2006 4705 Ziff. II 41; 2008 2887 Art. 15; 2009 6667 Anhang 36 Ziff. 7; 2011 5903; 2012 6493 Anhang 2 Ziff. 3; 2015 195; 2018 641 Ziff. III]
-[^28]: [AS 2003 5161; 2012 449; 2015 3933]
-[^29]: [AS 2008 2887; 2015 195 Anhang Ziff. 2]
-[^30]: [AS 2003 5179; 2005 2885 Anhang Ziff. 6; 2012 6493 Anhang 2 Ziff. 4]
-[^31]: Die Änderungen können unter AS 2020 5031 konsultiert werden.
+[^26]: Fassung gemäss Ziff. I der V vom 22. Okt. 2025, in Kraft seit 1. Jan. 2026 (AS 2025 657).
+[^27]: Eingefügt durch Ziff. I der V vom 22. Okt. 2025, in Kraft seit 1. Jan. 2026 (AS 2025 657).
+[^28]: Eingefügt durch Ziff. I der V vom 22. Okt. 2025, in Kraft seit 1. Jan. 2026 (AS 2025 657).
+[^29]: Eingefügt durch Ziff. I der V vom 22. Okt. 2025, in Kraft seit 1. Jan. 2026 (AS 2025 657).
+[^30]: [AS 2003 5147; 2006 4705 Ziff. II 41; 2008 2887 Art. 15; 2009 6667 Anhang 36 Ziff. 7; 2011 5903; 2012 6493 Anhang 2 Ziff. 3; 2015 195; 2018 641 Ziff. III]
+[^31]: [AS 2003 5161; 2012 449; 2015 3933]
+[^32]: [AS 2008 2887; 2015 195 Anhang Ziff. 2]
+[^33]: [AS 2003 5179; 2005 2885 Anhang Ziff. 6; 2012 6493 Anhang 2 Ziff. 4]
+[^34]: Die Änderungen können unter AS 2020 5031 konsultiert werden.
