@@ -3,8 +3,8 @@ jurisdiction: "NW"
 number: "165.1"
 title: "Gesetz über das öffentlich-rechtliche Arbeitsverhältnis"
 lang: "de"
-version: "2026-01-01"
-source: "https://gesetze.nw.ch/api/de/texts_of_law/165.1/versions/1434/show_as_json"
+version: "2026-06-01"
+source: "https://gesetze.nw.ch/api/de/texts_of_law/165.1/versions/1546/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/13231"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Gesetz<br>über das öffentlich-rechtliche Arbeitsverhältnis \*
 
 (Personalgesetz, PersG)
 
-vom 03.06.1998 (Stand 01.01.2026)
+vom 03.06.1998 (Stand 01.06.2026)
 
 Der Landrat von Nidwalden,
 
@@ -45,7 +45,7 @@ beschliesst:
 - 1. die Gemeindeversammlung die Aufgaben wahr, welche die Personalgesetzgebung dem Landrat zuweist;
 - 2. der administrative Rat die Aufgaben wahr, welche die Personalgesetzgebung dem Regierungsrat zuweist.
 
-<sup>4</sup> Die Anpassung der Lohnsumme für das folgende Jahr gemäss Art. 33 Abs. 2 Ziff. 2 und Abs. 3 hat sich am Beschluss des Landrates für das Kantonspersonal zu orientieren. \*
+<sup>4</sup> Die Gemeinden haben sich bei der Anpassung der Löhne an die steigende Teuerung am Beschluss des Landrates zum Teuerungsausgleich gemäss Art. 35a zu orientieren. \*
 
 <sup>5</sup> Die Entlöhnung der Lehrpersonen der Gemeinden richtet sich nach Art. 23 des Bildungsgesetzes[^1] \*
 
@@ -255,32 +255,21 @@ beschliesst:
 
 <sup>2</sup> Der Regierungsrat kann in begründeten Fällen vom Leistungslohnband abweichen.
 
-###### Art. 32 \* Lohnsumme 1. Begriff
+###### Art. 32–34 \* …
 
-<sup>1</sup> Die Lohnsumme ist der für die Erfüllung des Leistungsauftrages zur Verfügung gestellte Betrag zur Bezahlung der individuellen Löhne.
+###### Art. 35 \* Lohnanpassung 1. Grundsatz \*
 
-<sup>2</sup> Die Sozialzulagen, die Anerkennungsprämien, die Treueprämien und die erforderlichen Mittel für den Entlöhnungsnachgenuss sind nicht Bestandteil der Lohnsumme.
+<sup>1</sup> Der Regierungsrat legt fest, wie die zur Verfügung stehenden Mittel generell und leistungsbezogen zu verteilen sind. Der Teuerungsausgleich gemäss Art. 35a ist für die generelle Lohnanpassung und nicht für die individuelle Lohnentwicklung der bestehenden Mitarbeiterinnen und Mitarbeiter einzusetzen. \*
 
-###### Art. 33 \* 2. Festlegung
+<sup>2</sup> Die Gerichte, die Schlichtungsbehörde und die Staatsanwaltschaft sind an diesen Entscheid gebunden. \*
 
-<sup>1</sup> Der Landrat legt auf Antrag des Regierungsrates beziehungsweise des Obergerichts mit dem Budget die Lohnsumme für das folgende Jahr fest.
+###### Art. 35a \* 2. Teuerungsausgleich
 
-<sup>2</sup> Dabei ist die bisher zur Verfügung gestellte Lohnsumme wie folgt anzupassen:
+<sup>1</sup> Der Landrat kann bei steigender Teuerung jeweils im Rahmen des Budgets eine Anpassung der Löhne auf Jahresbeginn beschliessen. Der Stand des Landesindexes für Konsumentenpreise Ende Juni ist dabei massgebend.
 
-- 1. um den Betrag, der sich aus der Erweiterung oder Verminderung des Leistungsauftrages ergibt;
-- 2. um den Betrag für generelle sowie leistungsbezogene Lohnanpassungen.
+<sup>2</sup> Bei seinem Entscheid lässt sich der Landrat von der Wirtschaftslage und der Lage der Kantonsfinanzen leiten.
 
-<sup>3</sup> Der Landrat kann die Lohnsumme des Kantons und der Gemeinden zusätzlich anpassen, um dem Arbeitsmarkt oder der Lohnstruktur Rechnung zu tragen. \*
-
-###### Art. 34 \* 3. Nachtragskredit
-
-<sup>1</sup> Wird der Leistungsauftrag nach erfolgter Genehmigung des Budgets erweitert, hat der Landrat die erforderlichen Mittel durch Anpassung der Lohnsumme bereitzustellen.
-
-<sup>2</sup> Der Nachtragskredit ist gleichzeitig mit der Erweiterung des Leistungsauftrages zu beschliessen.
-
-###### Art. 35 \* Lohnanpassung
-
-<sup>1</sup> Der Regierungsrat legt fest, wie die zur Verfügung stehenden Mittel generell und leistungsbezogen zu verteilen sind.
+<sup>3</sup> Unterbleibt eine Teuerungsanpassung ganz oder teilweise, kann der Landrat im Rahmen eines künftigen Budgets eine Angleichung an den Landesindex für Konsumentenpreise beschliessen.
 
 ### 4.2.4 Weitere Ansprüche
 
@@ -355,7 +344,7 @@ beschliesst:
 
 <sup>1</sup> Mitarbeiterinnen und Mitarbeiter haben die Übernahme einer bezahlten beruflichen oder nebenberuflichen Tätigkeit oder eines Mandats vorgängig der Anstellungsinstanz zu melden. \*
 
-<sup>2</sup> Die Anstellungsinstanz kann die Übernahme der bezahlten nebenberuflichen Tätigkeit beziehungsweise des Mandats mittels Verfügung untersagen, wenn dies zu einem Interessenkonflikt oder zu einer zeitlichen Überbeanspruchung führen kann. Nachträglich darf die Ausübung der nebenberuflichen Tätigkeit beziehunsweise des Mandats nur untersagt werden, wenn sich seit der ordnungsgemässen Meldung die Verhältnisse erheblich geändert haben. \*
+<sup>2</sup> Die Anstellungsinstanz kann die Übernahme der bezahlten nebenberuflichen Tätigkeit beziehungsweise des Mandats mittels Verfügung untersagen, wenn dies zu einem Interessenkonflikt oder zu einer zeitlichen Überbeanspruchung führen kann. Nachträglich darf die Ausübung der nebenberuflichen Tätigkeit beziehungsweise des Mandats nur untersagt werden, wenn sich seit der ordnungsgemässen Meldung die Verhältnisse erheblich geändert haben. \*
 
 <sup>3</sup> Übt die Mitarbeiterin beziehungsweise der Mitarbeiter die bezahlten nebenberufliche Tätigkeit beziehungsweise das Mandat trotz rechtskräftiger Untersagung aus, stellt dies einen wesentlichen Kündigungsgrund gemäss Art. 59 Abs. 1 Ziff. 5 dar. \*
 
@@ -811,6 +800,14 @@ A 1998, 981, 1530
 | 31.05.2023 | 01.10.2023 | Art. 74a | eingefügt | 2023-031 |
 | 31.05.2023 | 01.10.2023 | Art. 84 Abs. 2, 1a. | eingefügt | 2023-031 |
 | 23.10.2024 | 01.01.2026 | Art. 2 Abs. 2, 2. | geändert | 2025-052 |
+| 04.02.2026 | 01.06.2026 | Art. 2 Abs. 4 | geändert | 2026-023 |
+| 04.02.2026 | 01.06.2026 | Art. 32 | aufgehoben | 2026-023 |
+| 04.02.2026 | 01.06.2026 | Art. 33 | aufgehoben | 2026-023 |
+| 04.02.2026 | 01.06.2026 | Art. 34 | aufgehoben | 2026-023 |
+| 04.02.2026 | 01.06.2026 | Art. 35 | Titel geändert | 2026-023 |
+| 04.02.2026 | 01.06.2026 | Art. 35 Abs. 1 | geändert | 2026-023 |
+| 04.02.2026 | 01.06.2026 | Art. 35 Abs. 2 | eingefügt | 2026-023 |
+| 04.02.2026 | 01.06.2026 | Art. 35a | eingefügt | 2026-023 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -830,6 +827,7 @@ A 1998, 981, 1530
 | Art. 2 Abs. 2, 2. | 23.10.2024 | 01.01.2026 | geändert | 2025-052 |
 | Art. 2 Abs. 3 | 31.05.2023 | 01.10.2023 | eingefügt | 2023-031 |
 | Art. 2 Abs. 4 | 31.05.2023 | 01.10.2023 | eingefügt | 2023-031 |
+| Art. 2 Abs. 4 | 04.02.2026 | 01.06.2026 | geändert | 2026-023 |
 | Art. 2 Abs. 5 | 31.05.2023 | 01.10.2023 | eingefügt | 2023-031 |
 | Art. 3 | 31.05.2023 | 01.10.2023 | Titel geändert | 2023-031 |
 | Art. 3 Abs. 1 | 31.05.2023 | 01.10.2023 | geändert | 2023-031 |
@@ -852,10 +850,17 @@ A 1998, 981, 1530
 | Art. 24 Abs. 2 | 13.03.2002 | 01.01.2003 | geändert | A 2002, 391, 1178 |
 | Art. 26 Abs. 1 | 31.05.2023 | 01.10.2023 | geändert | 2023-031 |
 | Art. 32 | 18.11.2009 | 01.05.2010 | totalrevidiert | A 2009, 2103, A 2010, 739 |
+| Art. 32 | 04.02.2026 | 01.06.2026 | aufgehoben | 2026-023 |
 | Art. 33 | 18.11.2009 | 01.05.2010 | totalrevidiert | A 2009, 2103, A 2010, 739 |
+| Art. 33 | 04.02.2026 | 01.06.2026 | aufgehoben | 2026-023 |
 | Art. 33 Abs. 3 | 23.10.2013 | 01.01.2014 | geändert | A 2013, 1757; A 2014, 9 |
 | Art. 34 | 18.11.2009 | 01.05.2010 | totalrevidiert | A 2009, 2103, A 2010, 739 |
+| Art. 34 | 04.02.2026 | 01.06.2026 | aufgehoben | 2026-023 |
 | Art. 35 | 18.11.2009 | 01.05.2010 | totalrevidiert | A 2009, 2103, A 2010, 739 |
+| Art. 35 | 04.02.2026 | 01.06.2026 | Titel geändert | 2026-023 |
+| Art. 35 Abs. 1 | 04.02.2026 | 01.06.2026 | geändert | 2026-023 |
+| Art. 35 Abs. 2 | 04.02.2026 | 01.06.2026 | eingefügt | 2026-023 |
+| Art. 35a | 04.02.2026 | 01.06.2026 | eingefügt | 2026-023 |
 | Art. 40 Abs. 2 | 25.09.2013 | 01.01.2014 | geändert | A 2013, 1582; A 2014, 9 |
 | Art. 48 Abs. 1 | 31.05.2023 | 01.10.2023 | geändert | 2023-031 |
 | Art. 48 Abs. 2 | 31.05.2023 | 01.10.2023 | geändert | 2023-031 |
