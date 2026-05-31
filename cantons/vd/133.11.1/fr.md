@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "133.11.1"
 title: "RÈGLEMENT d'application de la loi du 17 novembre 1975 sur la police cantonale"
 lang: "fr"
-version: "2019-10-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/650cc7d1-996c-4c08-baa2-c04c08250f93/html"
+version: "2026-06-01"
+source: "https://prestations.vd.ch/pub/blv-publication/actes/consolide/133.11.1?id=4edbcd50-5e7f-4242-ab37-867ba0e7dc7a"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18970"
 format: "portal-html"
 ---
@@ -453,9 +453,7 @@ sur la durée résultant du calcul opéré selon la lettre a, un coefficient de 
 
 ###### Art. 63 ...[^45]
 
-<sup>1</sup> ...
-
-<sup>2</sup> ...
+...
 
 ###### Art. 64 Affectation et mutations
 
@@ -556,7 +554,7 @@ sur la durée résultant du calcul opéré selon la lettre a, un coefficient de 
 
 <sup>1</sup> Le personnel de la police de sûreté doit prendre son service en tenue correcte. Un ordre de service soumis à l'approbation du chef du département fixe les détails de cette tenue et précise si et dans quelles circonstances une autre tenue adaptée aux exigences du service doit être portée.
 
-###### Art. 78 Identité judiciaire et laboratoires[^54]
+###### Art. 78 Identité judiciaire et laboratoires
 
 <sup>1</sup> L'identité judiciaire et les laboratoires sont rattachés à la police de sûreté.
 
@@ -586,25 +584,25 @@ sur la durée résultant du calcul opéré selon la lettre a, un coefficient de 
 [^7]: Loi du 19.05.2009 d'introduction du Code de procédure pénale suisse (BLV 312.01)
 [^8]: Historique: Modif. 11 du 16.12.2002 (Abrogation Art. 8; entrée en vigueur au 01.01.2003)
 [^9]: Historique: Modif. 16 du 21.01.2015 (Abrogation Al. 4; entrée en vigueur au 01.01.2015)
-[^10]: Historique: Modif. 9 du 19.03.1997 (Modification Al. 1 a ch.7; entrée en vigueur au 19.03.1997; Abrogation Al. 1 a ch.4, b ch.4; entrée en vigueur au 19.03.1997) / Modif. 14 du 19.12.2011 (Modification Al. 1; entrée en vigueur au 01.01.2012) / Modif. 16 du 21.01.2015 (Modification Al. 1 a ch.3, 1 b ch.3; entrée en vigueur au 01.01.2015; Abrogation Al. 1 c; entrée en vigueur au 01.01.2015) / Modif. 18 du 11.09.2019 (Modification Al. 1, a, 4,6; entrée en vigueur au 01.10.2019; Modification Al. 1, b, 6; entrée en vigueur au 01.10.2019) / Modif. 19 du 06.05.2026 (Abrogation Al. 1, a, 3,6; entrée en vigueur au 01.06.2026; Abrogation Al. 1, b, 3,6; entrée en vigueur au 01.06.2026; Introduction Art. 76, Al. 1-2; entrée en vigueur au 01.06.2026)
+[^10]: Historique: Modif. 9 du 19.03.1997 (Modification Al. 1 a ch.7; entrée en vigueur au 19.03.1997; Abrogation Al. 1 a ch.4, b ch.4; entrée en vigueur au 19.03.1997) / Modif. 14 du 19.12.2011 (Modification Al. 1; entrée en vigueur au 01.01.2012) / Modif. 16 du 21.01.2015 (Modification Al. 1 a ch.3, 1 b ch.3; entrée en vigueur au 01.01.2015; Abrogation Al. 1 c; entrée en vigueur au 01.01.2015) / Modif. 18 du 11.09.2019 (Modification Al. 1, a, 4,6; entrée en vigueur au 01.10.2019; Modification Al. 1, b, 6; entrée en vigueur au 01.10.2019)
 [^11]: Historique: Modif. 16 du 21.01.2015 (Modification Art. 15; entrée en vigueur au 01.01.2015)
-[^12]: Historique: Modif. 11 du 16.12.2002 (Abrogation Al. 3; entrée en vigueur au 01.01.2003) / Modif. 16 du 21.01.2015 (Modification Al. 1,2; entrée en vigueur au 01.01.2015) / Modif. 19 du 06.05.2026 (Modification Al. 2; entrée en vigueur au 01.06.2026; Introduction Art. 76, Al. 1-2; entrée en vigueur au 01.06.2026)
-[^13]: Historique: Modif. 16 du 21.01.2015 (Modification Art. 17; entrée en vigueur au 01.01.2015) / Modif. 19 du 06.05.2026 (Modification Al. 1; entrée en vigueur au 01.06.2026; Introduction Art. 76, Al. 1-2; entrée en vigueur au 01.06.2026)
+[^12]: Historique: Modif. 11 du 16.12.2002 (Abrogation Al. 3; entrée en vigueur au 01.01.2003) / Modif. 16 du 21.01.2015 (Modification Al. 1,2; entrée en vigueur au 01.01.2015)
+[^13]: Historique: Modif. 16 du 21.01.2015 (Modification Art. 17; entrée en vigueur au 01.01.2015)
 [^14]: Historique: Modif. 4 du 07.11.1984 (Abrogation Al. 2; entrée en vigueur au 01.01.1985) / Modif. 18 du 11.09.2019 (Modification Al. 1; entrée en vigueur au 01.10.2019)
 [^15]: Historique: Modif. 4 du 07.11.1984 (Introduction Al. 2; entrée en vigueur au 01.01.1985) / Modif. 11 du 16.12.2002 (Modification Al. 1; entrée en vigueur au 01.01.2003; Abrogation Al. 2; entrée en vigueur au 01.01.2003) / Modif. 17 du 02.12.2015 (Modification Al. 1; entrée en vigueur au 01.09.2016)
 [^16]: Historique: Modif. 11 du 16.12.2002 (Abrogation Art. 22; entrée en vigueur au 01.01.2003)
 [^17]: Historique: Modif. 15 du 04.06.2014 (Introduction Al. 1 ch.3, 2; entrée en vigueur au 01.07.2014)
 [^18]: Historique: Modif. 15 du 04.06.2014 (Introduction Art. 23a; entrée en vigueur au 01.07.2014)
 [^19]: Historique: Modif. 6 du 16.06.1989 (Modification Art. 32; entrée en vigueur au 01.06.1989) / Modif. 11 du 16.12.2002 (Modification Art. 32; entrée en vigueur au 01.01.2003)
-[^20]: Historique: Modif. 16 du 21.01.2015 (Modification Al. 2; entrée en vigueur au 01.01.2015) / Modif. 19 du 06.05.2026 (Modification Al. 1-2; entrée en vigueur au 01.06.2026; Abrogation Al. 3; entrée en vigueur au 01.06.2026; Introduction Art. 76, Al. 1-2; entrée en vigueur au 01.06.2026)
+[^20]: Historique: Modif. 16 du 21.01.2015 (Modification Al. 2; entrée en vigueur au 01.01.2015)
 [^21]: Historique: Modif. 11 du 16.12.2002 (Modification Al. 1,2; entrée en vigueur au 01.01.2003; Abrogation Al. 3; entrée en vigueur au 01.01.2003)
 [^22]: Loi du 12.11.2001 sur le personnel de l'Etat de Vaud (BLV 172.31)
 [^23]: Historique: Modif. 11 du 16.12.2002 (Modification Art. 37; entrée en vigueur au 01.01.2003)
 [^24]: Historique: Modif. 11 du 16.12.2002 (Modification Art. 39; entrée en vigueur au 01.01.2003)
-[^25]: Historique: Modif. 5 du 28.10.1987 (Introduction Art. 39a; entrée en vigueur au 01.01.1988) / Modif. 10 du 04.02.1998 (Abrogation Al. 2; entrée en vigueur au 01.01.1998) / Modif. 19 du 06.05.2026 (Abrogation Al. 1; entrée en vigueur au 01.06.2026; Introduction Art. 76, Al. 1-2; entrée en vigueur au 01.06.2026)
+[^25]: Historique: Modif. 5 du 28.10.1987 (Introduction Art. 39a; entrée en vigueur au 01.01.1988) / Modif. 10 du 04.02.1998 (Abrogation Al. 2; entrée en vigueur au 01.01.1998)
 [^26]: Historique: Modif. 10 du 04.02.1998 (Modification Al. 1-4; entrée en vigueur au 01.01.1998; Abrogation Al. 5-7; entrée en vigueur au 01.01.1998) / Modif. 11 du 16.12.2002 (Modification Al. 2; entrée en vigueur au 01.01.2003) / Modif. 16 du 21.01.2015 (Modification Al. 1; entrée en vigueur au 01.01.2015; Introduction Al. 1bis; entrée en vigueur au 01.01.2015) / Modif. 18 du 11.09.2019 (Modification Al. 1,1bis; entrée en vigueur au 01.10.2019)
 [^27]: Historique: Modif. 16 du 21.01.2015 (Modification Al. 1; entrée en vigueur au 01.01.2015)
-[^28]: Historique: Modif. 3 du 02.12.1983 (Abrogation Art. 41; entrée en vigueur au 01.01.1984) / Modif. 11 du 16.12.2002 (Modification Art. 41; entrée en vigueur au 01.01.2003) / Modif. 19 du 06.05.2026 (Modification Al. 2; entrée en vigueur au 01.06.2026; Introduction Art. 76, Al. 1-2; entrée en vigueur au 01.06.2026)
+[^28]: Historique: Modif. 3 du 02.12.1983 (Abrogation Art. 41; entrée en vigueur au 01.01.1984) / Modif. 11 du 16.12.2002 (Modification Art. 41; entrée en vigueur au 01.01.2003)
 [^29]: Historique: Modif. 16 du 21.01.2015 (Introduction Art. 41a; entrée en vigueur au 01.01.2015)
 [^30]: Historique: Modif. 16 du 21.01.2015 (Introduction Art. 41b; entrée en vigueur au 01.01.2015)
 [^31]: Historique: Modif. 16 du 21.01.2015 (Introduction Art. 41c; entrée en vigueur au 01.01.2015)
@@ -627,7 +625,6 @@ sur la durée résultant du calcul opéré selon la lettre a, un coefficient de 
 [^48]: Historique: Modif. 7 du 22.06.1990 (Abrogation Art. 69; entrée en vigueur au 22.06.1990)
 [^49]: Historique: Modif. 11 du 16.12.2002 (Abrogation Al. 1; entrée en vigueur au 01.01.2003)
 [^50]: Historique: Modif. 11 du 16.12.2002 (Modification Al. 2; entrée en vigueur au 01.01.2003)
-[^51]: Historique: Modif. 1 du 01.02.1978 (Modification Art. 73; entrée en vigueur au 01.02.1978) / Modif. 2 du 17.06.1983 (Modification Al. 1 b-d; entrée en vigueur au 17.06.1983) / Modif. 11 du 16.12.2002 (Modification Art. 73; entrée en vigueur au 01.01.2003) / Modif. 16 du 21.01.2015 (Modification Art. 73; entrée en vigueur au 01.01.2015) / Modif. 19 du 06.05.2026 (Abrogation Al. 1, a, 3; entrée en vigueur au 01.06.2026; Introduction Art. 76, Al. 1-2; entrée en vigueur au 01.06.2026)
+[^51]: Historique: Modif. 1 du 01.02.1978 (Modification Art. 73; entrée en vigueur au 01.02.1978) / Modif. 2 du 17.06.1983 (Modification Al. 1 b-d; entrée en vigueur au 17.06.1983) / Modif. 11 du 16.12.2002 (Modification Art. 73; entrée en vigueur au 01.01.2003) / Modif. 16 du 21.01.2015 (Modification Art. 73; entrée en vigueur au 01.01.2015)
 [^52]: Historique: Modif. 11 du 16.12.2002 (Modification Al. 2; entrée en vigueur au 01.01.2003; Abrogation Al. 3; entrée en vigueur au 01.01.2003) / Modif. 18 du 11.09.2019 (Abrogation tArt; entrée en vigueur au 01.10.2019; Abrogation Al. 1-2; entrée en vigueur au 01.10.2019)
-[^53]: Historique: Modif. 11 du 16.12.2002 (Abrogation Art. 76; entrée en vigueur au 01.01.2003) / Modif. 19 du 06.05.2026 (Modification tArt; entrée en vigueur au 01.06.2026; Introduction Al. 1-2; entrée en vigueur au 01.06.2026)
-[^54]: Historique: Modif. 19 du 06.05.2026 (Introduction Art. 76, Al. 1-2; entrée en vigueur au 01.06.2026; Abrogation tArt; entrée en vigueur au 01.06.2026; Abrogation Al. 1-2; entrée en vigueur au 01.06.2026)
+[^53]: Historique: Modif. 11 du 16.12.2002 (Abrogation Art. 76; entrée en vigueur au 01.01.2003)
