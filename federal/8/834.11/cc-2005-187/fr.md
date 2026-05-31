@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2005/187"
 title: "Ordonnance du 24 novembre 2004 sur les allocations pour perte de gain (OAPG)"
 short: "OAPG"
 lang: "fr"
-version: "2025-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/187/20250101/fr/xml/fedlex-data-admin-ch-eli-cc-2005-187-20250101-fr-xml-7.xml"
+version: "2026-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/187/20260601/fr/xml/fedlex-data-admin-ch-eli-cc-2005-187-20260601-fr-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur les allocations pour perte de gain
 
 (OAPG)[^1]
 
-du 24 novembre 2004 (État le 1<sup>er</sup> janvier 2025)
+du 24 novembre 2004 (État le 1<sup>er</sup> juin 2026)
 
 Le Conseil fédéral suisse,
 
@@ -194,7 +194,7 @@ L’Office fédéral des assurances sociales remet le formulaire de demande et l
 
 <sup>4</sup> Les jours donnant droit à l’allocation ne doivent être attestés qu’une seule fois.
 
-<sup>5</sup> La caisse de compensation compétente établit un duplicata lorsqu’une demande d’allocation est déposée au moyen d’un formulaire papier officiel et qu’elle contient des éléments erronés ou que le formulaire a été égaré. Elle y atteste le nombre de jours donnant droit à l’allocation en se fondant sur les données contenues dans le système d’information prévu à l’art. 21*a* LAPG, sur le livret de service, sur l’attestation de cours ou sur un extrait du système d’information du service civil.[^26]
+<sup>5</sup> La caisse de compensation compétente établit un duplicata lorsqu’une demande d’allocation est déposée au moyen d’un formulaire papier officiel et qu’elle contient des éléments erronés ou que le formulaire a été égaré. Elle y atteste le nombre de jours de service donnant droit à l’allocation en se fondant sur les données contenues dans le système d’information prévu à l’art. 21*a* LAPG, sur l’attestation de cours ou sur un extrait du système d’information du service civil.[^26]
 
 ###### Art. 17[^27] Attestation du salaire par l’employeur (art. 19, al. 3, LAPG)
 
@@ -729,7 +729,7 @@ La présente ordonnance entre en vigueur le 1<sup>er</sup> juillet 2005.
 [^23]: Nouvelle teneur selon le ch. I de l’O du 20 nov. 2024 (Numérisation dans le régime des APG: phase d’introduction du système d’information), en vigueur depuis le 1er janv. 2025 (RO 2024 719).
 [^24]: Nouvelle teneur selon le ch. I de l’O du 20 nov. 2024 (Numérisation dans le régime des APG: phase d’introduction du système d’information), en vigueur depuis le 1er janv. 2025 (RO 2024 719).
 [^25]: Depuis le 1er janv. 2019: Office fédéral du service civil.
-[^26]: Nouvelle teneur selon le ch. I de l’O du 20 nov. 2024 (Numérisation dans le régime des APG: phase d’introduction du système d’information), en vigueur depuis le 1er janv. 2025 (RO 2024 719).
+[^26]: Nouvelle teneur selon l’annexe ch. 9 de l’O du 1er avr. 2026, en vigueur depuis le 1er juin 2026 (RO 2026 174).
 [^27]: Nouvelle teneur selon le ch. I de l’O du 20 nov. 2024 (Numérisation dans le régime des APG: phase d’introduction du système d’information), en vigueur depuis le 1er janv. 2025 (RO 2024 719).
 [^28]: Nouvelle teneur selon le ch. I de l’O du 20 nov. 2024 (Numérisation dans le régime des APG: phase d’introduction du système d’information), en vigueur depuis le 1er janv. 2025 (RO 2024 719).
 [^29]: Nouvelle teneur selon le ch. I de l’O du 20 nov. 2024 (Numérisation dans le régime des APG: phase d’introduction du système d’information), en vigueur depuis le 1er janv. 2025 (RO 2024 719).
