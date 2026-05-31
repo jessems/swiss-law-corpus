@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "340.95.4"
 title: "RÈGLEMENT concordataire sur l'exécution des peines sous la forme du travail d'intérêt général"
 lang: "fr"
-version: "2018-01-01"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/84b8e261-28a9-4a57-bcf6-1d48c81e183f/html"
+version: "2026-06-01"
+source: "https://prestations.vd.ch/pub/blv-publication/actes/consolide/340.95.4?id=5e2be99a-ef9f-473d-8bdb-b8cf5e860056"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24363"
 format: "portal-html"
 ---
@@ -81,8 +81,8 @@ la peine d'ensemble, si le juge a fixé une peine d'ensemble dans une nouvelle a
 - a. une demande de la personne condamnée ;
 - b. pas de crainte qu'elle ne s'enfuie ;
 - c. pas de crainte qu'elle ne commette d'autres infractions ;
-- d. une autorisation de séjour en suisse ;
-- e. pas d'expulsion en vertu des art. 66a et 66a<sup>bis</sup>CP[^1] ;
+- d. ...
+- e. ...
 - f. l'autorisation de la personne condamnée de communiquer à l'employeur [Est un employeur au sens du présent règlement toute institution ou personne auprès de laquelle une personne condamnée exécute un TIG] l'infraction qui a conduit à la sanction ;
 - g. des garanties quant au respect des conditions-cadre posées par l'autorité d'exécution et par l'entreprise d'engagement.
 
@@ -95,7 +95,8 @@ la peine d'ensemble, si le juge a fixé une peine d'ensemble dans une nouvelle a
 - a. informe la personne condamnée des modalités de cette forme d'exécution;
 - b. impartit à la personne condamnée un délai pour le dépôt d'une demande relative à cette forme particulière d'exécution ;
 - c. examine la demande de la personne condamnée et les pièces jointes ;
-- d. statue sur la demande et, en cas d'acceptation, fixe le lieu et le début de l'exécution, ainsi que les conditions auxquelles elle est soumise.
+- d. contacte, si nécessaire, toutes les autorités compétentes, notamment en matière de droit des étrangers, en vue de s'assurer de la compatibilité de cette forme d'exécution avec la situation personnelle de la personne condamnée ;
+- e. statue sur la demande et, en cas d'acceptation, fixe le lieu et le début de l'exécution, ainsi que les conditions auxquelles elle est soumise.
 
 ###### Art. 8 Obligation de la personne condamnée
 
@@ -143,7 +144,7 @@ la peine d'ensemble, si le juge a fixé une peine d'ensemble dans une nouvelle a
 
 <sup>1</sup> Le cumul d'une peine privative de liberté de substitution pour amende ou peine pécuniaire pendant l'exécution du TIG implique en règle générale l'interruption du TIG.
 
-<sup>2</sup> Si la personne condamnée ne remplit plus les conditions personnelles pour le TIG ou si elle y renonce, celui-ci est interrompu. Le solde de peine privative de liberté est exécuté sous la forme ordinaire ou sous celle de la semi-détention, si elle en remplit les conditions. Le cas échéant, la peine pécuniaire ou l'amende est recouvrée.
+<sup>2</sup> Si la personne condamnée ne remplit plus les conditions fixées aux art. 4, 5 et 6 ou si elle y renonce, le TIG est interrompu. Le solde de peine privative de liberté est exécuté sous la forme ordinaire ou sous celle de la semi-détention, si elle en remplit les conditions. Le cas échéant, la peine pécuniaire ou l'amende est recouvrée.
 
 # Chapitre VI Violation des règles / non-respect du plan d'exécution
 
@@ -218,6 +219,6 @@ la peine d'ensemble, si le juge a fixé une peine d'ensemble dans une nouvelle a
 [^2]: Ordonnance du 19.09.2006 relative au code pénal et au code pénal militaire (RS 311.01)
 [^3]: Concordat du 10.04.2006 sur l'exécution des peines privatives de liberté et des mesures concernant les adultes et les jeunes adultes dans les cantons latins (BLV 340.93)
 [^4]: Loi fédérale du 18.03.2016 sur les amendes d'ordre (RS 314.1)
-[^5]: Historique: Modif. 1 du 22.04.2026 (Abrogation Al. 1, d-e; entrée en vigueur au 01.06.2026; Introduction Art. 7, Al. 1, e; entrée en vigueur au 01.06.2026)
+[^5]: Historique: Modif. 1 du 22.04.2026 (Abrogation Al. 1, d-e; entrée en vigueur au 01.06.2026)
 [^6]: Historique: Modif. 1 du 22.04.2026 (Modification Al. 1, d; entrée en vigueur au 01.06.2026; Introduction Al. 1, e; entrée en vigueur au 01.06.2026)
-[^7]: Historique: Modif. 1 du 22.04.2026 (Introduction Art. 7, Al. 1, e; entrée en vigueur au 01.06.2026; Modification Al. 2; entrée en vigueur au 01.06.2026)
+[^7]: Historique: Modif. 1 du 22.04.2026 (Modification Al. 2; entrée en vigueur au 01.06.2026)
