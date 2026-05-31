@@ -3,20 +3,20 @@ jurisdiction: "ZH"
 number: "841"
 title: "Gesetz über die Wohnbau- und Wohneigentumsförderung"
 lang: "de"
-version: "2016-01-01"
-source: "https://zh.odat.ch/cc/841-091.html"
+version: "2026-06-01"
+source: "https://zh.odat.ch/cc/841-133.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22170"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
 ---
 
-Gesetz über die Wohnbau- und Wohneigentumsförderung
+Gesetz über die Wohnbau- und Wohneigentumsförderung (WBFG)[^1]
 
-(vom 7. Juni 2004)[^1][^2]
+(vom 7. Juni 2004)[^2][^3]
 
 Der Kantonsrat,
 
-nach Einsichtnahme in den Antrag des Regierungsrates vom 20. August 2003[^3] und in den Antrag der Kommission für Wirtschaft und Abgaben vom 6. Januar 2004,
+nach Einsichtnahme in den Antrag des Regierungsrates vom 20. August 2003[^4] und in den Antrag der Kommission für Wirtschaft und Abgaben vom 6. Januar 2004,
 
 beschliesst:
 
@@ -60,7 +60,7 @@ Die Leistungen nach diesem Gesetz erfolgen unabhängig von Leistungen des Bundes
 
 ###### § 7 Finanzierung und Zuständigkeit
 
-<sup>1</sup> Die ausstehenden Darlehen betragen höchstens 180 Millionen Franken. Nicht wiedereinbringliche Darlehen werden abgeschrieben und zählen nicht mehr zu den ausstehenden Darlehen.
+<sup>1</sup> Die ausstehenden Darlehen betragen höchstens 360 Millionen Franken. Nicht wiedereinbringliche Darlehen werden abgeschrieben und zählen nicht mehr zu den ausstehenden Darlehen.[^1]
 
 <sup>2</sup> Die zuständige Direktion entscheidet über die Gewährung von Darlehen.
 
@@ -100,7 +100,7 @@ Die staatlichen Leistungen werden mit Zins zurückgefordert, wenn sie zu Unrecht
 
 ###### § 13 Ausführungsbestimmungen
 
-<sup>1</sup> Der Regierungsrat legt durch Verordnung[^4] insbesondere fest: das Verfahren, die Bedingungen für die Gewährung und den Umfang der staatlichen Leistungen sowie den Inhalt der Eigentumsbeschränkungen.
+<sup>1</sup> Der Regierungsrat legt durch Verordnung[^5] insbesondere fest: das Verfahren, die Bedingungen für die Gewährung und den Umfang der staatlichen Leistungen sowie den Inhalt der Eigentumsbeschränkungen.
 
 <sup>2</sup> Er erlässt Vorschriften über die höchstzulässigen und anrechenbaren Investitionskosten und die Anforderungen an die Wohnbauten.
 
@@ -110,7 +110,7 @@ Die staatlichen Leistungen werden mit Zins zurückgefordert, wenn sie zu Unrecht
 
 <sup>5</sup> Er bestimmt für den Fall vorübergehender Zweckentfremdungen, wie die staatlichen Leistungen zu verzinsen sind und welcher monatliche Mindestbetrag dabei zu entrichten ist.
 
-# V. Wohnbauförderung der Gemeinden[^5]
+# V. Wohnbauförderung der Gemeinden[^6]
 
 ###### § 14 Verhältnis zum kommunalen Recht
 
@@ -118,7 +118,7 @@ Die staatlichen Leistungen werden mit Zins zurückgefordert, wenn sie zu Unrecht
 
 <sup>2</sup> Bestimmungen der Gemeinden über die Ausdehnung der Eigentumsbeschränkungen bedürfen der Genehmigung des Regierungsrates.
 
-###### § 14a[^5] Kommunale Wohnraumfonds
+###### § 14a[^6] Kommunale Wohnraumfonds
 
 <sup>1</sup> Die Gemeinden können kommunale Fonds zur Bereitstellung von preisgünstigen Mietwohnungen schaffen. Aus den Fonds werden zu diesem Zweck Beiträge oder zinslose bzw. zinsgünstige Darlehen ausgerichtet an:
 
@@ -129,7 +129,7 @@ Die staatlichen Leistungen werden mit Zins zurückgefordert, wenn sie zu Unrecht
 
 <sup>3</sup> Die Gemeinden regeln die Voraussetzungen für die Gewährung von Beiträgen und Darlehen.
 
-# VI. Strafbestimmung[^5]
+# VI. Strafbestimmung[^6]
 
 ###### § 15
 
@@ -139,7 +139,7 @@ Mit Busse bis zu 50 000 Franken wird bestraft, wer vorsätzlich
 - b. falsche Angaben über seine persönlichen und finanziellen Verhältnisse macht,
 - c. eine Wohnung ihrem Zweck entfremdet.
 
-# VII.[^6] Schlussbestimmungen
+# VII.[^7] Schlussbestimmungen
 
 ###### § 16 Übergangsbestimmungen
 
@@ -155,9 +155,10 @@ Mit Busse bis zu 50 000 Franken wird bestraft, wer vorsätzlich
 
 Das Gesetz über die Förderung des Wohnungsbaus und des Wohneigentums vom 24. September 1989 wird aufgehoben.
 
-[^1]: OS 59, 306.
-[^2]: In Kraft seit 1. Juli 2005 (OS 60, 173).
-[^3]: ABl 2003, 1482.
-[^4]: LS 841.1.
-[^5]: Eingefügt durch G vom 2. März 2015 (OS 70, 405; ABl 2014-02-07). In Kraft seit 1. Januar 2016.
-[^6]: Fassung gemäss G vom 2. März 2015 (OS 70, 405; ABl 2014-02-07). In Kraft seit 1. Januar 2016.
+[^1]: Fassung gemäss G vom 30. Juni 2025 (OS 81, 257; ABl 2024-07-12). In Kraft seit 1. Juni 2026.
+[^2]: OS 59, 306.
+[^3]: In Kraft seit 1. Juli 2005 (OS 60, 173).
+[^4]: ABl 2003, 1482.
+[^5]: LS 841.1.
+[^6]: Eingefügt durch G vom 2. März 2015 (OS 70, 405; ABl 2014-02-07). In Kraft seit 1. Januar 2016.
+[^7]: Fassung gemäss G vom 2. März 2015 (OS 70, 405; ABl 2014-02-07). In Kraft seit 1. Januar 2016.
