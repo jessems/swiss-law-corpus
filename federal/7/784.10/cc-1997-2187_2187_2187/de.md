@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1997/2187_2187_2187"
 title: "Fernmeldegesetz vom 30. April 1997 (FMG)"
 short: "FMG"
 lang: "de"
-version: "2023-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2187_2187_2187/20230901/de/xml/fedlex-data-admin-ch-eli-cc-1997-2187_2187_2187-20230901-de-xml-6.xml"
+version: "2026-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2187_2187_2187/20260601/de/xml/fedlex-data-admin-ch-eli-cc-1997-2187_2187_2187-20260601-de-xml-8.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Fernmeldegesetz
 
 (FMG)
 
-vom 30. April 1997 (Stand am 1. September 2023)
+vom 30. April 1997 (Stand am 1. Juni 2026)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -846,17 +846,17 @@ Der Bundesrat regelt insbesondere die Identifikation des anrufenden Anschlusses,
 
 <sup>3</sup> Er regelt die Abgeltung dieser Leistungen und trägt dabei dem Eigeninteresse der Anbieterinnen angemessen Rechnung.
 
-<sup>4</sup> Er kann das notwendige Personal zum Dienst verpflichten, wenn eine ausserordentliche Lage dies erfordert.
+<sup>4</sup> …[^167]
 
-<sup>5</sup> Vorbehalten bleiben die Bestimmungen des Militärgesetzes vom 3. Februar 1995[^167] über die Requisition und über die Verfügungsgewalt des Generals.
+<sup>5</sup> Vorbehalten bleiben die Bestimmungen des Militärgesetzes vom 3. Februar 1995[^168] über die Requisition und über die Verfügungsgewalt des Generals.
 
 ###### Art. 48 Einschränkung des Fernmeldeverkehrs
 
-<sup>1</sup> Der Bundesrat kann die Überwachung, die Einschränkung oder die Unterbrechung des Fernmeldeverkehrs anordnen, wenn eine ausserordentliche Lage oder andere wichtige Landesinteressen es erfordern. Er regelt die Entschädigung für die Umsetzung dieser Massnahmen; dabei berücksichtigt er das Eigeninteresse der Beauftragten angemessen.[^168]
+<sup>1</sup> Der Bundesrat kann die Überwachung, die Einschränkung oder die Unterbrechung des Fernmeldeverkehrs anordnen, wenn eine ausserordentliche Lage oder andere wichtige Landesinteressen es erfordern. Er regelt die Entschädigung für die Umsetzung dieser Massnahmen; dabei berücksichtigt er das Eigeninteresse der Beauftragten angemessen.[^169]
 
 <sup>2</sup> Die Massnahmen nach Absatz 1 begründen weder einen Anspruch auf Schadenersatz noch auf Rückerstattung von Abgaben.
 
-###### Art. 48a[^169] Sicherheit
+###### Art. 48a[^170] Sicherheit
 
 <sup>1</sup> Die Anbieterinnen von Fernmeldediensten bekämpfen die unbefugte Manipulation von Fernmeldeanlagen durch fernmeldetechnische Übertragungen. Sie sind berechtigt, zum Schutz der Anlagen Verbindungen umzuleiten oder zu verhindern sowie Informationen zu unterdrücken.
 
@@ -877,37 +877,37 @@ Zum Schutz vor Gefahren, zur Vermeidung von Schäden und zur Minimierung von Ris
 
 <sup>1</sup>
 
-Mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe wird bestraft, wer fernmeldedienstliche Aufgaben erfüllt und dabei:[^170]
+Mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe wird bestraft, wer fernmeldedienstliche Aufgaben erfüllt und dabei:[^171]
 
 - a. Informationen fälscht oder unterdrückt;
 - b. jemandem Gelegenheit gibt, Informationen zu fälschen oder zu unterdrücken.
 
-<sup>2</sup> Wer eine mit fernmeldedienstlichen Aufgaben betraute Person durch Täuschung veranlasst, Informationen zu fälschen oder zu unterdrücken, wird mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe bestraft.[^171]
+<sup>2</sup> Wer eine mit fernmeldedienstlichen Aufgaben betraute Person durch Täuschung veranlasst, Informationen zu fälschen oder zu unterdrücken, wird mit Freiheitsstrafe bis zu drei Jahren oder Geldstrafe bestraft.[^172]
 
 ###### Art. 50 Unbefugtes Verwerten von Informationen
 
-Wer mit einer Fernmeldeanlage nichtöffentliche Informationen empfängt, die nicht für sie oder ihn bestimmt sind und sie unbefugt verwendet oder Dritten bekannt gibt, wird mit Freiheitsstrafe bis zu einem Jahr oder mit Geldstrafe bestraft.[^172]
+Wer mit einer Fernmeldeanlage nichtöffentliche Informationen empfängt, die nicht für sie oder ihn bestimmt sind und sie unbefugt verwendet oder Dritten bekannt gibt, wird mit Freiheitsstrafe bis zu einem Jahr oder mit Geldstrafe bestraft.[^173]
 
-###### Art. 51[^173]
+###### Art. 51[^174]
 
 ###### Art. 52 Übertretungen
 
 <sup>1</sup>
 
-Mit Busse bis zu 100 000 Franken wird bestraft, wer:[^174]
+Mit Busse bis zu 100 000 Franken wird bestraft, wer:[^175]
 
-- a.[^175] …
-- b.[^176]
+- a.[^176] …
+- b.[^177]
   das Frequenzspektrum benutzt:
   - 1. ohne die erforderliche Konzession,
   - 2. ohne die erforderliche vorgängige Meldung,
   - 3. ohne Inhaberin oder Inhaber des erforderlichen Fähigkeitszeugnisses zu sein, oder
   - 4. im Widerspruch zu den Nutzungsvorschriften oder zur Konzession;
-- c.[^177] Adressierungselemente, die auf nationaler Ebene verwaltet werden, in Betrieb nimmt, ohne dazu berechtigt zu sein;
-- d.[^178] Fernmeldeanlagen, die den Vorschriften nicht entsprechen, importiert, anbietet, auf dem Markt bereitstellt oder in Betrieb nimmt;
+- c.[^178] Adressierungselemente, die auf nationaler Ebene verwaltet werden, in Betrieb nimmt, ohne dazu berechtigt zu sein;
+- d.[^179] Fernmeldeanlagen, die den Vorschriften nicht entsprechen, importiert, anbietet, auf dem Markt bereitstellt oder in Betrieb nimmt;
 - e. Fernmeldeanlagen, die den Vorschriften nicht entsprechen, erstellt oder betreibt;
 - f. Fernmeldeanlagen an unbefugte Personen abgibt;
-- g.[^179] Fernmeldeanlagen oder andere Vorrichtungen, die dazu bestimmt sind, den Fernmeldeverkehr oder den Rundfunk zu stören oder zu verhindern, herstellt, importiert, anbietet, auf dem Markt bereitstellt, besitzt, in Betrieb nimmt, erstellt oder betreibt.
+- g.[^180] Fernmeldeanlagen oder andere Vorrichtungen, die dazu bestimmt sind, den Fernmeldeverkehr oder den Rundfunk zu stören oder zu verhindern, herstellt, importiert, anbietet, auf dem Markt bereitstellt, besitzt, in Betrieb nimmt, erstellt oder betreibt.
 
 <sup>2</sup> Wird die Tat fahrlässig begangen, so ist die Strafe Busse bis zu 50 000 Franken.
 
@@ -917,11 +917,11 @@ Wer vorsätzlich oder fahrlässig gegen eine andere Bestimmung des Fernmelderech
 
 ###### Art. 54 Andere Strafbestimmungen
 
-Die Artikel 14–18 des Verwaltungsstrafrechtsgesetzes vom 22. März 1974[^180] sind anwendbar.
+Die Artikel 14–18 des Verwaltungsstrafrechtsgesetzes vom 22. März 1974[^181] sind anwendbar.
 
 ###### Art. 55 Zuständigkeit
 
-<sup>1</sup> Die Widerhandlungen nach den Artikeln 52–54 werden vom UVEK nach den Vorschriften des Verwaltungsstrafrechtsgesetzes vom 22. März 1974[^181] verfolgt und beurteilt.
+<sup>1</sup> Die Widerhandlungen nach den Artikeln 52–54 werden vom UVEK nach den Vorschriften des Verwaltungsstrafrechtsgesetzes vom 22. März 1974[^182] verfolgt und beurteilt.
 
 <sup>2</sup> Das UVEK kann die Verfolgung und Beurteilung von Widerhandlungen sowie den Vollzug der Entscheide dem BAKOM übertragen.
 
@@ -945,19 +945,19 @@ Die Artikel 14–18 des Verwaltungsstrafrechtsgesetzes vom 22. März 1974[^180] 
 
 # 11. Kapitel: Aufsicht und Rechtsschutz
 
-###### Art. 58[^182] Aufsicht
+###### Art. 58[^183] Aufsicht
 
 <sup>1</sup> Das BAKOM wacht darüber, dass das internationale Fernmelderecht, dieses Gesetz, die Ausführungsvorschriften und die Konzessionen eingehalten werden. Es kann einzelne Aufsichtsaufgaben privatrechtlichen Organisationen übertragen und mit ihnen zusammenarbeiten.
 
 <sup>2</sup>
 
-Stellt das BAKOM eine Rechtsverletzung fest, so kann es:[^183]
+Stellt das BAKOM eine Rechtsverletzung fest, so kann es:[^184]
 
 - a. von der für die Verletzung verantwortlichen juristischen oder natürlichen Person verlangen, den Mangel zu beheben oder Massnahmen zu treffen, damit die Verletzung sich nicht wiederholt; die für die Verletzung verantwortliche Person muss dem BAKOM mitteilen, was sie unternommen hat;
 - b. von der für die Verletzung verantwortlichen juristischen oder natürlichen Person verlangen, die Einnahmen, die sie bei der Rechtsverletzung erzielt hat, an den Bund abzuliefern;
 - c. die Konzession durch Auflagen ergänzen;
 - d. die Konzession einschränken, suspendieren, widerrufen oder entziehen oder die Tätigkeit der für die Verletzung verantwortlichen juristischen oder natürlichen Person einschränken, suspendieren oder ganz verbieten;
-- e.[^184] der Inhaberin oder dem Inhaber das Fähigkeitszeugnis entziehen oder ihr <br> oder ihm Auflagen machen.
+- e.[^185] der Inhaberin oder dem Inhaber das Fähigkeitszeugnis entziehen oder ihr <br> oder ihm Auflagen machen.
 
 <sup>3</sup> Das BAKOM entzieht die Konzession, wenn wesentliche Voraussetzungen zu ihrer Erteilung nicht mehr erfüllt sind.
 
@@ -967,9 +967,9 @@ Stellt das BAKOM eine Rechtsverletzung fest, so kann es:[^183]
 
 ###### Art. 59 Auskunftspflicht
 
-<sup>1</sup> Die diesem Gesetz unterstellten Personen sind verpflichtet, der zuständigen Behörde die Auskünfte zu erteilen, die für den Vollzug und die Evaluation notwendig sind.[^185]
+<sup>1</sup> Die diesem Gesetz unterstellten Personen sind verpflichtet, der zuständigen Behörde die Auskünfte zu erteilen, die für den Vollzug und die Evaluation notwendig sind.[^186]
 
-<sup>2</sup> Sie haben dem BAKOM regelmässig die zur Erstellung einer amtlichen Fernmeldestatistik erforderlichen Angaben einzureichen.[^186]
+<sup>2</sup> Sie haben dem BAKOM regelmässig die zur Erstellung einer amtlichen Fernmeldestatistik erforderlichen Angaben einzureichen.[^187]
 
 <sup>2bis</sup>
 
@@ -978,13 +978,13 @@ Zu statistischen Zwecken gesammelte oder eingereichte Daten dürfen nur zu ander
 - a. ein Bundesgesetz dies ausdrücklich erlaubt;
 - b. die betroffene Person schriftlich zustimmt;
 - c. dies der Evaluation des Fernmelderechts dient; oder
-- d. dies als Grundlage für notwendige regulierende Entscheide dient.[^187]
+- d. dies als Grundlage für notwendige regulierende Entscheide dient.[^188]
 
-<sup>2ter</sup> Das BAKOM kann die Marktanteile veröffentlichen.[^188]
+<sup>2ter</sup> Das BAKOM kann die Marktanteile veröffentlichen.[^189]
 
 <sup>3</sup> Der Bundesrat regelt die Einzelheiten.
 
-###### Art. 60[^189] Verwaltungssanktionen
+###### Art. 60[^190] Verwaltungssanktionen
 
 <sup>1</sup> Verstösst ein Unternehmen gegen anwendbares Recht, die Konzession oder eine rechtskräftige Verfügung, so kann es mit einem Betrag von bis zu 10 Prozent des in den letzten drei Geschäftsjahren durchschnittlich in der Schweiz erzielten Umsatzes belastet werden.
 
@@ -992,7 +992,7 @@ Zu statistischen Zwecken gesammelte oder eingereichte Daten dürfen nur zu ander
 
 <sup>3</sup> Bei der Bemessung der Sanktion berücksichtigt die zuständige Behörde insbesondere die Schwere des Verstosses und die finanziellen Verhältnisse des Unternehmens.
 
-###### Art. 61[^190]
+###### Art. 61[^191]
 
 # 12. Kapitel: Schlussbestimmungen
 
@@ -1004,37 +1004,37 @@ Zu statistischen Zwecken gesammelte oder eingereichte Daten dürfen nur zu ander
 
 <sup>2</sup> Der Bundesrat kann den Erlass der notwendigen administrativen und technischen Vorschriften dem BAKOM übertragen.
 
-###### Art. 63[^191]
+###### Art. 63[^192]
 
-###### Art. 64 Internationale Zusammenarbeit und Vereinbarungen[^192]
+###### Art. 64 Internationale Zusammenarbeit und Vereinbarungen[^193]
 
 <sup>1</sup> Der Bundesrat kann internationale Vereinbarungen, die in den Anwendungsbereich dieses Gesetzes fallen, abschliessen.
 
 <sup>2</sup> Für internationale Vereinbarungen technischen oder administrativen Inhalts kann er diese Befugnis dem BAKOM übertragen.
 
-<sup>3</sup> Die ComCom nimmt die in ihrem Zuständigkeitsbereich liegenden Aufgaben im internationalen Bereich wahr und vertritt die Schweiz in den entsprechenden internationalen Organisationen.[^193]
+<sup>3</sup> Die ComCom nimmt die in ihrem Zuständigkeitsbereich liegenden Aufgaben im internationalen Bereich wahr und vertritt die Schweiz in den entsprechenden internationalen Organisationen.[^194]
 
-<sup>4</sup> Das BAKOM vertritt die Interessen der Schweiz in internationalen Foren und Organisationen, namentlich auch im Bereich der Internet-Gouvernanz.[^194]
+<sup>4</sup> Das BAKOM vertritt die Interessen der Schweiz in internationalen Foren und Organisationen, namentlich auch im Bereich der Internet-Gouvernanz.[^195]
 
-<sup>5</sup> Zur Stärkung der Schweizer Interessenvertretung kann das BAKOM in seinem Aufgabenbereich Organisationen auf Gesuch hin Finanzhilfen gewähren, die nicht im Rahmen von internationalen Vereinbarungen nach den Absätzen 1 und 2 gewährt werden.[^195]
+<sup>5</sup> Zur Stärkung der Schweizer Interessenvertretung kann das BAKOM in seinem Aufgabenbereich Organisationen auf Gesuch hin Finanzhilfen gewähren, die nicht im Rahmen von internationalen Vereinbarungen nach den Absätzen 1 und 2 gewährt werden.[^196]
 
-<sup>6</sup> Die Bemessung der Finanzhilfe richtet sich nach der Bedeutung der Organisation, des Projekts oder der Massnahme für die Interessenvertretung der Schweiz sowie nach den übrigen Finanzierungsmöglichkeiten der Empfängerin oder des Empfängers. Die Finanzhilfe beträgt höchstens 66 Prozent der Gesamtkosten der geförderten Leistung.[^196]
+<sup>6</sup> Die Bemessung der Finanzhilfe richtet sich nach der Bedeutung der Organisation, des Projekts oder der Massnahme für die Interessenvertretung der Schweiz sowie nach den übrigen Finanzierungsmöglichkeiten der Empfängerin oder des Empfängers. Die Finanzhilfe beträgt höchstens 66 Prozent der Gesamtkosten der geförderten Leistung.[^197]
 
 ###### Art. 65 Aufhebung bisherigen Rechts
 
-Das Fernmeldegesetz vom 21. Juni 1991[^197] wird aufgehoben.
+Das Fernmeldegesetz vom 21. Juni 1991[^198] wird aufgehoben.
 
 ## 2. Abschnitt: Übergangsbestimmungen
 
-###### Art. 66–68[^198]
+###### Art. 66–68[^199]
 
-###### Art. 68a[^199] Übergangsbestimmungen zur Änderung vom 24. März 2006
+###### Art. 68a[^200] Übergangsbestimmungen zur Änderung vom 24. März 2006
 
 <sup>1</sup> Die beim Inkrafttreten der Änderung vom 24. März 2006 im Rahmen einer Fernmeldedienstkonzession angebotenen Dienste gelten als gemeldet im Sinne von Artikel 4 Absatz 1. Die Funkkonzessionen, die zu den aufgehobenen Fernmeldedienstekonzessionen gehören, bleiben gültig und übernehmen die mit diesen verbundenen Auflagen und Bedingungen.
 
 <sup>2</sup> Für die Grundversorgungskonzession nach altem Recht gelten bis zum Ablauf ihrer Dauer die bisherigen Bestimmungen.
 
-###### Art. 69[^200]
+###### Art. 69[^201]
 
 ## 3. Abschnitt: Referendum und Inkrafttreten
 
@@ -1044,15 +1044,15 @@ Das Fernmeldegesetz vom 21. Juni 1991[^197] wird aufgehoben.
 
 <sup>2</sup> Der Bundesrat bestimmt das Inkrafttreten.
 
-<sup>3</sup> …[^201]
+<sup>3</sup> …[^202]
 
-Datum des Inkrafttretens:[^202] <br>Art. 56, 57, 64, 67, 68 am 20. Oktober 1997 <br>alle übrigen Bestimmungen am 1. Januar 1998
+Datum des Inkrafttretens:[^203] <br>Art. 56, 57, 64, 67, 68 am 20. Oktober 1997 <br>alle übrigen Bestimmungen am 1. Januar 1998
 
 Anhang
 
 # Änderung bisherigen Rechts
 
-…[^203]
+…[^204]
 
 [^1]: SR 101
 [^2]: Fassung gemäss Ziff. I des BG vom 22. März 2019, in Kraft seit 1. Jan. 2021 (AS 2020 6159; BBl 2017 6559).
@@ -1220,40 +1220,41 @@ Anhang
 [^164]: Eingefügt durch Ziff. I des BG vom 22. März 2019, in Kraft seit 1. Jan. 2021 (AS 2020 6159; BBl 2017 6559).
 [^165]: SR 311.0
 [^166]: Fassung gemäss Ziff. I des BG vom 22. März 2019, in Kraft seit 1. Jan. 2021 (AS 2020 6159; BBl 2017 6559).
-[^167]: SR 510.10
-[^168]: Fassung des zweiten Satzes gemäss Ziff. I des BG vom 22. März 2019, in Kraft seit 1. Jan. 2021 (AS 2020 6159; BBl 2017 6559).
-[^169]: Eingefügt durch Ziff. I des BG vom 24. März 2006 (AS 2007 921; BBl 2003 7951). Fassung gemäss Ziff. I des BG vom 22. März 2019, in Kraft seit 1. Jan. 2021 (AS 2020 6159; BBl 2017 6559).
-[^170]: Fassung gemäss Art. 333 des Strafgesetzbuches in der Fassung des BG vom 13. Dez. 2002, in Kraft seit 1. Jan. 2007 (AS 2006 3459; BBl 1999 1979).
+[^167]: Aufgehoben durch Anhang Ziff. 3 des BG vom 19. Dez. 2025, mit Wirkung seit 1. Juni 2026 (AS 2026 164; BBl 2025 960).
+[^168]: SR 510.10
+[^169]: Fassung des zweiten Satzes gemäss Ziff. I des BG vom 22. März 2019, in Kraft seit 1. Jan. 2021 (AS 2020 6159; BBl 2017 6559).
+[^170]: Eingefügt durch Ziff. I des BG vom 24. März 2006 (AS 2007 921; BBl 2003 7951). Fassung gemäss Ziff. I des BG vom 22. März 2019, in Kraft seit 1. Jan. 2021 (AS 2020 6159; BBl 2017 6559).
 [^171]: Fassung gemäss Art. 333 des Strafgesetzbuches in der Fassung des BG vom 13. Dez. 2002, in Kraft seit 1. Jan. 2007 (AS 2006 3459; BBl 1999 1979).
 [^172]: Fassung gemäss Art. 333 des Strafgesetzbuches in der Fassung des BG vom 13. Dez. 2002, in Kraft seit 1. Jan. 2007 (AS 2006 3459; BBl 1999 1979).
-[^173]: Aufgehoben durch Anhang Ziff. 4 des BG vom 16. Juni 2017, mit Wirkung seit 1. Jan. 2018 (AS 2017 5607; BBl 2016 7133).
-[^174]: Fassung gemäss Art. 333 des Strafgesetzbuches in der Fassung des BG vom 13. Dez. 2002, in Kraft seit 1. Jan. 2007 (AS 2006 3459; BBl 1999 1979).
-[^175]: Aufgehoben durch Ziff. I des BG vom 22. März 2019, mit Wirkung seit 1. Jan. 2021 (AS 2020 6159; BBl 2017 6559).
-[^176]: Fassung gemäss Ziff. I des BG vom 22. März 2019, in Kraft seit 1. Jan. 2021 (AS 2020 6159; BBl 2017 6559).
+[^173]: Fassung gemäss Art. 333 des Strafgesetzbuches in der Fassung des BG vom 13. Dez. 2002, in Kraft seit 1. Jan. 2007 (AS 2006 3459; BBl 1999 1979).
+[^174]: Aufgehoben durch Anhang Ziff. 4 des BG vom 16. Juni 2017, mit Wirkung seit 1. Jan. 2018 (AS 2017 5607; BBl 2016 7133).
+[^175]: Fassung gemäss Art. 333 des Strafgesetzbuches in der Fassung des BG vom 13. Dez. 2002, in Kraft seit 1. Jan. 2007 (AS 2006 3459; BBl 1999 1979).
+[^176]: Aufgehoben durch Ziff. I des BG vom 22. März 2019, mit Wirkung seit 1. Jan. 2021 (AS 2020 6159; BBl 2017 6559).
 [^177]: Fassung gemäss Ziff. I des BG vom 22. März 2019, in Kraft seit 1. Jan. 2021 (AS 2020 6159; BBl 2017 6559).
 [^178]: Fassung gemäss Ziff. I des BG vom 22. März 2019, in Kraft seit 1. Jan. 2021 (AS 2020 6159; BBl 2017 6559).
-[^179]: Eingefügt durch Anhang Ziff. 4 des BG vom 16. Juni 2017, in Kraft seit 1. Jan. 2018 (AS 2017 5607; BBl 2016 7133).
-[^180]: SR 313.0
+[^179]: Fassung gemäss Ziff. I des BG vom 22. März 2019, in Kraft seit 1. Jan. 2021 (AS 2020 6159; BBl 2017 6559).
+[^180]: Eingefügt durch Anhang Ziff. 4 des BG vom 16. Juni 2017, in Kraft seit 1. Jan. 2018 (AS 2017 5607; BBl 2016 7133).
 [^181]: SR 313.0
-[^182]: Fassung gemäss Ziff. I des BG vom 24. März 2006, in Kraft seit 1. April 2007 (AS 2007 921; BBl 2003 7951).
-[^183]: Fassung gemäss Ziff. I des BG vom 22. März 2019, in Kraft seit 1. Jan. 2021 (AS 2020 6159; BBl 2017 6559).
-[^184]: Eingefügt durch Ziff. I des BG vom 22. März 2019, in Kraft seit 1. Jan. 2021 (AS 2020 6159; BBl 2017 6559).
-[^185]: Fassung gemäss Ziff. I des BG vom 22. März 2019, in Kraft seit 1. Jan. 2021 (AS 2020 6159; BBl 2017 6559).
+[^182]: SR 313.0
+[^183]: Fassung gemäss Ziff. I des BG vom 24. März 2006, in Kraft seit 1. April 2007 (AS 2007 921; BBl 2003 7951).
+[^184]: Fassung gemäss Ziff. I des BG vom 22. März 2019, in Kraft seit 1. Jan. 2021 (AS 2020 6159; BBl 2017 6559).
+[^185]: Eingefügt durch Ziff. I des BG vom 22. März 2019, in Kraft seit 1. Jan. 2021 (AS 2020 6159; BBl 2017 6559).
 [^186]: Fassung gemäss Ziff. I des BG vom 22. März 2019, in Kraft seit 1. Jan. 2021 (AS 2020 6159; BBl 2017 6559).
-[^187]: Eingefügt durch Ziff. I des BG vom 24. März 2006, in Kraft seit 1. April 2007 (AS 2007 921; BBl 2003 7951).
+[^187]: Fassung gemäss Ziff. I des BG vom 22. März 2019, in Kraft seit 1. Jan. 2021 (AS 2020 6159; BBl 2017 6559).
 [^188]: Eingefügt durch Ziff. I des BG vom 24. März 2006, in Kraft seit 1. April 2007 (AS 2007 921; BBl 2003 7951).
-[^189]: Fassung gemäss Ziff. I des BG vom 24. März 2006, in Kraft seit 1. April 2007 (AS 2007 921; BBl 2003 7951).
-[^190]: Aufgehoben durch Anhang Ziff. 86 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, mit Wirkung seit 1. Jan. 2007 (AS 2006 2197; BBl 2001 4202).
+[^189]: Eingefügt durch Ziff. I des BG vom 24. März 2006, in Kraft seit 1. April 2007 (AS 2007 921; BBl 2003 7951).
+[^190]: Fassung gemäss Ziff. I des BG vom 24. März 2006, in Kraft seit 1. April 2007 (AS 2007 921; BBl 2003 7951).
 [^191]: Aufgehoben durch Anhang Ziff. 86 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, mit Wirkung seit 1. Jan. 2007 (AS 2006 2197; BBl 2001 4202).
-[^192]: Fassung gemäss Ziff. I des BG vom 22. März 2019, in Kraft seit 1. Jan. 2021 (AS 2020 6159; BBl 2017 6559).
-[^193]: Eingefügt durch Ziff. I des BG vom 22. März 2019, in Kraft seit 1. Jan. 2021 (AS 2020 6159; BBl 2017 6559).
+[^192]: Aufgehoben durch Anhang Ziff. 86 des Verwaltungsgerichtsgesetzes vom 17. Juni 2005, mit Wirkung seit 1. Jan. 2007 (AS 2006 2197; BBl 2001 4202).
+[^193]: Fassung gemäss Ziff. I des BG vom 22. März 2019, in Kraft seit 1. Jan. 2021 (AS 2020 6159; BBl 2017 6559).
 [^194]: Eingefügt durch Ziff. I des BG vom 22. März 2019, in Kraft seit 1. Jan. 2021 (AS 2020 6159; BBl 2017 6559).
 [^195]: Eingefügt durch Ziff. I des BG vom 22. März 2019, in Kraft seit 1. Jan. 2021 (AS 2020 6159; BBl 2017 6559).
 [^196]: Eingefügt durch Ziff. I des BG vom 22. März 2019, in Kraft seit 1. Jan. 2021 (AS 2020 6159; BBl 2017 6559).
-[^197]: [AS 1992 581, 1993 901 Anhang Ziff. 18]
-[^198]: Aufgehoben durch Ziff. II 31 des BG vom 20. März 2008 zur formellen Bereinigung des Bundesrechts, mit Wirkung seit 1. Aug. 2008 (AS 2008 3437; BBl 2007 6121).
-[^199]: Eingefügt durch Ziff. I des BG vom 24. März 2006, in Kraft seit 1. April 2007 (AS 2007 921; BBl 2003 7951).
-[^200]: Aufgehoben durch Ziff. II 31 des BG vom 20. März 2008 zur formellen Bereinigung des Bundesrechts, mit Wirkung seit 1. Aug. 2008 (AS 2008 3437; BBl 2007 6121).
+[^197]: Eingefügt durch Ziff. I des BG vom 22. März 2019, in Kraft seit 1. Jan. 2021 (AS 2020 6159; BBl 2017 6559).
+[^198]: [AS 1992 581, 1993 901 Anhang Ziff. 18]
+[^199]: Aufgehoben durch Ziff. II 31 des BG vom 20. März 2008 zur formellen Bereinigung des Bundesrechts, mit Wirkung seit 1. Aug. 2008 (AS 2008 3437; BBl 2007 6121).
+[^200]: Eingefügt durch Ziff. I des BG vom 24. März 2006, in Kraft seit 1. April 2007 (AS 2007 921; BBl 2003 7951).
 [^201]: Aufgehoben durch Ziff. II 31 des BG vom 20. März 2008 zur formellen Bereinigung des Bundesrechts, mit Wirkung seit 1. Aug. 2008 (AS 2008 3437; BBl 2007 6121).
-[^202]: BRB vom 6. Okt. 1997
-[^203]: Die Änderungen können unter AS 1997 2187 konsultiert werden.
+[^202]: Aufgehoben durch Ziff. II 31 des BG vom 20. März 2008 zur formellen Bereinigung des Bundesrechts, mit Wirkung seit 1. Aug. 2008 (AS 2008 3437; BBl 2007 6121).
+[^203]: BRB vom 6. Okt. 1997
+[^204]: Die Änderungen können unter AS 1997 2187 konsultiert werden.

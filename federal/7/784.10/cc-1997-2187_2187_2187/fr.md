@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1997/2187_2187_2187"
 title: "Loi du 30 avril 1997 sur les télécommunications (LTC)"
 short: "LTC"
 lang: "fr"
-version: "2023-09-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2187_2187_2187/20230901/fr/xml/fedlex-data-admin-ch-eli-cc-1997-2187_2187_2187-20230901-fr-xml-6.xml"
+version: "2026-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2187_2187_2187/20260601/fr/xml/fedlex-data-admin-ch-eli-cc-1997-2187_2187_2187-20260601-fr-xml-8.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Loi sur les télécommunications
 
 (LTC)
 
-du 30 avril 1997 (État le 1<sup>er</sup> septembre 2023)
+du 30 avril 1997 (État le 1<sup>er</sup> juin 2026)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -848,17 +848,17 @@ Le Conseil fédéral réglemente en particulier l’identification de la ligne a
 
 <sup>3</sup> Il réglemente l’indemnisation de ces prestations en tenant équitablement compte de l’intérêt qui en résulte pour le fournisseur.
 
-<sup>4</sup> Il peut réquisitionner le personnel nécessaire si une situation extraordinaire l’exige.
+<sup>4</sup> …[^166]
 
-<sup>5</sup> Les dispositions de la loi du 3 février 1995 sur l’armée[^166] concernant la réquisition et le pouvoir de disposition du général sont réservées.
+<sup>5</sup> Les dispositions de la loi du 3 février 1995 sur l’armée[^167] concernant la réquisition et le pouvoir de disposition du général sont réservées.
 
 ###### Art. 48 Restriction des télécommunications
 
-<sup>1</sup> Le Conseil fédéral peut ordonner la surveillance, la restriction ou l’interruption des télécommunications lors de situations extraordinaires ou lorsque des intérêts nationaux importants l’exigent. Il réglemente l’indemnisation pour la mise en œuvre de ces mesures en tenant compte de manière adéquate de l’intérêt qui en résulte pour les personnes qui en sont chargées.[^167]
+<sup>1</sup> Le Conseil fédéral peut ordonner la surveillance, la restriction ou l’interruption des télécommunications lors de situations extraordinaires ou lorsque des intérêts nationaux importants l’exigent. Il réglemente l’indemnisation pour la mise en œuvre de ces mesures en tenant compte de manière adéquate de l’intérêt qui en résulte pour les personnes qui en sont chargées.[^168]
 
 <sup>2</sup> Les mesures décrites à l’al. 1 ne donnent droit ni à des dommages-intérêts, ni à la rétrocession des redevances.
 
-###### Art. 48a[^168] Sécurité
+###### Art. 48a[^169] Sécurité
 
 <sup>1</sup> Les fournisseurs de services de télécommunication luttent contre toute manipulation non autorisée d’installations de télécommunication par des transmissions au moyen de techniques de télécommunication. Pour protéger ces installations, ils sont autorisés à dévier ou empêcher des communications et à supprimer des informations.
 
@@ -875,7 +875,7 @@ Le Conseil fédéral réglemente en particulier l’identification de la ligne a
 
 # Chapitre 9 Dispositions pénales
 
-###### Art. 49[^169] Falsification ou suppression d’informations
+###### Art. 49[^170] Falsification ou suppression d’informations
 
 <sup>1</sup>
 
@@ -886,30 +886,30 @@ Est puni d’une peine privative de liberté de trois ans au plus ou d’une pei
 
 <sup>2</sup> Quiconque, par tromperie, incite une personne exerçant une activité dans le cadre d’un service de télécommunication à falsifier ou à supprimer des informations est puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire.
 
-###### Art. 50[^170] Utilisation abusive d’informations
+###### Art. 50[^171] Utilisation abusive d’informations
 
 Quiconque reçoit au moyen d’une installation de télécommunication des informations non publiques qui ne lui sont pas destinées et, sans droit, les utilise ou les communique à des tiers, est puni d’une peine privative de liberté d’un an au plus ou d’une peine pécuniaire.
 
-###### Art. 51[^171]
+###### Art. 51[^172]
 
-###### Art. 52[^172] Contraventions
+###### Art. 52[^173] Contraventions
 
 <sup>1</sup>
 
 Est puni d’une amende de 100 000 francs au plus quiconque:
 
-- a.[^173] ...
-- b.[^174]
+- a.[^174] ...
+- b.[^175]
   utilise le spectre des fréquences:
   - 1. sans avoir obtenu la concession requise,
   - 2. sans l’avoir annoncé préalablement lorsque cela est requis,
   - 3. sans être titulaire du certificat de capacité requis, ou
   - 4. en violation des prescriptions d’utilisation ou de la concession octroyée;
-- c.[^175] met en service des ressources d’adressage gérées au niveau national sans en avoir obtenu le droit;
-- d.[^176] importe, offre, met à disposition sur le marché ou met en service des installations de télécommunication qui ne répondent pas aux prescriptions;
+- c.[^176] met en service des ressources d’adressage gérées au niveau national sans en avoir obtenu le droit;
+- d.[^177] importe, offre, met à disposition sur le marché ou met en service des installations de télécommunication qui ne répondent pas aux prescriptions;
 - e. met en place ou exploite des installations de télécommunication qui ne répondent pas aux prescriptions en vigueur;
 - f. remet des installations de télécommunication à des personnes non autorisées:
-- g.[^177] fabrique, importe, offre, met à disposition sur le marché, possède, met en service, met en place ou exploite des installations de radiocommunication ou d’autres dispositifs destinés à perturber ou à empêcher le trafic des télécommunications ou la radiodiffusion.
+- g.[^178] fabrique, importe, offre, met à disposition sur le marché, possède, met en service, met en place ou exploite des installations de radiocommunication ou d’autres dispositifs destinés à perturber ou à empêcher le trafic des télécommunications ou la radiodiffusion.
 
 <sup>2</sup> Si l’auteur agit par négligence, l’amende est de 50 000 francs au plus.
 
@@ -919,11 +919,11 @@ Quiconque, intentionnellement ou par négligence, aura enfreint une autre dispos
 
 ###### Art. 54 Autres dispositions pénales
 
-Les art. 14 à 18 de la loi fédérale du 22 mars 1974 sur le droit pénal administratif[^178] sont applicables.
+Les art. 14 à 18 de la loi fédérale du 22 mars 1974 sur le droit pénal administratif[^179] sont applicables.
 
 ###### Art. 55 Compétence
 
-<sup>1</sup> Les infractions prévues aux art. 52 à 54 sont poursuivies et jugées par le DETEC conformément aux dispositions de la loi fédérale du 22 mars 1974 sur le droit pénal administratif[^179].
+<sup>1</sup> Les infractions prévues aux art. 52 à 54 sont poursuivies et jugées par le DETEC conformément aux dispositions de la loi fédérale du 22 mars 1974 sur le droit pénal administratif[^180].
 
 <sup>2</sup> Le DETEC peut déléguer à l’OFCOM la poursuite et le jugement des infractions ainsi que l’exécution des décisions.
 
@@ -947,7 +947,7 @@ Les art. 14 à 18 de la loi fédérale du 22 mars 1974 sur le droit pénal admin
 
 # Chapitre 11 Surveillance et voies de droit
 
-###### Art. 58[^180] Surveillance
+###### Art. 58[^181] Surveillance
 
 <sup>1</sup> L’OFCOM veille à ce que le droit international des télécommunications, la présente loi, ses dispositions d’exécution et les concessions soient respectés. Il peut déléguer certaines tâches de surveillance à des organisations de droit privé et collaborer avec celles-ci.
 
@@ -959,7 +959,7 @@ S’il constate une violation du droit, il peut:
 - b. obliger la personne morale ou physique responsable à céder à la Confédération l’avantage financier illicitement acquis;
 - c. assortir la concession de charges;
 - d. restreindre, suspendre, révoquer ou retirer la concession ou restreindre, suspendre ou interdire l’activité de la personne morale ou physique responsable;
-- e.[^181] retirer le certificat de capacité ou imposer des charges à son titulaire.
+- e.[^182] retirer le certificat de capacité ou imposer des charges à son titulaire.
 
 <sup>3</sup> L’OFCOM retire la concession lorsque les conditions essentielles à son octroi ne sont plus remplies.
 
@@ -969,9 +969,9 @@ S’il constate une violation du droit, il peut:
 
 ###### Art. 59 Obligation d’informer
 
-<sup>1</sup> Les personnes soumises à la présente loi sont tenues de fournir à l’autorité compétente les renseignements nécessaires à son exécution et à son évaluation.[^182]
+<sup>1</sup> Les personnes soumises à la présente loi sont tenues de fournir à l’autorité compétente les renseignements nécessaires à son exécution et à son évaluation.[^183]
 
-<sup>2</sup> Elles sont tenues de fournir régulièrement à l’OFCOM les informations nécessaires à l’élaboration d’une statistique officielle sur les télécommunications.[^183]
+<sup>2</sup> Elles sont tenues de fournir régulièrement à l’OFCOM les informations nécessaires à l’élaboration d’une statistique officielle sur les télécommunications.[^184]
 
 <sup>2bis</sup>
 
@@ -980,13 +980,13 @@ Les données collectées ou communiquées à des fins statistiques ne peuvent ê
 - a. une loi fédérale l’autorise expressément;
 - b. la personne concernée y a consenti par écrit;
 - c. ces données servent à évaluer la législation sur les télécommunications;
-- d. ces données servent de base à l’adoption des décisions régulatrices qui s’imposent.[^184]
+- d. ces données servent de base à l’adoption des décisions régulatrices qui s’imposent.[^185]
 
-<sup>2ter</sup> L’OFCOM peut publier les parts de marché.[^185]
+<sup>2ter</sup> L’OFCOM peut publier les parts de marché.[^186]
 
 <sup>3</sup> Le Conseil fédéral règle les modalités d’application.
 
-###### Art. 60[^186] Sanctions administratives
+###### Art. 60[^187] Sanctions administratives
 
 <sup>1</sup> L’entreprise qui contrevient au droit applicable, à la concession ou à une décision entrée en force peut être tenue au paiement d’un montant pouvant aller jusqu’à 10 % du chiffre d’affaires moyen réalisé en Suisse au cours des trois derniers exercices.
 
@@ -994,7 +994,7 @@ Les données collectées ou communiquées à des fins statistiques ne peuvent ê
 
 <sup>3</sup> L’autorité compétente prend notamment en compte la gravité de la violation et les conditions financières de l’entreprise pour calculer le montant de la sanction.
 
-###### Art. 61[^187]
+###### Art. 61[^188]
 
 # Chapitre 12 Dispositions finales
 
@@ -1006,37 +1006,37 @@ Les données collectées ou communiquées à des fins statistiques ne peuvent ê
 
 <sup>2</sup> Le Conseil fédéral peut déléguer à l’OFCOM le soin d’édicter les prescriptions administratives et techniques nécessaires.
 
-###### Art. 63[^188]
+###### Art. 63[^189]
 
-###### Art. 64 Coopération et accords internationaux[^189]
+###### Art. 64 Coopération et accords internationaux[^190]
 
 <sup>1</sup> Le Conseil fédéral est habilité à conclure des accords internationaux dans le domaine d’application de la présente loi.
 
 <sup>2</sup> Il peut déléguer cette compétence à l’OFCOM pour des accords internationaux portant sur des questions techniques ou administratives.
 
-<sup>3</sup> La ComCom assume au niveau international les tâches qui relèvent de son domaine de compétence et représente la Suisse dans les organisations internationales concernées.[^190]
+<sup>3</sup> La ComCom assume au niveau international les tâches qui relèvent de son domaine de compétence et représente la Suisse dans les organisations internationales concernées.[^191]
 
-<sup>4</sup> L’OFCOM représente les intérêts de la Suisse dans les organisations et forums internationaux, y compris dans le domaine de la gouvernance d’Internet.[^191]
+<sup>4</sup> L’OFCOM représente les intérêts de la Suisse dans les organisations et forums internationaux, y compris dans le domaine de la gouvernance d’Internet.[^192]
 
-<sup>5</sup> Pour renforcer la défense des intérêts de la Suisse dans son domaine de compétence, l’OFCOM peut octroyer à des organisations, sur demande, des aides financières qui ne sont pas octroyées dans le cadre d’accords internationaux aux sens des al. 1 et 2.[^192]
+<sup>5</sup> Pour renforcer la défense des intérêts de la Suisse dans son domaine de compétence, l’OFCOM peut octroyer à des organisations, sur demande, des aides financières qui ne sont pas octroyées dans le cadre d’accords internationaux aux sens des al. 1 et 2.[^193]
 
-<sup>6</sup> Le montant de l’aide financière dépend de l’importance de l’organisation, du projet ou de la mesure pour la défense des intérêts de la Suisse et des autres possibilités de financement du bénéficiaire. Il est d’au maximum 66 % des coûts totaux de la prestation soutenue.[^193]
+<sup>6</sup> Le montant de l’aide financière dépend de l’importance de l’organisation, du projet ou de la mesure pour la défense des intérêts de la Suisse et des autres possibilités de financement du bénéficiaire. Il est d’au maximum 66 % des coûts totaux de la prestation soutenue.[^194]
 
 ###### Art. 65 Abrogation du droit en vigueur
 
-La loi fédérale du 21 juin 1991 sur les télécommunications[^194] est abrogée.
+La loi fédérale du 21 juin 1991 sur les télécommunications[^195] est abrogée.
 
 ## Section 2 Dispositions transitoires
 
-###### Art. 66 à 68[^195]
+###### Art. 66 à 68[^196]
 
-###### Art. 68a[^196] Dispositions transitoires relatives à la modification du 24 mars 2006
+###### Art. 68a[^197] Dispositions transitoires relatives à la modification du 24 mars 2006
 
 <sup>1</sup> Les services offerts dans le cadre d’une concession de services de télécommunication lors de l’entrée en vigueur de la modification du 24 mars 2006 sont considérés comme annoncés au sens de l’art. 4, al. 1. Les concessions de radiocommunication qui font partie intégrante des concessions de services de télécommunication abrogées conservent leur validité et reprennent les charges et conditions attachées éventuellement à ces dernières.
 
 <sup>2</sup> La concession de service universel fondée sur l’ancien droit reste régie par ce dernier jusqu’à ce qu’elle expire.
 
-###### Art. 69[^197]
+###### Art. 69[^198]
 
 ## Section 3 Référendum et entrée en vigueur
 
@@ -1046,15 +1046,15 @@ La loi fédérale du 21 juin 1991 sur les télécommunications[^194] est abrogé
 
 <sup>2</sup> Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-<sup>3</sup> …[^198]
+<sup>3</sup> …[^199]
 
-Date de l’entrée en vigueur:[^199] 1<sup>er</sup> janvier 1998<br>Art. 56, 57, 64, 67 et 68: 20 octobre 1997
+Date de l’entrée en vigueur:[^200] 1<sup>er</sup> janvier 1998<br>Art. 56, 57, 64, 67 et 68: 20 octobre 1997
 
 Annexe
 
 # Modification du droit en vigueur
 
-...[^200]
+...[^201]
 
 [^1]: RS 101
 [^2]: Nouvelle teneur selon le ch. I de la L du 22 mars 2019, en vigueur depuis le 1er janv. 2021 (RO 2020 6159; FF 2017 6185).
@@ -1221,38 +1221,39 @@ Annexe
 [^163]: Introduit par le ch. I de la L du 22 mars 2019, en vigueur depuis le 1er janv. 2021 (RO 2020 6159; FF 2017 6185).
 [^164]: RS 311.0
 [^165]: Nouvelle teneur selon le ch. I de la L du 22 mars 2019, en vigueur depuis le 1er janv. 2021 (RO 2020 6159; FF 2017 6185).
-[^166]: RS 510.10
-[^167]: Nouvelle teneur de la phrase selon le ch. I de la L du 22 mars 2019, en vigueur depuis le 1er janv. 2021 (RO 2020 6159; FF 2017 6185).
-[^168]: Introduit par le ch. I de la L du 24 mars 2006 (RO 2007 921; FF 2003 7245). Nouvelle teneur selon le ch. I de la L du 22 mars 2019, en vigueur depuis le 1er janv. 2021 (RO 2020 6159; FF 2017 6185).
-[^169]: Nouvelle teneur selon l’art. 333 du code pénal, dans la teneur de la LF du 13 déc. 2002, en vigueur depuis le 1er janv. 2007 (RO 2006 3459; FF 1999 1787).
+[^166]: Abrogé par l’annexe ch. 3 de la LF du 19 déc. 2025, avec effet au 1er juin 2026 (RO 2026 164; FF 2025 960).
+[^167]: RS 510.10
+[^168]: Nouvelle teneur de la phrase selon le ch. I de la L du 22 mars 2019, en vigueur depuis le 1er janv. 2021 (RO 2020 6159; FF 2017 6185).
+[^169]: Introduit par le ch. I de la L du 24 mars 2006 (RO 2007 921; FF 2003 7245). Nouvelle teneur selon le ch. I de la L du 22 mars 2019, en vigueur depuis le 1er janv. 2021 (RO 2020 6159; FF 2017 6185).
 [^170]: Nouvelle teneur selon l’art. 333 du code pénal, dans la teneur de la LF du 13 déc. 2002, en vigueur depuis le 1er janv. 2007 (RO 2006 3459; FF 1999 1787).
-[^171]: Abrogé par l’annexe ch. 4 de la LF du 16 juin 2017, avec effet au 1er janv. 2018 (RO 2017 5607; FF 2016 6913).
-[^172]: Nouvelle teneur selon l’art. 333 du code pénal, dans la teneur de la LF du 13 déc. 2002, en vigueur depuis le 1er janv. 2007 (RO 2006 3459; FF 1999 1787).
-[^173]: Abrogée par le ch. I de la L du 22 mars 2019, avec effet au 1er janv. 2021 (RO 2020 6159; FF 2017 6185).
-[^174]: Nouvelle teneur selon le ch. I de la L du 22 mars 2019, en vigueur depuis le 1er janv. 2021 (RO 2020 6159; FF 2017 6185).
+[^171]: Nouvelle teneur selon l’art. 333 du code pénal, dans la teneur de la LF du 13 déc. 2002, en vigueur depuis le 1er janv. 2007 (RO 2006 3459; FF 1999 1787).
+[^172]: Abrogé par l’annexe ch. 4 de la LF du 16 juin 2017, avec effet au 1er janv. 2018 (RO 2017 5607; FF 2016 6913).
+[^173]: Nouvelle teneur selon l’art. 333 du code pénal, dans la teneur de la LF du 13 déc. 2002, en vigueur depuis le 1er janv. 2007 (RO 2006 3459; FF 1999 1787).
+[^174]: Abrogée par le ch. I de la L du 22 mars 2019, avec effet au 1er janv. 2021 (RO 2020 6159; FF 2017 6185).
 [^175]: Nouvelle teneur selon le ch. I de la L du 22 mars 2019, en vigueur depuis le 1er janv. 2021 (RO 2020 6159; FF 2017 6185).
 [^176]: Nouvelle teneur selon le ch. I de la L du 22 mars 2019, en vigueur depuis le 1er janv. 2021 (RO 2020 6159; FF 2017 6185).
-[^177]: Introduite par l’annexe ch. 4 de la LF du 16 juin 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 5607; FF 2016 6913).
-[^178]: RS 313.0
+[^177]: Nouvelle teneur selon le ch. I de la L du 22 mars 2019, en vigueur depuis le 1er janv. 2021 (RO 2020 6159; FF 2017 6185).
+[^178]: Introduite par l’annexe ch. 4 de la LF du 16 juin 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 5607; FF 2016 6913).
 [^179]: RS 313.0
-[^180]: Nouvelle teneur selon le ch. I de la L du 24 mars 2006, en vigueur depuis le 1er avr. 2007 (RO 2007 921; FF 2003 7245).
-[^181]: Introduite par le ch. I de la L du 22 mars 2019, en vigueur depuis le 1er janv. 2021 (RO 2020 6159; FF 2017 6185).
-[^182]: Nouvelle teneur selon le ch. I de la L du 22 mars 2019, en vigueur depuis le 1er janv. 2021 (RO 2020 6159; FF 2017 6185).
+[^180]: RS 313.0
+[^181]: Nouvelle teneur selon le ch. I de la L du 24 mars 2006, en vigueur depuis le 1er avr. 2007 (RO 2007 921; FF 2003 7245).
+[^182]: Introduite par le ch. I de la L du 22 mars 2019, en vigueur depuis le 1er janv. 2021 (RO 2020 6159; FF 2017 6185).
 [^183]: Nouvelle teneur selon le ch. I de la L du 22 mars 2019, en vigueur depuis le 1er janv. 2021 (RO 2020 6159; FF 2017 6185).
-[^184]: Introduit par le ch. I de la L du 24 mars 2006, en vigueur depuis le 1er avr. 2007 (RO 2007 921; FF 2003 7245).
+[^184]: Nouvelle teneur selon le ch. I de la L du 22 mars 2019, en vigueur depuis le 1er janv. 2021 (RO 2020 6159; FF 2017 6185).
 [^185]: Introduit par le ch. I de la L du 24 mars 2006, en vigueur depuis le 1er avr. 2007 (RO 2007 921; FF 2003 7245).
-[^186]: Nouvelle teneur selon le ch. I de la L du 24 mars 2006, en vigueur depuis le 1er avr. 2007 (RO 2007 921; FF 2003 7245).
-[^187]: Abrogé par l’annexe ch. 86 de la L du 17 juin 2005 sur le TAF, avec effet au 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
+[^186]: Introduit par le ch. I de la L du 24 mars 2006, en vigueur depuis le 1er avr. 2007 (RO 2007 921; FF 2003 7245).
+[^187]: Nouvelle teneur selon le ch. I de la L du 24 mars 2006, en vigueur depuis le 1er avr. 2007 (RO 2007 921; FF 2003 7245).
 [^188]: Abrogé par l’annexe ch. 86 de la L du 17 juin 2005 sur le TAF, avec effet au 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
-[^189]: Nouvelle teneur selon le ch. I de la L du 22 mars 2019, en vigueur depuis le 1er janv. 2021 (RO 2020 6159; FF 2017 6185).
-[^190]: Introduit par le ch. I de la L du 22 mars 2019, en vigueur depuis le 1er janv. 2021 (RO 2020 6159; FF 2017 6185).
+[^189]: Abrogé par l’annexe ch. 86 de la L du 17 juin 2005 sur le TAF, avec effet au 1er janv. 2007 (RO 2006 2197 1069; FF 2001 4000).
+[^190]: Nouvelle teneur selon le ch. I de la L du 22 mars 2019, en vigueur depuis le 1er janv. 2021 (RO 2020 6159; FF 2017 6185).
 [^191]: Introduit par le ch. I de la L du 22 mars 2019, en vigueur depuis le 1er janv. 2021 (RO 2020 6159; FF 2017 6185).
 [^192]: Introduit par le ch. I de la L du 22 mars 2019, en vigueur depuis le 1er janv. 2021 (RO 2020 6159; FF 2017 6185).
 [^193]: Introduit par le ch. I de la L du 22 mars 2019, en vigueur depuis le 1er janv. 2021 (RO 2020 6159; FF 2017 6185).
-[^194]: [RO 1992 581, 1993 901 annexe ch. 18]
-[^195]: Abrogés par le ch. II 31 de la LF du 20 mars 2008 relative à la mise à jour formelle du droit fédéral, avec effet au 1er août 2008 (RO 2008 3437; FF 2007 5789).
-[^196]: Introduit par le ch. I de la L du 24 mars 2006, en vigueur depuis le 1er avr. 2007 (RO 2007 921; FF 2003 7245).
-[^197]: Abrogé par le ch. II 31 de la LF du 20 mars 2008 relative à la mise à jour formelle du droit fédéral, avec effet au 1er août 2008 (RO 2008 3437; FF 2007 5789).
+[^194]: Introduit par le ch. I de la L du 22 mars 2019, en vigueur depuis le 1er janv. 2021 (RO 2020 6159; FF 2017 6185).
+[^195]: [RO 1992 581, 1993 901 annexe ch. 18]
+[^196]: Abrogés par le ch. II 31 de la LF du 20 mars 2008 relative à la mise à jour formelle du droit fédéral, avec effet au 1er août 2008 (RO 2008 3437; FF 2007 5789).
+[^197]: Introduit par le ch. I de la L du 24 mars 2006, en vigueur depuis le 1er avr. 2007 (RO 2007 921; FF 2003 7245).
 [^198]: Abrogé par le ch. II 31 de la LF du 20 mars 2008 relative à la mise à jour formelle du droit fédéral, avec effet au 1er août 2008 (RO 2008 3437; FF 2007 5789).
-[^199]: ACF du 6 oct. 1997
-[^200]: Les mod. peuvent être consultées au RO 1997 2187.
+[^199]: Abrogé par le ch. II 31 de la LF du 20 mars 2008 relative à la mise à jour formelle du droit fédéral, avec effet au 1er août 2008 (RO 2008 3437; FF 2007 5789).
+[^200]: ACF du 6 oct. 1997
+[^201]: Les mod. peuvent être consultées au RO 1997 2187.
