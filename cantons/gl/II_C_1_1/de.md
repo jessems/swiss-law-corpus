@@ -3,8 +3,8 @@ jurisdiction: "GL"
 number: "II C/1/1"
 title: "Verordnung über die Entlöhnung der Behördenmitglieder sowie des Staats- und Lehrpersonals"
 lang: "de"
-version: "2025-06-01"
-source: "https://www.lexfind.ch/tolv/253147/de"
+version: "2026-06-01"
+source: "https://www.lexfind.ch/tolv/260599/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/7350"
 format: "pdf"
 ---
@@ -14,7 +14,7 @@ Verordnung über die Entlöhnung der
 Behördenmitglieder sowie des Staats- und
 Lehrpersonals
 (Lohnverordnung, LohnV)
-Vom 28. Juni 2017 (Stand 1. Juni 2025)
+Vom 28. Juni 2017 (Stand 1. Juni 2026)
 
 Der Landrat,
 gestützt auf Artikel 91 Absatz 1 Buchstabe f der Kantonsverfassung1), Artikel 17 des Personalgesetzes2) und Artikel 74 des Bildungsgesetzes3),
@@ -470,7 +470,7 @@ Art. 25
 
 Sitzungsgeld
 
-Die Ratsmitglieder haben Anspruch auf ein Sitzungsgeld von 200 Franken. *
+Die Ratsmitglieder haben Anspruch auf ein Sitzungsgeld von 250 Franken. *
 1a
 Pro Halbtag wird maximal ein Sitzungsgeld ausbezahlt. Vorbehalten bleibt
 Absatz 3. *
@@ -1332,6 +1332,16 @@ geändert
 
 SBE 2025 13
 
+23.04.2025
+
+01.06.2026
+
+Art. 25 Abs. 1
+
+geändert
+
+SBE 2025 13
+
 14
 
 II C/1/1
@@ -1502,6 +1512,16 @@ Art. 25 Abs. 1
 23.04.2025
 
 01.06.2025
+
+geändert
+
+SBE 2025 13
+
+Art. 25 Abs. 1
+
+23.04.2025
+
+01.06.2026
 
 geändert
 
