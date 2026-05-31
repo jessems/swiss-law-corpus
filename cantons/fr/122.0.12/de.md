@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.0.12"
 title: "Verordnung über die Zuständigkeitsbereiche der Direktionen des Staatsrats und der Staatskanzlei"
 lang: "de"
-version: "2025-02-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/122.0.12/versions/8121/show_as_json"
+version: "2026-06-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/122.0.12/versions/8605/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4371"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung über die Zuständigkeitsbereiche der Direktionen des Staatsrats und 
 
 (ZDirV)
 
-vom 12.03.2002 (Fassung in Kraft getreten am 01.02.2025)
+vom 12.03.2002 (Fassung in Kraft getreten am 01.06.2026)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -222,7 +222,7 @@ und die weiteren Aufgaben, die ihr zugewiesen werden.
 - d) die amtlichen Veröffentlichungen;
 - e) den Sprachendienst;
 - f) die Koordination der Aussenbeziehungen;
-- g) die Materialbeschaffung und die Drucksachen;
+- g) die Bestellung und Ausführung von Druck-, Reproduktions- und Verlagsarbeiten;
 - h) die Wahlen und Abstimmungen;
 - i) die Beglaubigungen;
 - j) das Protokoll und die Organisation von offiziellen Veranstaltungen;
@@ -315,6 +315,7 @@ und die weiteren Aufgaben, die ihr zugewiesen werden.
 | 06.07.2023 | Art. 3 Abs. 1, r) | eingefügt | 01.08.2023 | 2023_062 |
 | 20.02.2024 | Art. 7 Abs. 1, k) | geändert | 01.03.2024 | 2024_016 |
 | 07.01.2025 | Art. 5 Abs. 1, p) | eingefügt | 01.02.2025 | 2025_003 |
+| 26.05.2026 | Art. 9 Abs. 1, g) | geändert | 01.06.2026 | 2026_039 |
 
 # Änderungstabelle – Nach Artikel
 
@@ -377,4 +378,5 @@ und die weiteren Aufgaben, die ihr zugewiesen werden.
 | Art. 9 | geändert | 07.12.2015 | 01.01.2016 | 2015_134 |
 | Art. 9 | geändert | 08.11.2016 | 01.01.2017 | 2016_149 |
 | Art. 9 | geändert | 15.05.2017 | 01.06.2017 | 2017_041 |
+| Art. 9 Abs. 1, g) | geändert | 26.05.2026 | 01.06.2026 | 2026_039 |
 | Art. 9a | eingefügt | 29.02.2016 | 01.03.2016 | 2016_032 |
