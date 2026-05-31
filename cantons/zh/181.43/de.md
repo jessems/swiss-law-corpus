@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "181.43"
 title: "Verordnung über die Aufsicht und die Visitation in den Kirchgemeinden"
 lang: "de"
-version: "2020-10-01"
-source: "https://zh.odat.ch/cc/181.43-110.html"
+version: "2026-06-01"
+source: "https://zh.odat.ch/cc/181.43-133.html"
 lexfind: "https://www.lexfind.ch/fe/de/tol/23047"
 format: "odat"
 license: "CC BY 4.0, Forma Legis (odat.ch); converted to Markdown"
@@ -35,7 +35,7 @@ beschliesst:
 
 Als Kirchgemeinden im Sinn dieser Verordnung gelten:
 
-- a. Kirchgemeinschaften im Sinn von Art. 177 Abs. 1 KO,
+- a. [^5] Kirchgemeinschaften im Sinn von Art. 178 Abs. 1 KO,
 - b. Kirchgemeindeverbände, die über einen einheitlichen Steuerfuss und einen zentralen Steuerbezug verfügen.
 
 ###### § 3 Auftrag
@@ -62,7 +62,7 @@ Der Auftrag gemäss § 3 umfasst insbesondere:
 
 ###### § 6 c. Verfahrensordnung
 
-<sup>1</sup> Für das Handeln der Kirchenpflegen, der Bezirkskirchenpflegen und des Kirchenrates sind §§ 4 a–17 des Verwaltungsrechtspflegegesetzes[^5] massgebend.
+<sup>1</sup> Für das Handeln der Kirchenpflegen, der Bezirkskirchenpflegen und des Kirchenrates sind §§ 4 a–17 des Verwaltungsrechtspflegegesetzes[^6] massgebend.
 
 <sup>2</sup> Kirchenpflegen, Bezirkskirchenpflegen und Kirchenrat dokumentieren ihr Handeln, insbesondere durch das geordnete Führen der Akten sowie durch das Erstellen von Berichten, Protokollen oder Aktennotizen.
 
@@ -74,9 +74,9 @@ Der Kirchenrat stellt den Kirchenpflegen und Bezirkskirchenpflegen Formulare, Vo
 
 <sup>1</sup> Kirchenpflegen, Bezirkskirchenpflegen und Kirchenrat schreiten unter Beachtung des Grundsatzes der Verhältnismässigkeit unverzüglich mit den zur Abhilfe geeigneten Mitteln ein, sobald sie im Rahmen ihrer Aufsichts- und Visitationstätigkeit Missstände, Missbräuche, Pflicht- oder Gesetzesverletzungen feststellen.
 
-<sup>2</sup> Für die Zuständigkeit und die Voraussetzungen gelten die Bestimmungen des Gemeindegesetzes[^6] über die Aufsicht sinngemäss.[^4]
+<sup>2</sup> Für die Zuständigkeit und die Voraussetzungen gelten die Bestimmungen des Gemeindegesetzes[^7] über die Aufsicht sinngemäss.[^4]
 
-<sup>3</sup> Aufsichtsrechtliche Anordnungen sind zusätzlich zu den unmittelbar betroffenen Personen, Behörden und Organen zuzustellen:
+<sup>3</sup> Aufsichtsrechtliche Anordnungen sind ausser den unmittelbar betroffenen Personen, Behörden und Organen zuzustellen[^5]:
 
 - a. von der Kirchenpflege an die Bezirkskirchenpflege,
 - b. von der Bezirkskirchenpflege an den Kirchenrat.
@@ -90,7 +90,7 @@ Der Kirchenrat stellt den Kirchenpflegen und Bezirkskirchenpflegen Formulare, Vo
 <sup>3</sup> Vorbehalten bleiben in allen Fällen:
 
 - a. die Entlassung aus dem Amt oder Dienst und die Einstellung im Amt oder Dienst gemäss Art. 224 KO,
-- b. personalrechtliche Anordnungen gemäss Kirchenordnung[^2] und Personalverordnung[^7].
+- b. personalrechtliche Anordnungen gemäss Kirchenordnung[^2] und Personalverordnung[^8].
 
 ###### § 10 c. Kosten
 
@@ -98,7 +98,7 @@ Der Kirchenrat stellt den Kirchenpflegen und Bezirkskirchenpflegen Formulare, Vo
 
 <sup>2</sup> Die Kosten können ganz oder teilweise auf Behördenmitglieder, Pfarrerinnen, Pfarrer oder Angestellte überwälzt werden, wenn diese vorsätzlich oder grobfahrlässig gehandelt haben.
 
-<sup>3</sup> Im Übrigen gelten die Bestimmungen des Haftungsgesetzes[^8].
+<sup>3</sup> Im Übrigen gelten die Bestimmungen des Haftungsgesetzes[^9].
 
 # 2. Abschnitt: Aufsicht durch die Kirchenpflege
 
@@ -114,21 +114,23 @@ Die Kirchenpflege ist gemäss Art. 164 KO zuständig für die Aufsicht in der Ki
 
 <sup>3</sup> Mitglieder der Kirchenpflege orientieren ihre Behörde nach Bedarf über Besuche von Veranstaltungen und Gespräche in ihrem Aufgabenbereich. Sie führen auf besonderen Beschluss der Kirchenpflege Besuchskontrollen und Gesprächsprotokolle. Besondere Feststellungen bringen sie in einer nächsten Sitzung der Kirchenpflege ein.
 
-<sup>4</sup> ...[^9]
+<sup>4</sup> ...[^10]
 
-###### § 13 Information
+###### § 13[^5] Information
 
 <sup>1</sup> Die Kirchenpflege und der Gemeindekonvent informieren das gemäss § 15 Abs. 1 zuständige Mitglied der Bezirkskirchenpflege rechtzeitig über kirchliche Veranstaltungen, insbesondere durch die Zustellung des Gottesdienstplans, von Stundenplänen der religionspädagogischen Module und von Veranstaltungsprogrammen.
 
-<sup>2</sup> Die Kirchenpflege stellt der Bezirkskirchenpflege insbesondere zu: a.[^4] bis 30. Juni des auf das Berichtsjahr folgenden Jahres den von der Kirchgemeindeversammlung oder vom Kirchgemeindeparlament entgegengenommenen Jahresbericht,
+<sup>2</sup> Die Kirchenpflege stellt der Bezirkskirchenpflege insbesondere zu:
 
+- a. [^4] bis 30. Juni des auf das Berichtsjahr folgenden Jahres den von der Kirchgemeindeversammlung oder vom Kirchgemeindeparlament entgegengenommenen Jahresbericht,
 - b. [^4] bis 30. Juni des auf das Rechnungsjahr folgenden Jahres die Jahresrechnung, einschliesslich der Anträge der Rechnungsprüfungskommission und der diesbezüglichen Beschlüsse der Kirchgemeindeversammlung oder des Kirchgemeindeparlaments, sowie den Bericht zur finanztechnischen Prüfung des Finanzhaushalts und des Rechnungswesens der Kirchgemeinde,
 - c. [^4] binnen 30 Tagen nach der Genehmigung durch die Kirchgemeindeversammlung oder das Kirchgemeindeparlament das Budget,
 - d. den Stellenplan,
 - e. das Gemeindekonzept über die religionspädagogischen Module,
-- f. auf Verlangen weitere im Blick auf die Ausübung der Aufsichts- und Visitationstätigkeit erforderliche Unterlagen.
+- f. das Gemeindekonzept Diakonie,
+- g. auf Verlangen weitere im Blick auf die Ausübung der Aufsichts- und Visitationstätigkeit erforderliche Unterlagen.
 
-<sup>3</sup> Der Vorstand eines Kirchgemeindeverbands im Sinn von § 2 lit. b informiert die Bezirkskirchenpflege gemäss Abs. 2 lit. a–d und f.
+<sup>3</sup> Der Vorstand eines Kirchgemeindeverbands im Sinn von § 2 lit. b informiert die Bezirkskirchenpflege gemäss Abs. 2 lit. a–d und g.
 
 # 3. Abschnitt: Aufsicht und Visitation durch die Bezirkskirchenpflege
 
@@ -160,6 +162,20 @@ Die Kirchenpflege ist gemäss Art. 164 KO zuständig für die Aufsicht in der Ki
 
 <sup>2</sup> Die Bezirkskirchenpflegen reichen dem Kirchenrat zuhanden des Budgets der Zentralkasse jeweils bis Mitte Mai eine Aufstellung des voraussichtlichen Aufwands im Folgejahr ein.[^4]
 
+###### § 17a[^11] Rechtliche Unterstützung
+
+<sup>1</sup> Der Kirchenrat führt zuhanden der Bezirkskirchenpflegen ein Verzeichnis von Personen, die für die Unterstützung gemäss Art. 185 Abs. 3 KO zur Verfügung stehen und von den Gesamtkirchlichen Diensten unabhängig sind.
+
+<sup>2</sup> Die Bezirkskirchenpflegen können bei Bedarf für die Bearbeitung von Rekursen und Aufsichtsbeschwerden sowie von Rechtsfragen die Personen gemäss Abs. 1 beiziehen.
+
+<sup>3</sup> Die Personen gemäss Abs. 1 sind befugt, in Rechtsmittel- und Aufsichtsbeschwerdeverfahren von Bezirkskirchenpflegen mitzuwirken. Sie können insbesondere:
+
+- a. im Namen einer Bezirkskirchenpflege die Verfahrensleitung besorgen,
+- b. zuhanden einer Bezirkskirchenpflege Anordnungen vorbereiten,
+- c. an der Beschlussfassung einer Bezirkskirchenpflege mit beratender Stimme mitwirken.
+
+<sup>4</sup> Der Kirchenrat regelt die Entschädigung der Personen gemäss Abs. 1 zulasten der Zentralkasse.
+
 ###### § 18 Vorgehen
 
 <sup>1</sup> Das gemäss § 15 zuständige Mitglied der Bezirkskirchenpflege nimmt in den ihm zugewiesenen Kirchgemeinden oder in seinem Aufgabenbereich den Auftrag gemäss § 3 wahr. Die Berichterstattung an die Bezirkskirchenpflege richtet sich nach § 22 Abs. 1 und 2.
@@ -184,7 +200,7 @@ Die Kirchenpflege ist gemäss Art. 164 KO zuständig für die Aufsicht in der Ki
 
 ###### § 20 Finanzhaushalt und Rechnungswesen
 
-Die Aufsicht der Bezirkskirchenpflege über den Finanzhaushalt und das Rechnungswesen der Kirchgemeinden richtet sich nach der Finanzverordnung[^10]. Sie umfasst insbesondere:
+Die Aufsicht der Bezirkskirchenpflege über den Finanzhaushalt und das Rechnungswesen der Kirchgemeinden richtet sich nach der Finanzverordnung[^12]. Sie umfasst insbesondere:
 
 - a. [^4] die Kontrolle des Vorliegens des Abschieds der Rechnungsprüfungskommission sowie der Dokumentation der Budget- und Rechnungsabnahme durch die Kirchenpflege und die Kirchgemeindeversammlung oder das Kirchgemeindeparlament,
 - b. die Kontrolle der Umsetzung der erforderlichen Massnahmen durch die Kirchenpflege aufgrund des Berichts zur finanztechnischen Prüfung des Finanzhaushalts und des Rechnungswesens der Kirchgemeinde,
@@ -226,7 +242,7 @@ Die Bezirkskirchenpflege kann zur Beratung aktueller Fragen des Bezirks die Kirc
 
 ###### § 25[^4] Finanzhaushalt und Rechnungswesen
 
-Die Aufsicht des Kirchenrates über den Finanzhaushalt und das Rechnungswesen der Kirchgemeinden richtet sich nach der Finanzverordnung[^10].
+Die Aufsicht des Kirchenrates über den Finanzhaushalt und das Rechnungswesen der Kirchgemeinden richtet sich nach der Finanzverordnung[^12].
 
 ###### § 26 Beratung und Unterstützung
 
@@ -262,9 +278,11 @@ Diese Verordnung tritt am 1. Juli 2011 in Kraft.
 [^2]: LS 181.10.
 [^3]: LS 180.1.
 [^4]: Fassung gemäss B des Kirchenrates vom 29. Januar 2020 (OS 75, 233; ABl 2020-02-07). In Kraft seit 1. Oktober 2020.
-[^5]: LS 175.2.
-[^6]: LS 131.1.
-[^7]: LS 181.40.
-[^8]: LS 170.1.
-[^9]: Aufgehoben durch B des Kirchenrates vom 29. Januar 2020 (OS 75, 233; ABl 2020-02-07). In Kraft seit 1. Oktober 2020.
-[^10]: LS 181.13.
+[^5]: Fassung gemäss B des Kirchenrates vom 11. März 2026 (OS 81, 133; ABl 2026-03-13). In Kraft seit 1. Juni 2026.
+[^6]: LS 175.2.
+[^7]: LS 131.1.
+[^8]: LS 181.40.
+[^9]: LS 170.1.
+[^10]: Aufgehoben durch B des Kirchenrates vom 29. Januar 2020 (OS 75, 233; ABl 2020-02-07). In Kraft seit 1. Oktober 2020.
+[^11]: Eingefügt durch B des Kirchenrates vom 11. März 2026 (OS 81, 133; ABl 2026-03-13). In Kraft seit 1. Juni 2026.
+[^12]: LS 181.13.
