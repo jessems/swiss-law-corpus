@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1997/2972_2972_2972"
 title: "Ordonnance du 12 novembre 1997 sur la taxe d'incitation sur les composés organiques volatils (OCOV)"
 short: "OCOV"
 lang: "fr"
-version: "2024-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2972_2972_2972/20240101/fr/xml/fedlex-data-admin-ch-eli-cc-1997-2972_2972_2972-20240101-fr-xml-6.xml"
+version: "2026-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2972_2972_2972/20260601/fr/xml/fedlex-data-admin-ch-eli-cc-1997-2972_2972_2972-20260601-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur la taxe d’incitation sur les composés organiques volatils
 
 (OCOV)
 
-du 12 novembre 1997 (État le 1<sup>er</sup> janvier 2024)
+du 12 novembre 1997 (État le 1<sup>er</sup> juin 2026)
 
 Le Conseil fédéral suisse,
 
@@ -283,7 +283,12 @@ La prescription est interrompue:
 
 <sup>1</sup> Les demandes de remboursement qui ne concernent pas des COV exportés doivent être déposées dans les six mois qui suivent la clôture de l’exercice. En cas de demande justifiée, l’OFDF peut prolonger ce délai de 30 jours.[^40]
 
-<sup>2</sup> Le droit au remboursement s’éteint dans tous les cas deux ans après sa naissance.
+<sup>2</sup>
+
+Le droit de demander un remboursement s’éteint:
+
+- a. deux ans après la naissance du droit au remboursement;
+- b. en cas de contrôle ultérieur: 60 jours après l’entrée en force de la décision de perception subséquente, si ce délai expire après le délai prévu à la let. a.[^41]
 
 ###### Art. 20 Demande de remboursement
 
@@ -302,20 +307,20 @@ En ce qui concerne les COV exportés, la demande de remboursement doit comporter
 - b. les rapports de fabrication et des échantillons dans leur emballage original ou tout document permettant de calculer la quantité de COV exportés;
 - c. les autres renseignements demandés par la DGD pour le calcul du montant du remboursement.
 
-# Section 7 Acquisition de COV temporairement non soumis à la taxe (procédure d’engagement formel)[^41]
+# Section 7 Acquisition de COV temporairement non soumis à la taxe (procédure d’engagement formel)[^42]
 
-###### Art. 21[^42] Autorisation
+###### Art. 21[^43] Autorisation
 
 <sup>1</sup>
 
-L’OFDF peut autoriser des personnes à acquérir des COV temporairement non soumis à la taxe si elles s’engagent, pour au moins 25 t de COV par an au total:[^43]
+L’OFDF peut autoriser des personnes à acquérir des COV temporairement non soumis à la taxe si elles s’engagent, pour au moins 25 t de COV par an au total:[^44]
 
 - a. à les utiliser ou à les traiter d’une façon telle qu’ils ne puissent pénétrer dans l’environnement,
 - b. à les exporter;
-- c.[^44] à les utiliser dans des mélanges ou des objets dont la teneur en COV ne dépasse pas 3 % (% masse), ou
-- d.[^45] à les utiliser dans des mélanges ou des objets qui ne sont pas mentionnés dans la liste positive des produits.[^46]
+- c.[^45] à les utiliser dans des mélanges ou des objets dont la teneur en COV ne dépasse pas 3 % (% masse), ou
+- d.[^46] à les utiliser dans des mélanges ou des objets qui ne sont pas mentionnés dans la liste positive des produits.[^47]
 
-<sup>1</sup> *<sup>a</sup>* …[^47]
+<sup>1</sup> *<sup>a</sup>* …[^48]
 
 <sup>1bis</sup>
 
@@ -323,13 +328,13 @@ Il peut aussi accorder cette autorisation à des personnes utilisant une substan
 
 - a. que la part de cette substance représente au moins 55 % de leur consommation totale de COV;
 - b. qu’elles utilisent au moins une tonne de cette substance par an, et
-- c. que celle-ci ne peut pénétrer dans l’environnement à la suite de la transformation chimique due aux procédés d’utilisation qu’à raison de 2 % au plus en moyenne.[^48]
+- c. que celle-ci ne peut pénétrer dans l’environnement à la suite de la transformation chimique due aux procédés d’utilisation qu’à raison de 2 % au plus en moyenne.[^49]
 
-<sup>2</sup> L’autorisation peut aussi être accordée à des personnes qui pratiquent le commerce de gros de COV et qui prouvent qu’elles possèdent un stock moyen d’au moins 10 t de COV ou qu’elles vendent au moins 25 t de COV par an.[^49]
+<sup>2</sup> L’autorisation peut aussi être accordée à des personnes qui pratiquent le commerce de gros de COV et qui prouvent qu’elles possèdent un stock moyen d’au moins 10 t de COV ou qu’elles vendent au moins 25 t de COV par an.[^50]
 
 <sup>3</sup> La déclaration d’engagement ou l’attestation doit être déposée auprès de la DGD.
 
-<sup>4</sup> La DGD tient un registre public des personnes autorisées à acquérir des COV temporairement non soumis à la taxe.[^50]
+<sup>4</sup> La DGD tient un registre public des personnes autorisées à acquérir des COV temporairement non soumis à la taxe.[^51]
 
 ###### Art. 22 Décompte
 
@@ -337,25 +342,25 @@ Il peut aussi accorder cette autorisation à des personnes utilisant une substan
 
 <sup>2</sup> Pour les COV utilisés de telle façon qu’ils ne sont pas exonérés de la taxe, la taxe doit être acquittée ultérieurement.
 
-<sup>3</sup> …[^51]
+<sup>3</sup> …[^52]
 
-<sup>4</sup> Les documents relatifs à la procédure d’acquisition de COV temporairement non soumis à la taxe doivent être conservés durant les cinq ans qui suivent la remise du bilan de COV.[^52]
+<sup>4</sup> Les documents relatifs à la procédure d’acquisition de COV temporairement non soumis à la taxe doivent être conservés durant les cinq ans qui suivent la remise du bilan de COV.[^53]
 
-###### Art. 22a[^53] Rectification de la déclaration en douane
+###### Art. 22a[^54] Rectification de la déclaration en douane
 
-La personne assujettie à l’obligation de déclarer qui demande une nouvelle taxation au sens de l’art. 34, al. 3, de la loi du 18 mars 2005 sur les douanes[^54] doit prouver qu’une autorisation de se procurer des COV temporairement non soumis à la taxe existait au moment de la déclaration en douane initiale.
+La personne assujettie à l’obligation de déclarer qui demande une nouvelle taxation au sens de l’art. 34, al. 3, de la loi du 18 mars 2005 sur les douanes[^55] doit prouver qu’une autorisation de se procurer des COV temporairement non soumis à la taxe existait au moment de la déclaration en douane initiale.
 
-###### Art. 22b[^55] Bilans de COV incomplets ou remise tardive
+###### Art. 22b[^56] Bilans de COV incomplets ou remise tardive
 
-<sup>1</sup> ...[^56]
+<sup>1</sup> ...[^57]
 
-<sup>2</sup> Si le bilan de COV n’est pas complet ou n’est pas remis dans le délai imparti, l’OFDF fixe un délai supplémentaire.[^57]
+<sup>2</sup> Si le bilan de COV n’est pas complet ou n’est pas remis dans le délai imparti, l’OFDF fixe un délai supplémentaire.[^58]
 
 <sup>3</sup> Un intérêt moratoire est dû sur la taxe devant être acquittée ultérieurement au sens de l’art. 22, al. 2, sur la base du bilan remis dans le délai prolongé. Il est dû à partir de l’échéance du délai de remise au sens de l’art. 22, al. 1.
 
 <sup>4</sup> Si le délai prolongé au sens de l’al. 2 expire sans remise ultérieure de bilan, la DGD fixe la taxe devant être acquittée ultérieurement dans les limites de son pouvoir d’appréciation et en tenant compte des sorties de COV taxées les années précédentes.
 
-###### Art. 22c[^58] Suspension
+###### Art. 22c[^59] Suspension
 
 <sup>1</sup>
 
@@ -374,9 +379,9 @@ Le paiement paraît compromis notamment si:
 
 # Section 8 Répartition du produit de la taxe
 
-###### Art. 23[^59] Principe
+###### Art. 23[^60] Principe
 
-<sup>1</sup> Les assureurs redistribuent le produit de la taxe à la population après déduction des frais d’exécution, sur mandat et sous la surveillance de l’OFEV.[^60]
+<sup>1</sup> Les assureurs redistribuent le produit de la taxe à la population après déduction des frais d’exécution, sur mandat et sous la surveillance de l’OFEV.[^61]
 
 <sup>2</sup> La redistribution a lieu deux ans après (année de redistribution) sur la base du produit annuel de l’année de prélèvement.
 
@@ -386,8 +391,8 @@ Le paiement paraît compromis notamment si:
 
 On entend par assureurs:
 
-- a. ceux qui pratiquent l’assurance-maladie obligatoire selon la loi fédérale du 18 mars 1994 sur l’assurance-maladie (LAMal)[^61];
-- b. l’assurance militaire selon la loi fédérale du 19 juin 1992 sur l’assurance militaire (LAM)[^62].
+- a. ceux qui pratiquent l’assurance-maladie obligatoire selon la loi fédérale du 18 mars 1994 sur l’assurance-maladie (LAMal)[^62];
+- b. l’assurance militaire selon la loi fédérale du 19 juin 1992 sur l’assurance militaire (LAM)[^63].
 
 <sup>5</sup>
 
@@ -396,11 +401,11 @@ Les assureurs redistribuent le produit annuel en montants égaux à toutes les p
 - a. sont tenues de s’assurer conformément à la LAMal ou à l’art. 2, al. 1 ou 2, LAM, et
 - b. sont domiciliées ou résident habituellement en Suisse.
 
-<sup>6</sup> Lorsque des personnes n’ont été assurées que temporairement auprès d’un assureur pendant l’année de redistribution, les montants sont redistribués au prorata de la durée d’affiliation.[^63]
+<sup>6</sup> Lorsque des personnes n’ont été assurées que temporairement auprès d’un assureur pendant l’année de redistribution, les montants sont redistribués au prorata de la durée d’affiliation.[^64]
 
-<sup>7</sup> Les assureurs déduisent les montants des primes exigibles durant l’année de redistribution.[^64]
+<sup>7</sup> Les assureurs déduisent les montants des primes exigibles durant l’année de redistribution.[^65]
 
-###### Art. 23a[^65] Versements aux assureurs
+###### Art. 23a[^66] Versements aux assureurs
 
 <sup>1</sup> Le produit annuel est versé proportionnellement aux assureurs au plus tard le 30 juin de l’année de redistribution.
 
@@ -408,7 +413,7 @@ Les assureurs redistribuent le produit annuel en montants égaux à toutes les p
 
 <sup>3</sup> La différence entre la part versée et la somme des montants effectivement redistribués est compensée l’année suivante.
 
-###### Art. 23b[^66] Organisation
+###### Art. 23b[^67] Organisation
 
 <sup>1</sup>
 
@@ -417,11 +422,11 @@ Chaque assureur informe l’Office fédéral de la santé publique jusqu’au 20
 - a. du nombre de ses assurés qui, au 1<sup>er</sup> janvier de l’année de redistribution, remplissent les conditions fixées à l’art. 23, al. 5;
 - b. de la somme des montants effectivement redistribués l’année précédente.
 
-<sup>2</sup> Les assureurs informent leurs assurés du montant qui leur sera redistribué en même temps qu’ils leur communiquent le montant de la nouvelle prime pour l’année de redistribution. Ils fournissent en outre aux personnes assurées une fiche sur le déroulement de la redistribution établie par l’OFEV.[^67]
+<sup>2</sup> Les assureurs informent leurs assurés du montant qui leur sera redistribué en même temps qu’ils leur communiquent le montant de la nouvelle prime pour l’année de redistribution. Ils fournissent en outre aux personnes assurées une fiche sur le déroulement de la redistribution établie par l’OFEV.[^68]
 
-###### Art. 23c[^68] Indemnisation des assureurs
+###### Art. 23c[^69] Indemnisation des assureurs
 
-L’indemnisation des assureurs est régie par l’art. 123 de l’ordonnance du 30 novembre 2012 sur le CO<sub>2</sub>[^69].
+L’indemnisation des assureurs est régie par l’art. 123 de l’ordonnance du 30 novembre 2012 sur le CO<sub>2</sub>[^70].
 
 # Section 9 Dispositions finales
 
@@ -433,11 +438,15 @@ Les personnes qui produisent des COV doivent se faire enregistrer à la DGD dans
 
 <sup>1</sup> La présente ordonnance entre en vigueur le 1<sup>er</sup> janvier 1998.
 
-<sup>2</sup> La taxe d’incitation est perçue pour la première fois le 1<sup>er</sup> janvier 2000.[^70]
+<sup>2</sup> La taxe d’incitation est perçue pour la première fois le 1<sup>er</sup> janvier 2000.[^71]
 
-# Disposition transitoire de la modification du 27 juin 2012[^71]
+# Disposition transitoire de la modification du 27 juin 2012[^72]
 
 La demande d’approbation du plan de mesures en vue d’une exonération de la taxe en 2013 doit être déposée au plus tard le 30 avril 2013.
+
+# Disposition transitoire relative à la modification du 22 avril 2026[^73]
+
+Pour les décisions de perception subséquente entrées en force après le 1<sup>er</sup> décembre 2025, le délai prévu à l’art. 19, al. 2, let. b, concernant le droit de demander un remboursement commence à courir dès l’entrée en vigueur de la modification du 22 avril 2026.
 
 Annexe 1
 
@@ -447,10 +456,10 @@ Annexe 1
 
 ## 1 Substances
 
-| N<sup>o</sup> de tarif<sup>[^72]</sup> | Substance(s) | N<sup>o</sup>CAS |
+| N<sup>o</sup> de tarif<sup>[^74]</sup> | Substance(s) | N<sup>o</sup>CAS |
 |---|---|---|
 | 2915.2100 | **acide acétique** | 64-19-7 |
-| ex[^73] 2915.3900 | acétate de benzyle | 140-11-4 |
+| ex[^75] 2915.3900 | acétate de benzyle | 140-11-4 |
 | ex 2915.3900 | **acétate de 2-n-butoxyéthyle** | 112-07-2 |
 | 2915.3100 | **acétate d’éthyle** | 141-78-6 |
 | ex 2915.3900 | **acétate d’isobutyle** | 110-19-0 |
@@ -533,7 +542,7 @@ Annexe 1
 
 ## 2 Groupes de substances
 
-| N<sup>o</sup> de tarif[^74] | Groupe(s) de substances | N<sup>o</sup> CAS |
+| N<sup>o</sup> de tarif[^76] | Groupe(s) de substances | N<sup>o</sup> CAS |
 |---|---|---|
 | ex 2909.4990 | **butoxypropanols**(mélanges d’isomères) | divers |
 | 2710.1291 | **éther de pétrole ainsi que essence et ses fractions**(mélanges d’hydrocarbures essentiellement non aromatiques) | divers |
@@ -552,7 +561,7 @@ Annexe 2
 
 # Liste positive des produits (mélanges et objets importés contenant des COV soumis à la taxe)
 
-| N<sup>o</sup> de tarif[^75] | Produit(s)/groupe(s) de produits |
+| N<sup>o</sup> de tarif[^77] | Produit(s)/groupe(s) de produits |
 |---|---|
 | ex 2207. | Alcool éthylique non dénaturé d’un titre alcoométrique volumique de 80 % vol ou plus; alcool éthylique et eaux-de-vie dénaturés de tous titres; |
 |  | non destinés à la consommation |
@@ -1025,38 +1034,40 @@ Sur demande, les exigences de la présente annexe peuvent être remplacées par 
 [^38]: Introduit par le ch. I de l’O du 2 avr. 2008, en vigueur depuis le 1er janv. 2009 (RO 2008 1765).
 [^39]: Nouvelle teneur selon le ch. I de l’O du 2 avr. 2008, en vigueur depuis le 1er janv. 2009 (RO 2008 1765).
 [^40]: Nouvelle teneur selon le ch. I de l’O du 23 fév. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 160).
-[^41]: Nouvelle teneur selon le ch. I de l’O du 14 déc. 1998, en vigueur depuis le 1er janv. 1999 (RO 1999 604).
+[^41]: Nouvelle teneur selon le ch. I de l’O du 22 avr. 2026, en vigueur depuis le 1er juin 2026 (RO 2026 201). Voir aussi la disp. trans. de cette mod. à la fin du texte.
 [^42]: Nouvelle teneur selon le ch. I de l’O du 14 déc. 1998, en vigueur depuis le 1er janv. 1999 (RO 1999 604).
-[^43]: Nouvelle teneur selon le ch. I de l’O du 23 fév. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 160).
-[^44]: Introduite par le ch. I de l’O du 23 fév. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 160).
+[^43]: Nouvelle teneur selon le ch. I de l’O du 14 déc. 1998, en vigueur depuis le 1er janv. 1999 (RO 1999 604).
+[^44]: Nouvelle teneur selon le ch. I de l’O du 23 fév. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 160).
 [^45]: Introduite par le ch. I de l’O du 23 fév. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 160).
-[^46]: Nouvelle teneur selon le ch. I de l’O du 26 juin 2002, en vigueur depuis le 1er déc. 2002 (RO 2002 3117).
-[^47]: Introduit par le ch. I de l’O du 4 déc. 2000 (RO 2000 3049). Abrogé par le ch. I de l’O du 27 juin 2012, avec effet au 1er janv. 2013 (RO 2012 3785).
-[^48]: Introduit par le ch. I de l’O du 27 juin 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 3785).
-[^49]: Nouvelle teneur selon le ch. I de l’O du 23 fév. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 160).
-[^50]: Introduit par le ch. I de l’O du 27 juin 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 3785).
-[^51]: Abrogé par le ch. I de l’O du 2 avr. 2008, avec effet au 1er juin 2008 (RO 2008 1765).
-[^52]: Nouvelle teneur selon le ch. I de l’O du 14 déc. 1998, en vigueur depuis le 1er janv. 1999 (RO 1999 604).
-[^53]: Introduit par l’annexe 4 ch. 43 de l’O du 1er nov. 2006 sur les douanes, en vigueur depuis le 1er mai 2007 (RO 2007 1469).
-[^54]: RS 631.0
-[^55]: Introduit par le ch. I de l’O du 2 avr. 2008, en vigueur depuis le 1er juin 2008 (RO 2008 1765).
-[^56]: Abrogé par le ch. I de l’O du 23 fév. 2022, avec effet au 1er janv. 2023 (RO 2022 160).
-[^57]: Nouvelle teneur selon le ch. I de l’O du 23 fév. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 160).
-[^58]: Introduit par le ch. I de l’O du 23 fév. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 160).
-[^59]: Nouvelle teneur selon le ch. I de l’O du 11 mai 2011, en vigueur depuis le 1er janv. 2012, sauf la 1re phrase de l’al. 7, en vigueur depuis le 1er janv. 2011 (RO 2011 1951).
-[^60]: Nouvelle teneur selon le ch. I de l’O du 23 fév. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 160).
-[^61]: RS 832.10
-[^62]: RS 833.1
-[^63]: Nouvelle teneur selon l’art. 137 de l’O du 30 nov. 2012 sur la réduction des émissions de CO2, en vigueur depuis le 1er janv. 2013 (RO 2012 7005).
+[^46]: Introduite par le ch. I de l’O du 23 fév. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 160).
+[^47]: Nouvelle teneur selon le ch. I de l’O du 26 juin 2002, en vigueur depuis le 1er déc. 2002 (RO 2002 3117).
+[^48]: Introduit par le ch. I de l’O du 4 déc. 2000 (RO 2000 3049). Abrogé par le ch. I de l’O du 27 juin 2012, avec effet au 1er janv. 2013 (RO 2012 3785).
+[^49]: Introduit par le ch. I de l’O du 27 juin 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 3785).
+[^50]: Nouvelle teneur selon le ch. I de l’O du 23 fév. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 160).
+[^51]: Introduit par le ch. I de l’O du 27 juin 2012, en vigueur depuis le 1er janv. 2013 (RO 2012 3785).
+[^52]: Abrogé par le ch. I de l’O du 2 avr. 2008, avec effet au 1er juin 2008 (RO 2008 1765).
+[^53]: Nouvelle teneur selon le ch. I de l’O du 14 déc. 1998, en vigueur depuis le 1er janv. 1999 (RO 1999 604).
+[^54]: Introduit par l’annexe 4 ch. 43 de l’O du 1er nov. 2006 sur les douanes, en vigueur depuis le 1er mai 2007 (RO 2007 1469).
+[^55]: RS 631.0
+[^56]: Introduit par le ch. I de l’O du 2 avr. 2008, en vigueur depuis le 1er juin 2008 (RO 2008 1765).
+[^57]: Abrogé par le ch. I de l’O du 23 fév. 2022, avec effet au 1er janv. 2023 (RO 2022 160).
+[^58]: Nouvelle teneur selon le ch. I de l’O du 23 fév. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 160).
+[^59]: Introduit par le ch. I de l’O du 23 fév. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 160).
+[^60]: Nouvelle teneur selon le ch. I de l’O du 11 mai 2011, en vigueur depuis le 1er janv. 2012, sauf la 1re phrase de l’al. 7, en vigueur depuis le 1er janv. 2011 (RO 2011 1951).
+[^61]: Nouvelle teneur selon le ch. I de l’O du 23 fév. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 160).
+[^62]: RS 832.10
+[^63]: RS 833.1
 [^64]: Nouvelle teneur selon l’art. 137 de l’O du 30 nov. 2012 sur la réduction des émissions de CO2, en vigueur depuis le 1er janv. 2013 (RO 2012 7005).
-[^65]: Introduit par l’art. 137 de l’O du 30 nov. 2012 sur la réduction des émissions de CO2, en vigueur depuis le 1er janv. 2013 (RO 2012 7005).
-[^66]: Anciennement art. 23a. Introduit par le ch. I de l’O du 11 mai 2011, en vigueur depuis le 1er janv. 2012 (RO 2011 1951).
-[^67]: Nouvelle teneur selon le ch. III 2 de l’O du 4 mai 2022, en vigueur depuis le 1er juin 2022 (RO 2022 311).
-[^68]: Anciennement art. 23b. Introduit par le ch. I de l’O du 11 mai 2011 (RO 2011 1951). Nouvelle teneur selon l’art. 137 de l’O du 30 nov. 2012 sur la réduction des émissions de CO2, en vigueur depuis le 1er janv. 2013 (RO 2012 7005).
-[^69]: RS 641.711
-[^70]: Nouvelle teneur selon le ch. I de l’O du 14 déc. 1998, en vigueur depuis le 1er janv. 1999 (RO 1999 604).
-[^71]: RO 2012 3785
-[^72]: RS 632.10, annexe
-[^73]: «ex» signifie «dont»; en d’autres termes, seules les substances expressément mentionnées portant ce numéro de tarif sont soumises à la taxe sur les COV.
+[^65]: Nouvelle teneur selon l’art. 137 de l’O du 30 nov. 2012 sur la réduction des émissions de CO2, en vigueur depuis le 1er janv. 2013 (RO 2012 7005).
+[^66]: Introduit par l’art. 137 de l’O du 30 nov. 2012 sur la réduction des émissions de CO2, en vigueur depuis le 1er janv. 2013 (RO 2012 7005).
+[^67]: Anciennement art. 23a. Introduit par le ch. I de l’O du 11 mai 2011, en vigueur depuis le 1er janv. 2012 (RO 2011 1951).
+[^68]: Nouvelle teneur selon le ch. III 2 de l’O du 4 mai 2022, en vigueur depuis le 1er juin 2022 (RO 2022 311).
+[^69]: Anciennement art. 23b. Introduit par le ch. I de l’O du 11 mai 2011 (RO 2011 1951). Nouvelle teneur selon l’art. 137 de l’O du 30 nov. 2012 sur la réduction des émissions de CO2, en vigueur depuis le 1er janv. 2013 (RO 2012 7005).
+[^70]: RS 641.711
+[^71]: Nouvelle teneur selon le ch. I de l’O du 14 déc. 1998, en vigueur depuis le 1er janv. 1999 (RO 1999 604).
+[^72]: RO 2012 3785
+[^73]: RO 2026 201
 [^74]: RS 632.10, annexe
-[^75]: RS 632.10 annexe
+[^75]: «ex» signifie «dont»; en d’autres termes, seules les substances expressément mentionnées portant ce numéro de tarif sont soumises à la taxe sur les COV.
+[^76]: RS 632.10, annexe
+[^77]: RS 632.10 annexe
