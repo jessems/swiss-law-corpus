@@ -3,8 +3,8 @@ jurisdiction: "ZH"
 number: "700.6"
 title: "Bauverfahrensverordnung"
 lang: "de"
-version: "2024-12-01"
-source: "https://www.lexfind.ch/tolv/247958/de"
+version: "2026-06-01"
+source: "https://www.lexfind.ch/tolv/260493/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22982"
 format: "pdf"
 ---
@@ -47,7 +47,7 @@ Watt, sofern die einzelnen Antennen in keiner Richtung 0,8 m
 überschreiten und die Höhe tragender Masten weniger als 1 m
 beträgt; solche Anlagen sind jedoch bewilligungspflichtig in Kern44
 
-1. 1. 25 - 127
+1. 7. 26 - 133
 
 1
 
@@ -90,7 +90,7 @@ h.
 2
 
 § 2 a.55 1 Der Meldepflicht unterliegen unter Vorbehalt von Abs. 2:
-Solaranlagen auf Dächern, soweit sie nach Art. 32 a der Raumplanungsverordnung vom 28. Juni 2000 (RPV)11 genügend angepasst
+Solaranlagen auf Dächern, soweit sie nach Art. 32 a der Raumplanungsverordnung vom 28. Juni 2000 (RPV) genügend angepasst
 sind,
 Solaranlagen an Fassaden in Bauzonen, wenn sie nach dem Stand
 der Technik reflexionsarm ausgeführt werden, kompakt angeordnet
@@ -145,7 +145,7 @@ c. Lärmschutznachweis einschliesslich Situationsplan mit vermassten
 Abständen der Lärmquelle zum massgebenden Empfangspunkt,
 d. technisches Datenblatt der gewählten Wärmepumpe,
 
-1. 1. 25 - 127
+1. 7. 26 - 133
 
 3
 
@@ -207,7 +207,7 @@ gleicher Darstellung. Der Situationsplan gibt Aufschluss über die
 Stellung und die Abstände der projektierten Bauten und Anlagen
 zu den Grundstücksgrenzen und den benachbarten Bauten und
 Anlagen. Ferner sind darin die im Kataster der öffentlich-rechtlichen Eigentumsbeschränkungen erfassten Themen (§ 2 Kantonale Verordnung über den Kataster der öffentlich-rechtlichen
-Eigentumsbeschränkungen [KÖREBKV] vom 27. Juni 20127)
+Eigentumsbeschränkungen [KÖREBKV] vom 27. Juni 2012)
 soweit darstellbar abzubilden. Die Übereinstimmung mit den
 massgeblichen Daten und den Darstellungsnormen der amtlichen
 Vermessung ist durch die Nachführungsstelle der amtlichen Vermessung bestätigen zu lassen. Eine Beglaubigung im Sinne von
@@ -228,7 +228,7 @@ Einrichtungen, Beförderungsanlagen, Klima- und Ventilationsanlagen sowie Feuers
 c.45 Fassadenzeichnungen im Massstab 1: 100 mit Angaben des massgebenden und gestalteten Terrains, allfälliger Niveaulinien sowie
 der auf die Meereshöhe bezogenen Höhenkoten,
 
-1. 1. 25 - 127
+1. 7. 26 - 133
 
 5
 
@@ -311,7 +311,7 @@ Plattform.
 2 Das Gesuch um Akteneinsicht ist mit einer qualifizierten elektronischen Signatur gemäss dem Bundesgesetz über die elektronische
 Signatur zu versehen.
 
-1. 1. 25 - 127
+1. 7. 26 - 133
 
 7
 
@@ -395,7 +395,7 @@ a. das Gesuch nicht zurückziehen,
 b. keine vollständige Behandlung verlangen.
 3 Die weiteren Stellen sistieren das Verfahren, bis die Gesuchstellenden die Wiederaufnahme verlangen oder das Gesuch zurückziehen.
 
-1. 1. 25 - 127
+1. 7. 26 - 133
 
 9
 
@@ -494,7 +494,7 @@ Bauamt die Gesuchstellenden und die kantonale Leitstelle entweder
 über die Zustellbegehren oder über die Behandlung des Vorhabens im
 Anzeigeverfahren. Die Behandlungsfrist von 30 Tagen beginnt in diesem Fall am dritten Tag nach Ablauf der Auflagefrist.
 
-1. 1. 25 - 127
+1. 7. 26 - 133
 
 11
 
@@ -576,7 +576,7 @@ VIII.50 Verschiedene Bestimmungen24
 Voraussetzung für den Baubeginn sind.
 2 . . .60
 
-1. 1. 25 - 127
+1. 7. 26 - 133
 
 13
 
@@ -653,31 +653,31 @@ LS 175.2.
 4 LS 700.21.
 5 LS 700.22.
 6 LS 700.5.
-7 LS 704.13.
-8 LS 711.11.
+7 LS 724.1.
+8 LS 724.11.
 9 LS 730.1.
 10 SR 211.432.2.
-11 SR 700.1.
-12 SR 742.101.
+11 SR 721.101.
+12 SR 721.101.1.
 13 SR 743.01.
 14 SR 748.132.3.
-15 SR 814.201.
-16 SR 814.318.142.1.
+15 SR 814.01.
+16 SR 814.201.
+17 SR 814.41.
+18 SR 814.911.
 2
 
-1. 1. 25 - 127
+1. 7. 26 - 133
 
 15
 
 700.6
-17
+19
 
 Bauverfahrensverordnung (BVV)
 
-SR 814.41.
-SR 814.911.
-19 SR 814.912.
-20 SR 822.11.
+SR 814.912.
+SR 822.11.
 21 SR 822.114.
 22 SR 943.03.
 23 Eingefügt durch RRB vom 5. Mai 1999 (OS 55, 238). In Kraft seit 1. Januar 2000.
@@ -715,7 +715,9 @@ Kraft seit 1. November 2015 (ABl 2015-09-25).
 42 Aufgehoben durch RRB vom 29. April 2015 (OS 70, 310; ABl 2015-05-15). In
 Kraft seit 1. November 2015 (ABl 2015-09-25).
 43 Nummerierung gemäss RRB vom 29. April 2015 (OS 70, 310; ABl 2015-0515). In Kraft seit 1. November 2015 (ABl 2015-09-25).
-18
+44 Fassung gemäss RRB vom 29. April 2015 (OS 70, 310; ABl 2015-05-15). In
+Kraft seit 1. Juli 2016 (OS 71, 177; ABl 2016-03-18).
+20
 
 16
 
@@ -723,11 +725,9 @@ Bauverfahrensverordnung (BVV)
 
 700.6
 
-44
+45
 
-Fassung gemäss RRB vom 29. April 2015 (OS 70, 310; ABl 2015-05-15). In
-Kraft seit 1. Juli 2016 (OS 71, 177; ABl 2016-03-18).
-45 Fassung gemäss RRB vom 11. Mai 2016 (OS 72, 93; ABl 2016-05-27). In Kraft
+Fassung gemäss RRB vom 11. Mai 2016 (OS 72, 93; ABl 2016-05-27). In Kraft
 seit 1. März 2017.
 46 Fassung gemäss RRB vom 4. April 2018 (OS 73, 187; ABl 2018-04-20). In Kraft
 seit 1. Juni 2018.
@@ -762,8 +762,16 @@ In Kraft seit 1. April 2024.
 In Kraft seit 1. Dezember 2024.
 62 Fassung gemäss RRB vom 25. September 2024 (OS 79, 424; ABl 2024-10-11).
 In Kraft seit 1. Dezember 2024.
+63 Eingefügt durch RRB vom 2. Juli 2025 (OS 81, 241; ABl 2025-08-22). In Kraft
+seit 1. Juni 2026.
+64 Fassung gemäss RRB vom 2. Juli 2025 (OS 81, 241; ABl 2025-08-22). In Kraft
+seit 1. Juni 2026.
+65 Eingefügt durch RRB vom 1. April 2026 (OS 81, 249; ABl 2026-04-17). In Kraft
+seit 1. Juni 2026.
+66 Fassung gemäss RRB vom 1. April 2026 (OS 81, 249; ABl 2026-04-17). In Kraft
+seit 1. Juni 2026.
 
-1. 1. 25 - 127
+1. 7. 26 - 133
 
 17
 
@@ -823,7 +831,7 @@ Feuerpolizei oder das kantonale Amt für Militär und Zivilschutz
 unterliegen, unterbreitet das örtliche Bauamt diesen Stellen ausserhalb des in dieser Verordnung geregelten Verfahrens. Es koordiniert die feuerpolizeilichen und die zivilschutzrechtlichen Nebenbestimmungen mit den übrigen erforderlichen Bewilligungen und
 macht sie zum Bestandteil der kommunalen Bewilligung.
 
-1. 1. 25 - 127
+1. 7. 26 - 133
 
 19
 
@@ -1003,13 +1011,18 @@ Grundwasserschutzareal
 Gewässerschutzbereich Au (einschliesslich
 diesbezügliche temporäre Grundwasserabsenkungen)
 in Bezug auf Oberflächengewässer
-1.6.135 im Gewässerraum bzw. im Uferstreifen nach
+1.6.164 im Gewässerraum bzw. im Uferstreifen nach
 den Übergangsbestimmungen vom 4. Mai
 2011 der Gewässerschutzverordnung vom
-28. Oktober 199815, auf Grundstücken, die an
-Gewässer anstossen oder im Bereich von
-Baulinien für Fluss- und Bachkorrektionen
-(Um- und Neubauten)
+28. Oktober 199816, auf Grundstücken,
+die an Gewässer anstossen oder im Bereich
+von Baulinien für kantonale und kommunale
+Wasserbauprojekte einschliesslich der
+Flächen für den Rückhalt oder die Ableitung
+von Hochwasser (Um- und Neubauten),
+ausser in den Städten Zürich und Winterthur,
+sofern eine Aufgabendelegation gemäss
+§ 185 Abs. 3 bzw. § 186 Abs. 2 der Wasserverordnung vom 2. Juli 2025 (WsV)8 besteht
 1.6.2 bauliche Veränderung eines Oberflächengewässers (Gewässerbett, Uferböschung,
 Vorländer, Dämme)
 1.6.3 Nutzung eines Oberflächengewässers
@@ -1021,18 +1034,9 @@ Brücken, Stege usw. (räumliche Inanspruchnahme)
 1.6.3.3 – Nutzung zur Bewässerung
 1.6.4
 
+1. 7. 26 - 133
+
 Vorhaben auf Konzessionsland (Zürichsee)
-
-1.6.5
-1.6.6
-
-in einem Hochwassergefahrenbereich
-54
-
-1. 1. 25 - 127
-
-Eingriffe in Gewässer, ihre Ufer
-oder ihren Wasserhaushalt
 
 §
 8
@@ -1083,15 +1087,9 @@ AWEL
 (Fachstelle)
 AWEL
 (Fachstelle)
-AWEL
-(Fachstelle)
-ALN
-(Fachstelle)
 
 AWEL
 AWEL
-AWEL
-ALN
 
 21
 
@@ -1100,35 +1098,57 @@ x
 *
 
 700.6
-
-Bauverfahrensverordnung (BVV)
-
 Besonderheiten des Vorhabens (der zu erstellenden
 oder von der Änderung betroffenen Baute oder Anlage)
-1.735 in Bezug auf belastete Standorte
+
+1.735
+
+1.840
+
+1.6.564 in einem Hochwassergefahrenbereich, sofern
+es sich um ein Sonderobjekt handelt oder
+Sonderrisiken bestehen
+1.6.654 Eingriffe in Gewässer, ihre Ufer
+oder ihren Wasserhaushalt
+1.6.763 Bauten und Anlagen, die sich auf die Sicherheit einer bestehenden Stauanlage nachteilig
+auswirken können (Art. 9 Stauanlagengesetz
+vom 1. Oktober 201011 und Art. 24 Stauanlagenverordnung vom 23. November 202212;
+«Sicherheitsbereich von Stauanlagen»)
+in Bezug auf belastete Standorte
 1.7.1 in einem Perimeter gemäss Kataster der
 belasteten Standorte
 1.7.246 auf einem Baugrundstück mit Pflanzenbeständen von asiatischen Knötericharten
 oder Essigbaum gemäss Art. 15 Abs. 3 der
 Freisetzungsverordnung vom 10. September
 200818
-1.840 in Bezug auf Bodeneingriffe ausserhalb der Bauzonen
+in Bezug auf Bodeneingriffe ausserhalb der Bauzonen
 Bodenauftrag, Bodenabtrag oder Bodenverbrauch
 (durch Bauten und Anlagen)
 1.8.1 auf mehr als 500 m2 Fläche
 1.8.2
 
-2
-
-auf mehr als 5000 m Fläche zusätzlich
+auf mehr als 5000 m2 Fläche zusätzlich
 
 22
 
+Bauverfahrensverordnung (BVV)
 Beantragende
 Stelle
 
 Zum Entscheid
 zuständige Stelle
+
+AWEL
+(Fachstelle)
+
+AWEL
+
+ALN
+(Fachstelle)
+AWEL
+(Fachstelle)
+
+ALN
 
 AWEL
 (Fachstelle)
@@ -1141,6 +1161,9 @@ ALN
 (Fachstelle)
 ARE
 (Fachstelle)
+
+AWEL/
+Baudirektion
 
 AWEL
 
@@ -1187,16 +1210,19 @@ und gewerblichen Bauten und Anlagen
 2.1.3 Nutzung von gereinigtem und ungereinigtem
 Abwasser zur Wärmeentnahme und zu Kühlzwecken
 2.1.4 von nicht verschmutztem Abwasser
-2.1.4.1 – mit Rohrleitungen bis Ø 200 mm
-bei Industrie- und Gewerbebetrieben
-mit sehr umweltrelevanten Prozessen
-2.1.4.2 – mit Rohrleitungen grösser als Ø 200 mm
+64
+2.1.4.1 mit Rohrleitungen unter 300 mm
+Nennweite bei Industrie- und Gewerbebetrieben
+– mit sehr umweltrelevanten Prozessen
+64
+2.1.4.2 – mit Rohrleitungen ab 300 mm
+Nennweite
 Bauten und Anlagen mit Versickerungen
 2.2.1 von verschmutztem Abwasser
 2.2.2
 
 2.333
-2.455
+2.464
 
 2.555
 2.633
@@ -1213,15 +1239,16 @@ Bauten und Anlagen mit stetiger Zuleitung von
 nicht verschmutztem Abwasser (Fremdwasser)
 in eine ARA
 Bauten und Anlagen in Industrie- und Gewerbebetrieben mit sehr umweltrelevanten Prozessen,
-soweit keine Aufgabendelegation nach §§ 3 a
-und 3 b der Verordnung über den Gewässerschutz
-vom 22. Januar 19758 besteht
+soweit keine Aufgabendelegation gemäss
+§ 102 Abs. 2 des Wassergesetzes vom 12. Dezember
+20227 in Verbindung mit § 185 Abs. 1 lit. b WsV8
+besteht (nur in der Stadt Zürich)
 Lagerung und Umschlag von wassergefährdenden
 Flüssigkeiten
 Häusliche Abwasserentsorgung mittels einer KleinAbwasserreinigungsanlage oder durch Abtransport
 auf eine zentrale Abwasserreinigungsanlage
 
-1. 1. 25 - 127
+1. 7. 26 - 133
 
 AWEL
 (Fachstelle)
@@ -1308,10 +1335,18 @@ beim Betrieb Aussenlärm erzeugen, bezüglich ihrer
 Übereinstimmung mit den Vorschriften über den
 Lärmschutz (ausserhalb der Städte Zürich und
 Winterthur)
-Vorhaben in durch ortsfeste Anlagen lärmbelasteten Gebieten, wenn trotz Ausschöpfen aller Massnahmen Immissionsgrenzwertüberschreitungen
-verbleiben, zur Zustimmung gemäss Art. 31 Abs. 2
-LSV17, allenfalls unter Anordnung von weiteren
-Massnahmen gemäss Art. 31 Abs. 1 LSV17
+Vorhaben in durch ortsfeste Anlagen lärmbelasteten Gebieten:
+3.2.165 Prüfung der geplanten Massnahmen zur
+Einhaltung der Immissionsgrenzwerte
+gemäss Art. 22 Abs. 1 USG15, allenfalls
+unter Anordnung von weiteren Massnahmen gemäss Art. 31 Abs. 1 und 1bis LSV17
+(ausserhalb der Städte Zürich und Winterthur)
+3.2.265 wenn trotz Ausschöpfen aller Massnahmen
+Immissionsgrenzwertüberschreitungen
+verbleiben, zur Zustimmung gemäss Art. 31
+Abs. 2 LSV17, allenfalls unter Anordnung
+von weiteren Massnahmen gemäss Art. 31
+Abs. 1 und 1bis LSV17
 Vorhaben an geplanten (neuen oder wesentlich
 geänderten)
 – National- und Staatsstrassen
@@ -1319,7 +1354,7 @@ geänderten)
 in den Städten Zürich und Winterthur
 – Eisenbahnanlagen
 
-3.247
+3.266
 
 3.333
 
@@ -1335,6 +1370,13 @@ AWI57
 (Fachstelle)25
 
 AWI57
+
+TBA
+(Fachstelle)
+
+TBA
+
+x
 
 TBA
 (Fachstelle)
@@ -1370,7 +1412,7 @@ zuständige Stelle
 Bauten und Anlagen mit besonderen Problemen hinsichtlich Luftreinhaltung
 und Energie29
 
-4.148 Stationäre Anlagen gemäss Art. 2 Abs. 1 LRV16 der
+4.148 Stationäre Anlagen gemäss Art. 2 Abs. 1 LRV der
 Industrie, des Gewerbes und der Landwirtschaft
 (ausserhalb der Städte Zürich und Winterthur)
 mit erheblichen Auswirkungen bezüglich ihrer
@@ -1397,7 +1439,7 @@ Vorschriften über die Luftreinhaltung
 4.333 Landwirtschaftliche Tierhaltung (ausserhalb der
 Städte Zürich und Winterthur)
 
-1. 1. 25 - 127
+1. 7. 26 - 133
 
 AWEL
 (Fachstelle)
@@ -1591,7 +1633,7 @@ Luftverkehr, Eisenbahnen und Seilbahnen
 6.154 Bauten und Anlagen, die nicht ganz oder
 überwiegend dem Eisenbahnbetrieb (Nebenanlagen)
 dienen, sofern das BAV gestützt auf Art. 18 m Abs. 2
-des Eisenbahngesetzes vom 20. Dezember 195712
+des Eisenbahngesetzes vom 20. Dezember 1957
 anzuhören ist
 6.254 Bauten und Anlagen, die nicht ganz oder
 überwiegend dem Flugplatzbetrieb dienen
@@ -1609,7 +1651,7 @@ Seilbahngesetz vom 23. Juni 200613 unterstehen,
 bezüglich Publikationen und Auflageverfahren,
 Aussteckung und Eröffnung der Bewilligung
 
-1. 1. 25 - 127
+1. 7. 26 - 133
 
 AFM
 
