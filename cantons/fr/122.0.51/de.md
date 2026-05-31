@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.0.51"
 title: "Verordnung über die Information über die Tätigkeit des Staatsrats und der Kantonsverwaltung"
 lang: "de"
-version: "2022-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/122.0.51/versions/7105/show_as_json"
+version: "2026-06-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/122.0.51/versions/8608/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4338"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung über die Information über die Tätigkeit des Staatsrats und der Kan
 
 (InfoV)
 
-vom 14.12.2010 (Fassung in Kraft getreten am 01.01.2022)
+vom 14.12.2010 (Fassung in Kraft getreten am 01.06.2026)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -87,6 +87,7 @@ beschliesst:
 - d) Es fördert die Kommunikation zwischen der Bevölkerung und dem Staatsrat beziehungsweise der Verwaltung.
 - e) Es kontrolliert regelmässig die Organisation und die Präsentation der Websites und achtet darauf, dass die einschlägigen Weisungen beachtet werden.
 - f) Es erstellt den Index mit den Themen und Suchwörtern, mit denen die Suche auf Internet vereinfacht wird, und stellt so weit möglich die Koordination mit dem Schweizer Portal sicher.
+- f1) Es erbringt für die Direktionen und ihre Einheiten Dienstleistungen im Bereich des Drucks, der Reproduktion und der Herausgabe von Dokumenten.
 - g) Es übt die übrigen Funktionen aus, die ihm in dieser Verordnung übertragen werden.
 
 <sup>2</sup> Es können ihm, insbesondere auf dem Gebiet der internen Information, weitere Aufgaben zugewiesen werden.
@@ -431,12 +432,14 @@ beschliesst:
 | 31.01.2022 | Art. 11 | Titel geändert | 01.01.2022 | 2022_010 |
 | 31.01.2022 | Art. 11 Abs. 1 | geändert | 01.01.2022 | 2022_010 |
 | 31.01.2022 | Art. 31 Abs. 1 | geändert | 01.01.2022 | 2022_010 |
+| 26.05.2026 | Art. 6 Abs. 1, f1) | eingefügt | 01.06.2026 | 2026_039 |
 
 # Änderungstabelle – Nach Artikel
 
 | Berührtes Element | Änderungstyp | Beschluss | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 14.12.2010 | 01.01.2011 | 2010_143 |
+| Art. 6 Abs. 1, f1) | eingefügt | 26.05.2026 | 01.06.2026 | 2026_039 |
 | Art. 11 | Titel geändert | 31.01.2022 | 01.01.2022 | 2022_010 |
 | Art. 11 Abs. 1 | geändert | 31.01.2022 | 01.01.2022 | 2022_010 |
 | Art. 31 Abs. 1 | geändert | 31.01.2022 | 01.01.2022 | 2022_010 |

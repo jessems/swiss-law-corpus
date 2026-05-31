@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.0.51"
 title: "Verordnung über die Information über die Tätigkeit des Staatsrats und der Kantonsverwaltung"
 lang: "fr"
-version: "2022-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/122.0.51/versions/7105/show_as_json"
+version: "2026-06-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/122.0.51/versions/8608/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4338"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Ordonnance relative à l'information sur les activités du Conseil d'Etat et de 
 
 (OInf)
 
-du 14.12.2010 (version entrée en vigueur le 01.01.2022)
+du 14.12.2010 (version entrée en vigueur le 01.06.2026)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -87,6 +87,7 @@ Arrête:
 - d) il développe la communication entre la population d'une part, le Conseil d'Etat et l'administration d'autre part;
 - e) il exerce un contrôle régulier sur l'organisation et la présentation des sites Internet et veille au respect des directives en la matière;
 - f) il établit l'index des thèmes et mots clés destiné à faciliter la recherche sur les sites Internet et assure, dans la mesure du possible, la coordination avec le Portail suisse;
+- f1) il fournit aux Directions et à leurs unités des prestations en matière d'impression, de reproduction et d'édition de documents;
 - g) il exerce les autres fonctions qui lui sont confiées par la présente ordonnance.
 
 <sup>2</sup> D'autres tâches peuvent lui être attribuées, notamment dans le domaine de l'information interne.
@@ -431,12 +432,14 @@ Arrête:
 | 31.01.2022 | Art. 11 | titre modifié | 01.01.2022 | 2022_010 |
 | 31.01.2022 | Art. 11 al. 1 | modifié | 01.01.2022 | 2022_010 |
 | 31.01.2022 | Art. 31 al. 1 | modifié | 01.01.2022 | 2022_010 |
+| 26.05.2026 | Art. 6 al. 1, f1) | introduit | 01.06.2026 | 2026_039 |
 
 # Tableau des modifications – Par article
 
 | Elément touché | Type de modification | Adoption | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | Acte | acte de base | 14.12.2010 | 01.01.2011 | 2010_143 |
+| Art. 6 al. 1, f1) | introduit | 26.05.2026 | 01.06.2026 | 2026_039 |
 | Art. 11 | titre modifié | 31.01.2022 | 01.01.2022 | 2022_010 |
 | Art. 11 al. 1 | modifié | 31.01.2022 | 01.01.2022 | 2022_010 |
 | Art. 31 al. 1 | modifié | 31.01.2022 | 01.01.2022 | 2022_010 |
