@@ -4,8 +4,8 @@ sr: "514.10"
 eli: "https://fedlex.data.admin.ch/eli/cc/2018/732"
 title: "Ordinanza del 21 novembre 2018 sull'equipaggiamento personale dei militari (OEPM)"
 lang: "it"
-version: "2023-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/732/20230101/it/xml/fedlex-data-admin-ch-eli-cc-2018-732-20230101-it-xml-3.xml"
+version: "2026-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/732/20260601/it/xml/fedlex-data-admin-ch-eli-cc-2018-732-20260601-it-xml.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza<br>sull’equipaggiamento personale dei militari
 
 (OEPM)
 
-del 21 novembre 2018 (Stato 1° gennaio 2023)
+del 21 novembre 2018 (Stato 1° giugno 2026)
 
 Il Consiglio federale svizzero,
 
@@ -69,7 +69,7 @@ L’equipaggiamento personale comprende:
 
 <sup>3</sup> Se sussistono seri segni o indizi ai sensi dell’articolo 113 capoverso 1 LM che impediscono la consegna dell’arma personale, il Comando Istruzione esamina i motivi di tale impedimento.
 
-<sup>4</sup> La consegna degli oggetti d’equipaggiamento è iscritta nel libretto di servizio.
+<sup>4</sup> La consegna degli oggetti d’equipaggiamento è indicata nell’attestato di adempimento dell’obbligo di prestare servizio militare.[^3]
 
 ###### Art. 5 Custodia
 
@@ -100,13 +100,13 @@ Prima di entrare in servizio:
 
 <sup>1</sup> L’equipaggiamento personale dei militari trasferiti, nuovamente incorporati o promossi in un’altra Arma o formazione di professionisti, un altro servizio ausiliario o un’altra funzione dev’essere adattato.
 
-<sup>2</sup> L’adattamento è iscritto nel libretto di servizio.
+<sup>2</sup> L’adattamento è indicato nell’attestato di adempimento dell’obbligo di prestare servizio militare.[^4]
 
 # Capitolo 4: Controllo e ispezione
 
 ###### Art. 8 Controllo in servizio
 
-<sup>1</sup> L’equipaggiamento personale dei militari secondo il libretto di servizio è controllato durante il servizio militare.
+<sup>1</sup> L’equipaggiamento personale dei militari è controllato secondo l’attestato di adempimento dell’obbligo di prestare servizio militare.[^5]
 
 <sup>2</sup> Il controllo è eseguito dal comandante con personale proprio della truppa.
 
@@ -119,7 +119,7 @@ L’ispezione delle armi è eseguita dalla truppa:
 - a. in quanto parte dell’istruzione nelle ultime due settimane della scuola reclute, in ogni caso dopo l’ultimo tiro di combattimento;
 - b. nell’ultima settimana del servizio di perfezionamento della truppa.
 
-<sup>2</sup> L’ispezione è iscritta nel libretto di servizio.
+<sup>2</sup> L’ispezione è indicata nell’attestato di adempimento dell’obbligo di prestare servizio militare.[^6]
 
 # Capitolo 5: Manutenzione e riparazione
 
@@ -145,7 +145,7 @@ L’ispezione delle armi è eseguita dalla truppa:
 
 ###### Art. 12 Deposito di oggetti d’equipaggiamento senza arma personale
 
-<sup>1</sup> I militari che desiderano depositare il loro equipaggiamento personale o parti di esso inoltrano una domanda scritta debitamente motivata, allegando il libretto di servizio, al comandante di circondario competente.
+<sup>1</sup> I militari che desiderano depositare il loro equipaggiamento personale o parti di esso presentano una domanda debitamente motivata al comandante di circondario competente.[^7]
 
 <sup>2</sup> Il comandante di circondario decide sulla base delle motivazioni contenute nella domanda se per il deposito viene riscossa una tassa o se è gratuito.
 
@@ -243,7 +243,7 @@ L’uso dell’arma personale fuori del servizio è autorizzato nei seguenti cas
 
 L’uso dell’uniforme fuori del servizio è autorizzato nei seguenti casi:
 
-- a. partecipazione ad attività fuori del servizio secondo l’ordinanza del 26 novembre 2003[^3] sull’attività fuori del servizio nelle società militari e nelle associazioni militari mantello, nonché partecipazione ad attività secondo l’ordinanza del 29 ottobre 2003[^4] sullo sport militare;
+- a. partecipazione ad attività fuori del servizio secondo l’ordinanza del 26 novembre 2003[^8] sull’attività fuori del servizio nelle società militari e nelle associazioni militari mantello, nonché partecipazione ad attività secondo l’ordinanza del 29 ottobre 2003[^9] sullo sport militare;
 - b. in qualità di impiegato o incaricato dell’esercito o dell’amministrazione militare, se ciò è necessario nel quadro della collaborazione con la truppa o per eventi attinenti al servizio di truppa;
 - c. manifestazioni politiche organizzate dalle autorità;
 - d. eventi privati come balli degli ufficiali, cortei e manifestazioni storiche, fiere, matrimoni o funerali, previa autorizzazione del settore Tiro e attività fuori del servizio (TAFS) dell’Aggruppamento Difesa. La decisione definitiva spetta al settore TAFS, previa consultazione delle autorità militari cantonali.
@@ -267,9 +267,9 @@ Sono tenuti a riconsegnare l’equipaggiamento personale i militari:
 - a. esentati dall’obbligo di prestare servizio militare in virtù dell’articolo 18 LM;
 - b. che sono congedati per un soggiorno all’estero;
 - c. dichiarati inabili al servizio;
-- d. esclusi dal servizio militare in virtù degli articoli 22 e 22*a* LM o dell’articolo 35 del Codice penale militare del 13 giugno 1927[^5] (CPM);
+- d. esclusi dal servizio militare in virtù degli articoli 22 e 22*a* LM o dell’articolo 35 del Codice penale militare del 13 giugno 1927[^10] (CPM);
 - e. esclusi dall’esercito in virtù dell’articolo 48 o 49 CPM;
-- f. ammessi al servizio civile in virtù dell’articolo 1 della legge del 6 ottobre 1995[^6] sul servizio civile;
+- f. ammessi al servizio civile in virtù dell’articolo 1 della legge del 6 ottobre 1995[^11] sul servizio civile;
 - g. assegnati ai non incorporati in quanto aventi doppia cittadinanza; o
 - h. prosciolti dall’obbligo di prestare servizio militare.
 
@@ -277,9 +277,9 @@ Sono tenuti a riconsegnare l’equipaggiamento personale i militari:
 
 <sup>3</sup> L’equipaggiamento personale è riconsegnato presso un punto di ristabilimento.
 
-<sup>4</sup> La riconsegna è iscritta nel libretto di servizio.
+<sup>4</sup> La riconsegna è indicata nell’attestato di adempimento dell’obbligo di prestare servizio militare.[^12]
 
-###### Art. 24[^7] Convocazione a riconsegnare l’equipaggiamento personale
+###### Art. 24[^13] Convocazione a riconsegnare l’equipaggiamento personale
 
 <sup>1</sup> Nel caso di proscioglimento ordinario dall’obbligo militare, i militari di truppa e i sottufficiali vengono convocati dal comandante di circondario competente a riconsegnare l’equipaggiamento personale.
 
@@ -320,9 +320,9 @@ I seguenti oggetti sono esclusi dalla cessione in proprietà:
 
 I militari non ricevono in proprietà alcun oggetto d’equipaggiamento se:
 
-- a. sono stati esclusi dal servizio militare in virtù degli articoli 22 e 22*a* LM o dell’articolo 35 CPM[^8]; se al momento del proscioglimento è pendente una procedura d’esclusione, il Comando Istruzione decide in merito alla cessione in proprietà degli oggetti d’equipaggiamento;
+- a. sono stati esclusi dal servizio militare in virtù degli articoli 22 e 22*a* LM o dell’articolo 35 CPM[^14]; se al momento del proscioglimento è pendente una procedura d’esclusione, il Comando Istruzione decide in merito alla cessione in proprietà degli oggetti d’equipaggiamento;
 - b. sono stati esclusi dall’esercito in virtù dell’articolo 48 o 49 CPM; se al momento del proscioglimento è pendente una procedura d’esclusione, il Comando Istruzione decide in merito alla cessione in proprietà degli oggetti d’equipaggiamento; o
-- c. sono ammessi al servizio civile in virtù dell’articolo 1 della legge del 6 ottobre 1995[^9] sul servizio civile.
+- c. sono ammessi al servizio civile in virtù dell’articolo 1 della legge del 6 ottobre 1995[^15] sul servizio civile.
 
 <sup>2</sup> Chi è stato dichiarato inabile al servizio giusta i numeri NM IV (R) o NM <br>2460–2550, 2580–2621, 2691, 2700–2733, 2750, 2770, 2800–2902, 2940–2970, 3060–3074, 3910, 3920 e 3930 della *Nosologia Militaris* (NM), documentazione 59.10, non può diventare proprietario di un’arma personale.
 
@@ -333,14 +333,14 @@ I militari non ricevono in proprietà alcun oggetto d’equipaggiamento se:
 Quando lasciano l’esercito, i militari ricevono in proprietà il fucile d’assalto se:
 
 - a. hanno diritto all’equipaggiamento personale o a parti di esso (art. 26 e 28);
-- b.[^10] negli ultimi tre anni civili hanno effettuato quattro esercizi federali con la relativa arma e li hanno fatti iscrivere nel libretto di tiro o nel libretto delle prestazioni militari; e
-- c. presentano un permesso d’acquisto di armi valido per il fucile d’assalto giusta l’articolo 8 capoverso 1 della legge del 20 giugno 1997[^11] sulle armi (LArm).
+- b.[^16] negli ultimi tre anni civili hanno effettuato quattro esercizi federali con la relativa arma e questi sono documentabili mediante iscrizioni nel sistema d’informazione per il tiro fuori del servizio; e
+- c. presentano un permesso d’acquisto di armi valido per il fucile d’assalto giusta l’articolo 8 capoverso 1 della legge del 20 giugno 1997[^17] sulle armi (LArm).
 
 <sup>2</sup> Il fucile d’assalto è ceduto in proprietà ai militari contro pagamento di un contributo di 100 franchi.
 
 <sup>3</sup> Prima della cessione, il fucile d’assalto è trasformato dalla BLEs in un’arma da fuoco semiautomatica per il tiro colpo per colpo.
 
-<sup>4</sup> In linea di principio l’arma personale ceduta in proprietà è quella che era stata assegnata. In funzione delle scorte di armi e in via eccezionale può essere ceduta in proprietà un’arma di un altro tipo.[^12]
+<sup>4</sup> In linea di principio l’arma personale ceduta in proprietà è quella che era stata assegnata. In funzione delle scorte di armi e in via eccezionale può essere ceduta in proprietà un’arma di un altro tipo.[^18]
 
 ###### Art. 30 Cessione della pistola
 
@@ -349,11 +349,11 @@ Quando lasciano l’esercito, i militari ricevono in proprietà il fucile d’as
 Quando lasciano l’esercito, i militari ricevono in proprietà una pistola, senza attestato di tiro, se:
 
 - a. hanno diritto all’equipaggiamento personale o a parti di esso (art. 26 e 28); e
-- b. presentano un permesso d’acquisto di armi valido per la pistola giusta l’articolo 8 capoverso 1 LArm[^13].
+- b. presentano un permesso d’acquisto di armi valido per la pistola giusta l’articolo 8 capoverso 1 LArm[^19].
 
 <sup>2</sup> La pistola è ceduta in proprietà ai militari contro pagamento di un contributo di 30 franchi.
 
-<sup>3</sup> In linea di principio l’arma personale ceduta in proprietà è quella che era stata assegnata. In funzione delle scorte di armi e in via eccezionale può essere ceduta in proprietà un’arma di un altro tipo.[^14]
+<sup>3</sup> In linea di principio l’arma personale ceduta in proprietà è quella che era stata assegnata. In funzione delle scorte di armi e in via eccezionale può essere ceduta in proprietà un’arma di un altro tipo.[^20]
 
 ###### Art. 31 Registrazione
 
@@ -362,7 +362,7 @@ Quando lasciano l’esercito, i militari ricevono in proprietà una pistola, sen
 In caso di cessione in proprietà del fucile d’assalto o della pistola, la BLEs rileva i seguenti dati:
 
 - a. cognome e nome dell’avente diritto;
-- b. numero AVS[^15];
+- b. numero AVS[^21];
 - c. indirizzo;
 - d. numero dell’arma; e
 - e. anno della cessione.
@@ -371,9 +371,9 @@ In caso di cessione in proprietà del fucile d’assalto o della pistola, la BLE
 
 <sup>3</sup> L’arma è contrassegnata come proprietà privata mediante una «P».
 
-###### Art. 32 Iscrizione nel libretto di servizio
+###### Art. 32[^22] Iscrizione nell’attestato di adempimento dell’obbligo di prestare servizio militare
 
-La cessione degli oggetti d’equipaggiamento personale è iscritta nel libretto di servizio.
+La cessione degli oggetti d’equipaggiamento personale è indicata nell’attestato di adempimento dell’obbligo di prestare servizio militare.
 
 ###### Art. 33 Diritto applicabile
 
@@ -406,8 +406,8 @@ Le persone tenute a prestare servizio di protezione civile possono ottenere, nel
 
 Sono abrogate:
 
-- 1. l’ordinanza del 5 dicembre 2003[^16] sull’equipaggiamento personale dei militari,
-- 2. l’ordinanza del DDPS del 9 dicembre 2003[^17] sull’equipaggiamento personale dei militari.
+- 1. l’ordinanza del 5 dicembre 2003[^23] sull’equipaggiamento personale dei militari,
+- 2. l’ordinanza del DDPS del 9 dicembre 2003[^24] sull’equipaggiamento personale dei militari.
 
 ###### Art. 38 Disposizione transitoria
 
@@ -419,18 +419,25 @@ La presente ordinanza entra in vigore il 1° gennaio 2019.
 
 [^1]: RS 510.10
 [^2]: RS 520.1
-[^3]: RS 512.30
-[^4]: RS 512.38
-[^5]: RS 321.0
-[^6]: RS 824.0
-[^7]: Nuovo testo giusta il n. I dell’O del 25 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6075).
-[^8]: RS 321.0
-[^9]: RS 824.0
-[^10]: Nuovo testo giusta il n. II dell’O del 23 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 828).
-[^11]: RS 514.54
-[^12]: Nuovo testo giusta il n. II dell’O del 23 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 828).
-[^13]: RS 514.54
-[^14]: Nuovo testo giusta il n. II dell’O del 23 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 828).
-[^15]: Nuova espr. giusta l’all. n. II 20 dell’O del 17 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 800).
-[^16]: [RU 2003 5137, 2005 1413, 2006 4791, 2009 6503, 2010 5971 n. I 12, 2014 4493, 2017 7405 all. 7 n. II 5]
-[^17]: [RU 2004 69, 2005 1479, 2006 4795, 2007 6801 art. 36, 2008 69, 2009 6735, 2014 4495]
+[^3]: Nuovo testo giusta l’all. n. 4 dell’O del 1° apr. 2026, in vigore dal 1° giu. 2026 (RU 2026 174).
+[^4]: Nuovo testo giusta l’all. n. 4 dell’O del 1° apr. 2026, in vigore dal 1° giu. 2026 (RU 2026 174).
+[^5]: Nuovo testo giusta l’all. n. 4 dell’O del 1° apr. 2026, in vigore dal 1° giu. 2026 (RU 2026 174).
+[^6]: Nuovo testo giusta l’all. n. 4 dell’O del 1° apr. 2026, in vigore dal 1° giu. 2026 (RU 2026 174).
+[^7]: Nuovo testo giusta l’all. n. 4 dell’O del 1° apr. 2026, in vigore dal 1° giu. 2026 (RU 2026 174).
+[^8]: RS 512.30
+[^9]: RS 512.38
+[^10]: RS 321.0
+[^11]: RS 824.0
+[^12]: Nuovo testo giusta l’all. n. 4 dell’O del 1° apr. 2026, in vigore dal 1° giu. 2026 (RU 2026 174).
+[^13]: Nuovo testo giusta la cifra I dell’O del 25 nov. 2020, in vigore dal 1° gen. 2021 (RU 2020 6075).
+[^14]: RS 321.0
+[^15]: RS 824.0
+[^16]: Nuovo testo giusta l’all. n. 4 dell’O del 1° apr. 2026, in vigore dal 1° giu. 2026 (RU 2026 174).
+[^17]: RS 514.54
+[^18]: Nuovo testo giusta la cifra II dell’O del 23 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 828).
+[^19]: RS 514.54
+[^20]: Nuovo testo giusta la cifra II dell’O del 23 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 828).
+[^21]: Nuova espr. giusta l’all. n. II 20 dell’O del 17 nov. 2021, in vigore dal 1° gen. 2022 (RU 2021 800).
+[^22]: Nuovo testo giusta l’all. n. 4 dell’O del 1° apr. 2026, in vigore dal 1° giu. 2026 (RU 2026 174).
+[^23]: [RU 2003 5137, 2005 1413, 2006 4791, 2009 6503, 2010 5971 cifra I n. 12, 2014 4493, 2017 7405 all. 7 cifra II n. 5]
+[^24]: [RU 2004 69, 2005 1479, 2006 4795, 2007 6801 art. 36, 2008 69, 2009 6735, 2014 4495]
