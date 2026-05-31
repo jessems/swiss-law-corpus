@@ -4,8 +4,8 @@ sr: "0.946.293.142"
 eli: "https://fedlex.data.admin.ch/eli/cc/1995/3925_3925_3925"
 title: "Abkommen vom 12. Januar 1994 zwischen der Schweizerischen Regierung einerseits und der Regierung von Dänemark und der Landesregierung der Färöer andererseits über den Freihandel zwischen der Schweiz und den Färöern (mit Prot. und Anhängen)"
 lang: "de"
-version: "1995-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/3925_3925_3925/19950301/de/xml/fedlex-data-admin-ch-eli-cc-1995-3925_3925_3925-19950301-de-xml-2.xml"
+version: "2026-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/3925_3925_3925/20260601/de/xml/fedlex-data-admin-ch-eli-cc-1995-3925_3925_3925-20260601-de-xml.xml"
 format: "akn"
 ---
 
@@ -23,7 +23,7 @@ Von der Bundesversammlung genehmigt am 17. März 1994[^1]
 
 In Kraft getreten durch Notenaustausch am 1. März 1995
 
-(Stand am 1. März 1995)
+(Stand am 1. Juni 2026)
 
 Die Schweizerische Regierung einerseits <br>und <br>die Regierung von Dänemark und die Landesregierung der Färöer andererseits,
 
@@ -47,7 +47,7 @@ in der Bereitschaft, unter Berücksichtigung aller Beurteilungselemente, insbeso
 
 haben beschlossen, zur Erreichung dieser Ziele und in der Erwägung, dass keine Bestimmung dieses Abkommens dahin ausgelegt werden kann, dass sie die Vertragsparteien von ihren Verpflichtungen aus anderen internationalen Verträgen entbindet,
 
-*dieses* Abkommen zu schliessen:
+dieses Abkommen zu schliessen:
 
 ###### Art. 1
 
@@ -94,19 +94,19 @@ Werden im Sinne des im vorhergehenden Absatzes beschriebenen Verfahrens weitere 
 
 ###### Art. 9
 
-Die vier Protokolle zu diesem Abkommen, sowie ihre Anhänge, bilden einen Bestandteil des Abkommens. Protokoll 3[^4] kann durch Vereinbarungen zwischen den Regierungen der Vertragsparteien geändert werden.
+Die vier Protokolle zu diesem Abkommen, sowie ihre Anhänge, bilden einen Bestandteil des Abkommens. Protokoll 3 kann durch Vereinbarungen zwischen den Regierungen der Vertragsparteien geändert werden.
 
 ###### Art. 10
 
 Das Abkommen gilt einerseits für die Färöer, andererseits für das Hoheitsgebiet der Schweiz.
 
-Dieses Abkommen gilt ausserdem für das Fürstentum Liechtenstein und zwar so lange, als dieses durch einen Zollunionsvertrag[^5] mit der Schweizerischen Eidgenossenschaft verbunden bleibt.
+Dieses Abkommen gilt ausserdem für das Fürstentum Liechtenstein und zwar so lange, als dieses durch einen Zollunionsvertrag[^4] mit der Schweizerischen Eidgenossenschaft verbunden bleibt.
 
 ###### Art. 11
 
 Dieses Abkommen wird in dänischer, englischer, färöischer, deutscher und französischer Sprache abgefasst, wobei jeder Wortlaut gleichermassen verbindlich ist.
 
-Dieses Abkommen bedarf der Zustimmung durch die Vertragsparteien gemäss ihren eigenen Verfahren. Es tritt am 1. Tag des zweiten Monats in Kraft, der auf den Tag folgt, an dem die Vertragsparteien einander die Erfüllung der jeweiligen Voraussetzungen für das Inkrafttreten des Abkommens auf dem diplomatischen Weg mitgeteilt haben. Die Vertragsparteien können bei der Unterschrift des Abkommens erklären, dass sie es in einer Anfangsphase provisorisch ab 1. September 1993[^6] oder ab einem späteren, gemeinsam vereinbarten Datum anwenden.
+Dieses Abkommen bedarf der Zustimmung durch die Vertragsparteien gemäss ihren eigenen Verfahren. Es tritt am 1. Tag des zweiten Monats in Kraft, der auf den Tag folgt, an dem die Vertragsparteien einander die Erfüllung der jeweiligen Voraussetzungen für das Inkrafttreten des Abkommens auf dem diplomatischen Weg mitgeteilt haben. Die Vertragsparteien können bei der Unterschrift des Abkommens erklären, dass sie es in einer Anfangsphase provisorisch ab 1. September 1993[^5] oder ab einem späteren, gemeinsam vereinbarten Datum anwenden.
 
 ###### Art. 12
 
@@ -211,6 +211,10 @@ ex Kapitel 23 Futtermittel für Nutztiere
 
 Für die Einfuhr von Walprodukten mit Ursprung in den Färöern gewährt die Schweiz die gleiche Behandlung wie für Einfuhren aus EFTA‑Ländern, wobei sie die gemäss CITES‑Konvention bestehenden Importsperren und ‑beschränkungen beibehält.
 
+# Protokoll 3[^6]
+
+auf das in Artikel 2 Bezug genommen wird
+
 # Protokoll 4
 
 betreffend die Behandlung der Einfuhr in die Schweiz von bestimmten Produkten, welche unter die Pflichtlagerhaltung fallen
@@ -222,6 +226,6 @@ Die Schweiz wird diese Regelung so anwenden, dass keine unmittelbare oder mittel
 [^1]: AS 1995 3924
 [^2]: SR 0.632.21
 [^3]: SR 0.632.21
-[^4]: In der AS nicht veröffentlicht. Der Text dieses Protokolls kann bei der Eidgenössischen Drucksachen‑ und Materialzentrale, 3000 Bern, bezogen werden.
-[^5]: SR 0.631.112.514
-[^6]: Durch Notenaustausch vom 12. Jan. 1994 haben die Schweiz, Dänemark und die Färöer beschlossen, das Abk. ab 1. April 1994 provisorisch anzuwenden.
+[^4]: SR 0.631.112.514
+[^5]: Durch Notenaustausch vom 12. Jan. 1994 haben die Schweiz, Dänemark und die Färöer beschlossen, das Abk. ab 1. April 1994 provisorisch anzuwenden.
+[^6]: Bereinigt gemäss Vereinb. vom 27. Okt. 2025, von der BVers genehmigt am 18. März 2021 und in Kraft seit 1. Juni 2026 (AS 2026 177; 2021 644 Art. 1 Abs. 2 Bst. b Ziff. 17; BBl 2021 344). Dieser Beschluss wird weder in der AS noch in der SR veröffentlicht. Er kann in englischer Originalsprache beim Bundesamt für Bauten und Logistik, Vertrieb Publikationen, 3003 Bern, bezogen werden und ist auf der Internetseite des SECO verfügbar: www.seco.admin.ch/seco/de/home/Aussenwirtschaftspolitik_Wirtschaftliche_Zusammenarbeit/Wirtschaftsbeziehungen/Freihandelsabkommen/partner_fha/europa/faeroeer-inseln.html .
