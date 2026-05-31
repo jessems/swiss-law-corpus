@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/815"
 title: "Ordonnance du 22 novembre 2017 sur la mobilisation de l'armée pour des services d'appui et des services actifs (OMob)"
 short: "OMob"
 lang: "fr"
-version: "2023-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/815/20230101/fr/xml/fedlex-data-admin-ch-eli-cc-2017-815-20230101-fr-xml-3.xml"
+version: "2026-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/815/20260601/fr/xml/fedlex-data-admin-ch-eli-cc-2017-815-20260601-fr-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur la mobilisation de l’armée pour des services d’appui et d
 
 (OMob)
 
-du 22 novembre 2017 (État le 1<sup>er</sup> janvier 2023)
+du 22 novembre 2017 (État le 1<sup>er</sup> juin 2026)
 
 Le Conseil fédéral suisse,
 
@@ -58,17 +58,9 @@ Le Département fédéral de l’environnement, des transports, de l’énergie 
 
 <sup>3</sup> Ne sont pas convoqués les Suisses de l’étranger s’ils ont la nationalité de l’État où ils résident et si cet État empêche l’entrée au service. Les accords interétatiques sont réservés.
 
-###### Art. 6 Obligations et données relatives à l’entrée au service
+###### Art. 6[^3] Obligations et données relatives à l’entrée au service
 
-<sup>1</sup> Tout militaire est tenu d’entrer au service conformément à la convocation. Sont réservés les dispenses et congés accordés par l’organe qui convoque.
-
-<sup>2</sup>
-
-Pour les militaires des formations soumises à des obligations de disponibilité permanente, le livret de service indique:
-
-- a.[^3] la désignation de la formation dans le cadre d’une mobilisation;
-- b. le lieu d’entrée en service;
-- c. le comportement à adopter lors de l’entrée au service.
+Tout militaire est tenu d’entrer au service conformément à la convocation. Sont réservés les dispenses et congés accordés par un organe compétent. La convocation doit indiquer le lieu et le moment de l’entrée en service.
 
 ###### Art. 7 Dispense ou mise en congé du service d’appui ou du service actif
 
@@ -154,7 +146,7 @@ Ces tâches comprennent notamment:
 
 ###### Art. 15 Obligations des entreprises de transport titulaires d’une concession
 
-<sup>1</sup> En cas de mobilisation pour le service d’appui ou le service actif, les entreprises de transport titulaires d’une concession ont l’obligation de transporter tout militaire en uniforme jusqu’au lieu de son entrée en service, sur présentation d’une convocation personnelle ou du livret de service.[^12]
+<sup>1</sup> En cas de mobilisation pour le service d’appui ou le service actif, les entreprises de transport titulaires d’une concession ont l’obligation de transporter tout militaire en uniforme jusqu’au lieu de son entrée en service.[^12]
 
 <sup>2</sup> Les frais de transport sont pris en charge par la Confédération.
 
@@ -170,7 +162,7 @@ La présente ordonnance entre en vigueur le 1<sup>er</sup> janvier 2018.
 
 [^1]: RS 510.10
 [^2]: Nouvelle teneur selon le ch. I de l’O du 23 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 775).
-[^3]: Nouvelle teneur selon le ch. I de l’O du 23 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 775).
+[^3]: Nouvelle teneur selon l’annexe ch. 6 de l’O du 1er avr. 2026, en vigueur depuis le 1er juin 2026 (RO 2026 174).
 [^4]: RS 510.107.0
 [^5]: Nouvelle teneur selon le ch. I de l’O du 23 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 775).
 [^6]: Nouvelle teneur selon le ch. I de l’O du 23 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 775).
@@ -179,5 +171,5 @@ La présente ordonnance entre en vigueur le 1<sup>er</sup> janvier 2018.
 [^9]: Nouvelle teneur selon le ch. I de l’O du 23 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 775).
 [^10]: Nouvelle teneur selon le ch. I de l’O du 23 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 775).
 [^11]: Nouvelle teneur selon le ch. I de l’O du 23 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 775).
-[^12]: Nouvelle teneur selon le ch. I de l’O du 23 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 775).
+[^12]: Nouvelle teneur selon l’annexe ch. 6 de l’O du 1er avr. 2026, en vigueur depuis le 1er juin 2026 (RO 2026 174).
 [^13]: La mod. peut être consultée au RO 2017 7525.
