@@ -5,20 +5,22 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1956/1543_1645_1658"
 title: "Loi fédérale du 28 septembre 1956 permettant d'étendre le champ d'application de la convention collective de travail (LECCT)"
 short: "LECCT"
 lang: "fr"
-version: "2016-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1956/1543_1645_1658/20160101/fr/xml/fedlex-data-admin-ch-eli-cc-1956-1543_1645_1658-20160101-fr-xml-13.xml"
+version: "2026-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1956/1543_1645_1658/20260601/fr/xml/fedlex-data-admin-ch-eli-cc-1956-1543_1645_1658-20260601-fr-xml.xml"
 format: "akn"
 ---
 
 221.215.311
 
-Loi fédérale<br>permettant d’étendre le champ d’application<br>de la convention collective de travail
+Loi fédérale<br>permettant d’étendre le champ d’application <br>de la convention collective de travail
 
-du 28 septembre 1956 (État le 1<sup>er</sup> janvier 2016)
+(LECCT)[^1]
+
+du 28 septembre 1956 (État le 1<sup>er</sup> juin 2026)
 
 L’Assemblée fédérale de la Confédération suisse,
 
-vu l’art. 34<sup>ter</sup> de la constitution[^1], [^2]<br>vu le message du Conseil fédéral du 29 janvier 1954[^3],
+vu l’art. 34<sup>ter</sup> de la constitution[^2], [^3]<br>vu le message du Conseil fédéral du 29 janvier 1954[^4],
 
 arrête:
 
@@ -26,21 +28,21 @@ arrête:
 
 ## Extension
 
-### 1. En général[^4]
+### 1. En général[^5]
 
 ###### Art. 1
 
 <sup>1</sup> À la requête de toutes les parties contractantes, l’autorité compétente peut, par une décision spéciale (décision d’extension), étendre le champ d’application d’une convention collective conclue par des associations aux employeurs et aux travailleurs qui appartiennent à la branche économique ou à la profession visée et ne sont pas liés par cette convention.
 
-<sup>2</sup> La décision d’extension ne peut porter que sur les clauses qui lient les employeurs et travailleurs conformément à l’art. 323 du code des obligations[^5] ou qui obligent les employeurs et travailleurs envers la communauté conventionnelle, conformément à l’art. 323<sup>ter</sup> du code des obligations[^6].
+<sup>2</sup> La décision d’extension ne peut porter que sur les clauses qui lient les employeurs et travailleurs conformément à l’art. 323 du code des obligations[^6] ou qui obligent les employeurs et travailleurs envers la communauté conventionnelle, conformément à l’art. 323<sup>ter</sup> du code des obligations[^7].
 
 <sup>3</sup> Les clauses qui soumettent le règlement des litiges à des tribunaux arbitraux ne peuvent être l’objet d’une décision d’extension.
 
 ### 2. En cas de sous-enchère
 
-###### Art. 1a[^7]
+###### Art. 1a[^8]
 
-<sup>1</sup> Si la commission tripartite visée à l’art. 360*b* du code des obligations[^8] constate que, dans une branche économique ou une profession, les salaires et la durée du travail usuels dans la localité, la branche ou la profession font l’objet d’une sous-enchère abusive et répétée, elle peut demander, avec l’accord des parties signataires, l’extension de la convention applicable à cette branche.
+<sup>1</sup> Si la commission tripartite visée à l’art. 360*b* du code des obligations[^9] constate que, dans une branche économique ou une profession, les salaires et la durée du travail usuels dans la localité, la branche ou la profession font l’objet d’une sous-enchère abusive et répétée, elle peut demander, avec l’accord des parties signataires, l’extension de la convention applicable à cette branche.
 
 <sup>2</sup>
 
@@ -60,8 +62,8 @@ L’extension ne peut être prononcée qu’aux conditions suivantes:
 - 1. elle doit être nécessaire, en ce sens que si elle n’est pas décrétée, les employeurs et travailleurs liés par la convention risquent de subir de graves inconvénients;
 - 2. elle ne doit pas être contraire à l’intérêt général et ne doit pas léser les intérêts légitimes d’autres branches économiques ou d’autres milieux de la population. Elle doit en outre tenir équitablement compte des intérêts des minorités dans les branches économiques ou professions visées par elle, quand ces intérêts résultent de la diversité des conditions régionales et des entreprises;
 - 3. les employeurs et les travailleurs liés par la convention doivent respectivement former la majorité des employeurs et des travailleurs auxquels le champ d’application de la convention doit être étendu, et les employeurs liés par la convention doivent en outre occuper la majorité de tous les travailleurs. Lorsque des circonstances particulières le justifient, il peut être exceptionnellement dérogé à la règle exigeant la majorité des travailleurs liés par la convention;
-- 3.<sup>bis</sup>[^9] en cas de requête au sens de l’art. 1*a*, les employeurs liés par la convention doivent occuper au moins 50 % de tous les travailleurs.
-- 4. la convention ne doit pas violer l’égalité devant la loi ni rien contenir de contraire aux dispositions impératives du droit fédéral ou cantonal, sous réserve de l’art. 323<sup>quater</sup> du code des obligations[^10].
+- 3.<sup>bis</sup>[^10] en cas de requête au sens de l’art. 1*a*, les employeurs liés par la convention doivent occuper au moins 50 % de tous les travailleurs.
+- 4. la convention ne doit pas violer l’égalité devant la loi ni rien contenir de contraire aux dispositions impératives du droit fédéral ou cantonal, sous réserve de l’art. 323<sup>quater</sup> du code des obligations[^11].
 - 5. la convention ne doit pas porter atteinte à la liberté d’association ni en particulier au droit de s’affilier à une association ou de ne pas le faire;
 - 6. les associations d’employeurs et de travailleurs qui ne sont pas liées par la convention doivent pouvoir y adhérer à égalité de droits et d’obligations avec les associations contractantes lorsqu’elles justifient d’un intérêt légitime et offrent des garanties suffisantes pour son observation;
 - 7. les employeurs et travailleurs qui ne sont pas liés par la convention doivent pouvoir s’affilier à l’association contractante ou participer à la convention.
@@ -70,7 +72,7 @@ L’extension ne peut être prononcée qu’aux conditions suivantes:
 
 ###### Art. 3
 
-<sup>1</sup> Lorsqu’il s’agit de clauses relatives à des caisses de compensation ou à d’autres institutions prévues à l’art. 323<sup>ter</sup>, al. 1, let. b, du code des obligations[^11], l’extension ne peut être prononcée que si l’organisation de ces caisses ou institutions est réglée de façon satisfaisante et une gestion correcte assurée.
+<sup>1</sup> Lorsqu’il s’agit de clauses relatives à des caisses de compensation ou à d’autres institutions prévues à l’art. 323<sup>ter</sup>, al. 1, let. b, du code des obligations[^12], l’extension ne peut être prononcée que si l’organisation de ces caisses ou institutions est réglée de façon satisfaisante et une gestion correcte assurée.
 
 <sup>2</sup>
 
@@ -84,7 +86,7 @@ Quant aux clauses sur les contrôles, les dépôts de cautions et les amendes co
 
 ###### Art. 4
 
-<sup>1</sup> Les clauses de la convention prévues à l’art. 323 du code des obligations[^12] et les obligations incombant aux employeurs et travailleurs liés par la convention envers les parties contractantes conformément à l’art. 323<sup>ter</sup>, al. 1, dudit code[^13] s’appliquent également aux employeurs et travailleurs auxquels la convention est étendue.
+<sup>1</sup> Les clauses de la convention prévues à l’art. 323 du code des obligations[^13] et les obligations incombant aux employeurs et travailleurs liés par la convention envers les parties contractantes conformément à l’art. 323<sup>ter</sup>, al. 1, dudit code[^14] s’appliquent également aux employeurs et travailleurs auxquels la convention est étendue.
 
 <sup>2</sup> Les clauses de la convention étendue l’emportent sur celles des conventions non étendues, à la réserve des dérogations stipulées en faveur des travailleurs.
 
@@ -94,11 +96,15 @@ Quant aux clauses sur les contrôles, les dépôts de cautions et les amendes co
 
 <sup>1</sup> Dans l’exécution de la convention, les parties contractantes sont tenues de traiter sur un pied d’égalité les employeurs et les travailleurs liés par la convention et ceux à qui elle est étendue.
 
-<sup>2</sup> En cas d’extension de clauses concernant des caisses de compensation ou d’autres institutions visées par l’art. 323<sup>ter</sup>, al. 1, let. b, du code des obligations[^14], la caisse ou l’institution est soumise à la surveillance de l’autorité compétente. Cette dernière doit veiller à ce que la caisse ou l’institution soit gérée correctement et peut, à cet effet, demander tous renseignements utiles aux organes de gérance.
+<sup>2</sup> En cas d’extension de clauses concernant des caisses de compensation ou d’autres institutions visées par l’art. 323<sup>ter</sup>, al. 1, let. b, du code des obligations[^15], la caisse ou l’institution est soumise à la surveillance de l’autorité compétente. Cette dernière doit veiller à ce que la caisse ou l’institution soit gérée correctement et peut, à cet effet, demander tous renseignements utiles aux organes de gérance.
+
+<sup>3</sup> En cas d’extension de clauses concernant les contributions visées à l’art. 3, al. 2, let. b, les organes chargés de l’exécution commune au sens de l’art. 357*b*, al. 1, du code des obligations sont tenus d’autoriser tout employeur ou tout travailleur soumis à la convention étendue qui en fait la demande à consulter gratuitement les comptes annuels détaillés relatifs à ces contributions.[^16]
+
+<sup>4</sup> Les comptes annuels détaillés se composent du bilan, du compte de résultat et de l’annexe.[^17]
 
 ## Organe spécial de contrôle
 
-###### Art. 6[^15]
+###### Art. 6[^18]
 
 <sup>1</sup> Les employeurs et les travailleurs auxquels la convention est étendue peuvent demander en tout temps à l’autorité compétente de désigner, à la place de l’organe de contrôle institué par la convention, un organe de contrôle indépendant des parties. Cet organe peut également être désigné à la demande des parties à la convention lorsqu’un employeur ou un travailleur auquel la convention est étendue refuse de se soumettre à un contrôle de l’organe paritaire.
 
@@ -162,25 +168,25 @@ Avant de statuer, l’autorité compétente prend l’avis d’experts indépend
 
 <sup>3</sup> La décision prise au sujet de la demande d’extension doit être motivée et notifiée par écrit aux parties et, dans la mesure où elle les touche, aux opposants.
 
-<sup>4</sup> Si des doutes naissent ultérieurement quant au champ d’application de la convention étendue, le Département fédéral de l’économie, de la formation et de la recherche[^16] ou l’autorité cantonale compétente pour prononcer l’extension doit le délimiter de manière plus précise après avoir consulté les parties.
+<sup>4</sup> Si des doutes naissent ultérieurement quant au champ d’application de la convention étendue, le Département fédéral de l’économie, de la formation et de la recherche[^19] ou l’autorité cantonale compétente pour prononcer l’extension doit le délimiter de manière plus précise après avoir consulté les parties.
 
 ## Approbation de la décision cantonale d’extension
 
 ###### Art. 13
 
-<sup>1</sup> Les décisions cantonales d’extension ne sont valables qu’après approbation par la Confédération[^17].
+<sup>1</sup> Les décisions cantonales d’extension ne sont valables qu’après approbation par la Confédération[^20].
 
 <sup>2</sup> L’approbation est accordée si les conditions de l’extension sont réunies et si la procédure a été régulière.
 
 <sup>3</sup> La décision motivée doit être notifiée par écrit au canton et aux parties contractantes.
 
-<sup>4</sup> S’il apparaît ultérieurement que les conditions de l’extension ne sont pas ou ne sont plus réunies, la Confédération[^18] reportera son approbation. L’art. 18, al. 2, est au surplus applicable.
+<sup>4</sup> S’il apparaît ultérieurement que les conditions de l’extension ne sont pas ou ne sont plus réunies, la Confédération[^21] reportera son approbation. L’art. 18, al. 2, est au surplus applicable.
 
 ## Publication de la décision d’extension
 
 ###### Art. 14
 
-<sup>1</sup> La décision d’extension et les clauses sur lesquelles elle porte doivent être publiées dans les langues officielles des régions concernées. Les décisions de la Confédération sont publiées dans la Feuille fédérale et celles d’un canton dans la feuille officielle de ce canton; ces publications sont annoncées dans la Feuille officielle suisse du commerce.[^19]
+<sup>1</sup> La décision d’extension et les clauses sur lesquelles elle porte doivent être publiées dans les langues officielles des régions concernées. Les décisions de la Confédération sont publiées dans la Feuille fédérale et celles d’un canton dans la feuille officielle de ce canton; ces publications sont annoncées dans la Feuille officielle suisse du commerce.[^22]
 
 <sup>2</sup> L’abrogation de la décision d’extension par application des art. 17 et 18 doit être publiée suivant les mêmes règles.
 
@@ -190,7 +196,7 @@ Avant de statuer, l’autorité compétente prend l’avis d’experts indépend
 
 <sup>1</sup> Les frais de publication de la demande et de la décision sont supportés par les parties, qui en répondent solidairement; en règle générale, il en va de même des frais d’expertise et autres frais éventuels.
 
-<sup>2</sup> Après la clôture de la procédure, l’autorité compétente statue sur les frais et les répartit entre les parties. Une fois en force, les décisions sur ces frais sont assimilées à des jugements exécutoires selon l’art. 80 de la loi fédérale du 11 avril 1889 sur la poursuite pour dettes et la faillite[^20].
+<sup>2</sup> Après la clôture de la procédure, l’autorité compétente statue sur les frais et les répartit entre les parties. Une fois en force, les décisions sur ces frais sont assimilées à des jugements exécutoires selon l’art. 80 de la loi fédérale du 11 avril 1889 sur la poursuite pour dettes et la faillite[^23].
 
 ## Modification
 
@@ -218,7 +224,7 @@ Avant de statuer, l’autorité compétente prend l’avis d’experts indépend
 
 # III. Dispositions finales
 
-###### Art. 19[^21]
+###### Art. 19[^24]
 
 ## Désignation des autorités compétentes
 
@@ -226,7 +232,7 @@ Avant de statuer, l’autorité compétente prend l’avis d’experts indépend
 
 <sup>1</sup> Les cantons désignent les autorités compétentes pour prononcer et rapporter la décision d’extension, pour appliquer la procédure réglée aux art. 8 à 11 et 14 à 18, ainsi que pour prendre les mesures prévues aux art. 5, al. 2, et 6.
 
-<sup>2</sup> Lorsque la demande d’extension relève du Conseil fédéral, l’autorité compétente[^22] mène la procédure et prend les mesures prévues aux art. 5, al. 2, et 6.[^23]
+<sup>2</sup> Lorsque la demande d’extension relève du Conseil fédéral, l’autorité compétente[^25] mène la procédure et prend les mesures prévues aux art. 5, al. 2, et 6.[^26]
 
 ## Entrée en vigueur
 
@@ -234,29 +240,32 @@ Avant de statuer, l’autorité compétente prend l’avis d’experts indépend
 
 Le Conseil fédéral fixe la date de l’entrée en vigueur de la présente loi.
 
-Date de l’entrée en vigueur: 1<sup>er</sup> janvier 1957[^24]
+Date de l’entrée en vigueur: 1<sup>er</sup> janvier 1957[^27]
 
-[^1]: [RS 1 3; RO 1976 2001]. Àla disp. mentionnée correspond actuellement l’art. 110 de la Cst. du 18 avr. 1999 (RS 101).
-[^2]: Nouvelle teneur selon l’annexe ch. 3 de la loi du 8 oct. 1999 sur les travailleurs détachés, en vigueur depuis le 1er juin 2004 (RO 2003 1370)
-[^3]: FF 1954 I 125
-[^4]: Nouvelle teneur selon l’annexe ch. 3 de la loi du 8 oct. 1999 sur les travailleurs détachés, en vigueur depuis le 1er juin 2004 (RO 2003 1370)
-[^5]: RS 220. À la disp. mentionnée (RO 1956 1645 art. 19) correspondent actuellement les art. 357 et 341 al. 1, dans la teneur du 25 juin 1971.
-[^6]: RS 220. À la disp. mentionnée (RO 1956 1645 art. 19) correspond actuellement l’art. 357b, dans la teneur du 25 juin 1971.
-[^7]: Introduit par l’annexe ch. 3 de la loi du 8 oct. 1999 sur les travailleurs détachés (RO 2003 1370; FF 1999 5440). Nouvelle teneur selon le ch. I 1 de la LF du 15 juin 2012 (Mesures d’accompagnement à la libre circulation des personnes), en vigueur depuis le 1er janv. 2013 (RO 2012 6703; FF 2012 3161).
-[^8]: RS 220
-[^9]: Introduit par l’annexe ch. 3 de la loi du 8 oct. 1999 sur les travailleurs détachés (RS 823.20). Nouvelle teneur selon l’art. 2 ch. 3 de l’AF du 17 déc. 2004 portant approbation et mise en œuvre du prot. relatif à l’extension de l’ac. entre la Confédération suisse, d’une part, et la CE et ses Etats membres, d’autre part, sur la libre circulation des personnes aux nouveaux Etats membres de la CE et portant approbation de la révision des mesures d’accompagnement concernant la libre circulation des personnes, en vigueur depuis le 1er avr. 2006 (RO 2006 979 994; FF 2004 5523 6187).
-[^10]: RS 220. Àla disp. mentionnée (RO 1956 1645 art. 19) correspond actuellement l’art. 358, dans la teneur du 25 juin 1971.
-[^11]: RS 220. Àla disp. mentionnée (RO 1956 1645 art. 19) correspond actuellement l’art. 357b al. 1 let. b, dans la teneur du 25 juin 1971.
-[^12]: RS 220. Àla disp. mentionnée (RO 1956 1645 art. 19) correspondent actuellement les art. 357 et 341 al. 1, dans la teneur du 25 juin 1971.
-[^13]: RS 220. Àla disp. mentionnée (RO 1956 1645 art. 19) correspond actuellement l’art. 357b al. 1, dans la teneur du 25 juin 1971.
-[^14]: RS 220. Àla disp. mentionnée (RO 1956 1645 art. 19) correspond actuellement l’art. 357b al 1 let. b, dans la teneur du 25 juin 1971.
-[^15]: Nouvelle teneur selon l’annexe ch. 3 de la loi du 8 oct. 1999 sur les travailleurs détachés, en vigueur depuis le 1er juin 2004 (RO 2003 1370; FF 1999 5440).
-[^16]: Nouvelle expression selon le ch. I 4 de l’O du 15 juin 2012 (Réorganisation des départements), en vigueur depuis le 1er janv. 2013 (RO 2012 3655).
-[^17]: Modifié par le ch. III de la LF du 15 déc. 1989 relative à l’approbation d’actes législatifs des cantons par la Confédération, en vigueur depuis le 1er fév. 1991 (RO 1991 362 369; FF 1988 II 1293).
-[^18]: Modifié par le ch. III de la LF du 15 déc. 1989 relative à l’approbation d’actes législatifs des cantons par la Confédération, en vigueur depuis le 1er fév. 1991 (RO 1991 362 369; FF 1988 II 1293).
-[^19]: Nouvelle teneur selon le ch. 2 de l’annexe à la LF du 26 sept. 2014, en vigueur depuis le 1er janv. 2016 (RO 2015 3977; FF 2013 6325).
-[^20]: RS 281.1
-[^21]: Abrogé par le ch. II art. 6 ch. 9 de la LF du 25 juin 1971 revisant les titres X et Xbis du CO (Contrat de travail), avec effet au 1er janv. 1972 (RO 1971 1461; FF 1971 1449).
-[^22]: Actuellement Secrétariat d’Etat à l’économie (SECO).
-[^23]: Nouvelle teneur selon l’annexe ch. 3 de la L du 8 oct. 1999 sur les travailleurs détachés, en vigueur depuis le 1er juin 2004 (RO 2003 1370; FF 1999 5440)
-[^24]: ACF du 29 déc. 1956
+[^1]: Nouvelle teneur selon le ch. I de la LF du 26 sept. 2025 (Consultation des comptes annuels des organes chargés de l’exécution commune), en vigueur depuis le 1er juin 2026 (RO 2026 138; FF 2025 125).
+[^2]: [RS 1 3; RO 1976 2001]. Àla disp. mentionnée correspond actuellement l’art. 110 de la Cst. du 18 avr. 1999 (RS 101).
+[^3]: Nouvelle teneur selon l’annexe ch. 3 de la loi du 8 oct. 1999 sur les travailleurs détachés, en vigueur depuis le 1er juin 2004 (RO 2003 1370)
+[^4]: FF 1954 I 125
+[^5]: Nouvelle teneur selon l’annexe ch. 3 de la loi du 8 oct. 1999 sur les travailleurs détachés, en vigueur depuis le 1er juin 2004 (RO 2003 1370)
+[^6]: RS 220. À la disp. mentionnée (RO 1956 1645 art. 19) correspondent actuellement les art. 357 et 341 al. 1, dans la teneur du 25 juin 1971.
+[^7]: RS 220. À la disp. mentionnée (RO 1956 1645 art. 19) correspond actuellement l’art. 357b, dans la teneur du 25 juin 1971.
+[^8]: Introduit par l’annexe ch. 3 de la loi du 8 oct. 1999 sur les travailleurs détachés (RO 2003 1370; FF 1999 5440). Nouvelle teneur selon le ch. I 1 de la LF du 15 juin 2012 (Mesures d’accompagnement à la libre circulation des personnes), en vigueur depuis le 1er janv. 2013 (RO 2012 6703; FF 2012 3161).
+[^9]: RS 220
+[^10]: Introduit par l’annexe ch. 3 de la loi du 8 oct. 1999 sur les travailleurs détachés (RS 823.20). Nouvelle teneur selon l’art. 2 ch. 3 de l’AF du 17 déc. 2004 portant approbation et mise en œuvre du prot. relatif à l’extension de l’ac. entre la Confédération suisse, d’une part, et la CE et ses Etats membres, d’autre part, sur la libre circulation des personnes aux nouveaux Etats membres de la CE et portant approbation de la révision des mesures d’accompagnement concernant la libre circulation des personnes, en vigueur depuis le 1er avr. 2006 (RO 2006 979 994; FF 2004 5523 6187).
+[^11]: RS 220. Àla disp. mentionnée (RO 1956 1645 art. 19) correspond actuellement l’art. 358, dans la teneur du 25 juin 1971.
+[^12]: RS 220. Àla disp. mentionnée (RO 1956 1645 art. 19) correspond actuellement l’art. 357b al. 1 let. b, dans la teneur du 25 juin 1971.
+[^13]: RS 220. Àla disp. mentionnée (RO 1956 1645 art. 19) correspondent actuellement les art. 357 et 341 al. 1, dans la teneur du 25 juin 1971.
+[^14]: RS 220. Àla disp. mentionnée (RO 1956 1645 art. 19) correspond actuellement l’art. 357b al. 1, dans la teneur du 25 juin 1971.
+[^15]: RS 220. Àla disp. mentionnée (RO 1956 1645 art. 19) correspond actuellement l’art. 357b al 1 let. b, dans la teneur du 25 juin 1971.
+[^16]: Introduit par le ch. I de la LF du 26 sept. 2025 (Consultation des comptes annuels des organes chargés de l’exécution commune), en vigueur depuis le 1er juin 2026 (RO 2026 138; FF 2025 125).
+[^17]: Introduit par le ch. I de la LF du 26 sept. 2025 (Consultation des comptes annuels des organes chargés de l’exécution commune), en vigueur depuis le 1er juin 2026 (RO 2026 138; FF 2025 125).
+[^18]: Nouvelle teneur selon l’annexe ch. 3 de la loi du 8 oct. 1999 sur les travailleurs détachés, en vigueur depuis le 1er juin 2004 (RO 2003 1370; FF 1999 5440).
+[^19]: Nouvelle expression selon le ch. I 4 de l’O du 15 juin 2012 (Réorganisation des départements), en vigueur depuis le 1er janv. 2013 (RO 2012 3655).
+[^20]: Modifié par le ch. III de la LF du 15 déc. 1989 relative à l’approbation d’actes législatifs des cantons par la Confédération, en vigueur depuis le 1er fév. 1991 (RO 1991 362 369; FF 1988 II 1293).
+[^21]: Modifié par le ch. III de la LF du 15 déc. 1989 relative à l’approbation d’actes législatifs des cantons par la Confédération, en vigueur depuis le 1er fév. 1991 (RO 1991 362 369; FF 1988 II 1293).
+[^22]: Nouvelle teneur selon le ch. 2 de l’annexe à la LF du 26 sept. 2014, en vigueur depuis le 1er janv. 2016 (RO 2015 3977; FF 2013 6325).
+[^23]: RS 281.1
+[^24]: Abrogé par le ch. II art. 6 ch. 9 de la LF du 25 juin 1971 revisant les titres X et Xbis du CO (Contrat de travail), avec effet au 1er janv. 1972 (RO 1971 1461; FF 1971 1449).
+[^25]: Actuellement Secrétariat d’Etat à l’économie (SECO).
+[^26]: Nouvelle teneur selon l’annexe ch. 3 de la L du 8 oct. 1999 sur les travailleurs détachés, en vigueur depuis le 1er juin 2004 (RO 2003 1370; FF 1999 5440)
+[^27]: ACF du 29 déc. 1956
