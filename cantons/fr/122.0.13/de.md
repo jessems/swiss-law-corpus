@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.0.13"
 title: "Verordnung zur Bezeichnung der Verwaltungseinheiten der Direktionen des Staatsrats und der Staatskanzlei"
 lang: "de"
-version: "2025-08-01"
-source: "https://www.lexfind.ch/tolv/254778/de"
+version: "2026-06-01"
+source: "https://www.lexfind.ch/tolv/260454/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6194"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 122.0.13
 Verordnung zur Bezeichnung der Verwaltungseinheiten der
 Direktionen des Staatsrats und der Staatskanzlei
-vom 09.07.2002 (Fassung in Kraft getreten am 01.08.2025)
+vom 09.07.2002 (Fassung in Kraft getreten am 01.06.2026)
 
 Der Staatsrat des Kantons Freiburg
 gestützt auf die Artikel 71 Abs. 1 Bst. b und c und 51 Abs. 3 des Gesetzes
@@ -213,7 +213,7 @@ Staatskanzlei (SK)
 1
 Der Staatskanzlei sind folgende Verwaltungseinheiten unterstellt:
 a) das Amt für Gesetzgebung (GeGA);
-b) das Amt für Drucksachen und Material (DMA);
+b) …
 c) das Staatsarchiv (StAF).
 2
 Ihr ist ausserdem die kantonale Behörde für Öffentlichkeit, Datenschutz und
@@ -229,7 +229,7 @@ c) das Amt für Personal und Organisation;
 d) das Amt für Informatik und Telekommunikation;
 e) das Hochbauamt;
 f)
-das Amt für Drucksachen und Material;
+…
 g) das Staatsarchiv.
 h) das Amt für Statistik und Daten.
 Art. 10
@@ -809,22 +809,120 @@ Verwaltungseinheiten der Direktionen und der Staatskanzlei – V
 Beschluss
 07.01.2025
 17.06.2025
+26.05.2026
+26.05.2026
 
 Berührtes Element
 Anhang 1
 Art. 1 Abs. 2, b)
+Art. 8 Abs. 1, b)
+Art. 9 Abs. 1, f)
 
 Änderungstyp
 Inhalt geändert
 aufgehoben
+aufgehoben
+aufgehoben
 
 122.0.13
 
-Inkrafttreten Quelle (ASF seit 2002)
+Inkrafttreten
 01.02.2025
-2025_003
 01.08.2025
+01.06.2026
+01.06.2026
+
+Quelle (ASF seit 2002)
+2025_003
 2025_038
+2026_039
+2026_039
+
+Inkrafttreten
+01.01.2003
+01.01.2003
+01.01.2003
+01.01.2003
+01.01.2008
+01.01.2015
+01.02.2022
+01.02.2022
+01.02.2022
+01.02.2022
+01.08.2025
+01.01.2003
+01.01.2003
+01.01.2005
+01.07.2005
+01.01.2007
+01.07.2007
+01.07.2010
+01.01.2011
+01.01.2011
+01.01.2011
+01.01.2012
+01.01.2018
+01.02.2022
+01.02.2022
+01.02.2022
+01.12.2022
+01.02.2022
+01.01.2003
+01.03.2007
+01.01.2008
+01.01.2010
+01.01.2013
+01.04.2015
+01.12.2024
+01.01.2022
+01.04.2019
+01.01.2022
+01.01.2003
+01.01.2012
+01.01.2015
+
+Quelle (ASF seit 2002)
+2002_078
+2002_132
+2002_131
+2002_132
+2007_082
+2015_137
+2022_009
+2022_009
+2022_018
+2022_009
+2025_038
+2002_131
+2002_132
+2004_166
+2005_070
+2006_161
+2007_072
+2010_075
+2010_153
+2010_138
+2010_144
+2011_148
+2017_107
+2022_009
+2022_009
+2022_018
+2022_113
+2022_009
+2002_131
+2007_044
+2007_126
+2009_102
+2012_115
+2015_025
+2024_087
+2021_186
+2019_023
+2021_186
+2002_131
+2011_135
+2015_137
 
 Änderungstabelle – Nach Artikel
 Berührtes Element
@@ -866,8 +964,6 @@ Art. 3 Abs. 1, b)
 Art. 3 Abs. 1, d)
 Art. 3 Abs. 1, g)
 Art. 3 Abs. 2, c)
-Art. 4
-Art. 4
 Art. 4
 Art. 4
 Art. 4
@@ -914,8 +1010,6 @@ geändert
 geändert
 geändert
 geändert
-Titel geändert
-Titel geändert
 
 Beschluss
 09.07.2002
@@ -959,103 +1053,13 @@ Beschluss
 03.12.2002
 06.12.2011
 14.12.2015
-31.01.2022
-18.02.2022
 
 9
 
-Inkrafttreten
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2003
-01.01.2008
-01.01.2015
-01.02.2022
-01.02.2022
-01.02.2022
-01.02.2022
-01.08.2025
-01.01.2003
-01.01.2003
-01.01.2005
-01.07.2005
-01.01.2007
-01.07.2007
-01.07.2010
-01.01.2011
-01.01.2011
-01.01.2011
-01.01.2012
-01.01.2018
-01.02.2022
-01.02.2022
-01.02.2022
-01.12.2022
-01.02.2022
-01.01.2003
-01.03.2007
-01.01.2008
-01.01.2010
-01.01.2013
-01.04.2015
-01.12.2024
-01.01.2022
-01.04.2019
-01.01.2022
-01.01.2003
-01.01.2012
-01.01.2015
-01.02.2022
-01.02.2022
-
-Quelle (ASF seit 2002)
-2002_078
-2002_132
-2002_131
-2002_132
-2007_082
-2015_137
-2022_009
-2022_009
-2022_018
-2022_009
-2025_038
-2002_131
-2002_132
-2004_166
-2005_070
-2006_161
-2007_072
-2010_075
-2010_153
-2010_138
-2010_144
-2011_148
-2017_107
-2022_009
-2022_009
-2022_018
-2022_113
-2022_009
-2002_131
-2007_044
-2007_126
-2009_102
-2012_115
-2015_025
-2024_087
-2021_186
-2019_023
-2021_186
-2002_131
-2011_135
-2015_137
-2022_009
-2022_018
-
 Verwaltungseinheiten der Direktionen und der Staatskanzlei – V
 Berührtes Element
+Art. 4
+Art. 4
 Art. 4 Abs. 1
 Art. 4 Abs. 1, a)
 Art. 4 Abs. 1, g)
@@ -1084,8 +1088,10 @@ Art. 8
 Art. 8
 Art. 8
 Art. 8
+Art. 8 Abs. 1, b)
 Art. 8 Abs. 2
 Art. 9
+Art. 9 Abs. 1, f)
 Art. 9 Abs. 1, h)
 Art. 10
 Anhang 1
@@ -1104,12 +1110,10 @@ Anhang 1
 Anhang 1
 Anhang 1
 Anhang 1
-Anhang 1
-Anhang 1
-Anhang 1
-Anhang 1
 
 Änderungstyp
+Titel geändert
+Titel geändert
 geändert
 geändert
 geändert
@@ -1138,8 +1142,10 @@ geändert
 geändert
 geändert
 geändert
+aufgehoben
 geändert
 geändert
+aufgehoben
 eingefügt
 geändert
 Inhalt geändert
@@ -1158,12 +1164,10 @@ Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
-Inhalt geändert
 
 Beschluss
+31.01.2022
+18.02.2022
 31.01.2022
 18.02.2022
 07.01.2025
@@ -1192,8 +1196,10 @@ Beschluss
 14.12.2010
 07.12.2015
 08.11.2016
+26.05.2026
 31.01.2022
 07.12.2015
+26.05.2026
 07.01.2025
 13.03.2012
 12.12.2006
@@ -1212,14 +1218,12 @@ Beschluss
 13.03.2012
 27.05.2014
 16.03.2015
-16.06.2015
-07.12.2015
-14.12.2015
-08.11.2016
 
 10
 
 Inkrafttreten
+01.02.2022
+01.02.2022
 01.02.2022
 01.02.2022
 01.02.2025
@@ -1248,8 +1252,10 @@ Inkrafttreten
 01.01.2011
 01.01.2016
 01.01.2017
+01.06.2026
 01.01.2022
 01.01.2016
+01.06.2026
 01.02.2025
 15.03.2012
 01.01.2007
@@ -1268,13 +1274,11 @@ Inkrafttreten
 15.03.2012
 01.07.2014
 01.04.2015
-01.01.2016
-01.01.2016
-01.01.2015
-01.01.2017
 
 122.0.13
 Quelle (ASF seit 2002)
+2022_009
+2022_018
 2022_009
 2022_018
 2025_003
@@ -1303,8 +1307,10 @@ Quelle (ASF seit 2002)
 2010_144
 2015_134
 2016_149
+2026_039
 2022_010
 2015_134
+2026_039
 2025_003
 2012_023
 2006_161
@@ -1323,10 +1329,6 @@ Quelle (ASF seit 2002)
 2012_023
 2014_052
 2015_025
-2015_054
-2015_134
-2015_137
-2016_149
 
 122.0.13
 
@@ -1340,8 +1342,16 @@ Anhang 1
 Anhang 1
 Anhang 1
 Anhang 1
+Anhang 1
+Anhang 1
+Anhang 1
+Anhang 1
 
 Änderungstyp
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
+Inhalt geändert
 Inhalt geändert
 Titel und Inhalt geändert
 Inhalt geändert
@@ -1352,13 +1362,27 @@ Inhalt geändert
 Inhalt geändert
 
 Beschluss
+16.06.2015
+07.12.2015
+14.12.2015
+08.11.2016
 05.12.2017
 02.04.2019
 
-Inkrafttreten Quelle (ASF seit 2002)
+Inkrafttreten
+01.01.2016
+01.01.2016
+01.01.2015
+01.01.2017
 01.01.2018
-2017_107
 01.04.2019
+
+Quelle (ASF seit 2002)
+2015_054
+2015_134
+2015_137
+2016_149
+2017_107
 2019_023
 
 31.08.2021
@@ -1375,14 +1399,14 @@ Inkrafttreten Quelle (ASF seit 2002)
 01.12.2024
 01.02.2025
 
-11
-
 2021_103
 2021_186
 2022_010
 2022_113
 2024_087
 2025_003
+
+11
 
 Verwaltungseinheiten der Direktionen und der Staatskanzlei – V
 
