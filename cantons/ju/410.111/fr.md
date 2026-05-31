@@ -3,8 +3,8 @@ jurisdiction: "JU"
 number: "410.111"
 title: "Ordonnance portant exécution de la loi scolaire"
 lang: "fr"
-version: "2024-10-01"
-source: "https://www.lexfind.ch/tolv/246909/fr"
+version: "2026-06-01"
+source: "https://www.lexfind.ch/tolv/260562/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/8860"
 format: "pdf"
 ---
@@ -40,10 +40,10 @@ a) Principes
 d'insertion du
 nouvel arrivant
 
-Art. 3 1 L'enfant d'âge scolaire arrivant dans le Canton est inséré dans le
+Art. 3 1 L'enfant en âge scolaire arrivant dans le Canton est intégré dans le
 degré scolaire correspondant à son âge et, à l'école secondaire, dans le
-niveau et l'option qui lui sont le plus favorables, compte tenu de sa scolarité
-antérieure.
+niveau et le groupe de cours à option principaux qui lui sont le plus favorables,
+compte tenu de sa scolarité antérieure.88)
 2
 
 Il a droit à un enseignement d'appui de français lorsque sa langue
@@ -100,7 +100,7 @@ privé
 
 Art. 883) Le passage de l’école publique à l’enseignement privé est réglé par
 la loi du 10 mai 1984 sur l’enseignement privé86) et l’ordonnance du
-18 décembre 1984 portant exécution de la loi sur l’enseignement privé87).
+18 décembre 1984 portant exécution de la loi sur l’enseignement privé 87).
 Art. 9 et 1051)
 
 Début de la
@@ -540,9 +540,9 @@ définitions (art.
 20 LS)
 
 Art. 39 1 A l'école secondaire, la classe réunit des élèves d'une même année
-scolaire sans distinction du niveau et de l'option (classe hétérogène). A titre
-exceptionnel, le Service de l'enseignement peut autoriser une certaine
-restriction au degré d'hétérogénéité des classes.
+scolaire sans distinction du niveau et du groupe de cours à option principaux
+(classe hétérogène). A titre exceptionnel, le Service de l'enseignement peut
+autoriser une certaine restriction au degré d'hétérogénéité des classes.88)
 2 Le module est un ensemble de deux ou trois classes servant à l'organisation
 
 des cours à niveaux. Il constitue le groupement à l'intérieur duquel les élèves
@@ -557,13 +557,11 @@ Cours communs
 (art. 21 et 22, al.
 3, LS)
 
-Art. 4083) 1 L’éducation générale et sociale, l’éducation physique, l’éducation
-musicale, l’éducation visuelle et l’économie familiale sont enseignées en
-cours communs, sans distinction de niveau et d’option.
-L’enseignement des sciences naturelles et humaines (histoire et
-géographie) est dispensé en cours communs au degré neuf et dans le cadre
-des options aux degrés dix et onze.
-2
+Art. 4088) L’éducation générale et sociale, l’éducation physique, l’éducation
+musicale, l’éducation visuelle, l'éducation numérique, les activités créatrices
+et manuelles ainsi que l’économie familiale sont enseignées en cours
+communs, sans distinction de niveau et du groupe de cours à option
+principaux.
 
 Cours séparés
 (art. 22 LS)
@@ -607,37 +605,42 @@ l'enseignement à
 2 Sous réserve de l’approbation du Service de l’enseignement, les élèves sont
 niveaux
 (art. 24 LS)
-répartis en deux groupes pour les enseignements à niveau lorsque l’on peut
 
+répartis en deux groupes pour les enseignements à niveau lorsque l’on peut
 prévoir que l’effectif des élèves d’un module sera inférieur à trente pour les
 trois ans de la durée du cycle secondaire.83)
+
 2. Cours à option
 (art. 22, al. 3, LS)
 
-Art. 45 1 L'école secondaire offre au choix des élèves et de leurs parents
-quatre groupes de cours à options :
-a)
-b)
+Art. 4588) 1 L’école secondaire offre des cours à option principaux et des
+cours à option secondaires. Ces derniers sont enseignés à partir de la
+dixième année.
+2 Pour les cours à option principaux, les élèves sont répartis dans les trois
 
-l'option 1 caractérisée principalement par l'enseignement du latin;
-l'option 2 caractérisée principalement par un enseignement renforcé
-des disciplines scientifiques;
-c)
-l'option 3 caractérisée par des langues modernes;
-d)63)68) l'option 4 caractérisée par l'enseignement d'activités créatrices et
-techniques.
-
+groupes suivants :
+a) le groupe 1 caractérisé par l’enseignement des compétences
+fondamentales;
+b) le groupe 1+ caractérisé par l’enseignement des compétences
+fondamentales renforcées;
+c) le groupe 2 caractérisé par l’enseignement des compétences élargies.
 10
 
 410.111
-2 L'enseignement d'une deuxième langue étrangère fait partie du programme
+L’enseignement des cours à option principaux comprend l’anglais, les
+sciences humaines et sociales, les sciences de la nature, l’économie pratique
+ainsi que les techniques d’apprentissage et accompagnement de projet.
+3
 
-des options 1, 2 et 3.
-3 Lorsque les effectifs d'élèves sont insuffisants pour permettre l'offre séparée
+4
 
-de quatre groupes d'options, l'enseignement des branches non spécifiques
-de l'option est donné en réunissant les élèves des options 1 et 2, d'une part,
-et 3 et 4, d'autre part.63)68)
+Les cours à option secondaires comprennent les activités techniques,
+l’italien, le latin ainsi que les mathématiques et sciences de la nature.
+Parmi les cours à option secondaires, seul l’enseignement des
+mathématiques et sciences de la nature est différencié entre les élèves des
+groupes 1 et 1+ d’une part et les élèves du groupe 2 d’autre part.
+5
+
 3. Cours
 facultatifs
 (art. 23 LS)
@@ -671,14 +674,14 @@ information.
 
 b) Cours d'appui
 
-Art. 49 1 L'école propose un cours d'appui de transition de durée limitée aux
-élèves qui accèdent à un niveau plus exigeant ou qui changent d'option au
-terme d'un semestre.77)
+Art. 49 1 L’école propose un cours d’appui de transition dans les disciplines
+de français, de mathématiques, d’allemand et d’anglais, d’une durée limitée,
+aux élèves qui, au terme d’un semestre, accèdent à un niveau plus exigeant
+ou qui changent de groupe de cours à option principaux.88)
 2 …78)
 3 Les conditions et modalités d'organisation des cours d'appui sont définies
 
 par le Département. Le directeur est chargé de leur organisation.
-
 11
 
 410.111
@@ -692,17 +695,19 @@ secondaire
 
 Art. 50 1 L’élève qui a accompli onze années de scolarité obligatoire à l’issue
 du dixième degré peut, sur simple demande de ses parents, compléter sa
-formation dans une classe du degré onze. L’accès aux cours à niveaux et
-aux options est réglé selon les dispositions ordinaires.83)
+formation dans une classe du degré onze. L’accès aux cours à niveaux, aux
+groupes de cours à option principaux et aux cours à option secondaires est
+réglé selon les dispositions ordinaires.88)
 2 L’élève qui termine sa scolarité au degré onze dans des cours à niveaux et
 
-dans une option ne l’autorisant pas à accéder à la formation professionnelle
-ou aux études auxquelles il aspire peut demander à accomplir une seconde
-fois le programme de onzième année. Le Service de l’enseignement décide
-sur la base des résultats scolaires obtenus, de l’avis de la direction et de celui
-du conseiller d’orientation. Si les circonstances le justifient, le Service de
-l’enseignement peut accorder la même possibilité à un élève qui a effectué
-le degré onze en vertu de l’alinéa 1.83)
+dans un groupe de cours à option principaux ne l’autorisant pas à accéder à
+la formation professionnelle ou aux études auxquelles il aspire peut
+demander à accomplir une seconde fois le programme de onzième année.
+Le Service de l’enseignement décide sur la base des résultats scolaires
+obtenus, de l’avis de la direction et de celui du conseiller d’orientation. Si les
+circonstances le justifient, le Service de l’enseignement peut accorder la
+même possibilité à un élève qui a effectué le degré onze en vertu de
+l’alinéa 1.88)
 3 Le Département arrête les dispositions de détail nécessaires.
 
 Dixième année
@@ -1081,9 +1086,9 @@ niveaux
 
 Art. 10983) 1 Pour l'enseignement à niveaux à l'école secondaire, le
 regroupement des élèves s'en tient, en principe, aux normes suivantes :
- niveau A : entre 13 et 25 élèves;
- niveau B : entre 11 et 21 élèves;
- niveau C : entre 8 et 15 élèves.
+− niveau A : entre 13 et 25 élèves;
+− niveau B : entre 11 et 21 élèves;
+− niveau C : entre 8 et 15 élèves.
 2
 
 Lorsque les effectifs ne sont pas atteints, la direction procède à des
@@ -1091,7 +1096,33 @@ regroupements d’élèves de niveaux ou de degrés différents.
 3 Dans des situations particulières, le Service de l’enseignement peut décider
 
 de déroger à ces principes.
-Art. 11085)
+Enseignement
+des cours à
+option
+
+Art. 11089) 1 Pour l’enseignement des cours à option principaux, le
+regroupement des élèves s’en tient, en principe, aux normes suivantes :
+− groupe 1 : entre 8 et 15 élèves;
+− groupe 1+ : entre 11 et 21 élèves;
+− groupe 2 : entre 13 et 25 élèves.
+
+19
+
+410.111
+2
+
+Lorsque les effectifs ne sont pas atteints, la direction procède à des
+regroupements d’élèves de groupes ou de degrés différents.
+3 Dans des situations particulières, le Service de l’enseignement peut décider
+
+de déroger à ces principes.
+4 Lorsqu’un cours à option secondaire ne comporte pas au minimum huit
+
+élèves, l'école secondaire concernée regroupe ses effectifs avec ceux d’une
+ou plusieurs écoles secondaires du district pour l’enseignement de ce cours.
+Lorsqu’un district ne comporte qu’une seule école secondaire, celle-ci
+regroupe ses effectifs avec ceux d’une ou plusieurs écoles du district le plus
+proche.
 CHAPITRE IV : Plan d'études
 Publication
 (art. 50 LS)
@@ -1099,10 +1130,6 @@ Publication
 Art. 111 1 Le Département arrête la répartition du temps scolaire entre les
 disciplines du plan d'études (grilles horaires).
 2 Les plans d'études sont publiés.
-
-19
-
-410.111
 3
 
 Les plans publiés définissent les objectifs généraux et les principaux
@@ -1130,6 +1157,10 @@ leur entraînement ou de leur formation.
 
 bénéficier de mesures limitées.
 Art. 114 et 11545)
+20
+
+410.111
+
 b) Renvoi
 
 Art. 11643) Le Gouvernement arrête, par voie de directives, les conditions
@@ -1159,9 +1190,6 @@ c) Forme
 Art. 119 Les écoles primaires et secondaires peuvent proposer un choix
 d'activités sportives relevant du sport scolaire facultatif dans le cadre des
 cours facultatifs.
-20
-
-410.111
 
 d) Contenu des
 activités
@@ -1194,6 +1222,10 @@ b) une intervention auprès des élèves de quatrième année scolaire,
 précédée d'une information complète aux parents;
 c) une intervention auprès des élèves de sixième et huitième années
 scolaires.
+
+21
+
+410.111
 2
 
 Le directeur de l'école prend, en collaboration avec les enseignants
@@ -1213,10 +1245,6 @@ c) Animateurs
 
 Art. 12467) Le cours d'éducation sexuelle est dispensé, hors de la présence
 de l'enseignant, par des animateurs formés à cet effet.
-
-21
-
-410.111
 
 Education aux
 médias
@@ -1251,10 +1279,17 @@ et avec l'accord de la direction, des stages d'orientation professionnelle d'une
 durée maximale de huit jours par année scolaire. Cette durée ne comprend
 pas d’éventuels stages supplémentaires en vue de conclure un contrat
 d’apprentissage (stages de sélection).83)
-3bis En dérogation à l'alinéa 3, les élèves de l'option 4 peuvent effectuer,
 
-durant le temps scolaire, des stages d'orientation professionnelle d'une durée
-maximale de vingt jours par année scolaire.64)
+22
+
+410.111
+3bis En dérogation à l’alinéa 3, les élèves du groupe 1 des cours à option
+
+principaux peuvent effectuer, durant le temps scolaire et avec l’accord de la
+direction, des stages d’orientation professionnelle d’une durée maximale de
+20 jours par année scolaire. Cette durée ne comprend pas d’éventuels stages
+supplémentaires en vue de conclure un contrat d’apprentissage (stage de
+sélection).88)
 Avec l’accord de la direction, les élèves qui approchent du terme de leur
 scolarité obligatoire peuvent effectuer un stage de longue durée en
 entreprise.84)
@@ -1273,9 +1308,6 @@ culturelles
 Art. 127 1 Le Service de l'enseignement encourage les écoles à mettre en
 place des cours facultatifs et des activités extrascolaires à vocation culturelle
 et à organiser des contacts entre les artistes et les élèves.83)
-22
-
-410.111
 2
 
 Il peut adresser aux écoles des offres de tournées de spectacles, de
@@ -1307,12 +1339,16 @@ Art. 129 Le plan d'études propose, en particulier dans le cadre du cours
 d'éducation générale et sociale, des exemples d'activités à caractère social
 et de service à la communauté. Les classes ou les établissements participent
 en principe annuellement à de telles activités.
+
+23
+
+410.111
+
 CHAPITRE VI : Participation à la formation et au perfectionnement des
 enseignants
 Art. 13045)
 TITRE QUATRIEME : Parents et élèves
 CHAPITRE PREMIER : Parents
-
 Droits
 individuels,
 information
@@ -1326,10 +1362,6 @@ plus épisodique; il n'y a pas de bulletin.
 2 Les parents sont tenus de prendre connaissance du bulletin et du carnet et
 
 de les signer.
-
-23
-
-410.111
 3 Les parents peuvent en tout temps demander à être entendus ou reçus par
 
 le directeur de l'école ou l'enseignant. Le cas échéant, ils se conforment aux
@@ -1358,6 +1390,11 @@ ou au décès d'un proche.
 mesures de pédagogie spécialisée, à la fréquentation des cours de langue et
 de culture reconnus et organisés par les autorités des pays d'émigration
 comptent comme temps scolaire.82)
+
+24
+
+410.111
+
 Violation des
 obligations
 scolaires et
@@ -1377,10 +1414,6 @@ refusé, la direction peut prononcer une amende.
 
 Elle s'élève au maximum à 2 000 francs ou à 4 000 francs en cas de récidive.
 5 Les sommes perçues sont affectées à des activités scolaires.
-
-24
-
-410.111
 
 CHAPITRE II : Elèves
 SECTION 1 : Généralités
@@ -1423,6 +1456,10 @@ activités extrascolaires.83)
 
 Au besoin, le règlement scolaire local précise les modalités de cette
 participation.
+25
+
+410.111
+
 Egalité entre
 garçons et filles
 (art. 75, al. 2, LS)
@@ -1441,10 +1478,6 @@ Art. 139 1 Chaque élève fait l'objet d'une attention particulière de la part 
 l'enseignant. Celui-ci apporte à chacun de ses élèves, individuellement ou en
 petits groupes, les encouragements et l'aide dont ils ont besoin pour la
 participation normale aux activités de la classe.
-
-25
-
-410.111
 2
 
 Au besoin, l'enseignant sollicite les mesures de pédagogie spécialisée
@@ -1474,6 +1507,11 @@ est complémentaire à l'assurance personnelle des élèves (assuranceaccidents 
 ses prestations à titre principal s'il n'existe pas d'assurance personnelle au
 jour de l'accident ou si la couverture de cette dernière est suspendue en
 raison du non-paiement des primes.
+
+26
+
+410.111
+
 b) Activités
 couvertes
 
@@ -1494,14 +1532,10 @@ c) Prestations
 
 Art. 144 1 L'assurance des élèves prévoit au moins les prestations
 suivantes :
- indemnité en cas de décès : 10 000 francs;
- indemnité en cas d'invalidité : 100 000 francs;
- prestations pour soins et remboursement de frais : semblables à ceux
+− indemnité en cas de décès : 10 000 francs;
+− indemnité en cas d'invalidité : 100 000 francs;
+− prestations pour soins et remboursement de frais : semblables à ceux
 prescrits par la loi fédérale sur l'assurance-accidents12).
-
-26
-
-410.111
 2
 
 L'indemnité en cas de décès ou d'invalidité est versée nonobstant
@@ -1528,6 +1562,11 @@ les contributeurs et pour les utilisateurs. Les contributeurs et les utilisateur
 n'ont accès qu'aux données qui les concernent, sur la base de listes établies
 préalablement par le Département. Pour les utilisateurs, les données sont
 rendues anonymes chaque fois que cela est possible.
+
+27
+
+410.111
+
 SECTION 2 : Admission et inscription des élèves
 Art. 14551)
 Admission et
@@ -1558,9 +1597,6 @@ résidence
 Art. 14883) 1 Lorsqu'un élève change de domicile ou de résidence habituelle
 durant sa scolarité obligatoire, ses parents sont tenus d'en aviser
 immédiatement la direction de l’école qu’il quitte.
-27
-
-410.111
 2 La direction de l’école que l’élève quitte informe immédiatement la direction
 
 de la nouvelle école de l’élève. Chaque direction informe la commission de
@@ -1588,6 +1624,9 @@ Art. 150 1 Durant la scolarité obligatoire, le travail scolaire des élèves es
 2 Un bulletin officiel du Département est remis au terme de chaque semestre
 
 à tout élève durant la scolarité obligatoire.
+28
+
+410.111
 3
 
 Le Département édicte les dispositions nécessaires sur les méthodes
@@ -1619,9 +1658,6 @@ hebdomadaire
 Art. 152 1 Indépendamment du bulletin scolaire, l'enseignant renseigne
 régulièrement les parents sur le travail et le comportement des élèves en
 classe.
-28
-
-410.111
 2 Cette information intervient notamment par le carnet hebdomadaire et par
 
 des entretiens particuliers sollicités par les parents ou l'enseignant.
@@ -1645,11 +1681,15 @@ d'études, à l'exception de l'éducation générale et sociale et des cours
 facultatifs;
 c) au moyen de la mention "suivi" ou "non suivi" pour l'allemand au premier
 semestre de la cinquième année et pour les cours facultatifs. 55)
-3 Au degré secondaire, les disciplines qui déterminent l'orientation des élèves
 
-(cours à niveaux et cours à option) font l'objet d'une évaluation chiffrée; pour
-les autres disciplines, des appréciations non chiffrées peuvent être utilisées
-avec l'accord du Département.43)55)
+29
+
+410.111
+3 Au degré secondaire, les disciplines font l'objet d'une évaluation chiffrée, à
+
+l’exception de l’éducation générale et sociale, des techniques
+d’apprentissage et accompagnement de projets ainsi que des cours
+facultatifs.88)
 4 Le cours d'éducation sexuelle ne fait l'objet d'aucune évaluation ni mention.
 5 Les notes chiffrées s'échelonnent de 1 à 6, 6 étant la meilleure note et 1 la
 
@@ -1670,10 +1710,6 @@ Définitions (art.
 
 Art. 154 1 La promotion est le passage d'une année scolaire à l'autre.52)
 2 Le redoublement est la répétition d'une année scolaire.
-
-29
-
-410.111
 
 I. Au degré
 primaire
@@ -1698,6 +1734,11 @@ redoublement.
 cinquième en sixième année et de septième en huitième année, à la
 demande des parents de l'élève ou moyennant leur accord; le consentement
 du conseiller pédagogique est nécessaire.
+
+30
+
+410.111
+
 2. Admission en
 cinquième année
 
@@ -1731,10 +1772,6 @@ scolaire.
 
 que sur avis du Centre d'orientation scolaire et professionnelle et de
 psychologie scolaire. Le conseiller pédagogique décide.
-30
-
-410.111
-
 5. Promotion
 anticipée,
 possibilité de
@@ -1765,6 +1802,10 @@ aucune de ces notes ne doit être inférieure à 3.
 2 L'élève qui, en raison de redoublements, a accompli dix années au degré
 
 primaire est admis au degré secondaire.
+31
+
+410.111
+
 2. Accès aux
 cours à niveaux
 
@@ -1774,36 +1815,42 @@ l'issue de la procédure d'orientation de la huitième année (art. 36).52)
 
 Dans les cas limites, l'avis des parents est déterminant.
 3. Accès aux
-options
+groupes de cours
+à option
+principaux
 
-Art. 162 1 Les élèves promus du degré primaire au degré secondaire sont
-répartis dans les enseignements optionnels selon leurs aspirations et leurs
-connaissances.52)
-2 Pour suivre les cours des options 1 et 2, l'élève doit être admis au niveau A
+Art. 16288) 1 Les élèves promus du degré primaire au degré secondaire sont
+répartis dans les groupes des cours à option principaux selon les résultats
+obtenus à l’issue de la procédure d’orientation de huitième année.
+2 Pour suivre les cours à option principaux dans le groupe 2, l’élève doit être
 
-dans au moins deux des trois disciplines de base et au moins au niveau B
-dans la troisième.29)
-3 Pour suivre les cours de l'option 3, l'élève doit être admis au niveau B dans
+admis au niveau A dans au moins deux des trois disciplines de base et au
+moins au niveau B dans la troisième.
+3 Pour suivre les cours à option principaux dans le groupe 1+, l’élève doit être
 
-au moins deux des trois disciplines de base.29)
-4 Le choix de l'option 4 est libre.30)
+admis au niveau B dans au moins deux des trois disciplines de base.
+4 Les autres élèves suivent les cours à option principaux dans le groupe 1.
+
+4. Choix des
+cours à option
+secondaires
+
+Art. 162a89) Au cours de la neuvième année, les élèves choisissent librement
+un cours à option secondaire. Ce choix est définitif.
 
 III. Promotion et
 orientation au
 degré secondaire
 1. Principe52)
 
-Art. 163 1 Mis à part la promotion et le redoublement, l'élève peut connaître
-au degré secondaire des changements de niveaux et d'options appelés
-"transitions" (orientation continue).52)
+Art. 163 1 Mis à part la promotion et le redoublement, l’élève peut connaître
+au degré secondaire des changements de niveaux et de groupes de cours à
+option principaux appelés "transitions" (orientation continue).88)
 2
 
 Le Département édicte un règlement précisant les conditions et les
 modalités de la promotion, du redoublement et des transitions à l'école
 secondaire.
-31
-
-410.111
 3 La promotion anticipée et la possibilité de sauter une année existent aux
 
 mêmes conditions et selon les mêmes modalités qu'à l'école primaire.
@@ -1814,20 +1861,29 @@ Art. 164 1 La note de promotion est constituée par la moyenne arithmétique
 des notes semestrielles. En cas de changement de niveaux à l'issue du
 premier semestre, la note du second semestre constitue la note de
 promotion.59)
-1bis En cas de changement d’option qui implique un changement de cours à
+1bis En cas de changement de groupe de cours à option principaux à l’issue
 
+du premier semestre, la note du second semestre constitue la note de
+promotion.88)
+
+32
+
+410.111
+1ter En cas de changement de groupe dans le cadre de l’enseignement des
+
+mathématiques et sciences de la nature, au sens de l’article 45, alinéa 5, à
 l’issue du premier semestre, la note du second semestre constitue la note de
-promotion.58)
+promotion.89)
 2 Demeure réservée la prise en compte des résultats obtenus aux épreuves
 
 cantonales.
 2bis. Notes
 d'orientation
 
-Art. 164a79) 1 En cas de changement de niveau ou d'option au terme de la
-douzième semaine du degré neuf, les notes du niveau ou de l'option
-précédente ne sont pas prises en considération pour établir la note du
-premier semestre.
+Art. 164a79) 1 En cas de changement de niveau ou de groupe de cours à
+option principaux au terme de la douzième semaine du degré neuf, les notes
+du niveau ou du groupe précédent ne sont pas prises en considération pour
+établir la note du premier semestre.88)
 2 L'alinéa 1 s'applique par analogie à l'élève qui arrive en cours d'année à
 
 l'école secondaire.
@@ -1835,7 +1891,8 @@ l'école secondaire.
 profil scolaire
 
 Art. 165 1 Le profil scolaire de l'élève est déterminé par le niveau suivi dans
-chacune des disciplines de base et par l'option choisie.
+chacune des disciplines de base et par le groupe de cours à option principaux
+qu’il fréquente.88)
 2 Lors du passage d'une année scolaire à l'autre, l'élève peut poursuivre les
 
 cours des disciplines de base dans les mêmes niveaux s'il obtient une note
@@ -1859,13 +1916,15 @@ de la discipline concernée.83)
 Département arrête les critères pour les transitions ascendantes ou
 descendantes d'un niveau à l'autre en tenant compte des échelles
 d'évaluation propres à l'enseignement de chaque niveau.
-32
-
-410.111
 4 A la demande des parents, le directeur peut autoriser un changement de
 
 niveau descendant, même si l'élève remplit les conditions de maintien du
 niveau fréquenté.
+
+33
+
+410.111
+
 b) Périodicité
 
 Art. 167 1 Durant le premier semestre du degré neuf, des changements de
@@ -1884,49 +1943,54 @@ terme de chaque semestre des degrés dix et onze. Elles sont
 obligatoires.76)77)
 5. Orientation
 dans le cadre
-des options
-a) Maintien de
-l'option lors d'un
-changement de
-degré
+des cours à
+option principaux
+a) Maintien dans
+le groupe de
+cours à option
+principaux88)
 
-Art. 168 1 Le maintien de l'élève dans les options 1, 2 et 3, au degré suivant
-est déterminé par les résultats obtenus dans l'option considérée et dans les
-disciplines à niveau.29)
+Art. 168 1 Le maintien de l’élève dans le groupe de cours à option principaux
+au degré suivant est déterminé par les résultats obtenus dans les disciplines
+à niveaux et les cours à option principaux pour autant qu’il n’ait pas obtenu
+de moyenne annuelle insuffisante dans ces derniers. Dans le cas contraire,
+les résultats obtenus dans le cours à option secondaire et les cours communs
+sont également pris en compte.88)
 2 …13)
 3 Le Département définit les conditions et les modalités d'application.
 
 b) Changement
-d'option
-volontaire
+de groupe de
+cours à option
+principaux88)
 
-Art. 16977) 1 Moyennant l'accord écrit des parents, l'élève qui en remplit les
-conditions d'accès peut changer d'option au terme de la douzième semaine
-du degré neuf, ainsi qu'au terme de chaque semestre des degrés neuf, dix et
-onze.
+Art. 16977) 1 L’élève qui en remplit les conditions d’accès change de groupe
+de cours à option principaux au terme de la douzième semaine du degré neuf,
+ainsi qu’au terme de chaque semestre des degrés neuf, dix et onze. 88)
 2 L'alinéa 1 s'applique par analogie à l'élève qui arrive en cours d'année à
 
 l'école secondaire.
 6. Cours d'appui
 
-Art. 170 En cas de changement de niveaux ou d'options, l'élève peut
-bénéficier de cours d'appui conformément à l'article 49.
+Art. 17088) En cas de changement de niveaux ou de groupe de cours à option
+principaux, l’élève peut bénéficier de cours d’appui conformément à
+l’article 49.
 
 7. Redoublement
 
-Art. 171 1 L'élève est tenu de répéter l'année scolaire si ses résultats et son
-profil scolaires ne permettent plus d'autre issue, en dépit des règles sur les
-changements de niveaux et d'options.
+Art. 171 1 L’élève est tenu de répéter l’année scolaire si ses résultats et son
+profil scolaires ne permettent plus d’autre issue, en dépit des règles sur les
+changements de niveaux et de groupe de cours à option principaux. 88)
 
-33
+34
 
 410.111
-2 Les parents peuvent adresser une demande de redoublement au directeur
+2 Les parents peuvent adresser une demande de redoublement à la direction
 
-si leur enfant n'a pas antérieurement redoublé une classe du cycle
+si leur enfant n’a pas antérieurement redoublé une classe du cycle
 secondaire et si les règles de promotion lui imposent une transition
-descendante dans plus d'une discipline à niveaux ou un changement
-d'option.
+descendante dans plus d’une discipline à niveaux ou un changement de
+groupe de cours à option principaux.88)
 3 Le Département arrête les modalités d'application.
 
 SECTION 4 : Sanctions disciplinaires
@@ -1970,7 +2034,7 @@ a) aux parents lorsqu’il s’agit d’un objet dangereux ou susceptible de por
 atteinte à la dignité ou à l’intégrité corporelle d’autrui;
 b) à l’élève ou à ses parents lorsqu’ils ont été confisqués pour d’autres
 motifs.
-34
+35
 
 410.111
 4 L’exclusion temporaire, le placement en classe relais, le déplacement et
@@ -2029,7 +2093,7 @@ c) Département
 Art. 17683) L’exclusion définitive ou la scolarisation dans une institution est
 du ressort du Département.
 
-35
+36
 
 410.111
 
@@ -2078,7 +2142,7 @@ indemnités de déplacement prévues dans l'ordonnance concernant le
 remboursement des dépenses des magistrats, fonctionnaires et employés de
 la République et Canton du Jura15).
 
-36
+37
 
 410.111
 
@@ -2132,7 +2196,7 @@ Art. 201 1 En cas d'absence imprévisible ou de courte durée d'un enseignant,
 le directeur prend les dispositions nécessaires pour assurer la surveillance et
 veiller à l'occupation des élèves.
 
-37
+38
 
 410.111
 2
@@ -2190,7 +2254,7 @@ classes dont il a la charge.
 5 Le Service de l'enseignement émet les directives nécessaires.
 
 Art. 20647)
-38
+39
 
 410.111
 
@@ -2237,13 +2301,13 @@ un objet qui le concerne personnellement.83)
 
 collège des enseignants (art. 241).
 3 …85)
-4 La loi instituant le Conseil scolaire 16) règle la participation des enseignants
+4 La loi instituant le Conseil scolaire16) règle la participation des enseignants
 
 à ce conseil.
 CHAPITRE V : Résiliation des rapports de service
 Art. 210 à 21247)
 
-39
+40
 
 410.111
 
@@ -2299,7 +2363,7 @@ particulier afin de permettre la création de classes à degrés multiples.
 3 Une classe à degrés multiples s'entend comme une classe comprenant des
 
 élèves de plus de deux degrés différents.
-40
+41
 
 410.111
 
@@ -2347,7 +2411,7 @@ membres
 
 Art. 228 1 Les membres des commissions des cercles scolaires sont
 nommés ou élus par l'autorité désignée dans le règlement communal ou dans
-les statuts de l'entente intercommunale ou du syndicat scolaire. 83)
+les statuts de l'entente intercommunale ou du syndicat scolaire.83)
 2 …35)
 
 Période de
@@ -2361,7 +2425,7 @@ nouvelle commission du cercle scolaire.
 
 la première année de la législature.
 
-41
+42
 
 410.111
 
@@ -2426,7 +2490,7 @@ cercle scolaire ou qui, en raison de leur fonction, ont connaissance des
 procès-verbaux de ses délibérations sont soumises au secret de fonction
 applicable aux employés de l'Etat.
 
-42
+43
 
 410.111
 
@@ -2484,7 +2548,7 @@ Art. 251 1 Le médiateur écoute et conseille les élèves en difficulté qui
 s'adressent à lui; à cet effet, il se tient à la disposition des élèves à des
 moments convenus; en cas de besoin, il les dirige vers les instances
 susceptibles de contribuer à la résolution de ces difficultés.
-43
+44
 
 410.111
 2 Le médiateur est tenu à la confidentialité des informations individuelles
@@ -2516,7 +2580,7 @@ et de psychologie scolaire
 Art. 257 Les activités et le fonctionnement du Centre d'orientation scolaire
 et professionnelle et de psychologie scolaire font l'objet d'une ordonnance
 particulière.
-CHAPITRE II : Service de santé scolaire et service dentaire scolaire 19)
+CHAPITRE II : Service de santé scolaire et service dentaire scolaire19)
 Renvoi
 
 Art. 25819) 1 Le service dentaire scolaire et le service de santé scolaire sont
@@ -2527,7 +2591,7 @@ santé scolaire.
 
 l'horaire scolaire.
 
-44
+45
 
 410.111
 
@@ -2580,7 +2644,7 @@ devoirs accompagnés.
 
 que les élèves effectuent leurs devoirs correctement et dans des conditions
 propices au travail scolaire. Il fournit aux élèves un soutien ponctuel.
-45
+46
 
 410.111
 
@@ -2639,6 +2703,11 @@ Les frais d'auteurs, plus généralement d'élaboration du manuscrit et
 d'édition, sont avancés par l'Economat cantonal qui les répercute sur le prix
 de vente aux communes. Les règles d'édition définies sur le plan
 intercantonal romand sont réservées.
+
+47
+
+410.111
+
 Gestion des
 stocks
 (art. 141 LS)
@@ -2646,10 +2715,6 @@ stocks
 1 L'Economat cantonal gère les réserves de moyens
 Art. 267
 d'enseignement; il en assure le renouvellement selon les besoins des écoles.
-
-46
-
-410.111
 2
 
 Il transmet annuellement un état des réserves au Service de
@@ -2700,17 +2765,16 @@ concernés.
 
 Le Département statue par écrit sur la dénonciation; la décision est
 brièvement motivée.
+
+48
+
+410.111
 3 La décision du Département est sujette à opposition puis à recours auprès
 
 du Gouvernement.
 4 Le Département informe le dénonciateur de la manière dont l'affaire a été
 
 traitée.
-
-47
-
-410.111
-
 TITRE NEUVIEME : Dispositions transitoires et finales
 CHAPITRE PREMIER : Dispositions d'exécution
 Exécution
@@ -2764,13 +2828,13 @@ Article premier
 …23)
 Article 6, alinéa 3
 Abrogé.
+49
+
+410.111
 CHAPITRE II/Section 1
 SECTION 1 : Les enseignants de l'Institut pédagogique
 Article 8a
 …23)
-48
-
-410.111
 SECTION 1 bis (anciennement section 1)
 SECTION 1 bis : Les enseignants des écoles moyennes
 Articles 9 et 9a
@@ -2795,6 +2859,11 @@ Article 17
 …23)
 CHAPITRE III (art. 18 et 19)
 Abrogé(s)
+
+50
+
+410.111
+
 Modification de
 l'ordonnance
 concernant
@@ -2817,12 +2886,9 @@ licenciement ou de non-reconduction consécutifs à une décision de
 fermeture de classe
 PREAMBULE
 …23)
-
-49
-
-410.111
 Articles 1er et 2
 …23)
+
 Modification de
 l'ordonnance
 concernant le
@@ -2857,6 +2923,10 @@ Articles 1er et 2
 …26)
 TITRE TROISIEME : Ecole supérieure de commerce et Ecole de
 culture générale
+
+51
+
+410.111
 Article 15
 …26)
 TITRE QUATRIEME (art. 16 à 40)
@@ -2867,10 +2937,6 @@ Article 42, alinéa 2
 …26)
 Article 43
 …26)
-
-50
-
-410.111
 Article 44
 Abrogé
 Article 46
@@ -2900,6 +2966,10 @@ Article 9
 …23)
 Article 10, alinéa 1
 …23)
+
+52
+
+410.111
 Article 11
 …23)
 Article 14, alinéa 2
@@ -2910,11 +2980,6 @@ Articles 21 et 22
 Abrogés
 Article 24, alinéa 2
 …23)
-
-51
-
-410.111
-
 Modification de
 l'ordonnance sur
 les bourses et
@@ -2953,6 +3018,9 @@ promotions dans les écoles primaires;
 des manifestations;
 10. le règlement du 6 décembre 1978 concernant les attributions des
 commissions d'écoles primaires (règlement des écoles primaires);
+53
+
+410.111
 11. le règlement du 6 décembre 1978 concernant les écoles d'ouvrages;
 12. l'ordonnance du 19 juin 1990 concernant les classes spéciales, l'appui et
 le soutien pédagogiques (mesures de pédagogie compensatoire);
@@ -2961,11 +3029,6 @@ le soutien pédagogiques (mesures de pédagogie compensatoire);
 physique;
 15. l'ordonnance du 6 décembre 1978 concernant la contribution cantonale
 pour enfants handicapés.
-
-52
-
-410.111
-
 CHAPITRE III : Dispositions transitoires
 Directives et
 mises au
@@ -3018,15 +3081,14 @@ Art. 285a70) 1 La discipline "projets", qui se caractérise par le regroupement
 de plusieurs disciplines et la conduite de projets, est mise en œuvre de
 manière expérimentale en onzième année de l'option 4 jusqu’au 31 juillet
 2023.74)
+54
+
+410.111
 2 Pour permettre la mise en œuvre de la discipline "projets", il est dérogé aux
 
 dispositions de la présente ordonnance de la manière suivante :
 a) les options 3 et 4 sont séparées en onzième année pour permettre la
 conduite de projets en option 4 (art. 45, al. 3);
-
-53
-
-410.111
 b) en onzième année et pour le durée de l'année scolaire, il est possible de
 procéder à un découpage de l'horaire scolaire en blocs de leçons pour
 permettre la conduite de projets. Une directive du Département en précise
@@ -3040,24 +3102,26 @@ discipline "projets" est mise en œuvre.
 
 A l'échéance de la période expérimentale, la discipline "projets" et les
 dérogations aux dispositions de la présente ordonnance sont caduques.
-Accès aux cours
-à niveaux de
-l'école
-secondaire à la
-rentrée scolaire
-2020
+Transition pour
+les élèves
+débutant la
+onzième année à
+la rentrée
+scolaire 2026
 
-Art. 285b72) 1 Les épreuves communes de huitième année primaire des
-25 au 27 mai 2020 sont annulées.
-2 En dérogation à l'article 37, l'orientation des élèves pour l'accès aux cours
+Art. 285b88) 1 Les élèves qui débutent la onzième année à la rentrée scolaire
+2026 et qui ont suivi les cours des options 1, 2 ou 3 durant le second semestre
+de l’année scolaire 2025-2026 suivent les cours à option secondaires
+suivants :
+a) les élèves de l’option 1 : le latin;
+b) les élèves de l’option 2 : les mathématiques et sciences de la nature avec
+les élèves du groupe 2 des cours à option principaux;
+c) les élèves de l’option 3 : l’italien.
+2 L’horaire des élèves de l’option 4 qui débutent la onzième année à la rentrée
 
-à niveaux de l'école secondaire à la rentrée scolaire du mois d'août 2020
-repose sur les résultats obtenus aux épreuves communes du mois de février
-2020 et la moyenne semestrielle du premier semestre, qui sont pris en
-compte sur une même échelle et à raison d'un tiers pour les premiers et de
-deux tiers pour la seconde.
+scolaire 2026 est complété par une leçon de mathématiques appliquées, une
+leçon d’activités manuelles et une leçon de laboratoires techniques.
 CHAPITRE IV : Entrée en vigueur
-
 Entrée en
 vigueur
 
@@ -3068,19 +3132,19 @@ AU NOM DU GOUVERNEMENT DE LA
 REPUBLIQUE ET CANTON DU JURA
 Le président : François Lachat
 Le chancelier : Sigismond Jacquod
+55
+
+410.111
+
 Disposition transitoire de la modification du 7 mars 2006
 L'organisation de l'enseignement par modules selon l'article 98 déploie ses
 effets au septième degré de l'école secondaire dès l'année scolaire 20062007, aux septième et huitième degrés dès l'année scolaire 2007-2008 et
 pour l'ensemble du cycle secondaire dès l'année scolaire 2008-2009.
 
-54
-
-410.111
-
 Disposition finale et transitoire de la modification du 21 juin 2016
 …69)
 
-55
+56
 
 410.111
 
@@ -3187,7 +3251,7 @@ du cercle71)
 
 35
 
-56
+57
 
 410.111
 
@@ -3294,7 +3358,7 @@ du cercle71)
 Remarque : Dès 60 classes, le nombre de classes du tableau figurant cidessus progresse d’une unité par tranche entamée ou entière
 de dix-neuf élèves.
 
-57
+58
 
 410.111
 
@@ -3304,7 +3368,7 @@ RSJU 410.11
 RSJU 412.11
 3) Introduit par le ch. I de l'ordonnance du 12 janvier 1999, en vigueur depuis le 1 er août
 1999
-4) Nouvelle teneur selon le ch. I de l'ordonnance du 12 janvier 1999, en vigueur depuis le 1er
+4) Nouvelle teneur selon le ch. I de l'ordonnance du 12 janvier 1999, en vigueur depuis le 1 er
 août 1999
 5) Nouvelle teneur selon le ch. I de l'ordonnance du 12 avril 1994, en vigueur depuis le 1 er
 mai 1994
@@ -3336,7 +3400,7 @@ service de santé scolaire, en vigueur depuis le 1er janvier 2001 (RSJU 410.71)
 28) RSJU 416.311
 29) Nouvelle teneur selon le ch. I de l'ordonnance du 12 janvier 1999, en vigueur depuis le 1 er
 janvier 1999
-30) Introduit par le ch. I de l'ordonnance du 12 janvier 1999, en vigueur depuis le 1er janvier
+30) Introduit par le ch. I de l'ordonnance du 12 janvier 1999, en vigueur depuis le 1 er janvier
 1999
 31) Abrogé par le ch. I de l'ordonnance du 12 janvier 1999, en vigueur depuis le 1 er août 1999
 32) Introduit par le ch. l de l'ordonnance du 7 juin 2005, en vigueur depuis le 1 er août 2005
@@ -3356,7 +3420,7 @@ cadres pour les transports scolaires, en vigueur depuis le 1er janvier 2007 (RSJ
 1er août 2009
 2)
 
-58
+59
 
 410.111
 
@@ -3366,14 +3430,13 @@ cadres pour les transports scolaires, en vigueur depuis le 1er janvier 2007 (RSJ
 42) Abrogé par le ch. l de l'ordonnance du 27 octobre 2009, en vigueur depuis le 1 er janvier
 
 2010
-43) Nouvelle teneur selon le ch. l de l'ordonnance du 25 mai 2010, en vigueur depuis le
+43) Nouvelle teneur selon le ch. l de l'ordonnance du 25 mai 2010, en vigueur
 
+depuis le
 1er août 2010
 44) Introduit par le ch. l de l'ordonnance du 25 mai 2010, en vigueur depuis le 1 er août 2010
 45) Abrogé(s) par le ch. l de l'ordonnance du 25 mai 2010, en vigueur depuis le 1 er août 2010
-46) Abrogé
-
-par l'article 15 de l'ordonnance du 12 avril 2011 concernant l'intégration des
+46) Abrogé par l'article 15 de l'ordonnance du 12 avril 2011 concernant l'intégration des
 étrangers et la lutte contre le racisme, en vigueur depuis le 15 mai 2011 (RSJU 144.1)
 47) Abrogé(s) par l'article 178 de l'ordonnance du 29 novembre 2011 sur le personnel de
 l'Etat, en vigueur depuis le 1er janvier 2012 (RSJU 173.111)
@@ -3409,7 +3472,7 @@ versées aux employés de l'Etat pour inconvénients particuliers, en vigueur de
 64) Introduit par le ch. I de l'ordonnance du 21 juin 2016, en vigueur depuis le 1er août 2016
 65) Nouvelle teneur selon le ch. I de l'ordonnance du 30 mai 2017, en vigueur depuis le
 1er septembre 2017
-66) Introduite par le ch. I de l'ordonnance du 30 mai 2017, en vigueur depuis le 1er septembre
+66) Introduite par le ch. I de l'ordonnance du 30 mai 2017, en vigueur depuis le 1 er septembre
 2017
 67) Nouvelle teneur selon le ch. I de l'ordonnance du 18 juin 2019, en vigueur depuis le
 15 juillet 2019
@@ -3421,7 +3484,7 @@ versées aux employés de l'Etat pour inconvénients particuliers, en vigueur de
 71) Nouvelle teneur selon le ch. I de l'ordonnance du 25 juin 2019, en vigueur depuis le
 1er août 2019
 
-59
+60
 
 410.111
 
@@ -3451,8 +3514,15 @@ pédagogie spécialisée, en vigueur depuis le 1er août 2024 (RSJU 410.114)
 1er octobre 2024
 84) Introduit par le ch. I de l'ordonnance du 27 août 2024, en vigueur depuis le 1 er octobre
 2024
-85) Abrogé par le ch. I de l'ordonnance du 27 août 2024, en vigueur depuis le 1er octobre 2024
+85) Abrogé par le ch. I de l'ordonnance du 27 août 2024, en vigueur depuis le 1 er octobre 2024
 86) RSJU 417.1
 87) RSJU 417.11
+88) Nouvelle teneur selon le ch. I de l'ordonnance du 28 avril 2026, en vigueur depuis le 1 er juin
+2026
+89) Introduit par le ch. I de l'ordonnance du 28 avril 2026, en vigueur depuis le 1 er juin 2026
 
-60
+61
+
+410.111
+
+62
