@@ -3,8 +3,8 @@ jurisdiction: "BS"
 number: "730.115"
 title: "Ausführungsbestimmungen zur Bau- und Planungsverordnung"
 lang: "de"
-version: "2026-02-11"
-source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/730.115/versions/6785/show_as_json"
+version: "2026-06-01"
+source: "https://www.gesetzessammlung.bs.ch/api/de/texts_of_law/730.115/versions/6828/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/4458"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Ausführungsbestimmungen zur Bau- und Planungsverordnung[^1]
 
 (ABPV)
 
-Vom 29. März 2018 (Stand 11. Februar 2026)
+Vom 29. März 2018 (Stand 1. Juni 2026)
 
 Das Bau- und Gastgewerbeinspektorat des Kantons Basel-Stadt,
 
@@ -104,12 +104,12 @@ beschliesst:
 - e) Gartenhäuser und Geräteschuppen bis zu einer Grundfläche von 10 m² innerhalb des Baugebiets oder innerhalb bewilligter Familiengartenareale;
 - f) die einmalige Errichtung von Provisorien von mehr als zwei Wochen und weniger als 6 Monaten Dauer innerhalb des Baugebiets oder innerhalb bewilligter Familiengartenareale;
 - g) liegende Dachflächenfenster (max. 10% der entsprechenden Dachfläche) in den mit Ziffern bezeichneten Zonen und in der Zone für Nutzungen im öffentlichen Interesse;
-- h) Solaranlagen auf Dächern in der Nummernzone, in der Zone für Nutzungen im öffentlichen Interesse, der Schonzone sowie von inventarisierten Objekten, wenn sie die Dachfläche im rechten Winkel um höchstens 20 cm überragen, von vorne und von oben gesehen nicht über die Dachfläche hinausragen, reflexionsarm ausgeführt werden und als kompakte Fläche zusammenhängen;
+- h) \* Solaranlagen auf Dächern in der Nummernzone, in der Landwirtschaftszone, in der Zone für Nutzungen im öffentlichen Interesse sowie in der Schonzone, wenn sie gemäss Art. 32a der Raumplanungsverordnung (RPV) vom 28. Juni 2000 genügend angepasst sind;
 - i) Sonnenstoren in Schon- und Schutzzonen;
 - j) \* unbeleuchtete Firmenaufschriften und Eigenreklamen bis zu einer Fläche von 0,50 m² je Betrieb in Schon- und Schutzzonen;
 - k) \* Solaranlagen in der Industrie- und Gewerbezone (Zone 7);
 - l) \* aussen aufgestellte Wärmepumpen im Vorgarten, sofern sie gut in die Umgebung eingebettet sind und eine Abmessung von 100x160x70 cm nicht überschreiten;
-- m) \* kompakte Solaranlagen an Fassaden in den Zonen 4, 5, 5a und 6, von einer minimalen Grösse von 100 m² und einer minimalen Leistung von 12 kW Peak, die sich gut in die Fassadengestaltung integrieren;
+- m) \* Solaranlagen an Fassaden in der Nummernzone, in der Landwirtschaftszone, in der Zone für Nutzungen im öffentlichen Interesse sowie in der Schonzone, wenn sie gemäss Art. 32a<sup>bis</sup> RPV genügend angepasst sind;
 - n) \* aussen aufgestellte Wärmepumpen hinter der Baulinie, sofern sie gut in die Umgebung eingebettet sind und eine Abmessung von 2 m³ nicht überschreiten;
 - o) \* liegende Dachflächenfenster in allen Zonen, sofern sie im Rahmen einer nur meldepflichtigen Solar- oder PV-Anlage realisiert werden.
 
@@ -706,6 +706,8 @@ KB 25.04.2018
 | 05.02.2026 | 11.02.2026 | § 58 Abs. 2 | geändert | KB 07.02.2026 |
 | 05.02.2026 | 11.02.2026 | § 64 Abs. 1 | geändert | KB 07.02.2026 |
 | 05.02.2026 | 11.02.2026 | § 65 Abs. 1 | geändert | KB 07.02.2026 |
+| 28.05.2026 | 01.06.2026 | § 7 Abs. 1, lit. h) | geändert | KB 30.05.2026 |
+| 28.05.2026 | 01.06.2026 | § 7 Abs. 1, lit. m) | geändert | KB 30.05.2026 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -715,10 +717,12 @@ KB 25.04.2018
 | § 2 Abs. 4 | 04.01.2021 | 11.01.2021 | eingefügt | KB 06.01.2021 |
 | § 7 Abs. 1 | 16.12.2019 | 09.01.2020 | geändert | KB 04.01.2020 |
 | § 7 Abs. 1, lit. b) | 05.02.2026 | 11.02.2026 | aufgehoben | KB 07.02.2026 |
+| § 7 Abs. 1, lit. h) | 28.05.2026 | 01.06.2026 | geändert | KB 30.05.2026 |
 | § 7 Abs. 1, lit. j) | 16.12.2019 | 09.01.2020 | geändert | KB 04.01.2020 |
 | § 7 Abs. 1, lit. k) | 16.12.2019 | 09.01.2020 | eingefügt | KB 04.01.2020 |
 | § 7 Abs. 1, lit. l) | 22.09.2020 | 05.10.2020 | geändert | KB 30.09.2020 |
 | § 7 Abs. 1, lit. m) | 22.09.2020 | 05.10.2020 | geändert | KB 30.09.2020 |
+| § 7 Abs. 1, lit. m) | 28.05.2026 | 01.06.2026 | geändert | KB 30.05.2026 |
 | § 7 Abs. 1, lit. n) | 22.11.2024 | 02.12.2024 | geändert | KB: 27.11.2024 |
 | § 7 Abs. 1, lit. o) | 22.11.2024 | 02.12.2024 | eingefügt | KB: 27.11.2024 |
 | § 7 Abs. 4 | 16.12.2019 | 09.01.2020 | geändert | KB 04.01.2020 |
