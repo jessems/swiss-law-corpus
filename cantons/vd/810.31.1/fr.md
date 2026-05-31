@@ -3,14 +3,14 @@ jurisdiction: "VD"
 number: "810.31.1"
 title: "RÈGLEMENT fixant les normes relatives à la comptabilité, au contrôle des comptes et à l'analyse des établissements médico-sociaux, des lits de type C des hôpitaux et des centres de traitement et de réadaptation, reconnus d'intérêt public, ainsi que des homes non médicalisés"
 lang: "fr"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/259582/fr"
+version: "2026-06-01"
+source: "https://www.lexfind.ch/tolv/260558/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18585"
 format: "pdf"
 ---
 
-Entrée en vigueur dès le 01.01.2018 jusqu'au 31.05.2026 (Actuelle)
-Document généré le : 17.03.2026
+Entrée en vigueur dès le 01.06.2026 (Actuelle)
+Document généré le : 01.06.2026
 
 RÈGLEMENT
 810.31.1
@@ -109,48 +109,48 @@ de réadaptation exploitant des lits de type C, ces règles peuvent tenir compte
 invalidité (BLV 831.21)
 [C] Loi du 24.01.2006 d'aide aux personnes recourant à l'action médico-sociale (BLV 850.11)
 
-Art. 3
-
-Autorité compétente
-
-1 Le Service des assurances sociales et de l'hébergement (ci-après : le SASH) est l'autorité d'application
-
-du présent règlement.
-
 2
 
 Modifié par le règlement du 27.06.2018 entré en vigueur le 01.01.2018
 
 2
 
+Art. 3
+
+Autorité compétente 3
+
+1 La Direction Générale de la Cohésion Sociale (ci-après : la DGCS) est l'autorité d'application du présent
+
+règlement.
+
 Chapitre II
 Art. 4
 
 Comptabilité et reporting
 
-Principes et directives comptables
+Principes et directives comptables 3
 
 1 Les établissements et les entités établissent des comptes annuels et remplissent la formule de
 
-reporting à l'intention du SASH.
+reporting à l'intention de la DGCS.
 
 2 Les comptes annuels et la formule de reporting sont établis conformément aux dispositions légales
 
 et aux principes comptables applicables à la forme juridique que revêt l'établissement ou l'entité ainsi
-qu'aux directives comptables édictées par le SASH.
-3 Le SASH fixe annuellement les directives comptables applicables aux établissements et aux entités.
+qu'aux directives comptables édictées par la DGCS.
+3 La DGCS fixe annuellement les directives comptables applicables aux établissements et aux entités.
 
 Art. 5
 
-Plan comptable
+Plan comptable 3
 
-1 Les établissements et les entités sont tenus d'appliquer le plan comptable de référence élaboré par le
+1 Les établissements et les entités sont tenus d'appliquer le plan comptable de référence élaboré par la
 
-SASH.
+DGCS.
 
 Art. 6
 
-Reporting
+Reporting 3
 
 1 La formule de reporting applicable aux établissements et aux entités se compose :
 
@@ -171,13 +171,16 @@ de la déclaration d'intégralité.
 
 les établissements et les entités.
 
-3 Le SASH examine annuellement l'opportunité de modifier la formule de reporting.
+3 La DGCS examine annuellement l'opportunité de modifier la formule de reporting.
 
 Art. 7
 
-Documents remis 1
+Documents remis 1, 3
 
-1 Sur la base de la directive édictée par le SASH, les établissements et les entités doivent lui fournir :
+1 Sur la base de la directive édictée par la DGCS, les établissements et les entités doivent lui fournir:
+
+3
+1
 
 a.
 
@@ -193,26 +196,30 @@ c.
 le rapport écrit de l'organe de révision des comptes annuels, tel que défini par l'article 12 du
 règlement ;
 
-d.
-
-...
-
-2 Le certificat de salaire du directeur, tel que fourni à l'administration cantonale des impôts, est adressé
-
-sous pli séparé au Chef de service du SASH.
-
-1
-
+Modifié par le règlement du 11.03.2026 entré en vigueur le 01.06.2026
 Modifié par le règlement du 26.04.2017 entré en vigueur le 01.07.2017
 
 3
 
+d.
+
+...
+
+e.
+
+les rapports établis par l'organe de révision, au sens de l'article 728b, alinéas 1 et 2 CO ou
+article 729b CO.
+
+2 Le certificat de salaire du directeur, tel que fourni à l'administration cantonale des impôts, est adressé
+
+sous pli séparé au Chef de service de la DGCS.
+
 Art. 8
 
-Délai pour la remise des documents
+Délai pour la remise des documents 3
 
-1 Les documents requis doivent parvenir au SASH au plus tard le 31 mai de chaque année.
-2 En cas de cession d'un établissement en cours d'exercice, l'ancienne direction remet au SASH, une
+1 Les documents requis doivent parvenir à la DGCS au plus tard le 31 mai de chaque année.
+2 En cas de cession d'un établissement en cours d'exercice, l'ancienne direction remet à la DGCS, une
 
 fois les comptes clôturés, un reporting correspondant à la période de fin d'activité.
 
@@ -248,9 +255,11 @@ d'indépendance des experts-réviseurs.
 
 Art. 11
 
-Attributions
+Attributions 3
 
 1 L'organe de révision s'assure chaque année :
+
+3
 
 a.
 
@@ -268,6 +277,10 @@ d.
 
 de la légalité de la gestion ;
 
+Modifié par le règlement du 11.03.2026 entré en vigueur le 01.06.2026
+
+4
+
 e.
 
 du respect des prescriptions légales et réglementaires concernant l'emploi du bénéfice ;
@@ -276,17 +289,15 @@ f.
 
 du respect des prescriptions légales et réglementaires lors de l'élaboration du reporting.
 
-2 Dans le cadre de l'examen de l'affectation conforme des ressources allouées, le SASH peut décider
+2 Dans le cadre de l'examen de l'affectation conforme des ressources allouées, la DGCS peut décider
 
 annuellement de points particuliers de contrôle à examiner par l'organe de révision.
 
-4
-
 Art. 12
 
-Rapport et vérification des comptes
+Rapport et vérification des comptes 3
 
-1 L'organe de révision établit à l'intention du SASH un rapport écrit sur le résultat de ses vérifications.
+1 L'organe de révision établit à l'intention de la DGCS un rapport écrit sur le résultat de ses vérifications.
 
 Le modèle figurant en annexe au présent règlement est applicable.
 2 Ce rapport intègre :
@@ -302,7 +313,7 @@ des indications attestant de l'indépendance de l'organe de révision ;
 
 c.
 
-une recommandation d'approuver les comptes, avec ou sans réserves, ou de les refuser.
+...
 
 3 Le résultat du contrôle mentionné à l'article 11, alinéa 2, du présent règlement fait l'objet d'un rapport
 
@@ -314,27 +325,23 @@ et directives, des statuts ou des conventions, il est tenu de le consigner dans 
 
 5 En cas de non-respect du présent règlement par l'organe de révision, le département, par
 
-l'intermédiaire du SASH, peut refuser le rapport présenté et nommer un organe de révision ad hoc aux
-fins de procéder à une nouvelle révision des comptes, aux frais de l'établissement ou de l'entité
+l'intermédiaire de la DGCS, peut refuser le rapport présenté et nommer un organe de révision ad hoc
+aux fins de procéder à une nouvelle révision des comptes, aux frais de l'établissement ou de l'entité
 concernés.
 
 Art. 13
 
-Durée de fonction de l'organe de révision
+Durée de fonction de l'organe de révision 3
 
-1 Sous réserve des dispositions du droit fédéral, l'organe de révision est élu pour une durée de un à trois
-
-exercices comptables. Son mandat prend fin avec l'approbation des derniers comptes annuels. Il peut
-être reconduit dans ses fonctions, étant précisé que la personne chargée de la révision ne peut exercer
-son mandat plus de six ans de suite.
+1 L'article 730a CO s'applique par analogie à la durée de fonction de l'organe de révision.
 
 Art. 14
 
-Empêchement d'accomplir un mandat
+Empêchement d'accomplir un mandat 3
 
-1 En cas d'impossibilité d'accomplir son mandat ou lorsqu'il prend fin, l'organe de révision
+1 En cas d'impossibilité d'accomplir son mandat ou lorsqu'il prend fin, l'organe de révision informe
 
-informe immédiatement le SASH.
+immédiatement la DGCS.
 
 2 En cas de démission, l'organe de révision en indique les motifs par écrit à l'organe suprême de
 
@@ -342,7 +349,11 @@ l'établissement ou de l'entité ; il transmet une copie de ce courrier au SASH.
 
 3 En cas de révocation de l'organe de révision par l'organe suprême de l'établissement ou de l'entité, ce
 
-dernier en indique les motifs par écrit audit organe et transmet une copie de ce courrier au SASH.
+dernier en indique les motifs par écrit audit organe et transmet une copie de ce courrier à la DGCS.
+
+3
+
+Modifié par le règlement du 11.03.2026 entré en vigueur le 01.06.2026
 
 5
 
@@ -354,9 +365,9 @@ Analyse, contrôle et surveillance des aspects juridiques,
 économiques, comptables et financiers des établissements
 et entités
 
-Portée de l'analyse
+Portée de l'analyse 3
 
-1 Le département, par l'intermédiaire du SASH, peut mener une analyse approfondie de chaque
+1 Le département, par l'intermédiaire de la DGCS, peut mener une analyse approfondie de chaque
 
 établissement et entité. Cette analyse a pour objectif de contrôler le respect des directives, du cadre
 conventionnel et de la législation applicables, ainsi que de déterminer les conditions à respecter par les
@@ -375,9 +386,9 @@ invalidité (BLV 831.21)
 
 Art. 16
 
-Contrôle et surveillance
+Contrôle et surveillance 3
 
-1 Le SASH est habilité à procéder au sein des établissements et des entités à la vérification des
+1 La DGCS est habilitée à procéder au sein des établissements et des entités à la vérification des
 
 données comptables, financières et statistiques.
 
@@ -393,9 +404,9 @@ public (BLV 810.01)
 
 Art. 17
 
-Mise en oeuvre
+Mise en oeuvre 3
 
-1 Le SASH peut émettre des directives de mise en œuvre ; il est habilité à recourir à des appuis
+1 La DGCS peut émettre des directives de mise en œuvre ; elle est habilitée à recourir à des appuis
 
 extérieurs.
 
@@ -408,10 +419,16 @@ Comptabilité analytique
 par les hôpitaux et les établissements médico-sociaux dans l'assurance maladie (OCP) du 3 juillet 2002
 [F] , les établissements et les entités fournissent au SASH leur statistique des prestations et leur
 comptabilité analytique.
+
+3
+
+Modifié par le règlement du 11.03.2026 entré en vigueur le 01.06.2026
+
+6
+
 [F] Ordonnance du 03.07.2002 sur le calcul des coûts et le classement des prestations par les
 
 hôpitaux et les établissements médico-sociaux dans l'assurance-maladie (RS 832.104)
-6
 
 Chapitre V
 Art. 19
@@ -460,90 +477,147 @@ Entrée en vigueur
 
 1 Le département est chargé de l'exécution du présent règlement qui entre en vigueur le 1er juillet 2008.
 
-Annexes
-1. AnnexeRCCMS070508 Rapport Organe de Révision
+Annexes 3
+1. Rapport vérifications au sens de l'art.11
 
 2
+3
 
 Modifié par le règlement du 27.06.2018 entré en vigueur le 01.01.2018
+Modifié par le règlement du 11.03.2026 entré en vigueur le 01.06.2026
 
 7
 
-AnnexeRCCMS070508
-Rapport Organe de
-Révision
+Rapport vérifications au
+sens de l'art.11
 
-ANNEXE AU RÈGLEMENT DU 07 MAI 2008
-Rapport d’audit selon l’article 12 du RCCMS à l’intention du SASH sur les
-vérifications au sens de l’article 11 du RCCMS
-de l’EMS…….
+Rapport de l’auditeur indépendant sur la mission d’assurance visant à obtenir une
+assurance raisonnable *) selon NAS 950
+RAPPORT DE L’AUDITEUR INDÉPENDANT
+A la Direction générale de la cohésion sociale (DGCS)
 
-Conformément au mandat qui nous a été confié et agissant en tant qu’organe de révision,
-nous avons vérifié selon les attributions de l’article 11 du RCCMS la formule de reporting et
-ses annexes ci-jointes pour l’exercice xxxx comprenant……
+Rapport de l’auditeur indépendant sur les vérifications au sens de l’art. 11 du RCCMS de
+[Nom de la société], [lieu]
+Nous avons été mandatés par [le donneur d’ordre] pour vérifier les informations financières
+Classe 1 à 7, Tableaux I à III dans la formule de reporting de [nom de la société] pour l’exercice
+20XX en vue d’obtenir une assurance raisonnable.
+Les informations financières Classe 1 à 7, Tableaux I à III dans la formule de reporting ont été
+établies par le Conseil d’administration1 de [nom de la société] en application du Règlement fixant
+les normes relatives à la comptabilité, au contrôle des comptes et à l'analyse des établissements
+médico-sociaux, des lits de type C des hôpitaux et des centres de traitement et de réadaptation,
+reconnus d'intérêt public, ainsi que des homes non médicalisés (RCCMS). [Nom de la société]
+est soumise au RCCMS de par son activité. Les informations financières Classe 1 à 7, Tableaux
+I à III dans la formule de reporting sont établies afin que l’Etat puisse satisfaire au contrôle de
+l'utilisation des subventions et des aides individuelles ainsi qu'à l'établissement des bases
+économiques de la participation financière des résidents et des frais pris en compte au titre de
+la LVPC[a] et de la LAPRAMS[b].
+[a]
 
-Responsabilité du Conseil de fondation/Organe suprême/Direction
-La responsabilité de l’établissement de la formule de reporting et ses annexes conformément
-aux dispositions légales et règlementaires, de l’intégralité et de l’exactitude des informations
-et de la gestion, incombe à l’organe suprême de l’EMS ……. La direction est responsable de
-l’application des lois et méthodes comptables définies dans la Directive entrée en vigueur le
-1er janvier 2008 1) ainsi que des estimations comptables adéquates.
+Loi du 13.11.2007 sur les prestations complémentaires à l'assurance-vieillesse, survivants et
+invalidité
+[b]
+Loi du 24.01.2006 d'aide aux personnes recourant à l'action médico-sociale.
 
-Responsabilité de l’organe de révision
-Notre responsabilité consiste, sur la base de notre audit, à émettre une opinion sur la
-formule de reporting et ses annexes, leur concordance avec la comptabilité. Nous avons
-effectué notre audit conformément aux Normes d’audit suisses. Ces normes requièrent de
-planifier et réaliser l’audit de telle manière à obtenir une assurance raisonnable que la
-formule de reporting et ses annexes ne contiennent pas d’anomalies significatives.
-Un audit inclut la mise en œuvre de procédures de vérification en vue de recueillir des
-éléments probants concernant les valeurs et les autres informations contenues dans la
-formule de reporting et ses annexes. Le choix des procédures de vérification relève du
-jugement de l’auditeur. Ceci inclut l’évaluation des risques que les comptes annuels puissent
-contenir des anomalies significatives résultant de fraudes ou d’erreurs. Lors de l’évaluation
-de ces risques, l’auditeur prend en compte le système de contrôle interne, pour autant que
-celui-ci soit déterminant pour l’établissement de la formule de reporting et ses annexes, afin
-de définir les procédures de vérification adaptées aux circonstances et non pas dans le but
-d’exprimer une opinion sur l’efficacité de celui-ci. En outre, l’audit comprend une évaluation
-de l’adéquation des méthodes comptables appliquées en conformité avec la Directive, du
-caractère plausible des estimations comptables effectuées ainsi qu’une appréciation de la
-présentation de la formule de reporting et ses annexes dans leur ensemble. La vérification
-de la gestion consiste à constater si les dispositions légales et réglementaires concernant
-l'organisation et l'administration sont respectées. Nous estimons que les éléments probants
-recueillis constituent une base suffisante et adéquate pour former notre opinion d’audit.
+Responsabilité du Conseil d’administration/ de fondation (organe suprême de l’entité)
+Le Conseil d’administration/ de fondation (organe suprême de l’entité) est responsable de
+l’établissement des informations financières Classe 1 à 7, Tableaux I à III dans la formule de
+reporting conformément au RCCMS. Cette responsabilité comprend l’organisation, la mise en
+place et le maintien de contrôles internes adéquats relatifs à l’établissement des informations
+financières Classe 1 à 7, Tableaux I à III dans la formule de reporting afin que celles-ci ne
+contiennent pas d’anomalies significatives intentionnelles ou non.
+Indépendance et gestion de la qualité
+Nous sommes indépendants de [nom de la société], conformément aux Directives sur
+l’indépendance d’EXPERTsuisse, et avons observé les Règles d’organisation et d’éthique
 
-AnnexeRCCMS070508 v2 Rapport Organe de Révision.doc
+1/3
 
-Page 1/2
+professionnelle d’EXPERTsuisse. Ces exigences reposent sur les principes fondamentaux
+d’intégrité, d’objectivité, de compétence professionnelle et de diligence, de confidentialité et de
+comportement professionnel.
+Notre société [OU raison sociale de l’auditeur] applique ISQM-CH 1, qui exige que nous
+concevions, mettions en place et faisions fonctionner un système de gestion de la qualité qui
+comprend des politiques ou des procédures visant au respect des règles d’éthique, des normes
+professionnelles ainsi que des exigences légales et réglementaires applicables.
 
-Opinion d’audit
-Selon notre appréciation, la comptabilité, la formule de reporting et ses annexes, la gestion
-sont conformes à la loi suisse, aux statuts, aux règlements et à la Directive.
+Responsabilité de l’auditeur
+Il nous incombe d’exécuter une mission d’assurance et d’exprimer une conclusion sur les
+informations financières Classe 1 à 7, Tableaux I à III dans la formule de reporting de [nom de
+la société] pour l’exercice 20XX sur la base de notre audit.
+Nous avons effectué notre audit conformément à la Norme d’audit suisse 950 «Missions
+d’assurance autres que les missions d’audit ou de review (examen succinct) d’informations
+financières historiques». Selon cette norme, nous devons planifier et réaliser nos procédures
+d’audit de façon à pouvoir constater avec une assurance raisonnable que les informations
+financières Classe 1 à 7, Tableaux I à III dans la formule de reporting ont été établies en
+conformité avec le RCCMS sur tous les points importants.
+En tenant compte des considérations sur le risque et le caractère significatif, nous avons réalisé
+des procédures d’audit afin de recueillir des éléments probants adéquats et suffisants. Le choix
+des procédures d’audit relève du jugement de l’auditeur.
+Nous avons pour l’essentiel réalisé les travaux suivants:5
+ Abc
+ Xyz
+ etc.
+Nous estimons que les éléments probants recueillis constituent une base suffisante et adéquate
+pour former notre conclusion [avec réserve].
+[Bases pour la conclusion avec réserve]
+[Constatations justifiant une réserve]
+Conclusion [avec réserve]
+Selon notre appréciation, [à l’exception de la/des constatation(s) mentionnée(s) dans le
+paragraphe «Bases pour la conclusion avec réserve»], les informations financières Classe 1 à
+7, Tableaux I à III dans la formule de reporting de [nom de la société] pour l’exercice 20XX ont
+été établie en conformité aux dispositions du RCCMS sur tous les points importants.
 
-Rapport sur d’autres dispositions légales
-Nous attestons que nous remplissons les exigences légales d’agrément conformément à la
-loi sur la surveillance de la révision (LSR) et d’indépendance (art. 69b al. 3 CC en relation
-avec l’art. 728 CO) et qu’il n’existe aucun fait incompatible avec notre indépendance.
-En outre, nous attestons que la proposition relative à l’emploi du bénéfice est conforme à la
-loi suisse, aux statuts et à la Directive et recommandons d’approuver la formule de reporting
-et ses annexes qui vous sont soumises présentant une perte/un bénéfice de CHF ………..
-Le compte perte/bénéfice reporté(e) s’élève à CHF ………. après affectation du résultat. Au
-31 décembre 20.., le montant des fonds propres s’élève à CHF……….
+2/3
 
-Fiduciaire EMS
-[Signature de l’organe de révision]
-[Mention du réviseur responsable, yc l’indication de son agrément]
-[Lieu et date]
-[Adresse de l’organe de révision]
+Limites inhérentes à l’établissement et au contrôle du formule de reporting et l’imitation
+de la transmission et d’utilisation
+En raison des limites inhérentes à toute structure de contrôle interne, il est possible que des
+erreurs ou des irrégularités figurant dans la formule de reporting ne soient pas identifiées. Notre
+mission n’est pas conçue pour détecter toutes les faiblesses du contrôle interne relatif à
+l’élaboration de la formule de reporting, car la mission n’a pas été réalisée de manière continue
+tout au long de la période et les procédures d’audit mises en œuvre ont été effectuées sur la
+base d’échantillons. Notre rapport sert uniquement à répondre au but susmentionné et à informer
+la Direction générale de la cohésion sociale (DGCS) conformément à l’article 12 du RCCMS. Il
+ne saurait être utilisé dans aucun autre but ni remis à aucune autre partie, à l’exception de [le
+donneur d’ordre] / [nom de la société]
+[Signature de l’expert-réviseur agréé4]
+[Date du rapport de l’expert-réviseur agréé]
+[Adresse de l’expert-réviseur agréé]
+Annexe: Les informations financières Classe 1 à 7, Tableaux I à III dans la formule de reporting
 
-Annexes :
-• Formule de reporting et ses annexes au 31 décembre 20…
+__________________________
+*) Ce texte de rapport est un exemple de formulation qui doit être adapté aux situations concrètes
+respectives. Il convient dans tous les cas de respecter les prescriptions aux paragraphes 24-26 de la NAS
+950.
 
-1) Directive règlementant l’information financière, sociale et des activités ainsi que les principes
-comptables et les qualifications et l’indépendance du contrôleur des comptes relatifs à la formule de
-reporting des comptes des EMS, des homes non médicalisés (HNM), des divisions (LITS C) pour
-malades chroniques des hôpitaux et des centres de traitement et de réadaptation (CTR) reconnues
-d’intérêt public
+1
 
-AnnexeRCCMS070508 v2 Rapport Organe de Révision.doc
+Désignation de l’organe responsable (p. ex. conseil d’administration) ou autre partie responsable de
+l’établissement des informations factuelles (p. ex. direction). Si, contrairement à l’exemple, le «Conseil
+d’administration» n’est pas approprié, il convient de le remplacer par la partie en question dans les
+passages correspondants du rapport.
 
-Page 2/2
+2
+
+Contrôle qualité des cabinets réalisant des missions dʼaudit et des reviews des états financiers ainsi
+que dʼautres missions dʼassurance et de services connexes
+
+3
+
+En cas d'application anticipée d'ISQM 1 dans l'entreprise de révision, ce paragraphe se lit comme
+suit:
+Notre société applique l’International Standard on Quality Management 1, qui exige que nous
+concevions, mettions en place et faisions fonctionner un système de gestion de la qualité qui
+comprend des politiques ou des procédures visant au respect des règles d’éthique, des normes
+professionnelles ainsi que des exigences légales et réglementaires applicables.
+
+4
+
+Par sa signature, l’expert-réviseur agréé confirme répondre aux exigences des art. 9, 10, 13 et 14
+RCCMS.
+
+5
+
+Dans un rapport visant à obtenir une assurance raisonnable, il est possible de renoncer à
+l’établissement d’une liste détaillée des travaux effectués.
+
+3/3
