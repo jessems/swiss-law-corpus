@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/815"
 title: "Ordinanza del 22 novembre 2017 sulla mobilitazione per determinati servizi d'appoggio e servizi attivi (OMob)"
 short: "OMob"
 lang: "it"
-version: "2023-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/815/20230101/it/xml/fedlex-data-admin-ch-eli-cc-2017-815-20230101-it-xml-3.xml"
+version: "2026-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/815/20260601/it/xml/fedlex-data-admin-ch-eli-cc-2017-815-20260601-it-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sulla mobilitazione per determinati servizi d’appoggio e servizi 
 
 (OMob)
 
-del 22 novembre 2017 (Stato 1° gennaio 2023)
+del 22 novembre 2017 (Stato 1° giugno 2026)
 
 Il Consiglio federale svizzero,
 
@@ -58,17 +58,9 @@ Il Dipartimento federale dell’ambiente, dei trasporti, dell’energia e delle 
 
 <sup>3</sup> Non sono chiamati in servizio gli Svizzeri all’estero che possiedono la cittadinanza del loro Stato di domicilio e se questo Stato impedisce l’entrata in servizio. Sono fatti salvi gli accordi internazionali.
 
-###### Art. 6 Obbligo di entrare in servizio e dati sull’entrata in servizio
+###### Art. 6[^3] Obbligo di entrare in servizio e dati sull’entrata in servizio
 
-<sup>1</sup> Ogni militare chiamato in servizio è tenuto a entrare in servizio conformemente alla chiamata emanata. Sono fatti salvi le dispense e i congedi rilasciati da un organo competente al riguardo.
-
-<sup>2</sup>
-
-Per i militari di formazioni con obblighi permanenti di prontezza, il libretto di servizio contiene indicazioni concernenti:
-
-- a.[^3] la designazione della formazione nell’ambito di una mobilitazione;
-- b. il luogo d’entrata in servizio;
-- c. il comportamento in occasione dell’entrata in servizio.
+Ogni militare chiamato in servizio è tenuto a entrare in servizio conformemente alla chiamata emanata. Sono fatti salvi le dispense e i congedi rilasciati da un organo competente al riguardo. La chiamata in servizio indica il luogo e il momento dell’entrata in servizio.
 
 ###### Art. 7 Dispensa o congedo dal servizio d’appoggio o dal servizio attivo
 
@@ -154,7 +146,7 @@ Detti compiti comprendono in particolare:
 
 ###### Art. 15 Obblighi delle imprese di trasporto titolari di una concessione
 
-<sup>1</sup> Nel caso di una mobilitazione per il servizio d’appoggio e il servizio attivo, le imprese di trasporto titolari di una concessione sono tenute a trasportare al luogo d’entrata in servizio i militari in uniforme che presentano il libretto di servizio o la chiamata in servizio personale.[^12]
+<sup>1</sup> Nel caso di una mobilitazione per il servizio d’appoggio e il servizio attivo, le imprese di trasporto titolari di una concessione sono tenute a trasportare al luogo d’entrata in servizio i militari in uniforme.[^12]
 
 <sup>2</sup> I costi di trasporto sono a carico della Confederazione.
 
@@ -169,15 +161,15 @@ Detti compiti comprendono in particolare:
 La presente ordinanza entra in vigore il 1° gennaio 2018.
 
 [^1]: RS 510.10
-[^2]: Nuovo testo giusta il n. I dell’O del 23 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 775).
-[^3]: Nuovo testo giusta il n. I dell’O del 23 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 775).
+[^2]: Nuovo testo giusta la cifra I dell’O del 23 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 775).
+[^3]: Nuovo testo giusta l’all. n. 6 dell’O del 1° apr. 2026, in vigore dal 1° giu. 2026 (RU 2026 174).
 [^4]: RS 510.107.0
-[^5]: Nuovo testo giusta il n. I dell’O del 23 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 775).
-[^6]: Nuovo testo giusta il n. I dell’O del 23 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 775).
-[^7]: Nuovo testo giusta il n. I dell’O del 23 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 775).
-[^8]: Nuovo testo giusta il n. I dell’O del 23 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 775).
-[^9]: Nuovo testo giusta il n. I dell’O del 23 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 775).
-[^10]: Nuovo testo giusta il n. I dell’O del 23 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 775).
-[^11]: Nuovo testo giusta il n. I dell’O del 23 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 775).
-[^12]: Nuovo testo giusta il n. I dell’O del 23 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 775).
+[^5]: Nuovo testo giusta la cifra I dell’O del 23 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 775).
+[^6]: Nuovo testo giusta la cifra I dell’O del 23 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 775).
+[^7]: Nuovo testo giusta la cifra I dell’O del 23 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 775).
+[^8]: Nuovo testo giusta la cifra I dell’O del 23 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 775).
+[^9]: Nuovo testo giusta la cifra I dell’O del 23 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 775).
+[^10]: Nuovo testo giusta la cifra I dell’O del 23 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 775).
+[^11]: Nuovo testo giusta la cifra I dell’O del 23 nov. 2022, in vigore dal 1° gen. 2023 (RU 2022 775).
+[^12]: Nuovo testo giusta l’all. n. 6 dell’O del 1° apr. 2026, in vigore dal 1° giu. 2026 (RU 2026 174).
 [^13]: La mod. può essere consultata alla RU 2017 7525.
