@@ -3,526 +3,271 @@ jurisdiction: "VD"
 number: "340.95.3"
 title: "RÈGLEMENT concordataire sur l'exécution des peines sous la forme de la semi-détention"
 lang: "fr"
-version: "2018-01-01"
-source: "https://www.lexfind.ch/tolv/260082/fr"
+version: "2026-06-01"
+source: "https://prestations.vd.ch/pub/blv-publication/actes/consolide/340.95.3?id=32b844b7-da52-4f04-bda1-778b7f863057"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24364"
-format: "pdf"
+format: "portal-html"
 ---
 
-Entrée en vigueur dès le 01.01.2018 jusqu'au 31.05.2026 (Actuelle)
-Document généré le : 01.05.2026
-
 RÈGLEMENT
-340.95.3
-concordataire sur l'exécution des peines sous la forme de la
-semi-détention
+
+concordataire sur l'exécution des peines sous la forme de la semi-détention
+
 (RSD)
+
 du 20 décembre 2017
+
 (LA CONFERENCE LATINE DES CHEFS DES DEPARTEMENTS DE JUSTICE ET POLICE (CLDJP))
-La Conférence latine des autorités cantonales compétentes en matière d'exécution des peines
-et des mesures (la Conférence)
-vu les articles 40, 74, 75, 77b, 96, 372 al.3, 379 et 380 du Code pénal suisse
-du 21 décembre 1937 (CP) [RS 311.0.] [A]
-vu l'ordonnance du 19 septembre 2006 relative au code pénal suisse et au code pénal militaire
-(O-CP-CPM) [RS 311.01.] [B]
-vu les articles 1er, 4 et 14 du concordat du 10 avril 2006 sur l'exécution des peines privatives de
-liberté et des mesures concernant les adultes et les jeunes adultes dans les cantons latins
-(Concordat latin sur la détention pénale des adultes) [C]
-Sur les propositions de la Commission latine de probation, du 8 mars 2017, et de la
-Commission concordataire latine, du 9 mars 2017,
+
+La Conférence latine des autorités cantonales compétentes en matière d'exécution des peines et des mesures (la Conférence)
+
+vu les articles 40, 74, 75, 77b, 96, 372 al.3, 379 et 380 du Code pénal suisse du 21 décembre 1937 (CP) [RS 311.0.][^1]
+
+vu l'ordonnance du 19 septembre 2006 relative au code pénal suisse et au code pénal militaire (O-CP-CPM) [RS 311.01.][^2]
+
+vu les articles 1<sup>er</sup>, 4 et 14 du concordat du 10 avril 2006 sur l'exécution des peines privatives de liberté et des mesures concernant les adultes et les jeunes adultes dans les cantons latins (Concordat latin sur la détention pénale des adultes)[^3]
+
+Sur les propositions de la Commission latine de probation, du 8 mars 2017, et de la Commission concordataire latine, du 9 mars 2017,
+
 arrête
-[A] Code pénal suisse du 21.12.1937, RS 311.0
-[B] Ordonnance du 19.09.2006 relative au code pénal et au code pénal militaire (RS 311.01)
-[C] Concordat du 10.04.2006 sur l'exécution des peines privatives de liberté et des mesures
 
-concernant les adultes et les jeunes adultes dans les cantons latins (BLV 340.93)
+# Chapitre I Principes
 
-Chapitre I
-Art. 1
+###### Art. 1 Types de sanctions
 
-Principes
-Types de sanctions
+<sup>1</sup> Les conditions d'octroi de la semi-détention sont définies par l'article 77b CP[^1] .
 
-1 Les conditions d'octroi de la semi-détention sont définies par l'article 77b CP[A] .
-2 La semi-détention est admissible pour les peines privatives de liberté ainsi que pour les peines
+<sup>2</sup> La semi-détention est admissible pour les peines privatives de liberté ainsi que pour les peines privatives de liberté de substitution pour les amendes et les peines pécuniaires.
 
-privatives de liberté de substitution pour les amendes et les peines pécuniaires.
-[A] Code pénal suisse du 21.12.1937, RS 311.0
+###### Art. 2 Description
 
-1
+<sup>1</sup> Pendant l'exécution de la semi-détention, la personne détenue continue son activité ou son travail à l'extérieur de l'établissement aux conditions fixées par l'établissement.
 
-Art. 2
+<sup>2</sup> Elle passe ses heures de loisirs et de repos dans l'établissement.
 
-Description
+# Chapitre II Conditions d'application
 
-1 Pendant l'exécution de la semi-détention, la personne détenue continue son activité ou son travail à
+###### Art. 3 Conditions temporelles
 
-l'extérieur de l'établissement aux conditions fixées par l'établissement.
-2 Elle passe ses heures de loisirs et de repos dans l'établissement.
+<sup>1</sup> La semi-détention est admissible à condition que la peine prononcée ou la durée totale des peines exécutables simultanément
 
-Chapitre II
-Art. 3
+- a. soit inférieure à 12 mois ; la détention provisoire ou pour des motifs de sûreté n'est pas prise en compte dans le calcul (principe brut) [le principe brut signifie que l'examen des conditions temporelles se fonde sur la durée de la peine prononcée, sans imputation de la détention déjà effectuée.], ou
+- b. soit supérieure à 12 mois mais que, compte tenu de la détention provisoire ou pour des motifs de sûreté, 6 mois au maximum doivent être exécutés (principe net) [Le principe net signifie que l'examen des conditions temporelles se fonde sur la durée de la peine prononcée, avec imputation de la détention déjà effectuée.].
 
-Conditions d'application
+<sup>2</sup> Pour les peines avec sursis partiel, la partie ferme est déterminante.
 
-Conditions temporelles
+###### Art. 4 Solde de peines
 
-1 La semi-détention est admissible à condition que la peine prononcée ou la durée totale des peines
+<sup>1</sup> Si un ou plusieurs soldes de peines doivent être exécutés après révocation de la libération conditionnelle, les éléments suivants sont déterminants pour le calcul de la durée de la peine :
 
-exécutables simultanément
-a.
+- a. le solde de la peine, si le juge n'a pas constitué de peine d'ensemble dans une nouvelle affaire ;
+- b. la peine d'ensemble, si le juge a constitué une peine d'ensemble dans une nouvelle affaire.
 
-soit inférieure à 12 mois ; la détention provisoire ou pour des motifs de sûreté n'est pas prise en
-compte dans le calcul (principe brut) [le principe brut signifie que l'examen des conditions
-temporelles se fonde sur la durée de la peine prononcée, sans imputation de la détention déjà
-effectuée.], ou
+###### Art. 5 Conditions personnelles[^4]
 
-b.
+<sup>1</sup> Les conditions suivantes doivent être remplies pour bénéficier de la semi-détention:
 
-soit supérieure à 12 mois mais que, compte tenu de la détention provisoire ou pour des motifs de
-sûreté, 6 mois au maximum doivent être exécutés (principe net) [Le principe net signifie que
-l'examen des conditions temporelles se fonde sur la durée de la peine prononcée, avec imputation de
-la détention déjà effectuée.].
+- a. une demande de la personne condamnée ;
+- b. pas de crainte qu'elle ne s'enfuie ;
+- c. pas de crainte qu'elle ne commette d'autres infractions ;
+- d. être admis à travailler, à suivre une formation ou à exercer une activité au sens de la lettre f) 2<sup>ème</sup> phrase ci-dessous ;
+- e. ...
+- f. la poursuite de l'activité professionnelle ou d'une formation reconnue avec un taux d'occupation d'au moins 20 heures par semaine. Le travail domestique, le travail éducatif, la participation à un programme d'occupation ou tout autre occupation structurée sont réputés équivalents ;
+- g. des garanties quant au respect des conditions-cadre de la semi-détention et du règlement de l'établissement d'exécution.
 
-2 Pour les peines avec sursis partiel, la partie ferme est déterminante.
+# Chapitre III Procédure
 
-Art. 4
+###### Art. 6 Tâches de l'autorité[^5]
 
-Solde de peines
+<sup>1</sup> L'autorité d'exécution:
 
-1 Si un ou plusieurs soldes de peines doivent être exécutés après révocation de la libération
+- a. informe la personne condamnée des modalités de cette forme d'exécution, en particulier des contrôles prévus à l'art. 11 du présent règlement ;
+- b. impartit à la personne condamnée un délai pour le dépôt d'une demande relative à cette forme particulière d'exécution ;
+- c. examine la demande de la personne condamnée et les pièces jointes ;
+- d. contacte, si nécessaire, toutes les autorités compétentes, notamment en matière de droit des étrangers, en vue de s'assurer de la compatibilité de cette forme d'exécution avec la situation personnelle de la personne condamnée ;
+- e. statue sur la demande et, en cas d'acceptation, fixe le lieu et le début de l'exécution, ainsi que les conditions auxquelles elle est soumise.
 
-conditionnelle, les éléments suivants sont déterminants pour le calcul de la durée de la peine :
-a.
+###### Art. 7 Documents à remettre
 
-le solde de la peine, si le juge n'a pas constitué de peine d'ensemble dans une nouvelle affaire ;
+<sup>1</sup> La personne condamnée doit notamment remettre les documents suivants:
 
-b.
+- a. Travailleur salarié (employé):
 
-la peine d'ensemble, si le juge a constitué une peine d'ensemble dans une nouvelle affaire.
+  Une attestation de l'employeur ou le contrat de travail, avec indication du lieu de travail et des heures de travail, ainsi qu'un décompte de salaire récent ;
 
-Art. 5
+- b. Travailleur indépendant:
 
-Conditions personnelles
+  Un document attestant de l'activité indépendante (p. ex. décompte AVS, attestation d'assurance sociale) avec indication du lieu de travail et des heures de travail ;
 
-1 Les conditions suivantes doivent être remplies pour bénéficier de la semi-détention:
+- c. Personne en formation:
 
-a.
+  Une attestation de formation avec indication du lieu de formation et des heures de cours.
 
-une demande de la personne condamnée ;
+<sup>2</sup> La personne condamnée de nationalité étrangère remet en plus une attestation de son droit de séjour en Suisse, ainsi qu'une attestation de son droit de travailler ou de suivre une formation si cette information ne ressort pas clairement du titre de séjour.
 
-b.
+###### Art. 8 Autre forme d'exécution
 
-pas de crainte qu'elle ne s'enfuie ;
+<sup>1</sup> Si la personne condamnée ne remplit pas les conditions requises pour bénéficier de cette forme particulière d'exécution, l'autorité peut lui accorder un délai pour solliciter une autre forme d'exécution.
 
-c.
+<sup>2</sup> Cette possibilité est exclue en cas d'abus, de non-respect de l'obligation de coopérer et de communiquer, de non-observation des délais, de remise de documents incomplets, ainsi qu'en présence de circonstances qui excluent d'emblée une forme d'exécution alternative.
 
-pas de crainte qu'elle ne commette d'autres infractions ;
+# Chapitre IV Mise en oeuvre
 
-d.
+###### Art. 9 Plan d'exécution
 
-une autorisation de séjour en Suisse et le droit de travailler, de suivre une formation ou d'exercer une
-activité au sens de la lettre f) 2èmephrase ci-dessous ;
+<sup>1</sup> L'établissement d'exécution établit le plan d'exécution d'entente avec la personne condamnée.
 
-e.
+<sup>2</sup> Le plan règle tout particulièrement les heures de sortie et d'entrée en fonction du temps de travail.
 
-pas d'expulsion en vertu des art. 66a et 66abisCP[A] ;
+<sup>3</sup> Par journée de travail, la personne condamnée peut passer 13 heures au maximum hors de l'établissement d'exécution pour les activités suivantes:
 
-f.
+- a. travail, occupation, formation ;
+- b. repas ;
+- c. achats, visites médicales, démarches administratives ;
+- d. participation à des thérapies individuelles ou de groupe à l'extérieur.
 
-la poursuite de l'activité professionnelle ou d'une formation reconnue avec un taux d'occupation d'au
-moins 20 heures par semaine. Le travail domestique, le travail éducatif, la participation à un
-programme d'occupation ou tout autre occupation structurée sont réputés équivalents ;
+<sup>4</sup> La personne condamnée doit passer au moins un jour par semaine dans l'établissement d'exécution.
 
-2
+###### Art. 10 Obligations de la personne condamnée
 
-g.
+<sup>1</sup> Si la personne condamnée constate qu'elle ne pourra pas respecter les conditions fixées, elle doit en faire part sans délai à l'autorité compétente.
 
-des garanties quant au respect des conditions-cadre de la semi-détention et du règlement de
-l'établissement d'exécution.
-[A] Code pénal suisse du 21.12.1937, RS 311.0
+<sup>2</sup> Par ailleurs, elle informe immédiatement l'autorité compétente de toute perte d'emploi, de possibilité de formation ou d'une autre occupation, ainsi que de toute modification dans sa situation personnelle.
 
-Chapitre III
-Art. 6
+###### Art. 11 Contrôles
 
-Procédure
+<sup>1</sup> Durant l'exécution de la semi-détention, l'autorité veille à ce que la personne détenue exécute effectivement son activité.
 
-Tâches de l'autorité
+<sup>2</sup> A ce titre, elle prend toutes les mesures qui lui apparaissent utiles. En particulier, elle peut, en tout temps :
 
-1 L'autorité d'exécution:
+- a. informer l'organisme employant le condamné ou dispensant la formation de ce que ce dernier exécute une peine sous le régime de la semi-détention et lui demander de l'aviser immédiatement de l'absence dudit condamné sur son lieu d'activité ou de formation ;
+- b. se rendre sur le lieu d'activité ou de formation du condamné.
 
-a.
+<sup>3</sup> L'autorité peut déléguer sa compétence à la direction de l'établissement ou à une autre autorité.
 
-informe la personne condamnée des modalités de cette forme d'exécution, en particulier des
-contrôles prévus à l'art. 11 du présent règlement ;
+###### Art. 12 Sorties[^6]
 
-b.
+<sup>1</sup> Les sorties sont régies par le Règlement du 27 mars 2025 concernant les sorties.
 
-impartit à la personne condamnée un délai pour le dépôt d'une demande relative à cette
-forme particulière d'exécution ;
+# Chapitre V Changement des conditions d'admission après octroi de l'autorisation ou pendant l'exécution
 
-c.
+###### Art. 13 Extinction de conditions[^7]
 
-examine la demande de la personne condamnée et les pièces jointes ;
+<sup>1</sup> Si la personne condamnée ne remplit plus les conditions fixées aux art. 3, 4 et 5, il est mis fin à la semi-détention.
 
-d.
+<sup>2</sup> La personne condamnée continue de purger sa peine dans un établissement pénitentiaire ouvert ou fermé.
 
-statue sur la demande et, en cas d'acceptation, fixe le lieu et le début de l'exécution, ainsi que les
-conditions auxquelles elle est soumise.
+<sup>3</sup> Si la personne condamnée perd son travail, sa formation ou son activité, entièrement ou en partie, sans faute de sa part, l'autorité compétente peut ne pas interrompre la semi-détention à condition que la personne condamnée trouve une autre activité appropriée dans les 21 jours et que son accompagnement et sa surveillance soient garantis pendant la période transitoire.
 
-Art. 7
+# Chapitre VI Violation des règles / non-respect du plan d'exécution
 
-Documents à remettre
+###### Art. 14 Avertissement
 
-1 La personne condamnée doit notamment remettre les documents suivants:
+<sup>1</sup> L'autorité dont le condamné dépend peut adresser un avertissement au condamné qui ne respecte pas les conditions inhérentes au régime de la semi-détention ou si, de toute autre manière, il trompe la confiance mise en lui, notamment s'il:
 
-a.
+- a. abuse du temps passé hors de l'établissement d'exécution ;
+- b. ne respecte pas les heures d'entrée et de sortie ;
+- c. possède ou consomme des produits stupéfiants ;
+- d. ne respecte pas une obligation qui lui a été faite (p. ex. de suivre une thérapie, de ne pas boire d'alcool, de respecter le règlement de l'établissement) ;
+- e. refuse de payer l'avance ou la participation aux frais.
 
-Travailleur salarié (employé):
+###### Art. 15 Révocation du régime
 
-Une attestation de l'employeur ou le contrat de travail, avec indication du lieu de travail et des heures de
-travail, ainsi qu'un décompte de salaire récent ;
-b.
+<sup>1</sup> Si, en dépit d'un avertissement formel, le condamné persiste dans son comportement, l'autorité dont il dépend peut révoquer le régime de la semi-détention et ordonner, avec effet immédiat, l'exécution du solde de peine en régime ordinaire.
 
-Travailleur indépendant:
+<sup>2</sup> Dans les cas graves, la révocation peut être ordonnée sans avertissement préalable.
 
-Un document attestant de l'activité indépendante (p. ex. décompte AVS, attestation d'assurance sociale)
-avec indication du lieu de travail et des heures de travail ;
-c.
+###### Art. 16 Suspension provisoire
 
-Personne en formation:
+<sup>1</sup> La direction de l'établissement peut, pour des motifs graves ou à titre de mesure conservatoire, suspendre provisoirement le régime de la semi-détention.
 
-Une attestation de formation avec indication du lieu de formation et des heures de cours.
-2 La personne condamnée de nationalité étrangère remet en plus une attestation de son droit de séjour
+<sup>2</sup> Pendant la période de suspension provisoire, le condamné est soumis au régime ordinaire. Le cas échéant, il peut être transféré dans un autre établissement.
 
-en Suisse, ainsi qu'une attestation de son droit de travailler ou de suivre une formation si cette
-information ne ressort pas clairement du titre de séjour.
+<sup>3</sup> La direction de l'établissement en informe sans délai l'autorité dont le condamné dépend, laquelle doit statuer dans un délai maximal de 10 jours.
 
-Art. 8
+###### Art. 17 Enquête pénale
 
-Autre forme d'exécution
+<sup>1</sup> Si une enquête pénale est ouverte à l'encontre de la personne condamnée, l'exécution de la semi-détention peut être suspendue ou révoquée. La décision est prise par l'autorité de placement.
 
-1 Si la personne condamnée ne remplit pas les conditions requises pour bénéficier de cette
+<sup>2</sup> En cas d'urgence, la décision peut être prise par la direction de l'établissement qui en informe sans délai l'autorité de placement qui doit statuer dans un délai maximal de 10 jours.
 
-forme particulière d'exécution, l'autorité peut lui accorder un délai pour solliciter une autre
-forme d'exécution.
+###### Art. 18 Sanctions disciplinaires
 
-2 Cette possibilité est exclue en cas d'abus, de non-respect de l'obligation de coopérer et de
+<sup>1</sup> Les sanctions disciplinaires sont réservées.
 
-communiquer, de non-observation des délais, de remise de documents incomplets, ainsi qu'en
-présence de circonstances qui excluent d'emblée une forme d'exécution alternative.
-3
+# Chapitre VII Imputation de paiements partiels
 
-Chapitre IV
-Art. 9
+###### Art. 19 Modalités
 
-Mise en oeuvre
+<sup>1</sup> Les paiements d'amendes et de peines pécuniaires sont imputés selon la volonté déclarée de la personne condamnée. A défaut d'une déclaration, l'autorité choisit la solution la plus favorable pour la personne condamnée.
 
-Plan d'exécution
+<sup>2</sup> Une dérogation à cette règle est possible si la prescription est proche. Le cas échéant, l'imputation se fait sur les amendes ou peines pécuniaires qui se prescrivent en premier.
 
-1 L'établissement d'exécution établit le plan d'exécution d'entente avec la personne condamnée.
-2 Le plan règle tout particulièrement les heures de sortie et d'entrée en fonction du temps de travail.
-3 Par journée de travail, la personne condamnée peut passer 13 heures au maximum hors de
+# Chapitre VIII Participation aux frais d'exécution
 
-l'établissement d'exécution pour les activités suivantes:
-a.
+###### Art. 20 Principe
 
-travail, occupation, formation ;
+<sup>1</sup> La personne qui bénéficie de ce régime doit payer une participation aux frais d'exécution de la peine.
 
-b.
+<sup>2</sup> Le montant de cette participation est fixé par la Conférence.
 
-repas ;
+<sup>3</sup> La personne détenue verse des avances dont le montant est fixé par la direction de l'établissement.
 
-c.
+<sup>4</sup> L'autorité compétente peut accorder une exonération partielle de la participation aux frais si la personne condamnée le demande et atteste de sa situation difficile, notamment si l'obligation de participer aux frais l'empêche d'honorer ses devoirs d'entretien et de soutien.
 
-achats, visites médicales, démarches administratives ;
+###### Art. 21 Autres frais
 
-d.
+<sup>1</sup> En règle générale, durant les jours de travail, les personnes détenues prennent leurs repas à l'extérieur, à l'exception du petit déjeuner.
 
-participation à des thérapies individuelles ou de groupe à l'extérieur.
+<sup>2</sup> Les frais de ces repas et ceux de transport depuis l'établissement sont à la charge des personnes détenues.
 
-4 La personne condamnée doit passer au moins un jour par semaine dans l'établissement d'exécution.
+# Chapitre IX Lieux d'exécution
 
-Art. 10
+###### Art. 22 Genre d'établissement
 
-Obligations de la personne condamnée
+<sup>1</sup> La semi-détention est exécutée dans un établissement ouvert ou dans une section ouverte d'un établissement fermé.
 
-1 Si la personne condamnée constate qu'elle ne pourra pas respecter les conditions fixées, elle doit en
+<sup>2</sup> Elle peut être exécutée dans la section spéciale d'un établissement de détention avant jugement, pour autant que l'accompagnement du condamné soit garanti.
 
-faire part sans délai à l'autorité compétente.
+<sup>3</sup> L'établissement peut être géré par un exploitant privé autorisé par la Conférence. Un tel établissement doit garantir la prise en charge complémentaire nécessaire de la personne condamnée, le respect d'un plan d'exécution de la sanction pénale, s'il a été établi et disposer d'un règlement approuvé par l'autorité du lieu du siège dudit établissement.
 
-2 Par ailleurs, elle informe immédiatement l'autorité compétente de toute perte d'emploi, de possibilité
+<sup>4</sup> Des peines de semi-détention peuvent être exécutées par des hommes et des femmes dans le même établissement.
 
-de formation ou d'une autre occupation, ainsi que de toute modification dans sa situation personnelle.
+# Chapitre X Fin de la semi-détention
 
-Art. 11
+###### Art. 23 Renoncement
 
-Contrôles
+<sup>1</sup> La personne détenue peut demander à renoncer à poursuivre le régime de la semi-détention. Dans ce cas, le solde de la peine est exécuté, en principe immédiatement, dans un établissement ouvert ou fermé.
 
-1 Durant l'exécution de la semi-détention, l'autorité veille à ce que la personne détenue exécute
+###### Art. 24 Libération conditionnelle
 
-effectivement son activité.
+<sup>1</sup> Sous réserve de l'art. 43 al. 3 CP[^1] , les règles de la libération conditionnelle (art. 86ss CP) s'appliquent.
 
-2 A ce titre, elle prend toutes les mesures qui lui apparaissent utiles. En particulier, elle peut, en tout
+# Chapitre XI Dispositions finales
 
-temps :
-a.
+###### Art. 25 Cantons non concordataires
 
-informer l'organisme employant le condamné ou dispensant la formation de ce que ce dernier
-exécute une peine sous le régime de la semi-détention et lui demander de l'aviser immédiatement de
-l'absence dudit condamné sur son lieu d'activité ou de formation ;
+<sup>1</sup> Selon les circonstances particulières (notamment motifs de prise en charge, de sécurité, de discipline, de proximité du domicile ou du lieu du travail ou d'effectif des personnes détenues) et pour autant que les dispositions prises ne soient ni contraires au concordat[^3] ni en défaveur d'un canton ou d'un établissement, des placements peuvent être effectués ou acceptés dans des établissements de cantons non concordataires.
 
-b.
+<sup>2</sup> Est réservée la délégation de compétence à une autorité d'un autre canton.
 
-se rendre sur le lieu d'activité ou de formation du condamné.
+###### Art. 26 Abrogation et entrée en vigueur
 
-3 L'autorité peut déléguer sa compétence à la direction de l'établissement ou à une autre autorité.
+<sup>1</sup> Le présent règlement abroge la Décision du 25 septembre 2008 relative à l'exécution des peines sous la forme de la semi-détention.
 
-Art. 12
+<sup>2</sup> La Conférence invite dès lors les gouvernements des cantons de la Suisse latine à adapter par la suite leurs réglementations cantonales relatives à la semi-détention.
 
-Autorisation de sorties
+<sup>3</sup> Le présent règlement entre en vigueur le 1er janvier 2018.
 
-1 La personne détenue peut bénéficier des autorisations de sortie conformément au Règlement
+<sup>4</sup> Il est également applicable aux peines qui ont été prononcées avant son entrée en vigueur, mais dont l'exécution n'a pas encore débuté.
 
-du 31 octobre 2013 concernant l'octroi d'autorisations de sortie aux personnes condamnées adultes et
-jeunes adultes[D] applicable par analogie.
+<sup>5</sup> Il est publié sur le site internet de la Conférence et par chaque canton selon la procédure qui lui est propre.
 
-4
-
-[D] Règlement du 31.10.2013 concernant l'octroi d'autorisations de sortie aux personnes
-
-condamnées adultes et jeunes adultes (BLV 340.93.1)
-
-Chapitre V
-Art. 13
-
-Changement des conditions d'admission après octroi de
-l'autorisation ou pendant l'exécution
-
-Extinction de conditions
-
-1 Si la personne condamnée ne remplit plus les conditions fixées aux art. 3 et 4, il est mis fin à la semi-
-
-détention.
-
-2 La personne condamnée continue de purger sa peine dans un établissement pénitentiaire ouvert ou
-
-fermé.
-
-3 Si la personne condamnée perd son travail, sa formation ou son activité, entièrement ou en partie,
-
-sans faute de sa part, l'autorité compétente peut ne pas interrompre la semi-détention à condition que
-la personne condamnée trouve une autre activité appropriée dans les 21 jours et que son
-accompagnement et sa surveillance soient garantis pendant la période transitoire.
-
-Chapitre VI
-Art. 14
-
-Violation des règles / non-respect du plan d'exécution
-
-Avertissement
-
-1 L'autorité dont le condamné dépend peut adresser un avertissement au condamné qui ne respecte
-
-pas les conditions inhérentes au régime de la semi-détention ou si, de toute autre manière, il trompe la
-confiance mise en lui, notamment s'il:
-a.
-
-abuse du temps passé hors de l'établissement d'exécution ;
-
-b.
-
-ne respecte pas les heures d'entrée et de sortie ;
-
-c.
-
-possède ou consomme des produits stupéfiants ;
-
-d.
-
-ne respecte pas une obligation qui lui a été faite (p. ex. de suivre une thérapie, de ne pas boire
-d'alcool, de respecter le règlement de l'établissement) ;
-
-e.
-
-refuse de payer l'avance ou la participation aux frais.
-
-Art. 15
-
-Révocation du régime
-
-1 Si, en dépit d'un avertissement formel, le condamné persiste dans son comportement, l'autorité dont il
-
-dépend peut révoquer le régime de la semi-détention et ordonner, avec effet immédiat, l'exécution du
-solde de peine en régime ordinaire.
-2 Dans les cas graves, la révocation peut être ordonnée sans avertissement préalable.
-
-Art. 16
-
-Suspension provisoire
-
-1 La direction de l'établissement peut, pour des motifs graves ou à titre de mesure conservatoire,
-
-suspendre provisoirement le régime de la semi-détention.
-
-5
-
-2 Pendant la période de suspension provisoire, le condamné est soumis au régime ordinaire. Le cas
-
-échéant, il peut être transféré dans un autre établissement.
-
-3 La direction de l'établissement en informe sans délai l'autorité dont le condamné dépend, laquelle doit
-
-statuer dans un délai maximal de 10 jours.
-
-Art. 17
-
-Enquête pénale
-
-1 Si une enquête pénale est ouverte à l'encontre de la personne condamnée, l'exécution de la semi-
-
-détention peut être suspendue ou révoquée. La décision est prise par l'autorité de placement.
-
-2 En cas d'urgence, la décision peut être prise par la direction de l'établissement qui en informe sans
-
-délai l'autorité de placement qui doit statuer dans un délai maximal de 10 jours.
-
-Art. 18
-
-Sanctions disciplinaires
-
-1 Les sanctions disciplinaires sont réservées.
-
-Chapitre VII
-Art. 19
-
-Imputation de paiements partiels
-
-Modalités
-
-1 Les paiements d'amendes et de peines pécuniaires sont imputés selon la volonté déclarée de la
-
-personne condamnée. A défaut d'une déclaration, l'autorité choisit la solution la plus favorable pour la
-personne condamnée.
-2 Une dérogation à cette règle est possible si la prescription est proche. Le cas échéant, l'imputation se
-
-fait sur les amendes ou peines pécuniaires qui se prescrivent en premier.
-
-Chapitre VIII
-Art. 20
-
-Participation aux frais d'exécution
-
-Principe
-
-1 La personne qui bénéficie de ce régime doit payer une participation aux frais d'exécution de la peine.
-2 Le montant de cette participation est fixé par la Conférence.
-3 La personne détenue verse des avances dont le montant est fixé par la direction de l'établissement.
-4 L'autorité compétente peut accorder une exonération partielle de la participation aux frais si la
-
-personne condamnée le demande et atteste de sa situation difficile, notamment si l'obligation de
-participer aux frais l'empêche d'honorer ses devoirs d'entretien et de soutien.
-
-Art. 21
-
-Autres frais
-
-1 En règle générale, durant les jours de travail, les personnes détenues prennent leurs repas à
-
-l'extérieur, à l'exception du petit déjeuner.
-
-2 Les frais de ces repas et ceux de transport depuis l'établissement sont à la charge des personnes
-
-détenues.
-
-6
-
-Chapitre IX
-Art. 22
-
-Lieux d'exécution
-
-Genre d'établissement
-
-1 La semi-détention est exécutée dans un établissement ouvert ou dans une section ouverte d'un
-
-établissement fermé.
-
-2 Elle peut être exécutée dans la section spéciale d'un établissement de détention avant jugement, pour
-
-autant que l'accompagnement du condamné soit garanti.
-
-3 L'établissement peut être géré par un exploitant privé autorisé par la Conférence. Un tel établissement
-
-doit garantir la prise en charge complémentaire nécessaire de la personne condamnée, le respect d'un
-plan d'exécution de la sanction pénale, s'il a été établi et disposer d'un règlement approuvé par
-l'autorité du lieu du siège dudit établissement.
-4 Des peines de semi-détention peuvent être exécutées par des hommes et des femmes dans le
-
-même établissement.
-
-Chapitre X
-Art. 23
-
-Fin de la semi-détention
-
-Renoncement
-
-1 La personne détenue peut demander à renoncer à poursuivre le régime de la semi-détention. Dans ce
-
-cas, le solde de la peine est exécuté, en principe immédiatement, dans un établissement ouvert ou
-fermé.
-
-Art. 24
-
-Libération conditionnelle
-
-1 Sous réserve de l'art. 43 al. 3 CP[A] , les règles de la libération conditionnelle (art. 86ss CP)
-
-s'appliquent.
-
-[A] Code pénal suisse du 21.12.1937, RS 311.0
-
-Chapitre XI
-Art. 25
-
-Dispositions finales
-
-Cantons non concordataires
-
-1 Selon les circonstances particulières (notamment motifs de prise en charge, de sécurité, de discipline,
-
-de proximité du domicile ou du lieu du travail ou d'effectif des personnes détenues) et pour autant que
-les dispositions prises ne soient ni contraires au concordat[C] ni en défaveur d'un canton ou d'un
-établissement, des placements peuvent être effectués ou acceptés dans des établissements de
-cantons non concordataires.
-2 Est réservée la délégation de compétence à une autorité d'un autre canton.
-
-[C] Concordat du 10.04.2006 sur l'exécution des peines privatives de liberté et des mesures
-
-concernant les adultes et les jeunes adultes dans les cantons latins (BLV 340.93)
-
-7
-
-Art. 26
-
-Abrogation et entrée en vigueur
-
-1 Le présent règlement abroge la Décision du 25 septembre 2008 relative à l'exécution des peines sous
-
-la forme de la semi-détention.
-
-2 La Conférence invite dès lors les gouvernements des cantons de la Suisse latine à adapter par la suite
-
-leurs réglementations cantonales relatives à la semi-détention.
-3 Le présent règlement entre en vigueur le 1er janvier 2018.
-
-4 Il est également applicable aux peines qui ont été prononcées avant son entrée en vigueur, mais dont
-
-l'exécution n'a pas encore débuté.
-
-5 Il est publié sur le site internet de la Conférence et par chaque canton selon la procédure qui lui est
-
-propre.
-
-8
+[^1]: Code pénal suisse du 21.12.1937, RS 311.0
+[^2]: Ordonnance du 19.09.2006 relative au code pénal et au code pénal militaire (RS 311.01)
+[^3]: Concordat du 10.04.2006 sur l'exécution des peines privatives de liberté et des mesures concernant les adultes et les jeunes adultes dans les cantons latins (BLV 340.93)
+[^4]: Historique: Modif. 1 du 22.04.2026 (Modification Al. 1, d; entrée en vigueur au 01.06.2026; Abrogation Al. 1, e; entrée en vigueur au 01.06.2026)
+[^5]: Historique: Modif. 1 du 22.04.2026 (Modification Al. 1, d; entrée en vigueur au 01.06.2026; Introduction Al. 1, e; entrée en vigueur au 01.06.2026)
+[^6]: Historique: Modif. 1 du 22.04.2026 (Modification tArt; entrée en vigueur au 01.06.2026; Modification Al. 1; entrée en vigueur au 01.06.2026)
+[^7]: Historique: Modif. 1 du 22.04.2026 (Modification Al. 1; entrée en vigueur au 01.06.2026)
+[^8]: Règlement du 31.10.2013 concernant l'octroi d'autorisations de sortie aux personnes condamnées adultes et jeunes adultes (BLV 340.93.1)
