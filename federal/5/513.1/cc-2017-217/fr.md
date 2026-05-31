@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/217"
 title: "Ordonnance de l'Assemblée fédérale du 18 mars 2016 sur l'organisation de l'armée (Organisation de l'armée, OOrgA)"
 short: "OOrgA"
 lang: "fr"
-version: "2023-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/217/20230101/fr/xml/fedlex-data-admin-ch-eli-cc-2017-217-20230101-fr-xml-3.xml"
+version: "2026-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/217/20260601/fr/xml/fedlex-data-admin-ch-eli-cc-2017-217-20260601-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance de l’Assemblée fédérale<br>sur l’organisation de l’armée
 
 (Organisation de l’armée, OOrgA)
 
-du 18 mars 2016 (État le 1<sup>er</sup> janvier 2023)
+du 18 mars 2016 (État le 1<sup>er</sup> juin 2026)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -26,7 +26,7 @@ arrête:
 
 ###### Art. 1 Effectif réglementaire de l’armée
 
-<sup>1</sup> L’armée dispose d’un effectif réglementaire de 100 000 militaires astreints et d’un effectif réel de 140 000 au plus.
+<sup>1</sup> L’armée dispose d’un effectif réglementaire d’au moins 100 000 militaires astreints et d’un effectif réel suffisant pour garantir en tout temps l’effectif réglementaire.[^3]
 
 <sup>2</sup>
 
@@ -46,14 +46,14 @@ La structure de l’armée est la suivante:
 - b.
   le commandement des Opérations, comprenant:
   - 1. le Renseignement militaire,
-  - 2.[^3] les Forces terrestres, y compris les trois brigades mécanisées,
-  - 3.[^4] les quatre divisions territoriales,
+  - 2.[^4] les Forces terrestres, y compris les trois brigades mécanisées,
+  - 3.[^5] les quatre divisions territoriales,
   - 4. le commandement de la Police militaire,
-  - 5.[^5] les Forces aériennes, y compris la brigade d’aviation et la brigade de défense sol-air,
-  - 6.[^6] le centre de compétence SWISSINT,
-  - 7.[^7] le commandement des Forces spéciales;
-- c.[^8] la Base logistique de l’armée, y compris la brigade logistique et le domaine des Affaires sanitaires;
-- c<sup>bis</sup>.[^9] le commandement Cyber, y compris la brigade d’aide au commandement;
+  - 5.[^6] les Forces aériennes, y compris la brigade d’aviation et la brigade de défense sol-air,
+  - 6.[^7] le centre de compétence SWISSINT,
+  - 7.[^8] le commandement des Forces spéciales;
+- c.[^9] la Base logistique de l’armée, y compris la brigade logistique et le domaine des Affaires sanitaires;
+- c<sup>bis</sup>.[^10] le commandement Cyber, y compris la brigade d’aide au commandement;
 - d.
   le commandement de l’Instruction, comprenant:
   - 1. la Formation supérieure des cadres,
@@ -90,27 +90,28 @@ Le Conseil fédéral introduit par étape la nouvelle réglementation de l’arm
 - b. les changements d’incorporations et les nouvelles incorporations nécessaires dans le cadre de la transition;
 - c. la structure de l’armée.
 
-###### Art. 6a[^10] Disposition transitoire relative à la modification du 18 mars 2022
+###### Art. 6a[^11] Disposition transitoire relative à la modification du 18 mars 2022
 
 Le Conseil fédéral met en place le commandement Cyber dans un délai de deux ans à compter de l’entrée en vigueur de la modification du 18 mars 2022.
 
 ###### Art. 7 Abrogation d’un autre acte
 
-L’organisation de l’armée du 4 octobre 2002[^11] est abrogée.
+L’organisation de l’armée du 4 octobre 2002[^12] est abrogée.
 
 ###### Art. 8 Entrée en vigueur
 
-La présente ordonnance entre en vigueur en même temps que la modification du 18 mars 2016[^12] de la loi du 3 février 1995 sur l’armée.
+La présente ordonnance entre en vigueur en même temps que la modification du 18 mars 2016[^13] de la loi du 3 février 1995 sur l’armée.
 
 [^1]: RS 510.10
 [^2]: FF 2014 6693
-[^3]: Nouvelle teneur selon le ch. I de l’O de l’Ass. féd. du 18 mars 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 718; FF 2021 2198).
+[^3]: Nouvelle teneur selon le ch. I de l’O de l’Ass. féd. du 19 déc. 2025, en vigueur depuis le 1er juin 2026 (RO 2026 166; FF 2025 960).
 [^4]: Nouvelle teneur selon le ch. I de l’O de l’Ass. féd. du 18 mars 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 718; FF 2021 2198).
 [^5]: Nouvelle teneur selon le ch. I de l’O de l’Ass. féd. du 18 mars 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 718; FF 2021 2198).
 [^6]: Nouvelle teneur selon le ch. I de l’O de l’Ass. féd. du 18 mars 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 718; FF 2021 2198).
-[^7]: Introduit par le ch. I de l’O de l’Ass. féd. du 18 mars 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 718; FF 2021 2198).
-[^8]: Nouvelle teneur selon le ch. I de l’O de l’Ass. féd. du 18 mars 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 718; FF 2021 2198).
-[^9]: Introduite par le ch. I de l’O de l’Ass. féd. du 18 mars 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 718; FF 2021 2198).
-[^10]: Introduit par le ch. I de l’O de l’Ass. féd. du 18 mars 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 718; FF 2021 2198).
-[^11]: [RO 2003 4027; 2004 5047 ch. III; 2007 2971; 2009 3131 ch. III, 6921 ch. I 6]
-[^12]: RO 2017 2297. Entre en vigueur le 1er janvier 2018.
+[^7]: Nouvelle teneur selon le ch. I de l’O de l’Ass. féd. du 18 mars 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 718; FF 2021 2198).
+[^8]: Introduit par le ch. I de l’O de l’Ass. féd. du 18 mars 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 718; FF 2021 2198).
+[^9]: Nouvelle teneur selon le ch. I de l’O de l’Ass. féd. du 18 mars 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 718; FF 2021 2198).
+[^10]: Introduite par le ch. I de l’O de l’Ass. féd. du 18 mars 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 718; FF 2021 2198).
+[^11]: Introduit par le ch. I de l’O de l’Ass. féd. du 18 mars 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 718; FF 2021 2198).
+[^12]: [RO 2003 4027; 2004 5047 ch. III; 2007 2971; 2009 3131 ch. III, 6921 ch. I 6]
+[^13]: RO 2017 2297. Entre en vigueur le 1er janvier 2018.
