@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1997/2972_2972_2972"
 title: "Ordinanza del 12 novembre 1997 relativa alla tassa d'incentivazione sui composti organici volatili (OCOV)"
 short: "OCOV"
 lang: "it"
-version: "2024-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2972_2972_2972/20240101/it/xml/fedlex-data-admin-ch-eli-cc-1997-2972_2972_2972-20240101-it-xml-6.xml"
+version: "2026-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1997/2972_2972_2972/20260601/it/xml/fedlex-data-admin-ch-eli-cc-1997-2972_2972_2972-20260601-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>relativa alla tassa d’incentivazione sui composti <br>organici vo
 
 (OCOV)
 
-del 12 novembre 1997 (Stato 1° gennaio 2024)
+del 12 novembre 1997 (Stato 1° giugno 2026)
 
 Il Consiglio federale svizzero,
 
@@ -283,7 +283,12 @@ Il termine di prescrizione si interrompe:
 
 <sup>1</sup> I diritti alla restituzione, salvo che non siano in relazione con l’esportazione, devono essere fatti valere entro sei mesi dalla fine dell’anno d’esercizio. Su domanda motivata fatta pervenire entro tale scadenza, l’UDSC può prorogare il termine di inoltro di 30 giorni.[^39]
 
-<sup>2</sup> Il diritto alla restituzione decade in ogni caso dopo due anni a contare dal momento in cui è sorto il motivo della restituzione.
+<sup>2</sup>
+
+I diritti alla restituzione decadono se non sono fatti valere:
+
+- a. entro due anni a contare dal momento in cui è sorto il motivo della restituzione;
+- b. in caso di controllo a posteriori, entro 60 giorni a contare dal passaggio in giudicato della decisione di riscossione posticipata, se tale termine è successivo a quello di cui alla lettera a.[^40]
 
 ###### Art. 20 Domanda di restituzione
 
@@ -302,20 +307,20 @@ Nella domanda riguardante COV esportati devono figurare:
 - b. i rapporti di fabbricazione, campioni nell’imballaggio originale o altri documenti necessari per stabilire le quantità di COV esportati;
 - c. su richiesta della Direzione generale delle dogane, altre indicazioni necessarie per il calcolo dell’importo da restituire.
 
-# Sezione 7: Acquisto di COV temporaneamente non gravati dalla tassa<br>(procedura di impegno volontario)[^40]
+# Sezione 7: Acquisto di COV temporaneamente non gravati dalla tassa<br>(procedura di impegno volontario)[^41]
 
-###### Art. 21[^41] Autorizzazione
+###### Art. 21[^42] Autorizzazione
 
 <sup>1</sup>
 
-L’UDSC può accordare un’autorizzazione per l’acquisto di COV temporaneamente non gravati dalla tassa alle persone che per almeno 25 t di COV all’anno si impegnano:[^42]
+L’UDSC può accordare un’autorizzazione per l’acquisto di COV temporaneamente non gravati dalla tassa alle persone che per almeno 25 t di COV all’anno si impegnano:[^43]
 
 - a. a utilizzarle o trattarle in modo che non possano pervenire nell’ambiente;
 - b. a esportarle;
-- c.[^43] a trasformarle in miscele o oggetti nei quali il tenore di COV è al massimo del 3 per cento (% massa); oppure
-- d.[^44] a trasformarle in miscele o oggetti che non figurano nell’elenco dei prodotti.[^45]
+- c.[^44] a trasformarle in miscele o oggetti nei quali il tenore di COV è al massimo del 3 per cento (% massa); oppure
+- d.[^45] a trasformarle in miscele o oggetti che non figurano nell’elenco dei prodotti.[^46]
 
-<sup>1</sup> *<sup>a</sup>* …[^46]
+<sup>1</sup> *<sup>a</sup>* …[^47]
 
 <sup>1bis</sup>
 
@@ -323,13 +328,13 @@ Esso può concedere detta autorizzazione anche alle persone che utilizzano una s
 
 - a. la quota di questa sostanza costituisce almeno il 55 per cento del loro consumo totale di COV;
 - b. utilizzano annualmente almeno una tonnellata di tale sostanza; e
-- c. attraverso la trasformazione chimica indotta dalla procedura di utilizzazione, l’emissione di tale sostanza nell’ambiente raggiunge in media il 2 per cento al massimo.[^47]
+- c. attraverso la trasformazione chimica indotta dalla procedura di utilizzazione, l’emissione di tale sostanza nell’ambiente raggiunge in media il 2 per cento al massimo.[^48]
 
-<sup>2</sup> L’autorizzazione può essere accordata anche a persone che esercitano un commercio all’ingrosso di COV e provano di avere in media almeno 10 t di COV quali scorte di magazzino o un fatturato minimo annuo di 25 t di COV.[^48]
+<sup>2</sup> L’autorizzazione può essere accordata anche a persone che esercitano un commercio all’ingrosso di COV e provano di avere in media almeno 10 t di COV quali scorte di magazzino o un fatturato minimo annuo di 25 t di COV.[^49]
 
 <sup>3</sup> La dichiarazione di impegno volontario o la prova relativa alle scorte devono essere depositate presso la Direzione generale delle dogane.
 
-<sup>4</sup> La Direzione generale delle dogane tiene un registro pubblico delle persone che possiedono un’autorizzazione per l’acquisto di COV temporaneamente non gravati dalla tassa.[^49]
+<sup>4</sup> La Direzione generale delle dogane tiene un registro pubblico delle persone che possiedono un’autorizzazione per l’acquisto di COV temporaneamente non gravati dalla tassa.[^50]
 
 ###### Art. 22 Conteggio
 
@@ -337,25 +342,25 @@ Esso può concedere detta autorizzazione anche alle persone che utilizzano una s
 
 <sup>2</sup> La tassa sui COV impiegati in modo che non siano esenti deve essere pagata posticipatamente.
 
-<sup>3</sup> …[^50]
+<sup>3</sup> …[^51]
 
-<sup>4</sup> I documenti relativi alla procedura per l’acquisto di COV temporaneamente non gravati dalla tassa devono essere conservati per cinque anni a contare dall’inoltro del bilancio dei COV.[^51]
+<sup>4</sup> I documenti relativi alla procedura per l’acquisto di COV temporaneamente non gravati dalla tassa devono essere conservati per cinque anni a contare dall’inoltro del bilancio dei COV.[^52]
 
-###### Art. 22a[^52] Rettifica della dichiarazione doganale
+###### Art. 22a[^53] Rettifica della dichiarazione doganale
 
-La persona soggetta all’obbligo di dichiarazione che richiede una nuova imposizione doganale conformemente all’articolo 34 capoverso 3 della legge del 18 marzo 2005[^53] sulle dogane deve provare che, al momento della dichiarazione doganale originaria, vi era già un’autorizzazione per l’acquisto di COV temporaneamente non gravati dalla tassa.
+La persona soggetta all’obbligo di dichiarazione che richiede una nuova imposizione doganale conformemente all’articolo 34 capoverso 3 della legge del 18 marzo 2005[^54] sulle dogane deve provare che, al momento della dichiarazione doganale originaria, vi era già un’autorizzazione per l’acquisto di COV temporaneamente non gravati dalla tassa.
 
-###### Art. 22b[^54] Presentazione di un bilancio dei COV incompleto
+###### Art. 22b[^55] Presentazione di un bilancio dei COV incompleto
 
-<sup>1</sup> …[^55]
+<sup>1</sup> …[^56]
 
-<sup>2</sup> Se un bilancio dei COV è presentato in maniera incompleta o oltre il termine di inoltro, l’UDSC stabilisce una proroga per la presentazione di un bilancio debitamente stilato.[^56]
+<sup>2</sup> Se un bilancio dei COV è presentato in maniera incompleta o oltre il termine di inoltro, l’UDSC stabilisce una proroga per la presentazione di un bilancio debitamente stilato.[^57]
 
 <sup>3</sup> Per le tasse che secondo l’articolo 22 capoverso 2 sono da pagare posticipatamente sulla base del bilancio presentato oltre il termine di scadenza è dovuto un interesse di mora. Tale interesse è dovuto a decorrere dalla scadenza del termine di consegna conformemente all’articolo 22 capoverso 1.
 
 <sup>4</sup> Se il periodo di proroga secondo il capoverso 2 trascorre inutilizzato, la Direzione generale delle dogane stabilisce la tassa da pagare posticipatamente in base a una valutazione coscienziosa e in considerazione delle uscite degli anni precedenti gravate dalla tassa.
 
-###### Art. 22c[^57] Sospensione
+###### Art. 22c[^58] Sospensione
 
 <sup>1</sup>
 
@@ -374,9 +379,9 @@ Il pagamento appare a rischio in particolare se:
 
 # Sezione 8: Distribuzione del prodotto della tassa
 
-###### Art. 23[^58] Principio
+###### Art. 23[^59] Principio
 
-<sup>1</sup> Gli assicuratori distribuiscono il prodotto della tassa alla popolazione, su incarico e sotto la vigilanza dell’UFAM, al netto dei costi di esecuzione.[^59]
+<sup>1</sup> Gli assicuratori distribuiscono il prodotto della tassa alla popolazione, su incarico e sotto la vigilanza dell’UFAM, al netto dei costi di esecuzione.[^60]
 
 <sup>2</sup> La distribuzione avviene due anni dopo (anno di distribuzione) in base al prodotto annuo dell’anno di riscossione.
 
@@ -386,8 +391,8 @@ Il pagamento appare a rischio in particolare se:
 
 Per assicuratori si intendono:
 
-- a. gli assicuratori dell’assicurazione malattie obbligatoria secondo la legge federale del 18 marzo 1994[^60] sull’assicurazione malattie (LAMal);
-- b. l’assicurazione militare secondo la legge federale del 19 giugno 1992[^61] sull’assicurazione militare (LAM).
+- a. gli assicuratori dell’assicurazione malattie obbligatoria secondo la legge federale del 18 marzo 1994[^61] sull’assicurazione malattie (LAMal);
+- b. l’assicurazione militare secondo la legge federale del 19 giugno 1992[^62] sull’assicurazione militare (LAM).
 
 <sup>5</sup>
 
@@ -396,11 +401,11 @@ Gli assicuratori distribuiscono il prodotto annuo in importi uguali a tutte le p
 - a. sono assoggettate all’obbligo d’assicurazione secondo la LAMal o secondo l’articolo 2 capoverso 1 o 2 LAM; e
 - b. sono domiciliate o dimorano abitualmente in Svizzera.
 
-<sup>6</sup> Alle persone assicurate soltanto temporaneamente presso un assicuratore durante l’anno di distribuzione, gli importi sono distribuiti proporzionalmente a questo lasso di tempo.[^62]
+<sup>6</sup> Alle persone assicurate soltanto temporaneamente presso un assicuratore durante l’anno di distribuzione, gli importi sono distribuiti proporzionalmente a questo lasso di tempo.[^63]
 
-<sup>7</sup> Gli assicuratori detraggono gli importi dai premi degli assicurati esigibili nell’anno di distribuzione.[^63]
+<sup>7</sup> Gli assicuratori detraggono gli importi dai premi degli assicurati esigibili nell’anno di distribuzione.[^64]
 
-###### Art. 23a[^64] Versamento agli assicuratori
+###### Art. 23a[^65] Versamento agli assicuratori
 
 <sup>1</sup> Il prodotto annuo è versato agli assicuratori, in rapporto alla loro quota, entro il 30 giugno dell’anno di distribuzione.
 
@@ -408,7 +413,7 @@ Gli assicuratori distribuiscono il prodotto annuo in importi uguali a tutte le p
 
 <sup>3</sup> La differenza tra la quota versata e la somma degli importi effettivi distribuiti è compensata l’anno seguente.
 
-###### Art. 23b[^65] Organizzazione
+###### Art. 23b[^66] Organizzazione
 
 <sup>1</sup>
 
@@ -417,11 +422,11 @@ Ogni assicuratore comunica all’Ufficio federale della sanità pubblica, entro 
 - a. il numero di persone da esso assicurate che il 1° gennaio dell’anno di distribuzione soddisfacevano i presupposti di cui all’articolo 23 capoverso 5;
 - b. la somma degli importi effettivi distribuiti l’anno precedente.
 
-<sup>2</sup> Gli assicuratori informano le persone assicurate sull’ammontare dell’importo da distribuire in occasione della comunicazione dei nuovi premi per l’anno di distribuzione. Essi devono inoltre far pervenire alle persone assicurate un promemoria redatto dall’UFAM sulle modalità di esecuzione della ridistribuzione.[^66]
+<sup>2</sup> Gli assicuratori informano le persone assicurate sull’ammontare dell’importo da distribuire in occasione della comunicazione dei nuovi premi per l’anno di distribuzione. Essi devono inoltre far pervenire alle persone assicurate un promemoria redatto dall’UFAM sulle modalità di esecuzione della ridistribuzione.[^67]
 
-###### Art. 23c[^67] Indennizzo degli assicuratori
+###### Art. 23c[^68] Indennizzo degli assicuratori
 
-L’indennizzo degli assicuratori è disciplinato dall’articolo 123 dell’ordinanza del 30 novembre 2012[^68] sul CO<sub>2</sub>.
+L’indennizzo degli assicuratori è disciplinato dall’articolo 123 dell’ordinanza del 30 novembre 2012[^69] sul CO<sub>2</sub>.
 
 # Sezione 9: Disposizioni finali
 
@@ -433,11 +438,15 @@ Le persone che fabbricano COV devono annunciarsi alla Direzione generale delle d
 
 <sup>1</sup> La presente ordinanza entra in vigore il 1° gennaio 1998.
 
-<sup>2</sup> La tassa d’incentivazione sui composti organici volatili viene riscossa per la prima volta il 1° gennaio 2000.[^69]
+<sup>2</sup> La tassa d’incentivazione sui composti organici volatili viene riscossa per la prima volta il 1° gennaio 2000.[^70]
 
-# Disposizione transitoria del 27 luglio 2012[^70]
+# Disposizione transitoria del 27 luglio 2012[^71]
 
 La domanda di approvazione del piano di provvedimenti ai fini di un’esenzione dalla tassa nel 2013 deve essere presentata entro il 30 aprile 2013.
+
+# Disposizione transitoria della modifica del 22 aprile 2026[^72]
+
+In caso di decisioni di riscossione posticipata passate in giudicato dopo il 1° dicembre 2025, il termine per far valere diritti alla restituzione secondo l’articolo 19 capoverso 2 lettera b decorre a partire dall’entrata in vigore della modifica del 22 aprile 2026.
 
 Allegato 1
 
@@ -447,9 +456,9 @@ Allegato 1
 
 ## 1 Sostanze
 
-| N. di tariffa<sup>[^71]</sup> | Sostanze | N.-CAS |
+| N. di tariffa<sup>[^73]</sup> | Sostanze | N.-CAS |
 |---|---|---|
-| ex[^72] 2915.3900 | acetato di benzile | 140-11-4 |
+| ex[^74] 2915.3900 | acetato di benzile | 140-11-4 |
 | 2915.3300 | acetato di n-butile | 123-86-4 |
 | ex 2915.3900 | **acetato di 2-n-butossietile** | 112-07-2 |
 | 2915.3100 | acetato di etile | 141-78-6 |
@@ -533,7 +542,7 @@ Allegato 1
 
 ## 2 Gruppi di sostanze
 
-| N. di tariffa[^73] | Gruppi di sostanze | N.-CAS |
+| N. di tariffa[^75] | Gruppi di sostanze | N.-CAS |
 |---|---|---|
 | ex 2909.4990 | butossipropanolo (miscele di isomeri) | diversi |
 | 2710.1291 | etere di petrolio nonché benzina e sue frazioni (principalmente miscele d’idrocarburi non aromatici) | diversi |
@@ -552,7 +561,7 @@ Allegato 2
 
 # Elenco dei prodotti (composti organici volatili, COV, soggetti alla tassa)
 
-| N. di tariffa<sup>[^74]</sup> | Prodotto(i)/Gruppo(i) di prodotti |
+| N. di tariffa<sup>[^76]</sup> | Prodotto(i)/Gruppo(i) di prodotti |
 |---|---|
 | ex 2207. | Alcole etilico non denaturato con titolo alcolometrico volumico di 80 % vol o più; alcole etilico e acquaviti, denaturati, di qualsiasi titolo; non atti al consumo come bevande o generi voluttuari |
 | 1000 | – alcole etilico non denaturato con titolo alcolometrico volumico di 80 % vol o più |
@@ -983,76 +992,78 @@ Su richiesta i requisiti secondo il presente allegato possono essere sostituiti 
 <sup>3</sup> Prima di emanare o adeguare le direttive, consulta i rami economici interessati e i Cantoni.
 
 [^1]: RS 814.01
-[^2]: Nuovo testo giusta il n. I dell’O del 27 giu. 2012, in vigore dal 1° gen. 2013 (RU 2012 3785).
-[^3]: Abrogata dal n. I dell’O del 23 feb. 2022, con effetto dal 1° gen. 2023 (RU 2022 160).
-[^4]: Nuovo testo giusta il n. I dell’O del 23 feb. 2022, in vigore dal 1° gen. 2023 (RU 2022 160).
-[^5]: Nuovo testo giusta il n. I dell’O del 23 feb. 2022, in vigore dal 1° gen. 2023 (RU 2022 160).
-[^6]: Nuovo testo giusta il n. I dell’O del 23 feb. 2022, in vigore dal 1° gen. 2023 (RU 2022 160).
-[^7]: Nuovo testo giusta il n. I dell’O dell’11 mag. 2011, in vigore dal 1° gen. 2012 (RU 2011 1951).
-[^8]: Nuova espr. giusta il n. I dell’O del 27 giu. 2012, in vigore dal 1° gen. 2013 (RU 2012 3785). Di detta mod. é tenuto conto in tutto il presente testo.
-[^9]: Nuovo testo giusta il n. I dell’O del 27 giu. 2012, in vigore dal 1° gen. 2013 (RU 2012 3785).
-[^10]: Nuovo testo giusta il n. I dell’O del 14 dic. 1998, in vigore dal 1° gen. 1999 (RU 1999 604).
-[^11]: Nuovo testo giusta il n. I dell’O del 2 apr. 2008, in vigore dal 1° gen. 2009 (RU 2008 1765).
-[^12]: Nuovo testo giusta il n. I dell’O del 23 feb. 2022, in vigore dal 1° gen. 2023 (RU 2022 160).
-[^13]: Abrogato dal n. I dell’O del 23 feb. 2022, con effetto dal 1° gen. 2023 (RU 2022 160).
-[^14]: Nuovo testo giusta il n. I dell’O del 27 giu. 2012, in vigore dal 1° gen. 2013 (RU 2012 3785).
+[^2]: Nuovo testo giusta la cifra I dell’O del 27 giu. 2012, in vigore dal 1° gen. 2013 (RU 2012 3785).
+[^3]: Abrogata dalla cifra I dell’O del 23 feb. 2022, con effetto dal 1° gen. 2023 (RU 2022 160).
+[^4]: Nuovo testo giusta la cifra I dell’O del 23 feb. 2022, in vigore dal 1° gen. 2023 (RU 2022 160).
+[^5]: Nuovo testo giusta la cifra I dell’O del 23 feb. 2022, in vigore dal 1° gen. 2023 (RU 2022 160).
+[^6]: Nuovo testo giusta la cifra I dell’O del 23 feb. 2022, in vigore dal 1° gen. 2023 (RU 2022 160).
+[^7]: Nuovo testo giusta la cifra I dell’O dell’11 mag. 2011, in vigore dal 1° gen. 2012 (RU 2011 1951).
+[^8]: Nuova espr. giusta la cifra I dell’O del 27 giu. 2012, in vigore dal 1° gen. 2013 (RU 2012 3785). Di detta mod. é tenuto conto in tutto il presente testo.
+[^9]: Nuovo testo giusta la cifra I dell’O del 27 giu. 2012, in vigore dal 1° gen. 2013 (RU 2012 3785).
+[^10]: Nuovo testo giusta la cifra I dell’O del 14 dic. 1998, in vigore dal 1° gen. 1999 (RU 1999 604).
+[^11]: Nuovo testo giusta la cifra I dell’O del 2 apr. 2008, in vigore dal 1° gen. 2009 (RU 2008 1765).
+[^12]: Nuovo testo giusta la cifra I dell’O del 23 feb. 2022, in vigore dal 1° gen. 2023 (RU 2022 160).
+[^13]: Abrogato dalla cifra I dell’O del 23 feb. 2022, con effetto dal 1° gen. 2023 (RU 2022 160).
+[^14]: Nuovo testo giusta la cifra I dell’O del 27 giu. 2012, in vigore dal 1° gen. 2013 (RU 2012 3785).
 [^15]: RS 814.318.142.1
-[^16]: Introdotto dal n. I dell’O del 27 giu. 2012, in vigore dal 1° gen. 2013 (RU 2012 3785).
-[^17]: Nuovo testo giusta il n. I dell’O del 23 feb. 2022, in vigore dal 1° gen. 2023 (RU 2022 160).
-[^18]: Nuovo testo giusta il n. I dell’O del 23 feb. 2022, in vigore dal 1° gen. 2023 (RU 2022 160). La correzione del 25 nov. 2022 della lett. e concerne soltanto il testo francesehttps://www.fedlex.admin.ch/eli/oc/2022/680/it (RU 2022 714).
-[^19]: Abrogato dal n. I dell’O del 23 feb. 2022, con effetto dal 1° gen. 2023 (RU 2022 160).
-[^20]: Introdotto dal n. I dell’O del 27 giu. 2012, in vigore dal 1° gen. 2013 (RU 2012 3785).
-[^21]: Introdotto dal n. I dell’O del 27 giu. 2012 (RU 2012 3785). Nuovo testo giusta il n. I dell’O del 23 feb. 2022, in vigore dal 1° gen. 2023 (RU 2022 160).
-[^22]: Introdotti dal n. I dell’O del 27 giu. 2012 (RU 2012 3785). Abrogati dal n. I dell’O del 23 feb. 2022, con effeto dal 1° gen. 2023 (RU 2022 160).
-[^23]: Introdotto dal n. I dell’O del 27 giu. 2012, in vigore dal 1° gen. 2013 (RU 2012 3785).
-[^24]: Nuovo testo giusta il n. I dell’O del 23 feb. 2022, in vigore dal 1° gen. 2023 (RU 2022 160).
-[^25]: Abrogato dal n. I dell’O del 23 feb. 2022, con effetto dal 1° gen. 2023 (RU 2022 160).
-[^26]: Introdotto dal n. I dell’O del 27 giu. 2012, in vigore dal 1° gen. 2013 (RU 2012 3785).
-[^27]: Nuovo testo giusta il n. I dell’O del 23 feb. 2022, in vigore dal 1° gen. 2023 (RU 2022 160).
-[^28]: Nuovo testo giusta il n. I dell’O del 23 feb. 2022, in vigore dal 1° gen. 2023 (RU 2022 160).
-[^29]: Introdotto dal n. I dell’O del 25 ott. 2017 (RU 2017 5953). Abrogato dal n. I dell’O del 23 feb. 2022, con effeto dal 1° gen. 2023 (RU 2022 160).
-[^30]: Introdotto dal n. I dell’O del 25 ott. 2017 (RU 2017 5953). Nuovo testo giusta il n. I dell’O del 23 feb. 2022, in vigore dal 1° gen. 2023 (RU 2022 160).
-[^31]: Introdotto dal n. I dell’O del 23 feb. 2022, in vigore dal 1° gen. 2023 (RU 2022 160).
-[^32]: Nuovo testo giusta il n. I dell’O del 14 dic. 1998, in vigore dal 1° gen. 1999 (RU 1999 604).
-[^33]: Nuovo testo giusta il n. I dell’O del 23 feb. 2022, in vigore dal 1° gen. 2023 (RU 2022 160).
-[^34]: Nuovo testo giusta il n. I dell’O del 27 giu. 2012, in vigore dal 1° gen. 2013 (RU 2012 3785).
-[^35]: Introdotto dal n. I dell’O del 14 dic. 1998, in vigore dal 1° gen. 1999 (RU 1999 604).
-[^36]: Nuovo testo giusta il n. I dell’O del 2 apr. 2008, in vigore dal 1° gen. 2009 (RU 2008 1765).
-[^37]: Introdotto dal n. I dell’O del 2 apr. 2008, in vigore dal 1° gen. 2009 (RU 2008 1765).
-[^38]: Nuovo testo giusta il n. I dell’O del 2 apr. 2008, in vigore dal 1° gen. 2009 (RU 2008 1765).
-[^39]: Nuovo testo giusta il n. I dell’O del 23 feb. 2022, in vigore dal 1° gen. 2023 (RU 2022 160).
-[^40]: Nuovo testo giusta il n. I dell’O del 14 dic. 1998, in vigore dal 1° gen. 1999 (RU 1999 604).
-[^41]: Nuovo testo giusta il n. I dell’O del 14 dic. 1998, in vigore dal 1° gen. 1999 (RU 1999 604).
-[^42]: Nuovo testo giusta il n. I dell’O del 23 feb. 2022, in vigore dal 1° gen. 2023 (RU 2022 160).
-[^43]: Introdotta dal n. I dell’O del 23 feb. 2022, in vigore dal 1° gen. 2023 (RU 2022 160).
-[^44]: Introdotta dal n. I dell’O del 23 feb. 2022, in vigore dal 1° gen. 2023 (RU 2022 160).
-[^45]: Nuovo testo giusta il n. I dell’O del 26 giu. 2002, in vigore dal 1° dic. 2002 (RU 2002 3117).
-[^46]: Introdotto dal n. I dell’O del 4 dic. 2000 (RU 2000 3049). Abrogato dal n. I dell’O del 27 giu. 2012, con effetto dal 1° gen. 2013 (RU 2012 3785).
-[^47]: Introdotto dal n. I dell’O del 27 giu. 2012, in vigore dal 1° gen. 2013 (RU 2012 3785).
-[^48]: Nuovo testo giusta il n. I dell’O del 23 feb. 2022, in vigore dal 1° gen. 2023 (RU 2022 160).
-[^49]: Introdotto dal n. I dell’O del 27 giu. 2012, in vigore dal 1° gen. 2013 (RU 2012 3785).
-[^50]: Abrogato dal n. I dell’O del 2 apr. 2008, con effetto dal 1° giu. 2008 (RU 2008 1765).
-[^51]: Nuovo testo giusta il n. I dell’O del 14 dic. 1998, in vigore dal 1° gen. 1999 (RU 1999 604).
-[^52]: Introdotto dell’all. 4 n. 43 dell’O del 1° nov. 2006 sulle dogane, in vigore dal 1° mag. 2007 (RU 2007 1469).
-[^53]: RS 631.0
-[^54]: Introdotto dal n. I dell’O del 2 apr. 2008, in vigore dal 1° giu. 2008 (RU 2008 1765).
-[^55]: Abrogato dal n. I dell’O del 23 feb. 2022, con effeto dal 1° gen. 2023 (RU 2022 160).
-[^56]: Nuovo testo giusta il n. I dell’O del 23 feb. 2022, in vigore dal 1° gen. 2023 (RU 2022 160).
-[^57]: Introdotto dal n. I dell’O del 23 feb. 2022, in vigore dal 1° gen. 2023 (RU 2022 160).
-[^58]: Nuovo testo giusta il n. I dell’O dell’11 mag. 2011, in vigore, ad eccezione del cpv. 7 primo periodo, dal 1° gen. 2012 (RU 2011 1951).
-[^59]: Nuovo testo giusta il n. I dell’O del 23 feb. 2022, in vigore dal 1° gen. 2023 (RU 2022 160).
-[^60]: RS 832.10
-[^61]: RS 833.1
-[^62]: Nuovo testo giusta l’art. 137 dell’O del 30 nov. 2012 sulla riduzione delle emissioni di CO2, in vigore dal 1° gen. 2013 (RU 2012 7005).
+[^16]: Introdotto dalla cifra I dell’O del 27 giu. 2012, in vigore dal 1° gen. 2013 ( RU 2012 3785).
+[^17]: Nuovo testo giusta la cifra I dell’O del 23 feb. 2022, in vigore dal 1° gen. 2023 (RU 2022 160).
+[^18]: Nuovo testo giusta la cifra I dell’O del 23 feb. 2022, in vigore dal 1° gen. 2023 (RU 2022 160). La correzione del 25 nov. 2022 della lett. e concerne soltanto il testo francesehttps://www.fedlex.admin.ch/eli/oc/2022/680/it (RU 2022 714).
+[^19]: Abrogato dalla cifra I dell’O del 23 feb. 2022, con effetto dal 1° gen. 2023 (RU 2022 160).
+[^20]: Introdotto dalla cifra I dell’O del 27 giu. 2012, in vigore dal 1° gen. 2013 (RU 2012 3785).
+[^21]: Introdotto dalla cifra I dell’O del 27 giu. 2012 (RU 2012 3785). Nuovo testo giusta la cifra I dell’O del 23 feb. 2022, in vigore dal 1° gen. 2023 (RU 2022 160).
+[^22]: Introdotti dalla cifra I dell’O del 27 giu. 2012 (RU 2012 3785). Abrogati dalla cifra I dell’O del 23 feb. 2022, con effeto dal 1° gen. 2023 (RU 2022 160).
+[^23]: Introdotto dalla cifra I dell’O del 27 giu. 2012, in vigore dal 1° gen. 2013 (RU 2012 3785).
+[^24]: Nuovo testo giusta la cifra I dell’O del 23 feb. 2022, in vigore dal 1° gen. 2023 (RU 2022 160).
+[^25]: Abrogato dalla cifra I dell’O del 23 feb. 2022, con effetto dal 1° gen. 2023 (RU 2022 160).
+[^26]: Introdotto dalla cifra I dell’O del 27 giu. 2012, in vigore dal 1° gen. 2013 (RU 2012 3785).
+[^27]: Nuovo testo giusta la cifra I dell’O del 23 feb. 2022, in vigore dal 1° gen. 2023 (RU 2022 160).
+[^28]: Nuovo testo giusta la cifra I dell’O del 23 feb. 2022, in vigore dal 1° gen. 2023 (RU 2022 160).
+[^29]: Introdotto dalla cifra I dell’O del 25 ott. 2017 (RU 2017 5953). Abrogato dalla cifra I dell’O del 23 feb. 2022, con effeto dal 1° gen. 2023 (RU 2022 160).
+[^30]: Introdotto dalla cifra I dell’O del 25 ott. 2017 (RU 2017 5953). Nuovo testo giusta la cifra I dell’O del 23 feb. 2022, in vigore dal 1° gen. 2023 (RU 2022 160).
+[^31]: Introdotto dalla cifra I dell’O del 23 feb. 2022, in vigore dal 1° gen. 2023 (RU 2022 160).
+[^32]: Nuovo testo giusta la cifra I dell’O del 14 dic. 1998, in vigore dal 1° gen. 1999 (RU 1999 604).
+[^33]: Nuovo testo giusta la cifra I dell’O del 23 feb. 2022, in vigore dal 1° gen. 2023 (RU 2022 160).
+[^34]: Nuovo testo giusta la cifra I dell’O del 27 giu. 2012, in vigore dal 1° gen. 2013 (RU 2012 3785).
+[^35]: Introdotto dalla cifra I dell’O del 14 dic. 1998, in vigore dal 1° gen. 1999 (RU 1999 604).
+[^36]: Nuovo testo giusta la cifra I dell’O del 2 apr. 2008, in vigore dal 1° gen. 2009 (RU 2008 1765).
+[^37]: Introdotto dalla cifra I dell’O del 2 apr. 2008, in vigore dal 1° gen. 2009 (RU 2008 1765).
+[^38]: Nuovo testo giusta la cifra I dell’O del 2 apr. 2008, in vigore dal 1° gen. 2009 (RU 2008 1765).
+[^39]: Nuovo testo giusta la cifra I dell’O del 23 feb. 2022, in vigore dal 1° gen. 2023 (RU 2022 160).
+[^40]: Nuovo testo giusta la cifra I dell’O del 22 apr. 2026, in vigore dal 1° giu. 2026 (RU 2026 201). Vedi anche la disp. trans. della mod. del 22 apr. 2016 alla fine del presente testo.
+[^41]: Nuovo testo giusta la cifra I dell’O del 14 dic. 1998, in vigore dal 1° gen. 1999 (RU 1999 604).
+[^42]: Nuovo testo giusta la cifra I dell’O del 14 dic. 1998, in vigore dal 1° gen. 1999 (RU 1999 604).
+[^43]: Nuovo testo giusta la cifra I dell’O del 23 feb. 2022, in vigore dal 1° gen. 2023 (RU 2022 160).
+[^44]: Introdotta dalla cifra I dell’O del 23 feb. 2022, in vigore dal 1° gen. 2023 (RU 2022 160).
+[^45]: Introdotta dalla cifra I dell’O del 23 feb. 2022, in vigore dal 1° gen. 2023 (RU 2022 160).
+[^46]: Nuovo testo giusta la cifra I dell’O del 26 giu. 2002, in vigore dal 1° dic. 2002 (RU 2002 3117).
+[^47]: Introdotto dalla cifra I dell’O del 4 dic. 2000 (RU 2000 3049). Abrogato dalla cifra I dell’O del 27 giu. 2012, con effetto dal 1° gen. 2013 (RU 2012 3785).
+[^48]: Introdotto dalla cifra I dell’O del 27 giu. 2012, in vigore dal 1° gen. 2013 (RU 2012 3785).
+[^49]: Nuovo testo giusta la cifra I dell’O del 23 feb. 2022, in vigore dal 1° gen. 2023 (RU 2022 160).
+[^50]: Introdotto dalla cifra I dell’O del 27 giu. 2012, in vigore dal 1° gen. 2013 (RU 2012 3785).
+[^51]: Abrogato dalla cifra I dell’O del 2 apr. 2008, con effetto dal 1° giu. 2008 (RU 2008 1765).
+[^52]: Nuovo testo giusta la cifra I dell’O del 14 dic. 1998, in vigore dal 1° gen. 1999 (RU 1999 604).
+[^53]: Introdotto dell’all. 4 n. 43 dell’O del 1° nov. 2006 sulle dogane, in vigore dal 1° mag. 2007 (RU 2007 1469).
+[^54]: RS 631.0
+[^55]: Introdotto dalla cifra I dell’O del 2 apr. 2008, in vigore dal 1° giu. 2008 (RU 2008 1765).
+[^56]: Abrogato dalla cifra I dell’O del 23 feb. 2022, con effeto dal 1° gen. 2023 (RU 2022 160).
+[^57]: Nuovo testo giusta la cifra I dell’O del 23 feb. 2022, in vigore dal 1° gen. 2023 (RU 2022 160).
+[^58]: Introdotto dalla cifra I dell’O del 23 feb. 2022, in vigore dal 1° gen. 2023 (RU 2022 160).
+[^59]: Nuovo testo giusta la cifra I dell’O dell’11 mag. 2011, in vigore, ad eccezione del cpv. 7 primo periodo, dal 1° gen. 2012 (RU 2011 1951).
+[^60]: Nuovo testo giusta la cifra I dell’O del 23 feb. 2022, in vigore dal 1° gen. 2023 (RU 2022 160).
+[^61]: RS 832.10
+[^62]: RS 833.1
 [^63]: Nuovo testo giusta l’art. 137 dell’O del 30 nov. 2012 sulla riduzione delle emissioni di CO2, in vigore dal 1° gen. 2013 (RU 2012 7005).
-[^64]: Introdotto dall’art. 137 dell’O del 30 nov. 2012 sulla riduzione delle emissioni di CO2, in vigore dal 1° gen. 2013 (RU 2012 7005).
-[^65]: Originario art. 23a. Introdotto dal n. I dell’O dell’11 mag. 2011, in vigore dal 1° gen. 2012 (RU 2011 1951).
-[^66]: Nuovo testo giusta il n. III 2 dell’O del 4 mag. 2022, in vigore dal 1° giu. 2022 (RU 2022 311).
-[^67]: Originario 23b. Introdotto dal n. I dell’O dell’11 mag. 2011 (RU 2011 1951). Nuovo testo giusta l’art. 137 dell’O del 30 nov. 2012 sulla riduzione delle emissioni di CO2, in vigore dal 1° gen. 2013 (RU 2012 7005).
-[^68]: RS 641.711
-[^69]: Nuovo testo giusta il n. I dell’O del 14 dic. 1998, in vigore dal 1° gen. 1999 (RU 1999 604).
-[^70]: RU 2012 3785
-[^71]: RS 632.10, Allegato
-[^72]: «ex» sta qui per «a» e significa che solo le sostanze esplicitamente menzionate e corrispondenti al numero di tariffa indicato sono soggette alla tassa sui COV.
+[^64]: Nuovo testo giusta l’art. 137 dell’O del 30 nov. 2012 sulla riduzione delle emissioni di CO2, in vigore dal 1° gen. 2013 (RU 2012 7005).
+[^65]: Introdotto dall’art. 137 dell’O del 30 nov. 2012 sulla riduzione delle emissioni di CO2, in vigore dal 1° gen. 2013 (RU 2012 7005).
+[^66]: Originario art. 23a. Introdotto dalla cifra I dell’O dell’11 mag. 2011, in vigore dal 1° gen. 2012 (RU 2011 1951).
+[^67]: Nuovo testo giusta la cifra III 2 dell’O del 4 mag. 2022, in vigore dal 1° giu. 2022 (RU 2022 311).
+[^68]: Originario 23b. Introdotto dalla cifra I dell’O dell’11 mag. 2011 (RU 2011 1951). Nuovo testo giusta l’art. 137 dell’O del 30 nov. 2012 sulla riduzione delle emissioni di CO2, in vigore dal 1° gen. 2013 (RU 2012 7005).
+[^69]: RS 641.711
+[^70]: Nuovo testo giusta la cifra I dell’O del 14 dic. 1998, in vigore dal 1° gen. 1999 (RU 1999 604).
+[^71]: RU 2012 3785
+[^72]: RU 2026 201
 [^73]: RS 632.10, Allegato
-[^74]: RS 632.10,Allegato
+[^74]: «ex» sta qui per «a» e significa che solo le sostanze esplicitamente menzionate e corrispondenti al numero di tariffa indicato sono soggette alla tassa sui COV.
+[^75]: RS 632.10, Allegato
+[^76]: RS 632.10,Allegato
