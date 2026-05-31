@@ -3,8 +3,8 @@ jurisdiction: "NE"
 number: "701.02"
 title: "Règlement d'exécution de la loi cantonale sur l'aménagement du territoire"
 lang: "fr"
-version: "2023-05-10"
-source: "https://www.lexfind.ch/tolv/260096/fr"
+version: "2026-06-01"
+source: "https://www.lexfind.ch/tolv/260946/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10728"
 format: "pdf"
 ---
@@ -19,7 +19,7 @@ d'exécution de la loi cantonale sur l'aménagement du
 territoire (RELCAT)
 
 Etat au
-10 mai 2023
+1er juin 2026
 
 Le Conseil d'Etat de la République et Canton de Neuchâtel,
 vu la loi cantonale sur l'aménagement du territoire (LCAT), du 2 octobre 19911);
@@ -592,9 +592,18 @@ Section 4: Types d'habitation
 Bâtiments
 d’habitation
 
-Art. 4239) Les bâtiments d’habitation peuvent être de deux types:
+Art. 4239)
+
+Les bâtiments d’habitation peuvent être de deux types:
+
+1
+
 - bâtiments jusqu’à trois logements;
 - bâtiments de plus de trois logements.
+2
+
+Les locaux de service peuvent être communs à plusieurs logements ou à tous
+types d’habitations.
 Art. 43 à 4540)
 
 Section 5: Hauteur des bâtiments (art. 59, al. 2, let. c LCAT)41)
@@ -643,12 +652,12 @@ bouches d'aération ainsi que des armoires techniques d'ascenseurs dépassant
 le plan supérieur du plancher fini de 2,50 mètres au plus et de 1,20 mètre au
 plus pour les panneaux solaires.
 (annexe 2 de l’AIHC, figure(s) 5.2)
-Hauteur totale
 
 39)
 
-Teneur selon A du 14 décembre 2016 (FO 2016 N° 50)
-Abrogés par A du 14 décembre 2016 (FO 2016 N° 50)
+Teneur selon A du 14 décembre 2016 (FO 2016 N° 50) et A du 18 mai 2026 (FO 2026 N° 21)
+avec effet au 1er juin 2026
+40) Abrogés par A du 14 décembre 2016 (FO 2016 N° 50)
 41) Teneur selon A du 14 décembre 2016 (FO 2016 N° 50)
 42) Teneur selon A du 14 décembre 2016 (FO 2016 N° 50)
 43) Abrogé par A du 14 décembre 2016 (FO 2016 N° 50)
@@ -656,11 +665,12 @@ Abrogés par A du 14 décembre 2016 (FO 2016 N° 50)
 avec effet immédiat
 45) Teneur selon A du 14 décembre 2016 (FO 2016 N° 50) et A du 10 mai 2023 (FO 2023 N° 19)
 avec effet immédiat
-40)
 
 9
 
 701.02
+Hauteur totale
+
 Art. 5046) 1La hauteur totale est la plus grande hauteur entre le point le plus
 haut de la charpente du toit ou de la dalle pour un toit plat, mesurée à l’aplomb
 du terrain de référence.
@@ -859,12 +869,57 @@ est fixée par les communes dans le plan d'aménagement.
 
 Les dispositions de la loi sur les routes et voies publiques (LRVP), du 21 août
 184961) sont réservées.
+Quartiers durables
+
+Art. 52h62) 1Les quartiers durables comprennent une surface de référence
+énergétique, conformément aux normes de la Société suisse des ingénieurs et
+architectes (SIA), d’au minimum 3'000 m2.
+Ils doivent comprendre de l’habitation et des activités; les bâtiments d’habitation
+sont constitués de plus de trois logements.
+2
+
+Ils disposent d’une desserte minimale en transports publics de niveau C dans
+l’espace urbain et de niveau D dans les autres types d’espaces selon le plan
+directeur cantonal.
+3
+
+4
+
+Ils doivent répondre aux exigences du Standard de Construction Durable
+Suisse (SNBS, de l’allemand, Standard Nachhaltiges Bauen Schweiz).
+La certification provisoire du SNBS doit porter sur l’ensemble des bâtiments du
+quartier comptabilisés dans la surface de référence énergétique et faire partie
+du dossier mis à l’enquête publique ou de celui soumis à préavis du
+département.
+5
+
+57)
+
+Introduit par A du 14 décembre 2016 (FO 2016 N° 50)
+Introduit par A du 14 décembre 2016 (FO 2016 N° 50)
+59) Introduit par A du 14 décembre 2016 (FO 2016 N° 50)
+60) Introduit par A du 14 décembre 2016 (FO 2016 N° 50)
+61) RSN 735.10
+62) Introduit par A du 18 mai 2026 (FO 2026 N° 21) avec effet au 1er juin 2026
+58)
+
+12
+
+701.02
+La certification définitive du SNBS doit être obtenue lors de l’achèvement du
+projet.
+6
+
+7
+
+Si la certification définitive du SNBS ne peut être obtenue, le gain engendré par
+l’octroi du bonus doit être restitué.
 
 CHAPITRE 4
-Constructions et installations hors de la zone à bâtir62)
+Constructions et installations hors de la zone à bâtir63)
 Procédure
 
-Art. 5363) 1Toute demande motivée pour les constructions ou les installations
+Art. 5364) 1Toute demande motivée pour les constructions ou les installations
 hors de la zone à bâtir est adressée au Conseil communal en même temps que
 la demande de sanction préalable ou définitive.
 2
@@ -881,20 +936,6 @@ Décisions
 Art. 55 Les décisions du département prises en application des articles 62 et
 63 LCAT sont notifiées conformément aux règles de la coordination.
 
-57)
-
-Introduit par A du 14 décembre 2016 (FO 2016 N° 50)
-Introduit par A du 14 décembre 2016 (FO 2016 N° 50)
-59) Introduit par A du 14 décembre 2016 (FO 2016 N° 50)
-60) Introduit par A du 14 décembre 2016 (FO 2016 N° 50)
-61) RSN 735.10
-62) Teneur selon A du 6 mai 2019 (FO 2019 N° 19) avec effet au 1er mai 2019
-63) Teneur selon A du 6 mai 2019 (FO 2019 N° 19) avec effet au 1 er mai 2019
-58)
-
-12
-
-701.02
 Procédure
 simplifiée
 
@@ -907,12 +948,12 @@ officiels
 Art. 57 Le service établit les formulaires officiels nécessaires et les tient à la
 disposition des intéressés.
 
-CHAPITRE 4A64)
+CHAPITRE 4A65)
 Gestion des surfaces d’assolement
 Compte de
 compensation
 
-Art. 57a65) 1Les SDA provenant des réductions de la zone à bâtir et de la zone
+Art. 57a66) 1Les SDA provenant des réductions de la zone à bâtir et de la zone
 d’utilisation différée effectuées dans le cadre de la mise en œuvre du plan
 directeur cantonal sont attribuées à un compte de compensation des SDA.
 Les SDA consommées lors de la révision des plans d’affectation des zones
@@ -929,10 +970,22 @@ l’attribution de nouvelles surfaces équivalentes aux SDA.
 Temporalité de la
 compensation
 
-Art. 57b66) 1Les SDA consommées pour la création des pôles de
+Art. 57b67) 1Les SDA consommées pour la création des pôles de
 développement économique cantonaux, des pôles de gare, des pôles mixtes et
 des pôles de logement sont compensées de manière comptable par le compte
 de compensation des SDA.
+63)
+
+Teneur selon A du 6 mai 2019 (FO 2019 N° 19) avec effet au 1 er mai 2019
+Teneur selon A du 6 mai 2019 (FO 2019 N° 19) avec effet au 1 er mai 2019
+65) Introduit par A du 21 octobre 2020 (FO 2020 N° 43) avec effet au 1er novembre 2020
+66) Introduit par A du 21 octobre 2020 (FO 2020 N° 43) avec effet au 1 er novembre 2020
+67) Introduit par A du 21 octobre 2020 (FO 2020 N° 43) avec effet au 1 er novembre 2020
+64)
+
+13
+
+701.02
 Les SDA consommées hors des cas prévus à l’alinéa 1 sont compensées dans
 le cadre d’une procédure coordonnée avec la procédure d’affectation des SDA
 à la zone à bâtir.
@@ -941,7 +994,7 @@ le cadre d’une procédure coordonnée avec la procédure d’affectation des S
 Compensation
 régionale
 
-Art. 57c67) Les compensations de SDA pour la création des pôles de
+Art. 57c68) Les compensations de SDA pour la création des pôles de
 développement économique régionaux et des zones à bâtir hors secteurs
 stratégiques s’effectuent prioritairement par régions telles que délimitées par les
 plans directeurs régionaux.
@@ -958,19 +1011,7 @@ de sanction préalable ou définitive.
 
 Les dispositions du règlement d'exécution de la loi sur les constructions
 relatives à la coordination sont applicables.
-
-64)
-
-Introduit par A du 21 octobre 2020 (FO 2020 N° 43) avec effet au 1er novembre 2020
-Introduit par A du 21 octobre 2020 (FO 2020 N° 43) avec effet au 1er novembre 2020
-66) Introduit par A du 21 octobre 2020 (FO 2020 N° 43) avec effet au 1 er novembre 2020
-67) Introduit par A du 21 octobre 2020 (FO 2020 N° 43) avec effet au 1 er novembre 2020
-65)
-
-13
-
-701.02
-Art. 5968)
+Art. 5969)
 
 Section 2: Plans d'alignement cantonaux
 Procédure
@@ -982,13 +1023,13 @@ de sanction préalable ou définitive.
 
 Les dispositions du règlement d'exécution de la loi sur les constructions
 relatives à la coordination sont applicables.
-Art. 6169)
+Art. 6170)
 
 CHAPITRE 6
-Dérogation à l’espace réservé aux eaux70)
+Dérogation à l’espace réservé aux eaux71)
 Procédure
 
-Art. 6271) 1La demande de dérogation à l’espace réservé aux eaux, écrite et
+Art. 6272) 1La demande de dérogation à l’espace réservé aux eaux, écrite et
 motivée, est adressée au Conseil communal en même temps que la demande
 de sanction préalable ou définitive.
 2
@@ -996,6 +1037,18 @@ de sanction préalable ou définitive.
 Les dispositions du règlement d'exécution de la loi sur les constructions
 relatives à la coordination sont applicables.
 
+68)
+
+Introduit par A du 21 octobre 2020 (FO 2020 N° 43) avec effet au 1er novembre 2020
+Abrogé par A du 6 mai 2019 (FO 2019 N° 19) avec effet au 1 er mai 2019
+70) Abrogé par A du 6 mai 2019 (FO 2019 N° 19) avec effet au 1 er mai 2019
+71) Teneur selon A du 6 mai 2019 (FO 2019 N° 19) avec effet au 1 er mai 2019
+72) Teneur selon A du 6 mai 2019 (FO 2019 N° 19) avec effet au 1 er mai 2019
+69)
+
+14
+
+701.02
 CHAPITRE 7
 Echelle des plans
 Plans cadastraux
@@ -1008,27 +1061,13 @@ Les plans de quartier et de lotissement sont établis en règle générale à l'
 1:500.
 
 CHAPITRE 8
-Zone réservée72)
+Zone réservée73)
 Zone réservée
 
-Art. 6473) La création d'une zone réservée au sens de l'article 57 LCAT suit la
+Art. 6474) La création d'une zone réservée au sens de l'article 57 LCAT suit la
 procédure relative aux plans communaux d’affectation des zones.
-Art. 6574)
+Art. 6575)
 
-68)
-
-Abrogé par A du 6 mai 2019 (FO 2019 N° 19) avec effet au 1 er mai 2019
-Abrogé par A du 6 mai 2019 (FO 2019 N° 19) avec effet au 1 er mai 2019
-70) Teneur selon A du 6 mai 2019 (FO 2019 N° 19) avec effet au 1 er mai 2019
-71) Teneur selon A du 6 mai 2019 (FO 2019 N° 19) avec effet au 1 er mai 2019
-72) Teneur selon A du 6 mai 2019 (FO 2019 N° 19) avec effet au 1 er mai 2019
-73) Teneur selon A du 6 mai 2019 (FO 2019 N° 19) avec effet au 1 er mai 2019
-74) Abrogé par A du 6 mai 2019 (FO 2019 N° 19) avec effet au 1 er mai 2019
-69)
-
-14
-
-701.02
 CHAPITRE 9
 Plans de quartier
 Répartition des
@@ -1037,7 +1076,7 @@ et de modification
 des plans de
 quartier
 
-Art. 6675) 1Lorsqu'une commune élabore un plan de quartier, les frais
+Art. 6676) 1Lorsqu'une commune élabore un plan de quartier, les frais
 d'élaboration à partager entre les propriétaires le sont en fonction du plus grand
 volume bâtissable selon le plan de quartier.
 
@@ -1061,7 +1100,7 @@ Lorsque la perception de la participation aux frais est différée, un intérêt
 moratoire dont le taux est fixé par le règlement d'exécution de la loi sur les
 contributions directes, du 30 novembre 1965, est dû.
 
-Concours de projet Art. 67a76)
+Concours de projet Art. 67a77)
 
 1
 
@@ -1079,6 +1118,18 @@ Avant la publication du concours, il sera soumis à l'approbation du Conseil
 communal et au préavis du département; en cas d'approbation, le Conseil
 communal déclare renoncer provisoirement à l'élaboration d'un plan de quartier
 sous réserve de l'alinéa 5 du présent article.
+73)
+
+Teneur selon A du 6 mai 2019 (FO 2019 N° 19) avec effet au 1 er mai 2019
+Teneur selon A du 6 mai 2019 (FO 2019 N° 19) avec effet au 1 er mai 2019
+75) Abrogé par A du 6 mai 2019 (FO 2019 N° 19) avec effet au 1 er mai 2019
+76) Teneur selon A du 6 mai 2019 (FO 2019 N° 19) avec effet au 1 er mai 2019
+77) Introduit par A du 14 décembre 2016 (FO 2016 N° 50) avec effet au 1er janvier 2017
+74)
+
+15
+
+701.02
 4
 
 Lors de la mise à l'enquête publique de la demande de permis de construire, il
@@ -1101,15 +1152,6 @@ c) pour l'acquisition des terrains ou d'autres droits immobiliers nécessaires �
 l'exécution des projets, y compris la valeur vénale des surfaces appartenant
 déjà à la commune;
 d) pour les intérêts du crédit de construction;
-75)
-76)
-
-Teneur selon A du 6 mai 2019 (FO 2019 N° 19) avec effet au 1 er mai 2019
-Introduit par A du 14 décembre 2016 (FO 2016 N° 50) avec effet au 1er janvier 2017
-
-15
-
-701.02
 e) pour les constructions proprement dites sur le domaine public, tels que
 routes, trottoirs, éclairage public, canalisations, clôtures.
 2
@@ -1123,13 +1165,13 @@ Intérêt moratoire
 Equipement de la
 zone à bâtir
 
-Art. 6978) 1La zone à bâtir est équipée en fonction du principe de l'utilisation
+Art. 6979) 1La zone à bâtir est équipée en fonction du principe de l'utilisation
 mesurée du sol.
 
 Les contributions qui ne sont pas payées à l'échéance du délai de paiement ou
 qui sont différées sont soumises à un intérêt moratoire dont le taux est celui fixé
 par le règlement d'exécution de la loi sur les contributions directes, du 30
-novembre 196577).
+novembre 196578).
 
 2
 
@@ -1140,21 +1182,31 @@ b) de la lutte contre le bruit et la pollution de l'air;
 c) des particularités du site et de la topographie;
 d) de la modération de la circulation;
 e) des transports publics.
-Art. 7079)
+Art. 7080)
 
 CHAPITRE 11
-Émoluments80)
+Émoluments81)
 Département
 
-Art. 7181) Les décisions du département font l'objet d'un émolument d'un
-montant de 100 à 5'000 francs à charge du requérant.
+78)
 
+RLN III 612; actuellement R du 1er novembre 2000 (RSN 631.01)
+Teneur selon A du 6 mai 2019 (FO 2019 N° 19) avec effet au 1 er mai 2019
+80) Abrogé par A du 6 mai 2019 (FO 2019 N° 19) avec effet au 1 er mai 2019
+81) Teneur selon A du 22 novembre 2017 (FO 2017 N° 47) avec effet au 1 er janvier 2018
+79)
+
+16
+
+701.02
+Art. 7182) Les décisions du département font l'objet d'un émolument d'un
+montant de 100 à 5'000 francs à charge du requérant.
 Préavis du
 département et de
 ses services
 a) principe
 
-Art. 71a82) 1Le préavis du département et de ses services concernant les
+Art. 71a83) 1Le préavis du département et de ses services concernant les
 révisions générales des plans communaux d’affectation des zones et des plans
 d’alignement fait l’objet d’un émolument forfaitaire à charge de la commune de
 500 francs par dossier.
@@ -1176,22 +1228,8 @@ La commune peut reporter l’émolument sur les propriétaires.
 
 b) plans de
 quartier
-77)
 
-RLN III 612; actuellement R du 1er novembre 2000 (RSN 631.01)
-Teneur selon A du 6 mai 2019 (FO 2019 N° 19) avec effet au 1 er mai 2019
-79) Abrogé par A du 6 mai 2019 (FO 2019 N° 19) avec effet au 1 er mai 2019
-80) Teneur selon A du 22 novembre 2017 (FO 2017 N° 47) avec effet au 1 er janvier 2018
-81) Teneur selon A du 20 février 2006 (FO 2006 N° 15), A du 24 mai 2006 (FO 2006 N° 39) et A
-du 22 novembre 2017 (FO 2017 N° 47) avec effet au 1er janvier 2018
-82) Introduit par A du 20 février 2006 (FO 2006 N° 15), modifié par A du 24 mai 2006 (FO 2006
-N° 39) et A du 22 novembre 2017 (FO 2017 N° 47) avec effet au 1er janvier 2018
-78)
-
-16
-
-701.02
-Art. 71b83) 1L’émolument est calculé à raison d'une taxe de base d'un montant
+Art. 71b84) 1L’émolument est calculé à raison d'une taxe de base d'un montant
 de 500 francs par dossier et de 0,50 franc par m2 de surface constructible
 comprise dans le plan de quartier.
 2
@@ -1207,7 +1245,7 @@ un émolument complémentaire est dû selon le temps consacré, conformément
 à l’arrêté relatif au tarif horaire des émoluments.
 c) plans spéciaux
 
-Art. 71c84) 1L’émolument est calculé à raison d'une taxe de base d'un montant
+Art. 71c85) 1L’émolument est calculé à raison d'une taxe de base d'un montant
 de 500 francs par dossier à laquelle s'ajoute un montant correspondant à:
 a) 2 francs par m2 de surface de vente, pour les centres d'achats jusqu'à 2’499
 m2 de surface de vente;
@@ -1217,6 +1255,23 @@ c) 100 francs par boxe de chevaux, pour les plans spéciaux concernant des
 manèges;
 d) 1% des garanties déposées, pour les plans d'extraction, à verser dès que les
 garanties à déposer sont connues;
+
+82)
+
+Teneur selon A du 20 février 2006 (FO 2006 N° 15), A du 24 mai 2006 (FO 2006 N° 39) et A
+du 22 novembre 2017 (FO 2017 N° 47) avec effet au 1er janvier 2018
+83) Introduit par A du 20 février 2006 (FO 2006 N° 15), modifié par A du 24 mai 2006 (FO 2006
+N° 39) et A du 22 novembre 2017 (FO 2017 N° 47) avec effet au 1er janvier 2018
+84) Teneur selon par A du 24 mai 2006 (FO 2006 N° 39), A du 22 novembre 2017 (FO 2017 N°
+47) avec effet au 1er janvier 2018 et A du 1er avril 2020 (FO 2020 N° 14) avec effet au 1er avril
+2020
+85) Teneur selon par A du 24 mai 2006 (FO 2006 N° 39), A du 22 novembre 2017 (FO 2017 N°
+47) avec effet au 1er janvier 2018 et A du 1er avril 2020 (FO 2020 N° 14) avec effet au 1er avril
+2020
+
+17
+
+701.02
 e) 0,50 franc par m2 de surface constructible, pour tous les autres plans
 spéciaux.
 2
@@ -1233,28 +1288,12 @@ un émolument complémentaire est dû selon le temps consacré, conformément
 d) modification de
 plans
 
-Art. 71d85) 1Pour les modifications des plans, l’émolument est calculé selon le
+Art. 71d86) 1Pour les modifications des plans, l’émolument est calculé selon le
 temps consacré, conformément à l’arrêté relatif au tarif horaire des émoluments.
 2
 
 Il en va de même des modifications des plans en cours de procédure et après
 des oppositions.
-
-83)
-
-Teneur selon par A du 24 mai 2006 (FO 2006 N° 39), A du 22 novembre 2017 (FO 2017 N°
-47) avec effet au 1er janvier 2018 et A du 1er avril 2020 (FO 2020 N° 14) avec effet au 1er avril
-2020
-84) Teneur selon par A du 24 mai 2006 (FO 2006 N° 39), A du 22 novembre 2017 (FO 2017 N°
-47) avec effet au 1er janvier 2018 et A du 1er avril 2020 (FO 2020 N° 14) avec effet au 1er avril
-2020
-85) Introduit par A du 20 février 2006 (FO 2006 N° 15), modifié par A du 22 novembre 2017 (FO
-2017 N° 47) avec effet au 1er janvier 2018 et A du 1er avril 2020 (FO 2020 N° 14) avec effet au
-1er avril 2020
-
-17
-
-701.02
 e) plans spéciaux
 et plans de
 quartier valant
@@ -1264,7 +1303,7 @@ sanction
 préalable ou
 définitive
 
-Art. 71e86) 1L’émolument est calculé conformément à la législation sur les
+Art. 71e87) 1L’émolument est calculé conformément à la législation sur les
 constructions à moins que l’émolument calculé selon les articles 71 à 71d du
 présent règlement soit plus élevé.
 
@@ -1272,7 +1311,7 @@ f) plans
 d’affectation
 cantonaux
 
-Art. 71f87) 1Le préavis du département et de ses services concernant les plans
+Art. 71f88) 1Le préavis du département et de ses services concernant les plans
 d’affectation cantonaux et leurs modifications fait l’objet d’un émolument à
 charge de la commune uniquement dans les cas prévus à l’article 16, lettre e
 LCAT.
@@ -1297,11 +1336,27 @@ Expropriation
 matérielle
 a) principe
 
-Art. 72a88) 1Le fonds d’aménagement du territoire peut subventionner les
+Art. 72a89) 1Le fonds d’aménagement du territoire peut subventionner les
 dépenses imposées aux communes dans le cadre des procédures
 d'expropriation matérielle, au sens des articles 38, 39 et 41, lettre a LCAT,
 lorsque:
 a) le canton a été dûment appelé en cause devant la commission;
+86)
+
+Introduit par A du 20 février 2006 (FO 2006 N° 15), modifié par A du 22 novembre 2017 (FO
+2017 N° 47) avec effet au 1er janvier 2018 et A du 1er avril 2020 (FO 2020 N° 14) avec effet au
+1er avril 2020
+87) Introduit par A du 22 novembre 2017 (FO 2017 N° 47) avec effet au 1 er janvier 2018 puis
+modifié par A du 1er avril 2020 (FO 2020 N° 14) avec effet au 1er avril 2020 et A du 10 mai
+2023 (FO 2023 N° 19) avec effet immédiat
+88) Introduit par A du 22 novembre 2017 (FO 2017 N° 47) avec effet au 1 er janvier 2018 et modifié
+par A du 1er avril 2020 (FO 2020 N° 14) avec effet au 1er avril 2020
+89) Introduit par A du 15 décembre 2010 (FO 2010 N° 50) avec effet au 1 er janvier 2011 et modifié
+par A du 6 mai 2019 (FO 2019 N° 19) avec effet au 1 er mai 2019
+
+18
+
+701.02
 b) la demande ne concerne pas des parcelles pour lesquelles le canton avait
 exclu sa participation en cas d'expropriation matérielle.
 Lorsque les dépenses pour l’indemnisation des cas d'expropriation matérielle
@@ -1312,7 +1367,7 @@ couvre 25% de l’indemnisation au maximum.
 
 b) procédure
 
-Art. 72b89) 1Les demandes de subvention doivent être adressées au service
+Art. 72b90) 1Les demandes de subvention doivent être adressées au service
 dès réception de la demande d'indemnité.
 2Si la demande est approuvée par le département, elle est transmise au Conseil
 
@@ -1322,28 +1377,13 @@ versement.
 
 Le montant est versé en mains de la commune qui requiert la subvention sur
 présentation des factures.
-
-86)
-
-Introduit par A du 22 novembre 2017 (FO 2017 N° 47) avec effet au 1 er janvier 2018 puis
-modifié par A du 1er avril 2020 (FO 2020 N° 14) avec effet au 1er avril 2020 et A du 10 mai
-2023 (FO 2023 N° 19) avec effet immédiat
-87) Introduit par A du 22 novembre 2017 (FO 2017 N° 47) avec effet au 1 er janvier 2018 et modifié
-par A du 1er avril 2020 (FO 2020 N° 14) avec effet au 1er avril 2020
-88) Introduit par A du 15 décembre 2010 (FO 2010 N° 50) avec effet au 1 er janvier 2011 et modifié
-par A du 6 mai 2019 (FO 2019 N° 19) avec effet au 1 er mai 2019
-89) Introduit par A du 15 décembre 2010 (FO 2010 N° 50) avec effet au 1 er janvier 2011
-
-18
-
-701.02
 Prise en charge
 d'intérêts
 Conditions de
 l'aide
 a) quant à l'objet
 
-Art. 7390) 1Les intérêts peuvent être pris en charge, au sens de l'article 41, lettre
+Art. 7391) 1Les intérêts peuvent être pris en charge, au sens de l'article 41, lettre
 b, LCAT, lorsque:
 a) l'achat de biens-fonds, situés dans le rayon usuel d'exploitation, permet de
 consolider l'entreprise agricole, sans compromettre les objectifs du droit
@@ -1370,7 +1410,7 @@ l'emprunt
 
 Art. 74 1La part des emprunts pouvant bénéficier d'une prise en charge
 d'intérêts est celle dépassant la charge maximale, au sens de l'article 73 de la
-loi fédérale sur le droit foncier rural, du 4 octobre 199191), jusqu'à concurrence
+loi fédérale sur le droit foncier rural, du 4 octobre 199192), jusqu'à concurrence
 de la moitié du prix d'acquisition admis aux termes de l'article 7.2., lettre b, du
 règlement.
 2
@@ -1386,6 +1426,17 @@ Art. 75
 
 La prise en charge d'intérêts cesse au plus tard:
 
+90)
+
+Introduit par A du 15 décembre 2010 (FO 2010 N° 50) avec effet au 1 er janvier 2011
+Teneur selon R du 22 juin 2009 (FO 2009 N°25), A du 15 décembre 2010 (FO 2010 N° 50)
+avec effet au 1er janvier 2011 et A du 8 juin 2011 (FO 2011 N° 23) avec effet au 8 juin 2011
+92) RS 211.412.11
+91)
+
+19
+
+701.02
 a) à l'extinction de l'emprunt;
 b) en cas d'aliénation de tout ou partie de l'entreprise agricole à un tiers.
 2
@@ -1396,39 +1447,24 @@ peut être dénoncée prématurément et des intérêts aux taux usuels peuvent 
 l'aide.
 Gestion
 
-Art. 7692) Le fonds est géré par le service.
+Art. 7693) Le fonds est géré par le service.
 2
 
 La fortune du fonds est administrée par le service financier.
 
-Subventionnement Art. 7793) Les
-études
+Subventionnement Art. 7794) Les
+études relatives aux plans directeurs régionaux,
 des mesures
 intercommunaux
-ou de
+ou de communes fusionnées peuvent faire l'objet d'une
 d'aménagement
+subvention
+jusqu'à
+50% des frais engagés par les communes, mais au
 communales
-a) plans directeurs
-
-relatives aux plans directeurs régionaux,
-communes fusionnées peuvent faire l'objet d'une
-
-90)
-
-Teneur selon R du 22 juin 2009 (FO 2009 N°25), A du 15 décembre 2010 (FO 2010 N° 50)
-avec effet au 1er janvier 2011 et A du 8 juin 2011 (FO 2011 N° 23) avec effet au 8 juin 2011
-91) RS 211.412.11
-92) Teneur selon A du 24 mai 2006 (FO 2006 N° 39) et A du 15 décembre 2010 (FO 2010 N° 50)
-avec effet au 1er janvier 2011
-93) Teneur selon A du 15 décembre 2010 (FO 2010 N° 50) avec effet au 1 er janvier 2011
-
-19
-
-701.02
-subvention jusqu'à 50% des frais engagés par les communes, mais au
-maximum 50.000 francs par projet.
+a) plans directeurs maximum 50.000 francs par projet.
 b) plans
-Art. 77a94)
+Art. 77a95)
 d'aménagement
 
 1
@@ -1448,7 +1484,7 @@ Dans les cas exceptionnels, comme en cas de fusion de communes, l'aide peut
 être portée à 50.000 francs.
 c) procédure
 
-Art. 7895) 1Les demandes de subvention pour les cas visés aux articles 77 et
+Art. 7896) 1Les demandes de subvention pour les cas visés aux articles 77 et
 77a doivent être adressées au service accompagnées d'un budget et d'une préétude effectuée par un mandataire professionnel qualifié avant le début des
 études proprement dites.
 2Si le budget et la pré-étude sont approuvés par le département, la demande de
@@ -1466,16 +1502,29 @@ d) modalités de
 versement de la
 subvention
 
-Art. 78a96) 1Les montants arrêtés par le Conseil d'Etat sont versés uniquement
+Art. 78a97) 1Les montants arrêtés par le Conseil d'Etat sont versés uniquement
 sur présentation des factures acquittées par le requérant de la subvention et
 après la sanction du Conseil d'Etat.
 2
 
 Le Conseil d'Etat fixe les autres modalités du versement de la subvention et
+
+93)
+
+Teneur selon A du 24 mai 2006 (FO 2006 N° 39) et A du 15 décembre 2010 (FO 2010 N° 50)
+avec effet au 1er janvier 2011
+94) Teneur selon A du 15 décembre 2010 (FO 2010 N° 50) avec effet au 1 er janvier 2011
+95) Introduit par A du 15 décembre 2010 (FO 2010 N° 50) avec effet au 1 er janvier 2011
+96) Teneur selon A du 15 décembre 2010 (FO 2010 N° 50) avec effet au 1 er janvier 2011
+97) Introduit par A du 15 décembre 2010 (FO 2010 N° 50) avec effet au 1 er janvier 2011
+
+20
+
+701.02
 notamment le délai dans lequel la révision du plan d'aménagement doit lui être
 soumise pour sanction. Le non respect du délai fixé par le Conseil d'Etat peut
 entraîner la révocation de la subvention.
-Subventionnement Art. 78b97) 1Les concours, au sens de l'article 15 de la loi cantonale sur les
+Subventionnement Art. 78b98) 1Les concours, au sens de l'article 15 de la loi cantonale sur les
 des concours et
 marchés publics, du 23 mars 1999, ainsi que les mandats d'études parallèles
 des mandats
@@ -1489,21 +1538,7 @@ de l'espace urbain.
 élevée.
 b) procédure
 
-Art. 78c98)
-94)
-
-1Les montants arrêtés par le Conseil d'Etat sont versés uniquement
-
-Introduit par A du 15 décembre 2010 (FO 2010 N° 50) avec effet au 1 er janvier 2011
-Teneur selon A du 15 décembre 2010 (FO 2010 N° 50) avec effet au 1er janvier 2011
-96) Introduit par A du 15 décembre 2010 (FO 2010 N° 50) avec effet au 1 er janvier 2011
-97) Introduit par A du 15 décembre 2010 (FO 2010 N° 50) avec effet au 1 er janvier 2011
-98) Introduit par A du 15 décembre 2010 (FO 2010 N° 50) avec effet au 1 er janvier 2011
-95)
-
-20
-
-701.02
+Art. 78c99) 1Les montants arrêtés par le Conseil d'Etat sont versés uniquement
 sur présentation des factures acquittées par le requérant de la subvention et
 après la remise du rapport final du jury ou de la commission d'experts.
 2
@@ -1523,7 +1558,7 @@ Disposition
 abrogée
 
 Art. 80 Le règlement d'exécution de la loi cantonale sur l'aménagement du
-territoire (RELCAT), du 1er avril 199299), est abrogé.
+territoire (RELCAT), du 1er avril 1992100), est abrogé.
 
 Entrée en vigueur
 
@@ -1544,19 +1579,31 @@ Le présent règlement entre en vigueur le 1er janvier 1997.
 Il sera publié dans la Feuille officielle et inséré au Recueil de la législation
 neuchâteloise
 
-Disposition transitoire à la modification du 30 mars 2009100)
+Disposition transitoire à la modification du 30 mars 2009101)
 La hauteur au faîte du règlement d'exécution de la loi cantonale sur
 l'aménagement du territoire du 16 octobre 1996 reste applicable aux plans de
 quartier et plans spéciaux entrés en vigueur avant l'adoption du présent arrêté.
 
-Dispositions transitoires à la modification du 14 décembre 2016101)
+Dispositions transitoires à la modification du 14 décembre 2016102)
 Les articles 10a à 10i, 51a, 52b à 52g s’appliquent dès l’entrée en vigueur
 de l’adaptation des plans d’affectation cantonaux et communaux,
 découlant de la loi adaptant la législation cantonale à l'accord intercantonal
-harmonisant la terminologie dans le domaine des constructions (AIHC), du
-6 novembre 2012102).
 1
 
+98)
+
+Introduit par A du 15 décembre 2010 (FO 2010 N° 50) avec effet au 1 er janvier 2011
+Introduit par A du 15 décembre 2010 (FO 2010 N° 50) avec effet au 1 er janvier 2011
+100) RLN XVI 314
+101) FO 2009 N° 13
+102) FO 2016 N° 50 et FO 2017 N° 8
+99)
+
+21
+
+701.02
+harmonisant la terminologie dans le domaine des constructions (AIHC), du
+6 novembre 2012103).
 2
 
 Jusqu'à l'entrée en vigueur de l'adaptation des plans d'affectation
@@ -1571,19 +1618,7 @@ let. a LCAT)
 Art. 11
 Degré d'utilisation
 des terrains
-99)
 
-RLN XVI 314
-
-100) FO 2009 N° 13
-101) FO 2016 N° 50 et FO 2017 N° 8
-102) Teneur selon L du 6 novembre 2012 (FO2012 N° 46) promulguée le 14 décembre 2016 avec
-
-effet au 1er janvier 2017
-
-21
-
-701.02
 1
 
 Le degré d'utilisation des terrains s'exprime en principe par le taux
@@ -1634,18 +1669,22 @@ Les zones non constructibles prévues par un plan spécial ou un plan de
 quartier lors d'un regroupement des constructions au sens des articles 68
 et 80 LCAT peuvent être prises en considération.
 
+103) Teneur selon L du 6 novembre 2012 (FO2012 N° 46) promulguée le 14 décembre 2016 avec
+
+effet au 1er janvier 2017
+
+22
+
+701.02
+
 Art. 14
 Taux d'occupation
 du sol
-
-22
 
 1
 
 Le taux d'occupation du sol est le rapport entre l'emprise au sol des
 bâtiments et la surface constructible d'un bien-fonds.
-
-701.02
 2
 
 Le taux d'occupation du sol est exprimé en pour-cent.
@@ -1671,6 +1710,10 @@ Le volume apparent se mesure par rapport au terrain naturel.
 Schéma article 15, alinéa 3
 
 Art.16
+
+23
+
+701.02
 Indice d'utilisation
 du sol
 
@@ -1707,11 +1750,8 @@ Objectif
 Les gabarits ont pour objectif de fixer les distances entre les bâtiments en
 fonction de leur hauteur, de façon à assurer à chacun l'espace,
 l'ensoleillement et la lumière nécessaires.
-
-23
-
-701.02
 Art.19
+
 Définition
 
 1
@@ -1761,6 +1801,9 @@ d'implantation, les gabarits ne s'appliquent pas dans la direction
 concernée.
 Art. 24
 
+24
+
+701.02
 d) croisement de
 gabarits
 
@@ -1798,10 +1841,6 @@ Pour tracer le gabarit sud, on projette le terrain sur un plan horizontal dont
 le niveau est situé à la cote moyenne du pied de la façade sud sur terrain
 naturel.
 Art. 27
-
-24
-
-701.02
 c) terrains inclinés
 différemment
 
@@ -1852,8 +1891,11 @@ Les gabarits s'attachent:
 avec la façade;
 – pour les bâtiments à toits plats, au dernier élément plein de la
 construction, y compris les parapets pleins.
-Art. 31
 
+25
+
+701.02
+Art. 31
 Règles applicables
 en fonction de la
 hauteur de
@@ -1906,10 +1948,6 @@ Le gabarit de 60° s'applique de tous côtés aux bâtiments dont la façade
 la plus longue s'oriente dans la direction générale nord-sud et dépasse 15
 mètres de longueur.
 Art. 32
-
-25
-
-701.02
 Règles
 particulières aux
 bâtiments
@@ -1982,6 +2020,9 @@ des gabarits) et en dérogation aux articles 31 et 33 (règles applicables en
 fonction de la hauteur de corniche).
 Art. 36
 
+26
+
+701.02
 Représentation sur
 les plans
 a) en plan
@@ -2013,10 +2054,6 @@ b) en coupe ou en
 En coupe ou en élévation, le gabarit, représenté linéairement, est l'une
 des lignes de plus grande pente du gabarit total.
 Schémas articles 18 à 37
-
-26
-
-701.02
 
 27
 
@@ -2093,7 +2130,7 @@ urbanistique; dans des secteurs non encore bâtis, sa réalisation est
 subordonnée à l'élaboration d'un plan de quartier.
 
 Section 4: Types d'habitation
-Art. 42
+Art. 42104)
 Habitations
 individuelles
 (habitat individuel)
@@ -2104,35 +2141,54 @@ Sont considérées comme habitations individuelles des constructions
 comportant au maximum trois logements.
 2
 
-Les logements peuvent être superposés ou juxtaposés à deux unités
-(habitations jumelées) ou à trois unités. Les locaux de service peuvent être
-communs.
-Art. 43
+Ces logements peuvent être superposés ou juxtaposés.
+
+3
+
+Les locaux de service peuvent être communs à plusieurs logements ou à
+tous types d’habitations.
+Art. 43105)
 Habitations
 individuelles
 groupées (habitat
 groupé)
 
+1
+
 Sont considérées comme habitations individuelles groupées des
 constructions juxtaposées telles que maisons en rangée, en chaîne ou en
 bande continue, comprenant au minimum quatre unités.
-Art. 44
+2
 
+Les locaux de service peuvent être communs à plusieurs logements ou à
+tous types d’habitations.
+Art. 44106)
 Maisons-terrasses
+
+1
 
 Sont considérées comme maisons en terrasses des habitations
 superposées mais décalées les unes par rapport aux autres selon un
 angle parallèle (ou proche) de celui de la pente du terrain naturel, ce
 décalage permettant de doter chaque niveau d'une terrasse ouverte
 aménagée sur la dalle qui couvre le niveau immédiatement inférieur.
-Art. 45
+2
 
+Les locaux de service peuvent être communs à plusieurs logements ou à
+tous types d’habitations.
+Art. 45107)
 Habitations
 collectives (habitat
 collectif)
 
+1
+
 Sont considérées comme habitations collectives les autres constructions
 comportant plus de trois logements.
+2
+
+Les locaux de service peuvent être communs à plusieurs logements ou à
+tous types d’habitations.
 
 Section 5: Hauteur des bâtiments (art. 59, al. 2, let. b LCAT)
 Art. 46
@@ -2142,6 +2198,15 @@ Principes
 
 La hauteur des bâtiments est déterminée dans les plans d'affectation par
 la hauteur de corniche, le nombre de niveaux ou la hauteur au faîte.
+
+104) Teneur selon A du 18 mai 2026 (FO 2026 N° 21) avec effet au 1 er juin 2026
+105) Teneur selon A du 18 mai 2026 (FO 2026 N° 21) avec effet au 1 er juin 2026
+106) Teneur selon A du 18 mai 2026 (FO 2026 N° 21) avec effet au 1 er juin 2026
+107) Teneur selon A du 18 mai 2026 (FO 2026 N° 21) avec effet au 1 er juin 2026
+
+35
+
+701.02
 2De plus, les plans de quartier et les plans spéciaux peuvent prévoir une
 
 cote d'altitude maximum.
@@ -2156,10 +2221,6 @@ Hauteur moyenne
 
 hauteur de corniche est une hauteur moyenne qui se mesure aux
 angles du bâtiment.
-
-35
-
-701.02
 2La hauteur au faîte correspond à la moyenne des hauteurs mesurées
 
 selon la définition de l'article 50.
@@ -2193,6 +2254,7 @@ communale.
 36
 
 701.02
+
 Art. 50
 Hauteur au faîte
 
@@ -2209,6 +2271,10 @@ Longueur
 s'inscrit la construction.
 2La longueur maximale est L.
 
+37
+
+701.02
+
 Section 7: Niveaux (art. 59, al. 2, let. c LCAT)
 Art. 52
 Niveaux
@@ -2221,10 +2287,7 @@ apparents.
 
 niveaux étant comptés sur chaque façade.
 
-37
-
-701.02
-Dispositions transitoires à la modification du 6 mai 2019103)
+Dispositions transitoires à la modification du 6 mai 2019108)
 Jusqu'à l'entrée en vigueur de l'adaptation des plans d'affectation cantonaux et
 communaux, découlant de la loi adaptant la législation cantonale à l'accord
 intercantonal harmonisant la terminologie dans le domaine des constructions
@@ -2237,7 +2300,7 @@ Art. 51, al. 1
 La longueur est la dimension la plus grande du quadrilatère rectangle
 dans lequel s'inscrit la construction.
 
-103) FO 2019 No 19
+108) FO 2019 No 19
 
 38
 
@@ -2248,21 +2311,15 @@ Règlement d'exécution de la loi cantonale
 sur l'aménagement du territoire (RELCAT)
 CHAPITRE PREMIER
 
-Article
+Art.
 
 Autorités compétentes
-Départements
-..........................................................................................................
-Abrogé
-......................................................................................................
-Services
-..........................................................................................................
-a) principe
-......................................................................................................
-b) réserve
-......................................................................................................
-Division de parcelles
-..........................................................................................................
+Départements .....................................................................................
+Abrogé .................................................................................................
+Services ................................................................................................
+a) principe ...........................................................................................
+b) réserve ..........................................................................................
+Division de parcelles ..........................................................................
 
 1
 2
@@ -2273,16 +2330,11 @@ Division de parcelles
 
 CHAPITRE 2
 Abrogé
-Abrogé
-..........................................................................................................
-Abrogé
-..........................................................................................................
-Abrogé
-..........................................................................................................
-Abrogé
-..........................................................................................................
-Abrogé
-..........................................................................................................
+Abrogé .................................................................................................
+Abrogé .................................................................................................
+Abrogé ..................................................................................................
+Abrogé ..................................................................................................
+Abrogé .................................................................................................
 
 6
 7
@@ -2293,26 +2345,20 @@ Abrogé
 CHAPITRE 2A
 Notions et méthodes de mesure
 Section 1: En général
-Principe
-..........................................................................................................
+Principe ................................................................................................
 Section 2: Constructions et éléments de bâtiment
 
 10a
 
-Bâtiment, petite construction, annexe
-..........................................................................................................
-Petite construction
-..........................................................................................................
-Annexe
-..........................................................................................................
-Construction souterraine
-..........................................................................................................
-Construction partiellement souterraine
-..........................................................................................................
-Plan de façade, pied de façade
-..........................................................................................................
-Projection du pied de façade
-..........................................................................................................
+Bâtiment, petite construction, annexe ..................................................
+Petite construction ...............................................................................
+Annexe ................................................................................................
+Construction souterraine ......................................................................
+Construction partiellement souterraine .................................................
+Plan de façade, pied de façade ............................................................
+Projection du pied de façade ................................................................
+Saillies .................................................................................................
+Retraits ................................................................................................
 
 10b
 10c
@@ -2321,36 +2367,20 @@ Projection du pied de façade
 10f
 10g
 10g
-
-39
-
-701.02
-Saillies
-..........................................................................................................
-Retraits
-..........................................................................................................
-
 10h
 10i
 
 CHAPITRE 3
 Contenu des plans d'affectation
-Section 1: Mesures d'utilisation du sol (art. 59, al. 1, let. b et al. 2,
-let. a LCAT)
-Mesures d'utilisation du sol
-..........................................................................................................
-Terrain de référence
-..........................................................................................................
-Surface de terrain déterminante (STd)
-..........................................................................................................
-Indice d'occupation du sol (IOS)
-..........................................................................................................
-Indice de masse (IM)
-..........................................................................................................
-Indice brut d'utilisation du sol (IBUS)
-..........................................................................................................
-Indice de surfaces vertes (IVer)
-..........................................................................................................
+Section 1: Mesures d'utilisation du sol (art. 59, al. 1, let. b et al. 2, let. a
+LCAT)
+Mesures d'utilisation du sol ..................................................................
+Terrain de référence ............................................................................
+Surface de terrain déterminante (STd) .................................................
+Indice d'occupation du sol (IOS) ..........................................................
+Indice de masse (IM) ...........................................................................
+Indice brut d'utilisation du sol (IBUS) ....................................................
+Indice de surfaces vertes (IVer) ...........................................................
 
 11
 12
@@ -2361,30 +2391,28 @@ Indice de surfaces vertes (IVer)
 17
 
 Section 2: Distances (art. 59, al. 1, let. c LCAT)
-Objectifs/Principe
+Objectifs/Principe .................................................................................
+Distances à la limite .............................................................................
+
 18
-..........................................................................................................
-Distances à la limite
 19
-..........................................................................................................
-Distance entre les bâtiments
+39
+
+701.02
+Distance entre les bâtiments ................................................................
+Alignement et périmètre d'évolution .....................................................
+Abrogés ...............................................................................................
+
 20
-..........................................................................................................
-Alignement et périmètre d'évolution
 21
-..........................................................................................................
-22 à 37
-Abrogés
-......................................................................................................
+22 à
+37
+
 Section 3: Ordre des constructions (art. 59, al. 2, let. b LCAT)
-Généralités
-..........................................................................................................
-Ordre contigu
-..........................................................................................................
-Ordre non contigu
-..........................................................................................................
-Ordre presque contigu
-..........................................................................................................
+Généralités ..........................................................................................
+Ordre contigu .......................................................................................
+Ordre non contigu ................................................................................
+Ordre presque contigu .........................................................................
 
 38
 39
@@ -2392,34 +2420,23 @@ Ordre presque contigu
 41
 
 Section 4: Types d'habitation
-Bâtiments d’habitation
-42
-..........................................................................................................
-43 à 45
-Abrogés
-..........................................................................................................
-Section 5: Hauteur des bâtiments (art. 59, al. 2, let. c LCAT)
-Principes
-..........................................................................................................
+Bâtiments d’habitation ..........................................................................
+Abrogés ...............................................................................................
 
-40
+42
+43 à
+45
+
+Section 5: Hauteur des bâtiments (art. 59, al. 2, let. c LCAT)
+Principes ..............................................................................................
+Abrogé .................................................................................................
+Hauteur de façade ...............................................................................
+a) bâtiments à toits à pans et autres .....................................................
+b) bâtiments à toits plats ......................................................................
+Hauteur totale ......................................................................................
+Vide d’étage .........................................................................................
 
 46
-
-701.02
-Abrogé
-..........................................................................................................
-Hauteur de façade
-..........................................................................................................
-a) bâtiments à toits à pans et autres
-......................................................................................................
-b) bâtiments à toits plats
-......................................................................................................
-Hauteur totale
-..........................................................................................................
-Vide d’étage
-..........................................................................................................
-
 47
 48
 48
@@ -2427,29 +2444,21 @@ Vide d’étage
 50
 50a
 
-Section 6: Longueur, largeur et profondeur du bâtiment (art. 59, al.
-2, let. c LCAT)
-Longueur et largeur du bâtiment
-..........................................................................................................
-Profondeur du bâtiment
-..........................................................................................................
+Section 6: Longueur, largeur et profondeur du bâtiment (art. 59, al. 2,
+let. c LCAT)
+Longueur et largeur du bâtiment ..........................................................
+Profondeur du bâtiment ........................................................................
 
 51
 51a
 
 Section 7: Etages (art. 59, al. 2, let. c LCAT))
-Etages
-..........................................................................................................
-Sous-sol
-..........................................................................................................
-Combles
-..........................................................................................................
-Hauteur du mur des combles
-..........................................................................................................
-Attique
-..........................................................................................................
-Hauteur d’étage
-..........................................................................................................
+Etages .................................................................................................
+Sous-sol ...............................................................................................
+Combles ..............................................................................................
+Hauteur du mur des combles ................................................................
+Attique .................................................................................................
+Hauteur d’étage ...................................................................................
 
 52
 52a
@@ -2459,26 +2468,21 @@ Hauteur d’étage
 52e
 
 Section 7a: Aménagements de terrain
-Principe
-..........................................................................................................
-Talus, murs de soutènement et remblais
-..........................................................................................................
+Principe ................................................................................................
+Talus, murs de soutènement et remblais .............................................
+Quartiers durables ...............................................................................
 
 52f
 52g
+52h
 
 CHAPITRE 4
 Constructions et installations hors de la zone à bâtir
-Procédure
-..........................................................................................................
-Préavis
-..........................................................................................................
-Décisions
-..........................................................................................................
-Procédure simplifiée
-..........................................................................................................
-Formulaires officiels
-..........................................................................................................
+Procédure ............................................................................................
+Préavis .................................................................................................
+Décisions .............................................................................................
+Procédure simplifiée ............................................................................
+Formulaires officiels .............................................................................
 
 53
 54
@@ -2488,60 +2492,50 @@ Formulaires officiels
 
 CHAPITRE 4A
 Gestion des surfaces d’assolement
-41
-
-701.02
-Compte de compensation
-..........................................................................................................
-Temporalité de la compensation
-..........................................................................................................
-Compensation régionale
-..........................................................................................................
+Compte de compensation ....................................................................
+Temporalité de la compensation ..........................................................
+40
 
 57a
 57b
+
+701.02
+Compensation régionale ......................................................................
+
 57c
 
 CHAPITRE 5
 Dérogations aux plans d'alignement
 Section 1: Plans d'alignement communaux
-Procédure
-..........................................................................................................
-Abrogé
-..........................................................................................................
+Procédure ............................................................................................
+Abrogé .................................................................................................
 
 58
 59
 
 Section 2: Plans d'alignement cantonaux
-Procédure
-..........................................................................................................
-Abrogé
-..........................................................................................................
+Procédure ............................................................................................
+Abrogé .................................................................................................
 
 60
 61
 
 CHAPITRE 6
 Dérogations à l’espace réservé aux eaux
-Procédure
-..........................................................................................................
+Procédure ............................................................................................
 
 62
 
 CHAPITRE 7
 Echelle des plans
-Plans cadastraux
-..........................................................................................................
+Plans cadastraux .................................................................................
 
 63
 
 CHAPITRE 8
 Zone réservée
-Zone réservée
-..........................................................................................................
-Abrogé
-..........................................................................................................
+Zone réservée ......................................................................................
+Abrogé .................................................................................................
 
 64
 65
@@ -2549,35 +2543,22 @@ Abrogé
 CHAPITRE 9
 Plans de quartier
 Répartition des frais d'élaboration et de modification des plans de
-quartier
-..........................................................................................................
-Exigibilité
-..........................................................................................................
-Intérêt moratoire
-..........................................................................................................
-Concours de projet
-..........................................................................................................
-
-CHAPITRE 10
-Equipement, contributions et taxes
-
-42
+quartier ................................................................................................
+Exigibilité .............................................................................................
+Intérêt moratoire ..................................................................................
+Concours de projet ...............................................................................
 
 66
-
 67
 67
 67a
 
-701.02
-Contributions
-..........................................................................................................
-Intérêt moratoire
-..........................................................................................................
-Equipement de la zone à bâtir
-..........................................................................................................
-Abrogé
-..........................................................................................................
+CHAPITRE 10
+Equipement, contributions et taxes
+Contributions ........................................................................................
+Intérêt moratoire ..................................................................................
+Equipement de la zone à bâtir ..............................................................
+Abrogé .................................................................................................
 
 68
 68
@@ -2586,62 +2567,49 @@ Abrogé
 
 CHAPITRE 11
 Emoluments
-Département
-..........................................................................................................
+Département ........................................................................................
 Préavis du département et de ses services
-a) principe
-......................................................................................................
-b) plans de quartier
-......................................................................................................
-c) plans spéciaux
-......................................................................................................
-d) modification de plans
-......................................................................................................
-e) plans spéciaux et plans de quartier valant permis de construire
-en sanction préalable ou définitive
-....................................................................................................
-f) plans d’affectation cantonaux
-.....................................................................................................
+a) principe ...........................................................................................
+b) plans de quartier ..............................................................................
+c) plans spéciaux ................................................................................
+d) modification de plans .......................................................................
+e) plans spéciaux et plans de quartier valant permis de construire en
+sanction préalable ou définitive ........................................................
+f) plans d’affectation cantonaux ............................................................
 
 71
-
 71a
 71b
 71c
 71d
 71e
-
 71f
 
+41
+
+701.02
 CHAPITRE 12
 Fonds cantonal d'aménagement du territoire
-Participation
-..........................................................................................................
-Expropriation matérielle
-..........................................................................................................
-a) principe
-......................................................................................................
-b) procédure
-......................................................................................................
-Prise en charge d'intérêts
-..........................................................................................................
-Conditions de l'aide
-..........................................................................................................
-a) quant à l'objet
-......................................................................................................
-b) quant à l'emprunt
-......................................................................................................
-Fin de l'aide
-..........................................................................................................
-Gestion
-..........................................................................................................
-Subventionnement des mesures d'aménagement communales
-..........................................................................................................
-a) plan directeur
-......................................................................................................
+Participation .........................................................................................
+Expropriation matérielle ........................................................................
+a) principe ............................................................................................
+b) procédure .........................................................................................
+Prise en charge d'intérêts ....................................................................
+Conditions de l'aide ..............................................................................
+a) quant à l'objet ..................................................................................
+b) quant à l'emprunt .............................................................................
+Fin de l'aide .........................................................................................
+Gestion ................................................................................................
+Subventionnement des mesures d'aménagement communales ......... ..
+a) plan directeur ................................................................................
+b) plans d'aménagement ....................................................................
+c) procédure ......................................................................................
+d) modalités de versement de la subvention .......................................
+Subventionnement des concours et des mandats d'études parallèles...
+a) principe ............................................................................................
+b) procédure .........................................................................................
 
 72
-
 72a
 72b
 73
@@ -2651,45 +2619,19 @@ a) plan directeur
 75
 76
 77
-77
-
-43
-
-701.02
-b) plans d'aménagement
-......................................................................................................
-c) procédure
-......................................................................................................
-d) modalités de versement de la subvention
-......................................................................................................
-
 77a
-
-Subventionnement des concours et des mandats d'études parallèles
-..........................................................................................................
-a) principe
-......................................................................................................
-b) procédure
-......................................................................................................
-
-78b
-
 78
 78a
-
 78b
 78c
 
 CHAPITRE 13
 Dispositions transitoires et finales
-Dispositions transitoires
-..........................................................................................................
-Disposition abrogée
-..........................................................................................................
-Entrée en vigueur
-..........................................................................................................
+Dispositions transitoires .......................................................................
+Disposition abrogée .............................................................................
+Entrée en vigueur .................................................................................
 
-44
+42
 
 79
 80
