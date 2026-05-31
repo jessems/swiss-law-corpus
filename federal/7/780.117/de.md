@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2018/35"
 title: "Verordnung des EJPD vom 15. November 2017 über die Durchführung der Überwachung des Post- und Fernmeldeverkehrs (VD-ÜPF)"
 short: "VD-ÜPF"
 lang: "de"
-version: "2024-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/35/20241001/de/xml/fedlex-data-admin-ch-eli-cc-2018-35-20241001-de-xml-5.xml"
+version: "2026-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/35/20260601/de/xml/fedlex-data-admin-ch-eli-cc-2018-35-20260601-de-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung des EJPD<br>über die Durchführung der Überwachung<br>des Post- und
 
 (VD-ÜPF)
 
-vom 15. November 2017 (Stand am 1. Oktober 2024)
+vom 15. November 2017 (Stand am 1. Juni 2026)
 
 Das Eidgenössische Justiz- und Polizeidepartement (EJPD),
 
@@ -310,7 +310,7 @@ Anhang 1
 
 (Art. 7 Abs. 3 Bst. a, 26 und 27*a*)
 
-# Technische Vorschriften für die Schnittstellen für die Durchführung der Fernmeldeüberwachung (Ausgabe 3.1)<sup>[^20]</sup>
+# Technische Vorschriften für die Schnittstellen für die Durchführung der Fernmeldeüberwachung (Ausgabe 4.0)<sup>[^20]</sup>
 
 Anhang 2
 
@@ -337,5 +337,5 @@ Anhang 2
 [^17]: Ausdruck gemäss Ziff. I der V des EJPD vom 15. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 686). Diese Änd. wurde in den in der AS genannten Bestimmungen vorgenommen.
 [^18]: Die Berichtigung vom 4. Dez. 2023 betrifft nur den französischen Text (AS 2023 730).
 [^19]: Eingefügt durch Ziff. I der V des EJPD vom 4. Mai 2022, in Kraft seit 1. Juni 2022 (AS 2022 302).
-[^20]: Der Inhalt dieses Anhangs wird in der AS und in der SR nur durch Verweis veröffentlicht. Er kann abgerufen werden unter https://fedlex.data.admin.ch/eli/oc/2024/432 > Allgemeine Informationen > Umfang der Veröffentlichung > Veröffentlichung eines Textteils durch Verweis.
+[^20]: Der Inhalt dieses Anhangs wird in der AS und in der SR nur durch Verweis veröffentlicht. Er kann abgerufen werden unter: https://fedlex.data.admin.ch/eli/oc/2026/146 > Allgemeine Informationen > Umfang der Veröffentlichung > Veröffentlichung eines Textteils durch Verweis.
 [^21]: Der Inhalt dieses Anhangs wird in der AS und in der SR nur durch Verweis veröffentlicht. Er kann abgerufen werden unter https://fedlex.data.admin.ch/eli/oc/2023/686 > Allgemeine Informationen > Umfang der Veröffentlichung > Veröffentlichung eines Textteils durch Verweis.
