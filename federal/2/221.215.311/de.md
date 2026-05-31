@@ -5,20 +5,22 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1956/1543_1645_1658"
 title: "Bundesgesetz vom 28. September 1956 über die Allgemeinverbindlicherklärung von Gesamtarbeitsverträgen (AVEG)"
 short: "AVEG"
 lang: "de"
-version: "2016-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1956/1543_1645_1658/20160101/de/xml/fedlex-data-admin-ch-eli-cc-1956-1543_1645_1658-20160101-de-xml-13.xml"
+version: "2026-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1956/1543_1645_1658/20260601/de/xml/fedlex-data-admin-ch-eli-cc-1956-1543_1645_1658-20260601-de-xml.xml"
 format: "akn"
 ---
 
 221.215.311
 
-Bundesgesetz<br>über die Allgemeinverbindlicherklärung <br>von Gesamtarbeitsverträgen
+Bundesgesetz <br>über die Allgemeinverbindlicherklärung <br>von Gesamtarbeitsverträgen
 
-vom 28. September 1956 (Stand am 1. Januar 2016)
+(AVEG)[^1]
+
+vom 28. September 1956 (Stand am 1. Juni 2026)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
-gestützt auf Artikel 34<sup>ter</sup> der Bundesverfassung[^1], <br>nach Einsicht in eine Botschaft des Bundesrates vom 29. Januar 1954[^2]<sup>,</sup>[^3],
+gestützt auf Artikel 34<sup>ter</sup> der Bundesverfassung[^2],[^3] <br>nach Einsicht in eine Botschaft des Bundesrates vom 29. Januar 1954[^4],
 
 beschliesst:
 
@@ -26,21 +28,21 @@ beschliesst:
 
 ## Allgemeinverbindlicherklärung
 
-### 1. Im Allgemeinen[^4]
+### 1. Im Allgemeinen[^5]
 
 ###### Art. 1
 
 <sup>1</sup> Der Geltungsbereich eines zwischen Verbänden abgeschlossenen Gesamtarbeitsvertrages kann auf Antrag aller Vertragsparteien durch Anordnung der zuständigen Behörde (Allgemeinverbindlicherklärung) auf Arbeitgeber und Arbeitnehmer des betreffenden Wirtschaftszweiges oder Berufes ausgedehnt werden, die am Vertrag nicht beteiligt sind.
 
-<sup>2</sup> Gegenstand der Allgemeinverbindlicherklärung können nur Bestimmungen sein, die gemäss Artikel 323 des Obligationenrechts[^5] unmittelbar für die beteiligten Arbeitgeber und Arbeitnehmer gelten oder in bezug auf welche eine Vereinbarung gemäss Artikel 323<sup>ter</sup> des Obligationenrechts[^6] getroffen worden ist.
+<sup>2</sup> Gegenstand der Allgemeinverbindlicherklärung können nur Bestimmungen sein, die gemäss Artikel 323 des Obligationenrechts[^6] unmittelbar für die beteiligten Arbeitgeber und Arbeitnehmer gelten oder in bezug auf welche eine Vereinbarung gemäss Artikel 323<sup>ter</sup> des Obligationenrechts[^7] getroffen worden ist.
 
 <sup>3</sup> Bestimmungen über die Beurteilung von Streitigkeiten durch Schiedsgerichte können nicht allgemeinverbindlich erklärt werden.
 
 ### 2. Bei Missbräuchen
 
-###### Art. 1a[^7]
+###### Art. 1a[^8]
 
-<sup>1</sup> Stellt die tripartite Kommission nach Artikel 360*b* des Obligationenrechts[^8] fest, dass in einer Branche oder einem Beruf die orts-, berufs- oder branchenüblichen Löhne und Arbeitszeiten wiederholt in missbräuchlicher Weise unterboten werden, so kann sie mit Zustimmung der Vertragsparteien die Allgemeinverbindlicherklärung des für die betreffende Branche geltenden Gesamtarbeitsvertrags beantragen.
+<sup>1</sup> Stellt die tripartite Kommission nach Artikel 360*b* des Obligationenrechts[^9] fest, dass in einer Branche oder einem Beruf die orts-, berufs- oder branchenüblichen Löhne und Arbeitszeiten wiederholt in missbräuchlicher Weise unterboten werden, so kann sie mit Zustimmung der Vertragsparteien die Allgemeinverbindlicherklärung des für die betreffende Branche geltenden Gesamtarbeitsvertrags beantragen.
 
 <sup>2</sup>
 
@@ -60,8 +62,8 @@ Die Allgemeinverbindlichkeit darf nur unter folgenden Voraussetzungen angeordnet
 - 1. Die Allgemeinverbindlichkeit muss sich wegen der für die beteiligten Arbeitgeber und Arbeitnehmer andernfalls zu erwartenden erheblichen Nachteile als notwendig erweisen.
 - 2. Die Allgemeinverbindlichkeit darf dem Gesamtinteresse nicht zuwiderlaufen und die berechtigten Interessen anderer Wirtschaftsgruppen und Bevölkerungskreise nicht beeinträchtigen. Sie muss ferner den auf regionalen oder betrieblichen Verschiedenheiten beruhenden Minderheitsinteressen innerhalb des betreffenden Wirtschaftszweiges oder Berufes angemessen Rechnung tragen.
 - 3. Am Gesamtarbeitsvertrag müssen mehr als die Hälfte aller Arbeitgeber und mehr als die Hälfte aller Arbeitnehmer, auf die der Geltungsbereich des Gesamtarbeitsvertrages ausgedehnt werden soll, beteiligt sein. Die beteiligten Arbeitgeber müssen überdies mehr als die Hälfte aller Arbeitnehmer beschäftigen. Ausnahmsweise kann bei besondern Verhältnissen vom Erfordernis der Mehrheit der beteiligten Arbeitnehmer abgesehen werden.
-- 3.<sup>bis</sup>[^9] Im Fall eines Antrags auf Allgemeinverbindlicherklärung nach Artikel 1*a* müssen die beteiligten Arbeitgeber mindestens 50 Prozent aller Arbeitnehmer beschäftigen.
-- 4. Der Gesamtarbeitsvertrag darf die Rechtsgleichheit nicht verletzen und, unter Vorbehalt von Artikel 323<sup>quater</sup> des Obligationenrechts[^10], dem zwingenden Recht des Bundes und der Kantone nicht widersprechen.
+- 3.<sup>bis</sup>[^10] Im Fall eines Antrags auf Allgemeinverbindlicherklärung nach Artikel 1*a* müssen die beteiligten Arbeitgeber mindestens 50 Prozent aller Arbeitnehmer beschäftigen.
+- 4. Der Gesamtarbeitsvertrag darf die Rechtsgleichheit nicht verletzen und, unter Vorbehalt von Artikel 323<sup>quater</sup> des Obligationenrechts[^11], dem zwingenden Recht des Bundes und der Kantone nicht widersprechen.
 - 5. Der Gesamtarbeitsvertrag darf die Verbandsfreiheit nicht beeinträchtigen, insbesondere nicht die Freiheit, sich einem Verband anzuschliessen oder ihm fernzubleiben.
 - 6. Nicht beteiligten Arbeitgeber- und Arbeitnehmerverbänden muss der Beitritt zum Gesamtarbeitsvertrag zu gleichen Rechten und Pflichten offen stehen, wenn sie ein berechtigtes Interesse nachweisen und ausreichende Gewähr für die Einhaltung des Vertrages bieten.
 - 7. Einzelnen Arbeitgebern und Arbeitnehmern, die am Gesamtarbeitsvertrag nicht beteiligt sind, muss der Beitritt zum vertragschliessenden Verband oder der Anschluss an den Gesamtarbeitsvertrag offen stehen.
@@ -70,7 +72,7 @@ Die Allgemeinverbindlichkeit darf nur unter folgenden Voraussetzungen angeordnet
 
 ###### Art. 3
 
-<sup>1</sup> Bestimmungen über Ausgleichskassen und andere Einrichtungen im Sinne von Artikel 323<sup>ter</sup> Absatz 1 Buchstabe *b* des Obligationenrechts[^11] dürfen nur allgemeinverbindlich erklärt werden, wenn die Organisation der Kasse oder Einrichtung ausreichend geregelt ist und Gewähr für eine ordnungsgemässe Führung besteht.
+<sup>1</sup> Bestimmungen über Ausgleichskassen und andere Einrichtungen im Sinne von Artikel 323<sup>ter</sup> Absatz 1 Buchstabe *b* des Obligationenrechts[^12] dürfen nur allgemeinverbindlich erklärt werden, wenn die Organisation der Kasse oder Einrichtung ausreichend geregelt ist und Gewähr für eine ordnungsgemässe Führung besteht.
 
 <sup>2</sup>
 
@@ -84,7 +86,7 @@ Bestimmungen über Kontrollen, Kautionen und Konventionalstrafen dürfen nur all
 
 ###### Art. 4
 
-<sup>1</sup> Die Bestimmungen des Gesamtarbeitsvertrages im Sinne von Artikel 323 des Obligationenrechts[^12] sowie die Verpflichtungen der beteiligten Arbeitgeber und Arbeitnehmer gegenüber den Vertragsparteien im Sinne von Artikel 323<sup>ter</sup> Absatz 1 des Obligationenrechts[^13] gelten auch für die am Vertrag nicht beteiligten Arbeitgeber und Arbeitnehmer, auf die der Geltungsbereich ausgedehnt wird.
+<sup>1</sup> Die Bestimmungen des Gesamtarbeitsvertrages im Sinne von Artikel 323 des Obligationenrechts[^13] sowie die Verpflichtungen der beteiligten Arbeitgeber und Arbeitnehmer gegenüber den Vertragsparteien im Sinne von Artikel 323<sup>ter</sup> Absatz 1 des Obligationenrechts[^14] gelten auch für die am Vertrag nicht beteiligten Arbeitgeber und Arbeitnehmer, auf die der Geltungsbereich ausgedehnt wird.
 
 <sup>2</sup> Die Bestimmungen eines allgemeinverbindlichen Gesamtarbeitsvertrages gehen den Bestimmungen eines nicht allgemeinverbindlichen Vertrages vor, jedoch mit Ausnahme der abweichenden Bestimmungen zugunsten der Arbeitnehmer.
 
@@ -94,11 +96,15 @@ Bestimmungen über Kontrollen, Kautionen und Konventionalstrafen dürfen nur all
 
 <sup>1</sup> Die Vertragsparteien sind verpflichtet, die Arbeitgeber und Arbeitnehmer, auf die der Geltungsbereich des Gesamtarbeitsvertrages ausgedehnt wird, bei der Durchführung des Vertrages gleich wie die beteiligten Arbeitgeber und Arbeitnehmer zu behandeln.
 
-<sup>2</sup> Werden Bestimmungen über Ausgleichskassen oder andere Einrichtungen im Sinne von Artikel 323<sup>ter</sup> Absatz 1 Buchstabe *b* des Obligationenrechts[^14] allgemeinverbindlich erklärt, so untersteht die Kasse oder Einrichtung der Aufsicht der zuständigen Behörde. Diese hat dafür zu sorgen, dass die Kasse oder Einrichtung ordnungsgemäss geführt wird, und kann zu diesem Zweck von deren Träger die notwendigen Auskünfte verlangen.
+<sup>2</sup> Werden Bestimmungen über Ausgleichskassen oder andere Einrichtungen im Sinne von Artikel 323<sup>ter</sup> Absatz 1 Buchstabe *b* des Obligationenrechts[^15] allgemeinverbindlich erklärt, so untersteht die Kasse oder Einrichtung der Aufsicht der zuständigen Behörde. Diese hat dafür zu sorgen, dass die Kasse oder Einrichtung ordnungsgemäss geführt wird, und kann zu diesem Zweck von deren Träger die notwendigen Auskünfte verlangen.
+
+<sup>3</sup> Werden Bestimmungen über Beiträge im Sinne von Artikel 3 Absatz 2 Buchstabe b allgemeinverbindlich erklärt, so sind die Organe, die für die gemeinsame Durchführung nach Artikel 357*b* Absatz 1 des Obligationenrechts verantwortlich sind, verpflichtet, jedem Arbeitgeber oder Arbeitnehmer, der dem allgemeinverbindlich erklärten Gesamtarbeitsvertrag untersteht, bezüglich dieser Beiträge auf Verlangen kostenlos Einsicht in die detaillierte Jahresrechnung zu gewähren.[^16]
+
+<sup>4</sup> Die Jahresrechnung setzt sich aus der Bilanz, der Erfolgsrechnung und dem Anhang zusammen.[^17]
 
 ## Besonderes <br>Kontrollorgan
 
-###### Art. 6[^15]
+###### Art. 6[^18]
 
 <sup>1</sup> Arbeitgeber und Arbeitnehmer, auf die der Geltungsbereich des Gesamtarbeitsvertrages ausgedehnt wird, können jederzeit bei der zuständigen Behörde die Einsetzung eines besonderen, von den Vertragsparteien unabhängigen Kontrollorgans an Stelle der im Vertrag vorgesehenen Kontrollorgane verlangen. Dieses Kontrollorgan kann auch auf Antrag der Vertragsparteien eingesetzt werden, wenn sich ein am Vertrag nicht beteiligter Arbeitgeber oder Arbeitnehmer weigert, sich einer Kontrolle des paritätischen Organs zu unterziehen.
 
@@ -162,25 +168,25 @@ Die zuständige Behörde holt vor dem Entscheid das Gutachten unabhängiger Sach
 
 <sup>3</sup> Der Entscheid über den Antrag ist den Vertragsparteien und den Einsprechern, soweit diese betroffen sind, schriftlich und begründet zu eröffnen.
 
-<sup>4</sup> Ergeben sich nachträglich Zweifel über den Geltungsbereich, so wird dieser nach Anhörung der Vertragsparteien vom Eidgenössischen Departement für Wirtschaft, Bildung und Forschung[^16] oder von der für die Allgemeinverbindlicherklärung zuständigen kantonalen Behörde näher bestimmt.
+<sup>4</sup> Ergeben sich nachträglich Zweifel über den Geltungsbereich, so wird dieser nach Anhörung der Vertragsparteien vom Eidgenössischen Departement für Wirtschaft, Bildung und Forschung[^19] oder von der für die Allgemeinverbindlicherklärung zuständigen kantonalen Behörde näher bestimmt.
 
 ## Genehmigung der kantonalen Allgemeinverbindlicherklärung
 
 ###### Art. 13
 
-<sup>1</sup> Die kantonale Allgemeinverbindlicherklärung bedarf zu ihrer Gültigkeit der Genehmigung des Bundes[^17].
+<sup>1</sup> Die kantonale Allgemeinverbindlicherklärung bedarf zu ihrer Gültigkeit der Genehmigung des Bundes[^20].
 
 <sup>2</sup> Die Genehmigung wird erteilt, wenn die Voraussetzungen für die Allgemeinverbindlichkeit erfüllt sind und das Verfahren ordnungsgemäss durchgeführt worden ist.
 
 <sup>3</sup> Der Entscheid über die Genehmigung ist dem Kanton und den Vertragsparteien schriftlich und begründet zu eröffnen.
 
-<sup>4</sup> Erweist sich nachträglich, dass die Voraussetzungen für die Allgemeinverbindlichkeit nicht oder nicht mehr erfüllt sind, so hat der Bund[^18] die Genehmigung zu widerrufen. Im übrigen ist Artikel 18 Absatz 2 anwendbar.
+<sup>4</sup> Erweist sich nachträglich, dass die Voraussetzungen für die Allgemeinverbindlichkeit nicht oder nicht mehr erfüllt sind, so hat der Bund[^21] die Genehmigung zu widerrufen. Im übrigen ist Artikel 18 Absatz 2 anwendbar.
 
 ## Veröffentlichung <br>der Allgemeinverbindlicherklärung
 
 ###### Art. 14
 
-<sup>1</sup> Die Allgemeinverbindlicherklärung ist mit den allgemeinverbindlichen Bestimmungen in den Amtssprachen des betreffenden Gebiets zu veröffentlichen. Die Allgemeinverbindlicherklärungen des Bundes werden im Bundesblatt und diejenigen der Kantone im jeweiligen kantonalen Amtsblatt veröffentlicht; diese Veröffentlichungen sind im Schweizerischen Handelsamtsblatt anzuzeigen.[^19]
+<sup>1</sup> Die Allgemeinverbindlicherklärung ist mit den allgemeinverbindlichen Bestimmungen in den Amtssprachen des betreffenden Gebiets zu veröffentlichen. Die Allgemeinverbindlicherklärungen des Bundes werden im Bundesblatt und diejenigen der Kantone im jeweiligen kantonalen Amtsblatt veröffentlicht; diese Veröffentlichungen sind im Schweizerischen Handelsamtsblatt anzuzeigen.[^22]
 
 <sup>2</sup> Die Ausserkraftsetzung der Allgemeinverbindlichkeit gemäss den Artikeln 17 und 18 ist in gleicher Weise zu veröffentlichen.
 
@@ -190,7 +196,7 @@ Die zuständige Behörde holt vor dem Entscheid das Gutachten unabhängiger Sach
 
 <sup>1</sup> Die Kosten für die Veröffentlichung des Antrages und des Entscheides sowie in der Regel auch die Kosten der Begutachtung und allfällige weitere Kosten gehen zu Lasten der Vertragsparteien, die solidarisch dafür haften.
 
-<sup>2</sup> Die zuständige Behörde erlässt nach Abschluss des Verfahrens eine Kostenverfügung und verteilt die Kosten auf die Vertragsparteien. Die rechtskräftigen Kostenverfügungen sind vollstreckbaren gerichtlichen Urteilen im Sinne von Artikel 80 des Schuldbetreibungs- und Konkursgesetzes[^20] gleichgestellt.
+<sup>2</sup> Die zuständige Behörde erlässt nach Abschluss des Verfahrens eine Kostenverfügung und verteilt die Kosten auf die Vertragsparteien. Die rechtskräftigen Kostenverfügungen sind vollstreckbaren gerichtlichen Urteilen im Sinne von Artikel 80 des Schuldbetreibungs- und Konkursgesetzes[^23] gleichgestellt.
 
 ## Änderung der <br>Allgemeinverbindlichkeit
 
@@ -218,7 +224,7 @@ Die zuständige Behörde holt vor dem Entscheid das Gutachten unabhängiger Sach
 
 # III. Schlussbestimmungen
 
-###### Art. 19[^21]
+###### Art. 19[^24]
 
 ## Bezeichnung <br>der zuständigen <br>Behörden
 
@@ -226,7 +232,7 @@ Die zuständige Behörde holt vor dem Entscheid das Gutachten unabhängiger Sach
 
 <sup>1</sup> Die Kantone bezeichnen die zuständigen Behörden für die Allgemeinverbindlicherklärung und deren Aufhebung, für die Durchführung des Verfahrens gemäss den Artikeln 8–11 und 14–18 sowie für die Massnahmen gemäss den Artikeln 5 Absatz 2 und 6.
 
-<sup>2</sup> Bei Anträgen, über die der Bundesrat entscheidet, führt die zuständige Behörde[^22] das Verfahren und trifft die Massnahmen nach den Artikeln 5 Absatz 2 und 6.[^23]
+<sup>2</sup> Bei Anträgen, über die der Bundesrat entscheidet, führt die zuständige Behörde[^25] das Verfahren und trifft die Massnahmen nach den Artikeln 5 Absatz 2 und 6.[^26]
 
 ## Inkrafttreten
 
@@ -234,29 +240,32 @@ Die zuständige Behörde holt vor dem Entscheid das Gutachten unabhängiger Sach
 
 Der Bundesrat bestimmt den Zeitpunkt des Inkrafttretens dieses Gesetzes.
 
-Datum des Inkrafttretens: 1. Januar 1957[^24]
+Datum des Inkrafttretens: 1. Januar 1957[^27]
 
-[^1]: [BS 1 3; AS 1976 2001]. Dieser Bestimmung entspricht Art. 110 der Bundesverfassung vom 18. April 1999 (SR 101).
-[^2]: BBl 1954 I 125
+[^1]: Fassung gemäss Ziff. I des BG vom 26. Sept. 2025 (Einsicht in die Jahresrechnung der für die gemeinsame Durchführung verantwortlichen Organe), in Kraft seit 1. Juni 2026 (AS 2026 138; BBl 2025 125).
+[^2]: [BS 1 3; AS 1976 2001]. Dieser Bestimmung entspricht Art. 110 der Bundesverfassung vom 18. April 1999 (SR 101).
 [^3]: Fassung gemäss Anhang Ziff. 3 des BG vom 8. Okt. 1999 über die in die Schweiz entsandten Arbeitnehmerinnen und Arbeitnehmer, in Kraft seit 1. Juni 2004 (AS 2003 1370; BBl 1999 6128).
-[^4]: Fassung gemäss Anhang Ziff. 3 des BG vom 8. Okt. 1999 über die in die Schweiz entsandten Arbeitnehmerinnen und Arbeitnehmer, in Kraft seit 1. Juni 2004 (AS 2003 1370; BBl 1999 6128).
-[^5]: SR 220. Diesem Artikel in der Fassung im Zeitpunkt der Veröffentlichung dieses Gesetzes (AS 1956 1543 Art. 19) entsprechen heute die Art. 357 und 341 Abs. 1 in der Fassung vom 25. Juni 1971.
-[^6]: SR 220. Diesem Artikel in der Fassung im Zeitpunkt der Veröffentlichung dieses Gesetzes (AS 1956 1543 Art. 19) entspricht heute Art. 357b in der Fassung vom 25. Juni 1971.
-[^7]: Eingefügt durch Anhang Ziff. 3 des BG vom 8. Okt. 1999 über die in die Schweiz entsandten Arbeitnehmerinnen und Arbeitnehmer (AS 2003 1370; BBl 1999 6128). Fassung gemäss Ziff. I 1 des BG vom 15. Juni 2012 über die Anpassung der flankierenden Massnahmen zur Personenfreizügigkeit, in Kraft seit 1. Jan. 2013 (AS 2012 6703; BBl 2012 3397).
-[^8]: SR 220
-[^9]: Eingefügt durch Anhang Ziff. 3 des BG vom 8. Okt. 1999 über die in die Schweiz entsandten Arbeitnehmerinnen und Arbeitnehmer (AS 2003 1370; BBl 1999 6128). Fassung gemäss Art. 2 Ziff. 3 des BB vom 17. Dez. 2004 über die Genehmigung und Umsetzung des Prot. über die Ausdehnung des Freizügigkeitsabkommens auf die neuen EG-Mitgliedstaaten zwischen der Schweizerischen Eidgenossenschaft einerseits und der EG und ihren Mitgliedstaaten andererseits sowie über die Genehmigung der Revision der flankierenden Massnahmen zur Personenfreizügigkeit, in Kraft seit 1. April 2006 (AS 2006 979 994; BBl 2004 5891 6565).
-[^10]: SR 220. Diesem Artikel in der Fassung im Zeitpunkt der Veröffentlichung dieses Gesetzes (AS 1956 1543 Art. 19) entspricht heute Art. 358 in der Fassung vom 25. Juni 1971.
-[^11]: SR 220. Diesem Artikel in der Fassung im Zeitpunkt der Veröffentlichung dieses Gesetzes (AS 1956 1543 Art. 19) entspricht heute Art. 357b Abs. 1 Bst. b in der Fassung vom 25. Juni 1971.
-[^12]: SR 220. Diesem Artikel in der Fassung im Zeitpunkt der Veröffentlichung dieses Gesetzes (AS 1956 1543 Art. 19) entsprechen heute die Art. 357 und 341 Abs. 1 in der Fassung vom 25. Juni 1971.
-[^13]: SR 220. Diesem Artikel in der Fassung im Zeitpunkt der Veröffentlichung dieses Gesetzes (AS 1956 1543 Art. 19) entspricht heute Art. 357b Abs. 1 in der Fassung vom 25. Juni 1971.
-[^14]: SR 220. Diesem Artikel in der Fassung im Zeitpunkt der Veröffentlichung dieses Gesetzes (AS 1956 1543 Art. 19) entspricht heute Art. 357b Abs. 1 Bst. b in der Fassung vom 25. Juni 1971.
-[^15]: Fassung gemäss Anhang Ziff. 3 des BG vom 8. Okt. 1999 über die in die Schweiz entsandten Arbeitnehmerinnen und Arbeitnehmer, in Kraft seit 1. Juni 2004 (AS 2003 1370; BBl 1999 6128).
-[^16]: Ausdruck gemäss Ziff. I 4 der V vom 15. Juni 2012 (Neugliederung der Departemente), in Kraft seit 1. Jan. 2013 (AS 2012 3655).
-[^17]: Ausdruck gemäss Ziff. III des BG vom 15. Dez. 1989 über die Genehmigung kantonaler Erlasse durch den Bund, in Kraft seit 1. Febr. 1991 (AS 1991 362 369; BBl 1988 II 1333).
-[^18]: Ausdruck gemäss Ziff. III des BG vom 15. Dez. 1989 über die Genehmigung kantonaler Erlasse durch den Bund, in Kraft seit 1. Febr. 1991 (AS 1991 362 369; BBl 1988 II 1333).
-[^19]: Fassung gemäss Anhang Ziff. 2 des BG vom 26. Sept. 2014, in Kraft seit 1. Jan. 2016 (AS 2015 3977; BBl 2013 7057).
-[^20]: SR 281.1
-[^21]: Aufgehoben durch Ziff. II Art. 6 Ziff. 9 des BG vom 25. Juni 1971 (Der Arbeitsvertrag), mit Wirkung seit 1. Jan. 1972 (AS 1971 1465; BBl 1967 II 241).
-[^22]: Gegenwärtig Staatssekretariat für Wirtschaft (SECO)
-[^23]: Fassung gemäss Anhang Ziff. 3 des BG vom 8. Okt. 1999 über die in die Schweiz entsandten Arbeitnehmerinnen und Arbeitnehmer, in Kraft seit 1. Juni 2004 (AS 2003 1370; BBl 1999 6128).
-[^24]: BRB vom 29. Dez. 1956.
+[^4]: BBl 1954 I 125
+[^5]: Fassung gemäss Anhang Ziff. 3 des BG vom 8. Okt. 1999 über die in die Schweiz entsandten Arbeitnehmerinnen und Arbeitnehmer, in Kraft seit 1. Juni 2004 (AS 2003 1370; BBl 1999 6128).
+[^6]: SR 220. Diesem Artikel in der Fassung im Zeitpunkt der Veröffentlichung dieses Gesetzes (AS 1956 1543 Art. 19) entsprechen heute die Art. 357 und 341 Abs. 1 in der Fassung vom 25. Juni 1971.
+[^7]: SR 220. Diesem Artikel in der Fassung im Zeitpunkt der Veröffentlichung dieses Gesetzes (AS 1956 1543 Art. 19) entspricht heute Art. 357b in der Fassung vom 25. Juni 1971.
+[^8]: Eingefügt durch Anhang Ziff. 3 des BG vom 8. Okt. 1999 über die in die Schweiz entsandten Arbeitnehmerinnen und Arbeitnehmer (AS 2003 1370; BBl 1999 6128). Fassung gemäss Ziff. I 1 des BG vom 15. Juni 2012 über die Anpassung der flankierenden Massnahmen zur Personenfreizügigkeit, in Kraft seit 1. Jan. 2013 (AS 2012 6703; BBl 2012 3397).
+[^9]: SR 220
+[^10]: Eingefügt durch Anhang Ziff. 3 des BG vom 8. Okt. 1999 über die in die Schweiz entsandten Arbeitnehmerinnen und Arbeitnehmer (AS 2003 1370; BBl 1999 6128). Fassung gemäss Art. 2 Ziff. 3 des BB vom 17. Dez. 2004 über die Genehmigung und Umsetzung des Prot. über die Ausdehnung des Freizügigkeitsabkommens auf die neuen EG-Mitgliedstaaten zwischen der Schweizerischen Eidgenossenschaft einerseits und der EG und ihren Mitgliedstaaten andererseits sowie über die Genehmigung der Revision der flankierenden Massnahmen zur Personenfreizügigkeit, in Kraft seit 1. April 2006 (AS 2006 979 994; BBl 2004 5891 6565).
+[^11]: SR 220. Diesem Artikel in der Fassung im Zeitpunkt der Veröffentlichung dieses Gesetzes (AS 1956 1543 Art. 19) entspricht heute Art. 358 in der Fassung vom 25. Juni 1971.
+[^12]: SR 220. Diesem Artikel in der Fassung im Zeitpunkt der Veröffentlichung dieses Gesetzes (AS 1956 1543 Art. 19) entspricht heute Art. 357b Abs. 1 Bst. b in der Fassung vom 25. Juni 1971.
+[^13]: SR 220. Diesem Artikel in der Fassung im Zeitpunkt der Veröffentlichung dieses Gesetzes (AS 1956 1543 Art. 19) entsprechen heute die Art. 357 und 341 Abs. 1 in der Fassung vom 25. Juni 1971.
+[^14]: SR 220. Diesem Artikel in der Fassung im Zeitpunkt der Veröffentlichung dieses Gesetzes (AS 1956 1543 Art. 19) entspricht heute Art. 357b Abs. 1 in der Fassung vom 25. Juni 1971.
+[^15]: SR 220. Diesem Artikel in der Fassung im Zeitpunkt der Veröffentlichung dieses Gesetzes (AS 1956 1543 Art. 19) entspricht heute Art. 357b Abs. 1 Bst. b in der Fassung vom 25. Juni 1971.
+[^16]: Eingefügt durch Ziff. I des BG vom 26. Sept. 2025 (Einsicht in die Jahresrechnung der für die gemeinsame Durchführung verantwortlichen Organe), in Kraft seit 1. Juni 2026 (AS 2026 138; BBl 2025 125).
+[^17]: Eingefügt durch Ziff. I des BG vom 26. Sept. 2025 (Einsicht in die Jahresrechnung der für die gemeinsame Durchführung verantwortlichen Organe), in Kraft seit 1. Juni 2026 (AS 2026 138; BBl 2025 125).
+[^18]: Fassung gemäss Anhang Ziff. 3 des BG vom 8. Okt. 1999 über die in die Schweiz entsandten Arbeitnehmerinnen und Arbeitnehmer, in Kraft seit 1. Juni 2004 (AS 2003 1370; BBl 1999 6128).
+[^19]: Ausdruck gemäss Ziff. I 4 der V vom 15. Juni 2012 (Neugliederung der Departemente), in Kraft seit 1. Jan. 2013 (AS 2012 3655).
+[^20]: Ausdruck gemäss Ziff. III des BG vom 15. Dez. 1989 über die Genehmigung kantonaler Erlasse durch den Bund, in Kraft seit 1. Febr. 1991 (AS 1991 362 369; BBl 1988 II 1333).
+[^21]: Ausdruck gemäss Ziff. III des BG vom 15. Dez. 1989 über die Genehmigung kantonaler Erlasse durch den Bund, in Kraft seit 1. Febr. 1991 (AS 1991 362 369; BBl 1988 II 1333).
+[^22]: Fassung gemäss Anhang Ziff. 2 des BG vom 26. Sept. 2014, in Kraft seit 1. Jan. 2016 (AS 2015 3977; BBl 2013 7057).
+[^23]: SR 281.1
+[^24]: Aufgehoben durch Ziff. II Art. 6 Ziff. 9 des BG vom 25. Juni 1971 (Der Arbeitsvertrag), mit Wirkung seit 1. Jan. 1972 (AS 1971 1465; BBl 1967 II 241).
+[^25]: Gegenwärtig Staatssekretariat für Wirtschaft (SECO)
+[^26]: Fassung gemäss Anhang Ziff. 3 des BG vom 8. Okt. 1999 über die in die Schweiz entsandten Arbeitnehmerinnen und Arbeitnehmer, in Kraft seit 1. Juni 2004 (AS 2003 1370; BBl 1999 6128).
+[^27]: BRB vom 29. Dez. 1956.
