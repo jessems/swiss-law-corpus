@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "175.14"
 title: "Verordnung über den elektronischen Verkehr im Verwaltungsverfahren"
 lang: "de"
-version: "2022-01-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/175.14/versions/3170/show_as_json"
+version: "2026-06-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/175.14/versions/4458/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33753"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verordnung<br>über den elektronischen Verkehr im Verwaltungsverfahren
 
 (VEVV)
 
-Vom 14.12.2021 (Stand 01.01.2022)
+Vom 14.12.2021 (Stand 01.06.2026)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 
@@ -94,12 +94,14 @@ beschliesst:
 <sup>2</sup> Liegt die Verfügung zur Abholung bereit, wird eine elektronische Abholungseinladung an die elektronische Zustelladresse der Adressatin oder des Adressaten versandt. Die Abholungseinladung enthält folgende Angaben:
 
 - a. das Datum der Bereitstellung der Verfügung, und
-- b. die Internetadresse, wo die Verfügung zur Abholung bereit liegt, sowie
-- c. das Datum des letzten Tags der 7-tägigen Frist für die Abholung der Verfügung.
+- b. \* die Internetadresse, wo die Verfügung zur Abholung bereit liegt.
+- c. \* …
 
 <sup>3</sup> Die Zustellung gilt im Zeitpunkt des Herunterladens von der Zustellplattform als erfolgt.
 
-<sup>4</sup> Wird die Verfügung nicht innert der Frist gemäss Abs. 2 Bst. c heruntergeladen, gilt der 7. Tag nach der Bereitstellung als Zeitpunkt der Zustellung.
+<sup>3<sup>bis</sup></sup> Die Zustellung mit einer Plattform nach dem Bundesgesetz über die Plattformen für die elektronische Kommunikation in der Justiz (BEKJ) vom 20. Dezember 2024[^10] erfolgt mit dem erstmaligen Abruf. \*
+
+<sup>4</sup> Wird die Verfügung nicht innert 7 Tagen nach der Bereitstellung heruntergeladen oder bei einer Plattform nach BEKJ[^11] nicht innert 7 Tagen nach der Übermittlung abgerufen, gilt der 7. Tag nach der Bereitstellung bzw. Übermittlung als Zeitpunkt der Zustellung. \*
 
 GS 2021.119
 
@@ -108,12 +110,20 @@ GS 2021.119
 | Beschlussdatum | Inkraft seit | Element | Wirkung | Publiziert mit |
 |---|---|---|---|---|
 | 14.12.2021 | 01.01.2022 | Erlass | Erstfassung | GS 2021.119 |
+| 21.04.2026 | 01.06.2026 | § 8 Abs. 2, Bst. b. | geändert | 2026.018 |
+| 21.04.2026 | 01.06.2026 | § 8 Abs. 2, Bst. c. | aufgehoben | 2026.018 |
+| 21.04.2026 | 01.06.2026 | § 8 Abs. 3<sup>bis</sup> | eingefügt | 2026.018 |
+| 21.04.2026 | 01.06.2026 | § 8 Abs. 4 | geändert | 2026.018 |
 
 # Änderungstabelle - Nach Paragraf
 
 | Element | Beschlussdatum | Inkraft seit | Wirkung | Publiziert mit |
 |---|---|---|---|---|
 | Erlass | 14.12.2021 | 01.01.2022 | Erstfassung | GS 2021.119 |
+| § 8 Abs. 2, Bst. b. | 21.04.2026 | 01.06.2026 | geändert | 2026.018 |
+| § 8 Abs. 2, Bst. c. | 21.04.2026 | 01.06.2026 | aufgehoben | 2026.018 |
+| § 8 Abs. 3<sup>bis</sup> | 21.04.2026 | 01.06.2026 | eingefügt | 2026.018 |
+| § 8 Abs. 4 | 21.04.2026 | 01.06.2026 | geändert | 2026.018 |
 
 [^1]: SGS 100
 [^2]: SGS 175
@@ -124,3 +134,5 @@ GS 2021.119
 [^7]: SR 272.1
 [^8]: SGS 164.11
 [^9]: SR 943.03
+[^10]: SR 172.023
+[^11]: SR 172.023
