@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/170_170_170"
 title: "Dienstreglement der Armee vom 22. Juni 1994 (DRA)"
 short: "DRA"
 lang: "de"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/170_170_170/20220101/de/xml/fedlex-data-admin-ch-eli-cc-1995-170_170_170-20220101-de-xml-5.xml"
+version: "2026-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/170_170_170/20260601/de/xml/fedlex-data-admin-ch-eli-cc-1995-170_170_170-20260601-de-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Dienstreglement <br>der Armee
 
 (DRA)<sup>[^1]</sup>
 
-vom 22. Juni 1994 (Stand am 1. Januar 2022)
+vom 22. Juni 1994 (Stand am 1. Juni 2026)
 
 Der Schweizerische Bundesrat,
 
@@ -42,7 +42,7 @@ Das Dienstreglement:
 
 <sup>3</sup> Für das militärische Personal gilt das Dienstreglement während der Ausübung des Dienstes.[^6] Ausserhalb dieser Zeit gilt es immer dann, wenn dienstliche Pflichten zu erfüllen sind oder wenn die Uniform getragen wird.
 
-<sup>4</sup> ...[^7]
+<sup>4</sup> …[^7]
 
 ## 3 Begriffe
 
@@ -871,7 +871,7 @@ Dienstpflicht bedeutet aber nicht nur, dass die Rechte eingeschränkt werden. De
 
 ### 80a[^74] Ausweispflicht
 
-Die Angehörigen der Armee haben sich zum Zweck der Identitätskontrolle zu Beginn jedes Dienstes mit dem Marschbefehl, dem Dienstbüchlein, der Erkennungsmarke und einem gültigen amtlichen Ausweis mit Foto (Pass, Identitätskarte oder Führerausweis) auszuweisen.
+Die Angehörigen der Armee haben sich zum Zweck der Identitätskontrolle zu Beginn jedes Dienstes mit dem Marschbefehl, der Erkennungsmarke und einem gültigen amtlichen Ausweis mit Foto, wie Pass, Identitätskarte oder Führerausweis, auszuweisen.
 
 ### 81 Befolgung von Dienstvorschriften
 
@@ -945,7 +945,7 @@ Die Angehörigen der Armee arbeiten kameradschaftlich zusammen. Sie respektieren
 
 <sup>2</sup> Das Aufgebot zu Nachschiesskursen erfolgt über Aufgebotsplakate. Es werden keine Marschbefehle versandt.
 
-<sup>3</sup> Die Angehörigen der Armee müssen die militärische Meldepflicht erfüllen. Änderungen von persönlichen Daten, von Wohnadresse und Beruf sind innerhalb von vierzehn Tagen dem Sektionschef beziehungsweise dem Kreiskommando zu melden.[^84] Unverzüglich zu melden ist auch ein allfälliger Verlust des Dienstbüchleins.
+<sup>3</sup> Die Angehörigen der Armee müssen die militärische Meldepflicht erfüllen. Änderungen von persönlichen Daten, von Wohnadresse und Beruf sind innerhalb von vierzehn Tagen dem Sektionschef beziehungsweise dem Kreiskommando zu melden.[^84]
 
 <sup>4</sup> Angehörige der Armee, die sich länger als zwölf Monate im Ausland aufhalten wollen, müssen Auslandurlaub einholen. Das Gesuch ist an das zuständige Kreiskommando zu richten.[^85]
 
@@ -989,7 +989,7 @@ Die Angehörigen der Armee arbeiten kameradschaftlich zusammen. Sie respektieren
 
 <sup>2</sup> Personendaten über Angehörige der Armee dürfen nur bearbeitet werden, soweit es die Militärgesetzgebung vorsieht. Die Angehörigen der Armee sind grundsätzlich berechtigt, in die sie betreffenden Daten Einsicht zu nehmen.
 
-<sup>3</sup> Die Angehörigen der Armee haben Anspruch auf vertrauliche Behandlung der Personendaten, die im Personal-Informations-System der Armee, im Dienstbüchlein oder in anderen militärischen Akten geführt werden. Insbesondere besteht das Recht auf vertrauliche Behandlung von Daten, die aus Urteilen und Verfügungen von zivilen oder militärischen Gerichten, Verwaltungsbehörden oder Kommandostellen stammen.
+<sup>3</sup> Die Angehörigen der Armee haben Anspruch auf vertrauliche Behandlung der Personendaten, die im Personalinformationssystem der Armee und des Zivilschutzes, im Ausweis über die Erfüllung der Militärdienstpflicht oder in anderen militärischen Akten geführt werden. Insbesondere besteht das Recht auf vertrauliche Behandlung von Daten, die aus Urteilen und Verfügungen von zivilen oder militärischen Gerichten, Verwaltungsbehörden oder Kommandostellen stammen.[^88]
 
 <sup>4</sup> Die Angehörigen der Armee haben Anspruch darauf, dass das Postgeheimnis gewahrt wird und dass Ärzte und ihre Mitarbeiter sowie Seelsorger ihr Berufsgeheimnis wahren. Sie haben Anspruch darauf, dass das Personal der sozialen und psychologischen Beratungsdienste über persönliche Daten Verschwiegenheit wahrt.
 
@@ -1007,7 +1007,7 @@ Die Angehörigen der Armee arbeiten kameradschaftlich zusammen. Sie respektieren
 
 <sup>1</sup> Die Angehörigen der Armee können auch im Militärdienst ihre Meinungen frei äussern. Das gilt auch für Meinungen zum Dienst und zur Armee. Die Meinungsäusserungen dürfen aber die Erfüllung der Aufträge, den Gehorsam gegenüber den Vorgesetzten, die Disziplin, den Zusammenhalt der Truppe und den geordneten Dienstbetrieb nicht beeinträchtigen.
 
-<sup>2</sup> Im Militärdienst stehende Angehörige der Armee üben ihr Stimm- und Wahlrecht durch vorzeitige oder briefliche Stimmabgabe aus, sofern dies möglich ist.[^88]
+<sup>2</sup> Im Militärdienst stehende Angehörige der Armee üben ihr Stimm- und Wahlrecht durch vorzeitige oder briefliche Stimmabgabe aus, sofern dies möglich ist.[^89]
 
 <sup>3</sup> Den Angehörigen der Armee ist es verboten, politische Versammlungen, Kundgebungen oder Propaganda irgendwelcher Art zu organisieren oder daran teilzunehmen sowie Unterschriften für Wahlvorschläge, Volksinitiativen, Referenden und Petitionen zu sammeln:
 
@@ -1015,7 +1015,7 @@ Die Angehörigen der Armee arbeiten kameradschaftlich zusammen. Sie respektieren
 - b. im Gemeinschaftsbereich;
 - c. wenn sie die Uniform tragen.
 
-<sup>4</sup> ...[^89]
+<sup>4</sup> …[^90]
 
 ### 97 Ausübung öffentlicher Ämter
 
@@ -1023,7 +1023,7 @@ Die Angehörigen der Armee arbeiten kameradschaftlich zusammen. Sie respektieren
 
 <sup>2</sup> Mitglieder kantonaler Parlamente und Regierungen haben im Ausbildungsdienst für die Teilnahme an Ratssitzungen grundsätzlich Anspruch auf Urlaub.
 
-<sup>3</sup> Die Mitglieder der Bundesversammlung sind während der Dauer der Sessionen und der Sitzungen der Kommissionen und Fraktionen der Eidgenössischen Räte vom Ausbildungsdienst und vom Assistenzdienst befreit.[^90]
+<sup>3</sup> Die Mitglieder der Bundesversammlung sind während der Dauer der Sessionen und der Sitzungen der Kommissionen und Fraktionen der Eidgenössischen Räte vom Ausbildungsdienst und vom Assistenzdienst befreit.[^91]
 
 ### 98 Recht auf Information
 
@@ -1049,9 +1049,9 @@ Die Angehörigen der Armee arbeiten kameradschaftlich zusammen. Sie respektieren
 
 <sup>1</sup> Angehörige der Armee, die Hilfe benötigen, werden seelsorgerisch, medizinisch, psychologisch und sozial beraten und betreut. Der Sozialdienst der Armee bietet insbesondere bei persönlichen und finanziellen Problemen Unterstützung an.
 
-<sup>2</sup> In persönlichen Fragen und Angelegenheiten können sich Angehörige der Armee direkt an ihre Kommandanten, an den Truppenarzt, an den Armeeseelsorger, an den Sozialdienst der Armee, an den Psychologisch-pädagogischen Dienst der Armee oder an die Vertrauensstelle der Armee wenden.[^91]
+<sup>2</sup> In persönlichen Fragen und Angelegenheiten können sich Angehörige der Armee direkt an ihre Kommandanten, an den Truppenarzt, an den Armeeseelsorger, an den Sozialdienst der Armee, an den Psychologisch-pädagogischen Dienst der Armee oder an die Vertrauensstelle der Armee wenden.[^92]
 
-### 100a[^92] Vertrauensstelle der Armee
+### 100a[^93] Vertrauensstelle der Armee
 
 <sup>1</sup> Die Vertrauensstelle der Armee berät Angehörige der Armee bei Problemen im Zusammenhang mit dem Militärdienst. Sie koordiniert ihre Tätigkeiten mit den Personen und Stellen nach Ziffer 100 Absatz 2.
 
@@ -1069,9 +1069,9 @@ Die Angehörigen der Armee arbeiten kameradschaftlich zusammen. Sie respektieren
 
 <sup>4</sup> Bei Krankheiten und Unfällen, die während der Dienstzeit verursacht wurden, haben Angehörige der Armee Anspruch auf die Leistungen der Militärversicherung.
 
-<sup>5</sup> Während der Dienstzeit gehen die Fahrten mit öffentlichen Verkehrsmitteln zulasten des Bundes.[^93]
+<sup>5</sup> Während der Dienstzeit gehen die Fahrten mit öffentlichen Verkehrsmitteln zulasten des Bundes.[^94]
 
-<sup>6</sup> Angehörige der Armee haben Anspruch auf kostenlose Beförderung von Briefen und Paketen im Rahmen der Vorschriften der Feldpost.[^94]
+<sup>6</sup> Angehörige der Armee haben Anspruch auf kostenlose Beförderung von Briefen und Paketen im Rahmen der Vorschriften der Feldpost.[^95]
 
 <sup>7</sup> In dringenden Fällen können Angehörige der Armee über das «Büro Schweiz» im Rückrufverfahren erreicht werden.
 
@@ -1089,7 +1089,7 @@ Ist ein Angehöriger der Armee der Überzeugung, es sei ihm Unrecht getan worden
 
 <sup>3</sup> Der Kommandant gewährt die persönliche Aussprache so rasch wie möglich. Wenn nötig nimmt er weitere Abklärungen vor. Er teilt dem Angehörigen der Armee mit, wie er die Angelegenheit beurteilt und wie er weiter vorgehen will.
 
-### 104[^95] Dienstbeschwerde
+### 104[^96] Dienstbeschwerde
 
 <sup>1</sup> Die Angehörigen der Armee können schriftlich Dienstbeschwerde erheben, wenn sie der Überzeugung sind, ein militärischer Vorgesetzter, ein anderer Angehöriger der Armee oder eine Militärbehörde habe ihnen Unrecht getan.
 
@@ -1102,7 +1102,7 @@ Ist ein Angehöriger der Armee der Überzeugung, es sei ihm Unrecht getan worden
 - e. Qualifikationen und Entscheide im Rahmen von Beförderungsverfahren;
 - f. Ernennung zum Fachoffizier und Entzug der Offiziersfunktion;
 - g. Verfügungen über die Verlängerung der Militärdienstpflicht;
-- h.[^96] ...
+- h.[^97] …
 - i. Abgabe und Entzug des militärischen Führerausweises;
 - j. Einstellung im Flug- oder Fallschirmsprungdienst;
 - k. Verleihung und Entzug von militärischen Auszeichnungen;
@@ -1161,7 +1161,7 @@ Ist ein Angehöriger der Armee der Überzeugung, es sei ihm Unrecht getan worden
 
 <sup>1</sup> Der Entscheid über die Dienstbeschwerde kann vom Beschwerdeführer und vom Beschwerdegegner schriftlich bei der nächsthöheren Stelle angefochten werden. Deren Entscheid kann beim VBS angefochten werden. Das VBS entscheidet endgültig.
 
-<sup>2</sup> Entscheide der kantonalen Militärbehörden können direkt beim VBS angefochten werden, wenn das kantonale Recht nicht den Weiterzug an die Kantonsregierung vorsieht.[^97]
+<sup>2</sup> Entscheide der kantonalen Militärbehörden können direkt beim VBS angefochten werden, wenn das kantonale Recht nicht den Weiterzug an die Kantonsregierung vorsieht.[^98]
 
 <sup>3</sup> Entscheide der Vorinstanzen sind dem Anfechtungsschreiben beizulegen.
 
@@ -1175,17 +1175,17 @@ Die Angehörigen der Armee sind dem Militärstrafrecht (Militärstrafgesetz, Mil
 
 Eine Besonderheit des Militärstrafrechts besteht darin, dass Ordnungswidrigkeiten und geringfügige Verstösse gegen Strafbestimmungen disziplinarisch geahndet werden können. Wer im Militärdienst eine nicht besonders ins Gewicht fallende Verfehlung begeht, wird deswegen also nicht gleich dem Richter überwiesen. Er muss sich seinem Kommandanten gegenüber verantworten, der ihn kennt und auch die besonderen Umstände berücksichtigt, die der Militärdienst mit sich bringt.
 
-Disziplinarstrafen sind: Verweis, Ausgangssperre, Disziplinarbusse und Arrest.[^98]
+Disziplinarstrafen sind: Verweis, Ausgangssperre, Disziplinarbusse und Arrest.[^99]
 
-Eine Disziplinarstrafverfügung kann beim nächsthöheren Kommandanten angefochten werden. Der Beschwerdeentscheid dieses Kommandanten kann, wenn er auf Arrest oder Busse mit einem Betrag von 300 Franken oder mehr lautet, an den Ausschuss des Militärappellationsgerichts weitergezogen werden.[^99]
+Eine Disziplinarstrafverfügung kann beim nächsthöheren Kommandanten angefochten werden. Der Beschwerdeentscheid dieses Kommandanten kann, wenn er auf Arrest oder Busse mit einem Betrag von 300 Franken oder mehr lautet, an den Ausschuss des Militärappellationsgerichts weitergezogen werden.[^100]
 
-...[^100]
+…[^101]
 
 # 10. Kapitel: Schlussbestimmungen
 
-## 110[^101] Aufhebung bisherigen Rechts
+## 110[^102] Aufhebung bisherigen Rechts
 
-Das Dienstreglement der Schweizerischen Armee (DR 80) vom 27. Juni 1979[^102] wird aufgehoben.
+Das Dienstreglement der Schweizerischen Armee (DR 80) vom 27. Juni 1979[^103] wird aufgehoben.
 
 ## 111 Inkrafttreten
 
@@ -1273,7 +1273,7 @@ Die Vorschriften für den Dienstbetrieb werden im Friedensförderungsdienst der 
 
 <sup>3</sup> Das VBS entscheidet über das Tragen der Uniform und die Benützung von Dienstfahrzeugen während der festgelegten Freitage und der Ferien.
 
-<sup>4</sup> Während des Einsatzes gibt es keinen Ausgang oder Urlaub. Die Freizeit ergibt sich aus der arbeitsfreien Zeit gemäss der Verordnung vom 2. Dezember 2005[^103] über das Personal für die Friedensförderung, die Stärkung der Menschenrechte und die humanitäre Hilfe und den Befehlen für den Dienstbetrieb.
+<sup>4</sup> Während des Einsatzes gibt es keinen Ausgang oder Urlaub. Die Freizeit ergibt sich aus der arbeitsfreien Zeit gemäss der Verordnung vom 2. Dezember 2005[^104] über das Personal für die Friedensförderung, die Stärkung der Menschenrechte und die humanitäre Hilfe und den Befehlen für den Dienstbetrieb.
 
 ### 10 Ausweise
 
@@ -1366,7 +1366,7 @@ Die Bestimmungen über Seelsorge und Gottesdienst (Ziff. 63–65 DRA) gelten nur
 [^71]: Fassung gemäss Ziff. I 4 der V vom 3. Dez. 2010, in Kraft seit 1. Jan. 2011 (AS 2010 5971).
 [^72]: Fassung gemäss Ziff. I 4 der V vom 3. Dez. 2010, in Kraft seit 1. Jan. 2011 (AS 2010 5971).
 [^73]: Fassung gemäss Ziff. I der V vom 22. Nov. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 7383).
-[^74]: Eingefügt durch Ziff. I der V vom 19. Nov. 2014, in Kraft seit 1. Jan. 2015 (AS 2014 4341).
+[^74]: Eingefügt durch Ziff. I der V vom 19. Nov. 2014 (AS 2014 4341). Fassung gemäss Anhang Ziff. 1 der V vom 1. April 2026, in Kraft seit 1. Juni 2026 (AS 2026 174).
 [^75]: Fassung gemäss Ziff. I 4 der V vom 3. Dez. 2010, in Kraft seit 1. Jan. 2011 (AS 2010 5971).
 [^76]: Fassung gemäss Ziff. I der V vom 19. Dez. 2003, in Kraft seit 1. März 2004 (AS 2004 729).
 [^77]: Fassung gemäss Ziff. I der V vom 19. Dez. 2003, in Kraft seit 1. März 2004 (AS 2004 729).
@@ -1376,23 +1376,24 @@ Die Bestimmungen über Seelsorge und Gottesdienst (Ziff. 63–65 DRA) gelten nur
 [^81]: SR 321.0
 [^82]: Fassung gemäss Ziff. I der V vom 19. Dez. 2003, in Kraft seit 1. März 2004 (AS 2004 729).
 [^83]: Fassung gemäss Ziff. I 4 der V vom 3. Dez. 2010, in Kraft seit 1. Jan. 2011 (AS 2010 5971).
-[^84]: Fassung des Satzes gemäss Ziff. I der V vom 19. Dez. 2003, in Kraft seit 1. März 2004 (AS 2004 729).
+[^84]: Fassung gemäss Anhang Ziff. 1 der V vom 1. April 2026, in Kraft seit 1. Juni 2026 (AS 2026 174).
 [^85]: Fassung gemäss Ziff. I der V vom 19. Dez. 2003, in Kraft seit 1. März 2004 (AS 2004 729).
 [^86]: Satz eingefügt durch Ziff. I der V vom 19. Dez. 2003, in Kraft seit 1. März 2004 (AS 2004 729).
 [^87]: Fassung gemäss Ziff. I der V vom 19. Dez. 2003, in Kraft seit 1. März 2004 (AS 2004 729).
-[^88]: Fassung gemäss Ziff. I der V vom 19. Dez. 2003, in Kraft seit 1. März 2004 (AS 2004 729).
-[^89]: Aufgehoben durch Ziff. II 2 der V vom 28. Nov. 2014, mit Wirkung seit 1. Jan. 2015 (AS 2014 4493).
-[^90]: Fassung gemäss Ziff. I der V vom 19. Dez. 2003, in Kraft seit 1. März 2004 (AS 2004 729).
-[^91]: Fassung gemäss Ziff. I der V vom 30. Juni 2021, in Kraft seit 1. Jan. 2022 (AS 2021 451).
-[^92]: Eingefügt durch Ziff. I der V vom 30. Juni 2021, in Kraft seit 1. Jan. 2022 (AS 2021 451).
-[^93]: Fassung gemäss Ziff. I der V vom 19. Dez. 2003, in Kraft seit 1. März 2004 (AS 2004 729).
+[^88]: Fassung gemäss Anhang Ziff. 1 der V vom 1. April 2026, in Kraft seit 1. Juni 2026 (AS 2026 174).
+[^89]: Fassung gemäss Ziff. I der V vom 19. Dez. 2003, in Kraft seit 1. März 2004 (AS 2004 729).
+[^90]: Aufgehoben durch Ziff. II 2 der V vom 28. Nov. 2014, mit Wirkung seit 1. Jan. 2015 (AS 2014 4493).
+[^91]: Fassung gemäss Ziff. I der V vom 19. Dez. 2003, in Kraft seit 1. März 2004 (AS 2004 729).
+[^92]: Fassung gemäss Ziff. I der V vom 30. Juni 2021, in Kraft seit 1. Jan. 2022 (AS 2021 451).
+[^93]: Eingefügt durch Ziff. I der V vom 30. Juni 2021, in Kraft seit 1. Jan. 2022 (AS 2021 451).
 [^94]: Fassung gemäss Ziff. I der V vom 19. Dez. 2003, in Kraft seit 1. März 2004 (AS 2004 729).
 [^95]: Fassung gemäss Ziff. I der V vom 19. Dez. 2003, in Kraft seit 1. März 2004 (AS 2004 729).
-[^96]: Aufgehoben durch Beilage 2 Ziff. 1 der V vom 21. Nov. 2007, mit Wirkung seit 1. Jan. 2008 (AS 2007 6751).
-[^97]: Fassung gemäss Ziff. I der V vom 19. Dez. 2003, in Kraft seit 1. März 2004 (AS 2004 729).
+[^96]: Fassung gemäss Ziff. I der V vom 19. Dez. 2003, in Kraft seit 1. März 2004 (AS 2004 729).
+[^97]: Aufgehoben durch Beilage 2 Ziff. 1 der V vom 21. Nov. 2007, mit Wirkung seit 1. Jan. 2008 (AS 2007 6751).
 [^98]: Fassung gemäss Ziff. I der V vom 19. Dez. 2003, in Kraft seit 1. März 2004 (AS 2004 729).
-[^99]: Fassung des Satzes gemäss Ziff. I der V vom 19. Dez. 2003, in Kraft seit 1. März 2004 (AS 2004 729).
-[^100]: Aufgehoben durch Ziff. I der V vom 19. Dez. 2003, mit Wirkung seit 1. März 2004 (AS 2004 729).
-[^101]: Fassung gemäss Ziff. I der V vom 19. Dez. 2003, in Kraft seit 1. März 2004 (AS 2004 729).
-[^102]: [AS 1980 16, 1995 170 Ziff. 110 Abs. 1 Bst. a in der Fassung des 22. Juni 1994]
-[^103]: SR 172.220.111.9
+[^99]: Fassung gemäss Ziff. I der V vom 19. Dez. 2003, in Kraft seit 1. März 2004 (AS 2004 729).
+[^100]: Fassung des Satzes gemäss Ziff. I der V vom 19. Dez. 2003, in Kraft seit 1. März 2004 (AS 2004 729).
+[^101]: Aufgehoben durch Ziff. I der V vom 19. Dez. 2003, mit Wirkung seit 1. März 2004 (AS 2004 729).
+[^102]: Fassung gemäss Ziff. I der V vom 19. Dez. 2003, in Kraft seit 1. März 2004 (AS 2004 729).
+[^103]: [AS 1980 16, 1995 170 Ziff. 110 Abs. 1 Bst. a in der Fassung des 22. Juni 1994]
+[^104]: SR 172.220.111.9

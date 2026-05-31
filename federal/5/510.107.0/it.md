@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1995/170_170_170"
 title: "Regolamento di servizio dell'esercito del 22 giugno 1994 (RSE)"
 short: "RSE"
 lang: "it"
-version: "2022-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/170_170_170/20220101/it/xml/fedlex-data-admin-ch-eli-cc-1995-170_170_170-20220101-it-xml-5.xml"
+version: "2026-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1995/170_170_170/20260601/it/xml/fedlex-data-admin-ch-eli-cc-1995-170_170_170-20260601-it-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Regolamento<br>di servizio dell’esercito
 
 (RSE)[^1]
 
-del 22 giugno 1994 (Stato 1° gennaio 2022)
+del 22 giugno 1994 (Stato 1° giugno 2026)
 
 Il Consiglio federale svizzero,
 
@@ -905,7 +905,7 @@ Obbligo di prestare servizio non significa unicamente che i diritti vengono limi
 
 ### 80a[^73] Obbligo di esibire un documento di legittimazione
 
-Ai fini del controllo dell’identità, i militari devono certificare la propria identità all’inizio di ogni servizio mediante l’ordine di marcia, il libretto di servizio, la targhetta di riconoscimento e un documento di legittimazione ufficiale valido corredato di una fotografia (passaporto, carta d’identità o licenza di condurre).
+Ai fini del controllo dell’identità, i militari devono certificare la propria identità all’inizio di ogni servizio mediante l’ordine di marcia, la targhetta di riconoscimento e un documento di legittimazione ufficiale valido corredato di una fotografia come il passaporto, la carta d’identità o la licenza di condurre.
 
 ### 81 Rispetto delle prescrizioni di servizio
 
@@ -979,7 +979,7 @@ I militari collaborano in spirito di camerateria. Essi rispettano la personalit�
 
 <sup>2</sup> La convocazione ai corsi per ritardatari ha luogo mediante affissi pubblici di chiamata. Non vengono inviati ordini di marcia.
 
-<sup>3</sup> I militari devono adempiere all’obbligo di notificazione militare. I cambiamenti di dati personali, dell’indirizzo e della professione devono essere annunciati entro due settimane al caposezione militare o al comando di circondario.[^83] Anche l’eventuale perdita del libretto di servizio va annunciata senza indugio.
+<sup>3</sup> I militari devono adempiere all’obbligo di notificazione militare. I cambiamenti di dati personali, dell’indirizzo e della professione devono essere annunciati entro due settimane al caposezione militare o al comando di circondario.[^83]
 
 <sup>4</sup> I militari che intendono soggiornare più di dodici mesi all’estero devono chiedere un congedo per l’estero. La domanda di congedo dev’essere presentata al comando di circondario competente.[^84]
 
@@ -1023,7 +1023,7 @@ I militari collaborano in spirito di camerateria. Essi rispettano la personalit�
 
 <sup>2</sup> Dati personali di militari possono essere registrati solo nella misura prevista dalla legislazione militare. Per principio, i militari hanno diritto di prendere conoscenza dei dati che li concernono.
 
-<sup>3</sup> I militari hanno diritto che i dati personali contenuti nel sistema informatico di gestione del personale dell’esercito, nel libretto di servizio o in altri documenti militari siano trattati confidenzialmente. Esiste, in particolare, il diritto al trattamento confidenziale di dati provenienti da sentenze e decisioni di tribunali civili o militari, autorità amministrative od organi di comando.
+<sup>3</sup> I militari hanno diritto che i dati personali contenuti nel Sistema di gestione del personale dell’esercito e della protezione civile, nell’attestato di adempimento dell’obbligo di prestare servizio militare o in altri documenti militari siano trattati confidenzialmente. Esiste, in particolare, il diritto al trattamento confidenziale di dati provenienti da sentenze e decisioni di tribunali civili o militari, autorità amministrative od organi di comando.[^87]
 
 <sup>4</sup> I militari hanno diritto che il segreto postale sia tutelato e che i medici, i loro collaboratori e i cappellani militari mantengano il segreto professionale. Hanno diritto che il personale dei servizi di consulenza sociale e psicologica mantenga il segreto sui loro dati personali.
 
@@ -1041,7 +1041,7 @@ I militari collaborano in spirito di camerateria. Essi rispettano la personalit�
 
 <sup>1</sup> I militari possono esprimere liberamente le loro opinioni anche in servizio. Ciò vale anche per le opinioni sul servizio e sull’esercito. Quanto espresso non deve tuttavia pregiudicare l’adempimento del compito, l’obbedienza ai superiori, la disciplina, la coesione della truppa e l’andamento ordinato del servizio.
 
-<sup>2</sup> Per quanto possibile, durante il servizio militare i militari esercitano il diritto di voto e di elezione mediante il voto anticipato o il voto per corrispondenza.[^87]
+<sup>2</sup> Per quanto possibile, durante il servizio militare i militari esercitano il diritto di voto e di elezione mediante il voto anticipato o il voto per corrispondenza.[^88]
 
 <sup>3</sup> Ai militari è vietato organizzare o partecipare ad assemblee politiche, manifestazioni politiche o attività di propaganda politica di qualsiasi tipo, come pure raccogliere firme per candidature elettorali, iniziative popolari, referendum e petizioni:
 
@@ -1049,7 +1049,7 @@ I militari collaborano in spirito di camerateria. Essi rispettano la personalit�
 - b. nel settore comunitario;
 - c. quando portano l’uniforme.
 
-<sup>4</sup> ...[^88]
+<sup>4</sup> ...[^89]
 
 ### 97 Esercizio di cariche pubbliche
 
@@ -1057,7 +1057,7 @@ I militari collaborano in spirito di camerateria. Essi rispettano la personalit�
 
 <sup>2</sup> Durante il servizio d’istruzione, i membri dei Parlamenti e dei Governi cantonali hanno, in linea di principio, diritto al congedo per partecipare alle sedute dei loro Consigli.
 
-<sup>3</sup> I membri dell’Assemblea federale sono dispensati dal servizio d’istruzione e dal servizio d’appoggio per la durata delle sessioni e delle sedute di commissioni o gruppi delle Camere federali.[^89]
+<sup>3</sup> I membri dell’Assemblea federale sono dispensati dal servizio d’istruzione e dal servizio d’appoggio per la durata delle sessioni e delle sedute di commissioni o gruppi delle Camere federali.[^90]
 
 ### 98 Diritto all’informazione
 
@@ -1083,9 +1083,9 @@ I militari collaborano in spirito di camerateria. Essi rispettano la personalit�
 
 <sup>1</sup> I militari che hanno bisogno d’aiuto possono beneficiare di una consulenza e assistenza spirituale, medica, psicologica e sociale. Il servizio sociale dell’esercito offre il suo sostegno, in particolare in questioni personali e finanziarie.
 
-<sup>2</sup> Per le questioni di carattere personale i militari possono rivolgersi direttamente al loro comandante, al medico di truppa, al cappellano militare, al Servizio sociale dell’esercito, al Servizio psicopedagogico dell’esercito o all’Organo di mediazione dell’esercito.[^90]
+<sup>2</sup> Per le questioni di carattere personale i militari possono rivolgersi direttamente al loro comandante, al medico di truppa, al cappellano militare, al Servizio sociale dell’esercito, al Servizio psicopedagogico dell’esercito o all’Organo di mediazione dell’esercito.[^91]
 
-### 100a[^91] Organo di mediazione dell’esercito
+### 100a[^92] Organo di mediazione dell’esercito
 
 <sup>1</sup> L’Organo di mediazione dell’esercito consiglia i militari in caso di problemi relativi al servizio militare. Coordina le sue attività con le persone e gli organi di cui al numero 100 capoverso 2.
 
@@ -1103,9 +1103,9 @@ I militari collaborano in spirito di camerateria. Essi rispettano la personalit�
 
 <sup>4</sup> In caso di malattie o di infortuni intervenuti durante il servizio, i militari hanno diritto alle prestazioni dell’assicurazione militare.
 
-<sup>5</sup> Durante il servizio i viaggi effettuati con mezzi di trasporto pubblici sono a carico della Confederazione.[^92]
+<sup>5</sup> Durante il servizio i viaggi effettuati con mezzi di trasporto pubblici sono a carico della Confederazione.[^93]
 
-<sup>6</sup> I militari hanno diritto all’invio gratuito di lettere e pacchi, conformemente alle prescrizioni della posta da campo.[^93]
+<sup>6</sup> I militari hanno diritto all’invio gratuito di lettere e pacchi, conformemente alle prescrizioni della posta da campo.[^94]
 
 <sup>7</sup> In casi urgenti i militari possono essere raggiunti mediante la procedura di richiamo tramite l’«Ufficio Svizzera».
 
@@ -1123,7 +1123,7 @@ Il militare convinto di aver subìto un torto deve in primo luogo cercare di com
 
 <sup>3</sup> Il comandante accorda il colloquio il più presto possibile. Se necessario, raccoglie più ampie informazioni. Egli comunica al militare il suo parere e come intende procedere ulteriormente.
 
-### 104[^94] Reclamo
+### 104[^95] Reclamo
 
 <sup>1</sup> I militari possono presentare reclamo per scritto se sono convinti di avere subìto un torto da parte di un superiore militare, di un altro militare o da un’autorità militare.
 
@@ -1136,7 +1136,7 @@ Il militare convinto di aver subìto un torto deve in primo luogo cercare di com
 - e. qualificazioni e decisioni nell’ambito di procedure di promozione;
 - f. nomina a ufficiale specialista e revoca della funzione d’ufficiale;
 - g. decisioni concernenti la proroga dell’obbligo di prestare servizio militare;
-- h.[^95] ...
+- h.[^96] ...
 - i. consegna e ritiro della licenza di condurre militare;
 - j. sospensione dal servizio di volo o di lancio con il paracadute;
 - k. conferimento e ritiro di distinzioni militari;
@@ -1195,7 +1195,7 @@ Il militare convinto di aver subìto un torto deve in primo luogo cercare di com
 
 <sup>1</sup> La decisione sul reclamo può essere impugnata per scritto tanto dal reclamante quanto dalla controparte presso l’istanza immediatamente superiore. La decisione di quest’ultima può essere impugnata presso il DDPS la cui decisione è definitiva.
 
-<sup>2</sup> Le decisioni delle autorità militari cantonali possono essere impugnate direttamente dinanzi al DDPS, sempreché il diritto cantonale non preveda un ricorso dinanzi al Governo cantonale.[^96]
+<sup>2</sup> Le decisioni delle autorità militari cantonali possono essere impugnate direttamente dinanzi al DDPS, sempreché il diritto cantonale non preveda un ricorso dinanzi al Governo cantonale.[^97]
 
 <sup>3</sup> Al ricorso vanno allegate le decisioni delle istanze che si sono pronunciate in precedenza.
 
@@ -1209,17 +1209,17 @@ I militari sono soggetti al diritto penale militare (Codice penale militare e Pr
 
 Una particolarità del diritto penale militare consiste nel fatto che l’inosservanza di prescrizioni d’ordine e i casi lievi d’infrazione contro disposizioni penali possono essere puniti disciplinarmente. Chi, durante il servizio militare, commette una mancanza di poca importanza non è quindi rinviato senz’altro dinanzi al giudice. Egli deve risponderne al proprio comandante, che lo conosce e che prende in considerazione anche le circostanze particolari inerenti al servizio militare.
 
-Le pene disciplinari sono: la riprensione, il divieto d’uscita, la multa disciplinare e gli arresti.[^97]
+Le pene disciplinari sono: la riprensione, il divieto d’uscita, la multa disciplinare e gli arresti.[^98]
 
-Una decisione penale disciplinare può essere impugnata presso il comandante immediatamente superiore. La decisione di tale comandante può essere impugnata, se infligge arresti o una multa per un importo pari o superiore a 300 franchi, presso la sezione del tribunale militare di appello.[^98]
+Una decisione penale disciplinare può essere impugnata presso il comandante immediatamente superiore. La decisione di tale comandante può essere impugnata, se infligge arresti o una multa per un importo pari o superiore a 300 franchi, presso la sezione del tribunale militare di appello.[^99]
 
-...[^99]
+...[^100]
 
 # Capitolo 10: Disposizioni finali
 
-## 110[^100] Diritto previgente: abrogazione
+## 110[^101] Diritto previgente: abrogazione
 
-Il regolamento di servizio dell’esercito svizzero (RS 80) del 27 giugno 1979[^101] è abrogato.
+Il regolamento di servizio dell’esercito svizzero (RS 80) del 27 giugno 1979[^102] è abrogato.
 
 ## 111 Entrata in vigore
 
@@ -1307,7 +1307,7 @@ In servizio di promovimento della pace le prescrizioni relative all’andamento 
 
 <sup>3</sup> Il DDPS decide in merito al porto dell’uniforme e all’utilizzazione dei veicoli di servizio durante i giorni di libero stabiliti e le vacanze.
 
-<sup>4</sup> Durante l’impiego non sono previsti uscite né congedi. Il tempo libero corrisponde al tempo non lavorativo conformemente all’ordinanza del 2 dicembre 2005[^102] sul personale impiegato per la promozione della pace, il rafforzamento dei diritti dell’uomo e l’aiuto umanitario e agli ordini per l’andamento del servizio.
+<sup>4</sup> Durante l’impiego non sono previsti uscite né congedi. Il tempo libero corrisponde al tempo non lavorativo conformemente all’ordinanza del 2 dicembre 2005[^103] sul personale impiegato per la promozione della pace, il rafforzamento dei diritti dell’uomo e l’aiuto umanitario e agli ordini per l’andamento del servizio.
 
 ### 10 Documenti d’identità
 
@@ -1327,105 +1327,106 @@ Il DDPS stabilisce quali beni personali possono essere importati o esportati in 
 
 Le disposizioni concernenti l’assistenza spirituale e le funzioni religiose (n. 63–65 RSE) sono applicabili soltanto nella misura in cui le circostanze e le condizioni particolari nel luogo d’intervento lo consentono.
 
-[^1]: Nuovo testo giusta il n. I dell’O del 22 nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 7383).
+[^1]: Nuovo testo giusta la cifra I dell’O del 22 nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 7383).
 [^2]: RS 510.10
-[^3]: Nuovo testo giusta il n. I dell’O del 19 dic. 2003, in vigore dal 1° mar. 2004 (RU 2004 729).
-[^4]: Nuovo testo giusta il n. I dell’O del 19 dic. 2003, in vigore dal 1° mar. 2004 (RU 2004 729).
-[^5]: Nuovo testo giusta il n. I dell’O del 22 nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 7383).
-[^6]: Nuovo testo giusta il n. I dell’O del 19 dic. 2003, in vigore dal 1° mar. 2004 (RU 2004 729).
-[^7]: Abrogato dal n. I dell’O del 22 nov. 2017, con effetto dal 1° gen. 2018 (RU 2017 7383).
-[^8]: Nuovo testo del per. giusta il n. I dell’O del 19 dic. 2003, in vigore dal 1° mar. 2004 (RU 2004 729).
-[^9]: Nuovo testo giusta il n. I dell’O del 19 dic. 2003, in vigore dal 1° mar. 2004 (RU 2004 729).
+[^3]: Nuovo testo giusta la cifra I dell’O del 19 dic. 2003, in vigore dal 1° mar. 2004 (RU 2004 729).
+[^4]: Nuovo testo giusta la cifra I dell’O del 19 dic. 2003, in vigore dal 1° mar. 2004 (RU 2004 729).
+[^5]: Nuovo testo giusta la cifra I dell’O del 22 nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 7383).
+[^6]: Nuovo testo giusta la cifra I dell’O del 19 dic. 2003, in vigore dal 1° mar. 2004 (RU 2004 729).
+[^7]: Abrogato dalla cifra I dell’O del 22 nov. 2017, con effetto dal 1° gen. 2018 (RU 2017 7383).
+[^8]: Nuovo testo del per. giusta la cifra I dell’O del 19 dic. 2003, in vigore dal 1° mar. 2004 (RU 2004 729).
+[^9]: Nuovo testo giusta la cifra I dell’O del 19 dic. 2003, in vigore dal 1° mar. 2004 (RU 2004 729).
 [^10]: RS 101
-[^11]: Nuovo testo della parte introduttiva giusta il n. I dell’O del 22 nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 7383).
-[^12]: Nuovo testo giusta il n. I dell’O del 22 nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 7383).
-[^13]: Abrogato dal n. I dell’O del 22 nov. 2017, con effetto dal 1° gen. 2018 (RU 2017 7383).
-[^14]: Nuovo testo giusta il n. I dell’O del 22 nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 7383).
-[^15]: Nuovo testo giusta il n. I 4 dell’O del 3 dic. 2010, in vigore dal 1° gen. 2011 (RU 2010 5971).
-[^16]: Nuovo testo giusta il n. I 4 dell’O del 3 dic. 2010, in vigore dal 1° gen. 2011 (RU 2010 5971).
-[^17]: Nuovo testo del per. giusta il n. I dell’O del 19 dic. 2003, in vigore dal 1° mar. 2004 (RU 2004 729).
-[^18]: Secondo e terzo per. introdotti dal n. I dell’O del 19 dic. 2003, in vigore dal 1° mar. 2004 (RU 2004 729).
-[^19]: Nuovo testo dell’ultima riga giusta il n. I dell’O del 22 nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 7383).
-[^20]: Nuovo testo giusta il n. I 4 dell’O del 3 dic. 2010, in vigore dal 1° gen. 2011 (RU 2010 5971).
-[^21]: Nuovo testo giusta il n. I dell’O del 19 dic. 2003, in vigore dal 1° mar. 2004 (RU 2004 729).
-[^22]: Nuovo testo giusta il n. I dell’O del 19 dic. 2003, in vigore dal 1° mar. 2004 (RU 2004 729).
-[^23]: Nuovo testo giusta il n. I dell’O del 19 dic. 2003, in vigore dal 1° mar. 2004 (RU 2004 729).
-[^24]: Nuovo testo del per. giusta il n. I dell’O del 19 dic. 2003, in vigore dal 1° mar. 2004 (RU 2004 729).
-[^25]: Nuovo testo giusta il n. I dell’O del 22 nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 7383).
-[^26]: Nuovo testo giusta il n. I dell’O del 19 dic. 2003, in vigore dal 1° mar. 2004 (RU 2004 729).
-[^27]: Nuovo testo giusta il n. I dell’O del 19 dic. 2003, in vigore dal 1° mar. 2004 (RU 2004 729).
-[^28]: Nuova espr. giusta il n. I dell’O del 19 dic. 2003, in vigore dal 1° mar. 2004 (RU 2004 729). Di detta mod. è tenuto conto in tutto il presente testo.
-[^29]: Nuovo testo giusta il n. I dell’O del 19 dic. 2003, in vigore dal 1° mar. 2004 (RU 2004 729).
-[^30]: Nuovo testo giusta il n. I dell’O del 19 dic. 2003, in vigore dal 1° mar. 2004 (RU 2004 729).
-[^31]: Nuovo testo giusta il n. I dell’O del 19 dic. 2003, in vigore dal 1° mar. 2004 (RU 2004 729).
-[^32]: Nuovo testo giusta il n. I dell’O del 19 dic. 2003, in vigore dal 1° mar. 2004 (RU 2004 729).
-[^33]: Nuovo testo giusta il n. I dell’O del 19 dic. 2003, in vigore dal 1° mar. 2004 (RU 2004 729).
-[^34]: Nuovo testo del primo e secondo per. giusta il n. I dell’O del 19 dic. 2003, in vigore dal 1° mar. 2004 (RU 2004 729).
-[^35]: Nuovo testo giusta il n. I dell’O del 19 dic. 2003, in vigore dal 1° mar. 2004 (RU 2004 729).
-[^36]: Nuovo testo giusta il n. I dell’O del 19 dic. 2003, in vigore dal 1° mar. 2004 (RU 2004 729).
-[^37]: Nuovo testo giusta il n. I dell’O del 19 dic. 2003, in vigore dal 1° mar. 2004 (RU 2004 729).
-[^38]: Nuovo testo giusta il n. I dell’O del 19 dic. 2003, in vigore dal 1° mar. 2004 (RU 2004 729).
-[^39]: Nuovo testo giusta il n. I dell’O del 19 dic. 2003, in vigore dal 1° mar. 2004 (RU 2004 729).
-[^40]: Introdotto dal n. I dell’O del 19 nov. 2014, in vigore dal 1° gen. 2015 (RU 2014 4341).
-[^41]: Nuovo testo giusta il n. I dell’O del 19 dic. 2003, in vigore dal 1° mar. 2004 (RU 2004 729).
-[^42]: Nuovo testo del per. giusta il n. I dell’O del 19 dic. 2003, in vigore dal 1° mar. 2004 (RU 2004 729).
-[^43]: Nuovo testo giusta il n. I dell’O del 19 dic. 2003, in vigore dal 1° mar. 2004 (RU 2004 729).
-[^44]: Nuovo testo giusta il n. I 4 dell’O del 3 dic. 2010, in vigore dal 1° gen. 2011 (RU 2010 5971).
-[^45]: Nuovo testo giusta il n. I 4 dell’O del 3 dic. 2010, in vigore dal 1° gen. 2011 (RU 2010 5971).
-[^46]: Nuovo testo giusta il n. I dell’O del 19 dic. 2003, in vigore dal 1° mar. 2004 (RU 2004 729).
-[^47]: Nuovo testo giusta il n. I dell’O del 19 dic. 2003, in vigore dal 1° mar. 2004 (RU 2004 729).
-[^48]: Nuovo testo giusta il n. I dell’O del 22 nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 7383).
-[^49]: Introdotto dal n. I dell’O del 22 nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 7383).
-[^50]: Introdotto dal n. I dell’O del 22 nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 7383).
-[^51]: Introdotto dal n. I dell’O del 22 nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 7383).
-[^52]: Nuovo testo giusta il n. I dell’O del 30 giu. 2021, in vigore dal 1° gen. 2022 (RU 2021 451).
-[^53]: Nuovo testo giusta il n. I dell’O del 30 giu. 2021, in vigore dal 1° gen. 2022 (RU 2021 451).
+[^11]: Nuovo testo della parte introduttiva giusta la cifra I dell’O del 22 nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 7383).
+[^12]: Nuovo testo giusta la cifra I dell’O del 22 nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 7383).
+[^13]: Abrogato dalla cifra I dell’O del 22 nov. 2017, con effetto dal 1° gen. 2018 (RU 2017 7383).
+[^14]: Nuovo testo giusta la cifra I dell’O del 22 nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 7383).
+[^15]: Nuovo testo giusta la cifra I n. 4 dell’O del 3 dic. 2010, in vigore dal 1° gen. 2011 (RU 2010 5971).
+[^16]: Nuovo testo giusta la cifra I n. 4 dell’O del 3 dic. 2010, in vigore dal 1° gen. 2011 (RU 2010 5971).
+[^17]: Nuovo testo del per. giusta la cifra I dell’O del 19 dic. 2003, in vigore dal 1° mar. 2004 (RU 2004 729).
+[^18]: Secondo e terzo per. introdotti dalla cifra I dell’O del 19 dic. 2003, in vigore dal 1° mar. 2004 (RU 2004 729).
+[^19]: Nuovo testo dell’ultima riga giusta la cifra I dell’O del 22 nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 7383).
+[^20]: Nuovo testo giusta la cifra I n. 4 dell’O del 3 dic. 2010, in vigore dal 1° gen. 2011 (RU 2010 5971).
+[^21]: Nuovo testo giusta la cifra I dell’O del 19 dic. 2003, in vigore dal 1° mar. 2004 (RU 2004 729).
+[^22]: Nuovo testo giusta la cifra I dell’O del 19 dic. 2003, in vigore dal 1° mar. 2004 (RU 2004 729).
+[^23]: Nuovo testo giusta la cifra I dell’O del 19 dic. 2003, in vigore dal 1° mar. 2004 (RU 2004 729).
+[^24]: Nuovo testo del per. giusta la cifra I dell’O del 19 dic. 2003, in vigore dal 1° mar. 2004 (RU 2004 729).
+[^25]: Nuovo testo giusta la cifra I dell’O del 22 nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 7383).
+[^26]: Nuovo testo giusta la cifra I dell’O del 19 dic. 2003, in vigore dal 1° mar. 2004 (RU 2004 729).
+[^27]: Nuovo testo giusta la cifra I dell’O del 19 dic. 2003, in vigore dal 1° mar. 2004 (RU 2004 729).
+[^28]: Nuova espr. giusta la cifra I dell’O del 19 dic. 2003, in vigore dal 1° mar. 2004 (RU 2004 729). Di detta mod. è tenuto conto in tutto il presente testo.
+[^29]: Nuovo testo giusta la cifra I dell’O del 19 dic. 2003, in vigore dal 1° mar. 2004 (RU 2004 729).
+[^30]: Nuovo testo giusta la cifra I dell’O del 19 dic. 2003, in vigore dal 1° mar. 2004 (RU 2004 729).
+[^31]: Nuovo testo giusta la cifra I dell’O del 19 dic. 2003, in vigore dal 1° mar. 2004 (RU 2004 729).
+[^32]: Nuovo testo giusta la cifra I dell’O del 19 dic. 2003, in vigore dal 1° mar. 2004 (RU 2004 729).
+[^33]: Nuovo testo giusta la cifra I dell’O del 19 dic. 2003, in vigore dal 1° mar. 2004 (RU 2004 729).
+[^34]: Nuovo testo del primo e secondo per. giusta la cifra I dell’O del 19 dic. 2003, in vigore dal 1° mar. 2004 (RU 2004 729).
+[^35]: Nuovo testo giusta la cifra I dell’O del 19 dic. 2003, in vigore dal 1° mar. 2004 (RU 2004 729).
+[^36]: Nuovo testo giusta la cifra I dell’O del 19 dic. 2003, in vigore dal 1° mar. 2004 (RU 2004 729).
+[^37]: Nuovo testo giusta la cifra I dell’O del 19 dic. 2003, in vigore dal 1° mar. 2004 (RU 2004 729).
+[^38]: Nuovo testo giusta la cifra I dell’O del 19 dic. 2003, in vigore dal 1° mar. 2004 (RU 2004 729).
+[^39]: Nuovo testo giusta la cifra I dell’O del 19 dic. 2003, in vigore dal 1° mar. 2004 (RU 2004 729).
+[^40]: Introdotto dalla cifra I dell’O del 19 nov. 2014, in vigore dal 1° gen. 2015 (RU 2014 4341).
+[^41]: Nuovo testo giusta la cifra I dell’O del 19 dic. 2003, in vigore dal 1° mar. 2004 (RU 2004 729).
+[^42]: Nuovo testo del per. giusta la cifra I dell’O del 19 dic. 2003, in vigore dal 1° mar. 2004 (RU 2004 729).
+[^43]: Nuovo testo giusta la cifra I dell’O del 19 dic. 2003, in vigore dal 1° mar. 2004 (RU 2004 729).
+[^44]: Nuovo testo giusta la cifra I n. 4 dell’O del 3 dic. 2010, in vigore dal 1° gen. 2011 (RU 2010 5971).
+[^45]: Nuovo testo giusta la cifra I n. 4 dell’O del 3 dic. 2010, in vigore dal 1° gen. 2011 (RU 2010 5971).
+[^46]: Nuovo testo giusta la cifra I dell’O del 19 dic. 2003, in vigore dal 1° mar. 2004 (RU 2004 729).
+[^47]: Nuovo testo giusta la cifra I dell’O del 19 dic. 2003, in vigore dal 1° mar. 2004 (RU 2004 729).
+[^48]: Nuovo testo giusta la cifra I dell’O del 22 nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 7383).
+[^49]: Introdotto dalla cifra I dell’O del 22 nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 7383).
+[^50]: Introdotto dalla cifra I dell’O del 22 nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 7383).
+[^51]: Introdotto dalla cifra I dell’O del 22 nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 7383).
+[^52]: Nuovo testo giusta la cifra I dell’O del 30 giu. 2021, in vigore dal 1° gen. 2022 (RU 2021 451).
+[^53]: Nuovo testo giusta la cifra I dell’O del 30 giu. 2021, in vigore dal 1° gen. 2022 (RU 2021 451).
 [^54]: Nuova denominazione giusta il DCF non pubblicato del 19 dic. 1997. Di detta mod. è tenuto conto in tutto il presente testo.
-[^55]: Nuovo testo giusta il n. I 4 dell’O del 3 dic. 2010, in vigore dal 1° gen. 2011 (RU 2010 5971).
-[^56]: Nuovo testo giusta il n. II 2 dell’O del 28 nov. 2014, in vigore dal 1° gen. 2015 (RU 2014 4493).
-[^57]: Introdotto dal n. I dell’O del 19 dic. 2003, in vigore dal 1° mar. 2004 (RU 2004 729).
-[^58]: Nuovo testo giusta il n. I dell’O del 22 nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 7383).
-[^59]: Nuovo testo giusta il n. I dell’O del 22 nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 7383).
-[^60]: Nuovo testo giusta il n. I dell’O del 22 nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 7383).
+[^55]: Nuovo testo giusta la cifra I n. 4 dell’O del 3 dic. 2010, in vigore dal 1° gen. 2011 (RU 2010 5971).
+[^56]: Nuovo testo giusta la cifra II n. 2 dell’O del 28 nov. 2014, in vigore dal 1° gen. 2015 (RU 2014 4493).
+[^57]: Introdotto dalla cifra I dell’O del 19 dic. 2003, in vigore dal 1° mar. 2004 (RU 2004 729).
+[^58]: Nuovo testo giusta la cifra I dell’O del 22 nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 7383).
+[^59]: Nuovo testo giusta la cifra I dell’O del 22 nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 7383).
+[^60]: Nuovo testo giusta la cifra I dell’O del 22 nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 7383).
 [^61]: RS 210
-[^62]: Nuovo testo del per. giusta il n. I dell’O del 19 dic. 2003, in vigore dal 1° mar. 2004 (RU 2004 729).
-[^63]: Nuovo testo giusta il n. I dell’O del 22 nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 7383).
+[^62]: Nuovo testo del per. giusta la cifra I dell’O del 19 dic. 2003, in vigore dal 1° mar. 2004 (RU 2004 729).
+[^63]: Nuovo testo giusta la cifra I dell’O del 22 nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 7383).
 [^64]: RS 510.32
-[^65]: Abrogato dal n. I dell’O del 22 nov. 2017, con effetto dal 1° gen. 2018 (RU 2017 7383).
-[^66]: Abrogato dal n. I dell’O del 22 nov. 2017, con effetto dal 1° gen. 2018 (RU 2017 7383).
-[^67]: Nuovo testo giusta il n. I dell’O del 19 dic. 2003, in vigore dal 1° mar. 2004 (RU 2004 729).
-[^68]: Nuovo testo giusta il n. I dell’O del 19 dic. 2003, in vigore dal 1° mar. 2004 (RU 2004 729).
-[^69]: Nuovo testo giusta il n. I dell’O del 19 dic. 2003, in vigore dal 1° mar. 2004 (RU 2004 729).
-[^70]: Nuovo testo giusta il n. I 4 dell’O del 3 dic. 2010, in vigore dal 1° gen. 2011 (RU 2010 5971).
-[^71]: Nuovo testo giusta il n. I 4 dell’O del 3 dic. 2010 , in vigore dal 1° gen. 2011 (RU 2010 5971).
-[^72]: Nuovo testo giusta il n. I dell’O del 22 nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 7383).
-[^73]: Introdotto dal n. I dell’O del 19 nov. 2014, in vigore dal 1° gen. 2015 (RU 2014 4341).
-[^74]: Nuovo testo giusta il n. I 4 dell’O del 3 dic. 2010, in vigore dal 1° gen. 2011 (RU 2010 5971).
-[^75]: Nuovo testo giusta il n. I dell’O del 19 dic. 2003, in vigore dal 1° mar. 2004 (RU 2004 729).
-[^76]: Nuovo testo giusta il n. I dell’O del 19 dic. 2003, in vigore dal 1° mar. 2004 (RU 2004 729).
-[^77]: Nuovo testo giusta il n. I 4 dell’O del 3 dic. 2010, in vigore dal 1° gen. 2011 (RU 2010 5971).
-[^78]: Nuovo testo giusta il n. I 4 dell’O del 3 dic. 2010, in vigore dal 1° gen. 2011 (RU 2010 5971).
-[^79]: Nuovo testo giusta il n. I 4 dell’O del 3 dic. 2010, in vigore dal 1° gen. 2011 (RU 2010 5971).
+[^65]: Abrogato dalla cifra I dell’O del 22 nov. 2017, con effetto dal 1° gen. 2018 (RU 2017 7383).
+[^66]: Abrogato dalla cifra I dell’O del 22 nov. 2017, con effetto dal 1° gen. 2018 (RU 2017 7383).
+[^67]: Nuovo testo giusta la cifra I dell’O del 19 dic. 2003, in vigore dal 1° mar. 2004 (RU 2004 729).
+[^68]: Nuovo testo giusta la cifra I dell’O del 19 dic. 2003, in vigore dal 1° mar. 2004 (RU 2004 729).
+[^69]: Nuovo testo giusta la cifra I dell’O del 19 dic. 2003, in vigore dal 1° mar. 2004 (RU 2004 729).
+[^70]: Nuovo testo giusta la cifra I n. 4 dell’O del 3 dic. 2010, in vigore dal 1° gen. 2011 (RU 2010 5971).
+[^71]: Nuovo testo giusta la cifra I n. 4 dell’O del 3 dic. 2010 , in vigore dal 1° gen. 2011 (RU 2010 5971).
+[^72]: Nuovo testo giusta la cifra I dell’O del 22 nov. 2017, in vigore dal 1° gen. 2018 (RU 2017 7383).
+[^73]: Introdotto dalla cifra I dell’O del 19 nov. 2014 (RU 2014 4341). Nuovo testo giusta l’all. n. 1 dell’O del 1° apr. 2026, in vigore dal 1° giu. 2026 (RU 2026 174).
+[^74]: Nuovo testo giusta la cifra I n. 4 dell’O del 3 dic. 2010, in vigore dal 1° gen. 2011 (RU 2010 5971).
+[^75]: Nuovo testo giusta la cifra I dell’O del 19 dic. 2003, in vigore dal 1° mar. 2004 (RU 2004 729).
+[^76]: Nuovo testo giusta la cifra I dell’O del 19 dic. 2003, in vigore dal 1° mar. 2004 (RU 2004 729).
+[^77]: Nuovo testo giusta la cifra I n. 4 dell’O del 3 dic. 2010, in vigore dal 1° gen. 2011 (RU 2010 5971).
+[^78]: Nuovo testo giusta la cifra I n. 4 dell’O del 3 dic. 2010, in vigore dal 1° gen. 2011 (RU 2010 5971).
+[^79]: Nuovo testo giusta la cifra I n. 4 dell’O del 3 dic. 2010, in vigore dal 1° gen. 2011 (RU 2010 5971).
 [^80]: RS 321.0
-[^81]: Nuovo testo giusta il n. I dell’O del 19 dic. 2003, in vigore dal 1° mar. 2004 (RU 2004 729).
-[^82]: Nuovo testo giusta il n. I 4 dell’O del 3 dic. 2010, in vigore dal 1° gen. 2011 (RU 2010 5971).
-[^83]: Nuovo testo del per. giusta il n. I dell’O del 19 dic. 2003, in vigore dal 1° mar. 2004 (RU 2004 729).
-[^84]: Nuovo testo giusta il n. I dell’O del 19 dic. 2003, in vigore dal 1° mar. 2004 (RU 2004 729).
-[^85]: Per. introdotto dal n. I dell’O del 19 dic. 2003, in vigore dal 1° mar. 2004 (RU 2004 729).
-[^86]: Nuovo testo giusta il n. I dell’O del 19 dic. 2003, in vigore dal 1° mar. 2004 (RU 2004 729).
-[^87]: Nuovo testo giusta il n. I dell’O del 19 dic. 2003, in vigore dal 1° mar. 2004 (RU 2004 729).
-[^88]: Abrogato dal n. II 2 dell’O del 28 nov. 2014, con effetto dal 1° gen. 2015 (RU 2014 4493).
-[^89]: Nuovo testo giusta il n. I dell’O del 19 dic. 2003, in vigore dal 1° mar. 2004 (RU 2004 729).
-[^90]: Nuovo testo giusta il n. I dell’O del 30 giu. 2021, in vigore dal 1° gen. 2022 (RU 2021 451).
-[^91]: Introdotto dal n. I dell’O del 30 giu. 2021, in vigore dal 1° gen. 2022 (RU 2021 451).
-[^92]: Nuovo testo giusta il n. I dell’O del 19 dic. 2003, in vigore dal 1° mar. 2004 (RU 2004 729).
-[^93]: Nuovo testo giusta il n. I dell’O del 19 dic. 2003, in vigore dal 1° mar. 2004 (RU 2004 729).
-[^94]: Nuovo testo giusta il n. I dell’O del 19 dic. 2003, in vigore dal 1° mar. 2004 (RU 2004 729).
-[^95]: Abrogata dal n. 1 dell’appendice 2 all’O del 21 nov. 2007, con effetto dal 1° gen. 2008 (RU 2007 6751).
-[^96]: Nuovo testo giusta il n. I dell’O del 19 dic. 2003, in vigore dal 1° mar. 2004 (RU 2004 729).
-[^97]: Nuovo testo giusta il n. I dell’O del 19 dic. 2003, in vigore dal 1° mar. 2004 (RU 2004 729).
-[^98]: Nuovo testo del per. giusta il n. I dell’O del 19 dic. 2003, in vigore dal 1° mar. 2004 (RU 2004 729).
-[^99]: Abrogato dal n. I dell’O del 19 dic. 2003, con effetto dal 1° mar. 2004 (RU 2004 729).
-[^100]: Nuovo testo giusta il n. I dell’O del 19 dic. 2003, in vigore dal 1° mar. 2004 (RU 2004 729).
-[^101]: [RU 1980 16, 1995 170 n. 110 cpv. 1 lett. a, nel testo del 22 giu. 1994].
-[^102]: RS 172.220.111.9
+[^81]: Nuovo testo giusta la cifra I dell’O del 19 dic. 2003, in vigore dal 1° mar. 2004 (RU 2004 729).
+[^82]: Nuovo testo giusta la cifra I n. 4 dell’O del 3 dic. 2010, in vigore dal 1° gen. 2011 (RU 2010 5971).
+[^83]: Nuovo testo giusta l’all. n. 1 dell’O del 1° apr. 2026, in vigore dal 1° giu. 2026 (RU 2026 174).
+[^84]: Nuovo testo giusta la cifra I dell’O del 19 dic. 2003, in vigore dal 1° mar. 2004 (RU 2004 729).
+[^85]: Per. introdotto dalla cifra I dell’O del 19 dic. 2003, in vigore dal 1° mar. 2004 (RU 2004 729).
+[^86]: Nuovo testo giusta la cifra I dell’O del 19 dic. 2003, in vigore dal 1° mar. 2004 (RU 2004 729).
+[^87]: Nuovo testo giusta l’all. n. 1 dell’O del 1° apr. 2026, in vigore dal 1° giu. 2026 (RU 2026 174).
+[^88]: Nuovo testo giusta la cifra I dell’O del 19 dic. 2003, in vigore dal 1° mar. 2004 (RU 2004 729).
+[^89]: Abrogato dalla cifra II n. 2 dell’O del 28 nov. 2014, con effetto dal 1° gen. 2015 (RU 2014 4493).
+[^90]: Nuovo testo giusta la cifra I dell’O del 19 dic. 2003, in vigore dal 1° mar. 2004 (RU 2004 729).
+[^91]: Nuovo testo giusta la cifra I dell’O del 30 giu. 2021, in vigore dal 1° gen. 2022 (RU 2021 451).
+[^92]: Introdotto dalla cifra I dell’O del 30 giu. 2021, in vigore dal 1° gen. 2022 (RU 2021 451).
+[^93]: Nuovo testo giusta la cifra I dell’O del 19 dic. 2003, in vigore dal 1° mar. 2004 (RU 2004 729).
+[^94]: Nuovo testo giusta la cifra I dell’O del 19 dic. 2003, in vigore dal 1° mar. 2004 (RU 2004 729).
+[^95]: Nuovo testo giusta la cifra I dell’O del 19 dic. 2003, in vigore dal 1° mar. 2004 (RU 2004 729).
+[^96]: Abrogata dal n. 1 dell’appendice 2 all’O del 21 nov. 2007, con effetto dal 1° gen. 2008 (RU 2007 6751).
+[^97]: Nuovo testo giusta la cifra I dell’O del 19 dic. 2003, in vigore dal 1° mar. 2004 (RU 2004 729).
+[^98]: Nuovo testo giusta la cifra I dell’O del 19 dic. 2003, in vigore dal 1° mar. 2004 (RU 2004 729).
+[^99]: Nuovo testo del per. giusta la cifra I dell’O del 19 dic. 2003, in vigore dal 1° mar. 2004 (RU 2004 729).
+[^100]: Abrogato dalla cifra I dell’O del 19 dic. 2003, con effetto dal 1° mar. 2004 (RU 2004 729).
+[^101]: Nuovo testo giusta la cifra I dell’O del 19 dic. 2003, in vigore dal 1° mar. 2004 (RU 2004 729).
+[^102]: [RU 1980 16, 1995 170 n. 110 cpv. 1 lett. a, nel testo del 22 giu. 1994].
+[^103]: RS 172.220.111.9
