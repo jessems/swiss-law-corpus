@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2017/815"
 title: "Verordnung vom 22. November 2017 über die Mobilmachung zu bestimmten Assistenz- und Aktivdiensten (VMob)"
 short: "VMob"
 lang: "de"
-version: "2023-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/815/20230101/de/xml/fedlex-data-admin-ch-eli-cc-2017-815-20230101-de-xml-3.xml"
+version: "2026-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/815/20260601/de/xml/fedlex-data-admin-ch-eli-cc-2017-815-20260601-de-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>über die Mobilmachung zu bestimmten Assistenz- und Aktivdiensten
 
 (VMob)
 
-vom 22. November 2017 (Stand am 1. Januar 2023)
+vom 22. November 2017 (Stand am 1. Juni 2026)
 
 Der Schweizerische Bundesrat,
 
@@ -58,17 +58,9 @@ Das Eidgenössische Departement für Umwelt, Verkehr, Energie und Kommunikation 
 
 <sup>3</sup> Nicht aufgeboten werden Auslandschweizer, wenn sie das Bürgerrecht ihres Wohnsitzstaates besitzen und dieser Staat das Einrücken verhindert. Zwischenstaatliche Vereinbarungen bleiben vorbehalten.
 
-###### Art. 6 Einrückungspflicht und Angaben zur Einrückung
+###### Art. 6[^3] Einrückungspflicht und Angaben zur Einrückung
 
-<sup>1</sup> Jede und jeder aufgebotene Angehörige der Armee ist verpflichtet, gemäss dem erlassenen Aufgebot einzurücken. Vorbehalten bleiben die von einer dafür zuständigen Stelle erteilten Dispensationen und Urlaube.
-
-<sup>2</sup>
-
-Bei Angehörigen von Formationen mit ständigen Bereitschaftsauflagen enthält das Dienstbüchlein Angaben über:
-
-- a.[^3] die Verbandsbezeichnung im Rahmen einer Mobilmachung;
-- b. den Einrückungsort;
-- c. das Verhalten beim Einrücken.
+Jede aufgebotene Angehörige und jeder aufgebotene Angehöriger der Armee ist verpflichtet, gemäss dem erlassenen Aufgebot einzurücken. Vorbehalten bleiben die von einer dafür zuständigen Stelle erteilten Dispensation und Urlaube. Das Aufgebot muss Angaben zum Ort und Zeitpunkt der Einrückung enthalten.
 
 ###### Art. 7 Dispensation oder Urlaub vom Assistenz- oder vom Aktivdienst
 
@@ -154,7 +146,7 @@ Diese Aufgaben umfassen insbesondere:
 
 ###### Art. 15 Pflichten der konzessionierten Transportunternehmen
 
-<sup>1</sup> Konzessionierte Transportunternehmen sind bei einer Mobilmachung zum Assistenz- und Aktivdienst verpflichtet, Angehörige der Armee in Uniform bei Vorweisen des Dienstbüchleins oder des persönlichen Aufgebots an den Einrückungsort zu transportieren.[^12]
+<sup>1</sup> Konzessionierte Transportunternehmen sind bei einer Mobilmachung zum Assistenz- und Aktivdienst verpflichtet, Angehörige der Armee in Uniform an den Einrückungsort zu transportieren.[^12]
 
 <sup>2</sup> Die Kosten für den Transport werden vom Bund übernommen.
 
@@ -170,7 +162,7 @@ Diese Verordnung tritt am 1. Januar 2018 in Kraft.
 
 [^1]: SR 510.10
 [^2]: Fassung gemäss Ziff. I der V vom 23. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 775).
-[^3]: Fassung gemäss Ziff. I der V vom 23. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 775).
+[^3]: Fassung gemäss Anhang Ziff. 6 der V vom 1. April 2026, in Kraft seit 1. Juni 2026 (AS 2026 174).
 [^4]: SR 510.107.0
 [^5]: Fassung gemäss Ziff. I der V vom 23. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 775).
 [^6]: Fassung gemäss Ziff. I der V vom 23. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 775).
@@ -179,5 +171,5 @@ Diese Verordnung tritt am 1. Januar 2018 in Kraft.
 [^9]: Fassung gemäss Ziff. I der V vom 23. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 775).
 [^10]: Fassung gemäss Ziff. I der V vom 23. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 775).
 [^11]: Fassung gemäss Ziff. I der V vom 23. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 775).
-[^12]: Fassung gemäss Ziff. I der V vom 23. Nov. 2022, in Kraft seit 1. Jan. 2023 (AS 2022 775).
+[^12]: Fassung gemäss Anhang Ziff. 6 der V vom 1. April 2026, in Kraft seit 1. Juni 2026 (AS 2026 174).
 [^13]: Die Änderung kann unter AS 2017 7525 konsultiert werden.
