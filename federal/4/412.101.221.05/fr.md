@@ -4,8 +4,8 @@ sr: "412.101.221.05"
 eli: "https://fedlex.data.admin.ch/eli/cc/2009/421"
 title: "Ordonnance du SEFRI du 21 avril 2009 sur la formation professionnelle initiale de doreuse-encadreuse/doreur-encadreur avec certificat fédéral de capacité (CFC)"
 lang: "fr"
-version: "2026-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/421/20260101/fr/xml/fedlex-data-admin-ch-eli-cc-2009-421-20260101-fr-xml-1.xml"
+version: "2026-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/421/20260601/fr/xml/fedlex-data-admin-ch-eli-cc-2009-421-20260601-fr-xml.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordonnance du SEFRI<br>sur la formation professionnelle initiale de doreuse‑encadreuse/doreur-encadreur avec certificat fédéral de capacité (CFC)[^1]*
 
-du 21 avril 2009 (État le 1<sup>er</sup> janvier 2026)
+du 21 avril 2009 (État le 1<sup>er</sup> juin 2026)
 
 | 31604 | Doreuse-encadreuse CFC/Doreur-encadreur CFC Vergolderin-Einrahmerin EFZ/Vergolder-Einrahmer EFZ Doratrice corniciaia AFC/Doratore corniciaio AFC |
 |---|---|
@@ -99,13 +99,13 @@ Les compétences sociales et personnelles concernent les connaissances et les ap
 
 # Section 4 Parts assumées par les différents lieux de formation et langue d’enseignement
 
-###### Art. 8 Parts assumées par les différents lieux de formation
+###### Art. 8[^9] Parts assumées par les différents lieux de formation
 
-<sup>1</sup> La formation à la pratique professionnelle s’étend sur toute la durée de la formation professionnelle initiale, en moyenne à raison de 4 jours par semaine.
+<sup>1</sup> La formation à la pratique professionnelle en entreprise s’étend sur toute la durée de la formation professionnelle initiale, en moyenne à raison de 4 jours par semaine.
 
 <sup>2</sup> L’enseignement obligatoire dispensé à l’école professionnelle comprend 1440 périodes d’enseignement. Parmi celles-ci, 160 périodes sont consacrées à l’enseignement du sport.
 
-<sup>3</sup> Les cours interentreprises comprennent au total 16 jours de cours au minimum et 18 au maximum, à raison de 8 heures de cours par jour. Durant le dernier semestre de la formation professionnelle initiale, aucun cours interentreprises n’a lieu.
+<sup>3</sup> Les cours interentreprises comprennent 16 jours de cours, à raison de 8 heures de cours par jour. Aucun cours interentreprises ne doit avoir lieu durant le dernier semestre de la formation professionnelle initiale.
 
 ###### Art. 9 Langue d’enseignement
 
@@ -117,9 +117,9 @@ Les compétences sociales et personnelles concernent les connaissances et les ap
 
 # Section 5 Plan de formation et culture générale
 
-###### Art. 10[^9] Plan de formation
+###### Art. 10[^10] Plan de formation
 
-<sup>1</sup> Un plan de formation[^10], édicté par l’organisation du monde du travail compétente et approuvé par le SEFRI, est disponible au moment de l’entrée en vigueur de la présente ordonnance.
+<sup>1</sup> Un plan de formation[^11], édicté par l’organisation du monde du travail compétente et approuvé par le SEFRI, est disponible au moment de l’entrée en vigueur de la présente ordonnance.
 
 <sup>2</sup>
 
@@ -134,13 +134,13 @@ Le plan de formation:
 
 ###### Art. 11 Culture générale
 
-L’enseignement de la culture générale est régi par l’ordonnance du SEFRI 9 avril 2025[^11] concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^12].
+L’enseignement de la culture générale est régi par l’ordonnance du SEFRI 9 avril 2025[^12] concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^13].
 
-# Section 6 Exigences posées aux prestataires de la formation initiale en entreprise
+# Section 6 Exigences posées aux formateurs et nombre maximal de personnes en formation dans l’entreprise[^14]
 
-###### Art. 12 Exigences posées aux formateurs[^13]
+###### Art. 12 Exigences posées aux formateurs[^15]
 
-Les personnes ci-après remplissent les exigences posées aux formateurs:[^14]
+Les personnes ci-après remplissent les exigences posées aux formateurs:[^16]
 
 - a. les doreurs-encadreurs CFC justifiant d’au moins 3 ans d’expérience professionnelle dans le domaine de la formation;
 - b. les doreurs-apprêteurs qualifiés justifiant d’au moins 3 ans d’expérience professionnelle dans le domaine de la formation;
@@ -149,25 +149,27 @@ Les personnes ci-après remplissent les exigences posées aux formateurs:[^14]
 
 ###### Art. 13 Nombre maximal de personnes en formation
 
-<sup>1</sup> Les entreprises qui disposent d’un formateur occupé à 100 % ou de deux formateurs occupés chacun au moins à 60 % peuvent former une personne.[^15]
+<sup>1</sup> Les entreprises qui disposent d’un formateur occupé à 80 % ou de deux formateurs occupés chacun au moins à 60 % peuvent former une personne.[^17]
 
-<sup>2</sup> Une autre personne peut être formée pour chaque professionnel supplémentaire occupé à 100 % ou pour chaque groupe supplémentaire de deux professionnels occupés chacun au moins à 60 %.[^16]
+<sup>2</sup> Une autre personne peut être formée pour chaque professionnel supplémentaire occupé à 80 % ou pour chaque groupe supplémentaire de deux professionnels occupés chacun au moins à 60 %.[^18]
 
-<sup>3</sup> Sont réputés professionnels les titulaires d’un certificat fédéral de capacité ou d’une qualification équivalente dans le domaine de la personne en formation.[^17]
+<sup>3</sup> Sont réputés professionnels les titulaires d’un certificat fédéral de capacité ou d’une qualification équivalente dans le domaine de la personne en formation.[^19]
 
-<sup>4</sup> Dans les entreprises qui ne sont autorisées à former qu’une seule personne, une seconde personne peut commencer sa formation si la première entame sa dernière année de formation professionnelle initiale.[^18]
+<sup>4</sup> Dans les entreprises qui ne sont autorisées à former qu’une seule personne, une seconde personne peut commencer sa formation si la première entame sa dernière année de formation professionnelle initiale.[^20]
 
 <sup>5</sup> Dans des cas particuliers, les autorités cantonales peuvent autoriser une entreprise ayant formé depuis plusieurs années des personnes avec grand succès à dépasser le nombre maximal de personnes en formation.
 
-# Section 7 Dossier de formation, rapport de formation et dossier des prestations[^19]
+<sup>6</sup> Les entreprises organisent le temps de travail des formateurs et des professionnels de telle manière que les personnes en formation puissent être encadrées par un formateur ou un professionnel à tout moment de leur formation en entreprise.[^21]
 
-###### Art. 14[^20] Dossier de formation
+# Section 7 Dossier de formation, rapport de formation et dossier des prestations[^22]
+
+###### Art. 14[^23] Dossier de formation
 
 <sup>1</sup> Pendant la formation à la pratique professionnelle, la personne en formation tient un dossier de formation dans lequel elle inscrit au fur et à mesure les travaux importants concernant les compétences opérationnelles à acquérir.
 
 <sup>2</sup> Au moins une fois par semestre, le formateur contrôle et signe le dossier de formation et en discute avec la personne en formation.
 
-###### Art. 14a[^21] Rapport de formation
+###### Art. 14a[^24] Rapport de formation
 
 <sup>1</sup> À la fin de chaque semestre, le formateur établit un rapport attestant le niveau atteint par la personne en formation. À cette fin, il se fonde sur les prestations de la personne en formation pendant la formation en entreprise et sur les remarques relatives aux prestations fournies à l’école professionnelle et dans les cours interentreprises. Il discute du rapport de formation avec la personne en formation.
 
@@ -177,7 +179,7 @@ Les personnes ci-après remplissent les exigences posées aux formateurs:[^14]
 
 <sup>4</sup> Si les objectifs ne sont pas atteints malgré les mesures prises ou si les chances de réussite de la personne en formation sont compromises, le formateur le signale par écrit aux parties contractantes et à l’autorité cantonale.
 
-###### Art. 15 Dossier des prestations fournies dans la formation scolaire et dans la formation initiale en école[^22]
+###### Art. 15 Dossier des prestations fournies dans la formation scolaire et dans la formation initiale en école[^25]
 
 Les prestataires de formations scolaires et de formations initiales en école documentent les prestations de la personne en formation dans les domaines enseignés et ils établissent un bulletin à son intention au terme de chaque semestre.
 
@@ -192,8 +194,8 @@ Est admise aux procédures de qualification la personne qui a suivi la formation
 - c.
   dans un autre cadre que celui d’une filière de formation réglementée et qui:
   - 1. a acquis l’expérience nécessaire visée à l’art. 32 OFPr,
-  - 2.[^23] a effectué 3 ans au minimum de cette expérience dans le domaine d’activité des doreurs-encadreurs CFC, et
-  - 3.[^24] démontre qu’elle satisfait aux exigences des procédures de qualification.
+  - 2.[^26] a effectué 3 ans au minimum de cette expérience dans le domaine d’activité des doreurs-encadreurs CFC, et
+  - 3.[^27] démontre qu’elle satisfait aux exigences des procédures de qualification.
 
 ###### Art. 17 Objet des procédures de qualification
 
@@ -205,9 +207,9 @@ Les procédures de qualification visent à démontrer que les compétences opér
 
 La procédure de qualification avec examen final porte sur les domaines de qualification ci-après selon les modalités suivantes:
 
-- a. travail pratique d’une durée de 36 à 48 heures sous la forme d’un travail pratique individuel (TPI). Ce domaine de qualification est évalué vers la fin de la formation professionnelle initiale. La personne en formation doit montrer qu’elle est à même d’exécuter les tâches demandées dans les règles de l’art et en fonction des besoins et de la situation. Le dossier de formation et les documents relatifs aux cours interentreprises peuvent être utilisés comme aides;
-- b. connaissances professionnelles d’une durée de 4 heures. Ce domaine de qualification est évalué vers la fin de la formation professionnelle initiale. La personne en formation subit un examen écrit ou des examens écrit et oral. Si un examen oral est organisé, il dure 1 heure au maximum.
-- c. culture générale. Ce domaine de qualification est régi par l’ordonnance du SEFRI du 9 avril 2025[^25] concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^26].
+- a. travail pratique sous la forme d’un travail pratique individuel (TPI) d’une durée de 36 à 48 heures; le domaine de qualification est évalué vers la fin de la formation professionnelle initiale; la personne en formation doit montrer qu’elle est à même d’exécuter les tâches demandées dans les règles de l’art et en fonction des besoins et de la situation; le dossier de formation et les documents relatifs aux cours interentreprises peuvent être utilisés comme aides;
+- b. connaissances professionnelles d’une durée de 4 heures; ce domaine de qualification est évalué vers la fin de la formation professionnelle initiale; la personne en formation subit un examen écrit;
+- c. culture générale; ce domaine de qualification est régi par l’ordonnance du SEFRI du 9 avril 2025 concernant les conditions minimales relatives à la culture générale dans la formation professionnelle initiale[^28].[^29]
 
 <sup>2</sup> Dans chaque domaine de qualification, deux experts aux examens au moins évaluent les prestations.
 
@@ -222,7 +224,7 @@ La procédure de qualification avec examen final est réussie si:
 
 <sup>2</sup> La note globale correspond à la moyenne, arrondie à la première décimale, des notes pondérées des domaines de qualification de l’examen final ainsi que de la note d’expérience pondérée.
 
-<sup>3</sup> La note d’expérience correspond à la moyenne, arrondie à une note entière ou à une demi-note, des 8 notes de l’enseignement des connaissances professionnelles figurant dans les bulletins semestriels.[^27]
+<sup>3</sup> La note d’expérience correspond à la moyenne, arrondie à une note entière ou à une demi-note, des 8 notes de l’enseignement des connaissances professionnelles figurant dans les bulletins semestriels.[^30]
 
 <sup>4</sup>
 
@@ -266,13 +268,13 @@ Si le CFC a été obtenu par le biais de la procédure de qualification avec exa
 - a. la note globale;
 - b. les notes de chaque domaine de qualification de l’examen final et, sous réserve de l’art. 21, al. 1, la note d’expérience.
 
-# Section 10 Développement de la qualité et organisation[^28]
+# Section 10 Développement de la qualité et organisation[^31]
 
 ###### Art. 23
 
 <sup>1</sup>
 
-La Commission suisse pour le développement de la profession et la qualité de la formation des doreurs-encadreurs CFC (commission) comprend:[^29]
+La Commission suisse pour le développement de la profession et la qualité de la formation des doreurs-encadreurs CFC (commission) comprend:[^32]
 
 - a. quatre à six représentants de l’Association Suisse Image et Cadre (SVBR);
 - b. un à deux représentants du corps des enseignants spécialisés;
@@ -283,9 +285,9 @@ La Commission suisse pour le développement de la profession et la qualité de l
 La composition de la commission doit également:
 
 - a. tendre à une représentation paritaire des sexes;
-- b. garantir une représentation équitable des régions linguistiques.[^30]
+- b. garantir une représentation équitable des régions linguistiques.[^33]
 
-<sup>3</sup> La commission ne relève pas du champ d’application de l’ordonnance du 3 juin 1996 sur les commissions[^31]. Elle s’auto-constitue.
+<sup>3</sup> La commission ne relève pas du champ d’application de l’ordonnance du 3 juin 1996 sur les commissions[^34]. Elle s’auto-constitue.
 
 <sup>4</sup>
 
@@ -297,7 +299,7 @@ Elle est notamment chargée des tâches suivantes:
 - d.
   prendre position sur:
   - 1. les instruments de validation des acquis de l’expérience,
-  - 2. les instruments servant à garantir et à mettre en œuvre la formation professionnelle initiale et à en promouvoir la qualité, en particulier les dispositions d’exécution relatives aux procédures de qualification avec examen final.[^32]
+  - 2. les instruments servant à garantir et à mettre en œuvre la formation professionnelle initiale et à en promouvoir la qualité, en particulier les dispositions d’exécution relatives aux procédures de qualification avec examen final.[^35]
 
 # Section 11 Dispositions finales
 
@@ -307,8 +309,8 @@ Elle est notamment chargée des tâches suivantes:
 
 Sont abrogés:
 
-- a. le règlement du 30 octobre 1987 concernant l’apprentissage et l’examen de fin d’apprentissage de doreur-apprêteur[^33];
-- b. le programme d’enseignement professionnel du 30 octobre 1987 pour les doreurs-apprêteurs[^34].
+- a. le règlement du 30 octobre 1987 concernant l’apprentissage et l’examen de fin d’apprentissage de doreur-apprêteur[^36];
+- b. le programme d’enseignement professionnel du 30 octobre 1987 pour les doreurs-apprêteurs[^37].
 
 <sup>2</sup> L’approbation du règlement du 21 novembre 1988 concernant les cours d’introduction pour les doreurs-apprêteurs est révoquée.
 
@@ -332,29 +334,32 @@ Sont abrogés:
 [^6]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 11 déc. 2017, en vigueur depuis le 1er fév 2018 (RO 2018 51).
 [^7]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 11 déc. 2017, en vigueur depuis le 1er fév 2018 (RO 2018 51).
 [^8]: Le renvoi a été adapté en application de l’art. 12, al. 2, de la L du 18 juin 2004 sur les publications officielles (RS 170.512), avec effet au 1er avr. 2024 (RO 2024 156).
-[^9]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 11 déc. 2017, en vigueur depuis le 1er fév 2018 (RO 2018 51).
-[^10]: Le plan de formation est disponible sur le site Internet du SEFRI à l’adresse suivante: www.bvz.admin.ch > Professions A–Z.
-[^11]: Le renvoi a été adapté en application de l’art. 12, al. 2, de la L du 18 juin 2004 sur les publications officielles (RS 170.512), avec effet au 1er janv. 2026 (RO 2025 593).
-[^12]: RS 412.101.241
-[^13]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 11 déc. 2017, en vigueur depuis le 1er fév 2018 (RO 2018 51).
-[^14]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 11 déc. 2017, en vigueur depuis le 1er fév 2018 (RO 2018 51).
+[^9]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 30 avr. 2026, en vigueur depuis le 1er juin 2026 (RO 2026 223).
+[^10]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 11 déc. 2017, en vigueur depuis le 1er fév 2018 (RO 2018 51).
+[^11]: Le plan de formation est disponible sur le site Internet du SEFRI à l’adresse suivante: www.bvz.admin.ch > Professions A–Z.
+[^12]: Le renvoi a été adapté en application de l’art. 12, al. 2, de la L du 18 juin 2004 sur les publications officielles (RS 170.512), avec effet au 1er janv. 2026 (RO 2025 593).
+[^13]: RS 412.101.241
+[^14]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 30 avr. 2026, en vigueur depuis le 1er juin 2026 (RO 2026 223).
 [^15]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 11 déc. 2017, en vigueur depuis le 1er fév 2018 (RO 2018 51).
 [^16]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 11 déc. 2017, en vigueur depuis le 1er fév 2018 (RO 2018 51).
-[^17]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 11 déc. 2017, en vigueur depuis le 1er fév 2018 (RO 2018 51).
-[^18]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 11 déc. 2017, en vigueur depuis le 1er fév 2018 (RO 2018 51).
+[^17]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 30 avr. 2026, en vigueur depuis le 1er juin 2026 (RO 2026 223).
+[^18]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 30 avr. 2026, en vigueur depuis le 1er juin 2026 (RO 2026 223).
 [^19]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 11 déc. 2017, en vigueur depuis le 1er fév 2018 (RO 2018 51).
 [^20]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 11 déc. 2017, en vigueur depuis le 1er fév 2018 (RO 2018 51).
-[^21]: Introduit par le ch. I de l’O du SEFRI du 11 déc. 2017, en vigueur depuis le 1er fév 2018 (RO 2018 51).
+[^21]: Introduit par le ch. I de l’O du SEFRI du 30 avr. 2026, en vigueur depuis le 1er juin 2026 (RO 2026 223).
 [^22]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 11 déc. 2017, en vigueur depuis le 1er fév 2018 (RO 2018 51).
 [^23]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 11 déc. 2017, en vigueur depuis le 1er fév 2018 (RO 2018 51).
-[^24]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 11 déc. 2017, en vigueur depuis le 1er fév 2018 (RO 2018 51).
-[^25]: Le renvoi a été adapté en application de l’art. 12, al. 2, de la L du 18 juin 2004 sur les publications officielles (RS 170.512), avec effet au 1er janv. 2026 (RO 2025 593).
-[^26]: RS 412.101.241
+[^24]: Introduit par le ch. I de l’O du SEFRI du 11 déc. 2017, en vigueur depuis le 1er fév 2018 (RO 2018 51).
+[^25]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 11 déc. 2017, en vigueur depuis le 1er fév 2018 (RO 2018 51).
+[^26]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 11 déc. 2017, en vigueur depuis le 1er fév 2018 (RO 2018 51).
 [^27]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 11 déc. 2017, en vigueur depuis le 1er fév 2018 (RO 2018 51).
-[^28]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 11 déc. 2017, en vigueur depuis le 1er fév 2018 (RO 2018 51).
-[^29]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 11 déc. 2017, en vigueur depuis le 1er fév 2018 (RO 2018 51).
+[^28]: RS 412.101.241
+[^29]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 30 avr. 2026, en vigueur depuis le 1er juin 2026 (RO 2026 223).
 [^30]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 11 déc. 2017, en vigueur depuis le 1er fév 2018 (RO 2018 51).
-[^31]: RS 172.31
+[^31]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 11 déc. 2017, en vigueur depuis le 1er fév 2018 (RO 2018 51).
 [^32]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 11 déc. 2017, en vigueur depuis le 1er fév 2018 (RO 2018 51).
-[^33]: FF 1988 I 254
-[^34]: FF 1988 I 254
+[^33]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 11 déc. 2017, en vigueur depuis le 1er fév 2018 (RO 2018 51).
+[^34]: RS 172.31
+[^35]: Nouvelle teneur selon le ch. I de l’O du SEFRI du 11 déc. 2017, en vigueur depuis le 1er fév 2018 (RO 2018 51).
+[^36]: FF 1988 I 254
+[^37]: FF 1988 I 254
