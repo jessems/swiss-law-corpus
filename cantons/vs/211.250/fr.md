@@ -3,970 +3,458 @@ jurisdiction: "VS"
 number: "211.250"
 title: "Verordnung über den Kindes- und Erwachsenenschutz"
 lang: "fr"
-version: "2024-01-01"
-source: "https://www.lexfind.ch/tolv/244741/fr"
+version: "2026-06-01"
+source: "https://lex.vs.ch/api/fr/texts_of_law/211.250/versions/3617/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18889"
-format: "pdf"
+format: "lexwork"
 ---
 
 211.250
 
-Ordonnance
-sur la protection de l'enfant et de l'adulte
+Ordonnance<br>sur la protection de l'enfant et de l'adulte
+
 (OPEA)
-du 28.09.2022 (état 01.01.2024)
+
+du 28.09.2022 (état 01.06.2026)
 
 Le Conseil d'Etat du canton du Valais
+
 vu l'article 57 alinéa 2 de la Constitution cantonale;
-vu le chapitre 1.2 de la loi d'application du code civil suisse du 24 mars 1998
-(LACC) et, en particulier les articles 16 alinéa 1, 19f alinéa 2, 31, 34 alinéa
-1, 36 alinéa 3, 37 alinéa 1;
+
+vu le chapitre 1.2 de la loi d'application du code civil suisse du 24 mars 1998 (LACC) et, en particulier les articles 16 alinéa 1, 19f alinéa 2, 31, 34 alinéa 1, 36 alinéa 3, 37 alinéa 1;
+
 sur la proposition du département en charge de la sécurité,
+
 ordonne:
 
-1 Dispositions générales
-Art. 1
-1
-
-But
-
-La présente ordonnance a pour but de régler:
-
-a)
-
-b)
-c)
-d)
-e)
-f)
+# 1 Dispositions générales
 
-la surveillance administrative et organisationnelle des autorités de protection de l'enfant et de l'adulte (APEA) et leur rattachement administratif;
-l'organisation administrative des APEA;
-la formation des curateurs et tuteurs privés ainsi que leur nomination;
-la gestion des affaires;
-la tenue des inventaires, des comptes et des rapports d'activité, leur
-examen et leur approbation;
-les autres dispositions complémentaires nécessaires à l'exécution des
-décisions de l'APEA.
+###### Art. 1 But
 
-* Tableaux des modifications à la fin du document
+<sup>1</sup> La présente ordonnance a pour but de régler:
 
-1
+- a) la surveillance administrative et organisationnelle des autorités de protection de l'enfant et de l'adulte (APEA) et leur rattachement administratif;
+- b) l'organisation administrative des APEA;
+- c) la formation des curateurs et tuteurs privés ainsi que leur nomination;
+- d) la gestion des affaires;
+- e) la tenue des inventaires, des comptes et des rapports d'activité, leur examen et leur approbation;
+- f) les autres dispositions complémentaires nécessaires à l'exécution des décisions de l'APEA.
 
-211.250
-Art. 2
+###### Art. 2 Champ d'application
 
-Champ d'application
+<sup>1</sup> Les dispositions de la présente ordonnance concernant le curateur s'appliquent également au tuteur de l'enfant sous réserve des dispositions contraires.
 
-Les dispositions de la présente ordonnance concernant le curateur s'appliquent également au tuteur de l'enfant sous réserve des dispositions
-contraires.
-1
+# 2 Surveillance administrative et organisationnelle et rattachement administratif des APEA
 
-2 Surveillance administrative et organisationnelle et
-rattachement administratif des APEA
-Art. 3
+###### Art. 3 Rattachement et compétence
 
-Rattachement et compétence
+<sup>1</sup> Les APEA sont rattachées administrativement au département en charge de la sécurité (ci-après: le département), par l'intermédiaire de son service juridique de la sécurité et de la justice (ci-après: le service).
 
-Les APEA sont rattachées administrativement au département en charge
-de la sécurité (ci-après: le département), par l'intermédiaire de son service
-juridique de la sécurité et de la justice (ci-après: le service).
-1
+<sup>2</sup> Le département confie au service l’exercice de la surveillance administrative et organisationnelle sur les APEA.
 
-Le département confie au service l’exercice de la surveillance administrative et organisationnelle sur les APEA.
-2
+<sup>3</sup> Le service remplit la fonction d’autorité centrale cantonale en matière de protection internationale des adultes conformément à la Convention de La Haye du 13 janvier 2000.
 
-Le service remplit la fonction d’autorité centrale cantonale en matière de
-protection internationale des adultes conformément à la Convention de La
-Haye du 13 janvier 2000.
-3
+###### Art. 4 Portée de la surveillance administrative
 
-Art. 4
-1
+<sup>1</sup> La surveillance administrative du service consiste à:
 
-La surveillance administrative du service consiste à:
+- a) en matière d'informations:
+  -  transmettre des informations ou des recommandations,
+  -  fournir des documents jurisprudentiels, doctrinaux ou autres,
+  -  publier des instructions générales sur des sujets donnés;
+- b) en matière de soutien: fournir, sur demande, des renseignements de portée générale, mais non pas des conseils sur des cas particuliers;
+- c) en matière de contrôle:
+  -  assurer la coordination et veiller à l'application uniforme du droit matériel et formel en matière de protection de l'adulte et de l'enfant,
+  -  déceler l'éventuelle mauvaise compréhension du droit matériel et formel et y pallier par le biais de recommandations, circulaires et directives,
+  -  traiter les plaintes qui lui sont soumises;
+- d) en matière de gestion:
+  -  s’assurer que les tâches incombant aux APEA sont exécutées conformément à la loi, de manière efficace et économique,
+  -  veiller à ce que le travail soit réalisé avec assiduité, diligence et rigueur;
+- e) en matière de responsabilité primaire du canton: traiter les cas qui lui sont adressés ainsi que, le cas échéant, les actions récursoires en découlant.
 
-a)
+<sup>2</sup> La surveillance administrative ne s'entend pas d'un contrôle de la mise en œuvre du droit matériel et formel dans un cas particulier. Elle n'inclut pas un pouvoir d'instruction, ni de modification des mesures prises dans un cas particulier.
 
-b)
-c)
+###### Art. 5 Moyens d'intervention et de contrôle
 
-2
+<sup>1</sup> Le service agit d'office ou sur requête. Dans le cadre du dépôt d'une plainte, le plaignant n'a pas la qualité de partie.
 
-Portée de la surveillance administrative
+<sup>2</sup> Le service examine les prononcés du Tribunal cantonal en matière de protection de l'enfant et de l'adulte entrés en force et non anonymisés qui lui auront été transmis.
 
-en matière d'informations:
-1.
-transmettre des informations ou des recommandations,
-2
-fournir des documents jurisprudentiels, doctrinaux ou autres,
-3.
-publier des instructions générales sur des sujets donnés;
-en matière de soutien: fournir, sur demande, des renseignements de
-portée générale, mais non pas des conseils sur des cas particuliers;
-en matière de contrôle:
-1.
-assurer la coordination et veiller à l'application uniforme du droit
-matériel et formel en matière de protection de l'adulte et de l'enfant,
-2.
-déceler l'éventuelle mauvaise compréhension du droit matériel et
-formel et y pallier par le biais de recommandations, circulaires et
-directives,
-3.
-traiter les plaintes qui lui sont soumises;
+<sup>3</sup> Il analyse régulièrement les statistiques des affaires traitées par les APEA.
 
-211.250
-d)
+###### Art. 6 Portée de la surveillance organisationnelle
 
-e)
+<sup>1</sup> La surveillance organisationnelle de l'APEA consiste dans l'inspection de son organisation et dans le contrôle de ses répertoires, dossiers, comptes et archives.
 
-en matière de gestion:
-1.
-s’assurer que les tâches incombant aux APEA sont exécutées
-conformément à la loi, de manière efficace et économique,
-2.
-veiller à ce que le travail soit réalisé avec assiduité, diligence et
-rigueur;
-en matière de responsabilité primaire du canton: traiter les cas qui lui
-sont adressés ainsi que, le cas échéant, les actions récursoires en découlant.
+<sup>2</sup> En principe, l'inspection a lieu une fois par année.
 
-La surveillance administrative ne s'entend pas d'un contrôle de la mise en
-œuvre du droit matériel et formel dans un cas particulier. Elle n'inclut pas un
-pouvoir d'instruction, ni de modification des mesures prises dans un cas particulier.
-2
+<sup>3</sup> D'office ou sur requête, le service peut procéder à des contrôles complémentaires et, le cas échéant, ordonner des mesures correctrices nécessaires.
 
-Art. 5
+<sup>4</sup> Le doyen ou le président de l'APEA est tenu de participer à l'inspection.
 
-Moyens d'intervention et de contrôle
+<sup>5</sup> Le service établit un rapport d'inspection dont une copie est remise au doyen ou au président. Il peut formuler des recommandations ou fixer des objectifs ou des mesures correctrices.
 
-Le service agit d'office ou sur requête. Dans le cadre du dépôt d'une
-plainte, le plaignant n'a pas la qualité de partie.
-1
+<sup>6</sup> Il établit un rapport annuel de synthèse à l'intention du Conseil d'Etat.
 
-Le service examine les prononcés du Tribunal cantonal en matière de protection de l'enfant et de l'adulte entrés en force et non anonymisés qui lui auront été transmis.
-2
+# 3 Organisation administrative des APEA
 
-3
+###### Art. 7 Chambres des APEA
 
-Il analyse régulièrement les statistiques des affaires traitées par les APEA.
+<sup>1</sup> Lorsqu'une APEA est dotée de plusieurs chambres, le service désigne un doyen.
 
-Art. 6
+<sup>2</sup> Le doyen est choisi en fonction de son expérience, de son ancienneté et de son taux d'activité.
 
-Portée de la surveillance organisationnelle
+<sup>3</sup> Il bénéficie d'une indemnité forfaitaire annuelle pour sa fonction, arrêtée à 6'000 francs.
 
-La surveillance organisationnelle de l'APEA consiste dans l'inspection de
-son organisation et dans le contrôle de ses répertoires, dossiers, comptes et
-archives.
-1
+###### Art. 8 Rapports de service
 
-2
+<sup>1</sup> Le chef du service est le supérieur hiérarchique des doyens et des présidents.
 
-En principe, l'inspection a lieu une fois par année.
+<sup>2</sup> Hormis les assesseurs, les rapports de service sont régis par la législation sur le personnel de l'Etat du Valais.
 
-D'office ou sur requête, le service peut procéder à des contrôles complémentaires et, le cas échéant, ordonner des mesures correctrices nécessaires.
-3
+###### Art. 9 Compétences financières des doyens ou des présidents des APEA
 
-4
+<sup>1</sup> Le doyen ou le président de l'APEA veille au respect des prescriptions:
 
-Le doyen ou le président de l'APEA est tenu de participer à l'inspection.
+- a) de la loi sur la gestion et le contrôle administratifs et financiers du canton (LGCAF) et de ses ordonnances;
+- b) des directives de l'Inspection des finances, de l'administration des finances, du controlling gouvernemental/départemental et du chef du service.
 
-Le service établit un rapport d'inspection dont une copie est remise au
-doyen ou au président. Il peut formuler des recommandations ou fixer des
-objectifs ou des mesures correctrices.
-5
+<sup>2</sup> Le chef du département délègue au doyen ou au président de l'APEA la compétence d’engager les dépenses de fonctionnement jusqu'à 10'000 francs au maximum.
 
-6
+<sup>3</sup> Le chef du service engage les dépenses de fonctionnement de l'APEA dont le montant excède 10'000 francs, mais au maximum jusqu'à 50'000 francs. Pour le surplus, les dispositions de l'ordonnance concernant la délégation de compétences financières du Conseil d'Etat aux départements et aux services s'appliquent.
 
-Il établit un rapport annuel de synthèse à l'intention du Conseil d'Etat.
+###### Art. 10 Formation
 
-3
+<sup>1</sup> Le service veille à la formation des doyens, des présidents, des membres et suppléants, des greffiers et du secrétariat des APEA. A cet effet, il transmet aux APEA des offres de formation continue externes.
 
-211.250
-3 Organisation administrative des APEA
-Art. 7
+<sup>2</sup> Le département en charge de la jeunesse met à la disposition des APEA un répertoire des différentes institutions et différents services compétents dans le domaine de la protection de la jeunesse.
 
-Chambres des APEA
+###### Art. 11 Nomination des membres et suppléants des APEA
 
-Lorsqu'une APEA est dotée de plusieurs chambres, le service désigne un
-doyen.
-1
+<sup>1</sup> Les membres des APEA et leurs suppléants sont nommés par le Conseil d'Etat.
 
-Le doyen est choisi en fonction de son expérience, de son ancienneté et
-de son taux d'activité.
-2
+###### Art. 12 Désignation et indemnisation des assesseurs
 
-Il bénéficie d'une indemnité forfaitaire annuelle pour sa fonction, arrêtée à
-6'000 francs.
-3
+<sup>1</sup> Les assesseurs sont désignés par le président de l'APEA.
 
-Art. 8
+<sup>2</sup> La rémunération des assesseurs est fixée dans des conventions sectorielles.
 
-Rapports de service
+###### Art. 13 Secrets de fonction et curatélaire
 
-Le chef du service est le supérieur hiérarchique des doyens et des présidents.
-1
+<sup>1</sup> Hormis les assesseurs et les curateurs uniquement soumis au secret curatélaire, le personnel de l’APEA est soumis en sus au secret de fonction, conformément à la législation sur le personnel de l'Etat du Valais.
 
-Hormis les assesseurs, les rapports de service sont régis par la législation
-sur le personnel de l'Etat du Valais.
-2
+<sup>2</sup> Le Conseil d’Etat est compétent pour délier de leurs secrets les présidents, les membres et leurs suppléants, les assesseurs, les greffiers ainsi que le secrétariat des APEA et pour les autoriser à déposer en justice.
 
-Art. 9
-1
+<sup>3</sup> Le curateur doit demander la levée de son secret curatélaire à l’APEA et, le cas échéant, la levée de son secret de fonction auprès de son autorité d’engagement.
 
-Compétences financières des doyens ou des présidents des
-APEA
+###### Art. 14 Colloques et assemblées
 
-Le doyen ou le président de l'APEA veille au respect des prescriptions:
+<sup>1</sup> Le chef du service organise des colloques avec les doyens et les présidents des APEA, afin notamment d'échanger sur des thématiques et sur le fonctionnement des APEA ou en fonction des besoins.
 
-a)
-b)
+<sup>2</sup> Il peut organiser des assemblées générales avec l'ensemble du personnel des APEA.
 
-de la loi sur la gestion et le contrôle administratifs et financiers du canton (LGCAF) et de ses ordonnances;
-des directives de l'Inspection des finances, de l'administration des finances, du controlling gouvernemental/départemental et du chef du
-service.
+###### Art. 15 Conférence institutionnelle
 
-Le chef du département délègue au doyen ou au président de l'APEA la
-compétence d’engager les dépenses de fonctionnement jusqu'à 10'000
-francs au maximum.
-2
+<sup>1</sup> Le chef du service organise, avec les doyens et les présidents des APEA concernées, au moins une fois par an, des réunions de coordination regroupant les partenaires institutionnels et privés.
 
-Le chef du service engage les dépenses de fonctionnement de l'APEA
-dont le montant excède 10'000 francs, mais au maximum jusqu'à 50'000
-francs. Pour le surplus, les dispositions de l'ordonnance concernant la délégation de compétences financières du Conseil d'Etat aux départements et
-aux services s'appliquent.
-3
+# 4 Formation des curateurs privés et nomination des curateurs
 
-4
+###### Art. 16 Formation initiale des curateurs privés
 
-211.250
-Art. 10
+<sup>1</sup> Pour la gestion de la formation initiale des curateurs privés, le service conclut des contrats de mandat de prestations.
 
-Formation
+<sup>2</sup> La formation gratuite peut se dérouler en journée ou soirée.
 
-Le service veille à la formation des doyens, des présidents, des membres
-et suppléants, des greffiers et du secrétariat des APEA. A cet effet, il transmet aux APEA des offres de formation continue externes.
-1
+<sup>3</sup> Elle prend la forme de 3 modules:
 
-Le département en charge de la jeunesse met à la disposition des APEA
-un répertoire des différentes institutions et différents services compétents
-dans le domaine de la protection de la jeunesse.
-2
+- a) le droit de la protection de l'adulte;
+- b) les premières démarches du mandat, la gestion financière et le suivi social;
+- c) les revenus et charges de la personne concernée.
 
-Art. 11
+<sup>4</sup> Cette formation peut être complétée par d'autres modules en fonction des besoins.
 
-Nomination des membres et suppléants des APEA
+<sup>5</sup> Les curateurs professionnels, les curateurs aux compétences spécifiques et les curateurs de proches peuvent prendre part à cette formation.
 
-Les membres des APEA et leurs suppléants sont nommés par le Conseil
-d'Etat.
-1
+###### Art. 17 Formation continue des curateurs privés
 
-Art. 12
-1
+<sup>1</sup> Les APEA relaient au service les besoins ciblés en matière de formation continue des curateurs privés.
 
-Désignation et indemnisation des assesseurs
+###### Art. 18 Curatelle confiée à des proches
 
-Les assesseurs sont désignés par le président de l'APEA.
+<sup>1</sup> Sauf dispense du président de l'APEA, les prescriptions de la présente ordonnance relatives à la gestion des affaires, aux inventaires, comptes et rapports d'activité s'appliquent à la curatelle confiée à des proches.
 
-La rémunération des assesseurs est fixée dans des conventions sectorielles.
-2
+<sup>2</sup> Le service peut organiser des soirées d'échanges pour les curateurs de proches.
 
-Art. 13
+###### Art. 19 Conditions de nomination des curateurs privés ainsi que ceux d'autres entités professionnelles
 
-Secrets de fonction et curatélaire
+<sup>1</sup> Si l'extrait du registre des poursuites fait ressortir que la personne pressentie pour exécuter un mandat a des poursuites en cours, chicanières ou non, classées sans suite ou closes par suite de paiement durant les 5 dernières années, l'APEA doit apprécier de cas en cas après avoir entendu l'intéressé si celles-ci constituent un obstacle à l'exécution du mandat.
 
-Hormis les assesseurs et les curateurs uniquement soumis au secret curatélaire, le personnel de l’APEA est soumis en sus au secret de fonction,
-conformément à la législation sur le personnel de l'Etat du Valais.
-1
+# 5 Tenue des dossiers
 
-Le Conseil d’Etat est compétent pour délier de leurs secrets les présidents,
-les membres et leurs suppléants, les assesseurs, les greffiers ainsi que le
-secrétariat des APEA et pour les autoriser à déposer en justice.
-2
+###### Art. 20 Principes
 
-Le curateur doit demander la levée de son secret curatélaire à l’APEA et, le
-cas échéant, la levée de son secret de fonction auprès de son autorité d’engagement.
-3
+<sup>1</sup> L'APEA a l'obligation de tenir, pour les adultes et pour les mineurs, une base de données personnelles informatisée, contenant au minimum les informations exigées par le service, qui sert notamment à la gestion des cas et à la statistique.
 
-Art. 14
+<sup>2</sup> Pour chaque personne concernée, elle tient:
 
-Colloques et assemblées
+- a) un dossier nominatif;
+- b) des inventaires d'entrée, complémentaires et rectificatifs dans les cas prévus par la loi;
+- c) des comptes finaux dans les cas prévus par la loi.
 
-Le chef du service organise des colloques avec les doyens et les présidents des APEA, afin notamment d'échanger sur des thématiques et sur le
-fonctionnement des APEA ou en fonction des besoins.
-1
+<sup>3</sup> Chaque dossier est numéroté et inscrit dans le répertoire des dossiers.
 
-Il peut organiser des assemblées générales avec l'ensemble du personnel
-des APEA.
-2
+<sup>4</sup> Un seul et même dossier suit la personne concernée.
 
-5
+###### Art. 21 Procès-verbaux et délibérations
 
-211.250
-Art. 15
+<sup>1</sup> En cas d’audition de la personne concernée, l'APEA doit établir un procès-verbal. Sauf exception, il est lu et signé par les comparants.
 
-Conférence institutionnelle
+<sup>2</sup> Lors de l’audition de l’enfant, seules les informations nécessaires à la décision sont consignées au procès-verbal.
 
-Le chef du service organise, avec les doyens et les présidents des APEA
-concernées, au moins une fois par an, des réunions de coordination regroupant les partenaires institutionnels et privés.
-1
+<sup>3</sup> … \*
 
-4 Formation des curateurs privés et nomination des curateurs
-Art. 16
+###### Art. 21a \* Obligation de communiquer
 
-Formation initiale des curateurs privés
+<sup>1</sup> L’APEA communique sa décision concernant l’instauration, la modification ou la levée d’une mesure de protection de l’enfant et de l’adulte aux autorités prévues à l’article 449c CC.
 
-Pour la gestion de la formation initiale des curateurs privés, le service
-conclut des contrats de mandat de prestations.
-1
+###### Art. 21b \* Information aux tiers
 
-2
+<sup>1</sup> L’APEA, compétente à raison du lieu, peut communiquer à une personne (ci-après: le demandeur) qui a rendu vraisemblable son intérêt si une personne déterminée fait l’objet d’une mesure de protection de l'enfant et de l'adulte ou d’un mandat d’inaptitude et quels en sont les effets.
 
-La formation gratuite peut se dérouler en journée ou soirée.
+<sup>2</sup> Le demandeur a un intérêt vraisemblable à la transmission de l’information notamment si sa demande a un lien direct avec la conclusion ou l’exécution d’un acte juridique qui n’a pas trait uniquement à une affaire mineure se rapportant à la vie.
 
-3
+###### Art. 21c \* Forme de la demande d'information
 
-Elle prend la forme de 3 modules:
+<sup>1</sup> La demande peut être adressée à l’APEA par écrit ou par voie électronique.
 
-a)
-b)
-c)
+<sup>2</sup> Si le demandeur souhaite une information concernant autrui, il doit:
 
-le droit de la protection de l'adulte;
-les premières démarches du mandat, la gestion financière et le suivi
-social;
-les revenus et charges de la personne concernée.
+- a) indiquer son identité et fournir la copie d’un document d’identité officiel ou un extrait du registre du commerce;
+- b) indiquer les données dont il a connaissance concernant l’identité de la personne sur laquelle il souhaite une information.
 
-Cette formation peut être complétée par d'autres modules en fonction des
-besoins.
-4
+<sup>3</sup> Il doit décrire succinctement l’acte juridique à l’origine de sa demande. Il n’est en principe pas tenu d’y joindre des documents relatifs à cet acte juridique.
 
-Les curateurs professionnels, les curateurs aux compétences spécifiques
-et les curateurs de proches peuvent prendre part à cette formation.
-5
+<sup>4</sup> Il doit fournir tout document ou renseignement complémentaire exigé par l'APEA.
 
-Art. 17
+###### Art. 21d \* Principe de l'information
 
-Formation continue des curateurs privés
+<sup>1</sup> L’APEA peut indiquer qu’une personne fait l’objet d’une mesure de protection de l'enfant et de l’adulte ou d’un mandat pour cause d’inaptitude:
 
-Les APEA relaient au service les besoins ciblés en matière de formation
-continue des curateurs privés.
-1
+- a) si la décision ordonnant la mesure ou constatant la validité du mandat est exécutoire, et
+- b) si la mesure ou le mandat limite l’exercice des droits civils de la personne concernée et s’oppose ou pourrait s'opposer à l’acte juridique invoqué dans la demande.
 
-Art. 18
+###### Art. 21e \* Forme de l'information
 
-Curatelle confiée à des proches
+<sup>1</sup> L’APEA donne l’information requise par écrit.
 
-Sauf dispense du président de l'APEA, les prescriptions de la présente ordonnance relatives à la gestion des affaires, aux inventaires, comptes et
-rapports d'activité s'appliquent à la curatelle confiée à des proches.
-1
+<sup>2</sup> Si l'APEA transmet au demandeur une information concernant autrui, elle en remet une copie à la personne concernée et, le cas échéant, à son représentant.
 
-Le service peut organiser des soirées d'échanges pour les curateurs de
-proches.
-2
+# 6 Inventaires, comptes et rapports d'activité
 
-6
+###### Art. 22 Inventaire d'entrée
 
-211.250
-Art. 19
+<sup>1</sup> L'inventaire d'entrée est dressé en collaboration avec l'APEA, voire avec le service officiel de la curatelle (SOC) lorsque cet inventaire représente une charge importante pour un curateur privé, conformément aux règles de la LACC.
 
-Conditions de nomination des curateurs privés ainsi que ceux
-d'autres entités professionnelles
+<sup>2</sup> Il est signé par le curateur et, dans la mesure du possible, par la personne concernée.
 
-Si l'extrait du registre des poursuites fait ressortir que la personne pressentie pour exécuter un mandat a des poursuites en cours, chicanières ou non,
-classées sans suite ou closes par suite de paiement durant les 5 dernières
-années, l'APEA doit apprécier de cas en cas après avoir entendu l'intéressé
-si celles-ci constituent un obstacle à l'exécution du mandat.
-1
+<sup>3</sup> L'original de l'inventaire reste en mains de l'APEA après décision d’approbation.
 
-5 Tenue des dossiers
-Art. 20
+###### Art. 23 Comptes périodiques
 
-Principes
+<sup>1</sup> Au minimum tous les 2 ans, les comptes doivent être présentés conformément aux principes à observer dans la comptabilité commerciale. Le président de l'APEA peut autoriser le curateur à présenter les comptes sous la forme d'un relevé de compte bancaire.
 
-L'APEA a l'obligation de tenir, pour les adultes et pour les mineurs, une
-base de données personnelles informatisée, contenant au minimum les informations exigées par le service, qui sert notamment à la gestion des cas et
-à la statistique.
-1
+<sup>2</sup> Les comptes doivent être accompagnés des pièces justificatives (quittances, déclarations, actes, etc.) et d'un rapport d'activité.
 
-2
+<sup>3</sup> En principe, les comptes sont arrêtés au 31 décembre.
 
-Pour chaque personne concernée, elle tient:
+<sup>4</sup> Le curateur appose sa signature sur les comptes et le rapport d'activité. Dans la mesure du possible, ils sont également signés par la personne concernée.
 
-a)
-b)
-c)
+<sup>5</sup> L'original des comptes, accompagné des pièces justificatives, reste en mains de l'APEA après décision d’approbation.
 
-un dossier nominatif;
-des inventaires d'entrée, complémentaires et rectificatifs dans les cas
-prévus par la loi;
-des comptes finaux dans les cas prévus par la loi.
+###### Art. 24 Rapport d'activité
 
-3
+<sup>1</sup> Le rapport d’activité renseigne l'APEA sur l'activité du curateur conformément à la nature et à l'étendue du mandat confié, sur l'évolution de la situation de la personne concernée et sur les objectifs fixés pour la prochaine période.
 
-Chaque dossier est numéroté et inscrit dans le répertoire des dossiers.
+<sup>2</sup> Il contient une proposition dans laquelle le curateur exprime son avis concernant la nécessité ou l'adéquation de la mesure, son souhait de poursuivre ou d'être libéré de son mandat, ainsi que sa prétention à une rémunération et, le cas échéant, l'indication de la charge de travail que représente le mandat.
 
-4
+<sup>3</sup> L'original du rapport reste en mains de l'APEA.
 
-Un seul et même dossier suit la personne concernée.
+###### Art. 25 Rapport et comptes finaux
 
-Art. 21
+<sup>1</sup> Le rapport et les comptes finaux sont signés par le curateur et, dans la mesure du possible, par la personne concernée.
 
-Procès-verbaux et délibérations
+<sup>2</sup> L’original du rapport et des comptes finaux, accompagné des pièces justificatives, reste en mains de l'APEA, après décision d’approbation.
 
-En cas d’audition de la personne concernée, l'APEA doit établir un procèsverbal. Sauf exception, il est lu et signé par les comparants.
-1
+###### Art. 26 Procédure d'examen des comptes et du rapport d'activité
 
-Lors de l’audition de l’enfant, seules les informations nécessaires à la décision sont consignées au procès-verbal.
-2
+<sup>1</sup> Les comptes et le rapport d'activité doivent être remis à l'APEA dans les délais qu'elle fixe. Si les comptes n'ont pas été produits après 2 sommations, l'APEA les fait établir par un tiers, aux frais du curateur.
 
-L’APEA consigne par écrit le résultat de ses délibérations, sous forme succincte.
-3
+<sup>2</sup> L'APEA examine les comptes et le rapport d'activité, tant du point de vue de l'observation des dispositions légales que de la nécessité des divers actes et de l'exactitude de la comptabilité.
 
-7
+<sup>3</sup> L'APEA peut demander au curateur tous renseignements complémentaires et, s'il y a lieu, lui fixer un délai pour compléter ou rectifier les comptes. Elle peut y pourvoir elle-même aux frais du curateur.
 
-211.250
-Art. 21a * Obligation de communiquer
-L’APEA communique sa décision concernant l’instauration, la modification
-ou la levée d’une mesure de protection de l’enfant et de l’adulte aux autorités prévues à l’article 449c CC.
-1
+<sup>4</sup> Sauf dispense du président de l'APEA, les comptes et le rapport d'activité de la curatelle confiée à des proches sont examinés comme les comptes et rapports d'activité d'une curatelle ordinaire.
 
-Art. 21b * Information aux tiers
-L’APEA, compétente à raison du lieu, peut communiquer à une personne
-(ci-après: le demandeur) qui a rendu vraisemblable son intérêt si une personne déterminée fait l’objet d’une mesure de protection de l'enfant et de
-l'adulte ou d’un mandat d’inaptitude et quels en sont les effets.
-1
+###### Art. 27 Procédure d'approbation
 
-Le demandeur a un intérêt vraisemblable à la transmission de l’information
-notamment si sa demande a un lien direct avec la conclusion ou l’exécution
-d’un acte juridique qui n’a pas trait uniquement à une affaire mineure se rapportant à la vie.
-2
+<sup>1</sup> L'approbation par le président de l'APEA des comptes et du rapport d'activité doit intervenir en principe au plus tard dans les 3 mois dès leur dépôt.
 
-Art. 21c * Forme de la demande d'information
-La demande peut être adressée à l’APEA par écrit ou par voie électronique.
-1
+# 7 Valeurs, placements et fortune
 
-2
+###### Art. 28 Conservation des valeurs
 
-Si le demandeur souhaite une information concernant autrui, il doit:
+<sup>1</sup> Le rapport d'activité accompagnant les comptes indique quels sont les documents importants et les objets précieux déposés dans un établissement agréé par l'ordonnance fédérale sur la gestion du patrimoine dans le cadre d'une curatelle ou d'une tutelle (OGPCT).
 
-a)
-b)
+###### Art. 29 Placements
 
-indiquer son identité et fournir la copie d’un document d’identité officiel
-ou un extrait du registre du commerce;
-indiquer les données dont il a connaissance concernant l’identité de la
-personne sur laquelle il souhaite une information.
+<sup>1</sup> Le placement et la conservation des valeurs des personnes concernées qui ont un curateur chargé de la gestion de leur patrimoine ou qui sont sous tutelle sont régis par l'OGPCT.
 
-Il doit décrire succinctement l’acte juridique à l’origine de sa demande. Il
-n’est en principe pas tenu d’y joindre des documents relatifs à cet acte juridique.
-3
+###### Art. 30 Fortune mobilière importante
 
-Il doit fournir tout document ou renseignement complémentaire exigé par
-l'APEA.
-4
+<sup>1</sup> Une fortune mobilière importante correspond à une fortune égale ou supérieure à 500'000 francs.
 
-Art. 21d * Principe de l'information
-L’APEA peut indiquer qu’une personne fait l’objet d’une mesure de protection de l'enfant et de l’adulte ou d’un mandat pour cause d’inaptitude:
-1
+<sup>2</sup> Il s'agit d'une fortune mobilière nette, à savoir directement disponible (argent liquide, avoirs bancaires ou postaux, titres, etc.), sous déduction des dettes à court terme et à l'exclusion des revenus. Les avoirs LPP, les garanties de loyer, l'assurance-vie et également la fortune immobilière de la personne concernée ne sont pas pris en compte.
 
-a)
+###### Art. 31 Fortune immobilière importante
 
-8
+<sup>1</sup> Une fortune immobilière importante correspond à une fortune égale ou supérieure à 1'000'000 de francs.
 
-si la décision ordonnant la mesure ou constatant la validité du mandat
-est exécutoire, et
+<sup>2</sup> Il s'agit de la valeur cadastrale ou de la valeur ressortant d'une estimation ou d'une expertise immobilière récente sous déduction des dettes hypothécaires.
 
-211.250
-b)
+<sup>3</sup> L'APEA prend en compte, dans le cadre de la nomination du curateur, si la fortune immobilière est composée du seul logement de la personne concernée, privilégiant alors la nomination d'un proche à titre de curateur.
 
-si la mesure ou le mandat limite l’exercice des droits civils de la personne concernée et s’oppose ou pourrait s'opposer à l’acte juridique
-invoqué dans la demande.
+# 8 Rémunération du curateur et frais de l’APEA
 
-Art. 21e * Forme de l'information
-1
+###### Art. 32 Rémunération et remboursement des frais du curateur
 
-L’APEA donne l’information requise par écrit.
+<sup>1</sup> La rémunération et le remboursement des frais du curateur privé ou du curateur professionnel sont prélevés totalement ou en partie sur les biens de la personne concernée, pour autant que celle-ci ne soit pas indigente.
 
-Si l'APEA transmet au demandeur une information concernant autrui, elle
-en remet une copie à la personne concernée et, le cas échéant, à son représentant.
-2
+<sup>2</sup> Si la personne concernée est indigente, ces montants sont avancés par sa commune de domicile.
 
-6 Inventaires, comptes et rapports d'activité
-Art. 22
+<sup>3</sup> Les parents sont exclusivement débiteurs du paiement de la rémunération du curateur ou du tuteur de leur enfant et le remboursement de ses frais, sous réserve de la législation en faveur de la jeunesse.
 
-Inventaire d'entrée
+###### Art. 33 Etablissement de l'indigence
 
-L'inventaire d'entrée est dressé en collaboration avec l'APEA, voire avec le
-service officiel de la curatelle (SOC) lorsque cet inventaire représente une
-charge importante pour un curateur privé, conformément aux règles de la
-LACC.
-1
+<sup>1</sup> L’indigence de la personne concernée s’établit selon les principes applicables en matière d’assistance judiciaire, sous réserve de l’alinéa suivant.
 
-Il est signé par le curateur et, dans la mesure du possible, par la personne
-concernée.
-2
+<sup>2</sup> Est réputée indigente la personne qui, sans entamer sa réserve de secours, ne dispose pas des ressources suffisantes pour prendre en charge la rémunération de son curateur.
 
-L'original de l'inventaire reste en mains de l'APEA après décision d’approbation.
-3
+###### Art. 34 Remboursement de la commune
 
-Art. 23
+<sup>1</sup> La personne concernée, respectivement les parents de l’enfant mineur, sont tenus de rembourser l'avance effectuée par la commune de domicile dès leur retour à meilleure fortune.
 
-Comptes périodiques
+<sup>2</sup> La créance de la commune se prescrit 10 ans après le versement de la dernière prestation.
 
-Au minimum tous les 2 ans, les comptes doivent être présentés conformément aux principes à observer dans la comptabilité commerciale. Le président de l'APEA peut autoriser le curateur à présenter les comptes sous la
-forme d'un relevé de compte bancaire.
-1
+<sup>3</sup> La créance de la commune n'est pas reconnue comme prestation d'assistance sociale. Sous réserve de son remboursement par la personne concernée, elle reste donc à l'entière charge de la commune.
 
-Les comptes doivent être accompagnés des pièces justificatives (quittances, déclarations, actes, etc.) et d'un rapport d'activité.
-2
+<sup>4</sup> Pour le reste, la législation sur l'assistance judiciaire s'applique par analogie.
 
-3
+###### Art. 35 Décision de l'APEA
 
-En principe, les comptes sont arrêtés au 31 décembre.
+<sup>1</sup> Lorsque le président de l'APEA arrête la rémunération du curateur et le remboursement de ses frais, soit en principe dans la décision d'approbation des comptes et du rapport d'activité, il désigne également le débiteur de la rémunération et, le cas échéant, le principe même de l'obligation de rembourser à la commune de domicile.
 
-Le curateur appose sa signature sur les comptes et le rapport d'activité.
-Dans la mesure du possible, ils sont également signés par la personne
-concernée.
-4
+###### Art. 36 Frais
 
-L'original des comptes, accompagné des pièces justificatives, reste en
-mains de l'APEA après décision d’approbation.
-5
+<sup>1</sup> Les frais perçus par les APEA sont fixés par voie réglementaire.
 
-9
+# 9 Dispositions en matière de placement à des fins d'assistance
 
-211.250
-Art. 24
+###### Art. 37 Admission dans l'institution appropriée pour le placement à des fins d'assistance
 
-Rapport d'activité
+<sup>1</sup> Lorsque le placement est ordonné en raison de troubles psychiques au sens de l'article 426 CC, l'autorité compétente contacte préalablement le responsable de l'établissement sanitaire qu'elle estime approprié au cas d'espèce. Au besoin, le médecin-chef du département de psychiatrie du centre hospitalier du Valais romand ou le médecin-chef du département de psychiatrie du centre hospitalier du Haut-Valais prend les mesures nécessaires pour garantir une admission dans l'établissement le plus approprié.
 
-Le rapport d’activité renseigne l'APEA sur l'activité du curateur conformément à la nature et à l'étendue du mandat confié, sur l'évolution de la situation de la personne concernée et sur les objectifs fixés pour la prochaine période.
-1
+<sup>2</sup> Lorsque le placement est ordonné pour un autre motif au sens de l'article 426 CC à l'égard d'une personne adulte, l'APEA contacte le centre d'indication et de suivi (CIS) par l'intermédiaire du service de l'action sociale et lui transmet un dossier complet donnant tous renseignements utiles sur la personne à placer et les motifs de la mesure. En cas d'urgence, la personne à placer à des fins d'assistance est admise, sans procédure particulière, dans l'établissement désigné par directive du service de l'action sociale, pour une durée maximale arrêtée dans ladite directive.
 
-Il contient une proposition dans laquelle le curateur exprime son avis
-concernant la nécessité ou l'adéquation de la mesure, son souhait de poursuivre ou d'être libéré de son mandat, ainsi que sa prétention à une rémunération et, le cas échéant, l'indication de la charge de travail que représente
-le mandat.
-2
+###### Art. 38 Centre d'indication et de suivi
 
-3
+<sup>1</sup> Le CIS est l'organe compétent pour l'exécution des décisions de placement au sens de l'article 37 alinéa 2.
 
-L'original du rapport reste en mains de l'APEA.
+<sup>2</sup> Il comprend 2 antennes, pour le Haut-Valais et le Valais romand, composées de représentants:
 
-Art. 25
+- a) du service cantonal de l'action sociale;
+- b) des institutions spécialisées;
+- c) de l'Hôpital du Valais et de la structure cantonale de liaison interinstitutionnelle.
 
-Rapport et comptes finaux
+<sup>3</sup> Il mandate un organisme spécialisé de rechercher l'établissement le plus approprié au cas d'espèce et de proposer les mesures préventives et thérapeutiques à mettre en place.
 
-Le rapport et les comptes finaux sont signés par le curateur et, dans la mesure du possible, par la personne concernée.
-1
+<sup>4</sup> Sur la base du rapport de l'organisme spécialisé, le CIS charge, par mandat de prestation, l'établissement approprié du traitement nécessaire.
 
-L’original du rapport et des comptes finaux, accompagné des pièces justificatives, reste en mains de l'APEA, après décision d’approbation.
-2
+<sup>5</sup> Dès qu'il est saisi, le CIS peut, dans le cadre de la décision de placement, ordonner toute mesure appropriée dans l'attente de l'admission dans l'établissement approprié.
 
-Art. 26
+<sup>6</sup> Sur la base de la loi fixant le tarif des frais et dépens devant les autorités judiciaires ou administratives (LTar), le Conseil d'Etat arrête, par directive, les frais d'instruction du CIS et de l'organisme chargé de l'évaluation (al. 3). Le CIS veille à l'encaissement de ces frais auprès de l'APEA.
 
-Procédure d'examen des comptes et du rapport d'activité
+###### Art. 39 Expertise - Avance de frais
 
-Les comptes et le rapport d'activité doivent être remis à l'APEA dans les
-délais qu'elle fixe. Si les comptes n'ont pas été produits après 2 sommations, l'APEA les fait établir par un tiers, aux frais du curateur.
-1
+<sup>1</sup> L'APEA avance les frais d'expertise qu'elle ordonne, alors qu'elle est tenue d'établir d'office les faits.
 
-L'APEA examine les comptes et le rapport d'activité, tant du point de vue
-de l'observation des dispositions légales que de la nécessité des divers
-actes et de l'exactitude de la comptabilité.
-2
+<sup>2</sup> Si une partie demande une expertise, l'APEA peut en subordonner la mise en œuvre à une avance de frais.
 
-L'APEA peut demander au curateur tous renseignements complémentaires
-et, s'il y a lieu, lui fixer un délai pour compléter ou rectifier les comptes. Elle
-peut y pourvoir elle-même aux frais du curateur.
-3
+# 10 Conservation des dossiers et archives
 
-Sauf dispense du président de l'APEA, les comptes et le rapport d'activité
-de la curatelle confiée à des proches sont examinés comme les comptes et
-rapports d'activité d'une curatelle ordinaire.
-4
+###### Art. 40 Conservation des dossiers
 
-Art. 27
+<sup>1</sup> L'APEA doit conserver tous les dossiers comprenant notamment la correspondance, les comptes, les rapports, les actes d'approbation des comptes, les décisions, les expertises, les pièces justificatives, les inventaires.
 
-Procédure d'approbation
+<sup>2</sup> Les pièces comptables sont éliminées au terme d'un délai de 10 ans.
 
-L'approbation par le président de l'APEA des comptes et du rapport d'activité doit intervenir en principe au plus tard dans les 3 mois dès leur dépôt.
-1
+<sup>3</sup> Les modalités de conservation sont réglées par des instructions du service.
 
-10
+<sup>4</sup> Demeure réservée la loi sur l'information du public, la protection des données et l'archivage (LIPDA).
 
-211.250
-7 Valeurs, placements et fortune
-Art. 28
+###### Art. 41 Archives
 
-Conservation des valeurs
+<sup>1</sup> Les APEA versent les dossiers aux Archives de l’Etat du Valais (ci-après: les Archives) 5 ans après leur clôture, quel que soit le support de conservation. \*
 
-Le rapport d'activité accompagnant les comptes indique quels sont les documents importants et les objets précieux déposés dans un établissement
-agréé par l'ordonnance fédérale sur la gestion du patrimoine dans le cadre
-d'une curatelle ou d'une tutelle (OGPCT).
-1
+<sup>2</sup> Les dossiers versés aux Archives satisfont aux prescriptions du Guide de gestion des documents de l'administration cantonale.
 
-Art. 29
+<sup>3</sup> Le versement aux Archives est précédé de l'établissement d'un bordereau validé par le doyen ou le président de l'APEA et l'archiviste cantonal.
 
-Placements
+<sup>4</sup> Préalablement à l'élimination des pièces, l'archiviste cantonal soumet à l'approbation du doyen ou du président de l'APEA un bordereau d'élimination, selon les prescriptions du Guide de gestion des documents de l’administration cantonale.
 
-Le placement et la conservation des valeurs des personnes concernées
-qui ont un curateur chargé de la gestion de leur patrimoine ou qui sont sous
-tutelle sont régis par l'OGPCT.
-1
+<sup>5</sup> Les dossiers clôturés avant le 1<sup>er</sup> janvier 2013 par les chambres pupillaires sont archivés par les communes.
 
-Art. 30
+<sup>6</sup> Les dispositions de la LIPDA s'appliquent pour le surplus.
 
-Fortune mobilière importante
+# 11 Disposition transitoire
 
-Une fortune mobilière importante correspond à une fortune égale ou supérieure à 500'000 francs.
-1
+###### Art. 42
 
-Il s'agit d'une fortune mobilière nette, à savoir directement disponible (argent liquide, avoirs bancaires ou postaux, titres, etc.), sous déduction des
-dettes à court terme et à l'exclusion des revenus. Les avoirs LPP, les garanties de loyer, l'assurance-vie et également la fortune immobilière de la personne concernée ne sont pas pris en compte.
-2
+<sup>1</sup> Les recours pendants au sens de l'article 419 CC devant les APEA communales/intercommunales au 31 décembre 2022 sont transmis d'office à l'APEA cantonale compétente.
 
-Art. 31
+# T1 Disposition transitoire de la modification du 22 novembre 2023 \*
 
-Fortune immobilière importante
+###### Art. T1-1 \*
 
-Une fortune immobilière importante correspond à une fortune égale ou supérieure à 1'000'000 de francs.
-1
+<sup>1</sup> Les demandes d'information, pendantes lors de l’entrée en vigueur de la présente modification, sont traitées conformément au nouveau droit.
 
-Il s'agit de la valeur cadastrale ou de la valeur ressortant d'une estimation
-ou d'une expertise immobilière récente sous déduction des dettes hypothécaires.
-2
+RCV RO/AGS 2022-071
 
-L'APEA prend en compte, dans le cadre de la nomination du curateur, si la
-fortune immobilière est composée du seul logement de la personne concernée, privilégiant alors la nomination d'un proche à titre de curateur.
-3
+# Tableau des modifications par date de décision
 
-11
+| Adoption | Entrée en vigueur | Elément | Modification | Source publication |
+|---|---|---|---|---|
+| 28.09.2022 | 01.01.2023 | Acte législatif | première version | RO/AGS 2022-071 |
+| 05.07.2023 | 01.07.2023 | Art. 41 al. 1 | modifié | RO/AGS 2023-080 |
+| 22.11.2023 | 01.01.2024 | Art. 21a | introduit | RO/AGS 2023-110 |
+| 22.11.2023 | 01.01.2024 | Art. 21b | introduit | RO/AGS 2023-110 |
+| 22.11.2023 | 01.01.2024 | Art. 21c | introduit | RO/AGS 2023-110 |
+| 22.11.2023 | 01.01.2024 | Art. 21d | introduit | RO/AGS 2023-110 |
+| 22.11.2023 | 01.01.2024 | Art. 21e | introduit | RO/AGS 2023-110 |
+| 22.11.2023 | 01.01.2024 | Titre T1 | introduit | RO/AGS 2023-110 |
+| 22.11.2023 | 01.01.2024 | Art. T1-1 | introduit | RO/AGS 2023-110 |
+| 17.06.2026 | 01.06.2026 | Art. 21 al. 3 | abrogé | RO/AGS 2026-071 |
 
-211.250
-8 Rémunération du curateur et frais de l’APEA
-Art. 32
+# Tableau des modifications par disposition
 
-Rémunération et remboursement des frais du curateur
-
-La rémunération et le remboursement des frais du curateur privé ou du curateur professionnel sont prélevés totalement ou en partie sur les biens de la
-personne concernée, pour autant que celle-ci ne soit pas indigente.
-1
-
-Si la personne concernée est indigente, ces montants sont avancés par sa
-commune de domicile.
-2
-
-Les parents sont exclusivement débiteurs du paiement de la rémunération
-du curateur ou du tuteur de leur enfant et le remboursement de ses frais,
-sous réserve de la législation en faveur de la jeunesse.
-3
-
-Art. 33
-
-Etablissement de l'indigence
-
-L’indigence de la personne concernée s’établit selon les principes applicables en matière d’assistance judiciaire, sous réserve de l’alinéa suivant.
-1
-
-Est réputée indigente la personne qui, sans entamer sa réserve de secours, ne dispose pas des ressources suffisantes pour prendre en charge la
-rémunération de son curateur.
-2
-
-Art. 34
-
-Remboursement de la commune
-
-La personne concernée, respectivement les parents de l’enfant mineur,
-sont tenus de rembourser l'avance effectuée par la commune de domicile
-dès leur retour à meilleure fortune.
-1
-
-La créance de la commune se prescrit 10 ans après le versement de la
-dernière prestation.
-2
-
-La créance de la commune n'est pas reconnue comme prestation d'assistance sociale. Sous réserve de son remboursement par la personne concernée, elle reste donc à l'entière charge de la commune.
-3
-
-Pour le reste, la législation sur l'assistance judiciaire s'applique par analogie.
-4
-
-12
-
-211.250
-Art. 35
-
-Décision de l'APEA
-
-Lorsque le président de l'APEA arrête la rémunération du curateur et le
-remboursement de ses frais, soit en principe dans la décision d'approbation
-des comptes et du rapport d'activité, il désigne également le débiteur de la
-rémunération et, le cas échéant, le principe même de l'obligation de rembourser à la commune de domicile.
-1
-
-Art. 36
-1
-
-Frais
-
-Les frais perçus par les APEA sont fixés par voie réglementaire.
-
-9 Dispositions en matière de placement à des fins d'assistance
-Art. 37
-
-Admission dans l'institution appropriée pour le placement à des
-fins d'assistance
-
-Lorsque le placement est ordonné en raison de troubles psychiques au
-sens de l'article 426 CC, l'autorité compétente contacte préalablement le
-responsable de l'établissement sanitaire qu'elle estime approprié au cas
-d'espèce. Au besoin, le médecin-chef du département de psychiatrie du
-centre hospitalier du Valais romand ou le médecin-chef du département de
-psychiatrie du centre hospitalier du Haut-Valais prend les mesures nécessaires pour garantir une admission dans l'établissement le plus approprié.
-1
-
-Lorsque le placement est ordonné pour un autre motif au sens de l'article
-426 CC à l'égard d'une personne adulte, l'APEA contacte le centre d'indication et de suivi (CIS) par l'intermédiaire du service de l'action sociale et lui
-transmet un dossier complet donnant tous renseignements utiles sur la personne à placer et les motifs de la mesure. En cas d'urgence, la personne à
-placer à des fins d'assistance est admise, sans procédure particulière, dans
-l'établissement désigné par directive du service de l'action sociale, pour une
-durée maximale arrêtée dans ladite directive.
-2
-
-Art. 38
-
-Centre d'indication et de suivi
-
-Le CIS est l'organe compétent pour l'exécution des décisions de placement
-au sens de l'article 37 alinéa 2.
-1
-
-Il comprend 2 antennes, pour le Haut-Valais et le Valais romand, composées de représentants:
-2
-
-a)
-
-du service cantonal de l'action sociale;
-13
-
-211.250
-b)
-c)
-
-des institutions spécialisées;
-de l'Hôpital du Valais et de la structure cantonale de liaison interinstitutionnelle.
-
-Il mandate un organisme spécialisé de rechercher l'établissement le plus
-approprié au cas d'espèce et de proposer les mesures préventives et thérapeutiques à mettre en place.
-3
-
-Sur la base du rapport de l'organisme spécialisé, le CIS charge, par mandat de prestation, l'établissement approprié du traitement nécessaire.
-4
-
-Dès qu'il est saisi, le CIS peut, dans le cadre de la décision de placement,
-ordonner toute mesure appropriée dans l'attente de l'admission dans l'établissement approprié.
-5
-
-Sur la base de la loi fixant le tarif des frais et dépens devant les autorités
-judiciaires ou administratives (LTar), le Conseil d'Etat arrête, par directive,
-les frais d'instruction du CIS et de l'organisme chargé de l'évaluation (al. 3).
-Le CIS veille à l'encaissement de ces frais auprès de l'APEA.
-6
-
-Art. 39
-
-Expertise - Avance de frais
-
-L'APEA avance les frais d'expertise qu'elle ordonne, alors qu'elle est tenue
-d'établir d'office les faits.
-1
-
-Si une partie demande une expertise, l'APEA peut en subordonner la mise
-en œuvre à une avance de frais.
-2
-
-10 Conservation des dossiers et archives
-Art. 40
-
-Conservation des dossiers
-
-L'APEA doit conserver tous les dossiers comprenant notamment la correspondance, les comptes, les rapports, les actes d'approbation des comptes,
-les décisions, les expertises, les pièces justificatives, les inventaires.
-1
-
-2
-
-Les pièces comptables sont éliminées au terme d'un délai de 10 ans.
-
-3
-
-Les modalités de conservation sont réglées par des instructions du service.
-
-Demeure réservée la loi sur l'information du public, la protection des données et l'archivage (LIPDA).
-4
-
-14
-
-211.250
-Art. 41
-
-Archives
-
-Les APEA versent les dossiers aux Archives de l’Etat du Valais (ci-après:
-les Archives) 5 ans après leur clôture, quel que soit le support de conserva tion. *
-1
-
-Les dossiers versés aux Archives satisfont aux prescriptions du Guide de
-gestion des documents de l'administration cantonale.
-2
-
-Le versement aux Archives est précédé de l'établissement d'un bordereau
-validé par le doyen ou le président de l'APEA et l'archiviste cantonal.
-3
-
-Préalablement à l'élimination des pièces, l'archiviste cantonal soumet à
-l'approbation du doyen ou du président de l'APEA un bordereau d'élimination, selon les prescriptions du Guide de gestion des documents de l’administration cantonale.
-4
-
-Les dossiers clôturés avant le 1er janvier 2013 par les chambres pupillaires
-sont archivés par les communes.
-5
-
-6
-
-Les dispositions de la LIPDA s'appliquent pour le surplus.
-
-11 Disposition transitoire
-Art. 42
-Les recours pendants au sens de l'article 419 CC devant les APEA communales/intercommunales au 31 décembre 2022 sont transmis d'office à
-l'APEA cantonale compétente.
-1
-
-T1 Disposition transitoire de la modification du 22 novembre
-2023 *
-Art. T1-1 *
-Les demandes d'information, pendantes lors de l’entrée en vigueur de la
-présente modification, sont traitées conformément au nouveau droit.
-1
-
-15
-
-211.250
-
-Tableau des modifications par date de décision
-Adoption
-28.09.2022
-05.07.2023
-22.11.2023
-22.11.2023
-22.11.2023
-22.11.2023
-22.11.2023
-22.11.2023
-22.11.2023
-
-16
-
-Entrée en vigueur
-01.01.2023
-01.07.2023
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
-
-Elément
-Acte législatif
-Art. 41 al. 1
-Art. 21a
-Art. 21b
-Art. 21c
-Art. 21d
-Art. 21e
-Titre T1
-Art. T1-1
-
-Modification
-première version
-modifié
-introduit
-introduit
-introduit
-introduit
-introduit
-introduit
-introduit
-
-Source publication
-RO/AGS 2022-071
-RO/AGS 2023-080
-RO/AGS 2023-110
-RO/AGS 2023-110
-RO/AGS 2023-110
-RO/AGS 2023-110
-RO/AGS 2023-110
-RO/AGS 2023-110
-RO/AGS 2023-110
-
-211.250
-
-Tableau des modifications par disposition
-Elément
-Acte législatif
-Art. 21a
-Art. 21b
-Art. 21c
-Art. 21d
-Art. 21e
-Art. 41 al. 1
-Titre T1
-Art. T1-1
-
-Adoption
-28.09.2022
-22.11.2023
-22.11.2023
-22.11.2023
-22.11.2023
-22.11.2023
-05.07.2023
-22.11.2023
-22.11.2023
-
-Entrée en vigueur
-01.01.2023
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
-01.01.2024
-01.07.2023
-01.01.2024
-01.01.2024
-
-Modification
-première version
-introduit
-introduit
-introduit
-introduit
-introduit
-modifié
-introduit
-introduit
-
-Source publication
-RO/AGS 2022-071
-RO/AGS 2023-110
-RO/AGS 2023-110
-RO/AGS 2023-110
-RO/AGS 2023-110
-RO/AGS 2023-110
-RO/AGS 2023-080
-RO/AGS 2023-110
-RO/AGS 2023-110
-
-17
+| Elément | Adoption | Entrée en vigueur | Modification | Source publication |
+|---|---|---|---|---|
+| Acte législatif | 28.09.2022 | 01.01.2023 | première version | RO/AGS 2022-071 |
+| Art. 21 al. 3 | 17.06.2026 | 01.06.2026 | abrogé | RO/AGS 2026-071 |
+| Art. 21a | 22.11.2023 | 01.01.2024 | introduit | RO/AGS 2023-110 |
+| Art. 21b | 22.11.2023 | 01.01.2024 | introduit | RO/AGS 2023-110 |
+| Art. 21c | 22.11.2023 | 01.01.2024 | introduit | RO/AGS 2023-110 |
+| Art. 21d | 22.11.2023 | 01.01.2024 | introduit | RO/AGS 2023-110 |
+| Art. 21e | 22.11.2023 | 01.01.2024 | introduit | RO/AGS 2023-110 |
+| Art. 41 al. 1 | 05.07.2023 | 01.07.2023 | modifié | RO/AGS 2023-080 |
+| Titre T1 | 22.11.2023 | 01.01.2024 | introduit | RO/AGS 2023-110 |
+| Art. T1-1 | 22.11.2023 | 01.01.2024 | introduit | RO/AGS 2023-110 |
