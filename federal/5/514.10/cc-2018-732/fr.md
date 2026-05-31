@@ -4,8 +4,8 @@ sr: "514.10"
 eli: "https://fedlex.data.admin.ch/eli/cc/2018/732"
 title: "Ordonnance du 21 novembre 2018 concernant l'équipement personnel des militaires (OEPM)"
 lang: "fr"
-version: "2023-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/732/20230101/fr/xml/fedlex-data-admin-ch-eli-cc-2018-732-20230101-fr-xml-3.xml"
+version: "2026-06-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/732/20260601/fr/xml/fedlex-data-admin-ch-eli-cc-2018-732-20260601-fr-xml.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordonnance<br>concernant l’équipement personnel des militaires
 
 (OEPM)
 
-du 21 novembre 2018 (État le 1<sup>er</sup> janvier 2023)
+du 21 novembre 2018 (État le 1<sup>er</sup> juin 2026)
 
 Le Conseil fédéral suisse,
 
@@ -69,7 +69,7 @@ L’équipement personnel comprend:
 
 <sup>3</sup> Si des signes ou des indices sérieux au sens de l’art. 113, al. 1, LAAM s’opposent à la remise de l’arme personnelle, le commandement de l’Instruction examine les motifs empêchant la remise.
 
-<sup>4</sup> La remise des effets d’équipement doit être inscrite dans le livret de service.
+<sup>4</sup> La remise des effets d’équipement doit être indiquée sur l’attestation de l’accomplissement des obligations militaires.[^3]
 
 ###### Art. 5 Conservation
 
@@ -100,13 +100,13 @@ Avant l’entrée au service, les militaires:
 
 <sup>1</sup> L’équipement des militaires faisant l’objet d’une nouvelle incorporation ou d’une promotion dans une autre arme, une autre formation professionnelle, un autre service auxiliaire ou une autre fonction doit être adapté en conséquence.
 
-<sup>2</sup> L’adaptation doit être inscrite dans le livret de service.
+<sup>2</sup> L’adaptation doit être indiquée sur l’attestation de l’accomplissement des obligations militaires.[^4]
 
 # Chapitre 4 Contrôle et inspection
 
 ###### Art. 8 Contrôle pendant le service
 
-<sup>1</sup> Pendant le service militaire, l’équipement personnel des militaires est contrôlé en fonction du livret de service.
+<sup>1</sup> L’équipement personnel des militaires est contrôlé sur la base de l’attestation de l’accomplissement des obligations militaires.[^5]
 
 <sup>2</sup> Le contrôle est effectué par le commandant, lequel est épaulé par des membres de sa troupe.
 
@@ -119,7 +119,7 @@ L’inspection des armes est assurée par la troupe:
 - a. en tant que partie de l’instruction dans le courant des deux dernières semaines de l’école de recrues et d’office après le dernier tir de combat;
 - b. lors de la dernière semaine du service de perfectionnement de la troupe.
 
-<sup>2</sup> L’inspection doit être inscrite dans le livret de service.
+<sup>2</sup> L’inspection doit être indiquée sur l’attestation de l’accomplissement des obligations militaires.[^6]
 
 # Chapitre 5 Maintenance et réparation
 
@@ -145,7 +145,7 @@ L’inspection des armes est assurée par la troupe:
 
 ###### Art. 12 Mise en consignation des effets d’équipement sans arme personnelle
 
-<sup>1</sup> Le militaire qui souhaite mettre en consignation tout ou partie de son équipement personnel adresse, avec son livret de service, une demande écrite motivée au commandant d’arrondissement compétent.
+<sup>1</sup> Le militaire qui souhaite mettre en consignation tout ou partie de son équipement personnel adresse une demande motivée au commandant d’arrondissement compétent.[^7]
 
 <sup>2</sup> Le commandant d’arrondissement statue, sur la base des motifs invoqués dans la demande, sur la gratuité de la mise en consignation ou sur le versement d’une taxe de consignation.
 
@@ -243,7 +243,7 @@ L’utilisation de l’arme personnelle en dehors du service est autorisée dans
 
 Le port de l’uniforme en dehors du service est autorisé dans les cas suivants:
 
-- a. en cas de participation à des activités hors du service au sens de l’ordonnance du 26 novembre 2003 concernant l’activité hors du service des sociétés et des associations faîtières militaires[^3] ou à des activités au sens de l’ordonnance du 29 octobre 2003 concernant le sport militaire[^4];
+- a. en cas de participation à des activités hors du service au sens de l’ordonnance du 26 novembre 2003 concernant l’activité hors du service des sociétés et des associations faîtières militaires[^8] ou à des activités au sens de l’ordonnance du 29 octobre 2003 concernant le sport militaire[^9];
 - b. en tant qu’employé ou mandataire de l’armée ou de l’administration militaire, lorsque la collaboration avec la troupe ou la participation à des manifestations en rapport avec le service de la troupe le requiert;
 - c. en cas de participation à des manifestations politiques organisées par les autorités;
 - d. en cas de participation à des événements privés tels que les bals d’officiers, les cortèges et cérémonies historiques, les offices religieux, les mariages ou les obsèques, moyennant une autorisation préalable donnée par le domaine Tir et activités hors du service (SAT) du Groupement Défense; le domaine SAT statue définitivement, après consultation des autorités militaires cantonales.
@@ -267,9 +267,9 @@ Sont tenus de restituer leur équipement les militaires qui:
 - a. sont exemptés du service militaire au sens de l’art. 18 LAAM;
 - b. bénéficient d’un congé pour séjourner à l’étranger;
 - c. sont déclarés inaptes au service;
-- d. ne peuvent plus accomplir le service militaire en vertu des art. 22 et 22*a* LAAM ou de l’art. 35 du code pénal militaire du 13 juin 1927 (CPM)[^5];
+- d. ne peuvent plus accomplir le service militaire en vertu des art. 22 et 22*a* LAAM ou de l’art. 35 du code pénal militaire du 13 juin 1927 (CPM)[^10];
 - e. sont exclus de l’armée en vertu de l’art. 48 ou 49 CPM;
-- f. sont admis au service civil conformément à l’art. 1 de la loi du 6 octobre 1995 sur le service civil (LSC)[^6];
+- f. sont admis au service civil conformément à l’art. 1 de la loi du 6 octobre 1995 sur le service civil (LSC)[^11];
 - g. sont affectés à la catégorie des doubles nationaux non incorporés, ou qui
 - h. sont libérés du service militaire.
 
@@ -277,9 +277,9 @@ Sont tenus de restituer leur équipement les militaires qui:
 
 <sup>3</sup> La reprise de l’équipement incombe au magasin de rétablissement.
 
-<sup>4</sup> La restitution doit être inscrite dans le livret de service.
+<sup>4</sup> La restitution doit être indiquée sur l’attestation de l’accomplissement des obligations militaires.[^12]
 
-###### Art. 24[^7] Convocation
+###### Art. 24[^13] Convocation
 
 <sup>1</sup> Lors de la libération ordinaire des obligations militaires, le commandant d’arrondissement compétent convoque la troupe et les sous-officiers pour la restitution de l’équipement personnel.
 
@@ -320,9 +320,9 @@ Sont exclus de la cession en toute propriété les effets suivants:
 
 Les militaires ne reçoivent aucun effet d’équipement en toute propriété:
 
-- a. s’ils ont été exclus du service militaire en vertu des art. 22 et 22*a* LAAM ou de l’art. 35 CPM[^8]; en cas de procédure d’exclusion ouverte à leur encontre au moment de leur libération des obligations militaires, le commandement de l’Instruction tranche la question de la cession en toute propriété de leurs effets d’équipement;
+- a. s’ils ont été exclus du service militaire en vertu des art. 22 et 22*a* LAAM ou de l’art. 35 CPM[^14]; en cas de procédure d’exclusion ouverte à leur encontre au moment de leur libération des obligations militaires, le commandement de l’Instruction tranche la question de la cession en toute propriété de leurs effets d’équipement;
 - b. s’ils ont été exclus de l’armée en vertu de l’art. 48 ou 49 CPM; en cas de procédure d’exclusion ouverte à leur encontre au moment de leur libération des obligations militaires, le commandement de l’Instruction tranche la question de la cession en toute propriété de leurs effets d’équipement, ou
-- c. s’ils sont admis au service civil conformément à l’art. 1 de la loi fédérale du 6 octobre 1995 sur le service civil[^9].
+- c. s’ils sont admis au service civil conformément à l’art. 1 de la loi fédérale du 6 octobre 1995 sur le service civil[^15].
 
 <sup>2</sup> Les personnes qui ont été déclarées inaptes au service, en vertu des ch. NM IV (R) ou NM 2460 à 2550, 2580 à 2621, 2691, 2700 à 2733, 2750, 2770, 2800 à 2902, 2940 à 2970, 3060 à 3074, 3910, 3920 et 3930 de la *Nosologia Militaris* (NM), documentation 59.10, ne peuvent pas devenir propriétaires d’une arme personnelle.
 
@@ -333,14 +333,14 @@ Les militaires ne reçoivent aucun effet d’équipement en toute propriété:
 Les militaires qui quittent l’armée reçoivent le fusil d’assaut en toute propriété:
 
 - a. s’ils ont droit à tout ou partie de l’équipement conformément aux art. 26 et 28;
-- b.[^10] s’ils ont accompli, avec une arme similaire, quatre exercices fédéraux attestés dans le livret de tir ou de performances militaires au cours des trois dernières années civiles, et
-- c. s’ils présentent un permis d’acquisition valable pour le fusil d’assaut selon l’art. 8, al. 1, de la loi du 20 juin 1997 sur les armes (LArm)[^11].
+- b.[^16] s’ils ont accompli, avec une arme correspondante, quatre exercices fédéraux attestés dans le système d’information du tir hors du service au cours des trois dernières années civiles, et
+- c. s’ils présentent un permis d’acquisition valable pour le fusil d’assaut selon l’art. 8, al. 1, de la loi du 20 juin 1997 sur les armes (LArm)[^17].
 
 <sup>2</sup> Le fusil d’assaut est remis au militaire contre le versement d’une indemnité de 100 francs.
 
 <sup>3</sup> Avant d’être cédé, le fusil d’assaut est transformé par la BLA en arme à feu semi-automatique au tir coup par coup.
 
-<sup>4</sup> En principe, l’arme remise en toute propriété est celle qui a été attribuée. En fonction du stock disponible et à titre exceptionnel, une arme d’un autre type peut être remise.[^12]
+<sup>4</sup> En principe, l’arme remise en toute propriété est celle qui a été attribuée. En fonction du stock disponible et à titre exceptionnel, une arme d’un autre type peut être remise.[^18]
 
 ###### Art. 30 Cession du pistolet
 
@@ -349,11 +349,11 @@ Les militaires qui quittent l’armée reçoivent le fusil d’assaut en toute p
 Les militaires qui quittent l’armée reçoivent le pistolet en toute propriété sans fournir d’attestation de tir:
 
 - a. s’ils ont droit à tout ou partie de l’équipement personnel conformément aux art. 26 et 28, et
-- b. s’ils présentent un permis d’acquisition valable pour le pistolet conformément à l’art. 8, al. 1, LArm[^13].
+- b. s’ils présentent un permis d’acquisition valable pour le pistolet conformément à l’art. 8, al. 1, LArm[^19].
 
 <sup>2</sup> Le pistolet est remis en toute propriété au militaire contre le versement d’une indemnité de 30 francs.
 
-<sup>3</sup> En principe, l’arme remise en toute propriété est celle qui a été attribuée. En fonction du stock disponible et à titre exceptionnel, une arme d’un autre type peut être remise.[^14]
+<sup>3</sup> En principe, l’arme remise en toute propriété est celle qui a été attribuée. En fonction du stock disponible et à titre exceptionnel, une arme d’un autre type peut être remise.[^20]
 
 ###### Art. 31 Enregistrement
 
@@ -362,7 +362,7 @@ Les militaires qui quittent l’armée reçoivent le pistolet en toute propriét
 Lors de la cession en toute propriété du fusil d’assaut ou du pistolet, la BLA enregistre:
 
 - a. le nom et le prénom de l’ayant droit;
-- b. son numéro AVS[^15];
+- b. son numéro AVS[^21];
 - c. son adresse;
 - d. le numéro de l’arme, et
 - e. l’année de la cession.
@@ -371,9 +371,9 @@ Lors de la cession en toute propriété du fusil d’assaut ou du pistolet, la B
 
 <sup>3</sup> L’arme est marquée d’un «P», la désignant comme arme privée.
 
-###### Art. 32 Inscription dans le livret de service
+###### Art. 32[^22] Inscription sur l’attestation de l’accomplissement des obligations militaires
 
-La cession des effets d’équipement doit être inscrite dans le livret de service.
+La cession des effets d’équipement doit être indiquée sur l’attestation de l’accomplissement des obligations militaires.
 
 ###### Art. 33 Droit applicable
 
@@ -406,8 +406,8 @@ Les personnes astreintes au service de protection civile peuvent recevoir de l�
 
 Sont abrogées:
 
-- 1. l’ordonnance du 5 décembre 2003 concernant l’équipement personnel des militaires[^16];
-- 2. l’ordonnance du DDPS du 9 décembre 2003 concernant l’équipement personnel des militaires[^17].
+- 1. l’ordonnance du 5 décembre 2003 concernant l’équipement personnel des militaires[^23];
+- 2. l’ordonnance du DDPS du 9 décembre 2003 concernant l’équipement personnel des militaires[^24].
 
 ###### Art. 38 Disposition transitoire
 
@@ -419,18 +419,25 @@ La présente ordonnance entre en vigueur le 1<sup>er</sup> janvier 2019.
 
 [^1]: RS 510.10
 [^2]: [RO 2003 4187, 4327; 2005 2881 ch. I al. 1 let. c; 2006 2197 annexe ch. 47; 2009 6617 annexe ch. 3; 2010 6015 annexe ch. 4; 2011 5891; 2012 335; 2014 3545 art. 23; 2015 187; 2016 4277 annexe ch. 7; 2018 5343 annexe ch. 7. RO 2020 4995 annexe ch. I]. Voir actuellement la LF du 20 déc. 2019 (RS 520.1).
-[^3]: RS 512.30
-[^4]: RS 512.38
-[^5]: RS 321.0
-[^6]: RS 824.0
-[^7]: Nouvelle teneur selon le ch. I de l’O du 25 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6075).
-[^8]: RS 321.0
-[^9]: RS 824.0
-[^10]: Nouvelle teneur selon le ch. II de l’O du 23 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 828).
-[^11]: RS 514.54
-[^12]: Nouvelle teneur selon le ch. II de l’O du 23 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 828).
-[^13]: RS 514.54
-[^14]: Nouvelle teneur selon le ch. II de l’O du 23 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 828).
-[^15]: Nouvelle expression selon l’annexe ch. II 20 de l’O du 17 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 800).
-[^16]: [RO 2003 5137; 2005 1413; 2006 4791; 2009 6503; 2010 5971 ch. I 12; 2014 4493; 2017 7405 annexe 7 ch. II 5]
-[^17]: [RO 2004 69; 2005 1479; 2006 4795; 2007 6801 art. 36; 2008 69; 2009 6735; 2014 4495]
+[^3]: Nouvelle teneur selon l’annexe ch. 4 de l’O du 1er avr. 2026, en vigueur depuis le 1er juin 2026 (RO 2026 174).
+[^4]: Nouvelle teneur selon l’annexe ch. 4 de l’O du 1er avr. 2026, en vigueur depuis le 1er juin 2026 (RO 2026 174).
+[^5]: Nouvelle teneur selon l’annexe ch. 4 de l’O du 1er avr. 2026, en vigueur depuis le 1er juin 2026 (RO 2026 174).
+[^6]: Nouvelle teneur selon l’annexe ch. 4 de l’O du 1er avr. 2026, en vigueur depuis le 1er juin 2026 (RO 2026 174).
+[^7]: Nouvelle teneur selon l’annexe ch. 4 de l’O du 1er avr. 2026, en vigueur depuis le 1er juin 2026 (RO 2026 174).
+[^8]: RS 512.30
+[^9]: RS 512.38
+[^10]: RS 321.0
+[^11]: RS 824.0
+[^12]: Nouvelle teneur selon l’annexe ch. 4 de l’O du 1er avr. 2026, en vigueur depuis le 1er juin 2026 (RO 2026 174).
+[^13]: Nouvelle teneur selon le ch. I de l’O du 25 nov. 2020, en vigueur depuis le 1er janv. 2021 (RO 2020 6075).
+[^14]: RS 321.0
+[^15]: RS 824.0
+[^16]: Nouvelle teneur selon l’annexe ch. 4 de l’O du 1er avr. 2026, en vigueur depuis le 1er juin 2026 (RO 2026 174).
+[^17]: RS 514.54
+[^18]: Nouvelle teneur selon le ch. II de l’O du 23 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 828).
+[^19]: RS 514.54
+[^20]: Nouvelle teneur selon le ch. II de l’O du 23 nov. 2022, en vigueur depuis le 1er janv. 2023 (RO 2022 828).
+[^21]: Nouvelle expression selon l’annexe ch. II 20 de l’O du 17 nov. 2021, en vigueur depuis le 1er janv. 2022 (RO 2021 800).
+[^22]: Nouvelle teneur selon l’annexe ch. 4 de l’O du 1er avr. 2026, en vigueur depuis le 1er juin 2026 (RO 2026 174).
+[^23]: [RO 2003 5137; 2005 1413; 2006 4791; 2009 6503; 2010 5971 ch. I 12; 2014 4493; 2017 7405 annexe 7 ch. II 5]
+[^24]: [RO 2004 69; 2005 1479; 2006 4795; 2007 6801 art. 36; 2008 69; 2009 6735; 2014 4495]
