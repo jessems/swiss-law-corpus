@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.91.11"
 title: "Reglement über das öffentliche Beschaffungswesen"
 lang: "de"
-version: "2023-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/122.91.11/versions/7757/show_as_json"
+version: "2026-06-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/122.91.11/versions/8610/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5733"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Reglement über das öffentliche Beschaffungswesen
 
 (ÖBR)
 
-vom 12.12.2022 (Fassung in Kraft getreten am 01.01.2023)
+vom 12.12.2022 (Fassung in Kraft getreten am 01.06.2026)
 
 Der Staatsrat des Kantons Freiburg
 
@@ -50,7 +50,8 @@ beschliesst:
 - c) der juristischen Beraterin oder dem juristischen Berater, die oder der bei der RIMU für Rechtsfragen des öffentlichen Beschaffungsrechts zuständig ist;
 - d) der Kantonsingenieurin oder dem Kantonsingenieur;
 - e) der Kantonsarchitektin oder dem Kantonsarchitekten;
-- f) der Vorsteherin oder dem Vorsteher des Amts für Drucksachen und Material (DMA);
+- f) der oder des Verantwortlichen für Drucksachen im Büro für Information;
+- f1) der Direktorin oder dem Direktor der Kantonalen Lehrmittelverwaltung (KLV);
 - g) einer Vertreterin oder einem Vertreter des Amts für Informatik und Telekommunikation (ITA);
 - h) einer Vertreterin oder einem Vertreter der Kantonspolizei;
 - i) einer oder mehreren Personen, die den Vorstand des Freiburger Gemeindeverbands (FGV) vertreten.
@@ -318,9 +319,13 @@ beschliesst:
 | Beschluss | Berührtes Element | Änderungstyp | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | 12.12.2022 | Erlass | Grunderlass | 01.01.2023 | 2022_130 |
+| 26.05.2026 | Art. 3 Abs. 1, f) | geändert | 01.06.2026 | 2026_039 |
+| 26.05.2026 | Art. 3 Abs. 1, f1) | eingefügt | 01.06.2026 | 2026_039 |
 
 # Änderungstabelle – Nach Artikel
 
 | Berührtes Element | Änderungstyp | Beschluss | Inkrafttreten | Quelle (ASF seit 2002) |
 |---|---|---|---|---|
 | Erlass | Grunderlass | 12.12.2022 | 01.01.2023 | 2022_130 |
+| Art. 3 Abs. 1, f) | geändert | 26.05.2026 | 01.06.2026 | 2026_039 |
+| Art. 3 Abs. 1, f1) | eingefügt | 26.05.2026 | 01.06.2026 | 2026_039 |

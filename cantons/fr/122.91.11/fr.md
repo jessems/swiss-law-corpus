@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "122.91.11"
 title: "Reglement über das öffentliche Beschaffungswesen"
 lang: "fr"
-version: "2023-01-01"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/122.91.11/versions/7757/show_as_json"
+version: "2026-06-01"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/122.91.11/versions/8610/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/5733"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Règlement sur les marchés publics
 
 (RCMP)
 
-du 12.12.2022 (version entrée en vigueur le 01.01.2023)
+du 12.12.2022 (version entrée en vigueur le 01.06.2026)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -50,7 +50,8 @@ Arrête:
 - c) du Conseiller ou de la Conseillère juridique en charge des questions juridiques pour les marchés publics auprès de la DIME;
 - d) de l'Ingénieur-e cantonal-e;
 - e) de l'Architecte cantonal-e;
-- f) du ou de la Chef-fe du Service du matériel et des imprimés (SAMI);
+- f) du ou de la responsable des imprimés au sein du Bureau de l'information (BdI);
+- f1) du Directeur ou de la Directrice de l'Office cantonal du matériel scolaire (OCMS);
 - g) d'un représentant ou d'une représentante du Service de l'informatique et des télécommunications (SITel);
 - h) d'un représentant ou d'une représentante de la Police cantonale;
 - i) d'une ou plusieurs personnes représentant le comité de l'Association des communes fribourgeoises (ACF).
@@ -318,9 +319,13 @@ Arrête:
 | Adoption | Elément touché | Type de modification | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | 12.12.2022 | Acte | acte de base | 01.01.2023 | 2022_130 |
+| 26.05.2026 | Art. 3 al. 1, f) | modifié | 01.06.2026 | 2026_039 |
+| 26.05.2026 | Art. 3 al. 1, f1) | introduit | 01.06.2026 | 2026_039 |
 
 # Tableau des modifications – Par article
 
 | Elément touché | Type de modification | Adoption | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
 | Acte | acte de base | 12.12.2022 | 01.01.2023 | 2022_130 |
+| Art. 3 al. 1, f) | modifié | 26.05.2026 | 01.06.2026 | 2026_039 |
+| Art. 3 al. 1, f1) | introduit | 26.05.2026 | 01.06.2026 | 2026_039 |
