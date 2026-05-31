@@ -3,8 +3,8 @@ jurisdiction: "LU"
 number: "263"
 title: "Geschäftsordnung für das Kantonsgericht des Kantons Luzern"
 lang: "de"
-version: "2026-01-01"
-source: "https://srl.lu.ch/api/de/texts_of_law/263/versions/4908/show_as_json"
+version: "2026-06-01"
+source: "https://srl.lu.ch/api/de/texts_of_law/263/versions/4911/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/10467"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Geschäftsordnung<br>für das Kantonsgericht des Kantons Luzern
 
 (GOKG)
 
-vom 26.03.2013 (Stand 01.01.2026)
+vom 26.03.2013 (Stand 01.06.2026)
 
 Das Kantonsgericht des Kantons Luzern,
 
@@ -66,7 +66,7 @@ beschliesst:
 - c. die Zuteilung der Gerichtsschreiberinnen und -schreiber zu den Abteilungen und die Festsetzung ihrer Arbeitspensen,
 - d. die Erteilung von Urlaub an die Gerichtsschreiberinnen und -schreiber sowie deren Beförderung,
 - e. den Leistungsauftrag und die Überwachung seiner Erfüllung,
-- f. den Ausgleich der Geschäftslast zwischen den Abteilungen (§ 13 Abs. 4),
+- f. \* den vorübergehenden Einsatz von Richterinnen und Richtern in Ausnahmesituationen (§ 13 Abs. 2<sup>bis</sup> und 2<sup>ter</sup>) und den Ausgleich der Geschäftslast zwischen den Abteilungen (§ 13 Abs. 4),
 - g. \* die Genehmigung der Anstellung des oder der Kommunikations- und Medienverantwortlichen Gerichtswesen (§ 11),
 - h. \* die Genehmigung der Anstellungen der Leitungen der ORIG und des FRG sowie des oder der OIB (§ 10 Abs. 1b, c und d),
 - i. die Vernehmlassungen zu Gesetzgebungsvorlagen und anderen Projekten,
@@ -127,6 +127,7 @@ beschliesst:
 - a. die Änderung des Beschäftigungsgrades gemäss § 14 Absatz 4 JusG,
 - b. die Bewilligung von Nebenbeschäftigungen von Kantonsrichterinnen und -richtern,
 - c. den Erlass von Richtlinien über die Bestellung der Spruchkörper und die Einsetzung der Instruktionsrichterinnen und -richter,
+- d. \* die Bestätigung des Verlängerungsentscheids der Geschäftsleitung gemäss § 13 Absatz 2<sup>ter</sup>.
 
 <sup>3</sup> Die Konstituierung des Gesamtgerichtes findet in der Regel nach der Gesamterneuerungswahl des Kantonsgerichtes und nach Ergänzungswahlen für den Rest der Amtsdauer statt.
 
@@ -144,7 +145,7 @@ beschliesst:
 - b. die Mehrheit der Richterinnen und Richter einer Abteilung,
 - c. mindestens fünf Mitglieder des Gesamtgerichtes.
 
-<sup>4</sup> Die Beschlussfassung erfordert die Anwesenheit von mindestens 16 Mitgliedern des Gesamtgerichtes. Auf Antrag von mindestens drei Mitgliedern erfolgt die Abstimmung oder Wahl geheim.
+<sup>4</sup> Die Beschlussfassung erfordert die Anwesenheit von mindestens 19 Mitgliedern des Gesamtgerichtes. Auf Antrag von mindestens drei Mitgliedern erfolgt die Abstimmung oder Wahl geheim. \*
 
 <sup>5</sup> Ein Beschluss kommt mit der Mehrheit der Stimmen zustande. Stimmenthaltungen sowie leere und ungültige Stimmen fallen ausser Betracht. Bei Stimmengleichheit wird die Abstimmung einmal wiederholt. Bei erneutem Gleichstand gibt die Stimme des Präsidenten oder der Präsidentin des Kantonsgerichtes den Ausschlag.
 
@@ -231,9 +232,13 @@ beschliesst:
 
 ###### § 13 Konstituierung und Geschäftslastenausgleich
 
-<sup>1</sup> Die Richterinnen und Richter werden einer Abteilung zugeteilt. In besonderen Fällen können Richterinnen oder Richter einer anderen Abteilung für die Beurteilung beigezogen werden.
+<sup>1</sup> Die Richterinnen und Richter werden einer Abteilung zugeteilt. Sie können daneben unter den in den Absätzen 2, 2<sup>bis</sup> und 2<sup>ter</sup> genannten Voraussetzungen auch in anderen Abteilungen tätig sein. \*
 
-<sup>2</sup> Als besondere Fälle gelten namentlich Ausstand, Vakanzen und rechtsgebietsübergreifende Streitsachen.
+<sup>2</sup> Richterinnen oder Richter können in besonderen Fällen nach Absprache der betroffenen Abteilungspräsidien in einer anderen Abteilung für die Beurteilung einzelner Fälle beigezogen werden. Als besondere Fälle gelten namentlich Ausstand, Vakanzen, rechtsgebietsübergreifende Streitsachen und übermässiger Anstieg an Fällen. \*
+
+<sup>2<sup>bis</sup></sup> In Ausnahmesituationen können Richterinnen und Richter für eine beschränkte Zeit ganz oder teilweise in einer oder mehreren Abteilungen tätig sein. Als Ausnahmesituation gelten namentlich mehrmonatige unfall- oder krankheitsbedingte Absenzen von Richterinnen oder Richtern und die ausserordentliche Belastung einer Abteilung. \*
+
+<sup>2<sup>ter</sup></sup> Die Geschäftsleitung kann bei Vorliegen einer Ausnahmesituation nach Konsultation der Präsidentenkonferenz für sechs Monate, einmal verlängerbar um maximal sechs Monate, insgesamt 100 Richterstellenprozent (eine oder mehrere Personen) ganz oder teilweise einer oder mehreren Abteilungen zuweisen. Die Verlängerung ist vom Gesamtgericht zu bestätigen. \*
 
 <sup>3</sup> Den Abteilungen werden die Fälle gemäss den §§ 14 ff. nach Rechtsgebieten zugeteilt. Über die Zuweisung von Rechtsgebieten zu allfälligen Kammern entscheidet die Abteilung.
 
@@ -489,6 +494,7 @@ G 2013 101
 |---|---|---|---|---|
 | Erlass | 26.03.2013 | 01.06.2013 | Erstfassung | G 2013 101 |
 | § 4 Abs. 2, b. | 22.09.2026 | 01.01.2026 | geändert | 2026-056 |
+| § 4 Abs. 2, f. | 23.03.2026 | 01.06.2026 | geändert | 2026-022 |
 | § 4 Abs. 2, g. | 11.11.2025 | 01.01.2026 | geändert | G 2025-091 |
 | § 4 Abs. 2, g. | 22.09.2026 | 01.01.2026 | geändert | 2026-056 |
 | § 4 Abs. 2, h. | 22.09.2026 | 01.01.2026 | geändert | 2026-056 |
@@ -497,6 +503,8 @@ G 2013 101
 | § 5 Abs. 1 | 24.09.2024 | 24.09.2024 | geändert | G 2024-060 |
 | § 5 Abs. 4 | 24.09.2024 | 24.09.2024 | geändert | G 2024-060 |
 | § 6 Abs. 1, b. | 22.09.2026 | 01.01.2026 | geändert | 2026-056 |
+| § 6 Abs. 2, d. | 23.03.2026 | 01.06.2026 | eingefügt | 2026-022 |
+| § 7 Abs. 4 | 12.05.2026 | 01.06.2026 | geändert | 2026-029 |
 | § 9 Abs. 3, a. | 22.09.2026 | 01.01.2026 | geändert | 2026-056 |
 | § 10 Abs. 1, j. | 11.11.2025 | 01.01.2026 | geändert | G 2025-091 |
 | § 10 Abs. 1, k. | 11.11.2025 | 01.01.2026 | eingefügt | G 2025-091 |
@@ -504,6 +512,10 @@ G 2013 101
 | § 11 Abs. 1 | 11.11.2025 | 01.01.2026 | geändert | G 2025-091 |
 | § 11 Abs. 2 | 11.11.2025 | 01.01.2026 | aufgehoben | G 2025-091 |
 | § 11 Abs. 3 | 11.11.2025 | 01.01.2026 | geändert | G 2025-091 |
+| § 13 Abs. 1 | 23.03.2026 | 01.06.2026 | geändert | 2026-022 |
+| § 13 Abs. 2 | 23.03.2026 | 01.06.2026 | geändert | 2026-022 |
+| § 13 Abs. 2<sup>bis</sup> | 23.03.2026 | 01.06.2026 | eingefügt | 2026-022 |
+| § 13 Abs. 2<sup>ter</sup> | 23.03.2026 | 01.06.2026 | eingefügt | 2026-022 |
 | § 14 Abs. 1, m. | 12.03.2018 | 01.04.2018 | geändert | G 2018-019 |
 | § 14 Abs. 1, n. | 12.03.2018 | 01.04.2018 | eingefügt | G 2018-019 |
 | § 15 Abs. 1, e. | 12.03.2018 | 01.04.2018 | geändert | G 2018-019 |
@@ -531,6 +543,13 @@ G 2013 101
 | 11.11.2025 | 01.01.2026 | § 11 Abs. 3 | geändert | G 2025-091 |
 | 11.11.2025 | 01.01.2026 | § 31 Abs. 1, d. | geändert | G 2025-091 |
 | 11.11.2025 | 01.01.2026 | § 32 Abs. 1, e. | geändert | G 2025-091 |
+| 23.03.2026 | 01.06.2026 | § 4 Abs. 2, f. | geändert | 2026-022 |
+| 23.03.2026 | 01.06.2026 | § 6 Abs. 2, d. | eingefügt | 2026-022 |
+| 23.03.2026 | 01.06.2026 | § 13 Abs. 1 | geändert | 2026-022 |
+| 23.03.2026 | 01.06.2026 | § 13 Abs. 2 | geändert | 2026-022 |
+| 23.03.2026 | 01.06.2026 | § 13 Abs. 2<sup>bis</sup> | eingefügt | 2026-022 |
+| 23.03.2026 | 01.06.2026 | § 13 Abs. 2<sup>ter</sup> | eingefügt | 2026-022 |
+| 12.05.2026 | 01.06.2026 | § 7 Abs. 4 | geändert | 2026-029 |
 | 22.09.2026 | 01.01.2026 | § 4 Abs. 2, b. | geändert | 2026-056 |
 | 22.09.2026 | 01.01.2026 | § 4 Abs. 2, g. | geändert | 2026-056 |
 | 22.09.2026 | 01.01.2026 | § 4 Abs. 2, h. | geändert | 2026-056 |
