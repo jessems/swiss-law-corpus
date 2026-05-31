@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "143.12"
 title: "Dienstordnung der Volkswirtschafts- und Gesundheitsdirektion"
 lang: "de"
-version: "2026-01-01"
-source: "https://bl.clex.ch/api/de/texts_of_law/143.12/versions/4359/show_as_json"
+version: "2026-06-01"
+source: "https://bl.clex.ch/api/de/texts_of_law/143.12/versions/4471/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3164"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Dienstordnung<br>der Volkswirtschafts- und Gesundheitsdirektion
 
-Vom 26.06.2018 (Stand 01.01.2026)
+Vom 26.06.2018 (Stand 01.06.2026)
 
 Der Regierungsrat des Kantons Basel-Landschaft,
 
@@ -128,9 +128,9 @@ beschliesst:
 
 ###### § 13 Organisation
 
-<sup>1</sup> Das KIGA Baselland gliedert sich neben einem allfälligen Stabsdienst in folgende Abteilungen:
+<sup>1</sup> Das KIGA Baselland gliedert sich neben einem Stabsdienst in folgende Abteilungen: \*
 
-- a. Arbeitsrecht/Arbeitnehmerschutz;
+- a. \* …
 - b. Arbeitsbedingungen;
 - c. Öffentliche Arbeitslosenkasse Basel-Landschaft;
 - d. Arbeitsvermittlung;
@@ -142,9 +142,9 @@ beschliesst:
 
 <sup>2</sup> Es stellt folgende spezifischen Dienstleistungen bereit:
 
-- a. die arbeitsvertragliche Rechtsauskunft;
+- a. \* …
 - b. die Kalibrierstelle für Messmittel;
-- c. die Konformitätsbewertungsstelle für Waagen.
+- c. \* …
 
 ## 2.5 Amt für Geoinformation (AGI)
 
@@ -236,12 +236,20 @@ GS 2018.048
 | 17.12.2024 | 01.01.2025 | § 17 Abs. 1, Bst. b. | geändert | GS 2024.074 |
 | 17.12.2024 | 01.01.2025 | § 17 Abs. 1, Bst. c. | geändert | GS 2024.074 |
 | 21.10.2025 | 01.01.2026 | § 23 Abs. 1 | totalrevidiert | GS 2025.056 |
+| 26.05.2026 | 01.06.2026 | § 13 Abs. 1 | geändert | 2026.023 |
+| 26.05.2026 | 01.06.2026 | § 13 Abs. 1, Bst. a. | aufgehoben | 2026.023 |
+| 26.05.2026 | 01.06.2026 | § 14 Abs. 2, Bst. a. | aufgehoben | 2026.023 |
+| 26.05.2026 | 01.06.2026 | § 14 Abs. 2, Bst. c. | aufgehoben | 2026.023 |
 
 # Änderungstabelle - Nach Paragraf
 
 | Element | Beschlussdatum | Inkraft seit | Wirkung | Publiziert mit |
 |---|---|---|---|---|
 | Erlass | 26.06.2018 | 01.07.2018 | Erstfassung | GS 2018.048 |
+| § 13 Abs. 1 | 26.05.2026 | 01.06.2026 | geändert | 2026.023 |
+| § 13 Abs. 1, Bst. a. | 26.05.2026 | 01.06.2026 | aufgehoben | 2026.023 |
+| § 14 Abs. 2, Bst. a. | 26.05.2026 | 01.06.2026 | aufgehoben | 2026.023 |
+| § 14 Abs. 2, Bst. c. | 26.05.2026 | 01.06.2026 | aufgehoben | 2026.023 |
 | Titel 2.6 | 17.12.2024 | 01.01.2025 | geändert | GS 2024.074 |
 | § 17 Abs. 1 | 17.12.2024 | 01.01.2025 | geändert | GS 2024.074 |
 | § 17 Abs. 1, Bst. a. | 17.12.2024 | 01.01.2025 | geändert | GS 2024.074 |
