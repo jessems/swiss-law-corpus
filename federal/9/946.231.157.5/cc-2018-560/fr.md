@@ -4,8 +4,8 @@ sr: "946.231.157.5"
 eli: "https://fedlex.data.admin.ch/eli/cc/2018/560"
 title: "Ordonnance du 17 octobre 2018 instituant des mesures à l'encontre du Myanmar"
 lang: "fr"
-version: "2025-09-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/560/20250915/fr/xml/fedlex-data-admin-ch-eli-cc-2018-560-20250915-fr-xml.xml"
+version: "2026-06-02"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/560/20260602/fr/xml/fedlex-data-admin-ch-eli-cc-2018-560-20260602-fr-xml.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordonnance <br>instituant des mesures à l’encontre du Myanmar
 
-du 17 octobre 2018 (État le 15 septembre 2025)
+du 17 octobre 2018 (État le 2 juin 2026)
 
 Le Conseil fédéral suisse,
 
@@ -72,9 +72,10 @@ Pour autant que les montants crédités soient également bloqués, l’interdic
 Le Secrétariat d’État à l’économie (SECO) peut, exceptionnellement, autoriser des versements prélevés sur des comptes bloqués, des transferts de biens en capital gelés et le déblocage de ressources économiques gelées pour:
 
 - a. honorer des contrats existants;
-- b. honorer des créances en application:
-- 1. d’une décision arbitrale existante, ou
-- 2. d’une décision administrative ou judiciaire rendue ou exécutoire en Suisse, dans un État membre de l’Espace économique européen ou au Royaume-Uni.[^6]
+- b.
+  honorer des créances en application:
+  - 1. d’une décision arbitrale existante, ou
+  - 2. d’une décision administrative ou judiciaire rendue ou exécutoire en Suisse, dans un État membre de l’Espace économique européen ou au Royaume-Uni.[^6]
 
 <sup>7</sup>
 
@@ -320,6 +321,6 @@ Les ch. 1 à 3 ne s’appliquent pas:
 [^16]: La désignation de l’unité administrative a été adaptée en application de l’art. 20 al. 2 de l’O du 7 oct. 2015 sur les publications officielles (RS 170.512.1), avec effet au 1er janv. 2022 (RO 2021 589).
 [^17]: Nouvelle teneur selon le ch. I 10 de l’O du 13 août 2025 sur l’harmonisation des ordonnances sur les sanctions, en vigueur depuis le 15 sept. 2025 (RO 2025 528).
 [^18]: [RO 2006 2759; 2008 4549; 2012 2885]
-[^19]: Le contenu de la présente annexe est publié dans le RO et le RS uniquement sous forme de renvoi. Il peut être consulté à l’adresse suivante: https://fedlex.data.admin.ch/eli/oc/2025/299 > Informations générales > Étendue de la publication > Publication d’une partie d’un texte sous la forme d’un renvoi.
+[^19]: Le contenu de la présente annexe est publié dans le RO et le RS uniquement sous forme de renvoi. Il peut être consulté à l’adresse suivante: https://fedlex.data.admin.ch/eli/oc/2026/272 > Informations générales > Étendue de la publication > Publication d’une partie d’un texte sous la forme d’un renvoi.
 [^20]: RS 514.511
 [^21]: RS 946.202.1 L’annexe 3 de l’OCB peut être consultée sur www. s e c o.admin.ch > Économie extérieure et Coopération économique > Contrôles à l’exportation et sanctions > Produits industriels et biens militaires spécifiques > Bases légales et listes des biens.
