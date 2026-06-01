@@ -4,22 +4,22 @@ sr: "0.231.173"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/2725_2725_2725"
 title: "Convenzione del 21 maggio 1974 relativa alla distribuzione dei segnali portatori di programmi trasmessi via satellite"
 lang: "it"
-version: "2017-05-31"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/2725_2725_2725/20170531/it/xml/fedlex-data-admin-ch-eli-cc-1993-2725_2725_2725-20170531-it-xml-2.xml"
+version: "2026-06-02"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/2725_2725_2725/20260602/it/xml/fedlex-data-admin-ch-eli-cc-1993-2725_2725_2725-20260602-it-xml.xml"
 format: "akn"
 ---
 
 0.231.173
 
-RU **1993** 2725; FF **1989** III 413
+<sup></sup>RU **1993** 2725; FF **1989** III 413
 
-Testo ufficiale italiano*[^1]*
+Testo ufficiale italiano[^1]
 
 Convenzione<br>relativa alla distribuzione dei segnali portatori<br>di programmi trasmessi via satellite
 
 Conclusa a Bruxelles il 21 maggio 1974<br>Approvata dall’Assemblea federale il 4 giugno 1992[^2] <br>Ratificata dalla Svizzera con strumento depositato il 24 giugno 1993<br>Entrata in vigore per la Svizzera il 24 settembre 1993
 
-(Stato 31 maggio 2017)
+(Stato 2 giugno 2026)
 
 Gli Stati contraenti,
 
@@ -135,7 +135,7 @@ Fatto a Bruxelles il 21 maggio 1974.
 
 (Seguono le firme)
 
-Campo d’applicazione il 31 maggio 2017
+Campo d’applicazione il 2 giugno 2026
 
 | Stati partecipanti | Ratifica Adesione (A) Dichiarazione di successione (S) |  | Entrata in vigore |  |
 |---|---|---|---|---|
@@ -145,6 +145,7 @@ Campo d’applicazione il 31 maggio 2017
 | Bahrein | 1° febbraio | 2007 A | 1° maggio | 2007 |
 | Benin | 18 maggio | 2017 A | 18 agosto | 2017 |
 | Bosnia e Erzegovina | 12 gennaio | 1994 S | 6 marzo | 1992 |
+| Canada | 27 marzo | 2024 A | 27 giugno | 2024 |
 | Cile | 8 marzo | 2011 A | 8 giugno | 2011 |
 | Colombia | 20 dicembre | 2013 A | 20 marzo | 2014 |
 | Corea del Sud | 19 dicembre | 2011 A | 19 marzo | 2012 |
@@ -157,7 +158,7 @@ Campo d’applicazione il 31 maggio 2017
 | Honduras | 7 gennaio | 2008 A | 7 aprile | 2008 |
 | Italia<sup>*</sup> | 7 aprile | 1981 | 7 luglio | 1981 |
 | Kenya | 6 gennaio | 1976 | 25 agosto | 1979 |
-| Macedonia | 2 settembre | 1997 S | 17 novembre | 1991 |
+| Macedonia del Nord | 2 settembre | 1997 S | 17 novembre | 1991 |
 | Marocco | 31 marzo | 1983 | 30 giugno | 1983 |
 | Messico | 18 marzo | 1976 | 25 agosto | 1979 |
 | Moldova | 28 luglio | 2008 A | 28 ottobre | 2008 |
@@ -167,6 +168,7 @@ Campo d’applicazione il 31 maggio 2017
 | Panama | 25 giugno | 1985 A | 25 settembre | 1985 |
 | Perù | 7 maggio | 1985 A | 7 agosto | 1985 |
 | Portogallo | 11 dicembre | 1995 A | 11 marzo | 1996 |
+| Qatar | 12 aprile | 2023 A | 12 luglio | 2023 |
 | Ruanda | 25 aprile | 2001 A | 25 luglio | 2001 |
 | Russia | 20 ottobre | 1988 A | 20 gennaio | 1989 |
 | Serbia | 12 marzo | 2001 S | 27 aprile | 1992 |
@@ -177,7 +179,7 @@ Campo d’applicazione il 31 maggio 2017
 | Togo | 10 marzo | 2003 A | 10 giugno | 2003 |
 | Trinidad e Tobago<sup>*</sup> | 1° agosto | 1996 A | 1° novembre | 1996 |
 | Vietnam | 12 ottobre | 2005 A | 12 gennaio | 2006 |
-| * Riserve e dichiarazioni.Le riserve e dichiarazioni non sono pubblicate nella RU. I testi francesi e inglesi si<br>possono consultare sul sito Internet dell'Organizzazione mondiale della proprietà<br>intellettuale: www.ompi.org/treaties/index-fr.html od ottenere alla Direzione del diritto internazionale pubblico (DDIP), Sezione trattati internazionali, 3003 Berna. |  |  |  |  |
+| * Riserve e dichiarazioni.Le riserve e dichiarazioni non sono pubblicate nella RU. I testi, francese ed inglese, possono essere consultati sul sito Internet dell’Organizzazione mondiale della proprietà intellettuale (OMPI): www.wipo.int > Français > Trouver et découvrir > Traités administrés par l’OMPI, oppure ottenuti presso la Direzione del diritto internazionale pubblico (DDIP), Sezione trattati internazionali, 3003 Berna. |  |  |  |  |
 
 [^1]: Stabilito in virtù dell’art. 12 par. 2.
 [^2]: Art. 1 cpv. 1 lett. d del DF deL 4 giu. 1992 (RU 1993 2634).

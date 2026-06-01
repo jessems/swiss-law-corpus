@@ -4,8 +4,8 @@ sr: "0.231.173"
 eli: "https://fedlex.data.admin.ch/eli/cc/1993/2725_2725_2725"
 title: "Übereinkommen vom 21. Mai 1974 über die Verbreitung der durch Satelliten übertragenen programmtragenden Signale"
 lang: "de"
-version: "2017-05-31"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/2725_2725_2725/20170531/de/xml/fedlex-data-admin-ch-eli-cc-1993-2725_2725_2725-20170531-de-xml-2.xml"
+version: "2026-06-02"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1993/2725_2725_2725/20260602/de/xml/fedlex-data-admin-ch-eli-cc-1993-2725_2725_2725-20260602-de-xml.xml"
 format: "akn"
 ---
 
@@ -13,13 +13,13 @@ format: "akn"
 
 AS **1993** 2725; BBl **1989** III 477
 
-Amtlicher deutscher Text*[^1]*
+Amtlicher deutscher Text[^1]
 
 Übereinkommen <br>über die Verbreitung der durch Satelliten <br>übertragenen programmtragenden Signale
 
 Abgeschlossen In Brüssel am 21. Mai 1974 <br>Von der Bundesversammlung genehmigt am 4. Juni 1992[^2] <br>Schweizerische Ratifikationsurkunde hinterlegt am 24. Juni 1993 <br>In Kraft getreten für die Schweiz am 24. September 1993
 
-(Stand am 31. Mai 2017)
+(Stand am 2. Juni 2026)
 
 Die Vertragsstaaten,
 
@@ -37,7 +37,7 @@ haben folgendes vereinbart:
 
 ###### Art. 1
 
-Für die Zwecke dieses Übereinkommens bedeutet
+Für die Zwecke dieses Übereinkommens bedeutet:
 
 - i) «Signal» einen elektronisch erzeugten, zur Übertragung von Programmen geeigneten Träger;
 - ii) «Programm» eine aufgenommene oder nicht aufgenommene Gesamtheit von Bildern, Tönen oder beiden, die in den letztlich zum Zweck der Verbreitung ausgestrahlten Signalen enthalten ist;
@@ -62,7 +62,7 @@ Dieses Übereinkommen ist nicht anzuwenden, wenn die von dem Ursprungsunternehme
 
 ###### Art. 4
 
-Kein Vertragsstaat ist verpflichtet, die in Artikel 2 Absatz 1 vorgesehenen Massnahmen anzuwenden, wenn die in seinem Hoheitsgebiet durch einen Verbreiter, für den die ausgestrahlten Signale nicht bestimmt sind, verbreiteten Signale
+Kein Vertragsstaat ist verpflichtet, die in Artikel 2 Absatz 1 vorgesehenen Massnahmen anzuwenden, wenn die in seinem Hoheitsgebiet durch einen Verbreiter, für den die ausgestrahlten Signale nicht bestimmt sind, verbreiteten Signale:
 
 - i) kurze, aus Berichten über Tagesereignisse bestehende Auszüge aus dem von den ausgestrahlten Signalen getragenen Programm tragen, jedoch nur in dem durch den Informationszweck der Auszüge gerechtfertigten Ausmass, oder
 - ii) als Zitate kurze Auszüge aus dem von den ausgestrahlten Signalen getragenen Programm tragen, vorausgesetzt, dass die Zitate anständigen Gepflogenheiten entsprechen und durch ihren Informationszweck gerechtfertigt sind, oder,
@@ -133,7 +133,7 @@ Geschehen zu Brüssel am 21. Mai 1974.
 
 (Es folgen die Unterschriften)
 
-Geltungsbereich am 31. Mai 2017
+Geltungsbereich am 2. Juni 2026
 
 | Vertragsstaaten | Ratifikation Beitritt (B) Nachfolgeerklärung (N) |  | Inkrafttreten |  |
 |---|---|---|---|---|
@@ -150,16 +150,18 @@ Geltungsbereich am 31. Mai 2017
 | Honduras | 7. Januar | 2008 B | 7. April | 2008 |
 | Italien* | 7. April | 1981 | 7. Juli | 1981 |
 | Jamaika | 12. Oktober | 1999 B | 12. Januar | 2000 |
+| Kanada | 27. März | 2024 B | 27. Juni | 2024 |
+| Katar | 12. April | 2023 B | 12. Juli | 2023 |
 | Kenia | 6. Januar | 1976 | 25. August | 1979 |
 | Kolumbien | 20. Dezember | 2013 B | 20. März | 2014 |
 | Korea (Süd-) | 19. Dezember | 2011 B | 19. März | 2012 |
 | Kroatien | 26. Juli | 1993 N | 8. Oktober | 1991 |
 | Marokko | 31. März | 1983 | 30. Juni | 1983 |
-| Mazedonien | 2. September | 1997 N | 17. November | 1991 |
 | Mexiko | 18. März | 1976 | 25. August | 1979 |
 | Moldau | 28. Juli | 2008 B | 28. Oktober | 2008 |
 | Montenegro | 23. Oktober | 2006 N | 3. Juni | 2006 |
 | Nicaragua | 1. Dezember | 1975 B | 25. August | 1979 |
+| Nordmazedonien | 2. September | 1997 N | 17. November | 1991 |
 | Oman | 18. Dezember | 2007 B | 18. März | 2008 |
 | Österreich | 6. Mai | 1982 | 6. August | 1982 |
 | Panama | 25. Juni | 1985 B | 25. September | 1985 |
@@ -176,7 +178,7 @@ Geltungsbereich am 31. Mai 2017
 | Vereinigte Staaten | 7. Dezember | 1984 | 7. März | 1985 |
 | Vietnam | 12. Oktober | 2005 B | 12. Januar | 2006 |
 | * Vorbehalte und Erklärungen siehe hiernach. |  |  |  |  |
-| Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme derjenigen der Schweiz. Die französischen und englischen Texte können auf der Internetseite der Weltorganisation für geistiges Eigentum: http://www.wipo.int/treaties/fr/ <br>eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, <br>bezogen werden. |  |  |  |  |
+| Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme derjenigen der Schweiz. Die französischen und englischen Texte können auf der Internetseite der Weltorganisation für geistiges Eigentum: www.wipo.int/treaties/fr/ <br>eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, <br>bezogen werden. |  |  |  |  |
 
 [^1]: Gemäss Art. 12 Abs. 2
 [^2]: Art. 1 Abs. 1 Bst. d des BB vom 4. Juni 1992 (AS 1993 2634)
