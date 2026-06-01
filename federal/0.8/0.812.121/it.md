@@ -4,14 +4,14 @@ sr: "0.812.121"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/48"
 title: "Convenzione unica sugli stupefacenti del 1961 nella versione modificata dal Protocollo di emendamenti del 25 marzo 1972 della Convenzione unica sugli stupefacenti del 1961 (con tavole)"
 lang: "it"
-version: "2020-05-27"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/48/20200527/it/xml/fedlex-data-admin-ch-eli-cc-2005-48-20200527-it-xml-6.xml"
+version: "2026-06-02"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/48/20260602/it/xml/fedlex-data-admin-ch-eli-cc-2005-48-20260602-it-xml.xml"
 format: "akn"
 ---
 
 0.812.121
 
-RU **2005** 371; FF **1968** I 489, **1994** III 1137
+RU **2005** 371; FF **1968** I 489; **1994** III 1137
 
 Traduzione
 
@@ -19,7 +19,7 @@ Convenzione unica sugli stupefacenti del 1961<br>nella versione modificata dal P
 
 Conchiusa a Nuova York il 30 marzo 1961<br>Approvata dall’Assemblea federale il 5 dicembre 1968[^1]<br>Ratificata dalla Svizzera con strumento depositato il 23 gennaio 1970<br>Entrata in vigore per la Svizzera il 22 febbraio 1970[^2]<br>Emendata dal Protocollo del 25 marzo 1972[^3]<br>Approvato dall’Assemblea federale il 21 marzo 1995[^4]<br>Ratificato dalla Svizzera con strumento depositato il 22 aprile 1996<br>Entrato in vigore per la Svizzera il 22 maggio 1996
 
-(Stato 27 maggio 2020)
+(Stato 2 giugno 2026)
 
 Preambolo
 
@@ -49,7 +49,7 @@ convengono quanto segue:
 
 Salvo contraria indicazione, espressa o desumibile dal contesto, si applicano a tutte le disposizioni della presente Convenzione le definizioni seguenti:
 
-- a) il termine «Organo» designa l’Organo internazionale di controllo degli <br> stupefacenti;
+- a) il termine «Organo» designa l’Organo internazionale di controllo degli stupefacenti;
 - b) il termine «canapa» designa le sommità fiorite o fruttifere della pianta di canapa (a esclusione dei semi e delle foglie non accompagnate dalla sommità), dalle quali non sia stata estratta la resina, qualunque sia la loro utilizzazione;
 - c) l’espressione «pianta di canapa» designa ogni pianta del genere «cannabis»;
 - d) l’espressione «resina di canapa» designa la resina estratta, grezza o purificata, ottenuta dalla pianta di canapa;
@@ -70,16 +70,16 @@ Salvo contraria indicazione, espressa o desumibile dal contesto, si applicano a 
 - s) il termine «preparato» designa una mescolanza, solida o liquida, contenente uno stupefacente;
 - t) il termine «produzione» designa l’operazione che consiste nel raccogliere l’oppio, la foglia di coca, la canapa e la resina di canapa delle piante che le producono;
 - u) le espressioni «Tabella I», «Tabella II», «Tabella III» e «Tabella IV» designano gli elenchi di stupefacenti o di preparati allegati alla presente Convenzione e che possono essere modificati, di tanto in tanto, in conformità dell’articolo 3;
-- v) l’espressione «Segretario Generale» designa il Segretario generale <br> dell’Organizzazione delle Nazioni Unite;
-- w) l’espressione «riserve speciali» designa le quantità di stupefacenti conservate in un Paese o in un territorio dal rispettivo Governo per le sue necessità <br> speciali e in previsione di circostanze eccezionali; l’espressione «bisogni speciali» deve intendersi in modo corrispondente;
+- v) l’espressione «Segretario Generale» designa il Segretario generale dell’Organizzazione delle Nazioni Unite;
+- w) l’espressione «riserve speciali» designa le quantità di stupefacenti conservate in un Paese o in un territorio dal rispettivo Governo per le sue necessità speciali e in previsione di circostanze eccezionali; l’espressione «bisogni speciali» deve intendersi in modo corrispondente;
 - x)
   il termine «riserve» designa le quantità di stupefacenti conservate in un Paese o in territorio e destinate:
-  - i) a un consumo medicinale e scientifico in quel Paese o territorio;
-  - ii) alla fabbricazione e alla preparazione di stupefacenti e di altre sostanze, in quel Paese o territorio;
-  - iii) all’esportazione; ma non comprende le quantità di stupefacenti conservate in un Paese o in un territorio da:
-  - iv) farmacisti o altri distributori dettaglianti autorizzati, da istituti o persone competenti nell’esercizio, debitamente autorizzato, delle loro funzioni terapeutiche o scientifiche; o
+  - i) a un consumo medicinale e scientifico in quel Paese o territorio,
+  - ii) alla fabbricazione e alla preparazione di stupefacenti e di altre sostanze, in quel Paese o territorio,
+  - iii) all’esportazione, ma non comprende le quantità di stupefacenti conservate in un Paese o in un territorio da:
+  - iv) farmacisti o altri distributori dettaglianti autorizzati, da istituti o persone competenti nell’esercizio, debitamente autorizzato, delle loro funzioni terapeutiche o scientifiche, o
   - v) in quanto riserve speciali.
-- y) il termine «territorio» designa qualsiasi parte di uno Stato considerata come una entità agli effetti dell’applicazione del sistema dei certificati d’importazione e delle autorizzazioni all’esportazione previsto all’articolo 31. Questa definizione non si applica al termine «territorio» impiegato agli articoli 42 <br> e 46.
+- y) il termine «territorio» designa qualsiasi parte di uno Stato considerata come una entità agli effetti dell’applicazione del sistema dei certificati d’importazione e delle autorizzazioni all’esportazione previsto all’articolo 31. Questa definizione non si applica al termine «territorio» impiegato agli articoli 42 e 46.
 
 <sup>2.</sup> Ai fini di questa Convenzione, uno stupefacente è considerato come consumato quando è stato fornito a ogni persona o impresa per la distribuzione al minuto, per l’impiego medico o per la ricerca scientifica; la denominazione «consumo» è conforme a questa definizione.
 
@@ -87,7 +87,7 @@ Salvo contraria indicazione, espressa o desumibile dal contesto, si applicano a 
 
 <sup>1.</sup> Salvo per ciò che concerne misure di controllo limitate a stupefacenti dati, gli stupefacenti della Tabella I sono sottoposti a tutte le misure di controllo applicabili agli stupefacenti previsti dalla presente Convenzione c, in particolare, alle misure previste negli articoli seguenti: 4 (par. c), 19, 20, 21, 29, 30, 31, 32, 33, 34 e 37.
 
-<sup>2.</sup> Gli stupefacenti della Tabella II sono sottoposti alle stesse misure di controllo di quelli della Tabella I, a eccezione delle misure previste all’articolo 30 paragrafi 2 <br>e 5, per quanto concerne il commercio al minuto.
+<sup>2.</sup> Gli stupefacenti della Tabella II sono sottoposti alle stesse misure di controllo di quelli della Tabella I, a eccezione delle misure previste all’articolo 30 paragrafi 2 e 5, per quanto concerne il commercio al minuto.
 
 <sup>3.</sup> I preparati diversi da quelli della Tabella III sono sottoposti alle medesime misure di controllo degli stupefacenti che esse contengono, ma le valutazioni (art. 19) e le statistiche (art. 20) diverse da quelle riguardanti questi stupefacenti non sono richieste nel caso di tali preparati e le disposizioni dell’articolo 29 (par. 2 c) e dell’articolo 30 (par. 1 b ii) non sono applicate.
 
@@ -123,7 +123,7 @@ Le Parti non sono tenute ad applicare le disposizioni della presente Convenzione
 
 - i) tutte le Parti esaminano, tenendo conto delle informazioni disponibili, la possibilità di adottare provvisoriamente nei confronti della sostanza tutte le misure di controllo applicabili agli stupefacenti della Tabella I;
 - ii) in attesa della propria decisione, presa in virtù del comma iii) del presente paragrafo, la Commissione può decidere che le Parti applichino provvisoriamente alla suddetta sostanza tutte le misure di controllo applicabili agli stupefacenti della Tabella I. Le Parti prendono provvisoriamente queste misure nei riguardi della sostanza in questione;
-- iii) se l’Organizzazione mondiale della Sanità constata che questa sostanza può dare luogo ad abusi analoghi e produrre effetti nocivi analoghi agli stupefacenti della Tabella I o della Tabella II, oppure che essa è <br> trasformabile in stupefacente, ne avvisa la Commissione, e quest’ultima può allora decidere, secondo la raccomandazione dell’Organizzazione mondiale della Sanità, l’iscrizione di questa sostanza nella Tabella I o nella Tabella II.
+- iii) se l’Organizzazione mondiale della Sanità constata che questa sostanza può dare luogo ad abusi analoghi e produrre effetti nocivi analoghi agli stupefacenti della Tabella I o della Tabella II, oppure che essa è trasformabile in stupefacente, ne avvisa la Commissione, e quest’ultima può allora decidere, secondo la raccomandazione dell’Organizzazione mondiale della Sanità, l’iscrizione di questa sostanza nella Tabella I o nella Tabella II.
 
 <sup>4.</sup> Se l’Organizzazione mondiale della Sanità accerta che un preparato non può, in ragione delle sostanze che contiene, dare luogo ad abusi né produrre effetti nocivi (par. 3) e che lo stupefacente che esso contiene non è facilmente recuperabile, la Commissione, secondo la raccomandazione dell’Organizzazione mondiale della Sanità, può iscrivere questo preparato nella Tabella III.
 
@@ -139,7 +139,7 @@ Quando una notifica riguarda uno stupefacente della Tabella I o della Tabella II
 <sup>7.</sup> Ogni decisione della Commissione adottata in applicazione del presente articolo è comunicata dal Segretario generale a tutti gli Stati membri dell’Organizzazione delle Nazioni Unite, agli Stati non membri Parti alla presente Convenzione, all’Organizzazione mondiale della Sanità e all’Organo. La decisione è applicabile nei confronti di ogni Parte dalla data di ricezione della comunicazione prima considerata, e le Parti prendono allora tutte le misure richieste dalla presente Convenzione.
 
 - 8. a) ogni decisione della Commissione di modificare una Tabella è sottoposta all’esame del Consiglio se una Parte ne presenta domanda entro i 90 giorni che seguono la ricezione della notifica della decisione. Questa domanda è presentata al Segretario generale con tutte le informazioni riguardanti la sua giustificazione;
-- b) il Segretario generale inoltra una copia di questa domanda e delle informazioni pertinenti alla Commissione, all’Organizzazione mondiale della Sanità e a tutte le Parti, che sono invitate a presentare le loro osservazioni entro 90 giorni. Tutte le osservazioni ricevute sono sottomesse all’esame del <br> Consiglio;
+- b) il Segretario generale inoltra una copia di questa domanda e delle informazioni pertinenti alla Commissione, all’Organizzazione mondiale della Sanità e a tutte le Parti, che sono invitate a presentare le loro osservazioni entro 90 giorni. Tutte le osservazioni ricevute sono sottomesse all’esame del Consiglio;
 - c) il Consiglio può confermare, modificare oppure annullare la decisione della Commissione; esso giudica in ultima istanza. La sua decisione è notificata a tutti gli stati Membri dell’Organizzazione delle Nazioni Unite, agli Stati non Membri Parti alla presente Convenzione, alla Commissione, all’Organizzazione mondiale della Sanità e all’Organo;
 - d) in attesa dell’esame del Consiglio, la decisione della Commissione rimane in vigore.
 
@@ -151,7 +151,7 @@ Le Parti adottano le misure legislative e amministrative che possono essere nece
 
 - a) per porre in atto le disposizioni della presente Convenzione nel propri territori;
 - b) per cooperare con gli altri Stati nell’esecuzione delle disposizioni della suddetta Convenzione; e
-- c) con riserva delle disposizioni della presente Convenzione, per limitare <br> esclusivamente a fini medicinali e scientifici la produzione, la fabbricazione, l’importazione, l’esportazione, la distribuzione, il commercio, l’impiego e la detenzione di stupefacenti.
+- c) con riserva delle disposizioni della presente Convenzione, per limitare esclusivamente a fini medicinali e scientifici la produzione, la fabbricazione, l’importazione, l’esportazione, la distribuzione, il commercio, l’impiego e la detenzione di stupefacenti.
 
 ###### Art. 5 Gli Organi di controllo internazionali
 
@@ -159,9 +159,9 @@ Riconoscendo la competenza dell’Organizzazione delle Nazioni Unite in materia 
 
 ###### Art. 6 Spese degli Organi di controllo internazionali
 
-L’Organizzazione delle Nazioni Unite assume le spese della Commissione e <br>dell’Organo alle condizioni che sono determinate dall’Assemblea Generale. Le Parti che non sono membri dell’Organizzazione delle Nazioni Unite contribuiscono alle spese degli Organi internazionali di controllo, mentre l’Assemblea generale determina periodicamente, dopo aver consultato i Governi di tali Parti, l’ammontare dei contributi che giudica equo.
+L’Organizzazione delle Nazioni Unite assume le spese della Commissione e dell’Organo alle condizioni che sono determinate dall’Assemblea Generale. Le Parti che non sono membri dell’Organizzazione delle Nazioni Unite contribuiscono alle spese degli Organi internazionali di controllo, mentre l’Assemblea generale determina periodicamente, dopo aver consultato i Governi di tali Parti, l’ammontare dei contributi che giudica equo.
 
-###### Art. 7 Revisione delle decisioni e delle raccomandazioni <br>della Commissione
+###### Art. 7 Revisione delle decisioni e delle raccomandazioni della Commissione
 
 Salvo per ciò che concerne le decisioni previste all’articolo 3, ogni decisione o raccomandazione adottata dalla Commissione in esecuzione delle disposizioni della presente Convenzione e ogni sua altra decisione o raccomandazione, è presa con riserva dell’approvazione del Consiglio o dell’Assemblea generale o di ogni modifica apportata dall’uno o dall’altro di questi Organi.
 
@@ -180,7 +180,7 @@ La Commissione ha la facoltà di esaminare tutte le questioni in relazione con g
 
 L’Organo si compone di tredici membri scelti dal Consiglio come segue:
 
-- a) tre membri esperti in medicina, farmacologia e farmacia e scelti da una lista di almeno cinque persone designate dall’Organizzazione mondiale della sanità, e
+- a) tre membri esperti in medicina, farmacologia e farmacia e scelti da una lista di almeno cinque persone designate dall’Organizzazione mondiale della sanità; e
 - b) dieci membri scelti da una lista di persone designate dai membri dell’Organizzazione delle Nazioni Unite e dalle Parti che non ne sono membri.
 
 <sup>2.</sup> I membri dell’Organo devono essere persone che per la loro competenza, la loro imparzialità e il loro disinteresse ispirano la fiducia generale. Durante il loro mandato, i membri non devono occupare alcun impiego né dedicarsi ad alcuna attività di natura tale da impedire loro l’esercizio imparziale delle rispettive funzioni. D’intesa con l’Organo, il Consiglio adotta tutte le disposizioni necessarie ad assicurare la piena indipendenza tecnica di quest’ultimo nell’esercizio delle sue funzioni.
@@ -199,7 +199,7 @@ L’Organo si compone di tredici membri scelti dal Consiglio come segue:
 
 <sup>3.</sup> Un membro dell’Organo, il quale sia stato assente per tre sessioni consecutive, è considerato come dimissionario.
 
-<sup>4.</sup> Il Consiglio, su raccomandazione dell’Organo, può destituire un membro <br>dell’Organo che non soddisfi più le condizioni richieste dall’articolo 9 paragrafo 2. Tale raccomandazione deve essere formulata mediante il voto favorevole di nove membri dell’Organo.
+<sup>4.</sup> Il Consiglio, su raccomandazione dell’Organo, può destituire un membro dell’Organo che non soddisfi più le condizioni richieste dall’articolo 9 paragrafo 2. Tale raccomandazione deve essere formulata mediante il voto favorevole di nove membri dell’Organo.
 
 <sup>5.</sup> Quando il seggio di un membro dell’Organo diviene vacante nel corso del mandato del suo titolare, il Consiglio provvede a questa vacanza, eleggendo un altro membro, il più presto possibile, per il resto della durata del mandato, in conformità delle disposizioni applicabili dell’articolo 9.
 
@@ -215,7 +215,7 @@ L’Organo si compone di tredici membri scelti dal Consiglio come segue:
 
 ###### Art. 12 Applicazione del regime delle valutazioni
 
-<sup>1.</sup> L’Organo stabilisce la data o le date alle quali devono essere fornite le valutazioni, in conformità dell’articolo 19, così come la forma in cui queste devono essere <br>presentate, e prescrive formulari a questo scopo.
+<sup>1.</sup> L’Organo stabilisce la data o le date alle quali devono essere fornite le valutazioni, in conformità dell’articolo 19, così come la forma in cui queste devono essere presentate, e prescrive formulari a questo scopo.
 
 <sup>2.</sup> Per quanto concerne i Paesi e i territori ai quali non si applica la presente Convenzione, l’Organo invita i Governi interessati a fornire valutazioni, in conformità delle disposizioni della stessa.
 
@@ -237,12 +237,12 @@ L’Organo si compone di tredici membri scelti dal Consiglio come segue:
 
 <sup>4.</sup> L’Organo non ha competenza per porre domande o esprimere un’opinione riguardo le statistiche relative agli stupefacenti richiesti per i bisogni speciali.
 
-###### Art. 14 Misure che l’Organo deve adottare per assicurare l’esecuzione <br>delle disposizioni della Convenzione
+###### Art. 14 Misure che l’Organo deve adottare per assicurare l’esecuzione delle disposizioni della Convenzione
 
-- 1. a) Se, dopo l’esame delle informazioni inviate all’Organo da parte del Governo in conformità delle disposizioni della presente convenzione o delle informazioni comunicate da parte degli Organi delle Nazioni Unite o da istituzioni specializzate o, a condizione che esse siano approvate dalla Commissione su raccomandazione dell’Organo, da altre organizzazioni intergovernative o da organizzazioni internazionali non governative che hanno una competenza diretta in materia e che sono dotate di statuto consultivo presso il Consiglio economico e sociale in virtù della Carta delle Nazioni Unite[^5] oppure che godono di statuto analogo per accordo speciale con il Consiglio, l’Organo ha ragioni obiettive di credere che gli scopi della presente Convenzione siano seriamente compromessi dal fatto che una Parte o un Paese o un territorio non attuino le disposizioni della Convenzione, l’Organo ha il diritto di proporre di entrare in consultazione con il Governo interessato oppure di chiedergli spiegazioni. Se, senza avere mancato all’attuazione delle disposizioni della presente Convenzione, una Parte o un Paese o un territorio è diventato un centro importante di coltura, produzione, fabbricazione, traffico o consumo illeciti di stupefacenti, oppure se esiste palesemente un grave rischio che lo diventi, l’Organo ha il diritto di proporre di entrare in consultazione con il Governo interessato. Fatto salvo il diritto che ha di attirare l’attenzione delle Parti, del Consiglio e della Commissione sulla questione, così come previsto qui di seguito dal comma d, l’Organo da carattere di riservatezza alle richieste di informazioni e alle spiegazioni fornite da un Governo oppure a una <br> proposta di consultazioni e alle consultazioni avviate con un Governo in virtù delle disposizioni del presente comma;
-- b) dopo avere agito conformemente al comma a) di cui sopra, se lo ritiene necessario l’Organo può chiedere al Governo interessato di adottare le misure correttive che, in base alle circostanze, possono sembrare necessarie ad <br> assicurare l’attuazione delle disposizioni della presente Convenzione;
+- 1. a) Se, dopo l’esame delle informazioni inviate all’Organo da parte del Governo in conformità delle disposizioni della presente convenzione o delle informazioni comunicate da parte degli Organi delle Nazioni Unite o da istituzioni specializzate o, a condizione che esse siano approvate dalla Commissione su raccomandazione dell’Organo, da altre organizzazioni intergovernative o da organizzazioni internazionali non governative che hanno una competenza diretta in materia e che sono dotate di statuto consultivo presso il Consiglio economico e sociale in virtù della Carta delle Nazioni Unite[^5] oppure che godono di statuto analogo per accordo speciale con il Consiglio, l’Organo ha ragioni obiettive di credere che gli scopi della presente Convenzione siano seriamente compromessi dal fatto che una Parte o un Paese o un territorio non attuino le disposizioni della Convenzione, l’Organo ha il diritto di proporre di entrare in consultazione con il Governo interessato oppure di chiedergli spiegazioni. Se, senza avere mancato all’attuazione delle disposizioni della presente Convenzione, una Parte o un Paese o un territorio è diventato un centro importante di coltura, produzione, fabbricazione, traffico o consumo illeciti di stupefacenti, oppure se esiste palesemente un grave rischio che lo diventi, l’Organo ha il diritto di proporre di entrare in consultazione con il Governo interessato. Fatto salvo il diritto che ha di attirare l’attenzione delle Parti, del Consiglio e della Commissione sulla questione, così come previsto qui di seguito dal comma d, l’Organo da carattere di riservatezza alle richieste di informazioni e alle spiegazioni fornite da un Governo oppure a una proposta di consultazioni e alle consultazioni avviate con un Governo in virtù delle disposizioni del presente comma;
+- b) dopo avere agito conformemente al comma a) di cui sopra, se lo ritiene necessario l’Organo può chiedere al Governo interessato di adottare le misure correttive che, in base alle circostanze, possono sembrare necessarie ad assicurare l’attuazione delle disposizioni della presente Convenzione;
 - c) se lo considera necessario per chiarire una questione relativamente al comma a) di cui sopra, l’Organo può proporre al Governo interessato di fare intraprendere uno studio della stessa, sul proprio territorio, nel modo che quest’ultimo ritiene più opportuno. Qualora il Governo interessato decida di intraprendere tale studio, esso può chiedere all’Organo di fornire mezzi tecnici e i servizi di una o più persone aventi le qualifiche richieste per assistere gli agenti del Governo nello studio in questione. La o le persone che l’Organo si propone di mettere a disposizione del Governo sono soggette all’approvazione di quest’ultimo. Le modalità dello studio e i tempi entro i quali deve essere ultimato sono stabiliti per mezzo di consultazioni tra il Governo e l’Organo. Il Governo trasmette all’Organo i risultati dello studio indicando le misure correttive che ritiene opportuno adottare;
-- d) se l’Organo accerta che il Governo interessato non ha dato spiegazioni soddisfacenti quando è stato invitato a farlo in conformità del comma a) di cui sopra, o ha trascurato di adottare qualsiasi misura correttiva che è stato invitato a prendere in conformità del comma b) di cui sopra, o se esiste una situazione grave che richiede misure di collaborazione internazionale dirette alla sua soluzione, esso può richiamare l’attenzione delle Parti, del Consiglio e della Commissione sulla questione. L’Organo agisce in tal modo ove gli scopi della presente Convenzione siano seriamente compromessi e non sia stato possibile risolvere altrimenti la questione in modo soddisfacente. Agisce nello stesso modo qualora accerti una situazione grave che esiga misure di collaborazione internazionale e ritenga che, per risolvere tale situazione, <br> richiamare l’attenzione delle Parti, del Consiglio e della Commissione è il mezzo più atto a facilitare tale collaborazione; previo esame dei rapporti <br> elaborati dall’Organo, ed eventualmente dalla Commissione, il Consiglio può richiamare l’attenzione dell’Assemblea generale sulla questione.
+- d) se l’Organo accerta che il Governo interessato non ha dato spiegazioni soddisfacenti quando è stato invitato a farlo in conformità del comma a) di cui sopra, o ha trascurato di adottare qualsiasi misura correttiva che è stato invitato a prendere in conformità del comma b) di cui sopra, o se esiste una situazione grave che richiede misure di collaborazione internazionale dirette alla sua soluzione, esso può richiamare l’attenzione delle Parti, del Consiglio e della Commissione sulla questione. L’Organo agisce in tal modo ove gli scopi della presente Convenzione siano seriamente compromessi e non sia stato possibile risolvere altrimenti la questione in modo soddisfacente. Agisce nello stesso modo qualora accerti una situazione grave che esiga misure di collaborazione internazionale e ritenga che, per risolvere tale situazione, richiamare l’attenzione delle Parti, del Consiglio e della Commissione è il mezzo più atto a facilitare tale collaborazione; previo esame dei rapporti elaborati dall’Organo, ed eventualmente dalla Commissione, il Consiglio può richiamare l’attenzione dell’Assemblea generale sulla questione.
 
 <sup>2.</sup> Quando esso richiama l’attenzione delle Parti, del Consiglio e della Commissione su una questione in conformità del paragrafo 1 comma d) di cui sopra, l’Organo, se ritiene necessaria tale misura, può raccomandare alle Parti di sospendere l’importazione degli stupefacenti provenienti dal Paese interessato, o l’esportazione degli stupefacenti destinati a tale Paese o territorio, o, contemporaneamente, l’importazione o l’esportazione, per un periodo determinato o fino al momento in cui la situazione di quel Paese o territorio non è ritenuta soddisfacente. Lo Stato interessato ha il diritto di portare la questione davanti al Consiglio.
 
@@ -298,10 +298,10 @@ Le Parti inviano all’Organo, ogni anno e per ciascuno dei loro territori, nel 
 - e) la superficie (in ettari) e l’ubicazione geografica dei terreni che sono destinati alla coltura del papavero da oppio;
 - f) la quantità approssimativa d’oppio che è prodotta;
 - g) il numero degli stabilimenti industriali che fabbricano stupefacenti sintetici; e
-- h) le quantità di stupefacenti sintetici che sono fabbricati da ciascuno degli <br> stabilimenti di cui al comma precedente.
+- h) le quantità di stupefacenti sintetici che sono fabbricati da ciascuno degli stabilimenti di cui al comma precedente.
 - 2. a) Fatte salve le detrazioni previste dall’articolo 21 paragrafo 3, il totale delle stime per ogni territorio e per ogni stupefacente a eccezione dell’oppio e degli stupefacenti sintetici è la somma delle quantità specificate al paragrafo 1 comma a), b) e d) del presente articolo, aumentata della quantità necessaria per portare gli stock esistenti il 31 dicembre dell’anno precedente al livello valutato conformemente alle disposizioni del paragrafo 1 comma c);
 - b) fatte salve le detrazioni previste dall’articolo 21 paragrafo 3 relativamente alle importazioni e all’articolo 21<sup>bis</sup> paragrafo 2, il totale delle stime d’oppio per ogni territorio è la somma delle quantità specificate al paragrafo 1 comma a), b) e d) del presente articolo, aumentata della quantità necessaria per portare gli stock esistenti il 31 dicembre dell’anno precedente al livello valutato conformemente alle disposizioni del paragrafo 1 comma c), o la quantità specificata al paragrafo 1 comma f) del presente articolo se essa è superiore alla prima.
-- c) fatte salve le detrazioni previste dall’articolo 21 paragrafo 3, il totale delle stime per ogni stupefacente sintetico per ciascun territorio è la somma delle quantità specificate al paragrafo 1 comma a), b) e d) del presente articolo, aumentata della quantità necessaria per portare gli stock esistenti il 31 <br> dicembre dell’anno precedente al livello valutato conformemente alle disposizioni del paragrafo 1 comma c), o la somma delle quantità specificate al paragrafo 1 comma h) del presente articolo se essa è superiore alla prima;
+- c) fatte salve le detrazioni previste dall’articolo 21 paragrafo 3, il totale delle stime per ogni stupefacente sintetico per ciascun territorio è la somma delle quantità specificate al paragrafo 1 comma a), b) e d) del presente articolo, aumentata della quantità necessaria per portare gli stock esistenti il 31 dicembre dell’anno precedente al livello valutato conformemente alle disposizioni del paragrafo 1 comma c), o la somma delle quantità specificate al paragrafo 1 comma h) del presente articolo se essa è superiore alla prima;
 - d) le stime operate in virtù dei comma precedenti del presente paragrafo sono modificate nel modo più opportuno per tenere conto di qualsiasi quantità sequestrata e successivamente introdotta nel mercato lecito, nonché di qualsiasi quantità prelevata dalle scorte speciali per soddisfare le necessità della popolazione civile.
 
 <sup>3.</sup> Ogni Stato può fornire nel corso dell’anno valutazioni supplementari esponendo le circostanze che le rendono necessarie.
@@ -347,7 +347,7 @@ La quantità totale di ogni stupefacente che è fabbricato e importato da un Pae
 - 4. a) Se risulta dalle statistiche delle importazioni o delle esportazioni (art. 20) che la quantità esportata, a destinazione di un Paese o di un territorio qualsiasi, sorpassa il totale delle valutazioni relative a questo Paese o a quel territorio, totale quale è definito al paragrafo 2 dell’articolo 19, maggiorato delle quantità dichiarate come esportate e dedotta ogni eccedenza constatata ai termini del paragrafo 3 del presente articolo, l’Organo ne può fare notifica agli Stati, i quali, a suo avviso, ne dovrebbero essere informati;
 - b)
   dal momento della ricezione di tale notifica le Parti non autorizzano più, durante l’annata in corso, nessuna nuova esportazione di stupefacenti in questione a destinazione del Paese o del territorio in causa, salvo:
-  - i) nel caso in cui per questo Paese o territorio è stata fornita una valutazione supplementare per ciò che concerne ogni quantità importata in eccedenza e la quantità supplementare richiesta; oppure
+  - i) nel caso in cui per questo Paese o territorio è stata fornita una valutazione supplementare per ciò che concerne ogni quantità importata in eccedenza e la quantità supplementare richiesta, oppure
   - ii) nei casi eccezionali in cui, secondo il Governo del Paese esportatore, l’esportazione è indispensabile al trattamento dei malati.
 
 ###### Art. 21<sup>bis</sup> Limiti alla produzione d’oppio
@@ -378,16 +378,16 @@ Ogni Parte considerata nel paragrafo precedente applica le disposizioni seguenti
 
 - a) l’organismo delimita le regioni e designa le parcelle di terreno dove la coltivazione del papavero da oppio in vista della produzione dell’oppio è autorizzata;
 - b) i coltivatori titolari di una licenza rilasciata dall’organismo sono i soli autorizzati a dedicarsi a questa coltivazione;
-- c) ogni licenza specifica la superficie di terreno sulla quale è autorizzata questa coltivazione.
+- c) ogni licenza specifica la superficie di terreno sulla quale è autorizzata questa coltivazione;
 - d) ogni coltivatore di papavero da oppio è tenuto a consegnare all’Organismo la totalità del suo raccolto di oppio; l’Organismo acquista questo raccolto e ne prende materialmente possesso il più presto possibile, ma, al più tardi, entro un termine di quattro mesi a contare dalla fine del raccolto; e
 - e) solamente l’Organismo ha il diritto, per ciò che concerne l’oppio, di importare, di esportare, di dedicarsi al commercio all’ingrosso e di conservare riserve, a eccezione delle riserve detenute dai fabbricanti degli alcaloidi dell’oppio medicinale e dei preparati a base d’oppio. Le Parti non sono tenute a estendere questa clausola all’oppio medicinale e ai preparati a base d’oppio.
 
 <sup>3.</sup> Le funzioni amministrative previste al paragrafo 2 sono esercitate da un solo Organismo di Stato se la Costituzione della Parte interessata lo permette.
 
-###### Art. 24 Restrizioni alla produzione dell’oppio destinato <br>al commercio internazionale
+###### Art. 24 Restrizioni alla produzione dell’oppio destinato al commercio internazionale
 
 - 1. a) Se una Parte ha intenzione di iniziare la produzione dell’oppio oppure di accrescere la propria produzione di oppio, tiene conto della domanda mondiale d’oppio esistente, in conformità delle valutazioni pubblicate dall’Organo, al fine che la sua produzione di oppio non conduca a una sovrapproduzione d’oppio nell’ambito mondiale;
-- b) nessuna Parte autorizza la produzione dell’oppio o aumenta la propria <br> produzione d’oppio se, in base al proprio convincimento, una tale produzione o un tale aumento di produzione sul proprio territorio rischia di alimentare il traffico illecito dell’oppio.
+- b) nessuna Parte autorizza la produzione dell’oppio o aumenta la propria produzione d’oppio se, in base al proprio convincimento, una tale produzione o un tale aumento di produzione sul proprio territorio rischia di alimentare il traffico illecito dell’oppio.
 - 2. a)
   Fatte salve le disposizioni del paragrafo 1, se una Parte che il primo gennaio 1961 non produceva oppio per l’esportazione intende ora esportare, dell’oppio che produce, quantità non eccedenti le cinque tonnellate per anno, lo notifica all’Organo, aggiungendo a questa notifica informazioni concernenti:
   - i) i controlli in vigore, voluti dalla presente Convenzione, per ciò che concerne la produzione dell’esportazione dell’oppio; e
@@ -466,15 +466,15 @@ Le Parti:
   le Parti:
   - i) esercitano una sorveglianza su tutte le persone e su tutte le imprese che si dedicano al commercio o alla distribuzione degli stupefacenti o che vi partecipano; e
   - ii) sottopongono a un regime di licenza gli stabilimenti e i locali nei quali possono svolgersi tale commercio e tale distribuzione. Non è tuttavia necessariamente richiesta una licenza per i preparati.
-- c) Le disposizioni dei capoversi a, b concernenti il regime delle licenze non si applicano necessariamente alle persone debitamente autorizzate a esercitare mansioni terapeutiche o scientifiche e che agiscono nell’esercizio delle <br> proprie funzioni.
+- c) Le disposizioni dei capoversi a, b concernenti il regime delle licenze non si applicano necessariamente alle persone debitamente autorizzate a esercitare mansioni terapeutiche o scientifiche e che agiscono nell’esercizio delle proprie funzioni.
 
 <sup>2.</sup>
 
 Inoltre le Parti:
 
 - a) per quanto concerne il possesso da parte dei commercianti, dei distributori, delle imprese di Stato o delle persone debitamente autorizzate sopra considerate, impediscono anche l’accumulo di quantità di stupefacenti e di paglia di papavero eccedenti quelle necessarie al normale funzionamento dell’impresa, tenuto conto della situazione del mercato;
-- b) i) esigono che gli stupefacenti non siano forniti o dispensati a privati se non dietro ricetta medica. Questa disposizione non è necessariamente applicabile agli stupefacenti che privati possono legalmente ottenere, <br> utilizzare, dispensare oppure amministrare in occasione dell’esercizio, debitamente autorizzato, delle loro funzioni terapeutiche; e
-  - ii) qualora le Parti ritengano necessarie o auspicabili queste misure, esigono che le ricette prescriventi stupefacenti della Tabella I siano redatte su formulari ufficiali che sono forniti, sotto forma di un ricettario con <br> ricevute, dalle autorità amministrative competenti o dalle associazioni professionali autorizzate.
+- b) i) esigono che gli stupefacenti non siano forniti o dispensati a privati se non dietro ricetta medica. Questa disposizione non è necessariamente applicabile agli stupefacenti che privati possono legalmente ottenere, utilizzare, dispensare oppure amministrare in occasione dell’esercizio, debitamente autorizzato, delle loro funzioni terapeutiche, e
+  - ii) qualora le Parti ritengano necessarie o auspicabili queste misure, esigono che le ricette prescriventi stupefacenti della Tabella I siano redatte su formulari ufficiali che sono forniti, sotto forma di un ricettario con ricevute, dalle autorità amministrative competenti o dalle associazioni professionali autorizzate.
 
 <sup>3.</sup> È auspicabile che le Parti esigano che le offerte di stupefacenti scritte o stampate, gli annunci pubblicitari di qualsiasi natura siano e le note descrittive relative agli stupefacenti e utilizzate per fini commerciali, gli imballaggi contenenti stupefacenti e le etichette sotto le quali gli stupefacenti sono messi in vendita, indichino la denominazione comune internazionale comunicata dall’Organizzazione mondiale della Sanità.
 
@@ -528,7 +528,7 @@ Le Parti non permettono consapevolmente l’esportazione di stupefacenti a desti
 
 <sup>16.</sup> Nessuna delle disposizioni di questo articolo, eccezion fatta per i paragrafi 1 a), e 2, si applica necessariamente ai preparati della Tabella III.
 
-###### Art. 32 Disposizioni speciali concernenti il trasporto di stupefacenti <br>nelle cassette di pronto soccorso delle navi o delle aeromobili <br>che effettuano percorsi internazionali
+###### Art. 32 Disposizioni speciali concernenti il trasporto di stupefacenti nelle cassette di pronto soccorso delle navi o delle aeromobili che effettuano percorsi internazionali
 
 <sup>1.</sup> Il trasporto internazionale mediante navi o aeromobili di quantità limitate di stupefacenti necessari durante il viaggio per l’eventuale somministrazione dei primi soccorsi e per i casi d’urgenza non è considerato come un’importazione o un’esportazione ai sensi della presente Convenzione.
 
@@ -561,8 +561,8 @@ Tenuto debito conto dei loro ordinamenti costituzionali, giuridici e amministrat
 
 ###### Art. 36 Disposizioni penali
 
-- 1. a) Compatibilmente con le proprie norme costituzionali, ciascuna Parte adotta le misure necessarie affinché la coltivazione e la produzione, la fabbricazione, l’estrazione, la preparazione, la detenzione, l’offerta, la messa in vendita, la distribuzione, l’acquisto, la vendita, la consegna per qualunque scopo, la mediazione, l’invio, la spedizione in transito, il trasporto, l’importazione e l’esportazione di stupefacenti non conformi alle disposizioni della presente Convenzione o qualunque atto reputato dalla detta Parte contrario alle disposizioni della presente Convenzione, siano considerati infrazioni punibili <br> qualora siano commesse intenzionalmente e sempreché le infrazioni gravi siano passibili di una pena adeguata, in particolare di pene che prevedono la reclusione o altre pene detentive.
-- b) Nonostante le disposizioni di cui al comma precedente, quando persone <br> utilizzanti in modo abusivo stupefacenti avranno commesso tali infrazioni, le Parti possono, invece di condannarle o pronunciare una sanzione penale a loro danno, oppure quale complemento della condanna o della sanzione penale, sottoporre queste persone a misure di cura, correzione, postcura, riabilitazione e reinserimento sociale conformemente alle disposizioni dell’articolo 38 <br> paragrafo 1.
+- 1. a) Compatibilmente con le proprie norme costituzionali, ciascuna Parte adotta le misure necessarie affinché la coltivazione e la produzione, la fabbricazione, l’estrazione, la preparazione, la detenzione, l’offerta, la messa in vendita, la distribuzione, l’acquisto, la vendita, la consegna per qualunque scopo, la mediazione, l’invio, la spedizione in transito, il trasporto, l’importazione e l’esportazione di stupefacenti non conformi alle disposizioni della presente Convenzione o qualunque atto reputato dalla detta Parte contrario alle disposizioni della presente Convenzione, siano considerati infrazioni punibili qualora siano commesse intenzionalmente e sempreché le infrazioni gravi siano passibili di una pena adeguata, in particolare di pene che prevedono la reclusione o altre pene detentive.
+- b) Nonostante le disposizioni di cui al comma precedente, quando persone utilizzanti in modo abusivo stupefacenti avranno commesso tali infrazioni, le Parti possono, invece di condannarle o pronunciare una sanzione penale a loro danno, oppure quale complemento della condanna o della sanzione penale, sottoporre queste persone a misure di cura, correzione, postcura, riabilitazione e reinserimento sociale conformemente alle disposizioni dell’articolo 38 paragrafo 1.
 
 <sup>2.</sup>
 
@@ -573,7 +573,7 @@ Fatti salvi le norme costituzionali di ciascuna Parte, il suo ordinamento giurid
 - iii) le condanne pronunciate all’estero per tali infrazioni sono prese in considerazione per determinare la recidiva; e
 - iv) le predette infrazioni gravi, indipendentemente dal fatto che siano commesse da suoi cittadini o da stranieri, sono perseguite dalla Parte sul cui territorio l’infrazione è stata commessa, oppure dalla Parte sul cui territorio si trova il delinquente, se la sua estradizione non può essere concessa in base alla legislazione della Parte alla quale è stata rivolta la domanda di estradizione e se il predetto delinquente non è stato già perseguito e giudicato.
 - b) i) Ciascuna delle infrazioni elencate ai paragrafi 1 e 2, a) ii) del presente articolo rientra a pieno diritto come caso di estradizione in qualsiasi trattato di estradizione concluso fra le Parti. Le Parti s’impegnano a includere tali infrazioni come casi di estradizione in qualsiasi trattato di estradizione che dev’essere stipulato fra le Parti;
-- ii) qualora una Parte che subordina l’estradizione all’esistenza di un trattato riceva una richiesta di estradizione da un’altra Parte con la quale essa non sia legata da trattato d’estradizione, essa ha facoltà di considerare la presente Convenzione come base giuridica per l’estradizione relativamente alle infrazioni di cui ai paragrafi 1 e 2, a) ii) del presente articolo. L’estradizione è subordinata alle altre condizioni previste dal diritto della Parte oggetto della richiesta;.
+- ii) qualora una Parte che subordina l’estradizione all’esistenza di un trattato riceva una richiesta di estradizione da un’altra Parte con la quale essa non sia legata da trattato d’estradizione, essa ha facoltà di considerare la presente Convenzione come base giuridica per l’estradizione relativamente alle infrazioni di cui ai paragrafi 1 e 2, a) ii) del presente articolo. L’estradizione è subordinata alle altre condizioni previste dal diritto della Parte oggetto della richiesta;
 - iii) le Parti che non subordinano l’estradizione all’esistenza di un trattato riconoscono le infrazioni di cui ai paragrafi 1 e 2 a), ii) del presente articolo come casi di estradizione fra le stesse Parti nelle condizioni previste dal diritto della Parte oggetto della richiesta;
 - iv) l’estradizione è accordata in base alla legislazione della Parte alla quale è stata indirizzata la domanda di estradizione e, senza pregiudizio delle disposizioni dei comma b), i), ii) e iii) del presente paragrafo, la predetta Parte ha il diritto di rifiutare di concedere l’estradizione qualora le autorità competenti ritengano che l’infrazione non sia sufficientemente grave.
 
@@ -597,11 +597,11 @@ Tutti gli stupefacenti, tutte le sostanze e ogni materiale utilizzato per commet
 
 Se una Parte lo ritiene auspicabile nella lotta che essa stessa conduce contro il traffico illecito della droga e tenendo conto del proprio ordinamento costituzionale, giuridico e amministrativo, fa in modo, sollecitando se lo desidera i pareri tecnici dell’Organo o delle istituzioni specializzate, che vengano presi accordi, in consultazione con le altre Parti interessate della regione, per la creazione di centri regionali di ricerca scientifica e di correzione al fine di lottare contro i problemi derivanti dall’uso e dal traffico illeciti degli stupefacenti.
 
-###### Art. 39 Applicazione di misure di controllo nazionali più severe di quelle <br>che la presente Convenzione esige
+###### Art. 39 Applicazione di misure di controllo nazionali più severe di quelle che la presente Convenzione esige
 
 Nonostante ogni disposizione della presente Convenzione, nessuna Parte è o non è considerata come impedita di adottare misure di controllo più strette o più severe di quelle previste dalla presente Convenzione, e precisamente di esigere che i preparati della Tabella III o gli stupefacenti della Tabella II siano sottomessi alle misure di controllo applicabili agli stupefacenti della Tabella I, o a certe di esse, se lo ritiene necessario od opportuno per la protezione della salute pubblica.
 
-###### Art. 40 Lingue della Convenzione e procedura della sottoscrizione, <br>della ratifica e dell’adesione
+###### Art. 40 Lingue della Convenzione e procedura della sottoscrizione, della ratifica e dell’adesione
 
 <sup>1.</sup> La presente Convenzione, i cui testi in cinese, francese, inglese, russo e spagnolo fanno ugualmente fede, fino al primo agosto 1961 rimane aperta alla firma di tutti gli Stati membri dell’Organizzazione delle Nazioni Unite, di tutti gli Stati non membri che sono Parti allo Statuto della Corte internazionale di Giustizia[^7] o membri di un’istituzione specializzata delle Nazioni Unite e anche di ogni altro Stato che il Consiglio può invitare a diventare Parte.
 
@@ -634,7 +634,7 @@ La presente Convenzione si applica a tutti i territori non metropolitani che una
 A partire dall’entrata in vigore della presente Convenzione, le sue disposizioni abrogano e sostituiscono, tra le Parti, le disposizioni dei trattati seguenti:
 
 - a) Convenzione internazionale dell’oppio, firmata all’Aia il 23 gennaio 1912[^8];
-- b) Accordo concernente la fabbricazione, il commercio interno e l’uso <br> dell’oppio preparato, firmato a Ginevra l’11 febbraio 1925[^9];
+- b) Accordo concernente la fabbricazione, il commercio interno e l’uso dell’oppio preparato, firmato a Ginevra l’11 febbraio 1925[^9];
 - c) Convenzione internazionale dell’oppio, firmata a Ginevra il 19 febbraio 1925[^10];
 - d) Convenzione per limitare la fabbricazione e regolare la distribuzione degli stupefacenti, firmata a Ginevra, il 13 luglio 1931[^11];
 - e) Accordo per il controllo del consumo dell’oppio da fumo in Estremo Oriente, firmato a Bangkok il 27 novembre 1931[^12];
@@ -755,9 +755,9 @@ Elenco degli stupefacenti inclusi nella tavola IV
 
 I sali degli stupefacenti indicati nella presente tavola, in tutti i casi in cui questi sali possono esistere.
 
-Campo d’applicazione il 27 maggio 2020
+Campo d’applicazione il 2 giugno 2026
 
-| Stati partecipanti | Ratifica Adesione (A) Dichiarazione di successione (S) |  | Entrata in vigore |  |
+| Stati partecipanti | Ratifica<br>Adesione (A)<br>Dichiarazione di successione (S) |  | Entrata in vigore |  |
 |---|---|---|---|---|
 | Afghanistan | 19 febbraio | 2015 | 21 marzo | 2015 |
 | Albania | 14 agosto | 2001 A | 13 settembre | 2001 |
@@ -890,7 +890,7 @@ Campo d’applicazione il 27 maggio 2020
 | Niue | 7 giugno | 1990 | 7 luglio | 1990 |
 | Tokelau | 7 giugno | 1990 | 7 luglio | 1990 |
 | Oman | 24 luglio | 1987 | 23 agosto | 1987 |
-| Paesi Bassi<sup>**</sup> | 29 maggio | 1987 | 28 giugno | 1987 |
+| Paesi Bassi | 29 maggio | 1987 | 28 giugno | 1987 |
 | Aruba | 29 maggio | 1987 | 28 giugno | 1987 |
 | Curaçao | 29 maggio | 1987 | 28 giugno | 1987 |
 | Parte caraibica (Bonaire,<br> Sant’Eustachio e Saba) | 29 maggio | 1987 | 28 giugno | 1987 |
@@ -965,7 +965,7 @@ Campo d’applicazione il 27 maggio 2020
 | Yemen | 25 marzo | 1996 A | 24 aprile | 1996 |
 | Zambia | 13 maggio | 1998 A | 12 giugno | 1998 |
 | Zimbabwe | 30 luglio | 1993 A | 29 agosto | 1993 |
-| * Riserve e dichiarazioni.Le riserve e le dichiarazioni non sono pubblicate nella RU, eccetto quelle della Svizzera. I testi, francese ed inglese, possono essere consultati sul sito Internet del Consiglio d’Europa: www.coe.int > Explorer > Bureau des Traités > Liste complète, oppure ottenuti presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna. |  |  |  |  |
+| * Riserve e dichiarazioni.** ObbiezioniLe riserve, le dichiarazioni e le obbiezioni non sono pubblicate nella RU, eccetto quelle della Svizzera. Il testo, in francese e inglese, può essere consultato sul sito Internet dell’Organizzazione delle Nazioni Unite: http://untreaty.un.org/ oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna. |  |  |  |  |
 
 Riserva e dichiarazione
 
