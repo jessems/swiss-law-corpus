@@ -4,8 +4,8 @@ sr: "946.231.157.5"
 eli: "https://fedlex.data.admin.ch/eli/cc/2018/560"
 title: "Ordinanza del 17 ottobre 2018 che istituisce provvedimenti nei confronti del Myanmar"
 lang: "it"
-version: "2025-09-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/560/20250915/it/xml/fedlex-data-admin-ch-eli-cc-2018-560-20250915-it-xml.xml"
+version: "2026-06-02"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/560/20260602/it/xml/fedlex-data-admin-ch-eli-cc-2018-560-20260602-it-xml.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordinanza<br>che istituisce provvedimenti nei confronti del Myanmar
 
-del 17 ottobre 2018 (Stato 15 settembre 2025)
+del 17 ottobre 2018 (Stato 2 giugno 2026)
 
 Il Consiglio federale svizzero,
 
@@ -321,6 +321,6 @@ Sono esclusi dalle disposizioni dei numeri 1–3:
 [^16]: La designazione dell’unità amministrativa è adattata in applicazione dell’art. 20 cpv. 2 dell’O del 7 ott. 2015 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal 1° gen. 2022 (RU 2021 589).
 [^17]: Nuovo testo giusta la cifra I n. 10 dell’O del 13 ago. 2025 concernente l’armonizzazione di ordinanze sulle sanzioni, in vigore dal 15 set. 2025 (RU 2025 528).
 [^18]: [RU 2006 2759; 2008 4549 cifra II; 2012 2885]
-[^19]: Il contenuto del presente all. è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2025/299 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
+[^19]: Il contenuto del presente all. è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2026/272 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
 [^20]: RS 514.511
 [^21]: RS 946.202.1 L’all. 3 OBDI può essere consultato all’indirizzo: www.seco.admin.ch > Politica economica esterna e cooperazione economica > Controlli alle esportazioni e sanzioni > Prodotti industriali e beni militari speciali > Legge e elenchi dei beni.
