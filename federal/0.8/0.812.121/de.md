@@ -4,14 +4,14 @@ sr: "0.812.121"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/48"
 title: "Einheits-Übereinkommen von 1961 über die Betäubungsmittel in der durch das Protokoll vom 25. März 1972 geänderten Fassung (mit Tabellen)"
 lang: "de"
-version: "2020-05-27"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/48/20200527/de/xml/fedlex-data-admin-ch-eli-cc-2005-48-20200527-de-xml-6.xml"
+version: "2026-06-02"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/48/20260602/de/xml/fedlex-data-admin-ch-eli-cc-2005-48-20260602-de-xml.xml"
 format: "akn"
 ---
 
 0.812.121
 
-<sup></sup> AS **2005**371; BBl **1968** I 757, **1994** III 1273
+<sup></sup> AS **2005**371; BBl **1968** I 757; **1994** III 1273
 
 Übersetzung
 
@@ -19,9 +19,9 @@ Einheits-Übereinkommen von 1961 <br>über die Betäubungsmittel in der durch da
 
 Abgeschlossen in New York am 30. März 1961 <br>Von der Bundesversammlung genehmigt am 5. Dezember 1968[^1] <br>Schweizerische Ratifikationsurkunde hinterlegt am 23. Januar 1970 <br>In Kraft getreten für die Schweiz am 22. Februar 1970[^2] <br>Geändert durch das Protokoll vom 25. März 1972[^3] <br>Von der Bundesversammlung genehmigt am 21. März 1995[^4] <br>Schweizerische Ratifikationsurkunde hinterlegt am 22. April 1996 <br>In Kraft getreten für die Schweiz am 22. Mai 1996
 
-(Stand am 27. Mai 2020)
+(Stand am 2. Juni 2026)
 
-Präambel
+*Präambel*
 
 Die Vertragsparteien
 
@@ -724,7 +724,7 @@ Die im Übereinkommen erwähnten Tabellen I–IV können von der internationalen
 
 Die Salze der in dieser Tabelle aufgeführten Betäubungsmittel in allen Fällen, in denen diese Salze vorkommen können.
 
-Geltungsbereich am 27. Mai 2020
+Geltungsbereich am 2. Juni 2026
 
 | Vertragsstaaten | Ratifikation Beitritt (B) Nachfolgeerklärung (N) |  | Inkrafttreten |  |
 |---|---|---|---|---|
@@ -851,7 +851,7 @@ Geltungsbereich am 27. Mai 2020
 | Niue | 7. Juni | 1990 | 7. Juli | 1990 |
 | Tokelau | 7. Juni | 1990 | 7. Juli | 1990 |
 | Nicaragua | 15. Februar | 2005 | 17. März | 2005 |
-| Niederlande** | 29. Mai | 1987 | 28. Juni | 1987 |
+| Niederlande | 29. Mai | 1987 | 28. Juni | 1987 |
 | Aruba | 29. Mai | 1987 | 28. Juni | 1987 |
 | Curaçao | 29. Mai | 1987 | 28. Juni | 1987 |
 | Karibische Gebiete (Bonaire, <br> Sint Eustatius und Saba) | 29. Mai | 1987 | 28. Juni | 1987 |
@@ -934,7 +934,7 @@ Geltungsbereich am 27. Mai 2020
 | Vietnam* | 4. November | 1997 B | 4. Dezember | 1997 |
 | Zentralafrikanische Republik | 15. Oktober | 2001 B | 14. November | 2001 |
 | Zypern | 30. November | 1973 | 8. August | 1975 |
-| * Vorbehalte und Erklärungen.** Einwendungen.Die Vorbehalte, Erklärungen und Einwendungen werden in der AS nicht veröffentlicht, mit Ausnahme der Vorbehalte und Erklärungen der Schweiz. Die französischen und englischen Texte können auf der Internetseite der Vereinten Nationen: http://treaties.un.org/ > Enregistrement et Publication > Recueil des Traités des Nations Unies eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden. |  |  |  |  |
+| * Vorbehalte und Erklärungen.** Einwendungen.Die Vorbehalte, Erklärungen und Einwendungen werden in der AS nicht veröffentlicht, mit Ausnahme der Vorbehalte und Erklärungen der Schweiz. Die französischen und englischen Texte können auf der Internetseite der Vereinten Nationen: http://treaties.un.org/ eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden. |  |  |  |  |
 
 # Vorbehalte und Erklärungen
 
@@ -959,5 +959,5 @@ Die Schweiz belässt Artikel 9 des am 26. Juni 1936[^19] in Genf unterzeichneten
 [^15]: SR 0.812.121.3
 [^16]: SR 0.812.121.6
 [^17]: SR 0.120
-[^18]: [AS 1970 778 1613, 1971 1789. AS 1975 1229 Art. 6]
+[^18]: [AS 1970 778, 1613; 1971 1789. AS 1975 1229 Art. 6]
 [^19]: SR 0.812.121.6

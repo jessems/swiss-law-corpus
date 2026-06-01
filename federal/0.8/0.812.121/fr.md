@@ -4,14 +4,14 @@ sr: "0.812.121"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/48"
 title: "Convention unique sur les stupéfiants de 1961 telle que modifiée par le Protocole du 25 mars 1972 portant amendement de la Convention unique sur les stupéfiants de 1961 (avec tableaux)"
 lang: "fr"
-version: "2020-05-27"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/48/20200527/fr/xml/fedlex-data-admin-ch-eli-cc-2005-48-20200527-fr-xml-6.xml"
+version: "2026-06-02"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/48/20260602/fr/xml/fedlex-data-admin-ch-eli-cc-2005-48-20260602-fr-xml.xml"
 format: "akn"
 ---
 
 0.812.121
 
-<sup></sup>RO **2005** 371; FF **1968** I 784, **1994** III 1949
+<sup></sup>RO **2005** 371; FF **1968** I 784; **1994** III 1949
 
 Texte original
 
@@ -19,7 +19,7 @@ Convention unique sur les stupéfiants de 1961<br>telle que modifiée par le Pro
 
 Conclue à New York le 30 mars 1961<br>Approuvée par l’Assemblée fédérale le 5 décembre 1968[^1]<br>Instrument de ratification déposé par la Suisse le 23 janvier 1970<br>Entrée en vigueur pour la Suisse le 22 février 1970[^2]<br>Amendée par le Protocole du 25 mars 1972[^3]<br>Approuvé par l’Assemblée fédérale le 21 mars 1995[^4]<br>Instrument de ratification déposé par la Suisse le 22 avril 1996<br>Entré en vigueur pour la Suisse le 22 mai 1996
 
-(État le 27 mai 2020)
+(État le 2 juin 2026)
 
 Préambule
 
@@ -760,7 +760,7 @@ Liste des stupéfiants inclus dans le tableau IV
 
 Les sels des stupéfiants inscrits au présent tableau, dans tous les cas où ces sels peuvent exister.
 
-Champ d’application le 27 mai 2020
+Champ d’application le 2 juin 2026
 
 | États parties | Ratification<br>Adhésion (A)<br>Déclaration de succession (S) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
@@ -811,7 +811,7 @@ Champ d’application le 27 mai 2020
 | Corée (Nord) | 19 mars | 2007 | 18 avril | 2007 |
 | Corée (Sud) | 25 janvier | 1973 | 8 août | 1975 |
 | Costa Rica | 14 février | 1973 | 8 août | 1975 |
-| Côte d'Ivoire | 28 février | 1973 | 8 août | 1975 |
+| Côte d’Ivoire | 28 février | 1973 | 8 août | 1975 |
 | Croatie | 26 juillet | 1993 S | 8 octobre | 1991 |
 | Cuba<sup>*</sup> | 14 décembre | 1989 A | 13 janvier | 1990 |
 | Danemark | 18 avril | 1975 | 8 août | 1975 |
@@ -904,7 +904,7 @@ Champ d’application le 27 mai 2020
 | Panama<sup>*</sup> | 19 octobre | 1972 | 18 novembre | 1972 |
 | Papouasie-Nouvelle-Guinée<sup>*</sup> | 28 octobre | 1980 | 27 novembre | 1980 |
 | Paraguay | 20 juin | 1973 | 20 juillet | 1973 |
-| Pays-Bas<sup>**</sup> | 29 mai | 1987 | 28 juin | 1987 |
+| Pays-Bas | 29 mai | 1987 | 28 juin | 1987 |
 | Aruba | 29 mai | 1987 | 28 juin | 1987 |
 | Curaçao | 29 mai | 1987 | 28 juin | 1987 |
 | Partie caraïbe (Bonaire, <br> Sint Eustatius et Saba) | 29 mai | 1987 | 28 juin | 1987 |
@@ -970,7 +970,7 @@ Champ d’application le 27 mai 2020
 | Yémen | 25 mars | 1996 A | 24 avril | 1996 |
 | Zambie | 13 mai | 1998 A | 12 juin | 1998 |
 | Zimbabwe | 30 juillet | 1993 A | 29 août | 1993 |
-| * Réserves et déclarations.** Objections.Les réserves, déclarations et objections, à l’exception des réserves et déclarations de la Suisse, ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet des Nations Unies: http://treaties.un.org/ > Enregistrement et Publication > Recueil des Traités des Nations Unies, ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne. |  |  |  |  |
+| * Réserves et déclarations.** Objections.Les réserves, déclarations et objections, à l’exception des réserves et déclarations de la Suisse, ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet de l’Organisation des Nations Unies (ONU): http://treaties.un.org ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne. |  |  |  |  |
 
 Réserves et déclarations
 
