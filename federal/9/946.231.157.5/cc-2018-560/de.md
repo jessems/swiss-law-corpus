@@ -4,8 +4,8 @@ sr: "946.231.157.5"
 eli: "https://fedlex.data.admin.ch/eli/cc/2018/560"
 title: "Verordnung vom 17. Oktober 2018 über Massnahmen gegenüber Myanmar"
 lang: "de"
-version: "2025-09-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/560/20250915/de/xml/fedlex-data-admin-ch-eli-cc-2018-560-20250915-de-xml.xml"
+version: "2026-06-02"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/560/20260602/de/xml/fedlex-data-admin-ch-eli-cc-2018-560-20260602-de-xml.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Verordnung <br>über Massnahmen gegenüber Myanmar
 
-vom 17. Oktober 2018 (Stand am 15. September 2025)
+vom 17. Oktober 2018 (Stand am 2. Juni 2026)
 
 Der Schweizerische Bundesrat,
 
@@ -321,6 +321,6 @@ Ausgenommen von den Ziffern 1–3 ist:
 [^16]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 20 Abs. 2 der Publikationsverordnung vom 7. Okt. 2015 (SR 170.512.1) auf den 1. Jan. 2022 angepasst (AS 2021 589).
 [^17]: Fassung gemäss Ziff. I 10 der V vom 13. Aug. 2025 über die Harmonisierung von Sanktionsverordnungen, in Kraft seit 15. Sept. 2025 (AS 2025 528).
 [^18]: [AS 2006 2759; 2008 4549; 2012 2885]
-[^19]: Der Inhalt dieses Anhangs wird in der AS und in der SR nur durch Verweis veröffentlicht. Er kann abgerufen werden unter: https://fedlex.data.admin.ch/eli/oc/2025/299 > Allgemeine Informationen > Umfang der Veröffentlichung > Veröffentlichung eines Textteils durch Verweis.
+[^19]: Der Inhalt dieses Anhangs wird in der AS und in der SR nur durch Verweis veröffentlicht. Er kann abgerufen werden unter: https://fedlex.data.admin.ch/eli/oc/2026/272 > Allgemeine Informationen > Umfang der Veröffentlichung > Veröffentlichung eines Textteils durch Verweis.
 [^20]: SR 514.511
 [^21]: SR 946.202.1 Anhang 3 GKV ist abrufbar unter folgender Internetadresse: www.s e co.admin.ch > Aussenwirtschaft & Wirtschaftliche Zusammenarbeit > Exportkontrollen und Sanktionen > Industrieprodukte und besondere militärische Güter > Rechtliche Grundlagen und Güterlisten.
