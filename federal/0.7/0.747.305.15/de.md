@@ -4,8 +4,8 @@ sr: "0.747.305.15"
 eli: "https://fedlex.data.admin.ch/eli/cc/2009/416"
 title: "Seerechtsübereinkommen der Vereinten Nationen vom 10. Dezember 1982 (mit Anlagen)"
 lang: "de"
-version: "2024-06-13"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/416/20240613/de/xml/fedlex-data-admin-ch-eli-cc-2009-416-20240613-de-xml-2.xml"
+version: "2026-06-03"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/416/20260603/de/xml/fedlex-data-admin-ch-eli-cc-2009-416-20260603-de-xml.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Seerechtsübereinkommen <br>der Vereinten Nationen
 
 Abgeschlossen in Montego Bay am 10. Dezember 1982 <br>Von der Bundesversammlung genehmigt am 19. Dezember 2008[^1] <br>Schweizerische Ratifikationsurkunde hinterlegt am 1. Mai 2009 <br>In Kraft getreten für die Schweiz am 31. Mai 2009
 
-(Stand am 13. Juni 2024)
+(Stand am 3. Juni 2026)
 
 Die Vertragsstaaten dieses Übereinkommens,
 
@@ -4129,7 +4129,7 @@ Teil XVII findet sinngemäss auf internationale Organisationen mit folgenden Aus
 - c) i) Eine internationale Organisation darf dieses Übereinkommen nicht in Übereinstimmung mit Artikel 317 kündigen, wenn einer ihrer Mitgliedstaaten Vertragsstaat ist und sie weiterhin die in Artikel 1 dieser Anlage genannten Voraussetzungen erfüllt.
   - ii) Eine internationale Organisation muss dieses Übereinkommen kündigen, wenn keiner ihrer Mitgliedstaaten Vertragsstaat ist oder wenn sie die in Artikel 1 dieser Anlage genannten Voraussetzungen nicht mehr erfüllt. Die Kündigung wird sofort wirksam.
 
-Geltungsbereich am 13. Juni 2024
+Geltungsbereich am 3. Juni 2026
 
 | Vertragsstaaten | Ratifikation Beitritt (B) Nachfolgeerklärung (N) |  | Inkrafttreten |  |
 |---|---|---|---|---|
@@ -4196,11 +4196,13 @@ Geltungsbereich am 13. Juni 2024
 | [tab]Japan* | 20. Juni | 1996 | 20. Juli | 1996 |
 | [tab]Jemen* | 21. Juli | 1987 | 16. November | 1994 |
 | [tab]Jordanien | 27. November | 1995 B | 27. Dezember | 1995 |
+| Kambodscha* | 6. Februar | 2026 | 8. März | 2026 |
 | [tab]Kamerun | 19. November | 1985 | 16. November | 1994 |
 | [tab]Kanada* | 7. November | 2003 | 7. Dezember | 2003 |
 | [tab]Kap Verde* | 10. August | 1987 | 16. November | 1994 |
 | [tab]Katar | 9. Dezember | 2002 | 8. Januar | 2003 |
 | [tab]Kenia* | 2. März | 1989 | 16. November | 1994 |
+| Kirgisistan | 20. September | 2025 B | 20. Oktober | 2025 |
 | [tab]Kiribati* | 24. Februar | 2003 B | 26. März | 2003 |
 | [tab]Komoren | 21. Juni | 1994 | 16. November | 1994 |
 | [tab]Kongo (Brazzaville)* | 9. Juli | 2008 | 8. August | 2008 |
@@ -4267,13 +4269,14 @@ Geltungsbereich am 13. Juni 2024
 | [tab]Salomoninseln | 23. Juni | 1997 | 23. Juli | 1997 |
 | [tab]Sambia | 7. März | 1983 | 16. November | 1994 |
 | [tab]Samoa | 14. August | 1995 | 13. September | 1995 |
+| San Marino | 19. Juli | 2024 B | 18. August | 2024 |
 | [tab]São Tomé und Príncipe* | 3. November | 1987 | 16. November | 1994 |
 | [tab]Saudi-Arabien* | 24. April | 1996 | 24. Mai | 1996 |
 | [tab]Schweden* ** | 25. Juni | 1996 | 25. Juli | 1996 |
 | [tab]Schweiz* | 1. Mai | 2009 | 31. Mai | 2009 |
 | [tab]Senegal | 25. Oktober | 1984 | 16. November | 1994 |
 | [tab]Serbien* | 12. März | 2001 N | 27. April | 1992 |
-| [tab]Seychellen | 16. September | 1991 | 16. November | 1994 |
+| [tab]Seychellen* | 16. September | 1991 | 16. November | 1994 |
 | [tab]Sierra Leone | 12. Dezember | 1994 | 11. Januar | 1995 |
 | [tab]Simbabwe | 24. Februar | 1993 | 16. November | 1994 |
 | [tab]Singapur* | 17. November | 1994 | 17. Dezember | 1994 |
@@ -4321,7 +4324,7 @@ Geltungsbereich am 13. Juni 2024
 | Turks- und Caicosinseln | 25. Juli | 1997 | 24. August | 1997 |
 | [tab]Vietnam* | 25. Juli | 1994 | 16. November | 1994 |
 | [tab]Zypern | 12. Dezember | 1988 | 16. November | 1994 |
-| * Vorbehalte und Erklärungen.** Einwendungen.Die Vorbehalte, Erklärungen und Einwendungen werden in der AS nicht veröffentlicht, mit Ausnahme der Vorbehalte und Erklärungen der Schweiz. Die französischen und englischen Texte können auf der Internetseite der Vereinten Nationen: http://treaties.un.org/ eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden. |  |  |  |  |
+| * Vorbehalte und Erklärungen.** Einwendungen.Die Vorbehalte, Erklärungen und Einwendungen werden in der AS nicht veröffentlicht, mit Ausnahme der Vorbehalte und Erklärungen der Schweiz. Die französischen und englischen Texte können auf der Internetseite der Organisation der Vereinten Nationen (UNO): https://treaties.un.org eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden. |  |  |  |  |
 
 Vorbehalte und Erklärungen
 
