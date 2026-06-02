@@ -3,636 +3,276 @@ jurisdiction: "VD"
 number: "900.056.1"
 title: "RÈGLEMENT sur le fonds de soutien à l'innovation"
 lang: "fr"
-version: "2021-05-01"
-source: "https://www.lexfind.ch/tolv/209512/fr"
+version: "2026-06-03"
+source: "https://prestations.vd.ch/pub/blv-publication/actes/consolide/900.056.1?id=11bb590f-2995-428a-aab5-0c7b2ef708e2"
 lexfind: "https://www.lexfind.ch/fe/de/tol/33463"
-format: "pdf"
+format: "portal-html"
 ---
 
-Entrée en vigueur dès le 01.05.2021 (Actuelle)
-Document généré le : 06.10.2021
-
 RÈGLEMENT
+
 sur le fonds de soutien à l'innovation
+
 (RF-Inno)
 
-900.056.1
-
 du 28 avril 2021
+
 LE CONSEIL D'ÉTAT DU CANTON DE VAUD
-vu le décret du 1er septembre 2020 accordant au Conseil d'Etat un crédit de CHF 105 millions
-pour la création de fonds dédiés au soutien à l'innovation, à l'immunothérapie oncologique et à
-l'économie durable [A]
+
+vu le décret du 1er septembre 2020 accordant au Conseil d'Etat un crédit de CHF 105 millions pour la création de fonds dédiés au soutien à l'innovation, à l'immunothérapie oncologique et à l'économie durable[^1]
+
 vu le préavis du Département de l'économie, de l'innovation et du sport
+
 arrête
-[A] Décret accordant au Conseil d'Etat un crédit de CHF 105 millions pour la création de fonds
 
-dédiés à l'innovation, à l'immunothérapie oncologique et à l'économie durable (BLV 900.056)
+# Titre I Dispositions générales
 
-Titre I
-Art. 1
+###### Art. 1 Objet
 
-Dispositions générales
-Objet
+<sup>1</sup> Le présent règlement régit les modalités d'octroi, de calcul et de suivi des aides à l'innovation au sens de l'article 5 alinéa 1 du décret du 1er septembre 2020, accordant au Conseil d'Etat un crédit de CHF 105 millions dont CHF 50 millions pour la création d'un fonds dédié au soutien à l'innovation[^1].
 
-1 Le présent règlement régit les modalités d'octroi, de calcul et de suivi des aides à l'innovation au sens
+<sup>2</sup> Le fonds est soumis aux principes fixés dans la loi sur les subventions (LSubv)[^2], notamment ses articles 13 à 35.
 
-de l'article 5 alinéa 1 du décret du 1er septembre 2020, accordant au Conseil d'Etat un crédit de CHF
-105 millions dont CHF 50 millions pour la création d'un fonds dédié au soutien à l'innovation[A].
-2 Le fonds est soumis aux principes fixés dans la loi sur les subventions (LSubv)[B], notamment ses
+###### Art. 2 Mesures et axes stratégiques
 
-articles 13 à 35.
+<sup>1</sup> Les aides à l'innovation doivent s'inscrire dans le cadre de la politique d'appui au développement économique (PADE) et viser notamment un ou plusieurs des axes stratégiques suivants :
 
-[A] Décret accordant au Conseil d'Etat un crédit de CHF 105 millions pour la création de fonds
+- a. financement et recherche de capitaux ;
+- b. accompagnement, conseil et coaching ;
+- c. parcs d'innovation et incubateurs ;
+- d. prospection et implantation d'entreprises ;
+- e. promotion sectorielle, réseautage et internationalisation ;
+- f. innovation collaborative ;
+- g. transition numérique.
 
-dédiés à l'innovation, à l'immunothérapie oncologique et à l'économie durable (BLV 900.056)
-[B] Loi du 22.02.2005 sur les subventions (BLV 610.15)
+###### Art. 3 Autorités d'octroi des subventions
 
-Art. 2
+<sup>1</sup> Le Conseil d'Etat exerce la haute surveillance sur le fonds.
 
-Mesures et axes stratégiques
+<sup>2</sup> Dans la limite des taux et montants maximaux prévus par le présent règlement, les aides à fonds perdus sont accordées :
 
-1 Les aides à l'innovation doivent s'inscrire dans le cadre de la politique d'appui au développement
+- a. jusqu'à CHF 100'000.- par le service en charge de la promotion de l'économie et de l'innovation[^3] (ci-après : le service) ;
+- b. jusqu'à CHF 250'000.- par le chef du département en charge de l'économie[^3] (ci-après : le département) ;
+- c. au-delà de CHF 250'000.- par le Conseil d'Etat.
 
-économique (PADE) et viser notamment un ou plusieurs des axes stratégiques suivants :
-a.
+<sup>3</sup> Les décisions rendues par l'autorité désignée aux lettres a et b de l'alinéa précédent peuvent faire l'objet d'un recours à l'autorité hiérarchique supérieure. Celle-ci statue définitivement.
 
-financement et recherche de capitaux ;
+<sup>4</sup> Les décisions rendues par le Conseil d'Etat sont définitives.
 
-b.
+###### Art. 4 Service en charge de la promotion de l'économie et de l'innovation
 
-accompagnement, conseil et coaching ;
+<sup>1</sup> Le service dispose des compétences suivantes :
 
-c.
+- a. gérer le fonds ;
+- b. procéder à l'examen des demandes prévu aux articles 12 et 16, et soumettre les projets au chef du département et au Conseil d'Etat pour approbation ;
+- c. mettre à disposition des bénéficiaires les aides octroyées ;
+- d. assurer le suivi administratif et financier des projets financés par le fonds tout au long de l'année ;
+- e. statuer sur les demandes manifestement irrecevables ou infondées ;
+- f. établir un rapport annuel sur les aides octroyées ;
+- g. informer au minimum une fois par année le Conseil d'Etat sur la liste des projets soutenus ainsi que le montant des aides et les états financiers du fonds ;
+- h. informer de manière semestrielle le Département en charge des finances[^3] de la situation des engagements.
 
-parcs d'innovation et incubateurs ;
+<sup>2</sup> Le service peut déléguer à des tiers des tâches administratives ou de contrôle.
 
-1
+<sup>3</sup> Le service peut recourir à des ressources humaines dédiées, soit par contrat de durée déterminée, soit par mandat externe. Ces frais de gestion sont prélevés sur le fonds.
 
-d.
+<sup>4</sup> Le service procède systématiquement à une consultation formelle et en temps opportun des services particulièrement concernés par les projets déposés. En cas de préavis divergent entre le département en charge de l'économie[^3] et le (ou les) département(s) concerné(s), le service soumet une proposition au Conseil d'Etat qui statue définitivement.
 
-prospection et implantation d'entreprises ;
+<sup>5</sup> Le résultat de l'examen et de la fixation du montant de l'aide par le service, ainsi que le retour de la consultation des services cantonaux, sont soumis à l'autorité compétente pour l'octroi de l'aide.
 
-e.
+###### Art. 5 Montant des aides
 
-promotion sectorielle, réseautage et internationalisation ;
+<sup>1</sup> La somme totale des aides à fonds perdus accordées par le fonds ne peut pas dépasser le solde disponible du fonds, engagements y compris.
 
-f.
+###### Art. 6 Demandeurs
 
-innovation collaborative ;
+<sup>1</sup> Peuvent déposer des demandes d'aides au titre du fonds les personnes morales suivantes :
 
-g.
+- a. les organismes et prestataires de services reconnus au titre de la loi sur l'appui au développement économique[^4] (LADE), au sens de ses articles 11, 12, 15, 16, 27 et 28 ;
+- b. les organismes et prestataires de services non reconnus au titre de la LADE ;
+- c. les entreprises inscrites au registre du commerce sous la forme d'une SA ou d'une SARL.
 
-transition numérique.
+<sup>2</sup> Le présent règlement ne confère aucun droit à l'octroi d'une aide.
 
-Art. 3
+###### Art. 7 Respect des critères de durabilité
 
-Autorités d'octroi des subventions
+<sup>1</sup> Aux fins de l'analyse du respect des critères de durabilité par le demandeur, le service applique une liste de contrôle élaborée conjointement par le service et le Bureau de la durabilité. L'élaboration de cette liste s'inscrit dans la démarche standardisée et coordonnée par le Bureau de la durabilité pour garantir une mise en œuvre pratique et cohérente des critères de durabilité par les services de l'ACV.
 
-1 Le Conseil d'Etat exerce la haute surveillance sur le fonds.
-2 Dans la limite des taux et montants maximaux prévus par le présent règlement, les aides à fonds
+<sup>2</sup> Le demandeur est tenu de fournir au service, sur une base auto-déclarative et en toute bonne foi, tout élément nécessaire à cette analyse.
 
-perdus sont accordées :
-a.
+<sup>3</sup> Dans le cas où l'application de la liste de contrôle indique que le respect des critères de durabilité par le demandeur est insuffisant, le service est en droit de demander des garanties supplémentaires quant aux actions mises en place pour tendre vers le respect desdits critères, voire de refuser l'octroi d'une aide.
 
-jusqu'à CHF 100'000.- par le service en charge de la promotion de l'économie et de l'innovation[C] (ciaprès : le service) ;
+###### Art. 8 Obligation de renseigner
 
-b.
+<sup>1</sup> Le demandeur d'une aide est tenu de fournir à l'autorité d'octroi toute information nécessaire pour le traitement de sa demande.
 
-jusqu'à CHF 250'000.- par le chef du département en charge de l'économie[C] (ci-après : le
-département) ;
+<sup>2</sup> L'obligation de renseigner subsiste tant que l'évaluation des effets et de l'efficacité des mesures n'a pas été réalisée, pour la période durant laquelle il est prévu que les projets soutenus déploient leurs effets.
 
-c.
+<sup>3</sup> L'article 19 de la loi sur les subventions demeure réservé.
 
-au-delà de CHF 250'000.- par le Conseil d'Etat.
+# Titre II Typologie des aides et modalités d'octroi
 
-3 Les décisions rendues par l'autorité désignée aux lettres a et b de l'alinéa précédent peuvent faire
+## Chapitre I Aide à fonds perdus pour le financement de prestations de services
 
-l'objet d'un recours à l'autorité hiérarchique supérieure. Celle-ci statue définitivement.
-4 Les décisions rendues par le Conseil d'Etat sont définitives.
+###### Art. 9 Projets éligibles
 
-[C] Voir l'organigramme de l'Etat de Vaud
+<sup>1</sup> Les projets éligibles au titre du financement de prestations de services sont notamment :
 
-Art. 4
+- a. le lancement d'un programme d'accélération ou d'innovation collaborative ;
+- b. le développement de réseaux d'experts, coachs ou mentors, notamment en lien avec la transition numérique ;
+- c. le lancement d'une plateforme d'innovation ou d'une offre d'incubation pour start-up ;
+- d. le soutien à l'internationalisation des PME et start-up ;
+- e. la veille stratégique et la prospection internationale.
 
-Service en charge de la promotion de l'économie et de l'innovation
+###### Art. 10 Dépôt de la demande
 
-1 Le service dispose des compétences suivantes :
+<sup>1</sup> Le demandeur adresse au service, par écrit et avant le début des prestations de service, une demande motivée comprenant notamment les informations suivantes :
 
-a.
+- a. la stratégie pour l'accomplissement des prestations de service faisant l'objet de la demande ;
+- b. le descriptif des prestations ;
+- c. les objectifs qualitatifs et quantitatifs visés ;
+- d. le plan d'actions ;
+- e. le coût estimatif des prestations fournies (budget) et le financement prévu, accompagné, le cas échéant, de la liste des subventions octroyées au demandeur par d'autres entités ou en cours d'examen auprès de ces dernières.
 
-gérer le fonds ;
+<sup>2</sup> Le service met à la disposition du demandeur, en fonction du type d'aide, des listes indiquant les documents requis pour l'examen de la demande.
 
-b.
+###### Art. 11 Examen de la demande et fixation de l'aide[^5]
 
-procéder à l'examen des demandes prévu aux articles 12 et 16, et soumettre les projets au chef du
-département et au Conseil d'Etat pour approbation ;
+<sup>1</sup> L'aide à fonds perdus fait l'objet d'une décision annuelle ou d'une convention pluriannuelle portant sur une période d'au maximum 5 ans. Elle peut être renouvelée, moyennant réexamen à chaque renouvellement.
 
-c.
+<sup>2</sup> Le montant de l'aide est forfaitaire.
 
-mettre à disposition des bénéficiaires les aides octroyées ;
+<sup>3</sup> L'examen de la demande et la fixation du montant de l'aide se fondent sur les informations fournies et notamment sur :
 
-d.
+- a. l'analyse de la stratégie présentée pour l'accomplissement des prestations de services ;
+- b. l'adéquation de l'offre de prestations de services en fonction des axes stratégiques de la PADE et les axes de soutien du fonds ;
+- c. l'évaluation du budget nécessaire à l'accomplissement économe et efficace des prestations de services ;
+- d. l'étude du financement prévu, et notamment les subventions, aides et crédits reçus par le demandeur ou en cours d'examen ainsi que l'entité qui les octroie ;
+- e. les objectifs et retombées économiques pour le Canton de Vaud, notamment en termes de création et de maintien d'emplois.
 
-assurer le suivi administratif et financier des projets financés par le fonds tout au long de l'année ;
+<sup>4</sup> Une aide peut être octroyée en complément d'autres subventions cantonales.
 
-e.
+###### Art. 12 Suivi, contrôle et versement
 
-statuer sur les demandes manifestement irrecevables ou infondées ;
+<sup>1</sup> Le versement de l'aide à fonds perdus s'effectue sur la base d'une demande formelle, accompagnée des documents requis figurant dans la décision ou la convention et après vérification de ceux-ci.
 
-f.
+<sup>2</sup> En vue du suivi et du contrôle des prestations ainsi que du versement de l'aide octroyée, le bénéficiaire doit transmettre au service, chaque année, les éléments suivants :
 
-établir un rapport annuel sur les aides octroyées ;
+- a. les objectifs ;
+- b. le plan d'actions ;
+- c. le budget ;
+- d. les comptes audités ;
+- e. le rapport de gestion ;
+- f. les indicateurs de mesure des résultats ;
+- g. les informations liées au respect des charges et conditions de la décision ou de la convention.
 
-g.
+<sup>3</sup> Des acomptes peuvent être versés jusqu'à concurrence de 80% du montant de l'aide à fonds perdu. Les conditions de versement des acomptes sont fixées dans la décision ou la convention.
 
-informer au minimum une fois par année le Conseil d'Etat sur la liste des projets soutenus ainsi que
-le montant des aides et les états financiers du fonds ;
+## Chapitre II Aides à fonds perdus pour le financement de projets ponctuels
 
-h.
+###### Art. 13 Projets éligibles
 
-informer de manière semestrielle le Département en charge des finances[C] de la situation des
-engagements.
+<sup>1</sup> Les projets éligibles au titre du financement de projets ponctuels sont notamment :
 
-2 Le service peut déléguer à des tiers des tâches administratives ou de contrôle.
+- a. le lancement d'un programme d'accélération ou d'innovation collaborative ;
+- b. le co-financement d'un projet collaboratif et innovant en lien avec la transition numérique ;
+- c. les actions de promotion (événements, plateformes de promotion, etc.).
 
-2
+###### Art. 14 Dépôt de la demande
 
-3 Le service peut recourir à des ressources humaines dédiées, soit par contrat de durée déterminée, soit
+<sup>1</sup> Le demandeur adresse au service, par écrit et avant le début du projet, une demande motivée comprenant notamment les informations suivantes :
 
-par mandat externe. Ces frais de gestion sont prélevés sur le fonds.
+- a. un descriptif du projet ;
+- b. les objectifs qualitatifs et quantitatifs visés par celui-ci ;
+- c. les indicateurs de mesure des résultats ;
+- d. les coûts estimatifs du projet (budget) et le financement prévu, accompagné, le cas échéant, de la liste des subventions octroyées au demandeur par d'autres entités ou en cours d'examen auprès de celles-ci.
 
-4 Le service procède systématiquement à une consultation formelle et en temps opportun des services
+<sup>2</sup> Le service met à la disposition du demandeur, en fonction du type d'aide, des listes indiquant les documents requis pour l'examen de la demande.
 
-particulièrement concernés par les projets déposés. En cas de préavis divergent entre le département
-en charge de l'économie[C] et le (ou les) département(s) concerné(s), le service soumet une proposition
-au Conseil d'Etat qui statue définitivement.
-5 Le résultat de l'examen et de la fixation du montant de l'aide par le service, ainsi que le retour de la
+###### Art. 15 Examen de la demande et fixation du montant de l'aide[^6]
 
-consultation des services cantonaux, sont soumis à l'autorité compétente pour l'octroi de l'aide.
-[C] Voir l'organigramme de l'Etat de Vaud
+<sup>1</sup> L'aide à fonds perdus est ponctuelle. Elle fait l'objet d'une décision annuelle et peut être renouvelée, moyennant réexamen à chaque renouvellement.
 
-Art. 5
+<sup>2</sup> L'aide à fonds perdus ne peut excéder 50% du coût total du projet. Les coûts externes (notamment études, mandats) et les coûts internes (notamment ressources humaines, matériel) sont pris en compte dans le calcul du coût total du projet.
 
-Montant des aides
+<sup>3</sup> Si une aide est octroyée en complément d'autres subventions cantonales, le montant cumulé des aides cantonales ne pourra excéder 50% du coût total du projet.
 
-1 La somme totale des aides à fonds perdus accordées par le fonds ne peut pas dépasser le solde
+<sup>4</sup> Le montant de l'aide ne peut pas dépasser CHF 100'000.-.
 
-disponible du fonds, engagements y compris.
+<sup>5</sup> Exceptionnellement et dans les cas où l'intérêt du projet le justifie, le Conseil d'Etat peut déroger au taux maximal de subventionnement et au montant maximal de l'aide prévus aux alinéas 2, 3 et 4.
 
-Art. 6
+<sup>6</sup> L'examen de la demande se fonde sur les informations fournies et notamment sur :
 
-Demandeurs
+- a. l'analyse du caractère innovant et la viabilité économique du projet ;
+- b. l'adéquation du projet avec les axes stratégiques de la PADE et les axes de soutien du fonds ;
+- c. l'évaluation du budget nécessaire à l'accomplissement économe et efficace du projet ;
+- d. l'étude du financement prévu, et notamment les subventions, aides et crédits reçus par le demandeur ou en cours d'examen ainsi que l'entité qui les octroie ;
+- e. les objectifs et les retombées économiques pour le Canton de Vaud, notamment en termes de création et de maintien d'emplois.
 
-1 Peuvent déposer des demandes d'aides au titre du fonds les personnes morales suivantes :
+###### Art. 16 Suivi, contrôle et versement
 
-a.
+<sup>1</sup> Le versement de l'aide à fonds perdus s'effectue sur la base d'une demande formelle, accompagnée des pièces justificatives requises figurant dans la décision et après vérification de celles-ci.
 
-les organismes et prestataires de services reconnus au titre de la loi sur l'appui au développement
-économique[D] (LADE), au sens de ses articles 11, 12, 15, 16, 27 et 28 ;
+<sup>2</sup> En vue du suivi, du contrôle et du versement de l'aide octroyée, les pièces justificatives se composent notamment :
 
-b.
+- a. d'informations liées au projet telles que la présentation d'un rapport final indiquant les résultats atteints par rapport aux objectifs fixés ;
+- b. d'informations liées aux coûts du projet telles que le décompte final ou la copie des factures et des preuves de paiement ;
+- c. d'informations liées au respect des charges et conditions de la décision.
 
-les organismes et prestataires de services non reconnus au titre de la LADE ;
+<sup>3</sup> Des acomptes peuvent être versés jusqu'à concurrence de 80% du montant de l'aide à fonds perdu. Les conditions de versement des acomptes sont fixées dans la décision d'octroi.
 
-c.
+## Chapitre III Aide à fonds perdus en faveur de la FIT
 
-les entreprises inscrites au registre du commerce sous la forme d'une SA ou d'une SARL.
+###### Art. 17 Bénéficiaire
 
-2 Le présent règlement ne confère aucun droit à l'octroi d'une aide.
+<sup>1</sup> Une aide à fonds perdus peut être accordée à la Fondation pour l'Innovation Technologique (FIT) pour couvrir des prestations de financement destinées aux start-up et scale-up du Canton de Vaud.
 
-[D] Loi du 12.06.2007 sur l'appui au développement économique (BLV 900.05)
+<sup>2</sup> Les prestations de financement de la FIT peuvent revêtir la forme de prêts.
 
-Art. 7
+###### Art. 18 Dépôt de la demande
 
-Respect des critères de durabilité
+<sup>1</sup> La FIT adresse au service, par écrit et avant le début des prestations, une demande motivée comprenant notamment les informations suivantes :
 
-1 Aux fins de l'analyse du respect des critères de durabilité par le demandeur, le service applique une
+- a. la stratégie pour l'accomplissement des prestations de financement ;
+- b. le descriptif des prestations ;
+- c. les objectifs qualitatifs et quantitatifs visés ;
+- d. le plan d'actions ;
+- e. le budget avec les coûts estimatifs ;
+- f. les coûts estimatifs du projet (budget) et le financement prévu, accompagné, le cas échéant, de la liste des subventions octroyées au demandeur par d'autres entités ou en cours d'examen auprès de ces dernières.
 
-liste de contrôle élaborée conjointement par le service et le Bureau de la durabilité. L'élaboration de
-cette liste s'inscrit dans la démarche standardisée et coordonnée par le Bureau de la durabilité pour
-garantir une mise en œuvre pratique et cohérente des critères de durabilité par les services de l'ACV.
-2 Le demandeur est tenu de fournir au service, sur une base auto-déclarative et en toute bonne foi, tout
+###### Art. 19 Fixation du montant de l'aide et modalités d'application
 
-élément nécessaire à cette analyse.
+<sup>1</sup> L'aide à fonds perdu pour la FIT est forfaitaire. Elle fait l'objet d'une convention pluriannuelle portant sur une période d'au maximum 5 ans.
 
-3 Dans le cas où l'application de la liste de contrôle indique que le respect des critères de durabilité par
+<sup>2</sup> Les modalités de soutien aux prestations de financement de la FIT sont réglées dans une convention signée entre l'Etat de Vaud et la FIT.
 
-le demandeur est insuffisant, le service est en droit de demander des garanties supplémentaires quant
-aux actions mises en place pour tendre vers le respect desdits critères, voire de refuser l'octroi d'une
-aide.
+<sup>3</sup> La convention signée entre l'Etat de Vaud et la FIT prévoit que les prestations de financement de la FIT ne peuvent pas dépasser 50% du coût total des projets soutenus.
 
-Art. 8
+###### Art. 20 Suivi, contrôle et versement
 
-Obligation de renseigner
+<sup>1</sup> Le versement de l'aide s'effectue sur la base d'une demande formelle, accompagnée des documents requis selon la convention, et après vérification de ceux-ci.
 
-1 Le demandeur d'une aide est tenu de fournir à l'autorité d'octroi toute information nécessaire pour le
+<sup>2</sup> En vue du suivi, du contrôle et du versement de l'aide octroyée, la FIT doit transmettre, chaque année, au service les éléments suivants :
 
-traitement de sa demande.
+- a. les objectifs ;
+- b. le plan d'actions ;
+- c. le budget ;
+- d. les comptes audités ;
+- e. le rapport de gestion ;
+- f. les indicateurs de mesure des résultats ;
+- g. les informations liées au respect des charges et conditions de la décision.
 
-3
+<sup>3</sup> Des acomptes peuvent être versés jusqu'à concurrence de 80% du montant de l'aide à fonds perdu. Les conditions de versement des acomptes sont fixées dans la convention.
 
-2 L'obligation de renseigner subsiste tant que l'évaluation des effets et de l'efficacité des mesures n'a
+# Titre III Dispositions finales
 
-pas été réalisée, pour la période durant laquelle il est prévu que les projets soutenus déploient leurs
-effets.
-3 L'article 19 de la loi sur les subventions demeure réservé.
+###### Art. 21 Entrée en vigueur
 
-Titre II
+<sup>1</sup> Le département de l'économie, de l'innovation et du sport est chargé de l'exécution du présent règlement qui entre en vigueur le 1er mai 2021.
 
-Typologie des aides et modalités d'octroi
-
-Chapitre I
-
-Aide à fonds perdus pour le financement de prestations de
-services
-
-Art. 9
-
-Projets éligibles
-
-1 Les projets éligibles au titre du financement de prestations de services sont notamment :
-
-a.
-
-le lancement d'un programme d'accélération ou d'innovation collaborative ;
-
-b.
-
-le développement de réseaux d'experts, coachs ou mentors, notamment en lien avec la transition
-numérique ;
-
-c.
-
-le lancement d'une plateforme d'innovation ou d'une offre d'incubation pour start-up ;
-
-d.
-
-le soutien à l'internationalisation des PME et start-up ;
-
-e.
-
-la veille stratégique et la prospection internationale.
-
-Art. 10
-
-Dépôt de la demande
-
-1 Le demandeur adresse au service, par écrit et avant le début des prestations de service, une demande
-
-motivée comprenant notamment les informations suivantes :
-a.
-
-la stratégie pour l'accomplissement des prestations de service faisant l'objet de la demande ;
-
-b.
-
-le descriptif des prestations ;
-
-c.
-
-les objectifs qualitatifs et quantitatifs visés ;
-
-d.
-
-le plan d'actions ;
-
-e.
-
-le coût estimatif des prestations fournies (budget) et le financement prévu, accompagné, le cas
-échéant, de la liste des subventions octroyées au demandeur par d'autres entités ou en cours
-d'examen auprès de ces dernières.
-
-2 Le service met à la disposition du demandeur, en fonction du type d'aide, des listes indiquant les
-
-documents requis pour l'examen de la demande.
-
-Art. 11
-
-Examen de la demande et fixation de l'aide
-
-1 L'aide à fonds perdus fait l'objet d'une décision annuelle ou d'une convention pluriannuelle portant sur
-
-une période d'au maximum 5 ans.
-
-2 Le montant de l'aide est forfaitaire.
-
-4
-
-3 L'examen de la demande et la fixation du montant de l'aide se fondent sur les informations fournies et
-
-notamment sur :
-a.
-
-l'analyse de la stratégie présentée pour l'accomplissement des prestations de services ;
-
-b.
-
-l'adéquation de l'offre de prestations de services en fonction des axes stratégiques de la PADE et les
-axes de soutien du fonds ;
-
-c.
-
-l'évaluation du budget nécessaire à l'accomplissement économe et efficace des prestations de
-services ;
-
-d.
-
-l'étude du financement prévu, et notamment les subventions, aides et crédits reçus par le demandeur
-ou en cours d'examen ainsi que l'entité qui les octroie ;
-
-e.
-
-les objectifs et retombées économiques pour le Canton de Vaud, notamment en termes de création
-et de maintien d'emplois.
-
-4 Une aide peut être octroyée en complément d'autres subventions cantonales.
-
-Art. 12
-
-Suivi, contrôle et versement
-
-1 Le versement de l'aide à fonds perdus s'effectue sur la base d'une demande formelle, accompagnée
-
-des documents requis figurant dans la décision ou la convention et après vérification de ceux-ci.
-2 En vue du suivi et du contrôle des prestations ainsi que du versement de l'aide octroyée, le
-
-bénéficiaire doit transmettre au service, chaque année, les éléments suivants :
-a.
-
-les objectifs ;
-
-b.
-
-le plan d'actions ;
-
-c.
-
-le budget ;
-
-d.
-
-les comptes audités ;
-
-e.
-
-le rapport de gestion ;
-
-f.
-
-les indicateurs de mesure des résultats ;
-
-g.
-
-les informations liées au respect des charges et conditions de la décision ou de la convention.
-
-3 Des acomptes peuvent être versés jusqu'à concurrence de 80% du montant de l'aide à fonds perdu.
-
-Les conditions de versement des acomptes sont fixées dans la décision ou la convention.
-
-Chapitre II
-Art. 13
-
-Aides à fonds perdus pour le financement de projets
-ponctuels
-
-Projets éligibles
-
-1 Les projets éligibles au titre du financement de projets ponctuels sont notamment :
-
-a.
-
-le lancement d'un programme d'accélération ou d'innovation collaborative ;
-
-b.
-
-le co-financement d'un projet collaboratif et innovant en lien avec la transition numérique ;
-
-5
-
-c.
-
-les actions de promotion (événements, plateformes de promotion, etc.).
-
-Art. 14
-
-Dépôt de la demande
-
-1 Le demandeur adresse au service, par écrit et avant le début du projet, une demande motivée
-
-comprenant notamment les informations suivantes :
-a.
-
-un descriptif du projet ;
-
-b.
-
-les objectifs qualitatifs et quantitatifs visés par celui-ci ;
-
-c.
-
-les indicateurs de mesure des résultats ;
-
-d.
-
-les coûts estimatifs du projet (budget) et le financement prévu, accompagné, le cas échéant, de la
-liste des subventions octroyées au demandeur par d'autres entités ou en cours d'examen auprès de
-celles-ci.
-
-2 Le service met à la disposition du demandeur, en fonction du type d'aide, des listes indiquant les
-
-documents requis pour l'examen de la demande.
-
-Art. 15
-
-Examen de la demande et fixation du montant de l'aide
-
-1 L'aide à fonds perdus est ponctuelle. Elle fait l'objet d'une décision annuelle et peut être renouvelée
-
-sur une période d'au maximum cinq ans.
-
-2 L'aide à fonds perdus ne peut excéder 50% du coût total du projet. Les coûts externes (notamment
-
-études, mandats) et les coûts internes (notamment ressources humaines, matériel) sont pris en
-compte dans le calcul du coût total du projet.
-
-3 Si une aide est octroyée en complément d'autres subventions cantonales, le montant cumulé des
-
-aides cantonales ne pourra excéder 50% du coût total du projet.
-4 Le montant de l'aide ne peut pas dépasser CHF 100'000.-.
-
-5 Exceptionnellement et dans les cas où l'intérêt du projet le justifie, le Conseil d'Etat peut déroger au
-
-taux maximal de subventionnement et au montant maximal de l'aide prévus aux alinéas 2, 3 et 4.
-6 L'examen de la demande se fonde sur les informations fournies et notamment sur :
-
-a.
-
-l'analyse du caractère innovant et la viabilité économique du projet ;
-
-b.
-
-l'adéquation du projet avec les axes stratégiques de la PADE et les axes de soutien du fonds ;
-
-c.
-
-l'évaluation du budget nécessaire à l'accomplissement économe et efficace du projet ;
-
-d.
-
-l'étude du financement prévu, et notamment les subventions, aides et crédits reçus par le demandeur
-ou en cours d'examen ainsi que l'entité qui les octroie ;
-
-e.
-
-les objectifs et les retombées économiques pour le Canton de Vaud, notamment en termes de
-création et de maintien d'emplois.
-
-6
-
-Art. 16
-
-Suivi, contrôle et versement
-
-1 Le versement de l'aide à fonds perdus s'effectue sur la base d'une demande formelle, accompagnée
-
-des pièces justificatives requises figurant dans la décision et après vérification de celles-ci.
-
-2 En vue du suivi, du contrôle et du versement de l'aide octroyée, les pièces justificatives se composent
-
-notamment :
-a.
-
-d'informations liées au projet telles que la présentation d'un rapport final indiquant les résultats
-atteints par rapport aux objectifs fixés ;
-
-b.
-
-d'informations liées aux coûts du projet telles que le décompte final ou la copie des factures et des
-preuves de paiement ;
-
-c.
-
-d'informations liées au respect des charges et conditions de la décision.
-
-3 Des acomptes peuvent être versés jusqu'à concurrence de 80% du montant de l'aide à fonds perdu.
-
-Les conditions de versement des acomptes sont fixées dans la décision d'octroi.
-
-Chapitre III
-Art. 17
-
-Aide à fonds perdus en faveur de la FIT
-
-Bénéficiaire
-
-1 Une aide à fonds perdus peut être accordée à la Fondation pour l'Innovation Technologique (FIT) pour
-
-couvrir des prestations de financement destinées aux start-up et scale-up du Canton de Vaud.
-2 Les prestations de financement de la FIT peuvent revêtir la forme de prêts.
-
-Art. 18
-
-Dépôt de la demande
-
-1 La FIT adresse au service, par écrit et avant le début des prestations, une demande motivée
-
-comprenant notamment les informations suivantes :
-a.
-
-la stratégie pour l'accomplissement des prestations de financement ;
-
-b.
-
-le descriptif des prestations ;
-
-c.
-
-les objectifs qualitatifs et quantitatifs visés ;
-
-d.
-
-le plan d'actions ;
-
-e.
-
-le budget avec les coûts estimatifs ;
-
-f.
-
-les coûts estimatifs du projet (budget) et le financement prévu, accompagné, le cas échéant, de la
-liste des subventions octroyées au demandeur par d'autres entités ou en cours d'examen auprès de
-ces dernières.
-
-Art. 19
-
-Fixation du montant de l'aide et modalités d'application
-
-1 L'aide à fonds perdu pour la FIT est forfaitaire. Elle fait l'objet d'une convention pluriannuelle portant
-
-sur une période d'au maximum 5 ans.
-
-7
-
-2 Les modalités de soutien aux prestations de financement de la FIT sont réglées dans une convention
-
-signée entre l'Etat de Vaud et la FIT.
-
-3 La convention signée entre l'Etat de Vaud et la FIT prévoit que les prestations de financement de la
-
-FIT ne peuvent pas dépasser 50% du coût total des projets soutenus.
-
-Art. 20
-
-Suivi, contrôle et versement
-
-1 Le versement de l'aide s'effectue sur la base d'une demande formelle, accompagnée des documents
-
-requis selon la convention, et après vérification de ceux-ci.
-
-2 En vue du suivi, du contrôle et du versement de l'aide octroyée, la FIT doit transmettre, chaque année,
-
-au service les éléments suivants :
-a.
-
-les objectifs ;
-
-b.
-
-le plan d'actions ;
-
-c.
-
-le budget ;
-
-d.
-
-les comptes audités ;
-
-e.
-
-le rapport de gestion ;
-
-f.
-
-les indicateurs de mesure des résultats ;
-
-g.
-
-les informations liées au respect des charges et conditions de la décision.
-
-3 Des acomptes peuvent être versés jusqu'à concurrence de 80% du montant de l'aide à fonds perdu.
-
-Les conditions de versement des acomptes sont fixées dans la convention.
-
-Titre III
-Art. 21
-
-Dispositions finales
-Entrée en vigueur
-
-1 Le département de l'économie, de l'innovation et du sport est chargé de l'exécution du présent
-
-règlement qui entre en vigueur le 1er mai 2021.
-
-8
+[^1]: Décret accordant au Conseil d'Etat un crédit de CHF 105 millions pour la création de fonds dédiés à l'innovation, à l'immunothérapie oncologique et à l'économie durable (BLV 900.056)
+[^2]: Loi du 22.02.2005 sur les subventions (BLV 610.15)
+[^3]: Voir l'organigramme de l'Etat de Vaud
+[^4]: Loi du 12.06.2007 sur l'appui au développement économique (BLV 900.05)
+[^5]: Historique: Modif. 1 du 03.06.2026 (Modification Al. 1; entrée en vigueur au 03.06.2026)
+[^6]: Historique: Modif. 1 du 03.06.2026 (Modification Al. 1; entrée en vigueur au 03.06.2026)
