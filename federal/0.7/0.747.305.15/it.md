@@ -4,8 +4,8 @@ sr: "0.747.305.15"
 eli: "https://fedlex.data.admin.ch/eli/cc/2009/416"
 title: "Convenzione delle Nazioni Unite del 10 dicembre 1982 sul diritto del mare (con allegati)"
 lang: "it"
-version: "2024-06-13"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/416/20240613/it/xml/fedlex-data-admin-ch-eli-cc-2009-416-20240613-it-xml-2.xml"
+version: "2026-06-03"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2009/416/20260603/it/xml/fedlex-data-admin-ch-eli-cc-2009-416-20260603-it-xml.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Convenzione delle Nazioni Unite<br>sul diritto del mare
 
 Conclusa a Montego Bay il 10 dicembre 1982<br>Approvata dall’Assemblea federale il 19 dicembre 2008[^1]<br>Strumento di ratifica depositato dalla Svizzera il 1° maggio 2009<br>Entrata in vigore per la Svizzera il 31 maggio 2009
 
-(Stato 13 giugno 2024)
+(Stato 3 giugno 2026)
 
 Gli Stati contraenti della presente Convenzione,
 
@@ -4129,7 +4129,7 @@ La Parte XVII si applica *mutatis mutandis* alle organizzazioni internazionali s
 - c) i) una organizzazione internazionale non può denunciare la presente Convenzione conformemente all’articolo 317 se qualcuno dei suoi Stati membri è uno Stato contraente e se essa continua a rispondere ai requisiti specificati nell’articolo 1 del presente allegato;
   - ii) una organizzazione internazionale deve denunciare la presente Convenzione quando nessuno dei suoi Stati membri è Stato contraente o se l’organizzazione internazionale cessa di rispondere alle condizioni previste dall’articolo 1 del presente allegato. La denuncia ha effetto immediatamente.
 
-Campo d’applicazione il 13 giugno 2024
+Campo d’applicazione il 3 giugno 2026
 
 | Stati partecipanti | Ratifica<br>Adesione (A)<br>Dichiarazione di<br>successione (S) |  | Entrata in vigore |  |
 |---|---|---|---|---|
@@ -4158,6 +4158,7 @@ Campo d’applicazione il 13 giugno 2024
 | Brunei | 5 novembre | 1996 | 5 dicembre | 1996 |
 | Bulgaria<sup>* **</sup> | 15 maggio | 1996 | 14 giugno | 1996 |
 | Burkina Faso | 25 gennaio | 2005 | 24 febbraio | 2005 |
+| Cambogia* | 6 febbraio | 2026 | 8 marzo | 2026 |
 | Camerun | 19 novembre | 1985 | 16 novembre | 1994 |
 | Canada<sup>*</sup> | 7 novembre | 2003 | 7 dicembre | 2003 |
 | Capo Verde<sup>*</sup> | 10 agosto | 1987 | 16 novembre | 1994 |
@@ -4210,6 +4211,7 @@ Campo d’applicazione il 13 giugno 2024
 | Islanda<sup>*</sup> | 21 giugno | 1985 | 16 novembre | 1994 |
 | Italia<sup>* **</sup> | 13 gennaio | 1995 | 12 febbraio | 1995 |
 | Kenya<sup>*</sup> | 2 marzo | 1989 | 16 novembre | 1994 |
+| Kirghizistan | 20 settembre | 2025 A | 20 ottobre | 2025 |
 | Kiribati<sup>*</sup> | 24 febbraio | 2003 A | 26 marzo | 2003 |
 | Kuwait | 2 maggio | 1986 | 16 novembre | 1994 |
 | Laos | 5 giugno | 1998 | 5 luglio | 1998 |
@@ -4286,9 +4288,10 @@ Campo d’applicazione il 13 giugno 2024
 | Saint Vincent e Grenadine<sup>*</sup> | 1° ottobre | 1993 | 16 novembre | 1994 |
 | Salomone, Isole | 23 giugno | 1997 | 23 luglio | 1997 |
 | Samoa | 14 agosto | 1995 | 13 settembre | 1995 |
+| San Marino | 19 luglio | 2024 A | 18 agosto | 2024 |
 | Santa Lucia | 27 marzo | 1985 | 16 novembre | 1994 |
 | Sao Tomé e Principe<sup>*</sup> | 3 novembre | 1987 | 16 novembre | 1994 |
-| Seicelle | 16 settembre | 1991 | 16 novembre | 1994 |
+| Seychelles* | 16 settembre | 1991 | 16 novembre | 1994 |
 | Senegal | 25 ottobre | 1984 | 16 novembre | 1994 |
 | Serbia<sup>*</sup> | 12 marzo | 2001 S | 27 aprile | 1992 |
 | Sierra Leone | 12 dicembre | 1994 | 11 gennaio | 1995 |
@@ -4322,7 +4325,7 @@ Campo d’applicazione il 13 giugno 2024
 | Zambia | 7 marzo | 1983 | 16 novembre | 1994 |
 | Zimbabwe | 24 febbraio | 1993 | 16 novembre | 1994 |
 | * Riserve e dichiarazioni. |  |  |  |  |
-| ** Obiezioni.<br>Le riserve, dichiarazioni ed obiezioni, non sono pubblicate nella RU, eccetto quelle della Svizzera. Il testo, in francese e inglese, può essere consultato sul sito Internet dell’Organizzazione delle Nazioni Unite (ONU): http://treaties.un.org oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna. |  |  |  |  |
+| ** Obiezioni.<br>Le riserve, dichiarazioni ed obiezioni, non sono pubblicate nella RU, eccetto quelle della Svizzera. Il testo, in francese e inglese, può essere consultato sul sito Internet dell’Organizzazione delle Nazioni Unite (ONU): https://treaties.un.org/ oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna. |  |  |  |  |
 
 Riserve e dichiarazioni
 
