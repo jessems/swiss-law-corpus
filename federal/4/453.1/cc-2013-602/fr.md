@@ -4,8 +4,8 @@ sr: "453.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2013/602"
 title: "Ordonnance du DFI du 4 septembre 2013 sur le contrôle de la circulation des espèces de faune et de flore protégées (Ordonnance sur les contrôles CITES)"
 lang: "fr"
-version: "2026-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/602/20260501/fr/xml/fedlex-data-admin-ch-eli-cc-2013-602-20260501-fr-xml-6.xml"
+version: "2026-06-03"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/602/20260603/fr/xml/fedlex-data-admin-ch-eli-cc-2013-602-20260603-fr-xml.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordonnance du DFI<br>sur le contrôle de la circulation des espèces de faune et
 
 (Ordonnance sur les contrôles CITES)
 
-du 4 septembre 2013 (État le 1<sup>er</sup> mai 2026)
+du 4 septembre 2013 (État le 3 juin 2026)
 
 Le Département fédéral de l’intérieur (DFI),
 

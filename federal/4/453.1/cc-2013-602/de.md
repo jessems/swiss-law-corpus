@@ -4,8 +4,8 @@ sr: "453.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2013/602"
 title: "Verordnung des EDI vom 4. September 2013 über die Kontrolle des Verkehrs mit Tieren und Pflanzen geschützter Arten (CITES-Kontrollverordnung)"
 lang: "de"
-version: "2026-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/602/20260501/de/xml/fedlex-data-admin-ch-eli-cc-2013-602-20260501-de-xml-6.xml"
+version: "2026-06-03"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2013/602/20260603/de/xml/fedlex-data-admin-ch-eli-cc-2013-602-20260603-de-xml.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Verordnung des EDI<br>über die Kontrolle des Verkehrs mit Tieren und Pflanzen g
 
 (CITES-Kontrollverordnung)
 
-vom 4. September 2013 (Stand am 1. Mai 2026)
+vom 4. September 2013 (Stand am 3. Juni 2026)
 
 Das Eidgenössische Departement des Innern (EDI),
 
