@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2025/471"
 title: "Ordinanza dell’USAV del 17 luglio 2025 che istituisce misure in relazione alla dermatite nodulare contagiosa (Lumpy skin disease)"
 lang: "it"
-version: "2026-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2025/471/20260501/it/xml/fedlex-data-admin-ch-eli-cc-2025-471-20260501-it-xml.xml"
+version: "2026-06-05"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2025/471/20260605/it/xml/fedlex-data-admin-ch-eli-cc-2025-471-20260605-it-xml.xml"
 format: "akn"
 ---
 
@@ -12,7 +12,7 @@ format: "akn"
 
 Ordinanza dell’USAV <br>che istituisce misure in relazione alla dermatite nodulare contagiosa (Lumpy skin disease)
 
-del 17 luglio 2025 (Stato 1° maggio 2026)
+del 17 luglio 2025 (Stato 5 giugno 2026)
 
 L’Ufficio federale della sicurezza alimentare e di veterinaria (USAV),
 
@@ -152,50 +152,46 @@ I dati sono registrati in ASAN. La registrazione è effettuata:
 
 # Sezione 5: Disposizioni speciali per le zone di vaccinazione
 
-###### Art. 17 Movimenti di animali dalla zona di vaccinazione
+###### Art. 17[^15] Movimenti di animali dalla zona di vaccinazione e al suo interno
 
 <sup>1</sup>
 
-Gli animali vivi delle specie ricettive possono essere trasferiti dalla zona di vaccinazione se:
+Gli animali vivi delle specie ricettive possono essere trasferiti dalla zona di vaccinazione e al suo interno se:
 
-- a.[^15] sono stati vaccinati almeno 28 giorni prima;
-- b. tutti gli altri animali dello stesso effettivo sono stati vaccinati almeno 28 giorni prima;
-- c. tutti gli altri animali dello stesso effettivo sono stati sottoposti a un esame clinico e, se necessario, a un esame di laboratorio con esito negativo; e
-- d.[^16] gli animali sono stati tenuti nell’azienda di origine dalla nascita o per un periodo ininterrotto di almeno 28 giorni prima della data del trasferimento;
-- e.[^17] …
+- a. tutti gli altri animali delle specie ricettive tenuti nell’azienda di origine sono stati sottoposti a un esame clinico; e
+- b. gli animali da trasferire sono stati vaccinati almeno 28 giorni prima.
 
-<sup>2</sup> Il capoverso 1 non si applica agli animali trasportati direttamente per la macellazione previa autorizzazione del veterinario cantonale.
+<sup>2</sup> Se nella zona di vaccinazione è stata completata la vaccinazione di tutti gli animali delle specie ricettive conformemente al piano di vaccinazione, in deroga al capoverso 1 lettera b possono essere trasferiti anche animali non immunizzati, a condizione che siano risultati negativi al virus o agli anticorpi.
 
-###### Art. 18 Movimenti di animali all’interno della zona di vaccinazione
+<sup>3</sup> I vitelli delle specie ricettive possono essere trasferiti dalla zona di vaccinazione e al suo interno dopo un esame clinico, se si trovano nel periodo di immunità dovuta agli anticorpi di origine materna.
 
-All’interno della zona di vaccinazione e tra le zone di vaccinazione gli animali vivi delle specie ricettive possono essere trasferiti se:
+<sup>4</sup> Con l’autorizzazione del veterinario cantonale, gli animali possono essere trasportati direttamente per la macellazione anche qualora non soddisfino le condizioni previste dai capoversi 1–3.
 
-- a. sono stati vaccinati almeno 28 giorni prima; e
-- b. tutti gli altri animali dello stesso effettivo sono stati vaccinati almeno 28 giorni prima.
+###### Art. 18[^16]
 
-###### Art. 19 Invio di seme, ovuli ed embrioni
+###### Art. 19[^17] Invio di seme, ovuli ed embrioni
 
-<sup>1</sup> Il seme, gli ovuli e gli embrioni provenienti dalla zona di vaccinazione possono essere inviati solo all’interno delle zone di vaccinazione.
+Il seme, gli ovuli e gli embrioni possono essere inviati dalla zona di vaccinazione se gli animali donatori non presentano sintomi clinici 28 giorni prima della data del prelievo e per tutto il periodo del prelievo. Gli animali donatori devono inoltre soddisfare una delle seguenti condizioni:
 
-<sup>2</sup> È vietata l’esportazione nella zona di vaccinazione di un altro Paese.
+- a. sono stati vaccinati almeno 28 giorni prima della data di invio e si trovano ancora nel periodo di immunità alla data di invio;
+- b.
+  sono risultati negativi ai test sierologici sugli anticorpi effettuati su campioni di sangue come segue:
+  - 1. per l’invio del seme: il primo giorno del prelievo e almeno 28 giorni dopo il periodo del prelievo,
+  - 2. per l’invio di embrioni e ovuli: il giorno del prelievo.
 
-###### Art. 20 Invio di sottoprodotti di origine animale, colostro, latte e prodotti a base di latte
+###### Art. 20[^18] Invio di pelli e pelame
 
-<sup>1</sup> I sottoprodotti di origine animale non trasformati possono essere inviati all’interno della Svizzera a stabilimenti designati dal veterinario cantonale, a condizione che siano inviati sotto la vigilanza ufficiale delle autorità competenti per essere trasformati o eliminati in un impianto autorizzato in conformità all’allegato 1*b* OSOAn[^18]. Sono esclusi le pelli e il pelame non lavorati.
+<sup>1</sup> Le pelli e il pelame non lavorati possono essere trasportati al di fuori della zona di vaccinazione se sono sottoposti a un trattamento termico in un contenitore sigillato ermeticamente in modo tale da raggiungere un valore F0 minimo pari a 3.
 
-<sup>2</sup> Le pelli e il pelame non lavorati possono essere trasferiti soltanto in uno stabilimento nella zona di vaccinazione, a condizione che siano inviati sotto la vigilanza ufficiale delle autorità competenti per essere trasformati o eliminati in un impianto autorizzato in conformità all’allegato 1*b* OSOAn.
+<sup>2</sup> Le restrizioni di cui al capoverso 1 non si applicano alle pelli e al pelame di un animale che soddisfa le condizioni di cui all’articolo 17 capoversi 1–3.
 
-<sup>3</sup> Il colostro, il latte o i prodotti a base di latte utilizzati come sottoprodotti di origine animale possono essere trasportati fuori dalla zona di vaccinazione dopo la pastorizzazione.
+###### Art. 21[^19] Requisiti dei veicoli
 
-<sup>4</sup> Le restrizioni di cui ai capoversi 1–3 non si applicano ai sottoprodotti di origine animale di un animale che soddisfa le condizioni di cui all’articolo 17 capoverso 1.[^19]
+<sup>1</sup> I veicoli utilizzati per il trasporto di animali delle specie ricettive devono essere a tenuta stagna e devono essere puliti, disinfettati e trattati con un insetticida sia prima sia dopo ogni trasporto.
 
-###### Art. 21 Requisiti dei veicoli
+<sup>2</sup> Per il trasporto di animali delle specie ricettive direttamente a un macello e per qualsiasi trasporto di pelli e pelame di tali animali è sufficiente effettuare la pulizia dopo il trasporto.
 
-<sup>1</sup> I veicoli utilizzati per il trasporto di animali delle specie ricettive o dei sottoprodotti di origine animale di tali animali devono essere a tenuta stagna e devono essere puliti, disinfettati e trattati con un insetticida sia prima sia dopo ogni trasporto.
-
-<sup>2</sup> Per il trasporto di animali di specie ricettive direttamente a un macello o per qualsiasi trasporto di sottoprodotti di tali animali è sufficiente effettuare la pulizia dopo il trasporto.[^20]
-
-###### Art. 21a[^21] Misure di sorveglianza
+###### Art. 21a[^20] Misure di sorveglianza
 
 Il veterinario cantonale ordina nelle zone di vaccinazione le analisi necessarie per sorvegliare gli effettivi delle specie ricettive.
 
@@ -207,9 +203,9 @@ Il veterinario cantonale ordina nelle zone di vaccinazione le analisi necessarie
 
 <sup>2</sup> Ha effetto sino al 31 dicembre 2025.
 
-<sup>3</sup> La durata di validità della presente ordinanza è prorogata sino al 16 maggio 2026.[^22]
+<sup>3</sup> La durata di validità della presente ordinanza è prorogata sino al 16 maggio 2026.[^21]
 
-<sup>4</sup> La durata di validità della presente ordinanza è prorogata sino al 28 febbraio 2027.[^23]
+<sup>4</sup> La durata di validità della presente ordinanza è prorogata sino al 28 febbraio 2027.[^22]
 
 Allegato 1
 
@@ -256,12 +252,11 @@ Sono zone di vaccinazione:
 [^12]: Nuovo testo giusta la cifra I dall’O dell’USAV dell’11 mar. 2026, in vigore dal 13 mar. 2026 (RU 2026 116).
 [^13]: Nuovo testo giusta la cifra I dall’O dell’USAV dell’11 mar. 2026, in vigore dal 13 mar. 2026 (RU 2026 116).
 [^14]: RS 812.212.1
-[^15]: Correzione del 18 ago. 2025, concerne soltanto il testo francese (RU 2025 512).
-[^16]: Nuovo testo giusta la cifra I dell’O dell’USAV del 22 ott. 2025, in vigore dal 24 ott. 2025 (RU 2025 637).
-[^17]: Abrogata dalla cifra I dall’O dell’USAV dell’11 mar. 2026, con effetto dal 1° mag. 2026 (RU 2026 116).
-[^18]: RS 916.441.22
-[^19]: Introdotto dalla cifra I dell’O dell’USAV del 22 ott. 2025, in vigore dal 24 ott. 2025 (RU 2025 637).
+[^15]: Nuovo testo giusta la cifra I dall’O dell’USAV del 3 giu. 2026, in vigore dal 5 giu. 2026 (RU 2026 279).
+[^16]: Abrogato dalla cifra I dall’O dell’USAV del 3 giu. 2026, con effetto dal 5 giu. 2026 (RU 2026 279).
+[^17]: Nuovo testo giusta la cifra I dall’O dell’USAV del 3 giu. 2026, in vigore dal 5 giu. 2026 (RU 2026 279).
+[^18]: Nuovo testo giusta la cifra I dall’O dell’USAV del 3 giu. 2026, in vigore dal 5 giu. 2026 (RU 2026 279).
+[^19]: Nuovo testo giusta la cifra I dall’O dell’USAV del 3 giu. 2026, in vigore dal 5 giu. 2026 (RU 2026 279).
 [^20]: Introdotto dalla cifra I dell’O dell’USAV del 22 ott. 2025, in vigore dal 24 ott. 2025 (RU 2025 637).
 [^21]: Introdotto dalla cifra I dell’O dell’USAV del 22 ott. 2025, in vigore dal 24 ott. 2025 (RU 2025 637).
-[^22]: Introdotto dalla cifra I dell’O dell’USAV del 22 ott. 2025, in vigore dal 24 ott. 2025 (RU 2025 637).
-[^23]: Introdotto dalla cifra I dall’O dell’USAV dell’11 mar. 2026, in vigore dal 13 mar. 2026 (RU 2026 116).
+[^22]: Introdotto dalla cifra I dall’O dell’USAV dell’11 mar. 2026, in vigore dal 13 mar. 2026 (RU 2026 116).

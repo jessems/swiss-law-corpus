@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2025/471"
 title: "Verordnung des BLV vom 17. Juli 2025 über Massnahmen im Zusammenhang mit der Dermatitis nodularis (Lumpy Skin Disease)​"
 lang: "de"
-version: "2026-05-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2025/471/20260501/de/xml/fedlex-data-admin-ch-eli-cc-2025-471-20260501-de-xml.xml"
+version: "2026-06-05"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2025/471/20260605/de/xml/fedlex-data-admin-ch-eli-cc-2025-471-20260605-de-xml.xml"
 format: "akn"
 ---
 
@@ -12,7 +12,7 @@ format: "akn"
 
 Verordnung des BLV <br>über Massnahmen im Zusammenhang mit der Dermatitis nodularis (Lumpy Skin Disease)
 
-vom 17. Juli 2025 (Stand am 1. Mai 2026)
+vom 17. Juli 2025 (Stand am 5. Juni 2026)
 
 Das Bundesamt für Lebensmittelsicherheit und Veterinärwesen (BLV),
 
@@ -152,50 +152,46 @@ Die Daten werden im ASAN registriert. Die Eingabe erfolgt durch:
 
 # 5. Abschnitt: Sonderbestimmungen für die Impfzonen
 
-###### Art. 17 Tierverkehr aus der Impfzone
+###### Art. 17[^15] Tierverkehr aus und innerhalb der Impfzone
 
 <sup>1</sup>
 
-Aus der Impfzone dürfen lebende Tiere empfänglicher Arten verstellt werden, wenn:
+Lebende Tiere empfänglicher Arten dürfen aus und innerhalb der Impfzone verstellt werden, wenn:
 
-- a.[^15] sie mindestens 28 Tage zuvor geimpft wurden;
-- b. alle anderen Tiere des gleichen Bestandes mindestens 28 Tage zuvor geimpft wurden;
-- c. alle anderen Tiere des gleichen Bestandes einer klinischen und nötigenfalls einer Laboruntersuchung mit negativem Ergebnis unterzogen wurden; und
-- d.[^16] die Tiere seit ihrer Geburt oder während eines ununterbrochenen Zeitraumes von mindestens 28 Tagen vor dem Verstelldatum in ihrem Ursprungsbetrieb gehalten wurden;
-- e.[^17] …
+- a. eine klinische Untersuchung aller im Herkunftsbetrieb gehaltenen Tiere empfänglicher Arten durchgeführt wurde; und
+- b. sie mindestens 28 Tage zuvor geimpft wurden.
 
-<sup>2</sup> Von Absatz 1 ausgenommen sind Tiere, die nach der Genehmigung der Kantonstierärztin oder des Kantonstierarztes direkt zur Schlachtung verbracht werden.
+<sup>2</sup> Ist in der Impfzone die Impfung aller Tiere empfänglicher Arten gemäss dem Impfplan abgeschlossen, so dürfen abweichend von Absatz 1 Buchstabe b auch nicht immunisierte Tiere verstellt werden, wenn sie negativ auf das Virus oder auf Antikörper getestet wurden.
 
-###### Art. 18 Tierverkehr innerhalb der Impfzone
+<sup>3</sup> Kälber empfänglicher Arten dürfen nach einer klinischen Untersuchung aus und innerhalb der Impfzone verstellt werden, wenn sie sich im Zeitraum der Immunität durch maternale Antikörper befinden.
 
-Innerhalb der Impfzone und zwischen Impfzonen dürfen lebende Tiere empfänglicher Arten verstellt werden, wenn:
+<sup>4</sup> Liegt eine Genehmigung der Kantonstierärztin oder des Kantonstierarztes vor, so dürfen Tiere direkt zur Schlachtung verbracht werden, auch wenn sie die Voraussetzungen nach den Absätzen 1–3 nicht erfüllen.
 
-- a. sie mindestens 28 Tage zuvor geimpft wurden; und
-- b. alle anderen Tiere des gleichen Bestandes mindestens 28 Tage zuvor geimpft wurden.
+###### Art. 18[^16]
 
-###### Art. 19 Versand von Samen, Eizellen und Embryonen
+###### Art. 19[^17] Versand von Samen, Eizellen und Embryonen
 
-<sup>1</sup> Samen, Eizellen und Embryonen aus der Impfzone dürfen nur innerhalb der Impfzonen versandt werden.
+Samen, Eizellen und Embryonen dürfen aus der Impfzone versendet werden, wenn die Spendertiere 28 Tage vor dem Datum der Entnahme sowie während des gesamten Entnahmezeitraums keine klinischen Symptome aufweisen. Die Spendertiere müssen zudem eine der folgenden Voraussetzungen erfüllen:
 
-<sup>2</sup> Die Ausfuhr in die Impfzone eines anderen Landes ist verboten.
+- a. Sie wurden mindestens 28 Tage vor dem Versanddatum geimpft und befinden sich am Versanddatum noch im Zeitraum der Immunität.
+- b.
+  Sie wurden wie folgt anhand von Blutproben serologisch negativ auf Antikörper getestet:
+  - 1. für den Versand von Samen: am ersten Tag der Entnahme und mindestens 28 Tage nach dem Entnahmezeitraum;
+  - 2. für den Versand von Embryonen und Eizellen: am Tag der Entnahme.
 
-###### Art. 20 Versand von tierischen Nebenprodukten, Kolostrum, Milch und Milcherzeugnissen
+###### Art. 20[^18] Versand von Häuten und Fellen
 
-<sup>1</sup> Unverarbeitete tierische Nebenprodukte dürfen innerhalb der Schweiz an von der Kantonstierärztin oder vom Kantonstierarzt genannte Betriebe versendet werden, sofern sie unter der amtlichen Aufsicht der zuständigen Behörden für eine Verarbeitung oder Beseitigung in einer bewilligten Anlage nach Anhang 1*b* VTNP[^18] versendet werden. Ausgenommen sind unverarbeitete Häute und Felle.
+<sup>1</sup> Unverarbeitete Häute und Felle dürfen aus der Impfzone verbracht werden, wenn sie einer Hitzebehandlung in einem luftdicht verschlossenen Behälter unterzogen werden, wobei ein F0-Wert von mindestens 3 erreicht wird.
 
-<sup>2</sup> Unverarbeitete Häute und Felle dürfen nur in einen Betrieb in der Impfzone verbracht werden, sofern sie unter der amtlichen Aufsicht der zuständigen Behörden zur Verarbeitung oder Beseitigung an eine bewilligte Anlage nach Anhang 1*b* VTNP versendet werden.
+<sup>2</sup> Die Einschränkungen nach Absatz 1 finden keine Anwendung auf die Häute und Felle eines Tieres, bei dem die Voraussetzungen von Artikel 17 Absätze 1–3 erfüllt sind.
 
-<sup>3</sup> Kolostrum, Milch oder Milcherzeugnisse, die als tierische Nebenprodukte verwendet werden, dürfen nach der Pasteurisation aus der Impfzone heraus transportiert werden.
+###### Art. 21[^19] Anforderungen an die Fahrzeuge
 
-<sup>4</sup> Die Einschränkungen nach den Absätzen 1–3 finden keine Anwendung auf die tierischen Nebenprodukte eines Tieres, bei dem die Bedingungen von Artikel 17 Absatz 1 erfüllt sind.[^19]
+<sup>1</sup> Fahrzeuge, die für den Transport von Tieren empfänglicher Arten verwendet werden, müssen dicht sein und sowohl vor als auch nach jeder Fahrt gereinigt, desinfiziert und mit einem Insektenbekämpfungsmittel behandelt werden.
 
-###### Art. 21 Anforderungen an die Fahrzeuge
+<sup>2</sup> Beim Transport von Tieren empfänglicher Arten direkt zu einem Schlachthof oder bei jeglichem Transport von Häuten und Fellen solcher Tiere genügt die Reinigung nach dem Transport.
 
-<sup>1</sup> Fahrzeuge, die für den Transport von Tieren empfänglicher Arten oder von tierischen Nebenprodukten solcher Tiere verwendet werden, müssen dicht sein und sowohl vor als auch nach jeder Fahrt gereinigt, desinfiziert und mit einem Insektenbekämpfungsmittel behandelt werden.
-
-<sup>2</sup> Beim Transport von Tieren empfänglicher Arten direkt zu einem Schlachthof oder bei jeglichem Transport von tierischen Nebenprodukten solcher Tiere genügt die Reinigung nach dem Transport.[^20]
-
-###### Art. 21a[^21] Überwachungsmassnahmen
+###### Art. 21a[^20] Überwachungsmassnahmen
 
 Die Kantonstierärztin oder der Kantonstierarzt ordnet in den Impfzonen für die Bestände mit Tieren empfänglicher Arten die für die Überwachung nötigen Untersuchungen an.
 
@@ -207,9 +203,9 @@ Die Kantonstierärztin oder der Kantonstierarzt ordnet in den Impfzonen für die
 
 <sup>2</sup> Sie gilt bis zum 31. Dezember 2025.
 
-<sup>3</sup> Die Geltungsdauer dieser Verordnung wird bis zum 16. Mai 2026 verlängert.[^22]
+<sup>3</sup> Die Geltungsdauer dieser Verordnung wird bis zum 16. Mai 2026 verlängert.[^21]
 
-<sup>4</sup> Die Geltungsdauer dieser Verordnung wird bis zum 28. Februar 2027 verlängert.[^23]
+<sup>4</sup> Die Geltungsdauer dieser Verordnung wird bis zum 28. Februar 2027 verlängert.[^22]
 
 Anhang 1
 
@@ -256,12 +252,11 @@ Als Impfzonen gelten:
 [^12]: Fassung gemäss Ziff. I der V des BLV vom 11. März 2026, in Kraft seit 13. März 2026 (AS 2026 116).
 [^13]: Fassung gemäss Ziff. I der V des BLV vom 11. März 2026, in Kraft seit 13. März 2026 (AS 2026 116).
 [^14]: SR 812.212.1
-[^15]: Die Berichtigung vom 18. Aug. 2025 betrifft nur den französischen Text (AS 2025 512).
-[^16]: Fassung gemäss Ziff. I der V des BLV vom 22. Okt. 2025, in Kraft seit 24. Okt. 2025 (AS 2025 637).
-[^17]: Aufgehoben durch Ziff. I der V des BLV vom 11. März 2026, mit Wirkung seit 1. Mai 2026 (AS 2026 116).
-[^18]: SR 916.441.22
-[^19]: Eingefügt durch Ziff. I der V des BLV vom 22. Okt. 2025, in Kraft seit 24. Okt. 2025 (AS 2025 637).
+[^15]: Fassung gemäss Ziff. I der V des BLV vom 3. Juni 2026, in Kraft seit vom 5. Juni 2026 (AS 2026 279).
+[^16]: Aufgehoben durch Ziff. I der V des BLV vom 3. Juni 2026, mit Wirkung seit vom 5. Juni 2026 (AS 2026 279).
+[^17]: Fassung gemäss Ziff. I der V des BLV vom 3. Juni 2026, in Kraft seit vom 5. Juni 2026 (AS 2026 279).
+[^18]: Fassung gemäss Ziff. I der V des BLV vom 3. Juni 2026, in Kraft seit vom 5. Juni 2026 (AS 2026 279).
+[^19]: Fassung gemäss Ziff. I der V des BLV vom 3. Juni 2026, in Kraft seit vom 5. Juni 2026 (AS 2026 279).
 [^20]: Eingefügt durch Ziff. I der V des BLV vom 22. Okt. 2025, in Kraft seit 24. Okt. 2025 (AS 2025 637).
 [^21]: Eingefügt durch Ziff. I der V des BLV vom 22. Okt. 2025, in Kraft seit 24. Okt. 2025 (AS 2025 637).
-[^22]: Eingefügt durch Ziff. I der V des BLV vom 22. Okt. 2025, in Kraft seit 24. Okt. 2025 (AS 2025 637).
-[^23]: Eingefügt durch Ziff. I der V des BLV vom 11. März 2026, in Kraft seit 13. März 2026 (AS 2026 116).
+[^22]: Eingefügt durch Ziff. I der V des BLV vom 11. März 2026, in Kraft seit 13. März 2026 (AS 2026 116).
