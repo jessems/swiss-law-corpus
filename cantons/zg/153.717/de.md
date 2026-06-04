@@ -3,8 +3,8 @@ jurisdiction: "ZG"
 number: "153.717"
 title: "Verfügung über die Delegation von Entscheidungsbefugnissen der Direktion des Innern in sozialen und gesellschaftlichen Bereichen an das Kantonale Sozialamt"
 lang: "de"
-version: "2025-04-11"
-source: "https://bgs.zg.ch/api/de/texts_of_law/153.717/versions/2687/show_as_json"
+version: "2026-06-05"
+source: "https://bgs.zg.ch/api/de/texts_of_law/153.717/versions/3032/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/21308"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verfügung über die Delegation von Entscheidungsbefugnissen der Direktion des Innern in sozialen und gesellschaftlichen Bereichen an das Kantonale Sozialamt \*
 
-Vom 27. Juni 2011 (Stand 11. April 2025)
+Vom 27. Juni 2011 (Stand 5. Juni 2026)
 
 Die Direktion des Innern des Kantons Zug,
 
@@ -46,6 +46,10 @@ verfügt:
 
 ###### Ziff. 4 \* …
 
+###### Ziff. 5 \*
+
+<sup>1</sup> Die Befugnis zur Gesuchprüfung, zum Erlass von Verfügungen und dem Auszahlen der Kantonspauschale gemäss § 4c Abs. 1 KiBeV[^7] sowie damit verbundene Aufgaben und Kompetenzen werden der Abteilung Gesellschaft des Kantonalen Sozialamts übertragen.
+
 GS 31, 215
 
 # Änderungstabelle - Nach Beschluss
@@ -71,6 +75,7 @@ GS 31, 215
 | 08.04.2025 | 11.04.2025 | Ingress | geändert | GS 2025/013 |
 | 08.04.2025 | 11.04.2025 | Ziff. 3a | eingefügt | GS 2025/013 |
 | 08.04.2025 | 11.04.2025 | Ziff. 4 | aufgehoben | GS 2025/013 |
+| 26.05.2026 | 05.06.2026 | Ziff. 5 | eingefügt | GS 2026/026 |
 
 # Änderungstabelle - Nach Artikel
 
@@ -95,6 +100,7 @@ GS 31, 215
 | Ziff. 3a | 08.04.2025 | 11.04.2025 | eingefügt | GS 2025/013 |
 | Ziff. 4 | 06.06.2014 | 06.06.2014 | eingefügt | GS 2014/038 |
 | Ziff. 4 | 08.04.2025 | 11.04.2025 | aufgehoben | GS 2025/013 |
+| Ziff. 5 | 26.05.2026 | 05.06.2026 | eingefügt | GS 2026/026 |
 
 [^1]: BGS 153.1
 [^2]: BGS 153.3
@@ -102,3 +108,4 @@ GS 31, 215
 [^4]: BGS 861.5
 [^5]: BGS 153.3
 [^6]: BGS 861.5
+[^7]: BGS 213.42
