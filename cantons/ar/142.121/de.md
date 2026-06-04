@@ -3,8 +3,8 @@ jurisdiction: "AR"
 number: "142.121"
 title: "Verordnung zum Regierungs- und Verwaltungsorganisationsgesetz"
 lang: "de"
-version: "2026-06-01"
-source: "https://www.lexfind.ch/tolv/260442/de"
+version: "2026-06-05"
+source: "https://www.lexfind.ch/tolv/260575/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/2437"
 format: "pdf"
 ---
@@ -15,7 +15,7 @@ Verordnung
 zum Regierungs- und
 Verwaltungsorganisationsgesetz
 (Organisationsverordnung, OrV)
-vom 31. Mai 2005 (Stand 1. Juni 2026)
+vom 31. Mai 2005 (Stand 5. Juni 2026)
 
 Der Regierungsrat von Appenzell Ausserrhoden,
 gestützt auf das Regierungs- und Verwaltungsorganisationsgesetz vom
@@ -2008,6 +2008,7 @@ Beschluss
 01.04.2025
 09.12.2025
 05.05.2026
+02.06.2026
 
 Inkrafttreten
 01.01.2016
@@ -2042,6 +2043,7 @@ Inkrafttreten
 01.05.2025
 01.01.2026
 01.06.2026
+05.06.2026
 
 Element
 Art. 45 Abs. 1, f)
@@ -2076,6 +2078,7 @@ Anhang 1
 Anhang 1
 Anhang 1
 Art. 42b
+Anhang 1
 
 Änderung
 eingefügt
@@ -2110,6 +2113,7 @@ Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 eingefügt
+Inhalt geändert
 
 142.121
 Lf. Nr. / Abl.
@@ -2145,6 +2149,7 @@ Lf. Nr. / Abl.
 1524 / 04.04.2025
 1536 / 12.12.2025
 1539 / 08.05.2026
+1541 / 05.06.2026
 
 23
 
@@ -3012,6 +3017,7 @@ Anhang 1
 Anhang 1
 Anhang 1
 Anhang 1
+Anhang 1
 
 Beschluss
 15.12.2015
@@ -3046,6 +3052,7 @@ Beschluss
 18.03.2025
 01.04.2025
 09.12.2025
+02.06.2026
 
 Inkrafttreten
 01.01.2016
@@ -3080,6 +3087,7 @@ Inkrafttreten
 01.04.2025
 01.05.2025
 01.01.2026
+05.06.2026
 
 Änderung
 geändert
@@ -3098,6 +3106,7 @@ eingefügt
 geändert
 eingefügt
 eingefügt
+Inhalt geändert
 Inhalt geändert
 Inhalt geändert
 Inhalt geändert
@@ -3149,6 +3158,7 @@ Lf. Nr. / Abl.
 1521 / 21.03.2025
 1524 / 04.04.2025
 1536 / 12.12.2025
+1541 / 05.06.2026
 
 27
 
@@ -3164,30 +3174,28 @@ Aufgaben
 1 Kantonskanzlei (KK)
 1000 Kanzleidienste (KD)
 
+1001 Passbüro (PB)
+1002 Dienstleistungs- und Materialzentrale (DMZ)
+1100 Rechtsdienst (RD)
+1200 Kommunikationsdienst (KomD)
+
 Sekretariat Regierungsrat; politische Planung; Regierungsprogramm;
 Verbindung und Koordination zwischen Regierungsrat und Kantonsrat;
 Koordination der Aussenbeziehungen; Amtliche Publikationen; Wahlen
 und Abstimmungen; Weibeldienst für Regierungsrat
-
-1001 Passbüro (PB)
-
 Ausweisschriften; Beglaubigungen
-
-1002 Dienstleistungs- und Materialzentrale (DMZ)
-
-Empfangs-, Telefonvermittlungs- und Postdienst;
-Betrieb einer Druckzentrale; Büromaterialverwaltung
-
-1100 Rechtsdienst (RD)
-1200 Kommunikationsdienst (KomD)
-1300 Staatsarchiv (StAAR)
-1400 Parlamentsdienst (PD)
-
+Empfangs-, Telefonvermittlungs- und Postdienst; Betrieb einer Druckzentrale; Büromaterialverwaltung
 Rechtsberatung von Regierungsrat und Kantonsrat; begleitende
 Rechtsetzung; Beschwerde- und Rekursverfahren
 interne und externe Kommunikation; Sicherstellung eines einheitlichen
 Gesamtauftritts (CD/CI, Internet); Radio- und Fernsehwesen
+
+1300 Staatsarchiv (StAAR)
+
 Vollzug der Archivgesetzgebung
+
+1400 Parlamentsdienst (PD)
+
 Vorbereitung der Ratssitzungen; Aktuariate des Büros und der Kommissionen; Protokollführung im Rat; Information und Dokumentation
 des Rates und seiner Organe
 
@@ -3198,13 +3206,16 @@ Anhang zur Organisationsverordnung
 2 Departement Finanzen (DF)
 2000 Departementssekretariat (DS DF)
 
-Koordination und Einkauf der Informatik für die kantonale Verwaltung;
-Sicherstellung des Internen Kontrollsystems; Verwaltung des Lotteriefonds; Zoll und Münzwesen; Finanzmarkt; Koordinationsstelle
-eGovernment
+Sicherstellung des Internen Kontrollsystems; Verwaltung des Lotteriefonds; Zoll und Münzwesen; Finanzmarkt; Aktuariat der Informatikstrategie-Kommission
 
 2050 Grundstückschätzungsbehörde (GSB)
 
 Grundstückschätzungen für den Kanton und für Dritte
+
+2060 Kompetenzzentrum Digitale Transformation (KoDiT)
+
+Koordination digitale Transformation; Koordination und Einkauf der
+Informatik; Koordinationsstelle eGovernment
 
 2100 Amt für Finanzen (AfF)
 
@@ -3227,16 +3238,18 @@ Gemeinden; Gerichtskasse
 
 2200 Kantonale Steuerverwaltung (KSTV)
 2201 Abteilung Veranlagung USE und NE
-2202 Abteilung Veranlagung SE und JP
 
 Vollzug des Steuerrechts von Bund und Kanton
 Veranlagung unselbständiger und nichterwerbstätiger Personen;
 Quellensteuern; Abrechnung der Verrechnungssteuer
-Veranlagung von Selbständigerwerbenden und juristischen Personen
 
 Anhang zur Organisationsverordnung
 
 142.121
+
+2202 Abteilung Veranlagung SE und JP
+
+Veranlagung von Selbständigerwerbenden und juristischen Personen
 
 2203 Abteilung Administration und Finanzen
 
@@ -3249,8 +3262,8 @@ Gemeinden bzgl. Erbschafts- und Schenkungssteuern
 
 2300 Personalamt (PA)
 
-Vollzug des Personalrechts; Lehrlingswesen der kantonalen Verwaltung;
-Verwaltung der Personenversicherungen; Arbeitssicherheit in der kantonalen Verwaltung
+Vollzug des Personalrechts; Lehrlingswesen der kantonalen Verwaltung; Verwaltung der Personenversicherungen; Arbeitssicherheit in
+der kantonalen Verwaltung
 
 2400 Amt für Immobilien (AfIM)
 
@@ -3258,49 +3271,51 @@ Immobilienmanagement; Wohnbau und Eigentumsförderung des Bundes
 
 2402 Abteilung Liegenschaftenverwaltung
 
-Bewirtschaftung von Immobilien und Parkplätzen; Immobilienverwaltung
-im Auftrag selbständiger Anstalten und Betriebe
+Bewirtschaftung von Immobilien und Parkplätzen; Immobilienverwaltung im Auftrag selbständiger Anstalten und Betriebe
 
 2403 Abteilung Hochbauten und Unterhalt
 
-Bau- und Projektmanagement kantonaler Liegenschaften (Hochbauten);
-im Auftragsverhältnis Planungen für selbständige Anstalten und Betriebe
-sowie für Gemeinden; baulicher Zivilschutz; Bewirtschaftung des kantonalen Mobiliars
+Bau- und Projektmanagement kantonaler Liegenschaften (Hochbauten); im Auftragsverhältnis Planungen für selbständige Anstalten und
+Betriebe sowie für Gemeinden; baulicher Zivilschutz; Bewirtschaftung
+des kantonalen Mobiliars
 
 Pensionskasse AR (PKAR)
 AR Informatik AG (ARI)
-
-3 Departement Bildung und Kultur (DBK)
-3000 Departementssekretariat (DS DBK)
-3100 Amt für Volksschule und Sport (AVS)
-3102 Abteilung Sport (AS)
-
-Vollzug der Volksschulgesetzgebung
-Jugend+Sport; Sportförderung; Verwaltung des Sportfonds
 
 Anhang zur Organisationsverordnung
 
 142.121
 
+3 Departement Bildung und Kultur (DBK)
+3000 Departementssekretariat (DS DBK)
+3100 Amt für Volksschule und Sport (AVS)
+
+Vollzug der Volksschulgesetzgebung
+
+3102 Abteilung Sport (AS)
+
+Jugend+Sport; Sportförderung; Verwaltung des Sportfonds
+
 3105 Abteilung Entwicklung und Aufsicht (AEA)
 
 Mitwirkung beim Vollzug der Volksschulgesetzgebung;
-Privatschulen; Privatunterricht; Schulentwicklung, Schulqualität und Evaluation (Aufsicht); Prüfung Kostengutsprache
-Verstärkte Massnahmen; Sonderschulung
+Privatschulen; Privatunterricht; Schulentwicklung, Schulqualität und Evaluation (Aufsicht); Prüfung Kostengutsprache Verstärkte Massnahmen; Sonderschulung
 
-3106 Abteilung Beratung und Unterstützung (ABU)
+3106
 
 Mitwirkung beim Vollzug der Volksschulgesetzgebung;
 Unterstützung der Volksschulen im Förderprozess; Begleitung Verstärkter Massnahmen; schulpsychologische Abklärungen und Dienste; Krisenintervention; therapeutische
 Aufgaben; heilpädagogische Früherziehung
+
+Abteilung Beratung und Unterstützung (ABU)
 
 3200 Amt für Mittel- und Hochschulen und Berufsbildung (AMBH)
 3201 Abteilung Berufsbildung (ABB)
 
 Vollzug der Mittel- und Hochschulgesetzgebung; Wissenschaft und
 Forschung
-Aufsicht über die Berufsbildung und Vollzug der Berufsbildungsgesetzgebung; Vollzug Schulgeldvereinbarungen (Berufsfachschulen und
-höhere Berufsbildung)
+Aufsicht über die Berufsbildung und Vollzug der Berufsbildungsgesetzgebung; Vollzug Schulgeldvereinbarungen (Berufsfachschulen
+und höhere Berufsbildung)
 
 3202 Berufs-, Studien- und Laufbahnberatung (BSLB)
 3203 Abteilung Ausbildungs- und Studienbeiträge (AAS)
@@ -3311,6 +3326,10 @@ Vollzug der Stipendiengesetzgebung; Vollzug der Schulgeldvereinbarungen (Mittel-
 Vollzug der Kulturförderungsgesetzgebung; Museumskoordination;
 Verwaltung des Kulturfonds
 
+Anhang zur Organisationsverordnung
+
+142.121
+
 3301 Kantonsbibliothek (KB)
 
 Vollzug der Verordnung über die Kantonsbibliothek
@@ -3320,19 +3339,10 @@ Vollzug der Verordnung über die Kantonsbibliothek
 denkmalpflegerische Beratung; Administration von Beitragsgesuchen;
 Erhaltung und Pflege der baulichen Zeugnisse; Archäologie; Paläontologie
 
-3400
-
-Kantonsschule (KST)
-
-3500
-
-Berufsbildungszentrum (BBZ)
+3400 Kantonsschule (KST)
+3500 Berufsbildungszentrum (BBZ)
 
 Berufliche Grundbildung; Berufsmaturität; Brücken- und Integrationsangebote
-
-Anhang zur Organisationsverordnung
-
-142.121
 
 4 Departement Gesundheit und Soziales (DGS)
 4000 Departementssekretariat (DS DGS)
@@ -3347,11 +3357,14 @@ Individuelle Prämienverbilligungen; Ergänzungsleistungen; Aufsicht
 über die Krankenversicherungspflicht; Opferhilfe; Familienausgleichskassen; Schweigepflichtentbindungen bei Gesundheitsfachpersonen
 Gesundheitsplanung; Planung der ambulanten und stationären Gesundheitsversorgung
 Spitalplanung und -finanzierung; Aufsicht über die Spitäler; Genehmigung und Festlegung der stationären und ambulanten Tarife
-Kantonsärztliche und kantonszahnärztliche Aufgaben; Aufsicht über die
-Gesundheitsfachpersonen; Aufsicht über die Institutionen im ambulanten
-Gesundheitsbereich; Vollzug der Heilmittelgesetzgebung
+Kantonsärztliche und kantonszahnärztliche Aufgaben; Aufsicht über
+die Gesundheitsfachpersonen; Aufsicht über die Institutionen im ambulanten Gesundheitsbereich; Vollzug der Heilmittelgesetzgebung
 Monitoring und Gesundheitsberichterstattung; Gesundheitsförderung
 und Prävention; Suchtberatung und Suchtprävention
+
+Anhang zur Organisationsverordnung
+
+142.121
 
 4200 Veterinäramt (VA)
 
@@ -3368,31 +3381,36 @@ Aufsicht über soziale Einrichtungen und Pflegefamilien; Angebotsplanung von Ein
 
 4302 Abteilung Pflegeheime und Spitex (APS)
 
-Aufsicht über die Einrichtungen der ambulanten und stationären Langzeitpflege; Pflegeheimplanung; Pflegefinanzierung
-Beratung der Sozialhilfebehörden; Koordinations-und Administrationsaufgaben im Asylwesen; Erstunterbringung von Asylpersonen; ZUGVerbindungsstelle
+Aufsicht über die Einrichtungen der ambulanten und stationären
+Langzeitpflege; Pflegeheimplanung; Pflegefinanzierung
 
 4303 Abteilung Sozialhilfe und Asyl (ASA)
 
-Anhang zur Organisationsverordnung
+Beratung der Sozialhilfebehörden; Koordinations-und Administrationsaufgaben im Asylwesen; Erstunterbringung von Asylpersonen;
+ZUG-Verbindungsstelle
 
 4304 Abteilung Chancengleichheit (ACG)
-4400 Kindes- und Erwachsenenschutzbehörde (KESB)
-
-142.121
 
 Gleichstellung von Frau und Mann; Familien- und Jugendförderung;
 Integration von Migrantinnen und Migranten
-Vollzug des Kindes- und Erwachsenenschutzrechts
 
+4400 Kindes- und Erwachsenenschutzbehörde (KESB)
 Ausgleichskasse/IV-Stelle (AK)
 Interkantonales Labor (IKL)
 Spitalverbund AR (SVAR)
+
+Vollzug des Kindes- und Erwachsenenschutzrechts
+
+Anhang zur Organisationsverordnung
+
+142.121
 
 5 Departement Bau und Volkswirtschaft (DBV)
 5000 Departementssekretariat (DS DBV)
 
 Koordination der Baubewilligungs- und Plangenehmigungsverfahren;
-öffentlicher Verkehr; Förderung von Altbausanierungen; Post- und Fernmeldeverkehr; Koordinationsstelle Gebäude- und Wohnungsregister
+öffentlicher Verkehr; Förderung von Altbausanierungen; Post- und
+Fernmeldeverkehr; Koordinationsstelle Gebäude- und Wohnungsregister
 
 5100 Tiefbauamt (TBA)
 5101 Abteilung Strassen- und Brückenbau
@@ -3419,19 +3437,22 @@ Geoinformation; Führung des ÖREB-Katasters; Amtliche Vermessung
 
 5201 Abteilung Raumentwicklung
 
+Raumplanung; Aufsicht über kommunale Nutzungsplanung; Agglomerationsprogramm; Bewilligungen ausserhalb Bauzone und im geschützten Ortsbild; Schutzzonenplanung
+
 5202 Abteilung Wald und Naturgefahren
 
-Raumplanung; Aufsicht über kommunale Nutzungsplanung; Agglomerationsprogramm; Bewilligungen ausserhalb Bauzone und im geschützten Ortsbild; Schutzzonenplanung
 Forstwesen; gravitative Naturgefahren; Staatswald
+
+5203 Abteilung Natur und Wildtiere
+
+Natur- und Landschaftsschutz; Artenschutz und Biodiversität; Jagd
 
 Anhang zur Organisationsverordnung
 
-5203 Abteilung Natur und Wildtiere
 5300 Amt für Umwelt (AfU)
 
 142.121
 
-Natur- und Landschaftsschutz; Artenschutz und Biodiversität; Jagd
 Überwachung des Umweltzustandes; Umwelt-Schadendienst; Umweltverträglichkeitsprüfung
 
 5301 Abteilung Wasser und Stoffe
@@ -3512,6 +3533,8 @@ Einbürgerungen; Aufsicht über die Zivilstandsämter; Namensänderungen; Prüfu
 
 Ausländerbewilligungen; Ausländerausweise; Wegweisungen; ausländerrechtliche Zwangsmassnahmen
 
+Anhang zur Organisationsverordnung
+
 6200 Strassenverkehrsamt (STVA)
 
 Verkehrszulassungen Strassenverkehr und Schifffahrt
@@ -3526,11 +3549,9 @@ Führerprüfungen; Fahrzeugprüfungen
 
 6300 Amt für Militär und Bevölkerungsschutz (MBS)
 
-Kantonaler Führungsstab
-
-Anhang zur Organisationsverordnung
-
 142.121
+
+Kantonaler Führungsstab
 
 6301 Abteilung Militär (AM)
 
@@ -3540,10 +3561,12 @@ Militärverwaltung; Wehrpflichtersatzabgabe
 
 Zivilschutz; Zivilschutzräume und -anlagen; Tierseuchengruppe;
 Kulturgüterschutz; Koordination der Verbundsaufgaben
+
+6303 Abteilung Bevölkerungsschutz und Dienste (ABD)
+
 Bevölkerungsschutz; wirtschaftliche Landesversorgung; Care Team;
 Personelles, Finanzen und Support
 
-6303 Abteilung Bevölkerungsschutz und Dienste (ABD)
 6400 Kantonspolizei (KAPO)
 
 Vollzug der Polizeigesetzgebung
@@ -3572,6 +3595,8 @@ Sprengmittelerwerbsscheine
 
 Rechtshilfe
 
+Anhang zur Organisationsverordnung
+
 6501 Abteilung Erwachsenenstrafrecht (STA)
 
 Strafverfolgung
@@ -3579,6 +3604,8 @@ Strafverfolgung
 6502 Abteilung Jugendstrafrecht (Juga)
 
 Strafverfolgung; Prävention
+
+142.121
 
 6550 Amt für Justizvollzug (AfJV)
 
