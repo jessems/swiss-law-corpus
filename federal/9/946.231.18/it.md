@@ -4,8 +4,8 @@ sr: "946.231.18"
 eli: "https://fedlex.data.admin.ch/eli/cc/2005/371"
 title: "Ordinanza del 25 maggio 2005 che istituisce provvedimenti nei confronti del Sudan"
 lang: "it"
-version: "2026-02-18"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/371/20260218/it/xml/fedlex-data-admin-ch-eli-cc-2005-371-20260218-it-xml-1.xml"
+version: "2026-06-05"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2005/371/20260605/it/xml/fedlex-data-admin-ch-eli-cc-2005-371-20260605-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordinanza<br>che istituisce provvedimenti nei confronti del Sudan
 
-del 25 maggio 2005 (Stato 18 febbraio 2026)
+del 25 maggio 2005 (Stato 5 giugno 2026)
 
 Il Consiglio federale svizzero,
 
@@ -192,4 +192,4 @@ Allegato 2
 [^22]: Introdotta dalla cifra I n. 9 dell’O del 19 dic. 2012 sulla modifica della pubblicazione degli allegati alle ordinanze sugli embarghi, in vigore dal 1° feb. 2013 (RU 2013 255).
 [^23]: La lista può essere consultata in francese su Internet all’indirizzo: www.un.org/securitycouncil/fr > Sanctions > Comité des sanctions concernant le Soudan > Matériaux relatifs à la liste de sanctions.
 [^24]: La banca dati SESAM è liberamente accessibile su Internet all’indirizzo: www.seco.admin.ch > Politica esterna & Cooperazione economica > Controlli all’esportazione e sanzioni > Sanzioni / Embarghi. È possibile ordinare la lista in formato cartaceo a: SECO, settore Sanzioni, Holzikofenweg 36, 3003 Berna.
-[^25]: Il contenuto del presente all. è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2026/82 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
+[^25]: Il contenuto del presente allegato è pubblicato nella RU e nella RS soltanto mediante rimando. Può essere consultato all’indirizzo https://fedlex.data.admin.ch/eli/oc/2026/283 > Informazioni generali > Portata della pubblicazione > Pubblicazione di una parte di testo mediante rimando.
