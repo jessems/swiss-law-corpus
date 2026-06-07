@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/43/359_375_369"
 title: "Codice penale militare del 13 giugno 1927 (CPM)"
 short: "CPM"
 lang: "it"
-version: "2026-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/43/359_375_369/20260601/it/xml/fedlex-data-admin-ch-eli-cc-43-359_375_369-20260601-it-xml-1.xml"
+version: "2026-06-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/43/359_375_369/20260608/it/xml/fedlex-data-admin-ch-eli-cc-43-359_375_369-20260608-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -14,7 +14,7 @@ format: "akn"
 
 Codice penale militare
 
-del 13 giugno 1927 (Stato 1° giugno 2026)
+del 13 giugno 1927 (Stato 8 giugno 2026)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -55,7 +55,7 @@ Sono sottoposti al diritto penale militare:
 - 3. le persone obbligate al servizio militare che portano l’uniforme fuori del servizio, per i reati di cui agli articoli 61–114 e 138–144;
 - 4.[^7] le persone obbligate al servizio militare, anche fuori del servizio, per quanto concerne la loro posizione militare e i loro doveri di servizio, nonché le persone che erano obbligate al servizio militare, fintanto che non hanno adempiuto i loro doveri di servizio;
 - 5.[^8] le persone soggette all’obbligo di leva per quanto concerne l’obbligo di presentarsi, nonché durante la giornata informativa e le giornate di reclutamento;
-- 6.[^9] i militari di professione, i militari a contratto temporaneo nonché le persone che prestano servizio di promovimento della pace ai sensi dell’articolo 66 della legge militare del 3 febbraio 1995[^10] (LM), durante il servizio o fuori del servizio ma in relazione con i loro doveri di servizio o la loro posizione militare, oppure quando portano l’uniforme;
+- 6.[^9] i militari di professione, i militari a contratto temporaneo, i membri del Corpo delle guardie di confine, nonché le persone che prestano servizio di promovimento della pace ai sensi dell’articolo 66 della legge militare del 3 febbraio 1995[^10] (LM), durante il servizio o fuori del servizio ma in relazione con i loro doveri di servizio o la loro posizione militare, oppure quando portano l’uniforme;
 - 7. le persone di condizione civile o i militari stranieri che si rendono colpevoli di tradimento con la violazione di segreti militari (art. 86), di sabotaggio (art. 86*a*), d’indebolimento della forza difensiva del Paese (art. 94–96), di violazione di segreti militari (art. 106) o di disobbedienza a misure prese dalle autorità militari e civili allo scopo di preparare o di eseguire la mobilitazione dell’esercito o di tutelare il segreto militare (art. 107);
 - 8.[^11] le persone di condizione civile o i militari stranieri, per i reati di cui agli articoli 115–179 da essi commessi in qualità di impiegati o incaricati dell’esercito o dell’amministrazione militare congiuntamente con la truppa;
 - 9.[^12] le persone di condizione civile e i militari stranieri che commettono all’estero contro un militare svizzero un reato previsto dal capo sesto (art. 108 e 109) o sesto<sup>bis</sup> (art. 110–114) della parte seconda o dall’articolo 114*a*.
@@ -282,13 +282,13 @@ Ognuno ha il diritto di respingere in modo adeguato alle circostanze un’aggres
 
 <sup>4</sup> I capoversi 1–3 non sono applicabili se l’autore poteva evitare l’incapacità o la scemata imputabilità e prevedere così l’atto commesso in tale stato.
 
-##### Dubbio<br>sull’imputabilità
+##### Dubbio sull’imputabilità
 
 ###### Art. 18a
 
 Qualora vi sia serio motivo di dubitare dell’imputabilità dell’autore, l’autorità istruttoria o il giudice ordina una perizia.
 
-##### Errore<br>sull’illiceità
+##### Errore sull’illiceità
 
 ###### Art. 19
 
@@ -567,7 +567,7 @@ Il giudice attenua la pena se:
 
 <sup>3</sup> Nella commisurazione della pena unica secondo i capoversi 1 e 2, i reati che l’autore avesse commesso prima di aver compiuto i diciott’anni non devono incidere più di quanto sarebbe stato se fossero stati giudicati singolarmente.
 
-##### 4. Computo del carcere <br>preventivo
+##### 4. Computo del carcere preventivo
 
 ###### Art. 44
 
@@ -694,7 +694,7 @@ Il giudice espelle dal territorio svizzero per un tempo da cinque a quindici ann
 
 Il giudice può espellere dal territorio svizzero per un tempo da tre a quindici anni lo straniero condannato a una pena o nei confronti del quale è pronunciata una misura ai sensi degli articoli 59–61 o 64 del Codice penale svizzero[^75] per un crimine o un delitto non previsto nell’articolo 49*a*.
 
-##### c. Disposizioni comuni. <br>Recidiva
+##### c. Disposizioni comuni.<br>Recidiva
 
 ###### Art. 49b[^76]
 
@@ -1148,7 +1148,7 @@ La disobbedienza, le vie di fatto, le minacce, la sedizione o il concerto per la
 
 <sup>2</sup> Nei casi poco gravi si applica una pena disciplinare.
 
-#### Abuso della<br>facoltà di punire
+#### Abuso della facoltà di punire
 
 ###### Art. 67
 
@@ -1274,7 +1274,7 @@ Nei casi poco gravi si applica una pena disciplinare.
 
 <sup>2.</sup> Nei casi poco gravi si applica una pena disciplinare.
 
-#### Omessa<br>denuncia di reato
+#### Omessa denuncia di reato
 
 ###### Art. 79
 
@@ -1298,7 +1298,7 @@ La pena è una pena detentiva sino a tre anni o una pena pecuniaria se il colpev
 
 ### Capo quarto: Dei reati contro i doveri del servizio
 
-#### Rifiuto del<br>servizio e diserzione
+#### Rifiuto del servizio e diserzione
 
 ###### Art. 81[^147]
 
@@ -1325,7 +1325,7 @@ La pena è una pena detentiva sino a tre anni o una pena pecuniaria se il colpev
 
 <sup>6</sup> È fatto salvo l’articolo 84.[^153]
 
-#### Omissione del servizio e assenza<br>ingiustificata
+#### Omissione del servizio e assenza ingiustificata
 
 ###### Art. 82[^154]
 
@@ -1383,7 +1383,7 @@ La pena è una pena detentiva sino a tre anni o una pena pecuniaria se il colpev
 
 <sup>3</sup> Non è punito chi al momento in cui ha commesso il fatto non era in grado di entrare in servizio.
 
-#### Omissione<br>illecita di raggiungere il corpo
+#### Omissione illecita di raggiungere il corpo
 
 ###### Art. 85
 
@@ -1397,7 +1397,7 @@ chiunque, durante il tempo di guerra, essendo stato fatto prigioniero di guerra,
 
 #### 1. Tradimento.
 
-##### Spionaggio e violazione<br>proditoria di segreti militari<sup>[^169]</sup>
+##### Spionaggio e violazione proditoria di segreti militari<sup>[^169]</sup>
 
 ###### Art. 86
 
@@ -1547,7 +1547,7 @@ Se l’inadempimento dipende da negligenza, la pena è una pena detentiva sino a
 
 <sup>2.</sup> Nelle stesse pene incorrono i sottofornitori, mediatori od impiegati che sono stati cagione dell’inadempimento del contratto.
 
-#### 4. Attentati<br>contro la sicurezza militare.
+#### 4. Attentati contro la sicurezza militare.
 
 ##### Provocazione ed incitamento alla violazione degli obblighi militari
 
@@ -1889,7 +1889,7 @@ Il perseguimento dei reati previsti dai capi sesto e sesto<sup>bis</sup> e dall�
 
 #### 1. Omicidio.
 
-##### Omicidio<br>intenzionale
+##### Omicidio intenzionale
 
 ###### Art. 115[^220]
 
@@ -2096,7 +2096,7 @@ per il modo in cui ha perpetrato la rapina, si dimostra comunque particolarmente
 
 <sup>2.</sup> Nei casi poco gravi si applica una pena disciplinare.
 
-#### Danno<br>patrimoniale procurato con astuzia
+#### Danno patrimoniale procurato con astuzia
 
 ###### Art. 137[^256]
 
@@ -2110,7 +2110,7 @@ per il modo in cui ha perpetrato la rapina, si dimostra comunque particolarmente
 
 <sup>1.</sup> Chiunque, per procacciare a sé o ad altri un indebito profitto, usando violenza contro una persona o minacciandola di un grave danno, la induce ad atti pregiudizievoli al patrimonio proprio o altrui, è punito con una pena detentiva sino a cinque anni o con una pena pecuniaria. …[^258]
 
-<sup>2.</sup> Il colpevole è punito con una pena detentiva da uno a dieci anni se fa mestiere dell’estorsione o commette ripetutamente l’estorsione in danno della medesima persona.[^259]
+<sup>2.</sup> Il colpevole è punito con una pena detentiva da sei mesi a dieci anni se fa mestiere dell’estorsione o commette ripetutamente l’estorsione in danno della medesima persona.[^259]
 
 <sup>3.</sup> Se il colpevole commette l’estorsione usando violenza contro una persona o minacciandola di un pericolo imminente alla vita o all’integrità corporale, la pena è quella comminata dall’articolo 132
 
@@ -2465,7 +2465,7 @@ Se un reato previsto nel presente capo è stato commesso insieme da più persone
 
 ### Capo tredicesimo: Dei reati di pericolo generale
 
-#### Incendio<br>intenzionale
+#### Incendio intenzionale
 
 ###### Art. 160[^316]
 
@@ -2499,7 +2499,7 @@ Se il colpevole ha distrutto in tempo di guerra cose che servono all’esercito,
 
 ###### Art. 162[^320]
 
-<sup>1</sup> Chiunque, intenzionalmente e per fine delittuoso, mette in pericolo la vita o l’integrità delle persone o la proprietà altrui con materie esplosive o gas velenosi, è punito con una pena detentiva sino a tre anni o con una pena pecuniaria.
+<sup>1</sup> Chiunque, intenzionalmente e per fine delittuoso, mette in pericolo la vita o l’integrità delle persone o la proprietà altrui con materie esplosive o gas velenosi, è punito con una pena detentiva non inferiore a un anno.
 
 <sup>2</sup> Se ne è derivato soltanto un danno di lieve importanza alla proprietà, può essere pronunciata una pena detentiva sino a tre anni o una pena pecuniaria.
 
@@ -2597,7 +2597,7 @@ chiunque intenzionalmente impedisce, perturba o mette in pericolo l’esercizio 
 
 <sup>2.</sup> La pena è una pena detentiva sino a un anno o una pena pecuniaria se il colpevole ha agito per negligenza. Nei casi poco gravi si applica una pena disciplinare.
 
-#### Pubblica<br>istigazione a un crimine o alla violenza
+#### Pubblica istigazione a un crimine o alla violenza
 
 ###### Art. 171a[^338]
 
@@ -2665,7 +2665,7 @@ fa uso, a scopo d’inganno, di un tale documento,
 
 <sup>2.</sup> Nei casi di esigua gravità si applica una pena disciplinare.[^350]
 
-#### Conseguimento fraudolento di una falsa<br>attestazione
+#### Conseguimento fraudolento di una falsa attestazione
 
 ###### Art. 173[^351]
 
@@ -2857,7 +2857,7 @@ La multa disciplinare può essere pronunciata per tutte le mancanze di disciplin
 - a. per le mancanze di disciplina commesse in servizio: <br> a 500 franchi al massimo;
 - b. per le mancanze di disciplina commesse fuori del servizio: <br> a 1000 franchi al massimo.
 
-### Esecuzione<br>delle multe <br>disciplinari
+### Esecuzione delle multe disciplinari
 
 ###### Art. 189
 
@@ -3289,7 +3289,7 @@ Abrogato
 
 <sup>3</sup> Nei casi di cui al capoverso 2, il Consiglio federale può deferire al tribunale penale ordinario anche le persone soggette alla giurisdizione militare. Il giudice civile applica a queste persone il diritto penale militare.
 
-### Giurisdizione in caso di concorso di reati o di<br>disposizioni penali
+### Giurisdizione in caso di concorso di reati o di disposizioni penali
 
 ###### Art. 221
 
@@ -3463,7 +3463,7 @@ Se, nei cinque anni prima del reato, l’autore è stato condannato secondo il d
 [^6]: Nuovo testo giusta la cifra I della LF del 3 ott. 2008 (Modifiche in seguito alla revisione della parte generale del CPM e altri adeguamenti), in vigore dal 1° mar. 2009 (RU 2009 701; FF 2007 7545).
 [^7]: Nuovo testo giusta la cifra I della LF del 3 ott. 2008 (Modifiche in seguito alla revisione della parte generale del CPM e altri adeguamenti), in vigore dal 1° mar. 2009 (RU 2009 701; FF 2007 7545).
 [^8]: Nuovo testo giusta l’all. n. 3 della LF del 19 mar. 2010, in vigore dal 1° gen. 2011 (RU 2010 6015; FF 2009 5137).
-[^9]: Nuovo testo giusta l’all. n. 1 della LF del 19 dic. 2025, in vigore dal 1° giu. 2026 (RU 2026 164; FF 2025 960).
+[^9]: Nuovo testo giusta l’all. n. 1 della LF del 19 dic. 2025, in vigore dal 1° giu. 2026 (RU 2026 164; FF 2025 960). Correzione della CdR dell’AF del 5 giu. 2026, pubblicata l’8 giu. 2026 (RU 2026 284).
 [^10]: RS 510.10
 [^11]: Nuovo testo giusta la cifra I della LF del 3 ott. 2008 (Modifiche in seguito alla revisione della parte generale del CPM e altri adeguamenti), in vigore dal 1° mar. 2009 (RU 2009 701; FF 2007 7545).
 [^12]: Nuovo testo giusta la cifra I n. 2 della LF del 18 giu. 2010 sulla modifica di leggi federali per l’attuazione dello Statuto di Roma della Corte penale internazionale, in vigore dal 1° gen. 2011 (RU 2010 4963; FF 2008 3293).
@@ -3592,9 +3592,9 @@ Se, nei cinque anni prima del reato, l’autore è stato condannato secondo il d
 [^135]: Nuovo testo giusta la cifra I della LF del 20 mar. 1992, in vigore dal 1° set. 1992 (RU 1992 1679; FF 1991 II 1216, IV 173).
 [^136]: Nuova espr. giusta la cifra II n. 1 cpv. 16 della LF del 21 mar. 2003, in vigore dal 1° gen. 2007 (RU 2006 3389; FF 1999 1669). Di detta mod. è tenuto conto in tutto il presente testo.
 [^137]: Nuovo testo giusta la cifra I della LF del 20 mar. 1992, in vigore dal 1° set. 1992 (RU 1992 1679; FF 1991 II 1216, IV 173).
-[^138]: Nuovo testo giusta il n. I 2 della LF del 17 dic. 2021 sull’armonizzazione delle pene, in vigore dal 1° lug. 2023 (RU 2023 259; FF 2018 2345).
-[^139]: Introdotto dal n. I 2 della LF del 17 dic. 2021 sull’armonizzazione delle pene, in vigore dal 1° lug. 2023 (RU 2023 259; FF 2018 2345).
-[^140]: Nuovo testo giusta il n. I della LF del 20 mar. 1992, in vigore dal 1° set. 1992 (RU 1992 1679; FF 1991 II 1216, IV 173).
+[^138]: Nuovo testo giusta la cifra I n. 2 della LF del 17 dic. 2021 sull’armonizzazione delle pene, in vigore dal 1° lug. 2023 (RU 2023 259; FF 2018 2345).
+[^139]: Introdotto dalla cifra I n. 2 della LF del 17 dic. 2021 sull’armonizzazione delle pene, in vigore dal 1° lug. 2023 (RU 2023 259; FF 2018 2345).
+[^140]: Nuovo testo giusta la cifra I della LF del 20 mar. 1992, in vigore dal 1° set. 1992 (RU 1992 1679; FF 1991 II 1216, IV 173).
 [^141]: Nuovo testo giusta l’all. 1 n. 9 della L del 18 dic. 2020 sulla sicurezza delle informazioni, in vigore dal 1° gen. 2023 (RU 2022 232, 750; FF 2017 2563).
 [^142]: Nuovo testo giusta la cifra I della LF del 13 giu. 1941, in vigore dal 1° gen. 1942 (RU 57 1337; FF 1940 513).
 [^143]: Ora: art. 81
@@ -3713,7 +3713,7 @@ Se, nei cinque anni prima del reato, l’autore è stato condannato secondo il d
 [^256]: Nuovo testo giusta la cifra II della LF del 17 giu. 1994, in vigore dal 1° gen. 1995 (RU 1994 2290; FF 1991 II 797).
 [^257]: Nuovo testo giusta la cifra II della LF del 17 giu. 1994, in vigore dal 1° gen. 1995 (RU 1994 2290; FF 1991 II 797).
 [^258]: Per. abrogato dalla cifra II n. 1 cpv. 25 della LF del 21 mar. 2003, con effetto dal 1° gen. 2007 (RU 2006 3389; FF 1999 1669).
-[^259]: Nuovo testo giusta la cifra II n. 1 cpv. 25 della LF del 21 mar. 2003, in vigore dal 1° gen. 2007 (RU 2006 3389; FF 1999 1669).
+[^259]: Nuovo testo giusta la cifra I n. 2 della LF del 17 dic. 2021 sull’armonizzazione delle pene, in vigore dal 1° lug. 2023 (RU 2023 259; FF 2018 2345).
 [^260]: Nuovo testo giusta la cifra I n. 2 della LF del 17 dic. 2021 sull’armonizzazione delle pene, in vigore dal 1° lug. 2023 (RU 2023 259; FF 2018 2345).
 [^261]: Nuovo testo giusta la cifra II della LF del 17 giu. 1994, in vigore dal 1° gen. 1995 (RU 1994 2290; FF 1991 II 797).
 [^262]: Nuovo testo giusta la cifra I n. 2 della LF del 17 dic. 2021 sull’armonizzazione delle pene, in vigore dal 1° lug. 2023 (RU 2023 259; FF 2018 2345).

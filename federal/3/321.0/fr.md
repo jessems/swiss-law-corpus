@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/43/359_375_369"
 title: "Code pénal militaire du 13 juin 1927 (CPM)"
 short: "CPM"
 lang: "fr"
-version: "2026-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/43/359_375_369/20260601/fr/xml/fedlex-data-admin-ch-eli-cc-43-359_375_369-20260601-fr-xml-1.xml"
+version: "2026-06-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/43/359_375_369/20260608/fr/xml/fedlex-data-admin-ch-eli-cc-43-359_375_369-20260608-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Code pénal militaire
 
 (CPM)
 
-du 13 juin 1927 (État le 1<sup>er</sup> juin 2026)
+du 13 juin 1927 (État le 8 juin 2026)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -57,7 +57,7 @@ Sont soumis au droit pénal militaire:
 - 3. les personnes astreintes au service militaire, lorsqu’elles portent l’uniforme en dehors du service et qu’elles commettent les infractions prévues aux art. 61 à 114 et 138 à 144;
 - 4. les personnes astreintes au service militaire, même si elles ne sont pas au service, pour ce qui concerne leur situation militaire et leurs devoirs de service, de même que les personnes ayant été astreintes au service militaire, tant qu’elles n’ont pas rempli leurs devoirs de service;
 - 5.[^7] les conscrits, pour ce qui concerne l’obligation de se présenter, ainsi que pendant la journée d’information et la durée des journées de recrutement;
-- 6.[^8] les militaires de métier, les militaires contractuels et les personnes qui, selon l’art. 66 de la loi du 3 février 1995 sur l’armée (LAAM)[^9], effectuent un service de promotion de la paix, pour les infractions commises durant le service, les infractions commises hors du service mais touchant leurs obligations militaires ou leur situation militaire et les infractions commises en uniforme;
+- 6.[^8] les militaires de métier, les militaires contractuels, les personnes faisant partie du corps des gardes-frontière ainsi que les personnes qui, selon l’art. 66 de la loi du 3 février 1995 sur l’armée (LAAM)[^9], effectuent un service de promotion de la paix, pour les infractions commises durant le service, les infractions commises hors du service mais touchant leurs obligations militaires ou leur situation militaire et les infractions commises en uniforme;
 - 7. les civils ou les militaires étrangers qui se rendent coupables de trahison par violation de secrets intéressant la défense nationale (art. 86), de sabotage (art. 86*a*), d’atteinte à la puissance défensive du pays (art. 94 à 96), de violation de secrets militaires (art. 106) ou de désobéissance à des mesures prises par les autorités militaires ou civiles en vue de préparer ou d’exécuter la mobilisation de l’armée ou de sauvegarder le secret militaire (art. 107);
 - 8.[^10] les civils ou les militaires étrangers, pour les actes prévus aux art. 115 à 179 qu’ils commettent comme employés ou mandataires de l’armée ou de l’administration militaire dans le cadre de la collaboration avec la troupe;
 - 9.[^11] les civils ou les militaires étrangers qui commettent à l’étranger contre un militaire suisse un des actes visés aux chapitres 6 (art. 108 et 109) et 6<sup>bis</sup> (art. 110 à 114) de la partie 2 ou à l’art. 114*a*.
@@ -456,7 +456,7 @@ Le juge peut prononcer une peine privative de liberté à la place d’une peine
 
 <sup>2</sup> En cas de service actif, le Conseil fédéral peut introduire l’exécution militaire de la peine privative de liberté. Il règle les modalités.
 
-##### 4. Peine accessoire<br>Dégradation
+##### 4. Peine accessoire Dégradation
 
 ###### Art. 35[^45]
 
@@ -695,7 +695,7 @@ Le juge expulse de Suisse l’étranger qui est condamné pour l’une des infra
 
 Le juge peut expulser un étranger du territoire suisse pour une durée de trois à quinze ans si, pour un crime ou un délit non visé à l’art. 49*a*, celui-ci a été condamné à une peine ou a fait l’objet d’une mesure au sens des art. 59 à 61 ou 64 CP[^76].
 
-##### c. Dispositions communes. <br>Récidive
+##### c. Dispositions communes.<br>Récidive
 
 ###### Art. 49b[^77]
 
@@ -896,7 +896,7 @@ Si l’auteur a utilisé un véhicule automobile pour commettre un crime ou un d
 
 <sup>3</sup> L’autorité d’instruction peut placer sous séquestre, en vue de l’exécution d’une créance compensatrice, des valeurs patrimoniales appartenant à la personne concernée. Le séquestre ne crée pas de droit de préférence en faveur de l’État lors de l’exécution forcée de la créance compensatrice.
 
-##### Confiscation <br>de valeurs patrimoniales d’une organisation criminelle ou terroriste
+##### Confiscation de valeurs patrimoniales d’une organisation criminelle ou terroriste
 
 ###### Art. 52[^108]
 
@@ -1255,7 +1255,7 @@ est puni d’une peine privative de liberté de trois ans au plus ou d’une pei
 
 <sup>3.</sup> En temps de guerre, le juge peut prononcer une peine privative de liberté. Il peut prononcer une peine privative de liberté à vie si l’infraction est commise intentionnellement devant l’ennemi.
 
-#### Violation du <br>secret de service
+#### Violation du secret de service
 
 ###### Art. 77[^139]
 
@@ -1400,7 +1400,7 @@ quiconque, ayant été fait prisonnier, omet, à la fin de sa captivité et avan
 
 est puni d’une peine privative de liberté de trois ans au plus ou d’une peine pécuniaire.
 
-### Chapitre 5 Infractions contre la défense nationale <br>et contre la puissance défensive du pays
+### Chapitre 5 Infractions contre la défense nationale et contre la puissance défensive du pays
 
 #### 1. Trahison.
 
@@ -2811,7 +2811,7 @@ Sont assimilées aux fautes disciplinaires:
 
 <sup>2</sup> La prescription du droit de poursuivre est suspendue pendant une enquête en complément de preuves, une enquête ordinaire ou une procédure devant le tribunal.
 
-### Prescription<br>de l’exécution
+### Prescription de l’exécution
 
 ###### Art. 185[^351]
 
@@ -3451,7 +3451,7 @@ Il ne peut y avoir de sursis à l’exécution d’une peine (art. 36, al. 1) qu
 [^5]: Nouvelle teneur selon le ch. IV let. a de la LF du 3 oct. 2003 (Révision du droit disciplinaire), en vigueur depuis le 1er mars 2004 (RO 2004 92; FF 2002 7285).
 [^6]: Nouvelle teneur selon le ch. I de la LF du 3 oct. 2008 (Mod. découlant de la nouvelle PG CPM et autres adaptations), en vigueur depuis le 1er mars 2009 (RO 2009 701; FF 2007 7845).
 [^7]: Nouvelle teneur selon l’annexe ch. 3 de la LF du 19 mars 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 6015; FF 2009 5331).
-[^8]: Nouvelle teneur selon l’annexe ch. 1 de la LF du 19 déc. 2025, en vigueur depuis le 1er juin 2026 (RO 2026 164; FF 2025 960).
+[^8]: Nouvelle teneur selon l’annexe ch. 1 de la LF du 19 déc. 2025, en vigueur depuis le 1er juin 2026 (RO 2026 164; FF 2025 960). Erratum de la CdR de l’Ass. féd. du 5 juin 2026, publié le 8 juin 2026 (RO 2026 284).
 [^9]: RS 510.10
 [^10]: Nouvelle teneur selon le ch. I de la LF du 3 oct. 2008 (Mod. découlant de la nouvelle PG CPM et autres adaptations), en vigueur depuis le 1er mars 2009 (RO 2009 701; FF 2007 7845).
 [^11]: Nouvelle teneur selon le ch. I 2 de la LF du 18 juin 2010 portant mod. de LF en vue de la mise en oeuvre du Statut de Rome de la Cour pénale internationale, en vigueur depuis le 1er janv. 2011 (RO 2010 4963; FF 2008 3461).
