@@ -4,8 +4,8 @@ sr: "0.351.5"
 eli: "https://fedlex.data.admin.ch/eli/cc/1985/439_439_439"
 title: "Convention du 14 décembre 1973 sur la prévention et la répression des infractions contre les personnes jouissant d'une protection internationale, y compris les agents diplomatiques"
 lang: "fr"
-version: "2019-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1985/439_439_439/20190301/fr/xml/fedlex-data-admin-ch-eli-cc-1985-439_439_439-20190301-fr-xml-5.xml"
+version: "2026-06-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1985/439_439_439/20260608/fr/xml/fedlex-data-admin-ch-eli-cc-1985-439_439_439-20260608-fr-xml.xml"
 format: "akn"
 ---
 
@@ -25,13 +25,13 @@ Instrument d’adhésion déposé par la Suisse le 5 mars 1985
 
 Entrée en vigueur pour la Suisse le 4 avril 1985
 
-(Etat le 1<sup>er</sup> mars 2019)
+(État le 8 juin 2026)
 
-Les Etats parties à la présente Convention,
+Les États parties à la présente Convention,
 
-ayant présents à l’esprit les buts et principes de la Charte des Nations Unies[^2] concernant le maintien de la paix internationale et la promotion des relations amicales et de la coopération entre les Etats,
+ayant présents à l’esprit les buts et principes de la Charte des Nations Unies[^2] concernant le maintien de la paix internationale et la promotion des relations amicales et de la coopération entre les États,
 
-considérant que les infractions commises contre les agents diplomatiques et autres personnes jouissant d’une protection internationale, en compromettant la sécurité de ces personnes, créent une menace sérieuse au maintien des relations internationales normales qui sont nécessaires pour la coopération entre les Etats,
+considérant que les infractions commises contre les agents diplomatiques et autres personnes jouissant d’une protection internationale, en compromettant la sécurité de ces personnes, créent une menace sérieuse au maintien des relations internationales normales qui sont nécessaires pour la coopération entre les États,
 
 estimant que la perpétration de ces infractions est un motif de grave inquiétude pour la communauté internationale,
 
@@ -47,8 +47,8 @@ Aux fins de la présente Convention:
 
 L’expression «personne jouissant d’une protection internationale» s’entend:
 
-- a) de tout chef d’Etat, y compris chaque membre d’un organe collégial remplissant en vertu de la constitution de l’Etat considéré les fonctions de chef d’Etat; de tout chef de gouvernement ou de tout ministre des affaires étrangères, lorsqu’une telle personne se trouve dans un Etat étranger, ainsi que des membres de sa famille qui l’accompagnent;
-- b) de tout représentant, fonctionnaire ou personnalité officielle d’un Etat et de tout fonctionnaire, personnalité officielle ou autre agent d’une organisation intergouvernementale, qui, à la date et au lieu où une infraction est commise contre sa personne, ses locaux officiels, son domicile privé ou ses moyens de transport, a droit conformément au droit international à une protection spéciale contre toute atteinte à sa personne, sa liberté ou sa dignité, ainsi que des membres de sa famille qui font partie de son ménage;
+- a) de tout chef d’État, y compris chaque membre d’un organe collégial remplissant en vertu de la constitution de l’État considéré les fonctions de chef d’État; de tout chef de gouvernement ou de tout ministre des affaires étrangères, lorsqu’une telle personne se trouve dans un État étranger, ainsi que des membres de sa famille qui l’accompagnent;
+- b) de tout représentant, fonctionnaire ou personnalité officielle d’un État et de tout fonctionnaire, personnalité officielle ou autre agent d’une organisation intergouvernementale, qui, à la date et au lieu où une infraction est commise contre sa personne, ses locaux officiels, son domicile privé ou ses moyens de transport, a droit conformément au droit international à une protection spéciale contre toute atteinte à sa personne, sa liberté ou sa dignité, ainsi que des membres de sa famille qui font partie de son ménage;
 
 <sup>2.</sup> L’expression «auteur présumé de l’infraction» s’entend de toute personne contre qui il y a des éléments de preuve suffisants pour établir de prime abord qu’elle a commis une ou plusieurs des infractions prévues à l’article 2 ou qu’elle y a participé.
 
@@ -62,71 +62,71 @@ Le fait intentionnel:
 - b) de commettre, en recourant à la violence, contre les locaux officiels, le logement privé ou les moyens de transport d’une personne jouissant d’une protection internationale une attaque de nature à mettre sa personne ou sa liberté en danger;
 - c) de menacer de commettre une telle attaque;
 - d) de tenter de commettre une telle attaque; ou
-- e) de participer en tant que complice à une telle attaque est considéré par tout Etat partie comme constituant une infraction au regard de sa législation interne.
+- e) de participer en tant que complice à une telle attaque est considéré par tout État partie comme constituant une infraction au regard de sa législation interne.
 
-<sup>2.</sup> Tout Etat partie rend ces infractions passibles de peines appropriées qui prennent en considération leur gravité.
+<sup>2.</sup> Tout État partie rend ces infractions passibles de peines appropriées qui prennent en considération leur gravité.
 
-<sup>3.</sup> Les paragraphes 1 et 2 du présent article ne portent en rien atteinte aux obligations qui, en vertu du droit international, incombent aux Etats parties de prendre toutes mesures appropriées pour prévenir d’autres atteintes à la personne, la liberté ou la dignité d’une personne jouissant d’une protection internationale.
+<sup>3.</sup> Les paragraphes 1 et 2 du présent article ne portent en rien atteinte aux obligations qui, en vertu du droit international, incombent aux États parties de prendre toutes mesures appropriées pour prévenir d’autres atteintes à la personne, la liberté ou la dignité d’une personne jouissant d’une protection internationale.
 
 ###### Art. 3
 
 <sup>1.</sup>
 
-Tout Etat partie prend les mesures nécessaires pour établir sa compétence aux fins de connaître des infractions prévues à l’article 2 dans les cas ci-après:
+Tout État partie prend les mesures nécessaires pour établir sa compétence aux fins de connaître des infractions prévues à l’article 2 dans les cas ci-après:
 
-- a) lorsque l’infraction est commise sur le territoire dudit Etat ou à bord d’un navire ou d’un aéronef immatriculé dans ledit Etat;
-- b) lorsque l’auteur présumé de l’infraction a la nationalité dudit Etat;
-- c) lorsque l’infraction est commise contre une personne jouissant d’une protection internationale au sens de l’article premier, qui jouit de ce statut en vertu même des fonctions qu’elle exerce au nom dudit Etat.
+- a) lorsque l’infraction est commise sur le territoire dudit État ou à bord d’un navire ou d’un aéronef immatriculé dans ledit État;
+- b) lorsque l’auteur présumé de l’infraction a la nationalité dudit État;
+- c) lorsque l’infraction est commise contre une personne jouissant d’une protection internationale au sens de l’article premier, qui jouit de ce statut en vertu même des fonctions qu’elle exerce au nom dudit État.
 
-<sup>2.</sup> Tout Etat partie prend également les mesures nécessaires pour établir sa compétence aux fins de connaître de ces infractions dans le cas où l’auteur présumé de l’infraction se trouve sur son territoire et où il ne l’extrade pas, conformément à l’article 8, vers l’un quelconque des Etats visés au paragraphe 1 du présent article.
+<sup>2.</sup> Tout État partie prend également les mesures nécessaires pour établir sa compétence aux fins de connaître de ces infractions dans le cas où l’auteur présumé de l’infraction se trouve sur son territoire et où il ne l’extrade pas, conformément à l’article 8, vers l’un quelconque des États visés au paragraphe 1 du présent article.
 
 <sup>3.</sup> La présente Convention n’exclut pas une compétence pénale exercée en vertu de la législation interne.
 
 ###### Art. 4
 
-Les Etats parties collaborent à la prévention des infractions prévues à l’article 2, notamment:
+Les États parties collaborent à la prévention des infractions prévues à l’article 2, notamment:
 
 - a) en prenant toutes les mesures possibles afin de prévenir la préparation, sur leurs territoires respectifs, de ces infractions destinées à être commises à l’intérieur ou en dehors de leur territoire;
 - b) en échangeant des renseignements et en coordonnant les mesures administratives et autres à prendre, le cas échéant, afin de prévenir la perpétration de ces infractions.
 
 ###### Art. 5
 
-<sup>1.</sup> L’Etat partie sur le territoire duquel ont été commises une ou plusieurs des infractions prévues à l’article 2, s’il a des raisons de croire qu’un auteur présumé de l’infraction s’est enfui de son territoire, communique à tous les autres Etats intéressés directement ou par l’entremise du Secrétaire général de l’Organisation des Nations Unies tous les faits pertinents concernant l’infraction commise et tous les renseignements dont il dispose touchant l’identité de l’auteur présumé de l’infraction.
+<sup>1.</sup> L’État partie sur le territoire duquel ont été commises une ou plusieurs des infractions prévues à l’article 2, s’il a des raisons de croire qu’un auteur présumé de l’infraction s’est enfui de son territoire, communique à tous les autres États intéressés directement ou par l’entremise du Secrétaire général de l’Organisation des Nations Unies tous les faits pertinents concernant l’infraction commise et tous les renseignements dont il dispose touchant l’identité de l’auteur présumé de l’infraction.
 
-<sup>2.</sup> Lorsqu’une ou plusieurs des infractions prévues à l’article 2 ont été commises contre une personne jouissant d’une protection internationale, tout Etat partie qui dispose de renseignements concernant tant la victime que les circonstances de l’infraction s’efforce de les communiquer, dans les conditions prévues par sa législation interne, en temps utile et sous forme complète, à l’Etat partie au nom duquel ladite personne exerçait ses fonctions.
+<sup>2.</sup> Lorsqu’une ou plusieurs des infractions prévues à l’article 2 ont été commises contre une personne jouissant d’une protection internationale, tout État partie qui dispose de renseignements concernant tant la victime que les circonstances de l’infraction s’efforce de les communiquer, dans les conditions prévues par sa législation interne, en temps utile et sous forme complète, à l’État partie au nom duquel ladite personne exerçait ses fonctions.
 
 ###### Art. 6
 
 <sup>1.</sup>
 
-S’il estime que les circonstances le justifient, l’Etat partie sur le territoire duquel se trouve l’auteur présumé de l’infraction prend les mesures appropriées conformément à sa législation interne pour assurer la présence dudit auteur présumé de l’infraction aux fins de la poursuite ou de l’extradition. Ces mesures sont notifiées sans retard directement ou par l’entremise du Secrétaire général de l’Organisation des Nations Unies:
+S’il estime que les circonstances le justifient, l’État partie sur le territoire duquel se trouve l’auteur présumé de l’infraction prend les mesures appropriées conformément à sa législation interne pour assurer la présence dudit auteur présumé de l’infraction aux fins de la poursuite ou de l’extradition. Ces mesures sont notifiées sans retard directement ou par l’entremise du Secrétaire général de l’Organisation des Nations Unies:
 
-- a) à l’Etat où l’infraction a été commise;
-- b) à l’Etat ou aux Etats dont l’auteur présumé de l’infraction a la nationalité ou, si celui-ci est apatride, à l’Etat sur le territoire duquel il réside en permanence;
-- c) à l’Etat ou aux Etats dont la personne jouissant d’une protection internationale a la nationalité ou au nom duquel ou desquels elle exerçait ses fonctions;
-- d) à tous les autres Etats intéressés; et
+- a) à l’État où l’infraction a été commise;
+- b) à l’État ou aux États dont l’auteur présumé de l’infraction a la nationalité ou, si celui-ci est apatride, à l’État sur le territoire duquel il réside en permanence;
+- c) à l’État ou aux États dont la personne jouissant d’une protection internationale a la nationalité ou au nom duquel ou desquels elle exerçait ses fonctions;
+- d) à tous les autres États intéressés; et
 - e) à l’organisation intergouvernementale dont la personne jouissant d’une protection internationale est un fonctionnaire, une personnalité officielle ou un agent.
 
 <sup>2.</sup>
 
 Toute personne à l’égard de laquelle sont prises les mesures visées au paragraphe 1 du présent article est en droit:
 
-- a) de communiquer sans retard avec le représentant compétent le plus proche de l’Etat dont elle a la nationalité ou qui est autrement habilité à protéger ses droits ou, s’il s’agit d’une personne apatride, qui est disposé, sur sa demande, à protéger ses droits; et
-- b) de recevoir la visite d’un représentant de cet Etat.
+- a) de communiquer sans retard avec le représentant compétent le plus proche de l’État dont elle a la nationalité ou qui est autrement habilité à protéger ses droits ou, s’il s’agit d’une personne apatride, qui est disposé, sur sa demande, à protéger ses droits; et
+- b) de recevoir la visite d’un représentant de cet État.
 
 ###### Art. 7
 
-L’Etat partie sur le territoire duquel se trouve l’auteur présumé de l’infraction, s’il n’extrade pas ce dernier, soumet l’affaire, sans aucune exception et sans retard injustifié, à ses autorités compétentes pour l’exercice de l’action pénale, selon une procédure conforme à la législation de cet Etat.
+L’État partie sur le territoire duquel se trouve l’auteur présumé de l’infraction, s’il n’extrade pas ce dernier, soumet l’affaire, sans aucune exception et sans retard injustifié, à ses autorités compétentes pour l’exercice de l’action pénale, selon une procédure conforme à la législation de cet État.
 
 ###### Art. 8
 
-<sup>1.</sup> Pour autant que les infractions prévues à l’article 2 ne figurent pas sur la liste de cas d’extradition dans un traité d’extradition en vigueur entre les Etats parties, elles sont considérées comme y étant comprises. Les Etats parties s’engagent à comprendre ces infractions comme cas d’extradition dans tout traité d’extradition à conclure entre eux.
+<sup>1.</sup> Pour autant que les infractions prévues à l’article 2 ne figurent pas sur la liste de cas d’extradition dans un traité d’extradition en vigueur entre les États parties, elles sont considérées comme y étant comprises. Les États parties s’engagent à comprendre ces infractions comme cas d’extradition dans tout traité d’extradition à conclure entre eux.
 
-<sup>2.</sup> Si un Etat partie qui subordonne l’extradition à l’existence d’un traité est saisi d’une demande d’extradition par un autre Etat partie avec lequel il n’est pas lié par un traité d’extradition, il peut, s’il décide d’extrader, considérer la présente Convention comme constituant la base Juridique de l’extradition à l’égard de ces infractions. L’extradition est soumise aux règles de procédure et aux autres conditions prévues par le droit de l’Etat requis.
+<sup>2.</sup> Si un État partie qui subordonne l’extradition à l’existence d’un traité est saisi d’une demande d’extradition par un autre État partie avec lequel il n’est pas lié par un traité d’extradition, il peut, s’il décide d’extrader, considérer la présente Convention comme constituant la base Juridique de l’extradition à l’égard de ces infractions. L’extradition est soumise aux règles de procédure et aux autres conditions prévues par le droit de l’État requis.
 
-<sup>3.</sup> Les Etats parties qui ne subordonnent pas l’extradition à l’existence d’un traité reconnaissant ces infractions comme constituant entre eux des cas d’extradition soumis aux règles de procédure et aux autres conditions prévues par le droit de l’Etat requis.
+<sup>3.</sup> Les États parties qui ne subordonnent pas l’extradition à l’existence d’un traité reconnaissant ces infractions comme constituant entre eux des cas d’extradition soumis aux règles de procédure et aux autres conditions prévues par le droit de l’État requis.
 
-<sup>4.</sup> Entre Etats parties, ces infractions sont considérées aux fins d’extradition comme ayant été commises tant au lieu de leur perpétration que sur le territoire des Etats tenus d’établir leur compétence en vertu du paragraphe 1 de l’article 3.
+<sup>4.</sup> Entre États parties, ces infractions sont considérées aux fins d’extradition comme ayant été commises tant au lieu de leur perpétration que sur le territoire des États tenus d’établir leur compétence en vertu du paragraphe 1 de l’article 3.
 
 ###### Art. 9
 
@@ -134,29 +134,29 @@ Toute personne contre laquelle une procédure est engagée en raison d’une des
 
 ###### Art. 10
 
-<sup>1.</sup> Les Etats parties s’accordent l’entraide judiciaire la plus large possible dans toute procédure pénale relative aux infractions prévues à l’article 2, y compris en ce qui concerne la communication de tous les éléments de preuve dont ils disposent et qui sont nécessaires aux fins de la procédure.
+<sup>1.</sup> Les États parties s’accordent l’entraide judiciaire la plus large possible dans toute procédure pénale relative aux infractions prévues à l’article 2, y compris en ce qui concerne la communication de tous les éléments de preuve dont ils disposent et qui sont nécessaires aux fins de la procédure.
 
 <sup>2.</sup> Les dispositions du paragraphe 1 du présent article n’affectent pas les obligations relatives à l’entraide Judiciaire stipulées dans tout autre traité.
 
 ###### Art. 11
 
-L’Etat partie dans lequel une action pénale a été engagée contre l’auteur présumé de l’infraction en communique le résultat définitif au Secrétaire général de l’Organisation des Nations Unies, qui en informe les autres Etats parties.
+L’État partie dans lequel une action pénale a été engagée contre l’auteur présumé de l’infraction en communique le résultat définitif au Secrétaire général de l’Organisation des Nations Unies, qui en informe les autres États parties.
 
 ###### Art. 12
 
-Les dispositions de la présente Convention n’affecteront pas l’application des traités sur l’asile, en vigueur à la date d’adoption de ladite Convention, en ce qui concerne les Etats qui sont parties à ces traités; mais un Etat partie à la présente Convention ne pourra invoquer ces traités à l’égard d’un autre Etat partie à la présente Convention qui n’est pas partie à ces traités.
+Les dispositions de la présente Convention n’affecteront pas l’application des traités sur l’asile, en vigueur à la date d’adoption de ladite Convention, en ce qui concerne les États qui sont parties à ces traités; mais un État partie à la présente Convention ne pourra invoquer ces traités à l’égard d’un autre État partie à la présente Convention qui n’est pas partie à ces traités.
 
 ###### Art. 13
 
-<sup>1.</sup> Tout différend entre deux ou plusieurs Etats parties concernant l’interprétation ou l’application de la présente Convention qui n’est pas réglé par voie de négociation est soumis à l’arbitrage, à la demande de l’un d’entre eux. Si, dans les six mois qui suivent la date de la demande d’arbitrage, les parties ne parviennent pas a se mettre d’accord sur l’organisation de l’arbitrage, l’une quelconque d’entre elles peut soumettre le différend à la Cour internationale de Justice, en déposant une requête conformément au Statut de la Cour.
+<sup>1.</sup> Tout différend entre deux ou plusieurs États parties concernant l’interprétation ou l’application de la présente Convention qui n’est pas réglé par voie de négociation est soumis à l’arbitrage, à la demande de l’un d’entre eux. Si, dans les six mois qui suivent la date de la demande d’arbitrage, les parties ne parviennent pas a se mettre d’accord sur l’organisation de l’arbitrage, l’une quelconque d’entre elles peut soumettre le différend à la Cour internationale de Justice, en déposant une requête conformément au Statut de la Cour.
 
-<sup>2.</sup> Tout Etat partie pourra, au moment où il signera la présente Convention, la ratifiera ou y adhérera, déclarer qu’il ne se considère pas lié par les dispositions du paragraphe 1 du présent article. Les autres Etats parties ne seront pas liés par lesdites dispositions envers un Etat partie qui aura formulé une telle réserve.
+<sup>2.</sup> Tout État partie pourra, au moment où il signera la présente Convention, la ratifiera ou y adhérera, déclarer qu’il ne se considère pas lié par les dispositions du paragraphe 1 du présent article. Les autres États parties ne seront pas liés par lesdites dispositions envers un État partie qui aura formulé une telle réserve.
 
-<sup>3.</sup> Tout Etat partie qui aura formulé une réserve conformément aux dispositions du paragraphe 2 du présent article pourra à tout moment lever cette réserve par une notification adressée au Secrétaire général de l’Organisation des Nations Unies.
+<sup>3.</sup> Tout État partie qui aura formulé une réserve conformément aux dispositions du paragraphe 2 du présent article pourra à tout moment lever cette réserve par une notification adressée au Secrétaire général de l’Organisation des Nations Unies.
 
 ###### Art. 14
 
-La présente Convention sera ouverte à la signature à tous les Etats, jusqu’au 31 décembre 1974, au Siège de l’Organisation des Nations Unies, à New York.
+La présente Convention sera ouverte à la signature à tous les États, jusqu’au 31 décembre 1974, au Siège de l’Organisation des Nations Unies, à New York.
 
 ###### Art. 15
 
@@ -164,42 +164,38 @@ La présente Convention sera ratifiée. Les instruments de ratification seront d
 
 ###### Art. 16
 
-La présente Convention restera ouverte à l’adhésion de tout Etat. Les instruments d’adhésion seront déposés auprès du Secrétaire général de l’Organisation des Nations Unies.
+La présente Convention restera ouverte à l’adhésion de tout État. Les instruments d’adhésion seront déposés auprès du Secrétaire général de l’Organisation des Nations Unies.
 
 ###### Art. 17
 
 <sup>1.</sup> La présente Convention entrera en vigueur le trentième jour qui suivra la date de dépôt auprès du Secrétaire général de l’Organisation des Nations Unies du vingt-deuxième instrument de ratification ou d’adhésion.
 
-<sup>2.</sup> Pour chacun des Etats qui ratifieront la Convention ou y adhéreront après le dépôt du vingt-deuxième instrument de ratification ou d’adhésion, la Convention entrera en vigueur le trentième jour après le dépôt par cet Etat de son instrument de ratification ou d’adhésion.
+<sup>2.</sup> Pour chacun des États qui ratifieront la Convention ou y adhéreront après le dépôt du vingt-deuxième instrument de ratification ou d’adhésion, la Convention entrera en vigueur le trentième jour après le dépôt par cet État de son instrument de ratification ou d’adhésion.
 
 ###### Art. 18
 
-<sup>1.</sup> Tout Etat partie peut dénoncer la présente Convention par voie de notification écrite adressée au Secrétaire général de l’Organisation des Nations Unies.
+<sup>1.</sup> Tout État partie peut dénoncer la présente Convention par voie de notification écrite adressée au Secrétaire général de l’Organisation des Nations Unies.
 
 <sup>2.</sup> La dénonciation prendra effet six mois après la date à laquelle la notification aura été reçue par le Secrétaire général de l’Organisation des Nations Unies.
 
 ###### Art. 19
 
-Le Secrétaire général de l’Organisation des Nations Unies notifie à tous les Etats, entre autres:
+Le Secrétaire général de l’Organisation des Nations Unies notifie à tous les États, entre autres:
 
 - a) les signatures apposées à la présente Convention et le dépôt des instruments de ratification ou d’adhésion conformément aux articles 14, 15 et 16, ainsi que les notifications faites en vertu de l’article 18.
 - b) la date à laquelle la présente Convention entrera en vigueur, conformément à l’article 17.
 
 ###### Art. 20
 
-L’original de la présente Convention, dont les textes anglais, chinois, espagnol, français et russe font également foi, sera déposé auprès du Secrétaire général de l’Organisation des Nations Unies, qui en fera tenir copie certifiée conforme à tous les Etats.
+L’original de la présente Convention, dont les textes anglais, chinois, espagnol, français et russe font également foi, sera déposé auprès du Secrétaire général de l’Organisation des Nations Unies, qui en fera tenir copie certifiée conforme à tous les États.
 
 *En foi de quoi,* les soussignés, dûment autorisés par leurs gouvernements respectifs, ont signé la présente Convention ouverte à la signature à New York le 14 décembre 1973.
 
 (Suivent les signatures)
 
-Champ d’application le 1
+Champ d’application le 8 juin 2026
 
-er
-
-mars 2019
-
-| Etats parties | Ratification Adhésion (A) Déclaration de succession (S) |  | Entrée en vigueur |  |
+| États parties | Ratification<br>Adhésion (A)<br>Déclaration de succession (S) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
 | Afghanistan | 24 septembre | 2003 A | 24 octobre | 2003 |
 | Afrique du Sud | 23 septembre | 2003 A | 23 octobre | 2003 |
@@ -252,15 +248,15 @@ mars 2019
 | Danemark | 1<sup>er</sup> juillet | 1975 | 20 février | 1977 |
 | Djibouti | 1<sup>er</sup> juin | 2004 A | 1<sup>er</sup> juillet | 2004 |
 | Dominique | 24 septembre | 2004 A | 24 octobre | 2004 |
-| Egypte | 25 juin | 1986 A | 25 juillet | 1986 |
+| Égypte | 25 juin | 1986 A | 25 juillet | 1986 |
 | El Salvador* | 8 août | 1980 A | 7 septembre | 1980 |
-| Emirats arabes unis | 25 février | 2003 A | 27 mars | 2003 |
-| Equateur | 12 mars | 1975 | 20 février | 1977 |
+| Émirats arabes unis | 25 février | 2003 A | 27 mars | 2003 |
+| Équateur | 12 mars | 1975 | 20 février | 1977 |
 | Espagne | 8 août | 1985 A | 7 septembre | 1985 |
 | Estonie | 21 octobre | 1991 A | 20 novembre | 1991 |
 | Eswatini | 4 avril | 2003 A | 4 mai | 2003 |
-| Etats-Unis* | 26 octobre | 1976 | 20 février | 1977 |
-| Ethiopie* | 16 avril | 2003 A | 16 mai | 2003 |
+| États-Unis* | 26 octobre | 1976 | 20 février | 1977 |
+| Éthiopie* | 16 avril | 2003 A | 16 mai | 2003 |
 | Fidji | 15 mai | 2008 A | 14 juin | 2008 |
 | Finlande* | 31 octobre | 1978 | 30 novembre | 1978 |
 | France* | 26 août | 2003 A | 25 septembre | 2003 |
@@ -277,7 +273,7 @@ mars 2019
 | Haïti | 25 août | 1980 A | 24 septembre | 1980 |
 | Honduras | 29 janvier | 2003 A | 28 février | 2003 |
 | Hongrie | 26 mars | 1975 | 20 février | 1977 |
-| Iles Marshall | 27 janvier | 2003 A | 26 février | 2003 |
+| Îles Marshall | 27 janvier | 2003 A | 26 février | 2003 |
 | Inde* | 11 avril | 1978 A | 11 mai | 1978 |
 | Iran | 12 juillet | 1978 A | 11 août | 1978 |
 | Iraq* | 28 février | 1978 A | 30 mars | 1978 |
@@ -300,7 +296,7 @@ mars 2019
 | Libéria | 30 septembre | 1975 A | 20 février | 1977 |
 | Libye | 25 septembre | 2000 A | 25 octobre | 2000 |
 | Liechtenstein* | 28 novembre | 1994 A | 28 décembre | 1994 |
-| Lituanie* | 23 octobre | 2002 A | 22 novembre | 2002 |
+| Lituanie | 23 octobre | 2002 A | 22 novembre | 2002 |
 | Luxembourg* | 10 mai | 2006 A | 9 juin | 2006 |
 | Macédoine du Nord | 12 mars | 1998 S | 17 novembre | 1991 |
 | Madagascar | 24 septembre | 2003 A | 24 octobre | 2003 |
@@ -326,10 +322,10 @@ mars 2019
 | Nicaragua | 10 mars | 1975 | 20 février | 1977 |
 | Niger | 17 juin | 1985 A | 17 juillet | 1985 |
 | Nigéria | 25 septembre | 2012 A | 25 octobre | 2012 |
-| Nioué | 22 juin | 2009 A | 22 juillet | 2009 |
 | Norvège | 28 avril | 1980 | 28 mai | 1980 |
 | Nouvelle-Zélande* | 12 novembre | 1985 A | 12 décembre | 1985 |
-| Iles Cook | 12 novembre | 1985 A | 12 décembre | 1985 |
+| Îles Cook | 12 novembre | 1985 A | 12 décembre | 1985 |
+| Nioué | 22 juin | 2009 A | 22 juillet | 2009 |
 | Oman | 22 mars | 1988 A | 21 avril | 1988 |
 | Ouganda | 5 novembre | 2003 A | 5 décembre | 2003 |
 | Ouzbékistan | 19 janvier | 1998 A | 18 février | 1998 |
@@ -342,7 +338,7 @@ mars 2019
 | Pays-Bas* ** <sup>a</sup> | 6 décembre | 1988 A | 5 janvier | 1989 |
 | Aruba | 6 décembre | 1988 A | 5 janvier | 1989 |
 | Curaçao | 6 décembre | 1988 A | 5 janvier | 1989 |
-| Partie caraïbe (Bonaire, Sint Eustatius et Saba) | 6 décembre | 1988 A | 5 janvier | 1989 |
+| Partie caraïbe (Bonaire,<br> Sint Eustatius et Saba) | 6 décembre | 1988 A | 5 janvier | 1989 |
 | Sint Maarten | 6 décembre | 1988 A | 5 janvier | 1989 |
 | Pérou* | 25 avril | 1978 A | 25 mai | 1978 |
 | Philippines | 26 novembre | 1976 A | 20 février | 1977 |
@@ -359,17 +355,17 @@ mars 2019
 | Bermudes | 2 mai | 1979 | 1<sup>er</sup> juin | 1979 |
 | Gibraltar | 2 mai | 1979 | 1<sup>er</sup> juin | 1979 |
 | Guernesey | 2 mai | 1979 | 1<sup>er</sup> juin | 1979 |
-| Ile de Man | 2 mai | 1979 | 1<sup>er</sup> juin | 1979 |
-| Iles Cayman | 2 mai | 1979 | 1<sup>er</sup> juin | 1979 |
-| Iles Falkland et dépendances (Géorgie du Sud et îles Sandwich du Sud) | 2 mai | 1979 | 1<sup>er</sup> juin | 1979 |
-| Iles Pitcairn (Ducie, Oeno, Henderson et Pitcairn) | 2 mai | 1979 | 1<sup>er</sup> juin | 1979 |
-| Iles Turques et Caïques | 2 mai | 1979 | 1<sup>er</sup> juin | 1979 |
-| Iles Vierges britanniques | 2 mai | 1979 | 1<sup>er</sup> juin | 1979 |
+| Île de Man | 2 mai | 1979 | 1<sup>er</sup> juin | 1979 |
+| Îles Cayman | 2 mai | 1979 | 1<sup>er</sup> juin | 1979 |
+| Îles Falkland et dépendances<br> (Géorgie du Sud et îles Sandwich du Sud) | 2 mai | 1979 | 1<sup>er</sup> juin | 1979 |
+| Îles Pitcairn (Ducie, Oeno,<br> Henderson et Pitcairn) | 2 mai | 1979 | 1<sup>er</sup> juin | 1979 |
+| Îles Turques et Caïques | 2 mai | 1979 | 1<sup>er</sup> juin | 1979 |
+| Îles Vierges britanniques | 2 mai | 1979 | 1<sup>er</sup> juin | 1979 |
 | Jersey | 2 mai | 1979 | 1<sup>er</sup> juin | 1979 |
 | Montserrat | 2 mai | 1979 | 1<sup>er</sup> juin | 1979 |
-| Sainte-Hélène et dépendances (Ascension et Tristan da Cunha) | 2 mai | 1979 | 1<sup>er</sup> juin | 1979 |
+| Sainte-Hélène et dépendances<br> (Ascension et Tristan da Cunha) | 2 mai | 1979 | 1<sup>er</sup> juin | 1979 |
 | Territoire antarctique britannique | 2 mai | 1979 | 1<sup>er</sup> juin | 1979 |
-| Territoire britannique de l’Océan Indien | 2 mai | 1979 | 1<sup>er</sup> juin | 1979 |
+| Territoire britannique de<br> l’Océan Indien | 2 mai | 1979 | 1<sup>er</sup> juin | 1979 |
 | Russie | 15 janvier | 1976 | 20 février | 1977 |
 | Rwanda | 29 novembre | 1977 | 29 décembre | 1977 |
 | Saint-Kitts-et-Nevis | 28 juillet | 2008 A | 27 août | 2008 |
@@ -404,12 +400,11 @@ mars 2019
 | Vietnam* | 2 mai | 2002 A | 1<sup>er</sup> juin | 2002 |
 | Yémen (Aden)* | 9 février | 1987 A | 11 mars | 1987 |
 | Zambie | 17 octobre | 2016 A | 16 novembre | 2016 |
-| * Réserves et déclarations.** ObjectionsLes réserves, déclarations et objections ne sont pas publiées au RO, à l’exception des réserves et déclarations de la Suisse. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet des Nations Unies: http://treaties.un.org ou obtenus à la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne. |  |  |  |  |
-| <sup>a</sup>Pour le Royaume en Europe. |  |  |  |  |
+| * Réserves et déclarations.** ObjectionsLes réserves, déclarations et objections ne sont pas publiées au RO, à l’exception des réserves et déclarations de la Suisse. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet des Nations Unies: http://treaties.un.org ou obtenus à la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.<sup>a</sup> Pour le Royaume en Europe. |  |  |  |  |
 
 Déclaration
 
-Suisse**<sup>[^3]</sup>**
+Suisse<sup>[^3]</sup>
 
 Le Conseil fédéral suisse interprète les articles 4 et 5, paragraphe 1, de la convention dans le sens que la Suisse s’engage à remplir les obligations qui sont contenues dans les conditions prévues par sa législation interne.
 

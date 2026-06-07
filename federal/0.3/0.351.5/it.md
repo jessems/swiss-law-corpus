@@ -4,8 +4,8 @@ sr: "0.351.5"
 eli: "https://fedlex.data.admin.ch/eli/cc/1985/439_439_439"
 title: "Convenzione del 14 dicembre 1973 sulla prevenzione e la repressione dei reati contro le persone che godono di una protezione internazionale, ivi compresi gli agenti diplomatici"
 lang: "it"
-version: "2019-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1985/439_439_439/20190301/it/xml/fedlex-data-admin-ch-eli-cc-1985-439_439_439-20190301-it-xml-5.xml"
+version: "2026-06-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1985/439_439_439/20260608/it/xml/fedlex-data-admin-ch-eli-cc-1985-439_439_439-20260608-it-xml.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Convenzione<br>sulla prevenzione e la repressione dei reati<br>contro le persone
 
 Conchiusa a Nuova York il 14 dicembre 1973<br>Approvata dall’Assemblea federale il 29 novembre 1984[^1]<br>Istrumento d’adesione depositato dalla Svizzera il 5 marzo 1985<br>Entrata in vigore per la Svizzera il 4 aprile 1985
 
-(Stato 1° marzo 2019)
+(Stato 8 giugno 2026)
 
 Gli Stati contraenti la presente Convenzione,
 
@@ -42,9 +42,9 @@ Ai sensi della presente Convenzione:
 l’espressione «persona che gode di una protezione internazionale» comprende:
 
 - a) ogni capo di Stato, ivi compreso ogni membro di un organo collegiale che esplica le funzioni di capo di Stato in virtù della Costituzione dello Stato in questione; ogni capo di Governo o ogni ministro degli affari esteri quando tale persona si trova in uno Stato straniero, come pure i membri della sua famiglia che lo accompagnano;
-- b) ogni rappresentante, funzionario o personalità ufficiale di uno Stato e ogni funzionario, personalità ufficiale o altro agente di un’organizzazione intergovernativa che, al momento e nel luogo in cui un reato viene commesso contro la sua persona, i suoi locali ufficiali, il suo domicilio privato o i suoi mezzi di trasporto, Può pretendere conformemente al diritto internazionale una protezione speciale contro ogni pregiudizio alla sua persona, alla sua libertà o alla sua dignità, come pure i membri della sua famiglia che fanno parte della sua comunità domestica;
+- b) ogni rappresentante, funzionario o personalità ufficiale di uno Stato e ogni funzionario, personalità ufficiale o altro agente di un’organizzazione intergovernativa che, al momento e nel luogo in cui un reato viene commesso contro la sua persona, i suoi locali ufficiali, il suo domicilio privato o i suoi mezzi di trasporto, Può pretendere conformemente al diritto internazionale una protezione speciale contro ogni pregiudizio alla sua persona, alla sua libertà o alla sua dignità, come pure i membri della sua famiglia che fanno parte della sua comunità domestica.
 
-<sup>2.</sup> l’espressione «presunto autore del reato» comprende ogni persona contro la quale vi sono elementi di prova sufficienti per ritenere di primo acchito che essa ha commesso uno o più reati previsti all’articolo 2 o che vi ha partecipato.
+<sup>2.</sup> L’espressione «presunto autore del reato» comprende ogni persona contro la quale vi sono elementi di prova sufficienti per ritenere di primo acchito che essa ha commesso uno o più reati previsti all’articolo 2 o che vi ha partecipato.
 
 ###### Art. 2
 
@@ -55,7 +55,7 @@ L’atto intenzionale:
 - a) di commettere un omicidio, un rapimento o un altro attacco contro la persona o la libertà di una persona che gode di una protezione internazionale;
 - b) di commettere, ricorrendo alla violenza e prendendo di mira i locali ufficiali, l’alloggio privato o i mezzi di trasporto di una persona che gode di una protezione internazionale, un attacco di natura tale da mettere in pericolo la sua persona o la sua libertà;
 - c) di minacciare di commettere un tale attacco;
-- d) di tentare di commettere un tale attacco, o
+- d) di tentare di commettere un tale attacco; o
 - e) di partecipare quale complice a un tale attacco, è considerato da ogni Stato contraente come un reato ai sensi della propria legislazione interna.
 
 <sup>2.</sup> Ogni Stato contraente rende questi reati passibili di pene appropriate che prendono in considerazione la loro gravità.
@@ -98,7 +98,7 @@ Se lo ritiene giustificato dalle circostanze, lo Stato contraente sul cui territ
 - a) allo Stato in cui il reato è stato commesso;
 - b) allo Stato o agli Stati di cui il presunto autore del reato ha la cittadinanza o, se questi è apolide, allo Stato sul cui territorio risiede in permanenza;
 - c) allo Stato o agli Stati di cui la persona che gode di una protezione internazionale ha la cittadinanza o per conto del quale esercitava le sue funzioni;
-- d) a tutti gli altri Stati interessati, e
+- d) a tutti gli altri Stati interessati; e
 - e) all’organizzazione intergovernativa di cui la persona che gode di una protezione internazionale è un funzionario, una personalità ufficiale o un agente.
 
 <sup>2.</sup>
@@ -187,9 +187,9 @@ L’originale della presente Convenzione, i cui testi cinese, francese, inglese,
 
 (Seguono le firme)
 
-Campo d’applicazione il 1° marzo 2019
+Campo d’applicazione l’8 giugno 2026
 
-| Stati partecipanti | Ratifica Adesione (A) Dichiarazione di successione (S) |  | Entrata in vigore |  |
+| Stati partecipanti | Ratifica<br>Adesione (A)<br>Dichiarazione di successione (S) |  | Entrata in vigore |  |
 |---|---|---|---|---|
 | Afghanistan | 24 settembre | 2003 A | 24 ottobre | 2003 |
 | Albania | 22 gennaio | 2002 A | 21 febbraio | 2002 |
@@ -289,7 +289,7 @@ Campo d’applicazione il 1° marzo 2019
 | Liberia | 30 settembre | 1975 A | 20 febbraio | 1977 |
 | Libia | 25 settembre | 2000 A | 25 ottobre | 2000 |
 | Liechtenstein<sup>*</sup> | 28 novembre | 1994 A | 28 dicembre | 1994 |
-| Lituania<sup>*</sup> | 23 ottobre | 2002 A | 22 novembre | 2002 |
+| Lituania | 23 ottobre | 2002 A | 22 novembre | 2002 |
 | Lussemburgo<sup>*</sup> | 10 maggio | 2006 A | 9 giugno | 2006 |
 | Macedonia del Nord | 12 marzo | 1998 S | 17 novembre | 1991 |
 | Madagascar | 24 settembre | 2003 A | 24 ottobre | 2003 |
@@ -315,15 +315,15 @@ Campo d’applicazione il 1° marzo 2019
 | Nicaragua | 10 marzo | 1975 | 20 febbraio | 1977 |
 | Niger | 17 giugno | 1985 A | 17 luglio | 1985 |
 | Nigeria | 25 settembre | 2012 A | 25 ottobre | 2012 |
-| Niue | 22 giugno | 2009 A | 22 luglio | 2009 |
 | Norvegia | 28 aprile | 1980 | 28 maggio | 1980 |
 | Nuova Zelanda<sup>*</sup> | 12 novembre | 1985 A | 12 dicembre | 1985 |
 | Isole Cook | 12 novembre | 1985 A | 12 dicembre | 1985 |
+| Niue | 22 giugno | 2009 A | 22 luglio | 2009 |
 | Oman | 22 marzo | 1988 A | 21 aprile | 1988 |
 | Paesi Bassi<sup>* **</sup> <sup>a</sup> | 6 dicembre | 1988 A | 5 gennaio | 1989 |
 | Aruba | 6 dicembre | 1988 A | 5 gennaio | 1989 |
 | Curaçao | 6 dicembre | 1988 A | 5 gennaio | 1989 |
-| Parte caraibica (Bonaire, Sant’Eustachio e Saba) | 6 dicembre | 1988 A | 5 gennaio | 1989 |
+| Parte caraibica (Bonaire, <br> Sant’Eustachio e Saba) | 6 dicembre | 1988 A | 5 gennaio | 1989 |
 | Sint Maarten | 6 dicembre | 1988 A | 5 gennaio | 1989 |
 | Pakistan<sup>*</sup> | 29 marzo | 1976 A | 20 febbraio | 1977 |
 | Palau | 14 novembre | 2001 A | 14 dicembre | 2001 |
@@ -343,14 +343,15 @@ Campo d’applicazione il 1° marzo 2019
 | Guernesey | 2 maggio | 1979 | 1° giugno | 1979 |
 | Isola di Man | 2 maggio | 1979 | 1° giugno | 1979 |
 | Isole Caimane | 2 maggio | 1979 | 1° giugno | 1979 |
-| Isole Falkland e dipendenze (Georgia del Sud e Isole <br> Sandwich del Sud) | 2 maggio | 1979 | 1° giugno | 1979 |
+| Isole Falkland e dipendenze<br> (Georgia del Sud e Isole <br> Sandwich del Sud) | 2 maggio | 1979 | 1° giugno | 1979 |
+| Isole Pitcairn (Ducie, Oeno,<br> Henderson e Pitcairn) | 2 maggio | 1979 | 1° giugno | 1979 |
 | Isole Turche e Caicos | 2 maggio | 1979 | 1° giugno | 1979 |
 | Isole Vergini britanniche | 2 maggio | 1979 | 1° giugno | 1979 |
 | Jersey | 2 maggio | 1979 | 1° giugno | 1979 |
 | Montserrat | 2 maggio | 1979 | 1° giugno | 1979 |
 | Sant’Elena e dipendenze <br> (Ascension e Tristan da Cunha) | 2 maggio | 1979 | 1° giugno | 1979 |
 | Terra antartica britannica | 2 maggio | 1979 | 1° giugno | 1979 |
-| Territorio britannico dell’Oceano Indiano | 2 maggio | 1979 | 1° giugno | 1979 |
+| Territorio britannico dell’Oceano<br> Indiano | 2 maggio | 1979 | 1° giugno | 1979 |
 | Rep. Centrafricana | 19 febbraio | 2008 A | 20 marzo | 2008 |
 | Romania | 15 agosto | 1978 | 14 settembre | 1978 |
 | Ruanda | 29 novembre | 1977 | 29 dicembre | 1977 |
@@ -391,14 +392,13 @@ Campo d’applicazione il 1° marzo 2019
 | Uzbekistan | 19 gennaio | 1998 A | 18 febbraio | 1998 |
 | Venezuela<sup>*</sup> | 19 aprile | 2005 A | 19 maggio | 2005 |
 | Vietnam<sup>*</sup> | 2 maggio | 2002 A | 1° giugno | 2002 |
-| Yemen<sup>*</sup> | 9 febbraio | 1987 A | 11 marzo | 1987 |
+| Yemen (Aden)<sup>*</sup> | 9 febbraio | 1987 A | 11 marzo | 1987 |
 | Zambia | 17 ottobre | 2016 A | 16 novembre | 2016 |
-| * Riserve e dichiarazioni.** Obiezioni.Le riserve, dichiarazioni e obiezioni non sono pubblicate nella RU, eccetto le riserve e dichiarazioni della Svizzera. Il testo, in francese e inglese, può essere consultare sul sito Internet dell’Organizzazione delle Nazioni Unite: http://treaties.un.org/ oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna. |  |  |  |  |
-| <sup>a</sup>Al Regno in Europa. |  |  |  |  |
+| * Riserve e dichiarazioni.** Obiezioni.Le riserve, dichiarazioni e obiezioni non sono pubblicate nella RU, eccetto le riserve e dichiarazioni della Svizzera. Il testo, in francese e inglese, può essere consultare sul sito Internet dell’Organizzazione delle Nazioni Unite: http://treaties.un.org/ oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.<sup>a</sup> Al Regno in Europa. |  |  |  |  |
 
 Dichiarazione
 
-Svizzera**[^3]**
+Svizzera[^3]
 
 Il Consiglio federale svizzero interpreta l’articolo 4 e l’articolo 5 paragrafo 1 della convenzione nel senso che la Svizzera si impegna ad adempiere gli obblighi ivi contenuti alle condizioni previste dalla sua legislazione interna.
 
