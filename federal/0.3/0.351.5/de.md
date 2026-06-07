@@ -4,8 +4,8 @@ sr: "0.351.5"
 eli: "https://fedlex.data.admin.ch/eli/cc/1985/439_439_439"
 title: "Übereinkommen vom 14. Dezember 1973 über die Verhütung, Verfolgung und Bestrafung von Straftaten gegen völkerrechtlich geschützte Personen, einschliesslich Diplomaten"
 lang: "de"
-version: "2019-03-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1985/439_439_439/20190301/de/xml/fedlex-data-admin-ch-eli-cc-1985-439_439_439-20190301-de-xml-5.xml"
+version: "2026-06-08"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1985/439_439_439/20260608/de/xml/fedlex-data-admin-ch-eli-cc-1985-439_439_439-20260608-de-xml.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ AS **1985** 439; BBl **1984** I 629
 
 Abgeschlossen in New York am 14. Dezember 1973 <br>Von der Bundesversammlung genehmigt am 29. November 1984[^1] <br>Schweizerische Beitrittsurkunde hinterlegt am 5. März 1985 <br>In Kraft getreten für die Schweiz am 4. April 1985
 
-(Stand am 1. März 2019)
+(Stand am 8. Juni 2026)
 
 Die Vertragsstaaten dieses Übereinkommens,
 
@@ -187,7 +187,7 @@ Die Urschrift dieses Übereinkommens, dessen chinesischer, englischer, französi
 
 (Es folgen die Unterschriften)
 
-Geltungsbereich am 1. März 2019
+Geltungsbereich am 8. Juni 2026
 
 | Vertragsstaaten | Ratifikation Beitritt (B) Nachfolgeerklärung (N) |  | Inkrafttreten |  |
 |---|---|---|---|---|
@@ -285,7 +285,7 @@ Geltungsbereich am 1. März 2019
 | Liberia | 30. September | 1975 B | 20. Februar | 1977 |
 | Libyen | 25. September | 2000 B | 25. Oktober | 2000 |
 | Liechtenstein* | 28. November | 1994 B | 28. Dezember | 1994 |
-| Litauen* | 23. Oktober | 2002 B | 22. November | 2002 |
+| Litauen | 23. Oktober | 2002 B | 22. November | 2002 |
 | Luxemburg* | 10. Mai | 2006 B | 9. Juni | 2006 |
 | Madagaskar | 24. September | 2003 B | 24. Oktober | 2003 |
 | Malawi* | 14. März | 1977 B | 13. April | 1977 |
@@ -310,6 +310,7 @@ Geltungsbereich am 1. März 2019
 | Nepal | 9. März | 1990 B | 8. April | 1990 |
 | Neuseeland* | 12. November | 1985 B | 12. Dezember | 1985 |
 | Cook-Inseln | 12. November | 1985 B | 12. Dezember | 1985 |
+| Niue | 22. Juni | 2009 B | 22. Juli | 2009 |
 | Nicaragua | 10. März | 1975 | 20. Februar | 1977 |
 | Niederlande* ** <sup>a</sup> | 6. Dezember | 1988 B | 5. Januar | 1989 |
 | Aruba | 6. Dezember | 1988 B | 5. Januar | 1989 |
@@ -318,7 +319,6 @@ Geltungsbereich am 1. März 2019
 | Sint Maarten | 6. Dezember | 1988 B | 5. Januar | 1989 |
 | Niger | 17. Juni | 1985 B | 17. Juli | 1985 |
 | Nigeria | 25. September | 2012 B | 25. Oktober | 2012 |
-| Niue | 22. Juni | 2009 B | 22. Juli | 2009 |
 | Nordmazedonien | 12. März | 1998 N | 17. November | 1991 |
 | Norwegen | 28. April | 1980 | 28. Mai | 1980 |
 | Oman | 22. März | 1988 B | 21. April | 1988 |
@@ -394,11 +394,11 @@ Geltungsbereich am 1. März 2019
 | Vietnam* | 2. Mai | 2002 B | 1. Juni | 2002 |
 | Zentralafrikanische Republik | 19. Februar | 2008 B | 20. März | 2008 |
 | Zypern | 24. Dezember | 1975 B | 20. Februar | 1977 |
-| * Vorbehalte und Erklärungen.** Einwendungen.Die Vorbehalte, Erklärungen und Einwendungen werden in der AS nicht veröffentlicht, <br>mit Ausnahme der Erklärung der Schweiz. Die französischen und englischen Texte können auf der Internetseite der Vereinten Nationen: http://treaties.un.org/ eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern bezogen werden.<sup>a</sup>Für das Königreich in Europa. |  |  |  |  |
+| * Vorbehalte und Erklärungen.** Einwendungen.Die Vorbehalte, Erklärungen und Einwendungen werden in der AS nicht veröffentlicht, <br>mit Ausnahme der Erklärung der Schweiz. Die französischen und englischen Texte können auf der Internetseite der Vereinten Nationen: http://treaties.un.org/ eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern bezogen werden.<sup>a</sup> Für das Königreich in Europa. |  |  |  |  |
 
 Erklärung
 
-Schweiz**[^3]**
+Schweiz[^3]
 
 Der Schweizerische Bundesrat interpretiert die Artikel 4 und 5 Absatz 1 des Übereinkommens dahingehend, dass die Schweiz die in den betreffenden Bestimmungen enthaltenen Verpflichtungen in dem vom Landesrecht gesetzten Rahmen erfüllt.
 
