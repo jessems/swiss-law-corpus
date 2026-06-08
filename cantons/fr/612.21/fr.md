@@ -3,8 +3,8 @@ jurisdiction: "FR"
 number: "612.21"
 title: "Verordnung über die massgebenden Beträge gemäss der letzten Staatsrechnung"
 lang: "fr"
-version: "2025-06-03"
-source: "https://bdlf.fr.ch/api/fr/texts_of_law/612.21/versions/8196/show_as_json"
+version: "2026-06-09"
+source: "https://bdlf.fr.ch/api/fr/texts_of_law/612.21/versions/8620/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/6218"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Ordonnance précisant certains montants liés aux derniers comptes de l'Etat
 
-du 03.06.2025 (version entrée en vigueur le 03.06.2025)
+du 09.06.2026 (version entrée en vigueur le 09.06.2026)
 
 Le Conseil d'Etat du canton de Fribourg
 
@@ -25,7 +25,7 @@ Vu l'article 134b de la loi du 6 avril 2001 sur l'exercice des droits politiques
 
 Vu les articles 30, 43 et 44 de la loi du 25 novembre 1994 sur les finances de l'Etat (LFE);
 
-Vu le décret du 21 mai 2025 relatif au compte d'Etat du canton de Fribourg pour l'année 2024;
+Vu le décret du 21 mai 2026 relatif au compte d'Etat du canton de Fribourg pour l'année 2025;
 
 Considérant:
 
@@ -39,46 +39,46 @@ Arrête:
 
 ###### Art. 1
 
-<sup>1</sup> Les comptes de référence pour le calcul des montants mentionnés à l'article 2 sont les derniers comptes arrêtés par le Grand Conseil avant l'adoption du projet de loi ou de décret par le Conseil d'Etat ou avant la décision du Conseil d'Etat.
+<sup>1</sup> Les comptes de référence pour le calcul des montants mentionnés à l'article 2 sont les derniers comptes qu'a arrêtés le Grand Conseil avant l'adoption du projet de loi ou de décret par le Conseil d'Etat ou avant la décision du Conseil d'Etat.
 
 ###### Art. 2
 
-<sup>1</sup> Sur la base des comptes 2024 de l'Etat de Fribourg adoptés par le Grand Conseil le 21 mai 2025, les montants déterminants à prendre en considération sont les suivants:
+<sup>1</sup> Sur la base des comptes 2025 de l'Etat de Fribourg adoptés par le Grand Conseil le 21 mai 2026, les montants déterminants à prendre en considération sont les suivants:
 
 | Bases constitutionnelles et légales | Taux | Base de référence | Montants |
 |---|---|---|---|
-| ♦ Constitution du canton de Fribourg du 16 mai 2004 (art. 45 et 46) |  |  |  |
-| – Referendum financier obligatoire | > 1 % | Total des dépenses \* | > Fr. 45'940'183 |
-| – Referendum financier facultatif | > ¼ % | Total des dépenses \* | > Fr. 11'485'046 |
-| ♦ Loi du 6 septembre 2006 sur le Grand Conseil (art. 141) |  |  |  |
-| – Dépenses uniques | > ⅛ % | Total des dépenses \* | > Fr. 5'742'523 |
-| – Dépenses périodiques | > 1/40 % | Total des dépenses \* | > Fr. 1'148'505 |
-| – Diminution de recettes | > ⅛ % | Total des dépenses \* | > Fr. 5'742'523 |
-| ♦ Loi du 6 avril 2001 sur l'exercice des droits politiques (art. 134b) |  |  |  |
-| – Crédits d'étude | > ½ ‰ | Total des dépenses \* | > Fr. 2'297'009 |
-| ♦ Loi du 25 novembre 1994 sur les finances de l'Etat |  |  |  |
-| – Art. 30: crédit d'engagement pour les dépenses d'investissements, de transformation et de rénovation et pour les subventions d'investissements | > ⅛ % | Total des dépenses \* | > Fr. 5'742'523 |
+| **Constitution du canton de Fribourg du 16 mai 2004 (art. 45 et 46)** |  |  |  |
+| – Referendum financier obligatoire | > 1 % | Total des dépenses \* | > Fr. 47'789'550 |
+| – Referendum financier facultatif | > ¼ % | Total des dépenses \* | > Fr. 11'947'388 |
+| **Loi du 6 septembre 2006 sur le Grand Conseil (art. 141)** |  |  |  |
+| – Dépenses uniques | > ⅛ % | Total des dépenses \* | > Fr. 5'973'694 |
+| – Dépenses périodiques | > 1/40 % | Total des dépenses \* | > Fr. 1'194'739 |
+| – Diminution de recettes | > ⅛ % | Total des dépenses \* | > Fr. 5'973'694 |
+| **Loi du 6 avril 2001 sur l'exercice des droits politiques (art. 134b)** |  |  |  |
+| – Crédits d'étude | > ½ ‰ | Total des dépenses \* | > Fr. 2'389'478 |
+| **Loi du 25 novembre 1994 sur les finances de l'Etat** |  |  |  |
+| – Art. 30: crédit d'engagement pour les dépenses d'investissements, de transformation et de rénovation et pour les subventions d'investissements | > ⅛ % | Total des dépenses \* | > Fr. 5'973'694 |
 | – Art. 43: compétences financières du Grand Conseil |  |  |  |
-| • achat et aliénation du patrimoine financier | > ½ % | Total des charges \*\* | > Fr. 21'701'020 |
-| • autres compétences financières | > 0,2 ‰ | Total des charges \*\* | > Fr. 868'041 |
+| • achat et aliénation du patrimoine financier | > ½ % | Total des charges \*\* | > Fr. 22'744'976 |
+| • autres compétences financières | > 0,2 ‰ | Total des charges \*\* | > Fr. 909'799 |
 | – Art. 44: compétences financières du Conseil d'Etat |  |  |  |
-| • achat et aliénation du patrimoine financier | ≤ ½ % | Total des charges \*\* | ≤ Fr. 21'701'020 |
-| • autres compétences financières | ≤ 0,2 ‰ | Total des charges \*\* | ≤ Fr. 868'041 |
+| • achat et aliénation du patrimoine financier | ≤ ½ % | Total des charges \*\* | ≤ Fr. 22'744'976 |
+| • autres compétences financières | ≤ 0,2 ‰ | Total des charges \*\* | ≤ Fr.909'799 |
 
-\* Total des charges et dépenses 2024: page 2 du fascicule des comptes de l'Etat de Fribourg 2024.
+\* Total des charges et dépenses 2025: page 5 des comptes de l'Etat de Fribourg 2025.
 
-\*\* Total des charges du compte de résultat 2024: page 2 du fascicule des comptes de l'Etat de Fribourg 2024.
+\*\* Total des charges du compte de résultat 2025: page 5 des comptes de l'Etat de Fribourg 2025.
 
-2025_035
+2026_049
 
 # Tableau des modifications – Par date d'adoption
 
 | Adoption | Elément touché | Type de modification | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
-| 03.06.2025 | Acte | acte de base | 03.06.2025 | 2025_035 |
+| 09.06.2026 | Acte | acte de base | 09.06.2026 | 2026_049 |
 
 # Tableau des modifications – Par article
 
 | Elément touché | Type de modification | Adoption | Entrée en vigueur | Source (ROF depuis 2002) |
 |---|---|---|---|---|
-| Acte | acte de base | 03.06.2025 | 03.06.2025 | 2025_035 |
+| Acte | acte de base | 09.06.2026 | 09.06.2026 | 2026_049 |
