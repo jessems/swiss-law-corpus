@@ -4,8 +4,8 @@ sr: "0.814.012"
 eli: "https://fedlex.data.admin.ch/eli/cc/2017/619"
 title: "Accord de Paris du 12 décembre 2015 (Accord sur le climat)"
 lang: "fr"
-version: "2024-07-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/619/20240723/fr/xml/fedlex-data-admin-ch-eli-cc-2017-619-20240723-fr-xml-2.xml"
+version: "2026-06-09"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/619/20260609/fr/xml/fedlex-data-admin-ch-eli-cc-2017-619-20260609-fr-xml.xml"
 format: "akn"
 ---
 
@@ -21,7 +21,7 @@ Accord de Paris
 
 Conclu à Paris le 12 décembre 2015<br>Approuvé par l’Assemblée fédérale le 16 juin 2017[^2]<br>Instrument de ratification déposé par la Suisse le 6 octobre 2017<br>Entré en vigueur pour la Suisse le 5 novembre 2017
 
-(État le 23 juillet 2024)
+(État le 9 juin 2026)
 
 Les Parties au présent Accord,
 
@@ -448,7 +448,7 @@ Fait à Paris le douze décembre deux mille quinze.
 
 (Suivent les signatures)
 
-Champ d’application le 23 juillet 2024
+Champ d’application le 9 juin 2026
 
 | États parties | Ratification<br>Adhésion (A) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
@@ -514,7 +514,6 @@ Champ d’application le 23 juillet 2024
 | Espagne* | 12 janvier | 2017 | 11 février | 2017 |
 | Estonie | 4 novembre | 2016 | 4 décembre | 2016 |
 | Eswatini | 21 septembre | 2016 | 4 novembre | 2016 |
-| États-Unis | 20 janvier | 2021 | 19 février | 2021 |
 | Éthiopie | 9 mars | 2017 | 8 avril | 2017 |
 | Fidji | 22 avril | 2016 | 4 novembre | 2016 |
 | Finlande | 14 novembre | 2016 | 14 décembre | 2016 |
@@ -654,7 +653,7 @@ Champ d’application le 23 juillet 2024
 | Vietnam | 3 novembre | 2016 | 3 décembre | 2016 |
 | Zambie | 9 décembre | 2016 | 8 janvier | 2017 |
 | Zimbabwe | 7 août | 2017 | 6 septembre | 2017 |
-| * Réserves et déclarations.** Objections.Les réserves, déclarations et objections ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet de l’Organisation des Nations Unies (ONU): http://treaties.un.org > Enregistrement et Publication > Recueil des Traités des Nations Unies, ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.<sup>a</sup> L’Accord s’applique aux Tokélaou.<sup>b</sup> Pour la partie européenne des Pays-Bas. |  |  |  |  |
+| * Réserves et déclarations.** Objections.Les réserves, déclarations et objections ne sont pas publiées au RO. Les textes en français et en anglais peuvent être consultés à l’adresse du site Internet de l’Organisation des Nations Unies (ONU): http://treaties.un.org , ou obtenus auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne.<sup>a</sup> L’Accord s’applique aux Tokélaou.<sup>b</sup> Pour la partie européenne des Pays-Bas. |  |  |  |  |
 
 [^1]: Erratum du 8 déc. 2020 (RO 2020 5373).
 [^2]: RO 2017 5733
