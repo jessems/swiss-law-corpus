@@ -4,8 +4,8 @@ sr: "0.814.012"
 eli: "https://fedlex.data.admin.ch/eli/cc/2017/619"
 title: "Accordo di Parigi del 12 dicembre 2015 (Accordo sul clima)"
 lang: "it"
-version: "2024-07-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/619/20240723/it/xml/fedlex-data-admin-ch-eli-cc-2017-619-20240723-it-xml-2.xml"
+version: "2026-06-09"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/619/20260609/it/xml/fedlex-data-admin-ch-eli-cc-2017-619-20260609-it-xml.xml"
 format: "akn"
 ---
 
@@ -21,7 +21,7 @@ Accordo di Parigi
 
 Concluso a Parigi il 12 dicembre 2015<br>Approvato dall’Assemblea federale il 16 giugno 2017[^2]<br>Ratificato con strumenti depositati dalla Svizzera il 6 ottobre 2017<br>Entrato in vigore per la Svizzera il 5 novembre 2017
 
-(Stato 23 luglio 2024)
+(Stato 9 giugno 2026)
 
 Le Parti del presente Accordo,
 
@@ -447,7 +447,7 @@ Fatto a Parigi, il 12 dicembre 2015.
 
 (Seguono le firme)
 
-Campo d’applicazione il 23 luglio 2024
+Campo d’applicazione il 9 giugno 2026
 
 | Stati partecipanti | Ratifica<br>Adesione (A) |  | Entrata in vigore |  |
 |---|---|---|---|---|
@@ -624,7 +624,6 @@ Campo d’applicazione il 23 luglio 2024
 | Somalia | 22 aprile | 2016 | 4 novembre | 2016 |
 | Spagna* | 12 gennaio | 2017 | 11 febbraio | 2017 |
 | Sri Lanka | 21 settembre | 2016 | 4 novembre | 2016 |
-| Stati Uniti | 20 gennaio | 2021 | 19 febbraio | 2021 |
 | Sudafrica | 1° novembre | 2016 | 1° dicembre | 2016 |
 | Sudan | 2 agosto | 2017 | 1° settembre | 2017 |
 | Sudan del Sud | 23 febbraio | 2021 | 25 marzo | 2021 |
@@ -653,9 +652,7 @@ Campo d’applicazione il 23 luglio 2024
 | Vietnam | 3 novembre | 2016 | 3 dicembre | 2016 |
 | Zambia | 9 dicembre | 2016 | 8 gennaio | 2017 |
 | Zimbabwe | 7 agosto | 2017 | 6 settembre | 2017 |
-| * Riserve e dichiarazioni.** Obiezioni.Le riserve, dichiarazioni e obiezioni non sono pubblicate nella RU. I testi in francese e in inglese si possono consultare sul sito internet dell’Organizzazione delle Nazioni Unite (ONU: https://treaties.un.org/ > Enregistrement et Publication > Recueil des Traités des Nations Unies o richiedere alla Direzione del diritto internazionale pubblico (DDIP), Sezione dei trattati internazionali, 3003 Berna. |  |  |  |  |
-| <sup>a</sup> L’Acc. si applica a Tokelau. |  |  |  |  |
-| <sup>b</sup> Per il territorio europeo dei Paesi Bassi. |  |  |  |  |
+| * Riserve e dichiarazioni.** Obiezioni.Le riserve, dichiarazioni e obiezioni non sono pubblicate nella RU. I testi in francese e in inglese si possono consultare sul sito internet dell’Organizzazione delle Nazioni Unite (ONU): https://treaties.un.org o richiedere alla Direzione del diritto internazionale pubblico (DDIP), Sezione dei trattati internazionali, 3003 Berna.<sup>a</sup> L’Acc. si applica a Tokelau.<sup>b</sup> Per il territorio europeo dei Paesi Bassi. |  |  |  |  |
 
 [^1]: Correzione dell’8 dic. 2020 (RU 2020 5373).
 [^2]: RU 2017 5733

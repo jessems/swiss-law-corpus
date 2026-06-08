@@ -4,8 +4,8 @@ sr: "0.814.012"
 eli: "https://fedlex.data.admin.ch/eli/cc/2017/619"
 title: "Übereinkommen von Paris vom 12. Dezember 2015 (Klimaübereinkommen)"
 lang: "de"
-version: "2024-07-23"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/619/20240723/de/xml/fedlex-data-admin-ch-eli-cc-2017-619-20240723-de-xml-2.xml"
+version: "2026-06-09"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/619/20260609/de/xml/fedlex-data-admin-ch-eli-cc-2017-619-20260609-de-xml.xml"
 format: "akn"
 ---
 
@@ -27,7 +27,7 @@ Ratifikationsurkunde von der Schweiz hinterlegt am 6. Oktober 2017
 
 In Kraft getreten für die Schweiz am 5. November 2017
 
-(Stand am 23. Juli 2024)
+(Stand am 9. Juni 2026)
 
 Die Vertragsparteien dieses Übereinkommens,
 
@@ -453,7 +453,7 @@ Geschehen zu Paris am 12. Dezember 2015.
 
 (Es folgen die Unterschriften)
 
-Geltungsbereich am 23. Juli 2024
+Geltungsbereich am 9. Juni 2026
 
 | Vertragsstaaten | Ratifikation <br>Beitritt (B) |  | Inkrafttreten |  |
 |---|---|---|---|---|
@@ -650,7 +650,6 @@ Geltungsbereich am 23. Juli 2024
 | Vanuatu* | 21. September | 2016 | 4. November | 2016 |
 | Venezuela | 21. Juli | 2017 | 20. August | 2017 |
 | Vereinigte Arabische Emirate | 21. September | 2016 | 4. November | 2016 |
-| Vereinigte Staaten | 20. Januar | 2021 | 19. Februar | 2021 |
 | Vereinigtes Königreich | 18. November | 2016 | 18. Dezember | 2016 |
 | Gibraltar | 23. September | 2022 | 23. September | 2022 |
 | Guernsey | 6. Dezember | 2023 | 6. Dezember | 2023 |
@@ -659,7 +658,7 @@ Geltungsbereich am 23. Juli 2024
 | Vietnam | 3. November | 2016 | 3. Dezember | 2016 |
 | Zentralafrikanische Republik | 11. Oktober | 2016 | 10. November | 2016 |
 | Zypern | 4. Januar | 2017 | 3. Februar | 2017 |
-| * Vorbehalte und Erklärungen.** Einwendungen.Die Vorbehalte, Erklärungen und Einwendungen werden in der AS nicht veröffentlicht. Die französischen und englischen Texte können auf der Internetseite der Vereinten Nationen: <br>http://treaties.un.org/ eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.<sup>a</sup> Das Abkommen gilt nicht für Tokelau.<sup>b</sup> Für den europäischen Teil der Niederlande. |  |  |  |  |
+| * Vorbehalte und Erklärungen.** Einwendungen.Die Vorbehalte, Erklärungen und Einwendungen werden in der AS nicht veröffentlicht. Die französischen und englischen Texte können auf der Internetseite der Vereinten Nationen: <br> http://treaties.un.org/ eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.<sup>a</sup> Das Abkommen gilt nicht für Tokelau.<sup>b</sup> Für den europäischen Teil der Niederlande. |  |  |  |  |
 
 [^1]: Amtliche deutsche Übersetzung des Originaltexts.
 [^2]: Berichtigung vom 8. Dez. 2020 (AS 2020 5373).
