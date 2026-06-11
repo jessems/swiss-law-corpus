@@ -4,8 +4,8 @@ sr: "0.748.0"
 eli: "https://fedlex.data.admin.ch/eli/cc/63/1377_1378_1381"
 title: "Convenzione del 7 dicembre 1944 relativa all'aviazione civile internazionale"
 lang: "it"
-version: "2025-11-27"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/63/1377_1378_1381/20251127/it/xml/fedlex-data-admin-ch-eli-cc-63-1377_1378_1381-20251127-it-xml-2.xml"
+version: "2026-06-12"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/63/1377_1378_1381/20260612/it/xml/fedlex-data-admin-ch-eli-cc-63-1377_1378_1381-20260612-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Convenzione<br>relativa all’aviazione civile internazionale<sup>[^1]</sup>
 
 Conchiusa a Chicago il 7 dicembre 1944<br>Approvata dall’Assemblea federale il 13 dicembre 1946<br>Ratificazione depositata dalla Svizzera il 6 febbraio 1947<br>Entrata in vigore per la Svizzera il 4 aprile 1947
 
-(Stato 27 novembre 2025)
+(Stato 12 giugno 2026)
 
 *Preambolo*
 
@@ -331,7 +331,7 @@ I poteri e gli obblighi dell’Assemblea sono i seguenti:
 
 ###### Art. 50 Composizione ed elezione del Consiglio
 
-- a) Il Consiglio è un organismo permanente che risponde davanti all’Assemblea. È composto di trentasei Stati contraenti eletti dall’Assemblea stessa.[^8] Si procederà ad un’elezione durante la prima sessione dell’Assemblea, ed in seguito ogni tre anni; i membri del Consiglio eletti in tal modo resteranno in carica fino all’elezione seguente.
+- a)[^8] Il Consiglio è un organismo permanente che risponde davanti all’Assemblea. È composto di quaranta Stati contraenti eletti dall’Assemblea stessa. Si procederà ad un’elezione durante la prima sessione dell’Assemblea, ed in seguito ogni tre anni; i membri del Consiglio eletti in tal modo resteranno in carica fino all’elezione seguente.
 - b) Eleggendo i membri del Consiglio, l’Assemblea deve accordare una rappresentanza adeguata: 1) agli Stati più importanti in materia di trasporti aerei; 2) agli Stati che contribuiscono maggiormente in materia d’impianti e servizi di navigazione aerea civile internazionale, se non sono altrimenti rappresentati; 3) agli Stati la cui designazione garantirà la rappresentanza nel Consiglio di tutte le principali regioni geografiche del mondo, se non sono altrimenti rappresentati. Le vacanze in seno al Consiglio sono colmate non appena possibile dall’Assemblea; ogni Stato contraente eletto in tal modo resta in carica fino allo spirare del mandato del suo predecessore.
 - c) Nessun rappresentante di uno Stato contraente in seno al Consiglio può partecipare in modo attivo o avere un interesse finanziario nell’esercizio di un servizio aereo internazionale.
 
@@ -382,9 +382,9 @@ Il Consiglio può:
 
 ## Capo X: La Commissione di Navigazione aerea
 
-###### Art. 56[^9] Nomina della Commissione
+###### Art. 56 Nomina della Commissione
 
-La Commissione di Navigazione aerea è composta di diciannove membri nominati dal Consiglio tra le persone proposte dagli Stati contraenti. Queste persone debbono avere i titoli e le capacità come anche l’esperienza necessari per quanto concerne la conoscenza e la pratica delle questioni aeronautiche. Il Consiglio invita tutti gli Stati contraenti a sottoporgli i loro candidati. Il Presidente della Commissione di Navigazione aerea è nominato dal Consiglio.
+La Commissione di Navigazione aerea è composta di ventuno membri nominati dal Consiglio tra le persone proposte dagli Stati contraenti. Queste persone debbono avere i titoli e le capacità come anche l’esperienza necessari per quanto concerne la conoscenza e la pratica delle questioni aeronautiche. Il Consiglio invita tutti gli Stati contraenti a sottoporgli i loro candidati. Il Presidente della Commissione di Navigazione aerea è nominato dal Consiglio.[^9]
 
 ###### Art. 57 Funzioni della Commissione
 
@@ -1058,8 +1058,8 @@ All’atto del deposito dello strumento di ratificazione, il 6 febbraio 1947, la
 [^5]: Emendato dal Prot. del 14 giu. 1954, approvato dall’AF il 12 mar. 1956, in vigore dal 16 mag. 1958 (RU 1958 295; FF 1955 II 499 ediz. franc.; BBl 1955 II 495 ediz. ted.).
 [^6]: Emendato dai Prot. del 14 giu. 1954, approvato dall’AF il 12 mar. 1956 (RU 1957 216; FF 1955 II 499 ediz. franc.; BBl 1955 II 495 ediz. ted.) e del 15 set. 1962, approvato dall’AF il 19 lug. 1963, in vigore per la Svizzera dall’11 set. 1975 (RU 1976 496; FF 1963 II 171 ediz. franc.; BBl 1963 II 192 ediz. ted.).
 [^7]: Emendato dal Prot. del 14 giu. 1954, approvato dall’AF il 12 mar. 1956, in vigore dal 12 dic. 1956 (RU 1957 216; FF 1955 II 499 ediz. franc.; BBl 1955 II 495 ediz. ted.)
-[^8]: Emendato dal Prot. del 26 ott. 1990, in vigore per la Svizzera dal 28 nov. 2002 (RU 2004 3999).
-[^9]: Emendato dal Prot. del 6 ott. 1989, in vigore per la Svizzera il 18 apr. 2005 (RU 2005 3335).
+[^8]: Emendato dal Prot. del 6 ott. 2016, in vigore per la Svizzera dal 12 giu. 2026 (RU 2026 350).
+[^9]: Emendato dal Prot. del 6 ott. 2016, in vigore per la Svizzera dal 12 giu. 2026 (RU 2026 349).
 [^10]: Emendato dal Prot. del 14 giu. 1954, approvato dall’AF il 12 mar. 1956, in vigore dal 12 dic. 1956 (RU 1957 216; FF 1955 II 499 ediz. franc.; BBl 1955 II 495 ediz. ted.).
 [^11]: RS 0.748.111.2
 [^12]: Introdotto dal Prot. del 6 ott. 1980, approvato dall’AF il 26 nov. 1984, in vigore per la Svizzera dal 20 giu. 1997 (RU 2004 3999 3995; FF 1984 I 498).

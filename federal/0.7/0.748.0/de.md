@@ -4,8 +4,8 @@ sr: "0.748.0"
 eli: "https://fedlex.data.admin.ch/eli/cc/63/1377_1378_1381"
 title: "Übereinkommen vom 7. Dezember 1944 über die internationale Zivilluftfahrt"
 lang: "de"
-version: "2025-11-27"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/63/1377_1378_1381/20251127/de/xml/fedlex-data-admin-ch-eli-cc-63-1377_1378_1381-20251127-de-xml-2.xml"
+version: "2026-06-12"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/63/1377_1378_1381/20260612/de/xml/fedlex-data-admin-ch-eli-cc-63-1377_1378_1381-20260612-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -25,7 +25,7 @@ Schweizerische Ratifikationsurkunde hinterlegt am 6. Februar 1947
 
 In Kraft getreten für die Schweiz am 4. April 1947
 
-(Stand am 27. November 2025)
+(Stand am 12. Juni 2026)
 
 *Einleitung*
 
@@ -337,7 +337,7 @@ Die Befugnisse und Aufgaben der Versammlung sind:
 
 ###### Art. 50 Zusammensetzung und Wahl des Rates
 
-- a) Der Rat ist ein ständiges Organ, das der Versammlung verantwortlich ist. Er setzt sich aus sechsunddreissig Staaten zusammen, welche von der Versammlung gewählt werden.[^8] Eine Wahl findet bei der ersten Tagung der Versammlung statt und danach alle drei Jahre; die so gewählten Mitglieder des Rates bleiben bis zur nächsten Wahl im Amt.
+- a)[^8] Der Rat ist ein ständiges Organ, das der Versammlung verantwortlich ist. Er setzt sich aus vierzig Staaten zusammen, welche von der Versammlung gewählt werden. Eine Wahl findet bei der ersten Tagung der Versammlung statt und danach alle drei Jahre; die so gewählten Mitglieder des Rates bleiben bis zur nächsten Wahl im Amt.
 - b) Bei der Wahl der Mitglieder des Rates hat die Versammlung folgenden Staaten eine angemessene Vertretung einzuräumen: 1) den im Luftverkehr bedeutendsten Staaten; 2) den in keiner anderen Gruppe enthaltenen Staaten, die den grössten Beitrag zur Bereitstellung von Einrichtungen für die internationale Zivilluftfahrt leisten, und 3) den in keiner anderen Gruppe enthaltenen Staaten, deren Benennung gewährleistet, dass alle geographischen Hauptgebiete der Welt im Rat vertreten sind. Jede freie Stelle im Rat ist durch die Versammlung so bald wie möglich zu besetzen; jeder auf diese Weise in den Rat gewählte Vertragsstaat bleibt bis zum Ablauf der Amtszeit seines Vorgängers im Amt.
 - c) Ein Vertreter eines Vertragsstaates im Rat darf am Betrieb einer internationalen Fluglinie nicht aktiv beteiligt oder finanziell interessiert sein.
 
@@ -388,9 +388,9 @@ Der Rat kann:
 
 ## Kapitel X Die Luftfahrtkommission
 
-###### Art. 56[^9] Namhaftmachung und Ernennung der Kommissionsmitglieder
+###### Art. 56 Namhaftmachung und Ernennung der Kommissionsmitglieder
 
-Die Luftfahrtkommission setzt sich aus 19 Mitgliedern zusammen, die vom Rat aus den von Vertragsstaaten namhaft gemachten Personen ernannt werden. Diese Personen müssen über die entsprechende Befähigung und Erfahrung auf den wissenschaftlichen und praktischen Gebieten der Luftfahrt verfügen. Der Rat hat alle Vertragsstaaten zu ersuchen, Bewerber namhaft zu machen. Der Präsident der Luftfahrtkommission wird vom Rat ernannt.
+Die Luftfahrtkommission setzt sich aus einundzwanzig Mitgliedern zusammen, die vom Rat aus den von Vertragsstaaten namhaft gemachten Personen ernannt werden. Diese Personen müssen über die entsprechende Befähigung und Erfahrung auf den wissenschaftlichen und praktischen Gebieten der Luftfahrt verfügen. Der Rat hat alle Vertragsstaaten zu ersuchen, Bewerber namhaft zu machen. Der Präsident der Luftfahrtkommission wird vom Rat ernannt.[^9]
 
 ###### Art. 57 Aufgaben der Kommission
 
@@ -1060,8 +1060,8 @@ Meine Regierung hat mich beauftragt, Ihnen bekanntzugeben dass die schweizerisch
 [^5]: Fassung gemäss Prot. vom 14. Juni 1954, genehmigt durch die BVers am 12. März 1956, für die Schweiz in Kraft seit 16. Mai 1958 (AS 1958 283; BBl 1955 II 495).
 [^6]: Bereinigt durch das Prot. vom 14. Juni 1954, genehmigt durch die BVers am 12. März 1956 (AS 1957 202; BBl 1955 II 495) und vom 15. Sept. 1962, genehmigt durch die BVers am 19. Juli 1963, für die Schweiz in Kraft seit 11. Sept. 1975 (AS 1976 496; BBl 1963 II 192).
 [^7]: Fassung gemäss Prot. vom 14. Juni 1954, genehmigt durch die BVers am 12. März 1956, für die Schweiz in Kraft seit 12. Dez. 1956 (AS 1957 202; BBl 1955 II 495).
-[^8]: Fassung des zweiten Satzes gemäss Prot. vom 26. Okt. 1990, für die Schweiz in Kraft seit 28. Nov. 2002 (AS 2004 3999).
-[^9]: Fassung gemäss Prot. vom 6. Okt. 1989, für die Schweiz in Kraft seit 18. April 2005 (AS 2005 3335).
+[^8]: Fassung gemäss Beschluss vom 6. Okt. 2016 der Versammlung der Internationalen Zivilluftfahrtorganisation, für die Schweiz in Kraft seit 12. Juni 2026 (AS 2026 350).
+[^9]: Fassung gemäss Beschluss vom 6. Okt. 2016 der Versammlung der Internationalen Zivilluftfahrtorganisation, für die Schweiz in Kraft seit 12. Juni 2026 (AS 2026 349).
 [^10]: Fassung gemäss Prot. vom 14. Juni 1954, genehmigt durch die BVers am 12. März 1956, für die Schweiz in Kraft seit 12. Dez. 1956 (AS 1957 202; BBl 1955 II 495).
 [^11]: SR 0.748.111.2
 [^12]: Eingefügt durch das Prot. vom 6. Okt. 1980, von der BVers genehmigt am 26. Nov. 1984, für die Schweiz in Kraft seit 20. Juni 1997 (AS 2004 3999, 3995; BBl 1984 I 665).
