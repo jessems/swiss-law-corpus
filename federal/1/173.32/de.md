@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/352"
 title: "Bundesgesetz vom 17. Juni 2005 über das Bundesverwaltungsgericht (Verwaltungsgerichtsgesetz, VGG)"
 short: "VGG"
 lang: "de"
-version: "2025-06-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/352/20250615/de/xml/fedlex-data-admin-ch-eli-cc-2006-352-20250615-de-xml-2.xml"
+version: "2026-06-12"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/352/20260612/de/xml/fedlex-data-admin-ch-eli-cc-2006-352-20260612-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz <br>über das Bundesverwaltungsgericht
 
 (Verwaltungsgerichtsgesetz, VGG)
 
-vom 17. Juni 2005 (Stand am 15. Juni 2025)
+vom 17. Juni 2005 (Stand am 12. Juni 2026)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -251,9 +251,10 @@ Der Instruktionsrichter oder die Instruktionsrichterin entscheidet als Einzelric
 Vorbehalten bleiben die besonderen Zuständigkeiten des Einzelrichters beziehungsweise der Einzelrichterin nach:
 
 - a.[^8] Artikel 111 des Asylgesetzes vom 26. Juni 1998[^9];
-- b. den Artikeln 29, 31 und 41 des Nachrichtendienstgesetzes vom 25. September 2015[^10] (NDG);
+- a<sup>bis</sup>.[^10] Artikel 64*a*<sup>bis</sup> Absatz 5 des Ausländer- und Integrationsgesetzes vom 16. Dezember 2005[^11];
+- b. den Artikeln 29, 31 und 41 des Nachrichtendienstgesetzes vom 25. September 2015[^12] (NDG);
 - c. den Bundesgesetzen über die Sozialversicherung;
-- d.[^11] Artikel 108*d*<sup>bis</sup> Absatz 5 des Ausländer- und Integrationsgesetzes vom 16. Dezember 2005[^12].[^13]
+- d.[^13] Artikel 108*d*<sup>bis</sup> Absatz 5 des Ausländer- und Integrationsgesetzes vom 16. Dezember 2005[^14].[^15]
 
 ###### Art. 24 Geschäftsverteilung
 
@@ -283,23 +284,23 @@ Das Bundesverwaltungsgericht regelt die Verteilung der Geschäfte auf die Abteil
 
 <sup>3</sup> Es führt eine eigene Rechnung.
 
-###### Art. 27a[^14] Infrastruktur
+###### Art. 27a[^16] Infrastruktur
 
 <sup>1</sup> Für die Bereitstellung, die Bewirtschaftung und den Unterhalt der vom Bundesverwaltungsgericht benutzten Gebäude ist das Eidgenössische Finanzdepartement zuständig. Dieses hat die Bedürfnisse des Bundesverwaltungsgerichts angemessen zu berücksichtigen.
 
 <sup>2</sup> Das Bundesverwaltungsgericht deckt seinen Bedarf an Gütern und Dienstleistungen im Bereich der Logistik selbständig.
 
-<sup>3</sup> Für die Einzelheiten der Zusammenarbeit zwischen dem Bundesverwaltungsgericht und dem Eidgenössischen Finanzdepartement gilt die Vereinbarung zwischen dem Bundesgericht und dem Bundesrat gemäss Artikel 25a Absatz 3 des Bundesgerichtsgesetzes vom 17. Juni 2005[^15] sinngemäss; vorbehalten bleibt der Abschluss einer anders lautenden Vereinbarung zwischen dem Bundesverwaltungsgericht und dem Bundesrat.
+<sup>3</sup> Für die Einzelheiten der Zusammenarbeit zwischen dem Bundesverwaltungsgericht und dem Eidgenössischen Finanzdepartement gilt die Vereinbarung zwischen dem Bundesgericht und dem Bundesrat gemäss Artikel 25a Absatz 3 des Bundesgerichtsgesetzes vom 17. Juni 2005[^17] sinngemäss; vorbehalten bleibt der Abschluss einer anders lautenden Vereinbarung zwischen dem Bundesverwaltungsgericht und dem Bundesrat.
 
-###### Art. 27b[^16] Datenschutz bei der Benutzung der elektronischen Infrastruktur
+###### Art. 27b[^18] Datenschutz bei der Benutzung der elektronischen Infrastruktur
 
-<sup>1</sup> Für die Benutzung der elektronischen Infrastruktur des Bundesverwaltungsgerichts finden im Rahmen seiner Verwaltungstätigkeit die Artikel 57*i*–57*q* des Regierungs- und Verwaltungsorganisationsgesetzes vom 21. März 1997[^17] sinngemäss Anwendung.
+<sup>1</sup> Für die Benutzung der elektronischen Infrastruktur des Bundesverwaltungsgerichts finden im Rahmen seiner Verwaltungstätigkeit die Artikel 57*i*–57*q* des Regierungs- und Verwaltungsorganisationsgesetzes vom 21. März 1997[^19] sinngemäss Anwendung.
 
 <sup>2</sup> Das Bundesverwaltungsgericht erlässt die Ausführungsbestimmungen.
 
 ###### Art. 28 Generalsekretariat
 
-Der Generalsekretär oder die Generalsekretärin steht der Gerichtsverwaltung vor einschliesslich der wissenschaftlichen Dienste und der ständigen Sekretariate der Eidgenössischen Schätzungskommissionen.[^18] Er oder sie führt das Sekretariat des Gesamtgerichts, der Präsidentenkonferenz und der Verwaltungskommission.
+Der Generalsekretär oder die Generalsekretärin steht der Gerichtsverwaltung vor einschliesslich der wissenschaftlichen Dienste und der ständigen Sekretariate der Eidgenössischen Schätzungskommissionen.[^20] Er oder sie führt das Sekretariat des Gesamtgerichts, der Präsidentenkonferenz und der Verwaltungskommission.
 
 ###### Art. 29 Information
 
@@ -313,17 +314,17 @@ Der Generalsekretär oder die Generalsekretärin steht der Gerichtsverwaltung vo
 
 ###### Art. 30 Öffentlichkeitsprinzip
 
-<sup>1</sup> Das Öffentlichkeitsgesetz vom 17. Dezember 2004[^19] gilt sinngemäss für das Bundesverwaltungsgericht, soweit dieses administrative Aufgaben oder Aufgaben im Zusammenhang mit der Aufsicht über die eidgenössischen Schätzungskommissionen nach dem Bundesgesetz vom 20. Juni 1930[^20] über die Enteignung erfüllt.
+<sup>1</sup> Das Öffentlichkeitsgesetz vom 17. Dezember 2004[^21] gilt sinngemäss für das Bundesverwaltungsgericht, soweit dieses administrative Aufgaben oder Aufgaben im Zusammenhang mit der Aufsicht über die eidgenössischen Schätzungskommissionen nach dem Bundesgesetz vom 20. Juni 1930[^22] über die Enteignung erfüllt.
 
 <sup>2</sup> Das Bundesverwaltungsgericht kann vorsehen, dass kein Schlichtungsverfahren durchgeführt wird; in diesem Fall erlässt es die Stellungnahme zu einem Gesuch um Zugang zu amtlichen Dokumenten in Form einer beschwerdefähigen Verfügung.
 
 # 2. Kapitel: Zuständigkeiten
 
-## 1. Abschnitt: Beschwerde[^21]
+## 1. Abschnitt: Beschwerde[^23]
 
 ###### Art. 31 Grundsatz
 
-Das Bundesverwaltungsgericht beurteilt Beschwerden gegen Verfügungen nach Artikel 5 des Bundesgesetzes vom 20. Dezember 1968[^22] über das Verwaltungsverfahren (VwVG).
+Das Bundesverwaltungsgericht beurteilt Beschwerden gegen Verfügungen nach Artikel 5 des Bundesgesetzes vom 20. Dezember 1968[^24] über das Verwaltungsverfahren (VwVG).
 
 ###### Art. 32 Ausnahmen
 
@@ -334,18 +335,18 @@ Die Beschwerde ist unzulässig gegen:
 - a. Verfügungen auf dem Gebiet der inneren und äusseren Sicherheit des Landes, der Neutralität, des diplomatischen Schutzes und der übrigen auswärtigen Angelegenheiten, soweit das Völkerrecht nicht einen Anspruch auf gerichtliche Beurteilung einräumt;
 - b. Verfügungen betreffend die politische Stimmberechtigung der Bürger und Bürgerinnen sowie Volkswahlen und -abstimmungen;
 - c. Verfügungen über leistungsabhängige Lohnanteile des Bundespersonals, soweit sie nicht die Gleichstellung der Geschlechter betreffen;
-- d.[^23] …
+- d.[^25] …
 - e.
   Verfügungen auf dem Gebiet der Kernenergie betreffend:
   - 1. Rahmenbewilligungen von Kernanlagen,
   - 2. die Genehmigung des Entsorgungsprogramms,
   - 3. den Verschluss von geologischen Tiefenlagern,
   - 4. den Entsorgungsnachweis;
-- f.[^24] Verfügungen über die Erteilung oder Ausdehnung von Infrastrukturkonzessionen für Eisenbahnen;
+- f.[^26] Verfügungen über die Erteilung oder Ausdehnung von Infrastrukturkonzessionen für Eisenbahnen;
 - g. Verfügungen der unabhängigen Beschwerdeinstanz für Radio und Fernsehen;
 - h. Verfügungen über die Erteilung von Konzessionen für Spielbanken;
-- i.[^25] Verfügungen über die Erteilung, Änderung oder Erneuerung der Konzession für die Schweizerische Radio- und Fernsehgesellschaft (SRG);
-- j.[^26] Verfügungen über die Beitragsberechtigung einer Hochschule oder einer anderen Institution des Hochschulbereichs.
+- i.[^27] Verfügungen über die Erteilung, Änderung oder Erneuerung der Konzession für die Schweizerische Radio- und Fernsehgesellschaft (SRG);
+- j.[^28] Verfügungen über die Beitragsberechtigung einer Hochschule oder einer anderen Institution des Hochschulbereichs.
 
 <sup>2</sup>
 
@@ -359,25 +360,25 @@ Die Beschwerde ist auch unzulässig gegen:
 Die Beschwerde ist zulässig gegen Verfügungen:
 
 - a. des Bundesrates und der Organe der Bundesversammlung auf dem Gebiet des Arbeitsverhältnisses des Bundespersonals einschliesslich der Verweigerung der Ermächtigung zur Strafverfolgung;
-- b.[^27]
+- b.[^29]
   des Bundesrates betreffend:
-  - 1. die Amtsenthebung eines Mitgliedes des Bankrats, des Direktoriums oder eines Stellvertreters oder einer Stellvertreterin nach dem Nationalbankgesetz vom 3. Oktober 2003[^28],
-  - 2. die Abberufung eines Verwaltungsratsmitgliedes der Eidgenössischen Finanzmarktaufsicht oder die Genehmigung der Auflösung des Arbeitsverhältnisses der Direktorin oder des Direktors durch den Verwaltungsrat nach dem Finanzmarktaufsichtsgesetz vom 22. Juni 2007[^29],
-  - 3.[^30] die Sperrung von Vermögenswerten gestützt auf das Bundesgesetz vom 18. Dezember 2015[^31] über die Sperrung und die Rückerstattung unrechtmässig erworbener Vermögenswerte ausländischer politisch exponierter Personen,
-  - 4.[^32] das Verbot von Tätigkeiten nach dem NDG[^33],
-  - 4<sup>bis</sup>.[^34] das Verbot von Organisationen nach dem NDG,
-  - 4<sup>ter</sup>.[^35] das Verbot von Organisationen und Gruppierungen nach Artikel 1 Absatz 2 des Bundesgesetzes vom 20. Dezember 2024[^36] über das Verbot der Hamas sowie verwandter Organisationen,
-  - 5.[^37] die Abberufung eines Mitglieds des Institutsrats des Eidgenössischen Instituts für Metrologie nach dem Bundesgesetz vom 17. Juni 2011[^38] über das Eidgenössische Institut für Metrologie,
-  - 6.[^39] die Abberufung eines Verwaltungsratsmitglieds der Eidgenössischen Revisionsaufsichtsbehörde oder die Genehmigung der Auflösung des Arbeitsverhältnisses der Direktorin oder des Direktors durch den Verwaltungsrat nach dem Revisionsaufsichtsgesetz vom 16. Dezember 2005[^40],
-  - 7.[^41] die Abberufung eines Mitglieds des Institutsrats des Schweizerischen Heilmittelinstituts nach dem Heilmittelgesetz vom 15. Dezember 2000[^42],
-  - 8.[^43] die Abberufung eines Verwaltungsratsmitglieds der Anstalt nach dem Ausgleichsfondsgesetz vom 16. Juni 2017[^44],
-  - 9.[^45] die Abberufung eines Mitglieds des Institutsrats des Schweizerischen Instituts für Rechtsvergleichung nach dem Bundesgesetz vom 28. September 2018[^46] über das Schweizerische Institut für Rechtsvergleichung,
-  - 10.[^47] die Abberufung eines Verwaltungsratsmitglieds der Schweizerischen Trassenvergabestelle oder die Genehmigung der Auflösung des Arbeitsverhältnisses der Geschäftsführerin oder des Geschäftsführers durch den Verwaltungsrat nach dem Eisenbahngesetz vom 20. Dezember 1957[^48];
+  - 1. die Amtsenthebung eines Mitgliedes des Bankrats, des Direktoriums oder eines Stellvertreters oder einer Stellvertreterin nach dem Nationalbankgesetz vom 3. Oktober 2003[^30],
+  - 2. die Abberufung eines Verwaltungsratsmitgliedes der Eidgenössischen Finanzmarktaufsicht oder die Genehmigung der Auflösung des Arbeitsverhältnisses der Direktorin oder des Direktors durch den Verwaltungsrat nach dem Finanzmarktaufsichtsgesetz vom 22. Juni 2007[^31],
+  - 3.[^32] die Sperrung von Vermögenswerten gestützt auf das Bundesgesetz vom 18. Dezember 2015[^33] über die Sperrung und die Rückerstattung unrechtmässig erworbener Vermögenswerte ausländischer politisch exponierter Personen,
+  - 4.[^34] das Verbot von Tätigkeiten nach dem NDG[^35],
+  - 4<sup>bis</sup>.[^36] das Verbot von Organisationen nach dem NDG,
+  - 4<sup>ter</sup>.[^37] das Verbot von Organisationen und Gruppierungen nach Artikel 1 Absatz 2 des Bundesgesetzes vom 20. Dezember 2024[^38] über das Verbot der Hamas sowie verwandter Organisationen,
+  - 5.[^39] die Abberufung eines Mitglieds des Institutsrats des Eidgenössischen Instituts für Metrologie nach dem Bundesgesetz vom 17. Juni 2011[^40] über das Eidgenössische Institut für Metrologie,
+  - 6.[^41] die Abberufung eines Verwaltungsratsmitglieds der Eidgenössischen Revisionsaufsichtsbehörde oder die Genehmigung der Auflösung des Arbeitsverhältnisses der Direktorin oder des Direktors durch den Verwaltungsrat nach dem Revisionsaufsichtsgesetz vom 16. Dezember 2005[^42],
+  - 7.[^43] die Abberufung eines Mitglieds des Institutsrats des Schweizerischen Heilmittelinstituts nach dem Heilmittelgesetz vom 15. Dezember 2000[^44],
+  - 8.[^45] die Abberufung eines Verwaltungsratsmitglieds der Anstalt nach dem Ausgleichsfondsgesetz vom 16. Juni 2017[^46],
+  - 9.[^47] die Abberufung eines Mitglieds des Institutsrats des Schweizerischen Instituts für Rechtsvergleichung nach dem Bundesgesetz vom 28. September 2018[^48] über das Schweizerische Institut für Rechtsvergleichung,
+  - 10.[^49] die Abberufung eines Verwaltungsratsmitglieds der Schweizerischen Trassenvergabestelle oder die Genehmigung der Auflösung des Arbeitsverhältnisses der Geschäftsführerin oder des Geschäftsführers durch den Verwaltungsrat nach dem Eisenbahngesetz vom 20. Dezember 1957[^50];
 - c. des Bundesstrafgerichts auf dem Gebiet des Arbeitsverhältnisses seiner Richter und Richterinnen und seines Personals;
-- c<sup>bis</sup>.[^49] des Bundespatentgerichts auf dem Gebiet des Arbeitsverhältnisses seiner Richter und Richterinnen und seines Personals;
-- c<sup>ter</sup>.[^50] der Aufsichtsbehörde über die Bundesanwaltschaft auf dem Gebiet des Arbeitsverhältnisses der von der Vereinigten Bundesversammlung gewählten Mitglieder der Bundesanwaltschaft;
-- c<sup>quater</sup>.[^51] des Bundesanwaltes oder der Bundesanwältin auf dem Gebiet des Arbeitsverhältnisses der von ihm oder ihr gewählten Staatsanwälte und Staatsanwältinnen sowie des Personals der Bundesanwaltschaft;
-- c<sup>quinquies</sup>.[^52] der Aufsichtsbehörde über die Bundesanwaltschaft auf dem Gebiet des Arbeitsverhältnisses ihres Sekretariats;
+- c<sup>bis</sup>.[^51] des Bundespatentgerichts auf dem Gebiet des Arbeitsverhältnisses seiner Richter und Richterinnen und seines Personals;
+- c<sup>ter</sup>.[^52] der Aufsichtsbehörde über die Bundesanwaltschaft auf dem Gebiet des Arbeitsverhältnisses der von der Vereinigten Bundesversammlung gewählten Mitglieder der Bundesanwaltschaft;
+- c<sup>quater</sup>.[^53] des Bundesanwaltes oder der Bundesanwältin auf dem Gebiet des Arbeitsverhältnisses der von ihm oder ihr gewählten Staatsanwälte und Staatsanwältinnen sowie des Personals der Bundesanwaltschaft;
+- c<sup>quinquies</sup>.[^54] der Aufsichtsbehörde über die Bundesanwaltschaft auf dem Gebiet des Arbeitsverhältnisses ihres Sekretariats;
 - d. der Bundeskanzlei, der Departemente und der ihnen unterstellten oder administrativ zugeordneten Dienststellen der Bundesverwaltung;
 - e. der Anstalten und Betriebe des Bundes;
 - f. der eidgenössischen Kommissionen;
@@ -385,24 +386,24 @@ Die Beschwerde ist zulässig gegen Verfügungen:
 - h. der Instanzen oder Organisationen ausserhalb der Bundesverwaltung, die in Erfüllung ihnen übertragener öffentlich-rechtlicher Aufgaben des Bundes verfügen;
 - i. kantonaler Instanzen, soweit ein Bundesgesetz gegen ihre Verfügungen die Beschwerde an das Bundesverwaltungsgericht vorsieht.
 
-###### Art. 34[^53]
+###### Art. 34[^55]
 
-## 2. Abschnitt: Klage[^54]
+## 2. Abschnitt: Klage[^56]
 
 ###### Art. 35 Grundsatz
 
 Das Bundesverwaltungsgericht beurteilt auf Klage als erste Instanz:
 
 - a. Streitigkeiten aus öffentlich-rechtlichen Verträgen des Bundes, seiner Anstalten und Betriebe und der Organisationen im Sinne von Artikel 33 Buchstabe h;
-- b.[^55] …
+- b.[^57] …
 - c. Streitigkeiten zwischen Bund und Nationalbank betreffend die Vereinbarungen über Bankdienstleistungen und die Vereinbarung über die Gewinnausschüttung;
-- d.[^56] Ersuchen um Einziehung von Vermögenswerten nach dem Bundesgesetz vom 18. Dezember 2015[^57] über die Sperrung und die Rückerstattung unrechtmässig erworbener Vermögenswerte ausländischer politisch exponierter Personen.
+- d.[^58] Ersuchen um Einziehung von Vermögenswerten nach dem Bundesgesetz vom 18. Dezember 2015[^59] über die Sperrung und die Rückerstattung unrechtmässig erworbener Vermögenswerte ausländischer politisch exponierter Personen.
 
 ###### Art. 36 Ausnahme
 
 Die Klage ist unzulässig, wenn ein anderes Bundesgesetz die Erledigung des Streites einer in Artikel 33 erwähnten Behörde überträgt.
 
-## 3. Abschnitt:[^58] Meinungsverschiedenheiten in der innerstaatlichen Amts- und Rechtshilfe
+## 3. Abschnitt:[^60] Meinungsverschiedenheiten in der innerstaatlichen Amts- und Rechtshilfe
 
 ###### Art. 36a
 
@@ -410,11 +411,11 @@ Die Klage ist unzulässig, wenn ein anderes Bundesgesetz die Erledigung des Stre
 
 <sup>2</sup> Dritte können sich nicht am Verfahren beteiligen.
 
-## 4. Abschnitt:[^59] Genehmigung von Beschaffungsmassnahmen des Nachrichtendienstes
+## 4. Abschnitt:[^61] Genehmigung von Beschaffungsmassnahmen des Nachrichtendienstes
 
 ###### Art. 36b
 
-Das Bundesverwaltungsgericht entscheidet über die Genehmigung von Beschaffungsmassnahmen nach dem NDG[^60]*.*
+Das Bundesverwaltungsgericht entscheidet über die Genehmigung von Beschaffungsmassnahmen nach dem NDG[^62]*.*
 
 # 3. Kapitel: Verfahren
 
@@ -422,11 +423,11 @@ Das Bundesverwaltungsgericht entscheidet über die Genehmigung von Beschaffungsm
 
 ###### Art. 37 Grundsatz
 
-Das Verfahren vor dem Bundesverwaltungsgericht richtet sich nach dem VwVG[^61], soweit dieses Gesetz nichts anderes bestimmt.
+Das Verfahren vor dem Bundesverwaltungsgericht richtet sich nach dem VwVG[^63], soweit dieses Gesetz nichts anderes bestimmt.
 
 ###### Art. 38 Ausstand
 
-Die Bestimmungen des Bundesgerichtsgesetzes vom 17. Juni 2005[^62] über den Ausstand gelten im Verfahren vor dem Bundesverwaltungsgericht sinngemäss.
+Die Bestimmungen des Bundesgerichtsgesetzes vom 17. Juni 2005[^64] über den Ausstand gelten im Verfahren vor dem Bundesverwaltungsgericht sinngemäss.
 
 ###### Art. 39 Instruktionsrichter oder Instruktionsrichterin
 
@@ -440,10 +441,10 @@ Die Bestimmungen des Bundesgerichtsgesetzes vom 17. Juni 2005[^62] über den Aus
 
 <sup>1</sup>
 
-Soweit zivilrechtliche Ansprüche oder strafrechtliche Anklagen im Sinne von Artikel 6 Absatz 1 der Europäischen Menschenrechtskonvention vom 4. November 1950[^63] zu beurteilen sind, ordnet der Instruktionsrichter beziehungsweise die Instruktionsrichterin eine öffentliche Parteiverhandlung an, wenn:
+Soweit zivilrechtliche Ansprüche oder strafrechtliche Anklagen im Sinne von Artikel 6 Absatz 1 der Europäischen Menschenrechtskonvention vom 4. November 1950[^65] zu beurteilen sind, ordnet der Instruktionsrichter beziehungsweise die Instruktionsrichterin eine öffentliche Parteiverhandlung an, wenn:
 
 - a. eine Partei es verlangt; oder
-- b. gewichtige öffentliche Interessen es rechtfertigen.[^64]
+- b. gewichtige öffentliche Interessen es rechtfertigen.[^66]
 
 <sup>2</sup> Auf Anordnung des Abteilungspräsidenten beziehungsweise der Abteilungspräsidentin oder des Einzelrichters beziehungsweise der Einzelrichterin kann eine öffentliche Parteiverhandlung auch in anderen Fällen durchgeführt werden.
 
@@ -474,11 +475,11 @@ Wegen mangelhafter Vollstreckung von Entscheiden des Bundesverwaltungsgerichts, 
 
 ###### Art. 44
 
-<sup>1</sup> Entscheidet das Bundesverwaltungsgericht als erste Instanz, so richtet sich das Verfahren nach den Artikeln 3–73 und 79–85 des Bundesgesetzes vom 4. Dezember 1947[^65] über den Bundeszivilprozess.
+<sup>1</sup> Entscheidet das Bundesverwaltungsgericht als erste Instanz, so richtet sich das Verfahren nach den Artikeln 3–73 und 79–85 des Bundesgesetzes vom 4. Dezember 1947[^67] über den Bundeszivilprozess.
 
 <sup>2</sup> Das Bundesverwaltungsgericht stellt den Sachverhalt von Amtes wegen fest.
 
-<sup>3</sup> Die Gerichtsgebühren und die Parteientschädigung richten sich nach den Artikeln 63–65 VwVG[^66].[^67]
+<sup>3</sup> Die Gerichtsgebühren und die Parteientschädigung richten sich nach den Artikeln 63–65 VwVG[^68].[^69]
 
 # 4. Kapitel: Revision, Erläuterung und Berichtigung
 
@@ -486,7 +487,7 @@ Wegen mangelhafter Vollstreckung von Entscheiden des Bundesverwaltungsgerichts, 
 
 ###### Art. 45 Grundsatz
 
-Für die Revision von Entscheiden des Bundesverwaltungsgerichts gelten die Artikel 121–128 des Bundesgerichtsgesetzes vom 17. Juni 2005[^68] sinngemäss.
+Für die Revision von Entscheiden des Bundesverwaltungsgerichts gelten die Artikel 121–128 des Bundesgerichtsgesetzes vom 17. Juni 2005[^70] sinngemäss.
 
 ###### Art. 46 Verhältnis zur Beschwerde
 
@@ -494,13 +495,13 @@ Nicht als Revisionsgründe gelten Gründe, welche die Partei, die um Revision na
 
 ###### Art. 47 Revisionsgesuch
 
-Auf Inhalt, Form, Verbesserung und Ergänzung des Revisionsgesuchs findet Artikel 67 Absatz 3 VwVG[^69] Anwendung.
+Auf Inhalt, Form, Verbesserung und Ergänzung des Revisionsgesuchs findet Artikel 67 Absatz 3 VwVG[^71] Anwendung.
 
 ## 2. Abschnitt: Erläuterung und Berichtigung
 
 ###### Art. 48
 
-<sup>1</sup> Für die Erläuterung und die Berichtigung von Entscheiden des Bundesverwaltungsgerichts gilt Artikel 129 des Bundesgerichtsgesetzes vom 17. Juni 2005[^70] sinngemäss.
+<sup>1</sup> Für die Erläuterung und die Berichtigung von Entscheiden des Bundesverwaltungsgerichts gilt Artikel 129 des Bundesgerichtsgesetzes vom 17. Juni 2005[^72] sinngemäss.
 
 <sup>2</sup> Erläutert oder berichtigt das Bundesverwaltungsgericht seinen Entscheid, so beginnt eine allfällige Rechtsmittelfrist neu zu laufen.
 
@@ -512,17 +513,17 @@ Auf Inhalt, Form, Verbesserung und Ergänzung des Revisionsgesuchs findet Artike
 
 <sup>2</sup> Die Bundesversammlung kann diesem Gesetz widersprechende, aber formell nicht geänderte Bestimmungen in Bundesgesetzen durch eine Verordnung anpassen.
 
-###### Art. 50 Koordination mit dem Zollgesetz vom 18. März 2005[^71] <br>(neues Zollgesetz)
+###### Art. 50 Koordination mit dem Zollgesetz vom 18. März 2005[^73] <br>(neues Zollgesetz)
 
-…[^72]
+…[^74]
 
-###### Art. 51 Koordination mit dem Bundesbeschluss vom 17. Dezember 2004[^73] über die Genehmigung und die Umsetzung der bilateralen <br>Abkommen zwischen der Schweiz und der EU über <br>die Assoziierung an Schengen und Dublin, Artikel 3 Ziffer 7 <br>(Art. 182 Abs. 2 des BG vom 14. Dez. 1990[^74] über die direkte <br>Bundessteuer, DBG)
-
-…[^75]
-
-###### Art. 52 Koordination mit dem Versicherungsaufsichtsgesetz vom <br>17. Dezember 2004[^76] (neues VAG)
+###### Art. 51 Koordination mit dem Bundesbeschluss vom 17. Dezember 2004[^75] über die Genehmigung und die Umsetzung der bilateralen <br>Abkommen zwischen der Schweiz und der EU über <br>die Assoziierung an Schengen und Dublin, Artikel 3 Ziffer 7 <br>(Art. 182 Abs. 2 des BG vom 14. Dez. 1990[^76] über die direkte <br>Bundessteuer, DBG)
 
 …[^77]
+
+###### Art. 52 Koordination mit dem Versicherungsaufsichtsgesetz vom <br>17. Dezember 2004[^78] (neues VAG)
+
+…[^79]
 
 ###### Art. 53 Übergangsbestimmungen
 
@@ -536,7 +537,7 @@ Auf Inhalt, Form, Verbesserung und Ergänzung des Revisionsgesuchs findet Artike
 
 <sup>2</sup> Der Bundesrat bestimmt das Inkrafttreten.
 
-Datum des Inkrafttretens: 1. Januar 2007[^78]
+Datum des Inkrafttretens: 1. Januar 2007[^80]
 
 Anhang
 
@@ -546,7 +547,7 @@ Anhang
 
 Die nachstehenden Erlasse werden wie folgt geändert:
 
-…[^79]
+…[^81]
 
 [^1]: SR 101
 [^2]: BBl 2001 4202
@@ -557,73 +558,75 @@ Die nachstehenden Erlasse werden wie folgt geändert:
 [^7]: Fassung gemäss Anhang Ziff. 6 des BG vom 20. Juni 2014 über die Weiterbildung, in Kraft seit 1. Jan. 2017 (AS 2016 689; BBl 2013 3729).
 [^8]: Fassung gemäss Anhang Ziff. 2 des BB vom 16. Dez. 2022 über die Genehmigung und die Umsetzung der Notenaustausche zwischen der Schweiz und der EU betreffend die Übernahme der Verordnungen (EU) 2021/1150 und 2021/1152 zur Festlegung der Bedingungen für den Zugang zu anderen EU Informationssystemen für die Zwecke des Europäischen Reiseinformations- und ‑genehmigungssystems (ETIAS), in Kraft seit 15. Juni 2025 (AS 2025 349; BBl 2022 1449).
 [^9]: SR 142.31
-[^10]: SR 121
-[^11]: Eingefügt durch Anhang Ziff. 2 des BB vom 16. Dez. 2022 über die Genehmigung und die Umsetzung der Notenaustausche zwischen der Schweiz und der EU betreffend die Übernahme der Verordnungen (EU) 2021/1150 und 2021/1152 zur Festlegung der Bedingungen für den Zugang zu anderen EU Informationssystemen für die Zwecke des Europäischen Reiseinformations- und ‑genehmigungssystems (ETIAS), in Kraft seit 15. Juni 2025 (AS 2025 349; BBl 2022 1449).
-[^12]: SR 142.20
-[^13]: Fassung gemäss Anhang Ziff. II 3 des Nachrichtendienstgesetzes vom 25. Sept. 2015, in Kraft seit 1. Sept. 2017 (AS 2017 4095; BBl 2014 2105).
-[^14]: Eingefügt durch Ziff. I 3 des BG vom 23. Juni 2006 über die Bereinigung und Aktualisierung der Totalrevision der Bundesrechtspflege, in Kraft seit 1. Jan. 2007 (AS 2006 4213; BBl 2006 3067).
-[^15]: SR 173.110
-[^16]: Eingefügt durch Ziff. II 2 des BG vom 1. Okt. 2010 (Datenschutz bei der Benutzung der elektronischen Infrastruktur), in Kraft seit 1. April 2012 (AS 2012 941; BBl 2009 8513).
-[^17]: SR 172.010
-[^18]: Fassung gemäss Anhang Ziff. 4 des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2021 (AS 2020 4085; BBl 2018 4713).
-[^19]: SR 152.3
-[^20]: SR 711
-[^21]: Fassung gemäss Anhang Ziff. 4 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007, in Kraft seit 1. Febr. 2008 (AS 2008 5207; BBl 2006 2829).
-[^22]: SR 172.021
-[^23]: Aufgehoben durch Anhang Ziff. 1 des Hochschulförderungs- und -koordinationsgesetzes vom 30. Sept. 2011, mit Wirkung seit 1. Jan. 2015 (AS 2014 4103; BBl 2009 4561).
-[^24]: Fassung gemäss Ziff. I 3 des BG vom 16. März 2012 über den zweiten Schritt der Bahnreform 2, in Kraft seit 1. Juli 2013 (AS 2012 5619, 2013 1603; BBl 2011 911)
-[^25]: Eingefügt durch Anhang Ziff. 2 des BG vom 26. Sept. 2014, in Kraft seit 1. Juli 2016 (AS 2016 2131; BBl 2013 4975).
-[^26]: Eingefügt durch Ziff. II des BG vom 25. Sept. 2020, in Kraft seit 1. März 2021 (AS 2021 68; BBl 2020 3681).
-[^27]: Fassung gemäss Anhang Ziff. 4 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007, in Kraft seit 1. Febr. 2008 (AS 2008 5207; BBl 2006 2829).
-[^28]: SR 951.11
-[^29]: SR 956.1
-[^30]: Eingefügt durch Anhang Ziff. 1 des BG vom 1. Okt. 2010 über die Rückerstattung unrechtmässig erworbener Vermögenswerte politisch exponierter Personen (AS 2011 275; BBl 2010 3309). Fassung gemäss Art. 31 Abs. 2 Ziff. 1 des BG vom 18. Dez. 2015 über die Sperrung und die Rückerstattung unrechtmässig erworbener Vermögenswerte ausländischer politisch exponierter Personen, in Kraft seit 1. Juli 2016 (AS 2016 1803; BBl 2014 5265).
-[^31]: SR 196.1
-[^32]: Eingefügt durch Anhang Ziff. 2 des BG vom 23. Dez. 2011 (AS 2012 3745; BBl 2007 5037, 2010 7841). Fassung gemäss Anhang Ziff. II 3 des Nachrichtendienstgesetzes vom 25. Sept. 2015, in Kraft seit 1. Sept. 2017 (AS 2017 4095; BBl 2014 2105).
-[^33]: SR 121
-[^34]: Eingefügt durch Anhang Ziff. II 3 des Nachrichtendienstgesetzes vom 25. Sept. 2015, in Kraft seit 1. Sept. 2017 (AS 2017 4095; BBl 2014 2105).
-[^35]: Eingefügt durch Art. 3 des BG vom 20. Dez. 2024 über das Verbot der Hamas sowie verwandter Organisationen, in Kraft seit 15. Mai 2025 (AS 2025 269; BBl 2024 2250).
-[^36]: SR 122.1
-[^37]: Eingefügt durch Art. 26 Ziff. 2 des BG vom 17. Juni 2011 über das Eidgenössische Institut für Metrologie, in Kraft seit 1. Jan. 2013 (AS 2011 6515; BBl 2010 8013).
-[^38]: SR 941.27
-[^39]: Eingefügt durch Anhang Ziff. 2 des BG vom 20. Juni 2014 (Bündelung der Aufsicht über Revisionsunternehmen und Prüfgesellschaften), in Kraft seit 1. Jan. 2015 (AS 2014 4073; BBl 2013 6857).
-[^40]: SR 221.302
-[^41]: Eingefügt durch Anhang Ziff. 1 des BG vom 18. März 2016, in Kraft seit 1. Jan. 2019 (AS 2017 2745, 2018 3575; BBl 2013 1).
-[^42]: SR 812.21
-[^43]: Eingefügt durch Anhang Ziff. II 3 des Ausgleichsfondsgesetzes vom 16. Juni 2017, in Kraft seit 1. Jan. 2019 (AS 2017 7563; BBl 2016 311).
-[^44]: SR 830.2
-[^45]: Eingefügt durch Art. 23 Abs. 2 des BG vom 28. Sept. 2018 über das Schweizerische Institut für Rechtsvergleichung, in Kraft seit 1. Jan. 2020 (AS 2019 3199; BBl 2018 913).
-[^46]: SR 425.1
-[^47]: Eingefügt durch Ziff. I 2 des BG vom 28. Sept. 2018 über die Organisation der Bahninfrastruktur, in Kraft seit 1. Juli 2020 (AS 2020 1889; BBl 2016 8661).
-[^48]: SR 742.101
-[^49]: Eingefügt durch Anhang Ziff. 3 des BG vom 20. März 2009 über das Bundespatentgericht, in Kraft seit 1. Jan. 2012 (AS 2010 513, 2011 2241; BBl 2008 455).
-[^50]: Eingefügt durch Anhang Ziff. II 6 des Strafbehördenorganisationsgesetzes vom 19. März 2010 (AS 2010 3267; BBl 2008 8125). Fassung gemäss Ziff. I des BG vom 19. Juni 2015, in Kraft seit 1. Nov. 2015 (AS 2015 3847; BBl 2015 2211 2235).
-[^51]: Eingefügt durch Anhang Ziff. II 6 des Strafbehördenorganisationsgesetzes vom 19. März 2010, in Kraft seit 1. Jan. 2011 (AS 2010 3267; BBl 2008 8125).
-[^52]: Eingefügt durch Anhang Ziff. II 6 des Strafbehördenorganisationsgesetzes vom 19. März 2010, in Kraft seit 1. Jan. 2011 (AS 2010 3267; BBl 2008 8125).
-[^53]: Aufgehoben durch Ziff. II des BG vom 21. Dez. 2007 (Spitalfinanzierung), mit Wirkung seit 1. Jan. 2009 (AS 2008 2049; BBl 2004 5551).
-[^54]: Fassung gemäss Anhang Ziff. 4 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007, in Kraft seit 1. Jan. 2009 (AS 2008 5207; BBl 2006 2829).
-[^55]: Aufgehoben durch Anhang 1 Ziff. II 15 des Datenschutzgesetzes vom 25. Sept. 2020, mit Wirkung seit 1. Sept. 2023 (AS 2022 491; BBl 2017 6941).
-[^56]: Eingefügt durch Anhang Ziff. 1 des BG vom 1. Okt. 2010 über die Rückerstattung unrechtmässig erworbener Vermögenswerte politisch exponierter Personen (AS 2011 275; BBl 2010 3309). Fassung gemäss Art. 31 Abs. 2 Ziff. 1 des BG vom 18. Dez. 2015 über die Sperrung und die Rückerstattung unrechtmässig erworbener Vermögenswerte ausländischer politisch exponierter Personen, in Kraft seit 1. Juli 2016 (AS 2016 1803; BBl 2014 5265).
-[^57]: SR 196.1
-[^58]: Eingefügt durch Anhang Ziff. 4 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007, in Kraft seit 1. Jan. 2009 (AS 2008 5207; BBl 2006 2829).
-[^59]: Eingefügt durch Anhang Ziff. II 3 des Nachrichtendienstgesetzes vom 25. Sept. 2015, in Kraft seit 1. Sept. 2017 (AS 2017 4095; BBl 2014 2105).
-[^60]: SR 121
-[^61]: SR 172.021
-[^62]: SR 173.110
-[^63]: SR 0.101
-[^64]: In der französischen Fassung weist dieser Abs. keine Bst. auf.
-[^65]: SR 273
-[^66]: SR 172.021
-[^67]: Eingefügt durch Anhang Ziff. 1 des BG vom 1. Okt. 2010 über die Rückerstattung unrechtmässig erworbener Vermögenswerte politisch exponierter Personen, in Kraft seit 1. Febr. 2011 (AS 2011 275; BBl 2010 3309).
-[^68]: SR 173.110
-[^69]: SR 172.021
+[^10]: Eingefügt durch Anhang 1 Ziff. 3 des BB vom 26. Sept. 2025 über die Genehmigung und die Umsetzung der Notenaustausche zwischen der Schweiz und der EU betreffend die Übernahme der Verordnung (EU) 2024/1351 über das Asyl- und Migrationsmanagement und der Verordnung (EU) 2024/1359 über die Bewältigung von Krisensituationen und Situationen höherer Gewalt im Bereich Migration und Asyl, in Kraft seit 12. Juni 2026 (AS 2026 229; BBl 2025 1478).
+[^11]: SR 142.20
+[^12]: SR 121
+[^13]: Eingefügt durch Anhang Ziff. 2 des BB vom 16. Dez. 2022 über die Genehmigung und die Umsetzung der Notenaustausche zwischen der Schweiz und der EU betreffend die Übernahme der Verordnungen (EU) 2021/1150 und 2021/1152 zur Festlegung der Bedingungen für den Zugang zu anderen EU Informationssystemen für die Zwecke des Europäischen Reiseinformations- und ‑genehmigungssystems (ETIAS), in Kraft seit 15. Juni 2025 (AS 2025 349; BBl 2022 1449).
+[^14]: SR 142.20
+[^15]: Fassung gemäss Anhang Ziff. II 3 des Nachrichtendienstgesetzes vom 25. Sept. 2015, in Kraft seit 1. Sept. 2017 (AS 2017 4095; BBl 2014 2105).
+[^16]: Eingefügt durch Ziff. I 3 des BG vom 23. Juni 2006 über die Bereinigung und Aktualisierung der Totalrevision der Bundesrechtspflege, in Kraft seit 1. Jan. 2007 (AS 2006 4213; BBl 2006 3067).
+[^17]: SR 173.110
+[^18]: Eingefügt durch Ziff. II 2 des BG vom 1. Okt. 2010 (Datenschutz bei der Benutzung der elektronischen Infrastruktur), in Kraft seit 1. April 2012 (AS 2012 941; BBl 2009 8513).
+[^19]: SR 172.010
+[^20]: Fassung gemäss Anhang Ziff. 4 des BG vom 19. Juni 2020, in Kraft seit 1. Jan. 2021 (AS 2020 4085; BBl 2018 4713).
+[^21]: SR 152.3
+[^22]: SR 711
+[^23]: Fassung gemäss Anhang Ziff. 4 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007, in Kraft seit 1. Febr. 2008 (AS 2008 5207; BBl 2006 2829).
+[^24]: SR 172.021
+[^25]: Aufgehoben durch Anhang Ziff. 1 des Hochschulförderungs- und -koordinationsgesetzes vom 30. Sept. 2011, mit Wirkung seit 1. Jan. 2015 (AS 2014 4103; BBl 2009 4561).
+[^26]: Fassung gemäss Ziff. I 3 des BG vom 16. März 2012 über den zweiten Schritt der Bahnreform 2, in Kraft seit 1. Juli 2013 (AS 2012 5619, 2013 1603; BBl 2011 911)
+[^27]: Eingefügt durch Anhang Ziff. 2 des BG vom 26. Sept. 2014, in Kraft seit 1. Juli 2016 (AS 2016 2131; BBl 2013 4975).
+[^28]: Eingefügt durch Ziff. II des BG vom 25. Sept. 2020, in Kraft seit 1. März 2021 (AS 2021 68; BBl 2020 3681).
+[^29]: Fassung gemäss Anhang Ziff. 4 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007, in Kraft seit 1. Febr. 2008 (AS 2008 5207; BBl 2006 2829).
+[^30]: SR 951.11
+[^31]: SR 956.1
+[^32]: Eingefügt durch Anhang Ziff. 1 des BG vom 1. Okt. 2010 über die Rückerstattung unrechtmässig erworbener Vermögenswerte politisch exponierter Personen (AS 2011 275; BBl 2010 3309). Fassung gemäss Art. 31 Abs. 2 Ziff. 1 des BG vom 18. Dez. 2015 über die Sperrung und die Rückerstattung unrechtmässig erworbener Vermögenswerte ausländischer politisch exponierter Personen, in Kraft seit 1. Juli 2016 (AS 2016 1803; BBl 2014 5265).
+[^33]: SR 196.1
+[^34]: Eingefügt durch Anhang Ziff. 2 des BG vom 23. Dez. 2011 (AS 2012 3745; BBl 2007 5037, 2010 7841). Fassung gemäss Anhang Ziff. II 3 des Nachrichtendienstgesetzes vom 25. Sept. 2015, in Kraft seit 1. Sept. 2017 (AS 2017 4095; BBl 2014 2105).
+[^35]: SR 121
+[^36]: Eingefügt durch Anhang Ziff. II 3 des Nachrichtendienstgesetzes vom 25. Sept. 2015, in Kraft seit 1. Sept. 2017 (AS 2017 4095; BBl 2014 2105).
+[^37]: Eingefügt durch Art. 3 des BG vom 20. Dez. 2024 über das Verbot der Hamas sowie verwandter Organisationen, in Kraft seit 15. Mai 2025 (AS 2025 269; BBl 2024 2250).
+[^38]: SR 122.1
+[^39]: Eingefügt durch Art. 26 Ziff. 2 des BG vom 17. Juni 2011 über das Eidgenössische Institut für Metrologie, in Kraft seit 1. Jan. 2013 (AS 2011 6515; BBl 2010 8013).
+[^40]: SR 941.27
+[^41]: Eingefügt durch Anhang Ziff. 2 des BG vom 20. Juni 2014 (Bündelung der Aufsicht über Revisionsunternehmen und Prüfgesellschaften), in Kraft seit 1. Jan. 2015 (AS 2014 4073; BBl 2013 6857).
+[^42]: SR 221.302
+[^43]: Eingefügt durch Anhang Ziff. 1 des BG vom 18. März 2016, in Kraft seit 1. Jan. 2019 (AS 2017 2745, 2018 3575; BBl 2013 1).
+[^44]: SR 812.21
+[^45]: Eingefügt durch Anhang Ziff. II 3 des Ausgleichsfondsgesetzes vom 16. Juni 2017, in Kraft seit 1. Jan. 2019 (AS 2017 7563; BBl 2016 311).
+[^46]: SR 830.2
+[^47]: Eingefügt durch Art. 23 Abs. 2 des BG vom 28. Sept. 2018 über das Schweizerische Institut für Rechtsvergleichung, in Kraft seit 1. Jan. 2020 (AS 2019 3199; BBl 2018 913).
+[^48]: SR 425.1
+[^49]: Eingefügt durch Ziff. I 2 des BG vom 28. Sept. 2018 über die Organisation der Bahninfrastruktur, in Kraft seit 1. Juli 2020 (AS 2020 1889; BBl 2016 8661).
+[^50]: SR 742.101
+[^51]: Eingefügt durch Anhang Ziff. 3 des BG vom 20. März 2009 über das Bundespatentgericht, in Kraft seit 1. Jan. 2012 (AS 2010 513, 2011 2241; BBl 2008 455).
+[^52]: Eingefügt durch Anhang Ziff. II 6 des Strafbehördenorganisationsgesetzes vom 19. März 2010 (AS 2010 3267; BBl 2008 8125). Fassung gemäss Ziff. I des BG vom 19. Juni 2015, in Kraft seit 1. Nov. 2015 (AS 2015 3847; BBl 2015 2211 2235).
+[^53]: Eingefügt durch Anhang Ziff. II 6 des Strafbehördenorganisationsgesetzes vom 19. März 2010, in Kraft seit 1. Jan. 2011 (AS 2010 3267; BBl 2008 8125).
+[^54]: Eingefügt durch Anhang Ziff. II 6 des Strafbehördenorganisationsgesetzes vom 19. März 2010, in Kraft seit 1. Jan. 2011 (AS 2010 3267; BBl 2008 8125).
+[^55]: Aufgehoben durch Ziff. II des BG vom 21. Dez. 2007 (Spitalfinanzierung), mit Wirkung seit 1. Jan. 2009 (AS 2008 2049; BBl 2004 5551).
+[^56]: Fassung gemäss Anhang Ziff. 4 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007, in Kraft seit 1. Jan. 2009 (AS 2008 5207; BBl 2006 2829).
+[^57]: Aufgehoben durch Anhang 1 Ziff. II 15 des Datenschutzgesetzes vom 25. Sept. 2020, mit Wirkung seit 1. Sept. 2023 (AS 2022 491; BBl 2017 6941).
+[^58]: Eingefügt durch Anhang Ziff. 1 des BG vom 1. Okt. 2010 über die Rückerstattung unrechtmässig erworbener Vermögenswerte politisch exponierter Personen (AS 2011 275; BBl 2010 3309). Fassung gemäss Art. 31 Abs. 2 Ziff. 1 des BG vom 18. Dez. 2015 über die Sperrung und die Rückerstattung unrechtmässig erworbener Vermögenswerte ausländischer politisch exponierter Personen, in Kraft seit 1. Juli 2016 (AS 2016 1803; BBl 2014 5265).
+[^59]: SR 196.1
+[^60]: Eingefügt durch Anhang Ziff. 4 des Finanzmarktaufsichtsgesetzes vom 22. Juni 2007, in Kraft seit 1. Jan. 2009 (AS 2008 5207; BBl 2006 2829).
+[^61]: Eingefügt durch Anhang Ziff. II 3 des Nachrichtendienstgesetzes vom 25. Sept. 2015, in Kraft seit 1. Sept. 2017 (AS 2017 4095; BBl 2014 2105).
+[^62]: SR 121
+[^63]: SR 172.021
+[^64]: SR 173.110
+[^65]: SR 0.101
+[^66]: In der französischen Fassung weist dieser Abs. keine Bst. auf.
+[^67]: SR 273
+[^68]: SR 172.021
+[^69]: Eingefügt durch Anhang Ziff. 1 des BG vom 1. Okt. 2010 über die Rückerstattung unrechtmässig erworbener Vermögenswerte politisch exponierter Personen, in Kraft seit 1. Febr. 2011 (AS 2011 275; BBl 2010 3309).
 [^70]: SR 173.110
-[^71]: SR 631.0. Die hiernach aufgeführte Änd. ist eingefügt im genannten BG.
-[^72]: Die Änderungen können unter AS 2006 2197 konsultiert werden.
-[^73]: SR 362
-[^74]: SR 642.11. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
-[^75]: Die Änderungen können unter AS 2006 2197 konsultiert werden.
-[^76]: SR 961.01. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
+[^71]: SR 172.021
+[^72]: SR 173.110
+[^73]: SR 631.0. Die hiernach aufgeführte Änd. ist eingefügt im genannten BG.
+[^74]: Die Änderungen können unter AS 2006 2197 konsultiert werden.
+[^75]: SR 362
+[^76]: SR 642.11. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
 [^77]: Die Änderungen können unter AS 2006 2197 konsultiert werden.
-[^78]: Art. 1 Bst. b der V vom 1. März 2006 (AS 2006 1069).
-[^79]: Die Änd. können unter AS 2006 2197 konsultiert werden.
+[^78]: SR 961.01. Die hiernach aufgeführte Änd. ist eingefügt im genannten Erlass.
+[^79]: Die Änderungen können unter AS 2006 2197 konsultiert werden.
+[^80]: Art. 1 Bst. b der V vom 1. März 2006 (AS 2006 1069).
+[^81]: Die Änd. können unter AS 2006 2197 konsultiert werden.
