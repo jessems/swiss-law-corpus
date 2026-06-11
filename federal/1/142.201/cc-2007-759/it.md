@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/759"
 title: "Ordinanza del 24 ottobre 2007 sull'ammissione, il soggiorno e l'attività lucrativa (OASA)"
 short: "OASA"
 lang: "it"
-version: "2026-04-22"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/759/20260422/it/xml/fedlex-data-admin-ch-eli-cc-2007-759-20260422-it-xml-3.xml"
+version: "2026-06-12"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/759/20260612/it/xml/fedlex-data-admin-ch-eli-cc-2007-759-20260612-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>sull’ammissione, il soggiorno e l’attività lucrativa
 
 (OASA)
 
-del 24 ottobre 2007 (Stato 22 aprile 2026)
+del 24 ottobre 2007 (Stato 12 giugno 2026)
 
 Il Consiglio federale svizzero,
 
@@ -1286,18 +1286,7 @@ Le APMA comunicano spontaneamente alle autorità cantonali competenti nel settor
 
 <sup>2</sup> Le autorità giudiziarie comunicano spontaneamente all’autorità cantonale competente nel settore della migrazione le misure di protezione del figlio di cui al capoverso 1 lettere a *e* b da loro ordinate in una procedura del diritto di famiglia.
 
-###### Art. 82g[^210] Comunicazione di dati a uno Stato Dublino
-
-<sup>1</sup>
-
-Nel quadro dell’applicazione degli Accordi di associazione alla normativa di Dublino[^211], prima del trasferimento di uno straniero nel competente Stato vincolato da uno di tali accordi (Stato Dublino), la SEM trasmette a detto Stato i seguenti dati:
-
-- a. i dati personali di cui all’allegato VI del regolamento (CE) n. 1560/2003[^212]; e
-- b. le informazioni riguardanti lo stato di salute fisica e mentale della persona interessata conformemente all’allegato IX del regolamento (CE) n. 1560/2003, qualora tali informazioni siano necessarie ai fini dell’assistenza medica o del trattamento medico.
-
-<sup>2</sup> Le informazioni di cui al capoverso 1 lettera b possono essere trasmesse soltanto tra professionisti sanitari o persone soggette a un corrispondente segreto professionale e soltanto con il consenso esplicito della persona interessata o del suo rappresentante. Se, per motivi fisici o giuridici, la persona interessata non è in grado di dare il proprio consenso, le informazioni possono essere trasmesse eccezionalmente senza consenso esplicito, qualora la tutela di interessi vitali della persona interessata o di una terza persona lo richieda.
-
-<sup>3</sup> La procedura è retta dagli articoli 31 e 32 del regolamento (UE) n. 604/2013[^213] e dagli articoli 8 paragrafo 3 e 15*a* del regolamento (CE) n. 1560/2003.
+###### Art. 82g[^210]
 
 # Capitolo 9: Decisione preliminare delle autorità cantonali preposte al mercato del lavoro e procedura d’approvazione
 
@@ -1311,35 +1300,35 @@ Prima del primo rilascio di un permesso di soggiorno di breve durata o di un per
 - b. per la prestazione di servizi transfrontaliera da parte di una persona o di una ditta con domicilio o sede all’estero secondo l’articolo 26 LStrI;
 - c. per il passaggio a un’attività lucrativa indipendente da parte di uno straniero titolare del permesso di dimora secondo l’articolo 38 capoverso 3 LStrI.
 
-<sup>2</sup> Tale autorità decide parimenti se il permesso di soggiorno di breve durata può essere prorogato o rinnovato nonché, nel caso di uno straniero titolare del permesso di soggiorno di breve durata o di un richiedente l’asilo, se la persona in questione può essere autorizzata a cambiare impiego.[^214]
+<sup>2</sup> Tale autorità decide parimenti se il permesso di soggiorno di breve durata può essere prorogato o rinnovato nonché, nel caso di uno straniero titolare del permesso di soggiorno di breve durata o di un richiedente l’asilo, se la persona in questione può essere autorizzata a cambiare impiego.[^211]
 
 <sup>3</sup> La decisione preliminare delle autorità cantonali preposte al mercato del lavoro può essere vincolata a condizioni e oneri, in particolare per quanto concerne il tipo e la durata di un’attività lucrativa temporanea in Svizzera.
 
 <sup>4</sup> D’intesa con la SEM, invece di decisioni nel singolo caso secondo il capoverso 1 lettera c e il capoverso 2 può essere concessa un’approvazione generale per determinate categorie di stranieri e di domande.
 
-###### Art. 83a[^215] Riconoscimento delle decisioni di allontanamento estere
+###### Art. 83a[^212] Riconoscimento delle decisioni di allontanamento estere
 
-<sup>1</sup> Le autorità cantonali della migrazione impongono senza formalità, in base alla direttiva 2001/40/CE[^216], la partenza dalla Svizzera, e se necessario il rinvio coatto, agli stranieri che sono già stati allontanati da uno Stato vincolato dagli Accordi di associazione alla normativa di Schengen[^217] perché non adempievano le condizioni d’entrata secondo l’articolo 6 paragrafo 1 del codice frontiere Schengen[^218].[^219]
+<sup>1</sup> Le autorità cantonali della migrazione impongono senza formalità, in base alla direttiva 2001/40/CE[^213], la partenza dalla Svizzera, e se necessario il rinvio coatto, agli stranieri che sono già stati allontanati da uno Stato vincolato dagli Accordi di associazione alla normativa di Schengen[^214] perché non adempievano le condizioni d’entrata secondo l’articolo 6 paragrafo 1 del codice frontiere Schengen[^215].[^216]
 
 <sup>2</sup> I Cantoni verificano se l’esecuzione dell’allontanamento nello Stato d’origine o di provenienza è ancora ammissibile, ragionevolmente esigibile e possibile ed emanano una decisione.
 
-<sup>3</sup> Le spese di esecuzione dell’allontanamento sono rimborsate conformemente all’articolo 7 della direttiva 2001/40/CE e alla decisione 2004/191/CE[^220]. La SEM è l’organo di contatto ai sensi di detta decisione.
+<sup>3</sup> Le spese di esecuzione dell’allontanamento sono rimborsate conformemente all’articolo 7 della direttiva 2001/40/CE e alla decisione 2004/191/CE[^217]. La SEM è l’organo di contatto ai sensi di detta decisione.
 
 ###### Art. 84 Validità della decisione preliminare
 
 La validità della decisione preliminare delle autorità cantonali preposte al mercato del lavoro è di sei mesi. Può essere prorogata per motivi importanti.
 
-###### Art. 85[^221] Permessi e decisioni preliminari soggetti ad approvazione (art. 30 cpv. 2 e 99 LStrI)
+###### Art. 85[^218] Permessi e decisioni preliminari soggetti ad approvazione (art. 30 cpv. 2 e 99 LStrI)
 
 <sup>1</sup> La SEM è competente per l’approvazione del rilascio e del rinnovo dei permessi di soggiorno di breve durata e di dimora, del rilascio dei permessi di domicilio nonché delle decisioni preliminari delle autorità cantonali preposte al mercato del lavoro (art. 83).
 
-<sup>2</sup> Il DFGP determina in un’ordinanza i casi in cui i permessi di soggiorno di breve durata, di dimora o di domicilio nonché le decisioni preliminari delle autorità preposte al mercato del lavoro devono essere sottoposti alla procedura d’approvazione.[^222]
+<sup>2</sup> Il DFGP determina in un’ordinanza i casi in cui i permessi di soggiorno di breve durata, di dimora o di domicilio nonché le decisioni preliminari delle autorità preposte al mercato del lavoro devono essere sottoposti alla procedura d’approvazione.[^219]
 
-<sup>3</sup> L’autorità cantonale preposta al mercato del lavoro (art. 83) e l’autorità cantonale della migrazione (art. 88 cpv. 1) possono sottoporre alla SEM per approvazione una decisione cantonale affinché verifichi se le condizioni previste dal diritto federale sono adempiute.[^223]
+<sup>3</sup> L’autorità cantonale preposta al mercato del lavoro (art. 83) e l’autorità cantonale della migrazione (art. 88 cpv. 1) possono sottoporre alla SEM per approvazione una decisione cantonale affinché verifichi se le condizioni previste dal diritto federale sono adempiute.[^220]
 
 ###### Art. 86 Procedura d’approvazione
 
-<sup>1</sup> La SEM può negare l’approvazione, limitarla nel tempo o vincolarla a condizioni e oneri.[^224]
+<sup>1</sup> La SEM può negare l’approvazione, limitarla nel tempo o vincolarla a condizioni e oneri.[^221]
 
 <sup>2</sup>
 
@@ -1369,48 +1358,48 @@ Nega l’approvazione:
 Allo scopo di accertare e assicurare l’identità di uno straniero, le autorità competenti possono, nel contesto dell’esame delle condizioni d’entrata in Svizzera o di una procedura nell’ambito del diritto in materia di stranieri, rilevare i seguenti dati biometrici:
 
 - a. impronte digitali;
-- b. fotografie;
-- c. profili del DNA secondo l’articolo 50 della legge federale del 15 giugno 2018[^225] sugli esami genetici sull’essere umano.
+- b.[^222] immagini del volto;
+- c. profili del DNA secondo l’articolo 50 della legge federale del 15 giugno 2018[^223] sugli esami genetici sull’essere umano.
 
 <sup>1bis</sup>
 
-I dati di cui al capoverso 1 lettere a e b possono essere rilevati al fine della loro registrazione nel sistema automatico d’identificazione delle impronte digitali (AFIS) dell’Ufficio federale di polizia, se lo straniero in questione:[^226]
+I dati di cui al capoverso 1 lettere a e b possono essere rilevati al fine della loro registrazione nel sistema automatico d’identificazione delle impronte digitali (AFIS) dell’Ufficio federale di polizia, se lo straniero in questione:[^224]
 
 - a. certifica la sua identità con un documento d’identità o di viaggio falso o falsificato;
 - b. è illecitamente in possesso del documento d’identità o di viaggio esibito;
 - c. rifiuta o non è in grado di dimostrare la propria identità;
 - d. presenta documenti falsi o falsificati;
 - e. entra in Svizzera o lascia la Svizzera illegalmente o soggiorna illegalmente in Svizzera;
-- f.[^227] dichiara di avere cambiato cognome;
-- g.[^228] non dimostra che tutte le condizioni di ingresso di cui all’articolo 6 paragrafo 1 del codice frontiere Schengen[^229] sono soddisfatte;
-- h.[^230] è tenuto a lasciare la Svizzera in seguito a una decisione di rimpatrio secondo l’articolo 68*a* capoverso 1 LStrI e tale decisione si applica all’intero spazio Schengen, oppure se è oggetto di un divieto d’entrata nello spazio Schengen e le sue impronte digitali non sono contenute nell’AFIS.[^231]
+- f.[^225] dichiara di avere cambiato cognome;
+- g.[^226] non dimostra che tutte le condizioni di ingresso di cui all’articolo 6 paragrafo 1 del codice frontiere Schengen[^227] sono soddisfatte;
+- h.[^228] è tenuto a lasciare la Svizzera in seguito a una decisione di rimpatrio secondo l’articolo 68*a* capoverso 1 LStrI e tale decisione si applica all’intero spazio Schengen, oppure se è oggetto di un divieto d’entrata nello spazio Schengen e le sue impronte digitali non sono contenute nell’AFIS.[^229]
 
-<sup>1ter</sup> Allo scopo di accertare e assicurare l’identità dello straniero in questione, le autorità di cui all’articolo 4 capoverso 1 lettera e dell’ordinanza del 6 dicembre 2013[^232] sul trattamento dei dati segnaletici di natura biometrica possono far registrare i dati segnaletici di natura biometrica in AFIS.[^233]
+<sup>1ter</sup> Allo scopo di accertare e assicurare l’identità dello straniero in questione, le autorità di cui all’articolo 4 capoverso 1 lettera e dell’ordinanza del 6 dicembre 2013[^230] sul trattamento dei dati segnaletici di natura biometrica possono far registrare i dati segnaletici di natura biometrica in AFIS.[^231]
 
-<sup>1quater</sup> La SEM può autorizzare un’autorità di cui all’articolo 4 capoverso 1 lettera h dell’ordinanza del 6 dicembre 2013 sul trattamento dei dati segnaletici di natura biometrica (autorità committente) a eseguire confronti di dati in AFIS. L’autorità committente presenta prima una richiesta scritta alla SEM in cui spiega la necessità di eseguire i confronti dei dati per adempiere le sue mansioni.[^234]
+<sup>1quater</sup> La SEM può autorizzare un’autorità di cui all’articolo 4 capoverso 1 lettera h dell’ordinanza del 6 dicembre 2013 sul trattamento dei dati segnaletici di natura biometrica (autorità committente) a eseguire confronti di dati in AFIS. L’autorità committente presenta prima una richiesta scritta alla SEM in cui spiega la necessità di eseguire i confronti dei dati per adempiere le sue mansioni.[^232]
 
-<sup>1quinquies</sup> Il servizio competente per la gestione di AFIS inoltra i risultati dei confronti ai sensi del capoverso 1<sup>quater</sup> a un organo designato dalla SEM d’intesa con l’autorità committente. Detto organo prepara i risultati dei confronti e li inoltra all’autorità committente.[^235]
+<sup>1quinquies</sup> Il servizio competente per la gestione di AFIS inoltra i risultati dei confronti ai sensi del capoverso 1<sup>quater</sup> a un organo designato dalla SEM d’intesa con l’autorità committente. Detto organo prepara i risultati dei confronti e li inoltra all’autorità committente.[^233]
 
-<sup>1sexies</sup> I dati segnaletici di natura biometrica rilevati dalle autorità di cui all’articolo 4 capoverso 1 lettera h dell’ordinanza del 6 dicembre 2013 sul trattamento dei dati segnaletici di natura biometrica non sono registrati in AFIS.[^236]
+<sup>1sexies</sup> I dati segnaletici di natura biometrica rilevati dalle autorità di cui all’articolo 4 capoverso 1 lettera h dell’ordinanza del 6 dicembre 2013 sul trattamento dei dati segnaletici di natura biometrica non sono registrati in AFIS.[^234]
 
-<sup>2</sup> La trasmissione e la registrazione delle impronte digitali, nonché il trattamento dei dati personali corrispondenti sono effettuati conformemente all’ordinanza del 6 dicembre 2013 sul trattamento dei dati segnaletici di natura biometrica. Le impronte digitali sono cancellate due anni dopo il rilevamento segnaletico.[^237]
+<sup>2</sup> La trasmissione e la registrazione delle impronte digitali, nonché il trattamento dei dati personali corrispondenti sono effettuati conformemente all’ordinanza del 6 dicembre 2013 sul trattamento dei dati segnaletici di natura biometrica. Le impronte digitali sono cancellate due anni dopo il rilevamento segnaletico.[^235]
 
-<sup>2bis</sup> Il rilevamento dei dati di cui al capoverso 1<sup>bis</sup> lettera h è effettuato esclusivamente al fine della loro trasmissione alla parte nazionale del Sistema d’informazione Schengen. I dati sono cancellati dopo sei mesi. Non sono oggetto di confronti.[^238]
+<sup>2bis</sup> Il rilevamento dei dati di cui al capoverso 1<sup>bis</sup> lettera h è effettuato esclusivamente al fine della loro trasmissione alla parte nazionale del Sistema d’informazione Schengen. I dati sono cancellati dopo sei mesi. Non sono oggetto di confronti.[^236]
 
 <sup>2ter</sup>
 
 Nei casi seguenti si rinuncia al rilevamento dei dati di cui al capoverso 1<sup>bis</sup> lettera h:
 
 - a. la persona è di età inferiore ai 12 anni;
-- b. le condizioni fisiche o di salute della persona non permettono il rilevamento.[^239]
+- b. le condizioni fisiche o di salute della persona non permettono il rilevamento.[^237]
 
-<sup>2quater</sup> Si può eccezionalmente rinunciare al rilevamento dei dati di cui al capoverso 1<sup>bis</sup> lettera h se, sulla base di elementi concreti, vi è la certezza che la persona lascerà la Svizzera e lo spazio Schengen entro i termini previsti e non vi è una richiesta di non ammissione.[^240]
+<sup>2quater</sup> Si può eccezionalmente rinunciare al rilevamento dei dati di cui al capoverso 1<sup>bis</sup> lettera h se, sulla base di elementi concreti, vi è la certezza che la persona lascerà la Svizzera e lo spazio Schengen entro i termini previsti e non vi è una richiesta di non ammissione.[^238]
 
-<sup>2quinquies</sup> In caso di situazioni straordinarie, il DFGP è autorizzato a prevedere in un’ordinanza altre deroghe.[^241]
+<sup>2quinquies</sup> In caso di situazioni straordinarie, il DFGP è autorizzato a prevedere in un’ordinanza altre deroghe.[^239]
 
-<sup>3</sup> Il trattamento, la comunicazione e la registrazione dei dati nonché la loro sicurezza sono retti dalle pertinenti disposizioni dell’ordinanza del 12 aprile 2006[^242] concernente il sistema d’informazione centrale sulla migrazione (ordinanza SIMIC), in particolare dagli articoli 2, 4, 9, 11, nonché 16–19 dell’ordinanza SIMIC.
+<sup>3</sup> Il trattamento, la comunicazione e la registrazione dei dati nonché la loro sicurezza sono retti dalle pertinenti disposizioni dell’ordinanza del 12 aprile 2006[^240] concernente il sistema d’informazione centrale sulla migrazione (ordinanza SIMIC), in particolare dagli articoli 2, 4, 9, 11, nonché 16–19 dell’ordinanza SIMIC.
 
-<sup>4</sup> L’immagine del volto e le due impronte digitali di cui all’articolo 71*c* sono utilizzate per il rilascio di una carta di soggiorno conformemente al regolamento (CE) n. 1030/2002[^243]. L’accesso a tali dati è disciplinato dall’ordinanza SIMIC (allegato 1).[^244]
+<sup>4</sup> L’immagine del volto e le due impronte digitali di cui all’articolo 71*c* sono utilizzate per il rilascio di una carta di soggiorno conformemente al regolamento (CE) n. 1030/2002[^241]. L’accesso a tali dati è disciplinato dall’ordinanza SIMIC (allegato 1).[^242]
 
 <sup>5</sup>
 
@@ -1418,27 +1407,69 @@ I dati di cui al capoverso 1 lettere a e b possono essere rilevati sistematicame
 
 - a. i richiedenti un visto C o D titolari di documenti di viaggio in caso di dubbio fondato riguardo alla loro identità;
 - b. i richiedenti un visto D che fanno valere il ricongiungimento familiare in Svizzera;
-- c. i richiedenti un visto D per motivi umanitari ai sensi dell’articolo 4 capoverso 2 dell’ordinanza del 15 agosto 2018[^245] concernente l’entrata e il rilascio del visto.[^246]
+- c. i richiedenti un visto D per motivi umanitari ai sensi dell’articolo 4 capoverso 2 dell’ordinanza del 15 agosto 2018[^243] concernente l’entrata e il rilascio del visto.[^244]
 
-# Capitolo 10a:[^247] Eurodac
+# Capitolo 10a:[^245] Eurodac
 
-###### Art. 87a Esperto in dattiloscopia (art. 111i LStrI[^248])
+###### Art. 87a[^246] Esperti in dattiloscopia e in immagini del volto (art. 109l<sup>quinquies</sup> cpv. 1 e 2 LStrI)
 
-<sup>1</sup> Nel quadro delle consultazioni Eurodac secondo l’articolo 111*i* capoverso 6 LStrI[^249], la verifica delle impronte digitali è affidata a un esperto dei Servizi AFIS DNA dell’Ufficio federale di polizia conformemente all’articolo 102*a*<sup>ter</sup> LAsi.
+<sup>1</sup> La verifica dei risultati del confronto automatico di dati Eurodac secondo l’articolo 109*l* capoverso 5 LStrI è affidata a un esperto in dattiloscopia o in immagini del volto dei servizi competenti per l’identificazione biometrica dell’Ufficio federale di polizia (fedpol).
 
-<sup>2</sup> La procedura è retta dall’articolo 11 dell’ordinanza 3 dell’11 agosto 1999[^250] sull’asilo (OAsi 3). L’esperto trasmette il risultato della propria verifica alla SEM, nonché ai servizi (Corpo guardie di confine, polizie cantonali e comunali) che hanno proceduto al confronto Eurodac.
+<sup>2</sup> La procedura è retta dagli articoli 11 capoversi 3–5 e 11*a* capoversi 3–6 dell’ordinanza 3 dell’11 agosto 1999[^247] sull’asilo (OAsi 3).
 
-###### Art. 87b Diritto d’accesso e diritto di rettifica o di cancellazione dei dati Eurodac
+<sup>3</sup> L’esperto trasmette il risultato della verifica alla SEM e ai servizi del Corpo delle guardie di confine o delle autorità cantonali e comunali di polizia che hanno registrato i dati sulla cui base è stato attivato il confronto automatico in Eurodac.
 
-La procedura relativa all’esercizio del diritto d’accesso e del diritto di rettifica o di cancellazione dei dati Eurodac è retta dall’articolo 11*a* OAsi 3[^251].
+###### Art. 87b[^248] Diritto d’accesso e diritto di rettifica, d’integrazione o di cancellazione dei dati Eurodac
 
-###### Art. 87c Responsabilità in relazione con la gestione di Eurodac
+La procedura relativa all’esercizio del diritto d’accesso e del diritto di rettifica, d’integrazione o di cancellazione dei dati Eurodac è retta dagli articoli 11*b* e 11*c* OAsi 3[^249].
 
-La responsabilità in caso di danni in relazione con la gestione di Eurodac è retta dalla legge del 14 marzo 1958[^252] sulla responsabilità, in particolare dagli articoli 19*a*–19*c*, che si applicano per analogia.
+###### Art. 87c[^250]
 
 ###### Art. 87d Vigilanza sul trattamento dei dati Eurodac e sicurezza dei dati
 
-Gli articoli 11*c* e 12 OAsi 3[^253] si applicano per analogia alla vigilanza sul trattamento dei dati Eurodac e alla sicurezza dei dati.
+Gli articoli 11*c* e 12 OAsi 3[^251] si applicano per analogia alla vigilanza sul trattamento dei dati Eurodac e alla sicurezza dei dati.
+
+###### Art. 87e[^252] Comunicazione di dati Eurodac a uno Stato non-Schengen
+
+<sup>1</sup> I dati trattati in Eurodac non possono essere comunicati a Stati non-Schengen, organizzazioni internazionali, enti privati o persone fisiche.
+
+<sup>2</sup>
+
+Per provare l’identità di cittadini di Stati terzi ai fini del rimpatrio è possibile comunicare in via eccezionale dati personali Eurodac a uno Stato non-Schengen, purché:
+
+- a. siano rispettate le condizioni di cui all’articolo 50 paragrafi 3 e 5 del regolamento (UE) 2024/1358[^253]; e
+- b. lo Stato che ha registrato i dati acconsenta alla comunicazione degli stessi.
+
+<sup>3</sup>
+
+Possono essere comunicati i seguenti dati rilevati in vista dell’esame di una domanda d’asilo, dell’accertamento dell’identità di cittadini di Stati terzi o apolidi soggiornanti illegalmente o dell’applicazione dei criteri del regolamento (UE) 2024/1351[^254]:
+
+- a. nome, cognome, cognome alla nascita, eventuali cognomi precedenti e «alias»;
+- b. sesso;
+- c. data, luogo e Paese di nascita;
+- d. nazionalità;
+- e.
+  le seguenti indicazioni riguardanti il documento di viaggio:
+  - 1. tipo e numero del documento di viaggio,
+  - 2. data di scadenza,
+  - 3. autorità di rilascio,
+  - 4. Paese di rilascio;
+- f. dati biometrici di persone che chiedono protezione internazionale, persone cui è stata concessa protezione, persone ammesse nel quadro di un programma di ammissione di gruppi di rifugiati, persone soggiornanti illegalmente o persone registrate come sbarcate a seguito di un’operazione di ricerca e soccorso.
+
+<sup>4</sup>
+
+Contemporaneamente ai dati biometrici di cui al capoverso 3 lettera f possono essere comunicati:
+
+- a.
+  i seguenti metadati relativi ai dati biometrici:
+  - 1. data di rilevamento,
+  - 2. data di comunicazione a Eurodac;
+- b.
+  i seguenti dati relativi all’interessato:
+  - 1. Stato membro d’origine, luogo e data della registrazione, numero di riferimento assegnato dallo Stato membro d’origine,
+  - 2. una copia a colori scansionata di un documento di identità o di viaggio o di un altro documento che faciliti l’identificazione, accompagnata da un’indicazione della sua autenticità,
+  - 3. luogo e data dello sbarco;
+- c. identificativo utente dell’operatore.
 
 # Capitolo 11: Competenze, comunicazioni e termini
 
@@ -1448,13 +1479,15 @@ Gli articoli 11*c* e 12 OAsi 3[^253] si applicano per analogia alla vigilanza su
 
 <sup>2</sup> La SEM è competente per tutti i compiti d’esecuzione della LStrI e delle relative ordinanze d’esecuzione che non sono stati assegnati né a un’autorità cantonale né a un’altra autorità federale.
 
-###### Art. 88a[^254] Situazione particolare dei minorenni non accompagnati (art. 64 cpv. 4 e 5 e 64a cpv. 3<sup>bis</sup> LStrI)
+###### Art. 88a[^255] Situazione particolare dei minorenni non accompagnati (art. 9b cpv. 4, 9c cpv. 4, 66 nonché 109l cpv. 2 LStrI)[^256]
 
 <sup>1</sup> Nel quadro della procedura di allontanamento può essere chiarito, facendo capo a metodi scientifici, se l’età indicata dalla persona interessata corrisponde all’età effettiva.
 
-<sup>2</sup> Per il minorenne non accompagnato, se non è possibile designare subito un curatore o un tutore, l’autorità cantonale competente nomina immediatamente una persona di fiducia conformemente all’articolo 64 capoverso 4 o all’articolo 64*a* capoverso 3<sup>bis</sup> LStrI per la durata della procedura d’allontanamento, ma al massimo fino alla nomina di un curatore o di un tutore oppure fino al raggiungimento della maggiore età.
+<sup>1bis</sup> Se la persona soggiornante illegalmente o rintracciata mentre attraversava irregolarmente una frontiera esterna è un minorenne non accompagnato, nel quadro della registrazione dei dati in Eurodac essa dev’essere accompagnata da una persona di fiducia.[^257]
 
-<sup>3</sup> La persona di fiducia deve disporre di conoscenze del diritto in materia di stranieri e del diritto concernente la procedura Dublino. Accompagna e sostiene il minorenne non accompagnato nella procedura di allontanamento, comprese le procedure concernenti misure coercitive ordinate secondo gli articoli 73–81 LStrI.
+<sup>2</sup> Per il minorenne non accompagnato, se non è possibile designare immediatamente un curatore o un tutore, l’autorità cantonale competente nomina senza indugio una persona di fiducia conformemente all’articolo 9*b* capoverso 4, 9*c* capoverso 4, 66 o 109*l* capoverso 2 LStrI per la durata della procedura secondo il diritto in materia di stranieri, ma al massimo fino alla nomina di un curatore o di un tutore oppure fino al raggiungimento della maggiore età.[^258]
+
+<sup>3</sup> La persona di fiducia deve disporre di conoscenze del diritto in materia di stranieri e del diritto concernente la procedura Dublino. Accompagna e sostiene il minorenne non accompagnato nel quadro della registrazione dei dati in Eurodac nonché durante le procedure di accertamento e di allontanamento, comprese le procedure concernenti misure coercitive ordinate secondo gli articoli 73–81 LStrI. Agisce nell’interesse del bene del minore non accompagnato, gli fornisce consulenza e lo assiste in particolare nella comunicazione con le autorità.[^259]
 
 <sup>4</sup>
 
@@ -1472,17 +1505,17 @@ Essa adempie segnatamente i compiti seguenti:
 
 La SEM emana le istruzioni necessarie per l’esecuzione della presente ordinanza.
 
-###### Art. 89a[^255] Comunicazione di dati personali a uno Stato non vincolato da alcun accordo di associazione alla normativa di Schengen
+###### Art. 89a[^260] Comunicazione di dati personali a uno Stato non vincolato da alcun accordo di associazione alla normativa di Schengen
 
-È data una protezione adeguata dei dati dell’interessato ai sensi dell’articolo 111*d* capoverso 3 LStrI se le garanzie adeguate adempiono i requisiti degli articoli 9–12 dell’ordinanza del 31 agosto 2022<sup>[^256]</sup> sulla protezione dei dati.
+È data una protezione adeguata dei dati dell’interessato ai sensi dell’articolo 111*d* capoverso 3 LStrI se le garanzie adeguate adempiono i requisiti degli articoli 9–12 dell’ordinanza del 31 agosto 2022<sup>[^261]</sup> sulla protezione dei dati.
 
 ###### Art. 90 Calcolo dei termini
 
 Nel calcolo dei termini di notificazione è computato il giorno dell’arrivo in Svizzera.
 
-# Capitolo 11a:[^257] Disposizioni penali (art. 120 cpv. 2 LStrI)
+# Capitolo 11a:[^262] Disposizioni penali (art. 120 cpv. 2 LStrI)
 
-###### Art. 90a[^258]
+###### Art. 90a[^263]
 
 È punito con la multa fino a 1000 franchi chiunque, intenzionalmente o per negligenza, viola:
 
@@ -1495,17 +1528,17 @@ Nel calcolo dei termini di notificazione è computato il giorno dell’arrivo in
 
 Le seguenti ordinanze sono abrogate:
 
-- 1. l’ordinanza d’esecuzione del 1° marzo 1949[^259] della legge federale concernente la dimora e il domicilio degli stranieri;
-- 2. l’ordinanza del 20 aprile 1983[^260] concernente la procedura di approvazione nel diritto in materia di stranieri;
-- 3. l’ordinanza del 20 gennaio 1971[^261] concernente la notificazione degli stranieri partenti;
-- 4. l’ordinanza del 19 gennaio 1965[^262] concernente l’assicurazione d’un permesso di dimora per l’assunzione d’impiego;
-- 5. l’ordinanza del 6 ottobre 1986[^263] che limita l’effettivo degli stranieri.
+- 1. l’ordinanza d’esecuzione del 1° marzo 1949[^264] della legge federale concernente la dimora e il domicilio degli stranieri;
+- 2. l’ordinanza del 20 aprile 1983[^265] concernente la procedura di approvazione nel diritto in materia di stranieri;
+- 3. l’ordinanza del 20 gennaio 1971[^266] concernente la notificazione degli stranieri partenti;
+- 4. l’ordinanza del 19 gennaio 1965[^267] concernente l’assicurazione d’un permesso di dimora per l’assunzione d’impiego;
+- 5. l’ordinanza del 6 ottobre 1986[^268] che limita l’effettivo degli stranieri.
 
-###### Art. 91a[^264]
+###### Art. 91a[^269]
 
-###### Art. 91b[^265]
+###### Art. 91b[^270]
 
-###### Art. 91c[^266] Disposizione transitoria della modifica del 15 agosto 2018
+###### Art. 91c[^271] Disposizione transitoria della modifica del 15 agosto 2018
 
 <sup>1</sup> Fino al 1° gennaio 2020 le competenze linguistiche secondo l’articolo 77*d* capoverso 1 lettera d si considerano dimostrate anche se lo straniero dispone di un certificato linguistico basato su una procedura di certificazione linguistica non conforme agli standard qualitativi generalmente riconosciuti per i test linguistici. Questo periodo transitorio non si applica a consulenti e insegnanti secondo l’articolo 22*a*.
 
@@ -1513,11 +1546,11 @@ Le seguenti ordinanze sono abrogate:
 
 <sup>3</sup> Se le prestazioni complementari concesse prima del 1° gennaio 2019 che fino a tale data non sottostavano all’obbligo di comunicare continuano a essere erogate, esse sono parimenti soggette all’obbligo di comunicare secondo l’articolo 82*b*. La comunicazione deve avvenire entro il 1° luglio 2019.
 
-<sup>4</sup> Se le prestazioni complementari concesse conformemente all’articolo 3 capoverso 1 lettera a LPC[^267] prima del 1° gennaio 2019 continuano a essere erogate, esse sono parimenti soggette all’obbligo di comunicare secondo l’articolo 82*d*. La comunicazione deve avvenire entro il 1° luglio 2019.
+<sup>4</sup> Se le prestazioni complementari concesse conformemente all’articolo 3 capoverso 1 lettera a LPC[^272] prima del 1° gennaio 2019 continuano a essere erogate, esse sono parimenti soggette all’obbligo di comunicare secondo l’articolo 82*d*. La comunicazione deve avvenire entro il 1° luglio 2019.
 
-###### Art. 91d[^268] Disposizione transitoria della modifica del 22 marzo 2019
+###### Art. 91d[^273] Disposizione transitoria della modifica del 22 marzo 2019
 
-I cittadini del Regno Unito rientranti nel campo d’applicazione dell’accordo sui diritti acquisiti[^269] che all’entrata in vigore della presente modifica dispongono di una carta di soggiorno non biometrica conformemente all’articolo 71*b* possono conservare la loro carta di soggiorno fino alla scadenza della sua durata di validità se non si rende necessario il rilascio di una nuova carta di soggiorno, segnatamente a causa di modifiche della stessa.
+I cittadini del Regno Unito rientranti nel campo d’applicazione dell’accordo sui diritti acquisiti[^274] che all’entrata in vigore della presente modifica dispongono di una carta di soggiorno non biometrica conformemente all’articolo 71*b* possono conservare la loro carta di soggiorno fino alla scadenza della sua durata di validità se non si rende necessario il rilascio di una nuova carta di soggiorno, segnatamente a causa di modifiche della stessa.
 
 ###### Art. 92 Entrata in vigore
 
@@ -1552,7 +1585,7 @@ Allegato 1
 
 2. I contingenti sono validi dal 1° gennaio 2026 al 31 dicembre 2026.
 
-3. I contingenti liberati in virtù della modifica del 27 novembre 2024[^270] della presente ordinanza, ma non ancora esauriti, possono ancora essere utilizzati. Sono computati sul contingente della Confederazione (n. 1 lett. b).
+3. I contingenti liberati in virtù della modifica del 27 novembre 2024[^275] della presente ordinanza, ma non ancora esauriti, possono ancora essere utilizzati. Sono computati sul contingente della Confederazione (n. 1 lett. b).
 
 4. I contingenti dei permessi di soggiorno di breve durata per le persone di cui all’articolo 19*a* sono stabiliti complessivamente a 3000:
 
@@ -1572,7 +1605,7 @@ Allegato 1
 
 8. I contingenti sono validi dal 1° gennaio 2026 al 31 dicembre 2026 e sono liberati trimestralmente.
 
-9. I contingenti dei permessi di soggiorno di breve durata per le persone di cui all’articolo 42 capoverso 2<sup>bis</sup> che rientrano nel campo d’applicazione dell’Accordo dell’11 ottobre 2024[^271] tra il Consiglio federale svizzero e il Governo degli Stati Uniti d’America sullo scambio di stagisti e di giovani professionisti sono stabiliti a 300 per anno civile. Il saldo inutilizzato non è riportato sull’anno successivo.
+9. I contingenti dei permessi di soggiorno di breve durata per le persone di cui all’articolo 42 capoverso 2<sup>bis</sup> che rientrano nel campo d’applicazione dell’Accordo dell’11 ottobre 2024[^276] tra il Consiglio federale svizzero e il Governo degli Stati Uniti d’America sullo scambio di stagisti e di giovani professionisti sono stabiliti a 300 per anno civile. Il saldo inutilizzato non è riportato sull’anno successivo.
 
 Allegato 2
 
@@ -1603,7 +1636,7 @@ Allegato 2
 
 2. I contingenti sono validi dal 1° gennaio 2026 al 31 dicembre 2026.
 
-3. I contingenti liberati in virtù della modifica del 27 novembre 2024[^272] della presente ordinanza, ma non ancora esauriti, possono ancora essere utilizzati. Sono computati sul contingente della Confederazione (n. 1 lett. b).
+3. I contingenti liberati in virtù della modifica del 27 novembre 2024[^277] della presente ordinanza, ma non ancora esauriti, possono ancora essere utilizzati. Sono computati sul contingente della Confederazione (n. 1 lett. b).
 
 4. I contingenti dei permessi di dimora per le persone di cui all’articolo 20*a* sono stabiliti complessivamente a 500:
 
@@ -1631,12 +1664,12 @@ Allegato 3
 
 Gli accordi di associazione a Schengen comprendono gli accordi seguenti:
 
-- a. Accordo del 26 ottobre 2004<sup>[^273]</sup> tra la Confederazione Svizzera, l’Unione europea e la Comunità europea, riguardante l’associazione della Svizzera all’attuazione, all’applicazione e allo sviluppo dell’acquis di Schengen;
-- b. Accordo del 26 ottobre 2004<sup>[^274]</sup> sotto forma di scambio di lettere tra il Consiglio dell’Unione europea e la Confederazione Svizzera concernente i comitati che assistono la Commissione europea nell’esercizio dei suoi poteri esecutivi;
-- c. Convenzione del 22 settembre 2011<sup>[^275]</sup> tra l’Unione europea e la Repubblica d’Islanda, il Principato del Liechtenstein, il Regno di Norvegia e la Confederazione Svizzera sulla partecipazione di tali Stati ai lavori dei comitati che assistono la Commissione europea nell’esercizio dei suoi poteri esecutivi per quanto riguarda l’attuazione, l’applicazione e lo sviluppo dell’acquis di Schengen;
-- d. Accordo del 17 dicembre 2004<sup>[^276]</sup> tra la Confederazione Svizzera, la Repubblica d’Islanda e il Regno di Norvegia sull’attuazione, l’applicazione e lo sviluppo dell’acquis di Schengen nonché sui criteri e i meccanismi per determinare lo Stato competente per l’esame di una domanda di asilo presentata in Svizzera, in Islanda o in Norvegia;
-- e. Accordo del 28 aprile 2005<sup>[^277]</sup> tra la Confederazione Svizzera e il Regno di Danimarca sull’attuazione, l’applicazione e lo sviluppo delle parti dell’acquis di Schengen basate sulle disposizioni del titolo IV del Trattato che istituisce la Comunità europea;
-- f. Protocollo del 28 febbraio 2008<sup>[^278]</sup> tra la Confederazione Svizzera, l’Unione europea, la Comunità europea e il Principato del Liechtenstein sull’adesione del Principato del Liechtenstein all’accordo tra la Confederazione Svizzera, l’Unione europea e la Comunità europea, riguardante l’associazione della Confederazione Svizzera all’attuazione, all’applicazione e allo sviluppo dell’acquis di Schengen.
+- a. Accordo del 26 ottobre 2004<sup>[^278]</sup> tra la Confederazione Svizzera, l’Unione europea e la Comunità europea, riguardante l’associazione della Svizzera all’attuazione, all’applicazione e allo sviluppo dell’acquis di Schengen;
+- b. Accordo del 26 ottobre 2004<sup>[^279]</sup> sotto forma di scambio di lettere tra il Consiglio dell’Unione europea e la Confederazione Svizzera concernente i comitati che assistono la Commissione europea nell’esercizio dei suoi poteri esecutivi;
+- c. Convenzione del 22 settembre 2011<sup>[^280]</sup> tra l’Unione europea e la Repubblica d’Islanda, il Principato del Liechtenstein, il Regno di Norvegia e la Confederazione Svizzera sulla partecipazione di tali Stati ai lavori dei comitati che assistono la Commissione europea nell’esercizio dei suoi poteri esecutivi per quanto riguarda l’attuazione, l’applicazione e lo sviluppo dell’acquis di Schengen;
+- d. Accordo del 17 dicembre 2004<sup>[^281]</sup> tra la Confederazione Svizzera, la Repubblica d’Islanda e il Regno di Norvegia sull’attuazione, l’applicazione e lo sviluppo dell’acquis di Schengen nonché sui criteri e i meccanismi per determinare lo Stato competente per l’esame di una domanda di asilo presentata in Svizzera, in Islanda o in Norvegia;
+- e. Accordo del 28 aprile 2005<sup>[^282]</sup> tra la Confederazione Svizzera e il Regno di Danimarca sull’attuazione, l’applicazione e lo sviluppo delle parti dell’acquis di Schengen basate sulle disposizioni del titolo IV del Trattato che istituisce la Comunità europea;
+- f. Protocollo del 28 febbraio 2008<sup>[^283]</sup> tra la Confederazione Svizzera, l’Unione europea, la Comunità europea e il Principato del Liechtenstein sull’adesione del Principato del Liechtenstein all’accordo tra la Confederazione Svizzera, l’Unione europea e la Comunità europea, riguardante l’associazione della Confederazione Svizzera all’attuazione, all’applicazione e allo sviluppo dell’acquis di Schengen.
 
 Allegato 4
 
@@ -1646,10 +1679,10 @@ Allegato 4
 
 Gli Accordi di associazione alla normativa di Dublino comprendono gli accordi seguenti:
 
-- a. Accordo del 26 ottobre 2004[^279] tra la Confederazione Svizzera e la Comunità europea relativo ai criteri e ai meccanismi che permettono di determinare lo Stato competente per l’esame di una domanda di asilo introdotta in uno degli Stati membri o in Svizzera (AAD);
-- b. Accordo del 17 dicembre 2004[^280] tra la Confederazione Svizzera, la Repubblica d’Islanda e il Regno di Norvegia sull’attuazione, l’applicazione e lo sviluppo dell’acquis di Schengen nonché sui criteri e i meccanismi per determinare lo Stato competente per l’esame di una domanda di asilo presentata in Svizzera, in Islanda o in Norvegia;
-- c. Protocollo del 28 febbraio 2008[^281] tra la Confederazione Svizzera, Comunità europea e il Principato del Liechtenstein dell’accordo tra la Confederazione Svizzera e la Comunità europea relativo ai criteri e ai meccanismi che permettono di determinare lo Stato competente per l’esame di una domanda di asilo introdotta in uno degli Stati membri o in Svizzera;
-- d. Protocollo del 28 febbraio 2008[^282] tra la Confederazione Svizzera, la Comunità europea e il Principato del Liechtenstein sull’adesione del Principato del Liechtenstein all’accordo tra la Confederazione Svizzera e la Comunità europea relativo ai criteri e ai meccanismi che permettono di determinare lo stato competente per l’esame di una domanda di asilo introdotta in uno degli Stati membri o in Svizzera.
+- a. Accordo del 26 ottobre 2004[^284] tra la Confederazione Svizzera e la Comunità europea relativo ai criteri e ai meccanismi che permettono di determinare lo Stato competente per l’esame di una domanda di asilo introdotta in uno degli Stati membri o in Svizzera (AAD);
+- b. Accordo del 17 dicembre 2004[^285] tra la Confederazione Svizzera, la Repubblica d’Islanda e il Regno di Norvegia sull’attuazione, l’applicazione e lo sviluppo dell’acquis di Schengen nonché sui criteri e i meccanismi per determinare lo Stato competente per l’esame di una domanda di asilo presentata in Svizzera, in Islanda o in Norvegia;
+- c. Protocollo del 28 febbraio 2008[^286] tra la Confederazione Svizzera, Comunità europea e il Principato del Liechtenstein dell’accordo tra la Confederazione Svizzera e la Comunità europea relativo ai criteri e ai meccanismi che permettono di determinare lo Stato competente per l’esame di una domanda di asilo introdotta in uno degli Stati membri o in Svizzera;
+- d. Protocollo del 28 febbraio 2008[^287] tra la Confederazione Svizzera, la Comunità europea e il Principato del Liechtenstein sull’adesione del Principato del Liechtenstein all’accordo tra la Confederazione Svizzera e la Comunità europea relativo ai criteri e ai meccanismi che permettono di determinare lo stato competente per l’esame di una domanda di asilo introdotta in uno degli Stati membri o in Svizzera.
 
 [^1]: RS 142.20
 [^2]: RS 142.31
@@ -1860,76 +1893,81 @@ Gli Accordi di associazione alla normativa di Dublino comprendono gli accordi se
 [^207]: Introdotto dalla cifra I dell’O del 15 ago. 2018, in vigore dal 1° gen. 2019 (RU 2018 3173).
 [^208]: Introdotto dalla cifra I dell’O del 15 ago. 2018, in vigore dal 1° gen. 2019 (RU 2018 3173).
 [^209]: RS 210
-[^210]: Originario art. 82a. Introdotto dalla cifra I n. 1 dell’O del 12 giu. 2005 sull’adeguamento di ordinanze in seguito a innovazioni concernenti l’acquis di Dublino/Eurodac, in vigore dal 1° lug. 2015 (RU 2015 1849).
-[^211]: Gli Acc. di associazione alla normativa di Dublino sono menzionati nell’all. 4.
-[^212]: Regolamento (CE) 1560/2003 della Commissione, del 2 set. 2003, recante modalità di applicazione del regolamento (CE) n. 343/2003 del Consiglio che stabilisce i criteri e i meccanismi di determinazione dello Stato membro competente per l’esame di una domanda d’asilo presentata in uno degli Stati membri da un cittadino di un Paese terzo, GU L 222 del 5.9.2003, pag. 3; modificato da ultimo dal regolamento di esecuzione (UE) n. 118/2014, GU L 39 dell’8.2.2014, pag. 1.
-[^213]: Regolamento (UE) 604/2013 del Parlamento europeo e del Consiglio, del 26 giu. 2013, che stabilisce i criteri e i meccanismi di determinazione dello Stato membro competente per l’esame di una domanda di protezione internazionale presentata in uno degli Stati membri da un cittadino di un paese terzo o da un apolide (rifusione), nella versione della GU L 180 del 29.6.2013, pag. 31.
-[^214]: Nuovo testo giusta la cifra I dell’O del 15 ago. 2018, in vigore dal 1° gen. 2019 (RU 2018 3173).
-[^215]: Introdotto dalla cifra I n. 3 dell’O del 22 ott. 2008 (Schengen/Dublino (RU 2008 5421). Nuovo testo giusta la cifra I n. 1 dell’O del 12 giu. 2005 sull’adeguamento di ordinanze in seguito a innovazioni concernenti l’acquis di Dublino/Eurodac, in vigore dal 1° lug. 2015 (RU 2015 1849).
-[^216]: Direttiva 2001/40/CE del Consiglio, del 28 maggio 2001, relativa al riconoscimento reciproco delle decisioni di allontanamento dei cittadini di paesi terzi, versione della GU L 149 del 2.6.2001, pag. 34.
-[^217]: Gli Acc. di associazione alla normativa di Schengen sono menzionati nell’all. 3.
-[^218]: Regolamento (UE) 2016/399 del Parlamento europeo e del Consiglio, del 9 marzo 2016, che istituisce un codice comunitario relativo al regime di attraversamento delle frontiere da parte delle persone (codice frontiere Schengen), versione della GU L 77 del 23.3.2016, pag. 1; modificato dal regolamento (UE) 2017/458, GU L 74 del 18.3.2017, pag. 1.
-[^219]: Nuovo testo giusta la cifra II dell’O del 5 apr. 2017, in vigore dal 1° mag. 2017 (RU 2017 2549).
-[^220]: Decisione 2004/191/CE del Consiglio, del 23 feb. 2004, che definisce i criteri e le modalità pratiche per la compensazione degli squilibri finanziari risultanti dall’applicazione della direttiva 2001/40/CE del Consiglio relativa al riconoscimento reciproco delle decisioni di allontanamento dei cittadini di paesi terzi, versione della GU L 60 del 27.2.2004, pag. 55.
-[^221]: Nuovo testo giusta la cifra I dell’O del 12 ago. 2015, in vigore dal 1° set. 2015 (RU 2015 2739).
-[^222]: Nuovo testo giusta la cifra II dell’O del 7 lug. 2016, in vigore dal 1° ago. 2016 (RU 2016 2637).
-[^223]: Nuovo testo giusta la cifra I dell’O del 2 nov. 2022, in vigore dal 1° feb. 2023 (RU 2022 660).
-[^224]: Nuovo testo giusta la cifra I dell’O del 1° mag. 2019, in vigore dal 1° giu. 2019 (RU 2019 1431).
-[^225]: RS 810.12. Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° dic. 2022.
-[^226]: Nuovo testo giusta la cifra I dell’O del 19 feb. 2020, in vigore dal 1° apr. 2020 (RU 2020 883).
-[^227]: Introdotta dalla cifra I dell’O del 19 feb. 2020, in vigore dal 1° apr. 2020 (RU 2020 883).
-[^228]: Introdotta dalla cifra I dell’O del 19 feb. 2020, in vigore dal 1° apr. 2020 (RU 2020 883).
-[^229]: Regolamento (UE) 2016/399 del Parlamento europeo e del Consiglio, del 9 marzo 2016, che istituisce un codice unionale relativo al regime di attraversamento delle frontiere da parte delle persone (codice frontiere Schengen), GU L 77 del 23.3.2016, pag. 1; modificato da ultimo dal regolamento (UE) 2017/458, GU L 74 del 18.3.2017, p. 1.
-[^230]: Introdotta dalla cifra I dell’O del 19 ott. 2022, in vigore dal 22 nov. 2022 (RU 2022 645).
+[^210]: Originario art. 82a. Introdotto dalla cifra I n. 1 dell’O del 12 giu. 2005 sull’adeguamento di ordinanze in seguito a innovazioni concernenti l’acquis di Dublino/Eurodac (RU 2015 1849). Abrogato dalla cifra I dell’O del 20 mag. 2026, con effetto dal 12 giu. 2026 (RU 2026 260).
+[^211]: Nuovo testo giusta la cifra I dell’O del 15 ago. 2018, in vigore dal 1° gen. 2019 (RU 2018 3173).
+[^212]: Introdotto dalla cifra I n. 3 dell’O del 22 ott. 2008 (Schengen/Dublino (RU 2008 5421). Nuovo testo giusta la cifra I n. 1 dell’O del 12 giu. 2005 sull’adeguamento di ordinanze in seguito a innovazioni concernenti l’acquis di Dublino/Eurodac, in vigore dal 1° lug. 2015 (RU 2015 1849).
+[^213]: Direttiva 2001/40/CE del Consiglio, del 28 maggio 2001, relativa al riconoscimento reciproco delle decisioni di allontanamento dei cittadini di paesi terzi, versione della GU L 149 del 2.6.2001, pag. 34.
+[^214]: Gli Acc. di associazione alla normativa di Schengen sono menzionati nell’all. 3.
+[^215]: Regolamento (UE) 2016/399 del Parlamento europeo e del Consiglio, del 9 marzo 2016, che istituisce un codice comunitario relativo al regime di attraversamento delle frontiere da parte delle persone (codice frontiere Schengen), versione della GU L 77 del 23.3.2016, pag. 1; modificato dal regolamento (UE) 2017/458, GU L 74 del 18.3.2017, pag. 1.
+[^216]: Nuovo testo giusta la cifra II dell’O del 5 apr. 2017, in vigore dal 1° mag. 2017 (RU 2017 2549).
+[^217]: Decisione 2004/191/CE del Consiglio, del 23 feb. 2004, che definisce i criteri e le modalità pratiche per la compensazione degli squilibri finanziari risultanti dall’applicazione della direttiva 2001/40/CE del Consiglio relativa al riconoscimento reciproco delle decisioni di allontanamento dei cittadini di paesi terzi, versione della GU L 60 del 27.2.2004, pag. 55.
+[^218]: Nuovo testo giusta la cifra I dell’O del 12 ago. 2015, in vigore dal 1° set. 2015 (RU 2015 2739).
+[^219]: Nuovo testo giusta la cifra II dell’O del 7 lug. 2016, in vigore dal 1° ago. 2016 (RU 2016 2637).
+[^220]: Nuovo testo giusta la cifra I dell’O del 2 nov. 2022, in vigore dal 1° feb. 2023 (RU 2022 660).
+[^221]: Nuovo testo giusta la cifra I dell’O del 1° mag. 2019, in vigore dal 1° giu. 2019 (RU 2019 1431).
+[^222]: Nuovo testo giusta la cifra I dell’O del 20 mag. 2026, in vigore dal 12 giu. 2026 (RU 2026 260).
+[^223]: RS 810.12. Il rimando è stato adeguato in applicazione dell’art. 12 cpv. 2 della L del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° dic. 2022.
+[^224]: Nuovo testo giusta la cifra I dell’O del 19 feb. 2020, in vigore dal 1° apr. 2020 (RU 2020 883).
+[^225]: Introdotta dalla cifra I dell’O del 19 feb. 2020, in vigore dal 1° apr. 2020 (RU 2020 883).
+[^226]: Introdotta dalla cifra I dell’O del 19 feb. 2020, in vigore dal 1° apr. 2020 (RU 2020 883).
+[^227]: Regolamento (UE) 2016/399 del Parlamento europeo e del Consiglio, del 9 marzo 2016, che istituisce un codice unionale relativo al regime di attraversamento delle frontiere da parte delle persone (codice frontiere Schengen), GU L 77 del 23.3.2016, pag. 1; modificato da ultimo dal regolamento (UE) 2017/458, GU L 74 del 18.3.2017, p. 1.
+[^228]: Introdotta dalla cifra I dell’O del 19 ott. 2022, in vigore dal 22 nov. 2022 (RU 2022 645).
+[^229]: Introdotto dall’all. n. 1 dell’O del 6 dic. 2013 sul trattamento dei dati segnaletici di natura biometrica, in vigore dal 1° set. 2014 (RU 2014 163).
+[^230]: RS 361.3
 [^231]: Introdotto dall’all. n. 1 dell’O del 6 dic. 2013 sul trattamento dei dati segnaletici di natura biometrica, in vigore dal 1° set. 2014 (RU 2014 163).
-[^232]: RS 361.3
-[^233]: Introdotto dall’all. n. 1 dell’O del 6 dic. 2013 sul trattamento dei dati segnaletici di natura biometrica, in vigore dal 1° set. 2014 (RU 2014 163).
+[^232]: Introdotto dall’all. n. 1 dell’O del 6 dic. 2013 sul trattamento dei dati segnaletici di natura biometrica, in vigore dal 1° set. 2014 (RU 2014 163).
+[^233]: Introdotto dall’all. n. 1 dell’O del 6 dic. 2013 sul trattamento dei dati segnaletici di natura biometrica (RU 2014 163). Nuovo testo giusta la cifra I dell’O del 15 ago. 2018, in vigore dal 15 set. 2018 (RU 2018 3085).
 [^234]: Introdotto dall’all. n. 1 dell’O del 6 dic. 2013 sul trattamento dei dati segnaletici di natura biometrica, in vigore dal 1° set. 2014 (RU 2014 163).
-[^235]: Introdotto dall’all. n. 1 dell’O del 6 dic. 2013 sul trattamento dei dati segnaletici di natura biometrica (RU 2014 163). Nuovo testo giusta la cifra I dell’O del 15 ago. 2018, in vigore dal 15 set. 2018 (RU 2018 3085).
-[^236]: Introdotto dall’all. n. 1 dell’O del 6 dic. 2013 sul trattamento dei dati segnaletici di natura biometrica, in vigore dal 1° set. 2014 (RU 2014 163).
-[^237]: Nuovo testo giusta la cifra I dell’O del 28 nov. 2014, in vigore dal 1° gen. 2015 (RU 2014 4441).
+[^235]: Nuovo testo giusta la cifra I dell’O del 28 nov. 2014, in vigore dal 1° gen. 2015 (RU 2014 4441).
+[^236]: Introdotto dalla cifra I dell’O del 19 ott. 2022, in vigore dal 22 nov. 2022 (RU 2022 645).
+[^237]: Introdotto dalla cifra I dell’O del 19 ott. 2022, in vigore dal 22 nov. 2022 (RU 2022 645).
 [^238]: Introdotto dalla cifra I dell’O del 19 ott. 2022, in vigore dal 22 nov. 2022 (RU 2022 645).
 [^239]: Introdotto dalla cifra I dell’O del 19 ott. 2022, in vigore dal 22 nov. 2022 (RU 2022 645).
-[^240]: Introdotto dalla cifra I dell’O del 19 ott. 2022, in vigore dal 22 nov. 2022 (RU 2022 645).
-[^241]: Introdotto dalla cifra I dell’O del 19 ott. 2022, in vigore dal 22 nov. 2022 (RU 2022 645).
-[^242]: RS 142.513
-[^243]: Cfr. nota a piè di pagina relativa all’art. 71c.
-[^244]: Introdotto dalla cifra I dell’O del 17 dic. 2010 (RU 2011 99). Nuovo testo giusta la cifra I n. 1 dell’O del 12 giu. 2005 sull’adeguamento di ordinanze in seguito a innovazioni concernenti l’acquis di Dublino/Eurodac, in vigore dal 1° lug. 2015 (RU 2015 1849).
-[^245]: RS 142.204
-[^246]: Introdotto dalla cifra I dell’O del 19 feb. 2020, in vigore dal 1° apr. 2020 (RU 2020 883).
-[^247]: Introdotta dalla cifra I n. 1 dell’O del 12 giu. 2015 sull’adeguamento di ordinanze in seguito a innovazioni concernenti l’acquis di Dublino/Eurodac, in vigore dal 20 lug. 2015 (RU 2015 1849).
-[^248]: Ora: l’art. 109k LStrI.
-[^249]: Ora: l’art. 109k cpv. 6 LStrI.
-[^250]: RS 142.314
+[^240]: RS 142.513
+[^241]: Cfr. nota a piè di pagina relativa all’art. 71c.
+[^242]: Introdotto dalla cifra I dell’O del 17 dic. 2010 (RU 2011 99). Nuovo testo giusta la cifra I n. 1 dell’O del 12 giu. 2005 sull’adeguamento di ordinanze in seguito a innovazioni concernenti l’acquis di Dublino/Eurodac, in vigore dal 1° lug. 2015 (RU 2015 1849).
+[^243]: RS 142.204
+[^244]: Introdotto dalla cifra I dell’O del 19 feb. 2020, in vigore dal 1° apr. 2020 (RU 2020 883).
+[^245]: Introdotta dalla cifra I n. 1 dell’O del 12 giu. 2015 sull’adeguamento di ordinanze in seguito a innovazioni concernenti l’acquis di Dublino/Eurodac, in vigore dal 20 lug. 2015 (RU 2015 1849).
+[^246]: Nuovo testo giusta la cifra I dell’O del 20 mag. 2026, in vigore dal 12 giu. 2026 (RU 2026 260).
+[^247]: RS 142.314
+[^248]: Nuovo testo giusta la cifra I dell’O del 20 mag. 2026, in vigore dal 12 giu. 2026 (RU 2026 260).
+[^249]: RS 142.314
+[^250]: Abrogato dalla cifra I dell’O del 20 mag. 2026, con effetto dal 12 giu. 2026 (RU 2026 260).
 [^251]: RS 142.314
-[^252]: RS 170.32
-[^253]: RS 142.314
-[^254]: Introdotto dalla cifra I n. 1 dell’O del 12 giu. 2015 sull’adeguamento di ordinanze in seguito a innovazioni concernenti l’acquis di Dublino/Eurodac, in vigore dal 20 lug. 2015 (RU 2015 1849).
-[^255]: Introdotto dalla cifra I n. 3 dell’O del 22 ott. 2008 (RU 2008 5421). Nuovo testo giusta l’all. 2 cifra II n. 4 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
-[^256]: RS 235.11
-[^257]: Introdotto dalla cifra I dell’O del 12 dic. 2008, in vigore dal 1° gen. 2009 (RU 2008 6273).
-[^258]: Nuovo testo giusta la cifra I dell’O del 20 set. 2019, in vigore dal 1° nov. 2019 (RU 2019 3041).
-[^259]: [RU 1949 233; 1980 1730 art. 16; 1983 534; 1986 1791 art. 57 cpv. 2; 1987 1669 art. 13 n. 2; 1989 2234 art. 57 cpv. 2; 1996 2243 cifra I n. 31; 2006 965 all. n. 2, 4705 cifra II n. 2]
-[^260]: [RU 1983 535; 1986 1482; 1996 2243 cifra I n. 32; 1998 846; 2002 1769 cifra III n. 2; 2006 1945 all. 3 n.1]
-[^261]: [RU 1971 69; 1996 2243 cifra I n. 33]
-[^262]: [RU 1965 62; 1996 2243 cifra I n. 34; 2002 1741 art. 35 n. 1]
-[^263]: [RU 1986 1791; 1987 518, 1334; 1989 2234; 1990 1720; 1991 2236; 1992 2040; 1993 1460, 2944; 1994 2310; 1995 4869, 5243; 1997 2410; 1998 860, 2726; 2002 1769, 3571, 4167 cifra II; 2004 4389, 5397; 2005 4841; 2006 1945 all. 3 n. 12, 4705 cifra II n. 87, 4739 cifra I n. 4, 4869 cifra I n. 6; 2007 4967]
-[^264]: Introdotto dalla cifra I dell’O del 18 giu. 2008 (RU 2008 2737). Abrogato dall’all. n. 1 dell’O del 21 dic. 2016, con effetto dal 1° gen. 2017 (RU 2016 5113).
-[^265]: Introdotto dalla cifra I dell’O dell’8 dic. 2017 (RU 2018 741). Abrogato dalla cifra I dell’O del 15 ago. 2018, con effetto dal 1° gen. 2019 (RU 2018 3173).
-[^266]: Introdotto dalla cifra I dell’O del 15 ago. 2018, in vigore dal 1° gen. 2019 (RU 2018 3173).
-[^267]: RS 831.30
-[^268]: Introdotto dalla cifra I dell’O del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 5853).
-[^269]: RS 0.142.113.672
-[^270]: RU 2024 747
-[^271]: RS 0.142.113.367
-[^272]: RU 2024 747
-[^273]: RS 0.362.31
-[^274]: RS 0.362.1
-[^275]: RS 0.362.11
-[^276]: RS 0.362.32
-[^277]: RS 0.362.33
-[^278]: RS 0.362.311
-[^279]: RS 0.142.392.68
-[^280]: RS 0.362.32
-[^281]: RS 0.142.393.141
-[^282]: RS 0.142.395.141
+[^252]: Introdotto dalla cifra I dell’O del 20 mag. 2026, in vigore dal 12 giu. 2026 (RU 2026 260).
+[^253]: Regolamento (UE) 2024/1358 del Parlamento europeo e del Consiglio, del 14 mag. 2024, che istituisce l’«Eurodac» per il confronto dei dati biometrici ai fini dell’applicazione efficace dei regolamenti (UE) 2024/1351 e (UE) 2024/1350 del Parlamento europeo e del Consiglio e della direttiva 2001/55/CE del Consiglio e ai fini dell’identificazione dei cittadini di paesi terzi e apolidi il cui soggiorno è irregolare, e per le richieste di confronto con i dati Eurodac presentate dalle autorità di contrasto degli Stati membri e da Europol a fini di contrasto, che modifica i regolamenti (UE) 2018/1240 e (UE) 2019/818 del Parlamento europeo e del Consiglio e che abroga il regolamento (UE) n. 603/2013 del Parlamento europeo e del Consiglio, GU L, 2024/1358, 22.05.2024.
+[^254]: Regolamento (UE) 2024/1351 del Parlamento europeo e del Consiglio, del 14 mag. 2024, sulla gestione dell’asilo e della migrazione, che modifica i regolamenti (UE) 2021/1147 e (UE) 2021/1060 e che abroga il regolamento (UE) n. 604/2013, versione della GU L, 2024/1351, 22.5.2024.
+[^255]: Introdotto dalla cifra I n. 1 dell’O del 12 giu. 2015 sull’adeguamento di ordinanze in seguito a innovazioni concernenti l’acquis di Dublino/Eurodac, in vigore dal 20 lug. 2015 (RU 2015 1849).
+[^256]: Nuovo testo giusta la cifra I dell’O del 20 mag. 2026, in vigore dal 12 giu. 2026 (RU 2026 260).
+[^257]: Introdotto dalla cifra I dell’O del 20 mag. 2026, in vigore dal 12 giu. 2026 (RU 2026 260).
+[^258]: Nuovo testo giusta la cifra I dell’O del 20 mag. 2026, in vigore dal 12 giu. 2026 (RU 2026 260).
+[^259]: Nuovo testo giusta la cifra I dell’O del 20 mag. 2026, in vigore dal 12 giu. 2026 (RU 2026 260).
+[^260]: Introdotto dalla cifra I n. 3 dell’O del 22 ott. 2008 (RU 2008 5421). Nuovo testo giusta l’all. 2 cifra II n. 4 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
+[^261]: RS 235.11
+[^262]: Introdotto dalla cifra I dell’O del 12 dic. 2008, in vigore dal 1° gen. 2009 (RU 2008 6273).
+[^263]: Nuovo testo giusta la cifra I dell’O del 20 set. 2019, in vigore dal 1° nov. 2019 (RU 2019 3041).
+[^264]: [RU 1949 233; 1980 1730 art. 16; 1983 534; 1986 1791 art. 57 cpv. 2; 1987 1669 art. 13 n. 2; 1989 2234 art. 57 cpv. 2; 1996 2243 cifra I n. 31; 2006 965 all. n. 2, 4705 cifra II n. 2]
+[^265]: [RU 1983 535; 1986 1482; 1996 2243 cifra I n. 32; 1998 846; 2002 1769 cifra III n. 2; 2006 1945 all. 3 n.1]
+[^266]: [RU 1971 69; 1996 2243 cifra I n. 33]
+[^267]: [RU 1965 62; 1996 2243 cifra I n. 34; 2002 1741 art. 35 n. 1]
+[^268]: [RU 1986 1791; 1987 518, 1334; 1989 2234; 1990 1720; 1991 2236; 1992 2040; 1993 1460, 2944; 1994 2310; 1995 4869, 5243; 1997 2410; 1998 860, 2726; 2002 1769, 3571, 4167 cifra II; 2004 4389, 5397; 2005 4841; 2006 1945 all. 3 n. 12, 4705 cifra II n. 87, 4739 cifra I n. 4, 4869 cifra I n. 6; 2007 4967]
+[^269]: Introdotto dalla cifra I dell’O del 18 giu. 2008 (RU 2008 2737). Abrogato dall’all. n. 1 dell’O del 21 dic. 2016, con effetto dal 1° gen. 2017 (RU 2016 5113).
+[^270]: Introdotto dalla cifra I dell’O dell’8 dic. 2017 (RU 2018 741). Abrogato dalla cifra I dell’O del 15 ago. 2018, con effetto dal 1° gen. 2019 (RU 2018 3173).
+[^271]: Introdotto dalla cifra I dell’O del 15 ago. 2018, in vigore dal 1° gen. 2019 (RU 2018 3173).
+[^272]: RS 831.30
+[^273]: Introdotto dalla cifra I dell’O del 22 mar. 2019, in vigore dal 1° gen. 2021 (RU 2020 5853).
+[^274]: RS 0.142.113.672
+[^275]: RU 2024 747
+[^276]: RS 0.142.113.367
+[^277]: RU 2024 747
+[^278]: RS 0.362.31
+[^279]: RS 0.362.1
+[^280]: RS 0.362.11
+[^281]: RS 0.362.32
+[^282]: RS 0.362.33
+[^283]: RS 0.362.311
+[^284]: RS 0.142.392.68
+[^285]: RS 0.362.32
+[^286]: RS 0.142.393.141
+[^287]: RS 0.142.395.141
