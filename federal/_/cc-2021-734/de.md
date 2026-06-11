@@ -4,8 +4,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2021/734"
 title: "Verordnung vom 10. November 2021 über das Einreise- und Ausreisesystem (EESV)"
 short: "EESV"
 lang: "de"
-version: "2024-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/734/20240101/de/xml/fedlex-data-admin-ch-eli-cc-2021-734-20240101-de-xml-6.xml"
+version: "2026-06-12"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/734/20260612/de/xml/fedlex-data-admin-ch-eli-cc-2021-734-20260612-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Verordnung<br>über das Einreise- und Ausreisesystem
 
 (EESV)
 
-vom 10. November 2021 (Stand am 1. Januar 2024)
+vom 10. November 2021 (Stand am 12. Juni 2026)
 
 Der Schweizerische Bundesrat,
 
@@ -29,7 +29,7 @@ verordnet:
 
 Diese Verordnung regelt:
 
-- a. den Datenkatalog des Einreise- und Ausreisesystems (EES), die zugangsberechtigten Stellen sowie den Umfang der Zugangsberechtigungen nach der Verordnung (EU) 2017/2226[^2];
+- a.[^2] den Datenkatalog des Einreise- und Ausreisesystems (EES), die zugangsberechtigten Stellen sowie den Umfang der Zugangsberechtigungen nach der Verordnung (EU) 2017/2226[^3];
 - b. die Verfahren für die Abfrage und den Zugang zu den Daten des EES;
 - c. den Zugang zu den Daten des EES über die zentrale Zugangsstelle zur Gefahrenabwehr und Strafverfolgung;
 - d. die Berichtigung, Ergänzung und Löschung von Daten;
@@ -42,9 +42,9 @@ Diese Verordnung regelt:
 In dieser Verordnung bedeuten:
 
 - a. *Schengen-Staat:* Staat, der durch eines der Schengen-Assoziierungsabkommen gebunden ist;
-- b. *Schengen-Aussengrenzen:* Grenzen, die nach Artikel 29 Absatz 1 der Verordnung vom 15. August 2018[^3] über die Einreise und die Visumerteilung festgelegt wurden;
+- b. *Schengen-Aussengrenzen:* Grenzen, die nach Artikel 29 Absatz 1 der Verordnung vom 15. August 2018[^4] über die Einreise und die Visumerteilung festgelegt wurden;
 - c. *Drittstaatsangehörige oder* *Drittstaatsangehöriger:* Angehörige oder Angehöriger eines Staates, der weder Mitgliedstaat der Europäischen Union (EU) noch der Europäischen Freihandelsassoziation ist;
-- d. *terroristische Straftat:* Straftat nach Anhang 1*a* der N-SIS-Verordnung vom 8. März 2013[^4];
+- d. *terroristische Straftat:* Straftat nach Anhang 1*a* der N-SIS-Verordnung vom 8. März 2013[^5];
 - e. *sonstige schwere Straftat:* Straftat nach Anhang 1*b* der N-SIS-Verordnung.
 
 <sup>2</sup> Die Schengen-Assoziierungsabkommen sind in Anhang 1 aufgeführt.
@@ -84,7 +84,7 @@ Die Abfrage des EES zur Prüfung von Visumgesuchen und zum Entscheid über solch
 
 <sup>1</sup> Ergibt die Abfrage des EES zur Überprüfung von Drittstaatsangehörigen nach Artikel 5, dass zur betreffenden Person noch kein persönliches EES-Dossier erstellt wurde, so kann die abfragende Stelle ein solches erstellen.
 
-<sup>2</sup> Ergibt die Abfrage, dass zur betreffenden Person der Zeitpunkt der Einreise in den Schengen-Raum oder der Ausreise aus dem Schengen-Raum oder die Einreiseverweigerung im EES nicht erfasst wurde, so kann die abfragende Stelle diesen oder diese erfassen.[^5]
+<sup>2</sup> Ergibt die Abfrage, dass zur betreffenden Person der Zeitpunkt der Einreise in den Schengen-Raum oder der Ausreise aus dem Schengen-Raum oder die Einreiseverweigerung im EES nicht erfasst wurde, so kann die abfragende Stelle diesen oder diese erfassen.[^6]
 
 <sup>3</sup> Ergibt die Abfrage, dass zur betreffenden Person bereits Daten im EES erfasst wurden, so kann die abfragende Stelle diese Daten aktualisieren.
 
@@ -104,7 +104,7 @@ Die Abfrage des EES zur Prüfung von Visumgesuchen und zum Entscheid über solch
 
 <sup>1</sup>
 
-Folgende Stellen des SEM können auf die durch den Informationsmechanismus nach Artikel 12 der Verordnung (EU) 2017/2226[^6] generierte Liste von Drittstaatsangehörigen, die die Höchstdauer des zulässigen Aufenthalts im Schengen-Raum überschritten haben, zugreifen:
+Folgende Stellen des SEM können auf die durch den Informationsmechanismus nach Artikel 12 der Verordnung (EU) 2017/2226[^7] generierte Liste von Drittstaatsangehörigen, die die Höchstdauer des zulässigen Aufenthalts im Schengen-Raum überschritten haben, zugreifen:
 
 - a. der Direktionsbereich Planung und Ressourcen: zur Erstellung von Statistiken;
 - b. der Direktionsbereich Zuwanderung und Integration: zur Erfüllung seiner Aufgaben in den Bereichen Visa, Reisedokumente und Identifikation.
@@ -134,8 +134,8 @@ Folgende Stellen des Bundes nach Artikel 103*c* Absatz 4 Buchstaben a–c AIG k�
   - 7. der Bereich Ausländerdienst;
 - c.
   bei der Bundesanwaltschaft:
-  - 1. der Dienst Urteilsvollzug: für den Vollzug der Entscheide der Strafbehörden des Bundes, wenn nicht die Kantone zuständig sind, namentlich in Anwendung von Artikel 82 Absatz 1 der Verordnung vom 24. Oktober 2007[^7] über Zulassung, Aufenthalt und Erwerbstätigkeit,
-  - 2. die verfahrensführenden Abteilungen Staatsschutz und kriminelle Organisationen, Wirtschaftskriminalität, Rechtshilfe, Terrorismus, Völkerstrafrecht und Cyberkriminalität in Bern und in den Zweigstellen in Lausanne, Lugano und Zürich: für die Ermittlung und Anklageerhebung bei Straftaten, die nach den Artikeln 23 und 24 der Strafprozessordnung[^8] oder besonderen Bundesgesetzen der Bundesgerichtsbarkeit unterstehen.
+  - 1. der Dienst Urteilsvollzug: für den Vollzug der Entscheide der Strafbehörden des Bundes, wenn nicht die Kantone zuständig sind, namentlich in Anwendung von Artikel 82 Absatz 1 der Verordnung vom 24. Oktober 2007[^8] über Zulassung, Aufenthalt und Erwerbstätigkeit,
+  - 2. die verfahrensführenden Abteilungen Staatsschutz und kriminelle Organisationen, Wirtschaftskriminalität, Rechtshilfe, Terrorismus, Völkerstrafrecht und Cyberkriminalität in Bern und in den Zweigstellen in Lausanne, Lugano und Zürich: für die Ermittlung und Anklageerhebung bei Straftaten, die nach den Artikeln 23 und 24 der Strafprozessordnung[^9] oder besonderen Bundesgesetzen der Bundesgerichtsbarkeit unterstehen.
 
 <sup>2</sup> Die Polizei- und Strafverfolgungsbehörden der Kantone nach Artikel 103*c* Absatz 4 Buchstabe d AIG können zur Verhütung, Aufdeckung oder Ermittlung terroristischer oder sonstiger schwerer Straftaten im Rahmen ihrer gesetzlichen Aufgaben bei der EAZ fedpol Daten des EES beantragen.
 
@@ -158,7 +158,7 @@ Voraussetzungen für den Erhalt der Daten sind, dass:
 
 <sup>2</sup> Die EAZ fedpol überprüft vor der Datenbekanntgabe, ob die Voraussetzungen erfüllt sind.
 
-<sup>3</sup> Der Erhalt von Daten zur Identifikation von unbekannten Personennach Absatz 1 Buchstabe a Ziffer 2 setzt zusätzlich voraus, dass die zugangsberechtigten Stellen das automatisierte Fingerabdruck-Identifikationssystem (AFIS) nach der Verordnung vom 6. Dezember 2013[^9] über die Bearbeitung biometrischer erkennungsdienstlicher Daten abgefragt haben.
+<sup>3</sup> Der Erhalt von Daten zur Identifikation von unbekannten Personennach Absatz 1 Buchstabe a Ziffer 2 setzt zusätzlich voraus, dass die zugangsberechtigten Stellen das automatisierte Fingerabdruck-Identifikationssystem (AFIS) nach der Verordnung vom 6. Dezember 2013[^10] über die Bearbeitung biometrischer erkennungsdienstlicher Daten abgefragt haben.
 
 <sup>4</sup>
 
@@ -207,26 +207,26 @@ Das SEM berichtigt, ergänzt oder löscht auf Gesuch hin Daten von Drittstaatsan
 
 ###### Art. 18 Recht der betroffenen Personen auf Auskunft über die Daten
 
-<sup>1</sup> Das Auskunftsrecht richtet sich nach dem Datenschutzgesetz vom 25. September 2020[^10].[^11]
+<sup>1</sup> Das Auskunftsrecht richtet sich nach dem Datenschutzgesetz vom 25. September 2020[^11].[^12]
 
 <sup>2</sup> Das SEM bearbeitet die Auskunftsgesuche.
 
 ###### Art. 19 Recht der betroffenen Personen auf Berichtigung, Ergänzung oder Löschung der Daten (Art. 103f Bst. d AIG)
 
-<sup>1</sup> Das Verfahren zur Ausübung des Rechts auf Berichtigung, Ergänzung oder Löschung der Daten im EES richtet sich nach Artikel 52 der Verordnung (EU) 2017/2226[^12].
+<sup>1</sup> Das Verfahren zur Ausübung des Rechts auf Berichtigung, Ergänzung oder Löschung der Daten im EES richtet sich nach Artikel 52 der Verordnung (EU) 2017/2226[^13].
 
 <sup>2</sup> Das SEM bearbeitet die Gesuche zur Berichtigung, Ergänzung oder Löschung der Daten.
 
 ###### Art. 20 Datensicherheit (Art. 103f Bst. e AIG)
 
-<sup>1</sup> Für die zugangsberechtigten Stellen richtet sich die Datensicherheit nach Artikel 43 der Verordnung (EU) 2017/2226[^13]. Sie treffen die erforderlichen Massnahmen zur Gewährleistung der Datensicherheit.
+<sup>1</sup> Für die zugangsberechtigten Stellen richtet sich die Datensicherheit nach Artikel 43 der Verordnung (EU) 2017/2226[^14]. Sie treffen die erforderlichen Massnahmen zur Gewährleistung der Datensicherheit.
 
 <sup>2</sup>
 
 Die Datensicherheit für die Bundesbehörden richtet sich zudem nach:
 
-- a.[^14] der Datenschutzverordnung vom 31. August 2022[^15];
-- b.[^16] der Informationssicherheitsverordnung vom 8. November 2023[^17].
+- a.[^15] der Datenschutzverordnung vom 31. August 2022[^16];
+- b.[^17] der Informationssicherheitsverordnung vom 8. November 2023[^18].
 
 ###### Art. 21 Statistiken
 
@@ -238,7 +238,7 @@ Die Datensicherheit für die Bundesbehörden richtet sich zudem nach:
 
 ###### Art. 22 Verantwortung für die Datenbearbeitung (Art. 103f Bst. g AIG)
 
-Das SEM ist die nationale Behörde nach Artikel 39 Absatz 1 der Verordnung (EU) 2017/2226[^18]. Es ist für die Wahrnehmung der dort festgelegten Aufgaben verantwortlich.
+Das SEM ist die nationale Behörde nach Artikel 39 Absatz 1 der Verordnung (EU) 2017/2226[^19]. Es ist für die Wahrnehmung der dort festgelegten Aufgaben verantwortlich.
 
 ###### Art. 23 Aufsicht über die Datenbearbeitung (Art. 103f Bst. f AIG)
 
@@ -246,7 +246,7 @@ Das SEM ist die nationale Behörde nach Artikel 39 Absatz 1 der Verordnung (EU) 
 
 <sup>2</sup> Der EDÖB arbeitet bei der Wahrnehmung seiner Aufgaben mit dem Europäischen Datenschutzbeauftragten zusammen; für diesen ist er die nationale Ansprechstelle.
 
-<sup>3</sup> Er ist die nationale Aufsichtsbehörde nach Artikel 55 Absatz 2 der Verordnung (EU) 2017/2226[^19]. Er ist für die Wahrnehmung der dort festgelegten Aufgaben verantwortlich.
+<sup>3</sup> Er ist die nationale Aufsichtsbehörde nach Artikel 55 Absatz 2 der Verordnung (EU) 2017/2226[^20]. Er ist für die Wahrnehmung der dort festgelegten Aufgaben verantwortlich.
 
 # 7. Abschnitt: Inkrafttreten
 
@@ -262,12 +262,12 @@ Anhang 1
 
 Die Schengen-Assoziierungsabkommen umfassen:
 
-- a. Abkommen vom 26. Oktober 2004[^20] zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Union und der Europäischen Gemeinschaft über die Assoziierung dieses Staates bei der Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstands;
-- b. Abkommen vom 26. Oktober 2004[^21] in Form eines Briefwechsels zwischen dem Rat der Europäischen Union und der Schweizerischen Eidgenossenschaft über die Ausschüsse, die die Europäische Kommission bei der Ausübung ihrer Durchführungsbefugnisse unterstützen;
-- c. Vereinbarung vom 22. September 2011[^22] zwischen der Europäischen Union sowie der Republik Island, dem Fürstentum Liechtenstein, dem Königreich Norwegen und der Schweizerischen Eidgenossenschaft über die Beteiligung dieser Staaten an der Arbeit der Ausschüsse, die die Europäische Kommission bei der Ausübung ihrer Durchführungsbefugnisse in Bezug auf die Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstands unterstützen;
-- d. Übereinkommen vom 17. Dezember 2004[^23] zwischen der Schweizerischen Eidgenossenschaft, der Republik Island und dem Königreich Norwegen über die Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstands und über die Kriterien und Verfahren zur Bestimmung des zuständigen Staates für die Prüfung eines in der Schweiz, in Island oder in Norwegen gestellten Asylantrags;
-- e. Abkommen vom 28. April 2005[^24] zwischen der Schweizerischen Eidgenossenschaft und dem Königreich Dänemark über die Umsetzung, Anwendung und Entwicklung derjenigen Teile des Schengen-Besitzstands, die auf Bestimmungen des Titels IV des Vertrags zur Gründung der Europäischen Gemeinschaft basieren;
-- f. Protokoll vom 28. Februar 2008[^25] zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Union, der Europäischen Gemeinschaft und dem Fürstentum Liechtenstein über den Beitritt des Fürstentums Liechtenstein zu dem Abkommen zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Union und der Europäischen Gemeinschaft über die Assoziierung der Schweizerischen Eidgenossenschaft bei der Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstands.
+- a. Abkommen vom 26. Oktober 2004[^21] zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Union und der Europäischen Gemeinschaft über die Assoziierung dieses Staates bei der Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstands;
+- b. Abkommen vom 26. Oktober 2004[^22] in Form eines Briefwechsels zwischen dem Rat der Europäischen Union und der Schweizerischen Eidgenossenschaft über die Ausschüsse, die die Europäische Kommission bei der Ausübung ihrer Durchführungsbefugnisse unterstützen;
+- c. Vereinbarung vom 22. September 2011[^23] zwischen der Europäischen Union sowie der Republik Island, dem Fürstentum Liechtenstein, dem Königreich Norwegen und der Schweizerischen Eidgenossenschaft über die Beteiligung dieser Staaten an der Arbeit der Ausschüsse, die die Europäische Kommission bei der Ausübung ihrer Durchführungsbefugnisse in Bezug auf die Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstands unterstützen;
+- d. Übereinkommen vom 17. Dezember 2004[^24] zwischen der Schweizerischen Eidgenossenschaft, der Republik Island und dem Königreich Norwegen über die Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstands und über die Kriterien und Verfahren zur Bestimmung des zuständigen Staates für die Prüfung eines in der Schweiz, in Island oder in Norwegen gestellten Asylantrags;
+- e. Abkommen vom 28. April 2005[^25] zwischen der Schweizerischen Eidgenossenschaft und dem Königreich Dänemark über die Umsetzung, Anwendung und Entwicklung derjenigen Teile des Schengen-Besitzstands, die auf Bestimmungen des Titels IV des Vertrags zur Gründung der Europäischen Gemeinschaft basieren;
+- f. Protokoll vom 28. Februar 2008[^26] zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Union, der Europäischen Gemeinschaft und dem Fürstentum Liechtenstein über den Beitritt des Fürstentums Liechtenstein zu dem Abkommen zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Union und der Europäischen Gemeinschaft über die Assoziierung der Schweizerischen Eidgenossenschaft bei der Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstands.
 
 Anhang 2
 
@@ -275,21 +275,22 @@ Anhang 2
 
 # Datenkatalog, zugangsberechtigte Stellen sowie Umfang der Zugangsberechtigungen im EES
 
-Zeichenerklärung
+## Zeichenerklärung
 
-Umfang der Zugangsberechtigungen:
+Umfang der Zugangsberechtigungen
 
 - A Online-Abfrage
 - B Online-Eingabe und -Bearbeitung
 - Leer Kein Zugang
 - <sup>1</sup> Nur direkt über das ORBIS
 
-Zugangsberechtigte Stellen:
+Zugangsberechtigte Stellen
 
 - SEM Staatssekretariat für Migration
 - – I Direktionsbereich Planung und Ressourcen
 - – II Direktionsbereich Zuwanderung und Integration
 - – III Direktionsbereich Internationales
+- – IV Direktionsbereich Bundesasylzentren
 - EAZ fedpol Einsatz- und Alarmzentrale fedpol
 - AV schweizerische Vertretungen im Ausland und Missionen
 - EDA Eidgenössisches Departement für auswärtige Angelegenheiten: Staatssekretariat und Konsularische Direktion
@@ -298,94 +299,95 @@ Zugangsberechtigte Stellen:
 - GREPO kantonale Polizeibehörden, die für die Kontrolle der Schengen-Aussengrenzen verantwortlich sind
 - MIGRA kantonale Migrationsbehörden oder Gemeindebehörden, auf welche die Kantone entsprechende Kompetenzen übertragen haben
 
-# Datenkatalog EES
+## Datenkatalog EES
 
-| Bezeichnung EES-Datenfelder | SEM |  |  |  |  |  |  |  |  |  |
-|---|---|---|---|---|---|---|---|---|---|---|
-|  | I | II | III | EAZ fedpol | AV | EDA | BAZG | KAPO | GREPO | MIGRA |
-| I. Persönliches EES-Dossier |  |  |  |  |  |  |  |  |  |  |
-| 1. Personenbezogene Daten |  |  |  |  |  |  |  |  |  |  |
-| Namen | A | B | A | A | B | B | B | B | B | B |
-| Vornamen | A | B | A | A | B | B | B | B | B | B |
-| Geburtsdatum | A | B | A | A | B | B | B | B | B | B |
-| Geschlecht | A | B | A | A | B | B | B | B | B | B |
-| Staatsangehörigkeiten | A | B | A | A | B | B | B | B | B | B |
-| 2. Biometrische Daten |  |  |  |  |  |  |  |  |  |  |
-| Gesichtsbild |  | B | A | A | B | B | B | B | B | B |
-| Fingerabdrücke |  | B | A | A | B | B | B | B | B | B |
-| Gründe für nicht abgenommene Fingerabdrücke oder nicht abgenommenes Gesichtsbild |  | B | A | A | B | B | B | B | B | B |
-| 3. Daten zum Reisedokument |  |  |  |  |  |  |  |  |  |  |
-| Art und Nummer des Reisedokuments | A | B | A | A | B | B | B | B | B | B |
-| Code des ausstellenden Staates des Reisedokuments | A | B | A | A | B | B | B | B | B | B |
-| Datum des Ablaufs der Gültigkeitsdauer des Reisedokuments | A | B | A | A | B | B | B | B | B | B |
-| II. Einreise- und Ausreisedaten |  |  |  |  |  |  |  |  |  |  |
-| 1. Einreisedaten |  |  |  |  |  |  |  |  |  |  |
-| Datum und Uhrzeit der Einreise | A | B | A | A | B | B | B | B | B | B |
-| Grenzübergangsstelle der Einreise | A | B | A | A | B | B | B | B | B | B |
-| Zuständige Behörde | A | B | A | A | B | B | B | B | B | B |
-| Familienangehörige oder Familienangehöriger einer Drittstaatsangehörigen oder eines Drittstaatsangehörigen nach Art. 2 Abs. 3 Bst. b der Verordnung (EU) 2017/2226[^26] (ja/nein) | A | A | A | A | A | A | A | A | A | A |
-| Nummer der Visumvignette | A | A | A | A | A | A | A | A | A | A |
-| Code des ausstellenden Staates der Visumvignette | A | A | A | A | A | A | A | A | A | A |
-| Gültigkeitsdauer des Visums: Datum des Gültigkeitsbeginns und Ablaufdatum | A | A | A | A | A | A | A | A | A | A |
-| Enddatum der Höchstdauer des zulässigen Aufenthalts | A | A | A | A | A | A | A | A | A | A |
-| Zahl der erlaubten Einreisen während der Gültigkeitsdauer | A | A | A | A | A | A | A | A | A | A |
-| Angaben zur räumlich beschränkten Gültigkeit des Visums | A | A | A | A | A | A | A | A | A | A |
-| 2. Ausreisedaten |  |  |  |  |  |  |  |  |  |  |
-| Datum und Uhrzeit der Ausreise | A | B | A | A | B | B | B | B | B | B |
-| Grenzübergangsstelle der Ausreise | A | B | A | A | B | B | B | B | B | B |
-| III. Daten bei Annullierung oder Aufhebung eines Visums sowie Nichtverlängerung oder Widerruf eines Aufenthalts |  |  |  |  |  |  |  |  |  |  |
-| Statusinformation: annulliert, aufgehoben | A | B | A | A | B | B | B | B | B | B |
-| Ort und Datum des Entscheids | A | B | A | A | B | B | B | B | B | B |
-| Behörde und Standort | A | B | A | A | B | B | B | B | B | B |
-| Gründe für die Annullierung oder die Aufhebung | A | B | A | A | B | B | B | B | B | B |
-| IV. Daten bei Verlängerung eines Visums oder eines Aufenthalts |  |  |  |  |  |  |  |  |  |  |
-| Statusinformation: verlängert | A | B | A | A | B | B | B | B | B | B |
-| Ort und Datum des Entscheids | A | B | A | A | B | B | B | B | B | B |
-| Behörde und Standort | A | B | A | A | B | B | B | B | B | B |
-| Datum des Verlängerungsbeginns und Ablaufdatum der Verlängerung | A | B | A | A | B | B | B | B | B | B |
-| Nummer der Visumvignette des verlängerten Visums | A | B | A | A | B | B | B | B | B | B |
-| Verlängerte Dauer des erlaubten Aufenthalts | A | B | A | A | B | B | B | B | B | B |
-| Gründe für die Verlängerung | A | B | A | A | B | B | B | B | B | B |
-| Code des ausstellenden Staates | A | B | A | A | B | B | B | B | B | B |
-| V. Einreiseverweigerungsdaten |  |  |  |  |  |  |  |  |  |  |
-| Datum und Uhrzeit des Entscheids |  | B | A | A | B | B | B | B | B | B |
-| Grenzübergangsstelle der Einreiseverweigerung |  | B | A | A | B | B | B | B | B | B |
-| Zuständige Behörde |  | B | A | A | B | B | B | B | B | B |
-| Gründe für die Einreiseverweigerung | A | B | A | A | B | B | B | B | B | B |
-| Nummer der Visumvignette |  | A | A | A | A | A | A | A | A | B |
-| VI. Automatisiertes Berechnungssystem |  |  |  |  |  |  |  |  |  |  |
-| Maximal verbleibende Dauer des zulässigen Aufenthalts auf der Grundlage der Daten der beabsichtigten Einreisen |  | A | A |  | A<sup>1</sup> | A<sup>1</sup> | A | A | A | A |
-| Anzahl der noch zulässigen Einreisen bei Visa, die für eine einzige oder für zwei Einreisen ausgestellt wurden |  | A | A |  |  |  | A | A | A | A |
-| Dauer einer Aufenthaltsüberziehung | A | A | A |  |  |  | A | A | A | A |
-| Höchstdauer des zulässigen Aufenthalts bei der Einreise |  | A | A |  | A<sup>1</sup> | A<sup>1</sup> | A | A | A | A |
-| VII. Informationen zu nationalen Erleichterungsprogrammen |  |  |  |  |  |  |  |  |  |  |
-| Mitgliedstaat, der ein nationales Erleichterungsprogramm (National Facilitation Programme, NFP) betreibt | A | A | A | A | A | A | A | A | A | A |
-| Bezeichnung des NFP | A | A | A | A | A | A | A | A | A | A |
-| Gültigkeit des erteilten NFP-Status | A | A | A | A | A | A | A | A | A | A |
+| Bezeichnung EES-Datenfelder | SEM |  |  |  |  |  |  |  |  |  |  |
+|---|---|---|---|---|---|---|---|---|---|---|---|
+|  | I | II | III | IV | EAZ fedpol | AV | EDA | BAZG | KAPO | GREPO | MIGRA |
+| I. Persönliches EES-Dossier |  |  |  |  |  |  |  |  |  |  |  |
+| 1. Personenbezogene Daten |  |  |  |  |  |  |  |  |  |  |  |
+| Namen | A | B | A | A | A | B | B | B | B | B | B |
+| Vornamen | A | B | A | A | A | B | B | B | B | B | B |
+| Geburtsdatum | A | B | A | A | A | B | B | B | B | B | B |
+| Geschlecht | A | B | A | A | A | B | B | B | B | B | B |
+| Staatsangehörigkeiten | A | B | A | A | A | B | B | B | B | B | B |
+| 2. Biometrische Daten |  |  |  |  |  |  |  |  |  |  |  |
+| Gesichtsbild |  | B | A | A | A | B | B | B | B | B | B |
+| Fingerabdrücke |  | B | A | A | A | B | B | B | B | B | B |
+| Gründe für nicht abgenommene Fingerabdrücke oder nicht abgenommenes Gesichtsbild |  | B | A | A | A | B | B | B | B | B | B |
+| 3. Daten zum Reisedokument |  |  |  |  |  |  |  |  |  |  |  |
+| Art und Nummer des Reisedokuments | A | B | A | A | A | B | B | B | B | B | B |
+| Code des ausstellenden Staates des Reisedokuments | A | B | A | A | A | B | B | B | B | B | B |
+| Datum des Ablaufs der Gültigkeitsdauer des Reisedokuments | A | B | A | A | A | B | B | B | B | B | B |
+| II. Einreise- und Ausreisedaten |  |  |  |  |  |  |  |  |  |  |  |
+| 1. Einreisedaten |  |  |  |  |  |  |  |  |  |  |  |
+| Datum und Uhrzeit der Einreise | A | B | A | A | A | B | B | B | B | B | B |
+| Grenzübergangsstelle der Einreise | A | B | A | A | A | B | B | B | B | B | B |
+| Zuständige Behörde | A | B | A | A | A | B | B | B | B | B | B |
+| Familienangehörige oder Familienangehöriger einer oder eines Drittstaatsangehörigen nach Art. 2 Abs. 3 Bst. b der Verordnung (EU) 2017/2226[^27] (ja/nein) | A | A | A | A | A | A | A | A | A | A | A |
+| Nummer der Visumvignette | A | A | A | A | A | A | A | A | A | A | A |
+| Code des ausstellenden Staates der Visumvignette | A | A | A | A | A | A | A | A | A | A | A |
+| Gültigkeitsdauer des Visums: Datum des Gültigkeitsbeginns und Ablaufdatum | A | A | A | A | A | A | A | A | A | A | A |
+| Enddatum der Höchstdauer des zulässigen Aufenthalts | A | A | A | A | A | A | A | A | A | A | A |
+| Zahl der erlaubten Einreisen während der Gültigkeitsdauer | A | A | A | A | A | A | A | A | A | A | A |
+| Angaben zur räumlich beschränkten Gültigkeit des Visums | A | A | A | A | A | A | A | A | A | A | A |
+| 2. Ausreisedaten |  |  |  |  |  |  |  |  |  |  |  |
+| Datum und Uhrzeit der Ausreise | A | B | A | A | A | B | B | B | B | B | B |
+| Grenzübergangsstelle der Ausreise | A | B | A | A | A | B | B | B | B | B | B |
+| III. Daten bei Annullierung oder Aufhebung eines Visums sowie Nichtverlängerung oder Widerruf eines Aufenthalts |  |  |  |  |  |  |  |  |  |  |  |
+| Statusinformation: annulliert, aufgehoben | A | B | A | A | A | B | B | B | B | B | B |
+| Ort und Datum des Entscheids | A | B | A | A | A | B | B | B | B | B | B |
+| Behörde und Standort | A | B | A | A | A | B | B | B | B | B | B |
+| Gründe für die Annullierung oder die Aufhebung | A | B | A | A | A | B | B | B | B | B | B |
+| IV. Daten bei Verlängerung eines Visums oder eines Aufenthalts |  |  |  |  |  |  |  |  |  |  |  |
+| Statusinformation: verlängert | A | B | A | A | A | B | B | B | B | B | B |
+| Ort und Datum des Entscheids | A | B | A | A | A | B | B | B | B | B | B |
+| Behörde und Standort | A | B | A | A | A | B | B | B | B | B | B |
+| Datum des Verlängerungsbeginns und Ablaufdatum der Verlängerung | A | B | A | A | A | B | B | B | B | B | B |
+| Nummer der Visumvignette des verlängerten Visums | A | B | A | A | A | B | B | B | B | B | B |
+| Verlängerte Dauer des erlaubten Aufenthalts | A | B | A | A | A | B | B | B | B | B | B |
+| Gründe für die Verlängerung | A | B | A | A | A | B | B | B | B | B | B |
+| Code des ausstellenden Staates | A | B | A | A | A | B | B | B | B | B | B |
+| V. Einreiseverweigerungsdaten |  |  |  |  |  |  |  |  |  |  |  |
+| Datum und Uhrzeit des Entscheids |  | B | A | A | A | B | B | B | B | B | B |
+| Grenzübergangsstelle der Einreiseverweigerung |  | B | A | A | A | B | B | B | B | B | B |
+| Zuständige Behörde |  | B | A | A | A | B | B | B | B | B | B |
+| Gründe für die Einreiseverweigerung | A | B | A | A | A | B | B | B | B | B | B |
+| Nummer der Visumvignette |  | A | A | A | A | A | A | A | A | A | B |
+| VI. Automatisiertes Berechnungssystem |  |  |  |  |  |  |  |  |  |  |  |
+| Maximal verbleibende Dauer des zulässigen Aufenthalts auf der Grundlage der Daten der beabsichtigten Einreisen |  | A | A | A |  | A<sup>1</sup> | A<sup>1</sup> | A | A | A | A |
+| Anzahl der noch zulässigen Einreisen bei Visa, die für eine einzige oder für zwei Einreisen ausgestellt wurden |  | A | A | A |  |  |  | A | A | A | A |
+| Dauer einer Aufenthaltsüberziehung | A | A | A | A |  |  |  | A | A | A | A |
+| Höchstdauer des zulässigen Aufenthalts bei der Einreise |  | A | A | A |  | A<sup>1</sup> | A<sup>1</sup> | A | A | A | A |
+| VII. Informationen zu nationalen Erleichterungsprogrammen |  |  |  |  |  |  |  |  |  |  |  |
+| Mitgliedstaat, der ein nationales Erleichterungsprogramm (National Facilitation Programme, NFP) betreibt | A | A | A | A | A | A | A | A | A | A | A |
+| Bezeichnung des NFP | A | A | A | A | A | A | A | A | A | A | A |
+| Gültigkeit des erteilten NFP-Status | A | A | A | A | A | A | A | A | A | A | A |
 
 [^1]: SR 142.20
-[^2]: Verordnung (EU) 2017/2226 des Europäischen Parlaments und des Rates vom 30. November 2017 über ein Einreise-/Ausreisesystem (EES) zur Erfassung der Ein- und Ausreisedaten sowie der Einreiseverweigerungsdaten von Drittstaatsangehörigen an den Aussengrenzen der Mitgliedstaaten und zur Festlegung der Bedingungen für den Zugang zum EES zu Gefahrenabwehr- und Strafverfolgungszwecken und zur Änderung des Übereinkommens zur Durchführung des Übereinkommens von Schengen sowie der Verordnungen (EG) Nr. 767/2008 und (EU) Nr. 1077/2011, Fassung gemäss ABl. L 327 vom 9.12.2017, S. 20.
-[^3]: SR 142.204
-[^4]: SR 362.0
-[^5]: Erratum vom 13. Sept. 2023, betrifft nur den italienischen Text (AS 2023 508)
-[^6]: Siehe Fussnote zu Art. 1 Bst. a.
-[^7]: SR 142.201
-[^8]: SR 312.0
-[^9]: SR 361.3
-[^10]: SR 235.1
-[^11]: Fassung gemäss Anhang 2 Ziff. II 5 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
-[^12]: Siehe Fussnote zu Art. 1 Bst. a.
+[^2]: Fassung gemäss Ziff. I der V vom 20. Mai 2026, in Kraft seit 12. Juni 2026 (AS 2026 262).
+[^3]: Verordnung (EU) 2017/2226 des Europäischen Parlaments und des Rates vom 30. November 2017 über ein Einreise-/Ausreisesystem (EES) zur Erfassung der Ein- und Ausreisedaten sowie der Einreiseverweigerungsdaten von Drittstaatsangehörigen an den Aussengrenzen der Mitgliedstaaten und zur Festlegung der Bedingungen für den Zugang zum EES zu Gefahrenabwehr- und Strafverfolgungszwecken und zur Änderung des Übereinkommens zur Durchführung des Übereinkommens von Schengen sowie der Verordnungen (EG) Nr. 767/2008 und (EU) Nr. 1077/2011, ABl. L 327 vom 9.12.2017, S. 20; zuletzt geändert durch Verordnung (EU) 2024/1356, ABl. L, 2024/1356, 22.5.2024.
+[^4]: SR 142.204
+[^5]: SR 362.0
+[^6]: Die Berichtigung vom 13. Sept. 2023, betrifft nur den italienischen Text (AS 2023 508).
+[^7]: Siehe Fussnote zu Art. 1 Bst. a.
+[^8]: SR 142.201
+[^9]: SR 312.0
+[^10]: SR 361.3
+[^11]: SR 235.1
+[^12]: Fassung gemäss Anhang 2 Ziff. II 5 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
 [^13]: Siehe Fussnote zu Art. 1 Bst. a.
-[^14]: Fassung gemäss Anhang 2 Ziff. II 5 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
-[^15]: SR 235.11
-[^16]: Fassung gemäss Anhang 2 Ziff. II 3 der Informationssicherheitsverordnung vom 8. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 735).
-[^17]: SR 128.1
-[^18]: Siehe Fussnote zu Art. 1 Bst. a.
+[^14]: Siehe Fussnote zu Art. 1 Bst. a.
+[^15]: Fassung gemäss Anhang 2 Ziff. II 5 der Datenschutzverordnung vom 31. Aug. 2022, in Kraft seit 1. Sept. 2023 (AS 2022 568).
+[^16]: SR 235.11
+[^17]: Fassung gemäss Anhang 2 Ziff. II 3 der Informationssicherheitsverordnung vom 8. Nov. 2023, in Kraft seit 1. Jan. 2024 (AS 2023 735).
+[^18]: SR 128.1
 [^19]: Siehe Fussnote zu Art. 1 Bst. a.
-[^20]: SR 0.362.31
-[^21]: SR 0.362.1
-[^22]: SR 0.362.11
-[^23]: SR 0.362.32
-[^24]: SR 0.362.33
-[^25]: SR 0.362.311
-[^26]: Siehe Fussnote zu Art. 1 Bst. a.
+[^20]: Siehe Fussnote zu Art. 1 Bst. a.
+[^21]: SR 0.362.31
+[^22]: SR 0.362.1
+[^23]: SR 0.362.11
+[^24]: SR 0.362.32
+[^25]: SR 0.362.33
+[^26]: SR 0.362.311
+[^27]: Siehe Fussnote zu Art. 1 Bst. a.
