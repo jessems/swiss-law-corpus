@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/301"
 title: "Bundesgesetz vom 20. Juni 2003 über das Informationssystem für den Ausländer- und den Asylbereich (BGIAA)"
 short: "BGIAA"
 lang: "de"
-version: "2025-06-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/301/20250615/de/xml/fedlex-data-admin-ch-eli-cc-2006-301-20250615-de-xml.xml"
+version: "2026-06-12"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/301/20260612/de/xml/fedlex-data-admin-ch-eli-cc-2006-301-20260612-de-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Bundesgesetz <br>über das Informationssystem für den <br>Ausländer- und den A
 
 (BGIAA)
 
-vom 20. Juni 2003 (Stand am 15. Juni 2025)
+vom 20. Juni 2003 (Stand am 12. Juni 2026)
 
 Die Bundesversammlung der Schweizerischen Eidgenossenschaft,
 
@@ -30,7 +30,7 @@ beschliesst:
 
 <sup>1</sup> Dieses Gesetz führt ein Informationssystem ein, das der Bearbeitung von Personendaten aus dem Ausländer- und dem Asylbereich dient.
 
-<sup>2</sup> Die Artikel 9*a*, 92*a*, 101, 102, 102*c*–102*e*, 109*k*–109*m*und 111*a*–111*d* des Ausländer- und Integrationsgesetzes vom 16. Dezember 2005[^3] (AIG), die Artikel 96–99, 102–102*a*<sup>bis</sup> und 102*b*–102*e* des Asylgesetzes vom 26. Juni 1998[^4] (AsylG) sowie Artikel 44 des Bürgerrechtsgesetzes vom 20. Juni 2014[^5] (BüG) bleiben vorbehalten.[^6]
+<sup>2</sup> Die Artikel 9*a*, 92*a*, 101, 102, 102*c*–102*e*, 109*l,*109*l*<sup>bis</sup>*,*109*m* und 111*a*–111*d* des Ausländer- und Integrationsgesetzes vom 16. Dezember 2005[^3] (AIG), die Artikel 96–99, 102, 102*a*, 102*a*<sup>ter</sup> und 102*b*–102*e* des Asylgesetzes vom 26. Juni 1998[^4] (AsylG) sowie Artikel 44 des Bürgerrechtsgesetzes vom 20. Juni 2014[^5] (BüG) bleiben vorbehalten.[^6]
 
 ###### Art. 2[^7] Führung des Informationssystems
 
@@ -291,7 +291,7 @@ Das SEM kann auf schriftliches und begründetes Gesuch hin im Einzelfall weitere
 
 ###### Art. 15[^110] Bekanntgabe ins Ausland
 
-Die Bekanntgabe von Personendaten ins Ausland richtet sich nach den Artikeln 16 und 17 DSG[^111], den Artikeln 102*c*–102*e,* 109*k,*109*l* und 111*a*–111*d* AIG[^112] sowie den Artikeln 97, 98, 102*a*<sup>bis</sup>, 102*b* und 102*c* AsylG[^113].
+Die Bekanntgabe von Daten ins Ausland richtet sich nach Artikel 6 DSG[^111], den Artikeln 102*c*–102*e*, 109*l*, 109*l*<sup>bis</sup> und 111*a*–111*d* AIG[^112] sowie den Artikeln 97, 98, 102*a*<sup>ter</sup>, 102*b* und 102*c* AsylG[^113].
 
 # 5. Abschnitt: Vollzugsbestimmungen
 
@@ -356,7 +356,7 @@ Die Dublin-Assoziierungsabkommen umfassen:
 [^3]: SR 142.20
 [^4]: SR 142.31
 [^5]: SR 141.0
-[^6]: Fassung gemäss Anhang 1 Ziff. 2 des BB vom 19. März 2021 über die Genehmigung und die Umsetzung der Notenaustausche zwischen der Schweiz und der EU betreffend die Übernahme der Verordnungen (EU) 2019/817 und (EU) 2019/818 zur Errichtung eines Rahmens für die Interoperabilität zwischen EU‑Informationssystemen, in Kraft seit 15. Juni 2025 (AS 2025 347; BBl 2020 7983).
+[^6]: Fassung gemäss Anhang 1 Ziff. 3 des BB vom 26. Sept. 2025 über die Genehmigung und Umsetzung des Notenaustauschs zwischen de Schweiz und der EU betreffend die Übernahme der Verordnung (EU) 2024/1358 über die Einrichtung von Eurodac für den Abgleich biometrischer Daten, in Kraft seit 12. Juni 2026 (AS 2026 231; BBl 2025 1478).
 [^7]: Fassung gemäss Ziff. I der V vom 12. April 2006 über die Anpassung des BGIAA infolge der Zusammenlegung der Bundesämter IMES und BFF, in Kraft seit 29. Mai 2006 (AS 2006 1941).
 [^8]: Die Bezeichnung der Verwaltungseinheit wurde in Anwendung von Art. 16 Abs. 3 der Publikationsverordnung vom 17. Nov. 2004 (AS 2004 4937) auf den 1. Jan. 2015 angepasst. Diese Anpassung wurde im ganzen Text vorgenommen.
 [^9]: Fassung gemäss Ziff. I der V vom 12. April 2006 über die Anpassung des BGIAA infolge der Zusammenlegung der Bundesämter IMES und BFF, in Kraft seit 29. Mai 2006 (AS 2006 1941).
@@ -460,7 +460,7 @@ Die Dublin-Assoziierungsabkommen umfassen:
 [^107]: Fassung gemäss Ziff. I der V vom 12. April 2006 über die Anpassung des BGIAA infolge der Zusammenlegung der Bundesämter IMES und BFF, in Kraft seit 29. Mai 2006 (AS 2006 1941).
 [^108]: SR 142.31
 [^109]: Fassung gemäss Ziff. I der V vom 12. April 2006 über die Anpassung des BGIAA infolge der Zusammenlegung der Bundesämter IMES und BFF, in Kraft seit 29. Mai 2006 (AS 2006 1941).
-[^110]: Fassung gemäss Anhang 2 Ziff. I 2 des BB vom 19. März 2021 über die Genehmigung und die Umsetzung der Notenaustausche zwischen der Schweiz und der EU betreffend die Übernahme der Verordnungen (EU) 2019/817 und (EU) 2019/818 zur Errichtung eines Rahmens für die Interoperabilität zwischen EU‑Informationssystemen, in Kraft seit 15. Juni 2025 (AS 2025 347; BBl 2020 7983).
+[^110]: Fassung gemäss Anhang 1 Ziff. 3 des BB vom 26. Sept. 2025 über die Genehmigung und Umsetzung des Notenaustauschs zwischen de Schweiz und der EU betreffend die Übernahme der Verordnung (EU) 2024/1358 über die Einrichtung von Eurodac für den Abgleich biometrischer Daten, in Kraft seit 12. Juni 2026 (AS 2026 231; BBl 2025 1478).
 [^111]: SR 235.1
 [^112]: SR 142.20
 [^113]: SR 142.31
