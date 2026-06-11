@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/357"
 title: "Ordonnance du 11 août 1999 sur l'exécution du renvoi et de l'expulsion d'étrangers (OERE)"
 short: "OERE"
 lang: "fr"
-version: "2025-06-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/357/20250615/fr/xml/fedlex-data-admin-ch-eli-cc-1999-357-20250615-fr-xml.xml"
+version: "2026-06-12"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/357/20260612/fr/xml/fedlex-data-admin-ch-eli-cc-1999-357-20260612-fr-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur l’exécution du renvoi et de l’expulsion d’étrangers
 
 (OERE)
 
-du 11 août 1999 (État le 15 juin 2025)
+du 11 août 1999 (État le 12 juin 2026)
 
 Le Conseil fédéral suisse,
 
@@ -427,7 +427,13 @@ L’OFJ peut réduire le montant de la restitution ou renoncer à une restitutio
 
 <sup>2</sup> Au surplus, la procédure est régie, par analogie, par les art. 25 à 33 OPPM[^102].
 
-# Section 1d[^103] Évaluation de l’aptitude au transport (art. 71b LEI)
+# Section 1c<sup>bis</sup>[^103] Échange d’informations sur l’état de santé d’une personne avant son transfert vers l’État Dublin responsable (art. 111a<sup>bis</sup> LEI)
+
+###### Art. 15o<sup>bis</sup>
+
+L’échange d’informations sur l’état de santé d’une personne avant son transfert vers l’État Dublin responsable et l’enregistrement des données en question sont régis par les art. 6*b* et 6*c* de l’ordonnance 3 du 11 août 1999 sur l’asile[^104].
+
+# Section 1d[^105] Évaluation de l’aptitude au transport (art. 71b LEI)
 
 ###### Art. 15p Compétence
 
@@ -462,17 +468,17 @@ Le médecin visé à l’art. 15*p* communique sans délai aux services visés �
 
 # Section 2 Admission provisoire
 
-###### Art. 16[^104] Compétence
+###### Art. 16[^106] Compétence
 
 Le SEM décide de l’admission provisoire; il exécute lui-même sa décision, pour autant que la LEI n’en attribue pas la compétence aux cantons.
 
-###### Art. 17[^105] Demande d’admission provisoire
+###### Art. 17[^107] Demande d’admission provisoire
 
 <sup>1</sup> Lorsque le SEM a statué en matière d’asile et de renvoi, les autorités cantonales compétentes ne peuvent demander une admission provisoire que si l’exécution du renvoi est impossible.
 
 <sup>2</sup> Un canton ne peut demander l’admission provisoire que s’il a entrepris, à temps, toutes les démarches nécessaires à l’exécution du renvoi. Si, par son comportement, l’intéressé entrave cette exécution, il n’est pas admis à titre provisoire.
 
-###### Art. 18[^106] Désignation des États dans lesquels le renvoi est en principe exigible (art. 83, al. 5, LEI)
+###### Art. 18[^108] Désignation des États dans lesquels le renvoi est en principe exigible (art. 83, al. 5, LEI)
 
 <sup>1</sup>
 
@@ -484,17 +490,17 @@ Sont pris en considération pour déterminer si le retour dans un État d’orig
 
 <sup>2</sup> Les États d’origine ou de provenance ou régions de ces États, dans lesquels un retour est en principe exigible, figurent dans l’annexe 2.
 
-###### Art. 19[^107]
+###### Art. 19[^109]
 
-###### Art. 20[^108] Pièces d’identité
+###### Art. 20[^110] Pièces d’identité
 
 <sup>1</sup> Les étrangers qui bénéficient d’une admission provisoire doivent déposer leurs documents de voyage auprès du SEM, de même que les pièces d’identité étrangères qu’ils possèdent éventuellement.
 
-<sup>1bis</sup> Si une personne admise à titre provisoire ne dépose pas ses documents de voyage, le SEM peut les confisquer. Les documents de voyage qui n’ont pas été déposés sont considérés comme étant perdus et inscrits au RIPOL.[^109]
+<sup>1bis</sup> Si une personne admise à titre provisoire ne dépose pas ses documents de voyage, le SEM peut les confisquer. Les documents de voyage qui n’ont pas été déposés sont considérés comme étant perdus et inscrits au RIPOL.[^111]
 
 <sup>2</sup> Les autorités cantonales délivrent à l’intéressé, conformément à la décision prise par le SEM, un livret pour étrangers F, d’une validité limitée à un an au maximum et pouvant être prorogé d’autant. Ce document tient lieu de pièce d’identité à l’égard de toutes les autorités fédérales et cantonales. Toutefois, il ne fait qu’entériner le statut juridique du titulaire et n’habilite pas ce dernier à franchir la frontière.
 
-<sup>3</sup> …[^110]
+<sup>3</sup> …[^112]
 
 <sup>4</sup> Le livret F ne confère aucun droit de résidence, quelle que soit la durée de validité de ce document.
 
@@ -502,17 +508,17 @@ Sont pris en considération pour déterminer si le retour dans un État d’orig
 
 <sup>5</sup> Le livret F est confisqué lorsque l’étranger quitte le territoire suisse volontairement ou non ou lorsque ses conditions de résidence sont réglementées par la police des étrangers.
 
-###### Art. 21[^111] Répartition entre les cantons
+###### Art. 21[^113] Répartition entre les cantons
 
-Sont applicables, pour la répartition entre les cantons des personnes admises à titre provisoire, les dispositions prévues aux art. 21 et 22 de l’ordonnance 1 du 11 août 1999 sur l’asile[^112].
+Sont applicables, pour la répartition entre les cantons des personnes admises à titre provisoire, les dispositions prévues aux art. 21 et 22 de l’ordonnance 1 du 11 août 1999 sur l’asile[^114].
 
-###### Art. 22 et 23[^113]
+###### Art. 22 et 23[^115]
 
-###### Art. 24[^114]
+###### Art. 24[^116]
 
-###### Art. 25[^115]
+###### Art. 25[^117]
 
-###### Art. 26[^116] Levée de l’admission provisoire
+###### Art. 26[^118] Levée de l’admission provisoire
 
 <sup>1</sup> L’autorité compétente du canton de séjour signale, en tout temps, au SEM les éléments susceptibles d’entraîner la levée de l’admission provisoire.
 
@@ -520,18 +526,18 @@ Sont applicables, pour la répartition entre les cantons des personnes admises �
 
 <sup>3</sup> Le SEM fixe un délai de départ approprié, pour autant que l’exécution immédiate du renvoi ou de l’expulsion ne soit pas ordonnée.
 
-###### Art. 26a[^117] Départ définitif[^118]
+###### Art. 26a[^119] Départ définitif[^120]
 
-Un départ est notamment considéré comme définitif au sens de l’art. 84, al. 4, LEI lorsque la personne admise à titre provisoire:[^119]
+Un départ est notamment considéré comme définitif au sens de l’art. 84, al. 4, LEI lorsque la personne admise à titre provisoire:[^121]
 
 - a. dépose une demande d’asile dans un autre État;
 - b. voit son séjour réglé dans un autre État;
-- c.[^120] …
-- d.[^121] est retournée dans son État d’origine ou de provenance sans visa de retour au sens de l’art. 7 de l’ordonnance du 14 novembre 2012 sur l’établissement de documents de voyage pour étrangers (ODV)<sup>[^122]</sup> ni passeport pour étrangers au sens de l’art. 4, al. 2, let. b, ODV;
-- e.[^123] reste à l’étranger au-delà de la durée de validité de son visa de retour au sens de l’art. 7 ODV ou de son passeport pour étrangers au sens de l’art. 4, al. 2, let. b, ODV;
+- c.[^122] …
+- d.[^123] est retournée dans son État d’origine ou de provenance sans visa de retour au sens de l’art. 7 de l’ordonnance du 14 novembre 2012 sur l’établissement de documents de voyage pour étrangers (ODV)<sup>[^124]</sup> ni passeport pour étrangers au sens de l’art. 4, al. 2, let. b, ODV;
+- e.[^125] reste à l’étranger au-delà de la durée de validité de son visa de retour au sens de l’art. 7 ODV ou de son passeport pour étrangers au sens de l’art. 4, al. 2, let. b, ODV;
 - f. s’est annoncée auprès des autorités et a quitté la Suisse.
 
-# Section 2a[^124] Décision de renvoi
+# Section 2a[^126] Décision de renvoi
 
 ###### Art. 26b Teneur de la décision de renvoi (art. 64 LEI)
 
@@ -539,11 +545,11 @@ Un départ est notamment considéré comme définitif au sens de l’art. 84, al
 
 La décision de renvoi indique:
 
-- a.[^125]
+- a.[^127]
   sous réserve de l’art. 2, al. 2 et 3, LEI, l’obligation pour l’étranger:
   - 1. de quitter la Suisse et l’espace Schengen, et
   - 2. de poursuivre son voyage à destination de l’État de provenance ou d’un autre État en dehors de l’espace Schengen qui le prend en charge;
-- b.[^126] le jour auquel il devra avoir quitté la Suisse et l’espace Schengen;
+- b.[^128] le jour auquel il devra avoir quitté la Suisse et l’espace Schengen;
 - c. les moyens de contrainte applicables si l’étranger n’obtempère pas.
 
 <sup>2</sup> La décision de renvoi est motivée et indique les voies de recours.
@@ -552,9 +558,9 @@ La décision de renvoi indique:
 
 <sup>1</sup> L’étranger disposant d’un titre de séjour valable délivré par un État lié par l’un des accords d’association à Schengen (État Schengen) et qui est invité sans décision formelle à se rendre dans cet État Schengen doit quitter la Suisse en l’espace d’un jour. Un délai de départ plus long peut être imparti lorsque des circonstances particulières, telles que des problèmes de santé ou la situation familiale, le justifient.
 
-<sup>2</sup> Les accords d’association à Schengen sont mentionnés à l’annexe 3[^127].
+<sup>2</sup> Les accords d’association à Schengen sont mentionnés à l’annexe 3[^129].
 
-###### Art. 26d Formulaire type (art. 64b LEI)
+###### Art. 26d Formulaire type (art. 64b et art. 64c<sup>bis</sup>, al. 3, LEI)[^130]
 
 Le SEM met les formulaires types nécessaires à la disposition des services compétents.
 
@@ -566,7 +572,7 @@ Le SEM met les formulaires types nécessaires à la disposition des services com
 
 <sup>3</sup> Le SEM met les feuilles d’information à la disposition des autorités compétentes.
 
-# Section 2b[^128] Exécution échelonnée d’un renvoi ou d’une expulsion
+# Section 2b[^131] Exécution échelonnée d’un renvoi ou d’une expulsion
 
 ###### Art. 26f
 
@@ -576,7 +582,7 @@ Le SEM met les formulaires types nécessaires à la disposition des services com
 
 <sup>3</sup> Les al. 1 et 2 s’appliquent par analogie aux partenaires enregistrés.
 
-# Section 2c[^129] Renvoi en présence d’une expulsion pénale
+# Section 2c[^132] Renvoi en présence d’une expulsion pénale
 
 ###### Art. 26g Priorité de l’expulsion pénale
 
@@ -588,21 +594,29 @@ Le SEM met les formulaires types nécessaires à la disposition des services com
 
 ###### Art. 26h Frais de départ (art. 87, al. 2, LEI; art. 92, al. 2, LAsi)
 
-<sup>1</sup> Lorsqu’une procédure pénale est ouverte après le dépôt d’une demande d’asile et que cette procédure débouche sur une décision d’expulsion pénale, le SEM rembourse les frais engendrés par le départ de Suisse, pour autant que la personne concernée appartienne à l’une des catégories de personnes mentionnées à l’art. 92, al. 2, LAsi. L’autorité cantonale qui a compétence pour exécuter l’expulsion pénale est habilitée à demander ce remboursement. Les art. 55 à 61 de l’ordonnance 2 du 11 août 1999 sur l’asile relative au financement[^130] sont applicables.
+<sup>1</sup> Lorsqu’une procédure pénale est ouverte après le dépôt d’une demande d’asile et que cette procédure débouche sur une décision d’expulsion pénale, le SEM rembourse les frais engendrés par le départ de Suisse, pour autant que la personne concernée appartienne à l’une des catégories de personnes mentionnées à l’art. 92, al. 2, LAsi. L’autorité cantonale qui a compétence pour exécuter l’expulsion pénale est habilitée à demander ce remboursement. Les art. 55 à 61 de l’ordonnance 2 du 11 août 1999 sur l’asile relative au financement[^133] sont applicables.
 
 <sup>2</sup> Les frais de départ ne sont pas remboursés lorsque la demande d’asile de la personne concernée a été classée sans décision formelle après son retour en Suisse en application de l’art. 111*c*, al. 2, LAsi.
+
+# Section 2d[^134] Renvoi à la suite d’un contrôle conjoint avec un autre État Schengen
+
+###### Art. 26i Statistiques
+
+<sup>1</sup> Le SEM établit, en vertu de l’annexe XII, partie A, du code frontières Schengen[^135], des statistiques concernant la procédure de renvoi au sens de l’art. 64*c*<sup>bis</sup> LEI et les communique une fois par an à la Commission européenne.
+
+<sup>2</sup> Les statistiques ne doivent en aucun cas permettre de reconstituer des données personnelles par recoupement.
 
 # Section 3 Dispositions finales
 
 ###### Art. 27 Abrogation du droit en vigueur
 
-L’ordonnance du 25 novembre 1987 sur l’admission provisoire des étrangers[^131] est abrogée.
+L’ordonnance du 25 novembre 1987 sur l’admission provisoire des étrangers[^136] est abrogée.
 
 ###### Art. 28 Disposition transitoire
 
 En application de l’art. 26 de la présente ordonnance, le SEM fixe le délai de départ des ressortissants yougoslaves domiciliés en dernier lieu au Kosovo, dont l’admission collective provisoire est déjà levée au moment de l’entrée en vigueur de la présente ordonnance et auxquels les autorités cantonales compétentes n’ont pas encore imparti de délai de départ.
 
-###### Art. 28a[^132] Disposition transitoire liée à la modification du 16 décembre 2005
+###### Art. 28a[^137] Disposition transitoire liée à la modification du 16 décembre 2005
 
 Les personnes admises à titre provisoire depuis trois ans ou plus au moment de l’entrée en vigueur de la présente modification d’ordonnance peuvent former sans délai une demande d’inclusion des membres de leur famille dans le statut d’étrangers admis à titre provisoire.
 
@@ -610,15 +624,15 @@ Les personnes admises à titre provisoire depuis trois ans ou plus au moment de 
 
 La présente ordonnance entre en vigueur le 1<sup>er</sup> octobre 1999.
 
-# Dispositions finales de la modification du 24 mars 2004[^133]
+# Dispositions finales de la modification du 24 mars 2004[^138]
 
 <sup>1</sup> L’indemnité au titre de l’aide d’urgence (art. 15*b*) et l’indemnité au titre de l’exécution du renvoi (art. 15*c*) feront l’objet d’une première adaptation en 2005.
 
-<sup>2</sup> Pour les personnes frappées d’une décision de non-entrée en matière en vertu des art. 32 à 34 LAsi, dont la décision de renvoi, prise en vertu de l’art. 44 LAsi, est passée en force avant l’entrée en vigueur de la présente ordonnance, la Confédération verse aux cantons l’indemnité forfaitaire visée à l’art. 15*c* de la présente ordonnance. Celle-ci n’est allouée que si le renvoi a été exécuté dans les neuf mois suivant l’entrée en vigueur de la présente ordonnance. Aucune indemnité n’est versée pour l’exécution du renvoi de personnes pour lesquelles la Confédération s’est engagée, dans le cadre du soutien à l’exécution du renvoi au sens de l’art. 22*a* de la loi fédérale du 26 mars 1931 sur le séjour et l’établissement des étrangers[^134], à rembourser aux cantons les frais d’assistance conformément à l’art. 88, al. 1, let. a, LAsi.
+<sup>2</sup> Pour les personnes frappées d’une décision de non-entrée en matière en vertu des art. 32 à 34 LAsi, dont la décision de renvoi, prise en vertu de l’art. 44 LAsi, est passée en force avant l’entrée en vigueur de la présente ordonnance, la Confédération verse aux cantons l’indemnité forfaitaire visée à l’art. 15*c* de la présente ordonnance. Celle-ci n’est allouée que si le renvoi a été exécuté dans les neuf mois suivant l’entrée en vigueur de la présente ordonnance. Aucune indemnité n’est versée pour l’exécution du renvoi de personnes pour lesquelles la Confédération s’est engagée, dans le cadre du soutien à l’exécution du renvoi au sens de l’art. 22*a* de la loi fédérale du 26 mars 1931 sur le séjour et l’établissement des étrangers[^139], à rembourser aux cantons les frais d’assistance conformément à l’art. 88, al. 1, let. a, LAsi.
 
-# Dispositions finales de la modification du 1<sup>er</sup> mars 2006[^135]
+# Dispositions finales de la modification du 1<sup>er</sup> mars 2006[^140]
 
-<sup>1</sup> Le SEM verse aux cantons, rétroactivement pour 2005, la différence entre l’indemnité au titre de l’aide d’urgence au sens de l’art. 15*b*, al. 5, et l’indemnité au sens de l’art. 15*b*, al. 5, dans sa version du 24 mars 2004[^136]. Le versement aura lieu au cours du 2<sup>e</sup> trimestre 2006.
+<sup>1</sup> Le SEM verse aux cantons, rétroactivement pour 2005, la différence entre l’indemnité au titre de l’aide d’urgence au sens de l’art. 15*b*, al. 5, et l’indemnité au sens de l’art. 15*b*, al. 5, dans sa version du 24 mars 2004[^141]. Le versement aura lieu au cours du 2<sup>e</sup> trimestre 2006.
 
 <sup>2</sup> L’indemnité au titre de l’aide d’urgence au sens de l’art. 15*b*, al. 5, sera adaptée au renchérissement pour la première fois en 2007.
 
@@ -1028,7 +1042,7 @@ Unités organisationnelles
 | Signature électronique du reçu de réception du document | B | B | A | B |  |  |  | B | B | B | B | B |  | B |
 | Copie du reçu de réception du document | B | B | A | B |  |  |  | B | B | B | B | B |  | B |
 | 11. Données relatives aux versements |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| Indemnité de voyage Confédération (selon art. 59*a* de l’ordonnance 2 du 11 août 1999 sur l’asile relative au financement, OA 2[^137]) | B | B | A | B |  |  |  | B | B | B | A | A |  | B |
+| Indemnité de voyage Confédération (selon art. 59*a* de l’ordonnance 2 du 11 août 1999 sur l’asile relative au financement, OA 2[^142]) | B | B | A | B |  |  |  | B | B | B | A | A |  | B |
 | Montant de l’indemnité de voyage Confédération en francs | B | B | A | B |  |  |  | B | B | B | A | A |  | B |
 | Date et heure de l’octroi | B | A | A | A |  |  |  | A | A | B | A | A |  | A |
 | Validation du versement à effectuer | B | B | A | B |  |  |  | A | A | A | A | A |  | A |
@@ -1247,12 +1261,12 @@ Annexe 3
 
 Les accords d’association à Schengen comprennent les accords suivants:
 
-- a. Accord du 26 octobre 2004 entre la Confédération suisse, l’Union européenne et la Communauté européenne sur l’association de la Confédération suisse à la mise en œuvre, à l’application et au développement de l’acquis de Schengen[^138];
-- b. Accord du 26 octobre 2004 sous forme d’échange de lettres entre le Conseil de l’Union européenne et la Confédération suisse concernant les Comités qui assistent la Commission européenne dans l’exercice de ses pouvoirs exécutifs[^139];
-- c. Arrangement du 22 septembre 2011 entre l’Union européenne et la République d’Islande, la Principauté de Liechtenstein, le Royaume de Norvège et la Confédération suisse sur la participation de ces États aux travaux des comités qui assistent la Commission européenne dans l’exercice de ses pouvoirs exécutifs dans le domaine de la mise en œuvre, de l’application et du développement de l’acquis de Schengen[^140];
-- d. Accord du 17 décembre 2004 entre la Confédération suisse, la République d’Islande et le Royaume de Norvège sur la mise en œuvre, l’application et le développement de l’acquis de Schengen et sur les critères et les mécanismes permettant de déterminer l’État responsable de l’examen d’une demande d’asile introduite en Suisse, en Islande ou en Norvège[^141];
-- e. Accord du 28 avril 2005 entre la Confédération suisse et le Royaume de Danemark sur la mise en œuvre, l’application et le développement des parties de l’acquis de Schengen basées sur les dispositions du Titre IV du Traité instituant la Communauté européenne[^142];
-- f. Protocole du 28 février 2008 entre la Confédération suisse, l’Union européenne, la Communauté européenne et la Principauté de Liechtenstein sur l’adhésion de la Principauté de Liechtenstein à l’accord entre la Confédération suisse, l’Union européenne et la Communauté européenne sur l’association de la Confédération suisse à la mise en œuvre, à l’application et au développement de l’acquis de Schengen[^143].
+- a. Accord du 26 octobre 2004 entre la Confédération suisse, l’Union européenne et la Communauté européenne sur l’association de la Confédération suisse à la mise en œuvre, à l’application et au développement de l’acquis de Schengen[^143];
+- b. Accord du 26 octobre 2004 sous forme d’échange de lettres entre le Conseil de l’Union européenne et la Confédération suisse concernant les Comités qui assistent la Commission européenne dans l’exercice de ses pouvoirs exécutifs[^144];
+- c. Arrangement du 22 septembre 2011 entre l’Union européenne et la République d’Islande, la Principauté de Liechtenstein, le Royaume de Norvège et la Confédération suisse sur la participation de ces États aux travaux des comités qui assistent la Commission européenne dans l’exercice de ses pouvoirs exécutifs dans le domaine de la mise en œuvre, de l’application et du développement de l’acquis de Schengen[^145];
+- d. Accord du 17 décembre 2004 entre la Confédération suisse, la République d’Islande et le Royaume de Norvège sur la mise en œuvre, l’application et le développement de l’acquis de Schengen et sur les critères et les mécanismes permettant de déterminer l’État responsable de l’examen d’une demande d’asile introduite en Suisse, en Islande ou en Norvège[^146];
+- e. Accord du 28 avril 2005 entre la Confédération suisse et le Royaume de Danemark sur la mise en œuvre, l’application et le développement des parties de l’acquis de Schengen basées sur les dispositions du Titre IV du Traité instituant la Communauté européenne[^147];
+- f. Protocole du 28 février 2008 entre la Confédération suisse, l’Union européenne, la Communauté européenne et la Principauté de Liechtenstein sur l’adhésion de la Principauté de Liechtenstein à l’accord entre la Confédération suisse, l’Union européenne et la Communauté européenne sur l’association de la Confédération suisse à la mise en œuvre, à l’application et au développement de l’acquis de Schengen[^148].
 
 [^1]: RS 142.20. Le titre a été adapté au 1er janv. 2019 en application de l’art. 12 al. 2 de la LF du 18 juin 2004 sur les publications officielles (RS 170.512). Il a été tenu compte de cette mod. dans tout le texte.
 [^2]: RS 142.31
@@ -1356,44 +1370,49 @@ Les accords d’association à Schengen comprennent les accords suivants:
 [^100]: RS 341.1
 [^101]: RS 341
 [^102]: RS 341.1
-[^103]: Introduite par le ch. I de l’O du 25 oct. 2017 (RO 2017 6167). Nouvelle teneur selon le ch. I de l’O du 18 mars 2022, en vigueur depuis le 1er mai 2022 (RO 2022 202).
-[^104]: Nouvelle teneur selon le ch. I de l’O du 24 oct. 2007, en vigueur depuis le 1er janv. 2008 (RO 2007 5567).
-[^105]: Nouvelle teneur selon le ch. I de l’O du 24 oct. 2007, en vigueur depuis le 1er janv. 2008 (RO 2007 5567).
-[^106]: Nouvelle teneur selon le ch. I de l’O du 25 oct. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 6167).
-[^107]: Abrogé par le ch. I de l’O du 24 oct. 2007, avec effet au 1er janv. 2008 (RO 2007 5567).
-[^108]: Nouvelle teneur selon le ch. I de l’O du 24 oct. 2007, en vigueur depuis le 1er janv. 2008 (RO 2007 5567).
-[^109]: Nouvelle teneur selon le ch. I 4 de l’O du 15 oct. 2008 sur les adaptations découlant de la LF sur les systèmes d’information de police de la Confédération, en vigueur depuis le 5 déc. 2008 (RO 2008 4943).
-[^110]: Abrogé par le ch. I de l’O du 19 fév. 2020, avec effet au 1er avr. 2020 (RO 2020 887).
-[^111]: Nouvelle teneur selon le ch. I de l’O du 1er mai 2024, en vigueur depuis le 1er juin 2024 (RO 2024 191).
-[^112]: RS 142.311
-[^113]: Abrogés par le ch. I de l’O du 24 oct. 2007, avec effet au 1er janv. 2008 (RO 2007 5567).
-[^114]: Abrogé par le ch. I de l’O du 1er mai 2024, avec effet au 1er juin 2024 (RO 2024 191).
-[^115]: Abrogé par le ch. I de l’O du 24 oct. 2007, avec effet au 1er janv. 2008 (RO 2007 5567).
-[^116]: Nouvelle teneur selon le ch. I de l’O du 24 oct. 2007, en vigueur depuis le 1er janv. 2008 (RO 2007 5567).
-[^117]: Introduit par le ch. I de l’O du 24 oct. 2007 (RO 2007 5567). Nouvelle teneur selon l’annexe 4 ch. 2 de l’O du 14 nov. 2012 sur l’établissement de documents de voyage pour étrangers, en vigueur depuis le 1er déc. 2012 (RO 2012 6049).
-[^118]: Nouvelle teneur selon le ch. I 3 de l’O du 1er fév. 2017 sur la mise en oeuvre de l’expulsion pénale, en vigueur depuis le 1er mars 2017 (RO 2017 563).
-[^119]: Nouvelle teneur selon le ch. I 3 de l’O du 1er fév. 2017 sur la mise en oeuvre de l’expulsion pénale, en vigueur depuis le 1er mars 2017 (RO 2017 563).
-[^120]: Abrogée par le ch. I de l’O du 26 mars 2014, avec effet au 1er fév. 2014 (RO 2014 865).
-[^121]: Nouvelle teneur selon le ch. I de l’O du 15 août 2018, en vigueur depuis le 15 sept. 2018 (RO 2018 3119).
-[^122]: RS 143.5
+[^103]: Introduite par le ch. I de l’O du 20 mai 2026, en vigueur depuis le 12 juin 2026 (RO 2026 263).
+[^104]: RS 142.314
+[^105]: Introduite par le ch. I de l’O du 25 oct. 2017 (RO 2017 6167). Nouvelle teneur selon le ch. I de l’O du 18 mars 2022, en vigueur depuis le 1er mai 2022 (RO 2022 202).
+[^106]: Nouvelle teneur selon le ch. I de l’O du 24 oct. 2007, en vigueur depuis le 1er janv. 2008 (RO 2007 5567).
+[^107]: Nouvelle teneur selon le ch. I de l’O du 24 oct. 2007, en vigueur depuis le 1er janv. 2008 (RO 2007 5567).
+[^108]: Nouvelle teneur selon le ch. I de l’O du 25 oct. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 6167).
+[^109]: Abrogé par le ch. I de l’O du 24 oct. 2007, avec effet au 1er janv. 2008 (RO 2007 5567).
+[^110]: Nouvelle teneur selon le ch. I de l’O du 24 oct. 2007, en vigueur depuis le 1er janv. 2008 (RO 2007 5567).
+[^111]: Nouvelle teneur selon le ch. I 4 de l’O du 15 oct. 2008 sur les adaptations découlant de la LF sur les systèmes d’information de police de la Confédération, en vigueur depuis le 5 déc. 2008 (RO 2008 4943).
+[^112]: Abrogé par le ch. I de l’O du 19 fév. 2020, avec effet au 1er avr. 2020 (RO 2020 887).
+[^113]: Nouvelle teneur selon le ch. I de l’O du 1er mai 2024, en vigueur depuis le 1er juin 2024 (RO 2024 191).
+[^114]: RS 142.311
+[^115]: Abrogés par le ch. I de l’O du 24 oct. 2007, avec effet au 1er janv. 2008 (RO 2007 5567).
+[^116]: Abrogé par le ch. I de l’O du 1er mai 2024, avec effet au 1er juin 2024 (RO 2024 191).
+[^117]: Abrogé par le ch. I de l’O du 24 oct. 2007, avec effet au 1er janv. 2008 (RO 2007 5567).
+[^118]: Nouvelle teneur selon le ch. I de l’O du 24 oct. 2007, en vigueur depuis le 1er janv. 2008 (RO 2007 5567).
+[^119]: Introduit par le ch. I de l’O du 24 oct. 2007 (RO 2007 5567). Nouvelle teneur selon l’annexe 4 ch. 2 de l’O du 14 nov. 2012 sur l’établissement de documents de voyage pour étrangers, en vigueur depuis le 1er déc. 2012 (RO 2012 6049).
+[^120]: Nouvelle teneur selon le ch. I 3 de l’O du 1er fév. 2017 sur la mise en oeuvre de l’expulsion pénale, en vigueur depuis le 1er mars 2017 (RO 2017 563).
+[^121]: Nouvelle teneur selon le ch. I 3 de l’O du 1er fév. 2017 sur la mise en oeuvre de l’expulsion pénale, en vigueur depuis le 1er mars 2017 (RO 2017 563).
+[^122]: Abrogée par le ch. I de l’O du 26 mars 2014, avec effet au 1er fév. 2014 (RO 2014 865).
 [^123]: Nouvelle teneur selon le ch. I de l’O du 15 août 2018, en vigueur depuis le 15 sept. 2018 (RO 2018 3119).
-[^124]: Introduite par le ch. I de l’O du 24 nov. 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 5769).
-[^125]: Nouvelle teneur selon le ch. I de l’O du 29 juin 2022, en vigueur depuis le 1er sept. 2022 (RO 2022 458).
-[^126]: Nouvelle teneur selon le ch. I de l’O du 29 juin 2022, en vigueur depuis le 1er sept. 2022 (RO 2022 458).
-[^127]: Le renvoi a été adapté au 1er avril 2020 en application de l’art. 12 al. 2 de la L du 18 juin 2004 sur les publications officielles (RS 170.512).
-[^128]: Introduite par le ch. I de l’O du 8 juin 2018, en vigueur depuis le 1er mars 2019 (RO 2018 2849).
-[^129]: Introduite par le ch. I de l’O du 8 juin 2018, en vigueur depuis le 1er mars 2019 (RO 2018 2849).
-[^130]: RS 142.312
-[^131]: [RO 1987 1669, 1990 1579, 1991 1165, 1995 5041]
-[^132]: Introduit par le ch. I 2 de l’O du 8 nov. 2006 sur la mod. d’O liée à l’entrée en vigueur partielle des mod. du 16 déc. 2005 de la LF sur l’asile, de la LF sur l’assurance-maladie et de la LF sur l’assurance-vieillesse et survivants, en vigueur depuis le 1er janv. 2007 (RO 2006 4739).
-[^133]: RO 2004 1649
-[^134]: [RS 1 113; RO 1949 225, 1987 1665, 1988 332, 1990 1587 art. 3 al. 2, 1991 362 ch. II 11 1034 ch. III, 1995 146, 1999 1111 2253 2262 annexe ch. 1, 2000 1891 ch. IV 2, 2002 685 ch. I 1 701 ch. I 1 3988 annexe ch. 3, 2003 4557 annexe ch. II 2, 2004 1633 ch. I 1 4655 ch. I 1, 2005 5685 annexe ch. 2, 2006 979 art. 2 ch. 1 1931 art. 18 ch. 1 2197 annexe ch. 3 3459 annexe ch. 1 4745 annexe ch. 1, 2007 359 annexe ch. 1. RO 2007 5437 annexe ch. I]. Voir actuellement la LF du 16 déc. 2005 sur les étrangers et l’intégration (RS 142.20).
-[^135]: RO 2006 927
-[^136]: RO 2004 1649
-[^137]: RS 142.312
-[^138]: RS 0.362.31
-[^139]: RS 0.362.1
-[^140]: RS 0.362.11
-[^141]: RS 0.362.32
-[^142]: RS 0.362.33
-[^143]: RS 0.362.311
+[^124]: RS 143.5
+[^125]: Nouvelle teneur selon le ch. I de l’O du 15 août 2018, en vigueur depuis le 15 sept. 2018 (RO 2018 3119).
+[^126]: Introduite par le ch. I de l’O du 24 nov. 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 5769).
+[^127]: Nouvelle teneur selon le ch. I de l’O du 29 juin 2022, en vigueur depuis le 1er sept. 2022 (RO 2022 458).
+[^128]: Nouvelle teneur selon le ch. I de l’O du 29 juin 2022, en vigueur depuis le 1er sept. 2022 (RO 2022 458).
+[^129]: Le renvoi a été adapté au 1er avril 2020 en application de l’art. 12 al. 2 de la L du 18 juin 2004 sur les publications officielles (RS 170.512).
+[^130]: Nouvelle teneur selon le ch. I de l’O du 6 mai 2026, en vigueur depuis le 12 juin 2026 (RO 2026 241).
+[^131]: Introduite par le ch. I de l’O du 8 juin 2018, en vigueur depuis le 1er mars 2019 (RO 2018 2849).
+[^132]: Introduite par le ch. I de l’O du 8 juin 2018, en vigueur depuis le 1er mars 2019 (RO 2018 2849).
+[^133]: RS 142.312
+[^134]: Introduite par le ch. I de l’O du 6 mai 2026, en vigueur depuis le 12 juin 2026 (RO 2026 241).
+[^135]: Règlement (UE) 2016/399 du Parlement européen et du Conseil du 9 mars 2016 concernant un code de l’Union relatif au régime de franchissement des frontières par les personnes (code frontières Schengen), JO L 77 du 23.3.2016, p. 1; modifié en dernier lieu par le règlement (UE) 2024/1717, JO L, 2024/1717, 20.6.2024.
+[^136]: [RO 1987 1669, 1990 1579, 1991 1165, 1995 5041]
+[^137]: Introduit par le ch. I 2 de l’O du 8 nov. 2006 sur la mod. d’O liée à l’entrée en vigueur partielle des mod. du 16 déc. 2005 de la LF sur l’asile, de la LF sur l’assurance-maladie et de la LF sur l’assurance-vieillesse et survivants, en vigueur depuis le 1er janv. 2007 (RO 2006 4739).
+[^138]: RO 2004 1649
+[^139]: [RS 1 113; RO 1949 225, 1987 1665, 1988 332, 1990 1587 art. 3 al. 2, 1991 362 ch. II 11 1034 ch. III, 1995 146, 1999 1111 2253 2262 annexe ch. 1, 2000 1891 ch. IV 2, 2002 685 ch. I 1 701 ch. I 1 3988 annexe ch. 3, 2003 4557 annexe ch. II 2, 2004 1633 ch. I 1 4655 ch. I 1, 2005 5685 annexe ch. 2, 2006 979 art. 2 ch. 1 1931 art. 18 ch. 1 2197 annexe ch. 3 3459 annexe ch. 1 4745 annexe ch. 1, 2007 359 annexe ch. 1. RO 2007 5437 annexe ch. I]. Voir actuellement la LF du 16 déc. 2005 sur les étrangers et l’intégration (RS 142.20).
+[^140]: RO 2006 927
+[^141]: RO 2004 1649
+[^142]: RS 142.312
+[^143]: RS 0.362.31
+[^144]: RS 0.362.1
+[^145]: RS 0.362.11
+[^146]: RS 0.362.32
+[^147]: RS 0.362.33
+[^148]: RS 0.362.311

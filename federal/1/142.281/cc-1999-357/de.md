@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/357"
 title: "Verordnung vom 11. August 1999 über den Vollzug der Weg- und Ausweisung sowie der Landesverweisung von ausländischen Personen (VVWAL)"
 short: "VVWAL"
 lang: "de"
-version: "2025-06-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/357/20250615/de/xml/fedlex-data-admin-ch-eli-cc-1999-357-20250615-de-xml.xml"
+version: "2026-06-12"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/357/20260612/de/xml/fedlex-data-admin-ch-eli-cc-1999-357-20260612-de-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Verordnung<br>über den Vollzug der Weg- und Ausweisung sowie <br>der Landesverw
 
 (VVWAL)<sup>[^2]</sup>
 
-vom 11. August 1999 (Stand am 15. Juni 2025)
+vom 11. August 1999 (Stand am 12. Juni 2026)
 
 Der Schweizerische Bundesrat,
 
@@ -427,7 +427,13 @@ Das BJ kann den Betrag der Rückforderung ermässigen oder auf eine Rückforderu
 
 <sup>2</sup> Im Übrigen richtet sich das Verfahren sinngemäss nach den Artikeln 25–33 LSMV[^97].
 
-# 1d. Abschnitt:[^98] Beurteilung der Transportfähigkeit (Art. 71b Abs. 2 AIG)
+# 1c<sup>bis</sup>. Abschnitt:[^98] Austausch von Informationen über den Gesundheitszustand vor der Überstellung in den zuständigen Dublin-Staat (Art. 111a<sup>bis</sup> AIG)
+
+###### Art. 15o<sup>bis</sup>
+
+Der Austausch von Informationen über den Gesundheitszustand vor der Überstellung in den zuständigen Dublin-Staat und die Speicherung diesbezüglicher Daten richten sich nach den Artikeln 6*b* und 6*c*der Asylverordnung 3 vom 11. August 1999[^99].
+
+# 1d. Abschnitt:[^100] Beurteilung der Transportfähigkeit (Art. 71b Abs. 2 AIG)
 
 ###### Art. 15p Zuständigkeit
 
@@ -462,17 +468,17 @@ Die Ärztin oder der Arzt nach Artikel 15*p* teilt den Stellen nach Artikel 71*b
 
 # 2. Abschnitt: Vorläufige Aufnahme
 
-###### Art. 16[^99] Zuständigkeit
+###### Art. 16[^101] Zuständigkeit
 
 Das SEM ordnet die vorläufige Aufnahme an und vollzieht sie, soweit nach dem AIG nicht die Kantone dafür zuständig sind.
 
-###### Art. 17[^100] Antrag auf vorläufige Aufnahme
+###### Art. 17[^102] Antrag auf vorläufige Aufnahme
 
 <sup>1</sup> Hat das SEM über Asyl und Wegweisung befunden, so können die zuständigen kantonalen Behörden eine vorläufige Aufnahme nur beantragen, wenn der Vollzug der Wegweisung unmöglich ist.
 
 <sup>2</sup> Ein Kanton kann eine vorläufige Aufnahme nur beantragen, sofern er rechtzeitig alle notwendigen Massnahmen für den Vollzug der Wegweisung getroffen hat. Verunmöglicht die Person durch ihr eigenes Verhalten den Vollzug der Wegweisung, so wird keine vorläufige Aufnahme verfügt.
 
-###### Art. 18[^101] Bezeichnung von Staaten in welche Wegweisung prinzipiell zumutbar ist (Art. 83 Abs. 5 AIG)
+###### Art. 18[^103] Bezeichnung von Staaten in welche Wegweisung prinzipiell zumutbar ist (Art. 83 Abs. 5 AIG)
 
 <sup>1</sup>
 
@@ -484,17 +490,17 @@ Im Hinblick auf die Feststellung, dass die Rückkehr in einen Heimat- oder Herku
 
 <sup>2</sup> Die Heimat- oder Herkunftsstaaten oder Gebiete dieser Staaten, in welche eine Rückkehr in der Regel zumutbar ist, sind in Anhang 2 aufgeführt.
 
-###### Art. 19[^102]
+###### Art. 19[^104]
 
-###### Art. 20[^103] Ausweispapiere
+###### Art. 20[^105] Ausweispapiere
 
 <sup>1</sup> Ausländische Personen, denen vorläufige Aufnahme gewährt wurde, müssen ihre Reisedokumente sowie die allenfalls in ihrem Besitz befindlichen ausländischen Ausweispapiere beim SEM hinterlegen.
 
-<sup>1bis</sup> Hinterlegen vorläufig aufgenommene Personen ihre Reisedokumente nicht, können diese vom SEM eingezogen werden. Nicht hinterlegte Reisedokumente gelten als verloren und werden im automatisierten Polizeifahndungssystem (RIPOL) ausgeschrieben.[^104]
+<sup>1bis</sup> Hinterlegen vorläufig aufgenommene Personen ihre Reisedokumente nicht, können diese vom SEM eingezogen werden. Nicht hinterlegte Reisedokumente gelten als verloren und werden im automatisierten Polizeifahndungssystem (RIPOL) ausgeschrieben.[^106]
 
 <sup>2</sup> Die kantonalen Behörden stellen der ausländischen Person entsprechend der vom SEM getroffenen Verfügung einen auf höchstens ein Jahr befristeten und verlängerbaren Ausländerausweis F aus. Dieser gilt gegenüber allen eidgenössischen und kantonalen Behörden als Ausweispapier. Er hält nur die Rechtsstellung fest undberechtigt nicht zum Grenzübertritt.
 
-<sup>3</sup> …[^105]
+<sup>3</sup> …[^107]
 
 <sup>4</sup> Aus der Gültigkeitsdauer des Ausweises F kann kein Anwesenheitsrecht abgeleitet werden.
 
@@ -502,17 +508,17 @@ Im Hinblick auf die Feststellung, dass die Rückkehr in einen Heimat- oder Herku
 
 <sup>5</sup> Der Ausweis F wird eingezogen, wenn die ausländische Person die Schweiz verlassen muss oder verlässt oder wenn ihr Anwesenheitsverhältnis fremdenpolizeilich geregelt wird.
 
-###### Art. 21[^106] Verteilung auf die Kantone
+###### Art. 21[^108] Verteilung auf die Kantone
 
-Die Verteilung auf die Kantone von vorläufig aufgenommenen Personen richtet sich nach den Artikeln 21 und 22 der Asylverordnung 1 vom 11. August 1999[^107].
+Die Verteilung auf die Kantone von vorläufig aufgenommenen Personen richtet sich nach den Artikeln 21 und 22 der Asylverordnung 1 vom 11. August 1999[^109].
 
-###### Art. 22 und 23[^108]
+###### Art. 22 und 23[^110]
 
-###### Art. 24[^109]
+###### Art. 24[^111]
 
-###### Art. 25[^110]
+###### Art. 25[^112]
 
-###### Art. 26[^111] Aufhebung der vorläufigen Aufnahme
+###### Art. 26[^113] Aufhebung der vorläufigen Aufnahme
 
 <sup>1</sup> Die zuständige Behörde des Aufenthaltskantons weist das SEM jederzeit auf Umstände hin, die geeignet sind, die Aufhebung der vorläufigen Aufnahme herbeizuführen.
 
@@ -520,18 +526,18 @@ Die Verteilung auf die Kantone von vorläufig aufgenommenen Personen richtet sic
 
 <sup>3</sup> Das SEM setzt eine angemessene Ausreisefrist an, sofern nicht der sofortige Vollzug der Weg- oder Ausweisung angeordnet wird.
 
-###### Art. 26a[^112] Definitive Ausreise[^113]
+###### Art. 26a[^114] Definitive Ausreise[^115]
 
-Als definitive Ausreise nach Artikel 84 Absatz 4 AIG gilt eine Ausreise insbesondere, wenn die vorläufig aufgenommene Person:[^114]
+Als definitive Ausreise nach Artikel 84 Absatz 4 AIG gilt eine Ausreise insbesondere, wenn die vorläufig aufgenommene Person:[^116]
 
 - a. in einem anderen Staat ein Asylgesuch einreicht;
 - b. in einem anderen Staat eine Aufenthaltsregelung erhält;
-- c.[^115] …
-- d.[^116] ohne ein Rückreisevisum nach Artikel 7 der Verordnung vom 14. November 2012[^117] über die Ausstellung von Reisedokumenten für ausländische Personen (RDV) oder ohne einen Pass für eine ausländische Person nach Artikel 4 Absatz 4 RDV in ihren Heimat- oder Herkunftsstaat zurückgekehrt ist;
-- e.[^118] über die Gültigkeitsdauer eines Rückreisevisums nach Artikel 7 RDV oder eines Passes für eine ausländische Person nach Artikel 4 Absatz 4 RDV im Ausland verbleibt;
+- c.[^117] …
+- d.[^118] ohne ein Rückreisevisum nach Artikel 7 der Verordnung vom 14. November 2012[^119] über die Ausstellung von Reisedokumenten für ausländische Personen (RDV) oder ohne einen Pass für eine ausländische Person nach Artikel 4 Absatz 4 RDV in ihren Heimat- oder Herkunftsstaat zurückgekehrt ist;
+- e.[^120] über die Gültigkeitsdauer eines Rückreisevisums nach Artikel 7 RDV oder eines Passes für eine ausländische Person nach Artikel 4 Absatz 4 RDV im Ausland verbleibt;
 - f. sich abmeldet und ausreist.
 
-# 2a. Abschnitt:[^119] Wegweisungsverfügung
+# 2a. Abschnitt:[^121] Wegweisungsverfügung
 
 ###### Art. 26b Inhalt der Wegweisungsverfügung (Art. 64 AIG)
 
@@ -539,11 +545,11 @@ Als definitive Ausreise nach Artikel 84 Absatz 4 AIG gilt eine Ausreise insbeson
 
 Die Wegweisungsverfügung enthält:
 
-- a.[^120]
+- a.[^122]
   unter Vorbehalt von Artikel 2 Absätze 2 und 3 AIG die Verpflichtung der ausländischen Person:
   - 1. die Schweiz sowie den Schengen-Raum zu verlassen, und
   - 2. zur Weiterreise in den Herkunftsstaat oder in einen weiteren Staat ausserhalb des Schengen-Raumes, welcher die Person aufnimmt;
-- b.[^121] den Zeitpunkt, bis zu dem sie die Schweiz sowie den Schengen-Raum zu verlassen hat;
+- b.[^123] den Zeitpunkt, bis zu dem sie die Schweiz sowie den Schengen-Raum zu verlassen hat;
 - c. die Androhung von Zwangsmassnahmen im Unterlassungsfall.
 
 <sup>2</sup> Die Wegweisungsverfügung muss begründet und mit einer Rechtsmittelbelehrung versehen sein.
@@ -552,9 +558,9 @@ Die Wegweisungsverfügung enthält:
 
 <sup>1</sup> Werden Ausländerinnen und Ausländer mit einem gültigen Aufenthaltstitel eines Staates, der durch eines der Schengen-Assoziierungsabkommen gebunden ist (Schengen-Staat), formlos aufgefordert, sich in diesen Schengen-Staat zu begeben, so müssen sie die Schweiz innerhalb eines Tages verlassen. Eine längere Ausreisefrist kann gewährt werden, wenn besondere Umstände wie gesundheitliche Probleme oder die familiäre Situation dies erfordern.
 
-<sup>2</sup> Die Schengen-Assoziierungsabkommen sind in Anhang 3[^122] aufgeführt.
+<sup>2</sup> Die Schengen-Assoziierungsabkommen sind in Anhang 3[^124] aufgeführt.
 
-###### Art. 26d Standardformular (Art. 64b AIG)
+###### Art. 26d Standardformular (Art. 64b und Art. 64c<sup>bis</sup> Abs. 3 AIG)[^125]
 
 Das SEM stellt den zuständigen Stellen die notwendigen Standardformulare zur Verfügung.
 
@@ -566,17 +572,17 @@ Das SEM stellt den zuständigen Stellen die notwendigen Standardformulare zur Ve
 
 <sup>3</sup> Das SEM stellt den zuständigen Behörden die Informationsblätter zur Verfügung.
 
-# 2b. Abschnitt:[^123] Gestaffelter Vollzug einer Weg- oder Ausweisung oder einer Landesverweisung
+# 2b. Abschnitt:[^126] Gestaffelter Vollzug einer Weg- oder Ausweisung oder einer Landesverweisung
 
 ###### Art. 26f
 
 <sup>1</sup> Lassen mehrere Mitglieder einer Familie, die von der gleichen Verfügung über die Weg- oder Ausweisung oder die Landesverweisung betroffen sind, die Ausreisefrist unbenutzt verstreichen, so kann die Verfügung zeitlich gestaffelt vollzogen werden.
 
-<sup>2</sup> Eine Staffelung nach Absatz 1 setzt voraus, dass sie für alle betroffenen Familienmitglieder zumutbar ist und die Weg oder Ausweisung oder die Landesverweisung in absehbarer Zeit vollzogen werden kann.
+<sup>2</sup> Eine Staffelung nach Absatz 1 setzt voraus, dass sie für alle betroffenen Familienmitglieder zumutbar ist und die Weg- oder Ausweisung oder die Landesverweisung in absehbarer Zeit vollzogen werden kann.[^127]
 
 <sup>3</sup> Die Absätze 1 und 2 gelten für die eingetragenen Partnerschaften sinngemäss.
 
-# 2c. Abschnitt:[^124] Wegweisung bei bestehender Landesverweisung
+# 2c. Abschnitt:[^128] Wegweisung bei bestehender Landesverweisung
 
 ###### Art. 26g Vorrang des Vollzugs der Landesverweisung
 
@@ -588,21 +594,29 @@ Das SEM stellt den zuständigen Stellen die notwendigen Standardformulare zur Ve
 
 ###### Art. 26h Ausreisekosten (Art. 87 Abs. 2 AIG; Art. 92 Abs. 2 AsylG)
 
-<sup>1</sup> Wurde nach Einreichung eines Asylgesuchs ein Strafverfahren eröffnet, das zur Anordnung der Landesverweisung geführt hat, so übernimmt das SEM die Kosten für die Ausreise, soweit die betreffende Person einer in Artikel 92 Absatz 2 AsylG aufgeführten Personengruppe angehört. Die für den Vollzug der Landesverweisung zuständige kantonale Behörde macht die Kosten beim SEM geltend. Die Artikel 55–61 der Asylverordnung 2 vom 11. August 1999[^125] über Finanzierungsfragen sind anwendbar.
+<sup>1</sup> Wurde nach Einreichung eines Asylgesuchs ein Strafverfahren eröffnet, das zur Anordnung der Landesverweisung geführt hat, so übernimmt das SEM die Kosten für die Ausreise, soweit die betreffende Person einer in Artikel 92 Absatz 2 AsylG aufgeführten Personengruppe angehört. Die für den Vollzug der Landesverweisung zuständige kantonale Behörde macht die Kosten beim SEM geltend. Die Artikel 55–61 der Asylverordnung 2 vom 11. August 1999[^129] über Finanzierungsfragen sind anwendbar.
 
 <sup>2</sup> Die Ausreisekosten werden nicht übernommen, wenn das Asylgesuch der betreffenden Person nach ihrer Rückkehr in die Schweiz nach Artikel 111*c* Absatz 2 AsylG formlos abgeschrieben worden ist.
+
+# 2d. Abschnitt:[^130] Wegweisung bei gemeinsamen Kontrollen mit anderen Schengen‑Staaten
+
+###### Art. 26i Statistiken
+
+<sup>1</sup> Das SEM erstellt nach Anhang XII Teil A des Schengener Grenzkodex[^131] Statistiken zum Wegweisungsverfahren nach Artikel 64*c*<sup>bis</sup> AIG und gibt diese der Europäischen Kommission jährlich bekannt.
+
+<sup>2</sup> Die Statistiken dürfen keine Rückschlüsse auf die betroffenen Personen zulassen.
 
 # 3. Abschnitt: Schlussbestimmungen
 
 ###### Art. 27 Aufhebung bisherigen Rechts
 
-Die Verordnung vom 25. November 1987[^126] über die vorläufige Aufnahme von Ausländern wird aufgehoben.
+Die Verordnung vom 25. November 1987[^132] über die vorläufige Aufnahme von Ausländern wird aufgehoben.
 
 ###### Art. 28 Übergangsbestimmung
 
 Für jugoslawische Staatsangehörige mit letztem Wohnsitz im Kosovo, deren gruppenweise vorläufige Aufnahme bei Inkrafttreten dieser Verordnung aufgehoben worden ist, und die zu diesem Zeitpunkt von der zuständigen kantonalen Behörde noch keine Ausreisefrist angesetzt erhalten haben, setzt nach Artikel 26 dieser Verordnung das SEM die Ausreisefrist fest.
 
-###### Art. 28a[^127] Übergangsbestimmung zur Änderung vom 16. Dezember 2005
+###### Art. 28a[^133] Übergangsbestimmung zur Änderung vom 16. Dezember 2005
 
 Personen, die im Zeitpunkt des Inkrafttretens dieser Verordnungsänderung bereits seit drei oder mehr Jahren vorläufig aufgenommen sind, können sofort ein Gesuch um Einbezug der Familienangehörigen in die vorläufige Aufnahme stellen.
 
@@ -610,15 +624,15 @@ Personen, die im Zeitpunkt des Inkrafttretens dieser Verordnungsänderung bereit
 
 Diese Verordnung tritt am 1. Oktober 1999 in Kraft.
 
-# Schlussbestimmungen zur Änderung vom 24. März 2004[^128]
+# Schlussbestimmungen zur Änderung vom 24. März 2004[^134]
 
 <sup>1</sup> Die Nothilfeentschädigung (Art. 15*b*) und die Vollzugsentschädigung (Art. 15*c*) werden erstmals für das Jahr 2005 angepasst.
 
-<sup>2</sup> Der Bund richtet den Kantonen für Personen, deren Nichteintretensentscheid nach den Artikeln 32–34 und deren Wegweisungsentscheid nach dem Artikel 44 des Asylgesetzes vor Inkrafttreten dieser Verordnung rechtskräftig wurde, Vollzugsentschädigungen nach Artikel 15*c* dieser Verordnung aus. Diese pauschale Entschädigung wird nur ausgerichtet, wenn die Wegweisung innert neun Monaten seit Inkrafttreten dieser Verordnung vollzogen worden ist. Keine Vollzugsentschädigung wird ausgerichtet für Personen, für die der Bund den Kantonen im Rahmen der Vollzugsunterstützung nach Artikel 22*a* des Bundesgesetzes vom 26. März 1931<sup>[^129]</sup> über Aufenthalt und Niederlassung der Ausländer die Abgeltung der Sozialhilfekosten nach Artikel 88 Absatz 1 Buchstabe a des Asylgesetzes zugesichert hat.
+<sup>2</sup> Der Bund richtet den Kantonen für Personen, deren Nichteintretensentscheid nach den Artikeln 32–34 und deren Wegweisungsentscheid nach dem Artikel 44 des Asylgesetzes vor Inkrafttreten dieser Verordnung rechtskräftig wurde, Vollzugsentschädigungen nach Artikel 15*c* dieser Verordnung aus. Diese pauschale Entschädigung wird nur ausgerichtet, wenn die Wegweisung innert neun Monaten seit Inkrafttreten dieser Verordnung vollzogen worden ist. Keine Vollzugsentschädigung wird ausgerichtet für Personen, für die der Bund den Kantonen im Rahmen der Vollzugsunterstützung nach Artikel 22*a* des Bundesgesetzes vom 26. März 1931<sup>[^135]</sup> über Aufenthalt und Niederlassung der Ausländer die Abgeltung der Sozialhilfekosten nach Artikel 88 Absatz 1 Buchstabe a des Asylgesetzes zugesichert hat.
 
-# Schlussbestimmungen zur Änderung vom 1. März 2006[^130]
+# Schlussbestimmungen zur Änderung vom 1. März 2006[^136]
 
-<sup>1</sup> Das SEM erstattet den Kantonen rückwirkend für das Jahr 2005 die Differenz zwischen der Nothilfeentschädigung nach Artikel 15*b* Absatz 5 und der Nothilfeentschädigung nach Artikel 15*b* Absatz 5 in der Fassung vom 24. März 2004[^131]. Die Auszahlung erfolgt im 2. Quartal 2006.
+<sup>1</sup> Das SEM erstattet den Kantonen rückwirkend für das Jahr 2005 die Differenz zwischen der Nothilfeentschädigung nach Artikel 15*b* Absatz 5 und der Nothilfeentschädigung nach Artikel 15*b* Absatz 5 in der Fassung vom 24. März 2004[^137]. Die Auszahlung erfolgt im 2. Quartal 2006.
 
 <sup>2</sup> Die Nothilfeentschädigung nach Artikel 15*b* Absatz 5 wird erstmals für das Jahr 2007 an die Teuerung angepasst.
 
@@ -1028,7 +1042,7 @@ Organisationseinheiten
 | Elektronische Unterschrift der Empfangsbestätigung für das Dokument | B | B | A | B |  |  |  | B | B | B | B | B |  | B |
 | Kopie der Empfangsbestätigung für das Dokument | B | B | A | B |  |  |  | B | B | B | B | B |  | B |
 | 11. Daten zu Auszahlungen |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| Reisegeld Bund (nach Art. 59*a* der Asylverordnung 2 vom 11. August 1999[^132] über Finanzierungsfragen, AsylV 2) | B | B | A | B |  |  |  | B | B | B | A | A |  | B |
+| Reisegeld Bund (nach Art. 59*a* der Asylverordnung 2 vom 11. August 1999[^138] über Finanzierungsfragen, AsylV 2) | B | B | A | B |  |  |  | B | B | B | A | A |  | B |
 | Betrag des Reisegelds Bund in Franken | B | B | A | B |  |  |  | B | B | B | A | A |  | B |
 | Datum und Uhrzeit der Ausrichtung | B | A | A | A |  |  |  | A | A | B | A | A |  | A |
 | Validierung der vorzunehmenden Auszahlung | B | B | A | B |  |  |  | A | A | A | A | A |  | A |
@@ -1247,12 +1261,12 @@ Anhang 3
 
 Die Schengen-Assoziierungsabkommen umfassen:
 
-- a. Abkommen vom 26. Oktober 2004<sup>[^133]</sup> zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Union und der Europäischen Gemeinschaft über die Assoziierung dieses Staates bei der Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstands;
-- b. Abkommen vom 26. Oktober 2004<sup>[^134]</sup> in Form eines Briefwechsels zwischen dem Rat der Europäischen Union und der Schweizerischen Eidgenossenschaft über die Ausschüsse, die die Europäische Kommission bei der Ausübung ihrer Durchführungsbefugnisse unterstützen;
-- c. Vereinbarung vom 22. September 2011<sup>[^135]</sup> zwischen der Europäischen Union sowie der Republik Island, dem Fürstentum Liechtenstein, dem Königreich Norwegen und der Schweizerischen Eidgenossenschaft über die Beteiligung dieser Staaten an der Arbeit der Ausschüsse, die die Europäische Kommission bei der Ausübung ihrer Durchführungsbefugnisse in Bezug auf die Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstands unterstützen;
-- d. Übereinkommen vom 17. Dezember 2004<sup>[^136]</sup> zwischen der Schweizerischen Eidgenossenschaft, der Republik Island und dem Königreich Norwegen über die Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstands und über die Kriterien und Verfahren zur Bestimmung des zuständigen Staates für die Prüfung eines in der Schweiz, in Island oder in Norwegen gestellten Asylantrags;
-- e. Abkommen vom 28. April 2005<sup>[^137]</sup> zwischen der Schweizerischen Eidgenossenschaft und dem Königreich Dänemark über die Umsetzung, Anwendung und Entwicklung derjenigen Teile des Schengen-Besitzstands, die auf Bestimmungen des Titels IV des Vertrags zur Gründung der Europäischen Gemeinschaft basieren;
-- f. Protokoll vom 28. Februar 2008<sup>[^138]</sup> zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Union, der Europäischen Gemeinschaft und dem Fürstentum Liechtenstein über den Beitritt des Fürstentums Liechtenstein zu dem Abkommen zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Union und der Europäischen Gemeinschaft über die Assoziierung der Schweizerischen Eidgenossenschaft bei der Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstands.
+- a. Abkommen vom 26. Oktober 2004<sup>[^139]</sup> zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Union und der Europäischen Gemeinschaft über die Assoziierung dieses Staates bei der Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstands;
+- b. Abkommen vom 26. Oktober 2004<sup>[^140]</sup> in Form eines Briefwechsels zwischen dem Rat der Europäischen Union und der Schweizerischen Eidgenossenschaft über die Ausschüsse, die die Europäische Kommission bei der Ausübung ihrer Durchführungsbefugnisse unterstützen;
+- c. Vereinbarung vom 22. September 2011<sup>[^141]</sup> zwischen der Europäischen Union sowie der Republik Island, dem Fürstentum Liechtenstein, dem Königreich Norwegen und der Schweizerischen Eidgenossenschaft über die Beteiligung dieser Staaten an der Arbeit der Ausschüsse, die die Europäische Kommission bei der Ausübung ihrer Durchführungsbefugnisse in Bezug auf die Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstands unterstützen;
+- d. Übereinkommen vom 17. Dezember 2004<sup>[^142]</sup> zwischen der Schweizerischen Eidgenossenschaft, der Republik Island und dem Königreich Norwegen über die Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstands und über die Kriterien und Verfahren zur Bestimmung des zuständigen Staates für die Prüfung eines in der Schweiz, in Island oder in Norwegen gestellten Asylantrags;
+- e. Abkommen vom 28. April 2005<sup>[^143]</sup> zwischen der Schweizerischen Eidgenossenschaft und dem Königreich Dänemark über die Umsetzung, Anwendung und Entwicklung derjenigen Teile des Schengen-Besitzstands, die auf Bestimmungen des Titels IV des Vertrags zur Gründung der Europäischen Gemeinschaft basieren;
+- f. Protokoll vom 28. Februar 2008<sup>[^144]</sup> zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Union, der Europäischen Gemeinschaft und dem Fürstentum Liechtenstein über den Beitritt des Fürstentums Liechtenstein zu dem Abkommen zwischen der Schweizerischen Eidgenossenschaft, der Europäischen Union und der Europäischen Gemeinschaft über die Assoziierung der Schweizerischen Eidgenossenschaft bei der Umsetzung, Anwendung und Entwicklung des Schengen-Besitzstands.
 
 [^1]: Fassung gemäss Ziff. I 3 der V vom 1. Febr. 2017 über die Einführung der Landesverweisung, in Kraft seit 1. März 2017 (AS 2017 563).
 [^2]: Fassung gemäss Ziff. I 3 der V vom 1. Febr. 2017 über die Einführung der Landesverweisung, in Kraft seit 1. März 2017 (AS 2017 563).
@@ -1351,44 +1365,50 @@ Die Schengen-Assoziierungsabkommen umfassen:
 [^95]: SR 341.1
 [^96]: SR 341
 [^97]: SR 341.1
-[^98]: Eingefügt durch Ziff. I der V vom 25. Okt. 2017 (AS 2017 6167). Fassung gemäss Ziff. I der V vom 18. März 2022, in Kraft seit 1. Mai 2022 (AS 2022 202).
-[^99]: Fassung gemäss Ziff. I der V vom 24. Okt. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 5567).
-[^100]: Fassung gemäss Ziff. I der V vom 24. Okt. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 5567).
-[^101]: Fassung gemäss Ziff. I der V vom 25. Okt. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6167).
-[^102]: Aufgehoben durch Ziff. I der V vom 24. Okt. 2007, mit Wirkung seit 1. Jan. 2008 (AS 2007 5567).
-[^103]: Fassung gemäss Ziff. I der V vom 24. Okt. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 5567).
-[^104]: Fassung gemäss Ziff. I 4 der V vom 15. Okt. 2008 über die Anpassung an das BG über die polizeilichen Informationssysteme des Bundes, in Kraft seit 5. Dez. 2008 (AS 2008 4943).
-[^105]: Aufgehoben durch Ziff. I der V vom 19. Febr. 2020, mit Wirkung seit 1. April 2020 (AS 2020 887).
-[^106]: Fassung gemäss Ziff. I der V vom 1. Mai 2024, in Kraft seit 1. Juni 2024 (AS 2024 191).
-[^107]: SR 142.311
-[^108]: Aufgehoben durch Ziff. I der V vom 24. Okt. 2007, mit Wirkung seit 1. Jan. 2008 (AS 2007 5567).
-[^109]: Aufgehoben durch Ziff. I der V vom 1. Mai 2024, mit Wirkung seit 1. Juni 2024 (AS 2024 191).
+[^98]: Eingefügt durch Ziff. I der V vom 20. Mai 2026, in Kraft seit 12. Juni 2026 (AS 2026 263).
+[^99]: SR 142.314
+[^100]: Eingefügt durch Ziff. I der V vom 25. Okt. 2017 (AS 2017 6167). Fassung gemäss Ziff. I der V vom 18. März 2022, in Kraft seit 1. Mai 2022 (AS 2022 202).
+[^101]: Fassung gemäss Ziff. I der V vom 24. Okt. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 5567).
+[^102]: Fassung gemäss Ziff. I der V vom 24. Okt. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 5567).
+[^103]: Fassung gemäss Ziff. I der V vom 25. Okt. 2017, in Kraft seit 1. Jan. 2018 (AS 2017 6167).
+[^104]: Aufgehoben durch Ziff. I der V vom 24. Okt. 2007, mit Wirkung seit 1. Jan. 2008 (AS 2007 5567).
+[^105]: Fassung gemäss Ziff. I der V vom 24. Okt. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 5567).
+[^106]: Fassung gemäss Ziff. I 4 der V vom 15. Okt. 2008 über die Anpassung an das BG über die polizeilichen Informationssysteme des Bundes, in Kraft seit 5. Dez. 2008 (AS 2008 4943).
+[^107]: Aufgehoben durch Ziff. I der V vom 19. Febr. 2020, mit Wirkung seit 1. April 2020 (AS 2020 887).
+[^108]: Fassung gemäss Ziff. I der V vom 1. Mai 2024, in Kraft seit 1. Juni 2024 (AS 2024 191).
+[^109]: SR 142.311
 [^110]: Aufgehoben durch Ziff. I der V vom 24. Okt. 2007, mit Wirkung seit 1. Jan. 2008 (AS 2007 5567).
-[^111]: Fassung gemäss Ziff. I der V vom 24. Okt. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 5567).
-[^112]: Eingefügt durch Ziff. I der V vom 24. Okt. 2007 (AS 2007 5567). Fassung gemäss Anhang 4 Ziff. 2 der V vom 14. Nov. 2012 über die Ausstellung von Reisedokumenten für ausländische Personen, in Kraft seit 1. Dez. 2012 (AS 2012 6049).
-[^113]: Fassung gemäss Ziff. I 3 der V vom 1. Febr. 2017 über die Einführung der Landesverweisung, in Kraft seit 1. März 2017 (AS 2017 563).
-[^114]: Fassung gemäss Ziff. I 3 der V vom 1. Febr. 2017 über die Einführung der Landesverweisung, in Kraft seit 1. März 2017 (AS 2017 563).
-[^115]: Aufgehoben durch Ziff. I der V vom 26. März 2014, mit Wirkung seit 1. Febr. 2014 (AS 2014 865).
-[^116]: Fassung gemäss Ziff. I der V vom 15. Aug. 2018, in Kraft seit 15. Sept. 2018 (AS 2018 3119).
-[^117]: SR 143.5
+[^111]: Aufgehoben durch Ziff. I der V vom 1. Mai 2024, mit Wirkung seit 1. Juni 2024 (AS 2024 191).
+[^112]: Aufgehoben durch Ziff. I der V vom 24. Okt. 2007, mit Wirkung seit 1. Jan. 2008 (AS 2007 5567).
+[^113]: Fassung gemäss Ziff. I der V vom 24. Okt. 2007, in Kraft seit 1. Jan. 2008 (AS 2007 5567).
+[^114]: Eingefügt durch Ziff. I der V vom 24. Okt. 2007 (AS 2007 5567). Fassung gemäss Anhang 4 Ziff. 2 der V vom 14. Nov. 2012 über die Ausstellung von Reisedokumenten für ausländische Personen, in Kraft seit 1. Dez. 2012 (AS 2012 6049).
+[^115]: Fassung gemäss Ziff. I 3 der V vom 1. Febr. 2017 über die Einführung der Landesverweisung, in Kraft seit 1. März 2017 (AS 2017 563).
+[^116]: Fassung gemäss Ziff. I 3 der V vom 1. Febr. 2017 über die Einführung der Landesverweisung, in Kraft seit 1. März 2017 (AS 2017 563).
+[^117]: Aufgehoben durch Ziff. I der V vom 26. März 2014, mit Wirkung seit 1. Febr. 2014 (AS 2014 865).
 [^118]: Fassung gemäss Ziff. I der V vom 15. Aug. 2018, in Kraft seit 15. Sept. 2018 (AS 2018 3119).
-[^119]: Eingefügt durch Ziff. I der V vom 24. Nov. 2010, in Kraft seit 1. Jan. 2011 (AS 2010 5769).
-[^120]: Fassung gemäss Ziff. I der V vom 29. Juni 2022, in Kraft seit 1. Sept. 2022 (AS 2022 458).
-[^121]: Fassung gemäss Ziff. I der V vom 29. Juni 2022, in Kraft seit 1. Sept. 2022 (AS 2022 458).
-[^122]: Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. April 2020 angepasst.
-[^123]: Eingefügt durch Ziff. I der V vom 8. Juni 2018, in Kraft seit 1. März 2019 (AS 2018 2849).
-[^124]: Eingefügt durch Ziff. I der V vom 8. Juni 2018, in Kraft seit 1. März 2019 (AS 2018 2849).
-[^125]: SR 142.312
-[^126]: [AS 1987 1669; 1990 1579; 1991 1165; 1995 5041]
-[^127]: Eingefügt durch Ziff. I 2 der V vom 8. Nov. 2006 über die Änd. von V im Zusammenhang mit der teilweisen Inkraftsetzung der Änd. vom 16. Dez. 2005 des AsylG sowie des KVG und des BG über die AHV, in Kraft seit 1. Jan. 2007 (AS 2006 4739).
-[^128]: AS 2004 1649
-[^129]: [BS 1 121; AS 1949 221; 1987 1665; 1988 332; 1990 1587 Art. 3 Abs. 2; 1991 362 Ziff. II 11, 1034 Ziff. III; 1995 146; 1999 1111, 2262 Anhang Ziff. 1; 2000 1891 Ziff. IV 2; 2002 685 Ziff. I 1, 701 Ziff. I 1, 3988 Anhang Ziff. 3; 2003 4557 Anhang Ziff. II 2; 2004 1633 Ziff. I 1, 4655 Ziff. I 1; 2005 5685 Anhang Ziff. 2; 2006 979 Art. 2 Ziff. 1, 1931 Art. 18 Ziff. 1, 2197 Anhang Ziff. 3, 3459 Anhang Ziff. 1, 4745 Anhang Ziff. 1; 2007 359 Anhang Ziff. 1. AS 2007 5437 Anhang Ziff. I]. Siehe heute: das Ausländer- und Integrationsgesetz vom 16. Dez. 2005 (SR 142.20).
-[^130]: AS 2006 927
-[^131]: AS 2004 1649
-[^132]: SR 142.312
-[^133]: SR 0.362.31
-[^134]: SR 0.362.1
-[^135]: SR 0.362.11
-[^136]: SR 0.362.32
-[^137]: SR 0.362.33
-[^138]: SR 0.362.311
+[^119]: SR 143.5
+[^120]: Fassung gemäss Ziff. I der V vom 15. Aug. 2018, in Kraft seit 15. Sept. 2018 (AS 2018 3119).
+[^121]: Eingefügt durch Ziff. I der V vom 24. Nov. 2010, in Kraft seit 1. Jan. 2011 (AS 2010 5769).
+[^122]: Fassung gemäss Ziff. I der V vom 29. Juni 2022, in Kraft seit 1. Sept. 2022 (AS 2022 458).
+[^123]: Fassung gemäss Ziff. I der V vom 29. Juni 2022, in Kraft seit 1. Sept. 2022 (AS 2022 458).
+[^124]: Der Verweis wurde in Anwendung von Art. 12 Abs. 2 des Publikationsgesetzes vom 18. Juni 2004 (SR 170.512) auf den 1. April 2020 angepasst.
+[^125]: Fassung gemäss Ziff. I der V vom 6. Mai 2026, in Kraft seit 12. Juni 2026 (AS 2026 241).
+[^126]: Eingefügt durch Ziff. I der V vom 8. Juni 2018, in Kraft seit 1. März 2019 (AS 2018 2849).
+[^127]: Fassung gemäss Ziff. I der V vom 6. Mai 2026, in Kraft seit 12. Juni 2026 (AS 2026 241).
+[^128]: Eingefügt durch Ziff. I der V vom 8. Juni 2018, in Kraft seit 1. März 2019 (AS 2018 2849).
+[^129]: SR 142.312
+[^130]: Eingefügt durch Ziff. I der V vom 6. Mai 2026, in Kraft seit 12. Juni 2026 (AS 2026 241).
+[^131]: Verordnung (EU) 2016/399 des Europäischen Parlaments und des Rates vom 9. März 2016 über einen Gemeinschaftskodex für das Überschreiten der Grenze durch Personen (Schengener Grenzkodex), ABl. L 77 vom 23.3.2016, S. 1; zuletzt geändert durch Verordnung (EU) 2024/1717, ABl. L, 2024/1717, 20.6.2024.
+[^132]: [AS 1987 1669; 1990 1579; 1991 1165; 1995 5041]
+[^133]: Eingefügt durch Ziff. I 2 der V vom 8. Nov. 2006 über die Änd. von V im Zusammenhang mit der teilweisen Inkraftsetzung der Änd. vom 16. Dez. 2005 des AsylG sowie des KVG und des BG über die AHV, in Kraft seit 1. Jan. 2007 (AS 2006 4739).
+[^134]: AS 2004 1649
+[^135]: [BS 1 121; AS 1949 221; 1987 1665; 1988 332; 1990 1587 Art. 3 Abs. 2; 1991 362 Ziff. II 11, 1034 Ziff. III; 1995 146; 1999 1111, 2262 Anhang Ziff. 1; 2000 1891 Ziff. IV 2; 2002 685 Ziff. I 1, 701 Ziff. I 1, 3988 Anhang Ziff. 3; 2003 4557 Anhang Ziff. II 2; 2004 1633 Ziff. I 1, 4655 Ziff. I 1; 2005 5685 Anhang Ziff. 2; 2006 979 Art. 2 Ziff. 1, 1931 Art. 18 Ziff. 1, 2197 Anhang Ziff. 3, 3459 Anhang Ziff. 1, 4745 Anhang Ziff. 1; 2007 359 Anhang Ziff. 1. AS 2007 5437 Anhang Ziff. I]. Siehe heute: das Ausländer- und Integrationsgesetz vom 16. Dez. 2005 (SR 142.20).
+[^136]: AS 2006 927
+[^137]: AS 2004 1649
+[^138]: SR 142.312
+[^139]: SR 0.362.31
+[^140]: SR 0.362.1
+[^141]: SR 0.362.11
+[^142]: SR 0.362.32
+[^143]: SR 0.362.33
+[^144]: SR 0.362.311
