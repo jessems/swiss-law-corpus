@@ -1,0 +1,385 @@
+---
+jurisdiction: "CH"
+eli: "https://fedlex.data.admin.ch/eli/cc/2026/222"
+title: "Verordnung vom 6. Mai 2026 über die Interoperabilität zwischen den Schengen/Dublin-Informationssystemen (IOSDV)"
+short: "IOSDV"
+lang: "de"
+version: "2026-06-12"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2026/222/20260612/de/xml/fedlex-data-admin-ch-eli-cc-2026-222-20260612-de-xml.xml"
+format: "akn"
+---
+
+361.5
+
+Verordnung <br>über die Interoperabilität zwischen <br>den Schengen/Dublin-Informationssystemen
+
+(IOSDV)
+
+vom 6. Mai 2026 (Stand am 12. Juni 2026)
+
+Der Schweizerische Bundesrat,
+
+gestützt auf das Ausländer- und Integrationsgesetz vom 16. Dezember 2005[^1] (AIG) sowie auf Artikel 19 des Bundesgesetzes vom 13. Juni 2008[^2] über die polizeilichen Informationssysteme des Bundes (BPI),
+
+verordnet:
+
+# 1. Abschnitt: Gegenstand und Begriffe
+
+###### Art. 1 Gegenstand
+
+Diese Verordnung regelt zur Umsetzung der Interoperabilität im Sinne der Verordnung (EU) 2019/817[^3] und der Verordnung (EU) 2019/818[^4]:
+
+- a. die Abfrageberechtigungen im Europäischen Suchportal (ESP);
+- b. die Aktualisierung der Daten des gemeinsamen Dienstes für den Abgleich biometrischer Daten (sBMS);
+- c.
+  das Recht der Behörden, den gemeinsamen Speicher für Identitätsdaten (CIR) abzufragen zwecks:
+  - 1. Identifikation,
+  - 2. Aufdeckung von Mehrfachidentitäten,
+  - 3. Verhütung, Aufdeckung oder Ermittlung terroristischer oder sonstiger schwerer Straftaten;
+- d. die Verantwortung für die Datenbearbeitung im CIR und im sBMS;
+- e. die Rechte der betroffenen Personen.
+
+###### Art. 2 Begriffe
+
+In dieser Verordnung bedeuten:
+
+- a. *terroristische Straftaten*: Straftaten nach Anhang 3 Ziffer 22 des Schengen-Informationsaustauschgesetzes vom 21. März 2025[^5] (SIAG);
+- b. *sonstige schwere Straftaten*: Straftaten nach Anhang 3 Ziffern 1–21 und 23–32 SIAG.
+
+# 2. Abschnitt: Gemeinsamer Dienst für den Abgleich biometrischer Daten (sBMS)
+
+###### Art. 3 Verantwortung für die Datenbearbeitung im sBMS
+
+Für die Bearbeitung von Daten im sBMS gemäss Artikel 40 Absatz 1 der Verordnung (EU) 2019/817[^6] und Artikel 40 Absatz 1 der Verordnung (EU) 2019/818[^7] verantwortlich ist:
+
+- a. bei Daten, die aus dem Einreise- und Ausreisesystem (EES), dem zentralen Visa-Informationssystem (C-VIS) und dem Informationssystem Eurodac stammen: das Staatssekretariat für Migration (SEM);
+- b. bei Daten, die aus dem Schengener Informationssystem (N-SIS) stammen: das Bundesamt für Polizei (fedpol).
+
+###### Art. 4 Biometrische Merkmalsdaten des sBMS (Art. 110 AIG und 16a BPI)
+
+<sup>1</sup> Die biometrischen Merkmalsdaten des sBMS werden aus den Fingerabdrücken und den Gesichtsbildern generiert, die aus dem SIS, dem EES, dem C-VIS und Eurodac stammen.
+
+<sup>2</sup> Die biometrischen Merkmalsdaten werden logisch voneinander getrennt nach den Informationssystemen gespeichert, aus denen die ursprünglichen biometrischen Daten stammen.
+
+###### Art. 5 Abgleich mit Daten aus dem CIR und dem SIS
+
+Der sBMS nimmt einen automatisierten Abgleich mit den im CIR und im SIS gespeicherten biometrischen Daten vor, wenn im EES, im C-VIS, in Eurodac oder im SIS neue Datensätze angelegt oder aktualisiert werden.
+
+###### Art. 6 Datenspeicherung im sBMS
+
+Die biometrischen Merkmalsdaten und die dazugehörigen Verweise im sBMS werden nur so lange gespeichert, wie die entsprechenden biometrischen Daten im SIS und im CIR gespeichert sind. Die Löschung der biometrischen Daten im SIS oder CIR führt zur automatischen Löschung der Daten im sBMS.
+
+###### Art. 7 Protokollierung von Abfragen mittels sBMS
+
+Das SEM protokolliert jede Abfrage von Daten mittels sBMS. Das Protokoll muss folgende Informationen enthalten:
+
+- a. die abfragende Person;
+- b. die abfragende Behörde;
+- c. der Zweck der Abfrage;
+- d. die abgefragten Schengen/Dublin-Informationssysteme;
+- e. das Datum und die Uhrzeit der Abfrage;
+- f. die Art der für die Abfrage verwendeten biometrischen Daten;
+- g. die Abfrageergebnisse.
+
+# 3. Abschnitt: Gemeinsamer Speicher für Identitätsdaten (CIR)
+
+###### Art. 8 Verantwortung für die Datenbearbeitung im CIR
+
+Das SEM ist für die Bearbeitung von Daten im CIR gemäss Artikel 40 Absatz 2 der Verordnung (EU) 2019/817[^8] und Artikel 40 Absatz 2 der Verordnung (EU) 2019/818[^9] verantwortlich.
+
+###### Art. 9 Daten des CIR (Art. 110a AIG)
+
+<sup>1</sup> Die Identitätsdaten, die Daten zu den Reisedokumenten und die biometrischen Daten von Drittstaatsangehörigen werden im CIR logisch voneinander getrennt nach den Informationssystemen gespeichert, aus denen sie stammen.
+
+<sup>2</sup> Die Erfassung, Änderung oder Löschung von Daten im EES, im Europäischen Reiseinformations- und -genehmigungssystems (ETIAS), im C-VIS oder in Eurodac führt zur automatischen Erfassung, Änderung oder Löschung der Daten im CIR.
+
+<sup>3</sup> Der Anhang führt den Katalog der Daten im CIR nach Artikel 18 der Verordnung (EU) 2019/817[^10] und Artikel 18 der Verordnung (EU) 2019/ 818[^11] sowie die Abfrageberechtigungen der Behörden nach den Artikeln 10–12 auf.
+
+###### Art. 10 Abfrage des CIR zwecks Identifikation (Art. 110b AIG)
+
+<sup>1</sup>
+
+Folgende Organisationseinheiten der Bundesbehörden nach Artikel 110*b* Absatz 3 AIG können zur Identifikation von Personen den CIR abfragen:
+
+- a.
+  bei fedpol:
+  - 1. die Bundeskriminalpolizei,
+  - 2. der Bundessicherheitsdienst,
+  - 3. die Dienststellen, die für die Bearbeitung von biometrischen erkennungsdienstlichen Daten zuständig sind;
+- b. das Bundesamt für Zoll und Grenzsicherheit (BAZG) im Rahmen seiner zollrechtlichen und nicht zollrechtlichen Aufgaben zum Schutz der Bevölkerung und zur Wahrung der inneren Sicherheit.
+
+<sup>2</sup> Zur Identifikation können zudem die Polizeibehörden der Kantone und Gemeinden die im CIR gespeicherten Daten abfragen.
+
+<sup>3</sup> Die Abfrage im CIR zwecks Identifikation erfolgt anhand der bei einer Identitätskontrolle direkt vor Ort erhobenen biometrischen Daten der Person, sofern das Verfahren im Beisein dieser Person eingeleitet wurde. Können die biometrischen Daten der betreffenden Person nicht verwendet werden oder ist die Abfrage anhand dieser Daten nicht erfolgreich, so erfolgt die Abfrage anhand von Identitätsdaten in Verbindung mit Daten zu den Reisedokumenten oder anhand der von der betreffenden Person bereitgestellten Identitätsdaten.
+
+<sup>4</sup>
+
+Im Fall von Naturkatastrophen, bei Unfallereignissen oder Terroranschlägen können die Behörden nach den Absätzen 1 und 2 Abfragen im CIR mit den biometrischen Daten der betroffenen Person ausschliesslich zu den folgenden Zwecken vornehmen:
+
+- a. zur Identifikation unbekannter Personen, die sich nicht ausweisen können;
+- b. zur Identifikation nicht identifizierter menschlicher Überreste.
+
+<sup>5</sup> Die Voraussetzungen und Verfahren für die Identifizierung nach Artikel 20 Absätze 2 und 4 der Verordnung (EU) 2019/817[^12] und Artikel 20 Absätze 2 und 4 der Verordnung (EU) 2019/ 818[^13] richten sich nach den nationalen Rechtsgrundlagen, die für die jeweiligen Behörden nach den Absätzen 1 und 2 dieses Artikels gelten.
+
+###### Art. 11 Abfrage des CIR zwecks Identifikation im Rahmen der Überprüfung (Art. 110b<sup>bis</sup> AIG)
+
+<sup>1</sup>
+
+Folgende Organisationseinheiten der Bundesbehörden nach Artikel 110*b*<sup>bis</sup> Absatz 2 AIG können zur Identifikation von Personen im Rahmen der Überprüfung den CIR abfragen:
+
+- a.
+  beim SEM in den Zentren des Bundes:
+  - 1. der Direktionsbereich Bundesasylzentren,
+  - 2. die Abteilung Identifikation und Sicherheitsprüfung des Direktionsbereichs Zuwanderung und Integration;
+- b. das Grenzwachtkorps.
+
+<sup>2</sup> Zur Identifikation im Rahmen der Überprüfung können zudem die für die Überprüfung zuständigen kantonalen und kommunalen Behörden nach Artikel 110*b*<sup>bis</sup> Absatz 2 Buchstaben a–c AIG die im CIR gespeicherten Daten abfragen.
+
+<sup>3</sup> Können die biometrischen Daten der betreffenden Person nicht verwendet werden, ist die Abfrage anhand dieser Daten nicht erfolgreich oder ergibt die Abfrage keine Treffer, so erfolgt die Abfrage anhand von Identitätsdaten in Verbindung mit Daten zu den Reisedokumenten oder anhand der von der betreffenden Person bereitgestellten Identitätsdaten.
+
+###### Art. 12 Abfrage des CIR zwecks Verhütung, Aufdeckung oder Ermittlung terroristischer oder sonstiger schwerer Straftaten (Art. 110d Abs. 2 AIG)
+
+<sup>1</sup>
+
+Sind die Voraussetzungen nach Artikel 22 Absatz 1 der Verordnung (EU) 2019/817[^14] und Artikel 22 Absatz 1 der Verordnung (EU) 2019/818[^15] erfüllt, so können folgende Organisationseinheiten der Bundesbehörden nach Artikel 110*d* Absatz 2 AIG zur Verhütung, Aufdeckung oder Ermittlung terroristischer oder sonstiger schwerer Straftaten die im CIR gespeicherten Verweise abfragen:
+
+- a.
+  bei fedpol:
+  - 1. die Bundeskriminalpolizei,
+  - 2. die Dienststellen, die für die Bearbeitung von biometrischen erkennungsdienstlichen Daten zuständig sind;
+- b. beim Nachrichtendienst des Bundes (NDB): die nachrichtendienstlich operativ tätigen Abteilungen;
+- c. bei der Bundesanwaltschaft: die verfahrensführenden Abteilungen;
+- d. beim BAZG: die für die Strafverfolgung eingesetzten Mitarbeiterinnen und Mitarbeiter.
+
+<sup>2</sup> Zu den Zwecken nach Absatz 1 können die kantonalen Polizei- und Strafverfolgungsbehörden und die Polizeibehörden der Städte Zürich, Winterthur, Lausanne, Chiasso und Lugano die im CIR gespeicherten Verweise abfragen.
+
+###### Art. 13 Antrag auf vollständigen Datenzugang zwecks Verhütung, Aufdeckung oder Ermittlung terroristischer oder sonstiger schwerer Straftaten (Art. 110d Abs. 3 und 4 AIG)
+
+<sup>1</sup> Führt eine Abfrage im CIR zwecks Verhütung, Aufdeckung oder Ermittlung terroristischer oder sonstiger schwerer Straftaten zu einem Treffer im EES, im ETIAS, im C-VIS oder in Eurodac, so wird der Verweis auf das entsprechende Informationssystem angezeigt. Diese Information darf ausschliesslich für die Zwecke der Übermittlung eines Gesuchs um vollständigen Zugang nach Absatz 2 verwendet werden.
+
+<sup>2</sup> Die abfragende Behörde stellt anschliessend bei der Einsatz- und Alarmzentrale von fedpol (EAZ fedpol) ein begründetes Gesuch um vollständigen Zugang zu den Daten von mindestens einem der Informationssysteme, das einen Treffer ergeben hat.
+
+<sup>3</sup> Wird ausnahmsweise kein Zugang verlangt, so begründet die abfragende Behörde dies schriftlich im Informationssystem, das sie für die Bearbeitung von Daten einsetzt.
+
+###### Art. 14 Gewährung des vollständigen Datenzugangs
+
+<sup>1</sup> Die EAZ fedpol überprüft bei einem Antrag, ob im konkreten Einzelfall nachvollziehbare Gründe vorliegen, dass die Abfrage der Schengen/Dublin-Informationssysteme zur Verhinderung, Aufdeckung oder Untersuchung terroristischer oder sonstiger schwerer Straftaten beitragen kann.
+
+<sup>2</sup>
+
+Die Voraussetzungen für den vollständigen Zugang zu den Daten der zugrundeliegenden Informationssysteme richten sich nach:
+
+- a. den Artikeln 11 und 12 der Verordnung vom 10. November 2021[^16] über das Einreise- und Ausreisesystem (EESV);
+- b. den Artikeln 19 und 20 der Visa-Informationssystem-Verordnung vom 18. Dezember 2013[^17] (VISV).
+
+<sup>3</sup> Sind die Voraussetzungen erfüllt, stellt die EAZ fedpol der antragstellenden Behörde die Daten zur Verfügung.
+
+###### Art. 15 Datenspeicherung im CIR
+
+Die Daten im CIR werden nur so lange gespeichert, wie die entsprechenden Daten im EES, im ETIAS, im C-VIS oder in Eurodac gespeichert sind. Die Löschung der Daten im EES, im ETIAS, im C-VIS oder in Eurodac führt zur automatischen Löschung der Daten im CIR.
+
+###### Art. 16 Protokollierung von Abfragen im CIR
+
+Das SEM protokolliert jede Abfrage von Daten im CIR. Das Protokoll muss folgende Informationen enthalten:
+
+- a. die abfragende Person und deren eindeutige Benutzernummer;
+- b. die abfragende Behörde;
+- c. der Zweck der Abfrage;
+- d. die abgefragten Schengen/Dublin-Informationssysteme;
+- e. das Datum und die Uhrzeit der Abfrage;
+- f. bei Abfragen nach Artikel 20 der Verordnung (EU) 2019/817[^18] und Artikel 20 der Verordnung (EU) 2019/818[^19]: die Art der für die Abfrage verwendeten Daten;
+- g. bei Abfragen nach Artikel 22 der Verordnung (EU) 2019/817 und Artikel 22 der Verordnung (EU) 2019/818: die für die Abfrage verwendeten Daten;
+- h. die Abfrageergebnisse;
+- i. das nationale Aktenzeichen und das nationale polizeiliche Informationssystem, in dem das Aktenzeichen verwendet wird.
+
+# 4. Abschnitt: Europäisches Suchportal (ESP)
+
+###### Art. 17 Datenabfrage über das ESP (Art. 110e AIG und Art. 16b BPI)
+
+<sup>1</sup>
+
+Die Rechte der Behörden zur Abfrage über das ESP richten sich nach:
+
+- a. Artikel 10 EESV[^20];
+- b. Artikel 11 VISV[^21];
+- c. Artikel 7 der N-SIS-Verordnung vom 8. März 2013[^22].
+
+<sup>2</sup> Die Nutzung des ESP richtet sich nach den Artikeln 7 und 9 der Verordnung (EU) 2019/817[^23] und den Artikeln 7 und 9 der Verordnung (EU) 2019/818[^24].
+
+###### Art. 18 Antwort des ESP
+
+<sup>1</sup>
+
+Die Antwort des ESP enthält bei einem Treffer folgende Angaben:
+
+- a. den Hinweis, dass Daten gefunden wurden;
+- b. sofern keine Abfrage nach Artikel 10 oder 11 erfolgt, einen Verweis auf das Schengen/Dublin-Informationssystem oder die Komponenten, welches oder welche die entsprechenden Daten enthalten; und
+- c. sofern keine Abfrage nach Artikel 12 erfolgt, die Daten, die im entsprechenden Informationssystem enthalten sind.
+
+<sup>2</sup> Werden keine Daten gefunden oder tritt ein Fehler auf, so enthält die Antwort des ESP einen entsprechenden Hinweis.
+
+###### Art. 19 Protokollierung von Abfragen über das ESP
+
+<sup>1</sup>
+
+Das SEM protokolliert jede Abfrage von Daten über das ESP. Das Protokoll muss folgende Informationen enthalten:
+
+- a. die abfragende Person;
+- b. die abfragende Behörde;
+- c. der Zweck der Abfrage;
+- d. die abgefragten Schengen/Dublin-Informationssysteme;
+- e. das Datum und die Uhrzeit der Abfrage;
+- f. die Abfrageergebnisse.
+
+<sup>2</sup> Die Verwendung, der Schutz und die Löschung der Protokolle richten sich nach Artikel 10 Absatz 3 der Verordnung (EU) 2019/817[^25] und Artikel 10 Absatz 3 der Verordnung (EU) 2019/ 818[^26].
+
+# 5. Abschnitt: Rechte der betroffenen Personen
+
+###### Art. 20 Informationspflicht
+
+Die Behörde, die Daten erfasst, die im CIR gespeichert werden, stellt den betroffenen Personen die Informationen nach Artikel 47 Absatz 1 der Verordnung (EU) 2019/817[^27] und Artikel 47 Absatz 1 der Verordnung (EU) 2019/818[^28] zum Zeitpunkt der Datenerfassung zur Verfügung.
+
+###### Art. 21 Recht auf Auskunft, Berichtigung und Löschung von Daten in den Schengen/Dublin-Informationssystemen und im CIR
+
+<sup>1</sup>
+
+Das Recht der in den Schengen/Dublin-Informationssystemen aufgeführten Personen auf Auskunft, Berichtigung oder Löschung von Daten richtet sich:
+
+- a. bei Einträgen aus dem N-SIS: nach den Artikeln 50 und 51 der N‑SIS-Verordnung vom 8. März 2013[^29];
+- b. bei Einträgen aus dem C-VIS: nach Artikel 31 VISV[^30];
+- c. bei Einträgen aus dem EES: nach den Artikeln 18 und 19 EESV[^31];
+- d. bei Einträgen aus Eurodac: nach Artikel 11*a* der Asylverordnung 3 vom 11. August 1999[^32]*.*
+
+<sup>2</sup> Gesuche um Auskunft, Berichtigung oder Löschung von Daten im CIR sind schriftlich an das SEM zu richten.
+
+<sup>3</sup> Das SEM bearbeitet die Gesuche nach Rücksprache mit der Behörde, welche die Daten eingetragen hat oder eintragen lassen hat.
+
+# 6. Abschnitt: Inkrafttreten
+
+###### Art. 22
+
+Diese Verordnung tritt am 12. Juni 2026 in Kraft.
+
+Anhang
+
+(Art. 9 Abs. 3)
+
+# Datenkatalog und Abfrageberechtigungen im CIR
+
+## Zeichenerklärung
+
+Zugangsberechtigung:
+
+- A Online-Abfrage
+
+## Datenkatalog CIR
+
+| Abfrage des CIR zwecks Identifikation |  |  |  |  |  |
+|---|---|---|---|---|---|
+|  | fedpol | BAZG im Rahmen seiner <br>zollrechtlichen und nicht <br>zollrechtlichen Aufgaben <br>zum Schutz der Bevölkerung <br>und zur Wahrung der inneren <br>Sicherheit | Polizeibehörden <br>der Kantone und Gemeinden |  |  |
+|  | Bundeskriminalpolizei | Bundessicherheitsdienst | Dienststellen, die für die <br>Bearbeitung von biometrischen <br>erkennungsdienstlichen Daten <br>zuständig sind |  |  |
+| 1. Personalien |  |  |  |  |  |
+| Nachnamen | A | A | A | A | A |
+| Nachnamen <br>bei der Geburt | A | A | A | A | A |
+| Vornamen | A | A | A | A | A |
+| Sonstige Namen <br>(u. a. Aliasnamen, Künstlernamen) | A | A | A | A | A |
+| Geburtsdatum | A | A | A | A | A |
+| Geburtsort | A | A | A | A | A |
+| Geburtsland | A | A | A | A | A |
+| Geschlecht | A | A | A | A | A |
+| Vornamen der Eltern <br>der Antragstellerin oder des Antragstellers | A | A | A | A | A |
+| 2. Daten zum Reisedokument |  |  |  |  |  |
+| Art und Nummer <br>des Reisedokuments | A | A | A | A | A |
+| Ausstellende Behörde | A | A | A | A | A |
+| Code des ausstellenden Staates des Reisedokuments | A | A | A | A | A |
+| Datum der Ausstellung des Reisedokuments | A | A | A | A | A |
+| Datum des Ablaufs <br>der Gültigkeitsdauer <br>des Reisedokuments | A | A | A | A | A |
+| Derzeitige <br>Staatsangehörigkeiten | A | A | A | A | A |
+| Staatsangehörigkeiten <br>zum Zeitpunkt <br>der Geburt | A | A | A | A | A |
+| 3. Biometrischen Daten |  |  |  |  |  |
+| Gesichtsbild | A | A | A | A | A |
+| Fingerabdrücke | A | A | A | A | A |
+
+| Abfrage des CIR zwecks Identifikation im Rahmen der Überprüfung |  |  |  |  |
+|---|---|---|---|---|
+|  | SEM in den Zentren des Bundes | Grenzwachtkorps | für die Überprüfung zuständige kantonale und kommunale Behörden nach Art. 110*b*<sup>bis</sup> Abs. 2 Bst. a–c AIG |  |
+|  | Direktionsbereich Bundesasylzentren | Abteilung Identifikation und Sicherheitsprüfung des Direktionsbereichs Zuwanderung und Integration |  |  |
+| 1. Personalien |  |  |  |  |
+| Nachnamen | A | A | A | A |
+| Nachnamen <br>bei der Geburt | A | A | A | A |
+| Vornamen | A | A | A | A |
+| Sonstige Namen (u. a. Aliasnamen, Künstlernamen) | A | A | A | A |
+| Geburtsdatum | A | A | A | A |
+| Geburtsort | A | A | A | A |
+| Geburtsland | A | A | A | A |
+| Geschlecht | A | A | A | A |
+| Vornamen der Eltern der Antragstellerin oder des Antragstellers | A | A | A | A |
+| 2. Daten zum Reisedokument |  |  |  |  |
+| Art und Nummer <br>des Reisedokuments | A | A | A | A |
+| Ausstellende <br>Behörde | A | A | A | A |
+| Code des ausstellenden Staates <br>des Reisedokuments | A | A | A | A |
+| Datum <br>der Ausstellung <br>des Reisedokuments | A | A | A | A |
+| Datum des Ablaufs der Gültigkeitsdauer des Reisedokuments | A | A | A | A |
+| Derzeitige Staatsangehörigkeiten | A | A | A | A |
+| Staatsangehörigkeiten zum Zeitpunkt der Geburt | A | A | A | A |
+| 3. Biometrischen Daten |  |  |  |  |
+| Gesichtsbild | A | A | A | A |
+| Fingerabdrücke | A | A | A | A |
+
+|  | fedpol | Die beim NDB <br>nachrichtendienstlich operativ <br>tätigen Abteilungen | Bundesanwaltschaft | Die beim BAZG <br>für die Strafverfolgung eingesetzten <br>Mitarbeiterinnen <br>und Mitarbeiter <br>zum Schutz der <br>Bevölkerung und <br>zur Wahrung der <br>inneren Sicherheit | kantonale Polizei- <br>und Strafverfolgungsbehörden | Polizeibehörden <br>der Städte Zürich, <br>Winterthur, <br>Lausanne, Chiasso <br>und Lugano |  |  |
+|---|---|---|---|---|---|---|---|---|
+|  | Bundeskriminalpolizei | Dienststellen, die <br>für die Bearbeitung <br>von biometrischen <br>erkennungsdienstlichen Daten <br>zuständig sind | Einsatz- und <br>Alarmzentrale |  | verfahrensführende <br>Abteilungen |  |  |  |
+| 1. Personalien |  |  |  |  |  |  |  |  |
+| Nachnamen | A | A | A | A | A | A | A | A |
+| Nachnamen <br>bei der Geburt | A | A | A | A | A | A | A | A |
+| Vornamen | A | A | A | A | A | A | A | A |
+| Sonstige <br>Namen <br>(u. a. Aliasnamen, Künstlernamen) | A | A | A | A | A | A | A | A |
+| Geburtsdatum | A | A | A | A | A | A | A | A |
+| Geburtsort | A | A | A | A | A | A | A | A |
+| Geburtsland | A | A | A | A | A | A | A | A |
+| Geschlecht | A | A | A | A | A | A | A | A |
+| Vornamen der <br>Eltern der Antragstellerin oder <br>des Antragstellers | A | A | A | A | A | A | A | A |
+| 2. Daten zum Reisedokument |  |  |  |  |  |  |  |  |
+| Art und Nummer des Reisedokuments | A | A | A | A | A | A | A | A |
+| Ausstellende Behörde | A | A | A | A | A | A | A | A |
+| Code des ausstellenden Staates des Reisedokuments | A | A | A | A | A | A | A | A |
+| Datum der Ausstellung des Reisedokuments | A | A | A | A | A | A | A | A |
+| Datum des Ablaufs der Gültigkeitsdauer des Reisedokuments | A | A | A | A | A | A | A | A |
+| Derzeitige Staatsangehörigkeiten | A | A | A | A | A | A | A | A |
+| Staatsangehörigkeiten zum Zeitpunkt der Geburt | A | A | A | A | A | A | A | A |
+| 3. Biometrischen Daten |  |  |  |  |  |  |  |  |
+| Gesichtsbild | A | A | A | A | A | A | A | A |
+| Fingerabdrücke | A | A | A | A | A | A | A | A |
+
+[^1]: SR 142.20
+[^2]: SR 361
+[^3]: Verordnung (EU) 2019/817 des Europäischen Parlaments und des Rates vom 20. Mai 2019 zur Errichtung eines Rahmens für die Interoperabilität zwischen EU‑Informationssystemen in den Bereichen Grenzen und Visa und zur Änderung der Verordnungen (EG) Nr. 767/2008, (EU) 2016/399, (EU) 2017/2226, (EU) 2018/1240, (EU) 2018/1726 und (EU) 2018/1861 des Europäischen Parlaments und des Rates, der Entscheidung 2004/512/EG des Rates und des Beschlusses 2008/633/JI des Rates, ABl. L 135 vom 22.5.2019, S. 27; zuletzt geändert durch Verordnung (EU) 2024/1356, ABl. L, 2024/1356, 22.5.2024.
+[^4]: Verordnung (EU) 2019/818 des Europäischen Parlaments und des Rates vom 20. Mai 2019 zur Errichtung eines Rahmens für die Interoperabilität zwischen EU‑Informationssystemen (polizeiliche und justizielle Zusammenarbeit, Asyl und Migration) und zur Änderung der Verordnungen (EU) 2018/1726, (EU) 2018/1862 und (EU) 2019/816, ABl. L 135 vom 22.5.2019, S. 85; zuletzt geändert durch Verordnung (EU) 2024/1358, ABl. L, 2024/1358, 22.5.2024.
+[^5]: SR 362.2
+[^6]: Siehe Fussnote zu Art. 1.
+[^7]: Siehe Fussnote zu Art. 1.
+[^8]: Siehe Fussnote zu Art. 1.
+[^9]: Siehe Fussnote zu Art. 1.
+[^10]: Siehe Fussnote zu Art. 1.
+[^11]: Siehe Fussnote zu Art. 1.
+[^12]: Siehe Fussnote zu Art. 1.
+[^13]: Siehe Fussnote zu Art. 1.
+[^14]: Siehe Fussnote zu Art. 1.
+[^15]: Siehe Fussnote zu Art. 1.
+[^16]: SR 142.206
+[^17]: SR 142.512
+[^18]: Siehe Fussnote zu Art. 1.
+[^19]: Siehe Fussnote zu Art. 1.
+[^20]: SR 142.206
+[^21]: SR 142.512
+[^22]: SR 362.0
+[^23]: Siehe Fussnote zu Art. 1.
+[^24]: Siehe Fussnote zu Art. 1.
+[^25]: Siehe Fussnote zu Art. 1.
+[^26]: Siehe Fussnote zu Art. 1.
+[^27]: Siehe Fussnote zu Art. 1.
+[^28]: Siehe Fussnote zu Art. 1.
+[^29]: SR 362.0
+[^30]: SR 142.512
+[^31]: SR 142.206
+[^32]: SR 142.314
