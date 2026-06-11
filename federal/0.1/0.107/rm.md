@@ -4,12 +4,14 @@ sr: "0.107"
 eli: "https://fedlex.data.admin.ch/eli/cc/1998/2055_2055_2055"
 title: "Convenziun dals 20 da november 1989 davart ils dretgs da l'uffant"
 lang: "rm"
-version: "2026-05-07"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/2055_2055_2055/20260507/rm/xml/fedlex-data-admin-ch-eli-cc-1998-2055_2055_2055-20260507-rm-xml-4.xml"
+version: "2026-06-12"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/2055_2055_2055/20260612/rm/xml/fedlex-data-admin-ch-eli-cc-1998-2055_2055_2055-20260612-rm-xml.xml"
 format: "akn"
 ---
 
 0.107
+
+<sup></sup>AS **1998** 2055; BBl **1994** V 1
 
 Rumantsch è ina lingua naziunala, ma ina lingua parzialmain uffiziala da la Confederaziun, numnadamain en la correspundenza cun persunas da lingua rumantscha. La translaziun d’in decret federal serva a l’infurmaziun, n’ha dentant nagina validitad legala.
 
@@ -19,7 +21,7 @@ Convenziun<br>davart ils dretgs da l’uffant
 
 Concludida a New York ils 20 da november 1989<br>Approvada da l’Assamblea federala ils 13 da december 1996[^1]<br>Document da ratificaziun deposità da la Svizra ils 24 da favrer 1997<br>Entrada en vigur per la Svizra ils 26 da mars 1997
 
-(Versiun dals 7 da matg 2026)
+(Versiun dals 12 da zercladur 2026)
 
 *Preambel*
 
@@ -499,9 +501,9 @@ Concludida a New York ils 20 da november 1989.
 
 (I suondan las suttascripziuns)
 
-Champ d’applicaziun ils 7 da matg 2026
+Champ d’applicaziun da la Convenziun ils 7 da matg 2026
 
-| Stadis participants | Ratificaziun Participaziun (P) Decleraziun da successiun (S) |  | Entrada en vigur |  |
+| Stadis participants | Ratificaziun <br>Participaziun (P)<br>Decleraziun da successiun (S) |  | Entrada en vigur |  |
 |---|---|---|---|---|
 | Afganistan* | 28 da mars | 1994 | 27 d’avrigl | 1994 |
 | Africa dal Sid | 16 da zercladur | 1995 | 16 da fanadur | 1995 |
@@ -699,7 +701,7 @@ Champ d’applicaziun ils 7 da matg 2026
 | Svezia** | 29 da zercladur | 1990 | 2 da settember | 1990 |
 | Svizra* ** | 24 da favrer | 1997 | 26 da mars | 1997 |
 | Tadschikistan | 26 d’october | 1993 P | 25 da november | 1993 |
-| Tailanda | 27 da mars | 1992 P | 26 d’avrigl | 1992 |
+| Tailanda* | 27 da mars | 1992 P | 26 d’avrigl | 1992 |
 | Tansania | 10 da zercladur | 1991 | 10 da fanadur | 1991 |
 | Timor-Leste | 16 d’avrigl | 2003 P | 16 da matg | 2003 |
 | Tirchia* | 4 d’avrigl | 1995 | 4 da matg | 1995 |
@@ -748,7 +750,7 @@ Resalvada resta la procedura penala svizra per giuvenils che na garantescha ni i
 
 Champ d’applicaziun da la midada dals 4 da zercladur 2014
 
-| Stadis participants | Ratificaziun Decleraziun da successiun (S) |  | Entrada en vigur |  |
+| Stadis participants | Ratificaziun<br>Decleraziun da successiun (S) |  | Entrada en vigur |  |
 |---|---|---|---|---|
 | Africa dal Sid | 5 d’avust | 1997 | 18 da november | 2002 |
 | Algeria | 21 da schaner | 1998 | 18 da november | 2002 |
@@ -897,7 +899,7 @@ Champ d’applicaziun da la midada dals 4 da zercladur 2014
 | Vietnam | 11 da schaner | 2000 | 18 da november | 2002 |
 | <sup>a</sup> La midada na vala betg per Tokelau. |  |  |  |  |
 
-[^1]: AS 1998 2055; BBL 1994 V 1 AS 1998 2053
+[^1]: AS 1998 2053
 [^2]: SR 0.120
 [^3]: SR 0.103.2
 [^4]: SR 0.103.1

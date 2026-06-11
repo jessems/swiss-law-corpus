@@ -4,8 +4,8 @@ sr: "0.107"
 eli: "https://fedlex.data.admin.ch/eli/cc/1998/2055_2055_2055"
 title: "Übereinkommen vom 20. November 1989 über die Rechte des Kindes"
 lang: "de"
-version: "2026-05-07"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/2055_2055_2055/20260507/de/xml/fedlex-data-admin-ch-eli-cc-1998-2055_2055_2055-20260507-de-xml-5.xml"
+version: "2026-06-12"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/2055_2055_2055/20260612/de/xml/fedlex-data-admin-ch-eli-cc-1998-2055_2055_2055-20260612-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ format: "akn"
 
 Abgeschlossen in New York am 20. November 1989 <br>Von der Bundesversammlung genehmigt am 13. Dezember 1996[^1] <br>Ratifikationsurkunde durch die Schweiz hinterlegt am 24. Februar 1997 <br>In Kraft getreten für die Schweiz am 26. März 1997
 
-(Stand am 7. Mai 2026)
+(Stand am 12. Juni 2026)
 
 *Präambel*
 
