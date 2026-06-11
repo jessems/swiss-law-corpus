@@ -4,8 +4,8 @@ sr: "361.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/23"
 title: "Ordinanza del 6 dicembre 2013 sul trattamento dei dati segnaletici di natura biometrica"
 lang: "it"
-version: "2024-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/23/20240101/it/xml/fedlex-data-admin-ch-eli-cc-2014-23-20240101-it-xml-3.xml"
+version: "2026-06-12"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/23/20260612/it/xml/fedlex-data-admin-ch-eli-cc-2014-23-20260612-it-xml.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordinanza<br>sul trattamento dei dati segnaletici <br>di natura biometrica
 
-del 6 dicembre 2013 (Stato 1° gennaio 2024)
+del 6 dicembre 2013 (Stato 12 giugno 2026)
 
 Il Consiglio federale svizzero,
 
@@ -25,7 +25,7 @@ ordina:
 
 ###### Art. 1 Oggetto e scopo
 
-<sup>1</sup> La presente ordinanza disciplina il trattamento dei dati segnaletici di natura biometrica da parte dell’Ufficio federale di polizia (fedpol) e il trattamento di dati segnaletici di natura biometrica da parte della Segreteria di Stato della migrazione (SEM) nell’ambito dei suoi compiti nel settore degli stranieri.[^2]
+<sup>1</sup> La presente ordinanza disciplina il trattamento dei dati segnaletici di natura biometrica da parte dell’Ufficio federale di polizia (fedpol) e il trattamento di dati segnaletici di natura biometrica da parte della Segreteria di Stato della migrazione (SEM) nell’ambito dei suoi compiti nel settore degli stranieri e dell’asilo.[^2]
 
 <sup>2</sup> Il trattamento dei dati segnaletici ha lo scopo di permettere alle autorità della Confederazione e dei Cantoni di identificare persone vive e morte, di identificare le tracce rilevate sul luogo di un reato, nonché di individuare connessioni tra i reati.
 
@@ -116,7 +116,7 @@ Dopo il confronto sono registrati in AFIS:
   - 1. persone decedute,
   - 2. persone che non possono fornire informazioni sulla propria identità causa la loro età, un infortunio, una malattia permanente, un’invalidità, una turba psichica o una turba della coscienza;
 - c. le tracce e le fotografie di presunti autori di reato sconosciuti;
-- d. le impronte digitali e le fotografie di richiedenti l’asilo rilevate e scattate conformemente alla legislazione sull’asilo;
+- d.[^22] le impronte digitali e le immagini del volto di richiedenti l’asilo rilevate e scattate conformemente alla legislazione sull’asilo;
 - e. i dati segnaletici di natura biometrica rilevati a persone conformemente alla legislazione sugli stranieri e alla legislazione doganale.
 
 <sup>2</sup> I dati segnaletici di natura biometrica del SIC non sono registrati in AFIS.
@@ -155,14 +155,14 @@ Per la pianificazione nonché per test, ottimizzazioni del sistema e formazioni 
 
 La sicurezza dei dati è retta da:
 
-- a.[^22] l’OPDa[^23];
-- b.[^24] l’ordinanza dell’8 novembre 2023[^25] sulla sicurezza delle informazioni.
+- a.[^23] l’OPDa[^24];
+- b.[^25] l’ordinanza dell’8 novembre 2023[^26] sulla sicurezza delle informazioni.
 
 # Sezione 3: Trattamento dei dati in altri sistemi d’informazione
 
 ###### Art. 15
 
-<sup>1</sup> Il numero di controllo del processo e i corrispondenti dati personali o inerenti al caso sono trattati in IPAS oppure in SIMIC.[^26]
+<sup>1</sup> Il numero di controllo del processo e i corrispondenti dati personali o inerenti al caso sono trattati in IPAS oppure in SIMIC.[^27]
 
 <sup>2</sup> Il numero di controllo del processo è collegato dal servizio competente della gestione di AFIS agli altri dati personali o inerenti alle tracce contenuti in IPAS o SIMIC.
 
@@ -214,7 +214,7 @@ Al momento della comunicazione del risultato del confronto ai sensi dell’artic
 
 # Sezione 5: Cancellazione dei dati
 
-###### Art. 17[^27] Cancellazione di dati segnaletici esteri di natura biometrica nell’ambito della cooperazione internazionale
+###### Art. 17[^28] Cancellazione di dati segnaletici esteri di natura biometrica nell’ambito della cooperazione internazionale
 
 Quando fedpol riceve i dati segnaletici di natura biometrica di una persona nell’ambito della cooperazione internazionale, li cancella su richiesta dell’autorità estera. In assenza di una tale comunicazione, cancella i dati 30 anni dopo la loro registrazione in IPAS.
 
@@ -224,7 +224,7 @@ Quando fedpol riceve i dati segnaletici di natura biometrica di una persona nell
 
 <sup>2</sup> Se, al momento della cancellazione dei dati segnaletici di natura biometrica di una determinata persona in IPAS, si constata che, sulla base delle informazioni ivi registrate, i dati hanno fornito un riscontro positivo con una traccia, la cancellazione dei dati è comunicata al Cantone che possiede tale traccia.
 
-###### Art. 19 a 21[^28]
+###### Art. 19 a 21[^29]
 
 ###### Art. 22 Comunicazione sui dati da cancellare
 
@@ -242,11 +242,11 @@ Le seguenti autorità comunicano al servizio competente per la gestione di AFIS 
 
 ###### Art. 23 Trattamento delle comunicazioni di cancellazione
 
-<sup>1</sup> Il servizio competente per la gestione di AFIS cancella, sulla base della comunicazione di cui all’articolo 22, i dati in IPAS conformemente all’articolo 9 dell’ordinanza IPAS del 15 ottobre 2008[^29]. Al contempo fa cancellare i dati segnaletici di natura biometrica in AFIS.
+<sup>1</sup> Il servizio competente per la gestione di AFIS cancella, sulla base della comunicazione di cui all’articolo 22, i dati in IPAS conformemente all’articolo 9 dell’ordinanza IPAS del 15 ottobre 2008[^30]. Al contempo fa cancellare i dati segnaletici di natura biometrica in AFIS.
 
-<sup>2</sup> In assenza di una tale comunicazione, fedpol cancella i dati segnaletici di natura biometrica 30 anni dopo il rilevamento segnaletico della persona interessata.[^30]
+<sup>2</sup> In assenza di una tale comunicazione, fedpol cancella i dati segnaletici di natura biometrica 30 anni dopo il rilevamento segnaletico della persona interessata.[^31]
 
-###### Art. 23a[^31] Messa a disposizione di dati di AFIS per scopi di ricerca
+###### Art. 23a[^32] Messa a disposizione di dati di AFIS per scopi di ricerca
 
 <sup>1</sup> Su richiesta dell’istituzione responsabile dell’esecuzione del progetto di ricerca, fedpol può mettere a disposizione, sotto forma anonimizzata e per scopi di ricerca, dati tratti da AFIS.
 
@@ -261,7 +261,7 @@ Con l’istituzione responsabile concorda per iscritto:
 
 ###### Art. 24 Abrogazione di un altro atto normativo
 
-L’ordinanza del 21 novembre 2001[^32] sul trattamento dei dati segnaletici di natura biometrica è abrogata.
+L’ordinanza del 21 novembre 2001[^33] sul trattamento dei dati segnaletici di natura biometrica è abrogata.
 
 ###### Art. 25 Modifica di altri atti normativi
 
@@ -285,38 +285,39 @@ Allegato
 
 Gli atti normativi qui appresso sono modificati come segue:
 
-…[^33]
+…[^34]
 
 [^1]: RS 311.0
-[^2]: Nuovo testo giusta il n. I dell’O del 19 ott. 2022, in vigore dal 22 nov. 2022 (RU 2022 650).
+[^2]: Nuovo testo giusta la cifra I dell’O del 20 mag. 2026, in vigore dal 12 giu. 2026 (RU 2026 269).
 [^3]: RS 142.201
 [^4]: RS 631.01
-[^5]: Nuovo testo giusta l’all. 2 n. II 44 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
-[^6]: Nuovo testo giusta l’all. 2 n. II 44 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
-[^7]: Introdotta dal n. III dell’O dell’11 giu. 2021, in vigore dal 1° lug. 2021 (RU 2021 368).
+[^5]: Nuovo testo giusta l’all. 2 cifra II n. 44 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
+[^6]: Nuovo testo giusta l’all. 2 cifra II n. 44 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
+[^7]: Introdotta dalla cifra III dell’O dell’11 giu. 2021, in vigore dal 1° lug. 2021 (RU 2021 368).
 [^8]: ISO/IEC 17025: 2005 Requisiti generali per la competenza dei laboratori di prova e di taratura. La norma può essere consultata gratuitamente presso fedpol od ottenuta a pagamento presso l’Associazione svizzera di normalizzazione (SNV), Sulzerallee 70, 8404 Winterthur; www.snv.ch
-[^9]: Introdotto dal n. I 2 dell’O del 3 apr. 2019 sulla fornitura di dati biometrici e sugli accessi in ambito migratorio al N-SIS (RU 2019 1257). Nuovo testo giusta il n. I dell’O del 19 ott. 2022, in vigore dal 22 nov. 2022 (RU 2022 650).
+[^9]: Introdotto dalla cifra I n. 2 dell’O del 3 apr. 2019 sulla fornitura di dati biometrici e sugli accessi in ambito migratorio al N-SIS (RU 2019 1257). Nuovo testo giusta la cifra I dell’O del 19 ott. 2022, in vigore dal 22 nov. 2022 (RU 2022 650).
 [^10]: RS 235.1
-[^11]: Nuovo testo del per. giusta l’all. 2 n. II 44 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
-[^12]: Nuovo testo giusta il n. I 2 dell’O del 3 apr. 2019 sulla fornitura di dati biometrici e sugli accessi in ambito migratorio al N-SIS, in vigore dal 6 mag. 2019 (RU 2019 1257).
+[^11]: Nuovo testo del per. giusta l’all. 2 cifra II n. 44 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
+[^12]: Nuovo testo giusta la cifra I n. 2 dell’O del 3 apr. 2019 sulla fornitura di dati biometrici e sugli accessi in ambito migratorio al N-SIS, in vigore dal 6 mag. 2019 (RU 2019 1257).
 [^13]: La designazione dell’unità amministrativa è adattata in applicazione dell’art. 20 cpv. 2 dell’O del 7 ott. 2015 sulle pubblicazioni ufficiali (RS 170.512.1), con effetto dal 1° gen. 2022 (RU 2021 589).
 [^14]: RS 235.1
-[^15]: Nuovo testo giusta il n. III dell’O dell’11 giu. 2021, in vigore dal 1° lug. 2021 (RU 2021 368).
+[^15]: Nuovo testo giusta la cifra III dell’O dell’11 giu. 2021, in vigore dal 1° lug. 2021 (RU 2021 368).
 [^16]: RS 235.11
-[^17]: Nuovo testo giusta l’all. 2 n. II 44 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
-[^18]: Nuovo testo giusta l’all. 2 n. II 44 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
+[^17]: Nuovo testo giusta l’all. 2 cifra II n. 44 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
+[^18]: Nuovo testo giusta l’all. 2 cifra II n. 44 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
 [^19]: RS 235.1
 [^20]: RS 152.1
 [^21]: RS 312.0
-[^22]: Nuovo testo giusta l’all. 2 n. II 44 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
-[^23]: RS 235.11
-[^24]: Nuovo testo giusta l’all. 2 n. II 20 dell’O dell’8 nov. 2023 sulla sicurezza delle informazioni, in vigore dal 1° gen. 2024 (RU 2023 735).
-[^25]: RS 128.1
-[^26]: Nuovo testo giusta il n. I 2 dell’O del 3 apr. 2019 sulla fornitura di dati biometrici e sugli accessi in ambito migratorio al N-SIS, in vigore dal 6 mag. 2019 (RU 2019 1257).
-[^27]: Nuovo testo giusta l’all. n. 2 dell’O del 16 giu. 2023, in vigore dal 1° ago. 2023 (RU 2023 325).
-[^28]: Abrogati dall’all. 10 n. II 15 dell’O del 19 ott. 2022 sul casellario giudiziale, con effetto dal 23 gen. 2023 (RU 2022 698).
-[^29]: RS 361.2
-[^30]: Introdotto dall’all. n. 2 dell’O del 16 giu. 2023, in vigore dal 1° ago. 2023 (RU 2023 325).
+[^22]: Nuovo testo giusta la cifra I dell’O del 20 mag. 2026, in vigore dal 12 giu. 2026 (RU 2026 269).
+[^23]: Nuovo testo giusta l’all. 2 cifra II n. 44 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
+[^24]: RS 235.11
+[^25]: Nuovo testo giusta l’all. 2 cifra II n. 20 dell’O dell’8 nov. 2023 sulla sicurezza delle informazioni, in vigore dal 1° gen. 2024 (RU 2023 735).
+[^26]: RS 128.1
+[^27]: Nuovo testo giusta la cifra I n. 2 dell’O del 3 apr. 2019 sulla fornitura di dati biometrici e sugli accessi in ambito migratorio al N-SIS, in vigore dal 6 mag. 2019 (RU 2019 1257).
+[^28]: Nuovo testo giusta l’all. n. 2 dell’O del 16 giu. 2023, in vigore dal 1° ago. 2023 (RU 2023 325).
+[^29]: Abrogati dall’all. 10 cifra II n. 15 dell’O del 19 ott. 2022 sul casellario giudiziale, con effetto dal 23 gen. 2023 (RU 2022 698).
+[^30]: RS 361.2
 [^31]: Introdotto dall’all. n. 2 dell’O del 16 giu. 2023, in vigore dal 1° ago. 2023 (RU 2023 325).
-[^32]: [RU 2002 171; 2004 2577, 4813 all. n. 11; 2006 957, 1945 all. 3 n. 7; 2008 4943 n. I 13]
-[^33]: Le mod. possono essere consultate alla RU 2014 163.
+[^32]: Introdotto dall’all. n. 2 dell’O del 16 giu. 2023, in vigore dal 1° ago. 2023 (RU 2023 325).
+[^33]: [RU 2002 171; 2004 2577, 4813 all. n. 11; 2006 957, 1945 all. 3 n. 7; 2008 4943 cifra I n. 13]
+[^34]: Le mod. possono essere consultate alla RU 2014 163.
