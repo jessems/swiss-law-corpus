@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/357"
 title: "Ordinanza dell' 11 agosto 1999 concernente l'esecuzione dell'allontanamento e dell'espulsione di stranieri (OEAE)"
 short: "OEAE"
 lang: "it"
-version: "2025-06-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/357/20250615/it/xml/fedlex-data-admin-ch-eli-cc-1999-357-20250615-it-xml.xml"
+version: "2026-06-12"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/357/20260612/it/xml/fedlex-data-admin-ch-eli-cc-1999-357-20260612-it-xml-2.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza<br>concernente l’esecuzione dell’allontanamento <br>e dell’espul
 
 (OEAE)
 
-dell’11 agosto 1999 (Stato 15 giugno 2025)
+dell’11 agosto 1999 (Stato 12 giugno 2026)
 
 Il Consiglio federale svizzero,
 
@@ -427,7 +427,13 @@ L’UFG può ridurre l’importo da restituire o rinunciare alla restituzione se
 
 <sup>2</sup> Per il rimanente, la procedura è retta per analogia dagli articoli 25–33 OPPM[^96].
 
-# Sezione 1d:[^97] Valutazione dell’idoneità al trasporto (art. 71b LStrI)
+# Sezione 1c<sup>bis</sup>:[^97] Scambio d’informazioni sullo stato di salute prima del trasferimento nello Stato Dublino competente (art. 111a<sup>bis</sup> LStrI)
+
+###### Art. 15o<sup>bis</sup>
+
+Lo scambio d’informazioni sullo stato di salute prima del trasferimento nello Stato Dublino competente e la registrazione dei dati afferenti sono retti dagli articoli 6*b* e 6*c* dell’ordinanza 3 dell’11 agosto 1999[^98] sull’asilo.
+
+# Sezione 1d:[^99] Valutazione dell’idoneità al trasporto (art. 71b LStrI)
 
 ###### Art. 15p Competenza
 
@@ -462,17 +468,17 @@ Il medico di cui all’articolo 15*p* comunica senza indugio ai servizi di cui a
 
 # Sezione 2: Ammissione provvisoria
 
-###### Art. 16[^98] Competenza
+###### Art. 16[^100] Competenza
 
 La SEM dispone l’ammissione provvisoria e la esegue nella misura in cui la LStrI non ne attribuisca la competenza ai Cantoni.
 
-###### Art. 17[^99] Proposta di ammissione provvisoria
+###### Art. 17[^101] Proposta di ammissione provvisoria
 
 <sup>1</sup> Se la SEM ha deciso in merito all’asilo e all’allontanamento, le autorità cantonali competenti possono proporre l’ammissione provvisoria solo se l’esecuzione dell’allontanamento risulta impossibile.
 
 <sup>2</sup> Il Cantone può proporre l’ammissione provvisoria soltanto se ha preso tempestivamente tutte le misure necessarie per l’esecuzione dell’allontanamento. Se con il proprio comportamento lo straniero rende impossibile l’esecuzione dell’allontanamento, non si dispone un’ammissione provvisoria.
 
-###### Art. 18[^100] Designazione degli Stati verso i quali l’allontanamento è per principio esigibile (art. 83 cpv. 5 LStrI)
+###### Art. 18[^102] Designazione degli Stati verso i quali l’allontanamento è per principio esigibile (art. 83 cpv. 5 LStrI)
 
 <sup>1</sup>
 
@@ -484,17 +490,17 @@ Per determinare se il ritorno in uno Stato di origine o di provenienza o in una 
 
 <sup>2</sup> Gli Stati d’origine o di provenienza o le regioni di tali Stati nei quali il ritorno è di norma ragionevolmente esigibile figurano nell’allegato 2.
 
-###### Art. 19[^101]
+###### Art. 19[^103]
 
-###### Art. 20[^102] Documenti di legittimazione
+###### Art. 20[^104] Documenti di legittimazione
 
 <sup>1</sup> Gli stranieri ai quali è stata concessa l’ammissione provvisoria devono depositare presso la SEM i documenti di viaggio, come pure eventuali documenti di legittimazione stranieri in loro possesso.
 
-<sup>1bis</sup> Se le persone ammesse provvisoriamente non li depositano, la SEM può confiscare i loro documenti di viaggio. I documenti di viaggio non depositati sono considerati persi e sono iscritti nel sistema di ricerca informatizzato di polizia (RIPOL).[^103]
+<sup>1bis</sup> Se le persone ammesse provvisoriamente non li depositano, la SEM può confiscare i loro documenti di viaggio. I documenti di viaggio non depositati sono considerati persi e sono iscritti nel sistema di ricerca informatizzato di polizia (RIPOL).[^105]
 
 <sup>2</sup> Conformemente alla decisione della SEM, le autorità cantonali rilasciano allo straniero una carta di soggiorno F, di validità limitata al massimo a un anno e prorogabile. La carta di soggiorno F vale nei confronti di tutte le autorità federali e cantonali come documento d’identità. Attesta unicamente lo statuto giuridico e non autorizza a varcare la frontiera.
 
-<sup>3</sup> ... [^104]
+<sup>3</sup> ... [^106]
 
 <sup>4</sup> Dalla durata di validità della carta di soggiorno F non può essere desunto un diritto di residenza.
 
@@ -502,17 +508,17 @@ Per determinare se il ritorno in uno Stato di origine o di provenienza o in una 
 
 <sup>5</sup> La carta di soggiorno F è ritirata se lo straniero deve lasciare o lascia la Svizzera oppure se le condizioni di residenza sono disciplinate dalla polizia degli stranieri.
 
-###### Art. 21[^105] Ripartizione sui Cantoni
+###### Art. 21[^107] Ripartizione sui Cantoni
 
-La ripartizione sui Cantoni di persone ammesse provvisoriamente è retta dagli articoli 21 e 22 dell’ordinanza 1 dell’11 agosto 1999[^106] sull’asilo.
+La ripartizione sui Cantoni di persone ammesse provvisoriamente è retta dagli articoli 21 e 22 dell’ordinanza 1 dell’11 agosto 1999[^108] sull’asilo.
 
-###### Art. 22 e 23[^107]
+###### Art. 22 e 23[^109]
 
-###### Art. 24[^108]
+###### Art. 24[^110]
 
-###### Art. 25[^109]
+###### Art. 25[^111]
 
-###### Art. 26[^110] Revoca dell’ammissione provvisoria
+###### Art. 26[^112] Revoca dell’ammissione provvisoria
 
 <sup>1</sup> L’autorità competente del Cantone di dimora segnala in qualsiasi momento alla SEM le circostanze che possono comportare la revoca dell’ammissione provvisoria.
 
@@ -520,18 +526,18 @@ La ripartizione sui Cantoni di persone ammesse provvisoriamente è retta dagli a
 
 <sup>3</sup> La SEM impartisce un termine di partenza adeguato sempreché non si disponga l’esecuzione immediata dell’allontanamento o dell’espulsione.
 
-###### Art. 26a[^111] Partenza definitiva[^112]
+###### Art. 26a[^113] Partenza definitiva[^114]
 
-La partenza è considerata definitiva ai sensi dell’articolo 84 capoverso 4 LStrI segnatamente qualora lo straniero ammesso provvisoriamente:[^113]
+La partenza è considerata definitiva ai sensi dell’articolo 84 capoverso 4 LStrI segnatamente qualora lo straniero ammesso provvisoriamente:[^115]
 
 - a. presenti domanda d’asilo in un altro Stato;
 - b. ottenga uno statuto che gli permette di soggiornare in un altro Stato;
-- c.[^114] ...
-- d.[^115] sia tornato al Paese d’origine o di provenienza senza essere in possesso di un visto di ritorno ai sensi dell’articolo 7 dell’ordinanza del 14 novembre 2012[^116] concernente il rilascio di documenti di viaggio per stranieri (ODV) o di un passaporto per stranieri ai sensi dell’articolo 4 capoverso 2 lettera b ODV;
-- e.[^117] permanga all’estero oltre la durata di validità di un visto di ritorno giusta l’articolo 7 ODV o di un passaporto per stranieri giusta l’articolo 4 capoverso 2 lettera b ODV;
+- c.[^116] ...
+- d.[^117] sia tornato al Paese d’origine o di provenienza senza essere in possesso di un visto di ritorno ai sensi dell’articolo 7 dell’ordinanza del 14 novembre 2012[^118] concernente il rilascio di documenti di viaggio per stranieri (ODV) o di un passaporto per stranieri ai sensi dell’articolo 4 capoverso 2 lettera b ODV;
+- e.[^119] permanga all’estero oltre la durata di validità di un visto di ritorno giusta l’articolo 7 ODV o di un passaporto per stranieri giusta l’articolo 4 capoverso 2 lettera b ODV;
 - f. notifichi la propria partenza e lasci il Paese.
 
-# Sezione 2a:[^118] Decisione di allontanamento
+# Sezione 2a:[^120] Decisione di allontanamento
 
 ###### Art. 26b Contenuto della decisione di allontanamento (art. 64 LStrI)
 
@@ -539,11 +545,11 @@ La partenza è considerata definitiva ai sensi dell’articolo 84 capoverso 4 LS
 
 La decisione di allontanamento contiene:
 
-- a.[^119]
+- a.[^121]
   fatto salvo l’articolo 2 capoversi 2 e 3 LStrI, l’obbligo dello straniero:
   - 1. di lasciare la Svizzera e lo spazio Schengen, nonché
   - 2. di recarsi nello Stato d’origine o in un altro Stato non appartenente allo spazio Schengen disposto ad ammettere l’interessato;
-- b.[^120] la data entro la quale egli deve avere lasciato la Svizzera nonché lo spazio Schengen;
+- b.[^122] la data entro la quale egli deve avere lasciato la Svizzera nonché lo spazio Schengen;
 - c. i mezzi coercitivi in caso d’inadempienza.
 
 <sup>2</sup> La decisione di allontanamento deve essere motivata e prevedere un rimedio giuridico.
@@ -554,7 +560,7 @@ La decisione di allontanamento contiene:
 
 <sup>2</sup> Gli accordi di associazione alla normativa di Schengen figurano nell’allegato 1.
 
-###### Art. 26d Modulo standard (art. 64b LStrI)
+###### Art. 26d Modulo standard (art. 64b e 64c<sup>bis</sup> cpv. 3 LStrI)[^123]
 
 La SEM mette a disposizione dei servizi competenti i necessari moduli standard.
 
@@ -566,7 +572,7 @@ La SEM mette a disposizione dei servizi competenti i necessari moduli standard.
 
 <sup>3</sup> La SEM mette i fogli informativi a disposizione delle autorità competenti.
 
-# Sezione 2b:[^121] Esecuzione a tappe dell’allontanamento o dell’espulsione
+# Sezione 2b:[^124] Esecuzione a tappe dell’allontanamento o dell’espulsione
 
 ###### Art. 26f
 
@@ -576,7 +582,7 @@ La SEM mette a disposizione dei servizi competenti i necessari moduli standard.
 
 <sup>3</sup> I capoversi 1 e 2 sono applicabili per analogia alle unioni domestiche registrate.
 
-# Sezione 2c:[^122] Allontanamento in presenza di un’espulsione giudiziaria
+# Sezione 2c:[^125] Allontanamento in presenza di un’espulsione giudiziaria
 
 ###### Art. 26g Prevalenza dell’esecuzione dell’espulsione giudiziaria
 
@@ -588,21 +594,29 @@ La SEM mette a disposizione dei servizi competenti i necessari moduli standard.
 
 ###### Art. 26h Spese di partenza (art. 87 cpv. 2 LStrI; art. 92 cpv. 2 LAsi)
 
-<sup>1</sup> Se dopo il deposito di una domanda d’asilo è stato avviato un procedimento penale che ha condotto a un’espulsione giudiziaria, la SEM assume le spese di partenza a condizione che la persona interessata faccia parte di uno dei gruppi di persone di cui all’articolo 92 capoverso 2 LAsi. L’autorità cantonale competente per l’esecuzione dell’espulsione giudiziaria sollecita l’assunzione dei costi da parte della SEM. Sono applicabili gli articoli 55–61 dell’ordinanza 2 dell’11 agosto 1999[^123] sull’asilo.
+<sup>1</sup> Se dopo il deposito di una domanda d’asilo è stato avviato un procedimento penale che ha condotto a un’espulsione giudiziaria, la SEM assume le spese di partenza a condizione che la persona interessata faccia parte di uno dei gruppi di persone di cui all’articolo 92 capoverso 2 LAsi. L’autorità cantonale competente per l’esecuzione dell’espulsione giudiziaria sollecita l’assunzione dei costi da parte della SEM. Sono applicabili gli articoli 55–61 dell’ordinanza 2 dell’11 agosto 1999[^126] sull’asilo.
 
 <sup>2</sup> Non sono assunte le spese di partenza di persone la cui domanda d’asilo è stata stralciata senza formalità conformemente all’articolo 111*c* capoverso 2 LAsi dopo il loro ritorno in Svizzera.
+
+# Sezione 2d:[^127] Allontanamento a seguito di controlli congiunti con altri Stati Schengen
+
+###### Art. 26i Statistiche
+
+<sup>1</sup> Conformemente all’allegato XII parte A del codice frontiere Schengen[^128], la SEM compila statistiche sulla procedura di allontanamento secondo l’articolo 64*c*<sup>bis</sup> LStrI e le rende note su base annuale alla Commissione europea.
+
+<sup>2</sup> Le statistiche non devono consentire di risalire alle persone interessate.
 
 # Sezione 3: Disposizioni finali
 
 ###### Art. 27 Diritto previgente: abrogazione
 
-L’ordinanza del 25 novembre 1987[^124] concernente l’ammissione provvisoria degli stranieri è abrogata.
+L’ordinanza del 25 novembre 1987[^129] concernente l’ammissione provvisoria degli stranieri è abrogata.
 
 ###### Art. 28 Disposizione transitoria
 
 La SEM stabilisce secondo l’articolo 26 della presente ordinanza il termine di partenza per i cittadini jugoslavi con ultimo domicilio nel Kosovo la cui ammissione provvisoria per gruppi è stata revocata con l’entrata in vigore della presente ordinanza e cui le autorità cantonali non hanno sinora impartito alcun termine di partenza.
 
-###### Art. 28a[^125] Disposizioni transitorie della modifica del 16 dicembre 2005
+###### Art. 28a[^130] Disposizioni transitorie della modifica del 16 dicembre 2005
 
 Le persone che all’entrata in vigore della presente modifica d’ordinanza sono ammesse provvisoriamente da tre o più anni possono presentare immediatamente una domanda di inclusione dei familiari nell’ammissione provvisoria.
 
@@ -610,15 +624,15 @@ Le persone che all’entrata in vigore della presente modifica d’ordinanza son
 
 La presente ordinanza entra in vigore il 1° ottobre 1999.
 
-# Disposizioni finali della modifica del 24 marzo 2004[^126]
+# Disposizioni finali della modifica del 24 marzo 2004[^131]
 
 <sup>1</sup> L’indennità per l’aiuto immediato (art. 15*b*) e l’indennità per l’esecuzione dell’allontanamento (art. 15*c*) saranno adeguate la prima volta per il 2005.
 
-<sup>2</sup> La Confederazione versa ai Cantoni un’indennità per l’esecuzione dell’allontanamento secondo l’articolo 15*c* della presente ordinanza per persone oggetto di una decisione di non entrata nel merito giusta gli articoli 32–34 e di una decisione di allontanamento ai sensi dell’articolo 44 della legge sull’asilo del 26 giugno 1998 passate in giudicato prima dell’entrata in vigore della presente ordinanza. L’indennità forfetaria è versata soltanto se l’allontanamento è avvenuto entro nove mesi dall’entrata in vigore della presente ordinanza. Non è versata l’indennità per l’esecuzione dell’allontanamento alle persone per le quali la Confederazione ha garantito ai Cantoni il rimborso delle spese d’aiuto sociale secondo l’articolo 88 capoverso 1 lettera a LAsi nell’ambito del sostegno all’esecuzione conformemente all’articolo 22*a* della legge federale del 26 marzo 1931[^127] concernente la dimora e il domicilio degli stranieri.
+<sup>2</sup> La Confederazione versa ai Cantoni un’indennità per l’esecuzione dell’allontanamento secondo l’articolo 15*c* della presente ordinanza per persone oggetto di una decisione di non entrata nel merito giusta gli articoli 32–34 e di una decisione di allontanamento ai sensi dell’articolo 44 della legge sull’asilo del 26 giugno 1998 passate in giudicato prima dell’entrata in vigore della presente ordinanza. L’indennità forfetaria è versata soltanto se l’allontanamento è avvenuto entro nove mesi dall’entrata in vigore della presente ordinanza. Non è versata l’indennità per l’esecuzione dell’allontanamento alle persone per le quali la Confederazione ha garantito ai Cantoni il rimborso delle spese d’aiuto sociale secondo l’articolo 88 capoverso 1 lettera a LAsi nell’ambito del sostegno all’esecuzione conformemente all’articolo 22*a* della legge federale del 26 marzo 1931[^132] concernente la dimora e il domicilio degli stranieri.
 
-# Disposizioni finali della modifica del 1° marzo 2006[^128]
+# Disposizioni finali della modifica del 1° marzo 2006[^133]
 
-<sup>1</sup> La SEM versa ai Cantoni, con effetto retroattivo per il 2005, la differenza tra l’indennità per l’aiuto immediato di cui all’articolo 15*b* capoverso 5 e l’indennità per l’aiuto immediato di cui all’articolo 15*b* capoverso 5 nella versione del 24 marzo 2004[^129]. Il versamento ha luogo nel secondo trimestre del 2006.
+<sup>1</sup> La SEM versa ai Cantoni, con effetto retroattivo per il 2005, la differenza tra l’indennità per l’aiuto immediato di cui all’articolo 15*b* capoverso 5 e l’indennità per l’aiuto immediato di cui all’articolo 15*b* capoverso 5 nella versione del 24 marzo 2004[^134]. Il versamento ha luogo nel secondo trimestre del 2006.
 
 <sup>2</sup> L’indennità per l’aiuto immediato di cui all’articolo 15*b* capoverso 5 è adeguata per la prima volta al rincaro per il 2007.
 
@@ -1028,7 +1042,7 @@ Unità organizzative
 | Firma elettronica della ricevuta del documento | B | B | A | B |  |  |  | B | B | B | B | B |  | B |
 | Copia della ricevuta del documento | B | B | A | B |  |  |  | B | B | B | B | B |  | B |
 | 11. Dati relativi ai versamenti |  |  |  |  |  |  |  |  |  |  |  |  |  |  |
-| Indennità di viaggio Confederazione (ai sensi dell’art. 59*a* dell’ordinanza 2 dell’11 agosto 1999[^130] sull’asilo relativa alle questioni finanziarie, OAsi 2) | B | B | A | B |  |  |  | B | B | B | A | A |  | B |
+| Indennità di viaggio Confederazione (ai sensi dell’art. 59*a* dell’ordinanza 2 dell’11 agosto 1999[^135] sull’asilo relativa alle questioni finanziarie, OAsi 2) | B | B | A | B |  |  |  | B | B | B | A | A |  | B |
 | Importo dell’indennità di viaggio Confederazione in franchi | B | B | A | B |  |  |  | B | B | B | A | A |  | B |
 | Data e ora della concessione | B | A | A | A |  |  |  | A | A | B | A | A |  | A |
 | Convalida del versamento da effettuare | B | B | A | B |  |  |  | A | A | A | A | A |  | A |
@@ -1247,12 +1261,12 @@ Allegato 3
 
 Gli accordi di associazione a Schengen comprendono gli accordi seguenti:
 
-- a. Accordo del 26 ottobre 2004[^131] tra la Confederazione Svizzera, l’Unione europea e la Comunità europea, riguardante l’associazione della Svizzera all’attuazione, all’applicazione e allo sviluppo dell’acquis di Schengen;
-- b. Accordo del 26 ottobre 2004[^132] sotto forma di scambio di lettere tra il Consiglio dell’Unione europea e la Confederazione Svizzera concernente i comitati che assistono la Commissione europea nell’esercizio dei suoi poteri esecutivi;
-- c. Convenzione del 22 settembre 2011[^133] tra l’Unione europea e la Repubblica d’Islanda, il Principato del Liechtenstein, il Regno di Norvegia e la Confederazione Svizzera sulla partecipazione di tali Stati ai lavori dei comitati che assistono la Commissione europea nell’esercizio dei suoi poteri esecutivi per quanto riguarda l’attuazione, l’applicazione e lo sviluppo dell’acquis di Schengen;
-- d. Accordo del 17 dicembre 2004[^134] tra la Confederazione Svizzera, la Repubblica d’Islanda e il Regno di Norvegia sull’attuazione, l’applicazione e lo sviluppo dell’acquis di Schengen nonché sui criteri e i meccanismi per determinare lo Stato competente per l’esame di una domanda di asilo presentata in Svizzera, in Islanda o in Norvegia;
-- e. Accordo del 28 aprile 2005[^135] tra la Confederazione Svizzera e il Regno di Danimarca sull’attuazione, l’applicazione e lo sviluppo delle parti dell’acquis di Schengen basate sulle disposizioni del titolo IV del Trattato che istituisce la Comunità europea;
-- f. Protocollo del 28 febbraio 2008[^136] tra la Confederazion e Svizzera, l’Unione europea, la Comunità europea e il Principato del Liechtenstein sull’adesione del Principato del Liechtenstein all’accordo tra la Confederazione Svizzera, l’Unione europea e la Comunità europea, riguardante l’associazione della Confederazione Svizzera all’attuazione, all’applicazione e allo sviluppo dell’acquis di Schengen.
+- a. Accordo del 26 ottobre 2004[^136] tra la Confederazione Svizzera, l’Unione europea e la Comunità europea, riguardante l’associazione della Svizzera all’attuazione, all’applicazione e allo sviluppo dell’acquis di Schengen;
+- b. Accordo del 26 ottobre 2004[^137] sotto forma di scambio di lettere tra il Consiglio dell’Unione europea e la Confederazione Svizzera concernente i comitati che assistono la Commissione europea nell’esercizio dei suoi poteri esecutivi;
+- c. Convenzione del 22 settembre 2011[^138] tra l’Unione europea e la Repubblica d’Islanda, il Principato del Liechtenstein, il Regno di Norvegia e la Confederazione Svizzera sulla partecipazione di tali Stati ai lavori dei comitati che assistono la Commissione europea nell’esercizio dei suoi poteri esecutivi per quanto riguarda l’attuazione, l’applicazione e lo sviluppo dell’acquis di Schengen;
+- d. Accordo del 17 dicembre 2004[^139] tra la Confederazione Svizzera, la Repubblica d’Islanda e il Regno di Norvegia sull’attuazione, l’applicazione e lo sviluppo dell’acquis di Schengen nonché sui criteri e i meccanismi per determinare lo Stato competente per l’esame di una domanda di asilo presentata in Svizzera, in Islanda o in Norvegia;
+- e. Accordo del 28 aprile 2005[^140] tra la Confederazione Svizzera e il Regno di Danimarca sull’attuazione, l’applicazione e lo sviluppo delle parti dell’acquis di Schengen basate sulle disposizioni del titolo IV del Trattato che istituisce la Comunità europea;
+- f. Protocollo del 28 febbraio 2008[^141] tra la Confederazion e Svizzera, l’Unione europea, la Comunità europea e il Principato del Liechtenstein sull’adesione del Principato del Liechtenstein all’accordo tra la Confederazione Svizzera, l’Unione europea e la Comunità europea, riguardante l’associazione della Confederazione Svizzera all’attuazione, all’applicazione e allo sviluppo dell’acquis di Schengen.
 
 [^1]: RS 142.20
 [^2]: Il titolo è stato adattato in applicazione dell’art. 12 cpv. 2 della LF del 18 giu. 2004 sulle pubblicazioni ufficiali (RS 170.512), con effetto dal 1° gen. 2019. Di detta mod. è tenuto conto in tutto il presente testo.
@@ -1267,7 +1281,7 @@ Gli accordi di associazione a Schengen comprendono gli accordi seguenti:
 [^11]: Introdotto dalla cifra I dell’O dell’8 giu. 2018, in vigore dal 1° mar. 2019 (RU 2018 2849).
 [^12]: Introdotto dalla cifra I dell’O dell’8 giu. 2018, in vigore dal 1° mar. 2019 (RU 2018 2849).
 [^13]: Nuovo testo giusta la cifra I dell’O del 1° mar. 2006, in vigore dal 1° apr. 2006 (RU 2006 927).
-[^14]: Nuovo testo giusta la cifra I 3 dell’O del 1° feb. 2017 sull’attuazione dell’espulsione giudiziaria, in vigore dal 1° mar. 2017 (RU 2017 563).
+[^14]: Nuovo testo giusta la cifra I n. 3 dell’O del 1° feb. 2017 sull’attuazione dell’espulsione giudiziaria, in vigore dal 1° mar. 2017 (RU 2017 563).
 [^15]: Nuovo testo giusta la cifra I dell’O del 1° mag. 2024, in vigore dal 1° apr. 2025 (RU 2024 207).
 [^16]: RS 142.314
 [^17]: Introdotto dalla cifra I dell’O del 1° mag. 2024, in vigore dal 1° apr. 2025 (RU 2024 207).
@@ -1281,27 +1295,27 @@ Gli accordi di associazione a Schengen comprendono gli accordi seguenti:
 [^25]: Nuovo testo giusta la cifra I dell’O dell’8 giu. 2018, in vigore dal 1° mar. 2019 (RU 2018 2849).
 [^26]: Nuovo testo giusta la cifra I dell’O del 1° mar. 2006, in vigore dal 1° apr. 2006 (RU 2006 927).
 [^27]: Nuovo testo giusta la cifra I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008 (RU 2007 5567).
-[^28]: Nuovo testo giusta la cifra I 3 dell’O del 1° feb. 2017 sull’attuazione dell’espulsione giudiziaria, in vigore dal 1° mar. 2017 (RU 2017 563).
-[^29]: Nuovo testo giusta la cifra I 3 dell’O del 1° feb. 2017 sull’attuazione dell’espulsione giudiziaria, in vigore dal 1° mar. 2017 (RU 2017 563).
-[^30]: Nuovo testo giusta la cifra I 3 dell’O del 1° feb. 2017 sull’attuazione dell’espulsione giudiziaria, in vigore dal 1° mar. 2017 (RU 2017 563).
-[^31]: Nuovo testo giusta la cifra I 3 dell’O del 1° feb. 2017 sull’attuazione dell’espulsione giudiziaria, in vigore dal 1° mar. 2017 (RU 2017 563).
-[^32]: Nuovo testo giusta la cifra I 3 dell’O del 1° feb. 2017 sull’attuazione dell’espulsione giudiziaria, in vigore dal 1° mar. 2017 (RU 2017 563).
-[^33]: Nuovo testo giusta la cifra I 3 dell’O del 1° feb. 2017 sull’attuazione dell’espulsione giudiziaria, in vigore dal 1° mar. 2017 (RU 2017 563).
+[^28]: Nuovo testo giusta la cifra I n. 3 dell’O del 1° feb. 2017 sull’attuazione dell’espulsione giudiziaria, in vigore dal 1° mar. 2017 (RU 2017 563).
+[^29]: Nuovo testo giusta la cifra I n. 3 dell’O del 1° feb. 2017 sull’attuazione dell’espulsione giudiziaria, in vigore dal 1° mar. 2017 (RU 2017 563).
+[^30]: Nuovo testo giusta la cifra I n. 3 dell’O del 1° feb. 2017 sull’attuazione dell’espulsione giudiziaria, in vigore dal 1° mar. 2017 (RU 2017 563).
+[^31]: Nuovo testo giusta la cifra I n. 3 dell’O del 1° feb. 2017 sull’attuazione dell’espulsione giudiziaria, in vigore dal 1° mar. 2017 (RU 2017 563).
+[^32]: Nuovo testo giusta la cifra I n. 3 dell’O del 1° feb. 2017 sull’attuazione dell’espulsione giudiziaria, in vigore dal 1° mar. 2017 (RU 2017 563).
+[^33]: Nuovo testo giusta la cifra I n. 3 dell’O del 1° feb. 2017 sull’attuazione dell’espulsione giudiziaria, in vigore dal 1° mar. 2017 (RU 2017 563).
 [^34]: Nuovo testo giusta la cifra I dell’O del 1° mar. 2006, in vigore dal 1° apr. 2006 (RU 2006 927).
 [^35]: Nuovo testo giusta la cifra I dell’O dell’8 giu. 2018, in vigore dal 1° mar. 2019 (RU 2018 2849).
 [^36]: RS 364.3
 [^37]: Introdotto dalla cifra I dell’O dell’8 giu. 2018, in vigore dal 1° mar. 2019 (RU 2018 2849).
 [^38]: Nuovo testo giusta la cifra I dell’O del 14 giu. 2024, in vigore dal 15 lug. 2024 (RU 2024 284).
 [^39]: Nuovo testo giusta la cifra I dell’O del 19 feb. 2020, in vigore dal 1° apr. 2020 (RU 2020 887).
-[^40]: Nuovo testo giusta la cifra I 3 dell’O del 1° feb. 2017 sull’attuazione dell’espulsione giudiziaria, in vigore dal 1° mar. 2017 (RU 2017 563).
+[^40]: Nuovo testo giusta la cifra I n. 3 dell’O del 1° feb. 2017 sull’attuazione dell’espulsione giudiziaria, in vigore dal 1° mar. 2017 (RU 2017 563).
 [^41]: Nuovo testo giusta la cifra I dell’O del 26 mar. 2014, in vigore dal 1° feb. 2014 (RU 2014 865).
 [^42]: Nuovo testo giusta la cifra I dell’O del 1° mag. 2024, in vigore dal 1° giu. 2024 (RU 2024 222).
 [^43]: Abrogato dalla cifra I dell’O dell’8 giu. 2018, con effetto dal 1° mar. 2019 (RU 2018 2849).
-[^44]: Introdotto dalla cifra I dell’O del 1° mag. 2024, in vigore dal 1° giu. 2024 ( RU 2024 222).
+[^44]: Introdotto dalla cifra I dell’O del 1° mag. 2024, in vigore dal 1° giu. 2024 (RU 2024 222).
 [^45]: Introdotta dalla cifra I dell’O del 24 mar. 2004, in vigore dal 1° apr. 2004 (RU 2004 1649). Nuovo testo giusta la cifra I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008 (RU 2007 5567).
 [^46]: Originario art. 15a.
 [^47]: Introdotto dalla cifra I dell’O dell’8 giu. 2018 (RU 2018 2849). Abrogato dalla cifra I dell’O del 1° mag. 2024, con effetto dal 1° giu. 2024 (RU 2024 222).
-[^48]: Nuovo testo giusta la cifra I 3 dell’O del 1° feb. 2017 sull’attuazione dell’espulsione giudiziaria, in vigore dal 1° mar. 2017 (RU 2017 563).
+[^48]: Nuovo testo giusta la cifra I n. 3 dell’O del 1° feb. 2017 sull’attuazione dell’espulsione giudiziaria, in vigore dal 1° mar. 2017 (RU 2017 563).
 [^49]: Introdotta dalla cifra I dell’O dell’8 giu. 2018, in vigore dal 1° mar. 2019 (RU 2018 2849).
 [^50]: Introdotta dalla cifra I dell’O dell’8 giu. 2018, in vigore dal 1° mar. 2019 (RU 2018 2849).
 [^51]: Introdotto dalla cifra I dell’O del 7 dic. 2012, in vigore dal 1° gen. 2013 (RU 2012 6949).
@@ -1314,7 +1328,7 @@ Gli accordi di associazione a Schengen comprendono gli accordi seguenti:
 [^58]: Nuovo testo giusta la cifra I dell’O del 29 giu. 2022, in vigore dal 1° set. 2022 (RU 2022 458).
 [^59]: Introdotto dalla cifra I dell’O del 24 mar. 2004 (RU 2004 1649). Nuovo testo giusta la cifra I dell’O del 29 giu. 2022, in vigore dal 1° set. 2022 (RU 2022 458).
 [^60]: Cfr. nota a piè di pagina relativa all’art. 15bbis cpv. 3.
-[^61]: Introdotto dalla cifra I 2 dell’O dell’8 nov. 2006 concernente la modifica di ordinanze nel contesto della messa in vigore parziale delle modifiche del 16 dic. 2005 della L sull’asilo, della L sull’assicurazione malattie e della L sull’assicurazione per la vecchiaia e per i superstiti (RU 2006 4739). Nuovo testo giusta la cifra I dell’O del 15 ago. 2018, in vigore dal 15 set. 2018 (RU 2018 3119).
+[^61]: Introdotto dalla cifra I n. 2 dell’O dell’8 nov. 2006 concernente la modifica di ordinanze nel contesto della messa in vigore parziale delle modifiche del 16 dic. 2005 della L sull’asilo, della L sull’assicurazione malattie e della L sull’assicurazione per la vecchiaia e per i superstiti (RU 2006 4739). Nuovo testo giusta la cifra I dell’O del 15 ago. 2018, in vigore dal 15 set. 2018 (RU 2018 3119).
 [^62]: Nuovo testo giusta la cifra I dell’O del 29 giu. 2022, in vigore dal 1° set. 2022 (RU 2022 458).
 [^63]: Cfr. nota a piè di pagina relativa all’art. 15bbis cpv. 3.
 [^64]: Nuovo testo giusta la cifra I dell’O del 29 giu. 2022, in vigore dal 1° set. 2022 (RU 2022 458).
@@ -1334,59 +1348,64 @@ Gli accordi di associazione a Schengen comprendono gli accordi seguenti:
 [^78]: RS 631.062
 [^79]: Introdotta dalla cifra I dell’O del 24 nov. 2010, in vigore dal 1° gen. 2011 (RU 2010 5769).
 [^80]: Nuovo testo giusta la cifra I dell’O del 15 ago. 2018, in vigore dal 15 set. 2018 (RU 2018 3119).
-[^81]: Nuovo testo giusta la cifra I 3 dell’O del 1° feb. 2017 sull’attuazione dell’espulsione giudiziaria, in vigore dal 1° mar. 2017 (RU 2017 563).
+[^81]: Nuovo testo giusta la cifra I n. 3 dell’O del 1° feb. 2017 sull’attuazione dell’espulsione giudiziaria, in vigore dal 1° mar. 2017 (RU 2017 563).
 [^82]: Nuovo testo giusta la cifra I dell’O dell’8 giu. 2018, in vigore dal 1° mar. 2019 (RU 2018 2849).
 [^83]: Nuovo testo giusta la cifra I dell’O del 15 ago. 2018, in vigore dal 15 set. 2018 (RU 2018 3119).
-[^84]: Nuovo testo giusta la cifra I 3 dell’O del 1° feb. 2017 sull’attuazione dell’espulsione giudiziaria, in vigore dal 1° mar. 2017 (RU 2017 563).
+[^84]: Nuovo testo giusta la cifra I n. 3 dell’O del 1° feb. 2017 sull’attuazione dell’espulsione giudiziaria, in vigore dal 1° mar. 2017 (RU 2017 563).
 [^85]: Nuovo testo giusta la cifra I dell’O dell’8 giu. 2018, in vigore dal 1° mar. 2019 (RU 2018 2849).
 [^86]: Nuovo testo giusta la cifra I dell’O del 15 ago. 2018, in vigore dal 15 set. 2018 (RU 2018 3119).
 [^87]: Nuovo testo giusta la cifra I dell’O del 15 ago. 2018, in vigore dal 15 set. 2018 (RU 2018 3119).
 [^88]: Introdotta dalla cifra I dell’O del 26 mar. 2014, in vigore dal 1° feb. 2014 (RU 2014 865).
-[^89]: Nuovo testo giusta la cifra I 3 dell’O del 1° feb. 2017 sull’attuazione dell’espulsione giudiziaria, in vigore dal 1° mar. 2017 (RU 2017 563).
-[^90]: Nuovo testo giusta la cifra I 3 dell’O del 1° feb. 2017 sull’attuazione dell’espulsione giudiziaria, in vigore dal 1° mar. 2017 (RU 2017 563).
+[^89]: Nuovo testo giusta la cifra I n. 3 dell’O del 1° feb. 2017 sull’attuazione dell’espulsione giudiziaria, in vigore dal 1° mar. 2017 (RU 2017 563).
+[^90]: Nuovo testo giusta la cifra I n. 3 dell’O del 1° feb. 2017 sull’attuazione dell’espulsione giudiziaria, in vigore dal 1° mar. 2017 (RU 2017 563).
 [^91]: RS 341
 [^92]: Nuovo testo giusta la cifra I dell’O dell’8 giu. 2018, in vigore dal 1° mar. 2019 (RU 2018 2849).
 [^93]: RS 341
 [^94]: RS 341.1
 [^95]: RS 341
 [^96]: RS 341.1
-[^97]: Introdotta dalla cifra I dell’O del 25 ott. 2017 (RU 2017 6167). Nuovo testo giusta la cifra I dell’O del 18 mar. 2022, in vigore dal 1° mag. 2022 (RU 2022 202).
-[^98]: Nuovo testo giusta la cifra I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008 (RU 2007 5567).
-[^99]: Nuovo testo giusta la cifra I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008 (RU 2007 5567).
-[^100]: Nuovo testo giusta la cifra I dell’O del 25 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6167).
-[^101]: Abrogato dalla cifra I dell’O del 24 ott. 2007, con effetto dal 1° gen. 2008 (RU 2007 5567).
-[^102]: Nuovo testo giusta la cifra I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008 (RU 2007 5567).
-[^103]: Nuovo testo giusta la cifra I 4 dell’O del 15 ott. 2008 sugli adeguamenti alla legge federale sui sistemi d’informazione di polizia della Confederazione, in vigore dal 5 dic. 2008 (RU 2008 4943).
-[^104]: Abrogato dalla cifra I dell’O del 19 feb. 2020, con effetto dal 1° apr. 2020 (RU 2020 887).
-[^105]: Nuovo testo giusta la cifra I dell’O del 1° mag. 2024, in vigore dal 1° giu. 2024 (RU 2024 191).
-[^106]: RS 142.311
-[^107]: Abrogati dalla cifra I dell’O del 24 ott. 2007, con effetto dal 1° gen. 2008 (RU 2007 5567).
-[^108]: Abrogato dalla cifra I dell’O del 1° mag. 2024, con effetto dal 1° giu. 2024 (RU 2024 191).
-[^109]: Abrogato dalla cifra I dell’O del 24 ott. 2007, con effetto dal 1° gen. 2008 (RU 2007 5567).
-[^110]: Nuovo testo giusta la cifra I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008 (RU 2007 5567).
-[^111]: Introdotto dalla cifra I dell’O del 24 ott. 2007 (RU 2007 5567). Nuovo testo giusta l’all. 4 n. 2 dell’O del 14 nov. 2012 concernente il rilascio di documenti di viaggio per stranieri, in vigore dal 1° dic. 2012 (RU 2012 6049).
-[^112]: Nuovo testo giusta la cifra I 3 dell’O del 1° feb. 2017 sull’attuazione dell’espulsione giudiziaria, in vigore dal 1° mar. 2017 (RU 2017 563).
-[^113]: Nuovo testo giusta la cifra I 3 dell’O del 1° feb. 2017 sull’attuazione dell’espulsione giudiziaria, in vigore dal 1° mar. 2017 (RU 2017 563).
-[^114]: Abrogata dalla cifra I dell’O del 26 mar. 2014, con effetto dal 1° feb. 2014 (RU 2014 865).
-[^115]: Nuovo testo giusta la cifra I dell’O del 15 ago. 2018, in vigore dal 15 set. 2018 (RU 2018 3119).
-[^116]: RS 143.5
+[^97]: Introdotta dalla cifra I dell’O del 20 mag. 2026, in vigore dal 12 giu. 2026 (RU 2026 263).
+[^98]: RS 142.314
+[^99]: Introdotta dalla cifra I dell’O del 25 ott. 2017 (RU 2017 6167). Nuovo testo giusta la cifra I dell’O del 18 mar. 2022, in vigore dal 1° mag. 2022 (RU 2022 202).
+[^100]: Nuovo testo giusta la cifra I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008 (RU 2007 5567).
+[^101]: Nuovo testo giusta la cifra I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008 (RU 2007 5567).
+[^102]: Nuovo testo giusta la cifra I dell’O del 25 ott. 2017, in vigore dal 1° gen. 2018 (RU 2017 6167).
+[^103]: Abrogato dalla cifra I dell’O del 24 ott. 2007, con effetto dal 1° gen. 2008 (RU 2007 5567).
+[^104]: Nuovo testo giusta la cifra I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008 (RU 2007 5567).
+[^105]: Nuovo testo giusta la cifra I n. 4 dell’O del 15 ott. 2008 sugli adeguamenti alla legge federale sui sistemi d’informazione di polizia della Confederazione, in vigore dal 5 dic. 2008 (RU 2008 4943).
+[^106]: Abrogato dalla cifra I dell’O del 19 feb. 2020, con effetto dal 1° apr. 2020 (RU 2020 887).
+[^107]: Nuovo testo giusta la cifra I dell’O del 1° mag. 2024, in vigore dal 1° giu. 2024 (RU 2024 191).
+[^108]: RS 142.311
+[^109]: Abrogati dalla cifra I dell’O del 24 ott. 2007, con effetto dal 1° gen. 2008 (RU 2007 5567).
+[^110]: Abrogato dalla cifra I dell’O del 1° mag. 2024, con effetto dal 1° giu. 2024 (RU 2024 191).
+[^111]: Abrogato dalla cifra I dell’O del 24 ott. 2007, con effetto dal 1° gen. 2008 (RU 2007 5567).
+[^112]: Nuovo testo giusta la cifra I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008 (RU 2007 5567).
+[^113]: Introdotto dalla cifra I dell’O del 24 ott. 2007 (RU 2007 5567). Nuovo testo giusta l’all. 4 n. 2 dell’O del 14 nov. 2012 concernente il rilascio di documenti di viaggio per stranieri, in vigore dal 1° dic. 2012 (RU 2012 6049).
+[^114]: Nuovo testo giusta la cifra I n. 3 dell’O del 1° feb. 2017 sull’attuazione dell’espulsione giudiziaria, in vigore dal 1° mar. 2017 (RU 2017 563).
+[^115]: Nuovo testo giusta la cifra I n. 3 dell’O del 1° feb. 2017 sull’attuazione dell’espulsione giudiziaria, in vigore dal 1° mar. 2017 (RU 2017 563).
+[^116]: Abrogata dalla cifra I dell’O del 26 mar. 2014, con effetto dal 1° feb. 2014 (RU 2014 865).
 [^117]: Nuovo testo giusta la cifra I dell’O del 15 ago. 2018, in vigore dal 15 set. 2018 (RU 2018 3119).
-[^118]: Introdotta dalla cifra I dell’O del 24 nov. 2010, in vigore dal 1° gen. 2011 (RU 2010 5769).
-[^119]: Nuovo testo giusta la cifra I dell’O del 29 giu. 2022, in vigore dal 1° set. 2022 (RU 2022 458).
-[^120]: Nuovo testo giusta la cifra I dell’O del 29 giu. 2022, in vigore dal 1° set. 2022 (RU 2022 458).
-[^121]: Introdotta dalla cifra I dell’O dell’8 giu. 2018, in vigore dal 1° mar. 2019 (RU 2018 2849).
-[^122]: Introdotta dalla cifra I dell’O dell’8 giu. 2018, in vigore dal 1° mar. 2019 (RU 2018 2849).
-[^123]: RS 142.312
-[^124]: [RU 1987 1669, 1990 1579, 1991 1165, 1995 5041]
-[^125]: Introdotto dalla cifra I 2 dell’O dell’8 nov. 2006 concernente la modifica di ordinanze nel contesto della messa in vigore parziale delle modifiche del 16 dic. 2005 della L sull’asilo, della L sull’assicurazione malattie e della L sull’assicurazione per la vecchiaia e per i superstiti, in vigore dal 1° gen. 2007 (RU 2006 4739).
-[^126]: RU 2004 1649
-[^127]: [CS 1 117; RU 1949 225; 1987 1665; 1988 332; 1990 1587 art. 3 cpv. 2; 1991 362 cifra II 11, 1034 cifra III; 1995 146; 1999 1111, 2253, 2262 all. n. 1; 2000 1891 cifra IV 2; 2002 685 cifra I 1, 701 cifra I 1, 3988 all. n. 3; 2003 4557 all. cifra II 2; 2004 1633 cifra I I 1, 4655 cifra I 1; 2005 5685 all. n. 2; 2006 979 art. 2 n. 1, 1931 art. 18 n. 1, 2197 all. n. 3, 3459 all. n. 1, 4745 all. n. 1; 2007 359 all. n. 1. RU 2007 5437 all. cifra I]. Vedi ora: la LF del 16 dic. 2005 sugli stranieri e la loro integrazione (RS 142.20).
-[^128]: RU 2006 927
-[^129]: RU 2004 1649
-[^130]: RS 142.312
-[^131]: RS 0.362.31
-[^132]: RS 0.362.1
-[^133]: RS 0.362.11
-[^134]: RS 0.362.32
-[^135]: RS 0.362.33
-[^136]: RS 0.362.311
+[^118]: RS 143.5
+[^119]: Nuovo testo giusta la cifra I dell’O del 15 ago. 2018, in vigore dal 15 set. 2018 (RU 2018 3119).
+[^120]: Introdotta dalla cifra I dell’O del 24 nov. 2010, in vigore dal 1° gen. 2011 (RU 2010 5769).
+[^121]: Nuovo testo giusta la cifra I dell’O del 29 giu. 2022, in vigore dal 1° set. 2022 (RU 2022 458).
+[^122]: Nuovo testo giusta la cifra I dell’O del 29 giu. 2022, in vigore dal 1° set. 2022 (RU 2022 458).
+[^123]: Nuovo testo giusta la cifra I dell’O del 6 mag. 2026, in vigore dal 12 giu. 2026 (RU 2026 241).
+[^124]: Introdotta dalla cifra I dell’O dell’8 giu. 2018, in vigore dal 1° mar. 2019 (RU 2018 2849).
+[^125]: Introdotta dalla cifra I dell’O dell’8 giu. 2018, in vigore dal 1° mar. 2019 (RU 2018 2849).
+[^126]: RS 142.312
+[^127]: Introdotta dalla cifra I dell’O del 6 mag. 2026, in vigore dal 12 giu. 2026 (RU 2026 241).
+[^128]: Regolamento (UE) 2016/399 del Parlamento europeo e del Consiglio, del 9 marzo 2016, che istituisce un codice comunitario relativo al regime di attraversamento delle frontiere da parte delle persone (codice frontiere Schengen), versione della GU L 77 del 23.3.2016, pag. 1; modificato da ultimo dal regolamento (UE) 2024/1717, GU L, 2024/1717 del 20.6.2024.
+[^129]: [RU 1987 1669, 1990 1579, 1991 1165, 1995 5041]
+[^130]: Introdotto dalla cifra I n. 2 dell’O dell’8 nov. 2006 concernente la modifica di ordinanze nel contesto della messa in vigore parziale delle modifiche del 16 dic. 2005 della L sull’asilo, della L sull’assicurazione malattie e della L sull’assicurazione per la vecchiaia e per i superstiti, in vigore dal 1° gen. 2007 (RU 2006 4739).
+[^131]: RU 2004 1649
+[^132]: [CS 1 117; RU 1949 225; 1987 1665; 1988 332; 1990 1587 art. 3 cpv. 2; 1991 362 cifra II n. 11, 1034 cifra III; 1995 146; 1999 1111, 2253, 2262 all. n. 1; 2000 1891 cifra IV n. 2; 2002 685 cifra I n. 1, 701 cifra I n. 1, 3988 all. n. 3; 2003 4557 all. cifra II n. 2; 2004 1633 cifra I I 1, 4655 cifra I n. 1; 2005 5685 all. n. 2; 2006 979 art. 2 n. 1, 1931 art. 18 n. 1, 2197 all. n. 3, 3459 all. n. 1, 4745 all. n. 1; 2007 359 all. n. 1. RU 2007 5437 all. cifra I]. Vedi ora: la LF del 16 dic. 2005 sugli stranieri e la loro integrazione (RS 142.20).
+[^133]: RU 2006 927
+[^134]: RU 2004 1649
+[^135]: RS 142.312
+[^136]: RS 0.362.31
+[^137]: RS 0.362.1
+[^138]: RS 0.362.11
+[^139]: RS 0.362.32
+[^140]: RS 0.362.33
+[^141]: RS 0.362.311
