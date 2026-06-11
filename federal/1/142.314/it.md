@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/361"
 title: "Ordinanza 3 dell' 11 agosto 1999 sull'asilo relativa al trattamento di dati personali (Ordinanza 3 sull'asilo, OAsi 3)"
 short: "OAsi 3"
 lang: "it"
-version: "2025-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/361/20250401/it/xml/fedlex-data-admin-ch-eli-cc-1999-361-20250401-it-xml-5.xml"
+version: "2026-06-12"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/361/20260612/it/xml/fedlex-data-admin-ch-eli-cc-1999-361-20260612-it-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza 3 sull’asilo<br>relativa al trattamento di dati personali
 
 (Ordinanza 3 sull’asilo, OAsi 3)
 
-dell’11 agosto 1999 (Stato 1° aprile 2025)
+dell’11 agosto 1999 (Stato 12 giugno 2026)
 
 Il Consiglio federale svizzero,
 
@@ -32,72 +32,74 @@ ordina:
 
 ###### Art. 1a[^3] Sistemi d’informazione (art. 96 e 99a–102 LAsi; art. 2 LSISA[^4])
 
-La Segreteria di Stato della migrazione (SEM)[^5] gestisce, per l’adempimento dei suoi compiti legali, i seguenti sistemi d’informazione:
+<sup>1</sup>
 
-- a. sistema d’informazione centrale sulla migrazione (SIMIC) conformemente all’ordinanza SIMIC del 12 aprile 2006[^6];
-- b.[^7] banca dati Kompass;
+La Segreteria di Stato della migrazione (SEM) gestisce, per l’adempimento dei suoi compiti legali, i seguenti sistemi d’informazione:
+
+- a. sistema d’informazione centrale sulla migrazione (SIMIC) conformemente all’ordinanza SIMIC del 12 aprile 2006[^5];
+- b. banca dati Kompass;
 - c. amministrazione dei prestiti;
-- d.[^8] ...
-- e.[^9] banca dati sul finanziamento, la statistica e il controlling (FiSCo);
-- f. banca dati sui casi medici;
-- g. banca dati Aiuto individuale al ritorno;
-- h.[^10] ...
-- i. sistema d’informazione per i centri della Confederazione[^11] e per gli alloggi negli aeroporti (MIDES);
-- j.[^12] sistema d’informazione AURORA conformemente all’articolo 12 dell’ordinanza dell’11 agosto 1999[^13] concernente l’esecuzione dell’allontanamento e dell’espulsione di stranieri
-- k.[^14] banca dati sul pool d’interpreti (DOPO);
-- l.[^15] lo strumento di gestione dei termini (tool FM)*.*
+- d. banca dati sul finanziamento, la statistica e il controlling (FiSCo);
+- e. banca dati sui casi medici;
+- f. banca dati Aiuto individuale al ritorno;
+- g. sistema d’informazione per i centri della Confederazione e per gli alloggi negli aeroporti (MIDES);
+- h. sistema d’informazione eRetour conformemente all’articolo 12 dell’ordinanza dell’11 agosto 1999[^6] concernente l’esecuzione dell’allontanamento e dell’espulsione di stranieri;
+- i. banca dati sul pool d’interpreti (DOPO);
+- j. strumento di gestione dei termini (tool FM).
 
-###### Art. 1b[^16] Banca dati Kompass[^17]
+<sup>2</sup> Partecipa alla gestione di Eurodac nel quadro dei propri compiti nel settore degli stranieri e dell’asilo.
 
-<sup>1</sup> Nella banca dati Kompass sono raccolti documenti contenenti informazioni sui Paesi d’origine dei richiedenti l’asilo.[^18]
+###### Art. 1b[^7] Banca dati Kompass[^8]
 
-<sup>2</sup> Non vi figurano dati personali particolarmente degni di protezione.[^19] Se un documento proveniente da una fonte non pubblica contiene nomi di persone, il documento è anonimizzato prima di essere registrato nel sistema.
+<sup>1</sup> Nella banca dati Kompass sono raccolti documenti contenenti informazioni sui Paesi d’origine dei richiedenti l’asilo.[^9]
+
+<sup>2</sup> Non vi figurano dati personali particolarmente degni di protezione.[^10] Se un documento proveniente da una fonte non pubblica contiene nomi di persone, il documento è anonimizzato prima di essere registrato nel sistema.
 
 <sup>3</sup> Hanno accesso ai dati i collaboratori della SEM e del Tribunale amministrativo federale.
 
 <sup>4</sup>
 
-La SEM può rendere accessibili le informazioni registrate in Kompass alle seguenti autorità mediante procedura di richiamo:[^20]
+La SEM può rendere accessibili le informazioni registrate in Kompass alle seguenti autorità mediante procedura di richiamo:[^11]
 
 - a. alle autorità cantonali degli stranieri;
 - b. ai rappresentanti delle autorità dell’amministrazione federale che per adempiere i loro compiti abbisognano di informazioni relative ai Paesi d’origine dei richiedenti l’asilo;
 - c. alle autorità analoghe di Stati esteri nonché alle organizzazioni internazionali con le quali la Svizzera intrattiene uno scambio istituzionalizzato di informazioni sui Paesi.
 
-###### Art. 1c[^21] Amministrazione dei prestiti
+###### Art. 1c[^12] Amministrazione dei prestiti
 
 <sup>1</sup> L’amministrazione dei prestiti gestisce i prestiti concessi ai rifugiati riconosciuti.
 
 <sup>2</sup> Hanno accesso ai dati i collaboratori della SEM che si occupano dell’amministrazione dei prestiti.
 
-###### Art. 1d[^22]
+###### Art. 1d[^13]
 
-###### Art. 1e[^23] Banca dati FiSCo
+###### Art. 1e[^14] Banca dati FiSCo
 
-<sup>1</sup> Nella banca dati FiSCo sono registrati i dati necessari per il versamento delle somme forfettarie di cui agli articoli 20, 22–24*a*, 26–29 e 31 dell’ordinanza 2 dell’11 agosto 1999[^24] sull’asilo (OAsi 2) e all’articolo 15 dell’ordinanza del 15 agosto 2018[^25] sull’integrazione degli stranieri (OIntS) nonché per le analisi statistiche concernenti tali somme.[^26]
+<sup>1</sup> Nella banca dati FiSCo sono registrati i dati necessari per il versamento delle somme forfettarie di cui agli articoli 20, 22–24*a*, 26–29 e 31 dell’ordinanza 2 dell’11 agosto 1999[^15] sull’asilo (OAsi 2) e all’articolo 15 dell’ordinanza del 15 agosto 2018[^16] sull’integrazione degli stranieri (OIntS) nonché per le analisi statistiche concernenti tali somme.[^17]
 
-<sup>2</sup> La banca dati FiSCo dispone di un’interfaccia con il sistema SIMIC per consultare i seguenti dati personali di richiedenti l’asilo, persone ammesse provvisoriamente, persone bisognose di protezione, rifugiati e apolidi: cognome, nome, data di nascita, sesso, cittadinanza, indirizzo di domicilio (dal – al), numero SIMIC, numero N, data d’entrata in Svizzera, stato della procedura (con data), tipo d’affare (con data), modalità di trattamento (con data), passaggio in giudicato delle decisioni nella procedura d’asilo (con data), allontanamento e termine di partenza, codice d’ammissione, scopo del soggiorno, categoria di permesso (con data), data e motivo della partenza, impiego asilo e impiego LStrI (dal – al), numero AVS, attribuzione e ripartizione (con data).[^27]
+<sup>2</sup> La banca dati FiSCo dispone di un’interfaccia con il sistema SIMIC per consultare i seguenti dati personali di richiedenti l’asilo, persone ammesse provvisoriamente, persone bisognose di protezione, rifugiati e apolidi: cognome, nome, data di nascita, sesso, cittadinanza, indirizzo di domicilio (dal – al), numero SIMIC, numero N, data d’entrata in Svizzera, stato della procedura (con data), tipo d’affare (con data), modalità di trattamento (con data), passaggio in giudicato delle decisioni nella procedura d’asilo (con data), allontanamento e termine di partenza, codice d’ammissione, scopo del soggiorno, categoria di permesso (con data), data e motivo della partenza, impiego asilo e impiego LStrI (dal – al), numero AVS, attribuzione e ripartizione (con data).[^18]
 
 <sup>3</sup> Hanno accesso ai dati i collaboratori della SEM che si occupano del versamento delle somme forfettarie e delle relative analisi statistiche.
 
 <sup>4</sup> I collaboratori del Cantone incaricati dell’attuazione di questo sussidio hanno un accesso in modalità lettura ai dati relativi al loro Cantone limitato agli ultimi quattro anni civili.
 
-<sup>5</sup> Tutte le persone che hanno diritti di scrittura e lettura in FiSCo possono registrarvi osservazioni supplementari riguardanti il finanziamento di un caso specifico.[^28]
+<sup>5</sup> Tutte le persone che hanno diritti di scrittura e lettura in FiSCo possono registrarvi osservazioni supplementari riguardanti il finanziamento di un caso specifico.[^19]
 
-###### Art. 1f[^29] Banca dati sui casi medici
+###### Art. 1f[^20] Banca dati sui casi medici
 
 <sup>1</sup> La banca dati sui casi medici contiene fatti e decisioni relativi ai casi medici. Essa è intesa ad agevolare una prassi unitaria riguardo ai casi medici.
 
 <sup>2</sup> Hanno accesso ai dati i collaboratori della SEM che si occupano dei casi medici.
 
-###### Art. 1g[^30] Banca dati Aiuto individuale al ritorno
+###### Art. 1g[^21] Banca dati Aiuto individuale al ritorno
 
 <sup>1</sup> Nella banca dati Aiuto individuale al ritorno sono registrati i conteggi degli aiuti individuali al ritorno versati ai richiedenti l’asilo.
 
 <sup>2</sup> Hanno accesso alla banca dati i collaboratori della SEM che si occupano del controllo e della valutazione dell’aiuto individuale al ritorno.
 
-###### Art. 1h[^31]
+###### Art. 1h[^22]
 
-###### Art. 1i[^32] Sistema d’informazione MIDES (art. 99a cpv. 3, 99b, 99c e 99d cpv. 1 LAsi)
+###### Art. 1i[^23] Sistema d’informazione MIDES (art. 99a cpv. 3, 99b, 99c e 99d cpv. 1 LAsi)
 
 <sup>1</sup> MIDES serve al trattamento dei dati personali relativi ai richiedenti l’asilo e alle persone bisognose di protezione.
 
@@ -105,11 +107,11 @@ La SEM può rendere accessibili le informazioni registrate in Kompass alle segue
 
 <sup>3</sup> La SEM stabilisce in un apposito regolamento in particolare le misure organizzative e tecniche da adottare allo scopo di evitare il trattamento non autorizzato dei dati e disciplina la verbalizzazione automatica del trattamento dei dati e la sicurezza dei dati.
 
-###### Art. 1j[^33] Banca dati DOPO
+###### Art. 1j[^24] Banca dati DOPO
 
 <sup>1</sup>
 
-Nella banca dati DOPO sono registrati i dati relativi alle persone indispensabili per la pianificazione e l’attuazione delle audizioni, segnatamente:[^34]
+Nella banca dati DOPO sono registrati i dati relativi alle persone indispensabili per la pianificazione e l’attuazione delle audizioni, segnatamente:[^25]
 
 - a. generalità;
 - b. piani d’impiego; e
@@ -120,8 +122,8 @@ Nella banca dati DOPO sono registrati i dati relativi alle persone indispensabil
   - 3. specialista in materia di provenienza,
   - 4. esperto LINGUA,
   - 5. intervistatore LINGUA,
-  - 6.[^35] valutatore di prestazioni d’interpretariato,
-  - 7.[^36] incaricato dell’audizione nel pool degli auditori.
+  - 6.[^26] valutatore di prestazioni d’interpretariato,
+  - 7.[^27] incaricato dell’audizione nel pool degli auditori.
 
 <sup>2</sup> Hanno accesso a questi dati i collaboratori della SEM che si occupano della pianificazione e dell’attuazione delle audizioni nonché della retribuzione secondo il capoverso 1 lettera c.
 
@@ -132,7 +134,7 @@ I fornitori di prestazioni incaricati della consulenza e della rappresentanza le
 - a. diritto d’accesso al piano d’impiego dei rappresentanti legali della loro organizzazione e della loro regione, contenente i colloqui previsti e le disponibilità;
 - b. diritto di lettura dei colloqui previsti;
 - c. diritto di registrare e di modificare nel loro piano d’impiego personale le disponibilità dei rappresentanti legali della loro organizzazione e della loro regione;
-- d. diritto di lettura del piano d’impiego della loro regione.[^37]
+- d. diritto di lettura del piano d’impiego della loro regione.[^28]
 
 <sup>3</sup>
 
@@ -143,9 +145,9 @@ Le persone seguenti hanno accesso esclusivamente ai propri piani d’impiego:
 - c. specialista in materia di provenienza;
 - d. esperto LINGUA;
 - e. intervistatore LINGUA;
-- f.[^38] valutatore di prestazioni d’interpretariato;
-- g.[^39] incaricato dell’audizione nel pool degli auditori;
-- h.[^40] rappresentante legale.
+- f.[^29] valutatore di prestazioni d’interpretariato;
+- g.[^30] incaricato dell’audizione nel pool degli auditori;
+- h.[^31] rappresentante legale.
 
 <sup>4</sup>
 
@@ -153,9 +155,9 @@ La banca dati DOPO presenta le seguenti interfacce:
 
 - a. con il sistema SIMIC, per consultare i dati dei richiedenti l’asilo necessari per la pianificazione dell’audizione, in particolare i numeri di riferimento, la nazionalità, la lingua nonché la data e il luogo in cui è stata depositata la domanda d’asilo;
 - b. con il sistema di gestione del personale BV PLUS, per trasferire i dati rilevanti per la retribuzione secondo il capoverso 1 lettera c;
-- c.[^41] con il sistema standardizzato GEVER Confederazione, per la gestione elettronica dei fascicoli personali e per garantire miglioramenti nella gestione dei processi.
+- c.[^32] con il sistema standardizzato GEVER Confederazione, per la gestione elettronica dei fascicoli personali e per garantire miglioramenti nella gestione dei processi.
 
-###### Art. 1k[^42] Tool FM
+###### Art. 1k[^33] Tool FM
 
 <sup>1</sup> Il tool FM presenta interfacce con i sistemi SIMIC, MIDES e DOPO per la visualizzazione centralizzata dei dati pertinenti indispensabili alla procedura d’asilo.
 
@@ -167,7 +169,23 @@ La banca dati DOPO presenta le seguenti interfacce:
 
 <sup>5</sup> La SEM stabilisce in un apposito regolamento in particolare le misure organizzative e tecniche da adottare allo scopo di evitare il trattamento non autorizzato dei dati e disciplina la verbalizzazione automatica del trattamento dei dati e la sicurezza dei dati.
 
-###### Art. 2[^43] Divieto di comunicare i dati (art. 97 cpv. 1 e 2 LAsi)
+###### Art. 1l[^34] Eurodac
+
+<sup>1</sup> Eurodac contiene i dati di cui all’allegato 1.
+
+<sup>2</sup>
+
+Per i seguenti gruppi di persone, a contare dalla comunicazione dei dati biometrici a Eurodac la durata di conservazione dei dati Eurodac è di:
+
+- a. richiedenti l’asilo, dieci anni;
+- b. persone ammesse in un programma di ammissione di gruppi di rifugiati, cinque anni;
+- c. persone alle quali è stata rifiutata l’ammissione in un gruppo di rifugiati oppure la cui procedura di ammissione è stata sospesa, tre anni;
+- d. persone alle quali è stata concessa protezione nel quadro della determinazione di un gruppo di rifugiati, cinque anni;
+- e. persone sbarcate a seguito di un’operazione di ricerca e soccorso, cinque anni.
+
+<sup>3</sup> I dati biometrici rilevati ai fini dell’esecuzione di una procedura di ammissione di gruppi di rifugiati non sono trasmessi a Eurodac.
+
+###### Art. 2[^35] Divieto di comunicare i dati (art. 97 cpv. 1 e 2 LAsi)
 
 Le autorità federali e cantonali che intendono comunicare al Paese d’origine o di provenienza dati di richiedenti l’asilo, rifugiati riconosciuti e persone bisognose di protezione che si trovano in Svizzera devono dapprima accertarsi presso la SEM che in primo grado la domanda d’asilo è stata respinta o è stata emanata una decisione di non entrata nel merito o che con la comunicazione non mettono in pericolo né le persone interessate né i loro congiunti.
 
@@ -175,26 +193,26 @@ Le autorità federali e cantonali che intendono comunicare al Paese d’origine 
 
 Se per l’esecuzione di un allontanamento è necessario trasmettere al Paese d’origine o di provenienza le impronte digitali della persona interessata, da tale trasmissione non deve trasparire che la persona interessata ha presentato una domanda d’asilo in Svizzera.
 
-###### Art. 4[^44] Collaborazione con le autorità preposte al perseguimento penale (art. 98a LAsi)
+###### Art. 4[^36] Collaborazione con le autorità preposte al perseguimento penale (art. 98a LAsi)
 
-La SEM comunica alle competenti autorità preposte al perseguimento penale informazioni e mezzi di prova qualora sussistano seri motivi di sospettare che sia stato commesso un crimine di cui all’articolo 1 capoverso F lettere a e c della Convenzione del 28 luglio 1951[^45] sullo statuto dei rifugiati.
+La SEM comunica alle competenti autorità preposte al perseguimento penale informazioni e mezzi di prova qualora sussistano seri motivi di sospettare che sia stato commesso un crimine di cui all’articolo 1 capoverso F lettere a e c della Convenzione del 28 luglio 1951[^37] sullo statuto dei rifugiati.
 
-###### Art. 5[^46] Dati biometrici (art. 98b LAsi)
+###### Art. 5[^38] Dati biometrici (art. 98b LAsi)
 
 <sup>1</sup>
 
 Per accertare l’identità di richiedenti l’asilo e persone bisognose di protezione le autorità competenti possono rilevare i seguenti dati biometrici:
 
 - a. impronte digitali;
-- b. fotografie.
+- b.[^39] immagini del volto.
 
-<sup>2</sup> L’accesso ai dati di cui al capoverso 1 è retto dall’allegato 1 dell’ordinanza del 12 aprile 2006[^47] concernente il sistema d’informazione centrale sulla migrazione (ordinanza SIMIC). I dati biometrici sono registrati nel sistema AFIS. Esso non contiene dati personali relativi agli interessati.
+<sup>2</sup> L’accesso ai dati di cui al capoverso 1 è retto dall’allegato 1 dell’ordinanza del 12 aprile 2006[^40] concernente il sistema d’informazione centrale sulla migrazione (ordinanza SIMIC). I dati biometrici sono registrati nel sistema AFIS. Esso non contiene dati personali relativi agli interessati.
 
-###### Art. 6[^48] Esame dei dati biometrici (art. 99 LAsi e art. 13 cpv. 2 LSISA<sup>[^49]</sup>)
+###### Art. 6[^41] Esame dei dati biometrici (art. 99 LAsi e art. 13 cpv. 2 LSISA<sup>[^42]</sup>)
 
-<sup>1</sup> Non sono rilevati i dati biometrici di fanciulli di età inferiore a 14 anni accompagnati da un genitore.
+<sup>1</sup> Non sono rilevati i dati biometrici di fanciulli di età inferiore a sei anni accompagnati da un genitore.[^43]
 
-<sup>2</sup> Sono rilevati i dati biometrici di fanciulli di età inferiore a 14 anni non accompagnati unicamente se l’esame di tali dati consente di dedurre informazioni sulla loro identità.
+<sup>2</sup> …[^44]
 
 <sup>3</sup> Nei casi in cui la domanda è presentata dall’estero, al confine, all’aeroporto o in un Cantone, spetta alle autorità ivi competenti rilevare i dati biometrici.
 
@@ -206,24 +224,65 @@ Per accertare l’identità di richiedenti l’asilo e persone bisognose di prot
 
 <sup>7</sup> Se dati biometrici di uffici di polizia esteri (INTERPOL) concordano con quelli della SEM, quest’ultima decide, giusta l’articolo 97 capoverso 1 della LAsi, circa l’ammissibilità della trasmissione del risultato alle autorità estere.
 
-###### Art. 6a[^50] Comunicazione di dati personali a uno Stato non vincolato da alcun accordo di associazione alla normativa di Schengen (art. 102c cpv. 3 e 4 LAsi)
+###### Art. 6a[^45] Comunicazione di dati personali a uno Stato non-Dublino (art. 102c cpv. 3 e 4 LAsi)[^46]
 
-È data una protezione adeguata dei dati della persona interessata ai sensi dell’articolo 102*c* capoverso 3 LAsi se le garanzie adeguate adempiono i requisiti degli articoli 9–12 dell’ordinanza del 31 agosto 2022<sup>[^51]</sup> sulla protezione dei dati (OPDa).
+È data una protezione adeguata dei dati della persona interessata ai sensi dell’articolo 102*c* capoverso 3 LAsi se le garanzie adeguate adempiono i requisiti degli articoli 9–12 dell’ordinanza del 31 agosto 2022<sup>[^47]</sup> sulla protezione dei dati (OPDa).
 
-###### Art. 6b[^52] Comunicazione di dati a uno Stato Dublino
+###### Art. 6b[^48] Comunicazione di dati prima del trasferimento nello Stato Dublino competente
 
-<sup>1</sup>
+<sup>1</sup> Prima del trasferimento di un richiedente l’asilo nello Stato Dublino competente, la SEM comunica i dati personali di cui all’allegato V del regolamento di esecuzione (UE) 2025/2055[^49] tramite la linea di comunicazione elettronica secondo l’articolo 1 di tale regolamento di esecuzione.
 
-Nel quadro dell’applicazione degli Accordi d’associazione alla normativa di Dublino[^53], prima del trasferimento di un richiedente l’asilo nel competente Stato vincolato da un accordo di associazione alla normativa di Dublino (Stato Dublino), la SEM deve comunicare a detto Stato i seguenti dati:
+<sup>2</sup> Per le persone che necessitano di assistenza medica o di un trattamento medico comunica inoltre le informazioni riguardanti lo stato di salute fisica e mentale della persona interessata, di cui all’allegato VIII del regolamento di esecuzione (UE) 2025/2055.
 
-- a. i dati personali di cui all’allegato VI del regolamento (CE) 1560/2003[^54]; e
-- b. le informazioni riguardanti lo stato di salute fisica e mentale della persona interessata, di cui all’allegato IX del regolamento (CE) 1560/2003, laddove siano necessarie ai fini dell’assistenza medica e del trattamento medico.
+<sup>3</sup> La procedura di comunicazione dei dati è retta dagli articoli 48 e 50 del regolamento (UE) 2024/1351[^50] nonché dagli articoli 3–5 e dal capo V del regolamento di esecuzione (UE) 2025/2055.
 
-<sup>2</sup> Le informazioni di cui al capoverso 1 lettera b possono essere trasmesse soltanto tra professionisti sanitari o tra persone soggette a un corrispondente segreto professionale e soltanto con il consenso esplicito della persona interessata o del suo rappresentante. Se, per motivi fisici o giuridici, la persona interessata non è in grado di dare il proprio consenso, le informazioni possono essere comunicate eccezionalmente senza consenso esplicito qualora la tutela di interessi vitali della persona interessata o di una terza persona lo richieda.
+###### Art. 6c[^51] Registrazione dei dati comunicati prima del trasferimento nello Stato Dublino competente
 
-<sup>3</sup> La procedura è retta dagli articoli 31 e 32 del regolamento (UE) 604/2013[^55] e dagli articoli 8 paragrafo 3 e 15*a* del regolamento (UE) 1560/2003.
+I dati di cui all’articolo 6*b* capoverso 1 lettera b sono registrati nel sistema d’informazione eRetour. Vanno cancellati al massimo 12 mesi dopo che la persona ha lasciato la Svizzera o dopo la costatazione del suo passaggio alla clandestinità.
 
-###### Art. 7 e 8[^56]
+###### Art. 6d[^52] Comunicazione di dati Eurodac a Stati non-Dublino
+
+<sup>1</sup> I dati trattati in Eurodac non possono essere comunicati a Stati non-Dublino, organizzazioni internazionali, enti privati e persone fisiche.
+
+<sup>2</sup>
+
+Per provare l’identità di cittadini di Stati terzi ai fini del rimpatrio è possibile comunicare in via eccezionale dati personali Eurodac a uno Stato non-Dublino, purché:
+
+- a. siano rispettate le condizioni di cui all’articolo 50 paragrafi 3 e 5 del regolamento (UE) 2024/1358[^53]; e
+- b. lo Stato che ha registrato i dati acconsenta alla comunicazione degli stessi.
+
+<sup>3</sup>
+
+Possono essere comunicati i seguenti dati rilevati in vista dell’esame di una domanda d’asilo, dell’accertamento dell’identità di cittadini di Stati terzi o apolidi soggiornanti illegalmente o dell’applicazione dei criteri del regolamento (UE) 2024/1351[^54]:
+
+- a. nome, cognome, cognome alla nascita, eventuali cognomi precedenti e «alias»;
+- b. sesso;
+- c. data, luogo e Paese di nascita;
+- d. cittadinanza;
+- e.
+  le seguenti indicazioni riguardanti il documento di viaggio:
+  - 1. tipo e numero del documento di viaggio,
+  - 2. data di scadenza,
+  - 3. autorità di rilascio,
+  - 4. Paese di rilascio;
+- f. dati biometrici di persone che chiedono protezione internazionale, persone cui è stata concessa protezione, persone ammesse nel quadro di un programma di ammissione di gruppi di rifugiati, persone soggiornanti illegalmente o persone registrate come sbarcate a seguito di un’operazione di ricerca e soccorso.
+
+<sup>4</sup>
+
+Contemporaneamente ai dati biometrici di cui al capoverso 3 lettera f possono essere comunicati:
+
+- a.
+  i seguenti metadati relativi ai dati biometrici:
+  - 1. data di rilevamento,
+  - 2. data di comunicazione a Eurodac;
+- b.
+  i seguenti dati relativi all’interessato:
+  - 1. Stato membro d’origine, luogo e data della registrazione, numero di riferimento assegnato dallo Stato membro d’origine,
+  - 2. una copia a colori scansionata di un documento di identità o di viaggio o di un altro documento che faciliti l’identificazione, accompagnata da un’indicazione della sua autenticità,
+  - 3. luogo e data dell’eventuale sbarco;
+- c. identificativo utente dell’operatore.
+
+###### Art. 7 e 8[^55]
 
 ###### Art. 9 Comunicazione in singoli casi
 
@@ -237,18 +296,18 @@ Nel quadro dell’applicazione degli Accordi d’associazione alla normativa di 
 
 <sup>2</sup> La consegna di liste con dati personali a privati è vietata.
 
-###### Art. 10a[^57] Valutazione di dati personali ottenuti grazie a supporti elettronici di dati (art. 8a cpv. 1 e 10 e art. 47 cpv. 3 LAsi)
+###### Art. 10a[^56] Valutazione di dati personali ottenuti grazie a supporti elettronici di dati (art. 8a cpv. 1 e 10 e art. 47 cpv. 3 LAsi)
 
 <sup>1</sup>
 
-Possono essere valutati i seguenti dati personali ottenuti grazie a supporti elettronici di dati, compresi i dati personali degni di particolare protezione ai sensi dell’articolo 5 lettera c della legge federale del 25 settembre 2020[^58] sulla protezione dei dati (LPD):
+Possono essere valutati i seguenti dati personali ottenuti grazie a supporti elettronici di dati, compresi i dati personali degni di particolare protezione ai sensi dell’articolo 5 lettera c della legge federale del 25 settembre 2020[^57] sulla protezione dei dati (LPD):
 
 - a. dati riguardanti l’identità e la cittadinanza; ne fanno parte, nello specifico, indirizzi, numeri telefonici, registrazioni di suoni e immagini nonché documenti;
 - b. dati riguardanti l’itinerario di viaggio; ne fanno parte, nello specifico, dati di navigazione e registrazioni di suoni e immagini nonché documenti.
 
-<sup>2</sup> Non possono essere valutati i dati personali rientranti nella sfera di protezione di un segreto professionale secondo l’articolo 321 del Codice penale[^59] cui la persona stessa è vincolata.
+<sup>2</sup> Non possono essere valutati i dati personali rientranti nella sfera di protezione di un segreto professionale secondo l’articolo 321 del Codice penale[^58] cui la persona stessa è vincolata.
 
-###### Art. 10b[^60] Autorizzazione per il trattamento di dati personali ottenuti grazie a supporti elettronici di dati (art. 8a cpv. 10 e art. 47 cpv. 2 LAsi)
+###### Art. 10b[^59] Autorizzazione per il trattamento di dati personali ottenuti grazie a supporti elettronici di dati (art. 8a cpv. 10 e art. 47 cpv. 2 LAsi)
 
 <sup>1</sup>
 
@@ -260,7 +319,7 @@ I dati personali ottenuti grazie a supporti elettronici di dati possono essere t
 
 <sup>2</sup> La SEM provvede affinché i collaboratori di cui al capoverso 1 beneficino della formazione inerente alla protezione dei dati necessaria per l’esercizio della loro attività.
 
-###### Art. 10c[^61] Esame della proporzionalità (art. 8 cpv. 1 lett. g e art. 8a cpv. 4 LAsi)
+###### Art. 10c[^60] Esame della proporzionalità (art. 8 cpv. 1 lett. g e art. 8a cpv. 4 LAsi)
 
 <sup>1</sup> Allo scopo di garantire la proporzionalità di una valutazione di dati occorre tenere conto delle informazioni e dichiarazioni fornite dall’interessato e dei documenti ufficiali quali atti di nascita o patenti di guida che permettono di trarre conclusioni inequivocabili sull’identità, la nazionalità o l’itinerario di viaggio. La SEM esamina se le informazioni desiderate possono essere acquisite tramite altre misure idonee, nello specifico quelle previste dall’articolo 26 capoverso 2 o 3 LAsi.
 
@@ -268,7 +327,7 @@ I dati personali ottenuti grazie a supporti elettronici di dati possono essere t
 
 <sup>3</sup> La SEM disciplina i dettagli procedurali a livello d’istruzione.
 
-###### Art. 10d[^62] Impiego di software per trattare i dati personali
+###### Art. 10d[^61] Impiego di software per trattare i dati personali
 
 <sup>1</sup> Per preparare la valutazione dei dati personali, la SEM può trattare i dati personali ottenuti grazie a supporti elettronici avvalendosi di un software. Il software utilizzato dev’essere conforme a uno standard forense.
 
@@ -278,7 +337,7 @@ I dati personali ottenuti grazie a supporti elettronici di dati possono essere t
 
 <sup>4</sup> I supporti elettronici di dati vanno restituiti all’interessato non appena l’impiego del software per il trattamento dei dati personali è terminato.
 
-###### Art. 10e[^63] Registrazione temporanea dei dati personali (art. 8a cpv. 5, 7 e 10 e art. 47 cpv. 2 LAsi)
+###### Art. 10e[^62] Registrazione temporanea dei dati personali (art. 8a cpv. 5, 7 e 10 e art. 47 cpv. 2 LAsi)
 
 <sup>1</sup> Se prevede una registrazione temporanea dei dati personali secondo l’articolo 8*a* capoverso 5 LAsi fino all’ulteriore valutazione, la SEM invita l’interessato a consegnarle i propri supporti elettronici di dati e a sbloccarli per la durata del processo di registrazione temporanea. Se ne esprime il desiderio esplicito, l’interessato può presenziare all’intero processo di registrazione dei suoi dati personali.
 
@@ -288,13 +347,13 @@ I dati personali ottenuti grazie a supporti elettronici di dati possono essere t
 
 <sup>4</sup> I dati possono essere registrati in via temporanea al più presto dopo l’esame della proporzionalità. La valutazione è eseguita il più celermente possibile dopo la registrazione temporanea.
 
-###### Art. 10f[^64] Consultazione e valutazione dirette dei dati personali ottenuti grazie a supporti elettronici di dati (art. 8a cpv 7 LAsi)
+###### Art. 10f[^63] Consultazione e valutazione dirette dei dati personali ottenuti grazie a supporti elettronici di dati (art. 8a cpv 7 LAsi)
 
 <sup>1</sup> Se i dati personali ottenuti grazie a supporti elettronici di dati non vengono registrati temporaneamente, in particolare per motivi tecnici, e se non è utilizzato nessun software, i dati personali di cui all’articolo 10*a* sono consultati e valutati basandosi direttamente sul supporto di dati dell’interessato.
 
 <sup>2</sup> Immediatamente dopo la valutazione dei dati personali, i supporti elettronici di dati vanno restituiti all’interessato.
 
-###### Art. 10g[^65] Presenza dell’interessato e diritto di essere sentito (art. 8a cpv. 7 e 9 e art. 47 cpv. 3 LAsi)
+###### Art. 10g[^64] Presenza dell’interessato e diritto di essere sentito (art. 8a cpv. 7 e 9 e art. 47 cpv. 3 LAsi)
 
 <sup>1</sup> Qualsiasi valutazione dei dati personali ottenuti da supporti elettronici di dati si svolge in presenza dell’interessato.
 
@@ -302,7 +361,7 @@ I dati personali ottenuti grazie a supporti elettronici di dati possono essere t
 
 <sup>3</sup> Dopo la valutazione dei suoi dati personali, l’interessato deve avere in ogni caso la possibilità di esprimersi sui risultati.
 
-###### Art. 10h[^66] Informazione (art. 8a cpv. 6 e art. 26 cpv. 3 LAsi)
+###### Art. 10h[^65] Informazione (art. 8a cpv. 6 e art. 26 cpv. 3 LAsi)
 
 <sup>1</sup> All’arrivo in un centro della Confederazione o in un alloggio presso un aeroporto, la SEM informa l’interessato sui suoi diritti e sui suoi obblighi per quanto riguarda il trattamento dei dati personali ottenuti grazie a supporti elettronici di dati.
 
@@ -320,66 +379,118 @@ Nel momento in cui è invitato a consegnare i suoi supporti elettronici di dati,
 - h. la portata dell’obbligo di collaborare, le conseguenze dell’eventuale violazione di tale obbligo nonché le possibilità di ricorso secondo la legge sull’asilo;
 - i. il sussistere del diritto di essere informati, del diritto di rettifica e del diritto alla cancellazione dei dati nonché le procedure per far valere questi diritti;
 - j. il suo diritto di presenza durante il trattamento dei dati secondo gli articoli 10*d* capoverso 2 e 10*e* capoverso 1, durante la valutazione secondo l’articolo 10*g* e il diritto di presenza della rappresentanza legale secondo l’articolo 10*i* capoverso 1;
-- k. il diritto di esigere una decisione d’accertamento secondo l’articolo 25*a* della legge federale del 20 dicembre 1968[^67] sulla procedura amministrativa.
+- k. il diritto di esigere una decisione d’accertamento secondo l’articolo 25*a* della legge federale del 20 dicembre 1968[^66] sulla procedura amministrativa.
 
 <sup>3</sup> L’informazione di cui al capoverso 2 avviene per scritto e in una lingua che l’interessato comprende. Quest’ultimo conferma per scritto di aver ottenuto le informazioni di cui al capoverso 2.
 
-###### Art. 10i[^68] Diritto di presenza della rappresentanza legale e ricorso a interpreti (art. 102f segg. LAsi)
+###### Art. 10i[^67] Diritto di presenza della rappresentanza legale e ricorso a interpreti (art. 102f segg. LAsi)
 
 <sup>1</sup> La rappresentanza legale può presenziare al trattamento dei dati personali. La SEM informa il prestatore di servizi o la rappresentanza legale in merito al previsto trattamento dei supporti elettronici di dati e a tutti gli appuntamenti.
 
 <sup>2</sup> Nell’ambito del trattamento dei dati personali la SEM si avvale, all’occorrenza, di un interprete.
 
-###### Art. 11[^69] Esperto in dattiloscopia (art. 102a<sup>ter</sup> LAsi)
+###### Art. 11[^68] Esperto in dattiloscopia (art. 102a<sup>quinquies</sup> LAsi)
 
-<sup>1</sup> La verifica dei risultati delle consultazioni Eurodac è affidata a un esperto in dattiloscopia dei Servizi AFIS DNA dell’Ufficio federale di polizia (fedpol).
+<sup>1</sup> La verifica dei risultati del confronto automatico di dati Eurodac secondo l’articolo 102*a*<sup>ter</sup> capoverso 5 LAsi è affidata a un esperto in dattiloscopia dei servizi competenti per l’identificazione biometrica dell’Ufficio federale di polizia (fedpol).
 
-<sup>2</sup> In caso di risultato positivo della consultazione Eurodac, la SEM lo rende accessibile ai Servizi AFIS DNA. L’esperto procede alla verifica il più presto possibile e trasmette senza indugio l’esito della sua verifica alla SEM.
+<sup>2</sup> In caso di risultato positivo del confronto automatico di dati Eurodac, nei casi previsti la SEM lo rende accessibile ai servizi competenti per l’identificazione biometrica. L’esperto in dattiloscopia procede alla verifica il più presto possibile e trasmette senza indugio l’esito della sua verifica alla SEM.
 
-<sup>3</sup> Se dalla verifica emerge che le impronte digitali non corrispondono, la SEM cancella senza indugio il risultato della consultazione.
+<sup>3</sup>
 
-<sup>4</sup> La SEM informa la Commissione europea e l’Agenzia eu-LISA quanto prima possibile ma al più tardi entro tre giorni lavorativi della mancata corrispondenza delle impronte digitali.
+Se dalla verifica emerge che le impronte digitali non corrispondono, la SEM:
+
+- a. cancella senza indugio il risultato della consultazione; e
+- b. ne informa la Commissione europea e l’Agenzia eu-LISA quanto prima possibile ma al più tardi entro tre giorni lavorativi.
+
+<sup>4</sup> Se dalla verifica emerge che le impronte digitali corrispondono, la SEM informa l’Agenzia eu-LISA in merito al risultato positivo.
 
 <sup>5</sup>
 
-I Servizi AFIS DNA devono parimenti esaminare le impronte digitali, se:
+I servizi competenti per l’identificazione biometrica esaminano inoltre le impronte digitali, se:
 
-- a. dopo la concessione della protezione internazionale a una persona da parte di uno Stato Dublino e dopo il corrispondente contrassegno dei dati in Eurodac, la SEM è informata del fatto che essa ha già registrato i dati di tale persona e ottiene le impronte digitali del sistema centrale per apposizione del contrassegno; oppure
+- a. dopo la concessione della protezione internazionale o il rilascio di un titolo di soggiorno a una persona da parte di uno Stato Dublino e dopo il corrispondente contrassegno dei dati in Eurodac, la SEM è informata del fatto che essa ha già registrato i dati di tale persona e ottiene le impronte digitali del sistema centrale per apposizione del contrassegno; oppure
 - b. al momento della cancellazione anticipata dei dati di una persona in Eurodac, la SEM è informata del fatto che essa ha già registrato i dati di tale persona e ottiene le impronte digitali del sistema centrale per cancellazione.
 
-###### Art. 11a[^70] Diritto d’accesso e diritto di rettifica o di cancellazione dei dati Eurodac
+###### Art. 11a[^69] Esperti in immagini del volto (art. 102a<sup>quinquies</sup> LAsi)
 
-<sup>1</sup> Chiunque fa valere il proprio diritto d’accesso, il proprio diritto di rettifica o il proprio diritto di cancellazione dei dati Eurodac deve fornire tutte le indicazioni necessarie alla propria identificazione, comprese le impronte digitali, e presentare una domanda scritta alla SEM.
+<sup>1</sup> La verifica dei risultati del confronto automatico di dati Eurodac secondo l’articolo 102*a*<sup>ter</sup> capoverso 5 LAsi è affidata a un esperto in immagini del volto dei servizi competenti per l’identificazione biometrica di fedpol.
 
-<sup>2</sup> La SEM tratta la domanda di diritto d’accesso d’intesa con l’autorità che ha registrato i dati o con lo Stato che ha trasferito i dati all’unità centrale.
+<sup>2</sup> In caso di risultato positivo del confronto automatico di dati Eurodac, nei casi previsti la SEM lo rende accessibile ai servizi competenti per l’identificazione biometrica. L’esperto in immagini del volto procede alla verifica il più presto possibile e trasmette senza indugio l’esito della sua verifica alla SEM.
 
-<sup>3</sup> Essa registra le domande di diritto d’accesso e le trasmette all’Incaricato federale della protezione dei dati e della trasparenza (IFPDT). Informa l’IFPDT in merito alle modalità secondo cui ha trattato le domande.
+<sup>3</sup>
 
-<sup>4</sup> Se una persona fa valere il proprio diritto di rettifica o di cancellazione di dati Eurodac che non sono stati registrati da autorità svizzere, la SEM contatta entro un termine adeguato gli Stati che hanno registrato i dati e trasmette loro la domanda. La SEM informa la persona interessata della trasmissione della domanda.
+Se dalla verifica emerge che le immagini del volto non corrispondono, la SEM:
 
-<sup>5</sup> La SEM tratta senza indugio le domande d’accesso, di rettifica o di cancellazione.
+- a. cancella senza indugio il risultato della consultazione; e
+- b. ne informa la Commissione europea e l’Agenzia eu-LISA quanto prima possibile ma al più tardi entro tre giorni lavorativi.
 
-<sup>6</sup> Essa conferma per scritto e senza indugio alla persona interessata tutte le rettifiche o cancellazioni di dati. Se non è disposta a rettificare o cancellare i dati, ne rende noti i motivi.
+<sup>4</sup> Se dalla verifica emerge che le immagini del volto corrispondono, la SEM informa l’Agenzia eu-LISA in merito al risultato positivo.
 
-<sup>7</sup> Le indicazioni necessarie per l’identificazione di cui al capoverso 1, comprese le impronte digitali, sono cancellate senza indugio dopo il trattamento della domanda.
+<sup>5</sup>
 
-###### Art. 11b[^71] Responsabilità in relazione con la gestione di Eurodac
+I servizi competenti per l’identificazione biometrica esaminano inoltre le immagini del volto, se:
 
-La responsabilità in caso di danni in relazione con la gestione di Eurodac è retta dalla legge del 14 marzo 1958[^72] sulla responsabilità, in particolare dagli articoli 19*a*–19*c*, che si applicano per analogia.
+- a. dopo la concessione della protezione internazionale o il rilascio di un titolo di soggiorno a una persona da parte di uno Stato Dublino e dopo il corrispondente contrassegno dei dati in Eurodac, la SEM è informata del fatto che essa ha già registrato i dati di tale persona e ottiene le impronte digitali del sistema centrale per apposizione del contrassegno; oppure
+- b. al momento della cancellazione anticipata dei dati di una persona in Eurodac, la SEM è informata del fatto che essa ha già registrato i dati di tale persona e ottiene le impronte digitali del sistema centrale per cancellazione.
 
-###### Art. 11c[^73] Vigilanza sul trattamento dei dati Eurodac
+<sup>6</sup> Se la consultazione automatica di Eurodac ha dato un riscontro positivo per quanto riguarda sia le impronte digitali sia l’immagine del volto, il risultato può essere verificato da un esperto in immagini del volto.
 
-<sup>1</sup> Nell’esercizio delle proprie funzioni, l’IFPDT coopera con il Garante europeo della protezione dei dati; per quest’ultimo funge da referente nazionale.
+###### Art. 11b[^70] Diritto d’accesso
 
-<sup>2</sup> L’IFPDT è l’autorità nazionale secondo gli articoli 29 paragrafi 11–13 e 30 del regolamento (UE) 603/2013[^74]. Gli incombono i compiti definiti in tali articoli.
+<sup>1</sup> Il diritto d’accesso è retto dalla LPD[^71].
 
-###### Art. 12[^75] Sicurezza dei dati
+<sup>2</sup> La SEM tratta le domande d’accesso.
+
+###### Art. 11c[^72] Diritto di rettifica, integrazione o cancellazione dei dati
+
+<sup>1</sup> La procedura relativa all’esercizio del diritto di rettifica, integrazione o cancellazione dei dati Eurodac è retta dall’articolo 43 del regolamento (UE) 2024/1358[^73].
+
+<sup>2</sup> La SEM tratta le domande di rettifica, integrazione o cancellazione dei dati.
+
+###### Art. 11d[^74] Vigilanza sul trattamento dei dati Eurodac
+
+<sup>1</sup> Nell’esercizio dei propri compiti, l’IFPDT coopera con il Garante europeo della protezione dei dati. Per quest’ultimo funge da referente nazionale.
+
+<sup>2</sup> L’IFPDT è l’autorità nazionale di controllo ai sensi degli articoli 43 paragrafo 9, 44, 47 paragrafo 1 e 50 paragrafo 4 del regolamento (UE) 2024/1358[^75]. Gli incombono i compiti definiti in tali articoli.
+
+###### Art. 11e[^76] Registrazione audio nella procedura Dublino (art. 26 cpv. 3<sup>quater</sup> LAsi)
+
+<sup>1</sup>
+
+La registrazione audio del colloquio di cui all’articolo 22 del regolamento (UE) 2024/1351[^77] serve:
+
+- a. come mezzo probatorio nella procedura Dublino in caso di dubbi in merito alle affermazioni rilasciate dal richiedente l’asilo durante il colloquio;
+- b. per l’esecuzione di un controllo qualitativo dei rapporti d’interrogazione da parte della SEM.
+
+<sup>2</sup> La registrazione audio è registrata temporaneamente quale file digitale su un server sicuro del Dipartimento federale di giustizia e polizia (DFGP).
+
+<sup>3</sup>
+
+Sono autorizzati a trattare i dati personali contenuti in una registrazione audio unicamente i collaboratori:
+
+- a. della SEM competenti per compiti nel quadro della procedura Dublino o per il controllo di qualità di cui al capoverso 1 lettera b;
+- b. del Tribunale amministrativo federale (TAF) che si occupano della procedura di ricorso contro una decisione sull’asilo.
+
+<sup>4</sup> La SEM garantisce al TAF, su sua richiesta, un accesso sicuro alle registrazioni audio registrate temporaneamente sul server del DFGP. Se le registrazioni non sono accessibili durante più giorni il TAF può richiedere, all’occorrenza, una trascrizione manuale.
+
+<sup>5</sup> Il richiedente l’asilo può chiedere di ascoltare la registrazione audio sul posto. Se il richiedente l’asilo o la sua rappresentanza legale si avvale di tale diritto, la SEM comunica il luogo, la data e l’ora previsti a tal fine. È vietato trasmettere il file digitale in qualsivoglia forma per assecondare questa richiesta.
+
+<sup>6</sup> Se la registrazione audio è incompleta o difettosa, dopo aver preso atto dell’incompletezza o del difetto il richiedente l’asilo può pretendere un nuovo colloquio. Se non viene immediatamente preteso un nuovo colloquio, è determinante il rapporto d’interrogazione.
+
+<sup>7</sup>
+
+La registrazione audio è cancellata dal server del DFGP:
+
+- a. dopo sei mesi dal passaggio in giudicato della decisione di non entrata nel merito secondo l’articolo 31*a* capoverso 1 lettera b LAsi;
+- b. quando si conclude la procedura di determinazione dello Stato Dublino competente a causa dell’avvio di una procedura d’asilo in Svizzera.
+
+###### Art. 12[^78] Sicurezza dei dati
 
 La sicurezza dei dati è retta:
 
-- a.[^76] dall’OPDa[^77];
-- b.[^78] dall’ordinanza dell’8 novembre 2023[^79]<sup></sup>sulla sicurezza delle informazioni;
-- c.[^80] *...*
+- a.[^79] dall’OPDa[^80];
+- b.[^81] dall’ordinanza dell’8 novembre 2023[^82]<sup></sup>sulla sicurezza delle informazioni;
+- c.[^83] *...*
 
 ###### Art. 13 Archiviazione
 
@@ -387,25 +498,171 @@ I dati che non sono più necessari vanno archiviati o distrutti. L’archiviazio
 
 ###### Art. 14 Statistica, pianificazione e ricerca
 
-<sup>1</sup> …[^81]
+<sup>1</sup> …[^84]
 
 <sup>2</sup> A scopo di ricerca o di pianificazione, la SEM può comunicare dati personali ad autorità, a università e a loro istituti nonché a organizzazioni private. I dati devono essere anonimizzati nella misura in cui lo scopo del trattamento lo consenta. I risultati vanno pubblicati in modo tale che le persone interessate non possano essere determinate. L’ulteriore trasmissione di tali dati è lecita unicamente con il consenso della SEM.
 
-###### Art. 14a[^82] Conclusione di trattati internazionali legati all’Eurodac
+###### Art. 14a[^85] Conclusione di trattati internazionali legati all’Eurodac
 
-La SEM ha la competenza di concludere trattati internazionali in vista del recepimento di atti di esecuzione della Commissione europea che stabiliscono il contenuto delle statistiche mensili intersistemiche e sono stati emanati in virtù dell’articolo 12 paragrafo 3 del regolamento (UE) 2024/1358[^83], sempreché tali trattati internazionali siano di portata limitata ai sensi dell’articolo 7*a* della legge del 21 marzo 1997[^84] sull’organizzazione del Governo e dell’Amministrazione.
+La SEM ha la competenza di concludere trattati internazionali in vista del recepimento di atti di esecuzione della Commissione europea che stabiliscono il contenuto delle statistiche mensili intersistemiche e sono stati emanati in virtù dell’articolo 12 paragrafo 3 del regolamento (UE) 2024/1358[^86], sempreché tali trattati internazionali siano di portata limitata ai sensi dell’articolo 7*a* della legge del 21 marzo 1997[^87] sull’organizzazione del Governo e dell’Amministrazione.
 
 ###### Art. 15 Entrata in vigore
 
 La presente ordinanza entra in vigore il 1° ottobre 1999.
 
-Allegati 1 e 2
+Allegati 1
+
+(art. 1*l* cpv. 1)
+
+# Dati del sistema Eurodac
+
+## 1. Dati del settore dell’asilo
+
+### Richiesta di protezione internazionale (CAT 1)
+
+| dati relativi alle impronte digitali |
+|---|
+| immagine del volto |
+| cognomi e nomi, cognomi alla nascita, eventuali cognomi precedenti e «alias» che possono essere registrati a parte |
+| cittadinanza o cittadinanze |
+| data di nascita |
+| luogo di nascita |
+| Stato membro d’origine, luogo e data in cui è stata presentata la domanda di protezione internazionale; nei casi di cui all’articolo 16 paragrafo 2 lettera a del regolamento (UE) 2024/1358[^88], la data della domanda corrisponde alla data inserita dallo Stato membro che ha provveduto al trasferimento del richiedente |
+| sesso |
+| ove disponibili, tipo e numero del documento di identità o di viaggio; codice a tre lettere del Paese di rilascio e data di scadenza di tale documento |
+| una copia a colori scansionata di un documento di identità o di viaggio corredata di un’indicazione della sua autenticità o, se non disponibile, di un altro documento che faciliti l’identificazione del cittadino di Paese terzo o dell’apolide accompagnato da un’indicazione della sua autenticità |
+| numero di riferimento assegnato dallo Stato membro d’origine |
+| data di rilevamento dei dati biometrici |
+| data della trasmissione dei dati all’Eurodac |
+| identificativo utente dell’operatore |
+| lo Stato membro competente nei casi di cui all’articolo 16 paragrafo 1, 2 o 3 del regolamento (UE) 2024/1358 |
+| lo Stato membro di ricollocazione conformemente all’articolo 25 paragrafo 1 del regolamento (UE) 2024/1358 |
+| nei casi di cui all’articolo 16 paragrafo 2 lettera a del regolamento (UE) 2024/1358: la data di arrivo dell’interessato in seguito al buon esito del trasferimento |
+| nei casi di cui all’articolo 16 paragrafo 2 lettera b del regolamento (UE) 2024/1358: la data di arrivo dell’interessato in seguito al buon esito del trasferimento |
+| nei casi di cui all’articolo 16 paragrafo 2 lettera c del regolamento (UE) 2024/1358: la data in cui l’interessato ha lasciato il territorio degli Stati membri |
+| nei casi di cui all’articolo 16 paragrafo 2 lettera d del regolamento (UE) 2024/1358: la data in cui l’interessato è stato allontanato dal territorio degli Stati membri o lo ha lasciato |
+| nei casi di cui all’articolo 25 paragrafo 2 del regolamento (UE) 2024/1358: la data di arrivo dell’interessato in seguito al buon esito del trasferimento |
+| il fatto che un visto è stato rilasciato al richiedente, lo Stato membro che ha rilasciato o prorogato il visto o per conto del quale è stato rilasciato il visto, e il numero della domanda di visto |
+| il fatto che la persona potrebbe costituire una minaccia per la sicurezza interna in base al controllo di sicurezza di cui al regolamento (UE) 2024/1356[^89] del Parlamento europeo e del Consiglio o in base a un esame a norma dell’articolo 16 paragrafo 4 del regolamento (UE) 2024/1351[^90], se si verifica una delle seguenti circostanze: – la persona interessata è armata; – la persona interessata è violenta; – vi sono indizi che la persona interessata è coinvolta in uno dei reati di terrorismo di cui al numero 22 dell’allegato 3 della legge del 21 marzo 2025[^91] sullo scambio di informazioni con gli Stati Schengen (LSIS); – vi sono indizi che la persona interessata è coinvolta in uno degli altri reati di cui all’allegato 3 LSIS |
+| se il richiedente non ha il diritto di rimanere e non è stato autorizzato a rimanere in uno Stato membro: il fatto che la domanda di protezione internazionale è stata respinta |
+| il fatto che, a seguito di un esame di una domanda nella procedura di frontiera, una decisione di rigetto della domanda di protezione internazionale per inammissibilità, infondatezza o manifesta infondatezza o una decisione che dichiara la domanda implicitamente o esplicitamente ritirata è passata in giudicato |
+| il fatto che è stata accordata assistenza per il rimpatrio volontario e la reintegrazione |
+
+### Richiesta di partecipazione a un programma di ammissione di gruppi di rifugiati (CAT 7)
+
+| dati relativi alle impronte digitali |
+|---|
+| immagine del volto |
+| cognomi e nomi, cognomi alla nascita, eventuali cognomi precedenti e «alias» che possono essere registrati a parte |
+| cittadinanza o cittadinanze |
+| data di nascita |
+| luogo di nascita |
+| Stato membro d’origine, luogo e data di registrazione |
+| sesso |
+| ove disponibili, tipo e numero, codice a tre lettere del Paese di rilascio e data di scadenza del documento di identità o di viaggio |
+| una copia a colori scansionata di un documento di identità o di viaggio corredata di un’indicazione della sua autenticità o, se non disponibile, di un altro documento che faciliti l’identificazione del cittadino di Paese terzo o dell’apolide accompagnato da un’indicazione della sua autenticità |
+| numero di riferimento assegnato dallo Stato membro d’origine |
+| data di rilevamento dei dati biometrici |
+| data della trasmissione dei dati all’Eurodac |
+| identificativo utente dell’operatore |
+| se del caso, la data della decisione relativa al riconoscimento della protezione internazionale o di uno status umanitario ai sensi del diritto nazionale |
+| se del caso, la data del rifiuto dell’ammissione e i motivi per i quali l’ammissione è stata rifiutata |
+| se del caso, la data dell’interruzione della procedura di ammissione |
+
+### Dati rilevati di persone ammesse nel quadro di un programma di ammissione di gruppi di rifugiati (CAT 8)
+
+| dati relativi alle impronte digitali |
+|---|
+| immagine del volto |
+| cognomi e nomi, cognomi alla nascita, eventuali cognomi precedenti e «alias» che possono essere registrati a parte |
+| cittadinanza o cittadinanze |
+| data di nascita |
+| luogo di nascita |
+| Stato membro d’origine, luogo e data della registrazione |
+| sesso |
+| ove disponibili, tipo e numero, codice a tre lettere del Paese di rilascio del documento di identità e di viaggio e data di scadenza del documento di identità o di viaggio |
+| una copia a colori scansionata di un documento di identità o di viaggio corredata di un’indicazione della sua autenticità e, se non disponibile, di un altro documento che faciliti l’identificazione del cittadino di Paese terzo o dell’apolide accompagnato da un’indicazione della sua autenticità |
+| numero di riferimento assegnato dallo Stato membro d’origine |
+| data di rilevamento dei dati biometrici |
+| data della trasmissione dei dati all’Eurodac |
+| identificativo utente dell’operatore |
+| data del riconoscimento della protezione internazionale o di uno status umanitario ai sensi del diritto nazionale |
+
+## 2. Dati rilevati e disponibili del settore degli stranieri
+
+### Attraversamento irregolare della frontiera esterna Schengen (CAT 2)
+
+| dati relativi alle impronte digitali |
+|---|
+| immagine del volto |
+| cognomi e nomi, cognomi alla nascita, eventuali cognomi precedenti e «alias» che possono essere registrati a parte |
+| cittadinanza o cittadinanze |
+| data di nascita |
+| luogo di nascita |
+| Stato membro d’origine, luogo e data del rintraccio |
+| sesso |
+| ove disponibili, tipo e numero, codice a tre lettere del Paese di rilascio del documento di identità e di viaggio e data di scadenza del documento di identità o di viaggio |
+| una copia a colori scansionata di un documento di identità o di viaggio corredata di un’indicazione della sua autenticità e, se non disponibile, di un altro documento che faciliti l’identificazione del cittadino di Paese terzo o dell’apolide accompagnato da un’indicazione della sua autenticità |
+| numero di riferimento assegnato dallo Stato membro d’origine |
+| data di rilevamento dei dati biometrici |
+| data della trasmissione dei dati all’Eurodac |
+| identificativo utente dell’operatore |
+| la data in cui l’interessato ha lasciato il territorio degli Stati membri o ne è stato allontanato |
+| lo Stato membro di ricollocazione conformemente all’articolo 25 paragrafo 1 del regolamento (UE) 2024/1358 |
+| il fatto che è stata accordata assistenza per il rimpatrio volontario e la reintegrazione |
+| il fatto che la persona potrebbe costituire una minaccia per la sicurezza interna in base agli accertamenti di cui al regolamento (UE) 2024/1356, se si verifica una delle seguenti circostanze:– la persona interessata è armata;– la persona interessata è violenta;– vi sono indizi che la persona interessata è coinvolta in uno dei reati di terrorismo di cui al numero 22 dell’allegato 3 LSIS;– vi sono indizi che la persona interessata è coinvolta in uno degli altri reati di cui all’allegato 3 LSIS. |
+
+### Persone rintracciate in situazione di soggiorno irregolare (CAT 3)
+
+| dati relativi alle impronte digitali |
+|---|
+| immagine del volto |
+| cognomi e nomi, cognomi alla nascita, eventuali cognomi precedenti e «alias» che possono essere registrati a parte |
+| cittadinanza o cittadinanze |
+| data di nascita |
+| luogo di nascita |
+| Stato membro d’origine, luogo e data del rintraccio |
+| sesso |
+| ove disponibili, tipo e numero, codice a tre lettere del Paese di rilascio del documento di identità e di viaggio e data di scadenza del documento di identità o di viaggio |
+| una copia a colori scansionata di un documento di identità o di viaggio corredata di un’indicazione della sua autenticità e, se non disponibile, di un altro documento che faciliti l’identificazione del cittadino di Paese terzo o dell’apolide accompagnato da un’indicazione della sua autenticità |
+| numero di riferimento assegnato dallo Stato membro d’origine |
+| data di rilevamento dei dati biometrici |
+| data della trasmissione dei dati all’Eurodac |
+| identificativo utente dell’operatore |
+| la data in cui l’interessato ha lasciato il territorio degli Stati membri o ne è stato allontanato |
+| nei casi di cui all'articolo 25 paragrafo 2 la data di arrivo dell'interessato in seguito al buon esito del trasferimento |
+| il fatto che è stata accordata assistenza per il rimpatrio volontario e la reintegrazione |
+| il fatto che la persona potrebbe costituire una minaccia per la sicurezza interna a seguito degli accertamenti di cui al regolamento (UE) 2024/1356 o a seguito di un controllo di sicurezza effettuato al momento del rilevamento dei dati biometrici di cui all’articolo 23 paragrafo 1 del regolamento (UE) 2024/1358, se si verifica una delle seguenti circostanze:– la persona interessata è armata;– la persona interessata è violenta;– vi sono indizi che la persona interessata è coinvolta in uno dei reati di terrorismo di cui al numero 22 dell’allegato 3 LSIS;– vi sono indizi che la persona interessata è coinvolta in uno degli altri reati di cui all’allegato 3 LSIS. |
+
+### Persone sbarcate a seguito di un’operazione di ricerca e soccorso (CAT 9)
+
+| dati relativi alle impronte digitali |
+|---|
+| immagine del volto |
+| cognomi e nomi, cognomi alla nascita, eventuali cognomi precedenti e «alias» che possono essere registrati a parte |
+| cittadinanza o cittadinanze |
+| data di nascita |
+| luogo di nascita |
+| Stato membro d’origine, luogo e data dello sbarco |
+| sesso |
+| ove disponibili, tipo e numero, codice a tre lettere del Paese di rilascio del documento di identità e di viaggio e data di scadenza del documento di identità o di viaggio |
+| una copia a colori scansionata di un documento di identità o di viaggio corredata di un’indicazione della sua autenticità e, se non disponibile, di un altro documento che faciliti l’identificazione del cittadino di Paese terzo o dell’apolide accompagnato da un’indicazione della sua autenticità |
+| numero di riferimento assegnato dallo Stato membro d’origine |
+| data di rilevamento dei dati biometrici |
+| data della trasmissione dei dati all’Eurodac |
+| identificativo utente dell’operatore |
+| la data in cui l’interessato ha lasciato il territorio degli Stati membri o ne è stato allontanato |
+| Stato membro di ricollocazione conformemente all’articolo 25 paragrafo 1 del regolamento (UE) 2024/1358 |
+| il fatto che è stata accordata assistenza per il rimpatrio volontario e la reintegrazione |
+| il fatto che la persona potrebbe costituire una minaccia per la sicurezza interna in base agli accertamenti di cui al regolamento (UE) 2024/1356, se si verifica una delle seguenti circostanze:– la persona interessata è armata;– la persona interessata è violenta;– vi sono indizi che la persona interessata è coinvolta in uno dei reati di terrorismo di cui al numero 22 dell’allegato 3 LSIS;– vi sono indizi che la persona interessata è coinvolta in uno degli altri reati di cui all’allegato 3 LSIS. |
+
+Allegato 2
 
 Allegato 3
 
 # Modifica del diritto vigente
 
-…[^85]
+…[^92]
 
 Allegato 4
 
@@ -415,10 +672,11 @@ Allegato 4
 
 Gli Accordi di associazione alla normativa di Dublino comprendono gli accordi seguenti:
 
-- a. Accordo del 26 ottobre 2004[^86] tra la Confederazione Svizzera e la Comunità europea relativo ai criteri e ai meccanismi che permettono di determinare lo Stato competente per l’esame di una domanda di asilo introdotta in uno degli Stati membri o in Svizzera (AAD);
-- b. Accordo del 17 dicembre 2004[^87] tra la Confederazione Svizzera, la Repubblica d’Islanda e il Regno di Norvegia sull’attuazione, l’applicazione e lo sviluppo dell’acquis di Schengen nonché sui criteri e i meccanismi per determinare lo Stato competente per l’esame di una domanda di asilo presentata in Svizzera, in Islanda o in Norvegia;
-- c. Protocollo del 28 febbraio 2008[^88] tra la Confederazione Svizzera, Comunità europea e il Principato del Liechtenstein dell’accordo tra la Confederazione Svizzera e la Comunità europea relativo ai criteri e ai meccanismi che permettono di determinare lo Stato competente per l’esame di una domanda di asilo introdotta in uno degli stati membri o in Svizzera;
-- d. Protocollo del 28 febbraio 2008[^89] tra la Confederazione Svizzera, la Comunità europea e il Principato del Liechtenstein sull’adesione del Principato del Liechtenstein all’accordo tra la Confederazione Svizzera e la Comunità europea relativo ai criteri e ai meccanismi che permettono di determinare lo stato competente per l’esame di una domanda di asilo introdotta in uno degli stati membri o in Svizzera.
+- a. Accordo del 26 ottobre 2004[^93] tra la Confederazione Svizzera e la Comunità europea relativo ai criteri e ai meccanismi che permettono di determinare lo Stato competente per l’esame di una domanda di asilo introdotta in uno degli Stati membri o in Svizzera;
+- b. Accordo del 17 dicembre 2004[^94] tra la Confederazione Svizzera, la Repubblica d’Islanda e il Regno di Norvegia sull’attuazione, l’applicazione e lo sviluppo dell’acquis di Schengen nonché sui criteri e i meccanismi per determinare lo Stato competente per l’esame di una domanda di asilo presentata in Svizzera, in Islanda o in Norvegia;
+- c. Protocollo del 28 febbraio 2008[^95] tra la Confederazione Svizzera, Comunità europea e il Principato del Liechtenstein dell’accordo tra la Confederazione Svizzera e la Comunità europea relativo ai criteri e ai meccanismi che permettono di determinare lo Stato competente per l’esame di una domanda di asilo introdotta in uno degli stati membri o in Svizzera;
+- d. Protocollo del 28 febbraio 2008[^96] tra la Confederazione Svizzera, la Comunità europea e il Principato del Liechtenstein sull’adesione del Principato del Liechtenstein all’accordo tra la Confederazione Svizzera e la Comunità europea relativo ai criteri e ai meccanismi che permettono di determinare lo stato competente per l’esame di una domanda di asilo introdotta in uno degli stati membri o in Svizzera;
+- e. Protocollo del 27 giugno 2019[^97] tra la Confederazione Svizzera, l’Unione europea e il Principato del Liechtenstein dell’Accordo tra la Confederazione Svizzera e la Comunità europea relativo ai criteri e ai meccanismi che permettono di determinare lo Stato competente per l’esame di una domanda di asilo introdotta in uno degli Stati membri o in Svizzera riguardante l’accesso a Eurodac a fini di contrasto.
 
 Allegato 5
 
@@ -693,90 +951,98 @@ Allegato 6
 
 [^1]: RS 142.31
 [^2]: Nuovo testo giusta la cifra I n. 5 dell’O del 22 ott. 2008 (Schengen/Dublino), in vigore dal 12 dic. 2008 (RU 2008 5421).
-[^3]: Introdotto dalla cifra I n. 5 dell’O del 22 ott. 2008 (Schengen/Dublino) (RU 2008 5421). Nuovo testo giusta la cifra I dell’O del 24 nov. 2010, in vigore dal 1° gen. 2011 (RU 2010 5775).
+[^3]: Introdotto dalla cifra I n. 5 dell’O del 22 ott. 2008 (Schengen/Dublino) (RU 2008 5421). Nuovo testo giusta la cifra I dell’O del 20 mag. 2026, in vigore dal 12 giu. 2026 (RU 2026 266).
 [^4]: LF del 20 giu. 2003 sul sistema d’informazione per il settore degli stranieri e dell’asilo (RS 142.51).
-[^5]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937), con effetto dal 1° gen. 2015. Di detta mod. é tenuto conto in tutto il presente testo.
-[^6]: RS 142.513
-[^7]: Nuovo testo giusta la cifra I dell’O del 22 mar. 2017, in vigore dal 15 apr. 2017 (RU 2017 2175).
-[^8]: Abrogata dalla cifra I dell’O del 22 mar. 2017, con effetto dal 15 apr. 2017 (RU 2017 2175).
-[^9]: Nuovo testo giusta la cifra I dell’O del 15 set. 2023, in vigore dal 1° gen. 2024 (RU 2023 550).
-[^10]: Abrogata dalla cifra I dell’O del 18 set. 2015, con effetto dal 15 ott. 2015 (RU 2015 3729).
-[^11]: Nuova espr. giusta la cifra I dell’O dell’8 giu. 2018, in vigore dal 1° mar. 2019 (RU 2018 2889).
-[^12]: La mod. giusta la cifra I n. 6 dell’O del 1° feb. 2017 sull’attuazione dell’espulsione giudiziaria, in vigore dal 1° mar. 2017, concerne soltanto il testo tedesco (RU 2017 563).
-[^13]: RS 142.281
-[^14]: Introdotta dalla cifra I dell’O del 9 mag. 2012, in vigore dal 13 giu. 2012 (RU 2012 2903).
-[^15]: Introdotta dalla cifra I dell’O del 1° mag. 2019, in vigore dal 1° giu. 2019 (RU 2019 1437).
-[^16]: Introdotto dalla cifra I n. 5 dell’O del 22 ott. 2008 (Schengen/Dublino), in vigore dal 12 dic. 2008 (RU 2008 5421).
-[^17]: Nuovo testo giusta la cifra I dell’O del 22 mar. 2017, in vigore dal 15 apr. 2017 (RU 2017 2175).
-[^18]: Nuovo testo giusta la cifra I dell’O del 22 mar. 2017, in vigore dal 15 apr. 2017 (RU 2017 2175).
-[^19]: Nuovo testo giusta l’all. 2 cifra II n. 6 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
-[^20]: Nuovo testo giusta la cifra I dell’O del 22 mar. 2017, in vigore dal 15 apr. 2017 (RU 2017 2175).
+[^5]: RS 142.513
+[^6]: RS 142.281
+[^7]: Introdotto dalla cifra I n. 5 dell’O del 22 ott. 2008 (Schengen/Dublino), in vigore dal 12 dic. 2008 (RU 2008 5421).
+[^8]: Nuovo testo giusta la cifra I dell’O del 22 mar. 2017, in vigore dal 15 apr. 2017 (RU 2017 2175).
+[^9]: Nuovo testo giusta la cifra I dell’O del 22 mar. 2017, in vigore dal 15 apr. 2017 (RU 2017 2175).
+[^10]: Nuovo testo giusta l’all. 2 cifra II n. 6 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
+[^11]: Nuovo testo giusta la cifra I dell’O del 22 mar. 2017, in vigore dal 15 apr. 2017 (RU 2017 2175).
+[^12]: Introdotto dalla cifra I n. 5 dell’O del 22 ott. 2008 (Schengen/Dublino), in vigore dal 12 dic. 2008 (RU 2008 5421).
+[^13]: Introdotto dalla cifra I n. 5 dell’O del 22 ott. 2008 (Schengen/Dublino) (RU 2008 5421). Abrogato dalla cifra I dell’O del 22 mar. 2017, con effetto dal 15 apr. 2017 (RU 2017 2175).
+[^14]: Introdotto dalla cifra I n. 5 dell’O del 22 ott. 2008 (Schengen/Dublino) (RU 2008 5421). Nuovo testo giusta la cifra I dell’O del 1° mag. 2019, in vigore dal 1° giu. 2019 (RU 2019 1437).
+[^15]: RS 142.312
+[^16]: RS 142.205
+[^17]: Nuovo testo giusta la cifra I dell’O del 15 set. 2023, in vigore dal 1° gen. 2024 (RU 2023 550).
+[^18]: Nuovo testo giusta la cifra I dell’O del 15 set. 2023, in vigore dal 1° gen. 2024 (RU 2023 550).
+[^19]: Introdotto dalla cifra I dell’O del 15 set. 2023, in vigore dal 1° gen. 2024 (RU 2023 550).
+[^20]: Introdotto dalla cifra I n. 5 dell’O del 22 ott. 2008 (Schengen/Dublino), in vigore dal 12 dic. 2008 (RU 2008 5421).
 [^21]: Introdotto dalla cifra I n. 5 dell’O del 22 ott. 2008 (Schengen/Dublino), in vigore dal 12 dic. 2008 (RU 2008 5421).
-[^22]: Introdotto dalla cifra I n. 5 dell’O del 22 ott. 2008 (Schengen/Dublino) (RU 2008 5421). Abrogato dalla cifra I dell’O del 22 mar. 2017, con effetto dal 15 apr. 2017 (RU 2017 2175).
-[^23]: Introdotto dalla cifra I n. 5 dell’O del 22 ott. 2008 (Schengen/Dublino) (RU 2008 5421). Nuovo testo giusta la cifra I dell’O del 1° mag. 2019, in vigore dal 1° giu. 2019 (RU 2019 1437).
-[^24]: RS 142.312
-[^25]: RS 142.205
-[^26]: Nuovo testo giusta la cifra I dell’O del 15 set. 2023, in vigore dal 1° gen. 2024 (RU 2023 550).
-[^27]: Nuovo testo giusta la cifra I dell’O del 15 set. 2023, in vigore dal 1° gen. 2024 (RU 2023 550).
-[^28]: Introdotto dalla cifra I dell’O del 15 set. 2023, in vigore dal 1° gen. 2024 (RU 2023 550).
-[^29]: Introdotto dalla cifra I n. 5 dell’O del 22 ott. 2008 (Schengen/Dublino), in vigore dal 12 dic. 2008 (RU 2008 5421).
-[^30]: Introdotto dalla cifra I n. 5 dell’O del 22 ott. 2008 (Schengen/Dublino), in vigore dal 12 dic. 2008 (RU 2008 5421).
-[^31]: Introdotto dalla cifra I n. 5 dell’O del 22 ott. 2008 (Schengen/Dublino) (RU 2008 5421). Abrogato dalla cifra I dell’O del 18 set. 2015, con effetto dal 15 ott. 2015 (RU 2015 3729).
-[^32]: Introdotto dalla cifra I dell’O del 24 nov. 2010, in vigore dal 1° gen. 2011 (RU 2010 5775).
-[^33]: Introdotto dalla cifra I dell’O del 9 mag. 2012, in vigore dal 13 giu. 2012 (RU 2012 2903).
-[^34]: Nuovo testo giusta la cifra I dell’O del 18 set. 2015, in vigore dal 15 ott. 2015 (RU 2015 3729).
-[^35]: Introdotto dalla cifra I dell’O del 18 set. 2015, in vigore dal 15 ott. 2015 (RU 2015 3729).
-[^36]: Introdotto dalla cifra I dell’O del 22 mar. 2017, in vigore dal 15 apr. 2017 (RU 2017 2175).
-[^37]: Introdotto dalla cifra I dell’O del 1° mag. 2019, in vigore dal 1° giu. 2019 (RU 2019 1437).
-[^38]: Introdotta dalla cifra I dell’O del 18 set. 2015, in vigore dal 15 ott. 2015 (RU 2015 3729).
-[^39]: Introdotta dalla cifra I dell’O del 22 mar. 2017, in vigore dal 15 apr. 2017 (RU 2017 2175).
-[^40]: Introdotta dalla cifra I dell’O del 22 mar. 2017, in vigore dal 15 apr. 2017 (RU 2017 2175).
-[^41]: Introdotta dalla cifra I dell’O del 2 feb. 2022, in vigore dal 1° mar. 2022 (RU 2022 72).
-[^42]: Introdotto dalla cifra I dell’O del 1° mag. 2019, in vigore dal 1° giu. 2019 (RU 2019 1437).
-[^43]: Nuovo testo giusta la cifra I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008 (RU 2007 5611).
-[^44]: Nuovo testo giusta la cifra I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008 (RU 2007 5611).
-[^45]: RS 0.142.30
-[^46]: Nuovo testo giusta la cifra I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008 (RU 2007 5611).
-[^47]: RS 142.513
-[^48]: Nuovo testo giusta la cifra I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008 (RU 2007 5611).
-[^49]: RS 142.51
-[^50]: Introdotto dalla cifra I n. 5 dell’O del 22 ott. 2008 (Schengen/Dublino) (RU 2008 5421). Nuovo testo giusta l’all. 2 cifra II n. 6 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
-[^51]: RS 235.11
-[^52]: Introdotto dalla cifra I n. 4 dell’O del 12 giu. 2015 sull’adeguamento di ordinanze in seguito a innovazioni concernenti l’acquis di Dublino/Eurodac, in vigore dal 1° lug. 2015 (RU 2015 1849).
-[^53]: Gli Acc. di associazione alla normativa di Dublino sono menzionati nell’all. 4.
-[^54]: Regolamento (CE) 1560/2003 della Commissione, del 2 set. 2003, recante modalità di applicazione del regolamento (CE) 343/2003 del Consiglio che stabilisce i criteri e i meccanismi di determinazione dello Stato membro competente per l’esame di una domanda d’asilo presentata in uno degli Stati membri da un cittadino di un Paese terzo, GU L 222 del 5.9.2003, pag. 3; modificato da ultimo dal regolamento di esecuzione (UE) 118/2014, GU L 39 dell’8.2.2014, pag. 1.
-[^55]: Regolamento (UE) 604/2013 del Parlamento europeo e del Consiglio, del 26 giu. 2013, che stabilisce i criteri e i meccanismi di determinazione dello Stato membro competente per l’esame di una domanda di protezione internazionale presentata in uno degli Stati membri da un cittadino di un Paese terzo o da un apolide (rifusione), nella versione della GU L 180 del 29.6.2013, pag. 31.
-[^56]: Abrogati dall’all. 3 n. 5 dell’O del 12 apr. 2006 concernente il sistema d’informazione centrale sulla migrazione, con effetto dal 29 mag. 2006 (RU 2006 1945).
-[^57]: Introdotto dalla cifra I dell’O del 1° mag. 2024, in vigore dal 1° apr. 2025 (RU 2024 208).
-[^58]: RS 235.1
-[^59]: RS 311.0
+[^22]: Introdotto dalla cifra I n. 5 dell’O del 22 ott. 2008 (Schengen/Dublino) (RU 2008 5421). Abrogato dalla cifra I dell’O del 18 set. 2015, con effetto dal 15 ott. 2015 (RU 2015 3729).
+[^23]: Introdotto dalla cifra I dell’O del 24 nov. 2010, in vigore dal 1° gen. 2011 (RU 2010 5775).
+[^24]: Introdotto dalla cifra I dell’O del 9 mag. 2012, in vigore dal 13 giu. 2012 (RU 2012 2903).
+[^25]: Nuovo testo giusta la cifra I dell’O del 18 set. 2015, in vigore dal 15 ott. 2015 (RU 2015 3729).
+[^26]: Introdotto dalla cifra I dell’O del 18 set. 2015, in vigore dal 15 ott. 2015 (RU 2015 3729).
+[^27]: Introdotto dalla cifra I dell’O del 22 mar. 2017, in vigore dal 15 apr. 2017 (RU 2017 2175).
+[^28]: Introdotto dalla cifra I dell’O del 1° mag. 2019, in vigore dal 1° giu. 2019 (RU 2019 1437).
+[^29]: Introdotta dalla cifra I dell’O del 18 set. 2015, in vigore dal 15 ott. 2015 (RU 2015 3729).
+[^30]: Introdotta dalla cifra I dell’O del 22 mar. 2017, in vigore dal 15 apr. 2017 (RU 2017 2175).
+[^31]: Introdotta dalla cifra I dell’O del 22 mar. 2017, in vigore dal 15 apr. 2017 (RU 2017 2175).
+[^32]: Introdotta dalla cifra I dell’O del 2 feb. 2022, in vigore dal 1° mar. 2022 (RU 2022 72).
+[^33]: Introdotto dalla cifra I dell’O del 1° mag. 2019, in vigore dal 1° giu. 2019 (RU 2019 1437).
+[^34]: Introdotto dalla cifra I dell’O del 20 mag. 2026, in vigore dal 12 giu. 2026 (RU 2026 266).
+[^35]: Nuovo testo giusta la cifra I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008 (RU 2007 5611).
+[^36]: Nuovo testo giusta la cifra I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008 (RU 2007 5611).
+[^37]: RS 0.142.30
+[^38]: Nuovo testo giusta la cifra I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008 (RU 2007 5611).
+[^39]: Nuovo testo giusta la cifra I dell’O del 20 mag. 2026, in vigore dal 12 giu. 2026 (RU 2026 266).
+[^40]: RS 142.513
+[^41]: Nuovo testo giusta la cifra I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008 (RU 2007 5611).
+[^42]: RS 142.51
+[^43]: Nuovo testo giusta la cifra I dell’O del 20 mag. 2026, in vigore dal 12 giu. 2026 (RU 2026 266).
+[^44]: Abrogato dalla cifra I dell’O del 20 mag. 2026, con effetto dal 12 giu. 2026 (RU 2026 266).
+[^45]: Introdotto dalla cifra I n. 5 dell’O del 22 ott. 2008 (Schengen/Dublino) (RU 2008 5421). Nuovo testo giusta l’all. 2 cifra II n. 6 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
+[^46]: Nuovo testo giusta la cifra I dell’O del 20 mag. 2026, in vigore dal 12 giu. 2026 (RU 2026 266).
+[^47]: RS 235.11
+[^48]: Introdotto dalla cifra I n. 4 dell’O del 12 giu. 2015 sull’adeguamento di ordinanze in seguito a innovazioni concernenti l’acquis di Dublino/Eurodac (RU 2015 1849). Nuovo testo giusta la cifra I dell’O del 20 mag. 2026, in vigore dal 12 giu. 2026 (RU 2026 266).
+[^49]: Regolamento di esecuzione (UE) 2025/2055 della Commissione, del 2 ott. 2025, recante modalità di applicazione del regolamento (UE) 2024/1351 del Parlamento europeo e del Consiglio per quanto riguarda la gestione dell’asilo e della migrazione e che abroga il regolamento (CE) n. 1560/2003 della Commissione, versione della GU L, 2025/2055, 12.11.2025.
+[^50]: Regolamento (UE) 2024/1351 del Parlamento europeo e del Consiglio, del 14 mag. 2024, sulla gestione dell’asilo e della migrazione, che modifica i regolamenti (UE) 2021/1147 e (UE) 2021/1060 e che abroga il regolamento (UE) n. 604/2013, versione della GU L, 2024/1351, 22.5.2024.
+[^51]: Introdotto dalla cifra I dell’O del 20 mag. 2026, in vigore dal 12 giu. 2026 (RU 2026 266).
+[^52]: Introdotto dalla cifra I dell’O del 20 mag. 2026, in vigore dal 12 giu. 2026 (RU 2026 266).
+[^53]: Regolamento (UE) 2024/1358 del Parlamento europeo e del Consiglio, del 14 mag. 2024, che istituisce l’«Eurodac» per il confronto dei dati biometrici ai fini dell’applicazione efficace dei regolamenti (UE) 2024/1351 e (UE) 2024/1350 del Parlamento europeo e del Consiglio e della direttiva 2001/55/CE del Consiglio e ai fini dell’identificazione dei cittadini di paesi terzi e apolidi il cui soggiorno è irregolare, e per le richieste di confronto con i dati Eurodac presentate dalle autorità di contrasto degli Stati membri e da Europol a fini di contrasto, che modifica i regolamenti (UE) 2018/1240 e (UE) 2019/818 del Parlamento europeo e del Consiglio e che abroga il regolamento (UE) n. 603/2013 del Parlamento europeo e del Consiglio, versione della GU L, 2024/1358, 22.5.2024.
+[^54]: Cfr. nota a piè di pagina relativa all’art. 6b cpv. 3.
+[^55]: Abrogati dall’all. 3 n. 5 dell’O del 12 apr. 2006 concernente il sistema d’informazione centrale sulla migrazione, con effetto dal 29 mag. 2006 (RU 2006 1945).
+[^56]: Introdotto dalla cifra I dell’O del 1° mag. 2024, in vigore dal 1° apr. 2025 (RU 2024 208).
+[^57]: RS 235.1
+[^58]: RS 311.0
+[^59]: Introdotto dalla cifra I dell’O del 1° mag. 2024, in vigore dal 1° apr. 2025 (RU 2024 208).
 [^60]: Introdotto dalla cifra I dell’O del 1° mag. 2024, in vigore dal 1° apr. 2025 (RU 2024 208).
 [^61]: Introdotto dalla cifra I dell’O del 1° mag. 2024, in vigore dal 1° apr. 2025 (RU 2024 208).
 [^62]: Introdotto dalla cifra I dell’O del 1° mag. 2024, in vigore dal 1° apr. 2025 (RU 2024 208).
 [^63]: Introdotto dalla cifra I dell’O del 1° mag. 2024, in vigore dal 1° apr. 2025 (RU 2024 208).
 [^64]: Introdotto dalla cifra I dell’O del 1° mag. 2024, in vigore dal 1° apr. 2025 (RU 2024 208).
 [^65]: Introdotto dalla cifra I dell’O del 1° mag. 2024, in vigore dal 1° apr. 2025 (RU 2024 208).
-[^66]: Introdotto dalla cifra I dell’O del 1° mag. 2024, in vigore dal 1° apr. 2025 (RU 2024 208).
-[^67]: RS 172.021
-[^68]: Introdotto dalla cifra I dell’O del 1° mag. 2024, in vigore dal 1° apr. 2025 (RU 2024 208).
-[^69]: Nuovo testo giusta la cifra I n. 4 dell’O del 12 giu. 2015 sull’adeguamento di ordinanze in seguito a innovazioni concernenti l’acquis di Dublino/Eurodac, in vigore dal 20 lug. 2015 (RU 2015 1849).
-[^70]: Introdotto dalla cifra I n. 4 dell’O del 12 giu. 2015 sull’adeguamento di ordinanze in seguito a innovazioni concernenti l’acquis di Dublino/Eurodac, in vigore dal 20 lug. 2015 (RU 2015 1849). Correzione del 7 lug. 2015 (RU 2015 2237).
-[^71]: Introdotto dalla cifra I n. 4 dell’O del 12 giu. 2015 sull’adeguamento di ordinanze in seguito a innovazioni concernenti l’acquis di Dublino/Eurodac, in vigore dal 20 lug. 2015 (RU 2015 1849). Correzione del 7 lug. 2015 (RU 2015 2237).
-[^72]: RS 170.32
-[^73]: Introdotto dalla cifra I n. 4 dell’O del 12 giu. 2015 sull’adeguamento di ordinanze in seguito a innovazioni concernenti l’acquis di Dublino/Eurodac, in vigore dal 20 lug. 2015 (RU 2015 1849). Correzione del 7 lug. 2015 (RU 2015 2237).
-[^74]: Regolamento (UE) 603/2013 del Parlamento europeo e del Consiglio, del 26 giu. 2013, che istituisce l’«Eurodac» per il confronto delle impronte digitali per l’efficace applicazione del regolamento (UE) 604/2013 che stabilisce i criteri e i meccanismi di determinazione dello Stato membro competente per l’esame di una domanda di protezione internazionale presentata in uno degli Stati membri da un cittadino di un Paese terzo o da un apolide e per le richieste di confronto con i dati Eurodac presentate dalle autorità di contrasto degli Stati membri e da Europol a fini di contrasto, e che modifica il regolamento (UE) 1077/2011 che istituisce un’agenzia europea per la gestione operativa dei sistemi IT su larga scala nello spazio di libertà, sicurezza e giustizia (rifusione), nella versione della GU L 180 del 29.6.2013, pag. 1.
-[^75]: Nuovo testo giusta la cifra I n. 4 dell’O del 12 giu. 2015 sull’adeguamento di ordinanze in seguito a innovazioni concernenti l’acquis di Dublino/Eurodac, in vigore dal 20 lug. 2015 (RU 2015 1849).
-[^76]: Nuovo testo giusta l’all. 2 cifra II n. 6 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
-[^77]: RS 235.11
-[^78]: Nuovo testo giusta l’all. 2 cifra II n. 4 dell’O dell’8 nov. 2023 sulla sicurezza delle informazioni, in vigore dal 1° gen. 2024 (RU 2023 735).
-[^79]: RS 128.1
-[^80]: Abrogata dall’all. n. 3 dell’O del 24 feb. 2021, con effetto dal 1° apr. 2021 (RU 2021 132).
-[^81]: Abrogato dell’all. 3 n. 5 dell’O del 12 apr. 2006 concernente il sistema d’informazione centrale sulla migrazione, con effetto dal 29 mag. 2006 (RU 2006 1945).
-[^82]: Introdotto dalla cifra I dell’O del 26 feb. 2025, in vigore dal 1° apr. 2025 (RU 2025 165).
-[^83]: Regolamento (UE) 2024/1358 del Parlamento europeo e del Consiglio, del 14 mag. 2024, che istituisce l’«Eurodac» per il confronto dei dati biometrici ai fini dell’applicazione efficace dei regolamenti (UE) 2024/1351 e (UE) 2024/1350 o del Parlamento europeo e del Consiglio e della direttiva 2001/55/CE del Consiglio e ai fini dell’identificazione dei cittadini di paesi terzi e apolidi il cui soggiorno è irregolare, e per le richieste di confronto con i dati Eurodac presentate dalle autorità di contrasto degli Stati membri e da Europol a fini di contrasto, che modifica i regolamenti (UE) 2018/1240 e (UE) 2019/818 del Parlamento europeo e del Consiglio e che abroga il regolamento (UE) n. 603/2013 del Parlamento europeo e del Consiglio, versione della GU L, 2024/1358, 22.5.2024.
-[^84]: RS 172.010
-[^85]: Le mod. possono essere consultate alla RU 1999 2351.
-[^86]: RS 0.142.392.68
-[^87]: RS 0.362.32
-[^88]: RS 0.142.393.141
-[^89]: RS 0.142.395.141
+[^66]: RS 172.021
+[^67]: Introdotto dalla cifra I dell’O del 1° mag. 2024, in vigore dal 1° apr. 2025 (RU 2024 208).
+[^68]: Nuovo testo giusta la cifra I dell’O del 20 mag. 2026, in vigore dal 12 giu. 2026 (RU 2026 266).
+[^69]: Introdotto dalla cifra I n. 4 dell’O del 12 giu. 2015 sull’adeguamento di ordinanze in seguito a innovazioni concernenti l’acquis di Dublino/Eurodac (RU 2015 1849). Nuovo testo giusta la cifra I dell’O del 20 mag. 2026, in vigore dal 12 giu. 2026 (RU 2026 266).
+[^70]: Introdotto dalla cifra I n. 4 dell’O del 12 giu. 2015 sull’adeguamento di ordinanze in seguito a innovazioni concernenti l’acquis di Dublino/Eurodac (RU 2015 1849). Nuovo testo giusta la cifra I dell’O del 20 mag. 2026, in vigore dal 12 giu. 2026 (RU 2026 266).
+[^71]: RS 235.1
+[^72]: Introdotto dalla cifra I n. 4 dell’O del 12 giu. 2015 sull’adeguamento di ordinanze in seguito a innovazioni concernenti l’acquis di Dublino/Eurodac (RU 2015 1849). Nuovo testo giusta la cifra I dell’O del 20 mag. 2026, in vigore dal 12 giu. 2026 (RU 2026 266).
+[^73]: Cfr. nota a piè di pagina relativa all’art. 6d cpv. 2 lett. a.
+[^74]: Introdotto dalla cifra I dell’O del 20 mag. 2026, in vigore dal 12 giu. 2026 (RU 2026 266).
+[^75]: Cfr. nota a piè di pagina relativa all’art. 6d cpv. 2 lett. a.
+[^76]: Introdotto dalla cifra I dell’O del 20 mag. 2026, in vigore dal 12 giu. 2026 (RU 2026 266).
+[^77]: Cfr. nota a piè di pagina relativa all’art. 6b cpv. 3.
+[^78]: Nuovo testo giusta la cifra I n. 4 dell’O del 12 giu. 2015 sull’adeguamento di ordinanze in seguito a innovazioni concernenti l’acquis di Dublino/Eurodac, in vigore dal 20 lug. 2015 (RU 2015 1849).
+[^79]: Nuovo testo giusta l’all. 2 cifra II n. 6 dell’O del 31 ago. 2022 sulla protezione dei dati, in vigore dal 1° set. 2023 (RU 2022 568).
+[^80]: RS 235.11
+[^81]: Nuovo testo giusta l’all. 2 cifra II n. 4 dell’O dell’8 nov. 2023 sulla sicurezza delle informazioni, in vigore dal 1° gen. 2024 (RU 2023 735).
+[^82]: RS 128.1
+[^83]: Abrogata dall’all. n. 3 dell’O del 24 feb. 2021, con effetto dal 1° apr. 2021 (RU 2021 132).
+[^84]: Abrogato dell’all. 3 n. 5 dell’O del 12 apr. 2006 concernente il sistema d’informazione centrale sulla migrazione, con effetto dal 29 mag. 2006 (RU 2006 1945).
+[^85]: Introdotto dalla cifra I dell’O del 26 feb. 2025, in vigore dal 1° apr. 2025 (RU 2025 165).
+[^86]: Regolamento (UE) 2024/1358 del Parlamento europeo e del Consiglio, del 14 mag. 2024, che istituisce l’«Eurodac» per il confronto dei dati biometrici ai fini dell’applicazione efficace dei regolamenti (UE) 2024/1351 e (UE) 2024/1350 o del Parlamento europeo e del Consiglio e della direttiva 2001/55/CE del Consiglio e ai fini dell’identificazione dei cittadini di paesi terzi e apolidi il cui soggiorno è irregolare, e per le richieste di confronto con i dati Eurodac presentate dalle autorità di contrasto degli Stati membri e da Europol a fini di contrasto, che modifica i regolamenti (UE) 2018/1240 e (UE) 2019/818 del Parlamento europeo e del Consiglio e che abroga il regolamento (UE) n. 603/2013 del Parlamento europeo e del Consiglio, versione della GU L, 2024/1358, 22.5.2024.
+[^87]: RS 172.010
+[^88]: Cfr. nota a piè di pagina relativa all’art. 6d cpv. 2 lett. a.
+[^89]: Regolamento (UE) 2024/1356 del Parlamento europeo e del Consiglio, del 14 mag. 2024, che introduce accertamenti nei confronti dei cittadini di paesi terzi alle frontiere esterne e modifica i regolamenti (CE) n. 767/2008, (UE) 2017/2226, (UE) 2018/1240 e (UE) 2019/817, versione della GU L, 2024/1356, 22.5.2024.
+[^90]: Cfr. nota a piè di pagina relativa all’art. 6b cpv. 3.
+[^91]: RS 362.2
+[^92]: Le mod. possono essere consultate alla RU 1999 2351.
+[^93]: RS 0.142.392.68
+[^94]: RS 0.362.32
+[^95]: RS 0.142.393.141
+[^96]: RS 0.142.395.141
+[^97]: RS 0.142.392.682
