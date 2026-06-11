@@ -4,8 +4,8 @@ sr: "361.3"
 eli: "https://fedlex.data.admin.ch/eli/cc/2014/23"
 title: "Ordonnance du 6 décembre 2013 sur le traitement des données signalétiques biométriques"
 lang: "fr"
-version: "2024-01-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/23/20240101/fr/xml/fedlex-data-admin-ch-eli-cc-2014-23-20240101-fr-xml-3.xml"
+version: "2026-06-12"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2014/23/20260612/fr/xml/fedlex-data-admin-ch-eli-cc-2014-23-20260612-fr-xml.xml"
 format: "akn"
 ---
 
@@ -13,7 +13,7 @@ format: "akn"
 
 Ordonnance<br>sur le traitement des données signalétiques biométriques
 
-du 6 décembre 2013 (État le 1<sup>er</sup> janvier 2024)
+du 6 décembre 2013 (État le 12 juin 2026)
 
 Le Conseil fédéral suisse,
 
@@ -25,7 +25,7 @@ arrête:
 
 ###### Art. 1 Objet et but
 
-<sup>1</sup> La présente ordonnance règle le traitement des données signalétiques biométriques par l’Office fédéral de la police (fedpol) et le traitement de données signalétiques biométriques par le Secrétariat d’État aux migrations (SEM) dans le cadre de ses tâches relevant du domaine des étrangers.[^2]
+<sup>1</sup> La présente ordonnance règle le traitement des données signalétiques biométriques par l’Office fédéral de la police (fedpol) et le traitement de données signalétiques biométriques par le Secrétariat d’État aux migrations (SEM) dans le cadre de ses tâches relevant du domaine des étrangers et de l’asile.[^2]
 
 <sup>2</sup> Le traitement des données signalétiques biométriques a pour but de permettre aux autorités fédérales et cantonales d’identifier des personnes vivantes ou décédées, d’identifier les traces relevées sur les lieux d’une infraction et d’établir des liens entre plusieurs infractions.
 
@@ -116,7 +116,7 @@ Sont enregistrées dans AFIS après comparaison:
   - 1. de personnes décédées,
   - 2. de personnes qui ne peuvent donner d’informations sur leur identité, en raison de leur âge, d’un accident, d’une maladie durable, d’un handicap, d’un trouble psychique ou d’une altération de la conscience;
 - c. les traces et les photographies d’auteurs inconnus présumés qui ont été relevées sur les lieux d’une infraction;
-- d. les empreintes digitales et les photographies de requérants d’asile prises conformément à la législation sur l’asile;
+- d.[^22] les empreintes digitales et les images faciales de requérants d’asile prises conformément à la législation sur l’asile;
 - e. les données signalétiques biométriques relevées sur des personnes confor-mément à la législation sur les étrangers et sur les douanes.
 
 <sup>2</sup> Les données signalétiques biométriques du SRC ne sont pas enregistrées dans AFIS.
@@ -155,14 +155,14 @@ Des données pseudonymisées peuvent être traitées à des fins de planificatio
 
 La sécurité des données est garantie par:
 
-- a.[^22] l’OPDo[^23];
-- b.[^24] l’ordonnance du 8 novembre 2023 sur la sécurité de l’information[^25].
+- a.[^23] l’OPDo[^24];
+- b.[^25] l’ordonnance du 8 novembre 2023 sur la sécurité de l’information[^26].
 
 # Section 3 Traitement des données dans d’autres systèmes d’information
 
 ###### Art. 15
 
-<sup>1</sup> Le numéro de contrôle du processus, ainsi que les données personnelles correspondantes ou les données relatives au cas, sont traités dans IPAS ou dans le SYMIC.[^26]
+<sup>1</sup> Le numéro de contrôle du processus, ainsi que les données personnelles correspondantes ou les données relatives au cas, sont traités dans IPAS ou dans le SYMIC.[^27]
 
 <sup>2</sup> Le service chargé de la gestion d’AFIS relie le numéro de contrôle du processus aux autres données personnelles ou relatives à une trace contenues dans IPAS ou dans le SYMIC.
 
@@ -214,7 +214,7 @@ Lors de la communication du résultat de la comparaison au sens de l’art. 3, l
 
 # Section 5 Effacement des données
 
-###### Art. 17[^27] Effacement des données signalétiques biométriques étrangères dans le cadre de la coopération internationale
+###### Art. 17[^28] Effacement des données signalétiques biométriques étrangères dans le cadre de la coopération internationale
 
 Si fedpol, dans le cadre de la coopération internationale, reçoit des données signalétiques biométriques d’une personne, il les efface sur demande de l’autorité étrangère. En l’absence d’une telle communication, il efface les données 30 ans après la saisie dans IPAS.
 
@@ -224,7 +224,7 @@ Si fedpol, dans le cadre de la coopération internationale, reçoit des données
 
 <sup>2</sup> Si l’on constate, au moment de l’effacement des données signalétiques biométriques d’une personne déterminée dans IPAS, sur la base des informations qui y sont enregistrées, que ces données ont permis d’établir une concordance avec une trace, l’effacement des données est communiqué au canton possédant cette trace.
 
-###### Art. 19 à 21[^28]
+###### Art. 19 à 21[^29]
 
 ###### Art. 22 Communication des données à effacer
 
@@ -242,11 +242,11 @@ Les autorités suivantes avertissent le service chargé de la gestion d’AFIS l
 
 ###### Art. 23 Traitement des communications d’effacement
 
-<sup>1</sup> Le service chargé de la gestion d’AFIS efface conformément à la communication prévue à l’art. 22 les données dans le système IPAS en vertu de l’art. 9 de l’ordonnance IPAS du 15 octobre 2008[^29]. Parallèlement, il fait effacer les données signalétiques biométriques dans AFIS.
+<sup>1</sup> Le service chargé de la gestion d’AFIS efface conformément à la communication prévue à l’art. 22 les données dans le système IPAS en vertu de l’art. 9 de l’ordonnance IPAS du 15 octobre 2008[^30]. Parallèlement, il fait effacer les données signalétiques biométriques dans AFIS.
 
-<sup>2</sup> En l’absence d’une telle communication, fedpol efface les données signalétiques biométriques d’une personne 30 ans après la saisie des données signalétiques de la personne concernée.[^30]
+<sup>2</sup> En l’absence d’une telle communication, fedpol efface les données signalétiques biométriques d’une personne 30 ans après la saisie des données signalétiques de la personne concernée.[^31]
 
-###### Art. 23a[^31] Mise à disposition de données d’AFIS à des fins de recherche
+###### Art. 23a[^32] Mise à disposition de données d’AFIS à des fins de recherche
 
 <sup>1</sup> Sur demande de l’institution chargée de mener le projet de recherche, fedpol peut mettre à disposition, à des fins de recherche et sous forme anonyme, des données d’AFIS.
 
@@ -261,7 +261,7 @@ Il convient par écrit avec l’institution compétente:
 
 ###### Art. 24 Abrogation d’un autre acte
 
-L’ordonnance du 21 novembre 2001 sur le traitement des données signalétiques biométriques[^32] est abrogée.
+L’ordonnance du 21 novembre 2001 sur le traitement des données signalétiques biométriques[^33] est abrogée.
 
 ###### Art. 25 Modification d’autres actes
 
@@ -285,16 +285,16 @@ Annexe
 
 Les ordonnances mentionnées ci-après sont modifiées comme suit:
 
-…[^33]
+…[^34]
 
 [^1]: RS 311.0
-[^2]: Nouvelle teneur selon le ch. I de l’O du 19 oct. 2022, en vigueur depuis le 22 nov. 2022 (RO 2022 650).
+[^2]: Nouvelle teneur selon le ch. I de l’O du 20 mai 2026, en vigueur depuis le 12 juin 2026 (RO 2026 269).
 [^3]: RS 142.201
 [^4]: RS 631.01
 [^5]: Nouvelle teneur selon l’annexe 2 ch. II 44 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
 [^6]: Nouvelle teneur selon l’annexe 2 ch. II 44 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
 [^7]: Introduite par le ch. III de l’O du 11 juin 2021, en vigueur depuis le 1er juil. 2021 (RO 2021 368).
-[^8]: ISO/IEC 17025: 2005 Exigences générales concernant la compétence des laboratoires d’étalonnages et d’essais. La norme peut être consultée gratuitement auprès de fedpol ou obtenue auprès de l’Association suisse de normalisation (SNV), Sulzerallee 70, 8404 Winterthour; www.snv.ch.
+[^8]: ISO/IEC 17025: 2005 Exigences générales concernant la compétence des laboratoires d’étalonnages et d’essais. La norme peut être consultée gratuitement auprès de fedpol ou obtenue auprès de l’Association suisse de normalisation (SNV), Sulzerallee 70, 8404 Winterthour; www.snv.ch .
 [^9]: Introduit par le ch. I 2 de l’O du 3 avr. 2019 sur la livraison de données biométriques et sur les accès dans le domaine migratoire au N-SIS (RO 2019 1257). Nouvelle teneur selon le ch. I de l’O du 19 oct. 2022, en vigueur depuis le 22 nov. 2022 (RO 2022 650).
 [^10]: RS 235.1
 [^11]: Nouvelle teneur de la phrase selon l’annexe 2 ch. II 44 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
@@ -308,15 +308,16 @@ Les ordonnances mentionnées ci-après sont modifiées comme suit:
 [^19]: RS 235.1
 [^20]: RS 152.1
 [^21]: RS 312.0
-[^22]: Nouvelle teneur selon l’annexe 2 ch. II 44 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
-[^23]: RS 235.11
-[^24]: Nouvelle teneur selon l’annexe 2 ch. II 20 de l’O du 8 nov. 2023 sur la sécurité de l’information, en vigueur depuis le 1er janv. 2024 (RO 2023 735).
-[^25]: RS 128.1
-[^26]: Nouvelle teneur selon le ch. I 2 de l’O du 3 avr. 2019 sur la livraison de données biométriques et sur les accès dans le domaine migratoire au N-SIS, en vigueur depuis le 6 mai 2019 (RO 2019 1257).
-[^27]: Nouvelle teneur selon l’annexe ch. 2 de l’O du 16 juin 2021, en vigueur depuis le 1er août 2023 (RO 2023 325).
-[^28]: Abrogés par l’annexe 10 ch. II 15 de l’O du 19 oct. 2022 sur le casier judiciaire, avec effet au 23 janv. 2023 (RO 2022 698).
-[^29]: RS 361.2
-[^30]: Introduit par l’annexe ch. 2 de l’O du 16 juin 2023, en vigueur depuis le 1er août 2023 (RO 2023 325).
+[^22]: Nouvelle teneur selon le ch. I de l’O du 20 mai 2026, en vigueur depuis le 12 juin 2026 (RO 2026 269).
+[^23]: Nouvelle teneur selon l’annexe 2 ch. II 44 de l’O du 31 août 2022 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 568).
+[^24]: RS 235.11
+[^25]: Nouvelle teneur selon l’annexe 2 ch. II 20 de l’O du 8 nov. 2023 sur la sécurité de l’information, en vigueur depuis le 1er janv. 2024 (RO 2023 735).
+[^26]: RS 128.1
+[^27]: Nouvelle teneur selon le ch. I 2 de l’O du 3 avr. 2019 sur la livraison de données biométriques et sur les accès dans le domaine migratoire au N-SIS, en vigueur depuis le 6 mai 2019 (RO 2019 1257).
+[^28]: Nouvelle teneur selon l’annexe ch. 2 de l’O du 16 juin 2021, en vigueur depuis le 1er août 2023 (RO 2023 325).
+[^29]: Abrogés par l’annexe 10 ch. II 15 de l’O du 19 oct. 2022 sur le casier judiciaire, avec effet au 23 janv. 2023 (RO 2022 698).
+[^30]: RS 361.2
 [^31]: Introduit par l’annexe ch. 2 de l’O du 16 juin 2023, en vigueur depuis le 1er août 2023 (RO 2023 325).
-[^32]: [RO 2002 171, 2004 2577 4813 annexe ch. 11, 2006 957 1945 annexe 3 ch. 7, 2008 4943 I 13]
-[^33]: Les mod. peuvent être consultées au RO 2014 163.
+[^32]: Introduit par l’annexe ch. 2 de l’O du 16 juin 2023, en vigueur depuis le 1er août 2023 (RO 2023 325).
+[^33]: [RO 2002 171, 2004 2577 4813 annexe ch. 11, 2006 957 1945 annexe 3 ch. 7, 2008 4943 I 13]
+[^34]: Les mod. peuvent être consultées au RO 2014 163.
