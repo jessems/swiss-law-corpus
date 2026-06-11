@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/301"
 title: "Legge federale del 20 giugno 2003 sul sistema d'informazione per il settore degli stranieri e dell'asilo (LSISA)"
 short: "LSISA"
 lang: "it"
-version: "2025-06-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/301/20250615/it/xml/fedlex-data-admin-ch-eli-cc-2006-301-20250615-it-xml.xml"
+version: "2026-06-12"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/301/20260612/it/xml/fedlex-data-admin-ch-eli-cc-2006-301-20260612-it-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Legge federale <br>sul sistema d’informazione per il settore degli stranieri <
 
 (LSISA)
 
-del 20 giugno 2003 (Stato 15 giugno 2025)
+del 20 giugno 2003 (Stato 12 giugno 2026)
 
 L’Assemblea federale della Confederazione Svizzera,
 
@@ -30,7 +30,7 @@ decreta:
 
 <sup>1</sup> La presente legge introduce un sistema d’informazione che serve al trattamento dei dati personali del settore degli stranieri e dell’asilo.
 
-<sup>2</sup> Sono fatti salvi gli articoli 9*a*, 92*a*, 101, 102, 102*c*–102*e*, 109*k*–109*m*e 111*a*–111*d* della legge federale del 16 dicembre 2005[^3] sugli stranieri e la loro integrazione (LStrI), gli articoli 96–99, 102–102*a*<sup>bis</sup> e 102*b*–102*e* della legge del 26 giugno 1998[^4] sull’asilo (LAsi) nonché l’articolo 44 della legge del 20 giugno 2014[^5] sulla cittadinanza (LCit).[^6]
+<sup>2</sup> Sono fatti salvi gli articoli 9*a*, 92*a*, 101, 102, 102*c*–102*e*, 109*l, 109l*<sup>bis</sup>*,*109*m* e 111*a*–111*d* della legge federale del 16 dicembre 2005[^3] sugli stranieri e la loro integrazione (LStrI), gli articoli 96–99, 102, 102*a,* 102*a*<sup>ter</sup> e 102*b*–102*e* della legge del 26 giugno 1998[^4] sull’asilo (LAsi) nonché l’articolo 44 della legge del 20 giugno 2014[^5] sulla cittadinanza (LCit).[^6]
 
 ###### Art. 2[^7] Gestione del sistema d’informazione
 
@@ -291,7 +291,7 @@ Nel caso specifico, la SEM può, su richiesta scritta e motivata, comunicare ad 
 
 ###### Art. 15[^113] Comunicazione all’estero
 
-La comunicazione di dati personali all’estero è retta dagli articoli 16 e 17 LPD[^114], 102*c*–102*e*, 109*k*, 109*l* e 111*a*–111*d* LStrI[^115], nonché 97, 98, 102*a*<sup>bis</sup>, 102*b* e 102*c* LAsi[^116].
+La comunicazione di dati all’estero è retta dagli articoli 6 LPD[^114], 102*c*–102*e*, 109*l*, 109*l*<sup>bis</sup> e 111*a*–111*d* LStrI[^115], nonché 97, 98, 102*a*<sup>ter</sup>, 102*b* e 102*c* LAsi[^116].
 
 # Sezione 5: Disposizioni esecutive
 
@@ -356,7 +356,7 @@ Gli accordi di associazione alla normativa di Dublino comprendono:
 [^3]: RS 142.20
 [^4]: RS 142.31
 [^5]: RS 141.0
-[^6]: Nuovo testo giusta l’all. 1 n. 2 del DF del 19 mar. 2021 che approva e traspone nel diritto svizzero gli scambi di note tra la Svizzera e l’UE concernenti il recepimento dei regolamenti (UE) 2019/817 e (UE) 2019/818 che istituiscono un quadro per l’interoperabilità tra i sistemi di informazione dell’UE, in vigore dal 15 giu. 2025 (RU 2025 347; FF 2020 7005).
+[^6]: Nuovo testo giusta l’all. 1 n. 3 della DF del 26 set. 2025 che approva e traspone nel diritto svizzero lo scambio di note tra la Svizzera e l’UE concernente il recepimento del regolamento (UE) 2024/1358 che istituisce l’«Eurodac» per il confronto dei dati biometrici, in vigore dal 12 giu. 2026 (RU 2026 231; FF 2025 1478).
 [^7]: Nuovo testo giusta la cifra I dell’O del 12 apr. 2006 sull’adeguamento della LSISA in seguito alla fusione degli uffici federali IMES e UFR, in vigore dal 29 mag. 2006 (RU 2006 1941).
 [^8]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937), con effetto dal 1° gen. 2015. Di detta mod. é tenuto conto in tutto il presente testo.
 [^9]: Nuovo testo giusta l’art. 2 n. 2 del DF del 18 giu. 2010 che approva e traspone nel diritto svizzero lo scambio di note tra la Svizzera e la CE concernente l’introduzione di dati biometrici nelle carte di soggiorno per stranieri, in vigore dal 24 gen. 2011 (RU 2011 175; FF 2010 51).
@@ -463,7 +463,7 @@ Gli accordi di associazione alla normativa di Dublino comprendono:
 [^110]: Nuovo testo giusta la cifra I dell’O del 12 apr. 2006 sull’adeguamento della LSISA in seguito alla fusione degli uffici federali IMES e UFR, in vigore dal 29 mag. 2006 (RU 2006 1941).
 [^111]: RS 142.31
 [^112]: Nuovo testo giusta la cifra I dell’O del 12 apr. 2006 sull’adeguamento della LSISA in seguito alla fusione degli uffici federali IMES e UFR, in vigore dal 29 mag. 2006 (RU 2006 1941).
-[^113]: Nuovo testo giusta l’all. 2 cifra I n. 2 del DF del 19 mar. 2021 che approva e traspone nel diritto svizzero gli scambi di note tra la Svizzera e l’UE concernenti il recepimento dei regolamenti (UE) 2019/817 e (UE) 2019/818 che istituiscono un quadro per l’interoperabilità tra i sistemi di informazione dell’UE, in vigore dal 15 giu. 2025 (RU 2025 347; FF 2020 7005).
+[^113]: Nuovo testo giusta l’all. 1 n. 3 della DF del 26 set. 2025 che approva e traspone nel diritto svizzero lo scambio di note tra la Svizzera e l’UE concernente il recepimento del regolamento (UE) 2024/1358 che istituisce l’«Eurodac» per il confronto dei dati biometrici, in vigore dal 12 giu. 2026 (RU 2026 231; FF 2025 1478).
 [^114]: RS 235.1
 [^115]: RS 142.20
 [^116]: RS 142.31

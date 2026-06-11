@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2006/301"
 title: "Loi fédérale du 20 juin 2003 sur le système d'information commun aux domaines des étrangers et de l'asile (LDEA)"
 short: "LDEA"
 lang: "fr"
-version: "2025-06-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/301/20250615/fr/xml/fedlex-data-admin-ch-eli-cc-2006-301-20250615-fr-xml.xml"
+version: "2026-06-12"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2006/301/20260612/fr/xml/fedlex-data-admin-ch-eli-cc-2006-301-20260612-fr-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Loi fédérale <br>sur le système d’information commun aux domaines des étra
 
 (LDEA)
 
-du 20 juin 2003 (État le 15 juin 2025)
+du 20 juin 2003 (État le 12 juin 2026)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -30,7 +30,7 @@ arrête:
 
 <sup>1</sup> La présente loi instaure un système d’information qui permet de traiter les données personnelles relevant des domaines des étrangers et de l’asile.
 
-<sup>2</sup> Les art. 9*a*, 92*a*, 101, 102, 102*c*à 102*e*, 109*k* à 109*m* et 111*a* à 111*d*de la loi fédérale du 16 décembre 2005 sur les étrangers et l’intégration (LEI)[^3], les art. 96 à 99, 102 à 102*a*<sup>bis</sup> et 102*b* à 102*e* de la loi du 26 juin 1998 sur l’asile (LAsi)[^4] et l’art. 44 de la loi du 20 juin 2014 sur la nationalité (LN)[^5] sont réservés.[^6]
+<sup>2</sup> Les art. 9*a*, 92*a*, 101, 102, 102*c* à 102*e*, 109*l*, 109*l*<sup>bis</sup> et 109*m* et 111*a* à 111*d* de la loi fédérale du 16 décembre 2005 sur les étrangers et l’intégration (LEI)[^3], les art. 96 à 99, 102, 102*a*, 102*a*<sup>ter</sup> et 102*b* à 102*e* de la loi du 26 juin 1998 sur l’asile (LAsi)[^4] et l’art. 44 de la loi du 20 juin 2014 sur la nationalité (LN)[^5] sont réservés.[^6]
 
 ###### Art. 2[^7] Gestion du système d’information
 
@@ -291,7 +291,7 @@ Le SEM peut, au cas par cas et sur demande écrite dûment motivée, communiquer
 
 ###### Art. 15[^111] Communication à des destinataires à l’étranger
 
-La communication de données à des destinataires à l’étranger est régie par les art. 16 et 17 LPD[^112], les art. 102*c*à 102*e*, 109*k*, 109*l* et 111*a* à 111*d* LEI[^113] et les art. 97, 98, 102*a*<sup>bis</sup>, 102*b* et 102*c* LAsi[^114].
+La communication de données à des destinataires à l’étranger est régie par l’art. 6 LPD[^112], les art. 102*c* à 102*e*, 109*l*, 109*l*<sup>bis</sup> et 111*a* à 111*d* LEI[^113] et les art. 97, 98, 102*a*<sup>ter</sup>, 102*b*et 102*c* LAsi[^114].
 
 # Section 5 Dispositions d’exécution
 
@@ -356,7 +356,7 @@ Les accords d’association à Dublin comprennent les accords suivants:
 [^3]: RS 142.20
 [^4]: RS 142.31
 [^5]: RS 141.0
-[^6]: Nouvelle teneur selon l’annexe 1 ch. 2 de l’AF du 19 mars 2021 portant approbation et mise en œuvre des échanges de notes entre la Suisse et l’UE concernant la reprise des règlements (UE) 2019/817 et (UE) 2019/818 relatifs à l’établissement d’un cadre pour l’interopérabilité des systèmes d’information de l’UE, en vigueur depuis le 15 juin 2025 (RO 2025 347; FF 2020 7721).
+[^6]: Nouvelle teneur selon l’annexe 1 ch. 3 de l’AF du 26 sept. 2025 portant approbation et mise en œuvre de l’échange de notes entre la Suisse et l’UE concernant la reprise du règlement (UE) 2024/1358 relatif à la création d’Eurodac pour la comparaison des données biométriques, en vigueur depuis le 12 juin 2026 (RO 2026 231; FF 2025 1478).
 [^7]: Nouvelle teneur selon le ch. I de l’O du 12 avr. 2006 relative à l’adaptation de la LDEA à la suite de la réunion des offices fédéraux IMES et ODR, en vigueur depuis le 29 mai 2006 (RO 2006 1941).
 [^8]: La désignation de l’unité administrative a été adaptée au 1er janv. 2015 en application de l’art. 16, al. 3, de l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937). Il a été tenu compte de cette mod. dans tout le texte.
 [^9]: Nouvelle teneur selon le ch. I de l’O du 12 avr. 2006 relative à l’adaptation de la LDEA à la suite de la réunion des offices fédéraux IMES et ODR, en vigueur depuis le 29 mai 2006 (RO 2006 1941).
@@ -461,7 +461,7 @@ Les accords d’association à Dublin comprennent les accords suivants:
 [^108]: Nouvelle teneur selon le ch. I de l’O du 12 avr. 2006 relative à l’adaptation de la LDEA à la suite de la réunion des offices fédéraux IMES et ODR, en vigueur depuis le 29 mai 2006 (RO 2006 1941).
 [^109]: RS 142.31
 [^110]: Nouvelle teneur selon le ch. I de l’O du 12 avr. 2006 relative à l’adaptation de la LDEA à la suite de la réunion des offices fédéraux IMES et ODR, en vigueur depuis le 29 mai 2006 (RO 2006 1941).
-[^111]: Nouvelle teneur selon l’annexe 2 ch. I 2 de l’AF du 19 mars 2021 portant approbation et mise en œuvre des échanges de notes entre la Suisse et l’UE concernant la reprise des règlements (UE) 2019/817 et (UE) 2019/818 relatifs à l’établissement d’un cadre pour l’interopérabilité des systèmes d’information de l’UE, en vigueur depuis le 15 juin 2025 (RO 2025 347; FF 2020 7721).
+[^111]: Nouvelle teneur selon l’annexe 1 ch. 3 de l’AF du 26 sept. 2025 portant approbation et mise en œuvre de l’échange de notes entre la Suisse et l’UE concernant la reprise du règlement (UE) 2024/1358 relatif à la création d’Eurodac pour la comparaison des données biométriques, en vigueur depuis le 12 juin 2026 (RO 2026 231; FF 2025 1478).
 [^112]: RS 235.1
 [^113]: RS 142.20
 [^114]: RS 142.31
