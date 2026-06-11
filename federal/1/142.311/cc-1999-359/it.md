@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/1999/359"
 title: "Ordinanza 1 dell' 11 agosto 1999 sull'asilo relativa a questioni procedurali (Ordinanza 1 sull'asilo, OAsi 1)"
 short: "OAsi 1"
 lang: "it"
-version: "2026-06-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/359/20260601/it/xml/fedlex-data-admin-ch-eli-cc-1999-359-20260601-it-xml.xml"
+version: "2026-06-12"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1999/359/20260612/it/xml/fedlex-data-admin-ch-eli-cc-1999-359-20260612-it-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordinanza 1<br>sull’asilo relativa a questioni procedurali
 
 (Ordinanza 1 sull’asilo, OAsi 1)
 
-dell’11 agosto 1999 (Stato 1° giugno 2026)
+dell’11 agosto 1999 (Stato 12 giugno 2026)
 
 Il Consiglio federale svizzero,
 
@@ -40,7 +40,7 @@ Nella presente ordinanza s’intendono per:[^5]
 - b. *documento di viaggio:*un documento ufficiale che autorizza ad entrare nel Paese d’origine o in un altro Paese, segnatamente un passaporto o un documento sostitutivo;
 - c. *documento di legittimazione o documento d’identità:*un documento ufficiale con fotografia, rilasciato per comprovare l’identità del titolare;
 - d. *minorenne:*chi giusta l’articolo 14 del Codice civile[^6] non ha ancora compiuto i 18 anni;
-- e.[^7] *famiglia:* i coniugi e i figli minorenni. Sono equiparati ai coniugi i partner registrati e le persone che vivono in unione duratura simile a quella coniugale; nel quadro della procedura Dublino, le nozioni di familiari e parenti sono rette dal regolamento (UE) 604/2013[^8].
+- e.[^7] *famiglia:* i coniugi e i figli minorenni. Sono equiparati ai coniugi i partner registrati e le persone che vivono in unione duratura simile a quella coniugale; nel quadro della procedura Dublino, le nozioni di familiari e parenti sono rette dal regolamento (UE) 2024/1351[^8].
 
 ###### Art. 1b[^9] Regioni
 
@@ -138,27 +138,28 @@ La persona di fiducia deve disporre di conoscenze del diritto in materia di asil
 
 - a. consulenza prima delle interrogazioni e durante le stesse;
 - b. sostegno nell’indicazione e acquisizione di mezzi di prova;
-- c. assistenza in particolare nei contatti con le autorità e con le istituzioni sanitarie.[^30]
+- c. assistenza in particolare nei contatti con le autorità e con le istituzioni sanitarie;
+- d.[^30] accompagnamento al momento della registrazione dei dati dell’Eurodac e della procedura di accertamento.[^31]
 
-<sup>4</sup> L’autorità cantonale comunica senza indugio alla Segreteria di Stato della migrazione (SEM)[^31] o al Tribunale amministrativo federale nonché al minorenne la nomina della persona di fiducia e tutte le misure tutorie.[^32]
+<sup>4</sup> L’autorità cantonale comunica senza indugio alla Segreteria di Stato della migrazione (SEM)[^32] o al Tribunale amministrativo federale nonché al minorenne la nomina della persona di fiducia e tutte le misure tutorie.[^33]
 
 <sup>5</sup> Le persone incaricate dell’audizione di richiedenti l’asilo minorenni devono tenere conto degli aspetti specifici della minore età.
 
-###### Art. 7a[^33]
+###### Art. 7a[^34]
 
-###### Art. 7b[^34] Emolumenti per prestazioni (art. 17a LAsi)
+###### Art. 7b[^35] Emolumenti per prestazioni (art. 17a LAsi)
 
 La SEM non preleva emolumenti e non fattura esborsi per prestazioni a favore delle autorità della Confederazione, dei Cantoni e dei Comuni se le autorità chiedono tali prestazioni per sé stesse.
 
-###### Art. 7c[^35] Emolumenti per domande di riesame e domande multiple (art. 111d cpv. 4 LAsi)[^36]
+###### Art. 7c[^36] Emolumenti per domande di riesame e domande multiple (art. 111d cpv. 4 LAsi)[^37]
 
-<sup>1</sup> L’emolumento per procedure giusta gli articoli 111*b* e 111*c* LAsi ammonta a 600 franchi.[^37]
+<sup>1</sup> L’emolumento per procedure giusta gli articoli 111*b* e 111*c* LAsi ammonta a 600 franchi.[^38]
 
 <sup>2</sup> Per procedure di eccezionale entità o particolare difficoltà può essere previsto un supplemento fino al 50 per cento dell’emolumento.
 
 <sup>3</sup> I contributi speciali versati non possono essere utilizzati per la copertura dell’anticipo dell’emolumento.
 
-<sup>4</sup> Nella misura in cui la presente ordinanza non comporta regolamentazioni speciali, si applicano le disposizioni dell**’**ordinanza generale dell’8 settembre 2004[^38] sugli emolumenti.
+<sup>4</sup> Nella misura in cui la presente ordinanza non comporta regolamentazioni speciali, si applicano le disposizioni dell**’**ordinanza generale dell’8 settembre 2004[^39] sugli emolumenti.
 
 ## Sezione 2: Domanda d’asilo ed entrata in Svizzera
 
@@ -169,20 +170,22 @@ La SEM non preleva emolumenti e non fattura esborsi per prestazioni a favore del
 Se uno straniero si annuncia a un’autorità cantonale o federale, questa:
 
 - a. registra le generalità complete del richiedente;
-- b.[^39] lo assegna a un centro della Confederazione conformemente all’articolo 24 LAsi o a un centro cantonale o comunale conformemente all’articolo 24*d* LAsi informandone il centro; e
-- c.[^40] gli rilascia un lasciapassare.
+- b.[^40] lo assegna a un centro della Confederazione conformemente all’articolo 24 LAsi o a un centro cantonale o comunale conformemente all’articolo 24*d* LAsi informandone il centro; e
+- c.[^41] gli rilascia un lasciapassare.
 
-<sup>2</sup> Il richiedente l’asilo deve annunciarsi al centro della Confederazione cui è stato assegnato conformemente al capoverso 1 lettera b al più tardi nel corso del giorno feriale successivo.[^41]
+<sup>1bis</sup> Il richiedente l’asilo va assegnato al più vicino centro della regione secondo l’articolo 1*b* nella quale è stato rintracciato oppure nella quale si è annunciato a un’autorità federale o cantonale.[^42]
+
+<sup>2</sup> Il richiedente l’asilo deve annunciarsi al centro cui è stato assegnato conformemente al capoverso 1 lettera b entro 24 ore dall’annuncio.[^43]
 
 <sup>3</sup> Le domande d’asilo di persone che si trovano in detenzione o stanno scontando una pena devono essere inoltrate alle autorità cantonali.
 
 <sup>4</sup> I fanciulli sotto i 14 anni che viaggiano per raggiungere i genitori in Svizzera presentano la domanda d’asilo direttamente alle autorità del Cantone di soggiorno dei genitori.
 
-###### Art. 9 e 10[^42]
+###### Art. 9 e 10[^44]
 
-###### Art. 11[^43]
+###### Art. 11[^45]
 
-###### Art. 11a[^44] Domanda d’asilo e autorizzazione d’entrata all’aeroporto (art. 21–23 LAsi)
+###### Art. 11a[^46] Domanda d’asilo e autorizzazione d’entrata all’aeroporto (art. 21–23 LAsi)
 
 <sup>1</sup> Se la persona è giunta in Svizzera in aereo, il Paese da cui è avvenuta la partenza per la Svizzera è considerato quale Paese da cui è avvenuta l’entrata diretta.
 
@@ -191,31 +194,27 @@ Se uno straniero si annuncia a un’autorità cantonale o federale, questa:
 La SEM può parimenti autorizzare l’entrata se:
 
 - a. il richiedente l’asilo ha stretti vincoli con persone che vivono in Svizzera; oppure
-- b.[^45] la Svizzera è competente per lo svolgimento della procedura d’asilo in virtù del regolamento (UE) 604/2013[^46] e il richiedente l’asilo non è giunto alla frontiera svizzera direttamente dal Paese d’origine o di provenienza, ma rende verosimile di averlo lasciato per uno dei motivi di cui all’articolo 3 capoverso 1 LAsi e di essere giunto senza indugio alla frontiera svizzera.[^47]
+- b.[^47] la Svizzera è competente per lo svolgimento della procedura d’asilo in virtù del regolamento (UE) 2024/1351[^48] e il richiedente l’asilo non è giunto alla frontiera svizzera direttamente dal Paese d’origine o di provenienza, ma rende verosimile di averlo lasciato per uno dei motivi di cui all’articolo 3 capoverso 1 LAsi e di essere giunto senza indugio alla frontiera svizzera.[^49]
 
-<sup>3</sup> La SEM può autorizzare l’entrata per motivi umanitari; ciò vale anche se non è stabilito che la Svizzera è competente per lo svolgimento della procedura d’asilo in virtù del regolamento (UE) 604/2013.[^48]
+<sup>3</sup> La SEM può autorizzare l’entrata per motivi umanitari; ciò vale anche se non è stabilito che la Svizzera è competente per lo svolgimento della procedura d’asilo in virtù del regolamento (UE) 2024/1351.[^50]
 
-###### Art. 12[^49] Procedura, soggiorno e alloggio all’aeroporto (art. 22 LAsi)
+###### Art. 12[^51] Alloggio al l’a eroporto (art. 21a cpv. 7 LAsi)
 
-<sup>1</sup> L’autorità competente per il controllo di frontiera comunica senza indugio alla SEM le domande d’asilo presentate in un aeroporto svizzero.
+La SEM può concludere con le autorità competenti degli aeroporti di Zurigo-Kloten e Ginevra-Cointrin o con terzi convenzioni relative alla gestione dell*’*infrastruttura presso l*’*aeroporto.
 
-<sup>2</sup> ...[^50]
+## Sezione 2a: Centri della Confederazione[^52]
 
-<sup>3</sup> La SEM può concludere con le autorità competenti degli aeroporti di Zurigo-Kloten e Ginevra-Cointrin o con terzi convenzioni relative alla gestione dell’infrastruttura presso l’aeroporto.
-
-## Sezione 2a: Centri della Confederazione[^51]
-
-###### Art. 13[^52] Funzione dei centri della Confederazione (art. 24, 24a, 24d LAsi)
+###### Art. 13[^53] Funzione dei centri della Confederazione (art. 24, 24a, 24d LAsi)
 
 Nei centri della Confederazione sono espletate le procedure d’asilo e possono essere ordinati ed eseguiti gli allontanamenti da un centro della Confederazione.
 
-###### Art. 14[^53] Soggiorno nei centri della Confederazione (art. 24, 24a, 24d LAsi)
+###### Art. 14[^54] Soggiorno nei centri della Confederazione (art. 24, 24a, 24d LAsi)
 
 <sup>1</sup> Durante il soggiorno nel centro della Confederazione, il richiedente l’asilo deve tenersi a disposizione delle autorità.
 
 <sup>2</sup> Il soggiorno nei centri della Confederazione dura al massimo 140 giorni e può essere prolungato di un periodo appropriato in particolare se nel quadro della procedura celere o della procedura Dublino occorrono ulteriori accertamenti che possono essere svolti a breve termine oppure se l’esecuzione dell’allontanamento è imminente.
 
-###### Art. 15[^54] Assegnazione a un centro speciale (art. 24a LAsi; art. 74 cpv. 1<sup>bis</sup> e 2 LStrI)
+###### Art. 15[^55] Assegnazione a un centro speciale (art. 24a LAsi; art. 74 cpv. 1<sup>bis</sup> e 2 LStrI)
 
 <sup>1</sup> La SEM assegna a un centro speciale i richiedenti l’asilo maggiorenni che alloggiano in un centro della Confederazione e che compromettono notevolmente la sicurezza e l’ordine pubblici o che con il loro comportamento disturbano considerevolmente l’esercizio regolare e la sicurezza del centro della Confederazione.
 
@@ -226,19 +225,19 @@ Vi è disturbo considerevole dell’esercizio e della sicurezza del centro della
 - a. viola gravemente il regolamento interno del centro della Confederazione, in particolare perché possiede o custodisce armi o stupefacenti oppure infrange ripetutamente un divieto d’uscita; oppure
 - b. non si attiene alle regole di condotta comunicate dal personale del centro della Confederazione e, così facendo, disturba, minaccia o mette in pericolo altri richiedenti l’asilo o il personale.
 
-<sup>3</sup> La SEM informa senza indugio l’autorità cantonale competente per l’assegnazione di un luogo di soggiorno e per il divieto di accedere a un dato territorio secondo l’articolo 74 capoverso 1<sup>bis</sup> LStrI[^55] sui motivi dell’assegnazione a un centro speciale.
+<sup>3</sup> La SEM informa senza indugio l’autorità cantonale competente per l’assegnazione di un luogo di soggiorno e per il divieto di accedere a un dato territorio secondo l’articolo 74 capoverso 1<sup>bis</sup> LStrI[^56] sui motivi dell’assegnazione a un centro speciale.
 
 <sup>4</sup> L’autorità cantonale competente dispone l’assegnazione di un luogo di soggiorno e il divieto di accedere a un dato territorio necessari nel quadro del soggiorno in un centro speciale e ne informa senza indugio la SEM.
 
 ## Sezione 3: Procedura di prima istanza
 
-###### Art. 16[^56]
+###### Art. 16[^57]
 
-###### Art. 16a[^57]
+###### Art. 16a[^58]
 
-###### Art. 16b e 16c[^58]
+###### Art. 16b e 16c[^59]
 
-###### Art. 17[^59] Videosorveglianza (art. 102e<sup>bis</sup> LAsi)
+###### Art. 17[^60] Videosorveglianza (art. 102e<sup>bis</sup> LAsi)
 
 <sup>1</sup> La SEM può impiegare un sistema di videosorveglianza all’interno e all’esterno degli edifici che gestisce nel quadro della procedura d’asilo, segnatamente all’interno e all’esterno dei centri della Confederazione e degli alloggi presso gli aeroporti.
 
@@ -254,29 +253,52 @@ Vi è disturbo considerevole dell’esercizio e della sicurezza del centro della
 
 <sup>7</sup> I richiedenti l’asilo e le persone bisognose di protezione appena arrivati in un centro della Confederazione o in un alloggio presso un aeroporto sono informati per scritto, in una lingua a loro comprensibile, sull’esistenza della videosorveglianza e sullo scopo del trattamento dei dati registrati.
 
-###### Art. 18[^60]
+###### Art. 18[^61] Accertamenti secondo il regolamento (UE) 2024/1356 (art. 26 cpv. 1<sup>bis</sup> e 1<sup>quater</sup> LAsi)
 
-###### Art. 19[^61] Verifica dell’identità e interrogatorio sommario (art. 26 cpv. 2 e 3 LAsi)[^62]
+Gli accertamenti secondo il regolamento (UE) 2024/1356[^62] sono retti per analogia dagli articoli 68*a*–68*f* dell’ordinanza del 15 agosto 2018[^63] concernente l’entrata e il rilascio del visto.
 
-<sup>1</sup> Per verificare l’identità del richiedente l’asilo possono essere effettuati ulteriori accertamenti nei centri della Confederazione.[^63]
+###### Art. 19[^64] Verifica dell’identità e interrogatorio sommario (art. 26 cpv. 2 e 3 LAsi)[^65]
+
+<sup>1</sup> Per verificare l’identità del richiedente l’asilo possono essere effettuati ulteriori accertamenti nei centri della Confederazione.[^66]
 
 <sup>2</sup> Per l’interrogatorio sommario, se necessario è convocato un interprete. Il verbale dell’interrogatorio viene ritradotto al richiedente l’asilo e firmato dai partecipanti. L’interrogatorio sommario può essere sostituito dall’audizione sui motivi d’asilo giusta l’articolo 29 della LAsi.
 
-###### Art. 20[^64]
+###### Art. 20[^67]
 
-###### Art. 20a[^65] Accertamento medico (art. 8 cpv. 1 lett. f e 26a LAsi)
+###### Art. 20a[^68] Accertamento medico (art. 8 cpv. 1 lett. f e 26a LAsi)
 
 <sup>1</sup> Durante la fase preparatoria la SEM informa il richiedente l’asilo in merito alla normativa applicabile nel caso in cui faccia valere problemi di salute rilevanti per la procedura d’asilo e di allontanamento e gli sottopone una dichiarazione di consenso all’inoltro dei dati medici rilevanti per l’esecuzione dell’allontanamento alle autorità competenti per l’esecuzione.
 
-<sup>2</sup> In collaborazione con l’Ufficio federale della sanità pubblica (UFSP), la SEM emana le necessarie istruzioni sulla delimitazione dell’accertamento medico di cui all’articolo 26*a* capoverso 2 LAsi concernente le misure previste dalla legge federale del 28 settembre 2012[^66] sulla lotta contro le malattie trasmissibili dell’essere umano.
+<sup>2</sup> In collaborazione con l’Ufficio federale della sanità pubblica (UFSP), la SEM emana le necessarie istruzioni sulla delimitazione dell’accertamento medico di cui all’articolo 26*a* capoverso 2 LAsi concernente le misure previste dalla legge federale del 28 settembre 2012[^69] sulla lotta contro le malattie trasmissibili dell’essere umano.
 
-###### Art. 20b[^67] Procedura Dublino (art. 26b e 31a cpv. 1 lett. b LAsi)[^68]
+###### Art. 20b[^70] Procedura Dublino (art. 26b e 31a cpv. 1 lett. b LAsi)[^71]
 
 <sup>1</sup> In aggiunta alle fasi procedurali di cui all’articolo 26 capoversi 2 e 4 LAsi, nel quadro della fase preparatoria, durante l’interrogazione secondo l’articolo 26 capoverso 3 LAsi, al richiedente è concesso il diritto di essere sentito in merito al suo ritorno in uno Stato Dublino che si presume competente per l’esame della sua domanda d’asilo.
 
+<sup>1bis</sup> Il richiedente ha accesso al rapporto relativo all’interrogazione. Può fare chiarezza su errori di traduzione, malintesi o altri errori oggettivi contenuti nel rapporto.[^72]
+
 <sup>2</sup> Le fasi procedurali successive alla fase preparatoria sono rette per analogia dall’articolo 20*c* lettere g e h.
 
-###### Art. 20c[^69] Procedura celere (art. 26c LAsi)
+###### Art. 20b<sup>bis</sup>[^73] Registrazione audio nella procedura Dublino (art. 26 cpv. 3<sup>bis</sup>–3<sup>ter</sup> LAsi)
+
+<sup>1</sup> L’interrogazione secondo l’articolo 20*b* capoverso 1 è registrata su un supporto audio qualora sia finalizzata all’avvio di una procedura di presa in carico Dublino secondo l’articolo 39 del regolamento (UE) 2024/1351[^74].
+
+<sup>2</sup>
+
+È possibile rinunciare alla registrazione audio del colloquio di cui all’articolo 22 del regolamento (UE) 2024/1351, se:
+
+- a. il richiedente l’asilo lo richiede espressamente; o
+- b. il richiedente l’asilo non soggiorna in un centro della Confederazione a causa di una carcerazione, di un ricovero in ospedale o di una procedura all’aeroporto.
+
+<sup>3</sup> Se si rinuncia alla registrazione audio su richiesta del richiedente l’asilo, la SEM annota per scritto la rinuncia e il motivo addotto. La richiesta non costituisce una violazione dell’obbligo di collaborare.
+
+<sup>4</sup> Se un problema tecnico impedisce la registrazione audio da oltre cinque giorni, si rinuncia alla stessa.
+
+<sup>5</sup> La SEM redige in ogni caso un rapporto d’interrogazione.
+
+<sup>6</sup> Le modalità della registrazione audio sono rette dall’articolo 11*e* dell’ordinanza 3 dell’11 agosto 1999[^75] sull’asilo.
+
+###### Art. 20c[^76] Procedura celere (art. 26c LAsi)
 
 Al termine della fase preparatoria inizia la procedura celere. Nel suo contesto sono espletate in particolare le seguenti fasi procedurali:
 
@@ -289,7 +311,7 @@ Al termine della fase preparatoria inizia la procedura celere. Nel suo contesto 
 - g. redazione finale della decisione sull’asilo;
 - h. notificazione della decisione sull’asilo.
 
-###### Art. 21[^70] Attribuzione ai Cantoni (art. 27 cpv. 1–3 LAsi)
+###### Art. 21[^77] Attribuzione ai Cantoni (art. 27 cpv. 1–3 LAsi)
 
 <sup>1</sup> I Cantoni s’intendono circa la ripartizione dei richiedenti e sul computo di prestazioni speciali dei Cantoni d’ubicazione dei centri della Confederazione o degli aeroporti. Se non riescono a intendersi, la SEM procede alla ripartizione e all’attribuzione tenendo conto delle prestazioni speciali di cui ai capoversi 2-6.
 
@@ -317,61 +339,61 @@ In caso di attribuzione di richiedenti l’asilo la cui domanda è trattata nel 
 
 <sup>6</sup> Ogni Cantone accoglie almeno il 10 per cento della propria quota parte di persone oggetto di una procedura ampliata conformemente all’allegato 3.
 
-###### Art. 22 Attribuzione da parte della SEM (art. 27 cpv. 3 LAsi)<sup>[^71]</sup>
+###### Art. 22 Attribuzione da parte della SEM (art. 27 cpv. 3 LAsi)<sup>[^78]</sup>
 
-<sup>1</sup> La SEM attribuisce i richiedenti l’asilo ai Cantoni, proporzionalmente alla popolazione, tenendo conto dei membri della loro famiglia che vivono già in Svizzera, delle cittadinanze e dei casi particolarmente bisognosi di assistenza.[^72]
+<sup>1</sup> La SEM attribuisce i richiedenti l’asilo ai Cantoni, proporzionalmente alla popolazione, tenendo conto dei membri della loro famiglia che vivono già in Svizzera, delle cittadinanze e dei casi particolarmente bisognosi di assistenza.[^79]
 
 <sup>2</sup> Un cambiamento di Cantone è disposto dalla SEM soltanto con il consenso di entrambi i Cantoni, se è rivendicata l’unità della famiglia o se vi è grave minaccia per il richiedente l’asilo o altre persone.
 
-###### Art. 23[^73] Assegnazione per l’esecuzione dell’allontanamento (art. 22 cpv. 6, 27 cpv. 2 e 4 LAsi)
+###### Art. 23[^80] Assegnazione per l’esecuzione dell’allontanamento (art. 22 cpv. 6, 27 cpv. 2 e 4 LAsi)
 
 La SEM assegna al Cantone di ubicazione, in vista dell’esecuzione dell’allontanamento, le persone per le quali è stata ordinata l’esecuzione dell’allontanamento e la cui la decisione sull’asilo è passata in giudicato in un centro della Confederazione o all’aeroporto oppure la cui domanda d’asilo è stata stralciata in un centro della Confederazione o all’aeroporto. È fatto salvo l’articolo 34 capoverso 2.
 
-###### Art. 23a[^74]
+###### Art. 23a[^81]
 
-###### Art. 24[^75] Annuncio nel Cantone (art. 27 cpv. 3 e 4 LAsi)
+###### Art. 24[^82] Annuncio nel Cantone (art. 27 cpv. 3 e 4 LAsi)
 
 I Cantoni designano l’ufficio presso il quale la persona attribuita o assegnata a un Cantone deve annunciarsi dopo aver lasciato il centro della Confederazione o l’aeroporto. Il richiedente l’asilo deve annunciarsi presso detto ufficio entro 24 ore.
 
-###### Art. 25 e 26[^76]
+###### Art. 25 e 26[^83]
 
 ###### Art. 27 Preparazione delle decisioni sull’asilo da parte dei Cantoni (art. 31 LAsi)
 
-<sup>1</sup> Il DFGP disciplina i principi materiali e organizzativi per l’approntamento delle decisioni sull’asilo nonché lo scambio di informazioni tra la SEM e i Cantoni.[^77]
+<sup>1</sup> Il DFGP disciplina i principi materiali e organizzativi per l’approntamento delle decisioni sull’asilo nonché lo scambio di informazioni tra la SEM e i Cantoni.[^84]
 
-<sup>2</sup> Se è interposto ricorso contro una decisione preparata da un Cantone e il Tribunale amministrativo federale ordina uno scambio di corrispondenza, la SEM può chiedere un parere al Cantone.[^78]
+<sup>2</sup> Se è interposto ricorso contro una decisione preparata da un Cantone e il Tribunale amministrativo federale ordina uno scambio di corrispondenza, la SEM può chiedere un parere al Cantone.[^85]
 
 <sup>3</sup> Tutte le persone, a cui il Cantone affida l’approntamento delle decisioni sull’asilo, sottostanno all’obbligo di diligenza e all’obbligo del segreto che vincolano il personale federale. Per le questioni tecniche, essi si attengono alle istruzioni della SEM.
 
-###### Art. 28[^79] Parere dell’ACNUR (art. 31a LAsi)
+###### Art. 28[^86] Parere dell’ACNUR (art. 31a LAsi)
 
 Per l’esame delle domande d’asilo, la SEM può richiedere il parere dell’ACNUR.
 
-###### Art. 28a[^80]
+###### Art. 28a[^87]
 
-###### Art. 28b[^81] Collaborazione all’accertamento dei fatti (art. 29a LAsi)[^82]
+###### Art. 28b[^88] Collaborazione all’accertamento dei fatti (art. 29a LAsi)[^89]
 
 Accordi concernenti la collaborazione all’accertamento dei fatti garantiscono l’osservanza dell’articolo 98 della LAsi.
 
-###### Art. 29[^83]
+###### Art. 29[^90]
 
-###### Art. 29a[^84] Esame della competenza secondo Dublino (art. 31a cpv. 1 lett. b LAsi)[^85]
+###### Art. 29a[^91] Esame della competenza secondo Dublino (art. 31a cpv. 1 lett. b LAsi)[^92]
 
-<sup>1</sup> La SEM esamina la competenza per il trattamento della domanda d’asilo giusta i criteri previsti dal regolamento (UE) 604/2013[^86].[^87]
+<sup>1</sup> La SEM esamina la competenza per il trattamento della domanda d’asilo giusta i criteri previsti dal regolamento (UE) 2024/1351[^93].[^94]
 
 <sup>2</sup> Se da tale esame risulta che il trattamento della domanda d’asilo compete a un altro Stato, la SEM emana una decisione di non entrata nel merito dopo che lo Stato richiesto ha accettato la presa o ripresa in carico del richiedente l’asilo.
 
 <sup>3</sup> Se motivi umanitari lo giustificano, la SEM può decidere di entrare nel merito della domanda anche qualora dall’esame risulti che il trattamento della domanda d’asilo compete a un altro Stato.
 
-<sup>4</sup> La procedura di presa o ripresa in carico del richiedente l’asilo da parte dello Stato competente è retta dal regolamento (CE) 1560/2003[^88].[^89]
+<sup>4</sup> La procedura di presa o ripresa in carico del richiedente l’asilo da parte dello Stato competente è retta dagli articoli 7–16 del regolamento di esecuzione (UE) 2025/2055[^95].[^96]
 
-###### Art. 29b[^90] Ripresa della procedura d’asilo conformemente alla competenza secondo Dublino (art. 35a LAsi)
+###### Art. 29b[^97] Ripresa della procedura d’asilo conformemente alla competenza secondo Dublino (art. 35a LAsi)
 
 <sup>1</sup> La ripresa della procedura d’asilo è constatata in una decisione incidentale.
 
 <sup>2</sup> Se un richiedente l’asilo è stato assegnato a un Cantone nel corso di una precedente procedura d’asilo, tale Cantone è competente anche in caso di ripresa della procedura d’asilo.
 
-###### Art. 29c[^91] Riconoscimento delle decisioni in materia di asilo e di allontanamento (art. 31a cpv. 1 lett. f e 31b LAsi)
+###### Art. 29c[^98] Riconoscimento delle decisioni in materia di asilo e di allontanamento (art. 31a cpv. 1 lett. f e 31b LAsi)
 
 <sup>1</sup>
 
@@ -380,11 +402,11 @@ La SEM può emanare una decisione di non entrata nel merito conformemente all’
 - a. la decisione in materia di asilo e di allontanamento constata che le condizioni per la concessione di una protezione non sono soddisfatte; oppure
 - b. si tratta di una decisione di non entrata nel merito riguardante una domanda reiterata che non contiene elementi nuovi.
 
-<sup>2</sup> Le spese di esecuzione dell’allontanamento sono rimborsate conformemente all’articolo 7 della direttiva 2001/40/CE[^92] e alla decisione 2004/191/CE[^93]. La SEM è l’organo di contatto ai sensi di detta decisione.
+<sup>2</sup> Le spese di esecuzione dell’allontanamento sono rimborsate conformemente all’articolo 7 della direttiva 2001/40/CE[^99] e alla decisione 2004/191/CE[^100]. La SEM è l’organo di contatto ai sensi di detta decisione.
 
 ## Sezione 4: Statuto del richiedente durante la procedura d’asilo (art. 42 cpv. 1 LAsi)
 
-###### Art. 30[^94]
+###### Art. 30[^101]
 
 <sup>1</sup> Se il richiedente l’asilo è stato attribuito a un Cantone, l’autorità cantonale gli rilascia una carta di soggiorno N; essa ha una durata di validità limitata a un anno ed è rinnovabile. Negli altri casi il richiedente l’asilo riceve una conferma. La carta di soggiorno N e la conferma attestano unicamente il deposito della domanda d’asilo e valgono nei confronti di tutte le autorità federali e cantonali come documenti d’identità. Non autorizzano a varcare la frontiera.
 
@@ -394,24 +416,24 @@ La SEM può emanare una decisione di non entrata nel merito conformemente all’
 
 ## Sezione 5: Allontanamento
 
-###### Art. 31[^95]
+###### Art. 31[^102]
 
-###### Art. 32 Astensione dalla pronuncia dell’allontanamento (art. 44 LAsi)[^96]
+###### Art. 32 Astensione dalla pronuncia dell’allontanamento (art. 44 LAsi)[^103]
 
 <sup>1</sup>
 
-L’allontanamento non è deciso se il richiedente l’asilo:[^97]
+L’allontanamento non è deciso se il richiedente l’asilo:[^104]
 
 - a. possiede un permesso di soggiorno o di dimora valido;
 - b. è colpito da una decisione di estradizione;
-- c.[^98] è colpito da una decisione di espulsione secondo l’articolo 121 capoverso 2 della Costituzione federale[^99] o l’articolo 68 LStrI<sup>[^100]</sup>; o
-- d.[^101] è colpito da una decisione di espulsione ai sensi dell’articolo 66*a* o 66*a*<sup>bis</sup> del Codice penale[^102] oppure dell’articolo 49*a* o 49*a*<sup>bis</sup> del Codice penale militare del 13 giugno 1927[^103] (espulsione giudiziaria) passata in giudicato.
+- c.[^105] è colpito da una decisione di espulsione secondo l’articolo 121 capoverso 2 della Costituzione federale[^106] o l’articolo 68 LStrI<sup>[^107]</sup>; o
+- d.[^108] è colpito da una decisione di espulsione ai sensi dell’articolo 66*a* o 66*a*<sup>bis</sup> del Codice penale[^109] oppure dell’articolo 49*a* o 49*a*<sup>bis</sup> del Codice penale militare del 13 giugno 1927[^110] (espulsione giudiziaria) passata in giudicato.
 
-<sup>2</sup> Nei casi di cui al capoverso 1 lettere c e d, l’autorità cantonale può sentire il parere della SEM circa eventuali impedimenti all’esecuzione.[^104]
+<sup>2</sup> Nei casi di cui al capoverso 1 lettere c e d, l’autorità cantonale può sentire il parere della SEM circa eventuali impedimenti all’esecuzione.[^111]
 
-###### Art. 33[^105]
+###### Art. 33[^112]
 
-###### Art. 34[^106] Designazione del Cantone d’esecuzione (art. 45 cpv. 1 lett. f e 46 cpv. 1<sup>bis</sup> LAsi)
+###### Art. 34[^113] Designazione del Cantone d’esecuzione (art. 45 cpv. 1 lett. f e 46 cpv. 1<sup>bis</sup> LAsi)
 
 <sup>1</sup> Nella decisione di allontanamento la SEM designa il Cantone competente per l’esecuzione conformemente all’articolo 46 capoverso 1<sup>bis</sup> LAsi.
 
@@ -419,19 +441,19 @@ L’allontanamento non è deciso se il richiedente l’asilo:[^97]
 
 <sup>3</sup> Nei casi di cui al capoverso 2, i Cantoni di una regione possono convenire altre competenze per l’esecuzione dell’allontanamento. Dopo il consenso degli altri Cantoni della regione, il Cantone designato per l’esecuzione dell’allontanamento comunica alla SEM l’entità e la durata della sua competenza.
 
-<sup>4</sup> La Confederazione indennizza al Cantone designato quale Cantone competente per l’esecuzione dell’allontanamento in sostituzione del Cantone di ubicazione le spese di partenza conformemente agli articoli 54-61 dell’ordinanza 2 dell’11 agosto 1999[^107] sull’asilo (OAsi 2), gli corrisponde la somma forfettaria per il soccorso d’emergenza conformemente all’articolo 28 OAsi 2 e l’importo forfettario conformemente all’articolo 15 dell’ordinanza dell’11 agosto 1999[^108] concernente l’esecuzione dell’allontanamento e dell’espulsione di stranieri.
+<sup>4</sup> La Confederazione indennizza al Cantone designato quale Cantone competente per l’esecuzione dell’allontanamento in sostituzione del Cantone di ubicazione le spese di partenza conformemente agli articoli 54-61 dell’ordinanza 2 dell’11 agosto 1999[^114] sull’asilo (OAsi 2), gli corrisponde la somma forfettaria per il soccorso d’emergenza conformemente all’articolo 28 OAsi 2 e l’importo forfettario conformemente all’articolo 15 dell’ordinanza dell’11 agosto 1999[^115] concernente l’esecuzione dell’allontanamento e dell’espulsione di stranieri.
 
 <sup>5</sup> Ai Cantoni designati quali competenti per l’esecuzione dell’allontanamento è concessa la deduzione di cui all’articolo 21 capoverso 5.
 
-###### Art. 34a[^109] Sostegno reciproco dei Cantoni (art. 45 cpv. 1 lett. f e 46 cpv. 1<sup>bis</sup> LAsi)
+###### Art. 34a[^116] Sostegno reciproco dei Cantoni (art. 45 cpv. 1 lett. f e 46 cpv. 1<sup>bis</sup> LAsi)
 
 Qualora il Cantone di ubicazione risulti eccessivamente sollecitato a causa di un numero costantemente elevato di allontanamenti da eseguire, i Cantoni di una regione possono sostenersi a vicenda; il Cantone di ubicazione rimane tuttavia competente per l’esecuzione degli allontanamenti. Qualora le deduzioni di cui all’articolo 21 capoverso 5 siano cedute ai Cantoni che offrono il loro sostegno, i Cantoni della regione comunicano tempestivamente alla SEM l’entità e la durata della cessione.
 
-###### Art. 34b[^110] Comunicazione delle autorità cantonali
+###### Art. 34b[^117] Comunicazione delle autorità cantonali
 
 L’autorità cantonale comunica alla SEM, entro 14 giorni, l’esecuzione dell’allontanamento o dell’espulsione, la partenza controllata, la constatazione della partenza non controllata o il disciplinamento delle condizioni di residenza.
 
-###### Art. 35 Iscrizione nel sistema di ricerca informatizzato di polizia (RIPOL)[^111] (art. 47 LAsi)
+###### Art. 35 Iscrizione nel sistema di ricerca informatizzato di polizia (RIPOL)[^118] (art. 47 LAsi)
 
 I Cantoni indirizzano le loro richieste di iscrizione nel sistema di ricerca della polizia direttamente all’Ufficio federale di polizia.
 
@@ -445,15 +467,15 @@ I Cantoni indirizzano le loro richieste di iscrizione nel sistema di ricerca del
 
 <sup>2</sup> Il soggiorno è considerato ininterrotto se, durante gli ultimi due anni, il rifugiato non ha soggiornato complessivamente per più di sei mesi all’estero. Con un’assenza più lunga il soggiorno è considerato ininterrotto solo se motivi cogenti giustificano l’assenza.
 
-###### Art. 37[^112] Inclusione nella qualità di rifugiato (art. 17 cpv. 2 e 51 LAsi)
+###### Art. 37[^119] Inclusione nella qualità di rifugiato (art. 17 cpv. 2 e 51 LAsi)
 
 L’inclusione nella qualità di rifugiato di un coniuge, di un partner registrato o di un genitore giusta l’articolo 51 capoverso 1 della LAsi avviene soltanto se, in applicazione dell’articolo 5, è stato stabilito che la persona interessata non otterrebbe da sola la qualità di rifugiato giusta l’articolo 3 della LAsi.
 
-###### Art. 38[^113]
+###### Art. 38[^120]
 
-###### Art. 39[^114]
+###### Art. 39[^121]
 
-###### Art. 40[^115]
+###### Art. 40[^122]
 
 ## Sezione 2: Statuto dei rifugiati
 
@@ -461,9 +483,9 @@ L’inclusione nella qualità di rifugiato di un coniuge, di un partner registra
 
 <sup>1</sup> La residenza di una persona, a cui la Svizzera ha garantito l’asilo, è disciplinata dal Cantone al quale la persona è stata assegnata come richiedente l’asilo dopo l’entrata in Svizzera. Se, durante la procedura d’asilo, la SEM ha assegnato la persona a un altro Cantone giusta l’articolo 22 capoverso 2, la competenza spetta a questo Cantone.
 
-<sup>2</sup> …[^116]
+<sup>2</sup> …[^123]
 
-###### Art. 42[^117]
+###### Art. 42[^124]
 
 ## Sezione 3: Fine dell’asilo (art. 64 LAsi)
 
@@ -471,19 +493,19 @@ L’inclusione nella qualità di rifugiato di un coniuge, di un partner registra
 
 <sup>1</sup> La fine dell’asilo è preminente alla revoca.
 
-<sup>2</sup> Prima dell’esecuzione dell’espulsione o dell’espulsione giudiziaria, l’autorità cantonale può sentire il parere della SEM circa eventuali impedimenti all’esecuzione.[^118]
+<sup>2</sup> Prima dell’esecuzione dell’espulsione o dell’espulsione giudiziaria, l’autorità cantonale può sentire il parere della SEM circa eventuali impedimenti all’esecuzione.[^125]
 
 # Capitolo 4: Protezione provvisoria a persone bisognose di protezione
 
 ## Sezione 1: Procedura (art. 72 LAsi)
 
-###### Art. 44[^119]
+###### Art. 44[^126]
 
 Le persone entrate in Svizzera a cui è stata garantita la protezione provvisoria secondo l’articolo 68 capoverso 1 o l’articolo 69 capoverso 2 della LAsi sono attribuite ai Cantoni conformemente all’articolo 21 capoversi 2-6. La ripartizione avviene separatamente da quella dei richiedenti l’asilo. La ripartizione e un’eventuale domanda di cambiamento di Cantone sono disciplinate per analogia dall’articolo 22.
 
 ## Sezione 2: Statuto
 
-###### Art. 45[^120] Documento d’identità (art. 74 LAsi)
+###### Art. 45[^127] Documento d’identità (art. 74 LAsi)
 
 <sup>1</sup> Durante i primi cinque anni dalla concessione della protezione provvisoria, le persone bisognose di protezione ricevono una carta di soggiorno S limitata ad al massimo un anno e rinnovabile. Essa vale come documento d’identità nei confronti delle autorità federali e cantonali. Non autorizza a varcare la frontiera.
 
@@ -493,9 +515,9 @@ Le persone entrate in Svizzera a cui è stata garantita la protezione provvisori
 
 ###### Art. 46 Permesso di dimora (art. 74 cpv. 2 LAsi)
 
-<sup>1</sup> Le persone bisognose di protezione con un permesso di dimora giusta l’articolo 33 LStrI[^121] ricevono un permesso B della durata massima di un anno. Il Cantone di dimora lo proroga, di volta in volta, al massimo di un anno, fatto salvo il capoverso 2.[^122]
+<sup>1</sup> Le persone bisognose di protezione con un permesso di dimora giusta l’articolo 33 LStrI[^128] ricevono un permesso B della durata massima di un anno. Il Cantone di dimora lo proroga, di volta in volta, al massimo di un anno, fatto salvo il capoverso 2.[^129]
 
-<sup>2</sup> Il permesso di dimora vale finché sussiste la protezione provvisoria. Esso scade nel momento stabilito dal Consiglio federale per l’abrogazione della protezione provvisoria.[^123]
+<sup>2</sup> Il permesso di dimora vale finché sussiste la protezione provvisoria. Esso scade nel momento stabilito dal Consiglio federale per l’abrogazione della protezione provvisoria.[^130]
 
 <sup>3</sup> L’ulteriore dimora dello straniero sino all’esecuzione dell’allontanamento è retta per analogia dagli articoli 42 e 43 della LAsi.
 
@@ -505,7 +527,7 @@ Le persone entrate in Svizzera a cui è stata garantita la protezione provvisori
 
 La decisione generale concernente l’abrogazione della protezione provvisoria è pubblicata nel Foglio federale.
 
-###### Art. 48 Garanzia del diritto di essere sentito in caso di abrogazione della protezione provvisoria (art. 76 cpv. 2 LAsi)[^124]
+###### Art. 48 Garanzia del diritto di essere sentito in caso di abrogazione della protezione provvisoria (art. 76 cpv. 2 LAsi)[^131]
 
 La garanzia del diritto di essere sentito è esercitata di regola in forma scritta.
 
@@ -523,11 +545,11 @@ L’espressione «a lungo» significa di norma quindici giorni.
 
 ###### Art. 52 Rinuncia all’audizione in caso di revoca della protezione provvisoria (art. 78 cpv. 4 LAsi)
 
-Se lo straniero è già stato sentito prima della concessione della protezione provvisoria secondo l’articolo 29 della LAsi, gli viene concesso, invece di un’altra audizione, il diritto di essere sentito. Tale diritto è esercitato di regola in forma scritta.[^125]
+Se lo straniero è già stato sentito prima della concessione della protezione provvisoria secondo l’articolo 29 della LAsi, gli viene concesso, invece di un’altra audizione, il diritto di essere sentito. Tale diritto è esercitato di regola in forma scritta.[^132]
 
-# Capitolo 5: Tutela giurisdizionale e procedura di ricorso[^126]
+# Capitolo 5: Tutela giurisdizionale e procedura di ricorso[^133]
 
-## Sezione 1:[^127] Principi della tutela giurisdizionale
+## Sezione 1:[^134] Principi della tutela giurisdizionale
 
 ###### Art. 52a Accesso e qualità (art. 102f–102l LAsi)
 
@@ -537,13 +559,13 @@ Se lo straniero è già stato sentito prima della concessione della protezione p
 
 <sup>3</sup> Se sono stati incaricati più fornitori di prestazioni e autorizzati più consultori giuridici, la qualità della consulenza e della rappresentanza legale deve essere garantita in particolare mediante un coordinamento adeguato.
 
-## Sezione 2:[^128] Tutela giurisdizionale all’aeroporto e nei centri della Confederazione
+## Sezione 2:[^135] Tutela giurisdizionale all’aeroporto e nei centri della Confederazione
 
-###### Art. 52a<sup>bis</sup>[^129] Informazione sul meccanismo di denuncia all’Agenzia dell’Unione europea responsabile della sorveglianza delle frontiere esterne Schengen (art. 102g cpv. 3 LAsi)
+###### Art. 52a<sup>bis</sup>[^136] Informazione sul meccanismo di denuncia all’Agenzia dell’Unione europea responsabile della sorveglianza delle frontiere esterne Schengen (art. 102g cpv. 2 lett. b LAsi)[^137]
 
 <sup>1</sup> Durante il soggiorno nei centri della Confederazione o all’aeroporto, i richiedenti l’asilo vengono informati, nel quadro della consulenza secondo l’articolo 102*g* LAsi, in merito alle possibilità di presentare una denuncia all’Agenzia europea della guardia di frontiera e costiera (Agenzia) rispetto a violazioni dei diritti fondamentali nel quadro degli interventi di quest’ultima.
 
-<sup>2</sup> L’informazione comprende in particolare il meccanismo di denuncia all’Agenzia secondo l’articolo 111 del regolamento (UE) 2019/1896[^130] e l’accertamento di possibili violazioni dei diritti fondamentali secondo la Carta dei diritti fondamentali dell’Unione europea[^131].
+<sup>2</sup> L’informazione comprende in particolare il meccanismo di denuncia all’Agenzia secondo l’articolo 111 del regolamento (UE) 2019/1896[^138] e l’accertamento di possibili violazioni dei diritti fondamentali secondo la Carta dei diritti fondamentali dell’Unione europea[^139].
 
 <sup>3</sup> I fornitori di prestazioni incaricati provvedono affinché l’informazione sia adeguata alle esigenze delle persone interessate e avvenga il prima possibile dopo la presentazione della domanda d’asilo.
 
@@ -561,15 +583,15 @@ Se lo straniero è già stato sentito prima della concessione della protezione p
 
 <sup>6</sup>
 
-Oltre ai compiti di cui all’articolo 102*k* capoverso 1 lettere a–g LAsi, la rappresentanza legale all’aeroporto svolge segnatamente i compiti seguenti:[^132]
+Oltre ai compiti di cui all’articolo 102*k* capoverso 1 lettere a–g LAsi, la rappresentanza legale all’aeroporto svolge segnatamente i compiti seguenti:[^140]
 
 - a. partecipare all’interrogatorio sommario conformemente all’articolo 22 capoverso 1 LAsi;
 - b. assicurare la rappresentanza legale nel quadro della concessione del diritto di essere sentito conformemente all’articolo 22 capoverso 4 LAsi;
 - c. presentare un parere in merito alla bozza di decisione negativa sull’asilo conformemente all’articolo 52*d*.
 
-###### Art. 52b<sup>bis</sup>[^133] Consulenza e sostegno nel quadro della presentazione di una denuncia all’Agenzia (art. 102k cpv. 1 lett. g LAsi)
+###### Art. 52b<sup>bis</sup>[^141] Consulenza e sostegno nel quadro della presentazione di una denuncia all’Agenzia (art. 102k cpv. 1 lett. g LAsi)
 
-<sup>1</sup> Il richiedente l’asilo che fa valere una violazione dei propri diritti fondamentali dovuta ad azioni od omissioni del personale che partecipa a un intervento dell’Agenzia riceve consulenza e sostegno da parte della rappresentanza legale assegnata presso i centri della Confederazione e l’aeroporto per la presentazione di una denuncia scritta secondo l’articolo 111 del regolamento (UE) 2019/1896[^134].
+<sup>1</sup> Il richiedente l’asilo che fa valere una violazione dei propri diritti fondamentali dovuta ad azioni od omissioni del personale che partecipa a un intervento dell’Agenzia riceve consulenza e sostegno da parte della rappresentanza legale assegnata presso i centri della Confederazione e l’aeroporto per la presentazione di una denuncia scritta secondo l’articolo 111 del regolamento (UE) 2019/1896[^142].
 
 <sup>2</sup> La consulenza e il sostegno di cui al capoverso 1 durano fino al momento della definitiva trasmissione della denuncia all’Agenzia.
 
@@ -589,15 +611,15 @@ Oltre ai compiti di cui all’articolo 102*k* capoverso 1 lettere a–g LAsi, la
 
 Se non intende interporre ricorso in quanto privo di possibilità di successo, il rappresentante legale assegnato nei centri della Confederazione e all’aeroporto informa il richiedente l’asilo in merito alle ulteriori possibilità di consulenza e rappresentanza legale.
 
-## Sezione 3:[^135] Tutela giurisdizionale nella procedura ampliata dopo l’attribuzione ai Cantoni
+## Sezione 3:[^143] Tutela giurisdizionale nella procedura ampliata dopo l’attribuzione ai Cantoni
 
-###### Art. 52f Consulenza e rappresentanza legale nella procedura ampliata (art. 102l cpv 1, 1<sup>bis</sup> e 3 LAsi)[^136]
+###### Art. 52f Consulenza e rappresentanza legale nella procedura ampliata (art. 102l cpv 1, 1<sup>bis</sup> e 3 LAsi)[^144]
 
 <sup>1</sup> Prima dell’attribuzione al Cantone per lo svolgimento della procedura ampliata, nel quadro del colloquio sulla partenza il rappresentante legale assegnato informa il richiedente l’asilo sul proseguimento della procedura d’asilo e sulle possibilità di consulenza e rappresentanza legale nella procedura ampliata.
 
 <sup>2</sup> Dopo l’attribuzione al Cantone per lo svolgimento della procedura ampliata, il richiedente l’asilo può rivolgersi al consultorio giuridico autorizzato del Cantone d’attribuzione per la consulenza e la rappresentanza legale nelle fasi della procedura di prima istanza rilevanti per la decisione.
 
-<sup>2bis</sup> Dopo l’attribuzione al Cantone, il richiedente l’asilo può rivolgersi al consultorio giuridico autorizzato del Cantone d’attribuzione per la consulenza e il sostegno di cui all’articolo 52*b*<sup>bis</sup>.[^137]
+<sup>2bis</sup> Dopo l’attribuzione al Cantone, il richiedente l’asilo può rivolgersi al consultorio giuridico autorizzato del Cantone d’attribuzione per la consulenza e il sostegno di cui all’articolo 52*b*<sup>bis</sup>.[^145]
 
 <sup>3</sup>
 
@@ -651,9 +673,9 @@ Nel quadro della valutazione delle condizioni di cui al capoverso 2, la SEM cons
 
 I consultori giuridici e la SEM si scambiano regolarmente informazioni, in particolare per coordinare i compiti e garantire la qualità.
 
-## Sezione 4: Procedura di ricorso a livello federale[^138]
+## Sezione 4: Procedura di ricorso a livello federale[^146]
 
-###### Art. 53[^139] Requisiti per il gratuito patrocinio nella procedura di ricorso (art. 102m cpv. 3 LAsi)
+###### Art. 53[^147] Requisiti per il gratuito patrocinio nella procedura di ricorso (art. 102m cpv. 3 LAsi)
 
 Le persone di cui all’articolo 102*m* capoverso 3 possono essere ammesse a fornire il gratuito patrocinio in particolare se:
 
@@ -662,17 +684,17 @@ Le persone di cui all’articolo 102*m* capoverso 3 possono essere ammesse a for
 - c. sono titolari di un diploma in diritto di un’università svizzera oppure di un diploma straniero equivalente; e
 - d. forniscono da almeno un anno consulenza e rappresentanza legale a richiedenti l’asilo come attività professionale principale.
 
-###### Art. 53a[^140] Inizio del termine di ricorso in caso di decisioni nei confronti di richiedenti l’asilo minorenni non accompagnati
+###### Art. 53a[^148] Inizio del termine di ricorso in caso di decisioni nei confronti di richiedenti l’asilo minorenni non accompagnati
 
 Se il richiedente l’asilo minorenne non accompagnato non dispone di un tutore, un curatore o un rappresentante legale, la decisione di primo grado va notificata al minorenne nonché alla persona di fiducia. Il termine di ricorso inizia a decorrere il giorno seguente all’ultima notifica di tale decisione.
 
-# Capitolo 5a:[^141] Conclusione di trattati internazionali legati al regolamento (UE) 2024/1351
+# Capitolo 5a:[^149] Trattati internazionali[^150]
 
-###### Art. 53b
+###### Art. 53b Conclusione di trattati internazionali legati al regolamento (UE) 2024/1351[^151]
 
 <sup>1</sup>
 
-La SEM ha la competenza di concludere trattati internazionali in vista del recepimento di atti di esecuzione della Commissione europea relativi al regolamento (UE) 2024/1351[^142], sempreché tali trattati internazionali siano di portata limitata ai sensi dell’articolo 7*a* della legge del 21 marzo 1997[^143] sull’organizzazione del Governo e dell’Amministrazione (LOGA), e sempreché gli atti di esecuzione siano emanati sulla base degli articoli e paragrafi seguenti del regolamento (UE) 2024/1351 e riguardino gli ambiti seguenti:
+La SEM ha la competenza di concludere trattati internazionali in vista del recepimento di atti di esecuzione della Commissione europea relativi al regolamento (UE) 2024/1351[^152], sempreché tali trattati internazionali siano di portata limitata ai sensi dell’articolo 7*a* della legge del 21 marzo 1997[^153] sull’organizzazione del Governo e dell’Amministrazione (LOGA), e sempreché gli atti di esecuzione siano emanati sulla base degli articoli e paragrafi seguenti del regolamento (UE) 2024/1351 e riguardino gli ambiti seguenti:[^154]
 
 - a. il formulario uniforme per lo scambio di informazioni pertinenti tra Stati Dublino per l’identificazione dei familiari o parenti di un minore non accompagnato che soggiornano nel territorio di un altro Stato Dublino (art. 23 par. 7);
 - b. metodi uniformi per la consultazione e lo scambio di informazioni tra gli Stati Dublino per la determinazione dello Stato Dublino competente nel caso di minori non accompagnati (art. 25 par. 7);
@@ -700,37 +722,41 @@ Ha la competenza di concludere trattati internazionali in vista del recepimento 
 - f. i criteri per valutare la capacità dell’interessato di occuparsi della persona a carico (art. 34 par. 3 lett. c);
 - g. gli elementi di cui tener conto per valutare l’impossibilità per l’interessato di viaggiare per un periodo di tempo significativo (art. 34 par. 3 lett. d).
 
+###### Art. 53c[^155] Conclusione di trattati internazionali legati al regolamento (UE) 2024/1358
+
+La SEM ha la competenza di concludere trattati internazionali in vista del recepimento di atti di esecuzione della Commissione europea relativi al regolamento (UE) 2024/1358[^156], sempreché tali trattati internazionali siano di portata limitata ai sensi dell’articolo 7*a* LOGA[^157], e sempreché gli atti di esecuzione siano emanati sulla base dell’articolo 42 paragrafo 3 del regolamento (UE) 2024/1358 e precisino l’opuscolo comune sulla registrazione dei dati nell’Eurodac.
+
 # Capitolo 6: Disposizioni finali
 
 ###### Art. 54 Abrogazione del diritto previgente
 
-È abrogata l’ordinanza 1 del 22 maggio 1991[^144] sull’asilo.
+È abrogata l’ordinanza 1 del 22 maggio 1991[^158] sull’asilo.
 
 ###### Art. 55 Disposizione transitoria
 
 Fino all’entrata in vigore dell’articolo 21 è applicabile per questa disposizione il diritto vigente.
 
-###### Art. 55<sup>bis</sup>[^145] Disposizione transitoria della modifica del 4 settembre 2013
+###### Art. 55<sup>bis</sup>[^159] Disposizione transitoria della modifica del 4 settembre 2013
 
-A tutte le domande d’asilo presentate presso una rappresentanza svizzera all’estero prima del 29 settembre 2012 si applica l’articolo 10 nel tenore del 12 dicembre 2008[^146].
+A tutte le domande d’asilo presentate presso una rappresentanza svizzera all’estero prima del 29 settembre 2012 si applica l’articolo 10 nel tenore del 12 dicembre 2008[^160].
 
-###### Art. 55<sup>ter</sup>[^147] Disposizione transitoria della modifica del 20 settembre 2019
+###### Art. 55<sup>ter</sup>[^161] Disposizione transitoria della modifica del 20 settembre 2019
 
 In deroga all’articolo 30 capoverso 1, le carte di soggiorno N rilasciate entro il 30 giugno 2021 hanno una durata di validità massima di sei mesi.
 
-###### Art. 56[^148] Entrata in vigore e durata di validità[^149]
+###### Art. 56[^162] Entrata in vigore e durata di validità[^163]
 
 <sup>1</sup> La presente ordinanza entra in vigore, eccettuato l’articolo 21, il 1° ottobre 1999.
 
 <sup>2</sup> L’articolo 21 entra in vigore il 1° gennaio 2000.
 
-<sup>3</sup> La durata di validità dei seguenti articoli, limitata al 28 settembre 2015[^150] secondo il diritto anteriore, è prorogata sino al 28 settembre 2019: articoli 7*a* capoversi 2 e 3, 12 capoverso 2, 16*b*, 16*c*, 17, 18, 19 capoverso 1, 21 capoverso 3, 23 e 55<sup>bis</sup>. [^151]
+<sup>3</sup> La durata di validità dei seguenti articoli, limitata al 28 settembre 2015[^164] secondo il diritto anteriore, è prorogata sino al 28 settembre 2019: articoli 7*a* capoversi 2 e 3, 12 capoverso 2, 16*b*, 16*c*, 17, 18, 19 capoverso 1, 21 capoverso 3, 23 e 55<sup>bis</sup>. [^165]
 
-<sup>4</sup> L’abrogazione degli articoli 9, 10 e 21 capoverso 2, valida sino al 28 settembre 2015 secondo il diritto anteriore, è prorogata sino al 28 settembre 2019. [^152]
+<sup>4</sup> L’abrogazione degli articoli 9, 10 e 21 capoverso 2, valida sino al 28 settembre 2015 secondo il diritto anteriore, è prorogata sino al 28 settembre 2019. [^166]
 
-# Disposizione finale della modifica del 13 dicembre 1999[^153]
+# Disposizione finale della modifica del 13 dicembre 1999[^167]
 
-Nel 2000 il 5,4 per cento e l’8,6 per cento dei richiedenti l’asilo registrati nei centri della Confederazione[^154] o negli aeroporti svizzeri sono assegnati rispettivamente al Cantone di Ginevra e al Cantone di Vaud.
+Nel 2000 il 5,4 per cento e l’8,6 per cento dei richiedenti l’asilo registrati nei centri della Confederazione[^168] o negli aeroporti svizzeri sono assegnati rispettivamente al Cantone di Ginevra e al Cantone di Vaud.
 
 Allegato 1
 
@@ -740,10 +766,11 @@ Allegato 1
 
 Gli Accordi di associazione alla normativa di Dublino comprendono gli accordi seguenti:
 
-- a. Accordo del 26 ottobre 2004[^155] tra la Confederazione Svizzera e la Comunità europea relativo ai criteri e ai meccanismi che permettono di determinare lo Stato competente per l’esame di una domanda di asilo introdotta in uno degli Stati membri o in Svizzera (AAD);
-- b. Accordo del 17 dicembre 2004[^156] tra la Confederazione Svizzera, la Repubblica d’Islanda e il Regno di Norvegia sull’attuazione, l’applicazione e lo sviluppo dell’acquis di Schengen nonché sui criteri e i meccanismi per determinare lo Stato competente per l’esame di una domanda di asilo presentata in Svizzera, in Islanda o in Norvegia;
-- c. Protocollo del 28 febbraio 2008[^157] tra la Confederazione Svizzera, Comunità europea e il Principato del Liechtenstein dell’accordo tra la Confederazione Svizzera e la Comunità europea relativo ai criteri e ai meccanismi che permettono di determinare lo Stato competente per l’esame di una domanda di asilo introdotta in uno degli stati membri o in Svizzera;
-- d. Protocollo del 28 febbraio 2008[^158] tra la Confederazione Svizzera, la Comunità europea e il Principato del Liechtenstein sull’adesione del Principato del Liechtenstein all’accordo tra la Confederazione Svizzera e la Comunità europea relativo ai criteri e ai meccanismi che permettono di determinare lo stato competente per l’esame di una domanda di asilo introdotta in uno degli stati membri o in Svizzera.
+- a. Accordo del 26 ottobre 2004[^169] tra la Confederazione Svizzera e la Comunità europea relativo ai criteri e ai meccanismi che permettono di determinare lo Stato competente per l’esame di una domanda di asilo introdotta in uno degli Stati membri o in Svizzera;
+- b. Accordo del 17 dicembre 2004[^170] tra la Confederazione Svizzera, la Repubblica d’Islanda e il Regno di Norvegia sull’attuazione, l’applicazione e lo sviluppo dell’acquis di Schengen nonché sui criteri e i meccanismi per determinare lo Stato competente per l’esame di una domanda di asilo presentata in Svizzera, in Islanda o in Norvegia;
+- c. Protocollo del 28 febbraio 2008[^171] tra la Confederazione Svizzera, Comunità europea e il Principato del Liechtenstein dell’accordo tra la Confederazione Svizzera e la Comunità europea relativo ai criteri e ai meccanismi che permettono di determinare lo Stato competente per l’esame di una domanda di asilo introdotta in uno degli stati membri o in Svizzera;
+- d. Protocollo del 28 febbraio 2008[^172] tra la Confederazione Svizzera, la Comunità europea e il Principato del Liechtenstein sull’adesione del Principato del Liechtenstein all’accordo tra la Confederazione Svizzera e la Comunità europea relativo ai criteri e ai meccanismi che permettono di determinare lo stato competente per l’esame di una domanda di asilo introdotta in uno degli stati membri o in Svizzera;
+- e. Protocollo del 27 giugno 2019[^173] tra la Confederazione Svizzera, l’Unione europea e il Principato del Liechtenstein dell’Accordo tra la Confederazione Svizzera e la Comunità europea relativo ai criteri e ai meccanismi che permettono di determinare lo Stato competente per l’esame di una domanda di asilo introdotta in uno degli Stati membri o in Svizzera riguardante l’accesso a Eurodac a fini di contrasto.
 
 Allegato 2
 
@@ -805,8 +832,8 @@ Allegato 3
 [^4]: Nuovo testo giusta la cifra I dell’O del 12 giu. 2015, in vigore dal 1° lug. 2015 (RU 2015 1873).
 [^5]: Nuovo testo giusta la cifra I n. 3 dell’O del 12 giu. 2015 sull’adeguamento di ordinanze in seguito a innovazioni concernenti l’acquis di Dublino/Eurodac, in vigore dal 1° lug. 2015 (RU 2015 1849).
 [^6]: RS 210
-[^7]: Nuovo testo giusta la dalla cifra I n. 3 dell’O del 12 giu. 2015 sull’adeguamento di ordinanze in seguito a innovazioni concernenti l’acquis di Dublino/Eurodac, in vigore dal 1° lug. 2015 (RU 2015 1849).
-[^8]: Regolamento (UE) 604/2013 del Parlamento europeo e del Consiglio, del 26 giu. 2013, che stabilisce i criteri e i meccanismi di determinazione dello Stato membro competente per l’esame di una domanda di protezione internazionale presentata in uno degli Stati membri da un cittadino di un Paese terzo o da un apolide (rifusione), nella versione della GU L 180 del 29.6.2013, pag. 31.
+[^7]: Nuovo testo giusta la cifra I dell’O del 20 mag. 2026, in vigore dal 12 giu. 2026 (RU 2026 264).
+[^8]: Regolamento (UE) 2024/1351 del Parlamento europeo e del Consiglio, del 14 mag. 2024, sulla gestione dell’asilo e della migrazione, che modifica i regolamenti (UE) 2021/1147 e (UE) 2021/1060 e che abroga il regolamento (UE) n. 604/2013, versione della GU L, 2024/1351, 22.5.2024.
 [^9]: Introdotto dalla cifra I dell’O dell’8 giu. 2018, in vigore dal 1° mar. 2019 (RU 2018 2857).
 [^10]: Introdotto dalla cifra I dell’O dell’8 giu. 2018, in vigore dal 1° mar. 2019 (RU 2018 2857).
 [^11]: Introdotto dalla cifra I dell’O del 12 giu. 2015, in vigore dal 1° lug. 2015 (RU 2015 1873).
@@ -828,132 +855,147 @@ Allegato 3
 [^27]: Introdotto dalla cifra I dell’O dell’8 giu. 2018, in vigore dal 1° mar. 2019 (RU 2018 2857).
 [^28]: Introdotto dalla cifra I dell’O dell’8 giu. 2018, in vigore dal 1° mar. 2019 (RU 2018 2857).
 [^29]: Nuovo testo giusta la cifra I dell’O dell’8 giu. 2018, in vigore dal 1° mar. 2019 (RU 2018 2857).
-[^30]: Nuovo testo giusta la dalla cifra I n. 3 dell’O del 12 giu. 2015 sull’adeguamento di ordinanze in seguito a innovazioni concernenti l’acquis di Dublino/Eurodac, in vigore dal 1° lug. 2015 (RU 2015 1849).
-[^31]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937), con effetto dal 1° gen. 2015. Di detta mod. é tenuto conto in tutto il presente testo.
-[^32]: Nuovo testo giusta la cifra I dell’O del 13 dic. 2013, in vigore dal 1° feb. 2014 (RU 2013 5347).
-[^33]: Introdotto dalla cifra I n. 1 dell’O dell’8 nov. 2006 concernente la modifica di ordinanze nel contesto della messa in vigore parziale delle modifiche del 16 dic. 2005 della L sull’asilo, della L sull’assicurazione malattie e della L sull’assicurazione per la vecchiaia e per i superstiti (RU 2006 4739). Abrogato dalla cifra I dell’O dell’8 giu. 2018, con effetto dal 1° mar. 2019 (RU 2018 2857).
-[^34]: Introdotto dalla cifra I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008 (RU 2007 5577).
+[^30]: Introdotta dalla cifra I dell’O del 20 mag. 2026, in vigore dal 12 giu. 2026 (RU 2026 264).
+[^31]: Nuovo testo giusta la dalla cifra I n. 3 dell’O del 12 giu. 2015 sull’adeguamento di ordinanze in seguito a innovazioni concernenti l’acquis di Dublino/Eurodac, in vigore dal 1° lug. 2015 (RU 2015 1849).
+[^32]: La designazione dell’unità amministrativa è stata adattata in applicazione dell’art. 16 cpv. 3 dell’O del 17 nov. 2004 sulle pubblicazioni ufficiali (RU 2004 4937), con effetto dal 1° gen. 2015. Di detta mod. é tenuto conto in tutto il presente testo.
+[^33]: Nuovo testo giusta la cifra I dell’O del 13 dic. 2013, in vigore dal 1° feb. 2014 (RU 2013 5347).
+[^34]: Introdotto dalla cifra I n. 1 dell’O dell’8 nov. 2006 concernente la modifica di ordinanze nel contesto della messa in vigore parziale delle modifiche del 16 dic. 2005 della L sull’asilo, della L sull’assicurazione malattie e della L sull’assicurazione per la vecchiaia e per i superstiti (RU 2006 4739). Abrogato dalla cifra I dell’O dell’8 giu. 2018, con effetto dal 1° mar. 2019 (RU 2018 2857).
 [^35]: Introdotto dalla cifra I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008 (RU 2007 5577).
-[^36]: Nuovo testo giusta la cifra I dell’O del 13 dic. 2013, in vigore dal 1° feb. 2014 (RU 2013 5347).
+[^36]: Introdotto dalla cifra I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008 (RU 2007 5577).
 [^37]: Nuovo testo giusta la cifra I dell’O del 13 dic. 2013, in vigore dal 1° feb. 2014 (RU 2013 5347).
-[^38]: RS 172.041.1
-[^39]: Nuovo testo giusta la cifra I dell’O dell’8 giu. 2018, in vigore dal 1° mar. 2019 (RU 2018 2857).
+[^38]: Nuovo testo giusta la cifra I dell’O del 13 dic. 2013, in vigore dal 1° feb. 2014 (RU 2013 5347).
+[^39]: RS 172.041.1
 [^40]: Nuovo testo giusta la cifra I dell’O dell’8 giu. 2018, in vigore dal 1° mar. 2019 (RU 2018 2857).
 [^41]: Nuovo testo giusta la cifra I dell’O dell’8 giu. 2018, in vigore dal 1° mar. 2019 (RU 2018 2857).
-[^42]: Abrogati dalla cifra I dell’O dell’8 giu. 2018, con effetto dal 1° mar. 2019 (RU 2018 2857).
-[^43]: Abrogato dalla dalla cifra I n. 4 dell’O del 22 ott. 2008 (Schengen/Dublino), con effetto dal 12 dic. 2008 (RU 2008 5421).
-[^44]: Introdotto dalla cifra I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008 (RU 2007 5577).
-[^45]: Nuovo testo giusta la dalla cifra I n. 3 dell’O del 12 giu. 2015 sull’adeguamento di ordinanze in seguito a innovazioni concernenti l’acquis di Dublino/Eurodac, in vigore dal 1° lug. 2015 (RU 2015 1849).
-[^46]: Cfr. nota a piè di pagina relativa all’art. 1a lett. e.
-[^47]: Nuovo testo giusta la cifra I n. 4 dell’O del 22 ott. 2008 (Schengen/Dublino), in vigore dal 12 dic. 2008 (RU 2008 5421).
-[^48]: Introdotto dalla cifra I n. 4 dell’O del 22 ott. 2008 (Schengen/Dublino (RU 2008 5421). Nuovo testo giusta la dalla cifra I n. 3 dell’O del 12 giu. 2015 sull’adeguamento di ordinanze in seguito a innovazioni concernenti l’acquis di Dublino/Eurodac, in vigore dal 1° lug. 2015 (RU 2015 1849).
-[^49]: Nuovo testo giusta la cifra I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008 (RU 2007 5577).
-[^50]: Abrogato dalla cifra I dell’O del 6 mag. 2026, con effetto dal 1° giu. 2026 (RU 2026 199).
-[^51]: Introdotto dalla cifra I dell’O dell’8 giu. 2018, in vigore dal 1° mar. 2019 (RU 2018 2857).
-[^52]: Nuovo testo giusta la cifra I dell’O dell’8 giu. 2018, in vigore dal 1° mar. 2019 (RU 2018 2857).
+[^42]: Introdotto dalla cifra I dell’O del 20 mag. 2026, in vigore dal 12 giu. 2026 (RU 2026 264).
+[^43]: Nuovo testo giusta la cifra I dell’O del 20 mag. 2026, in vigore dal 12 giu. 2026 (RU 2026 264).
+[^44]: Abrogati dalla cifra I dell’O dell’8 giu. 2018, con effetto dal 1° mar. 2019 (RU 2018 2857).
+[^45]: Abrogato dalla dalla cifra I n. 4 dell’O del 22 ott. 2008 (Schengen/Dublino), con effetto dal 12 dic. 2008 (RU 2008 5421).
+[^46]: Introdotto dalla cifra I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008 (RU 2007 5577).
+[^47]: Nuovo testo giusta la cifra I dell’O del 20 mag. 2026, in vigore dal 12 giu. 2026 (RU 2026 264).
+[^48]: Cfr. nota a piè di pagina relativa all’art. 1a lett. e.
+[^49]: Nuovo testo giusta la cifra I n. 4 dell’O del 22 ott. 2008 (Schengen/Dublino), in vigore dal 12 dic. 2008 (RU 2008 5421).
+[^50]: Introdotto dalla cifra I n. 4 dell’O del 22 ott. 2008 (Schengen/Dublino (RU 2008 5421). Nuovo testo giusta la cifra I dell’O del 20 mag. 2026, in vigore dal 12 giu. 2026 (RU 2026 264).
+[^51]: Nuovo testo giusta la cifra I dell’O del 20 mag. 2026, in vigore dal 12 giu. 2026 (RU 2026 264).
+[^52]: Introdotto dalla cifra I dell’O dell’8 giu. 2018, in vigore dal 1° mar. 2019 (RU 2018 2857).
 [^53]: Nuovo testo giusta la cifra I dell’O dell’8 giu. 2018, in vigore dal 1° mar. 2019 (RU 2018 2857).
 [^54]: Nuovo testo giusta la cifra I dell’O dell’8 giu. 2018, in vigore dal 1° mar. 2019 (RU 2018 2857).
-[^55]: RS 142.20
-[^56]: Abrogato dalla cifra I dell’O del 6 mag. 2026, con effetto dal 1° giu. 2026 (RU 2026 199).
-[^57]: Introdotto dalla cifra I dell’O del 24 ott. 2007 (RU 2007 5577). Abrogato dalla cifra I dell’O dell’8 giu. 2018, con effetto dal 1° mar. 2019 (RU 2018 2857).
-[^58]: Introdotti dalla cifra I dell’O del 4 set. 2013 (RU 2013 3065). Abrogati dalla cifra I dell’O dell’8 giu. 2018, con effetto dal 1° mar. 2019 (RU 2018 2857).
-[^59]: Nuovo testo giusta la cifra I dell’O 19 feb. 2020, in vigore dal 1° apr. 2020 (RU 2020 913).
-[^60]: Abrogato dalla cifra I dell’O dell’8 giu. 2018, con effetto dal 1° mar. 2019 (RU 2018 2857).
-[^61]: Nuovo testo giusta la cifra I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008 (RU 2007 5577).
-[^62]: Nuovo testo giusta la cifra I dell’O dell’8 giu. 2018, in vigore dal 1° mar. 2019 (RU 2018 2857).
-[^63]: Nuovo testo giusta la cifra I dell’O dell’8 giu. 2018, in vigore dal 1° mar. 2019 (RU 2018 2857).
-[^64]: Abrogato dalla cifra I dell’O dell’8 giu. 2018, con effetto dal 1° mar. 2019 (RU 2018 2857).
-[^65]: Introdotto dalla cifra I dell’O del 13 dic. 2013 (RU 2013 5347). Nuovo testo giusta la cifra I dell’O dell’8 giu. 2018, in vigore dal 1° mar. 2019 (RU 2018 2857).
-[^66]: RS 818.101
-[^67]: Introdotto dalla cifra I dell’O dell’8 giu. 2018, in vigore dal 1° mar. 2019 (RU 2018 2857).
-[^68]: Correzione del 21 giu. 2024 (RU 2024 296).
-[^69]: Introdotto dalla cifra I dell’O dell’8 giu. 2018, in vigore dal 1° mar. 2019 (RU 2018 2857).
-[^70]: Nuovo testo giusta la cifra I dell’O dell’8 giu. 2018, in vigore dal 1° mar. 2019 (RU 2018 2857).
-[^71]: Nuovo testo giusta la cifra I dell’O dell’8 giu. 2018, in vigore dal 1° mar. 2019 (RU 2018 2857).
-[^72]: Nuovo testo giusta la cifra I dell’O dell’8 giu. 2018, in vigore dal 1° mar. 2019 (RU 2018 2857).
-[^73]: Nuovo testo giusta la cifra I dell’O dell’8 giu. 2018, in vigore dal 1° mar. 2019 (RU 2018 2857).
-[^74]: Introdotto dalla cifra I dell’O del 24 ott. 2007 (RU 2007 5577). Abrogato dalla cifra I dell’O dell’8 giu. 2018, con effetto dal 1° mar. 2019 (RU 2018 2857).
-[^75]: Nuovo testo giusta la cifra I dell’O dell’8 giu. 2018, in vigore dal 1° mar. 2019 (RU 2018 2857).
-[^76]: Abrogati dalla cifra I dell’O dell’8 giu. 2018, con effetto dal 1° mar. 2019 (RU 2018 2857).
+[^55]: Nuovo testo giusta la cifra I dell’O dell’8 giu. 2018, in vigore dal 1° mar. 2019 (RU 2018 2857).
+[^56]: RS 142.20
+[^57]: Abrogato dalla cifra I dell’O del 6 mag. 2026, con effetto dal 1° giu. 2026 (RU 2026 199).
+[^58]: Introdotto dalla cifra I dell’O del 24 ott. 2007 (RU 2007 5577). Abrogato dalla cifra I dell’O dell’8 giu. 2018, con effetto dal 1° mar. 2019 (RU 2018 2857).
+[^59]: Introdotti dalla cifra I dell’O del 4 set. 2013 (RU 2013 3065). Abrogati dalla cifra I dell’O dell’8 giu. 2018, con effetto dal 1° mar. 2019 (RU 2018 2857).
+[^60]: Nuovo testo giusta la cifra I dell’O 19 feb. 2020, in vigore dal 1° apr. 2020 (RU 2020 913).
+[^61]: Nuovo testo giusta la cifra I dell’O del 20 mag. 2026, in vigore dal 12 giu. 2026 (RU 2026 264).
+[^62]: Regolamento (UE) 2024/1356 del Parlamento europeo e del Consiglio, del 14 mag. 2024, che introduce accertamenti nei confronti dei cittadini di paesi terzi alle frontiere esterne e modifica i regolamenti (CE) n. 767/2008, (UE) 2017/2226, (UE) 2018/1240 e (UE) 2019/817, versione della GU L, 2024/1356, 22.5.2024.
+[^63]: RS 142.204
+[^64]: Nuovo testo giusta la cifra I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008 (RU 2007 5577).
+[^65]: Nuovo testo giusta la cifra I dell’O dell’8 giu. 2018, in vigore dal 1° mar. 2019 (RU 2018 2857).
+[^66]: Nuovo testo giusta la cifra I dell’O dell’8 giu. 2018, in vigore dal 1° mar. 2019 (RU 2018 2857).
+[^67]: Abrogato dalla cifra I dell’O dell’8 giu. 2018, con effetto dal 1° mar. 2019 (RU 2018 2857).
+[^68]: Introdotto dalla cifra I dell’O del 13 dic. 2013 (RU 2013 5347). Nuovo testo giusta la cifra I dell’O dell’8 giu. 2018, in vigore dal 1° mar. 2019 (RU 2018 2857).
+[^69]: RS 818.101
+[^70]: Introdotto dalla cifra I dell’O dell’8 giu. 2018, in vigore dal 1° mar. 2019 (RU 2018 2857).
+[^71]: Correzione del 21 giu. 2024 (RU 2024 296).
+[^72]: Introdotto dalla cifra I dell’O del 20 mag. 2026, in vigore dal 12 giu. 2026 (RU 2026 264).
+[^73]: Introdotto dalla cifra I dell’O del 20 mag. 2026, in vigore dal 12 giu. 2026 (RU 2026 264).
+[^74]: Cfr. nota a piè di pagina relativa all’art. 1a lett. e.
+[^75]: RS 142.314
+[^76]: Introdotto dalla cifra I dell’O dell’8 giu. 2018, in vigore dal 1° mar. 2019 (RU 2018 2857).
 [^77]: Nuovo testo giusta la cifra I dell’O dell’8 giu. 2018, in vigore dal 1° mar. 2019 (RU 2018 2857).
-[^78]: Nuovo testo giusta la cifra II n. 4 dell’O dell’8 nov. 2006 concernente l’adeguamento di ordinanze del Consiglio federale alla revisione totale dell’organizzazione giudiziaria federale, in vigore dal 1° gen. 2007 (RU 2006 4705).
-[^79]: Nuovo testo giusta la cifra I dell’O del 12 giu. 2015, in vigore dal 1° lug. 2015 (RU 2015 1873).
-[^80]: Introdotto dalla cifra I dell’O del 24 ott. 2007 (RU 2007 5577). Abrogato dalla cifra I dell’O del 13 dic. 2013, con effetto dal 1° feb. 2014 (RU 2013 5347).
-[^81]: Introdotto dalla cifra I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008 (RU 2007 5577).
-[^82]: Nuovo testo giusta la cifra I dell’O del 13 dic. 2013, in vigore dal 1° feb. 2014 (RU 2013 5347).
-[^83]: Abrogato dalla cifra I dell’O del 13 dic. 2013, con effetto dal 1° feb. 2014 (RU 2013 5347).
-[^84]: Introdotto dalla dalla cifra I n. 4 dell’O del 22 ott. 2008 (Schengen/Dublino), in vigore dal 12 dic. 2008 (RU 2008 5421).
-[^85]: Nuovo testo giusta la cifra I dell’O del 13 dic. 2013, in vigore dal 1° feb. 2014 (RU 2013 5347).
-[^86]: Cfr. nota a piè di pagina relativa all’art. 1a lett. e.
-[^87]: Nuovo testo giusta la dalla cifra I n. 3 dell’O del 12 giu. 2015 sull’adeguamento di ordinanze in seguito a innovazioni concernenti l’acquis di Dublino/Eurodac, in vigore dal 1° lug. 2015 (RU 2015 1849).
-[^88]: Regolamento (CE) 1560/2003 della Commissione, del 2 set. 2003, recante modalità di applicazione del regolamento (CE) 343/2003 del Consiglio che stabilisce i criteri e i meccanismi di determinazione dello Stato membro competente per l’esame di una domanda d’asilo presentata in uno degli Stati membri da un cittadino di un Paese terzo; GU L 222 del 5.9.2003, pag. 3; modificato da ultimo dal regolamento (UE) 118/2014, GU L 39 del 8.2.2014, pag. 1.
-[^89]: Nuovo testo giusta la dalla cifra I n. 3 dell’O del 12 giu. 2015 sull’adeguamento di ordinanze in seguito a innovazioni concernenti l’acquis di Dublino/Eurodac, in vigore dal 1° lug. 2015 (RU 2015 1849).
-[^90]: Introdotto dalla dalla cifra I n. 3 dell’O del 12 giu. 2015 sull’adeguamento di ordinanze in seguito a innovazioni concernenti l’acquis di Dublino/Eurodac, in vigore dal 1° lug. 2015 (RU 2015 1849).
-[^91]: Introdotto dalla dalla cifra I n. 3 dell’O del 12 giu. 2015 sull’adeguamento di ordinanze in seguito a innovazioni concernenti l’acquis di Dublino/Eurodac, in vigore dal 1° lug. 2015 (RU 2015 1849).
-[^92]: Direttiva 2001/40/CE del Consiglio, del 28 mag. 2001, relativa al riconoscimento reciproco delle decisioni di allontanamento dei cittadini di paesi terzi, versione della GU L 149 del 2.6.2001, pag. 34.
-[^93]: Decisione 2004/191/CE del Consiglio, del 23 feb. 2004, che definisce i criteri e le modalità pratiche per la compensazione degli squilibri finanziari risultanti dall’applicazione della direttiva 2001/40/CE del Consiglio relativa al riconoscimento reciproco delle decisioni di allontanamento dei cittadini di paesi terzi, versione della GU L 60 del 27.2.2004, pag. 55.
-[^94]: Nuovo testo giusta l’all. n. 3 dell’O del 20 set. 2019, in vigore dal 1° nov. 2019 (RU 2019 3041).
-[^95]: Abrogato dalla cifra I dell’O del 24 ott. 2007, con effetto dal 1° gen. 2008 (RU 2007 5577).
-[^96]: Nuovo testo giusta la cifra I n. 4 dell’O del 1° feb. 2017 sull’attuazione dell’espulsione giudiziaria, in vigore dal 1° mar. 2017 (RU 2017 563).
-[^97]: Nuovo testo giusta la cifra I dell’O del 29 giu. 2022, in vigore dal 1° set. 2022 (RU 2022 460).
-[^98]: Nuovo testo giusta la cifra I n. 4 dell’O del 1° feb. 2017 sull’attuazione dell’espulsione giudiziaria, in vigore dal 1° mar. 2017 (RU 2017 563).
-[^99]: RS 101
-[^100]: RS 142.20
-[^101]: Introdotta dalla dalla cifra I n. 4 dell’O del 1° feb. 2017 sull’attuazione dell’espulsione giudiziaria, in vigore dal 1° mar. 2017 (RU 2017 563).
-[^102]: RS 311.0
-[^103]: RS 321.0
-[^104]: Introdotto dalla dalla cifra I n. 4 dell’O del 1° feb. 2017 sull’attuazione dell’espulsione giudiziaria, in vigore dal 1° mar. 2017 (RU 2017 563).
-[^105]: Abrogato dalla cifra I dell’O del 24 ott. 2007, con effetto dal 1° gen. 2008 (RU 2007 5577).
-[^106]: Nuovo testo giusta la cifra I dell’O dell’8 giu. 2018, in vigore dal 1° mar. 2019 (RU 2018 2857).
-[^107]: RS 142.312
-[^108]: RS 142.281
-[^109]: Introdotto dalla dalla cifra I n. 4 dell’O del 1° feb. 2017 sull’attuazione dell’espulsione giudiziaria (RU 2017 563). Nuovo testo giusta la cifra I dell’O dell’8 giu. 2018, in vigore dal 1° mar. 2019 (RU 2018 2857).
-[^110]: Introdotto dalla cifra I dell’O dell’8 giu. 2018, in vigore dal 1° mar. 2019 (RU 2018 2857).
-[^111]: Nuovo testo giusta la cifra I n. 5 dell’O del 15 ott. 2008 sugli adeguamenti alla LF sui sistemi d’informazione di polizia della Confederazione, in vigore dal 5 dic. 2008 (RU 2008 4943).
-[^112]: Nuovo testo giusta la dalla cifra I n. 3 dell’O del 15 nov. 2006 sugli adeguamenti nel settore della migrazione in relazione alla L sull’unione domestica registrata, in vigore dal 1° gen. 2007 (RU 2006 4869).
-[^113]: Abrogato dalla cifra I dell’O del 13 dic. 2013, con effetto dal 1° feb. 2014 (RU 2013 5347).
-[^114]: Abrogato dalla cifra I n. 1 dell’O dell’8 nov. 2006 concernente la modifica di ordinanze nel contesto della messa in vigore parziale delle modifiche del 16 dic. 2005 della L sull’asilo, della L sull’assicurazione malattie e della L sull’assicurazione per la vecchiaia e per i superstiti, con effetto dal 1° gen. 2007 (RU 2006 4739).
-[^115]: Abrogato dalla cifra I dell’O del 24 ott. 2007, con effetto dal 1° gen. 2008 (RU 2007 5577).
-[^116]: Abrogato dalla cifra I dell’O del 24 ott. 2007, con effetto dal 1° gen. 2008 (RU 2007 5577).
-[^117]: Abrogato dalla cifra I dell’O dell’8 giu. 2018, con effetto dal 1° mar. 2019 (RU 2018 2857).
-[^118]: Nuovo testo giusta la cifra I n. 4 dell’O del 1° feb. 2017 sull’attuazione dell’espulsione giudiziaria, in vigore dal 1° mar. 2017 (RU 2017 563).
-[^119]: Nuovo testo giusta la cifra I dell’O dell’8 giu. 2018, in vigore dal 1° mar. 2019 (RU 2018 2857).
-[^120]: Nuovo testo giusta l’all. n. 3 dell’O del 20 set. 2019, in vigore dal 1° nov. 2019 (RU 2019 3041).
-[^121]: RS 142.20
-[^122]: Nuovo testo giusta la dalla cifra I n. 3 dell’O del 12 giu. 2015 sull’adeguamento di ordinanze in seguito a innovazioni concernenti l’acquis di Dublino/Eurodac, in vigore dal 1° lug. 2015 (RU 2015 1849).
-[^123]: La correzione del 4 mar. 2025 concerne soltanto il testo francese (RU 2025 143).
-[^124]: Nuovo testo giusta la cifra I dell’O dell’8 giu. 2018, in vigore dal 1° mar. 2019 (RU 2018 2857).
-[^125]: Nuovo testo giusta la cifra I dell’O dell’8 giu. 2018, in vigore dal 1° mar. 2019 (RU 2018 2857).
-[^126]: Originario avanti art. 53. Nuovo testo giusta la cifra I dell’O dell’8 giu. 2018, in vigore dal 1° mar. 2019 (RU 2018 2857).
-[^127]: Introdotta dalla cifra I dell’O dell’8 giu. 2018, in vigore dal 1° mar. 2019 (RU 2018 2857).
-[^128]: Introdotta dalla cifra I dell’O dell’8 giu. 2018, in vigore dal 1° mar. 2019 (RU 2018 2857).
-[^129]: Introdotto dalla cifra I dell’O del 29 giu. 2022, in vigore dal 1° set. 2022 (RU 2022 460).
-[^130]: Regolamento (UE) 2019/1896 del Parlamento europeo e del Consiglio, del 13 novembre 2019, relativo alla guardia di frontiera e costiera europea e che abroga i regolamenti (UE) n. 1052/2013 e (UE) 2016/1624, versione della GU L 295 del 14.11.2019, pag. 1.
-[^131]: Carta dei diritti fondamentali dell’Unione europea, GU C 326 del 26.10.2012, pag. 391.
-[^132]: Nuovo testo giusta la cifra I dell’O del 29 giu. 2022, in vigore dal 1° set. 2022 (RU 2022 460).
-[^133]: Introdotto dalla cifra I dell’O del 29 giu. 2022, in vigore dal 1° set. 2022 (RU 2022 460).
-[^134]: Cfr. nota a piè di pagina relativa all’art. 52abis cpv. 2.
+[^78]: Nuovo testo giusta la cifra I dell’O dell’8 giu. 2018, in vigore dal 1° mar. 2019 (RU 2018 2857).
+[^79]: Nuovo testo giusta la cifra I dell’O dell’8 giu. 2018, in vigore dal 1° mar. 2019 (RU 2018 2857).
+[^80]: Nuovo testo giusta la cifra I dell’O dell’8 giu. 2018, in vigore dal 1° mar. 2019 (RU 2018 2857).
+[^81]: Introdotto dalla cifra I dell’O del 24 ott. 2007 (RU 2007 5577). Abrogato dalla cifra I dell’O dell’8 giu. 2018, con effetto dal 1° mar. 2019 (RU 2018 2857).
+[^82]: Nuovo testo giusta la cifra I dell’O dell’8 giu. 2018, in vigore dal 1° mar. 2019 (RU 2018 2857).
+[^83]: Abrogati dalla cifra I dell’O dell’8 giu. 2018, con effetto dal 1° mar. 2019 (RU 2018 2857).
+[^84]: Nuovo testo giusta la cifra I dell’O dell’8 giu. 2018, in vigore dal 1° mar. 2019 (RU 2018 2857).
+[^85]: Nuovo testo giusta la cifra II n. 4 dell’O dell’8 nov. 2006 concernente l’adeguamento di ordinanze del Consiglio federale alla revisione totale dell’organizzazione giudiziaria federale, in vigore dal 1° gen. 2007 (RU 2006 4705).
+[^86]: Nuovo testo giusta la cifra I dell’O del 12 giu. 2015, in vigore dal 1° lug. 2015 (RU 2015 1873).
+[^87]: Introdotto dalla cifra I dell’O del 24 ott. 2007 (RU 2007 5577). Abrogato dalla cifra I dell’O del 13 dic. 2013, con effetto dal 1° feb. 2014 (RU 2013 5347).
+[^88]: Introdotto dalla cifra I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008 (RU 2007 5577).
+[^89]: Nuovo testo giusta la cifra I dell’O del 13 dic. 2013, in vigore dal 1° feb. 2014 (RU 2013 5347).
+[^90]: Abrogato dalla cifra I dell’O del 13 dic. 2013, con effetto dal 1° feb. 2014 (RU 2013 5347).
+[^91]: Introdotto dalla dalla cifra I n. 4 dell’O del 22 ott. 2008 (Schengen/Dublino), in vigore dal 12 dic. 2008 (RU 2008 5421).
+[^92]: Nuovo testo giusta la cifra I dell’O del 13 dic. 2013, in vigore dal 1° feb. 2014 (RU 2013 5347).
+[^93]: Cfr. nota a piè di pagina relativa all’art. 1a lett. e.
+[^94]: Nuovo testo giusta la cifra I dell’O del 20 mag. 2026, in vigore dal 12 giu. 2026 (RU 2026 264).
+[^95]: Regolamento di esecuzione (UE) 2025/2055 della Commissione, del 2 ott. 2025, recante modalità di applicazione del regolamento (UE) 2024/1351 del Parlamento europeo e del Consiglio per quanto riguarda la gestione dell’asilo e della migrazione e che abroga il regolamento (CE) n. 1560/2003 della Commissione, versione della GU L, 2025/2055, 12.11.2025.
+[^96]: Nuovo testo giusta la cifra I dell’O del 20 mag. 2026, in vigore dal 12 giu. 2026 (RU 2026 264).
+[^97]: Introdotto dalla dalla cifra I n. 3 dell’O del 12 giu. 2015 sull’adeguamento di ordinanze in seguito a innovazioni concernenti l’acquis di Dublino/Eurodac, in vigore dal 1° lug. 2015 (RU 2015 1849).
+[^98]: Introdotto dalla dalla cifra I n. 3 dell’O del 12 giu. 2015 sull’adeguamento di ordinanze in seguito a innovazioni concernenti l’acquis di Dublino/Eurodac, in vigore dal 1° lug. 2015 (RU 2015 1849).
+[^99]: Direttiva 2001/40/CE del Consiglio, del 28 mag. 2001, relativa al riconoscimento reciproco delle decisioni di allontanamento dei cittadini di paesi terzi, versione della GU L 149 del 2.6.2001, pag. 34.
+[^100]: Decisione 2004/191/CE del Consiglio, del 23 feb. 2004, che definisce i criteri e le modalità pratiche per la compensazione degli squilibri finanziari risultanti dall’applicazione della direttiva 2001/40/CE del Consiglio relativa al riconoscimento reciproco delle decisioni di allontanamento dei cittadini di paesi terzi, versione della GU L 60 del 27.2.2004, pag. 55.
+[^101]: Nuovo testo giusta l’all. n. 3 dell’O del 20 set. 2019, in vigore dal 1° nov. 2019 (RU 2019 3041).
+[^102]: Abrogato dalla cifra I dell’O del 24 ott. 2007, con effetto dal 1° gen. 2008 (RU 2007 5577).
+[^103]: Nuovo testo giusta la cifra I n. 4 dell’O del 1° feb. 2017 sull’attuazione dell’espulsione giudiziaria, in vigore dal 1° mar. 2017 (RU 2017 563).
+[^104]: Nuovo testo giusta la cifra I dell’O del 29 giu. 2022, in vigore dal 1° set. 2022 (RU 2022 460).
+[^105]: Nuovo testo giusta la cifra I n. 4 dell’O del 1° feb. 2017 sull’attuazione dell’espulsione giudiziaria, in vigore dal 1° mar. 2017 (RU 2017 563).
+[^106]: RS 101
+[^107]: RS 142.20
+[^108]: Introdotta dalla dalla cifra I n. 4 dell’O del 1° feb. 2017 sull’attuazione dell’espulsione giudiziaria, in vigore dal 1° mar. 2017 (RU 2017 563).
+[^109]: RS 311.0
+[^110]: RS 321.0
+[^111]: Introdotto dalla dalla cifra I n. 4 dell’O del 1° feb. 2017 sull’attuazione dell’espulsione giudiziaria, in vigore dal 1° mar. 2017 (RU 2017 563).
+[^112]: Abrogato dalla cifra I dell’O del 24 ott. 2007, con effetto dal 1° gen. 2008 (RU 2007 5577).
+[^113]: Nuovo testo giusta la cifra I dell’O dell’8 giu. 2018, in vigore dal 1° mar. 2019 (RU 2018 2857).
+[^114]: RS 142.312
+[^115]: RS 142.281
+[^116]: Introdotto dalla dalla cifra I n. 4 dell’O del 1° feb. 2017 sull’attuazione dell’espulsione giudiziaria (RU 2017 563). Nuovo testo giusta la cifra I dell’O dell’8 giu. 2018, in vigore dal 1° mar. 2019 (RU 2018 2857).
+[^117]: Introdotto dalla cifra I dell’O dell’8 giu. 2018, in vigore dal 1° mar. 2019 (RU 2018 2857).
+[^118]: Nuovo testo giusta la cifra I n. 5 dell’O del 15 ott. 2008 sugli adeguamenti alla LF sui sistemi d’informazione di polizia della Confederazione, in vigore dal 5 dic. 2008 (RU 2008 4943).
+[^119]: Nuovo testo giusta la dalla cifra I n. 3 dell’O del 15 nov. 2006 sugli adeguamenti nel settore della migrazione in relazione alla L sull’unione domestica registrata, in vigore dal 1° gen. 2007 (RU 2006 4869).
+[^120]: Abrogato dalla cifra I dell’O del 13 dic. 2013, con effetto dal 1° feb. 2014 (RU 2013 5347).
+[^121]: Abrogato dalla cifra I n. 1 dell’O dell’8 nov. 2006 concernente la modifica di ordinanze nel contesto della messa in vigore parziale delle modifiche del 16 dic. 2005 della L sull’asilo, della L sull’assicurazione malattie e della L sull’assicurazione per la vecchiaia e per i superstiti, con effetto dal 1° gen. 2007 (RU 2006 4739).
+[^122]: Abrogato dalla cifra I dell’O del 24 ott. 2007, con effetto dal 1° gen. 2008 (RU 2007 5577).
+[^123]: Abrogato dalla cifra I dell’O del 24 ott. 2007, con effetto dal 1° gen. 2008 (RU 2007 5577).
+[^124]: Abrogato dalla cifra I dell’O dell’8 giu. 2018, con effetto dal 1° mar. 2019 (RU 2018 2857).
+[^125]: Nuovo testo giusta la cifra I n. 4 dell’O del 1° feb. 2017 sull’attuazione dell’espulsione giudiziaria, in vigore dal 1° mar. 2017 (RU 2017 563).
+[^126]: Nuovo testo giusta la cifra I dell’O dell’8 giu. 2018, in vigore dal 1° mar. 2019 (RU 2018 2857).
+[^127]: Nuovo testo giusta l’all. n. 3 dell’O del 20 set. 2019, in vigore dal 1° nov. 2019 (RU 2019 3041).
+[^128]: RS 142.20
+[^129]: Nuovo testo giusta la dalla cifra I n. 3 dell’O del 12 giu. 2015 sull’adeguamento di ordinanze in seguito a innovazioni concernenti l’acquis di Dublino/Eurodac, in vigore dal 1° lug. 2015 (RU 2015 1849).
+[^130]: La correzione del 4 mar. 2025 concerne soltanto il testo francese (RU 2025 143).
+[^131]: Nuovo testo giusta la cifra I dell’O dell’8 giu. 2018, in vigore dal 1° mar. 2019 (RU 2018 2857).
+[^132]: Nuovo testo giusta la cifra I dell’O dell’8 giu. 2018, in vigore dal 1° mar. 2019 (RU 2018 2857).
+[^133]: Originario avanti art. 53. Nuovo testo giusta la cifra I dell’O dell’8 giu. 2018, in vigore dal 1° mar. 2019 (RU 2018 2857).
+[^134]: Introdotta dalla cifra I dell’O dell’8 giu. 2018, in vigore dal 1° mar. 2019 (RU 2018 2857).
 [^135]: Introdotta dalla cifra I dell’O dell’8 giu. 2018, in vigore dal 1° mar. 2019 (RU 2018 2857).
-[^136]: Nuovo testo giusta la cifra I dell’O del 29 giu. 2022, in vigore dal 1° set. 2022 (RU 2022 460).
-[^137]: Introdotto dalla cifra I dell’O del 29 giu. 2022, in vigore dal 1° set. 2022 (RU 2022 460).
-[^138]: Introdotta dalla cifra I dell’O dell’8 giu. 2018, in vigore dal 1° mar. 2019 (RU 2018 2857).
-[^139]: Nuovo testo giusta la cifra I dell’O dell’8 giu. 2018, in vigore dal 1° mar. 2019 (RU 2018 2857).
-[^140]: Introdotto dalla cifra I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008 (RU 2007 5577).
-[^141]: Introdotto dalla cifra I dell’O del 26 feb. 2025, in vigore dal 1° apr. 2025 (RU 2025 164).
-[^142]: Regolamento (UE) 2024/1351 del Parlamento europeo e del Consiglio, del 14 mag. 2024, sulla gestione dell’asilo e della migrazione, che modifica i regolamenti (UE) 2021/1147 e (UE) 2021/1060 e che abroga il regolamento (UE) n. 604/2013, versione della GU L, 2024/1351, 22.5.2024.
-[^143]: RS 172.010
-[^144]: [RU 1991 1138, 1992 1618, 1995 5043, 1997 2775]
-[^145]: Introdotto dalla cifra I dell’O del 4 set. 2013 (RU 2013 3065). Nuovo testo giusta la cifra I dell’O dell’8 giu. 2018, in vigore dal 1° mar. 2019 (RU 2018 2857).
-[^146]: RU 2008 5421
-[^147]: Introdotto dall’all. n. 3 dell’O del 20 set. 2019, in vigore dal 1° nov. 2019 (RU 2019 3041).
-[^148]: Nuovo testo giusta la cifra I dell’O del 5 giu. 2015, in vigore dal 29 set. 2015 (RU 2015 2049).
-[^149]: Nuovo testo giusta la cifra I dell’O del 5 giu. 2015, in vigore dal 29 set. 2015 (RU 2015 2049).
-[^150]: RU 2013 3065
-[^151]: Introdotto dalla cifra I dell’O del 5 giu. 2015, in vigore dal 29 set. 2015 (RU 2015 2049).
-[^152]: Introdotto dalla cifra I dell’O del 5 giu. 2015, in vigore dal 29 set. 2015 (RU 2015 2049).
-[^153]: RU 2000 64
-[^154]: Nuova espr. giusta la cifra I dell’O dell’8 giu. 2018, in vigore dal 1° mar. 2019 (RU 2018 2857).
-[^155]: RS 0.142.392.68
-[^156]: RS 0.362.32
-[^157]: RS 0.142.393.141
-[^158]: RS 0.142.395.141
+[^136]: Introdotto dalla cifra I dell’O del 29 giu. 2022, in vigore dal 1° set. 2022 (RU 2022 460).
+[^137]: Nuovo testo giusta la cifra I dell’O del 20 mag. 2026, in vigore dal 12 giu. 2026 (RU 2026 264).
+[^138]: Regolamento (UE) 2019/1896 del Parlamento europeo e del Consiglio, del 13 novembre 2019, relativo alla guardia di frontiera e costiera europea e che abroga i regolamenti (UE) n. 1052/2013 e (UE) 2016/1624, versione della GU L 295 del 14.11.2019, pag. 1.
+[^139]: Carta dei diritti fondamentali dell’Unione europea, GU C 326 del 26.10.2012, pag. 391.
+[^140]: Nuovo testo giusta la cifra I dell’O del 29 giu. 2022, in vigore dal 1° set. 2022 (RU 2022 460).
+[^141]: Introdotto dalla cifra I dell’O del 29 giu. 2022, in vigore dal 1° set. 2022 (RU 2022 460).
+[^142]: Cfr. nota a piè di pagina relativa all’art. 52abis cpv. 2.
+[^143]: Introdotta dalla cifra I dell’O dell’8 giu. 2018, in vigore dal 1° mar. 2019 (RU 2018 2857).
+[^144]: Nuovo testo giusta la cifra I dell’O del 29 giu. 2022, in vigore dal 1° set. 2022 (RU 2022 460).
+[^145]: Introdotto dalla cifra I dell’O del 29 giu. 2022, in vigore dal 1° set. 2022 (RU 2022 460).
+[^146]: Introdotta dalla cifra I dell’O dell’8 giu. 2018, in vigore dal 1° mar. 2019 (RU 2018 2857).
+[^147]: Nuovo testo giusta la cifra I dell’O dell’8 giu. 2018, in vigore dal 1° mar. 2019 (RU 2018 2857).
+[^148]: Introdotto dalla cifra I dell’O del 24 ott. 2007, in vigore dal 1° gen. 2008 (RU 2007 5577).
+[^149]: Introdotto dalla cifra I dell’O del 26 feb. 2025, in vigore dal 1° apr. 2025 (RU 2025 164).
+[^150]: Nuovo testo giusta la cifra I dell’O del 20 mag. 2026, in vigore dal 12 giu. 2026 (RU 2026 264).
+[^151]: Introdotto dalla cifra I dell’O del 20 mag. 2026, in vigore dal 12 giu. 2026 (RU 2026 264).
+[^152]: Cfr. nota a piè di pagina relativa all’art. 1a lett. e.
+[^153]: RS 172.010
+[^154]: Nuovo testo giusta la cifra I dell’O del 20 mag. 2026, in vigore dal 12 giu. 2026 (RU 2026 264).
+[^155]: Introdotto dalla cifra I dell’O del 20 mag. 2026, in vigore dal 12 giu. 2026 (RU 2026 264).
+[^156]: Regolamento (UE) 2024/1358 del Parlamento europeo e del Consiglio, del 14 mag. 2024, che istituisce l’«Eurodac» per il confronto dei dati biometrici ai fini dell’applicazione efficace dei regolamenti (UE) 2024/1351 e (UE) 2024/1350 del Parlamento europeo e del Consiglio e della direttiva 2001/55/CE del Consiglio e ai fini dell’identificazione dei cittadini di paesi terzi e apolidi il cui soggiorno è irregolare, e per le richieste di confronto con i dati Eurodac presentate dalle autorità di contrasto degli Stati membri e da Europol a fini di contrasto, che modifica i regolamenti (UE) 2018/1240 e (UE) 2019/818 del Parlamento europeo e del Consiglio e che abroga il regolamento (UE) n. 603/2013 del Parlamento europeo e del Consiglio, versione della GU L, 2024/1358, 22.5.2024
+[^157]: RS 172.010
+[^158]: [RU 1991 1138, 1992 1618, 1995 5043, 1997 2775]
+[^159]: Introdotto dalla cifra I dell’O del 4 set. 2013 (RU 2013 3065). Nuovo testo giusta la cifra I dell’O dell’8 giu. 2018, in vigore dal 1° mar. 2019 (RU 2018 2857).
+[^160]: RU 2008 5421
+[^161]: Introdotto dall’all. n. 3 dell’O del 20 set. 2019, in vigore dal 1° nov. 2019 (RU 2019 3041).
+[^162]: Nuovo testo giusta la cifra I dell’O del 5 giu. 2015, in vigore dal 29 set. 2015 (RU 2015 2049).
+[^163]: Nuovo testo giusta la cifra I dell’O del 5 giu. 2015, in vigore dal 29 set. 2015 (RU 2015 2049).
+[^164]: RU 2013 3065
+[^165]: Introdotto dalla cifra I dell’O del 5 giu. 2015, in vigore dal 29 set. 2015 (RU 2015 2049).
+[^166]: Introdotto dalla cifra I dell’O del 5 giu. 2015, in vigore dal 29 set. 2015 (RU 2015 2049).
+[^167]: RU 2000 64
+[^168]: Nuova espr. giusta la cifra I dell’O dell’8 giu. 2018, in vigore dal 1° mar. 2019 (RU 2018 2857).
+[^169]: RS 0.142.392.68
+[^170]: RS 0.362.32
+[^171]: RS 0.142.393.141
+[^172]: RS 0.142.395.141
+[^173]: RS 0.142.392.682
