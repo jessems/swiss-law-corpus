@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2008/698"
 title: "Loi fédérale du 13 juin 2008 sur les systèmes d'information de police de la Confédération (LSIP)"
 short: "LSIP"
 lang: "fr"
-version: "2025-06-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/698/20250615/fr/xml/fedlex-data-admin-ch-eli-cc-2008-698-20250615-fr-xml.xml"
+version: "2026-06-12"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2008/698/20260612/fr/xml/fedlex-data-admin-ch-eli-cc-2008-698-20260612-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Loi fédérale <br>sur les systèmes d’information de police de la Confédéra
 
 (LSIP)
 
-du 13 juin 2008 (État le 15 juin 2025)
+du 13 juin 2008 (État le 12 juin 2026)
 
 L’Assemblée fédérale de la Confédération suisse,
 
@@ -380,11 +380,11 @@ Les services fédéraux et cantonaux utilisent le N-SIS dans l’accomplissement
 - l. examen des conditions d’entrée et de séjour des ressortissants d’États tiers en Suisse et prise des décisions y afférentes;
 - m. identification des ressortissants d’États tiers entrés sur le territoire ou séjournant en Suisse de manière illégale;
 - n. identification des requérants d’asile;
-- o. contrôle aux frontières, conformément au règlement (UE) 2016/399 (code frontières Schengen)[^89];
-- p. examen des demandes de visas et prise des décisions y afférentes, conformément au règlement (CE) n<sup>o</sup> 810/2009 (code des visas)[^90];
-- q. procédure régissant l’acquisition ou la perte de la nationalité dans le cadre de la LN[^91];
+- o.[^89] contrôle à la frontière, conformément au règlement (UE) 2016/399 (code frontières Schengen)[^90];
+- p. examen des demandes de visas et prise des décisions y afférentes, conformément au règlement (CE) n<sup>o</sup> 810/2009 (code des visas)[^91];
+- q. procédure régissant l’acquisition ou la perte de la nationalité dans le cadre de la LN[^92];
 - r. contrôle douanier sur le territoire suisse;
-- s.[^92] examen des demandes d’autorisation de voyage ETIAS et traitement des données dans la liste de surveillance ETIAS en vertu de l’art. 108*a*, al. 2, LEI.
+- s.[^93] examen des demandes d’autorisation de voyage ETIAS et traitement des données dans la liste de surveillance ETIAS en vertu de l’art. 108*a*, al. 2, LEI.
 
 <sup>3</sup> Le système contient les données visées à l’art. 15, al. 2. Il peut également contenir des profils d’ADN de personnes disparues, aux fins d’identification.
 
@@ -411,7 +411,7 @@ Les services suivants ont accès en ligne aux données figurant dans le N-SIS po
 - b. le SRC, aux seules fins de la prévention et de la détection des infractions terroristes ou d’autres infractions pénales graves;
 - c.
   les autorités douanières et de police des frontières aux fins suivantes:
-  - 1. contrôle aux frontières, conformément au code frontières Schengen,
+  - 1.[^94] contrôle à la frontière, conformément au code frontières Schengen,
   - 2. contrôle douanier sur le territoire suisse;
 - d. le SEM, après la comparaison systématique des données du système d’information sur les passagers avec le N-SIS conformément à l’art. 104*a*, al. 4, LEI;
 - e. le SEM, les représentations suisses en Suisse et à l’étranger et les missions, les autorités migratoires cantonales compétentes en matière de visas et les autorités communales auxquelles les cantons ont délégué ces compétences, le Secrétariat d’État et la Direction politique du DFAE, pour l’examen des demandes de visas et la prise des décisions y afférentes, conformément au code des visas;
@@ -420,17 +420,17 @@ Les services suivants ont accès en ligne aux données figurant dans le N-SIS po
   - 1. examen des conditions d’entrée et de séjour des ressortissants d’États tiers en Suisse et prise des décisions y afférentes,
   - 2. procédure régissant l’acquisition ou la perte de la nationalité dans le cadre de la LN;
 - g. le SEM et les autorités cantonales migratoires et policières, aux fins d’identification des requérants d’asile et des ressortissants d’États tiers entrés ou séjournant de manière illégale en Suisse;
-- g<sup>bis</sup>.[^93] le SEM, dans le cadre de ses tâches en qualité d’unité nationale ETIAS;
+- g<sup>bis</sup>.[^95] le SEM, dans le cadre de ses tâches en qualité d’unité nationale ETIAS;
 - h. les autorités qui ordonnent et exécutent les mesures d’éloignement en vertu des art. 121, al. 2, Cst., 66*a* ou 66*a*<sup>bis</sup> CP ou 49*a* ou 49*a*<sup>bis</sup> CPM, de la LEI ou de la LAsi;
 - i. fedpol, le SECO et les autorités cantonales chargées de la délivrance des autorisations relatives aux armes à feu selon la LArm et la LFMG;
 - j. l’Office fédéral de l’aviation civile;
 - k. les offices de la circulation routière et de la navigation.
 
-<sup>6</sup> Dès lors que le SRC traite des données du N-SIS, la loi du 28 septembre 2018 sur la protection des données Schengen[^94] est applicable.
+<sup>6</sup> Dès lors que le SRC traite des données du N-SIS, la loi du 28 septembre 2018 sur la protection des données Schengen[^96] est applicable.
 
 <sup>7</sup> Pour autant qu’ils y soient dûment habilités, les utilisateurs peuvent consulter les données du N-SIS par le biais d’une interface commune à d’autres systèmes d’information.
 
-<sup>8</sup> Les données contenues dans le système de recherches informatisées de police, dans le système d’identification informatisé des empreintes digitale prévu à l’art. 354 CP et dans le système d’information central sur la migration prévu à l’art. 1 de la loi fédérale du 20 juin 2003 sur le système d’information commun aux domaines des étrangers et de l’asile[^95] peuvent, si nécessaire, être transférées dans le N-SIS par une procédure informatisée.
+<sup>8</sup> Les données contenues dans le système de recherches informatisées de police, dans le système d’identification informatisé des empreintes digitale prévu à l’art. 354 CP et dans le système d’information central sur la migration prévu à l’art. 1 de la loi fédérale du 20 juin 2003 sur le système d’information commun aux domaines des étrangers et de l’asile[^97] peuvent, si nécessaire, être transférées dans le N-SIS par une procédure informatisée.
 
 <sup>9</sup>
 
@@ -448,13 +448,13 @@ Le Conseil fédéral se fonde sur les accords d’association à Schengen pour r
   - 3. il n’en résulte pas un surcroît de travail disproportionné;
 - g. la responsabilité des organes fédéraux et cantonaux chargés de la protection des données.
 
-<sup>10</sup> S’agissant des droits visés à l’al. 9, let. e et f, l’art. 8 de la présente loi et les art. 63 à 66 LRens[^96] sont réservés.
+<sup>10</sup> S’agissant des droits visés à l’al. 9, let. e et f, l’art. 8 de la présente loi et les art. 63 à 66 LRens[^98] sont réservés.
 
-###### Art. 16a[^97] Service partagé d’établissement de correspondances biométriques
+###### Art. 16a[^99] Service partagé d’établissement de correspondances biométriques
 
 <sup>1</sup>
 
-Le service partagé d’établissement de correspondances biométriques (sBMS) prévu par les règlements (UE) 2019/817[^98] et (UE) 2019/818[^99] contient les modèles biométriques obtenus à partir des données biométriques des systèmes d’information Schengen/Dublin suivants:[^100]
+Le service partagé d’établissement de correspondances biométriques (sBMS) prévu par les règlements (UE) 2019/817[^100] et (UE) 2019/818[^101] contient les modèles biométriques obtenus à partir des données biométriques des systèmes d’information Schengen/Dublin suivants:[^102]
 
 - a. le système d’information Schengen (SIS);
 - b. le système d’entrée et de sortie (EES);
@@ -465,11 +465,11 @@ Le service partagé d’établissement de correspondances biométriques (sBMS) p
 
 <sup>3</sup> Il permet d’effectuer des recherches simultanées à l’aide de données biométriques dans l’ensemble des systèmes d’information Schengen visés à l’al. 1.
 
-<sup>4</sup> Si la comparaison de données biométriques des systèmes visés à l’al. 1 aboutit à une réponse positive, le service de fedpol chargé du traitement des données biométriques peut la vérifier manuellement afin d’en confirmer l’exactitude.[^101]
+<sup>4</sup> Si la comparaison de données biométriques des systèmes visés à l’al. 1 aboutit à une réponse positive, le service de fedpol chargé du traitement des données biométriques peut la vérifier manuellement afin d’en confirmer l’exactitude.[^103]
 
-###### Art. 16b[^102] Portail de recherche européen
+###### Art. 16b[^104] Portail de recherche européen
 
-<sup>1</sup> Le portail de recherche européen (ESP) prévu par les règlements (UE) 2019/817[^103] et 2019/818[^104] permet de consulter simultanément le SIS, l’EES, l’ETIAS, le C‑VIS, le répertoire commun de données d’identité (CIR) et Eurodac conformément aux art. 103*b*, 109*a*, 109*k* et 110*a* de la loi fédérale du 16 décembre 2005 sur les étrangers et l’intégration (LEI)[^105] les banques de données d’Interpol *Stolen and Lost Travel**Documents* (ASF-SLTD) et *Travel Documents Associated with Notices* (TDAWN) et les données Europol.
+<sup>1</sup> Le portail de recherche européen (ESP) prévu par les règlements (UE) 2019/817[^105] et 2019/818[^106] permet de consulter simultanément le SIS, l’EES, l’ETIAS, le C‑VIS, le répertoire commun de données d’identité (CIR) et Eurodac conformément aux art. 103*b*, 109*a*, 109*k* et 110*a* de la loi fédérale du 16 décembre 2005 sur les étrangers et l’intégration (LEI)[^107] les banques de données d’Interpol *Stolen and Lost Travel**Documents* (ASF-SLTD) et *Travel Documents Associated with Notices* (TDAWN) et les données Europol.
 
 <sup>2</sup> Les autorités ayant accès à au moins un des systèmes d’information visés à l’al. 1 peuvent accéder à l’ESP en ligne.
 
@@ -477,9 +477,9 @@ Le service partagé d’établissement de correspondances biométriques (sBMS) p
 
 <sup>4</sup> Les autorités ne voient s’afficher que les données issues des systèmes d’information visés à l’al. 1 auxquels elles ont accès, ainsi que le type de lien entre les données visé aux art. 30 à 33 des règlements (UE) 2019/817 et 2019/818.
 
-###### Art. 16c[^106] Détecteur d’identités multiples
+###### Art. 16c[^108] Détecteur d’identités multiples
 
-<sup>1</sup> Le détecteur d’identités multiples (MID) prévu par les règlements (UE) 2019/817[^107] et 2019/818[^108] sert à effectuer les contrôles d’identité et à lutter contre la fraude à l’identité.
+<sup>1</sup> Le détecteur d’identités multiples (MID) prévu par les règlements (UE) 2019/817[^109] et 2019/818[^110] sert à effectuer les contrôles d’identité et à lutter contre la fraude à l’identité.
 
 <sup>2</sup> Toute saisie ou mise à jour de données dans le SIS, l’EES, l’ETIAS, le C-VIS ou Eurodac déclenche de manière automatisée une détection d’identités multiples dans le CIR et le SIS.
 
@@ -492,25 +492,25 @@ Le service partagé d’établissement de correspondances biométriques (sBMS) p
 
 <sup>4</sup> S’il existe entre les données un lien en vertu des art. 30 à 33 des règlements (UE) 2019/817 et (UE) 2019/818, le MID crée et conserve un dossier de confirmation d’identité conformément à l’art. 34 desdits règlements.
 
-###### Art. 16d[^109] Vérification manuelle des différentes identités dans le MID
+###### Art. 16d[^111] Vérification manuelle des différentes identités dans le MID
 
-<sup>1</sup> Les autorités visées à l’art. 110*c*, al. 1, LEI[^110] peuvent accéder aux données stockées dans le MID afin de procéder à une vérification manuelle des différentes identités.
+<sup>1</sup> Les autorités visées à l’art. 110*c*, al. 1, LEI[^112] peuvent accéder aux données stockées dans le MID afin de procéder à une vérification manuelle des différentes identités.
 
 <sup>2</sup> La responsabilité de la vérification manuelle des différentes identités revient à l’autorité qui saisit ou met à jour des données dans les systèmes d’information Schengen/Dublin visés à l’art. 2, let. b. Les liens vers des signalements dans le SIS qui relèvent de la police sont du ressort du bureau SIRENE.
 
-<sup>3</sup> La vérification manuelle des différentes identités se fait conformément à l’art. 29 des règlements (UE) 2019/817[^111] et (UE) 2019/818[^112].
+<sup>3</sup> La vérification manuelle des différentes identités se fait conformément à l’art. 29 des règlements (UE) 2019/817[^113] et (UE) 2019/818[^114].
 
 <sup>4</sup> La procédure à suivre lorsque la vérification manuelle révèle l’existence d’identités multiples illicites ou la présence d’une personne dans plusieurs systèmes d’information Schengen/Dublin est prévue respectivement aux art. 32 et 33 des règlements (UE) 2019/817 et (UE) 2019/818.
 
-###### Art. 16e[^113] Communication de données du sBMS, du CIR et du MID
+###### Art. 16e[^115] Communication de données du sBMS, du CIR et du MID
 
-La communication de données du sBMS, du CIR et du MID est régie par l’art. 50 des règlements (UE) 2019/817[^114] et (UE) 2019/818[^115].
+La communication de données du sBMS, du CIR et du MID est régie par l’art. 50 des règlements (UE) 2019/817[^116] et (UE) 2019/818[^117].
 
-###### Art. 16f[^116] Responsabilité en matière de traitement des données dans le sBMS, le CIR et le MID
+###### Art. 16f[^118] Responsabilité en matière de traitement des données dans le sBMS, le CIR et le MID
 
-La responsabilité du traitement des données dans le sBMS, le CIR et le MID est régie par l’art. 40 des règlements (UE) 2019/817[^117] et (UE) 2019/818[^118].
+La responsabilité du traitement des données dans le sBMS, le CIR et le MID est régie par l’art. 40 des règlements (UE) 2019/817[^119] et (UE) 2019/818[^120].
 
-# Section 3b Autres systèmes d’information de police[^119]
+# Section 3b Autres systèmes d’information de police[^121]
 
 ###### Art. 17 Index national de police
 
@@ -537,7 +537,7 @@ L’index contient les informations suivantes:
 
 <sup>4</sup>
 
-Ont accès en ligne à ces données:[^120]
+Ont accès en ligne à ces données:[^122]
 
 - a. la PJF;
 - b. le Ministère public de la Confédération et les autorités cantonales de poursuite pénale;
@@ -546,14 +546,14 @@ Ont accès en ligne à ces données:[^120]
 - e. le Bureau de communication en matière de blanchiment d’argent;
 - f. les autorités cantonales de police;
 - g. le service chargé de l’exploitation du système de recherches informatisées de police;
-- h. l’OFJ, pour l’accomplissement des tâches qui lui incombent en vertu de la loi du 20 mars 1981 sur l’entraide internationale en matière pénale[^121];
+- h. l’OFJ, pour l’accomplissement des tâches qui lui incombent en vertu de la loi du 20 mars 1981 sur l’entraide internationale en matière pénale[^123];
 - i. le Corps des gardes-frontière et le service antifraude douanier;
 - j. la sécurité militaire;
 - k. les autorités de la justice militaire;
-- l.[^122] les services spécialisés chargés des contrôles de sécurité relatifs à des personnes au sens de l’art. 31, al. 2, de la loi du 18 décembre 2020 sur la sécurité de l’information (LSI)[^123], afin d’évaluer le risque pour la sécurité dans le cadre d’un contrôle de sécurité relatif aux personnes, d’un contrôle de loyauté ou d’une évaluation du potentiel de violence[^124];
-- m.[^125] fedpol, pour traiter les demandes d’autorisation, vérifier les autorisations et traiter les signalements d’événements suspects conformément à la LPSE[^126].
-- n.[^127] le SEM, pour l’accomplissement des tâches qui lui incombent en vertu des art. 5, al. 1, let. c, 98*c* et 99 LEI[^128] et 5*a*, 26, al. 2, et 53, let. b, de la loi du 26 juin 1998 sur l’asile[^129];
-- o.[^130] le SEM, dans le cadre de ses tâches en qualité d’unité nationale ETIAS.
+- l.[^124] les services spécialisés chargés des contrôles de sécurité relatifs à des personnes au sens de l’art. 31, al. 2, de la loi du 18 décembre 2020 sur la sécurité de l’information (LSI)[^125], afin d’évaluer le risque pour la sécurité dans le cadre d’un contrôle de sécurité relatif aux personnes, d’un contrôle de loyauté ou d’une évaluation du potentiel de violence[^126];
+- m.[^127] fedpol, pour traiter les demandes d’autorisation, vérifier les autorisations et traiter les signalements d’événements suspects conformément à la LPSE[^128].
+- n.[^129] le SEM, pour l’accomplissement des tâches qui lui incombent en vertu des art. 5, al. 1, let. c, 98*c* et 99 LEI[^130] et 5*a*, 26, al. 2, et 53, let. b, de la loi du 26 juin 1998 sur l’asile[^131];
+- o.[^132] le SEM, dans le cadre de ses tâches en qualité d’unité nationale ETIAS.
 
 <sup>5</sup> Le Conseil fédéral est habilité à restreindre l’accès à l’index des utilisateurs mentionnés à l’al. 4. Ces restrictions peuvent porter tant sur les données énumérées à l’al. 3 que sur les systèmes visés à l’al. 1.
 
@@ -568,7 +568,7 @@ Les autorités cantonales décident librement du raccordement de leur système �
 - a. les critères édictés par la Confédération pour le type d’infractions à inclure dans l’index;
 - b. les normes informatiques arrêtées par la Confédération pour faciliter l’échange de données.
 
-###### Art. 17a[^131] Index des données sur le terrorisme
+###### Art. 17a[^133] Index des données sur le terrorisme
 
 <sup>1</sup>
 
@@ -577,16 +577,16 @@ Fedpol exploite l’index des données sur le terrorisme. Cet index contient des
 - a. elles concernent des personnes soupçonnées de participer à des activités criminelles liées au terrorisme;
 - b.
   elles sont transmises à fedpol sur la base:
-  - 1. de l’art. 351 du code pénal[^132],
-  - 2. du Traité du 25 mai 1973 entre la Confédération Suisse et les États-Unis d’Amérique sur l’entraide judiciaire en matière pénale[^133],
-  - 3. de la loi fédérale du 3 octobre 1975 relative au traité conclu avec les États-Unis d’Amérique sur l’entraide judiciaire en matière pénale[^134],
-  - 4. de l’art. 75*a*de la loi du 20 mars 1981 sur l’entraide pénale in-ternationale[^135].
+  - 1. de l’art. 351 du code pénal[^134],
+  - 2. du Traité du 25 mai 1973 entre la Confédération Suisse et les États-Unis d’Amérique sur l’entraide judiciaire en matière pénale[^135],
+  - 3. de la loi fédérale du 3 octobre 1975 relative au traité conclu avec les États-Unis d’Amérique sur l’entraide judiciaire en matière pénale[^136],
+  - 4. de l’art. 75*a*de la loi du 20 mars 1981 sur l’entraide pénale in-ternationale[^137].
 
 <sup>2</sup> Concernant une personne déterminée, fedpol peut comparer les données avec d’autres informations mises à disposition dans le cadre de la coopération policière nationale et internationale.
 
 <sup>3</sup> Il traite les informations recueillies sur la base d’une réponse positive dans l’index des données sur le terrorisme dans les systèmes d’information prévus à cet effet.
 
-###### Art. 17b[^136] Communication de données
+###### Art. 17b[^138] Communication de données
 
 <sup>1</sup> Fedpol peut, en tant que Bureau central national d’Interpol, communiquer à des autorités étrangères, dans le cas d’espèce, les données issues de la comparaison effectuée dans l’index des données sur le terrorisme.
 
@@ -594,16 +594,16 @@ Fedpol exploite l’index des données sur le terrorisme. Cet index contient des
 
 Il peut communiquer les informations aux autorités suisses suivantes, spontanément ou sur demande:
 
-- a. au Ministère public de la Confédération, pour l’accomplissement des tâches qui lui incombent en vertu du CPP[^137];
-- b. au SRC, à l’OFDF[^138], au SEM, aux autorités de contrôle visées à l’art. 21, al. 1, LMSI[^139] et aux autorités cantonales de police et de poursuite pénale, dans la mesure où ils en ont besoin pour accomplir leurs tâches légales.
+- a. au Ministère public de la Confédération, pour l’accomplissement des tâches qui lui incombent en vertu du CPP[^139];
+- b. au SRC, à l’OFDF[^140], au SEM, aux autorités de contrôle visées à l’art. 21, al. 1, LMSI[^141] et aux autorités cantonales de police et de poursuite pénale, dans la mesure où ils en ont besoin pour accomplir leurs tâches légales.
 
 <sup>3</sup> La communication de données est saisie dans le système de traitement des données relatives à la coopération policière internationale et intercantonale (art. 12).
 
-###### Art. 18[^140] Systèmes de gestion des affaires et des dossiers de fedpol
+###### Art. 18[^142] Systèmes de gestion des affaires et des dossiers de fedpol
 
-<sup>1</sup> Fedpol exploite le système informatisé de gestion interne des affaires et des dossiers, qui peut contenir des données sensibles.[^141]
+<sup>1</sup> Fedpol exploite le système informatisé de gestion interne des affaires et des dossiers, qui peut contenir des données sensibles.[^143]
 
-<sup>2</sup> Toutes les communications adressées à fedpol ou émanant de cet office peuvent être saisies, en particulier les retranscriptions et les enregistrements d’appels téléphoniques, les courriels, les lettres et les télécopies. Les systèmes peuvent contenir des données sensibles.[^142]
+<sup>2</sup> Toutes les communications adressées à fedpol ou émanant de cet office peuvent être saisies, en particulier les retranscriptions et les enregistrements d’appels téléphoniques, les courriels, les lettres et les télécopies. Les systèmes peuvent contenir des données sensibles.[^144]
 
 <sup>3</sup> Les informations peuvent être indexées par personne, par objet ou par événement et reliées à d’autres systèmes d’information de police ou d’autres systèmes d’information de fedpol. Les données reliées à un autre système d’information sont soumises aux mêmes règles de traitement et aux mêmes restrictions d’accès que le système d’information principal.
 
@@ -614,12 +614,12 @@ Il peut communiquer les informations aux autorités suisses suivantes, spontané
 Les systèmes contiennent en outre, séparément des autres données:
 
 - a. les données relatives aux affaires des services compétents pour les documents d’identité et la recherche de personnes disparues;
-- b. les informations nécessaires pour ordonner des mesures visant à empêcher des activités terroristes en vertu de la section 5 LMSI[^143];
-- c. les décisions rendues par fedpol en vertu des art. 67, al. 4, et 68 LEI[^144].
+- b. les informations nécessaires pour ordonner des mesures visant à empêcher des activités terroristes en vertu de la section 5 LMSI[^145];
+- c. les décisions rendues par fedpol en vertu des art. 67, al. 4, et 68 LEI[^146].
 
 <sup>6</sup> Les données visées à l’al. 5, let. b et c, sont conservées durant 15 ans au plus.
 
-<sup>7</sup> L’accès en ligne aux systèmes est réservé au personnel de fedpol et à l’OFJ, pour l’accomplissement de ses tâches en vertu de la loi du 20 mars 1981 sur l’entraide pénale internationale[^145]. Les collaborateurs de fedpol chargés du traitement des décisions concernées ont accès aux systèmes de traitement des données visés à l’al. 5, let. b et c.
+<sup>7</sup> L’accès en ligne aux systèmes est réservé au personnel de fedpol et à l’OFJ, pour l’accomplissement de ses tâches en vertu de la loi du 20 mars 1981 sur l’entraide pénale internationale[^147]. Les collaborateurs de fedpol chargés du traitement des décisions concernées ont accès aux systèmes de traitement des données visés à l’al. 5, let. b et c.
 
 # Section 4 Dispositions finales
 
@@ -649,7 +649,7 @@ La coordination de la présente loi avec d’autres actes législatifs est régl
 
 <sup>2</sup> Le Conseil fédéral fixe la date de l’entrée en vigueur.
 
-Date de l’entrée en vigueur: 5 décembre 2008[^146]
+Date de l’entrée en vigueur: 5 décembre 2008[^148]
 
 Annexe 1
 
@@ -657,13 +657,13 @@ Annexe 1
 
 # Modification du droit en vigueur
 
-…[^147]
+…[^149]
 
 Annexe 2
 
 (art. 21)
 
-…[^148]
+…[^150]
 
 Annexe 3
 
@@ -673,12 +673,12 @@ Annexe 3
 
 Les accords d’association à Schengen comprennent les accords suivants:
 
-- a. Accord du 26 octobre 2004 entre la Confédération suisse, l’Union européenne et la Communauté européenne sur l’association de la Confédération suisse à la mise en œuvre, à l’application et au développement de l’acquis de Schengen[^149];
-- b. Accord du 26 octobre 2004 sous forme d’échange de lettres entre le Conseil de l’Union européenne et la Confédération suisse concernant les Comités qui assistent la Commission européenne dans l’exercice de ses pouvoirs exécutifs[^150];
-- c. Arrangement du 22 septembre 2011 entre l’Union européenne et la République d’Islande, la Principauté de Liechtenstein, le Royaume de Norvège et la Confédération suisse sur la participation de ces États aux travaux des comités qui assistent la Commission européenne dans l’exercice de ses pouvoirs exécutifs dans le domaine de la mise en œuvre, de l’application et du développement de l’acquis de Schengen[^151];
-- d. Accord du 17 décembre 2004 entre la Confédération suisse, la République d’Islande et le Royaume de Norvège sur la mise en œuvre, l’application et le développement de l’acquis de Schengen et sur les critères et les mécanismes permettant de déterminer l’État responsable de l’examen d’une demande d’asile introduite en Suisse, en Islande ou en Norvège[^152];
-- e. Accord du 28 avril 2005 entre la Confédération suisse et le Royaume du Danemark sur la mise en œuvre, l’application et le développement des parties de l’acquis de Schengen basées sur les dispositions du Titre IV du Traité instituant la Communauté européenne[^153];
-- f. Protocole du 28 février 2008 entre la Confédération suisse, l’Union européenne, la Communauté européenne et la Principauté de Liechtenstein sur l’adhésion de la Principauté de Liechtenstein à l’accord entre la Confédération suisse, l’Union européenne et la Communauté européenne sur l’association de la Confédération suisse à la mise en œuvre, à l’application et au développement de l’acquis de Schengen[^154].
+- a. Accord du 26 octobre 2004 entre la Confédération suisse, l’Union européenne et la Communauté européenne sur l’association de la Confédération suisse à la mise en œuvre, à l’application et au développement de l’acquis de Schengen[^151];
+- b. Accord du 26 octobre 2004 sous forme d’échange de lettres entre le Conseil de l’Union européenne et la Confédération suisse concernant les Comités qui assistent la Commission européenne dans l’exercice de ses pouvoirs exécutifs[^152];
+- c. Arrangement du 22 septembre 2011 entre l’Union européenne et la République d’Islande, la Principauté de Liechtenstein, le Royaume de Norvège et la Confédération suisse sur la participation de ces États aux travaux des comités qui assistent la Commission européenne dans l’exercice de ses pouvoirs exécutifs dans le domaine de la mise en œuvre, de l’application et du développement de l’acquis de Schengen[^153];
+- d. Accord du 17 décembre 2004 entre la Confédération suisse, la République d’Islande et le Royaume de Norvège sur la mise en œuvre, l’application et le développement de l’acquis de Schengen et sur les critères et les mécanismes permettant de déterminer l’État responsable de l’examen d’une demande d’asile introduite en Suisse, en Islande ou en Norvège[^154];
+- e. Accord du 28 avril 2005 entre la Confédération suisse et le Royaume du Danemark sur la mise en œuvre, l’application et le développement des parties de l’acquis de Schengen basées sur les dispositions du Titre IV du Traité instituant la Communauté européenne[^155];
+- f. Protocole du 28 février 2008 entre la Confédération suisse, l’Union européenne, la Communauté européenne et la Principauté de Liechtenstein sur l’adhésion de la Principauté de Liechtenstein à l’accord entre la Confédération suisse, l’Union européenne et la Communauté européenne sur l’association de la Confédération suisse à la mise en œuvre, à l’application et au développement de l’acquis de Schengen[^156].
 
 [^1]: RS 101
 [^2]: FF 2006 4819
@@ -768,69 +768,71 @@ Les accords d’association à Schengen comprennent les accords suivants:
 [^86]: Anciennement let. j.
 [^87]: RS 514.54
 [^88]: RS 514.51
-[^89]: Règlement (UE) 2016/399 du Parlement européen et du Conseil du 9 mars 2016 établissant un code communautaire relatif au régime de franchissement des frontières par les personnes (code frontières Schengen), JO L 77 du 23.3.2016, p. 1; modifié en dernier lieu par le règlement (UE) 2018/1240, JO L 236 du 19.9.2018, p. 1.
-[^90]: Règlement (CE) no 810/2009 du Parlement européen et du Conseil du 13 juillet 2009 établissant un code communautaire des visas (code des visas), JO L 243 du 15.9.2009, p. 1; modifié en dernier lieu par le règlement (UE) 2019/1155, JO L 77 du 12.7.2019, p. 25.
-[^91]: RS 141.0
-[^92]: Introduite par l’annexe ch. 4 de l’AF du 16 déc. 2022 portant approbation et mise en œuvre des échanges de notes entre la Suisse et l’UE concernant la reprise des règlements (UE) 2021/1150 et (UE) 2021/1152 en ce qui concerne l’établissement des conditions d’accès aux autres systèmes d’information de l’UE aux fins du système européen d’information et d’autorisation concernant les voyages (ETIAS), en vigueur depuis le 15 juin 2025 (RO 2025 349; FF 2022 1449).
+[^89]: Nouvelle teneur selon l’annexe ch. 2 de l’AF du 26 sept. 2025 portant approbation et mise en œuvre de l’échange de notes entre la Suisse et l’UE sur la reprise du règlement (UE) 2024/1717 modifiant le règlement (UE) 2016/399 concernant un code de l’Union relatif au régime de franchissement des frontières par les personnes, en vigueur depuis le 12 juin 2026 (RO 2026 198; FF 2025 1146).
+[^90]: Règlement (UE) 2016/399 du Parlement européen et du Conseil du 9 mars 2016 concernant un code de l’Union relatif au régime de franchissement des frontières par les personnes (code frontières Schengen), JO L 77 du 23.3.2016, p. 1; modifié en dernier lieu par le règlement (UE) 2024/1717, JO L, 2024/1717, 20.6.2024
+[^91]: Règlement (CE) no 810/2009 du Parlement européen et du Conseil du 13 juillet 2009 établissant un code communautaire des visas (code des visas), JO L 243 du 15.9.2009, p. 1; modifié en dernier lieu par le règlement (UE) 2019/1155, JO L 77 du 12.7.2019, p. 25.
+[^92]: RS 141.0
 [^93]: Introduite par l’annexe ch. 4 de l’AF du 16 déc. 2022 portant approbation et mise en œuvre des échanges de notes entre la Suisse et l’UE concernant la reprise des règlements (UE) 2021/1150 et (UE) 2021/1152 en ce qui concerne l’établissement des conditions d’accès aux autres systèmes d’information de l’UE aux fins du système européen d’information et d’autorisation concernant les voyages (ETIAS), en vigueur depuis le 15 juin 2025 (RO 2025 349; FF 2022 1449).
-[^94]: [RO 2019 639. RO 2022 491 annexe 1 ch. I 2]. Cette loi a été abrogée par la LF du 25 sept. 2020 sur la protection des données (RS 235.1) avec effet au 1er sept. 2023.
-[^95]: RS 142.51
-[^96]: RS 121
-[^97]: Introduit par l’annexe 1 ch. 4 de l’AF du 19 mars 2021 portant approbation et mise en œuvre des échanges de notes entre la Suisse et l’UE concernant la reprise des règlements (UE) 2019/817 et (UE) 2019/818 relatifs à l’établissement d’un cadre pour l’interopérabilité des systèmes d’information de l’UE, en vigueur depuis le 15 juin 2025 (RO 2025 347; FF 2020 7721).
-[^98]: Règlement (UE) 2019/817 du Parlement européen et du Conseil du 20 mai 2019 portant établissement d’un cadre pour l’interopérabilité des systèmes d’information de l’UE dans le domaine des frontières et des visas et modifiant les règlements (CE) no 767/2008, (UE) 2016/399, (UE) 2017/2226, (UE) 2018/1240, (UE) 2018/1726 et (UE) 2018/1861 du Parlement européen et du Conseil et les décisions 2004/512/CE et 2008/633/JAI du Conseil, version du JO L 135 du 22 mai 2019, p. 27; modifié en dernier lieu par le règlement (UE) 2021/1152, JO L 249 du 14.7.2021, p. 15.
-[^99]: Règlement (UE) 2019/818 du Parlement européen et du Conseil du 20 mai 2019 portant établissement d’un cadre pour l’interopérabilité des systèmes d’information de l’UE dans le domaine de la coopération policière et judiciaire, de l’asile et de l’immigration et modifiant les règlements (UE) 2018/1726, (UE) 2018/1862 et (UE) 2019/816, version du JO L 135 du 22.5.2019, p. 85; modifié en dernier lieu par le règlement (UE) 2021/1150, JO L 249 du 14.7.2021, p. 1.
-[^100]: Nouvelle teneur selon l’annexe ch. 4 de l’AF du 16 déc. 2022 portant approbation et mise en œuvre des échanges de notes entre la Suisse et l’UE concernant la reprise des règlements (UE) 2021/1150 et (UE) 2021/1152 en ce qui concerne l’établissement des conditions d’accès aux autres systèmes d’information de l’UE aux fins du système européen d’information et d’autorisation concernant les voyages (ETIAS), en vigueur depuis le 15 juin 2025 (RO 2025 349; FF 2022 1449).
-[^101]: Introduit par le ch. II de la LF du 16 déc. 2022 (Mesures d’assurance de la qualité pour l’identification biométrique), en vigueur depuis le 15 juin 2025 (RO 2025 341; FF 2022 1449).
-[^102]: Introduit par l’annexe 1 ch. 4 de l’AF du 19 mars 2021 portant approbation et mise en œuvre des échanges de notes entre la Suisse et l’UE concernant la reprise des règlements (UE) 2019/817 et (UE) 2019/818 relatifs à l’établissement d’un cadre pour l’interopérabilité des systèmes d’information de l’UE, en vigueur depuis le 15 juin 2025 (RO 2025 347; FF 2020 7721).
-[^103]: Cf. note de bas de page relative à l’art. 16a, al. 1.
-[^104]: Cf. note de bas de page relative à l’art. 16a, al. 1.
-[^105]: RS 142.20
-[^106]: Introduit par l’annexe 1 ch. 4 de l’AF du 19 mars 2021 portant approbation et mise en œuvre des échanges de notes entre la Suisse et l’UE concernant la reprise des règlements (UE) 2019/817 et (UE) 2019/818 relatifs à l’établissement d’un cadre pour l’interopérabilité des systèmes d’information de l’UE, en vigueur depuis le 15 juin 2025 (RO 2025 347; FF 2020 7721).
-[^107]: Cf. note de bas de page relative à l’art. 16a, al. 1.
-[^108]: Cf. note de bas de page relative à l’art. 16a, al. 1.
-[^109]: Introduit par l’annexe 1 ch. 4 de l’AF du 19 mars 2021 portant approbation et mise en œuvre des échanges de notes entre la Suisse et l’UE concernant la reprise des règlements (UE) 2019/817 et (UE) 2019/818 relatifs à l’établissement d’un cadre pour l’interopérabilité des systèmes d’information de l’UE, en vigueur depuis le 15 juin 2025 (RO 2025 347; FF 2020 7721).
-[^110]: RS 142.20
-[^111]: Cf. note de bas de page relative à l’art. 16a, al. 1.
-[^112]: Cf. note de bas de page relative à l’art. 16a, al. 1.
-[^113]: Introduit par l’annexe 1 ch. 4 de l’AF du 19 mars 2021 portant approbation et mise en œuvre des échanges de notes entre la Suisse et l’UE concernant la reprise des règlements (UE) 2019/817 et (UE) 2019/818 relatifs à l’établissement d’un cadre pour l’interopérabilité des systèmes d’information de l’UE, en vigueur depuis le 15 juin 2025 (RO 2025 347; FF 2020 7721).
+[^94]: Nouvelle teneur selon l’annexe ch. 2 de l’AF du 26 sept. 2025 portant approbation et mise en œuvre de l’échange de notes entre la Suisse et l’UE sur la reprise du règlement (UE) 2024/1717 modifiant le règlement (UE) 2016/399 concernant un code de l’Union relatif au régime de franchissement des frontières par les personnes, en vigueur depuis le 12 juin 2026 (RO 2026 198; FF 2025 1146).
+[^95]: Introduite par l’annexe ch. 4 de l’AF du 16 déc. 2022 portant approbation et mise en œuvre des échanges de notes entre la Suisse et l’UE concernant la reprise des règlements (UE) 2021/1150 et (UE) 2021/1152 en ce qui concerne l’établissement des conditions d’accès aux autres systèmes d’information de l’UE aux fins du système européen d’information et d’autorisation concernant les voyages (ETIAS), en vigueur depuis le 15 juin 2025 (RO 2025 349; FF 2022 1449).
+[^96]: [RO 2019 639. RO 2022 491 annexe 1 ch. I 2]. Cette loi a été abrogée par la LF du 25 sept. 2020 sur la protection des données (RS 235.1) avec effet au 1er sept. 2023.
+[^97]: RS 142.51
+[^98]: RS 121
+[^99]: Introduit par l’annexe 1 ch. 4 de l’AF du 19 mars 2021 portant approbation et mise en œuvre des échanges de notes entre la Suisse et l’UE concernant la reprise des règlements (UE) 2019/817 et (UE) 2019/818 relatifs à l’établissement d’un cadre pour l’interopérabilité des systèmes d’information de l’UE, en vigueur depuis le 15 juin 2025 (RO 2025 347; FF 2020 7721).
+[^100]: Règlement (UE) 2019/817 du Parlement européen et du Conseil du 20 mai 2019 portant établissement d’un cadre pour l’interopérabilité des systèmes d’information de l’UE dans le domaine des frontières et des visas et modifiant les règlements (CE) no 767/2008, (UE) 2016/399, (UE) 2017/2226, (UE) 2018/1240, (UE) 2018/1726 et (UE) 2018/1861 du Parlement européen et du Conseil et les décisions 2004/512/CE et 2008/633/JAI du Conseil, JO L 135 du 22.5.2019, p. 27; modifié en dernier lieu par le règlement (UE) 2024/1356, JO L, 2024/1356, 22.5.2024.
+[^101]: Règlement (UE) 2019/818 du Parlement européen et du Conseil du 20 mai 2019 portant établissement d’un cadre pour l’interopérabilité des systèmes d’information de l’UE dans le domaine de la coopération policière et judiciaire, de l’asile et de l’immigration et modifiant les règlements (UE) 2018/1726, (UE) 2018/1862 et (UE) 2019/816, JO L 135 du 22.5.2019, p. 85; modifié en dernier lieu par le règlement (UE) 2024/1358, JO L, 2024/1358, 22.5.2024.
+[^102]: Nouvelle teneur selon l’annexe 1 ch. 3 de l’AF du 26 sept. 2025 portant approbation et mise en œuvre de l’échange de notes entre la Suisse et l’UE concernant la reprise du règlement (UE) 2024/1356 établissant le filtrage des ressortissants de pays tiers aux frontières extérieures et modifiant les règlements (CE) no 767/2008, (UE) 2017/2226, (UE) 2018/1240 et (UE) 2019/817, en vigueur depuis le 12 juin 2026 (RO 2026 230; FF 2025 1478).
+[^103]: Introduit par le ch. II de la LF du 16 déc. 2022 (Mesures d’assurance de la qualité pour l’identification biométrique), en vigueur depuis le 15 juin 2025 (RO 2025 341; FF 2022 1449).
+[^104]: Introduit par l’annexe 1 ch. 4 de l’AF du 19 mars 2021 portant approbation et mise en œuvre des échanges de notes entre la Suisse et l’UE concernant la reprise des règlements (UE) 2019/817 et (UE) 2019/818 relatifs à l’établissement d’un cadre pour l’interopérabilité des systèmes d’information de l’UE, en vigueur depuis le 15 juin 2025 (RO 2025 347; FF 2020 7721).
+[^105]: Cf. note de bas de page relative à l’art. 16a, al. 1.
+[^106]: Cf. note de bas de page relative à l’art. 16a, al. 1.
+[^107]: RS 142.20
+[^108]: Introduit par l’annexe 1 ch. 4 de l’AF du 19 mars 2021 portant approbation et mise en œuvre des échanges de notes entre la Suisse et l’UE concernant la reprise des règlements (UE) 2019/817 et (UE) 2019/818 relatifs à l’établissement d’un cadre pour l’interopérabilité des systèmes d’information de l’UE, en vigueur depuis le 15 juin 2025 (RO 2025 347; FF 2020 7721).
+[^109]: Cf. note de bas de page relative à l’art. 16a, al. 1.
+[^110]: Cf. note de bas de page relative à l’art. 16a, al. 1.
+[^111]: Introduit par l’annexe 1 ch. 4 de l’AF du 19 mars 2021 portant approbation et mise en œuvre des échanges de notes entre la Suisse et l’UE concernant la reprise des règlements (UE) 2019/817 et (UE) 2019/818 relatifs à l’établissement d’un cadre pour l’interopérabilité des systèmes d’information de l’UE, en vigueur depuis le 15 juin 2025 (RO 2025 347; FF 2020 7721).
+[^112]: RS 142.20
+[^113]: Cf. note de bas de page relative à l’art. 16a, al. 1.
 [^114]: Cf. note de bas de page relative à l’art. 16a, al. 1.
-[^115]: Cf. note de bas de page relative à l’art. 16a, al. 1.
-[^116]: Introduit par l’annexe 1 ch. 4 de l’AF du 19 mars 2021 portant approbation et mise en œuvre des échanges de notes entre la Suisse et l’UE concernant la reprise des règlements (UE) 2019/817 et (UE) 2019/818 relatifs à l’établissement d’un cadre pour l’interopérabilité des systèmes d’information de l’UE, en vigueur depuis le 15 juin 2025 (RO 2025 347; FF 2020 7721).
+[^115]: Introduit par l’annexe 1 ch. 4 de l’AF du 19 mars 2021 portant approbation et mise en œuvre des échanges de notes entre la Suisse et l’UE concernant la reprise des règlements (UE) 2019/817 et (UE) 2019/818 relatifs à l’établissement d’un cadre pour l’interopérabilité des systèmes d’information de l’UE, en vigueur depuis le 15 juin 2025 (RO 2025 347; FF 2020 7721).
+[^116]: Cf. note de bas de page relative à l’art. 16a, al. 1.
 [^117]: Cf. note de bas de page relative à l’art. 16a, al. 1.
-[^118]: Cf. note de bas de page relative à l’art. 16a, al. 1.
-[^119]: Introduit par l’annexe 1 ch. 4 de l’AF du 19 mars 2021 portant approbation et mise en œuvre des échanges de notes entre la Suisse et l’UE concernant la reprise des règlements (UE) 2019/817 et (UE) 2019/818 relatifs à l’établissement d’un cadre pour l’interopérabilité des systèmes d’information de l’UE, en vigueur depuis le 15 juin 2025 (RO 2025 347; FF 2020 7721).
-[^120]: Nouvelle teneur selon l’annexe 1 ch. 11 de la L du 18 déc. 2020 sur la sécurité de l’information, en vigueur depuis le 1er janv. 2024 (RO 2022 232; 2023 650; FF 2017 2765).
-[^121]: RS 351.1
+[^118]: Introduit par l’annexe 1 ch. 4 de l’AF du 19 mars 2021 portant approbation et mise en œuvre des échanges de notes entre la Suisse et l’UE concernant la reprise des règlements (UE) 2019/817 et (UE) 2019/818 relatifs à l’établissement d’un cadre pour l’interopérabilité des systèmes d’information de l’UE, en vigueur depuis le 15 juin 2025 (RO 2025 347; FF 2020 7721).
+[^119]: Cf. note de bas de page relative à l’art. 16a, al. 1.
+[^120]: Cf. note de bas de page relative à l’art. 16a, al. 1.
+[^121]: Introduit par l’annexe 1 ch. 4 de l’AF du 19 mars 2021 portant approbation et mise en œuvre des échanges de notes entre la Suisse et l’UE concernant la reprise des règlements (UE) 2019/817 et (UE) 2019/818 relatifs à l’établissement d’un cadre pour l’interopérabilité des systèmes d’information de l’UE, en vigueur depuis le 15 juin 2025 (RO 2025 347; FF 2020 7721).
 [^122]: Nouvelle teneur selon l’annexe 1 ch. 11 de la L du 18 déc. 2020 sur la sécurité de l’information, en vigueur depuis le 1er janv. 2024 (RO 2022 232; 2023 650; FF 2017 2765).
-[^123]: RS 128
-[^124]: RS 120
-[^125]: Introduite par l’annexe ch. 3 de la LF du 25 sept. 2020 sur les précurseurs de substances explosibles, en vigueur depuis le 1er janv. 2023 (RO 2022 352; FF 2020 153).
-[^126]: RS 941.42
-[^127]: Anciennement let. m. Introduite par le ch. I 9 de la LF du 25 sept. 2020 sur les mesures policières de lutte contre le terrorisme, en vigueur depuis le 1er juin 2022 (RO 2021 565; 2022 300; FF 2019 4541).
-[^128]: RS 142.20
-[^129]: RS 142.31
-[^130]: Introduite par l’annexe ch. 4 de l’AF du 16 déc. 2022 portant approbation et mise en œuvre des échanges de notes entre la Suisse et l’UE concernant la reprise des règlements (UE) 2021/1150 et (UE) 2021/1152 en ce qui concerne l’établissement des conditions d’accès aux autres systèmes d’information de l’UE aux fins du système européen d’information et d’autorisation concernant les voyages (ETIAS), en vigueur depuis le 15 juin 2025 (RO 2025 349; FF 2022 1449).
-[^131]: Introduit par le ch. I 9 de la LF du 25 sept. 2020 sur les mesures policières de lutte contre le terrorisme, en vigueur depuis le 1er juin 2022 (RO 2021 565; 2022 300; FF 2019 4541).
-[^132]: RS 311.0
-[^133]: RS 0.351.933.6
-[^134]: RS 351.93
-[^135]: RS 351.1
-[^136]: Introduit par le ch. I 9 de la LF du 25 sept. 2020 sur les mesures policières de lutte contre le terrorisme, en vigueur depuis le 1er juin 2022 (RO 2021 565; 2022 300; FF 2019 4541).
-[^137]: RS 312.0
-[^138]: La dénomination de l’unité administrative a été adaptée en application de l’art. 20, al. 2, de l’O du 7 oct. 2015 sur les publications officielles (RS 170.512.1). Il a été tenu compte de cette mod. dans tout le texte.
-[^139]: RS 120
-[^140]: Nouvelle teneur selon le ch. I 9 de la LF du 25 sept. 2020 sur les mesures policières de lutte contre le terrorisme, en vigueur depuis le 1er juin 2022 (RO 2021 565; 2022 300; FF 2019 4541).
-[^141]: Nouvelle teneur selon l’annexe 1 ch. II 30 de la LF du 25 sept. 2020 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 491; FF 2017 6565).
-[^142]: Nouvelle teneur selon l’annexe ch. 2 de la LF du 25 sept. 2020 sur les mesures policières de lutte contre le terrorisme, en vigueur depuis le 1er sept. 2023 (RO 2021 565; 2022 491; FF 2019 4541).
-[^143]: RS 120
-[^144]: RS 142.20
-[^145]: RS 351.1
-[^146]: ACF du 15 oct. 2008
-[^147]: Les mod. peuvent être consultées au RO 2008 4989.
-[^148]: Les disp. de coordination peuvent être consultées au RO 2008 4989.
-[^149]: RS 0.362.31
-[^150]: RS 0.362.1
-[^151]: RS 0.362.11
-[^152]: RS 0.362.32
-[^153]: RS 0.362.33
-[^154]: RS 0.362.311
+[^123]: RS 351.1
+[^124]: Nouvelle teneur selon l’annexe 1 ch. 11 de la L du 18 déc. 2020 sur la sécurité de l’information, en vigueur depuis le 1er janv. 2024 (RO 2022 232; 2023 650; FF 2017 2765).
+[^125]: RS 128
+[^126]: RS 120
+[^127]: Introduite par l’annexe ch. 3 de la LF du 25 sept. 2020 sur les précurseurs de substances explosibles, en vigueur depuis le 1er janv. 2023 (RO 2022 352; FF 2020 153).
+[^128]: RS 941.42
+[^129]: Anciennement let. m. Introduite par le ch. I 9 de la LF du 25 sept. 2020 sur les mesures policières de lutte contre le terrorisme, en vigueur depuis le 1er juin 2022 (RO 2021 565; 2022 300; FF 2019 4541).
+[^130]: RS 142.20
+[^131]: RS 142.31
+[^132]: Introduite par l’annexe ch. 4 de l’AF du 16 déc. 2022 portant approbation et mise en œuvre des échanges de notes entre la Suisse et l’UE concernant la reprise des règlements (UE) 2021/1150 et (UE) 2021/1152 en ce qui concerne l’établissement des conditions d’accès aux autres systèmes d’information de l’UE aux fins du système européen d’information et d’autorisation concernant les voyages (ETIAS), en vigueur depuis le 15 juin 2025 (RO 2025 349; FF 2022 1449).
+[^133]: Introduit par le ch. I 9 de la LF du 25 sept. 2020 sur les mesures policières de lutte contre le terrorisme, en vigueur depuis le 1er juin 2022 (RO 2021 565; 2022 300; FF 2019 4541).
+[^134]: RS 311.0
+[^135]: RS 0.351.933.6
+[^136]: RS 351.93
+[^137]: RS 351.1
+[^138]: Introduit par le ch. I 9 de la LF du 25 sept. 2020 sur les mesures policières de lutte contre le terrorisme, en vigueur depuis le 1er juin 2022 (RO 2021 565; 2022 300; FF 2019 4541).
+[^139]: RS 312.0
+[^140]: La dénomination de l’unité administrative a été adaptée en application de l’art. 20, al. 2, de l’O du 7 oct. 2015 sur les publications officielles (RS 170.512.1). Il a été tenu compte de cette mod. dans tout le texte.
+[^141]: RS 120
+[^142]: Nouvelle teneur selon le ch. I 9 de la LF du 25 sept. 2020 sur les mesures policières de lutte contre le terrorisme, en vigueur depuis le 1er juin 2022 (RO 2021 565; 2022 300; FF 2019 4541).
+[^143]: Nouvelle teneur selon l’annexe 1 ch. II 30 de la LF du 25 sept. 2020 sur la protection des données, en vigueur depuis le 1er sept. 2023 (RO 2022 491; FF 2017 6565).
+[^144]: Nouvelle teneur selon l’annexe ch. 2 de la LF du 25 sept. 2020 sur les mesures policières de lutte contre le terrorisme, en vigueur depuis le 1er sept. 2023 (RO 2021 565; 2022 491; FF 2019 4541).
+[^145]: RS 120
+[^146]: RS 142.20
+[^147]: RS 351.1
+[^148]: ACF du 15 oct. 2008
+[^149]: Les mod. peuvent être consultées au RO 2008 4989.
+[^150]: Les disp. de coordination peuvent être consultées au RO 2008 4989.
+[^151]: RS 0.362.31
+[^152]: RS 0.362.1
+[^153]: RS 0.362.11
+[^154]: RS 0.362.32
+[^155]: RS 0.362.33
+[^156]: RS 0.362.311
