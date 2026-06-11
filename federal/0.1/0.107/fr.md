@@ -4,8 +4,8 @@ sr: "0.107"
 eli: "https://fedlex.data.admin.ch/eli/cc/1998/2055_2055_2055"
 title: "Convention du 20 novembre 1989 relative aux droits de l'enfant"
 lang: "fr"
-version: "2026-05-07"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/2055_2055_2055/20260507/fr/xml/fedlex-data-admin-ch-eli-cc-1998-2055_2055_2055-20260507-fr-xml-5.xml"
+version: "2026-06-12"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/2055_2055_2055/20260612/fr/xml/fedlex-data-admin-ch-eli-cc-1998-2055_2055_2055-20260612-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -25,7 +25,7 @@ Instrument de ratification déposé par la Suisse le 24 février 1997
 
 Entrée en vigueur pour la Suisse le 26 mars 1997
 
-(État le 7 mai 2026)
+(État le 12 juin 2026)
 
 *Préambule*
 

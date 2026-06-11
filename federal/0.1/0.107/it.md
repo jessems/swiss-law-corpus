@@ -4,8 +4,8 @@ sr: "0.107"
 eli: "https://fedlex.data.admin.ch/eli/cc/1998/2055_2055_2055"
 title: "Convenzione del 20 novembre 1989 sui diritti del fanciullo"
 lang: "it"
-version: "2026-05-07"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/2055_2055_2055/20260507/it/xml/fedlex-data-admin-ch-eli-cc-1998-2055_2055_2055-20260507-it-xml-5.xml"
+version: "2026-06-12"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1998/2055_2055_2055/20260612/it/xml/fedlex-data-admin-ch-eli-cc-1998-2055_2055_2055-20260612-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Convenzione<br>sui diritti del fanciullo
 
 Conclusa a Nuova York il 20 novembre 1989<br>Approvata dall’Assemblea federale il 13 dicembre 1996[^1]<br>Ratificata dalla Svizzera con strumento depositato il 24 febbraio 1997<br>Entrata in vigore per la Svizzera il 26 marzo 1997
 
-(Stato 7 maggio 2026)
+(Stato 12 giugno 2026)
 
 *Preambolo*
 
