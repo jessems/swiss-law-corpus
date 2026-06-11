@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/758"
 title: "Federal Act of 16 December 2005 on Foreign Nationals (FNA)"
 short: "FNA"
 lang: "en"
-version: "2026-02-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/758/20260201/en/xml/fedlex-data-admin-ch-eli-cc-2007-758-20260201-en-xml-3.xml"
+version: "2026-06-12"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/758/20260612/en/xml/fedlex-data-admin-ch-eli-cc-2007-758-20260612-en-xml-1.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Federal Act <br>on Foreign Nationals and Integration
 
 (Foreign Nationals and Integration Act, FNIA)<sup>[^1]</sup>
 
-of 16 December 2005 (Last amended on 1 February 2026)
+of 16 December 2005 (Last amended on 12 June 2026)
 
 The Federal Assembly of the Swiss Confederation,
 
@@ -96,38 +96,133 @@ Foreign nationals who wish to enter Switzerland:
 
 ###### Art. 7[^22] Crossing the border and border controls
 
-<sup>1</sup> Entry and exit are governed by the Schengen Association Agreements.
+<sup>1</sup> Entry and exit are governed by the Schengen Association Agreements. Border controls at Switzerland’s Schengen external and internal borders shall be carried out in accordance with the Schengen Borders Code[^23].[^24]
 
-<sup>1bis</sup> The Confederation shall work with the European Union agency responsible for the surveillance of the Schengen external borders. This cooperation shall in particular involve the development of planning instruments for the agency based on Regulation (EU) 2019/1896[^23].[^24]
+<sup>1bis</sup> The Confederation shall work with the European Union agency responsible for the surveillance of the Schengen external borders. This cooperation shall in particular involve the development of planning instruments for the agency based on Regulation (EU) 2019/1896[^25].[^26]
 
-<sup>2</sup> The Federal Council regulates possible checks on persons at the border in accordance with these Agreements. If entry is refused, the authority responsible for the border control shall issue a return decision in accordance with Article 64.[^25]
+<sup>2</sup> The Federal Council shall specify the procedures for border controls under paragraph 1. In consultation with the cantons and neighbouring states, it shall designate the cross-border regions under Article 42*b* of the Schengen Borders Code.[^27]
 
-<sup>3</sup> If checks at the Swiss border are temporarily reintroduced in accordance with the Schengen Borders Code[^26] and entry is refused, the authority responsible for the border controls shall issue a reasoned and appealable return decision on a form in accordance with Annex V Part B of the Schengen Borders Code.[^27] The refusal of entry may be enforced immediately. An appeal has no suspensive effect.[^28]
+<sup>3</sup> SEM shall determine Switzerland’s Schengen external borders in consultation with the Federal Office for Customs and Border Security (FOCBS), the federal and cantonal authorities responsible for border controls and the Federal Office of Civil Aviation.[^28]
 
-###### Art. 8[^29]
+###### Art. 8[^29] Temporary reintroduction of border controls at Switzerland’s Schengen internal borders
 
-###### Art. 9 Authorities responsible for border controls
+<sup>1</sup> The Federal Council shall be responsible for ordering and prolonging the temporary reintroduction of border controls at Switzerland’s Schengen internal borders.
 
-<sup>1</sup> The cantons carry out checks on persons on their sovereign territory.
+<sup>2</sup> In the event of unforeseeable circumstances, the Federal Department of Justice and Police (FDJP) shall be responsible for ordering and prolonging the measures immediately required for the temporary reintroduction of border controls at Switzerland’s Schengen internal borders. It shall inform the Federal Council thereof without delay.
 
-<sup>2</sup> The Federal Council regulates the federal checks on persons carried out in the border zone in consultation with the border cantons.
+<sup>3</sup>
 
-###### Art. 9a[^30] Monitoring of arrivals at the airport
+The Federal Council may also order or prolong the temporary reintroduction of border controls at Switzerland’s Schengen internal borders if the Council of the European Union:
+
+- a. has authorised it to do so in accordance with Article 28 of the Schengen Borders Code[^30] on the grounds of a large-scale public health emergency affecting several Schengen States;
+- b. has issued a recommendation to that effect in accordance with Article 29 of the Schengen Borders Code on the grounds of exceptional circumstances as a result of persistent serious deficiencies relating to controls at the Schengen external borders.
+
+<sup>4</sup> The FOCBS shall carry out the controls under paragraphs 1–3 in consultation with the border cantons.
+
+<sup>5</sup> The Federal Council shall regulate the procedure for ordering, prolonging and lifting the temporary reintroduction of border controls at Switzerland’s Schengen internal borders.
+
+###### Art. 9[^31] Authorities responsible for border controls at Switzerland’s Schengen external borders
+
+The cantons shall carry out border controls at Schengen external borders on their sovereign territory.
+
+###### Art. 9a[^32] Monitoring of arrivals at the airport
 
 <sup>1</sup>
 
-The arrival of flight passengers may be monitored using technical identification procedures. The authorities responsible for border controls (Art. 7 and 9) shall use the collected data:[^31]
+The arrival of flight passengers may be monitored using technical identification procedures. The authorities responsible for border controls shall use the collected data:[^33]
 
 - a. to determine the air carrier involved and the place of departure of foreign nationals who do not fulfil the entry requirements;
 - b. to check all incoming persons against the data stored in the search systems.
 
-<sup>2</sup> The competent authorities shall notify the FIS if they discover a specific threat to internal or the external security during this monitoring. They may forward the corresponding data with the report.[^32]
+<sup>2</sup> The authorities responsible for border controls shall notify the Federal Intelligence Service (FIS) if they discover a specific threat to internal or external security during this monitoring.[^34] They may forward the corresponding data with the report.[^35]
 
 <sup>3</sup> The collected data must be erased within 30 days. If it is required for pending criminal, asylum proceedings or proceedings under the law on foreign nationals, the Federal Council may provide for specific data to be stored for a longer period.
 
 <sup>4</sup> The Confederation may pay the cantons where the international airports are located contributions to the costs of supervision in accordance with paragraph 1.
 
-<sup>5</sup> The Federal Council shall regulate the specifications that a facial recognition system must satisfy, as well as the details of the monitoring procedure and the passing on of information to the FIS.[^33]
+<sup>5</sup> The Federal Council shall regulate the specifications that a facial recognition system must satisfy, as well as the details of the monitoring procedure and the passing on of information to the FIS.[^36]
+
+###### Art. 9b[^37] Screening at Schengen external borders
+
+<sup>1</sup> Foreign nationals who cross the Schengen external border illegally outside a designated border crossing point and are apprehended in the process must be screened by the competent cantonal authorities without delay and no later than seven days after their apprehension. Where border control has been transferred to the federal government, the Border Guard shall be responsible for the screening.
+
+<sup>2</sup>
+
+The procedure for carrying out the screening is governed by Regulation (EU) 2024/1356[^38]. It shall comprise the following elements:
+
+- a. a preliminary health check;
+- b. a preliminary vulnerability check;
+- c. identification or verification of identity;
+- d. the registration of biometric data in Eurodac, to the extent that it has not yet occurred;
+- e. a security check;
+- f. the filling out of a screening form;
+- g. referral to the appropriate procedure.
+
+<sup>3</sup> Foreign nationals must remain available to the competent authorities for the duration of the screening. They must also provide their name, date of birth, gender and nationality and, where applicable, produce any documents and information that can substantiate these details. In addition, they must allow their biometric data to be collected.
+
+<sup>4</sup> The cantonal authorities responsible for the screening shall, without delay, appoint a representative for unaccompanied minor foreign nationals to safeguard their interests during the screening procedure. If border control has been transferred to the Border Guard, the latter shall inform the competent cantonal authorities as quickly as possible.
+
+<sup>5</sup> Foreign nationals shall be exempt from screening at the Schengen external border if, based on Article 22 paragraph 1 of Regulation (EU) 2024/1358[^39], Switzerland is not obliged to collect their biometric data for reasons other than their age.
+
+<sup>6</sup> In the case of persons referred to in paragraph 1 to whom, due to the condition of their fingertips, the procedure under Article 23 paragraph 4 of Regulation (EU) 2024/1358 applies, the screening shall be carried out following that procedure. If these persons are detained at the Schengen external border for longer than 72 hours, the time limit for the screening referred to in paragraph 1 shall be reduced to four days.
+
+<sup>7</sup> If foreign nationals apply for asylum before the screening procedure begins, they shall be subject to the airport procedure under Article 21*a* of the Asylum Act of 26 June 1998[^40] (AsylA).
+
+<sup>8</sup> If foreign nationals apply for asylum during the screening procedure, the procedure shall be completed. The foreign nationals shall be referred to a federal asylum centre once the screening procedure has been completed. If there are concrete indications that they intend to evade official orders or measures, they shall be escorted to a federal asylum centre.
+
+###### Art. 9c[^41] Screening within the territory
+
+<sup>1</sup>
+
+Foreign nationals must be screened by the competent cantonal authority without delay, and no later than three days after they are apprehended, if they:
+
+- a. have crossed the external border of a Schengen State in an unauthorised manner; and
+- b. are staying illegally within Swiss territory and are apprehended.
+
+<sup>2</sup>
+
+The procedure for carrying out the screening is governed by Regulation (EU) 2024/1356[^42]. It shall comprise the following elements:
+
+- a. a preliminary health check;
+- b. a preliminary vulnerability check;
+- c. identification or verification of identity;
+- d. the registration of biometric data in Eurodac, to the extent that it has not yet occurred;
+- e. a security check;
+- f. the filling out of a screening form;
+- g. referral to the appropriate procedure.
+
+<sup>3</sup> Foreign nationals must remain available to the competent authorities for the duration of the screening. They must also provide their name, date of birth, gender and nationality and, where applicable, produce any documents and information that can substantiate these details. In addition, they must allow their biometric data to be collected.
+
+<sup>4</sup> The cantonal authorities responsible for the screening shall, without delay, appoint a representative for unaccompanied minor foreign nationals to safeguard their interests during the screening procedure.
+
+<sup>5</sup> Screening may be waived if foreign nationals have already been screened in accordance with Regulation (EU) 2024/1356, or if they meet the requirements under paragraph 1 and are readmitted by another Schengen State immediately after their apprehension on the basis of bilateral agreements under Article 64*c* paragraph 1 letter a.
+
+<sup>6</sup> If foreign nationals apply for asylum before the screening procedure begins, they shall be referred to a federal asylum centre. If there are concrete indications that they intend to evade official orders or measures, they shall be escorted to a federal asylum centre. The screening procedure shall subsequently be governed by Article 26 paragraph 1<sup>bis</sup> AsylA[^43].
+
+<sup>7</sup> If foreign nationals apply for asylum during the screening procedure, the procedure shall be completed. The foreign nationals shall be referred to a federal asylum centre once the screening procedure has been completed. If there are concrete indications that they intend to evade official orders or measures, they shall be escorted to a federal asylum centre.
+
+###### Art. 9d[^44] Independent monitoring mechanism in relation to the screening
+
+<sup>1</sup>
+
+The authorities responsible for the independent monitoring mechanism shall perform the tasks assigned to them in accordance with Article 10 paragraph 2 of Regulation (EU) 2024/1356[^45]. These tasks shall include in particular:
+
+- a. monitoring compliance with international law, particularly with regard to ensuring access to the asylum procedure, complying with the non-refoulement principle and safeguarding children’s best interests;
+- b. monitoring the application of temporary detention under Article 73 within the screening procedure;
+- c. investigating alleged breaches of fundamental rights within the screening procedure;
+- d. issuing recommendations to the competent authorities.
+
+<sup>2</sup>
+
+To the extent necessary for the fulfilment of their tasks, the authorities responsible for the independent monitoring mechanism shall be entitled to:
+
+- a. access all relevant premises, including cantonal accommodation centres, detention centres and federal asylum centres;
+- b. access all documents and files;
+- c. conduct interviews with individuals;
+- d. carry out on-site inspections, random inspections and unannounced inspections;
+- e. access classified information, provided that the persons involved have undergone a security check.
+
+<sup>3</sup> The Federal Council may entrust third parties with the tasks under paragraph 1 within the context of the independent monitoring mechanism.
 
 # Chapter 4 Permit and Notification Requirements
 
@@ -197,8 +292,8 @@ Foreign nationals may be admitted to work on a self-employed basis if:
 
 - a. this is in the interests of the economy as a whole;
 - b. the necessary financial and operational requirements are fulfilled;
-- c.[^34] they have an adequate and independent source of income; and
-- d.[^35] the requirements of Articles 20 and 23–25 are met.
+- c.[^46] they have an adequate and independent source of income; and
+- d.[^47] the requirements of Articles 20 and 23–25 are met.
 
 ###### Art. 20 Limitation measures
 
@@ -219,12 +314,12 @@ Domestic employees include:
 - a. Swiss nationals;
 - b. persons with a settlement permit;
 - c. persons with a residence permit authorising them to work;
-- d.[^36] temporarily admitted persons;
-- e.[^37] persons who have been granted temporary protection and have a permit entitling them to take up employment.
+- d.[^48] temporarily admitted persons;
+- e.[^49] persons who have been granted temporary protection and have a permit entitling them to take up employment.
 
-<sup>3</sup> Foreign nationals with a Swiss university degree may be admitted in derogation from paragraph 1 if their work is of high academic or economic interest. They shall be admitted for a period of six months following completion of their education or training in Switzerland in order to find suitable work.[^38] [^39]
+<sup>3</sup> Foreign nationals with a Swiss university degree may be admitted in derogation from paragraph 1 if their work is of high academic or economic interest. They shall be admitted for a period of six months following completion of their education or training in Switzerland in order to find suitable work.[^50] [^51]
 
-###### Art. 21a[^40] Measures for persons seeking employment
+###### Art. 21a[^52] Measures for persons seeking employment
 
 <sup>1</sup> The Federal Council shall introduce measures to make full use of the Swiss employment market potential. It shall consult the cantons and social partners beforehand.
 
@@ -242,7 +337,7 @@ Domestic employees include:
 
 <sup>8</sup> If the measures under paragraphs 1–5 do not achieve the desired effect or should new problems arise, the Federal Council, having consulted the cantons and social partners, shall submit proposals for additional measures to the Federal Assembly. In the event of serious problems, in particular problems caused by cross-border commuters, a canton may request the Federal Council to introduce further measures.
 
-###### Art. 22[^41] Salary and employment conditions and compensation for expenses incurred by posted employees
+###### Art. 22[^53] Salary and employment conditions and compensation for expenses incurred by posted employees
 
 <sup>1</sup>
 
@@ -292,7 +387,7 @@ Foreign nationals may only be admitted as cross-border commuters in order to wor
 
 <sup>2</sup> The requirements of Articles 20, 22 and 23 apply *mutatis mutandis*.
 
-###### Art. 26a[^42] Admission of caregivers and teachers
+###### Art. 26a[^54] Admission of caregivers and teachers
 
 <sup>1</sup>
 
@@ -309,16 +404,16 @@ Foreign nationals may be admitted as religious caregivers or teachers or as teac
 
 <sup>1</sup>
 
-Foreign nationals may be admitted for education or training purposes if:[^43]
+Foreign nationals may be admitted for education or training purposes if:[^55]
 
 - a. the management of the educational establishment confirms that the person concerned is eligible for education or training;
 - b. suitable accommodation is available;
 - c. the required financial means are available; and
-- d.[^44] they fulfil the personal and educational requirements for the planned education or training course.
+- d.[^56] they fulfil the personal and educational requirements for the planned education or training course.
 
 <sup>2</sup> In the case of minors, their supervision must be guaranteed.
 
-<sup>3</sup> A continued stay in Switzerland following completion or discontinuation of the education or training course is governed by the general admission requirements contained in this Act.[^45]
+<sup>3</sup> A continued stay in Switzerland following completion or discontinuation of the education or training course is governed by the general admission requirements contained in this Act.[^57]
 
 ###### Art. 28 Retired persons
 
@@ -332,7 +427,7 @@ Foreign nationals who are no longer gainfully employed may be admitted if:
 
 Foreign nationals may be admitted for medical treatment. Financing and return must guaranteed.
 
-###### Art. 29a[^46] Persons seeking employment
+###### Art. 29a[^58] Persons seeking employment
 
 Foreign nationals residing in Switzerland solely in order to seek employment, and their family members, are not entitled to social assistance.
 
@@ -348,14 +443,14 @@ Derogations from the admission requirements (Art. 18–29) are permitted in orde
 - b. take account of serious cases of personal hardship or important public interests;
 - c. regulate the period of stay of foster children;
 - d. protect persons from exploitation who are particularly at risk in view of their work;
-- e.[^47] regulate the period of stay of victims and witnesses of trafficking in human beings and of persons who are cooperating with the prosecution authorities as part of a witness protection programme organised by Swiss or foreign authorities or by an international criminal court;
+- e.[^59] regulate the period of stay of victims and witnesses of trafficking in human beings and of persons who are cooperating with the prosecution authorities as part of a witness protection programme organised by Swiss or foreign authorities or by an international criminal court;
 - f. permit periods of stay as part of relief and development projects in the interests of economic and technical cooperation;
-- g.[^48] facilitate international economic, scientific and cultural exchange as well as basic and continuing professional education and training;
+- g.[^60] facilitate international economic, scientific and cultural exchange as well as basic and continuing professional education and training;
 - h. simplify the transfer of senior management staff and essential specialists within internationally active companies;
-- i.[^49] ...
+- i.[^61] ...
 - j. permit au-pair workers recruited through a recognised organisation, to stay in Switzerland period of stay for education and training;
 - k. facilitate the re-admission of foreign nationals who held a residence or settlement permit;
-- l. regulate the employment and the participation in employment programmes of asylum seekers (Art. 43 of the Asylum Act of 26 June 1998[^50], AsylA), temporarily admitted persons (Art. 85) and persons in need of protection (Art. 75 AsylA).
+- l.[^62] regulate the employment and participation in employment programmes of asylum seekers (Art. 43 AsylA[^63]), temporarily admitted persons (Art. 85) and persons in need of protection (Art. 75 AsylA).
 
 <sup>2</sup> The Federal Council shall establish the general conditions and regulate the procedure.
 
@@ -367,9 +462,9 @@ Derogations from the admission requirements (Art. 18–29) are permitted in orde
 
 <sup>2</sup> If the stateless person satisfies the criteria in Article 83 paragraph 7, the provisions on temporarily admitted persons of Article 83 paragraph 8 apply.
 
-<sup>3</sup> Stateless persons in accordance with paragraphs 1 and 2 and stateless persons who are subject to a legally enforceable order for expulsion from Switzerland under Articles 66*a* or 66*a*<sup>bis</sup> SCC[^51] or Article 49*a* or 49*a*<sup>bis</sup> MCC[^52], or a legally enforceable expulsion order under Article 68 of this Act may work anywhere in Switzerland.[^53] Article 61 AsylA[^54] applies by analogy.[^55]
+<sup>3</sup> Stateless persons in accordance with paragraphs 1 and 2 and stateless persons who are subject to a legally enforceable order for expulsion from Switzerland under Articles 66*a* or 66*a*<sup>bis</sup> SCC[^64] or Article 49*a* or 49*a*<sup>bis</sup> MCC[^65], or a legally enforceable expulsion order under Article 68 of this Act may work anywhere in Switzerland.[^66] Article 61 AsylA[^67] applies by analogy.[^68]
 
-# Chapter 6 Regulation of the Period of stay
+# Chapter 6 Regulation of the Period of Stay
 
 ###### Art. 32 Short stay permit
 
@@ -387,11 +482,11 @@ Derogations from the admission requirements (Art. 18–29) are permitted in orde
 
 <sup>2</sup> It is granted for a specific purpose of stay and may be made subject to additional conditions.
 
-<sup>3</sup> It is subject to a time limit and may be extended, provided there are no grounds for revocation in terms of Article 62 paragraph 1[^56].
+<sup>3</sup> It is subject to a time limit and may be extended, provided there are no grounds for revocation in terms of Article 62 paragraph 1[^69].
 
-<sup>4</sup> When the residence permit is granted or extended, the integration of the person concerned shall be taken into account to determine the period of validity.[^57]
+<sup>4</sup> When the residence permit is granted or extended, the integration of the person concerned shall be taken into account to determine the period of validity.[^70]
 
-<sup>5</sup> The granting and extension of the residence permit may be linked to the conclusion of an integration agreement if there is a special need for integration in accordance with the criteria set out in Article 58*a*.[^58]
+<sup>5</sup> The granting and extension of the residence permit may be linked to the conclusion of an integration agreement if there is a special need for integration in accordance with the criteria set out in Article 58*a*.[^71]
 
 ###### Art. 34 Settlement permit
 
@@ -402,16 +497,16 @@ Derogations from the admission requirements (Art. 18–29) are permitted in orde
 Foreign nationals may be granted a settlement permit if:
 
 - a. they have resided in Switzerland for a minimum of ten years in total on the basis of a short stay or residence permit and have held a residence permit without interruption for the last five years;
-- b.[^59] there are no grounds for revocation in terms of Article 62 or 63 paragraph 2; and
-- c.[^60] they are integrated.
+- b.[^72] there are no grounds for revocation in terms of Article 62 or 63 paragraph 2; and
+- c.[^73] they are integrated.
 
 <sup>3</sup> The settlement permit may be granted after a shorter qualifying period if there is good cause.
 
-<sup>4</sup> Foreign nationals may be granted a settlement permit if they have resided in Switzerland for the past five years without interruption while holding a residence permit, if they meet the requirements of paragraph 2 letters b and c, and if they are able to communicate well in the national language spoken at their place of residence.[^61]
+<sup>4</sup> Foreign nationals may be granted a settlement permit if they have resided in Switzerland for the past five years without interruption while holding a residence permit, if they meet the requirements of paragraph 2 letters b and c, and if they are able to communicate well in the national language spoken at their place of residence.[^74]
 
-<sup>5</sup> Temporary periods of stay, in particular for education or training (Art. 27), do not count towards the uninterrupted period of stay in the last five years in accordance with paragraphs 2 letter a and 4. Periods of stay for education or training (Art. 27) are included if the person concerned, after their completion, held a settlement permit for an uninterrupted period of two years.[^62]
+<sup>5</sup> Temporary periods of stay, in particular for education or training (Art. 27), do not count towards the uninterrupted period of stay in the last five years in accordance with paragraphs 2 letter a and 4. Periods of stay for education or training (Art. 27) are included if the person concerned, after their completion, held a settlement permit for an uninterrupted period of two years.[^75]
 
-<sup>6</sup> If the settlement permit has been revoked in accordance with Article 63 paragraph 2 and replaced by a residence permit, the settlement permit may be granted again at the earliest five years after integration has been successful.[^63]
+<sup>6</sup> If the settlement permit has been revoked in accordance with Article 63 paragraph 2 and replaced by a residence permit, the settlement permit may be granted again at the earliest five years after integration has been successful.[^76]
 
 ###### Art. 35 Cross-border commuter permit
 
@@ -471,19 +566,19 @@ Persons with a short stay, residence or settlement permit are free to choose the
 
 <sup>3</sup> Identity cards for persons with a settlement permit are issued for five years for control purposes.
 
-<sup>4</sup> The identity card may carry a data chip. This contains the portrait photograph and fingerprints of the holder and the data contained in the machine-readable zone.[^64]
+<sup>4</sup> The identity card may carry a data chip. This contains the portrait photograph and fingerprints of the holder and the data contained in the machine-readable zone.[^77]
 
-<sup>5</sup> The Federal Council specifies which persons are issued with an identity card with a data chip and which data must be stored on the chip.[^65]
+<sup>5</sup> The Federal Council specifies which persons are issued with an identity card with a data chip and which data must be stored on the chip.[^78]
 
-<sup>6</sup> SEM specifies the form and the content of identity cards. It may delegate the production of identity cards wholly or partly to third parties.[^66]
+<sup>6</sup> SEM specifies the form and the content of identity cards. It may delegate the production of identity cards wholly or partly to third parties.[^79]
 
-###### Art. 41a[^67] Security and reading of the data chip
+###### Art. 41a[^80] Security and reading of the data chip
 
 <sup>1</sup> The data chip must be protected against counterfeiting and its unauthorised reading. The Federal Council shall determine the technical requirements.
 
 <sup>2</sup> The Federal Council is authorised to enter into agreements with the states bound by any of the Schengen Association Agreements and with other states on the reading of the fingerprints stored on the data chip, provided the states concerned guarantee a level of data protection equivalent to that in Switzerland.
 
-###### Art. 41b[^68] Office issuing biometric identity cards
+###### Art. 41b[^81] Office issuing biometric identity cards
 
 <sup>1</sup>
 
@@ -494,7 +589,7 @@ The office entrusted with issuing biometric identity cards and the general contr
 - c. they guarantee compliance with the data protection requirements; and
 - d. they have sufficient financial resources.
 
-<sup>2</sup> Beneficial owners, shareholders and members of the board or an equivalent management body, executive managers and other persons who have or could have a significant influence on the undertaking or production of foreign national identity cards must be of good reputation. Security screening in accordance with Article 6 of the Ordinance of 19 December 2001[^69] on Personnel Security Screening may be carried out.
+<sup>2</sup> Beneficial owners, shareholders and members of the board or an equivalent management body, executive managers and other persons who have or could have a significant influence on the undertaking or production of foreign national identity cards must be of good reputation. Security screening in accordance with Article 6 of the Ordinance of 19 December 2001[^82] on Personnel Security Screening may be carried out.
 
 <sup>3</sup> SEM may at any time request the documents necessary to verify compliance with the requirements listed in paragraphs 1 and 2. If the issuing office is part of a corporate group, the requirements apply to the entire group.
 
@@ -515,11 +610,11 @@ Foreign family members of Swiss nationals are entitled are entitled to be grante
 - a. the spouse and the relatives in the descending line who are under 21 or who are dependants;
 - b. the relatives of either spouse in the ascending line who are dependants.
 
-<sup>3</sup> After a law-abiding and uninterrupted period of stay of five years, a foreign spouse is entitled to be granted a settlement permit if the integration criteria set out in Article 58*a* are met.[^70]
+<sup>3</sup> After a law-abiding and uninterrupted period of stay of five years, a foreign spouse is entitled to be granted a settlement permit if the integration criteria set out in Article 58*a* are met.[^83]
 
 <sup>4</sup> Children under twelve are entitled to be granted a settlement permit.
 
-###### Art. 43[^71] Spouses and children of persons with a settlement permit
+###### Art. 43[^84] Spouses and children of persons with a settlement permit
 
 <sup>1</sup>
 
@@ -529,7 +624,7 @@ The foreign spouse and unmarried children under 18 of a person with a settlement
 - b. suitable accommodation is available;
 - c. they do not depend on social assistance;
 - d. they are able to communicate in the national language spoken at their place of residence; and
-- e. the family member they are joining is not claiming supplementary benefits under the Federal Act of 6 October 2006[^72] on Benefits supplementary to the Old Age, Survivors’ and Invalidity Insurance (SBA) or would not be entitled to claim such benefits due to family reunification.
+- e. the family member they are joining is not claiming supplementary benefits under the Federal Act of 6 October 2006[^85] on Benefits supplementary to the Old Age, Survivors’ and Invalidity Insurance (SBA) or would not be entitled to claim such benefits due to family reunification.
 
 <sup>2</sup> In order to obtain a residence permit, it is sufficient to register for a language support programme as an alternative to meeting the requirement set out in paragraph 1 letter d.
 
@@ -541,7 +636,7 @@ The foreign spouse and unmarried children under 18 of a person with a settlement
 
 <sup>6</sup> Children under twelve are entitled to be granted a settlement permit.
 
-###### Art. 44[^73] Spouses and children of persons with a residence permit
+###### Art. 44[^86] Spouses and children of persons with a residence permit
 
 <sup>1</sup>
 
@@ -551,7 +646,7 @@ The foreign spouse and unmarried children under 18 of a person with a residence 
 - b. suitable housing is available;
 - c. they do not depend on social assistance;
 - d. they are able to communicate in the national language spoken at their place of residence; and
-- e. the family member they are joining is not claiming supplementary benefits according to the SBA[^74] or would not be entitled to claim such benefits due to family reunification.
+- e. the family member they are joining is not claiming supplementary benefits according to the SBA[^87] or would not be entitled to claim such benefits due to family reunification.
 
 <sup>2</sup> In order to obtain a residence permit, it is sufficient to register for a language support programme as an alternative to meeting the requirement set out in paragraph 1 letter d.
 
@@ -566,11 +661,11 @@ The foreign spouses and unmarried children under 18 of a person with a short sta
 - a. they live with the permit holder;
 - b. suitable housing is available;
 - c. they do not depend on social assistance; and
-- d.[^75] the family member they are joining is not claiming supplementary benefits according to the SBA[^76] or would not be entitled to claim such benefits due to family reunification.
+- d.[^88] the family member they are joining is not claiming supplementary benefits according to the SBA[^89] or would not be entitled to claim such benefits due to family reunification.
 
-###### Art. 45a[^77] Annulment of marriage
+###### Art. 45a[^90] Annulment of marriage
 
-If, on assessing the reunification of spouses in accordance with Articles 42–45, the competent authorities have reason to believe that there are grounds under Article 105 numbers 5 or 105*a* of the Civil Code (CC)[^78] for the marriage to be annulled, they shall report this to the competent authority under Article 106 CC.[^79] The request for the reunification of spouses is suspended until this authority makes its decision. If the authority raises an action for annulment, the request is suspended until a legally binding judgment has been issued.
+If, on assessing the reunification of spouses in accordance with Articles 42–45, the competent authorities have reason to believe that there are grounds under Article 105 numbers 5 or 105*a* of the Civil Code (CC)[^91] for the marriage to be annulled, they shall report this to the competent authority under Article 106 CC.[^92] The request for the reunification of spouses is suspended until this authority makes its decision. If the authority raises an action for annulment, the request is suspended until a legally binding judgment has been issued.
 
 ###### Art. 46 Employment of spouses and children
 
@@ -607,7 +702,7 @@ Foster children are entitled to receive a residence permit and to have their res
 
 The requirement of cohabitation in terms of Articles 42–44 does not apply if good cause is shown for living separately and the family household continues to exist.
 
-###### Art. 49a[^80] Exception to the requirement of proof of language proficiency
+###### Art. 49a[^93] Exception to the requirement of proof of language proficiency
 
 <sup>1</sup> The requirement of Articles 43 paragraph 1 letter d and 44 paragraph 1 letter d may be waived where there is good cause.
 
@@ -617,9 +712,9 @@ The requirement of cohabitation in terms of Articles 42–44 does not apply if g
 
 <sup>1</sup>
 
-After the dissolution of the marriage or of the family household, the spouses and the children have the right to be granted and have extended a residence permit under Articles 42, 43 or 44, a short stay permit under Article 45 in conjunction with Article 32 paragraph 3 or to be granted temporary admission under Article 85*c* paragraph 1, provided:[^81]
+After the dissolution of the marriage or of the family household, the spouses and the children have the right to be granted and have extended a residence permit under Articles 42, 43 or 44, a short stay permit under Article 45 in conjunction with Article 32 paragraph 3 or to be granted temporary admission under Article 85*c* paragraph 1, provided:[^94]
 
-- a.[^82] the marriage lasted at least three years and the integration criteria set out in Article 58*a* are met; or
+- a.[^95] the marriage lasted at least three years and the integration criteria set out in Article 58*a* are met; or
 - b. important personal reasons make an extended residency in Switzerland necessary.
 
 <sup>2</sup>
@@ -628,18 +723,18 @@ There are important personal reasons in terms of paragraph 1 letter b in particu
 
 - a.
   the spouse or a child has been the victim of domestic violence, with regard to which the competent authorities shall take the following in particular into account:
-  - 1. recognition as a victim in terms as Article 1 paragraph 1 of the Victim Support Act of 23 March 2007[^83] by the competent authorities,
+  - 1. recognition as a victim in terms as Article 1 paragraph 1 of the Victim Support Act of 23 March 2007[^96] by the competent authorities,
   - 2. confirmation of the need for support or protection from an agency specialising in domestic violence, generally publicly funded,
   - 3. measures taken by the police or the courts to protect the victim,
   - 4. medical or other specialist reports,
   - 5. police reports and criminal complaints, or
   - 6. criminal convictions;
 - b. the spouse did not marry of his or her own free will; or
-- c. social reintegration in the country of origin appears to be seriously prejudiced.[^84]
+- c. social reintegration in the country of origin appears to be seriously prejudiced.[^97]
 
 <sup>3</sup> The time limit for being granted a settlement permit is governed by Article 34.
 
-<sup>4</sup> Paragraphs 1–3 apply *mutatis mutandis* to cohabiting partners who have been granted a residence permit to remain with their cohabitee in accordance with Article 30 paragraph 1 letter b because of serious personal hardship.[^85]
+<sup>4</sup> Paragraphs 1–3 apply *mutatis mutandis* to cohabiting partners who have been granted a residence permit to remain with their cohabitee in accordance with Article 30 paragraph 1 letter b because of serious personal hardship.[^98]
 
 ###### Art. 51 Expiry of the right to family reunification
 
@@ -655,7 +750,7 @@ The rights in terms of Article 42 expire if:
 The rights in terms of Articles 43, 48 and 50 expire if:
 
 - a. they are exercised unlawfully, in particular to circumvent the regulations of this Act and of its implementing provisions on admission and residency;
-- b.[^86] there are grounds for revocation in terms of Article 62 or 63 paragraph 2.
+- b.[^99] there are grounds for revocation in terms of Article 62 or 63 paragraph 2.
 
 ###### Art. 52 Registered partnership
 
@@ -663,9 +758,9 @@ The provisions of this Chapter on foreign spouses apply *mutatis mutandis* to re
 
 # Chapter 8 Integration
 
-## Section 1 Encouraging Integration[^87]
+## Section 1 Encouraging Integration[^100]
 
-###### Art. 53[^88] Principles
+###### Art. 53[^101] Principles
 
 <sup>1</sup> In fulfilling their tasks, the Confederation, cantons and communes shall take account of integration concerns and of protection against discrimination.
 
@@ -677,13 +772,13 @@ The provisions of this Chapter on foreign spouses apply *mutatis mutandis* to re
 
 <sup>5</sup> The cantonal social assistance authorities shall register recognised refugees and temporarily admitted persons who are unemployed with the public employment agencies.
 
-###### Art. 53a[^89] Target groups
+###### Art. 53a[^102] Target groups
 
 <sup>1</sup> The Federal Council shall determine which groups of persons require integration support. It shall consult the cantons and the communal associations in advance.
 
 <sup>2</sup> Priority shall be given to addressing the concerns related to the integration of women, children and young people.
 
-###### Art. 54[^90] Integration support within standard structures
+###### Art. 54[^103] Integration support within standard structures
 
 Integration support shall be provided within existing standard structures at federal, cantonal and communal level, namely:
 
@@ -694,15 +789,15 @@ Integration support shall be provided within existing standard structures at fed
 - e. in spatial planning, urban and neighbourhood development;
 - f. in sport, the media and culture.
 
-###### Art. 55[^91] Specific approaches to integration support
+###### Art. 55[^104] Specific approaches to integration support
 
 The specific approaches to encouraging integration at federal, cantonal and communal level shall complement the integration support provided in the standard structures in cases where such support is not accessible or where there are gaps in provision.
 
-###### Art. 55a[^92] Measures for persons with special integration needs
+###### Art. 55a[^105] Measures for persons with special integration needs
 
 The cantons shall provide appropriate integration measures for persons with special integration needs as soon as possible. The Confederation supports the cantons in this task.
 
-###### Art. 56[^93] Allocation of tasks
+###### Art. 56[^106] Allocation of tasks
 
 <sup>1</sup> The Federal Council shall determine the integration policy within the remit of the Confederation. It shall ensure that the federal offices, together with the competent cantonal authorities, take measures to encourage integration and to prevent discrimination.
 
@@ -714,7 +809,7 @@ The cantons shall provide appropriate integration measures for persons with spec
 
 <sup>5</sup> In cooperation with the cantons, SEM shall periodically review the integration of the foreign population and guarantee quality assurance in the measures to encourage integration.
 
-###### Art. 57[^94] Provision of information and advice
+###### Art. 57[^107] Provision of information and advice
 
 <sup>1</sup> The Confederation, cantons and communes shall provide information and advice to foreign nationals on living and working conditions in Switzerland, and in particular on their rights and obligations.
 
@@ -726,11 +821,11 @@ The cantons shall provide appropriate integration measures for persons with spec
 
 <sup>5</sup> The Confederation, cantons and communes may delegate the tasks set out in paragraphs 1–4 to third parties.
 
-###### Art. 58[^95] Financial contributions
+###### Art. 58[^108] Financial contributions
 
 <sup>1</sup> The Confederation shall grant financial contributions to promote integration in accordance with paragraphs 2 and 3. These contributions supplement the payments made by the cantons to promote integration.
 
-<sup>2</sup> The contributions for temporarily admitted persons, recognised refugees and vulnerable persons with residence permits whose social assistance costs are reimbursed to the cantons by the Confederation under Article 87 of this Act and Articles 88 and 89 of the AsylA[^96] shall be granted to the cantons as flat-rate payments for integration or funding for cantonal integration programmes. They may be made dependent on the achievement of socio-political goals and be restricted to specific groups.
+<sup>2</sup> The contributions for temporarily admitted persons, recognised refugees and vulnerable persons with residence permits whose social assistance costs are reimbursed to the cantons by the Confederation under Article 87 of this Act and Articles 88 and 89 of the AsylA[^109] shall be granted to the cantons as flat-rate payments for integration or funding for cantonal integration programmes. They may be made dependent on the achievement of socio-political goals and be restricted to specific groups.
 
 <sup>3</sup> The other contributions shall be granted for funding cantonal integration programmes and programmes and projects of national importance that help to promote the integration of foreign nationals irrespective of their status. The coordination and conduct of programme and project activities may be delegated to third parties.
 
@@ -738,7 +833,7 @@ The cantons shall provide appropriate integration measures for persons with spec
 
 <sup>5</sup> The Federal Council, in consultation with the cantons, shall indicate the areas requiring aid and regulate the details of the procedure under paragraphs 2 and 3.
 
-## Section 2[^97] Integration Requirements
+## Section 2[^110] Integration Requirements
 
 ###### Art. 58a Integration criteria
 
@@ -765,41 +860,41 @@ When assessing integration, the competent authority shall take the following cri
 
 <sup>4</sup> The competent authorities may issue recommendations to persons to whom Article 2 paragraphs 2 and 3 and Article 42 apply.
 
-# Chapter 9 Travel Documents and Ban on Travel[^98]
+# Chapter 9 Travel Documents and Ban on Travel[^111]
 
-###### Art. 59 Issue of travel documents[^99]
+###### Art. 59 Issue of travel documents[^112]
 
-<sup>1</sup> SEM may issue travel documents[^100] to foreign nationals without identification documents.
+<sup>1</sup> SEM may issue travel documents[^113] to foreign nationals without identification documents.
 
 <sup>2</sup>
 
 Foreign nationals are entitled to travel documents if:
 
-- a. they meet refugee status in accordance with the Agreement of 28 July 1951[^101] on the Legal Status of Refugees;
-- b. they are recognised as stateless persons by Switzerland in accordance with the Treaty of 28 September 1954[^102] on the Legal Status of Stateless Persons;
+- a. they meet refugee status in accordance with the Agreement of 28 July 1951[^114] on the Legal Status of Refugees;
+- b. they are recognised as stateless persons by Switzerland in accordance with the Treaty of 28 September 1954[^115] on the Legal Status of Stateless Persons;
 - c. they do not have identification documents but hold a settlement permit.
 
-<sup>3</sup> Any person who has seriously or repeatedly violated or represents a threat to public security and order in Switzerland or abroad, or who represents a threat to Switzerland’s internal or external security, or who is subject to a legally enforceable order for expulsion from Switzerland under Article 66*a* or 66*a*<sup>bis</sup>SCC[^103] or Article 49*a* or 49*a*<sup>bis</sup> MCC[^104] does not have a right to travel documents.[^105]
+<sup>3</sup> Any person who has seriously or repeatedly violated or represents a threat to public security and order in Switzerland or abroad, or who represents a threat to Switzerland’s internal or external security, or who is subject to a legally enforceable order for expulsion from Switzerland under Article 66*a* or 66*a*<sup>bis</sup>SCC[^116] or Article 49*a* or 49*a*<sup>bis</sup> MCC[^117] does not have a right to travel documents.[^118]
 
-<sup>4</sup> ...[^106]
+<sup>4</sup> ...[^119]
 
-<sup>5 and<sup>6</sup></sup> ...[^107]
+<sup>5 and<sup>6</sup></sup> ...[^120]
 
-###### Art. 59a[^108] Data chip
+###### Art. 59a[^121] Data chip
 
-<sup>1</sup> Travel documents for foreign nationals may be furnished with a data chip. The data chip may contain a digitalised facial image, the fingerprints of the holder and further personal data, as well as details of the travel document. The data specified in Article 4 paragraph 1 letter g of the Federal Act of 20 June 2003[^109] on the Information System on Matters relating to Foreign Nationals and Asylum may also be stored on the chip. Article 2*a* of the Federal Identity Documents Act of 22 June 2001[^110] (IDA) applies *mutatis mutandis*.
+<sup>1</sup> Travel documents for foreign nationals may be furnished with a data chip. The data chip may contain a digitalised facial image, the fingerprints of the holder and further personal data, as well as details of the travel document. The data specified in Article 4 paragraph 1 letter g of the Federal Act of 20 June 2003[^122] on the Information System on Matters relating to Foreign Nationals and Asylum may also be stored on the chip. Article 2*a* of the Federal Identity Documents Act of 22 June 2001[^123] (IDA) applies *mutatis mutandis*.
 
 <sup>2</sup> The Federal Council shall determine the types of travel documents for foreign nationals that will be furnished with a data chip and what data is to be stored thereon.
 
-###### Art. 59b[^111] Biometric data
+###### Art. 59b[^124] Biometric data
 
-<sup>1</sup> The task of recording biometric data and forwarding identity card data to the issuing body may be delegated wholly or in part to third parties. Article 6*a* IDA[^112] applies by analogy.
+<sup>1</sup> The task of recording biometric data and forwarding identity card data to the issuing body may be delegated wholly or in part to third parties. Article 6*a* IDA[^125] applies by analogy.
 
 <sup>2</sup> SEM and the cantonal authorities responsible for dealing with applications for the issue of travel documents may process biometric data already recorded in the Central Migration Information System (ZEMIS) in order to issue or renew a travel document.
 
 <sup>3</sup> The biometric data required for the issue of a travel document shall be updated every five years. The Federal Council may specify a shorter period for the updating of data if this is required due to changes in the facial features of the person concerned.
 
-###### Art. 59c[^113] Travel ban for refugees
+###### Art. 59c[^126] Travel ban for refugees
 
 <sup>1</sup> Refugees are forbidden to travel to their native country or country of origin. If there is a justified suspicion that this ban on travel will be disregarded, SEM may ban all refugees from the native country or country of origin concerned from travelling to other states, and in particular to states neighbouring their native country or country of origin.
 
@@ -819,20 +914,20 @@ The following persons may claim return and reintegration assistance:
 
 - a. persons who left their native country or country of origin due to a serious general danger, in particular due to war, civil war, or a situation of general violence or were unable to return there for the duration of the danger, provided their residency was regulated in accordance with this Act and they have been required to leave Switzerland;
 - b. persons covered by Article 30 paragraph 1 letters d and e;
-- c.[^114] temporarily admitted persons who have left Switzerland of their own volition or whose temporary admission has been revoked in accordance with Article 84 paragraph 2.
+- c.[^127] temporarily admitted persons who have left Switzerland of their own volition or whose temporary admission has been revoked in accordance with Article 84 paragraph 2.
 
 <sup>3</sup>
 
 Return and reintegration assistance includes:
 
-- a. return counselling in accordance with Article 93 paragraph 1 letter a AsylA[^115];
+- a. return counselling in accordance with Article 93 paragraph 1 letter a AsylA[^128];
 - a<sup>bis</sup>. access to projects in Switzerland aiming to preserve the ability to return in accordance with Article 93 paragraph 1 letter b AsylA;
 - b. participation in projects in the native country, country of origin or third country that facilitate return and reintegration in accordance with Article 93 paragraph 1 letter c AsylA;
-- c. financial support in individual cases to facilitate integration or to provide medical care in the native country, country of origin or third country in accordance with Article 93 paragraph 1 letter d AsylA.[^116]
+- c. financial support in individual cases to facilitate integration or to provide medical care in the native country, country of origin or third country in accordance with Article 93 paragraph 1 letter d AsylA.[^129]
 
 <sup>4</sup> The Federal Council shall regulate the requirements and the procedure regarding the payment and accounting of the contributions.
 
-## Section 2 Expiry and Revocation of Permits and Expiry of Right of Residence[^117]
+## Section 2 Expiry and Revocation of Permits and Expiry of Right of Residence[^130]
 
 ###### Art. 61 Expiry of permits
 
@@ -844,12 +939,12 @@ A permit expires:
 - b. on the grant of a permit in another canton;
 - c. on the expiry of the term of validity of the permit;
 - d. on expulsion in terms of Article 68;
-- e.[^118] on the holder becoming subject to a legally enforceable order for expulsion from Switzerland under Article 66*a* SCC[^119] or Article 49*a* MCC[^120];
-- f.[^121] on the enforcement of an order for expulsion from Switzerland under Article 66*a*<sup>bis</sup> SCC or 49*a*<sup>bis</sup> MCC.
+- e.[^131] on the holder becoming subject to a legally enforceable order for expulsion from Switzerland under Article 66*a* SCC[^132] or Article 49*a* MCC[^133];
+- f.[^134] on the enforcement of an order for expulsion from Switzerland under Article 66*a*<sup>bis</sup> SCC or 49*a*<sup>bis</sup> MCC.
 
 <sup>2</sup> If a foreign national leaves Switzerland without giving notice of departure, a short stay permit expires after three months, and a residence or settlement permit after six months. On request, a settlement permit may remain valid for a further four years.
 
-###### Art. 61a[^122] Expiry of the right of residence of EU and EFTA citizens
+###### Art. 61a[^135] Expiry of the right of residence of EU and EFTA citizens
 
 <sup>1</sup> The right of residence of citizens of EU and EFTA member states with a short-stay permit shall expire six months after the involuntary termination of their employment. The right of residence of citizens of EU and EFTA member states with a residence permit shall expire six months after the involuntary termination of their employment if employment ends within the first twelve months of their residence.
 
@@ -859,21 +954,21 @@ A permit expires:
 
 <sup>4</sup> In the event of involuntary termination of employment following the first twelve months of residence, the right of residence of citizens of EU and EFTA member states with a residence permit expires six months after the termination of their employment. If unemployment benefit continues to be paid on expiry of this six-month period, the right of residence expires six months after the benefit is no longer paid.
 
-<sup>5</sup> Paragraphs 1–4 do not apply in the event of termination of employment due to temporary unfitness for work because of illness, accident or invalidity, nor in the case of persons who hold a right to remain under the Agreement of 21 June 1999[^123] on Freedom of Movement (AFMP) between the Swiss Confederation on the one hand and the European Community and their Member States on the other or under the Convention of 4 January 1960[^124] establishing the European Free Trade Association (EFTA Convention).
+<sup>5</sup> Paragraphs 1–4 do not apply in the event of termination of employment due to temporary unfitness for work because of illness, accident or invalidity, nor in the case of persons who hold a right to remain under the Agreement of 21 June 1999[^136] on Freedom of Movement (AFMP) between the Swiss Confederation on the one hand and the European Community and their Member States on the other or under the Convention of 4 January 1960[^137] establishing the European Free Trade Association (EFTA Convention).
 
-###### Art. 62[^125] Revocation of permits and other rulings
+###### Art. 62[^138] Revocation of permits and other rulings
 
 <sup>1</sup>
 
 The competent authority may revoke permits, with the exception of a settlement permit, and other rulings under this Act if the foreign national:
 
 - a. or their representative in the permit procedure makes false statements or conceals material facts;
-- b. has been given a long custodial sentence or has been made subject to a criminal measure in terms of Articles 59<sup>–</sup>61 or 64 of the SCC[^126];
+- b. has been given a long custodial sentence or has been made subject to a criminal measure in terms of Articles 59<sup>–</sup>61 or 64 of the SCC[^139];
 - c. has seriously or repeatedly violated or represents a threat to public security and order in Switzerland or abroad or represents a threat to internal or external security;
 - d. fails to fulfil an obligation linked to the decision;
 - e. or a person they must care for is dependent on social assistance;
-- f.[^127] has attempted to obtain Swiss citizenship unlawfully or his or her Swiss citizenship has been revoked based on a legally binding ruling issued in connection with a declaration of nullity under Article 36 of the Swiss Citizenship Act of 20 June 2014[^128];
-- g.[^129] does not comply with an integration agreement without due cause.
+- f.[^140] has attempted to obtain Swiss citizenship unlawfully or his or her Swiss citizenship has been revoked based on a legally binding ruling issued in connection with a declaration of nullity under Article 36 of the Swiss Citizenship Act of 20 June 2014[^141];
+- g.[^142] does not comply with an integration agreement without due cause.
 
 <sup>2</sup> Revocation is not permitted if justified solely by conviction for an offence for which a sentence or measure has been imposed, where the court has refrained from imposing an order for expulsion from Switzerland.
 
@@ -883,19 +978,19 @@ The competent authority may revoke permits, with the exception of a settlement p
 
 A settlement permit may be revoked only if:
 
-- a.[^130] the requirements of Article 62 paragraph 1 letter a or b are fulfilled;
+- a.[^143] the requirements of Article 62 paragraph 1 letter a or b are fulfilled;
 - b. the foreign national has seriously violated or represents a threat to public security and order in Switzerland or abroad or represents a threat to internal or external security;
 - c. the foreign national or a person they must care for is dependent permanently and to a large extent on social assistance;
-- d.[^131] the foreign national has attempted to obtain Swiss citizenship unlawfully or his or her Swiss citizenship has been revoked based on a legally binding ruling issued in connection with a declaration of nullity under Article 36 of the Swiss Citizenship Act of 20 June 2014 [^132];
-- e.[^133] ...
+- d.[^144] the foreign national has attempted to obtain Swiss citizenship unlawfully or his or her Swiss citizenship has been revoked based on a legally binding ruling issued in connection with a declaration of nullity under Article 36 of the Swiss Citizenship Act of 20 June 2014 [^145];
+- e.[^146] ...
 
-<sup>2</sup> A settlement permit may be revoked and replaced by a residence permit if the residence criteria referred to in Article 58*a* have not been met.[^134]
+<sup>2</sup> A settlement permit may be revoked and replaced by a residence permit if the residence criteria referred to in Article 58*a* have not been met.[^147]
 
-<sup>3</sup> Revocation is not permitted if justified solely by conviction for an offence for which a sentence or measure has been imposed, where the court has refrained from imposing an order for expulsion from Switzerland.[^135]
+<sup>3</sup> Revocation is not permitted if justified solely by conviction for an offence for which a sentence or measure has been imposed, where the court has refrained from imposing an order for expulsion from Switzerland.[^148]
 
 ## Section 3 Procedures to Remove and Keep People Away
 
-###### Art. 64[^136] Return decision
+###### Art. 64[^149] Return decision
 
 <sup>1</sup>
 
@@ -905,42 +1000,74 @@ The competent authorities shall issue an ordinary return decision if:
 - b. a foreign national does not fulfil or no longer fulfils the entry requirements (Art. 5);
 - c. a foreign national is refused a permit, or the permit is revoked or not extended following a permitted period of stay.
 
-<sup>2</sup> Where foreign nationals who are illegally resident in Switzerland hold a valid residence document for another State that is bound by one of the Schengen-Association Agreements[^137] (a Schengen State), they must be requested without any formal procedure to proceed immediately to that State. If they fail to comply with this request, a decision in accordance with paragraph 1 must be issued. If immediate departure is required on grounds of public security and order or internal or external security, a decision must be issued without a prior request to leave*.*
+<sup>2</sup> Where foreign nationals who are illegally resident in Switzerland hold a valid residence document for another State that is bound by one of the Schengen-Association Agreements[^150] (a Schengen State), they must be requested without any formal procedure to proceed immediately to that State. If they fail to comply with this request, a decision in accordance with paragraph 1 must be issued. If immediate departure is required on grounds of public security and order or internal or external security, a decision must be issued without a prior request to leave*.*
 
 <sup>3</sup> An appeal against decisions under paragraph 1 letters a and b must be filed within five working days of notification of the decision. The appeal does not have suspensive effect. The appellate authority shall decide within ten days on whether suspensive effect will apply.
 
-<sup>4</sup> The competent cantonal authorities shall immediately appoint a representative for any unaccompanied minor foreign national to safeguard the minor's interests during the return proceedings*.*
+<sup>4</sup> …[^151]
 
-<sup>5</sup> The Federal Council shall determine the role, responsibilities and duties of the representative mentioned in paragraph 4.[^138]
+<sup>5</sup> …[^152]
 
-###### Art. 64a[^139] Removal under the Dublin Association Agreements
+###### Art. 64a[^153] Removal under the Dublin Association Agreements
 
-<sup>1</sup> If a different state that is bound by one of the Dublin Association Agreements (para. 4) is responsible for conducting an asylum or return procedure on the basis of Regulation (EC) No. 604/2013[^140] (Dublin State), SEM shall issue a return decision against a person who is residing illegally in Switzerland.[^141]
+<sup>1</sup> If a different state that is bound by one of the Dublin Association Agreements (para. 4) is responsible for conducting an asylum and return procedure on the basis of Regulation (EU) 2024/1351[^154] (Dublin State), SEM shall issue a return decision against a person who is residing illegally in Switzerland. The time limits under Article 37 paragraphs 1 and 3 AsylA[^155] apply *mutatis mutandis*.[^156]
 
-<sup>2</sup> An appeal must be filed within five working days of notification of the decision. The appeal does not have suspensive effect. The foreign national may apply for the order to be suspended within the deadline for filing the appeal. The Federal Administrative Court shall decide on the matter within five days of receipt of the application. If the removal is not suspended within this period, it may be enforced.
+<sup>2</sup> Article 26 paragraphs 2, 3, 4 and 5 and Article 26*b* AsylA apply *mutatis mutandis* to the procedure for determining the Dublin State responsible for conducting an asylum and return procedure.[^157]
 
 <sup>3</sup> The canton of residence of the foreign national concerned is responsible for the enforcement of the removal and, if necessary, for the payment and funding of social and emergency assistance.
 
-<sup>3bis</sup> In the case of unaccompanied minors, Article 64 paragraph 4 applies.[^142]
+<sup>3bis</sup> …[^158]
 
 <sup>4</sup> The Dublin Association Agreements are listed in Annex 1 no 2.
 
-###### Art. 64b[^143] Return decision on standard form
+###### Art. 64a<sup>bis</sup>[^159] Appeal procedures under the Dublin Association Agreements
+
+<sup>1</sup> An appeal against a return decision under Article 64*a* paragraph 1 must be filed within five working days of the return decision being issued.
+
+<sup>2</sup> The grounds for appeal are governed by Article 43 paragraph 1 of Regulation (EU) 2024/1351[^160].
+
+<sup>3</sup> The appeal shall not have suspensive effect. The foreign national may apply for the order to be suspended within the deadline for filing the appeal. If this is not granted within five working days of the application being submitted, the return may be enforced.
+
+<sup>4</sup> Appeals against a return decision under Article 64*a* shall be decided by the Federal Administrative Court within 20 days.
+
+<sup>5</sup> Appeals that are manifestly well founded or unfounded shall be decided by a single judge, with the consent of a second judge, within five working days of the appeal being filed or the decision on the granting of suspensive effect being made, if such an application has been submitted. The exchange of written submissions may be waived. The appeal decisions shall only be summarily substantiated.
+
+<sup>6</sup> The canton shall engage an interpreter for the appeal procedure if necessary.
+
+###### Art. 64b[^161] Return decision on standard form
 
 Where a person has entered Switzerland illegally, they are notified of the return decision by means of a standard form.
 
-###### Art. 64c[^144] Removal without formal procedure
+###### Art. 64c[^162] Removal without formal procedure
 
 <sup>1</sup>
 
 Foreign nationals shall be removed without being subjected to any formal procedure if:
 
 - a. they are being readmitted by Belgium, Germany, Estonia, France, Italy, Latvia, Lithuania, Luxembourg, the Netherlands, Norway, Austria, Poland, Sweden, Slovakia, Slovenia, Spain or Hungary on the basis of a readmission agreement;
-- b.[^145] they have been refused entry previously in accordance with Article 14 of the Schengen Borders Code[^146].
+- b.[^163] they have been refused entry previously in accordance with Article 14 of the Schengen Borders Code[^164].
 
 <sup>2</sup> If requested immediately by the person concerned, a decision shall be issued on a standard form (Art. 64*b*).
 
-###### Art. 64d[^147] Departure deadline and immediate enforcement
+###### Art. 64c<sup>bis</sup>[^165] Removal in the case of joint controls with other Schengen States
+
+<sup>1</sup>
+
+Where provided for by an agreement with another Schengen State on joint controls within the meaning of Article 23*a* of the Schengen Borders Code[^166], foreign nationals apprehended in the area defined by that agreement may be removed to that state if they:
+
+- a. entered Switzerland directly from that state;
+- b. do not hold the required permit, or do not or no longer fulfil the entry requirements (Art. 5); and
+- c. do not file an application for asylum or temporary protection.
+
+<sup>2</sup> Removal under paragraph 1 may be waived if a removal without a formal procedure under Article 64*c* paragraph 1 letter a is possible.
+
+<sup>3</sup> The return decision shall be issued using a standard form.
+
+<sup>4</sup> An appeal against the return decision must be filed within five working days of the decision being issued. The appeal shall not have suspensive effect. The appellate authority shall decide within ten days on whether suspensive effect applies.
+
+<sup>5</sup> The authority responsible for enforcing removal may detain apprehended foreign nationals for a maximum of 24 hours. If removal cannot be enforced within this time limit, the authority shall issue an ordinary return decision in accordance with Article 64.
+
+###### Art. 64d[^167] Departure deadline and immediate enforcement
 
 <sup>1</sup> On issuing the return decision, an appropriate departure deadline of between seven and thirty days must be set*.* A longer period must be set or the departure deadline extended if special circumstances such as the family situation, health problems or a long period of stay so require*.*
 
@@ -952,8 +1079,9 @@ The return decision shall be immediately enforceable or a departure deadline les
 - b. specific indications lead to the belief that the person concerned intends to evade deportation;
 - c. an application for a permit is refused on the basis that it is clearly unjustified or an abuse of procedure;
 - d. the person concerned is being readmitted by a State under Article 64*c* paragraph 1 letter a on the basis of a readmission agreement;
-- e.[^148] the person concerned was previously refused entry in accordance with Article 14 of the Schengen Borders Code[^149] (Art. 64*c* para. 1 let. b);
-- f. the person concerned is being removed under the Dublin Association Agreements (Art. 64*a*).
+- e.[^168] the person concerned was previously refused entry in accordance with Article 14 of the Schengen Borders Code[^169] (Art. 64*c* para. 1 let. b);
+- f. the person concerned is being removed under the Dublin Association Agreements (Art. 64*a*);
+- g.[^170] the person concerned is being removed following a joint control with another Schengen State (Art. 64*c*<sup>bis</sup>).
 
 <sup>3</sup>
 
@@ -961,9 +1089,9 @@ The following specific indications in particular lead to the belief that a perso
 
 - a. The person fails to cooperate in accordance with Article 90.
 - b. The person’s previous conduct leads to the conclusion that they wish to defy official orders.
-- c. The person enters Swiss territory despite a ban on entry.<sup>[^150]</sup>
+- c. The person enters Swiss territory despite a ban on entry.<sup>[^171]</sup>
 
-###### Art. 64e[^151] Obligations on giving notice of a return decision
+###### Art. 64e[^172] Obligations on giving notice of a return decision
 
 On giving notice of a return decision, the competent authority may require the foreign national concerned:
 
@@ -971,25 +1099,35 @@ On giving notice of a return decision, the competent authority may require the f
 - b. to provide appropriate financial security;
 - c. to hand in travel documents.
 
-###### Art. 64f[^152] Translation of the return decision
+###### Art. 64f[^173] Translation of the return decision
 
 <sup>1</sup> The competent authority shall ensure that, if requested, the return decision is translated in writing or verbally into a language understood by the person concerned or which he or she may be assumed to understand*.*
 
-<sup>2</sup> If notice is given of the return decision by means of a standard form under Article 64*b*, no translation is made. The person concerned shall be provided with an information sheet with an explanation of the return decision.
+<sup>2</sup> If notice is given of the return decision by means of a standard form under Article 64*b* or Article 64*c*<sup>bis</sup> paragraph 3, no translation shall be made.[^174] The person concerned shall be provided with an information sheet with an explanation of the return decision.
 
-###### Art. 65[^153] Refusal of entry and removal at the airport
+###### Art. 65[^175] Refusal of entry and removal at aerodromes forming a Schengen external border[^176]
 
-<sup>1</sup> If entry is refused at the border control at the airport, the foreign national must leave Switzerland immediately.
+<sup>1</sup> If entry is refused at the border control at an aerodrome that forms a Schengen external border, the foreign national must leave Switzerland immediately.[^177]
 
-<sup>2</sup> The authority responsible for the border control shall on SEM’s behalf issue a reasoned and appealable decision within 48 hours on a form in accordance with Annex V Part B of the Schengen Borders Code[^154]. A written objection may be filed with SEM against this decision within 48 hours of notification thereof. The objection does not have suspensive effect. SEM shall decide on the objection within 48 hours.[^155]
+<sup>2</sup> The authority responsible for the border controls[^178] shall, on SEM’s behalf, issue a reasoned decision within 48 hours on the form under Annex V Part B of the Schengen Borders Code[^179].[^180] A written objection may be filed with SEM against this decision within 48 hours of notification thereof. The objection does not have suspensive effect. SEM shall decide on the objection within 48 hours.[^181]
 
-<sup>2bis</sup> An appeal may be filed against SEM’s objection decision within 48 hours of notification thereof. The appeal does not have suspensive effect. The appellate authority shall decide on the appeal within 72 hours.[^156]
+<sup>2bis</sup> An appeal may be filed against SEM’s objection decision within 48 hours of notification thereof. The appeal does not have suspensive effect. The appellate authority shall decide on the appeal within 72 hours.[^182]
 
-<sup>3</sup> Persons subject to return are permitted to remain in the airport international transit zone for a maximum of 15 days in order to prepare for their onward journey, provided deportation (Article 69) or detention pending deportation or coercive detention (Art. 76, 77 and 78) is not ordered. The provisions on temporary admission (Article 83) and on the filing of an asylum application (Article 22 AsylA[^157]) are reserved.[^158]
+<sup>3</sup> Persons subject to return are permitted to remain in the airport international transit zone for a maximum of 15 days in order to prepare for their onward journey, provided deportation (Article 69) or detention pending deportation or coercive detention (Art. 76, 77 and 78) is not ordered. The provisions on temporary admission (Article 83) and on the filing of an asylum application (Article 22 AsylA[^183]) are reserved.[^184]
 
-###### Art. 66[^159]
+###### Art. 65a[^185] Entry restrictions and further measures to protect public health at aerodromes forming a Schengen external border
 
-###### Art. 67[^160] Ban on entry
+<sup>1</sup> In order to protect public health at aerodromes forming a Schengen external border, the Federal Council may impose entry restrictions and further measures in accordance with Article 41 of the Epidemics Act of 28 September 2012[^186].
+
+<sup>2</sup> In individual cases, SEM may grant exemptions from the entry restrictions on humanitarian grounds, for reasons of national interest or on the basis of international obligations, provided that such exemptions do not conflict with Switzerland’s obligations under international law.
+
+###### Art. 66[^187] Representative for unaccompanied minor foreign nationals during the removal procedure
+
+<sup>1</sup> The competent cantonal authorities shall, without delay, appoint a representative for unaccompanied minor foreign nationals to safeguard their interests during the removal procedure.
+
+<sup>2</sup> The Federal Council shall specify the representative’s role, responsibilities and tasks.
+
+###### Art. 67[^188] Ban on entry
 
 <sup>1</sup>
 
@@ -998,24 +1136,25 @@ SEM shall, subject to paragraph 5, order a ban on entry against foreign national
 - a. the return decision may be enforced immediately in accordance with Article 64*d* paragraph 2 letters a–c;
 - b. the person does not leave by the appointed deadline;
 - c. the person has violated or represents a threat to public security and order in Switzerland or abroad; or
-- d. the person has been convicted of an offence or of an attempted offence under Article 115 paragraph 1, 116, 117 or 118.[^161]
+- d. the person has been convicted of an offence or of an attempted offence under Article 115 paragraph 1, 116, 117 or 118.[^189]
 
 <sup>2</sup>
 
 A ban on entry may be ordered against foreign nationals who:
 
 - a. have incurred social assistance costs;
-- b. have had to be taken into detention in preparation for departure or pending deportation or have been placed in coercive detention (Art. 75–78).[^162]
+- b. have had to be taken into detention in preparation for departure or pending deportation or have been placed in coercive detention (Art. 75–78);
+- c.[^190] have disregarded the entry restrictions or further measures under Article 65*a*.[^191]
 
 <sup>3</sup> The ban on entry shall be ordered for a maximum duration of five years. It may be ordered for a longer period if the person concerned represents a serious risk to public security or order*.*
 
-<sup>4</sup> The Federal Office of Police (fedpol) may order a ban on the entry of any foreign national in order to safeguard Switzerland’s internal or external security; it shall consult the Federal Intelligence Service (FIS) beforehand. fedpol may order a ban on entry for a period of more than five years or in serious cases for an unlimited period.
+<sup>4</sup> The Federal Office of Police (fedpol) may order a ban on the entry of any foreign national in order to safeguard Switzerland’s internal or external security; it shall consult the FIS beforehand.[^192] fedpol may order a ban on entry for a period of more than five years or, in serious cases, for an unlimited period.
 
-<sup>5</sup> The authority issuing the ban on entry may by way of exception refrain from imposing a ban on entry on humanitarian grounds or for other good cause or revoke the ban permanently or temporarily. In reaching its decision, the authority must in particular consider whether grounds for issuing the ban on entry and the need to protect public security and order and to safeguard Switzerland’s internal or external security outweigh the private interests of the person concerned in not being subject to the ban.[^163]
+<sup>5</sup> The authority issuing the ban on entry may by way of exception refrain from imposing a ban on entry on humanitarian grounds or for other good cause or revoke the ban permanently or temporarily. In reaching its decision, the authority must in particular consider whether grounds for issuing the ban on entry and the need to protect public security and order and to safeguard Switzerland’s internal or external security outweigh the private interests of the person concerned in not being subject to the ban.[^193]
 
 ###### Art. 68 Expulsion
 
-<sup>1</sup> fedpol may order the expulsion of a foreign national in order to safeguard the internal or the external security of Switzerland; it shall consult the FIS beforehand.[^164]
+<sup>1</sup> fedpol may order the expulsion of a foreign national in order to safeguard the internal or the external security of Switzerland; it shall consult the FIS beforehand.[^194]
 
 <sup>2</sup> In cases of expulsion, an appropriate departure deadline must be set.
 
@@ -1023,7 +1162,7 @@ A ban on entry may be ordered against foreign nationals who:
 
 <sup>4</sup> If the person concerned has seriously or repeatedly violated or represents a threat to public security and order or represents a threat to internal or external security, expulsion may be enforced immediately.
 
-###### Art. 68a[^165] Alert in the Schengen Information System
+###### Art. 68a[^195] Alert in the Schengen Information System
 
 <sup>1</sup>
 
@@ -1031,10 +1170,10 @@ The competent authority shall enter in the Schengen Information System (SIS) the
 
 - a. a return decision in accordance with Article 64;
 - b. an expulsion order in accordance with Article 68;
-- c. an order for expulsion from Switzerland in accordance with Article 66*a* or 66*a*<sup>bis</sup> SCC[^166] or Article 49*a* or 49*a*<sup>bis</sup> MCC[^167] where enforcement has been ordered;
-- d. a return decision where enforcement has been ordered in accordance with Articles 44 and 45 AsylA[^168].
+- c. an order for expulsion from Switzerland in accordance with Article 66*a* or 66*a*<sup>bis</sup> SCC[^196] or Article 49*a* or 49*a*<sup>bis</sup> MCC[^197] where enforcement has been ordered;
+- d. a return decision where enforcement has been ordered in accordance with Articles 44 and 45 AsylA[^198].
 
-<sup>2</sup> Data on third-country citizens against whom bans on entry in accordance with Articles 67 and 68 paragraph 3 and an order for expulsion from Switzerland have been issued shall entered by the competent authority in the SIS provided the requirements of Regulation (EU) 2018/1861[^169] have been met.[^170]
+<sup>2</sup> Data on third-country citizens against whom bans on entry in accordance with Articles 67 and 68 paragraph 3 and an order for expulsion from Switzerland have been issued shall entered by the competent authority in the SIS provided the requirements of Regulation (EU) 2018/1861[^199] have been met.[^200]
 
 <sup>3</sup> SEM may supply biometric data to the SIS that is already available in the automated fingerprint identification system under Article 354 SCC (AFIS) or in ZEMIS. The supply of data may be automated.
 
@@ -1044,21 +1183,21 @@ The competent authority shall enter in the Schengen Information System (SIS) the
 
 <sup>6</sup> The Federal Council shall regulate the procedure and responsibilities for recording and transmitting the data in accordance with paragraphs 1–5 for the purpose of alerts in the SIS. It may provide for exceptions to the requirement to record and deliver data with regard to biometric data.
 
-###### Art. 68b[^171] Competent authority
+###### Art. 68b[^201] Competent authority
 
 <sup>1</sup> Additional information in connection with an alert in accordance with Article 68a paragraphs 1 and 2 shall be exchanged between the Schengen States via the contact, coordination and consultation point for the exchange of information in connection with alerts in the SIS (SIRENE Office).
 
-<sup>2</sup> If the Federal Office for Customs and Border Security[^172] and the cantonal police authorities responsible for controlling the Schengen external borders or in Switzerland establish that a third-country national subject to an alert from another Schengen State for the purpose of return has not complied with their obligation to return, they shall notify the SIRENE Office.
+<sup>2</sup> If the Federal Office for Customs and Border Security[^202] and the cantonal police authorities responsible for controlling the Schengen external borders or in Switzerland establish that a third-country national subject to an alert from another Schengen State for the purpose of return has not complied with their obligation to return, they shall notify the SIRENE Office.
 
 <sup>3</sup> If a consultation with the competent authorities of other Schengen States is required in connection with an alert in the SIS, this shall take place via the SIRENE Office.
 
-###### Art. 68c[^173] Exit and confirmation of return
+###### Art. 68c[^203] Exit and confirmation of return
 
-<sup>1</sup> If the third-country national subject to an alert in the SIS from another Schengen State for the purpose of return leaves the Schengen area, the competent border control authority shall issue a confirmation of return to the SIRENE Offices. The SIRENE Office shall transmit the confirmation to the Schengen State issuing the alert for the purpose of deleting the alert for return in the SIS.
+<sup>1</sup> If the third-country national subject to an alert in the SIS from another Schengen State for the purpose of return leaves the Schengen area, the authority responsible for border controls shall issue a confirmation of return to the SIRENE Office.[^204] The SIRENE Office shall transmit the confirmation to the Schengen State issuing the alert for the purpose of deleting the alert for return in the SIS.
 
 <sup>2</sup> The SIRENE Office shall forward confirmations of return from other Schengen States to the authority issuing the alert in Switzerland for the purpose of deleting the alert.
 
-###### Art. 68d[^174] Deletion of Swiss alerts in the SIS
+###### Art. 68d[^205] Deletion of Swiss alerts in the SIS
 
 <sup>1</sup>
 
@@ -1068,7 +1207,7 @@ Alerts in accordance with Article 68*a* paragraph 1 shall be deleted by the auth
 - b. the decisions have been revoked or cancelled; or
 - c. it is known that the person concerned has become a citizen of an EU/EFTA State.
 
-<sup>2</sup> The deleting of alerts on return in the SIS in accordance with Article 68*a* paragraph 1 shall be carried out by the competent border control authority as soon as the person subject to the alert leaves the Schengen area via Switzerland.
+<sup>2</sup> The deleting of alerts on return in the SIS in accordance with Article 68*a* paragraph 1 shall be carried out by the authority responsible for border controls as soon as the person subject to the alert leaves the Schengen area via Switzerland.[^206]
 
 <sup>3</sup>
 
@@ -1080,13 +1219,13 @@ Alerts for refusal of entry or stay in accordance with Article 68*a*paragraph 2 
 
 <sup>4</sup> When deleting alerts on return in accordance with paragraph 1 letter a or paragraph 2, if applicable an alert for refusal of entry or stay shall be immediately activated in the SIS.
 
-###### Art. 68e[^175] Disclosure of SIS data to third parties
+###### Art. 68e[^207] Disclosure of SIS data to third parties
 
 <sup>1</sup> The data stored in the SIS and the related supplementary information shall not be transmitted to third countries, international organisations, private bodies or natural persons.
 
-<sup>2</sup> SEM may transmit these data and information to a third country if, in relation to the return of a person from a third country who is staying illegally in Switzerland, this person is to be identified or issued with a travel document or identity document, provided the State issuing the alert has given its consent and the requirements of Article 15 of the Regulation (EU) 2018/1860[^176] have been met.[^177]
+<sup>2</sup> SEM may transmit these data and information to a third country if, in relation to the return of a person from a third country who is staying illegally in Switzerland, this person is to be identified or issued with a travel document or identity document, provided the State issuing the alert has given its consent and the requirements of Article 15 of the Regulation (EU) 2018/1860[^208] have been met.[^209]
 
-## Section 4 Deportation and International Return Interventions[^178]
+## Section 4 Deportation and International Return Interventions[^210]
 
 ###### Art. 69 Ordering deportation
 
@@ -1096,47 +1235,47 @@ The competent cantonal authority shall deport foreign nationals if:
 
 - a. they fail to comply with the departure deadline;
 - b. if their removal or expulsion may be enforced immediately;
-- c.[^179] they are being held in detention in accordance with Articles 76 and 77 and a legally binding expulsion order, a return decision or a legally binding decision on expulsion under Article 66*a* or 66*a*<sup>bis</sup> SCC[^180] or Article 49*a* or 49*a*<sup>bis</sup> MCC[^181] has been issued.
+- c.[^211] they are being held in detention in accordance with Articles 76 and 77 and a legally binding expulsion order, a return decision or a legally binding decision on expulsion under Article 66*a* or 66*a*<sup>bis</sup> SCC[^212] or Article 49*a* or 49*a*<sup>bis</sup> MCC[^213] has been issued.
 
 <sup>2</sup> In the case of foreign nationals who are able to travel lawfully to more than one state, the competent authority may deport them to the country of their choice.
 
-<sup>3</sup> The competent authority may postpone deportation for an appropriate period if special circumstances such as the ill-health of the person concerned or a lack of transport so require. The competent authority shall confirm the postponement of deportation to the person concerned in writing.[^182]
+<sup>3</sup> The competent authority may postpone deportation for an appropriate period if special circumstances such as the ill-health of the person concerned or a lack of transport so require. The competent authority shall confirm the postponement of deportation to the person concerned in writing.[^214]
 
-<sup>4</sup> The competent authority shall ensure before the deportation of unaccompanied foreign minors that he or she will be returned in the State of return to a family member, a nominated guardian or reception facilities that guarantee the protection of the child*.*[^183]
+<sup>4</sup> The competent authority shall ensure before the deportation of unaccompanied foreign minors that he or she will be returned in the State of return to a family member, a nominated guardian or reception facilities that guarantee the protection of the child*.*[^215]
 
 ###### Art. 70 Search
 
 <sup>1</sup> During expulsion or return proceedings, the competent cantonal authority may arrange for the person concerned as well as the belongings they are carrying to be searched in order to seize travel and identity documents. The search may be conducted only by a person of the same sex.
 
-<sup>2</sup> If the court of first instance has issued a decision, the judicial authority may order a search of a dwelling or of other premises if it is suspected that a person subject to a return decision or expulsion order may be hiding there, or that travel and identity documents required for the procedure and enforcement are hidden there.[^184]
+<sup>2</sup> If the court of first instance has issued a decision, the judicial authority may order a search of a dwelling or of other premises if it is suspected that a person subject to a return decision or expulsion order may be hiding there, or that travel and identity documents required for the procedure and enforcement are hidden there.[^216]
 
 ###### Art. 71 Federal support for the implementation authorities
 
 <sup>1</sup>
 
-The Federal Department of Justice and Police (FDJP) shall support the cantons responsible for enforcing the removal or the expulsion of foreign nationals or the enforcement of an order for expulsion from Switzerland under Article 66*a* or 66*a*<sup>bis</sup> SCC[^185] or Article 49*a* or 49*a*<sup>bis</sup> MCC[^186], in particular by:[^187]
+The FDJP shall support the cantons responsible for enforcing the removal or the expulsion of foreign nationals or the enforcement of an order for expulsion from Switzerland under Article 66*a* or 66*a*<sup>bis</sup> SCC[^217] or Article 49*a* or 49*a*<sup>bis</sup> MCC[^218], in particular by:[^219]
 
 - a. assisting in obtaining travel documents;
 - b. making travel arrangements;
-- c.[^188] ensuring cooperation between the cantons concerned and the FDFA.
+- c.[^220] ensuring cooperation between the cantons concerned and the FDFA.
 
-<sup>2</sup> In fulfilling its tasks under paragraph 1, in particular letters a and b, the FDJP may work with the European Union agency responsible for the surveillance of the Schengen external borders.[^189]
+<sup>2</sup> In fulfilling its tasks under paragraph 1, in particular letters a and b, the FDJP may work with the European Union agency responsible for the surveillance of the Schengen external borders.[^221]
 
-###### Art. 71a[^190] International return interventions
+###### Art. 71a[^222] International return interventions
 
-<sup>1</sup> SEM and the cantons shall work together in the case of international return interventions on the basis of Regulation (EU) 2019/1896[^191]; they shall provide the required personnel. The Confederation shall make compensatory payments to the cantons for these interventions. The Federal Council shall regulate the amount and modalities of these compensatory payments.[^192]
+<sup>1</sup> SEM and the cantons shall work together in the case of international return interventions on the basis of Regulation (EU) 2019/1896[^223]; they shall provide the required personnel. The Confederation shall make compensatory payments to the cantons for these interventions. The Federal Council shall regulate the amount and modalities of these compensatory payments.[^224]
 
 <sup>2</sup> The FDJP may enter into agreements with the competent European Union agency for the surveillance of the Schengen external borders relating to the deployment of personnel from SEM and the cantons in connection with international return interventions and the deployment of third parties to monitor removals.
 
 <sup>3</sup> The FDJP shall enter into an agreement with the cantons on the modalities of the deployment of personnel.
 
-###### Art. 71a<sup>bis</sup>[^193] Supervision of deportation procedures and international return interventions
+###### Art. 71a<sup>bis</sup>[^225] Supervision of deportation procedures and international return interventions
 
 <sup>1</sup> The Federal Council shall regulate the procedure and the responsibilities for supervising deportation procedures and international return interventions.
 
 <sup>2</sup> It may delegate tasks relating to the supervision of deportation procedures and international return interventions to third parties.
 
-###### Art. 71b[^194] Disclosure of medical data for the assessment of fitness to travel
+###### Art. 71b[^226] Disclosure of medical data for the assessment of fitness to travel
 
 <sup>1</sup>
 
@@ -1148,7 +1287,7 @@ The attending medical professional shall on request disclose the medical data re
 
 <sup>2</sup> The Federal Council regulates the retention and deletion of the data.
 
-###### Art. 72[^195]
+###### Art. 72[^227]
 
 ## Section 5 Compulsory Measures
 
@@ -1160,9 +1299,10 @@ The competent authority of the Confederation or the canton may detain persons wh
 
 - a. to notify them of a decision in connection with their residence status;
 - b. to determine their identity or nationality, as far as their personal cooperation is required;
-- c.[^196] in order to ensure their handover to the competent authorities in a neighbouring State based on a readmission agreement.
+- c.[^228] in order to ensure their handover to the competent authorities in a neighbouring State based on a readmission agreement;
+- d.[^229] to carry out screening in accordance with Articles 9*b* and 9*c* of this Act and Articles 21*a* and 26 paragraph 1<sup>bis</sup> AsylA[^230] if the person fails to fulfil their duties to cooperate or if there is a risk that they may go underground or breach public safety and order in Switzerland.
 
-<sup>2</sup> Persons may be detained only for the duration of the required cooperation or questioning and the required transport if necessary, or until their handover to the competent authorities in a neighbouring State, and for a maximum of three days.[^197]
+<sup>2</sup> Persons may be detained only for the duration of the required cooperation or questioning and the required transport if necessary, or until their handover to the competent authorities in a neighbouring State, and for a maximum of three days.[^231]
 
 <sup>3</sup>
 
@@ -1184,12 +1324,12 @@ If a person is detained, they must:
 The competent cantonal authority may require a person not to leave the area they were allocated to or not to enter a specific area if:
 
 - a. they do not hold a short stay, residence or settlement permit and they disrupt or represent a threat to public security and order; this measure serves in particular to combat illegal drug trafficking; or
-- b.[^198] they are subject to a legally binding expulsion order or return decision and specific indications lead to the belief that the person concerned will not leave before the departure deadline or has failed to observe the departure deadline.
-- c.[^199] deportation has been postponed (Art. 69 para. 3).
+- b.[^232] they are subject to a legally binding expulsion order or return decision and specific indications lead to the belief that the person concerned will not leave before the departure deadline or has failed to observe the departure deadline.
+- c.[^233] deportation has been postponed (Art. 69 para. 3).
 
-<sup>1bis</sup> The competent cantonal authority shall require a person who is accommodated in a special centre under Article 24*a*AsylA[^200] not to leave the area they were allocated to or not to enter a specific area.[^201]
+<sup>1bis</sup> The competent cantonal authority shall require a person who is accommodated in a special centre under Article 24*a*AsylA[^234] not to leave the area they were allocated to or not to enter a specific area.[^235]
 
-<sup>2</sup> These measures shall be ordered by the authority of the canton that is responsible for the implementation of removal or expulsion. In the case of persons staying in federal centres, the canton where the centre is located is responsible. The prohibition from entering a specific area may also be issued by the authority of the canton where this area is located.[^202]
+<sup>2</sup> These measures shall be ordered by the authority of the canton that is responsible for the implementation of removal or expulsion. In the case of persons staying in federal asylum centres, the canton where the centre is located is responsible. The prohibition from entering a specific area may also be issued by the authority of the canton where this area is located.[^236]
 
 <sup>3</sup> Appeals may be lodged with a cantonal judicial authority against the ordering of these measures. The appeal has no suspensive effect.
 
@@ -1197,9 +1337,9 @@ The competent cantonal authority may require a person not to leave the area they
 
 <sup>1</sup>
 
-To facilitate the conduct of return or expulsion proceedings or criminal proceedings in which the potential penalty includes an order for expulsion from Switzerland under Article 66*a* or 66*a*<sup>bis</sup> SCC[^203] or Article 49*a* or 49*a*<sup>bis</sup> MCC[^204], the competent cantonal authority may detain a person who does not hold a short stay, residence or settlement permit for a maximum of six months while preparing to decide on that person’s residence status if that person:[^205]
+To facilitate the conduct of return or expulsion proceedings or criminal proceedings in which the potential penalty includes an order for expulsion from Switzerland under Article 66*a* or 66*a*<sup>bis</sup> SCC[^237] or Article 49*a* or 49*a*<sup>bis</sup> MCC[^238], the competent cantonal authority may detain a person who does not hold a short stay, residence or settlement permit for a maximum of six months while preparing to decide on that person’s residence status if that person:[^239]
 
-- a.[^206] refuses during asylum proceedings, return or expulsion proceedings or criminal proceedings in which the potential penalty includes an order for expulsion from Switzerland under Article 66*a* or 66*a*<sup>bis</sup> SCC or Article 49*a* or 49*a*<sup>bis</sup> MCC to disclose their identity, submits several applications for asylum using various identities, or repeatedly fails to comply with a summons without sufficient reason or ignores other instructions issued by the authorities in the asylum procedure;
+- a.[^240] refuses during asylum proceedings, return or expulsion proceedings or criminal proceedings in which the potential penalty includes an order for expulsion from Switzerland under Article 66*a* or 66*a*<sup>bis</sup> SCC or Article 49*a* or 49*a*<sup>bis</sup> MCC to disclose their identity, submits several applications for asylum using various identities, or repeatedly fails to comply with a summons without sufficient reason or ignores other instructions issued by the authorities in the asylum procedure;
 - b. leaves an area allocated to them in accordance with Article 74 or enters an area from which they are excluded;
 - c. enters Swiss territory despite a ban on entry and cannot be immediately removed;
 - d. has been made subject to a return decision or expulsion order and has submitted an application for asylum following the legally binding revocation (Art. 62 and 63) or non-renewal of the permit because they have violated or represent a threat to public security and order or because they represent a threat to internal or external security;
@@ -1207,9 +1347,9 @@ To facilitate the conduct of return or expulsion proceedings or criminal proceed
 - f. stays unlawfully in Switzerland and submits an application for asylum with the obvious intention of avoiding the imminent enforcement of a return decision or expulsion order; such an intention shall be suspected if it were possible and reasonable to file the asylum application earlier and if the application is submitted in close chronological relation to detention, criminal proceedings, the enforcement of a penalty or the issue of a return decision;
 - g. seriously threatens other persons or significantly endangers the life and limb of other persons and is therefore being prosecuted or has been convicted;
 - h. has been convicted of a felony;
-- i.[^207] is a risk to Switzerland’s internal or external security according to findings made by fedpol or the FIS.
+- i.[^241] is a risk to Switzerland’s internal or external security according to findings made by fedpol or the FIS.
 
-<sup>1bis</sup> ...[^208]
+<sup>1bis</sup> ...[^242]
 
 <sup>2</sup> The competent authority shall decide on the residence status of the person held in detention without delay.
 
@@ -1217,58 +1357,62 @@ To facilitate the conduct of return or expulsion proceedings or criminal proceed
 
 <sup>1</sup>
 
-If the court of first instance has issued an expulsion order or return decision or an order for expulsion from Switzerland under Article 66*a* or 66*a*<sup>bis</sup> SCC[^209] or Article 49*a*or 49*a*<sup>bis</sup> MCC[^210], the competent authority may ensure the enforcement of the decision by:[^211]
+If the court of first instance has issued an expulsion order or return decision or an order for expulsion from Switzerland under Article 66*a* or 66*a*<sup>bis</sup> SCC[^243] or Article 49*a*or 49*a*<sup>bis</sup> MCC[^244], the competent authority may ensure the enforcement of the decision by:[^245]
 
 - a. leaving the person concerned in detention if, based on Article 75, they are already in detention;
 - b.
   detaining the person concerned if:
-  - 1.[^212] there are grounds for doing so in terms of Article 75 paragraph 1 letters a, b, c, f, g, h or i,
-  - 2.[^213] ...
-  - 3.[^214] specific indications lead to the belief that they are seeking to evade deportation, in particular because they fail to comply with the obligation to cooperate in accordance with Article 90 of this Act and Article 8 paragraph 1 letter a or Article 47 paragraph 1 AsylA[^215],
+  - 1.[^246] there are grounds for doing so in terms of Article 75 paragraph 1 letters a, b, c, f, g, h or i,
+  - 2.[^247] ...
+  - 3.[^248] specific indications lead to the belief that they are seeking to evade deportation, in particular because they fail to comply with the obligation to cooperate in accordance with Article 90 of this Act and Article 8 paragraph 1 letter a or Article 47 paragraph 1 AsylA[^249],
   - 4. their previous conduct leads to the conclusion that they will refuse to comply with official instructions,
-  - 5.[^216] the return decision is issued in a federal centre and enforcement of the removal is imminent.
-  - 6.[^217] ...
+  - 5.[^250] the return decision is issued in a federal asylum centre and enforcement of the removal is imminent.
+  - 6.[^251] ...
 
-<sup>1bis</sup> The detention order in Dublin cases is governed by Article 76*a.*[^218]
+<sup>1bis</sup> The detention order in Dublin cases is governed by Article 76*a.*[^252]
 
-<sup>2</sup> Detention in terms of paragraph 1 letter b number 5 may last a maximum of 30 days.[^219]
+<sup>2</sup> Detention in terms of paragraph 1 letter b number 5 may last a maximum of 30 days.[^253]
 
-<sup>3</sup> The days in detention count towards the maximum duration in terms of Article 79.[^220]
+<sup>3</sup> The days in detention count towards the maximum duration in terms of Article 79.[^254]
 
-<sup>4</sup> The required arrangements for the enforcement of the removal, expulsion or the order for expulsion from Switzerland under Article 66*a* or 66*a*<sup>bis</sup> SCC or Article 49*a* or 49*a*<sup>bis</sup> MCC must be taken without delay.[^221]
+<sup>4</sup> The required arrangements for the enforcement of the removal, expulsion or the order for expulsion from Switzerland under Article 66*a* or 66*a*<sup>bis</sup> SCC or Article 49*a* or 49*a*<sup>bis</sup> MCC must be taken without delay.[^255]
 
-###### Art. 76a[^222] Detention under the Dublin procedure
+###### Art. 76a[^256] Detention under the Dublin procedure
 
 <sup>1</sup>
 
 The competent authority may order the detention of the foreign national concerned to ensure removal to the Dublin State responsible for the asylum proceedings, if in the case concerned:
 
-- a. there are specific indications that the person intends to evade removal;
+- a.[^257] there are indications that the person intends to evade removal or poses a risk to public safety and order;
 - b. detention is proportional; and
-- c. less coercive alternative measures cannot be applied effectively (Art. 28 para. 2 of the Regulation [EU] No 604/2013[^223]).
+- c.[^258] less coercive alternative measures cannot be applied effectively.
 
 <sup>2</sup>
 
-The following specific indications suggest that the person concerned intends to evade removal:
+The following indications suggest that the person concerned:
 
-- a. The person concerned disregards official orders in the asylum or return proceedings, in particular by refusing to disclose their identity, thus failing to comply with their duty to cooperate under Article 8 paragraph 1 letter a AsylA[^224] or by repeatedly failing to comply with a summons without sufficient excuse.
-- b. Their conduct in Switzerland or abroad leads to the conclusion that they wish to defy official orders.
-- c. They submit two or more asylum applications under different identities.
-- d. They leave the area that they are allocated to or enter an area from which they are excluded under Article 74.
-- e. They enter Swiss territory despite a ban on entry and cannot be removed immediately.
-- f. They stay unlawfully in Switzerland and submit an application for asylum with the obvious intention of avoiding the imminent enforcement of removal.
-- g. They seriously threaten other persons or considerably endanger the life and limb of other persons and are therefore being prosecuted or have been convicted.
-- h. They have been convicted of a felony.
-- i. They deny to the competent authority that they hold or have held a residence document and/or a visa in a Dublin State or have submitted an asylum application there.
-- j.[^225] They are a risk to Switzerland’s internal or external security according to findings made by fedpol or the FIS.
+- a.
+  intends to evade removal:
+  - 1. the person concerned disregards official orders in the asylum or return procedure, in particular by refusing to disclose their identity, thus failing to comply with their duty to cooperate under Article 8 paragraph 1 letter a AsylA[^259] or by repeatedly failing to comply with a summons without sufficient excuse,
+  - 2. their conduct in Switzerland or abroad leads to the conclusion that they wish to defy official orders,
+  - 3. they submit two or more asylum applications under different identities,
+  - 4. they leave the area that they are allocated to or enter an area from which they are excluded under Article 74,
+  - 5. they enter Swiss territory despite a ban on entry and cannot be removed immediately,
+  - 6. they stay unlawfully in Switzerland and submit an application for asylum with the obvious intention of avoiding the imminent enforcement of removal,
+  - 7. they deny to the competent authority that they hold or have held a residence document and/or a visa in a Dublin State or have submitted an asylum application there;
+- b.
+  poses a risk to public safety and order:
+  - 1. they seriously threaten other persons or considerably endanger the life and limb of other persons and are therefore being prosecuted or have been convicted,
+  - 2. they have been convicted of a felony,
+  - 3. they are a risk to Switzerland’s internal or external security according to findings made by fedpol or the FIS.[^260]
 
 <sup>3</sup>
 
 The person concerned may remain or be placed in detention from the date of the detention order for a maximum duration of:
 
-- a. seven weeks while preparing the decision on responsibility for the asylum application; this includes submitting the request to take charge to the other Dublin State, waiting for the response or tacit acceptance, and drafting and giving notice of the decision;
-- b. five weeks during proceedings under Article 5 of Regulation (EC) No 1560/2003[^226];
-- c. six weeks to ensure enforcement from notice being given of the return or expulsion decision or the date on which the suspensive effect of any appeal against a first instance decision on return or expulsion ceases to apply and the transfer of the person concerned to the competent Dublin State.
+- a. five weeks while preparing the decision on responsibility for the asylum application; this includes submitting the request for admission and readmission to the other Dublin State, waiting for the response or tacit acceptance, and drafting and giving notice of the decision;
+- b. five weeks during any proceedings to re-examine the request for admission and readmission;
+- c. five weeks to ensure enforcement from notice being given of the return or expulsion decision or the date on which the suspensive effect of any appeal against a first instance decision on return or expulsion ceases to apply and the transfer of the person concerned to the competent Dublin State.[^261]
 
 <sup>4</sup> If a person refuses to board the means of transport being used to effect the transfer to the competent Dublin State, or if they prevent the transfer in any other way through their personal conduct, they may, in order to guarantee the transfer, be placed in detention if a detention order under paragraph 3 letter c is no longer possible and a less restrictive measure will not achieve a satisfactory result. The person may be detained until transfer is again possible, but no longer than six weeks. The period of detention may be extended with the consent of a judicial authority if the person concerned remains unprepared to modify their conduct. The maximum duration of this period of detention is three months.
 
@@ -1290,11 +1434,11 @@ The competent cantonal authority may detain a person to ensure the enforcement o
 
 ###### Art. 78 Coercive detention
 
-<sup>1</sup> If a person does not fulfil their obligation to leave Switzerland by the appointed deadline and if the legally enforceable return decision or expulsion order or legally enforceable order for expulsion from Switzerland under Article 66*a* or 66*a*<sup>bis</sup> SCC[^227] or Article 49*a* or 49*a*<sup>bis</sup> MCC[^228] cannot be enforced due to their personal conduct, they may be detained to ensure that the obligation to leave Switzerland is complied with, provided it is not permitted to order detention pending deportation and a more lenient measure would not achieve what is required.[^229]
+<sup>1</sup> If a person does not fulfil their obligation to leave Switzerland by the appointed deadline and if the legally enforceable return decision or expulsion order or legally enforceable order for expulsion from Switzerland under Article 66*a* or 66*a*<sup>bis</sup> SCC[^262] or Article 49*a* or 49*a*<sup>bis</sup> MCC[^263] cannot be enforced due to their personal conduct, they may be detained to ensure that the obligation to leave Switzerland is complied with, provided it is not permitted to order detention pending deportation and a more lenient measure would not achieve what is required.[^264]
 
-<sup>2</sup> Detention may be ordered for one month. It may, however, be extended by two months with consent of the cantonal judicial authority if the person concerned remains unwilling to change their conduct and leave the country. Article 79 remains reserved.[^230]
+<sup>2</sup> Detention may be ordered for one month. It may, however, be extended by two months with consent of the cantonal judicial authority if the person concerned remains unwilling to change their conduct and leave the country. Article 79 remains reserved.[^265]
 
-<sup>3</sup> Detention and its extension are ordered by the authorities of the canton which is responsible for enforcing the return decision or expulsion order. If the person concerned is already in detention based on Articles 75, 76 or 77, they may be left in detention if the requirements of paragraph 1 are fulfilled.[^231]
+<sup>3</sup> Detention and its extension are ordered by the authorities of the canton which is responsible for enforcing the return decision or expulsion order. If the person concerned is already in detention based on Articles 75, 76 or 77, they may be left in detention if the requirements of paragraph 1 are fulfilled.[^266]
 
 <sup>4</sup> The first-time detention order must be reviewed at the latest after 96 hours by a judicial authority on the basis of an oral hearing. At the request of the detainee, the extension of detention must be reviewed by the judicial authority within eight working days on the basis of an oral hearing. The power of review is governed by Article 80 paragraphs 2 and 4.
 
@@ -1309,7 +1453,7 @@ The detention order is revoked if:
 - c. detention pending deportation is ordered;
 - d. a request for release from detention is granted.
 
-###### Art. 79[^232] Maximum term of detention
+###### Art. 79[^267] Maximum term of detention
 
 <sup>1</sup> Detention in preparation for departure, detention pending deportation in accordance with Articles 75–77 and coercive detention in accordance with Article 78 must not together exceed the maximum term of detention of six months.
 
@@ -1322,17 +1466,17 @@ The maximum term of detention may be extended with the consent of the cantonal j
 
 ###### Art. 80 Detention order and detention review
 
-<sup>1</sup> Detention shall be ordered by the authorities of the canton responsible for enforcing the return decision or expulsion order. In the case of persons staying in federal centres, the canton where the centre is located is responsible for ordering detention in preparation for departure.[^233]
+<sup>1</sup> Detention shall be ordered by the authorities of the canton responsible for enforcing the return decision or expulsion order. In the case of persons staying in federal asylum centres, the canton where the centre is located is responsible for ordering detention in preparation for departure.[^268]
 
-<sup>1bis</sup> In cases under Article 76 paragraph 1 letter b number 5, detention is ordered by the canton in which the federal centres are located; if in accordance with Article 46 paragraph 1<sup>bis</sup> third sentence AsylA[^234] a canton other than the canton where the centres are located is responsible for enforcing removal, that canton is also responsible for ordering detention.[^235]
+<sup>1bis</sup> In cases under Article 76 paragraph 1 letter b number 5, detention is ordered by the canton in which the federal asylum centres are located; if in accordance with Article 46 paragraph 1<sup>bis</sup> third sentence AsylA[^269] a canton other than the canton where the centres are located is responsible for enforcing removal, that canton is also responsible for ordering detention.[^270]
 
-<sup>2</sup> The legality and the appropriateness of detention must be reviewed at the latest within 96 hours by a judicial authority on the basis of an oral hearing. If detention pending deportation has been ordered in accordance with Article 77, the detention review procedure shall be carried out in writing.[^236]
+<sup>2</sup> The legality and the appropriateness of detention must be reviewed at the latest within 96 hours by a judicial authority on the basis of an oral hearing. If detention pending deportation has been ordered in accordance with Article 77, the detention review procedure shall be carried out in writing.[^271]
 
-<sup>2bis</sup> In the case of detention under Article 76 paragraph 1 letter b number 6, the legality and the appropriateness of detention shall be reviewed at the request of the detainee by a judicial authority in a written procedure. This review may be requested at any time.[^237]
+<sup>2bis</sup> In the case of detention under Article 76 paragraph 1 letter b number 6, the legality and the appropriateness of detention shall be reviewed at the request of the detainee by a judicial authority in a written procedure. This review may be requested at any time.[^272]
 
 <sup>3</sup> The judicial authority may dispense with an oral hearing if deportation is anticipated within eight days of the detention order and the person concerned has expressed their consent in writing. If deportation cannot be carried out by this deadline, an oral hearing must be scheduled at the latest twelve days after the detention order.
 
-<sup>4</sup> When reviewing the decision to issue, extend or revoke a detention order, the judicial authority shall also take account of the detainee’s family circumstances and the circumstances behind the enforcement of detention. In no event may any detention order in preparation for departure, detention pending deportation or coercive detention be issued in respect of children or young people who have not yet attained the age of 15.[^238]
+<sup>4</sup> When reviewing the decision to issue, extend or revoke a detention order, the judicial authority shall also take account of the detainee’s family circumstances and the circumstances behind the enforcement of detention. In no event may any detention order in preparation for departure, detention pending deportation or coercive detention be issued in respect of children or young people who have not yet attained the age of 15.[^273]
 
 <sup>5</sup> The detainee may submit a request for release from detention one month after the detention review. The judicial authority must issue a decision on the request on the basis of an oral hearing within eight working days. A further request for release in the case of detention in accordance with Article 75 may be submitted after one month or in the case of detention in accordance with Article 76, after two months.
 
@@ -1344,24 +1488,24 @@ The detention order shall be revoked if:
 - b. a request for release from detention is granted; or
 - c. the detainee becomes subject to a custodial sentence or measure.
 
-###### Art. 80a[^239] Detention order and detention review under the Dublin procedure
+###### Art. 80a[^274] Detention order and detention review under the Dublin procedure
 
 <sup>1</sup>
 
 The following authorities are responsible for issuing detention orders under Article 76*a*:
 
-- a.[^240] in the case of persons accommodated in a federal centre: the canton responsible for enforcing removal under Article 46 paragraph 1<sup>bis</sup> third sentence AsylA[^241], and in other cases the canton in which the federal centre is located;
+- a.[^275] in the case of persons accommodated in a federal asylum centre: the canton responsible for enforcing removal under Article 46 paragraph 1<sup>bis</sup> third sentence AsylA[^276], and in other cases the canton in which the federal asylum centre is located;
 - b. in the case of persons that have been allocated to a canton or resident in a canton who have not submitted an asylum application (Art. 64*a*): the canton concerned.
 
-<sup>2</sup> ...[^242]
+<sup>2</sup> ...[^277]
 
-<sup>3</sup> The legality and appropriateness of detention shall be reviewed at the request of the detainee by a judicial authority in a written procedure. This review may be requested at any time.[^243]
+<sup>3</sup> The legality and appropriateness of detention shall be reviewed at the request of the detainee by a judicial authority in a written procedure. This review may be requested at any time.[^278]
 
 <sup>4</sup> The detainee may apply for release from detention at any time. The judicial authority must decide on the application within eight working days in a written procedure.
 
 <sup>5</sup> The detention of children and young persons under 15 years of age is not permitted.
 
-<sup>6</sup> In the case of a detention order in respect of an unaccompanied minor seeking asylum, the representative under Article 64*a* paragraph 3<sup>bis</sup> of this Act or under Article 17 paragraph 3 AsylA will be informed in advance.
+<sup>6</sup> In the case of a detention order in respect of an unaccompanied minor seeking asylum, the representative under Article 66 paragraph 1 of this Act or under Article 17 paragraph 3 AsylA shall be informed in advance.[^279]
 
 <sup>7</sup>
 
@@ -1373,34 +1517,34 @@ The detention order shall be revoked if:
 
 <sup>8</sup> When reviewing the decision to issue, extend or revoke a detention order, the judicial authority shall also take account of the detainee’s family circumstances and the circumstances behind the enforcement of detention.
 
-###### Art. 81[^244] Conditions of detention
+###### Art. 81[^280] Conditions of detention
 
 <sup>1</sup> The cantons shall ensure that a person in Switzerland designated by the detainee is notified. Detainees may communicate with their legal representatives as well as with their family members and consular authorities both verbally and in writing.
 
-<sup>2</sup> Detention shall take place in detention facilities intended for the enforcement of preparatory detention, detention pending deportation and coercive detention. If this not possible in exceptional cases, in particular because of insufficient capacity, detained foreign nationals must be accommodated separately from persons in pre-trial detention or who are serving a sentence.[^245]
+<sup>2</sup> Detention shall take place in detention facilities intended for the enforcement of preparatory detention, detention pending deportation and coercive detention. If this not possible in exceptional cases, in particular because of insufficient capacity, detained foreign nationals must be accommodated separately from persons in pre-trial detention or who are serving a sentence.[^281]
 
-<sup>3</sup> The needs of vulnerable persons, unaccompanied minors and families with minor children must be taken into account in the detention arrangements.[^246]
+<sup>3</sup> The needs of vulnerable persons, unaccompanied minors and families with minor children must be taken into account in the detention arrangements.[^282]
 
 <sup>4</sup>
 
 The detention arrangements are otherwise governed by:
 
-- a. Article 16 paragraph 3 and 17 of Directive 2008/115/EC[^247] for removals to a third country;
-- b. Article 28 paragraph 4 of Regulation (EU) No 604/2013[^248] for Dublin transfers;
-- c.[^249] in accordance with Article 37 of the Convention of 20 November 1989[^250] on the Rights of the Child.[^251]
+- a. Article 16 paragraph 3 and 17 of Directive 2008/115/EC[^283] for removals to a third country;
+- b.[^284] Article 44 paragraph 4 of Regulation (EU) 2024/1351[^285] for Dublin transfers;
+- c.[^286] in accordance with Article 37 of the Convention of 20 November 1989[^287] on the Rights of the Child.[^288]
 
 <sup>5</sup>
 
 The competent authority may order that the opportunities for detainees to have contact with specific persons or groups either directly or via third parties be restricted if:
 
 - a. the person concerned according to findings made by the police or prosecution authorities poses a specific risk to internal or external security; and
-- b. other measures have failed or are not available.[^252]
+- b. other measures have failed or are not available.[^289]
 
-<sup>6</sup> If the restrictions under paragraph 5 prove inadequate to counter the risk to internal or external security, the competent authority may order solitary confinement.[^253]
+<sup>6</sup> If the restrictions under paragraph 5 prove inadequate to counter the risk to internal or external security, the competent authority may order solitary confinement.[^290]
 
-###### Art. 82[^254] Funding by the Confederation
+###### Art. 82[^291] Funding by the Confederation
 
-<sup>1</sup> The Confederation may wholly or partially finance the construction or establishment of cantonal detention centres that are used exclusively for detaining persons in preparation for departure or pending deportation, or placing persons in coercive detention or for short-term detention and which are of a certain size. The calculation of contributions and the procedure are governed *mutatis mutandis* by Sections 2 and 6 of the Federal Act of 5 October 1984[^255] on Federal Subsidies for the Execution of Sentences and Measures.
+<sup>1</sup> The Confederation may wholly or partially finance the construction or establishment of cantonal detention centres that are used exclusively for detaining persons in preparation for departure or pending deportation, or placing persons in coercive detention or for short-term detention and which are of a certain size. The calculation of contributions and the procedure are governed *mutatis mutandis* by Sections 2 and 6 of the Federal Act of 5 October 1984[^292] on Federal Subsidies for the Execution of Sentences and Measures.
 
 <sup>2</sup>
 
@@ -1409,7 +1553,7 @@ The Confederation shall contribute to the cantons’ operating costs for detaini
 - a. asylum seekers;
 - b. refugees and other foreign nationals who are detained in connection with the revocation of temporary admission;
 - c. foreign nationals whose detention has been ordered by SEM in connection with a return decision;
-- d. refugees who are expelled in accordance with Article 65 AsylA[^256].
+- d. refugees who are expelled in accordance with Article 65 AsylA[^293].
 
 <sup>3</sup>
 
@@ -1417,13 +1561,13 @@ The Confederation may contribute for a limited period in the form of a daily all
 
 - a. the person concerned is detained in a cantonal departure centre in the border zone;
 - b. the number of illegal border crossings and checks on persons in the border zone concerned is exceptionally high; and
-- c. the cantonal departure centre is used for the short-term accommodation of foreign nationals who have been detained on entering the border zone concerned illegally and whose removal without formal procedure has been ordered in accordance with Article 64*c* paragraph 1 letter a.[^257]
+- c. the cantonal departure centre is used for the short-term accommodation of foreign nationals who have been detained on entering the border zone concerned illegally and whose removal without formal procedure has been ordered in accordance with Article 64*c* paragraph 1 letter a.[^294]
 
 # Chapter 11 Temporary Admission
 
 ###### Art. 83 Order for temporary admission
 
-<sup>1</sup> If the enforcement of removal is not possible, not permitted or not reasonable, SEM shall order temporary admission.[^258]
+<sup>1</sup> If the enforcement of removal is not possible, not permitted or not reasonable, SEM shall order temporary admission.[^295]
 
 <sup>2</sup> Enforcement is not possible if the foreign national is unable to travel or be brought either to their native country or to their country of origin or a third country.
 
@@ -1431,35 +1575,35 @@ The Confederation may contribute for a limited period in the form of a daily all
 
 <sup>4</sup> Enforcement may be unreasonable for foreign nationals if they are specifically endangered by situations such as war, civil war, general violence and medical emergency in their native country or country of origin.
 
-<sup>5</sup> The Federal Council shall designate native countries or countries of origin or areas of these countries to which return is reasonable.[^259] If foreign nationals being removed come from one of these countries or from a member state of the EU or EFTA, enforcement of removal is reasonable.[^260]
+<sup>5</sup> The Federal Council shall designate native countries or countries of origin or areas of these countries to which return is reasonable.[^296] If foreign nationals being removed come from one of these countries or from a member state of the EU or EFTA, enforcement of removal is reasonable.[^297]
 
-<sup>5bis</sup> The Federal Council shall periodically review the decision under paragraph 5.[^261]
+<sup>5bis</sup> The Federal Council shall periodically review the decision under paragraph 5.[^298]
 
 <sup>6</sup> Temporary admission may be requested by the cantonal authorities.
 
 <sup>7</sup>
 
-Temporary admission shall not be ordered in terms of paragraphs 2 and 4 if the person subject to a return decision or an expulsion order:[^262]
+Temporary admission shall not be ordered in terms of paragraphs 2 and 4 if the person subject to a return decision or an expulsion order:[^299]
 
-- a.[^263] has been sentenced to a long-term custodial sentence in Switzerland or abroad or has been made subject to a criminal law measure in terms of Article 59–61 or 64 of the SCC[^264];
+- a.[^300] has been sentenced to a long-term custodial sentence in Switzerland or abroad or has been made subject to a criminal law measure in terms of Article 59–61 or 64 of the SCC[^301];
 - b. has seriously or repeatedly violated or represented a threat to public security and order in Switzerland or abroad or represented a threat to internal or the external security; or
-- c.[^265] has made their removal impossible by their own conduct.
+- c.[^302] has made their removal impossible by their own conduct.
 
-<sup>8</sup> Refugees for whom there are reasons for refusing asylum in accordance with Articles 53 and 54 AsylA[^266] shall be granted temporary admission.
+<sup>8</sup> Refugees for whom there are reasons for refusing asylum in accordance with Articles 53 and 54 AsylA[^303] shall be granted temporary admission.
 
-<sup>9</sup> Temporary admission shall not be granted or shall expire if an order for expulsion from Switzerland under Article 66*a* or 66*a*<sup>bis</sup> SCC or Article 49*a* or 49*a*<sup>bis</sup> MCC[^267], or an expulsion order under Article 68 of this Act becomes legally enforceable.[^268]
+<sup>9</sup> Temporary admission shall not be granted or shall expire if an order for expulsion from Switzerland under Article 66*a* or 66*a*<sup>bis</sup> SCC or Article 49*a* or 49*a*<sup>bis</sup> MCC[^304], or an expulsion order under Article 68 of this Act becomes legally enforceable.[^305]
 
-<sup>10</sup> The cantonal authorities may conclude integration agreements with temporarily admitted persons if there is a special need for integration in accordance with the criteria set out in Article 58*a*.[^269]
+<sup>10</sup> The cantonal authorities may conclude integration agreements with temporarily admitted persons if there is a special need for integration in accordance with the criteria set out in Article 58*a*.[^306]
 
 ###### Art. 84 Termination of temporary admission
 
 <sup>1</sup> SEM periodically examines whether the requirements for temporary admission are still met.
 
-<sup>2</sup> SEM shall revoke temporary admission and order the enforcement of removal if the requirements are no longer met.[^270]
+<sup>2</sup> SEM shall revoke temporary admission and order the enforcement of removal if the requirements are no longer met.[^307]
 
-<sup>3</sup> At the request of the cantonal authorities, fedpol or the FIS, SEM may revoke temporary admission due to the unreasonableness or impossibility of enforcement (Art. 83 paras 2 and 4) and order the enforcement of removal if there are grounds in terms of Article 83 paragraph 7.[^271]
+<sup>3</sup> At the request of the cantonal authorities, fedpol or the FIS, SEM may revoke temporary admission due to the unreasonableness or impossibility of enforcement (Art. 83 paras 2 and 4) and order the enforcement of removal if there are grounds in terms of Article 83 paragraph 7.[^308]
 
-<sup>4</sup> Temporary admission expires in the event of definitive departure, an unauthorised stay abroad of more than two months, or on the granting of a residence permit.[^272]
+<sup>4</sup> Temporary admission expires in the event of definitive departure, an unauthorised stay abroad of more than two months, or on the granting of a residence permit.[^309]
 
 <sup>5</sup> Applications for a residence permit made by temporarily admitted foreign nationals who have resided in Switzerland for more than five years are closely examined relating to integration, family circumstances and the reasonableness of return to the country of origin.
 
@@ -1467,27 +1611,27 @@ Temporary admission shall not be ordered in terms of paragraphs 2 and 4 if the p
 
 <sup>1</sup> The permit for temporarily admitted persons (Art. 41 para. 2) is issued by the canton of residence for a maximum of twelve months for control purposes and is extended subject to the reservation of Article 84.
 
-<sup>2</sup> For the allocation of temporarily admitted persons, Article 27 AsylA[^273] applies *mutatis mutandis*.
+<sup>2</sup> For the allocation of temporarily admitted persons, Article 27 AsylA[^310] applies *mutatis mutandis*.
 
-<sup>3 and <sup>4</sup></sup> …[^274]
+<sup>3 and <sup>4</sup></sup> …[^311]
 
-<sup>5</sup> Temporarily admitted persons are free to choose their place of residence within their current canton or the canton to which they are allocated. The cantonal authorities may allocate a place or residence or accommodation to temporarily admitted persons who are not recognised as refugees, and who are in receipt of social assistance.[^275]
+<sup>5</sup> Temporarily admitted persons are free to choose their place of residence within their current canton or the canton to which they are allocated. The cantonal authorities may allocate a place or residence or accommodation to temporarily admitted persons who are not recognised as refugees, and who are in receipt of social assistance.[^312]
 
-<sup>6</sup> ...[^276]
+<sup>6</sup> ...[^313]
 
-<sup>7</sup> …[^277]
+<sup>7</sup> …[^314]
 
-<sup>7bis and <sup>7ter</sup></sup> …[^278]
+<sup>7bis and <sup>7ter</sup></sup> …[^315]
 
-<sup>8</sup> …[^279]
+<sup>8</sup> …[^316]
 
-###### Art. 85a[^280] Right to work
+###### Art. 85a[^317] Right to work
 
-<sup>1</sup> Temporarily admitted persons may work anywhere in Switzerland. In the case of salaried employment, the salary and working conditions customary in the location, profession and sector concerned must be complied with (Art. 22). In the case of temporarily admitted refugees, Article 61 AsylA applies[^281].[^282]
+<sup>1</sup> Temporarily admitted persons may work anywhere in Switzerland. In the case of salaried employment, the salary and working conditions customary in the location, profession and sector concerned must be complied with (Art. 22). In the case of temporarily admitted refugees, Article 61 AsylA applies[^318].[^319]
 
 <sup>2</sup>
 
-Advance notice of the start and end of salaried employment and any change of job must be given to the authority designated by a canton as responsible for the place of work. The notice must contain the following information in particular:[^283]
+Advance notice of the start and end of salaried employment and any change of job must be given to the authority designated by a canton as responsible for the place of work. The notice must contain the following information in particular:[^320]
 
 - a. the identity and salary of the employed person;
 - b. the activity carried out;
@@ -1495,7 +1639,7 @@ Advance notice of the start and end of salaried employment and any change of job
 
 <sup>3</sup> The employer must attach a declaration to the notice, stating that it is aware of the salary and employment conditions customary for the location, profession and sector, and undertaking to comply with such conditions.
 
-<sup>3bis</sup> In the case of self-employed work, notice must be given by the person concerned. The notice must in particular contain the information specified in paragraph 2.[^284]
+<sup>3bis</sup> In the case of self-employed work, notice must be given by the person concerned. The notice must in particular contain the information specified in paragraph 2.[^321]
 
 <sup>4</sup> The authority referred to in paragraph 2 shall immediately send a copy of the report to the supervisory bodies responsible for verifying compliance with the salary and employment conditions.
 
@@ -1503,7 +1647,7 @@ Advance notice of the start and end of salaried employment and any change of job
 
 <sup>6</sup> The Federal Council shall regulate the reporting procedure.
 
-###### Art. 85b[^285] Change of canton
+###### Art. 85b[^322] Change of canton
 
 <sup>1</sup> If temporarily admitted persons wish to move their place of residence to another canton, they must submit a request for a change of canton to SEM. SEM shall consult the canton concerned.
 
@@ -1525,7 +1669,7 @@ If a temporarily admitted person has permanent employment in another canton or i
 
 <sup>5</sup> A change of canton by temporarily admitted refugees is governed by Article 37 paragraph 2.
 
-###### Art. 85c[^286] Family reunification
+###### Art. 85c[^323] Family reunification
 
 <sup>1</sup>
 
@@ -1535,26 +1679,26 @@ The spouse of a temporarily admitted persons and their unmarried children under 
 - b. suitable housing is available;
 - c. the family does not depend on social assistance;
 - d. they can communicate in the national language spoken at the place of residence or have registered for a related language support programme; and
-- e. the family member they are joining is not claiming annual supplementary benefits under the SBA[^287] or would not be entitled to receive such benefits because of family reunification.
+- e. the family member they are joining is not claiming annual supplementary benefits under the SBA[^324] or would not be entitled to receive such benefits because of family reunification.
 
 <sup>2</sup> In the case of single children under the age of 18, the requirement set out in paragraph 7 letter d does not apply. The requirement of Article 49*a* paragraph 2 may be also waived for good cause.
 
-<sup>3</sup> If, on assessing the reunification in accordance with paragraph 1, SEM has reason to believe that there are grounds under Article 105 number 5 or 105*a* CC[^288] for the marriage to be annulled, they shall report this to the competent authority under Article 106 CC.[^289] The request for the reunification of spouses is suspended until this authority makes its decision. If the authority raises an action for annulment, the request is suspended until a legally binding judgment has been issued.
+<sup>3</sup> If, on assessing the reunification in accordance with paragraph 1, SEM has reason to believe that there are grounds under Article 105 number 5 or 105*a* CC[^325] for the marriage to be annulled, they shall report this to the competent authority under Article 106 CC.[^326] The request for the reunification of spouses is suspended until this authority makes its decision. If the authority raises an action for annulment, the request is suspended until a legally binding judgment has been issued.
 
 ###### Art. 86 Social assistance and health insurance
 
-<sup>1</sup> The cantons shall regulate the terms and the payment of social assistance and emergency aid for temporarily admitted persons. The provisions of Articles 80*a*–84 AsylA[^290] relating to asylum seekers apply. Support for temporarily admitted persons is normally provided in the form of benefits in kind. The level of support is less than that offered to persons resident in Switzerland.[^291]
+<sup>1</sup> The cantons shall regulate the terms and the payment of social assistance and emergency aid for temporarily admitted persons. The provisions of Articles 80*a*–84 AsylA[^327] relating to asylum seekers apply. Support for temporarily admitted persons is normally provided in the form of benefits in kind. The level of support is less than that offered to persons resident in Switzerland.[^328]
 
 <sup>1bis</sup>
 
 The same provisions on social assistance standards apply to the following persons as for refugees who have been granted asylum in Switzerland:
 
 - a. temporarily admitted refugees;
-- b.[^292] refugees subject to a legally enforceable order for expulsion from Switzerland under Article 66*a* or 66*a*<sup>bis</sup> SCC[^293] or Article 49*a* or 49*a*<sup>bis</sup> MCC[^294], or a legally enforceable expulsion order under Article 68 of this Act;
+- b.[^329] refugees subject to a legally enforceable order for expulsion from Switzerland under Article 66*a* or 66*a*<sup>bis</sup> SCC[^330] or Article 49*a* or 49*a*<sup>bis</sup> MCC[^331], or a legally enforceable expulsion order under Article 68 of this Act;
 - c. stateless persons in accordance with Article 31 paragraphs 1 and 2; and
-- d.[^295] stateless persons subject to a legally enforceable order for expulsion from Switzerland under Article 66*a* or 66*a*<sup>bis</sup> SCC or Article 49*a* or 49*a*<sup>bis</sup> MCC, or a legally enforceable expulsion order under Article 68 of this Act.[^296]
+- d.[^332] stateless persons subject to a legally enforceable order for expulsion from Switzerland under Article 66*a* or 66*a*<sup>bis</sup> SCC or Article 49*a* or 49*a*<sup>bis</sup> MCC, or a legally enforceable expulsion order under Article 68 of this Act.[^333]
 
-<sup>2</sup> In relation to compulsory health insurance for temporarily admitted persons, the corresponding provisions for asylum seekers in accordance with the AsylA and the Federal Act of 18 March 1994[^297] on Health Insurance apply.
+<sup>2</sup> In relation to compulsory health insurance for temporarily admitted persons, the corresponding provisions for asylum seekers in accordance with the AsylA and the Federal Act of 18 March 1994[^334] on Health Insurance apply.
 
 ###### Art. 87 Federal subsidies
 
@@ -1562,24 +1706,24 @@ The same provisions on social assistance standards apply to the following person
 
 The Confederation pays the cantons:
 
-- a.[^298] a flat-rate payment for every temporarily admitted person in accordance with Articles 88 paragraphs 1 and 2 and 89 AsylA[^299];
-- b.[^300] a flat-rate payment in accordance with Articles 88 paragraph 3 and 89 AsylA for every temporarily admitted refugee and every stateless person in accordance with Article 31 paragraph 2;
-- c.[^301] the flat-rate payment in accordance with Article 88 paragraph 4 AsylA for persons whose preliminary admission has been revoked in a legally binding decision, unless this payment was made previously;
-- d.[^302] a flat-rate payment in accordance with Articles 88 paragraph 3 and 89 AsylA for every stateless person in accordance with Article 31 paragraph 1 and every stateless person subject to a legally enforceable order for expulsion from Switzerland under Article 66*a* or 66*a*<sup>bis</sup> SCC[^303] or Article 49*a* or 49*a*<sup>bis</sup> MCC[^304] or a legally enforceable expulsion order under Article 68 of this Act.
+- a.[^335] a flat-rate payment for every temporarily admitted person in accordance with Articles 88 paragraphs 1 and 2 and 89 AsylA[^336];
+- b.[^337] a flat-rate payment in accordance with Articles 88 paragraph 3 and 89 AsylA for every temporarily admitted refugee and every stateless person in accordance with Article 31 paragraph 2;
+- c.[^338] the flat-rate payment in accordance with Article 88 paragraph 4 AsylA for persons whose preliminary admission has been revoked in a legally binding decision, unless this payment was made previously;
+- d.[^339] a flat-rate payment in accordance with Articles 88 paragraph 3 and 89 AsylA for every stateless person in accordance with Article 31 paragraph 1 and every stateless person subject to a legally enforceable order for expulsion from Switzerland under Article 66*a* or 66*a*<sup>bis</sup> SCC[^340] or Article 49*a* or 49*a*<sup>bis</sup> MCC[^341] or a legally enforceable expulsion order under Article 68 of this Act.
 
 <sup>2</sup> The assumption of departure costs and payment of return assistance are governed by Articles 92 and 93 AsylA.
 
-<sup>3</sup> Flat-rate payments in terms of paragraph 1 letters a and b are made for a maximum of seven years after entry.[^305]
+<sup>3</sup> Flat-rate payments in terms of paragraph 1 letters a and b are made for a maximum of seven years after entry.[^342]
 
-<sup>4</sup> Flat-rate payments in terms of paragraph 1 letter d are made for a maximum of five years after recognition of statelessness.[^306]
+<sup>4</sup> Flat-rate payments in terms of paragraph 1 letter d are made for a maximum of five years after recognition of statelessness.[^343]
 
-###### Art. 88[^307] Special charge on assets
+###### Art. 88[^344] Special charge on assets
 
-<sup>1</sup> Temporarily admitted persons shall be subject to the obligation to pay the special charge on assets in accordance with Article 86 AsylA[^308]. The provisions of the 2<sup>nd</sup> section of Chapter 5, Chapter 10 and Article 112*a* of the AsylA apply.
+<sup>1</sup> Temporarily admitted persons shall be subject to the obligation to pay the special charge on assets in accordance with Article 86 AsylA[^345]. The provisions of the 2<sup>nd</sup> section of Chapter 5, Chapter 10 and Article 112*a* of the AsylA apply.
 
 <sup>2</sup> The obligation to pay the special charge applies for a maximum of ten years from the date of entry.
 
-###### Art. 88a[^309] Registered partnerships
+###### Art. 88a[^346] Registered partnerships
 
 The provisions of this Chapter on foreign spouses apply *mutatis mutandis* to registered same-sex partnerships.
 
@@ -1605,26 +1749,33 @@ Foreign nationals and third parties involved in proceedings under this Act are o
 
 <sup>2</sup> Any person who obtains a cross-border service must inspect the identity card of the person providing the service or check with the competent authorities to ascertain that this person is entitled to work in Switzerland.
 
-## Section 2 Obligations of Carriers[^310]
+## Section 2 Obligations of Carriers[^347]
 
-###### Art. 92[^311] Duty of care
+###### Art. 92[^348] Air carriers’ duty of care[^349]
 
-<sup>1</sup> Air carriers transporting persons must take all reasonable measures to ensure that they only transport persons who possess the required travel documents, ETIAS travel authorisations, visas and residence documents to enter the Schengen area or to travel through international transit zones of the airports.[^312]
+<sup>1</sup> Air carriers transporting persons must take all reasonable measures to ensure that they only transport persons who possess the required travel documents, ETIAS travel authorisations, visas and residence documents to enter the Schengen area or to travel through international transit zones of the airports.[^350]
+
+<sup>1bis</sup>
+
+They must ensure that they do not transport any persons who are subject to an entry restriction or a further measure:
+
+- a. imposed under Article 65*a*; or
+- b. applicable under an agreement with the European Union.[^351]
 
 <sup>2</sup> The Federal Council shall regulate the extent of the duty of care.
 
-###### Art. 92a[^313] Air carriers' duty to provide data
+###### Art. 92a[^352] Air carriers' duty to provide data
 
-<sup>1</sup> In order to improve border controls and to combat unlawful entry into the Schengen area and transit through the international transit zones of the airports, at the request of the border control authorities SEM may require air carriers to provide personal data on the passengers it is carrying and data on the flight to SEM or to the authority responsible for the border controls. The data must be transmitted immediately after departure.[^314]
+<sup>1</sup> In order to improve border controls and to combat unlawful entry into the Schengen area and transit through the international transit zones of the airports, at the request of the authorities responsible for border controls SEM may require air carriers to provide personal data on the passengers it is carrying and data on the flight to SEM or to the authority responsible for the border controls.[^353]
 
 <sup>1bis</sup>
 
 SEM may extend the duty to provide data to other flights:
 
 - a. at the request of fedpol: to combat international organised crime and terrorism;
-- b. at the request of the FIS: to respond to threats to internal and external security that arise from terrorism, espionage and preparations for illegal trading in weapons and radioactive materials and illegal technology transfers.[^315]
+- b. at the request of the FIS: to respond to threats to internal and external security that arise from terrorism, espionage and preparations for illegal trading in weapons and radioactive materials and illegal technology transfers.[^354]
 
-<sup>1ter</sup> The data must be transmitted immediately after departure.[^316]
+<sup>1ter</sup> The data must be transmitted immediately after departure.[^355]
 
 <sup>2</sup>
 
@@ -1646,7 +1797,7 @@ The duty to provide data applies to the following data categories:
 - f. number of persons carried on the flight concerned;
 - g. planned date and time of departure and arrival.
 
-<sup>4</sup> The air carriers shall inform the data subjects in accordance with Article 19 of the Data Protection Act of 25 September 2020[^317] (FADP).[^318]
+<sup>4</sup> The air carriers shall inform the data subjects in accordance with Article 19 of the Data Protection Act of 25 September 2020[^356] (FADP).[^357]
 
 <sup>5</sup> Orders imposing or lifting the duty to provide data are made as general rulings and are published in the Federal Gazette. Appeals against such rulings do not have suspensive effect.
 
@@ -1657,9 +1808,9 @@ Air carriers may retain the data in accordance with paragraph 3 solely for evide
 - a. when it is established that SEM will not open proceedings for a violation of the duty to provide data, or two years after the date of the flight at the latest;
 - b. on the day after the ruling pursuant to Article 122*b* takes full legal effect.
 
-###### Art. 93[^319] Obligation to provide assistance and to cover costs
+###### Art. 93[^358] Obligation to provide assistance and to cover costs
 
-<sup>1</sup> The air carrier is obliged at the request of the competent federal or cantonal authorities to provide immediate assistance to any passengers that it is carrying who are denied entry to the Schengen area.[^320]
+<sup>1</sup> The air carrier is obliged at the request of the competent federal or cantonal authorities to provide immediate assistance to any passengers that it is carrying who are denied entry to the Schengen area.[^359]
 
 <sup>2</sup>
 
@@ -1670,19 +1821,19 @@ The obligation to provide assistance covers:
 
 <sup>3</sup>
 
-If the air carrier is unable to provide evidence that it has fulfilled its duty of care, it must additionally bear:[^321]
+If the air carrier is unable to provide evidence that it has fulfilled its duty of care, it must additionally bear:[^360]
 
 - a. the uncovered subsistence and care costs that have been covered by the Confederation or the canton for a period of stay of up to six months, including the costs for detention under the law on foreign nationals;
 - b. the attendance costs;
 - c. the deportation costs.
 
-<sup>4</sup> Paragraph 3 does not apply if the person being transported has been granted entry to Switzerland in terms of Article 22 AsylA[^322]. The Federal Council may provide for further exceptions, in particular for exceptional circumstances such as war or natural disasters.[^323]
+<sup>4</sup> Paragraph 3 does not apply if the person being transported has been granted entry to Switzerland in terms of Article 22 AsylA[^361]. The Federal Council may provide for further exceptions, in particular for exceptional circumstances such as war or natural disasters.[^362]
 
 <sup>5</sup> The Federal Council may stipulate a flat-rate charge based on the expected costs.
 
 <sup>6</sup> It may request security for the payment of costs.
 
-###### Art. 94[^324] Cooperation with the authorities
+###### Art. 94[^363] Cooperation with the authorities
 
 <sup>1</sup> The air carriers shall cooperate with the competent federal and cantonal authorities. The modalities of this cooperation may be stipulated in the operating licence or in an agreement between SEM and the carrier.
 
@@ -1695,11 +1846,11 @@ The following may also be stipulated in the operating licence or agreement in pa
 
 <sup>3</sup> If special measures under paragraph 2 letter a are stipulated, the operating licence or the agreement may provide that any amount that an air carrier must pay under Article 122*a* paragraph 1 be reduced by up to a half.
 
-###### Art. 95[^325] Other carriers
+###### Art. 95[^364] Other carriers
 
-The Federal Council may make other commercial carriers subject to Articles 92–94, 122*a* and 122*c* if Swiss national borders become a Schengen external border. In doing so, it shall take account of the requirements of Article 26 of the Convention of 19 June 1990[^326] implementing the Schengen Agreement (Schengen Convention).
+The Federal Council may make other commercial carriers subject to Articles 92–94, 122*a* and 122*c* if Swiss land borders become a Schengen external border. In doing so, it shall take account of the requirements of Article 26 of the Convention of 19 June 1990[^365] implementing the Schengen Agreement.
 
-## Section 3[^327] Obligations of Airport Operators
+## Section 3[^366] Obligations of Airport Operators
 
 ###### Art. 95a Provision of accommodation by airport operators
 
@@ -1709,11 +1860,11 @@ Airport operators are obliged to provide suitable and reasonably priced accommod
 
 ###### Art. 96 Exercise of discretion
 
-<sup>1</sup> In exercising discretion, the competent authorities shall take account of public interests and personal circumstances as well as the integration of foreign nationals.[^328]
+<sup>1</sup> In exercising discretion, the competent authorities shall take account of public interests and personal circumstances as well as the integration of foreign nationals.[^367]
 
 <sup>2</sup> If a measure is competent, but the circumstances are not appropriate, the person concerned may be issued with a warning on pain of this penalty.
 
-###### Art. 97 Administrative assistance and disclosure of personal data[^329]
+###### Art. 97 Administrative assistance and disclosure of personal data[^368]
 
 <sup>1</sup> The authorities entrusted with the implementation of this Act shall support each other in the fulfilment of their tasks. They shall provide the required information and on request allow the inspection of official files.
 
@@ -1727,69 +1878,69 @@ The Federal Council shall determine what data must be reported to the authoritie
 - b. civil and criminal judgements;
 - c. changes in connection with civil status or in the case of refusal to permit a marriage;
 - d. a claim for social assistance;
-- d<sup>bis</sup>.[^330] a claim for unemployment benefit;
-- d<sup>ter</sup>.[^331] a claim for supplementary benefits in accordance with the SBA[^332];
-- d<sup>quater</sup>.[^333] disciplinary measures by school authorities;
-- d<sup>quinquies</sup>.[^334] measures taken by child and adult protection authorities;
-- e.[^335] other decisions indicating a special need for integration in accordance with the criteria set out in Article 58*a*;
-- f.[^336] ...
+- d<sup>bis</sup>.[^369] a claim for unemployment benefit;
+- d<sup>ter</sup>.[^370] a claim for supplementary benefits in accordance with the SBA[^371];
+- d<sup>quater</sup>.[^372] disciplinary measures by school authorities;
+- d<sup>quinquies</sup>.[^373] measures taken by child and adult protection authorities;
+- e.[^374] other decisions indicating a special need for integration in accordance with the criteria set out in Article 58*a*;
+- f.[^375] ...
 
-<sup>4</sup> If an authority in accordance with paragraph 1 receives data pursuant to Article 26*a* SBA about a claim for supplementary benefits, it shall automatically notify the body responsible for determining and paying out the supplementary benefits of the possibility that the residence permit will not be extended or will be revoked.[^337]
+<sup>4</sup> If an authority in accordance with paragraph 1 receives data pursuant to Article 26*a* SBA about a claim for supplementary benefits, it shall automatically notify the body responsible for determining and paying out the supplementary benefits of the possibility that the residence permit will not be extended or will be revoked.[^376]
 
 ###### Art. 98 Allocation of tasks
 
 <sup>1</sup> SEM is responsible for all tasks that are not expressly reserved to other federal authorities or the cantonal authorities.
 
-<sup>2</sup> The Federal Council shall regulate the entry and exit, admission as well as residency of the persons benefiting from privileges, immunities and facilities in accordance with Article 2 paragraph 2 of the Host State Act of 22 June 2007[^338].[^339]
+<sup>2</sup> The Federal Council shall regulate the entry and exit, admission as well as residency of the persons benefiting from privileges, immunities and facilities in accordance with Article 2 paragraph 2 of the Host State Act of 22 June 2007[^377].[^378]
 
 <sup>3</sup> The cantons shall designate the authorities who are responsible for the tasks that have been entrusted to them.
 
-###### Art. 98a[^340] Use of police control and restraint techniques and police measures by the enforcement authorities
+###### Art. 98a[^379] Use of police control and restraint techniques and police measures by the enforcement authorities
 
-The persons entrusted with the enforcement of this Act may use police control and restraint techniques and police measures in order to fulfil their duties, provided it is justified by the legal interests to be protected. The Use of Force Act of 20 March 2008[^341] applies.
+The persons entrusted with the enforcement of this Act may use police control and restraint techniques and police measures in order to fulfil their duties, provided it is justified by the legal interests to be protected. The Use of Force Act of 20 March 2008[^380] applies.
 
-###### Art. 98b[^342] Delegation of duties to third parties in the visa procedure
+###### Art. 98b[^381] Delegation of duties to third parties in the visa procedure
 
 <sup>1</sup>
 
 The FDFA in consultation with SEM may authorise third parties to carry out the following tasks in relation to the visa procedure:
 
 - a. arrangement of appointments with a view to granting a visa;
-- b.[^343] receiving documents (visa application form, travel document, supporting documents);
-- b<sup>bis</sup>.[^344] verifying the authenticity, integrity and validity of the travel document and checking the quality and accuracy of the documents presented;
+- b.[^382] receiving documents (visa application form, travel document, supporting documents);
+- b<sup>bis</sup>.[^383] verifying the authenticity, integrity and validity of the travel document and checking the quality and accuracy of the documents presented;
 - c. charging fees;
-- d.[^345] recording biometric data;
-- e.[^346] returning the travel document to the holder at the end of the procedure.
+- d.[^384] recording biometric data;
+- e.[^385] returning the travel document to the holder at the end of the procedure.
 
 <sup>2</sup> The FDFA and SEM shall ensure that the third parties to whom duties are delegated comply with the regulations on data protection and security.
 
 <sup>3</sup> The Federal Council shall determine the conditions under which third parties may be delegated duties in accordance with paragraph 1.
 
-###### Art. 98c[^347] Cooperation and coordination with fedpol
+###### Art. 98c[^386] Cooperation and coordination with fedpol
 
 <sup>1</sup> SEM shall work with fedpol within the scope of its statutory duties in relation to combating terrorism.
 
 <sup>2</sup> It shall coordinate the measures within its sphere of responsibility with fedpol’s preventive police and administrative measures.
 
-###### Art. 98d[^348] Security duties of the migration authorities
+###### Art. 98d[^387] Security duties of the migration authorities
 
 SEM and the cantonal authorities that are responsible for implementing this Act shall assess within the scope of their duties and responsibilities whether foreign nationals pose a risk to Switzerland’s internal or external security or its international relations. In the case of police alerts, fedpol shall be notified. If required, further cantonal authorities that are involved may be notified.
 
-###### Art. 99[^349] Approval procedure
+###### Art. 99[^388] Approval procedure
 
 <sup>1</sup> The Federal Council shall determine the cases in which the granting of short stay, residence and settlement permits and cantonal preliminary labour market decisions are to be submitted to SEM for approval.
 
 <sup>2</sup> SEM may refuse to approve the decision of a cantonal administrative or appellate authority or make the decision subject to a time limit or to conditions and requirements.
 
-###### Art. 100 International agreements[^350]
+###### Art. 100 International agreements[^389]
 
 <sup>1</sup> The Federal Council shall encourage bilateral and multilateral migration partnerships with other states. It may conclude agreements to improve cooperation in the field of migration as well as to reduce illegal migration and its negative consequences.
 
 <sup>2</sup>
 
-The Federal Council may conclude agreements with foreign states or international organisations on:[^351]
+The Federal Council may conclude agreements with foreign states or international organisations on:[^390]
 
-- a. the requirement to obtain a visa and the conduct of border controls;
+- a.[^391] the requirement to obtain a visa and the conduct of border controls;
 - b. the readmission and transit of persons residing without authorisation in Switzerland;
 - c. the transit with police escort of persons in terms of readmission and transit agreements including the legal status of persons accompanying the contractual parties;
 - d. the period of residence required before a settlement permit is granted;
@@ -1798,21 +1949,21 @@ The Federal Council may conclude agreements with foreign states or international
 - g. cross-border services;
 - h. the legal status of persons in accordance with Article 98 paragraph 2.
 
-<sup>3</sup> In the case of readmission and transit agreements, it may in terms of its responsibilities grant or withhold services and advantages. In doing so, it shall take account of obligations under international law as well as the all the relations Switzerland has with the affected state.[^352]
+<sup>3</sup> In the case of readmission and transit agreements, it may in terms of its responsibilities grant or withhold services and advantages. In doing so, it shall take account of obligations under international law as well as the all the relations Switzerland has with the affected state.[^392]
 
-<sup>4</sup> The responsible departments may enter into agreements with foreign authorities or international organisations on the technical implementation of agreements in accordance with paragraph 2.[^353]
+<sup>4</sup> The responsible departments may enter into agreements with foreign authorities or international organisations on the technical implementation of agreements in accordance with paragraph 2.[^393]
 
-<sup>5</sup> Until the conclusion of a readmission agreement pursuant to paragraph 2 letter b, the FDJP may enter into agreements with the competent foreign authorities and in consultation with the FDFA in which organisational issues connected with the return of foreign nationals to their native countries and with return assistance and reintegration are regulated.[^354]
+<sup>5</sup> Until the conclusion of a readmission agreement pursuant to paragraph 2 letter b, the FDJP may enter into agreements with the competent foreign authorities and in consultation with the FDFA in which organisational issues connected with the return of foreign nationals to their native countries and with return assistance and reintegration are regulated.[^394]
 
-###### Art. 100a[^355] Use of documentation advisers
+###### Art. 100a[^395] Use of documentation advisers
 
 <sup>1</sup> In order to combat illegal migration, use may be made of documentation advisers.
 
-<sup>2</sup> Documentation advisers shall in particular provide support in checking documents to the authorities responsible for border controls, air carriers and foreign representations. They shall act only in an advisory capacity and shall not exercise any sovereign function.
+<sup>2</sup> Documentation advisers shall in particular provide support in checking documents to the authorities responsible for border controls, air carriers and foreign representations.[^396] They shall act only in an advisory capacity and shall not exercise any sovereign function.
 
 <sup>3</sup> The Federal Council may enter into agreements on the use of documentation advisers with foreign States.
 
-###### Art. 100b[^356] Federal Commission on Migration[^357]
+###### Art. 100b[^397] Federal Commission on Migration[^398]
 
 <sup>1</sup> The Federal Council shall appoint an advisory commission comprising foreign and Swiss nationals.
 
@@ -1824,33 +1975,33 @@ The Federal Council may conclude agreements with foreign states or international
 
 <sup>5</sup> The Federal Council may assign additional tasks to the Commission.
 
-# Chapter 14 Data Processing and Data Protection[^358]
+# Chapter 14 Data Processing and Data Protection[^399]
 
-###### Art. 101[^359] Data processing
+###### Art. 101[^400] Data processing
 
-<sup>1</sup> SEM, the cantonal immigration authorities and, where it has jurisdiction, the Federal Administrative Court may process or instruct someone else to process personal data, including sensitive personal data, of foreign nationals and third parties involved in procedures in accordance with this Act, insofar as they need these data to fulfil their statutory duties.[^360]
+<sup>1</sup> SEM, the cantonal immigration authorities and, where it has jurisdiction, the Federal Administrative Court may process or instruct someone else to process personal data, including sensitive personal data, of foreign nationals and third parties involved in procedures in accordance with this Act, insofar as they need these data to fulfil their statutory duties.[^401]
 
 <sup>2</sup> The authority responsible for processing the data shall ensure that the processing of personal data in SEM information systems and in the Schengen/Dublin information systems is proportionate to the objectives pursued and is only carried out insofar as it is necessary for the fulfilment of its tasks.
 
-###### Art. 102 Data collection for the purpose of identification and determining age[^361]
+###### Art. 102 Data collection for the purpose of identification and determining age[^402]
 
-<sup>1</sup> When verifying entry requirements and in procedures concerning foreign nationals, the competent authorities may in individual cases collect and record biometric data pertaining to foreign nationals for identification purposes. For specific categories of persons, collection and recording may be carried out systematically.[^362]
+<sup>1</sup> When verifying entry requirements and in procedures concerning foreign nationals, the competent authorities may in individual cases collect and record biometric data pertaining to foreign nationals for identification purposes. For specific categories of persons, collection and recording may be carried out systematically.[^403]
 
-<sup>1bis</sup> If there are indications that an alleged foreign minor has reached the age of majority, the competent authorities may arrange an expert report on that person's age.[^363]
+<sup>1bis</sup> If there are indications that an alleged foreign minor has reached the age of majority, the competent authorities may arrange an expert report on that person's age.[^404]
 
-<sup>2</sup> The Federal Council shall determine the categories of persons for which data may be recorded systematically and which biometric data shall be collected in accordance with paragraph 1; it shall regulate access to this data.[^364]
+<sup>2</sup> The Federal Council shall determine the categories of persons for which data may be recorded systematically and which biometric data shall be collected in accordance with paragraph 1; it shall regulate access to this data.[^405]
 
-###### Art. 102a[^365] Biometric data for identity cards
+###### Art. 102a[^406] Biometric data for identity cards
 
 <sup>1</sup> The competent authority may save and store the biometric data required for the issue of the foreign national identity cards.
 
-<sup>2</sup> The task of recording biometric data and forwarding identity card data to the issuing body may be delegated wholly or in part to third parties.[^366]
+<sup>2</sup> The task of recording biometric data and forwarding identity card data to the issuing body may be delegated wholly or in part to third parties.[^407]
 
-<sup>3</sup> The competent authority may process biometric data already recorded in ZEMIS in order to issue or renew a travel document.[^367]
+<sup>3</sup> The competent authority may process biometric data already recorded in ZEMIS in order to issue or renew a travel document.[^408]
 
-<sup>4</sup> The biometric data required for the issue of an identity card shall be updated every five years. The Federal Council may specify a shorter period for the updating of data if this is required due to changes in the facial features of the person concerned.[^368]
+<sup>4</sup> The biometric data required for the issue of an identity card shall be updated every five years. The Federal Council may specify a shorter period for the updating of data if this is required due to changes in the facial features of the person concerned.[^409]
 
-###### Art. 102b[^369] Verifying the identity of the identity card holder
+###### Art. 102b[^410] Verifying the identity of the identity card holder
 
 <sup>1</sup>
 
@@ -1860,11 +2011,11 @@ The following authorities are authorised to read the data stored on the chip in 
 - b. the cantonal and communal police;
 - c. the cantonal and communal migration authorities.
 
-<sup>2</sup> The Federal Council may authorise airlines, airport operators and other agencies that must verify the identity of persons to read the fingerprints stored on the data chip in order to carry out checks on persons.
+<sup>2</sup> The Federal Council may authorise air carriers, aerodrome operators and other agencies that must verify the identity of persons to read the fingerprints stored on the data chip for this purpose.[^411]
 
-###### Art. 102c[^370] Disclosure of personal data abroad
+###### Art. 102c[^412] Disclosure of personal data abroad
 
-<sup>1</sup> In order to fulfil their duties, and in particular to combat criminal offences under this Act, SEM and the competent authorities of the cantons may disclose personal data of foreign nationals to foreign authorities and international organisations entrusted with corresponding duties provided the requirements of Article 16 FADP[^371] are met.[^372]
+<sup>1</sup> In order to fulfil their duties, and in particular to combat criminal offences under this Act, SEM and the competent authorities of the cantons may disclose personal data of foreign nationals to foreign authorities and international organisations entrusted with corresponding duties provided the requirements of Article 16 FADP[^413] are met.[^414]
 
 <sup>2</sup>
 
@@ -1879,7 +2030,7 @@ The following personal data may be disclosed:
 - g. information on the places of stay and routes travelled;
 - h. information on the regulation of the period of stay and the visas granted.
 
-###### Art. 102d[^373] Disclosure of personal data to the native country or country of origin
+###### Art. 102d[^415] Disclosure of personal data to the native country or country of origin
 
 For the implementation of removals or expulsions to the native country or country of origin, the authority responsible for organising the departure may only disclose the following data to foreign authorities if this does not put the foreign national or their next of kin at risk:
 
@@ -1890,7 +2041,7 @@ For the implementation of removals or expulsions to the native country or countr
 - e. information on the state of health, as far as this is in the interests of the person concerned and the person has been informed about this;
 - f. the data required for ensuring entry to the destination country as well as for the security of the accompanying persons.
 
-###### Art. 102e[^374] Disclosure of personal data under readmission and transit agreements
+###### Art. 102e[^416] Disclosure of personal data under readmission and transit agreements
 
 <sup>1</sup> In order to implement the readmission and transit agreements mentioned in Article 100, SEM and the competent authorities of the cantons may also disclose the required personal data to states that do not provide a level of data protection equivalent to that in Switzerland.
 
@@ -1904,7 +2055,7 @@ For the purpose of the readmission of its citizens, the following data may be di
 - d. further data required for the identification of a person;
 - e. information on the state of health, as far as this is in the interests of the person concerned;
 - f. the data required for ensuring entry to the destination country as well as for the security of the accompanying persons;
-- g. information on criminal proceedings, insofar as this is required in specific cases to process readmission and to safeguard public security and order in the native country and provided the person is not endangered as a result; Article 2 of the Federal Act of 20 March 1981[^375] on International Mutual Assistance in Criminal Matters applies *mutatis mutandis*.
+- g. information on criminal proceedings, insofar as this is required in specific cases to process readmission and to safeguard public security and order in the native country and provided the person is not endangered as a result; Article 2 of the Federal Act of 20 March 1981[^417] on International Mutual Assistance in Criminal Matters applies *mutatis mutandis*.
 
 <sup>3</sup>
 
@@ -1916,13 +2067,13 @@ For the purpose of the transit of members of third countries, the following data
 
 <sup>4</sup> Purpose limitation, any security measures and the competent authorities must be defined in the readmission or transit agreement.
 
-###### Art. 103[^376]
+###### Art. 103[^418]
 
-# Chapter 14a Information Systems[^377]
+# Chapter 14a Information Systems[^419]
 
-## Section 1 <br>Information System on Refusals of Entry (INAD System)[^378]
+## Section 1 Information System on Refusals of Entry (INAD System)[^420]
 
-###### Art. 103a[^379] …[^380]
+###### Art. 103a[^421] …[^422]
 
 <sup>1</sup> SEM shall maintain an internal information system on refusals of entry in accordance with Article 65 (INAD System). It shall be used when imposing penalties for violations of the duty of care under Article 122*a*, and to compile statistics.
 
@@ -1937,36 +2088,36 @@ The system shall contain the following data on persons who have been refused ent
 
 <sup>3</sup> The data recorded in the system shall be anonymised after two years.
 
-<sup>4</sup> At the border crossing, the data contained in the biometric passport or on the participation card may be compared with the data in the computerised police search system (RIPOL) and the SIS.[^381]
+<sup>4</sup> At the border crossing, the data contained in the biometric passport or on the participation card may be compared with the data in the computerised police search system (RIPOL) and the SIS.[^423]
 
-## Section 2 Entry and Exit System (EES) and Automated Border Controls[^382]
+## Section 2 Entry and Exit System (EES) and Automated Border Controls[^424]
 
-###### Art. 103b[^383] Entry and exit system
+###### Art. 103b[^425] Entry and exit system
 
-<sup>1</sup> In accordance with Regulation (EU) 2017/2226[^384], the entry and exit system (EES) contains the personal data of third-country citizens who enter the Schengen area for a stay of a maximum of 90 days in any period of 180 days or whose entry into the Schengen area is refused.[^385]
+<sup>1</sup> In accordance with Regulation (EU) 2017/2226[^426], the entry and exit system (EES) contains the personal data of third-country nationals who enter the Schengen area for a stay of a maximum of 90 days in any period of 180 days or whose entry into the Schengen area is refused.[^427]
 
 <sup>2</sup>
 
 The following categories of data are transferred via the national interface to the EES:
 
-- a.[^386] identity data relating to the third-country citizens concerned and the data relating to the travel documents;
+- a.[^428] identity data relating to the third-country citizens concerned and the data relating to the travel documents;
 - b. facial image;
-- b<sup>bis</sup>.[^387] data on visas issued, if there is a visa requirement;
-- b<sup>ter</sup>.[^388] data on ETIAS travel authorisations issued, if there is an obligation to do so;
-- c. the time of entry into and exit from the Schengen area, the border crossing point and the authority responsible for the border checks;
+- b<sup>bis</sup>.[^429] data on visas issued, if there is a visa requirement;
+- b<sup>ter</sup>.[^430] data on ETIAS travel authorisations issued, if there is an obligation to do so;
+- c. the time of entry into and exit from the Schengen area, the border crossing point and the authority responsible for the border controls;
 - d. refusals of entry.
 
 <sup>3</sup> If third-country citizens are visa-exempt, in addition to the data under paragraph 2, the responsible authority shall fingerprint the persons concerned and transfer the fingerprints to the EES.
 
-<sup>4</sup> The EES data in accordance with paragraph 2 letters a and b and paragraph 3 shall be stored automatically in the Common Identity Repository (CIR).[^389]
+<sup>4</sup> The EES data in accordance with paragraph 2 letters a and b and paragraph 3 shall be stored automatically in the Common Identity Repository (CIR).[^431]
 
-###### Art. 103c[^390] Recording, consulting and processing data in the EES
+###### Art. 103c[^432] Recording, consulting and processing data in the EES
 
 <sup>1</sup>
 
-The following authorities may enter and process data in the EES online in accordance with Regulation (EU) 2017/2226[^391]:
+The following authorities may enter and process data in the EES online in accordance with Regulation (EU) 2017/2226[^433]:
 
-- a. the Border Guard and the cantonal police authorities responsible for the controlling the Schengen external borders: to fulfil their duties in relation to border control;
+- a.[^434] the Border Guard and the cantonal police authorities responsible for controlling the Schengen external borders: to fulfil their duties in relation to border controls;
 - b. SEM, the Swiss representations abroad and the missions, the cantonal migration authorities responsible for issuing visas and the communal authorities to which the cantons have delegated such responsibilities: in relation to the revocation, cancellation or extension of a visa or of a permitted stay of a maximum of 90 days in any period of 180 days;
 - c. the Border Guard, the cantonal and communal police authorities and the cantonal and communal migration authorities: to verify that a stay in Switzerland is lawful and to create and update the EES file.
 
@@ -1974,40 +2125,41 @@ The following authorities may enter and process data in the EES online in accord
 
 The following authorities may consult the data in the EES online:
 
-- a. the Border Guard and the cantonal police authorities responsible for controlling the Schengen external borders: to conduct the controls at the Schengen external border crossing points and on Swiss sovereign territory;
+- a.[^435] the Border Guard and the cantonal police authorities responsible for controlling the Schengen external borders: to conduct the border controls at Switzerland’s Schengen external borders;
 - b. SEM, the Swiss representations abroad and the missions, the cantonal migration authorities responsible for issuing visas and the communal authorities to which the cantons have delegated such responsibilities, the FDFA State Secretariat and Directorate of Political Affairs, and the Border Guard and the cantonal police border posts: in relation to the visa procedure via the Central Visa Information System (C-VIS) (Art. 109*a*);
 - c. the Border Guard, the cantonal and communal police authorities that carry out checks on persons, SEM and the cantonal and communal migration authorities: for the purpose of checking the requirements for entry or stay in Switzerland and in order to identify foreign nationals who may have been registered in the EES under another identity or who do not or no longer meet the requirements for entering or staying in Switzerland;
-- d.[^392] SEM: as part of the fulfilment of its tasks as the national unit for the European Travel Information and Authorisation System (ETIAS) (ETIAS National Unit).
+- d.[^436] SEM: as part of the fulfilment of its tasks as the national unit for the European Travel Information and Authorisation System (ETIAS) (ETIAS National Unit);
+- d<sup>bis</sup>.[^437] SEM, the Border Guard, the cantonal and communal police authorities that conduct checks on persons, and the competent cantonal migration authorities: to conduct screening in accordance with Articles 9*b* and 9*c* of this Act and Articles 21*a* and 26 paragraph 1<sup>bis</sup> AsylA[^438].
 
 <sup>3</sup> The authorities under paragraph 2 may consult the data online that the automated calculator under Article 11 of Regulation (EU) 2017/2226 provides.
 
 <sup>4</sup>
 
-The following authorities may request EES data from the central access point under paragraph 6 in order to prevent, detect or investigate terrorist or other serious offences:[^393]
+The following authorities may request EES data from the central access point under paragraph 6 in order to prevent, detect or investigate terrorist or other serious offences:[^439]
 
 - a. fedpol;
 - b. the FIS;
 - c. the Office of the Attorney General of Switzerland;
 - d. the cantonal police and prosecution authorities and the police authorities of the cities of Zurich, Winterthur, Lausanne, Chiasso and Lugano;
-- e.[^394] the employees of the Federal Office for Customs and Border Security (FOCBS) responsible for criminal prosecution.
+- e.[^440] the employees of the FOCBS responsible for criminal prosecution.
 
-<sup>5</sup> …[^395]
+<sup>5</sup> …[^441]
 
-<sup>6</sup> The central access point under Article 29 paragraph 3 of Regulation (EU) 2017/2226 is the fedpol Operations Centre.[^396]
+<sup>6</sup> The central access point under Article 29 paragraph 3 of Regulation (EU) 2017/2226 is the fedpol Operations Centre.[^442]
 
-###### Art. 103d[^397] Disclosure of EES data
+###### Art. 103d[^443] Disclosure of EES data
 
 <sup>1</sup> The data obtained from the EES may not in principle be disclosed to third countries, international organisations, private bodies or natural persons.
 
-<sup>2</sup> SEM may however disclose data to a state that is not bound by any of the Schengen Association Agreements, or an international organisation listed in Annex I of Regulation (EU) 2017/2226[^398] if this is required to prove the identity of a third-country citizen for the purpose of return and the conditions under Article 41 of Regulation (EU) 2017/2226 are met.
+<sup>2</sup> SEM may however disclose data to a state that is not bound by any of the Schengen Association Agreements, or an international organisation listed in Annex I of Regulation (EU) 2017/2226[^444] if this is required to prove the identity of a third-country citizen for the purpose of return and the conditions under Article 41 of Regulation (EU) 2017/2226 are met.
 
-<sup>3</sup> Article 110*h* applies to EES data stored in the CIR.[^399]
+<sup>3</sup> Article 110*h* applies to EES data stored in the CIR.[^445]
 
-###### Art. 103e[^400] Exchange of information with EU member states that do not apply Regulation (EU) 2017/2226
+###### Art. 103e[^446] Exchange of information with EU member states that do not apply Regulation (EU) 2017/2226
 
-The EU member states in which Regulation (EU) 2017/2226[^401] has not yet come into force or is not applicable may send their requests for information to the authorities under Article 103*c* paragraph 4.
+The EU member states in which Regulation (EU) 2017/2226[^447] has not yet come into force or is not applicable may send their requests for information to the authorities under Article 103*c* paragraph 4.
 
-###### Art. 103f[^402] Implementing provisions on the EES
+###### Art. 103f[^448] Implementing provisions on the EES
 
 The Federal Council shall regulate:
 
@@ -2022,21 +2174,21 @@ The Federal Council shall regulate:
 - i. the procedure for exchanging information under Article 103*e*;
 - j. the authorities that may access the list generated by the information mechanism of persons that have exceeded the maximum permitted stay in the Schengen area.
 
-###### Art. 103g[^403] Automated border controls at airports
+###### Art. 103g[^449] Automated border controls at aerodromes forming a Schengen external border
 
-<sup>1</sup> The authorities responsible for border controls at airports may operate an automated border control procedure.
+<sup>1</sup> The authorities responsible for border controls may operate an automated procedure for border controls at aerodromes forming a Schengen external border.
 
-<sup>2</sup> Persons aged 12 and over may participate in the automated border control procedure, irrespective of their nationality, provided they hold a travel document that has a data chip. This contains a facial image of the holder, the authenticity and integrity of which may be tested.
+<sup>2</sup> Persons aged 12 and over may use the automated procedure, irrespective of their nationality, provided they hold a travel document that has a data chip. This contains a facial image of the holder, the authenticity and integrity of which may be tested.
 
 <sup>3</sup> The Federal Council shall regulate the modalities of automated border controls.
 
-<sup>4</sup> As part of the automated border control procedure, the fingerprints and the facial image of the person concerned may be compared with the data on the travel document containing the data chip.
+<sup>4</sup> As part of the automated procedure, the fingerprints and the facial image of the person concerned may be compared with the data on the travel document containing the data chip.
 
-###### Art. 104[^404]
+###### Art. 104[^450]
 
-## Section 3 Passenger Information System (API system) and Access to Passenger Data in Individual Cases[^405]
+## Section 3 Passenger Information System (API System) and Access to Passenger Data in Individual Cases[^451]
 
-###### Art. 104a[^406] Purpose and content of the passenger information system, and data processing[^407]
+###### Art. 104a[^452] Purpose and content of the passenger information system, and data processing[^453]
 
 <sup>1</sup>
 
@@ -2044,36 +2196,36 @@ SEM shall maintain a passenger information system (API System) in order to:
 
 - a. improve border controls;
 - b. combat unlawful entry into the Schengen area and transit through the international transit zones of the airports;
-- c. combat international organised crime and terrorism, espionage and preparations for illegal trading in weapons and radioactive materials and illegal technology transfers.[^408]
+- c. combat international organised crime and terrorism, espionage and preparations for illegal trading in weapons and radioactive materials and illegal technology transfers.[^454]
 
-<sup>1bis</sup> The API System contains the data in accordance with Article 92*a* paragraph 3 and the results of comparisons in accordance with paragraph 4.[^409]
+<sup>1bis</sup> The API System contains the data in accordance with Article 92*a* paragraph 3 and the results of comparisons in accordance with paragraph 4.[^455]
 
-<sup>2</sup> In order to check whether air carriers are fulfilling their duty to provide data, and to enforce penalties under Article 122*b*, SEM may retrieve data in accordance with Article 92*a* paragraph 3 from the API System.[^410]
+<sup>2</sup> In order to check whether air carriers are fulfilling their duty to provide data, and to enforce penalties under Article 122*b*, SEM may retrieve data in accordance with Article 92*a* paragraph 3 from the API System.[^456]
 
-<sup>3</sup> In order to improve border controls and to combat unlawful entry into the Schengen area and transit through the international transit zones of the airports, the authorities responsible for checks on persons at the Schengen external borders may retrieve data in accordance with Article 92*a* paragraph 3 from the API System.[^411]
+<sup>3</sup> In order to improve border controls and to combat unlawful entry into the Schengen area and transit through the international transit zones of the airports, the authorities responsible for border controls may retrieve data in accordance with Article 92*a* paragraph 3 and the results of comparisons in accordance with paragraph 4.[^457]
 
-<sup>3bis</sup> If it is suspected that a person is preparing for or committing offences under Article 92*a* paragraph 1<sup>bis</sup> letter a, fedpol may retrieve the data in accordance with Article 92*a* paragraph 3.[^412]
+<sup>3bis</sup> If it is suspected that a person is preparing for or committing offences under Article 92*a* paragraph 1<sup>bis</sup> letter a, fedpol may retrieve the data in accordance with Article 92*a* paragraph 3.[^458]
 
-<sup>4</sup> The data in accordance with Article 92*a* paragraph 3 letters a and b shall be automatically and systematically compared with the data from RIPOL, the SIS, the ZEMIS and the Interpol database for stolen and lost travel documents (ASF-SLTD).[^413]
+<sup>4</sup> The data in accordance with Article 92*a* paragraph 3 letters a and b shall be automatically and systematically compared with the data from RIPOL, the SIS, the ZEMIS and the Interpol database for stolen and lost travel documents (ASF-SLTD).[^459]
 
 <sup>5</sup>
 
-The data in accordance with Article 92*a* paragraph 3 and the results of the comparisons in accordance with paragraph 4 may only be used following the arrival of the flight concerned in order to conduct criminal or asylum proceedings, or proceedings under the law on foreign nationals. It must be erased:[^414]
+The data in accordance with Article 92*a*paragraph 3 and the results of the comparisons in accordance with paragraph 4 may only be used following the arrival of the flight concerned in order to conduct criminal or asylum proceedings, or proceedings under the law on foreign nationals. It must be erased:[^460]
 
 - a. when it is established that no proceedings of this type will be conducted, or two years after the date of the flight concerned at the latest;
 - b. on the day after the ruling in proceedings of this type takes full legal effect.
 
 <sup>6</sup> The data may be retained in anonymised form for statistical purposes beyond the deadlines set out in paragraph 5.
 
-###### Art. 104b[^415] Automatic transmission of data from the API System
+###### Art. 104b[^461] Automatic transmission of data from the API System
 
-<sup>1</sup> The data in accordance with Article 92*a* paragraph 3 shall be transmitted automatically in electronic form to the FIS.[^416]
+<sup>1</sup> The data in accordance with Article 92*a* paragraph 3 shall be transmitted automatically in electronic form to the FIS.[^462]
 
 <sup>2</sup> The FIS may process the data in order to fulfil its duties under Article 104*a* paragraph 1 letter c.
 
-###### Art. 104c[^417] Access to passenger data in individual cases
+###### Art. 104c[^463] Access to passenger data in individual cases
 
-<sup>1</sup> In order to conduct border controls, to combat illegal migration or to enforce return decisions, air carriers must on request provide the authorities responsible for border controls with passenger lists.
+<sup>1</sup> In order to conduct border controls, to combat illegal migration or to enforce return decisions, air carriers must on request provide the authorities responsible for border controls with passenger lists.[^464]
 
 <sup>2</sup>
 
@@ -2085,19 +2237,19 @@ The passenger lists must contain the following data:
 
 <sup>3</sup> The duty to provide the passenger lists ends six months after the flight takes place.
 
-<sup>4</sup> The authority responsible for border controls shall delete the data within 72 hours of receipt.
+<sup>4</sup> The authorities responsible for border controls shall delete the data within 72 hours of receipt.[^465]
 
-###### Art. 105–107[^418]
+###### Art. 105–107[^466]
 
-###### Art. 108[^419]
+###### Art. 108[^467]
 
-## Section 3a European Travel Information and Authorisation System[^420]
+## Section 3a European Travel Information and Authorisation System[^468]
 
-###### Art. 108a[^421] Data from the European Travel Information and Authorisation System
+###### Art. 108a[^469] Data from the European Travel Information and Authorisation System
 
 <sup>1</sup>
 
-In accordance with Regulation (EU) 2018/1240[^422], ETIAS contains the following data on third-country nationals who are exempt from the visa requirement and wish to enter the Schengen area:[^423]
+In accordance with Regulation (EU) 2018/1240[^470], ETIAS contains the following data on third-country nationals who are exempt from the visa requirement and wish to enter the Schengen area:[^471]
 
 - a. identity data and data on travel documents;
 - b. approved or rejected applications for an ETIAS travel authorisation.
@@ -2109,19 +2261,21 @@ ETIAS also contains a watchlist with data on third-country nationals:
 - a. who are suspected of having committed or having taken part in a terrorist offence or other serious criminal offence;
 - b. for whom there are factual indications or reasonable grounds to believe that they will commit or participate in a terrorist offence or other serious criminal offence.
 
-<sup>3</sup> The data referred to in paragraph 1 letter a shall be stored automatically in the Common Identity Repository (CIR).[^424]
+<sup>3</sup> The data referred to in paragraph 1 letter a shall be stored automatically in the Common Identity Repository (CIR).[^472]
 
-###### Art. 108b[^425] Application for an ETIAS travel authorisation and examination by ETIAS and the ETIAS Central Unit
+###### Art. 108b[^473] Application for an ETIAS travel authorisation and examination by ETIAS and the ETIAS Central Unit
 
-The submission of the application for an ETIAS travel authorisation, the automated examination by ETIAS, the manual examination by the ETIAS Central Unit and the transmission of the case to the competent ETIAS national unit shall be carried out in accordance with Regulation (EU) 2018/1240[^426].
+The submission of the application for an ETIAS travel authorisation, the automated examination by ETIAS, the manual examination by the ETIAS Central Unit and the transmission of the case to the competent ETIAS national unit shall be carried out in accordance with Regulation (EU) 2018/1240[^474].
 
-###### Art. 108c[^427] ETIAS National Unit
+###### Art. 108c[^475] ETIAS National Unit
 
-<sup>1</sup> SEM is the ETIAS National Unit for Switzerland in terms of Article 8 of Regulation (EU) 2018/1240[^428]. SEM shall examine applications for ETIAS travel authorisations for which Switzerland is responsible and consult the other ETIAS national units and Europol as necessary.
+<sup>1</sup> SEM is the ETIAS National Unit for Switzerland in terms of Article 8 of Regulation (EU) 2018/1240[^476]. SEM shall examine applications for ETIAS travel authorisations for which Switzerland is responsible and consult the other ETIAS national units and Europol as necessary.
 
 <sup>2</sup> When examining applications for ETIAS travel authorisations, SEM may consult other federal or cantonal authorities or instruct them to carry out further enquiries. The Federal Council determines which authorities may be instructed to conduct which enquiries
 
-###### Art. 108d[^429] Issue, refusal, annulment or revocation of ETIAS travel authorisations
+<sup>2bis</sup> Switzerland’s ETIAS National Unit shall carry out the necessary investigations if a comparison of the data of a person undergoing screening against the ETIAS national watchlist yields a match. If there is a risk to internal security, it shall notify the competent screening authority within two days of receiving the automatic notification from ETIAS.[^477]
+
+###### Art. 108d[^478] Issue, refusal, annulment or revocation of ETIAS travel authorisations
 
 <sup>1</sup> If there are no factual indications or reasonable grounds for assuming that the applicant's presence in the Schengen area is associated with an illegal immigration, security or public health risk, SEM shall issue the ETIAS travel authorisation
 
@@ -2133,15 +2287,15 @@ The submission of the application for an ETIAS travel authorisation, the automat
 
 <sup>5</sup>
 
-The procedure for issuing, refusing, annulling or revoking the ETIAS travel authorisation is governed by the Administrative Procedure Act of 20 December 1968[^430] (APA). Articles 11*b* paragraph 1, 22*a* and 24 APA do not apply. In order to implement Regulation (EU) 2018/1240[^431] and the legal instruments adopted by the European Commission on the basis of this EU Regulation, the Federal Council may issue provisions that derogate from the APA on:
+The procedure for issuing, refusing, annulling or revoking the ETIAS travel authorisation is governed by the Administrative Procedure Act of 20 December 1968[^479] (APA). Articles 11*b* paragraph 1, 22*a* and 24 APA do not apply. In order to implement Regulation (EU) 2018/1240[^480] and the legal instruments adopted by the European Commission on the basis of this EU Regulation, the Federal Council may issue provisions that derogate from the APA on:
 
 - a. electronic submissions and communications (Art. 11*b* para. 2, 21*a* and 34 para. 1<sup>bis</sup> APA);
 - b. preliminary hearings (Art. 30 APA);
-- c. permitting submissions in English; the language of proceedings is an official language (Art. 33*a* APA).[^432]
+- c. permitting submissions in English; the language of proceedings is an official language (Art. 33*a* APA).[^481]
 
-###### Art. 108d<sup>bis</sup>[^433] ETIAS appeal procedure: General procedural provisions
+###### Art. 108d<sup>bis</sup>[^482] ETIAS appeal procedure: General procedural provisions
 
-<sup>1</sup> The ETIAS appeal procedure is governed by the APA[^434] and the Administrative Court Act of 17 June 2005[^435], unless otherwise stipulated in this Act.
+<sup>1</sup> The ETIAS appeal procedure is governed by the APA[^483] and the Administrative Court Act of 17 June 2005[^484], unless otherwise stipulated in this Act.
 
 <sup>2</sup> The time limits under Article 22*a* paragraph 1 APA do not apply to the ETIAS appeal procedure.
 
@@ -2157,27 +2311,27 @@ Obviously unfounded appeals shall be dismissed by a single judge if:
 - b. the person concerned is the subject of an alert in the SIS for the purposes of refusing entry or stay; or
 - c. the ETIAS unit of another state has issued a negative opinion.
 
-###### Art. 108d<sup>ter</sup>[^436] ETIAS appeal procedure: Form of transmission
+###### Art. 108d<sup>ter</sup>[^485] ETIAS appeal procedure: Form of transmission
 
-<sup>1</sup> Submissions under the ETIAS appeals procedure may be filed electronically via the ETIAS transmission platform in accordance with Article 108*d*<sup>quater</sup>or via one of the transmission channels in accordance with the APA[^437].
+<sup>1</sup> Submissions under the ETIAS appeals procedure may be filed electronically via the ETIAS transmission platform in accordance with Article 108*d*<sup>quater</sup>or via one of the transmission channels in accordance with the APA[^486].
 
 <sup>2</sup> Communications from the Federal Administrative Court to a party or their representative shall be sent by the last method by which a submission was received in the same proceedings. The party may request the use of a different method.
 
 <sup>3</sup> The Federal Administrative Court and SEM shall always send procedural documents to each other via the ETIAS transmission platform.
 
-###### Art. 108d<sup>quater</sup>[^438] ETIAS appeal procedure: ETIAS transmission platform
+###### Art. 108d<sup>quater</sup>[^487] ETIAS appeal procedure: ETIAS transmission platform
 
 The Federal Administrative Court shall provide an ETIAS transmission platform.
 
-###### Art. 108d<sup>quinquies</sup>[^439] ETIAS appeal procedure: Procedural provisions for using the ETIAS transmission platform
+###### Art. 108d<sup>quinquies</sup>[^488] ETIAS appeal procedure: Procedural provisions for using the ETIAS transmission platform
 
 <sup>1</sup> Submissions filed via the ETIAS transmission platform are not required to bear an electronic signature.
 
 <sup>2</sup> Parties who submit requests via the ETIAS transmission platform and who live abroad are not required to provide an address for service in Switzerland.
 
-<sup>3</sup> When an appeal is filed via the ETIAS submission platform, the appellant shall be automatically requested to pay an advance on costs. If the payment deadline is not met, the appeal will be dismissed. An application for legal aid in accordance with Article 65 APA[^440] remains reserved.
+<sup>3</sup> When an appeal is filed via the ETIAS submission platform, the appellant shall be automatically requested to pay an advance on costs. If the payment deadline is not met, the appeal will be dismissed. An application for legal aid in accordance with Article 65 APA[^489] remains reserved.
 
-<sup>4</sup> Rulings and judgments issued via the ETIAS transmission platform must bear an electronic signature in accordance with the Federal Act of 18 March 2016[^441] on Electronic Signatures.
+<sup>4</sup> Rulings and judgments issued via the ETIAS transmission platform must bear an electronic signature in accordance with the Federal Act of 18 March 2016[^490] on Electronic Signatures.
 
 <sup>5</sup> Communications to the parties to the proceedings that are transmitted via the ETIAS transmission platform are deemed to have been made at the moment they are retrieved from the platform, but no later than the seventh day after they were made available on the platform.
 
@@ -2191,7 +2345,7 @@ The Federal Council shall regulate the following aspects of the procedure for us
 - d. the authorised methods for paying the advance on costs;
 - e. the requirements and procedures for archiving.
 
-###### Art. 108e[^442] Recording and consultation of data in ETIAS
+###### Art. 108e[^491] Recording and consultation of data in ETIAS
 
 <sup>1</sup> SEM may record and process data in ETIAS in order to fulfil its tasks as an ETIAS National Unit. At the request of fedpol and the FIS, it shall record and process data from the ETIAS watchlist.
 
@@ -2201,7 +2355,8 @@ The following authorities or third parties may consult ETIAS data online:
 
 - a. SEM, the employees of the Federal Office for Customs and Border Security (FOCBS) responsible for checks on persons within Switzerland, the cantonal and communal police authorities and the cantonal and communal migration authorities: to check the requirements for entry and residence in Switzerland;
 - b. the FOCBS employees responsible for checks on persons at the border and the cantonal police authorities responsible for checks at the Schengen external borders: to fulfil their border control tasks at the Schengen external borders;
-- c. air carriers: to verify whether the third-country national is in possession of a valid ETIAS travel authorisation.
+- c. air carriers: to verify whether the third-country national is in possession of a valid ETIAS travel authorisation;
+- c<sup>bis</sup>.[^492] SEM, the Border Guard, the cantonal and communal police authorities that conduct checks on persons, and the competent cantonal migration authorities: to conduct screening in accordance with Articles 9*b* and 9*c* of this Act and Articles 21*a* and 26 paragraph 1<sup>bis</sup> AsylA[^493].
 
 <sup>3</sup>
 
@@ -2211,13 +2366,13 @@ The following authorities may request EES data from the central access point und
 - b. the FIS;
 - c. the Office of the Attorney General of Switzerland;
 - d. the cantonal police and prosecution authorities and the police authorities of the cities of Zurich, Winterthur, Lausanne, Chiasso and Lugano;
-- e.[^443] the FOCBS employees responsible for prosecutions.
+- e.[^494] the FOCBS employees responsible for prosecutions.
 
-<sup>4</sup> ...[^444]
+<sup>4</sup> ...[^495]
 
-<sup>5</sup> The central access point in terms of Article 50 of Regulation (EU) 2018/1240[^445] is the fedpol Operations Centre.
+<sup>5</sup> The central access point in terms of Article 50 of Regulation (EU) 2018/1240[^496] is the fedpol Operations Centre.
 
-###### Art. 108f[^446] Disclosure of ETIAS data and ETIAS CIR data[^447]
+###### Art. 108f[^497] Disclosure of ETIAS data and ETIAS CIR data[^498]
 
 <sup>1</sup> The personal data stored in ETIAS shall not be transferred to third countries, international organisations, private bodies or natural persons.
 
@@ -2225,18 +2380,18 @@ The following authorities may request EES data from the central access point und
 
 However, data may be transferred to third countries in the following cases:
 
-- a. by SEM: if this is necessary for the return of a third-country national in an individual case pursuant to Article 65 paragraph 3 of Regulation (EU) 2018/1240[^448];
+- a. by SEM: if this is necessary for the return of a third-country national in an individual case pursuant to Article 65 paragraph 3 of Regulation (EU) 2018/1240[^499];
 - b. by the authorities in accordance with Article 108*e* paragraph 3: in exceptional cases of urgency where there is an imminent danger associated with a terrorist offence or a serious criminal offence pursuant to Article 65(5) of Regulation (EU) 2018/1240.
 
-<sup>3</sup> Article 110*h* applies to the disclosure of ETIAS data stored in the CIR*.*[^449]
+<sup>3</sup> Article 110*h* applies to the disclosure of ETIAS data stored in the CIR*.*[^500]
 
-###### Art. 108f<sup>bis</sup>[^450] Rights of data subjects
+###### Art. 108f<sup>bis</sup>[^501] Rights of data subjects
 
-<sup>1</sup> The provisions derogating from the APA[^451] in accordance with Article 108*d* paragraph 5 apply to the procedure for exercising the right to information about the data and to rectification, completion or erasure of the data in ETIAS
+<sup>1</sup> The provisions derogating from the APA[^502] in accordance with Article 108*d* paragraph 5 apply to the procedure for exercising the right to information about the data and to rectification, completion or erasure of the data in ETIAS
 
 <sup>2</sup> The provisions deviating from the APA in accordance with Articles 108*d*<sup>bis</sup>–108*d*<sup>quinquies</sup> apply to appeals relating to proceedings in accordance with paragraph 1
 
-###### Art. 108g[^452] Implementing provisions for ETIAS
+###### Art. 108g[^503] Implementing provisions for ETIAS
 
 The Federal Council shall regulate:
 
@@ -2248,11 +2403,11 @@ The Federal Council shall regulate:
 - f. responsibility for data processing;
 - g. the list of offences under Article 108c paragraph 3;
 - h. the modalities for recording data on the ETIAS watchlist and the deletion of data from the ETIAS watchlist as well as the restriction of the right of access to the watchlist;
-- i. the other modalities and procedures required to implement Regulation (EU) 2018/1240[^453].
+- i. the other modalities and procedures required to implement Regulation (EU) 2018/1240[^504].
 
-## Section 3b National Travel Information and Authorisation System[^454]
+## Section 3b National Travel Information and Authorisation System[^505]
 
-###### Art. 108h[^455] Principles
+###### Art. 108h[^506] Principles
 
 <sup>1</sup> SEM shall operate an information system that contains the applications for ETIAS travel authorisations for which Switzerland is responsible, as well as data that Switzerland records and processes on the ETIAS watchlist (N-ETIAS). In particular, it contains the data transmitted to the ETIAS central system via the national interface.
 
@@ -2265,7 +2420,7 @@ N-ETIAS is used by the ETIAS National Unit for:
 - c. recording and processing personal and contact data relating to foreign nationals who are added to the ETIAS watchlist at the request of fedpol or the FIS
 - d. generating statistics.
 
-###### Art. 108i[^456] Content
+###### Art. 108i[^507] Content
 
 <sup>1</sup>
 
@@ -2281,7 +2436,7 @@ It contains the following categories of data:
 - a. the identity data on the applicant and on the ETIAS travel authorisations applied for, issued, refused, annulled or revoked;
 - b. the data on the travel documents;
 - c. the contact data;
-- d. health data collected as part of the epidemic risk assessment in accordance with Article 3 paragraph 1 letter 8 of Regulation (EU) 2018/1240[^457];
+- d. health data collected as part of the epidemic risk assessment in accordance with Article 3 paragraph 1 letter 8 of Regulation (EU) 2018/1240[^508];
 - e. supplementary information and copies of the applicant's documents;
 - f. the results of the consultation with federal and cantonal authorities as well as the results of enquiries as to facts, considerations and information on the status of the procedure;
 - g. the data from ORBIS, RIPOL, N-SIS, the national police index, ASF-SLTD, VOSTRA and ZEMIS to which the ETIAS National Unit has access;
@@ -2295,7 +2450,7 @@ It contains the following categories of data:
 
 <sup>4</sup> N-ETIAS also contains the procedural dossiers of the ETIAS travel authorisation applications in electronic form.
 
-###### Art. 108j[^458] Data processing and disclosure
+###### Art. 108j[^509] Data processing and disclosure
 
 <sup>1</sup>
 
@@ -2305,14 +2460,14 @@ The following authorities have access to the following data in N-ETIAS:
   SEM:
   - 1. to the data specified in Article 108*i*paragraph 2 for carrying out its tasks as the ETIAS National Unit,
   - 2. to the data specified in Article 108*i* paragraph 2 letters a–i for processing and responding to consultation requests;
-- b. the FIS and fedpol: to the data specified in Article 108*i* paragraph 2 letters a–i for processing and responding to consultation requests when processing ETIAS applications;
+- b.[^510] the FIS, fedpol, the FDFA Protocol and the Swiss Mission in Geneva: to the data specified in Article 108*i* paragraph 2 letters a–i for responding to consultation requests when processing ETIAS applications;
 - c. the FIS and fedpol: to the data specified in Article 108*i* paragraph 2 letters k and l for carrying out their tasks as the requesting authority for the processing of data on the ETIAS watchlist.
 
 <sup>2</sup> The Federal Administrative Court shall receive an extract of the procedural dossier in electronic form via the ETIAS transmission platform in accordance with Article Article 108*d*<sup>quater</sup> for the consideration of the appeals that it receives.
 
 <sup>3</sup> The disclosure of personal data stored in N-ETIAS is governed by Article 108*f*.
 
-###### Art. 108k[^459] Supervision and implementation
+###### Art. 108k[^511] Supervision and implementation
 
 <sup>1</sup> SEM is responsible for the security of N-ETIAS and the legality of the processing of personal data.
 
@@ -2328,55 +2483,56 @@ The Federal Council shall regulate:
 - f. the processing of data on the ETIAS watchlist;
 - g. the retention period and deletion of the data.
 
-###### Art. 109[^460]
+###### Art. 109[^512]
 
-## Section 4 Central Visa information System (C-VIS) and National Visa System (ORBIS)[^461]
+## Section 4 Central Visa Information System (C-VIS) and National Visa System (ORBIS)[^513]
 
-###### Art. 109a[^462] Central Visa Information System[^463]
+###### Art. 109a[^514] Central Visa Information System[^515]
 
-<sup>1</sup> The Central Visa Information System (C-VIS) contains the visa data from all the states to which Regulation (EC) No. 767/2008[^464] applies.[^465]
+<sup>1</sup> The Central Visa Information System (C-VIS) contains the visa data from all the states to which Regulation (EC) No 767/2008[^516] applies.[^517]
 
-<sup>1bis</sup> The identity data of visa applicants and the data on travel documents as well as the biometric data of the C-VIS are automatically stored in the CIR.[^466]
+<sup>1bis</sup> The identity data of visa applicants and the data on travel documents as well as the biometric data of the C-VIS are automatically stored in the CIR.[^518]
 
 <sup>2</sup>
 
 The following authorities may consult C-VIS data online:
 
-- a.[^467] SEM, Swiss representations abroad and missions, the cantonal migration authorities responsible for the visa and the communal authorities to which the cantons have delegated these responsibilities, the State Secretariat and the Directorate of Political Affairs of the FDFA, the Border Guard and the border posts of the cantonal police authorities: in the course of the visa procedure;
-- b.[^468] SEM: to determine the state responsible for assessing an asylum application under Regulation (EC) No. 604/2013[^469] and in the course of assessing an asylum application if Switzerland is responsible for its processing;
-- c. the Border Guard and the cantonal police authorities responsible for checks at the Schengen external borders: to conduct checks at the external border crossing points and on Swiss sovereign territory;
-- d.[^470] the Border Guard and the cantonal and communal police authorities that conduct checks on persons: to identify persons who do not or who no longer fulfil the requirements for entry into Swiss sovereign territory or for a stay in Switzerland;
-- e.[^471] SEM: in carrying out its tasks as the ETIAS National Unit.
+- a.[^519] SEM, Swiss representations abroad and missions, the cantonal migration authorities responsible for the visa and the communal authorities to which the cantons have delegated these responsibilities, the State Secretariat and the Directorate of Political Affairs of the FDFA, the Border Guard and the border posts of the cantonal police authorities: in the course of the visa procedure;
+- b.[^520] SEM: to determine the state responsible for assessing an asylum application under Regulation (EU) 2024/1351[^521] and in the course of assessing an asylum application if Switzerland is responsible for its processing;
+- c.[^522] the Border Guard and the cantonal police authorities responsible for controlling the Schengen external borders: to conduct the border controls at Schengen external borders;
+- d.[^523] the Border Guard and the cantonal and communal police authorities that conduct checks on persons: to identify persons who do not or who no longer fulfil the requirements for entry into Swiss sovereign territory or for a stay in Switzerland;
+- e.[^524] SEM: in carrying out its tasks as the ETIAS National Unit;
+- e<sup>bis</sup>.[^525] SEM, the Border Guard, the cantonal and communal police authorities that conduct checks on persons, and the competent cantonal migration authorities: to conduct screening in accordance with Articles 9*b* and 9*c* of this Act and Articles 21*a* and 26 paragraph 1<sup>bis</sup> AsylA[^526].
 
 <sup>3</sup>
 
-The following authorities may request specific C-VIS data from the central access point under paragraph 5 pursuant to Regulation (EC) No 767/2008 in order to prevent, detect or investigate terrorist offences or other serious criminal offences:[^472]
+The following authorities may request specific C-VIS data from the central access point under paragraph 5 pursuant to Regulation (EC) No 767/2008 in order to prevent, detect or investigate terrorist offences or other serious criminal offences:[^527]
 
 - a. fedpol;
 - b. FIS;
 - c. the Office of the Attorney General of Switzerland;
 - d. the cantonal police and prosecution authorities and the police authorities of the cities of Zurich, Winterthur, Lausanne, Chiasso and Lugano.
-- e.[^473] the FOCBS employees responsible for prosecutions.
+- e.[^528] the FOCBS employees responsible for prosecutions.
 
-<sup>4</sup> …[^474]
+<sup>4</sup> …[^529]
 
-<sup>5</sup> The central access point in accordance with Article 3 paragraph 3 of Decision 2008/633/JI is the fedpol operations centre.[^475]
+<sup>5</sup> The central access point in accordance with Article 3 paragraph 3 of Decision 2008/633/JI is the fedpol operations centre.[^530]
 
-###### Art. 109b[^476] National visa system
+###### Art. 109b[^531] National visa system
 
-<sup>1</sup> SEM shall operate a national visa system (ORBIS). The system is used to register visa applications and issue visas granted by Switzerland. In particular, it contains the data transmitted via the national interface (N-VIS) to the C-VIS.[^477]
+<sup>1</sup> SEM shall operate a national visa system (ORBIS). The system is used to register visa applications and issue visas granted by Switzerland. In particular, it contains the data transmitted via the national interface (N-VIS) to the C-VIS.[^532]
 
 <sup>2</sup>
 
-ORBIS contains the following categories of data on visa applicants:[^478]
+ORBIS contains the following categories of data on visa applicants:[^533]
 
 - a. alphanumerical data on the applicant and on the visa that has been applied for, granted, denied, cancelled, revoked or extended;
 - b. the applicants' photographs and fingerprints;
 - c. the links between certain visa applications;
-- d.[^479] the data from RIPOL and from the ASF-SLTD to which the visa authorities have access;
-- e.[^480] the data from SIS to which the visa authorities have access, provided an alert has been issued under Regulation (EU) 2018/1861[^481] or Regulation (EU) 2018/1860[^482].
+- d.[^534] the data from RIPOL and from the ASF-SLTD to which the visa authorities have access;
+- e.[^535] the data from SIS to which the visa authorities have access, provided an alert has been issued under Regulation (EU) 2018/1861[^536] or Regulation (EU) 2018/1860[^537].
 
-<sup>2bis</sup> ORBIS also contains a subsystem with the files on the visa applicants in electronic form.[^483]
+<sup>2bis</sup> ORBIS also contains a subsystem with the files on the visa applicants in electronic form.[^538]
 
 <sup>3</sup>
 
@@ -2386,32 +2542,32 @@ The following authorities may enter, modify and delete data in ORBIS in order to
 - b. Swiss representations abroad and missions;
 - c. the cantonal migration authorities responsible for visas and the communal authorities to which the cantons have delegated these responsibilities;
 - d. the State Secretariat and the Directorate of Political Affairs of the FDFA;
-- e. the Federal Office for Customs and Border Security (FOCBS) and the cantonal police authorities: in order to issue exceptional visas.[^484]
+- e. the Federal Office for Customs and Border Security (FOCBS) and the cantonal police authorities: in order to issue exceptional visas.[^539]
 
-<sup>4</sup> The authorities referred to in paragraph 3 must enter and process the data of visa applicants transmitted to C-VIS in accordance with Regulation (EC) No 767/2008[^485].[^486]
+<sup>4</sup> The authorities referred to in paragraph 3 must enter and process the data of visa applicants transmitted to C-VIS in accordance with Regulation (EC) No 767/2008[^540].[^541]
 
-###### Art. 109c[^487] Consultation of ORBIS[^488]
+###### Art. 109c[^542] Consultation of ORBIS[^543]
 
-SEM may grant the following authorities online access to the data in ORBIS:[^489]
+SEM may grant the following authorities online access to the data in ORBIS:[^544]
 
 - a. the Border Guard and the border posts of the cantonal police authorities: to carry out checks on persons and to issue exceptional visas;
 - b. the Swiss representations abroad and the Swiss Missions: to verify visa applications;
 - c. the State Secretariat and the Directorate of Political Affairs of the FDFA: to verify visa applications for which the FDFA is responsible;
 - d. the Central Compensation Office: to assess applications for benefits and to allocate and check OASI insurance numbers;
-- e.[^490] the cantonal and communal migration authorities and the cantonal and communal police authorities: to fulfil their duties in the field of immigration;
+- e.[^545] the cantonal and communal migration authorities and the cantonal and communal police authorities: to fulfil their duties in the field of immigration;
 - f.
   the competent federal authorities in the field of internal security, international mutual legal assistance and policing:
-  - 1. in order to identify persons in connection with the exchange of police intelligence, security and criminal police duties, extradition proceedings, administrative and mutual legal assistance, law enforcement and the enforcement of penalties on behalf of others, combating money laundering, drug trafficking and organised crime, checking identity documents, tracing missing persons and checking entries in the computerised police search system under the Federal Act of 13 June 2008[^491] on the Federal Police Information Systems,
-  - 2. in order to check measures banning entry in order to safeguard Switzerland's internal and external security under the Federal Act of 21 March 1997[^492] on Measures to Safeguard Internal Security;
+  - 1. in order to identify persons in connection with the exchange of police intelligence, security and criminal police duties, extradition proceedings, administrative and mutual legal assistance, law enforcement and the enforcement of penalties on behalf of others, combating money laundering, drug trafficking and organised crime, checking identity documents, tracing missing persons and checking entries in the computerised police search system under the Federal Act of 13 June 2008[^546] on the Federal Police Information Systems,
+  - 2. in order to check measures banning entry in order to safeguard Switzerland's internal and external security under the Federal Act of 21 March 1997[^547] on Measures to Safeguard Internal Security;
 - g. the Federal Appellate Authorities: for the preparatory briefing procedure for appeals;
-- h. the civil register offices and their supervisory authorities: to identify persons in connection with changes in civil status, to prepare for a marriage ceremony or the registration of a same-sex partnership, and to prevent circumvention of the law on foreign nationals in accordance with Article 97*a* paragraph 1 CC[^493] and Article 6 paragraph 2 of the Same-Sex Partnership Act of 18 June 2004[^494];
-- i.[^495] the ETIAS National Unit: in order to carry out its tasks.
+- h. the civil register offices and their supervisory authorities: to identify persons in connection with changes in civil status, to prepare for a marriage ceremony or the registration of a same-sex partnership, and to prevent circumvention of the law on foreign nationals in accordance with Article 97*a* paragraph 1 CC[^548] and Article 6 paragraph 2 of the Same-Sex Partnership Act of 18 June 2004[^549];
+- i.[^550] the ETIAS National Unit: in order to carry out its tasks.
 
-###### Art. 109d[^496] Exchange of information with EU member states to which Regulation (EC) No. 767/2008 not yet applies
+###### Art. 109d[^551] Exchange of information with EU member states to which Regulation (EC) No. 767/2008 not yet applies
 
-Member states of the EU to which Regulation (EC) No. 767/2008[^497] does not yet apply may send their requests for information to the authorities under Article 109*a* paragraph 3.[^498]
+Member states of the EU to which Regulation (EC) No. 767/2008[^552] does not yet apply may send their requests for information to the authorities under Article 109*a* paragraph 3.[^553]
 
-###### Art. 109e[^499] Implementing provisions for the C-VIS
+###### Art. 109e[^554] Implementing provisions for the C-VIS
 
 The Federal Council shall regulate:
 
@@ -2426,11 +2582,11 @@ The Federal Council shall regulate:
 - i. responsibility for data processing;
 - j. the list of offences under Article 109a paragraph 3.
 
-## Section 5 Information System for Return Procedures[^500]
+## Section 5 Information System for Return Procedures[^555]
 
 ###### Art. 109f Principles
 
-<sup>1</sup> SEM shall operate an information system in order to fulfil its tasks in connection with the enforcement of removal, expulsion under this Act or judicial expulsion under Article 66*a*or 66*a*<sup>bis</sup> SCC[^501] or Article 49*a*or 49*a*<sup>bis</sup> MCC[^502] as well as voluntary return, including the return assistance and counselling (eRetour System).
+<sup>1</sup> SEM shall operate an information system in order to fulfil its tasks in connection with the enforcement of removal, expulsion under this Act or judicial expulsion under Article 66*a*or 66*a*<sup>bis</sup> SCC[^556] or Article 49*a*or 49*a*<sup>bis</sup> MCC[^557] as well as voluntary return, including the return assistance and counselling (eRetour System).
 
 <sup>2</sup>
 
@@ -2439,7 +2595,7 @@ The information system assists with:
 - a. the processing of personal data pertaining to foreign nationals in connection with the enforcement of the return decisions, expulsion orders or judicial expulsion orders, voluntary return or return assistance or counselling, including the processing of sensitive personal data;
 - b. the administration and supervision of the various phases of the return, expulsion or judicial expulsion procedure and the tasks related to return, including return assistance and counselling and the financial payments associated with return;
 - c. the production of statistics;
-- d.[^503] the transmission of statistics and of personal data in accordance with Article 105 paragraph 2 to the European Union agency responsible for the surveillance of the Schengen external borders based on Regulation (EU) 2019/1896[^504].
+- d.[^558] the transmission of statistics and of personal data in accordance with Article 105 paragraph 2 to the European Union agency responsible for the surveillance of the Schengen external borders based on Regulation (EU) 2019/1896[^559].
 
 ###### Art. 109g Content
 
@@ -2457,12 +2613,12 @@ It contains the following categories of data:
 
 - a. the surname and first name(s), date of birth and address (basic data), sex, place of birth, nationality, ethnicity, religion, mother tongue and civil status of the foreign national and the names of his or her parents;
 - b. the biometric data;
-- c. the part of the electronic file relating to return under Article 4 paragraph 1 letter d of the Federal Act of 20 June 2003[^505] on the Information System on Matters relating to Foreign Nationals and Asylum;
+- c. the part of the electronic file relating to return under Article 4 paragraph 1 letter d of the Federal Act of 20 June 2003[^560] on the Information System on Matters relating to Foreign Nationals and Asylum;
 - d. the form of removal or voluntary return, the travel document used and the financial payments disbursed on departure;
 - e. the data on counselling on return and the granting of return assistance;
 - f. the data on measures to obtain travel documents;
 - g. the data required for the administration and supervision of the various phases of departure from Switzerland;
-- h. the medical data required to assess the person’s fitness to travel;
+- h.[^561] the medical data which must be disclosed to the competent Dublin State prior to a transfer or is required to assess the person’s fitness to travel;
 - i. the result of searches in RIPOL and the SIS;
 - j. the location, duration and form of detention;
 - k. the person’s behavioural characteristics and the compulsory measures that may be or have been ordered during the flight;
@@ -2491,7 +2647,7 @@ Provided it is necessary for them to carry out their tasks, the following person
 
 ###### Art. 109i Third parties delegated tasks
 
-<sup>1</sup> SEM and the cantonal authorities entrusted with carrying out the return procedure may in providing return assistance delegate specific tasks to the return counselling agencies (Art. 93 para. 1 let. a AsylA[^506]) and international organisations (Art. 93 para. 3 AsylA). They may delegate tasks to other third parties in connection with organising the return under Article 71 letter b of this Act.
+<sup>1</sup> SEM and the cantonal authorities entrusted with carrying out the return procedure may in providing return assistance delegate specific tasks to the return counselling agencies (Art. 93 para. 1 let. a AsylA[^562]) and international organisations (Art. 93 para. 3 AsylA). They may delegate tasks to other third parties in connection with organising the return under Article 71 letter b of this Act.
 
 <sup>2</sup>
 
@@ -2518,71 +2674,131 @@ The Federal Council shall regulate:
 - c. the technical and organisational aspects of measures to prevent unauthorised processing;
 - d. the retention period for and the destruction of the data.
 
-## Section 6 Eurodac[^507]
+## Section 6 Eurodac[^563]
 
-###### Art. 109k[^508] Data collection and transmission in Eurodac[^509]
+###### Art. 109k[^564] Eurodac information system
 
 <sup>1</sup>
 
-The border posts and the police authorities in the cantons and communes shall immediately obtain a full set of fingerprints from any foreign national who is over the age of 14, if the person concerned:
+In accordance with Regulation (EU) 2024/1358[^565], the Eurodac information system (Eurodac) shall contain personal data on third-country nationals who are at least six years old and:
 
-- a. enters Switzerland illegally from a state that is not bound by any of the Dublin Association Agreements;
-- b. has not been returned or has with a view to deportation been under arrest or in detention for the entire period between their apprehension and their removal.
+- a. have applied for asylum;
+- b. are involved in a procedure to admit groups of refugees or are being admitted under such a procedure;
+- c. have been rescued from distress at sea;
+- d. have been granted temporary protection and belong to a group of persons in need of protection;
+- e. have entered the Schengen area illegally from a state not bound by any of the Dublin Association Agreements;
+- f. are staying in the Schengen area illegally.
 
 <sup>2</sup>
 
-In addition to the fingerprints, the following data shall be obtained:
+The following categories of data shall be transmitted to Eurodac via a single National Interface:
 
-- a. the place and date of apprehension in Switzerland;
-- b. the sex of the apprehended person;
-- c. the date on which the fingerprints were taken;
-- d. the Swiss code number for the fingerprints;
-- e. the date on which the data was transmitted to the Central Unit.
-- f. the user password.
+- a. identity data on the third-country nationals concerned, and data relating to travel documents and identity documents;
+- b. fingerprints and facial image;
+- c. data on procedures and competences in the Schengen States and Dublin States;
+- d. further data, including sensitive personal data, in accordance with Chapters II–VIII of Regulation (EU) 2024/1358 relating to the person and their identity.
 
-<sup>3</sup> The data recorded under paragraphs 1 and 2 shall be transmitted to the Central Unit within 72 hours of the person concerned being apprehended. If the person concerned is held in detention for longer than 72 hours, the data must be transmitted before the person is released.
+<sup>3</sup> The data under paragraph 2 letters a and b shall automatically be saved in a Common Identity Repository (CIR).
 
-<sup>4</sup> If the condition of the fingers of the person concerned do not allow fingerprints to be taken, the fingerprints must be transmitted to the Central Unit within 48 hours of fingerprints of acceptable quality being taken. If it is impossible to take fingerprints due to the state of health of the person concerned or due to public health measures, the fingerprints must be transmitted to the Central Unit within 48 hours of the impediment ceasing to apply.
+###### Art. 109l[^566] Entering, retrieving and processing data in Eurodac
 
-<sup>5</sup> If the transmission of data is prevented by serious technical problems, an additional period of 48 hours shall be allowed in order to take the measures required to ensure that the system operates correctly again.
+<sup>1</sup>
 
-<sup>6</sup> The border posts and the immigration and police authorities in the cantons and communes may obtain a full set of fingerprints from any foreign national who is over the age of 14 and who is residing illegally in Switzerland in order to establish whether they have already made an application for asylum in another state that is bound by any of the Dublin Association Agreements.
+The Border Guard and the competent cantonal and communal immigration and police authorities shall, without delay, take the fingerprints of all fingers of foreign nationals aged six or over, take a facial image and collect the other data specified in Regulation (EU) 2024/1358[^567] if the person concerned:
 
-<sup>7</sup> The data obtained in accordance with paragraphs 1, 2 and 6 shall be transmitted to SEM for passing on to the Central Unit.
+- a. enters Switzerland illegally from a State not bound by any of the Dublin Association Agreements and is not refused entry, or is not detained or placed in custody with a view to deportation for the entire period between their apprehension and their removal;
+- b. is staying in Switzerland illegally.
 
-<sup>8</sup>
+<sup>2</sup> The competent cantonal authorities shall, without delay, appoint a representative for unaccompanied minor foreign nationals to safeguard their interests while their biometric data is being taken. The Federal Council shall specify the representative’s role, responsibilities and tasks.
 
-The data transmitted in accordance with paragraphs 1 and 2 shall be stored by the Central Unit in the Eurodac database and shall be automatically erased 18 months after the fingerprints are taken. SEM shall immediately request the Central Unit to erase the data before this date as soon as it is notified that the foreign national concerned:
+<sup>3</sup> The data under paragraph 1 shall be transmitted to the Central Unit within 72 hours of the person concerned being apprehended. If the person is held in detention for longer than 72 hours, the data must be transmitted before they are released.
 
-- a. has been granted a residence permit in Switzerland;
-- b. has left the sovereign territory of the states that are bound by any of the Dublin Association Agreements;
-- c. has been granted citizenship of a state that is bound by any of the Dublin Association Agreements.
+<sup>4</sup> If no fingerprints can be taken from the person concerned due to the condition of their fingers, the fingerprints must be transmitted to the Central Unit within 48 hours of it becoming possible once again to take fingerprints of satisfactory quality. If no fingerprints or facial image can be taken due to the state of health of the person concerned or public health measures, these must be transmitted to the Central Unit within 48 hours of the obstacle ceasing to exist.
 
-<sup>9</sup> Articles 102*b*–102*g* AsylA[^510] apply to the procedures under paragraphs 1–8.
+<sup>5</sup> The data transmitted under paragraph 1 shall be saved in Eurodac, and the biometric data shall automatically be compared with the data already saved in this database. If a comparison cannot be made using the fingerprints of the person concerned, it shall be carried out using a facial image. The result of the comparison shall be communicated to SEM and the competent authorities.
 
-###### Art. 109l[^511] Disclosure of Eurodac data
+<sup>6</sup> If the data transmission is prevented by serious technical problems, a grace period of 48 hours shall be granted to take the necessary measures to ensure the system functions properly again.
 
-The personal data stored in Eurodac may not be disclosed to:
+<sup>7</sup> SEM is the National Access Point for the application of the Dublin Association Agreements[^568]. It is responsible for transmitting and processing data and for communicating with the Central Unit.
 
-- a. a state that is not bound by any of the Dublin association agreements[^512];
-- b. international organisations;
-- c. private entities.
+<sup>8</sup> Once removal has been enforced, SEM shall notify the Central Unit of the time of deportation or departure from the territory of the Dublin States.
 
-## Section 7[^513] Personal File and Documentation System
+<sup>9</sup> The transmitted data shall be stored in Eurodac by the Central Unit and automatically destroyed five years after the biometric data were collected. As soon as SEM becomes aware that the foreign national has acquired the nationality of a Dublin State, it shall ask the Central Unit to delete these data early.
+
+<sup>10</sup>
+
+The following authorities may access data from Eurodac:
+
+- a. SEM: in carrying out its tasks as the ETIAS National Unit;
+- b. SEM, the Swiss representations and the missions abroad, the cantonal migration authorities responsible for issuing visas and the communal authorities to which the cantons have delegated such responsibilities, the FDFA State Secretariat and Directorate of Political Affairs, and the Border Guard and the cantonal police border posts: in the course of the visa procedure for short stays.
+
+<sup>11</sup> Articles 102*b*, 102*c* and 102*e* AsylA[^569] apply to the procedures under paragraphs 1–8.
+
+###### Art. 109l<sup>bis</sup>[^570] Disclosure of Eurodac data
+
+<sup>1</sup> Personal data stored in Eurodac may not be transferred to third countries, international organisations, private entities or natural persons.
+
+<sup>2</sup> However, SEM may transfer data to a third country if this is necessary to prove the identity of a third-country national staying in Switzerland illegally for the purposes of return, and provided the conditions under Article 50 of Regulation (EU) 2024/1358[^571] are met.
+
+###### Art. 109l<sup>ter</sup>[^572] Implementing provisions for Eurodac
+
+The Federal Council shall regulate:
+
+- a. the units of the federal authorities referred to in Article 109*l* paragraph 10 to which the powers specified therein apply;
+- b. the procedure by which the authorities under Article 109*l*<sup>quater</sup> paragraph 1 receive Eurodac data;
+- c. the Eurodac data to which the authorities have access;
+- d. the modalities in relation to data security;
+- e. cooperation with the cantons.
+
+###### Art. 109l<sup>quater</sup>[^573] Comparison in Eurodac for the purposes of criminal prosecution
+
+<sup>1</sup>
+
+The following authorities may, for the purposes of preventing, detecting or investigating terrorist or other serious criminal offences within the scope of their statutory duties, ask the national verifying authority referred to in paragraph 2 to compare fingerprints or facial images or perform a check in Eurodac using alphanumeric data:
+
+- a. fedpol;
+- b. the FIS;
+- c. the Office of the Attorney General of Switzerland;
+- d. the cantonal police and prosecution authorities and the police authorities of the cities of Zurich, Winterthur, Lausanne, Chiasso and Lugano.
+
+<sup>2</sup> The national verifying authority referred to in Article 8 of Regulation (EU) 2024/1358[^574] is the fedpol Operations and Alarm Centre. It verifies in particular whether the conditions for a comparison by the authorities in Eurodac, as set out in Article 33 of Regulation (EU) 2024/1358, are met.
+
+<sup>3</sup> If these conditions are met, the national verifying authority shall initiate the check in Eurodac. The comparison of fingerprints or facial images, or the check using alphanumeric data in Eurodac, shall be carried out automatically via the National Access Point.
+
+<sup>4</sup> In urgent exceptional cases under Article 32 paragraph 4 of Regulation (EU) 2024/1358, the national verifying authority may initiate the check in Eurodac immediately and verify subsequently whether all the conditions have been met.
+
+<sup>5</sup>
+
+For the purposes of paragraph 1, the following offences shall be deemed to be:
+
+- a. terrorist offences: the offences under Articles 258–260<sup>sexies</sup> and Article 275 SCC[^575] and under Article 74 of the Intelligence Service Act of 25 September 2015[^576];
+- b. serious criminal offences: the criminal offences listed in Annex 1 to the Schengen Information Exchange Act of 12 June 2009[^577].
+
+###### Art. 109l<sup>quinquies</sup>[^578] Verification of Eurodac fingerprints and facial images
+
+<sup>1</sup> An expert shall verify the fingerprints if the automatic Eurodac check has produced a match and this is necessary to confirm the match.
+
+<sup>2</sup> An expert shall verify the facial images if the automatic Eurodac check was conducted using facial images alone and has produced a match.
+
+<sup>3</sup> SEM shall determine the qualifications that the experts referred to in paragraphs 1 and 2 must hold.
+
+<sup>4</sup> If the person concerned disputes a result that has not been verified by an expert, and if there are reasonable doubts as to the accuracy of the data collection or the consistency of the data, SEM shall order such a verification. The fingerprints and facial images supplied by Eurodac may be stored in AFIS for this purpose for a maximum of two months.
+
+## Section 7[^579] Personal File and Documentation System
 
 ###### Art. 109m
 
 SEM in cooperation with the Federal Administrative Court and the competent cantonal authorities shall maintain an automated personal file and documentation system.
 
-# Chapter 14b <br>Interoperability between the Schengen/Dublin Information Systems[^514]
+# Chapter 14b Interoperability between the Schengen/Dublin Information Systems[^580]
 
-## Section 1 Shared Biometric Matching Service (sBMS)[^515]
+## Section 1 Shared Biometric Matching Service (sBMS)[^581]
 
-###### Art. 110[^516]
+###### Art. 110[^582]
 
 <sup>1</sup>
 
-The shared Biometric Matching Service (sBMS) in accordance with Regulations (EU)[^517] and (EU) 2019/818[^518] contains the biometric templates generated from the biometric data in the following Schengen/Dublin Information Systems:[^519]
+The shared Biometric Matching Service (sBMS) established in Regulations (EU) 2019/817[^583] and (EU) 2019/818[^584] contains the biometric templates generated from the biometric data of the following Schengen/Dublin information systems:[^585]
 
 - a. EES;
 - b. C-VIS;
@@ -2593,15 +2809,15 @@ The shared Biometric Matching Service (sBMS) in accordance with Regulations (EU)
 
 <sup>3</sup> It allows cross-system queries of the Schengen/Dublin information systems in accordance with paragraph 1 using biometric data
 
-<sup>4</sup> If the comparison of the biometric data of the systems in accordance with paragraph 1 results in a match, the service responsible for processing biometric data at fedpol may check this manually to confirm its accuracy.[^520]
+<sup>4</sup> If the comparison of the biometric data of the systems in accordance with paragraph 1 results in a match, the service responsible for processing biometric data at fedpol may check this manually to confirm its accuracy.[^586]
 
-## Section 2[^521] Common Identity Repository (CIR)
+## Section 2[^587] Common Identity Repository (CIR)
 
 ###### Art. 110a Content of the Common Identity Repository
 
 <sup>1</sup>
 
-The Common Identity Repository (CIR) under Regulations (EU) 2019/817[^522] and (EU) 2019/818[^523] contains the identity data, travel document data and biometric data of third-country nationals recorded in the following Schengen/Dublin Information Systems:
+The Common Identity Repository (CIR) under Regulations (EU) 2019/817[^588] and (EU) 2019/818[^589] contains the identity data, travel document data and biometric data of third-country nationals recorded in the following Schengen/Dublin Information Systems:
 
 - a. EES;
 - b. ETIAS;
@@ -2616,7 +2832,7 @@ The Common Identity Repository (CIR) under Regulations (EU) 2019/817[^522] and (
 
 The CIR may be queried in order to identify:
 
-- a. third-country nationals if the conditions set out in Article 20 paragraph 1 of Regulations (EU) 2019/817[^524] and (EU) 2019/818[^525] are met;
+- a. third-country nationals if the conditions set out in Article 20 paragraph 1 of Regulations (EU) 2019/817[^590] and (EU) 2019/818[^591] are met;
 - b. unidentified persons involved in accidents, natural disasters and acts of violence.
 
 <sup>2</sup> Queries in accordance with paragraph 1 letter a are only authorised for the purposes of preventing and combating illegal immigration, protecting public security and order, and safeguarding internal security.
@@ -2633,6 +2849,21 @@ The following authorities may make queries:
 
 <sup>5</sup> For the persons referred to in paragraph 1 letter b, the query is based on biometric data.
 
+###### Art. 110b<sup>bis</sup>[^592] Querying the CIR for the purpose of identification during screening
+
+<sup>1</sup> The CIR may be queried during screening exclusively to verify the identity of a person in accordance with Article 14 of Regulation (EU) 2024/1356[^593]; the query must be started in the presence of the person concerned.
+
+<sup>2</sup>
+
+The following authorities may make queries:
+
+- a. the Border Guard and the cantonal police authorities, for the purpose of screening in accordance with Article 9*b*, where third-country nationals cross the Schengen external border illegally outside the designated border crossing points and are apprehended in the process;
+- b. the cantonal and communal police authorities, the competent cantonal migration authorities, and the Border Guard insofar as it is responsible for checks on persons, for the purpose of screening in accordance with Article 9*c*, where third-country nationals have crossed the Schengen external border illegally outside the designated border crossing points and have been apprehended within the territory;
+- c. the competent cantonal police authorities and the Border Guard insofar as it is responsible for border controls, for the purpose of screening at airports in accordance with Article 21*a* AsylA[^594];
+- d. SEM, for the purpose of screening in federal asylum centres in accordance with Article 26 paragraph 1<sup>bis</sup> AsylA.
+
+<sup>3</sup> If a query reveals that data relating to the person concerned is stored in the CIR, the competent authority shall have access to the personal data referred to in Articles 18 paragraph 1 of Regulations (EU) 2019/817[^595] and (EU) 2019/818[^596] for the purpose of the query.
+
 ###### Art. 110c Querying the CIR for the purpose of detecting multiple identities
 
 <sup>1</sup>
@@ -2640,15 +2871,16 @@ The following authorities may make queries:
 The following authorities may query the data and references stored in the CIR to detect multiple identities of third-country nationals:
 
 - a. the SIRENE Bureau: if there is a link to an alert in the SIS;
-- b. the FOCBS and the cantonal police authorities as part of their control duties at the Schengen external border: if there is a link to a personal EES dossier containing the personal data in accordance with Articles 16–18 of Regulation (EU) 2017/2226[^526];
+- b. the FOCBS and the cantonal police authorities as part of their control duties at the Schengen external border: if there is a link to a personal EES dossier containing the personal data in accordance with Articles 16–18 of Regulation (EU) 2017/2226[^597];
 - c. SEM, Swiss representations abroad and missions, the cantonal migration authorities responsible for visas and the communal authorities to which the cantons have delegated these responsibilities, the State Secretariat and the Directorate of Political Affairs of the FDFA, the Border Guard and the border posts of the cantonal police authorities: if there is a link to a personal dossier in C-VIS;
-- d. SEM, in carrying out its tasks as the ETIAS National Unit: if there is a link to an ETIAS personal application record containing the data referred to in Article 19 paragraph 3 of Regulation (EU) 2018/1240[^527].
+- d. SEM, in carrying out its tasks as the ETIAS National Unit: if there is a link to an ETIAS personal application record containing the data referred to in Article 19 paragraph 3 of Regulation (EU) 2018/1240[^598];
+- e.[^599] SEM, the cantonal migration and police authorities, and the Border Guard, within the scope of their duties in the field of asylum and immigration in relation to access to Eurodac data: where there is a link to a personal Eurodac dataset in accordance with Regulation (EU) 2024/1358[^600].
 
-<sup>2</sup> If there is a link in the CIR between data from several information systems that indicates identity fraud, the authorities may query the data and references stored in the CIR in accordance with paragraph 1 if they have access to the EES, ETIAS, C-VIS, Eurodac or the SIS in accordance with this Act or the Federal Act of 13 June 2008[^528] on the Federal Police Information Systems.
+<sup>2</sup> If there is a link in the CIR between data from several information systems that indicates identity fraud, the authorities may query the data and references stored in the CIR in accordance with paragraph 1 if they have access to the EES, ETIAS, C-VIS, Eurodac or the SIS in accordance with this Act or the Federal Act of 13 June 2008[^601] on the Federal Police Information Systems.
 
 ###### Art. 110d Querying the CIR for the purpose of preventing, detecting or investigating terrorist offences or other serious criminal offences
 
-<sup>1</sup> The CIR may be queried in individual cases for the prevention, detection or investigation of terrorist offences or other serious criminal offences if the conditions set out in Article 22 paragraph 1 of Regulations (EU) 2019/817[^529] and (EU) 2019/818[^530] are met.
+<sup>1</sup> The CIR may be queried in individual cases for the prevention, detection or investigation of terrorist offences or other serious criminal offences if the conditions set out in Article 22 paragraph 1 of Regulations (EU) 2019/817[^602] and (EU) 2019/818[^603] are met.
 
 <sup>2</sup>
 
@@ -2658,17 +2890,17 @@ The following authorities may make such queries:
 - b. the FIS;
 - c. the Office of the Attorney General of Switzerland;
 - d. the cantonal police and prosecution authorities and the police authorities of the cities of Zurich, Winterthur, Lausanne, Chiasso and Lugano;
-- e.[^531] the FOCBS employees responsible for prosecutions.
+- e.[^604] the FOCBS employees responsible for prosecutions.
 
 <sup>3</sup> If the query shows that data are stored in the CIR, a reference to the relevant Schengen/Dublin Information System is displayed as the result.
 
 <sup>4</sup> In order to obtain the data from this information system, the authorities referred to in paragraph 1 must request these data from fedpol's Operations Centre. The requirements and procedures that apply to the respective information system apply.
 
-## Section 3[^532] European Search Portal (ESP)
+## Section 3[^605] European Search Portal (ESP)
 
 ###### Art. 110e
 
-<sup>1</sup> The European Search Portal (ESP) in accordance with Regulations (EU) 2019/817[^533] and (EU) 2019/818[^534] allows cross-system searches to be carried out of the EES, ETIAS, C-VIS, Eurodac, SIS, the Stolen and Lost Travel Documents (ASF-SLTD) and Travel Documents Associated with Notices (TDAWN) databases of Interpol, Europol data and the CIR.
+<sup>1</sup> The European Search Portal (ESP) in accordance with Regulations (EU) 2019/817[^606] and (EU) 2019/818[^607] allows cross-system searches to be carried out of the EES, ETIAS, C-VIS, Eurodac, SIS, the Stolen and Lost Travel Documents (ASF-SLTD) and Travel Documents Associated with Notices (TDAWN) databases of Interpol, Europol data and the CIR.
 
 <sup>2</sup> Authorities that are authorised to access at least one of the information systems referred to in paragraph 1 may access the ESP using the retrieval procedure
 
@@ -2676,11 +2908,11 @@ The following authorities may make such queries:
 
 <sup>4</sup> The authorities shall only be shown the data from the information systems referred to in paragraph 1 which they are authorised to access, as well as the type of link between the data in accordance with Articles 30–33 of Regulations (EU) 2019/817 and (EU) 2019/818.
 
-## Section 4[^535] Multiple-Identity Detector (MID)
+## Section 4[^608] Multiple-Identity Detector (MID)
 
 ###### Art. 110f Content of the multiple-identity detector
 
-<sup>1</sup> The multiple-identity detector (MID) in accordance with Regulations (EU) 2019/817[^536] and (EU) 2019/818[^537] is used to verify identities and to combat identity fraud.
+<sup>1</sup> The multiple-identity detector (MID) in accordance with Regulations (EU) 2019/817[^609] and (EU) 2019/818[^610] is used to verify identities and to combat identity fraud.
 
 <sup>2</sup> If data are recorded or updated in the EES, ETIAS, C-VIS, SIS or Eurodac, a check for multiple identities is automatically triggered in the CIR and SIS.
 
@@ -2699,29 +2931,52 @@ During this check, the following data are compared with the data already availab
 
 <sup>2</sup> The authority responsible for the manual verification of different identities is the authority that records or updates data in the Schengen/Dublin Information Systems in accordance with Article 110*f* paragraph 2. The SIRENE Bureau is responsible for links to alerts in the SIS on police matters.
 
-<sup>3</sup> The manual verification of different identities is carried out in accordance with Article 29 of Regulations (EU) 2019/817[^538] and (EU) 2019/818[^539].
+<sup>3</sup> The manual verification of different identities is carried out in accordance with Article 29 of Regulations (EU) 2019/817[^611] and (EU) 2019/818[^612].
 
 <sup>4</sup> If it is established during manual verification that an illegal multiple identity exists or that a person is registered in several Schengen/Dublin information systems, the procedure shall be governed by Articles 32 and 33 respectively of Regulations (EU) 2019/817 and (EU) 2019/818.
 
-## Section 5 Data Disclosure and Responsibility for Data Processing[^540]
+## Section 5 Data Disclosure and Responsibility for Data Processing[^613]
 
-###### Art. 110h[^541] Disclosure of data from the sBMS, CIR and MID
+###### Art. 110h[^614] Disclosure of data from the sBMS, CIR and MID
 
-The disclosure of sBMS, CIR and MID data is governed by Article 50 of Regulations (EU) 2019/817[^542] and (EU) 2019/818[^543].
+The disclosure of sBMS, CIR and MID data is governed by Article 50 of Regulations (EU) 2019/817[^615] and (EU) 2019/818[^616].
 
-###### Art. 110i[^544] Responsibility for data processing in the sBMS, CIR and MID
+###### Art. 110i[^617] Responsibility for data processing in the sBMS, CIR and MID
 
-Responsibility for the processing of data in the sBMS, CIR and MID is governed by Article 40 of Regulations (EU) 2019/817[^545] and (EU) 2019/818[^546].
+Responsibility for the processing of data in the sBMS, CIR and MID is governed by Article 40 of Regulations (EU) 2019/817[^618] and (EU) 2019/818[^619].
 
-###### Art. 111[^547]
+###### Art. 111[^620]
 
-# Chapter 14c[^548] Data Protection under the Schengen Association Agreement
+# Chapter 14c[^621] Data Protection under the Schengen and Dublin Association Agreements[^622]
 
-###### Art. 111a Disclosure of personal data[^549]
+###### Art. 111a Disclosure of personal data[^623]
 
-<sup>1</sup> The disclosure of personal data to the competent authorities of states that are bound by one of the Schengen Association Agreements is regarded as equivalent to the disclosure of personal data between federal bodies.
+<sup>1</sup> The disclosure of personal data to the competent authorities of states that are bound by one of the Schengen and Dublin Association Agreements is regarded as equivalent to the disclosure of personal data between federal bodies.[^624]
 
-<sup>2</sup> SEM shall transmit personal data in accordance with Article 105 paragraph 2 to the European Union agency responsible for the surveillance of the Schengen external borders, provided these data are required to fulfil the tasks specified in Article 87 paragraph 1 letter b of Regulation (EU) 2019/1896[^550]. This form of disclosure is regarded as equivalent to the disclosure of personal data between federal bodies.[^551]
+<sup>2</sup> SEM shall transmit personal data in accordance with Article 105 paragraph 2 to the European Union agency responsible for the surveillance of the Schengen external borders, provided these data are required to fulfil the tasks specified in Article 87 paragraph 1 letter b of Regulation (EU) 2019/1896[^625]. This form of disclosure is regarded as equivalent to the disclosure of personal data between federal bodies.[^626]
+
+<sup>3</sup> The exchange of information between SEM and the competent authorities of other Dublin States under the Dublin Association Agreement shall take place using the EU’s electronic communication network for the Dublin procedure.[^627]
+
+###### Art. 111a<sup>bis</sup>[^628] Exchange of information on a person’s state of health prior to their transfer to the competent Dublin State
+
+<sup>1</sup>
+
+The information available on the state of health of the person concerned may be processed for the purposes of a Dublin transfer and transmitted to the competent Dublin State via the EU’s electronic communication network for the Dublin procedure if:
+
+- a. this is necessary for medical care or treatment of the person concerned;
+- b. the information is exchanged exclusively between healthcare professionals or persons bound by professional confidentiality or official secrecy; and
+- c. the person concerned or their representative has expressly consented to the transmission.
+
+<sup>2</sup>
+
+The consent referred to in paragraph 1 letter c is not required if the information transmission is necessary:
+
+- a. to protect public health and public security;
+- b. to protect the vital interests of the person concerned or a third party, where the person concerned is unable to give their consent for physical or legal reasons.
+
+<sup>3</sup> The absence of consent under paragraph 1 letter c shall not preclude a Dublin transfer.
+
+<sup>4</sup> The Federal Council shall govern the details of the information exchange, the duration of data retention, and the deletion of such data.
 
 ###### Art. 111b Data processing
 
@@ -2738,19 +2993,19 @@ In this capacity, it may use automated procedures to disclose and retrieve in pa
 
 <sup>3</sup> The Swiss foreign representations may exchange data required at their location for consular cooperation with their partners from states that are bound by a Schengen Association Agreement, and in particular information about the use of forged or falsified documents and about human smuggling networks as well as data of the categories mentioned in paragraph 2.
 
-<sup>4</sup> The Federal Council may adapt the categories of personal data mentioned in paragraph 2 to the latest developments of the Schengen Acquis. For this purpose, it shall consult the Federal Data Protection and Information Commissioner (FDPIC)[^552].
+<sup>4</sup> The Federal Council may adapt the categories of personal data mentioned in paragraph 2 to the latest developments of the Schengen Acquis. For this purpose, it shall consult the Federal Data Protection and Information Commissioner (FDPIC)[^629].
 
 ###### Art. 111c Exchange of data
 
-<sup>1</sup> The border control authorities and the transport companies may exchange the personal data required in terms of the duty of care under Article 92 and the obligation to provide assistance under Article 93.
+<sup>1</sup> The authorities responsible for border controls and the transport companies may exchange the personal data required in terms of the duty of care under Article 92 and the obligation to provide assistance under Article 93.[^630]
 
 <sup>2</sup> For this purpose, they may in particular disclose and retrieve the personal data in accordance with Article 111*b* paragraph 2 letters b–d.
 
-<sup>3</sup> Articles 109*l*, 111*a* and 111*d* apply *mutatis mutandis*.[^553]
+<sup>3</sup> Articles 109*l*<sup>bis</sup>, 111*a* and 111*d* apply *mutatis mutandis*.[^631]
 
 ###### Art. 111d Disclosure of data to third countries
 
-<sup>1</sup> Personal data may only be disclosed to third countries if they guarantee an adequate level of data protection in accordance with Article 16 paragraph 1 FADP[^554].[^555]
+<sup>1</sup> Personal data may only be disclosed to third countries if they guarantee an adequate level of data protection in accordance with Article 16 paragraph 1 FADP[^632].[^633]
 
 <sup>2</sup>
 
@@ -2758,19 +3013,19 @@ If a third country fails to guarantee an adequate level of data protection, pers
 
 - a. the data subject has given their consent in accordance with Article 6 paragraph 6 and if applicable paragraph 7 FADP;
 - b. disclosure is required to protect the life or physical integrity of the data subject and it is not possible to obtain consent within a reasonable time; or
-- c. disclosure is required to safeguard overriding public interests or to establish, exercise or enforce legal rights in a court or before another competent foreign authority.[^556]
+- c. disclosure is required to safeguard overriding public interests or to establish, exercise or enforce legal rights in a court or before another competent foreign authority.[^634]
 
 <sup>3</sup> In addition to the cases mentioned in paragraph 2, personal data may also be disclosed if in specific cases adequate guarantees ensure appropriate protection of the person concerned.
 
 <sup>4</sup> The Federal Council shall determine the extent of the guarantees required and the modalities for providing the guarantees.
 
-<sup>5</sup> …[^557]
+<sup>5</sup> …[^635]
 
-###### Art. 111e[^558]
+###### Art. 111e[^636]
 
-###### Art. 111f[^559]
+###### Art. 111f[^637]
 
-###### Art. 111g[^560] Supervision of data processing related to Schengen cooperation
+###### Art. 111g[^638] Supervision of data processing related to Schengen cooperation
 
 <sup>1</sup> The cantonal data protection authorities and the FDPIC shall work together within the scope of their respective responsibilities.
 
@@ -2778,47 +3033,25 @@ If a third country fails to guarantee an adequate level of data protection, pers
 
 <sup>3</sup> It shall work with the European Data Protection Supervisor in carrying out its duties; it is the national supervisory authority in this respect.
 
-###### Art. 111h[^561]
+###### Art. 111h[^639]
 
-###### Art. 111i[^562]
+###### Art. 111i[^640]
 
-###### Art. 111j[^563]
-
-<sup>1–5</sup> ...[^564]
-
-<sup>6</sup>
-
-Pursuant to paragraphs 1 and 2, the following criminal offences are regarded as:
-
-- a.
-  terrorist offences:
-  - 1. causing fear and alarm among the public (Art. 258 SCC[^565]),
-  - 2. public incitement to commit a felony or act of violence (Art. 259 SCC),
-  - 3. rioting (Art. 260 SCC),
-  - 4. acts preparatory to the commission of an offence (Art. 260<sup>bis</sup> SCC),
-  - 5. participation in or support for criminal or terrorist organisations (Art. 260<sup>ter</sup> SCC),
-  - 6. endangering public safety with weapons (Art. 260<sup>quater</sup> SCC),
-  - 7. financing terrorism (Art. 260<sup>quinquies</sup> SCC),
-  - 8. recruiting, training and travelling with a view to committing a terrorist offence (Art. 260<sup>sexies</sup> SCC),
-  - 9. unlawful association (Art. 275<sup>ter</sup> SCC[^566]),
-  - 10. participation or support for a banned organisation (Art. 74 of the Intelligence Service Act of 25 September 2015[^567]),
-  - 11. felonies pursuant to Article 2 of the Federal Act of 12 December 2014[^568] on the Proscription of Al-Qaeda, Islamic State and Associated Organisations, and
-  - 12. violent felonies intended to intimidate the population or compel a state or international organisation to act or refrain from acting;
-- b. serious offences: the offences listed in Annex 1 of the Schengen Information Exchange Act of 12 June 2009[^569].
+###### Art. 111j[^641]
 
 # Chapter 15 Legal Remedies
 
-###### Art. 112 ...[^570]
+###### Art. 112 ...[^642]
 
 <sup>1</sup> The procedure of the federal authorities is governed by the general provisions on the administration of federal justice.
 
 <sup>2</sup> The provisions on time limits do not apply to the procedures in accordance with Articles 65 and 76 paragraph 1 letter b number 5.
 
-###### Art. 113 and 114[^571]
+###### Art. 113 and 114[^643]
 
 # Chapter 16 Criminal Provisions and Administrative Penalties
 
-## Section 1 Criminal Provisions[^572]
+## Section 1 Criminal Provisions[^644]
 
 ###### Art. 115 Unlawful entry, exit, and period of stay and working without a permit
 
@@ -2833,15 +3066,15 @@ Any person who:
 
 is liable on conviction to a custodial sentence not exceeding one year or to a monetary penalty.
 
-<sup>2</sup> The same penalty applies if, after leaving Switzerland or the international transit zone of the airports, the foreign national enters or makes preparations to enter the sovereign territory of another state in violation of the entry provisions applicable there.[^573]
+<sup>2</sup> The same penalty applies if, after leaving Switzerland or the international transit zone of the airports, the foreign national enters or makes preparations to enter the sovereign territory of another state in violation of the entry provisions applicable there.[^645]
 
 <sup>3</sup> If the offence is committed through negligence, the penalty is a fine.
 
-<sup>4</sup> If return or expulsion proceedings are pending, criminal proceedings that have been commenced solely in respect of an offence under paragraph 1 letters a, b or d shall be adjourned until the return or expulsion proceedings have reached a legally binding conclusion. If return or expulsion proceedings are anticipated, the criminal proceedings may be adjourned.[^574]
+<sup>4</sup> If return or expulsion proceedings are pending, criminal proceedings that have been commenced solely in respect of an offence under paragraph 1 letters a, b or d shall be adjourned until the return or expulsion proceedings have reached a legally binding conclusion. If return or expulsion proceedings are anticipated, the criminal proceedings may be adjourned.[^646]
 
-<sup>5</sup> If a sentence is expected for an offence under paragraph 1 letters a, b or d the imposition or execution of which would preclude the imminent enforcement of a legally binding return decision or expulsion order, the competent authority shall refrain from any prosecution, committal to court or the imposition of penalties.[^575]
+<sup>5</sup> If a sentence is expected for an offence under paragraph 1 letters a, b or d the imposition or execution of which would preclude the imminent enforcement of a legally binding return decision or expulsion order, the competent authority shall refrain from any prosecution, committal to court or the imposition of penalties.[^647]
 
-<sup>6</sup> Paragraphs 4 and 5 do not apply if the person concerned has re-entered Switzerland in disregard of a ban on entry or if it has not been possible to enforce a return decision or expulsion order because of the person’s conduct.[^576]
+<sup>6</sup> Paragraphs 4 and 5 do not apply if the person concerned has re-entered Switzerland in disregard of a ban on entry or if it has not been possible to enforce a return decision or expulsion order because of the person’s conduct.[^648]
 
 ###### Art. 116 Encouraging unlawful entry, exit or an unlawful period of stay
 
@@ -2850,28 +3083,28 @@ is liable on conviction to a custodial sentence not exceeding one year or to a m
 Any person who:
 
 - a. in Switzerland or abroad, facilitates the unlawful entry or departure or the unlawful period of stay in Switzerland of a foreign national or assists a foreign national to prepare for the same;
-- a<sup>bis</sup>.[^577] from within Switzerland facilitates the unlawful entry or departure or the unlawful period of stay in a Schengen State of a foreign national or assists a foreign national to prepare for the same;
+- a<sup>bis</sup>.[^649] from within Switzerland facilitates the unlawful entry or departure or the unlawful period of stay in a Schengen State of a foreign national or assists a foreign national to prepare for the same;
 - b. finds employment for a foreign national in Switzerland without the required permit;
-- c.[^578] facilitates the entry of a foreign national who has left Switzerland or the international transit zone of the airports into the sovereign territory of another state in violation of the entry provisions applicable there or assists that foreign national in preparing for such entry.
+- c.[^650] facilitates the entry of a foreign national who has left Switzerland or the international transit zone of the airports into the sovereign territory of another state in violation of the entry provisions applicable there or assists that foreign national in preparing for such entry.
 
-<sup>2</sup> …[^579]
+<sup>2</sup> …[^651]
 
 <sup>3</sup>
 
-The penalty is a custodial sentence not exceeding five years or a monetary penalty if the offender:[^580]
+The penalty is a custodial sentence not exceeding five years or a monetary penalty if the offender:[^652]
 
 - a. acts intentionally for their own or another's unlawful financial gain; or
 - b. acts for an association or group that was formed for the purpose of the continued perpetration of this offence.
 
 ###### Art. 117 Employment of foreign nationals without a permit
 
-<sup>1</sup> Any person who as an employer wilfully employs foreign nationals who are not entitled to work in Switzerland, or any person who obtains a cross-border service in Switzerland for which the service provider has no permit is liable on conviction to a custodial sentence not exceeding one year or to a monetary penalty. In serious cases, the penalty is a custodial sentence not exceeding three years or a monetary penalty. …[^581]
+<sup>1</sup> Any person who as an employer wilfully employs foreign nationals who are not entitled to work in Switzerland, or any person who obtains a cross-border service in Switzerland for which the service provider has no permit is liable on conviction to a custodial sentence not exceeding one year or to a monetary penalty. In serious cases, the penalty is a custodial sentence not exceeding three years or a monetary penalty. …[^653]
 
-<sup>2</sup> Any person who has a legally binding conviction under paragraph 1 and again commits offences under paragraph 1 within five years is liable on conviction to a custodial sentence not exceeding three years or a monetary penalty. …[^582]
+<sup>2</sup> Any person who has a legally binding conviction under paragraph 1 and again commits offences under paragraph 1 within five years is liable on conviction to a custodial sentence not exceeding three years or a monetary penalty. …[^654]
 
-<sup>3</sup> If the offence is committed through negligence, the penalty is a fine not exceeding 20,000 francs.[^583]
+<sup>3</sup> If the offence is committed through negligence, the penalty is a fine not exceeding 20,000 francs.[^655]
 
-###### Art. 117a[^584] Breach of obligations to give notice of vacant positions
+###### Art. 117a[^656] Breach of obligations to give notice of vacant positions
 
 <sup>1</sup> Any person who wilfully breaches the obligation to give notice of vacant positions (Art. 21*a* para. 3) or the obligation to conduct an interview or an aptitude test (Art. 21*a*para. 4) is liable to a fine not exceeding 40 000 francs.
 
@@ -2885,7 +3118,7 @@ The penalty is a custodial sentence not exceeding five years or a monetary penal
 
 <sup>3</sup>
 
-The penalty is a custodial sentence not exceeding five years or a monetary penalty if the offender:[^585]
+The penalty is a custodial sentence not exceeding five years or a monetary penalty if the offender:[^657]
 
 - a. acts intentionally for their own or another's unlawful financial gain; or
 - b. acts for an association or group that was formed for the purpose of the continued perpetration of this offence.
@@ -2912,16 +3145,16 @@ Any person who wilfully or through negligence:
 - c. moves their place of residence to another canton without the required permit (Art. 37);
 - d. fails to comply with the conditions of the permit (Art. 32, 33 and 35);
 - e. fails to comply with the obligation to cooperate in obtaining identity documents (Art. 90 let. c);
-- f.[^586] fails to comply with the obligation to give notice under Article 85*a* paragraphs 2 and 3<sup>bis</sup>or fails to comply with the conditions relating to giving notice (Art. 85*a* paras 2 and 3<sup>bis</sup>);
-- g.[^587] refuses to allow or otherwise prevents verification by a supervisory body under Article 85*a*para. 4,
+- f.[^658] fails to comply with the obligation to give notice under Article 85*a* paragraphs 2 and 3<sup>bis</sup>or fails to comply with the conditions relating to giving notice (Art. 85*a* paras 2 and 3<sup>bis</sup>);
+- g.[^659] refuses to allow or otherwise prevents verification by a supervisory body under Article 85*a*para. 4,
 
 is liable on conviction to a fine.
 
 <sup>2</sup> In the case of offences against the implementing provisions of this Act, the Federal Council may provide for fines not exceeding 5000 francs.
 
-###### Art. 120a–120c[^588]
+###### Art. 120a–120c[^660]
 
-###### Art. 120d[^589] Improper processing of personal data in the information system
+###### Art. 120d[^661] Improper processing of personal data in the information system
 
 The penalty shall be a fine for any person who:
 
@@ -2929,17 +3162,18 @@ The penalty shall be a fine for any person who:
 - b. processes personal data in the EES for purposes other than those specified in Articles 103*c* and 103*d*;
 - c. processes personal data in ETIAS for purposes other than those specified in Articles 108*e* and 108*f*;
 - d. processes personal data in the CIR for purposes other than those specified in Articles 110*a*–110*d*;
-- e. processes personal data in the MID for purposes other than those specified in Articles 110*f* and 110*g*.
+- e. processes personal data in the MID for purposes other than those specified in Articles 110*f* and 110*g*;
+- f.[^662] processes personal data in Eurodac for purposes other than those provided for in Articles 109*k*–109*l*<sup>quater</sup> of this Act and in Articles 102*a*<sup>bis</sup>–102*a*<sup>quater</sup> and 102*c* paragraphs 5 and 6 AsylA.
 
-###### Art. 120e[^590] Prosecution
+###### Art. 120e[^663] Prosecution
 
 <sup>1</sup> The prosecution and trial of offences under Articles 115–120 and 120*d* is the responsibility of the cantons. If an offence has been committed in more than one canton, then the canton that initiates the prosecution has jurisdiction.
 
-<sup>2</sup> ...[^591]
+<sup>2</sup> ...[^664]
 
-## Section 2 Administrative Penalties[^592]
+## Section 2 Administrative Penalties[^665]
 
-###### Art. 121[^593] Seizure and confiscation of documents
+###### Art. 121[^666] Seizure and confiscation of documents
 
 <sup>1</sup> Forged and falsified travel documents and identity papers, and authentic travel documents and identity papers where there is specific evidence that they are being used unlawfully may, as directed by of SEM, be forfeited to authorities or offices or seized for return to their rightful owners.
 
@@ -2947,7 +3181,7 @@ The penalty shall be a fine for any person who:
 
 <sup>3</sup> Identity papers under paragraph 1 include identity cards and other documents that indicate the identity of a foreign national.
 
-###### Art. 122 Misconduct by employers[^594]
+###### Art. 122 Misconduct by employers[^667]
 
 <sup>1</sup> If an employer repeatedly violates the provisions of this Act, the competent authority may refuse or only partially authorise the employer’s requests for the admission of foreign employees who are not entitled to be granted a permit.
 
@@ -2955,11 +3189,11 @@ The penalty shall be a fine for any person who:
 
 <sup>3</sup> An employer who has employed or sought to employ foreign employees who are not entitled to work shall assume any uncovered costs incurred by the community for subsistence, any accident or illness, and the return journey of the persons concerned.
 
-###### Art. 122a[^595] Violations of the duty of care by air carriers
+###### Art. 122a[^668] Violations of the duty of care by air carriers
 
-<sup>1</sup> Any air carrier that violates its duty of care under Article 92 paragraph 1 shall be required to pay 4000 francs for each person carried who is not in possession of the required travel documents, ETIAS travel authorisations, visa or residence documents. In serious cases, the penalty is 16 000 francs per person. In minor cases, proceedings may be waived.[^596]
+<sup>1</sup> Any air carrier that violates its duty of care under Article 92 paragraph 1 or 1<sup>bis</sup> shall be required to pay 4000 francs for each person carried who is not in possession of the required travel documents, ETIAS travel authorisations, visas or residence documents, or who is subject to an entry restriction imposed under Article 65*a* or applicable under an agreement with the European Union.[^669] In serious cases, the penalty is 16 000 francs per person. In minor cases, proceedings may be waived.[^670]
 
-<sup>2</sup> A violation of the duty of care is presumed if the air carrier carries persons who are not in possession of the travel documents, ETIAS travel authorisations, visas, or residence documents required for entry to the Schengen area or for transit through the international transit zones of the airports and who are refused entry.[^597]
+<sup>2</sup> A violation of the duty of care is presumed if the air carrier carries persons who are not in possession of the travel documents, ETIAS travel authorisations, visas, or residence documents required for entry to the Schengen area or for transit through the international transit zones of the airports and who are refused entry.[^671]
 
 <sup>3</sup>
 
@@ -2970,17 +3204,17 @@ There is no violation of the duty of care where:
   - 1. the forgery or falsification of a travel document, visa or residence document was not clearly recognisable,
   - 2. it was not clearly recognisable that a travel document, visa or residence document did not pertain to the person carried,
   - 3. it was not immediately possible to ascertain the authorised term of stay or points of entry on the basis of the stamps on the travel document,
-  - 4.[^598] it took all the organisational measures that can reasonably be required to prevent it from carrying persons that do not possess the travel documents, ETIAS travel authorisations, visas and residence documents required for entry to the Schengen area or for transit through the international transit zones of the airports,
-  - 5.[^599] it was not possible to establish whether a valid ETIAS travel authorisation had been issued because of a malfunction in ETIAS;
+  - 4.[^672] it took all the organisational measures that can reasonably be required to prevent it from carrying persons that do not possess the travel documents, ETIAS travel authorisations, visas and residence documents required for entry to the Schengen area or for transit through the international transit zones of the airports,
+  - 5.[^673] it was not possible to establish whether a valid ETIAS travel authorisation had been issued because of a malfunction in ETIAS;
 - b. the air carrier provides credible evidence that it was coerced into carrying a person.
 
 <sup>4</sup> The Federal Council may provide for exemptions from the penalty under paragraph 1, in particular in situations of war or natural disaster.
 
-###### Art. 122b[^600] Violations by air carriers of the duty to provide data
+###### Art. 122b[^674] Violations by air carriers of the duty to provide data
 
 <sup>1</sup> Any air carrier shall be charged 4000 francs for each flight in respect of which it violates its duty to provide data. In serious cases the penalty is 12 000 francs per flight. In minor cases, proceedings may be waived.
 
-<sup>2</sup> A violation of the duty to provide data is presumed if the air carrier fails to provide the data in accordance with Article 92*a* paragraph 3 on time, or if the data provided is incomplete or inaccurate.[^601]
+<sup>2</sup> A violation of the duty to provide data is presumed if the air carrier fails to provide the data in accordance with Article 92*a* paragraph 3 on time, or if the data provided is incomplete or inaccurate.[^675]
 
 <sup>3</sup>
 
@@ -2989,7 +3223,7 @@ There is no violation of the duty to provide data where the air carrier proves t
 - a. it was impossible to provide the data in the case concerned for technical reasons for which the carrier was not responsible; or
 - b. it took all the organisational measures that can reasonably be required to prevent any violation of the duty to provide data.
 
-###### Art. 122c[^602] Common provisions on penalties for air carriers
+###### Art. 122c[^676] Common provisions on penalties for air carriers
 
 <sup>1</sup> Articles 122*a* and 122*b* apply irrespective of whether the duty of care or duty to provide data was violated in Switzerland or abroad.
 
@@ -2997,10 +3231,10 @@ There is no violation of the duty to provide data where the air carrier proves t
 
 <sup>3</sup>
 
-Proceedings are governed by the Administrative Procedure Act of 20 December 1968[^603]. They must be opened:
+Proceedings are governed by the Administrative Procedure Act of 20 December 1968[^677]. They must be opened:
 
 - a. in cases of a violation of the duty of care: two years at the latest after the refusal of entry in question;
-- b.[^604] in cases of a violation of the duty to provide data: two years at the latest after the date on which the data should have been provided in accordance with Article 92*a* paragraph 1.
+- b.[^678] in cases of a violation of the duty to provide data: two years at the latest after the date on which the data should have been provided in accordance with Article 92*a* paragraph 1.
 
 # Chapter 17 Fees
 
@@ -3020,9 +3254,9 @@ Proceedings are governed by the Administrative Procedure Act of 20 December 1968
 
 <sup>2</sup> The cantons shall issue the required provisions for the implementation of this Act.
 
-###### Art. 124a[^605] Relationship between the order for expulsion from Switzerland and Directive 2008/115/EC
+###### Art. 124a[^679] Relationship between the order for expulsion from Switzerland and Directive 2008/115/EC
 
-Directive 2008/115/EC[^606] does not apply to ordering and enforcing an order for expulsion from Switzerland in accordance with Article 66*a* or 66*a*<sup>bis</sup> SCC[^607] or Article 49*a* or 49*a*<sup>bis</sup> MCC[^608].
+Directive 2008/115/EC[^680] does not apply to ordering and enforcing an order for expulsion from Switzerland in accordance with Article 66*a* or 66*a*<sup>bis</sup> SCC[^681] or Article 49*a* or 49*a*<sup>bis</sup> MCC[^682].
 
 ###### Art. 125 Repeal and amendment of current legislation
 
@@ -3038,13 +3272,13 @@ The repeal and the amendment of current legislation are regulated in the Annex.
 
 <sup>4</sup> The criminal provisions of this Act apply to offences committed before the commencement of this Act provided they are not as severe for the offenders.
 
-<sup>5</sup> Article 102*e* applies only to readmission and transit agreements concluded after 1 March 1999.[^609]
+<sup>5</sup> Article 102*e* applies only to readmission and transit agreements concluded after 1 March 1999.[^683]
 
-<sup>6</sup> On the commencement of the Federal Act of 20 June 2003[^610] on the Information System for Foreign Nationals and Asylum Matters, Articles 108 and 109 shall be repealed.
+<sup>6</sup> On the commencement of the Federal Act of 20 June 2003[^684] on the Information System for Foreign Nationals and Asylum Matters, Articles 108 and 109 shall be repealed.
 
-###### Art. 126a[^611] Transitional provisions to the Amendment of 16 December 2005 to the AsylA[^612]
+###### Art. 126a[^685] Transitional provisions to the Amendment of 16 December 2005 to the AsylA[^686]
 
-<sup>1</sup> If there is a reason to issue an intermediate or final account in accordance with Article 87 of the AsylA in the version of 26 June 1998[^613], before the commencement the amendment of 16 December 2005 of the AsylA, the intermediate or final account and the netting of the account are effected in accordance with the previous legislation.
+<sup>1</sup> If there is a reason to issue an intermediate or final account in accordance with Article 87 of the AsylA in the version of 26 June 1998[^687], before the commencement the amendment of 16 December 2005 of the AsylA, the intermediate or final account and the netting of the account are effected in accordance with the previous legislation.
 
 <sup>2</sup> The Federal Council shall regulate the accounting procedure as well as the extent and the duration the special charge and the confiscation of assets of temporarily admitted persons who were in employment before the commencement of the Amendment of 16 December 2005 to the AsylA and for whom there was no reason to issue a final account in accordance with paragraph 1 at the time of the amendment of 16 December 2005 of the AsylA.
 
@@ -3054,35 +3288,35 @@ The repeal and the amendment of current legislation are regulated in the Annex.
 
 <sup>5</sup> For persons who were admitted at the time of the commencement of the Amendment of 16 December 2005, the Confederation shall pay the cantons flat-rate payments in accordance with Articles 88 paragraphs 1 and 2 and 89 of the AsylA for the duration of temporary admission, but for a maximum of seven years from the date of entry. In addition, the Confederation shall pay the cantons to a one-time contribution for persons who were temporarily admitted at the time of the commencement of the Amendment of 16 December 2005 to the AsylA with the intention in particular of facilitating professional integration. The Federal Council shall determine the amount.
 
-<sup>6</sup> The current legislation applies to procedures in accordance with Article 20 paragraph 1 letter b of the Federal Act of 26 March 1931 on the Residence and Settlement of Foreign Nationals (ANAG) in its version of 19 December 2003[^614] that are pending at the time of the commencement of the Amendment of 16 December 2005 to the AsylA.
+<sup>6</sup> The current legislation applies to procedures in accordance with Article 20 paragraph 1 letter b of the Federal Act of 26 March 1931 on the Residence and Settlement of Foreign Nationals (ANAG) in its version of 19 December 2003[^688] that are pending at the time of the commencement of the Amendment of 16 December 2005 to the AsylA.
 
 <sup>7</sup> If temporary admission was revoked in a legally binding decision before the commencement of the Amendment of 16 December 2005 to the AsylA, the Confederation shall pay the cantons a one-time flat-rate payment of 15 000 francs, provided the persons concerned have not yet left Switzerland.
 
-###### Art. 126b[^615] Transitional provision to the Amendment of 11 December 2009
+###### Art. 126b[^689] Transitional provision to the Amendment of 11 December 2009
 
 Until the national visa system comes into force, Articles 109*c* and 120*d* are worded as follows:
 
-...[^616]
+...[^690]
 
-###### Art. 126c[^617] Transitional provision to the Amendment of 20 June 2014
+###### Art. 126c[^691] Transitional provision to the Amendment of 20 June 2014
 
 Administrative criminal proceedings relating to a violation of the duty of care or duty to provide data that are pending when the Amendment of 20 June 2014 to this Act comes into force shall be continued under the previous law.
 
-###### Art. 126d[^618] Transitional provision to the Amendment of 25 September 2015 to the AsylA
+###### Art. 126d[^692] Transitional provision to the Amendment of 25 September 2015 to the AsylA
 
-<sup>1</sup> The previous law applies for no longer than two years to asylum seekers whose application for asylum cannot be processed in the federal centres.
+<sup>1</sup> The previous law applies for no longer than two years to asylum seekers whose application for asylum cannot be processed in the federal asylum centres.
 
-<sup>2</sup> In pending proceedings under Articles 76 paragraph 1 letter b number 5 and 76*a* paragraph 3, Article 80 paragraph 1 third sentence and paragraph 2<sup>bis</sup>, Article 80*a* paragraphs 1 and 2 of this Act and Article 108 paragraph 4, 109 paragraph 3, 110 paragraph 4 letter b, 111 letter d AsylA[^619] apply in their previous version.
+<sup>2</sup> In pending proceedings under Articles 76 paragraph 1 letter b number 5 and 76*a* paragraph 3, Article 80 paragraph 1 third sentence and paragraph 2<sup>bis</sup>, Article 80*a* paragraphs 1 and 2 of this Act and Article 108 paragraph 4, 109 paragraph 3, 110 paragraph 4 letter b, 111 letter d AsylA[^693] apply in their previous version.
 
-###### Art. 126e[^620] Transitional Provision to the Amendment of 25 September 2020
+###### Art. 126e[^694] Transitional provision to the Amendment of 25 September 2020
 
 <sup>1</sup> The obligation to be in possession of a valid ETIAS travel authorisation in accordance with Article 5 paragraph 1 letter<sup>abis</sup> begins to apply six months after the Amendment of 25 September 2020 comes into force. The Federal Council may extend this deadline.
 
 <sup>2</sup> In the six months following the expiry of the period referred to in paragraph 1, the competent border control authorities shall allow third-country nationals subject to this obligation who are not in possession of a valid ETIAS travel authorisation to enter Switzerland provided that they fulfil all the other requirements under Article 5 and enter the Schengen area for the first time during these six months. The Federal Council may extend this period by a maximum of six months
 
-###### Art. 126f[^621]
+###### Art. 126f[^695]
 
-###### Art. 126g[^622] Transitional provision to the Amendment of 14 June 2024
+###### Art. 126g[^696] Transitional provision to the Amendment of 14 June 2024
 
 The new law applies to applications under Article 50 that are filed before the Amendment of 14 June 2024 comes into force.
 
@@ -3090,7 +3324,7 @@ The new law applies to applications under Article 50 that are filed before the A
 
 With the commencement the Schengen Association Agreements, this Act shall be amended as follows:
 
-...[^623]
+...[^697]
 
 ###### Art. 128 Referendum and commencement
 
@@ -3098,9 +3332,9 @@ With the commencement the Schengen Association Agreements, this Act shall be ame
 
 <sup>2</sup> The Federal Council shall determine the commencement date.
 
-Commencement date: 1 January 2008[^624]<br>Articles 92–95, and 127: 12 December 2008[^625]
+Commencement date: 1 January 2008[^698]<br>Articles 92–95, and 127: 12 December 2008[^699]
 
-# Transitional Provision to the Amendment of 14 December 2012[^626]
+# Transitional Provision to the Amendment of 14 December 2012[^700]
 
 <sup>1</sup> Subject to paragraph 2 below, the new law applies to proceedings that are pending at the time that the Amendment of 14 December 2012 to this act comes into force.
 
@@ -3116,20 +3350,21 @@ Annex 1
 
 The Schengen Association Agreements comprise:
 
-- a. the Agreement of 26 October 2004[^627] between the Swiss Confederation, the European Union and the European Community on the association of that State with the implementation, application and development of the Schengen Acquis (SAA);
-- b. the Agreement of 26 October 2004[^628] in the form of an exchange of letters between the Council of the European Union and the Swiss Confederation on the Committees that assist the European Commission in the exercise of its executive powers;
-- c. the Agreement of 17 December 2004[^629] between the Swiss Confederation, the Republic of Iceland and the Kingdom of Norway on the Implementation, Application and Development of the Schengen Acquis and on the Criteria and Procedure for determining the State responsible for examining an application for asylum lodged in Switzerland, Iceland or Norway;
-- d. the Agreement of 28 April 2005[^630] between the Swiss Confederation and the Kingdom of Denmark on the implementation, application and development of those parts of the Schengen Acquis that are based on the provisions of Title IV of the Treaty establishing the European Community;
-- e. the Protocol of 28 February 2008[^631] between the Swiss Confederation, the European Union, the European Community and the Principality of Liechtenstein on the accession of the Principality of Liechtenstein to the Agreement between the Swiss Confederation, the European Union and the European Community on the association of the Swiss Confederation with the implementation, application and development of the Schengen Acquis.
+- a. the Agreement of 26 October 2004[^701] between the Swiss Confederation, the European Union and the European Community on the association of that State with the implementation, application and development of the Schengen Acquis (SAA);
+- b. the Agreement of 26 October 2004[^702] in the form of an exchange of letters between the Council of the European Union and the Swiss Confederation on the Committees that assist the European Commission in the exercise of its executive powers;
+- c. the Agreement of 17 December 2004[^703] between the Swiss Confederation, the Republic of Iceland and the Kingdom of Norway on the Implementation, Application and Development of the Schengen Acquis and on the Criteria and Procedure for determining the State responsible for examining an application for asylum lodged in Switzerland, Iceland or Norway;
+- d. the Agreement of 28 April 2005[^704] between the Swiss Confederation and the Kingdom of Denmark on the implementation, application and development of those parts of the Schengen Acquis that are based on the provisions of Title IV of the Treaty establishing the European Community;
+- e. the Protocol of 28 February 2008[^705] between the Swiss Confederation, the European Union, the European Community and the Principality of Liechtenstein on the accession of the Principality of Liechtenstein to the Agreement between the Swiss Confederation, the European Union and the European Community on the association of the Swiss Confederation with the implementation, application and development of the Schengen Acquis.
 
 # 2. Dublin Association Agreements
 
 The Dublin Association Agreements comprise:
 
-- a. the Agreement of 26 October 2004[^632] between the Swiss Confederation and the European Community on the criteria and procedure for determining the State responsible for examining an application for asylum lodged in a member state or in Switzerland (DAA);
-- b. the Agreement of 17 December 2004[^633] between the Swiss Confederation, the Republic of Iceland and the Kingdom of Norway on the implementation, application and development of the Schengen Acquis and on the criteria and procedure for determining the State responsible for examining an application for asylum lodged in Switzerland, Iceland or Norway;
-- c. the Protocol of 28 February 2008[^634] between the Swiss Confederation, the European Community and the Principality of Liechtenstein to the Agreement between the Swiss Confederation and the European Community on the criteria and procedure for determining the State responsible for examining an application for asylum lodged in a member state or in Switzerland;
-- d. the Protocol of 28 February 2008[^635] between the Swiss Confederation, the European Community and the Principality of Liechtenstein on the accession of the Principality of Liechtenstein to the Agreement between the Swiss Confederation and the European Community on the criteria and procedure for determining the State responsible for examining an application for asylum lodged in a member state or in Switzerland.
+- a. the Agreement of 26 October 2004[^706] between the Swiss Confederation and the European Community on the criteria and procedure for determining the State responsible for examining an application for asylum lodged in a member state or in Switzerland;
+- b. the Agreement of 17 December 2004[^707] between the Swiss Confederation, the Republic of Iceland and the Kingdom of Norway on the implementation, application and development of the Schengen Acquis and on the criteria and procedure for determining the State responsible for examining an application for asylum lodged in Switzerland, Iceland or Norway;
+- c. the Protocol of 28 February 2008[^708] between the Swiss Confederation, the European Community and the Principality of Liechtenstein to the Agreement between the Swiss Confederation and the European Community on the criteria and procedure for determining the State responsible for examining an application for asylum lodged in a member state or in Switzerland;
+- d. the Protocol of 28 February 2008[^709] between the Swiss Confederation, the European Community and the Principality of Liechtenstein on the accession of the Principality of Liechtenstein to the Agreement between the Swiss Confederation and the European Community on the criteria and procedure for determining the State responsible for examining an application for asylum lodged in a member state or in Switzerland;
+- e. the Protocol of 27 June 2019[^710] between the European Union, the Swiss Confederation and the Principality of Liechtenstein to the Agreement between the European Community and the Swiss Confederation concerning the criteria and mechanisms for establishing the State responsible for examining a request for asylum lodged in a Member State or in Switzerland regarding access to Eurodac for law enforcement purposes.
 
 Annex 2
 
@@ -3139,13 +3374,13 @@ Annex 2
 
 I
 
-The Federal Act of 26 March 1931[^636] on the Residence and Settlement of Foreign Nationals is repealed.
+The Federal Act of 26 March 1931[^711] on the Residence and Settlement of Foreign Nationals is repealed.
 
 II
 
 The following federal acts are amended as follows:
 
-...[^637]
+...[^712]
 
 [^1]: AS 2007 5437 Amended by No I of the FA of 16 Dec. 2016 (Integration), in force since 1 Jan. 2019 (AS 2017 6521, 2018 3171; BBl 2013 2397, 2016 2821).
 [^2]: SR 101
@@ -3155,9 +3390,9 @@ The following federal acts are amended as follows:
 [^6]: Inserted by Art. 127 below (AS 2008 5405 Art. 2 let. a). Amended by No I of the FA of 13 June 2008 (Amendments in implementation of the Schengen and Dublin Association Agreements), in force since 12 Dec. 2008 (AS 2008 5407 5405 Art. 2 let. c; BBl 2007 7937).
 [^7]: Inserted by No 1 of the FA of 13 June 2008 (Amendments in implementation of the Schengen and Dublin Association Agreements), in force since 12 Dec. 2008 (AS 2008 5407 5405 Art. 2 let. c; BBl 2007 7937).
 [^8]: Amended by Annex No 1 of the FD of 25 Sept. 2020 on the Approval and Implementation of the Exchange of Notes between Switzerland and the EU on the Adoption of Regulation (EU) 2018/1240 establishing a European Travel Information and Authorisation System (ETIAS), in force since 15 June 2025 (AS 2025 346; BBl 2020 2885).
-[^9]: Inserted by Annex No 1 of the FD of 25 Sept. 2020 on the Approval and Implementation of the Exchange of Notes between Switzerland and the EU on the Adoption of Regulation (EU) 2018/1240 establishing a European Travel Information and Authorisation System (ETIAS) (AS 2025 346; BBl 2020 2885). Amended by Annex No 1 of the FD of 16 Dec. 2022 on the Approval and Implementation of the Exchange of Notes between Switzerland and the EU on the Adoption of Regulations (EU) 2021/1150 and 2021/1152 as regards the establishment of the conditions for accessing other EU information systems for the purposes of the European Travel Information and Authorisation System (ETIAS), in force since 15 June 2025 (AS 2025 349; BBl 2022 1449).
+[^9]: Inserted by Annex No 1 of the FD of 25 Sept. 2020 on the Approval and Implementation of the Exchange of Notes between Switzerland and the EU on the Adoption of Regulation (EU) 2018/1240 establishing a European Travel Information and Authorisation System (ETIAS) (AS 2025 346; BBl 2020 2885). Amended by Annex 1 No 1 and Annex 2 No IV of the FD of 26 Sept. 2025 on the Approval and Implementation of the Exchange of Notes between Switzerland and the EU relating to the Adoption of Regulation (EU) 2024/1358 on the establishment of ‘Eurodac’ for the comparison of biometric data, in force since 12 June 2026 (AS 2026 231; BBl 2025 1478).
 [^10]: Regulation (EC) No 810/2009 of the European Parliament and of the Council of 13 July 2009 establishing a Community Code on Visas (Visa Code), OJ. L 243 of 15.9.2009, p. 1; last amended by Regulation (EU) 2019/1155, OJ. L 188 of 12.7.2019, p. 25.
-[^11]: Regulation (EU) 2018/1240 of the European Parliament and of the Council of 12 September 2018 establishing a European Travel Information and Authorisation System (ETIAS) and amending Regulations (EU) No 1077/ 2011, (EU) No 515/2014, (EU) 2016/399, (EU) 2016/1624 and (EU) 2017/2226, OJ. L 236 of 19.9.2018, p. 1; last amended by Regulation (EU) 2021/1152, OJ. L 249 of 14.7.2021, p. 15.
+[^11]: Regulation (EU) 2018/1240 of the European Parliament and of the Council of 12 September 2018 establishing a European Travel Information and Authorisation System (ETIAS) and amending Regulations (EU) No 1077/2011, (EU) No 515/2014, (EU) 2016/399, (EU) 2016/1624 and (EU) 2017/2226, OJ L 236 of 19.9.2018, p. 1; last amended by Regulation (EU) 2024/1358, OJ L 2024/1358, 22.5.2024.
 [^12]: Amended by No IV 3 of the FA of 19 June 2015 (Amendment to the Law of Criminal Sanctions), in force since 1 Jan. 2018 (AS 2016 1249; BBl 2012 4721).
 [^13]: SR 311.0
 [^14]: SR 321.0
@@ -3169,618 +3404,693 @@ The following federal acts are amended as follows:
 [^20]: Inserted by Art. 2 No 1 of the FD of 11 Dec. 2009 (Approval and Implementation of the Exchange of Notes relating to the Visa Information System) (AS 2010 2063; BBl 2009 4245). Amended by No I of the FA of 20 June 2014 (Violations of the Duty of Care and to Report by Air Carriers, Information Systems), in force since 1 Oct. 2015 (AS 2015 3023; BBl 2013 2561).
 [^21]: Amended by Art. 127 below, in force since 12 Dec. 2008 (AS 2008 5405 Art. 2 let. a).
 [^22]: Amended by Art. 127 below, in force since 12 Dec. 2008 (AS 2008 5405 Art. 2 let. a).
-[^23]: Regulation (EU) 2019/1896 of the European Parliament and of the Council of 13. November 2019 on the European Border and Coast Guard and repealing Regulations (EU) No 1052/2013 and (EU) No 2016/1624, last amended by OJ L 295 of 14.11.2019, p. 1.
-[^24]: Inserted by Annex No 1 of the FD of 1 Oct. 2021 relating to the adoption of Regulation (EU) 2019/1896 on the European Border and Coast Guard, in force since 1 Sept. 2022 (AS 2022 462; BBl 2020 7105).
-[^25]: Amended by Art. 2 No 1 of the FD of 18 June 2010 on the Adoption of the EC Directive on the Return of Illegal Immigrants (Directive 2008/115/EC), in force since 1 Jan. 2011 (AS 2010 5925; BBl 2009 8881).
-[^26]: Regulation (EU) 2016/399 of the European Parliament and of the Council of 9 March 2016 establishing a Community Code on the rules governing the movement of persons across borders (Schengen Borders Code), OJ. L 77 of 23.3.2016, p. 1; last amended by Regulation (EU) 2017/2225, OJ. L 327 of 9.12.2017, p. 1.
-[^27]: Amended by Annex 1 No 1 of the FD of 19 March 2021 on the Approval and Implementation of the Exchange of Notes between Switzerland and the EU on the Adoption of Regulations (EU) 2019/817 and (EU) 2019/818 on Establishing a Framework for Interoperability between EU Information Systems, in force since 15 June 2025 (AS 2025 347; BBl 2020 7983).
-[^28]: Inserted by Art. 2 of the FD of 13 June 2008 on the Approval and the Implementation of the Exchange of Notes between Switzerland and the European Community on the Acceptance of the Schengen Borders Code (AS 2008 5629 5405 Art. 2 let. b). Amended by Annex No 1 of the FD of 15 Dec. 2017 (Adoption of Regulation [EU] 2016/1624 on the European Border and Coast Guard), in force since 15 Sept. 2018 (AS 2018 3161; BBl 2017 4155).
-[^29]: Repealed by Art. 127 below, with effect from 12 Dec. 2008 (AS 2008 5405 Art. 2 let. a).
-[^30]: Originally Art. 103.
-[^31]: Second sentence amended in accordance with Art. 127 below, in force since 12 Dec. 2008 (AS 2008 5405 Art. 2 let. a).
-[^32]: Amended by No I 2 of the Ordinance of 12 Dec. 2008 on the Amendment of Statutory Provisions due to the Transfer of the Intelligence Units of the Service for Analysis and Prevention to the DDPS, in force since 1 Jan. 2009 (AS 2008 6261).
-[^33]: Amended by No I 2 of the Ordinance of 12 Dec. 2008 on the Amendment of Statutory Provisions due to the Transfer of the Intelligence Units of the Service for Analysis and Prevention to the DDPS, in force since 1 Jan. 2009 (AS 2008 6261).
-[^34]: Amended by No I of the FA of 16 Dec. 2016 (Controlling Immigration and Improving Implementation of the Free Movement Agreements), in force since 1 July 2018 (AS 2018 733; BBl 2016 3007).
-[^35]: Inserted by No I of the FA of 16 Dec. 2016 (Controlling Immigration and Improving Implementation of the Free Movement Agreements), in force since 1 July 2018 (AS 2018 733; BBl 2016 3007).
-[^36]: Inserted by No I of the FA of 16 Dec. 2016 (Controlling Immigration and Improving Implementation of the Free Movement Agreements), in force since 1 July 2018 (AS 2018 733; BBl 2016 3007).
-[^37]: Inserted by No I of the FA of 16 Dec. 2016 (Controlling Immigration and Improving Implementation of the Free Movement Agreements), in force since 1 July 2018 (AS 2018 733; BBl 2016 3007).
-[^38]: Second sentence amended by No I of the FA of 17 Dec. 2021 (Restrictions on Travelling Abroad and Modification of Temporary Admission Status), in force since 1 June 2024 (AS 2024 188; BBl 2020 7457).
-[^39]: Inserted by No I of the FA of 18 June 2010 (Simplified Admission for Foreign Nationals with University Degrees), in force since 1 Jan. 2011 (AS 2010 5957; BBl 2010 427 445).
-[^40]: Inserted by No I of the FA of 16 Dec. 2016 (Controlling Immigration and Improving Implementation of the Free Movement Agreements), in force since 1 July 2018 (AS 2018 733; BBl 2016 3007).
-[^41]: Amended by No I of the FA of 14 Dec. 2018 (Procedural Arrangements and Information Systems), in force since 1 April 2020 (AS 2019 1413, 2020 881; BBl 2018 1685).
-[^42]: Inserted by No I of the FA of 16 Dec. 2016 (Integration), in force since 1 Jan. 2019 (AS 2017 6521, 2018 3171; BBl 2013 2397, 2016 2821).
-[^43]: Amended by No I of the FA of 18 June 2010 (Simplified Admission for Foreign Nationals with University Degrees), in force since 1 Jan. 2011 (AS 2010 5957; BBl 2010 427 445).
-[^44]: Amended by No I of the FA of 18 June 2010 (Simplified Admission for Foreign Nationals with University Degrees), in force since 1 Jan. 2011 (AS 2010 5957; BBl 2010 427 445).
-[^45]: Inserted by No I of the FA of 18 June 2010 (Simplified Admission for Foreign Nationals with University Degrees), in force since 1 Jan. 2011 (AS 2010 5957; BBl 2010 427 445).
-[^46]: Inserted by No I of the FA of 16 Dec. 2016 (Controlling Immigration and Improving Implementation of the Free Movement Agreements), in force since 1 July 2018 (AS 2018 733; BBl 2016 3007).
-[^47]: Amended by Annex No 1 of the FA of 23 Dec. 2011 on Extra-Procedural Witness Protection, in force since 1 Jan. 2013 (AS 2012 6715; BBl 2011 1).
-[^48]: Amended by Annex No 1 of the FA of 20 June 2014 on Continuing Education and Training, in force since 1 Jan. 2017 (AS 2016 689; BBl 2013 3729).
-[^49]: Repealed by No I of the FA of 18 June 2010 (Simplified Admission for Foreign Nationals with University Degrees), with effect from 1 Jan. 2011 (AS 2010 5957; BBl 2010 427 445).
-[^50]: SR 142.31
-[^51]: SR 311.0
-[^52]: SR 321.0
-[^53]: Amended by No I 2 of the FA of 25 Sept. 2020 on Police Counterterrorism Measures, in force since 1 June 2022 (AS 2021 565; 2022 300; BBl 2019 4751).
-[^54]: SR 142.31
-[^55]: Amended by No I of the FA of 14 Dec. 2018 (Procedural Regulations and Information Systems), in force since 1 June 2019 (AS 2019 1413; BBl 2018 1685).
-[^56]: Term in accordance with No IV 3 of the FA of 19 June 2015 (Amendment to the Law of Criminal Sanctions), in force since 1 Jan. 2018 (AS 2016 1249; BBl 2012 4721). This amendment has been made throughout the text.
-[^57]: Inserted by No I of the FA of 16 Dec. 2016 (Integration), in force since 1 Jan. 2019 (AS 2017 6521, 2018 3171; BBl 2013 2397, 2016 2821).
-[^58]: Inserted by No I of the FA of 16 Dec. 2016 (Integration), in force since 1 Jan. 2019 (AS 2017 6521, 2018 3171; BBl 2013 2397, 2016 2821).
-[^59]: Amended by No I of the FA of 16 Dec. 2016 (Integration), in force since 1 Jan. 2019 (AS 2017 6521, 2018 3171; BBl 2013 2397, 2016 2821).
-[^60]: Inserted by No I of the FA of 16 Dec. 2016 (Integration), in force since 1 Jan. 2019 (AS 2017 6521, 2018 3171; BBl 2013 2397, 2016 2821).
-[^61]: Amended by No I of the FA of 16 Dec. 2016 (Integration), in force since 1 Jan. 2019 (AS 2017 6521, 2018 3171; BBl 2013 2397, 2016 2821).
-[^62]: Amended by No I of the FA of 18 June 2010 (Simplified Admission for Foreign Nationals with University Degrees), in force since 1 Jan. 2011 (AS 2010 5957; BBl 2010 427 445).
-[^63]: Inserted by No I of the FA of 16 Dec. 2016 (Integration), in force since 1 Jan. 2019 (AS 2017 6521, 2018 3171; BBl 2013 2397, 2016 2821).
-[^64]: Amended by Art. 2 No I of the FD of 18 June 2010 (Development of the Schengen Acquis and Introduction of Biometric Data into Foreign National Identity Cards), in force since 24 Jan. 2011 (AS 2011 175; BBl 2010 51).
-[^65]: Inserted by Art. 2 No I of the FD of 18 June 2010 (Development of the Schengen Acquis and Introduction of Biometric Data into Foreign National Identity Cards), in force since 24 Jan. 2011 (AS 2011 175; BBl 2010 51).
-[^66]: Inserted by Art. 2 No I of the FD of 18 June 2010 (Development of the Schengen Acquis and Introduction of Biometric Data into Foreign National Identity Cards), in force since 24 Jan. 2011 (AS 2011 175; BBl 2010 51).
-[^67]: Inserted by Art. 2 No I of the FD of 18 June 2010 (Development of the Schengen Acquis and Introduction of Biometric Data into Foreign National Identity Cards), in force since 24 Jan. 2011 (AS 2011 175; BBl 2010 51).
-[^68]: Inserted by Art. 2 No I of the FD of 18 June 2010 (Development of the Schengen Acquis and Introduction of Biometric Data into Foreign National Identity Cards), in force since 24 Jan. 2011 (AS 2011 175; BBl 2010 51).
-[^69]: [AS 2002 377; 2005 4571; 2006 4177 Art. 13, 4705 No II 1; 2008 4943 No I 3, 5747 Annex No 2; 2009 6937 Annex 4 No II 2. AS 2011 1031 Art. 31 para. 1]. See now the O of 4 March 2011 (SR 120.4).
-[^70]: Amended by No I of the FA of 16 Dec. 2016 (Integration), in force since 1 Jan. 2019 (AS 2017 6521, 2018 3171; BBl 2013 2397, 2016 2821).
-[^71]: Amended by No I of the FA of 16 Dec. 2016 (Integration), in force since 1 Jan. 2019 (AS 2017 6521, 2018 3171; BBl 2013 2397, 2016 2821).
-[^72]: SR 831.30
-[^73]: Amended by No I of the FA of 16 Dec. 2016 (Integration), in force since 1 Jan. 2019 (AS 2017 6521, 2018 3171; BBl 2013 2397, 2016 2821).
-[^74]: SR 831.30
-[^75]: Inserted by No I of the FA of 16 Dec. 2016 (Integration), in force since 1 Jan. 2019 (AS 2017 6521, 2018 3171; BBl 2013 2397, 2016 2821).
-[^76]: SR 831.30
-[^77]: Inserted by No I 1 of the FA of 15 June 2012 on Measures against Forced Marriages, in force since 1 July 2013 (AS 2013 1035; BBl 2011 2185).
-[^78]: SR 210
-[^79]: Amended by Annex No 1 of the FA of 14 June 2024 (Measures against Marriages involving Minors), in force since 1 Jan. 2025 (AS 2024 590; BBl 2023 2127).
-[^80]: Inserted by No I of the FA of 16 Dec. 2016 (Integration), in force since 1 Jan. 2019 (AS 2017 6521, 2018 3171; BBl 2013 2397, 2016 2821).
-[^81]: Amended by No I of the FA of 14 June 2024 (Hardship Regulations in Domestic Violence Cases), in force since 1 Jan. 2025 (AS 2024 713; BBl 2023 2418, 2851).
-[^82]: Amended by No I of the FA of 16 Dec. 2016 (Integration), in force since 1 Jan. 2019 (AS 2017 6521, 2018 3171; BBl 2013 2397, 2016 2821).
-[^83]: SR 312.5
-[^84]: Amended by No I of the FA of 14 June 2024 (Hardship Regulations in Domestic Violence Cases), in force since 1 Jan. 2025 (AS 2024 713; BBl 2023 2418, 2851).
-[^85]: Inserted by No I of the FA of 14 June 2024 (Hardship Regulations in Domestic Violence Cases), in force since 1 Jan. 2025 (AS 2024 713; BBl 2023 2418, 2851).
+[^23]: Regulation (EU) 2016/399 of the European Parliament and of the Council of 9 March 2016 establishing a Community Code on the rules governing the movement of persons across borders (Schengen Borders Code), OJ L 77 of 23.3.2016, p. 1; last amended by Regulation (EU) 2024/1717, OJ L 2024/1717, 20.6.2024.
+[^24]: Second sentence inserted by Annex No 1 of the FD of 26 Sept. 2025 on the Approval and Implementation of the Exchange of Notes between Switzerland and the EU on the Adoption of Regulation (EU) 2024/1717 on the Amendment of Regulation (EU) 2016/399 on a Union Code on the rules governing the movement of persons across borders, in force since 12 June 2026 (AS 2026 198; BBl 2025 1146).
+[^25]: Regulation (EU) 2019/1896 of the European Parliament and of the Council of 13. November 2019 on the European Border and Coast Guard and repealing Regulations (EU) No 1052/2013 and (EU) No 2016/1624, last amended by OJ L 295 of 14.11.2019, p. 1.
+[^26]: Inserted by Annex No 1 of the FD of 1 Oct. 2021 relating to the adoption of Regulation (EU) 2019/1896 on the European Border and Coast Guard, in force since 1 Sept. 2022 (AS 2022 462; BBl 2020 7105).
+[^27]: Amended by Annex No 1 of the FD of 26 Sept. 2025 on the Approval and Implementation of the Exchange of Notes between Switzerland and the EU on the Adoption of Regulation (EU) 2024/1717 on the Amendment of Regulation (EU) 2016/399 on a Union Code on the rules governing the movement of persons across borders, in force since 12 June 2026 (AS 2026 198; BBl 2025 1146).
+[^28]: Inserted by Art. 2 of the FD of 13 June 2008 on the Approval and Implementation of the Exchange of Notes between Switzerland and the European Community on the Adoption of the Schengen Borders Code (AS 2008 5629). Amended by No I of the FA of 26 Sept. 2025 (Editorial Amendments Relating to the Schengen Borders Code), in force since 12 June 2026 (AS 2026 197; BBl 2025 1146).
+[^29]: Amended by Annex No 1 of the FD of 26 Sept. 2025 on the Approval and Implementation of the Exchange of Notes between Switzerland and the EU on the Adoption of Regulation (EU) 2024/1717 on the Amendment of Regulation (EU) 2016/399 on a Union Code on the rules governing the movement of persons across borders, in force since 12 June 2026 (AS 2026 198; BBl 2025 1146).
+[^30]: See footnote to Art. 7 para. 1.
+[^31]: Amended by Annex No 1 of the FD of 26 Sept. 2025 on the Approval and Implementation of the Exchange of Notes between Switzerland and the EU on the Adoption of Regulation (EU) 2024/1717 on the Amendment of Regulation (EU) 2016/399 on a Union Code on the rules governing the movement of persons across borders, in force since 12 June 2026 (AS 2026 198; BBl 2025 1146).
+[^32]: Originally Art. 103.
+[^33]: Amended by No I of the FA of 26 Sept. 2025 (Editorial Amendments Relating to the Schengen Borders Code), in force since 12 June 2026 (AS 2026 197; BBl 2025 1146).
+[^34]: Amended by No I of the FA of 26 Sept. 2025 (Editorial Amendments Relating to the Schengen Borders Code), in force since 12 June 2026 (AS 2026 197; BBl 2025 1146).
+[^35]: Amended by No I 2 of the Ordinance of 12 Dec. 2008 on the Amendment of Statutory Provisions due to the Transfer of the Intelligence Units of the Service for Analysis and Prevention to the DDPS, in force since 1 Jan. 2009 (AS 2008 6261).
+[^36]: Amended by No I 2 of the Ordinance of 12 Dec. 2008 on the Amendment of Statutory Provisions due to the Transfer of the Intelligence Units of the Service for Analysis and Prevention to the DDPS, in force since 1 Jan. 2009 (AS 2008 6261).
+[^37]: Inserted by Annex 1 No 1 of the FD of 26 Sept. 2025 on the Approval and Implementation of the Exchange of Notes between Switzerland and the EU on the Adoption of Regulation (EU) 2024/1356 introducing the screening of third-country nationals at the external borders and amending Regulations (EC) No 767/2008, (EU) 2017/2226, (EU) 2018/1240 and (EU) 2019/817, in force since 12 June 2026 (AS 2026 230; BBl 2025 1478).
+[^38]: Regulation (EU) 2024/1356 of the European Parliament and of the Council of 14 May 2024 introducing the screening of third-country nationals at the external borders and amending Regulations (EC) No 767/2008, (EU) 2017/2226, (EU) 2018/1240 and (EU) 2019/817, OJ L, 2024/1356, 22.5.2024.
+[^39]: Regulation (EU) 2024/1358 of the European Parliament and of the Council of 14 May 2024 on the establishment of ‘Eurodac’ for the comparison of biometric data in order to effectively apply Regulations (EU) 2024/1351 and (EU) 2024/1350 of the European Parliament and of the Council and Council Directive 2001/55/EC and to identify illegally staying third-country nationals and stateless persons and on requests for the comparison with Eurodac data by Member States’ law enforcement authorities and Europol for law enforcement purposes, amending Regulations (EU) 2018/1240 and (EU) 2019/818 of the European Parliament and of the Council and repealing Regulation (EU) No 603/2013 of the European Parliament and of the Council, amended by OJ L, 20241358, 22.5.2024.
+[^40]: SR 142.31
+[^41]: Inserted by Annex 1 No 1 of the FD of 26 Sept. 2025 on the Approval and Implementation of the Exchange of Notes between Switzerland and the EU on the Adoption of Regulation (EU) 2024/1356 introducing the screening of third-country nationals at the external borders and amending Regulations (EC) No 767/2008, (EU) 2017/2226, (EU) 2018/1240 and (EU) 2019/817, in force since 12 June 2026 (AS 2026 230; BBl 2025 1478).
+[^42]: See footnote to Art. 9b para. 2.
+[^43]: SR 142.31
+[^44]: Inserted by Annex 1 No 1 of the FD of 26 Sept. 2025 on the Approval and Implementation of the Exchange of Notes between Switzerland and the EU on the Adoption of Regulation (EU) 2024/1356 introducing the screening of third-country nationals at the external borders and amending Regulations (EC) No 767/2008, (EU) 2017/2226, (EU) 2018/1240 and (EU) 2019/817, in force since 12 June 2026 (AS 2026 230; BBl 2025 1478).
+[^45]: See footnote to Art. 9b para. 2.
+[^46]: Amended by No I of the FA of 16 Dec. 2016 (Controlling Immigration and Improving Implementation of the Free Movement Agreements), in force since 1 July 2018 (AS 2018 733; BBl 2016 3007).
+[^47]: Inserted by No I of the FA of 16 Dec. 2016 (Controlling Immigration and Improving Implementation of the Free Movement Agreements), in force since 1 July 2018 (AS 2018 733; BBl 2016 3007).
+[^48]: Inserted by No I of the FA of 16 Dec. 2016 (Controlling Immigration and Improving Implementation of the Free Movement Agreements), in force since 1 July 2018 (AS 2018 733; BBl 2016 3007).
+[^49]: Inserted by No I of the FA of 16 Dec. 2016 (Controlling Immigration and Improving Implementation of the Free Movement Agreements), in force since 1 July 2018 (AS 2018 733; BBl 2016 3007).
+[^50]: Second sentence amended by No I of the FA of 17 Dec. 2021 (Restrictions on Travelling Abroad and Modification of Temporary Admission Status), in force since 1 June 2024 (AS 2024 188; BBl 2020 7457).
+[^51]: Inserted by No I of the FA of 18 June 2010 (Simplified Admission for Foreign Nationals with University Degrees), in force since 1 Jan. 2011 (AS 2010 5957; BBl 2010 427 445).
+[^52]: Inserted by No I of the FA of 16 Dec. 2016 (Controlling Immigration and Improving Implementation of the Free Movement Agreements), in force since 1 July 2018 (AS 2018 733; BBl 2016 3007).
+[^53]: Amended by No I of the FA of 14 Dec. 2018 (Procedural Arrangements and Information Systems), in force since 1 April 2020 (AS 2019 1413, 2020 881; BBl 2018 1685).
+[^54]: Inserted by No I of the FA of 16 Dec. 2016 (Integration), in force since 1 Jan. 2019 (AS 2017 6521, 2018 3171; BBl 2013 2397, 2016 2821).
+[^55]: Amended by No I of the FA of 18 June 2010 (Simplified Admission for Foreign Nationals with University Degrees), in force since 1 Jan. 2011 (AS 2010 5957; BBl 2010 427 445).
+[^56]: Amended by No I of the FA of 18 June 2010 (Simplified Admission for Foreign Nationals with University Degrees), in force since 1 Jan. 2011 (AS 2010 5957; BBl 2010 427 445).
+[^57]: Inserted by No I of the FA of 18 June 2010 (Simplified Admission for Foreign Nationals with University Degrees), in force since 1 Jan. 2011 (AS 2010 5957; BBl 2010 427 445).
+[^58]: Inserted by No I of the FA of 16 Dec. 2016 (Controlling Immigration and Improving Implementation of the Free Movement Agreements), in force since 1 July 2018 (AS 2018 733; BBl 2016 3007).
+[^59]: Amended by Annex No 1 of the FA of 23 Dec. 2011 on Extra-Procedural Witness Protection, in force since 1 Jan. 2013 (AS 2012 6715; BBl 2011 1).
+[^60]: Amended by Annex No 1 of the FA of 20 June 2014 on Continuing Education and Training, in force since 1 Jan. 2017 (AS 2016 689; BBl 2013 3729).
+[^61]: Repealed by No I of the FA of 18 June 2010 (Simplified Admission for Foreign Nationals with University Degrees), with effect from 1 Jan. 2011 (AS 2010 5957; BBl 2010 427 445).
+[^62]: Amended by Annex 1 No 1 of the FD of 26 Sept. 2025 on the Approval and Implementation of the Exchange of Notes between Switzerland and the EU on the Adoption of Regulation (EU) 2024/1356 introducing the screening of third-country nationals at the external borders and amending Regulations (EC) No 767/2008, (EU) 2017/2226, (EU) 2018/1240 and (EU) 2019/817, in force since 12 June 2026 (AS 2026 230; BBl 2025 1478).
+[^63]: SR 142.31
+[^64]: SR 311.0
+[^65]: SR 321.0
+[^66]: Amended by No I 2 of the FA of 25 Sept. 2020 on Police Counterterrorism Measures, in force since 1 June 2022 (AS 2021 565; 2022 300; BBl 2019 4751).
+[^67]: SR 142.31
+[^68]: Amended by No I of the FA of 14 Dec. 2018 (Procedural Regulations and Information Systems), in force since 1 June 2019 (AS 2019 1413; BBl 2018 1685).
+[^69]: Term in accordance with No IV 3 of the FA of 19 June 2015 (Amendment to the Law of Criminal Sanctions), in force since 1 Jan. 2018 (AS 2016 1249; BBl 2012 4721). This amendment has been made throughout the text.
+[^70]: Inserted by No I of the FA of 16 Dec. 2016 (Integration), in force since 1 Jan. 2019 (AS 2017 6521, 2018 3171; BBl 2013 2397, 2016 2821).
+[^71]: Inserted by No I of the FA of 16 Dec. 2016 (Integration), in force since 1 Jan. 2019 (AS 2017 6521, 2018 3171; BBl 2013 2397, 2016 2821).
+[^72]: Amended by No I of the FA of 16 Dec. 2016 (Integration), in force since 1 Jan. 2019 (AS 2017 6521, 2018 3171; BBl 2013 2397, 2016 2821).
+[^73]: Inserted by No I of the FA of 16 Dec. 2016 (Integration), in force since 1 Jan. 2019 (AS 2017 6521, 2018 3171; BBl 2013 2397, 2016 2821).
+[^74]: Amended by No I of the FA of 16 Dec. 2016 (Integration), in force since 1 Jan. 2019 (AS 2017 6521, 2018 3171; BBl 2013 2397, 2016 2821).
+[^75]: Amended by No I of the FA of 18 June 2010 (Simplified Admission for Foreign Nationals with University Degrees), in force since 1 Jan. 2011 (AS 2010 5957; BBl 2010 427 445).
+[^76]: Inserted by No I of the FA of 16 Dec. 2016 (Integration), in force since 1 Jan. 2019 (AS 2017 6521, 2018 3171; BBl 2013 2397, 2016 2821).
+[^77]: Amended by Art. 2 No I of the FD of 18 June 2010 (Development of the Schengen Acquis and Introduction of Biometric Data into Foreign National Identity Cards), in force since 24 Jan. 2011 (AS 2011 175; BBl 2010 51).
+[^78]: Inserted by Art. 2 No I of the FD of 18 June 2010 (Development of the Schengen Acquis and Introduction of Biometric Data into Foreign National Identity Cards), in force since 24 Jan. 2011 (AS 2011 175; BBl 2010 51).
+[^79]: Inserted by Art. 2 No I of the FD of 18 June 2010 (Development of the Schengen Acquis and Introduction of Biometric Data into Foreign National Identity Cards), in force since 24 Jan. 2011 (AS 2011 175; BBl 2010 51).
+[^80]: Inserted by Art. 2 No I of the FD of 18 June 2010 (Development of the Schengen Acquis and Introduction of Biometric Data into Foreign National Identity Cards), in force since 24 Jan. 2011 (AS 2011 175; BBl 2010 51).
+[^81]: Inserted by Art. 2 No I of the FD of 18 June 2010 (Development of the Schengen Acquis and Introduction of Biometric Data into Foreign National Identity Cards), in force since 24 Jan. 2011 (AS 2011 175; BBl 2010 51).
+[^82]: [AS 2002 377; 2005 4571; 2006 4177 Art. 13, 4705 No II 1; 2008 4943 No I 3, 5747 Annex No 2; 2009 6937 Annex 4 No II 2. AS 2011 1031 Art. 31 para. 1]. See now the O of 4 March 2011 (SR 120.4).
+[^83]: Amended by No I of the FA of 16 Dec. 2016 (Integration), in force since 1 Jan. 2019 (AS 2017 6521, 2018 3171; BBl 2013 2397, 2016 2821).
+[^84]: Amended by No I of the FA of 16 Dec. 2016 (Integration), in force since 1 Jan. 2019 (AS 2017 6521, 2018 3171; BBl 2013 2397, 2016 2821).
+[^85]: SR 831.30
 [^86]: Amended by No I of the FA of 16 Dec. 2016 (Integration), in force since 1 Jan. 2019 (AS 2017 6521, 2018 3171; BBl 2013 2397, 2016 2821).
-[^87]: Inserted by No I of the FA of 16 Dec. 2016 (Integration), in force since 1 Jan. 2019 (AS 2017 6521, 2018 3171; BBl 2013 2397, 2016 2821).
-[^88]: Amended by No III 1 of the FA of 16 Dec. 2016 (Integration), in force since 1 Jan. 2019 (AS 2017 6521, 2018 3171; BBl 2013 2397, 2016 2821).
-[^89]: Inserted by No I of the FA of 16 Dec. 2016 (Integration), in force since 1 Jan. 2019 (AS 2017 6521, 2018 3171; BBl 2013 2397, 2016 2821).
-[^90]: Amended by No I of the FA of 16 Dec. 2016 (Integration), in force since 1 Jan. 2019 (AS 2017 6521, 2018 3171; BBl 2013 2397, 2016 2821).
-[^91]: Amended by No I of the FA of 16 Dec. 2016 (Integration), in force since 1 Jan. 2019 (AS 2017 6521, 2018 3171; BBl 2013 2397, 2016 2821).
-[^92]: Inserted by No I of the FA of 16 Dec. 2016 (Integration), in force since 1 Jan. 2019 (AS 2017 6521, 2018 3171; BBl 2013 2397, 2016 2821).
-[^93]: Amended by No I of the FA of 16 Dec. 2016 (Integration), in force since 1 Jan. 2019 (AS 2017 6521, 2018 3171; BBl 2013 2397, 2016 2821).
-[^94]: Amended by No I of the FA of 16 Dec. 2016 (Integration), in force since 1 Jan. 2019 (AS 2017 6521, 2018 3171; BBl 2013 2397, 2016 2821).
+[^87]: SR 831.30
+[^88]: Inserted by No I of the FA of 16 Dec. 2016 (Integration), in force since 1 Jan. 2019 (AS 2017 6521, 2018 3171; BBl 2013 2397, 2016 2821).
+[^89]: SR 831.30
+[^90]: Inserted by No I 1 of the FA of 15 June 2012 on Measures against Forced Marriages, in force since 1 July 2013 (AS 2013 1035; BBl 2011 2185).
+[^91]: SR 210
+[^92]: Amended by Annex No 1 of the FA of 14 June 2024 (Measures against Marriages involving Minors), in force since 1 Jan. 2025 (AS 2024 590; BBl 2023 2127).
+[^93]: Inserted by No I of the FA of 16 Dec. 2016 (Integration), in force since 1 Jan. 2019 (AS 2017 6521, 2018 3171; BBl 2013 2397, 2016 2821).
+[^94]: Amended by No I of the FA of 14 June 2024 (Hardship Regulations in Domestic Violence Cases), in force since 1 Jan. 2025 (AS 2024 713; BBl 2023 2418, 2851).
 [^95]: Amended by No I of the FA of 16 Dec. 2016 (Integration), in force since 1 Jan. 2019 (AS 2017 6521, 2018 3171; BBl 2013 2397, 2016 2821).
-[^96]: SR 142.31
-[^97]: Inserted by No I of the FA of 16 Dec. 2016 (Integration), in force since 1 Jan. 2019 (AS 2017 6521, 2018 3171; BBl 2013 2397, 2016 2821).
-[^98]: Amended by No I of the FA of 14 Dec. 2018 (Procedural Regulations and Information Systems), in force since 1 June 2019 (AS 2019 1413; BBl 2018 1685).
-[^99]: Inserted by No I of the FA of 14 Dec. 2018 (Procedural Regulations and Information Systems), in force since 1 June 2019 (AS 2019 1413; BBl 2018 1685).
-[^100]: Term in accordance with No I of the FA of 20 June 2014 (Violations of the Duty of Care and to Report by Air Carriers, Information Systems), in force since 1 Oct. 2015 (AS 2015 3023; BBl 2013 2561). This amendment has been made throughout the text.
-[^101]: SR 0.142.30
-[^102]: SR 0.142.40
-[^103]: SR 311.0
-[^104]: SR 321.0
-[^105]: Amended by No I of the FA of 14 Dec. 2018 (Procedural Regulations and Information Systems), in force since 1 June 2019 (AS 2019 1413; BBl 2018 1685).
-[^106]: Repealed by No I of the FA of 14 Dec. 2018 (Procedural Regulations and Information Systems), with effect from 1 June 2019 (AS 2019 1413; BBl 2018 1685).
-[^107]: Inserted by Art. 2 No 2 of the FD of 13 June 2008 on the Approval and Implementation of the Exchange of Notes between Switzerland and the EU on Biometric Passports and Travel Documents (AS 2009 5521, 2011 4033; BBl 2007 5159). Repealed by No I of the FA of 14 Dec. 2018 (Procedural Regulations and Information Systems), with effect from 1 June 2019 (AS 2019 1413; BBl 2018 1685).
-[^108]: Inserted by No I of the FA of 14 Dec. 2018 (Procedural Regulations and Information Systems), in force since 1 June 2019 (AS 2019 1413; BBl 2018 1685).
-[^109]: SR 142.51
-[^110]: SR 143.1
-[^111]: Inserted by No I of the FA of 14 Dec. 2018 (Procedural Regulations and Information Systems), in force since 1 June 2019 (AS 2019 1413; BBl 2018 1685).
-[^112]: SR 143.1
-[^113]: Inserted by No I of the FA of 14 Dec. 2018 (Procedural Arrangements and Information Systems), in force since 1 April 2020 (AS 2019 1413, 2020 881; BBl 2018 1685).
-[^114]: Inserted by No I of the FA of 14 Dec. 2018 (Procedural Regulations and Information Systems), in force since 1 June 2019 (AS 2019 1413; BBl 2018 1685).
-[^115]: SR 142.31
-[^116]: Amended by No IV 2 of the FA of 16 Dec. 2005, in force since 1 Jan. 2008 (AS 2006 4745,2007 5573; BBl 2002 3709).
-[^117]: Amended by No I of the FA of 16 Dec. 2016 (Controlling Immigration and Improving Implementation of the Free Movement Agreements), in force since 1 July 2018 (AS 2018 733; BBl 2016 3007).
-[^118]: Inserted by Annex No I of the FA of 20 March 2015 (Implementation of Art. 121 para. 3–6 Federal Constitution on the expulsion of foreign nationals convicted of certain offences (AS 2016 2329; BBl 2013 5975). Amended by No IV 3 of the FA of 19 June 2015 (Amendment to the Law of Criminal Sanctions), in force since 1 Jan. 2018 (AS 2016 1249; BBl 2012 4721).
-[^119]: SR 311.0
-[^120]: SR 321.0
-[^121]: Inserted by Annex No I of the FA of 20 March 2015 (Implementation of Art. 121 para. 3–6 Federal Constitution on the expulsion of foreign nationals convicted of certain offences), in force since 1 Oct. 2016 (AS 2016 2329; BBl 2013 5975).
-[^122]: Inserted by No I of the FA of 16 Dec. 2016 (Controlling Immigration and Improving Implementation of the Free Movement Agreements), in force since 1 July 2018 (AS 2018 733; BBl 2016 3007).
-[^123]: SR 0.142.112.681
-[^124]: SR 0.632.31
-[^125]: Amended by No IV 3 of the FA of 19 June 2015 (Amendment to the Law of Criminal Sanctions), in force since 1 Jan. 2018 (AS 2016 1249; BBl 2012 4721).
-[^126]: SR 311.0
-[^127]: Inserted by Annex No II 1 of the Swiss Citizenship Act of 20 June 2014, in force since 1 Jan. 2018 (AS 2016 2561; BBl 2011 2825).
-[^128]: SR 141.0
-[^129]: Inserted by No I of the FA of 16 Dec. 2016 (Integration), in force since 1 Jan. 2019 (AS 2017 6521, 2018 3171; BBl 2013 2397, 2016 2821). Correction by the FA Drafting Committee of 10 Aug. 2018, published on 18 Sept. 2018 (AS 2018 3213).
-[^130]: Amended by No IV 3 of the FA of 19 June 2015 (Amendment to the Law of Criminal Sanctions), in force since 1 Jan. 2018 (AS 2016 1249; BBl 2012 4721).
-[^131]: Inserted by Annex No II 1 of the Swiss Citizenship Act of 20 June 2014, in force since 1 Jan. 2018 (AS 2016 2561; BBl 2011 2825).
-[^132]: SR 141.0
-[^133]: Originally let. d. Repealed by No IV 3 of the FA of 19 June 2015 (Amendment to the Law of Criminal Sanctions), with effect from 1 Jan. 2018 (AS 2016 1249; BBl 2012 4721).
-[^134]: Amended by No I of the FA of 16 Dec. 2016 (Integration), in force since 1 Jan. 2019 (AS 2017 6521, 2018 3171; BBl 2013 2397, 2016 2821).
-[^135]: Inserted by Annex No I of the FA of 20 March 2015 (Implementation of Art. 121 para. 3–6 Federal Constitution on the expulsion of foreign nationals convicted of certain offences), in force since 1 Oct. 2016 (AS 2016 2329; BBl 2013 5975).
-[^136]: Amended by Art. 2 No 1 of the FD of 18 June 2010 on the Adoption of the EC Directive on the Return of Illegal Immigrants (Directive 2008/115/EC), in force since 1 Jan. 2011 (AS 2010 5925; BBl 2009 8881).
-[^137]: These Agreements are listed in Annex 1 No 1.
-[^138]: Inserted by Annex No I 1 of the FD of 26 Sept. 2014 (Adoption of R[EU] No 604/2013 establishing the criteria and mechanisms for determining the Member State responsible for examining an application for international protection), in force since 1 July 2015 (AS 2015 1841; BBl 2014 2675).
-[^139]: Inserted by No 1 of the FA of 13 June 2008 (Amendments in implementation of the Schengen and Dublin Association Agreements), in force since 12 Dec. 2008 (AS 2008 5407 5405 Art. 2 let. c; BBl 2007 7937). Amended by Art. 2 No 1 of the FD of 18 June 2010 on the Adoption of the EC Directive on the Return of Illegal Immigrants (Directive 2008/115/EC), in force since 1 Jan. 2011 (AS 2010 5925; BBl 2009 8881).
-[^140]: Council Regulation (EC) No 604/2013 of 26 June 2013 establishing the criteria and mechanisms for determining the Member State responsible for examining an asylum application lodged in one of the Member States by a third-country national; (new version), Amended by OJ L 180 of 29.6.2013, p. 31.
-[^141]: Amended by Annex No I 1 of the FD of 26 Sept. 2014 (Adoption of R[EU] No 604/2013 establishing the criteria and mechanisms for determining the Member State responsible for examining an application for international protection), in force since 1 July 2015 (AS 2015 1841; BBl 2014 2675).
-[^142]: Inserted by Annex No I 1 of the FD of 26 Sept. 2014 (Adoption of R[EU] No 604/2013 establishing the criteria and mechanisms for determining the Member State responsible for examining an application for international protection), in force since 1 July 2015 (AS 2015 1841; BBl 2014 2675).
-[^143]: Inserted by Art. 2 No 1 of the FD of 18 June 2010 on the Adoption of the EC Directive on the Return of Illegal Immigrants (Directive 2008/115/EC), in force since 1 Jan. 2011 (AS 2010 5925; BBl 2009 8881).
-[^144]: Inserted by Art. 2 No 1 of the FD of 18 June 2010 on the Adoption of the EC Directive on the Return of Illegal Immigrants (Directive 2008/115/EC), in force since 1 Jan. 2011 (AS 2010 5925; BBl 2009 8881).
-[^145]: Amended by Annex No 1 of the FD of 15 Dec. 2017 (Adoption of Regulation [EU] 2016/1624 on the European Border and Coast Guard), in force since 15 Sept. 2018 (AS 2018 3161; BBl 2017 4155).
-[^146]: See footnote to Art. 7 para. 3.
-[^147]: Inserted by Art. 2 No 1 of the FD of 18 June 2010 on the Adoption of the EC Directive on the Return of Illegal Immigrants (Directive 2008/115/EC), in force since 1 Jan. 2011 (AS 2010 5925; BBl 2009 8881).
-[^148]: Amended by Annex No 1 of the FD of 15 Dec. 2017 (Adoption of Regulation [EU] 2016/1624 on the European Border and Coast Guard), in force since 15 Sept. 2018 (AS 2018 3161; BBl 2017 4155).
-[^149]: See footnote to Art. 7 para. 3.
-[^150]: Inserted by No I of the FA of 14 Dec. 2018 (Procedural Regulations and Information Systems), in force since 1 June 2019 (AS 2019 1413; BBl 2018 1685).
-[^151]: Inserted by Art. 2 No 1 of the FD of 18 June 2010 on the Adoption of the EC Directive on the Return of Illegal Immigrants (Directive 2008/115/EC), in force since 1 Jan. 2011 (AS 2010 5925; BBl 2009 8881).
-[^152]: Inserted by Art. 2 No 1 of the FD of 18 June 2010 on the Adoption of the EC Directive on the Return of Illegal Immigrants (Directive 2008/115/EC), in force since 1 Jan. 2011 (AS 2010 5925; BBl 2009 8881).
-[^153]: Amended by Art. 2 of the FD of 13 June 2008 on the Approval and the Implementation of the Exchange of Notes between Switzerland and the European Community on the Acceptance of the Schengen Borders Code, in force since 12 Dec. 2008 (AS 2008 5629 5405 Art. 2 let. b; BBl 2007 7937).
-[^154]: Regulation (EU) 2016/399 of the European Parliament and of the Council of 9 March 2016 establishing a Community Code on the rules governing the movement of persons across borders (Schengen Borders Code), OJ. L 77 of 23.3.2016, p. 1; last amended by Regulation (EU) 2017/458, OJ. L 74 of 18.03.2017, p. 1.
-[^155]: Amended by No I of the FA of 14 Dec. 2018 (Procedural Regulations and Information Systems), in force since 1 June 2019 (AS 2019 1413; BBl 2018 1685).
-[^156]: Inserted by No I of the FA of 14 Dec. 2018 (Procedural Regulations and Information Systems), in force since 1 June 2019 (AS 2019 1413; BBl 2018 1685).
-[^157]: SR 142.31
-[^158]: Amended by No I of the FA of 20 June 2014 (Violations of the Duty of Care and to Report by Air Carriers, Information Systems), in force since 1 Oct. 2015 (AS 2015 3023; BBl 2013 2561).
-[^159]: Repealed by Art. 2 No 1 of the FD of 18 June 2010 on the Adoption of the EC Directive on the Return of Illegal Immigrants (Directive 2008/115/EC), with effect from 1 Jan. 2011 (AS 2010 5925; BBl 2009 8881).
-[^160]: Amended by Art. 2 No 1 of the FD of 18 June 2010 on the Adoption of the EC Directive on the Return of Illegal Immigrants (Directive 2008/115/EC), in force since 1 Jan. 2011 (AS 2010 5925; BBl 2009 8881).
-[^161]: Amended by Annex 1 No 1 of the FD of 18 Dec. 2020 on the Approval and Implementation of the Exchange of Notes between Switzerland and the EU relating to the Adoption of the Legislation on the Establishment, Operation and Use of the Schengen Information System (SIS), in force since 22 Nov. 2022 (AS 2021 365; 2022 636; BBl 2020 3465).
-[^162]: Amended by Annex 1 No 1 of the FD of 18 Dec. 2020 on the Approval and Implementation of the Exchange of Notes between Switzerland and the EU relating to the Adoption of the Legislation on the Establishment, Operation and Use of the Schengen Information System (SIS), in force since 22 Nov. 2022 (AS 2021 365; 2022 636; BBl 2020 3465).
-[^163]: Amended by Annex No I of the FA of 20 March 2015 (Implementation of Art. 121 para. 3–6 Federal Constitution on the expulsion of foreign nationals convicted of certain offences), in force since 1 Oct. 2016 (AS 2016 2329; BBl 2013 5975).
-[^164]: Amended by No I 2 of the O of 12 Dec. 2008 on the Amendment of Statutory Provisions due to the Transfer of the Intelligence Units of the Service for Analysis and Prevention to the DDPS, in force since 1 Jan. 2009 (AS 2008 6261).
-[^165]: Inserted by Annex 1 No 1 of the FedD of 18 Dec. 2020 on the Approval and Implementation of the Council of Europe Convention on the Prevention of Terrorism and its Additional Protocol and the Strengthening of Criminal Justice Instruments for combating Terrorism and Organised Crime (SIS), para. 3 and 5 in force since 1 July 2021 and para. 1, 2 4 and 6 in force since 22 Nov. 2022 (AS 2021 365; 2022 636; BBl 2020 3465).
-[^166]: SR 311.0
-[^167]: SR 321.0
-[^168]: SR 142.31
-[^169]: Regulation (EU) 2018/1861 of the European Parliament and of the Council of 28 November 2018 on the establishment, operation and use of the Schengen Information System (SIS) in the field of border checks, and amending the Convention implementing the Schengen Agreement, and amending and repealing Regulation (EC) No 1987/2006, OJ. L 312 of 7.12.2018, p. 14. last amended by Regulation (EU) 2021/1152, OJ. L 249 of 14.7.2021, p. 15.
-[^170]: Amended by Annex No 1 of the FD of 16 Dec. 2022 on the Approval and Implementation of the Exchange of Notes between Switzerland and the EU on the Adoption of Regulations (EU) 2021/1150 and 2021/1152 as regards the establishment of the conditions for accessing other EU information systems for the purposes of the European Travel Information and Authorisation System (ETIAS), in force since 15 June 2025 (AS 2025 349; BBl 2022 1449).
-[^171]: Inserted by Annex 1 No 1 of the FD of 18 Dec. 2020 on the Approval and Implementation of the Exchange of Notes between Switzerland and the EU relating to the Adoption of the Legislation on the Establishment, Operation and Use of the Schengen Information System (SIS), in force since 22 Nov. 2022 (AS 2021 365; 2022 636; BBl 2020 3465).
-[^172]: The name of this administrative unit was changed pursuant to Art. 20 para. 2 of the Publications Ordinance of 7 Oct. 2015 (SR 170.512.1).
-[^173]: Inserted by Annex 1 No 1 of the FD of 18 Dec. 2020 on the Approval and Implementation of the Exchange of Notes between Switzerland and the EU relating to the Adoption of the Legislation on the Establishment, Operation and Use of the Schengen Information System (SIS), in force since 22 Nov. 2022 (AS 2021 365; 2022 636; BBl 2020 3465).
-[^174]: Inserted by Annex 1 No 1 of the FD of 18 Dec. 2020 on the Approval and Implementation of the Exchange of Notes between Switzerland and the EU relating to the Adoption of the Legislation on the Establishment, Operation and Use of the Schengen Information System (SIS), in force since 22 Nov. 2022 (AS 2021 365; 2022 636; BBl 2020 3465).
-[^175]: Inserted by Annex 1 No 1 of the FD of 18 Dec. 2020 on the Approval and Implementation of the Exchange of Notes between Switzerland and the EU relating to the Adoption of the Legislation on the Establishment, Operation and Use of the Schengen Information System (SIS), in force since 22 Nov. 2022 (AS 2021 365; 2022 636; BBl 2020 3465).
-[^176]: Regulation (EU) 2018/1860 of the European Parliament and of the Council of 28 November 2018 on the use of the Schengen Information System for the return of illegally staying third-country nationals, last amended by OJ. L 312 of 7.12.2018, p. 1, last amended by Regulation (EU) 2021/1152, OJ. L 249 of 14.7.2021, p. 15
-[^177]: Amended by Annex No 1 of the FD of 16 Dec. 2022 on the Approval and Implementation of the Exchange of Notes between Switzerland and the EU on the Adoption of Regulations (EU) 2021/1150 and 2021/1152 as regards the establishment of the conditions for accessing other EU information systems for the purposes of the European Travel Information and Authorisation System (ETIAS), in force since 15 June 2025 (AS 2025 349; BBl 2022 1449).
-[^178]: Amended by Annex No 1 of the FD of 15 Dec. 2017 (Adoption of Regulation [EU] 2016/1624 on the European Border and Coast Guard), in force since 15 Sept. 2018 (AS 2018 3161; BBl 2017 4155).
-[^179]: Amended by No I of the FA of 14 Dec. 2018 (Procedural Regulations and Information Systems), in force since 1 June 2019 (AS 2019 1413; BBl 2018 1685).
-[^180]: SR 311.0
-[^181]: SR 321.0
-[^182]: Inserted by Art. 2 No 1 of the FD of 18 June 2010 on the Adoption of the EC Directive on the Return of Illegal Immigrants (Directive 2008/115/EC), in force since 1 Jan. 2011 (AS 2010 5925; BBl 2009 8881).
-[^183]: Inserted by Art. 2 No 1 of the FD of 18 June 2010 on the Adoption of the EC Directive on the Return of Illegal Immigrants (Directive 2008/115/EC), in force since 1 Jan. 2011 (AS 2010 5925; BBl 2009 8881).
-[^184]: Amended by Annex No 1 of the FA of 14 Dec. 2012, in force since 1 Feb. 2014 (AS 2013 4375 5357; BBl 2010 4455, 2011 7325).
-[^185]: SR 311.0
-[^186]: SR 321.0
-[^187]: Amended by Annex No 1 of the FD of 15 Dec. 2017 (Adoption of Regulation [EU] 2016/1624 on the European Border and Coast Guard), in force since 15 Sept. 2018 (AS 2018 3161; BBl 2017 4155).
-[^188]: Amended by No I of the FA of 20 June 2014 (Violations of the Duty of Care and to Report by Air Carriers, Information Systems), in force since 1 Oct. 2015 (AS 2015 3023; BBl 2013 2561).
-[^189]: Inserted by Annex No 1 of the FD of 1 Oct. 2021 relating to the adoption of Regulation (EU) 2019/1896 on the European Border and Coast Guard, in force since 1 Sept. 2022 (AS 2022 462; BBl 2020 7105).
-[^190]: Inserted by Art. 2 No 1 of the FD of 18 June 2010 on the Adoption of the EC-Return Directive (Directive 2008/115/EC) (AS 2010 5925; BBl 2009 8881). Amended by Annex No 1 of the FD of 15 Dec. 2017 (Adoption of Regulation [EU] 2016/1624 on the European Border and Coast Guard), in force since 15 Sept. 2018 (AS 2018 3161; BBl 2017 4155).
-[^191]: See footnote to Art. 7 para. 1bis.
-[^192]: Amended by Annex No 1 of the FD of 1 Oct. 2021 relating to the adoption of Regulation (EU) 2019/1896 on the European Border and Coast Guard, in force since 1 Sept. 2022 (AS 2022 462; BBl 2020 7105).
-[^193]: Inserted by Annex No 1 of the FD of 15 Dec. 2017 (Adoption of Regulation [EU] 2016/1624 on the European Border and Coast Guard), in force since 15 Sept. 2018 (AS 2018 3161; BBl 2017 4155).
-[^194]: Inserted by Annex No 1 of the FA of 25 Sept. 2015, in force since 1 Jan. 2018 (AS 2016 3101, 2017 6171; BBl 2014 7991).
-[^195]: Repealed by No IV 2 of the FA of 16 Dec. 2005 (AS 2006 4745; BBl 2002 3709). Amended by No I of the FA of 1 Oct. 2021, in force since 2 Oct. 2021 to 31 Dec. 2022 (AS 2021 587; BBl 2021 1901), extended from 17 Dec. 2022 to 30 June 2024 in accordance with No I of the FA of 16 Dec. 2022 (Covid-19 Test on Deportation) (AS 2022 818; BBl 2022 1359).
-[^196]: Inserted by No I of the FA of 16 Dec. 2022 (Financial Support for Cantons with Departure Centres on the Border), in force since 1 June 2024 (AS 2024 186; BBl 2022 1312).
-[^197]: Amended by No I of the FA of 16 Dec. 2022 (Financial Support for Cantons with Departure Centres on the Border), in force since 1 June 2024 (AS 2024 186; BBl 2022 1312).
-[^198]: Amended by Art. 2 No 1 of the FD of 18 June 2010 on the Adoption of the EC Directive on the Return of Illegal Immigrants (Directive 2008/115/EC), in force since 1 Jan. 2011 (AS 2010 5925; BBl 2009 8881).
-[^199]: Inserted by Art. 2 No 1 of the FD of 18 June 2010 on the Adoption of the EC Directive on the Return of Illegal Immigrants (Directive 2008/115/EC), in force since 1 Jan. 2011 (AS 2010 5925; BBl 2009 8881).
-[^200]: SR 142.31
-[^201]: Inserted by Annex No 1 of the FA of 25 Sept. 2015, in force since 1 March 2019 (AS 2016 3101, 2018 2855; BBl 2014 7991).
-[^202]: Amended by Annex No 1 of the FA of 25 Sept. 2015, in force since 1 March 2019 (AS 2016 3101, 2018 2855; BBl 2014 7991).
-[^203]: SR 311.0
-[^204]: SR 321.0
-[^205]: Amended by No I 2 of the FA of 25 Sept. 2020 on Police Counterterrorism Measures, in force since 1 June 2022 (AS 2021 565; 2022 300; BBl 2019 4751).
-[^206]: Amended by No I 2 of the FA of 25 Sept. 2020 on Police Counterterrorism Measures, in force since 1 June 2022 (AS 2021 565; 2022 300; BBl 2019 4751).
-[^207]: Inserted by No I 2 of the FA of 25 Sept. 2020 on Police Counterterrorism Measures, in force since 1 June 2022 (AS 2021 565; 2022 300; BBl 2019 4751).
-[^208]: Inserted by Art. 2 No 1 of the FD of 18 June 2010 on the Adoption of the EC Directive on the Return of Illegal Immigrants (Directive 2008/115/EC) (AS 2010 5925; BBl 2009 8881). Repealed by Annex No I 1 of the FD of 26 Sept. 2014 (Adoption of R[EU] No 604/2013 establishing the criteria and mechanisms for determining the Member State responsible for examining an application for international protection), with effect from 1 July 2015 (AS 2015 1841; BBl 2014 2675)
-[^209]: SR 311.0
-[^210]: SR 321.0
-[^211]: Amended by No I 2 of the FA of 25 Sept. 2020 on Police Counterterrorism Measures, in force since 1 June 2022 (AS 2021 565; 2022 300; BBl 2019 4751).
-[^212]: Amended by No I 2 of the FA of 25 Sept. 2020 on Police Counterterrorism Measures, in force since 1 June 2022 (AS 2021 565; 2022 300; BBl 2019 4751).
-[^213]: Repealed by Annex No 1 of the FA of 14 Dec. 2012, with effect from 1 Feb. 2014 (AS 2013 4375 5357; BBl 2010 4455, 2011 7325).
-[^214]: Amended by No II of the FA of 1 Oct. 2021, in force since 1 April 2025 (AS 2024 189; BBl 2020 9287; 2021 137).
-[^215]: SR 142.31
-[^216]: Amended by Annex No 1 of the FA of 25 Sept. 2015, in force since 1 March 2019 (AS 2016 3101, 2018 2855; BBl 2014 7991).
-[^217]: Inserted by Art. 2 No 1 of the FD of 18 June 2010 on the Adoption of the EC Directive on the Return of Illegal Immigrants (Directive 2008/115/EC) (AS 2010 5925; BBl 2009 8881). Repealed by Annex No I 1 of the FD of 26 Sept. 2014 (Adoption of R[EU] No 604/2013 establishing the criteria and mechanisms for determining the Member State responsible for examining an application for international protection), with effect from 1 July 2015 (AS 2015 1841; BBl 2014 2675).
-[^218]: Inserted by Annex No I 1 of the FD of 26 Sept. 2014 (Adoption of R[EU] No 604/2013 establishing the criteria and mechanisms for determining the Member State responsible for examining an application for international protection), in force since 1 July 2015 (AS 2015 1841; BBl 2014 2675).
-[^219]: Amended by Annex No I 1 of the FD of 26 Sept. 2014 (Adoption of R[EU] No 604/2013 establishing the criteria and mechanisms for determining the Member State responsible for examining an application for international protection), in force since 1 July 2015 (AS 2015 1841; BBl 2014 2675).
-[^220]: Amended by Annex No I 1 of the FD of 26 Sept. 2014 (Adoption of R[EU] No 604/2013 establishing the criteria and mechanisms for determining the Member State responsible for examining an application for international protection), in force since 1 July 2015 (AS 2015 1841; BBl 2014 2675).
-[^221]: Amended by Annex No I of the FA of 20 March 2015 (Implementation of Art. 121 para. 3–6 Federal Constitution on the expulsion of foreign nationals convicted of certain offences), in force since 1 Oct. 2016 (AS 2016 2329; BBl 2013 5975).
-[^222]: Inserted by Annex No I 1 of the FD of 26 Sept. 2014 (Adoption of R[EU] No 604/2013 establishing the criteria and mechanisms for determining the Member State responsible for examining an application for international protection), in force since 1 July 2015 (AS 2015 1841; BBl 2014 2675).
-[^223]: See footnote to Art. 64a para. 1.
-[^224]: SR 142.31
-[^225]: Inserted by No I 2 of the FA of 25 Sept. 2020 on Police Counterterrorism Measures, in force since 1 June 2022 (AS 2021 565; 2022 300; BBl 2019 4751).
-[^226]: Commission Regulation (EC) No 1560/2003 of 2 Sept. 2003 laying down detailed rules for the application of Council Regulation (EC) No 343/2003 establishing the criteria and mechanisms for determining the Member State responsible for examining an asylum application lodged in one of the Member States by a third-country national, OJ L 222 of 5.9.2003, p. 3.
-[^227]: SR 311.0
-[^228]: SR 321.0
-[^229]: Amended by Annex No I of the FA of 20 March 2015 (Implementation of Art. 121 para. 3–6 Federal Constitution on the expulsion of foreign nationals convicted of certain offences), in force since 1 Oct. 2016 (AS 2016 2329; BBl 2013 5975).
-[^230]: Amended by Art. 2 No 1 of the FD of 18 June 2010 on the Adoption of the EC Directive on the Return of Illegal Immigrants (Directive 2008/115/EC), in force since 1 Jan. 2011 (AS 2010 5925; BBl 2009 8881).
-[^231]: Amended by Annex No I 1 of the FD of 26 Sept. 2014 (Adoption of R[EU] No 604/2013 establishing the criteria and mechanisms for determining the Member State responsible for examining an application for international protection), in force since 1 July 2015 (AS 2015 1841; BBl 2014 2675).
+[^96]: SR 312.5
+[^97]: Amended by No I of the FA of 14 June 2024 (Hardship Regulations in Domestic Violence Cases), in force since 1 Jan. 2025 (AS 2024 713; BBl 2023 2418, 2851).
+[^98]: Inserted by No I of the FA of 14 June 2024 (Hardship Regulations in Domestic Violence Cases), in force since 1 Jan. 2025 (AS 2024 713; BBl 2023 2418, 2851).
+[^99]: Amended by No I of the FA of 16 Dec. 2016 (Integration), in force since 1 Jan. 2019 (AS 2017 6521, 2018 3171; BBl 2013 2397, 2016 2821).
+[^100]: Inserted by No I of the FA of 16 Dec. 2016 (Integration), in force since 1 Jan. 2019 (AS 2017 6521, 2018 3171; BBl 2013 2397, 2016 2821).
+[^101]: Amended by No III 1 of the FA of 16 Dec. 2016 (Integration), in force since 1 Jan. 2019 (AS 2017 6521, 2018 3171; BBl 2013 2397, 2016 2821).
+[^102]: Inserted by No I of the FA of 16 Dec. 2016 (Integration), in force since 1 Jan. 2019 (AS 2017 6521, 2018 3171; BBl 2013 2397, 2016 2821).
+[^103]: Amended by No I of the FA of 16 Dec. 2016 (Integration), in force since 1 Jan. 2019 (AS 2017 6521, 2018 3171; BBl 2013 2397, 2016 2821).
+[^104]: Amended by No I of the FA of 16 Dec. 2016 (Integration), in force since 1 Jan. 2019 (AS 2017 6521, 2018 3171; BBl 2013 2397, 2016 2821).
+[^105]: Inserted by No I of the FA of 16 Dec. 2016 (Integration), in force since 1 Jan. 2019 (AS 2017 6521, 2018 3171; BBl 2013 2397, 2016 2821).
+[^106]: Amended by No I of the FA of 16 Dec. 2016 (Integration), in force since 1 Jan. 2019 (AS 2017 6521, 2018 3171; BBl 2013 2397, 2016 2821).
+[^107]: Amended by No I of the FA of 16 Dec. 2016 (Integration), in force since 1 Jan. 2019 (AS 2017 6521, 2018 3171; BBl 2013 2397, 2016 2821).
+[^108]: Amended by No I of the FA of 16 Dec. 2016 (Integration), in force since 1 Jan. 2019 (AS 2017 6521, 2018 3171; BBl 2013 2397, 2016 2821).
+[^109]: SR 142.31
+[^110]: Inserted by No I of the FA of 16 Dec. 2016 (Integration), in force since 1 Jan. 2019 (AS 2017 6521, 2018 3171; BBl 2013 2397, 2016 2821).
+[^111]: Amended by No I of the FA of 14 Dec. 2018 (Procedural Regulations and Information Systems), in force since 1 June 2019 (AS 2019 1413; BBl 2018 1685).
+[^112]: Inserted by No I of the FA of 14 Dec. 2018 (Procedural Regulations and Information Systems), in force since 1 June 2019 (AS 2019 1413; BBl 2018 1685).
+[^113]: Term in accordance with No I of the FA of 20 June 2014 (Violations of the Duty of Care and to Report by Air Carriers, Information Systems), in force since 1 Oct. 2015 (AS 2015 3023; BBl 2013 2561). This amendment has been made throughout the text.
+[^114]: SR 0.142.30
+[^115]: SR 0.142.40
+[^116]: SR 311.0
+[^117]: SR 321.0
+[^118]: Amended by No I of the FA of 14 Dec. 2018 (Procedural Regulations and Information Systems), in force since 1 June 2019 (AS 2019 1413; BBl 2018 1685).
+[^119]: Repealed by No I of the FA of 14 Dec. 2018 (Procedural Regulations and Information Systems), with effect from 1 June 2019 (AS 2019 1413; BBl 2018 1685).
+[^120]: Inserted by Art. 2 No 2 of the FD of 13 June 2008 on the Approval and Implementation of the Exchange of Notes between Switzerland and the EU on Biometric Passports and Travel Documents (AS 2009 5521, 2011 4033; BBl 2007 5159). Repealed by No I of the FA of 14 Dec. 2018 (Procedural Regulations and Information Systems), with effect from 1 June 2019 (AS 2019 1413; BBl 2018 1685).
+[^121]: Inserted by No I of the FA of 14 Dec. 2018 (Procedural Regulations and Information Systems), in force since 1 June 2019 (AS 2019 1413; BBl 2018 1685).
+[^122]: SR 142.51
+[^123]: SR 143.1
+[^124]: Inserted by No I of the FA of 14 Dec. 2018 (Procedural Regulations and Information Systems), in force since 1 June 2019 (AS 2019 1413; BBl 2018 1685).
+[^125]: SR 143.1
+[^126]: Inserted by No I of the FA of 14 Dec. 2018 (Procedural Arrangements and Information Systems), in force since 1 April 2020 (AS 2019 1413, 2020 881; BBl 2018 1685).
+[^127]: Inserted by No I of the FA of 14 Dec. 2018 (Procedural Regulations and Information Systems), in force since 1 June 2019 (AS 2019 1413; BBl 2018 1685).
+[^128]: SR 142.31
+[^129]: Amended by No IV 2 of the FA of 16 Dec. 2005, in force since 1 Jan. 2008 (AS 2006 4745,2007 5573; BBl 2002 3709).
+[^130]: Amended by No I of the FA of 16 Dec. 2016 (Controlling Immigration and Improving Implementation of the Free Movement Agreements), in force since 1 July 2018 (AS 2018 733; BBl 2016 3007).
+[^131]: Inserted by Annex No I of the FA of 20 March 2015 (Implementation of Art. 121 para. 3–6 Federal Constitution on the expulsion of foreign nationals convicted of certain offences (AS 2016 2329; BBl 2013 5975). Amended by No IV 3 of the FA of 19 June 2015 (Amendment to the Law of Criminal Sanctions), in force since 1 Jan. 2018 (AS 2016 1249; BBl 2012 4721).
+[^132]: SR 311.0
+[^133]: SR 321.0
+[^134]: Inserted by Annex No I of the FA of 20 March 2015 (Implementation of Art. 121 para. 3–6 Federal Constitution on the expulsion of foreign nationals convicted of certain offences), in force since 1 Oct. 2016 (AS 2016 2329; BBl 2013 5975).
+[^135]: Inserted by No I of the FA of 16 Dec. 2016 (Controlling Immigration and Improving Implementation of the Free Movement Agreements), in force since 1 July 2018 (AS 2018 733; BBl 2016 3007).
+[^136]: SR 0.142.112.681
+[^137]: SR 0.632.31
+[^138]: Amended by No IV 3 of the FA of 19 June 2015 (Amendment to the Law of Criminal Sanctions), in force since 1 Jan. 2018 (AS 2016 1249; BBl 2012 4721).
+[^139]: SR 311.0
+[^140]: Inserted by Annex No II 1 of the Swiss Citizenship Act of 20 June 2014, in force since 1 Jan. 2018 (AS 2016 2561; BBl 2011 2825).
+[^141]: SR 141.0
+[^142]: Inserted by No I of the FA of 16 Dec. 2016 (Integration), in force since 1 Jan. 2019 (AS 2017 6521, 2018 3171; BBl 2013 2397, 2016 2821). Correction by the FA Drafting Committee of 10 Aug. 2018, published on 18 Sept. 2018 (AS 2018 3213).
+[^143]: Amended by No IV 3 of the FA of 19 June 2015 (Amendment to the Law of Criminal Sanctions), in force since 1 Jan. 2018 (AS 2016 1249; BBl 2012 4721).
+[^144]: Inserted by Annex No II 1 of the Swiss Citizenship Act of 20 June 2014, in force since 1 Jan. 2018 (AS 2016 2561; BBl 2011 2825).
+[^145]: SR 141.0
+[^146]: Originally let. d. Repealed by No IV 3 of the FA of 19 June 2015 (Amendment to the Law of Criminal Sanctions), with effect from 1 Jan. 2018 (AS 2016 1249; BBl 2012 4721).
+[^147]: Amended by No I of the FA of 16 Dec. 2016 (Integration), in force since 1 Jan. 2019 (AS 2017 6521, 2018 3171; BBl 2013 2397, 2016 2821).
+[^148]: Inserted by Annex No I of the FA of 20 March 2015 (Implementation of Art. 121 para. 3–6 Federal Constitution on the expulsion of foreign nationals convicted of certain offences), in force since 1 Oct. 2016 (AS 2016 2329; BBl 2013 5975).
+[^149]: Amended by Art. 2 No 1 of the FD of 18 June 2010 on the Adoption of the EC Directive on the Return of Illegal Immigrants (Directive 2008/115/EC), in force since 1 Jan. 2011 (AS 2010 5925; BBl 2009 8881).
+[^150]: These Agreements are listed in Annex 1 No 1.
+[^151]: Repealed by Annex No 1 of the FD of 26 Sept. 2025 on the Approval and Implementation of the Exchange of Notes between Switzerland and the EU on the Adoption of Regulation (EU) 2024/1717 on the Amendment of Regulation (EU) 2016/399 on a Union Code on the rules governing the movement of persons across borders, with effect from 12 June 2026 (AS 2026 198; BBl 2025 1146).
+[^152]: Inserted by Annex No I 1 of the FD of 26 Sept. 2014 (Adoption of R[EU] No 604/2013 establishing the criteria and mechanisms for determining the Member State responsible for examining an application for international protection) (AS 2015 1841; BBl 2014 2675). Repealed by Annex No 1 of the FD of 26 Sept. 2025 on the Approval and Implementation of the Exchange of Notes between Switzerland and the EU on the Adoption of Regulation (EU) 2024/1717 on the Amendment of Regulation (EU) 2016/399 on a Union Code on the rules governing the movement of persons across borders, with effect from 12 June 2026 (AS 2026 198; BBl 2025 1146).
+[^153]: Inserted by No 1 of the FA of 13 June 2008 (Amendments in implementation of the Schengen and Dublin Association Agreements), in force since 12 Dec. 2008 (AS 2008 5407 5405 Art. 2 let. c; BBl 2007 7937). Amended by Art. 2 No 1 of the FD of 18 June 2010 on the Adoption of the EC Directive on the Return of Illegal Immigrants (Directive 2008/115/EC), in force since 1 Jan. 2011 (AS 2010 5925; BBl 2009 8881).
+[^154]: Regulation (EU) 2024/1351 of the European Parliament and of the Council of 14 May 2024 on asylum and migration management, amending Regulations (EU) 2021/1147 and (EU) 2021/1060 and repealing Regulation (EU) No 604/2013, amended by OJ L, 2024/1351, 22.5.2024.
+[^155]: SR 142.31
+[^156]: Amended by Annex 1 No 1 of the FD of 26 Sept. 2025 on the Approval and Implementation of the Exchange of Notes between Switzerland and the EU on the Adoption of Regulation (EU) 2024/1351 on asylum and migration management and Regulation (EU) 2024/1359 addressing situations of crisis and force majeure in the field of migration and asylum, in force since 12 June 2026 (AS 2026 229; BBl 2025 1478).
+[^157]: Amended by Annex 1 No 1 of the FD of 26 Sept. 2025 on the Approval and Implementation of the Exchange of Notes between Switzerland and the EU on the Adoption of Regulation (EU) 2024/1351 on asylum and migration management and Regulation (EU) 2024/1359 addressing situations of crisis and force majeure in the field of migration and asylum, in force since 12 June 2026 (AS; BBl 2025 1478).
+[^158]: Inserted by Annex No I 1 of the FD of 26 Sept. 2014 (Adoption of R[EU] No 604/2013 establishing the criteria and mechanisms for determining the Member State responsible for examining an application for international protection), in force since 1 July 2015 (AS 2015 1841; BBl 2014 2675). Repealed by Annex No 1 of the FD of 26 Sept. 2025 on the Approval and Implementation of the Exchange of Notes between Switzerland and the EU on the Adoption of Regulation (EU) 2024/1717 on the Amendment of Regulation (EU) 2016/399 on a Union Code on the rules governing the movement of persons across borders, with effect from 12 June 2026 (AS 2026 198; BBl 2025 1146).
+[^159]: Inserted by Annex 1 No 1 of the FD of 26 Sept. 2025 on the Approval and Implementation of the Exchange of Notes between Switzerland and the EU on the Adoption of Regulation (EU) 2024/1351 on asylum and migration management and Regulation (EU) 2024/1359 addressing situations of crisis and force majeure in the field of migration and asylum, in force since 12 June 2026 (AS 2026 229; BBl 2025 1478).
+[^160]: See footnote to Art. 64a para. 1.
+[^161]: Inserted by Art. 2 No 1 of the FD of 18 June 2010 on the Adoption of the EC Directive on the Return of Illegal Immigrants (Directive 2008/115/EC), in force since 1 Jan. 2011 (AS 2010 5925; BBl 2009 8881).
+[^162]: Inserted by Art. 2 No 1 of the FD of 18 June 2010 on the Adoption of the EC Directive on the Return of Illegal Immigrants (Directive 2008/115/EC), in force since 1 Jan. 2011 (AS 2010 5925; BBl 2009 8881).
+[^163]: Amended by Annex No 1 of the FD of 26 Sept. 2025 on the Approval and Implementation of the Exchange of Notes between Switzerland and the EU on the Adoption of Regulation (EU) 2024/1717 on the Amendment of Regulation (EU) 2016/399 on a Union Code on the rules governing the movement of persons across borders, in force since 12 June 2026 (AS 2026 198; BBl 2025 1146).
+[^164]: See footnote to Art. 7 para. 1.
+[^165]: Inserted by Annex No 1 of the FD of 26 Sept. 2025 on the Approval and Implementation of the Exchange of Notes between Switzerland and the EU on the Adoption of Regulation (EU) 2024/1717 on the Amendment of Regulation (EU) 2016/399 on a Union Code on the rules governing the movement of persons across borders, in force since 12 June 2026 (AS 2026 198; BBl 2025 1146).
+[^166]: See footnote to Art. 7 para. 1.
+[^167]: Inserted by Art. 2 No 1 of the FD of 18 June 2010 on the Adoption of the EC Directive on the Return of Illegal Immigrants (Directive 2008/115/EC), in force since 1 Jan. 2011 (AS 2010 5925; BBl 2009 8881).
+[^168]: Amended by Annex No 1 of the FD of 26 Sept. 2025 on the Approval and Implementation of the Exchange of Notes between Switzerland and the EU on the Adoption of Regulation (EU) 2024/1717 on the Amendment of Regulation (EU) 2016/399 on a Union Code on the rules governing the movement of persons across borders, in force since 12 June 2026 (AS 2026 198; BBl 2025 1146).
+[^169]: See footnote to Art. 7 para. 1.
+[^170]: Inserted by Annex No 1 of the FD of 26 Sept. 2025 on the Approval and Implementation of the Exchange of Notes between Switzerland and the EU on the Adoption of Regulation (EU) 2024/1717 on the Amendment of Regulation (EU) 2016/399 on a Union Code on the rules governing the movement of persons across borders, in force since 12 June 2026 (AS 2026 198; BBl 2025 1146).
+[^171]: Inserted by No I of the FA of 14 Dec. 2018 (Procedural Regulations and Information Systems), in force since 1 June 2019 (AS 2019 1413; BBl 2018 1685).
+[^172]: Inserted by Art. 2 No 1 of the FD of 18 June 2010 on the Adoption of the EC Directive on the Return of Illegal Immigrants (Directive 2008/115/EC), in force since 1 Jan. 2011 (AS 2010 5925; BBl 2009 8881).
+[^173]: Inserted by Art. 2 No 1 of the FD of 18 June 2010 on the Adoption of the EC Directive on the Return of Illegal Immigrants (Directive 2008/115/EC), in force since 1 Jan. 2011 (AS 2010 5925; BBl 2009 8881).
+[^174]: Amended by Annex No 1 of the FD of 26 Sept. 2025 on the Approval and Implementation of the Exchange of Notes between Switzerland and the EU on the Adoption of Regulation (EU) 2024/1717 on the Amendment of Regulation (EU) 2016/399 on a Union Code on the rules governing the movement of persons across borders, in force since 12 June 2026 (AS 2026 198; BBl 2025 1146).
+[^175]: Amended by Art. 2 of the FD of 13 June 2008 on the Approval and the Implementation of the Exchange of Notes between Switzerland and the European Community on the Adoption of the Schengen Borders Code, in force since 12 Dec. 2008 (AS 2008 5629 5405 Art. 2 let. b; BBl 2007 7937).
+[^176]: Amended by No I of the FA of 26 Sept. 2025 (Editorial Amendments Relating to the Schengen Borders Code), in force since 12 June 2026 (AS 2026 197; BBl 2025 1146).
+[^177]: Amended by No I of the FA of 26 Sept. 2025 (Editorial Amendments Relating to the Schengen Borders Code), in force since 12 June 2026 (AS 2026 197; BBl 2025 1146).
+[^178]: Term in accordance with No I of the FA of 26 Sept. 2025 (Editorial Amendments Relating to the Schengen Borders Code), in force since 12 June 2026 (AS 2026 197; BBl 2025 1146). This change has been made throughout the text.
+[^179]: See footnote to Art. 7 para. 1.
+[^180]: Amended by Annex No 1 of the FD of 26 Sept. 2025 on the Approval and Implementation of the Exchange of Notes between Switzerland and the EU on the Adoption of Regulation (EU) 2024/1717 on the Amendment of Regulation (EU) 2016/399 on a Union Code on the rules governing the movement of persons across borders, in force since 12 June 2026 (AS 2026 198; BBl 2025 1146).
+[^181]: Amended by No I of the FA of 14 Dec. 2018 (Procedural Regulations and Information Systems), in force since 1 June 2019 (AS 2019 1413; BBl 2018 1685).
+[^182]: Inserted by No I of the FA of 14 Dec. 2018 (Procedural Regulations and Information Systems), in force since 1 June 2019 (AS 2019 1413; BBl 2018 1685).
+[^183]: SR 142.31
+[^184]: Amended by No I of the FA of 20 June 2014 (Violations of the Duty of Care and to Report by Air Carriers, Information Systems), in force since 1 Oct. 2015 (AS 2015 3023; BBl 2013 2561).
+[^185]: Inserted by Annex No 1 of the FD of 26 Sept. 2025 on the Approval and Implementation of the Exchange of Notes between Switzerland and the EU on the Adoption of Regulation (EU) 2024/1717 on the Amendment of Regulation (EU) 2016/399 on a Union Code on the rules governing the movement of persons across borders, in force since 12 June 2026 (AS 2026 198; BBl 2025 1146).
+[^186]: SR 818.101
+[^187]: Amended by Annex No 1 of the FD of 26 Sept. 2025 on the Approval and Implementation of the Exchange of Notes between Switzerland and the EU on the Adoption of Regulation (EU) 2024/1717 on the Amendment of Regulation (EU) 2016/399 on a Union Code on the rules governing the movement of persons across borders, in force since 12 June 2026 (AS 2026 198; BBl 2025 1146).
+[^188]: Amended by Art. 2 No 1 of the FD of 18 June 2010 on the Adoption of the EC Directive on the Return of Illegal Immigrants (Directive 2008/115/EC), in force since 1 Jan. 2011 (AS 2010 5925; BBl 2009 8881).
+[^189]: Amended by Annex 1 No 1 of the FD of 18 Dec. 2020 on the Approval and Implementation of the Exchange of Notes between Switzerland and the EU relating to the Adoption of the Legislation on the Establishment, Operation and Use of the Schengen Information System (SIS), in force since 22 Nov. 2022 (AS 2021 365; 2022 636; BBl 2020 3465).
+[^190]: Inserted by Annex No 1 of the FD of 26 Sept. 2025 on the Approval and Implementation of the Exchange of Notes between Switzerland and the EU on the Adoption of Regulation (EU) 2024/1717 on the Amendment of Regulation (EU) 2016/399 on a Union Code on the rules governing the movement of persons across borders, in force since 12 June 2026 (AS 2026 198; BBl 2025 1146).
+[^191]: Amended by Annex 1 No 1 of the FD of 18 Dec. 2020 on the Approval and Implementation of the Exchange of Notes between Switzerland and the EU relating to the Adoption of the Legislation on the Establishment, Operation and Use of the Schengen Information System (SIS), in force since 22 Nov. 2022 (AS 2021 365; 2022 636; BBl 2020 3465).
+[^192]: Amended by No I of the FA of 26 Sept. 2025 (Editorial Amendments Relating to the Schengen Borders Code), in force since 12 June 2026 (AS 2026 197; BBl 2025 1146).
+[^193]: Amended by Annex No I of the FA of 20 March 2015 (Implementation of Art. 121 para. 3–6 Federal Constitution on the expulsion of foreign nationals convicted of certain offences), in force since 1 Oct. 2016 (AS 2016 2329; BBl 2013 5975).
+[^194]: Amended by No I 2 of the O of 12 Dec. 2008 on the Amendment of Statutory Provisions due to the Transfer of the Intelligence Units of the Service for Analysis and Prevention to the DDPS, in force since 1 Jan. 2009 (AS 2008 6261).
+[^195]: Inserted by Annex 1 No 1 of the FedD of 18 Dec. 2020 on the Approval and Implementation of the Council of Europe Convention on the Prevention of Terrorism and its Additional Protocol and the Strengthening of Criminal Justice Instruments for combating Terrorism and Organised Crime (SIS), para. 3 and 5 in force since 1 July 2021 and para. 1, 2 4 and 6 in force since 22 Nov. 2022 (AS 2021 365; 2022 636; BBl 2020 3465).
+[^196]: SR 311.0
+[^197]: SR 321.0
+[^198]: SR 142.31
+[^199]: Regulation (EU) 2018/1861 of the European Parliament and of the Council of 28 November 2018 on the establishment, operation and use of the Schengen Information System (SIS) in the field of border checks, and amending the Convention implementing the Schengen Agreement, and amending and repealing Regulation (EC) No 1987/2006, OJ. L 312 of 7.12.2018, p. 14. last amended by Regulation (EU) 2021/1152, OJ. L 249 of 14.7.2021, p. 15.
+[^200]: Amended by Annex No 1 of the FD of 16 Dec. 2022 on the Approval and Implementation of the Exchange of Notes between Switzerland and the EU on the Adoption of Regulations (EU) 2021/1150 and 2021/1152 as regards the establishment of the conditions for accessing other EU information systems for the purposes of the European Travel Information and Authorisation System (ETIAS), in force since 15 June 2025 (AS 2025 349; BBl 2022 1449).
+[^201]: Inserted by Annex 1 No 1 of the FD of 18 Dec. 2020 on the Approval and Implementation of the Exchange of Notes between Switzerland and the EU relating to the Adoption of the Legislation on the Establishment, Operation and Use of the Schengen Information System (SIS), in force since 22 Nov. 2022 (AS 2021 365; 2022 636; BBl 2020 3465).
+[^202]: The name of this administrative unit was changed pursuant to Art. 20 para. 2 of the Publications Ordinance of 7 Oct. 2015 (SR 170.512.1).
+[^203]: Inserted by Annex 1 No 1 of the FD of 18 Dec. 2020 on the Approval and Implementation of the Exchange of Notes between Switzerland and the EU relating to the Adoption of the Legislation on the Establishment, Operation and Use of the Schengen Information System (SIS), in force since 22 Nov. 2022 (AS 2021 365; 2022 636; BBl 2020 3465).
+[^204]: Amended by No I of the FA of 26 Sept. 2025 (Editorial Amendments Relating to the Schengen Borders Code), in force since 12 June 2026 (AS 2026 197; BBl 2025 1146).
+[^205]: Inserted by Annex 1 No 1 of the FD of 18 Dec. 2020 on the Approval and Implementation of the Exchange of Notes between Switzerland and the EU relating to the Adoption of the Legislation on the Establishment, Operation and Use of the Schengen Information System (SIS), in force since 22 Nov. 2022 (AS 2021 365; 2022 636; BBl 2020 3465).
+[^206]: Amended by No I of the FA of 26 Sept. 2025 (Editorial Amendments Relating to the Schengen Borders Code), in force since 12 June 2026 (AS 2026 197; BBl 2025 1146).
+[^207]: Inserted by Annex 1 No 1 of the FD of 18 Dec. 2020 on the Approval and Implementation of the Exchange of Notes between Switzerland and the EU relating to the Adoption of the Legislation on the Establishment, Operation and Use of the Schengen Information System (SIS), in force since 22 Nov. 2022 (AS 2021 365; 2022 636; BBl 2020 3465).
+[^208]: Regulation (EU) 2018/1860 of the European Parliament and of the Council of 28 November 2018 on the use of the Schengen Information System for the return of illegally staying third-country nationals, last amended by OJ. L 312 of 7.12.2018, p. 1, last amended by Regulation (EU) 2021/1152, OJ. L 249 of 14.7.2021, p. 15
+[^209]: Amended by Annex No 1 of the FD of 16 Dec. 2022 on the Approval and Implementation of the Exchange of Notes between Switzerland and the EU on the Adoption of Regulations (EU) 2021/1150 and 2021/1152 as regards the establishment of the conditions for accessing other EU information systems for the purposes of the European Travel Information and Authorisation System (ETIAS), in force since 15 June 2025 (AS 2025 349; BBl 2022 1449).
+[^210]: Amended by Annex No 1 of the FD of 15 Dec. 2017 (Adoption of Regulation [EU] 2016/1624 on the European Border and Coast Guard), in force since 15 Sept. 2018 (AS 2018 3161; BBl 2017 4155).
+[^211]: Amended by No I of the FA of 14 Dec. 2018 (Procedural Regulations and Information Systems), in force since 1 June 2019 (AS 2019 1413; BBl 2018 1685).
+[^212]: SR 311.0
+[^213]: SR 321.0
+[^214]: Inserted by Art. 2 No 1 of the FD of 18 June 2010 on the Adoption of the EC Directive on the Return of Illegal Immigrants (Directive 2008/115/EC), in force since 1 Jan. 2011 (AS 2010 5925; BBl 2009 8881).
+[^215]: Inserted by Art. 2 No 1 of the FD of 18 June 2010 on the Adoption of the EC Directive on the Return of Illegal Immigrants (Directive 2008/115/EC), in force since 1 Jan. 2011 (AS 2010 5925; BBl 2009 8881).
+[^216]: Amended by Annex No 1 of the FA of 14 Dec. 2012, in force since 1 Feb. 2014 (AS 2013 4375 5357; BBl 2010 4455, 2011 7325).
+[^217]: SR 311.0
+[^218]: SR 321.0
+[^219]: Amended by Annex No 1 of the FD of 26 Sept. 2025 on the Approval and Implementation of the Exchange of Notes between Switzerland and the EU on the Adoption of Regulation (EU) 2024/1717 on the Amendment of Regulation (EU) 2016/399 on a Union Code on the rules governing the movement of persons across borders, in force since 12 June 2026 (AS 2026 198; BBl 2025 1146).
+[^220]: Amended by No I of the FA of 20 June 2014 (Violations of the Duty of Care and to Report by Air Carriers, Information Systems), in force since 1 Oct. 2015 (AS 2015 3023; BBl 2013 2561).
+[^221]: Inserted by Annex No 1 of the FD of 1 Oct. 2021 relating to the adoption of Regulation (EU) 2019/1896 on the European Border and Coast Guard, in force since 1 Sept. 2022 (AS 2022 462; BBl 2020 7105).
+[^222]: Inserted by Art. 2 No 1 of the FD of 18 June 2010 on the Adoption of the EC-Return Directive (Directive 2008/115/EC) (AS 2010 5925; BBl 2009 8881). Amended by Annex No 1 of the FD of 15 Dec. 2017 (Adoption of Regulation [EU] 2016/1624 on the European Border and Coast Guard), in force since 15 Sept. 2018 (AS 2018 3161; BBl 2017 4155).
+[^223]: See footnote to Art. 7 para. 1bis.
+[^224]: Amended by Annex No 1 of the FD of 1 Oct. 2021 relating to the adoption of Regulation (EU) 2019/1896 on the European Border and Coast Guard, in force since 1 Sept. 2022 (AS 2022 462; BBl 2020 7105).
+[^225]: Inserted by Annex No 1 of the FD of 15 Dec. 2017 (Adoption of Regulation [EU] 2016/1624 on the European Border and Coast Guard), in force since 15 Sept. 2018 (AS 2018 3161; BBl 2017 4155).
+[^226]: Inserted by Annex No 1 of the FA of 25 Sept. 2015, in force since 1 Jan. 2018 (AS 2016 3101, 2017 6171; BBl 2014 7991).
+[^227]: Repealed by No IV 2 of the FA of 16 Dec. 2005 (AS 2006 4745; BBl 2002 3709). Amended by No I of the FA of 1 Oct. 2021, in force since 2 Oct. 2021 to 31 Dec. 2022 (AS 2021 587; BBl 2021 1901), extended from 17 Dec. 2022 to 30 June 2024 in accordance with No I of the FA of 16 Dec. 2022 (Covid-19 Test on Deportation) (AS 2022 818; BBl 2022 1359).
+[^228]: Inserted by No I of the FA of 16 Dec. 2022 (Financial Support for Cantons with Departure Centres at the Border), in force since 1 June 2024 (AS 2024 186; BBl 2022 1312).
+[^229]: Inserted by Annex 1 No 1 of the FD of 26 Sept. 2025 on the Approval and Implementation of the Exchange of Notes between Switzerland and the EU on the Adoption of Regulation (EU) 2024/1356 introducing the screening of third-country nationals at the external borders and amending Regulations (EC) No 767/2008, (EU) 2017/2226, (EU) 2018/1240 and (EU) 2019/817, in force since 12 June 2026 (AS 2026 230; BBl 2025 1478).
+[^230]: SR 142.31
+[^231]: Amended by No I of the FA of 16 Dec. 2022 (Financial Support for Cantons with Departure Centres on the Border), in force since 1 June 2024 (AS 2024 186; BBl 2022 1312).
 [^232]: Amended by Art. 2 No 1 of the FD of 18 June 2010 on the Adoption of the EC Directive on the Return of Illegal Immigrants (Directive 2008/115/EC), in force since 1 Jan. 2011 (AS 2010 5925; BBl 2009 8881).
-[^233]: Amended by Annex No 1 of the FA of 25 Sept. 2015, in force since 1 March 2019 (AS 2016 3101, 2018 2855; BBl 2014 7991). Correction by the Federal Assembly Drafting Committee of 26 May 2025, published on 28 Mai 2025 (AS 2025 342).
+[^233]: Inserted by Art. 2 No 1 of the FD of 18 June 2010 on the Adoption of the EC Directive on the Return of Illegal Immigrants (Directive 2008/115/EC), in force since 1 Jan. 2011 (AS 2010 5925; BBl 2009 8881).
 [^234]: SR 142.31
 [^235]: Inserted by Annex No 1 of the FA of 25 Sept. 2015, in force since 1 March 2019 (AS 2016 3101, 2018 2855; BBl 2014 7991).
-[^236]: Amended by Art. 2 No 1 of the FD of 18 June 2010 on the Adoption of the EC Directive on the Return of Illegal Immigrants (Directive 2008/115/EC), in force since 1 Jan. 2011 (AS 2010 5925; BBl 2009 8881).
-[^237]: Inserted by Art. 2 No 1 of the FD of 18 June 2010 on the Adoption of the EC Directive on the Return of Illegal Immigrants (Directive 2008/115/EC) (AS 2010 5925; BBl 2009 8881). Amended by Annex No 1 of the FA of 25 Sept. 2015, in force since 1 March 2019 (AS 2016 3101, 2018 2855; BBl 2014 7991).
-[^238]: Second sentence amended by No I of the FA of 26 Sept. 2014, in force since 1 March 2015 (AS 2015 533; BBl 2014 3373).
-[^239]: Inserted by Annex No I 1 of the FD of 26 Sept. 2014 (Adoption of R[EU] No 604/2013 establishing the criteria and mechanisms for determining the Member State responsible for examining an application for international protection), in force since 1 July 2015 (AS 2015 1841; BBl 2014 2675).
-[^240]: Amended by No I of the FA of 14 Dec. 2018 (Procedural Regulations and Information Systems), in force since 1 June 2019 (AS 2019 1413; BBl 2018 1685).
-[^241]: SR 142.31
-[^242]: Repealed by Annex No 1 of the FA of 25 Sept. 2015, with effect from 1 March 2019 (AS 2016 3101, 2018 2855; BBl 2014 7991).
-[^243]: Amended by Annex No 1 of the FA of 25 Sept. 2015, in force since 1 March 2019 (AS 2016 3101, 2018 2855; BBl 2014 7991).
-[^244]: Amended by Art. 2 No 1 of the FD of 18 June 2010 on the Adoption of the EC Directive on the Return of Illegal Immigrants (Directive 2008/115/EC), in force since 1 Jan. 2011 (AS 2010 5925; BBl 2009 8881).
-[^245]: Amended by No I of the FA of 14 Dec. 2018 (Procedural Regulations and Information Systems), in force since 1 June 2019 (AS 2019 1413; BBl 2018 1685).
-[^246]: Amended by Annex No I 1 of the FD of 26 Sept. 2014 (Adoption of R[EU] No 604/2013 establishing the criteria and mechanisms for determining the Member State responsible for examining an application for international protection), in force since 1 July 2015 (AS 2015 1841; BBl 2014 2675).
-[^247]: Directive 2008/115/EC of the European Parliament and of the Council of 16 Dec. 2008 on common standards and procedures in Member States for returning illegally staying third-country nationals, Amended by OJ L 348 of 24.12.2008, p. 98.
-[^248]: See footnote to Art. 64a para. 1.
-[^249]: Inserted by No I of the FA of 14 Dec. 2018 (Procedural Regulations and Information Systems), in force since 1 June 2019 (AS 2019 1413; BBl 2018 1685).
-[^250]: SR 0.107
-[^251]: Inserted by Annex No I 1 of the FD of 26 Sept. 2014 (Adoption of R[EU] No 604/2013 establishing the criteria and mechanisms for determining the Member State responsible for examining an application for international protection), in force since 1 July 2015 (AS 2015 1841; BBl 2014 2675).
-[^252]: Inserted by No I 2 of the FA of 25 Sept. 2020 on Police Counterterrorism Measures, in force since 1 June 2022 (AS 2021 565; 2022 300; BBl 2019 4751).
-[^253]: Inserted by No I 2 of the FA of 25 Sept. 2020 on Police Counterterrorism Measures, in force since 1 June 2022 (AS 2021 565; 2022 300; BBl 2019 4751).
-[^254]: Amended by Annex No 1 of the FA of 14 Dec. 2012, in force since 1 Feb. 2014 (AS 2013 4375 5357; BBl 2010 4455, 2011 7325).
-[^255]: SR 341
-[^256]: SR 142.31
-[^257]: Inserted by No I of the FA of 16 Dec. 2022 (Financial Support for Cantons with Departure Centres on the Border), in force since 1 June 2024 (AS 2024 186; BBl 2022 1312).
-[^258]: Amended by No I 2 of the FA of 25 Sept. 2020 on Police Counterterrorism Measures, in force since 1 June 2022 (AS 2021 565; 2022 300; BBl 2019 4751).
-[^259]: Amended by Annex No 1 of the FA of 14 Dec. 2012, in force since 1 Feb. 2014 (AS 2013 4375 5357; BBl 2010 4455, 2011 7325). See also the transitional provision to this amendment at the end of the text.
-[^260]: Second sentence amended by No I 2 of the FA of 25 Sept. 2020 on Police Counterterrorism Measures, in force since 1 June 2022 (AS 2021 565; 2022 300; BBl 2019 4751).
-[^261]: Inserted by Annex No 1 of the FA of 14 Dec. 2012, in force since 1 Feb. 2014 (AS 2013 4375 5357; BBl 2010 4455, 2011 7325). See also the transitional provision to this amendment at the end of the text.
-[^262]: Amended by No I 2 of the FA of 25 Sept. 2020 on Police Counterterrorism Measures, in force since 1 June 2022 (AS 2021 565; 2022 300; BBl 2019 4751).
-[^263]: Amended by Annex No I of the FA of 20 March 2015 (Implementation of Art. 121 para. 3–6 Federal Constitution on the expulsion of foreign nationals convicted of certain offences), in force since 1 Oct. 2016 (AS 2016 2329; BBl 2013 5975).
-[^264]: SR 311.0
-[^265]: Amended by No I 2 of the FA of 25 Sept. 2020 on Police Counterterrorism Measures, in force since 1 June 2022 (AS 2021 565; 2022 300; BBl 2019 4751).
-[^266]: SR 142.31
-[^267]: SR 321.0
-[^268]: Inserted by Annex No I of the FA of 20 March 2015 (Implementation of Art. 121 para. 3–6 Federal Constitution on the expulsion of foreign nationals convicted of certain offences) (AS 2016 2329; BBl 2013 5975). Amended by No I 2 of the FA of 25 Sept. 2020 on Police Counterterrorism Measures, in force since 1 June 2022 (AS 2021 565; 2022 300; BBl 2019 4751).
-[^269]: Inserted by No I of the FA of 16 Dec. 2016 (Integration), in force since 1 Jan. 2019 (AS 2017 6521, 2018 3171; BBl 2013 2397, 2016 2821).
-[^270]: Amended by No I 2 of the FA of 25 Sept. 2020 on Police Counterterrorism Measures, in force since 1 June 2022 (AS 2021 565; 2022 300; BBl 2019 4751).
-[^271]: Amended by No I 2 of the Ordinance of 12 Dec. 2008 on the Amendment of Statutory Provisions due to the Transfer of the Intelligence Units of the Service for Analysis and Prevention to the DDPS, in force since 1 Jan. 2009 (AS 2008 6261).
-[^272]: Amended by Annex No 1 of the FA of 14 Dec. 2012, in force since 1 Feb. 2014 (AS 2013 4375 5357; BBl 2010 4455, 2011 7325).
-[^273]: SR 142.31
-[^274]: Repealed by No I of the FA of 17 Dec. 2021 (Restrictions on Travelling Abroad and Modification of Temporary Admission Status), with effect from 1 June 2024 (AS 2024 188; BBl 2020 7457).
-[^275]: Second sentence inserted by Annex No 1 of the FA of 14 Dec. 2012, in force since 1 Feb. 2014 (AS 2013 4375 5357; BBl 2010 4455, 2011 7325).
-[^276]: Repealed by No I of the FA of 16 Dec. 2016 (Integration), with effect from 1 Jan. 2019 (AS 2017 6521, 2018 3171; BBl 2013 2397, 2016 2821).
-[^277]: Repealed by No I of the FA of 17 Dec. 2021 (Restrictions on Travelling Abroad and Modification of Temporary Admission Status), with effect from 1 June 2024 (AS 2024 188; BBl 2020 7457).
-[^278]: Inserted by No I of the FA of 16 Dec. 2016 (Integration) (AS 2017 6521; BBl 2013 2397, 2016 2821). Repealed by No I of the FA of 17 Dec. 2021 (Restrictions on Travelling Abroad and Modification of Temporary Admission Status), with effect from 1 June 2024 (AS 2024 188; BBl 2020 7457).
-[^279]: Inserted by No I 1 of the FA of 15 June 2012 on Measures against Forced Marriages, in Force since 1 July 2013 (AS 2013 1035; BBl 2011 2185). Repealed by No I of the FA of 17 Dec. 2021 (Restrictions on Travelling Abroad and Modification of Temporary Admission Status), with effect from 1 June 2024 (AS 2024 188; BBl 2020 7457).
-[^280]: Inserted by No I of the FA of 16 Dec. 2016 (Integration), in Force since 1 Jan. 2019 (AS 2017 6521, 2018 3171; BBl 2013 2397, 2016 2821).
-[^281]: SR 142.31
-[^282]: Amended by No I of the FA of 17 Dec. 2021 (Restrictions on Travelling Abroad and Modification of Temporary Admission Status), in force since 1 June 2024 (AS 2024 188; BBl 2020 7457).
-[^283]: Amended by No I of the FA of 17 Dec. 2021 (Restrictions on Travelling Abroad and Modification of Temporary Admission Status), in force since 1 June 2024 (AS 2024 188; BBl 2020 7457).
-[^284]: Inserted by No I of the FA of 17 Dec. 2021 (Restrictions on Travelling Abroad and Modification of Temporary Admission Status), in force since 1 June 2024 (AS 2024 188; BBl 2020 7457).
-[^285]: Inserted by No I of the FA of 17 Dec. 2021 (Restrictions on Travelling Abroad and Modification of Temporary Admission Status), in force since 1 June 2024 (AS 2024 188; BBl 2020 7457).
-[^286]: Inserted by No I of the FA of 17 Dec. 2021 (Restrictions on Travelling Abroad and Modification of Temporary Admission Status), in force since 1 June 2024 (AS 2024 188; BBl 2020 7457).
-[^287]: SR 831.30
-[^288]: SR 210
-[^289]: Amended by Annex No 1 of the FA of 14 June 2024 (Measures against Marriages involving Minors), in force since 1 Jan. 2025 (AS 2024 590; BBl 2023 2127).
-[^290]: SR 142.31
-[^291]: Amended by No I of the FA of 14 Dec. 2018 (Procedural Regulations and Information Systems), in force since 1 June 2019 (AS 2019 1413; BBl 2018 1685).
-[^292]: Amended by No I 2 of the FA of 25 Sept. 2020 on Police Counterterrorism Measures, in force since 1 June 2022 (AS 2021 565; 2022 300; BBl 2019 4751).
-[^293]: SR 311.0
-[^294]: SR 321.0
+[^236]: Amended by Annex No 1 of the FA of 25 Sept. 2015, in force since 1 March 2019 (AS 2016 3101, 2018 2855; BBl 2014 7991).
+[^237]: SR 311.0
+[^238]: SR 321.0
+[^239]: Amended by No I 2 of the FA of 25 Sept. 2020 on Police Counterterrorism Measures, in force since 1 June 2022 (AS 2021 565; 2022 300; BBl 2019 4751).
+[^240]: Amended by No I 2 of the FA of 25 Sept. 2020 on Police Counterterrorism Measures, in force since 1 June 2022 (AS 2021 565; 2022 300; BBl 2019 4751).
+[^241]: Inserted by No I 2 of the FA of 25 Sept. 2020 on Police Counterterrorism Measures, in force since 1 June 2022 (AS 2021 565; 2022 300; BBl 2019 4751).
+[^242]: Inserted by Art. 2 No 1 of the FD of 18 June 2010 on the Adoption of the EC Directive on the Return of Illegal Immigrants (Directive 2008/115/EC) (AS 2010 5925; BBl 2009 8881). Repealed by Annex No I 1 of the FD of 26 Sept. 2014 (Adoption of R[EU] No 604/2013 establishing the criteria and mechanisms for determining the Member State responsible for examining an application for international protection), with effect from 1 July 2015 (AS 2015 1841; BBl 2014 2675)
+[^243]: SR 311.0
+[^244]: SR 321.0
+[^245]: Amended by No I 2 of the FA of 25 Sept. 2020 on Police Counterterrorism Measures, in force since 1 June 2022 (AS 2021 565; 2022 300; BBl 2019 4751).
+[^246]: Amended by No I 2 of the FA of 25 Sept. 2020 on Police Counterterrorism Measures, in force since 1 June 2022 (AS 2021 565; 2022 300; BBl 2019 4751).
+[^247]: Repealed by Annex No 1 of the FA of 14 Dec. 2012, with effect from 1 Feb. 2014 (AS 2013 4375 5357; BBl 2010 4455, 2011 7325).
+[^248]: Fassung gemäss Ziff. II des BG vom 1. Okt. 2021, in Kraft seit 1. April 2025 (AS 2024 189; BBl 2020 9287; 2021 137).
+[^249]: SR 142.31
+[^250]: Amended by Annex No 1 of the FA of 25 Sept. 2015, in force since 1 March 2019 (AS 2016 3101, 2018 2855; BBl 2014 7991).
+[^251]: Inserted by Art. 2 No 1 of the FD of 18 June 2010 on the Adoption of the EC Directive on the Return of Illegal Immigrants (Directive 2008/115/EC) (AS 2010 5925; BBl 2009 8881). Repealed by Annex No I 1 of the FD of 26 Sept. 2014 (Adoption of R[EU] No 604/2013 establishing the criteria and mechanisms for determining the Member State responsible for examining an application for international protection), with effect from 1 July 2015 (AS 2015 1841; BBl 2014 2675).
+[^252]: Inserted by Annex No I 1 of the FD of 26 Sept. 2014 (Adoption of R[EU] No 604/2013 establishing the criteria and mechanisms for determining the Member State responsible for examining an application for international protection), in force since 1 July 2015 (AS 2015 1841; BBl 2014 2675).
+[^253]: Amended by Annex No I 1 of the FD of 26 Sept. 2014 (Adoption of R[EU] No 604/2013 establishing the criteria and mechanisms for determining the Member State responsible for examining an application for international protection), in force since 1 July 2015 (AS 2015 1841; BBl 2014 2675).
+[^254]: Amended by Annex No I 1 of the FD of 26 Sept. 2014 (Adoption of R[EU] No 604/2013 establishing the criteria and mechanisms for determining the Member State responsible for examining an application for international protection), in force since 1 July 2015 (AS 2015 1841; BBl 2014 2675).
+[^255]: Amended by Annex No I of the FA of 20 March 2015 (Implementation of Art. 121 para. 3–6 Federal Constitution on the expulsion of foreign nationals convicted of certain offences), in force since 1 Oct. 2016 (AS 2016 2329; BBl 2013 5975).
+[^256]: Inserted by Annex No I 1 of the FD of 26 Sept. 2014 (Adoption of R[EU] No 604/2013 establishing the criteria and mechanisms for determining the Member State responsible for examining an application for international protection), in force since 1 July 2015 (AS 2015 1841; BBl 2014 2675).
+[^257]: Amended by Annex 1 No 1 of the FD of 26 Sept. 2025 on the Approval and Implementation of the Exchange of Notes between Switzerland and the EU on the Adoption of Regulation (EU) 2024/1351 on asylum and migration management and Regulation (EU) 2024/1359 addressing situations of crisis and force majeure in the field of migration and asylum, in force since 12 June 2026 (AS 2026 229; BBl 2025 1478).
+[^258]: Amended by Annex 1 No 1 of the FD of 26 Sept. 2025 on the Approval and Implementation of the Exchange of Notes between Switzerland and the EU on the Adoption of Regulation (EU) 2024/1351 on asylum and migration management and Regulation (EU) 2024/1359 addressing situations of crisis and force majeure in the field of migration and asylum, in force since 12 June 2026 (AS 2026 229; BBl 2025 1478).
+[^259]: SR 142.31
+[^260]: Amended by Annex 1 No 1 of the FD of 26 Sept. 2025 on the Approval and Implementation of the Exchange of Notes between Switzerland and the EU on the Adoption of Regulation (EU) 2024/1351 on asylum and migration management and Regulation (EU) 2024/1359 addressing situations of crisis and force majeure in the field of migration and asylum, in force since 12 June 2026 (AS 2026 229; BBl 2025 1478).
+[^261]: Amended by Annex 1 No 1 of the FD of 26 Sept. 2025 on the Approval and Implementation of the Exchange of Notes between Switzerland and the EU on the Adoption of Regulation (EU) 2024/1351 on asylum and migration management and Regulation (EU) 2024/1359 addressing situations of crisis and force majeure in the field of migration and asylum, in force since 12 June 2026 (AS 2026 229; BBl 2025 1478).
+[^262]: SR 311.0
+[^263]: SR 321.0
+[^264]: Amended by Annex No I of the FA of 20 March 2015 (Implementation of Art. 121 para. 3–6 Federal Constitution on the expulsion of foreign nationals convicted of certain offences), in force since 1 Oct. 2016 (AS 2016 2329; BBl 2013 5975).
+[^265]: Amended by Art. 2 No 1 of the FD of 18 June 2010 on the Adoption of the EC Directive on the Return of Illegal Immigrants (Directive 2008/115/EC), in force since 1 Jan. 2011 (AS 2010 5925; BBl 2009 8881).
+[^266]: Amended by Annex No I 1 of the FD of 26 Sept. 2014 (Adoption of R[EU] No 604/2013 establishing the criteria and mechanisms for determining the Member State responsible for examining an application for international protection), in force since 1 July 2015 (AS 2015 1841; BBl 2014 2675).
+[^267]: Amended by Art. 2 No 1 of the FD of 18 June 2010 on the Adoption of the EC Directive on the Return of Illegal Immigrants (Directive 2008/115/EC), in force since 1 Jan. 2011 (AS 2010 5925; BBl 2009 8881).
+[^268]: Amended by Annex No 1 of the FA of 25 Sept. 2015, in force since 1 March 2019 (AS 2016 3101, 2018 2855; BBl 2014 7991). Correction by the Federal Assembly Drafting Committee of 26 May 2025, published on 28 Mai 2025 (AS 2025 342).
+[^269]: SR 142.31
+[^270]: Inserted by Annex No 1 of the FA of 25 Sept. 2015, in force since 1 March 2019 (AS 2016 3101, 2018 2855; BBl 2014 7991).
+[^271]: Amended by Art. 2 No 1 of the FD of 18 June 2010 on the Adoption of the EC Directive on the Return of Illegal Immigrants (Directive 2008/115/EC), in force since 1 Jan. 2011 (AS 2010 5925; BBl 2009 8881).
+[^272]: Inserted by Art. 2 No 1 of the FD of 18 June 2010 on the Adoption of the EC Directive on the Return of Illegal Immigrants (Directive 2008/115/EC) (AS 2010 5925; BBl 2009 8881). Amended by Annex No 1 of the FA of 25 Sept. 2015, in force since 1 March 2019 (AS 2016 3101, 2018 2855; BBl 2014 7991).
+[^273]: Second sentence amended by No I of the FA of 26 Sept. 2014, in force since 1 March 2015 (AS 2015 533; BBl 2014 3373).
+[^274]: Inserted by Annex No I 1 of the FD of 26 Sept. 2014 (Adoption of R[EU] No 604/2013 establishing the criteria and mechanisms for determining the Member State responsible for examining an application for international protection), in force since 1 July 2015 (AS 2015 1841; BBl 2014 2675).
+[^275]: Amended by No I of the FA of 14 Dec. 2018 (Procedural Regulations and Information Systems), in force since 1 June 2019 (AS 2019 1413; BBl 2018 1685).
+[^276]: SR 142.31
+[^277]: Repealed by Annex No 1 of the FA of 25 Sept. 2015, with effect from 1 March 2019 (AS 2016 3101, 2018 2855; BBl 2014 7991).
+[^278]: Amended by Annex No 1 of the FA of 25 Sept. 2015, in force since 1 March 2019 (AS 2016 3101, 2018 2855; BBl 2014 7991).
+[^279]: Amended by Annex No 1 of the FD of 26 Sept. 2025 on the Approval and Implementation of the Exchange of Notes between Switzerland and the EU on the Adoption of Regulation (EU) 2024/1717 on the Amendment of Regulation (EU) 2016/399 on a Union Code on the rules governing the movement of persons across borders, in force since 12 June 2026 (AS 2026 198; BBl 2025 1146).
+[^280]: Amended by Art. 2 No 1 of the FD of 18 June 2010 on the Adoption of the EC Directive on the Return of Illegal Immigrants (Directive 2008/115/EC), in force since 1 Jan. 2011 (AS 2010 5925; BBl 2009 8881).
+[^281]: Amended by No I of the FA of 14 Dec. 2018 (Procedural Regulations and Information Systems), in force since 1 June 2019 (AS 2019 1413; BBl 2018 1685).
+[^282]: Amended by Annex No I 1 of the FD of 26 Sept. 2014 (Adoption of R[EU] No 604/2013 establishing the criteria and mechanisms for determining the Member State responsible for examining an application for international protection), in force since 1 July 2015 (AS 2015 1841; BBl 2014 2675).
+[^283]: Directive 2008/115/EC of the European Parliament and of the Council of 16 Dec. 2008 on common standards and procedures in Member States for returning illegally staying third-country nationals, Amended by OJ L 348 of 24.12.2008, p. 98.
+[^284]: Amended by Annex 1 No 1 of the FD of 26 Sept. 2025 on the Approval and Implementation of the Exchange of Notes between Switzerland and the EU on the Adoption of Regulation (EU) 2024/1351 on asylum and migration management and Regulation (EU) 2024/1359 addressing situations of crisis and force majeure in the field of migration and asylum, in force since 12 June 2026 (AS 2026 229; BBl 2025 1478).
+[^285]: See footnote to Art. 64a para. 1.
+[^286]: Inserted by No I of the FA of 14 Dec. 2018 (Procedural Regulations and Information Systems), in force since 1 June 2019 (AS 2019 1413; BBl 2018 1685).
+[^287]: SR 0.107
+[^288]: Inserted by Annex No I 1 of the FD of 26 Sept. 2014 (Adoption of R[EU] No 604/2013 establishing the criteria and mechanisms for determining the Member State responsible for examining an application for international protection), in force since 1 July 2015 (AS 2015 1841; BBl 2014 2675).
+[^289]: Inserted by No I 2 of the FA of 25 Sept. 2020 on Police Counterterrorism Measures, in force since 1 June 2022 (AS 2021 565; 2022 300; BBl 2019 4751).
+[^290]: Inserted by No I 2 of the FA of 25 Sept. 2020 on Police Counterterrorism Measures, in force since 1 June 2022 (AS 2021 565; 2022 300; BBl 2019 4751).
+[^291]: Amended by Annex No 1 of the FA of 14 Dec. 2012, in force since 1 Feb. 2014 (AS 2013 4375 5357; BBl 2010 4455, 2011 7325).
+[^292]: SR 341
+[^293]: SR 142.31
+[^294]: Inserted by No I of the FA of 16 Dec. 2022 (Financial Support for Cantons with Departure Centres on the Border), in force since 1 June 2024 (AS 2024 186; BBl 2022 1312).
 [^295]: Amended by No I 2 of the FA of 25 Sept. 2020 on Police Counterterrorism Measures, in force since 1 June 2022 (AS 2021 565; 2022 300; BBl 2019 4751).
-[^296]: Inserted by No I of the FA of 14 Dec. 2018 (Procedural Regulations and Information Systems), in force since 1 June 2019 (AS 2019 1413; BBl 2018 1685).
-[^297]: SR 832.10
-[^298]: Amended by Annex No I of the FA of 14 Dec. 2012, in force since 1 Jan. 2014 (AS 2013 4375 5357; BBl 2010 4455, 2011 7325).
-[^299]: SR 142.31
-[^300]: Amended by Annex No 1 of the FA of 25 Sept. 2015, in force since 1 Jan. 2018 (AS 2016 3101, 2017 6171; BBl 2014 7991).
-[^301]: Inserted by No IV 2 of the FA of 16 Dec. 2005, in force since 1 Jan. 2008 (AS 2006 4745,2007 5573; BBl 2002 3709).
-[^302]: Inserted by Annex No 1 of the FA of 25 Sept. 2015 (AS 2016 3101, 2017 6171; BBl 2014 7991). Amended by No I 2 of the FA of 25 Sept. 2020 on Police Counterterrorism Measures, in force since 1 June 2022 (AS 2021 565; 2022 300; BBl 2019 4751).
-[^303]: SR 311.0
+[^296]: Amended by Annex No 1 of the FA of 14 Dec. 2012, in force since 1 Feb. 2014 (AS 2013 4375 5357; BBl 2010 4455, 2011 7325). See also the transitional provision to this amendment at the end of the text.
+[^297]: Second sentence amended by No I 2 of the FA of 25 Sept. 2020 on Police Counterterrorism Measures, in force since 1 June 2022 (AS 2021 565; 2022 300; BBl 2019 4751).
+[^298]: Inserted by Annex No 1 of the FA of 14 Dec. 2012, in force since 1 Feb. 2014 (AS 2013 4375 5357; BBl 2010 4455, 2011 7325). See also the transitional provision to this amendment at the end of the text.
+[^299]: Amended by No I 2 of the FA of 25 Sept. 2020 on Police Counterterrorism Measures, in force since 1 June 2022 (AS 2021 565; 2022 300; BBl 2019 4751).
+[^300]: Amended by Annex No I of the FA of 20 March 2015 (Implementation of Art. 121 para. 3–6 Federal Constitution on the expulsion of foreign nationals convicted of certain offences), in force since 1 Oct. 2016 (AS 2016 2329; BBl 2013 5975).
+[^301]: SR 311.0
+[^302]: Amended by No I 2 of the FA of 25 Sept. 2020 on Police Counterterrorism Measures, in force since 1 June 2022 (AS 2021 565; 2022 300; BBl 2019 4751).
+[^303]: SR 142.31
 [^304]: SR 321.0
-[^305]: Amended by Annex No 1 of the FA of 25 Sept. 2015, in force since 1 Jan. 2018 (AS 2016 3101, 2017 6171; BBl 2014 7991).
-[^306]: Inserted by Annex No 1 of the FA of 25 Sept. 2015, in force since 1 Jan. 2018 (AS 2016 3101, 2017 6171; BBl 2014 7991).
-[^307]: Amended by No I of the FA of 16 Dec. 2016 (Integration), in force since 1 Jan. 2018 (AS 2017 6521; BBl 2013 2397, 2016 2821).
-[^308]: SR 142.31
-[^309]: Inserted by No I 1 of the FA of 15 June 2012 on Measures against Forced Marriages, in force since 1 July 2013 (AS 2013 1035; BBl 2011 2185).
-[^310]: Amended by No I of the FA of 13 June 2008 (Amendments in implementation of the Schengen and Dublin Association Agreements), in force since 12 Dec. 2008 (AS 2008 5407 5405 Art. 2 let. c; BBl 2007 7937).
-[^311]: Amended by No I of the FA of 20 June 2014 (Violations of the Duty of Care and to Report by Air Carriers, Information Systems), in force since 1 Oct. 2015 (AS 2015 3023; BBl 2013 2561).
-[^312]: Amended by Annex No 1 of the FD of 25 Sept. 2020 on the Approval and Implementation of the Exchange of Notes between Switzerland and the EU on the Adoption of Regulation (EU) 2018/1240 establishing a European Travel Information and Authorisation System (ETIAS), in force since 15 June 2025 (AS 2025 346; BBl 2020 2885).
-[^313]: Originally Art. 104. Amended by No I of the FA of 20 June 2014 (Violations of the Duty of Care and to Report by Air Carriers, Information Systems), in force since 1 Oct. 2015 (AS 2015 3023; BBl 2013 2561).
-[^314]: Amended by No I of the FA of 14 Dec. 2018 (Procedural Regulations and Information Systems), in force since 1 June 2019 (AS 2019 1413; BBl 2018 1685).
-[^315]: Inserted by No I of the FA of 14 Dec. 2018 (Procedural Regulations and Information Systems), in force since 1 June 2019 (AS 2019 1413; BBl 2018 1685).
-[^316]: Inserted by No I of the FA of 14 Dec. 2018 (Procedural Regulations and Information Systems), in force since 1 June 2019 (AS 2019 1413; BBl 2018 1685).
-[^317]: SR 235.1
-[^318]: Amended by Annex 1 No 1 of the FD of 19 March 2021 on the Approval and Implementation of the Exchange of Notes between Switzerland and the EU on the Adoption of Regulations (EU) 2019/817 and (EU) 2019/818 on Establishing a Framework for Interoperability between EU Information Systems, in force since 15 June 2025 (AS 2025 347; BBl 2020 7983).
-[^319]: Amended by Art. 127 below, in force since 12 Dec. 2008 (AS 2008 5405 Art. 2 let. a).
-[^320]: Amended by No I of the FA of 20 June 2014 (Violations of the Duty of Care and to Report by Air Carriers, Information Systems), in force since 1 Oct. 2015 (AS 2015 3023; BBl 2013 2561).
-[^321]: Amended by No I of the FA of 20 June 2014 (Violations of the Duty of Care and to Report by Air Carriers, Information Systems), in force since 1 Oct. 2015 (AS 2015 3023; BBl 2013 2561).
-[^322]: SR 142.31
-[^323]: Amended by No I of the FA of 13 June 2008 (Amendments in implementation of the Schengen and Dublin Association Agreements), in force since 12 Dec. 2008 (AS 2008 5407 5405 Art. 2 let. c; BBl 2007 7937).
-[^324]: Amended by No I of the FA of 20 June 2014 (Violations of the Duty of Care and to Report by Air Carriers, Information Systems), in force since 1 Oct. 2015 (AS 2015 3023; BBl 2013 2561).
-[^325]: Amended by No I of the FA of 20 June 2014 (Violations of the Duty of Care and to Report by Air Carriers, Information Systems), in force since 1 Oct. 2015 (AS 2015 3023; BBl 2013 2561).
-[^326]: Convention of 19 June 1990 implementing the Schengen Agreement of 14 June 1985 between the Governments of the States of the Benelux Economic Union, the Federal Republic of Germany and the French Republic on the gradual abolition of checks at their common borders, OJ. L 239 of 22.9.2000, p. 19.
-[^327]: Inserted by Annex No 1 of the FA of 14 Dec. 2012, in force since 1 Feb. 2014 (AS 2013 4375 5357; BBl 2010 4455, 2011 7325). See also the transitional provisions to this Amendment at the end of this text.
-[^328]: Amended by No I of the FA of 16 Dec. 2016 (Integration), in force since 1 Jan. 2019 (AS 2017 6521, 2018 3171; BBl 2013 2397, 2016 2821).
-[^329]: For data in connection with illegal employment, Arts. 11 and 12 of the FA of 17 June 2005 on Illegal Employment (SR 822.41) apply.
-[^330]: Inserted by No I of the FA of 16 Dec. 2016 (Integration), in force since 1 Jan. 2019 (AS 2017 6521, 2018 3171; BBl 2013 2397, 2016 2821).
-[^331]: Inserted by No III 1 of the FA of 16 Dec. 2016 (Integration), in force since 1 Jan. 2019 (AS 2017 6521, 2018 3171; BBl 2013 2397, 2016 2821).
-[^332]: SR 831.30
-[^333]: Inserted by No I of the FA of 16 Dec. 2016 (Integration), in force since 1 Jan. 2019 (AS 2017 6521, 2018 3171; BBl 2013 2397, 2016 2821).
-[^334]: Inserted by No I of the FA of 16 Dec. 2016 (Integration), in force since 1 Jan. 2019 (AS 2017 6521, 2018 3171; BBl 2013 2397, 2016 2821).
-[^335]: Inserted by Annex No 1 of the FA of 14 Dec. 2012 (AS 2013 4375; BBl 2010 4455, 2011 7325). Amended by No I of the FA of 16 Dec. 2016 (Integration), in force since 1 Jan. 2019 (AS 2017 6521, 2018 3171; BBl 2013 2397, 2016 2821).
-[^336]: Inserted by No I of the FA of 16 Dec. 2016 (Controlling Immigration and Improving Implementation of the Free Movement Agreements (AS 2018 733; BBl 2016 3007). Repealed by No III 1 of the FA of 16 Dec. 2016 (Integration), with effect from 1 Jan. 2019 (AS 2017 6521, 2018 3171; BBl 2013 2397, 2016 2821).
-[^337]: Inserted by No I of the FA of 16 Dec. 2016 (Controlling Immigration and Improving Implementation of the Free Movement Agreements), in force since 1 July 2018 (AS 2018 733; BBl 2016 3007).
-[^338]: SR 192.12
-[^339]: Amended by Art. 35 of the Host State Act of 22 June 2007, in force since 1 Jan. 2008 (AS 2007 6637; BBl 2006 8017).
-[^340]: Inserted by Annex No 2 of the Use of Force Act of 20 March 2008, in force since 1 Jan. 2009 (AS 2008 5463; BBl 2006 2489).
-[^341]: SR 364
-[^342]: Inserted by Art. 2 No 1 of the FD of 11 Dec. 2009 (Approval and Implementation of the Exchanges of Notes relating to the Visa Information System), in force since 1 Jan. 2011 (AS 2010 2063 5761; BBl 2009 4245).
-[^343]: Amended by Annex 1 to the FD of 26 Sep. 2025 on the approval and implementation of the exchange of notes between Switzerland and the EU concerning the adoption of Regulation (EU) 2023/2667 amending several legal acts as regards the digitalisation of the visa procedure, in force since 1 Feb. 2026 (AS 2026 15; BBl 2024 3274).
-[^344]: Inserted by Annex 1 to the FD of 26 Sept. 2025 on the approval and implementation of the exchange of notes between Switzerland and the EU concerning the adoption of Regulation (EU) 2023/2667 amending several legal acts as regards the digitalisation of the visa procedure, in force since 1 Feb. 2026 (AS 2026 15; BBl 2024 3274).
-[^345]: Amended by Annex 1 to the FD of 26 Sep. 2025 on the approval and implementation of the exchange of notes between Switzerland and the EU concerning the adoption of Regulation (EU) 2023/2667 amending several legal acts as regards the digitalisation of the visa procedure, in force since 1 Feb. 2026 (AS 2026 15; BBl 2024 3274).
-[^346]: Amended by Annex 1 to the FD of 26 Sep. 2025 on the approval and implementation of the exchange of notes between Switzerland and the EU concerning the adoption of Regulation (EU) 2023/2667 amending several legal acts as regards the digitalisation of the visa procedure, in force since 1 Feb. 2026 (AS 2026 15; BBl 2024 3274).
-[^347]: Inserted by No I 2 of the FA of 25 Sept. 2020 on Police Counterterrorism Measures, in force since 1 June 2022 (AS 2021 565; 2022 300; BBl 2019 4751).
-[^348]: Inserted by Annex 1 No 1 of the FD of 18 Dec. 2020 on the Approval and Implementation of the Exchange of Notes between Switzerland and the EU relating to the Adoption of the Legislation on the Establishment, Operation and Use of the Schengen Information System (SIS), in force since 22 Nov. 2022 (AS 2021 365; 2022 636; BBl 2020 3465).
-[^349]: Amended by No I of the FA of 14 Dec. 2018 (Procedural Regulations and Information Systems), in force since 1 June 2019 (AS 2019 1413; BBl 2018 1685).
-[^350]: Amended by No I of the FA of 13 June 2008 (Amendments in implementation of the Schengen and Dublin Association Agreements), in force since 12 Dec. 2008 (AS 2008 5407 5405 Art. 2 let. c; BBl 2007 7937).
-[^351]: Amended by No I of the FA of 13 June 2008 (Amendments in implementation of the Schengen and Dublin Association Agreements), in force since 12 Dec. 2008 (AS 2008 5407 5405 Art. 2 let. c; BBl 2007 7937).
-[^352]: Amended by No I of the FA of 13 June 2008 (Amendments in implementation of the Schengen and Dublin Association Agreements), in force since 12 Dec. 2008 (AS 2008 5407 5405 Art. 2 let. c; BBl 2007 7937).
-[^353]: Amended by No I of the FA of 13 June 2008 (Amendments in implementation of the Schengen and Dublin Association Agreements), in force since 12 Dec. 2008 (AS 2008 5407 5405 Art. 2 let. c; BBl 2007 7937).
-[^354]: Inserted by No 1 of the FA of 13 June 2008 (Amendments in implementation of the Schengen and Dublin Association Agreements), (AS 2008 5407 5405 Art. 2 let. c; BBl 2007 7937). Amended by Annex No 1 of the FD of 15 Dec. 2017 (Adoption of Regulation [EU] 2016/1624 on the European Border and Coast Guard), in force since 15 Sept. 2018 (AS 2018 3161; BBl 2017 4155).
-[^355]: Inserted by No I of the FA of 18 June 2010 (Automated Border Controls, Documentation Advisers, MIDES Information System), in force since 1 Jan. 2011 (AS 2010 5755; BBl 2009 8881).
-[^356]: Inserted by No I of the FA of 16 Dec. 2016 (Integration), in force since 1 Jan. 2019 (AS 2017 6521, 2018 3171; BBl 2013 2397, 2016 2821).
-[^357]: The name was amended on 1 Jan. 2016 pursuant to Art. 20 para. 2 of the Publications Ordinance of 7 Oct. 2015 (SR 170.512.1).
-[^358]: Amended by Annex 1 No 1 of the FD of 19 March 2021 on the Approval and Implementation of the Exchange of Notes between Switzerland and the EU on the Adoption of Regulations (EU) 2019/817 and (EU) 2019/818 on Establishing a Framework for Interoperability between EU Information Systems, in force since 15 June 2025 (AS 2025 347; BBl 2020 7983).
-[^359]: Amended by Annex 1 No 1 of the FD of 19 March 2021 on the Approval and Implementation of the Exchange of Notes between Switzerland and the EU on the Adoption of Regulations (EU) 2019/817 and (EU) 2019/818 on Establishing a Framework for Interoperability between EU Information Systems, in force since 15 June 2025 (AS 2025 347; BBl 2020 7983).
-[^360]: Amended by Annex 1 No I 1 of the FD of 19 March 2021 on the Approval and Implementation of the Exchange of Notes between Switzerland and the EU on the Adoption of Regulations (EU) 2019/817 and (EU) 2019/818 on Establishing a Framework for Interoperability between EU Information Systems, in force since 15 June 2025 (AS 2025 347; BBl 2020 7983).
-[^361]: Amended by Annex No 1 of the FA of 14 Dec. 2012, in force since 1 Feb. 2014 (AS 2013 4375 5357; BBl 2010 4455, 2011 7325).
-[^362]: Amended by No I of the FA of 14 Dec. 2018 (Procedural Arrangements and Information Systems), in force since 1 April 2020 (AS 2019 1413, 2020 881; BBl 2018 1685).
-[^363]: Inserted by Annex No 1 of the FA of 14 Dec. 2012, in force since 1 Feb. 2014 (AS 2013 4375 5357; BBl 2010 4455, 2011 7325).
-[^364]: Amended by No I of the FA of 14 Dec. 2018 (Procedural Arrangements and Information Systems), in force since 1 April 2020 (AS 2019 1413, 2020 881; BBl 2018 1685).
-[^365]: Inserted by Art. 2 No I of the FD of 18 June 2010 (Development of the Schengen Acquis and Introduction of Biometric Data into Foreign National Identity Cards), in force since 24 Jan. 2011 (AS 2011 175; BBl 2010 51).
-[^366]: Amended by No I of the FA of 14 Dec. 2018 (Procedural Regulations and Information Systems), in force since 1 June 2019 (AS 2019 1413; BBl 2018 1685).
-[^367]: Amended by No I of the FA of 14 Dec. 2018 (Procedural Regulations and Information Systems), in force since 1 June 2019 (AS 2019 1413; BBl 2018 1685).
-[^368]: Inserted by No I of the FA of 14 Dec. 2018 (Procedural Regulations and Information Systems), in force since 1 June 2019 (AS 2019 1413; BBl 2018 1685).
-[^369]: Inserted by Art. 2 No I of the FD of 18 June 2010 (Development of the Schengen Acquis and Introduction of Biometric Data into Foreign National Identity Cards), in force since 24 Jan. 2011 (AS 2011 175; BBl 2010 51).
-[^370]: Originally Art. 105.
-[^371]: SR 235.1
-[^372]: Amended by Annex 1 No 1 of the FD of 19 March 2021 on the Approval and Implementation of the Exchange of Notes between Switzerland and the EU on the Adoption of Regulations (EU) 2019/817 and (EU) 2019/818 on Establishing a Framework for Interoperability between EU Information Systems, in force since 15 June 2025 (AS 2025 347; BBl 2020 7983).
-[^373]: Originally Art. 106.
-[^374]: Originally Art. 107.
-[^375]: SR 351.1
-[^376]: Repealed by Annex 1 No 1 of the FD of 19 March 2021 on the Approval and Implementation of the Exchange of Notes between Switzerland and the EU on the Adoption of Regulations (EU) 2019/817 and (EU) 2019/818 on Establishing a Framework for Interoperability between EU Information Systems, with effect from 15 June 2025 (AS 2025 347; BBl 2020 7983).
-[^377]: Inserted by No I of the FA of 14 Dec. 2018 (Procedural Regulations and Information Systems), in force since 1 June 2019 (AS 2019 1413; BBl 2018 1685).
-[^378]: Amended by Annex 1 No 1 of the FD of 19 March 2021 on the Approval and Implementation of the Exchange of Notes between Switzerland and the EU on the Adoption of Regulations (EU) 2019/817 and (EU) 2019/818 on Establishing a Framework for Interoperability between EU Information Systems, in force since 15 June 2025 (AS 2025 347; BBl 2020 7983).
-[^379]: Originally Art. 103b. Inserted by No I of the FA of 20 June 2014 (Violations of the Duty of Care and to Report by Air Carriers, Information Systems), in force since 1 Oct. 2015 (AS 2015 3023; BBl 2013 2561).
-[^380]: Repealed by Annex 1 No 1 of the FD of 19 March 2021 on the Approval and Implementation of the Exchange of Notes between Switzerland and the EU on the Adoption of Regulations (EU) 2019/817 and (EU) 2019/818 on Establishing a Framework for Interoperability between EU Information Systems, with effect from 15 June 2025 (AS 2025 347; BBl 2020 7983).
-[^381]: Inserted by Annex 1 No 1 of the FD of 18 Dec. 2020 on the Approval and Implementation of the Exchange of Notes between Switzerland and the EU relating to the Adoption of the Legislation on the Establishment, Operation and Use of the Schengen Information System (SIS), in force since 22 Nov. 2022 (AS 2021 365; 2022 636; BBl 2020 3465).
-[^382]: Amended by Annex 1 No 1 of the FD of 19 March 2021 on the Approval and Implementation of the Exchange of Notes between Switzerland and the EU on the Adoption of Regulations (EU) 2019/817 and (EU) 2019/818 on Establishing a Framework for Interoperability between EU Information Systems, in force since 15 June 2025 (AS 2025 347; BBl 2020 7983).
-[^383]: Inserted by the Annex to the FD of 21 June 2019 (Adoption of the Legislation for Establishing and Using an Entry and Exit System [EES], Regulations [EU] 2017/2226 and 2017/2225), in force since 1 May 2022 (AS 2021 732; BBl 2019 175).
-[^384]: Regulation (EU) 2017/2226 of the European Parliament and of the Council of 30 November 2017 establishing an Entry/Exit System (EES) to register entry and exit data and refusal of entry data of third-country nationals crossing the external borders of the Member States and determining the conditions for access to the EES for law enforcement purposes, and amending the Convention implementing the Schengen Agreement and Regulations (EC) No 767/2008 and (EU) No 1077/2011, last amended by OJ L 327 of 9.12.2017, p. 20.
-[^385]: Amended by Annex No 1 of the FD of 16 Dec. 2022 on the Approval and Implementation of the Exchange of Notes between Switzerland and the EU on the Adoption of Regulations (EU) 2021/1150 and 2021/1152 as regards the establishment of the conditions for accessing other EU information systems for the purposes of the European Travel Information and Authorisation System (ETIAS), in force since 15 June 2025 (AS 2025 349; BBl 2022 1449).
-[^386]: Amended by Annex 1 No 1 of the FD of 19 March 2021 on the Approval and Implementation of the Exchange of Notes between Switzerland and the EU on the Adoption of Regulations (EU) 2019/817 and (EU) 2019/818 on Establishing a Framework for Interoperability between EU Information Systems, in force since 15 June 2025 (AS 2025 347; BBl 2020 7983).
-[^387]: Inserted by Annex 1 No 1 of the FD of 19 March 2021 on the Approval and Implementation of the Exchange of Notes between Switzerland and the EU on the Adoption of Regulations (EU) 2019/817 and (EU) 2019/818 on Establishing a Framework for Interoperability between EU Information Systems, in force since 15 June 2025 (AS 2025 347; BBl 2020 7983).
-[^388]: Inserted by Annex No 1 of the FD of 16 Dec. 2022 on the Approval and Implementation of the Exchange of Notes between Switzerland and the EU on the Adoption of Regulations (EU) 2021/1150 and 2021/1152 as regards the establishment of the conditions for accessing other EU information systems for the purposes of the European Travel Information and Authorisation System (ETIAS), in force since 15 June 2025 (AS 2025 349; BBl 2022 1449).
-[^389]: Inserted by Annex 1 No 1 of the FD of 19 March 2021 on the Approval and Implementation of the Exchange of Notes between Switzerland and the EU on the Adoption of Regulations (EU) 2019/817 and (EU) 2019/818 on Establishing a Framework for Interoperability between EU Information Systems, in force since 15 June 2025 (AS 2025 347; BBl 2020 7983).
-[^390]: Inserted by the Annex to the FD of 21 June 2019 (Adoption of the Legislation for Establishing and Using an Entry and Exit System [EES], Regulations [EU] 2017/2226 and 2017/2225), in force since 1 May 2022 (AS 2021 732; BBl 2019 175).
-[^391]: See footnote to Art. 103b para. 1.
-[^392]: Inserted by Annex No 1 of the FD of 16 Dec. 2022 on the Approval and Implementation of the Exchange of Notes between Switzerland and the EU on the Adoption of Regulations (EU) 2021/1150 and 2021/1152 as regards the establishment of the conditions for accessing other EU information systems for the purposes of the European Travel Information and Authorisation System (ETIAS), in force since 15 June 2025 (AS 2025 349; BBl 2022 1449).
-[^393]: Amended by No I of the FA of 25 Sept. 2020 (Application of the Schengen Data Protection Act to the Federal Intelligence Service), in force since 1 April 2023 (AS 2023 147; BBl 2020 2885).
-[^394]: Inserted by No I of the FA of 16 Dec. 2022 (Access to the CIR and to Data from three EU Information Systems), in force since 15 June 2025 (AS 2025 350; BBl 2022 1421).
-[^395]: Repealed by No III of the FA of 25 Sept. 2020 (Application of the Schengen Data Protection Act to the Federal Intelligence Service), with effect from 1 Sept. 2023 (AS 2023 147; BBl 2020 2885).
-[^396]: Inserted by No I of the FA of 25 Sept. 2020 (Application of the Schengen Data Protection Act to the Federal Intelligence Service), in force since 1 April 2023 (AS 2023 147; BBl 2020 2885).
-[^397]: Inserted by the Annex to the FD of 21 June 2019 (Adoption of the Legislation for Establishing and Using an Entry and Exit System [EES], Regulations [EU] 2017/2226 and 2017/2225), in force since 1 May 2022 (AS 2021 732; BBl 2019 175).
-[^398]: See footnote to Art. 103b para. 1.
-[^399]: Inserted by Annex 1 No 1 of the FD of 19 March 2021 on the Approval and Implementation of the Exchange of Notes between Switzerland and the EU on the Adoption of Regulations (EU) 2019/817 and (EU) 2019/818 on Establishing a Framework for Interoperability between EU Information Systems, in force since 15 June 2025 (AS 2025 347; BBl 2020 7983).
-[^400]: Inserted by the Annex to the FD of 21 June 2019 (Adoption of the Legislation for Establishing and Using an Entry and Exit System [EES], Regulations [EU] 2017/2226 and 2017/2225), in force since 1 May 2022 (AS 2021 732; BBl 2019 175).
-[^401]: See footnote to Art. 103b para. 1.
-[^402]: Inserted by the Annex to the FD of 21 June 2019 (Adoption of the Legislation for Establishing and Using an Entry and Exit System [EES], Regulations [EU] 2017/2226 and 2017/2225), in force since 1 May 2022 (AS 2021 732; BBl 2019 175).
-[^403]: Inserted by the Annex to the FD of 21 June 2019 (Adoption of the Legislation for Establishing and Using an Entry and Exit System [EES], Regulations [EU] 2017/2226 and 2017/2225), in force since 1 May 2022 (AS 2021 732; BBl 2019 175).
-[^404]: Repealed by Annex 1 No 1 of the FD of 19 March 2021 on the Approval and Implementation of the Exchange of Notes between Switzerland and the EU on the Adoption of Regulations (EU) 2019/817 and (EU) 2019/818 on Establishing a Framework for Interoperability between EU Information Systems, with effect from 15 June 2025 (AS 2025 347; BBl 2020 7983).
-[^405]: Amended by Annex 1 No 1 of the FD of 19 March 2021 on the Approval and Implementation of the Exchange of Notes between Switzerland and the EU on the Adoption of Regulations (EU) 2019/817 and (EU) 2019/818 on Establishing a Framework for Interoperability between EU Information Systems, in force since 15 June 2025 (AS 2025 347; BBl 2020 7983).
-[^406]: Inserted by No I of the FA of 20 June 2014 (Violations of the Duty of Care and to Report by Air Carriers, Information Systems), in force since 1 Oct. 2015 (AS 2015 3023; BBl 2013 2561).
-[^407]: Amended by Annex 1 No 1 of the FD of 19 March 2021 on the Approval and Implementation of the Exchange of Notes between Switzerland and the EU on the Adoption of Regulations (EU) 2019/817 and (EU) 2019/818 on Establishing a Framework for Interoperability between EU Information Systems, in force since 15 June 2025 (AS 2025 347; BBl 2020 7983).
+[^305]: Inserted by Annex No I of the FA of 20 March 2015 (Implementation of Art. 121 para. 3–6 Federal Constitution on the expulsion of foreign nationals convicted of certain offences) (AS 2016 2329; BBl 2013 5975). Amended by No I 2 of the FA of 25 Sept. 2020 on Police Counterterrorism Measures, in force since 1 June 2022 (AS 2021 565; 2022 300; BBl 2019 4751).
+[^306]: Inserted by No I of the FA of 16 Dec. 2016 (Integration), in force since 1 Jan. 2019 (AS 2017 6521, 2018 3171; BBl 2013 2397, 2016 2821).
+[^307]: Amended by No I 2 of the FA of 25 Sept. 2020 on Police Counterterrorism Measures, in force since 1 June 2022 (AS 2021 565; 2022 300; BBl 2019 4751).
+[^308]: Amended by No I 2 of the Ordinance of 12 Dec. 2008 on the Amendment of Statutory Provisions due to the Transfer of the Intelligence Units of the Service for Analysis and Prevention to the DDPS, in force since 1 Jan. 2009 (AS 2008 6261).
+[^309]: Amended by Annex No 1 of the FA of 14 Dec. 2012, in force since 1 Feb. 2014 (AS 2013 4375 5357; BBl 2010 4455, 2011 7325).
+[^310]: SR 142.31
+[^311]: Repealed by No I of the FA of 17 Dec. 2021 (Restrictions on Travelling Abroad and Modification of Temporary Admission Status), with effect from 1 June 2024 (AS 2024 188; BBl 2020 7457).
+[^312]: Second sentence inserted by Annex No 1 of the FA of 14 Dec. 2012, in force since 1 Feb. 2014 (AS 2013 4375 5357; BBl 2010 4455, 2011 7325).
+[^313]: Repealed by No I of the FA of 16 Dec. 2016 (Integration), with effect from 1 Jan. 2019 (AS 2017 6521, 2018 3171; BBl 2013 2397, 2016 2821).
+[^314]: Repealed by No I of the FA of 17 Dec. 2021 (Restrictions on Travelling Abroad and Modification of Temporary Admission Status), with effect from 1 June 2024 (AS 2024 188; BBl 2020 7457).
+[^315]: Inserted by No I of the FA of 16 Dec. 2016 (Integration) (AS 2017 6521; BBl 2013 2397, 2016 2821). Repealed by No I of the FA of 17 Dec. 2021 (Restrictions on Travelling Abroad and Modification of Temporary Admission Status), with effect from 1 June 2024 (AS 2024 188; BBl 2020 7457).
+[^316]: Inserted by No I 1 of the FA of 15 June 2012 on Measures against Forced Marriages, in Force since 1 July 2013 (AS 2013 1035; BBl 2011 2185). Repealed by No I of the FA of 17 Dec. 2021 (Restrictions on Travelling Abroad and Modification of Temporary Admission Status), with effect from 1 June 2024 (AS 2024 188; BBl 2020 7457).
+[^317]: Inserted by No I of the FA of 16 Dec. 2016 (Integration), in Force since 1 Jan. 2019 (AS 2017 6521, 2018 3171; BBl 2013 2397, 2016 2821).
+[^318]: SR 142.31
+[^319]: Amended by No I of the FA of 17 Dec. 2021 (Restrictions on Travelling Abroad and Modification of Temporary Admission Status), in force since 1 June 2024 (AS 2024 188; BBl 2020 7457).
+[^320]: Amended by No I of the FA of 17 Dec. 2021 (Restrictions on Travelling Abroad and Modification of Temporary Admission Status), in force since 1 June 2024 (AS 2024 188; BBl 2020 7457).
+[^321]: Inserted by No I of the FA of 17 Dec. 2021 (Restrictions on Travelling Abroad and Modification of Temporary Admission Status), in force since 1 June 2024 (AS 2024 188; BBl 2020 7457).
+[^322]: Inserted by No I of the FA of 17 Dec. 2021 (Restrictions on Travelling Abroad and Modification of Temporary Admission Status), in force since 1 June 2024 (AS 2024 188; BBl 2020 7457).
+[^323]: Inserted by No I of the FA of 17 Dec. 2021 (Restrictions on Travelling Abroad and Modification of Temporary Admission Status), in force since 1 June 2024 (AS 2024 188; BBl 2020 7457).
+[^324]: SR 831.30
+[^325]: SR 210
+[^326]: Amended by Annex No 1 of the FA of 14 June 2024 (Measures against Marriages involving Minors), in force since 1 Jan. 2025 (AS 2024 590; BBl 2023 2127).
+[^327]: SR 142.31
+[^328]: Amended by No I of the FA of 14 Dec. 2018 (Procedural Regulations and Information Systems), in force since 1 June 2019 (AS 2019 1413; BBl 2018 1685).
+[^329]: Amended by No I 2 of the FA of 25 Sept. 2020 on Police Counterterrorism Measures, in force since 1 June 2022 (AS 2021 565; 2022 300; BBl 2019 4751).
+[^330]: SR 311.0
+[^331]: SR 321.0
+[^332]: Amended by No I 2 of the FA of 25 Sept. 2020 on Police Counterterrorism Measures, in force since 1 June 2022 (AS 2021 565; 2022 300; BBl 2019 4751).
+[^333]: Inserted by No I of the FA of 14 Dec. 2018 (Procedural Regulations and Information Systems), in force since 1 June 2019 (AS 2019 1413; BBl 2018 1685).
+[^334]: SR 832.10
+[^335]: Amended by Annex No I of the FA of 14 Dec. 2012, in force since 1 Jan. 2014 (AS 2013 4375 5357; BBl 2010 4455, 2011 7325).
+[^336]: SR 142.31
+[^337]: Amended by Annex No 1 of the FA of 25 Sept. 2015, in force since 1 Jan. 2018 (AS 2016 3101, 2017 6171; BBl 2014 7991).
+[^338]: Inserted by No IV 2 of the FA of 16 Dec. 2005, in force since 1 Jan. 2008 (AS 2006 4745,2007 5573; BBl 2002 3709).
+[^339]: Inserted by Annex No 1 of the FA of 25 Sept. 2015 (AS 2016 3101, 2017 6171; BBl 2014 7991). Amended by No I 2 of the FA of 25 Sept. 2020 on Police Counterterrorism Measures, in force since 1 June 2022 (AS 2021 565; 2022 300; BBl 2019 4751).
+[^340]: SR 311.0
+[^341]: SR 321.0
+[^342]: Amended by Annex No 1 of the FA of 25 Sept. 2015, in force since 1 Jan. 2018 (AS 2016 3101, 2017 6171; BBl 2014 7991).
+[^343]: Inserted by Annex No 1 of the FA of 25 Sept. 2015, in force since 1 Jan. 2018 (AS 2016 3101, 2017 6171; BBl 2014 7991).
+[^344]: Amended by No I of the FA of 16 Dec. 2016 (Integration), in force since 1 Jan. 2018 (AS 2017 6521; BBl 2013 2397, 2016 2821).
+[^345]: SR 142.31
+[^346]: Inserted by No I 1 of the FA of 15 June 2012 on Measures against Forced Marriages, in force since 1 July 2013 (AS 2013 1035; BBl 2011 2185).
+[^347]: Amended by No I of the FA of 13 June 2008 (Amendments in implementation of the Schengen and Dublin Association Agreements), in force since 12 Dec. 2008 (AS 2008 5407 5405 Art. 2 let. c; BBl 2007 7937).
+[^348]: Amended by No I of the FA of 20 June 2014 (Violations of the Duty of Care and to Report by Air Carriers, Information Systems), in force since 1 Oct. 2015 (AS 2015 3023; BBl 2013 2561).
+[^349]: Amended by Annex No 1 of the FD of 26 Sept. 2025 on the Approval and Implementation of the Exchange of Notes between Switzerland and the EU on the Adoption of Regulation (EU) 2024/1717 on the Amendment of Regulation (EU) 2016/399 on a Union Code on the rules governing the movement of persons across borders, in force since 12 June 2026 (AS 2026 198; BBl 2025 1146).
+[^350]: Amended by Annex No 1 of the FD of 25 Sept. 2020 on the Approval and Implementation of the Exchange of Notes between Switzerland and the EU on the Adoption of Regulation (EU) 2018/1240 establishing a European Travel Information and Authorisation System (ETIAS), in force since 15 June 2025 (AS 2025 346; BBl 2020 2885).
+[^351]: Inserted by Annex No 1 of the FD of 26 Sept. 2025 on the Approval and Implementation of the Exchange of Notes between Switzerland and the EU on the Adoption of Regulation (EU) 2024/1717 on the Amendment of Regulation (EU) 2016/399 on a Union Code on the rules governing the movement of persons across borders, in force since 12 June 2026 (AS 2026 198; BBl 2025 1146).
+[^352]: Originally Art. 104. Amended by No I of the FA of 20 June 2014 (Violations of the Duty of Care and to Report by Air Carriers, Information Systems), in force since 1 Oct. 2015 (AS 2015 3023; BBl 2013 2561).
+[^353]: Amended by No I of the FA of 26 Sept. 2025 (Editorial Amendments Relating to the Schengen Borders Code), in force since 12 June 2026 (AS 2026 197; BBl 2025 1146).
+[^354]: Inserted by No I of the FA of 14 Dec. 2018 (Procedural Regulations and Information Systems), in force since 1 June 2019 (AS 2019 1413; BBl 2018 1685).
+[^355]: Inserted by No I of the FA of 14 Dec. 2018 (Procedural Regulations and Information Systems), in force since 1 June 2019 (AS 2019 1413; BBl 2018 1685).
+[^356]: SR 235.1
+[^357]: Amended by Annex 1 No 1 of the FD of 19 March 2021 on the Approval and Implementation of the Exchange of Notes between Switzerland and the EU on the Adoption of Regulations (EU) 2019/817 and (EU) 2019/818 on Establishing a Framework for Interoperability between EU Information Systems, in force since 15 June 2025 (AS 2025 347; BBl 2020 7983).
+[^358]: Amended by Art. 127 below, in force since 12 Dec. 2008 (AS 2008 5405 Art. 2 let. a).
+[^359]: Amended by No I of the FA of 20 June 2014 (Violations of the Duty of Care and to Report by Air Carriers, Information Systems), in force since 1 Oct. 2015 (AS 2015 3023; BBl 2013 2561).
+[^360]: Amended by No I of the FA of 20 June 2014 (Violations of the Duty of Care and to Report by Air Carriers, Information Systems), in force since 1 Oct. 2015 (AS 2015 3023; BBl 2013 2561).
+[^361]: SR 142.31
+[^362]: Amended by No I of the FA of 13 June 2008 (Amendments in implementation of the Schengen and Dublin Association Agreements), in force since 12 Dec. 2008 (AS 2008 5407 5405 Art. 2 let. c; BBl 2007 7937).
+[^363]: Amended by No I of the FA of 20 June 2014 (Violations of the Duty of Care and to Report by Air Carriers, Information Systems), in force since 1 Oct. 2015 (AS 2015 3023; BBl 2013 2561).
+[^364]: Amended by No I of the FA of 26 Sept. 2025 (Editorial Amendments Relating to the Schengen Borders Code), in force since 12 June 2026 (AS 2026 197; BBl 2025 1146).
+[^365]: Convention of 19 June 1990 implementing the Schengen Agreement of 14 June 1985 between the Governments of the States of the Benelux Economic Union, the Federal Republic of Germany and the French Republic on the gradual abolition of checks at their common borders, OJ. L 239 of 22.9.2000, p. 19.
+[^366]: Inserted by Annex No 1 of the FA of 14 Dec. 2012, in force since 1 Feb. 2014 (AS 2013 4375 5357; BBl 2010 4455, 2011 7325). See also the transitional provisions to this Amendment at the end of this text.
+[^367]: Amended by No I of the FA of 16 Dec. 2016 (Integration), in force since 1 Jan. 2019 (AS 2017 6521, 2018 3171; BBl 2013 2397, 2016 2821).
+[^368]: For data in connection with illegal employment, Arts. 11 and 12 of the FA of 17 June 2005 on Illegal Employment (SR 822.41) apply.
+[^369]: Inserted by No I of the FA of 16 Dec. 2016 (Integration), in force since 1 Jan. 2019 (AS 2017 6521, 2018 3171; BBl 2013 2397, 2016 2821).
+[^370]: Inserted by No III 1 of the FA of 16 Dec. 2016 (Integration), in force since 1 Jan. 2019 (AS 2017 6521, 2018 3171; BBl 2013 2397, 2016 2821).
+[^371]: SR 831.30
+[^372]: Inserted by No I of the FA of 16 Dec. 2016 (Integration), in force since 1 Jan. 2019 (AS 2017 6521, 2018 3171; BBl 2013 2397, 2016 2821).
+[^373]: Inserted by No I of the FA of 16 Dec. 2016 (Integration), in force since 1 Jan. 2019 (AS 2017 6521, 2018 3171; BBl 2013 2397, 2016 2821).
+[^374]: Inserted by Annex No 1 of the FA of 14 Dec. 2012 (AS 2013 4375; BBl 2010 4455, 2011 7325). Amended by No I of the FA of 16 Dec. 2016 (Integration), in force since 1 Jan. 2019 (AS 2017 6521, 2018 3171; BBl 2013 2397, 2016 2821).
+[^375]: Inserted by No I of the FA of 16 Dec. 2016 (Controlling Immigration and Improving Implementation of the Free Movement Agreements (AS 2018 733; BBl 2016 3007). Repealed by No III 1 of the FA of 16 Dec. 2016 (Integration), with effect from 1 Jan. 2019 (AS 2017 6521, 2018 3171; BBl 2013 2397, 2016 2821).
+[^376]: Inserted by No I of the FA of 16 Dec. 2016 (Controlling Immigration and Improving Implementation of the Free Movement Agreements), in force since 1 July 2018 (AS 2018 733; BBl 2016 3007).
+[^377]: SR 192.12
+[^378]: Amended by Art. 35 of the Host State Act of 22 June 2007, in force since 1 Jan. 2008 (AS 2007 6637; BBl 2006 8017).
+[^379]: Inserted by Annex No 2 of the Use of Force Act of 20 March 2008, in force since 1 Jan. 2009 (AS 2008 5463; BBl 2006 2489).
+[^380]: SR 364
+[^381]: Inserted by Art. 2 No 1 of the FD of 11 Dec. 2009 (Approval and Implementation of the Exchanges of Notes relating to the Visa Information System), in force since 1 Jan. 2011 (AS 2010 2063 5761; BBl 2009 4245).
+[^382]: Amended by Annex 1 to the FD of 26 Sep. 2025 on the approval and implementation of the exchange of notes between Switzerland and the EU concerning the adoption of Regulation (EU) 2023/2667 amending several legal acts as regards the digitalisation of the visa procedure, in force since 1 Feb. 2026 (AS 2026 15; BBl 2024 3274).
+[^383]: Inserted by Annex 1 to the FD of 26 Sept. 2025 on the approval and implementation of the exchange of notes between Switzerland and the EU concerning the adoption of Regulation (EU) 2023/2667 amending several legal acts as regards the digitalisation of the visa procedure, in force since 1 Feb. 2026 (AS 2026 15; BBl 2024 3274).
+[^384]: Amended by Annex 1 to the FD of 26 Sep. 2025 on the approval and implementation of the exchange of notes between Switzerland and the EU concerning the adoption of Regulation (EU) 2023/2667 amending several legal acts as regards the digitalisation of the visa procedure, in force since 1 Feb. 2026 (AS 2026 15; BBl 2024 3274).
+[^385]: Amended by Annex 1 to the FD of 26 Sep. 2025 on the approval and implementation of the exchange of notes between Switzerland and the EU concerning the adoption of Regulation (EU) 2023/2667 amending several legal acts as regards the digitalisation of the visa procedure, in force since 1 Feb. 2026 (AS 2026 15; BBl 2024 3274).
+[^386]: Inserted by No I 2 of the FA of 25 Sept. 2020 on Police Counterterrorism Measures, in force since 1 June 2022 (AS 2021 565; 2022 300; BBl 2019 4751).
+[^387]: Inserted by Annex 1 No 1 of the FD of 18 Dec. 2020 on the Approval and Implementation of the Exchange of Notes between Switzerland and the EU relating to the Adoption of the Legislation on the Establishment, Operation and Use of the Schengen Information System (SIS), in force since 22 Nov. 2022 (AS 2021 365; 2022 636; BBl 2020 3465).
+[^388]: Amended by No I of the FA of 14 Dec. 2018 (Procedural Regulations and Information Systems), in force since 1 June 2019 (AS 2019 1413; BBl 2018 1685).
+[^389]: Amended by No I of the FA of 13 June 2008 (Amendments in implementation of the Schengen and Dublin Association Agreements), in force since 12 Dec. 2008 (AS 2008 5407 5405 Art. 2 let. c; BBl 2007 7937).
+[^390]: Amended by No I of the FA of 13 June 2008 (Amendments in implementation of the Schengen and Dublin Association Agreements), in force since 12 Dec. 2008 (AS 2008 5407 5405 Art. 2 let. c; BBl 2007 7937).
+[^391]: Amended by No I of the FA of 26 Sept. 2025 (Editorial Amendments Relating to the Schengen Borders Code), in force since 12 June 2026 (AS 2026 197; BBl 2025 1146).
+[^392]: Amended by No I of the FA of 13 June 2008 (Amendments in implementation of the Schengen and Dublin Association Agreements), in force since 12 Dec. 2008 (AS 2008 5407 5405 Art. 2 let. c; BBl 2007 7937).
+[^393]: Amended by No I of the FA of 13 June 2008 (Amendments in implementation of the Schengen and Dublin Association Agreements), in force since 12 Dec. 2008 (AS 2008 5407 5405 Art. 2 let. c; BBl 2007 7937).
+[^394]: Inserted by No 1 of the FA of 13 June 2008 (Amendments in implementation of the Schengen and Dublin Association Agreements), (AS 2008 5407 5405 Art. 2 let. c; BBl 2007 7937). Amended by Annex No 1 of the FD of 15 Dec. 2017 (Adoption of Regulation [EU] 2016/1624 on the European Border and Coast Guard), in force since 15 Sept. 2018 (AS 2018 3161; BBl 2017 4155).
+[^395]: Inserted by No I of the FA of 18 June 2010 (Automated Border Controls, Documentation Advisers, MIDES Information System), in force since 1 Jan. 2011 (AS 2010 5755; BBl 2009 8881).
+[^396]: Amended by No I of the FA of 26 Sept. 2025 (Editorial Amendments Relating to the Schengen Borders Code), in force since 12 June 2026 (AS 2026 197; BBl 2025 1146).
+[^397]: Inserted by No I of the FA of 16 Dec. 2016 (Integration), in force since 1 Jan. 2019 (AS 2017 6521, 2018 3171; BBl 2013 2397, 2016 2821).
+[^398]: The name was amended on 1 Jan. 2016 pursuant to Art. 20 para. 2 of the Publications Ordinance of 7 Oct. 2015 (SR 170.512.1).
+[^399]: Amended by Annex 1 No 1 of the FD of 19 March 2021 on the Approval and Implementation of the Exchange of Notes between Switzerland and the EU on the Adoption of Regulations (EU) 2019/817 and (EU) 2019/818 on Establishing a Framework for Interoperability between EU Information Systems, in force since 15 June 2025 (AS 2025 347; BBl 2020 7983).
+[^400]: Amended by Annex 1 No 1 of the FD of 19 March 2021 on the Approval and Implementation of the Exchange of Notes between Switzerland and the EU on the Adoption of Regulations (EU) 2019/817 and (EU) 2019/818 on Establishing a Framework for Interoperability between EU Information Systems, in force since 15 June 2025 (AS 2025 347; BBl 2020 7983).
+[^401]: Amended by Annex 1 No I 1 of the FD of 19 March 2021 on the Approval and Implementation of the Exchange of Notes between Switzerland and the EU on the Adoption of Regulations (EU) 2019/817 and (EU) 2019/818 on Establishing a Framework for Interoperability between EU Information Systems, in force since 15 June 2025 (AS 2025 347; BBl 2020 7983).
+[^402]: Amended by Annex No 1 of the FA of 14 Dec. 2012, in force since 1 Feb. 2014 (AS 2013 4375 5357; BBl 2010 4455, 2011 7325).
+[^403]: Amended by No I of the FA of 14 Dec. 2018 (Procedural Arrangements and Information Systems), in force since 1 April 2020 (AS 2019 1413, 2020 881; BBl 2018 1685).
+[^404]: Inserted by Annex No 1 of the FA of 14 Dec. 2012, in force since 1 Feb. 2014 (AS 2013 4375 5357; BBl 2010 4455, 2011 7325).
+[^405]: Amended by No I of the FA of 14 Dec. 2018 (Procedural Arrangements and Information Systems), in force since 1 April 2020 (AS 2019 1413, 2020 881; BBl 2018 1685).
+[^406]: Inserted by Art. 2 No I of the FD of 18 June 2010 (Development of the Schengen Acquis and Introduction of Biometric Data into Foreign National Identity Cards), in force since 24 Jan. 2011 (AS 2011 175; BBl 2010 51).
+[^407]: Amended by No I of the FA of 14 Dec. 2018 (Procedural Regulations and Information Systems), in force since 1 June 2019 (AS 2019 1413; BBl 2018 1685).
 [^408]: Amended by No I of the FA of 14 Dec. 2018 (Procedural Regulations and Information Systems), in force since 1 June 2019 (AS 2019 1413; BBl 2018 1685).
-[^409]: Inserted by No I of the FA of 14 Dec. 2018 (Procedural Regulations and Information Systems) (AS 2019 1413; BBl 2018 1685). Amended by Annex 1 No 1 of the FD of 19 March 2021 on the Approval and Implementation of the Exchange of Notes between Switzerland and the EU on the Adoption of Regulations (EU) 2019/817 and (EU) 2019/818 on Establishing a Framework for Interoperability between EU Information Systems, in force since 15 June 2025 (AS 2025 347; BBl 2020 7983).
-[^410]: Amended by Annex 1 No 1 of the FD of 19 March on the Approval and Implementation of the Exchange of Notes between Switzerland and the EU on the Adoption of Regulations (EU) 2019/817 and (EU) 2019/818 on Establishing a Framework for Interoperability between EU Information Systems, in force since 15 June 2025 (AS 2025 347; BBl 2020 7983).
-[^411]: Amended by Annex 1 No 1 of the FD of 19 March 2021 on the Approval and Implementation of the Exchange of Notes between Switzerland and the EU on the Adoption of Regulations (EU) 2019/817 and (EU) 2019/818 on Establishing a Framework for Interoperability between EU Information Systems, in force since 15 June 2025 (AS 2025 347; BBl 2020 7983).
-[^412]: Inserted by No I of the FA of 14 Dec. 2018 (Procedural Regulations and Information Systems) (AS 2019 1413; BBl 2018 1685). Amended by Annex 1 No 1 of the FD of 19 March 2021 on the Approval and Implementation of the Exchange of Notes between Switzerland and the EU on the Adoption of Regulations (EU) 2019/817 and (EU) 2019/818 on Establishing a Framework for Interoperability between EU Information Systems, in force since 15 June 2025 (AS 2025 347; BBl 2020 7983).
-[^413]: Amended by Annex 1 No 1 of the FD of 19 March 2021 on the Approval and Implementation of the Exchange of Notes between Switzerland and the EU on the Adoption of Regulations (EU) 2019/817 and (EU) 2019/818 on Establishing a Framework for Interoperability between EU Information Systems, in force since 15 June 2025 (AS 2025 347; BBl 2020 7983).
+[^409]: Inserted by No I of the FA of 14 Dec. 2018 (Procedural Regulations and Information Systems), in force since 1 June 2019 (AS 2019 1413; BBl 2018 1685).
+[^410]: Inserted by Art. 2 No I of the FD of 18 June 2010 (Development of the Schengen Acquis and Introduction of Biometric Data into Foreign National Identity Cards), in force since 24 Jan. 2011 (AS 2011 175; BBl 2010 51).
+[^411]: Amended by No I of the FA of 26 Sept. 2025 (Editorial Amendments Relating to the Schengen Borders Code), in force since 12 June 2026 (AS 2026 197; BBl 2025 1146).
+[^412]: Originally Art. 105.
+[^413]: SR 235.1
 [^414]: Amended by Annex 1 No 1 of the FD of 19 March 2021 on the Approval and Implementation of the Exchange of Notes between Switzerland and the EU on the Adoption of Regulations (EU) 2019/817 and (EU) 2019/818 on Establishing a Framework for Interoperability between EU Information Systems, in force since 15 June 2025 (AS 2025 347; BBl 2020 7983).
-[^415]: Inserted by No I of the FA of 14 Dec. 2018 (Procedural Regulations and Information Systems), in force since 1 June 2019 (AS 2019 1413; BBl 2018 1685).
-[^416]: Amended by Annex 1 No 1 of the FD of 19 March 2021 on the Approval and Implementation of the Exchange of Notes between Switzerland and the EU on the Adoption of Regulations (EU) 2019/817 and (EU) 2019/818 on Establishing a Framework for Interoperability between EU Information Systems, in force since 15 June 2025 (AS 2025 347; BBl 2020 7983).
-[^417]: Originally Art. 104b. Inserted by No I of the FA of 20 June 2014 (Violations of the Duty of Care and to Report by Air Carriers, Information Systems), in force since 1 Oct. 2015 (AS 2015 3023; BBl 2013 2561).
+[^415]: Originally Art. 106.
+[^416]: Originally Art. 107.
+[^417]: SR 351.1
 [^418]: Repealed by Annex 1 No 1 of the FD of 19 March 2021 on the Approval and Implementation of the Exchange of Notes between Switzerland and the EU on the Adoption of Regulations (EU) 2019/817 and (EU) 2019/818 on Establishing a Framework for Interoperability between EU Information Systems, with effect from 15 June 2025 (AS 2025 347; BBl 2020 7983).
-[^419]: See Art. 126 para. 6 below.
-[^420]: Inserted by Annex No 1 of the FD of 16 Dec. 2022 on the Approval and Implementation of the Exchange of Notes between Switzerland and the EU on the Adoption of Regulations (EU) 2021/1150 and 2021/1152 as regards the establishment of the conditions for accessing other EU information systems for the purposes of the European Travel Information and Authorisation System (ETIAS), in force since 15 June 2025 (AS 2025 349; BBl 2022 1449).
-[^421]: Inserted by Annex No 1 of the FD of 25 Sept. 2020 on the Approval and Implementation of the Exchange of Notes between Switzerland and the EU on the Adoption of Regulation (EU) 2018/1240 establishing a European Travel Information and Authorisation System (ETIAS) (AS 2025 346; BBl 2020 2885).
-[^422]: See footnote to Art. 5 para. 1 let. abis.
-[^423]: Amended by Annex No 1 of the FD of 16 Dec. 2022 on the Approval and Implementation of the Exchange of Notes between Switzerland and the EU on the Adoption of Regulations (EU) 2021/1150 and 2021/1152 as regards the establishment of the conditions for accessing other EU information systems for the purposes of the European Travel Information and Authorisation System (ETIAS), in force since 15 June 2025 (AS 2025 349; BBl 2022 1449).
-[^424]: Inserted by Annex No 1 of the FD of 16 Dec. 2022 on the Approval and Implementation of the Exchange of Notes between Switzerland and the EU on the Adoption of Regulations (EU) 2021/1150 and 2021/1152 as regards the establishment of the conditions for accessing other EU information systems for the purposes of the European Travel Information and Authorisation System (ETIAS), in force since 15 June 2025 (AS 2025 349; BBl 2022 1449).
-[^425]: Inserted by Annex No 1 of the FD of 25 Sept. 2020 on the Approval and Implementation of the Exchange of Notes between Switzerland and the EU on the Adoption of Regulation (EU) 2018/1240 establishing a European Travel Information and Authorisation System (ETIAS), in force since 15 June 2025 (AS 2025 346; BBl 2020 2885).
-[^426]: See footnote to Art. 5 para. 1 let. abis.
-[^427]: Inserted by Annex No 1 of the FD of 25 Sept. 2020 on the Approval and Implementation of the Exchange of Notes between Switzerland and the EU on the Adoption of Regulation (EU) 2018/1240 establishing a European Travel Information and Authorisation System (ETIAS), in force since 15 June 2025 (AS 2025 346; BBl 2020 2885).
-[^428]: See footnote to Art. 5 para. 1 let. abis.
-[^429]: Inserted by Annex No 1 of the FD of 25 Sept. 2020 on the Approval and Implementation of the Exchange of Notes between Switzerland and the EU on the Adoption of Regulation (EU) 2018/1240 establishing a European Travel Information and Authorisation System (ETIAS), in force since 15 June 2025 (AS 2025 346; BBl 2020 2885).
-[^430]: SR 172.021
-[^431]: See footnote to Art. 5 para. 1 let. abis.
-[^432]: Inserted by Annex No 1 of the FD of 16 Dec. 2022 on the Approval and Implementation of the Exchange of Notes between Switzerland and the EU on the Adoption of Regulations (EU) 2021/1150 and 2021/1152 as regards the establishment of the conditions for accessing other EU information systems for the purposes of the European Travel Information and Authorisation System (ETIAS), in force since 15 June 2025 (AS 2025 349; BBl 2022 1449).
-[^433]: Inserted by Annex No 1 of the FD of 16 Dec. 2022 on the Approval and Implementation of the Exchange of Notes between Switzerland and the EU on the Adoption of Regulations (EU) 2021/1150 and 2021/1152 as regards the establishment of the conditions for accessing other EU information systems for the purposes of the European Travel Information and Authorisation System (ETIAS), in force since 15 June 2025 (AS 2025 349; BBl 2022 1449).
-[^434]: SR 172.021
-[^435]: SR 173.32
+[^419]: Inserted by No I of the FA of 14 Dec. 2018 (Procedural Regulations and Information Systems), in force since 1 June 2019 (AS 2019 1413; BBl 2018 1685).
+[^420]: Amended by Annex 1 No 1 of the FD of 19 March 2021 on the Approval and Implementation of the Exchange of Notes between Switzerland and the EU on the Adoption of Regulations (EU) 2019/817 and (EU) 2019/818 on Establishing a Framework for Interoperability between EU Information Systems, in force since 15 June 2025 (AS 2025 347; BBl 2020 7983).
+[^421]: Originally Art. 103b. Inserted by No I of the FA of 20 June 2014 (Violations of the Duty of Care and to Report by Air Carriers, Information Systems), in force since 1 Oct. 2015 (AS 2015 3023; BBl 2013 2561).
+[^422]: Repealed by Annex 1 No 1 of the FD of 19 March 2021 on the Approval and Implementation of the Exchange of Notes between Switzerland and the EU on the Adoption of Regulations (EU) 2019/817 and (EU) 2019/818 on Establishing a Framework for Interoperability between EU Information Systems, with effect from 15 June 2025 (AS 2025 347; BBl 2020 7983).
+[^423]: Inserted by Annex 1 No 1 of the FD of 18 Dec. 2020 on the Approval and Implementation of the Exchange of Notes between Switzerland and the EU relating to the Adoption of the Legislation on the Establishment, Operation and Use of the Schengen Information System (SIS), in force since 22 Nov. 2022 (AS 2021 365; 2022 636; BBl 2020 3465).
+[^424]: Amended by Annex 1 No 1 of the FD of 19 March 2021 on the Approval and Implementation of the Exchange of Notes between Switzerland and the EU on the Adoption of Regulations (EU) 2019/817 and (EU) 2019/818 on Establishing a Framework for Interoperability between EU Information Systems, in force since 15 June 2025 (AS 2025 347; BBl 2020 7983).
+[^425]: Inserted by the Annex to the FD of 21 June 2019 (Adoption of the Legislation for Establishing and Using an Entry and Exit System [EES], Regulations [EU] 2017/2226 and 2017/2225), in force since 1 May 2022 (AS 2021 732; BBl 2019 175).
+[^426]: Regulation (EU) 2017/2226 of the European Parliament and of the Council of 30 November 2017 establishing an Entry/Exit System (EES) to register entry and exit data and refusal of entry data of third-country nationals crossing the external borders of the Member States and determining the conditions for access to the EES for law enforcement purposes, and amending the Convention implementing the Schengen Agreement and Regulations (EC) No 767/2008 and (EU) No 1077/2011, OJ L 327 of 9.12.2017, p. 20; last amended by Regulation (EU) 2024/1356, OJ L, 2024/1356, 22.5.2024.
+[^427]: Amended by Annex 1 No 1 and Annex 2 No 4 let. a of the FD of 26 Sept. 2025 on the Approval and Implementation of the Exchange of Notes between Switzerland and the EU on the Adoption of Regulation (EU) 2024/1356 introducing the screening of third-country nationals at the external borders and amending Regulations (EC) No 767/2008, (EU) 2017/2226, (EU) 2018/1240 and (EU) 2019/817, in force since 12 June 2026 (AS 2026 230; BBl 2025 1478).
+[^428]: Amended by Annex 1 No 1 of the FD of 19 March 2021 on the Approval and Implementation of the Exchange of Notes between Switzerland and the EU on the Adoption of Regulations (EU) 2019/817 and (EU) 2019/818 on Establishing a Framework for Interoperability between EU Information Systems, in force since 15 June 2025 (AS 2025 347; BBl 2020 7983).
+[^429]: Inserted by Annex 1 No 1 of the FD of 19 March 2021 on the Approval and Implementation of the Exchange of Notes between Switzerland and the EU on the Adoption of Regulations (EU) 2019/817 and (EU) 2019/818 on Establishing a Framework for Interoperability between EU Information Systems, in force since 15 June 2025 (AS 2025 347; BBl 2020 7983).
+[^430]: Inserted by Annex No 1 of the FD of 16 Dec. 2022 on the Approval and Implementation of the Exchange of Notes between Switzerland and the EU on the Adoption of Regulations (EU) 2021/1150 and 2021/1152 as regards the establishment of the conditions for accessing other EU information systems for the purposes of the European Travel Information and Authorisation System (ETIAS), in force since 15 June 2025 (AS 2025 349; BBl 2022 1449).
+[^431]: Inserted by Annex 1 No 1 of the FD of 19 March 2021 on the Approval and Implementation of the Exchange of Notes between Switzerland and the EU on the Adoption of Regulations (EU) 2019/817 and (EU) 2019/818 on Establishing a Framework for Interoperability between EU Information Systems, in force since 15 June 2025 (AS 2025 347; BBl 2020 7983).
+[^432]: Inserted by the Annex to the FD of 21 June 2019 (Adoption of the Legislation for Establishing and Using an Entry and Exit System [EES], Regulations [EU] 2017/2226 and 2017/2225), in force since 1 May 2022 (AS 2021 732; BBl 2019 175).
+[^433]: See footnote to Art. 103b para. 1.
+[^434]: Amended by No I of the FA of 26 Sept. 2025 (Editorial Amendments Relating to the Schengen Borders Code), in force since 12 June 2026 (AS 2026 197; BBl 2025 1146).
+[^435]: Amended by No I of the FA of 26 Sept. 2025 (Editorial Amendments Relating to the Schengen Borders Code), in force since 12 June 2026 (AS 2026 197; BBl 2025 1146).
 [^436]: Inserted by Annex No 1 of the FD of 16 Dec. 2022 on the Approval and Implementation of the Exchange of Notes between Switzerland and the EU on the Adoption of Regulations (EU) 2021/1150 and 2021/1152 as regards the establishment of the conditions for accessing other EU information systems for the purposes of the European Travel Information and Authorisation System (ETIAS), in force since 15 June 2025 (AS 2025 349; BBl 2022 1449).
-[^437]: SR 172.021
-[^438]: Inserted by Annex No 1 of the FD of 16 Dec. 2022 on the Approval and Implementation of the Exchange of Notes between Switzerland and the EU on the Adoption of Regulations (EU) 2021/1150 and 2021/1152 as regards the establishment of the conditions for accessing other EU information systems for the purposes of the European Travel Information and Authorisation System (ETIAS), in force since 15 June 2025 (AS 2025 349; BBl 2022 1449).
-[^439]: Inserted by Annex No 1 of the FD of 16 Dec. 2022 on the Approval and Implementation of the Exchange of Notes between Switzerland and the EU on the Adoption of Regulations (EU) 2021/1150 and 2021/1152 as regards the establishment of the conditions for accessing other EU information systems for the purposes of the European Travel Information and Authorisation System (ETIAS), in force since 15 June 2025 (AS 2025 349; BBl 2022 1449).
-[^440]: SR 172.021
-[^441]: SR 943.03
-[^442]: Inserted by Annex No 1 of the FD of 25 Sept. 2020 on the Approval and Implementation of the Exchange of Notes between Switzerland and the EU on the Adoption of Regulation (EU) 2018/1240 establishing a European Travel Information and Authorisation System (ETIAS), in force since 15 June 2025 (AS 2025 346; BBl 2020 2885).
-[^443]: Inserted by No I of the FA of 16 Dec. 2022 (Access to the CIR and to Data from three EU Information Systems), in force since 15 June 2025 (AS 2025 350; BBl 2022 1421).
-[^444]: Repealed by Art. 4 des BB of 25 Sept. 2020 on the Approval and Implementation of the Exchange of Notes between Switzerland and the EU on the Adoption of Regulation (EU) 2018/1240 establishing a European Travel Information and Authorisation System (ETIAS), with effect from 15 June 2025 (AS 2025 346; BBl 2020 2885).
-[^445]: See footnote to Art. 5 para. 1 let. abis.
-[^446]: Inserted by Annex No 1 of the FD of 25 Sept. 2020 on the Approval and Implementation of the Exchange of Notes between Switzerland and the EU on the Adoption of Regulation (EU) 2018/1240 establishing a European Travel Information and Authorisation System (ETIAS), in force since 15 June 2025 (AS 2025 346; BBl 2020 2885).
-[^447]: Amended by Annex No 1 of the FD of 16 Dec. 2022 on the Approval and Implementation of the Exchange of Notes between Switzerland and the EU on the Adoption of Regulations (EU) 2021/1150 and 2021/1152 as regards the establishment of the conditions for accessing other EU information systems for the purposes of the European Travel Information and Authorisation System (ETIAS), in force since 15 June 2025 (AS 2025 349; BBl 2022 1449).
-[^448]: See footnote to Art. 5 para. 1 let. abis.
-[^449]: Inserted by Annex No 1 of the FD of 16 Dec. 2022 on the Approval and Implementation of the Exchange of Notes between Switzerland and the EU on the Adoption of Regulations (EU) 2021/1150 and 2021/1152 as regards the establishment of the conditions for accessing other EU information systems for the purposes of the European Travel Information and Authorisation System (ETIAS), in force since 15 June 2025 (AS 2025 349; BBl 2022 1449).
-[^450]: Inserted by Annex No 1 of the FD of 16 Dec. 2022 on the Approval and Implementation of the Exchange of Notes between Switzerland and the EU on the Adoption of Regulations (EU) 2021/1150 and 2021/1152 as regards the establishment of the conditions for accessing other EU information systems for the purposes of the European Travel Information and Authorisation System (ETIAS), in force since 15 June 2025 (AS 2025 349; BBl 2022 1449).
-[^451]: SR 172.021
-[^452]: Inserted by Annex No 1 of the FD of 25 Sept. 2020 on the Approval and Implementation of the Exchange of Notes between Switzerland and the EU on the Adoption of Regulation (EU) 2018/1240 establishing a European Travel Information and Authorisation System (ETIAS), in force since 15 June 2025 (AS 2025 346; BBl 2020 2885).
-[^453]: See footnote to Art. 5 para. 1 let. abis.
-[^454]: Inserted by Annex No 1 of the FD of 16 Dec. 2022 on the Approval and Implementation of the Exchange of Notes between Switzerland and the EU on the Adoption of Regulations (EU) 2021/1150 and 2021/1152 as regards the establishment of the conditions for accessing other EU information systems for the purposes of the European Travel Information and Authorisation System (ETIAS), in force since 15 June 2025 (AS 2025 349; BBl 2022 1449).
-[^455]: Inserted by Annex No 1 of the FD of 16 Dec. 2022 on the Approval and Implementation of the Exchange of Notes between Switzerland and the EU on the Adoption of Regulations (EU) 2021/1150 and 2021/1152 as regards the establishment of the conditions for accessing other EU information systems for the purposes of the European Travel Information and Authorisation System (ETIAS), in force since 15 June 2025 (AS 2025 349; BBl 2022 1449).
-[^456]: Inserted by Annex No 1 of the FD of 16 Dec. 2022 on the Approval and Implementation of the Exchange of Notes between Switzerland and the EU on the Adoption of Regulations (EU) 2021/1150 and 2021/1152 as regards the establishment of the conditions for accessing other EU information systems for the purposes of the European Travel Information and Authorisation System (ETIAS), in force since 15 June 2025 (AS 2025 349; BBl 2022 1449).
-[^457]: See footnote to Art. 5 para. 1 let. abis.
-[^458]: Inserted by Annex No 1 of the FD of 16 Dec. 2022 on the Approval and Implementation of the Exchange of Notes between Switzerland and the EU on the Adoption of Regulations (EU) 2021/1150 and 2021/1152 as regards the establishment of the conditions for accessing other EU information systems for the purposes of the European Travel Information and Authorisation System (ETIAS), in force since 15 June 2025 (AS 2025 349; BBl 2022 1449).
-[^459]: Inserted by Annex No 1 of the FD of 16 Dec. 2022 on the Approval and Implementation of the Exchange of Notes between Switzerland and the EU on the Adoption of Regulations (EU) 2021/1150 and 2021/1152 as regards the establishment of the conditions for accessing other EU information systems for the purposes of the European Travel Information and Authorisation System (ETIAS), in force since 15 June 2025 (AS 2025 349; BBl 2022 1449).
-[^460]: See Art. 126 para. 6 below.
-[^461]: Inserted by Annex 1 No 1 des BB of 19 March 2021 on the Approval and Implementation of the Exchange of Notes between Switzerland and the EU on the Adoption of Regulations (EU) 2019/817 and (EU) 2019/818 on Establishing a Framework for Interoperability between EU Information Systems, in force since 15 June 2025 (AS 2025 347; BBl 2020 7983).
-[^462]: Inserted by Art. 2 No 1 of the FD of 11 Dec. 2009 on the Approval and Implementation of the Exchange of Notes between Switzerland and the EU on the Adoption of the Regulation and Decision concerning the Visa Information System (VIS), in force since 11 Oct. 2011 (AS 2010 2063, 2011 4449; BBl 2009 4245).
-[^463]: Amended by Annex 1 No 1 of the FD of 19 March 2021 on the Approval and Implementation of the Exchange of Notes between Switzerland and the EU on the Adoption of Regulations (EU) 2019/817 and (EU) 2019/818 on Establishing a Framework for Interoperability between EU Information Systems, in force since 15 June 2025 (AS 2025 347; BBl 2020 7983).
-[^464]: Regulation (EC) No 767/2008 of the European Parliament and of the Council of 9 July 2008 concerning the Visa Information System (VIS) and the exchange of data between Member States on short-stay visas (VIS Regulation), OJ. L 218 of 13.8.2008, p. 60; last amended by Regulation (EU) EU) 2021/1152, OJ. L 249 of 14.7.2021, p. 15.
-[^465]: Amended by Annex No 1 of the FD of 16 Dec. 2022 on the Approval and Implementation of the Exchange of Notes between Switzerland and the EU on the Adoption of Regulations (EU) 2021/1150 and 2021/1152 as regards the establishment of the conditions for accessing other EU information systems for the purposes of the European Travel Information and Authorisation System (ETIAS), in force since 15 June 2025 (AS 2025 349; BBl 2022 1449).
-[^466]: Inserted by Annex 1 No 1 of the FD of 19 March 2021 on the Approval and Implementation of the Exchange of Notes between Switzerland and the EU on the Adoption of Regulations (EU) 2019/817 and (EU) 2019/818 on Establishing a Framework for Interoperability between EU Information Systems, in force since 15 June 2025 (AS 2025 347; BBl 2020 7983).
-[^467]: Amended by No I of the FA of 26 Sept. 2014, in force since 1 March 2015 (AS 2015 533; BBl 2014 3373).
-[^468]: Amended by Annex No I 1 of the FD of 26 Sept. 2014 (Adoption of R[EU] No 604/2013 establishing the criteria and mechanisms for determining the Member State responsible for examining an application for international protection), in force since 1 July 2015 (AS 2015 1841; BBl 2014 2675).
-[^469]: See footnote to Art. 64a para. 1.
-[^470]: Amended by No I of the FA of 14 Dec. 2018 (Procedural Arrangements and Information Systems), in force since 1 April 2020 (AS 2019 1413, 2020 881; BBl 2018 1685).
-[^471]: Inserted by Annex No 1 of the FD of 16 Dec. 2022 on the Approval and Implementation of the Exchange of Notes between Switzerland and the EU on the Adoption of Regulations (EU) 2021/1150 and 2021/1152 as regards the establishment of the conditions for accessing other EU information systems for the purposes of the European Travel Information and Authorisation System (ETIAS), in force since 15 June 2025 (AS 2025 349; BBl 2022 1449).
-[^472]: Amended by No I of the FA of 16 Dec. 2022 (Access to the CIR and to Data from three EU Information Systems), in force since 15 June 2025 (AS 2025 350; BBl 2022 1421).
-[^473]: Inserted by No I of the FA of 16 Dec. 2022 (Access to the CIR and to Data from three EU Information Systems), in force since 15 June 2025 (AS 2025 350; BBl 2022 1421).
-[^474]: Repealed by No III of the FA of 25 Sept. 2020 (Application of the Schengen Data Protection Act to the Federal Intelligence Service), with effect from 1 Sept. 2023 (AS 2023 147; BBl 2020 2885).
-[^475]: Inserted by No I of the FA of 25 Sept. 2020 (Application of the Schengen Data Protection Act to the Federal Intelligence Service), in force since 1 April 2023 (AS 2023 147; BBl 2020 2885).
-[^476]: Inserted by Art. 2 No 1 of the FD of 11 Dec. 2009 on the Approval and Implementation of the Exchange of Notes between Switzerland and the EU on the Adoption of the Regulation and Decision concerning the Visa Information System (VIS), in force since 20 Jan. 2014 (AS 2010 2063, 2014 1; BBl 2009 4245).
-[^477]: Amended by Annex 1 No 1 of the FD of 19 March 2021 on the Approval and Implementation of the Exchange of Notes between Switzerland and the EU on the Adoption of Regulations (EU) 2019/817 and (EU) 2019/818 on Establishing a Framework for Interoperability between EU Information Systems, in force since 15 June 2025 (AS 2025 347; BBl 2020 7983).
-[^478]: Amended by Annex 1 No 1 of the FD of 19 March 2021 on the Approval and Implementation of the Exchange of Notes between Switzerland and the EU on the Adoption of Regulations (EU) 2019/817 and (EU) 2019/818 on Establishing a Framework for Interoperability between EU Information Systems, in force since 15 June 2025 (AS 2025 347; BBl 2020 7983).
-[^479]: Inserted by No I of the FA of 20 June 2014 (Violations of the Duty of Care and to Report by Air Carriers, Information Systems), in force since 1 Oct. 2015 (AS 2015 3023; BBl 2013 2561).
-[^480]: Inserted by No I of the FA of 20 June 2014 (Violations of the Duty of Care and to Report by Air Carriers, Information Systems) (AS 2015 3023; BBl 2013 2561). Amended by Annex 1 No 1 of the FD of 18 Dec. 2020 on the Approval and Implementation of the Exchange of Notes between Switzerland and the EU relating to the Adoption of the Legislation on the Establishment, Operation and Use of the Schengen Information System (SIS), in force since 22 Nov. 2022 (AS 2021 365; 2022 636; BBl 2020 3465).
-[^481]: See footnote to Art. 68a para. 2.
-[^482]: See footnote to Art. 68e para. 2.
-[^483]: Inserted by No I of the FA of 20 June 2014 (Violations of the Duty of Care and to Report by Air Carriers, Information Systems) (AS 2015 3023; BBl 2013 2561). Amended by Annex 1 No 1 of the FD of 19 March 2021 on the Approval and Implementation of the Exchange of Notes between Switzerland and the EU on the Adoption of Regulations (EU) 2019/817 and (EU) 2019/818 on Establishing a Framework for Interoperability between EU Information Systems, in force since 15 June 2025 (AS 2025 347; BBl 2020 7983).
-[^484]: Amended by Annex 1 No 1 of the FD of 19 March 2021 on the Approval and Implementation of the Exchange of Notes between Switzerland and the EU on the Adoption of Regulations (EU) 2019/817 and (EU) 2019/818 on Establishing a Framework for Interoperability between EU Information Systems, in force since 15 June 2025 (AS 2025 347; BBl 2020 7983).
-[^485]: Regulation (EC) No 767/2008 of the European Parliament and the Council of 9 July 2008 concerning the Visa Information System (VIS) and the exchange of data between Member States on short-stay visas (VIS Regulation), OJ. L 218 of 13.8.2008, p. 60.
-[^486]: Inserted by Annex 1 No 1 of the FD of 19 March 2021 on the Approval and Implementation of the Exchange of Notes between Switzerland and the EU on the Adoption of Regulations (EU) 2019/817 and (EU) 2019/818 on Establishing a Framework for Interoperability between EU Information Systems, in force since 15 June 2025 (AS 2025 347; BBl 2020 7983).
-[^487]: Inserted by Art. 2 No 1 of the FD of 11 Dec. 2009 on the Approval and Implementation of the Exchanges of Notes between Switzerland the EU on the Adoption of the Regulation and Decision concerning the Visa Information System (VIS), in force since 20 Jan. 2014 (AS 2010 2063, 2011 4449, 2014 1; BBl 2009 4245).
-[^488]: Amended by Annex 1 No 1 of the FD of 19 March 2021 on the Approval and Implementation of the Exchange of Notes between Switzerland and the EU on the Adoption of Regulations (EU) 2019/817 and (EU) 2019/818 on Establishing a Framework for Interoperability between EU Information Systems, in force since 15 June 2025 (AS 2025 347; BBl 2020 7983).
-[^489]: Amended by Annex 1 No 1 of the FD of 19 March 2021 on the Approval and Implementation of the Exchange of Notes between Switzerland and the EU on the Adoption of Regulations (EU) 2019/817 and (EU) 2019/818 on Establishing a Framework for Interoperability between EU Information Systems, in force since 15 June 2025 (AS 2025 347; BBl 2020 7983).
-[^490]: Amended by No I of the FA of 14 Dec. 2018 (Procedural Arrangements and Information Systems), in force since 1 April 2020 (AS 2019 1413, 2020 881; BBl 2018 1685).
-[^491]: SR 361
-[^492]: SR 120
-[^493]: SR 210
-[^494]: SR 211.231
-[^495]: Inserted by Annex No 1 of the FD of 16 Dec. 2022 on the Approval and Implementation of the Exchange of Notes between Switzerland and the EU on the Adoption of Regulations (EU) 2021/1150 and 2021/1152 as regards the establishment of the conditions for accessing other EU information systems for the purposes of the European Travel Information and Authorisation System (ETIAS), in force since 15 June 2025 (AS 2025 349; BBl 2022 1449).
-[^496]: Inserted by Art. 2 No 1 of the FD of 11 Dec. 2009 on the Approval and Implementation of the Exchange of Notes between Switzerland and the EU on the Adoption of the Regulation and Decision concerning the Visa Information System (VIS) (AS 2010 2063; BBl 2009 4245). Amended by No I of the FA of 16 Dec. 2016 (Controlling Immigration and Improving Implementation of the Free Movement Agreements), in force since 1 July 2018 (AS 2018 733; BBl 2016 3007).
-[^497]: Regulation (EC) No 767/2008 of the European Parliament and of the Council of 9 July 2008 concerning the Visa Information System (VIS) and the exchange of data between Member States on short-stay visas (VIS Regulation), OJ. L 218 of 13.8.2008, p. 60.
-[^498]: Amended by Annex 1 No 1 of the FD of 19 March 2021 on the Approval and Implementation of the Exchange of Notes between Switzerland and the EU on the Adoption of Regulations (EU) 2019/817 and (EU) 2019/818 on Establishing a Framework for Interoperability between EU Information Systems, in force since 15 June 2025 (AS 2025 347; BBl 2020 7983).
-[^499]: Inserted by Art. 2 No 1 of the FD of 11 Dec. 2009 on the Approval and Implementation of the Exchange of Notes between Switzerland and the EU on the Adoption of the Regulation and Decision concerning the Visa Information System (VIS), in force since 11 Oct. 2011 (AS 2010 2063, 2014 1; BBl 2009 4245).
-[^500]: Inserted by Annex 1 No 1 of the FD of 19 March 2021 on the Approval and Implementation of the Exchange of Notes between Switzerland and the EU on the Adoption of Regulations (EU) 2019/817 and (EU) 2019/818 on Establishing a Framework for Interoperability between EU Information Systems, in force since 15 June 2025 (AS 2025 347; BBl 2020 7983).
-[^501]: SR 311.0
-[^502]: SR 321.0
-[^503]: Inserted by Annex No 1 of the FD of 1 Oct. 2021 relating to the adoption of Regulation (EU) 2019/1896 on the European Border and Coast Guard, in force since 1 Sept. 2022 (AS 2022 462; BBl 2020 7105).
-[^504]: See footnote to Art. 7 para. 1bis.
-[^505]: SR 142.51
-[^506]: SR 142.31
-[^507]: Inserted by Annex 1 No 1 of the FD of 19 March 2021 on the Approval and Implementation of the Exchange of Notes between Switzerland and the EU on the Adoption of Regulations (EU) 2019/817 and (EU) 2019/818 on Establishing a Framework for Interoperability between EU Information Systems, in force since 15 June 2025 (AS 2025 347; BBl 2020 7983).
-[^508]: Originally Art. 111i. Amended by Annex No 2 of the FD of 26 Sept. 2014 (Adoption of R [EU] No 603/2013 on the Establishment of Eurodac and the amendment to R [EU] No 1077/2011 on the Establishment of the IT Agency), in force since 20 July 2015 (AS 2015 2323; BBl 2014 2675).
-[^509]: Inserted by Annex 1 No 1 of the FD of 19 March 2021 on the Approval and Implementation of the Exchange of Notes between Switzerland and the EU on the Adoption of Regulations (EU) 2019/817 and (EU) 2019/818 on Establishing a Framework for Interoperability between EU Information Systems, in force since 15 June 2025 (AS 2025 347; BBl 2020 7983).
-[^510]: SR 142.31
-[^511]: Inserted by Annex 1 No 1 of the FD of 19 March 2021 on the Approval and Implementation of the Exchange of Notes between Switzerland and the EU on the Adoption of Regulations (EU) 2019/817 and (EU) 2019/818 on Establishing a Framework for Interoperability between EU Information Systems, in force since 15 June 2025 (AS 2025 347; BBl 2020 7983).
-[^512]: These agreements are listed in Annex 1 No 2.
-[^513]: Inserted by Annex 1 No 1 of the FD of 19 March 2021 on the Approval and Implementation of the Exchange of Notes between Switzerland and the EU on the Adoption of Regulations (EU) 2019/817 and (EU) 2019/818 on Establishing a Framework for Interoperability between EU Information Systems, in force since 15 June 2025 (AS 2025 347; BBl 2020 7983).
-[^514]: Inserted by Annex 1 No 1 of the FD of 19 March 2021 on the Approval and Implementation of the Exchange of Notes between Switzerland and the EU on the Adoption of Regulations (EU) 2019/817 and (EU) 2019/818 on Establishing a Framework for Interoperability between EU Information Systems, in force since 15 June 2025 (AS 2025 347; BBl 2020 7983).
-[^515]: Inserted by Annex 1 No 1 of the FD of 19 March 2021 on the Approval and Implementation of the Exchange of Notes between Switzerland and the EU on the Adoption of Regulations (EU) 2019/817 and (EU) 2019/818 on Establishing a Framework for Interoperability between EU Information Systems, in force since 15 June 2025 (AS 2025 347; BBl 2020 7983).
-[^516]: Amended by Annex 1 No 1 of the FD of 19 March 2021 on the Approval and Implementation of the Exchange of Notes between Switzerland and the EU on the Adoption of Regulations (EU) 2019/817 and (EU) 2019/818 on Establishing a Framework for Interoperability between EU Information Systems, in force since 15 June 2025 (AS 2025 347; BBl 2020 7983).
-[^517]: Regulation (EU) 2019/817 of the European Parliament and of the Council of 20 May 2019 n establishing a framework for interoperability between EU information systems in the field of borders and visa and amending Regulations (EC) No 767/2008, (EU) 2016/399, (EU) 2017/2226, (EU) 2018/1240, (EU) 2018/1726 and (EU) 2018/1861 of the European Parliament and of the Council, Council Decision 2004/512/EC and Council Decision 2008/633/JHA, OJ. L 135 of 22.5.2019, p. 27; last amended by Regulation (EU) 2021/1152, OJ. L 249 of 14.7.2021, p. 15.
-[^518]: Regulation (EU) 2019/818 of the European Parliament and of the Council of 20 May 2019 n establishing a framework for interoperability between EU information systems in the field of police and judicial cooperation, asylum and migration and amending Regulations (EU) 2018/1726, (EU) 2018/1862 and (EU) 2019/816, OJ. L 135 of 22.5.2019, p. 85; last amended by Regulation (EU) 2021/1150, OJ. L 249 of 14.7.2021, p. 1.
-[^519]: Amended by Annex No 1 of the FD of 16 Dec. 2022 on the Approval and Implementation of the Exchange of Notes between Switzerland and the EU on the Adoption of Regulations (EU) 2021/1150 and 2021/1152 as regards the establishment of the conditions for accessing other EU information systems for the purposes of the European Travel Information and Authorisation System (ETIAS), in force since 15 June 2025 (AS 2025 349; BBl 2022 1449).
-[^520]: Inserted by No I of the FA of 16 Dec. 2022 (Quality Control Measures for Biometric Identity Checks), in force since 15 June 2025 (AS 2025 341; BBl 2022 1449).
-[^521]: Inserted by Annex 1 No 1 of the FD of 19 March 2021 on the Approval and Implementation of the Exchange of Notes between Switzerland and the EU on the Adoption of Regulations (EU) 2019/817 and (EU) 2019/818 on Establishing a Framework for Interoperability between EU Information Systems, in force since 15 June 2025 (AS 2025 347; BBl 2020 7983).
-[^522]: See footnote to Art. 110 para. 1.
-[^523]: See footnote to Art. 110 para. 1.
-[^524]: See footnote to Art. 110 para. 1.
-[^525]: See footnote to Art. 110 para. 1.
-[^526]: See footnote to Art. 103b para. 1.
-[^527]: See footnote to Art. 5 para. 1 let. abis.
-[^528]: SR 361
-[^529]: See footnote to Art. 110 para. 1.
-[^530]: See footnote to Art. 110 para. 1.
-[^531]: Inserted by No I of the FA of 16 Dec. 2022 (Access to the CIR and to Data from three EU Information Systems), in force since 15 June 2025 (AS 2025 350; BBl 2022 1421).
-[^532]: Inserted by Annex 1 No 1 of the FD of 19 March 2021 on the Approval and Implementation of the Exchange of Notes between Switzerland and the EU on the Adoption of Regulations (EU) 2019/817 and (EU) 2019/818 on Establishing a Framework for Interoperability between EU Information Systems, in force since 15 June 2025 (AS 2025 347; BBl 2020 7983).
-[^533]: See footnote to Art. 110 para. 1.
-[^534]: See footnote to Art. 110 para. 1.
-[^535]: Inserted by Annex 1 No 1 of the FD of 19 March 2021 on the Approval and Implementation of the Exchange of Notes between Switzerland and the EU on the Adoption of Regulations (EU) 2019/817 and (EU) 2019/818 on Establishing a Framework for Interoperability between EU Information Systems, in force since 15 June 2025 (AS 2025 347; BBl 2020 7983).
-[^536]: See footnote to Art. 110 para. 1.
-[^537]: See footnote to Art. 110 para. 1.
-[^538]: See footnote to Art. 110 para. 1.
-[^539]: See footnote to Art. 110 para. 1.
-[^540]: Inserted by Annex 1 No 1 of the FD of 19 March 2021 on the Approval and Implementation of the Exchange of Notes between Switzerland and the EU on the Adoption of Regulations (EU) 2019/817 and (EU) 2019/818 on Establishing a Framework for Interoperability between EU Information Systems, in force since 15 June 2025 (AS 2025 347; BBl 2020 7983).
+[^437]: Inserted by Annex 1 No 1 of the FD of 26 Sept. 2025 on the Approval and Implementation of the Exchange of Notes between Switzerland and the EU on the Adoption of Regulation (EU) 2024/1356 introducing the screening of third-country nationals at the external borders and amending Regulations (EC) No 767/2008, (EU) 2017/2226, (EU) 2018/1240 and (EU) 2019/817, in force since 12 June 2026 (AS 2026 230; BBl 2025 1478).
+[^438]: SR 142.31
+[^439]: Amended by No I of the FA of 25 Sept. 2020 (Application of the Schengen Data Protection Act to the Federal Intelligence Service), in force since 1 April 2023 (AS 2023 147; BBl 2020 2885).
+[^440]: Inserted by No I of the FA of 16 Dec. 2022 (Access to the CIR and to Data from three EU Information Systems) (AS 2025 350; BBl 2022 1421). Amended by Annex No 1 of the FD of 26 Sept. 2025 on the Approval and Implementation of the Exchange of Notes between Switzerland and the EU on the Adoption of Regulation (EU) 2024/1717 on the Amendment of Regulation (EU) 2016/399 on a Union Code on the rules governing the movement of persons across borders, in force since 12 June 2026 (AS 2026 198; BBl 2025 1146).
+[^441]: Repealed by No III of the FA of 25 Sept. 2020 (Application of the Schengen Data Protection Act to the Federal Intelligence Service), with effect from 1 Sept. 2023 (AS 2023 147; BBl 2020 2885).
+[^442]: Inserted by No I of the FA of 25 Sept. 2020 (Application of the Schengen Data Protection Act to the Federal Intelligence Service), in force since 1 April 2023 (AS 2023 147; BBl 2020 2885).
+[^443]: Inserted by the Annex to the FD of 21 June 2019 (Adoption of the Legislation for Establishing and Using an Entry and Exit System [EES], Regulations [EU] 2017/2226 and 2017/2225), in force since 1 May 2022 (AS 2021 732; BBl 2019 175).
+[^444]: See footnote to Art. 103b para. 1.
+[^445]: Inserted by Annex 1 No 1 of the FD of 19 March 2021 on the Approval and Implementation of the Exchange of Notes between Switzerland and the EU on the Adoption of Regulations (EU) 2019/817 and (EU) 2019/818 on Establishing a Framework for Interoperability between EU Information Systems, in force since 15 June 2025 (AS 2025 347; BBl 2020 7983).
+[^446]: Inserted by the Annex to the FD of 21 June 2019 (Adoption of the Legislation for Establishing and Using an Entry and Exit System [EES], Regulations [EU] 2017/2226 and 2017/2225), in force since 1 May 2022 (AS 2021 732; BBl 2019 175).
+[^447]: See footnote to Art. 103b para. 1.
+[^448]: Inserted by the Annex to the FD of 21 June 2019 (Adoption of the Legislation for Establishing and Using an Entry and Exit System [EES], Regulations [EU] 2017/2226 and 2017/2225), in force since 1 May 2022 (AS 2021 732; BBl 2019 175).
+[^449]: Inserted by the Annex to the FD of 21 June 2019 (Adoption of the Legislation for Establishing and Using an Entry and Exit System [EES], Regulations [EU] 2017/2226 and 2017/2225) (AS 2021 732; BBl 2019 175). Amended by No I of the FA of 26 Sept. 2025 (Editorial Amendments Relating to the Schengen Borders Code), in force since 12 June 2026 (AS 2026 197; BBl 2025 1146).
+[^450]: Repealed by Annex 1 No 1 of the FD of 19 March 2021 on the Approval and Implementation of the Exchange of Notes between Switzerland and the EU on the Adoption of Regulations (EU) 2019/817 and (EU) 2019/818 on Establishing a Framework for Interoperability between EU Information Systems, with effect from 15 June 2025 (AS 2025 347; BBl 2020 7983).
+[^451]: Amended by Annex 1 No 1 of the FD of 19 March 2021 on the Approval and Implementation of the Exchange of Notes between Switzerland and the EU on the Adoption of Regulations (EU) 2019/817 and (EU) 2019/818 on Establishing a Framework for Interoperability between EU Information Systems, in force since 15 June 2025 (AS 2025 347; BBl 2020 7983).
+[^452]: Inserted by No I of the FA of 20 June 2014 (Violations of the Duty of Care and to Report by Air Carriers, Information Systems), in force since 1 Oct. 2015 (AS 2015 3023; BBl 2013 2561).
+[^453]: Amended by Annex 1 No 1 of the FD of 19 March 2021 on the Approval and Implementation of the Exchange of Notes between Switzerland and the EU on the Adoption of Regulations (EU) 2019/817 and (EU) 2019/818 on Establishing a Framework for Interoperability between EU Information Systems, in force since 15 June 2025 (AS 2025 347; BBl 2020 7983).
+[^454]: Amended by No I of the FA of 14 Dec. 2018 (Procedural Regulations and Information Systems), in force since 1 June 2019 (AS 2019 1413; BBl 2018 1685).
+[^455]: Inserted by No I of the FA of 14 Dec. 2018 (Procedural Regulations and Information Systems) (AS 2019 1413; BBl 2018 1685). Amended by Annex 1 No 1 of the FD of 19 March 2021 on the Approval and Implementation of the Exchange of Notes between Switzerland and the EU on the Adoption of Regulations (EU) 2019/817 and (EU) 2019/818 on Establishing a Framework for Interoperability between EU Information Systems, in force since 15 June 2025 (AS 2025 347; BBl 2020 7983).
+[^456]: Amended by Annex 1 No 1 of the FD of 19 March on the Approval and Implementation of the Exchange of Notes between Switzerland and the EU on the Adoption of Regulations (EU) 2019/817 and (EU) 2019/818 on Establishing a Framework for Interoperability between EU Information Systems, in force since 15 June 2025 (AS 2025 347; BBl 2020 7983).
+[^457]: Amended by No I of the FA of 26 Sept. 2025 (Editorial Amendments Relating to the Schengen Borders Code), in force since 12 June 2026 (AS 2026 197; BBl 2025 1146).
+[^458]: Inserted by No I of the FA of 14 Dec. 2018 (Procedural Regulations and Information Systems) (AS 2019 1413; BBl 2018 1685). Amended by Annex 1 No 1 of the FD of 19 March 2021 on the Approval and Implementation of the Exchange of Notes between Switzerland and the EU on the Adoption of Regulations (EU) 2019/817 and (EU) 2019/818 on Establishing a Framework for Interoperability between EU Information Systems, in force since 15 June 2025 (AS 2025 347; BBl 2020 7983).
+[^459]: Amended by Annex 1 No 1 of the FD of 19 March 2021 on the Approval and Implementation of the Exchange of Notes between Switzerland and the EU on the Adoption of Regulations (EU) 2019/817 and (EU) 2019/818 on Establishing a Framework for Interoperability between EU Information Systems, in force since 15 June 2025 (AS 2025 347; BBl 2020 7983).
+[^460]: Amended by Annex 1 No 1 of the FD of 19 March 2021 on the Approval and Implementation of the Exchange of Notes between Switzerland and the EU on the Adoption of Regulations (EU) 2019/817 and (EU) 2019/818 on Establishing a Framework for Interoperability between EU Information Systems, in force since 15 June 2025 (AS 2025 347; BBl 2020 7983).
+[^461]: Inserted by No I of the FA of 14 Dec. 2018 (Procedural Regulations and Information Systems), in force since 1 June 2019 (AS 2019 1413; BBl 2018 1685).
+[^462]: Amended by Annex 1 No 1 of the FD of 19 March 2021 on the Approval and Implementation of the Exchange of Notes between Switzerland and the EU on the Adoption of Regulations (EU) 2019/817 and (EU) 2019/818 on Establishing a Framework for Interoperability between EU Information Systems, in force since 15 June 2025 (AS 2025 347; BBl 2020 7983).
+[^463]: Originally Art. 104b. Inserted by No I of the FA of 20 June 2014 (Violations of the Duty of Care and to Report by Air Carriers, Information Systems), in force since 1 Oct. 2015 (AS 2015 3023; BBl 2013 2561).
+[^464]: Amended by No I of the FA of 26 Sept. 2025 (Editorial Amendments Relating to the Schengen Borders Code), in force since 12 June 2026 (AS 2026 197; BBl 2025 1146).
+[^465]: Amended by No I of the FA of 26 Sept. 2025 (Editorial Amendments Relating to the Schengen Borders Code), in force since 12 June 2026 (AS 2026 197; BBl 2025 1146).
+[^466]: Repealed by Annex 1 No 1 of the FD of 19 March 2021 on the Approval and Implementation of the Exchange of Notes between Switzerland and the EU on the Adoption of Regulations (EU) 2019/817 and (EU) 2019/818 on Establishing a Framework for Interoperability between EU Information Systems, with effect from 15 June 2025 (AS 2025 347; BBl 2020 7983).
+[^467]: See Art. 126 para. 6 below.
+[^468]: Inserted by Annex No 1 of the FD of 16 Dec. 2022 on the Approval and Implementation of the Exchange of Notes between Switzerland and the EU on the Adoption of Regulations (EU) 2021/1150 and 2021/1152 as regards the establishment of the conditions for accessing other EU information systems for the purposes of the European Travel Information and Authorisation System (ETIAS), in force since 15 June 2025 (AS 2025 349; BBl 2022 1449).
+[^469]: Inserted by Annex No 1 of the FD of 25 Sept. 2020 on the Approval and Implementation of the Exchange of Notes between Switzerland and the EU on the Adoption of Regulation (EU) 2018/1240 establishing a European Travel Information and Authorisation System (ETIAS) (AS 2025 346; BBl 2020 2885).
+[^470]: See footnote to Art. 5 para. 1 let. abis.
+[^471]: Amended by Annex No 1 of the FD of 16 Dec. 2022 on the Approval and Implementation of the Exchange of Notes between Switzerland and the EU on the Adoption of Regulations (EU) 2021/1150 and 2021/1152 as regards the establishment of the conditions for accessing other EU information systems for the purposes of the European Travel Information and Authorisation System (ETIAS), in force since 15 June 2025 (AS 2025 349; BBl 2022 1449).
+[^472]: Inserted by Annex No 1 of the FD of 16 Dec. 2022 on the Approval and Implementation of the Exchange of Notes between Switzerland and the EU on the Adoption of Regulations (EU) 2021/1150 and 2021/1152 as regards the establishment of the conditions for accessing other EU information systems for the purposes of the European Travel Information and Authorisation System (ETIAS), in force since 15 June 2025 (AS 2025 349; BBl 2022 1449).
+[^473]: Inserted by Annex No 1 of the FD of 25 Sept. 2020 on the Approval and Implementation of the Exchange of Notes between Switzerland and the EU on the Adoption of Regulation (EU) 2018/1240 establishing a European Travel Information and Authorisation System (ETIAS), in force since 15 June 2025 (AS 2025 346; BBl 2020 2885).
+[^474]: See footnote to Art. 5 para. 1 let. abis.
+[^475]: Inserted by Annex No 1 of the FD of 25 Sept. 2020 on the Approval and Implementation of the Exchange of Notes between Switzerland and the EU on the Adoption of Regulation (EU) 2018/1240 establishing a European Travel Information and Authorisation System (ETIAS), in force since 15 June 2025 (AS 2025 346; BBl 2020 2885).
+[^476]: See footnote to Art. 5 para. 1 let. abis.
+[^477]: Inserted by Annex 1 No 1 of the FD of 26 Sept. 2025 on the Approval and Implementation of the Exchange of Notes between Switzerland and the EU on the Adoption of Regulation (EU) 2024/1356 introducing the screening of third-country nationals at the external borders and amending Regulations (EC) No 767/2008, (EU) 2017/2226, (EU) 2018/1240 and (EU) 2019/817, in force since 12 June 2026 (AS 2026 230; BBl 2025 1478).
+[^478]: Inserted by Annex No 1 of the FD of 25 Sept. 2020 on the Approval and Implementation of the Exchange of Notes between Switzerland and the EU on the Adoption of Regulation (EU) 2018/1240 establishing a European Travel Information and Authorisation System (ETIAS), in force since 15 June 2025 (AS 2025 346; BBl 2020 2885).
+[^479]: SR 172.021
+[^480]: See footnote to Art. 5 para. 1 let. abis.
+[^481]: Inserted by Annex No 1 of the FD of 16 Dec. 2022 on the Approval and Implementation of the Exchange of Notes between Switzerland and the EU on the Adoption of Regulations (EU) 2021/1150 and 2021/1152 as regards the establishment of the conditions for accessing other EU information systems for the purposes of the European Travel Information and Authorisation System (ETIAS), in force since 15 June 2025 (AS 2025 349; BBl 2022 1449).
+[^482]: Inserted by Annex No 1 of the FD of 16 Dec. 2022 on the Approval and Implementation of the Exchange of Notes between Switzerland and the EU on the Adoption of Regulations (EU) 2021/1150 and 2021/1152 as regards the establishment of the conditions for accessing other EU information systems for the purposes of the European Travel Information and Authorisation System (ETIAS), in force since 15 June 2025 (AS 2025 349; BBl 2022 1449).
+[^483]: SR 172.021
+[^484]: SR 173.32
+[^485]: Inserted by Annex No 1 of the FD of 16 Dec. 2022 on the Approval and Implementation of the Exchange of Notes between Switzerland and the EU on the Adoption of Regulations (EU) 2021/1150 and 2021/1152 as regards the establishment of the conditions for accessing other EU information systems for the purposes of the European Travel Information and Authorisation System (ETIAS), in force since 15 June 2025 (AS 2025 349; BBl 2022 1449).
+[^486]: SR 172.021
+[^487]: Inserted by Annex No 1 of the FD of 16 Dec. 2022 on the Approval and Implementation of the Exchange of Notes between Switzerland and the EU on the Adoption of Regulations (EU) 2021/1150 and 2021/1152 as regards the establishment of the conditions for accessing other EU information systems for the purposes of the European Travel Information and Authorisation System (ETIAS), in force since 15 June 2025 (AS 2025 349; BBl 2022 1449).
+[^488]: Inserted by Annex No 1 of the FD of 16 Dec. 2022 on the Approval and Implementation of the Exchange of Notes between Switzerland and the EU on the Adoption of Regulations (EU) 2021/1150 and 2021/1152 as regards the establishment of the conditions for accessing other EU information systems for the purposes of the European Travel Information and Authorisation System (ETIAS), in force since 15 June 2025 (AS 2025 349; BBl 2022 1449).
+[^489]: SR 172.021
+[^490]: SR 943.03
+[^491]: Inserted by Annex No 1 of the FD of 25 Sept. 2020 on the Approval and Implementation of the Exchange of Notes between Switzerland and the EU on the Adoption of Regulation (EU) 2018/1240 establishing a European Travel Information and Authorisation System (ETIAS), in force since 15 June 2025 (AS 2025 346; BBl 2020 2885).
+[^492]: Inserted by Annex 1 No 1 of the FD of 26 Sept. 2025 on the Approval and Implementation of the Exchange of Notes between Switzerland and the EU on the Adoption of Regulation (EU) 2024/1356 introducing the screening of third-country nationals at the external borders and amending Regulations (EC) No 767/2008, (EU) 2017/2226, (EU) 2018/1240 and (EU) 2019/817, in force since 12 June 2026 (AS 2026 230; BBl 2025 1478).
+[^493]: SR 142.31
+[^494]: Inserted by No I of the FA of 16 Dec. 2022 (Access to the CIR and to Data from three EU Information Systems), in force since 15 June 2025 (AS 2025 350; BBl 2022 1421).
+[^495]: Repealed by Art. 4 des BB of 25 Sept. 2020 on the Approval and Implementation of the Exchange of Notes between Switzerland and the EU on the Adoption of Regulation (EU) 2018/1240 establishing a European Travel Information and Authorisation System (ETIAS), with effect from 15 June 2025 (AS 2025 346; BBl 2020 2885).
+[^496]: See footnote to Art. 5 para. 1 let. abis.
+[^497]: Inserted by Annex No 1 of the FD of 25 Sept. 2020 on the Approval and Implementation of the Exchange of Notes between Switzerland and the EU on the Adoption of Regulation (EU) 2018/1240 establishing a European Travel Information and Authorisation System (ETIAS), in force since 15 June 2025 (AS 2025 346; BBl 2020 2885).
+[^498]: Amended by Annex No 1 of the FD of 16 Dec. 2022 on the Approval and Implementation of the Exchange of Notes between Switzerland and the EU on the Adoption of Regulations (EU) 2021/1150 and 2021/1152 as regards the establishment of the conditions for accessing other EU information systems for the purposes of the European Travel Information and Authorisation System (ETIAS), in force since 15 June 2025 (AS 2025 349; BBl 2022 1449).
+[^499]: See footnote to Art. 5 para. 1 let. abis.
+[^500]: Inserted by Annex No 1 of the FD of 16 Dec. 2022 on the Approval and Implementation of the Exchange of Notes between Switzerland and the EU on the Adoption of Regulations (EU) 2021/1150 and 2021/1152 as regards the establishment of the conditions for accessing other EU information systems for the purposes of the European Travel Information and Authorisation System (ETIAS), in force since 15 June 2025 (AS 2025 349; BBl 2022 1449).
+[^501]: Inserted by Annex No 1 of the FD of 16 Dec. 2022 on the Approval and Implementation of the Exchange of Notes between Switzerland and the EU on the Adoption of Regulations (EU) 2021/1150 and 2021/1152 as regards the establishment of the conditions for accessing other EU information systems for the purposes of the European Travel Information and Authorisation System (ETIAS), in force since 15 June 2025 (AS 2025 349; BBl 2022 1449).
+[^502]: SR 172.021
+[^503]: Inserted by Annex No 1 of the FD of 25 Sept. 2020 on the Approval and Implementation of the Exchange of Notes between Switzerland and the EU on the Adoption of Regulation (EU) 2018/1240 establishing a European Travel Information and Authorisation System (ETIAS), in force since 15 June 2025 (AS 2025 346; BBl 2020 2885).
+[^504]: See footnote to Art. 5 para. 1 let. abis.
+[^505]: Inserted by Annex No 1 of the FD of 16 Dec. 2022 on the Approval and Implementation of the Exchange of Notes between Switzerland and the EU on the Adoption of Regulations (EU) 2021/1150 and 2021/1152 as regards the establishment of the conditions for accessing other EU information systems for the purposes of the European Travel Information and Authorisation System (ETIAS), in force since 15 June 2025 (AS 2025 349; BBl 2022 1449).
+[^506]: Inserted by Annex No 1 of the FD of 16 Dec. 2022 on the Approval and Implementation of the Exchange of Notes between Switzerland and the EU on the Adoption of Regulations (EU) 2021/1150 and 2021/1152 as regards the establishment of the conditions for accessing other EU information systems for the purposes of the European Travel Information and Authorisation System (ETIAS), in force since 15 June 2025 (AS 2025 349; BBl 2022 1449).
+[^507]: Inserted by Annex No 1 of the FD of 16 Dec. 2022 on the Approval and Implementation of the Exchange of Notes between Switzerland and the EU on the Adoption of Regulations (EU) 2021/1150 and 2021/1152 as regards the establishment of the conditions for accessing other EU information systems for the purposes of the European Travel Information and Authorisation System (ETIAS), in force since 15 June 2025 (AS 2025 349; BBl 2022 1449).
+[^508]: See footnote to Art. 5 para. 1 let. abis.
+[^509]: Inserted by Annex No 1 of the FD of 16 Dec. 2022 on the Approval and Implementation of the Exchange of Notes between Switzerland and the EU on the Adoption of Regulations (EU) 2021/1150 and 2021/1152 as regards the establishment of the conditions for accessing other EU information systems for the purposes of the European Travel Information and Authorisation System (ETIAS), in force since 15 June 2025 (AS 2025 349; BBl 2022 1449).
+[^510]: Amended by No I of the FA of 26 Sept. 2025 (Access to the National Travel Information and Authorisation System), in force since 12 June 2026 (AS 2026 193; BBl 2025 1146).
+[^511]: Inserted by Annex No 1 of the FD of 16 Dec. 2022 on the Approval and Implementation of the Exchange of Notes between Switzerland and the EU on the Adoption of Regulations (EU) 2021/1150 and 2021/1152 as regards the establishment of the conditions for accessing other EU information systems for the purposes of the European Travel Information and Authorisation System (ETIAS), in force since 15 June 2025 (AS 2025 349; BBl 2022 1449).
+[^512]: See Art. 126 para. 6 below.
+[^513]: Inserted by Annex 1 No 1 des BB of 19 March 2021 on the Approval and Implementation of the Exchange of Notes between Switzerland and the EU on the Adoption of Regulations (EU) 2019/817 and (EU) 2019/818 on Establishing a Framework for Interoperability between EU Information Systems, in force since 15 June 2025 (AS 2025 347; BBl 2020 7983).
+[^514]: Inserted by Art. 2 No 1 of the FD of 11 Dec. 2009 on the Approval and Implementation of the Exchange of Notes between Switzerland and the EU on the Adoption of the Regulation and Decision concerning the Visa Information System (VIS), in force since 11 Oct. 2011 (AS 2010 2063, 2011 4449; BBl 2009 4245).
+[^515]: Amended by Annex 1 No 1 of the FD of 19 March 2021 on the Approval and Implementation of the Exchange of Notes between Switzerland and the EU on the Adoption of Regulations (EU) 2019/817 and (EU) 2019/818 on Establishing a Framework for Interoperability between EU Information Systems, in force since 15 June 2025 (AS 2025 347; BBl 2020 7983).
+[^516]: Regulation (EC) No 767/2008 of the European Parliament and of the Council of 9 July 2008 concerning the Visa Information System (VIS) and the exchange of data between Member States on short-stay visas (VIS Regulation), OJ L 218 of 13.8.2008, p. 60; last amended by Regulation (EU) 2024/1356, OJ L, 2024/1356, 22.5.2024.
+[^517]: Amended by Annex 1 No 1 and Annex 2 No 4 let. a of the FD of 26 Sept. 2025 on the Approval and Implementation of the Exchange of Notes between Switzerland and the EU on the Adoption of Regulation (EU) 2024/1356 introducing the screening of third-country nationals at the external borders and amending Regulations (EC) No 767/2008, (EU) 2017/2226, (EU) 2018/1240 and (EU) 2019/817, in force since 12 June 2026 (AS 2026 230; BBl 2025 1478).
+[^518]: Inserted by Annex 1 No 1 of the FD of 19 March 2021 on the Approval and Implementation of the Exchange of Notes between Switzerland and the EU on the Adoption of Regulations (EU) 2019/817 and (EU) 2019/818 on Establishing a Framework for Interoperability between EU Information Systems, in force since 15 June 2025 (AS 2025 347; BBl 2020 7983).
+[^519]: Amended by No I of the FA of 26 Sept. 2014, in force since 1 March 2015 (AS 2015 533; BBl 2014 3373).
+[^520]: Amended by Annex 1 No 1 of the FD of 26 Sept. 2025 on the Approval and Implementation of the Exchange of Notes between Switzerland and the EU on the Adoption of Regulation (EU) 2024/1351 on asylum and migration management and Regulation (EU) 2024/1359 addressing situations of crisis and force majeure in the field of migration and asylum, in force since 12 June 2026 (AS 2026 229; BBl 2025 1478).
+[^521]: See footnote to Art. 64a para. 1.
+[^522]: Amended by No I of the FA of 26 Sept. 2025 (Editorial Amendments Relating to the Schengen Borders Code), in force since 12 June 2026 (AS 2026 197; BBl 2025 1146).
+[^523]: Amended by No I of the FA of 14 Dec. 2018 (Procedural Arrangements and Information Systems), in force since 1 April 2020 (AS 2019 1413, 2020 881; BBl 2018 1685).
+[^524]: Inserted by Annex No 1 of the FD of 16 Dec. 2022 on the Approval and Implementation of the Exchange of Notes between Switzerland and the EU on the Adoption of Regulations (EU) 2021/1150 and 2021/1152 as regards the establishment of the conditions for accessing other EU information systems for the purposes of the European Travel Information and Authorisation System (ETIAS), in force since 15 June 2025 (AS 2025 349; BBl 2022 1449).
+[^525]: Inserted by Annex 1 No 1 of the FD of 26 Sept. 2025 on the Approval and Implementation of the Exchange of Notes between Switzerland and the EU on the Adoption of Regulation (EU) 2024/1356 introducing the screening of third-country nationals at the external borders and amending Regulations (EC) No 767/2008, (EU) 2017/2226, (EU) 2018/1240 and (EU) 2019/817, in force since 12 June 2026 (AS 2026 230; BBl 2025 1478).
+[^526]: SR 142.31
+[^527]: Amended by No I of the FA of 16 Dec. 2022 (Access to the CIR and to Data from three EU Information Systems), in force since 15 June 2025 (AS 2025 350; BBl 2022 1421).
+[^528]: Inserted by No I of the FA of 16 Dec. 2022 (Access to the CIR and to Data from three EU Information Systems), in force since 15 June 2025 (AS 2025 350; BBl 2022 1421).
+[^529]: Repealed by No III of the FA of 25 Sept. 2020 (Application of the Schengen Data Protection Act to the Federal Intelligence Service), with effect from 1 Sept. 2023 (AS 2023 147; BBl 2020 2885).
+[^530]: Inserted by No I of the FA of 25 Sept. 2020 (Application of the Schengen Data Protection Act to the Federal Intelligence Service), in force since 1 April 2023 (AS 2023 147; BBl 2020 2885).
+[^531]: Inserted by Art. 2 No 1 of the FD of 11 Dec. 2009 on the Approval and Implementation of the Exchange of Notes between Switzerland and the EU on the Adoption of the Regulation and Decision concerning the Visa Information System (VIS), in force since 20 Jan. 2014 (AS 2010 2063, 2014 1; BBl 2009 4245).
+[^532]: Amended by Annex 1 No 1 of the FD of 19 March 2021 on the Approval and Implementation of the Exchange of Notes between Switzerland and the EU on the Adoption of Regulations (EU) 2019/817 and (EU) 2019/818 on Establishing a Framework for Interoperability between EU Information Systems, in force since 15 June 2025 (AS 2025 347; BBl 2020 7983).
+[^533]: Amended by Annex 1 No 1 of the FD of 19 March 2021 on the Approval and Implementation of the Exchange of Notes between Switzerland and the EU on the Adoption of Regulations (EU) 2019/817 and (EU) 2019/818 on Establishing a Framework for Interoperability between EU Information Systems, in force since 15 June 2025 (AS 2025 347; BBl 2020 7983).
+[^534]: Inserted by No I of the FA of 20 June 2014 (Violations of the Duty of Care and to Report by Air Carriers, Information Systems), in force since 1 Oct. 2015 (AS 2015 3023; BBl 2013 2561).
+[^535]: Inserted by No I of the FA of 20 June 2014 (Violations of the Duty of Care and to Report by Air Carriers, Information Systems) (AS 2015 3023; BBl 2013 2561). Amended by Annex 1 No 1 of the FD of 18 Dec. 2020 on the Approval and Implementation of the Exchange of Notes between Switzerland and the EU relating to the Adoption of the Legislation on the Establishment, Operation and Use of the Schengen Information System (SIS), in force since 22 Nov. 2022 (AS 2021 365; 2022 636; BBl 2020 3465).
+[^536]: See footnote to Art. 68a para. 2.
+[^537]: See footnote to Art. 68e para. 2.
+[^538]: Inserted by No I of the FA of 20 June 2014 (Violations of the Duty of Care and to Report by Air Carriers, Information Systems) (AS 2015 3023; BBl 2013 2561). Amended by Annex 1 No 1 of the FD of 19 March 2021 on the Approval and Implementation of the Exchange of Notes between Switzerland and the EU on the Adoption of Regulations (EU) 2019/817 and (EU) 2019/818 on Establishing a Framework for Interoperability between EU Information Systems, in force since 15 June 2025 (AS 2025 347; BBl 2020 7983).
+[^539]: Amended by Annex 1 No 1 of the FD of 19 March 2021 on the Approval and Implementation of the Exchange of Notes between Switzerland and the EU on the Adoption of Regulations (EU) 2019/817 and (EU) 2019/818 on Establishing a Framework for Interoperability between EU Information Systems, in force since 15 June 2025 (AS 2025 347; BBl 2020 7983).
+[^540]: Regulation (EC) No 767/2008 of the European Parliament and the Council of 9 July 2008 concerning the Visa Information System (VIS) and the exchange of data between Member States on short-stay visas (VIS Regulation), OJ. L 218 of 13.8.2008, p. 60.
 [^541]: Inserted by Annex 1 No 1 of the FD of 19 March 2021 on the Approval and Implementation of the Exchange of Notes between Switzerland and the EU on the Adoption of Regulations (EU) 2019/817 and (EU) 2019/818 on Establishing a Framework for Interoperability between EU Information Systems, in force since 15 June 2025 (AS 2025 347; BBl 2020 7983).
-[^542]: See footnote to Art. 110 para. 1.
-[^543]: See footnote to Art. 110 para. 1.
-[^544]: Inserted by Annex 1 No 1 of the FD of 19 March 2021 on the Approval and Implementation of the Exchange of Notes between Switzerland and the EU on the Adoption of Regulations (EU) 2019/817 and (EU) 2019/818 on Establishing a Framework for Interoperability between EU Information Systems, in force since 15 June 2025 (AS 2025 347; BBl 2020 7983).
-[^545]: See footnote to Art. 110 para. 1.
-[^546]: See footnote to Art. 110 para. 1.
-[^547]: Repealed by No I of the FA of 14 Dec. 2018 (Procedural Regulations and Information Systems), with effect from 15 Oct. 2023 (AS 2019 1413; 2023 548; BBl 2018 1685).
-[^548]: Originally Chapter 14bis, then Chapter 14b. Inserted by Art. 127 below, in force since 12 Dec. 2008 (AS 2008 5405 Art. 2 let. a).
-[^549]: Amended by Annex No 1 of the FD of 1 Oct. 2021 relating to the adoption of Regulation (EU) 2019/1896 on the European Border and Coast Guard, in force since 1 Sept. 2022 (AS 2022 462; BBl 2020 7105).
-[^550]: See footnote to Art. 7 para. 1bis.
-[^551]: Inserted by Annex No 1 of the FD of 1 Oct. 2021 relating to the adoption of Regulation (EU) 2019/1896 on the European Border and Coast Guard, in force since 1 Sept. 2022 (AS 2022 462; BBl 2020 7105).
-[^552]: Term in accordance with Annex 1 No II 4 of the Data Protection Act of 25 Sept. 2020, in force since 1 Sept. 2023 (AS 2022 491; BBl 2017 6941).
+[^542]: Inserted by Art. 2 No 1 of the FD of 11 Dec. 2009 on the Approval and Implementation of the Exchanges of Notes between Switzerland the EU on the Adoption of the Regulation and Decision concerning the Visa Information System (VIS), in force since 20 Jan. 2014 (AS 2010 2063, 2011 4449, 2014 1; BBl 2009 4245).
+[^543]: Amended by Annex 1 No 1 of the FD of 19 March 2021 on the Approval and Implementation of the Exchange of Notes between Switzerland and the EU on the Adoption of Regulations (EU) 2019/817 and (EU) 2019/818 on Establishing a Framework for Interoperability between EU Information Systems, in force since 15 June 2025 (AS 2025 347; BBl 2020 7983).
+[^544]: Amended by Annex 1 No 1 of the FD of 19 March 2021 on the Approval and Implementation of the Exchange of Notes between Switzerland and the EU on the Adoption of Regulations (EU) 2019/817 and (EU) 2019/818 on Establishing a Framework for Interoperability between EU Information Systems, in force since 15 June 2025 (AS 2025 347; BBl 2020 7983).
+[^545]: Amended by No I of the FA of 14 Dec. 2018 (Procedural Arrangements and Information Systems), in force since 1 April 2020 (AS 2019 1413, 2020 881; BBl 2018 1685).
+[^546]: SR 361
+[^547]: SR 120
+[^548]: SR 210
+[^549]: SR 211.231
+[^550]: Inserted by Annex No 1 of the FD of 16 Dec. 2022 on the Approval and Implementation of the Exchange of Notes between Switzerland and the EU on the Adoption of Regulations (EU) 2021/1150 and 2021/1152 as regards the establishment of the conditions for accessing other EU information systems for the purposes of the European Travel Information and Authorisation System (ETIAS), in force since 15 June 2025 (AS 2025 349; BBl 2022 1449).
+[^551]: Inserted by Art. 2 No 1 of the FD of 11 Dec. 2009 on the Approval and Implementation of the Exchange of Notes between Switzerland and the EU on the Adoption of the Regulation and Decision concerning the Visa Information System (VIS) (AS 2010 2063; BBl 2009 4245). Amended by No I of the FA of 16 Dec. 2016 (Controlling Immigration and Improving Implementation of the Free Movement Agreements), in force since 1 July 2018 (AS 2018 733; BBl 2016 3007).
+[^552]: Regulation (EC) No 767/2008 of the European Parliament and of the Council of 9 July 2008 concerning the Visa Information System (VIS) and the exchange of data between Member States on short-stay visas (VIS Regulation), OJ. L 218 of 13.8.2008, p. 60.
 [^553]: Amended by Annex 1 No 1 of the FD of 19 March 2021 on the Approval and Implementation of the Exchange of Notes between Switzerland and the EU on the Adoption of Regulations (EU) 2019/817 and (EU) 2019/818 on Establishing a Framework for Interoperability between EU Information Systems, in force since 15 June 2025 (AS 2025 347; BBl 2020 7983).
-[^554]: SR 235.1
-[^555]: Amended by Annex 1 No II 4 of the Data Protection Act of 25 Sept. 2020, in force since 1 Sept. 2023 (AS 2022 491; BBl 2017 6941).
-[^556]: Amended by Annex 1 No II 4 of the Data Protection Act of 25 Sept. 2020, in force since 1 Sept. 2023 (AS 2022 491; BBl 2017 6941).
-[^557]: Inserted by Annex No 1 des BB of 26. Sept. 2014 (Adoption of R [EU] No 603/2013 establishing Eurodac and the amendment to R [EU] No 1077/2011 establishing the IT Agency) (AS 2015 2323; BBl 2014 2675). Repealed by Annex 1 No 1 of the FD of 19 March 2021 on the Approval and Implementation of the Exchange of Notes between Switzerland and the EU on the Adoption of Regulations (EU) 2019/817 and (EU) 2019/818 on Establishing a Framework for Interoperability between EU Information Systems, with effect from 15 June 2025 (AS 2025 347; BBl 2020 7983).
-[^558]: Repealed by No 1 of the FA of 19 March 2010 on the Implementation of Framework Decision 2008/977/JHA on the protection of personal data processed in the framework of police and judicial cooperation in criminal matters, with effect from 1 Dec. 2010 (AS 2010 3387 3418; BBl 2009 6749).
-[^559]: Repealed by Annex 1 No 1 of the FD of 19 March 2021 on the Approval and Implementation of the Exchange of Notes between Switzerland and the EU on the Adoption of Regulations (EU) 2019/817 and (EU) 2019/818 on Establishing a Framework for Interoperability between EU Information Systems, with effect from 15 June 2025 (AS 2025 347; BBl 2020 7983).
-[^560]: Amended by Annex 1 No 1 of the FD of 18 Dec. 2020 on the Approval and Implementation of the Exchange of Notes between Switzerland and the EU relating to the Adoption of the Legislation on the Establishment, Operation and Use of the Schengen Information System (SIS), in force since 22 Nov. 2022 (AS 2021 365; 2022 636; BBl 2020 3465).
-[^561]: Repealed by No 1 of the FA of 19 March 2010 on the Implementation of Framework Decision 2008/977/JHA on the protection of personal data processed in the framework of police and judicial cooperation in criminal matters, with effect from 1 Dec. 2010 (AS 2010 3387 3418; BBl 2009 6749).
-[^562]: Repealed by Annex 1 No 1 of the FD of 19 March 2021 on the Approval and Implementation of the Exchange of Notes between Switzerland and the EU on the Adoption of Regulations (EU) 2019/817 and (EU) 2019/818 on Establishing a Framework for Interoperability between EU Information Systems, with effect from 15 June 2025 (AS 2025 347; BBl 2020 7983).
-[^563]: Inserted by Annex No 1 of the FD of 1 Oct. 2021 on the Approval and Implementation of the Agreement between Switzerland and the EU on stepping up cross-border cooperation (Prüm Cooperation) and of the Eurodac-Protocol between Switzerland, the EU and the Principality of Liechtenstein regarding access to Eurodac for law enforcement purposes, in force since 1 Aug. 2025 (AS 2025 348, 401; BBl 2021 738).
-[^564]: Come into force on 1 Jan. 2027.
-[^565]: SR 311.0
-[^566]: Art. 275ter SCC was repealed on 1 July 2023 (AS 2023 259).
-[^567]: SR 121
-[^568]: The FA of 12 Dec. 2014 on the Proscription of Al-Qaeda and Islamic State was repealed on 1 Dec. 2022 (AS 2014 4565; 2018 3345. AS 2021 360 Annex No I; 2022 602).
-[^569]: SR 362.2
-[^570]: Removed by No I 1 of the Ordinance of the Federal Assembly of 20 Dec. 2006 on the Adaptation of Legislation to the Provisions of the Federal Supreme Court Act and the Federal Administrative Court Act, with effect from 1 Jan. 2008 (AS 2006 5599; BBl 2006 7759).
-[^571]: Repealed by No 1 1 Ordinance of the Federal Assembly of 20 Dec. 2006 on the Adaptation of Legislation to the Provisions of the Federal Supreme Court Act and the Federal Administrative Court Act, with effect from 1 Jan. 2008 (AS 2006 5599; BBl 2006 7759).
-[^572]: Inserted by No I of the FA of 20 June 2014 (Violations of the Duty of Care and to Report by Air Carriers, Information Systems), in force since 1 Oct. 2015 (AS 2015 3023; BBl 2013 2561).
-[^573]: Amended by No I of the FA of 20 June 2014 (Violations of the Duty of Care and to Report by Air Carriers, Information Systems), in force since 1 Oct. 2015 (AS 2015 3023; BBl 2013 2561).
-[^574]: Amended by No I of the FA of 14 Dec. 2018 (Procedural Regulations and Information Systems), in force since 1 June 2019 (AS 2019 1413; BBl 2018 1685).
-[^575]: Inserted by No I of the FA of 14 Dec. 2018 (Procedural Regulations and Information Systems), in force since 1 June 2019 (AS 2019 1413; BBl 2018 1685).
-[^576]: Inserted by No I of the FA of 14 Dec. 2018 (Procedural Regulations and Information Systems), in force since 1 June 2019 (AS 2019 1413; BBl 2018 1685).
-[^577]: Inserted by No I of the FA of 18 June 2010 (Automated Border Controls, Documentation Advisers, MIDES Information System), in force since 1 Jan. 2011 (AS 2010 5755; BBl 2009 8881).
-[^578]: Amended by No I of the FA of 20 June 2014 (Violations of the Duty of Care and to Report by Air Carriers, Information Systems), in force since 1 Oct. 2015 (AS 2015 3023; BBl 2013 2561).
-[^579]: Repealed by No I 3 of the FA of 17 Dec. 2021 on the Harmonisation of Sentencing Policy, with effect from 1 July 2023 (AS 2023 259; BBl 2018 2827).
-[^580]: Amended by No I 3 of the FA of 17 Dec. 2021 on the Harmonisation of Sentencing Policy, in force since 1 July 2023 (AS 2023 259; BBl 2018 2827).
-[^581]: Third sentence repealed by No I 3 of the FA of 17 Dec. 2021 on the Harmonisation of Sentencing Policy, with effect from 1 July 2023 (AS 2023 259; BBl 2018 2827).
-[^582]: Second sentence repealed by No I 3 of the FA of 17 Dec. 2021 on the Harmonisation of Sentencing Policy, with effect from 1 July 2023 (AS 2023 259; BBl 2018 2827).
-[^583]: Inserted by Annex No 1 of the FA of 14 Dec. 2012, in force since 1 Feb. 2014 (AS 2013 4375 5357; BBl 2010 4455, 2011 7325).
-[^584]: Inserted by No I of the FA of 16 Dec. 2016 (Controlling Immigration and Improving Implementation of the Free Movement Agreements), in force since 1 July 2018 (AS 2018 733; BBl 2016 3007).
-[^585]: Amended by No I 3 of the FA of 17 Dec. 2021 on the Harmonisation of Sentencing Policy, in force since 1 July 2023 (AS 2023 259; BBl 2018 2827).
-[^586]: Inserted by No I of the FA of 16 Dec. 2016 (Integration) (AS 2017 6521, 2018 3171; BBl 2013 2397, 2016 2821). Amended by No I of the FA of 17 Dec. 2021 (Restrictions on Travelling Abroad and Modification of Temporary Admission Status), in force since 1 June 2024 (AS 2024 188; BBl 2020 7457).
-[^587]: Inserted by No I of the FA of 16 Dec. 2016 (Integration), in force since 1 Jan. 2019 (AS 2017 6521, 2018 3171; BBl 2013 2397, 2016 2821).
-[^588]: Inserted by No I of the FA of 13 June 2008 (Amendments in implementation of the Schengen and Dublin Association Agreements) (AS 2008 5407; BBl 2007 7937). Repealed by No I of the FA of 20 June 2014 (Violations of the Duty of Care and to Report by Air Carriers, Information Systems), with effect from 1 Oct. 2015 (AS 2015 3023; BBl 2013 2561).
-[^589]: Inserted by No I of the FA of 13 June 2008 (Amendments in implementation of the Schengen and Dublin Association Agreements) (AS 2008 5407 5405 Art. 2 let. c; BBl 2007 7937). Amended by Annex 2 No II des BB of 19 March 2021 on the Approval and Implementation of the Exchange of Notes between Switzerland and the EU on the Adoption of Regulations (EU) 2019/817 and (EU) 2019/818 on Establishing a Framework for Interoperability between EU Information Systems, in force since 15 June 2025 (AS 2025 347; BBl 2020 7983).
-[^590]: Inserted by Art. 2 No 1 of the FD of 11 Dec. 2009 on the Approval and Implementation of the Exchange of Notes between Switzerland and the EU on the Adoption of the Regulation and Decision concerning the Visa Information System (VIS), in force since 11 Oct. 2011 (AS 2010 2063, 2011 4449; BBl 2009 4245).
-[^591]: Repealed by No I of the FA of 20 June 2014 (Violations of the Duty of Care and to Report by Air Carriers, Information Systems), with effect from 1 Oct. 2015 (AS 2015 3023; BBl 2013 2561).
-[^592]: Inserted by No I of the FA of 20 June 2014 (Violations of the Duty of Care and to Report by Air Carriers, Information Systems), in force since 1 Oct. 2015 BBl 2013 2561). (AS 2015 3023;
-[^593]: Amended by Annex No 1 of the FA of 14 Dec. 2012, in force since 1 Feb. 2014 (AS 2013 4375 5357; BBl 2010 4455, 2011 7325).
-[^594]: Amended by No I of the FA of 20 June 2014 (Violations of the Duty of Care and to Report by Air Carriers, Information Systems), in force since 1 Oct. 2015 (AS 2015 3023; BBl 2013 2561).
-[^595]: Inserted by No I of the FA of 20 June 2014 (Violations of the Duty of Care and to Report by Air Carriers, Information Systems), in force since 1 Oct. 2015 (AS 2015 3023; BBl 2013 2561).
-[^596]: Amended by Annex No 1 of the FD of 25 Sept. 2020 on the Approval and Implementation of the Exchange of Notes between Switzerland and the EU on the Adoption of Regulation (EU) 2018/1240 establishing a European Travel Information and Authorisation System (ETIAS), in force since 15 June 2025 (AS 2025 346; BBl 2020 2885).
-[^597]: Amended by Annex No 1 of the FD of 25 Sept. 2020 on the Approval and Implementation of the Exchange of Notes between Switzerland and the EU on the Adoption of Regulation (EU) 2018/1240 establishing a European Travel Information and Authorisation System (ETIAS), in force since 15 June 2025 (AS 2025 346; BBl 2020 2885).
-[^598]: Amended by Annex No 1 of the FD of 25 Sept. 2020 on the Approval and Implementation of the Exchange of Notes between Switzerland and the EU on the Adoption of Regulation (EU) 2018/1240 establishing a European Travel Information and Authorisation System (ETIAS), in force since 15 June 2025 (AS 2025 346; BBl 2020 2885).
-[^599]: Inserted by Annex No 1 of the FD of 25 Sept. 2020 on the Approval and Implementation of the Exchange of Notes between Switzerland and the EU on the Adoption of Regulation (EU) 2018/1240 establishing a European Travel Information and Authorisation System (ETIAS), in force since 15 June 2025 (AS 2025 346; BBl 2020 2885).
-[^600]: Inserted by No I of the FA of 20 June 2014 (Violations of the Duty of Care and to Report by Air Carriers, Information Systems), in force since 1 Oct. 2015 (AS 2015 3023; BBl 2013 2561).
-[^601]: Amended by Annex 1 No 1 of the FD of 19 March 2021 on the Approval and Implementation of the Exchange of Notes between Switzerland and the EU on the Adoption of Regulations (EU) 2019/817 and (EU) 2019/818 on Establishing a Framework for Interoperability between EU Information Systems, in force since 15 June 2025 (AS 2025 347; BBl 2020 7983).
-[^602]: Inserted by No I of the FA of 20 June 2014 (Violations of the Duty of Care and to Report by Air Carriers, Information Systems), in force since 1 Oct. 2015 (AS 2015 3023; BBl 2013 2561).
-[^603]: SR 172.021
-[^604]: Amended by Annex 1 No 1 of the FD of 19 March 2021 on the Approval and Implementation of the Exchange of Notes between Switzerland and the EU on the Adoption of Regulations (EU) 2019/817 and (EU) 2019/818 on Establishing a Framework for Interoperability between EU Information Systems, in force since 15 June 2025 (AS 2025 347; BBl 2020 7983).
-[^605]: Inserted by Annex 1 No 1 of the FD of 18 Dec. 2020 on the Approval and Implementation of the Exchange of Notes between Switzerland and the EU relating to the Adoption of the Legislation on the Establishment, Operation and Use of the Schengen Information System (SIS), in force since 22 Nov. 2022 (AS 2021 365; 2022 636; BBl 2020 3465).
-[^606]: Directive 2008/115/EC of the European Parliament and of the Council of 16 Dec. 2008 on common standards and procedures in Member States for returning illegally staying third-country nationals, last amended by OJ. L 348 of 24.12.2008, p. 98.
-[^607]: SR 311.0
-[^608]: SR 321.0
-[^609]: Amended by Annex 1 No 1 of the FD of 19 March 2021 on the Approval and Implementation of the Exchange of Notes between Switzerland and the EU on the Adoption of Regulations (EU) 2019/817 and (EU) 2019/818 on Establishing a Framework for Interoperability between EU Information Systems, in force since 15 June 2025 (AS 2025 347; BBl 2020 7983).
-[^610]: SR 142.51
-[^611]: Inserted by No IV 2 of the FA of 16 Dec. 2005, in force since 1 Jan. 2008 (AS 2006 4745,2007 5573; BBl 2002 3709).
-[^612]: SR 142.31
-[^613]: AS 1999 2262
-[^614]: AS 2004 1633
-[^615]: Inserted by Art. 2 No 1 of the FD of 11 Dec. 2009 on the Approval and Implementation of the Exchange of Notes between Switzerland and the EU on the Adoption of the Regulation and Decision concerning the Visa Information System (VIS), in force since 11 Oct. 2011 (AS 2010 2063, 2011 4449; BBl 2009 4245).
-[^616]: The amendments may be consulted under AS 2011 4449.
-[^617]: Inserted by No I of the FA of 20 June 2014 (Violations of the Duty of Care and to Report by Air Carriers, Information Systems), in force since 1 Oct. 2015 (AS 2015 3023; BBl 2013 2561).
-[^618]: Inserted by Annex No 1 of the FA of 25 Sept. 2015, in force since 1 March 2019 (AS 2016 3101, 2018 2855; BBl 2014 7991).
-[^619]: SR 142.31
-[^620]: Inserted by Annex No 1 of the FD of 25 Sept. 2020 on the Approval and Implementation of the Exchange of Notes between Switzerland and the EU on the Adoption of Regulation (EU) 2018/1240 establishing a European Travel Information and Authorisation System (ETIAS), in force since 15 June 2025 (AS 2025 346; BBl 2020 2885).
-[^621]: Comes into force at a later date (BBl 2020 7911; 2021 2999).
-[^622]: Inserted by No I of the FA of 14 June 2024 (Hardship Regulations in Domestic Violence Cases), in force since 1 Jan. 2025 (AS 2024 713; BBl 2023 2418, 2851).
-[^623]: The amendments may be consulted under AS 2007 5437.
-[^624]: FCD of 24 Oct. 2007
-[^625]: Art. 2 let. a of the O of 26 Nov. 2008 (AS 2008 5405 Art. 2 let. a).
-[^626]: AS 2013 4375; BBl 2010 4455, 2011 7325
-[^627]: SR 0.362.31
-[^628]: SR 0.362.1
-[^629]: SR 0.362.32
-[^630]: SR 0.362.33
-[^631]: SR 0.362.311
-[^632]: SR 0.142.392.68
-[^633]: SR 0.362.32
-[^634]: SR 0.142.393.141
-[^635]: SR 0.142.395.141
-[^636]: [BS 1 121; AS 1949 221; 1987 1665; 1988 332; 1990 1587 Art. 3 para. 2; 1991 362 No II 11, 1034 No III; 1995 146; 1999 1111, 2262 Annex No 1; 2000 1891 No IV 2; 2002 685 No I 1, 701 No I 1, 3988 Annex No 3; 2003 4557 Annex No II 2; 2004 1633 No I 1, 4655 No I 1; 2005 5685 Annex No 2; 2006 979 Art. 2 No 1, 1931 Art. 18 No 1, 2197 Annex No 3, 3459 Annex No 1, 4745; 2007 359 Annex No 1]
-[^637]: The amendments may be consulted under AS 2007 5437.
+[^554]: Inserted by Art. 2 No 1 of the FD of 11 Dec. 2009 on the Approval and Implementation of the Exchange of Notes between Switzerland and the EU on the Adoption of the Regulation and Decision concerning the Visa Information System (VIS), in force since 11 Oct. 2011 (AS 2010 2063, 2014 1; BBl 2009 4245).
+[^555]: Inserted by Annex 1 No 1 of the FD of 19 March 2021 on the Approval and Implementation of the Exchange of Notes between Switzerland and the EU on the Adoption of Regulations (EU) 2019/817 and (EU) 2019/818 on Establishing a Framework for Interoperability between EU Information Systems, in force since 15 June 2025 (AS 2025 347; BBl 2020 7983).
+[^556]: SR 311.0
+[^557]: SR 321.0
+[^558]: Inserted by Annex No 1 of the FD of 1 Oct. 2021 relating to the adoption of Regulation (EU) 2019/1896 on the European Border and Coast Guard, in force since 1 Sept. 2022 (AS 2022 462; BBl 2020 7105).
+[^559]: See footnote to Art. 7 para. 1bis.
+[^560]: SR 142.51
+[^561]: Amended by Annex 1 No 1 of the FD of 26 Sept. 2025 on the Approval and Implementation of the Exchange of Notes between Switzerland and the EU on the Adoption of Regulation (EU) 2024/1351 on asylum and migration management and Regulation (EU) 2024/1359 addressing situations of crisis and force majeure in the field of migration and asylum, in force since 12 June 2026 (AS 2026 229; BBl 2025 1478).
+[^562]: SR 142.31
+[^563]: Inserted by Annex 1 No 1 of the FD of 19 March 2021 on the Approval and Implementation of the Exchange of Notes between Switzerland and the EU on the Adoption of Regulations (EU) 2019/817 and (EU) 2019/818 on Establishing a Framework for Interoperability between EU Information Systems, in force since 15 June 2025 (AS 2025 347; BBl 2020 7983).
+[^564]: Originally Art. 111i. Amended by Annex 1 No 1 of the FD of 26 Sept. 2025 on the Approval and Implementation of the Exchange of Notes between Switzerland and the EU relating to the Adoption of Regulation (EU) 2024/1358 on the establishment of ‘Eurodac’ for the comparison of biometric data, in force since 12 June 2026 (AS 2026 231; BBl 2025 1478).
+[^565]: Regulation (EU) 2024/1358 of the European Parliament and of the Council of 14 May 2024 on the establishment of ‘Eurodac’ for the comparison of biometric data in order to effectively apply Regulations (EU) 2024/1351 and (EU) 2024/1350 of the European Parliament and of the Council and Council Directive 2001/55/EC and to identify illegally staying third-country nationals and stateless persons and on requests for the comparison with Eurodac data by Member States’ law enforcement authorities and Europol for law enforcement purposes, amending Regulations (EU) 2018/1240 and (EU) 2019/818 of the European Parliament and of the Council and repealing Regulation (EU) No 603/2013 of the European Parliament and of the Council, OJ L, 2024/1358, 22.5.2024.
+[^566]: Inserted by Annex 1 No 1 of the FD of 19 March 2021 on the Approval and Implementation of the Exchange of Notes between Switzerland and the EU on the Adoption of Regulations (EU) 2019/817 and (EU) 2019/818 on Establishing a Framework for Interoperability between EU Information Systems (AS 2025 347; BBl 2020 7983). Amended by Annex 1 No 1 of the FD of 26 Sept. 2025 on the Approval and Implementation of the Exchange of Notes between Switzerland and the EU relating to the Adoption of Regulation (EU) 2024/1358 on the establishment of ‘Eurodac’ for the comparison of biometric data, in force since 12 June 2026 (AS 2026 231; BBl 2025 1478).
+[^567]: See footnote to Art. 109k para. 1.
+[^568]: These Agreements are listed in Annex 1 No 2.
+[^569]: SR 142.31
+[^570]: Inserted by Annex 1 No 1 of the FD of 26 Sept. 2025 on the Approval and Implementation of the Exchange of Notes between Switzerland and the EU relating to the Adoption of Regulation (EU) 2024/1358 on the establishment of Eurodac for the comparison of biometric data, in force since 12 June 2026 (AS 2026 231; BBl 2025 1478).
+[^571]: See footnote to Art. 109k para. 1.
+[^572]: Inserted by Annex 1 No 1 of the FD of 26 Sept. 2025 on the Approval and Implementation of the Exchange of Notes between Switzerland and the EU relating to the Adoption of Regulation (EU) 2024/1358 on the establishment of Eurodac for the comparison of biometric data, in force since 12 June 2026 (AS 2026 231; BBl 2025 1478).
+[^573]: Inserted by Annex 1 No 1 of the FD of 26 Sept. 2025 on the Approval and Implementation of the Exchange of Notes between Switzerland and the EU relating to the Adoption of Regulation (EU) 2024/1358 on the establishment of Eurodac for the comparison of biometric data, in force since 12 June 2026 (AS 2026 231; BBl 2025 1478).
+[^574]: See footnote to Art. 109k para. 1.
+[^575]: SR 311.0
+[^576]: SR 121
+[^577]: SR 362.2
+[^578]: Inserted by Annex 1 No 1 of the FD of 26 Sept. 2025 on the Approval and Implementation of the Exchange of Notes between Switzerland and the EU relating to the Adoption of Regulation (EU) 2024/1358 on the establishment of Eurodac for the comparison of biometric data, in force since 12 June 2026 (AS 2026 231; BBl 2025 1478).
+[^579]: Inserted by Annex 1 No 1 of the FD of 19 March 2021 on the Approval and Implementation of the Exchange of Notes between Switzerland and the EU on the Adoption of Regulations (EU) 2019/817 and (EU) 2019/818 on Establishing a Framework for Interoperability between EU Information Systems, in force since 15 June 2025 (AS 2025 347; BBl 2020 7983).
+[^580]: Inserted by Annex 1 No 1 of the FD of 19 March 2021 on the Approval and Implementation of the Exchange of Notes between Switzerland and the EU on the Adoption of Regulations (EU) 2019/817 and (EU) 2019/818 on Establishing a Framework for Interoperability between EU Information Systems, in force since 15 June 2025 (AS 2025 347; BBl 2020 7983).
+[^581]: Inserted by Annex 1 No 1 of the FD of 19 March 2021 on the Approval and Implementation of the Exchange of Notes between Switzerland and the EU on the Adoption of Regulations (EU) 2019/817 and (EU) 2019/818 on Establishing a Framework for Interoperability between EU Information Systems, in force since 15 June 2025 (AS 2025 347; BBl 2020 7983).
+[^582]: Amended by Annex 1 No 1 of the FD of 19 March 2021 on the Approval and Implementation of the Exchange of Notes between Switzerland and the EU on the Adoption of Regulations (EU) 2019/817 and (EU) 2019/818 on Establishing a Framework for Interoperability between EU Information Systems, in force since 15 June 2025 (AS 2025 347; BBl 2020 7983).
+[^583]: Regulation (EU) 2019/817 of the European Parliament and of the Council of 20 May 2019 on establishing a framework for interoperability between EU information systems in the field of borders and visa and amending Regulations (EC) No 767/2008, (EU) 2016/399, (EU) 2017/2226, (EU) 2018/1240, (EU) 2018/1726 and (EU) 2018/1861 of the European Parliament and of the Council, Council Decision 2004/512/EC and Council Decision 2008/633/JHA, OJ L 135 of 22.5.2019, p. 27; last amended by Regulation (EU) 2024/1356, OJ L 2024/1356, 22.5.2024.
+[^584]: Regulation (EU) 2019/818 of the European Parliament and of the Council of 20 May 2019 on establishing a framework for interoperability between EU information systems in the field of police and judicial cooperation, asylum and migration and amending Regulations (EU) 2018/1726, (EU) 2018/1862 and (EU) 2019/816, OJ L 135 of 22.5.2019, p. 85; last amended by Regulation (EU) 2024/1358, OJ L 2024/1358, 22.5.2024.
+[^585]: Amended by Annex 1 No 1 and Annex 2 No 4 lets a and b of the FD of 26 Sept. 2025 on the Approval and Implementation of the Exchange of Notes between Switzerland and the EU on the Adoption of Regulation (EU) 2024/1356 introducing the screening of third-country nationals at the external borders and amending Regulations (EC) No 767/2008, (EU) 2017/2226, (EU) 2018/1240 and (EU) 2019/817, in force since 12 June 2026 (AS 2026 230; BBl 2025 1478).
+[^586]: Inserted by No I of the FA of 16 Dec. 2022 (Quality Control Measures for Biometric Identity Checks), in force since 15 June 2025 (AS 2025 341; BBl 2022 1449).
+[^587]: Inserted by Annex 1 No 1 of the FD of 19 March 2021 on the Approval and Implementation of the Exchange of Notes between Switzerland and the EU on the Adoption of Regulations (EU) 2019/817 and (EU) 2019/818 on Establishing a Framework for Interoperability between EU Information Systems, in force since 15 June 2025 (AS 2025 347; BBl 2020 7983).
+[^588]: See footnote to Art. 110 para. 1.
+[^589]: See footnote to Art. 110 para. 1.
+[^590]: See footnote to Art. 110 para. 1.
+[^591]: See footnote to Art. 110 para. 1.
+[^592]: Inserted by Annex 1 No 1 of the FD of 26 Sept. 2025 on the Approval and Implementation of the Exchange of Notes between Switzerland and the EU on the Adoption of Regulation (EU) 2024/1356 introducing the screening of third-country nationals at the external borders and amending Regulations (EC) No 767/2008, (EU) 2017/2226, (EU) 2018/1240 and (EU) 2019/817, in force since 12 June 2026 (AS 2026 230; BBl 2025 1478).
+[^593]: See footnote to Art. 9b para. 2.
+[^594]: SR 142.31
+[^595]: See footnote to Art. 110 para. 1.
+[^596]: See footnote to Art. 110 para. 1.
+[^597]: See footnote to Art. 103b para. 1.
+[^598]: See footnote to Art. 5 para. 1 let. abis.
+[^599]: Inserted by Annex 1 No 1 of the FD of 26 Sept. 2025 on the Approval and Implementation of the Exchange of Notes between Switzerland and the EU relating to the Adoption of Regulation (EU) 2024/1358 on the establishment of Eurodac for the comparison of biometric data, in force since 12 June 2026 (AS 2026 231; BBl 2025 1478).
+[^600]: See footnote to Art. 109k para. 1.
+[^601]: SR 361
+[^602]: See footnote to Art. 110 para. 1.
+[^603]: See footnote to Art. 110 para. 1.
+[^604]: Inserted by No I of the FA of 16 Dec. 2022 (Access to the CIR and to Data from three EU Information Systems), in force since 15 June 2025 (AS 2025 350; BBl 2022 1421).
+[^605]: Inserted by Annex 1 No 1 of the FD of 19 March 2021 on the Approval and Implementation of the Exchange of Notes between Switzerland and the EU on the Adoption of Regulations (EU) 2019/817 and (EU) 2019/818 on Establishing a Framework for Interoperability between EU Information Systems, in force since 15 June 2025 (AS 2025 347; BBl 2020 7983).
+[^606]: See footnote to Art. 110 para. 1.
+[^607]: See footnote to Art. 110 para. 1.
+[^608]: Inserted by Annex 1 No 1 of the FD of 19 March 2021 on the Approval and Implementation of the Exchange of Notes between Switzerland and the EU on the Adoption of Regulations (EU) 2019/817 and (EU) 2019/818 on Establishing a Framework for Interoperability between EU Information Systems, in force since 15 June 2025 (AS 2025 347; BBl 2020 7983).
+[^609]: See footnote to Art. 110 para. 1.
+[^610]: See footnote to Art. 110 para. 1.
+[^611]: See footnote to Art. 110 para. 1.
+[^612]: See footnote to Art. 110 para. 1.
+[^613]: Inserted by Annex 1 No 1 of the FD of 19 March 2021 on the Approval and Implementation of the Exchange of Notes between Switzerland and the EU on the Adoption of Regulations (EU) 2019/817 and (EU) 2019/818 on Establishing a Framework for Interoperability between EU Information Systems, in force since 15 June 2025 (AS 2025 347; BBl 2020 7983).
+[^614]: Inserted by Annex 1 No 1 of the FD of 19 March 2021 on the Approval and Implementation of the Exchange of Notes between Switzerland and the EU on the Adoption of Regulations (EU) 2019/817 and (EU) 2019/818 on Establishing a Framework for Interoperability between EU Information Systems, in force since 15 June 2025 (AS 2025 347; BBl 2020 7983).
+[^615]: See footnote to Art. 110 para. 1.
+[^616]: See footnote to Art. 110 para. 1.
+[^617]: Inserted by Annex 1 No 1 of the FD of 19 March 2021 on the Approval and Implementation of the Exchange of Notes between Switzerland and the EU on the Adoption of Regulations (EU) 2019/817 and (EU) 2019/818 on Establishing a Framework for Interoperability between EU Information Systems, in force since 15 June 2025 (AS 2025 347; BBl 2020 7983).
+[^618]: See footnote to Art. 110 para. 1.
+[^619]: See footnote to Art. 110 para. 1.
+[^620]: Repealed by No I of the FA of 14 Dec. 2018 (Procedural Regulations and Information Systems), with effect from 15 Oct. 2023 (AS 2019 1413; 2023 548; BBl 2018 1685).
+[^621]: Originally 14bis., then 14b. Chapter inserted by Art. 127 below, in force since 12 Dec. 2008 (AS 2008 5405 Art. 2 let. a).
+[^622]: Amended by Annex 1 No 1 of the FD of 26 Sept. 2025 on the Approval and Implementation of the Exchange of Notes between Switzerland and the EU on the Adoption of Regulation (EU) 2024/1351 on asylum and migration management and Regulation (EU) 2024/1359 addressing situations of crisis and force majeure in the field of migration and asylum, in force since 12 June 2026 (AS 2026 229; BBl 2025 1478).
+[^623]: Amended by Annex No 1 of the FD of 1 Oct. 2021 relating to the adoption of Regulation (EU) 2019/1896 on the European Border and Coast Guard, in force since 1 Sept. 2022 (AS 2022 462; BBl 2020 7105).
+[^624]: Amended by Annex 1 No 1 of the FD of 26 Sept. 2025 on the Approval and Implementation of the Exchange of Notes between Switzerland and the EU on the Adoption of Regulation (EU) 2024/1351 on asylum and migration management and Regulation (EU) 2024/1359 addressing situations of crisis and force majeure in the field of migration and asylum, in force since 12 June 2026 (AS 2026 229; BBl 2025 1478).
+[^625]: See footnote to Art. 7 para. 1bis.
+[^626]: Inserted by Annex No 1 of the FD of 1 Oct. 2021 relating to the adoption of Regulation (EU) 2019/1896 on the European Border and Coast Guard, in force since 1 Sept. 2022 (AS 2022 462; BBl 2020 7105).
+[^627]: Inserted by Annex 1 No 1 of the FD of 26 Sept. 2025 on the Approval and Implementation of the Exchange of Notes between Switzerland and the EU on the Adoption of Regulation (EU) 2024/1351 on asylum and migration management and Regulation (EU) 2024/1359 addressing situations of crisis and force majeure in the field of migration and asylum, in force since 12 June 2026 (AS 2026 229; BBl 2025 1478).
+[^628]: Inserted by Annex 1 No 1 of the FD of 26 Sept. 2025 on the Approval and Implementation of the Exchange of Notes between Switzerland and the EU on the Adoption of Regulation (EU) 2024/1351 on asylum and migration management and Regulation (EU) 2024/1359 addressing situations of crisis and force majeure in the field of migration and asylum, in force since 12 June 2026 (AS 2026 229; BBl 2025 1478).
+[^629]: Term in accordance with Annex 1 No II 4 of the Data Protection Act of 25 Sept. 2020, in force since 1 Sept. 2023 (AS 2022 491; BBl 2017 6941).
+[^630]: Amended by No I of the FA of 26 Sept. 2025 (Editorial Amendments Relating to the Schengen Borders Code), in force since 12 June 2026 (AS 2026 197; BBl 2025 1146).
+[^631]: Amended by Annex 1 No 1 of the FD of 26 Sept. 2025 on the Approval and Implementation of the Exchange of Notes between Switzerland and the EU relating to the Adoption of Regulation (EU) 2024/1358 on the establishment of Eurodac for the comparison of biometric data, in force since 12 June 2026 (AS 2026 231; BBl 2025 1478).
+[^632]: SR 235.1
+[^633]: Amended by Annex 1 No II 4 of the Data Protection Act of 25 Sept. 2020, in force since 1 Sept. 2023 (AS 2022 491; BBl 2017 6941).
+[^634]: Amended by Annex 1 No II 4 of the Data Protection Act of 25 Sept. 2020, in force since 1 Sept. 2023 (AS 2022 491; BBl 2017 6941).
+[^635]: Inserted by Annex No 1 des BB of 26. Sept. 2014 (Adoption of R [EU] No 603/2013 establishing Eurodac and the amendment to R [EU] No 1077/2011 establishing the IT Agency) (AS 2015 2323; BBl 2014 2675). Repealed by Annex 1 No 1 of the FD of 19 March 2021 on the Approval and Implementation of the Exchange of Notes between Switzerland and the EU on the Adoption of Regulations (EU) 2019/817 and (EU) 2019/818 on Establishing a Framework for Interoperability between EU Information Systems, with effect from 15 June 2025 (AS 2025 347; BBl 2020 7983).
+[^636]: Repealed by No 1 of the FA of 19 March 2010 on the Implementation of Framework Decision 2008/977/JHA on the protection of personal data processed in the framework of police and judicial cooperation in criminal matters, with effect from 1 Dec. 2010 (AS 2010 3387 3418; BBl 2009 6749).
+[^637]: Repealed by Annex 1 No 1 of the FD of 19 March 2021 on the Approval and Implementation of the Exchange of Notes between Switzerland and the EU on the Adoption of Regulations (EU) 2019/817 and (EU) 2019/818 on Establishing a Framework for Interoperability between EU Information Systems, with effect from 15 June 2025 (AS 2025 347; BBl 2020 7983).
+[^638]: Amended by Annex 1 No 1 of the FD of 18 Dec. 2020 on the Approval and Implementation of the Exchange of Notes between Switzerland and the EU relating to the Adoption of the Legislation on the Establishment, Operation and Use of the Schengen Information System (SIS), in force since 22 Nov. 2022 (AS 2021 365; 2022 636; BBl 2020 3465).
+[^639]: Repealed by No 1 of the FA of 19 March 2010 on the Implementation of Framework Decision 2008/977/JHA on the protection of personal data processed in the framework of police and judicial cooperation in criminal matters, with effect from 1 Dec. 2010 (AS 2010 3387 3418; BBl 2009 6749).
+[^640]: Repealed by Annex 1 No 1 of the FD of 19 March 2021 on the Approval and Implementation of the Exchange of Notes between Switzerland and the EU on the Adoption of Regulations (EU) 2019/817 and (EU) 2019/818 on Establishing a Framework for Interoperability between EU Information Systems, with effect from 15 June 2025 (AS 2025 347; BBl 2020 7983).
+[^641]: Inserted by Annex No 1 of the FD of 1 Oct. 2021 on the Approval and Implementation of the Agreement between Switzerland and the EU on stepping up cross-border cooperation (Prüm Cooperation) and of the Eurodac-Protocol between Switzerland, the EU and the Principality of Liechtenstein regarding access to Eurodac for law enforcement purposes (AS 2025 348; BBl 2021 738). Repealed by Annex 2 No II 1 of the FD of 26 Sept. 2025 on the Approval and Implementation of the Exchange of Notes between Switzerland and the EU relating to the Adoption of Regulation (EU) 2024/1358 on the establishment of ‘Eurodac’ for the comparison of biometric data, with effect from 12 June 2026 (AS 2026 231; BBl 2025 1478).
+[^642]: Removed by No I 1 of the Ordinance of the Federal Assembly of 20 Dec. 2006 on the Adaptation of Legislation to the Provisions of the Federal Supreme Court Act and the Federal Administrative Court Act, with effect from 1 Jan. 2008 (AS 2006 5599; BBl 2006 7759).
+[^643]: Repealed by No 1 1 Ordinance of the Federal Assembly of 20 Dec. 2006 on the Adaptation of Legislation to the Provisions of the Federal Supreme Court Act and the Federal Administrative Court Act, with effect from 1 Jan. 2008 (AS 2006 5599; BBl 2006 7759).
+[^644]: Inserted by No I of the FA of 20 June 2014 (Violations of the Duty of Care and to Report by Air Carriers, Information Systems), in force since 1 Oct. 2015 (AS 2015 3023; BBl 2013 2561).
+[^645]: Amended by No I of the FA of 20 June 2014 (Violations of the Duty of Care and to Report by Air Carriers, Information Systems), in force since 1 Oct. 2015 (AS 2015 3023; BBl 2013 2561).
+[^646]: Amended by No I of the FA of 14 Dec. 2018 (Procedural Regulations and Information Systems), in force since 1 June 2019 (AS 2019 1413; BBl 2018 1685).
+[^647]: Inserted by No I of the FA of 14 Dec. 2018 (Procedural Regulations and Information Systems), in force since 1 June 2019 (AS 2019 1413; BBl 2018 1685).
+[^648]: Inserted by No I of the FA of 14 Dec. 2018 (Procedural Regulations and Information Systems), in force since 1 June 2019 (AS 2019 1413; BBl 2018 1685).
+[^649]: Inserted by No I of the FA of 18 June 2010 (Automated Border Controls, Documentation Advisers, MIDES Information System), in force since 1 Jan. 2011 (AS 2010 5755; BBl 2009 8881).
+[^650]: Amended by No I of the FA of 20 June 2014 (Violations of the Duty of Care and to Report by Air Carriers, Information Systems), in force since 1 Oct. 2015 (AS 2015 3023; BBl 2013 2561).
+[^651]: Repealed by No I 3 of the FA of 17 Dec. 2021 on the Harmonisation of Sentencing Policy, with effect from 1 July 2023 (AS 2023 259; BBl 2018 2827).
+[^652]: Amended by No I 3 of the FA of 17 Dec. 2021 on the Harmonisation of Sentencing Policy, in force since 1 July 2023 (AS 2023 259; BBl 2018 2827).
+[^653]: Third sentence repealed by No I 3 of the FA of 17 Dec. 2021 on the Harmonisation of Sentencing Policy, with effect from 1 July 2023 (AS 2023 259; BBl 2018 2827).
+[^654]: Second sentence repealed by No I 3 of the FA of 17 Dec. 2021 on the Harmonisation of Sentencing Policy, with effect from 1 July 2023 (AS 2023 259; BBl 2018 2827).
+[^655]: Inserted by Annex No 1 of the FA of 14 Dec. 2012, in force since 1 Feb. 2014 (AS 2013 4375 5357; BBl 2010 4455, 2011 7325).
+[^656]: Inserted by No I of the FA of 16 Dec. 2016 (Controlling Immigration and Improving Implementation of the Free Movement Agreements), in force since 1 July 2018 (AS 2018 733; BBl 2016 3007).
+[^657]: Amended by No I 3 of the FA of 17 Dec. 2021 on the Harmonisation of Sentencing Policy, in force since 1 July 2023 (AS 2023 259; BBl 2018 2827).
+[^658]: Inserted by No I of the FA of 16 Dec. 2016 (Integration) (AS 2017 6521, 2018 3171; BBl 2013 2397, 2016 2821). Amended by No I of the FA of 17 Dec. 2021 (Restrictions on Travelling Abroad and Modification of Temporary Admission Status), in force since 1 June 2024 (AS 2024 188; BBl 2020 7457).
+[^659]: Inserted by No I of the FA of 16 Dec. 2016 (Integration), in force since 1 Jan. 2019 (AS 2017 6521, 2018 3171; BBl 2013 2397, 2016 2821).
+[^660]: Inserted by No I of the FA of 13 June 2008 (Amendments in implementation of the Schengen and Dublin Association Agreements) (AS 2008 5407; BBl 2007 7937). Repealed by No I of the FA of 20 June 2014 (Violations of the Duty of Care and to Report by Air Carriers, Information Systems), with effect from 1 Oct. 2015 (AS 2015 3023; BBl 2013 2561).
+[^661]: Inserted by No I of the FA of 13 June 2008 (Amendments in implementation of the Schengen and Dublin Association Agreements) (AS 2008 5407 5405 Art. 2 let. c; BBl 2007 7937). Amended by Annex 2 No II des BB of 19 March 2021 on the Approval and Implementation of the Exchange of Notes between Switzerland and the EU on the Adoption of Regulations (EU) 2019/817 and (EU) 2019/818 on Establishing a Framework for Interoperability between EU Information Systems, in force since 15 June 2025 (AS 2025 347; BBl 2020 7983).
+[^662]: Inserted by Annex 1 No 1 of the FD of 26 Sept. 2025 on the Approval and Implementation of the Exchange of Notes between Switzerland and the EU relating to the Adoption of Regulation (EU) 2024/1358 on the establishment of Eurodac for the comparison of biometric data, in force since 12 June 2026 (AS 2026 231; BBl 2025 1478).
+[^663]: Inserted by Art. 2 No 1 of the FD of 11 Dec. 2009 on the Approval and Implementation of the Exchange of Notes between Switzerland and the EU on the Adoption of the Regulation and Decision concerning the Visa Information System (VIS), in force since 11 Oct. 2011 (AS 2010 2063, 2011 4449; BBl 2009 4245).
+[^664]: Repealed by No I of the FA of 20 June 2014 (Violations of the Duty of Care and to Report by Air Carriers, Information Systems), with effect from 1 Oct. 2015 (AS 2015 3023; BBl 2013 2561).
+[^665]: Inserted by No I of the FA of 20 June 2014 (Violations of the Duty of Care and to Report by Air Carriers, Information Systems), in force since 1 Oct. 2015 BBl 2013 2561). (AS 2015 3023;
+[^666]: Amended by Annex No 1 of the FA of 14 Dec. 2012, in force since 1 Feb. 2014 (AS 2013 4375 5357; BBl 2010 4455, 2011 7325).
+[^667]: Amended by No I of the FA of 20 June 2014 (Violations of the Duty of Care and to Report by Air Carriers, Information Systems), in force since 1 Oct. 2015 (AS 2015 3023; BBl 2013 2561).
+[^668]: Inserted by No I of the FA of 20 June 2014 (Violations of the Duty of Care and to Report by Air Carriers, Information Systems), in force since 1 Oct. 2015 (AS 2015 3023; BBl 2013 2561).
+[^669]: Amended by Annex No 1 of the FD of 26 Sept. 2025 on the Approval and Implementation of the Exchange of Notes between Switzerland and the EU on the Adoption of Regulation (EU) 2024/1717 on the Amendment of Regulation (EU) 2016/399 on a Union Code on the rules governing the movement of persons across borders, in force since 12 June 2026 (AS 2026 198; BBl 2025 1146).
+[^670]: Amended by Annex No 1 of the FD of 25 Sept. 2020 on the Approval and Implementation of the Exchange of Notes between Switzerland and the EU on the Adoption of Regulation (EU) 2018/1240 establishing a European Travel Information and Authorisation System (ETIAS), in force since 15 June 2025 (AS 2025 346; BBl 2020 2885).
+[^671]: Amended by Annex No 1 of the FD of 25 Sept. 2020 on the Approval and Implementation of the Exchange of Notes between Switzerland and the EU on the Adoption of Regulation (EU) 2018/1240 establishing a European Travel Information and Authorisation System (ETIAS), in force since 15 June 2025 (AS 2025 346; BBl 2020 2885).
+[^672]: Amended by Annex No 1 of the FD of 25 Sept. 2020 on the Approval and Implementation of the Exchange of Notes between Switzerland and the EU on the Adoption of Regulation (EU) 2018/1240 establishing a European Travel Information and Authorisation System (ETIAS), in force since 15 June 2025 (AS 2025 346; BBl 2020 2885).
+[^673]: Inserted by Annex No 1 of the FD of 25 Sept. 2020 on the Approval and Implementation of the Exchange of Notes between Switzerland and the EU on the Adoption of Regulation (EU) 2018/1240 establishing a European Travel Information and Authorisation System (ETIAS), in force since 15 June 2025 (AS 2025 346; BBl 2020 2885).
+[^674]: Inserted by No I of the FA of 20 June 2014 (Violations of the Duty of Care and to Report by Air Carriers, Information Systems), in force since 1 Oct. 2015 (AS 2015 3023; BBl 2013 2561).
+[^675]: Amended by Annex 1 No 1 of the FD of 19 March 2021 on the Approval and Implementation of the Exchange of Notes between Switzerland and the EU on the Adoption of Regulations (EU) 2019/817 and (EU) 2019/818 on Establishing a Framework for Interoperability between EU Information Systems, in force since 15 June 2025 (AS 2025 347; BBl 2020 7983).
+[^676]: Inserted by No I of the FA of 20 June 2014 (Violations of the Duty of Care and to Report by Air Carriers, Information Systems), in force since 1 Oct. 2015 (AS 2015 3023; BBl 2013 2561).
+[^677]: SR 172.021
+[^678]: Amended by Annex 1 No 1 of the FD of 19 March 2021 on the Approval and Implementation of the Exchange of Notes between Switzerland and the EU on the Adoption of Regulations (EU) 2019/817 and (EU) 2019/818 on Establishing a Framework for Interoperability between EU Information Systems, in force since 15 June 2025 (AS 2025 347; BBl 2020 7983).
+[^679]: Inserted by Annex 1 No 1 of the FD of 18 Dec. 2020 on the Approval and Implementation of the Exchange of Notes between Switzerland and the EU relating to the Adoption of the Legislation on the Establishment, Operation and Use of the Schengen Information System (SIS), in force since 22 Nov. 2022 (AS 2021 365; 2022 636; BBl 2020 3465).
+[^680]: Directive 2008/115/EC of the European Parliament and of the Council of 16 Dec. 2008 on common standards and procedures in Member States for returning illegally staying third-country nationals, last amended by OJ. L 348 of 24.12.2008, p. 98.
+[^681]: SR 311.0
+[^682]: SR 321.0
+[^683]: Amended by Annex 1 No 1 of the FD of 19 March 2021 on the Approval and Implementation of the Exchange of Notes between Switzerland and the EU on the Adoption of Regulations (EU) 2019/817 and (EU) 2019/818 on Establishing a Framework for Interoperability between EU Information Systems, in force since 15 June 2025 (AS 2025 347; BBl 2020 7983).
+[^684]: SR 142.51
+[^685]: Inserted by No IV 2 of the FA of 16 Dec. 2005, in force since 1 Jan. 2008 (AS 2006 4745,2007 5573; BBl 2002 3709).
+[^686]: SR 142.31
+[^687]: AS 1999 2262
+[^688]: AS 2004 1633
+[^689]: Inserted by Art. 2 No 1 of the FD of 11 Dec. 2009 on the Approval and Implementation of the Exchange of Notes between Switzerland and the EU on the Adoption of the Regulation and Decision concerning the Visa Information System (VIS), in force since 11 Oct. 2011 (AS 2010 2063, 2011 4449; BBl 2009 4245).
+[^690]: The amendments may be consulted under AS 2011 4449.
+[^691]: Inserted by No I of the FA of 20 June 2014 (Violations of the Duty of Care and to Report by Air Carriers, Information Systems), in force since 1 Oct. 2015 (AS 2015 3023; BBl 2013 2561).
+[^692]: Inserted by Annex No 1 of the FA of 25 Sept. 2015, in force since 1 March 2019 (AS 2016 3101, 2018 2855; BBl 2014 7991).
+[^693]: SR 142.31
+[^694]: Inserted by Annex No 1 of the FD of 25 Sept. 2020 on the Approval and Implementation of the Exchange of Notes between Switzerland and the EU on the Adoption of Regulation (EU) 2018/1240 establishing a European Travel Information and Authorisation System (ETIAS), in force since 15 June 2025 (AS 2025 346; BBl 2020 2885).
+[^695]: Comes into force at a later date (BBl 2020 7911; 2021 2999).
+[^696]: Inserted by No I of the FA of 14 June 2024 (Hardship Regulations in Domestic Violence Cases), in force since 1 Jan. 2025 (AS 2024 713; BBl 2023 2418, 2851).
+[^697]: The amendments may be consulted under AS 2007 5437.
+[^698]: FCD of 24 Oct. 2007
+[^699]: Art. 2 let. a of the O of 26 Nov. 2008 (AS 2008 5405 Art. 2 let. a).
+[^700]: AS 2013 4375; BBl 2010 4455, 2011 7325
+[^701]: SR 0.362.31
+[^702]: SR 0.362.1
+[^703]: SR 0.362.32
+[^704]: SR 0.362.33
+[^705]: SR 0.362.311
+[^706]: SR 0.142.392.68
+[^707]: SR 0.362.32
+[^708]: SR 0.142.393.141
+[^709]: SR 0.142.395.141
+[^710]: SR 0.142.392.682
+[^711]: [BS 1 121; AS 1949 221; 1987 1665; 1988 332; 1990 1587 Art. 3 para. 2; 1991 362 No II 11, 1034 No III; 1995 146; 1999 1111, 2262 Annex No 1; 2000 1891 No IV 2; 2002 685 No I 1, 701 No I 1, 3988 Annex No 3; 2003 4557 Annex No II 2; 2004 1633 No I 1, 4655 No I 1; 2005 5685 Annex No 2; 2006 979 Art. 2 No 1, 1931 Art. 18 No 1, 2197 Annex No 3, 3459 Annex No 1, 4745; 2007 359 Annex No 1]
+[^712]: The amendments may be consulted under AS 2007 5437.
