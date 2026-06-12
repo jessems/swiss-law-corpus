@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/361"
 title: "Accord du 13 mai 2021 entre le Conseil fédéral suisse et le Gouvernement de la République italienne sur la reconnaissance mutuelle en matière d'échange de permis de conduire (avec annexe)"
 lang: "fr"
-version: "2023-03-31"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/361/20230331/fr/xml/fedlex-data-admin-ch-eli-cc-2021-361-20230331-fr-xml-15.xml"
+version: "2026-06-13"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/361/20260613/fr/xml/fedlex-data-admin-ch-eli-cc-2021-361-20260613-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -20,7 +20,7 @@ Conclu le 13 mai 2021
 
 Entré en vigueur par échange de notes le 12 juin 2021
 
-(État le 31 mars 2023)
+(État le 13 juin 2026)
 
 Le Conseil fédéral suisse<br>et<br>le Gouvernement de la République italienne,<br>ci-après dénommés «Parties»,
 
@@ -87,7 +87,7 @@ La procédure visée au premier alinéa nécessite la présentation, en plus des
 
 ###### Art. 6
 
-Les titulaires de permis de conduire suisses ne peuvent échanger leurs permis de conduire sans passer d’examen théorique et pratique en vertu du premier alinéa de l’art. 4 que s’ils sont domiciliés en Italie depuis moins de quatre ans au moment du dépôt de la demande d’échange.
+Les titulaires de permis de conduire suisses ne peuvent échanger leurs permis de conduire sans passer d’examen théorique et pratique en vertu du premier alinéa de l’art. 4 que s’ils sont domiciliés en Italie depuis moins de six ans au moment du dépôt de la demande d’échange.[^3]
 
 Les titulaires de permis de conduire italiens ne peuvent échanger leurs permis de conduire sans passer d’examen théorique et pratique en vertu du premier alinéa de l’art. 4 que s’ils sont domiciliés en Suisse depuis moins de cinq ans au moment du dépôt de la demande d’échange. Les situations particulières demeurent réservées.
 
@@ -154,7 +154,7 @@ Tout litige concernant l’application ou l’application du présent Accord ser
 
 Le présent Accord, y compris les annexes techniques qui en font partie intégrante, entrera en vigueur le 12 juin 2021, pour autant que chacune des Parties ait notifié à l’autre Partie l’accomplissement des procédures nécessaires à l’entrée en vigueur de l’Accord selon son propre ordre juridique. Dans le cas contraire, il entrera en vigueur le jour de la réception de la seconde des deux notifications par lesquelles les Parties s’informent officiellement de l’achèvement de leurs procédures internes respectives prévues à cet effet.
 
-L’Accord restera valable cinq (5) ans, sauf si l’une des Parties notifie à l’autre Partie son intention d’y mettre fin six mois avant la date d’expiration prévue, et pourra être modifié par écrit par consentement mutuel. À partir d’un an avant son échéance, les Parties engageront les consultations relatives à son renouvellement.
+L’Accord restera valable cinq (5) ans, sauf si l’une des Parties notifie à l’autre Partie son intention d’y mettre fin six mois avant la date d’expiration prévue, et pourra être modifié par écrit par consentement mutuel. À partir d’un an avant son échéance, les Parties engageront les consultations relatives à son renouvellement[^4].
 
 *En foi de quoi,* les représentants soussignés, dûment autorisés par leurs gouvernements respectifs, ont signé le présent Accord.
 
@@ -408,7 +408,7 @@ pour l’échange des permis de conduire établis en Suisse contre des permis it
 | A1 (âge du conducteur: à partir de 16 ans) | A1 |
 | A (avec l’indication «*35 kW*» au point 12 <br>du permis) | A2 |
 | A | A |
-| A2[^3] | – |
+| A2[^5] | – |
 | B1 | B1 |
 | B | B |
 | BE | BE |
@@ -418,7 +418,7 @@ pour l’échange des permis de conduire établis en Suisse contre des permis it
 | CE | CE |
 | D1 | D1 |
 | D1E | D1E |
-| D2[^4] | – |
+| D2[^6] | – |
 | D | D<sup>**</sup> |
 | DE | DE |
 | F | –<sup>***</sup> |
@@ -458,7 +458,7 @@ pour l’échange des permis de conduire établis en Italie contre des permis
 
 *Note:* toutes les catégories suisses (sauf la M) autorisent la conduite des véhicules des catégories F, G et M
 
-| [Bild] | Eidgenössisches Departement für Umwelt, Verkehr, Energie und Kommunikation UVEK Département fédéral de l’environnement, des transports, de l’énergie et de la communication DETEC Dipartimento federale dell’ambiente, dei trasporti, dell’energia e delle comunicazioni DATEC **Bundesamt für Strassen ASTRA/Office fédéral des routes OFROU/Ufficio federale delle strade USTRA** Abteilung Strassenverkehr, Bereich Fahrzeugführer- und Fahrzeugregister Division Circulation routière, Registres des conducteurs et des véhicules Divisione Circolazione stradale, Registri dei conducenti e dei veicoli Postadresse/Adresse postale/Indirizzo postale: CH-3003 Bern Standortadresse/Emplacement/Sede: Weltpoststrasse 5, 3015 Bern Tel. +41 058 462 94 11, Fax +41 058 462 23 03 info@astra.admin.ch <br>www.astra.admin.ch |
+| [Bild] | Eidgenössisches Departement für Umwelt, Verkehr, Energie und Kommunikation UVEK Département fédéral de l’environnement, des transports, de l’énergie et de la communication DETEC Dipartimento federale dell’ambiente, dei trasporti, dell’energia e delle comunicazioni DATEC **Bundesamt für Strassen ASTRA/Office fédéral des routes OFROU/Ufficio federale delle strade USTRA** Abteilung Strassenverkehr, Bereich Fahrzeugführer- und Fahrzeugregister Division Circulation routière, Registres des conducteurs et des véhicules Divisione Circolazione stradale, Registri dei conducenti e dei veicoli Postadresse/Adresse postale/Indirizzo postale: CH-3003 Bern Standortadresse/Emplacement/Sede: Weltpoststrasse 5, 3015 Bern Tel. +41 058 462 94 11, Fax +41 058 462 23 03 info@astra.admin.ch <br> www.astra.admin.ch |
 |---|---|
 
 **Liste über die im Strassenverkehr zuständigen kantonalen Zulassungsbehörden der Schweiz**
@@ -510,5 +510,7 @@ CH-3003 Bern/Berne/Berna 30.4.2015
 
 [^1]: RS 0.741.10
 [^2]: [RO 2016 2221]
-[^3]: La catégorie A2 se retrouve seulement sur certains modèles suisses au format papier et ne correspond à aucune catégorie italienne.
-[^4]: La catégorie D2 se retrouve seulement sur certains modèles suisses au format papier et ne correspond à aucune catégorie italienne.
+[^3]: Nouvelle teneur selon l’art. 1 de l’Ac. du 4 nov. 2025, en vigueur depuis le 13 juin 2026 (RO 2026 122).
+[^4]: L’Ac. a été renouvelé pour 5 ans supplémentaires à compter du 13 juin 2026 et restera valable jusqu’au 12 juin 2031 (RO 2026 122 art. 2).
+[^5]: La catégorie A2 se retrouve seulement sur certains modèles suisses au format papier et ne correspond à aucune catégorie italienne.
+[^6]: La catégorie D2 se retrouve seulement sur certains modèles suisses au format papier et ne correspond à aucune catégorie italienne.
