@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/361"
 title: "Accordo del 13 maggio 2021 tra il Consiglio federale svizzero e il Governo della Repubblica Italiana per il riconoscimento reciproco in materia di conversione di patenti di guida (con all.)"
 lang: "it"
-version: "2023-03-31"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/361/20230331/it/xml/fedlex-data-admin-ch-eli-cc-2021-361-20230331-it-xml-15.xml"
+version: "2026-06-13"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/361/20260613/it/xml/fedlex-data-admin-ch-eli-cc-2021-361-20260613-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -18,7 +18,7 @@ Accordo <br>tra il Consiglio federale svizzero e <br>il Governo della Repubblica
 
 Adottato il 13 maggio 2021<br>Entrato in vigore mediante scambio di note il 12 giugno 2021
 
-(Stato 31 marzo 2023)
+(Stato 13 giugno 2026)
 
 Il Consiglio federale svizzero<br>e<br>il Governo della Repubblica Italiana,<br>di seguito denominati «Parti»,
 
@@ -85,7 +85,7 @@ Per la procedura di cui al primo capoverso sarà necessario presentare, oltre al
 
 ###### Art. 6
 
-I titolari di patenti di guida svizzere possono convertire le proprie patenti senza sostenere esami teorici e pratici ai sensi del primo capoverso dell’articolo 4 solo se al momento della presentazione dell’istanza di conversione sono residenti in Italia da meno di quattro anni.
+I titolari di patenti di guida svizzere possono convertire le proprie patenti senza sostenere esami teorici e pratici ai sensi del primo capoverso dell’articolo 4 solo se al momento della presentazione dell’istanza di conversione sono residenti in Italia da meno di sei anni.[^3]
 
 I titolari di patenti di guida italiane possono convertire le proprie patenti senza sostenere esami teorici e pratici ai sensi del primo capoverso dell’articolo 4 solo se al momento della presentazione dell’istanza di conversione sono residenti in Svizzera da meno di cinque anni. Sono fatte salve situazioni particolari.
 
@@ -152,7 +152,7 @@ Qualsiasi controversia nell’interpretazione e/o applicazione del presente Acco
 
 L’Accordo, di cui gli allegati tecnici sono parte integrante, entrerà in vigore il 12 giugno 2021 a condizione che entro la predetta data le Parti si siano notificate reciprocamente l’adempimento delle procedure previste dai rispettivi ordinamenti per l’entrata in vigore dell’Accordo stesso. In caso contrario, il presente Accordo entrerà in vigore il giorno della data di ricezione della seconda delle due notifiche con le quali le Parti si saranno comunicate ufficialmente il completamento delle rispettive procedure interne previste a tale scopo.
 
-Il presente Accordo rimarrà valido per cinque (5) anni a meno che una delle Parti non notifichi all’altra la sua intenzione di porvi fine sei mesi prima della data prevista per la cessazione e potrà essere modificato per iscritto per mutuo consenso. A partire da un anno prima della scadenza, le Parti avvieranno consultazioni in merito al suo rinnovo.
+Il presente Accordo rimarrà valido per cinque (5) anni a meno che una delle Parti non notifichi all’altra la sua intenzione di porvi fine sei mesi prima della data prevista per la cessazione e potrà essere modificato per iscritto per mutuo consenso. A partire da un anno prima della scadenza, le Parti avvieranno consultazioni in merito al suo rinnovo[^4].
 
 *In fede di che,* i sottoscritti Rappresentanti, debitamente autorizzati hanno firmato il presente Accordo.
 
@@ -406,7 +406,7 @@ per la conversione delle patenti di guida rilasciate in Svizzera in patenti ital
 | A1 (età del conducente: dal compimento dei 16 anni in poi) | A1 |
 | A (con annotazione *«35kW»* al punto 12 della patente) | A2 |
 | [tab]A | A |
-| [tab]A2[^3] | – |
+| [tab]A2[^5] | – |
 | [tab]B1 | B1 |
 | [tab]B | B |
 | [tab]BE | BE |
@@ -416,7 +416,7 @@ per la conversione delle patenti di guida rilasciate in Svizzera in patenti ital
 | [tab]CE | CE |
 | [tab]D1 | D1 |
 | [tab]D1E | D1E |
-| [tab]D2[^4] | – |
+| [tab]D2[^6] | – |
 | [tab]D | D** |
 | [tab]DE | DE |
 | [tab]F | –*** |
@@ -487,7 +487,7 @@ Aperçu des autorités d’immatriculation cantonales de la Suisse compétents e
 | [Bild] **SO** | Solothurn | Motorfahrzeugkontrolle des Kantons Solothurn | Postfach | CH-4512 Bellach | +41 32 627 66 66 | +41 32 627 66 99 | mfk@mfk.so.ch | DE |
 | [Bild] **SZ** | Schwyz | Verkehrsamt Kanton Schwyz | Schlagstrasse 82 Postfach 3214 | CH-6431 Schwyz | +41 41 819 21 56 | +41 41 819 21 78 | vasz@sz.ch | DE |
 | [Bild] **TG** | Thurgau | Strassenverkehrsamt des Kantons Thurgau | Moosweg 7a, Postfach | CH-8501 Frauenfeld | +41 58 345 36 36 | +41 58 345 36 39 | info@stva.tg.ch | DE |
-| [Bild] **TI** | Ticino | Sezione cantonale della circolazione Ticino | Ala Munda, Casella postale | CH-6528 Camorino | +41 91 814 97 00 | +41 91 814 91 09 | di-sc@ti.ch | IT |
+| [Bild] **TI** | Ticino | Sezione cantonale della circolazione Ticino | Ala Munda, <br>Casella postale | CH-6528 Camorino | +41 91 814 97 00 | +41 91 814 91 09 | di-sc@ti.ch | IT |
 | [Bild] **UR** | Uri | Amt für Strassen- und Schiffsverkehr Uri | Gotthardstrasse 77a | CH-6460 Altdorf | +41 41 875 28 13 |  | assv@ur.ch | DE |
 | [Bild] **VD** | Vaud | Service des automobiles et de la navigation du canton de Vaud | La Blécherette Avenue du Grey 110 | CH-1014 Lausanne | +41 21 316 82 10 | +41 21 316 82 11 | info.auto@vd.ch | FR |
 | [Bild] **VS** | Valais | Service de la circulation routière et de la navigation du canton de Valais | Avenue de France71 | CH-1951 Sion | +41 27 606 71 00 | +41 27 607 01 33 | scn_sion@ admin.vs.ch | FR/DE |
@@ -506,5 +506,7 @@ RU = Rumantsch/Rätoromanisch/Romanche/Romancio
 
 [^1]: RS 0.741.10
 [^2]: [RU 2016 2221]
-[^3]: La categoria A2 è presente solo in alcuni modelli svizzeri cartacei e comunque non corrisponde ad alcuna categoria italiana.
-[^4]: La categoria D2 è presente solo in alcuni modelli svizzeri cartacei e comunque non corrisponde ad alcuna categoria italiana.
+[^3]: Nuovo testo giusta l’art. 1 dell’Acc. del 4 nov. 2025, in vigore dal 13 giu. 2026 (RU 2026 122).
+[^4]: L’Acc. è rinnovato per altri cinque anni decorrenti dal 13 giu. 2026 e resterà in vigore fino al 12 giu. 2031 (RU 2026 122 art. 2).
+[^5]: La categoria A2 è presente solo in alcuni modelli svizzeri cartacei e comunque non corrisponde ad alcuna categoria italiana.
+[^6]: La categoria D2 è presente solo in alcuni modelli svizzeri cartacei e comunque non corrisponde ad alcuna categoria italiana.

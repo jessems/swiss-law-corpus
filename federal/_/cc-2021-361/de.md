@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2021/361"
 title: "Abkommen vom 13. Mai 2021 zwischen dem Schweizerischen Bundesrat und der Regierung der Republik Italien über die gegenseitige Anerkennung und den Umtausch von Führerausweisen (mit Anhang)"
 lang: "de"
-version: "2023-03-31"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/361/20230331/de/xml/fedlex-data-admin-ch-eli-cc-2021-361-20230331-de-xml-15.xml"
+version: "2026-06-13"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2021/361/20260613/de/xml/fedlex-data-admin-ch-eli-cc-2021-361-20260613-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -20,7 +20,7 @@ Abgeschlossen am 13. Mai 2021
 
 In Kraft getreten durch Notenaustausch am 12. Juni 2021
 
-(Stand am 31. März 2023)
+(Stand am 13. Juni 2026)
 
 Der Schweizerische Bundesrat <br>und
 
@@ -89,7 +89,7 @@ Für das Verfahren gemäss dem ersten Absatz ist neben den gemäss der innerstaa
 
 ###### Art. 6
 
-Inhaber und Inhaberinnen von schweizerischen Führerausweisen können ihre Führerausweise nur dann nach Artikel 4 Absatz 1 umtauschen, ohne eine theoretische und praktische Prüfung ablegen zu müssen, wenn sie zum Zeitpunkt des Einreichens des Umtauschgesuchs ihren Wohnsitz seit weniger als vier Jahren in Italien haben.
+Inhaber und Inhaberinnen von schweizerischen Führerausweisen können ihre Führerausweise nur dann nach Artikel 4 Absatz 1 umtauschen, ohne eine theoretische und praktische Prüfung ablegen zu müssen, wenn sie zum Zeitpunkt des Einreichens des Umtauschgesuchs ihren Wohnsitz seit weniger als sechs Jahren in Italien haben.[^3]
 
 Inhaber und Inhaberinnen von italienischen Führerausweisen können ihre Führerausweise nur dann nach Artikel 4 Absatz 1 umtauschen, ohne eine theoretische und praktische Prüfung ablegen zu müssen, wenn sie ihren Wohnsitz seit weniger als fünf Jahren in der Schweiz haben. Besondere Situationen bleiben ausgenommen.
 
@@ -156,7 +156,7 @@ Meinungsverschiedenheiten, die sich aus der Auslegung oder Durchführung dieses 
 
 Das Abkommen, dessen technische Anhänge integrierender Bestandteil sind, wird am 12. Juni 2021 in Kraft treten, sofern sich die Parteien bis zu diesem Datum gegenseitig den Abschluss der von der jeweiligen Rechtsordnung für das Inkrafttreten dieses Abkommens vorgesehenen erforderlichen Verfahren notifiziert haben. Ansonsten wird dieses Abkommen am Datum des Erhalts der zweiten der beiden Mitteilungen in Kraft treten, mit welchen die Parteien sich den Abschluss der diesbezüglichen internen Genehmigungsverfahren offiziell mitgeteilt haben werden.
 
-Dieses Abkommen bleibt für fünf (5) Jahre in Kraft, es sei denn, eine der Parteien teilt der anderen sechs Monate vor dem vorgesehenen Beendigungsdatum ihre Absicht mit, das Abkommen zu beenden, und kann in gegenseitigem Einverständnis schriftlich geändert werden. Ab einem Jahr vor dem Ablauf des Abkommens nehmen die Parteien Beratungen über eine Verlängerung auf.
+Dieses Abkommen bleibt für fünf (5) Jahre in Kraft, es sei denn, eine der Parteien teilt der anderen sechs Monate vor dem vorgesehenen Beendigungsdatum ihre Absicht mit, das Abkommen zu beenden, und kann in gegenseitigem Einverständnis schriftlich geändert werden. Ab einem Jahr vor dem Ablauf des Abkommens nehmen die Parteien Beratungen über eine Verlängerung auf.[^4]
 
 *Zu Urkund dessen* haben die ordnungsgemäss bevollmächtigten Vertreter dieses Abkommen unterzeichnet.
 
@@ -410,7 +410,7 @@ für den Umtausch von in der Schweiz ausgestellten Führerausweisen in italienis
 | A1 (Alter der Fahrzeugführers/der Fahrzeugführerin: <br>nach Vollendung des 16. Altersjahres) | A1 |
 | A (mit Vermerk *«35kW»* unter Punkt 12. <br>des Führerausweises) | A2 |
 | A | A |
-| A2[^3] | – |
+| A2[^5] | – |
 | B1 | B1 |
 | B | B |
 | BE | BE |
@@ -420,7 +420,7 @@ für den Umtausch von in der Schweiz ausgestellten Führerausweisen in italienis
 | CE | CE |
 | D1 | D1 |
 | D1E | D1E |
-| D2[^4] | – |
+| D2[^6] | – |
 | D | D<sup>**</sup> |
 | DE | DE |
 | F | –<sup>***</sup> |
@@ -512,5 +512,7 @@ CH-3003 Bern/Berne/Berna 30.4.2015
 
 [^1]: SR 0.741.10
 [^2]: [AS 2016 2221]
-[^3]: Die Kategorie A2 ist nur auf einigen schweizerischen Papierführerausweisen aufgeführt und entspricht keiner italienischen Führerausweiskategorie.
-[^4]: Die Kategorie D2 ist nur auf einigen schweizerischen Papierführerausweisen aufgeführt und entspricht keiner italienischen Führerausweiskategorie.
+[^3]: Fassung gemäss Art. 1 des Abk. vom 4. Nov. 2025, in Kraft seit 13. Juni 2026 (AS 2026 122).
+[^4]: Befristung verlängert bis zum 12. Juni 2031 gemäss Art. 2 des Abk. vom 4. Nov. 2025, in Kraft seit 13. Juni 2026 (AS 2026 122).
+[^5]: Die Kategorie A2 ist nur auf einigen schweizerischen Papierführerausweisen aufgeführt und entspricht keiner italienischen Führerausweiskategorie.
+[^6]: Die Kategorie D2 ist nur auf einigen schweizerischen Papierführerausweisen aufgeführt und entspricht keiner italienischen Führerausweiskategorie.
