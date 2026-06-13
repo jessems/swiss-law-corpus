@@ -3,8 +3,8 @@ jurisdiction: "VD"
 number: "101.01"
 title: "CONSTITUTION du Canton de Vaud"
 lang: "fr"
-version: "2025-11-30"
-source: "https://prestations.vd.ch/pub/blv-publication/api/actes/6851a535-692c-4b95-8839-4030a19841e8/html"
+version: "2026-06-14"
+source: "https://prestations.vd.ch/pub/blv-publication/actes/consolide/101.01?id=f79b6681-185b-42a1-946d-55fb19430277"
 lexfind: "https://www.lexfind.ch/fe/de/tol/18476"
 format: "portal-html"
 ---
@@ -493,6 +493,8 @@ le peuple du Canton de Vaud se donne la Constitution suivante :
 - a. par la prévention de l'exclusion professionnelle et sociale;
 - b. par une aide sociale en principe non remboursable;
 - c. par des mesures de réinsertion.
+
+<sup>2</sup> Chaque travailleur a droit à un salaire qui lui assure un niveau de vie décent. Pour ce faire, l'État institue un salaire minimum applicable en principe à tous les secteurs économiques.
 
 ###### Art. 61 Intégration des personnes handicapées
 
