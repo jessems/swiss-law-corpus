@@ -4,8 +4,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2025/565"
 title: "Ordinanza del 20 agosto 2025 sui prodotti fitosanitari (OPF)"
 short: "OPF"
 lang: "it"
-version: "2025-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2025/565/20251201/it/xml/fedlex-data-admin-ch-eli-cc-2025-565-20251201-it-xml.xml"
+version: "2026-06-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2025/565/20260615/it/xml/fedlex-data-admin-ch-eli-cc-2025-565-20260615-it-xml-1.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordinanza <br>sui prodotti fitosanitari
 
 (OPF)
 
-del 20 agosto 2025 (Stato 1° dicembre 2025)
+del 20 agosto 2025 (Stato 15 giugno 2026)
 
 Il Consiglio federale svizzero,
 
@@ -762,7 +762,7 @@ Per lo smaltimento, lo stoccaggio, l’immissione sul mercato e l’uso di prodo
 
 <sup>4</sup> L’obbligo di annuncio non si applica ai prodotti fitosanitari importati per uso personale.
 
-# Sezione 10: Omologazione intesa a fronteggiare una situazione d’emergenza
+### Sezione 10: Omologazione intesa a fronteggiare una situazione d’emergenza
 
 ###### Art. 56 Principio
 
@@ -800,7 +800,7 @@ Il Servizio di omologazione definisce nell’omologazione su quali superfici o c
 
 Il Servizio di omologazione informa le autorità cantonali di esecuzione sulle omologazioni in situazione d’emergenza.
 
-## Sezione 11: Relazioni dei test e degli studi e protezione delle relazioni
+### Sezione 11: Relazioni dei test e degli studi e protezione delle relazioni
 
 ###### Art. 61 Elenco delle relazioni dei test e degli studi
 
@@ -1847,7 +1847,16 @@ Allegato 3
   - – le informazioni di cui agli articoli 33 e 34 del regolamento (CE) n. 1107/2009[^75];
   - – le informazioni di cui all’allegato del regolamento (UE) n. 284/2013[^76]; e
   - – l’informazione sulla classificazione ed etichettatura prevista del prodotto fitosanitario secondo l’articolo 70.
-- 1.1.2 Per i prodotti fitosanitari contenenti nanomateriali di cui all’articolo 2 capoverso 2 lettera q OPChim[^77], il fascicolo deve inoltre contenere le informazioni di cui all’allegato 3 numero 1.2.3.
+- 1.1.2
+  Per i prodotti fitosanitari contenenti nanomateriali di cui all**’**articolo 2 capoverso 2 lettera q OPChim[^77], il fascicolo deve inoltre contenere le informazioni seguenti:
+  - – la composizione del nanomateriale;
+  - – la forma delle particelle;
+  - – la grandezza media dei granuli; e
+  - –
+    se disponibili:
+    - 1. la distribuzione dimensionale numerica,
+    - 2. il rapporto superficie-volume, e
+    - 3. lo stato di aggregazione, il rivestimento e la funzionalizzazione di superficie.
 - 1.1.3 Le espressioni e gli atti normativi qui appresso utilizzati nell’allegato del regolamento (UE) n. 284/2013 hanno gli equivalenti seguenti:
 
 | UE | Svizzera |
@@ -1860,10 +1869,10 @@ Allegato 3
 | Direttiva (CE) n. 2010/63/CE | Legge del 16 dicembre 2005[^78] sulla protezione degli animali |
 | Direttiva (CE) n. 2004/10/CE | Ordinanza del 18 maggio 2005[^79] sulla buona prassi di laboratorio |
 
-### 1.2. Fascicolo per le sostanze attive, i fitoprotettori e i sinergizzanti contenuti nel prodotto fitosanitario
+### 1.2 Fascicolo per le sostanze attive, i fitoprotettori e i sinergizzanti contenuti nel prodotto fitosanitario
 
 - 1.2.1
-  Il fascicolo per ogni sostanza attiva, fitoprotettore e sinergizzante contenuto nel prodotto fitosanitario, che è considerato approvato ma non è ancora contenuto in alcun prodotto fitosanitario omologato o per cui esiste una protezione delle relazioni ai sensi degli articoli 72–74, deve contenere:
+  Il fascicolo per ogni sostanza attiva, fitoprotettore e sinergizzante contenuto nel prodotto fitosanitario, che è considerato approvato ma non è ancora contenuto in alcun prodotto fitosanitario omologato o per cui esiste una protezione delle relazioni ai sensi degli articoli 62–65, deve contenere:
   - – le informazioni riportate nell’articolo 8 del regolamento (CE) n. 1107/2009; e
   - – le informazioni riportate nell’allegato del regolamento (EU) n. 283/2013[^80] secondo le corrispondenti linee guida dell’UE.
 - 1.2.2 Qualora l’approvazione della sostanza attiva, del fitoprotettore o sinergizzante sia già stata rinnovata una volta nell’UE, deve essere presentato il relativo fascicolo per il rinnovo secondo i regolamenti (CE) n. 1107/2009 e (UE) n. 283/2103. Fa stato la versione di entrambi i regolamenti in vigore al momento della presentazione del fascicolo da parte del richiedente nel corrispondente Stato membro dell’UE.
@@ -1898,7 +1907,7 @@ Il fascicolo allegato alla domanda di rinnovo dell’omologazione di un prodotto
 - – i dati necessari all’identificazione e alla caratterizzazione del prodotto fitosanitario, compresa la sua composizione completa; e
 - – i dati necessari all’identificazione e alla caratterizzazione di tutte le sostanze attive, tutti i fitoprotettori e i sinergizzanti contenuti nel prodotto fitosanitario.
 
-### 2.2. Fascicolo per le sostanze attive, i fitoprotettori e i sinergizzanti contenuti nel prodotto fitosanitario
+### 2.2 Fascicolo per le sostanze attive, i fitoprotettori e i sinergizzanti contenuti nel prodotto fitosanitario
 
 Il fascicolo per ogni sostanza attiva, fitoprotettore e sinergizzante contenuto nel prodotto fitosanitario deve includere le informazioni di cui all’articolo 6 del regolamento di esecuzione (UE) n. 2020/1740[^82].
 
@@ -1906,7 +1915,7 @@ Il fascicolo per ogni sostanza attiva, fitoprotettore e sinergizzante contenuto 
 
 In deroga ai numeri 1.1 e 1.2, nei tipi di domanda seguenti per il fascicolo sono necessarie solo le informazioni riportate nelle tabelle sottostanti:
 
-- A: Omologazione di un nuovo prodotto o prodotto identico a un prodotto fitosanitario già omologato per il quale non è ancora scaduta la protezione delle relazioni.
+- A: Omologazione di un nuovo prodotto o prodotto identico a un prodotto fitosanitario già omologato per il quale è scaduta la protezione delle relazioni.
 - B: Estensione dell’omologazione di un prodotto fitosanitario.
 - C: Estensione dell’omologazione per un uso minore secondo l’articolo 17.
 - EK: Modifica della classificazione e dell’etichettatura di un prodotto fitosanitario già omologato a causa di un adeguamento delle disposizioni determinanti per la classificazione e l’etichettatura.
@@ -1946,7 +1955,7 @@ In deroga ai numeri 1.1 e 1.2, nei tipi di domanda seguenti per il fascicolo son
 | 8 Residui in o su prodotti, derrate alimentari e alimenti per animali trattati | x | x |  |  |  |  |
 | 9 Destino e comportamento <br>nell’ambiente | x | x |  |  |  |  |
 | 10 Effetti sugli organismi <br>non bersaglio | x | x |  |  |  |  |
-| 11 Classificazione ed etichettatura |  |  |  | x |  |  |
+| 11 Classificazione ed etichettatura | x |  |  | x |  | x |
 
 Allegato 4
 
@@ -1994,7 +2003,7 @@ Allegato 6
 
 # Indicazioni sugli imballaggi dei prodotti fitosanitari
 
-## 1. Indicazioni sull’etichetta o stampate sulla confezione
+## 1 Indicazioni sull’etichetta o stampate sulla confezione
 
 1. Ogni imballaggio di un prodotto fitosanitario deve recare in modo chiaramente leggibile e indelebile, su un’etichetta o stampate sulla confezione, le seguenti indicazioni:
 
@@ -2007,7 +2016,7 @@ Allegato 6
   - – in per cento del peso e in grammi per litro: per gli altri preparati liquidi e gel,
   - – in per cento del volume e in per cento del peso per i gas,
   - – numero di unità attive per il volume o il peso o qualsiasi altra unità di misura pertinente, come ad esempio le unità formanti colonie per grammo (ufc/g), per i microrganismi;
-- 1.5.
+- 1.5
   la quantità netta di prodotto fitosanitario espressa come segue:
   - – in grammi o chilogrammi per i preparati solidi,
   - – in grammi, chilogrammi, millilitri o litri per i gas,
@@ -2026,9 +2035,10 @@ Allegato 6
 - 1.17 tutti i dati di cui all’articolo 14 e i dati necessari in base alla classificazione;
 - 1.18 l’indicazione di uso non professionale, se il prodotto fitosanitario è stato omologato per questa categoria.
 
-## 2. Indicazioni sul foglio illustrativo
+## 2 Indicazioni sul foglio illustrativo
 
-- 2. Se la superficie disponibile sull’imballaggio non è sufficiente, le seguenti indicazioni possono essere riportate su un foglio illustrativo:
+Se la superficie disponibile sull’imballaggio non è sufficiente, le seguenti indicazioni possono essere riportate su un foglio illustrativo:
+
 - 2.1
   le condizioni d’uso secondo l’omologazione, in particolare i requisiti, la quantità ammessa per uso, se del caso compresa la quantità massima ammessa per ettaro e il numero massimo ammesso di applicazioni all’anno; la quantità ammessa per uso è espressa come segue:
   - – per i prodotti destinati all’uso professionale in quantità per ettaro,
@@ -2051,55 +2061,68 @@ Allegato 7
 
 I seguenti organismi ausiliari sono approvati fino alle date menzionate per i seguenti usi previsti e alle seguenti condizioni e restrizioni:
 
-| Nome comune,<br>numero d’identificazione | Descrizione | Organismo <br>da combattere | Scadenza <br>dell’approvazione | Uso previsto, condizioni <br>e restrizioni | Sostanza attiva a basso rischio |
-|---|---|---|---|---|---|
-| Adalia bipunctata | Coleottero predatore | Insetti | 01.07.2036 | insetticida | x |
-| Amblyseius californicus | Acaro predatore | Acari | 01.07.2038 | insetticida | x |
-| Amblyseius degenerans | Acaro predatore | Acari | 01.07.2036 | insetticida | x |
-| Anisopteromalus calandrae | Imenottero parassita | Insetti | 01.02.2031 | insetticida<br>solo in locali di stoccaggio <br>e per la lavorazione |  |
-| Anthocoris nemoralis | Cimice predatrice | Insetti | 01.07.2036 | insetticida | x |
-| Aphelinus abdominalis | Imenottero parassita | Insetti | 01.07.2031 | insetticida<br>solo in serra |  |
-| Aphidius colemani | Imenottero parassita | Insetti | 01.07.2031 | insetticida<br>solo in serra |  |
-| Aphidius ervi | Imenottero parassita | Insetti | 01.07.2031 | insetticida<br>solo in serra |  |
-| Aphidius matricariae | Imenottero parassita | Insetti | 01.01.2031 | insetticida<br>solo in serra |  |
-| Aphidoletes aphidimyza | Dittero predatore | Insetti | 01.07.2032 | insetticida<br>solo in serra |  |
-| Chrysoperla carnea | Neurottero predatore | Insetti | 01.02.2036 | insetticida | x |
-| Coccophagus scutellaris | Imenottero parassita | Insetti | 01.01.2032 | insetticida<br>solo in serra |  |
-| Cryptolaemus montrouzieri | Coleottero predatore | Insetti | 01.07.2036 | insetticida | x |
-| Dacnusa sibirica | Imenottero parassita | Insetti | 01.07.2032 | insetticida<br>solo in serra |  |
-| Diglyphus isaea | Imenottero parassita | Insetti | 01.07.2030 | insetticida<br>solo in serra |  |
-| Encarsia formosa | Imenottero parassita | Insetti | 01.01.2032 | insetticida<br>solo in serra |  |
-| Ephedrus cerasicola | Imenottero parassita | Insetti | 01.01.2032 | insetticida<br>solo in serra |  |
-| Eretmocerus eremicus | Imenottero parassita | Insetti | 01.07.2032 | insetticida<br>solo in serra |  |
-| Eretmocerus mundus | Imenottero parassita | Insetti | 01.07.2033 | insetticida<br>solo in serra |  |
-| Eupeodes corollae | Dittero predatore | Insetti | 01.01.2033 | insetticida | x |
-| Feltiella acarisuga | Cecidomide predatrice | Insetti | 01.07.2033 | insetticida<br>solo in serra |  |
-| Habrobracon hebetor | Imenottero parassita | Insetti | 01.07.2033 | insetticida<br>solo per la protezione delle scorte |  |
-| Heterorhabditis bacteriophora | Nematode entomoparassita | Nematodi | 01.07.2037 | insetticida | x |
-| Heterorhabditis megidis | Nematode entomoparassita | Nematodi | 01.07.2037 | insetticida | x |
-| Heterorhabditis downesi | Nematode entomoparassita | Nematodi | 01.07.2037 | insetticida | x |
-| Lariophagus distinguendus | Imenottero parassita | Insetti | 01.07.2033 | insetticida<br>solo per la protezione delle scorte |  |
-| Leptomastidea abnormis | Imenottero parassita | Insetti | 01.07.2033 | insetticida<br>solo in serra |  |
-| Leptomastix dactylopii | Imenottero parassita | Insetti | 01.07.2033 | insetticida<br>solo in serra |  |
-| Macrolophus pigmaeus | Cimice predatrice | Insetti | 01.01.2037 | insetticida | x |
-| Metaphycus helvolus | Imenottero parassita | Insetti | 01.07.2034 | insetticida<br>solo in serra |  |
-| Microterys flavus | Imenottero parassita | Insetti | 01.07.2034 | insetticida<br>solo in serra |  |
-| Neoseiulus cucumeris (sinonimo: Amblyseius cucumeris) | Acaro predatore | Acari | 01.01.2034 | insetticida<br>solo in serra |  |
-| Orius laevigatus | Cimice predatrice | Insetti | 01.07.2034 | insetticida<br>solo in serra |  |
-| Orius majusculus | Cimice predatrice | Insetti | 01.07.2034 | insetticida<br>solo in serra |  |
-| Phasmarhabditis hermaphrodita | Nematode parassita <br>di molluschi | Nematodi | 01.07.2037 | molluschicida | x |
-| Phytoseiulus persimilis | Acaro predatore | Acari | 01.07.2038 | insetticida | x |
-| Praon volucre | Imenottero parassita | Insetti | 01.01.2034 | insetticida<br>solo in serra |  |
-| Pseudaphycus maculipennis | Imenottero parassita | Insetti | 01.07.2035 | insetticida<br>solo in serra |  |
-| Rodolia cardinalis | Coleottero predatore | Insetti | 01.07.2035 | insetticida<br>solo in serra |  |
-| Steinernema carpocapsae all strain | Nematode entomoparassita | Nematodi | 01.07.2035 | insetticida |  |
-| Steinernema feltiae | Nematode entomoparassita | Nematodi | 01.07.2038 | insetticida | x |
-| Stratiolaelaps scimitus | Acaro predatore | Acari | 01.01.2035 | insetticida<br>solo in serra |  |
-| Transeius montdorensis<br>(sinonimi: Amblyseius montdorensis e Typhlodromips montdorensis) | Acaro predatore | Acari | 01.07.2035 | insetticida, acaricida<br>solo in serra |  |
-| Trichogramma brassicae Bezdenko | Imenottero parassita | Insetti | 01.07.2038 | insetticida | x |
-| Trichogramma cacoeciae | Imenottero parassita | Insetti | 01.07.2038 | insetticida | x |
-| Trichogramma evanescens | Imenottero parassita | Insetti | 01.07.2035 | insetticida<br>solo in locali di stoccaggio o in serra |  |
-| Typhlodromips swirskii | Acaro predatore | Acari | 01.07.2035 | insetticida<br>solo in serra |  |
+| Nome comune,<br>numero d’identificazione | Descrizione | Organismo <br>da combattere | Uso previsto, condizioni <br>e restrizioni | Sostanza attiva a basso rischio |
+|---|---|---|---|---|
+| Adalia bipunctata | Coleottero predatore | Insetti | insetticida | x |
+| Amblyseius andersoni | Acaro predatore | Acari | insetticida, acaricida |  |
+| Amblyseius californicus | Acaro predatore | Acari | insetticida | x |
+| Amblyseius degenerans | Acaro predatore | Acari | insetticida | x |
+| Anagyrus vladimiri | Imenottero parassita | Insetti | insetticida |  |
+| Anastatus bifasciatus | Imenottero parassita | Insetti | insetticida |  |
+| Anisopteromalus calandrae | Imenottero parassita | Insetti | insetticida<br>solo in locali di stoccaggio e per la lavorazione |  |
+| Anthocoris nemoralis | Cimice predatrice | Insetti | insetticida | x |
+| Aphelinus abdominalis | Imenottero parassita | Insetti | insetticida<br>solo in serra |  |
+| Aphidius colemani | Imenottero parassita | Insetti | insetticida<br>solo in serra |  |
+| Aphidius ervi | Imenottero parassita | Insetti | insetticida<br>solo in serra |  |
+| Aphidius matricariae | Imenottero parassita | Insetti | insetticida<br>solo in serra |  |
+| Aphidoletes aphidimyza | Dittero predatore | Insetti | insetticida<br>solo in serra |  |
+| Aphytis melinus | Imenottero parassita | Insetti | Insetticida<br>solo in serra |  |
+| Cephalonomia tarsalis | Imenottero parassita | Insetti | insetticida<br>solo in locali di stoccaggio e per la lavorazione |  |
+| Chrysoperla carnea | Neurottero predatore | Insetti | insetticida | x |
+| Chrysoperla lucasina | Neurottero predatore | Insetti | insetticida |  |
+| Coccophagus scutellaris | Imenottero parassita | Insetti | insetticida<br>solo in serra |  |
+| Cryptolaemus montrouzieri | Coleottero predatore | Insetti | insetticida | x |
+| Dacnusa sibirica | Imenottero parassita | Insetti | insetticida<br>solo in serra |  |
+| Diglyphus isaea | Imenottero parassita | Insetti | insetticida<br>solo in serra |  |
+| Encarsia citrina | Imenottero parassita | Insetti | insetticida<br>solo in serra |  |
+| Encarsia formosa | Imenottero parassita | Insetti | insetticida<br>solo in serra |  |
+| Ephedrus cerasicola | Imenottero parassita | Insetti | insetticida<br>solo in serra |  |
+| Eretmocerus eremicus | Imenottero parassita | Insetti | insetticida<br>solo in serra |  |
+| Eretmocerus mundus | Imenottero parassita | Insetti | insetticida<br>solo in serra |  |
+| Eupeodes corollae | Dittero predatore | Insetti | insetticida | x |
+| Exochomus quadripustulatus | Dittero predatore | Insetti | insetticida |  |
+| Feltiella acarisuga | Cecidomide predatrice | Insetti | insetticida<br>solo in serra |  |
+| Habrobracon hebetor | Imenottero parassita | Insetti | insetticida<br>solo in locali di stoccaggio e per la lavorazione |  |
+| Heterorhabditis bacteriophora | Nematode entomoparassita | Nematodi | insetticida | x |
+| Heterorhabditis downesi | Nematode entomoparassita | Nematodi | insetticida | x |
+| Heterorhabditis megidis | Nematode entomoparassita | Nematodi | insetticida | x |
+| Lariophagus distinguendus | Imenottero parassita | Insetti | insetticida<br>solo in locali di stoccaggio |  |
+| Leptomastidea abnormis | Imenottero parassita | Insetti | insetticida<br>solo in serra |  |
+| Leptomastix dactylopii | Imenottero parassita | Insetti | insetticida<br>solo in serra |  |
+| Macrolophus pigmaeus | Cimice predatrice | Insetti | insetticida | x |
+| Metaphycus helvolus | Imenottero parassita | Insetti | insetticida<br>solo in serra |  |
+| Micromus angulatus | Neurottero predatore | Insetti | insetticida |  |
+| Microterys flavus | Imenottero parassita | Insetti | insetticida<br>solo in serra |  |
+| Neoseiulus cucumeris<br>(sinonimo: Amblyseius cucumeris) | Acaro predatore | Acari | insetticida<br>solo in serra |  |
+| Orius laevigatus | Cimice predatrice | Insetti | insetticida<br>solo in serra |  |
+| Orius majusculus | Cimice predatrice | Insetti | insetticida<br>solo in serra |  |
+| Phasmarhabditis hermaphrodita | Nematode parassita di molluschi | Nematodi | molluschicida | x |
+| Phytoseiulus persimilis | Acaro predatore | Acari | insetticida | x |
+| Praon volucre | Imenottero parassita | Insetti | insetticida<br>solo in serra |  |
+| Pronematus ubiquitus | Acaro predatore | Acari | Acaricida<br>solo in serra |  |
+| Pseudaphycus maculipennis | Imenottero parassita | Insetti | insetticida<br>solo in serra |  |
+| Rodolia cardinalis | Coleottero predatore | Insetti | insetticida<br>solo in serra |  |
+| Sphaerophoria rueppellii | Dittero predatore | Insetti | insetticida |  |
+| Steinernema carpocapsae | Nematode entomoparassita | Nematodi | insetticida |  |
+| Steinernema feltiae | Nematode entomoparassita | Nematodi | insetticida | x |
+| Stratiolaelaps scimitus | Acaro predatore | Acari | insetticida<br>solo in serra |  |
+| Transeius montdorensis<br>(sinonimi: Amblyseius montdorensis e Typhlodromips montdorensis) | Acaro predatore | Acari | insetticida, acaricida<br>solo in serra |  |
+| Trichogramma brassicae Bezdenko | Imenottero parassita | Insetti | insetticida | x |
+| Trichogramma cacoeciae | Imenottero parassita | Insetti | insetticida | x |
+| Trichogramma evanescens | Imenottero parassita | Insetti | insetticida<br>solo in locali di stoccaggio o in serra |  |
+| Trichopria drosophilae | Imenottero parassita | Insetti | insetticida |  |
+| Trissolcus basalis | Imenottero parassita | Insetti | Insetticida<br>solo in serra |  |
+| Typhlodromips swirskii | Acaro predatore | Acari | insetticida<br>solo in serra |  |
 
 Allegato 8
 
@@ -2126,7 +2149,8 @@ Allegato 9
 
 # Condizioni per l’uso di prodotti fitosanitari nelle zone d’insediamento
 
-- [tab] Nelle zone d’insediamento possono essere usati solo i prodotti fitosanitari e i coadiuvanti che soddisfano le condizioni seguenti:
+Nelle zone d’insediamento possono essere usati solo i prodotti fitosanitari e i coadiuvanti che soddisfano le condizioni seguenti:
+
 - 1 Non contengono alcuna sostanza attiva approvata come sostanza candidata alla sostituzione; fanno eccezione le sostanze attive autorizzate nell’agricoltura biologica secondo l’ordinanza emanata dal Dipartimento federale dell’economia, della formazione e della ricerca sulla base dell’articolo 11 capoverso 2 dell’ordinanza del 22 settembre 1997[^95] sull’agricoltura biologica.
 - 2
   Secondo l’allegato I parti 2–5 del regolamento (CE) n. 1272/2008[^96] non sono classificati o non vanno classificati in una delle categorie seguenti:
@@ -2196,7 +2220,7 @@ Le seguenti ordinanze sono modificate come segue:
 [^39]: RS 916.151
 [^40]: Cfr. nota a piè di pagina relativa all’art. 4 cpv. 1 lett. a.
 [^41]: RS 813.11
-[^42]: Entra in vigore il 1° gen. 2027 (art. 152 cpv. 2)
+[^42]: Entra in vigore il 1° gen. 2027 (art. 152 cpv. 2).
 [^43]: RS 813.11
 [^44]: RS 814.81
 [^45]: RS 814.201
