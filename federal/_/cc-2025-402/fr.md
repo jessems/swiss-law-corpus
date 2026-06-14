@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2025/402"
 title: "Ordonnance du 28 mai 2025 sur le bureau de notification pour les médicaments vitaux à usage humain"
 lang: "fr"
-version: "2026-01-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2025/402/20260115/fr/xml/fedlex-data-admin-ch-eli-cc-2025-402-20260115-fr-xml.xml"
+version: "2026-06-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2025/402/20260615/fr/xml/fedlex-data-admin-ch-eli-cc-2025-402-20260615-fr-xml.xml"
 format: "akn"
 ---
 
@@ -12,7 +12,7 @@ format: "akn"
 
 Ordonnance<br>sur le bureau de notification pour les médicaments vitaux à usage humain
 
-du 28 mai 2025 (État le 15 janvier 2026)
+du 28 mai 2025 (État le 15 juin 2026)
 
 Le Conseil fédéral suisse,
 
@@ -35,31 +35,50 @@ Sont réputés vitaux les médicaments à usage humain autorisés par l’Instit
 
 # Section 2 Notification
 
-###### Art. 2 Obligation de notifier
-
-<sup>1</sup> Les titulaires d’autorisations qui mettent sur le marché des médicaments à usage humain contenant un des principes actifs mentionnés en annexe doivent notifier au bureau de notification toute pénurie ou rupture de stock de médicaments vitaux à usage humain, prévisible ou imprévisible, qui durera vraisemblablement plus de quatorze jours.
-
-<sup>2</sup> Ils doivent notifier le dosage concerné d’une forme galénique et à partir de quand il sera vraisemblablement de nouveau disponible à la livraison.
-
-<sup>3</sup> Une pénurie ou une rupture de stock ne doit pas être notifiée si elle concerne seulement une taille d’emballage d’un dosage donné d’une forme galénique qu’on peut remplacer par une autre taille.
-
-<sup>4</sup> Les notifications doivent être faites dans les cinq jours ouvrables à compter du moment où le titulaire de l’autorisation en a eu connaissance.
-
-###### Art. 3 Contenu et forme de la notification
+###### Art. 2[^2] Obligation de notifier
 
 <sup>1</sup>
 
-Le titulaire de l’autorisation doit notamment notifier les informations suivantes:
+Les titulaires d’autorisations qui mettent sur le marché des médicaments à usage humain contenant un des principes actifs mentionnés en annexe doivent notifier au bureau de notification:
 
-- a. le nom, l’adresse et un interlocuteur;
+- a. le niveau des stocks de médicaments;
+- b. les pénuries ou les ruptures de stock de médicaments vitaux à usage humain, prévisibles ou imprévisibles, qui dureront vraisemblablement plus de quatorze jours.
+
+<sup>2</sup> Ils doivent notifier le niveau des stocks chaque semaine. L’Office fédéral pour l’approvisionnement économique du pays peut décider de modifier la fréquence à laquelle le niveau des stocks doit être notifié.
+
+<sup>3</sup> Les titulaires d’autorisations doivent notifier les pénuries ou les ruptures de stock dans les cinq jours ouvrables à compter du moment où ils en ont eu connaissance. Ne sont pas soumises à l’obligation de notifier les pénuries ou les ruptures de stock qui concernent seulement une taille d’emballage d’un dosage donné d’une forme galénique remplaçable par une autre taille.
+
+###### Art. 3[^3] Contenu des notifications
+
+<sup>1</sup>
+
+Les titulaires d’autorisations doivent notifier les informations suivantes:
+
+- a. leur nom, leur adresse et un interlocuteur;
 - b. le numéro d’autorisation et le code article international du médicament à usage humain;
 - c. la désignation exacte du médicament à usage humain, y compris le principe actif, la forme galénique, le dosage et la taille de l’emballage;
-- d. les faits, y compris leurs causes, les services concernés en Suisse et à l’étranger, le niveau actuel des stocks et les ventes passées et escomptées;
-- e. l’existence de médicaments équivalents en Suisse ou à l’étranger;
-- f. le début, la durée et l’ampleur de la pénurie ou de la rupture de stock;
-- g les mesures prises ou prévues en lien avec la pénurie ou la rupture de stock.
+- d. les variations et le niveau actuel des stocks ainsi que les ventes passées;
+- e. les dates des prochaines livraisons et les quantités attendues.
 
-<sup>2</sup> La notification doit être faite par l’intermédiaire du système d’information du bureau de notification (Plateforme des produits thérapeutiques). Si, pour des raisons techniques, l’utilisation de la Plateforme des produits thérapeutiques est impossible, les informations doivent être transmises par un autre moyen électronique ou par voie postale.
+<sup>2</sup>
+
+Elles doivent en outre préciser les circonstances des pénuries ou des ruptures de stock qu’elles notifient, notamment:
+
+- a. leur cause et leur ampleur;
+- b. leur début et leur durée probable;
+- c. les services concernés en Suisse et à l’étranger;
+- d. l’existence de médicaments équivalents en Suisse ou à l’étranger;
+- e. les mesures prises ou prévues pour y remédier.
+
+###### Art. 3a[^4] Transmission
+
+<sup>1</sup> Les notifications doivent être transmises par l’intermédiaire du système d’information du bureau de notification (Plateforme des produits thérapeutiques).
+
+<sup>2</sup> L’exploitant de la Plateforme des produits thérapeutiques fournit une interface.
+
+<sup>3</sup> Si, pour des raisons techniques, l’utilisation de la Plateforme des produits thérapeutiques est impossible, les informations doivent être transmises au moyen d’un autre support électronique ou par voie postale.
+
+<sup>4</sup> Les titulaires d’autorisations peuvent confier la transmission des données à des tiers.
 
 ###### Art. 4 Signalement de pénuries ou de ruptures de stock
 
@@ -119,7 +138,7 @@ Les données provenant de la Plateforme des produits thérapeutiques peuvent uni
 
 ###### Art. 9 Communication de données à l’Institut suisse des produits thérapeutiques
 
-Le bureau de notification donne au personnel de l’Institut suisse des produits thérapeutiques un accès en ligne aux données suivantes, si celui-ci en a besoin pour traiter des demandes en vertu de l’art. 9*b*, al. 2, de la loi du 15 décembre 2000 sur les produits thérapeutiques (LPTh)[^2]:
+Le bureau de notification donne au personnel de l’Institut suisse des produits thérapeutiques un accès en ligne aux données suivantes, si celui-ci en a besoin pour traiter des demandes en vertu de l’art. 9*b*, al. 2, de la loi du 15 décembre 2000 sur les produits thérapeutiques (LPTh)[^5]:
 
 - a. les données relatives aux pénuries et aux ruptures de stock de médicaments à usage humain soumis à l’obligation de notifier;
 - b. les évaluations et les recommandations du domaine Produits thérapeutiques sur la situation en matière d’approvisionnement;
@@ -139,7 +158,7 @@ Le bureau de notification donne au personnel de l’organisation d’entraide de
 
 Les services suivants doivent donner au bureau de notification un accès en ligne aux données ci-après:
 
-- a. l’institution visée à l’art. 67, al. 3, LPTh[^3] (Refdata): toutes les données de l’institution;
+- a. l’institution visée à l’art. 67, al. 3, LPTh[^6] (Refdata): toutes les données de l’institution;
 - b. Helvecura: les données concernant l’état actuel et l’état visé des stocks ainsi que les ventes des médicaments à usage humain répertoriés sur la Plateforme des produits thérapeutiques.
 
 <sup>2</sup> Le bureau de notification ne peut accéder à ces données que s’il en a besoin pour accomplir son mandat légal, notamment pour effectuer les préparatifs et prendre les mesures d’intervention nécessaires.
@@ -170,7 +189,7 @@ Le Département fédéral de l’économie, de la formation et de la recherche p
 
 ###### Art. 17 Abrogation d’un autre acte
 
-L’ordonnance du 12 août 2015 sur le bureau de notification pour les médicaments vitaux à usage humain[^4] est abrogée.
+L’ordonnance du 12 août 2015 sur le bureau de notification pour les médicaments vitaux à usage humain[^7] est abrogée.
 
 ###### Art. 18 Entrée en vigueur
 
@@ -403,6 +422,9 @@ Annexe
 | * Les codes ATC (codes des principes actifs figurant dans le *Anatomical Therapeutic**Chemical**Classification System*) peuvent être consultés en anglais (version officielle) sur le site du Centre collaborateur de l’OMS pour la méthodologie sur les statistiques pharmaceutiques à l’adresse suivante: www.whocc.no > ATC/DDD Index. La répartition des produits reflète les codes ATC attribués par l’Institut suisse des produits thérapeutiques. |  |  |
 
 [^1]: RS 531
-[^2]: RS 812.21
-[^3]: RS 812.21
-[^4]: [RO 2015 2895; 2017 3179 ch. I 1; 2021 132 annexe ch. 29; 2022 568 annexe 2 ch. II 67; 2023 735 annexe 2 ch. II 33, 802]
+[^2]: Nouvelle teneur selon le ch. I de l’O du 6 mai 2026, en vigueur depuis le 15 juin 2026 (RO 2026 208).
+[^3]: Nouvelle teneur selon le ch. I de l’O du 6 mai 2026, en vigueur depuis le 15 juin 2026 (RO 2026 208).
+[^4]: Introduit par le ch. I de l’O du 6 mai 2026, en vigueur depuis le 15 juin 2026 (RO 2026 208).
+[^5]: RS 812.21
+[^6]: RS 812.21
+[^7]: [RO 2015 2895; 2017 3179 ch. I 1; 2021 132 annexe ch. 29; 2022 568 annexe 2 ch. II 67; 2023 735 annexe 2 ch. II 33, 802]
