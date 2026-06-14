@@ -3,8 +3,8 @@ jurisdiction: "TG"
 number: "101"
 title: "Verfassung des Kantons Thurgau"
 lang: "de"
-version: "2019-05-20"
-source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/101/versions/2498/show_as_json"
+version: "2026-06-15"
+source: "https://www.rechtsbuch.tg.ch/api/de/texts_of_law/101/versions/3035/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/17412"
 format: "lexwork"
 ---
@@ -15,7 +15,7 @@ Verfassung des Kantons Thurgau
 
 (KV)
 
-vom 16.03.1987 (Stand 20.05.2019)
+vom 16.03.1987 (Stand 15.06.2026)
 
 # 1. Stellung des Kantons
 
@@ -165,11 +165,13 @@ vom 16.03.1987 (Stand 20.05.2019)
 
 ###### § 23 Volksabstimmung über Finanzbeschlüsse
 
-<sup>1</sup> Beschlüsse des Grossen Rates, die neue einmalige Ausgaben von mehr als Fr. 3'000'000 oder neue jährlich wiederkehrende Ausgaben von mehr als Fr. 600'000 vorsehen, unterliegen der Volksabstimmung.
+<sup>1</sup> Beschlüsse des Grossen Rates, die neue einmalige Ausgaben von mehr als Fr. 6'000'000 oder neue jährlich wiederkehrende Ausgaben von mehr als Fr. 1'200'000 vorsehen, unterliegen der Volksabstimmung. \*
 
-<sup>2</sup> Beschlüsse, die neue einmalige Ausgaben von mehr als Fr. 1'000'000 oder neue jährlich wiederkehrende Ausgaben von mehr als Fr. 200'000 vorsehen, unterliegen der Volksabstimmung, wenn 2'000 Stimmberechtigte dies innert drei Monaten seit der Veröffentlichung verlangen.
+<sup>2</sup> Beschlüsse, die neue einmalige Ausgaben von mehr als Fr. 2'000'000 oder neue jährlich wiederkehrende Ausgaben von mehr als Fr. 400'000 vorsehen, unterliegen der Volksabstimmung, wenn 2'000 Stimmberechtigte dies innert drei Monaten seit der Veröffentlichung verlangen. \*
 
 <sup>3</sup> Beschlüsse über Ausgaben, die durch Bundesrecht oder durch Gesetz in Zweck und Umfang notwendig vorbestimmt sind, unterliegen nicht der Volksabstimmung.
+
+<sup>4</sup> Das Gesetz kann dem Grossen Rat oder dem Regierungsrat die endgültige Befugnis zu Ausgaben übertragen, sofern die Ermächtigung auf ein bestimmtes Gebiet beschränkt ist. Ermächtigungen des Regierungsrates müssen betreffend Inhalt und Umfang im Gesetz bestimmt werden. \*
 
 ###### § 24 Volksabstimmung über weitere Beschlüsse
 
@@ -355,7 +357,7 @@ vom 16.03.1987 (Stand 20.05.2019)
 
 <sup>2</sup> Er beschliesst über die Aufnahme von Krediten oder Darlehen und über Erwerb oder Veräusserung von dinglichen Rechten an Grundstücken bis zu Fr. 500'000.
 
-<sup>3</sup> Er beschliesst über neue einmalige Ausgaben bis zu Fr. 100'000 und über neue jährlich wiederkehrende Ausgaben bis zu Fr. 20'000.
+<sup>3</sup> Er beschliesst über neue einmalige Ausgaben bis zu Fr. 200'000 und über neue jährlich wiederkehrende Ausgaben bis zu Fr. 40'000. \*
 
 ###### § 46 Vertretung, Leitung, Aufsicht
 
@@ -771,6 +773,9 @@ ABl. 50/1989
 | § 18 Abs. 1 | 07.03.1991 | 01.08.1991 | geändert | ABl. 12/1991 |
 | § 20 Abs. 1, 5. | 17.06.2009 | 01.01.2011 | aufgehoben | ABl. 26/2009 |
 | § 20 Abs. 1, 6. | 27.04.2011 | 01.01.2012 | geändert | ABl. 18/2011 |
+| § 23 Abs. 1 | 22.10.2025 | 15.06.2026 | geändert | ABl. 44/2025 |
+| § 23 Abs. 2 | 22.10.2025 | 15.06.2026 | geändert | ABl. 44/2025 |
+| § 23 Abs. 4 | 22.10.2025 | 15.06.2026 | eingefügt | ABl. 44/2025 |
 | § 27 Abs. 4 | 27.10.2010 | 01.03.2011 | geändert | ABl. 49/2010 |
 | § 27 Abs. 5 | 27.10.2010 | 01.03.2011 | aufgehoben | ABl. 49/2010 |
 | § 29 Abs. 2 | 09.06.1999 | 01.11.2000 | geändert | ABl. 23/1999 |
@@ -778,6 +783,7 @@ ABl. 50/1989
 | § 30 | 13.08.2008 | 01.06.2009 | geändert | ABl. 34/2008 |
 | § 32 | 20.12.2000 | 01.06.2004 | Titel geändert | ABl. 1/2001 |
 | § 38 Abs. 2 | 17.06.2009 | 01.01.2011 | geändert | ABl. 26/2009 |
+| § 45 Abs. 3 | 22.10.2025 | 15.06.2026 | geändert | ABl. 44/2025 |
 | § 49 | 20.12.2000 | 01.06.2004 | geändert | ABl. 1/2001 |
 | § 50 Abs. 3 | 20.12.2000 | 01.06.2004 | geändert | ABl. 1/2001 |
 | § 51 Abs. 2 | 20.12.2000 | 01.06.2004 | geändert | ABl. 1/2001 |
