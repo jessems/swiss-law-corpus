@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2025/402"
 title: "Verordnung vom 28. Mai 2025 über die Meldestelle für lebenswichtige Humanarzneimittel"
 lang: "de"
-version: "2026-01-15"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2025/402/20260115/de/xml/fedlex-data-admin-ch-eli-cc-2025-402-20260115-de-xml.xml"
+version: "2026-06-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2025/402/20260615/de/xml/fedlex-data-admin-ch-eli-cc-2025-402-20260615-de-xml.xml"
 format: "akn"
 ---
 
@@ -12,7 +12,7 @@ format: "akn"
 
 Verordnung<br>über die Meldestelle für lebenswichtige <br>Humanarzneimittel
 
-vom 28. Mai 2025 (Stand am 15. Januar 2026)
+vom 28. Mai 2025 (Stand am 15. Juni 2026)
 
 Der Schweizerische Bundesrat,
 
@@ -35,31 +35,50 @@ Als lebenswichtig gelten vom Schweizerischen Heilmittelinstitut zugelassene Huma
 
 # 2. Abschnitt: Meldung
 
-###### Art. 2 Meldepflicht
-
-<sup>1</sup> Die Inhaberinnen der Zulassung eines Humanarzneimittels, das einen im Anhang aufgeführten Wirkstoff enthält, müssen der Meldestelle sowohl voraussehbare als auch nicht voraussehbare Versorgungsengpässe oder Lieferunterbrüche von lebenswichtigen Humanarzneimitteln melden, sofern der Engpass oder Unterbruch voraussichtlich mehr als vierzehn Tage dauert.
-
-<sup>2</sup> Sie müssen melden, welche Dosierungsstärke einer Darreichungsform betroffen ist und wann diese voraussichtlich wieder lieferbar ist.
-
-<sup>3</sup> Nicht gemeldet werden müssen Versorgungsengpässe oder Lieferunterbrüche, wenn lediglich die Packungsgrösse einer bestimmten Dosierungsstärke einer Darreichungsform betroffen ist und diese durch eine andere Packungsgrösse ersetzt werden kann.
-
-<sup>4</sup> Die Meldungen müssen innerhalb von fünf Arbeitstagen, nachdem die Zulassungsinhaberin Kenntnis vom Versorgungsengpass oder Lieferunterbruch erhalten hat, erfolgen.
-
-###### Art. 3 Inhalt und Form der Meldung
+###### Art. 2[^2] Meldepflicht
 
 <sup>1</sup>
 
-Die Zulassungsinhaberin muss insbesondere Folgendes melden:
+Die Inhaberinnen der Zulassung von Humanarzneimitteln, die einen im Anhang aufgeführten Wirkstoff enthalten, müssen der Meldestelle Folgendes melden:
 
-- a. Name und Adresse sowie eine Ansprechperson;
+- a. Lagerbestand der Arzneimittel;
+- b. voraussehbare und nicht voraussehbare Versorgungsengpässe und Lieferunterbrüche betroffener Arzneimittel, sofern der Engpass oder Unterbruch voraussichtlich mehr als vierzehn Tage dauert.
+
+<sup>2</sup> Sie müssen den Lagerbestand wöchentlich melden. Das Bundesamt für wirtschaftliche Landesversorgung kann verfügen, dass der Bestand häufiger oder weniger häufig gemeldet werden muss.
+
+<sup>3</sup> Die Zulassungsinhaberinnen müssen Versorgungsengpässe und Lieferunterbrüche innerhalb von fünf Arbeitstagen nach Kenntnisnahme melden. Von der Meldepflicht ausgenommen sind Versorgungsengpässe und Lieferunterbrüche, wenn nur die Packungsgrösse einer bestimmten Dosierungsstärke einer Darreichungsform betroffen ist und diese durch eine andere Packungsgrösse ersetzt werden kann.
+
+###### Art. 3[^3] Inhalt der Meldungen
+
+<sup>1</sup>
+
+Die Zulassungsinhaberinnen müssen Folgendes melden:
+
+- a. ihren Namen und ihre Adresse sowie eine Ansprechperson;
 - b. Zulassungsnummer und Handelsnummer des Humanarzneimittels;
-- c. genaue Bezeichnung des Humanarzneimittels, einschliesslich Wirkstoff, Darreichungsform, Dosierung und Packungsgrösse;
-- d. Sachverhalt, einschliesslich Ursachen, betroffener Stellen im In- und Ausland, aktueller Lagerbestände und historischer sowie erwarteter Absätze;
-- e. die Angabe, ob eine gleichwertige Alternative im In- oder Ausland vorhanden ist;
-- f. Beginn, Dauer und Ausmass des Versorgungsengpasses oder Lieferunterbruchs;
-- g. Massnahmen, die im Zusammenhang mit dem Versorgungsengpass oder Lieferunterbruch getroffen wurden oder geplant sind.
+- c. genaue Bezeichnung, Wirkstoff, Darreichungsform, Dosierungsstärke und Packungsgrösse des Humanarzneimittels;
+- d. Veränderungen des Lagerbestands, aktueller Lagerbestand und zurückliegende Absätze;
+- e. Zeitpunkt der nächsten Lieferungen und die erwarteten Mengen.
 
-<sup>2</sup> Die Meldung muss über das Informationssystem der Meldestelle (Heilmittelplattform) erfolgen. Kann die Heilmittelplattform aus technischen Gründen nicht genutzt werden, so müssen die Angaben auf einem anderen elektronischen Weg oder per Post übermittelt werden.
+<sup>2</sup>
+
+Sie müssen bei der Meldung von Versorgungsengpässen und Lieferunterbrüchen zusätzlich den Sachverhalt melden; dazu gehören insbesondere:
+
+- a. Ursache und Ausmass;
+- b. Beginn und voraussichtliche Dauer;
+- c. betroffene Stellen im In- und Ausland;
+- d. die Angabe, ob eine gleichwertige Alternative im In- oder Ausland vorhanden ist;
+- e. Massnahmen, die zur Behebung getroffen wurden oder geplant sind.
+
+###### Art. 3a[^4] Übermittlung
+
+<sup>1</sup> Die Meldungen müssen über das Informationssystem der Meldestelle (Heilmittelplattform) übermittelt werden.
+
+<sup>2</sup> Die Betreiberin der Heilmittelplattform stellt eine Schnittstelle zur Verfügung.
+
+<sup>3</sup> Kann die Heilmittelplattform aus technischen Gründen nicht genutzt werden, so müssen die Angaben auf einem anderen elektronischen Weg oder per Post übermittelt werden.
+
+<sup>4</sup> Die Zulassungsinhaberinnen können Dritte mit der Übermittlung beauftragen.
 
 ###### Art. 4 Hinweise auf Versorgungsengpässe und Lieferunterbrüche
 
@@ -119,7 +138,7 @@ Die Bekanntgabe von Daten der Heilmittelplattform ist nur zulässig an:
 
 ###### Art. 9 Datenbekanntgabe an das Schweizerische Heilmittelinstitut
 
-Die Meldestelle gibt den Mitarbeiterinnen und Mitarbeitern des Schweizerischen Heilmittelinstituts, die folgenden Daten, die sie zur Bearbeitung von Gesuchen nach Artikel 9*b*Absatz 2 des Heilmittelgesetzes vom 15. Dezember 2000[^2] (HMG) benötigen, im Abrufverfahren bekannt:
+Die Meldestelle gibt den Mitarbeiterinnen und Mitarbeitern des Schweizerischen Heilmittelinstituts, die folgenden Daten, die sie zur Bearbeitung von Gesuchen nach Artikel 9*b*Absatz 2 des Heilmittelgesetzes vom 15. Dezember 2000[^5] (HMG) benötigen, im Abrufverfahren bekannt:
 
 - a. Daten zu Versorgungsengpässen und Lieferunterbrüchen von Humanarzneimitteln, die der Meldepflicht unterliegen;
 - b. Beurteilungen und Empfehlungen des Fachbereichs Heilmittel über die Versorgungslage;
@@ -139,7 +158,7 @@ Die Meldestelle gibt den Mitarbeiterinnen und Mitarbeitern der Selbsthilfeorgani
 
 Die folgenden Stellen müssen der Meldestelle die nachstehenden Daten im Abrufverfahren bekanntgeben:
 
-- a. die Einrichtung nach Artikel 67 Absatz 3 HMG[^3] (Refdata): sämtliche Daten der Einrichtung;
+- a. die Einrichtung nach Artikel 67 Absatz 3 HMG[^6] (Refdata): sämtliche Daten der Einrichtung;
 - b. die Helvecura: die Daten zu Ist- und Sollständen sowie zum Absatz von Humanarzneimitteln, die auf der Heilmittelplattform erfasst sind.
 
 <sup>2</sup> Die Meldestelle darf nur Daten abrufen, wenn sie diese benötigt, um ihren gesetzlichen Auftrag zu erfüllen, insbesondere um die erforderlichen Vorbereitungs- und Interventionsmassnahmen zu treffen.
@@ -170,7 +189,7 @@ Das Eidgenössische Departement für Wirtschaft, Bildung und Forschung kann den 
 
 ###### Art. 17 Aufhebung anderer Erlasse
 
-Die Verordnung vom 12. August 2015[^4] über die Meldestelle für lebenswichtige Humanarzneimittel wird aufgehoben.
+Die Verordnung vom 12. August 2015[^7] über die Meldestelle für lebenswichtige Humanarzneimittel wird aufgehoben.
 
 ###### Art. 18 Inkrafttreten
 
@@ -403,6 +422,9 @@ Anhang
 | * Der ATC-Code (Code des Wirkstoffs im «Anatomical Therapeutic Chemical Classification System») kann in der offiziellen englischen Fassung auf der Website des *Collaborating Centre for Drug Statistics Methodology* der Weltgesundheitsorganisation (WHO) unter folgender Adresse abgerufen werden: www.whocc.no > ATC/DDD Index. Die Zuteilung der Produkte folgt der ATC-Einteilung des Schweizerischen Heilmittelinstituts. |  |  |
 
 [^1]: SR 531
-[^2]: SR 812.21
-[^3]: SR 812.21
-[^4]: [AS 2015 2895; 2017 3179 Ziff. I 1; 2021 132 Anhang Ziff. 29; 2022 568 Anhang 2 Ziff. II 67; 2023 735 Anhang 2 Ziff. II 33, 802]
+[^2]: Fassung gemäss Ziff. I der V vom 6. Mai 2026, in Kraft seit 15. Juni 2026 (AS 2026 208).
+[^3]: Fassung gemäss Ziff. I der V vom 6. Mai 2026, in Kraft seit 15. Juni 2026 (AS 2026 208).
+[^4]: Eingefügt durch Ziff. I der V vom 6. Mai 2026, in Kraft seit 15. Juni 2026 (AS 2026 208).
+[^5]: SR 812.21
+[^6]: SR 812.21
+[^7]: [AS 2015 2895; 2017 3179 Ziff. I 1; 2021 132 Anhang Ziff. 29; 2022 568 Anhang 2 Ziff. II 67; 2023 735 Anhang 2 Ziff. II 33, 802]
