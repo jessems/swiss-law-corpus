@@ -4,8 +4,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2025/565"
 title: "Ordonnance du 20 août 2025 sur les produits phytosanitaires (OPPh)"
 short: "OPPh"
 lang: "fr"
-version: "2025-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2025/565/20251201/fr/xml/fedlex-data-admin-ch-eli-cc-2025-565-20251201-fr-xml.xml"
+version: "2026-06-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2025/565/20260615/fr/xml/fedlex-data-admin-ch-eli-cc-2025-565-20260615-fr-xml-1.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Ordonnance <br>sur les produits phytosanitaires
 
 (OPPh)
 
-du 20 août 2025 (État le 1<sup>er</sup> décembre 2025)
+du 20 août 2025 (État le 15 juin 2026)
 
 Le Conseil fédéral suisse,
 
@@ -303,7 +303,7 @@ Le cas échéant, elle énonce, pour l’utilisation du produit phytosanitaire, 
 
 <sup>3</sup> Si le produit phytosanitaire contient plusieurs substance actives, phytoprotecteurs ou synergistes, la durée de validité de l’homologation correspond à celle de l’approbation de la substance active, du phytoprotecteur ou du synergiste qui expire la première.
 
-### Section 3 <br>Homologation simplifiée et extension de l’homologation à des utilisations mineures
+### Section 3 Homologation simplifiée et extension de l’homologation à des utilisations mineures
 
 ###### Art. 16 Homologation simplifiée des produits phytosanitaires qui sont homologués dans un État membre de l’UE limitrophe de la Suisse
 
@@ -562,7 +562,7 @@ Il ne publie pas les informations concernant:
 
 <sup>2</sup> Il requiert du titulaire de l’homologation les données nécessaires au réexamen, y compris les informations pertinentes relatives aux substances actives, phytoprotecteurs, synergistes et coformulants contenus dans le produit phytosanitaire concerné, et fixe un délai approprié pour la livraison de ces informations.
 
-### Section 7 <br>Modification de l’homologation ainsi que retrait de l’homologation et interdiction d’utilisation
+### Section 7 Modification de l’homologation ainsi que retrait de l’homologation et interdiction d’utilisation
 
 ###### Art. 41 Modification de l’homologation
 
@@ -629,7 +629,7 @@ Le délai suivant la modification, le retrait ou l’expiration de l’homologat
 
 <sup>6</sup> Si le retrait de l’homologation concerne un produit phytosanitaire qui est appliqué sur des semences stockées comme réserves obligatoires en vertu de l’ordonnance du 26 janvier 2022 sur le stockage obligatoire de semences[^32], des délais plus longs que ceux visés aux al. 3 et 4 peuvent être fixés pour le produit phytosanitaire et les semences traitées.
 
-### Section 8 <br>Homologation de produits phytosanitaires contenant une substance active approuvée en tant que substance dont on envisage la substitution
+### Section 8 Homologation de produits phytosanitaires contenant une substance active approuvée en tant que substance dont on envisage la substitution
 
 ###### Art. 46
 
@@ -647,7 +647,7 @@ L’homologation n’est pas octroyée, étendue ou renouvelée si l’évaluati
 
 <sup>4</sup> Lors de l’évaluation comparative, il doit être tenu compte des conséquences sur l’homologation pour les utilisations mineures.
 
-### Section 9 <br>Homologation de produits phytosanitaires des États membres de l’UE
+### Section 9 Homologation de produits phytosanitaires des États membres de l’UE
 
 ###### Art. 47 Conditions d’homologation
 
@@ -774,10 +774,11 @@ Le service d’homologation peut octroyer une homologation pour des produits phy
 
 <sup>2</sup> Pour déterminer si les conditions sont remplies, il se fonde sur les informations dont il dispose.
 
-<sup>3</sup> Sont exclus d’une homologation d’urgence les produits phytosanitaires:
+<sup>3</sup>
 
-a. consistant en des organismes génétiquement modifiés ou en contenant;
+Sont exclus d’une homologation d’urgence les produits phytosanitaires:
 
+- a. consistant en des organismes génétiquement modifiés ou en contenant;
 - b.
   contenant des substances actives qui, conformément au règlement (CE) n<sup>o</sup> 1272/2008[^34], sont classées comme:
   - 1. cancérogènes de catégorie 1A,
@@ -899,7 +900,7 @@ Il retire la permission de vente si:
 
 <sup>6</sup> En cas de retrait visé à l’al. 3, let. b ou c, le service d’homologation détermine les délais prévus à l’art. 45 pour le stockage, l’élimination, la mise en circulation et l’utilisation du produit phytosanitaire.
 
-### Section 2 <br>Emballage et étiquetage ainsi que fiche de données de sécurité et publicité
+### Section 2 Emballage et étiquetage ainsi que fiche de données de sécurité et publicité
 
 ###### Art. 69 Emballage
 
@@ -995,7 +996,7 @@ Elle ne doit pas comprendre:
   - 3. par des enfants, ou
   - 4. à proximité de ceux-ci.
 
-# Section 3 Remise et utilisation
+### Section 3 Remise et utilisation
 
 ###### Art. 77 Remise
 
@@ -1045,7 +1046,7 @@ Les services cantonaux compétents peuvent exceptionnellement autoriser l’util
 
 <sup>5</sup> Si un service cantonal autorise l’utilisation en vertu de l’al. 4, il prend des mesures adéquates afin d’assurer la protection des utilisateurs des surfaces concernées.
 
-## Section 4 Conservation et obligations de retourner et de reprendre
+### Section 4 Conservation et obligations de retourner et de reprendre
 
 ###### Art. 82 Conservation
 
@@ -1061,13 +1062,13 @@ Les services cantonaux compétents peuvent exceptionnellement autoriser l’util
 
 <sup>3</sup> De petites quantités de produits phytosanitaires doivent être reprises gratuitement.
 
-## Section 5 Vol, perte et mise en circulation par erreur
+### Section 5 Vol, perte et mise en circulation par erreur
 
 ###### Art. 84
 
 L’art. 67 OChim[^47] s’applique en cas de vol, de perte ou de mise sur le marché par erreur de produits phytosanitaires. À cet égard, les produits phytosanitaires sont considérés, selon leur classification au sens de l’OChim, comme des substances et préparations du groupe 1 ou 2.
 
-## Section 6 Obligations de communiquer et d’enregistrer
+### Section 6 Obligations de communiquer et d’enregistrer
 
 ###### Art. 85 Obligations de communiquer
 
@@ -1110,13 +1111,13 @@ Les utilisateurs professionnels saisissent dans le SI PPh, par utilisation d’u
 - d. la surface traitée;
 - e. la plante cultivée traitée.
 
-## Section 7 Certificat d’homologation
+### Section 7 Certificat d’homologation
 
 ###### Art. 87
 
 Le service d’homologation délivre au titulaire de l’homologation, à sa demande, un certificat attestant que son produit phytosanitaire est homologué en Suisse.
 
-## Section 8 Importation
+### Section 8 Importation
 
 ###### Art. 88 Principe
 
@@ -1154,13 +1155,13 @@ Les semences traitées avec un produit phytosanitaire ou une substance de base n
 
 <sup>6</sup> Si les conditions d’importation ne sont plus remplies après l’importation des semences, le service d’homologation détermine les délais d’élimination, de stockage, de mise en circulation et d’utilisation des semences qui ont déjà été importées.
 
-## Section 9 Exportation
+### Section 9 Exportation
 
 ###### Art. 91
 
 L’ordonnance PIC du 10 novembre 2004[^51] et l’annexe 2.5, ch. 4, ORRChim[^52] s’appliquent à l’exportation de produits phytosanitaires.
 
-## Section 10 Dispositions particulières du service d’homologation
+### Section 10 Dispositions particulières du service d’homologation
 
 ###### Art. 92
 
@@ -1173,7 +1174,7 @@ Si un produit phytosanitaire présente un risque pour la santé humaine et anima
 
 <sup>2</sup> En cas de restriction visée à l’al. 1, let. b, les produits phytosanitaires pour lesquels les documents éventuellement exigés ne sont pas fournis lors de l’importation sont refoulés ou détruits.
 
-## Chapitre 4 <br>Communication d’informations confidentielles sur les produits phytosanitaires
+## Chapitre 4 Communication d’informations confidentielles sur les produits phytosanitaires
 
 ###### Art. 93
 
@@ -1199,7 +1200,7 @@ Sur demande, le service d’homologation communique les informations sur les pro
 
 # Titre 5 Organismes utiles
 
-# Chapitre 1 Approbation des organismes utiles
+## Chapitre 1 Approbation des organismes utiles
 
 ###### Art. 94 Principe
 
@@ -1531,7 +1532,7 @@ L’archivage des données saisies dans le système d’information est régi pa
 
 # Titre 10 Exécution
 
-# Chapitre 1 Confédération
+## Chapitre 1 Confédération
 
 ###### Art. 126 Service d’homologation et comité de pilotage
 
@@ -1773,7 +1774,7 @@ Les produits phytosanitaires qui ont été homologués avant l’entrée en vigu
 
 <sup>2</sup> Ne peuvent toutefois pas être utilisés dans les zones urbanisées les produits phytosanitaires et adjuvants dont l’étiquetage mentionne un des éléments énumérés à l’annexe 5, ch. 1.1, 1.2, let. a ou b, 2.1 ou 2.2, let. a ou b, OChim[^72].
 
-# Chapitre 4 Entrée en vigueur
+## Chapitre 4 Entrée en vigueur
 
 ###### Art. 152
 
@@ -1846,7 +1847,16 @@ Annexe 3
   - – les informations visées aux art. 33 et 34 du règlement (CE) n<sup>o</sup> 1107/2009[^75];
   - – les informations visées à l’annexe du règlement (UE) n<sup>o</sup> 284/2013[^76], et
   - – l’indication de la classification et de l’étiquetage envisagés du produit phytosanitaire conformément à l’art. 70.
-- 1.1.2 Pour les produits phytosanitaires contenant des nanomatériaux au sens de l’art. 2, al. 2, let. q, OChim[^77], le dossier doit en outre contenir les informations visées à l’annexe 3, ch. 1.2.3.
+- 1.1.2
+  Pour les produits phytosanitaires contenant des nanomatériaux au sens de l’art. 2, al. 2, let. q, OChim[^77], le dossier doit en outre contenir les informations suivantes:
+  - – la composition du nanomatériau;
+  - – la forme des particules;
+  - – leur grandeur moyenne, et
+  - –
+    lorsque ces informations sont disponibles:
+    - 1. la distribution granulométrique,
+    - 2. la surface spécifique en volume, et
+    - 3. l’état d’agrégation, le revêtement de surface et la fonctionnalisation de la surface.
 - 1.1.3 Afin d’interpréter correctement l’annexe du règlement (UE) n<sup>o</sup> 284/2013, on tiendra compte des équivalences suivantes:
 
 | UE | Suisse |
@@ -1862,9 +1872,9 @@ Annexe 3
 ### 1.2 Dossiers concernant les substances actives, phytoprotecteurs et synergistes contenus dans le produit phytosanitaire
 
 - 1.2.1
-  Le dossier concernant chaque substance active, phytoprotecteur et synergiste qui est contenu dans le produit phytosanitaire et qui est réputé approuvé, mais qui n’entre pas encore dans la composition d’un produit phytosanitaire homologué ou fait l’objet de la protection des rapports au sens des art. 72 à 74, doit contenir:
+  Le dossier concernant chaque substance active, phytoprotecteur et synergiste qui est contenu dans le produit phytosanitaire et qui est réputé approuvé, mais qui n’entre pas encore dans la composition d’un produit phytosanitaire homologué ou fait l’objet de la protection des rapports au sens des art. 62 à 65, doit contenir:
   - – les éléments prévus à l’art. 8 du règlement (CE) n<sup>o</sup> 1107/2009, et
-  - – les informations visées à l’annexe du règlement (UE) n<sup>o</sup> 283/2013[^80]<sup>,</sup> conformément aux documents d’orientation pertinents de l’UE.
+  - – les informations visées à l’annexe du règlement (UE) n<sup>o</sup> 283/2013[^80], conformément aux documents d’orientation pertinents de l’UE.
 - 1.2.2 Si l’approbation de la substance active, du phytoprotecteur ou du synergiste a déjà été renouvelée une fois dans l’UE, il y a lieu de déposer le dossier de renouvellement pertinent visé par règlement (CE) n<sup>o</sup> 1107/2009 et le règlement (UE) n<sup>o</sup> 283/2013. La version de ces deux règlements de l’UE qui était en vigueur au moment du dépôt du dossier par le demandeur dans un État membre de l’UE concerné est déterminante.
 - 1.2.3
   Pour les substances actives contenant des nanomatériaux au sens de l’art. 2, al. 2, let. q, OChim, le dossier doit en outre contenir les informations suivantes:
@@ -1905,7 +1915,7 @@ Le dossier concernant chaque substance active, phytoprotecteur et synergiste con
 
 En dérogation aux ch. 1.1 et 1.2, seules les indications mentionnées dans les tableaux ci-dessous sont nécessaires dans le dossier pour les types de demande suivants:
 
-- A: homologation d’un nouveau produit phytosanitaire ou d’un produit phytosanitaire identique à un autre déjà homologué pour lequel la période de protection des rapports n’est pas encore échue
+- A: homologation d’un nouveau produit phytosanitaire ou d’un produit phytosanitaire identique à un autre déjà homologué pour lequel la période de protection des rapports est échue
 - B: extension de l’homologation d’un produit phytosanitaire
 - C: extension de l’homologation d’un produit phytosanitaire pour une utilisation mineure au sens de l’art. 17
 - C&E: modification de la classification et de l’étiquetage d’un produit phytosanitaire déjà homologué en raison d’une modification des dispositions déterminantes en matière de classification et d’étiquetage
@@ -1945,7 +1955,7 @@ En dérogation aux ch. 1.1 et 1.2, seules les indications mentionnées dans les 
 | 8 Résidus dans ou sur les produits, denrées <br>alimentaires ou aliments pour animaux traités | x | x |  |  |  |  |
 | 9 Devenir et comportement <br>dans l’environnement | x | x |  |  |  |  |
 | 10 Effets sur les organismes non‑cibles | x | x |  |  |  |  |
-| 11 Classification et étiquetage |  |  |  | x |  |  |
+| 11 Classification et étiquetage | x |  |  | x |  | x |
 
 Annexe 4
 
@@ -2051,55 +2061,68 @@ Annexe 7
 
 Les organismes utiles suivants sont approuvés jusqu’à la date mentionnée ci-dessous pour l’utilisation suivante et sous réserve des conditions et restrictions suivantes:
 
-| Nom commun, <br>numéro d’identification | Description | Organisme <br>à combattre | Expiration <br>de l’approbation | Utilisation, conditions <br>et restrictions | Substance active à faible risque |
-|---|---|---|---|---|---|
-| Adalia bipunctata | Coléoptères prédateurs | Insectes | 01.07.2036 | Insecticide | x |
-| Amblyseius californicus | Acariens prédateurs | Acariens | 01.07.2038 | Insecticide | x |
-| Amblyseius degenerans | Acariens prédateurs | Acariens | 01.07.2036 | Insecticide | x |
-| Anisopteromalus calandrae | Hyménoptères parasites | Insectes | 01.02.2031 | Insecticide<br>Locaux de stockage et <br>de transformation seulement |  |
-| Anthocoris nemoralis | Punaises prédatrices | Insectes | 01.07.2036 | Insecticide | x |
-| Aphelinus abdominalis | Hyménoptères parasites | Insectes | 01.07.2031 | Insecticide<br>Serres seulement |  |
-| Aphidius colemani | Hyménoptères parasites | Insectes | 01.07.2031 | Insecticide<br>Serres seulement |  |
-| Aphidius ervi | Hyménoptères parasites | Insectes | 01.07.2031 | Insecticide<br>Serres seulement |  |
-| Aphidius matricariae | Hyménoptères parasites | Insectes | 01.01.2031 | Insecticide<br>Serres seulement |  |
-| Aphidoletes aphidimyza | Diptères prédateurs | Insectes | 01.07.2032 | Insecticide<br>Serres seulement |  |
-| Chrysoperla carnea | Névroptères prédateurs | Insectes | 01.02.2036 | Insecticide | x |
-| Coccophagus scutellaris | Hyménoptères parasites | Insectes | 01.01.2032 | Insecticide<br>Serres seulement |  |
-| Cryptolaemus montrouzieri | Coléoptères prédateurs | Insectes | 01.07.2036 | Insecticide | x |
-| Dacnusa sibirica | Hyménoptères parasites | Insectes | 01.07.2032 | Insecticide<br>Serres seulement |  |
-| Diglyphus isaea | Hyménoptères parasites | Insectes | 01.07.2030 | Insecticide<br>Serres seulement |  |
-| Encarsia formosa | Hyménoptères parasites | Insectes | 01.01.2032 | Insecticide<br>Serres seulement |  |
-| Ephedrus cerasicola | Hyménoptères parasites | Insectes | 01.01.2032 | Insecticide<br>Serres seulement |  |
-| Eretmocerus eremicus | Hyménoptères parasites | Insectes | 01.07.2032 | Insecticide<br>Serres seulement |  |
-| Eretmocerus mundus | Hyménoptères parasites | Insectes | 01.07.2033 | Insecticide<br>Serres seulement |  |
-| Eupeodes corollae | Diptères prédateurs | Insectes | 01.01.2033 | Insecticide | x |
-| Feltiella acarisuga | Cécidomyies prédatrices | Insectes | 01.07.2033 | Insecticide<br>Serres seulement |  |
-| Habrobracon hebetor | Hyménoptères parasites | Insectes | 01.07.2033 | Insecticide<br>Protection des provisions seulement |  |
-| Heterorhabditis bacteriophora | Nématodes entomoparasitiques | Nématodes | 01.07.2037 | Insecticide | x |
-| Heterorhabditis megidis | Nématodes entomoparasitiques | Nématodes | 01.07.2037 | Insecticide | x |
-| Heterorhabditis downesi | Nématodes entomoparasitiques | Nématodes | 01.07.2037 | Insecticide | x |
-| Lariophagus distinguendus | Hyménoptères parasites | Insectes | 01.07.2033 | Insecticide<br>Protection des provisions seulement |  |
-| Leptomastidea abnormis | Hyménoptères parasites | Insectes | 01.07.2033 | Insecticide<br>Serres seulement |  |
-| Leptomastix dactylopii | Hyménoptères parasites | Insectes | 01.07.2033 | Insecticide<br>Serres seulement |  |
-| Macrolophus pigmaeus | Punaises prédatrices | Insectes | 01.01.2037 | Insecticide | x |
-| Metaphycus helvolus | Hyménoptères parasites | Insectes | 01.07.2034 | Insecticide<br>Serres seulement |  |
-| Microterys flavus | Hyménoptères parasites | Insectes | 01.07.2034 | Insecticide<br>Serres seulement |  |
-| Neoseiulus cucumeris (synonyme: Amblyseius cucumeris) | Acariens prédateurs | Acariens | 01.01.2034 | Insecticide<br>Serres seulement |  |
-| Orius laevigatus | Punaises prédatrices | Insectes | 01.07.2034 | Insecticide<br>Serres seulement |  |
-| Orius majusculus | Punaises prédatrices | Insectes | 01.07.2034 | Insecticide<br>Serres seulement |  |
-| Phasmarhabditis hermaphrodita | Nématodes parasitaires de mollusques | Nématodes | 01.07.2037 | Molluscicide | x |
-| Phytoseiulus persimilis | Acariens prédateurs | Acariens | 01.07.2038 | Insecticide | x |
-| Praon volucre | Hyménoptères parasites | Insectes | 01.01.2034 | Insecticide<br>Serres seulement |  |
-| Pseudaphycus maculipennis | Hyménoptères parasites | Insectes | 01.07.2035 | Insecticide<br>Serres seulement |  |
-| Rodolia cardinalis | Coléoptères prédateurs | Insectes | 01.07.2035 | Insecticide<br>Serres seulement |  |
-| Steinernema carpocapse all strain | Nématodes entomoparasitiques | Nématodes | 01.07.2035 | Insecticide |  |
-| Steinernema feltiae | Nématodes entomoparasitiques | Nématodes | 01.07.2038 | Insecticide | x |
-| Stratiolaelaps scimitus | Acariens prédateurs | Acariens | 01.01.2035 | Insecticide<br>Serres seulement |  |
-| Transeius montdorensis<br>(synonymes: Amblyseius montdorensis et Typhlodromips montdorensis) | Acariens prédateurs | Acariens | 01.07.2035 | Insecticide, acaricide<br>Serres seulement |  |
-| Trichogramma brassicae Bezdenko | Hyménoptères parasites | Insectes | 01.07.2038 | Insecticide | x |
-| Trichogramma cacoeciae | Hyménoptères parasites | Insectes | 01.07.2038 | Insecticide | x |
-| Trichogramma evanescens | Hyménoptères parasites | Insectes | 01.07.2035 | Insecticide<br>Locaux de stockage ouserres seulement |  |
-| Typhlodromips swirskii | Acariens prédateurs | Acariens | 01.07.2035 | Insecticide<br>Serres seulement |  |
+| Nom commun, <br>numéro d’identification | Description | Organisme <br>à combattre | Utilisation, conditions <br>et restrictions | Substance active à faible risque |
+|---|---|---|---|---|
+| Adalia bipunctata | Coléoptères prédateurs | Insectes | Insecticide | x |
+| Amblyseius andersoni | Acariens prédateurs | Acariens | Insecticide, acaricide |  |
+| Amblyseius californicus | Acariens prédateurs | Acariens | Insecticide | x |
+| Amblyseius degenerans | Acariens prédateurs | Acariens | Insecticide | x |
+| Anagyrus vladimiri | Hyménoptères parasites | Insectes | Insecticide |  |
+| Anastatus bifasciatus | Hyménoptères parasites | Insectes | Insecticide |  |
+| Anisopteromalus calandrae | Hyménoptères parasites | Insectes | Insecticide<br>Locaux de stockage et de transformation seulement |  |
+| Anthocoris nemoralis | Punaises prédatrices | Insectes | Insecticide | x |
+| Aphelinus abdominalis | Hyménoptères parasites | Insectes | Insecticide<br>Serres seulement |  |
+| Aphidius colemani | Hyménoptères parasites | Insectes | Insecticide<br>Serres seulement |  |
+| Aphidius ervi | Hyménoptères parasites | Insectes | Insecticide<br>Serres seulement |  |
+| Aphidius matricariae | Hyménoptères parasites | Insectes | Insecticide<br>Serres seulement |  |
+| Aphidoletes aphidimyza | Diptères prédateurs | Insectes | Insecticide<br>Serres seulement |  |
+| Aphytis melinus | Hyménoptères parasites | Insectes | Insecticide<br>Serres seulement |  |
+| Cephalonomia tarsalis | Hyménoptères parasites | Insectes | Insecticide<br>Locaux de stockage et de transformation seulement |  |
+| Chrysoperla carnea | Névroptères prédateurs | Insectes | Insecticide | x |
+| Chrysoperla lucasina | Névroptères prédateurs | Insectes | Insecticide |  |
+| Coccophagus scutellaris | Hyménoptères parasites | Insectes | Insecticide<br>Serres seulement |  |
+| Cryptolaemus montrouzieri | Coléoptères prédateurs | Insectes | Insecticide | x |
+| Dacnusa sibirica | Hyménoptères parasites | Insectes | Insecticide<br>Serres seulement |  |
+| Diglyphus isaea | Hyménoptères parasites | Insectes | Insecticide<br>Serres seulement |  |
+| Encarsia citrina | Hyménoptères parasites | Insectes | Insecticide<br>Serres seulement |  |
+| Encarsia formosa | Hyménoptères parasites | Insectes | Insecticide<br>Serres seulement |  |
+| Ephedrus cerasicola | Hyménoptères parasites | Insectes | Insecticide<br>Serres seulement |  |
+| Eretmocerus eremicus | Hyménoptères parasites | Insectes | Insecticide<br>Serres seulement |  |
+| Eretmocerus mundus | Hyménoptères parasites | Insectes | Insecticide<br>Serres seulement |  |
+| Eupeodes corollae | Diptères prédateurs | Insectes | Insecticide | x |
+| Exochomus quadripustulatus | Coléoptères prédateurs | Insectes | Insecticide |  |
+| Feltiella acarisuga | Cécidomyies prédatrices | Insectes | Insecticide<br>Serres seulement |  |
+| Habrobracon hebetor | Hyménoptères parasites | Insectes | Insecticide<br>Locaux de stockage et de transformation seulement |  |
+| Heterorhabditis bacteriophora | Nématodes entomoparasitiques | Nématodes | Insecticide | x |
+| Heterorhabditis downesi | Nématodes entomoparasitiques | Nématodes | Insecticide | x |
+| Heterorhabditis megidis | Nématodes entomoparasitiques | Nématodes | Insecticide | x |
+| Lariophagus distinguendus | Hyménoptères parasites | Insectes | Insecticide<br>Locaux de stockage seulement |  |
+| Leptomastidea abnormis | Hyménoptères parasites | Insectes | Insecticide<br>Serres seulement |  |
+| Leptomastix dactylopii | Hyménoptères parasites | Insectes | Insecticide<br>Serres seulement |  |
+| Macrolophus pigmaeus | Punaises prédatrices | Insectes | Insecticide | x |
+| Metaphycus helvolus | Hyménoptères parasites | Insectes | Insecticide<br>Serres seulement |  |
+| Micromus angulatus | Névroptères prédateurs | Insectes | Insecticide |  |
+| Microterys flavus | Hyménoptères parasites | Insectes | Insecticide<br>Serres seulement |  |
+| Neoseiulus cucumeris<br>(synonyme: Amblyseius cucumeris) | Acariens prédateurs | Acariens | Insecticide<br>Serres seulement |  |
+| Orius laevigatus | Punaises prédatrices | Insectes | Insecticide<br>Serres seulement |  |
+| Orius majusculus | Punaises prédatrices | Insectes | Insecticide<br>Serres seulement |  |
+| Phasmarhabditis hermaphrodita | Nématodes parasitaires de mollusques | Nématodes | Molluscicide | x |
+| Phytoseiulus persimilis | Acariens prédateurs | Acariens | Insecticide | x |
+| Praon volucre | Hyménoptères parasites | Insectes | Insecticide<br>Serres seulement |  |
+| Pronematus ubiquitus | Acariens prédateurs | Acariens | Acaricide<br>Serres seulement |  |
+| Pseudaphycus maculipennis | Hyménoptères parasites | Insectes | Insecticide<br>Serres seulement |  |
+| Rodolia cardinalis | Coléoptères prédateurs | Insectes | Insecticide<br>Serres seulement |  |
+| Sphaerophoria rueppellii | Diptères prédateurs | Insectes | Insecticide |  |
+| Steinernema carpocapse | Nématodes entomoparasitiques | Nématodes | Insecticide |  |
+| Steinernema feltiae | Nématodes entomoparasitiques | Nématodes | Insecticide | x |
+| Stratiolaelaps scimitus | Acariens prédateurs | Acariens | Insecticide<br>Serres seulement |  |
+| Transeius montdorensis<br>(synonymes: Amblyseius montdorensis et Typhlodromips montdorensis) | Acariens prédateurs | Acariens | Insecticide, acaricide<br>Serres seulement |  |
+| Trichogramma brassicae Bezdenko | Hyménoptères parasites | Insectes | Insecticide | x |
+| Trichogramma cacoeciae | Hyménoptères parasites | Insectes | Insecticide | x |
+| Trichogramma evanescens | Hyménoptères parasites | Insectes | Insecticide<br>Locaux de stockage ou serres seulement |  |
+| Trichopria drosophilae | Hyménoptères parasites | Insectes | Insecticide |  |
+| Trissolcus basalis | Hyménoptères parasites | Insectes | Insecticide<br>Serres seulement |  |
+| Typhlodromips swirskii | Acariens prédateurs | Acariens | Insecticide<br>Serres seulement |  |
 
 Annexe 8
 
@@ -2235,7 +2258,7 @@ Les ordonnances mentionnées ci-après sont modifiées comme suit:
 [^77]: RS 813.11
 [^78]: RS 455
 [^79]: RS 813.112.1
-[^80]: Règlement (UE) no 283/2013 de la Commission du 1er mars 2013 établissant les exigences en matière de données applicables aux substances actives, conformément au règlement (CE) no 1107/2009 du Parlement européen et du Conseil concernant la mise sur le marché des produits phytopharmaceutiques, JO L 93 du 3.4.2013, p. 1; modifié en dernier lieu par le règlement (UE) no 2022/1439, JO L 227 du 1.9.2022, p. 8.
+[^80]: Règlement (UE) no 283/2013 de la Commission du 1er mars 2013 établissant les exigences en matière de données applicables aux substances actives, conformément au règlement (CE) no 1107/2009 du Parlement européen et du Conseil concernant la mise sur le marché des produits phytopharmaceutiques, JO L 93 du 3.4.2013, p. 1; modifié en dernier lieu par le règlement (UE) 2022/1439, JO L 227 du 1.9.2022, p. 8.
 [^81]: RS 817.021.23
 [^82]: Règlement d’exécution (UE) 2020/1740 de la Commission du 20 novembre 2020 établissant les dispositions nécessaires à la mise en œuvre de la procédure de renouvellement pour les substances actives, conformément au règlement (CE) no 1107/2009 du Parlement européen et du Conseil, et abrogeant le règlement d’exécution (UE) no 844/2012 de la Commission, JO L 392 du 23.11.2020, p. 20.
 [^83]: Règlement (UE) no 546/2011 de la Commission du 10 juin 2011 portant application du règlement (CE) no 1107/2009 du Parlement européen et du Conseil en ce qui concerne les principes uniformes d’évaluation et d’autorisation des produits phytopharmaceutiques, JO L 155 du 11.6.2011, p. 127; modifié en dernier lieu par le règlement (UE) 2022/1441, JO L 227 du 1.9.2022, p. 70.
