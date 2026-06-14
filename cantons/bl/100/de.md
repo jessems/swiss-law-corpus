@@ -3,8 +3,8 @@ jurisdiction: "BL"
 number: "100"
 title: "Verfassung des Kantons Basel-Landschaft"
 lang: "de"
-version: "2026-03-09"
-source: "https://bl.clex.ch/api/de/texts_of_law/100/versions/4531/show_as_json"
+version: "2026-06-15"
+source: "https://bl.clex.ch/api/de/texts_of_law/100/versions/4532/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/3696"
 format: "lexwork"
 ---
@@ -13,7 +13,7 @@ format: "lexwork"
 
 Verfassung<br>des Kantons Basel-Landschaft
 
-Vom 17.05.1984 (Stand 09.03.2026)
+Vom 17.05.1984 (Stand 15.06.2026)
 
 Das Baselbieter Volk,
 
@@ -48,6 +48,10 @@ gibt sich folgende Verfassung:[^1]
 <sup>4</sup> Es sind Regeln für die wirksame Zusammenarbeit der Behörden aufzustellen. Dazu kann der Regierungsrat – gegebenenfalls auch gemeinsam mit Behörden betroffener Kantone und Gebietskörperschaften – geeignete Massnahmen ergreifen und insbesondere auch Studien in Auftrag geben, die dazu dienen, den Zusammenarbeitsauftrag gemäss den Absätzen 1 bis 3 zu simulieren. \*
 
 <sup>5</sup> Die demokratischen Mitwirkungsrechte sind zu gewährleisten. \*
+
+###### § 3a \*
+
+<sup>1</sup> Der Kanton setzt sich für gute und stabile Beziehungen der Schweiz mit der Europäischen Union und den Nachbarländern ein.
 
 ###### § 4 Bindung an Recht und Gesetz
 
@@ -1416,7 +1420,7 @@ GS 29.276
 
 # Anhänge
 
-- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/27390)
+- [Anhang 1: Vademecum](https://bl.clex.ch/api/annex_document_dictionaries/28821)
 
 # Änderungstabelle - Nach Beschlussdatum
 
@@ -1568,6 +1572,7 @@ GS 29.276
 | 08.03.2026 | 09.03.2026 | § 113 Abs. 2 | geändert | 2026.028 |
 | 08.03.2026 | 09.03.2026 | § 113 Abs. 2, Bst. a. | eingefügt | 2026.028 |
 | 08.03.2026 | 09.03.2026 | § 113 Abs. 2, Bst. b. | eingefügt | 2026.028 |
+| 14.06.2026 | 15.06.2026 | § 3a | eingefügt | 2026.048 |
 
 # Änderungstabelle - Nach Paragraf
 
@@ -1580,6 +1585,7 @@ GS 29.276
 | § 3 Abs. 3 | 15.01.2015 | 01.10.2016 | geändert | GS 2016.053 |
 | § 3 Abs. 4 | 15.01.2015 | 01.10.2016 | eingefügt | GS 2016.053 |
 | § 3 Abs. 5 | 15.01.2015 | 01.10.2016 | eingefügt | GS 2016.053 |
+| § 3a | 14.06.2026 | 15.06.2026 | eingefügt | 2026.048 |
 | § 9 Abs. 4, Bst. b. | 12.03.2009 | 01.01.2011 | geändert | GS 37.112 |
 | § 10 Abs. 1 | 15.05.2022 | 01.08.2022 | geändert | GS 2022.063 |
 | § 10 Abs. 2 | 15.05.2022 | 01.08.2022 | geändert | GS 2022.063 |
