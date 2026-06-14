@@ -4,8 +4,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2025/565"
 title: "Pflanzenschutzmittelverordnung vom 20. August 2025 (PSMV)"
 short: "PSMV"
 lang: "de"
-version: "2025-12-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2025/565/20251201/de/xml/fedlex-data-admin-ch-eli-cc-2025-565-20251201-de-xml.xml"
+version: "2026-06-15"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2025/565/20260615/de/xml/fedlex-data-admin-ch-eli-cc-2025-565-20260615-de-xml-1.xml"
 format: "akn"
 ---
 
@@ -15,7 +15,7 @@ Pflanzenschutzmittelverordnung
 
 (PSMV)
 
-vom 20. August 2025 (Stand am 1. Dezember 2025)
+vom 20. August 2025 (Stand am 15. Juni 2026)
 
 Der Schweizerische Bundesrat,
 
@@ -587,7 +587,7 @@ Die Zulassungsstelle überträgt die Zulassung eines Pflanzenschutzmittels auf e
 
 <sup>3</sup> Sie erlässt eine neue Zulassung und widerruft die bisherige Zulassung.
 
-<sup>3</sup> Für die Entsorgung, die Lagerung, das Inverkehrbringen und die Verwendung des Pflanzenschutzmittels gelten die Fristen nach Artikel 45. Die bisherige Zulassungsinhaberin kann kürzere Fristen verlangen.
+<sup>4</sup> Für die Entsorgung, die Lagerung, das Inverkehrbringen und die Verwendung des Pflanzenschutzmittels gelten die Fristen nach Artikel 45. Die bisherige Zulassungsinhaberin kann kürzere Fristen verlangen.
 
 ###### Art. 43 Widerruf der Zulassung
 
@@ -776,16 +776,17 @@ Besteht eine Gefahr für die Pflanzengesundheit, so kann die Zulassungsstelle f�
 
 <sup>2</sup> Für die Beurteilung, ob die Voraussetzungen erfüllt sind, stützt sich die Zulassungsstelle auf die ihr zur Verfügung stehenden Informationen.
 
-<sup>3</sup> Von einer Notfallzulassung ausgeschlossen sind Pflanzenschutzmittel, die:
+<sup>3</sup>
 
-a. aus gentechnisch veränderten Organismen bestehen oder solche enthalten;
+Von einer Notfallzulassung ausgeschlossen sind Pflanzenschutzmittel, die:
 
-b. Wirkstoffe enthalten, die nach der Verordnung (EG) Nr. 1272/2008[^34] eingestuft sind als:
-
-- 1. krebserzeugend der Kategorie 1A,
-- 2. krebserzeugend der Kategorie 1B ohne Schwellenwert,
-- 3. reproduktionstoxisch der Kategorie 1A, oder
-- 4. endokrinschädlich.
+- a. aus gentechnisch veränderten Organismen bestehen oder solche enthalten;
+- b.
+  Wirkstoffe enthalten, die nach der Verordnung (EG) Nr. 1272/2008[^34] eingestuft sind als:
+  - 1. krebserzeugend der Kategorie 1A,
+  - 2. krebserzeugend der Kategorie 1B ohne Schwellenwert,
+  - 3. reproduktionstoxisch der Kategorie 1A, oder
+  - 4. endokrinschädlich.
 
 ###### Art. 58 Umfang der Notfallzulassung
 
@@ -1094,13 +1095,13 @@ Die Zulassungsinhaberin muss zudem melden:
 
 <sup>1</sup> Wer Pflanzenschutzmittel oder mit Pflanzenschutzmitteln behandeltes Saatgut herstellt, ausliefert, ein- oder ausführt oder mit ihnen handelt, muss Aufzeichnungen über ihre oder seine Tätigkeiten mit Pflanzenschutzmitteln führen und diese während mindestens fünf Jahre aufbewahren. Dies Pflichten gelten auch für Zulassungsinhaberinnen und Inhaberinnen einer Verkaufserlaubnis.
 
-<sup>2</sup> Die Aufzeichnungspflicht ist von den nachstehenden Personen durch die Erfassung oder Aufzeichnung folgender Daten zu erfüllen:
+<sup>2</sup>
 
-a. von Zulassungsinhaberinnen, Inhaberinnen einer Verkaufserlaubnis und Personen, die Pflanzenschutzmittel und behandeltes Saatgut einführen: Erfassung der Daten nach Artikel 121 betreffend den Verkauf von Pflanzenschutzmitteln im Informationssystem nach dem 9. Titel;
+Die Aufzeichnungspflicht ist von den nachstehenden Personen durch die Erfassung oder Aufzeichnung folgender Daten zu erfüllen:
 
+- a. von Zulassungsinhaberinnen, Inhaberinnen einer Verkaufserlaubnis und Personen, die Pflanzenschutzmittel und behandeltes Saatgut einführen: Erfassung der Daten nach Artikel 121 betreffend den Verkauf von Pflanzenschutzmitteln im Informationssystem nach dem 9. Titel;
 - b. von Personen, die Pflanzenschutzmittel und behandeltes Saatgut ausliefern, einführen oder mit ihnen handeln: Erfassung der Daten betreffend das Inverkehrbringen von Pflanzenschutzmitteln mit Wirkstoffen, die nach den Artikeln 13 Absatz 4, 25 und 78 Absatz 3 der Verordnung (EG) Nr. 1107/2009[^48] in der EU genehmigt sind, im zentralen Informationssystem zur Verwendung von Pflanzenschutzmitteln (IS PSM) nach den Artikeln 16*a*–16*c* der Verordnung vom 23. Oktober 2013[^49] über Informationssysteme im Bereich der Landwirtschaft;
-
-c. von Personen, die Pflanzenschutzmittel oder behandelts Saatgut ausführen: Aufzeichnung der Daten betreffend die Ausfuhr von Pflanzenschutzmitteln.
+- c. von Personen, die Pflanzenschutzmittel oder behandelts Saatgut ausführen: Aufzeichnung der Daten betreffend die Ausfuhr von Pflanzenschutzmitteln.
 
 <sup>3</sup>
 
@@ -1383,7 +1384,7 @@ Wer Versuche nach Artikel 106 Absatz 1 Buchstabe a durchführt, muss zu jedem Ve
 
 <sup>2</sup> Die Aufzeichnungen sind der Zulassungsstelle auf Verlangen zur Verfügung zu stellen.
 
-## 7. Titel: Weitergabe und Austausch von Daten
+# 7. Titel: Weitergabe und Austausch von Daten
 
 ###### Art. 112 Weitergabe von Daten an die Zulassungsstelle und an die Beurteilungsstellen
 
@@ -1848,7 +1849,16 @@ Anhang 3
   - – die Angaben nach den Artikeln 33 und 34 der Verordnung (EG) Nr. 1107/2009[^75];
   - – die Angaben nach dem Anhang der Verordnung (EU) Nr. 284/2013[^76]; und
   - – die Angabe der beabsichtigten Einstufung und Kennzeichnung des Pflanzenschutzmittels nach Artikel 70.
-- 1.1.2 Bei Pflanzenschutzmitteln, die Nanomaterialien nach Artikel 2 Absatz 2 Buchstabe q ChemV[^77] enthalten, muss es zudem die Angaben nach Anhang 3 Ziffer 1.2.3 enthalten.
+- 1.1.2
+  Bei Pflanzenschutzmitteln, die Nanomaterialien nach Artikel 2 Absatz 2 Buchstabe q ChemV[^77] enthalten, muss es zudem die folgenden Angaben enthalten:
+  - – die Zusammensetzung des Nanomaterials;
+  - – die Teilchenform;
+  - – die mittlere Korngrösse; und
+  - –
+    soweit vorhanden:
+    - 1. die Anzahlgrössenverteilung,
+    - 2. das spezifische Oberflächen-Volumen-Verhältnis, und
+    - 3. den Aggregationsstatus, die Oberflächenbeschichtung und die Oberflächenfunktionalisierung.
 - 1.1.3 Für die korrekte Auslegung des Anhangs der Verordnung (EU) Nr. 284/2013 gelten die folgenden Entsprechungen von Ausdrücken und Erlassen:
 
 | EU | Schweiz |
@@ -1861,10 +1871,10 @@ Anhang 3
 | Richtlinie (EG) Nr. 2010/63/EG | Tierschutzgesetz vom 16. Dezember 2005[^78] |
 | Richtlinie (EG) Nr. 2004/10/EG | Verordnung vom <br>18. Mai 2005[^79] über die Gute Laborpraxis |
 
-### 1.2. Dossier für die im Pflanzenschutzmittel enthaltenen Wirkstoffe, Safener und Synergisten
+### 1.2 Dossier für die im Pflanzenschutzmittel enthaltenen Wirkstoffe, Safener und Synergisten
 
 - 1.2.1
-  Das Dossier für jeden im Pflanzenschutzmittel enthaltenen Wirkstoff, Safener und Synergisten, der als genehmigt gilt, aber noch in keinem zugelassenen Pflanzenschutzmittel enthalten ist oder für den der Berichtsschutz nach den Artikeln 72–74 besteht, muss umfassen:
+  Das Dossier für jeden im Pflanzenschutzmittel enthaltenen Wirkstoff, Safener und Synergisten, der als genehmigt gilt, aber noch in keinem zugelassenen Pflanzenschutzmittel enthalten ist oder für den der Berichtsschutz nach den Artikeln 62–65 besteht, muss umfassen:
   - – die Angaben nach Artikel 8 der Verordnung (EG) Nr. 1107/2009; und
   - – die Angaben nach dem Anhang der Verordnung (EU) Nr. 283/2013[^80] gemäss den entsprechenden Leitlinien der EU.
 - 1.2.2 Falls die Genehmigung des Wirkstoffs, Safener oder Synergisten in der EU bereits einmal erneuert wurde, muss das entsprechende Erneuerungsdossier gemäss der Verordnung (EG) Nr. 1107/2009 und der Verordnung (EU) Nr. 283/2013 eingereicht werden. Massgebend ist dabei die Fassung der beiden EU-Verordnungen, die zum Zeitpunkt der Einreichung des Dossiers durch die Gesuchstellerin im entsprechenden EU-Mitgliedstaat gegolten haben.
@@ -1907,7 +1917,7 @@ Das Dossier für jeden im Pflanzenschutzmittel enthaltenen Wirkstoff, Safener un
 
 Bei den folgenden Gesuchstypen sind für das Dossier in Abweichung von den Ziffern 1.1 und 1.2 nur die Angaben gemäss den nachstehenden Tabellen notwendig:
 
-- A: Zulassung eines neuen Pflanzenschutzmittels oder eines Pflanzenschutzmittels, das identisch ist mit einem bereits zugelassenen Pflanzenschutzmittel, für das der Berichtsschutz noch nicht abgelaufen ist.
+- A: Zulassung eines neuen Pflanzenschutzmittels oder eines Pflanzenschutzmittels, das identisch ist mit einem bereits zugelassenen Pflanzenschutzmittel, für das der Berichtsschutz abgelaufen ist.
 - B: Erweiterung der Zulassung eines Pflanzenschutzmittels.
 - C: Erweiterung der Zulassung um eine geringfügige Verwendung nach Artikel 17.
 - EK: Änderung der Einstufung und Kennzeichnung eines bereits zugelassenen Pflanzenschutzmittels aufgrund einer Anpassung der massgeblichen Bestimmungen zur Einstufung und Kennzeichnung.
@@ -1947,7 +1957,7 @@ Bei den folgenden Gesuchstypen sind für das Dossier in Abweichung von den Ziffe
 | 8 Rückstände in oder auf <br>behandelten Erzeugnissen, <br>Lebensmitteln und Futtermitteln | x | x |  |  |  |  |
 | 9 Verbleib und Verhalten <br>in der Umwelt | x | x |  |  |  |  |
 | 10 Auswirkungen <br>auf Nichtzielorganismen | x | x |  |  |  |  |
-| 11 Einstufung und Kennzeichnung |  |  |  | x |  |  |
+| 11 Einstufung und Kennzeichnung | x |  |  | x |  | x |
 
 Anhang 4
 
@@ -2053,55 +2063,68 @@ Anhang 7
 
 Die folgenden Nützlinge sind bis zum nachstehend genannten Datum für den folgenden Verwendungszweck und unter den folgenden Bedingungen und Einschränkungen genehmigt:
 
-| Gebräuchliche Bezeichnung, Kennnummer | Beschreibung | Zu bekämpfender <br>Organismus | Befristung <br>der Genehmigung | Verwendungszweck, <br>Bedingungen und Einschränkungen | Wirkstoff mit geringem Risiko |
-|---|---|---|---|---|---|
-| Adalia bipunctata | Räuberische Käfer | Insekten | 01.07.2036 | Insektizid | x |
-| Amblyseius californicus | Raubmilben | Milben | 01.07.2038 | Insektizid | x |
-| Amblyseius degenerans | Raubmilben | Milben | 01.07.2036 | Insektizid | x |
-| Anisopteromalus calandrae | Parasitische Hymenopteren | Insekten | 01.02.2031 | Insektizid<br>Nur Lager- und <br>Verarbeitungsräume |  |
-| Anthocoris nemoralis | Räuberische Wanzen | Insekten | 01.07.2036 | Insektizid | x |
-| Aphelinus abdominalis | Parasitische Hymenopteren | Insekten | 01.07.2031 | Insektizid<br>Nur Gewächshaus |  |
-| Aphidius colemani | Parasitische Hymenopteren | Insekten | 01.07.2031 | Insektizid<br>Nur Gewächshaus |  |
-| Aphidius ervi | Parasitische Hymenopteren | Insekten | 01.07.2031 | Insektizid<br>Nur Gewächshaus |  |
-| Aphidius matricariae | Parasitische Hymenopteren | Insekten | 01.01.2031 | Insektizid<br>Nur Gewächshaus |  |
-| Aphidoletes aphidimyza | Räuberische Dipteren | Insekten | 01.07.2032 | Insektizid<br>Nur Gewächshaus |  |
-| Chrysoperla carnea | Räuberische Nevropteren | Insekten | 01.02.2036 | Insektizid | x |
-| Coccophagus scutellaris | Parasitische Hymenopteren | Insekten | 01.01.2032 | Insektizid<br>Nur Gewächshaus |  |
-| Cryptolaemus montrouzieri | Räuberische Käfer | Insekten | 01.07.2036 | Insektizid | x |
-| Dacnusa sibirica | Parasitische Hymenopteren | Insekten | 01.07.2032 | Insektizid<br>Nur Gewächshaus |  |
-| Diglyphus isaea | Parasitische Hymenopteren | Insekten | 01.07.2030 | Insektizid<br>Nur Gewächshaus |  |
-| Encarsia formosa | Parasitische Hymenopteren | Insekten | 01.01.2032 | Insektizid<br>Nur Gewächshaus |  |
-| Ephedrus cerasicola | Parasitische Hymenopteren | Insekten | 01.01.2032 | Insektizid<br>Nur Gewächshaus |  |
-| Eretmocerus eremicus | Parasitische Hymenopteren | Insekten | 01.07.2032 | Insektizid<br>Nur Gewächshaus |  |
-| Eretmocerus mundus | Parasitische Hymenopteren | Insekten | 01.07.2033 | Insektizid<br>Nur Gewächshaus |  |
-| Eupeodes corollae | Räuberische Dipteren | Insekten | 01.01.2033 | Insektizid | x |
-| Feltiella acarisuga | Räuberische Gallmücke | Insekten | 01.07.2033 | Insektizid<br>Nur Gewächshaus |  |
-| Habrobracon hebetor | Parasitische Hymenopteren | Insekten | 01.07.2033 | Insektizid<br>Nur Vorratsschutz |  |
-| Heterorhabditis bacteriophora | Entomoparasitische Nematoden | Nematoden | 01.07.2037 | Insektizid | x |
-| Heterorhabditis megidis | Entomoparasitische Nematoden | Nematoden | 01.07.2037 | Insektizid | x |
-| Heterorhabditisdownesi | Entomoparasitische Nematoden | Nematoden | 01.07.2037 | Insektizid | x |
-| Lariophagus distinguendus | Parasitische Hymenopteren | Insekten | 01.07.2033 | Insektizid<br>Nur Vorratsschutz |  |
-| Leptomastidea abnormis | Parasitische Hymenopteren | Insekten | 01.07.2033 | Insektizid<br>Nur Gewächshaus |  |
-| Leptomastix dactylopii | Parasitische Hymenopteren | Insekten | 01.07.2033 | Insektizid<br>Nur Gewächshaus |  |
-| Macrolophus pigmaeus | Räuberische Wanzen | Insekten | 01.01.2037 | Insektizid | x |
-| Metaphycus helvolus | Parasitische Hymenopteren | Insekten | 01.07.2034 | Insektizid<br>Nur Gewächshaus |  |
-| Microterys flavus | Parasitische Hymenopteren | Insekten | 01.07.2034 | Insektizid<br>Nur Gewächshaus |  |
-| Neoseiulus cucumeris<br>(Synonym: Amblyseius cucumeris) | Raubmilben | Milben | 01.01.2034 | Insektizid<br>Nur Gewächshaus |  |
-| Orius laevigatus | Räuberische Wanzen | Insekten | 01.07.2034 | Insektizid<br>Nur Gewächshaus |  |
-| Orius majusculus | Räuberische Wanzen | Insekten | 01.07.2034 | Insektizid<br>Nur Gewächshaus |  |
-| Phasmarhabditis hermaphrodita | Schneckenparasitische Nematoden | Nematoden | 01.07.2037 | Molluskizid | x |
-| Phytoseiulus persimilis | Raubmilben | Milben | 01.07.2038 | Insektizid | x |
-| Praon volucre | Parasitische Hymenopteren | Insekten | 01.01.2034 | Insektizid<br>Nur Gewächshaus |  |
-| Pseudaphycus maculipennis | Parasitische Hymenopteren | Insekten | 01.07.2035 | Insektizid<br>Nur Gewächshaus |  |
-| Rodolia cardinalis | Räuberische Käfer | Insekten | 01.07.2035 | Insektizid<br>Nur Gewächshaus |  |
-| Steinernema carpocapsae all strain | Entomoparasitische Nematoden | Nematoden | 01.07.2035 | Insektizid |  |
-| Steinernema feltiae | Entomoparasitische Nematoden | Nematoden | 01.07.2038 | Insektizid | x |
-| Stratiolaelaps scimitus | Raubmilben | Milben | 01.01.2035 | Insektizid<br>Nur Gewächshaus |  |
-| Transeius montdorensis<br>(Synonyme: Amblyseius montdorensis und Typhlodromips montdorensis) | Raubmilben | Milben | 01.07.2035 | Insektizid, Akarizid<br>Nur Gewächshaus |  |
-| Trichogramma brassicae Bezdenko | Parasitische Hymenopteren | Insekten | 01.07.2038 | Insektizid | x |
-| Trichogramma cacoeciae | Parasitische Hymenopteren | Insekten | 01.07.2038 | Insektizid | x |
-| Trichogramma evanescens | Parasitische Hymenopteren | Insekten | 01.07.2035 | Insektizid<br>Nur Lagerräume oder Gewächshaus |  |
-| Typhlodromips swirskii | Raubmilben | Milben | 01.07.2035 | Insektizid<br>Nur Gewächshaus |  |
+| Gebräuchliche Bezeichnung, Kennnummer | Beschreibung | Zu bekämpfender <br>Organismus | Verwendungszweck, <br>Bedingungen und Einschränkungen | Wirkstoff mit geringem Risiko |
+|---|---|---|---|---|
+| Adalia bipunctata | Räuberische Käfer | Insekten | Insektizid | x |
+| Amblyseius andersoni | Raubmilben | Milben | Insektizid, Akarizid |  |
+| Amblyseius californicus | Raubmilben | Milben | Insektizid | x |
+| Amblyseius degenerans | Raubmilben | Milben | Insektizid | x |
+| Anagyrus vladimiri | Parasitische Hymenopteren | Insekten | Insektizid |  |
+| Anastatus bifasciatus | Parasitische Hymenopteren | Insekten | Insektizid |  |
+| Anisopteromalus calandrae | Parasitische Hymenopteren | Insekten | Insektizid<br>Nur Lager- und Verarbeitungsräume |  |
+| Anthocoris nemoralis | Räuberische Wanzen | Insekten | Insektizid | x |
+| Aphelinus abdominalis | Parasitische Hymenopteren | Insekten | Insektizid<br>Nur Gewächshaus |  |
+| Aphidius colemani | Parasitische Hymenopteren | Insekten | Insektizid<br>Nur Gewächshaus |  |
+| Aphidius ervi | Parasitische Hymenopteren | Insekten | Insektizid<br>Nur Gewächshaus |  |
+| Aphidius matricariae | Parasitische Hymenopteren | Insekten | Insektizid<br>Nur Gewächshaus |  |
+| Aphidoletes aphidimyza | Räuberische Dipteren | Insekten | Insektizid<br>Nur Gewächshaus |  |
+| Aphytis melinus | Parasitische Hymenopteren | Insekten | Insektizid <br>Nur Gewächshaus |  |
+| Cephalonomia tarsalis | Parasitische Hymenopteren | Insekten | Insektizid<br>Nur Lager- und Produktionsräume |  |
+| Chrysoperla carnea | Räuberische Nevropteren | Insekten | Insektizid | x |
+| Chrysoperla lucasina | Räuberische Neuropteren | Insekten | Insektizid |  |
+| Coccophagus scutellaris | Parasitische Hymenopteren | Insekten | Insektizid<br>Nur Gewächshaus |  |
+| Cryptolaemus montrouzieri | Räuberische Käfer | Insekten | Insektizid | x |
+| Dacnusa sibirica | Parasitische Hymenopteren | Insekten | Insektizid<br>Nur Gewächshaus |  |
+| Diglyphus isaea | Parasitische Hymenopteren | Insekten | Insektizid<br>Nur Gewächshaus |  |
+| Encarsia citrina | Parasitische Hymenopteren | Insekten | Insektizid<br>Nur Gewächshaus |  |
+| Encarsia formosa | Parasitische Hymenopteren | Insekten | Insektizid<br>Nur Gewächshaus |  |
+| Ephedrus cerasicola | Parasitische Hymenopteren | Insekten | Insektizid<br>Nur Gewächshaus |  |
+| Eretmocerus eremicus | Parasitische Hymenopteren | Insekten | Insektizid<br>Nur Gewächshaus |  |
+| Eretmocerus mundus | Parasitische Hymenopteren | Insekten | Insektizid<br>Nur Gewächshaus |  |
+| Eupeodes corollae | Räuberische Dipteren | Insekten | Insektizid | x |
+| Exochomus quadripustulatus | Räuberische Käfer | Insekten | Insektizid |  |
+| Feltiella acarisuga | Räuberische Gallmücke | Insekten | Insektizid<br>Nur Gewächshaus |  |
+| Habrobracon hebetor | Parasitische Hymenopteren | Insekten | Insektizid<br>Nur Lager- und Produktionsräume |  |
+| Heterorhabditis bacteriophora | Entomoparasitische Nematoden | Nematoden | Insektizid | x |
+| Heterorhabditis downesi | Entomoparasitische Nematoden | Nematoden | Insektizid | x |
+| Heterorhabditis megidis | Entomoparasitische Nematoden | Nematoden | Insektizid | x |
+| Lariophagus distinguendus | Parasitische Hymenopteren | Insekten | Insektizid<br>Nur Lagerräume |  |
+| Leptomastidea abnormis | Parasitische Hymenopteren | Insekten | Insektizid<br>Nur Gewächshaus |  |
+| Leptomastix dactylopii | Parasitische Hymenopteren | Insekten | Insektizid<br>Nur Gewächshaus |  |
+| Macrolophus pigmaeus | Räuberische Wanzen | Insekten | Insektizid | x |
+| Metaphycus helvolus | Parasitische Hymenopteren | Insekten | Insektizid<br>Nur Gewächshaus |  |
+| Micromus angulatus | Räuberische Neuropteren | Insekten | Insektizid |  |
+| Microterys flavus | Parasitische Hymenopteren | Insekten | Insektizid<br>Nur Gewächshaus |  |
+| Neoseiulus cucumeris<br>(Synonym: Amblyseius cucumeris) | Raubmilben | Milben | Insektizid<br>Nur Gewächshaus |  |
+| Orius laevigatus | Räuberische Wanzen | Insekten | Insektizid<br>Nur Gewächshaus |  |
+| Orius majusculus | Räuberische Wanzen | Insekten | Insektizid<br>Nur Gewächshaus |  |
+| Phasmarhabditis hermaphrodita | Schneckenparasitische Nematoden | Nematoden | Molluskizid | x |
+| Phytoseiulus persimilis | Raubmilben | Milben | Insektizid | x |
+| Praon volucre | Parasitische Hymenopteren | Insekten | Insektizid<br>Nur Gewächshaus |  |
+| Pronematus ubiquitus | Raubmilben | Milben | Akarizid<br>Nur Gewächshaus |  |
+| Pseudaphycus maculipennis | Parasitische Hymenopteren | Insekten | Insektizid<br>Nur Gewächshaus |  |
+| Rodolia cardinalis | Räuberische Käfer | Insekten | Insektizid<br>Nur Gewächshaus |  |
+| Sphaerophoria rueppellii | Räuberische Dipteren | Insekten | Insektizid |  |
+| Steinernema carpocapsae | Entomoparasitische Nematoden | Nematoden | Insektizid |  |
+| Steinernema feltiae | Entomoparasitische Nematoden | Nematoden | Insektizid | x |
+| Stratiolaelaps scimitus | Raubmilben | Milben | Insektizid<br>Nur Gewächshaus |  |
+| Transeius montdorensis<br>(Synonyme: Amblyseius montdorensis und Typhlodromips montdorensis) | Raubmilben | Milben | Insektizid, Akarizid<br>Nur Gewächshaus |  |
+| Trichogramma brassicae Bezdenko | Parasitische Hymenopteren | Insekten | Insektizid | x |
+| Trichogramma cacoeciae | Parasitische Hymenopteren | Insekten | Insektizid | x |
+| Trichogramma evanescens | Parasitische Hymenopteren | Insekten | Insektizid<br>Nur Lagerräume oder Gewächshaus |  |
+| Trichopria drosophilae | Parasitische Hymenopteren | Insekten | Insektizid |  |
+| Trissolcus basalis | Parasitische Hymenopteren | Insekten | Insektizid<br>Nur Gewächshaus |  |
+| Typhlodromips swirskii | Raubmilben | Milben | Insektizid<br>Nur Gewächshaus |  |
 
 Anhang 8
 
@@ -2249,9 +2272,9 @@ Die nachstehenden Verordnungen werden wie folgt geändert:
 [^89]: SR 814.911
 [^90]: SR 832.321
 [^91]: Siehe Fussnote zu Art. 4 Abs. 1 Bst. a.
-[^92]: Die Norm DIN EN ISO 7010:2019, Sicherheitszeichen kann gegen Bezahlung bezogen werden bei der International Organization for Standardization ISO Central Secretariat, Chemin de Blandonnet 8, CP 401 1214 Vernier, www.iso.org.
-[^93]: Leitlinie PM6/2 in der Fassung gemäss OEPP/EPPO-Bulletin (2014) 44 (3), Seiten 320–329. Sie kann bei der EPPO abgerufen werden unter www.eppo.int > resources > EPPO standards > PM06 Biocontrol > safe use of biological controls (PM6) > «Import and release of non-indigenous biological control agents».
-[^94]: EPPO-Standard PM6/4 in der Fassung gemäss OEPP/EPPO Bulletin (2018) 48 (3), 352–367. Er kann bei der EPPO abgerufen werden unter www.eppo.int > resources > EPPO standards > PM06 Biocontrol > safe use of biological controls (PM6) > Decision‐support scheme for import and release of biological control agents of plant pests
+[^92]: Die Norm DIN EN ISO 7010:2019, Sicherheitszeichen kann gegen Bezahlung bezogen werden bei der International Organization for Standardization ISO Central Secretariat, Chemin de Blandonnet 8, CP 401 1214 Vernier, www.iso.org .
+[^93]: Leitlinie PM6/2 in der Fassung gemäss OEPP/EPPO-Bulletin (2014) 44 (3), Seiten 320–329. Sie kann bei der EPPO abgerufen werden unter: www.eppo.int > resources > EPPO standards > PM06 Biocontrol > safe use of biological controls (PM6) > «Import and release of non-indigenous biological control agents».
+[^94]: EPPO-Standard PM6/4 in der Fassung gemäss OEPP/EPPO Bulletin (2018) 48 (3), 352–367. Er kann bei der EPPO abgerufen werden unter: www.eppo.int > resources > EPPO standards > PM06 Biocontrol > safe use of biological controls (PM6) > Decision‐support scheme for import and release of biological control agents of plant pests
 [^95]: SR 910.181
 [^96]: Siehe Fussnote zu Art. 57 Abs. 3 Bst. b
 [^97]: [AS 2010 2331; 2011 2401, 2927; 2012 3451, 6103 Anhang Ziff. 4; 2013 249; 2014 4215;2015 1781, 4483, 4551, 4555, 4791 Anhang Ziff. 4; 2016 277 Anhang Ziff. 7, 3345; 2017 2593 Ziff. III 3, 3501, 6135; 2018 2377, 4199, 4421; 2019 2091, 4263; 2020 2165, 5125 Anhang Ziff. 3, 5563; 2021 321, 685, 760, 795; 2022 162 Anhang, 220 Anhang Ziff. 3, 265 Anhang Ziff. 1, 338, 746, 784, 788 Anhang Ziff. 2; 2023 17, 235, 314, 753; 2024 116 Anhang Ziff. 2, 245, 655 Anhang Ziff. 1; 2025 3, 356]
