@@ -3,23 +3,25 @@ jurisdiction: "BS"
 number: "731.150.165"
 title: "Bebauungsplan 165: Basel Bahnhof St. Johann / Voltastrasse"
 lang: "de"
-version: "2018-12-03"
-source: "https://www.lexfind.ch/tolv/261209/de"
+version: "2026-06-16"
+source: "https://www.lexfind.ch/tolv/262530/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/35542"
 format: "pdf"
 ---
 
-Hochbauten
+Bebauungspläne und spezielle Bauvorschriften
 
 731.150.165
 
 Bebauungsplan 165: Basel Bahnhof St. Johann / Voltastrasse
 (BP 165)
-Vom 16. Mai 2018 (Stand 3. Dezember 2018)
+Vom 16. Mai 2018 (Stand 16. Juni 2026)
 Der Grosse Rat des Kantons Basel-Stadt,
 auf Antrag seiner Bau- und Raumplanungskommission und gestützt auf § 105 des Bau- und Planungsgesetzes (BPG) vom 17. November 1999 1),
 beschliesst:
 Für den Text des Bebauungsplans siehe Anhang.
+Link zu den Bebauungsplänen und Dokumenten in OEREBlex im Geoportal:
+https://oereblex.bs.ch/api/geolinks/165.html
 
 1)
 
@@ -29,7 +31,7 @@ SG 730.100
 
 731.150.165
 
-Hochbauten
+Bebauungspläne und spezielle Bauvorschriften
 
 Änderungstabelle - Nach Beschluss
 Beschluss
@@ -52,11 +54,21 @@ Erstfassung
 
 KB 19.05.2018
 
+16.06.2026
+
+16.06.2026
+
+Anhang 01
+
+Inhalt geändert
+
+KB 24.06.2026
+
 2
 
 731.150.165
 
-Hochbauten
+Bebauungspläne und spezielle Bauvorschriften
 
 Änderungstabelle - Nach Artikel
 Element
@@ -79,6 +91,16 @@ Erstfassung
 
 KB 19.05.2018
 
+Anhang 01
+
+16.06.2026
+
+16.06.2026
+
+Inhalt geändert
+
+KB 24.06.2026
+
 3
 
 Spezielle Bauvorschriften / Bebauungspläne
@@ -90,11 +112,12 @@ Basel
 Bahnhof St. Johann / Voltastrasse 1)
 GRB vom 15. Januar 2003
 Der Grosse Rat des Kantons Basel-Stadt, auf Antrag seiner Bau- und Raumplanungskommission und
-gestützt auf § 105 des Bau- und Planungsgesetzes (BPG) vom 17. November 1999 1), beschliesst:
+gestützt auf § 105 des Bau- und Planungsgesetzes (BPG) vom 17. November 1999 2), beschliesst:
 1.
-Der Bebauungsplan Nr. 12’730 des Hochbau- und Planungsamtes vom 11. Februar 2002 basierend auf dem
-Richtplan Stadtentwicklung Äusseres St. Johann vom 23. März 1999, wird genehmigt und für verbindlich
-erklärt.
+Der Bebauungsplan Nr. 12’730 des Hochbau- und Planungsamtes vom 11. Februar 2002 (revidiert mit
+Regierungsratsbeschluss vom 16. Juni 2026 und ersetzt durch Bebauungsplan Nr. 12’730 von Städtebau &
+Architektur vom 27. Februar 2025), basierend auf dem Richtplan Stadtentwicklung Äusseres St. Johann
+vom 23. März 1999, wird genehmigt und für verbindlich erklärt. 3)
 2.
 Für die Bereiche A, B, C und D werden folgende Vorschriften erlassen:
 2.1 Bereich A
@@ -147,7 +170,11 @@ B8:
 4’000 m2.
 
 1) Teilaufhebung gemäss Ziff. VII des Bebauungsplans Nr. 226 vom 16. 5. 2018 (in Kraft seit 3. 12. 2018).
-2) SG 730.100.
+2)
+
+SG 730.100
+
+3) Ziffer 1. geändert durch RRB vom 16. 6. 2026
 
 1
 
