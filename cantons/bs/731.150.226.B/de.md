@@ -3,25 +3,27 @@ jurisdiction: "BS"
 number: "731.150.226.B"
 title: "Bebauungsplan 226.B: Basel Lysbüchelstrasse / Elsässerstrasse / Gleisanlage (Areal VoltaNord)"
 lang: "de"
-version: "2022-01-20"
-source: "https://www.lexfind.ch/tolv/261211/de"
+version: "2026-06-16"
+source: "https://www.lexfind.ch/tolv/262532/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/35544"
 format: "pdf"
 ---
 
-Hochbauten
+Bebauungspläne und spezielle Bauvorschriften
 
 731.150.226.B
 
 Bebauungsplan 226.B: Basel Lysbüchelstrasse / Elsässerstrasse /
 Gleisanlage (Areal VoltaNord)
 (BP 226.B)
-Vom 11. Januar 2022 (Stand 20. Januar 2022)
+Vom 11. Januar 2022 (Stand 16. Juni 2026)
 Der Regierungsrat des Kantons Basel-Stadt,
 gestützt auf die §§ 101, 105 und 106 des Bau- und Planungsgesetzes (BPG) vom 17. November 1999 1) und ergänzend zum Grossratsbeschluss betreffend Festsetzung eines Bebauungsplans im
 Bereich Lysbüchelstrasse, Elsässerstrasse, Gleisanlage vom 16. Mai 2018,
 beschliesst:
 Für den Text des Bebauungsplans siehe Anhang.
+Link zu den Bebauungsplänen und Dokumenten in OEREBlex im Geoportal:
+https://oereblex.bs.ch/api/geolinks/1029.html
 
 1)
 
@@ -31,7 +33,7 @@ SG 730.100
 
 731.150.226.B
 
-Hochbauten
+Bebauungspläne und spezielle Bauvorschriften
 
 Änderungstabelle - Nach Beschluss
 Beschluss
@@ -54,11 +56,21 @@ Erstfassung
 
 KB 15.01.2022
 
+16.06.2026
+
+16.06.2026
+
+Anhang 01
+
+Inhalt geändert
+
+KB 24.06.2026
+
 2
 
 731.150.226.B
 
-Hochbauten
+Bebauungspläne und spezielle Bauvorschriften
 
 Änderungstabelle - Nach Artikel
 Element
@@ -81,6 +93,16 @@ Erstfassung
 
 KB 15.01.2022
 
+Anhang 01
+
+16.06.2026
+
+16.06.2026
+
+Inhalt geändert
+
+KB 24.06.2026
+
 3
 
 731.150.226.B
@@ -96,8 +118,8 @@ Planungsgesetzes (BPG) vom 17. November 1999 1) und ergänzend zum Grossratsbesc
 Festsetzung eines Bebauungsplans im Bereich Lysbüchelstrasse, Elsässerstrasse, Gleisanlage vom
 16. Mai 2018, beschliesst:
 I. Festsetzung eines Bebauungsplans
-1. Ergänzend zum Bebauungsplan Nr. 13’941 des Planungsamts vom 28. Oktober 2016 wird der
-Bebauungsplan Nr. 14’299 von Städtebau & Architektur vom 16. Juni 2021 verbindlich erklärt.
+1. Der Bebauungsplan Nr. 14'299 von Städtebau & Architektur vom 16. Juni 2021 mit Revisionsdatum
+vom 6. Februar 2026 wird verbindlich erklärt. 2)
 2. Ergänzend zu den Bebauungsplanvorschriften des Grossratsbeschlusses betreffend Festsetzung eines
 Bebauungsplans im Bereich Lysbüchelstrasse, Elsässerstrasse, Gleisanlage vom 16. Mai 2018 werden
 folgende Vorschriften erlassen:
@@ -173,6 +195,7 @@ gehen die Maximalhöhen den Lichteinfallswinkeln vor. Angerechnet werden Fenster
 Lichteinfallswinkel von höchstens 60°.
 
 1) SG 730.100
+2) Ziff. I. geändert durch RRB vom 16. 6. 2026
 
 1
 
