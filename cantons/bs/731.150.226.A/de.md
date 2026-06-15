@@ -3,28 +3,30 @@ jurisdiction: "BS"
 number: "731.150.226.A"
 title: "Bebauungsplan 226.A: Basel Bereich Lysbüchelstrasse, Elsässerstrasse (Areal VoltaNord)"
 lang: "de"
-version: "2018-12-03"
-source: "https://www.lexfind.ch/tolv/261210/de"
+version: "2026-06-16"
+source: "https://www.lexfind.ch/tolv/262531/de"
 lexfind: "https://www.lexfind.ch/fe/de/tol/35543"
 format: "pdf"
 ---
 
-731.150.226.A
+Bebauungspläne und spezielle Bauvorschriften
 
-Hochbauten
+731.150.226.A
 
 Bebauungsplan 226.A: Basel Bereich Lysbüchelstrasse, Elsässerstrasse
 (Areal VoltaNord)
 (BP 226.A)
 1)
 
-Vom 16. Mai 2018 (Stand 3. Dezember 2018)
+Vom 16. Mai 2018 (Stand 16. Juni 2026)
 Der Grosse Rat des Kantons Basel Stadt,
 Der Grosse Rat des Kantons Basel Stadt, gestützt auf die §§ 101 und 105 des Bau- und Planungsgesetzes (BPG) vom 17. November 1999 2), nach Einsichtnahme in den Ratschlag des Regierungsrates
 Nr. 17.0090.01 vom 20. Juni 2017 sowie in den Bericht der Bau- und Planungskommission
 Nr. 17.0090.02 vom 26. Februar 2018,
 beschliesst:
 Für den Text des Bebauungsplans siehe Anhang.
+Link zu den Bebauungsplänen und Dokumenten in OEREBlex im Geoportal:
+https://oereblex.bs.ch/api/geolinks/394.html
 
 1)
 2)
@@ -36,7 +38,7 @@ SG 730.100
 
 731.150.226.A
 
-Hochbauten
+Bebauungspläne und spezielle Bauvorschriften
 
 Änderungstabelle - Nach Beschluss
 Beschluss
@@ -59,11 +61,21 @@ Erstfassung
 
 KB 19.05.2018
 
+16.06.2026
+
+16.06.2026
+
+Anhang 01
+
+Inhalt geändert
+
+KB 24.06.2026
+
 2
 
 731.150.226.A
 
-Hochbauten
+Bebauungspläne und spezielle Bauvorschriften
 
 Änderungstabelle - Nach Artikel
 Element
@@ -86,6 +98,16 @@ Erstfassung
 
 KB 19.05.2018
 
+Anhang 01
+
+16.06.2026
+
+16.06.2026
+
+Inhalt geändert
+
+KB 24.06.2026
+
 3
 
 Spezielle Bauvorschriften / Bebauungspläne
@@ -101,9 +123,13 @@ Der Grosse Rat des Kantons Basel Stadt, gestützt auf die §§ 101 und 105 des B
 Nr. 17.0090.01 vom 20. Juni 2017 sowie in den Bericht der Bau- und Planungskommission Nr. 17.0090.02
 vom 26. Februar 2018, beschliesst:
 I. Zonenänderung
-Der Zonenänderungsplan Nr. 13’941 des Planungsamtes vom 28. Oktober 2016 wird verbindlich erklärt.
+Der Zonenänderungsplan Nr. 13’941 des Planungsamtes vom 28. Oktober 2016 (revidiert mit
+Regierungsratsbeschluss vom 16. Juni 2026 und ersetzt durch Zonenänderungsplan Nr. 14’509 von
+Städtebau & Architektur vom 2. Juli 2025) wird verbindlich erklärt. 3)
 II. Festsetzung eines Bebauungsplans
-1. Der Bebauungsplan Nr. 13’939 des Planungsamtes vom 28. Oktober 2016 wird verbindlich erklärt.
+1. Der Bebauungsplan Nr. 13’939 des Planungsamtes vom 28. Oktober 2016 (revidiert mit
+Regierungsratsbeschluss vom 16. Juni 2026 und ersetzt durch Bebauungsplan Nr. 13’939 von Städtebau &
+Architektur vom 11. März 2026) wird verbindlich erklärt. 4)
 2. Zum Bebauungsplan werden folgende Vorschriften erlassen:
 Verfahren
 a)
@@ -133,14 +159,15 @@ d)
 Der Regierungsrat wird ermächtigt, auf Baufeld 5 eine Zone für Nutzungen im öffentlichen
 Interesse festzulegen und die maximale BGF im restlichen Baufeld 5 entsprechend anzupassen.
 
-Nutzungsart
-e)
+1)
 
-Es sind in den Baufeldern 2, 4, und 5 folgende Mindestwohn- und Mindestarbeitsanteile
-einzuhalten:
+Titel redaktionell ergänzt.
 
-1) Titel redaktionell ergänzt.
 2) SG 730.100
+
+3) Ziff. I. geändert durch RRB vom 16. 6. 2026
+
+4) Ziff. II. 1 geändert durch RRB vom 16. 6. 2026
 
 1
 
@@ -148,6 +175,11 @@ einzuhalten:
 
 Spezielle Bauvorschriften / Bebauungspläne
 
+Nutzungsart
+e)
+
+Es sind in den Baufeldern 2, 4, und 5 folgende Mindestwohn- und Mindestarbeitsanteile
+einzuhalten:
 Baufeld 2:
 Baufeld 4:
 Baufeld 5:
@@ -223,6 +255,12 @@ jegliche Nutzungen untersagt, welche den Schutzzwecken widersprechen. Es ist dur
 gestalterische Massnahmen dafür zu sorgen, dass die Schutzzwecke eingehalten werden. Eine mit
 dem Artenschutz vereinbare Erholungsnutzung ist auf maximal 20 % der Fläche zulässig.
 
+2
+
+Spezielle Bauvorschriften / Bebauungspläne
+
+731.150.226.A
+
 Erschliessung und Parkierung
 n)
 
@@ -230,13 +268,7 @@ Im Bereich der mit einem Pfeil markierten Stellen sind qualitativ hochwertige, �
 Wegverbindungen zu realisieren. Diese sind mit einer Dienstbarkeit zugunsten des Kantons im
 Grundbuch sicherzustellen.
 
-2
-
-Spezielle Bauvorschriften / Bebauungspläne
-
 o)
-
-731.150.226.A
 
 Auf Baufeld 3 sind bis zu 150 unterirdische, nutzungsunabhängige Parkplätze realisierbar.
 Neubauten sind von dieser Regelung ausgenommen.
@@ -272,22 +304,27 @@ Für neu zu erstellende Wohn-, Büro- und Schulbauten gelten zusätzlich zum kan
 III. Nichteintreten auf Einsprachen
 Auf die im Ratschlag Nr. 17.0090.01 in Kapitel 8 aufgeführten Einsprachen wird nicht eingetreten.
 IV. Änderung Lärmempfindlichkeitsstufenplan
-Die Zuweisung der Lärmempfindlichkeitsstufe gemäss Plan Nr. 13’945 des Planungsamts vom 28. Oktober
-2016 wird genehmigt.
+Die Zuweisung der Lärmempfindlichkeitsstufe gemäss Plan Nr. 13’945 des Planungsamts vom
+28. Oktober 2016 (revidiert mit Regierungsratsbeschluss vom 16. Juni 2026 und ersetzt durch Lärmempfindlichkeitsstufenänderungsplan Nr. 14'513 von Städtebau & Architektur vom 2. Juli 2025) wird genehmigt. 5)
 V. Änderung Wohnanteilplan
-Änderung des Wohnanteils gemäss Plan Nr. 13’943 des Planungsamts vom 28. Oktober 2016 wird
-genehmigt.
-VI. Festlegung Bau-und Strassenlinien
-Die Änderung der Bau- und Strassenlinien gemäss Plan Nr. 13’946 des Planungsamts vom 28. Oktober 2016 wird genehmigt.
-VII. Teilaufhebung Bebauungsplan Nr. 165
-Der Grossratsbeschluss betreffend den Bebauungsplan Bahnhof St. Johann / Voltastrasse vom 15. Januar 2003 wird in den Bereichen, wo der Bebauungsplan Nr. 165 vom Bebauungsplan VoltaNord
-überlagert wird, aufgehoben.
+Änderung des Wohnanteils gemäss Plan Nr. 13’943 des Planungsamts vom 28. Oktober 2016 (revidiert mit
+Regierungsratsbeschluss vom 16. Juni 2026 und ersetzt durch Wohnanteiländerungsplan Nr. 14'511 von
+Städtebau & Architektur vom 2. Juli 2025) wird genehmigt. 6)
+
+5) Ziff. IV. geändert durch RRB vom 16. 6. 2026
+6) Ziff. V. geändert durch RRB vom 16. 6. 2026
+
 3
 
 731.150.226.A
 
 Spezielle Bauvorschriften / Bebauungspläne
 
+VI. Festlegung Bau- und Strassenlinien
+Die Änderung der Bau- und Strassenlinien gemäss Plan Nr. 13’946 des Planungsamts vom 28. Oktober 2016 wird genehmigt.
+VII. Teilaufhebung Bebauungsplan Nr. 165
+Der Grossratsbeschluss betreffend den Bebauungsplan Bahnhof St. Johann / Voltastrasse vom 15. Januar 2003 wird in den Bereichen, wo der Bebauungsplan Nr. 165 vom Bebauungsplan VoltaNord
+überlagert wird, aufgehoben.
 VIII. Ausgabenbewilligung Planung
 Für die Planung der Allmendflächen der Arealentwicklung VoltaNord werden einmalige Ausgaben von
 insgesamt Fr. 1’350’000 bewilligt.
