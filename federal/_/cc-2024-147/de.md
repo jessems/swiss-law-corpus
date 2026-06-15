@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2024/147"
 title: "Verordnung vom 10. April 2024 über Massnahmen gegenüber Personen und Organisationen, welche die Hamas oder den Palästinensischen Islamischen Dschihad unterstützen"
 lang: "de"
-version: "2026-02-18"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2024/147/20260218/de/xml/fedlex-data-admin-ch-eli-cc-2024-147-20260218-de-xml.xml"
+version: "2026-06-16"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2024/147/20260616/de/xml/fedlex-data-admin-ch-eli-cc-2024-147-20260616-de-xml.xml"
 format: "akn"
 ---
 
@@ -12,7 +12,7 @@ format: "akn"
 
 Verordnung <br>über Massnahmen gegenüber Personen und Organisationen, welche die Hamas oder den Palästinensischen Islamischen Dschihad unterstützen
 
-vom 10. April 2024 (Stand am 18. Februar 2026)
+vom 10. April 2024 (Stand am 16. Juni 2026)
 
 Der Schweizerische Bundesrat,
 
@@ -163,4 +163,4 @@ Anhang
 [^5]: Fassung gemäss Ziff. I 2 der V vom 13. Aug. 2025 über die Harmonisierung von Sanktionsverordnungen, in Kraft seit 15. Sept. 2025 (AS 2025 528).
 [^6]: Eingefügt durch Ziff. I 2 der V vom 13. Aug. 2025 über die Harmonisierung von Sanktionsverordnungen, in Kraft seit 15. Sept. 2025 (AS 2025 528).
 [^7]: Eingefügt durch Ziff. I 2 der V vom 13. Aug. 2025 über die Harmonisierung von Sanktionsverordnungen, in Kraft seit 15. Sept. 2025 (AS 2025 528).
-[^8]: Der Inhalt dieses Anhangs wird in der AS und in der SR nur durch Verweis veröffentlicht. Er kann abgerufen werden unter: https://fedlex.data.admin.ch/eli/oc/2026/81 > Allgemeine Informationen > Umfang der Veröffentlichung > Veröffentlichung eines Textteils durch Verweis.
+[^8]: Der Inhalt dieses Anhangs wird in der AS und in der SR nur durch Verweis veröffentlicht. Er kann abgerufen werden unter: https://fedlex.data.admin.ch/eli/oc/2026/318 > Allgemeine Informationen > Umfang der Veröffentlichung > Veröffentlichung eines Textteils durch Verweis.
