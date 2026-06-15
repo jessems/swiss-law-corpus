@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2024/147"
 title: "Ordonnance du 10 avril 2024 instituant des mesures à l’encontre des personnes et entités qui soutiennent le Hamas ou le Djihad islamique palestinien"
 lang: "fr"
-version: "2026-02-18"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2024/147/20260218/fr/xml/fedlex-data-admin-ch-eli-cc-2024-147-20260218-fr-xml.xml"
+version: "2026-06-16"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2024/147/20260616/fr/xml/fedlex-data-admin-ch-eli-cc-2024-147-20260616-fr-xml.xml"
 format: "akn"
 ---
 
@@ -12,7 +12,7 @@ format: "akn"
 
 Ordonnance<br>instituant des mesures à l’encontre des personnes et entités qui soutiennent le Hamas ou le Djihad islamique palestinien
 
-du 10 avril 2024 (État le 18 février 2026)
+du 10 avril 2024 (État le 16 juin 2026)
 
 Le Conseil fédéral suisse,
 
@@ -164,4 +164,4 @@ Annexe
 [^6]: Nouvelle teneur selon le ch. I 2 de l’O du 13 août 2025 sur l’harmonisation des ordonnances sur les sanctions, en vigueur depuis le 15 sept. 2025 (RO 2025 528).
 [^7]: Introduit par le ch. I 2 de l’O du 13 août 2025 sur l’harmonisation des ordonnances sur les sanctions, en vigueur depuis le 15 sept. 2025 (RO 2025 528).
 [^8]: Introduit par le ch. I 2 de l’O du 13 août 2025 sur l’harmonisation des ordonnances sur les sanctions, en vigueur depuis le 15 sept. 2025 (RO 2025 528).
-[^9]: Le contenu de la présente annexe est publié dans le RO et le RS uniquement sous forme de renvoi. Il peut être consulté à l’adresse suivante: https://fedlex.data.admin.ch/eli/oc/2026/81 > Informations générales > Étendue de la publication > Publication d’une partie d’un texte sous la forme d’un renvoi.
+[^9]: Le contenu de la présente annexe est publié dans le RO et le RS uniquement sous forme de renvoi. Il peut être consulté à l’adresse suivante: https://fedlex.data.admin.ch/eli/oc/2026/318 > Informations générales > Étendue de la publication > Publication d’une partie d’un texte sous la forme d’un renvoi.
