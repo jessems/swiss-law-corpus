@@ -4,8 +4,8 @@ sr: "0.747.354.111"
 eli: "https://fedlex.data.admin.ch/eli/cc/1977/1077_1077_1077"
 title: "Protokoll vom 23. Februar 1968 zur Änderung des am 25. August 1924 in Brüssel unterzeichneten Internationalen Übereinkommens zur Vereinheitlichung einzelner Regeln über Konnossemente"
 lang: "de"
-version: "2017-11-22"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1977/1077_1077_1077/20171122/de/xml/fedlex-data-admin-ch-eli-cc-1977-1077_1077_1077-20171122-de-xml-2.xml"
+version: "2026-06-18"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1977/1077_1077_1077/20260618/de/xml/fedlex-data-admin-ch-eli-cc-1977-1077_1077_1077-20260618-de-xml.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Protokoll<br>zur Änderung des am 25. August 1924 in Brüssel <br>unterzeichnete
 
 Abgeschlossen in Brüssel am 23. Februar 1968 <br>Von der Bundesversammlung genehmigt am 24. September 1975[^1] <br>Schweizerische Ratifikationsurkunde hinterlegt am 11. Dezember 1975 <br>In Kraft getreten für die Schweiz am 23. Juni 1977
 
-(Stand am 22. November 2017)
+(Stand am 18. Juni 2026)
 
 Die Vertragsparteien,
 
@@ -174,7 +174,7 @@ Geschehen zu Brüssel am 23. Februar 1968 in französischer und englischer Sprac
 
 (Es folgen die Unterschriften)
 
-Geltungsbereich am 22. November 2017
+Geltungsbereich am 18. Juni 2026
 
 | Vertragsstaaten | Ratifikation Beitritt (B) |  | Inkrafttreten |  |
 |---|---|---|---|---|
@@ -192,12 +192,14 @@ Geltungsbereich am 22. November 2017
 | Litauen | 2. Dezember | 2003 B | 2. März | 2004 |
 | Luxemburg | 18. Februar | 1991 B | 18. Mai | 1991 |
 | Mexiko | 20. Mai | 1994 B | 20. August | 1994 |
+| Myanmar | 13. August | 2020 B | 13. November | 2020 |
 | Niederlande* | 26. April | 1982 | 26. Juli | 1982 |
 | Aruba | 14. August | 1986 | 14. November | 1986 |
 | Curaçao | 6. Februar | 2014 | 6. Mai | 2014 |
 | Norwegen | 19. März | 1974 | 23. Juni | 1977 |
 | Polen | 12. Februar | 1980 | 12. Mai | 1980 |
 | Russland | 29. April | 1999 B | 29. Juli | 1999 |
+| San Marino | 6. Mai | 2021 B | 6. August | 2021 |
 | Schweden | 9. Dezember | 1974 | 23. Juni | 1977 |
 | Schweiz | 11. Dezember | 1975 | 23. Juni | 1977 |
 | Singapur | 25. April | 1972 B | 23. Juni | 1977 |
@@ -208,13 +210,13 @@ Geltungsbereich am 22. November 2017
 | Bermudas | 1. November | 1980 | 1. Februar | 1981 |
 | Britische Jungferninseln | 20. Oktober | 1983 | 20. Januar | 1984 |
 | Britisches Antarktis-Territorium | 20. Oktober | 1983 | 20. Januar | 1984 |
-| Falkland-Inseln und abhängige Gebiete (Südgeorgien und <br> Südliche Sandwich-Inseln) | 20. Oktober | 1983 | 20. Januar | 1984 |
+| Falkland-Inseln und abhängige<br> Gebiete (Südgeorgien und <br> Südliche Sandwich-Inseln) | 20. Oktober | 1983 | 20. Januar | 1984 |
 | Gibraltar | 22. September | 1977 | 22. Dezember | 1977 |
 | Insel Man | 1. Oktober | 1976 | 23. Juni | 1977 |
 | Kaimaninseln | 20. Oktober | 1983 | 20. Januar | 1984 |
 | Montserrat | 20. Oktober | 1983 | 20. Januar | 1984 |
 | Turks- und Caicosinseln | 20. Oktober | 1983 | 20. Januar | 1984 |
-| * Vorbehalte und Erklärungen.Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die englischen Texte können auf der Internetseite der Belgischen Regierung: http://diplomatie.belgium.be/fr/traites/ eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden. |  |  |  |  |
+| * Vorbehalte und Erklärungen.Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht. Die englischen Texte können auf der Internetseite der Belgischen Regierung: <br> http://diplomatie.belgium.be/fr/traites/ eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden. |  |  |  |  |
 | <sup>a</sup> Das Prot. gilt nicht für die Färöer-Inseln. |  |  |  |  |
 
 [^1]: Art. 1 Bst. c des BB vom 24. Sept. 1975 (AS 1977 1074)
