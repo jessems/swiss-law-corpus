@@ -4,24 +4,26 @@ sr: "0.747.354.112"
 eli: "https://fedlex.data.admin.ch/eli/cc/1988/927_927_927"
 title: "Protocollo del 21 dicembre 1979 che modifica la Convenzione internazionale del 25 agosto 1924 sull'unificazione di alcune regole in materia di polizza di carico, nel tenore del Protocollo di modifica del 23 febbraio 1968"
 lang: "it"
-version: "2017-03-10"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/927_927_927/20170310/it/xml/fedlex-data-admin-ch-eli-cc-1988-927_927_927-20170310-it-xml-2.xml"
+version: "2026-06-18"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/927_927_927/20260618/it/xml/fedlex-data-admin-ch-eli-cc-1988-927_927_927-20260618-it-xml.xml"
 format: "akn"
 ---
 
 0.747.354.112
 
-Traduzione*[^1]*
+RU **1988** 927
+
+Traduzione
 
 Protocollo<br>che modifica la Convenzione internazionale<br>del 25 agosto 1924 sull’internazionale di alcune regole<br>in materia di polizza di carico, nel tenore del Protocollo di modifica<br>del 23 febbraio 1968
 
 Concluso a Bruxelles il 21 dicembre 1979<br>Ratificato dalla Svizzera con strumento depositato il 20 gennaio 1988<br>Entrato in vigore per la Svizzera il 20 aprile 1988
 
-(Stato 10 marzo 2017)
+(Stato 18 giugno 2026)
 
 Le Parti contraenti del presente Protocollo,
 
-in quanto Parti alla Convenzione internazionale sull’unificazione di alcune regole in materia di polizza di carico, fatta a Bruxelles il 25 agosto 1924[^2],nel tenore del Protocollo di modifica, fatto a Bruxelles il 23 febbraio 1968[^3],
+in quanto Parti alla Convenzione internazionale sull’unificazione di alcune regole in materia di polizza di carico, fatta a Bruxelles il 25 agosto 1924[^1],nel tenore del Protocollo di modifica, fatto a Bruxelles il 23 febbraio 1968[^2],
 
 hanno convenuto quanto segue:
 
@@ -118,24 +120,26 @@ Fatto a Bruxelles, il 21 dicembre 1979, nelle lingue francese ed inglese, i due 
 
 (Seguono le firme)
 
-Campo d’applicazione il 10 marzo 2017
+Campo d’applicazione il 18 giugno 2026
 
-| Stati partecipanti | Ratifica Adesione (A) |  | Entrata in vigore |  |
+| Stati partecipanti | Ratifica<br>Adesione (A) |  | Entrata in vigore |  |
 |---|---|---|---|---|
 | Australia | 16 luglio | 1993 A | 16 ottobre | 1993 |
 | Belgio | 7 settembre | 1983 | 14 febbraio | 1984 |
+| Cina |  |  |  |  |
+| Hong Kong <sup>a</sup> | 20 giugno | 1997 | 1° luglio | 1997 |
 | Croazia | 28 ottobre | 1998 A | 28 gennaio | 1999 |
-| Cina-Hong Kong | 20 giugno | 1997 | 1° luglio | 1997 |
-| Danimarca* | 3 novembre | 1983 A | 14 febbraio | 1984 |
+| Danimarca <sup>b</sup> | 3 novembre | 1983 A | 14 febbraio | 1984 |
 | Finlandia | 1° dicembre | 1984 | 1° marzo | 1985 |
 | Francia | 18 novembre | 1986 | 18 febbraio | 1987 |
 | Giappone | 1° marzo | 1993 | 1° giugno | 1993 |
 | Grecia | 23 marzo | 1993 A | 23 giugno | 1993 |
 | Italia* | 22 agosto | 1985 | 22 novembre | 1985 |
-| Lettonia | 4 aprile | 2002 A | 4 ottobre | 2002 |
-| Lituania | 2 dicembre | 2003 A | 2 giugno | 2004 |
+| Lettonia | 4 aprile | 2002 A | 4 luglio | 2002 |
+| Lituania | 2 dicembre | 2003 A | 2 marzo | 2004 |
 | Lussemburgo | 18 febbraio | 1991 A | 18 maggio | 1991 |
 | Messico | 20 maggio | 1994 A | 20 agosto | 1994 |
+| Myanmar | 13 agosto | 2020 A | 13 novembre | 2020 |
 | Norvegia | 1° dicembre | 1983 | 1° marzo | 1984 |
 | Nuova Zelanda | 20 dicembre | 1994 A | 20 marzo | 1995 |
 | Paesi Bassi* | 18 febbraio | 1986 | 18 maggio | 1986 |
@@ -152,36 +156,19 @@ Campo d’applicazione il 10 marzo 2017
 | Montserrat | 20 ottobre | 1983 | 14 febbraio | 1984 |
 | Terra antartica britannica | 20 ottobre | 1983 | 14 febbraio | 1984 |
 | Russia | 29 aprile | 1999 A | 29 luglio | 1999 |
+| San Marino | 6 maggio | 2021 A | 6 agosto | 2021 |
 | Spagna | 6 gennaio | 1982 | 14 febbraio | 1984 |
 | Svezia | 14 novembre | 1983 | 14 febbraio | 1984 |
 | Svizzera* | 20 gennaio | 1988 | 20 aprile | 1988 |
-| * Riserve e dichiarazioni. |  |  |  |  |
-| <sup>a</sup>Dal 14 feb. 1984 al 30 giu. 1997, il Prot. era applicabile a Hong Kong in base a una dichiarazione d’estensione territoriale del Regno Unito. Dal 1° lug. 1997, Hong Kong è diventata una Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese. In virtù della dichiarazione cinese del 20 giu. 1997, il Prot. è applicabile anche alla RAS Hong Kong dal 1° lug. 1997. |  |  |  |  |
+| * Riserve e dichiarazioni.<br>Le riserve e le dichiarazioni non sono pubblicate nella RU, ad eccezione di quelle della Svizzera. Le riserve e dichiarazioni non sono pubblicate nella RU. Il testo, in inglese, può essere consultato sul sito Internet del Governo belga: http://diplomatie.belgium.be/fr/traites/ oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.<sup>a</sup> Dal 14 feb. 1984 al 30 giu. 1997, il Prot. era applicabile a Hong Kong in base a una dichiarazione d’estensione territoriale del Regno Unito. Dal 1° lug. 1997, Hong Kong è diventata una Regione amministrativa speciale (RAS) della Repubblica Popolare Cinese. In virtù della dichiarazione cinese del 20 giu. 1997, il Prot. è applicabile anche alla RAS Hong Kong dal 1° lug. 1997.<sup>b</sup> Il Prot. non si applica alle Isole Faeröer e alla Groenlandia. |  |  |  |  |
 
 Riserve e dichiarazioni
 
-# Danimarca
-
-Il protocollo non si applica alle Isole Féroé né alla Groenlandia.
-
-# Italia
-
-All’atto della ratificazione, l’Italia ha fatto la seguente dichiarazione:
-
-«… che ai fini dell’applicazione dell’articolo 10 della Convenzione, nel tenore emendato dai Protocolli fatti a Bruxelles il 23 febbraio 1968 e il 21 dicembre 1979, ogni Stato parte della Convenzione del 1924[^4], della Convenzione emendata dal protocollo del 1968[^5] o del Protocollo del 1979 sarà considerato dall’Italia come Stato contraente.»
-
-# Paesi Bassi
-
-Il protocollo è applicabile al Regno in Europa.
-
-# Svizzera
+**Svizzera**
 
 Il Consiglio federale svizzero dichiara, riferendosi all’articolo 4 paragrafo 5 comma d) della Convenzione del 25 agosto 1924 sull’unificazione di alcune regole in materia di polizza di carico, emendata dal Protocollo del 23 febbraio 1968, sostituito dall’articolo II del Protocollo del 21 dicembre 1979, che la Svizzera calcola nel modo seguente il valore, in diritto speciale di prelievo (DSP), della sua moneta nazionale:
 
 La Banca nazionale svizzera (BNS) comunica ogni giorno al Fondo monetario internazionale (FMI) il corso medio del dollaro degli Stati Uniti d’America sul mercato dei cambi di Zurigo. Il controvalore in franchi svizzeri di un DSP è determinato secondo questo corso del dollaro e secondo il corso in dollari del DSP, calcolato dal FMI. Fondandosi su questi valori, la BNS calcola un corso medio dei DSP, che pubblicherà nel suo Bollettino mensile.
 
-[^1]: RU 1988 927 Dal testo originale francese.
-[^2]: RS 0.747.354.11
-[^3]: RS 0.747.354.111
-[^4]: RS 0.747.354.11
-[^5]: RS 0.747.354.111
+[^1]: RS 0.747.354.11
+[^2]: RS 0.747.354.111
