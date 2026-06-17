@@ -4,20 +4,20 @@ sr: "0.747.354.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/1954/758_776_672"
 title: "Internationales Übereinkommen vom 25. August 1924 zur einheitlichen Feststellung einzelner Regeln über die Konnossemente (mit Schlussprotokoll)"
 lang: "de"
-version: "2012-03-16"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1954/758_776_672/20120316/de/xml/fedlex-data-admin-ch-eli-cc-1954-758_776_672-20120316-de-xml-2.xml"
+version: "2026-06-18"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1954/758_776_672/20260618/de/xml/fedlex-data-admin-ch-eli-cc-1954-758_776_672-20260618-de-xml.xml"
 format: "akn"
 ---
 
 0.747.354.11
 
-Übersetzung*[^1]*
+Übersetzung
 
-Internationales Übereinkommen <br>zur einheitlichen Feststellung einzelner Regeln <br>über die Konnossemente**<sup>[^2]</sup>**
+Internationales Übereinkommen <br>zur einheitlichen Feststellung einzelner Regeln <br>über die Konnossemente<sup>[^1]</sup>
 
-Abgeschlossen in Brüssel am 25. August 1924 <br>Von der Bundesversammlung genehmigt am 17. März 1954[^3] <br>Schweizerische Beitrittsurkunde hinterlegt am 28. Mai 1954 <br>In Kraft getreten für die Schweiz am 28. November 1954
+Abgeschlossen in Brüssel am 25. August 1924 <br>Von der Bundesversammlung genehmigt am 17. März 1954[^2] <br>Schweizerische Beitrittsurkunde hinterlegt am 28. Mai 1954 <br>In Kraft getreten für die Schweiz am 28. November 1954
 
-(Stand am 16. März 2012)
+(Stand am 18. Juni 2026)
 
 ###### Art. 1
 
@@ -35,19 +35,19 @@ Unbeschadet der Bestimmungen des Artikels 6 soll jeder Frachtvertrag für den Un
 
 ###### Art. 3
 
-§ 1
+**§ 1**
 
-Der Unternehmer soll verpflichtet sein, vor und bei dem Antritte der Reise gehörige Sorgfalt anzuwenden,
+Der Unternehmer soll verpflichtet sein, vor und bei dem Antritte der Reise gehörige Sorgfalt anzuwenden:
 
 - a. um das Schiff seetüchtig zu machen;
 - b. um das Schiff gehörig zu bemannen, auszurüsten und zu verproviantieren;
 - c. um die Lade‑, Kühl- und Gefrierräume sowie alle anderen Teile des Schiffes, in denen Güter verladen werden, für deren sichere Aufnahme, Beförderung und Erhaltung einzurichten und instand zu setzen.
 
-§ 2
+**§ 2**
 
 Unbeschadet der Bestimmungen des Artikels 4 soll der Unternehmer verpflichtet sein, die zu befördernden Güter sachgemäss und sorgfältig einzuladen, zu behandeln, zu stauen, zu befördern, zu verwahren, zu betreuen und auszuladen.
 
-§ 3
+**§ 3**
 
 Nach der Übernahme der Güter in seine Obhut soll der Unternehmer, Schiffer oder Agent des Unternehmers verpflichtet sein, dem Ablader auf Verlangen ein Konnossement zu erteilen, das unter anderem enthält:
 
@@ -57,15 +57,15 @@ Nach der Übernahme der Güter in seine Obhut soll der Unternehmer, Schiffer ode
 
 Jedoch soll der Unternehmer, Schiffer oder Agent des Unternehmers nicht verpflichtet sein, in dem Konnossement solche Merkzeichen, Zahlen, Mengen oder Gewichte festzustellen oder zu erwähnen, von denen er den Umständen nach Verdacht hegen darf, dass sie die von ihm tatsächlich übernommenen Güter nicht genau bezeichnen, oder deren Richtigkeit zu prüfen er keine ausreichende Gelegenheit hatte.
 
-§ 4
+**§ 4**
 
-Ein solches Konnossement soll zum Beweise dafür genügen, dass der Unternehmer die Güter so empfangen hat, wie sie darin gemäss § 3 a, b, c beschrieben sind. Der Beweis des Gegenteils ist jedoch nicht zulässig, wenn das Konnossement einem gutgläubigen Dritten übertragen worden ist.[^4]
+Ein solches Konnossement soll zum Beweise dafür genügen, dass der Unternehmer die Güter so empfangen hat, wie sie darin gemäss § 3 a, b, c beschrieben sind. Der Beweis des Gegenteils ist jedoch nicht zulässig, wenn das Konnossement einem gutgläubigen Dritten übertragen worden ist.[^3]
 
-§ 5
+**§ 5**
 
 Der Ablader soll so angesehen werden, als habe er dem Unternehmer gegenüber zur Zeit der Abladung die Gewähr für die Richtigkeit seiner Angaben über Merkzeichen, Zahl, Menge und Gewicht übernommen. Er soll verpflichtet sein, dem Unternehmer alle Verluste, Schäden und Kosten zu ersetzen, die aus Unrichtigkeit solcher Angaben entstehen. Durch das Recht des Unternehmers auf diese Entschädigung sollen die Verantwortlichkeiten und Verpflichtungen, die ihm auf Grund des Frachtvertrags anderen Personen als dem Ablader gegenüber obliegen, nicht berührt werden.
 
-§ 6
+**§ 6**
 
 Sofern nicht Verluste oder Schäden und ihre allgemeine Natur dem Unternehmer oder seinem Agenten im Entlöschungshafen vor oder bei der Überführung der Güter in den Gewahrsam des auf Grund des Frachtvertrags zum Empfange Berechtigten schriftlich angezeigt werden, soll diese Überführung zum Beweise dafür genügen, dass der Unternehmer die Güter so abgeliefert hat, wie sie in dem Konnossement beschrieben sind.
 
@@ -73,29 +73,29 @@ Sind die Verluste oder Beschädigungen nicht äusserlich erkennbar, so muss die 
 
 Der schriftlichen Anzeige soll es nicht bedürfen, wenn der Zustand der Güter zur Zeit des Empfanges auf Veranlassung der einen und unter Zuziehung der anderen Partei festgestellt ist.
 
-Vorbehaltlich des § 6<sup>bis</sup> sollen der Unternehmer und das Schiff in allen Fällen von jeder Haftung für die Güter frei werden, sofern nicht der Anspruch innerhalb eines Jahres seit ihrer Ablieferung oder seit dem Zeitpunkt, zu dem sie hätten abgeliefert werden müssen, gerichtlich geltend gemacht wird. Diese Frist kann jedoch durch eine zwischen den Parteien nach dem Ereignis, aus dem der Anspruch entstanden ist, getroffene Vereinbarung verlängert werden.[^5]
+Vorbehaltlich des § 6<sup>bis</sup> sollen der Unternehmer und das Schiff in allen Fällen von jeder Haftung für die Güter frei werden, sofern nicht der Anspruch innerhalb eines Jahres seit ihrer Ablieferung oder seit dem Zeitpunkt, zu dem sie hätten abgeliefert werden müssen, gerichtlich geltend gemacht wird. Diese Frist kann jedoch durch eine zwischen den Parteien nach dem Ereignis, aus dem der Anspruch entstanden ist, getroffene Vereinbarung verlängert werden.[^4]
 
 Im Falle tatsächlicher oder vermeintlicher Verluste oder Beschädigungen sollen der Unternehmer und der Empfänger verpflichtet sein, einander alle angemessenen Erleichterungen zu gewähren, um die Güter besichtigen und ihre Mängel feststellen zu können.
 
-§ 6<sup>bis</sup>**[^6]**
+**§ 6**<sup>bis</sup>[^5]
 
 Rückgriffsklagen können selbst nach Ablauf der im § 6 vorgesehenen Jahresfrist erhoben werden, wenn dies innerhalb der von dem Recht des angerufenen Gerichts bestimmten Frist geschieht. Diese Frist darf jedoch nicht kürzer sein als drei Monate seit dem Tage, an dem derjenige, welcher die Rückgriffsklage erhebt, den Anspruch befriedigt hat oder an dem ihm die Klage zugestellt worden ist.
 
-§ 7
+**§ 7**
 
 Nach der Beendigung des Einladens soll das Konnossement, das der Unternehmer, Schiffer oder Agent des Unternehmers dem Ablader zu erteilen hat, auf Verlangen des Abladers und gegen Rückgabe eines ihm etwa vorher über dieselben Güter erteilten Titels als «Abladekonnossement» auszustellen sein. Jedoch soll der Unternehmer, Schiffer oder Agent des Unternehmers berechtigt sein, in dem Verschiffungshafen auf der zuerst erteilten Urkunde zu vermerken, wann und in welches Schiff die Güter abgeladen worden sind; enthält die Urkunde einen solchen Vermerk, so soll sie im Sinne dieses Artikels als Abladekonnossement gelten.
 
-§ 8
+**§ 8**
 
 Die Haftung des Unternehmers oder des Schiffes für Verlust oder Beschädigung von Gütern oder für Schäden in Bezug auf Güter soll, soweit der Schaden auf Verschulden oder auf Nichterfüllung der in diesem Artikel vorgesehenen Verpflichtungen und Verbindlichkeiten beruht, im Frachtvertrage weder ausgeschlossen noch in anderer Weise, als in diesem Übereinkommen vorgeschrieben ist, beschränkt werden können. Die Klausel, durch die dem Unternehmer der Anspruch aus der Versicherung abgetreten wird, und jede ähnliche Klausel sollen als Ausschluss der Haftung des Unternehmers angesehen werden.
 
 ###### Art. 4
 
-§ 1
+**§ 1**
 
 Weder der Unternehmer noch das Schiff sollen für Verluste oder Schäden haften, die aus einem Mangel an Seetüchtigkeit entstehen, es sei denn, dass der Mangel darauf beruht, dass der Unternehmer nicht gemäss Artikel 3 § 1 die gehörige Sorgfalt angewandt hat, um das Schiff seetüchtig zu machen oder um es gehörig zu bemannen, einzurichten oder zu verproviantieren oder um die Lade-, Kühl- und Gefrierräume oder andere Teile des Schiffes, in denen Güter verladen werden, für deren Aufnahme, Beförderung und Erhaltung einzurichten und instand zu setzen. In allen Fällen, in denen Verluste oder Schäden aus einem Mangel an Seetüchtigkeit entstehen, soll die Beweislast für die Anwendung der gehörigen Sorgfalt den Unternehmer oder denjenigen treffen, der seine Befreiung von der Haftung auf Grund dieses Artikels geltend macht.
 
-§ 2
+**§ 2**
 
 Weder der Unternehmer noch das Schiff sollen für Verluste oder Schäden haften, die entstehen:
 
@@ -117,20 +117,20 @@ Weder der Unternehmer noch das Schiff sollen für Verluste oder Schäden haften,
 - p. aus verborgenen, bei Anwendung gehöriger Sorgfalt nicht zu entdeckenden Mängeln;
 - q. aus irgendeiner anderen Ursache, die nicht durch Verschulden des Unternehmers, seiner Agenten oder der in seinem Dienste stehenden Personen herbeigeführt ist; doch soll die Beweislast dafür, dass weder das eigene Verschulden des Unternehmers noch ein Verschulden seiner Agenten oder der in seinem Dienste stehenden Personen zu dem Verlust oder Schaden beigetragen hat, demjenigen obliegen, der sich auf diesen Befreiungsgrund beruft.
 
-§ 3
+**§ 3**
 
 Der Befrachter soll nicht für Verluste oder Schäden haften, die der Unternehmer oder das Schiff aus irgendeinem Grunde erleiden, ohne dass Handlungen, Fehler oder Nachlässigkeit des Befrachters, seiner Agenten oder der in seinem Dienste stehenden Personen vorliegen.
 
-§ 4
+**§ 4**
 
 Wird zum Zweck der Rettung oder des Versuchs der Rettung von Leben oder Eigentum zur See oder in sonst gerechtfertigter Weise vom Reiseweg abgewichen, so soll dies nicht als Verletzung dieses Übereinkommens oder als Bruch des Frachtvertrages angesehen werden, und der Unternehmer soll für einen daraus entstehenden Verlust oder Schaden nicht haften.
 
-§ 5**[^7]**
+**§ 5**[^6]
 
-- a)[^8] Sofern nicht die Natur und der Wert der Güter vor ihrer Einladung vom Ablader angegeben sind und diese Angabe in das Konnossement aufgenommen ist, haftet der Unternehmer oder das Schiff für Verlust oder Beschädigung der Güter oder für Schäden in Bezug auf die Güter in keinem Fall für einen höheren Betrag als 666,67 Rechnungseinheiten für das Stück oder die Einheit oder zwei Rechnungseinheiten für das Stück oder die Einheit oder zwei Rechnungseinheiten für das Kilogramm des Rohgewichts der verlorenen oder beschädigten Güter, je nachdem, welcher Betrag höher ist.
+- a)[^7] Sofern nicht die Natur und der Wert der Güter vor ihrer Einladung vom Ablader angegeben sind und diese Angabe in das Konnossement aufgenommen ist, haftet der Unternehmer oder das Schiff für Verlust oder Beschädigung der Güter oder für Schäden in Bezug auf die Güter in keinem Fall für einen höheren Betrag als 666,67 Rechnungseinheiten für das Stück oder die Einheit oder zwei Rechnungseinheiten für das Stück oder die Einheit oder zwei Rechnungseinheiten für das Kilogramm des Rohgewichts der verlorenen oder beschädigten Güter, je nachdem, welcher Betrag höher ist.
 - b) Der Gesamtbetrag der Entschädigung wird nach dem Wert der Güter an dem Ort und dem Tag berechnet, an den sie nach dem Vertrag ausgeladen worden sind oder hätten ausgeladen werden müssen. Der Wert der Güter bestimmt sich nach dem Börsenpreis oder mangels eines solchen nach dem Marktpreis oder mangels beider nach dem gemeinen Wert von Gütern gleicher Art und Beschaffenheit.
 - c) Wird ein Behälter, eine Palette oder ein ähnliches Gerät verwendet, um die Güter für die Beförderung zusammenzufassen, so gilt jedes Stück und jede Einheit, welche in dem Konnossement als in einem solchen Gerät enthalten angegeben sind, als Stück oder Einheit im Sinne dieses Paragraphen. Ausser in dem genannten Fall gilt das Gerät als Stück oder Einheit.
-- d)[^9] Die in diesem Artikel genannte Rechnungseinheit ist das Sonderziehungsrecht des Internationalen Währungsfonds. Die unter Buchstabe a genannten Beträge werden in die Landeswährung entsprechend dem Wert dieser Währung an einem durch das Recht des angerufenen Gerichts bestimmten Tag umgerechnet.
+- d)[^8] Die in diesem Artikel genannte Rechnungseinheit ist das Sonderziehungsrecht des Internationalen Währungsfonds. Die unter Buchstabe a genannten Beträge werden in die Landeswährung entsprechend dem Wert dieser Währung an einem durch das Recht des angerufenen Gerichts bestimmten Tag umgerechnet.
 - Der in Sonderziehungsrechten ausgedrückte Wert der Landeswährung eines Staates, der Mitglied des Internationalen Währungsfonds ist, wird nach der vom Internationalen Währungsfonds angewendeten Bewertungsmethode errechnet, die an dem betreffenden Tag für seine Operationen und Transaktionen gilt. Der in Sonderziehungsrechten ausgedrückte Wert der Landeswährung eines Staates, der nicht Mitglied des Internationalen Währungsfonds ist, wird auf eine von diesem Staat bestimmte Weise errechnet.
 -
   Dessen ungeachtet kann ein Staat, der nicht Mitglied des Internationalen Währungsfonds ist und dessen Recht die Anwendung der vorstehenden Sätze nicht zulässt, bei der Ratifikation des Protokolls von 1979 oder dem Beitritt dazu oder jederzeit danach erklären, dass die in seinem Hoheitsgebiet geltenden Haftungshöchstbeträge dieses Übereinkommens wie folgt festgesetzt werden:
@@ -144,11 +144,11 @@ Wird zum Zweck der Rettung oder des Versuchs der Rettung von Leben oder Eigentum
 - g) Durch Vereinbarung zwischen dem Unternehmer, dem Schiffer oder dem Agenten des Unternehmers einerseits und dem Befrachter andererseits sollen andere als die in Buchstabe a dieses Paragraphen genannten Höchstbeträge bestimmt werden können, sofern der vereinbarte Höchstbetrag nicht niedriger ist als der entsprechende in Buchstabe a genannte Höchstbetrag.
 - h) In keinem Falle soll der Unternehmer oder das Schiff für Verlust oder Beschädigung von Gütern oder für Schäden in Bezug auf die Güter haften, wenn der Ablader im Konnossement eine wissentlich falsche Angabe über ihre Natur oder ihren Wert gemacht hat.
 
-§ 6
+**§ 6**
 
 Güter von entzündlicher, explosiver oder gefährlicher Natur, deren Abladung der Unternehmer, Schiffer oder Agent des Unternehmers nicht zugestimmt hätte, wenn sie die Beschaffenheit und Eigenart der Güter gekannt hätten, soll der Unternehmer, ohne ersatzpflichtig zu werden, jederzeit vor der Ausladung an jedem beliebigen Orte ausschiffen, vernichten oder unschädlich machen können, und der Ablader dieser Güter soll für alle Schäden und Kosten haften, die unmittelbar oder mittelbar aus ihrer Abladung entstehen. Gefährden derartige mit dieser Kenntnis und Zustimmung abgeladenen Güter das Schiff oder die Ladung, so soll der Unternehmer sie in gleicher Weise ausschiffen, vernichten oder unschädlich machen können, ohne dass er, abgesehen von seinem etwaigen Beitrag zur grossen Haverei, dafür zu haften hätte.
 
-###### Art. 4<sup>bis</sup>[^10]
+###### Art. 4<sup>bis</sup> [^9]
 
 <sup>1.</sup> Die in diesem Übereinkommen vorgesehenen Haftungsbefreiungen und Haftungsbeschränkungen gelten für jeden Anspruch gegen den Unternehmer auf Ersatz des Schadens gegen Verlusts oder Beschädigung von Gütern, die Gegenstand eines Frachtvertrages sind, gleichgültig, ob der Anspruch auf die vertragliche Haftung oder auf eine ausservertragliche Haftung gestützt wird.
 
@@ -180,11 +180,11 @@ Keine Bestimmung dieses Übereinkommens soll den Unternehmer oder den Befrachter
 
 Die Bestimmungen dieses Übereinkommens berühren weder die Rechte noch die Pflichten des Unternehmers aus den gegenwärtig geltenden Gesetzen über die beschränkte Haftung der Eigentümer von Seeschiffen.
 
-###### Art. 9[^11]
+###### Art. 9[^10]
 
 Dieses Übereinkommen berührt nicht die Bestimmungen internationaler Übereinkommen oder innerstaatlichen Rechts über die Haftung für Atomschäden.
 
-###### Art. 10[^12]
+###### Art. 10[^11]
 
 Dieses Übereinkommen gilt für jedes Konnossement, das sich auf die Beförderung von Gütern zwischen Häfen in zwei verschiedenen Staaten bezieht, wenn:
 
@@ -242,7 +242,7 @@ Geschehen in Brüssel, in einer einzigen Ausfertigung, am 25. August 1924.
 
 Bei der Unterzeichnung des Internationalen Übereinkommens zur einheitlichen Feststellung einzelner Regeln über die Konnossemente haben die unterzeichneten Bevollmächtigten dieses Protokoll vereinbart, das die gleiche Rechtskraft und die gleiche Bedeutung hat, wie wenn seine Bestimmungen im Text des Übereinkommens, auf das es sich bezieht, enthalten wären.
 
-Die Hohen vertragsschliessenden Parteien können dieses Übereinkommen in Kraft setzen, entweder indem sie ihm Gesetzeskraft verleihen, oder indem sie die in dem Übereinkommen vereinbarten Regeln in ihre eigene Landesgesetzgebung in einer, dieser entsprechenden Form einfügen[^13].
+Die Hohen vertragsschliessenden Parteien können dieses Übereinkommen in Kraft setzen, entweder indem sie ihm Gesetzeskraft verleihen, oder indem sie die in dem Übereinkommen vereinbarten Regeln in ihre eigene Landesgesetzgebung in einer, dieser entsprechenden Form einfügen[^12].
 
 Sie behalten sich ausdrücklich vor:
 
@@ -253,11 +253,12 @@ Geschehen zu Brüssel, in einer Ausfertigung, am 25. August 1924.
 
 (Es folgen die Unterschriften)
 
-Geltungsbereich am 16. März 2012
+Geltungsbereich am 18. Juni 2026
 
 | Vertragsstaaten | Ratifikation <br>Beitritt (B) <br>Nachfolgeerklärung (N) |  | Inkrafttreten |  |
 |---|---|---|---|---|
 | Algerien | 13. April | 1964 B | 13. Oktober | 1964 |
+| Angola | 2. Februar | 1952 B | 2. August | 1952 |
 | Antigua und Barbuda <sup>a</sup> | 2. Dezember | 1930 | 2. Juni | 1931 |
 | Argentinien | 19. April | 1961 B | 19. Oktober | 1961 |
 | Australien |  |  |  |  |
@@ -286,6 +287,7 @@ Geltungsbereich am 16. März 2012
 | Israel | 5. September | 1959 B | 5. März | 1960 |
 | Jamaika <sup>a</sup> | 2. Dezember | 1930 | 2. Juni | 1931 |
 | Kamerun <sup>a</sup> | 2. Dezember | 1930 | 2. Juni | 1931 |
+| Kap Verde | 2. Februar | 1952 B | 2. August | 1952 |
 | Kenia <sup>a</sup> | 2. Dezember | 1930 | 2. Juni | 1931 |
 | Kiribati <sup>a</sup> | 2. Dezember | 1930 | 2. Juni | 1931 |
 | Kongo (Kinshasa) | 17. Juli | 1967 B | 17. Januar | 1968 |
@@ -301,16 +303,17 @@ Geltungsbereich am 16. März 2012
 | Mexiko | 20. Mai | 1994 B | 20. August | 1994 |
 | Monaco | 15. Mai | 1931 B | 15. November | 1931 |
 | Mosambik <sup>b</sup> | 2. Februar | 1952 | 2. August | 1952 |
+| Myanmar* | 13. August | 2020 B | 13. Februar | 2021 |
 | Nauru | 4. Juli | 1955 | 4. Januar | 1956 |
 | Nigeria <sup>a</sup> | 2. Dezember | 1930 | 2. Juni | 1931 |
 | Palästinensische Behörde <sup>a</sup> | 2. Dezember | 1930 | 2. Juni | 1931 |
 | Papua-Neuguinea <sup>c</sup> | 4. Juli | 1955 | 4. Januar | 1956 |
-| Peru | 29. Oktober | 1964 B | 29. April | 1965 |
 | Polen | 26. Oktober | 1936 | 26. April | 1937 |
 | Portugal | 24. Dezember | 1931 B | 24. Juni | 1932 |
 | Portugiesische Überseegebiete | 2. Februar | 1952 B | 2. August | 1952 |
 | Russland | 29. April | 1999 B | 29. Juli | 1999 |
 | Salomoninseln | 17. September | 1981 N | 7. Juli | 1978 |
+| San Marino | 6. Mai | 2021 B | 6. November | 2021 |
 | Schweiz* | 28. Mai | 1954 B | 28. November | 1954 |
 | Senegal | 14. Februar | 1978 B | 14. August | 1978 |
 | Serbien | 17. April | 1959 | 17. Oktober | 1959 |
@@ -338,7 +341,7 @@ Geltungsbereich am 16. März 2012
 | St. Helena | 3. November | 1931 | 3. Mai | 1932 |
 | Zypern <sup>a</sup> | 2. Dezember | 1930 | 2. Juni | 1931 |
 | * Vorbehalte und Erklärungen. |  |  |  |  |
-| Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme jener der Schweiz. Die englischen Texte können auf der Internetseite der Belgischen Regierung: http://diplomatie.belgium.be/fr/traites/ eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden. |  |  |  |  |
+| Die Vorbehalte und Erklärungen werden in der AS nicht veröffentlicht, mit Ausnahme jener der Schweiz. Die französischen Texte können auf der Internetseite der belgischen Regierung: https://diplomatie.belgium.be/fr/traites eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden. |  |  |  |  |
 | <sup>a</sup> Ratifikation oder Beitrittserklärung durch Grossbritannien. |  |  |  |  |
 | <sup>b</sup> Ratifikation oder Beitrittserklärung durch Portugal. |  |  |  |  |
 | <sup>c</sup> Ratifikation oder Beitrittserklärung durch Australien. |  |  |  |  |
@@ -349,16 +352,15 @@ Schweiz
 
 Unter Vorbehalt der Bestimmungen in Absatz 2 des Unterzeichnungsprotokolls.
 
-[^1]: AS 1954 758; BBl 1953 III 749 Der Originaltext findet sich unter der gleichen Nummer in der französischen Ausgabe dieser Sammlung.
-[^2]: Die Änd. vom 23. Febr. 1968 (SR 0.747.354.111; AS 1977 1077) und 21. Dez. 1979 (SR 0.747.354.112; AS 1988 927), sind im vorliegenden Text eingebaut, gelten aber nur im Verhältnis zu jenen Staaten, die ihnen beigetreten sind. Siehe deshalb ihre eigenen Geltungsbereiche.
-[^3]: Ziff. 2 des BB vom 17. März 1954 (AS 1954 794)
-[^4]: Satz eingefügt durch Art. 1 Ziff. 1 des Prot. vom 23. Febr. 1968, von der BVers genehmigt am 24. Sept. 1975 und in Kraft seit 23. Juni 1977 (AS 1977 1077 1074; BBl 1975 I 929).
-[^5]: Fassung gemäss Art. 1 Ziff. 2 des Prot. vom 23. Febr. 1968, von der BVers genehmigt am 24. Sept. 1975 und in Kraft seit 23. Juni 1977 (AS 1977 1077 1074; BBl 1975 I 929).
-[^6]: Eingefügt durch Art. 1 Ziff. 3 des Prot. vom 23. Febr. 1968, von der BVers genehmigt am 24. Sept. 1975 und in Kraft seit 23. Juni 1977 (AS 1977 1077 1074; BBl 1975 I 929).
-[^7]: Fassung gemäss Art. 2 des Prot. vom 23. Febr. 1968, von der BVers genehmigt am 24. Sept. 1975 und in Kraft seit 23. Juni 1977 (AS 1977 1077 1074; BBl 1975 I 929).
+[^1]: Die Änd. vom 23. Febr. 1968 (SR 0.747.354.111; AS 1977 1077) und 21. Dez. 1979 (SR 0.747.354.112; AS 1988 927), sind im vorliegenden Text eingebaut, gelten aber nur im Verhältnis zu jenen Staaten, die ihnen beigetreten sind. Siehe deshalb ihre eigenen Geltungsbereiche.
+[^2]: Ziff. 2 des BB vom 17. März 1954 (AS 1954 794)
+[^3]: Satz eingefügt durch Art. 1 Ziff. 1 des Prot. vom 23. Febr. 1968, von der BVers genehmigt am 24. Sept. 1975 und in Kraft seit 23. Juni 1977 (AS 1977 1077 1074; BBl 1975 I 929).
+[^4]: Fassung gemäss Art. 1 Ziff. 2 des Prot. vom 23. Febr. 1968, von der BVers genehmigt am 24. Sept. 1975 und in Kraft seit 23. Juni 1977 (AS 1977 1077 1074; BBl 1975 I 929).
+[^5]: Eingefügt durch Art. 1 Ziff. 3 des Prot. vom 23. Febr. 1968, von der BVers genehmigt am 24. Sept. 1975 und in Kraft seit 23. Juni 1977 (AS 1977 1077 1074; BBl 1975 I 929).
+[^6]: Fassung gemäss Art. 2 des Prot. vom 23. Febr. 1968, von der BVers genehmigt am 24. Sept. 1975 und in Kraft seit 23. Juni 1977 (AS 1977 1077 1074; BBl 1975 I 929).
+[^7]: Fassung gemäss Art. II Abs. 1 des Prot. vom 21. Dez. 1979, in Kraft seit 20. April 1988 (AS 1988 927).
 [^8]: Fassung gemäss Art. II Abs. 1 des Prot. vom 21. Dez. 1979, in Kraft seit 20. April 1988 (AS 1988 927).
-[^9]: Fassung gemäss Art. II Abs. 1 des Prot. vom 21. Dez. 1979, in Kraft seit 20. April 1988 (AS 1988 927).
-[^10]: Eingefügt durch Art. 3 des Prot. vom 23. Febr. 1968, von der BVers genehmigt am 24. Sept. 1975 und in Kraft seit 23. Juni 1977 (AS 1977 1077 1074; BBl 1975 I 929).
-[^11]: Fassung gemäss Art. 4 des Prot. vom 23. Febr. 1968, von der BVers genehmigt am 24. Sept. 1975 und in Kraft seit 23. Juni 1977 (AS 1977 1077 1074; BBl 1975 I 929).
-[^12]: Fassung gemäss Art. 5 des Prot. vom 23. Febr. 1968, von der BVers genehmigt am 24. Sept. 1975 und in Kraft seit 23. Juni 1977 (AS 1977 1077 1074; BBl 1975 I 929).
-[^13]: Die Schweizerische Eidgenossenschaft hat sich vorbehalten, dass sie die in diesem Abkommen vereinbarten Regeln in ihre eigene Landesgesetzgebung in einer, dieser entsprechenden Form einfügen wird.
+[^9]: Eingefügt durch Art. 3 des Prot. vom 23. Febr. 1968, von der BVers genehmigt am 24. Sept. 1975 und in Kraft seit 23. Juni 1977 (AS 1977 1077 1074; BBl 1975 I 929).
+[^10]: Fassung gemäss Art. 4 des Prot. vom 23. Febr. 1968, von der BVers genehmigt am 24. Sept. 1975 und in Kraft seit 23. Juni 1977 (AS 1977 1077 1074; BBl 1975 I 929).
+[^11]: Fassung gemäss Art. 5 des Prot. vom 23. Febr. 1968, von der BVers genehmigt am 24. Sept. 1975 und in Kraft seit 23. Juni 1977 (AS 1977 1077 1074; BBl 1975 I 929).
+[^12]: Die Schweizerische Eidgenossenschaft hat sich vorbehalten, dass sie die in diesem Abkommen vereinbarten Regeln in ihre eigene Landesgesetzgebung in einer, dieser entsprechenden Form einfügen wird.
