@@ -4,12 +4,14 @@ sr: "0.747.354.111"
 eli: "https://fedlex.data.admin.ch/eli/cc/1977/1077_1077_1077"
 title: "Protocollo del 23 febbraio 1968 che modifica la Convenzione internazionale su l'unificazione di alcune regole in materia di polizza di carico, firmata a Bruxelles il 25 agosto 1924"
 lang: "it"
-version: "2017-11-22"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1977/1077_1077_1077/20171122/it/xml/fedlex-data-admin-ch-eli-cc-1977-1077_1077_1077-20171122-it-xml-2.xml"
+version: "2026-06-18"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1977/1077_1077_1077/20260618/it/xml/fedlex-data-admin-ch-eli-cc-1977-1077_1077_1077-20260618-it-xml.xml"
 format: "akn"
 ---
 
 0.747.354.111
+
+<sup></sup>RU **1977**1077; FF **1975**I 917
 
 Traduzione
 
@@ -17,7 +19,7 @@ Protocollo<br>che modifica la Convenzione internazionale<br>su l’unificazione 
 
 Conchiuso a Bruxelles il 23 febbraio 1968<br>Approvato dall’Assemblea federale il 24 settembre 1975[^1]<br>Ratificato dalla Svizzera con strumento depositato l’11 dicembre 1975<br>Entrato in vigore per la Svizzera il 23 giugno 1977
 
-(Stato 22 novembre 2017)
+(Stato 18 giugno 2026)
 
 Le Parti contraenti,
 
@@ -77,8 +79,8 @@ L’articolo 10 della Convenzione è sostituito con la disposizione seguente:
 
 «Le disposizioni della presente Convenzione s’applicano a qualsiasi polizza di carico concernente un trasporto di merce fra porti di due Stati diversi, allorché:
 
-- a) la polizza di carico è emessa in uno Stato contraente
-- b) il trasporto ha luogo partendo da un porto di uno Stato contraente oppure
+- a) la polizza di carico è emessa in uno Stato contraente;
+- b) il trasporto ha luogo partendo da un porto di uno Stato contraente; oppure
 - c) la polizza di carico prevede che le disposizioni della presente Convenzione, o di qualsiasi altra legislazione che le applica o dà loro effetto, disciplinano il contratto
 
 indipendentemente dalla nazionalità della nave, del vettore, del caricatore, del destinatario o di qualsiasi altra persona interessata.
@@ -173,9 +175,9 @@ Fatto a Bruxelles, il 23 febbraio 1968, in lingua francese e inglese, i due test
 
 (Seguono le firme)
 
-Campo d’applicazione il 22 novembre 2017
+Campo d’applicazione il 18 giugno 2026
 
-| Stati partecipanti | Ratifica Adesione (A) |  | Entrata in vigore |  |
+| Stati partecipanti | Ratifica<br>Adesione (A) |  | Entrata in vigore |  |
 |---|---|---|---|---|
 | Belgio | 6 settembre | 1978 | 6 dicembre | 1978 |
 | Cina |  |  |  |  |
@@ -191,6 +193,7 @@ Campo d’applicazione il 22 novembre 2017
 | Lituania | 2 dicembre | 2003 A | 2 marzo | 2004 |
 | Lussemburgo | 18 febbraio | 1991 A | 18 maggio | 1991 |
 | Messico | 20 maggio | 1994 A | 20 agosto | 1994 |
+| Myanmar | 13 agosto | 2020 A | 13 novembre | 2020 |
 | Norvegia | 19 marzo | 1974 | 23 giugno | 1977 |
 | Paesi Bassi* | 26 aprile | 1982 | 26 luglio | 1982 |
 | Aruba | 14 agosto | 1986 | 14 novembre | 1986 |
@@ -207,16 +210,16 @@ Campo d’applicazione il 22 novembre 2017
 | Montserrat | 20 ottobre | 1983 | 20 gennaio | 1984 |
 | Terra antartica britannica | 20 ottobre | 1983 | 20 gennaio | 1984 |
 | Russia | 29 aprile | 1999 A | 29 luglio | 1999 |
+| San Marino | 6 maggio | 2021 A | 6 agosto | 2021 |
 | Singapore | 25 aprile | 1972 A | 23 giugno | 1977 |
 | Siria | 1° agosto | 1974 A | 23 giugno | 1977 |
 | Sri Lanka | 21 ottobre | 1981 A | 21 gennaio | 1982 |
 | Svezia | 9 dicembre | 1974 | 23 giugno | 1977 |
 | Svizzera | 11 dicembre | 1975 | 23 giugno | 1977 |
 | Tonga | 13 giugno | 1978 A | 13 settembre | 1978 |
-| * Riserve e dichiarazioni.Le riserve e dichiarazioni non sono pubblicate nella RU. Il testo, in inglese, può essere consultato sul sito Internet del Governo belga: http://diplomatie.belgium.be/fr/traites/ oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna. |  |  |  |  |
-| <sup>a</sup>Il Prot. non è applicabile alle Isole Färoer. |  |  |  |  |
+| * Riserve e dichiarazioni.Le riserve e dichiarazioni non sono pubblicate nella RU. Il testo, in inglese, può essere consultato sul sito Internet del Governo belga: http://diplomatie.belgium.be/fr/traites/ oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.<sup>a</sup> Il Prot. non è applicabile alle Isole Färoer. |  |  |  |  |
 
-[^1]: RU 1977 1077; FF 1975 I 917 Art. 1 lett. c del DF 24 set. 1975 (RU 1977 1074).
+[^1]: Art. 1 lett. c del DF 24 set. 1975 (RU 1977 1074).
 [^2]: RS 0.747.354.11
 [^3]: Vedi anche il Prot. del 21 dic. 1979 (RS 0.747.354.112).
 [^4]: Vedi anche il Prot. del 21 dic. 1979 (RS 0.747.354.112).
