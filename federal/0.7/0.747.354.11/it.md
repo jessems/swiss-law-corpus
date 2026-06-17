@@ -4,20 +4,22 @@ sr: "0.747.354.11"
 eli: "https://fedlex.data.admin.ch/eli/cc/1954/758_776_672"
 title: "Convenzione internazionale del 25 agosto 1924 su l'unificazione di alcune regole in materia di polizza di carico (con Protocollo di firma)"
 lang: "it"
-version: "2012-03-16"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1954/758_776_672/20120316/it/xml/fedlex-data-admin-ch-eli-cc-1954-758_776_672-20120316-it-xml-2.xml"
+version: "2026-06-18"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1954/758_776_672/20260618/it/xml/fedlex-data-admin-ch-eli-cc-1954-758_776_672-20260618-it-xml.xml"
 format: "akn"
 ---
 
 0.747.354.11
 
-Traduzione*[^1]*
+<sup></sup>RU **1954** 672; FF **1953** II 781 ediz. franc., **1953** III 749 ediz. ted.
 
-Convenzione internazionale<br>su l’unificazione di alcune regole in materia<br>di polizza di carico **[^2]**
+Traduzione
 
-Conchiusa a Bruxelles il 25 agosto 1924<br>Approvata dall’Assemblea federale il 17 marzo 1954[^3]<br>Strumento d’adesione depositato dalla Svizzera il 28 maggio 1954<br>Entrata in vigore per la Svizzera il 28 novembre 1954
+Convenzione internazionale<br>su l’unificazione di alcune regole in materia<br>di polizza di carico [^1]
 
-(Stato 16 marzo 2012)
+Conchiusa a Bruxelles il 25 agosto 1924<br>Approvata dall’Assemblea federale il 17 marzo 1954[^2]<br>Strumento d’adesione depositato dalla Svizzera il 28 maggio 1954<br>Entrata in vigore per la Svizzera il 28 novembre 1954
+
+(Stato 18 giugno 2026)
 
 ###### Art. 1
 
@@ -59,7 +61,7 @@ Tuttavia nessun vettore, capitano o agente del vettore sarà in obbligo di dichi
 
 **§ 4**
 
-Questa polizza di carico costituirà presunzione, salvo prova contraria, che il vettore ha ricevuto le merci in essa polizza descritte in conformità del paragrafo 3 a, b e c. Nondimeno, la prova contraria non è ammessa qualora la polizza di carico sia stata trasferita a un terzo titolare di buona fede.[^4]
+Questa polizza di carico costituirà presunzione, salvo prova contraria, che il vettore ha ricevuto le merci in essa polizza descritte in conformità del paragrafo 3 a, b e c. Nondimeno, la prova contraria non è ammessa qualora la polizza di carico sia stata trasferita a un terzo titolare di buona fede.[^3]
 
 **§ 5**
 
@@ -73,17 +75,17 @@ Se le perdite o i danni non sono apparenti l’avviso dev’essere dato nei tre 
 
 Le riserve scritte non sono necessarie se la condizione delle merci sia stata, al tempo del loro ricevimento, oggetto di una constatazione in contraddittorio.
 
-Con riserva delle disposizioni del paragrafo 6<sup>bis</sup>, il vettore e la nave sono comunque esonerati da qualsiasi responsabilità relativa alle merci, a meno che un’azione sia promossa entro un anno dalla consegna o dalla data in cui avrebbero dovuto essere state consegnate. Questo termine può nondimeno essere prolungato mediante accordo conchiuso tra le Parti, posteriormente all’evento che ha dato origine all’azione.[^5]
+Con riserva delle disposizioni del paragrafo 6<sup>bis</sup>, il vettore e la nave sono comunque esonerati da qualsiasi responsabilità relativa alle merci, a meno che un’azione sia promossa entro un anno dalla consegna o dalla data in cui avrebbero dovuto essere state consegnate. Questo termine può nondimeno essere prolungato mediante accordo conchiuso tra le Parti, posteriormente all’evento che ha dato origine all’azione.[^4]
 
 Nel caso di ogni effettiva o presunta perdita o danno, il vettore e il ricevitore consentiranno reciprocamente ogni ragionevole facilitazione per ispezionare e verificare il numero dei colli.
 
-**§ 6**<sup>bis</sup>[^6]
+**§ 6**<sup>bis</sup>[^5]
 
 Le azioni di regresso possono essere esercitate anche dopo la scadenza del termine previsto nel paragrafo precedente, e esse sono promosse entro il termine stabilito dalla legge del tribunale adito. Nondimeno, questo terminenon può essere inferiore a tre mesi a contare dalla data in cui la persona che promuove l’azione di regresso ha soddisfatto la pretesa o ha ricevuto il reclamo.
 
 **§ 7**
 
-Dopo che le merci sono state caricate la polizza di carico da emettersi dal vettore, dal capitano o dall’agente del vettore, a favore del caricatore sarà, se il caricatore lo richieda, una polizza di carico *per merce imbarcata,* purché, qualora il caricatore abbia previamente ottenuto qualche documento costituente titolo a tali merci, restituisca lo stesso contro la emissione della polizza di carico per merce imbarcata. Il vettore, il capitano o l’agente avrà pure la facoltà di annotare, nel porto di caricazione, sul documento rilasciato precedentemente, il nome o i nomi della nave o delle navi sulle quali le merci sono state imbarcate e la data o le date della caricazione, e qualora questo documento rechi una tale annotazione, lo stesso dovrà, agli effetti di questo articolo, essere considerato come costituente una polizza per *merce imbar**c**a**ta.*
+Dopo che le merci sono state caricate la polizza di carico da emettersi dal vettore, dal capitano o dall’agente del vettore, a favore del caricatore sarà, se il caricatore lo richieda, una polizza di carico *per merce imbarcata,* purché, qualora il caricatore abbia previamente ottenuto qualche documento costituente titolo a tali merci, restituisca lo stesso contro la emissione della polizza di carico per merce imbarcata. Il vettore, il capitano o l’agente avrà pure la facoltà di annotare, nel porto di caricazione, sul documento rilasciato precedentemente, il nome o i nomi della nave o delle navi sulle quali le merci sono state imbarcate e la data o le date della caricazione, e qualora questo documento rechi una tale annotazione, lo stesso dovrà, agli effetti di questo articolo, essere considerato come costituente una polizza per *merce imbar**cata.*
 
 **§ 8**
 
@@ -125,12 +127,13 @@ Il caricatore non sarà responsabile delle perdite o danni sofferti dal vettore 
 
 Qualsiasi deviazione per salvare o per tentar di salvare vite umane o beni in mare o qualsiasi ragionevole deviazione non sarà considerata come infrazione o violazione della presente Convenzione o del contratto di trasporto, e il vettore non sarà responsabile di alcuna perdita o danno che ne derivi.
 
-**§ 5**[^7]
+**§ 5**[^6]
 
-- a)[^8] A meno che la natura e il valore delle merci siano stati dichiarati dal caricatore innanzi l’imbarco e che questa dichiarazione sia stata inserita nella polizza di carico, il vettore e la nave non sono in nessun caso responsabili delle perdite o dei danni recati alle merci o concernenti queste ultime per una somma superiore a 666,67 unità di conto per collo o unità o 2 unità di conto per chilogrammo di peso lordo delle merci perse o avariate, tenuto conto che è applicabile il limite più elevato.»b) L’ammontare totale dovuto è calcolato in riferimento al valore delle merci nel luogo e giorno in cui sono state scaricate conformemente al contratto, oppure nel giorno e nel luogo in cui avrebbero dovute essere scaricate.
+- a)[^7] A meno che la natura e il valore delle merci siano stati dichiarati dal caricatore innanzi l’imbarco e che questa dichiarazione sia stata inserita nella polizza di carico, il vettore e la nave non sono in nessun caso responsabili delle perdite o dei danni recati alle merci o concernenti queste ultime per una somma superiore a 666,67 unità di conto per collo o unità o 2 unità di conto per chilogrammo di peso lordo delle merci perse o avariate, tenuto conto che è applicabile il limite più elevato.
+- b) L’ammontare totale dovuto è calcolato in riferimento al valore delle merci nel luogo e giorno in cui sono state scaricate conformemente al contratto, oppure nel giorno e nel luogo in cui avrebbero dovute essere scaricate.
 - Il valore della merce è determinato secondo il corso in borsa oppure, mancando quest’ultimo, secondo il prezzo corrente sul mercato o, mancando l’uno e l’altro, secondo il valore abituale di merci di natura e qualità simili.
 - c) Se per raggruppare merci sono utilizzati un contenitore, una paletta o un dispositivo analogo, qualsiasi collo o unità, indicato nella polizza di carico come incluso nel dispositivo, è considerato un collo o unità conformemente al presente paragrafo. Fuori dei casi precedentemente previsti, questo dispositivo è considerato collo o unità.
-- d)[^9] L’unità di conto menzionata nel presente articolo è il Diritto Speciale di Prelievo quale definito dal Fondo Monetario Internazionale. La somma menzionata nel comma (a) sarà convertita nella moneta nazionale alla data determinata dalla legge della giurisdizione adita.
+- d)[^8] L’unità di conto menzionata nel presente articolo è il Diritto Speciale di Prelievo quale definito dal Fondo Monetario Internazionale. La somma menzionata nel comma (a) sarà convertita nella moneta nazionale alla data determinata dalla legge della giurisdizione adita.
 - Il valore del Diritto Speciale di Prelievo di una moneta nazionale di uno Stato membro del Fondo Monetario Internazionale è calcolato secondo il metodo di valutazione applicato dal Fondo Monetario Internazionale, alla data di cui si tratta, per le sue proprie operazioni e transazioni. Il valore del Diritto Speciale di Prelievo di una moneta nazionale di uno Stato non membro del Fondo Monetario Internazionale è calcolato nel modo determinato da questo Stato.
 -
   Tuttavia, uno Stato non membro del Fondo Monetario Internazionale e la cui legislazione non consente di applicare le disposizioni di cui sopra può, all’atto della ratifica del Protocollo del 1979 o dell’adesione al medesimo, ovvero in qualsiasi momento successivo, dichiarare che i limiti della responsabilità previsti nella presente Convenzione e applicabili sul suo territorio sono fissati nel modo seguente:
@@ -148,7 +151,7 @@ Qualsiasi deviazione per salvare o per tentar di salvare vite umane o beni in ma
 
 Le merci di natura infiammabile, esplosiva o pericolosa, alla caricazione delle quali il vettore, il capitano o l’agente del vettore non avrebbe consentito, conoscendo la loro natura o il loro carattere, potranno in ogni momento prima della scaricazione essere sbarcate in qualsiasi luogo o distrutte o rese innocue dal vettore senza indennità e il caricatore di queste merci sarà responsabili di qualsiasi danno o spesa derivanti o risultanti direttamente o indirettamente dalla loro caricazione. Se alcuna di queste merci imbarcate con la conoscenza e col consenso del vettore diventasse pericolosa per la nave o il carico potrà allo stesso modo essere scaricata, distrutta o resa innocua dal vettore senza responsabilità da parte dello stesso, eccetto il caso di eventuali avarie comuni.
 
-###### Art. 4<sup>bis</sup>[^10]
+###### Art. 4<sup>bis</sup>[^9]
 
 <sup>1.</sup> Gli esoneri e le limitazioni previsti dalla presente Convenzione sono applicabili a qualsiasi azione contro il vettore per risarcimento di perdite o di danni cagionati a merci costituenti l’oggetto di un contratto di trasporto, indipendentemente se l’azione sia fondata sulla responsabilità contrattuale o su una responsabilità extracontrattuale.
 
@@ -180,11 +183,11 @@ Nulla di quanto è stabilito nella presente Convenzione impedirà a un vettore o
 
 Le disposizioni della presente Convenzione non modificano né i diritti né gli obblighi del vettore, quali risultano da qualsiasi legge attualmente in vigore, relativa alla limitazione della responsabilità dei proprietari di navi di mare.
 
-###### Art. 9[^11]
+###### Art. 9[^10]
 
 La presente Convenzione non pregiudica le disposizioni delle Convenzioni internazionali o delle leggi nazionali disciplinanti la responsabilità per danni nucleari.
 
-###### Art. 10[^12]
+###### Art. 10[^11]
 
 Le disposizioni della presente Convenzione s’applicano a qualsiasi polizza di carico concernente un trasporto di merce fra porti di due Stati diversi, allorché:
 
@@ -238,11 +241,11 @@ Fatto a Bruxelles, in un solo esemplare, il 25 agosto 1924.
 
 (Seguono le firme)
 
-Protocollo di firma
+# Protocollo di firma
 
 Al momento di procedere alla firma della Convenzione internazionale su l’unificazione di alcune regole in materia di polizza di carico, i plenipotenziari sottoscritti hanno adottato il presente protocollo, che avrà la stessa forza e lo stesso valore che se le disposizioni fossero inserite nel testo della Convenzione alla quale si riferisce.
 
-Le Alte Parti contraenti potranno applicare la presente Convenzione sia dando a essa forza di legge, sia introducendo in modo appropriato nella loro legislazione le regole adottate dalla Convenzione[^13].
+Le Alte Parti contraenti potranno applicare la presente Convenzione sia dando a essa forza di legge, sia introducendo in modo appropriato nella loro legislazione le regole adottate dalla Convenzione[^12].
 
 Esse si riservano espressamente il diritto:
 
@@ -253,46 +256,48 @@ Fatto a Bruxelles, in un solo esemplare, il 25 agosto 1924.
 
 (Seguono le firme)
 
-Campo d’applicazione il 16 marzo 2012
+Campo d’applicazione il 18 giugno 2026
 
-| Stati partecipanti | Ratifica<br>Adesione (A)<br>Dichiarazione di successione (S) |  | Entrata in vigore |  |
+| Stati partecipanti | Ratifica<br>Adesione (A)<br>Dichiarazione di <br>successione (S) |  | Entrata in vigore |  |
 |---|---|---|---|---|
 | Algeria | 13 aprile | 1964 A | 13 ottobre | 1964 |
-| Antigua e Barbuda<sup>a</sup> | 2 dicembre | 1930 | 2 giugno | 1931 |
+| Angola | 2 febbraio | 1952 A | 2 agosto | 1952 |
+| Antigua e Barbuda <sup>a</sup> | 2 dicembre | 1930 | 2 giugno | 1931 |
 | Argentina | 19 aprile | 1961 A | 19 ottobre | 1961 |
 | Ausralia |  |  |  |  |
 | Norfolk, Isola* | 4 luglio | 1955 A | 4 gennaio | 1956 |
-| Autorità palestinese<sup>a</sup> | 2 dicembre | 1930 | 2 giugno | 1931 |
-| Bahama<sup>a</sup> | 2 dicembre | 1930 | 2 giugno | 1931 |
-| Barbados<sup>a</sup> | 2 dicembre | 1930 | 2 giugno | 1931 |
+| Autorità palestinese <sup>a</sup> | 2 dicembre | 1930 | 2 giugno | 1931 |
+| Bahama <sup>a</sup> | 2 dicembre | 1930 | 2 giugno | 1931 |
+| Barbados <sup>a</sup> | 2 dicembre | 1930 | 2 giugno | 1931 |
 | Belgio* | 2 giugno | 1930 | 2 giugno | 1931 |
-| Belize<sup>a</sup> | 2 dicembre | 1930 | 2 giugno | 1931 |
+| Belize <sup>a</sup> | 2 dicembre | 1930 | 2 giugno | 1931 |
 | Bolivia | 28 maggio | 1982 A | 28 novembre | 1982 |
-| Camerun<sup>a</sup> | 2 dicembre | 1930 | 2 giugno | 1931 |
+| Camerun <sup>a</sup> | 2 dicembre | 1930 | 2 giugno | 1931 |
+| Capo Verde | 2 febbraio | 1952 A | 2 agosto | 1952 |
 | Cina |  |  |  |  |
 | Hong Kong | 20 giugno | 1997 | 1° luglio | 1997 |
 | Macao | 13 dicembre | 1999 | 20 dicembre | 1999 |
-| Cipro<sup>a</sup> | 2 dicembre | 1930 | 2 giugno | 1931 |
+| Cipro <sup>a</sup> | 2 dicembre | 1930 | 2 giugno | 1931 |
 | Congo (Kinshasa) | 17 luglio | 1967 A | 17 gennaio | 1968 |
 | Croazia | 30 luglio | 1992 S | 8 ottobre | 1991 |
 | Cuba* | 25 luglio | 1977 A | 25 gennaio | 1978 |
 | Costa d’Avorio* | 15 dicembre | 1961 A | 15 giugno | 1962 |
-| Dominica<sup>a</sup> | 2 dicembre | 1930 | 2 giugno | 1931 |
+| Dominica <sup>a</sup> | 2 dicembre | 1930 | 2 giugno | 1931 |
 | Ecuador | 23 marzo | 1977 A | 23 settembre | 1977 |
 | Figi | 22 agosto | 1972 S | 10 ottobre | 1970 |
 | Francia* | 4 gennaio | 1937 | 4 luglio | 1937 |
-| Gambia<sup>a</sup> | 2 dicembre | 1930 | 2 giugno | 1931 |
+| Gambia <sup>a</sup> | 2 dicembre | 1930 | 2 giugno | 1931 |
 | Germania* | 1° luglio | 1939 | 1° gennaio | 1940 |
-| Ghana<sup>a</sup> | 2 dicembre | 1930 | 2 giugno | 1931 |
-| Giamaica<sup>a</sup> | 2 dicembre | 1930 | 2 giugno | 1931 |
-| Grenada<sup>a</sup> | 2 dicembre | 1930 | 2 giugno | 1931 |
-| Guinea-Bissau<sup>b</sup> | 2 febbraio | 1952 | 2 agosto | 1952 |
-| Guyana<sup>a</sup> | 2 dicembre | 1930 | 2 giugno | 1931 |
+| Ghana <sup>a</sup> | 2 dicembre | 1930 | 2 giugno | 1931 |
+| Giamaica <sup>a</sup> | 2 dicembre | 1930 | 2 giugno | 1931 |
+| Grenada <sup>a</sup> | 2 dicembre | 1930 | 2 giugno | 1931 |
+| Guinea-Bissau <sup>b</sup> | 2 febbraio | 1952 | 2 agosto | 1952 |
+| Guyana <sup>a</sup> | 2 dicembre | 1930 | 2 giugno | 1931 |
 | Iran | 26 aprile | 1966 A | 26 ottobre | 1966 |
 | Irlanda* | 30 gennaio | 1962 A | 30 luglio | 1962 |
 | Israele | 5 settembre | 1959 A | 5 marzo | 1960 |
-| Kenya<sup>a</sup> | 2 dicembre | 1930 | 2 giugno | 1931 |
-| Kiribati<sup>a</sup> | 2 dicembre | 1930 | 2 giugno | 1931 |
+| Kenya <sup>a</sup> | 2 dicembre | 1930 | 2 giugno | 1931 |
+| Kiribati <sup>a</sup> | 2 dicembre | 1930 | 2 giugno | 1931 |
 | Kuwait* | 25 luglio | 1969 A | 25 gennaio | 1970 |
 | Lettonia | 4 aprile | 2002 A | 4 ottobre | 2002 |
 | Lituania | 2 dicembre | 2003 A | 2 giugno | 2004 |
@@ -302,11 +307,11 @@ Campo d’applicazione il 16 marzo 2012
 | Maurizio | 24 agosto | 1970 S | 12 marzo | 1968 |
 | Messico | 20 maggio | 1994 A | 20 agosto | 1994 |
 | Monaco | 15 maggio | 1931 A | 15 novembre | 1931 |
-| Mozambico<sup>b</sup> | 2 febbraio | 1952 | 2 agosto | 1952 |
-| Nauru<sup>c</sup> | 4 luglio | 1955 | 4 gennaio | 1956 |
-| Nigeria<sup>a</sup> | 2 dicembre | 1930 | 2 giugno | 1931 |
-| Papua Nuova Guinea<sup>c</sup> | 4 luglio | 1955 | 4 gennaio | 1956 |
-| Perù | 29 ottobre | 1964 A | 29 aprile | 1965 |
+| Mozambico <sup>b</sup> | 2 febbraio | 1952 | 2 agosto | 1952 |
+| Myanmar* | 13 agosto | 2020 A | 13 febbraio | 2021 |
+| Nauru <sup>c</sup> | 4 luglio | 1955 | 4 gennaio | 1956 |
+| Nigeria <sup>a</sup> | 2 dicembre | 1930 | 2 giugno | 1931 |
+| Papua Nuova Guinea <sup>c</sup> | 4 luglio | 1955 | 4 gennaio | 1956 |
 | Polonia | 26 ottobre | 1936 | 26 aprile | 1937 |
 | Portogallo | 24 dicembre | 1931 A | 24 giugno | 1932 |
 | Territori portoghesi d’oltremare | 2 febbraio | 1952 A | 2 agosto | 1952 |
@@ -315,33 +320,30 @@ Campo d’applicazione il 16 marzo 2012
 | Ascension | 3 novembre | 1931 | 3 maggio | 1932 |
 | Sant’Elena | 3 novembre | 1931 | 3 maggio | 1932 |
 | Russia | 29 aprile | 1999 A | 29 luglio | 1999 |
-| Saint Kitts e Nevis<sup>a</sup> | 2 dicembre | 1930 | 2 giugno | 1931 |
+| Saint Kitts e Nevis <sup>a</sup> | 2 dicembre | 1930 | 2 giugno | 1931 |
 | Salomone, Isole | 17 settembre | 1981 S | 7 luglio | 1978 |
-| Santa Lucia<sup>a</sup> | 2 dicembre | 1930 | 2 giugno | 1931 |
-| Seicelle<sup>a</sup> | 2 dicembre | 1930 | 2 giugno | 1931 |
+| San Marino | 6 maggio | 2021 A | 6 novembre | 2021 |
+| Santa Lucia <sup>a</sup> | 2 dicembre | 1930 | 2 giugno | 1931 |
+| Seicelle <sup>a</sup> | 2 dicembre | 1930 | 2 giugno | 1931 |
 | Senegal | 14 febbraio | 1978 A | 14 agosto | 1978 |
 | Serbia | 17 aprile | 1959 | 17 ottobre | 1959 |
-| Sierra Leone<sup>a</sup> | 2 dicembre | 1930 | 2 giugno | 1931 |
+| Sierra Leone <sup>a</sup> | 2 dicembre | 1930 | 2 giugno | 1931 |
 | Singapore | 18 giugno | 1974 S | 9 agosto | 1965 |
 | Siria | 1° agosto | 1974 A | 1° febbraio | 1975 |
 | Slovenia | 15 maggio | 1996 S | 25 giugno | 1991 |
-| Somalia<sup>a</sup> | 2 dicembre | 1930 | 2 giugno | 1931 |
+| Somalia <sup>a</sup> | 2 dicembre | 1930 | 2 giugno | 1931 |
 | Spagna | 2 giugno | 1930 | 2 giugno | 1931 |
-| Sri Lanka<sup>a</sup> | 2 dicembre | 1930 | 2 giugno | 1931 |
+| Sri Lanka <sup>a</sup> | 2 dicembre | 1930 | 2 giugno | 1931 |
 | Stati Uniti* | 29 giugno | 1937 | 29 dicembre | 1937 |
 | Svizzera* | 28 maggio | 1954 A | 28 novembre | 1954 |
-| São Tomé e Príncipe<sup>b</sup> | 2 febbraio | 1952 | 2 agosto | 1952 |
-| Timor Est<sup>b</sup> | 2 febbraio | 1952 | 2 agosto | 1952 |
+| São Tomé e Príncipe <sup>b</sup> | 2 febbraio | 1952 | 2 agosto | 1952 |
+| Timor Est <sup>b</sup> | 2 febbraio | 1952 | 2 agosto | 1952 |
 | Tonga | 13 giugno | 1978 S | 4 giugno | 1970 |
-| Trinidad e Tobago<sup>a</sup> | 2 dicembre | 1930 | 2 giugno | 1931 |
+| Trinidad e Tobago <sup>a</sup> | 2 dicembre | 1930 | 2 giugno | 1931 |
 | Turchia | 4 luglio | 1955 A | 4 gennaio | 1956 |
-| Tuvalu<sup>a</sup> | 2 dicembre | 1931 | 2 giugno | 1931 |
+| Tuvalu <sup>a</sup> | 2 dicembre | 1931 | 2 giugno | 1931 |
 | Ungheria | 2 giugno | 1930 | 2 giugno | 1931 |
-| * | Riserve e dichiarazioni. |  |  |  |
-|  | Le riserve e dichiarazioni non sono pubblicate nella RU, eccetto quelle della Svizzera.<br>Il testo, in francese e inglese, può essere consultato sul sito Internet del Governo belga: http://diplomatie.belgium.be/fr/traites/ oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna. |  |  |  |
-| <sup>a</sup> | Adesione o ratifica ad opera della Gran Bretagna. |  |  |  |
-| <sup>b</sup> | Adesione o ratifica ad opera del Portogallo. |  |  |  |
-| <sup>c</sup> | Adesione o ratifica ad opera dell’Australia. |  |  |  |
+| * Riserve e dichiarazioni.Le riserve e le dichiarazioni non sono pubblicate nella RU, eccetto quelle della Svizzera. Il testo, in francese, può essere consultato sul sito Internet del Governo belga: <br> https://diplomatie.belgium.be/fr/traites oppure ottenuto presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati internazionali, 3003 Berna.<sup>a</sup> Adesione o ratifica ad opera della Gran Bretagna.<sup>b</sup> Adesione o ratifica ad opera del Portogallo.<sup>c</sup> Adesione o ratifica ad opera dell’Australia. |  |  |  |  |
 
 Riserve e dichiarazioni
 
@@ -349,16 +351,15 @@ Riserve e dichiarazioni
 
 Con riserva delle disposizioni del capoverso 2 del protocollo di firma.
 
-[^1]: RU 1954 672; FF 1953 II 781 ediz. franc., 1953 III 749 ediz. ted. Dal testo originale francese.
-[^2]: Le mod. del 23 feb. 1968 (RS 0.747.354.111; RU 1977 1077) e quelle del 21 dic. 1979 (RS 0.747.354.112; RU 1988 927) sono inserite nel presente testo ma sono applicabili unicamente agli Stati che le hanno ratificate, vedi dunque il relativo campo d’applicazione.
-[^3]: N. 2 del DF del 17 mar. 1954 (RU 1954 663).
-[^4]: Per. introdotto dall’art. 1 par. 1 del Prot. del 23 feb. 1968, approvato dall’AF il 24 set. 1975, in vigore dal 23 giu. 1977 (RU 1977 1077 1074; FF 1975 I 917).
-[^5]: Nuovo testo dell’alinea giusta l’art. 1 par. 2 del Prot. del 23 feb. 1968, approvato dall’AF il 24 set. 1975, in vigore dal 23 giu. 1977 (RU 1977 1077 1074; FF 1975 I 917).
-[^6]: Introdotto dall’art. 1 par. 3 del Prot. del 23 feb. 1968, approvato dall’AF il 24 set. 1975, in vigore dal 23 giu. 1977 (RU 1977 1077 1074; FF 1975 I 917).
-[^7]: Nuovo testo giusta l’art. 2 del Prot. del 23 feb. 1968, approvato dall’AF il 24 set. 1975, in vigore dal 23 giu. 1977 (RU 1977 1077 1074; FF 1975 I 917).
-[^8]: Nuovo testo giusta l’art. II 1 del Prot. del 21 dic. 1979, in vigore dal 20 apr. 1988 (RU 1988 927).
-[^9]: Nuovo testo giusta l’art. II 2 del Prot. del 21 dic. 1979, in vigore dal 20 apr. 1988 (RU 1988 927).
-[^10]: Introdotto dall’art. 3 del Prot. del 23 feb. 1968, approvato dall’AF il 24 set. 1975, in vigore dal 23 giu. 1977 (RU 1977 1077 1074; FF 1975 I 917).
-[^11]: Nuovo testo giusta l’art. 4 del Prot. del 23 feb. 1968, approvato dall’AF il 24 set. 1975, in vigore dal 23 giu. 1977 (RU 1977 1077 1074; FF 1975 I 917).
-[^12]: Nuovo testo giusta l’art. 5 del Prot. del 23 feb. 1968, approvato dall’AF il 24 set. 1975, in vigore dal 23 giu. 1977 (RU 1977 1077 1074; FF 1975 I 917).
-[^13]: La Confederazione Svizzera si riserva d’introdurre nella sua legislazione nazionale le regole adottate dalla presente Conv. in forma adeguata alla legislazione stessa.
+[^1]: Le mod. del 23 feb. 1968 (RS 0.747.354.111; RU 1977 1077) e quelle del 21 dic. 1979 (RS 0.747.354.112; RU 1988 927) sono inserite nel presente testo ma sono applicabili unicamente agli Stati che le hanno ratificate, vedi dunque il relativo campo d’applicazione.
+[^2]: N. 2 del DF del 17 mar. 1954 (RU 1954 663).
+[^3]: Per. introdotto dall’art. 1 par. 1 del Prot. del 23 feb. 1968, approvato dall’AF il 24 set. 1975, in vigore dal 23 giu. 1977 (RU 1977 1077 1074; FF 1975 I 917).
+[^4]: Nuovo testo dell’alinea giusta l’art. 1 par. 2 del Prot. del 23 feb. 1968, approvato dall’AF il 24 set. 1975, in vigore dal 23 giu. 1977 (RU 1977 1077 1074; FF 1975 I 917).
+[^5]: Introdotto dall’art. 1 par. 3 del Prot. del 23 feb. 1968, approvato dall’AF il 24 set. 1975, in vigore dal 23 giu. 1977 (RU 1977 1077 1074; FF 1975 I 917).
+[^6]: Nuovo testo giusta l’art. 2 del Prot. del 23 feb. 1968, approvato dall’AF il 24 set. 1975, in vigore dal 23 giu. 1977 (RU 1977 1077 1074; FF 1975 I 917).
+[^7]: Nuovo testo giusta l’art. II 1 del Prot. del 21 dic. 1979, in vigore dal 20 apr. 1988 (RU 1988 927).
+[^8]: Nuovo testo giusta l’art. II 2 del Prot. del 21 dic. 1979, in vigore dal 20 apr. 1988 (RU 1988 927).
+[^9]: Introdotto dall’art. 3 del Prot. del 23 feb. 1968, approvato dall’AF il 24 set. 1975, in vigore dal 23 giu. 1977 (RU 1977 1077 1074; FF 1975 I 917).
+[^10]: Nuovo testo giusta l’art. 4 del Prot. del 23 feb. 1968, approvato dall’AF il 24 set. 1975, in vigore dal 23 giu. 1977 (RU 1977 1077 1074; FF 1975 I 917).
+[^11]: Nuovo testo giusta l’art. 5 del Prot. del 23 feb. 1968, approvato dall’AF il 24 set. 1975, in vigore dal 23 giu. 1977 (RU 1977 1077 1074; FF 1975 I 917).
+[^12]: La Confederazione Svizzera si riserva d’introdurre nella sua legislazione nazionale le regole adottate dalla presente Conv. in forma adeguata alla legislazione stessa.
