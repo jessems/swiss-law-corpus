@@ -4,24 +4,24 @@ sr: "0.747.354.112"
 eli: "https://fedlex.data.admin.ch/eli/cc/1988/927_927_927"
 title: "Protokoll vom 21. Dezember 1979 zur Änderung des internationalen Übereinkommens vom 25. August 1924 zur Vereinheitlichung einzelner Regeln über Konnossemente in der Fassung des Änderungsprotokolls vom 23. Februar 1968"
 lang: "de"
-version: "2017-03-10"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/927_927_927/20170310/de/xml/fedlex-data-admin-ch-eli-cc-1988-927_927_927-20170310-de-xml-2.xml"
+version: "2026-06-18"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/1988/927_927_927/20260618/de/xml/fedlex-data-admin-ch-eli-cc-1988-927_927_927-20260618-de-xml.xml"
 format: "akn"
 ---
 
 0.747.354.112
 
-Übersetzung*[^1]*
+Übersetzung
 
 Protokoll<br>zur Änderung des internationalen Übereinkommens <br>vom 25. August 1924 zur Vereinheitlichung einzelner Regeln <br>über Konnossemente in der Fassung des Änderungsprotokolls <br>vom 23. Februar 1968
 
 Abgeschlossen in Brüssel am 21. Dezember 1979 <br>Schweizerische Ratifikationsurkunde hinterlegt am 20. Januar 1988 <br>In Kraft getreten für die Schweiz am 20. April 1988
 
-(Stand am 10. März 2017)
+(Stand am 18. Juni 2026)
 
 Die Vertragsparteien dieses Protokolls,
 
-als Vertragsparteien des am 25. August 1924[^2] in Brüssel beschlossenen Internationalen Übereinkommens zur Vereinheitlichung einzelner Regeln über Konnossemente in der Fassung des am 23. Februar 1968[^3] in Brüssel beschlossenen Änderungsprotokolls,
+als Vertragsparteien des am 25. August 1924[^1] in Brüssel beschlossenen Internationalen Übereinkommens zur Vereinheitlichung einzelner Regeln über Konnossemente in der Fassung des am 23. Februar 1968[^2] in Brüssel beschlossenen Änderungsprotokolls,
 
 sind wie folgt übereingekommen:
 
@@ -118,7 +118,7 @@ Geschehen zu Brüssel am 21. Dezember 1979 in englischer und französischer Spra
 
 (Es folgen die Unterschriften)
 
-Geltungsbereich am 10. März 2017
+Geltungsbereich am 18. Juni 2026
 
 | Vertragsstaaten | Ratifikation Beitritt (B) |  | Inkrafttreten |  |
 |---|---|---|---|---|
@@ -126,23 +126,25 @@ Geltungsbereich am 10. März 2017
 | Belgien | 7. September | 1983 | 14. Februar | 1984 |
 | China |  |  |  |  |
 | Hongkong <sup>a</sup> | 20. Juni | 1997 | 1. Juli | 1997 |
-| Dänemark* | 3. November | 1983 B | 14. Februar | 1984 |
+| Dänemark <sup>b</sup> | 3. November | 1983 B | 14. Februar | 1984 |
 | Finnland | 1. Dezember | 1984 | 1. März | 1985 |
 | Frankreich | 18. November | 1986 | 18. Februar | 1987 |
 | Griechenland | 23. März | 1993 B | 23. Juni | 1993 |
 | Italien* | 22. August | 1985 | 22. November | 1985 |
 | Japan | 1. März | 1993 | 1. Juni | 1993 |
 | Kroatien | 28. Oktober | 1998 B | 28. Januar | 1999 |
-| Lettland | 4. April | 2002 B | 4. Oktober | 2002 |
-| Litauen | 2. Dezember | 2003 B | 2. Juni | 2004 |
+| Lettland | 4. April | 2002 B | 4. Juli | 2002 |
+| Litauen | 2. Dezember | 2003 B | 2. März | 2004 |
 | Luxemburg | 18. Februar | 1991 B | 18. Mai | 1991 |
 | Mexiko | 20. Mai | 1994 B | 20. August | 1994 |
+| Myanmar | 13. August | 2020 B | 13. November | 2020 |
 | Neuseeland | 20. Dezember | 1994 B | 20. März | 1995 |
-| Niederlande* | 18. Februar | 1986 | 18. Mai | 1986 |
-| [tab]Curaçao | 6. Februar | 2014 | 6. Mai | 2014 |
+| Niederlande | 18. Februar | 1986 | 18. Mai | 1986 |
+| Curaçao | 6. Februar | 2014 | 6. Mai | 2014 |
 | Norwegen | 1. Dezember | 1983 | 1. März | 1984 |
 | Polen | 6. Juli | 1984 | 6. Oktober | 1984 |
 | Russland | 29. April | 1999 B | 29. Juli | 1999 |
+| San Marino | 6. Mai | 2021 B | 6. August | 2021 |
 | Schweden | 14. November | 1983 | 14. Februar | 1984 |
 | Schweiz* | 20. Januar | 1988 | 20. April | 1988 |
 | Spanien | 6. Januar | 1982 | 14. Februar | 1984 |
@@ -156,24 +158,9 @@ Geltungsbereich am 10. März 2017
 | Kaimaninseln | 20. Oktober | 1983 | 14. Februar | 1984 |
 | Montserrat | 20. Oktober | 1983 | 14. Februar | 1984 |
 | Turks- und Caicosinseln | 20. Oktober | 1983 | 14. Februar | 1984 |
-| * Vorbehalte und Erklärungen siehe hiernach. |  |  |  |  |
-| <sup>a</sup> Vom 14. Febr. 1984 bis zum 30. Juni 1997 war das Prot. auf Grund einer Ausdehnungserklärung des Vereinigten Königreichs in Hongkong anwendbar. Seit dem 1. Juli 1997 bildet Hongkong eine Besondere Verwaltungsregion (SAR) der Volksrepublik China. Auf Grund der chinesischen Erklärung vom 20. Juni 1997 ist das Prot. seit dem 1. Juli 1997 auch in der SAR Hongkong anwendbar. |  |  |  |  |
+| * Vorbehalte und Erklärungen.Die Vorbehalte und Erklärungen werden nicht in der AS publiziert, mit Ausnahme derjenigen der Schweiz. Die englischen Texte können auf der Internetseite der Belgischen Regierung: http://diplomatie.belgium.be/fr/traites/ eingesehen oder bei der Direktion für Völkerrecht, Sektion Staatsverträge, 3003 Bern, bezogen werden.<sup>a</sup> Vom 14. Febr. 1984 bis zum 30. Juni 1997 war das Prot. auf Grund einer Ausdehnungserklärung des Vereinigten Königreichs in Hongkong anwendbar. Seit dem 1. Juli 1997 bildet Hongkong eine Besondere Verwaltungsregion (SAR) der Volksrepublik China. Auf Grund der chinesischen Erklärung vom 20. Juni 1997 ist das Prot. seit dem 1. Juli 1997 auch in der SAR Hongkong anwendbar.<sup>b</sup> Das Protokoll gilt nicht für die Färöer und Grönland. |  |  |  |  |
 
 Vorbehalte und Erklärungen
-
-**Dänemark**
-
-Das Protokoll gilt nicht für die Färöer-Inseln und Grönland.
-
-**Italien**
-
-Anlässlich der Ratifikation hat Italien folgende Erklärung abgegeben:
-
-«…dass für die Anwendung von Artikel 10 des Internationalen Übereinkommens von Brüssel zur einheitlichen Feststellung einzelner Regeln über die Konnossemente vom 25. August 1924, ergänzt durch die Protokolle von Brüssel vom 23. Februar 1968 und vom 21. Dezember 1979, jede Vertragspartei des Übereinkommens von 1924 oder des durch das Protokoll von 1968 geänderten Übereinkommens oder des Protokolls von 1979 von Italien als Vertragsstaat betrachtet wird.»
-
-**Niederlande**
-
-Das Protokoll gilt für das Königreich in Europa.
 
 **Schweiz**
 
@@ -181,6 +168,5 @@ Der Schweizerische Bundesrat erklärt, mit Bezug auf Artikel 4 Absatz 5 Buchstab
 
 Die Schweizerische Nationalbank (SNB) meldet täglich dem Internationalen Währungsfonds (IWF) den Mittelkurs des Dollars der Vereinigten Staaten von Amerika auf dem Devisenmarkt von Zürich. Der in Schweizerfranken ausgedrückte Gegenwert eines SZR bestimmt sich nach diesem Dollarkurs und dem vom IWF errechneten Kurs des Dollars zu den SZR. Basierend auf diesen Werten errechnet die SNB einen Mittelkurs des SZR, den sie in ihrem Monatsbericht veröffentlicht.
 
-[^1]: AS 1988 927 Der französische Originaltext findet sich unter der gleichen Nummer in der entsprechenden Ausgabe dieser Sammlung.
-[^2]: SR 0.747.354.11
-[^3]: SR 0.747.354.111
+[^1]: SR 0.747.354.11
+[^2]: SR 0.747.354.111
