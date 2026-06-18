@@ -3,8 +3,8 @@ jurisdiction: "TI"
 number: "172.220"
 title: "Regolamento sulle deleghe di competenze decisionali"
 lang: "it"
-version: "2026-01-30"
-source: "https://www.lexfind.ch/tolv/260011/it"
+version: "2026-06-19"
+source: "https://www.lexfind.ch/tolv/260677/it"
 lexfind: "https://www.lexfind.ch/fe/de/tol/22192"
 format: "pdf"
 ---
@@ -12,7 +12,7 @@ format: "pdf"
 172.220
 Regolamento
 sulle deleghe di competenze decisionali
-del 24 agosto 1994 (stato 30 gennaio 2026)
+del 24 agosto 1994 (stato 19 giugno 2026)
 IL CONSIGLIO DI STATO
 DELLA REPUBBLICA E CANTONE TICINO
 visto l'art. 4 della legge concernente le competenze organizzative del Consiglio di Stato e dei suoi Dipartimenti del 25 giugno 1928, giusta la modifica
@@ -4835,7 +4835,28 @@ N.
 
 Art.
 
-Oggetto
+L
+
+173.100
+173.300
+
+L
+
+173.100
+
+10
+
+L
+
+173.100
+
+12 e 17
+
+L
+
+173.100
+
+L
 
 Competenza
 originaria
@@ -4845,49 +4866,15 @@ Delega a
 
 Reclamo
 
-L
+SRU e Direzione IAS
 
-173.100
-
-2 cpv. 2,
-
-L
-
-173.300
-
-20 e 16
-
-autorizzazione alla supplenza (interna, con colleghi) e
-relative retribuzioni e alla sostituzione (esterna, con
-personale ausiliario) degli impiegati
-
-SRU,
-Direzione IAS e
-Direzione OSC
-
-no
-
-L
-
-173.100
-
-10
-
-riduzione del grado di occupazione su richiesta del
-dipendente e con l’accordo del funzionario dirigente
-responsabile
+sì
 
 CdS
 
 SRU e Direzione IAS
 
 no
-
-L
-
-173.100
-
-12 e 17
 
 pubblicazione dei concorsi per la nomina o l’incarico di
 impiegati sul Foglio ufficiale, annullamento o
@@ -4898,10 +4885,6 @@ CdS
 SRU e Direzione IAS
 
 sì
-
-L
-
-173.100
 
 12 e 17
 
@@ -4914,12 +4897,35 @@ SRU e Direzione IAS
 
 no
 
+173.100
+
+12 e 17
+
+SRU e Direzione IAS
+
+sì
+
 L
 
 173.100
 
+SRU e Direzione IAS
+
+no
+
+L
+
+173.100
+
+16 cpv. 1
+lett. c
 16 lett. g
 
+esclusione dei candidati che non adempiono ai requisiti CdS
+richiesti nell’ambito di procedure di selezione articolate
+in più fasi
+incarichi di personale in formazione e apprendisti
+CdS
 definizione e modifica dei contratti di tirocinio per
 apprendisti
 
@@ -4943,9 +4949,6 @@ L
 
 173.100
 
-18 cpv. 2 e
-cpv. 3
-
 prolungamento e anticipo scadenza dell’incarico di
 apprendisti
 disdetta in periodo di prova e prolungo del periodo di
@@ -4956,6 +4959,24 @@ CdS
 SRU, Sezione amministrativa DECS no
 e Direzione IAS
 
+18 cpv. 2 e
+cpv. 3
+
+Oggetto
+rettifiche alle condizioni d’impiego in conseguenza di
+modifiche del regolamento concernente le funzioni e le
+classificazioni dei dipendenti dello Stato, di modifiche
+delle condizioni di nomina o incarico per intervenuti
+cambiamenti concernenti il rapporto d’impiego (ad
+esempio modifica della data d’inizio del rapporto
+d’impiego ecc.) o di errori amministrativi
+riduzione del grado di occupazione su richiesta del
+dipendente e con l’accordo del funzionario dirigente
+responsabile
+
+33
+
+172.220
 L
 
 173.100
@@ -4986,14 +5007,11 @@ SRU e Direzione IAS
 
 sì
 
-33
-
-172.220
 L
 
 173.100
 
-L
+59
 
 constatazione di rinunce/dimissioni di impiegati fino alla CdS
 classe 16
@@ -5001,6 +5019,8 @@ classe 16
 SRU e Direzione IAS
 
 no
+
+L
 
 173.100
 
@@ -5089,7 +5109,7 @@ L
 
 173.300
 
-15
+22
 
 concessione di gratificazioni per anzianità di servizio ai
 dipendenti dello Stato
@@ -5103,7 +5123,7 @@ L
 
 173.300
 
-22 cpv. 2
+19 cpv. 2
 
 fissazione della scadenza per il pagamento della 13.ma CdS
 mensilità
@@ -5112,6 +5132,13 @@ DR
 
 no
 
+34
+
+CdS
+
+CdS
+
+172.220
 L
 
 173.300
@@ -5142,15 +5169,6 @@ assicurazioni e Direzione IAS
 
 sì
 
-34
-
-59
-
-CdS
-
-CdS
-
-172.220
 L
 
 173.300
@@ -5158,8 +5176,8 @@ L
 40 cpv. 1
 
 compensazione in denaro di ore straordinarie o
-supplementari accumulate e di vacanze, congedo
-anzianità o congedi mensili non goduti a fine impiego
+supplementari accumulate e di vacanze o congedi
+mensili non goduti a fine impiego
 
 CdS
 
@@ -5280,6 +5298,9 @@ DR
 
 sì
 
+35
+
+172.220
 L
 
 600.100
@@ -5293,9 +5314,6 @@ CdS
 
 sì
 
-35
-
-172.220
 L
 
 600.100
@@ -5383,16 +5401,21 @@ attribuzione di mandati di consulenza tecnica per i
 Corpi pompieri, la lotta contro gli incendi e la polizia del
 fuoco
 
+36
+
 - fino a fr. 20’000: Ufficio della difesa no
 contro gli incendi
 - fino a fr. 50’000: DR
 
+172.220
 L
 
 600.100
 
 aggiudicazione di lavori e forniture nell’ambito della
 costruzione
+
+CdS
 
 - fino a fr. 5000: SL / Direttori di
 cantiere
@@ -5401,13 +5424,8 @@ costruzione / capi progetto
 - fino a fr. 30’000: SL
 - fino a fr. 50’000: DR
 
-36
-
-CdS
-
 no
 
-172.220
 L
 
 600.100
@@ -5530,6 +5548,9 @@ SF
 
 no
 
+37
+
+172.220
 L
 
 841.100
@@ -5554,14 +5575,8 @@ istruzione delle domande
 
 CdS
 
-Ufficio per la sorveglianza del
-mercato del lavoro
-
 no
 
-37
-
-172.220
 L
 
 842.100
@@ -5577,8 +5592,8 @@ CdS
 
 Ufficio per la sorveglianza del
 mercato del lavoro
-
-no
+Ufficio per la sorveglianza del
+mercato del lavoro
 
 L
 
@@ -5674,6 +5689,8 @@ controlling
 
 no
 
+no
+
 Pubblicato nel BU 2000, 167.
 Modifiche: BU 1994, 483; BU 1995, 1; BU 1995, 180; BU 1995, 186; BU 1995, 362; BU 1995, 587; BU 1996, 186; BU 1997, 71; BU 1997, 164; BU 1997,
 284; BU 1997, 308; BU 1997, 470; BU 1997, 518; BU 1998, 57; BU 1998, 65; BU 1998, 113; BU 1998, 145; BU 1998, 268; BU 1998, 433; BU 1999, 65; BU
@@ -5683,17 +5700,17 @@ Successive modifiche: BU 2000, 209; BU 2000, 219; BU 2000, 352; BU 2000, 360; BU
 2003, 145; BU 2003, 187; BU 2003, 509; BU 2003, 510; BU 2003, 511; BU 2004, 152; BU 2004, 166; BU 2004, 404; BU 2005, 44; BU 2005, 45; BU
 2005, 72; BU 2005, 139; BU 2005, 262; BU 2005, 353; BU 2005, 449; BU 2005, 452; BU 2006, 68; BU 2006, 78; BU 2006, 126; BU 2006, 211; BU 2006,
 259; BU 2006, 308; BU 2006, 429; BU 2006, 498; BU 2007, 3; BU 2007, 43; BU 2007, 53; BU 2007, 99; BU 2007, 616; BU 2008, 205; BU 2008, 703;
+38
+
+172.220
 BU 2009, 107; BU 2009, 168; BU 2009, 254; BU 2009, 284-285; BU 2009, 370-371; BU 2009, 377; BU 2009, 459; BU 2010, 21; BU 2010, 155; BU 2010,
 187; BU 2010, 190; BU 2010, 196; BU 2010, 502; BU 2011, 73; BU 2011, 101; BU 2011, 127; BU 2011, 168; BU 2011, 188; BU 2011, 285; BU 2011, 461;
 BU 2011, 493; BU 2011, 554; BU 2011, 649; BU 2012, 48; BU 2012, 79; BU 2012, 238-239; BU 2012, 444; BU 2012, 451; BU 2013, 117; BU 2013, 138;
 BU 2013, 300; BU 2013, 427; BU 2014, 50; BU 2014, 68; BU 2014, 115; BU 2014, 126-127; BU 2014, 285-286; BU 2014, 301; BU 2014, 366; BU 2014, 440;
-38
-
-172.220
 BU 2014, 445; BU 2014, 456; BU 2015, 56; BU 2015, 139; BU 2015, 449; BU 2015, 472; BU 2015, 485; BU 2015, 589; BU 2016, 19; BU 2016, 54-55;
 BU 2016, 184; BU 2016, 199; BU 2016, 409; BU 2016, 510; BU 2016, 524; BU 2017, 79; BU 2017, 209; BU 2017, 227; BU 2017, 313; BU 2017, 337;
 BU 2018, 90; BU 2018, 206; BU 2018, 250; BU 2018, 286; BU 2018, 414; BU 2019, 43; BU 2019, 148; BU 2019, 342; BU 2019, 394; BU 2019, 453; BU
 2020, 80; BU 2020, 192; BU 2020, 385; BU 2020, 396; BU 2021, 153; BU 2021, 339; BU 2021, 360; BU 2022, 43; BU 2022, 124; BU 2023, 65; BU 2023,
-71; BU 2023, 188; BU 2023, 317; BU 2023, 361; BU 2023, 385; BU 2024, 140; BU 2025, 18; BU 2025, 175; BU 2025, 270; BU 2026, 28.
+71; BU 2023, 188; BU 2023, 317; BU 2023, 361; BU 2023, 385; BU 2024, 140; BU 2025, 18; BU 2025, 175; BU 2025, 270; BU 2026, 28; BU 2026, 181.
 
 39
