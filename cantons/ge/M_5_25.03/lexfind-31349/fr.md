@@ -3,8 +3,8 @@ jurisdiction: "GE"
 number: "M 5 25.03"
 title: "Règlement sur l'organisation des offices cantonaux chargés de l’agriculture, de la nature et de l’eau"
 lang: "fr"
-version: "2026-01-01"
-source: "https://www.lexfind.ch/tolv/258101/fr"
+version: "2026-06-24"
+source: "https://www.lexfind.ch/tolv/260709/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/31349"
 format: "pdf"
 ---
@@ -13,7 +13,7 @@ rsGE M 5 25.03: Règlement sur l'organisation des offices cantonaux chargés de 
 
 Source SILGENEVE PUBLIC
 
-Dernières modifications au 1er janvier 2026
+Dernières modifications au 24 juin 2026
 
 Règlement sur l'organisation des
 offices cantonaux chargés de
@@ -125,7 +125,7 @@ b) loi sur la protection des monuments, de la nature et des sites, du 4 juin 197
 d'exécution, du 29 novembre 1976;
 c) règlement sur la protection du paysage, des milieux naturels et de la flore, du 25 juillet 2007;
 d) règlement relatif à la mise à ban temporaire d’emplacements dignes d’intérêt au titre de la protection de la
-nature, du 3 octobre 1977;
+nature, du 10 juin 2026;(10)
 e) règlement sur la conservation de la végétation arborée, du 27 octobre 1999;
 f) loi sur la faune, du 7 octobre 1993, et son règlement d’application, du 13 avril 1994;
 g) loi sur la pêche, du 20 octobre 1994, et son règlement d'application, du 15 décembre 1999;
@@ -169,14 +169,14 @@ Agents techniques chargés de fonctions de police
 Sous-section 1 Office cantonal de l’agriculture et de la nature(2)
 Art. 8
 Compétence matérielle – droit cantonal
-Les agents techniques chargés de fonctions de police à l’office cantonal de l’agriculture et de la nature (2) sont
-habilités à faire appliquer les dispositions suivantes de droit cantonal :
+Les agentes et agents techniques chargés de fonctions de police à l’office cantonal de l’agriculture et de la
+nature sont habilités à faire appliquer les dispositions suivantes de droit cantonal :(10)
 a) loi sur les forêts, du 20 mai 1999, et son règlement d’application, du 18 septembre 2019;(3)
 b) loi sur la protection des monuments, de la nature et des sites, du 4 juin 1976, et son règlement général
 d'exécution, du 29 novembre 1976;
 c) règlement sur la protection du paysage, des milieux naturels et de la flore, du 25 juillet 2007;
 d) règlement relatif à la mise à ban temporaire d’emplacements dignes d’intérêt au titre de la protection de la
-nature, du 3 octobre 1977;
+nature, du 10 juin 2026;(10)
 e) règlement sur la conservation de la végétation arborée, du 27 octobre 1999;
 f) loi sur la faune, du 7 octobre 1993, et son règlement d’application, du 13 avril 1994;
 g) règlement concernant la circulation des véhicules automobiles et des cyclomoteurs dans les forêts, sites
@@ -222,12 +222,126 @@ Chapitre IV
 
 Droits et devoirs
 
-Art. 12
-Armes de chasse et autres engins
-1 L’office cantonal de l’agriculture et de la nature (2) peut, en cas de nécessité, désigner, par ordre de service,
-des collaborateurs, ayant les compétences nécessaires, habilités à utiliser toutes les armes de chasse,
-systèmes particuliers de visée et engins spéciaux de capture, pour les besoins du service.
-2 Les conditions d'emploi, en particulier le contrôle et l'aptitude dans le maniement de ces armes et engins,
+Art. 12(11)
+
+Armes et autres engins
+Acquisition pour l’office cantonal de l’agriculture et de la nature
+1 L’office cantonal de l’agriculture et de la nature peut, en cas de nécessité :
+a) acquérir, sans permis d'acquisition, toutes les armes dont les particularités techniques répondent aux
+exigences de l'article 10 de la loi fédérale sur les armes, les accessoires d’armes et les munitions, du
+20 juin 1997 (ci-après : la loi fédérale sur les armes);
+b) acquérir, moyennant l'obtention préalable d'un permis d'acquisition au sens de l'article 8 de la loi fédérale
+sur les armes, toutes armes dont les particularités techniques exigent un tel permis;
+c) acquérir, moyennant l'obtention préalable d'un permis d'acquisition exceptionnel au sens de l'article 28b
+de la loi fédérale sur les armes, tous accessoires d'armes utiles dans le cadre de ses missions.
+Acquisition pour l’office cantonal de l’eau
+2 L’office cantonal de l’eau peut, en cas de nécessité, acquérir moyennant l'obtention préalable d'un permis
+d'acquisition au sens de l'article 8 de la loi fédérale sur les armes, toutes armes de défense personnelle dont
+les particularités techniques exigent un tel permis.
+Responsabilité et gestion des armes des offices cantonaux
+3 L’office cantonal de l’agriculture et de la nature et l’office cantonal de l’eau (ci-après : offices cantonaux) gèrent
+leurs armes indépendamment l’un de l’autre.
+4 Un membre du personnel exerçant une fonction de cadre ou étant monitrice ou moniteur de tir agréé, auquel
+aucune cause d'empêchement au sens de l'article 8, alinéa 2, de la loi fédérale sur les armes n'est applicable,
+est désigné comme acquéreur responsable des armes par chacun des 2 offices cantonaux auprès du service
+compétent de la police. Lors d'un changement, le nouveau responsable fournit au service compétent de la
+police tous les documents nécessaires pour sa désignation.
+Propriété
+5 Les armes de service sont propriété de l'Etat et le restent en tout temps.
+6 Lorsque qu'un accessoire d'arme prohibé est irréparable ou n'est plus utile, l'office cantonal de l’agriculture et
+de la nature le remet au service compétent de la police.
+7 Lorsqu'une arme ou un accessoire d'arme non prohibé est irréparable ou n'est plus utile, chacun des 2 offices
+cantonaux peut :
+a) revendre l'arme ou l'accessoire d'arme non prohibé à la personne qui en a fait usage, pour autant que cette
+dernière réponde aux conditions de la loi fédérale sur les armes pour être acquéreur et obtienne, le cas
+échéant, les autorisations nécessaires;
+b) revendre l'arme ou l'accessoire d'arme à un armurier, notamment lors de reprises;
+c) faire détruire l'arme ou l'accessoire par le service compétent de la police.
+Inventaire
+8 L'inventaire de l'ensemble des armes et accessoires d'armes en possession de chacun des 2 offices
+cantonaux est transmis annuellement, au 31 décembre, pour information au service compétent de la police.
+Prise et dépôt des armes
+9 Les armes, les éléments essentiels d'armes, les accessoires d'armes, les munitions et les éléments de
+munitions sont, conformément à l'ordre de mission reçu, pris au début du service armé et déposés à la fin de
+celui-ci. Personne ne peut être autorisé à porter des armes en dehors de son service.
+Entreposage et transport des armes
+10 Les armes, les éléments essentiels d'armes, les accessoires d'armes, les munitions et les éléments de
+munitions doivent être conservés avec prudence et ne pas être accessibles à des tiers non autorisés. Lorsque
+les armes, les éléments essentiels d'armes, les accessoires d'armes et les munitions ne sont pas portés ou
+utilisés par le personnel des 2 offices cantonaux, ils doivent être entreposés de manière sécurisée, dans un
+coffre-fort.
+11 Chacun des 2 offices cantonaux précise les modalités de transport et de stockage dans un ordre de service.
+Ce dernier est validé par le service compétent de la police.
+Art. 12A(11) Port et usage de l'arme de défense personnelle
+1 Les gardes de l'environnement, leur responsable direct et les gardes-ports sont habilités à porter une arme
+pour leur défense personnelle.
+Source SILGENEVE PUBLIC, 4
+
+rsGE M 5 25.03: Règlement sur l'organisation des offices cantonaux chargés de l’agriculture, de la ...
+2 L'usage de l'arme de défense personnelle proportionné aux circonstances, est autorisé comme ultime moyen
+
+dans les cas suivants :
+a) lorsque le membre du personnel est attaqué ou menacé d'une attaque imminente contre sa vie ou son
+intégrité physique;
+b) lorsque, en sa présence, un tiers est attaqué ou menacé d'une attaque imminente contre sa vie ou son
+intégrité physique.
+3 L'usage de l'arme de défense personnelle est toujours précédé d'une sommation verbale¸ sauf si les
+circonstances ne le permettent pas.
+4 Dans le cadre des différentes missions de l'office cantonal de l'agriculture et de la nature, l'arme de défense
+personnelle peut être utilisée pour achever des animaux à courte distance.
+5 Pour le surplus, chacun des 2 offices cantonaux précise dans un ordre de service les conditions de l’usage de
+l’arme de défense personnelle et la procédure à suivre lorsque celle-ci a été engagée, hormis pour les cas
+prévus à l'alinéa 4.
+Art. 12B(11) Recrutement – Formation – Monitorat – Aptitude à porter l'arme de défense personnelle
+1 Le membre du personnel doit jouir d’un état de santé permettant d’exercer sa fonction. Il est soumis à un
+examen médical à l’embauche, attestant son aptitude médicale à exercer une fonction à risques particuliers.
+2 Aucun membre du personnel n'est autorisé à utiliser l'arme de défense personnelle sans avoir été formé à son
+maniement. Le membre du personnel doit également avoir réussi un examen d'aptitude technique ou de
+qualification à l’usage de l’arme.
+3 La formation de base est dispensée par une monitrice ou un moniteur interne, et l'examen est suivi par une
+monitrice ou un moniteur de la police ou par une monitrice ou un moniteur interne.
+4 La formation continue en matière de tir est obligatoire pour les gardes de l'environnement, leur responsable
+direct et les gardes-ports. Sa réussite lors des évaluations périodiques conditionne le port et l'usage de l'arme.
+En cas d'insuffisance, des mesures sont proposées. Si l’insuffisance persiste, l’arme de défense personnelle
+est retirée et l’aptitude médicale à exercer la fonction est évaluée par le service de prévention et de santé au
+travail. La formation est dispensée par une monitrice ou un moniteur interne.
+5 Le nombre annuel de formations continues concernant le tir est de 2. Pour les gardes de l’environnement et
+leur responsable direct s’ajoute une formation de tir et de technique et tactique d'intervention;
+exceptionnellement, le nombre annuel total de formations peut, si les besoins du service l'exigent, être réduit à
+2.
+6 Les monitrices et moniteurs internes de tir doivent avoir réussi les examens d’un centre de formation reconnu.
+Si ces personnes dispensent des formations sur les techniques et tactiques d'intervention, elles doivent
+également être monitrices ou moniteurs agréés.
+7 S'il y a plusieurs monitrices ou moniteurs internes dans l’un ou l’autre des 2 offices cantonaux, il est nommé
+une monitrice ou un moniteur responsable de la formation pour l’office cantonal concerné. Cette personne a
+notamment pour missions d'organiser les formations pendant l'année et de gérer la munition pour les armes de
+défense personnelle.
+8 L'examen d'aptitude pour le port de l'arme est le même que celui de la police cantonale.
+9 En cas de doute sur l'aptitude psychologique ou physique ou l’aptitude médicale d'un membre du personnel
+à continuer à porter ou à utiliser son arme de défense personnelle, celle-ci lui est retirée immédiatement. Elle
+ne peut lui être restituée qu'après une évaluation médicale effectuée par le service de prévention et de santé
+au travail.
+Art. 12C(11) Munition
+1 Seule la munition dite à expansion contrôlée de la police cantonale peut être utilisée avec l'arme de défense
+personnelle.
+2 La munition dite à expansion contrôlée est acquise auprès de la police.
+3 La monitrice ou le moniteur interne, respectivement la monitrice ou le moniteur responsable, tiennent, pour
+chacun des 2 offices cantonaux, un inventaire de la munition dite à expansion contrôlée et munitionnent à
+nouveau les membres du personnel qui en ont fait usage, notamment les gardes de l’environnement et leur
+responsable direct pour achever des animaux.
+4 Les gardes de l'environnement, leur responsable direct et les gardes-ports reçoivent chacun un nombre de
+cartouches de munition dites à expansion contrôlée correspondant à 2 magasins pleins de l'arme de défense
+personnelle.
+Art. 12D(11) Usage des armes, moyens et engins de chasse
+1 Dans l’accomplissement de leurs tâches, les gardes de l'environnement et leur responsable direct ayant les
+compétences nécessaires sont habilités à utiliser des armes, moyens et engins de chasse prohibés et non
+prohibés acquis par l'office cantonal de l'agriculture et de la nature.
+Source SILGENEVE PUBLIC, 5
+
+rsGE M 5 25.03: Règlement sur l'organisation des offices cantonaux chargés de l’agriculture, de la ...
+2 Les exigences
+
+en matière de compétences, de formation et d’aptitude, ainsi que les conditions d'usage,
 relèvent d'un ordre de service.
 Art. 13(9)
 
@@ -272,14 +386,8 @@ coût de la vie.
 ou d’une mort durant la période d’engagement opérationnel d’un chien apte au service pour autant :
 a) qu’une annonce soit faite immédiatement auprès de la hiérarchie;
 b) qu’un justificatif des frais soit fourni.
-Art. 14(9)
-
-Indemnités
-Source SILGENEVE PUBLIC, 4
-
-rsGE M 5 25.03: Règlement sur l'organisation des offices cantonaux chargés de l’agriculture, de la ...
+Art. 14(9) Indemnités
 1 Les gardes de l’environnement et les gardes-ports, munis d’une arme de défense personnelle dans le cadre
-
 de leurs missions, perçoivent une indemnité forfaitaire mensuelle de 118 francs (valeur au 1er janvier 2026).
 2 Le membre du personnel mettant à disposition des locaux privés pour des véhicules professionnels, ou devant
 entretenir des vêtements de travail et uniformes, et dont la classe salariale est égale ou inférieure à 17 reçoit
@@ -288,8 +396,17 @@ une indemnité forfaitaire mensuelle de 118 francs (valeur au 1er janvier 2026).
 4 Le versement des indemnités prévues aux alinéas 1 et 2 cesse après 60 jours d'absence consécutifs du
 membre du personnel, quel qu'en soit le motif.
 Art. 14A(9) Service de piquet des gardes de l’environnement
-En fonction des besoins avérés de l’office cantonal de l’agriculture et de la nature, les gardes de l’environnement
-peuvent être soumis à des services de piquet en dehors de leur horaire de travail.
+1 En fonction des besoins avérés de l’office cantonal de l’agriculture et de la nature, les gardes de
+l’environnement peuvent être soumis à des services de piquet en dehors de leur horaire de travail.
+Source SILGENEVE PUBLIC, 6
+
+rsGE M 5 25.03: Règlement sur l'organisation des offices cantonaux chargés de l’agriculture, de la ...
+2 Le
+
+service de piquet permet notamment aux gardes de l’environnement d’intervenir en tout temps lors
+d’événements impliquant la faune sauvage.(11)
+3 Selon les interventions, ils collaborent notamment avec la police cantonale, la police municipale et le
+groupement SIS.(11)
 Art. 15
 Permis de pêche
 Le département peut réglementer l'exercice de la pêche pour le personnel de l’office cantonal de l’eau (2).
@@ -334,6 +451,9 @@ chap. III, 10 phr. 1, 11 phr. 1, 12/1, 13,
 7. n. : 1A
 8. n.t. : 9°cons., 3
 9. n. : 13A, 14A; n.t. : 2°cons., 2/3, 13, 14
+10. n.t. : 6/d, 8 phr 1, 8/d
+11. n. : 12A, 12B, 12C, 12D, 14A/2, 14A/3;
+n.t. : 12
 
 Date
 d'adoption
@@ -367,10 +487,14 @@ vigueur
 15.01.2025
 15.10.2025
 17.12.2025
+10.06.2026
+17.06.2026
 
 01.04.2024
 26.02.2025
 01.01.2026
 01.01.2026
+17.06.2026
+24.06.2026
 
-Source SILGENEVE PUBLIC, 5
+Source SILGENEVE PUBLIC, 7
