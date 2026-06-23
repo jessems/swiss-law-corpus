@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2025/471"
 title: "Ordonnance de l’OSAV du 17 juillet 2025 instituant des mesures contre la dermatose nodulaire contagieuse (lumpy skin disease)"
 lang: "fr"
-version: "2026-06-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2025/471/20260605/fr/xml/fedlex-data-admin-ch-eli-cc-2025-471-20260605-fr-xml.xml"
+version: "2026-06-24"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2025/471/20260624/fr/xml/fedlex-data-admin-ch-eli-cc-2025-471-20260624-fr-xml.xml"
 format: "akn"
 ---
 
@@ -12,7 +12,7 @@ format: "akn"
 
 Ordonnance de l’OSAV <br>instituant des mesures contre la dermatose nodulaire contagieuse (lumpy skin disease)
 
-du 17 juillet 2025 (État le 5 juin 2026)
+du 17 juillet 2025 (État le 24 juin 2026)
 
 L’Office fédéral de la sécurité alimentaire et des affaires vétérinaires (OSAV),
 
@@ -173,7 +173,7 @@ Les animaux vivants des espèces réceptives peuvent être déplacés hors et à
 
 Le sperme, les ovules et les embryons provenant de la zone de vaccination peuvent être expédiés si les animaux donneurs ne présentent aucun symptôme clinique 28 jours avant la date de la collecte et pendant toute la période de collecte. Les animaux donneurs doivent en outre remplir l’une des conditions suivantes:
 
-- a.[^18] ils ont été vaccinés au moins 28 jours avant la date d’expédition et se trouvent, à cette date, encore dans la période d’immunité;
+- a.[^18] ils ont été vaccinés au moins 28 jours avant la date de la collecte et se trouvent, à cette date, encore dans la période d’immunité;
 - b.
   ils ont été soumis à un examen sérologique de recherche d’anticorps effectué sur des échantillons de sang dont le résultat s’est révélé négatif:
   - 1. pour l’expédition de sperme: le premier jour de la collecte et au moins 28 jours après la période de collecte,
@@ -255,7 +255,7 @@ Sont des zones de vaccination:
 [^15]: Nouvelle teneur selon le ch. I de l’O de l’OSAV du 3 juin 2026, en vigueur depuis le 5 juin 2026 (RO 2026 279).
 [^16]: Abrogé par le ch. I de l’O de l’OSAV du 3 juin 2026, avec effet au 5 juin 2026 (RO 2026 279).
 [^17]: Nouvelle teneur selon le ch. I de l’O de l’OSAV du 3 juin 2026, en vigueur depuis le 5 juin 2026 (RO 2026 279).
-[^18]: Erratum du 4 juin 2026 (RO 2026 280).
+[^18]: Erratum du 24 juin 2026 (RO 2026 339).
 [^19]: Nouvelle teneur selon le ch. I de l’O de l’OSAV du 3 juin 2026, en vigueur depuis le 5 juin 2026 (RO 2026 279).
 [^20]: Nouvelle teneur selon le ch. I de l’O de l’OSAV du 3 juin 2026, en vigueur depuis le 5 juin 2026 (RO 2026 279).
 [^21]: Introduit par le ch. I de l’O de l’OSAV du 22 oct. 2025, en vigueur depuis le 24 oct. 2025 (RO 2025 637).
