@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2025/471"
 title: "Ordinanza dell’USAV del 17 luglio 2025 che istituisce misure in relazione alla dermatite nodulare contagiosa (Lumpy skin disease)"
 lang: "it"
-version: "2026-06-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2025/471/20260605/it/xml/fedlex-data-admin-ch-eli-cc-2025-471-20260605-it-xml.xml"
+version: "2026-06-24"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2025/471/20260624/it/xml/fedlex-data-admin-ch-eli-cc-2025-471-20260624-it-xml.xml"
 format: "akn"
 ---
 
@@ -12,7 +12,7 @@ format: "akn"
 
 Ordinanza dell’USAV <br>che istituisce misure in relazione alla dermatite nodulare contagiosa (Lumpy skin disease)
 
-del 17 luglio 2025 (Stato 5 giugno 2026)
+del 17 luglio 2025 (Stato 24 giugno 2026)
 
 L’Ufficio federale della sicurezza alimentare e di veterinaria (USAV),
 
@@ -173,25 +173,25 @@ Gli animali vivi delle specie ricettive possono essere trasferiti dalla zona di 
 
 Il seme, gli ovuli e gli embrioni possono essere inviati dalla zona di vaccinazione se gli animali donatori non presentano sintomi clinici 28 giorni prima della data del prelievo e per tutto il periodo del prelievo. Gli animali donatori devono inoltre soddisfare una delle seguenti condizioni:
 
-- a. sono stati vaccinati almeno 28 giorni prima della data di invio e si trovano ancora nel periodo di immunità alla data di invio;
+- a.[^18] sono stati vaccinati almeno 28 giorni prima della data del prelievo e si trovano ancora, a tale data, nel periodo di immunità;
 - b.
   sono risultati negativi ai test sierologici sugli anticorpi effettuati su campioni di sangue come segue:
   - 1. per l’invio del seme: il primo giorno del prelievo e almeno 28 giorni dopo il periodo del prelievo,
   - 2. per l’invio di embrioni e ovuli: il giorno del prelievo.
 
-###### Art. 20[^18] Invio di pelli e pelame
+###### Art. 20[^19] Invio di pelli e pelame
 
 <sup>1</sup> Le pelli e il pelame non lavorati possono essere trasportati al di fuori della zona di vaccinazione se sono sottoposti a un trattamento termico in un contenitore sigillato ermeticamente in modo tale da raggiungere un valore F0 minimo pari a 3.
 
 <sup>2</sup> Le restrizioni di cui al capoverso 1 non si applicano alle pelli e al pelame di un animale che soddisfa le condizioni di cui all’articolo 17 capoversi 1–3.
 
-###### Art. 21[^19] Requisiti dei veicoli
+###### Art. 21[^20] Requisiti dei veicoli
 
 <sup>1</sup> I veicoli utilizzati per il trasporto di animali delle specie ricettive devono essere a tenuta stagna e devono essere puliti, disinfettati e trattati con un insetticida sia prima sia dopo ogni trasporto.
 
 <sup>2</sup> Per il trasporto di animali delle specie ricettive direttamente a un macello e per qualsiasi trasporto di pelli e pelame di tali animali è sufficiente effettuare la pulizia dopo il trasporto.
 
-###### Art. 21a[^20] Misure di sorveglianza
+###### Art. 21a[^21] Misure di sorveglianza
 
 Il veterinario cantonale ordina nelle zone di vaccinazione le analisi necessarie per sorvegliare gli effettivi delle specie ricettive.
 
@@ -203,9 +203,9 @@ Il veterinario cantonale ordina nelle zone di vaccinazione le analisi necessarie
 
 <sup>2</sup> Ha effetto sino al 31 dicembre 2025.
 
-<sup>3</sup> La durata di validità della presente ordinanza è prorogata sino al 16 maggio 2026.[^21]
+<sup>3</sup> La durata di validità della presente ordinanza è prorogata sino al 16 maggio 2026.[^22]
 
-<sup>4</sup> La durata di validità della presente ordinanza è prorogata sino al 28 febbraio 2027.[^22]
+<sup>4</sup> La durata di validità della presente ordinanza è prorogata sino al 28 febbraio 2027.[^23]
 
 Allegato 1
 
@@ -255,8 +255,9 @@ Sono zone di vaccinazione:
 [^15]: Nuovo testo giusta la cifra I dall’O dell’USAV del 3 giu. 2026, in vigore dal 5 giu. 2026 (RU 2026 279).
 [^16]: Abrogato dalla cifra I dall’O dell’USAV del 3 giu. 2026, con effetto dal 5 giu. 2026 (RU 2026 279).
 [^17]: Nuovo testo giusta la cifra I dall’O dell’USAV del 3 giu. 2026, in vigore dal 5 giu. 2026 (RU 2026 279).
-[^18]: Nuovo testo giusta la cifra I dall’O dell’USAV del 3 giu. 2026, in vigore dal 5 giu. 2026 (RU 2026 279).
+[^18]: Correzione del 24 giu. 2026 (RU 2026 339).
 [^19]: Nuovo testo giusta la cifra I dall’O dell’USAV del 3 giu. 2026, in vigore dal 5 giu. 2026 (RU 2026 279).
-[^20]: Introdotto dalla cifra I dell’O dell’USAV del 22 ott. 2025, in vigore dal 24 ott. 2025 (RU 2025 637).
+[^20]: Nuovo testo giusta la cifra I dall’O dell’USAV del 3 giu. 2026, in vigore dal 5 giu. 2026 (RU 2026 279).
 [^21]: Introdotto dalla cifra I dell’O dell’USAV del 22 ott. 2025, in vigore dal 24 ott. 2025 (RU 2025 637).
-[^22]: Introdotto dalla cifra I dall’O dell’USAV dell’11 mar. 2026, in vigore dal 13 mar. 2026 (RU 2026 116).
+[^22]: Introdotto dalla cifra I dell’O dell’USAV del 22 ott. 2025, in vigore dal 24 ott. 2025 (RU 2025 637).
+[^23]: Introdotto dalla cifra I dall’O dell’USAV dell’11 mar. 2026, in vigore dal 13 mar. 2026 (RU 2026 116).
