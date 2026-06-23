@@ -3,8 +3,8 @@ jurisdiction: "CH"
 eli: "https://fedlex.data.admin.ch/eli/cc/2025/471"
 title: "Verordnung des BLV vom 17. Juli 2025 über Massnahmen im Zusammenhang mit der Dermatitis nodularis (Lumpy Skin Disease)​"
 lang: "de"
-version: "2026-06-05"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2025/471/20260605/de/xml/fedlex-data-admin-ch-eli-cc-2025-471-20260605-de-xml.xml"
+version: "2026-06-24"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2025/471/20260624/de/xml/fedlex-data-admin-ch-eli-cc-2025-471-20260624-de-xml.xml"
 format: "akn"
 ---
 
@@ -12,7 +12,7 @@ format: "akn"
 
 Verordnung des BLV <br>über Massnahmen im Zusammenhang mit der Dermatitis nodularis (Lumpy Skin Disease)
 
-vom 17. Juli 2025 (Stand am 5. Juni 2026)
+vom 17. Juli 2025 (Stand am 24. Juni 2026)
 
 Das Bundesamt für Lebensmittelsicherheit und Veterinärwesen (BLV),
 
@@ -173,25 +173,25 @@ Lebende Tiere empfänglicher Arten dürfen aus und innerhalb der Impfzone verste
 
 Samen, Eizellen und Embryonen dürfen aus der Impfzone versendet werden, wenn die Spendertiere 28 Tage vor dem Datum der Entnahme sowie während des gesamten Entnahmezeitraums keine klinischen Symptome aufweisen. Die Spendertiere müssen zudem eine der folgenden Voraussetzungen erfüllen:
 
-- a. Sie wurden mindestens 28 Tage vor dem Versanddatum geimpft und befinden sich am Versanddatum noch im Zeitraum der Immunität.
+- a.[^18] Sie wurden mindestens 28 Tage vor dem Datum der Entnahme geimpft und befinden sich an diesem Datum noch im Zeitraum der Immunität.
 - b.
   Sie wurden wie folgt anhand von Blutproben serologisch negativ auf Antikörper getestet:
   - 1. für den Versand von Samen: am ersten Tag der Entnahme und mindestens 28 Tage nach dem Entnahmezeitraum;
   - 2. für den Versand von Embryonen und Eizellen: am Tag der Entnahme.
 
-###### Art. 20[^18] Versand von Häuten und Fellen
+###### Art. 20[^19] Versand von Häuten und Fellen
 
 <sup>1</sup> Unverarbeitete Häute und Felle dürfen aus der Impfzone verbracht werden, wenn sie einer Hitzebehandlung in einem luftdicht verschlossenen Behälter unterzogen werden, wobei ein F0-Wert von mindestens 3 erreicht wird.
 
 <sup>2</sup> Die Einschränkungen nach Absatz 1 finden keine Anwendung auf die Häute und Felle eines Tieres, bei dem die Voraussetzungen von Artikel 17 Absätze 1–3 erfüllt sind.
 
-###### Art. 21[^19] Anforderungen an die Fahrzeuge
+###### Art. 21[^20] Anforderungen an die Fahrzeuge
 
 <sup>1</sup> Fahrzeuge, die für den Transport von Tieren empfänglicher Arten verwendet werden, müssen dicht sein und sowohl vor als auch nach jeder Fahrt gereinigt, desinfiziert und mit einem Insektenbekämpfungsmittel behandelt werden.
 
 <sup>2</sup> Beim Transport von Tieren empfänglicher Arten direkt zu einem Schlachthof oder bei jeglichem Transport von Häuten und Fellen solcher Tiere genügt die Reinigung nach dem Transport.
 
-###### Art. 21a[^20] Überwachungsmassnahmen
+###### Art. 21a[^21] Überwachungsmassnahmen
 
 Die Kantonstierärztin oder der Kantonstierarzt ordnet in den Impfzonen für die Bestände mit Tieren empfänglicher Arten die für die Überwachung nötigen Untersuchungen an.
 
@@ -203,9 +203,9 @@ Die Kantonstierärztin oder der Kantonstierarzt ordnet in den Impfzonen für die
 
 <sup>2</sup> Sie gilt bis zum 31. Dezember 2025.
 
-<sup>3</sup> Die Geltungsdauer dieser Verordnung wird bis zum 16. Mai 2026 verlängert.[^21]
+<sup>3</sup> Die Geltungsdauer dieser Verordnung wird bis zum 16. Mai 2026 verlängert.[^22]
 
-<sup>4</sup> Die Geltungsdauer dieser Verordnung wird bis zum 28. Februar 2027 verlängert.[^22]
+<sup>4</sup> Die Geltungsdauer dieser Verordnung wird bis zum 28. Februar 2027 verlängert.[^23]
 
 Anhang 1
 
@@ -255,8 +255,9 @@ Als Impfzonen gelten:
 [^15]: Fassung gemäss Ziff. I der V des BLV vom 3. Juni 2026, in Kraft seit vom 5. Juni 2026 (AS 2026 279).
 [^16]: Aufgehoben durch Ziff. I der V des BLV vom 3. Juni 2026, mit Wirkung seit vom 5. Juni 2026 (AS 2026 279).
 [^17]: Fassung gemäss Ziff. I der V des BLV vom 3. Juni 2026, in Kraft seit vom 5. Juni 2026 (AS 2026 279).
-[^18]: Fassung gemäss Ziff. I der V des BLV vom 3. Juni 2026, in Kraft seit vom 5. Juni 2026 (AS 2026 279).
+[^18]: Berichtigung vom 24. Juni 2026 (AS 2026 339).
 [^19]: Fassung gemäss Ziff. I der V des BLV vom 3. Juni 2026, in Kraft seit vom 5. Juni 2026 (AS 2026 279).
-[^20]: Eingefügt durch Ziff. I der V des BLV vom 22. Okt. 2025, in Kraft seit 24. Okt. 2025 (AS 2025 637).
+[^20]: Fassung gemäss Ziff. I der V des BLV vom 3. Juni 2026, in Kraft seit vom 5. Juni 2026 (AS 2026 279).
 [^21]: Eingefügt durch Ziff. I der V des BLV vom 22. Okt. 2025, in Kraft seit 24. Okt. 2025 (AS 2025 637).
-[^22]: Eingefügt durch Ziff. I der V des BLV vom 11. März 2026, in Kraft seit 13. März 2026 (AS 2026 116).
+[^22]: Eingefügt durch Ziff. I der V des BLV vom 22. Okt. 2025, in Kraft seit 24. Okt. 2025 (AS 2025 637).
+[^23]: Eingefügt durch Ziff. I der V des BLV vom 11. März 2026, in Kraft seit 13. März 2026 (AS 2026 116).
