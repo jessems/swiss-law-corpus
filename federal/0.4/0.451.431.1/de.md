@@ -4,8 +4,8 @@ sr: "0.451.431.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2018/122"
 title: "Zusatzprotokoll von Nagoya/Kuala Lumpur vom 15. Oktober 2010 über Haftung und Wiedergutmachung zum Protokoll von Cartagena über die biologische Sicherheit"
 lang: "de"
-version: "2022-09-14"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/122/20220914/de/xml/fedlex-data-admin-ch-eli-cc-2018-122-20220914-de-xml-7.xml"
+version: "2026-06-29"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/122/20260629/de/xml/fedlex-data-admin-ch-eli-cc-2018-122-20260629-de-xml.xml"
 format: "akn"
 ---
 
@@ -15,11 +15,11 @@ AS **2018** 883; BBl **2013** 6685
 
 Übersetzung
 
-Zusatzprotokoll von Nagoya/Kuala Lumpur<br>über Haftung und Wiedergutmachung zum Protokoll <br>von Cartagena über die biologische Sicherheit
+Zusatzprotokoll von Nagoya/Kuala Lumpur <br>über Haftung und Wiedergutmachung zum Protokoll <br>von Cartagena über die biologische Sicherheit
 
-Abgeschlossen in Nagoya am 15. Oktober 2010<br>Von der Bundesversammlung genehmigt am 20. Juni 2014[^1]<br>Ratifikationsurkunde von der Schweiz hinterlegt am 27. Oktober 2014<br>In Kraft getreten für die Schweiz am 5. März 2018
+Abgeschlossen in Nagoya am 15. Oktober 2010 <br>Von der Bundesversammlung genehmigt am 20. Juni 2014[^1] <br>Ratifikationsurkunde von der Schweiz hinterlegt am 27. Oktober 2014 <br>In Kraft getreten für die Schweiz am 5. März 2018
 
-(Stand am 14. September 2022)
+(Stand am 29. Juni 2026)
 
 Die Vertragsparteien dieses Zusatzprotokolls,
 
@@ -255,9 +255,9 @@ Geschehen zu Nagoya am 15. Oktober 2010.
 
 (Es folgen die Unterschriften)
 
-Geltungsbereich am 14. September 2022
+Geltungsbereich am 29. Juni 2026
 
-| Vertragsstaaten | Ratifikation<br>Beitritt (B) |  | Inkrafttreten |  |
+| Vertragsstaaten | Ratifikation <br>Beitritt (B) |  | Inkrafttreten |  |
 |---|---|---|---|---|
 | Albanien | 29. Januar | 2013 B | 5. März | 2018 |
 | Belgien | 15. Juli | 2022 | 13. Oktober | 2022 |
@@ -286,7 +286,9 @@ Geltungsbereich am 14. September 2022
 | Liberia | 17. August | 2015 B | 5. März | 2018 |
 | Litauen | 6. Dezember | 2012 | 5. März | 2018 |
 | Luxemburg | 14. Mai | 2013 | 5. März | 2018 |
+| Malawi | 23. Juni | 2023 B | 21. September | 2023 |
 | Mali | 23. Juni | 2016 B | 5. März | 2018 |
+| Malta | 16. Juni | 2025 B | 14. September | 2025 |
 | Mexiko | 26. September | 2012 | 5. März | 2018 |
 | Moldau | 30. Juli | 2018 | 28. Oktober | 2018 |
 | Mongolei | 21. Mai | 2013 | 5. März | 2018 |
@@ -305,6 +307,7 @@ Geltungsbereich am 14. September 2022
 | Togo | 8. Februar | 2016 | 5. März | 2018 |
 | Tschechische Republik | 13. Februar | 2012 | 5. März | 2018 |
 | Uganda | 25. Juni | 2014 B | 5. März | 2018 |
+| Ukraine | 18. August | 2023 | 19. November | 2023 |
 | Ungarn | 9. Dezember | 2013 | 5. März | 2018 |
 | Venezuela | 10. Oktober | 2018 B | 8. Januar | 2019 |
 | Vereinigte Arabische Emirate | 12. September | 2014 B | 5. März | 2018 |
