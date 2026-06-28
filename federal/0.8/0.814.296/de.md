@@ -4,8 +4,8 @@ sr: "0.814.296"
 eli: "https://fedlex.data.admin.ch/eli/cc/2017/459"
 title: "Internationales Übereinkommen von 2004 vom 13. Februar 2004 zur Kontrolle und Behandlung von Ballastwasser und Sedimenten von Schiffen (mit Anhang)"
 lang: "de"
-version: "2025-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/459/20251001/de/xml/fedlex-data-admin-ch-eli-cc-2017-459-20251001-de-xml.xml"
+version: "2026-06-29"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/459/20260629/de/xml/fedlex-data-admin-ch-eli-cc-2017-459-20260629-de-xml.xml"
 format: "akn"
 ---
 
@@ -25,7 +25,7 @@ Schweizerische Beitrittsurkunde hinterlegt am 24. September 2013
 
 In Kraft getreten für die Schweiz am 8. September 2017
 
-(Stand am 1. Oktober 2025)
+(Stand am 29. Juni 2026)
 
 Die Vertragsparteien dieses Übereinkommens,
 
@@ -358,13 +358,14 @@ Geschehen zu London am heutigen dreizehnten Februar Zweitausendundvier.
 
 Anlage
 
-Geltungsbereich am 18. Juli 2024
+Geltungsbereich am 29. Juni 2026
 
 | Vertragsstaaten | Ratifikation<br>Beitritt (B) |  | Inkrafttreten |  |
 |---|---|---|---|---|
 | Ägypten | 11. Mai | 2007 B | 8. September | 2017 |
 | Albanien | 15. Januar | 2009 B | 8. September | 2017 |
 | Antigua und Barbuda | 19. Dezember | 2008 B | 8. September | 2017 |
+| Äquatorialguinea | 3. Dezember | 2025 B | 3. März | 2026 |
 | Argentinien | 2. August | 2017 | 2. November | 2017 |
 | Australien | 7. Juni | 2017 | 8. September | 2017 |
 | Bahamas | 8. Juni | 2017 B | 8. September | 2017 |
@@ -423,6 +424,7 @@ Geltungsbereich am 18. Juli 2024
 | Mexiko | 18. März | 2008 B | 8. September | 2017 |
 | Mongolei | 28. September | 2011 B | 8. September | 2017 |
 | Montenegro | 29. November | 2011 B | 8. September | 2017 |
+| Mosambik | 23. Oktober | 2025 B | 23. Januar | 2026 |
 | Myanmar | 17. August | 2022 B | 17. November | 2022 |
 | Namibia | 15. Juli | 2020 B | 15. Oktober | 2020 |
 | Nauru | 23. März | 2020 B | 23. Juni | 2020 |
@@ -441,6 +443,7 @@ Geltungsbereich am 18. Juli 2024
 | Polen | 26. August | 2020 B | 26. November | 2020 |
 | Portugal | 19. Oktober | 2017 B | 19. Januar | 2018 |
 | Russland | 24. Mai | 2012 B | 8. September | 2017 |
+| Salomoninseln | 27. November | 2025 B | 27. Februar | 2026 |
 | Saudi-Arabien | 27. April | 2017 B | 8. September | 2017 |
 | São Tomé und Príncipe | 15. August | 2022 B | 15. November | 2022 |
 | Schweden* | 24. November | 2009 | 8. September | 2017 |
@@ -449,6 +452,7 @@ Geltungsbereich am 18. Juli 2024
 | Seychellen | 27. November | 2017 B | 27. Februar | 2018 |
 | Sierra Leone | 21. November | 2007 B | 8. September | 2017 |
 | Singapur | 8. Juni | 2017 B | 8. September | 2017 |
+| Slowenien | 7. April | 2026 B | 7. Juli | 2026 |
 | Spanien | 14. September | 2005 | 8. September | 2017 |
 | St. Kitts und Nevis | 30. August | 2005 B | 8. September | 2017 |
 | St. Lucia | 26. Mai | 2016 | 8. September | 2017 |
@@ -460,6 +464,7 @@ Geltungsbereich am 18. Juli 2024
 | Trinidad und Tobago | 3. Januar | 2012 B | 8. September | 2017 |
 | Tuvalu | 2. Dezember | 2005 B | 8. September | 2017 |
 | Türkei* | 14. Oktober | 2014 B | 8. September | 2017 |
+| Vanuatu | 16. Oktober | 2025 B | 16. Januar | 2026 |
 | Vereinigte Arabische Emirate | 6. Juni | 2017 B | 8. September | 2017 |
 | Vereinigtes Königreich | 26. Mai | 2022 B | 26. August | 2022 |
 | Bermudas | 8. Mai | 2024 | 8. Mai | 2024 |
