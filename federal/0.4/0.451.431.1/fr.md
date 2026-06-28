@@ -4,8 +4,8 @@ sr: "0.451.431.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2018/122"
 title: "Protocole additionnel de Nagoya - Kuala Lumpur du 15 octobre 2010 sur la responsabilité et la réparation relatif au Protocole de Cartagena sur la prévention des risques biotechnologiques"
 lang: "fr"
-version: "2022-09-14"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/122/20220914/fr/xml/fedlex-data-admin-ch-eli-cc-2018-122-20220914-fr-xml-7.xml"
+version: "2026-06-29"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/122/20260629/fr/xml/fedlex-data-admin-ch-eli-cc-2018-122-20260629-fr-xml.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Protocole additionnel de Nagoya – Kuala Lumpur<br>sur la responsabilité et la
 
 Conclu à Nagoya le 15 octobre 2010<br>Approuvé par l’Assemblée fédérale le 20 juillet 2014[^1]<br>Instrument de ratification déposé par la Suisse le 27 octobre 2014<br>Entré en vigueur pour la Suisse le 5 mars 2018
 
-(État le 14 septembre 2022)
+(État le 29 juin 2026)
 
 Les Parties au présent Protocole additionnel,
 
@@ -255,7 +255,7 @@ Fait à Nagoya le quinzième jour du mois d’octobre de l’an deux mil dix.
 
 (Suivent les signatures)
 
-Champ d’application le 14 septembre 2022
+Champ d’application le 29 juin 2026
 
 | États parties | Ratification<br>Adhésion (A) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
@@ -289,7 +289,9 @@ Champ d’application le 14 septembre 2022
 | Libéria | 17 août | 2015 A | 5 mars | 2018 |
 | Lituanie | 6 décembre | 2012 | 5 mars | 2018 |
 | Luxembourg | 14 mai | 2013 | 5 mars | 2018 |
+| Malawi | 23 juin | 2023 A | 21 septembre | 2023 |
 | Mali | 23 juin | 2016 A | 5 mars | 2018 |
+| Malte | 16 juin | 2025 A | 14 septembre | 2025 |
 | Mexique | 26 septembre | 2012 | 5 mars | 2018 |
 | Moldova | 30 juillet | 2018 | 28 octobre | 2018 |
 | Mongolie | 21 mai | 2013 | 5 mars | 2018 |
@@ -308,6 +310,7 @@ Champ d’application le 14 septembre 2022
 | Suède | 12 octobre | 2012 | 5 mars | 2018 |
 | Syrie | 5 novembre | 2012 A | 5 mars | 2018 |
 | Togo | 8 février | 2016 | 5 mars | 2018 |
+| Ukraine | 18 août | 2023 | 19 novembre | 2023 |
 | Union européenne* | 21 mars | 2013 | 5 mars | 2018 |
 | Venezuela | 10 octobre | 2018 A | 8 janvier | 2019 |
 | Vietnam | 23 avril | 2014 A | 5 mars | 2018 |

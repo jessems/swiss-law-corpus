@@ -4,8 +4,8 @@ sr: "0.451.431.1"
 eli: "https://fedlex.data.admin.ch/eli/cc/2018/122"
 title: "Protocollo addizionale di Nagoya-Kuala Lumpur del 15 ottobre 2010 in materia di responsabilità e risarcimenti al Protocollo di Cartagena sulla biosicurezza"
 lang: "it"
-version: "2022-09-14"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/122/20220914/it/xml/fedlex-data-admin-ch-eli-cc-2018-122-20220914-it-xml-7.xml"
+version: "2026-06-29"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2018/122/20260629/it/xml/fedlex-data-admin-ch-eli-cc-2018-122-20260629-it-xml.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Protocollo addizionale di Nagoya-Kuala Lumpur<br>in materia di responsabilità e
 
 Concluso a Nagoya il 15 ottobre 2010<br>Approvato dall’Assemblea federale il 20 giugno 2014[^1]<br>Ratificato tramite strumento depositato dalla Svizzera il 27 ottobre 2014<br>Entrato in vigore per la Svizzera il 5 marzo 2018
 
-(Stato 14 settembre 2022)
+(Stato 29 giugno 2026)
 
 Le Parti contraenti del presente Protocollo addizionale,
 
@@ -255,7 +255,7 @@ Fatto a Nagoya addì 15 ottobre 2010.
 
 (Seguono le firme)
 
-Campo d’applicazione il 14 settembre 2022
+Campo d’applicazione il 29 giugno 2026
 
 | Stati partecipanti | Ratifica<br>Adesione (A) |  | Entrata in vigore |  |
 |---|---|---|---|---|
@@ -287,7 +287,9 @@ Campo d’applicazione il 14 settembre 2022
 | Liberia | 17 agosto | 2015 A | 5 marzo | 2018 |
 | Lituania | 6 dicembre | 2012 | 5 marzo | 2018 |
 | Lussemburgo | 14 maggio | 2013 | 5 marzo | 2018 |
+| Malawi | 23 giugno | 2023 A | 21 settembre | 2023 |
 | Mali | 23 giugno | 2016 A | 5 marzo | 2018 |
+| Malta | 16 giugno | 2025 A | 14 settembre | 2025 |
 | Messico | 26 settembre | 2012 | 5 marzo | 2018 |
 | Moldova | 30 luglio | 2018 | 28 ottobre | 2018 |
 | Mongolia | 21 maggio | 2013 | 5 marzo | 2018 |
@@ -306,6 +308,7 @@ Campo d’applicazione il 14 settembre 2022
 | Svezia | 12 ottobre | 2012 | 5 marzo | 2018 |
 | Svizzera | 27 ottobre | 2014 | 5 marzo | 2018 |
 | Togo | 8 febbraio | 2016 | 5 marzo | 2018 |
+| Ucraina | 18 agosto | 2023 | 19 novembre | 2023 |
 | Uganda | 25 giugno | 2014 A | 5 marzo | 2018 |
 | Ungheria | 9 dicembre | 2013 | 5 marzo | 2018 |
 | Unione europea* | 21 marzo | 2013 | 5 marzo | 2018 |
