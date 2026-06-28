@@ -4,8 +4,8 @@ sr: "0.814.296"
 eli: "https://fedlex.data.admin.ch/eli/cc/2017/459"
 title: "Convenzione internazionale del 2004 del 13 febbraio 2004 per il controllo e la gestione delle acque di zavorra e dei sedimenti delle navi (con all.)"
 lang: "it"
-version: "2025-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/459/20251001/it/xml/fedlex-data-admin-ch-eli-cc-2017-459-20251001-it-xml.xml"
+version: "2026-06-29"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/459/20260629/it/xml/fedlex-data-admin-ch-eli-cc-2017-459-20260629-it-xml.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Convenzione internazionale del 2004<br>per il controllo e la gestione delle acqu
 
 Conclusa a Londra il 13 febbraio 2004<br>Approvata dall’Assemblea federale il 22 marzo 2013<sup>[^1]</sup><br>Strumento di adesione depositato dalla Svizzera il 24 settembre 2013<br>Entrata in vigore per la Svizzera l’8 settembre 2017
 
-(Stato 1° ottobre 2025)
+(Stato 29 giugno 2026)
 
 Le Parti alla presente Convenzione,
 
@@ -352,7 +352,7 @@ Fatto a Londra, il tredici febbraio duemila e quattro.
 
 Allegato
 
-Campo d’applicazione il 18 luglio 2024
+Campo d’applicazione il 29 giugno 2026
 
 | Stati partecipanti | Ratifica<br>Adesione (A) |  | Entrata in vigore |  |
 |---|---|---|---|---|
@@ -397,6 +397,7 @@ Campo d’applicazione il 18 luglio 2024
 | Giordania | 9 settembre | 2014 A | 8 settembre | 2017 |
 | Grecia | 26 giugno | 2017 A | 26 settembre | 2017 |
 | Grenada | 26 luglio | 2018 A | 26 ottobre | 2018 |
+| Guinea equatoriale | 3 dicembre | 2025 A | 3 marzo | 2026 |
 | Guinea-Bissau | 12 maggio | 2022 A | 12 agosto | 2022 |
 | Guyana | 20 febbraio | 2019 A | 20 maggio | 2019 |
 | Honduras | 10 luglio | 2017 A | 10 ottobre | 2017 |
@@ -406,6 +407,7 @@ Campo d’applicazione il 18 luglio 2024
 | Irlanda | 30 novembre | 2023 A | 29 febbraio | 2024 |
 | Isole Cook | 2 febbraio | 2010 | 8 settembre | 2017 |
 | Isole Marshall | 26 novembre | 2009 A | 8 settembre | 2017 |
+| Isole Salomone | 27 novembre | 2025 A | 27 febbraio | 2026 |
 | Kenya | 14 gennaio | 2008 | 8 settembre | 2017 |
 | Kiribati | 5 febbraio | 2007 A | 8 settembre | 2017 |
 | Lettonia | 11 ottobre | 2018 A | 11 gennaio | 2019 |
@@ -420,6 +422,7 @@ Campo d’applicazione il 18 luglio 2024
 | Messico | 18 marzo | 2008 A | 8 settembre | 2017 |
 | Mongolia | 28 settembre | 2011 A | 8 settembre | 2017 |
 | Montenegro | 29 novembre | 2011 A | 8 settembre | 2017 |
+| Mozambico | 23 ottobre | 2025 A | 23 gennaio | 2026 |
 | Myanmar | 17 agosto | 2022 A | 17 novembre | 2022 |
 | Namibia | 15 luglio | 2020 A | 15 ottobre | 2020 |
 | Nauru | 23 marzo | 2020 A | 23 giugno | 2020 |
@@ -438,8 +441,8 @@ Campo d’applicazione il 18 luglio 2024
 | Qatar | 8 febbraio | 2018 A | 8 maggio | 2018 |
 | Regno Unito | 26 maggio | 2022 A | 26 agosto | 2022 |
 | Bermuda | 8 maggio | 2024 | 8 maggio | 2024 |
-| Russia | 24 maggio | 2012 A | 8 settembre | 2017 |
 | Repubblica Dominicana | 12 ottobre | 2021 A | 12 gennaio | 2022 |
+| Russia | 24 maggio | 2012 A | 8 settembre | 2017 |
 | Saint Kitts e Nevis | 30 agosto | 2005 A | 8 settembre | 2017 |
 | Saint Lucia | 26 maggio | 2016 | 8 settembre | 2017 |
 | Saint Vincent e Grenadine | 2 luglio | 2020 A | 2 ottobre | 2020 |
@@ -449,6 +452,7 @@ Campo d’applicazione il 18 luglio 2024
 | Sierra Leone | 21 novembre | 2007 A | 8 settembre | 2017 |
 | Singapore | 8 giugno | 2017 A | 8 settembre | 2017 |
 | Siria | 2 settembre | 2005 | 8 settembre | 2017 |
+| Slovenia | 7 aprile | 2026 A | 7 luglio | 2026 |
 | Spagna | 14 settembre | 2005 | 8 settembre | 2017 |
 | Sudafrica | 15 aprile | 2008 A | 8 settembre | 2017 |
 | Svezia* | 24 novembre | 2009 | 8 settembre | 2017 |
@@ -458,6 +462,7 @@ Campo d’applicazione il 18 luglio 2024
 | Trinidad e Tobago | 3 gennaio | 2012 A | 8 settembre | 2017 |
 | Turchia* | 14 ottobre | 2014 A | 8 settembre | 2017 |
 | Tuvalu | 2 dicembre | 2005 A | 8 settembre | 2017 |
+| Vanuatu | 16 ottobre | 2025 A | 16 gennaio | 2026 |
 | Vietnam | 24 gennaio | 2024 A | 24 aprile | 2024 |
 | * Riserve e dichiarazioni.Le riserve e le dichiarazioni non sono pubblicate nella RU. I testi in inglese possono essere ottenuti sul sito Internet dell’Organizzazione internazionale marittima (IMO): www.imo.org > Qui nous sommes > Conventions > État des conventions > Status Book, oppure presso la Direzione del diritto internazionale pubblico (DDIP), Sezione Trattati <br>internazionali, 3003 Berna. |  |  |  |  |
 
