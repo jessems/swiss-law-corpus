@@ -3,14 +3,14 @@ jurisdiction: "VD"
 number: "832.11.2"
 title: "ARRÊTÉ fixant les montants destinés à couvrir la part du coût, non prise en charge par l'assurance-maladie (financement résiduel), des soins effectués par des infirmiers et infirmières exerçant de façon professionnellement indépendante et par des organisations de soins à domicile privées"
 lang: "fr"
-version: "2025-01-01"
-source: "https://www.lexfind.ch/tolv/259430/fr"
+version: "2026-06-29"
+source: "https://www.lexfind.ch/tolv/263935/fr"
 lexfind: "https://www.lexfind.ch/fe/de/tol/24358"
 format: "pdf"
 ---
 
-Entrée en vigueur dès le 01.01.2025 (Actuelle)
-Document généré le : 09.03.2026
+Entrée en vigueur dès le 29.06.2026 (Actuelle)
+Document généré le : 12.12.2026
 
 ARRÊTÉ
 832.11.2
@@ -92,7 +92,7 @@ maladie (RS 832.112.31)
 
 Art. 3
 
-Montants 3, 4
+Montants 3, 4, 7
 
 1 Les montants, par heure, couvrant le financement résiduel pour les soins délivrés par les infirmiers et
 
@@ -106,8 +106,8 @@ de Vaud, peuvent bénéficier sur demande de montants supplémentaires rétroact
 conformément à l'annexe III.
 2 Les montants, par heure, couvrant le financement résiduel pour les soins délivrés par les
 
-organisations de soins à domicile privées, sont définis à l'annexe II.
-
+organisations de soins à domicile privées, sont définis aux annexes II (prestations SPITEX et SPITIN) et
+IV (proches aidants).
 2bis Les organisations de soins à domicile privées autorisées à exercer dans le Canton de Vaud, qui ont
 
 octroyé de manière effective l'indexation de 1.4% à leur personnel, suite à la décision du Conseil d'Etat,
@@ -122,9 +122,11 @@ dernière et le Département.
 
 3
 4
+7
 
 Modifié par le arrêté du 20.01.2021 entré en vigueur le 01.01.2021
 Modifié par le arrêté du 17.04.2024 entré en vigueur le 01.01.2024
+Modifié par le arrêté du 29.06.2026 entré en vigueur le 29.06.2026
 
 2
 
@@ -152,10 +154,11 @@ Entrée en vigueur
 
 en vigueur avec effet au 1er janvier 2012.
 
-Annexes 2, 3, 4, 5, 6
+Annexes 2, 3, 4, 5, 6, 7
 1. Annexe I
 2. Annexe II
 3. Annexe III
+4. Annexe IV
 
 1
 3
@@ -163,6 +166,7 @@ Annexes 2, 3, 4, 5, 6
 4
 5
 6
+7
 
 Modifié par le arrêté du 16.08.2017 entré en vigueur le 01.08.2017
 Modifié par le arrêté du 20.01.2021 entré en vigueur le 01.01.2021
@@ -170,6 +174,7 @@ Modifié par le arrêté du 11.12.2019 entré en vigueur le 01.01.2020
 Modifié par le arrêté du 17.04.2024 entré en vigueur le 01.01.2024
 Modifié par le arrêté du 03.07.2024 entré en vigueur le 01.01.2024
 Modifié par le arrêté du 03.12.2025 entré en vigueur le 01.01.2025
+Modifié par le arrêté du 29.06.2026 entré en vigueur le 29.06.2026
 
 3
 
@@ -489,3 +494,33 @@ indépendant-e-s
 (CHF)
 
 OSAD Type I
+
+Annexe IV
+
+Annexe IV – Montant, par heure, couvrant le financement résiduel pour les soins délivrés par les proches
+aidant-e-s engagé-e-s par des organisations de soins à domicile privées dans le Canton de Vaud
+Prestations fournies par des proches aidant-e-s (*)
+
+Type OPAS
+
+Soins de base (art. 7 al. 2 let. c, ch. 1 OPAS)
+
+Coût total des
+soins
+(CHF)
+52.60
+
+Part assurance
+obligatoire des
+soins (AOS) selon
+art. 7a al. 1 let. a
+(CHF)
+52.60
+
+Part Etat selon art.
+25a al. 5 LAMal
+(CHF)
+0.00
+
+* Prestations fournies de manière régulière et durable à une personne en vue de son maintien à domicile par un-e parent-e
+ou un-e proche engagé-e par une organisation de soins à domicile.
