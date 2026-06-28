@@ -4,8 +4,8 @@ sr: "0.814.296"
 eli: "https://fedlex.data.admin.ch/eli/cc/2017/459"
 title: "Convention internationale de 2004 du 13 février 2004 pour le contrôle et la gestion des eaux de ballast et sédiments des navires (avec annexe)"
 lang: "fr"
-version: "2025-10-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/459/20251001/fr/xml/fedlex-data-admin-ch-eli-cc-2017-459-20251001-fr-xml.xml"
+version: "2026-06-29"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2017/459/20260629/fr/xml/fedlex-data-admin-ch-eli-cc-2017-459-20260629-fr-xml.xml"
 format: "akn"
 ---
 
@@ -19,7 +19,7 @@ Convention internationale de 2004 <br>pour le contrôle et la gestion des eaux d
 
 Conclue à Londres le 13 février 2004<br>Approuvée par l’Assemblée fédérale le 22 mars 2013[^1]<br>Instrument d’adhésion déposé par la Suisse le 24 septembre 2013<br>Entrée en vigueur pour la Suisse le 8 septembre 2017
 
-(État le 1<sup>er</sup> octobre 2025)
+(État le 29 juin 2026)
 
 Les Parties à la présente Convention,
 
@@ -352,7 +352,7 @@ Fait à Londres, ce treize février deux mille quatre.
 
 Annexe
 
-Champ d’application le 18 juillet 2024
+Champ d’application le 29 juin 2026
 
 | États parties | Ratification<br>Adhésion (A) |  | Entrée en vigueur |  |
 |---|---|---|---|---|
@@ -395,10 +395,12 @@ Champ d’application le 18 juillet 2024
 | Ghana | 26 novembre | 2015 A | 8 septembre | 2017 |
 | Grèce | 26 juin | 2017 A | 26 septembre | 2017 |
 | Grenade | 26 juillet | 2018 A | 26 octobre | 2018 |
+| Guinée équatoriale | 3 décembre | 2025 A | 3 mars | 2026 |
 | Guinée-Bissau | 12 mai | 2022 A | 12 août | 2022 |
 | Guyana | 20 février | 2019 A | 20 mai | 2019 |
 | Honduras | 10 juillet | 2017 A | 10 octobre | 2017 |
 | Îles Marshall | 26 novembre | 2009 A | 8 septembre | 2017 |
+| Îles Salomon | 27 novembre | 2025 A | 27 février | 2026 |
 | Indonésie | 24 novembre | 2015 A | 8 septembre | 2017 |
 | Iraq | 30 septembre | 2021 A | 30 décembre | 2021 |
 | Iran* | 6 avril | 2011 A | 8 septembre | 2017 |
@@ -420,6 +422,7 @@ Champ d’application le 18 juillet 2024
 | Mexique | 18 mars | 2008 A | 8 septembre | 2017 |
 | Mongolie | 28 septembre | 2011 A | 8 septembre | 2017 |
 | Monténégro | 29 novembre | 2011 A | 8 septembre | 2017 |
+| Mozambique | 23 octobre | 2025 A | 23 janvier | 2026 |
 | Myanmar | 17 août | 2022 A | 17 novembre | 2022 |
 | Namibie | 15 juillet | 2020 A | 15 octobre | 2020 |
 | Nauru | 23 mars | 2020 A | 23 juin | 2020 |
@@ -450,6 +453,7 @@ Champ d’application le 18 juillet 2024
 | Seychelles | 27 novembre | 2017 A | 27 février | 2018 |
 | Sierra Leone | 21 novembre | 2007 A | 8 septembre | 2017 |
 | Singapour | 8 juin | 2017 A | 8 septembre | 2017 |
+| Slovénie | 7 avril | 2026 A | 7 juillet | 2026 |
 | Suède* | 24 novembre | 2009 | 8 septembre | 2017 |
 | Suisse | 24 septembre | 2013 A | 8 septembre | 2017 |
 | Syrie | 2 septembre | 2005 | 8 septembre | 2017 |
@@ -458,6 +462,7 @@ Champ d’application le 18 juillet 2024
 | Trinité-et-Tobago | 3 janvier | 2012 A | 8 septembre | 2017 |
 | Turquie* | 14 octobre | 2014 A | 8 septembre | 2017 |
 | Tuvalu | 2 décembre | 2005 A | 8 septembre | 2017 |
+| Vanuatu | 16 octobre | 2025 A | 16 janvier | 2026 |
 | Vietnam | 24 janvier | 2024 A | 24 avril | 2024 |
 | * Réserves et déclarationsLes réserves et déclarations ne sont pas publiées au RO. Les textes en anglais peuvent être obtenus à l’adresse du site Internet l’Organisation maritime internationale (OMI): www.imo.org > Qui nous sommes > Conventions > État des conventions > Status Book, ou auprès de la Direction du droit international public (DDIP), Section des traités internationaux, 3003 Berne. |  |  |  |  |
 
