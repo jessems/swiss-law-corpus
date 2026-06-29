@@ -1,19 +1,19 @@
 ---
 jurisdiction: "VS"
 number: "613.104"
-title: "Beschluss über den interkommunalen Finanzausgleich 2026"
+title: "Beschluss über den interkommunalen Finanzausgleich 2027"
 lang: "fr"
-version: "2025-06-30"
-source: "https://lex.vs.ch/api/fr/texts_of_law/613.104/versions/3492/show_as_json"
+version: "2026-06-30"
+source: "https://lex.vs.ch/api/fr/texts_of_law/613.104/versions/3612/show_as_json"
 lexfind: "https://www.lexfind.ch/fe/de/tol/19739"
 format: "lexwork"
 ---
 
 613.104
 
-Arrêté<br>fixant les montants de la péréquation financière intercommunale 2026
+Arrêté<br>fixant les montants de la péréquation financière intercommunale 2027
 
-du 04.06.2025 (état 30.06.2025)
+du 10.06.2026 (état 30.06.2026)
 
 Le Conseil d'Etat du canton du Valais
 
@@ -35,15 +35,15 @@ arrête:
 
 ###### Art. 3 Montant de la péréquation horizontale des ressources
 
-<sup>1</sup> La somme à répartir par les communes à fort potentiel de ressources au titre de la péréquation horizontale est fixée à 29'295'341 francs.
+<sup>1</sup> La somme à répartir par les communes à fort potentiel de ressources au titre de la péréquation horizontale est fixée à 32'718'253 francs.
 
 ###### Art. 4 Montant de la péréquation verticale des ressources
 
-<sup>1</sup> La somme à répartir par le canton au titre de la péréquation verticale est fixée à 19'530'224 francs.
+<sup>1</sup> La somme à répartir par le canton au titre de la péréquation verticale est fixée à 21'812'171 francs.
 
 ###### Art. 5 Objectif minimal de potentiel de ressources
 
-<sup>1</sup> L’objectif minimal de potentiel de ressources, après addition des versements des péréquations horizontale et verticale des ressources, est fixé à 83,6 pour cent.
+<sup>1</sup> L’objectif minimal de potentiel de ressources, après addition des versements des péréquations horizontale et verticale des ressources, est fixé à 83,9 pour cent.
 
 ###### Art. 6 Alimentation par habitant par les communes contributrices du fonds de péréquation des ressources
 
@@ -59,7 +59,7 @@ arrête:
 
 ###### Art. 9 Montant de la compensation des charges
 
-<sup>1</sup> La somme à répartir au titre de la compensation des charges est fixée à 21'971'506 francs.
+<sup>1</sup> La somme à répartir au titre de la compensation des charges est fixée à 24'538'690 francs.
 
 ###### Art. 10 Répartition par habitant aux communes bénéficiaires du fonds de compensation des charges
 
@@ -69,28 +69,28 @@ arrête:
 
 <sup>1</sup> Si une commune est contributrice à la péréquation des ressources et bénéficiaire de la compensation des charges et/ou de la compensation pour les cas de rigueur, seul le montant net total lui sera facturé ou versé.
 
-<sup>2</sup> Les factures (en net) seront envoyées aux communes contributrices pour le 30 octobre 2026 au plus tard avec échéance de paiement à 30 jours.
+<sup>2</sup> Les factures (en net) seront envoyées aux communes contributrices pour le 30 octobre 2027 au plus tard avec échéance de paiement à 30 jours.
 
-<sup>3</sup> Les versements (en net) aux communes bénéficiaires seront effectués pour le 30 novembre 2026 au plus tard.
+<sup>3</sup> Les versements (en net) aux communes bénéficiaires seront effectués pour le 30 novembre 2027 au plus tard.
 
 ###### Art. 12 Disposition finale
 
 <sup>1</sup> Cet arrêté, en tant qu’il contient des données individuelles des communes, a simple valeur indicative et ne peut faire l’objet de recours.
 
-RCV RO/AGS 2025-060
+RCV RO/AGS 2026-068
 
 # Annexes
 
-- [Annexe 1: Arrêté fixant les montants de la péréquation financière intercommunale 2026](https://lex.vs.ch/api/annex_document_dictionaries/3594)
+- [Annexe 1: Arrêté fixant les montants de la péréquation financière intercommunale 2027](https://lex.vs.ch/api/annex_document_dictionaries/4116)
 
 # Tableau des modifications par date de décision
 
 | Adoption | Entrée en vigueur | Elément | Modification | Source publication |
 |---|---|---|---|---|
-| 04.06.2025 | 30.06.2025 | Acte législatif | première version | RO/AGS 2025-060 |
+| 10.06.2026 | 30.06.2026 | Acte législatif | première version | RO/AGS 2026-068 |
 
 # Tableau des modifications par disposition
 
 | Elément | Adoption | Entrée en vigueur | Modification | Source publication |
 |---|---|---|---|---|
-| Acte législatif | 04.06.2025 | 30.06.2025 | première version | RO/AGS 2025-060 |
+| Acte législatif | 10.06.2026 | 30.06.2026 | première version | RO/AGS 2026-068 |
