@@ -5,8 +5,8 @@ eli: "https://fedlex.data.admin.ch/eli/cc/2007/796"
 title: "Ordonnance du 7 novembre 2007 sur les routes nationales (ORN)"
 short: "ORN"
 lang: "fr"
-version: "2024-04-01"
-source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/796/20240401/fr/xml/fedlex-data-admin-ch-eli-cc-2007-796-20240401-fr-xml-7.xml"
+version: "2026-07-01"
+source: "https://fedlex.data.admin.ch/filestore/fedlex.data.admin.ch/eli/cc/2007/796/20260701/fr/xml/fedlex-data-admin-ch-eli-cc-2007-796-20260701-fr-xml.xml"
 format: "akn"
 ---
 
@@ -16,7 +16,7 @@ Ordonnance<br>sur les routes nationales
 
 (ORN)
 
-du 7 novembre 2007 (État le 1<sup>er</sup> avril 2024)
+du 7 novembre 2007 (État le 1<sup>er</sup> juillet 2026)
 
 Le Conseil fédéral suisse,
 
@@ -184,7 +184,7 @@ Les documents du projet général doivent comprendre les éléments suivants:
 
 <sup>1</sup>
 
-Les documents suivants doivent être joints au projet définitif adressé pour approbation au DETEC:
+Les données et les documents suivants doivent en particulier être joints au projet définitif adressé pour approbation au DETEC:[^16]
 
 - a. plan d’ensemble;
 - b. plans de situation avec indication des alignements à l’échelle 1:1000;
@@ -193,14 +193,15 @@ Les documents suivants doivent être joints au projet définitif adressé pour a
 - e. profils en travers à l’échelle 1:100;
 - f. dimensions principales des ouvrages d’art;
 - g. rapport technique, y compris les mesures d’accompagnement;
-- g<sup>bis</sup>.[^16] rapport succinct relatif à la mobilité douce, pour autant que celle-ci soit concernée;
+- g<sup>bis</sup>.[^17] rapport succinct relatif à la mobilité douce, pour autant que celle-ci soit concernée;
 - h. concept d’évacuation des eaux;
 - i. rapport relatif à l’étude de l’impact sur l’environnement, 3<sup>e</sup> étape;
 - j. indication des coûts;
 - k. plan d’expropriation;
 - l. tableau des droits expropriés;
 - m. documents relatifs à d’autres autorisations relevant de la compétence de la Confédération;
-- n.[^17] éventuel plan de protection et de fouille relatif aux sites de vestiges archéologiques et paléontologiques.
+- n.[^18] éventuel plan de protection et de fouille relatif aux sites de vestiges archéologiques et paléontologiques;
+- o.[^19] pour les projets situés hors de la zone à bâtir: des plans indiquant la délimitation des bâtiments nouveaux ou supprimés conformément à l’art. 25*a*, al. 1, de l’ordonnance du 28 juin 2000 sur l’aménagement du territoire (OAT)[^20], ainsi que des surfaces imperméabilisées nouvelles ou supprimées conformément à l’art. 25*a*, al. 2, OAT.
 
 <sup>2</sup> Le DETEC vérifie dans un délai de dix jours si le dossier est complet, puis le transmet au canton pour avis et mise à l’enquête publique.
 
@@ -215,18 +216,18 @@ Les documents suivants doivent être joints au projet définitif adressé pour a
 | b. routes nationales de deuxième classe, |  |
 | – qu’il est prévu de transformer en routes de première classe | 25 m |
 | – qu’il n’est pas prévu de transformer en routes de première classe, selon le profil | 20 à 25 m |
-| c.[^18] routes nationales de troisième classe, selon le profil | 10 à 25 m |
+| c.[^21] routes nationales de troisième classe, selon le profil | 10 à 25 m |
 | d. routes nationales dans les agglomérations | 20 à 25 m |
 
 <sup>2</sup> Pour les jonctions et les bifurcations, la distance entre l’alignement et la chaussée doit être fixée d’après l’al. 1.
 
 <sup>3</sup> Lorsque les circonstances l’exigent, des distances peuvent être fixées en dérogation à ces dispositions, et les alignements peuvent être limités verticalement.
 
-<sup>4</sup> Lorsque des tronçons existants sont intégrés dans le réseau des routes nationales, les alignements et les distances par rapport à la chaussée fixés selon le droit cantonal s’appliquent jusqu’à la définition légale des alignements des routes nationales.[^19]
+<sup>4</sup> Lorsque des tronçons existants sont intégrés dans le réseau des routes nationales, les alignements et les distances par rapport à la chaussée fixés selon le droit cantonal s’appliquent jusqu’à la définition légale des alignements des routes nationales.[^22]
 
-###### Art. 13a[^20] Inscription des alignements dans le cadastre des restrictions de droit public à la propriété foncière
+###### Art. 13a[^23] Inscription des alignements dans le cadastre des restrictions de droit public à la propriété foncière
 
-L’inscription des alignements dans le cadastre des restrictions de droit public à la propriété foncière en vertu de l’art. 16 de la loi fédérale du 5 octobre 2007 sur la géoinformation[^21] constitue une publication au sens de l’art. 29 LRN.
+L’inscription des alignements dans le cadastre des restrictions de droit public à la propriété foncière en vertu de l’art. 16 de la loi fédérale du 5 octobre 2007 sur la géoinformation[^24] constitue une publication au sens de l’art. 29 LRN.
 
 ###### Art. 14 Piquetage
 
@@ -242,7 +243,7 @@ Si le projet initial subit des changements importants pendant la procédure d’
 
 ###### Art. 16 Étude de l’impact sur l’environnement et réception écologique des ouvrages
 
-<sup>1</sup> Au cours de la planification et de l’établissement des projets, l’impact sur l’environnement doit être examiné en plusieurs étapes selon le ch. 11.1 de l’annexe de l’ordonnance du 19 octobre 1988 relative à l’étude de l’impact sur l’environnement[^22].
+<sup>1</sup> Au cours de la planification et de l’établissement des projets, l’impact sur l’environnement doit être examiné en plusieurs étapes selon le ch. 11.1 de l’annexe de l’ordonnance du 19 octobre 1988 relative à l’étude de l’impact sur l’environnement[^25].
 
 <sup>2</sup> À chaque étape du projet, il convient de vérifier les bases techniques et l’impact sur l’environnement dans la mesure où ces éléments sont indispensables pour statuer sur le projet.
 
@@ -262,11 +263,18 @@ Si le projet initial subit des changements importants pendant la procédure d’
 
 L’examen des projets de détail peut être confié à des ingénieurs de contrôle. Il ne constitue toutefois pas une réception de l’ouvrage et ne décharge pas l’auteur du projet de ses responsabilités.
 
-###### Art. 19[^23] Annonces au service cantonal du cadastre
+###### Art. 19[^26] Devoirs d’annonce
 
-<sup>1</sup> L’OFROU informe le service cantonal du cadastre du dépôt d’un projet définitif.
+<sup>1</sup> L’OFROU informe l’Office fédéral de topographie (swisstopo) de la clôture d’une procédure d’approbation des plans en lui transmettant la décision d’approbation des plans et les plans dont swisstopo a besoin.
 
-<sup>2</sup> Il informe ce service dans un délai de 20 jours de toute modification du projet définitif rendant nécessaire une mise à jour de la mensuration officielle.
+<sup>2</sup>
+
+Pour les constructions et les installations qui nécessitent une mise à jour de la mensuration officielle ou de la mensuration nationale, l’OFROU informe swisstopo dans un délai de 20 jours, en lui remettant les plans dont il a besoin:
+
+- a. du début des travaux, et
+- b. de l’achèvement des travaux.
+
+<sup>3</sup> Si un projet se situe en tout ou en partie hors de la zone à bâtir, l’OFROU transmet en même temps que l’information à swisstopo de l’achèvement des travaux, les plans en vigueur visés à l’art. 12, al. 1, let. o, sous forme de géodonnées, à l’autorité cantonale compétente visée à l’art. 25, al. 2, de la loi du 22 juin 1979 sur l’aménagement du territoire[^27].
 
 ## Section 2 Acquisition de terrain
 
@@ -284,25 +292,25 @@ Il convient de soumettre à l’OFROU les avant-projets de remembrement. Celui-c
 
 ###### Art. 23 Estimation de la valeur vénale et indemnités
 
-Dans leurs dispositions d’exécution, les cantons peuvent prescrire l’application de la LEx[^24] pour estimer la valeur vénale du terrain à céder par remembrement ainsi que pour estimer les inconvénients qui ne peuvent être compensés par l’attribution de nouveaux terrains.
+Dans leurs dispositions d’exécution, les cantons peuvent prescrire l’application de la LEx[^28] pour estimer la valeur vénale du terrain à céder par remembrement ainsi que pour estimer les inconvénients qui ne peuvent être compensés par l’attribution de nouveaux terrains.
 
-###### Art. 24[^25] Exceptions à l’interdiction de désaffecter et à l’obligation de rembourser
+###### Art. 24[^29] Exceptions à l’interdiction de désaffecter et à l’obligation de rembourser
 
-Les art. 66, let. e, 67, al. 4, 68, let. k, et 69, al. 5, de l’ordonnance du 2 novembre 2022 sur les améliorations structurelles[^26] s’appliquent aux exceptions à l’interdiction de désaffecter et de morceler ainsi qu’à l’obligation de rembourser.
+Les art. 66, let. e, 67, al. 4, 68, let. k, et 69, al. 5, de l’ordonnance du 2 novembre 2022 sur les améliorations structurelles[^30] s’appliquent aux exceptions à l’interdiction de désaffecter et de morceler ainsi qu’à l’obligation de rembourser.
 
 ###### Art. 25 Exceptions à la procédure de remembrement
 
 Si la procédure de remembrement ne permet manifestement pas de contenter le propriétaire foncier qui réclame à juste titre le remplacement d’un bien-fonds déterminé, la procédure d’expropriation doit être ouverte d’office ou à la demande du propriétaire concerné.
 
-###### Art. 26 Mise à l’enquête publique complémentaire[^27]
+###### Art. 26 Mise à l’enquête publique complémentaire[^31]
 
-<sup>1</sup> et <sup>2</sup> …[^28]
+<sup>1 et <sup>2</sup></sup> …[^32]
 
-<sup>3</sup> Si, après dépôt des plans, il est nécessaire de disposer, à titre définitif ou temporaire, de terrains ou de parties de terrains supplémentaires pour la construction de routes, pour des installations, des décharges de matériaux ou des travaux d’adaptation, il ne doit être procédé à un dépôt des plans complémentaire que si l’extension touche les droits de tiers et si les intéressés ne peuvent pas s’entendre à l’amiable.[^29]
+<sup>3</sup> Si, après dépôt des plans, il est nécessaire de disposer, à titre définitif ou temporaire, de terrains ou de parties de terrains supplémentaires pour la construction de routes, pour des installations, des décharges de matériaux ou des travaux d’adaptation, il ne doit être procédé à un dépôt des plans complémentaire que si l’extension touche les droits de tiers et si les intéressés ne peuvent pas s’entendre à l’amiable.[^33]
 
 ###### Art. 27 Émoluments
 
-<sup>1</sup> Des émoluments calculés sur les taux des tarifs cantonaux du registre foncier peuvent être prélevés pour la constitution des droits réels nécessités par les remembrements dans le périmètre des routes nationales. Par contre, des émoluments ne peuvent être prélevés pour les inscriptions au registre foncier (art. 954 du code civil[^30]), à moins que celles-ci résultent de la construction routière ou concernent des exploitations non agricoles.
+<sup>1</sup> Des émoluments calculés sur les taux des tarifs cantonaux du registre foncier peuvent être prélevés pour la constitution des droits réels nécessités par les remembrements dans le périmètre des routes nationales. Par contre, des émoluments ne peuvent être prélevés pour les inscriptions au registre foncier (art. 954 du code civil[^34]), à moins que celles-ci résultent de la construction routière ou concernent des exploitations non agricoles.
 
 <sup>2</sup> Les dispositions du droit fédéral sur les émoluments et les indemnités dans la procédure d’expropriation s’appliquent aux émoluments perçus pour les opérations du registre foncier découlant des expropriations imposées par la construction des routes nationales.
 
@@ -316,18 +324,18 @@ Les dispositions régissant l’établissement et l’approbation des projets g�
 
 <sup>1</sup> L’utilisation par des tiers du domaine appartenant aux routes nationales est soumise à l’autorisation de l’OFROU.
 
-<sup>2</sup> L’utilisation est soumise à rémunération et à une limitation dans le temps en fonction des particularités propres à chaque utilisation. Elle doit correspondre en règle générale au prix du marché.[^31]
+<sup>2</sup> L’utilisation est soumise à rémunération et à une limitation dans le temps en fonction des particularités propres à chaque utilisation. Elle doit correspondre en règle générale au prix du marché.[^35]
 
 <sup>2bis</sup>
 
 Sont gratuites:
 
 - a. l’utilisation par un canton ou une commune pour leurs propres besoins, pour autant qu’ils appliquent la réciprocité;
-- b. l’utilisation par des tiers pour la construction et l’exploitation d’ouvrages et d’installations destinés à l’utilisation d’énergie renouvelable.[^32]
+- b. l’utilisation par des tiers pour la construction et l’exploitation d’ouvrages et d’installations destinés à l’utilisation d’énergie renouvelable.[^36]
 
 <sup>3</sup> Les coûts supplémentaires d’entretien et d’exploitation de la route résultant d’une utilisation multiple sont à la charge du tiers.
 
-<sup>4</sup> L’OFROU peut prendre, aux frais du contrevenant, les mesures nécessaires au rétablissement de l’état antérieur, conforme au droit, indépendamment des poursuites pénales qui pourraient être dirigées contre lui.[^33]
+<sup>4</sup> L’OFROU peut prendre, aux frais du contrevenant, les mesures nécessaires au rétablissement de l’état antérieur, conforme au droit, indépendamment des poursuites pénales qui pourraient être dirigées contre lui.[^37]
 
 ###### Art. 30 Projets de construction de tiers sis dans la zone des routes nationales
 
@@ -392,20 +400,20 @@ Les cantons peuvent déléguer aux communes urbaines tout ou partie de l’étab
 L’appel d’offres public est obligatoire pour les marchés de travaux, de fournitures et de services suivants:
 
 - a. marchés de construction d’une valeur égale ou supérieure à 2 millions de francs;
-- b.[^34] marchés de fournitures et de services d’une valeur égale ou supérieure à 350 000 francs.
+- b.[^38] marchés de fournitures et de services d’une valeur égale ou supérieure à 350 000 francs.
 
 <sup>2</sup>
 
 L’adjudication sur invitation est autorisée, à condition que le nombre des offres soit au moins de trois, pour les marchés suivants:
 
 - a. marchés de construction d’une valeur égale ou supérieure à 500 000 francs;
-- b.[^35] marchés de fournitures et de services d’une valeur égale ou supérieure à 230 000 francs.
+- b.[^39] marchés de fournitures et de services d’une valeur égale ou supérieure à 230 000 francs.
 
 <sup>3</sup> Les autres marchés peuvent faire l’objet d’une adjudication de gré à gré.
 
 <sup>4</sup> Le marché est adjugé au soumissionnaire ayant présenté l’offre la plus avantageuse économiquement.
 
-<sup>5</sup> Le DETEC adapte les valeurs seuils aux dispositions de l’Accord du 15 avril 1994 sur les marchés publics (Accord GATT)[^36] en accord avec le Département fédéral de l’économie, de la formation et de la recherche[^37] et le Département fédéral des finances.[^38]
+<sup>5</sup> Le DETEC adapte les valeurs seuils aux dispositions de l’Accord du 15 avril 1994 sur les marchés publics (Accord GATT)[^40] en accord avec le Département fédéral de l’économie, de la formation et de la recherche[^41] et le Département fédéral des finances.[^42]
 
 ###### Art. 39 Droit applicable
 
@@ -418,13 +426,13 @@ Au surplus, le droit cantonal est applicable.
 Avant l’adjudication, les cantons sont tenus de présenter à l’OFROU, pour approbation, les marchés suivants:
 
 - a. marchés de construction d’une valeur égale ou supérieure à 2 millions de francs;
-- b.[^39] marchés de fournitures et de services d’une valeur égale ou supérieure à 230 000 francs.
+- b.[^43] marchés de fournitures et de services d’une valeur égale ou supérieure à 230 000 francs.
 
 <sup>2</sup> L’OFROU dispose d’un délai d’un mois pour prendre une décision.
 
 <sup>3</sup> L’OFROU doit être informé de tous les autres marchés avant le début des travaux, avant la livraison des matériaux ou avant que la prestation n’ait été fournie.
 
-<sup>4</sup> Le DETEC adapte les valeurs visées à l’al. 1 aux dispositions de l’Accord GATT[^40].[^41]
+<sup>4</sup> Le DETEC adapte les valeurs visées à l’al. 1 aux dispositions de l’Accord GATT[^44].[^45]
 
 ## Section 4 Réalisation
 
@@ -496,7 +504,7 @@ Les unités territoriales qui effectuent l’entretien courant et les travaux d�
 
 ###### Art. 50
 
-Le DETEC édicte des instructions concernant la sécurité dans les tunnels. Pour ce faire, il se conforme aux dispositions de la directive 2004/54/CE du Parlement européen et du Conseil, du 29 avril 2004[^42], concernant les exigences de sécurité minimales applicables aux tunnels du réseau routier transeuropéen ou à une réglementation ultérieure.
+Le DETEC édicte des instructions concernant la sécurité dans les tunnels. Pour ce faire, il se conforme aux dispositions de la directive 2004/54/CE du Parlement européen et du Conseil, du 29 avril 2004[^46], concernant les exigences de sécurité minimales applicables aux tunnels du réseau routier transeuropéen ou à une réglementation ultérieure.
 
 ## Section 3 Gestion du trafic
 
@@ -514,9 +522,9 @@ Le DETEC édicte des instructions concernant la sécurité dans les tunnels. Pou
 
 ###### Art. 52 Plans cantonaux de gestion du trafic
 
-<sup>1</sup> Les cantons établissent des plans de gestion du trafic pour les routes où surviennent fréquemment des événements ayant des effets notables sur la route nationale et exigeant la prise de mesures de gestion nationale du trafic. Lesdites routes sont désignées à l’annexe 3.[^43]
+<sup>1</sup> Les cantons établissent des plans de gestion du trafic pour les routes où surviennent fréquemment des événements ayant des effets notables sur la route nationale et exigeant la prise de mesures de gestion nationale du trafic. Lesdites routes sont désignées à l’annexe 3.[^47]
 
-<sup>2</sup> L’OFROU peut adapter l’annexe s’il y a des changements de circonstances.[^44]
+<sup>2</sup> L’OFROU peut adapter l’annexe s’il y a des changements de circonstances.[^48]
 
 <sup>3</sup> Les cantons dressent les plans de gestion du trafic selon les instructions de l’OFROU et les lui soumettent pour approbation.
 
@@ -538,9 +546,9 @@ L’OFROU est responsable en particulier des mesures ci-après, relatives aux bi
 
 - a. achat et vente, ainsi que constitution, modification, exercice et radiation de droits de préemption, d’emption et de rachat;
 - b. constitution, modification et radiation de droits de superficie et d’autres droits réels limités;
-- c. location et affermage.[^45]
+- c. location et affermage.[^49]
 
-###### Art. 54a[^46] Relevé en images de l’infrastructure des routes nationales
+###### Art. 54a[^50] Relevé en images de l’infrastructure des routes nationales
 
 <sup>1</sup> Dans le cadre de l’exécution des tâches qui lui incombent, l’OFROU peut procéder à un relevé en images de l’infrastructure des routes nationales. Si cette opération conduit à recueillir des données personnelles, celles-ci ne peuvent faire l’objet d’une analyse nominative.
 
@@ -796,14 +804,14 @@ I
 
 Sont abrogés:
 
-- 1. l’ordonnance du 18 décembre 1995 sur les routes nationales[^47];
-- 2. l’arrêté du Conseil fédéral du 18 septembre 1961 concernant les frais de l’adaptation d’ouvrages militaires à la construction des routes nationales[^48].
+- 1. l’ordonnance du 18 décembre 1995 sur les routes nationales[^51];
+- 2. l’arrêté du Conseil fédéral du 18 septembre 1961 concernant les frais de l’adaptation d’ouvrages militaires à la construction des routes nationales[^52].
 
 II
 
 Les ordonnances mentionnées ci-après sont modifiées comme suit:
 
-…[^49]
+…[^53]
 
 [^1]: RS 725.11
 [^2]: RS 741.01
@@ -820,37 +828,41 @@ Les ordonnances mentionnées ci-après sont modifiées comme suit:
 [^13]: RS 451
 [^14]: Introduit par le ch. I de l’O du 19 juin 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 2263).
 [^15]: Nouvelle teneur selon le ch. I de l’O du 19 juin 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 2263).
-[^16]: Introduite par le ch. I de l’O du 19 juin 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 2263).
-[^17]: Introduite par le ch. I de l’O du 22 août 2012, en vigueur depuis le 1er oct. 2012 (RO 2012 4603).
-[^18]: Nouvelle teneur selon le ch. I de l’O du 22 nov. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 6791).
-[^19]: Introduite par le ch. I de l’O du 22 nov. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 6791).
-[^20]: Introduit par le ch. I de l’O du 19 juin 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 2263).
-[^21]: RS 510.62
-[^22]: RS 814.011
-[^23]: Nouvelle teneur selon l’annexe ch. 10 de l’O du 23 août 2023, en vigueur depuis le 1er janv. 2024 (RO 2023 529).
-[^24]: RS 711
-[^25]: Nouvelle teneur selon l’annexe 9 ch. 2 de l’O du 2 nov. 2022 sur les améliorations structurelles, en vigueur depuis le 1er janv. 2023 (RO 2022 754).
-[^26]: RS 913.1
-[^27]: Nouvelle teneur selon le ch. I 4 de l’O du 19 août 2020 portant adaptation d’ordonnances en raison de la modification de la LF sur l’expropriation, en vigueur depuis le 1er janv. 2021 (RO 2020 3995).
-[^28]: Abrogés par le ch. I 4 de l’O du 19 août 2020 portant adaptation d’ordonnances en raison de la modification de la LF sur l’expropriation, avec effet au 1er janv. 2021 (RO 2020 3995).
-[^29]: Nouvelle teneur selon le ch. I 4 de l’O du 19 août 2020 portant adaptation d’ordonnances en raison de la modification de la LF sur l’expropriation, en vigueur depuis le 1er janv. 2021 (RO 2020 3995).
-[^30]: RS 210
-[^31]: Nouvelle teneur selon le ch. I de l’O du 17 août 2022, en vigueur depuis le 1er oct. 2022 (RO 2022 479).
-[^32]: Introduit par le ch. I de l’O du 17 août 2022, en vigueur depuis le 1er oct. 2022 (RO 2022 479).
-[^33]: Introduit par le ch. I de l’O du 19 juin 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 2263).
-[^34]: Nouvelle teneur selon le ch. I de l’O du 17 sept. 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 4281).
-[^35]: Nouvelle teneur selon le ch. I de l’O du 17 sept. 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 4281).
-[^36]: RS 0.632.231.422
-[^37]: La désignation de l’unité administrative a été adaptée au 1er janv. 2013 en application de l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937).
-[^38]: Introduit par le ch. I de l’O du 17 sept. 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 4281).
+[^16]: Nouvelle teneur selon l’annexe ch. 5 de l’O du 15 oct. 2025, en vigueur depuis le 1er juil. 2026 (RO 2025 659).
+[^17]: Introduite par le ch. I de l’O du 19 juin 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 2263).
+[^18]: Introduite par le ch. I de l’O du 22 août 2012, en vigueur depuis le 1er oct. 2012 (RO 2012 4603).
+[^19]: Introduite par l’annexe ch. 5 de l’O du 15 oct. 2025, en vigueur depuis le 1er juil. 2026 (RO 2025 659).
+[^20]: RS 700.1
+[^21]: Nouvelle teneur selon le ch. I de l’O du 22 nov. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 6791).
+[^22]: Introduite par le ch. I de l’O du 22 nov. 2017, en vigueur depuis le 1er janv. 2018 (RO 2017 6791).
+[^23]: Introduit par le ch. I de l’O du 19 juin 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 2263).
+[^24]: RS 510.62
+[^25]: RS 814.011
+[^26]: Nouvelle teneur selon l’annexe ch. 5 de l’O du 15 oct. 2025, en vigueur depuis le 1er juil. 2026 (RO 2025 659).
+[^27]: RS 700
+[^28]: RS 711
+[^29]: Nouvelle teneur selon l’annexe 9 ch. 2 de l’O du 2 nov. 2022 sur les améliorations structurelles, en vigueur depuis le 1er janv. 2023 (RO 2022 754).
+[^30]: RS 913.1
+[^31]: Nouvelle teneur selon le ch. I 4 de l’O du 19 août 2020 portant adaptation d’ordonnances en raison de la modification de la LF sur l’expropriation, en vigueur depuis le 1er janv. 2021 (RO 2020 3995).
+[^32]: Abrogés par le ch. I 4 de l’O du 19 août 2020 portant adaptation d’ordonnances en raison de la modification de la LF sur l’expropriation, avec effet au 1er janv. 2021 (RO 2020 3995).
+[^33]: Nouvelle teneur selon le ch. I 4 de l’O du 19 août 2020 portant adaptation d’ordonnances en raison de la modification de la LF sur l’expropriation, en vigueur depuis le 1er janv. 2021 (RO 2020 3995).
+[^34]: RS 210
+[^35]: Nouvelle teneur selon le ch. I de l’O du 17 août 2022, en vigueur depuis le 1er oct. 2022 (RO 2022 479).
+[^36]: Introduit par le ch. I de l’O du 17 août 2022, en vigueur depuis le 1er oct. 2022 (RO 2022 479).
+[^37]: Introduit par le ch. I de l’O du 19 juin 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 2263).
+[^38]: Nouvelle teneur selon le ch. I de l’O du 17 sept. 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 4281).
 [^39]: Nouvelle teneur selon le ch. I de l’O du 17 sept. 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 4281).
 [^40]: RS 0.632.231.422
-[^41]: Introduit par le ch. I de l’O du 17 sept. 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 4281).
-[^42]: JO L167 du 30.4.2004, p. 39.
-[^43]: Nouvelle teneur selon le ch. I de l’O du 19 juin 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 2263).
-[^44]: Nouvelle teneur selon le ch. I de l’O du 19 juin 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 2263).
+[^41]: La désignation de l’unité administrative a été adaptée au 1er janv. 2013 en application de l’art. 16 al. 3 de l’O du 17 nov. 2004 sur les publications officielles (RO 2004 4937).
+[^42]: Introduit par le ch. I de l’O du 17 sept. 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 4281).
+[^43]: Nouvelle teneur selon le ch. I de l’O du 17 sept. 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 4281).
+[^44]: RS 0.632.231.422
 [^45]: Introduit par le ch. I de l’O du 17 sept. 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 4281).
-[^46]: Introduit par le ch. I de l’O du 19 juin 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 2263).
-[^47]: [RO 1996 250, 1997 557, 2000 345 703 ch. II 3, 2002 1177, 2004 5051]
-[^48]: [RO 1961 810, 2000 762]
-[^49]: Les mod. peuvent être consultées au RO 2007 5957.
+[^46]: JO L167 du 30.4.2004, p. 39.
+[^47]: Nouvelle teneur selon le ch. I de l’O du 19 juin 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 2263).
+[^48]: Nouvelle teneur selon le ch. I de l’O du 19 juin 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 2263).
+[^49]: Introduit par le ch. I de l’O du 17 sept. 2010, en vigueur depuis le 1er janv. 2011 (RO 2010 4281).
+[^50]: Introduit par le ch. I de l’O du 19 juin 2015, en vigueur depuis le 1er janv. 2016 (RO 2015 2263).
+[^51]: [RO 1996 250, 1997 557, 2000 345 703 ch. II 3, 2002 1177, 2004 5051]
+[^52]: [RO 1961 810, 2000 762]
+[^53]: Les mod. peuvent être consultées au RO 2007 5957.
